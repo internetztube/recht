@@ -19,48 +19,45 @@ language_status: "official"
 Für die Gesetzgebung der Länder in bestimmten Angelegenheiten der land- und forstwirtschaftlichen Fachschulen werden gemäß Art. 14a Abs. 4 lit. b des Bundes-Verfassungsgesetzes in der Fassung von 1929 folgende Grundsätze aufgestellt:
 
 ## Art. 1 § 1
-<!-- {"label":"Art. 1 § 1","id":"NOR40255543","since":"1975-06-13"} -->
+<!-- {"label":"Art. 1 § 1","id":"NOR12119819","since":"1994-08-20","amended_by":"BGBl. Nr. 649/1994"} -->
 
 **Aufgaben der land- und forstwirtschaftlichen Fachschule**
 § 1. Die land- und forstwirtschaftliche Fachschule hat die Aufgabe,
-- a) die Schüler auf die selbständige Führung eines land- und forstwirtschaftlichen Betriebes oder Haushaltes und auf die Ausübung einer sonstigen verantwortlichen Tätigkeit in der Land- und Forstwirtschaft oder in einem ihrer Sondergebiete durch Vermittlung von Fachkenntnissen und Fertigkeiten vorzubereiten;
+- a) die Schüler durch Vermittlung von Fachkenntnissen und Fertigkeiten auf die selbständige Führung eines land- und forstwirtschaftlichen Betriebes oder Haushaltes und auf die Ausübung einer sonstigen verantwortlichen Tätigkeit in der Land- und Forstwirtschaft vorzubereiten und sie in die Lage zu versetzen, die Aufgaben der Land- und Forstwirtschaft im ländlichen Raum zu erfüllen;
 - b) die Schüler zu demokratischen, heimatverbundenen, sittlich und religiös gefestigten und sozial denkenden Staatsbürgern heranzubilden und
 - c) die Allgemeinbildung der Schüler zu erweitern und zu vertiefen.
 
 ## Art. 1 § 2
-<!-- {"label":"Art. 1 § 2","id":"NOR40255544","since":"1975-06-13"} -->
+<!-- {"label":"Art. 1 § 2","id":"NOR12119820","since":"1994-08-20","amended_by":"BGBl. Nr. 649/1994"} -->
 
 **Organisationsformen und Unterrichtsausmaß der land- und forstwirtschaftlichen Fachschule**
-§ 2. (1) Die land- und forstwirtschaftliche Fachschule kann in folgenden Fachrichtungen geführt werden, wobei der Schwerpunkt des an den Schulen vermittelten Fachwissens der jeweiligen Fachrichtung zu entsprechen hat:
-a) Landwirtschaft;
-b) in den Sondergebieten der Landwirtschaft:
-aa) Ländliche Hauswirtschaft;
-bb) Gartenbau;
-cc) Weinbau einschließlich Kellerwirtschaft;
-dd) Obstbau einschließlich Obstbaumpflege;
-ee) Molkerei- und Käsereiwirtschaft;
-ff) Fischereiwirtschaft;
-gg) Geflügelwirtschaft;
-hh) Bienenwirtschaft;
-c) Forstwirtschaft.
+§ 2. (1) Die land- und forstwirtschaftliche Fachschule kann in allen Berufen der Land- und Forstwirtschaft oder als fachbereichsübergreifende Fachschule geführt werden. Darüber hinaus können Fachschulen eingerichtet werden, die den regionalen Entwicklungsmöglichkeiten in der Land- und Forstwirtschaft Rechnung tragen.
 (2) Die Fachschule kann ein bis vier Schulstufen umfassen, wobei jeder Schulstufe eine Klasse entsprechen muß.
 
+## Art. 1 § 3
+<!-- {"label":"Art. 1 § 3","id":"NOR12119821","since":"1994-08-20","amended_by":"BGBl. Nr. 649/1994"} -->
+
+§ 3. (1) Bei Fachschulen, in denen das neunte Schuljahr der allgemeinen Schulpflicht erfüllt werden kann, ist das Unterrichtsausmaß in den Pflichtgegenständen mit mindestens 1 300 Unterrichtsstunden im ersten Schuljahr festzusetzen.
+(2) Bei Fachschulen, durch deren Besuch die Berufsschule ersetzt wird, ist das Unterrichtsausmaß in den Pflichtgegenständen mit mindestens 1 800 Unterrichtsstunden, verteilt auf mindestens 2 Schuljahre, festzusetzen.
+(3) Bei Fachschulen, in denen das neunte Schuljahr der allgemeinen Schulpflicht erfüllt werden kann und durch deren Besuch die Berufsschule ersetzt wird, ist das Unterrichtsausmaß in den Pflichtgegenständen mit mindestens 2 400 Unterrichtsstunden festzusetzen, wobei im ersten Schuljahr mindestens 1 300 Unterrichtsstunden vorzusehen sind.
+(4) Bei Fachschulen, die auf eine vorgelagerte Berufsausbildung oder eine nach der Erfüllung der allgemeinen Schulpflicht erfolgten Schulausbildung aufbauen (weiterführende Fachschule), ist das Unterrichtsausmaß in den Pflichtgegenständen mit mindestens 500 Unterrichtsstunden festzusetzen.
+
 ## Art. 1 § 4
-<!-- {"label":"Art. 1 § 4","id":"NOR40255546","since":"1975-06-13"} -->
+<!-- {"label":"Art. 1 § 4","id":"NOR12119822","since":"1994-08-20","amended_by":"BGBl. Nr. 649/1994"} -->
 
 **Aufnahmevoraussetzungen**
-§ 4. (1) Die Voraussetzungen für die Aufnahme in die land- und forstwirtschaftliche Fachschule sind unbeschadet der Bestimmungen des Abs. 2 zumindest
-- a) körperliche und geistige Eignung (Fachschuleignung),
-- b) einjährige Berufstätigkeit oder einjähriger Schulbesuch nach Erfüllung der allgemeinen Schulpflicht.
-(2) Von der in Abs. 1 lit. b geforderten Voraussetzung ist dann abzusehen, wenn durch den Besuch der Fachschule der Besuch der Berufsschule oder das neunte Schuljahr der allgemeinen Schulpflicht erfüllt werden kann.
+§ 4. Voraussetzungen für die Aufnahme in die land- und forstwirtschaftliche Fachschule sind zumindest
+- 1. körperliche und geistige Eignung und
+- 2. Erfüllung der allgemeinen Schulpflicht, in den Fällen des § 3 Abs. 1 und 3 Erfüllung der ersten acht Jahre der allgemeinen Schulpflicht.
 
 ## Art. 1 § 5
-<!-- {"label":"Art. 1 § 5","id":"NOR40255547","since":"1975-06-13"} -->
+<!-- {"label":"Art. 1 § 5","id":"NOR12119823","since":"1994-08-20","amended_by":"BGBl. Nr. 649/1994"} -->
 
 **Pflichtgegenstände**
 § 5. (1) Im Lehrplan der land- und forstwirtschaftlichen Fachschule sind als Pflichtgegenstände zumindest vorzusehen:
-a) Religion, Deutsch, Mathematik, Politische Bildung, Rechtskunde und Leibesübungen;
-b) die im Hinblick auf die jeweilige Fachrichtung der Schule und die künftige Berufstätigkeit der Absolventen erforderlichen naturkundlichen, fachtheoretischen, praktisch-wirtschaftlichen und berufskundlichen Unterrichtsgegenstände.
+- 1. Religion, Deutsch, Lebende Fremdsprache, Mathematik, Politische Bildung, Rechtskunde und Leibesübungen;
+- 2. die im Hinblick auf die jeweilige Fachrichtung der Schule und die künftige Berufstätigkeit der Absolventen erforderlichen naturkundlichen, fachtheoretischen, praktisch-wirtschaftlichen und berufskundlichen Unterrichtsgegenstände.
+(2) An Fachschulen, die auf eine vorgelagerte Berufs- bzw. Schulausbildung aufbauen (§ 3 Abs. 4), können unter Bedachtnahme auf die bisherige Ausbildung im Abs. 1 vorgesehene Pflichtgegenstände entfallen.
 
 ## Art. 1 § 6
 <!-- {"label":"Art. 1 § 6","id":"NOR12119824","since":"1975-06-13"} -->
@@ -87,10 +84,10 @@ b) die im Hinblick auf die jeweilige Fachrichtung der Schule und die künftige B
 - d) auf die Privatschule finden die für die entsprechenden öffentlichen Schulen geltenden schulrechtlichen Vorschriften Anwendung, soweit gesetzlich nicht anderes bestimmt ist und soweit sie nicht die Errichtung, Erhaltung und Auflassung, die Sprengel und das Schulgeld betreffen.
 
 ## Art. 1 § 9
-<!-- {"label":"Art. 1 § 9","id":"NOR40255548","since":"1975-06-13"} -->
+<!-- {"label":"Art. 1 § 9","id":"NOR12119827","since":"1994-08-20","amended_by":"BGBl. Nr. 649/1994"} -->
 
 **Frist für die Erlassung der Ausführungsgesetze**
-§ 9. Die Ausführungsgesetze der Länder sind innerhalb eines Jahres nach Kundmachung dieses Bundesgesetzes zu erlassen.
+§ 9. Die Ausführungsgesetze der Länder zu diesem Bundesgesetz in der Fassung des Bundesgesetzes BGBl. Nr. 649/1994 sind innerhalb eines Jahres nach Kundmachung des Bundesgesetzes BGBl. Nr. 649/1994 zu erlassen.
 
 ## Art. 2 § 10
 <!-- {"label":"Art. 2 § 10","id":"NOR12119828","since":"1975-06-13"} -->
@@ -98,3 +95,9 @@ b) die im Hinblick auf die jeweilige Fachrichtung der Schule und die künftige B
 **Artikel II**
 **Wahrnehmung der Rechte des Bundes**
 § 10. Mit der Wahrnehmung der Rechte des Bundes gemäß Art. 14a Abs. 6 des Bundes-Verfassungsgesetzes in der Fassung von 1929 ist der Bundesminister für Unterricht und Kunst betraut.
+
+## Art. 2 § 11
+<!-- {"label":"Art. 2 § 11","id":"NOR12119829","since":"1994-08-20","amended_by":"BGBl. Nr. 649/1994"} -->
+
+**Inkrafttreten**
+§ 11. § 1 lit. a, § 2 Abs. 1 und die §§ 3 bis 5 und 9 in der Fassung des Bundesgesetzes BGBl. Nr. 649/1994 treten mit Ablauf des Tages der Kundmachung im Bundesgesetzblatt in Kraft.
