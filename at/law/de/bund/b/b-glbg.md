@@ -404,6 +404,29 @@ Verschwiegenheitspflicht
 (2) Die in Abs. 1 genannten Bediensteten sind außerdem zur Verschwiegenheit über alle ihnen von einzelnen Dienstnehmerinnen oder Dienstnehmern gemachten Mitteilungen verpflichtet, die der Sache nach oder auf Wunsch der Dienstnehmerinnen oder Dienstnehmer vertraulich zu behandeln sind.
 (3) Die Verpflichtung zur Verschwiegenheit nach den Abs. 1 und 2 besteht auch nach der Beendigung der Tätigkeit als Gleichbehandlungsbeauftragte, Gleichbehandlungsbeauftragter oder Kontaktfrau fort.
 
+## § 39
+<!-- {"label":"§ 39","id":"NOR40159875","since":"1993-02-13","amended_by":"BGBl. I Nr. 210/2013"} -->
+
+**Ruhen und Enden der Mitgliedschaft und von Funktionen**
+§ 39. (1) Die Mitgliedschaft zur Kommission, zu den Arbeitsgruppen und zur Interministeriellen Arbeitsgruppe für Gleichbehandlungsfragen sowie die Funktionen als Gleichbehandlungsbeauftragte, Gleichbehandlungsbeauftragter und Kontaktfrau ruhen
+- 1. ab der Einleitung eines Disziplinarverfahrens bis zu dessen rechtskräftigem Abschluß und
+- 2. während der Zeit
+  - a) der Suspendierung,
+  - b) der Außerdienststellung,
+  - c) eines Urlaubes von mehr als drei Monaten und
+  - d) der Ableistung des Präsenzdienstes oder des Zivildienstes.
+(2) Die Mitgliedschaft und die Funktionen nach Abs. 1 enden
+- 1. mit dem Ablauf der Funktionsdauer,
+- 2. mit der rechtskräftigen Verhängung einer Disziplinarstrafe,
+- 3. mit der Versetzung ins Ausland,
+- 4. mit dem Wechsel der Dienstbehörde,
+- 5. mit dem Ausscheiden aus dem Dienststand oder aus dem Personalstand des Ressorts, soweit das Ausscheiden aus dem Personalstand des Ressorts nicht auf eine Änderung der Zuständigkeiten für die Angelegenheiten der Bundes-Gleichbehandlungskommission durch eine Änderung des Bundesministeriengesetzes 1986 – BMG, BGBl. Nr. 76/1986, zurückzuführen ist,
+- 6. durch Verzicht und
+- 7. bei Gleichbehandlungsbeauftragten und Kontaktfrauen durch Ausscheiden aus dem betreffenden Vertretungsbereich oder der betreffenden Dienststelle.
+(3) Die bestellenden Organe haben Mitglieder der Kommission, der Arbeitsgruppen und der Interministeriellen Arbeitsgruppe für Gleichbehandlungsfragen sowie Gleichbehandlungsbeauftragte und Kontaktfrauen von ihrer Funktion zu entheben, wenn diese
+- 1. aus gesundheitlichen Gründen ihr Amt nicht mehr ausüben können oder
+- 2. die ihnen obliegenden Amtspflichten grob verletzt oder dauernd vernachlässigt haben.
+
 ## § 40
 <!-- {"label":"§ 40","id":"NOR12106968","since":"1993-02-13"} -->
 
