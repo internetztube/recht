@@ -20,10 +20,10 @@ language_status: "official"
 § 1. Der Bund hat nach Maßgabe der folgenden Bestimmungen Ersatz für Schäden zu leisten, die von einem Organ des öffentlichen Sicherheitsdienstes bei der Ausübung von Zwangsbefugnissen durch die im Waffengebrauchsgesetz 1969 genannten Maßnahmen unmittelbar verursacht worden sind, sofern der Zwang im Vollziehungsbereich des Bundes ausgeübt und nicht vom Geschädigten durch rechtswidriges Verhalten ausgelöst wurde.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR12012593","since":"1989-01-01"} -->
+<!-- {"label":"§ 2","id":"NOR12015837","since":"1996-07-01","amended_by":"BGBl. Nr. 201/1996"} -->
 
 § 2. (1) Wer einen Schaden im Sinne des § 1 durch Verletzung am Körper oder durch Beschädigung einer körperlichen Sache erleidet, hat Anspruch auf Schadloshaltung in Geld in dem Umfang, als dieser Schaden nicht durch Versicherung oder durch Hilfeleistung nach dem Bundesgesetz über die Gewährung von Hilfeleistungen an Opfer von Verbrechen, BGBl. Nr. 288/1972, gedeckt ist. Ein Anspruch auf Schmerzengeld besteht nicht.
-(2) Trifft den Geschädigten an der Entstehung des Schadens ein Verschulden, so hat er diesen verhältnismäßig zu tragen; läßt sich das Verhältnis nicht bestimmen, so hat er ihn zur Hälfte zu tragen.
+(2) Trifft den Geschädigten an der Entstehung des Schadens ein Verschulden, so hat er diesen verhältnismäßig zu tragen; läßt sich das Verhältnis nicht bestimmen, so hat er ihn zur Hälfte zu tragen. Lag die Maßnahme (§ 1) im überwiegenden Interesse des Geschädigten, steht bei Sachschäden ein Ersatzanspruch nicht, bei Personenschäden nach Billigkeit zu.
 (3) Stehen Angehörigen eines fremden Staates auf Grund einer Verordnung gemäß § 7 des Amtshaftungsgesetzes keine Ansprüche nach jenem Bundesgesetz zu, so haben sie auch keinen Anspruch nach Abs. 1.
 
 ## § 3
