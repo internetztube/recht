@@ -234,16 +234,14 @@ sowie der unbefristete Bezug eines außerordentlichen Versorgungsbezuges gleichz
 (5) Lässt sich eine Bemessungsgrundlage für einen Anspruch oder eine Anwartschaft im Sinne des § 14 Abs. 2 oder für einen außerordentlichen Versorgungsgenuss nicht ermitteln, so gelten 120% der gebührenden Leistung als Berechnungsgrundlage.
 
 ## § 14b
-<!-- {"label":"§ 14b","id":"NOR40020577","since":"2000-10-01"} -->
+<!-- {"label":"§ 14b","id":"NOR40031430","since":"2002-01-01","amended_by":"BGBl. I Nr. 87/2002"} -->
 
 **Erhöhung des Witwen- und Witwerversorgungsbezuges**
 § 14b. (1) Erreicht die Summe aus
-- 1. eigenem Einkommen des überlebenden Ehegatten,
-- 2. dem nach den §§ 14 und 14a berechneten Versorgungsgenuss,
-- 3. einer allfälligen Nebengebührenzulage und
-- 4. einer allfälligen Haushaltszulage
-nicht den Betrag von 20 000 S, so ist, solange diese Voraussetzung zutrifft, der Versorgungsbezug so weit zu erhöhen, dass die Summe aus eigenem Einkommen und Versorgungsbezug den genannten Betrag erreicht. Der sich daraus ergebende Hundertsatz des Versorgungsgenusses und der Nebengebührenzulage zum Versorgungsgenuss dürfen jedoch 60 nicht überschreiten.
-(2) An die Stelle des im Abs. 1 genannten Betrages von 20 000 S tritt jeweils der sich aus § 264 Abs. 6 vierter Satz ASVG ergebende Betrag.
+- 1. eigenem Einkommen des überlebenden Ehegatten und
+- 2. dem Versorgungsbezug
+nicht den Betrag von 1 481,2 €, so sind, solange diese Voraussetzung zutrifft, die Bestandteile des Versorgungsbezuges mit Ausnahme der Kinderzulage gleichmäßig soweit zu erhöhen, dass die Summe aus eigenem Einkommen und Versorgungsbezug den genannten Betrag erreicht. Die sich daraus jeweils ergebenden Hundertsätze der Bestandteile des Versorgungsbezuges dürfen jedoch 60 nicht überschreiten.
+(2) An die Stelle des im Abs. 1 genannten Betrages tritt jeweils der sich aus § 264 Abs. 6 vierter Satz ASVG ergebende Betrag.
 (3) Als eigenes Einkommen im Sinne des Abs. 1 gelten
 - 1. jedes Einkommen aus selbständiger oder unselbständiger Erwerbstätigkeit,
 - 2. die Bezüge im Sinne des Bezügegesetzes und sonstige Funktionsgebühren,
@@ -441,12 +439,12 @@ des sich gemäß § 5 Abs. 1 und 2 ergebenden ruhegenussfähigen Monatsbezuges d
 (8) Ist zur Entstehung des Anspruches auf Ergänzungszulage ein Antrag erforderlich, gebührt die Ergänzungszulage von dem der Einbringung des Antrages folgenden Monatsersten an; wird der Antrag an einem Monatsersten gestellt, so gebührt die Ergänzungszulage von diesem Tag an. Die Folge der verspäteten Antragstellung kann aus berücksichtigungswürdigen Gründen nachgesehen werden.
 
 ## § 25
-<!-- {"label":"§ 25","id":"NOR40020596","since":"2000-10-01"} -->
+<!-- {"label":"§ 25","id":"NOR40031439","since":"2002-01-01","amended_by":"BGBl. I Nr. 87/2002"} -->
 
 **Nebengebührenzulage**
 § 25. (1) Einer Person, die Anspruch auf Ruhe- oder Versorgungsgenuss hat, gebührt eine Nebengebührenzulage.
 (2) Anspruchsbegründende Nebengebühren sind die gemäß § 40 der AVB zukommenden Nebenbezüge, die unter Berücksichtigung der einschlägigen Bestimmungen der Dienstordnung sowie der besonderen Betriebsbedürfnisse für Mehrleistungen, für Erschwernisse oder für Gefährdungen gewährt werden.
-(3) Die im Durchschnitt gebührenden anspruchsbegründenden Nebengebühren sind in einem Nebengebührendurchschnittssatz zusammengefasst, der 10 vH des ruhegenussfähigen Monatsbezuges, höchstens jedoch 2 806 S beträgt. Der Betrag von 2 806 S ändert sich jeweils in demselben Ausmaß, in dem sich der Gehaltsansatz der Gehaltsgruppe VIIb, Gehaltsstufe 8, ändert.
+(3) Die im Durchschnitt gebührenden anspruchsbegründenden Nebengebühren sind in einem Nebengebührendurchschnittssatz zusammengefasst, der 10 vH des ruhegenussfähigen Monatsbezuges, höchstens jedoch 203,92 € beträgt. Der Betrag von 203,92 € ändert sich jeweils in demselben Ausmaß, in dem sich der Gehaltsansatz der Gehaltsgruppe VIIb, Gehaltsstufe 8, ändert.
 (4) Bemessungsgrundlage für die Nebengebührenzulage ist der dem ruhegenussfähigen Monatsbezug entsprechende Nebengebührendurchschnittssatz.
 (5) Das Ausmaß der Nebengebührenzulage richtet sich nach dem Hundertsatz des Ruhe- oder Versorgungsgenusses, zu dem sie gebührt.
 
@@ -489,12 +487,6 @@ des sich gemäß § 5 Abs. 1 und 2 ergebenden ruhegenussfähigen Monatsbezuges d
 § 30. (1) Maßgebend für den einzelnen Anspruch auf monatlich wiederkehrende Geldleistungen sind die Verhältnisse am Fälligkeitstag. Die wiederkehrenden Geldleistungen gebühren erstmals vom Tag nach Ende des Anspruches auf Monats- beziehungsweise Ruhebezüge des Beamten an; die entsprechenden Bestimmungen der §§ 16 Abs. 13 und 18 Abs. 2 werden hiedurch nicht berührt.
 (2) Die monatlich wiederkehrenden Geldleistungen sind unteilbar und jeweils am Monatsersten im Voraus fällig.
 (3) Ist der Fälligkeitstag ein Samstag, ein Sonntag oder ein gesetzlicher Feiertag, so ist am vorhergehenden Werktag auszuzahlen. Darüber hinaus ist eine vorzeitige Auszahlung nur zulässig, um verspätete Auszahlungen zu vermeiden.
-
-## § 31
-<!-- {"label":"§ 31","id":"NOR40020602","since":"2000-10-01"} -->
-
-**Auf- und Abrundung des Auszahlungsbetrages**
-§ 31. Der Auszahlungsbetrag kann auf zehn Groschen in der Weise gerundet werden, dass Beträge unter fünf Groschen unberücksichtigt bleiben und Beträge von fünf und mehr Groschen auf zehn Groschen ergänzt werden.
 
 ## § 32
 <!-- {"label":"§ 32","id":"NOR40020603","since":"2000-10-01"} -->
@@ -685,13 +677,13 @@ angerechnet werden.
 (3) Die mehrfache Anrechnung ein und desselben Zeitraumes als Ruhegenussvordienstzeit nach Maßgabe der Bestimmungen dieses Bundesgesetzes ist soweit nicht besondere Vorschriften eine solche ausdrücklich vorsehen unzulässig.
 
 ## § 49
-<!-- {"label":"§ 49","id":"NOR40020645","since":"2000-10-01"} -->
+<!-- {"label":"§ 49","id":"NOR40031441","since":"2002-01-01","amended_by":"BGBl. I Nr. 87/2002"} -->
 
 **Besonderer Pensionsbeitrag**
 § 49. (1) Soweit die Österreichischen Bundesbahnen für die angerechneten Ruhegenussvordienstzeiten keinen Überweisungsbetrag nach den sozialversicherungsrechtlichen Bestimmungen erhalten, hat der Beamte einen besonderen Pensionsbeitrag zu leisten. Stirbt der Beamte, so geht diese Verpflichtung auf seine Hinterbliebenen über. Wenn der Beamte abgängig wird, so fällt diese Verpflichtung so lange auf seine Angehörigen, als sie Anspruch auf Versorgungsgeld haben.
 (2) Ein besonderer Pensionsbeitrag ist nicht zu entrichten,
 - a) soweit es sich um die Anrechnung von Ruhegenussvordienstzeiten nach § 46 Abs. 2 lit. g handelt,
-- b) soweit als Ruhegenussvordienstzeit die Zeit der Erfüllung einer inländischen Zivil- oder Wehrdienstpflicht (§ 46 Abs. 2 lit. d) oder die Zeit eines Karenzurlaubes nach den §§ 15 bis 15d und 15i MSchG oder nach den §§ 2 bis 6 und 9 EKUG angerechnet worden ist,
+- b) soweit als Ruhegenussvordienstzeit die Zeit der Erfüllung einer inländischen Zivil- oder Wehrdienstpflicht (§ 46 Abs. 2 lit. d) oder die Zeit einer Karenz nach dem MSchG oder dem VKG angerechnet worden ist,
 - c) soweit der Beamte für die angerechnete Ruhegenussvordienstzeit bereits in einem Dienstverhältnis zu einer inländischen Gebietskörperschaft, zu den Österreichischen Bundesbahnen oder zu deren Betriebsvorgängern besondere Pensionsbeiträge entrichtet hat und sie ihm nicht erstattet worden sind,
 - d) soweit dem Beamten, seinen Hinterbliebenen oder Angehörigen für die angerechnete Ruhegenussvordienstzeit eine Anwartschaft oder ein Anspruch auf wiederkehrende Leistungen aus Mitteln eines öffentlich-rechtlichen Dienstgebers zugestanden ist und die aus dieser Anwartschaft oder aus diesem Anspruch sich ergebenden Leistungen den Österreichischen Bundesbahnen abgetreten worden sind.
 (3) Die Bemessungsgrundlage des besonderen Pensionsbeitrages bildet das Gehalt, das dem Beamten für den ersten vollen Monat seiner Dienstleistung gebührt hat, einschließlich der ruhegenussfähigen Zulagen.
@@ -784,33 +776,32 @@ genannten Organe oder Funktionäre,
 wenn das Erwerbseinkommen die jeweils geltende Geringfügigkeitsgrenze gemäß § 5 Abs. 2 des Allgemeinen Sozialversicherungsgesetzes, BGBl. Nr. 189/1955, übersteigt.
 
 ## § 56
-<!-- {"label":"§ 56","id":"NOR40020658","since":"2001-01-01"} -->
+<!-- {"label":"§ 56","id":"NOR40031444","since":"2002-01-01","amended_by":"BGBl. I Nr. 87/2002"} -->
 
-Teilpension bei Zusammentreffen von Pension und Erwerbseinkommen
+**Teilpension bei Zusammentreffen von Pension und Erwerbseinkommen**
 § 56. (1) Übt ein Pensionist in einem Kalendermonat eine Erwerbstätigkeit aus, aus der ein Erwerbseinkommen bezogen wird, so wandelt sich der Anspruch auf Vollpension für den betreffenden Kalendermonat in einen Anspruch auf Teilpension. Diese Folge tritt auch dann ein, wenn am Fälligkeitstag der einzelnen Pension keine Erwerbstätigkeit ausgeübt wird.
 (2) Die Höhe der Teilpension wird wie folgt ermittelt:
 - 1. Das Erwerbseinkommen ist mit der Vollpension zusammenzurechnen. Die Summe bildet das Gesamteinkommen.
 - 2. Bei Zusammentreffen mehrerer Ansprüche auf Pensionen gilt die Summe dieser Ansprüche als Vollpension; der sich ergebende Ruhensbetrag ist in diesem Fall zunächst von der höchsten, übersteigt jedoch der Ruhensbetrag diese, von der jeweils nächsthöheren Pension in Abzug zu bringen. Nur teilweise zahlbare Pensionen sind dabei nur im tatsächlich gebührenden Ausmaß und nicht zahlbare Pensionen nicht zu berücksichtigen.
 - 3. Vom Gesamteinkommen ruhen, wenn die Versetzung in den Ruhestand vor dem vollendeten 65. Lebensjahr wirksam geworden ist,
-  - a) von den ersten 12 000 S 0%,
-  - b) von den weiteren 6 000 S 30%,
-  - c) von den weiteren 6 000 S 40% und
+  - a) von den ersten 872,1 € 0%,
+  - b) von den weiteren 436 € 30%,
+  - c) von den weiteren 436 € 40% und
   - d) von allen weiteren Beträgen 50%.
 - 4. Der Ruhensbetrag darf
   - a) weder 50% der Vollpension
   - b) noch das Erwerbseinkommen
 überschreiten.
 - 5. Die um den Ruhensbetrag gemäß Z 3 und 4 gekürzte Vollpension ergibt die Teilpension.
-(3) Mit Ablauf des Monates, in dem der Pensionist sein
-65. Lebensjahr vollendet, wandelt sich der Anspruch auf Teilpension
-wieder in einen Anspruch auf Vollpension.
+(3) Mit Ablauf des Monates, in dem der Pensionist sein 65. Lebensjahr vollendet, wandelt sich der Anspruch auf Teilpension wieder in einen Anspruch auf Vollpension.
 
 ## § 57
-<!-- {"label":"§ 57","id":"NOR40020659","since":"2001-01-01"} -->
+<!-- {"label":"§ 57","id":"NOR40031445","since":"2002-01-01","amended_by":"BGBl. I Nr. 87/2002"} -->
 
 **Berechnung der Pension und des Erwerbseinkommens**
 § 57. (1) Beträge, die für einen größeren Zeitraum als den Kalendermonat gebühren (zB Sonderzahlungen), zählen nicht zur Vollpension.
-(2) Als Erwerbseinkommen aus selbständiger Erwerbstätigkeit gilt für jeden Kalendermonat ein Zwölftel des im selben Kalenderjahr aus dieser Tätigkeit erzielten Einkommens. Solange das Jahreseinkommen nicht feststeht, ist vorläufig das letzte feststehende Erwerbseinkommen heranzuziehen. Wird eine selbständige Erwerbstätigkeit neu aufgenommen, so ist der Berechnung der Teilpension vorläufig ein monatliches Erwerbseinkommen von 10 000 S zugrunde zu legen, sofern die Person, die die selbständige Erwerbstätigkeit ausübt, nicht glaubhaft macht, dass im betreffenden Kalenderjahr voraussichtlich kein Einkommen aus der selbständigen Erwerbstätigkeit erzielt werden wird.
+(2) Als Erwerbseinkommen aus selbständiger Erwerbstätigkeit gilt für jeden Kalendermonat ein Zwölftel des im selben Kalenderjahr aus dieser Tätigkeit erzielten Einkommens. Solange das Jahreseinkommen nicht feststeht, ist vorläufig das letzte feststehende Erwerbseinkommen heranzuziehen. Wird eine selbständige Erwerbstätigkeit neu aufgenommen, so ist der Berechnung der Teilpension vorläufig ein monatliches Erwerbseinkommen von 726,7 €
+zugrunde zu legen, sofern die Person, die die selbständige Erwerbstätigkeit ausübt, nicht glaubhaft macht, dass im betreffenden Kalenderjahr voraussichtlich kein Einkommen aus der selbständigen Erwerbstätigkeit erzielt werden wird.
 (3) Als Einkommen aus unselbständiger Erwerbstätigkeit gilt das aus dieser Tätigkeit gebührende Entgelt. Bezüge, die für einen größeren Zeitraum als den Kalendermonat gebühren (zB Weihnachts- und Urlaubsgeld, Sonderzahlungen, Belohnungen), zählen nicht zum Einkommen.
 
 ## § 58
@@ -820,10 +811,10 @@ wieder in einen Anspruch auf Vollpension.
 § 58. Jede Erwerbstätigkeit ist der pensionsauszahlenden Stelle binnen 14 Tagen nach ihrer Aufnahme zu melden.
 
 ## § 59
-<!-- {"label":"§ 59","id":"NOR40020662","since":"2001-01-01"} -->
+<!-- {"label":"§ 59","id":"NOR40031446","since":"2002-01-01","amended_by":"BGBl. I Nr. 87/2002"} -->
 
 **Anpassung der Betragsgrenzen**
-§ 59. Die im § 56 genannten Beträge sind mit Wirkung vom 1. Jänner eines jeden Jahres mit dem jeweiligen Anpassungsfaktor nach § 108f ASVG zu vervielfachen.
+§ 59. Die im § 56 Abs. 2 Z 3 angeführten Eurobeträge sind erstmals mit Wirkung ab 1. Jänner 2002 mit dem jeweiligen Anpassungsfaktor nach § 108f ASVG zu vervielfachen.
 
 ## § 60
 <!-- {"label":"§ 60","id":"NOR40020663","since":"2001-01-01"} -->
