@@ -13,7 +13,7 @@ language_status: "official"
 # Bundes-Personalvertretungsgesetz
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR40048686","since":"2003-12-31","amended_by":"BGBl. I Nr. 130/2003"} -->
+<!-- {"label":"§ 1","id":"NOR40053716","since":"2004-07-15","amended_by":"BGBl. I Nr. 76/2004"} -->
 
 ABSCHNITT I
 Personalvertretung bei den Dienststellen des Bundes.
@@ -22,7 +22,8 @@ Geltungsbereich
 (2) Bedienstete im Sinne dieses Bundesgesetzes sind
 - 1. Bundesbeamte des Dienststandes,
 - 2. Personen, die in einem privatrechtlichen Dienstverhältnis zum Bund stehen,
-- 3. Lehrlinge des Bundes.
+- 3. Lehrlinge des Bundes,
+- 4. Landeslehrer an den Akademien nach dem Akademien-Studiengesetz 1999, BGBl. I Nr. 94/1999.
 (3) Dieser Abschnitt ist auf die Richter und auf die Richteramtsanwärter nicht anzuwenden.
 (4) Dienststellen im Sinne dieses Bundesgesetzes sind die Behörden, Ämter und anderen Verwaltungsstellen sowie die Anstalten und Betriebe, die nach ihrem organisatorischen Aufbau eine verwaltungs- oder betriebstechnische Einheit darstellen.
 (5) Zentralstellen im Sinne dieses Bundesgesetzes sind das Bundeskanzleramt und die einzelnen Bundesministerien sowie Dienststellen, die keinem Bundesministerium nachgeordnet sind. Ressorts im Sinne dieses Bundesgesetzes sind die Zentralstellen mit den ihnen nachgeordneten Dienststellen.
@@ -244,7 +245,7 @@ Fachausschüsse
 (2) Im Falle des Abs. 1 lit. a und e ist § 10 anzuwenden.
 
 ## § 13
-<!-- {"label":"§ 13","id":"NOR40054311","since":"2004-05-01","amended_by":"BGBl. I Nr. 76/2004"} -->
+<!-- {"label":"§ 13","id":"NOR40054312","since":"2004-07-15","amended_by":"BGBl. I Nr. 76/2004"} -->
 
 Zentralausschüsse
 § 13. (1) Am Sitz der Zentralstellen sind folgende Zentralausschüsse einzurichten:
@@ -310,7 +311,7 @@ Zentralausschüsse
 - b) anläßlich der Wahl der Dienststellenausschüsse die Leiter jener Dienststellen, bei denen der Dienststellenausschuß errichtet ist, anläßlich der Wahl der Fachausschüsse die Leiter jener Dienststellen, bei denen die Fachausschüsse errichtet sind, und anläßlich der Wahl der Zentralausschüsse die Leiter jener Dienststellen, bei denen die Zentralausschüsse errichtet sind, sowie die ständigen Vertreter dieser Dienststellenleiter, weiters Bedienstete, die als Repräsentanten der Dienstbehörde (des Dienstgebers) gegenüber den Dienststellenangehörigen fungieren (Personalreferenten), alle diese, soweit sie maßgebenden Einfluß auf Personalangelegenheiten haben.
 
 ## § 16
-<!-- {"label":"§ 16","id":"NOR12117578","since":"1999-07-24","amended_by":"BGBl. I Nr. 127/1999"} -->
+<!-- {"label":"§ 16","id":"NOR40053723","since":"2004-07-15","amended_by":"BGBl. I Nr. 76/2004"} -->
 
 Wahlausschüsse
 § 16. (1) Vor jeder Wahl eines Dienststellenausschusses ist bei der Dienststelle ein Dienststellenwahlausschuß zu bilden.
@@ -319,6 +320,7 @@ Wahlausschüsse
 (4) Die Mitglieder des Dienststellenwahlausschusses müssen zum Dienststellenausschuß wählbar sein. Ein Bediensteter darf nur einem Wahlausschuß angehören. Der Dienststellenwahlausschuß hat aus seiner Mitte den Vorsitzenden, dessen Stellvertreter und den (die) Schriftführer zu wählen; die Bestimmung des § 22 Abs. 1 letzte drei Sätze findet sinngemäß Anwendung. Die Tätigkeit des Dienststellenwahlausschusses endet im Zeitpunkte des ersten Zusammentrittes des an seine Stelle tretenden neu bestellten Dienststellenwahlausschusses.
 (5) Jede für die Wahl des Dienststellen(Fach-, Zentral)ausschusses kandidierende Wählergruppe hat das Recht auf Entsendung einer Vertrauensperson (Wahlzeuge) in den Dienststellenwahlausschuß. Die Wahlzeugen müssen zum Dienststellen(Fach-, Zentral)ausschuß wählbar sein. Sie sind berechtigt, an den Sitzungen des Dienststellenwahlausschusses ohne Stimmrecht teilzunehmen.
 (6) Die Namen der Mitglieder der Wahlausschüsse sind öffentlich, jedenfalls aber durch Anschlag an der Amtstafel jener Dienststelle, bei der die Wahl stattfindet, von dem Ausschuß kundzumachen, dem die Bestellung des Wahlausschusses obliegt. § 22 Abs. 2 bis 4 findet mit der Maßgabe sinngemäße Anwendung, daß die erste Sitzung des Dienststellenwahlausschusses von seinem an Lebensjahren ältesten Mitglied, im Falle der Verhinderung oder Säumigkeit dieses Mitgliedes vom jeweils nächstältesten Mitglied, spätestens zwei Wochen nach der Bestellung des Wahlausschusses einzuberufen ist.
+(7) Wenn es aus organisatorischen Gründen erforderlich ist, kann der Dienststellenausschuss für größere Dienststellen, vor allem für solche mit Aussenstellen, in sinngemäßer Anwendung der Abs. 1 bis 6 neben der Dienststellenwahlkommission auch Sprengelwahlkommissionen bestellen. § 23 Abs. 3 ist anzuwenden. Für Bundesbedienstete, die nicht an einer Dienststelle des Bundes verwendet werden und nur für die Wahl des Zentralausschusses wahlberechtigt sind, können Sprengelwahlkommissionen an der Einrichtung, der sie zur dauernden Dienstleistung zugewiesen sind, bestellt werden.
 
 ## § 17
 <!-- {"label":"§ 17","id":"NOR12095284","since":"1967-04-14"} -->
@@ -338,12 +340,12 @@ Wahlausschüsse
 § 19. § 21 ist auf den Dienststellen(Fach-, Zentral)wahlausschuß sinngemäß mit der Maßgabe anzuwenden, daß im Falle des Ruhens oder Erlöschens der Mitgliedschaft zum Wahlausschuß an die Stelle des ausscheidenden Mitgliedes das Ersatzmitglied und, wenn ein solches nicht vorhanden ist, der von der Wählergruppe, die das ausscheidende Mitglied entsandt hat, namhaft zu machende Bedienstete tritt sowie daß das Ruhen oder Erlöschen der Mitgliedschaft zum Dienststellen(Fach-, Zentral)wahlausschuß vom Zentralwahlausschuß auch von Amts wegen festgestellt werden kann. § 26 Abs. 5 ist sinngemäß anzuwenden.
 
 ## § 20
-<!-- {"label":"§ 20","id":"NOR12110694","since":"1995-08-09","amended_by":"BGBl. Nr. 522/1995"} -->
+<!-- {"label":"§ 20","id":"NOR40054314","since":"2004-07-15","amended_by":"BGBl. I Nr. 76/2004"} -->
 
 Durchführung der Wahl der Personalvertreter
-§ 20. (1) Der Tag der Wahl für die vor Ablauf der gesetzlichen Tätigkeitsdauer der Personalvertretungsorgane durchzuführenden Wahlen zu den Dienststellen(Fach- und Zentral)ausschüssen ist von der Gewerkschaft Öffentlicher Dienst festzusetzen und spätestens acht Wochen vor dem in Aussicht genommenen Tag der Wahl im „Amtsblatt zur Wiener Zeitung'' kundzumachen. Die Wahl der Dienststellen(Fach- und Zentral)ausschüsse ist vom Zentralwahlausschuß spätestens sechs Wochen vor dem Wahltermin - im Falle von Neuwahlen gemäß den §§ 24 und 24a unter Bekanntgabe des vom Zentralwahlausschuß festzulegenden Tages der Wahl - auszuschreiben. Die Ausschreibung ist öffentlich, jedenfalls aber durch Anschlag an der Amtstafel jener Dienststellen, deren Personalvertreter gewählt werden, kundzumachen.
+§ 20. (1) Der Tag der Wahl für die vor Ablauf der gesetzlichen Tätigkeitsdauer der Personalvertretungsorgane durchzuführenden Wahlen zu den Dienststellen(Fach- und Zentral)ausschüssen ist von der Gewerkschaft Öffentlicher Dienst festzusetzen und spätestens acht Wochen vor dem in Aussicht genommenen Tag der Wahl im „Amtsblatt zur Wiener Zeitung” kundzumachen. Die Wahl der Dienststellen(Fach- und Zentral)ausschüsse ist vom Zentralwahlausschuß spätestens sechs Wochen vor dem Wahltermin - im Falle von Neuwahlen gemäß den §§ 24 und 24a unter Bekanntgabe des vom Zentralwahlausschuß festzulegenden Tages der Wahl - auszuschreiben. Die Ausschreibung ist öffentlich, jedenfalls aber durch Anschlag an der Amtstafel jener Dienststellen, deren Personalvertreter gewählt werden, kundzumachen.
 (2) Die Dienststellenleiter sind verpflichtet, den Dienststellenwahlausschüssen die zur Durchführung der Wahl erforderlichen Verzeichnisse über ihre Bediensteten rechtzeitig zur Verfügung zu stellen. Die Dienststellenwahlausschüsse haben die Wählerlisten zu verfassen und diese durch mindestens zehn Arbeitstage zur Einsichtnahme durch die Wahlberechtigten in den Dienststellen aufzulegen. Gegen die Wählerlisten können die Wahlberechtigten während der Auflagefrist Einwendungen erheben, über die die Dienststellenwahlausschüsse binnen dreier Arbeitstage zu entscheiden haben. Gegen die Entscheidungen der Dienststellenwahlausschüsse ist das binnen dreier Arbeitstage einzubringende Rechtsmittel der Berufung an den Zentralwahlausschuß zulässig. Die Entscheidung des Zentralwahlausschusses kann durch kein ordentliches Rechtsmittel angefochten werden.
-(3) Die Vorschläge jener Bediensteten, die sich um die Wahl als Personalvertreter bewerben (Wahlvorschläge), müssen spätestens vier Wochen vor dem Wahltage schriftlich beim zuständigen Wahlausschuß eingebracht werden und von mindestens 1% - in diesem Falle aber von mindestens zwei der Wahlberechtigten - oder von mindestens 100 der Wahlberechtigten der Dienststelle, anläßlich der Wahl eines Fachausschusses der im § 11 Abs. 2 genannten Dienststellen und anläßlich der Wahl des Zentralausschusses des Ressortbereiches, für den der Zentralausschuß errichtet ist, unterschrieben sein. Die Wahlvorschläge dürfen nicht mehr Bewerber (Kandidaten) als die dreifache Anzahl der bei der Wahl zu vergebenden Mandate enthalten. Enthält der Wahlvorschlag mehr Kandidaten, so gelten jene, die die dreifache Zahl der zu vergebenden Mandate überschreiten, als nicht angeführt. Der Dienststellen(Fach-, Zentral)wahlausschuß hat über die Zulassung der Wahlvorschläge zur Wahl des Dienststellen(Fach-, Zentral)ausschusses binnen dreier Arbeitstage zu entscheiden. Bei der Erstellung der Wahlvorschläge soll auf eine angemessene Vertretung der Dienstnehmerinnen und Dienstnehmer Bedacht genommen werden.
+(3) Die Vorschläge jener Bediensteten, die sich um die Wahl als Personalvertreter bewerben (Wahlvorschläge), müssen spätestens vier Wochen vor dem Wahltage schriftlich beim zuständigen Wahlausschuß eingebracht werden und von mindestens 1% - in diesem Falle aber von mindestens zwei der Wahlberechtigten - oder von mindestens 100 der Wahlberechtigten der Dienststelle, anläßlich der Wahl eines Fachausschusses der im § 11 Abs. 2 genannten Dienststellen und anläßlich der Wahl des Zentralausschusses des Ressortbereiches, für den der Zentralausschuß errichtet ist, unterschrieben sein. Die Wahlvorschläge dürfen nicht mehr Bewerber (Kandidaten) als die vierfache Anzahl der bei der Wahl zu vergebenden Mandate enthalten. Enthält der Wahlvorschlag mehr Kandidaten, so gelten jene, die die vierfache Zahl der zu vergebenden Mandate überschreiten, als nicht angeführt. Der Dienststellen(Fach-, Zentral)wahlausschuß hat über die Zulassung der Wahlvorschläge zur Wahl des Dienststellen(Fach-, Zentral)ausschusses binnen dreier Arbeitstage zu entscheiden. Bei der Erstellung der Wahlvorschläge soll auf eine angemessene Vertretung der Dienstnehmerinnen und Dienstnehmer Bedacht genommen werden.
 (4) Die Dienststellenwahlausschüsse haben die zugelassenen Wahlvorschläge spätestens ab dem siebenten Tage vor dem Wahltage öffentlich, jedenfalls aber durch Anschlag an der Amtstafel der Dienststelle, kundzumachen. Die Dienststellenwahlausschüsse haben ferner spätestens am siebenten Tage vor dem (ersten) Wahltage Zeit und Ort der Wahl zu bestimmen und kundzumachen sowie die Wahlhandlungen zu leiten.
 (5) Die Bediensteten, deren Wahlvorschlag zugelassen wurde, bilden eine Wählergruppe.
 (6) Jeder Wahlberechtigte hat je eine Stimme für die Wahl des Dienststellen- und des Zentralausschusses. Soweit Fachausschüsse zu wählen sind, hat jeder Wahlberechtigte überdies eine Stimme für den Fachausschuß. Die Wahl hat mittels amtlich aufzulegender Stimmzettel zu erfolgen, wobei für die Wahl des Dienststellen-, Fach- und Zentralausschusses eigene Stimmzettel vorzusehen sind.
@@ -654,8 +656,14 @@ Schlußbestimmungen
 § 44. (1) Mit der Vollziehung dieses Bundesgesetzes ist, soweit im folgenden nichts anderes bestimmt ist, die Bundesregierung betraut.
 (2) Mit der Vollziehung des Abschnittes V ist, soweit sie nicht den Ländern obliegt, der Bundesminister für Bildung, Wissenschaft und Kultur, sofern aber Landeslehrer an land- und forstwirtschaftlichen Berufs- und Fachschulen betroffen sind, der Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft betraut.
 
+## § 44a
+<!-- {"label":"§ 44a","id":"NOR40053725","since":"2004-07-15"} -->
+
+**Gleichbehandlung**
+§ 44a. Die in diesem Bundesgesetz verwendeten personenbezogenen Ausdrücke umfassen Frauen und Männer gleichermaßen.
+
 ## § 45
-<!-- {"label":"§ 45","id":"NOR40048695","since":"2003-12-31","amended_by":"BGBl. I Nr. 130/2003"} -->
+<!-- {"label":"§ 45","id":"NOR40053726","since":"2004-07-15","amended_by":"BGBl. I Nr. 76/2004"} -->
 
 **Inkrafttreten**
 § 45. (1) § 1 Abs. 2 und § 11 Abs. 1 Z 15 und 16 in der Fassung des Bundesgesetzes BGBl. Nr. 16/1994 treten mit 1. Jänner 1994 in Kraft.
@@ -695,6 +703,14 @@ Der nach § 11 Abs. 1 Z 4 lit. b in der bisherigen Fassung eingerichtete Fachaus
 - 2. § 25 Abs. 4 und § 29 Abs. 2 lit. a mit 1. November 2004,
 - 3. § 11 Abs. 1 Z 1, 6, 8 und 10 bis 14, § 13 Abs. 1 Z 3 und 5 bis 7 sowie § 20 Abs. 7 mit Ablauf der gesetzlichen Tätigkeitsdauer der im Zeitpunkt der Kundmachung dieses Gesetzes bestehenden Organe der Personalvertretung; auf die Vorbereitung und Durchführung der Wahl für die nächste gesetzliche Tätigkeitsperiode sind diese Bestimmungen anzuwenden.
 - 4. Die Aufhebung des Abschnittes IIa sowie des Art. XI des Bundesgesetzes BGBl. Nr. 148/1988 mit 1. Jänner 2004.
+(24) § 11 Abs. 1 Z 7 und die Aufhebung des § 13 Abs. 1 Z 4 in der Fassung des Bundesgesetzes BGBl. I Nr. 76/2004 treten mit 1. Mai 2004 in Kraft. Die in diesem Zeitpunkt bestehenden Organe der Personalvertretung für die Bediensteten der Finanzverwaltung haben ihre Tätigkeit bis zum Ablauf der gesetzlichen Tätigkeitsdauer der Personalvertretungsorgane nach diesem Bundesgesetz weiterhin auszuüben. Ihre Rechte und Pflichten bestimmen sich nach diesem Bundesgesetz. § 1 Abs. 2 Z 4, § 11 Abs. 1, § 13 Abs. 1 Z 3 lit. d und f, § 16 Abs. 7, § 20 Abs. 3 zweiter und dritter Satz und § 44a samt Überschrift in der Fassung des Bundesgesetzes BGBl. I Nr. 76/2004 ist erstmals auf die Vorbereitung und Durchführung der Wahl für die nächste gesetzliche Tätigkeitsperiode anzuwenden.
+(25) § 29 Abs. 2 lit. a in der Fassung des Bundesgesetzes BGBl. I Nr. 130/2003 tritt mit 1. Mai 2004 in Kraft.
+
+## § 46
+<!-- {"label":"§ 46","id":"NOR40053727","since":"2004-07-15","amended_by":"BGBl. I Nr. 76/2004"} -->
+
+**Verweisungen auf andere Bundesgesetze**
+§ 46. Soweit in diesem Bundesgesetz auf andere Bundesgesetze verwiesen wird und nicht ausdrücklich anderes bestimmt ist, sind diese Bundesgesetze in der jeweils geltenden Fassung anzuwenden.
 
 ## Art. 3
 <!-- {"label":"Art. 3","id":"NOR12161231","since":"1971-08-06"} -->
