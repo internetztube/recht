@@ -193,13 +193,13 @@ Qualifikationsnachweise - außerhalb des EWR
 - 2. die im Nostrifikationsbescheid vorgeschriebenen Bedingungen erfüllt sind.
 
 ## § 14
-<!-- {"label":"§ 14","id":"NOR12137387","since":"1994-04-29"} -->
+<!-- {"label":"§ 14","id":"NOR12137629","since":"1995-01-01"} -->
 
 Nostrifikation
-§ 14. (1) Personen, die einen ordentlichen Wohnsitz in Österreich haben oder die sich nachweislich um eine Anstellung in Österreich bewerben, für die die Nostrifikation eine der Voraussetzungen ist, und an einer staatlich anerkannten ausländischen Ausbildungseinrichtung eine Hebammenausbildung absolviert haben, sind berechtigt, die Anerkennung dieser außerhalb Österreichs erworbenen Urkunden über eine mit Erfolg abgeschlossene Hebammenausbildung, ausgenommen Sonderausbildungen, beim Bundesminister für Gesundheit, Sport und Konsumentenschutz zu beantragen.
+§ 14. (1) Personen, die einen Hauptwohnsitz in Österreich haben oder die sich nachweislich um eine Anstellung in Österreich bewerben, für die die Nostrifikation eine der Voraussetzungen ist, und an einer staatlich anerkannten ausländischen Ausbildungseinrichtung eine Hebammenausbildung absolviert haben, sind berechtigt, die Anerkennung dieser außerhalb Österreichs erworbenen Urkunden über eine mit Erfolg abgeschlossene Hebammenausbildung, ausgenommen Sonderausbildungen, beim Bundesminister für Gesundheit, Sport und Konsumentenschutz zu beantragen.
 (2) Die Antragstellerin/der Antragsteller hat folgende Nachweise vorzulegen:
 - 1. den Reisepaß,
-- 2. den Nachweis des ordentlichen Wohnsitzes in Österreich oder den Nachweis über eine Bewerbung für eine Anstellung in Österreich,
+- 2. den Nachweis des Hauptwohnsitzes in Österreich oder den Nachweis über eine Bewerbung für eine Anstellung in Österreich,
 - 3. den Nachweis über eine vergleichbare Qualität der im Ausland absolvierten Ausbildung,
 - 4. den Nachweis über die an der ausländischen Ausbildungseinrichtung besuchten Lehrveranstaltungen, abgelegten Prüfungen, einschließlich der Prüfungsarbeiten und einer allfälligen Diplomarbeit und
 - 5. die Urkunde, die als Nachweis des ordnungsgemäßen Ausbildungsabschlusses ausgestellt wurde und die zur Berufsausübung in dem Staat, in dem sie erworben wurde, berechtigt.
@@ -219,16 +219,16 @@ Ergänzungsausbildung und -prüfung
 (3) Die erfolgreiche Absolvierung der theoretischen und/oder praktischen Ausbildung ist vom Landeshauptmann im Nostrifikationsbescheid einzutragen. Die Berechtigung zur Ausübung des Hebammenberufes entsteht erst mit Eintragung.
 
 ## § 16
-<!-- {"label":"§ 16","id":"NOR12137389","since":"1994-04-29"} -->
+<!-- {"label":"§ 16","id":"NOR12137630","since":"1995-01-01","amended_by":"BGBl. Nr. 505/1994"} -->
 
-Hebammenausweis
+**Hebammenausweis**
 § 16. (1) Personen, die gemäß § 10 zur Ausübung des Hebammenberufes berechtigt sind, ist auf Antrag von der Landesgeschäftsstelle des Österreichischen Hebammengremiums jenes Bundeslandes, in dem der Beruf ausgeübt wird oder werden soll, ein mit einem Lichtbild versehener Hebammenausweis auszustellen.
 (2) Der Ausweis hat zu enthalten:
 - 1. die Berufsbezeichnung gemäß § 1,
 - 2. den Vor- und Familiennamen sowie den Geburtsnamen,
 - 3. Datum und Ort der Geburt,
 - 4. die Staatsangehörigkeit und
-- 5. den ordentlichen Wohnsitz.
+- 5. den Hauptwohnsitz.
 (3) Der Bundesminister für Gesundheit, Sport und Konsumentenschutz hat nähere Bestimmungen über Form und Inhalt der Hebammenausweise durch Verordnung festzulegen.
 
 ## § 17
