@@ -2138,15 +2138,15 @@ Abgeltung für die Vorbereitung auf die mündliche Prüfung im
 Rahmen einer Reifeprüfung, Reife- und Diplomprüfung,
 Diplomprüfung und Abschlußprüfung
 § 63b. (1) Für die Vorbereitung von Prüfungskandidaten auf die mündliche Prüfung im Rahmen einer Reifeprüfung, Reife- und Diplomprüfung, Diplomprüfung und Abschlußprüfung nach der Klausurprüfung gebührt
-- 1. Lehrern der Verwendungsgruppe L 1 eine Abgeltung von 2 768 S und
-- 2. Lehrern der Verwendungsgruppen L 2 eine Abgeltung von 2 414 S
+- 1. Lehrern der Verwendungsgruppen L PA und L 1 eine Abgeltung von 2 768 S und
+- 2. Lehrern der übrigen Verwendungsgruppen eine Abgeltung von 2 414 S
 für jede Monatswochenstunde je Klasse im Höchstausmaß der vor der Klausurprüfung für ihn an dieser Klasse vorgesehenen einschlägigen Unterrichtsstunden. Im Fall einer Unterschreitung des Ausmaßes einer Monatswochenstunde gebührt die Abgeltung im aliquoten Ausmaß entsprechend dem Anteil der tatsächlichen zeitlichen Betreuung.
 (2) War in dem für die Zulassung zur Prüfung maßgebenden Jahrgang der betreffende Unterrichtsgegenstand nicht stundenplanmäßig zu unterrichten, ist bei der Anwendung des Abs. 1 von der Zahl der Monatswochenstunden auszugehen, die für diesen Gegenstand stundenplanmäßig in jenem Jahrgang vorgesehen waren, in dem dieser Gegenstand zuletzt unterrichtet worden ist.
 (3) Sind für die gemäß Abs. 1 für eine Klasse vorgesehene Prüfung mehrere Prüfungstermine vorgesehen, gebührt die Abgeltung nach Abs. 1 ausschließlich für einen Prüfungstermin.
 (4) Hatte der Lehrer in einem bestimmten Unterrichtsgegenstand eine Gruppe von Schülern verschiedener Klassen stundenplanmäßig gemeinsam zu unterrichten, zählt diese Gruppe für den Lehrer bei der Anwendung der Abs. 1 bis 3 als eine einzelne Klasse.
 (5) Die Abgeltung nach Abs. 1 erhöht sich
-- 1. für Lehrer der Verwendungsgruppe L 1 um 356 S und
-- 2. für Lehrer der Verwendungsgruppen L 2 um 310 S für jeden vorzubereitenden Kandidaten. Abs. 1 letzter Satz ist anzuwenden.
+- 1. für Lehrer der Verwendungsgruppen L PA und L 1 um 356 S und
+- 2. für Lehrer der übrigen Verwendungsgruppen um 310 S für jeden vorzubereitenden Kandidaten. Abs. 1 letzter Satz ist anzuwenden.
 
 ## § 64
 <!-- {"label":"§ 64","id":"NOR12117410","since":"1999-09-01","amended_by":"BGBl. I Nr. 127/1999"} -->
@@ -3487,7 +3487,10 @@ Außerdienststellung
 Vereinfachungen
 § 113e. (1) Werden Organisationsänderungen durchgeführt, die eine Straffung der Organisation zum Ziel haben und durch die
 - 1. mindestens eine Dienststelle aufgelöst wird oder
-- 2. in einer Dienststelle oder in einem mehrere Dienststellen umfassenden Bereich eines Ressorts die Zahl der Organisationseinheiten verringert wird, wenn davon mindestens 20% der Gesamtzahl der Arbeitsplätze dieser Dienststelle(n) betroffen sind,
+- 2. in einer Dienststelle oder in einem mehrere Dienststellen umfassenden Bereich eines Ressorts die Zahl der Organisationseinheiten verringert wird, wenn davon mindestens
+  - a) 20% der Gesamtzahl der Arbeitsplätze oder
+  - b) 50 Bedienstete
+dieser Dienststelle(n) betroffen sind,
 gebührt dem Beamten, der ausschließlich aus diesem Grund mit einem niedriger bewerteten Arbeitsplatz als bisher betraut wird, die Funktionszulage (das Fixgehalt) in dem Ausmaß weiter, in dem es gebühren würde, wenn der Beamte nach wie vor mit dem bisherigen Arbeitsplatz betraut wäre.
 (2) Der Anspruch auf den Fortbezug nach Abs. 1 endet spätestens nach drei Jahren. Er endet vorzeitig, wenn
 - 1. der Beamte in dieselbe Funktionsgruppe eingestuft wird wie jene, der die Funktion zugeordnet war, aus der er gemäß Abs. 1 abberufen worden ist, oder in eine höhere Funktionsgruppe eingestuft wird oder
@@ -5139,6 +5142,12 @@ bewirken, daß auf sie statt der Abs. 1 bis 4 die Besoldungsregelung des § 71 a
 Automationsunterstützte Datenverarbeitung
 § 171. (1) Im Sinne des § 280 BDG 1979 ist der Bundesminister für öffentliche Leistung und Sport ermächtigt, soweit dies zur Wahrnehmung der ihm in Vollziehung dieses Bundesgesetzes übertragenen Mitwirkungsbefugnisse eine wesentliche Voraussetzung bildet, in die von § 280 Abs. 1 BDG 1979 erfaßten Personaldatensysteme direkt Einsicht zu nehmen. Die Einsichtnahme ist nur in jenen Bereichen zulässig, in denen dem Bundesminister für öffentliche Leistung und Sport ein Mitwirkungsrecht zukommt.
 (2) Der Bundesminister für öffentliche Leistung und Sport ist weiters ermächtigt, Daten aus den von § 280 Abs. 1 BDG 1979 erfaßten Personaldatensystemen für statistische Auswertungen zu verwenden, soweit dies zur Wahrnehmung der ihm gesetzlich übertragenen Aufgaben im Bereich der allgemeinen Personalangelegenheiten öffentlich Bediensteter und der finanziellen Angelegenheiten des Dienstverhältnisses öffentlich Bediensteter eine wesentliche Voraussetzung bildet.
+
+## § 171a
+<!-- {"label":"§ 171a","id":"NOR40020335","since":"2001-01-01","amended_by":"BGBl. I Nr. 87/2001"} -->
+
+Ausgleichstaxe nach dem Behinderteneinstellungsgesetz
+§ 171a. Die dem Dienstgeber Republik Österreich zentral zu verrechnende Ausgleichstaxe nach § 9 des Behinderteneinstellungsgesetzes, BGBl. Nr. 22/1970, ist vom Bundesminister für öffentliche Leistung und Sport nach dem Verursacherprinzip je Kalenderjahr im Nachhinein den einzelnen Bundesministerien weiterzuverrechnen.
 
 ## § 172
 <!-- {"label":"§ 172","id":"NOR12117449","since":"1999-09-01","amended_by":"BGBl. I Nr. 127/1999"} -->
