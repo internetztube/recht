@@ -658,6 +658,35 @@ Ausstattungszuschuss
   - b) wenn diese Eingliederung nicht zumutbar ist, durch die Fortsetzung der fremdsprachigen Schulausbildung dieser Kinder
 entstanden sind, deren Ursache zwingend in der früheren Verwendung im Ausland liegt und die der Beamte nicht selbst zu vertreten hat.
 
+## § 21g
+<!-- {"label":"§ 21g","id":"NOR40066719","since":"2005-01-01","amended_by":"BGBl. I Nr. 80/2005"} -->
+
+Gemeinsame Bestimmungen zu den §§ 21a bis 21f
+§ 21g. (1) Der Anspruch auf Zulagen und Zuschüsse gemäß den §§ 21a bis 21e kann immer nur für Zeiträume bestehen, für die auch ein Anspruch auf Gehalt besteht.
+(2) Die Zuschläge gemäß § 21a Z 7 und 8 sowie die Zuschüsse gemäß den §§ 21c bis 21f gebühren nur auf Antrag des Beamten.
+(3) Die Zulagen und Zuschüsse gemäß den §§ 21a bis 21f gelten als Aufwandsentschädigung. Die Bundesregierung kann die anspruchsbegründenden Umstände und die Bemessung durch Verordnung näher regeln. Die Bemessung im Einzelfall obliegt dem zuständigen Bundesminister im Einvernehmen mit dem Bundeskanzler.
+(4) Festzusetzen sind
+- 1. die Auslandsverwendungszulage und die Zuschüsse gemäß § 21d Z 2 bis 4 und § 21e in Pauschalbeträgen,
+- 2. die Kaufkraftausgleichszulage in einem Hundertsatz des Monatsbezuges, der Sonderzahlung und der Auslandsverwendungszulage und
+- 3. die Zuschüsse gemäß § 21c, § 21d Z 1 und § 21f im jeweils zu bemessenden Betrag.
+(5) Die Auslandsverwendungszulage und die Kaufkraftausgleichszulage sind mit dem jeweiligen Monatsbezug im Voraus auszuzahlen. Abrechnungszeitraum für die Zuschüsse gemäß den §§ 21c, 21d und 21f ist der Kalendermonat, in dem die besonderen Kosten entstanden sind.
+(6) Der Anspruch auf die Zulagen und Zuschüsse gemäß den §§ 21a bis 21f wird durch einen Urlaub, während dessen der Beamte den Anspruch auf Monatsbezüge behält, oder eine Dienstverhinderung auf Grund eines Dienstunfalles nicht berührt. Ist der Beamte aus einem anderen Grund länger als einen Monat vom Dienst abwesend und
+- 1. hält er sich am ausländischen Dienst- und Wohnort auf, ruht der Funktionszuschlag gemäß § 21a Z 2, oder
+- 2. hält er sich nicht am ausländischen Dienst- und Wohnort auf, ruhen die Auslandsverwendungszulage und die Kaufkraftausgleichszulage;
+das Ruhen tritt mit dem auf den Ablauf dieser Frist folgenden Tag ein und wirkt bis zum letzten Tag der Abwesenheit vom Dienst.
+(7) Der Anspruch auf die Zuschläge gemäß § 21a Z 7 und 8 wird nicht berührt, solange außerordentliche Ereignisse im Aufenthaltsland es erfordern, dass Familienangehörige des Beamten den Dienst- und Wohnort des Beamten verlassen. Ist der Familienangehörige aus einem anderen Grund innerhalb eines Kalenderjahres mehr als 91 Kalendertage vom Dienst- und Wohnort des Beamten abwesend, ruht während des verbleibenden Kalenderjahres der jeweilige Zuschlag gemäß § 21a Z 7 oder 8 ab dem 92. Tag bis zum letzten Tag der Abwesenheit.
+(8) Neu zu bemessen sind
+- 1. die Auslandsverwendungszulage mit dem Tag einer wesentlichen Änderung des ihrer Bemessung zugrunde liegenden Sachverhaltes und
+- 2. die Kaufkraftausgleichszulage
+  - a) mit dem auf eine Änderung des Hundertsatzes nach Abs. 4 Z 2 folgenden Monatsersten oder, wenn die Änderung mit einem Monatsersten erfolgt, mit diesem Tag oder
+  - b) mit dem Tag einer sonstigen wesentlichen Änderung des ihrer Bemessung zugrunde liegenden Sachverhaltes.
+(9) Die Auslandsverwendungszulage und die in monatlichen Pauschalbeträgen festgesetzten Zuschüsse gebühren dem Beamten jeweils in jenem Ausmaß, das seinem Beschäftigungsausmaß entspricht.
+(10) Sind die Voraussetzungen für den Anspruch auf die Auslandsverwendungszulage, die Kaufkraftausgleichszulage und die in monatlichen Pauschalbeträgen festgesetzten Zuschüsse nicht für den Zeitraum eines vollen Kalendermonates gegeben, ist für jeden Kalendertag, an dem kein Anspruch besteht, der verhältnismäßige Teil des jeweiligen Monatsbetrages abzuziehen. Ändert sich im Laufe des Monates die Höhe dieser Zulagen und Zuschüsse, entfällt auf jeden Kalendertag der verhältnismäßige Teil des jeweils entsprechenden Monatsbetrages. Bereits ausgezahlte, nicht gebührende Beträge sind hereinzubringen.
+(11) Fließen dem Ehegatten des Beamten selbst Zuwendungen gemäß § 21 oder gleichartige Zuwendungen von dritter Seite zu, sind diese nach ihrem inhaltlichen Zweck auf die jeweils entsprechenden Zuschläge gemäß § 21a Z 7 und 8 sowie Zuschüsse gemäß den §§ 21c bis 21f anzurechnen. Auf den Kinderzuschuss gemäß § 21d Z 2 für ein Stiefkind sind Unterhaltsansprüche des Stiefkindes gegen Dritte anzurechnen.
+(12) Der Beamte hat seiner Dienstbehörde alle Tatsachen zu melden, die für die Änderung, das Ruhen oder die Einstellung der Zuschläge gemäß § 21a Z 7 und 8 sowie der Zuschüsse gemäß den §§ 21c bis 21f von Bedeutung sind. Die Meldung ist zu erstatten:
+- 1. binnen einem Monat nach dem Eintritt der Tatsache oder
+- 2. wenn der Beamte nachweist, dass er von dieser Tatsache erst später Kenntnis erlangt hat, binnen einem Monat nach Kenntnis.
+
 ## § 21h
 <!-- {"label":"§ 21h","id":"NOR40060320","since":"2005-01-01","amended_by":"BGBl. I Nr. 176/2004"} -->
 
@@ -670,11 +699,59 @@ Besondere Auszahlungsbestimmungen
 <!-- {"label":"§ 22","id":"NOR40066720","since":"2005-01-01","amended_by":"BGBl. I Nr. 80/2005"} -->
 
 Pensionsbeitrag
-§ 22. (1) Der Beamte, der Anwartschaft auf Pensionsversorgung hat und auf den Abschnitt XIV nicht anzuwenden ist, hat, soweit gesetzlich nicht anderes bestimmt ist, für jeden Kalendermonat seiner ruhegenussfähigen Bundesdienstzeit im voraus einen monatlichen Pensionsbeitrag zu entrichten.
-(2) Der Pensionsbeitrag beträgt 12,55% der Bemessungsgrundlage. Diese besteht aus
-- 1. dem Gehalt und
-- 2. den als ruhegenussfähig erklärten Zulagen,
-die der besoldungsrechtlichen Stellung des Beamten entsprechen. Den Pensionsbeitrag in der im ersten Satz angeführten Höhe hat der Beamte auch von den Teilen der Sonderzahlung zu entrichten, die den unter Z 1 und 2 genannten Geldleistungen entsprechen.
+§ 22. (1) Der Beamte, der Anwartschaft auf Pensionsversorgung hat und auf den Abschnitt XIV des Pensionsgesetzes 1965 nicht anzuwenden ist, hat, soweit gesetzlich nicht anderes bestimmt ist, für jeden Kalendermonat seiner ruhegenussfähigen Bundesdienstzeit im voraus einen monatlichen Pensionsbeitrag zu entrichten.
+(1a) Der Pensionsbeitrag beträgt für Beamte der in der folgenden Tabelle angeführten Geburtsjahrgänge den sich aus der folgenden Tabelle ergebenden Prozentsatz der Bemessungsgrundlage:
+anstelle des für sie im anstelle des für sie im
+Jahr 2004 für den Jahr 2004 für den
+Monatsbezug maßgeblichen Monatsbezug maßgeblichen
+Beitragssatzes von 12,55% Beitragssatzes von 11,05%
+Der für für für für
+Beitragssatz Bezugsteile Bezugsteile Bezugsteile Bezugsteile
+beträgt für bis zur über der bis zur über der
+Beamte der monatlichen monatlichen monatlichen monatlichen
+Geburtsjahr- Höchstbei- Höchstbei- Höchstbei- Höchstbei-
+gänge tragsgrund- tragsgrund- tragsgrund- tragsgrund-
+lage nach lage nach lage nach lage nach
+§ 45 ASVG § 45 ASVG § 45 ASVG § 45 ASVG
+ab 1986 - - 10,25% 0,00%
+1985 - - 10,25% 0,00%
+1984 - - 10,25% 0,00%
+1983 - - 10,32% 0,98%
+1982 - - 10,34% 1,23%
+1981 - - 10,36% 1,47%
+1980 - - 10,37% 1,72%
+1979 - - 10,39% 1,96%
+1978 - - 10,41% 2,21%
+1977 - - 10,43% 2,46%
+1976 - - 10,45% 2,70%
+1975 - - 10,68% 5,90%
+1974 - - 10,69% 6,12%
+1973 - - 10,71% 6,35%
+1972 - - 10,73% 6,57%
+1971 - - 10,74% 6,79%
+1970 - - 10,76% 7,01%
+1969 - - 10,77% 7,23%
+1968 - - 10,79% 7,45%
+1967 - - 10,81% 7,67%
+1966 - - 10,82% 7,89%
+1965 - - 10,84% 8,11%
+1964 - - 10,85% 8,33%
+1963 - - 10,87% 8,56%
+1962 - - 10,89% 8,78%
+1961 - - 10,90% 9,00%
+1960 - - 10,92% 9,22%
+1959 12,21% 10,72% 10,93% 9,44%
+1958 12,26% 10,79% 10,95% 9,66%
+1957 12,31% 11,22% 10,97% 9,88%
+1956 12,35% 11,47% 10,98% 10,10%
+1955 12,40% 11,73% 11,00% 10,32%
+Als monatliche Höchstbeitragsgrundlage nach § 45 ASVG gilt jeweils das Dreißigfache der täglichen Höchstbeitragsgrundlage nach § 45 Abs. 1 ASVG.
+(2) Die Bemessungsgrundlage besteht aus
+  - 1. a) dem Gehalt und
+  - b) den als ruhegenussfähig erklärten Zulagen,
+die der besoldungsrechtlichen Stellung des Beamten entsprechen, sowie aus
+- 2. den dem Beamten gebührenden anspruchsbegründenden Nebengebühren im Sinne des § 59 Abs. 1 des Pensionsgesetzes 1965.
+(2a) Den Pensionsbeitrag in der im Abs. 1a angeführten Höhe hat der Beamte auch von den Teilen der Sonderzahlung zu entrichten, die den unter Abs. 2 Z 1 genannten Geldleistungen entsprechen. Beträgt die Sonderzahlung höchstens die Hälfte der jeweiligen monatlichen Höchstbeitragsgrundlage nach § 45 ASVG, so gilt für die gesamte Sonderzahlung der für Bezugsteile bis zur monatlichen Höchstbeitragsgrundlage vorgesehene Beitragssatz. Ist die Sonderzahlung höher als die halbe monatliche Höchstbeitragsgrundlage nach § 45 ASVG, so gilt für den Teil der Sonderzahlung bis zur Hälfte der monatlichen Höchstbeitragsgrundlage der für Bezugsteile bis zur monatlichen Höchstbeitragsgrundlage vorgesehene Beitragssatz, für den Rest der Sonderzahlung der für Bezugsteile über der monatlichen Höchstbeitragsgrundlage vorgesehene Beitragssatz.
 (3) Für Zeiträume, in denen
 - 1. die Wochendienstzeit des Beamten nach den §§ 50a oder 50b BDG 1979 herabgesetzt ist oder
 - 2. der Beamte eine Teilzeitbeschäftigung nach den §§ 15h und 15i MSchG oder nach den §§ 8 oder 8a VKG in Anspruch nimmt,
@@ -702,6 +779,10 @@ keinen Anspruch auf Bezüge hat, ist kein Pensionsbeitrag zu leisten.
 (12) Während der Rahmenzeit nach § 213a oder § 213b BDG 1979 umfaßt die Bemessungsgrundlage die in Abs. 2 Z 1 und 2 angeführten Geldleistungen in derjenigen Höhe, wie sie sich aus § 12g Abs. 1 und 2 ergibt.
 (13) Die Zeit der Außerdienststellung gemäß Art. 147 Abs. 2 vierter Satz B-VG ist für Rechte, die von der Dauer des Dienstverhältnisses abhängen, nur dann zu berücksichtigen, wenn der Beamte dies innerhalb des ersten Jahres der Außerdienststellung beantragt. In diesem Fall hat er Pensionsbeiträge von den durch die Außerdienststellung entfallenden Monatsbezügen und Sonderzahlungen zu entrichten.
 (14) Sofern bundesgesetzlich nicht anderes angeordnet ist, ist von ausgegliederten Einrichtungen während einer für zeitabhängige Rechte anrechenbaren Dienstfreistellung (Karenzurlaub, Außerdienststellung) ein bundesgesetzlich vorgesehener Beitrag zur Deckung des Pensionsaufwandes in der jeweils vorgesehenen Höhe weiterhin an den Bund zu leisten.
+(15) Auf vor dem 1. Jänner 1955 geborene Beamte sind
+- 1. § 22 dieses Bundesgesetzes in der am 31. Dezember 2004 geltenden Fassung und
+- 2. die §§ 60 und 91 Abs. 11 und 12 des Pensionsgesetzes 1965 (PG 1965), BGBl. Nr. 340, jeweils in der am 31. Dezember 2004 geltenden Fassung,
+weiter anzuwenden. Dies gilt auch für Verweise auf die in Z 1 und 2 angeführten Bestimmungen.
 
 ## § 23
 <!-- {"label":"§ 23","id":"NOR40034589","since":"2003-01-01","amended_by":"BGBl. I Nr. 119/2002"} -->
