@@ -125,8 +125,8 @@ in begründeten Ausnahmefällen absehen.
 ## § 3a
 <!-- {"label":"§ 3a","id":"NOR40033160","since":"2002-07-01","amended_by":"BGBl. I Nr. 100/2002"} -->
 
-Übernahme aus einem anderen Bundesdienstverhältnis
-§ 3a. Wird ein Bediensteter aus einem Bundesdienstverhältnis, auf das die Bestimmungen dieses Bundesgesetzes nicht anzuwenden waren, in ein Dienstverhältnis übernommen, das in den Anwendungsbereich dieses Bundesgesetzes fällt, so ist er vom Zeitpunkt der Übernahme an so zu behandeln, als ob er schon während der Zeit des früheren Dienstverhältnisses Vertragsbediensteter nach diesem Bundesgesetz gewesen wäre. Auf die Berücksichtigung dieser Zeit für die Bemessung der Abfertigung im nachfolgenden Dienstverhältnis ist jedoch § 35 Abs. 5 Z 3 anzuwenden.
+**Übernahme aus einem anderen Bundesdienstverhältnis**
+§ 3a. Wird ein Bediensteter aus einem Bundesdienstverhältnis, auf das die Bestimmungen dieses Bundesgesetzes nicht anzuwenden waren, in ein Dienstverhältnis übernommen, das in den Anwendungsbereich dieses Bundesgesetzes fällt, so ist er vom Zeitpunkt der Übernahme an so zu behandeln, als ob er schon während der Zeit des früheren Dienstverhältnisses Vertragsbediensteter nach diesem Bundesgesetz gewesen wäre.
 
 ## § 3b
 <!-- {"label":"§ 3b","id":"NOR12117463","since":"1999-01-01","amended_by":"BGBl. I Nr. 127/1999"} -->
@@ -1012,66 +1012,23 @@ Sie hat, wenn sie nach Wochen bemessen ist, mit dem Ablauf einer Woche, wenn sie
 ## § 35
 <!-- {"label":"§ 35","id":"NOR40033161","since":"2002-07-01","amended_by":"BGBl. I Nr. 100/2002"} -->
 
-Abfertigung
-§ 35. (1) Dem Vertragsbediensteten gebührt beim Enden des Dienstverhältnisses nach Maßgabe der folgenden Bestimmungen eine Abfertigung.
-(2) Der Anspruch auf Abfertigung besteht nicht,
-- 1. wenn das Dienstverhältnis auf bestimmte Zeit eingegangen wurde (§ 4 Abs. 3) und durch Zeitablauf geendet hat, es sei denn, daß es sich um ein Dienstverhältnis zu Vertretungszwecken handelt;
-- 2. wenn das Dienstverhältnis vom Dienstgeber nach § 32 Abs. 2 Z 1, 3 oder 6 gekündigt wurde;
-- 3. wenn das Dienstverhältnis vom Dienstnehmer gekündigt wurde;
-- 4. wenn den Dienstnehmer ein Verschulden an der Entlassung (§ 34 Abs. 2) trifft;
-- 5. wenn der Dienstnehmer gemäß § 34 Abs. 3 oder 4 entlassen wurde;
-- 6. wenn der Dienstnehmer ohne wichtigen Grund vorzeitig austritt (§ 34 Abs. 5);
-- 7. wenn das Dienstverhältnis einverständlich aufgelöst wird und keine Vereinbarung über die Abfertigung zustande kommt;
-- 8. wenn das Dienstverhältnis gemäß § 30 Abs. 1 Z 3,4 oder 7 endet.
-(3) Abweichend vom Abs. 2 gebührt dem Vertragsbediensteten eine Abfertigung, wenn er
-- 1. verheiratet ist und das Dienstverhältnis innerhalb von sechs Monaten nach seiner Eheschließung oder
-- 2. innerhalb von sechs Monaten nach der
-  - a) Geburt eines eigenen Kindes oder
-  - b) Annahme eines von ihm allein oder gemeinsam mit seinem Ehegatten an Kindes Statt angenommenen Kindes, das das zweite Lebensjahr noch nicht vollendet hat, oder
-  - c) Übernahme eines Kindes in unentgeltliche Pflege (§ 15c Abs. 1 Z 2 MSchG oder § 5 Abs. 1 Z 2 VKG), das das zweite Lebensjahr noch nicht vollendet hat, wenn das Kind im Zeitpunkt des Ausscheidens noch lebt, oder
-- 3. spätestens drei Monate vor Ablauf einer Karenz nach dem MSchG oder dem VKG oder
-- 4. während einer Teilzeitbeschäftigung nach den §§ 15h und 15i MSchG oder nach den §§ 8 oder 8a VKG
-das Dienstverhältnis kündigt.
-(3a) Aus dem Anlaß seiner Eheschließung kann nur einer der beiden Ehegatten - und auch das nur einmal - die Abfertigung in Anspruch nehmen. Die Abfertigung nach Abs. 3 Z 2 bis 4 kann für ein und dasselbe Kind nur einmal in Anspruch genommen werden. Stehen beide Ehepartner oder beide Elternteile (Adoptivelternteile, Pflegeelternteile) in einem Dienstverhältnis zu einer inländischen Gebietskörperschaft und hätten beide Anspruch auf Abfertigung aus Anlaß derselben Eheschließung oder wegen desselben Kindes, so geht der früher entstandene Anspruch dem später entstandenen vor. Bei gleichzeitigem Entstehen der Ansprüche geht im Falle des Abs. 3 Z 1 der Anspruch des älteren Ehegatten, in den Fällen des Abs. 3 Z 2 bis 4 der Anspruch der Mutter (Adoptivmutter, Pflegemutter) vor. Der Anspruch nach Abs. 3 gebührt nicht, wenn im Zeitpunkt des Ausscheidens ein weiteres Dienstverhältnis zu einer inländischen Gebietskörperschaft besteht.
-(3b) Abweichend vom Abs. 2 gebührt eine Abfertigung einem Vertragsbediensteten auch dann, wenn das Dienstverhältnis
-- 1. mindestens zehn Jahre ununterbrochen gedauert hat und
-  - a) bei Männern nach der Vollendung des 65. Lebensjahres, bei Frauen nach der Vollendung des 60. Lebensjahres oder
-  - b) wegen der Inanspruchnahme der vorzeitigen Alterspension bei langer Versicherungsdauer aus einer gesetzlichen Pensionsversicherung oder
-- 2. wegen Inanspruchnahme
-  - a) einer Pension aus einem Versicherungsfall der geminderten Arbeitsfähigkeit aus einer gesetzlichen Pensionsversicherung oder
-  - b) einer vorzeitigen Alterspension wegen geminderter Arbeitsfähigkeit aus einer gesetzlichen Pensionsversicherung
-durch den Vertragsbediensteten gekündigt wird.
-(3c) Abweichend vom Abs. 2 gebührt einem Vertragsbediensteten eine Abfertigung auch dann, wenn das Dienstverhältnis mindestens zehn Jahre ununterbrochen gedauert hat und er wegen Inanspruchnahme einer Gleitpension aus einer gesetzlichen Pensionsversicherung das Dienstverhältnis
-- 1. kündigt oder
-- 2. mit einem im § 253c Abs. 2 ASVG genannten verminderten Arbeitszeitausmaß fortsetzt.
-Der Anspruch auf Abfertigung gemäß Z 2 entsteht mit dem Zeitpunkt der Herabsetzung der Arbeitszeit.
-(3d) Hat der Vertragsbedienstete eine Abfertigung gemäß Abs. 3c erhalten, sind die bis zum Zeitpunkt des Wirksamwerdens der Gleitpension zurückgelegten Dienstzeiten für einen weiteren Abfertigungsanspruch nicht zu berücksichtigen.
-(3e) Hat eine Abfertigung gemäß Abs. 3c das nach Abs. 4 mögliche Höchstausmaß erreicht, so entsteht ab dem Zeitpunkt des Wirksamwerdens der Gleitpension kein weiterer Abfertigungsanspruch. In allen übrigen Fällen entsteht ein weiterer Abfertigungsanspruch nur insoweit, als
-- 1. die Anzahl der der Abfertigung zugrundegelegten Monatsentgelte (samt allfälligen Kinderzulagen) anläßlich der Inanspruchnahme der Gleitpension und
-- 2. die Anzahl der der Abfertigung zugrundegelegten Monatsentgelte (samt allfälligen Kinderzulagen) anläßlich der Beendigung der Inanspruchnahme der Gleitpension
-zusammen das nach Abs. 4 mögliche Höchstausmaß nicht übersteigen.
-(4) Die Abfertigung beträgt nach einer Dauer des Dienstverhältnisses von
-3 Jahren das Zweifache,
-5 Jahren das Dreifache,
-10 Jahren das Vierfache,
-15 Jahren das Sechsfache,
-20 Jahren das Neunfache,
-25 Jahren das Zwölffache
-des dem Vertragsbediensteten für den letzten Monat des Dienstverhältnisses gebührenden Monatsentgeltes und der Kinderzulage.
-(4a) Wird das Dienstverhältnis während einer Teilzeitbeschäftigung nach den §§ 15h und 15i MSchG oder nach den §§ 8 oder 8a VKG infolge Kündigung durch den Dienstgeber, unverschuldete Entlassung, begründeten Austritt oder einvernehmlich beendet, so ist bei der Ermittlung des für die Höhe der Abfertigung maßgebenden Monatsentgelts das vorangegangene Beschäftigungsausmaß des Vertragsbediensteten zugrunde zu legen.
-(4b) In den Fällen des Abs. 3 Z 4 ist bei der Ermittlung des für die Höhe der Abfertigung maßgebenden Monatsentgelts vom Durchschnitt der in den letzten fünf Jahren geleisteten Arbeitszeit unter Außerachtlassung der Zeiten einer Karenz nach dem MSchG oder dem VKG auszugehen.
-(5) Dienstzeiten in Dienstverhältnissen zu einer inländischen Gebietskörperschaft sind der Dauer des Dienstverhältnisses nach Abs. 4 zuzurechnen. Die Zurechnung ist ausgeschlossen,
-- 1. soweit die Dienstzeit in einem anderen Dienstverhältnis für die Bemessung des Ruhegenusses angerechnet wurde, wenn aus diesem Dienstverhältnis eine Anwartschaft oder ein Anspruch auf einen Ruhegenuß besteht;
-- 2. wenn das Dienstverhältnis
-  - a) noch andauert oder
-  - b) in einer Weise beendet wurde, durch die ein Abfertigungsanspruch erlosch oder, falls Abs. 2 auf das Dienstverhältnis anzuwenden gewesen wäre, erloschen wäre;
-- 3. wenn der Vertragsbedienstete bei Beendigung des Dienstverhältnisses eine Abfertigung erhalten hat, soweit diese Abfertigung nicht rückerstattet wurde; bei teilweiser Rückerstattung ist die Dienstzeit in einem entsprechenden Teilausmaß zuzurechnen. Eine Rückerstattung gemäß § 27 Abs. 4 des Gehaltsgesetzes 1956 ist einer vollständigen Rückerstattung der Abfertigung gleichzuhalten.
-Die in Z 2 lit. b angeführten Ausschlußgründe liegen nicht vor, wenn das Dienstverhältnis im Einverständnis mit dem Dienstgeber ausschließlich deswegen beendet wurde, um ein Dienstverhältnis zum Bund einzugehen, und dieses Bundesdienstverhältnis an das beendete Dienstverhältnis unmittelbar anschließt.
-(6) Wird das Dienstverhältnis durch den Tod des Vertragsbediensteten gelöst, so tritt an die Stelle der Abfertigung ein Sterbekostenbeitrag. Dieser beträgt die Hälfte der Abfertigung. Hat das Dienstverhältnis noch nicht drei Jahre gedauert, so beträgt der Sterbekostenbeitrag das Einfache des dem Vertragsbediensteten für den letzten Monat des Dienstverhältnisses gebührenden Monatsentgeltes und der Kinderzulage. Der Sterbekostenbeitrag gebührt nur den gesetzlichen Erben, zu deren Erhaltung der Erblasser gesetzlich verpflichtet war. Sind solche gesetzliche Erben nicht vorhanden, so kann der Sterbekostenbeitrag ganz oder zum Teil den Personen gewährt werden, die erwiesenermaßen die Begräbniskosten aus eigenen Mitteln bestritten oder den Verstorbenen in seiner letzten Krankheit vor dem Tod gepflegt haben.
-(7) Wird ein Vertragsbediensteter, der gemäß Abs. 3
-- 1. das Dienstverhältnis gekündigt oder
-- 2. seinen vorzeitigen Austritt aus dem Dienstverhältnis erklärt
-hat, innerhalb von sechs Monaten nach Beendigung dieses Dienstverhältnisses in ein Dienstverhältnis zu einer inländischen Gebietskörperschaft aufgenommen, so hat er dem Bund die anläßlich der Beendigung des bisherigen Dienstverhältnisses erhaltene Abfertigung zurückzuerstatten.
+**Anwendung des BMVG**
+§ 35. (1) Das Betriebliche Mitarbeitervorsorgegesetz (BMVG), BGBl. I Nr. 100/2002, ist mit folgenden Maßgaben anzuwenden:
+- 1. Entgelt im Sinne des § 6 Abs. 1 bis 4 BMVG ist das Monatsentgelt gemäß § 8a Abs. 1.
+- 2. Abweichend von § 9 Abs. 1 BMVG hat die Auswahl der Mitarbeitervorsorgekasse für Bedienstete des Bundes durch den Bundesminister für öffentliche Leistung und Sport nach Anhörung der Gewerkschaft Öffentlicher Dienst zu erfolgen.
+2a. Abweichend von Z 2 erfolgt die Auswahl der
+Mitarbeitervorsorge-Kasse
+______________________________________________________________
+für Bedienstete durch
+der Parlamentsdirektion den Präsidenten des Nationalrates
+des Rechnungshofes den Präsidenten des Rechnungshofes
+der Volksanwaltschaft den Vorsitzenden der
+Volksanwaltschaft
+______________________________________________________________
+nach Anhörung der Gewerkschaft Öffentlicher Dienst.
+- 3. § 6 Abs. 5, § 9 Abs. 1, § 10 und § 47 BMVG sind nicht
+anzuwenden.
+(2) Abs. 1 ist abweichend von den Bestimmungen des § 1 auf alle Bundesbediensteten anzuwenden, die nicht Beamte sind.
 
 ## § 36
 <!-- {"label":"§ 36","id":"NOR40010515","since":"2000-04-01","amended_by":"BGBl. I Nr. 94/2000"} -->
@@ -1549,18 +1506,6 @@ Der Anspruch nach Z 2 ist bei sonstigem Anspruchsverlust spätestens vor Ablauf 
 § 48. (1) Die Kündigungsbeschränkung des § 32 Abs. 4 gilt nicht für teilbeschäftigte Vertragslehrer.
 (2) Die Kündigungsfrist beträgt für beide Teile einen Monat und hat mit dem Ablauf eines Kalendermonates zu enden. § 33a ist auf die Vertragslehrer des Entlohnungsschemas II L nicht anzuwenden.
 
-## § 49
-<!-- {"label":"§ 49","id":"NOR12100169","since":"1984-01-01","amended_by":"BGBl. Nr. 657/1983"} -->
-
-Abfertigung der Vertragslehrer
-§ 49. (1) § 35 Abs. 2 Z 1 ist nicht anzuwenden, wenn das Dienstverhältnis auf die Dauer von Unterrichtsperioden (§ 38 Abs. 2) eingegangen und ohne Unterbrechung erneuert oder verlängert wurde. Schulferien gelten dabei nicht als Unterbrechung im Sinne dieser Bestimmung.
-(2) Für die Bemessung der Abfertigung sind diese Dienstzeiten wie Zeiten eines einzigen durchgehenden Dienstverhältnisses zu behandeln; eine Abfertigung gebührt daher nach Abs. 1 in Verbindung mit § 35 lediglich am Ende dieser gesamten Periode.
-(3) Bei Vertragslehrern sind der Bemessung der Abfertigung an Stelle des für den letzten Monat des Dienstverhältnisses gebührenden Monatsentgeltes und der Kinderzulage das Monatsentgelt und die Kinderzulage zu Grunde zu legen, die sich - bei Anwendung der für den letzten Monat des Dienstverhältnisses maßgebenden Entgeltansätze - aus dem Durchschnitt der Wochenstundenzahl der letzten 24 Kalendermonate ergeben.
-(4) Wird ein Vertragslehrer des Entlohnungsschemas II L gemäß § 42g in das Entlohnungsschema I L eingereiht, besteht kein Anspruch auf Abfertigung.
-(5) Ist ein Vertragslehrer des Entlohnungsschemas II L aus dem Dienstverhältnis ausgeschieden und wird er innerhalb von sechs Monaten nach Beendigung dieses Dienstverhältnisses
-- 1. in ein Dienstverhältnis als Vertragslehrer oder
-- 2. in ein öffentlich-rechtliches Dienstverhältnis als Lehrer zu einer inländischen Gebietskörperschaft aufgenommen, so hat er dem Bund die anläßlich der Beendigung des bisherigen Dienstverhältnisses erhaltene Abfertigung zurückzuerstatten.
-
 ## § 49a
 <!-- {"label":"§ 49a","id":"NOR40019836","since":"2001-09-30","amended_by":"BGBl. I Nr. 87/2001"} -->
 
@@ -1657,7 +1602,7 @@ ausüben. Diese Professoren und Vertragsprofessoren gemäß § 57 sind einander 
 Die Hochschulbildung im Sinne der Z 1 kann auch durch eine gleich zu wertende künstlerische oder künstlerisch-wissenschaftliche Eignung ersetzt werden.
 (5) Die Universität (Universität der Künste) hat sich bei ihrer Meinungsbildung einer anerkannten Methode der Personalauswahl zu bedienen.
 (6) Im Dienstvertrag sind die Fachbezeichnung und die Universität oder Universität der Künste anzuführen.
-(7) Auf Professoren ist der Abschnitt I mit Ausnahme der §§ 2b bis 2d, 3 Abs. 2 bis 4, 3b, 4 Abs. 4, 4a, 9 bis 15a, 19, 22 Abs. 2 bis 6, 22a, 26, 27a Abs. 1 und 4 bis 7, 27d, 28b, 29 sowie 30 Abs. 5 und 6 insoweit anzuwenden, als sich aus den folgenden Bestimmungen nicht anderes ergibt.
+(7) Auf Professoren ist der Abschnitt I mit Ausnahme der §§ 2b bis 2d, 3 Abs. 2 bis 4, 3b, 4 Abs. 4, 4a, 9 bis 15a, 19, 22 Abs. 2 bis 6, 22a, 26, 27a Abs. 1 und 4 bis 7, 27d, 28b, 29, 30 Abs. 5 und 6 sowie § 35 insoweit anzuwenden, als sich aus den folgenden Bestimmungen nicht anderes ergibt.
 (8) Eine Versetzung (§ 6) oder eine Dienstzuteilung (§ 6a) ist nur mit Zustimmung des Professors zulässig. Keiner solchen Zustimmung bedarf es bei Auflassung des betreffenden Faches an der Universität (Universität der Künste) im Rahmen studienrechtlicher Änderungen. Die Versetzung oder Dienstzuteilung obliegt dem Bundesminister für Bildung, Wissenschaft und Kultur und ist an die Zustimmung der beteiligten Universitäten (Universitäten der Künste) gebunden.
 (9) § 32 Abs. 2 Z 4 und Abs. 3 bis 5 ist nicht anzuwenden. Eine Kündigung ist weiters dann nicht zulässig, wenn sie wegen der vom Universitätsprofessor in Forschung (Entwicklung und Erschließung der Künste) oder Lehre vertretenen Auffassung oder Methode (Vorliegen eines verpönten Motivs) erfolgt. § 32 Abs. 2 Z 7 ist mit der Maßgabe anzuwenden, dass eine Kündigung erst mit Wirksamkeit des Ablaufs des Studienjahres erfolgen darf, in dem der Professor das 65. Lebensjahr vollendet.
 
@@ -1715,16 +1660,16 @@ Entgelt
 <!-- {"label":"§ 49k","id":"NOR40033170","since":"2002-07-01","amended_by":"BGBl. I Nr. 100/2002"} -->
 
 Abfertigung
-§ 49k. (1) Bei Beendigung des Dienstverhältnisses durch Zeitablauf gebührt dem Vertragsprofessor abweichend von § 35 Abs. 2 Z 1 eine Abfertigung, sofern er zu diesem Zeitpunkt wenigstens eine ununterbrochene fünfjährige tatsächliche Verwendung in dieser Funktion aufweist. Zeiten, in denen der Professor nach § 49d freigestellt war, Zeiten eines Beschäftigungsverbotes nach den §§ 3 bis 5 MSchG und einer Karenz nach dem MSchG oder dem VKG sind in die tatsächliche Verwendungsdauer einzurechnen.
+§ 49k. (1) Bei Beendigung des Dienstverhältnisses durch Zeitablauf gebührt dem Vertragsprofessor abweichend von § 84 Abs. 2 Z 1 eine Abfertigung, sofern er zu diesem Zeitpunkt wenigstens eine ununterbrochene fünfjährige tatsächliche Verwendung in dieser Funktion aufweist. Zeiten, in denen der Professor nach § 49d freigestellt war, Zeiten eines Beschäftigungsverbotes nach den §§ 3 bis 5 MSchG und einer Karenz nach dem MSchG oder dem VKG sind in die tatsächliche Verwendungsdauer einzurechnen.
 (2) Die Abfertigung beträgt nach einer ununterbrochenen Verwendung von fünf Jahren 20%, nach sieben Jahren 25% des dem Vertragsprofessor gebührenden Jahresbruttoentgelts.
 (3) Keine Abfertigung gebührt, wenn der Vertragsprofessor gleichzeitig in einem anderen Dienstverhältnis mit mindestens halbem Beschäftigungsausmaß zu einer inländischen Gebietskörperschaft steht oder unmittelbar anschließend in ein anderes Dienstverhältnis zum Bund übernommen wird.
-(4) Soweit nicht Abs. 3 anzuwenden ist, ist bei einer einverständlichen Lösung des Dienstverhältnisses eine Vereinbarung über die Abfertigung nur zulässig, wenn das Dienstverhältnis unter den in § 35 Abs. 3 angeführten Voraussetzungen aufgelöst worden ist und wenigstens drei Jahre gedauert hat.
+(4) Soweit nicht Abs. 3 anzuwenden ist, ist bei einer einverständlichen Lösung des Dienstverhältnisses eine Vereinbarung über die Abfertigung nur zulässig, wenn das Dienstverhältnis unter den in § 84 Abs. 3 angeführten Voraussetzungen aufgelöst worden ist und wenigstens drei Jahre gedauert hat.
 (5) Wird ein ehemaliger Vertragsprofessor, der eine Abfertigung gemäß Abs. 1 erhalten hat, innerhalb von vier Jahren wieder in den Bundesdienst aufgenommen, ist er verpflichtet, diese Abfertigung im Ausmaß von
 - 1. 50% bei einer Wiederaufnahme innerhalb von zwölf Monaten,
 - 2. 40% bei einer Wiederaufnahme innerhalb von 24 Monaten,
 - 3. 30% bei einer Wiederaufnahme innerhalb von 36 Monaten,
 - 4. 20% bei einer Wiederaufnahme innerhalb von 48 Monaten zurückzuzahlen.
-(6) Auf die Abfertigung von Universitätsprofessoren ist § 35 anzuwenden.
+(6) Auf die Abfertigung von Universitätsprofessoren ist § 84 anzuwenden.
 
 ## § 49l
 <!-- {"label":"§ 49l","id":"NOR40033171","since":"2002-07-01","amended_by":"BGBl. I Nr. 100/2002"} -->
@@ -1732,7 +1677,7 @@ Abfertigung
 3. Unterabschnitt
 Assistenten
 Aufnahme
-§ 49l. (1) Auf Assistenten ist der Abschnitt I mit Ausnahme der §§ 2b bis 2d, 4 Abs. 4, 4a, 9 bis 15a, 19, 22 Abs. 2 bis 6, 22a, 26, 27d, 29 sowie § 30 Abs. 5 und 6 insoweit anzuwenden, als sich aus den folgenden Bestimmungen nicht anderes ergibt.
+§ 49l. (1) Auf Assistenten ist der Abschnitt I mit Ausnahme der §§ 2b bis 2d, 4 Abs. 4, 4a, 9 bis 15a, 19, 22 Abs. 2 bis 6, 22a, 26, 27d, 29, 30 Abs. 5 und 6 sowie § 35 insoweit anzuwenden, als sich aus den folgenden Bestimmungen nicht anderes ergibt.
 (2) Zum Assistenten können Personen bestellt werden, die
 - 1. ein für die Verwendung in Betracht kommendes Doktoratsstudium abgeschlossen haben oder
 - 2. eine für die Verwendung in Betracht kommende und dem Doktorat gleich zu wertende künstlerische, künstlerisch-wissenschaftliche oder wissenschaftliche Befähigung besitzen.
@@ -1821,9 +1766,9 @@ Entgelt
 <!-- {"label":"§ 49r","id":"NOR40033174","since":"2002-07-01","amended_by":"BGBl. I Nr. 100/2002"} -->
 
 Abfertigung
-§ 49r. (1) Bei Beendigung des Dienstverhältnisses durch Zeitablauf gebührt dem Assistenten abweichend von § 35 Abs. 2 Z 1 eine Abfertigung im Ausmaß von 40% des für ein volles Jahr gebührenden Bruttoentgelts, sofern er zu diesem Zeitpunkt wenigstens eine ununterbrochene vierjährige tatsächliche Verwendung in dieser Funktion aufweist. Zeiten, in denen der Assistent nach § 49d freigestellt war, Zeiten eines Beschäftigungsverbotes nach den §§ 3 bis 5 MSchG und einer Karenz nach dem MSchG oder dem VKG sind in die tatsächliche Verwendungsdauer einzurechnen.
+§ 49r. (1) Bei Beendigung des Dienstverhältnisses durch Zeitablauf gebührt dem Assistenten abweichend von § 84 Abs. 2 Z 1 eine Abfertigung im Ausmaß von 40% des für ein volles Jahr gebührenden Bruttoentgelts, sofern er zu diesem Zeitpunkt wenigstens eine ununterbrochene vierjährige tatsächliche Verwendung in dieser Funktion aufweist. Zeiten, in denen der Assistent nach § 49d freigestellt war, Zeiten eines Beschäftigungsverbotes nach den §§ 3 bis 5 MSchG und einer Karenz nach dem MSchG oder dem VKG sind in die tatsächliche Verwendungsdauer einzurechnen.
 (2) Keine Abfertigung gebührt, wenn der Assistent gleichzeitig in einem anderen Dienstverhältnis mit mindestens halbem Beschäftigungsausmaß zu einer inländischen Gebietskörperschaft steht oder unmittelbar anschließend in ein anderes Dienstverhältnis zum Bund übernommen wird.
-(3) Soweit nicht Abs. 2 anzuwenden ist, ist bei einer einverständlichen Lösung des Dienstverhältnisses eine Vereinbarung über die Abfertigung nur zulässig, wenn das Dienstverhältnis unter den in § 35 Abs. 3 angeführten Voraussetzungen aufgelöst worden ist und wenigstens vier Jahre gedauert hat.
+(3) Soweit nicht Abs. 2 anzuwenden ist, ist bei einer einverständlichen Lösung des Dienstverhältnisses eine Vereinbarung über die Abfertigung nur zulässig, wenn das Dienstverhältnis unter den in § 84 Abs. 3 angeführten Voraussetzungen aufgelöst worden ist und wenigstens vier Jahre gedauert hat.
 (4) Wird ein ehemaliger Assistent, der eine Abfertigung gemäß Abs. 1 erhalten hat, innerhalb von vier Jahren wieder in den Bundesdienst aufgenommen, ist er verpflichtet, diese Abfertigung im Ausmaß von
 - 1. 50% bei einer Aufnahme innerhalb von zwölf Monaten,
 - 2. 40% bei einer Aufnahme innerhalb von 24 Monaten,
@@ -1914,7 +1859,7 @@ Vertragslehrer
 § 50. (1) Die §§ 155 bis 160a, der Unterabschnitt E des 6. Abschnittes des Besonderen Teiles sowie die Anlage 1 Z 21a des BDG 1979 sind auf Vertragslehrer, die ausschließlich an Universitäten und an Universitäten der Künste verwendet werden, sinngemäß mit der Maßgabe anzuwenden, daß der Verwendungsgruppe L 1 die Entlohnungsgruppe l 1 des Entlohnungsschemas I L entspricht.
 (2) Auf die im Abs. 1 angeführten Vertragslehrer sind, soweit in diesem Abschnitt nicht anderes bestimmt ist, folgende Bestimmungen anzuwenden:
 - 1. Abschnitt I - ausgenommen § 1 Abs. 3 Z 2 und § 30 Abs. 5 und 6 -,
-- 2. die für Vertragslehrer der Entlohnungsgruppe l 1 des Entlohnungsschemas I L geltenden Bestimmungen der §§ 38, 41, 45 und 49,
+- 2. die für Vertragslehrer der Entlohnungsgruppe l 1 des Entlohnungsschemas I L geltenden Bestimmungen der §§ 38, 41, 45 und 92c,
 - 3. § 4 Abs. 4 und 5 BDG 1979.
 (3) § 53a des Gehaltsgesetzes 1956 ist auf einen Vertragslehrer, der eine der aufgezählten akademischen Funktionen gemäß UOG 1993 oder KUOG ausübt, anzuwenden.
 (4) Die §§ 47a bis 50 (Dienstzeit) des BDG 1979 sind auf die im Abs. 1 angeführten Vertragslehrer nicht anzuwenden.
@@ -2081,8 +2026,8 @@ Krankenanstalt
 ## § 54f
 <!-- {"label":"§ 54f","id":"NOR40033178","since":"2002-07-01","amended_by":"BGBl. I Nr. 100/2002"} -->
 
-Abfertigung des Vertragsassistenten
-§ 54f. § 35 Abs. 2 Z 1 ist nicht anzuwenden, wenn die tatsächliche Verwendung als Vertragsassistent ununterbrochen wenigstens vier Jahre gedauert hat. Wurde die tatsächliche Verwendung als Vertragsassistent jedoch deshalb unterbrochen, weil eine dieser Verwendung entsprechende Planstelle vorübergehend nicht zur Verfügung stand, und betragen solche Unterbrechungen nicht mehr als insgesamt drei Monate, so gilt dies nicht als Unterbrechung im Sinne des ersten Satzes. Die Unterbrechungszeiträume sind jedoch in die für den Abfertigungsanspruch und für die Höhe der Abfertigung maßgebende Dauer des Dienstverhältnisses nicht einzurechnen. Bei einer einverständlichen Auflösung des Dienstverhältnisses ist eine Vereinbarung über die Abfertigung nur dann zulässig, wenn das Dienstverhältnis unter den im § 35 Abs. 3 angeführten Voraussetzungen einverständlich aufgelöst wurde und das Dienstverhältnis wenigstens vier Jahre gedauert hat.
+**Abfertigung des Vertragsassistenten**
+§ 54f. § 84 Abs. 2 Z 1 ist nicht anzuwenden, wenn die tatsächliche Verwendung als Vertragsassistent ununterbrochen wenigstens vier Jahre gedauert hat. Wurde die tatsächliche Verwendung als Vertragsassistent jedoch deshalb unterbrochen, weil eine dieser Verwendung entsprechende Planstelle vorübergehend nicht zur Verfügung stand, und betragen solche Unterbrechungen nicht mehr als insgesamt drei Monate, so gilt dies nicht als Unterbrechung im Sinne des ersten Satzes. Die Unterbrechungszeiträume sind jedoch in die für den Abfertigungsanspruch und für die Höhe der Abfertigung maßgebende Dauer des Dienstverhältnisses nicht einzurechnen. Bei einer einverständlichen Auflösung des Dienstverhältnisses ist eine Vereinbarung über die Abfertigung nur dann zulässig, wenn das Dienstverhältnis unter den im § 84 Abs. 3 angeführten Voraussetzungen einverständlich aufgelöst wurde und das Dienstverhältnis wenigstens vier Jahre gedauert hat.
 
 ## § 55
 <!-- {"label":"§ 55","id":"NOR40033180","since":"2002-07-01","amended_by":"BGBl. I Nr. 100/2002"} -->
@@ -2095,7 +2040,7 @@ Vertragsdozenten
 (1a) Abs. 1 ist auf einen Vertragslehrer an Universitäten und Universitäten der Künste (§ 50) und auf einen Vertragsbediensteten des höheren Dienstes in wissenschaftlicher Verwendung mit einer für ihre Verwendung in Betracht kommenden Lehrbefugnis als Universitätsdozent anzuwenden, wenn sie organisationsrechtlich zur Gruppe der Universitätsassistenten (§ 29 UOG 1993, § 30 KUOG) gehören oder wie ein Vertragsassistent verwendet werden.
 (2) Ein vor der Überstellung allenfalls noch gemäß den §§ 52 oder 52a zeitlich befristetes Dienstverhältnis wird mit dem Zeitpunkt der Überstellung zum Vertragsdozenten auf unbestimmte Zeit verlängert.
 (3) Auf Vertragsdozenten sind die §§ 155 bis 160a, 172, 172a und 172c sowie die Anlage 1 Z 20 des BDG 1979 anzuwenden.
-(4) Auf Vertragsdozenten ist der Abschnitt I mit Ausnahme der §§ 2b, 3 Abs. 2 bis 4, 3b, 4 Abs. 4, 4a, 9 bis 14, 20, 22 Abs. 2 bis 4, 27a Abs. 1 und 4 bis 7, 27d, 30 Abs. 5 und 6 sowie § 36 insoweit anzuwenden, als sich aus den folgenden Bestimmungen nichts anderes ergibt.
+(4) Auf Vertragsdozenten ist der Abschnitt I mit Ausnahme der §§ 2b, 3 Abs. 2 bis 4, 3b, 4 Abs. 4, 4a, 9 bis 14, 20, 22 Abs. 2 bis 4, 27a Abs. 1 und 4 bis 7, 27d, 30 Abs. 5 und 6, 35 sowie § 36 insoweit anzuwenden, als sich aus den folgenden Bestimmungen nichts anderes ergibt.
 (5) Personen, die am 1. Oktober 1997 in einem Dienstverhältnis als Vertragsassistent stehen und eine für ihre Verwendung in Betracht kommende Lehrbefugnis als Universitäts(Hochschul)dozent besitzen, gelten ab diesem Tag als Vertragsdozenten gemäß Abs. 1. Diese Vertragsdozenten sind vom Rektor der betreffenden Universität (Hochschule) vom Wirksamwerden der Überleitung schriftlich zu verständigen. Eine solche Überleitung unterbleibt, wenn der Vertragsassistent dem Rektor bis spätestens 30. September 1997 schriftlich mitteilt, daß er sie nicht wünscht.
 
 ## § 55a
@@ -2189,7 +2134,7 @@ Aufnahme
 Das Ausmaß der Lehrtätigkeit als Vertragsprofessor ist anläßlich der Überstellung festzulegen. Dabei ist vom Ausmaß der Lehrtätigkeit als Vertragslehrer in dem für die Überstellung relevanten Zeitraum auszugehen. Diese Festlegung bedarf der Zustimmung des für die Angelegenheiten der Universitäten der Künste zuständigen Bundesministers und des Bundesministers für öffentliche Leistung und Sport.
 (5) Personen, die weder die österreichische Staatsbürgerschaft noch die Staatsangehörigkeit eines vom § 3 Abs. 1 Z 1 lit. b erfaßten Landes besitzen, können mit Zustimmung des für die Angelegenheiten der Universitäten und Universitäten der Künste zuständigen Bundesministers aufgenommen werden.
 (6) Auf Vertragsprofessoren sind die §§ 155 bis 160a, 165 und 167 sowie die Anlage 1 Z 19 BDG 1979 anzuwenden.
-(7) Auf Vertragsprofessoren ist der Abschnitt I mit Ausnahme der §§ 2b, 3 Abs. 2 bis 4, 3b, 4 Abs. 4, 4a, 5a bis 6c, 9 bis 15, 19, 20, 22 Abs. 2 bis 4, 22a, 26, 27a Abs. 1 und 4 bis 7, 27d, 28b, 29, 30 Abs. 5 und 6 sowie § 36 insoweit anzuwenden, als sich aus den folgenden Bestimmungen nicht anderes ergibt.
+(7) Auf Vertragsprofessoren ist der Abschnitt I mit Ausnahme der §§ 2b, 3 Abs. 2 bis 4, 3b, 4 Abs. 4, 4a, 5a bis 6c, 9 bis 15, 19, 20, 22 Abs. 2 bis 4, 22a, 26, 27a Abs. 1 und 4 bis 7, 27d, 28b, 29, 30 Abs. 5 und 6, 35 sowie § 36 insoweit anzuwenden, als sich aus den folgenden Bestimmungen nicht anderes ergibt.
 (8) Aufnahmen gemäß Abs. 2 mit Wirksamkeit nach dem 30. September 2001 sind unzulässig.
 
 ## § 57a
@@ -2226,9 +2171,9 @@ Abgeltung der Lehr- und Prüfungstätigkeit
 <!-- {"label":"§ 58c","id":"NOR40033182","since":"2002-07-01","amended_by":"BGBl. I Nr. 100/2002"} -->
 
 Abfertigung
-§ 58c. (1) Abweichend von § 35 Abs. 2 Z 1 gebührt dem Vertragsprofessor eine Abfertigung nach einer ununterbrochenen fünfjährigen tatsächlichen Verwendung in dieser Funktion. Zeiten, in denen der Vertragsprofessor gemäß § 160 BDG 1979 freigestellt war, Zeiten eines Beschäftigungsverbotes nach den §§ 3 bis 5 MSchG und einer Karenz nach dem MSchG oder dem VKG sind in die tatsächliche Verwendungsdauer einzurechnen.
+§ 58c. (1) Abweichend von § 84 Abs. 2 Z 1 gebührt dem Vertragsprofessor eine Abfertigung nach einer ununterbrochenen fünfjährigen tatsächlichen Verwendung in dieser Funktion. Zeiten, in denen der Vertragsprofessor gemäß § 160 BDG 1979 freigestellt war, Zeiten eines Beschäftigungsverbotes nach den §§ 3 bis 5 MSchG und einer Karenz nach dem MSchG oder dem VKG sind in die tatsächliche Verwendungsdauer einzurechnen.
 (2) Keine Abfertigung gebührt, wenn der Vertragsprofessor gleichzeitig in einem anderen Dienstverhältnis mit mindestens halbem Beschäftigungsausmaß zu einer inländischen Gebietskörperschaft steht.
-(3) Soweit nicht Abs. 2 anzuwenden ist, ist bei einer einverständlichen Lösung des Dienstverhältnisses eine Vereinbarung über die Abfertigung nur dann zulässig, wenn das Dienstverhältnis unter den in § 35 Abs. 3 angeführten Voraussetzungen aufgelöst worden ist und wenigstens drei Jahre gedauert hat.
+(3) Soweit nicht Abs. 2 anzuwenden ist, ist bei einer einverständlichen Lösung des Dienstverhältnisses eine Vereinbarung über die Abfertigung nur dann zulässig, wenn das Dienstverhältnis unter den in § 84 Abs. 3 angeführten Voraussetzungen aufgelöst worden ist und wenigstens drei Jahre gedauert hat.
 
 ## § 59
 <!-- {"label":"§ 59","id":"NOR40031280","since":"2002-05-29","amended_by":"BGBl. I Nr. 87/2002"} -->
@@ -2831,9 +2776,73 @@ Sonderurlaub
 ## § 84
 <!-- {"label":"§ 84","id":"NOR40033183","since":"2002-07-01","amended_by":"BGBl. I Nr. 100/2002"} -->
 
-Übergangsbestimmung zu § 35
-§ 84. (1) Hat eine Vertragsbedienstete eine Abfertigung gemäß § 35 Abs. 3 Z 1 in der vor dem 1. Jänner 1990 geltenden Fassung in Anspruch genommen, so ist in diesem Fall § 35 Abs. 7 in der bis zum Ablauf des 31. Dezember 1989 geltenden Fassung weiterhin anzuwenden.
-(2) Hat ein Vertragsbediensteter eine Abfertigung gemäß § 35 Abs. 3 Z 1 in der vom 1. Jänner 1990 bis zum 30. Juni 1990 geltenden Fassung in Anspruch genommen, so ist in diesem Fall § 35 Abs. 7 in der vom 1. Jänner 1990 bis zum 30. Juni 1990 geltenden Fassung weiterhin anzuwenden.
+Abfertigung
+§ 84. (1) Auf die nachstehend angeführten Vertragsbediensteten sind die folgenden Abs. 1a bis 8 anzuwenden:
+- 1. auf Vertragsbedienstete der Entlohnungsschemata v, h, I, II, k und der Entlohnungsgruppe u1, wenn ihr Dienstverhältnis vor dem 1. Jänner 2003 begonnen hat,
+- 2. auf Vertragslehrer, soweit sich aus § 92c nicht anderes ergibt und ihr Dienstverhältnis vor dem 1. Jänner 2003 begonnen hat,
+- 3. auf Universitätslehrer gemäß Abschnitt IIa, 2. und 3. Unterabschnitt, soweit sich für bestimmte Universitätslehrer aus den §§ 49k und 49r nicht anderes ergibt,
+- 4. auf Universitätslehrer gemäß den Abschnitten III und IV, soweit sich aus den §§ 54f und 58c für bestimmte Universitätslehrer nicht anderes ergibt.
+Die Anwendbarkeit von Bestimmungen der Abs. 1a bis 8 schließt eine Anwendung des § 35 jedenfalls aus.
+(1a) Den von Abs. 1 erfassten Vertragsbediensteten gebührt beim Enden des Dienstverhältnisses nach Maßgabe der folgenden Bestimmungen eine Abfertigung.
+(2) Der Anspruch auf Abfertigung besteht nicht,
+- 1. wenn das Dienstverhältnis auf bestimmte Zeit eingegangen wurde (§ 4 Abs. 3) und durch Zeitablauf geendet hat, es sei denn, daß es sich um ein Dienstverhältnis zu Vertretungszwecken handelt;
+- 2. wenn das Dienstverhältnis vom Dienstgeber nach § 32 Abs. 2 Z 1, 3 oder 6 gekündigt wurde;
+- 3. wenn das Dienstverhältnis vom Dienstnehmer gekündigt wurde;
+- 4. wenn den Dienstnehmer ein Verschulden an der Entlassung (§ 34 Abs. 2) trifft;
+- 5. wenn der Dienstnehmer gemäß § 34 Abs. 3 oder 4 entlassen wurde;
+- 6. wenn der Dienstnehmer ohne wichtigen Grund vorzeitig austritt (§ 34 Abs. 5);
+- 7. wenn das Dienstverhältnis einverständlich aufgelöst wird und keine Vereinbarung über die Abfertigung zustande kommt;
+- 8. wenn das Dienstverhältnis gemäß § 30 Abs. 1 Z 3,4 oder 7 endet.
+(3) Abweichend vom Abs. 2 gebührt dem Vertragsbediensteten eine Abfertigung, wenn er
+- 1. verheiratet ist und das Dienstverhältnis innerhalb von sechs Monaten nach seiner Eheschließung oder
+- 2. innerhalb von sechs Monaten nach der
+  - a) Geburt eines eigenen Kindes oder
+  - b) Annahme eines von ihm allein oder gemeinsam mit seinem Ehegatten an Kindes Statt angenommenen Kindes, das das zweite Lebensjahr noch nicht vollendet hat, oder
+  - c) Übernahme eines Kindes in unentgeltliche Pflege (§ 15c Abs. 1 Z 2 MSchG oder § 5 Abs. 1 Z 2 VKG), das das zweite Lebensjahr noch nicht vollendet hat, wenn das Kind im Zeitpunkt des Ausscheidens noch lebt, oder
+- 3. spätestens drei Monate vor Ablauf einer Karenz nach dem MSchG oder dem VKG oder
+- 4. während einer Teilzeitbeschäftigung nach den §§ 15h und 15i MSchG oder nach den §§ 8 oder 8a VKG
+das Dienstverhältnis kündigt.
+(3a) Aus dem Anlaß seiner Eheschließung kann nur einer der beiden Ehegatten - und auch das nur einmal - die Abfertigung in Anspruch nehmen. Die Abfertigung nach Abs. 3 Z 2 bis 4 kann für ein und dasselbe Kind nur einmal in Anspruch genommen werden. Stehen beide Ehepartner oder beide Elternteile (Adoptivelternteile, Pflegeelternteile) in einem Dienstverhältnis zu einer inländischen Gebietskörperschaft und hätten beide Anspruch auf Abfertigung aus Anlaß derselben Eheschließung oder wegen desselben Kindes, so geht der früher entstandene Anspruch dem später entstandenen vor. Bei gleichzeitigem Entstehen der Ansprüche geht im Falle des Abs. 3 Z 1 der Anspruch des älteren Ehegatten, in den Fällen des Abs. 3 Z 2 bis 4 der Anspruch der Mutter (Adoptivmutter, Pflegemutter) vor. Der Anspruch nach Abs. 3 gebührt nicht, wenn im Zeitpunkt des Ausscheidens ein weiteres Dienstverhältnis zu einer inländischen Gebietskörperschaft besteht.
+(3b) Abweichend vom Abs. 2 gebührt eine Abfertigung einem Vertragsbediensteten auch dann, wenn das Dienstverhältnis
+- 1. mindestens zehn Jahre ununterbrochen gedauert hat und
+  - a) bei Männern nach der Vollendung des 65. Lebensjahres, bei Frauen nach der Vollendung des 60. Lebensjahres oder
+  - b) wegen der Inanspruchnahme der vorzeitigen Alterspension bei langer Versicherungsdauer aus einer gesetzlichen Pensionsversicherung oder
+- 2. wegen Inanspruchnahme
+  - a) einer Pension aus einem Versicherungsfall der geminderten Arbeitsfähigkeit aus einer gesetzlichen Pensionsversicherung oder
+  - b) einer vorzeitigen Alterspension wegen geminderter Arbeitsfähigkeit aus einer gesetzlichen Pensionsversicherung
+durch den Vertragsbediensteten gekündigt wird.
+(3c) Abweichend vom Abs. 2 gebührt einem Vertragsbediensteten eine Abfertigung auch dann, wenn das Dienstverhältnis mindestens zehn Jahre ununterbrochen gedauert hat und er wegen Inanspruchnahme einer Gleitpension aus einer gesetzlichen Pensionsversicherung das Dienstverhältnis
+- 1. kündigt oder
+- 2. mit einem im § 253c Abs. 2 ASVG genannten verminderten Arbeitszeitausmaß fortsetzt.
+Der Anspruch auf Abfertigung gemäß Z 2 entsteht mit dem Zeitpunkt der Herabsetzung der Arbeitszeit.
+(3d) Hat der Vertragsbedienstete eine Abfertigung gemäß Abs. 3c erhalten, sind die bis zum Zeitpunkt des Wirksamwerdens der Gleitpension zurückgelegten Dienstzeiten für einen weiteren Abfertigungsanspruch nicht zu berücksichtigen.
+(3e) Hat eine Abfertigung gemäß Abs. 3c das nach Abs. 4 mögliche Höchstausmaß erreicht, so entsteht ab dem Zeitpunkt des Wirksamwerdens der Gleitpension kein weiterer Abfertigungsanspruch. In allen übrigen Fällen entsteht ein weiterer Abfertigungsanspruch nur insoweit, als
+- 1. die Anzahl der der Abfertigung zugrundegelegten Monatsentgelte (samt allfälligen Kinderzulagen) anläßlich der Inanspruchnahme der Gleitpension und
+- 2. die Anzahl der der Abfertigung zugrundegelegten Monatsentgelte (samt allfälligen Kinderzulagen) anläßlich der Beendigung der Inanspruchnahme der Gleitpension
+zusammen das nach Abs. 4 mögliche Höchstausmaß nicht übersteigen.
+(4) Die Abfertigung beträgt nach einer Dauer des Dienstverhältnisses von
+3 Jahren das Zweifache,
+5 Jahren das Dreifache,
+10 Jahren das Vierfache,
+15 Jahren das Sechsfache,
+20 Jahren das Neunfache,
+25 Jahren das Zwölffache
+des dem Vertragsbediensteten für den letzten Monat des Dienstverhältnisses gebührenden Monatsentgeltes und der Kinderzulage.
+(4a) Wird das Dienstverhältnis während einer Teilzeitbeschäftigung nach den §§ 15h und 15i MSchG oder nach den §§ 8 oder 8a VKG infolge Kündigung durch den Dienstgeber, unverschuldete Entlassung, begründeten Austritt oder einvernehmlich beendet, so ist bei der Ermittlung des für die Höhe der Abfertigung maßgebenden Monatsentgelts das vorangegangene Beschäftigungsausmaß des Vertragsbediensteten zugrunde zu legen.
+(4b) In den Fällen des Abs. 3 Z 4 ist bei der Ermittlung des für die Höhe der Abfertigung maßgebenden Monatsentgelts vom Durchschnitt der in den letzten fünf Jahren geleisteten Arbeitszeit unter Außerachtlassung der Zeiten einer Karenz nach dem MSchG oder dem VKG auszugehen.
+(5) Dienstzeiten in Dienstverhältnissen zu einer inländischen Gebietskörperschaft sind der Dauer des Dienstverhältnisses nach Abs. 4 zuzurechnen. Die Zurechnung ist ausgeschlossen,
+- 1. soweit die Dienstzeit in einem anderen Dienstverhältnis für die Bemessung des Ruhegenusses angerechnet wurde, wenn aus diesem Dienstverhältnis eine Anwartschaft oder ein Anspruch auf einen Ruhegenuß besteht;
+- 2. wenn das Dienstverhältnis
+  - a) noch andauert oder
+  - b) in einer Weise beendet wurde, durch die ein Abfertigungsanspruch erlosch oder, falls Abs. 2 auf das Dienstverhältnis anzuwenden gewesen wäre, erloschen wäre;
+- 3. wenn der Vertragsbedienstete bei Beendigung des Dienstverhältnisses eine Abfertigung erhalten hat, soweit diese Abfertigung nicht rückerstattet wurde; bei teilweiser Rückerstattung ist die Dienstzeit in einem entsprechenden Teilausmaß zuzurechnen. Eine Rückerstattung gemäß § 27 Abs. 4 des Gehaltsgesetzes 1956 ist einer vollständigen Rückerstattung der Abfertigung gleichzuhalten.
+Die in Z 2 lit. b angeführten Ausschlußgründe liegen nicht vor, wenn das Dienstverhältnis im Einverständnis mit dem Dienstgeber ausschließlich deswegen beendet wurde, um ein Dienstverhältnis zum Bund einzugehen, und dieses Bundesdienstverhältnis an das beendete Dienstverhältnis unmittelbar anschließt.
+(6) Wird das Dienstverhältnis durch den Tod des Vertragsbediensteten gelöst, so tritt an die Stelle der Abfertigung ein Sterbekostenbeitrag. Dieser beträgt die Hälfte der Abfertigung. Hat das Dienstverhältnis noch nicht drei Jahre gedauert, so beträgt der Sterbekostenbeitrag das Einfache des dem Vertragsbediensteten für den letzten Monat des Dienstverhältnisses gebührenden Monatsentgeltes und der Kinderzulage. Der Sterbekostenbeitrag gebührt nur den gesetzlichen Erben, zu deren Erhaltung der Erblasser gesetzlich verpflichtet war. Sind solche gesetzliche Erben nicht vorhanden, so kann der Sterbekostenbeitrag ganz oder zum Teil den Personen gewährt werden, die erwiesenermaßen die Begräbniskosten aus eigenen Mitteln bestritten oder den Verstorbenen in seiner letzten Krankheit vor dem Tod gepflegt haben.
+(7) Wird ein Vertragsbediensteter, der gemäß Abs. 3
+- 1. das Dienstverhältnis gekündigt oder
+- 2. seinen vorzeitigen Austritt aus dem Dienstverhältnis erklärt
+hat, innerhalb von sechs Monaten nach Beendigung dieses Dienstverhältnisses in ein Dienstverhältnis zu einer inländischen Gebietskörperschaft aufgenommen, so hat er dem Bund die anläßlich der Beendigung des bisherigen Dienstverhältnisses erhaltene Abfertigung zurückzuerstatten.
+(8) Auf die Berücksichtigung der im § 3a angeführten Zeit ist für die Bemessung der Abfertigung im nachfolgenden Dienstverhältnis Abs. 5 Z 3 anzuwenden.
 
 ## § 85
 <!-- {"label":"§ 85","id":"NOR40031297","since":"2002-05-29","amended_by":"BGBl. I Nr. 87/2002"} -->
@@ -2941,6 +2950,18 @@ so gebührt ihm unter den Voraussetzungen der Abs. 2 oder 3 eine Ergänzungszula
 - 1. an einer zweisprachigen Schule im Ausland zu unterrichten oder
 - 2. in der Betreuung und Unterstützung von Deutschlehrern im Unterricht an Schulen im Ausland oder in der Aus- und Fortbildung solcher Lehrer tätig zu sein,
 gilt nicht als Verlängerung des Dienstverhältnisses nach § 4 Abs. 4.
+
+## § 92c
+<!-- {"label":"§ 92c","id":"NOR40033163","since":"2002-07-01","amended_by":"BGBl. I Nr. 100/2002"} -->
+
+Abfertigung der Vertragslehrer
+§ 92c. (1) § 84 Abs. 2 Z 1 ist nicht anzuwenden, wenn das Dienstverhältnis auf die Dauer von Unterrichtsperioden (§ 38 Abs. 2) eingegangen und ohne Unterbrechung erneuert oder verlängert wurde. Schulferien gelten dabei nicht als Unterbrechung im Sinne dieser Bestimmung.
+(2) Für die Bemessung der Abfertigung sind diese Dienstzeiten wie Zeiten eines einzigen durchgehenden Dienstverhältnisses zu behandeln; eine Abfertigung gebührt daher nach Abs. 1 in Verbindung mit § 84 lediglich am Ende dieser gesamten Periode.
+(3) Bei Vertragslehrern sind der Bemessung der Abfertigung an Stelle des für den letzten Monat des Dienstverhältnisses gebührenden Monatsentgeltes und der Kinderzulage das Monatsentgelt und die Kinderzulage zu Grunde zu legen, die sich - bei Anwendung der für den letzten Monat des Dienstverhältnisses maßgebenden Entgeltansätze - aus dem Durchschnitt der Wochenstundenzahl der letzten 24 Kalendermonate ergeben.
+(4) Wird ein Vertragslehrer des Entlohnungsschemas II L gemäß § 42g in das Entlohnungsschema I L eingereiht, besteht kein Anspruch auf Abfertigung.
+(5) Ist ein Vertragslehrer des Entlohnungsschemas II L aus dem Dienstverhältnis ausgeschieden und wird er innerhalb von sechs Monaten nach Beendigung dieses Dienstverhältnisses
+- 1. in ein Dienstverhältnis als Vertragslehrer oder
+- 2. in ein öffentlich-rechtliches Dienstverhältnis als Lehrer zu einer inländischen Gebietskörperschaft aufgenommen, so hat er dem Bund die anläßlich der Beendigung des bisherigen Dienstverhältnisses erhaltene Abfertigung zurückzuerstatten.
 
 ## § 93
 <!-- {"label":"§ 93","id":"NOR12116859","since":"1999-01-01","amended_by":"BGBl. I Nr. 10/1999"} -->
