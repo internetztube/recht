@@ -345,7 +345,7 @@ und auf Verlangen die entsprechenden Dokumente den gemäß § 35 Abs. 2 zuständ
 (5) Der Bundesminister für Wissenschaft und Verkehr hat durch Verordnung für die Ausstellung eines Führerscheines gemäß Abs. 3 festzusetzen, in welchem Berechtigungsumfang jene ausländischen Führerscheine umzuschreiben sind, die nicht der Richtlinie des Rates Nr. 91/439/EWG entsprechen.
 
 ## § 16
-<!-- {"label":"§ 16","id":"NOR12158888","since":"1998-07-22","amended_by":"BGBl. I Nr. 94/1998"} -->
+<!-- {"label":"§ 16","id":"NOR12159046","since":"1999-03-01","amended_by":"BGBl. I Nr. 94/1998"} -->
 
 **Örtliches Führerscheinregister**
 § 16. (1) Die Behörde hat ein automationsunterstütztes Führerscheinregister zu führen. In dieses sind folgende Angaben einzutragen:
@@ -367,6 +367,27 @@ Die Daten gemäß Z 1 und 2 sind möglichst im Wege der Datenfernübertragung zu
 (5) Die Behörde hat die in Abs. 1 und 2 genannten Führerscheindaten im Wege der Datenfernübertragung oder mittels maschinell lesbarer Datenträger umgehend an das Zentrale Führerscheinregister (§ 17) zu übermitteln.
 (6) Die Behörde hat alle Unterlagen über einen Führerscheinbesitzer ein Jahr nach der Mitteilung über dessen Ableben, spätestens jedoch 100 Jahre nach Erteilung der ersten Lenkberechtigung zu vernichten und die Löschung der entsprechenden Daten im Zentralen Führerscheinregister zu veranlassen.
 
+## § 17
+<!-- {"label":"§ 17","id":"NOR12157938","since":"1999-03-01"} -->
+
+**Zentrales Führerscheinregister**
+§ 17. (1) Der Bundesminister für Wissenschaft und Verkehr hat bei der Bundesrechenzentrum GmbH ein automationsunterstütztes Zentrales Führerscheinregister zu führen. In dieses sind die gemäß § 16 Abs. 5 übermittelten Daten aufzunehmen sowie die gemäß Abs. 2 übermittelten Informationen.
+(2) Die Behörde hat das Zentrale Führerscheinregister zu verständigen
+- 1. von der Abweisung eines Ansuchens um Erteilung einer Lenkberechtigung,
+- 2. von der Verlängerung der Probezeit gemäß § 4 Abs. 3,
+- 3. von der Entziehung einer Lenkberechtigung,
+- 4. von der Wiedererteilung einer Lenkberechtigung,
+- 5. vom Verzicht auf eine Lenkberechtigung,
+- 6. von rechtskräftigen Bestrafungen von Kraftfahrzeuglenkern, wenn die Bestrafung aus Gründen erfolgt ist, die die Entziehung einer Lenkberechtigung zur Folge hätten.
+(3) Vor der Entscheidung über einen Antrag auf Erteilung einer Lenkberechtigung oder um Ausstellung eines neuen Führerscheines ist das Zentrale Führerscheinregister um Bekanntgabe der gemäß Abs. 2 festgehaltenen Aufzeichnungen, möglichst mittels Datenfernübertragung, über den Bewerber zu ersuchen. Für die Erteilung von Auskünften aus dem Zentralen Führerscheinregister gilt § 16 Abs. 4.
+(4) Aufzeichnungen, die auf Grund der Verständigungen gemäß Abs. 2 erfolgt sind, dürfen nach Ablauf von zehn Jahren nach der letzten Aufzeichnung nicht mehr übermittelt werden. Nach Ablauf von zwölf Jahren nach der letzten Aufzeichnung sind alle derartigen Aufzeichnungen über den betreffenden Führerscheinbesitzer zu löschen, ausgenommen
+- 1. Aufzeichnungen, die die gesundheitliche Eignung betreffen, sofern eine Entziehung auf die Dauer der Nichteignung ausgesprochen wurde oder ein Antrag auf Erteilung einer Lenkberechtigung auf Grund mangelnder gesundheitlicher Eignung abgewiesen wurde; solche Aufzeichnungen dürfen nur auf Grund eines neuerlichen Gutachtens gemäß § 8 gelöscht werden;
+- 2. Aufzeichnungen über Entziehungen; diese sind zwölf Jahre nach Ablauf der Entziehungsdauer zu löschen.
+(5) Die dem Betroffenen nach dem Datenschutzgesetz (DSG), BGBl. Nr. 565/1978, und den hiezu ergangenen Verordnungen zustehenden Rechte bleiben unberührt.
+(6) Der Bundesminister für Wissenschaft und Verkehr hat durch Verordnung festzusetzen:
+- 1. die technische und organisatorische Ausgestaltung des Zugriffes (der Übermittlung) auf die gemäß Abs. 1 und 2 gespeicherten Daten und
+- 2. die Form der Auskunftserteilung.
+
 ## § 18
 <!-- {"label":"§ 18","id":"NOR12157939","since":"1997-11-01"} -->
 
@@ -376,6 +397,40 @@ Die Daten gemäß Z 1 und 2 sind möglichst im Wege der Datenfernübertragung zu
 § 18. (1) Eine Lenkberechtigung für die Klasse A darf nur Personen erteilt werden, die das 21. Lebensjahr vollendet haben. Vor dem vollendeten 21. Lebensjahr darf eine Lenkberechtigung für die Klasse A nur eingeschränkt auf das Lenken von Leichtmotorrädern (Vorstufe A) erteilt werden; diese Einschränkung ist unbeschadet der Bestimmungen des § 4 Abs. 4 auf zwei Jahre befristet.
 (2) Wird die Prüfung für die Lenkberechtigung für die Klasse A nicht auf einem Motorrad abgenommen, so ist die zu erteilende Lenkberechtigung auf das Lenken von Motorrädern mit Beiwagen oder von Kraftfahrzeugen mit drei Rädern einzuschränken.
 (3) Die Aufhebung der Einschränkung der Lenkberechtigung für die Klasse A auf die Vorstufe A gilt ebenfalls als Ersterteilung für die Klasse A und unterliegt den Bestimmungen über den Probeführerschein (§ 4), es sei denn, die Probezeit ist auf Grund der Erteilung einer Lenkberechtigung für eine andere Klasse bereits abgelaufen.
+
+## § 19
+<!-- {"label":"§ 19","id":"NOR12157940","since":"1999-03-01"} -->
+
+**Vorgezogene Lenkberechtigung für die Klasse B**
+§ 19. (1) Ein Bewerber um eine Lenkberechtigung für die Klasse B kann die theoretische und praktische Ausbildung in einer Fahrschule mit dem vollendeten 16. Lebensjahr beginnen, wenn er eine vorgezogene Lenkberechtigung für die Klasse B beantragt.
+(2) Für die Bewilligung der Ausbildung für die vorgezogene Lenkberechtigung für die Klasse B muß der Bewerber:
+- 1. verkehrszuverlässig sein,
+- 2. die erforderliche geistige und körperliche Reife besitzen,
+- 3. die gesundheitliche Eignung zum Lenken von Kraftfahrzeugen besitzen und
+- 4. eine oder zwei Personen namhaft machen, die ihn bei Ausbildungsfahrten gemäß Abs. 4 und 5 begleiten.
+Ein Begleiter muß die Ausbildungsfahrten unentgeltlich durchführen und darf nur auf Grund besonderer Verhältnisse mehr als zwei Bewerber um eine vorgezogene Lenkberechtigung für die Klasse B innerhalb eines Zeitraumes von zwölf Monaten begleiten.
+(3) Nach Abschluß einer theoretischen und praktischen Ausbildung in einer Fahrschule und mit Bestätigung der Fahrschule, daß der Bewerber über die erforderlichen Kenntnisse für die Durchführung von Ausbildungsfahrten verfügt, können der oder die Begleiter die Bewilligung zur Durchführung von Ausbildungsfahrten des Bewerbers auf Straßen mit öffentlichem Verkehr beantragen. Der Begleiter muß
+- 1. seit mindestens sieben Jahren eine Lenkberechtigung für die Klasse B besitzen,
+- 2. während der letzten drei Jahre vor Antragstellung Kraftfahrzeuge der Klasse B gelenkt haben,
+- 3. in einem besonderen Naheverhältnis zum Bewerber stehen und
+- 4. er darf innerhalb der in Z 2 angeführten Zeit nicht wegen eines schweren Verstoßes gegen kraftfahrrechtliche oder straßenpolizeiliche Vorschriften bestraft worden sein.
+Die Behörde hat dem Zentralen Führerscheinregister den Namen und die Führerscheinnummer des oder der Begleiter zu melden.
+(4) Ist einer der Begleiter nicht auch der Erziehungsberechtigte des Bewerbers, so ist der Behörde eine Zustimmungserklärung des Erziehungsberechtigten vorzulegen. Das oder die für die Ausbildungsfahrten zu verwendenden Kraftfahrzeuge müssen die Voraussetzungen des § 122 Abs. 2 Z 3 lit. a und b KFG 1967 erfüllen und sind bei Ausbildungsfahrten besonders zu kennzeichnen.
+(5) Ausbildungsfahrten dürfen nur unter Aufsicht eines Begleiters durchgeführt werden. Dieser Begleiter hat auf diesen Fahrten den Bewilligungsbescheid und seinen Führerschein, der Bewerber einen amtlichen Lichtbildausweis mitzuführen und auf Verlangen den gemäß § 35 Abs. 2 zuständigen Organen zur Überprüfung auszuhändigen. Der Begleiter hat die in § 114 Abs. 4 Z 1 bis 5 lit. a KFG 1967 genannten Pflichten zu erfüllen.
+(6) Bei der Durchführung von Ausbildungsfahrten darf sowohl beim Bewerber als auch beim Begleiter der Alkoholgehalt des Blutes nicht mehr als 0,1g/l (0,1 Promille) oder der Alkoholgehalt der Atemluft nicht mehr als 0,05 mg/l betragen. Bei Ausbildungsfahrten beträgt die zulässige Höchstgeschwindigkeit 80 km/h auf Freilandstraßen und 100 km/h auf Autobahnen.
+(7) Die Bewilligung zur Durchführung von Ausbildungsfahrten ist einem Begleiter zu entziehen bei:
+- 1. Verstößen gegen die Bestimmungen des Abs. 6 oder
+- 2. wenn er wegen eines der in § 7 Abs. 3 genannten Delikte rechtskräftig bestraft wurde.
+Verstößt der Bewerber gegen die Bestimmungen des Abs. 6 erster Satz, so ist er nicht vor Vollendung des 18. Lebensjahres zur Fahrprüfung zuzulassen.
+(8) Bei Ausbildungsfahrten ist ein Fahrtenprotokoll zu führen. Nach jeweils 1 000 gefahrenen Kilometern haben der Bewerber und der oder die Begleiter eine begleitende Schulung mit Schulfahrt in der Fahrschule zu besuchen. Über die Schulfahrt ist dem Bewerber von der Fahrschule eine Bestätigung auszustellen. Nach 3 000 gefahrenen Kilometern und einer Perfektionsschulung in der Fahrschule, frühestens aber mit dem vollendeten 17. Lebensjahr, ist der Bewerber zur Fahrprüfung zuzulassen, wenn die Fahrschule den angestrebten Lernerfolg bestätigt.
+(9) Nach erfolgreich abgelegter Fahrprüfung ist dem Bewerber die vorgezogene Lenkberechtigung für die Klasse B zu erteilen. Diese berechtigt den Bewerber zum Lenken von besonders zu kennzeichnenden Kraftfahrzeugen der Klasse B unter Einhaltung der in Abs. 6 zweiter Satz genannten Geschwindigkeitsbeschränkungen bis zum vollendeten
+18. Lebensjahr. Im übrigen gelten die Bestimmungen über den Probeführerschein, wobei die Probezeit jedenfalls bis zum vollendeten 20. Lebensjahr des Besitzers der vorgezogenen Lenkberechtigung für die Klasse B dauert.
+(10) Der Bundesminister für Wissenschaft und Verkehr hat durch Verordnung nähere Bestimmungen festzusetzen über:
+- 1. die Form der Antragstellung für die vorgezogene Lenkberechtigung der Klasse B sowie die hierfür erforderlichen Nachweise,
+- 2. die theoretischen und praktischen Ausbildungserfordernisse für die Bewilligung von Ausbildungsfahrten,
+- 3. die Kennzeichnung der Fahrzeuge für die Ausbildungsfahrten gemäß Abs. 4 und der Fahrzeuge eines Besitzers einer vorgezogenen Lenkberechtigung für die Klasse B gemäß Abs. 9,
+- 4. das Fahrtenprotokoll und die Übungsfahrtenbestätigung,
+- 5. die begleitende Schulung und die Perfektionsschulung gemäß Abs. 8 sowie die besonderen Ausbildungserfordernisse für Fahrlehrer, die eine begleitende Schulung gemäß Abs. 8 durchführen.
 
 ## § 20
 <!-- {"label":"§ 20","id":"NOR12159047","since":"1998-07-22","amended_by":"BGBl. I Nr. 94/1998"} -->
