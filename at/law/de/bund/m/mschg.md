@@ -579,7 +579,7 @@ Sonderbestimmungen für Heimarbeiterinnen
 (5) Soweit § 35 Abs. 3 eine Befreiung von den Stempelgebühren vorsieht, ist der Bundesminister für Finanzen und soweit diese Bestimmung eine Befreiung von den Bundesverwaltungsabgaben vorsieht, der Bundesminister für soziale Verwaltung im Einvernehmen mit dem Bundesminister für Finanzen mit der Vollziehung betraut.
 
 ## § 40
-<!-- {"label":"§ 40","id":"NOR40033112","since":"2002-07-11","amended_by":"BGBl. I Nr. 100/2002"} -->
+<!-- {"label":"§ 40","id":"NOR40048858","since":"2003-12-31","amended_by":"BGBl. I Nr. 130/2003"} -->
 
 § 40. (1) Die §§ 3 Abs. 4, 6 und 7, 4 Abs. 2 Z 2, 4, 9 und 10, 4 Abs. 5 und 6, 5 Abs. 1 und 5, 8, 10 Abs. 4 und 6, 10a, 11, 12, 14 Abs. 1 und 4, 15 Abs. 2, 15c Abs. 2 bis 6, 15d Abs. 1, 19, 21, 22, 23 Abs. 2, 24, 25, 27, 29 Abs. 1, 35, 36, 37 Abs. 1, 39 Abs. 1 Z 4 lit. c und 38a sowie der Entfall der §§ 26 und 28, in der Fassung des Bundesgesetzes BGBl. Nr. 833/1992 treten mit 1. Jänner 1993 in Kraft.
 (2) § 36 und die Bezeichnung des früheren § 39 Abs. 6 als § 40 Abs. 1 in der Fassung des Bundesgesetzes BGBl. Nr. 257/1993 treten mit 1. Juli 1993 in Kraft. Auf zu diesem Zeitpunkt anhängige Verfahren sind sie jedoch noch nicht anzuwenden.
@@ -605,3 +605,4 @@ Sonderbestimmungen für Heimarbeiterinnen
 (12) § 37 Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 98/2001 tritt mit 1. Jänner 2002 in Kraft.
 (13) § 10, §§ 15 bis 15j, 20 Abs. 2a und 2b, 23 und § 25 in der Fassung des Bundesgesetzes BGBl. I Nr. 103/2001 treten mit 1. Jänner 2002 in Kraft und gelten, soweit § 38d nicht anderes bestimmt, für Mütter, deren Kinder nach dem 31. Dezember 2001 geboren werden.
 (14) § 15k und § 23 Abs. 15 in der Fassung des Bundesgesetzes BGBl. I Nr. 100/2002 treten mit 1. Jänner 2003 in Kraft, soweit nicht durch Verordnung gemäß § 46 Abs. 1 letzter Satz BMVG etwas anderes angeordnet wird.
+(15) § 23 Abs. 7 und 8 Z 1 und 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 130/2003 treten mit 1. Jänner 2004 in Kraft und sind auf Mütter anzuwenden, deren Kinder nach dem 31. Dezember 2001 geboren sind.
