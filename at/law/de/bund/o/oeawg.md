@@ -31,10 +31,14 @@ Ihre Aufgabe ist es, die Wissenschaft in jeder Hinsicht zu fördern; sie hat bei
 Die Österreichische Akademie der Wissenschaften übt ihre Tätigkeit auf Grund einer Satzung aus, zu deren Gültigkeit die Bestätigung durch den Bundespräsidenten erforderlich ist; ebenso bedürfen die Wahlen der Mitglieder des Präsidiums (des Präsidenten, des Vizepräsidenten und der beiden Sekretäre) der Bestätigung durch den Bundespräsidenten.
 
 ## § 4
-<!-- {"label":"§ 4","id":"NOR12117851","since":"1947-07-01","amended_by":"BGBl. Nr. 115/1947"} -->
+<!-- {"label":"§ 4","id":"NOR40048900","since":"2004-01-01","amended_by":"BGBl. I Nr. 130/2003"} -->
 
-§ 4.
-Mit dem Vollzuge dieses Gesetzes ist der Bundesminister für Unterricht betraut.
+§ 4. Auf Arbeitsverhältnisse zur Akademie der Wissenschaften, die auf einem privatrechtlichen Vertrag beruhen, ist das Angestelltengesetz, BGBl. Nr. 292/1921, in der jeweils geltenden Fassung, anzuwenden. Es gilt das Arbeitsverfassungsgesetz, BGBl. Nr. 22/1974, in der jeweils geltenden Fassung. Die Akademie der Wissenschaften besitzt die Kollektivvertragsfähigkeit im Sinne des § 7 Arbeitsverfassungsgesetz.
+
+## § 5
+<!-- {"label":"§ 5","id":"NOR40048901","since":"2004-01-01","amended_by":"BGBl. I Nr. 130/2003"} -->
+
+§ 5. Mit dem Vollzug dieses Gesetzes ist die Bundesministerin/der Bundesminister für Bildung, Wissenschaft und Kultur betraut.
 
 ## § 6
 <!-- {"label":"§ 6","id":"NOR40048902","since":"2003-12-31","amended_by":"BGBl. I Nr. 130/2003"} -->
