@@ -13,6 +13,6 @@ language_status: "official"
 # VfGH-Aufhebung V des Straßenverlaufes der A 2 Süd Autobahn
 
 ## Art. 1
-<!-- {"label":"Art. 1","id":"NOR12013760","since":"1992-02-29"} -->
+<!-- {"label":"Art. 1","id":"NOR12013819","since":"1992-05-13","amended_by":"BGBl. Nr. 250/1992"} -->
 
-Der Verfassungsgerichtshof hat mit Erkenntnis vom 13. Dezember 1991, V 159/90-12, dem Bundesminister für wirtschaftliche Angelegenheiten zugestellt am 16. Jänner 1992, ausgesprochen, daß die Verordnung des Bundesministers für wirtschaftliche Angelegenheiten vom 22. August 1988, BGBl. Nr. 492, betreffend die Bestimmung des Straßenverlaufes der A 2 Süd Autobahn im Bereich der Gemeinden Arnoldstein und Hohenthurn gesetzwidrig war.
+Der Verfassungsgerichtshof hat mit Erkenntnis vom 13. Dezember 1991, V 159/90-12, dem Bundesminister für wirtschaftliche Angelegenheiten zugestellt am 16. Jänner 1992, die Verordnung des Bundesministers für wirtschaftliche Angelegenheiten vom 22. August 1988 betreffend die Bestimmung des Straßenverlaufes der A 2 Süd Autobahn - Anschlußstelle Gailtal im Bereich der Gemeinden Arnoldstein und Hohenthurn, BGBl. Nr. 492/1988, als gesetzwidrig aufgehoben.
