@@ -200,10 +200,10 @@ Strafbestimmungen
 § 19. Die Verletzung von Geheimnissen entgegen dem § 13 ist nach § 122 des Strafgesetzbuches zu bestrafen, wenn die Tat nicht nach einer anderen Bestimmung mit strengerer Strafe bedroht ist.
 
 ## Art. 2 § 20
-<!-- {"label":"Art. 2 § 20","id":"NOR12090640","since":"1998-08-19","amended_by":"BGBl. I Nr. 143/1998"} -->
+<!-- {"label":"Art. 2 § 20","id":"NOR40013097","since":"2000-12-02","amended_by":"BGBl. I Nr. 121/2000"} -->
 
-Schlußbestimmungen
-§ 20. (1) Dieses Bundesgesetz tritt mit dem ersten Tag des dritten Monats in Kraft, der auf seine Kundmachung folgt. Die §§ 1, 2 Abs. 1, 3 Abs. 2 und 3 und § 4 in der Fassung des Bundesgesetzes BGBl. I Nr. 143/1998 treten mit 19. Februar 1999 in Kraft.
+**Schlußbestimmungen**
+§ 20. (1) Dieses Bundesgesetz tritt mit dem ersten Tag des dritten Monats in Kraft, der auf seine Kundmachung folgt. Die §§ 1, 2 Abs. 1, 3 Abs. 2 und 3 und § 4 in der Fassung des Bundesgesetzes BGBl. I Nr. 143/1998 treten mit 19. Februar 1999 in Kraft. Die §§ 1, 2 Abs. 1, 3 Abs. 2 und 3 und § 4 in der Fassung des Bundesgesetzes BGBl. I Nr. 121/2000 treten mit 10. August 2000 in Kraft.
 (2) Gleichzeitig mit dem Inkrafttreten dieses Bundesgesetzes tritt das Preisgesetz, BGBl. Nr. 260/1976, zuletzt geändert durch die Preisgesetznovelle 1988, BGBl. Nr. 337, außer Kraft.
 (3) Auf bei Inkrafttreten dieses Bundesgesetzes anhängige Preisbestimmungsverfahren sowie auf Verwaltungsübertretungen, die vor dem Inkrafttreten dieses Bundesgesetzes begangen wurden, ist weiterhin das Preisgesetz anzuwenden.
 (4) Die Bundesgendarmerie, in Orten, in denen Bundespolizeibehörden bestehen, die Sicherheitsorgane dieser Behörden, haben über die Mitwirkungspflicht gemäß § 8 Abs. 5 hinaus in den ersten sechs Monaten ab Inkrafttreten dieses Bundesgesetzes als Organe der Bezirksverwaltungsbehörde bei der Vollziehung des § 16 durch Maßnahmen, die für die Einleitung und Durchführung von Verwaltungsstrafverfahren erforderlich sind, mitzuwirken.
