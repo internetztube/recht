@@ -644,12 +644,13 @@ gleichförmige Einrichtung, Überwachung und Untersuchung der Lichter und Signal
 - 55. die Verordnung des Bundesministers für Verkehr vom 5. November 1973, BGBl. Nr. 625, betreffend die Seeschiffahrt (Seeschiffahrts-Verordnung), in der Fassung der Verordnungen BGBl. Nr. 446/1976 und BGBl. Nr. 159/1978.
 
 ## § 59
-<!-- {"label":"§ 59","id":"NOR12148889","since":"1981-04-15"} -->
+<!-- {"label":"§ 59","id":"NOR40026723","since":"2002-01-19","amended_by":"BGBl. I Nr. 32/2002"} -->
 
 **XIII. ABSCHNITT**
 **Inkrafttreten**
 § 59. (1) Dieses Bundesgesetz tritt mit 15. April 1981 in Kraft.
 (2) Verordnungen auf Grund dieses Bundesgesetzes können bereits von dem seiner Kundmachung folgenden Tag an erlassen werden. Diese Verordnungen dürfen frühestens mit dem im Abs. 1 bezeichneten Zeitpunkt in Kraft gesetzt werden.
+(3) § 54 Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 32/2002 tritt mit 1. Jänner 2002 in Kraft.
 
 ## § 60
 <!-- {"label":"§ 60","id":"NOR12148890","since":"1992-08-01","amended_by":"BGBl. Nr. 452/1992"} -->
