@@ -1218,6 +1218,12 @@ Vor der Enthebung des Versicherungsvertreters (Stellvertreters) gemäß Z 4 oder
 (7) Von einer Enthebung ist die Aufsichtsbehörde in Kenntnis zu setzen, die die entsendeberechtigte Stelle zur Entsendung eines neuen Versicherungsvertreters (Stellvertreters) aufzufordern hat.
 (8) Der Beschwerde gegen die Enthebung eines Versicherungsvertreters (Stellvertreters) von seinem Amt kommt keine aufschiebende Wirkung zu. Eine Aufhebung der Entscheidung über die Enthebung eines Versicherungsvertreters (Stellvertreters) wirkt nicht zurück.
 
+## § 189
+<!-- {"label":"§ 189","id":"NOR40006291","since":"1996-08-01"} -->
+
+**Pflichten und Haftung der Versicherungsvertreter**
+§ 189. Die Mitglieder der Verwaltungskörper des Versicherungsträgers haben bei der Ausübung ihres Amtes die Rechtsvorschriften zu beachten. Sie sind zur Amtsverschwiegenheit sowie zur gewissenhaften und unparteiischen Ausübung ihres Amtes verpflichtet. Sie haften unbeschadet der Bestimmungen des Amtshaftungs- und des Organhaftpflichtgesetzes für jeden Schaden, der dem Versicherungsträger aus der Vernachlässigung ihrer Pflichten erwächst. Der Versicherungsträger kann auf Ansprüche aus der Haftung nur mit Genehmigung der Aufsichtsbehörde verzichten. Macht der Versicherungsträger trotz mangelnder Genehmigung der Aufsichtsbehörde die Haftung nicht geltend, so kann diese die Haftung an Stelle und auf Kosten des Versicherungsträgers geltend machen.
+
 ## § 190
 <!-- {"label":"§ 190","id":"NOR40006292","since":"1994-01-01"} -->
 
