@@ -43,12 +43,11 @@ language_status: "official"
 (4) Gebühren nach bezügerechtlichen Regelungen der Länder für bestimmte Funktionen monatliche Bezüge von weniger als 5% des Ausgangsbetrages, können für diese Tätigkeiten Sitzungsgelder und Kommissionsgebühren vorgesehen werden.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR12016198","since":"1997-08-01"} -->
+<!-- {"label":"§ 3","id":"NOR40001629","since":"1999-09-01","amended_by":"BGBl. I Nr. 5/2000"} -->
 
-**Anpassung des Ausgangsbetrages**
-§ 3. (1) Der Präsident des Rechnungshofes hat im September jeden Jahres, erstmals im Jahr 1998 einen Anpassungsfaktor zu ermitteln und im „Amtsblatt zur Wiener Zeitung“ kundzumachen, mit dem der in § 1 Abs. 1 genannte Ausgangsbetrag mit Wirksamkeit zum 1. Jänner des Folgejahres anzupassen ist. In dieser Kundmachung sind auch die sich hieraus für die in § 1 Abs. 1 oder im Bundesbezügegesetz, BGBl I Nr. 64/1997 genannten Funktionen ergebenden Beträge, aufgerundet auf ganze Schilling, zu veröffentlichen.
-(2) Der Anpassungsfaktor ist durch Teilung des durchschnittlichen Pro-Kopf-Einkommens je Arbeitnehmer des vorangegangenen Kalenderjahres durch das durchschnittliche Pro-Kopf-Einkommen des Jahres 1996 auf Grund der vom Österreichischen Statistischen Zentralamt ermittelten Beträge zu errechnen.
-(3) Das Österreichische Statistische Zentralamt hat jährlich bis zum 15. September das durchschnittliche Pro-Kopf-Einkommen je Arbeitnehmer aus der volkswirtschaftlichen Gesamtrechnung zu ermitteln.
+**Anpassung der Bezüge**
+§ 3. (1) Der Präsident des Rechnungshofes hat bis 31. Mai jeden Jahres, erstmals im Jahr 2000, einen Anpassungsfaktor zu ermitteln und im “Amtsblatt zur Wiener Zeitung” kundzumachen, mit dem der für das Vorjahr geltende Ausgangsbetrag für die in § 1 Abs. 1 genannten Bezüge mit Wirksamkeit zum 1. Juli des betreffenden Jahres anzupassen ist. In dieser Kundmachung sind auch die sich hieraus für die in § 1 Abs. 1 oder im Bundesbezügegesetz, BGBl. I Nr. 64/1997, genannten Funktionen ergebenden Beträge, gerundet auf ganze Schilling, zu veröffentlichen.
+(2) Die Bundesanstalt “Statistik Österreich” hat dem Präsidenten des Rechnungshofes bis 31. März jeden Jahres die auf einen Faktor umgerechnete Inflationsrate des Vorjahres mitzuteilen, der auf Grund des Verbraucherpreisindex 96 oder des an seine Stelle tretenden Index zu errechnen ist, und zwar durch Teilung des Jahresdurchschnittswertes des Vorjahres durch den entsprechenden Wert des dem Vorjahr vorangegangenen Jahres. Der Bundesminister für Arbeit, Gesundheit und Soziales hat dem Präsidenten des Rechnungshofes bis 31. März jeden Jahres den für die Anpassung der Pensionen und Renten aus der gesetzlichen Sozialversicherung für das laufende Jahr geltenden Anpassungsfaktor im Sinne des § 108 Abs. 5 ASVG mitzuteilen. Der geringere der beiden Werte ist der Anpassungsfaktor gemäß Abs. 1.
 
 ## § 4
 <!-- {"label":"§ 4","id":"NOR12016199","since":"1997-08-01"} -->
