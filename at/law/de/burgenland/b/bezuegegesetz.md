@@ -293,8 +293,7 @@ Zeiten, während welcher eine im Artikel 58 L-VG genannte Person mit der Fortfü
 ## § 34
 <!-- {"label":"§ 34","id":"LBG12001749","since":"1990-02-28"} -->
 
-**§ 34**
-(1) Wird der Empfänger eines Ruhebezuges neuerlich zum Mitglied der Landesregierung gewählt, so erlischt der Ruhebezug mit Ablauf des Monates, der dem Beginn des Anspruches auf den Bezug vorangeht.
+§ 34. (1) Wird der Empfänger eines Ruhebezuges neuerlich zum Mitglied der Landesregierung gewählt, so erlischt der Ruhebezug mit Ablauf des Monates, der dem Beginn des Anspruches auf den Bezug vorangeht.
 (2) Scheidet ein Mitglied der Landesregierung aus seiner Funktion aus, so ist der Ruhebezug im Sinne des § 30 neu zu bemessen.
 (3) Wird der Empfänger eines Ruhebezuges zu einem der Präsidenten des Landtages gewählt oder ist er Mitglied des Landtages, so ist der Ruhebezug nach dem Ausscheiden aus der Funktion unter Berücksichtigung der Funktionsdauer im Sinne des § 28 Abs. 3 und 4 neu zu bemessen.
 
