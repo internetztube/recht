@@ -96,6 +96,12 @@ Den im § 1 Z. 1 bis 10 und 12 bis 15 bezeichneten, im Geltungsgebiete dieses Ge
 - 2. der Aufwertungsschlüssel durch eine unbedenkliche Urkunde bewiesen wird. Der Beweis entfällt, wenn Aufwertungsschlüssel ein vom Österreichischen Statistischen Zentralamt verlautbarter Verbraucherpreisindex oder die Höhe des Aufwertungsschlüssels gesetzlich bestimmt ist.
 (3) Ist nach einem Exekutionstitel ein Anspruch wertgesichert zu zahlen, ohne daß hiezu Näheres bestimmt ist, so gilt als Aufwertungsschlüssel der vom Österreichischen Statistischen Zentralamt verlautbarte, für den Monat der Schaffung des Exekutionstitels gültige Verbraucherpreisindex. Der Anspruch vermindert oder erhöht sich in dem Maß, als sich der Verbraucherpreisindex gegenüber dem Zeitpunkt der Schaffung des Exekutionstitels ändert. Änderungen sind so lange nicht zu berücksichtigen, als sie 10% der bisher maßgebenden Indexzahl nicht übersteigen.
 
+## § 8a
+<!-- {"label":"§ 8a","id":"NOR40041548","since":"2004-01-01","amended_by":"BGBl. I Nr. 31/2003"} -->
+
+**Variable Zinsen**
+§ 8a. Die Exekution ist bezüglich der Zinsen auch dann zu bewilligen, wenn der Zinssatz in einer bestimmten Zahl von Prozentpunkten über dem Basiszinssatz ausgedrückt wird. Eines Nachweises des Basiszinssatzes bedarf es nicht.
+
 ## § 9
 <!-- {"label":"§ 9","id":"NOR12020930","since":"1898-01-01"} -->
 
@@ -188,10 +194,29 @@ Wenn die Execution auf ein unbewegliches, in einer Landtafel, in einem Berg- ode
 (3) Zur Antragstellung ist sowohl der betreibende Gläubiger wie der Verpflichtete befugt. Durch die Antragstellung wird der Fortgang des Executionsverfahrens nicht aufgehalten. Gegen die Anordnung des Oberlandesgerichtes findet ein Recurs nicht statt. Das Oberlandesgericht kann vor seiner Entscheidung den in Frage kommenden Executionsgerichten oder einzelnen derselben eine Äußerung abfordern.
 
 ## § 23
-<!-- {"label":"§ 23","id":"NOR12020945","since":"1929-07-31","amended_by":"BGBl. Nr. 222/1929"} -->
+<!-- {"label":"§ 23","id":"NOR40041549","since":"2004-01-01","amended_by":"BGBl. I Nr. 31/2003"} -->
 
-§. 23.
-Befinden sich an einem Orte mehrere Gerichte, so kann durch Verordnung einem oder einzelnen dieser Gerichte die Ausübung der durch das gegenwärtige Gesetz den Exekutionsgerichten zugewiesenen gerichtlichen Geschäfte für den Ort oder für den Sprengel einzelner, der am Orte befindlichen Gerichte ganz oder zum Teil übertragen werden.
+Auktionshallen
+§ 23. (1) Bei folgenden Bezirksgerichten sind Auktionshallen zu führen:
+- 1. Bezirksgericht Donaustadt,
+- 2. Bezirksgericht für Zivilrechtssachen Graz,
+- 3. Bezirksgericht Innsbruck,
+- 4. Bezirksgericht Klagenfurt,
+- 5. Bezirksgericht Leoben,
+- 6. Bezirksgericht Mödling und
+- 7. Bezirksgericht Salzburg.
+(2) Der Bundesminister für Justiz kann durch Verordnung weitere Auktionshallen errichten, wenn eine unter Berücksichtigung des jeweiligen Einzugsgebiets und Geschäftsanfalls vorzunehmende Bedarfsprüfung ergibt, dass die Vorteile, vor allem die Vereinfachung des Verwertungsverfahrens und die Steigerung der Verkaufserlöse, den mit der Errichtung und dem Betrieb der Auktionshalle verbundenen Aufwand voraussichtlich überwiegen. Sind diese Voraussetzungen nicht mehr gegeben, so kann der Bundesminister für Justiz durch Verordnung Auktionshallen nach Abs. 1 und solche, die mit Verordnung errichtet wurden, schließen.
+
+## § 23a
+<!-- {"label":"§ 23a","id":"NOR40041550","since":"2004-01-01","amended_by":"BGBl. I Nr. 31/2003"} -->
+
+**Lagerzins**
+§ 23a. (1) Für die Lagerung in der Auktionshalle ist ein Lagerzins zu entrichten. Er beträgt bei Verwahrung nach § 259 EO für jeden angefangenen Monat der Verwahrung 1/2% vom Wert der eingelagerten Sachen; sonst für einen Tag 1%. Ist die Sache bereits verkauft worden, so ist Bemessungsgrundlage das Meistbot oder der Kaufpreis, sonst der Schätzwert oder mangels einer Schätzung der vom Vollstreckungsorgan bei der Pfändung angegebene voraussichtlich erzielbare Erlös.
+(2) Zur Zahlung sind verpflichtet
+- 1. der betreibende Gläubiger für die Verwahrung nach § 259;
+- 2. der Ersteher oder der Käufer, wenn er die erworbenen Sachen nicht rechtzeitig weggebracht hat, beginnend mit dem zweiten Tag nach der Versteigerung oder dem Verkauf;
+- 3. der Verpflichtete oder ein sonstiger Empfangsberechtigter, wenn er innerhalb von 14 Tagen nach Zustellung der Aufforderung die Sache nicht abgeholt hat, beginnend mit dem fünfzehnten Tag nach Zustellung der Aufforderung.
+(3) Der Lagerzins ist von dem Gericht, bei dem die Auktionshalle eingerichtet ist, vorzuschreiben und nach den Bestimmungen des Gerichtlichen Einbringungsgesetzes 1962 einzubringen. Für die Einbringung des Lagerzinses bei Verwahrung gilt außerdem § 274b Abs. 2 sinngemäß.
 
 ## § 24
 <!-- {"label":"§ 24","id":"NOR12038076","since":"1996-07-01","amended_by":"BGBl. Nr. 519/1995"} -->
@@ -201,13 +226,41 @@ Befinden sich an einem Orte mehrere Gerichte, so kann durch Verordnung einem ode
 (2) Sind bei einem Gericht zumindest zwei Gerichtsvollzieher tätig, so sind die Geschäfte nach Gebieten aufzuteilen.
 
 ## § 25
-<!-- {"label":"§ 25","id":"NOR12038077","since":"1996-07-01","amended_by":"BGBl. Nr. 519/1995"} -->
+<!-- {"label":"§ 25","id":"NOR40041551","since":"2004-01-01","amended_by":"BGBl. I Nr. 31/2003"} -->
 
 Thätigkeit der Vollstreckungsorgane.
 §. 25.
-(1) Die Vollstreckungsorgane haben sich bei Ausübung ihrer Tätigkeit innerhalb des ihnen durch das Gesetz zugewiesenen Wirkungskreises und der erteilten Aufträge zu halten.
-(2) Die Vollstreckungsorgane sind berechtigt, die mittels der Execution zu erzwingenden Zahlungen oder sonstigen Leistungen in Empfang zu nehmen, über das Empfangene wirksam zu quittiren und dem Verpflichteten, wenn er durch die Leistung seine Verbindlichkeit erfüllt hat, auf Verlangen die ihnen zu diesem Zwecke vom Gerichte oder vom betreibenden Gläubiger eingehändigten Schuldurkunden auszuliefern. Das Recht des Verpflichteten, nachträglich noch eine Quittung des Gläubigers zu fordern, wird hiedurch nicht berührt. Der Gläubiger kann während des Executionsverfahrens die ihm als Gegenleistung obliegende Übergabe einer Urkunde, einer Geldsumme oder sonstiger Sachen an den Verpflichteten rechtswirksam durch die Vollstreckungsorgane bewerkstelligen lassen.
+(1) Die Vollstreckungsorgane haben sich bei Ausübung ihrer Tätigkeit innerhalb des ihnen durch das Gesetz zugewiesenen Wirkungskreises und der erteilten Aufträge zu halten. Die Vollstreckungsorgane haben die ihnen zugeteilten Aufträge ohne Verzug und unter Bedachtnahme auf eine Minimierung der Wegstrecken möglichst nach der Reihenfolge ihrer Zuteilung zu vollziehen.
+(2) Die Übergabe des Exekutionsakts an das Vollstreckungsorgan enthält den Auftrag, Exekutionshandlungen so lange vorzunehmen, bis der Auftrag erfüllt ist oder feststeht, dass er nicht erfüllt werden kann.
+(3) Das Vollstreckungsorgan hat die erste Vollzugshandlung innerhalb von vier Wochen ab Erhalt des Vollzugsauftrags durchzuführen.
+
+## § 25a
+<!-- {"label":"§ 25a","id":"NOR40041552","since":"2004-01-01","amended_by":"BGBl. I Nr. 31/2003"} -->
+
+**Aufforderung zur Leistung**
+§ 25a. (1) Das Vollstreckungsorgan hat am Vollzugsort unmittelbar vor dem Vollzug den Verpflichteten zur Leistung der hereinzubringenden Forderung aufzufordern.
+(2) Die Vollstreckungsorgane sind berechtigt, die durch die Exekution zu erzwingenden Zahlungen oder sonstigen Leistungen in Empfang zu nehmen, diese wirksam zu quittieren und dem Verpflichteten, wenn er durch die Leistung seine Verbindlichkeit erfüllt hat, auf Verlangen die ihnen zu diesem Zweck vom Gericht oder vom betreibenden Gläubiger ausgehändigten Schuldurkunden zu übergeben. Das Recht des Verpflichteten, nachträglich noch eine Quittung des Gläubigers zu fordern, wird hiedurch nicht berührt. Der Gläubiger kann während des Exekutionsverfahrens die ihm als Gegenleistung obliegende Übergabe einer Urkunde, einer Geldsumme oder sonstiger Sachen an den Verpflichteten rechtswirksam durch die Vollstreckungsorgane bewerkstelligen lassen.
 (3) Die Vollstreckungsorgane sind auch berechtigt, Schecks zahlungshalber entgegenzunehmen.
+
+## § 25b
+<!-- {"label":"§ 25b","id":"NOR40041553","since":"2004-01-01","amended_by":"BGBl. I Nr. 31/2003"} -->
+
+Vollzugsort
+§ 25b. (1) Das Vollstreckungsorgan hat den Vollzugsauftrag an dem im Antrag auf Exekutionsbewilligung genannten Ort zu vollziehen, außer es ist ihm bekannt, dass die Vollzugshandlung dort nicht durchgeführt werden kann.
+(2) Sind dem Vollstreckungsorgan Orte, wo die Exekution erfolgreich durchgeführt werden kann, bekannt oder können solche durch zumutbare Erhebungen von ihm in Erfahrung gebracht werden, so hat er diese von Amts wegen aufzusuchen.
+(3) Die Vollstreckungsorgane dürfen die Grenzen ihres Gebiets sowie die Grenzen des Bezirksgerichtssprengels überschreiten. Sie dürfen stattdessen auch das nach dem voraussichtlichen Vollzugsort zuständige Vollstreckungsorgan um die Vornahme der Amtshandlung ersuchen. Das ersuchte Vollstreckungsorgan wird dabei im Auftrag des Gerichts, das den Vollzug angeordnet hat, tätig.
+
+## § 25c
+<!-- {"label":"§ 25c","id":"NOR40041554","since":"2004-01-01","amended_by":"BGBl. I Nr. 31/2003"} -->
+
+**Kontaktaufnahme mit dem Verpflichteten**
+§ 25c. Wird der Verpflichtete bei einem Vollzugsversuch nicht angetroffen, so kann das Vollstreckungsorgan diesen auffordern, sich bei ihm zu melden, wenn der Zweck der Exekution dadurch nicht vereitelt wird.
+
+## § 25d
+<!-- {"label":"§ 25d","id":"NOR40041555","since":"2004-01-01","amended_by":"BGBl. I Nr. 31/2003"} -->
+
+**Bericht des Vollstreckungsorgans**
+§ 25d. Das Vollstreckungsorgan hat über die Durchführung des Vollzugs oder die entgegenstehenden Hindernisse und spätestens vier Monate nach Erhalt des Vollzugsauftrags dem Gericht und dem betreibenden Gläubiger über den Stand des Verfahrens zu berichten.
 
 ## § 26
 <!-- {"label":"§ 26","id":"NOR12038991","since":"1997-05-01","amended_by":"BGBl. Nr. 759/1996"} -->
@@ -216,6 +269,18 @@ Thätigkeit der Vollstreckungsorgane.
 (1) Die Vollstreckungsorgane sind befugt, soweit es der Zweck der Exekution erfordert, die Wohnung des Verpflichteten, dessen Behältnisse, und wenn nötig, mit entsprechender Schonung der Person, selbst die vom Verpflichteten getragene Kleidung zu durchsuchen. Verschlossene Haus-, Wohnungs- und Zimmertüren sowie verschlossene Behältnisse dürfen sie ungeachtet geringfügiger Beschädigungen zum Zweck der Exekution öffnen lassen; Haus- und Wohnungstüren durch Auswechseln des Schlosses jedoch nur dann, wenn der Schlüssel zum neuen Schloß jederzeit behoben werden kann. Wenn jedoch weder der Verpflichtete noch eine zu seiner Familie gehörende oder von ihm zur Obsorge bestellte volljährige Person anwesend ist, sind den vorerwähnten Exekutionshandlungen zwei vertrauenswürdige, volljährige Personen als Zeugen beizuziehen.
 (2) Die Vollstreckungsorgane können zur Beseitigung eines ihnen entgegengestellten Widerstands die den Sicherheitsbehörden zur Verfügung stehenden Organe des öffentlichen Sicherheitsdienstes unmittelbar um Unterstützung ersuchen. Wegen Erwirkung militärischer Hilfe haben sie sich an den Vorsteher des Executionsgerichtes zu wenden.
 (3) Bei Executionen gegen activ dienende Personen der bewaffneten Macht oder der Gendarmerie ist, wenn nicht Gefahr am Verzuge ist, behufs Beseitigung eines Widerstandes die Unterstützung des militärischen Vorgesetzten des Verpflichteten anzusuchen.
+
+## § 26a
+<!-- {"label":"§ 26a","id":"NOR40041556","since":"2004-01-01","amended_by":"BGBl. I Nr. 31/2003"} -->
+
+Öffnen der verschlossenen Haus- und Wohnungstüren
+§ 26a. (1) Verschlossene Haus- und Wohnungstüren dürfen geöffnet werden, wenn diese
+- 1. bei einem Vollzugsversuch, der bei Unternehmen zur Geschäftszeit, sonst an Samstagen, Sonntagen und gesetzlichen Feiertagen sowie zur Nachtzeit durchgeführt wurde, versperrt waren oder
+- 2. wahrscheinlich über vier Monate versperrt sein werden oder
+- 3. bei der dem Verpflichteten bekannt gegebenen Vollzugszeit versperrt sind oder
+- 4. die am Vollzugsort anwesende Person nicht öffnet und der betreibende Gläubiger nicht auf eine Öffnung verzichtet hat.
+(2) Das Vollstreckungsorgan hat den betreibenden Gläubiger zum Erlag eines Kostenvorschusses aufzufordern. Dieser kann auch die zur Öffnung erforderlichen Arbeitskräfte bereitstellen, wenn er dies während der zum Erlag des Kostenvorschusses offen stehenden Frist bekannt gibt.
+(3) Die Kosten des Schlossers sind einstweilen vom betreibenden Gläubiger und bei Vorhandensein mehrerer betreibender Gläubiger von allen nach dem Verhältnis der vollstreckbaren Forderungen zu tragen.
 
 ## § 27
 <!-- {"label":"§ 27","id":"NOR12020949","since":"1989-08-01","amended_by":"BGBl. Nr. 343/1989"} -->
@@ -237,15 +302,14 @@ In das Eigenthum einer unter staatlicher Aufsicht stehenden, dem öffentlichen V
 Gegen eine in Ausübung des Dienstes befindliche Person der bewaffneten Macht oder der Gendarmerie darf mit dem Executionsvollzuge erst begonnen werden, nachdem dem vorgesetzten Commando dieser Personen von der Bewilligung der Execution Anzeige gemacht wurde.
 
 ## § 30
-<!-- {"label":"§ 30","id":"NOR12038079","since":"1996-07-01","amended_by":"BGBl. Nr. 519/1995"} -->
+<!-- {"label":"§ 30","id":"NOR40041557","since":"2004-01-01","amended_by":"BGBl. I Nr. 31/2003"} -->
 
-§. 30.
-(1) An Samstagen, Sonntagen und gesetzlichen Feiertagen sowie zur Nachtzeit dürfen Exekutionshandlungen nur
+**Vollzugszeit**
+§ 30. (1) Das Vollstreckungsorgan hat die Zeit des Vollzugs selbst zu wählen. Hiebei ist darauf Bedacht zu nehmen, wann der Vollzug am wahrscheinlichsten erfolgreich durchgeführt werden kann.
+(2) An Samstagen, Sonntagen und gesetzlichen Feiertagen sowie von 22 bis 6 Uhr darf das Vollstreckungsorgan Exekutionshandlungen nur
 - 1. in dringenden Fällen, insbesondere wenn der Zweck der Exekution nicht anders erreicht werden kann, oder
-- 2. wenn ein Vollzugsversuch an Werktagen zur Tageszeit erfolglos war
-auf Anordnung des Exekutionsgerichts vorgenommen werden.
-(2) Der Beschluss, durch welchen die Erlaubnis ertheilt wird, ist dem Verpflichteten auf Verlangen bei der Executionshandlung in schriftlicher Fassung vorzuweisen.
-(3) Die Ertheilung oder Versagung dieser Erlaubnis kann durch ein Rechtsmittel nicht angefochten werden.
+- 2. wenn ein Vollzugsversuch an Werktagen zur Tageszeit erfolglos war,
+vornehmen.
 
 ## § 31
 <!-- {"label":"§ 31","id":"NOR12038080","since":"1995-10-01","amended_by":"BGBl. Nr. 519/1995"} -->
@@ -352,20 +416,20 @@ der Execution.
 (2) Außerdem ist die Execution einzuschränken, wenn sie in größerem Umfange vollzogen wurde, als zur Erzielung vollständiger Befriedigung des Gläubigers nothwendig ist. Der Entscheidung über einen darauf gerichteten Antrag hat eine Einvernehmung des betreibenden Gläubigers voranzugehen.
 
 ## § 42
-<!-- {"label":"§ 42","id":"NOR12038082","since":"1995-10-01","amended_by":"BGBl. Nr. 519/1995"} -->
+<!-- {"label":"§ 42","id":"NOR40041558","since":"2004-01-01","amended_by":"BGBl. I Nr. 31/2003"} -->
 
 §. 42.
 (1) Die Aufschiebung (Hemmung) der Execution kann auf Antrag angeordnet werden:
 - 1. wenn eine Klage auf Ungiltig- oder Unwirksamerklärung oder auf Aufhebung eines der im §. 1 angeführten, einer bewilligten Execution zugrunde liegenden Executionstitels erhoben wird;
 - 2. wenn in Bezug auf einen der im §. 1 angeführten Executionstitel die Wiederaufnahme des Verfahrens oder die Wiedereinsetzung in den vorigen Stand begehrt oder wenn die Aufhebung eines Schiedsspruches (§. 1 Z 16) im Klagewege beantragt wird;
-2 a. wenn gegen das der Exekution zu Grunde liegende Berufungsurteil außerordentliche Revision (§ 505 Abs. 3 ZPO) erhoben worden ist;
+- 2a. wenn gegen das der Exekution zu Grunde liegende Berufungsurteil außerordentliche Revision (§ 505 Abs. 3 ZPO) erhoben worden ist;
 - 3. wenn gemäß § 39 Abs. 1 Z 2 bis 4, 6, 8 und 10 oder § 40 die Einstellung der Exekution beantragt wird;
 - 4. wenn die Execution wegen eines Anspruches stattfindet, der von einer Zug um Zug zu bewirkenden Gegenleistung des betreibenden Gläubigers abhängig ist, und der Gläubiger weder die ihm obliegende Gegenleistung bewirkt hat, noch dieselbe zu bewirken oder sicherzustellen bereit ist;
 - 5. wenn eine der in den §§. 35, 36 und 37 erwähnten Klagen erhoben wird, wenn aus anderen Gründen auf Unzulässigerklärung der Execution geklagt wird (§. 39 Z 5) oder wenn gemäß §. 35 Absatz 2, Einwendungen gegen den Anspruch bei der Behörde erhoben werden, von welcher einer der im §. 1 Z 10 und 12 bis 14 angeführten Executionstitel ausgegangen ist;
 - 6. wenn eine Einberufung der Verlassenschaftsgläubiger (§. 813 a. b. G. B.) bewilligt wird;
 - 7. wenn der die Execution bewilligende Beschluss des Gerichtes mittels Recurs angefochten wird;
 - 8. wenn gegen einen Vorgang des Executionsvollzuges Beschwerde geführt wird und die für die Entscheidung darüber erforderliche Einvernehmung der Parteien oder sonstigen Betheiligten nicht unverzüglich stattfinden kann (§. 68);
-- 9. wenn die Aufhebung oder Abänderung der rechtskräftigen Vollstreckbarerklärung nach § 84c beantragt wird.
+- 9. wenn die Aufhebung oder Abänderung der rechtskräftigen Vollstreckbarerklärung beantragt wird.
 (2) Die Aufschiebung der Exekution kann ferner in den Fällen des § 7 Absatz 3 und 4, auf Begehren der Stelle, der die Aufhebung obliegt, oder auf Antrag eines Beteiligten angeordnet werden.
 
 ## § 43
@@ -397,12 +461,17 @@ der Execution.
 (2) Sofern nicht für einzelne Fälle etwas anderes angeordnet ist, sind Anträge auf Einstellung, Einschränkung oder Aufschiebung der Execution, sowie Anträge auf Wiederaufnahme einer aufgeschobenen Execution bei dem Gerichte, bei dem die Bewilligung der Execution in erster Instanz beantragt wurde, oder beim Executionsgerichte anzubringen, je nachdem der Antrag vor oder nach Beginn des Executionsvollzuges gestellt wird.
 (3) Sofern nicht für einzelne Fälle etwas anderes angeordnet ist oder schon eine rechtskräftige Entscheidung über die Einstellung oder Einschränkung der Exekution vorliegt, sind die Parteien vor der Entscheidung über Anträge auf Einstellung oder Einschränkung der Exekution, die nicht vom betreibenden Gläubiger selbst gestellt werden, einzuvernehmen (§ 55 Abs. 1).
 
-## § 46
-<!-- {"label":"§ 46","id":"NOR12020968","since":"1989-08-01","amended_by":"BGBl. Nr. 343/1989"} -->
+## § 45a
+<!-- {"label":"§ 45a","id":"NOR40041559","since":"2004-01-01","amended_by":"BGBl. I Nr. 31/2003"} -->
 
-§. 46.
-(1) Das Vollstreckungsorgan darf ohne vorgängige richterliche Weisung mit der Vollziehung der ihm aufgetragenen Executionshandlung nur dann innehalten, wenn ihm dargethan wird, dass der betreibende Gläubiger nach Erlassung des vom Vollstreckungsorgan auszuführenden Auftrages des Executionsgerichtes befriedigt worden ist, Stundung bewilligt hat oder von der Fortsetzung des Executionsverfahrens abgestanden ist.
-(2) Ist vom Verpflichteten eine bestimmte Summe Geld zu leisten, so genügt es, wenn er einen Postaufgabeschein vorlegt, aus dem sich ergibt, dass diese Summe nach dem im ersten Absatze angegebenen Zeitpunkte zur Auszahlung an den Gläubiger bei der Post eingezahlt wurde. In allen übrigen Fällen muss der Nachweis der im ersten Absatze bezeichneten Umstände durch in Urschrift vorgelegte öffentliche oder öffentlich beglaubigte Urkunden erbracht werden.
+**Zahlungsvereinbarung**
+§ 45a. Die Exekution ist auf Antrag des betreibenden Gläubigers oder mit dessen Zustimmung durch Beschluss ohne Auferlegung einer Sicherheitsleistung aufzuschieben, wenn zwischen den Parteien eine Zahlungsvereinbarung getroffen wurde. Sie kann erst nach Ablauf von drei Monaten ab Einlangen des Aufschiebungsantrags bei Gericht fortgesetzt werden. Wird die Fortsetzung nicht innerhalb von zwei Jahren beantragt, so ist die Exekution einzustellen.
+
+## § 46
+<!-- {"label":"§ 46","id":"NOR40041560","since":"2004-01-01","amended_by":"BGBl. I Nr. 31/2003"} -->
+
+**Nachweis der Befriedigung**
+§ 46. Das Vollstreckungsorgan darf mit der Vollziehung der ihm aufgetragenen Exekutionshandlung nur dann innehalten, wenn ihm nachgewiesen wird, dass der betreibende Gläubiger nach Erlassung des Exekutionstitels befriedigt worden ist, Stundung bewilligt hat oder von der Fortsetzung des Exekutionsverfahrens abgestanden ist.
 
 ## § 47
 <!-- {"label":"§ 47","id":"NOR12038084","since":"1995-10-01","amended_by":"BGBl. Nr. 519/1995"} -->
@@ -416,11 +485,11 @@ Vermögensverzeichnis
 (4) Das Exekutionsgericht kann auf Anregung des betreibenden Gläubigers oder von Amts wegen noch andere nach den gegebenen Verhältnissen zur Ermittlung der herauszugebenden oder in Exekution zu ziehenden Sachen dienliche Fragen in das Vermögensverzeichnis aufnehmen.
 
 ## § 48
-<!-- {"label":"§ 48","id":"NOR12020970","since":"1992-03-01","amended_by":"BGBl. Nr. 628/1991"} -->
+<!-- {"label":"§ 48","id":"NOR40041561","since":"2004-01-01","amended_by":"BGBl. I Nr. 31/2003"} -->
 
 Erzwingung der Vorlage und Unterfertigung
 des Vermögensverzeichnisses
-§ 48. (1) Erscheint der ordnungsgemäß geladene Verpflichtete ohne genügende Entschuldigung nicht bei Gericht, um das Vermögensverzeichnis vorzulegen und zu unterfertigen, oder verweigert der Verpflichtete ungerechtfertigterweise die Vorlage des Vermögensverzeichnisses oder dessen Unterfertigung vor dem Vollstreckungsorgan, so hat das Gericht die zwangsweise Vorführung des Verpflichteten anzuordnen.
+§ 48. (1) Erscheint der ordnungsgemäß geladene Verpflichtete ohne genügende Entschuldigung nicht bei Gericht, um das Vermögensverzeichnis vorzulegen und zu unterfertigen, so hat das Gericht die zwangsweise Vorführung des Verpflichteten anzuordnen. Der Auftrag an das Vollstreckungsorgan zur zwangsweisen Vorführung erfasst auch die Aufnahme des Vermögensverzeichnisses. Wurde dem Vollstreckungsorgan der Auftrag erteilt, ein Vermögensverzeichnis aufzunehmen, und verweigert der Verpflichtete ungerechtfertigter Weise die Vorlage des Vermögensverzeichnisses oder dessen Unterfertigung vor dem Vollstreckungsorgan, so hat das Vollstreckungsorgan den Verpflichteten zwangsweise vorzuführen.
 (2) Wenn der Verpflichtete die Vorlage des Vermögensverzeichnisses oder dessen Unterfertigung vor Gericht ungerechtfertigterweise verweigert, hat das Exekutionsgericht zu deren Erzwingung die Haft zu verhängen. Die Haft ist nach den §§ 360 bis 366 zu vollziehen. Sie darf in ihrer Gesamtdauer sechs Monate nicht überschreiten und endet, sobald der Verpflichtete das Vermögensverzeichnis vorlegt und vor Gericht unterfertigt.
 (3) Der verhaftete Verpflichtete kann zu jeder Zeit beim Bezirksgericht des Haftorts ein Vermögensverzeichnis vorlegen und beantragen, zu dessen Unterfertigung vor diesem Gericht zugelassen zu werden. Dem Antrag ist ohne weiteres Verfahren stattzugeben.
 (4) Die Verhängung der Haft verliert ihre Wirksamkeit, wenn sie nicht innerhalb eines Jahres vollzogen worden ist. Der Verpflichtete kann jedoch neuerlich zur Vorlage eines Vermögensverzeichnisses und zu dessen Unterfertigung vor Gericht verhalten werden. Auch die Haft kann unter den in Abs. 2 bezeichneten Voraussetzungen neuerlich verhängt werden.
@@ -462,15 +531,16 @@ Im Executionsverfahren können die Parteien und sonstigen Betheiligten sowohl in
 (3) Eine Abschrift des Protokolles über einen mündlich vorgebrachten Antrag ist dem Gegner bei der Mittheilung des Beschlusses nur dann zuzustellen, wenn das Protokoll für die Beurtheilung der Gesetzmäßigkeit des gefaßten Beschlusses wesentliche aus dem Beschlusse selbst nicht ersichtliche Angaben enthält.
 
 ## § 54
-<!-- {"label":"§ 54","id":"NOR40013309","since":"2001-07-01","amended_by":"BGBl. I Nr. 135/2000"} -->
+<!-- {"label":"§ 54","id":"NOR40041562","since":"2004-01-01","amended_by":"BGBl. I Nr. 31/2003"} -->
 
 §. 54.
 (1) Der Antrag auf Executionsbewilligung muss neben den sonst vorgeschriebenen besonderen Angaben und Belegen enthalten:
 - 1. die genaue Bezeichnung des Antragstellers und desjenigen, wider welchen die Execution geführt werden soll, sowie die Angabe aller für die Ermittlung des Executionsgerichtes wesentlichen Umstände;
 - 2. die bestimmte Angabe des Anspruches, wegen dessen die Execution stattfinden soll, und des dafür vorhandenen Executionstitels. Bei Geldforderungen sind auch
   - a) der Betrag, der im Exekutionsweg hereingebracht werden soll,
-  - b) die beanspruchten Nebengebühren und
-  - c) der Anspruch, der sich auf Grund einer Wertsicherungsklausel ergibt,
+  - b) die beanspruchten Nebengebühren,
+  - c) bei variablen Zinsen ein prozentmäßiger Zinssatz, soweit er feststeht, und
+  - d) der Anspruch, der sich auf Grund einer Wertsicherungsklausel ergibt,
 anzugeben;
 - 3. die Bezeichnung der anzuwendenden Executionsmittel und bei
 Execution auf das Vermögen, die Bezeichnung der Vermögenstheile, auf welche Execution geführt werden soll, sowie des Ortes, wo sich dieselben befinden, und endlich alle jene Angaben, welche nach Beschaffenheit des Falles für die vom bewilligenden Gerichte oder vom Executionsgerichte im Interesse der Executionsführung zu erlassenden Verfügungen von Wichtigkeit sind.
@@ -490,12 +560,12 @@ Execution auf das Vermögen, die Bezeichnung der Vermögenstheile, auf welche Ex
 - 4. § 453a Z 6 ZPO und § 89e Abs. 1 GOG sind sinngemäß anzuwenden.
 
 ## § 54b
-<!-- {"label":"§ 54b","id":"NOR40021407","since":"2002-01-01","amended_by":"BGBl. I Nr. 98/2001"} -->
+<!-- {"label":"§ 54b","id":"NOR40041563","since":"2004-01-01","amended_by":"BGBl. I Nr. 31/2003"} -->
 
 Vereinfachtes Bewilligungsverfahren
 § 54b. (1) Das Gericht hat über einen Exekutionsantrag im vereinfachten Bewilligungsverfahren zu entscheiden, wenn
 - 1. der betreibende Gläubiger Exekution wegen Geldforderungen, nicht jedoch auf das unbewegliche Vermögen beantragt,
-- 2. die hereinzubringende Forderung an Kapital 10 000 Euro nicht übersteigt; Prozeßkosten oder Nebengebühren sind nur dann zu berücksichtigen, wenn sie allein Gegenstand des durchzusetzenden Anspruchs sind,
+- 2. die hereinzubringende Forderung an Kapital 10 000 Euro nicht übersteigt; Prozesskosten oder Nebengebühren sind nur dann zu berücksichtigen, wenn sie allein Gegenstand des durchzusetzenden Anspruchs sind; bei einer Exekution wegen Forderungen auf wiederkehrende Leistungen sind nur die bereits fälligen Ansprüche maßgebend,
 - 3. die Vorlage anderer Urkunden als des Exekutionstitels nicht vorgeschrieben ist,
 - 4. sich der betreibende Gläubiger auf einen inländischen oder rechtskräftig für vollstreckbar erklärten ausländischen Exekutionstitel stützt und
 - 5. der betreibende Gläubiger nicht bescheinigt hat, daß ein vorhandenes Exekutionsobjekt durch Zustellung der Exekutionsbewilligung vor Vornahme der Pfändung der Exekution entzogen würde.
@@ -571,11 +641,12 @@ Mutwillensstrafe
 (2) Von der Erstreckung einer zur mündlichen Verhandlung, zur Einvernehmung von Parteien oder sonstigen Betheiligten, zur Anbringung von Anträgen, Erinnerungen und Einwendungen oder zur Erhebung eines Widerspruches bestimmten Tagsatzung sind die trotz gehöriger Ladung zur ersten Tagsatzung nicht erschienenen Personen nicht zu verständigen.
 
 ## § 58
-<!-- {"label":"§ 58","id":"NOR12020981","since":"1989-08-01","amended_by":"BGBl. Nr. 343/1989"} -->
+<!-- {"label":"§ 58","id":"NOR40041564","since":"2004-01-01","amended_by":"BGBl. I Nr. 31/2003"} -->
 
-§. 58.
+**§. 58.**
 (1) Die im gegenwärtigen Gesetze bestimmten Fristen sind, wenn nicht bezüglich einzelner derselben etwas anderes angeordnet ist, unerstreckbar.
 (2) Eine Wiedereinsetzung in den vorigen Stand findet wegen Versäumens einer Frist oder einer Tagsatzung nicht statt; dies gilt jedoch nicht für die im Laufe eines Executionsverfahrens und aus Anlass desselben sich ergebenden Processe, die nach den Bestimmungen der Civilprocessordnung zu verhandeln und zu entscheiden sind.
+(3) Beginnt eine Frist mit dem Einlangen eines Antrags bei Gericht und wird die mit dem Antrag verbundene Rechtsfolge auch bei einer Zustimmung zum Antrag des Antragsgegners vorgesehen, so beginnt in diesem Fall die Frist mit dem Einlangen der Zustimmung bei Gericht oder mangels einer solchen mit dem Ablauf der zur Äußerung festgelegten Frist.
 
 ## § 59
 <!-- {"label":"§ 59","id":"NOR12020982","since":"1989-08-01","amended_by":"BGBl. Nr. 343/1989"} -->
@@ -607,12 +678,12 @@ Wenn eine Executionshandlung vom Vollstreckungsorgane nicht gesetzgemäß oder a
 Sofern nicht ein durch Klage eingeleiteter Streit zu entscheiden ist oder das Gesetz etwas anderes anordnet, erfolgen die gerichtlichen Entscheidungen im Executionsverfahren und alle in diesem Verfahren vorkommenden gerichtlichen Verfügungen durch Beschluss.
 
 ## § 63
-<!-- {"label":"§ 63","id":"NOR12020986","since":"1898-01-01"} -->
+<!-- {"label":"§ 63","id":"NOR40041565","since":"2004-01-01","amended_by":"BGBl. I Nr. 31/2003"} -->
 
-§. 63.
+**§. 63.**
 Der Beschluss, durch welchen die Execution bewilligt wird, hat insbesondere zu enthalten:
 - 1. Namen, Wohnort und Beschäftigung des betreibenden Gläubigers und des Verpflichteten;
-- 2. den zu vollstreckenden Anspruch unter genauer Bezeichnung seines Inhaltes und Gegenstandes, sowie aller etwaigen Nebengebühren; bei verzinslichen Forderungen ist der Zinsfuß und der Tag anzugeben, von welchem an die Zinsen rückständig sind;
+- 2. den zu vollstreckenden Anspruch unter genauer Bezeichnung seines Inhaltes und Gegenstandes, sowie aller etwaigen Nebengebühren; bei verzinslichen Forderungen ist der Zinsfuß und der Tag anzugeben, von welchem an die Zinsen rückständig sind; bei variablen Zinsen ist ein prozentmäßiger Zinssatz nur anzugeben, soweit er feststeht;
 - 3. die Angabe der anzuwendenden Executionsmittel;
 - 4. bei einer Execution in das Vermögen des Verpflichteten die Bezeichnung der zum Zwecke der Befriedigung des betreibenden Gläubigers heranzuziehenden Vermögenstheile;
 - 5. die Bezeichnung des Executionsgerichtes.
@@ -715,11 +786,11 @@ Exekutionsverfahrens
 (4) (Anm.: aufgehoben durch BGBl. Nr. 201/1996)
 
 ## § 74
-<!-- {"label":"§ 74","id":"NOR40021410","since":"2002-01-01","amended_by":"BGBl. I Nr. 98/2001"} -->
+<!-- {"label":"§ 74","id":"NOR40041566","since":"2004-01-01","amended_by":"BGBl. I Nr. 31/2003"} -->
 
 Kosten der Execution.
 §. 74.
-(1) Sofern nicht für einzelne Fälle etwas anderes angeordnet ist, hat der Verpflichtete dem betreibenden Gläubiger auf dessen Verlangen alle ihm verursachten, zur Rechtsverwirklichung nothwendigen Kosten des Executionsverfahrens zu erstatten; welche Kosten nothwendig sind, hat das Gericht nach sorgfältiger Erwägung aller Umstände zu bestimmen. Der § 54a ZPO ist auf die Kosten des Exekutionsverfahrens nicht anzuwenden. Ob und in welcher Höhe die vom betreibenden Gläubiger gezahlten Vollzugs- und Wegegebühren zu erstatten sind, ist auch ohne Verlangen zu bestimmen. Übersteigt bei einer Exekution auf bewegliche körperliche Sachen die hereinzubringende Forderung an Kapital 4 000 Euro - Prozeßkosten oder Nebengebühren sind nur dann zu berücksichtigen, wenn sie allein Gegenstand des durchzusetzenden Anspruchs sind -, so sind die Kosten der Beteiligung am Exekutionsvollzug bis zur Pfändung zur Rechtsverwirklichung notwendig, bei geringeren Forderungen jedoch nicht.
+(1) Sofern nicht für einzelne Fälle etwas anderes angeordnet ist, hat der Verpflichtete dem betreibenden Gläubiger auf dessen Verlangen alle ihm verursachten, zur Rechtsverwirklichung nothwendigen Kosten des Executionsverfahrens zu erstatten; welche Kosten nothwendig sind, hat das Gericht nach sorgfältiger Erwägung aller Umstände zu bestimmen. Der § 54a ZPO ist auf die Kosten des Exekutionsverfahrens nicht anzuwenden. Übersteigt bei einer Exekution auf bewegliche körperliche Sachen die hereinzubringende Forderung an Kapital 4 000 Euro - Prozeßkosten oder Nebengebühren sind nur dann zu berücksichtigen, wenn sie allein Gegenstand des durchzusetzenden Anspruchs sind -, so sind die Kosten der Beteiligung am Exekutionsvollzug bis zur Pfändung zur Rechtsverwirklichung notwendig, bei geringeren Forderungen jedoch nicht.
 (2) Der Anspruch auf Ersatz der nicht schon rechtskräftig zuerkannten Exekutionskosten erlischt, wenn deren Bestimmung nicht binnen vier Wochen begehrt wird. Die Frist beginnt mit der Beendigung oder Einstellung der Exekution zu laufen. Entstehen jedoch Kosten erst danach, so gilt § 54 Abs. 2 ZPO.
 (3) Bei der Exekution auf bewegliche körperliche Sachen sind die nach Bewilligung der Exekution entstandenen Kosten erst nach Bericht des Vollstreckungsorgans zu bestimmen.
 (4) Beschlüsse, mit denen die Exekutionskosten bestimmt werden, sind ab deren Erlassung vollstreckbar.
@@ -840,9 +911,10 @@ Einem Antrag auf Vollstreckbarerklärung, der sich auf ein Erkenntnis eines ausl
 so sind die vorstehenden Bestimmungen sinngemäß anzuwenden.
 
 ## § 86
-<!-- {"label":"§ 86","id":"NOR40009501","since":"2000-10-01","amended_by":"BGBl. I Nr. 59/2000"} -->
+<!-- {"label":"§ 86","id":"NOR40041567","since":"2004-01-01","amended_by":"BGBl. I Nr. 31/2003"} -->
 
-§ 86. Die vorstehenden Bestimmungen sind nicht anzuwenden, soweit nach Völkerrecht oder in Rechtsakten der Europäischen Union anderes bestimmt ist.
+§ 86. (1) Die vorstehenden Bestimmungen sind nicht anzuwenden, soweit nach Völkerrecht oder in Rechtsakten der Europäischen Union anderes bestimmt ist.
+(2) Ist zur Vollstreckbarerklärung eines ausländischen Titels auf Grund besonderer Vorschriften eine andere Behörde als das nach § 82 zuständige Gericht berufen, so sind von den Bestimmungen des Zweiten Titels § 84a Abs. 2 und § 84b anzuwenden.
 
 ## § 86a
 <!-- {"label":"§ 86a","id":"NOR12038111","since":"1995-10-01","amended_by":"BGBl. Nr. 519/1995"} -->
@@ -1287,13 +1359,13 @@ Beitritt.
 (4) Das Executionsgericht, das nach den im Absatz 1 bezeichneten Acten die Versteigerung der nämlichen Liegenschaft bewilligt oder um den Vollzug einer bewilligten Versteigerung ersucht wird, hat den Gläubiger, der den Versteigerungsantrag gestellt hat, zu verständigen, dass und welchen anhängigen Versteigerungsverfahren er beigetreten sei. Von jedem Beitritt hat das Exekutionsgericht auch den Verpflichteten zu verständigen.
 
 ## § 140
-<!-- {"label":"§ 140","id":"NOR40009509","since":"2000-10-01","amended_by":"BGBl. I Nr. 59/2000"} -->
+<!-- {"label":"§ 140","id":"NOR40041568","since":"2004-01-01","amended_by":"BGBl. I Nr. 31/2003"} -->
 
 Anordnung und Vorbereitung der Schätzung; Zubehör
 §. 140.
 (1) Das Executionsgericht hat die Schätzung der zu versteigernden Liegenschaft anzuordnen; die Schätzung soll nicht vor Ablauf von drei Wochen seit der Bewilligung der Versteigerung vorgenommen werden.
 (2) Das Exekutionsgericht hat von Amts wegen die für die Schätzung benötigten Unterlagen anderer Behörden, insbesondere über den Einheitswert und über den Grundsteuermeßbetrag, beizuschaffen. Die Behörden sind zur Überlassung derselben verpflichtet.
-(3) Zugleich mit der Schätzung ist das auf der Liegenschaft befindliche Zubehör derselben (§§ 294 bis 297a ABGB; § 169 Berggesetz 1975) zu Gunsten der vollstreckbaren Forderung des betreibenden Gläubigers zu beschreiben und zu schätzen. Für die Beschreibung des Liegenschaftszubehörs sind §§ 253, 254 Abs. 2 und § 257 sinngemäß anzuwenden.
+(3) Zugleich mit der Schätzung ist das auf der Liegenschaft befindliche Zubehör derselben (§§ 294 bis 297a ABGB) zu Gunsten der vollstreckbaren Forderung des betreibenden Gläubigers zu beschreiben und zu schätzen. Für die Beschreibung des Liegenschaftszubehörs haben das Gericht § 257 und der Sachverständige §§ 253 und 254 Abs. 2 sinngemäß anzuwenden.
 
 ## § 141
 <!-- {"label":"§ 141","id":"NOR40009511","since":"2001-09-01","amended_by":"BGBl. I Nr. 59/2000"} -->
@@ -1774,10 +1846,18 @@ Außer den sonst in diesem Gesetze bezeichneten Fällen ist das Versteigerungsve
 - 4. wenn der Verpflichtete vor Beginn der Versteigerung allen betreibenden Gläubigern die volle Befriedigung ihrer vollstreckbaren Forderungen samt Nebengebühren und die Bezahlung der bis dahin aufgelaufenen Kosten des Versteigerungsverfahrens anbietet, die dazu erforderlichen Geldbeträge dem Richter, der den Versteigerungstermin leitet, übergibt oder gerichtlich erlegt und die Einstellung beantragt; soweit die Kosten des Versteigerungsverfahrens noch nicht bestimmt sind, ist zu deren Deckung ein vom Richter festzusetzender Betrag als Sicherstellung zu übergeben.
 
 ## § 200a
-<!-- {"label":"§ 200a","id":"NOR40009570","since":"2000-10-01","amended_by":"BGBl. I Nr. 59/2000"} -->
+<!-- {"label":"§ 200a","id":"NOR40041569","since":"2004-01-01","amended_by":"BGBl. I Nr. 31/2003"} -->
 
-Zahlungsvereinbarung
-§ 200a. Das Versteigerungsverfahren ist auf Antrag des betreibenden Gläubigers oder mit dessen Zustimmung durch Beschluss ohne Auferlegung einer Sicherheitsleistung aufzuschieben, wenn zwischen den Parteien eine Zahlungsvereinbarung getroffen wurde. Ein Aufschub ist bis zum Beginn der Versteigerung möglich. Die Versteigerung kann erst nach Ablauf von drei Monaten ab Einlangen des Aufschiebungsantrags bei Gericht fortgesetzt werden. Wird die Fortsetzung nicht innerhalb eines Jahres beantragt, so ist die Exekution einzustellen.
+**Zahlungsvereinbarung**
+§ 200a. Die Aufschiebung der Exekution wegen einer Zahlungsvereinbarung nach § 45a ist bis zum Beginn der Versteigerung möglich.
+
+## § 200b
+<!-- {"label":"§ 200b","id":"NOR40041570","since":"2004-01-01","amended_by":"BGBl. I Nr. 31/2003"} -->
+
+**Aufschiebung der Exekution bei einer Naturkatastrophe**
+§ 200b. (1) Die Exekution ist auf Antrag des Verpflichteten ohne Auferlegung einer Sicherheitsleistung aufzuschieben, wenn dieser von einer Naturkatastrophe (Hochwasser, Lawine, Schneedruck, Erdrutsch, Bergsturz, Orkan, Erdbeben oder ähnliche Katastrophe vergleichbarer Tragweite) betroffen worden ist, er dadurch in wirtschaftliche Schwierigkeiten geraten ist, die zur Einleitung der Exekution geführt haben, und diese Exekution seine wirtschaftliche Existenz vernichten würde sowie nicht die Gefahr besteht, dass durch sie der betreibende Gläubiger schwer geschädigt, insbesondere seine Forderung ganz oder teilweise uneinbringlich werden könnte. Vor der Entscheidung über die Aufschiebung ist der betreibende Gläubiger zu vernehmen.
+(2) Das Verfahren ist auf Antrag des betreibenden Gläubigers nach Ablauf eines Jahres ab Einlangen des Aufschiebungsantrags oder dann, wenn die Voraussetzungen des Abs. 1 nicht mehr gegeben sind, fortzusetzen.
+(3) Es gibt keinen Kostenersatz zwischen den Parteien.
 
 ## § 201
 <!-- {"label":"§ 201","id":"NOR40009571","since":"2000-10-01","amended_by":"BGBl. I Nr. 59/2000"} -->
@@ -2181,7 +2261,7 @@ Betrifft der Versteigerungsantrag das Recht zur Gewinnung von Erdharzen oder weg
 Nebst den im §. 133, Z. 1 und 2 geforderten Bescheinigungen ist in diesem Falle ein mit dem Datum seiner Ausfertigung versehener amtlicher Auszug aus dem Naphthabuche beizubringen, aus dem sich der letzte Stand dieses Buches in Ansehung des zu verssteigernden Gewinnungsrechtes ergibt.
 
 ## § 249
-<!-- {"label":"§ 249","id":"NOR12037930","since":"1996-07-01","amended_by":"BGBl. Nr. 519/1995"} -->
+<!-- {"label":"§ 249","id":"NOR40041571","since":"2004-01-01","amended_by":"BGBl. I Nr. 31/2003"} -->
 
 Zweiter Titel.
 Execution auf das bewegliche Vermögen.
@@ -2189,14 +2269,9 @@ Erste Abtheilung.
 Execution auf körperliche Sachen.
 §. 249.
 (1) Die Execution auf bewegliche körperliche Sachen erfolgt durch Pfändung und Verkauf derselben.
-(2) Die Übergabe des Exekutionsakts an das Vollstreckungsorgan enthält den Auftrag, Exekutionshandlungen so lange vorzunehmen, bis der Erfolg oder Nichterfolg feststeht. Die Vollstreckungsorgane dürfen die Grenzen ihres Gebiets sowie die Grenzen des Bezirksgerichtssprengels überschreiten und die Amtshandlung im Sprengel ihres bzw. des benachbarten Bezirksgerichts und im ganzen Ort vornehmen. Sie dürfen stattdessen auch das nach der Lage der beweglichen körperlichen Sachen zuständige Vollstreckungsorgan um die Vornahme der Amtshandlung ersuchen. Das ersuchte Vollstreckungsorgan wird dabei im Auftrag des Gerichts, das den Vollzug angeordnet hat, tätig. Werden Gegenstände gepfändet oder ein Vermögensverzeichnis aufgenommen, so hat das Gericht seine Unzuständigkeit auszusprechen und das Verfahren dem zuständigen Exekutionsgericht zu überweisen.
+(2) Der Vollzugsauftrag umfasst auch den Auftrag zur Aufnahme eines Vermögensverzeichnisses.
+(2a) Werden Gegenstände außerhalb des Sprengels des Exekutionsgerichts gepfändet oder wird dort ein Vermögensverzeichnis aufgenommen, so hat das Gericht seine Unzuständigkeit auszusprechen und das Verfahren dem zuständigen Exekutionsgericht zu überweisen.
 (3) Im vereinfachten Bewilligungsverfahren dürfen Vollzugshandlungen frühestens 14 Tage nach Zustellung der Bewilligung der Exekution vorgenommen werden. Sonst ist der Beschluß, durch welchen die Pfändung bewilligt wurde, dem Verpflichteten erst bei Vornahme der Pfändung zuzustellen.
-
-## § 249a
-<!-- {"label":"§ 249a","id":"NOR12038114","since":"1996-07-01"} -->
-
-Aufforderung zur Zahlung
-§ 249a. Das Vollstreckungsorgan hat am Vollzugsort unmittelbar vor dem Vollzug den Verpflichteten zur Zahlung aufzufordern.
 
 ## § 250
 <!-- {"label":"§ 250","id":"NOR40021412","since":"2002-01-01","amended_by":"BGBl. I Nr. 98/2001"} -->
@@ -2241,82 +2316,47 @@ Aufforderung zur Zahlung
 (2) Auf das Bergwerkszubehör und das Zubehör von Schiffen und Flößen findet eine abgesonderte Execution nicht statt.
 
 ## § 252a
-<!-- {"label":"§ 252a","id":"NOR12038119","since":"1996-07-01","amended_by":"BGBl. Nr. 519/1995"} -->
+<!-- {"label":"§ 252a","id":"NOR40041572","since":"2004-01-01","amended_by":"BGBl. I Nr. 31/2003"} -->
 
-Vollzugsort
-§ 252a. (1) Das Vollstreckungsorgan hat den im Antrag auf Exekutionsbewilligung genannten Ort aufzusuchen, außer es ist ihm bekannt, daß sich dort weder der Verpflichtete noch Vermögensteile, die in seiner Gewahrsame stehen und auf die Exekution geführt werden soll, befinden.
-(2) Sind dem Vollstreckungsorgan Orte, wo sich der Verpflichtete oder Vermögensteile, auf die Exekution geführt werden soll, befinden, bekannt oder können solche durch zumutbare Erhebungen von ihm in Erfahrung gebracht werden, so hat es diese von Amts wegen aufzusuchen.
+**Vollzugszeit**
+§ 252a. Bei Festlegung der Vollzugszeit hat das Vollstreckungsorgan insbesondere darauf Bedacht zu nehmen, wann der Verpflichtete am wahrscheinlichsten anzutreffen ist.
 
 ## § 252b
-<!-- {"label":"§ 252b","id":"NOR12038120","since":"1996-07-01","amended_by":"BGBl. Nr. 519/1995"} -->
+<!-- {"label":"§ 252b","id":"NOR40041573","since":"2004-01-01","amended_by":"BGBl. I Nr. 31/2003"} -->
 
-Vollzugszeit
-§ 252b. (1) Das Vollstreckungsorgan hat die Zeit des Vollzugs selbst zu wählen. Hiebei ist unter Berücksichtigung von Abs. 2 darauf Bedacht zu nehmen, wann der Verpflichtete am wahrscheinlichsten anzutreffen ist.
-(2) An Samstagen, Sonntagen und gesetzlichen Feiertagen sowie zur Nachtzeit darf das Vollstreckungsorgan Exekutionshandlungen nur
-- 1. in dringenden Fällen, insbesondere wenn der Zweck der Exekution nicht anders erreicht werden kann, oder
-- 2. wenn ein Vollzugsversuch an Werktagen zur Tageszeit erfolglos war,
-vornehmen.
+**Vollzugsversuche**
+§ 252b. Kann beim Vollzugsversuch der Vollzugsort nicht betreten werden und ist nicht auszuschließen, daß sich dort der Verpflichtete oder Vermögensteile, auf die Exekution geführt werden soll, befinden, so sind zwei weitere Versuche durchzuführen.
 
 ## § 252c
-<!-- {"label":"§ 252c","id":"NOR12038121","since":"1996-07-01","amended_by":"BGBl. Nr. 519/1995"} -->
+<!-- {"label":"§ 252c","id":"NOR40041574","since":"2004-01-01","amended_by":"BGBl. I Nr. 31/2003"} -->
 
-Vollzugsversuche
-§ 252c. Kann beim Vollzugsversuch der Vollzugsort nicht betreten werden und ist nicht auszuschließen, daß sich dort der Verpflichtete oder Vermögensteile, auf die Exekution geführt werden soll, befinden, so sind zwei weitere Versuche durchzuführen.
+**Weitere Vollzüge**
+§ 252c. Das Vollstreckungsorgan hat Vollzüge durchzuführen, solange sie erfolgversprechend sind, insbesondere Zahlung auch nur eines Teils der betriebenen Forderung zu erwarten ist.
 
 ## § 252d
-<!-- {"label":"§ 252d","id":"NOR12038122","since":"1996-07-01","amended_by":"BGBl. Nr. 519/1995"} -->
+<!-- {"label":"§ 252d","id":"NOR40041575","since":"2004-01-01","amended_by":"BGBl. I Nr. 31/2003"} -->
 
-Weitere Vollzüge
-§ 252d. Das Vollstreckungsorgan hat Vollzüge durchzuführen, solange sie erfolgversprechend sind, insbesondere Zahlung auch nur eines Teils der betriebenen Forderung zu erwarten ist.
-
-## § 252e
-<!-- {"label":"§ 252e","id":"NOR12038123","since":"1996-07-01","amended_by":"BGBl. Nr. 519/1995"} -->
-
-Kontaktaufnahme mit dem Verpflichteten
-§ 252e. Wird der Verpflichtete nicht angetroffen, so kann das Vollstreckungsorgan diesen auffordern, sich bei ihm zu melden, wenn der Zweck der Exekution dadurch nicht vereitelt wird.
-
-## § 252f
-<!-- {"label":"§ 252f","id":"NOR12038124","since":"1996-07-01","amended_by":"BGBl. Nr. 519/1995"} -->
-
-Öffnen der verschlossenen Haus- und Wohnungstüren
-§ 252f. (1) Verschlossene Haus- und Wohnungstüren dürfen geöffnet werden, wenn diese
-- 1. bei einem Vollzugsversuch, der bei Unternehmen zur Geschäftszeit, sonst an Samstagen, Sonntagen und gesetzlichen Feiertagen sowie zur Nachtzeit durchgeführt wurde, versperrt waren oder
-- 2. wahrscheinlich über vier Monate versperrt sein werden oder
-- 3. die am Vollzugsort anwesende Person nicht öffnet und
-der betreibende Gläubiger nicht auf eine Öffnung verzichtet hat.
-(2) Das Vollstreckungsorgan hat den betreibenden Gläubiger zum Erlag eines Kostenvorschusses aufzufordern. Dieser kann auch die zur Öffnung erforderlichen Arbeitskräfte bereitstellen, wenn er dies während der zum Erlag des Kostenvorschusses offenstehenden Frist bekanntgibt.
-(3) Die Kosten des Schlossers sind einstweilen vom betreibenden Gläubiger und bei Vorhandensein mehrerer betreibender Gläubiger von allen nach dem Verhältnis der vollstreckbaren Forderungen zu tragen.
-
-## § 252g
-<!-- {"label":"§ 252g","id":"NOR12038125","since":"1996-07-01"} -->
-
-Bericht des Vollstreckungsorgans
-§ 252g. (1) Das Vollstreckungsorgan hat dem Gericht zu berichten, wenn
+**Bericht des Vollstreckungsorgans**
+§ 252d. (1) Das Vollstreckungsorgan hat dem Gericht und dem betreibenden Gläubiger zu berichten, wenn
 - 1. die hereinzubringende Forderung vom Verpflichteten bezahlt wurde oder
 - 2. kein Vollzugsort erhoben werden konnte oder
 - 3. keine pfändbaren Gegenstände vorgefunden wurden und weitere Vollzugsversuche nicht erfolgversprechend sind oder
 - 4. das Verkaufsverfahren abgeschlossen ist oder
 - 5. das Gericht dies begehrt, etwa weil der Bericht für eine von ihm zu fällende Entscheidung wesentlich ist.
-(2) Das Vollstreckungsorgan hat auch spätestens nach vier Monaten seit Übergabe des Exekutionsakts dem Gericht zu berichten. Das Gericht kann dem Vollstreckungsorgan eine neuerliche Frist von zwei Monaten einräumen, wenn eine solche auf Grund des Berichts des Vollstreckungsorgans erfolgversprechend ist.
-(3) Das Gericht hat dem betreibenden Gläubiger eine Ausfertigung des Berichts nach Abs. 1 Z 1 bis 3 und Abs. 2 zu übersenden, wobei mitzuteilen ist, ob die Frist nach Abs. 2 verlängert wurde.
+(2) Das Vollstreckungsorgan hat auch spätestens vier Monate nach Erhalt des Vollzugsauftrags über den Stand des Verfahrens zu berichten. Wurde dem betreibenden Gläubiger innerhalb dieser Frist der Vollzug der Pfändung mitgeteilt und dem Gericht das Pfändungsprotokoll vorgelegt, so ist erst nach sechs Monaten über den Stand des Verfahrens zu berichten. Nach Ablauf von vier bzw. sechs Monaten ist monatlich zu berichten.
+(Anm.: Abs. 3 aufgehoben durch BGBl. I Nr. 31/2003)
 
-## § 252h
-<!-- {"label":"§ 252h","id":"NOR12038126","since":"1996-07-01"} -->
+## § 252e
+<!-- {"label":"§ 252e","id":"NOR40041576","since":"2004-01-01","amended_by":"BGBl. I Nr. 31/2003"} -->
 
-Neuerlicher Vollzug nach Bericht
-§ 252h. Ein Antrag auf Vollzug darf vor Ablauf von sechs Monaten nach einem ergebnislosen Vollzugsversuch nur dann gestellt werden, wenn glaubhaft gemacht wird, daß beim Verpflichteten zwischenzeitig pfändbare Gegenstände vorhanden sind, oder der Gläubiger einen neuen Vollzugsort bekanntgibt.
+**Neuerlicher Vollzug nach Bericht**
+§ 252e. Ein Antrag auf Vollzug darf vor Ablauf von sechs Monaten nach einem ergebnislosen Vollzugsversuch nur dann gestellt werden, wenn glaubhaft gemacht wird, daß beim Verpflichteten zwischenzeitig pfändbare Gegenstände vorhanden sind, oder der Gläubiger einen neuen Vollzugsort bekanntgibt.
 
-## § 252i
-<!-- {"label":"§ 252i","id":"NOR12038127","since":"1996-07-01"} -->
+## § 252f
+<!-- {"label":"§ 252f","id":"NOR40041577","since":"2004-01-01","amended_by":"BGBl. I Nr. 31/2003"} -->
 
-Allgemeine Sperrfrist
-§ 252i. Ein Antrag auf Exekutionsbewilligung oder neuerlichen Vollzug, der sich gegen einen Verpflichteten richtet, bei dem in einem anderen Verfahren innerhalb der letzten sechs Monate ein Vollzug nicht durchgeführt werden konnte, weil keine pfändbaren Gegenstände vorgefunden wurden, ist zu bewilligen, jedoch erst sechs Monate nach dem letzten ergebnislosen Vollzugsversuch zu vollziehen, wenn nicht ein früherer Vollzugsversuch erfolgversprechend ist. Der betreibende Gläubiger ist davon zu verständigen. Macht der betreibende Gläubiger glaubhaft, daß beim Verpflichteten zwischenzeitig pfändbare Gegenstände vorhanden sind, so ist der Vollzug vor Ablauf dieser Frist durchzuführen.
-
-## § 252j
-<!-- {"label":"§ 252j","id":"NOR40009608","since":"2000-10-01"} -->
-
-Aufschiebung
-§ 252j. Die Exekution ist auf Antrag des betreibenden Gläubigers oder mit dessen Zustimmung aufzuschieben, wenn zwischen den Parteien eine Zahlungsvereinbarung getroffen wurde. Sie kann erst nach Ablauf von drei Monaten fortgesetzt werden. Wird die Fortsetzung nicht innerhalb von zwei Jahren beantragt, so ist die Exekution einzustellen.
+**Allgemeine Sperrfrist**
+§ 252f. Ein Antrag auf Exekutionsbewilligung oder neuerlichen Vollzug, der sich gegen einen Verpflichteten richtet, bei dem in einem anderen Verfahren innerhalb der letzten sechs Monate ein Vollzug nicht durchgeführt werden konnte, weil keine pfändbaren Gegenstände vorgefunden wurden, ist zu bewilligen, jedoch erst sechs Monate nach dem letzten ergebnislosen Vollzugsversuch zu vollziehen, wenn nicht ein früherer Vollzugsversuch erfolgversprechend ist. Der betreibende Gläubiger ist davon zu verständigen. Macht der betreibende Gläubiger glaubhaft, daß beim Verpflichteten zwischenzeitig pfändbare Gegenstände vorhanden sind, so ist der Vollzug vor Ablauf dieser Frist durchzuführen.
 
 ## § 253
 <!-- {"label":"§ 253","id":"NOR12038130","since":"1996-07-01","amended_by":"BGBl. Nr. 519/1995"} -->
@@ -2376,13 +2416,13 @@ Auskünfte aus dem Pfändungsregister sind allen Personen zu ertheilen, welche g
 (2) Wenn die Sache vor rechtskräftiger Entscheidung über die Klage im Executionszuge verkauft wird und der klägerische Anspruch genügend bescheinigt ist, kann auf Antrag vom Gerichte die einstweilige Hinterlegung des Erlöses angeordnet werden.
 
 ## § 259
-<!-- {"label":"§ 259","id":"NOR12038136","since":"1996-07-01","amended_by":"BGBl. Nr. 519/1995"} -->
+<!-- {"label":"§ 259","id":"NOR40041578","since":"2004-01-01","amended_by":"BGBl. I Nr. 31/2003"} -->
 
-Verwahrung.
-§. 259.
+**Verwahrung.**
+**§. 259.**
 (1) Die Pfandstücke sind auf Antrag des betreibenden Gläubigers in Verwahrung zu nehmen, Gegenstände, die sich zum gerichtlichen Erlag eignen, können auch von Amts wegen verwahrt werden. Ist eine sofortige Verwahrung nicht möglich, so können zur Vorbereitung der Verwahrung auch Maßnahmen gesetzt werden, die eine Verbringung der Pfandsache oder Verfügungen hierüber verhindern.
 (2) Der Antrag auf Einleitung einer Verwahrung kann mit dem Antrage auf Bewilligung der Pfändung verbunden werden. Müssen die Gegenstände durch Transportmittel zum Verwahrer gebracht werden, so wird die Verwahrung nur vollzogen, wenn der betreibende Gläubiger die Transportmittel bereitstellt.
-(3) Die Verwahrung geschieht, sofern sich die gepfändeten Sachen hiezu eignen, durch deren gerichtlichen Erlag, sonst durch Übergabe an eine sich mit derlei Verwahrungen befassende, unter staatlicher Aufsicht stehende Anstalt oder durch Übergabe an einen auf Gefahr des betreibenden Gläubigers zu bestellenden Verwahrer (§. 968 a. b. G. B.). Im letzteren Falle kann mit Zustimmung des Verpflichteten auch der betreibende Gläubiger, oder bei einer Mehrheit von solchen, einer derselben als Verwahrer bestellt werden. Die Sachen können, soweit sie nicht nach § 274 Abs. 3 ausgeschlossen sind, auch in einer Auktionshalle verwahrt werden, wenn die vorhandenen Räume dies erlauben. Ob diese Voraussetzung zutrifft, entscheidet der Leiter der Auktionshalle. Diese Verwahrung gilt als Verwahrung in einer unter staatlicher Aufsicht stehenden Anstalt.
+(3) Die Verwahrung geschieht, sofern sich die gepfändeten Sachen hiezu eignen, durch deren gerichtlichen Erlag, sonst durch Übergabe an eine sich mit derlei Verwahrungen befassende, unter staatlicher Aufsicht stehende Anstalt oder durch Übergabe an einen auf Gefahr des betreibenden Gläubigers zu bestellenden Verwahrer (§. 968 a. b. G. B.). Im letzteren Fall kann auch der betreibende Gläubiger oder – bei einer Mehrheit von solchen – einer derselben als Verwahrer bestellt werden. Ist der voraussichtlich erzielbare Erlös der Sache höher als die betriebene Forderung, so ist hiezu die Zustimmung des Verpflichteten erforderlich. Die Sachen können, soweit sie nicht nach § 274 Abs. 3 ausgeschlossen sind, auch in einer Auktionshalle verwahrt werden, wenn die vorhandenen Räume dies erlauben. Ob diese Voraussetzung zutrifft, entscheidet der Leiter der Auktionshalle. Diese Verwahrung gilt als Verwahrung in einer unter staatlicher Aufsicht stehenden Anstalt.
 (4) Die Kosten der Verwahrung sind einstweilen vom betreibenden Gläubiger und beim Vorhandensein mehrerer betreibender Gläubiger von allen nach Verhältnis ihrer vollstreckbaren Forderungen zu tragen.
 (5) Dem bei der Pfändungsvornahme gestellten Antrage auf Einleitung einer Verwahrung durch gerichtlichen Erlag oder durch Übergabe der Sachen an eine sich mit derlei Verwahrungen befassende Anstalt hat das Vollstreckungsorgan zu entsprechen, ohne vorher die Beschlussfassung des Gerichtes darüber einzuholen.
 (6) Die Einleitung der Verwahrung ist unter Angabe des Verwahrers im Pfändungsprotokolle ersichtlich zu machen.
@@ -2495,6 +2535,12 @@ Innehalten mit der Anordnung des Verkaufs
 (2) Wenn ein Übernahmsantrag gestellt wird und die Sicherheit geleistet wurde, ist das Exekutionsverfahren aufzuschieben. Die geleistete Sicherheit verfällt, unbeschadet aller aus dem genehmigten Übernahmsantrag gegen den Antragsteller sich ergebenden Ansprüche, zu Gunsten der Verteilungsmasse, wenn der Antragsteller nach Genehmigung seines Antrags mit der Zahlung des Übernahmspreises und der Kosten säumig wird. In Bezug auf die Hereinbringung des Übernahmspreises samt Zinsen gilt § 155 Abs. 2.
 (3) Nach Genehmigung des Übernahmsantrags und Bezahlung des Übernahmspreises samt Nebengebühren hat das Gericht das Exekutionsverfahren einzustellen. Bei Saumsal in der Bezahlung des Übernahmspreises ist das aufgeschobene Verfahren auf Antrag oder von Amts wegen wieder aufzunehmen.
 
+## § 271a
+<!-- {"label":"§ 271a","id":"NOR40041579","since":"2004-01-01"} -->
+
+**Verwertung in anderer Weise**
+§ 271a. Das Gericht kann, wenn dies allen Beteiligten offenbar zum Vorteil gereicht, auf Antrag des betreibenden Gläubigers oder des Verpflichteten bewilligen, dass die gepfändeten Sachen, die nicht zu den in § 268 bezeichneten Gegenständen gehören und hinsichtlich deren auch kein Übernahmsantrag nach § 271 vorliegt, in anderer Weise als durch öffentliche Versteigerung verwertet werden; doch muss der Antrag spätestens 14 Tage vor dem Versteigerungstermin gestellt werden. Der Verkauf aus freier Hand darf überdies nur gegen entsprechende Sicherheitsleistung und bei Zusicherung des namhaft gemachten Käufers, den bestimmten Kaufpreis zu bezahlen, bewilligt werden. Wird die Sicherheit erlegt, so ist der Versteigerungstermin abzusetzen. Hinsichtlich der Sicherheitsleistung ist § 271 Abs. 2 und 3 sinngemäß anzuwenden.
+
 ## § 272
 <!-- {"label":"§ 272","id":"NOR40009610","since":"2003-01-01","amended_by":"BGBl. I Nr. 59/2000"} -->
 
@@ -2561,13 +2607,13 @@ Zeitpunkt der Überstellung und Besichtigung
 § 274c. Die zum Verkauf bestimmten Sachen sind von Amts wegen so zeitgerecht zu überstellen, daß sie zur Besichtigung ausgestellt werden können. Der Termin der Überstellung kann in das Versteigerungsedikt aufgenommen werden; er ist den Parteien bekanntzugeben.
 
 ## § 274d
-<!-- {"label":"§ 274d","id":"NOR12038156","since":"1996-07-01","amended_by":"BGBl. Nr. 519/1995"} -->
+<!-- {"label":"§ 274d","id":"NOR40041580","since":"2004-01-01","amended_by":"BGBl. I Nr. 31/2003"} -->
 
 Überstellungsverfahren
 § 274d. (1) Das Vollstreckungsorgan hat die Pfandsachen zu überstellen und der Auktionshalle oder dem Versteigerungshaus zu übergeben. Wird zur Überstellung ein Frachtführer oder das Versteigerungshaus herangezogen, so obliegt dem Vollstreckungsorgan nur die Übergabe an diese.
 (2) Sollen die Sachen in einer Auktionshalle verkauft werden, die sich nicht im Sprengel des Exekutionsgerichts befindet, so hat das Vollstreckungsorgan die Auktionshalle unter Anschluß des Exekutionsakts und des Pfändungsprotokolls oder einer Abschrift davon um den Verkauf zu ersuchen.
 (3) Die Sachen sind unter Anschluß eines Verzeichnisses, in dem die Gegenstände mit den Postnummern des Pfändungsprotokolls sowie die Parteien des Exekutionsverfahrens anzuführen sind, der Auktionshalle oder dem Versteigerungshaus zu übergeben.
-(4) Erfordert die große Zahl von Überstellungen die Heranziehung eines ständigen Frachtführers, so hat der Vorsteher des Gerichts, bei dem die Auktionshalle oder das Versteigerungshaus eingerichtet ist, mit Genehmigung des Präsidenten des Oberlandesgerichts die nötigen Vorkehrungen zu treffen.
+(4) (Anm.: aufgehoben durch BGBl. I Nr. 31/2003)
 
 ## § 274e
 <!-- {"label":"§ 274e","id":"NOR12038157","since":"1996-07-01","amended_by":"BGBl. Nr. 519/1995"} -->
@@ -2624,13 +2670,13 @@ Durchführung der Versteigerung
 (3) Die Bediensteten der Auktionshalle und des Versteigerungshauses sind vom Bieten ausgeschlossen.
 
 ## § 278
-<!-- {"label":"§ 278","id":"NOR40009611","since":"2000-10-01","amended_by":"BGBl. I Nr. 59/2000"} -->
+<!-- {"label":"§ 278","id":"NOR40041581","since":"2004-01-01","amended_by":"BGBl. I Nr. 31/2003"} -->
 
 Erteilung des Zuschlags
 §. 278.
 (1) Der Zuschlag an den Meistbietenden erfolgt, wenn ungeachtet einer zweimaligen an die Bieter gerichteten Aufforderung ein höheres Anbot nicht mehr abgegeben wird. Im übrigen sind § 179, § 180 Abs. 1, 3 und 5 sowie § 181 Abs. 1 und 3 anzuwenden.
 (2) Dem Meistbietenden kann bei Gegenständen nach § 274 Abs. 1, die im Versteigerungshaus oder in der Auktionshalle verkauft werden, eine Zahlungsfrist von acht Tagen eingeräumt werden. Sonstige Gegenstände werden nur gegen Barzahlung verkauft. Dem Ersteher ist auf sein Verlangen eine Bestätigung über den Kauf auszustellen.
-(3) Dem Meistbietenden sind die Gegenstände erst nach Bezahlung zu übergeben. Er hat sie sofort danach oder bei der Versteigerung in der Auktionshalle oder einem Versteigerungshaus spätestens am folgenden Tag zu übernehmen und wegzubringen. Der Ersteher hat wegen eines Mangels der veräußerten Sachen keinen Anspruch auf Gewährleistung.
+(3) Dem Meistbietenden sind die Gegenstände erst nach Bezahlung zu übergeben. Er hat sie sofort danach oder bei der Versteigerung in der Auktionshalle oder einem Versteigerungshaus spätestens am folgenden Tag zu übernehmen und wegzubringen. Hat der Ersteher oder Käufer die Sachen nicht binnen drei Monaten weggebracht, so sind sie auf Beschluss des Gerichts, bei dem die Auktionshalle eingerichtet ist, zu verwerten. Mit dem dabei erzielten Erlös sind die Gerichtskosten und der Lagerzins zu decken. Ein Mehrerlös ist gerichtlich zu erlegen. Der Ersteher hat wegen eines Mangels der veräußerten Sachen keinen Anspruch auf Gewährleistung.
 (4) Hat der Meistbietende den bar zu zahlenden Kaufpreis nicht bis zum Schluß der Versteigerung erlegt, so ist die ihm zugeschlagene Sache im selben Termin neuerlich auszubieten; sonst bei einem neuen Versteigerungstermin. Der Meistbietende wird bei der neuerlichen Versteigerung zu einem Anbot nicht zugelassen; er haftet für einen etwaigen Ausfall, ohne den Mehrerlös beanspruchen zu können. In bezug auf die Hereinbringung des Ausfalls vom Kaufpreis gilt § 155 Abs. 2.
 
 ## § 279
@@ -2643,18 +2689,18 @@ Erteilung des Zuschlags
 (Anm.: Abs. 3 aufgehoben durch Art. VIII Z 36, RGBl. Nr. 118/1914)
 
 ## § 279a
-<!-- {"label":"§ 279a","id":"NOR12038165","since":"1996-07-01","amended_by":"BGBl. Nr. 519/1995"} -->
+<!-- {"label":"§ 279a","id":"NOR40041583","since":"2004-01-01","amended_by":"BGBl. I Nr. 31/2003"} -->
 
 Unauffindbarkeit der Pfandsachen
-§ 279a. Werden die gepfändeten Gegenstände bei der Überstellung oder der Versteigerung an Ort und Stelle nicht vorgefunden, so hat der Verpflichtete vor Gericht oder vor dem Vollstreckungsorgan anzugeben, wo sich diese Sachen befinden. § 47 Abs. 1 und § 49 Abs. 2 sind anzuwenden. Kann dadurch nicht festgestellt werden, wo sich die Sachen befinden, so kann dem betreibenden Gläubiger aufgetragen werden, dem Vollstreckungsorgan in einer angemessenen, mindestens vierzehntägigen Frist nach Zustellung der Verständigung bekanntzugeben, wo sich diese Gegenstände befinden. Wenn der betreibende Gläubiger dies unterläßt, ist das Verkaufsverfahren hinsichtlich dieser Gegenstände einzustellen. § 200 Z 3 ist anzuwenden.
+§ 279a. Werden die gepfändeten Gegenstände bei der Überstellung oder der Versteigerung an Ort und Stelle nicht vorgefunden, so hat der Verpflichtete vor Gericht oder vor dem Vollstreckungsorgan anzugeben, wo sich diese Sachen befinden. Das Vollstreckungsorgan hat den Verpflichteten hiezu aufzufordern. §§ 47 und 48 sowie § 49 Abs. 2 sind anzuwenden. Kann dadurch nicht festgestellt werden, wo sich die Sachen befinden, oder ist der Verpflichtete unter Mitnahme der Sachen verzogen und kann das Vollstreckungsorgan durch zumutbare Erhebungen nicht in Erfahrung bringen, wo sich der Verpflichtete aufhält, so wird die Exekution hinsichtlich der nicht vorgefundenen Sachen erst fortgesetzt, sobald der Gläubiger bekannt gibt, wo sich diese Gegenstände befinden. Dies hat das Vollstreckungsorgan dem betreibenden Gläubiger mitzuteilen. § 200 Z 3 ist anzuwenden.
 
 ## § 280
-<!-- {"label":"§ 280","id":"NOR12038166","since":"1996-07-01","amended_by":"BGBl. Nr. 519/1995"} -->
+<!-- {"label":"§ 280","id":"NOR40041584","since":"2004-01-01","amended_by":"BGBl. I Nr. 31/2003"} -->
 
 Neuerlicher Verwertungsversuch
 §. 280.
-(1) Das Gericht kann, wenn dies allen Beteiligten offenbar zum Vorteile gereicht, auf Antrag des betreibenden Gläubigers oder des Verpflichteten bewilligen, daß die gepfändeten Sachen, die nicht zu den im § 268 bezeichneten Gegenständen gehören und hinsichtlich deren auch kein Übernahmsantrag nach § 271 vorliegt, in anderer Weise als durch öffentliche Versteigerung verwertet werden; doch muß der Antrag spätestens 14 Tage vor dem Versteigerungstermin gestellt werden. Der Verkauf aus freier Hand darf überdies nur gegen entsprechende Sicherheitsleistung und bei Zusicherung des namhaft gemachten Käufers, den bestimmten Kaufpreis zu bezahlen, bewilligt werden. Wird die Sicherheit erlegt, so ist der Versteigerungstermin abzusetzen. Hinsichtlich der Sicherheitsleistung sind die Bestimmungen des § 204 sinngemäß anzuwenden.
-(2) Für Gegenstände, für die bei der Versteigerung das geringste Gebot nicht erzielt wurde, ist ein neuer Versteigerungstermin festzulegen. Die Auktionshalle oder das Versteigerungshaus kann statt dessen die Gegenstände auch binnen drei Monaten, bei Gegenständen nach § 274 Abs. 1 innerhalb von sechs Monaten nach dem Versteigerungstermin an Käufer, die sich in der Auktionshalle bzw. im Versteigerungshaus melden, ohne Verständigung der Parteien aus freier Hand verkaufen. Dies ist im Versteigerungsedikt bekanntzugeben. Die Bestimmungen über das geringste Gebot sind anzuwenden.
+(1) Die Auktionshalle und das Versteigerungshaus können von Amts wegen die Gegenstände, für die bei der Versteigerung das geringste Gebot nicht erzielt wurde, binnen drei Monaten, bei Gegenständen nach § 274 Abs. 1 innerhalb von sechs Monaten nach dem Versteigerungstermin an Käufer, die sich in der Auktionshalle bzw. im Versteigerungshaus melden, ohne Verständigung der Parteien aus freier Hand verkaufen. Die Bestimmungen über das geringste Gebot sind anzuwenden.
+(2) Für Gegenstände, für die bei der Versteigerung das geringste Gebot nicht erzielt wurde, ist auf Antrag des betreibenden Gläubigers ein weiterer Versteigerungstermin festzulegen. Wird auch hiebei das geringste Gebot nicht erzielt, so ist von Amts wegen ein weiterer Versteigerungstermin festzulegen.
 (3) Meldet sich im Versteigerungstermin eine Person, die ein Interesse am Erwerb eines Gegenstands, für den bei der Versteigerung das geringste Gebot nicht erzielt wurde, hat, so ist der Gegenstand im selben Termin neuerlich auszubieten.
 
 ## § 281
@@ -2675,10 +2721,17 @@ Neuerlicher Verwertungsversuch
 (3) Von der Einstellung des Verkaufsverfahrens sind nur der Verpflichtete und die betreibenden Gläubiger zu verständigen.
 
 ## § 282a
-<!-- {"label":"§ 282a","id":"NOR12038169","since":"1996-07-01","amended_by":"BGBl. Nr. 519/1995"} -->
+<!-- {"label":"§ 282a","id":"NOR40041585","since":"2004-01-01","amended_by":"BGBl. I Nr. 31/2003"} -->
+
+**Aufschiebung der Exekution bei einer Naturkatastrophe**
+§ 282a. (1) Das Verkaufsverfahren ist aufzuschieben, wenn die Voraussetzungen des § 200b vorliegen.
+(2) Die Frist des § 256 Abs. 2 verlängert sich um die Dauer der Aufschiebung.
+
+## § 282b
+<!-- {"label":"§ 282b","id":"NOR40041586","since":"2004-01-01","amended_by":"BGBl. I Nr. 31/2003"} -->
 
 Erlös bei Versteigerung im Versteigerungshaus
-§ 282a. (1) Binnen vier Wochen nach Versteigerung oder Verkauf hat das Versteigerungshaus dem Gericht den Erlös abzüglich seiner Kosten zu überweisen. Für spätere Zahlungen hat das Versteigerungshaus die gesetzlichen Verzugszinsen zu zahlen.
+§ 282b. (1) Binnen vier Wochen nach Versteigerung oder Verkauf hat das Versteigerungshaus dem Gericht den Erlös abzüglich seiner Kosten zu überweisen. Für spätere Zahlungen hat das Versteigerungshaus die gesetzlichen Verzugszinsen zu zahlen.
 (2) Ist die Berechnung der dem Versteigerungshaus zustehenden Kosten strittig, so hat hierüber das Exekutionsgericht auf Antrag eines Beteiligten zu entscheiden.
 
 ## § 283
@@ -2711,12 +2764,16 @@ Verteilungstagsatzung
 (3) Die Vertheilungstagsatzung ist vom Executionsgerichte von amtswegen anzuberaumen. Zur Tagsatzung sind der Verpflichtete und alle aus den Pfändungsacten ersichtlichen, noch nicht vollständig befriedigten Gläubiger zu laden, deren Pfandrecht nicht bereits gemäß §. 256 Absatz 2, erloschen ist. Die Gläubiger sind zugleich aufzufordern, ihre Ansprüche an Kapital, Zinsen, Kosten und sonstigen Nebenforderungen vor oder bei der Tagsatzung anzumelden und die zum Nachweise ihrer Ansprüche dienenden Urkunden, falls sich diese nicht schon bei Gericht befinden, spätestens bei der Tagsatzung in Urschrift oder Abschrift vorzulegen, widrigens ihre Ansprüche bei der Verteilung nur insoweit berücksichtigt würden, als zu deren Gunsten die Exekution durch Versteigerung bewilligt und das Verkaufsverfahren nachträglich nicht wieder eingestellt wurde.
 
 ## § 286
-<!-- {"label":"§ 286","id":"NOR12038172","since":"1996-07-01","amended_by":"BGBl. Nr. 519/1995"} -->
+<!-- {"label":"§ 286","id":"NOR40041587","since":"2004-01-01","amended_by":"BGBl. I Nr. 31/2003"} -->
 
-Verteilung
-§. 286.
+**Verteilung**
+**§. 286.**
 (1) Das Executionsgericht hat bei der Vertheilung des Erlöses unter sinngemäßer Anwendung der §§. 212 bis 214, 219 bis 221, 223 Absatz 3, 229, 231 bis 234 und 236 vorzugehen.
-(2) Aus der Vertheilungsmasse sind zunächst die Kosten der Schätzung und der Versteigerung und sodann die rechtzeitig angemeldeten Pfandforderungen sowie die vollstreckbaren Forderungen, zu deren Hereinbringung die Versteigerung bewilligt wurde, zu berichtigen. Der Betrag der Forderungen ist nach der Anmeldung und deren Belegen sowie nach den gerichtlichen Executionsbewilligungen zu berechnen.
+(2) Aus der Verteilungsmasse sind zu berichtigen
+- 1. die vom Verkaufserlös abhängige Vergütung des Gerichtsvollziehers, hierauf
+- 2. die Kosten der Schätzung, der Überstellung und der Versteigerung und sodann
+- 3. die rechtzeitig angemeldeten Pfandforderungen sowie die vollstreckbaren Forderungen, zu deren Hereinbringung die Versteigerung bewilligt wurde.
+Der Betrag der Forderungen ist nach der Anmeldung und deren Belegen sowie nach den gerichtlichen Executionsbewilligungen zu berechnen.
 (3) Unbeschadet des Vorranges, den Zölle, Verbrauchs- und andere öffentliche Abgaben und Vermögensstrafen genießen oder der für einzelne Forderungen durch den Bestand eines gesetzlichen oder vertragsmäßigen Pfandrechtes begründet wird, ist für die Bezahlung der oben bezeichneten Forderungen die nach der gerichtlichen Pfändung zu beurtheilende Rangordnung entscheidend.
 (4) In Ansehung der Berichtigung von Zinsen, wiederkehrenden Zahlungen, Process- und Executionskosten sind die in den §§. 216, 217, 218 Absatz 1, und 219 aufgestellten Grundsätze anzuwenden.
 
@@ -2740,11 +2797,11 @@ Die Bestimmungen der §§. 283 bis 287 haben für die Verwendung des Erlöses si
 § 289. Gegen Beschlüsse, durch die die Verwahrung bewilligt wird, ist kein Rekurs zulässig.
 
 ## § 290
-<!-- {"label":"§ 290","id":"NOR40022433","since":"2001-08-08","amended_by":"BGBl. I Nr. 103/2001"} -->
+<!-- {"label":"§ 290","id":"NOR40041588","since":"2004-01-01","amended_by":"BGBl. I Nr. 31/2003"} -->
 
 Zweite Abtheilung.
 Exekution auf Geldforderungen.
-Unpfändbare Forderungen.
+**Unpfändbare Forderungen.**
 § 290. (1) Unpfändbar sind Forderungen auf folgende Leistungen:
 - 1. Aufwandsentschädigungen, soweit sie den in Ausübung der Berufstätigkeit tatsächlich erwachsenden Mehraufwand abgelten, insbesondere für auswärtige Arbeiten, für Arbeitsmaterial und Arbeitsgerät, das vom Arbeitnehmer selbst beigestellt wird, sowie für Kauf und Reinigen typischer Arbeitskleidung;
 - 2. gesetzliche Beihilfen und Zulagen, die zur Abdeckung des Mehraufwands wegen körperlicher oder geistiger Behinderung, Hilflosigkeit oder Pflegebedürftigkeit zu gewähren sind, wie zB das Pflegegeld;
@@ -2754,7 +2811,7 @@ Unpfändbare Forderungen.
 - 6. Rückersätze und Kostenvergütungen für Sachleistungsansprüche sowie Kostenersätze aus der gesetzlichen Sozialversicherung und Entschädigungen für aufgewendete Heilungskosten;
 - 7. Leistungen aus dem Unterstützungsfonds und besondere Unterstützungen nach den Sozialversicherungsgesetzen;
 - 8. gesetzliche Beihilfen zur Zahlung des Mietzinses oder zur Deckung des sonstigen Wohnungsaufwands;
-- 9. gesetzliche Familienbeihilfe einschließlich Familienzuschlag und Schulfahrtbeihilfe sowie der Unterhaltsabsetzbetrag;
+- 9. gesetzliche Familienbeihilfe einschließlich Mehrkindzuschlag und Schulfahrtbeihilfe sowie die nach den jeweils geltenden einkommensteuerrechtlichen Bestimmungen zur Abgeltung gesetzlicher Unterhaltsverpflichtungen gegenüber Kindern auszuzahlenden Absetzbeträge;
 - 10. gesetzliche Leistungen, die aus Anlaß der Geburt eines Kindes zu gewähren sind, soweit sie nicht unter § 290a Abs. 1 Z 6 fallen, insbesondere das Kinderbetreuungsgeld, das Karenzurlaubsgeld, die Karenzurlaubshilfe, die Teilzeitbeihilfe, die Sondernotstandshilfe und das Sonderkarenzurlaubsgeld sowie die Geburtenbeihilfe und die Sonderzahlung zur Geburtenbeihilfe;
 - 11. Beihilfen und Stipendien, die Schülern und Studenten gewährt werden;
 - 12. (Anm.: aufgehoben durch BGBl. Nr. 624/1994)
@@ -2792,10 +2849,10 @@ Beschränkt pfändbare Forderungen
 (3) Gesetzliche Ansprüche auf Vorschüsse sowie der Anspruch auf Insolvenz-Ausfallgeld sind wie die Leistungen, für die der Vorschuß gewährt wird, pfändbar.
 
 ## § 290b
-<!-- {"label":"§ 290b","id":"NOR12021218","since":"1992-03-01","amended_by":"BGBl. Nr. 628/1991"} -->
+<!-- {"label":"§ 290b","id":"NOR40041590","since":"2004-01-01","amended_by":"BGBl. I Nr. 31/2003"} -->
 
-Sonderzahlungen
-§ 290b. Vom 14. Monatsbezug (Urlaubszuschuß, Urlaubsbeihilfe, Renten- oder Pensionssonderzahlung, die zu den im Mai bezogenen Renten bzw. Pensionen gebührt, und dergleichen) und vom 13. Monatsbezug (Weihnachtszuwendung, Weihnachtsremuneration, Renten- oder Pensionssonderzahlung, die zu den im Oktober bezogenen Renten bzw. Pensionen gebührt, und dergleichen) hat dem Verpflichteten der unpfändbare Freibetrag nach § 291a Abs. 1 Z 1 und Abs. 4 bis 7 zu verbleiben. Wird die Sonderzahlung in Teilzahlungen geleistet, so ist der unpfändbare Freibetrag auf die Teilzahlungen entsprechend deren Höhe aufzuteilen.
+**Sonderzahlungen**
+§ 290b. Auch vom 14. Monatsbezug (Urlaubszuschuss, Urlaubsbeihilfe, Renten- oder Pensionssonderzahlung, die zu den im April oder Mai bezogenen Renten bzw. Pensionen gebührt, und dergleichen) und vom 13. Monatsbezug (Weihnachtszuwendung, Weihnachtsremuneration, Renten- oder Pensionssonderzahlung, die zu den im September oder Oktober bezogenen Renten bzw. Pensionen gebührt, und dergleichen) hat dem Verpflichteten ein unpfändbarer Freibetrag nach § 291a zu verbleiben. Wird die Sonderzahlung in Teilzahlungen geleistet, so ist der unpfändbare Freibetrag auf die Teilzahlungen entsprechend deren Höhe aufzuteilen.
 
 ## § 290c
 <!-- {"label":"§ 290c","id":"NOR12021219","since":"1992-03-01","amended_by":"BGBl. Nr. 628/1991"} -->
@@ -2806,45 +2863,44 @@ Sonderzahlungen
 (3) Nachzahlungen sind für den Zeitraum zu berücksichtigen, auf den sie sich beziehen.
 
 ## § 291
-<!-- {"label":"§ 291","id":"NOR40021413","since":"2002-01-01","amended_by":"BGBl. I Nr. 98/2001"} -->
+<!-- {"label":"§ 291","id":"NOR40041591","since":"2004-01-01","amended_by":"BGBl. I Nr. 31/2003"} -->
 
-Ermittlung der Berechnungsgrundlage
+**Ermittlung der Berechnungsgrundlage**
 § 291. (1) Bei der Ermittlung der Berechnungsgrundlage für den unpfändbaren Freibetrag (§ 291a) sind vom Gesamtbezug abzuziehen:
 - 1. Beträge, die unmittelbar auf Grund steuer- oder sozialrechtlicher Vorschriften zur Erfüllung gesetzlicher Verpflichtungen des Verpflichteten abzuführen sind;
+- 1a. Beiträge nach dem Betrieblichen Mitarbeitervorsorgegesetz;
 - 2. die der Pfändung entzogenen Forderungen und Forderungsteile;
 - 3. Beiträge, die der Verpflichtete an seine betrieblichen und überbetrieblichen Interessenvertretungen zu entrichten hat und auch entrichtet;
 - 4. Beiträge, die der Verpflichtete zu einer Versicherung, deren Leistungen nach Art und Umfang jenen der gesetzlichen Sozialversicherung entsprechen, für sich oder seine unterhaltsberechtigten Angehörigen leistet, sofern kein Schutz aus der gesetzlichen Pflichtversicherung besteht.
 (2) Der sich nach Abs. 1 ergebende Betrag ist abzurunden, und zwar bei Auszahlung für Monate auf einen durch 20, bei Auszahlung für Wochen auf einen durch fünf teilbaren Betrag und bei Auszahlung für Tage auf einen ganzen Betrag.
 
 ## § 291a
-<!-- {"label":"§ 291a","id":"NOR40021414","since":"2002-01-01","amended_by":"BGBl. I Nr. 98/2001"} -->
+<!-- {"label":"§ 291a","id":"NOR40041592","since":"2004-01-01","amended_by":"BGBl. I Nr. 31/2003"} -->
 
-Unpfändbarer Freibetrag
-(„Existenzminimum”)
+**Unpfändbarer Freibetrag**
+**(„Existenzminimum“)**
 § 291a. (1) Beschränkt pfändbare Forderungen, bei denen der sich nach § 291 ergebende Betrag (Berechnungsgrundlage) bei monatlicher Leistung den Ausgleichszulagenrichtsatz für alleinstehende Personen (§ 293 Abs. 1 lit. a ASVG) nicht übersteigt, haben dem Verpflichteten zur Gänze zu verbleiben (allgemeiner Grundbetrag).
 (2) Der Betrag nach Abs. 1 erhöht sich
 - 1. um ein Sechstel, wenn der Verpflichtete keine Leistungen nach § 290b erhält (erhöhter allgemeiner Grundbetrag),
-- 2. um 20% für jede Person, der der Verpflichtete gesetzlichen Unterhalt gewährt (Unterhaltsgrundbetrag); höchstens jedoch auf das Doppelte.
+- 2. um 20% für jede Person, der der Verpflichtete gesetzlichen Unterhalt gewährt (Unterhaltsgrundbetrag); höchstens jedoch für fünf Personen.
 (3) Übersteigt die Berechnungsgrundlage den sich aus Abs. 1 und 2 ergebenden Betrag, so verbleiben dem Verpflichteten neben diesem Betrag
 - 1. 30% des Mehrbetrags (allgemeiner Steigerungsbetrag) und
-- 2. 10% des Mehrbetrags für jede Person, der der Verpflichtete gesetzlichen Unterhalt gewährt; höchstens jedoch 50% (Unterhaltssteigerungsbetrag).
-Der Teil der Berechnungsgrundlage, der das Vierfache des Ausgleichszulagenrichtsatzes übersteigt, ist jedenfalls zur Gänze pfändbar.
+- 2. 10% des Mehrbetrags für jede Person, der der Verpflichtete gesetzlichen Unterhalt gewährt; höchstens jedoch für fünf Personen (Unterhaltssteigerungsbetrag).
+Der Teil der Berechnungsgrundlage, der das Vierfache des Ausgleichszulagenrichtsatzes (Höchstberechnungsgrundlage) übersteigt, ist jedenfalls zur Gänze pfändbar.
 (4) Bei täglicher Leistung ist für die Ermittlung des unpfändbaren Freibetrags nach den vorhergehenden Absätzen der 30. Teil des Ausgleichszulagenrichtsatzes, bei wöchentlicher Leistung das Siebenfache des täglichen Betrags heranzuziehen.
 (5) Die Grundbeträge sind auf volle Euro abzurunden; der Betrag nach Abs. 3 letzter Satz ist nach § 291 Abs. 2 zu runden.
 
 ## § 291b
-<!-- {"label":"§ 291b","id":"NOR40021415","since":"2002-01-01","amended_by":"BGBl. I Nr. 98/2001"} -->
+<!-- {"label":"§ 291b","id":"NOR40041593","since":"2004-01-01","amended_by":"BGBl. I Nr. 31/2003"} -->
 
-Besonderheiten bei Exekutionen wegen
-Unterhaltsansprüchen
+**Besonderheiten bei Exekutionen wegen Unterhaltsansprüchen**
 § 291b. (1) Bei einer Exekution wegen
 - 1. eines gesetzlichen Unterhaltsanspruchs,
-- 2. eines gesetzlichen Unterhaltsanspruchs, der
-auf Dritte übergegangen ist,
+- 2. eines gesetzlichen Unterhaltsanspruchs, der auf Dritte übergegangen ist,
 - 3. eines Anspruchs auf Ersatz von Aufwendungen, die der Verpflichtete auf Grund einer gesetzlichen Unterhaltspflicht selbst hätte machen müssen (§ 1042 ABGB), sowie wegen
 - 4. der Prozeß- und Exekutionskosten samt allen Zinsen, die durch die Durchsetzung eines Anspruchs nach Z 1 bis 3 entstanden sind,
 gilt Abs. 2.
-(2) Dem Verpflichteten haben 75% der unpfändbaren Beträge nach § 291a Abs. 1 bis 4 zu verbleiben, wobei dem Verpflichteten für jene Personen, die Exekution wegen einer Forderung nach Abs. 1 führen, ein Unterhaltsgrund- und ein Unterhaltssteigerungsbetrag nicht gebührt. § 291a Abs. 5 ist anzuwenden.
+(2) Dem Verpflichteten haben 75% des unpfändbaren Freibetrags nach § 291a zu verbleiben, wobei dem Verpflichteten für jene Personen, die Exekution wegen einer Forderung nach Abs. 1 führen, ein Unterhaltsgrund- und ein Unterhaltssteigerungsbetrag nicht gebührt.
 (3) Aus dem Betrag, der sich aus dem Unterschied zwischen den unpfändbaren Freibeträgen bei einer Exekution wegen einer Forderung nach Abs. 1 einerseits und wegen einer sonstigen Forderung andererseits ergibt, sind vorweg die laufenden gesetzlichen Unterhaltsansprüche unabhängig von dem für sie begründeten Pfandrang verhältnismäßig nach der Höhe der laufenden monatlichen Unterhaltsleistung zu befriedigen. Aus dem Rest des Unterschiedsbetrags sind die übrigen in Abs. 1 genannten Forderungen zu befriedigen.
 (4) Gläubigern, die Exekution wegen einer Forderung nach Abs. 1 führen, stehen Zahlungen aus dem nach § 291a pfändbaren Betrag, aus dem Forderungen nach Abs. 1 und sonstige Forderungen rangmäßig zu befriedigen sind, nur zu, soweit ihre Forderungen aus dem in Abs. 3 genannten Unterschiedsbetrag nicht gedeckt werden.
 
@@ -2864,10 +2920,10 @@ zulässig, wenn überdies die Exekution zugleich für bereits fällige Ansprüch
 (3) Auf Antrag des betreibenden Gläubigers hat das Gericht bei einer neuerlichen Bewilligung der Exekution auszusprechen, daß das Pfandrecht den ursprünglich begründeten Pfandrang, dessen Datum das Gericht anzugeben hat, erhält.
 
 ## § 291d
-<!-- {"label":"§ 291d","id":"NOR40021416","since":"2002-01-01","amended_by":"BGBl. I Nr. 98/2001"} -->
+<!-- {"label":"§ 291d","id":"NOR40041595","since":"2004-01-01","amended_by":"BGBl. I Nr. 31/2003"} -->
 
 Beschränkt pfändbare einmalige Leistungen
-§ 291d. (1) Von allen einmaligen Leistungen zusammen, die dem Verpflichteten bei Beendigung seines Arbeitsverhältnisses gebühren, insbesondere von der Abfertigung, hat dem Verpflichteten der unpfändbare Freibetrag nach § 291a Abs. 2 Z 1 für einen Monat zu verbleiben, wobei die Begrenzung mit dem vierfachen Ausgleichszulagenrichtsatz nur dann anzuwenden ist, wenn die Leistungen auch bei Aufteilung auf die Anzahl der Monate, für die sie zustehen, überschritten wären. Auf Antrag des Verpflichteten hat ihm jenes Vielfache des unpfändbaren Freibetrags zu verbleiben, das der Anzahl der Monate entspricht, für die diese Leistungen nach dem Gesetz zustehen, wenn die Voraussetzungen für eine Zusammenrechnung nicht vorliegen. Der pfändbare Betrag ist dem betreibenden Gläubiger erst nach vier Wochen auszuzahlen.
+§ 291d. (1) Von allen einmaligen Leistungen zusammen, die dem Verpflichteten bei Beendigung seines Arbeitsverhältnisses vom Arbeitgeber gebühren, insbesondere von der Abfertigung, aber mit Ausnahme der Kündigungsentschädigung, hat dem Verpflichteten ein unpfändbarer Freibetrag nach § 291a zu verbleiben, wobei der erhöhte allgemeine Grundbetrag nach § 291a Abs. 2 Z 1 maßgebend ist. Die Höchstberechnungsgrundlage nach § 291a Abs. 3 vervielfacht sich mit der Anzahl der Monate, für die die Leistung zusteht. Bei einer Abfertigung nach dem Betrieblichen Mitarbeitervorsorgegesetz erhöht sich die Höchstberechnungsgrundlage ab dem vierten Jahr pro Jahr um ein Drittel. Auf Antrag des Verpflichteten hat ihm jenes Vielfache des unpfändbaren Freibetrags zu verbleiben, das der Anzahl der Monate entspricht, für die diese Leistungen nach dem Gesetz zustehen, wenn die Voraussetzungen für eine Zusammenrechnung nicht vorliegen. Der pfändbare Betrag ist dem betreibenden Gläubiger erst nach vier Wochen auszuzahlen.
 (2) Von einmaligen Leistungen, die gewährt werden, wenn kein Anspruch auf eine wiederkehrende Leistung besteht, oder die kraft Gesetzes an die Stelle von wiederkehrenden Leistungen treten, wie insbesondere von
 - 1. der Abfindung für eine Hinterbliebenenpension,
 - 2. der Abfertigung für eine Witwer- oder Witwenpension,
@@ -2887,13 +2943,13 @@ hat dem Verpflichteten jenes Vielfache des unpfändbaren Freibetrags zu verbleib
 (2) Abs. 1 gilt entsprechend für gepfändete Vergütungen, die dem Verpflichteten für die Gewährung einer Wohngelegenheit oder für die sonstige Benützung einer Sache geschuldet werden, aber zu einem nicht unwesentlichen Teil auch als Entgelt für Arbeitsleistungen, die vom Verpflichteten erbracht wurden, anzusehen sind.
 
 ## § 292
-<!-- {"label":"§ 292","id":"NOR40021417","since":"2002-01-01","amended_by":"BGBl. I Nr. 98/2001"} -->
+<!-- {"label":"§ 292","id":"NOR40041596","since":"2004-01-01","amended_by":"BGBl. I Nr. 31/2003"} -->
 
 Zusammenrechnung - Sachleistungen
 § 292. (1) Hat der Verpflichtete gegen einen Drittschuldner mehrere beschränkt pfändbare Geldforderungen oder beschränkt pfändbare Geldforderungen und Ansprüche auf Sachleistungen, so hat sie der Drittschuldner zusammenzurechnen.
 (2) Hat der Verpflichtete gegen verschiedene Drittschuldner beschränkt pfändbare Geldforderungen oder beschränkt pfändbare Geldforderungen und Ansprüche auf Sachleistungen, so hat das Gericht auf Antrag die Zusammenrechnung anzuordnen.
 (3) Bei der Zusammenrechnung mehrerer beschränkt pfändbarer Geldforderungen gegen verschiedene Drittschuldner sind die unpfändbaren Grundbeträge in erster Linie für die Forderung zu gewähren, die die wesentliche Grundlage der Lebenshaltung des Verpflichteten bildet. Das Gericht hat den Drittschuldner zu bezeichnen, der die unpfändbaren Grundbeträge zu gewähren hat.
-(4) Bei der Zusammenrechnung von beschränkt pfändbaren Geldforderungen mit Ansprüchen auf Sachleistungen vermindert sich der unpfändbare Freibetrag der Gesamtforderung um den Wert der dem Verpflichteten verbleibenden Sachleistungen. Dem Verpflichteten hat jedoch von den Geldforderungen mindestens der halbe Grundbetrag nach § 291a oder § 291b Abs. 2 zu verbleiben.
+(4) Bei der Zusammenrechnung von beschränkt pfändbaren Geldforderungen mit Ansprüchen auf Sachleistungen vermindert sich der unpfändbare Freibetrag der Gesamtforderung um den Wert der dem Verpflichteten verbleibenden Sachleistungen. Dem Verpflichteten hat jedoch von den Geldforderungen mindestens der halbe Grundbetrag nach § 291a Abs. 1 oder § 291b Abs. 2 zu verbleiben.
 (5) Das Exekutionsgericht hat den Wert der Sachleistungen bei einer Zusammenrechnung
 - 1. nach Abs. 1 auf Antrag,
 - 2. nach Abs. 2 von Amts wegen zugleich mit der Anordnung der Zusammenrechnung
@@ -2948,18 +3004,6 @@ erstrecken sich die Wirkungen des Pfandrechts auch auf den Anspruch des Dritten,
 - 2. die verwandtschaftlichen oder sonstigen Beziehungen zwischen dem Drittschuldner und dem Verpflichteten und
 - 3. die wirtschaftliche Leistungsfähigkeit des Drittschuldners
 Rücksicht zu nehmen. Die wirtschaftliche Existenz des Drittschuldners darf nicht beeinträchtigt werden. Das Entgelt gilt ab dem Zeitpunkt der Pfändung als vereinbart.
-
-## § 292f
-<!-- {"label":"§ 292f","id":"NOR12021232","since":"1992-03-01"} -->
-
-Tabelle der unpfändbaren Freibeträge
-§ 292f. Der Bundesminister für Justiz wird ermächtigt, durch Verordnung Tabellen für die Berechnung der unpfändbaren Freibeträge (§§ 291a, 291b Abs. 2) kundzumachen. Im Exekutionsbewilligungsbeschluß genügt die Bezugnahme auf die Tabelle.
-
-## § 292g
-<!-- {"label":"§ 292g","id":"NOR40021418","since":"2002-01-01"} -->
-
-Bekanntmachung von Zuschlägen
-§ 292g. Der Bundesminister für Justiz hat die Beträge nach §§ 291a und 291b im Bundesgesetzblatt kundzumachen.
 
 ## § 292h
 <!-- {"label":"§ 292h","id":"NOR40021419","since":"2002-01-01","amended_by":"BGBl. I Nr. 98/2001"} -->
@@ -3252,6 +3296,12 @@ Ein Zahlungsbefehl darf bereits davor erlassen werden. Nach der Zustellung der S
 (2) Die Verzichtleistung erfolgt durch eine bezügliche Mittheilung an das Executionsgericht, welches hievon den Verpflichteten, den Drittschuldner und die übrigen Pfandgläubiger zu verständigen hat. Der Verzicht ist auf den vom Gläubiger zurückzustellenden Urkunden anzumerken.
 (3) Die gesammten durch die Überweisung und insbesondere die durch die Einklagung der überwiesenen Forderung entstandenen Kosten sind vom verzichtleistenden Gläubiger zu tragen.
 
+## § 311a
+<!-- {"label":"§ 311a","id":"NOR40041597","since":"2004-01-01","amended_by":"BGBl. I Nr. 31/2003"} -->
+
+**Zahlungsvereinbarung**
+§ 311a. Bei Aufschiebung einer Exekution zur Hereinbringung einer Forderung auf wiederkehrende Leistungen wegen einer Zahlungsvereinbarung nach § 45a werden bereits vollzogene Exekutionsakte aufgehoben; der Pfandrang bleibt erhalten.
+
 ## § 312
 <!-- {"label":"§ 312","id":"NOR12021261","since":"1992-03-01","amended_by":"BGBl. Nr. 628/1991"} -->
 
@@ -3536,13 +3586,14 @@ Bei Zwangsverwaltung von gewerblichen Unternehmungen, Fabriksetablissements, Han
 (2) In Betreff der Beschlüsse, durch welche die Verwahrung von Gegenständen angeordnet oder ein Verwahrer ernannt wird, gelten die Bestimmungen des §. 289.
 
 ## § 346
-<!-- {"label":"§ 346","id":"NOR12021296","since":"1989-08-01","amended_by":"BGBl. Nr. 343/1989"} -->
+<!-- {"label":"§ 346","id":"NOR40041598","since":"2004-01-01","amended_by":"BGBl. I Nr. 31/2003"} -->
 
-**Dritter Abschnitt.**
-**Execution zur Erwirkung von Handlungen oder Unterlassungen.**
-**Herausgabe oder Leistung von beweglichen Sachen.**
-**§. 346.**
-(1) Hat der Verpflichtete bestimmte bewegliche Sachen oder bewegliche Sachen bestimmter Gattung zu übergeben und befinden sich diese in seiner Gewahrsame, so sind sie infolge Auftrages des Executionsgerichtes vom Vollstreckungsorgane dem Verpflichteten wegzunehmen und dem betreibenden Gläubiger gegen Empfangsbestätigung einzuhändigen.
+Dritter Abschnitt.
+Execution zur Erwirkung von Handlungen
+oder Unterlassungen.
+Herausgabe oder Leistung von beweglichen Sachen.
+§. 346.
+(1) Hat der Verpflichtete bestimmte bewegliche Sachen oder bewegliche Sachen bestimmter Gattung zu übergeben und befinden sich diese in seiner Gewahrsame, so sind sie infolge Auftrages des Executionsgerichtes vom Vollstreckungsorgane dem Verpflichteten wegzunehmen und dem betreibenden Gläubiger gegen Empfangsbestätigung einzuhändigen. Der Vollzugsauftrag erfasst auch die Aufnahme eines Vermögensverzeichnisses nach § 47 Abs. 1.
 (2) Diese Vorschrift findet auch Anwendung, wenn der Verpflichtete Wertpapiere oder eine bestimmte Quantität von vertretbaren Sachen zu leisten hat.
 
 ## § 347
@@ -3881,7 +3932,7 @@ Zur Sicherung anderer Ansprüche können einstweilige Verfügungen getroffen wer
 (5) Die Möglichkeit der Anordnung einer einstweiligen Verfügung nach §382 Abs.1 Z8 lit.a bleibt unberührt.
 
 ## § 382b
-<!-- {"label":"§ 382b","id":"NOR12038995","since":"1997-05-01","amended_by":"BGBl. Nr. 759/1996"} -->
+<!-- {"label":"§ 382b","id":"NOR40041599","since":"2004-01-01","amended_by":"BGBl. I Nr. 31/2003"} -->
 
 Schutz vor Gewalt in der Familie
 § 382b. (1) Das Gericht hat einer Person, die einem nahen Angehörigen durch einen körperlichen Angriff, eine Drohung mit einem solchen oder ein die psychische Gesundheit erheblich beeinträchtigendes Verhalten das weitere Zusammenleben unzumutbar macht, auf dessen Antrag
@@ -3892,13 +3943,7 @@ wenn die Wohnung der Befriedigung des dringenden Wohnbedürfnisses des Antragste
 - 1. den Aufenthalt an bestimmt zu bezeichnenden Orten zu verbieten und
 - 2. aufzutragen, das Zusammentreffen sowie die Kontaktaufnahme mit dem Antragsteller zu vermeiden,
 soweit dem nicht schwerwiegende Interessen des Antragsgegners zuwiderlaufen.
-(3) Nahe Angehörige im Sinn der Abs. 1 und 2 sind:
-  - 1. a) Ehegatten und Lebensgefährten,
-  - b) Geschwister und Verwandte in gerader Linie, einschließlich der Wahl- und Pflegekinder sowie der Wahl- und Pflegeeltern,
-  - c) die Ehegatten und Lebensgefährten der unter lit. b genannten Personen,
-  - 2. a) Verwandte in gerader Linie, einschließlich der Wahl- und Pflegekinder und der Wahl- und Pflegeeltern, des Ehegatten oder Lebensgefährten, sowie
-  - b) Geschwister des Ehegatten oder Lebensgefährten,
-wenn sie mit dem Antragsgegner in häuslicher Gemeinschaft leben oder innerhalb der letzten drei Monate vor Antragstellung gelebt haben.
+(3) Nahe Angehörige im Sinne der Abs. 1 und 2 sind jene Personen, die mit dem Antragsgegner in einer familiären oder familienähnlichen Gemeinschaft leben oder gelebt haben.
 (4) Eine einstweilige Verfügung nach Abs. 1 oder 2 kann unabhängig vom Fortbestehen der häuslichen Gemeinschaft der Parteien und auch ohne Zusammenhang mit einem Verfahren auf Scheidung, Aufhebung oder Nichtigerklärung der Ehe, einem Verfahren über die Aufteilung des ehelichen Gebrauchsvermögens und der ehelichen Ersparnisse oder einem Verfahren zur Klärung der Benützungsberechtigung an der Wohnung erlassen werden, doch darf, solange ein solches Verfahren nicht anhängig ist, die Zeit, für die eine derartige Verfügung getroffen wird, insgesamt drei Monate nicht übersteigen.
 
 ## § 382c
@@ -3914,13 +3959,13 @@ unverzüglich zu verständigen.
 (4) Hat der Antragsgegner gegenüber Organen des öffentlichen Sicherheitsdienstes aus Anlaß einer Wegweisung nach § 38a Abs. 3 SPG eine Abgabestelle bekanntgegeben, so gilt diese als Abgabestelle für das gerichtliche Verfahren. Hat der Antragsgegner eine solche Bekanntgabe trotz Hinweises auf die Rechtsfolgen unterlassen, so können die Zustellungen im Verfahren über die einstweilige Verfügung durch Hinterlegung so lange ohne vorausgehenden Zustellversuch vorgenommen werden (§§ 8 und 23 Zustellgesetz), bis dem Gericht eine Abgabestelle bekanntgegeben wird.
 
 ## § 382d
-<!-- {"label":"§ 382d","id":"NOR12038997","since":"1997-05-01","amended_by":"BGBl. Nr. 759/1996"} -->
+<!-- {"label":"§ 382d","id":"NOR40041601","since":"2004-01-01","amended_by":"BGBl. I Nr. 31/2003"} -->
 
-Vollzug
-§ 382d. (1) Einstweilige Verfügungen nach § 382b Abs. 1 sind sofort von Amts wegen oder auf Antrag zu vollziehen.
-(2) Das Vollstreckungsorgan hat den Antragsgegner aus der Wohnung zu weisen und ihm alle Schlüssel zur Wohnung abzunehmen und bei Gericht zu erlegen. Es hat dem Antragsgegner Gelegenheit zur Mitnahme seiner persönlichen Wertsachen und Dokumente sowie jener Sachen zu gewähren, die seinem alleinigen persönlichen Gebrauch oder der Ausübung seines Berufs dienen.
-(3) Ist der Antragsgegner beim Vollzug nicht anwesend, so hat ihm das Vollstreckungsorgan auf seinen Antrag binnen zweier Tage Gelegenheit zu geben, seine Sachen im Sinn des Abs. 2 aus der Wohnung abzuholen. Auf dieses Recht ist der Antragsgegner vom Vollstreckungsorgan durch Hinterlassung einer Nachricht an der Wohnungstüre hinzuweisen.
-(4) Das Gericht kann auch die Sicherheitsbehörden mit dem Vollzug einer einstweiligen Verfügung nach § 382b Abs. 1 durch die ihnen zur Verfügung stehenden Organe des öffentlichen Sicherheitsdienstes beauftragen. In diesem Fall sind diese Organe als Vollstreckungsorgane jeweils auf Ersuchen des Antragstellers verpflichtet, den einer einstweiligen Verfügung nach § 382b Abs. 1 entsprechenden Zustand durch unmittelbare Befehls- und Zwangsgewalt herzustellen und dem Gericht, das die einstweilige Verfügung erlassen hat, darüber zu berichten.
+**Vollzug**
+§ 382d. (1) Einstweilige Verfügungen nach § 382b sind sofort von Amts wegen oder auf Antrag zu vollziehen.
+(2) Beim Vollzug einer einstweiligen Verfügung nach § 382b Abs. 1 EO hat das Vollstreckungsorgan den Antragsgegner aus der Wohnung zu weisen und ihm alle Schlüssel zur Wohnung abzunehmen und bei Gericht zu erlegen. Es hat dem Antragsgegner Gelegenheit zur Mitnahme seiner persönlichen Wertsachen und Dokumente sowie jener Sachen zu gewähren, die seinem alleinigen persönlichen Gebrauch oder der Ausübung seines Berufs dienen.
+(3) Ist der Antragsgegner beim Vollzug einer einstweiligen Verfügung nach § 382b Abs. 1 nicht anwesend, so hat ihm das Vollstreckungsorgan auf seinen Antrag binnen zweier Tage Gelegenheit zu geben, seine Sachen im Sinn des Abs. 2 aus der Wohnung abzuholen. Auf dieses Recht ist der Antragsgegner vom Vollstreckungsorgan durch Hinterlassung einer Nachricht an der Wohnungstüre hinzuweisen.
+(4) Das Gericht kann auch die Sicherheitsbehörden mit dem Vollzug einer einstweiligen Verfügung nach § 382b durch die ihnen zur Verfügung stehenden Organe des öffentlichen Sicherheitsdienstes beauftragen. In diesem Fall sind diese Organe als Vollstreckungsorgane jeweils auf Ersuchen des Antragstellers verpflichtet, den einer einstweiligen Verfügung nach § 382b entsprechenden Zustand durch unmittelbare Befehls- und Zwangsgewalt herzustellen und dem Gericht, das die einstweilige Verfügung erlassen hat, darüber zu berichten.
 
 ## § 382e
 <!-- {"label":"§ 382e","id":"NOR12041163","since":"2000-01-01","amended_by":"BGBl. I Nr. 125/1999"} -->
@@ -4110,8 +4155,10 @@ Eine zur Deckung der Kosten oder der Schadenersatzansprüche von der gefährdete
 (4) Im übrigen sind die Bestimmungen über das Exekutionsverfahren sinngemäß anzuwenden, sofern nicht in diesem Teil etwas anderes bestimmt ist.
 
 ## § 403
-<!-- {"label":"§ 403","id":"NOR12040737","since":"1999-08-14","amended_by":"BGBl. I Nr. 146/1999"} -->
+<!-- {"label":"§ 403","id":"NOR40041602","since":"2004-01-01","amended_by":"BGBl. I Nr. 31/2003"} -->
 
+Dritter Teil
+In-Kraft-Treten, Schluss- und Übergangsbestimmungen
 Inkrafttreten
 § 403. (1) Die §§ 290 Abs. 1 Z 3 und 290a Abs. 1 Z 8 in der Fassung des Bundesgesetzes BGBl. Nr. 314/1994 treten mit 1. Juli 1994 in Kraft.
 (2) § 382c Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 146/1999 tritt mit 1. Jänner 2000 in Kraft.
@@ -4120,6 +4167,25 @@ Inkrafttreten
 <!-- {"label":"§ 404","id":"NOR12160369","since":"1998-01-15","amended_by":"BGBl. I Nr. 30/1998"} -->
 
 § 404. § 290a Abs. 1 Z 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 30/1998 tritt mit 1. Jänner 1998 in Kraft.
+
+## § 405
+<!-- {"label":"§ 405","id":"NOR40041603","since":"2004-01-01","amended_by":"BGBl. I Nr. 31/2003"} -->
+
+In-Kraft-Treten und Übergangsbestimmungen zur EO-Novelle 2003
+§ 405. (1) Die EO-Novelle 2003 tritt, soweit im Folgenden nichts anderes bestimmt ist, mit 1. Jänner 2004 in Kraft. Sie ist auf Exekutionsverfahren anzuwenden, in denen der Exekutionsantrag oder der Antrag auf neuerlichen Vollzug nach dem 31. Dezember 2003 bei Gericht eingebracht wird.
+(2) §§ 8a, 54 und 63 EO in der Fassung der EO-Novelle 2003 ist auf Exekutionsanträge, die nach dem auf die Bekanntmachung dieses Bundesgesetzes folgenden Tag bei Gericht eingebracht werden, anzuwenden.
+(3) §§ 23 und 23a EO in der Fassung der EO-Novelle 2003 und die Aufhebung der §§ 292f und 292g treten mit 1. Jänner 2004 in Kraft; die Auktionshalle beim Bezirksgericht Innere Stadt Wien wird bereits mit 1. August 2003 geschlossen.
+(4) § 26a EO in der Fassung der EO-Novelle 2003 ist anzuwenden, wenn die Vollzugshandlung nach dem 31. Dezember 2003 stattfindet.
+(5) §§ 25 bis 25d, 30, 48 Abs. 1, §§ 249, 252a bis 252f, 286 Abs. 2 und § 346 Abs. 1 EO in der Fassung der EO-Novelle 2003 sind anzuwenden, wenn der Vollzugsauftrag nach dem 31. Dezember 2003 erteilt wird.
+(6) § 42 Abs. 1 Z 9, §§ 45a, 46, 48, 58, 86, 140, 200a, 200b, 271a, 282a und 311a EO in der Fassung der EO-Novelle 2003 sind auch auf Verfahren anzuwenden, die am 1. Jänner 2004 anhängig sind.
+(7) § 259 EO in der Fassung der EO-Novelle 2003 ist anzuwenden, wenn der Verwahrer nach dem 31. Dezember 2003 bestellt wird.
+(8) §§ 278 und 280 in der Fassung der EO-Novelle 2003 sind anzuwenden, wenn die Versteigerung oder der Verkauf nach dem 31. Dezember 2003 stattfindet.
+(9) § 279a EO in der Fassung der EO-Novelle 2003 ist anzuwenden, wenn die Sachen nach dem 31. Dezember 2003 nicht vorgefunden werden.
+(10) §§ 290, 290b, 291 Abs. 1, 291a, 291b und 292 EO in der Fassung der EO-Novelle 2003 sind anzuwenden, wenn die Leistungen nach dem 31. Dezember 2003 fällig werden; § 291d EO, wenn der Anspruch auf die einmalige Leistung oder die Abfertigung nach dem 31. Dezember 2003 entsteht.
+(11) §§ 382b und 382d EO in der Fassung der EO-Novelle 2003 sind anzuwenden, wenn der Antrag auf einstweilige Verfügung nach dem 31. Dezember 2003 bei Gericht eingebracht wird.
+(12) In den Auktionshallen nach § 23 EO können auch Sachen, die nicht Gegenstand eines Exekutionsverfahrens sind, verwertet werden. Die Bestimmungen der Exekutionsordnung sind hiebei sinngemäß anzuwenden.
+(13) Auf Vollzugsaufträge außerhalb eines Exekutionsverfahrens sind §§ 25 ff EO sinngemäß anzuwenden.
+(14) Erfordert eine große Zahl von Überstellungen, Aufsperren verschlossener Schlösser und Verwahrungen die Heranziehung eines ständigen Frachtführers, Schlossers bzw. Verwahrers, so hat der Präsident des Oberlandesgerichts die nötigen Vorkehrungen zu treffen.
 
 ## Art. 3
 <!-- {"label":"Art. 3","id":"NOR40009628","since":"2000-10-01"} -->
@@ -4229,17 +4295,14 @@ Inkrafttreten
 (Anm.: Z 18 bis 20 ÜR zu anderen Artikeln der Sammelnovelle BGBl. I Nr. 140/1997)
 
 ## Art. 34
-<!-- {"label":"Art. 34","id":"NOR12160154","since":"1992-03-01"} -->
+<!-- {"label":"Art. 34","id":"NOR40041681","since":"2004-01-01","amended_by":"BGBl. I Nr. 31/2003"} -->
 
-Artikel XXXIV
-Schluß- und Übergangsbestimmungen
-(Anm.: Zu den §§ 8 Abs. 2 und 3, 10, 10a, 14 Abs. 2 und 3,
-36 Abs. 1 Z 2, 39 Abs. 2, 47 bis 49; 54 Abs. 1 Z 2 und Abs. 2,
-54a, 74 Abs. 1, 253a, 290 bis 296, 299 bis 307, 319 und 319a,
-325, 366, 372, 380 und 389 der EO, RGBl. Nr. 79/1896.)
+**Artikel XXXIV**
+**Schluß- und Übergangsbestimmungen**
+**(Anm.: Zu den §§ 8 Abs. 2 und 3, 10, 10a, 14 Abs. 2 und 3, 36 Abs. 1 Z 2, 39 Abs. 2, 47 bis 49; 54 Abs. 1 Z 2 und Abs. 2, 54a, 74 Abs. 1, 253a, 290 bis 296, 299 bis 307, 319 und 319a, 325, 366, 372, 380 und 389 der EO, RGBl. Nr. 79/1896)**
 (1) Dieses Bundesgesetz tritt mit 1. März 1992 in Kraft. Es ist auf Exekutionsverfahren anzuwenden, in denen der Exekutionsantrag nach dem 29. Februar 1992 bei Gericht eingelangt ist.
 (2) Für Leistungen, die am Tag des Inkrafttretens dieses Bundesgesetzes oder später fällig werden, gelten die neuen Vorschriften, auch wenn die Exekution bereits vor diesem Zeitpunkt beantragt wurde. Auf Antrag des betreibenden Gläubigers, des Verpflichteten oder des Drittschuldners hat das Exekutionsgericht die Exekutionsbewilligung entsprechend zu ändern.
-(3) Abs. 2 ist auch bei jeder Änderung durch Verordnung nach § 292g EO anzuwenden.
+(Anm.: Abs. 3 aufgehoben durch BGBl. I Nr. 31/2003)
 (4) Die durch Art. I Z 3 (§ 10a EO), Z 8 lit. a (§ 54 Abs. 1 EO), Z 46 lit. b (§ 372 Abs. 2 EO) und Z 48 (§ 389 EO) aufgehobenen oder geänderten Bestimmungen sind auf Exekutionsverfahren weiterhin anzuwenden, wenn der Antrag auf Bewilligung der Exekution vor dem 1. Jänner 1996 gestellt worden ist. Später bedarf es einer ergänzenden Entscheidung, die den hereinzubringenden Betrag zahlenmäßig festlegt (§ 7 EO); ein Verfahren zur Erwirkung einer solchen Entscheidung darf bereits ab dem Inkrafttreten dieses Bundesgesetzes eingeleitet werden; ist ein solches Verfahren am 1. Jänner 1996 anhängig, so kann der Exekutionsantrag auf Grund des Exekutionstitels nach § 10a EO noch bis zum Eintritt der Rechtskraft der ergänzenden Entscheidung gestellt werden.
 (5) § 301 Abs. 3 EO in der Fassung des Art. I Z 24 ist anzuwenden, wenn die mündliche Streitverhandlung erster Instanz nach dem 29. Februar 1992 geschlossen worden ist.
 (6) Anträge nach § 291c Abs. 2 und 3 sowie zusammen mit einem Antrag nach Abs. 2 auch Anträge nach §§ 292, 292a, 292b und 292k EO in der Fassung des Art. I Z 12 können nach dem Inkrafttreten dieses Bundesgesetzes gestellt werden.
@@ -4247,8 +4310,8 @@ Schluß- und Übergangsbestimmungen
 (8) § 292h EO in der Fassung des Art. I Z 12 ist auf Zahlungen überwiesener Forderungen anzuwenden, die nach dem 29. Februar 1992 fällig geworden sind.
 (9) Art. I Z 7 (§§ 47 bis 49 EO) und Art. XXVIII sind auf anhängige Exekutionsverfahren anzuwenden, wenn das Datum des Beschlusses nach § 47 EO nach dem 29. Februar 1992 liegt.
 (10) Art. I Z 11 (§ 253a EO) ist auf Vollzüge anzuwenden, die nach dem 29. Februar 1992 stattfinden.
-(11) (Anm.: ÜR zu KO und AO.)
-(12) (Anm.: ÜR zur ZPO.)
+(Anm.: Abs. 11 ÜR zu KO und AO)
+(Anm.: Abs. 12 ÜR zur ZPO)
 (13) Soweit in anderen Bundesgesetzen und Verordnungen auf Bestimmungen verwiesen wird, die durch dieses Bundesgesetz geändert oder aufgehoben werden, erhält die Verweisung ihren Inhalt aus den entsprechenden Bestimmungen dieses Bundesgesetzes.
 (14) Soweit in diesem Bundesgesetz auf Bestimmungen anderer Bundesgesetze verwiesen wird, sind diese in ihrer jeweils geltenden Fassung anzuwenden.
 (15) Verordnungen nach diesem Bundesgesetz können bereits ab dem auf seine Kundmachung folgenden Tag erlassen werden. Sie dürfen jedoch frühestens mit diesem Bundesgesetz in Kraft treten.
