@@ -133,10 +133,10 @@ Abschnitt II - Ost-West-Fonds
 § 10. Unter der Bezeichnung „Ost-West-Fonds'' wird für die Gesellschaft nach Maßgabe dieses Abschnittes ein weiterer Garantierahmen geschaffen. Die Gesellschaft hat bei ihrer Geschäftstätigkeit nach diesem Abschnitt ihrem Firmenwortlaut die Bezeichnung „Ost-West-Fonds'' beizufügen und die entsprechenden Garantien im Jahresabschluß gesondert auszuweisen.
 
 ## § 11
-<!-- {"label":"§ 11","id":"NOR12050955","since":"1990-05-01","amended_by":"BGBl. Nr. 254/1990"} -->
+<!-- {"label":"§ 11","id":"NOR12052287","since":"1993-04-21","amended_by":"BGBl. Nr. 255/1993"} -->
 
 § 11. (1) Der Bundesminister für Finanzen ist ermächtigt, sich namens des Bundes zu verpflichten, die Gesellschaft nach Maßgabe dieses Bundesgesetzes schadlos zu halten, falls diese aus der Erfüllung ihrer Verbindlichkeiten auf Grund von Abschnitt II dieses Bundesgesetzes Zahlungen zu leisten hat, die nicht aus Mitteln der Deckungsrücklage gemäß § 2 Abs. 1 gedeckt werden können.
-(2) Der Bundesminister für Finanzen darf Verpflichtungen gemäß Abs. 1 nur bis zu einem jeweils ausstehenden Gesamtbetrag von 5 Milliarden Schilling an Kapital zuzüglich Zinsen und Kosten und nur dann übernehmen, wenn
+(2) Der Bundesminister für Finanzen darf Verpflichtungen gemäß Abs. 1 nur bis zu einem jeweils ausstehenden Gesamtbetrag von 10 Milliarden Schilling an Kapital zuzüglich Zinsen und Kosten und nur dann übernehmen, wenn
 - 1. die Gesellschaft gegenüber Unternehmen mit Sitz im Inland Garantien zur Deckung von wirtschaftlichen Risken im Zusammenhang mit Beteiligungen oder sonstigen Investitionen im Ausland übernimmt oder
 - 2. die Gesellschaft Garantien zur Förderung der langfristigen Finanzierung von Beteiligungen oder sonstigen Investitionen im Ausland von Unternehmen mit Sitz im Inland übernimmt.
 (3) Garantien gemäß Abs. 2 dürfen nur dann übernommen werden, wenn auf Grund der von der Gesellschaft zu beurteilenden wirtschaftlichen Verhältnisse des Unternehmens, zu dessen Gunsten die Garantie übernommen wird, erwartet werden kann, daß die Beteiligung oder sonstige Investition im Ausland einen positiven Beitrag zur wirtschaftlichen Entwicklung des Unternehmens leistet und bei Garantieübernahme gemäß Abs. 2 Z 2 die Verbindlichkeiten aus den garantierten Finanzierungen vereinbarungsgemäß zurückgezahlt werden können.
