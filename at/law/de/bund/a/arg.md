@@ -100,11 +100,6 @@ Feiertagsruhe
 (6) Ist für die Normalarbeitszeit (§ 3 Arbeitszeitgesetz) an Feiertagen Zeitausgleich vereinbart, so muß dieser mindestens einen Kalendertag oder 36 Stunden umfassen.
 (7) Fällt ein Feiertag auf einen Sonntag, so sind die §§ 3 bis 5 anzuwenden.
 
-## § 7a
-<!-- {"label":"§ 7a","id":"NOR12099995","since":"1990-11-30"} -->
-
-§ 7a. Bei Vorliegen einer Verordnung des Landeshauptmannes gemäß § 3a des Sonn- und Feiertags-Betriebszeitengesetzes, BGBl. Nr. 129/1984, für das Offenhalten der Verkaufsstellen (§ 1 Abs. 1 bis 3 Öffnungszeitengesetz, BGBl. Nr. 156/1958, zuletzt geändert durch BGBl. Nr. 633a/1989) und eines Kollektivvertrages kann durch diesen an einem auf einen Samstag fallenden 8. Dezember die Beschäftigung von Arbeitnehmern zugelassen werden.
-
 ## § 8
 <!-- {"label":"§ 8","id":"NOR12099996","since":"1984-07-01"} -->
 
@@ -174,6 +169,12 @@ Ausnahmen durch Verordnung des Landeshauptmannes
 - 2. ein außergewöhnlicher regionaler Bedarf für Versorgungsleistungen gegeben ist.
 (2) Verordnungen im Sinne des Abs. 1 haben den örtlichen Geltungsbereich, die Tätigkeiten, die Zeiträume und das maximale Zeitausmaß, während dem die Beschäftigung von Arbeitnehmern zulässig ist, genau zu bezeichnen. Arbeiten, die im unmittelbaren Zusammenhang mit den nach Abs. 1 zulässigen Arbeiten stehen oder ohne die diese nicht durchführbar wären, sind zuzulassen, soweit sie nicht vor oder nach der Wochenend- oder Feiertagsruhe vorgenommen werden können.
 (3) Verordnungen gemäß Abs. 1 sind dem Bundesminister für soziale Verwaltung jeweils zur Kenntnis zu bringen.
+
+## § 13a
+<!-- {"label":"§ 13a","id":"NOR12110974","since":"1995-12-01","amended_by":"BGBl. Nr. 804/1995"} -->
+
+Sonderregelung für den 8. Dezember
+§ 13a. Die Beschäftigung von Arbeitnehmern am 8. Dezember in Verkaufsstellen gemäß § 1 Abs. 1 und 3 des Öffnungszeitengesetzes, BGBl. Nr. 50/1992, ist zulässig, wenn der 8. Dezember auf einen Werktag fällt. Der Arbeitnehmer hat das Recht, die Beschäftigung am 8. Dezember auch ohne Angabe von Gründen abzulehnen. Kein Arbeitnehmer darf wegen der Weigerung, am 8. Dezember der Beschäftigung nachzugehen, benachteiligt werden.
 
 ## § 14
 <!-- {"label":"§ 14","id":"NOR12100002","since":"1984-07-01"} -->
