@@ -260,8 +260,8 @@ begeht eine Verwaltungsübertretung und ist mit Geldstrafe bis zu 5 000 S, im Wi
 <!-- {"label":"§ 23","id":"NOR12064754","since":"1995-01-01","amended_by":"BGBl. Nr. 505/1994"} -->
 
 Inkrafttreten und Übergangsbestimmungen
-§ 23. (1) Meldungen nach den Bestimmungen des Meldegesetzes 1972, BGBl. Nr. 30/1973, gelten als Meldungen im Sinne dieses Bundesgesetzes. Gästebücher, die vor dem 1. Februar 1992 begonnen wurden, dürfen weiterverwendet werden.
-(2) Dieses Bundesgesetz tritt mit 1. März 1992 in Kraft; gleichzeitig tritt das Meldegesetz 1972, BGBl. Nr. 30/1973, außer Kraft.
+§ 23. (1) Meldungen nach den Bestimmungen des Meldegesetzes 1972, BGBl. Nr. 30/1973, gelten als Meldungen im Sinne dieses Bundesgesetzes. Gästeblätter, die der Anlage B in der Stammfassung dieses Bundesgesetzes entsprechen, dürfen bis 31. Dezember 1996 weiterverwendet werden. Wohnungen, die bisher als ordentlicher Wohnsitz gemeldet waren, sind nunmehr als Hauptwohnsitz gemeldet, es sei denn, der Betroffene hätte mehrere ordentliche Wohnsitze gemeldet. Wird in solchen Fällen der Betroffene an einem ordentlichen Wohnsitz in der Wählerevidenz geführt, so gilt dieser als sein Hauptwohnsitz, sonst ist dies der zuletzt begründete ordentliche Wohnsitz.
+(2) Dieses Bundesgesetz tritt mit 1. März 1992 in Kraft; gleichzeitig tritt das Meldegesetz 1972, BGBl. Nr. 30/1973, außer Kraft. Die §§ 16 und 18 Abs. 6 treten am 1. Jänner 1998 in Kraft.
 (3) Verordnungen auf Grund dieses Bundesgesetzes können bereits ab dem auf seine Kundmachung folgenden Tag erlassen werden; sie dürfen jedoch frühestens mit dem Inkrafttreten dieses Bundesgesetzes in Kraft gesetzt werden.
 (4) § 2 Abs. 1 Z 4 tritt für Menschen, die nach den Bestimmungen des Strafvollzugsgesetzes, BGBl. Nr. 144/1969, oder der Strafprozeßordnung, BGBl. Nr. 631/1975, angehalten werden, erst mit dem Beginn der Führung einer Häftlingsevidenz nach dem Strafvollzugsgesetz in Kraft. Bis dahin sind diese Häftlinge von der Anstaltsleitung mittels Haftzettels (Haftentlassungszettels) zu melden.
 
