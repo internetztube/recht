@@ -48,11 +48,6 @@ Handelsstand.
 
 § 7. Durch die Vorschriften des öffentlichen Rechtes, nach welchen die Befugnis zum Gewerbebetrieb ausgeschlossen oder von gewissen Voraussetzungen abhängig gemacht ist, wird die Anwendung der die Kaufleute betreffenden Vorschriften dieses Gesetzbuchs nicht berührt.
 
-## § 11
-<!-- {"label":"§ 11","id":"NOR12021543","since":"1990-08-01"} -->
-
-§ 11. (Anm.: Aufgehoben durch Art. I Z 3 BGBl. Nr. 475/1990)
-
 ## § 17
 <!-- {"label":"§ 17","id":"NOR12021550","since":"1939-03-01"} -->
 
@@ -107,58 +102,6 @@ Handelsstand.
 <!-- {"label":"§ 35","id":"NOR12021569","since":"1939-03-01"} -->
 
 § 35. Die Mitglieder des Vorstandes und die Liquidatoren einer juristischen Person haben ihre Unterschrift zur Aufbewahrung bei dem Gerichte zu zeichnen.
-
-## § 38
-<!-- {"label":"§ 38","id":"NOR12021572","since":"1990-08-01"} -->
-
-**Vierter Abschnitt.**
-**Handelsbücher.**
-§ 38. (Anm.: Aufgehoben durch Art. I Z 3 BGBl. Nr. 475/1990)
-
-## § 39
-<!-- {"label":"§ 39","id":"NOR12021573","since":"1990-08-01"} -->
-
-§ 39. (Anm.: Aufgehoben durch Art. I Z 3 BGBl. Nr. 475/1990)
-
-## § 40
-<!-- {"label":"§ 40","id":"NOR12021574","since":"1990-08-01"} -->
-
-§ 40. (Anm.: Aufgehoben durch Art. I Z 3 BGBl. Nr. 475/1990)
-
-## § 41
-<!-- {"label":"§ 41","id":"NOR12021575","since":"1990-08-01"} -->
-
-§ 41. (Anm.: Aufgehoben durch Art. I Z 3 BGBl. Nr. 475/1990)
-
-## § 42
-<!-- {"label":"§ 42","id":"NOR12021576","since":"1990-08-01"} -->
-
-§ 42. (Anm.: Aufgehoben durch Art. I Z 3 BGBl. Nr. 475/1990)
-
-## § 43
-<!-- {"label":"§ 43","id":"NOR12021577","since":"1990-08-01"} -->
-
-§ 43. (Anm.: Aufgehoben durch Art. I Z 3 BGBl. Nr. 475/1990)
-
-## § 44
-<!-- {"label":"§ 44","id":"NOR12021578","since":"1990-08-01"} -->
-
-§ 44. (Anm.: Aufgehoben durch Art. I Z 3 BGBl. Nr. 475/1990)
-
-## § 45
-<!-- {"label":"§ 45","id":"NOR12021579","since":"1990-08-01"} -->
-
-§ 45. (Anm.: Aufgehoben durch Art. I Z 3 BGBl. Nr. 475/1990)
-
-## § 46
-<!-- {"label":"§ 46","id":"NOR12021580","since":"1990-08-01"} -->
-
-§ 46. (Anm.: Aufgehoben durch Art. I Z 3 BGBl. Nr. 475/1990)
-
-## § 47
-<!-- {"label":"§ 47","id":"NOR12021581","since":"1990-08-01"} -->
-
-§ 47. (Anm.: Aufgehoben durch Art. I Z 3 BGBl. Nr. 475/1990)
 
 ## § 48
 <!-- {"label":"§ 48","id":"NOR12021582","since":"1939-03-01"} -->
@@ -1435,46 +1378,6 @@ Die Angabe des Eigenkapitals und des Jahresergebnisses kann unterbleiben, wenn d
 **Zwangsstrafen**
 § 283. (1) Die Vorstandsmitglieder (Geschäftsführer) oder die Abwickler sind, unbeschadet der allgemeinen handelsrechtlichen Vorschriften, nach Maßgabe des § 282 Abs. 2 dritter bis sechster Satz zur Befolgung der §§ 244, 245, 247, 248, 270, 272, 277, 278 und 280, die Aufsichtsratsmitglieder zur Befolgung des § 270 vom Gericht durch Zwangsstrafen bis zu 50 000 S anzuhalten.
 (2) Kommen die Vorstandsmitglieder (Geschäftsführer), die Abwickler und die Aufsichtsratsmitglieder ihrer im Abs. 1 erwähnten Pflicht nicht innerhalb von zwei Monaten nach Rechtskraft des Beschlusses über die Verhängung der Zwangsstrafe nach, so ist die Zwangsstrafe bis zu 100 000 S zu erhöhen und der Beschluß über die verhängte Zwangsstrafe auf Kosten der Gesellschaft im Bekanntmachungsblatt zu veröffentlichen.
-
-## § 335
-<!-- {"label":"§ 335","id":"NOR12021764","since":"1990-08-01"} -->
-
-§ 335. (Anm.: Aufgehoben durch Art. I Z 10 BGBl. Nr. 475/1990.)
-
-## § 336
-<!-- {"label":"§ 336","id":"NOR12021765","since":"1990-08-01"} -->
-
-§ 336. (Anm.: Aufgehoben durch Art. I Z 10 BGBl. Nr. 475/1990.)
-
-## § 337
-<!-- {"label":"§ 337","id":"NOR12021766","since":"1990-08-01"} -->
-
-§ 337. (Anm.: Aufgehoben durch Art. I Z 10 BGBl. Nr. 475/1990.)
-
-## § 338
-<!-- {"label":"§ 338","id":"NOR12021767","since":"1990-08-01"} -->
-
-§ 338. (Anm.: Aufgehoben durch Art. I Z 10 BGBl. Nr. 475/1990.)
-
-## § 339
-<!-- {"label":"§ 339","id":"NOR12021768","since":"1990-08-01"} -->
-
-§ 339. (Anm.: Aufgehoben durch Art. I Z 10 BGBl. Nr. 475/1990.)
-
-## § 340
-<!-- {"label":"§ 340","id":"NOR12021769","since":"1990-08-01"} -->
-
-§ 340. (Anm.: Aufgehoben durch Art. I Z 10 BGBl. Nr. 475/1990.)
-
-## § 341
-<!-- {"label":"§ 341","id":"NOR12021770","since":"1990-08-01"} -->
-
-§ 341. (Anm.: Aufgehoben durch Art. I Z 10 BGBl. Nr. 475/1990.)
-
-## § 342
-<!-- {"label":"§ 342","id":"NOR12021771","since":"1990-08-01"} -->
-
-§ 342. (Anm.: Aufgehoben durch Art. I Z 10 BGBl. Nr. 475/1990.)
 
 ## § 343
 <!-- {"label":"§ 343","id":"NOR12021772","since":"1939-03-01"} -->

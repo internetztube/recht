@@ -854,18 +854,6 @@ Die Änderungen des Jahresabschlusses, die hiedurch nötig werden, hat der Vorst
 § 127. (1) Der Vorstand hat in den ersten fünf Monaten des Geschäftsjahrs für das vergangene Geschäftsjahr einen Lagebericht aufzustellen und diesen mit dem Jahresabschluß (§ 222 Abs. 1 HGB) und dem Vorschlag für die Gewinnverteilung (§ 126) dem Aufsichtsrat vorzulegen. Der Aufsichtsrat kann im Einzelfall diese Frist auf Antrag des Vorstands aus wichtigem Grund um längstens zwei Monate verlängern.
 (2) Der Vorstand hat den Lagebericht mit dem Bericht des Aufsichtsrats (§ 96) der Hauptversammlung zur Verhandlung über die Entlastung, die Gewinnverteilung und die Feststellung des Jahresabschlusses (§ 125 Abs. 4) vorzulegen. § 125 Abs. 6 über die Auflegung des Jahresabschlusses gilt sinngemäß.
 
-## § 128
-<!-- {"label":"§ 128","id":"NOR12027373","since":"1990-08-01"} -->
-
-§ 128. Inhalt des Geschäftsberichts
-(Anm.: Aufgehoben durch Art. II Z 14 BGBl. Nr. 475/1990)
-
-## § 129
-<!-- {"label":"§ 129","id":"NOR12027374","since":"1990-08-01"} -->
-
-§ 129. Inhalt des Jahresabschlusses
-(Anm.: Aufgehoben durch Art. II Z 14 BGBl. Nr. 475/1990)
-
 ## § 130
 <!-- {"label":"§ 130","id":"NOR12027375","since":"1990-08-01","amended_by":"BGBl. Nr. 475/1990"} -->
 
@@ -874,94 +862,6 @@ Die Änderungen des Jahresabschlusses, die hiedurch nötig werden, hat der Vorst
 (2) In die gebundene Kapitalrücklage sind die im § 229 Abs. 2 Z 1 bis 4 HGB genannten Beträge einzustellen. Der Gesamtbetrag der gebundenen Teile der Kapitalrücklage ist in dieser gesondert auszuweisen.
 (3) In die gesetzliche Rücklage ist ein Betrag einzustellen, der mindestens dem zwanzigsten Teil des um einen Verlustvortrag geminderten Jahresüberschusses entspricht, bis der Betrag der gebundenen Rücklagen insgesamt den zehnten oder den in der Satzung bestimmten höheren Teil des Nennkapitals erreicht hat.
 (4) Die gebundenen Rücklagen dürfen nur zum Ausgleich eines ansonsten auszuweisenden Bilanzverlustes aufgelöst werden. Der Verwendung der gesetzlichen Rücklage steht nicht entgegen, daß freie, zum Ausgleich von Wertminderungen und zur Deckung von sonstigen Verlusten bestimmte Rücklagen vorhanden sind.
-
-## § 131
-<!-- {"label":"§ 131","id":"NOR12027376","since":"1990-08-01"} -->
-
-§ 131. Gliederung der Jahresbilanz
-(Anm.: Aufgehoben durch Art. II Z 16 BGBl. Nr. 475/1990)
-
-## § 132
-<!-- {"label":"§ 132","id":"NOR12027377","since":"1990-08-01"} -->
-
-§ 132. Gliederung der Gewinn- und Verlustrechnung
-(Anm.: Aufgehoben durch Art. II Z 16 BGBl. Nr. 475/1990)
-
-## § 133
-<!-- {"label":"§ 133","id":"NOR12027378","since":"1990-08-01"} -->
-
-§ 133. Wertansätze in der Jahresbilanz
-(Anm.: Aufgehoben durch Art. II Z 16 BGBl. Nr. 475/1990)
-
-## § 134
-<!-- {"label":"§ 134","id":"NOR12027379","since":"1990-08-01"} -->
-
-**ZWEITER ABSCHNITT**
-**Prüfung des Jahresabschlusses**
-§ 134. Umfang der Prüfung
-(Anm.: Aufgehoben durch Art. II Z 16 BGBl. Nr. 475/1990)
-
-## § 135
-<!-- {"label":"§ 135","id":"NOR12027380","since":"1990-08-01"} -->
-
-§ 135. Meinungsverschiedenheiten
-(Anm.: Aufgehoben durch Art. II Z 16 BGBl. Nr. 475/1990)
-
-## § 136
-<!-- {"label":"§ 136","id":"NOR12027381","since":"1990-08-01"} -->
-
-§ 136. Bestellung der Abschlußprüfer
-(Anm.: Aufgehoben durch Art. II Z 16 BGBl. Nr. 475/1990)
-
-## § 137
-<!-- {"label":"§ 137","id":"NOR12027382","since":"1990-08-01"} -->
-
-§ 137. Auswahl der Abschlußprüfer
-(Anm.: Aufgehoben durch Art. II Z 16 BGBl. Nr. 475/1990)
-
-## § 138
-<!-- {"label":"§ 138","id":"NOR12027383","since":"1990-08-01"} -->
-
-§ 138. Auskunftsrecht
-(Anm.: Aufgehoben durch Art. II Z 16 BGBl. Nr. 475/1990)
-
-## § 139
-<!-- {"label":"§ 139","id":"NOR12027384","since":"1990-08-01"} -->
-
-§ 139. Prüfungsbericht
-(Anm.: Aufgehoben durch Art. II Z 16 BGBl. Nr. 475/1990)
-
-## § 140
-<!-- {"label":"§ 140","id":"NOR12027385","since":"1990-08-01"} -->
-
-§ 140. Bestätigungsvermerk
-(Anm.: Aufgehoben durch Art. II Z 16 BGBl. Nr. 475/1990)
-
-## § 141
-<!-- {"label":"§ 141","id":"NOR12027386","since":"1990-08-01"} -->
-
-§ 141. Verantwortlichkeit der Abschlußprüfer
-(Anm.: Aufgehoben durch Art. II Z 16 BGBl. Nr. 475/1990)
-
-## § 142
-<!-- {"label":"§ 142","id":"NOR12027387","since":"1990-08-01"} -->
-
-**DRITTER ABSCHNITT**
-**Veröffentlichung des Jahresabschlusses**
-§ 142. Einreichung des Jahresabschlusses und des Geschäftsberichts zum Handelsregister
-**(Anm.: Aufgehoben durch Art. II Z 16 BGBl. Nr. 475/1990)**
-
-## § 143
-<!-- {"label":"§ 143","id":"NOR12027388","since":"1990-08-01"} -->
-
-§ 143. Veröffentlichung des Jahresabschlusses
-(Anm.: Aufgehoben durch Art. II Z 16 BGBl. Nr. 475/1990)
-
-## § 144
-<!-- {"label":"§ 144","id":"NOR12027389","since":"1990-08-01"} -->
-
-§ 144. Form und Inhalt der Veröffentlichung des Jahresabschlusses
-**(Anm.: Aufgehoben durch Art. II Z 16 BGBl. Nr. 475/1990)**
 
 ## § 145
 <!-- {"label":"§ 145","id":"NOR12027390","since":"1966-01-01"} -->
@@ -1561,12 +1461,6 @@ Die Zulassung einer ausländischen Aktiengesellschaft zur Ausübung einer Erwerb
 - 2. in Auskünften, die nach § 272 HGB einem Abschlußprüfer oder die sonstigen Prüfern der Gesellschaft zu geben sind, erhebliche Umstände verschweigt, die Verhältnisse der Gesellschaft unrichtig wiedergibt oder sonst falsche Angaben macht oder
 - 3. über die im Anhang (§§ 236 bis 240 HGB) oder im Lagebericht (§ 243 HGB) anzugeben den Tatsachen falsche Angaben macht oder erhebliche Umstände verschweigt.
 
-## § 256
-<!-- {"label":"§ 256","id":"NOR12027501","since":"1990-08-01"} -->
-
-§ 256. Stimmrechtsmißbrauch
-(Anm.: Aufgehoben durch Art. II Z 30 BGBl. Nr. 475/1990)
-
 ## § 259
 <!-- {"label":"§ 259","id":"NOR12027504","since":"1990-08-01","amended_by":"BGBl. Nr. 475/1990"} -->
 
@@ -1589,11 +1483,6 @@ Die Zulassung einer ausländischen Aktiengesellschaft zur Ausübung einer Erwerb
 
 § 260. (1) Die Jahresabschlüsse von Aktiengesellschaften, die auf Grund der hiefür geltenden gesetzlichen Bestimmungen als gemeinnützige Bauvereinigungen anerkannt sind, sind unbeschadet einer weiteren Gliederung nach dem in der Anlage 2 enthaltenen Formblatt aufzustellen.
 (2) Für die im Abs. 1 genannten Aktiengesellschaften gelten die §§ 201 bis 211, 260 und 274 HGB sinngemäß, die §§ 268 bis 273, 275 und 276 HGB gelten nicht.
-
-## § 261
-<!-- {"label":"§ 261","id":"NOR12027506","since":"1990-08-01"} -->
-
-§ 261. (Anm.: Aufgehoben durch Art. II Z 34 BGBl. Nr. 475/1990)
 
 ## § 263
 <!-- {"label":"§ 263","id":"NOR12027508","since":"1966-01-01"} -->

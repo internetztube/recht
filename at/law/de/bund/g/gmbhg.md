@@ -102,18 +102,6 @@ Die Liquidation unterbleibt, wenn das Vermögen einer Gesellschaft mit beschrän
 **§ 121.**
 (Anm.: aufgehoben durch Art. III Z 17 BGBl. Nr. 475/1990)
 
-## § 123
-<!-- {"label":"§ 123","id":"NOR12023121","since":"1990-08-01"} -->
-
-§ 123.
-(Anm.: Aufgehoben durch Art. III Z 19 BGBl. Nr. 475/1990)
-
-## § 124
-<!-- {"label":"§ 124","id":"NOR12023122","since":"1990-08-01"} -->
-
-§ 124.
-(Anm.: Aufgehoben durch Art. III Z 19 BGBl. Nr. 475/1990)
-
 ## § 127
 <!-- {"label":"§ 127","id":"NOR12023125","since":"1906-06-15"} -->
 
