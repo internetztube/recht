@@ -145,11 +145,12 @@ beschäftigt wird, wenn diese Arbeiten insgesamt in Österreich nicht länger al
 § 13. Soweit in diesem Bundesgesetz auf andere Bundesgesetze verwiesen wird, sind diese in der jeweils geltenden Fassung anzuwenden.
 
 ## § 14
-<!-- {"label":"§ 14","id":"NOR12108897","since":"1994-06-18","amended_by":"BGBl. Nr. 450/1994"} -->
+<!-- {"label":"§ 14","id":"NOR12111065","since":"1995-12-30","amended_by":"BGBl. Nr. 895/1995"} -->
 
 **Inkrafttreten und Vollziehung**
 § 14. (1) Dieses Bundesgesetz tritt mit Ausnahme des § 2 mit 1. Juli 1993 in Kraft. § 2 tritt gleichzeitig mit dem Abkommen über den Europäischen Wirtschaftsraum *1) in Kraft.
-1. Die §§ 8 bis 10 dieses Bundesgesetzes in der Fassung des Bundesgesetzes BGBl. Nr. 450/1994 treten mit 1. Jänner 1995 in Kraft. (Anm.: In der Aufzählung fehlt die Umbenennung der §§ 8 bis 10 in §§ 11 bis 13)
+- 1. Die §§ 8 bis 10 dieses Bundesgesetzes in der Fassung des Bundesgesetzes BGBl. Nr. 450/1994 treten mit 1. Jänner 1995 in Kraft. (Anm.: In der Aufzählung fehlt die Umbenennung der §§ 8 bis 10 in §§ 11 bis 13)
+- 2. § 7 Abs. 2, 4 und 5 und § 7a dieses Bundesgesetzes, in der Fassung des Bundesgesetzes BGBl. Nr. 895/1995, treten mit 1. Jänner 1996 in Kraft.
 (2) Mit der Vollziehung dieses Bundesgesetzes sind betraut:
 - 1. hinsichtlich des § 2 Abs. 1 letzter Satz der Bundesminister für Finanzen;
 - 2. hinsichtlich der übrigen Bestimmungen
