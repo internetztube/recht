@@ -537,38 +537,6 @@ insbesondere im humanmedizinischen Bereich
 Anwenden der Allgemeinen Lehrabschlußprüfungsordnung
 § 12. Im übrigen ist auf die Durchführung der Lehrabschlußprüfung im Lehrberuf Tierpfleger die Allgemeine Lehrabschlußprüfungsordnung, BGBl. Nr. 670/1995, anzuwenden.
 
-## § 13
-<!-- {"label":"§ 13","id":"NOR12089362","since":"1997-07-01"} -->
-
-Verhältniszahlen
-§ 13. (1) Für die Ausbildung im Lehrberuf Tierpfleger werden folgende Verhältniszahlen gemäß § 8 Abs. 3 lit. a des Berufsausbildungsgesetzes (fachlich einschlägig ausgebildete Personen - Lehrlinge) festgelegt:
-1 bis 2 fachlich einschlägig ausgebildete
-Personen 2 Lehrlinge
-3 fachlich einschlägig ausgebildete Personen 3 Lehrlinge
-4 fachlich einschlägig ausgebildete Personen 4 Lehrlinge
-5 fachlich einschlägig ausgebildete Personen 5 Lehrlinge
-auf je weitere 3 fachlich einschlägig
-ausgebildete Personen 1 weiterer Lehrling
-(2) Fachlich einschlägig ausgebildete Personen sind
-- 1. der Gewerberechtsinhaber,
-- 2. der gewerberechtliche Geschäftsführer,
-- 3. einschlägige Ausbilder,
-- 4. Personen, die die Lehrabschlußprüfung im Lehrberuf Tierpfleger abgelegt haben,
-- 5. Personen, die zumindest fünf Jahre fachlich einschlägig tätig waren und dabei qualifizierte Tätigkeiten verrichtet haben.
-(3) Auf die Verhältniszahlen sind Lehrlinge in den letzten vier Monaten ihrer Lehrzeit und Lehrlinge, denen unter Anwendung des § 28 oder/und § 29 des Berufsausbildungsgesetzes mindestens zwei Lehrjahre ersetzt wurden, nicht anzurechnen.
-(4) Auf die Verhältniszahlen sind fachlich einschlägig ausgebildete Personen, die nur vorübergehend oder aushilfsweise im Betrieb beschäftigt sind, nicht anzurechnen.
-(5) Werden in einem Betrieb mehr als in einem Lehrberuf Lehrlinge ausgebildet, dann sind Personen, die für mehr als einen dieser Lehrberufe fachlich einschlägig ausgebildet sind, nur auf die Verhältniszahlen eines dieser Lehrberufe anzurechnen. Wenn aber in einem Betrieb nur eine einzige, jedoch für alle in Betracht kommenden Lehrberufe fachlich einschlägig ausgebildete Person beschäftigt ist, dürfen - unter Beachtung der für die einzelnen in Betracht kommenden Lehrberufe jeweils festgelegten Verhältniszahlen - insgesamt höchstens zwei Lehrlinge ausgebildet werden.
-(6) Ein Ausbilder ist bei der Ermittlung der Verhältniszahlen gemäß Abs. 1 als eine fachlich einschlägig ausgebildete Person zu zählen. Wenn er jedoch mit Ausbildungsaufgaben in mehr als einem Lehrberuf betraut ist, ist er als eine fachlich einschlägig ausgebildete Person bei den Verhältniszahlen aller Lehrberufe zu zählen, in denen er Lehrlinge ausbildet.
-
-## § 14
-<!-- {"label":"§ 14","id":"NOR12089363","since":"1997-07-01"} -->
-
-§ 14. (1) Für die Ausbildung im Lehrberuf Tierpfleger werden folgende Verhältniszahlen gemäß § 8 Abs. 3 lit. b des Berufsausbildungsgesetzes (Ausbilder - Lehrlinge) festgelegt:
-- 1. Auf je drei Lehrlinge zumindest ein Ausbilder, der nicht ausschließlich mit Ausbildungsaufgaben betraut ist,
-- 2. auf je zehn Lehrlinge zumindest ein Ausbilder, der ausschließlich mit Ausbildungsaufgaben betraut ist.
-(2) Die Verhältniszahl gemäß § 13 Abs. 1 darf jedoch nicht überschritten werden.
-(3) Ein Ausbilder, der mit Ausbildungsaufgaben in mehr als einem Lehrberuf betraut ist, darf unter Beachtung der für die einzelnen in Betracht kommenden Lehrberufe jeweils festgelegten Verhältniszahlen gemäß § 8 Abs. 3 lit. b des Berufsausbildungsgesetzes insgesamt höchstens so viele Lehrlinge ausbilden, wie es der höchsten Lehrlingszahl gemäß § 8 Abs. 3 lit. b des Berufsausbildungsgesetzes der in Betracht kommenden Lehrberufe entspricht.
-
 ## § 15
 <!-- {"label":"§ 15","id":"NOR12089364","since":"1997-07-01"} -->
 
