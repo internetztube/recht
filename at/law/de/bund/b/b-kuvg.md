@@ -200,6 +200,13 @@ zu errichten, zu erwerben und zu betreiben oder sich an solchen Einrichtungen zu
 (2) Der Hilflosenzuschuß gebührt im Ausmaß der halben monatlichen Vollrente (§ 103 Abs. 2 Z. 1), höchstens jedoch mit dem Betrag von 1800 S. Dieser Betrag ändert sich jeweils um den auf eine Dezimalstelle gerundeten Hundertsatz, um den sich bei Bundesbeamten des Dienststandes das Gehalt der Gehaltsstufe 2 der Dienstklasse V nach dem Gehaltsgesetz 1956, BGBl. Nr. 54, einschließlich einer allfälligen Teuerungszulage ändert. Bei Bemessung des Hilflosenzuschusses bleiben Kinderzuschüsse (§ 105) und die Zusatzrente für Schwerversehrte (§ 104) außer Betracht.
 (3) Der Hilflosenzuschuß ruht während der Pflege in einer Krankenanstalt, Heilanstalt oder Siechenanstalt ab dem Beginn der fünften Woche dieser Pflege, wenn ein Träger der Sozialversicherung die Kosten der Pflege trägt.
 
+## § 48
+<!-- {"label":"§ 48","id":"NOR12095518","since":"1988-01-01","amended_by":"BGBl. Nr. 612/1987"} -->
+
+**Zahlungsempfänger**
+§ 48. (1) Leistungen werden an den Anspruchsberechtigten ausgezahlt. Ist der Anspruchsberechtigte minderjährig, so ist die Leistung dem gesetzlichen Vertreter auszuzahlen. Mündige Minderjährige sind jedoch für Leistungen, die ihnen auf Grund ihrer eigenen Versicherung zustehen, selbst empfangsberechtigt. Ist für einen Anspruchsberechtigten ein Sachwalter bestellt, so ist diesem die Leistung auszuzahlen, wenn die Angelegenheiten, mit deren Besorgung er betraut worden ist, die Empfangnahme der Leistung umfassen.
+(2) Wird wahrgenommen, daß Waisenrenten oder Kinderzuschüsse vom Zahlungsempfänger nicht zugunsten des Kindes verwendet werden, so kann die Versicherungsanstalt mit Zustimmung des Pflegschafts(Vormundschafts)gerichtes einen anderen Zahlungsempfänger bestellen.
+
 ## § 49
 <!-- {"label":"§ 49","id":"NOR12095519","since":"1986-01-01","amended_by":"BGBl. Nr. 115/1986"} -->
 
@@ -213,6 +220,16 @@ zu errichten, zu erwerben und zu betreiben oder sich an solchen Einrichtungen zu
 - 2. die Erstattung des zu Unrecht gezahlten Betrages in Teilbeträgen zulassen.
 (4) Zur Eintreibung der Forderungen der Versicherungsanstalt auf Grund der Rückforderungsbescheide wird der Versicherungsanstalt die Einbringung im Verwaltungswege gewährt (§ 3 Abs. 3 des Verwaltungsvollstreckungsgesetzes 1950).
 (5) Das Recht auf Rückforderung nach Abs. 1 besteht im Falle des Todes des Anspruchsberechtigten gegenüber allen Personen, die zum Bezug der noch nicht erbrachten Leistungen berechtigt sind, soweit sie eine der im § 50 Abs. 1 bezeichneten Leistungen bezogen haben.
+
+## § 53
+<!-- {"label":"§ 53","id":"NOR12095524","since":"1988-01-01","amended_by":"BGBl. Nr. 612/1987"} -->
+
+**Eintritt des Versicherungsfalles**
+§ 53. (1) Der Versicherungsfall gilt als eingetreten:
+- 1. im Versicherungsfall der Krankheit mit dem Beginn der Krankheit, das ist des regelwidrigen Körper- oder Geisteszustandes, der die Krankenbehandlung notwendig macht;
+- 2. im Versicherungsfall der Mutterschaft mit dem Tag der Entbindung.
+(Anm.: Z 3 aufgehoben durch BGBl. Nr. 612/1987)
+(2) Einer Krankheit im Sinne des Abs. 1 Z. 1 ist gleichzuhalten, wenn ein Versicherter (Angehöriger) in nicht auf Gewinn gerichteter Absicht einen Teil seines Körpers zur Übertragung in den Körper eines anderen Menschen spendet. Der Versicherungsfall der Krankheit gilt mit dem Zeitpunkt als eingetreten, in dem die erste ärztliche Maßnahme gesetzt wird, die der späteren Entnahme des Körperteiles voranzugehen hat.
 
 ## § 54
 <!-- {"label":"§ 54","id":"NOR12095525","since":"1967-07-01"} -->
@@ -228,6 +245,12 @@ zu errichten, zu erwerben und zu betreiben oder sich an solchen Einrichtungen zu
 
 **Leistungen bei Wechsel der Versicherungszuständigkeit**
 § 55a. Tritt im Falle des § 55 Abs. 1 zweiter Satz während der Gewährung von Leistungen aus dem Versicherungsfall der Krankheit eine Änderung in der Versicherungszuständigkeit ein, so geht die Leistungszuständigkeit auf den versicherungszuständig gewordenen Träger der Krankenversicherung über. Hiebei sind die Leistungen vom versicherungszuständig gewordenen Träger der Krankenversicherung nach den für ihn geltenden Vorschriften weiter zu gewähren.
+
+## § 57
+<!-- {"label":"§ 57","id":"NOR12095529","since":"1988-01-01","amended_by":"BGBl. Nr. 612/1987"} -->
+
+**Leistungen bei mehrfacher Versicherung**
+§ 57. Bei mehrfacher Krankenversicherung nach den Bestimmungen dieses oder eines anderen Bundesgesetzes sind die Sachleistungen (die Erstattung von Kosten anstelle von Sachleistungen) für ein und denselben Versicherungsfall nur einmal zu gewähren, und zwar von dem Versicherungsträger, den der Versicherte zuerst in Anspruch nimmt. Die Barleistungen gebühren aus jeder der in Betracht kommenden Versicherungen.
 
 ## § 60
 <!-- {"label":"§ 60","id":"NOR12095532","since":"1967-07-01"} -->
@@ -298,27 +321,6 @@ zu errichten, zu erwerben und zu betreiben oder sich an solchen Einrichtungen zu
 **Wochengeld beim Tod der Wöchnerin**
 § 81. Stirbt eine Wöchnerin bei der Entbindung oder innerhalb von drei Monaten danach, so wird das gebührende Wochengeld an denjenigen gezahlt, der für den Unterhalt des Kindes sorgt.
 
-## § 84
-<!-- {"label":"§ 84","id":"NOR12095564","since":"1973-01-01"} -->
-
-**Bestattungskostenbeitrag**
-§ 84. (1) Beim Tode des Versicherten oder des sonst nach § 55 Anspruchsberechtigten oder eines Angehörigen (§ 56) wird Bestattungskostenbeitrag gewährt.
-(2) Gebührt auf Grund dienstrechtlicher Vorschriften ein Todesfallbeitrag, so besteht kein Anspruch auf Bestattungskostenbeitrag.
-
-## § 85
-<!-- {"label":"§ 85","id":"NOR12095565","since":"1983-01-01"} -->
-
-**Anspruchsberechtigte Personen**
-§ 85. (1) Vom Bestattungskostenbeitrag werden die Kosten der Bestattung bestritten. Der entsprechende Betrag wird an den gezahlt, der die Kosten der Bestattung getragen hat. Bleibt ein Überschuß, so sind die im Abs. 2 genannten Personen in der dort angeführten Reihenfolge und unter den dort bezeichneten Voraussetzungen bezugsberechtigt. Fehlen solche Berechtigte, so verbleibt der Überschuß der Versicherungsanstalt.
-(2) Wurden die Bestattungskosten aufgrund gesetzlicher, satzungsmäßiger oder vertraglicher Verpflichtung von anderen Personen als dem Ehegatten, den leiblichen Kindern, den Wahlkindern und den Stiefkindern, dem Vater, der Mutter, den Geschwistern bestritten, so gebührt der Bestattungskostenbeitrag zur Gänze diesen Personen in der angeführten Reihenfolge, wenn sie mit dem Verstorbenen zur Zeit seines Todes in häuslicher Gemeinschaft gelebt haben.
-(3) Besteht Anspruch auf einen Bestattungskostenbeitrag aus der Unfallversicherung nach diesem oder einem anderen Bundesgesetz, so gebührt aus der Krankenversicherung kein Bestattungskostenbeitrag.
-
-## § 86
-<!-- {"label":"§ 86","id":"NOR12095566","since":"1982-01-01"} -->
-
-**Höhe des Bestattungskostenbeitrages**
-§ 86. Der Bestattungskostenbeitrag beträgt beim Tode des Versicherten (des sonst nach § 55 Anspruchsberechtigten) oder eines Angehörigen (§ 56) 6 000 S, im Falle einer Totgeburt 1 000 S.
-
 ## § 87
 <!-- {"label":"§ 87","id":"NOR12095567","since":"1977-01-01","amended_by":"BGBl. Nr. 707/1976"} -->
 
@@ -329,6 +331,22 @@ zu errichten, zu erwerben und zu betreiben oder sich an solchen Einrichtungen zu
 **Aufgaben**
 § 87. (1) Die Unfallversicherung trifft Vorsorge für die Verhütung von Dienstunfällen und Berufskrankheiten, für die erste Hilfeleistung bei Dienstunfällen sowie für die Unfallheilbehandlung, die Rehabilitation von Versehrten und die Entschädigung nach Dienstunfällen und Berufskrankheiten.
 (2) Die Rehabilitation umfaßt die im Rahmen der Unfallheilbehandlung vorgesehenen medizinischen Maßnahmen, berufliche Maßnahmen und, soweit dies zu ihrer Ergänzung erforderlich ist, soziale Maßnahmen mit dem Ziel, Versehrte bis zu einem solchen Grad ihrer Leistungsfähigkeit wiederherzustellen, der sie in die Lage versetzt, im beruflichen und wirtschaftlichen Leben und in der Gemeinschaft einen ihnen angemessenen Platz möglichst dauernd einnehmen zu können.
+
+## § 88
+<!-- {"label":"§ 88","id":"NOR12095568","since":"1988-01-01","amended_by":"BGBl. Nr. 612/1987"} -->
+
+**Leistungen der Unfallversicherung**
+§ 88. Als Leistungen der Unfallversicherung sind zu gewähren:
+- 1. im Falle einer durch einen Dienstunfall oder eine Berufskrankheit verursachten körperlichen Schädigung des Versicherten:
+  - a) Unfallheilbehandlung (§§ 96, 97 und 99);
+  - b) berufliche und soziale Maßnahmen der Rehabilitation (§§ 99a bis 99c)
+  - c) Beistellung von Körperersatzstücken, orthopädischen Behelfen und anderen Hilfsmitteln (§ 100);
+  - d) Versehrtenrente (§§ 101 bis 108);
+  - e) Versehrtengeld (§ 109);
+  - f) Witwen(Witwer)beihilfe (§ 110).
+- 2. Im Falle des durch einen Dienstunfall oder eine Berufskrankheit verursachten Todes des Versicherten:
+  - a) Teilersatz der Bestattungskosten (§ 111);
+  - b) Hinterbliebenenrenten (§§ 112 bis 116).
 
 ## § 89
 <!-- {"label":"§ 89","id":"NOR12095569","since":"1973-01-01","amended_by":"BGBl. Nr. 35/1973"} -->
@@ -481,11 +499,28 @@ zu errichten, zu erwerben und zu betreiben oder sich an solchen Einrichtungen zu
 (2) Die Witwen(Witwer)beihilfe ist, wenn der (die) Verstorbene zur Zeit seines (ihres) Todes mehrere Versehrtenrenten nach diesem Bundesgesetz bezogen hat, nach der höchsten in Betracht kommenden Bemessungsgrundlage zu gewähren.
 (3) § 114 ist entsprechend anzuwenden.
 
+## § 111
+<!-- {"label":"§ 111","id":"NOR12095597","since":"1988-01-01","amended_by":"BGBl. Nr. 612/1987"} -->
+
+**Teilersatz der Bestattungskosten**
+§ 111. (1) Wurde durch einen Dienstunfall oder eine Berufskrankheit der Tod des Versehrten verursacht, gebührt ein Teilersatz der Bestattungskosten aus der Unfallversicherung.
+(2) Der Teilersatz der Bestattungskosten gebührt in der Höhe der Bemessungsgrundlage.
+(3) Der Betrag nach Abs. 2 wird an den gezahlt, der die Kosten der Bestattung getragen hat. Bleibt ein Überschuß, so sind die in Abs. 4 genannten Personen in der dort angeführten Reihenfolge unter den dort bezeichneten Voraussetzungen bezugsberechtigt. Fehlen solche Berechtigte, so verbleibt der Überschuß der Versicherungsanstalt.
+(4) Wurden die Bestattungskosten auf Grund gesetzlicher, satzungsmäßiger oder vertraglicher Verpflichtung von anderen Personen als dem Ehegatten, den leiblichen Kindern, den Wahlkindern und den Stiefkindern, dem Vater, der Mutter, den Geschwistern bestritten, so gebührt der Teilersatz der Bestattungskosten zur Gänze diesen Personen in der angeführten Reihenfolge, wenn sie mit dem Verstorbenen zur Zeit seines Todes in häuslicher Gemeinschaft gelebt haben.
+(5) In den Fällen des Abs. 1 kann die Versicherungsanstalt unter Bedachtnahme auf die Familienverhältnisse des Verstorbenen und die wirtschaftliche Lage der Hinterbliebenen einen Zuschuß zu den Kosten der Überführung des Leichnams an den Ort des Wohnsitzes des Verstorbenen gewähren oder die Überführungskosten in voller Höhe übernehmen.
+
 ## § 114
 <!-- {"label":"§ 114","id":"NOR12095600","since":"1981-06-01","amended_by":"BGBl. Nr. 285/1981"} -->
 
 **Eheschließung nach dem Eintritt des Versicherungsfalles**
 § 114. Die Witwe (Der Witwer) hat keinen Anspruch auf Rente, wenn die Ehe erst nach dem Eintritt des Versicherungsfalles geschlossen worden und der Tod innerhalb des ersten Jahres der Ehe eingetreten ist, es sei denn, daß aus der Ehe ein Kind hervorgegangen ist oder hervorgeht oder daß durch die Ehe ein Kind legitimiert wurde.
+
+## § 115
+<!-- {"label":"§ 115","id":"NOR12095601","since":"1988-01-01","amended_by":"BGBl. Nr. 612/1987"} -->
+
+**Waisenrente**
+§ 115. (1) Wurde der Tod des Versicherten durch einen Dienstunfall oder durch eine Berufskrankheit verursacht, so gebührt seinen Kindern (§ 105 Abs. 2 Z 1 bis 4), die das 18. Lebensjahr noch nicht vollendet haben, eine Waisenrente; § 105 Abs. 3 ist entsprechend anzuwenden.
+(2) Die Waisenrente beträgt für jedes einfach verwaiste Kind 20 v. H., für jedes doppelt verwaiste Kind 30 v. H. der Bemessungsgrundlage.
 
 ## § 116
 <!-- {"label":"§ 116","id":"NOR12095602","since":"1967-07-01"} -->
@@ -523,6 +558,18 @@ zu errichten, zu erwerben und zu betreiben oder sich an solchen Einrichtungen zu
 
 **Pflichten der Träger der Sozialhilfe**
 § 120. Die gesetzlichen Pflichten der Träger der Sozialhilfe zur Unterstützung Hilfsbedürftiger werden durch dieses Bundesgesetz nicht berührt.
+
+## § 122
+<!-- {"label":"§ 122","id":"NOR12095609","since":"1988-01-01","amended_by":"BGBl. Nr. 612/1987"} -->
+
+**Ersatzleistungen aus der Kranken- und Unfallversicherung nach diesem Bundesgesetz**
+§ 122. (1) Dem Träger der Sozialhilfe gebührt Ersatz nur, wenn die Leistung der Sozialhilfe wegen
+- 1. der Krankheit oder Mutterschaft gewährt wurde, auf die sich der Anspruch des Unterstützten gegen die Versicherungsanstalt gründet,
+- 2. des Dienstunfalles (der Berufskrankheit) gewährt wurde, auf den (die) sich der Anspruch des Unterstützten gegen die Versicherungsanstalt gründet.
+(2) Zu ersetzen sind:
+- 1. Kosten der Bestattung aus dem Teilersatz der Bestattungskosten;
+- 2. Leistungen der Sozialhilfe, die wegen Krankheit oder Mutterschaft gewährt werden, aus den ihnen entsprechenden Leistungen der Krankenversicherung;
+- 3. Leistungen der Sozialhilfe, die wegen des Dienstunfalles (der Berufskrankheit) gewährt werden, aus den ihnen entsprechenden Leistungen der Unfallversicherung.
 
 ## § 123
 <!-- {"label":"§ 123","id":"NOR12095610","since":"1980-01-01","amended_by":"BGBl. Nr. 534/1979"} -->
@@ -667,14 +714,13 @@ zu errichten, zu erwerben und zu betreiben oder sich an solchen Einrichtungen zu
 - 10. § 14 des Bundesgesetzes vom 15. Dezember 1961, BGBl. Nr. 16/1962, mit dem bestimmten obersten Organen der Vollziehung und des Rechnungshofes Ruhebezüge gewährt werden, und das Bundesgesetz vom 29. Feber 1956, BGBl. Nr. 57, über die Bezüge der Mitglieder des Nationalrates und des Bundesrates, bestimmter oberster Organe der Vollziehung und des Präsidenten des Rechnungshofes abgeändert und ergänzt wird.
 
 ## Art. 2
-<!-- {"label":"Art. 2","id":"NOR12161189","since":"1986-01-01"} -->
+<!-- {"label":"Art. 2","id":"NOR12161191","since":"1988-01-01"} -->
 
 **Artikel II**
 **Übergangsbestimmungen**
-**(Anm.: aus BGBl. Nr. 115/1986, zu BGBl. Nr. 200/1967)**
-(1) Der Anspruch auf die Leistungen der Krankenversicherung für Personen, die am 31. Dezember 1985 als Angehörige gelten, nach den Bestimmungen dieses Bundesgesetzes aber nicht mehr als Angehörige gelten, bleibt auch über das Ende der Angehörigeneigenschaft aufrecht, solange die Voraussetzungen für den am 31. Dezember 1985 bestandenen Leistungsanspruch gegeben sind.
-(2) Leidet ein Versicherter am 1. Jänner 1986 an einer Krankheit, die erst auf Grund des § 92 Abs. 1 des Beamten-Kranken- und Unfallversicherungsgesetzes in der Fassung des Art. I Z 7 als Berufskrankheit anerkannt wird, so sind ihm die Leistungen der Unfallversicherung zu gewähren, wenn der Versicherungsfall vor dem 1. Jänner 1986 eingetreten ist und der Antrag bis 31. Dezember 1986 gestellt wird. Die Leistungen sind frühestens ab 1. Jänner 1986 zu gewähren. Wird der Antrag später gestellt, gebühren die Leistungen ab dem Tag der Antragstellung.
-(3) Im Falle des durch eine Krankheit verursachten Todes des Versicherten, die erst auf Grund des § 92 Abs. 1 des Beamten-Kranken- und Unfallversicherungsgesetzes in der Fassung des Art. I Z 7 als Berufskrankheit anerkannt wird, sind die Leistungen der Unfallversicherung an die Hinterbliebenen zu gewähren, wenn der Versicherungsfall vor dem 1. Jänner 1986 eingetreten ist und der Antrag bis 31. Dezember 1986 gestellt wird. Die Leistungen sind frühestens ab 1. Jänner 1986 zu gewähren. Wird der Antrag später gestellt, gebühren die Leistungen ab dem Tag der Antragstellung.
+**(Anm.: aus BGBl. Nr. 612/1987, zu BGBl. Nr. 200/1967)**
+(1) Der Anspruch auf die Leistungen der Krankenversicherung für Personen, die am 31. Dezember 1987 als Angehörige galten, nach den Bestimmungen dieses Bundesgesetzes aber nicht mehr als Angehörige gelten, bleibt auch über das Ende der Angehörigeneigenschaft aufrecht, solange die Voraussetzungen für einen am 31. Dezember 1987 bestandenen Leistungsanspruch gegeben sind.
+(2) § 105 Abs. 3 Z 1 des Beamten-Kranken- und Unfallversicherungsgesetzes in der Fassung des Art. I Z 16 lit. b ist in allen Fällen anzuwenden, in denen das Kind das 18. Lebensjahr nach dem 31. Dezember 1987 vollendet.
 
 ## Art. 3
 <!-- {"label":"Art. 3","id":"NOR12161188","since":"1986-05-14","amended_by":"BGBl. Nr. 254/1986"} -->
