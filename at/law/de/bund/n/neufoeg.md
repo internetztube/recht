@@ -26,12 +26,12 @@ language_status: "official"
 - 7. die im Kalendermonat der Neugründung sowie in den darauffolgenden elf Kalendermonaten für beschäftigte Arbeitnehmer (Dienstnehmer) anfallenden Dienstgeberbeiträge zum Familienlastenausgleichsfonds (§§ 41 ff des Familienlastenausgleichsgesetzes 1967), Wohnbauförderungsbeiträge des Dienstgebers oder Auftraggebers (§ 3 Abs. 2 des Bundesgesetzes über die Einhebung eines Wohnbauförderungsbeitrages), Beiträge zur gesetzlichen Unfallversicherung (§ 51 Abs. 1 Z 2, § 52 und § 53a des Allgemeinen Sozialversicherungsgesetzes) unbeschadet des Bestandes der Pflichtversicherung in der gesetzlichen Unfallversicherung sowie die in diesem Zeitraum für beschäftigte Arbeitnehmer anfallende Kammerumlage nach § 122 Abs. 7 und 8 des Wirtschaftskammergesetzes 1998.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR12057927","since":"1999-07-15"} -->
+<!-- {"label":"§ 2","id":"NOR40062131","since":"2004-12-31","amended_by":"BGBl. I Nr. 180/2004"} -->
 
 **Begriff der Neugründung**
 § 2. Die Neugründung eines Betriebes liegt unter folgenden Voraussetzungen vor:
 - 1. Es wird durch Schaffung einer bisher nicht vorhandenen betrieblichen Struktur ein Betrieb neu eröffnet, der der Erzielung von Einkünften im Sinne des § 2 Abs. 3 Z 1 bis 3 des Einkommensteuergesetzes 1988 dient.
-- 2. Die die Betriebsführung beherrschende Person (Betriebsinhaber) hat sich bisher nicht in vergleichbarer Art beherrschend betrieblich betätigt.
+- 2. Die die Betriebsführung innerhalb von zwei Jahren nach der Neugründung beherrschende Person (Betriebsinhaber) hat sich bisher nicht in vergleichbarer Art beherrschend betrieblich betätigt.
 - 3. Es liegt keine bloße Änderung der Rechtsform in Bezug auf einen bereits vorhandenen Betrieb vor.
 - 4. Es liegt kein bloßer Wechsel in der Person des Betriebsinhabers in Bezug auf einen bereits vorhandenen Betrieb durch eine entgeltliche oder unentgeltliche Übertragung des Betriebes vor.
 - 5. Es wird im Kalendermonat der Neugründung und in den folgenden elf Kalendermonaten die geschaffene betriebliche Struktur nicht durch Erweiterung um bereits bestehende andere Betriebe oder Teilbetriebe verändert.
@@ -56,31 +56,33 @@ language_status: "official"
 (4) Konnten die Wirkungen des § 1 zunächst nur deshalb nicht eintreten, weil der amtliche Vordruck zur Erklärung der Neugründung noch nicht aufgelegt war, so treten bei nachträglicher Vorlage (Abs. 1) oder bei Ausstellung (Abs. 2) des amtlichen Vordrucks die Wirkungen des § 1 nachträglich (rückwirkend) ein. Abgaben und Gebühren im Sinne des § 1 Z 1 bis 6 sind in einem solchen Fall zu erstatten.
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR12057930","since":"1999-07-15"} -->
+<!-- {"label":"§ 5","id":"NOR40062133","since":"2004-12-31","amended_by":"BGBl. I Nr. 180/2004"} -->
 
 **Meldeverpflichtung**
-§ 5. Wird der neugegründete Betrieb im Sinne des § 2 Z 5 erweitert, so entfällt nachträglich (rückwirkend) der Eintritt der Wirkungen des § 1. Der Betriebsinhaber ist verpflichtet, diesen Umstand allen vom Wegfall der Wirkungen betroffenen Behörden unverzüglich mitzuteilen.
+§ 5. Wird die Betriebsinhabervoraussetzung im Sinne des § 2 Z 2 nicht erfüllt oder wird der neugegründete Betrieb im Sinne des § 2 Z 5 erweitert, so entfällt nachträglich (rückwirkend) der Eintritt der Wirkungen des § 1. Der Betriebsinhaber ist verpflichtet, diesen Umstand allen vom Wegfall der Wirkungen betroffenen Behörden unverzüglich mitzuteilen.
 
 ## § 5a
-<!-- {"label":"§ 5a","id":"NOR40034632","since":"2002-08-14","amended_by":"BGBl. I Nr. 132/2002"} -->
+<!-- {"label":"§ 5a","id":"NOR40062134","since":"2004-12-31","amended_by":"BGBl. I Nr. 180/2004"} -->
 
 **Betriebsübertragung**
 § 5a. (1) Eine Betriebsübertragung liegt vor, wenn
 - 1. bloß ein Wechsel in der Person des die Betriebsführung beherrschenden Betriebsinhabers in Bezug auf einen bereits vorhandenen Betrieb (Teilbetrieb) durch eine entgeltliche oder unentgeltliche Übertragung des Betriebes (Teilbetrieb) erfolgt (§ 2 Z 4) und
-- 2. die nach der Übertragung die Betriebsführung beherrschende Person (Betriebsinhaber) sich bisher nicht in vergleichbarer Art beherrschend betrieblich betätigt hat.
+- 2. die die Betriebsführung innerhalb von zwei Jahren nach der Übertragung beherrschende Person (Betriebsinhaber) sich bisher nicht in vergleichbarer Art beherrschend betrieblich betätigt hat.
 (2) Für Betriebsübertragungen gilt Folgendes:
-- 1. Die Bestimmungen des § 1 Z 1 und Z 3 bis 5 sowie der §§ 3, 4 und 7 sind sinngemäß anzuwenden.
+- 1. Die Bestimmungen des § 1 Z 1, 3 und 5 sowie der §§ 3, 4 und 7 sind sinngemäß anzuwenden.
 - 2. Die Grunderwerbsteuer von steuerbaren Vorgängen, die mit einer Betriebsübertragung im Sinne des Abs. 1 in unmittelbarem Zusammenhang stehen, wird nicht erhoben, soweit der für die Steuerberechnung maßgebende Wert 75 000 Euro nicht übersteigt.
-- 3. Der Eintritt der Wirkungen der Z 2 sowie des § 1 Z 1 und Z 3 bis 5 entfällt nachträglich (rückwirkend), wenn der Betriebsinhaber innerhalb von fünf Jahren nach der Übergabe den übernommenen Betrieb oder wesentliche Grundlagen davon entgeltlich oder unentgeltlich überträgt, betriebsfremden Zwecken zuführt oder wenn der Betrieb aufgegeben wird. Der Betriebsinhaber ist verpflichtet, diesen Umstand allen vom Wegfall der Wirkungen betroffenen Behörden unverzüglich mitzuteilen.
+- 3. Der Eintritt der Wirkungen der Z 2 sowie des § 1 Z 1, 3 und 5 entfällt nachträglich (rückwirkend), wenn die Betriebsinhabervoraussetzung im Sinne des § 5a Abs. 1 Z 2 nicht erfüllt wird oder der Betriebsinhaber innerhalb von fünf Jahren nach der Übergabe den übernommenen Betrieb oder wesentliche Grundlagen davon entgeltlich oder unentgeltlich überträgt, betriebsfremden Zwecken zuführt oder wenn der Betrieb aufgegeben wird. Der Betriebsinhaber ist verpflichtet, diesen Umstand allen vom Wegfall der Wirkungen betroffenen Behörden unverzüglich mitzuteilen.
 
 ## § 6
-<!-- {"label":"§ 6","id":"NOR40034633","since":"2002-08-14","amended_by":"BGBl. I Nr. 132/2002"} -->
+<!-- {"label":"§ 6","id":"NOR40062135","since":"2004-12-31","amended_by":"BGBl. I Nr. 180/2004"} -->
 
 **Zeitlicher Anwendungsbereich**
 § 6. (1) Dieses Bundesgesetz ist anzuwenden auf
 - 1. Neugründungen, die nach dem 1. Mai 1999 erfolgen;
 - 2. Betriebsübertragungen, die nach dem 31. Dezember 2001 erfolgen.
 (2) § 5a Abs. 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 132/2002 ist auf Betriebsübertragungen nach dem 31. Dezember 2001 anzuwenden.
+(3) § 4 Abs. 5 und § 7 Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 180/2004 treten mit 1. Jänner 2005 in Kraft.
+(4) § 5a Abs. 2 in der Fassung vor seiner Änderung durch das Bundesgesetz BGBl. I Nr. 180/2004 ist hinsichtlich der Gerichtsgebühren für die Eintragungen in das Grundbuch noch auf Betriebsübertragungen anzuwenden, bei denen die Grundbuchseintragung vor dem 1. November 2004 vorgenommen wird.
 
 ## § 7
 <!-- {"label":"§ 7","id":"NOR12057932","since":"1999-07-15"} -->
@@ -89,6 +91,12 @@ language_status: "official"
 § 7. (1) Die gesetzlichen Berufsvertretungen und die Sozialversicherungsanstalt der gewerblichen Wirtschaft sind verpflichtet, Abschriften der amtlichen Vordrucke, auf denen Bestätigungen im Sinne des § 4 angebracht worden sind, herzustellen und sieben Jahre ab Ende des Jahres, in dem die Bestätigung angebracht worden ist, aufzubewahren.
 (2) Die gesetzlichen Berufsvertretungen und die Sozialversicherungsanstalt der gewerblichen Wirtschaft sind verpflichtet, den für die Erhebung der in § 1 genannten Abgaben, Gebühren und Beiträge zuständigen Institutionen auf Verlangen Auskünfte zu erteilen, die zur Vollziehung dieses Gesetzes erforderlich sind.
 (3) Die für die Erhebung der in § 1 genannten Abgaben, Gebühren und Beiträge zuständigen Institutionen sind berechtigt, den jeweils zuständigen Institutionen Umstände mitzuteilen, die dafür sprechen, daß die Voraussetzungen für eine geltend gemachte Befreiung nicht oder nicht mehr vorliegen.
+
+## § 7a
+<!-- {"label":"§ 7a","id":"NOR40062137","since":"2004-12-31","amended_by":"BGBl. I Nr. 180/2004"} -->
+
+**Verwendung personenbezogener Bezeichnungen**
+§ 7a. Bei allen in diesem Gesetz verwendeten personenbezogenen Bezeichnungen gilt die gewählte Form für beide Geschlechter.
 
 ## § 8
 <!-- {"label":"§ 8","id":"NOR12057933","since":"1999-07-15"} -->
