@@ -21,7 +21,7 @@ language_status: "official"
 jeweils mit Durchschnittssätzen angesetzt werden. Voraussetzung ist, dass keine Buchführungspflicht besteht und auch nicht freiwillig Bücher geführt werden, die eine Gewinnermittlung nach § 4 Abs. 1 des Einkommensteuergesetzes 1988 ermöglichen.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR40013724","since":"2000-12-30"} -->
+<!-- {"label":"§ 2","id":"NOR40025044","since":"2001-12-01","amended_by":"BGBl. II Nr. 416/2001"} -->
 
 § 2. Bei der Anwendung von Durchschnittssätzen gilt Folgendes:
 (1) Durchschnittssätze können nur für die in Abs. 2 und 3 angeführten Betriebsausgaben und Vorsteuerbeträge angesetzt werden. Neben dem jeweiligen Durchschnittssatz dürfen Betriebsausgaben oder Vorsteuerbeträge nur dann berücksichtigt werden, wenn sie in vollem Umfang nach den tatsächlichen Verhältnissen angesetzt werden.
@@ -34,8 +34,8 @@ jeweils mit Durchschnittssätzen angesetzt werden. Voraussetzung ist, dass keine
 - 6. Ausgaben für im Wohnungsverband gelegene Räume (insbesondere Arbeitszimmer, Atelier, Tonstudio, Probenräume),
 - 7. Ausqaben anlässlich der Bewirtung von Geschäftsfreunden,
 - 8. üblicherweise nicht belegbare Betriebsausgaben.
-Der Durchschnittssatz beträgt 12% der Umsätze (§ 125 Abs. 1 der Bundesabgabenordnung), höchstens jedoch 120 000 S jährlich.
-(3) Der Durchschnittssatz für Vorsteuerbeträge gilt die bei Betriebsausgaben im Sinne des Abs. 2 anfallenden Vorsteuern ab. Der Durchschnittssatz beträgt 12% des sich aus Abs. 2 ergebenden Durchschnittssatzes. Als Vorsteuer darf höchstens ein Betrag von 14 400 S jährlich angesetzt werden. Soweit die abziehbare Vorsteuer nach einem Durchschnittssatz berechnet wird, ist das Unternehmen von der Aufzeichnungspflicht gemäß § 18 Abs. 2 Z 5 und 6 des Umsatzsteuergesetzes 1994 befreit.
+Der Durchschnittssatz beträgt 12% der Umsätze (§ 125 Abs. 1 der Bundesabgabenordnung), höchstens jedoch 8 725 Euro jährlich.
+(3) Der Durchschnittssatz für Vorsteuerbeträge gilt die bei Betriebsausgaben im Sinne des Abs. 2 anfallenden Vorsteuern ab. Der Durchschnittssatz beträgt 12% des sich aus Abs. 2 ergebenden Durchschnittssatzes. Als Vorsteuer darf höchstens ein Betrag von 1 047 Euro jährlich angesetzt werden. Soweit die abziehbare Vorsteuer nach einem Durchschnittssatz berechnet wird, ist das Unternehmen von der Aufzeichnungspflicht gemäß § 18 Abs. 2 Z 5 und 6 des Umsatzsteuergesetzes 1994 befreit.
 
 ## § 3
 <!-- {"label":"§ 3","id":"NOR40013725","since":"2000-12-30"} -->
@@ -52,6 +52,7 @@ bei einer weiteren Tätigkeit geltend gemacht werden, die mit der künstlerische
 (4) Neben dem Pauschbetrag nach dieser Verordnung können für die im § 2 genannten Betriebsausgaben oder Vorsteuerbeträge keine weiteren Pauschbeträge geltend gemacht werden.
 
 ## § 4
-<!-- {"label":"§ 4","id":"NOR40013726","since":"2000-12-30"} -->
+<!-- {"label":"§ 4","id":"NOR40025045","since":"2001-12-01","amended_by":"BGBl. II Nr. 416/2001"} -->
 
-§ 4. Die Verordnung ist erstmals bei der Veranlagung für das Kalenderjahr 2000 anzuwenden.
+§ 4. (1) Die Verordnung ist erstmals bei der Veranlagung für das Kalenderjahr 2000 anzuwenden.
+(2) § 2 Abs. 2 und 3, jeweils in der Fassung der Verordnung BGBl. II Nr. 416/2001, ist erstmals bei der Veranlagung für das Kalenderjahr 2002 anzuwenden.
