@@ -25,7 +25,7 @@ language_status: "official"
 (2) Der Richteramtsanwärter ist ohne Bestimmung eines Dienstortes für einen Oberlandesgerichtssprengel zu ernennen. Eine spätere Ernennung für einen anderen Oberlandesgerichtssprengel ist auf Ansuchen des Richteramtsanwärters zulässig.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR40010324","since":"2000-08-12","amended_by":"BGBl. I Nr. 94/2000"} -->
+<!-- {"label":"§ 2","id":"NOR40060466","since":"2004-01-01","amended_by":"BGBl. I Nr. 176/2004"} -->
 
 Aufnahmeerfordernisse
 § 2. (1) Erfordernisse für die Aufnahme in den richterlichen Vorbereitungsdienst sind:
@@ -745,7 +745,7 @@ Sprengelrichter
 (2) Für die Sprengelrichter dürfen keine eigenen Gerichtsabteilungen eröffnet werden.
 
 ## § 66
-<!-- {"label":"§ 66","id":"NOR40043280","since":"2003-07-01","amended_by":"BGBl. I Nr. 71/2003"} -->
+<!-- {"label":"§ 66","id":"NOR40120920","since":"2004-01-01","amended_by":"BGBl. I Nr. 82/2010"} -->
 
 Gehalt des Richters
 § 66. (1) Das Gehalt des Richters wird durch die Gehaltsgruppe und in ihr durch die Gehaltsstufe bestimmt. Es beträgt:
@@ -790,7 +790,7 @@ Ein festes Gehalt gebührt:
 (12) Dem Präsidenten eines Gerichtshofes erster Instanz gebührt bis einschließlich der Gehaltsstufe 7 eine ruhegenußfähige Ergänzungszulage im Ausmaß des Unterschiedsbetrages zwischen seinem Gehalt und dem Gehalt der Gehaltsstufe 7 der Gehaltsgruppe R 2 und in der Gehaltsstufe 8 auf das Gehalt der Gehaltsstufe 8 der Gehaltsgruppe R 2.
 
 ## § 67
-<!-- {"label":"§ 67","id":"NOR40043281","since":"2003-07-01","amended_by":"BGBl. I Nr. 71/2003"} -->
+<!-- {"label":"§ 67","id":"NOR40048385","since":"2004-01-01","amended_by":"BGBl. I Nr. 130/2003"} -->
 
 Gehalt des Richteramtsanwärters
 § 67. Das Gehalt beträgt
@@ -798,7 +798,7 @@ Gehalt des Richteramtsanwärters
 - 2. für Richteramtsanwärter mit Prüfung 1 943,5 €. § 66 Abs. 3 erster Satz ist anzuwenden.
 
 ## § 68
-<!-- {"label":"§ 68","id":"NOR40038978","since":"2003-01-01","amended_by":"BGBl. I Nr. 7/2003"} -->
+<!-- {"label":"§ 68","id":"NOR40048386","since":"2004-01-01","amended_by":"BGBl. I Nr. 130/2003"} -->
 
 Dienstzulage
 § 68. Eine ruhegenußfähige Dienstzulage gebührt folgenden Richtern im nachgenannten Ausmaß:
@@ -842,7 +842,7 @@ Wien ............................................ 910,4 €,
 - 2. alle übrigen Richter 45,1 Euro.
 
 ## § 69
-<!-- {"label":"§ 69","id":"NOR12117532","since":"1999-01-01","amended_by":"BGBl. I Nr. 127/1999"} -->
+<!-- {"label":"§ 69","id":"NOR40060470","since":"2004-01-01","amended_by":"BGBl. I Nr. 176/2004"} -->
 
 Personalverzeichnis
 § 69. (1) Für die Richter im Bereich einer Dienstbehörde erster Instanz ist jährlich mit 1. Jänner ein Personalverzeichnis anzulegen.
@@ -898,7 +898,7 @@ Personalverzeichnis
 (3) Die kalendermäßige Festlegung des Erholungsurlaubes ist unter Berücksichtigung der dienstlichen Interessen und der persönlichen Interessen des Richters so vorzunehmen, daß der Erholungsurlaub nach Möglichkeit ungeteilt verbraucht werden kann.
 
 ## § 72
-<!-- {"label":"§ 72","id":"NOR40048389","since":"2003-12-31","amended_by":"BGBl. I Nr. 130/2003"} -->
+<!-- {"label":"§ 72","id":"NOR40048390","since":"2004-01-01","amended_by":"BGBl. I Nr. 130/2003"} -->
 
 Urlaubsausmaß
 § 72. (1) Der Erholungsurlaub beträgt für jedes Kalenderjahr
@@ -918,7 +918,7 @@ fallen. Der Erholungsurlaub gebührt demnach - soweit er noch nicht verbraucht w
 (6) Ergeben sich bei der Ermittlung des Urlaubsausmaßes gemäß Abs. 4 und 5 Teile von Tagen, so sind sie auf ganze Tage aufzurunden.
 
 ## § 72a
-<!-- {"label":"§ 72a","id":"NOR12104317","since":"1990-01-01","amended_by":"BGBl. Nr. 655/1989"} -->
+<!-- {"label":"§ 72a","id":"NOR40048391","since":"2004-01-01","amended_by":"BGBl. I Nr. 130/2003"} -->
 
 Zusatzurlaub
 § 72a. (1) Der Richter hat Anspruch auf Erhöhung des ihm gemäß § 72 gebührenden Urlaubsausmaßes, wenn am Stichtag eine der folgenden Voraussetzungen gegeben ist:
@@ -934,7 +934,7 @@ bei einer Minderung der Erwerbsfähigkeit von mindestens
 (3) (Anm.: Aufgehoben durch Art. IV Z 3 BG, BGBl. Nr. 395/1984)
 
 ## § 72b
-<!-- {"label":"§ 72b","id":"NOR12094632","since":"1977-01-01","amended_by":"BGBl. Nr. 381/1977"} -->
+<!-- {"label":"§ 72b","id":"NOR40048392","since":"2004-01-01","amended_by":"BGBl. I Nr. 130/2003"} -->
 
 Erkrankung während des Erholungsurlaubes
 § 72b. (1) Erkrankt der Richter während des Erholungsurlaubes, ohne dies vorsätzlich oder grob fahrlässig herbeigeführt zu haben, so sind auf Werktage fallende Tage der Erkrankung, an denen der Richter durch die Erkrankung dienstunfähig war, auf das Urlaubsausmaß nicht anzurechnen, wenn die Erkrankung länger als drei Kalendertage gedauert hat.
@@ -979,7 +979,7 @@ längstens bis zum Beginn der Schulpflicht des betreffenden Kindes gewährt word
 - 3. die kraft Gesetzes eintreten.
 
 ## § 75a
-<!-- {"label":"§ 75a","id":"NOR40020410","since":"2001-08-01","amended_by":"BGBl. I Nr. 87/2001"} -->
+<!-- {"label":"§ 75a","id":"NOR40048393","since":"2004-01-01","amended_by":"BGBl. I Nr. 130/2003"} -->
 
 Berücksichtigung des Karenzurlaubes für zeitabhängige Rechte
 § 75a. (1) Die Zeit eines Karenzurlaubes ist, soweit bundesgesetzlich nicht anderes bestimmt wird, für Rechte, die von der Dauer des Dienstverhältnisses abhängen, nicht zu berücksichtigen.
@@ -1167,10 +1167,10 @@ hat die Geschäftsverteilung des Gerichtshofes erster Instanz Vertretungsrichter
 (4) Die vorstehenden Bestimmungen finden auf Richter des Verwaltungsgerichtshofes mit der Maßgabe Anwendung, daß das Dienstgericht die Vollversammlung des Verwaltungsgerichtshofes ist.
 
 ## § 83
-<!-- {"label":"§ 83","id":"NOR40020397","since":"2000-10-01","amended_by":"BGBl. I Nr. 86/2001"} -->
+<!-- {"label":"§ 83","id":"NOR40043282","since":"2004-01-01","amended_by":"BGBl. I Nr. 71/2003"} -->
 
-Versetzung in den zeitlichen Ruhestand
-§ 83. (1) Der Richter, der den 738. Lebensmonat noch nicht vollendet hat, ist in den zeitlichen Ruhestand zu versetzen, wenn
+**Versetzung in den zeitlichen Ruhestand**
+§ 83. (1) Der Richter ist in den zeitlichen Ruhestand zu versetzen, wenn
 - 1. er infolge Krankheit länger als ein Jahr vom Dienst abwesend ist oder
 - 2. er die Aufnahmeerfordernisse nach § 2 Abs. 1 Z 2 und 3 nicht mehr erfüllt oder
 - 3. mit ihm ein befristetes Dienstverhältnis zu einem Land (zur Gemeinde Wien) als Mitglied eines unabhängigen Verwaltungssenates begründet wird.
@@ -1208,12 +1208,10 @@ Versetzung in den zeitlichen Ruhestand
 738. Lebensmonats abgegeben werden. Der Richter kann ihn bis spätestens einen Monat vor dem Wirksamwerden der Versetzung in den Ruhestand widerrufen. Der Widerruf ist nicht mehr zulässig, wenn die Planstelle des Richters bereits im “Amtsblatt zur Wiener Zeitung” zur Besetzung ausgeschrieben worden ist.
 
 ## § 88
-<!-- {"label":"§ 88","id":"NOR40020399","since":"2000-10-01","amended_by":"BGBl. I Nr. 86/2001"} -->
+<!-- {"label":"§ 88","id":"NOR40043283","since":"2004-01-01","amended_by":"BGBl. I Nr. 71/2003"} -->
 
-Versetzung in den dauernden Ruhestand von Amts wegen
-§ 88. Der Richter ist in den dauernden Ruhestand zu versetzen, wenn
-- 1. er seinen 738. Lebensmonat vollendet hat und er die Aufnahmeerfordernisse nach § 2 Abs. 1 Z 2 und 3 nicht mehr erfüllt oder
-- 2. seine Gesamtbeurteilung für zwei aufeinanderfolgende Kalenderjahre auf nicht entsprechend lautet.
+**Versetzung in den dauernden Ruhestand von Amts wegen**
+§ 88. Der Richter ist in den dauernden Ruhestand zu versetzen, wenn seine Gesamtbeurteilung für zwei aufeinander folgende Kalenderjahre auf nicht entsprechend lautet.
 
 ## § 89
 <!-- {"label":"§ 89","id":"NOR12105237","since":"1991-01-01"} -->
@@ -1301,7 +1299,7 @@ andere Planstelle oder in den Ruhestand
 § 99. Der Richter tritt mit Ablauf des Jahres, in dem er das 65. Lebensjahr vollendet hat, in den dauernden Ruhestand.
 
 ## § 100
-<!-- {"label":"§ 100","id":"NOR12116611","since":"1999-03-01","amended_by":"BGBl. I Nr. 5/1999"} -->
+<!-- {"label":"§ 100","id":"NOR40048406","since":"2004-01-01","amended_by":"BGBl. I Nr. 130/2003"} -->
 
 Auflösung des Dienstverhältnisses
 § 100. (1) Das Dienstverhältnis wird aufgelöst durch
@@ -1850,7 +1848,7 @@ bei besonders erschwerenden Umständen
 § 166c. Im Zeitpunkt des In-Kraft-Tretens dieser Bestimmung aufrechte Sonderurlaube, welche nach § 74 für eine drei Monate übersteigende Dauer gewährt wurden, enden spätestens mit Ablauf des 31. August 2002. Danach wirksam werdende, nach § 74 für eine drei Monate übersteigende Dauer gewährte Sonderurlaube enden jedenfalls mit Ablauf der Dauer von drei Monaten.
 
 ## § 166d
-<!-- {"label":"§ 166d","id":"NOR40035747","since":"2002-09-01","amended_by":"BGBl. I Nr. 119/2002"} -->
+<!-- {"label":"§ 166d","id":"NOR40048470","since":"2004-01-01","amended_by":"BGBl. I Nr. 130/2003"} -->
 
 Übergangsbestimmungen zur Novelle BGBl. I Nr. 86/2001
 Versetzung in den Ruhestand
@@ -1877,7 +1875,7 @@ Pensionsgesetzes 1965 ....................... 3 736,6 Euro.
 (8) Im Bescheid über die Versetzung in den Ruhestand nach § 83 Abs. 1 ist auf das Ausmaß der zum Zeitpunkt der Wirksamkeit der Versetzung in den Ruhestand vorliegenden beitragsgedeckten Gesamtdienstzeit hinzuweisen.
 
 ## § 166e
-<!-- {"label":"§ 166e","id":"NOR40031356","since":"2002-09-01","amended_by":"BGBl. I Nr. 87/2002"} -->
+<!-- {"label":"§ 166e","id":"NOR40048471","since":"2004-01-01","amended_by":"BGBl. I Nr. 130/2003"} -->
 
 § 166e. (1) Für Richter, die in den in der folgenden Tabelle angegebenen Zeiträumen geboren sind, tritt an die Stelle des in den §§ 83 Abs. 1, 87 Abs. 1 und 88 Z 1 jeweils angeführten 738. Lebensmonats der jeweils in der rechten Tabellenspalte angeführte Lebensmonat:
 bis einschließlich 1. Oktober 1940 ............... 720.
@@ -1901,7 +1899,7 @@ bis einschließlich 1. Oktober 1940 ............... 720.
 (4) Eine Ernennung auf eine Planstelle der Gehaltsgruppen I bis III mit einem nach dem 31. Jänner 1999 gelegenen Wirksamkeitstermin ist nur mehr für jene Personen zulässig, die am 31. Jänner 1999 auf eine Planstelle dieser Gehaltsgruppen ernannt sind.
 
 ## § 168
-<!-- {"label":"§ 168","id":"NOR40043288","since":"2003-07-01","amended_by":"BGBl. I Nr. 71/2003"} -->
+<!-- {"label":"§ 168","id":"NOR40120929","since":"2004-01-01","amended_by":"BGBl. I Nr. 82/2010"} -->
 
 Planstellen und ihre Zuordnung zu den Gehaltsgruppen I bis III
 § 168. (1) Für die in den Gehaltsgruppen I bis III ernannten Richter sind folgende Planstellen vorgesehen:
@@ -1960,7 +1958,7 @@ __________________________________________________
 (8) § 66 Abs. 5 bis 9 ist anzuwenden.
 
 ## § 168a
-<!-- {"label":"§ 168a","id":"NOR40038980","since":"2003-01-01","amended_by":"BGBl. I Nr. 7/2003"} -->
+<!-- {"label":"§ 168a","id":"NOR40048474","since":"2004-01-01","amended_by":"BGBl. I Nr. 130/2003"} -->
 
 Begünstigungen für ehemals politisch Verfolgte
 § 168a. (1) Die Zeit, die ein Richter in den Jahren 1938 bis 1945 wegen seiner politischen Gesinnung oder wegen tatsächlicher oder angeblicher Betätigung gegen die nationalsozialistische Gewaltherrschaft oder in den Jahren 1933 bis 1938 wegen Betätigung für eine aufgelöste Partei, ausgenommen die NSDAP und den Heimatschutz (Richtung Kammerhofer), in gerichtlicher oder polizeilicher Haft zugebracht hat, ist, wenn die Zeit nach den geltenden Vorschriften für die Vorrückung anrechenbar ist und wenn die Haft nicht auf Handlungen zurückgeht, die den Betroffenen der Begünstigung unwürdig erscheinen lassen, in doppeltem Ausmaß anzurechnen.
@@ -1995,13 +1993,13 @@ Begünstigungen für ehemals politisch Verfolgte
 | b) Präsidenten eines Gerichtshofes erster Instanz | 14,12. |
 
 ## § 169a
-<!-- {"label":"§ 169a","id":"NOR40038981","since":"2003-01-01","amended_by":"BGBl. I Nr. 7/2003"} -->
+<!-- {"label":"§ 169a","id":"NOR40048475","since":"2004-01-01","amended_by":"BGBl. I Nr. 130/2003"} -->
 
 Dienstalterszulage der Richter der Gehaltsgruppen I bis III
 § 169a. Den Richtern der Gehaltsgruppen I bis III, die vier Jahre in der Gehaltsstufe 16 verbracht haben, gebührt eine ruhegenußfähige Dienstalterszulage von 318,8 €. Die §§ 8 und 10 des Gehaltsgesetzes 1956 und § 66 Abs. 5 bis 8 sind auf diesen Zeitraum anzuwenden.
 
 ## § 170
-<!-- {"label":"§ 170","id":"NOR40038982","since":"2003-01-01","amended_by":"BGBl. I Nr. 7/2003"} -->
+<!-- {"label":"§ 170","id":"NOR40048476","since":"2004-01-01","amended_by":"BGBl. I Nr. 130/2003"} -->
 
 Leistungsstrukturzulage für bestimmte Richter der
 Gehaltsgruppen I und II
