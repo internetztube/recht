@@ -39,7 +39,7 @@ Die Gemeinden und Gemeindeverbände (III. Teil) haben ihre in diesem Gesetz gere
 Soweit dieser Teil des Gesetzes nicht anderes bestimmt, sind auf die Gemeindebeamten die für das Dienstrecht, einschließlich des Besoldungs- und Pensionsrechtes der Landesbeamten maßgebenden Gesetze in der jeweils geltenden Fassung sinngemäß anzuwenden. Die Bestimmungen über die Leistungsfeststellung sind nicht anzuwenden.
 
 ## § 4
-<!-- {"label":"§ 4","id":"LBG40010125","since":"1980-07-01","amended_by":"LGBl. Nr. 25/1980"} -->
+<!-- {"label":"§ 4","id":"LBG40010126","since":"1996-05-21","amended_by":"LGBl. Nr. 54/1996"} -->
 
 **§ 4**
 **Anstellungserfordernisse**
@@ -48,12 +48,11 @@ Soweit dieser Teil des Gesetzes nicht anderes bestimmt, sind auf die Gemeindebea
 - b) ein ehrenhaftes Vorleben,
 - c) volle Eignung zur Erfüllung der Dienstobliegenheiten,
 - d) das zum Zeitpunkt der Anstellung vollendete 18. Lebensjahr,
-- e) der Nachweis der erfolgreichen Ablegung der Reifeprüfung in
-einer höheren Schule.
+- e) der Nachweis der erfolgreichen Ablegung der Reifeprüfung in einer höheren Schule.
 (2) Von der Anstellung als Gemeindebeamter sind ausgeschlossen:
 - a) Personen, die auf Grund eines Disziplinarerkenntnisses aus einem öffentlichen Dienst entlassen worden sind,
 - b) Personen, deren Handlungsfähigkeit aus einem anderen Grund als dem der Minderjährigkeit beschränkt ist,
-- c) Personen, die das 40. Lebensjahr überschritten haben, soferne sie bei Erreichung dieses Lebensalters und seither bis zur Anstellung als Gemeindebeamter nicht im Dienst einer Gebietskörperschaft, eines Gemeindeverbandes oder einer Verwaltungsgemeinschaft (§ 23 der Bgld. Gemeindeordnung LGBl. Nr. 37/1965, in der Fassung der Gemeindeordnungsnovelle 1970, LGBl. Nr. 47,) gestanden sind.
+- c) Personen, die das 40. Lebensjahr überschritten haben, soferne sie bei Erreichung dieses Lebensalters und seither bis zur Anstellung als Gemeindebeamter nicht im Dienst einer Gebietskörperschaft, eines Gemeindeverbandes oder einer Verwaltungsgemeinschaft (§ 23 der Bgld. Gemeindeordnung), gestanden sind.
 (3) Zum Leiter eines Gemeindeamtes (§ 46 Abs. 1 der Bgld. Gemeindeordnung) oder des Amtes eines Gemeindeverbandes kann nur bestellt werden, wer die Gemeindeverwaltungsdienstprüfung (3. Abschnitt) mit Erfolg abgelegt hat.
 (4) Auf Landesbeamte anwendbare Vorschriften, die einen Ersatz des Anstellungserfordernisses gemäß Abs. 1 lit. e oder die Nachsicht von diesem Anstellungserfordernis vorsehen, finden auf Gemeindebeamte keine Anwendung.
 
@@ -104,16 +103,16 @@ Das Dienstverhältnis ist zunächst provisorisch und wird auf Ansuchen des Gemei
 (2) Bei einem Dienstwechsel eines Gemeindebeamten von einer Gemeinde (einem Gemeindeverband) zu einer anderen Gemeinde (einem anderen Gemeindeverband) ist dem Gemeindebeamten von der neuen Dienstbehörde die dienst- und besoldungsrechtliche Stellung zuzuerkennen, auf die er bisher Anspruch hatte.
 
 ## § 10
-<!-- {"label":"§ 10","id":"LBG40010128","since":"1980-07-01","amended_by":"LGBl. Nr. 25/1980"} -->
+<!-- {"label":"§ 10","id":"LBG40010129","since":"1996-05-21","amended_by":"LGBl. Nr. 54/1996"} -->
 
 **§ 10**
 **Amtstitel**
 (1) Die Gemeindebeamten führen folgende Amtstitel:
-Gemeindebeamte der DKl.
-II - III den Amtstitel “Gemeindeamtmann”
+Gemeindebeamte der Dienstklasse
+III den Amtstitel “Gemeindeamtmann”
 IV - V den Amtstitel “Gemeindeoberamtmann”
 VI den Amtstitel “Gemeindeamtsrat”
-VII den Amtstitel “Gemeindeoberamtsrat”.
+VII den Amtstitel “Gemeindeoberamtsrat”
 (2) Gemeindebeamte, die zum Leiter eines Gemeindeamtes (Amtes eines Gemeindeverbandes) bestellt sind, führen die Funktionsbezeichnung “Leiter des Gemeindeamtes”.
 
 ## § 11
@@ -136,12 +135,12 @@ Ein Mitglied muß mindestens vier Jahre als Standesbeamter in einer Gemeinde des
 (3) Über die Zulassung zur Prüfung hat der Vorsitzende der Prüfungskommission mit Bescheid zu entscheiden. Gegen diesen Bescheid ist kein ordentliches Rechtsmittel zulässig.
 
 ## § 12a
-<!-- {"label":"§ 12a","id":"LBG12007374","since":"1991-01-01","amended_by":"LGBl. Nr. 51/1991"} -->
+<!-- {"label":"§ 12a","id":"LBG40010131","since":"1996-05-21","amended_by":"LGBl. Nr. 54/1996"} -->
 
 **§ 12a**
 **Prüfungsverfahren**
 (1) Die Gemeindeverwaltungsdienstprüfung ist schriftlich und mündlich abzulegen und gliedert sich in drei Abschnitte. Der erste Abschnitt der Prüfung ist vor dem zweiten Abschnitt abzulegen.
-(2) Im übrigen ist § 33 Abs. 1 bis 3 des Beamten-Dienstrechtsgesetzes 1979, BGBl. Nr. 333, in der für die Landesbeamten jeweils geltenden Fassung sinngemäß anzuwenden.
+(2) Im übrigen ist § 33 Abs. 1 bis 3 BDG 1979 sinngemäß anzuwenden.
 
 ## § 13
 <!-- {"label":"§ 13","id":"LBG40010134","since":"1991-01-01","amended_by":"LGBl. Nr. 51/1991"} -->
@@ -261,7 +260,7 @@ Die Landesregierung hat für die Disziplinarkommission aus dem Stande der rechts
 Die Strafe der Entlassung kann nur dann verhängt werden, wenn sich in der Disziplinarkommission fünf Mitglieder dafür aussprechen.
 
 ## § 22
-<!-- {"label":"§ 22","id":"LBG40010147","since":"1989-09-01","amended_by":"LGBl. Nr. 43/1989"} -->
+<!-- {"label":"§ 22","id":"LBG40010148","since":"1996-05-21","amended_by":"LGBl. Nr. 54/1996"} -->
 
 **5. Abschnitt**
 **Kostentragung**
@@ -273,7 +272,7 @@ Die Strafe der Entlassung kann nur dann verhängt werden, wenn sich in der Diszi
 - b) der Gemeindebeamte eine für die Vorrückung in höhere Bezüge berücksichtigte Dienstzeit von mindestens 28 Jahren aufweist und
 - c) die Landesregierung unter Bedachtnahme auf die Fähigkeiten und Leistungen des Gemeindebeamten und den Umfang der Gemeindegeschäfte die Übernahme dieses Mehraufwandes bewilligt.
 (3) Die Gemeinden und Gemeindeverbände haben dem Land zu dem nach Maßgabe der Abs. 1 und 2 zu tragenden Pensionsaufwand einen Beitrag in der Höhe des dreifachen Pensionsbeitrages, den der Gemeindebeamte jeweils zu erbringen hat, zu leisten. In den Fällen, in denen Abs. 1 auf Gemeindebeamte der Dienstklasse VII hinsichtlich des Mehraufwandes keine Anwendung findet (Abs. 2), haben die Gemeinden und Gemeindeverbände dem Land einen Beitrag zu leisten, der sich nach dem Pensionsbeitrag bemißt, den der Gemeindebeamte zu entrichten hätte, wäre er nicht in die Dienstklasse VII befördert worden.
-(4) Die Beiträge (Abs. 3) sind binnen eines Monates nach Fälligkeit der Bezüge dem Amt der Landesregierung zu überweisen. Rückstände können im Verwaltungswege eingebracht werden (§ 1 Abs. 1 Z 3 VVG 1950).
+(4) Die Beiträge (Abs. 3) sind binnen eines Monates nach Fälligkeit der Bezüge dem Amt der Landesregierung zu überweisen. Rückstände können im Verwaltungswege eingebracht werden (§ 1 Abs. 1 Z 3 VVG).
 
 ## § 23
 <!-- {"label":"§ 23","id":"LBG40010149","since":"1979-08-01","amended_by":"LGBl. Nr. 25/1980"} -->
@@ -291,7 +290,7 @@ Die Strafe der Entlassung kann nur dann verhängt werden, wenn sich in der Diszi
 Neben dem nach Maßgabe des § 22 zu ersetzenden Aufwand haben die Gemeinden (Gemeindeverbände) den übrigen zur Erfüllung ihrer Aufgaben erforderlichen Aufwand, soweit gesetzlich nicht anderes bestimmt wird, selbst zu tragen.
 
 ## § 25
-<!-- {"label":"§ 25","id":"LBG40010173","since":"1980-07-01","amended_by":"LGBl. Nr. 25/1980"} -->
+<!-- {"label":"§ 25","id":"LBG40010175","since":"1996-05-21","amended_by":"LGBl. Nr. 54/1996"} -->
 
 **6. Abschnitt**
 **Behörden und deren Wirkungsbereich**
@@ -303,21 +302,21 @@ Neben dem nach Maßgabe des § 22 zu ersetzenden Aufwand haben die Gemeinden (Ge
 - 2. Erstellung und Änderung des Dienstpostenplanes (§ 5)
 - 3. Anstellung des Gemeindebeamten
 - 4. Beförderung in eine höhere Dienstklasse
-- 5. Zuerkennung von Nebengebühren im Sinne des § 15 Gehaltsgesetz 1956, BGBl. Nr. 54, mit Ausnahme der Reisegebühren, des Fahrtkostenzuschusses
+- 5. Zuerkennung von Nebengebühren im Sinne des § 15 Gehaltsgesetz 1956, mit Ausnahme der Reisegebühren, des Fahrtkostenzuschusses und der Personalzulage
 - 6. Zuerkennung von Geldzuwendungen, auf die kein Rechtsanspruch besteht
 - 7. Bewilligung eines Sonderurlaubes von mehr als zwei Wochen und eines Karenzurlaubes nach den Bestimmungen des Beamten-Dienstrechtsgesetzes 1979.
 - 8. Dienstrechtliche Maßnahmen, die für den Fall des Übertrittes oder der Versetzung in den Ruhestand den Anspruch auf höhere Pension bewirken
 - 9. Versetzung in den Ruhestand gem. § 14 des Beamten-Dienstrechtsgesetzes 1979.
 (3) Hinsichtlich der Gemeindebeamten der Gemeindeverbände übt die dem Bürgermeister zugewiesenen Zuständigkeiten der Obmann des Gemeindeverbandsausschusses und die dem Gemeinderat zugewiesenen Zuständigkeiten der Gemeindeverbandsausschuß aus.
 (4) Der Instanzenzug gegen Bescheide des Obmannes des Gemeindeverbandsausschusses in Angelegenheiten des eigenen Wirkungsbereiches (§ 2) geht an den Gemeindeverbandsausschuß. Der Gemeindeverbandsausschuß übt auch die in den verfahrensrechtlichen Bestimmungen vorgesehenen oberbehördlichen Befugnisse aus.
-(5) Die Erlassung von Teuerungszulagenverordnungen zur Anpassung der Monatsbezüge an geänderte Lebenshaltungskosten auf Grund des Gehaltsgesetzes 1956 (§ 88 Abs. 1) und des Pensionsgesetzes 1965, BGBl. Nr. 340 (§ 41 Abs. 4), sowie die Erlassung von Verordnungen über die Mindestsätze für die Bemessung der Ergänzungszulage nach dem Pensionsgesetz 1965 (§ 26 Abs. 5) obliegt der Landesregierung.
+(5) Die Erlassung von Teuerungszulagenverordnungen zur Anpassung der Monatsbezüge an geänderte Lebenshaltungskosten auf Grund des Gehaltsgesetzes 1956 (§ 157 Abs. 1) und des Pensionsgesetzes 1965 (§ 41 Abs. 4), die Erlassung von Veordnungen über die Mindestsätze für die Bemessung der Ergänzungszulage nach dem Pensionsgesetz 1965 (§ 26 Abs. 5) sowie die Erlassung von Verordnungen über die Festsetzung des Pensionssicherungsbeitrages auf Grund des Pensionsgesetzes 1965 (§ 13a Abs. 2) obliegt der Landesregierung.
 
 ## § 26
-<!-- {"label":"§ 26","id":"LBG12006048","since":"1972-01-01"} -->
+<!-- {"label":"§ 26","id":"LBG40010177","since":"1996-05-21","amended_by":"LGBl. Nr. 54/1996"} -->
 
 **§ 26**
 **Aufsichtsbehörde**
-In Dienstrechtsangelegenheiten der Gemeindebeamten ist die Landesregierung Aufsichtsbehörde im Sinne des VI. Hauptstückes der Bgld. Gemeindeordnung, LGBl. Nr. 37/1965, in der Fassung der Gemeindeordnungsnovelle 1970, LGBl. Nr. 47.
+In Dienstrechtsangelegenheiten der Gemeindebeamten ist die Landesregierung Aufsichtsbehörde im Sinne des VI. Hauptstückes der Bgld. Gemeindeordnung.
 
 ## § 27
 <!-- {"label":"§ 27","id":"LBG12001654","since":"1972-01-01"} -->
@@ -367,22 +366,22 @@ Gemeindevertragsbedienstete, die bei Inkrafttreten dieses Gesetzes gemäß § 5 
 (2) Dieser Teil des Gesetzes findet auf Vertragsbedienstete der Freistädte Eisenstadt und Rust keine Anwendung.
 
 ## § 32
-<!-- {"label":"§ 32","id":"LBG40010180","since":"1989-09-01","amended_by":"LGBl. Nr. 43/1989"} -->
+<!-- {"label":"§ 32","id":"LBG40010181","since":"1996-05-21","amended_by":"LGBl. Nr. 54/1996"} -->
 
 **§ 32**
 **Anwendung anderer landesgesetzlicher Vorschriften**
-(1) Soweit gesetzlich nicht anderes bestimmt wird, sind auf die Gemeindevertragsbediensteten die Bestimmungen des Landesvertragsbedienstetengesetz 1985, LGBl. Nr. 49, in der jeweils geltenden Fassung sinngemäß anzuwenden.
+(1) Soweit gesetzlich nicht anderes bestimmt wird, sind auf die Gemeindevertragsbediensteten die Bestimmungen des Landesvertragsbedienstetengesetz 1985 sinngemäß anzuwenden.
 (2) Die im Landesvertragsbedienstetengesetz 1985 der Landesregierung eingeräumten Befugnisse stehen, soweit gesetzlich nicht anderes bestimmt wird, dem Bürgermeister (Obmann des Gemeindeverbandsausschusses) zu.
+(2a) Dem Gemeindevorstand obliegt die Aufnahme nicht ständiger Bediensteter für länger als sechs Monate, jedoch nicht für mehr als ein Jahr, die einverständliche Lösung und die vorzeitige Auflösung ihres Dienstverhältnisses.
 (3) Über die nachstehend angeführten Angelegenheiten hat, unbeschadet der Bestimmungen des Abs. 4, der Gemeinderat (Gemeindeverbandsausschuß) zu entscheiden und zu beschließen:
 - 1. Erlassung von Verordnungen
-- 2. Aufnahme von Gemeindevertragsbediensteten
-- 3. Zuerkennung von Nebengebühren im Sinne des § 22
-Vertragsbedienstetengesetz 1948, BGBl. Nr 86, mit Ausnahme der Reisegebühren und des Fahrtkostenzuschusses
+- 2. Aufnahme von Gemeindevertragsbediensteten, ausgenommen die Aufnahme nicht ständiger Bediensteter bis zu einem Jahr
+- 3. Zuerkennung von Nebengebühren im Sinne des § 22 Vertragsbedienstetengesetz 1948 mit Ausnahme der Reisegebühren, des Fahrtkostenzuschusses und der Personalzulage
 - 4. Zuerkennung von Geldzuwendungen, auf die kein Rechtsanspruch besteht
 - 5. Bewilligung eines Sonderurlaubes von mehr als zwei Wochen und eines Karenzurlaubes nach den Bestimmungen des Vertragsbedienstetengesetzes 1948
-- 6. Kündigung, einverständliche Lösung und vorzeitige Auflösung des Dienstverhältnisses
+- 6. Kündigung, einverständliche Lösung und vorzeitige Auflösung des Dienstverhältnisses, zu dessen Begründung der Gemeinderat (Gemeindeverbandsausschuß) gemäß Z 2 zuständig ist.
 - 7. Abschluß von Dienstverträgen mit Gemeindevertragsbediensteten, in denen Regelungen getroffen werden, die von den Bestimmungen des Vertragsbedienstetengesetzes 1948 abweichen.
-(4) Die Erlassung von Teuerungszulagenverordnungen zur Anpassung des Monatsentgeltes an geänderte Lebenshaltungskosten auf Grund des nach dem Landesvertragsbediensteten 1985 anzuwendenden Vertragsbedienstetengesetzes 1948 (§ 58 Abs. 4), obliegt der Landesregierung.
+(4) Die Erlassung von Teuerungszulagenverordnungen zur Anpassung des Monatsentgeltes an geänderte Lebenshaltungskosten auf Grund des nach dem Landesvertragsbediensteten 1985 anzuwendenden Vertragsbedienstetengesetzes 1948 (§ 70 Abs. 4), obliegt der Landesregierung.
 
 ## § 33
 <!-- {"label":"§ 33","id":"LBG12001659","since":"1972-01-01"} -->
@@ -431,17 +430,17 @@ zu betragen.
 (2) In seiner ersten Sitzung hat der Gemeindeverbandsausschuß aus seiner Mitte den Obmann und den Obmannstellvertreter zu wählen. Bis zur Wahl des Obmannes führt der Bürgermeister der Sitzgemeinde den Vorsitz.
 
 ## § 37
-<!-- {"label":"§ 37","id":"LBG40010183","since":"1991-01-01","amended_by":"LGBl. Nr. 51/1991"} -->
+<!-- {"label":"§ 37","id":"LBG40010184","since":"1996-05-21","amended_by":"LGBl. Nr. 54/1996"} -->
 
 **§ 37**
 **Aufbringung der Mittel**
 (1) Von dem von den Gemeindeverbänden nach Maßgabe des I. und II. Teiles dieses Gesetzes zu tragenden Aufwand einschließlich des Beitrages zum Pensionsaufwand für Gemeindebeamte (§ 22 Abs. 4) haben ein Viertel vorweg die Gemeinden zu tragen, in welchen sich der Sitz des Gemeindeverbandes befindet. Die anderen drei Viertel tragen alle Gemeinden des Gemeindeverbandes einschließlich der Sitzgemeinde nach Maßgabe ihrer Einwohnerzahl. Die Einwohnerzahl bestimmt sich nach dem vom Österreichischen Statistischen Zentralamt auf Grund der letzten Volkszählung festgestellten Ergebnis.
 (2) Abweichungen von dem im Absatz 1 festgelegten Kostenteilungsschlüssel können durch übereinstimmende Gemeinderatsbeschlüsse der verbandsangehörigen Gemeinden verfügt werden.
-(3) Die Obmänner der Gemeindeverbandsausschüsse haben den von den Gemeindeverbänden voraussichtlich zu tragenden Aufwand den verbandsangehörigen Gemeinden halbjährlich zur Zahlung innerhalb eines Monates vorzuschreiben. Rückstände können im Verwaltungswege eingebracht werden (§ 1 Abs. 1 Z 3 VVG 1950).
+(3) Die Obmänner der Gemeindeverbandsausschüsse haben den von den Gemeindeverbänden voraussichtlich zu tragenden Aufwand den verbandsangehörigen Gemeinden halbjährlich zur Zahlung innerhalb eines Monates vorzuschreiben. Rückstände können im Verwaltungswege eingebracht werden (§ 1 Abs. 1 Z 3 VVG).
 (4) Für die Haushaltsführung der Gemeindeverbände gelten sinngemäß die Bestimmungen des IV. Hauptstückes der Bgld. Gemeindeordnung; hiebei tritt an die Stelle des Gemeinderates der Gemeindeverbandsausschuß und an die Stelle des Bürgermeisters der Obmann des Gemeindeverbandsausschusses.
 
 ## § 38
-<!-- {"label":"§ 38","id":"LBG40010185","since":"1980-07-01","amended_by":"LGBl. Nr. 25/1980"} -->
+<!-- {"label":"§ 38","id":"LBG40010186","since":"1996-05-21","amended_by":"LGBl. Nr. 54/1996"} -->
 
 **IV. Teil**
 **Bestimmungen für die Bediensteten der Freistädte Eisenstadt und Rust**
@@ -450,14 +449,14 @@ zu betragen.
 **§ 38**
 **Beamte**
 (1) Auf die in einem öffentlich-rechtlichen (pragmatischen) Dienstverhältnis zur Freistadt Eisenstadt und zur Freistadt Rust stehenden Beamten sind, soweit im folgenden nicht anderes bestimmt wird, die für das Dienstrecht, einschließlich des Besoldungs- und Pensionsrechtes der Landesbeamten maßgebenden Gesetze in der jeweils geltenden Fassung sinngemäß anzuwenden. Die Bestimmungen über die Leistungsfeststellung sind nicht anzuwenden.
-(2) Die Erlassung von Teuerungszulagenverordnungen zur Anpassung der Monatsbezüge an geänderte Lebenshaltungskosten auf Grund des nach Abs. 1 anzuwendenen Gehaltsgesetzes 1956 (§ 88 Abs. 1) und des Pensionsgesetzes 1965 (§ 41 Abs. 4) sowie die Erlassung von Verordnungen über die Mindestsätze für die Bemessung der Ergänzungszulage nach dem Pensionsgesetz 1965 (§ 26 Abs. 5) obliegt der Landesregierung.
+(2) Die Erlassung von Teuerungszulagenverordnungen zur Anpassung der Monatsbezüge an geänderte Lebenshaltungskosten auf Grund des Gehaltsgesetzes 1956 (§ 157 Abs. 1) und des Pensionsgesetzes 1965 (§ 41 Abs. 4), die Erlassung von Verordnungen über die Mindestsätze für die Bemessung der Ergänzungszulage nach dem Pensionsgesetz 1965 (§ 26 Abs. 5) sowie die Erlassung von Verordnungen über die Festsetzung des Pensionssicherungsbeitrages auf Grund des Pensionsgesetzes 1965 (§ 13a Abs. 2) obliegt der Landesregierung.
 
 ## § 39
-<!-- {"label":"§ 39","id":"LBG40010189","since":"1989-09-01","amended_by":"LGBl. Nr. 43/1989"} -->
+<!-- {"label":"§ 39","id":"LBG40010190","since":"1996-05-21","amended_by":"LGBl. Nr. 54/1996"} -->
 
 **§ 39**
 **Vertragsbedienstete**
-(1) Soweit gesetzlich nicht anderes bestimmt wird, sind auf die in einem privatrechtlichen Dienstverhältnis zur Freistadt Eisenstadt und zur Freistadt Rust stehenden Personen die Bestimmungen des Landesvertragsbedienstetengesetz 1985, LGBl. Nr. 49, in der jeweils geltenden Fassung sinngemäß anzuwenden.
+(1) Soweit gesetzlich nicht anderes bestimmt wird, sind auf die in einem privatrechtlichen Dienstverhältnis zur Freistadt Eisenstadt und zur Freistadt Rust stehenden Personen die Bestimmungen des Landesvertragsbedienstetengesetz 1985 sinngemäß anzuwenden.
 (2) Die Erlassung von Teuerungszulagenverordnungen zur Anpassung des Monatsentgeltes an geänderte Lebenshaltungskosten auf Grund des nach Abs. 1 anzuwendenden Vertragsbedienstetengesetzes 1948 (§ 53 Abs. 4) obliegt der Landesregierung.
 
 ## § 40
@@ -510,3 +509,33 @@ Disziplinarbehörden sind
 (3) Mit dem Inkrafttreten dieses Gesetzes wird, unbeschadet der Regelung des § 30, das Landesgesetz vom 4. Dezember 1926, betreffend die Rechtsverhältnisse der Gemeindebeamten des Verwaltungsdienstes, LGBl. Nr. 96/1926, in der Fassung der Gesetze, LGBl. Nr. 8/1931, LGBl. Nr. 10/1934, LGBl. Nr. 61/1934 und LGBl. Nr. 60/1935, ferner das Landesgesetz, LGBl. Nr. 2/1949, aufgehoben.
 (4) Mit dem Inkrafttreten dieses Gesetzes wird das Landesgesetz vom 20. Oktober 1959 über die Anwendung des Vertragsbedienstetengesetzes 1948, BGBl. Nr. 86, auf Vertragsbedienstete der Gemeinden, LGBl. Nr. 21, aufgehoben.
 (5) (Verfassungsbestimmung) Der zweite Halbsatz des § 46 Abs. 2 der Bgld. Gemeindeordnung wird aufgehoben; an die Stelle des Strichpunktes ist ein Punkt zu setzen.
+
+## § 45
+<!-- {"label":"§ 45","id":"LBG12006047","since":"1996-05-21","amended_by":"LGBl. Nr. 54/1996"} -->
+
+**§ 45**
+**Sprachliche Gleichbehandlung**
+Soweit in diesem Gesetz personenbezogene Ausdrücke in geschlechtsspezifischer Form verwendet werden, gelten sie auch für Personen des jeweils anderen Geschlechts. Sie können, soweit dies sprachlich möglich ist, von Frauen in weiblicher Form geführt werden. Die weibliche Form der Amtstitel “Gemeindeamtmann” und “Gemeindeoberamtmann” ist “Gemeindeamtfrau” bzw. “Gemeindeoberamtfrau”.
+
+## § 46
+<!-- {"label":"§ 46","id":"LBG12007379","since":"1996-05-21","amended_by":"LGBl. Nr. 54/1996"} -->
+
+**§ 46**
+**Verweisungen auf andere Gesetze**
+Soweit in diesem Gesetz auf andere Gesetze verwiesen wird und nicht ausdrücklich anderes bestimmt ist , sind diese Gesetze in der nachstehend angeführten Fassung und mit dem nachstehend angeführten Titel anzuwenden:
+- 1. Burgenländische Gemeindeordnung, LGBl. Nr. 37/1965, in der jeweils geltenden Fassung;
+- 2. Landesbeamtengesetz 1985, LGBl. Nr. 48, in der jeweils geltenden Fassung;
+- 3. Landesvertragsbedienstetengesetz 1985, LGBl. Nr. 49, in der jeweils geltenden Fassung;
+- 4. Beamten-Dienstrechtsgesetz 1979 - BDG 1979, BGBl. Nr. 333, in der für die Landesbeamten jeweils geltenden Fassung;
+- 5. Gehaltsgesetz 1956, BGBl. Nr. 54, in der für die Landesbeamten jeweils geltenden Fassung;
+- 6. Pensionsgesetz 1965, BGBl. Nr. 340, in der für die Landesbeamten jeweils geltenden Fassung;
+- 7. Vertragsbedienstetengesetz 1948, BGBl. Nr. 86, in der für die Landesvertragsbediensteten jeweils geltenden Fassung;
+- 8. Allgemeines Sozialversicherungsgesetz - ASVG - BGBl. Nr. 189/1955, zuletzt geändert durch das Bundesgesetz BGBl. Nr. 895/1995;
+- 9. Verwaltungsvollstreckungsgesetz 1991 - VVG, BGBl. Nr. 53/1991.
+
+## Art. 2
+<!-- {"label":"Art. 2","id":"LBG12007431","since":"1996-05-21","amended_by":"LGBl. Nr. 54/1996"} -->
+
+**Artikel II**
+**(LGBl. Nr. 54/1996)**
+Abweichend von § 4 Abs. 4 Gemeindebedienstetengesetz 1971 finden auf Landesbeamten anwendbare Vorschriften, die einen Ersatz des Anstellungserfordernisses gemäß § 4 Abs. 1 lit. e vorsehen, auf Gemeindebeamte unter der Voraussetzung, daß die Anstellung als Gemeindebeamter innerhlab von sechs Monaten nach dem Inkrafttreten dieses Gesetzes erfolgt, mit der Maßgabe Anwendung, daß der Beamte nach Vollendung des 18. Lebensjahres acht Jahre im Dienst einer Gemeinde oder eines Gemeindeverbandes zurückgelegt hat.
