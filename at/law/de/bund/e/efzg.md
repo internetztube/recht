@@ -194,17 +194,17 @@ Das Vermögen des Fonds ist getrennt vom sonstigen Vermögen zu verwalten. Der M
 (2) Der Bundesminister für soziale Verwaltung hat vor Erlassung der im Abs. 1 genannten Verordnung dem Hauptverband Gelegenheit zur Vorlage eines Gutachtens einzuräumen. Bei Erstellung des Gutachtens ist insbesondere auf die Entwicklung der Krankenstände und auf die Ursachen dieser Entwicklung Bedacht zu nehmen.
 
 ## Art. 1 § 17
-<!-- {"label":"Art. 1 § 17","id":"NOR12097405","since":"1974-09-01"} -->
+<!-- {"label":"Art. 1 § 17","id":"NOR12112099","since":"1996-01-01"} -->
 
 **Ausschüsse für die Erstattung der Arbeitgeberaufwendungen (Erstattungsausschüsse)**
-§ 17. (1) Beim Hauptverband ist ein Ausschuß einzurichten. Dieser Ausschuß besteht aus den neun Obmannstellvertretern der Gebietskrankenkassen aus dem Kreise der Arbeitgeber, drei Mitgliedern des Präsidialausschusses des Hauptverbandes aus dem Kreise der Arbeitgeber sowie vier Mitgliedern des Präsidialausschusses des Hauptverbandes aus dem Kreise der Arbeitnehmer. Diesem Ausschuß obliegt insbesondere:
+§ 17. (1) Beim Hauptverband ist durch die Verbandskonferenz ein Ausschuß einzurichten. Dieser Ausschuß besteht aus den neun Obmann-Stellvertretern der Gebietskrankenkassen aus dem Kreise der Arbeitgeber, drei von der Verbandskonferenz aus ihrer Mitte zu entsendenden Mitgliedern aus dem Kreise der Arbeitgeber sowie vier von der Verbandskonferenz aus ihrer Mitte zu entsendenden Mitgliedern aus dem Kreise der Arbeitnehmer. Diesem Ausschuß obliegt insbesondere:
 - 1. die Beratung hinsichtlich der Verwaltung des Sondervermögens durch den Hauptverband im Sinne des § 15 Abs. 1;
 - 2. die Beratung hinsichtlich der Durchführung des Erstattungsausgleiches im Sinne des § 15 Abs. 4;
-- 3. die Erstellung des im § 16 Abs. 2 genannten Gutachtens und dessen Weiterleitung an den Präsidialausschuß, wobei der Präsidialausschuß dieses Gutachten unter allfälliger Beifügung von Bemerkungen dem Bundesministerium für soziale Verwaltung vorzulegen hat;
+- 3. die Erstellung des in § 16 Abs. 2 genannten Gutachtens und dessen Weiterleitung an den Verbandsvorstand, wobei der Verbandsvorstand dieses Gutachten unter allfälliger Beifügung von Bemerkungen dem Bundesministerium für Arbeit und Soziales vorzulegen hat;
 - 4. die Verfassung eines jährlichen Berichtes über die Entwicklung der Krankenstände und die Ursachen dieser Entwicklung, falls ein Gutachten gemäß § 16 Abs. 2 nicht erstellt wurde;
 - 5. die Erarbeitung von Vorschlägen für Empfehlungen des Hauptverbandes an die Krankenversicherungsträger in allen mit der Durchführung der Bestimmungen dieses Abschnittes zusammenhängenden Angelegenheiten.
 (2) Bei den zur Durchführung der Leistung von Erstattungsbeträgen gemäß § 8 Abs. 4 zuständigen Krankenversicherungsträgern ist vom Vorstand ein Ausschuß einzusetzen. Dieser Ausschuß besteht aus drei Versicherungsvertretern des jeweiligen Krankenversicherungsträgers aus dem Kreise der Arbeitgeber sowie aus einem Versicherungsvertreter dieses Krankenversicherungsträgers aus dem Kreise der Arbeitnehmer. Dem Ausschuß obliegt die Beratung des Vorstandes in allen mit der Durchführung der Bestimmungen dieses Abschnittes zusammenhängenden Angelegenheiten.
-(3) Das Nähere über die Tätigkeit der Erstattungsausschüsse ist durch die Geschäftsordnung des Versicherungsträgers (Hauptverbandes) zu bestimmen.
+(3) Das Nähere über die Tätigkeit der Erstattungsausschüsse ist durch die Geschäftsordnung der Verbandskonferenz des Hauptverbandes zu bestimmen.
 
 ## Art. 1 § 18
 <!-- {"label":"Art. 1 § 18","id":"NOR12097406","since":"1974-09-01"} -->
