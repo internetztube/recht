@@ -110,7 +110,7 @@ language_status: "official"
 (3) Mit den im Abs. 1 genannten Personen ist zur Entrichtung der Stempelgebühren zur ungeteilten Hand verpflichtet, wer im Namen eines anderen eine Eingabe oder Beilage überreicht oder eine gebührenpflichtige amtliche Ausfertigung oder ein Protokoll oder eine Amtshandlung veranlaßt.
 
 ## § 14
-<!-- {"label":"§ 14","id":"NOR12057352","since":"1999-01-13","amended_by":"BGBl. I Nr. 28/1999"} -->
+<!-- {"label":"§ 14","id":"NOR12057771","since":"1999-06-25","amended_by":"BGBl. I Nr. 92/1999"} -->
 
 § 14. Tarife der festen Stempelgebühren für Schriften und Amtshandlungen.
 Tarifpost
@@ -301,7 +301,9 @@ Interessen zu Vorhaben der Errichtung oder Inbetriebnahme von Bauwerken und Anla
 Präsidenten des Nationalrates, die Präsidenten des Bundesrates, die parlamentarischen Ausschüsse, die Ausschußobmänner sowie die Parlamentsdirektion);
 - 22. Eingaben an gemäß § 40a KFG 1967, BGBl. Nr. 267, in der jeweils
 geltenden Fassung, eingerichtete Zulassungsstellen;
-- 23. Anträge auf Bekanntgabe von Umweltdaten nach dem Umweltinformationsgesetz, BGBl. Nr. 495/1993, in der jeweils geltenden Fassung, und nach gleichartigen landesgesetzlichen Vorschriften.
+- 23. Anträge auf Bekanntgabe von Umweltdaten nach dem Umweltinformationsgesetz, BGBl. Nr. 495/1993, in der jeweils geltenden Fassung, und nach gleichartigen landesgesetzlichen Vorschriften;
+- 24. (Anm.: Tritt mit 1. Juli 1999 in Kraft.)
+- 25. Anfragen über das Bestehen von Rechtsvorschriften oder deren Anwendung.
 Tarifpost 7
 Protokolle (Niederschriften)
 (1) 1. Protokolle, die an Stelle einer Eingabe errichtet werden, unterliegen der für die Eingabe, die sie
@@ -568,13 +570,14 @@ in dem für im Inland errichtete Urkunden maßgeblichen Zeitpunkt; wenn jedoch d
 § 24. Im Fall eines Neuerungsvertrages (Novation) kommt die Gebühr für das Rechtsgeschäft in Anwendung, in welches das frühere Rechtsgeschäft umgeändert wurde.
 
 ## § 25
-<!-- {"label":"§ 25","id":"NOR12042970","since":"1976-12-17","amended_by":"BGBl. Nr. 668/1976"} -->
+<!-- {"label":"§ 25","id":"NOR12057773","since":"1999-06-25","amended_by":"BGBl. I Nr. 92/1999"} -->
 
 § 25. (1) Werden über ein Rechtsgeschäft mehrere Urkunden errichtet, so unterliegt jede dieser Urkunden den festen und den Hundertsatzgebühren.
-(2) Werden von einer Urkunde Gleichschriften (Duplikat, Triplikate usw.) ausgefertigt, so ist die Hundertsatzgebühr auf Grund jener Gleichschriften nur einmal zu entrichten, die dem Finanzamt innerhalb eines Monats nach dem Entstehen der Gebührenschuld vorgelegt werden. Das Finanzamt hat auf allen Gleichschriften zu bestätigen, daß die betreffende Schrift eine Gleichschrift ist und die Gebühr für eine Gleichschrift und mit welchem Betrag in Stempelmarken entrichtet oder die Gebührenanzeige erstattet wurde.
-(3) Wurde über ein Rechtsgeschäft eine die Gebührenpflicht begründende Urkunde errichtet, so ist die Hundertsatzgebühr für dieses Rechtsgeschäft auf Grund jeder weiteren Urkunde nur dann nicht neuerlich zu entrichten, wenn diese Urkunde innerhalb eines Monats nach dem für sie maßgeblichen Zeitpunkt des Entstehens der Gebührenschuld einem für die Erhebung der Gebühren zuständigen Finanzamt mit dem Nachweis vorgelegt wird, daß auf Grund der ersten gebührenpflichtigen Beurkundung die Hundertsatzgebühr für das Rechtsgeschäft in Stempelmarken entrichtet wurde oder bei diesem Finanzamt die Hundertsatzgebühr zu erheben war.
-(4) Bei Notariatsakten ist die Hundertsatzgebühr nur von der Urschrift zu entrichten. Der Notar hat auf allen Ausfertigungen einen Vermerk darüber anzubringen, daß und mit welchem Betrag die Gebühr auf der Urschrift in Stempelmarken entrichtet oder die Anzeige zur Gebührenbemessung erstattet wurde.
+(2) Werden von einer Urkunde Gleichschriften (Duplikat, Triplikate usw.) ausgefertigt, so ist die Hundertsatzgebühr auf Grund jener Gleichschriften nur einmal zu entrichten, die dem Finanzamt bis zum 15. Tag des auf den Kalendermonat, in dem die Gebührenschuld entstanden ist, zweitfolgenden Monats vorgelegt werden. Das Finanzamt hat auf allen Gleichschriften zu bestätigen, daß die betreffende Schrift eine Gleichschrift ist und die Gebühr für eine Gleichschrift und mit welchem Betrag in Stempelmarken entrichtet oder die Gebührenanzeige erstattet wurde.
+(3) Wurde über ein Rechtsgeschäft eine die Gebührenpflicht begründende Urkunde errichtet, so ist die Hundertsatzgebühr für dieses Rechtsgeschäft auf Grund jeder weiteren Urkunde nur dann nicht neuerlich zu entrichten, wenn diese Urkunde bis zum 15. Tag des zweitfolgenden Kalendermonats nach dem für sie maßgeblichen Zeitpunkt des Entstehens der Gebührenschuld einem für die Erhebung der Gebühren zuständigen Finanzamt mit dem Nachweis vorgelegt wird, daß auf Grund der ersten gebührenpflichtigen Beurkundung die Hundertsatzgebühr für das Rechtsgeschäft in Stempelmarken entrichtet wurde oder bei diesem Finanzamt die Hundertsatzgebühr zu erheben war oder an dieses Finanzamt die Hundertsatzgebühr auf Grund einer Selbstberechnung entrichtet wurde.
+(4) Bei Notariatsakten ist die Hundertsatzgebühr nur von der Urschrift zu entrichten. Der Notar hat auf allen Ausfertigungen einen Vermerk darüber anzubringen, dass und mit welchem Betrag die Gebühr auf der Urschrift in Stempelmarken entrichtet oder die Anzeige zur Gebührenbemessung erstattet wurde oder die Gebühr an das Finanzamt auf Grund einer Selbstberechnung entrichtet wird oder wurde.
 (5) In den Fällen einer Gebührenentrichtung gemäß § 3 Abs. 4 ist bei Errichtung mehrerer Gleichschriften die Hundertsatzgebühr für das Rechtsgeschäft nur einmal zu entrichten, wenn auf allen Gleichschriften der in der genannten Bestimmung vorgesehene Vermerk angebracht wird.
+(6) In den Fällen einer Gebührenentrichtung gemäß § 3 Abs. 4a und § 33 Tarifpost 5 Abs. 5 ist bei Errichtung mehrerer Gleichschriften die Hundertsatzgebühr für das Rechtsgeschäft nur einmal zu entrichten, wenn auf allen Gleichschriften von dem zur Selbstberechnung Verpflichteten oder Befugten der Vermerk angebracht wird, daß die Hundertsatzgebühr für das Rechtsgeschäft selbst berechnet und mit welchem Betrag in Stempelmarken entrichtet wurde oder an das Finanzamt entrichtet wird. Im Falle der Selbstberechnung und Entrichtung an das Finanzamt ist der im § 3 Abs. 4a oder im § 33 Tarifpost 5 Abs. 5 Z 3 oder 5 vorgesehene Vermerk anzubringen.
 
 ## § 26
 <!-- {"label":"§ 26","id":"NOR12042971","since":"1957-12-20"} -->
@@ -930,11 +933,12 @@ Wechsel
 (3) Die in der Nationalrats-Wahlordnung 1971, dem Volksabstimmungsgesetz 1972, dem Volksbegehrengesetz 1973, dem Wählerevidenzgesetz 1973 und dem Volksanwaltschaftsgesetz 1982 enthaltenen Gebührenbefreiungen für Schriften sind auch auf jene Schriften anzuwenden, die nach gleichartigen landesgesetzlichen Vorschriften erforderlich sind.
 
 ## § 37
-<!-- {"label":"§ 37","id":"NOR12057359","since":"1999-01-13","amended_by":"BGBl. I Nr. 28/1999"} -->
+<!-- {"label":"§ 37","id":"NOR12057774","since":"1999-06-25","amended_by":"BGBl. I Nr. 92/1999"} -->
 
 § 37. (1) § 14 TP 6 Abs. 5 Z 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 88/1997 tritt am 1. September 1997 in Kraft.
 (2) Die festen Gebührensätze, § 2 Z 3, § 4, § 5 Abs. 2, § 14 Tarifpost 1 Abs. 1 Z 1 und Abs. 3, Tarifpost 6 Abs. 3, Tarifpost 6 Abs. 5 Z 3, Z 4, Z 4a, Z 8, Z 14, Z 17, Z 19, Tarifpost 11 und Tarifpost 14 Abs. 2 Z 4, jeweils in der Fassung des Bundesgesetzes BGBl. I Nr. 130/1997, treten mit 1. Dezember 1997 in Kraft und sind auf alle Sachverhalte anzuwenden, die nach dem 30. November 1997 verwirklicht werden. § 14 Tarifpost 1 Abs. 4 in der Fassung vor dem Bundesgesetz BGBl. I Nr. 130/1997 ist auf Sachverhalte anzuwenden, die vor dem 1. Dezember 1997 verwirklicht wurden. Abweichend vom ersten Satz treten die Gebührensätze des § 14 Tarifpost 15 (Anm.: idF BGBl. I Nr. 103/1997) mit 1. März 1998 in Kraft und sind auf alle Sachverhalte anzuwenden, die nach dem 28. Februar 1998 verwirklicht werden. § 14 Tarifpost 6 Abs. 5 Z 22 tritt mit 1. März 1998 in Kraft und ersetzt Art. IV Z 1 des Bundesgesetzes, mit dem das Kraftfahrgesetz 1967 (19. KFG-Novelle), die 4. Kraftfahrgesetz-Novelle und das Gebührengesetz 1957 geändert werden, BGBl. I Nr. 103/1997.
 (3) Die §§ 3 Abs. 3, 4, 4a, 4b und 4c; 6 Abs. 2; 25 Abs. 2, 3 und 6; 31 Abs. 1 und 2; 33 Tarifpost 5 Abs. 3 und 5; 35 Abs. 4, jeweils in der Fassung des Bundesgesetzes BGBl. I Nr. 28/1999, treten mit 1. Juli 1999 in Kraft und sind auf alle Sachverhalte anzuwenden, für welche die Gebührenschuld nach dem 30. Juni 1999 entsteht. § 14 Tarifpost 6 Abs. 3 und Abs. 5 Z 8, jeweils in der Fassung vor dem Bundesgesetz BGBl. I Nr. 28/1999, sind letztmalig auf Sachverhalte anzuwenden, für welche die Gebührenschuld vor dem 1. Jänner 1999 entsteht.
+(4) §§ 3 Abs. 2 Z 1, 3 und 4; 9 Abs. 1; 14 Tarifpost 6 Abs. 5 Z 24, Tarifpost 8, 9 und 16, jeweils in der Fassung des Bundesgesetzes BGBl. I Nr. 92/1999, treten mit 1. Juli 1999 in Kraft und sind auf alle Sachverhalte anzuwenden, bei denen die Eingabe um Ausstellung der betreffenden Schrift oder um Vornahme der betreffenden Amtshandlung nach dem 30. Juni 1999 eingebracht wird. § 3 Abs. 2 Z 2 tritt mit 1. Jänner 2000 in Kraft. § 14 Tarifpost 9 Abs. 2 in der Fassung vor dem Bundesgesetz BGBl. I Nr. 92/1999 ist auf alle Sachverhalte anzuwenden, bei denen die Eingabe um Ausstellung der betreffenden Schrift oder um Vornahme der betreffenden Amtshandlung vor dem 1. Juli 1999 eingebracht wird.
 
 ## § 38
 <!-- {"label":"§ 38","id":"NOR12042983","since":"1957-12-20"} -->
