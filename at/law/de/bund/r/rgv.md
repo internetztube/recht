@@ -1060,7 +1060,7 @@ in beiden Fällen abzüglich des jeweils geltenden Verpflegssatzes.
 § 76. Soweit in diesem Bundesgesetz auf andere Bundesgesetze verwiesen wird, sind diese in der jeweils geltenden Fassung anzuwenden.
 
 ## § 77
-<!-- {"label":"§ 77","id":"NOR40048890","since":"2003-12-31","amended_by":"BGBl. I Nr. 130/2003"} -->
+<!-- {"label":"§ 77","id":"NOR40061593","since":"2004-12-31","amended_by":"BGBl. I Nr. 176/2004"} -->
 
 **Inkrafttreten von Änderungen dieses**
 **Bundesgesetzes**
@@ -1115,6 +1115,7 @@ Mit Ablauf des 31.Juli 1999 tritt §62 samt Überschrift in der bis zu diesem Ze
 - 2. §2 Abs.5, §20 Abs.4, §21 Abs.1, §25c Abs.4, §39a, §49a Abs.1, §67 Abs.2 und §68 Abs.1 mit 1.Mai 2003,
 - 2a. der Entfall von §53 bis §56 mit 1.Mai 2004,
 - 3. §1 Abs.5, §39 Abs.3 mit 1.Jänner 2005.
+(24) §22 Abs.7, §26 Abs.1, §35a, §35e und §35j Abs.1 in der Fassung des Bundesgesetzes BGBl.I Nr.176/2004 treten mit 1.Jänner 2005 in Kraft; die §§35f und 35g treten mit Ablauf des 31.Dezember 2004 außer Kraft.
 
 ## § 78
 <!-- {"label":"§ 78","id":"NOR12107159","since":"1993-04-21","amended_by":"BGBl. Nr. 256/1993"} -->
