@@ -107,6 +107,21 @@ language_status: "official"
 - i) einfache Hilfsdienste bei der Behandlung von Menschen durch den Gebrauch von Handfertigkeiten und handwerklichen Tätigkeiten zu Zwecken der Heilung und Rehabilitation;
 - k) die Vornahme von Entseuchungen, sofern diese Tätigkeiten von Organen der Gebietskörperschaften als sanitätspolizeiliche Maßnahmen im Sinne der §§ 8 und 43 des Epidemiegesetzes 1950, BGBl. Nr. 186, oder des § 33 Abs. 1 des Tuberkulosegesetzes, BGBl. Nr. 127/1968, durchgeführt werden.
 
+## § 44a
+<!-- {"label":"§ 44a","id":"NOR12143088","since":"1999-03-11"} -->
+
+§ 44a. (1) Personen, die in Einrichtungen, welche nach landesrechtlichen Vorschriften mit Aufgaben des Rettungswesens betraut sind, tätig sind und
+- 1. über eine Ausbildung zum Sanitätsgehilfen oder zur Sanitätsgehilfin verfügen, oder
+- 2. im Rahmen einer ehrenamtlichen Tätigkeit gleichwertige Kenntnisse und Fertigkeiten erworben haben, oder
+- 3. zur Ausübung des gehobenen Dienstes für Gesundheits- und Krankenpflege gemäß dem Gesundheits- und Krankenpflegegesetz, BGBl. I Nr. 108/1997, berechtigt sind,
+können berechtigt werden, Defibrillationen mit halbautomatischen Geräten durchzuführen. Diese Berechtigung ist auf jene Fälle beschränkt, in welchen ein Notarzt nicht oder nicht rechtzeitig zur Verfügung steht; in jedem Fall ist ehestmöglich ein Notarzt beizuziehen.
+(2) Die Berechtigung gemäß Abs. 1 ist durch den für die ärztliche Versorgung zuständigen Vertreter von Einrichtungen gemäß Abs. 1 jeweils für die Dauer von zwölf Monaten schriftlich zu erteilen.
+(3) Voraussetzung für die erstmalige Erteilung einer Berechtigung ist die erfolgreiche Absolvierung einer 15 Stunden umfassenden Ausbildung. Voraussetzung für eine weitere befristete Erteilung (Rezertifizierung) ist die positive Beurteilung einer Überprüfung gemäß Abs. 4.
+(4) Frühestens ein Monat vor und spätestens einen Monat nach Ablauf der erteilten Berechtigung sind die Kenntnisse und Fertigkeiten hinsichtlich der Durchführung der Defibrillation mit halbautomatischen Geräten durch den für die ärztliche Versorgung zuständigen Vertreter von Einrichtungen gemäß Abs. 1 zu überprüfen. Bei positiver Beurteilung einer Überprüfung ist die Berechtigung für die Durchführung der Defibrillation mit halbautomatischen Geräten für jeweils weitere zwölf Monate schriftlich zu erteilen. Bei
+- 1. einer negativen Beurteilung oder
+- 2. nicht rechtzeitiger Überprüfung bis spätestens einen Monat nach Ablauf der Berechtigung
+ist eine Neuberechtigung erst nach erfolgreicher Absolvierung einer Ausbildung gemäß Abs. 3 erster Satz zu erteilen.
+
 ## § 45
 <!-- {"label":"§ 45","id":"NOR12130874","since":"1993-01-01","amended_by":"BGBl. Nr. 872/1992"} -->
 
@@ -357,7 +372,7 @@ Zurücknahme der Berufsberechtigung
 (2) Dieses Bundesgesetz tritt am 1. September 1961 in Kraft. Die Durchführungsverordnungen können bereits von dem seiner Kundmachung nachfolgenden Tag an erlassen werden; sie treten frühestens zugleich mit diesem Bundesgesetz in Kraft.
 
 ## § 68
-<!-- {"label":"§ 68","id":"NOR12140566","since":"1997-09-01","amended_by":"BGBl. I Nr. 108/1997"} -->
+<!-- {"label":"§ 68","id":"NOR12143089","since":"1999-03-11","amended_by":"BGBl. I Nr. 46/1999"} -->
 
 § 68. (1) Die Änderung des Titels, § 1, § 3, § 7 Abs. 5 und 6, § 12 Abs. 1, § 12a, § 14 Abs. 2 und 5, § 18 Abs. 3, § 19a, § 21, § 37 Abs. 1, § 41 Abs. 1 lit. h, § 42, § 43, § 43f Abs. 1 und 4, § 43i Abs. 1, § 45 Abs. 5, § 49 Abs. 1, § 51 lit. i, § 52 Abs. 1 Z 1, 2, 3 und 6 samt Überschrift, § 52 Abs. 2 bis 9, § 52a Abs. 1 bis 5 samt Überschrift, § 52b Abs. 1 und 2 samt Überschrift, § 52c samt Überschrift, § 52d samt Überschrift, § 53 Abs. 2, § 54 Abs. 1 und 4 samt Überschrift, § 56 samt Überschrift, die Überschrift des 2. Hauptstückes des V. Teiles, § 57a samt Überschrift, § 57b Abs. 1, 2, 5 und 6 samt Überschrift, § 58, § 60 und § 68 in der Fassung des Bundesgesetzes BGBl. Nr. 872/1992 treten mit 1. Jänner 1993 in Kraft.
 (2) § 7 Abs. 3, § 8 Abs. 1, § 14 Abs. 3, § 39 und § 43e in der Fassung des Bundesgesetzes BGBl. Nr. 872/1992 treten mit 1. September 1993 in Kraft.
@@ -370,6 +385,7 @@ Zurücknahme der Berufsberechtigung
 (8) Verfahren gemäß §§ 7 Abs. 5, 43f Abs. 1 und 57b Abs. 2, die am 31. Dezember 1992 beim Bundesminister für Gesundheit, Sport und Konsumentenschutz anhängig sind, sind ab 1. Jänner 1993 durch den örtlich zuständigen Landeshauptmann fortzusetzen. Anhängige Verfahren gemäß § 52a, 52b und 52d sind vom Bundesminister für Gesundheit Sport und Konsumentenschutz fortzusetzen und abzuschließen.
 (9) Der II. Teil, das 1. Hauptstück des IV. Teiles, der I. und V. Teil, soweit sie den Krankenpflegefachdienst und den Pflegehelfer betreffen, sowie die Anlage, in der Fassung des Bundesgesetzes BGBl. I Nr. 108/1997, treten mit Ablauf des 31. August 1997 außer Kraft. Sie sind jedoch insofern weiterhin anzuwenden, als auf sie in den übrigen Bestimmungen dieses Bundesgesetzes verwiesen wird.
 (10) Die Änderung des Titels und § 68 Abs. 9 und 10 in der Fassung des Bundesgesetzes BGBl. I Nr. 108/1997 treten mit 1. September 1997 in Kraft.
+(11) § 44a tritt mit dem der Kundmachung des Bundesgesetzes BGBl. I Nr. 46/1999 folgenden Tag in Kraft.
 
 ## Art. 2
 <!-- {"label":"Art. 2","id":"NOR12161696","since":"1990-07-27"} -->
