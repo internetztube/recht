@@ -2994,7 +2994,7 @@ Die Bestimmungen der §§ 31 Abs. 1 und 3 und 32 Abs. 4 in der Fassung des Bunde
 - 10. Die Meldung gemäß § 73 Abs. 6 samt Anlage hat erstmals für den Bilanzstichtag des letzten Geschäftsjahres zu erfolgen, das vor dem 1. Jänner 2001 endet; hierbei ist die in § 73 Abs. 6 genannte Frist nicht anzuwenden.
 - 11. Die Meldungen gemäß § 74 Abs. 7 und 8 haben erstmals für das erste Kalendervierteljahr des Jahres 2002 zu erfolgen.
 - 12. Die Bestimmungen des § 75 Abs. 1 Z 4 sind erstmals auf Geschäftsjahre anzuwenden, die nach dem 31. Dezember 2002 enden.
-- 13. Der Ausschließungsgrund gemäß § 62 Z 6a ist auf jene Bankprüfer, Prüfungsleiter und Personen, die den Bestätigungsvermerk unterfertigt haben, erstmals in jenem Geschäftsjahr anzuwenden, das nach dem 31. Dezember 2003 beginnt.
+- 13. Der Ausschließungsgrund gemäß § 62 Z 6a ist auf jene Bankprüfer, Prüfungsleiter und Personen, die den Bestätigungsvermerk unterfertigt haben, erstmals in jenem Geschäftsjahr anzuwenden, das nach dem 31. Dezember 2005 beginnt.
 - 14. Soweit in den in § 107 Abs. 25 genannten Bestimmungen auf die FMA Bezug genommen wird, tritt bis zum 31. März 2002 an die Stelle der FMA der Bundesminister für Finanzen.
 
 ## § 103d
