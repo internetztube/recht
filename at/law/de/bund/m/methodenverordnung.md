@@ -37,8 +37,15 @@ language_status: "official"
 
 § 5. Der auf dem Flaschenschild angegebene Alkoholgehalt darf um höchstens 0,5 Vol.-%, bei Qualitätsweinen, die mehr als 3 Jahre in Flaschen gelagert wurden, und bei Schaumweinen um 0,8 Vol.-%, vom tatsächlichen Wert abweichen.
 
+## § 6
+<!-- {"label":"§ 6","id":"NOR12137578","since":"1994-07-01","amended_by":"BGBl. Nr. 479/1994"} -->
+
+§ 6. Der Gehalt an unvergorenem Zucker darf
+- 1. bei einem Restzuckergehalt bis 10 g/l um höchstens 0,5 g/l,
+- 2. bei einem Restzuckergehalt ab 10 g/l um höchstens 5% von der angegebenen Bezeichnung abweichen.
+
 ## Anl. 1
-<!-- {"label":"Anl. 1","id":"NOR12134854","since":"1989-10-18"} -->
+<!-- {"label":"Anl. 1","id":"NOR12137579","since":"1994-07-01","amended_by":"BGBl. Nr. 479/1994"} -->
 
 Anhang
 --------
@@ -185,11 +192,9 @@ Methoden:
 - 19. CALCIUM:
 Methode:
 Atomabsorption (AAS)
-Die Toleranzgrenze beträgt 200 mg Calcium pro Liter Wein.
 - 20. KUPFER:
 Methode:
 Atomabsorption (AAS)
-Die Toleranzgrenze beträgt 1,0 mg Kupfer pro Liter Wein.
 - 21. URSPRÜNGLICHES MOSTGEWICHT:
 Definition:
 Die Berechnung des ursprünglichen Mostgewichtes beruht auf dem Alkohol- und dem Gesamt-Trockenextraktgehalt des Weines. Es wird in Graden Klosterneuburger Mostwaage (Grad KMW) auf ein halbes Grad genau angegeben.
