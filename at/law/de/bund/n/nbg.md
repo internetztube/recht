@@ -57,6 +57,25 @@ Erfüllung der ihr zufallenden Aufgaben auf diesem Gebiete zu
 beobachten hat, ist auf die Wirtschaftspolitik der Bundesregierung
 Bedacht zu nehmen.
 
+## Art. 1 § 5
+<!-- {"label":"Art. 1 § 5","id":"NOR12048272","since":"1991-01-01","amended_by":"BGBl. Nr. 10/1991"} -->
+
+§ 5. (1) Die Banknoten und die Aktien der Oesterreichischen
+Nationalbank werden so gezeichnet, daß dem Firmenwortlaut
+„Oesterreichische Nationalbank'' der Präsident, ein Generalrat und
+der Generaldirektor ihre Unterschrift beifügen. Falls der Präsident
+oder der Generaldirektor verhindert sind, zeichnen ihre
+Stellvertreter.
+(2) In folgenden Fällen wird die Firma der Bank vom Präsidenten und einem weiteren Mitglied des Generalrates gezeichnet:
+- 1. Stellungnahmen zu Gesetzentwürfen (§ 21 Z 1);
+- 2. Verlautbarungen betreffend die Festsetzung des Zinsfußes im Eskont- und Darlehensgeschäft (§ 21 Z 2);
+- 3. Mindestreserve-Kundmachungen (§ 21 Z 4);
+- 4. Verlautbarungen im Zusammenhang mit der Ausgabe oder Einziehung von Banknoten (§ 21 Z 9);
+- 5. Ernennung, Pensionierung, Kündigung oder Entlassung der in § 21 Z 14 genannten Funktionäre.
+(3) In allen übrigen Fällen wird die Firma der Bank mit dem Zusatz „Direktorium'' von zwei Mitgliedern des Direktoriums gezeichnet. Durch diese Firmenzeichnung wird die Bank auch dann verpflichtet, wenn die Gesetze eine Spezialvollmacht erfordern.
+(4) Das Direktorium bestimmt, in welchen Fällen und in welcher Form Firmierungen für die Bankanstalten und Geschäftsabteilungen eine Verpflichtung der Bank begründen und macht dies durch öffentlichen Anschlag in den Geschäftsräumen der Bank bekannt.
+(5) Die Bank führt in ihrem Siegel das Wappen der Republik Österreich; sie ist nicht verpflichtet, ihre Firma oder ihre geschäftsführenden Organe im Firmenbuch eintragen zu lassen.
+
 ## Art. 1 § 6
 <!-- {"label":"Art. 1 § 6","id":"NOR12048273","since":"1984-02-01"} -->
 
@@ -381,6 +400,14 @@ Geschäfte der Bank
 - 5. das Devisen- und Valutengeschäft zu betreiben (§ 56); (BGBl. Nr. 276/1969, Art. I Z 17 lit. b)
 - 6. das Depositen-, Einlagen- und Girogeschäft zu betreiben (§§ 57 bis 59); (BGBl. Nr. 276/1969, Art. I Z 17 lit. c)
 - 7. kommissionsweise Geschäfte zu besorgen (§ 60).
+
+## Art. 10 § 48
+<!-- {"label":"Art. 10 § 48","id":"NOR12048315","since":"1991-01-01","amended_by":"BGBl. Nr. 10/1991"} -->
+
+A. Eskontgeschäft
+§ 48. (1) Die Bank ist berechtigt, von Banken eingereichte gezogene und eigene Wechsel zu eskontieren. Sie soll hiebei nach Möglichkeit nur solche Wechsel eskontieren, die auf einem Warengeschäft beruhen. Die von der Bank eskontierten Wechsel müssen auf die in Österreich bestehende gesetzliche Währung lauten, binnen drei Monaten im Inland zahlbar sein und die Unterschrift von mindestens zwei als zahlungsfähig bekannten Verpflichteten tragen. Unter den angeführten Voraussetzungen können auch Wechsel von Unternehmungen des Bundes, der Länder und der Gemeinden in Eskont genommen werden, sofern diese Unternehmungen als Kaufleute in das Firmenbuch eingetragen sind oder sonst abgesondert von der öffentlichen Verwaltung als selbständige Unternehmungen geführt werden.
+(2) Die Eskontierungen der Bank haben zu dem vom Generalrat festgesetzten Zinsfuß, der öffentlich bekanntzumachen ist, zu geschehen.
+(3) Eskontierungen können ohne Angabe von Gründen abgelehnt werden.
 
 ## Art. 10 § 49
 <!-- {"label":"Art. 10 § 49","id":"NOR12048316","since":"1984-02-01"} -->
