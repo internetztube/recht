@@ -13,7 +13,7 @@ language_status: "official"
 # ArbeitnehmerInnenschutzgesetz
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR12116983","since":"1999-01-19","amended_by":"BGBl. I Nr. 38/1999"} -->
+<!-- {"label":"§ 1","id":"NOR12117159","since":"1999-06-01","amended_by":"BGBl. I Nr. 70/1999"} -->
 
 **1. Abschnitt**
 **Allgemeine Bestimmungen**
@@ -21,11 +21,11 @@ language_status: "official"
 § 1. (1) Dieses Bundesgesetz gilt für die Beschäftigung von Arbeitnehmern.
 (2) Dieses Bundesgesetz gilt nicht für die Beschäftigung von
 - 1. Arbeitnehmern der Länder, Gemeinden und Gemeindeverbände, die nicht in Betrieben beschäftigt sind;
-- 2. Arbeitnehmern des Bundes in Dienststellen, auf die das Bundesbediensteten-Schutzgesetz, BGBl. Nr. 164/1977, anzuwenden ist;
+- 2. Arbeitnehmern des Bundes in Dienststellen, auf die das Bundes-Bedienstetenschutzgesetz, BGBl. I Nr. 70/1999, anzuwenden ist;
 - 3. Arbeitnehmern in land- und forstwirtschaftlichen Betrieben im Sinne des Landarbeitsgesetzes 1984, BGBl. Nr. 287;
 - 4. Hausgehilfen und Hausangestellten in privaten Haushalten;
 - 5. Heimarbeitern im Sinne des Heimarbeitsgesetzes 1960, BGBl. Nr. 105/1961.
-(3) (Anm.: aufgehoben durch BGBl. I Nr. 38/1999)
+(Anm.: Abs. 3 aufgehoben durch BGBl. I Nr. 38/1999)
 
 ## § 2
 <!-- {"label":"§ 2","id":"NOR12116690","since":"1999-01-01","amended_by":"BGBl. I Nr. 12/1999"} -->
