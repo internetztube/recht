@@ -58,11 +58,11 @@ language_status: "official"
 (4) Für die Rückübereignung sind die Regelungen nach § 20a des Bundesstraßengesetzes 1971 sinngemäß anzuwenden, wenn der für eine Hochleistungsstrecke enteignete Gegenstand ganz oder zum Teil nicht für den Enteignungszweck verwendet wird.
 
 ## § 7
-<!-- {"label":"§ 7","id":"NOR12076506","since":"1989-03-24"} -->
+<!-- {"label":"§ 7","id":"NOR12087814","since":"1996-08-01","amended_by":"BGBl. Nr. 384/1996"} -->
 
 **Abschnitt II**
 **Planungs- und Baugesellschaft**
-§ 7. Für die Planung und den Bau von Hochleistungsstrecken, deren Errichtung nicht von den Österreichischen Bundesbahnen vorgenommen wird, ist eine Kapitalgesellschaft in Form einer Aktiengesellschaft (Eisenbahn-Hochleistungsstrecken-AG) zu errichten, deren Anteile bei einem Grundkapital von 6 000 000 S dem Bund zu 100% vorbehalten sind. Die Verwaltung der Anteilsrechte namens des Bundes obliegt dem Bundesminister für öffentliche Wirtschaft und Verkehr. Dieser ist berechtigt, der Eisenbahn-Hochleistungsstrecken-AG allgemeine Anweisungen über die Durchführung ihrer Aufgaben im Sinne dieses Bundesgesetzes zu erteilen und Auskünfte über ihre Tätigkeit zu verlangen. Die Satzung hat die Organe zur Durchführung solcher Anweisungen und zur Auskunftserteilung zu verpflichten.
+§ 7. Für die Planung und den Bau von Hochleistungsstrecken, deren Errichtung nicht von den Österreichischen Bundesbahnen oder Dritten vorgenommen wird, ist eine Kapitalgesellschaft in Form einer Aktiengesellschaft (Eisenbahn-Hochleistungsstrecken-AG) zu errichten, deren Anteile bei einem Grundkapital von 6 000 000 S dem Bund zu 100% vorbehalten sind. Die Verwaltung der Anteilsrechte namens des Bundes obliegt dem Bundesminister für öffentliche Wirtschaft und Verkehr. Dieser ist berechtigt, der Eisenbahn-Hochleistungsstrecken-AG allgemeine Anweisungen über die Durchführung ihrer Aufgaben im Sinne dieses Bundesgesetzes zu erteilen und Auskünfte über ihre Tätigkeit zu verlangen. Die Satzung hat die Organe zur Durchführung solcher Anweisungen und zur Auskunftserteilung zu verpflichten.
 
 ## § 8
 <!-- {"label":"§ 8","id":"NOR12083520","since":"1994-07-01","amended_by":"BGBl. Nr. 655/1994"} -->
