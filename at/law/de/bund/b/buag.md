@@ -614,7 +614,7 @@ Errichtung einer Mitarbeitervorsorgekasse
 (5) Für die Betriebe der Wildbach- und Lawinenverbauung erfolgt die Vorschreibung und Einhebung der mit Verordnung BGBl. II Nr. 120/1998 festgesetzten Zuschläge für den Sachbereich der Winterfeiertagsregelung ab einschließlich dem Zuschlagszeitraum 98/7. Hinsichtlich der Anwendung des § 6 Abs. 4 und 5 für die Winterfeiertage 1998/1999 gilt für Arbeitnehmer in diesen Betrieben, daß als Kalenderjahr im Sinne des § 6 Abs. 4 und als erstes Kalenderjahr im Sinne des § 6 Abs. 5 jeweils das Jahr 1998 heranzuziehen ist.
 
 ## § 40
-<!-- {"label":"§ 40","id":"NOR40040312","since":"2002-07-11","amended_by":"BGBl. I Nr. 100/2002"} -->
+<!-- {"label":"§ 40","id":"NOR40052750","since":"2004-06-23","amended_by":"BGBl. I Nr. 64/2004"} -->
 
 Wirksamkeitsbeginn
 § 40. (1) Dieses Bundesgesetz tritt am 1. Jänner 1973 in Kraft. §§ 13a Abs. 1 Z 5 und 5a, 13e Abs. 1 erster Satz und Abs. 3, 13f Abs. 2, 25a Abs. 7 und 29 Abs. 1 lit. a in der Fassung des Bundesgesetzes BGBl. Nr. 835/1992 treten mit 1. Jänner 1993 in Kraft.
@@ -634,6 +634,7 @@ Wirksamkeitsbeginn
 (3) Abschnitt VIa und § 38 in der Fassung des Bundesgesetzes BGBl. I Nr. 100/2002 treten mit 1. Juli 2002 in Kraft. § 21 Abs. 1 erster Satz, Abs. 3 und 4 in der Fassung des Bundesgesetzes BGBl. I Nr. 100/2002 treten mit 1. Jänner 2003 in Kraft, soweit nicht durch Verordnung gemäß § 46 Abs. 1 letzter Satz BMVG etwas anderes angeordnet wird.
 (4) Die Urlaubs- und Abfertigungskasse hat nach dem 31. Dezember 2005 jedem Arbeitnehmer mitzuteilen, ob er den Bestimmungen des Abschnittes III unterliegt. Arbeitnehmer, die bis 31. Dezember 2006 keine solche Mitteilung erhalten oder ihre Zuordnung zum Abschnitt III nicht bis 31. Dezember 2006 geltend machen, unterliegen den Bestimmungen des BMVG.
 (5) Die Anrechnung der Beschäftigungszeiten nach § 33a Abs. 3 hat unter sinngemäßer Anwendung der Bestimmung des § 21 Abs. 3 Z 1 lit. a zu erfolgen, wobei kollektivvertragliche Lohnerhöhungen zu berücksichtigen sind. Die Beiträge für diese Beschäftigungszeiten sind vom Sachbereich der Abfertigungsregelung spätestens bis 31. März 2003 zu leisten.
+(6) § 13a Abs. 2 Z 2, Abs. 3 und 4a in der Fassung des Bundesgesetzes BGBl. I Nr. 64/2004 tritt mit 1. Juli 2004 in Kraft.
 
 ## § 41
 <!-- {"label":"§ 41","id":"NOR40040313","since":"1993-07-01","amended_by":"BGBl. Nr. 256/1993"} -->
