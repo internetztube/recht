@@ -35,6 +35,54 @@ language_status: "official"
 - 3. für Heimarbeiterinnen mit den in Abschnitt V vorgesehenen Abweichungen.
 (BGBl. Nr. 342/1978, Art. I Z 2)
 
+## § 3
+<!-- {"label":"§ 3","id":"NOR12099209","since":"1993-01-01","amended_by":"BGBl. Nr. 833/1992"} -->
+
+Abschnitt II
+Allgemeine Bestimmungen
+Beschäftigungsverbote für werdende Mütter
+§ 3. (1) Werdende Mütter dürfen in den letzten acht Wochen vor der voraussichtlichen Entbindung (Achtwochenfrist) nicht beschäftigt werden.
+(2) Die Achtwochenfrist (Abs. 1) ist auf Grund eines ärztlichen Zeugnisses zu berechnen. Erfolgt die Entbindung früher oder später als im Zeugnis angegeben, so verkürzt oder verlängert sich diese Frist entsprechend.
+(3) Über die Achtwochenfrist (Abs. 1) hinaus darf eine werdende Mutter auch dann nicht beschäftigt werden, wenn nach einem von ihr vorgelegten Zeugnis eines Arbeitsinspektionsarztes oder eines Amtsarztes Leben oder Gesundheit von Mutter oder Kind bei Fortdauer der Beschäftigung gefährdet wäre.
+(4) Werdende Mütter haben, sobald ihnen ihre Schwangerschaft bekannt ist, dem Dienstgeber hievon unter Bekanntgabe des voraussichtlichen Geburtstermines Mitteilung zu machen. Darüber hinaus sind sie verpflichtet, innerhalb der vierten Woche vor dem Beginn der Achtwochenfrist (Abs. 1) den Dienstgeber auf deren Beginn aufmerksam zu machen. Auf Verlangen des Dienstgebers haben werdende Mütter eine ärztliche Bescheinigung über das Bestehen der Schwangerschaft und den voraussichtlichen Zeitpunkt ihrer Entbindung vorzulegen. Bei einem vorzeitigen Ende der Schwangerschaft ist der Dienstgeber zu verständigen.
+(5) Allfällige Kosten für einen weiteren Nachweis der Schwangerschaft und des voraussichtlichen Zeitpunktes der Entbindung, der vom Dienstgeber verlangt wird, hat der Dienstgeber zu tragen.
+(6) Der Dienstgeber ist verpflichtet, unverzüglich nach Kenntnis von der Schwangerschaft einer Dienstnehmerin (Heimarbeiterin) oder, wenn er eine ärztliche Bescheinigung darüber verlangt hat (Abs. 4), unverzüglich nach Vorlage dieser Bescheinigung dem zuständigen Arbeitsinspektorat schriftlich Mitteilung zu machen. Hiebei sind Name, Alter, Tätigkeit und der Arbeitsplatz der werdenden Mutter sowie der voraussichtliche Geburtstermin anzugeben. Ist der Betrieb vom Wirkungsbereich der Arbeitsinspektion ausgenommen, so hat der Dienstgeber die Mitteilung über die Schwangerschaft einer Dienstnehmerin an die gemäß § 35 Abs. 1 berufene Behörde zu richten. Eine Abschrift der Meldung an die Arbeitsinspektion oder die sonst zuständige Behörde ist der Dienstnehmerin (Heimarbeiterin) vom Dienstgeber zu übergeben. Ist in einem Betrieb eine eigene betriebsärztliche Betreuung eingerichtet, so hat der Dienstgeber auch den Leiter der betriebsärztlichen Betreuung über die Schwangerschaft einer Dienstnehmerin zu informieren.
+(7) Dienstgeber gemäß § 3 Abs. 2 des Arbeitskräfteüberlassungsgesetzes, BGBl. Nr. 196/1988, in der jeweils geltenden Fassung, sind darüber hinaus verpflichtet, dem zuständigen Arbeitsinspektorat den Wechsel des Beschäftigers einer schwangeren Dienstnehmerin oder die Tatsache des häufigen, kurzfristigen Wechsels anzuzeigen.
+
+## § 4
+<!-- {"label":"§ 4","id":"NOR12099210","since":"1993-01-01","amended_by":"BGBl. Nr. 833/1992"} -->
+
+§ 4. (1) Werdende Mütter dürfen nicht mit schweren körperlichen Arbeiten und nicht mit Arbeiten beschäftigt werden, die nach der Art des Arbeitsvorganges oder der verwendeten Arbeitsstoffe oder -geräte für ihren Organismus während der Schwangerschaft oder für das werdende Kind schädlich sind.
+(2) Als Arbeiten im Sinne des Abs. 1 sind insbesondere anzusehen:
+- 1. Arbeiten, bei denen regelmäßig Lasten von mehr als 5 kg Gewicht oder gelegentlich Lasten von mehr als 10 kg Gewicht ohne mechanische Hilfsmittel von Hand gehoben oder regelmäßig Lasten von mehr als 8 kg Gewicht oder gelegentlich Lasten von mehr als 15 kg Gewicht ohne mechanische Hilfsmittel von Hand bewegt oder befördert werden; wenn größere Lasten mit mechanischen Hilfsmitteln gehoben, bewegt oder befördert werden, darf die körperliche Beanspruchung nicht größer sein als bei vorstehend angeführten Arbeiten;
+- 2. Arbeiten, die von werdenden Müttern überwiegend im Stehen verrichtet werden müssen, sowie Arbeiten, die diesen in ihrer statischen Belastung gleichkommen, es sei denn, daß Sitzgelegenheiten zum kurzen Ausruhen benützt werden können; nach Ablauf der 20. Schwangerschaftswoche alle derartigen Arbeiten, sofern sie länger als vier Stunden verrichtet werden, auch dann, wenn Sitzgelegenheiten zum kurzen Ausruhen benützt werden können;
+- 3. Arbeiten, bei denen die Gefahr einer Berufserkrankung im Sinne der einschlägigen Vorschriften des Allgemeinen Sozialversicherungsgesetzes, BGBl. Nr. 189/1955, zuletzt geändert durch BGBl. Nr. 704/1976, gegeben ist;
+- 4. Arbeiten, bei denen werdende Mütter Einwirkungen von gesundheitsgefährdenden Stoffen, gleich ob in festem, flüssigem, staub-, gas- oder dampfförmigem Zustand, gesundheitsgefährdenden Strahlen oder schädlichen Einwirkungen von Hitze, Kälte oder Nässe ausgesetzt sind, bei denen eine Schädigung nicht ausgeschlossen werden kann;
+- 5. die Bedienung von Geräten und Maschinen aller Art, sofern damit eine hohe Fußbeanspruchung verbunden ist;
+- 6. die Bedienung von Geräten und Maschinen mit Fußantrieb, sofern damit eine hohe Fußbeanspruchung verbunden ist;
+- 7. die Beschäftigung auf Beförderungsmitteln;
+- 8. das Schälen von Holz mit Handmessern;
+- 9. Akkordarbeiten, akkordähnliche Arbeiten, Fließarbeiten mit vorgeschriebenem Arbeitstempo, leistungsbezogene Prämienarbeiten und sonstige Arbeiten, bei denen durch gesteigertes Arbeitstempo ein höheres Entgelt erzielt werden kann, wie beispielsweise Arbeiten, für die Entgelt gebührt, das auf Arbeits(Persönlichkeits)bewertungsverfahren, statistischen Verfahren, Datenerfassungsverfahren, Kleinstzeitverfahren oder ähnlichen Entgeltfindungsmethoden beruht, wenn die damit verbundene durchschnittliche Arbeitsleistung die Kräfte der werdenden Mutter übersteigt. Nach Ablauf der 20. Schwangerschaftswoche sind Akkordarbeiten, akkordähnliche Arbeiten, leistungsbezogene Prämienarbeiten sowie Fließarbeiten mit vorgeschriebenem Arbeitstempo jedenfalls untersagt; Arbeiten, für die Entgelt gebührt, das auf Arbeits(Persönlichkeits)bewertungsverfahren, statistischen Verfahren, Datenerfassungsverfahren, Kleinstzeitverfahren oder ähnlichen Entgeltfindungsmethoden beruht, können im Einzelfall vom zuständigen Arbeitsinspektorat untersagt werden;
+- 10. Arbeiten, die von werdenden Müttern ständig im Sitzen verrichtet werden müssen, es sei denn, daß ihnen Gelegenheit zu kurzen Unterbrechungen ihrer Arbeit gegeben wird.
+(3) Werdende Mütter dürfen nicht mit Arbeiten beschäftigt werden, bei denen sie mit Rücksicht auf ihre Schwangerschaft besonderen Unfallsgefahren ausgesetzt sind.
+(4) Im Zweifelsfall entscheidet das Arbeitsinspektorat, ob eine Arbeit unter ein Verbot gemäß den Abs. 1 bis 3 fällt.
+(5) Werdende Mütter dürfen mit Arbeiten,
+- 1. bei denen sie sich häufig übermäßig strecken oder beugen oder bei denen sie häufig hocken oder sich gebückt halten müssen, sowie
+- 2. bei denen der Körper übermäßigen Erschütterungen oder
+- 3. bei denen die Dienstnehmerin sie besonders belästigenden Gerüchen oder besonderen psychischen Belastungen ausgesetzt ist,
+nicht beschäftigt werden, wenn das Arbeitsinspektorat auf Antrag der Dienstnehmerin oder von Amts wegen entscheidet, daß diese Arbeiten für den Organismus der werdenden Mutter oder für das werdende Kind schädlich sind und im Fall der Z 3 dies auch von einem Gutachten eines Arbeitsinspektions- oder Amtsarztes bestätigt wird.
+(6) Werdende Mütter, die selbst nicht rauchen, dürfen, soweit es die Art des Betriebes gestattet, nicht an Arbeitsplätzen beschäftigt werden, bei denen sie der Einwirkung von Tabakrauch ausgesetzt werden. Wenn eine räumliche Trennung nicht möglich ist, hat der Dienstgeber durch geeignete Maßnahmen dafür Sorge zu tragen, daß andere Dienstnehmer, die im selben Raum wie die werdende Mutter beschäftigt sind, diese nicht der Einwirkung von Tabakrauch aussetzen.
+
+## § 5
+<!-- {"label":"§ 5","id":"NOR12099211","since":"1993-01-01","amended_by":"BGBl. Nr. 833/1992"} -->
+
+Beschäftigungsverbote nach der Entbindung
+§ 5. (1) Dienstnehmerinnen dürfen bis zum Ablauf von acht Wochen nach ihrer Entbindung nicht beschäftigt werden. Bei Frühgeburten, Mehrlingsgeburten oder Kaiserschnittentbindungen beträgt diese Frist mindestens zwölf Wochen. Ist eine Verkürzung der Achtwochenfrist (§ 3 Abs. 1) vor der Entbindung eingetreten, so verlängert sich die Schutzfrist nach der Entbindung im Ausmaß dieser Verkürzung, höchstens jedoch auf 16 Wochen.
+(2) Dienstnehmerinnen dürfen nach ihrer Entbindung über die in Abs. 1 festgelegten Fristen hinaus zu Arbeiten nicht zugelassen werden, solange sie arbeitsunfähig sind. Die Dienstnehmerinnen sind verpflichtet, ihre Arbeitsunfähigkeit ohne Verzug dem Dienstgeber anzuzeigen und auf Verlangen des Dienstgebers eine ärztliche Bestätigung über die voraussichtliche Dauer der Arbeitsunfähigkeit vorzulegen. Kommt eine Dienstnehmerin diesen Verpflichtungen nicht nach, so verliert sie für die Dauer der Säumnis den Anspruch auf das Entgelt.
+(3) Dienstnehmerinnen dürfen bis zum Ablauf von zwölf Wochen nach ihrer Entbindung nicht mit den im § 4 Abs. 2 Z 1, 2, 3, 4, 8 und 9 genannten Arbeiten beschäftigt werden.
+(4) Über die Bestimmungen der Abs. 1 bis 3 hinaus kann das Arbeitsinspektorat für Dienstnehmerinnen, die nach dem Zeugnis eines Arbeitsinspektionsarztes oder eines Amtsarztes in den ersten Monaten nach ihrer Entbindung nicht voll leistungsfähig sind, dem Dienstgeber die Maßnahmen auftragen, die zum Schutz der Gesundheit der Dienstnehmerin notwendig sind.
+(5) Wird dem Auftrag nach Abs. 4 nicht entsprochen, so hat das Arbeitsinspektorat bei der zuständigen Verwaltungsbehörde (§ 36) die Erlassung der erforderlichen Verfügung zu beantragen. § 7 Abs. 3 des Arbeitsinspektionsgesetzes 1974, BGBl. Nr. 143, sowie § 9 Abs. 3 des Bundesgesetzes über die Verkehrs-Arbeitsinspektion, BGBl. Nr. 100/1988, bleiben unberührt.
+
 ## § 6
 <!-- {"label":"§ 6","id":"NOR12099212","since":"1984-07-01","amended_by":"BGBl. Nr. 213/1984"} -->
 
@@ -57,6 +105,12 @@ language_status: "official"
 (4) Die Dienstnehmerin hat in der auf die Sonntagsarbeit folgenden Kalenderwoche Anspruch auf eine ununterbrochene Ruhezeit von mindestens 36 Stunden (Wochenruhe), in der auf die Feiertagsarbeit folgenden Woche Anspruch auf eine ununterbrochene Ruhezeit von mindestens 24 Stunden im Anschluß an eine Nachtruhe. Die Ruhezeit hat einen ganzen Wochentag einzuschließen. Während dieser Ruhezeit darf die Dienstnehmerin nicht beschäftigt werden.
 (5) Die Ausnahmen der Abs. 2 und 3 gelten nur, soweit Sonn- und Feiertagsarbeit für Dienstnehmerinnen nicht auf Grund anderer Vorschriften verboten ist.
 
+## § 8
+<!-- {"label":"§ 8","id":"NOR12099214","since":"1993-01-01","amended_by":"BGBl. Nr. 833/1992"} -->
+
+**Verbot der Leistung von Überstunden**
+§ 8. Werdende und stillende Mütter dürfen über die gesetzlich oder in einem Kollektivvertrag festgesetzte tägliche Normalarbeitszeit hinaus nicht beschäftigt werden. Keinesfalls darf die tägliche Arbeitszeit neun Stunden, die wöchentliche Arbeitszeit 40 Stunden übersteigen.
+
 ## § 9
 <!-- {"label":"§ 9","id":"NOR12099215","since":"1979-06-01"} -->
 
@@ -67,10 +121,72 @@ Stillzeit
 § 5 Abs. 5 ist sinngemäß anzuwenden.
 (4) Auf Antrag des Arbeitsinspektorates kann die zuständige Verwaltungsbehörde (§ 36) die Einrichtung von Stillräumen vorschreiben.
 
+## § 10
+<!-- {"label":"§ 10","id":"NOR12099216","since":"1993-01-01","amended_by":"BGBl. Nr. 833/1992"} -->
+
+Kündigungs- und Entlassungsschutz
+§ 10. (1) Dienstnehmerinnen kann während der Schwangerschaft und bis zum Ablauf von vier Monaten nach der Entbindung rechtswirksam nicht gekündigt werden, es sei denn, daß dem Dienstgeber die Schwangerschaft beziehungsweise Entbindung nicht bekannt ist.
+(2) Eine Kündigung ist auch rechtsunwirksam, wenn die Schwangerschaft beziehungsweise Entbindung dem Dienstgeber binnen fünf Arbeitstagen nach Ausspruch der Kündigung, bei schriftlicher Kündigung binnen fünf Arbeitstagen nach deren Zustellung, bekanntgegeben wird. Die schriftliche Bekanntgabe der Schwangerschaft beziehungsweise Entbindung ist rechtzeitig, wenn sie innerhalb der Fünftagefrist zur Post gegeben wird. Wendet die Dienstnehmerin die Schwangerschaft beziehungsweise Entbindung innerhalb der Fünftagefrist ein, so hat sie gleichzeitig durch eine Bestätigung des Arztes die Schwangerschaft oder die Vermutung der Schwangerschaft nachzuweisen oder die Geburtsurkunde des Kindes vorzuweisen. Kann die Dienstnehmerin aus Gründen, die nicht von ihr zu vertreten sind, dem Dienstgeber die Schwangerschaft beziehungsweise Entbindung nicht innerhalb der Fünftagefrist bekanntgeben, so ist die Bekanntgabe rechtzeitig, wenn sie unmittelbar nach Wegfall des Hinderungsgrundes nachgeholt wird.
+(3) Abweichend von den Abs. 1 und 2 kann eine Kündigung rechtswirksam ausgesprochen werden, wenn vorher die Zustimmung des Gerichts eingeholt wurde. Der Dienstgeber hat gleichzeitig mit der Einbringung der Klage dem Betriebsrat hierüber Mitteilung zu machen. Die Zustimmung zur Kündigung ist nur dann zu erteilen, wenn der Dienstgeber das Dienstverhältnis wegen einer Einschränkung oder Stillegung des Betriebes oder der Stillegung einzelner Betriebsabteilungen nicht ohne Schaden für den Betrieb weiter aufrechterhalten kann oder wenn sich die Dienstnehmerin in der Tagsatzung zur mündlichen Streitverhandlung nach Rechtsbelehrung der Parteien durch den Vorsitzenden über den Kündigungsschutz nach diesem Bundesgesetz mit der Kündigung einverstanden erklärt. Nach Stillegung des Betriebes ist eine Zustimmung des Gerichts zur Kündigung nicht erforderlich.
+(4) Bei Inanspruchnahme eines Karenzurlaubes im zweiten Lebensjahr des Kindes oder bei Teilzeitbeschäftigung im zweiten, dritten und vierten Lebensjahr des Kindes kann das Gericht die Zustimmung zur Kündigung, wenn die Klage auf Zustimmung zur Kündigung nach Ablauf des ersten Lebensjahres des Kindes gestellt wurde, auch dann erteilen, wenn der Dienstgeber den Nachweis erbringt, daß die Kündigung durch Umstände, die in der Person der Dienstnehmerin gelegen sind und die betrieblichen Interessen nachteilig berühren oder durch betriebliche Erfordernisse, die einer Weiterbeschäftigung der Dienstnehmerin entgegenstehen, begründet ist und die Aufrechterhaltung des Dienstverhältnisses dem Dienstgeber unzumutbar ist. Nimmt bei Verhinderung des in Karenzurlaub oder Teilzeitbeschäftigung befindlichen Vaters die Dienstnehmerin Karenzurlaub oder vereinbarte Teilzeitbeschäftigung in Anspruch, endet der Kündigungs- und Entlassungsschutz vier Wochen nach Ende dieses Karenzurlaubes oder dieser Teilzeitbeschäftigung.
+(5) Wurde einer Dienstnehmerin wegen Stillegung des Betriebes gekündigt (Abs. 3) und nimmt dieser Betrieb bis zum Ablauf von vier Monaten nach der Entbindung der Dienstnehmerin seine Tätigkeit wieder auf, so ist die seinerzeitige Kündigung als rechtsunwirksam anzusehen, wenn die Dienstnehmerin dies beim Dienstgeber beantragt. Ein solcher Antrag muß innerhalb von zwei Monaten nach Wiederaufnahme der Tätigkeit des Betriebes gestellt werden. Mit der Antragstellung hat sich die Dienstnehmerin beim Dienstgeber zur Wiederaufnahme der Arbeit zu melden. Besteht zur Zeit der Antragstellung für die Dienstnehmerin ein Beschäftigungsverbot nach diesem Bundesgesetz (§ 3 Abs. 1 bis 3 und § 5 Abs. 1 und 2) oder nimmt die Dienstnehmerin einen Karenzurlaub (§ 15) in Anspruch, so hat sie dies dem Dienstgeber bei der Antragstellung mitzuteilen und nach Wegfall des Beschäftigungsverbotes beziehungsweise nach Beendigung des Karenzurlaubes die Arbeit aufzunehmen.
+(6) Eine entgegen den Abs. 1 bis 4 ausgesprochene Kündigung ist rechtsunwirksam.
+(7) Eine einvernehmliche Auflösung des Dienstverhältnisses ist nur dann rechtswirksam, wenn sie schriftlich vereinbart wurde. Bei minderjährigen Dienstnehmerinnen muß dieser Vereinbarung überdies eine Bescheinigung eines Gerichts (§ 92 ASGG) oder einer gesetzlichen Interessenvertretung der Dienstnehmer beigeschlossen sein, aus der hervorgeht, daß die Dienstnehmerin über den Kündigungsschutz nach diesem Bundesgesetz belehrt wurde.
+
+## § 10a
+<!-- {"label":"§ 10a","id":"NOR12099217","since":"1993-01-01","amended_by":"BGBl. Nr. 833/1992"} -->
+
+**Befristete Dienstverhältnisse**
+§ 10a. (1) Der Ablauf eines auf bestimmte Zeit abgeschlossenen Dienstverhältnisses wird von der Meldung der Schwangerschaft bis zu dem Beginn des Beschäftigungsverbots nach § 3 Abs. 1 oder dem Beginn eines auf Dauer ausgesprochenen Beschäftigungsverbots nach § 3 Abs. 3 gehemmt, es sei denn, daß die Befristung aus sachlich gerechtfertigten Gründen erfolgt oder gesetzlich vorgesehen ist.
+(2) Eine sachliche Rechtfertigung der Befristung liegt vor, wenn diese im Interesse der Dienstnehmerin liegt, oder wenn das Dienstverhältnis für die Dauer der Vertretung an der Arbeitsleistung verhinderter Dienstnehmer, zu Ausbildungszwecken, für die Zeit der Saison oder zur Erprobung abgeschlossen wurde, wenn aufgrund der in der vorgesehenen Verwendung erforderlichen Qualifikation eine längere Erprobung als die gesetzliche oder kollektivvertragliche Probezeit notwendig ist.
+(3) Wird der Ablauf des Arbeitsverhältnisses gemäß Abs. 1 gehemmt, so besteht bei einem Beschäftigungsverbot gemäß den §§ 4 oder 6 Anspruch auf Wochengeld gemäß den Bestimmungen des ASVG.
+
+## § 11
+<!-- {"label":"§ 11","id":"NOR12099218","since":"1993-01-01","amended_by":"BGBl. Nr. 833/1992"} -->
+
+§ 11. Der Ablauf der Beschäftigungsbewilligung, der Arbeitserlaubnis oder des Befreiungsscheines (§§ 4, 14a und 15 des Ausländerbeschäftigungsgesetzes, BGBl. Nr. 218/1975, in der jeweils geltenden Fassung) einer Ausländerin wird im Falle der Schwangerschaft und der Entbindung bis zu dem Zeitpunkt gehemmt, in dem ihr Dienstverhältnis nach den §§ 10 Abs. 1, 3 und 4, 10a Abs. 1, 15 Abs. 4, 15a Abs. 1 Z 4, 15b Abs. 5 und § 15c Abs. 10 und den dafür sonst geltenden gesetzlichen oder vertraglichen Bestimmungen rechtsgültig beendet werden kann.
+
+## § 12
+<!-- {"label":"§ 12","id":"NOR12099219","since":"1993-01-01","amended_by":"BGBl. Nr. 833/1992"} -->
+
+§12. (1) Dienstnehmerinnen können während der Schwangerschaft und bis zum Ablauf von vier Monaten nach der Entbindung rechtswirksam nur nach vorheriger Zustimmung des Gerichts entlassen werden.
+(2) Das Gericht darf die Zustimmung zur Entlassung nur erteilen, wenn die Dienstnehmerin
+- 1. die ihr auf Grund des Arbeitsverhältnisses obliegenden Pflichten schuldhaft gröblich verletzt, insbesondere wenn sie ohne einen rechtmäßigen Hinderungsgrund während einer den Umständen nach erheblichen Zeit die Arbeitsleistung unterläßt;
+- 2. im Dienst untreu ist oder sich in ihrer Tätigkeit ohne Wissen des Dienstgebers von dritten Personen unberechtigt Vorteile zuwenden läßt;
+- 3. ein Geschäfts- oder Betriebsgeheimnis verrät oder ohne Einwilligung des Dienstgebers ein der Verwendung im Betrieb (Haushalt) abträgliches Nebengeschäft betreibt;
+- 4. sich Tätlichkeiten oder erhebliche Ehrverletzungen gegen den Dienstgeber, dessen im Betrieb (Haushalt) tätige oder anwesende Familienangehörige oder Dienstnehmer des Betriebes (Haushalts) zuschulden kommen läßt;
+- 5. sich einer gerichtlich strafbaren Handlung, die nur vorsätzlich begangen werden kann und mit einer mehr als einjährigen Freiheitsstrafe bedroht ist, oder einer mit Bereicherungsvorsatz begangenen gerichtlich strafbaren Handlung schuldig macht.
+(3) In den Fällen des Abs.2 Z1 und 4 ist der durch die Schwangerschaft bzw. durch die Entbindung der Dienstnehmerin bedingte außerordentliche Gemütszustand zu berücksichtigen.
+(4) In den Fällen des Abs.2 Z4 und 5 kann die Entlassung der Dienstnehmerin gegen nachträgliche Einholung der Zustimmung des Gerichts ausgesprochen werden. Weist das Gericht die Klage auf Zustimmung zur Entlassung ab, so ist die Entlassung rechtsunwirksam.
+
 ## § 13
 <!-- {"label":"§ 13","id":"NOR12099220","since":"1990-07-01","amended_by":"BGBl. Nr. 408/1990"} -->
 
 § 13. Im Verfahren nach § 10 Abs. 3 und 4 ist die Dienstnehmerin Partei.
+
+## § 14
+<!-- {"label":"§ 14","id":"NOR12099221","since":"1993-01-01","amended_by":"BGBl. Nr. 833/1992"} -->
+
+Weiterzahlung des Arbeitsentgelts
+§ 14. (1) Macht die Anwendung des § 4, des § 5 Abs. 3 bis 5 oder des § 6, soweit § 10a Abs. 3 nicht anderes bestimmt, eine Änderung der Beschäftigung im Betrieb erforderlich, so hat die Dienstnehmerin Anspruch auf das Entgelt, das dem Durchschnittsverdienst gleichkommt, den sie während der letzten 13 Wochen des Dienstverhältnisses vor dieser Änderung bezogen hat. Fallen in diesen Zeitraum Zeiten, während derer die Dienstnehmerin infolge Erkrankung oder Kurzarbeit nicht das volle Entgelt bezogen hat, so verlängert sich der Zeitraum von dreizehn Wochen um diese Zeiten; diese Zeiten bleiben bei der Berechnung des Durchschnittsverdienstes außer Betracht. Die vorstehende Regelung gilt auch, wenn sich durch die Änderung der Beschäftigung der Dienstnehmerin eine Verkürzung der Arbeitszeit ergibt, mit der Maßgabe, daß der Berechnung des Entgelts die Arbeitszeit zugrunde zu legen ist, die für die Dienstnehmerin ohne Änderung der Beschäftigung gelten würde. Bei Saisonarbeit in einer im § 4 Abs. 2 Z 9 bezeichneten Art ist der Durchschnittsverdienst der letzten dreizehn Wochen nur für die Zeit weiterzugewähren, während der solche Arbeiten im Betrieb verrichtet werden; für die übrige Zeit ist das Entgelt weiterzugewähren, das die Dienstnehmerin ohne Vorliegen der Schwangerschaft erhalten hätte.
+(2) Dienstnehmerinnen, die gemäß § 3 Abs. 3 nicht beschäftigt werden dürfen, und Dienstnehmerinnen, für die auf Grund des § 4, des § 5 Abs. 3 bis 5 oder des § 6 keine Beschäftigungsmöglichkeit im Betrieb besteht, haben Anspruch auf ein Entgelt, für dessen Berechnung Abs. 1 sinngemäß anzuwenden ist.
+(3) Der Anspruch nach Abs. 1 und 2 besteht nicht für Zeiten, während derer Wochengeld oder Krankengeld nach dem Allgemeinen Sozialversicherungsgesetz bezogen werden kann; ein Anspruch auf einen Zuschuß des Dienstgebers zum Krankengeld wird hiedurch nicht berührt.
+(4) Die Dienstnehmerin behält den Anspruch auf sonstige, insbesondere einmalige Bezüge im Sinne des § 67 Abs. 1 des Einkommensteuergesetzes 1988, BGBl. Nr. 400, in den Kalenderjahren, in die Zeiten des Bezuges von Wochengeld nach dem Allgemeinen Sozialversicherungsgesetz fallen, in dem Ausmaß, das dem Teil des Kalenderjahres entspricht, in den keine derartigen Zeiten fallen.
+
+## § 15
+<!-- {"label":"§ 15","id":"NOR12099222","since":"1993-01-01","amended_by":"BGBl. Nr. 833/1992"} -->
+
+Karenzurlaub
+§ 15. (1) Dienstnehmerinnen ist auf ihr Verlangen im Anschluß an die Frist des § 5 Abs. 1 und 2 ein Urlaub gegen Entfall des Arbeitsentgelts (Karenzurlaub) bis zum Ablauf des zweiten Lebensjahres des Kindes zu gewähren. Das gleiche gilt, wenn anschließend an die Frist nach § 5 Abs. 1 und 2 ein Gebührenurlaub verbraucht wurde oder die Dienstnehmerin durch Krankheit oder Unglücksfall an der Dienstleistung verhindert war.
+(1a) Die Dienstnehmerin kann neben ihrem karenzierten Dienstverhältnis eine geringfügige Beschäftigung im Sinne des § 5 Abs. 2 lit. a bis c des Allgemeinen Sozialversicherungsgesetzes, BGBl. Nr. 189/1955 (ASVG), ausüben. Eine Verletzung der Arbeitspflicht bei dieser geringfügigen Beschäftigung hat keine Auswirkungen auf das karenzierte Dienstverhältnis. Der Zeitpunkt der Arbeitsleistung im Rahmen der geringfügigen Beschäftigung ist zwischen Dienstnehmerin und Dienstgeber vor jedem Arbeitseinsatz zu vereinbaren.
+(2) Die Dienstnehmerin behält den Anspruch auf sonstige, insbesondere einmalige Bezüge im Sinne des § 67 Abs. 1 des Einkommensteuergesetzes 1988 in den Kalenderjahren, in die Zeiten eines Karenzurlaubes nach Abs. 1 fallen, in dem Ausmaß, das dem Teil des Kalenderjahres entspricht, in den keine derartigen Zeiten fallen. Für die Dienstnehmerin günstigere Regelungen werden dadurch nicht berührt. Soweit nichts anderes vereinbart ist, bleibt die Zeit des Karenzurlaubes bei Rechtsansprüchen der Dienstnehmerin, die sich nach der Dauer der Dienstzeit richten, außer Betracht. Der erste Karenzurlaub im Dienstverhältnis wird für die Bemessung der Kündigungsfrist, die Dauer der Entgeltfortzahlung im Krankheitsfall (Unglücksfall) und das Urlaubsausmaß jedoch bis zum Höchstausmaß von zehn Monaten angerechnet.
+(3) Fallen in das jeweilige Dienstjahr Zeiten eines Karenzurlaubes im Sinne des Abs. 1, so gebührt ein Urlaub, soweit dieser noch nicht verbraucht worden ist, in dem Ausmaß, das dem um die Dauer des Karenzurlaubes verkürzten Dienstjahr entspricht. Ergeben sich bei der Berechnung des Urlaubsausmaßes Teile von Werktagen, so sind diese auf ganze Werktage aufzurunden.
+(4) Wird Karenzurlaub nach Abs. 1 gewährt, so erstreckt sich der Kündigungs- und Entlassungsschutz nach den §§ 10 und 12 bis zum Ablauf von vier Wochen nach Beendigung des Karenzurlaubes.
+(5) Nimmt die Dienstnehmerin keinen Karenzurlaub in Anspruch, so ist der Dienstgeber verpflichtet, der Dienstnehmerin auf ihr Verlangen eine Bestätigung darüber auszustellen.
+(6) Die §§ 10, 12 Abs. 1, 13, 16 sowie die Abs. 1 bis 5 sind auf Dienstnehmerinnen, die
+- 1. allein oder mit ihrem Ehegatten ein Kind, welches das zweite Lebensjahr noch nicht vollendet hat, an Kindes Statt angenommen haben (Adoptivmütter);
+- 2. in der Absicht, ein Kind an Kindes Statt anzunehmen, dieses in unentgeltliche Pflege genommen haben, mit dem Kind im selben Haushalt leben und es überwiegend selbst pflegen (Pflegemütter),
+nach Maßgabe der folgenden Bestimmungen sinngemäß anzuwenden, wenn sie einen Karenzurlaub im Sinne des § 15 Abs. 1 in Anspruch nehmen wollen. An Stelle der Bekanntgabe der Schwangerschaft (§ 10 Abs. 2) tritt die Mitteilung von der Annahme an Kindes Statt oder von der behördlichen Verständigung über die Zusage der Übergabe und der Erklärung, ein Kind in Pflege übernehmen zu wollen; in beiden Fällen muß mit der Mitteilung das Verlangen auf Gewährung eines Karenzurlaubes verbunden sein. Anstelle des in § 15 Abs. 1 Satz 1 festgelegten Zeitpunktes ist Adoptivmüttern der Karenzurlaub ab dem Tag der Annahme an Kindes Statt, Pflegemüttern ab dem Tag der Übernahme in Pflege bis zum Ablauf des zweiten Lebensjahres des Kindes zu gewähren.
 
 ## § 15a
 <!-- {"label":"§ 15a","id":"NOR12099223","since":"1990-07-01","amended_by":"BGBl. Nr. 408/1990"} -->
@@ -99,6 +215,43 @@ Karenzurlaub bei Verhinderung des Vaters
 (5) Hat die Dienstnehmerin auf Karenzurlaub zugunsten des Vaters verzichtet oder keine Teilzeitbeschäftigung vereinbart, so beginnt der Kündigungs- und Entlassungsschutz gemäß den §§ 10 und 12 bei Inanspruchnahme eines Karenzurlaubes oder einer vereinbarten Teilzeitbeschäftigung wegen Verhinderung des Vaters mit der Meldung und endet vier Wochen nach Beendigung des Karenzurlaubes oder der Teilzeitbeschäftigung.
 (6) Im übrigen sind die §§ 11 und 15 Abs. 2, 3 und 6 anzuwenden.
 
+## § 15c
+<!-- {"label":"§ 15c","id":"NOR12099225","since":"1993-01-01","amended_by":"BGBl. Nr. 833/1992"} -->
+
+Teilzeitbeschäftigung
+§ 15c. (1) Teilzeitbeschäftigung, ihr Beginn, ihre Dauer, ihr Ausmaß und ihre Lage sind zwischen Dienstgeber und Dienstnehmerin zu vereinbaren. In Betrieben, in denen ein für die Dienstnehmerin zuständiger Betriebsrat errichtet ist, ist dieser auf Verlangen der Dienstnehmerin den Verhandlungen beizuziehen.
+(2) Die Dienstnehmerin kann die Herabsetzung ihrer Arbeitszeit um mindestens zwei Fünftel ihrer gesetzlichen oder in einem Kollektivvertrag festgesetzten wöchentlichen Normalarbeitszeit oder der vereinbarten wöchentlichen Arbeitszeit bis zum Ende des vierten Lebensjahres des Kindes in Anspruch nehmen, wenn im ersten und zweiten Lebensjahr des Kindes kein Karenzurlaub in Anspruch genommen wird. Nimmt gleichzeitig auch der Vater eine Teilzeitbeschäftigung im Anschluß an die Frist gemäß § 5 Abs. 1 in Anspruch, besteht Anspruch auf Teilzeitbeschäftigung nur bis zum Ablauf des zweiten Lebensjahres des Kindes.
+(3) Wird nur im ersten Lebensjahr des Kindes ein Karenzurlaub nach diesem Bundesgesetz, dem EKUG oder gleichartigen österreichischen Rechtsvorschriften in Anspruch genommen, hat die Dienstnehmerin Anspruch auf Teilzeitbeschäftigung
+- 1. bis zum Ablauf des zweiten Lebensjahres des Kindes, wenn gleichzeitig auch der Vater eine Teilzeitbeschäftigung in Anspruch nimmt;
+- 2. bis zum Ablauf des dritten Lebensjahres des Kindes, wenn entweder nur die Dienstnehmerin oder beide Eltern abwechselnd eine Teilzeitbeschäftigung in Anspruch nehmen.
+(4) Die Teilzeitbeschäftigung kann nur einmal zwischen den Eltern geteilt werden. Sie muß mindestens drei Monate dauern und beginnt entweder
+- 1. im Anschluß an die Frist gemäß § 5 Abs. 1 und 2 oder
+- 2. einen daran anschließenden Gebührenurlaub oder eine Dienstverhinderung wegen Krankheit (Unglücksfall) oder
+- 3. im Anschluß an einen Karenzurlaub im ersten Lebensjahr des Kindes nach diesem Bundesgesetz, dem EKUG oder anderen österreichischen Rechtsvorschriften oder
+- 4. im Anschluß an eine Teilzeitbeschäftigung des Vaters.
+(5) Erfolgt die Annahme an Kindes Statt oder die Übernahme in unentgeltliche Pflege (§ 15 Abs. 6) im ersten, zweiten, dritten oder vierten Lebensjahr des Kindes, kann die Dienstnehmerin
+- 1. eine Teilzeitbeschäftigung bis zum Ablauf des vierten Lebensjahres in Anspruch nehmen, wenn von ihr oder dem Vater im ersten und zweiten Lebensjahr des Kindes kein Karenzurlaub in Anspruch genommen wird, oder
+- 2. eine Teilzeitbeschäftigung bis zum Ablauf des dritten Lebensjahres des Kindes in Anspruch nehmen, wenn im zweiten Lebensjahr des Kindes von ihr oder dem Vater weder Karenzurlaub noch von beiden gleichzeitig Teilzeitbeschäftigung in Anspruch genommen wird oder
+- 3. eine Teilzeitbeschäftigung gleichzeitig mit dem Vater bis zum Ablauf des zweiten Lebensjahres des Kindes
+in Anspruch nehmen.
+(6) Die Dienstnehmerin hat ihrem Dienstgeber die Absicht, Teilzeitbeschäftigung in Anspruch zu nehmen und deren Dauer, Ausmaß und Lage
+- 1. bei Inanspruchnahme durch die Dienstnehmerin im zweiten oder dritten Lebensjahr des Kindes spätestens bis zum Ende der Frist nach § 5 Abs. 1,
+- 2. bei Inanspruchnahme im ersten Lebensjahr des Kindes, bei Teilung der Teilzeitbeschäftigung mit dem Vater und bei gleichzeitiger Inanspruchnahme der Teilzeitbeschäftigung beider Elternteile spätestens vier Wochen nach der Entbindung,
+- 3. bei Annahme an Kindes Statt oder Übernahme in unentgeltliche Pflege (§ 15 Abs. 6) unverzüglich
+bekanntzugeben und dem Dienstgeber nachzuweisen, daß der Vater keinen Karenzurlaub in Anspruch nimmt.
+Lehnt der Dienstgeber die begehrte Teilzeitbeschäftigung innerhalb von zwei Wochen nach der Meldung ab, so hat die Dienstnehmerin bis zum Ende der Schutzfrist, in den Fällen der Z 1 und 3 binnen weiteren zwei Wochen bekanntzugeben, ob sie anstelle der Teilzeitbeschäftigung einen Karenzurlaub während des zweiten Lebensjahres des Kindes in Anspruch nehmen will.
+(7) Kommt keine Einigung zustande, so kann die Dienstnehmerin den Dienstgeber auf Einwilligung in eine Teilzeitbeschäftigung einschließlich deren Beginn, Dauer, Lage und Ausmaß klagen. Das Gericht hat die Klage insoweit abzuweisen, als der Dienstgeber aus sachlichen Gründen die Einwilligung in die begehrte Teilzeitbeschäftigung verweigert hat. In solchen Rechtsstreitigkeiten steht keiner Partei ein Kostenersatzanspruch an die andere zu, ist gegen ein Urteil des Gerichtes erster Instanz eine Berufung nicht zulässig und sind - unabhängig vom Wert des Streitgegenstandes - Beschlüsse des Gerichtes erster Instanz nur aus den Gründen des § 517 ZPO sowie wegen Nichtzulassung einer Klagsänderung anfechtbar.
+(8) Der Dienstgeber ist verpflichtet, seiner Dienstnehmerin auf deren Verlangen eine Bestätigung über Beginn und Dauer der Teilzeitbeschäftigung oder die Nichtinanspruchnahme der Teilzeitbeschäftigung auszustellen. Die Dienstnehmerin hat diese Bestätigung mitzuunterfertigen.
+(9) Fallen in ein Kalenderjahr auch Zeiten einer Teilzeitbeschäftigung, gebühren der Dienstnehmerin sonstige, insbesondere einmalige Bezüge im Sinne des § 67 Abs. 1 EStG 1988 in dem der Vollzeit- und Teilzeitbeschäftigung entsprechenden Ausmaß im Kalenderjahr.
+(10) Der Kündigungs- und Entlassungsschutz gemäß den §§ 10 und 12 endet vier Wochen nach Beendigung der Teilzeitbeschäftigung. Dasselbe gilt während eines Rechtsstreites gemäß Abs. 7, wenn die Dienstnehmerin die Klage bei Gericht binnen vier Monaten nach der Geburt des Kindes eingebracht hat.
+
+## § 15d
+<!-- {"label":"§ 15d","id":"NOR12099226","since":"1993-01-01","amended_by":"BGBl. Nr. 833/1992"} -->
+
+Spätere Geltendmachung des Karenzurlaubes
+§ 15d. (1) Lehnt der Dienstgeber des Vaters eine Teilzeitbeschäftigung ab und nimmt der Vater keinen Karenzurlaub für diese Zeit in Anspruch, so kann die Dienstnehmerin für diese Zeit, längstens bis zum Ablauf des zweiten Lebensjahres des Kindes Karenzurlaub in Anspruch nehmen.
+(2) Die Dienstnehmerin hat Beginn und Dauer des Karenzurlaubes unverzüglich nach der Ablehnung der Teilzeitbeschäftigung durch den Dienstgeber des Vaters bekanntzugeben und die anspruchsbegründenden Umstände nachzuweisen.
+
 ## § 16
 <!-- {"label":"§ 16","id":"NOR12099227","since":"1987-01-01","amended_by":"BGBl. Nr. 563/1986"} -->
 
@@ -124,12 +277,94 @@ Sonderbestimmungen für Bedienstete in bestimmten Zweigen des
 - 4. gemäß Art. 14a Abs. 3 B-VG
 stehen, weiters für Dienstnehmerinnen in einem Dienstverhältnis zu einer Stiftung, einer Anstalt oder einem Fonds, auf das nach dem Vertragsbedienstetengesetz 1948, BGBl. Nr. 86, dessen § 1 Abs. 2 sinngemäß anzuwenden ist. (BGBl. Nr. 342/1978, Art. I Z 9)
 
+## § 19
+<!-- {"label":"§ 19","id":"NOR12099230","since":"1993-01-01","amended_by":"BGBl. Nr. 833/1992"} -->
+
+§ 19. (1) § 3 Abs. 6 ist mit der Maßgabe anzuwenden, daß die Meldung über die Schwangerschaft einer Dienstnehmerin in Dienststellen des Bundes, auf die das Bundesbediensteten-Schutzgesetz BGBl. Nr. 164/1977, anzuwenden ist, dem Arbeitsinspektorat zu übermitteln ist.
+(2) Das Arbeitsinspektorat hat dem Dienststellenleiter in den Angelegenheiten der §§ 4, 5 Abs. 4 und 9 Abs. 3 Empfehlungen zu erteilen. § 6 des Bundesbediensteten-Schutzgesetzes gilt sinngemäß.
+
 ## § 20
 <!-- {"label":"§ 20","id":"NOR12099231","since":"1990-07-01","amended_by":"BGBl. Nr. 408/1990"} -->
 
 § 20. (1) § 10 Abs. 3 bis 7 ist nicht anzuwenden.
 (2) Während der Dauer des in den §§ 10 und 15 geregelten Kündigungsschutzes und bis zum Ablauf von vier Monaten nach dem Aufhören dieses Schutzes kann ein Rechtsanspruch auf die Umwandlung eines kündbaren Dienstverhältnisses in ein unkündbares (definitives) Dienstverhältnis nicht erworben werden.
 (3) Die Definitivstellung nach Ablauf der im Abs. 2 genannten Frist wirkt auf den Zeitpunkt zurück, in dem sie ohne die Aufschiebung im Sinne des Abs. 2 erfolgt wäre.
+
+## § 21
+<!-- {"label":"§ 21","id":"NOR12099232","since":"1993-01-01","amended_by":"BGBl. Nr. 833/1992"} -->
+
+§ 21. Eine einvernehmliche Auflösung des Dienstverhältnisses während der Dauer des Kündigungsschutzes ist nur dann rechtswirksam, wenn sie schriftlich vereinbart wurde. Bei Minderjährigen muß dieser Vereinbarung eine Bescheinigung eines Gerichtes (§ 92 ASGG), der Personalvertretung oder des Betriebsrates beigeschlossen sein, aus der hervorgeht, daß die Dienstnehmerin über den Kündigungsschutz nach diesem Bundesgesetz belehrt wurde.
+
+## § 22
+<!-- {"label":"§ 22","id":"NOR12099233","since":"1993-01-01","amended_by":"BGBl. Nr. 833/1992"} -->
+
+§ 22. (1) § 12 ist nicht anzuwenden, wenn die Entlassung der Bediensteten durch das rechtskräftige Erkenntnis einer auf Grund gesetzlicher oder anderer dienstrechtlicher Vorschriften gebildeten Disziplinarkommission (Disziplinargericht) verfügt wird oder das Dienstverhältnis kraft Gesetzes erlischt.
+(2) Unbeschadet der im § 12 Abs. 2 angeführten Entlassungsgründe kann das Gericht die Zustimmung zur Entlassung erteilen, wenn sich nachträglich herausstellt, daß die Vertragsbedienstete die Aufnahme in das Dienstverhältnis durch unwahre Angaben, ungültige Urkunden oder durch Verschweigen von Umständen erschlichen hat, die ihre Aufnahme nach den Bestimmungen des Vertragsbedienstetengesetzes oder anderer österreichischer Rechtsvorschriften ausgeschlossen hätten.
+
+## § 23
+<!-- {"label":"§ 23","id":"NOR12099234","since":"1993-01-01","amended_by":"BGBl. Nr. 833/1992"} -->
+
+§ 23. (1) § 15 Abs. 1a und Abs. 2 dritter Satz ist nicht anzuwenden.
+(2) Soweit in dienst- und besoldungsrechtlichen Vorschriften nicht anderes bestimmt ist, bescheidmäßig nicht anderes verfügt oder vertraglich nicht anderes vereinbart worden ist, bleibt die Zeit eines Karenzurlaubes gemäß § 15 Abs. 1 bei Rechtsansprüchen der Dienstnehmerin, die sich nach der Dauer der Dienstzeit richten, außer Betracht. § 15 Abs. 2 letzter Satz findet Anwendung.
+(3) § 15c ist auf Richter, auf Ordentliche Universitäts(Hochschul)professoren, auf Lehrer, die eine im § 8 Abs. 1 BDG 1979, BGBl. Nr. 333, im § 55 Abs. 4 oder 5 LDG 1984, BGBl. Nr. 302, oder im § 56 LLDG 1985, BGBl. Nr. 296, angeführte Leitungsfunktion ausüben oder mit einer Schulaufsichtsfunktion betraut sind, auf Klassenlehrer und auf Beamte des Schulaufsichtsdienstes nicht anzuwenden.
+(4) § 15c Abs. 1, 7 und 10 letzter Satz ist auf Bundesbeamte, Landeslehrer (§ 1 LDG 1984) und Land- und forstwirtschaftliche Landeslehrer (§ 1 LLDG 1985) nicht anzuwenden. Die übrigen Bestimmungen des § 15c sind auf diese Beamten mit folgenden Abweichungen anzuwenden:
+- 1. Eine Teilzeitbeschäftigung ist nur im Ausmaß der halben regelmäßigen Wochendienstzeit (Lehrverpflichtung) zulässig.
+- 2. Eine Teilzeitbeschäftigung darf von der Dienstbehörde nur dann abgelehnt werden, wenn der Beamte infolge der Teilzeitbeschäftigung aus wichtigen dienstlichen Gründen weder im Rahmen seines bisherigen Arbeitsplatzes noch auf einem anderen seiner dienstrechtlichen Stellung zumindest entsprechenden Arbeitsplatz verwendet werden könnte.
+- 3. Die Bestimmungen über den Kündigungs- und Entlassungsschutz gelten auch während eines Rechtsmittelverfahrens betreffend die Ablehnung der Teilzeitbeschäftigung.
+- 4. Im § 15c Abs. 10 ist die Verweisung auf die §§ 10 und 12 mit den Änderungen anzuwenden, die sich aus den §§ 20 bis 22 ergeben.
+- 5. Bei der stundenmäßigen Festlegung der Zeiträume, in denen der Beamte Dienst zu versehen hat, ist auf die persönlichen Verhältnisse des Beamten, insbesondere auf die Gründe, die zur Teilzeitbeschäftigung geführt haben, soweit Rücksicht zu nehmen, als nicht wichtige dienstliche Interessen entgegenstehen.
+- 6. Die Dienstbehörde kann auf Antrag des Beamten die vorzeitige Beendigung der Teilzeitbeschäftigung verfügen, wenn
+  - a) der Grund für die Teilzeitbeschäftigung weggefallen ist,
+  - b) das Ausschöpfen der ursprünglich verfügten Dauer der Teilzeitbeschäftigung für den Beamten eine Härte bedeuten würde und
+  - c) keine wichtigen dienstlichen Interessen entgegenstehen.
+- 7. Auf Landeslehrer, die Teilzeitbeschäftigung in Anspruch nehmen, ist § 44c Abs. 2 LDG 1984 anzuwenden.
+(5) Lassen bei den im Abs. 4 angeführten Beamten die besonderen Umstände des Dienstes eine genaue Einhaltung der halben Wochendienstzeit (Lehrverpflichtung) nicht zu, so kann sie soweit überschritten werden, als es nötig ist, um ihre Unterschreitung zu vermeiden. Ansonsten kann ein im Abs. 4 angeführter Beamter über das Ausmaß seiner Teilzeitbeschäftigung hinaus zur Dienstleistung nur herangezogen werden, wenn die Dienstleistung zur Vermeidung eines Schadens unverzüglich notwendig ist und ein Bediensteter, dessen Wochendienstzeit (Lehrverpflichtung) nicht herabgesetzt ist, nicht zur Verfügung steht. Die Zeit einer solchen zusätzlichen Dienstleistung ist entweder durch Freizeit auszugleichen oder nach den besoldungsrechtlichen Vorschriften abzugelten. Bei Lehrern ist ein solcher Freizeitausgleich unzulässig.
+(5a) § 15c Abs. 1, 7 und 10 letzter Satz ist auf Richteramtsanwärter und Richter nicht anzuwenden. Die übrigen Bestimmungen des § 15c sind auf Richteramtsanwärter und Richter mit folgenden Abweichungen anzuwenden:
+- 1. An die Stelle der Teilzeitbeschäftigung tritt die Teilauslastung. Unter Teilauslastung ist eine Ermäßigung des regelmäßigen Dienstes auf die Hälfte zu verstehen.
+- 2. Der Anspruch auf Teilauslastung besteht auch dann, wenn während des ersten Lebensjahres des Kindes an Stelle eines Karenzurlaubes eine Herabsetzung der Auslastung nach § 76a RDG, BGBl. Nr. 305/1961, in Anspruch genommen wurde.
+- 3. Für die vorzeitige Beendigung einer Teilauslastung gilt § 76c
+RDG.
+(6) § 15c ist auf die übrigen von Abs. 3, 4 und 5a nicht erfaßten Bediensteten mit der Maßgabe anzuwenden, daß
+- 1. eine Teilzeitbeschäftigung jedenfalls nicht zulässig ist, wenn der Bedienstete infolge der Teilzeitbeschäftigung aus wichtigen dienstlichen Gründen weder im Rahmen seines bisherigen Arbeitsplatzes noch auf einem anderen seiner dienstrechtlichen Stellung zumindest entsprechenden Arbeitsplatz verwendet werden könnte, und
+- 2. im § 15c Abs. 10 die Verweisung auf die §§ 10 und 12 mit den Änderungen anzuwenden ist, die sich aus den §§ 20 bis 22 ergeben.
+(7) Ansprüche nach § 15c haben nur Eltern, Adoptiv- oder Pflegeeltern, wenn das Kind nach dem 30. Juni 1990 geboren wurde. Für Kinder, die in der Zeit zwischen 30. Juni 1990 und 1. Juli 1991 geboren worden sind, kann der Beamte den Antrag auf Teilzeitbeschäftigung auch nach Ablauf der im § 15c Abs. 6 angeführten Frist stellen. Richter und Richteramtsanwärter können den Antrag auf Teilzeitbeschäftigung für Kinder, die zwischen 30. Juni 1991 und 1. Juli 1992 geboren worden sind, auch nach Ablauf der im § 15c Abs. 6 angeführten Frist stellen.
+
+## § 24
+<!-- {"label":"§ 24","id":"NOR12099235","since":"1993-01-01","amended_by":"BGBl. Nr. 833/1992"} -->
+
+**Abschnitt IV**
+**Sonderbestimmungen für die in privaten Haushalten beschäftigten Dienstnehmerinnen, die in die Hausgemeinschaft aufgenommen sind**
+**Personenkreis**
+§ 24. Abschnitt II gilt mit den in den §§ 25, 27, 29 und 30 enthaltenen Abweichungen für Dienstnehmerinnen, die unter das Hausgehilfen- und Hausangestelltengesetz, BGBl. Nr. 235/1962, fallen, in privaten Haushalten beschäftigt und in die Hausgemeinschaft des Dienstgebers aufgenommen sind.
+
+## § 25
+<!-- {"label":"§ 25","id":"NOR12099236","since":"1993-01-01","amended_by":"BGBl. Nr. 833/1992"} -->
+
+§ 25. Die §§ 7 (Verbot der Sonn- und Feiertagsarbeit), 16 (Dienst/Werkswohnung) und 17 (Auflegen des Gesetzes) sind nicht anzuwenden. § 15 (Karenzurlaub) gilt unter der Voraussetzung, daß für die Dauer des Karenzurlaubes die Hausgemeinschaft aufgelöst wird.
+
+## § 26
+<!-- {"label":"§ 26","id":"NOR12099237","since":"1993-01-01","amended_by":"BGBl. Nr. 833/1992"} -->
+
+§ 26. (Anm.: aufgehoben durch Art. I Z 26, BGBl. Nr. 833/1992).
+
+## § 27
+<!-- {"label":"§ 27","id":"NOR12099238","since":"1993-01-01","amended_by":"BGBl. Nr. 833/1992"} -->
+
+Kündigungsschutz
+§ 27. § 10 Abs. 1 und 2 gilt für Hausangestellte und Hausgehilfinnen für die Zeit nach Ablauf des fünften Monats der Schwangerschaft bis zur Entbindung nicht. Während der Dauer des Kündigungsschutzes kann rechtswirksam gekündigt werden, wenn vorher die Zustimmung des Gerichts eingeholt worden ist. Die Zustimmung zur Kündigung ist nur dann zu erteilen, wenn der Dienstgeber wegen Änderung seiner wirtschaftlichen Verhältnisse nicht in der Lage ist, eine Arbeitskraft im Haushalt zu beschäftigen, oder der Grund, der für ihre Beschäftigung maßgebend war, weggefallen ist, oder wenn sich die Dienstnehmerin in der Tagsatzung zur mündlichen Streitverhandlung nach Rechtsbelehrung der Parteien durch den Vorsitzenden über den Kündigungsschutz nach diesem Bundesgesetz mit der Kündigung einverstanden erklärt. Eine entgegen diesen Vorschriften ausgesprochene Kündigung ist rechtsunwirksam.
+
+## § 28
+<!-- {"label":"§ 28","id":"NOR12099239","since":"1993-01-01","amended_by":"BGBl. Nr. 833/1992"} -->
+
+§ 28. (Anm.: aufgehoben durch Art. I Z 28, BGBl. Nr. 833/1992).
+
+## § 29
+<!-- {"label":"§ 29","id":"NOR12099240","since":"1993-01-01"} -->
+
+Sonderunterstützung
+§ 29. (1) Hausangestellte und Hausgehilfinnen, deren Dienstverhältnis in der Zeit nach Ablauf des fünften Monats der Schwangerschaft bis zur Entbindung durch Kündigung des Dienstgebers beendet worden ist, haben Anspruch auf eine Sonderunterstützung. Für die Ermittlung der Höhe der Sonderunterstützung sind die Vorschriften des § 162 Abs. 3 und 4 des ASVG sinngemäß anzuwenden. Die Sonderunterstützung gebührt ab dem der Beendigung des Dienstverhältnisses folgenden Tag bis zu dem Zeitpunkt, ab dem Anspruch auf Wochengeld nach den Vorschriften des ASVG besteht. Die Sonderunterstützung gebührt auch, wenn das Dienstverhältnis mit Zustimmung des Gerichts vor dem im § 27 genannten Zeitraum durch den Dienstgeber gekündigt worden ist, durch vorzeitigen Austritt aus einem wichtigen Grund oder durch eine von der Dienstnehmerin nicht verschuldete Entlassung geendet hat, und zwar frühestens ab dem Beginn des sechsten Monats der Schwangerschaft.
+(2) Für Dienstnehmerinnen, die unter § 24 Z 2 fallen, gilt Abs. 1, wenn sie in den letzten fünf Monaten vor dem Zeitpunkt, ab dem frühestens Sonderunterstützung in Anspruch genommen werden kann, in der gesetzlichen Krankenversicherung pflichtversichert waren.
+(3) Die Sonderunterstützung ist monatlich im nachhinein durch die nach dem Wohn- oder Aufenthaltsort zuständige Krankenkasse auszuzahlen. Die für Leistungen aus der gesetzlichen Krankenversicherung geltenden Verfahrensvorschriften sind anzuwenden.
 
 ## § 30
 <!-- {"label":"§ 30","id":"NOR12099241","since":"1979-06-01"} -->
@@ -167,8 +402,30 @@ Sonderbestimmungen für Heimarbeiterinnen
 Ersatzleistung des Bundes
 § 34. Der Bund hat den Krankenkassen den Aufwand an Sonderunterstützung (§ 29) zu ersetzen.
 
+## § 35
+<!-- {"label":"§ 35","id":"NOR12099246","since":"1993-01-01","amended_by":"BGBl. Nr. 833/1992"} -->
+
+Behördenzuständigkeit und Verfahrensvorschriften
+§ 35. (1) Die nach diesem Bundesgesetz den Arbeitsinspektoraten zustehenden Aufgaben und Befugnisse sind in den Betrieben, die dem Bundesgesetz über die Verkehrs-Arbeitsinspektion, BGBl. Nr. 100/1988, unterliegen, vom Verkehrs-Arbeitsinspektorat, in den anderen vom Wirkungsbereich der Arbeitsinspektion ausgenommenen Betrieben von den zur Wahrnehmung des Dienstnehmerschutzes sonst berufenen Behörden wahrzunehmen.
+(2) Bescheide gemäß § 6 Abs. 3 und § 7 Abs. 3 sind zu befristen. Bescheide gemäß § 6 Abs. 3 und § 7 Abs. 3 sind zu widerrufen oder abzuändern, wenn die Voraussetzungen nicht mehr vorliegen. Über Berufungen gegen Bescheide der Arbeitsinspektion entscheidet der Bundesminister für Arbeit und Soziales, Berufungen gegen Bescheide gemäß § 4 Abs. 2 Z 9, Abs. 4 und 5, § 5 Abs. 4 und § 9 Abs. 3 kommt keine aufschiebende Wirkung zu.
+(3) Zeugnisse gemäß § 3 Abs. 3, Bestätigungen gemäß §§ 15 Abs. 5, 15a Abs. 1 Z 3, 15c Abs. 8 sowie Amtshandlungen gemäß § 3 Abs. 3 und § 31 Abs. 2 letzter Satz sind von den Stempelgebühren und Bundesverwaltungsabgaben befreit.
+
+## § 37
+<!-- {"label":"§ 37","id":"NOR12099248","since":"1993-01-01","amended_by":"BGBl. Nr. 833/1992"} -->
+
+**Strafbestimmungen**
+§ 37. (1) Dienstgeber oder deren Bevollmächtigte, die dem § 3 Abs. 1, 3, 6 und 7, § 4 Abs. 1 bis 3, 5 und 6, § 5 Abs. 1 bis 3, §§ 6 bis 8, § 9 Abs. 1 und 2, § 17, § 31 Abs. 2, § 32 oder einem Bescheid nach § 4 Abs. 2 Z 9 und Abs. 5, § 5 Abs. 4, § 9 Abs. 3 und 4 zuwiderhandeln, sind, wenn die Tat nicht nach anderen Vorschriften mit strengerer Strafe bedroht ist, von der Bezirksverwaltungsbehörde (Berghauptmannschaft) mit einer Geldstrafe von 1 000 S bis 25 000 S, im Wiederholungsfalle von 3 000 S bis 50 000 S zu bestrafen.
+(2) Abs. 1 ist nicht anzuwenden, wenn die Zuwiderhandlung vom Organ einer Gebietskörperschaft begangen worden ist. Besteht bei einer Bezirksverwaltungsbehörde der Verdacht einer Zuwiderhandlung durch ein solches Organ, so hat sie, wenn es sich um ein Organ des Bundes oder eines Landes handelt, eine Anzeige an das oberste Organ, dem das der Zuwiderhandlung verdächtige Organ untersteht (Art. 20 Abs. 1 erster Satz B-VG), zu erstatten, in allen anderen Fällen aber an die Aufsichtsbehörde.
+
 ## § 38
 <!-- {"label":"§ 38","id":"NOR12099249","since":"1979-06-01"} -->
 
 **Weitergeltung von Vorschriften**
 § 38. Bestimmungen in Kollektivverträgen, Betriebsvereinbarungen und Arbeitsordnungen, die den Dienstnehmerinnen vor und nach ihrer Entbindung einen weitergehenden Schutz als dieses Bundesgesetz gewähren, werden durch dieses Bundesgesetz nicht berührt. (BGBl. Nr. 342/1978, Art. I Z 19)
+
+## § 38a
+<!-- {"label":"§ 38a","id":"NOR12099250","since":"1993-01-01","amended_by":"BGBl. Nr. 833/1992"} -->
+
+**Übergangsbestimmungen**
+§ 38a. (1) Ansprüche, die durch das Bundesgesetz BGBl. Nr. 833/1992 neu geschaffen wurden, haben nur Eltern, Adoptiv- oder Pflegeeltern, wenn das Kind nach dem 31. Dezember 1992 geboren wurde. Die Meldefristen für die Inanspruchnahme von Karenzurlauben oder von zu vereinbarenden Teilzeitbeschäftigungen verlängern sich nach Geburten, die zwischen dem 1. Jänner 1993 und der Kundmachung des Bundesgesetzes BGBl. Nr. 833/1992 erfolgen, um vier Wochen nach der Kundmachung dieses Bundesgesetzes. Ansprüche von Eltern, Adoptiv- oder Pflegeeltern, deren Kind vor dem 1. Jänner 1993 geboren wurde, richten sich nach den gesetzlichen Bestimmungen, die unmittelbar vor ihrer Änderung durch dieses Bundesgesetz gegolten haben.
+(2) Bestehende Regelungen in Normen der kollektiven Rechtsgestaltung oder in Einzelvereinbarungen über die Anrechnung von Zeiten eines Karenzurlaubes für Ansprüche, die sich nach der Dauer der Dienstzeit richten, werden auf den Anspruch nach § 15 Abs. 2 letzter Satz angerechnet.
