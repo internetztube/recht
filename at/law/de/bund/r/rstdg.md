@@ -1762,7 +1762,7 @@ Fristen.
 § 172. Soweit in anderen gesetzlichen Vorschriften auf Vorschriften des Gesetzes vom 21. Mai 1868, RGBl. Nr. 46, verwiesen wird, treten an deren Stelle die entsprechenden Vorschriften dieses Bundesgesetzes.
 
 ## § 173
-<!-- {"label":"§ 173","id":"NOR12106587","since":"1992-12-31","amended_by":"BGBl. Nr. 873/1992"} -->
+<!-- {"label":"§ 173","id":"NOR12107447","since":"1993-07-31","amended_by":"BGBl. Nr. 518/1993"} -->
 
 § 173. (1) Dieses Bundesgesetz tritt, soweit nicht in den §§ 168 und 169 etwas anderes bestimmt wird, am 1. Mai 1962 in Kraft.
 (2) Mit dem Inkrafttreten dieses Bundesgesetzes werden alle älteren gesetzlichen Vorschriften über Gegenstände, die in diesem Bundesgesetz geregelt sind, aufgehoben. Insbesondere werden aufgehoben:
@@ -1782,6 +1782,11 @@ Fristen.
 - 2. Der § 1 des Bundesgesetzes vom 13. Dezember 1960, BGBl. Nr. 306, zur Ergänzung des Gerichtsorganisationsgesetzes vom 27. November 1896, RGBl. Nr. 217.
 (4) Der § 116 der Dienstpragmatik, RGBl. Nr. 15/1914, ist für die Dauer seiner Geltung auf Richter sinngemäß anzuwenden.
 (5) § 65a, § 66 Abs. 2, § 67 Abs. 1, § 68d Abs. 2, § 75b samt Überschrift und § 76 Abs. 2 in der Fassung des Bundesgesetzes BGBl. Nr. 873/1992 treten mit 1. Jänner 1993 in Kraft.
+(6) Es treten in Kraft:
+- 1. § 171 Abs. 3 in der Fassung des Bundesgesetzes BGBl. Nr. 518/1993 ab 1. Jänner 1993,
+- 2. § 66 Abs. 2 in der Fassung des Art. VII Z 2 des Bundesgesetzes BGBl. Nr. 518/1993, § 68a Abs. 1 Z 4 in der Fassung des Art. VII Z 4 des Bundesgesetzes BGBl. Nr. 518/1993, § 68a Abs. 4 in der Fassung des Art. VII Z 7 des Bundesgesetzes BGBl. Nr. 518/1993 und § 171 Abs. 4 in der Fassung des Art. VII Z 11 des Bundesgesetzes BGBl. Nr. 518/1993 ab 1. Jänner 1993,
+- 3. § 65a samt Überschrift, § 68a Abs. 3 und § 68e samt Überschrift in der Fassung des Bundesgesetzes BGBl. Nr. 518/1993 ab 1. Juli 1993,
+- 4. § 66 Abs. 2 in der Fassung des Art. VII Z 3 des Bundesgesetzes BGBl. Nr. 518/1993, § 68a Abs. 1 in der Fassung des Art. VII Z 5 des Bundesgesetzes BGBl. Nr. 518/1993, § 68a Abs. 4 in der Fassung des Art. VII Z 8 des Bundesgesetzes BGBl. Nr. 518/1993 und § 171 Abs. 4 und 5 in der Fassung des Art. VII Z 12 des Bundesgesetzes BGBl. Nr. 518/1993 mit 1. Juli 1993.
 
 ## § 174
 <!-- {"label":"§ 174","id":"NOR12094735","since":"1962-05-01"} -->
