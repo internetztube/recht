@@ -12,6 +12,53 @@ language_status: "official"
 
 # Rechtsanwaltsordnung
 
+## § 5
+<!-- {"label":"§ 5","id":"NOR40012433","since":"1991-01-01","amended_by":"BGBl. Nr. 474/1990"} -->
+
+§ 5. (1) Wer die Rechtsanwaltschaft erlangen will, hat unter Nachweis aller gesetzlichen Erfordernisse bei dem Ausschuß der Rechtsanwaltskammer, in deren Sprengel er seinen Kanzleisitz nimmt, unter Angabe des letzteren seine Eintragung in die Liste der Rechtsanwälte zu erwirken.
+(2) Die Eintragung in die Liste ist zu verweigern, wenn der Bewerber eine Handlung begangen hat, die ihn des Vertrauens unwürdig macht. Der Ausschuß hat die notwendigen Erhebungen zu pflegen und, wenn die Eintragung verweigert werden soll, den Bewerber vorher einzuvernehmen.
+(3) Sonst ist, wenn dem Bewerber nicht ein Grund nach strafgesetzlichen Vorschriften oder nach den Bestimmungen dieses Gesetzes entgegensteht, die Eintragung zu bewilligen.
+(4) Inwiefern die Eintragung infolge eines Disziplinarerkenntnisses zu verweigern ist, bestimmen die Disziplinarvorschriften.
+(5) Die erfolgte Eintragung ist dem Oberlandesgericht, dem Obersten Gerichtshof und dem Bundesministerium für Justiz durch den Ausschuß anzuzeigen und im Amtsblatt zur Wiener Zeitung und in der amtlichen Landeszeitung zu veröffentlichen.
+(6) Wird die Eintragung wegen Vertrauensunwürdigkeit abgewiesen, so kann ein neuerliches Eintragungsansuchen bei keiner Rechtsanwaltskammer vor Ablauf von drei Jahren seit der rechtskräftigen Abweisung gestellt werden.
+
+## § 5a
+<!-- {"label":"§ 5a","id":"NOR40012434","since":"1991-01-01","amended_by":"BGBl. Nr. 474/1990"} -->
+
+§ 5a. (1) Wird die Eintragung (§ 5) vom Ausschuß verweigert, so steht dem Bewerber das Recht der Berufung an die Oberste Berufungs- und Disziplinarkommission (§§ 55a ff. des Disziplinarstatutes) zu.
+(2) Auf das Verfahren nach Abs. 1 vor der Obersten Berufungs- und Disziplinarkommission sind die folgenden Vorschriften anzuwenden:
+- 1. Die Oberste Berufungs- und Disziplinarkommission entscheidet mit Stimmenmehrheit; bei Stimmengleichheit entscheidet die Stimme des Vorsitzenden.
+- 2. Die Entscheidung samt Gründen ist dem Ausschuß zu übersenden, dem die erforderlichen Zustellungen obliegen.
+- 3. Im übrigen sind die Vorschriften des AVG. 1950 anzuwenden.
+
+## § 7
+<!-- {"label":"§ 7","id":"NOR40012436","since":"1991-01-01","amended_by":"BGBl. Nr. 474/1990"} -->
+
+**§. 7.**
+(1) Vor Eintragung in die Liste der Rechtsanwälte hat der Bewerber das folgende Gelöbnis abzulegen:
+Ich gelobe bei meinem Gewissen und bei meiner staatsbürgerlichen Ehre, der (Anm.: jetzt Republik Österreich) Republik treu zu sein, die Grundgesetze sowie alle anderen Gesetze und gültigen Vorschriften unverbrüchlich zu beobachten und meine Pflichten als Rechtsanwalt gewissenhaft zu erfüllen.
+(2) Das Gelöbnis ist in die Hände des Präsidenten der Rechtsanwaltskammer oder seines Stellvertreters abzulegen. Es ist in Fällen der Übersiedlung an einen andern Ort zur Ausübung der Rechtsanwaltschaft nicht zu erneuern.
+
+## § 10
+<!-- {"label":"§ 10","id":"NOR40012440","since":"1991-01-01","amended_by":"BGBl. Nr. 474/1990"} -->
+
+§. 10. (1) Der Rechtsanwalt ist nicht verpflichtet, die Vertretung einer Partei zu übernehmen, und kann dieselbe ohne Angabe der Gründe ablehnen; allein er ist verpflichtet, die Vertretung oder auch nur die Ertheilung eines Rathes abzulehnen, wenn er die Gegenpartei in derselben oder in einer damit zusammenhängenden Sache vertreten hat oder in solchen Angelegenheiten früher als Richter oder als Staatsanwalt thätig war. Ebenso darf er nicht beiden Theilen in dem nämlichen Rechtsstreite dienen oder Rath ertheilen.
+(2) Der Rechtsanwalt ist überhaupt verpflichtet, durch Redlichkeit und Ehrenhaftigkeit in seinem Benehmen die Ehre und Würde des Standes zu wahren.
+(3) Einer zahlungsfähigen Partei, deren Vertretung kein Rechtsanwalt freiwillig übernimmt, hat der Rechtsanwaltsausschuß einen Rechtsanwalt als Vertreter zu bestellen, in welchem Falle dieser gegen Sicherstellung der Vertretungsgebühren die Vertretung übernehmen muß.
+
+## § 11
+<!-- {"label":"§ 11","id":"NOR40012441","since":"1991-01-01","amended_by":"BGBl. Nr. 474/1990"} -->
+
+§ 11. (1) Der Rechtsanwalt ist schuldig, das ihm vertraute Geschäft, solange der Auftrag besteht, zu besorgen, und ist über die Nichtvollziehung verantwortlich.
+(2) Der Rechtsanwalt ist jedoch berechtigt, seiner Partei die Vertretung zu kündigen, in welchem Falle, sowie in jenem, wenn die Kündigung von der Partei erfolgt, der Rechtsanwalt gehalten ist, selbe noch durch 14 Tage, von der Zustellung der Kündigung an gerechnet, in so weit zu vertreten als nöthig, um die Partei vor Rechtsnachtheilen zu schützen.
+(3) Diese Verpflichtung entfällt, wenn die Partei dem Rechtsanwalt das Mandat widerruft.
+
+## § 12
+<!-- {"label":"§ 12","id":"NOR40012442","since":"1991-01-01","amended_by":"BGBl. Nr. 474/1990"} -->
+
+§. 12. (1) Wenn die Vertretung aufgehört hat, ist der Rechtsanwalt verpflichtet, der Partei über Verlangen die ihr gehörigen Urkunden und Acten im Originale auszuhändigen, ist aber berechtigt, falls seine Vertretungskosten nicht berichtigt wären, die zu deren Feststellung nöthigen Abschriften der auszufolgenden Schriftstücke auf Kosten der Partei anzufertigen und zurückzubehalten.
+(2) Schriftenentwürfe, Briefe der Partei an den Rechtsanwalt und andere Handacten, endlich Nachweise über geleistete und ihm noch nicht rückersetzte Zahlungen der Partei auszufolgen, ist der Rechtsanwalt niemals verpflichtet, wohl aber gehalten, derselben auf ihr Verlangen und ihre Kosten Abschriften hievon auszuhändigen. Diese Verpflichtungen, sowie die Verbindlichkeit zur Aufbewahrung der Acten erlöschen nach fünf Jahren, von dem Zeitpuncte an gerechnet, als die Vertretung aufgehört hat.
+
 ## § 13
 <!-- {"label":"§ 13","id":"NOR40012443","since":"1919-02-13","amended_by":"StGBl. Nr. 95/1919"} -->
 
@@ -21,6 +68,35 @@ language_status: "official"
 <!-- {"label":"§ 14","id":"NOR40012444","since":"1919-02-13","amended_by":"StGBl. Nr. 95/1919"} -->
 
 § 14. Der Rechtsanwalt ist berechtigt, im Verhinderungsfalle einen andern Rechtsanwalt unter gesetzlicher Haftung zu substituiren; in Fällen von andauernder Verhinderung oder längerer Abwesenheit ist die Substitution dem Ausschusse der Rechtsanwaltskammer anzuzeigen, welcher dieß auch dem betreffenden Oberlandesgerichte zur Verständigung an die ihm unterstehenden Gerichte mitzutheilen hat. Einer Urlaubsbewilligung zu einer längeren Abwesenheit bedarf der Rechtsanwalt nicht.
+
+## § 17
+<!-- {"label":"§ 17","id":"NOR40012448","since":"1991-01-01","amended_by":"BGBl. Nr. 474/1990"} -->
+
+§ 17. (1) Bei dem Abgange eines Uebereinkommens soll in Civilstreitigkeiten das Maß der Entlohnung für den Zeitaufwand und für die Mühewaltung des Rechtsanwalts, soweit es möglich ist, durch einen Tarif geregelt werden. Dieser Tarif soll, sobald die neue Civilgerichtsordnung in Wirksamkeit tritt, im Wege der Gesetzgebung festgestellt werden; für jene Posten, welche im Tarife nicht enthalten sind, haben die gesetzlichen Bestimmungen über den Lohnvertrag in Anwendung zu kommen.
+(2) Bis zur Einführung dieses Tarifes und in allen anderen Fällen haben bezüglich der Feststellung der Auslagen und des Verdienstes des Rechtsanwaltes bei dem Abgange eines Uebereinkommens lediglich die gesetzlichen Bestimmungen über den Lohnvertrag in Anwendung zu treten.
+
+## § 18
+<!-- {"label":"§ 18","id":"NOR40012449","since":"1991-01-01","amended_by":"BGBl. Nr. 474/1990"} -->
+
+§ 18. (1) Wenn über Antrag einer Partei zur Durchsetzung ihrer Rechte gegen einen Dritten die Vertretung dieses letzteren vor dem Gerichte einem Rechtsanwalt übertragen wird, so wird die Vergütung der baren Auslagen vom Staate geleistet. Besitzt die von dem durch das Gericht bestellten Rechtsanwalt vertretene Partei Zahlungsmittel oder erlangt sie dieselben, so hat sie dem Staate die baren Auslagen zu ersetzen und die Entlohnung ihres Vertreters zu leisten.
+(2) Wann eine Stämpelbefreiung oder Stämpelvormerkung eintritt, bestimmen die Gebührengesetze.
+
+## § 19
+<!-- {"label":"§ 19","id":"NOR40012450","since":"1991-01-01","amended_by":"BGBl. Nr. 474/1990"} -->
+
+§ 19. (1) Der Rechtsanwalt ist berechtigt, von den für seine Partei an ihn eingegangenen Barschaften die Summe seiner Auslagen und seines Verdienstes, in soweit sie durch erhaltene Vorschüsse nicht gedeckt ist, in Abzug zu bringen, ist jedoch schuldig, sich hierüber sogleich mit seiner Partei zu verrechnen.
+(2) In dem Falle, als die Richtigkeit und Höhe seiner Forderung bestritten wird, ist sowohl der Rechtsanwalt als die Partei berechtigt, den Ausschuß der Rechtsanwaltskammer um die gütliche Beilegung des Streites anzugehen.
+(3) Der Rechtsanwalt ist aber im Falle, als die Richtigkeit und Höhe seiner Forderung bestritten wird, zu seiner Deckung auch zum gerichtlichen Erlage der ihm eingegangenen Barschaften bis zur Höhe der bestrittenen Forderung befugt, zugleich aber, wenn die angesuchte gütliche Beilegung ohne Erfolg geblieben ist, verpflichtet, die Richtigkeit und Höhe der letzteren nachzuweisen.
+(4) Auf den erlegten Betrag kommt dem Rechtsanwalt ein gesetzliches Pfandrecht für seine Forderung aus der Vertretung zu.
+
+## § 19a
+<!-- {"label":"§ 19a","id":"NOR40012451","since":"1991-01-01","amended_by":"BGBl. Nr. 474/1990"} -->
+
+**§. 19a.**
+(1) Wenn eine Partei in einem Verfahren vor einem Gerichte, einer anderen öffentlichen Behörde oder einem Schiedsgerichte Kosten zugesprochen oder vergleichsweise zugesagt werden, hat der Rechtsanwalt, der die Partei zuletzt vertreten hat, wegen seines und seiner Vorgänger Anspruches auf Ersatz der Barauslagen und auf Entlohnung für die Vertretung in diesem Verfahren ein Pfandrecht an der Kostenersatzforderung der Partei.
+(2) Wenn die Partei zuletzt durch mehrere Anwälte vertreten war, steht dieses Pfandrecht dem zuerst genannten Anwalt zu.
+(3) Gehen nicht die ganzen Kosten vom Kostenschuldner ein, so hat der letzte Anwalt den eingegangenen Betrag unter sich und die früheren Anwälte nach Maßgabe der ihm und den anderen Anwälten gebührenden Kostenbeträge aufzuteilen.
+(4) Die zum Kostenersatz verpflichtete Partei kann die Kosten jederzeit an den pfandberechtigten Anwalt und, solange dieser die Bezahlung an ihn nicht gefordert hat, auch an die Partei wirksam bezahlen.
 
 ## § 20
 <!-- {"label":"§ 20","id":"NOR40012452","since":"1919-02-13","amended_by":"StGBl. Nr. 95/1919"} -->
@@ -35,15 +111,88 @@ language_status: "official"
 
 § 21b. Der Rechtsanwalt hat für eine umfassende Ausbildung des Rechtsanwaltsanwärters entsprechend dem Berufsbild des Rechtsanwalts Sorge zu tragen und ihn dementsprechend hauptberuflich zu verwenden.
 
+## § 22
+<!-- {"label":"§ 22","id":"NOR40012461","since":"1991-01-01","amended_by":"BGBl. Nr. 474/1990"} -->
+
+III. Abschnitt
+Die Rechtsanwaltskammer und deren Ausschuß.
+§. 22. (1) Die Rechtsanwaltskammern werden durch sämmtliche in die Liste eingetragene Rechtsanwälte, welche in dem derzeit bestehenden Sprengel jeder Kammer ihren Kanzleisitz haben, gebildet.
+(2) Die Rechtsanwaltskammern sind Körperschaften des öffentlichen Rechtes; sie sind berechtigt, das Staatswappen zu führen. Das Amtssiegel einer Rechtsanwaltskammer hat das Staatswappen und als Umschrift die Bezeichnung der Rechtsanwaltskammer zu enthalten.
+
 ## § 23
 <!-- {"label":"§ 23","id":"NOR40012462","since":"1919-02-13","amended_by":"StGBl. Nr. 95/1919"} -->
 
 §. 23. Die Rechtsanwaltskammer besorgt ihre Geschäfte theils unmittelbar in Plenarversammlungen, theils mittelbar durch ihren Ausschuß. Sowohl der Kammer als dem Ausschusse obliegt die Wahrung der Ehre, des Ansehens und der Rechte wie auch die Ueberwachung der Pflichten des Rechtsanwaltsstandes.
 
+## § 24
+<!-- {"label":"§ 24","id":"NOR40012463","since":"1991-01-01","amended_by":"BGBl. Nr. 474/1990"} -->
+
+§. 24. (1) Der Präsident, die Präsidenten-Stellvertreter und die Mitglieder des Ausschusses werden in geheimer Wahl mittelst Stimmzettel aus der Mitte der Kammermitglieder in deren Plenarversammlung mit absoluter Stimmenmehrheit der Anwesenden gewählt.
+(2) Wird dieß weder bei dem ersten noch zweiten Wahlgange erzielt, so gelangen diejenigen, welche im zweiten Wahlgange die relativ meisten Stimmen erhielten, in die engere Wahl.
+(3) Die Zahl der in die engere Wahl zu bringenden Personen ist immer die doppelte der Anzahl der zu wählenden. Jede Stimme, die bei dieser Wahl auf eine nicht in die engere Wahl gebrachte Person fällt, ist ungültig.
+
+## § 28
+<!-- {"label":"§ 28","id":"NOR40012467","since":"1991-01-01","amended_by":"BGBl. Nr. 474/1990"} -->
+
+§. 28. (1) Zu dem Wirkungskreise des Ausschusses gehören:
+- a) die Führung der Rechtsanwaltsliste, insbesondere die Entscheidung über die Eintragung in dieselbe, sowie über die Resignation eines Mitgliedes und die Führung der Liste der Rechtsanwalts-Gesellschaften, insbesondere die Entscheidung über die Verweigerung der Eintragung oder die Streichung einer Gesellschaft;
+- b) die Führung der Liste der Rechtsanwaltsanwärter, die Bestätigung der Rechtsanwaltspraxis, sowie die Ausfertigung der Legitimation zur Substituirung an dieselben und der Beglaubigungsurkunde für Kanzleibeamte (§ 31 Abs. 3 ZPO);
+- c) die Ausführung der Beschlüsse der Rechtsanwaltskammer;
+- d) die Besorgung der ökonomischen Geschäfte der Rechtsanwaltskammer und Einbringung der Jahresbeiträge;
+- e) der Verkehr mit den Behörden und den außerhalb der Kammer stehenden Personen;
+- f) die Erstattung von Gutachten über die Angemessenheit des Honorars und Vergütung für Dienstleistungen des Rechtsanwalts, sowie die angesuchte gütliche Beilegung des Streites über selbe (§. 19);
+- g) die Vermittlung entstandener Irrungen zwischen Mitgliedern der Kammer in dienstlicher Beziehung;
+- h) die Bestellung eines mittlerweiligen Stellvertreters in den von diesem Gesetz oder dem Disziplinarstatut angeordneten Fällen;
+- i) die Bestellung eines Rechtsanwalts nach den §§ 45 oder 45a und die Entscheidung über Ansprüche nach § 16 Abs. 4;
+- k) die Einberufung der ordentlichen und außerordentlicher Plenarversammlungen der Rechtsanwaltskammer;
+- l) die Erstattung von Gesetzvorschlägen und Gutachten über Gesetzentwürfe, von Berichten über den Zustand der Rechtspflege sowie von Mitteilungen über Mängel und Wünsche, die mit der Rechtspflege zusammenhängen;
+- m) die Durchführung, gegebenenfalls die Anerkennung von für Rechtsanwaltsanwärter verbindlichen Ausbildungsveranstaltungen gemäß den vom Österreichischen Rechtsanwaltskammertag erlassenen Richtlinien.
+(2) Dem Ausschuß obliegen außerdem alle Aufgaben, die nicht durch Gesetz einem anderen Organ zugewiesen sind.
+(3) Eine außerordentliche Plenarversammlung ist einzuberufen, wenn es der Ausschuß für nötig findet oder wenn es ein Fünftel der Kammermitglieder verlangt.
+
 ## § 31
 <!-- {"label":"§ 31","id":"NOR40012470","since":"1919-02-13","amended_by":"StGBl. Nr. 95/1919"} -->
 
 § 31. Die zur Ausübung des im §. 15 gedachten Substitutionsrechtes erforderliche Legitimation wird über Einschreiten des Rechtsanwaltes, bei welchem der Candidat in Verwendung steht, ausgefertigt und verliert ihre Geltung, sobald diese Verwendung aufhört.
+
+## § 33
+<!-- {"label":"§ 33","id":"NOR40012472","since":"1991-01-01","amended_by":"BGBl. Nr. 474/1990"} -->
+
+§. 33. (1) Der Rechtsanwaltsstand ist von den Gerichten unabhängig.
+(2) Die Handhabung der Disciplinargewalt über Rechtsanwälte und Rechtsanwaltsanwärter soll zunächst durch Organe des Rechtsanwaltsstandes geübt werden. Das Verfahren hiebei, sowie die Bestimmungen in Betreff der Art und des Maßes der Strafen, die Berufungsinstanz und der Rechtsmittel gegen die gefällten Entscheidungen werden durch ein Disciplinarstatut im Gesetzgebungswege geregelt.
+(3) Bis zur Erlassung dieses Statutes können Ordnungs- und Disciplinarstrafen nur von dem Oberlandesgerichte und von dem obersten Gerichtshofe nach den bisherigen gesetzlichen Bestimmungen verhängt werden.
+(4) Das Recht der Gerichte zur Aufrechterhaltung der Ordnung bei Gerichtsverhandlungen bleibt jedoch unberührt.
+(5) Das in den bestehenden Gesetzen über das Civil- und Strafverfahren begründete Recht zur Verhängung von Geldstrafen kann auch gegen Rechtsanwälte geübt werden.
+
+## § 35
+<!-- {"label":"§ 35","id":"NOR40012474","since":"1991-01-01","amended_by":"BGBl. Nr. 474/1990"} -->
+
+V. ABSCHNITT
+Österreichischer Rechtsanwaltskammertag
+§ 35. (1) Der Österreichische Rechtsanwaltskammertag setzt sich aus den Rechtsanwaltskammern Österreichs zusammen. Er ist eine Körperschaft des öffentlichen Rechtes und hat seinen Sitz in Wien. Sein Wirkungsbereich erstreckt sich auf das gesamte Bundesgebiet.
+(2) Der Österreichische Rechtsanwaltskammertag ist berechtigt, das Staatswappen zu führen; sein Amtssiegel hat das Staatswappen und die Umschrift "Österreichischer Rechtsanwaltskammertag" zu enthalten.
+(3) Der Österreichische Rechtsanwaltskammertag ist, soweit es die österreichische Rechtsanwaltschaft in ihrer Gesamtheit betrifft, zur Wahrung ihrer Rechte und Angelegenheiten sowie zu ihrer Vertretung berufen.
+
+## § 38
+<!-- {"label":"§ 38","id":"NOR40012477","since":"1991-01-01","amended_by":"BGBl. Nr. 474/1990"} -->
+
+§ 38. Die Organe des Österreichischen Rechtsanwaltskammertags sind die Vertreterversammlung und der Präsidentenrat.
+
+## § 39
+<!-- {"label":"§ 39","id":"NOR40012478","since":"1991-01-01","amended_by":"BGBl. Nr. 474/1990"} -->
+
+§39. (1) Die Vertreterversammlung setzt sich aus Delegierten der einzelnen Rechtsanwaltskammern zusammen, wobei für je angefangene 100 Kammermitglieder ein Delegierter zusteht.
+(2) Zu den Delegierten gehören jedenfalls die Präsidenten der Rechtsanwaltskammern; die übrigen Delegierten sind jeweils von deren Ausschuß aus dem Kreis der Ausschußmitglieder zu entsenden.
+(3) Die Vertretung eines Delegierten durch einen anderen derselben oder einer anderen Rechtsanwaltskammer ist zulässig.
+
+## § 42
+<!-- {"label":"§ 42","id":"NOR40012481","since":"1991-01-01","amended_by":"BGBl. Nr. 474/1990"} -->
+
+§ 42. (1) Der Präsidentenrat des Österreichischen Rechtsanwaltskammertags besteht aus dessen Präsidenten, den beiden Präsidenten-Stellvertretern und den Präsidenten der einzelnen Rechtsanwaltskammern. Den Vorsitz im Präsidentenrat führt der Präsident des Österreichischen Rechtsanwaltskammertags. Ist der Präsident einer Rechtsanwaltskammer auch Präsident des Österreichischen Rechtsanwaltskammertags, so vertritt ihn ein Präsidenten-Stellvertreter seiner Rechtsanwaltskammer und übt auch das Stimmrecht dieser Rechtsanwaltskammer aus.
+(2) Im Verhinderungsfall wird der Präsident des Österreichischen Rechtsanwaltskammertags durch einen der Präsidenten-Stellvertreter, der Präsident einer Rechtsanwaltskammer durch einen Präsidenten-Stellvertreter, ist auch dieser verhindert, durch ein vom Präsidenten bevollmächtigtes sonstiges Mitglied des Ausschusses seiner Rechtsanwaltskammer oder durch einen von ihm bevollmächtigten Präsidenten einer anderen Rechtsanwaltskammer vertreten.
+(3) Der Präsidentenrat ist beschlußfähig, wenn mindestens sechs Rechtsanwaltskammern vertreten sind. Stimmberechtigt sind nur die Vertreter der Rechtsanwaltskammern. Für das Zustandekommen eines Beschlusses im Präsidentenrat ist es erforderlich, daß für ihn die Vertreter von mindestens sechs Rechtsanwaltskammern stimmen. Für einen Antrag des Präsidentenrats an die Vertreterversammlung genügt jedoch die Hälfte der anwesenden stimmberechtigten Mitglieder des Präsidentenrats, jedenfalls aber ist ausreichend, daß vier stimmberechtigte Mitglieder für den Antrag stimmen.
+(4) Dem Präsidentenrat obliegen alle Aufgaben, die nicht gemäß § 40 Abs. 3 der Vertreterversammlung zugewiesen sind oder ihr zur Beschlußfassung zugewiesen werden.
+(5) Der Präsident des Österreichischen Rechtsanwaltskammertags oder einer der Präsidenten-Stellvertreter vertritt den Österreichischen Rechtsanwaltskammertag nach außen, vollzieht die Beschlüsse der Vertreterversammlung und des Präsidentenrats, führt die laufenden Geschäfte und zeichnet die vom Österreichischen Rechtsanwaltskammertag ausgehenden Schriftstücke.
 
 ## § 43
 <!-- {"label":"§ 43","id":"NOR40012482","since":"1973-12-01","amended_by":"BGBl. Nr. 570/1973"} -->
@@ -54,6 +203,24 @@ language_status: "official"
 <!-- {"label":"§ 44","id":"NOR40012483","since":"1973-12-01","amended_by":"BGBl. Nr. 570/1973"} -->
 
 §44. Die Rechtsanwaltskammern haben im Verhältnis der Anzahl ihrer Mitglieder zueinander die Kosten des Österreichischen Rechtsanwaltskammertags zu tragen. Die Höhe dieser Kosten ist von der Vertreterversammlung jährlich festzustellen.
+
+## § 45a
+<!-- {"label":"§ 45a","id":"NOR40012485","since":"1991-01-01","amended_by":"BGBl. Nr. 474/1990"} -->
+
+§ 45a. Für die Bestellung eines Rechtsanwalts im Rahmen der Verfahrenshilfe vor den unabhängigen Verwaltungssenaten gilt § 45 sinngemäß.
+
+## § 46
+<!-- {"label":"§ 46","id":"NOR40012486","since":"1991-01-01","amended_by":"BGBl. Nr. 474/1990"} -->
+
+§ 46. (1) Die Ausschüsse der Rechtsanwaltskammern haben bei der Bestellung nach festen Regeln vorzugehen; diese haben eine möglichst gleichmäßige Heranziehung und Belastung der der betreffenden Kammer angehörenden Rechtsanwälte unter besonderer Berücksichtigung der örtlichen Verhältnisse zu gewährleisten. Diese Regeln sind in den Geschäftsordnungen der Ausschüsse festzulegen.
+(2) Die Geschäftsordnungen können jedoch allgemeine Gesichtspunkte festlegen, nach denen Rechtsanwälte aus wichtigen Gründen von der Heranziehung ganz oder teilweise befreit sind. Als wichtige Gründe sind besonders die Ausübung einer mit erheblichem Zeitaufwand verbundenen Tätigkeit im Dienst der Rechtsanwaltschaft oder persönliche Umstände anzusehen, die die Heranziehung als besondere Härte erscheinen ließen.
+
+## § 49
+<!-- {"label":"§ 49","id":"NOR40012489","since":"1991-01-01","amended_by":"BGBl. Nr. 474/1990"} -->
+
+§ 49. (1) Die Rechtsanwaltskammern haben Einrichtungen zur Versorgung ihrer Mitglieder für den Fall des Alters und der Berufsunfähigkeit sowie zur Versorgung der Hinterbliebenen für den Fall des Todes des Mitgliedes mit einer zu beschließenden Satzung zu schaffen und aufrechtzuerhalten.
+(2) Zwei oder mehr Rechtsanwaltskammern können auch eine gemeinsame Versorgungseinrichtung mit einer einheitlichen Satzung schaffen.
+(3) Kommt eine Rechtsanwaltskammer ihrer Pflicht zur Schaffung und Aufrechterhaltung der Versorgungseinrichtung trotz Aufforderung durch den Bundesminister für Justiz nicht oder nicht in einer dem Gesetz entsprechenden Weise nach, so hat der Bundesminister für Justiz durch Verordnung die Satzung zu erlassen. Eine solche Verordnung tritt außer Kraft, sobald die Rechtsanwaltskammer den gesetzgemäßen Zustand herstellt. Der Bundesminister für Justiz hat das Außerkrafttreten im Bundesgesetzblatt kundzumachen.
 
 ## § 54
 <!-- {"label":"§ 54","id":"NOR40012494","since":"1973-12-01","amended_by":"BGBl. Nr. 570/1973"} -->
@@ -77,6 +244,12 @@ language_status: "official"
 - 3. der Name und der Kanzleisitz des bestellten Rechtsanwalts;
 - 4. der Tag des Bestellungsbescheides.
 (2) Die Rechtsanwaltskammern haben diese Register durch sieben Jahre vom Schluß des jeweiligen Kalenderjahrs aufzubewahren und dem Bundesminister für Justiz auf dessen Verlangen jederzeit vorzulegen.
+
+## § 56a
+<!-- {"label":"§ 56a","id":"NOR40012497","since":"1991-01-01","amended_by":"BGBl. Nr. 474/1990"} -->
+
+§ 56a. (1) Für die Leistungen der nach § 45a bestellten Rechtsanwälte gelten § 47 Abs. 1, 3 bis 5 sowie die §§ 55 und 56 sinngemäß mit der Maßgabe, daß in § 47 Abs. 3, in § 55 und in § 56 Abs. 2 an die Stelle des Bundesministers für Justiz der Bundeskanzler tritt.
+(2) Die Länder haben dem Bund zwei Drittel der Pauschalvergütung nach Abs. 1 spätestens zum 31. März des auf das abgelaufene Kalenderjahr folgenden Jahres zu ersetzen. Die Anteile der Länder bestimmen sich nach dem Verhältnis der auf den unabhängigen Verwaltungssenat des jeweiligen Landes entfallenden Bestellungen zur Gesamtzahl dieser Bestellungen.
 
 ## § 58
 <!-- {"label":"§ 58","id":"NOR40012499","since":"1986-01-01","amended_by":"BGBl. Nr. 556/1985"} -->
@@ -152,25 +325,11 @@ Von diesem Tage an sind die bisherige provisorische Rechtsanwaltsordnung vom 16.
 Bis zur Constituirung der neuen Rechtsanwaltskammern und deren Ausschüsse haben die bestehenden Kammern und deren Ausschüsse die Geschäfte nach den Bestimmungen dieses Gesetzes zu besorgen.
 
 ## Art. 4
-<!-- {"label":"Art. 4","id":"NOR40012511","since":"1988-01-01"} -->
+<!-- {"label":"Art. 4","id":"NOR40012425","since":"1991-01-01","amended_by":"BGBl. Nr. 474/1990"} -->
 
-**Artikel IV**
-**Inkrafttreten, Übergangsbestimmungen, Vollziehung**
-**(Anm.: aus BGBl. Nr. 524/1987, zu den §§ 7 Abs. 1 und 4, 26 und 48 Abs. 1, RGBl. Nr. 96/1868)**
-(Anm.: Abs. 1 Inkrafttretensregelung)
-(2) Der Präsident der Rechtsanwaltskammer für Wien, Niederösterreich und das Burgenland hat für einen Tag spätestens 6 Wochen nach der Kundmachung dieses Bundesgesetzes die erste Plenarversammlung der künftigen Rechtsanwaltskammer Niederösterreich und die erste Plenarversammlung der künftigen Rechtsanwaltskammer Burgenland einzuberufen. Zwischen der Einberufung und der Abhaltung dieser Plenarversammlungen muß ein Zeitraum von vier Wochen liegen.
-(3) Die nach Abs. 2 einzuberufenden Plenarversammlungen dienen zur Erledigung der ihnen gesetzlich zugewiesenen Angelegenheiten. Zur ersten Plenarversammlung der künftigen Rechtsanwaltskammer Niederösterreich sind die in die Liste der Rechtsanwaltskammer für Wien, Niederösterreich und das Burgenland eingetragenen Rechtsanwälte mit dem Kanzleisitz in Niederösterreich, zur ersten Plenarversammlung der künftigen Rechtsanwaltskammer Burgenland die in diese Liste eingetragenen Rechtsanwälte mit dem Kanzleisitz im Burgenland einzuladen.
-(4) Die in den Plenarversammlungen nach Abs. 2 gefaßten Beschlüsse treten vorbehaltlich der in diesem Bundesgesetz vorgesehenen Regelungen frühestens am 1. Jänner 1988 in Wirksamkeit. Auf Grund dieser Beschlüsse oder sonst auf Grund dieses Bundesgesetzes erforderliche Maßnahmen können jedoch bereits vom Tag der Beschlußfassung in der Plenarversammlung beziehungsweise der Kundmachung dieses Bundesgesetzes an getroffen, jedoch ebenfalls frühestens mit 1. Jänner 1988 in Wirksamkeit gesetzt werden. Gleiches gilt für eine auf Grund des § 6 Abs. 1 des Disziplinarstatuts in der Fassung dieses Bundesgesetzes zu erlassende Verordnung. Zur Stellung eines einvernehmlichen Antrags auf Erlassung einer solchen Verordnung sind die in den ersten Plenarversammlungen nach Abs. 2 gewählten Ausschüsse und der Ausschuß der Rechtsanwaltskammer für Wien, Niederösterreich und das Burgenland berufen.
-(5) Ist gemäß § 7 Abs. 1 des Disziplinarstatuts eine gemeinschaftliche Plenarversammlung abzuhalten, so hat der Präsident der Rechtsanwaltskammer für Wien, Niederösterreich und das Burgenland die Rechtsanwälte mit dem Kanzleisitz in den betreffenden Bundesländern zu einer solchen einzuladen. Abs. 4 ist sinngemäß anzuwenden.
-(6) Der § 26 der Rechtsanwaltsordnung in der Fassung dieses Bundesgesetzes gilt für die ersten Ausschüsse der künftigen Rechtsanwaltskammern Niederösterreich und Burgenland mit der Maßgabe, daß sich die Anzahl der zu wählenden Ausschußmitglieder nach der am Tag der Wahl in die Liste der Rechtsanwaltskammer für Wien, Niederösterreich und das Burgenland eingetragenen Rechtsanwälte mit dem Kanzleisitz in Niederösterreich beziehungsweise im Burgenland bestimmt.
-(7) Die Verteilung der Pauschalvergütung nach § 48 Abs. 1 der Rechtsanwaltsordnung für das Jahr 1988 ist an die Rechtsanwaltskammer für Wien, an die Rechtsanwaltskammer Niederösterreich und an die Rechtsanwaltskammer Burgenland nach der Anzahl der am 31. Dezember 1987 in die Liste der Rechtsanwaltskammer für Wien, Niederösterreich und das Burgenland eingetragenen Rechtsanwälte mit dem Kanzleisitz in Wien, Niederösterreich beziehungsweise im Burgenland vorzunehmen.
-(8) Nach dem im Abs. 7 genannten Verteilungsschlüssel ist auch das Vermögen der Rechtsanwaltskammer für Wien, Niederösterreich und das Burgenland auf die künftigen Rechtsanwaltskammern Wien, Niederösterreich und Burgenland nach wirtschaftlichen Grundsätzen aufzuteilen.
-(9) Ansprüche an die Rechtsanwaltskammer für Wien, Niederösterreich und das Burgenland gelten mit dem Zeitpunkt des Inkrafttretens dieses Bundesgesetzes als auf diejenige Rechtsanwaltskammer übergegangen, deren Mitglieder hievon betroffen sind.
-(10) Die Rechtsanwaltskammer Wien setzt die mit der Rechtsanwaltskammer für Wien, Niederösterreich und das Burgenland geschlossenen Dienstverträge fort.
-(11) Die im Zeitpunkt des Inkrafttretens dieses Bundesgesetzes bei der Rechtsanwaltskammer für Wien, Niederösterreich und das Burgenland anhängigen behördlichen Verfahren, die nach diesem Zeitpunkt bei der Rechtsanwaltskammer Niederösterreich beziehungsweise bei der Rechtsanwaltskammer Burgenland anhängig zu machen wären, gelten mit dem Zeitpunkt des Inkrafttretens dieses Bundesgesetzes als auf die Rechtsanwaltskammer Niederösterreich beziehungsweise auf die Rechtsanwaltskammer Burgenland übergegangen. Dies gilt insbesondere auch für bereits vorgenommene oder noch vorzunehmende Bestellungen eines Rechtsanwalts nach § 45 der Rechtsanwaltsordnung sowie für anhängige Disziplinarverfahren.
-(12) Die von der Rechtsanwaltskammer für Wien, Niederösterreich und das Burgenland und von der Rechtsanwaltskammer für Steiermark gemäß den §§ 55a und 55b des Disziplinarstatuts gewählten Anwaltsrichter bleiben bis zum Ablauf der Dauer, für die sie gewählt wurden, im Amt. Die beiden hievon zuerst ausscheidenden oder bereits ausgeschiedenen Anwaltsrichter sind durch je einen von der Rechtsanwaltskammer Niederösterreich und einen von der Rechtsanwaltskammer Burgenland zu wählenden Anwaltsrichter zu ersetzen.
-(13) Die von der Rechtsanwaltskammer für Wien, Niederösterreich und das Burgenland gemäß § 4 des Rechtsanwaltsprüfungsgesetzes, BGBl. Nr. 556/1985, gewählten Prüfungskommissäre aus dem Kreis der Rechtsanwälte bleiben bis zum Ablauf der Dauer, für die sie gewählt wurden, Mitglieder der Rechtsanwaltsprüfungskommission. Der letzte Satz des Abs. 12 ist sinngemäß anzuwenden.
-(Anm.: Abs. 14 Vollziehungsregelung)
+**Artikel IV.**
+(1) Statt der im §. 211 des Gesetzes vom 27. Jänner 1840, Nr. 404 der Justiz-Gesetzsammlung, für die Zulassung zur Rechtsanwaltschaft festgesetzten Taxe ist bei der Eintragung in die Rechtsanwaltsliste eine Abgabe von 10 fl. mittelst Stämpelmarken zu entrichten.
+(2) Von dieser Abgabe sind jedoch die Personen, welche vor Wirksamkeit dieses Gesetzes eine Rechtsanwaltschaft erlangt haben, für die erste Eintragung in die Rechtsanwaltsliste dann befreit, wenn sie diese Eintragung in jenem Oberlandesgerichts-Sprengel erwirken, in welchem sie bereits früher zur Rechtsanwaltschaft zugelassen waren.
 
 ## Art. 5
 <!-- {"label":"Art. 5","id":"NOR40012426","since":"1869-01-01"} -->
