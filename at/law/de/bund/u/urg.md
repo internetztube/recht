@@ -169,12 +169,12 @@ language_status: "official"
 § 21. Reorganisationsmaßnahmen unterliegen nicht den Regeln des Eigenkapitalersatzrechts.
 
 ## § 22
-<!-- {"label":"§ 22","id":"NOR12039448","since":"1997-10-01"} -->
+<!-- {"label":"§ 22","id":"NOR40022160","since":"2002-01-01","amended_by":"BGBl. I Nr. 98/2001"} -->
 
 **4. Abschnitt**
 **Haftungsbestimmungen**
 **Voraussetzungen der Haftung**
-§ 22. (1) Wird über das Vermögen einer prüfpflichtigen juristischen Person, die ein Unternehmen betreibt, der Konkurs oder der Anschlußkonkurs eröffnet, so haften die Mitglieder des vertretungsbefugten Organs gegenüber der juristischen Person zur ungeteilten Hand, jedoch je Person nur bis zu einer Million Schilling, für die durch die Konkursmasse nicht gedeckten Verbindlichkeiten, wenn sie innerhalb der letzten zwei Jahre vor dem Konkurs- oder Ausgleichsantrag
+§ 22. (1) Wird über das Vermögen einer prüfpflichtigen juristischen Person, die ein Unternehmen betreibt, der Konkurs oder der Anschlußkonkurs eröffnet, so haften die Mitglieder des vertretungsbefugten Organs gegenüber der juristischen Person zur ungeteilten Hand, jedoch je Person nur bis zu 100 000 Euro, für die durch die Konkursmasse nicht gedeckten Verbindlichkeiten, wenn sie innerhalb der letzten zwei Jahre vor dem Konkurs- oder Ausgleichsantrag
 - 1. einen Bericht des Abschlußprüfers erhalten haben, wonach die Eigenmittelquote (§ 23) weniger als 8% und die fiktive Schuldentilgungsdauer (§ 24) mehr als 15 Jahre beträgt (Vermutung des Reorganisationsbedarfs), und nicht unverzüglich ein Reorganisationsverfahren beantragt oder nicht gehörig fortgesetzt haben oder
 - 2. einen Jahresabschluß nicht oder nicht rechtzeitig aufgestellt oder nicht unverzüglich den Abschlußprüfer mit dessen Prüfung beauftragt haben.
 (2) Abs. 1 gilt auch für Personengesellschaften des Handelsrechts, bei denen kein persönlich haftender Gesellschafter mit Vertretungsbefugnis eine natürliche Person ist. Es haften die Mitglieder des vertretungsbefugten Organs des persönlich haftenden Gesellschafters mit Vertretungsbefugnis.
@@ -248,3 +248,14 @@ language_status: "official"
 
 **Vollziehung**
 § 31. Mit der Vollziehung dieses Bundesgesetzes ist der Bundesminister für Justiz betraut.
+
+## Art. 96
+<!-- {"label":"Art. 96","id":"NOR40022161","since":"2002-01-01"} -->
+
+**Artikel 96**
+**In-Kraft-Treten, Übergangsbestimmungen**
+**(Anm.: aus BGBl. I Nr. 98/2001, zu § 22, BGBl. I Nr. 114/1997)**
+- 1. Die Bestimmungen dieses Abschnitts treten – soweit im Folgenden nichts anderes bestimmt ist – mit 1. Jänner 2002 in Kraft.
+(Anm.: Z 2 bis 27 betreffen andere Rechtsvorschriften)
+- 28. Der Art. 86 (Unternehmensreorganisationsgesetz) ist auf Verhalten der Mitglieder des vertretungsbefugten Organs anzuwenden, die nach dem 31. Dezember 2001 gesetzt worden sind.
+(Anm.: Z 29 und 30 betreffen andere Rechtsvorschriften)
