@@ -25,10 +25,10 @@ language_status: "official"
 (3) Die für das Korrigieren, Ergänzen und Ausdrucken gespeicherter Texte erforderlichen Arbeiten zählen für die Ermittlung der Normalleistung und der sie übersteigenden Mehrleistung in der Weise, daß bei der Herstellung des Erstdruckes der Reinschrift zusätzlich eine halbe Seite pro gespeicherter Seite zu rechnen ist. Mit dieser Pauschalierung sind auch alle anderen Arbeiten, die für die Bedienung eines Textverarbeitungsgerätes und für die Herstellung von Ausdrucken erforderlich sind, abgegolten.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR12099615","since":"1981-07-01","amended_by":"BGBl. Nr. 385/1981"} -->
+<!-- {"label":"§ 3","id":"NOR40021704","since":"2002-01-01","amended_by":"BGBl. II Nr. 312/2001"} -->
 
 § 3. (1) Für jede Seite über der Normalleistung gebührt eine Schreibprämie, für jede Seite nach Ansage überdies eine Ansageprämie. Unter Ansage ist sowohl die unmittelbare mündliche Ansage als auch die mittelbare Ansage unter Verwendung eines Schallträgers zu verstehen.
-(2) Die Schreibprämie beträgt 0,037 vH und die Ansageprämie 0,0056 vH des Gehaltes (einschließlich allfälliger Teuerungszulagen) der Gehaltsstufe 2 der Dienstklasse V der Beamten der Allgemeinen Verwaltung. Für jede begonnene Zeile gebührt der aliquote Teil der Prämie. Die sich bei der Berechnung dieser Mehrleistungszulagen ergebenden Restbeträge von weniger als 5 Groschen sind zu vernachlässigen und Restbeträge von 5 Groschen und darüber auf 10 Groschen aufzurunden.
+(2) Die Schreibprämie beträgt 0,037 vH und die Ansageprämie 0,0056 vH des Gehaltes (einschließlich allfälliger Teuerungszulagen) der Gehaltsstufe 2 der Dienstklasse V der Beamten der Allgemeinen Verwaltung. Für jede begonnene Zeile gebührt der aliquote Teil der Prämie. § 7 Abs. 3 Gehaltsgesetz 1956 ist anzuwenden.
 
 ## § 4
 <!-- {"label":"§ 4","id":"NOR12096545","since":"1972-12-01"} -->
