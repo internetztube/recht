@@ -909,11 +909,13 @@ In der Entlohnungsgruppe l 3 erhöht sich diese Dienstzulage bei den in Abs.1 Z1
 (6) Vertragslehrern des Entlohnungsschemas II L an zweisprachigen Schulklassen mit der Befähigung zur Unterrichtserteilung in beiden Sprachen gebührt für die Dauer dieser Verwendung für jede Jahreswochenstunde eine Dienstzulage von 335,70S jährlich.
 
 ## § 44b
-<!-- {"label":"§ 44b","id":"NOR12101789","since":"1985-01-01","amended_by":"BGBl. Nr. 268/1985"} -->
+<!-- {"label":"§ 44b","id":"NOR12101931","since":"1985-09-01","amended_by":"BGBl. Nr. 573/1985"} -->
 
-§ 44b. (1) Vertragslehrern des Entlohnungsschemas II L, die an Polytechnischen Lehrgängen Deutsch bzw. Mathematik unterrichten, gebührt für die Dauer der Verwendung eine Dienstzulage. Diese Dienstzulage beträgt jährlich
-- 1. 5 388 S, wenn sie in einer Schülergruppe oder Klasse leistungsdifferenzierten Unterricht erteilen,
-- 2. 6 732 S, wenn sie in zwei oder mehr Schülergruppen oder Klassen leistungsdifferenzierten Unterricht erteilen.
+§ 44b. (1) An Hauptschulen, an Sonderschulen, die nach dem Lehrplan einer Hauptschule geführt werden, und in Polytechnischen Lehrgängen gebührt Vertragslehrern des Entlohnungsschemas II L, die in den Unterrichtsgegenständen Deutsch, Mathematik bzw. Lebende Fremdsprache leistungsdifferenzierten Unterricht erteilen, für die Dauer dieser Verwendung eine Dienstzulage. Diese Dienstzulage beträgt jährlich
+- 1. 5 388 S, wenn sie in einer Schülergruppe oder Klasse,
+- 2. 6 732 S, wenn sie in zwei oder mehr Schülergruppen oder Klassen im selben Unterrichtsgegenstand,
+- 3. 8 008 S, wenn sie in zwei oder mehr Schülergruppen oder Klassen in verschiedenen Unterrichtsgegenständen
+leistungsdifferenzierten Unterricht erteilen.
 (2) Vertragslehrern des Entlohnungsschemas II L, die an Berufsschulen in den leistungsdifferenzierten Pflichtgegenständen im Bereich des betriebswirtschaftlichen und fachtheoretischen Unterrichts unterrichten, gebührt für die Dauer der Verwendung eine Dienstzulage. Diese Dienstzulage beträgt jährlich
 - 1. 5 388 S, wenn sie in einer oder zwei,
 - 2. 6 732 S, wenn sie in drei oder vier,
@@ -1078,29 +1080,19 @@ Artikel IV
 (2) (Anm.: Zur Bundesforste-Dienstordnung, BGBl. Nr. 201/1969).
 
 ## Art. 5
-<!-- {"label":"Art. 5","id":"NOR12161372","since":"1983-09-01"} -->
+<!-- {"label":"Art. 5","id":"NOR12161434","since":"1985-09-01"} -->
 
 Artikel V
-(1) (Anm.: Zu den §§ 40 und 43 des Vertragsbedienstetengesetzes 1948, BGBl. Nr. 86) Die Einstufung eines unter den Anwendungsbereich des Vertragsbedienstetengesetzes 1948, BGBl. Nr. 86, fallenden Religionslehrers in die Entlohnungsgruppe l 2b 1 ist frühestens mit Wirkung vom 1. September 1983 zulässig, wenn dieser Religionslehrer die gemäß § 40 Abs. 2 oder § 43 Abs. 2 des Vertragsbedienstetengesetzes 1948 auch auf Vertragslehrer der Entlohnungsgruppe l 2b 1 anzuwendenden Erfordernisse der Anlage 1 zum BDG 1979 ausschließlich nach Z 26.2 lit. b dieser Anlage erfüllt.
-(2) (Anm.: Zu § 41 des Vertragsbedienstetengesetzes 1948, BGBl. Nr. 86) Wird ein im Abs. 1 angeführter Religionslehrer des Entlohnungsschemas I L in die Entlohnungsgruppe l 2b 1 eingestuft, so gebührt ihm abweichend vom § 41 des Vertragsbedienstetengesetzes 1948
-- 1. für die Zeit vom 1. September 1983 bis zum 30. April 1984 das für seine Entlohnungsstufe maßgebende Monatsentgelt der Entlohnungsgruppe l 2b 1, vermindert um 60 vH des Unterschiedsbetrages zwischen dem für ihn in der Entlohnungsgruppe l 2b 1 vorgesehenen Monatsentgelt und dem Monatsentgelt, das in der gleichen Entlohnungsstufe der Entlohnungsgruppe l 3 vorgesehen ist;
-- 2. für den Zeitraum vom 1. Mai 1984 bis zum 31. Dezember 1984 das für seine Entlohnungsstufe vorgesehene Monatsentgelt der Entlohnungsgruppe l 2b 1, vermindert um 30 vH des Unterschiedsbetrages zwischen dem für ihn in der Entlohnungsgruppe l 2b 1 vorgesehenen Monatsentgelt und dem Monatsentgelt, das in der gleichen Entlohnungsstufe der Entlohnungsgruppe l 3 vorgesehen ist.
-(3) (Anm.: Zu § 44 des Vertragsbedienstetengesetzes 1948, BGBl. Nr. 86) Wird ein im Abs. 1 angeführter Religionslehrer des Entlohnungsschemas II L in die Entlohnungsgruppe l 2b 1 eingestuft, so gebührt ihm abweichend vom § 44 des Vertragsbedienstetengesetzes 1948 für jede Jahreswochenstunde
-- 1. für die Zeit vom 1. September 1983 bis zum 30. April 1984 die für die Entlohnungsgruppe l 2b 1 vorgesehene Jahresentlohnung, vermindert um 60 vH des Unterschiedsbetrages zwischen der für die Entlohnungsgruppe l 2b 1 vorgesehenen Jahresentlohnung und der Jahresentlohnung, die für die Entlohnungsgruppe l 3 vorgesehen ist;
-- 2. für die Zeit vom 1. Mai 1984 bis zum 31. Dezember 1984 die für die Entlohnungsgruppe l 2b 1 vorgesehene Jahresentlohnung, vermindert um 30 vH des Unterschiedsbetrages zwischen der für die Entlohnungsgruppe l 2b 1 vorgesehenen Jahresentlohnung und der Jahresentlohnung, die für die Entlohnungsgruppe l 3 vorgesehen ist.
+(Anm.: Zu § 41 Abs.2 des Vertragsbedienstetengesetzes 1948,
+BGBl. Nr. 86)
+Art. VI der 45. Gehaltsgesetz-Novelle, BGBl. Nr. 387/1986, ist auf Vertragslehrer des Entlohnungsschemas I L sinngemäß anzuwenden.
 
 ## Art. 6
-<!-- {"label":"Art. 6","id":"NOR12161409","since":"1984-09-01"} -->
+<!-- {"label":"Art. 6","id":"NOR12161419","since":"1985-09-01"} -->
 
-Artikel VI
-(1) (Anm.: Betrifft das GG; wird hier nur wegen des Verweises im Abs. 4 gebracht.) In der Zeit vom 1. 1. September 1984 bis zum 31. Dezember 1984 ist § 59 Abs. 14a Z 2 lit. a und Z 3 lit. a des Gehaltsgesetzes 1956,
-2. 1. Jänner 1985 bis zum 31. August 1985 ist § 59 b Abs. 2 Z 2
-lit. a und Z 3 lit. a des Gehaltsgesetzes 1956 auch dann anzuwenden, wenn der Fachkoordinator zwar nicht die Unterrichtstätigkeit der Lehrer für die dort vorgesehenen fünf Schülergruppen, sondern lediglich für drei Schülergruppen zu koordinieren hat. Die Dienstzulage beträgt in diesem Fall 60 vH der dort vorgesehenen Dienstzulage.
-(2) (Anm.: Betrifft das GG; wird hier nur wegen des Verweises im Abs. 4 gebracht.) In der Zeit vom 1. 1. September 1984 bis zum 31. Dezember 1984 ist § 59 Abs. 14a Z 2 lit. a und Z 3 lit. a des Gehaltsgesetzes 1956,
-2. 1. Jänner 1985 bis zum 31. August 1986 ist § 59 b Abs. 2 Z 2
-lit. a und Z 3 lit. a des Gehaltsgesetzes 1956 auch dann anzuwenden, wenn der Fachkoordinator zwar nicht die Unterrichtstätigkeit der Lehrer für die dort vorgesehenen fünf Schülergruppen, sondern lediglich für vier Schülergruppen zu koordinieren hat. Die Dienstzulage beträgt in diesem Fall 80 vH der dort vorgesehenen Dienstzulage.
-(3) (Anm.: Betrifft das GG; wird hier nur wegen des Verweises im Abs. 4 gebracht.) Ergeben sich bei der Anwendung der Abs. 1 oder 2 Restbeträge von 50 g und mehr, so sind diese auf volle Schillingbeträge aufzurunden, ergeben sich Restbeträge von weniger als 50 g, so sind diese zu vernachlässigen.
-(4) (Anm.: Zu § 41 Abs. 2 VBG 1948) Die Abs. 1 bis 3 sind auf Vertragslehrer des Entlohnungsschemas I L sinngemäß anzuwenden.
+**Artikel VI**
+**(Anm.: aus BGBl. Nr. 573/1985, zu § 41, BGBl. Nr. 86/1948)**
+Art. VIII der 44. Gehaltsgesetz-Novelle, BGBl. Nr. 572/1985, ist auf Vertragslehrer des Entlohnungsschemas I L sinngemäß anzuwenden.
 
 ## Art. 7
 <!-- {"label":"Art. 7","id":"NOR12161344","since":"1983-09-01"} -->
