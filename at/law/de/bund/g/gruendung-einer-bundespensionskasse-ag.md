@@ -13,14 +13,14 @@ language_status: "official"
 # Gründung einer Bundespensionskasse AG
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR12092150","since":"1999-08-01"} -->
+<!-- {"label":"§ 1","id":"NOR40026597","since":"2001-12-01","amended_by":"BGBl. I Nr. 9/2002"} -->
 
 **Organisation und Aufgaben der Bundespensionskasse AG**
 § 1. (1) Der Bundesminister für Finanzen wird ermächtigt, innerhalb von zwei Jahren ab Inkrafttreten dieses Bundesgesetzes zur Übernahme von Pensionsverpflichtungen und Pensionsanwartschaften gemäß Abs. 3 eine Aktiengesellschaft als einziger Gründer zu errichten, die das Pensionskassengeschäft betreibt. Die Gesellschaft gilt nach Maßgabe der erteilten Konzession als eine Pensionskasse gemäß dem Pensionskassengesetz (PKG), BGBl. Nr. 281/1990.
 (2) Die Aktiengesellschaft führt die Firma „Bundespensionskasse AG“ (im folgenden „Gesellschaft“ genannt). Das Grundkapital der Gesellschaft beträgt 400 000 Euro; das Eigenkapital ist darüber hinaus stets so zu erhöhen, daß den Bestimmungen des § 7 Abs. 1 des Pensionskassengesetzes entsprochen wird.
 (3) Der Unternehmensgegenstand der Gesellschaft ist auf das Geschäft als betriebliche Pensionskasse
 - 1. für den Bund und dessen Anwartschafts- und Leistungsberechtigte,
-- 2. für jene Gesellschaften, an denen eine nach dem 1. Jänner 1990 begründete unmittelbare mehrheitliche Kapitalbeteiligung des Bundes besteht, und deren Anwartschafts- und Leistungsberechtigte sowie
+- 2. für jene Gesellschaften, an denen eine nach dem 1. Jänner 1990 begründete unmittelbare oder mittelbare mehrheitliche Kapitalbeteiligung des Bundes besteht, im Falle einer mittelbaren mehrheitlichen Kapitalbeteiligung des Bundes an einer Gesellschaft gilt dies allerdings nur dann, wenn die mittelbare mehrheitliche Beteiligung des Bundes an der betroffenen Gesellschaft 100 vH beträgt, und deren Anwartschafts- und Leistungsberechtigte sowie
 - 3. für jene Stiftungen, Anstalten und Fonds, die gemäß Art. 126b Abs. 1 B-VG der Kontrolle des Rechnungshofes unterliegen, und deren Anwartschafts- und Leistungsberechtigte
 beschränkt.
 (4) Die Anteile an der Gesellschaft stehen zu 100% im Eigentum des Bundes. Die Ausübung der Gesellschafterrechte an der Gesellschaft für den Bund obliegt dem Bundesminister für Finanzen.
