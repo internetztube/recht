@@ -83,31 +83,40 @@ Die Ausbildung zum Facharbeiter erfolgt durch:
 - 6. Einschlägige praktische Tätigkeit und Facharbeiterprüfung (§ 14 Abs. 1).
 
 ## § 6
-<!-- {"label":"§ 6","id":"LBG12004639","since":"1993-06-28"} -->
+<!-- {"label":"§ 6","id":"LBG40001281","since":"2001-06-20","amended_by":"LGBl. Nr. 19/2001"} -->
 
 **§ 6**
 **Lehre**
 (1) Die Ausbildung zum Facharbeiter hat grundsätzlich durch die Lehre zu erfolgen; Lehrlinge dürfen nur in einem anerkannten Lehrbetrieb (§ 8 Abs. 1) von einem anerkannten Lehrberechtigten (§ 8 Abs. 2) ausgebildet werden. Die Lehre wird durch die erfolgreiche Ablegung der Facharbeiterprüfung abgeschlossen.
-(2) Die Lehrzeit dauert grundsätzlich drei Jahre. Die Verlängerung der Lehrzeit um höchstens ein Jahr ist von der land- und forstwirtschaftlichen Lehrlings- und Fachausbildungsstelle bei Wiederholung einer Berufsschulklasse oder nicht bestandener Facharbeiterprüfung zu genehmigen.
-(3) Die Lehre kann in mehreren Betrieben zurückgelegt werden; eine gleichzeitige Ausbildung in mehreren Betrieben ist jedoch nicht zulässig.
+(2) Die Lehrzeit dauert grundsätzlich drei Jahre. Die Verlängerung der Lehrzeit um höchstens ein Jahr ist von der land- und forstwirtschaftlichen Lehrlings- und Fachausbildungsstelle bei Wiederholung einer Berufsschulklasse oder nicht bestandener Facharbeiterprüfung zu genehmigen. Die Lehrzeit kann bei vorzeitiger Ablegung der Facharbeiterprüfung gemäß § 13 Abs. 2 und 3 verkürzt werden.
+(3) Die Lehre kann in mehreren Betrieben zurückgelegt werden; eine gleichzeitige Ausbildung in mehreren Betrieben ist jedoch nicht zulässig. Zum Erwerb besonderer Fertigkeiten und Kenntnisse kann einvernehmlich unter Beibehaltung des Lehrvertrages mit Zustimmung der land- und forstwirtschaftlichen Lehrlings- und Fachausbildungsstelle eine ergänzende Ausbildung in der Dauer von höchstens vier Monaten in einem in- oder ausländischen Betrieb, der nach den einschlägigen Vorschriften als Lehrbetrieb anerkannt ist, ohne Verlängerung der Lehrzeit vereinbart werden.
 
 ## § 7
-<!-- {"label":"§ 7","id":"LBG12004640","since":"1993-06-28"} -->
+<!-- {"label":"§ 7","id":"LBG40001282","since":"2001-06-20","amended_by":"LGBl. Nr. 19/2001"} -->
 
 **§ 7**
-**Anrechnung von Lehrzeiten**
+**Anrechnung von Lehr- und Schulzeiten**
 (1) Auf die Lehrzeit sind anzurechnen:
-- 1. die in einem anderen Lehrberuf der Land- und Forstwirtschaft zurückgelegte Zeit;
+- 1. die in einem anderen Lehrberuf der Land- und Forstwirtschaft zurückgelegte Lehrzeit;
 - 2. eine außerhalb der Land- und Forstwirtschaft zurückgelegte Lehrzeit;
 - 3. der Besuch einer mittleren oder höheren allgemein- oder berufsbildenden Lehranstalt.
-(2) Die land- und forstwirtschaftliche Lehrlings- und Fachausbildungsstelle hat auf Antrag das Ausmaß der Anrechnung im Einzelfall zu bestimmen; sie hat dabei zu berücksichtigen:
-- 1. die Dauer des Lehrverhältnisses;
-- 2. die Dauer der Schulzeit;
-- 3. die Verwertbarkeit der im vorangegangenen Lehrverhältnis oder
-Schulbesuch vermittelten Lehrinhalte (Kenntnisse und Fertigkeiten).
-(3) Die Dauer des erfolgreichen Besuches einer land- und forstwirtschaftlichen Fachschule sowie einer höheren land- und forstwirtschaftlichen Lehranstalt nach Absolvierung der allgemeinen Schulpflicht ist auf die Lehrzeit in der Hauptfachrichtung zur Gänze anzurechnen.
-(4) Die Dauer des Besuches von nicht einschlägigen oder nicht erfolgreich abgeschlossenen Schulstufen einer land- und forstwirtschaftlichen Fachschule oder einer höheren land- und forstwirtschaftlichen Lehranstalt ist je nach Verwertbarkeit der vermittelten Lehrinhalte im Ausmaß von höchstens zwei Drittel anzurechnen.
-(5) Das Höchstausmaß der Anrechnung einer in einem anderen Lehrberuf zurückgelegten Lehrzeit darf jedoch zwei Jahre nicht übersteigen.
+(2) Die Lehrzeit verkürzt sich um ein Jahr, wenn der Lehrling nachweist, dass er
+- 1. eine höhere Schule oder eine mindestens dreijährige berufsbildende mittlere Schule abgeschlossen hat, oder
+- 2. eine Facharbeiterprüfung in einem anderen landwirtschaftlichen Lehrberuf abgelegt hat, oder
+- 3. eine die Facharbeiterprüfung ersetzende Ausbildung absolviert hat (§ 15 Abs. 1) oder
+- 4. eine Lehrabschlussprüfung in einem dem Berufsausbildungsgesetz, BGBl. Nr. 142/1969, idF des Gesetzes BGBl. I Nr. 100/1998, unterliegenden Lehrberuf
+abgelegt hat.
+(3)Lehrberufe, die aufgrund dieses Gesetzes oder anderer Rechtsvorschriften des Bundes oder der Länder eingerichtet sind, können durch Verordnung der land- und forstwirtschaftlichen Lehrlings- und Fachausbildungsstelle zu Lehrberufen nach diesem Gesetz verwandt gestellt werden, wenn gleiche oder ähnliche Roh- und Hilfsstoffe und Werkzeuge verwendet werden oder Tätigkeiten zu verrichten sind, die gleiche oder ähnliche Arbeitsgänge erfordern. Bei einem hohen Verwandtschaftsgrad kann der Entfall der Facharbeiterprüfung oder von Prüfungsteilen, bei einem geringeren Verwandtschaftsgrad eine Ergänzungsprüfung festgelegt werden.
+(4) Für die Festsetzung des Ausmaßes der Anrechnungen von Lehrzeiten verwandt gestellter Lehrberufe in den einzelnen Lehrjahren ist maßgebend, ob und in welchem Umfang in den verwandt gestellten Lehrberufen während der einzelnen Lehrjahre gleiche oder ähnliche Roh- und Hilfsstoffe und Werkzeuge verwendet werden oder Tätigkeiten zu verrichten sind, die gleiche oder ähnliche Arbeitsgänge erfordern; hiebei ist auf die Ausbildungsordnungen (§ 24) Bedacht zu nehmen.
+(5) Ist keine Verwandtstellung von Lehrberufen erfolgt, entscheidet die land- und forstwirtschaftliche Lehrlings- und Fachausbildungsstelle im Einzelfall, unter welchen Voraussetzungen
+- 1. Lehrzeiten aus Lehrberufen außerhalb der Land- und Forstwirtschaft oder
+- 2. in der Land- und Forstwirtschaft zurückgelegte Lehr- oder Schulzeiten
+angerechnet werden können. Dabei hat sie zu berücksichtigen:
+- 1. die Dauer des vorangegangenen Lehrverhältnisses,
+- 2. die Dauer der Schulzeit und
+- 3. die Verwertbarkeit der im vorangegangenen Lehrverhältnis oder Schulbesuch vermittelten Lehrinhalte (Kenntnisse und Fertigkeiten).
+(6) Die Dauer des erfolgreichen Besuches einer land- und forstwirtschaftlichen Fachschule sowie einer höheren land- und forstwirtschaftlichen Lehranstalt nach Absolvierung der allgemeinen Schulpflicht ist auf die Lehrzeit in der Hauptfachrichtung zur Gänze anzurechnen.
+(7) Die Dauer des Besuches von nicht einschlägigen oder nicht erfolgreich abgeschlossenen Schulstufen einer land- und forstwirtschaftlichen Fachschule oder einer höheren land- und forstwirtschaftlichen Lehranstalt ist je nach Verwertbarkeit der vermittelten Lehrinhalte im Ausmaß von höchstens zwei Drittel anzurechnen.
 
 ## § 8
 <!-- {"label":"§ 8","id":"LBG12004641","since":"1993-06-28"} -->
@@ -162,26 +171,28 @@ Die land- und forstwirtschaftliche Lehrlings- und Fachausbildungsstelle hat ein 
 (3) Ist die Durchführung eines Fachkurses in einem Lehrberuf nicht möglich, so hat der Lehrling nach Anordnung der land- und forstwirtschaftlichen Lehrlings- und Fachausbildungsstelle einen fachlich verwandten Kurs im Rahmen der bäuerlichen Erwachsenenbildung zu besuchen.
 
 ## § 13
-<!-- {"label":"§ 13","id":"LBG12004646","since":"1993-06-28"} -->
+<!-- {"label":"§ 13","id":"LBG40001283","since":"2001-06-20","amended_by":"LGBl. Nr. 19/2001"} -->
 
 **§ 13**
 **Zulassung zur Facharbeiterprüfung, Berufsbezeichnung**
 (1) Die land- und forstwirtschaftliche Lehrlings- und Fachausbildungsstelle hat über Antrag zur Facharbeiterprüfung zuzulassen:
 - 1. Lehrlinge nach ordnungsgemäßer Beendigung der Lehrzeit und erfolgreichem Besuch der Berufsschule oder von Fachkursen;
-- 2. Fachschüler mit einer Ausbildung, durch die gemäß § 15 Abs. 2 die Lehre ersetzt wird.
-(2) Der Lehrling ist auch zur Facharbeiterprüfung innerhalb der letzten 8 Wochen der festgesetzten Lehrzeit, jedoch nach dem erfolgreichen Besuch der vorgeschriebenen Berufsschule oder Fachkurse, zuzulassen.
-(3) Die erfolgreiche Ablegung der Facharbeiterprüfung berechtigt zur Berufsbezeichnung “Facharbeiter” in Verbindung mit der Bezeichnung des Lehrberufs (§ 4).
+- 2. Fachschüler mit einer Ausbildung, durch die gemäß § 15 Abs. 2 die Lehre ersetzt wird;
+- 3. Prüfungswerber, die das 20. Lebensjahr vollendet haben und insgesamt eine mindestens zweijährige praktische Tätigkeit in dem einschlägigen Zweig der Land- und Forstwirtschaft glaubhaft machen sowie erfolgreich einen Vorbereitungslehrgang von mindestens 140 Stunden besucht haben.
+(2) Der Lehrling ist auch zur Facharbeiterprüfung innerhalb der letzten zehn Wochen der festgesetzten Lehrzeit, jedoch nach dem erfolgreichen Besuch der vorgeschriebenen Berufsschule oder Fachkurse, zuzulassen.
+(3) Weiters können Prüfungswerber, die die Berufsschule erfolgreich abgeschlossen haben, bereits ab Beginn ihres letzten Lehrjahres die Zulassung zur Facharbeiterprüfung beantragen und auch antreten, wenn der Lehrberechtigte dem Antrag auf Zulassung zur vorzeitigen Ablegung der Facharbeiterprüfung zustimmt oder das Lehrverhältnis einvernehmlich gelöst wurde oder vor Ablauf der vereinbarten Lehrzeit geendet hat.
+(4) Die erfolgreiche Ablegung der Facharbeiterprüfung berechtigt zur Berufsbezeichnung “Facharbeiter” in Verbindung mit der Bezeichnung des Lehrberufs (§ 4).
 
 ## § 14
-<!-- {"label":"§ 14","id":"LBG12004647","since":"1993-06-28"} -->
+<!-- {"label":"§ 14","id":"LBG40001284","since":"2001-06-20","amended_by":"LGBl. Nr. 19/2001"} -->
 
 **§ 14**
 **Nachsicht von den Zulassungsvoraussetzungen**
-(1) Die Landesregierung hat die für die Zulassung zur Facharbeiterprüfung geforderte dreijährige Lehrzeit nachzusehen, wenn der Nachsichtweber das 21. Lebensjahr vollendet hat, er wenigstens drei Jahre im betreffenden Ausbildungsgebiet in einer Weise praktisch tätig war, die eine hinlängliche tatsächliche Befähigung als gegeben erscheinen läßt und er den erfolgreichen Besuch eines Vorbereitungskurses mit einer Gesamtdauer von mindestens 140 Unterrichtsstunden nachweisen kann.
+(1) Die Landesregierung hat die für die Zulassung zur Facharbeiterprüfung geforderte dreijährige Lehrzeit nachzusehen, wenn der Nachsichtswerber nach Erfüllung der allgemeinen Schulpflicht wenigstens vier Jahre im betreffenden Ausbildungsgebiet in einer Weise praktisch tätig war, die eine hinreichende tatsächliche Befähigung als gegeben erscheinen lässt und er den erfolgreichen Besuch eines Vorbereitungskurses mit einer Gesamtdauer von mindestens 140 Unterrichtsstunden nachweisen kann.
 (2) Vor Erteilung der Nachsicht ist die land- und forstwirtschaftliche Lehrlings- und Fachausbildungsstelle zu hören.
 
 ## § 15
-<!-- {"label":"§ 15","id":"LBG12004648","since":"1993-06-28"} -->
+<!-- {"label":"§ 15","id":"LBG40001285","since":"2001-06-20","amended_by":"LGBl. Nr. 19/2001"} -->
 
 **§ 15**
 **Ersatz der Lehre und/oder der Facharbeiterprüfung**
@@ -189,7 +200,10 @@ Die land- und forstwirtschaftliche Lehrlings- und Fachausbildungsstelle hat ein 
 - 1. den erfolgreichen Besuch einer mindestens dreijährigen land- und forstwirtschaftlichen Fachschule und eine mindestens einjährige einschlägige praktische Tätigkeit in der Hauptfachrichtung;
 - 2. den erfolgreichen Besuch einer höheren land- und forstwirtschaftlichen Lehranstalt oder der Universität für Bodenkultur in den einschlägigen Ausbildungsbereichen.
 (2) Die Lehre wird durch den Besuch einer land- und forstwirtschaftlichen Fachschule ersetzt, soweit mit diesem der erfolgreiche Besuch einer Berufsschule erfüllt wird, wenn die Zeiten des Fachschulbesuches nach der allgemeinen Schulpflicht und der einschlägigen praktischen Tätigkeit oder Lehrzeit zusammen mindestens 36 Monate umfassen.
-(3) Der theoretische Teil der Facharbeiterprüfung wird durch den erfolgreichen Besuch von mindestens drei Schulstufen einer höheren land- und forstwirtschaftlichen Lehranstalt oder einer land- und forstwirtschaftlichen Fachschule ersetzt, soweit damit die Berufsschulpflicht erfüllt wird und der erforderliche praktische Teil der Facharbeiterprüfung binnen fünf Jahren nach dem Schulabgang(-abschluß) erfolgreich abgelegt wird.
+(3) Der theoretische Teil der Facharbeiterprüfung wird durch den erfolgreichen Besuch
+- 1. von mindestens drei Schulstufen einer höheren land- und forstwirtschaftlichen Lehranstalt oder
+- 2. einer land- und forstwirtschaftlichen Fachschule, soweit damit die Berufsschulpflicht erfüllt wird,
+ersetzt.
 (4) Die land- und forstwirtschaftliche Lehrlings- und Fachausbildungsstelle hat die Hauptfachrichtung (Abs. 1 Z 1) und einschlägigen Ausbildungsbereiche (Abs. 1 Z 2) durch Verordnung zu bestimmen; dabei ist auf die Lehrpläne, Ausbildungsinhalte, Studienordnungen und abgelegte Prüfungen Bedacht zu nehmen.
 
 ## § 16
@@ -255,7 +269,7 @@ Die land- und forstwirtschaftliche Lehrlings- und Fachausbildungsstelle hat ein 
 (2) Hat ein Facharbeiter besondere Fähigkeiten im Sinne des § 18 erworben und kann er neben allgemeinen Kenntnissen in seinem Ausbildungsberuf besondere Kenntnisse auf diesem Fachgebiet nachweisen, so erwirbt er die Bezeichnung “Meister” mit der Bezeichnung des betreffenden Fachgebietes.
 
 ## § 22
-<!-- {"label":"§ 22","id":"LBG12004655","since":"1993-06-28"} -->
+<!-- {"label":"§ 22","id":"LBG40001286","since":"2001-06-20","amended_by":"LGBl. Nr. 19/2001"} -->
 
 **4. Abschnitt**
 **Land- und forstwirtschaftliche Lehrlings- und Fachausbildungsstelle**
@@ -264,16 +278,13 @@ Die land- und forstwirtschaftliche Lehrlings- und Fachausbildungsstelle hat ein 
 (1) Auf dem Gebiete des Lehrlingswesens ist die Landwirtschaftskammer unter Mitwirkung der beruflichen Vertretungen der Dienstnehmer in der Land-und Forstwirtschaft berufen:
 - 1. zur Ausarbeitung von Lehrbedingungen und Festsetzung der Lehrlingsentschädigung, soweit diese nicht in Kollektivverträgen festgesetzt sind;
 - 2. zur Durchführung von Fach- und Vorbereitungskursen;
-- 3. zur Erstellung eines Berufsausbildungsplanes über Fachkurse und
-sonstige Ausbildungsmaßnahmen für das folgende Schuljahr;
+- 3. zur Erstellung eines Berufsausbildungsplanes über Fachkurse und sonstige Ausbildungsmaßnahmen für das folgende Schuljahr;
 - 4. zur Abhaltung von Prüfungen;
-- 5. zur Genehmigung der Verlängerung der Lehrzeit auf Grund einer
-nichtbestandenen Facharbeiterprüfung oder Wiederholung einer Berufsschulklasse;
+- 5. zur Genehmigung der Verlängerung der Lehrzeit auf Grund einer nichtbestandenen Facharbeiterprüfung oder Wiederholung einer Berufsschulklasse;
 - 6. zur Anerkennung der Lehrberechtigten, Ausbilder und Lehrbetriebe und zum Widerruf dieser Anerkennung;
 - 7. zur Führung der Lehrlingsstammrollen;
-- 8. zur Genehmigung der Lehrverträge, zur Eintragung der Lehrlinge
-in die Lehrlingsstammrolle, zur Zustimmung zur Auflösung eines Lehrverhältnisses und zum Lehrstellenwechsel;
-- 9. zur Erlassung einer Ausbildungs- und Prüfungsordnung (§ 24);
+- 8. zur Anrechnung von Lehr- und Schulzeiten, zur Genehmigung der Lehrverträge, zur Eintragung der Lehrlinge in die Lehrlingsstammrolle, zur Zustimmung zur Auflösung eines Lehrverhältnisses und zum Lehrstellenwechsel;
+- 9. zur Erlassung von Verordnungen;
 - 10. zur Erlassung der Behaltepflicht oder Bewilligung zur Kündigung vor Ablauf der Behaltepflicht gemäß § 123 Abs. 7 LArbO.
 (2) Zur Durchführung dieser Aufgaben ist bei der Landwirtschaftskammer eine “Land- und forstwirtschaftliche Lehrlings- und Fachausbildungsstelle” einzurichten. Diese führt ihre Geschäfte unter der Leitung eines Ausschusses.
 (3) Der Ausschuß besteht aus einem von der Landesregierung zu bestellenden Vorsitzenden und einem Stellvertreter und je drei Vertretern mit je einem Ersatzmann der land- und forstwirtschaftlichen Dienstgeber und Dienstnehmer; diese werden von der Landesregierung auf die Dauer von fünf Jahren berufen. Den Sitzungen des Ausschusses ist ein von der Landesregierung zu entsendender, mit den Angelegenheiten des land- und forstwirtschaftlichen Schul- und Berufsausbildungswesens vertrauter Bediensteter und ein Vertreter der Land- und Forstwirtschaftsinspektion des Amtes der Landesregierung mit beratender Stimme beizuziehen. Die Mitgliedschaft zum Ausschuß ist ein Ehrenamt.
