@@ -1942,32 +1942,27 @@ in allen diesen Fällen jedoch mindestens mit dem 1,1667fachen dieser Rente;
 (7) Bis zur Neuregelung der Behandlung der Beiträge im Ausgleichs- und Konkursverfahren in der Ausgleichs- und der Konkursordnung ist die Verordnung über die Rangstellung der Beitragsrückstände in der Sozialversicherung im Konkursverfahren vom 7. Mai 1942, Deutsches RGBl. I S. 330, weiter anzuwenden.
 
 ## Art. 2
-<!-- {"label":"Art. 2","id":"NOR12161071","since":"1985-01-01","amended_by":"BGBl. Nr. 484/1984"} -->
+<!-- {"label":"Art. 2","id":"NOR12161101","since":"1989-01-01"} -->
 
 **Artikel II**
 **Übergangsbestimmungen**
-**(Anm.: aus BGBl. Nr. 282/1981, zu BGBl. Nr. 189/1955)**
-(1) Die Antragstellung für die Selbstversicherung gemäß § 18 des Allgemeinen Sozialversicherungsgesetzes der Personen, die aufgrund des § 18 Abs. 2 des Allgemeinen Sozialversicherungsgesetzes in der Fassung des Art. I Z 1 zur Selbstversicherung erstmals berechtigt werden, ist auch in den Fällen zulässig, in denen die Antragsfrist gemäß § 18 Abs. 4 des Allgemeinen Sozialversicherungsgesetzes am 1. Juni 1981 noch nicht abgelaufen ist.
-(2) Der Anspruch auf die Leistungen der Krankenversicherung für Personen, die am 31. Mai 1981 als Angehörige galten, nach den Bestimmungen dieses Bundesgesetzes aber nicht mehr als Angehörige gelten, bleibt auch über das Ende der Angehörigeneigenschaft aufrecht, solange die Voraussetzungen für den am 31. Mai 1981 bestandenen Leistungsanspruch gegeben sind.
-(3) Die Bestimmungen des § 123 Abs. 2 und Abs. 7 des Allgemeinen Sozialversicherungsgesetzes in der Fassung des Art. I Z 6 gelten ab 1. Juni 1981 auch für Versicherungsfälle, die vor dem 1. Juni 1981 eingetreten sind. Das gleiche gilt, bezogen auf den Wirksamkeitsbeginn der entsprechenden Satzungsbestimmung, für Versicherungsfälle von Personen, die auf Grund des § 123 Abs. 8 des Allgemeinen Sozialversicherungsgesetzes in der Fassung des Art. I Z 6 durch die Satzung den Angehörigen gleichgestellt werden.
-(4) Die Bestimmungen der §§ 213, 215 und 220 des Allgemeinen Sozialversicherungsgesetzes in der Fassung des Art. I Z 9, 10 und 13 sind hinsichtlich des Anspruches auf Witwerbeihilfe bzw. Witwerrente nur anzuwenden, wenn der Versicherungsfall nach dem 31. Mai 1981 eingetreten ist.
-(5) Der unter Anwendung der im Abs. 4 bezeichneten Bestimmungen zu bemessende Betrag einer Witwerrente gemäß § 215 des Allgemeinen Sozialversicherungsgesetzes in der Fassung des Art. I Z 10 gebührt unter Bedachtnahme auf § 108g des Allgemeinen Sozialversicherungsgesetzes ab 1. Juni 1981 zu einem Drittel, ab 1. Jänner 1989 zu zwei Drittel und ab 1. Jänner 1995 in voller Höhe.
-(6) Die Bestimmung des § 215a des Allgemeinen Sozialversicherungsgesetzes in der Fassung des Art. I Z 11 ist nur in den Fällen anzuwenden, in denen die Wiederverehelichung nach dem 31. Mai 1981 erfolgt.
-(7) Die Bestimmungen der §§ 258, 264, 267 und 269 des Allgemeinen Sozialversicherungsgesetzes in der Fassung des Art. I Z 14, 17, 19 und 20 sind hinsichtlich des Anspruches auf Witwerpension nur anzuwenden, wenn der Versicherungsfall nach dem 31. Mai 1981 eingetreten ist.
-(8) Der unter Anwendung der im Abs. 7 bezeichneten Bestimmungen zu bemessende Betrag einer Witwerpension gemäß § 258 des Allgemeinen Sozialversicherungsgesetzes in der Fassung des Art. I Z 14 gebührt unter Bedachtnahme auf § 108h des Allgemeinen Sozialversicherungsgesetzes ab 1. Juni 1981 zu einem Drittel, ab 1. Jänner 1989 zu zwei Drittel und ab 1. Jänner 1995 in voller Höhe. Die Teilung erstreckt sich verhältnismäßig auf den als Grundbetrag und den als Steigerungsbetrag geltenden Betrag.
-(9) Die Abs. 5 und 8 gelten nicht für Witwerrenten bzw. Witwerpensionen, die auch bei Weitergeltung der am 31. Mai 1981 in Geltung gestandenen Fassung des § 216 bzw. des § 259 des Allgemeinen Sozialversicherungsgesetzes gebührt hätten.
-(10) Die Bestimmungen der §§ 261 Abs. 4, 284 Abs. 4 und 285 Abs. 4 des Allgemeinen Sozialversicherungsgesetzes in der Fassung des Art. I Z 16, 22 bzw. 23 sind nur in den Fällen anzuwenden, in denen der Stichtag nach dem 31. Mai 1981 liegt.
-(11) Die Bestimmung des § 265 des Allgemeinen Sozialversicherungsgesetzes in der Fassung des Art. I Z 18 ist nur in den Fällen anzuwenden, in denen die Wiederverehelichung nach dem 31. Mai 1981 erfolgt.
+**(Anm.: aus BGBl. Nr. 749/1988, zu BGBl. Nr. 189/1955)**
+(1) § 239 des Allgemeinen Sozialversicherungsgesetzes in der am 31. Dezember 1987 in Geltung gestandenen Fassung ist von Amts wegen weiterhin auf männliche Versicherte der Geburtsjahrgänge bis 1927 und auf weibliche Versicherte der Geburtsjahrgänge bis 1932 anzuwenden, wenn dies für den Versicherten (die Versicherte) günstiger ist; die Rechtskraft bereits ergangener Entscheidungen steht dem nicht entgegen.
+(2) Auf Grund des § 502 Abs. 4 des Allgemeinen Sozialversicherungsgesetzes in der Fassung der 44. Novelle zum Allgemeinen Sozialversicherungsgesetz, BGBl. Nr. 609/1987, nachentrichtete Beiträge sind vom zuständigen Sozialversicherungsträger von Amts wegen rückzuerstatten, sofern der Versicherte als Pflichtbeitragszeiten geltende Zeiten gemäß § 502 Abs. 1 des Allgemeinen Sozialversicherungsgesetzes nachweist.
 
 ## Art. 3
-<!-- {"label":"Art. 3","id":"NOR12161088","since":"1985-01-01"} -->
+<!-- {"label":"Art. 3","id":"NOR12161102","since":"1989-01-01"} -->
 
 **Artikel III**
-**Stützbeträge aus dem Ausgleichsfonds der Krankenversicherungsträger**
-**(Anm.: aus BGBl. Nr. 217/1985, zu BGBl. Nr. 189/1955)**
-(1) Die Gebietskrankenkassen, die Versicherungsanstalt des österreichischen Bergbaues und die Sozialversicherungsanstalt der gewerblichen Wirtschaft als Träger der Krankenversicherung erhalten aus der Rücklage des Ausgleichsfonds der Krankenversicherungsträger gemäß Abs. 3 für das Geschäftsjahr 1987 Stützbeträge von insgesamt 300 Millionen Schilling.
-(2) Der jedem Träger der Krankenversicherung gemäß Abs. 1 gebührende Anteil an den Stützbeträgen richtet sich nach dem Verhältnis seiner Überweisungen gemäß Artikel II Abs. 2 an den Ausgleichsfonds der Krankenversicherungsträger zur Gesamtüberweisung aller im Abs. 1 bezeichneten Träger der Krankenversicherung in den Jahren 1985 bis 1987. Der Stützbetrag ist bis Ende Juni 1987 auf der Basis der Überweisungen in den Jahren 1985 und 1986 zu bevorschussen, die endgültige Abrechnung ist bis Ende Juni 1988 vorzunehmen.
-(3) Aus der Rücklage gemäß § 447a Abs. 5 des Allgemeinen Sozialversicherungsgesetzes sind jeweils am 1. April der Jahre 1985 bis 1987 je 100 Millionen Schilling einer gesonderten Rücklage zuzuführen. Diese Rücklage ist ausschließlich für die Stützbeträge gemäß Abs. 1 zu verwenden.
+**Schlußbestimmungen**
+**(Anm.: aus BGBl. Nr. 749/1988, zu BGBl. Nr. 189/1955)**
+(1) Für das Geschäftsjahr 1988 beträgt der Finanzierungsrahmen gemäß § 80 Abs. 2 lit. b des Allgemeinen Sozialversicherungsgesetzes in der Fassung des Art. I Z 3
+- 1. für die Pensionsversicherungsanstalt der Arbeiter und die Pensionsversicherungsanstalt der Angestellten je 12 Millionen Schilling;
+- 2. für die Versicherungsanstalt der österreichischen Eisenbahnen und die Versicherungsanstalt des österreichischen Bergbaues als Träger der Pensionsversicherung je 5 Millionen Schilling.
+(2) Soweit nach sozialversicherungsrechtlichen Vorschriften Einheitswerte land(forst)wirtschaftlicher Betriebe heranzuziehen sind, sind hiebei Änderungen dieser Einheitswerte anläßlich der Hauptfeststellung zum 1. Jänner 1988 für die Zeit vor dem 1. Jänner 1990 nicht zu berücksichtigen.
+(3) Dem Art. VI der 44. Novelle zum Allgemeinen Sozialversicherungsgesetz, BGBl. Nr. 609/1987, wird folgender Abs. 20 angefügt:
+„(20) § 23 Abs. 3 dritter Satz des Bauern-Sozialversicherungsgesetzes in der am 31. Dezember 1987 in Geltung gestandenen Fassung ist zur Bildung des Versicherungswertes im Rahmen der Ermittlung des Nettoeinkommens aus einem land(forst)wirtschaftlichen Betrieb gemäß § 292 Abs. 5 des Allgemeinen Sozialversicherungsgesetzes weiterhin anzuwenden, wenn diese Bestimmung bei Ansprüchen auf Ausgleichszulagen, die am 31. Dezember 1987 bereits festgestellt waren, für die Ermittlung des Nettoeinkommens herangezogen worden ist.“
+(4) Der Reservefonds gemäß § 64 des Arbeitslosenversicherungsgesetzes 1977 (AlVG), BGBl. Nr. 609, zuletzt geändert mit dem Bundesgesetz BGBl. Nr. 615/1987, hat unbeschadet des § 64 Abs. 4 AlVG im Jahre 1989 einmalig 22,7 vH des Aufwandes für Arbeitslosengeld, Notstandshilfe und Sondernotstandshilfe (ausgenommen den Aufwand für Vorschüsse gemäß § 23 AlVG) einschließlich der hierauf entfallenden Krankenversicherungsbeiträge für das Jahr 1989, abzüglich der Überweisung gemäß § 447g Abs. 3 lit. a des Allgemeinen Sozialversicherungsgesetzes an den Ausgleichsfonds der Träger der Pensionsversicherung zu überweisen. Als Vorschuß sind 600 Millionen Schilling am 20. April 1989 und 600 Millionen Schilling am 20. September 1989 an den Ausgleichsfonds zu überweisen. § 447g Abs. 3 lit. a des Allgemeinen Sozialversicherungsgesetzes wird hiedurch nicht berührt.
 
 ## Art. 4
 <!-- {"label":"Art. 4","id":"NOR12161083","since":"1988-01-01","amended_by":"BGBl. Nr. 609/1987"} -->
