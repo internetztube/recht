@@ -169,10 +169,10 @@ language_status: "official"
 - 4. alle Tatsachen und Umstände, die Einrichtungen der im § 9 genannten Art betreffen und nach § 23 von Bedeutung sein können, dem zuständigen Amt der Landesregierung.
 
 ## § 23
-<!-- {"label":"§ 23","id":"NOR12007924","since":"1974-01-09"} -->
+<!-- {"label":"§ 23","id":"NOR40021192","since":"2002-01-01","amended_by":"BGBl. I Nr. 98/2001"} -->
 
-Strafbestimmungen
-§ 23. Wer ein Staatsgrenzzeichen oder eine Einrichtung der im § 9 genannten Art unbefugt zerstört, verändert, entfernt, versetzt, beschädigt oder in der Benützbarkeit beeinträchtigt, begeht, sofern nicht ein gerichtlich zu ahndender Tatbestand vorliegt, eine Verwaltungsübertretung und ist mit einer Geldstrafe bis zu 5000 S oder mit Arrest bis zu zwei Wochen zu bestrafen. Diese Verwaltungsübertretung ist auch dann strafbar, wenn sie im Ausland begangen wird.
+**Strafbestimmungen**
+§ 23. Wer ein Staatsgrenzzeichen oder eine Einrichtung der im § 9 genannten Art unbefugt zerstört, verändert, entfernt, versetzt, beschädigt oder in der Benützbarkeit beeinträchtigt, begeht, sofern nicht ein gerichtlich zu ahndender Tatbestand vorliegt, eine Verwaltungsübertretung und ist mit einer Geldstrafe bis zu 360 Euro oder mit Arrest bis zu zwei Wochen zu bestrafen. Diese Verwaltungsübertretung ist auch dann strafbar, wenn sie im Ausland begangen wird.
 
 ## § 24
 <!-- {"label":"§ 24","id":"NOR12007925","since":"1974-01-09"} -->
@@ -180,9 +180,9 @@ Strafbestimmungen
 § 24. Der Bestrafung nach § 23 unterliegt auch, wer vorsätzlich Maßnahmen nach § 2, 3, 9 oder 11 oder die Ausübung der in den §§ 12 und 13 genannten Berechtigungen verhindert oder beeinträchtigt. Seine strafgerichtliche Verantwortlichkeit bleibt unberührt.
 
 ## § 25
-<!-- {"label":"§ 25","id":"NOR12007926","since":"1974-01-09"} -->
+<!-- {"label":"§ 25","id":"NOR40021193","since":"2002-01-01","amended_by":"BGBl. I Nr. 98/2001"} -->
 
-§ 25. Wer dem § 4 oder dem § 10 Abs. 2 zuwiderhandelt, begeht, sofern nicht ein gerichtlich zu ahndender Tatbestand vorliegt, eine Verwaltungsübertretung und ist mit einer Geldstrafe bis zu 500 S oder mit Arrest bis zu drei Tagen zu bestrafen.
+§ 25. Wer dem § 4 oder dem § 10 Abs. 2 zuwiderhandelt, begeht, sofern nicht ein gerichtlich zu ahndender Tatbestand vorliegt, eine Verwaltungsübertretung und ist mit einer Geldstrafe bis zu 36 Euro oder mit Arrest bis zu drei Tagen zu bestrafen.
 
 ## § 26
 <!-- {"label":"§ 26","id":"NOR12007927","since":"1974-01-09"} -->
