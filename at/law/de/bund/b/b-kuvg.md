@@ -242,11 +242,11 @@ zu errichten, zu erwerben und zu betreiben oder sich an solchen Einrichtungen zu
 (2) Im Falle einer Totgeburt gebührt das Wochengeld im Ausmaß von 45 v. H. der Bemessungsgrundlage nach Abs. 3.
 (3) Als Bemessungsgrundlage gilt die Beitragsgrundlage (§ 19) im Monat des Eintrittes des Versicherungsfalles zuzüglich eines Sechstels dieser Beitragsgrundlage, höchstens jedoch eines Sechstels der Höchstbeitragsgrundlage.
 
-## § 80
-<!-- {"label":"§ 80","id":"NOR12095560","since":"1967-07-01"} -->
+## § 81
+<!-- {"label":"§ 81","id":"NOR12095561","since":"1982-01-01","amended_by":"BGBl. Nr. 592/1981"} -->
 
-**Entbindungsbeitrag**
-§ 80. Als Entbindungsbeitrag gebühren für jedes Kind sowie für jede Totgeburt 10 v. H. der Bemessungsgrundlage nach § 79 Abs. 3.
+**Wochengeld beim Tod der Wöchnerin**
+§ 81. Stirbt eine Wöchnerin bei der Entbindung oder innerhalb von drei Monaten danach, so wird das gebührende Wochengeld an denjenigen gezahlt, der für den Unterhalt des Kindes sorgt.
 
 ## § 84
 <!-- {"label":"§ 84","id":"NOR12095564","since":"1973-01-01"} -->
@@ -254,6 +254,12 @@ zu errichten, zu erwerben und zu betreiben oder sich an solchen Einrichtungen zu
 **Bestattungskostenbeitrag**
 § 84. (1) Beim Tode des Versicherten oder des sonst nach § 55 Anspruchsberechtigten oder eines Angehörigen (§ 56) wird Bestattungskostenbeitrag gewährt.
 (2) Gebührt auf Grund dienstrechtlicher Vorschriften ein Todesfallbeitrag, so besteht kein Anspruch auf Bestattungskostenbeitrag.
+
+## § 86
+<!-- {"label":"§ 86","id":"NOR12095566","since":"1982-01-01"} -->
+
+**Höhe des Bestattungskostenbeitrages**
+§ 86. Der Bestattungskostenbeitrag beträgt beim Tode des Versicherten (des sonst nach § 55 Anspruchsberechtigten) oder eines Angehörigen (§ 56) 6 000 S, im Falle einer Totgeburt 1 000 S.
 
 ## § 87
 <!-- {"label":"§ 87","id":"NOR12095567","since":"1977-01-01","amended_by":"BGBl. Nr. 707/1976"} -->
@@ -308,6 +314,12 @@ zu errichten, zu erwerben und zu betreiben oder sich an solchen Einrichtungen zu
 
 **Dauer der Unfallheilbehandlung**
 § 97. Die Unfallheilbehandlung wird so lange und so oft gewährt, als eine Besserung der Folgen des Dienstunfalles beziehungsweise der Berufskrankheit oder eine Steigerung der Erwerbsfähigkeit zu erwarten ist oder Heilmaßnahmen erforderlich sind, um eine Verschlimmerung zu verhüten.
+
+## § 98
+<!-- {"label":"§ 98","id":"NOR12095579","since":"1982-01-01","amended_by":"BGBl. Nr. 592/1981"} -->
+
+**Besondere Unterstützung**
+§ 98. Für die Dauer einer Unfallheilbehandlung kann die Versicherungsanstalt dem Versehrten oder seinen Angehörigen in Berücksichtigung der Schwere der Verletzungsfolgen und der langen Dauer der Behandlung eine besondere Unterstützung gewähren; eine solche Unterstützung kann unter Bedachtnahme auf die Familienverhältnisse des Versehrten und die wirtschaftliche Lage desselben bzw. der unterhaltspflichtigen Angehörigen auch zu dem Zweck gewährt werden, die Kosten des Transportes des Versehrten vom Ort der Behandlung an den Ort des Wohnsitzes ganz oder teilweise zu ersetzen.
 
 ## § 99
 <!-- {"label":"§ 99","id":"NOR12095580","since":"1967-07-01"} -->
@@ -575,14 +587,16 @@ zu errichten, zu erwerben und zu betreiben oder sich an solchen Einrichtungen zu
 - 10. § 14 des Bundesgesetzes vom 15. Dezember 1961, BGBl. Nr. 16/1962, mit dem bestimmten obersten Organen der Vollziehung und des Rechnungshofes Ruhebezüge gewährt werden, und das Bundesgesetz vom 29. Feber 1956, BGBl. Nr. 57, über die Bezüge der Mitglieder des Nationalrates und des Bundesrates, bestimmter oberster Organe der Vollziehung und des Präsidenten des Rechnungshofes abgeändert und ergänzt wird.
 
 ## Art. 2
-<!-- {"label":"Art. 2","id":"NOR12161182","since":"1981-01-01"} -->
+<!-- {"label":"Art. 2","id":"NOR12161185","since":"1982-01-01"} -->
 
 **Artikel II**
 **Übergangsbestimmungen**
-**(Anm.: aus BGBl. Nr. 589/1980, zu BGBl. Nr. 200/1967)**
-(1) Für die Berechnung der Verzugszinsen für rückständige Beiträge und Zuschläge gemäß § 23 letzter Satz des Beamten-Kranken- und Unfallversicherungsgesetzes ist bis zur Erlassung einer Verordnung im Sinne des § 59 Abs. 1 des Allgemeinen Sozialversicherungsgesetzes Art. VI Abs. 6 der 35. Novelle zum Allgemeinen Sozialversicherungsgesetz, BGBl. Nr. 585/1980, entsprechend anzuwenden. Das gleiche gilt für rückständige Beiträge und Zuschläge aus Kalendermonaten, die vor dem 1. Jänner 1981 liegen, soweit sie in diesem Zeitpunkt nicht bereits vorgeschrieben sind.
-(2) Im Falle des durch eine Krankheit verursachten Todes des Versicherten, die erst auf Grund der Bestimmungen des Art. V Z. 29 der 35. Novelle zum Allgemeinen Sozialversicherungsgesetz, BGBl. Nr. 585/1980, in Verbindung mit § 92 Abs. 1 und 2 des Beamten-Kranken- und Unfallversicherungsgesetzes als Berufskrankheit anerkannt wird, sind die Leistungen der Unfallversicherung an die Hinterbliebenen zu gewähren, wenn der Versicherungsfall vor dem 1. Jänner 1981 eingetreten ist und der Antrag bis 31. Dezember 1981 gestellt wird. Die Leistungen sind frühestens ab 1. Jänner 1981 zu gewähren. Wird der Antrag später gestellt, gebühren die Leistungen ab dem auf die Antragstellung folgenden Monatsersten.
-(3) Leidet ein Versicherter am 1. Jänner 1981 an einer Krankheit, die erst aufgrund der Bestimmungen des Art. V Z. 29 der 35. Novelle zum Allgemeinen Sozialversicherungsgesetz, BGBl. Nr. 585/1980, in Verbindung mit § 92 Abs. 1 und 2 des Beamten-Kranken- und Unfallversicherungsgesetzes als Berufskrankheit anerkannt wird, so sind ihm die Leistungen der Unfallversicherung zu gewähren, wenn der Versicherungsfall vor dem 1. Jänner 1981 eingetreten ist und der Antrag bis 31. Dezember 1981 gestellt wird. Die Leistungen sind frühestens ab 1. Jänner 1981 zu gewähren. Wird der Antrag später gestellt, gebühren die Leistungen ab dem auf die Antragstellung folgenden Monatsersten.
+**(Anm.: aus BGBl. Nr. 592/1981, zu BGBl. Nr. 200/1967)**
+(1) § 80 des Beamten-Kranken- und Unfallversicherungsgesetzes in der am 31. Dezember 1981 geltenden Fassung ist nur auf Versicherungsfälle anzuwenden, in denen die Entbindung vor dem 1. Jänner 1982 erfolgt ist.
+(2) Bis zur satzungsmäßigen Festsetzung des Ausmaßes des Kostenersatzes bzw. eines Kostenanteiles gemäß den §§ 65 Abs. 2 und 83 des Beamten-Kranken- und Unfallversicherungsgesetzes in der Fassung des Art. I Z 5 und 8 hat die Übernahme der Kosten für Heilbehelfe und Hilfsmittel bzw. der Ersatz der Reise(Fahrt)kosten nach den am 31. Dezember 1981 in Geltung gestandenen Bestimmungen zu erfolgen.
+(3) Die Bestimmungen der §§ 85 und 86 des Beamten-Kranken- und Unfallversicherungsgesetzes in der Fassung des Art. I Z 9 und 10 sind nur anzuwenden, wenn der Versicherungsfall nach dem 31. Dezember 1981 eingetreten ist.
+(4) Im Falle des durch eine Krankheit verursachten Todes des Versicherten, die erst aufgrund der Bestimmungen des Art. V Z 7 der 37. Novelle zum Allgemeinen Sozialversicherungsgesetz, BGBl. Nr. 588/1981, in Verbindung mit § 92 Abs. 1 und 2 des Beamten-Kranken- und Unfallversicherungsgesetzes als Berufskrankheit anerkannt wird, sind die Leistungen der Unfallversicherung an die Hinterbliebenen zu gewähren, wenn der Versicherungsfall vor dem 1. Jänner 1982 eingetreten ist und der Antrag bis 31. Dezember 1982 gestellt wird. Die Leistungen sind frühestens ab 1. Jänner 1982 zu gewähren. Wird der Antrag später gestellt, gebühren die Leistungen mit dem Tag der Antragstellung.
+(5) Leidet ein Versicherter am 1. Jänner 1982 an einer Krankheit, die erst aufgrund der Bestimmungen des Art. V Z 7 der 37. Novelle zum Allgemeinen Sozialversicherungsgesetz, BGBl. Nr. 588/1981 in Verbindung mit § 92 Abs. 1 und 2 des Beamten-Kranken- und Unfallversicherungsgesetzes als Berufskrankheit anerkannt wird, so sind ihm die Leistungen der Unfallversicherung zu gewähren, wenn der Versicherungsfall vor dem 1. Jänner 1982 eingetreten ist und der Antrag bis 31. Dezember 1982 gestellt wird. Die Leistungen sind frühestens ab 1. Jänner 1982 zu gewähren. Wird der Antrag später gestellt, gebühren die Leistungen mit dem Tag der Antragstellung.
 
 ## Art. 3
 <!-- {"label":"Art. 3","id":"NOR12161183","since":"1981-01-01"} -->
