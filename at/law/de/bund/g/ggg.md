@@ -407,7 +407,7 @@ Anmerkungen
 - 5. Die Pflicht zur Entrichtung der Pauschalgebühr nach Tarifpost 1 wird dadurch nicht berührt, daß eine im Verfahren erster Instanz ergangene Entscheidung aufgehoben oder abgeändert wird.
 - 6. Die Pauschalgebühr nach Tarifpost 1 ist nur einmal zu entrichten; dies gilt auch dann, wenn infolge Aufhebung der Entscheidung erster Instanz das Verfahren fortgesetzt wird.
 - 7. In einem Verfahren über eine Nichtigkeits- oder Wiederaufnahmsklage ist die Pauschalgebühr nach Tarifpost 1 nur einmal zu entrichten; für das infolge der Nichtigerklärung oder der Bewilligung der Wiederaufnahme durchgeführte weitere Verfahren ist keine zusätzliche Gebühr zu entrichten.
-- 8. Gebührenfrei sind arbeitsrechtliche Streitigkeiten (einschließlich Mahnklagen und gerichtliche Aufkündigungen) bei einem Wert des Streitgegenstandes bis 15 000 S.
+- 8. Gebührenfrei sind arbeitsrechtliche Streitigkeiten (einschließlich Mahnklagen und gerichtliche Aufkündigungen) bei einem Wert des Streitgegenstandes bis 20 000 S.
 ---------------------------------------------------------------------
 Tarif- I Gegenstand I Höhe der Gebühren
 post I I
@@ -438,7 +438,7 @@ Anmerkungen
 - 2. Neben den Pauschalgebühren nach Tarifpost 2 sind in Verfahren zweiter Instanz keine weiteren Gerichtsgebühren zu entrichten. In den Fällen, in denen eine Partei mehr als zwei Protokollabschriften begehrt, sind für die weiteren Protokollabschriften Gerichtsgebühren nach Tarifpost 15 zu entrichten.
 - 3. Die Pflicht zur Entrichtung der Pauschalgebühr nach Tarifpost 2 wird dadurch nicht berührt, daß eine im Verfahren zweiter Instanz ergangene Entscheidung aufgehoben oder abgeändert wird. Die Gebührenpflicht erlischt auch dann nicht, wenn über das Rechtsmittel nicht entschieden wird.
 - 4. Die Pauschalgebühr nach Tarifpost 2 ist von jedem Rechtsmittelwerber nur einmal zu entrichten; dies gilt auch dann, wenn infolge Aufhebung der Entscheidung zweiter Instanz das Verfahren fortgesetzt oder die zweite Instanz im Zuge des Rechtsstreites mehrmals angerufen wird.
-- 5. Gebührenfrei sind arbeitsrechtliche Rechtsmittelverfahren zweiter Instanz bei einem Berufungsinteresse bis 15 000 S.
+- 5. Gebührenfrei sind arbeitsrechtliche Rechtsmittelverfahren zweiter Instanz bei einem Berufungsinteresse bis 20 000 S.
 ---------------------------------------------------------------------
 Tarif- I Gegenstand I Höhe der Gebühren
 post I I
@@ -467,7 +467,7 @@ ZPO.
 - 2. Die Pauschalgebühr nach Tarifpost 3 ist ohne Rücksicht darauf zu entrichten, ob es sich um ein ordentliches oder außerordentliches Rechtsmittel handelt. Die Gebührenpflicht wird vom Ausgang des Verfahrens nicht berührt; dies gilt auch dann, wenn über das Rechtsmittel nicht entschieden wird. Nur in den Fällen, in denen eine außerordentliche Revision verworfen (zurückgewiesen) wird, weil die Entscheidung nicht von der Lösung einer Rechtsfrage des materiellen Rechts oder des Verfahrensrechts abhängt, der zur Wahrung der Rechtseinheit, Rechtssicherheit oder Rechtsentwicklung erhebliche Bedeutung zukommt, ermäßigt sich die Gebühr auf die Hälfte; bereits entrichtete Mehrbeträge sind zurückzuzahlen.
 - 3. Neben den Pauschalgebühren nach Tarifpost 3 sind in Verfahren dritter Instanz keine weiteren Gerichtsgebühren zu entrichten.
 - 4. Die Pauschalgebühr nach Tarifpost 3 ist von jedem Rechtsmittelwerber nur einmal zu entrichten; dies gilt auch dann, wenn die dritte Instanz im Zuge des Rechtsstreites mehrmals angerufen wird.
-- 5. Gebührenfrei sind arbeitsrechtliche Rechtsmittelverfahren dritter Instanz bei einem Revisionsinteresse bis 15 000 S.
+- 5. Gebührenfrei sind arbeitsrechtliche Rechtsmittelverfahren dritter Instanz bei einem Revisionsinteresse bis 20 000 S.
 II. Exekutionsverfahren
 ---------------------------------------------------------------------
 Tarif- I Gegenstand I Höhe der Gebühren
@@ -510,7 +510,7 @@ Anmerkungen
 - 4. Neben den Pauschalgebühren nach Tarifpost 4 sind in Exekutionsverfahren keine weiteren Gerichtsgebühren zu entrichten; dies gilt auch dann, wenn ein Rechtsmittel erhoben wird. In den Fällen, in denen eine Partei mehr als zwei Protokollabschriften begehrt, sind für die weiteren Protokollabschriften Gerichtsgebühren nach Tarifpost 15 zu entrichten.
 - 5. Die Pauschalgebühren nach Tarifpost 4 lit. b umfassen auch die Anträge auf Einverleibung des Pfandrechtes im Range der Anmerkung der Einleitung des Versteigerungsverfahrens (§ 208 EO); die Eintragungsgebühren nach Tarifpost 9 lit. b sind jedoch zu entrichten.
 - 6. Wird in einem Exekutionsantrag neben einer Exekution auf das unbewegliche Vermögen auch die Anwendung anderer Exekutionsmittel beantragt (§ 14 EO), so unterliegt dieser Exekutionsantrag der Pauschalgebühr nach Tarifpost 4 lit. b; daneben ist keine weitere Gerichtsgebühr zu entrichten.
-- 7. Gebührenfrei sind Exekutionsanträge, wenn der Exekutionstitel aus einer Arbeitsrechtssache stammt, bei einem Wert des Streitgegenstandes bis 15 000 S.
+- 7. Gebührenfrei sind Exekutionsanträge, wenn der Exekutionstitel aus einer Arbeitsrechtssache stammt, bei einem Wert des Streitgegenstandes bis 20 000 S.
 III. Konkurs- und Ausgleichsverfahren
 ---------------------------------------------------------------------
 Tarif- I Gegenstand I Höhe der Gebühren
