@@ -479,6 +479,16 @@ geschaffenen Exekutionstitels über Unterhaltsbeiträge;
 - 2. Stellt der Gemeinschuldner ab 1. Jänner 1995 den Antrag auf Abschließung eines Zwangsausgleichs, so sind §§ 141, 154 und 156 KO in der Fassung des Art. I anzuwenden.
 (4) Ein Konkursantrag einer natürlichen Person ist nicht deshalb unzulässig, weil vor dem Inkrafttreten dieses Bundesgesetzes ein Konkurs aufgehoben oder ein Konkursantrag mangels eines zur Deckung der Kosten des Konkursverfahrens hinreichenden Vermögens abgewiesen wurde. § 142 Z 1 KO ist nicht anzuwenden.
 
+## Art. 8
+<!-- {"label":"Art. 8","id":"NOR12160316","since":"1996-07-01"} -->
+
+**Artikel VIII**
+**Schluß- und Übergangsbestimmungen**
+(Anm.: aus BGBl. Nr. 519/1995, zu § 17, BGBl. Nr. 560/1985)
+(1) Art. I Z 7, 8, 9, 22 bis 26, 77, 79 und 80 (§§ 31, 39, 42, 79 bis 86a, 370, 379 und 381 EO), Art. IV und VI treten mit 1. Oktober 1995 in Kraft. Sie sind auf Anträge anzuwenden, die nach dem 30. September 1995 bei Gericht angebracht werden.
+(Anm.: Abs. 2 bis 7 betreffen andere Rechtsvorschriften)
+(8) Art. IV lit. a (§ 17 Abs. 2 Z 6 RPflG) ist anzuwenden, wenn die Beschwerde nach dem 30. Juni 1996 bei Gericht angebracht wird.
+
 ## Art. 34
 <!-- {"label":"Art. 34","id":"NOR12160266","since":"1992-03-01"} -->
 
