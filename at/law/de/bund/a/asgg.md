@@ -992,7 +992,7 @@ Ersatz des Aufwandes für Verfahren in Sozialrechtssachen
 § 97. (Anm.: Änderung des IESG)
 
 ## § 98
-<!-- {"label":"§ 98","id":"NOR12016574","since":"1997-04-25","amended_by":"BGBl. I Nr. 47/1997"} -->
+<!-- {"label":"§ 98","id":"NOR12016653","since":"1997-07-12","amended_by":"BGBl. I Nr. 70/1997"} -->
 
 FÜNFTES HAUPTSTÜCK
 Schluß- und Übergangsbestimmungen
@@ -1001,7 +1001,7 @@ Inkrafttreten
 (2) § 40 Abs. 1 Z 4 und § 66 in der Fassung des Bundesgesetzes BGBl. Nr. 314/1994 treten mit 1. Juli 1994 in Kraft. Bis zum Inkrafttreten des § 5 Z 2 lit. b des Bundessozialämtergesetzes (Art. 33 des Arbeitsmarktservice-Begleitgesetzes, BGBl. Nr. 314/1994) obliegen die Aufgaben und Befugnisse der Bundesämter für Soziales und Behindertenwesen sowie ihrer Bediensteten den regionalen Geschäftsstellen des Arbeitsmarktservice und deren Bediensteten.
 (3) § 4 Abs. 1 Z 3 und § 50 Abs. 1 Z 5a in der Fassung des Bundesgesetzes BGBl. Nr. 314/1994 treten mit 1. Mai 1996 in Kraft.
 (4) § 7 Abs. 4 in der Fassung des Bundesgesetzes BGBl. Nr. 133/1995 tritt mit 1. Jänner 1995 in Kraft. Wird in einer Rechtsstreitigkeit nach § 65 Abs. 1 Z 7 das Arbeitsamt oder die regionale Geschäftsstelle des Arbeitsmarktservice als Beklagter genannt, so ist als solcher ab dem 1. Jänner 1995 das zuständige Bundesamt für Soziales und Behindertenwesen anzusehen.
-(5) § 93 Abs. 2 in der Fassung des Bundesgesetzes BGBl. Nr. 201/1996 tritt am 1. Jänner 1996 in Kraft; der auf den 1. April 1996 entfallende Erhöhungsbetrag von 25 Millionen Schilling ist am 1. Juni 1996 zur Zahlung fällig.
+(5) § 93 Abs. 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 70/1997 tritt am 1. Jänner 1997 in Kraft; der auf den 1. April 1997 entfallende Erhöhungsbetrag von 30 Millionen Schilling ist am 1. Juli 1997 zur Zahlung fällig.
 (5) § 5b und § 50 Abs. 2 in der Fassung des Bundesgesetzes BGBl. Nr. 601/1996 treten mit dem 22. September 1996 in Kraft.
 (6) § 65 Abs. 1 Z 8 in der Fassung des Bundesgesetzes BGBl. I Nr. 47/1997 tritt mit 1. Juli 1997 in Kraft.
 
