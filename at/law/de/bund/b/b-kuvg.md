@@ -1046,7 +1046,7 @@ für 2001: 203 S)
 § 78. Für die Entbindung ist Pflege in einer Krankenanstalt zu gewähren; die Bestimmungen der §§ 59, 67 und 68 sind hiebei entsprechend anzuwenden.
 
 ## § 79
-<!-- {"label":"§ 79","id":"NOR12117016","since":"1999-01-01","amended_by":"BGBl. I Nr. 10/1999"} -->
+<!-- {"label":"§ 79","id":"NOR12117005","since":"1999-01-09","amended_by":"BGBl. I Nr. 10/1999"} -->
 
 **Sonderwochengeld**
 § 79. (1) Das Sonderwochengeld beträgt 70 v. H. der Bemessungsgrundlage nach Abs. 3.
@@ -2271,6 +2271,12 @@ Die Anwartschaft (Pension) darf das im § 132 Abs. 5 und den darauf beruhenden R
 (2) § 24b Abs. 1 in der bis zum Ablauf des 31. Dezember 1999 geltenden Fassung ist in den Kalenderjahren 1997, 1998 und 1999 mit der Maßgabe anzuwenden, daß eine Pflichtversicherung gemäß § 1 Abs. 1 Z 7, 12 oder 14 lit. b einer Krankenversicherung auf Grund einer Erwerbstätigkeit gleichzuhalten ist.
 (3) § 24b Abs. 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 142/1998 ist erstmals für das Beitragsjahr 1998 anzuwenden.
 (4) Leidet der (die) Versicherte am 1. August 1998 an einer Krankheit, die erst auf Grund der Anlage 1 zum ASVG in der Fassung des Bundesgesetzes BGBl. I Nr. 138/1998 als Berufskrankheit gilt, oder ist er (sie) vor dem 1. August 1998 an einer solchen Krankheit gestorben, so sind an ihn (sie) oder an seine (ihre) Hinterbliebenen die Leistungen der Unfallversicherung zu erbringen, wenn der Versicherungsfall nach dem 31. Dezember 1955 eingetreten ist; die Leistungen sind frühestens ab 1. August 1998 zu erbringen, wenn der Antrag bis zum Ablauf des 31. Juli 1999 gestellt wird; wird der Antrag nach dem 31. Juli 1999 gestellt, so gebühren die Leistungen frühestens ab dem Tag der Antragstellung.
+
+## § 191
+<!-- {"label":"§ 191","id":"NOR12117010","since":"1999-01-09","amended_by":"BGBl. I Nr. 10/1999"} -->
+
+**Schlußbestimmung zu Art. III des Bundesgesetzes BGBl. I Nr. 10/1999**
+§ 191. Die §§ 1 Abs. 1 Z 16 bis 18 sowie Abs. 2 und Abs. 3, 3 Z 3, 5 Abs. 1 Z 1 und 3, 6 Abs. 1 Z 1 und 2, 7 Abs. 2 Z 2, 13 Abs. 1 Z 1, 5 und 6, 14, 19 Abs. 1 Z 4 und 5, 26 Abs. 1 Z 3 und 4, 30a samt Überschrift, 30b samt Überschrift, 52 Z 3 lit. d, 79 Überschrift, 79 Abs. 1 und 2, 81 samt Überschrift, 84 samt Überschrift, 85 samt Überschrift, 151a samt Überschrift und 189 in der Fassung des Bundesgesetzes BGBl. I Nr. 142/1998, in der Fassung des Bundesgesetzes BGBl. I Nr. 10/1999 treten mit 1. Jänner 1999 in Kraft.
 
 ## Art. 2
 <!-- {"label":"Art. 2","id":"NOR12161195","since":"1990-07-01"} -->
