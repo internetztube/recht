@@ -146,17 +146,11 @@ language_status: "official"
 **Rückwirkende Herstellung des gesetzlichen Zustandes bei der Feststellung von Versicherungszeiten der Pensionsversicherung**
 § 108b. Ergibt sich nachträglich, daß die Feststellung von Versicherungszeiten gemäß § 108a bescheidmäßig infolge eines wesentlichen Irrtums über den Sachverhalt oder eines offenkundigen Versehens zum Nachteil des Versicherten unrichtig war, so ist mit Wirkung vom Tage der Auswirkung des Irrtums oder Versehens der gesetzliche Zustand herzustellen.
 
-## § 128
-<!-- {"label":"§ 128","id":"NOR40006176","since":"1979-01-01"} -->
+## § 126
+<!-- {"label":"§ 126","id":"NOR40006174","since":"1981-06-01","amended_by":"BGBl. Nr. 284/1981"} -->
 
-**Witwerpension**
-§ 128. (1) Witwerpension gebührt dem Ehegatten nach dem Tode seiner versicherten Ehegattin, wenn diese seinen Lebensunterhalt überwiegend bestritten hat und er im Zeitpunkt ihres Todes dauernd erwerbsunfähig (§ 124) und bedürftig ist, solange die beiden letzten Voraussetzungen zutreffen.
-(2) Witwerpension gebührt auch dem Mann, dessen Ehe mit der Versicherten geschieden worden ist, wenn
-- a) das auf Scheidung lautende Urteil den Ausspruch nach § 61 Abs. 3 Ehegesetz enthält,
-- b) die Ehe mindestens fünfzehn Jahre gedauert hat,
-- c) der Mann im Zeitpunkt der Einbringung der Klage der Frau auf Ehescheidung das 40. Lebensjahr vollendet hat oder seit diesem Zeitpunkt erwerbsunfähig ist und
-- d) der Mann im Zeitpunkt des Todes der Frau erwerbsunfähig und bedürftig ist und die Frau zu diesem Zeitpunkt seinen Lebensunterhalt überwiegend bestritten hat.
-Die Witwerpension gebührt für die Dauer der Erwerbsunfähigkeit und Bedürftigkeit.
+**Hinterbliebenenpensionen**
+§ 126. Als Hinterbliebenenpensionen werden Witwenpensionen, Witwerpensionen und Waisenpensionen gewährt, wenn die Wartezeit (§ 111) und die besonderen Voraussetzungen gemäß den §§ 127 und 129 erfüllt sind. Die Wartezeit gilt jedenfalls als erfüllt, wenn der (die) Versicherte bis zum Tod Anspruch auf eine Pension aus der Pensionsversicherung nach diesem Bundesgesetz hatte.
 
 ## § 129
 <!-- {"label":"§ 129","id":"NOR40006177","since":"1979-01-01","amended_by":"BGBl. Nr. 684/1978"} -->
