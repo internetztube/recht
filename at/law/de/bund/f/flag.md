@@ -142,7 +142,7 @@ Ein Kind gilt bei beiden Elternteilen als haushaltszugehörig, wenn diese einen 
 <!-- {"label":"§ 12","id":"NOR12111644","since":"1996-05-01"} -->
 
 § 12. (1) Das Vormundschafts- oder Pflegschaftsgericht hat eine geeignete Person zu ermächtigen, die Familienbeihilfe an Stelle des Anspruchsberechtigten in Empfang zu nehmen, wenn dieser zum Unterhalt oder zur Pflege des minderjährigen Kindes, für welches ihm die Familienbeihilfe gewährt wird, nicht angemessen beiträgt. Das Gericht hat von Amts wegen zu entscheiden, wenn es Kenntnis dieser Voraussetzungen erlangt.
-(2) Das Gericht hat den Beschluß nach Abs. 1 nach Eintritt der Rechtskraft dem Wohnsitzfinanzamt des Anspruchsberechtigten (§ 13 Abs. 1) zuzuleiten. Das Finanzamt hat sodann die Auszahlung der Familienbeihilfe an die durch das Gericht ermächtigte Person zu verfügen.
+(2) Das Gericht hat den Beschluß nach Abs. 1 nach Eintritt der Rechtskraft dem Wohnsitzfinanzamt des Anspruchsberechtigten (§ 13) zuzuleiten. Das Finanzamt hat sodann die Auszahlung der Familienbeihilfe an die durch das Gericht ermächtigte Person zu verfügen.
 (3) Erstreckt sich die Auszahlungsverfügung gemäß Abs. 2 nicht auf die gesamte, dem Anspruchsberechtigten zustehende Familienbeihilfe, sondern nur auf die Familienbeihilfe für einzelne Kinder, so sind die aus Gründen des Alters oder einer erheblichen Behinderung vorgesehenen Erhöhungen den Kindern zuzurechnen, für welche die Erhöhungen gewährt werden.
 (4) Das Gericht hat die Ermächtigung gemäß Abs. 1 zu widerrufen oder abzuändern, wenn sich die Voraussetzungen geändert haben; sind die Voraussetzungen für die Gewährung der Familienbeihilfe überhaupt weggefallen, verliert der Beschluß seine Wirksamkeit.
 
@@ -797,14 +797,6 @@ im Ausmaß von 125 v. H. der Beitragsgrundlage zu entrichten. Die Beitragsgrundl
 
 § 50d. § 8 Abs. 5 und 6 in der Fassung des Bundesgesetzes BGBl. Nr. 531/1993 tritt mit 1. Jänner 1994 in Kraft.
 
-## § 50e
-<!-- {"label":"§ 50e","id":"NOR12109675","since":"1994-04-29","amended_by":"BGBl. Nr. 314/1994"} -->
-
-§ 50e. (1) § 8 Abs. 2 erster Satz und Abs. 3 erster Halbsatz in der Fassung des Bundesgesetzes BGBl. Nr. 297/1995 tritt mit 1. Mai 1995 in Kraft.
-(2) Die §§ 31 Abs. 1, 31a Abs. 5 und 6, 31b Abs. 2, 31c Abs. 1, Abs. 2 und 3, 31e, 31g sowie 31h in der Fassung des Bundesgesetzes BGBl. Nr. 297/1995 treten mit 1. August 1995 in Kraft.
-(3) Die §§ 30b Abs. 1 erster Satz, 30c Abs. 3 erster Satz, 30e Abs. 3, 30f Abs. 1, 30f Abs. 2 erster Satz, 30f Abs. 3 und 4, 30g Abs. 1 und 2, 30j Abs. 1, 30k Abs. 1, 30m Abs. 3 und 5 sowie 30p Abs. 1 dritter Satz in der Fassung des Bundesgesetzes BGBl. Nr. 297/1995 treten mit 1. September 1995 in Kraft.
-(4) Die §§ 30c Abs. 4 und 30d Abs. 2 zweiter Satz treten mit 31. August 1995 außer Kraft.
-
 ## § 50f
 <!-- {"label":"§ 50f","id":"NOR12111668","since":"1996-05-01","amended_by":"BGBl. Nr. 201/1996"} -->
 
@@ -863,8 +855,8 @@ Es treten in Kraft:
 <!-- {"label":"Art. 2 § 2","id":"NOR12161610","since":"1996-05-01"} -->
 
 **(Anm.: aus BGBl. Nr. 246/1993, zu den §§ 46a und 46b, BGBl. Nr. 376/1967)**
-§ 2. (1) Die Familienbeihilfe wird für jeweils zwei Monate innerhalb des ersten Monats durch das Wohnsitzfinanzamt ausgezahlt.
-(2) Die Auszahlung erfolgt durch Überweisung auf ein Scheckkonto bei der Österreichischen Postsparkasse oder auf ein Girokonto bei einer anderen inländischen Kreditunternehmung. Bei berücksichtigungswürdigen Umständen erfolgt die Auszahlung durch eine Direktanweisung im Wege der Post; falls dies unzumutbar ist, bar im Wege der Postzustellung.
+§ 2. (1) Die Familienbeihilfe wird, abgesehen von den Fällen des § 4, für jeweils zwei Monate innerhalb des ersten Monats durch das Wohnsitzfinanzamt automationsunterstützt ausgezahlt.
+(2) Die Auszahlung erfolgt durch Überweisung auf ein Scheckkonto bei der Österreichischen Postsparkasse oder auf ein Girokonto bei einer anderen inländischen Kreditunternehmung. Bei berücksichtigungswürdigen Umständen erfolgt die Auszahlung bar im Wege der Postzustellung.
 (3) Die Gebühren für die Auszahlung der Familienbeihilfe im Inland sind aus allgemeinen Haushaltsmitteln zu tragen.
 
 ## Art. 2 § 3
