@@ -70,7 +70,7 @@ ferner die Witwen und Deszendenten, für deren Rechnung ein Witwenfortbetrieb bz
 (5) Soweit es sich nicht um einen Pflichtversicherten im Sinne des § 2 Abs. 1 und 2 handelt, stehen den Pflichtversicherten in der Pensionsversicherung gemäß § 2 Abs. 1 Personen gleich, denen im Rahmen beruflicher Maßnahmen der Rehabilitation gemäß § 161 berufliche Ausbildung gewährt wird, wenn die Ausbildung nicht auf Grund eines Dienst- oder Lehrverhältnisses erfolgt.
 
 ## § 4
-<!-- {"label":"§ 4","id":"NOR40011975","since":"1998-01-01","amended_by":"BGBl. I Nr. 101/2000"} -->
+<!-- {"label":"§ 4","id":"NOR40011976","since":"1999-01-01","amended_by":"BGBl. I Nr. 101/2000"} -->
 
 **Ausnahmen von der Pflichtversicherung**
 § 4. (1) Von der Pflichtversicherung in der Kranken- und Pensionsversicherung sind ausgenommen:
@@ -351,7 +351,7 @@ zu errichten, zu erwerben und zu betreiben oder sich an solchen Einrichtungen zu
 § 24. Die Mittel der Kranken- und Pensionsversicherung sind durch Beiträge der Versicherten, in der Pensionsversicherung auch durch einen Beitrag des Bundes aufzubringen.
 
 ## § 25
-<!-- {"label":"§ 25","id":"NOR12116013","since":"1998-01-01","amended_by":"BGBl. I Nr. 139/1998"} -->
+<!-- {"label":"§ 25","id":"NOR12116014","since":"1999-01-01","amended_by":"BGBl. I Nr. 139/1998"} -->
 
 **Beitragsgrundlage**
 § 25. (1) Für die Ermittlung der Beitragsgrundlage für Pflichtversicherte gemäß § 2 Abs. 1 und § 3 Abs. 3 sind, soweit im folgenden nichts anderes bestimmt wird, die im jeweiligen Kalenderjahr auf einen Kalendermonat der Erwerbstätigkeit im Durchschnitt entfallenden Einkünfte aus einer oder mehreren Erwerbstätigkeiten, die der Pflichtversicherung nach diesem Bundesgesetz, unbeschadet einer Ausnahme gemäß § 4 Abs. 1 Z 5 und 6, unterliegen, heranzuziehen; als Einkünfte gelten die Einkünfte im Sinne des Einkommensteuergesetzes 1988. Als Einkünfte aus einer die Pflichtversicherung begründenden Erwerbstätigkeit gelten auch die Einkünfte als Geschäftsführer und die Einkünfte des zu einem Geschäftsführer bestellten Gesellschafters der Gesellschaft mit beschränkter Haftung.
@@ -375,7 +375,7 @@ Besteht für einen Beitragsmonat eine Pflichtversicherung gemäß § 2 Abs. 1 Z 
 (10) Als Beitragsmonat gilt jeweils der Kalendermonat, für den Beiträge zu entrichten sind.
 
 ## § 25a
-<!-- {"label":"§ 25a","id":"NOR12116016","since":"1998-01-01","amended_by":"BGBl. I Nr. 139/1998"} -->
+<!-- {"label":"§ 25a","id":"NOR12116017","since":"1999-01-01","amended_by":"BGBl. I Nr. 139/1998"} -->
 
 **Vorläufige Beitragsgrundlage**
 § 25a. (1) Die vorläufige monatliche Beitragsgrundlage ist
@@ -1495,7 +1495,7 @@ in allen diesen Fällen, wenn der Versicherte vorher auf die Folgen seines Verha
 (5) In den Kalenderjahren 1956 und 1957 erworbene Beitragszeiten der Pensionsversicherung selbständiger bildender Künstler nach dem Allgemeinen Sozialversicherungsgesetz werden in die Pensionsversicherung nach diesem Bundesgesetz übernommen.
 
 ## § 116
-<!-- {"label":"§ 116","id":"NOR40012005","since":"1998-01-01","amended_by":"BGBl. I Nr. 101/2000"} -->
+<!-- {"label":"§ 116","id":"NOR40012006","since":"1999-01-01","amended_by":"BGBl. I Nr. 101/2000"} -->
 
 **Ersatzzeiten**
 § 116. (1) Als Ersatzzeiten gelten, soweit sie nicht als Beitragszeiten anzusehen sind:
@@ -2368,7 +2368,7 @@ gemäß BGBl. II Nr. 421/2000 für 2001: 80 S)
 - 3. die Hilfe zur Erlangung einer Arbeitsstelle oder einer anderen Erwerbsmöglichkeit.
 
 ## § 162
-<!-- {"label":"§ 162","id":"NOR12098659","since":"1994-07-01","amended_by":"BGBl. Nr. 314/1994"} -->
+<!-- {"label":"§ 162","id":"NOR40080814","since":"1999-01-01","amended_by":"BGBl. I Nr. 131/2006"} -->
 
 **Soziale Maßnahmen**
 § 162. (1) Die sozialen Maßnahmen der Rehabilitation umfassen solche Leistungen, die über die medizinischen und beruflichen Maßnahmen der Rehabilitation hinaus geeignet sind, zur Erreichung des im § 157 Abs. 3 angestrebten Zieles beizutragen.
@@ -2378,7 +2378,7 @@ gemäß BGBl. II Nr. 421/2000 für 2001: 80 S)
   - a) einen Zuschuß zu den Kosten für die Erlangung der Lenkerbefugnis,
   - b) ein Darlehen zum Ankauf bzw. zur Adaptierung eines Personenkraftwagens.
 (3) Als Maßnahme im Sinne des Abs. 1 kann der Versicherungsträger auch den Versehrtensport, wenn er in Gruppen und unter ärztlicher Betreuung ausgeübt wird, durch die Gewährung von Zuschüssen an die in Frage kommenden Einrichtungen gegen Nachweis der widmungsgemäßen Verwendung fördern.
-(4) Als Maßnahme im Sinne des Abs. 1 kann der Versicherungsträger überdies durch die Gewährung von Zuschüssen an die in Betracht kommenden Einrichtungen einer Gemeinde, einer Gebietskörperschaft, einer Landesgeschäftsstelle des Arbeitsmarktservice, eines Bundesamtes für Soziales und Behindertenwesen, eines Sozialversicherungsträgers sowie einer gesetzlichen beruflichen Vertretung der Dienstgeber und Dienstnehmer die Beschäftigung des Behinderten in einer geschützten Werkstätte bzw. in einer Einrichtung der Beschäftigungstherapie fördern.
+(4) Als Maßnahme im Sinne des Abs. 1 kann der Versicherungsträger überdies durch die Gewährung von Zuschüssen an die in Betracht kommenden Einrichtungen einer Gemeinde, einer Gebietskörperschaft, einer Landesgeschäftsstelle des Arbeitsmarktservice, eines Bundesamtes für Soziales und Behindertenwesen, eines Sozialversicherungsträgers sowie einer gesetzlichen beruflichen Vertretung der Dienstgeber und Dienstnehmer die Beschäftigung des Behinderten in einem Integrativen Betrieb und in einer Einrichtung der Beschäftigungstherapie fördern.
 (5) Mittel der Pensionsversicherung können auch zur Förderung und Unterstützung von gemeinnützigen Einrichtungen, die die Förderung der wirtschaftlichen, sozialen und kulturellen Interessen von Sozialversicherten zum Ziele haben, mit der Maßgabe verwendet werden, daß der Versicherungsträger für diese Zwecke in jedem Geschäftsjahr bis zu 0,005 vT der Erträge an Versicherungsbeiträgen aufwenden kann.
 
 ## § 163
