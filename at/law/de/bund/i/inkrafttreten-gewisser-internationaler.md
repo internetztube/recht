@@ -104,6 +104,15 @@ ______________________
 **Protokoll.**
 (Anm.: Gegenstandslos.)
 
+## Anl. 4
+<!-- {"label":"Anl. 4","id":"NOR12000889","since":"1954-02-22"} -->
+
+Anlage IV.
+------------
+Übereinkommen über die Vereinheitlichung der Vorschriften über
+stark wirkende Arzneimittel.
+**(Anm.: Aufgehoben durch das Protokoll, BGBl. Nr. 34/1955)**
+
 ## Anl. 5
 <!-- {"label":"Anl. 5","id":"NOR12000890","since":"1920-07-23"} -->
 
