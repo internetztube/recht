@@ -1,0 +1,1053 @@
+---
+title: "Arbeiterkammergesetz 1992"
+short: "AKG"
+type: "bundesgesetze"
+first_published: "BGBl. Nr. 626/1991"
+source_id: "10008787"
+country: "at"
+level: "bund"
+language: "de"
+language_status: "official"
+---
+
+# Arbeiterkammergesetz 1992
+
+## § 1
+<!-- {"label":"§ 1","id":"NOR12105773","since":"1992-01-01"} -->
+
+**Abschnitt 1**
+**Allgemeine Bestimmungen**
+**Aufgabenstellung**
+§ 1. Die Kammern für Arbeiter und Angestellte und die Bundeskammer für Arbeiter und Angestellte sind berufen, die sozialen, wirtschaftlichen, beruflichen und kulturellen Interessen der Arbeitnehmer und Arbeitnehmerinnen zu vertreten und zu fördern.
+
+## § 2
+<!-- {"label":"§ 2","id":"NOR12105774","since":"1992-01-01"} -->
+
+**Sprachliche Gleichbehandlung**
+§ 2. Soweit im folgenden personenbezogene Bezeichnungen nur in männlicher Form angeführt sind, beziehen sie sich auf Frauen und Männer in gleicher Weise. Bei der Anwendung auf bestimmte Personen ist die jeweils geschlechtsspezifische Form zu verwenden.
+
+## § 3
+<!-- {"label":"§ 3","id":"NOR12105775","since":"1992-01-01"} -->
+
+**Rechtsstellung und örtlicher Wirkungsbereich**
+§ 3. (1) Die Kammern für Arbeiter und Angestellte (Arbeiterkammern) und die Bundeskammer für Arbeiter und Angestellte (Bundesarbeitskammer) sind Körperschaften des öffentlichen Rechts.
+(2) Die Kammern für Arbeiter und Angestellte bilden die Bundesarbeitskammer.
+(3) Der Wirkungsbereich der Arbeiterkammern erstreckt sich jeweils auf ein Bundesland. Der Sitz der Arbeiterkammern ist die jeweilige Landeshauptstadt oder ein anderer von der Vollversammlung bestimmter Ort.
+(4) Der Wirkungsbereich der Bundesarbeitskammer erstreckt sich auf das Bundesgebiet. Sie hat ihren Sitz in Wien.
+(5) Die Arbeiterkammern sind berechtigt, das Bundeswappen mit der Aufschrift „Kammer für Arbeiter und Angestellte für ... (Name des Bundeslandes)“ zu führen. Die Bundesarbeitskammer ist berechtigt, das Bundeswappen mit der Bezeichnung „Bundeskammer für Arbeiter und Angestellte“ zu führen.
+
+## § 4
+<!-- {"label":"§ 4","id":"NOR12105776","since":"1992-01-01"} -->
+
+**Abschnitt 2**
+**Aufgaben**
+**Eigener Wirkungsbereich**
+§ 4. (1) Die Arbeiterkammern sind berufen, alle zur Interessenvertretung der Arbeitnehmer – einschließlich der zuvor als Arbeitnehmer beschäftigten Arbeitslosen und Pensionisten – erforderlichen und zweckmäßigen Maßnahmen zu treffen.
+(2) In Durchführung der Interessenvertretungsaufgabe gemäß Abs. 1 sind die Arbeiterkammern insbesondere berufen,
+- 1. Stellungnahmen zu Gesetzesentwürfen und Gesetzesvorhaben abzugeben und den gesetzgebenden Körperschaften Berichte und Vorschläge zu erstatten;
+- 2. den Verwaltungsbehörden Vorschläge und Berichte zu erstatten, zu Verordnungsentwürfen Stellung zu nehmen und auf sonstige in Gesetzen vorgesehene Weise an der staatlichen Verwaltung teilzunehmen;
+- 3. Vertreter in Körperschaften oder sonstige Einrichtungen zu entsenden oder Besetzungsvorschläge zu erstatten, sofern dies in Gesetzen vorgesehen ist;
+- 4. bei allen Maßnahmen und Einrichtungen mitzuwirken, die das Arbeitsverhältnis betreffen oder die zur Hebung der wirtschaftlichen und sozialen Lage der Arbeitnehmer und ihrer Familien beitragen; Einrichtungen, die diesen Zwecken dienen, zu schaffen, zu verwalten oder zu unterstützen;
+- 5. in Angelegenheiten der Bildung, der Kultur, des Umweltschutzes, des Konsumentenschutzes, der Freizeitgestaltung, des Schutzes und der Förderung der Gesundheit, der Wohnverhältnisse und der Förderung der Vollbeschäftigung Maßnahmen zu treffen und Einrichtungen zu schaffen, zu verwalten oder zu unterstützen;
+- 6. an Maßnahmen der Wirtschaftsverwaltung, insbesondere an der Festsetzung von Preisen für Erzeugnisse oder Dienstleistungen jeder Art und an Wettbewerbsregelungen mitzuwirken;
+- 7. wissenschaftliche Erhebungen und Untersuchungen, die die Lage der Arbeitnehmer betreffen, durchzuführen oder sonst daran mitzuwirken;
+- 8. über alle die Interessen der Arbeitnehmer betreffenden Angelegenheiten zu informieren;
+- 9. die Tätigkeit der in der Vollversammlung vertretenen wahlwerbenden Gruppen zu unterstützen;
+- 10. die Interessen der Arbeitnehmer in internationalen Beziehungen durch Gutachten, Vorschläge und sonstige gesetzliche Mitwirkungsrechte wahrzunehmen sowie die Beziehungen zu ausländischen und internationalen Organisationen und Körperschaften zu pflegen.
+
+## § 5
+<!-- {"label":"§ 5","id":"NOR12105777","since":"1992-01-01"} -->
+
+**Überwachung von Arbeitsbedingungen**
+§ 5. (1) Die Arbeiterkammern sind berufen, zur Überwachung der Einhaltung arbeitsrechtlicher, sozialversicherungsrechtlicher und arbeitnehmerschutzrechtlicher Vorschriften
+- 1. die Besichtigung von Arbeitsstätten aller Art und von Dienst- oder Werkswohnungen bei den Arbeitsinspektoraten und sonstigen zuständigen Behörden zu beantragen und daran sowie an polizeilichen Tatbestandsaufnahmen anläßlich von Betriebsunfällen teilzunehmen;
+- 2. mit den Betriebsinhabern über die Abstellung gesetzwidriger Zustände zu verhandeln.
+(2) Die Arbeiterkammern können Lehrlings- und Jugendschutzstellen einrichten und durch diese insbesondere
+- 1. die in Abs. 1 bezeichneten Rechte hinsichtlich der Lehrlinge und jugendlichen Arbeitnehmer wahrnehmen;
+- 2. die Arbeits- und Wohnverhältnisse von Lehrlingen und jugendlichen Arbeitnehmern überprüfen und die Abstellung gesetzwidriger Zustände bei der zuständigen Behörde beantragen;
+- 3. an der Überwachung der fachlichen Ausbildung von Lehrlingen und bei Lehrabschlußprüfungen mitwirken;
+- 4. an der Festsetzung der Dauer der Lehrzeit mitwirken, die Untersagung der Lehrlingsausbildung beantragen und die sonstigen Mitwirkungsrechte nach dem Berufsausbildungsgesetz, BGBl. Nr. 142/1969, in der jeweils geltenden Fassung und dem Bundesgesetz über die Beschäftigung von Kindern und Jugendlichen 1987, BGBl. Nr. 599, in der jeweils geltenden Fassung wahrnehmen.
+(3) Die in Angelegenheiten gemäß Abs. 1 und 2 sowie die in Berufsausbildungsangelegenheiten zur Überwachung oder Vollziehung zuständigen Behörden sind verpflichtet, der zuständigen Arbeiterkammer im Zusammenhang mit gemeinsamen Betriebsbesichtigungen die zum Zwecke der Einhaltung der Arbeits- und Berufsausbildungsbedingungen erforderlichen Auskünfte zu erteilen.
+
+## § 6
+<!-- {"label":"§ 6","id":"NOR12105778","since":"1992-01-01"} -->
+
+**Zusammenarbeit**
+§ 6. Die Arbeiterkammern sind berufen, die kollektivvertragsfähigen freiwilligen Berufsvereinigungen und die Organe der betrieblichen Interessenvertretung zu beraten sowie zur Förderung der sozialen, wirtschaftlichen, beruflichen und kulturellen Interessen der Arbeitnehmer zu unterstützen und mit ihnen zusammenzuarbeiten.
+
+## § 7
+<!-- {"label":"§ 7","id":"NOR12105779","since":"1992-01-01"} -->
+
+**Rechtsschutz**
+§ 7. (1) Die Arbeiterkammern haben kammerzugehörige Arbeitnehmer in arbeits- und sozialrechtlichen Angelegenheiten zu beraten und ihnen insbesondere Rechtsschutz durch gerichtliche Vertretung in arbeits- und sozialrechtlichen Angelegenheiten nach Maßgabe eines von der Hauptversammlung der Bundesarbeitskammer zu beschließenden Rahmen-Regulativs zu gewähren.
+(2) Das Rahmen-Regulativ ist so zu gestalten, daß durch die Rechtsschutztätigkeit die Besorgung der übrigen gesetzlichen Aufgaben der jeweiligen Arbeiterkammer nicht wesentlich beeinträchtigt wird.
+(3) Die Vollversammlungen der Arbeiterkammern können im Rahmen des von der Hauptversammlung der Bundesarbeitskammer beschlossenen Rahmen-Regulativs nähere Regelungen über die Durchführung des Rechtsschutzes in ihrem Wirkungsbereich treffen.
+(4) Rechtsschutzregulative der einzelnen Arbeiterkammern bedürfen zu ihrer Wirksamkeit der Genehmigung durch die Hauptversammlung der Bundesarbeitskammer. Das von der Hauptversammlung zu beschließende Rahmen-Regulativ bedarf zu seiner Wirksamkeit der Genehmigung der Aufsichtsbehörde.
+(5) Rechtsschutz muß nicht oder nicht in vollem Umfang gewährt werden, wenn
+- 1. er offenbar mutwillig oder in einem aussichtslosen Fall oder gegen eine hinlänglich ausjudizierte Rechtsmeinung verlangt wird oder
+- 2. er im Vergleich zu dem zu erwartenden Erfolg einen unverhältnismäßig hohen Aufwand erfordern würde oder
+- 3. die Prozeßführung im Einzelfall den von den Arbeiterkammern gemäß § 1 wahrzunehmenden allgemeinen Interessen der Arbeitnehmer widersprechen würde.
+
+## § 8
+<!-- {"label":"§ 8","id":"NOR12105780","since":"1992-01-01"} -->
+
+**Übertragener Wirkungsbereich**
+§ 8. Die Arbeiterkammern sind berufen, Aufgaben der staatlichen Verwaltung, die ihnen durch Gesetz übertragen werden, wahrzunehmen.
+
+## § 9
+<!-- {"label":"§ 9","id":"NOR12105781","since":"1992-01-01"} -->
+
+**Aufgabenabgrenzung**
+§ 9. (1) Der Bundesarbeitskammer obliegt die Besorgung aller in den Aufgabenbereich der Arbeiterkammern fallenden Angelegenheiten, soweit sie das gesamte Bundesgebiet oder mehrere Bundesländer gemeinsam betreffen.
+(2) Der Bundesarbeitskammer obliegt insbesondere
+- 1. die Erstattung von Berichten, Gutachten und Vorschlägen in den in den Aufgabenbereich der Arbeiterkammern fallenden Angelegenheiten, die über den Wirkungsbereich einer einzelnen Arbeiterkammer hinausgehen; vor Erstattung solcher Berichte, Gutachten und Vorschläge sind die Arbeiterkammern von der Bundesarbeitskammer zur Stellungnahme aufzufordern;
+- 2. die Pflege der Beziehungen zu ausländischen und internationalen Organisationen und Körperschaften, soweit diese Beziehungen über länderbezogene Kontakte einzelner Arbeiterkammern hinausgehen und Angelegenheiten des Bundes oder mehrerer Bundesländer betreffen;
+- 3. die Beschlußfassung über Maßnahmen im Sinne des § 4 Abs. 2, soweit solche Maßnahmen über den Wirkungsbereich einer einzelnen Arbeiterkammer hinausgehen. Soweit solche Maßnahmen finanzielle Auswirkungen haben, sind Beschlüsse nur nach Maßgabe des § 85 Abs. 3 wirksam.
+
+## § 10
+<!-- {"label":"§ 10","id":"NOR12105782","since":"1992-01-01"} -->
+
+**Abschnitt 3**
+**Zugehörigkeit**
+§ 10. (1) Der Arbeiterkammer gehören alle Arbeitnehmer an. Arbeitnehmer im Sinne dieses Gesetzes sind auch
+- 1. Arbeitslose im Anschluß an eine arbeitslosenversicherungspflichtige Beschäftigung, wenn sie bisher insgesamt mindestens 20 Wochen kammerzugehörig als Arbeitnehmer beschäftigt gewesen sind, für die Dauer von 52 Wochen oder eines längeren Bezuges einer Leistung aus der Arbeitslosenversicherung.
+- 2. (Verfassungsbestimmung) Arbeitnehmer in Betrieben, Anstalten, Stiftungen und Fonds des Bundes, der Länder, der Gemeindeverbände und der Gemeinden, ohne Rücksicht darauf, ob das Arbeitsverhältnis auf privatrechtlichem Vertrag oder auf einem Hoheitsakt beruht;
+- 3. Arbeitnehmer von öffentlich-rechtlichen Körperschaften, soweit sie nicht in Z 2 genannt sind, und deren Betrieben, Stiftungen, Anstalten und Fonds;
+- 4. Präsidenten und leitende Angestellte von gesetzlichen Interessenvertretungen und kollektivvertragsfähigen freiwilligen Berufsvereinigungen der Arbeitnehmer, soweit sie kammerzugehörige Berufsgruppen vertreten;
+- 5. Arbeitnehmer in Sägen, Harzverarbeitungsstätten, Mühlen und Molkereien, die von land- und forstwirtschaftlichen Erwerbs- und Wirtschaftsgenossenschaften betrieben werden, sofern in diesen dauernd mehr als fünf Arbeitnehmer beschäftigt sind;
+- 6. Heimarbeiter.
+(2) Der Arbeiterkammer gehören nicht an:
+- 1. (Verfassungsbestimmung) Arbeitnehmer von Gebietskörperschaften, die
+  - a) dem Personalstand einer Dienststelle angehören, die in Vollziehung der Gesetze tätig ist, und bei einer solchen Dienststelle verwendet werden;
+  - b) in Unterrichts- und Erziehungsanstalten, Archiven, Bibliotheken, Museen, wissenschaftlichen Anstalten oder bei der Österreichischen Postsparkasse beschäftigt sind;
+  - c) in land- und forstwirtschaftlichen Betrieben von Gebietskörperschaften beschäftigt sind;
+- 2. Geschäftsführer und Vorstandsmitglieder, wenn das Unternehmen in der Rechtsform einer Kapitalgesellschaft betrieben wird; in Unternehmen mit anderer Rechtsform – unbeschadet Abs. 2 Z 4 – leitende Angestellte, denen dauernd maßgebender Einfluß auf die Führung des Unternehmens zusteht;
+- 3. Ärzte, Rechts- und Patentanwaltsanwärter, Notariatskandidaten und Berufsanwärter der Wirtschaftstreuhänder;
+- 4. in öffentlichen oder Anstaltsapotheken angestellte pharmazeutische Fachkräfte;
+- 5. Seelsorger von Kirchen und Religionsgesellschaften sowie Ordensangehörige, wenn sie nicht in einem der gesetzlichen Krankenversicherungspflicht unterliegenden Arbeitsverhältnis stehen;
+- 6. land- und forstwirtschaftliche Arbeiter und Angestellte, unbeschadet des § 101 Abs. 2;
+- 7. Arbeitnehmer der öffentlich-rechtlichen Körperschaften und der kollektivvertragsfähigen Berufsvereinigungen der Land- und Forstwirtschaft, soweit sie nicht in Betrieben, Anstalten und Fonds beschäftigt sind.
+(3) Die örtliche Zugehörigkeit richtet sich nach dem Ort der Beschäftigung, bei Arbeitslosen (Abs. 1 Z 1) nach dem Wohnsitz, an dem sich der Arbeitslose überwiegend tatsächlich aufhält.
+(4) Arbeitnehmer, die den Arbeitsvertrag im Ausland abgeschlossen haben oder ihre Arbeit zumindest fallweise im Ausland verrichten, gehören der Arbeiterkammer an, wenn der Schwerpunkt der Arbeitsbeziehungen im Inland liegt (§ 44 IPR-Gesetz, BGBl. Nr. 304/1978) und die Pflichtversicherung zur Sozialversicherung in Österreich gegeben ist. Die örtliche Zuständigkeit richtet sich, wenn kein inländischer Ort der Beschäftigung vorliegt, nach dem Sitz des Betriebes oder der Niederlassung, zu dem (der) die Arbeitsbeziehungen bestehen.
+
+## § 11
+<!-- {"label":"§ 11","id":"NOR12105783","since":"1992-01-01"} -->
+
+**Entscheidung über die Zugehörigkeit**
+§ 11. Streitigkeiten über die Zugehörigkeit zur Arbeiterkammer entscheidet auf Antrag des Betroffenen oder der Arbeiterkammer der Bundesminister für Arbeit und Soziales.
+
+## § 12
+<!-- {"label":"§ 12","id":"NOR12105784","since":"1992-01-01"} -->
+
+**Abschnitt 4**
+**Rechte und Pflichten der Kammerzugehörigen**
+**Wahlrecht**
+§ 12. Jeder kammerzugehörige Arbeitnehmer hat nach Maßgabe der §§ 19 bis 21 das aktive und passive Wahlrecht zur Vollversammlung der Arbeiterkammer.
+
+## § 13
+<!-- {"label":"§ 13","id":"NOR12105785","since":"1992-01-01"} -->
+
+**Auskunftsrecht**
+§ 13. Jeder kammerzugehörige Arbeitnehmer hat nach Maßgabe des Auskunftspflichtgesetzes, BGBl. Nr. 287/1987, in der jeweils geltenden Fassung das Recht auf Auskunft gegenüber den Organen der Arbeiterkammer in den Angelegenheiten ihres Wirkungsbereiches.
+
+## § 14
+<!-- {"label":"§ 14","id":"NOR12105786","since":"1992-01-01"} -->
+
+**Rechtsschutz**
+§ 14. Jeder kammerzugehörige Arbeitnehmer hat nach Maßgabe des § 7 und der auf Grund des § 7 ergangenen Regelungen Anspruch auf Rechtsberatung und Rechtsschutz.
+
+## § 15
+<!-- {"label":"§ 15","id":"NOR12105787","since":"1992-01-01"} -->
+
+**Antragsrecht**
+§ 15. (1) Mindestens 1 500 wahlberechtigte kammerzugehörige Arbeitnehmer haben das Recht, an die Vollversammlung der Arbeiterkammer schriftliche Anträge zu richten. Sie haben diese durch die Erklärung, wahlberechtigt und kammerzugehörig zu sein, und durch eigenhändige Angabe von Name, Adresse und Datum der Unterstützung sowie Unterschrift zu unterstützen.
+(2) Die Vollversammlung ist verpflichtet, einen Antrag gemäß Abs. 1 zu behandeln und darüber abzustimmen.
+(3) Der Erstunterzeichner oder eine andere im Antrag als dessen Sprecher angeführte Person kann den Antrag in der Vollversammlung mündlich begründen. Der Einberufer der Vollversammlung hat den Erstunterzeichner oder gegebenenfalls den Sprecher des Antrages rechtzeitig einzuladen.
+(4) Weist die Vollversammlung den Antrag zuständigkeitshalber einem anderen Organ zur weiteren Behandlung zu, so ist dieses verpflichtet, den Erstunterzeichner oder gegebenenfalls den Sprecher des Antrages zu der Sitzung, in der der Antrag behandelt wird, einzuladen. Der Erstunterzeichner oder gegebenenfalls der Sprecher des Antrages kann den Antrag in dieser Sitzung mündlich begründen. Wird der Antrag dem Präsidenten zugewiesen, hat dieser die Pflicht zur Information über die Behandlung des Antrages gegenüber dem Erstunterzeichner oder dem Sprecher des Antrages.
+
+## § 16
+<!-- {"label":"§ 16","id":"NOR12105788","since":"1992-01-01"} -->
+
+**Petitionsrecht**
+§ 16. (1) Mindestens 150 wahlberechtigte kammerzugehörige Arbeitnehmer sind berechtigt, an die Vollversammlung schriftliche Petitionen zu richten. Sie haben diese durch die Erklärung, wahlberechtigt und kammerzugehörig zu sein, und durch eigenhändige Angabe von Name, Adresse und Datum der Unterstützung sowie Unterschrift zu unterstützen.
+(2) Die Vollversammlung ist verpflichtet, eine Petition gemäß Abs. 1 zu behandeln.
+(3) Zur Behandlung der Petitionen kann die Vollversammlung einen Ausschuß einrichten, in dem die Fraktionen (§ 72) nach ihrer Größe vertreten sein müssen.
+
+## § 17
+<!-- {"label":"§ 17","id":"NOR12105789","since":"1992-01-01"} -->
+
+**Umlagepflicht**
+§ 17. (1) Jeder kammerzugehörige Arbeitnehmer ist zur Leistung der Arbeiterkammerumlage (§ 61) verpflichtet.
+(2) Von der Umlagepflicht sind ausgenommen:
+- 1. nach dem Berufsausbildungsgesetz oder nach gleichartigen Rechtsvorschriften in Berufsausbildung befindliche Arbeitnehmer;
+- 2. Arbeitslose gemäß § 10 Abs. 1 Z 1.
+
+## § 18
+<!-- {"label":"§ 18","id":"NOR12105790","since":"1992-01-01"} -->
+
+**Abschnitt 5**
+**Wahl der Vollversammlung**
+**Festlegung des Termines zur Wahl der Vollversammlung**
+§ 18. (1) Die allgemeine Funktionsperiode der Vollversammlung beträgt fünf Jahre und beginnt mit der konstituierenden Vollversammlung. Der Wahltermin ist für alle Arbeiterkammern gemeinsam festzulegen, außer wenn die Vollversammlung einer Arbeiterkammer innerhalb der allgemeinen Funktionsperiode neu gewählt werden muß. In diesem Fall reicht die Funktionsperiode dieser Vollversammlung nur bis zum Ende der laufenden allgemeinen Funktionsperiode.
+(2) Der Wahltermin ist so festzulegen, daß die konstituierenden Vollversammlungen im Zeitraum zwischen sechs Monaten vor und sechs Monaten nach Ablauf der Fünfjahresfrist zusammentreten können. Die Funktionsperiode verkürzt oder verlängert sich dementsprechend.
+(3) Mit dem Wahltermin ist auch der für die Ausübung des Wahlrechtes maßgebende Stichtag festzulegen. Dieser hat zwischen der 36. und der 18. Woche vor dem Wahltermin zu liegen.
+(4) Wahltermin ist der erste Sonntag und der darauffolgende Montag in jenem Oktober, der dem Ablauf der allgemeinen Funktionsperiode nach Abs. 1 in der Mehrzahl der Arbeiterkammern am nächsten liegt. Der Vorstand der Bundesarbeitskammer kann einen anderen Wahltermin bestimmen, wobei die Wahl an zwei unmittelbar aufeinanderfolgenden Tagen stattzufinden hat, deren erster ein Sonntag sein muß. Ein derartiger Beschluß ist nur dann gültig, wenn er die Zustimmung der Präsidenten aller Arbeiterkammern findet. Dies gilt auch für die Festlegung des Stichtages gemäß Abs. 3. Kommt kein gültiger Beschluß über den Stichtag zustande, so gilt der Montag der 27. Woche vor dem Wahltermin als Stichtag.
+
+## § 19
+<!-- {"label":"§ 19","id":"NOR12105791","since":"1992-01-01"} -->
+
+**Wahlgrundsätze**
+§ 19. (1) Die Vollversammlung der Arbeiterkammer wird von den wahlberechtigten Arbeitnehmern durch gleiche, unmittelbare und geheime Wahl nach den Grundsätzen des Verhältniswahlrechtes gewählt. Das Wahlrecht ist persönlich auszuüben. Die Arbeiterkammer-Wahlordnung kann vorsehen, daß sich blinde, schwer sehbehinderte oder gebrechliche Wähler von einer Begleitperson, die sie sich selbst auswählen können, führen und sich bei der Wahlhandlung helfen lassen dürfen.
+(2) Die Wahl ist getrennt in drei Wahlkörpern, und zwar je einem für Arbeiter, Angestellte und Verkehrsbedienstete, durchzuführen.
+(3) In den einzelnen Wahlkörpern wählen:
+- a) im Wahlkörper für Arbeiter: alle Wahlberechtigten, die zur Pensionsversicherung der Arbeiter gehören oder nach den Merkmalen ihrer Berufstätigkeit gehören würden, sofern sie nicht im Wahlkörper der Verkehrsbediensteten wählen;
+- b) im Wahlkörper für Angestellte: alle Wahlberechtigten, die zur Pensionsversicherung der Angestellten gehören oder nach den Merkmalen ihrer Berufstätigkeit gehören würden, sofern sie nicht im Wahlkörper für Verkehrsbedienstete wählen;
+- c) im Wahlkörper für Verkehrsbedienstete: alle in den dem öffentlichen Verkehr dienenden Betrieben (wie Eisenbahnen, Straßenbahnen, Seilbahnen, Lifte, Schiffahrtsbetriebe, Luftfahrtbetriebe, Dienststellen der Post- und Telegraphenverwaltung, Rundfunk) beschäftigten wahlberechtigten Arbeiter und Angestellten.
+(4) Wahlberechtigte, die am Stichtag arbeitslos sind, wählen in dem Wahlkörper (Abs. 3), dem sie nach ihrem letzten Arbeitsverhältnis zugehörten.
+(5) Die Anzahl der auf die einzelnen Wahlkörper entfallenden Kammerräte ist durch Verordnung in dem Ausmaß festzusetzen, das dem Verhältnis der Zahl der dem betreffenden Wahlkörper angehörenden Arbeitnehmer zur Gesamtzahl der kammerzugehörigen Arbeitnehmer entspricht. Diese Festsetzung ist auf Grund der Ergebnisse der im letzten Kalenderjahr vor dem Wahljahr zum 30. September von allen Krankenversicherungsträgern durchzuführenden Zählung nach kammerzugehörigen und nicht kammerzugehörigen Arbeitnehmern vorzunehmen. Die Verordnung ist unter Bedachtnahme auf den Wahltermin so zu erlassen, daß die Hauptwahlkommissionen in der Wahlkundmachung die Verteilung der Mandate auf die Wahlkörper berücksichtigen können.
+
+## § 20
+<!-- {"label":"§ 20","id":"NOR12105792","since":"1992-01-01"} -->
+
+**Wahlberechtigung**
+§ 20. (1) Wahlberechtigt sind nach Maßgabe des Abs. 2 in ihrem Wahlkörper ohne Unterschied der Staatszugehörigkeit alle kammerzugehörigen Arbeitnehmer (§ 10), die am Stichtag
+- 1. das 18. Lebensjahr vollendet haben,
+- 2. abgesehen vom Erfordernis des Wahlalters und der österreichischen Staatsbürgerschaft vom Wahlrecht in den Nationalrat nicht ausgeschlossen sind,
+- 3. in Beschäftigung stehen oder
+- 4. nach einem Arbeitsverhältnis arbeitslos sind (§ 10 Abs. 1 Z 1).
+(2) Kammerzugehörige, die in zwei oder mehreren Arbeits- oder Beschäftigungsverhältnissen stehen, sind nur einmal, und zwar auf Grund jenes Arbeitsverhältnisses wahlberechtigt, in dem sie überwiegend beschäftigt sind.
+(3) Ergeben sich im Wahlverfahren Zweifel über die Zugehörigkeit zur Arbeiterkammer, so gilt, sofern die Voraussetzungen gemäß Abs. 1 Z 1 bis 3 vorliegen, als wahlberechtigt auch derjenige, von dem im Monat des Stichtages die Arbeiterkammerumlage einbehalten wurde oder dem sie vorgeschrieben wurde.
+
+## § 21
+<!-- {"label":"§ 21","id":"NOR12105793","since":"1992-01-01"} -->
+
+**Wählbarkeit**
+§ 21. (1) Wählbar in eine Arbeiterkammer sind alle kammerzugehörigen Arbeitnehmer, die am Stichtag
+- 1. abgesehen vom Erfordernis des Wahlalters von der Wählbarkeit in den Nationalrat nicht ausgeschlossen sind;
+- 2. das 21. Lebensjahr vollendet haben;
+- 3. insgesamt mindestens zwei Jahre in Österreich in einem die Kammerzugehörigkeit begründenden Arbeits- oder Beschäftigungsverhältnis standen.
+(2) Die Kandidatur ist nur in einem Wahlkörper einer Arbeiterkammer zulässig, jedoch unabhängig davon, in welchem Wahlkörper der Kandidat wahlberechtigt ist.
+
+## § 22
+<!-- {"label":"§ 22","id":"NOR12105794","since":"1992-01-01"} -->
+
+**Wahlbehörden**
+§ 22. (1) Zur Leitung und Durchführung der Wahl sind Wahlbehörden berufen. Sie werden vor jeder Wahl neu gebildet. Die Hauptwahlkommission bleibt bis zur Konstituierung der Hauptwahlkommission anläßlich der nächsten Wahl, die anderen Wahlbehörden bis zum rechtskräftigen Ende der Wahl im Amt.
+(2) Für den gesamten Kammerbereich werden am Sitz der Arbeiterkammer die Hauptwahlkommission sowie die Einspruchskommission errichtet. Das Kammergebiet ist in allen Bundesländern mit Ausnahme Wiens in Wahlkreise mit jeweils einem örtlich begrenzten Gebiet aufzuteilen. Die Wahlberechtigten eines Wahlkreises bzw. des Kammerbereiches Wien sind so auf Wahlsprengel zu verteilen, daß die Stimmabgabe unter Berücksichtigung örtlicher und betrieblicher Gegebenheiten möglichst erleichtert wird. Für jeden Wahlkreis ist eine Zweigwahlkommission und für jeden Wahlsprengel eine Sprengelwahlkommission zu bilden. Im Bereich der Arbeiterkammer Wien sind die Aufgaben der Zweigwahlkommission von der Hauptwahlkommission wahrzunehmen.
+(3) Die Wahlbehörden bestehen aus einem Vorsitzenden sowie weiteren Mitgliedern. Mit Ausnahme der Vorsitzenden der Wahlkommissionen und deren Stellvertreter, der von den Gemeinden entsendeten Mitglieder und deren Ersatzmitglieder sowie der Mitglieder und Ersatzmitglieder der Sprengelwahlkommissionen müssen alle Kommissionsmitglieder und deren Ersatzmitglieder wahlberechtigt sein. Jeder Kammerzugehörige ist verpflichtet, der Berufung als Mitglied (Ersatzmitglied) Folge zu leisten. Jeder Berufene übt diese Tätigkeit als öffentliches Ehrenamt aus und erhält eine vom Vorstand der Arbeiterkammer nach den Richtlinien der Bundesarbeitskammer festzusetzende angemessene Entschädigung.
+(4) Zur Aufbereitung der Unterlagen für die Wählererfassung sowie zur Unterstützung der Wahlbehörden ist am Sitz der Arbeiterkammer ein Wahlbüro einzurichten.
+
+## § 23
+<!-- {"label":"§ 23","id":"NOR12105795","since":"1992-01-01"} -->
+
+**Pflichtenangelobung**
+§ 23. (1) Die Mitglieder der Wahlbehörden sowie der Leiter (Stellvertreter) des Wahlbüros sind über die geltenden Rechtsvorschriften und ihre Pflichten auf Grund dieser Vorschriften nachweislich zu informieren und haben die Einhaltung dieser Pflichten zu geloben.
+(2) Der Vorsitzende der Hauptwahlkommission (Wahlkommissär) und sein Stellvertreter werden vor Antritt ihres Amtes vom Bundesminister für Arbeit und Soziales angelobt. Die Angelobung der übrigen in Abs. 1 genannten Personen ist in der Arbeiterkammer-Wahlordnung zu regeln.
+
+## § 24
+<!-- {"label":"§ 24","id":"NOR12105796","since":"1992-01-01"} -->
+
+**Geschäftsführung und Beschlußfassung der Kommissionen**
+§ 24. (1) Die Hauptwahlkommission, die Zweigwahlkommissionen, die Sprengelwahlkommissionen und die Einspruchskommission werden von ihren Vorsitzenden zu den Sitzungen einberufen. Sie sind beschlußfähig, wenn außer dem Vorsitzenden oder seinem Stellvertreter mindestens die Hälfte der stimmberechtigten Mitglieder anwesend ist.
+(2) Die Kommissionen fassen ihre Beschlüsse mit einfacher Mehrheit der abgegebenen Stimmen, bei Stimmengleichheit gibt die Stimme des Vorsitzenden (Stellvertreters) den Ausschlag. Ist ein Kommissionsmitglied an der Abgabe seiner Stimme verhindert, so ist dessen Ersatzmitglied stimmberechtigt. Die von den Gemeinden gemäß § 25 und § 27 entsendeten Mitglieder haben kein Stimmrecht.
+
+## § 25
+<!-- {"label":"§ 25","id":"NOR12105797","since":"1992-01-01"} -->
+
+**Hauptwahlkommission**
+§ 25. (1) Die Hauptwahlkommission besteht aus dem Wahlkommissär als Vorsitzendem sowie zehn weiteren Mitgliedern und hat ihren Sitz am Standort der Arbeiterkammer. Für den Wahlkommissär ist ein Stellvertreter, für jedes weitere Mitglied ist ein Ersatzmitglied zu bestellen.
+(2) Der Wahlkommissär und sein Stellvertreter werden vom Bundesminister für Arbeit und Soziales über Vorschlag des Vorstandes der Arbeiterkammer bestellt; sie müssen sachkundig sein. Zwei Mitglieder und deren Ersatzmitglieder werden von der Gemeinde entsendet, in der die Arbeiterkammer ihren Sitz hat. Die übrigen Mitglieder und Ersatzmitglieder werden vom Bundesminister für Arbeit und Soziales auf Grund von Vorschlägen des Vorstandes der betreffenden Arbeiterkammer berufen. Die Arbeiterkammern haben bei Erstellung ihrer Vorschläge für diese Mitglieder auf das Verhältnis Bedacht zu nehmen, in dem die wahlwerbenden Gruppen in der Vollversammlung vertreten sind.
+(3) Jede wahlwerbende Gruppe, die Wahlvorschläge gemäß § 37 überreicht hat, kann zwei Vertrauenspersonen zur Teilnahme an Sitzungen der Hauptwahlkommission ohne Stimmrecht namhaft machen.
+(4) Der Leiter des Wahlbüros und der Direktor haben an den Sitzungen der Hauptwahlkommission mit beratender Stimme teilzunehmen.
+
+## § 26
+<!-- {"label":"§ 26","id":"NOR12105798","since":"1992-01-01"} -->
+
+**Aufgaben der Hauptwahlkommission**
+§ 26. (1) Die Hauptwahlkommission hat
+- 1. die Wahl durch Erlassung der Wahlkundmachung auszuschreiben;
+- 2. die Zahl und Abgrenzung der Wahlsprengel und der Wahlkreise und den Amtssitz der Zweigwahlkommissionen festzulegen und in Wien überdies die Aufgaben der Zweigwahlkommission wahrzunehmen;
+- 3. durch einstimmigen Beschluß die Gemeinden festzulegen, in denen keine Wahllokale einzurichten sind;
+- 4. über die Wählbarkeit der Wahlwerber und die Gültigkeit der Wahlvorschläge zu entscheiden und diese zu verlautbaren;
+- 5. Form und Inhalt der amtlichen Stimmzettel zu bestimmen;
+- 6. über Berufungen gegen die Entscheidungen der Einspruchskommission zu entscheiden;
+- 7. das endgültige Wahlergebnis festzustellen und zu verlautbaren und die Mandate zuzuweisen;
+- 8. die Enthebung eines Kammerrates gemäß § 44 vorzunehmen.
+
+## § 27
+<!-- {"label":"§ 27","id":"NOR12105799","since":"1992-01-01"} -->
+
+**Zweigwahlkommission**
+§ 27. (1) Die Zweigwahlkommission besteht aus dem Wahlleiter und sechs weiteren Mitgliedern. Für den Wahlleiter ist ein Stellvertreter, für jedes weitere Mitglied ist ein Ersatzmitglied zu bestellen.
+(2) Der Wahlleiter und dessen Stellvertreter werden von der nach dem Amtssitz der Zweigwahlkommission zuständigen Bezirksverwaltungsbehörde bestellt. Sie sind dem Stand der rechtskundigen oder sachkundigen Beamten zu entnehmen. Ein Mitglied und ein Ersatzmitglied werden von der Gemeinde entsendet, in der die Zweigwahlkommission ihren Amtssitz hat. Die weiteren Mitglieder und deren Ersatzmitglieder werden vom Vorstand der Arbeiterkammer unter Bedachtnahme auf das Verhältnis, in dem die wahlwerbenden Gruppen in der Vollversammlung vertreten sind, bestellt.
+(3) § 25 Abs. 3 ist anzuwenden.
+
+## § 28
+<!-- {"label":"§ 28","id":"NOR12105800","since":"1992-01-01"} -->
+
+**Aufgaben der Zweigwahlkommission**
+§ 28. Die Zweigwahlkommission hat
+- 1. die Wählerlisten aufzulegen;
+- 2. die Stunden zur Stimmabgabe festzusetzen;
+- 3. das Abstimmungsergebnis im Wahlkreis festzustellen.
+
+## § 29
+<!-- {"label":"§ 29","id":"NOR12105801","since":"1992-01-01"} -->
+
+**Sprengelwahlkommission**
+§ 29. (1) Die Sprengelwahlkommission besteht aus einem Vorsitzenden und mindestens zwei, höchstens jedoch fünf weiteren Mitgliedern, die vom Vorstand der Arbeiterkammer bestellt werden. Für den Vorsitzenden ist ein Stellvertreter, für jedes weitere Mitglied ist ein Ersatzmitglied zu bestellen. Bei Bestimmung der Anzahl der Kommissionsmitglieder ist auf die voraussichtliche Anzahl der Wahlberechtigten in den Wahlsprengeln Bedacht zu nehmen. Ferner ist bei der Bestellung der Kommissionsmitglieder das Verhältnis zu berücksichtigen, in dem die wahlwerbenden Gruppen in der Vollversammlung vertreten sind.
+(2) § 25 Abs. 3 ist anzuwenden. Eine Einflußnahme auf den Gang der Wahlhandlung steht diesen Vertrauenspersonen (Wahlzeugen) nicht zu.
+(3) Die Sprengelwahlkommission hat die Wahl in den Wahllokalen innerhalb des Wahlsprengels durchzuführen. Sie kann mit Zustimmung der Hauptwahlkommission die Wahl zu unterschiedlichen Zeiten in mehreren Wahllokalen durchführen oder sich eines mobilen Wahllokales bedienen. Die Standorte und Zeiten der Stimmabgabe sind zu verlautbaren; die Form der Verlautbarung ist in der Arbeiterkammer-Wahlordnung zu regeln.
+
+## § 30
+<!-- {"label":"§ 30","id":"NOR12105802","since":"1992-01-01"} -->
+
+**Einspruchskommission**
+§ 30. (1) Die Einspruchskommission hat ihren Sitz am Standort der Arbeiterkammer und besteht aus einem Vorsitzenden und aus fünf weiteren Mitgliedern, die vom Vorstand der Arbeiterkammer unter Bedachtnahme auf das Verhältnis, in dem die wahlwerbenden Gruppen in der Vollversammlung vertreten sind, bestellt werden. Für den Vorsitzenden ist ein Stellvertreter, für jedes weitere Mitglied ist ein Ersatzmitglied zu bestellen.
+(2) § 25 Abs. 3 ist anzuwenden.
+(3) Die Einspruchskommission hat über Einsprüche gegen die Wählerlisten zu entscheiden.
+
+## § 31
+<!-- {"label":"§ 31","id":"NOR12105803","since":"1992-01-01"} -->
+
+**Wahlbüro**
+§ 31. (1) Das Wahlbüro besteht aus dem Leiter des Wahlbüros, dessen Stellvertreter und dem zur Besorgung der Geschäfte notwendigen Personal.
+(2) Der Leiter des Wahlbüros und dessen Stellvertreter sowie das übrige Personal werden von der Arbeiterkammer bestellt, die Bestellung des Leiters und seines Stellvertreters erfolgt auf Grund eines Vorschlags des Vorstandes der Arbeiterkammer durch den Präsidenten.
+(3) Das Wahlbüro hat insbesondere die Wählerlisten anzulegen, die Wahllokale nach Maßgabe des § 32 zu bestimmen und alle sonstigen zur Vorbereitung der Wahl erforderlichen Arbeiten zu besorgen, soweit diese nicht durch dieses Bundesgesetz anderen Stellen übertragen werden.
+
+## § 32
+<!-- {"label":"§ 32","id":"NOR12105804","since":"1992-01-01"} -->
+
+**Wahllokale**
+§ 32. (1) In jeder Gemeinde ist von der für den Bereich zuständigen Wahlbehörde im Wege des Wahlbüros mindestens ein Wahllokal einzurichten. Die Hauptwahlkommission kann wegen der geringen Anzahl Wahlberechtigter durch einstimmigen Beschluß von der Errichtung eines Wahllokals in einer Gemeinde Abstand nehmen, sofern für diese Wahlberechtigten eine zumutbare Möglichkeit der Stimmabgabe besteht.
+(2) Die gemäß Abs. 1 erforderliche Anzahl von Wahllokalen, einschließlich der notwendigen Einrichtungsgegenstände, ist von den Gemeinden auf deren Kosten in einem für die Durchführung der Wahlhandlung bereiten Zustand zur Verfügung zu stellen.
+
+## § 33
+<!-- {"label":"§ 33","id":"NOR12105805","since":"1992-01-01"} -->
+
+**Erfassung der Wahlberechtigten**
+§ 33. (1) Die Erfassung der zur Wahl der Vollversammlung wahlberechtigten Kammerzugehörigen erfolgt unter Mitwirkung der für den Bereich der jeweiligen Arbeiterkammer zuständigen Sozialversicherungsträger, insbesondere der Träger der gesetzlichen Krankenversicherung und der Krankenfürsorgeeinrichtungen im Sinne des § 2 Abs. 1 Z 2 des Beamten-Kranken- und Unfallversicherungsgesetzes, BGBl. Nr. 200/1967, in der jeweils geltenden Fassung.
+(2) Die Sozialversicherungsträger und Krankenfürsorgeeinrichtungen haben auf Antrag der Arbeiterkammer
+- 1. festzustellen, an welchen Betriebsstätten die zum Stichtag (§ 18 Abs. 2) wahlberechtigten Kammerzugehörigen beschäftigt sind und
+- 2. deren Wohnanschriften zu ermitteln.
+(3) Die Sozialversicherungsträger und Krankenfürsorgeeinrichtungen haben zu diesem Zweck den Arbeitgebern, von denen Arbeiterkammerumlagen eingehoben werden, sowie den Arbeitgebern, die nichtumlagepflichtige Kammerzugehörige beschäftigen, Listen aller nach den Versicherungsunterlagen am Stichtag beschäftigten Kammerzugehörigen, die das Wahlalter erreicht haben, mit dem Auftrag zu übermitteln,
+- 1. die Zuordnung dieser Arbeitnehmer zu den einzelnen Betriebsstätten unter Bekanntgabe der Anschrift dieser Betriebsstätten vorzunehmen und
+- 2. die Wohnanschriften dieser Arbeitnehmer bekanntzugeben.
+(4) Die Sozialversicherungsträger und Krankenfürsorgeeinrichtungen haben die auf Grundlage der Versicherungsunterlagen und der Ermittlungen gemäß Abs. 3 erstellten Listen der wahlberechtigten Kammerzugehörigen, getrennt nach Wahlkörpern, an das Wahlbüro der Arbeiterkammer zur Erstellung der Wählerlisten zu übermitteln. Die Listen haben die Namen, Sozialversicherungsnummern und Wohnanschriften der Kammerzugehörigen, die zum Stichtag das Wahlalter erreicht haben, sowie deren Beschäftigungsort (Anschrift der Betriebsstätte), Arbeitgeber und dessen Dienstgeberkontonummer beim Sozialversicherungsträger zu enthalten.
+(5) (Verfassungsbestimmung) Auch solche Krankenfürsorgeeinrichtungen, die landesgesetzlichen Vorschriften unterliegen, sind zur Mitwirkung an der Erfassung der Wahlberechtigten verpflichtet.
+(6) Die Arbeitgeber sind verpflichtet, der Arbeiterkammer, dem Sozialversicherungsträger und der Wahlbehörde die in Abs. 3 Z 1 und 2 bezeichneten personenbezogenen Daten zu übermitteln.
+
+## § 34
+<!-- {"label":"§ 34","id":"NOR12105806","since":"1992-01-01"} -->
+
+**Erfassung der wahlberechtigten Arbeitslosen**
+§ 34. (1) Wahlberechtigte Kammerzugehörige, die am Stichtag arbeitslos sind und bei den Stellen der Arbeitsmarktverwaltung als arbeitssuchend geführt werden, sind vom Wahlbüro in die Wählerliste des Wahlsprengels aufzunehmen, in dem ihr Wohnsitz liegt.
+(2) Die Erfassung der wahlberechtigten Arbeitslosen hat auf Antrag der Arbeiterkammer durch die Dienststellen der Arbeitsmarktverwaltung zu erfolgen.
+
+## § 35
+<!-- {"label":"§ 35","id":"NOR12105807","since":"1992-01-01"} -->
+
+**Erstellung der Wählerlisten**
+§ 35. (1) Das Wahlbüro hat sämtliche Unterlagen zusammenzufassen und auf ihre Vollständigkeit und Richtigkeit zu prüfen. Es hat vor allem die Abgleichung der Sozialversicherungsnummern der in diesen Wählerverzeichnissen enthaltenen Personen vorzunehmen. Wahlberechtigte, die mehrfach in den Wählerverzeichnissen aufscheinen, hat das Wahlbüro nur einem Wahlsprengel zuzuordnen. Hiebei ist tunlichst das Arbeits- oder Beschäftigungsverhältnis, in dem der Wahlberechtigte überwiegend beschäftigt ist, für die Zuständigkeitsentscheidung heranzuziehen.
+(2) Die verbesserten und ergänzten Wählerverzeichnisse sind zu Wählerlisten zusammenzufassen. Diese sind nach Wahlkreisen und Wahlsprengeln und innerhalb dieser nach Wahlkörpern zu gliedern. Jede wahlberechtigte Person, ausgenommen wahlberechtigte Arbeitslose (§ 34), ist in der Wählerliste jenes Wahlsprengels zu verzeichnen, in dessen örtlichem Bereich der Betrieb (Betriebs- oder Arbeitsstätte) liegt, in dem sie am Stichtag beschäftigt war. Die Anführung des Wahlberechtigten in der Wählerliste bildet die Grundlage für die Stimmabgabe vor der Sprengelwahlkommission.
+(3) Das Wahlbüro hat jeden in die Wählerliste aufgenommenen Wahlberechtigten, soweit dessen Wohnadresse bekannt ist, noch vor dem Einspruchsverfahren von der Aufnahme in die Wählerliste und dem zuständigen Wahllokal schriftlich zu informieren. Der Information ist ein Antrag auf Ausstellung einer Wahlkarte beizufügen.
+
+## § 36
+<!-- {"label":"§ 36","id":"NOR12105808","since":"1992-01-01"} -->
+
+**Auflage der Wählerlisten und Einspruchsverfahren**
+§ 36. (1) Die Wählerlisten sind von den Zweigwahlkommissionen, in Wien vom Wahlbüro, mindestens sechs Kalendertage hindurch öffentlich aufzulegen. Im Bundesland Wien ist hiefür zumindest in jedem Gemeindebezirk eine Stelle und in größeren Städten sind nach Maßgabe der Wahlordnung unter Bedachtnahme auf die Zahl der Wahlberechtigten und die örtlichen Gegebenheiten eine oder mehrere Stellen festzulegen.
+(2) Während der Zeit, in der die Wählerlisten zur Einsichtnahme aufliegen, sind die Wahlberechtigten, die Organe der betrieblichen Interessenvertretung und die wahlwerbenden Gruppen berechtigt, bei der Einspruchskommission Einsprüche gegen die Wählerliste schriftlich einzubringen.
+(3) Die Einspruchskommission hat über die Einsprüche zu entscheiden und sowohl den Einspruchswerber als auch die von der Entscheidung betroffenen Wahlberechtigten von ihrer Entscheidung schriftlich zu verständigen.
+(4) Der Einspruchswerber und die von der Entscheidung betroffenen Wahlberechtigten haben das Recht, gegen die Entscheidung bei der Hauptwahlkommission schriftlich Berufung einzulegen. Die Entscheidung der Hauptwahlkommission ist endgültig.
+
+## § 37
+<!-- {"label":"§ 37","id":"NOR12105809","since":"1992-01-01"} -->
+
+**Wahlvorschläge**
+§ 37. (1) Die Wahlvorschläge sind gesondert für jeden Wahlkörper innerhalb der in der Wahlordnung vorgesehenen Frist schriftlich bei der Hauptwahlkommission einzubringen. Sie dürfen nicht mehr Wahlwerber als die doppelte Anzahl der auf den jeweiligen Wahlkörper entfallenden Kammerräte aufweisen und müssen von mindestens 100 Wahlberechtigten dieses Wahlkörpers oder von fünf Kammerräten unterstützt sein. Aus den Unterstützungserklärungen muß die Identität und die Wahlberechtigung des Unterstützenden hervorgehen. Den Wahlvorschlägen ist die eigenhändig unterfertigte Erklärung jedes Wahlwerbers beizufügen, daß er mit der Aufnahme in den Wahlvorschlag einverstanden ist. Ferner hat jeder Wahlvorschlag Namen und Anschrift des zustellungsbevollmächtigten Vertreters zu enthalten.
+(2) Die wahlwerbenden Gruppen haben für jeden Wahlvorschlag, den sie in einem Wahlkörper einbringen, an die Arbeiterkammer einen Beitrag für die Kosten des Wahlverfahrens in der Höhe von 6 000 S zu leisten. Dieser Beitrag ist gleichzeitig mit der Einbringung der Wahlvorschläge zu erlegen; unterbleibt dies, so gilt der Wahlvorschlag als nicht eingebracht.
+(3) Die gültigen Wahlvorschläge sind getrennt nach Wahlkörpern von der Hauptwahlkommission so zu verlautbaren, daß die Wahlberechtigten von ihrem wesentlichen Inhalt zeitgerecht Kenntnis nehmen können. Die Reihung der Wahlvorschläge ist in allen Wahlkörpern gleich. Für die Reihenfolge, in der die Wahlvorschläge in der Verlautbarung angeführt werden, ist maßgeblich, wie viele Kammerräte von einer wahlwerbenden Gruppe bereits bei der letzten Arbeiterkammerwahl in die Vollversammlung gewählt wurden, bei gleicher Mandatszahl entscheidet die bei der letzten Wahl ermittelte Gesamtzahl der für eine wahlwerbende Gruppe abgegebenen Stimmen. Die Wahlvorschläge jener wahlwerbenden Gruppen, die nicht in der Vollversammlung vertreten sind, werden nach den anderen Wahlvorschlägen entsprechend dem Zeitpunkt ihrer Einbringung angeführt.
+
+## § 38
+<!-- {"label":"§ 38","id":"NOR12105810","since":"1992-01-01"} -->
+
+**Amtliche Stimmzettel**
+§ 38. (1) Die Stimmabgabe erfolgt mittels amtlichen Stimmzettels. Für jeden Wahlkörper ist ein amtlicher Stimmzettel aufzulegen, der die Bezeichnung der wahlwerbenden Gruppen in der Reihenfolge zu enthalten hat, in der ihre Wahlvorschläge verlautbart wurden. Dem Wähler ist in geeigneter Form die Möglichkeit zu geben, den Wählerwillen zum Ausdruck zu bringen.
+(2) Für jeden Wahlkörper ist ferner ein leerer amtlicher Stimmzettel aufzulegen, der ausschließlich von jenen Wahlberechtigten zu verwenden ist, die mittels Wahlkarten im Bereich einer anderen Arbeiterkammer, deren Vollversammlung zum gleichen Wahltermin gewählt wird, ihre Stimme abgeben.
+(3) Wird bei der Stimmabgabe ein anderer Stimmzettel als der amtlich aufgelegte verwendet, so ist diese Wahlstimme ungültig. Die Wahlstimme ist auch dann ungültig, wenn aus der Kennzeichnung des amtlichen Stimmzettels der Wille des Wählers nicht eindeutig erkennbar ist.
+
+## § 39
+<!-- {"label":"§ 39","id":"NOR12105811","since":"1992-01-01"} -->
+
+**Wahlkarte**
+§ 39. (1) Wahlberechtigte, die nach dem Stichtag ihr Arbeits- oder Beschäftigungsverhältnis gewechselt haben oder sich aus anderen wichtigen Gründen an den Wahltagen außerhalb des örtlichen Bereiches ihres Wahlsprengels aufhalten, haben Anspruch auf Ausstellung einer Wahlkarte. Auf Grund der Wahlkarte sind sie berechtigt, vor jeder Sprengelwahlkommission sowohl im Bereich der Arbeiterkammer, der sie angehören, als auch im Bereich jeder anderen Arbeiterkammer, deren Vollversammlung zum gleichen Termin gewählt wird, ihre Stimme abzugeben.
+(2) Gegen die Verweigerung der Ausstellung der Wahlkarte steht kein ordentliches Rechtsmittel zu.
+(3) Wahlberechtigte, die sich voraussichtlich an beiden Wahltagen im Ausland aufhalten werden, können auf Grund einer für die Stimmabgabe im Ausland bestimmten Wahlkarte ihr Wahlrecht durch briefliche Stimmabgabe, die im Postwege zu erfolgen hat, ausüben.
+
+## § 40
+<!-- {"label":"§ 40","id":"NOR12105812","since":"1992-01-01"} -->
+
+**Gesamtergebnis der Wahl**
+§ 40. (1) Das Gesamtergebnis der Wahl im Kammerbereich wird von der Hauptwahlkommission festgestellt; von ihr werden die Kammerratsmandate den gültigen Wahlvorschlägen der einzelnen Wahlkörper nach den Grundsätzen der Verhältniswahl unter Anwendung des d’Hondt’schen Systems mittels der Wahlzahl zugeteilt.
+(2) Der zustellungsbevollmächtigte Vertreter einer wahlwerbenden Gruppe kann binnen drei Tagen gegen die ziffernmäßige Ermittlung des Wahlergebnisses und der Mandatszuteilung schriftlich begründeten Einspruch an die Hauptwahlkommission erheben. In der Begründung des Einspruchs ist die Gesetzwidrigkeit der Ermittlung glaubhaft zu machen. Der Einspruch ist abzuweisen, wenn
+- 1. er keine Begründung enthält oder
+- 2. die behauptete Gesetzwidrigkeit der Ermittlung nicht vorliegt.
+(3) Stellt die Hauptwahlkommission die Unrichtigkeit der Ermittlung fest, so hat sie das Wahlergebnis richtigzustellen.
+(4) Den in den einzelnen Wahlvorschlägen angeführten Bewerbern werden entsprechend ihrer Reihung die auf den Wahlvorschlag entfallenden Mandate zugeteilt. Die Bewerber haben über Aufforderung der Hauptwahlkommission binnen drei Tagen zu erklären, ob sie das Mandat annehmen. Die auf einem Wahlvorschlag den gewählten Kammerräten folgenden Personen gelten als deren Ersatzpersonen.
+(5) Werden Kammerratsmandate frei, so rücken die Ersatzpersonen entsprechend ihrer Reihung auf dem Wahlvorschlag in die freigewordenen Mandate nach.
+(6) Verzichtet eine Ersatzperson auf die Übernahme eines freigewordenen Mandates, so bleibt sie weiterhin auf dem Wahlvorschlag in der ursprünglichen Reihung als Ersatzperson genannt.
+
+## § 41
+<!-- {"label":"§ 41","id":"NOR12105813","since":"1992-01-01"} -->
+
+**Kundmachung des Wahlergebnisses**
+§ 41. Das Ergebnis der Wahl ist von der Hauptwahlkommission nach Ablauf der Einspruchsfrist gemäß § 40 Abs. 2, spätestens jedoch 14 Tage nach dem letzten Wahltag im „Amtsblatt zur Wiener Zeitung“ kundzumachen.
+
+## § 42
+<!-- {"label":"§ 42","id":"NOR12105814","since":"1992-01-01"} -->
+
+**Anfechtung der Wahl**
+§ 42. (1) Die Gültigkeit der Wahl kann innerhalb von 14 Tagen nach Kundmachung des Wahlergebnisses von jeder wahlwerbenden Gruppe, die Wahlvorschläge eingebracht hat, wegen behaupteter Rechtswidrigkeit des Wahlverfahrens beim Bundesminister für Arbeit und Soziales angefochten werden. Der Anfechtung ist stattzugeben, wenn Bestimmungen des Wahlverfahrens verletzt wurden und hiedurch das Wahlergebnis beeinflußt werden konnte.
+(2) Gibt der Bundesminister für Arbeit und Soziales der Anfechtung statt, so hat die Neuausschreibung der Wahl innerhalb von drei Monaten zu erfolgen, wobei der Wahltermin so festzulegen ist, daß die für eine ordnungsgemäße Durchführung der Wahl notwendigen Vorbereitungsarbeiten rechtzeitig abgeschlossen werden können, es sei denn, daß der Verfassungsgerichtshof in einem Verfahren gemäß Art. 141 B-VG der Anfechtung aufschiebende Wirkung zuerkannt hat.
+
+## § 43
+<!-- {"label":"§ 43","id":"NOR12105815","since":"1992-01-01"} -->
+
+**Wahlordnung**
+§ 43. Die näheren Bestimmungen über die Durchführung der Wahl werden in der Arbeiterkammer-Wahlordnung getroffen, die der Bundesminister für Arbeit und Soziales durch Verordnung erläßt.
+
+## § 44
+<!-- {"label":"§ 44","id":"NOR12105816","since":"1992-01-01"} -->
+
+**Mandatsentzug**
+§ 44. Ein Kammerrat, bei dem nachträglich Umstände eintreten oder bekannt werden, die seine Wählbarkeit (§ 21) ausschließen, ist von der Hauptwahlkommission seines Mandates zu entheben.
+
+## § 45
+<!-- {"label":"§ 45","id":"NOR12105817","since":"1992-01-01"} -->
+
+**Datenschutz im Wahlverfahren**
+§ 45. (1) Die Wahlbehörden und das Wahlbüro sind im Sinne des Datenschutzgesetzes, BGBl. Nr. 565/1978, in der jeweils geltenden Fassung, ermächtigt, die zur Durchführung der Wahl der Vollversammlung notwendigen personenbezogenen Daten wie Name, Sozialversicherungsnummer des Arbeitnehmers, dessen Wohnanschrift und Beschäftigungsort (Anschrift der Betriebsstätte), Name des Arbeitgebers, dessen Dienstgeberkontonummer beim Krankenversicherungsträger sowie die Art der Beschäftigung und den Wahlkörper zu ermitteln und zu verarbeiten.
+(2) Das Wahlbüro ist verpflichtet, zwei Wochen vor Auflage der Wählerlisten auf Verlangen und gegen Ersatz der Kosten den wahlwerbenden Gruppen, die einen gültigen Wahlvorschlag für einen Wahlkörper eingebracht haben, die Namen der in diesem Wahlkörper Wahlberechtigten, deren Geburtsdaten, Wohnanschriften, Beschäftigungsorte und Wahlsprengel zu übermitteln. Eine Weitergabe dieser Daten durch die wahlwerbenden Gruppen ist verboten.
+
+## § 46
+<!-- {"label":"§ 46","id":"NOR12105818","since":"1992-01-01"} -->
+
+**Abschnitt 6**
+**Organisation der Arbeiterkammern**
+**Aufgaben und Befugnisse der Organe**
+**Organe der Arbeiterkammer**
+§ 46. Organe der Arbeiterkammer sind:
+- 1. die Vollversammlung,
+- 2. der Vorstand,
+- 3. das Präsidium nach Maßgabe des § 55,
+- 4. der Präsident,
+- 5. die Ausschüsse,
+- 6. die Fachausschüsse,
+- 7. der Kontrollausschuß.
+
+## § 47
+<!-- {"label":"§ 47","id":"NOR12105819","since":"1992-01-01"} -->
+
+**Zusammensetzung und Aufgaben der Vollversammlung**
+§ 47. (1) Die Vollversammlung besteht aus den gewählten Kammerräten. In den einzelnen Arbeiterkammern sind zu wählen:
+| Burgenland | 50 |
+| Kärnten, Salzburg, Tirol und Vorarlberg | je 70 |
+| Niederösterreich, Oberösterreich und Steiermark | je 110 |
+| Wien | 180 Kammerräte. |
+(2) Der Vollversammlung obliegt:
+- 1. die Wahl des Präsidenten, der Vizepräsidenten, des Vorstandes und des Kontrollausschusses,
+- 2. die Abberufung der nach Z 1 gewählten Organe bzw. Organmitglieder,
+- 3. die Beschlußfassung über Grundsätze der Tätigkeit der Arbeiterkammer im Rahmen ihres gesetzlichen Aufgabenbereichs,
+- 4. die Beschlußfassung über den Jahresvoranschlag und den Rechnungsabschluß (§§ 64 und 66),
+- 5. die Erlassung einer Geschäftsordnung (§ 60) und einer Haushaltsordnung (§ 63) für die Arbeiterkammer,
+- 6. die Beschlußfassung über den Erwerb von Liegenschaften, über Bauvorhaben und Investitionen, wenn die Kosten im Einzelfall zehn Prozent der Gesamtausgabensumme des jeweiligen Jahresvoranschlages übersteigen,
+- 7. die Beschlußfassung über die Aufnahme von Krediten, die Veräußerung und Verpfändung von Liegenschaften nach Maßgabe der Haushaltsordnung,
+- 8. die Beschlußfassung über die vorzeitige Auflösung der Vollversammlung (§ 53 Abs. 1),
+- 9. die Behandlung von Berichten der anderen Organe sowie des Direktors,
+- 10. die Beschlußfassung über sonstige der Vollversammlung durch Bundesgesetz übertragene Aufgaben.
+
+## § 48
+<!-- {"label":"§ 48","id":"NOR12105820","since":"1992-01-01"} -->
+
+**Konstituierung der Vollversammlung und Wahl des Präsidenten**
+§ 48. (1) Nach der Neuwahl der Vollversammlung hat binnen acht Wochen ab dem letzten Wahltag die Konstituierung der Vollversammlung zu erfolgen. Ihre Einberufung obliegt dem amtierenden Präsidenten oder, wenn die Neuwahl auf Grund der Auflösung der Vollversammlung durchgeführt wurde (§ 53), dem Präsidenten der Bundesarbeitskammer. Der Bundesminister für Arbeit und Soziales ist zur konstituierenden Tagung einzuladen.
+(2) Nach der Eröffnung der konstituierenden Tagung haben die neugewählten Kammerräte vor der Vollversammlung zu geloben, ihre Pflichten gewissenhaft zu erfüllen, die Interessen der Arbeitnehmer wahrzunehmen und in Ausübung ihrer Funktion die Gesetze der Republik Österreich zu achten.
+(3) Nach der Angelobung wählt die Vollversammlung aus ihrer Mitte mit einfacher Mehrheit den Präsidenten. Wahlvorschläge können von jeder in der Vollversammlung vertretenen wahlwerbenden Gruppe erstattet werden. Bei Stimmengleichheit ist derjenige gewählt, der auf dem Wahlvorschlag jener wahlwerbenden Gruppe aufscheint, die über die größere Anzahl der Mandate in der Vollversammlung verfügt. Bei Mandatsgleichheit entscheidet die höhere Zahl der bei der Wahl der Vollversammlung für die wahlwerbenden Gruppen abgegebenen Stimmen. Die Wahl des Präsidenten erfolgt geheim, wenn dies mindestens ein Viertel der stimmberechtigten Mitglieder der Vollversammlung verlangt. Der Präsident ist vom Bundesminister für Arbeit und Soziales anzugeloben.
+(4) Nach seiner Wahl übernimmt der Präsident den Vorsitz in der Vollversammlung.
+
+## § 49
+<!-- {"label":"§ 49","id":"NOR12105821","since":"1992-01-01"} -->
+
+**Wahl der Vizepräsidenten und des Vorstandes**
+§ 49. (1) Nach der Wahl des Präsidenten hat die Vollversammlung aus ihrer Mitte die Vizepräsidenten zu wählen. In den Arbeiterkammern Niederösterreich, Oberösterreich, Steiermark und Wien sind je vier Vizepräsidenten, in den anderen Arbeiterkammern je drei Vizepräsidenten zu wählen.
+(2) Die Zahl der Vizepräsidenten ist auf die in der Vollversammlung vertretenen Fraktionen (§ 72) nach dem Verhältnis ihrer Größe zu verteilen.
+(3) Jede Fraktion ist berechtigt, einen Wahlvorschlag einzubringen, der so viele Kammerräte zu enthalten hat, wie ihr Vizepräsidenten gemäß Abs. 2 zukommen. Der Wahlvorschlag muß zumindest von der Hälfte der Kammerräte dieser Fraktion unterstützt werden. Kommt eine Fraktion ihrem Vorschlagsrecht nicht bis zu Beginn der Wahlhandlung in der Vollversammlung nach, in der die Wahl nach der ausgesendeten Tagesordnung erfolgen soll, so geht dieses Recht auf jene Fraktion oder Fraktionen über, die bei der Aufteilung gemäß Abs. 2 als nächste zu berücksichtigen wären.
+(4) Die Vollversammlung wählt die Vizepräsidenten auf Grund der Wahlvorschläge gemäß Abs. 3, wobei über jeden Wahlvorschlag getrennt abzustimmen ist und die auf einem Wahlvorschlag angeführten Kammerräte gewählt sind, wenn für den Wahlvorschlag zumindest so viele Stimmen abgegeben worden sind, wie es der einfachen Mehrheit der Kammerräte jener Fraktion entspricht, die den Wahlvorschlag erstattet hat oder anstelle der der Wahlvorschlag erstattet worden ist.
+(5) Nach der Wahl der Vizepräsidenten hat die Vollversammlung aus ihrer Mitte die übrigen Mitglieder des Vorstandes (§ 54 Abs. 1) zu wählen. Für die Verteilung der Sitze im Vorstand und die Erstattung von Wahlvorschlägen gelten die Abs. 2 und 3 mit der Maßgabe, daß der Präsident bei der Ermittlung der verhältnismäßigen Verteilung der Sitze der übrigen Vorstandsmitglieder auf die einzelnen Fraktionen nicht zu berücksichtigen ist. Gewählt sind die auf einem Wahlvorschlag angeführten Kammerräte, wenn für den Wahlvorschlag zumindest so viele Stimmen abgegeben worden sind, wie es der einfachen Mehrheit der Kammerräte der Fraktion, die den Wahlvorschlag erstattet hat oder anstelle der der Wahlvorschlag erstattet worden ist, entspricht.
+(6) § 48 Abs. 3 vorletzter Satz ist anzuwenden.
+
+## § 50
+<!-- {"label":"§ 50","id":"NOR12105822","since":"1992-01-01"} -->
+
+**Wahl des Kontrollausschusses**
+§ 50. (1) Die Vollversammlung hat aus ihrer Mitte die Mitglieder des Kontrollausschusses zu wählen.
+(2) Der Kontrollausschuß besteht aus 15 Mitgliedern. Die Sitze im Kontrollausschuß sind wie folgt zu verteilen:
+- 1. Jeder Fraktion (§ 72) ist zunächst ein Sitz zuzuweisen.
+- 2. Die verbleibenden Sitze sind auf die Fraktionen nach dem Verhältnis ihrer Größe zu verteilen.
+(3) Auf die Wahl sind die Bestimmungen der§§ 48 Abs. 3 vorletzter Satz sowie 49 Abs. 3 und 5 letzter Satz anzuwenden.
+(4) Mit Zustimmung der Vorsitzenden aller Fraktionen können folgende Abweichungen von Abs. 2 in der Vollversammlung beschlossen werden:
+- 1. Es kann eine geringere Zahl von Mitgliedern des Kontrollausschusses als 15 festgelegt werden;
+- 2. es können auch Vertreter jener wahlwerbenden Gruppen in den Kontrollausschuß gewählt werden, denen nicht die Eigenschaft einer Fraktion (§ 72) zukommt;
+- 3. die Vertretung von Fraktionen (§ 72) kann anders als nach dem Verhältnisprinzip festgelegt werden.
+(5) In den Kontrollausschuß können nicht gewählt werden
+- 1. der Präsident,
+- 2. die Vizepräsidenten,
+- 3. die übrigen Vorstandsmitglieder,
+- 4. die Vorsitzenden und Kassiere von Fachausschüssen.
+
+## § 51
+<!-- {"label":"§ 51","id":"NOR12105823","since":"1992-01-01"} -->
+
+**Funktionsdauer, Abberufung und Ausscheiden aus der Funktion**
+§ 51. (1) Die Mitglieder des Vorstandes und des Kontrollausschusses werden für die Dauer der Funktionsperiode der Vollversammlung gewählt, soweit dieses Gesetz nicht anderes bestimmt.
+(2) Die Vollversammlung kann den Präsidenten mit einer Mehrheit von zwei Drittel aller wahlberechtigten Kammerräte abberufen.
+(3) Die Vollversammlung kann einen Vizepräsidenten aus seiner Funktion abberufen. Stimmen bei der Abstimmung über den Abberufungsantrag so viele Kammerräte gegen den Antrag, wie der einfachen Mehrheit der Kammerräte der Fraktion entsprechen, auf deren Vorschlag der Vizepräsident gewählt worden ist, so ist der Antrag abgelehnt.
+(4) Die Vollversammlung kann einzelne weitere Vorstandsmitglieder aus ihrer Funktion abberufen. Abs. 3 letzter Satz gilt sinngemäß.
+(5) Die Vollversammlung kann einzelne Mitglieder des Kontrollausschusses aus ihrer Funktion abberufen. Abs. 3 letzter Satz gilt sinngemäß.
+(6) Die Vollversammlung hat unverzüglich nach der Abberufung eine Neuwahl vorzunehmen.
+(7) Eine Neuwahl ist auch vorzunehmen, wenn der Präsident, ein Vizepräsident, ein Vorstandsmitglied oder ein Mitglied des Kontrollausschusses durch Rücktritt, Mandatsentzug oder aus anderen Gründen aus seiner Funktion ausscheidet.
+
+## § 52
+<!-- {"label":"§ 52","id":"NOR12105824","since":"1992-01-01"} -->
+
+**Tagung der Vollversammlung**
+§ 52. (1) Die Vollversammlung ist vom Präsidenten mindestens einmal im Kalenderhalbjahr zu ordentlichen Tagungen einzuberufen. Außerordentliche Tagungen hat der Präsident unverzüglich so einzuberufen, daß binnen drei Wochen die Vollversammlung zusammentritt, wenn dies von mindestens einem Drittel der Kammerräte schriftlich verlangt wird.
+(2) Die Vollversammlung tagt öffentlich. Zu jeder Tagung ist die Aufsichtsbehörde unter Bekanntgabe der Tagesordnung einzuladen.
+(3) Die Tagesordnung beschließt der Vorstand auf Vorschlag des Präsidenten. Dabei sind alle Gegenstände zu berücksichtigen, deren Behandlung von einer Fraktion bis spätestens zwei Wochen vor dem Beginn der ordentlichen Tagung oder zugleich mit dem Verlangen auf Einberufung einer außerordentlichen Tagung schriftlich verlangt wird. Außerdem sind in der Tagesordnung Anträge gemäß § 15 und Petitionen gemäß § 16 zu berücksichtigen, die dem Vorstand spätestens zwei Wochen vor Beginn der Tagung der Vollversammlung zugegangen sind, soweit für die Behandlung von Petitionen kein Ausschuß (§ 16 Abs. 3) eingerichtet ist. Die Tagesordnung ist den Kammerräten vor der Tagung schriftlich bekanntzugeben. Gegenstände, deren Behandlung die Vollversammlung durch Beschluß als dringlich erklärt, können ohne vorherige Mitteilung in Verhandlung gezogen werden.
+(4) Den Vorsitz in der Vollversammlung führt der Präsident oder der von ihm mit der Vorsitzführung betraute Vizepräsident. Die ordnungsgemäß einberufene Vollversammlung ist beschlußfähig, wenn mindestens die Hälfte der Kammerräte anwesend ist. Ihre Beschlüsse faßt sie, soweit dieses Gesetz nicht anderes bestimmt, mit einfacher Mehrheit der abgegebenen Stimmen. Bei gleichgeteilten Stimmen ist jene Meinung angenommen, für die der Vorsitzende gestimmt hat.
+(5) Der Direktor hat an den Beratungen der Vollversammlung mit beratender Stimme teilzunehmen.
+(6) Über alle Beratungen, einschließlich der Beschlüsse und der Ergebnisse von Abstimmungen, ist ein Protokoll aufzunehmen, das vom Vorsitzführenden und vom Direktor zu unterfertigen ist. Das Protokoll ist nach den Bestimmungen der Geschäftsordnung für alle Kammerzugehörigen zur Einsicht aufzulegen. Ein Auszug aus dem Protokoll, der alle Beschlüsse zu enthalten hat, ist allen Kammerräten auszufolgen.
+(7) Bei Verhinderung eines Kammerrates hat dessen wahlwerbende Gruppe für seine Vertretung durch eine Ersatzperson (§ 40 Abs. 4) zu sorgen. Bei der erstmaligen Teilnahme einer Ersatzperson hat diese das Gelöbnis gemäß § 48 Abs. 2 zu leisten.
+
+## § 53
+<!-- {"label":"§ 53","id":"NOR12105825","since":"1992-01-01"} -->
+
+**Vorzeitiges Funktionsende der Vollversammlung**
+§ 53. (1) Die Vollversammlung kann mit Zweidrittelmehrheit aller wahlberechtigten Kammerräte ihre vorzeitige Auflösung beschließen.
+(2) Die Aufsichtsbehörde hat nach Anhörung der Bundesarbeitskammer die Vollversammlung aufzulösen, wenn sie ihren Aufgaben gemäß § 47 Abs. 2 Z 1 oder 5 nicht nachkommt oder trotz dreimaliger ordnungsgemäßer Einberufung beschlußunfähig bleibt. Weiters ist die Vollversammlung von der Aufsichtsbehörde aufzulösen, wenn ein Beschluß über den Jahresvoranschlag nicht bis spätestens zum Ende jenes Haushaltsjahres gefaßt wird, für das der Jahresvoranschlag gilt.
+(3) Bei Auflösung der Vollversammlung ist innerhalb von drei Monaten ab dem Tag des Beschlusses (Abs. 1) oder der Entscheidung der Aufsichtsbehörde (Abs. 2) die Neuwahl der Vollversammlung auszuschreiben. Der amtierende Präsident und der amtierende Vorstand, im Fall der Beschlußunfähigkeit des Vorstands der amtierende Präsident gemeinsam mit dem Direktor, führen bis zur konstituierenden Tagung der neugewählten Vollversammlung die laufenden Geschäfte.
+(4) Abs. 3 zweiter Satz gilt auch im Fall der Anfechtung der Wahl (§ 42).
+
+## § 54
+<!-- {"label":"§ 54","id":"NOR12105826","since":"1992-01-01"} -->
+
+**Zusammensetzung, Aufgaben und Grundsätze der Tätigkeit des Vorstandes**
+§ 54. (1) Dem Vorstand gehören einschließlich des Präsidenten und der Vizepräsidenten
+in der Arbeiterkammer Wien 19 Mitglieder,
+in den Arbeiterkammern Niederösterreich, Oberösterreich und Steiermark je 15 Mitglieder,
+in den Arbeiterkammern Kärnten, Salzburg, Tirol und Vorarlberg je elf Mitglieder und
+in der Arbeiterkammer Burgenland neun Mitglieder an.
+(2) Der Vorstand kann nach Maßgabe der Geschäftsordnung die Kooptierung weiterer Kammerräte in den Vorstand beschließen. Diese haben kein Stimmrecht im Vorstand, sind aber ansonsten den Vorstandsmitgliedern gleichgestellt.
+(3) Dem Vorstand obliegt:
+- 1. die Vorbereitung der Tagungen der Vollversammlung,
+- 2. die Genehmigung der Entwürfe für den Jahresvoranschlag und den Rechnungsabschluß sowie deren Vorlage an die Vollversammlung,
+- 3. die Entsendung von Kammerräten in die Hauptversammlung der Bundesarbeitskammer (§ 81 Abs. 3),
+- 4. die Einsetzung von Ausschüssen und Fachausschüssen sowie die Beschlußfassung über deren Zusammensetzung,
+- 5. die Beschlußfassung über Stellungnahmen und Gutachten zu Gesetzes- und Verordnungsentwürfen,
+- 6. die Beschlußfassung über Subventionen und über die Mitgliedschaft bei anderen Organisationen,
+- 7. die Beschlußfassung über Erwerb, Veräußerung und Verpfändung von Liegenschaften und die Aufnahme von Krediten, soweit nicht die Vollversammlung zuständig ist,
+- 8. die Beschlußfassung über die Errichtung und Auflösung kammereigener Einrichtungen,
+- 9. die Beschlußfassung in wichtigen Personalangelegenheiten nach Maßgabe der Geschäftsordnung,
+- 10. die Bestellung und Abberufung des Direktors und allfälliger Stellvertreter,
+- 11. die Anforderung und Behandlung von Berichten des Präsidenten, des Präsidiums und des Direktors,
+- 12. die Genehmigung der Überschreitung von Voranschlagsansätzen sowie die Beschlußfassung im Rahmen des Voranschlagsvollzugs, jeweils nach Maßgabe der Haushaltsordnung,
+- 13. die Beschlußfassung über die finanzielle Unterstützung der wahlwerbenden Gruppen nach Maßgabe des Jahresvoranschlages,
+- 14. die Besorgung sonstiger dem Vorstand durch Bundesgesetz übertragenen Aufgaben.
+(4) Vorstandssitzungen sind vom Präsidenten tunlichst monatlich schriftlich einzuberufen. Vorstandssitzungen sind außerdem für einen Termin binnen zweier Wochen nach Einlangen eines schriftlichen Verlangens von mindestens einem Viertel der Vorstandsmitglieder einzuberufen. Der Vorstand ist beschlußfähig, wenn nach ordnungsgemäßer Einberufung mindestens die Hälfte aller Mitglieder anwesend ist. Er faßt seine Beschlüsse mit einfacher Mehrheit der abgegebenen Stimmen; bei gleichgeteilten Stimmen ist jene Meinung angenommen, für die das vorsitzführende Mitglied des Präsidiums gestimmt hat. Der Direktor hat an den Beratungen des Vorstandes mit beratender Stimme teilzunehmen. Weitere Bedienstete der Arbeiterkammer können den Sitzungen des Vorstandes vom Präsidenten mit beratender Stimme beigezogen werden.
+(5) Der Vorstand kann die Durchführung bestimmter Aufgaben Vorstandsausschüssen übertragen. Jede im Vorstand vertretene Fraktion ist berechtigt, zumindest einen Vertreter in solche Ausschüsse zu entsenden. Angelegenheiten, in denen keine einhellige Auffassung der Ausschußmitglieder erzielt wird, sind dem Vorstand zur Entscheidung vorzulegen.
+(6) Über die Beratungen ist ein Protokoll aufzunehmen, das alle Beschlüsse im Wortlaut und die Ergebnisse von Abstimmungen zu enthalten hat und vom Präsidenten oder gegebenenfalls vom Ausschußvorsitzenden und vom Direktor zu unterfertigen ist. Ausfertigungen des Protokolls sind den Vorstandsmitgliedern oder gegebenenfalls den Ausschußmitgliedern auszufolgen.
+
+## § 55
+<!-- {"label":"§ 55","id":"NOR12105827","since":"1992-01-01"} -->
+
+**Zusammensetzung, Aufgaben und Grundsätze der Tätigkeit des Präsidiums**
+§ 55. (1) Das Präsidium kann durch die Geschäftsordnung als Organ der Arbeiterkammer eingerichtet werden. Ist in der Geschäftsordnung die Einrichtung eines Präsidiums nicht vorgesehen, so sind seine Aufgaben vom Vorstand auszuüben. Es besteht aus dem Präsidenten und den Vizepräsidenten. In der Geschäftsordnung kann vorgesehen sein, daß der Präsident den Beratungen des Präsidiums die Vorsitzenden der im Präsidium vertretenen Fraktionen mit beratender Stimme beiziehen kann.
+(2) Dem Präsidium obliegt nach Maßgabe der Geschäftsordnung insbesondere
+- 1. die Vorbereitung der Beratungen des Vorstandes,
+- 2. die Beschlußfassung in dringenden Angelegenheiten, die in die Zuständigkeit des Vorstandes fallen, wenn der Vorstand nicht mehr rechtzeitig einberufen werden kann oder Fristversäumnis droht,
+- 3. die Behandlung von Berichten des Präsidenten und des Direktors.
+(3) Den Vorsitz im Präsidium führt der Präsident. Sofern die Sitzungen nicht zu im voraus vom Präsidium festgelegten Terminen stattfinden, sind seine Mitglieder vom Präsidenten schriftlich einzuberufen. Das Präsidium ist bei Anwesenheit von mindestens der Hälfte seiner Mitglieder beschlußfähig. Es faßt seine Beschlüsse mit einfacher Mehrheit der abgegebenen Stimmen; bei gleichgeteilten Stimmen ist jene Meinung angenommen, für die der Präsident gestimmt hat. Der Direktor ist den Beratungen des Präsidiums mit beratender Stimme beizuziehen. § 54 Abs. 4 letzter Satz ist anzuwenden.
+(4) Über die Beratungen des Präsidiums ist ein Protokoll aufzunehmen, das alle Beschlüsse im Wortlaut und die Ergebnisse von Abstimmungen zu enthalten hat und vom Präsidenten und vom Direktor zu unterfertigen ist. Ausfertigungen des Protokolls sind den Mitgliedern des Präsidiums sowie den allfällig beigezogenen Vorsitzenden der im Präsidium vertretenen Fraktionen auszufolgen.
+(5) Über Beschlüsse gemäß Abs. 2 Z 2 ist dem Vorstand unverzüglich zu berichten.
+
+## § 56
+<!-- {"label":"§ 56","id":"NOR12105828","since":"1992-01-01"} -->
+
+**Aufgaben und Stellvertretung des Präsidenten**
+§ 56. (1) Der Präsident ist der gesetzliche Vertreter der Arbeiterkammer. Ihm obliegt
+- 1. die Leitung der Arbeiterkammer unter Beachtung der Beschlüsse der Vollversammlung, des Vorstandes und des Präsidiums sowie die Entscheidung in allen Angelegenheiten, soweit sie nicht einem anderen Organ oder dem Kammerbüro zugewiesen sind,
+- 2. die Zeichnung der Geschäftsstücke der Arbeiterkammer unter Mitzeichnung des Direktors nach Maßgabe der Geschäftsordnung,
+- 3. die Vorsitzführung in der Vollversammlung, im Vorstand und im Präsidium,
+- 4. die Berichterstattung an die Vollversammlung, den Vorstand und das Präsidium,
+- 5. die Erstattung eines Vorschlages zur Bestellung des Direktors und – im Einvernehmen mit dem Direktor – allfälliger Stellvertreter sowie die Antragstellung zur Abberufung des Direktors sowie seiner Stellvertreter.
+(2) Der Präsident kann sich für den Fall seiner Abwesenheit oder sonstigen Verhinderung oder für einen bestimmten Aufgabenbereich durch einen Vizepräsidenten vertreten lassen. Diese Vertretung kann nur von ihm bestimmt werden und bedarf der Schriftform. Die Vertretungsregelung ist den Vizepräsidenten sowie dem Direktor schriftlich mitzuteilen. Liegt keine vom Präsidenten bestimmte Vertretungsregelung vor, so erfolgt die Vertretung gemäß einer vom Präsidium in dessen erster Sitzung festzulegenden Reihenfolge.
+
+## § 57
+<!-- {"label":"§ 57","id":"NOR12105829","since":"1992-01-01"} -->
+
+**Ausschüsse**
+§ 57. Der Vorstand kann aus dem Kreis der Kammerräte Ausschüsse zur Vorberatung von Verhandlungsgegenständen und Berichterstattung an den Vorstand einsetzen. Der Vorstand kann diese Ausschüsse mit der selbständigen Behandlung bestimmter Aufgaben betrauen, insbesondere mit der Beschlußfassung über Stellungnahmen und Gutachten zu Gesetzes- und Verordnungsentwürfen (§ 54 Abs. 3 Z 5). In diesen Fällen sind die betreffenden Ausschüsse entsprechend dem Verhältnis zusammenzusetzen, in dem die Fraktionen im Vorstand vertreten sind. Weitere Kammerräte können in einen Ausschuß vom Vorstand mit beratender Stimme kooptiert werden. Kammerbedienstete können einem Ausschuß vom Ausschußvorsitzenden mit beratender Stimme beigezogen werden. Der Vorstand kann auch in den von ihm an Ausschüsse delegierten Angelegenheiten die Beschlußfassung jederzeit wieder an sich ziehen.
+
+## § 58
+<!-- {"label":"§ 58","id":"NOR12105830","since":"1992-01-01"} -->
+
+**Fachausschüsse**
+§ 58. (1) Der Vorstand kann am Sitz der Arbeiterkammer für den Bereich bestimmter Arbeitnehmergruppen nach Bedarf besondere Fachausschüsse errichten. Die Fachausschüsse haben die fachlichen und beruflichen Interessen der Arbeitnehmer im Rahmen des vom Vorstand übertragenen Wirkungsbereiches wahrzunehmen.
+(2) Die Fachausschüsse bestehen aus mindestens sechs und höchstens zwölf Mitgliedern, welche vom Vorstand der Arbeiterkammer bestellt werden.
+
+## § 59
+<!-- {"label":"§ 59","id":"NOR12105831","since":"1992-01-01"} -->
+
+**Kontrollausschuß**
+§ 59. (1) Der Kontrollausschuß hat die Gebarung der Arbeiterkammer auf die Einhaltung der gesetzlichen Vorschriften, der Geschäftsordnung, der Haushaltsordnung und der sonstigen, nach diesem Gesetz ergangenen Vorschriften sowie der Organbeschlüsse und der Gebarungsgrundsätze (§ 62) zu prüfen.
+(2) Die Mitglieder des Kontrollausschusses wählen mit einfacher Mehrheit aus ihrer Mitte einen Vorsitzenden. Mitglieder, die derselben Fraktion angehören wie der gewählte Präsident, sind bei dieser Wahl nicht wählbar, sofern nicht alle Mitglieder des Kontrollausschusses dieser Fraktion angehören.
+(3) Der Kontrollausschuß faßt seine Beschlüsse mit einfacher Mehrheit der abgegebenen Stimmen. Zur Beschlußfassung ist die Anwesenheit von mindestens der Hälfte der Mitglieder erforderlich.
+(4) Über während der Prüfungstätigkeit wahrgenommene Mängel ist der Präsident unverzüglich zu informieren.
+(5) Der Kontrollausschuß hat der Vollversammlung einen Bericht über seine Prüfungstätigkeit vorzulegen. Beschließt der Kontrollausschuß den Kontrollbericht nicht einstimmig, so können die dem Kontrollbericht nicht zustimmenden Mitglieder einen oder mehrere Minderheitsberichte erstellen, die der Vollversammlung zusammen mit dem Kontrollbericht vorzulegen sind. Der Kontrollbericht über den Rechnungsabschluß ist in der Tagung der Vollversammlung, in der der Rechnungsabschluß beschlossen werden soll, zu behandeln.
+(6) Der Präsident, der Direktor oder die vom Präsidenten oder vom Direktor hiezu ausdrücklich beauftragten Arbeitnehmer der Arbeiterkammer haben dem Kontrollausschuß jene Auskünfte zu erteilen und jene erforderlichen Unterlagen zur Verfügung zu stellen, die zur Erfüllung der Prüfungsaufgabe gemäß Abs. 1 notwendig sind. Der Präsident, der Direktor und die beauftragten Auskunftspersonen sind diesbezüglich gegenüber dem Kontrollausschuß von ihrer Verschwiegenheitspflicht befreit. Personenbezogene Daten dürfen – mit Ausnahme von Entgeltleistungen und Aufwandsentschädigungen – nur mit Zustimmung der Betroffenen übermittelt werden.
+(7) Die Mitglieder des Kontrollausschusses sind zur Verschwiegenheit über die ihnen aus ihrer Kontrolltätigkeit bekanntgewordenen Tatsachen verpflichtet, soweit dies im Interesse der Arbeiterkammer, Kammerzugehöriger oder sonstiger Personen geboten ist und soweit solche Tatsachen über den Inhalt des an die Vollversammlung erstatteten Berichts oder Minderheitsberichts hinausgehen. Eine Veröffentlichung des Berichts und des Minderheitsberichts vor der Behandlung in der Vollversammlung ist nicht zulässig. Die Verschwiegenheitspflicht des Kontrollausschusses gilt jedoch nicht gegenüber dem Präsidenten und dem Direktor.
+(8) Der Kontrollausschuß kann durch Beschluß eine Geschäftsaufteilung zum Zweck der Vorbereitung von Prüfungsberichten in einzelnen Sachbereichen festlegen. Dieser Beschluß bedarf der Mehrheit von vier Fünftel aller Mitglieder des Kontrollausschusses.
+
+## § 60
+<!-- {"label":"§ 60","id":"NOR12105832","since":"1992-01-01"} -->
+
+**Geschäftsordnung**
+§ 60. (1) Die Organe der Arbeiterkammer führen ihre Geschäfte gemäß der von der Vollversammlung zu erlassenden Geschäftsordnung. Der Inhalt der Geschäftsordnung darf der von der Bundesarbeitskammer zu erlassenden Rahmengeschäftsordnung für die Arbeiterkammern nicht widersprechen. Die Geschäftsordnung und ihre Abänderungen bedürfen zur Rechtswirksamkeit der Genehmigung der Bundesarbeitskammer.
+(2) In der Geschäftsordnung können auch geregelt werden
+- 1. die Übertragung von Aufgaben an das Kammerbüro zur eigenständigen Besorgung durch Beschluß des jeweiligen Organs,
+- 2. die Beiziehung von Auskunftspersonen, Kammerangestellten und sonstigen Personen zu Sitzungen von Organen zum Zwecke der Beratung oder Auskunftserteilung, sofern in diesem Bundesgesetz nicht eine andere Vorgangsweise vorgesehen ist,
+- 3. die Aufgaben der Personalkommission (§ 79),
+- 4. Ordnungsvorschriften betreffend die Einbringung von Wahlvorschlägen gemäß §§ 48 bis 50.
+
+## § 61
+<!-- {"label":"§ 61","id":"NOR12105833","since":"1992-01-01"} -->
+
+**Abschnitt 7**
+**Finanzen und Kontrolle**
+**Deckung der Kosten – Arbeiterkammerumlage**
+§ 61. (1) Zur Bestreitung der Auslagen hebt jede Arbeiterkammer von den kammerzugehörigen Arbeitnehmern, die der Umlagepflicht unterliegen (§ 17), eine Umlage ein.
+(2) Die Höhe der Umlage wird für die einzelnen Arbeiterkammern von der Hauptversammlung der Bundesarbeitskammer beschlossen. Sie darf höchstens 0,5% der für die gesetzliche Krankenversicherung geltenden allgemeinen Beitragsgrundlage betragen, dabei darf die Höchstbeitragsgrundlage nach § 45 Abs. 1 lit. a des Allgemeinen Sozialversicherungsgesetzes, BGBl. Nr. 189/1955, in der jeweils geltenden Fassung, nicht überschritten werden.
+(3) Die Arbeitgeber haben für die bei ihnen beschäftigten umlagepflichtigen kammerzugehörigen Arbeitnehmer die Arbeiterkammerumlage bei jeder Lohn- oder Gehaltszahlung vom Lohn oder Gehalt einzubehalten.
+(4) Die mit der Durchführung der gesetzlichen Krankenversicherung befaßten Sozialversicherungsträger haben die Arbeiterkammerumlage für die bei ihnen versicherten kammerzugehörigen Arbeitnehmer von den Arbeitgebern einzuheben und an die zuständige Arbeiterkammer abzuführen. Im übrigen gelten für die Leistung, Erbringung und Rückzahlung der Umlage sowie hinsichtlich der Verzugszinsen die Bestimmungen über die Beiträge zur gesetzlichen Krankenversicherung (§§ 58 bis 62, 64, 65 bis 69 Abs. 1 ASVG). Die Entscheidung des Bundesministers für Arbeit und Soziales gemäß § 11 gilt als Entscheidung im Sinne des § 69 Abs. 1 ASVG.
+(5) Die Arbeiterkammerumlage von kammerzugehörigen Arbeitnehmern, die keiner gesetzlichen Krankenversicherung unterliegen, ist von den Arbeitgebern unmittelbar an die zuständige Arbeiterkammer abzuführen.
+(6) Bis zur Abfuhr an den Sozialversicherungsträger oder im Falle des Abs. 5 an die Arbeiterkammer ist die im Abzugswege eingehobene Arbeiterkammerumlage ein dem Arbeitgeber anvertrautes Gut. Sie gilt als im Abzugswege eingehoben, wenn dem Arbeitnehmer ein um die Arbeiterkammerumlage reduzierter Lohn oder Gehalt ausgezahlt wird.
+(7) Die Arbeiterkammern haben den Sozialversicherungsträgern die Kosten der Einhebung der Arbeiterkammerumlage zu ersetzen.
+
+## § 62
+<!-- {"label":"§ 62","id":"NOR12105834","since":"1992-01-01"} -->
+
+**Gebarungsgrundsätze**
+§ 62. Die Gebarung der Arbeiterkammern hat nach den Grundsätzen der Wirtschaftlichkeit, Sparsamkeit und Zweckmäßigkeit zu erfolgen.
+
+## § 63
+<!-- {"label":"§ 63","id":"NOR12105835","since":"1992-01-01"} -->
+
+**Haushaltsordnung**
+§ 63. (1) Die Hauptversammlung der Bundesarbeitskammer hat eine Rahmen-Haushaltsordnung zu erlassen, die die Grundsätze der Haushaltsführung der Arbeiterkammern regelt. Sie bedarf der Genehmigung der Aufsichtsbehörde.
+(2) Die Rahmen-Haushaltsordnung hat insbesondere zu regeln:
+- 1. den Aufbau, die Gliederung und den notwendigen Inhalt des Jahresvoranschlages und des Rechnungsabschlusses unter Berücksichtigung der Abs. 3 und 4;
+- 2. die Vorgangsweise bei Änderungen oder Umschichtungen innerhalb des Jahresvoranschlages während dessen Vollzugs;
+- 3. Vorschriften über die Einnahmen- und Ausgabengebarung, den Gebarungsvollzug und die Verrechnung;
+- 4. Vorschriften über die Information der kammerzugehörigen Arbeitnehmer und die Veröffentlichung von Übersichten über den Jahresvoranschlag und den Rechnungsabschluß.
+(3) Der Jahresvoranschlag ist nach den Grundsätzen der Einheit, Vollständigkeit und Klarheit zu erstellen. Er ist mit den erforderlichen Erläuterungen zu versehen.
+(4) Der Rechnungsabschluß hat jedenfalls zu enthalten:
+- 1. Voranschlagsvergleichsrechnung;
+- 2. Vermögensbilanz;
+- 3. Ertragsrechnung.
+Der Rechnungsabschluß ist mit den erforderlichen Erläuterungen zu versehen.
+(5) Auf Grundlage der Rahmen-Haushaltsordnung hat jede Vollversammlung eine Haushaltsordnung zu erlassen. Diese bedarf der Genehmigung der Hauptversammlung der Bundesarbeitskammer.
+
+## § 64
+<!-- {"label":"§ 64","id":"NOR12105836","since":"1992-01-01"} -->
+
+**Jahresvoranschlag**
+§ 64. (1) Die Vollversammlung hat jährlich auf Grund eines vom Vorstand vorzulegenden Entwurfes einen Voranschlag über die zu erwartenden Einnahmen und Ausgaben für das kommende Jahr (Jahresvoranschlag) zu beschließen.
+(2) Der beschlossene Jahresvoranschlag ist bis 15. November des dem jeweiligen Haushaltsjahr vorangehenden Jahres der Aufsichtsbehörde zur Genehmigung vorzulegen. Gleichzeitig ist der Voranschlag der Bundesarbeitskammer zur Kenntnis zu bringen.
+
+## § 65
+<!-- {"label":"§ 65","id":"NOR12105837","since":"1992-01-01"} -->
+
+**Aufsichtsbehördliche Genehmigung des Jahresvoranschlages**
+§ 65. (1) Die Aufsichtsbehörde hat den Voranschlag zu genehmigen, wenn er
+- 1. den Bestimmungen dieses Bundesgesetzes und
+- 2. den auf Grund dieses Gesetzes ergangenen sonstigen Vorschriften (insbesondere Rahmen-Haushaltsordnung, Haushaltsordnung, Beschlüsse der zuständigen Organe) entspricht und
+- 3. rechnerisch richtig ist.
+(2) Der Bescheid über die Genehmigung oder Nichtgenehmigung ist binnen sechs Wochen nach Vorlage des Voranschlages zu erlassen. Sind von der Arbeiterkammer zusätzliche Erklärungen oder Unterlagen einzuholen, so beginnt die Entscheidungsfrist mit deren Einlangen zu laufen. Der Voranschlag gilt als genehmigt, wenn innerhalb der Entscheidungsfrist kein Bescheid erlassen wird.
+(3) Erfolgt bis 31. Dezember des dem jeweiligen Haushaltsjahr vorangehenden Jahres keine Genehmigung im Sinne des Abs. 2, so bleibt bis zur Genehmigung der letzte genehmigte Jahresvoranschlag provisorisch in Kraft, wobei in jedem Monat nur Ausgaben im Ausmaß eines Zwölftels der jeweiligen Ausgabenansätze getätigt werden dürfen.
+
+## § 66
+<!-- {"label":"§ 66","id":"NOR12105838","since":"1992-01-01"} -->
+
+**Rechnungsabschluß**
+§ 66. (1) Die Vollversammlung hat jährlich auf Grund eines vom Vorstand vorgelegten Entwurfes den Rechnungsabschluß für das vergangene Jahr zu beschließen. Mit der Beschlußfassung ist die Entlastung der übrigen Organe verbunden.
+(2) Der beschlossene Rechnungsabschluß ist der Aufsichtsbehörde bis 1. Juni des auf das Haushaltsjahr folgenden Jahres zur Genehmigung vorzulegen. Dem Rechnungsabschluß sind anzuschließen:
+- 1. der Kontrollbericht zum Rechnungsabschluß;
+- 2. allfällige Minderheitsberichte;
+- 3. der Bericht und der Bestätigungsvermerk der Abschlußprüfer;
+- 4. Protokolle der Sitzungen oder Tagungen von Organen, in denen der Rechnungsabschluß behandelt worden ist.
+(3) Der Rechnungsabschluß ist gleichzeitig der Bundesarbeitskammer zur Kenntnis zu bringen.
+
+## § 67
+<!-- {"label":"§ 67","id":"NOR12105839","since":"1992-01-01"} -->
+
+**Aufsichtsbehördliche Genehmigung des Rechnungsabschlusses**
+§ 67. (1) Die Aufsichtsbehörde hat den Rechnungsabschluß zu genehmigen, wenn er
+- 1. den Bestimmungen dieses Bundesgesetzes und
+- 2. den auf Grund dieses Gesetzes ergangenen sonstigen Vorschriften (insbesondere Rahmen-Haushaltsordnung, Haushaltsordnung und Beschlüsse der zuständigen Organe) und
+- 3. dem Jahresvoranschlag und allfälligen Nachtragsbeschlüssen der zuständigen Organe entspricht und
+- 4. rechnerisch richtig ist.
+(2) Der Bescheid über die Genehmigung oder Nichtgenehmigung ist binnen acht Wochen nach Vorlage des Rechnungsabschlusses zu erlassen. Sind von der Arbeiterkammer zusätzliche Erklärungen oder Unterlagen einzuholen, so beginnt die Entscheidungsfrist mit deren Einlangen zu laufen.
+(3) Werden der Rechnungsabschluß oder abgrenzbare Teile davon nicht genehmigt, so sind im Bescheid außerdem gegebenenfalls
+- 1. die Rechtswidrigkeit von Organbeschlüssen im Gebarungsvollzug festzustellen und
+- 2. die zuständigen Organe zur Herstellung des gesetzlichen Zustandes aufzufordern.
+(4) Ein Bescheid nach Abs. 3 ist von der Vollversammlung zu behandeln. Die Tagung der Vollversammlung ist vom Präsidenten unverzüglich einzuberufen. In dieser Tagung kann die Aufsichtsbehörde den Bescheid nach Abs. 3 mündlich erläutern. Die Beschwerdefrist beginnt erst mit dieser Tagung zu laufen.
+(5) Die Vollversammlung hat im Fall des Abs. 4 den Rechnungsabschluß oder den nicht genehmigten Teil neu zu beschließen. Für dessen Genehmigung gelten die Abs. 1 bis 4.
+
+## § 68
+<!-- {"label":"§ 68","id":"NOR12105840","since":"1992-01-01"} -->
+
+**Interne Kontrolle**
+§ 68. Der Kontrollausschuß hat die Gebarung der Arbeiterkammer nach Maßgabe des § 59 zu prüfen.
+
+## § 69
+<!-- {"label":"§ 69","id":"NOR12105841","since":"1992-01-01"} -->
+
+**Prüfung des Rechnungsabschlusses**
+§ 69. (1) Der Rechnungsabschluß ist vor Beschlußfassung durch den Vorstand gemäß § 54 Abs. 3 Z 2 durch einen oder mehrere sachverständige Abschlußprüfer zu prüfen.
+(2) Die Prüfung hat die rechnerische Richtigkeit, die Übereinstimmung mit dem Jahresvoranschlag und die ordnungsgemäße Buchführung zu umfassen.
+(3) Den Abschlußprüfern sind alle zur Durchführung der Prüfung erforderlichen Unterlagen vorzulegen und die entsprechenden Auskünfte zu erteilen.
+(4) Die Abschlußprüfer haben über das Ergebnis der Prüfung schriftlich zu berichten und entsprechend den Prüfungsergebnissen den Rechnungsabschluß zu bestätigen, mit Einschränkungen zu bestätigen oder die Bestätigung zu versagen.
+(5) Der Bericht und der Bestätigungsvermerk gemäß Abs. 4 sind dem Vorstand, dem Kontrollausschuß und der Vollversammlung zur Kenntnis zu bringen.
+
+## § 70
+<!-- {"label":"§ 70","id":"NOR12105842","since":"1992-01-01"} -->
+
+**Abschlußprüfer**
+§ 70. (1) Die Abschlußprüfer werden vom Vorstand bestellt. Die Bestellung hat vor Ablauf des Jahres zu erfolgen, für das der zu prüfende Rechnungsabschluß erstellt wird.
+(2) Als Abschlußprüfer dürfen nur beeidete Wirtschaftsprüfer und Steuerberater oder Wirtschaftsprüfungs- und Steuerberatungsgesellschaften bestellt werden.
+(3) Der Vorstand hat den bestellten Abschlußprüfern den Prüfungsauftrag zu erteilen.
+(4) Die Abschlußprüfer sind zur gewissenhaften und unparteiischen Prüfung verpflichtet. Sie sind weiters verpflichtet, über die ihnen aus der Prüfungstätigkeit bekanntgewordenen Tatsachen Verschwiegenheit zu bewahren, sofern dieses Gesetz nicht anderes bestimmt.
+
+## § 71
+<!-- {"label":"§ 71","id":"NOR12105843","since":"1992-01-01"} -->
+
+**Abschnitt 8**
+**Rechte und Pflichten der Kammerräte und Funktionäre der Arbeiterkammer**
+§ 71. (1) Die Kammerräte sind bei der Ausübung ihres Mandates an keinen Auftrag gebunden. Sie üben diese Tätigkeit ehrenamtlich aus, sofern in diesem Gesetz nicht anderes bestimmt ist. Die Kammerräte sind zur Teilnahme an den Tagungen der Vollversammlung verpflichtet und haben die ihnen auf Grund dieses Gesetzes übertragenen Aufgaben und Funktionen nach bestem Wissen und Gewissen zu erfüllen. Eine Funktion als Präsident, Vizepräsident, Mitglied des Vorstandes oder des Kontrollausschusses ist mit der gleichzeitigen Beschäftigung in der Arbeiterkammer als Arbeitnehmer unvereinbar.
+(2) Die Kammerräte haben das Recht auf Information in den Angelegenheiten der Geschäftsführung der Arbeiterkammer, insbesondere hinsichtlich der Finanzgebarung und der Durchführung von Beschlüssen der Vollversammlung.
+(3) Die Kammerräte haben Anspruch auf Ersatz des ihnen in Ausübung ihrer Tätigkeit erwachsenden Aufwandes. Der Vorstand hat die Höhe des zu ersetzenden Aufwandes festzustellen und kann hiefür Richtlinien für regelmäßig auftretende Aufwände erlassen. Durch Richtlinie der Bundesarbeitskammer können bestimmte Aufgaben im Sinne dieses Bundesgesetzes bezeichnet werden, bei deren Erfüllung Kammerräten ein pauschalierter Aufwandersatz nach den Erfahrungswerten des tatsächlichen durchschnittlichen Aufwands zuerkannt werden kann. Auch in diesen Fällen legt der Vorstand im Einzelfall fest, ob und in welcher Höhe eine Pauschale gebührt.
+
+## § 72
+<!-- {"label":"§ 72","id":"NOR12105844","since":"1992-01-01"} -->
+
+**Fraktion**
+§ 72. Werden auf einem Wahlvorschlag einer wahlwerbenden Gruppe mindestens zwei, in Vollversammlungen ab 110 Kammerräten mindestens drei Kammerräte in die Vollversammlung gewählt, so bilden sie für die Dauer der Funktionsperiode der Vollversammlung eine Fraktion. Nach außen wird die Fraktion von einem Vorsitzenden vertreten, den sie aus der Mitte ihrer Angehörigen namhaft zu machen und der Vollversammlung bekanntzugeben hat.
+
+## § 73
+<!-- {"label":"§ 73","id":"NOR12105845","since":"1992-01-01"} -->
+
+**Funktionsgebühren**
+§ 73. (1) Funktionsgebühren können vom Vorstand der Arbeiterkammer dem Präsidenten, den Vizepräsidenten, den weiteren Vorstandsmitgliedern sowie dem Vorsitzenden des Kontrollausschusses zuerkannt werden. Bei der Festlegung der Funktionsgebühren ist auf das Ausmaß der zeitlichen Inanspruchnahme, die Zahl der Kammerzugehörigen sowie die wirtschaftliche Leistungsfähigkeit der Arbeiterkammer Bedacht zu nehmen. Der Vorstandsbeschluß ist der Vollversammlung und der Aufsichtsbehörde zur Kenntnis zu bringen.
+(2) Der Vorstand ist bezüglich des Ausmaßes der Funktionsgebühr an Höchstgrenzen gebunden, die in einer von der Aufsichtsbehörde zu genehmigenden Richtlinie der Bundesarbeitskammer festzulegen sind. Die Richtlinie der Bundesarbeitskammer ist von der Hauptversammlung zu beschließen. Die für einen Monat zustehende Funktionsgebühr des Präsidenten darf den Betrag nicht übersteigen, der dem um 25 vH verminderten, höchstens zustehenden Bezug (Amtseinkommen) zuzüglich Auslagenersatz (Funktionszulage) eines Mitglieds der Landesregierung (Landesrat) des jeweiligen Bundeslandes entspricht.
+(3) Die Funktionsgebühren der übrigen in Abs. 1 genannten Funktionäre sind in der Richtlinie der Bundesarbeitskammer abgestuft unter der Funktionsgebühr des Präsidenten angemessen zu begrenzen.
+(4) (Verfassungsbestimmung) Die Bestimmung des § 16a Bezügegesetz, BGBl. Nr. 273/1972, in der jeweils geltenden Fassung, ist bei der Festsetzung der Bezüge mit der Maßgabe zu berücksichtigen, daß für die Bestimmung der Höchstgrenzen nach dem Bezügegesetz sämtliche Funktionsgebühren nach diesem Bundesgesetz und nicht nur jene für Tätigkeiten (Funktionen) in einem Vertretungsorgan (§ 16a Abs. 2 Z 8 Bezügegesetz) heranzuziehen sind.
+(5) Die Arbeiterkammer hat mit dem Präsidenten auf Grundlage des gültigen Beschlusses des Vorstands einen freien Dienstvertrag abzuschließen, in dem die gegenseitigen Rechte und Pflichten einschließlich einer allfälligen Pensionsregelung (§ 74) vertraglich festgelegt werden. Bei diesem Vertragsabschluß wird die Arbeiterkammer durch einen im Vorstand dazu mit Mehrheit bestimmten Vizepräsidenten vertreten, der den Beschluß des Vorstands zu vollziehen hat.
+(6) Die Aufsichtsbehörde hat die Richtlinie der Hauptversammlung der Bundesarbeitskammer zu genehmigen, wenn sie den gesetzlichen Höchstgrenzen nach Abs. 2 und 3 entspricht. Ein Vorstandsbeschluß betreffend Funktionsgebühren ist von der Aufsichtsbehörde aufzuheben, wenn er Funktionsgebühren vorsieht, die höher sind als die in der Richtlinie enthaltenen und genehmigten Höchstgrenzen.
+(7) Für Funktionäre der Bundesarbeitskammer gelten die voranstehenden Vorschriften mit der Maßgabe, daß die Festlegung von Funktionsgebühren durch den Vorstand der Bundesarbeitskammer nur zugunsten des Präsidenten, der Vizepräsidenten und der übrigen Vorstandsmitglieder der Bundesarbeitskammer zulässig ist und daß die zuerkannte Funktionsgebühr einer Richtlinie der Hauptversammlung entsprechen muß, in der Höchstgrenzen der jeweiligen Funktionsgebühren festzulegen sind. Die dem Präsidenten der Bundesarbeitskammer höchstens zuerkennbare Funktionsgebühr darf 10% der ihm als Präsident gemäß der Richtlinie nach Abs. 2 höchstens zustehenden Funktionsgebühr nicht übersteigen. Die Höchstgrenzen der übrigen Funktionsgebühren sind in der Richtlinie angemessen abgestuft festzusetzen. Hinsichtlich der Zuständigkeiten der Aufsichtsbehörde gilt Abs. 6.
+
+## § 74
+<!-- {"label":"§ 74","id":"NOR12105846","since":"1992-01-01"} -->
+
+**Pensionsregelung**
+§ 74. (1) Eine Pension für die Ausübung einer gewählten Funktion in der Arbeiterkammer kann vom Vorstand nur dem Präsidenten zuerkannt werden. Der entsprechende Vorstandsbeschluß ist nur gültig, wenn er der von der Aufsichtsbehörde genehmigten Richtlinie der Bundesarbeitskammer entspricht. Er hat bei Mehrfachpensionen die Vorschriften des Bezügegesetzes, BGBl. Nr. 273/1972, in der jeweils geltenden Fassung zu berücksichtigen. Der Vorstandsbeschluß ist der Vollversammlung und der Aufsichtsbehörde zur Kenntnis zu bringen.
+(2) Die Richtlinie der Bundesarbeitskammer ist von der Hauptversammlung zu beschließen. Sie darf ein Höchstausmaß der Pension von 80% der letzten Funktionsgebühr nicht überschreiten. Eine Pension vor Erreichung des 60. Lebensjahres (bei Frauen des jeweiligen Anfallsalters) darf nur vorgesehen werden, wenn Berufsunfähigkeit im Sinne des ASVG vorliegt. Leistungen für Hinterbliebene des Präsidenten, die in der Richtlinie vorgesehen werden können, sind davon nicht berührt.
+(3) Ansprüche des Präsidenten auf Leistungen aus einer gesetzlichen Pensionsversicherung oder auf Leistungen aus einer gesetzlichen Altersversorgung öffentlich Bediensteter – soweit diese die jeweils höchstmögliche Pension nach ASVG nicht übersteigen – sind auf Pensionsansprüche nach dieser Bestimmung anzurechnen. Pensionsbeiträge von der Funktionsgebühr des Präsidenten sind mindestens in jenem Ausmaß zu leisten, wie dies für die Beschäftigten der Arbeiterkammer auf Grund der jeweiligen dienstrechtlichen Vorschriften für die Zuschußpension vorgesehen ist.
+
+## § 75
+<!-- {"label":"§ 75","id":"NOR12105847","since":"1992-01-01"} -->
+
+**Sonstige vertragliche Regelungen**
+§ 75. (1) Abfertigungen für die Ausübung gewählter Funktionen in der Arbeiterkammer sind nicht vorzusehen.
+(2) Verträge zwischen der Arbeiterkammer und ihren Funktionären – ausgenommen Verträge gemäß § 73 Abs. 5, die der genehmigten Richtlinie zu entsprechen haben – bedürfen zu ihrer Rechtswirksamkeit der Genehmigung durch die Aufsichtsbehörde. Ist der Präsident Vertragspartner, gilt § 73 Abs. 5 letzter Satz. Die Genehmigung ist zu erteilen, wenn der Vertrag ordnungsgemäß zustande gekommen ist und der Arbeiterkammer im Vergleich zu Rechtsgeschäften mit anderen Vertragspartnern als Funktionären nicht nachteilig ist.
+
+## § 76
+<!-- {"label":"§ 76","id":"NOR12105848","since":"1992-01-01"} -->
+
+**Abschnitt 9**
+**Kammerbüro**
+**Aufgaben des Kammerbüros**
+§ 76. (1) Das Kammerbüro hat unter der Leitung des Direktors die zur Erfüllung der gesetzlichen Aufgaben notwendigen fachlichen und administrativen Arbeiten zu leisten.
+(2) Insbesondere obliegt dem Kammerbüro
+- 1. die Vorbereitung und Durchführung von Beschlüssen der Organe;
+- 2. die fachkundige Beratung und Unterstützung der Organe und der kammerzugehörigen Arbeitnehmer;
+- 3. die Erarbeitung von Grundlagen für die Interessenvertretung der kammerzugehörigen Arbeitnehmer;
+- 4. die Verwaltung von Einrichtungen der Kammer;
+- 5. die Erfüllung der dem Kammerbüro von einem Organ nach der Geschäftsordnung zur eigenständigen Besorgung übertragenen Aufgaben.
+
+## § 77
+<!-- {"label":"§ 77","id":"NOR12105849","since":"1992-01-01"} -->
+
+**Direktor**
+§ 77. (1) Der Vorstand hat einen entsprechend fachlich qualifizierten Arbeitnehmer zum Direktor zu bestellen. Die Bestellung und Abberufung des Direktors erfolgt durch den Vorstand jeweils auf Vorschlag des Präsidenten. Die Abberufung ist nur aus wichtigen Gründen mit Zustimmung von zwei Drittel der Vorstandsmitglieder zulässig; wichtige Gründe sind insbesondere grobe Pflichtverletzung oder Unfähigkeit zur Erfüllung der übertragenen Aufgaben.
+(2) Der Direktor leitet das Büro der Arbeiterkammer. Er führt die Dienstaufsicht über das Kammerbüro und ist Vorgesetzter aller Arbeitnehmer der Arbeiterkammer. Ihm obliegt insbesondere:
+- 1. die Teilnahme an den Tagungen der Vollversammlung sowie an den Sitzungen des Vorstandes und des Präsidiums;
+- 2. die Berichterstattung über die Tätigkeit des Kammerbüros an die Vollversammlung, den Vorstand, das Präsidium und den Präsidenten;
+- 3. die Vorbereitung des Voranschlages und des Rechnungsabschlusses;
+- 4. die laufende Geschäftsführung in Angelegenheiten der inneren Organisation sowie in Finanz- und Personalangelegenheiten, soweit nicht eine Beschlußfassung durch ein zuständiges Organ im Einzelfall erfolgt;
+- 5. die Zeichnung der Geschäftsstücke mit dem Präsidenten nach Maßgabe der Geschäftsordnung.
+(3) Der Vorstand kann auf Vorschlag des Direktors im Einvernehmen mit dem Präsidenten einen oder mehrere Stellvertreter des Direktors bestellen. Dem Stellvertreter können vom Direktor im Einvernehmen mit dem Präsidenten Aufgaben oder Aufgabenbereiche zur eigenständigen Wahrnehmung einschließlich der Zeichnungsbefugnis in diesen Angelegenheiten übertragen werden. Im übrigen gilt Abs. 1.
+(4) Im Fall seiner Abwesenheit oder sonstigen Verhinderung wird der Direktor durch den oder einen von ihm bestimmten Stellvertreter vertreten. Die Vertretungsregelung bedarf der Schriftform und ist dem Präsidenten und den Vizepräsidenten mitzuteilen. Liegt keine vom Direktor bestimmte Vertretungsregelung vor, so erfolgt die Vertretung im Fall der Bestellung mehrerer Stellvertreter durch den an Dienstjahren ältesten Stellvertreter. Mit der Vertretung des Direktors in einzelnen Angelegenheiten können von diesem im Einvernehmen mit dem Präsidenten auch andere fachlich qualifizierte Arbeitnehmer betraut werden. Wenn kein Stellvertreter bestellt oder kein bestellter Stellvertreter in Funktion ist, bestimmt der Präsident bei Verhinderung oder Abwesenheit des Direktors die Vertretung.
+(5) Die Arbeitsverträge des Direktors und dessen Stellvertreters bzw. Stellvertretern schließt für die Kammer der Vorstand, vertreten durch den Präsidenten, ab. Die Verträge bedürfen zu ihrer Wirksamkeit der Genehmigung des Vorstandes der Bundesarbeitskammer.
+(6) Die in den Verträgen gemäß Abs. 5 festgelegten Entgeltregelungen und Pensionszusagen dürfen die in einer von der Hauptversammlung zu beschließenden und von der Aufsichtsbehörde zu genehmigenden Richtlinie festgelegten Höchstgrenzen nicht überschreiten. Diese Richtlinie hat sich am höchsten Bezug im Sinne der dienstrechtlichen Vorschriften für Arbeitnehmer der Arbeiterkammer (§ 78 Abs. 1 oder 2) zuzüglich einer Verwendungszulage zu orientieren, wobei einschließlich dieser Zulage und aller sonstigen Bezüge die in der Richtlinie gemäß § 73 Abs. 2 für den jeweiligen Präsidenten festgesetzte Höchstgrenze der Funktionsgebühr (einschließlich der Zulage des Präsidenten der Bundesarbeitskammer für den die Geschäfte der Bundesarbeitskammer führenden Direktor) keinesfalls überschritten werden darf. Für Stellvertreter des Direktors hat die Richtlinie eine angemessen abgestufte, unter dem Bezug des Direktors liegende Höchstgrenze für die vertragliche Vereinbarung vorzusehen. Im Fall einer Pensionszusage sind in der Richtlinie die für die Arbeitnehmer der Arbeiterkammer geltenden Grundsätze zu beachten, wobei jedenfalls ein Pensionsbeitrag vorzusehen ist.
+(7) Die Richtlinie ist von der Aufsichtsbehörde zu genehmigen, wenn sie die in Abs. 6 genannten Kriterien erfüllt.
+
+## § 78
+<!-- {"label":"§ 78","id":"NOR12105850","since":"1992-01-01"} -->
+
+**Arbeitnehmer der Arbeiterkammern**
+§ 78. (1) Die Arbeitsverhältnisse der Arbeitnehmer der Arbeiterkammern können einheitlich in einem Kollektivvertrag im Sinne des Arbeitsverfassungsgesetzes geregelt werden.
+(2) Wenn kein Kollektivvertrag gilt, hat die Hauptversammlung der Bundesarbeitskammer Richtlinien für die Gestaltung der Arbeitsverhältnisse zu erlassen.
+(3) Die Bundesarbeitskammer ist auf Arbeitgeberseite für die Regelung der Arbeitsverhältnisse der Arbeitnehmer der Arbeiterkammern kollektivvertragsfähig.
+(4) Ist eine Pensionszusage Teil des Arbeitsvertrages, so ist die Leistung eines Pensionsbeitrags durch den Arbeitnehmer festzulegen.
+(5) Die Betriebe aller Arbeiterkammern gelten hinsichtlich der Bildung von Organen der Arbeitnehmerschaft durch die Beschäftigten der Arbeiterkammern als ein Unternehmen im Sinne des § 40 Abs. 4 Arbeitsverfassungsgesetz (BGBl. Nr. 22/1974). Die Bestimmungen über die Wahl, die Geschäftsordnung und die Befugnisse eines Zentralbetriebsrates sind anzuwenden.
+
+## § 79
+<!-- {"label":"§ 79","id":"NOR12105851","since":"1992-01-01"} -->
+
+**Personalkommission**
+§ 79. (1) In jeder Arbeiterkammer ist eine Personalkommission zu errichten. Sie besteht aus dem Präsidenten, den Vizepräsidenten, dem Direktor und dem Betriebsratsvorsitzenden.
+(2) Die Personalkommission ist zur Behandlung jener Personalangelegenheiten zuständig, die nach der Geschäftsordnung nicht dem Vorstand nach § 54 Abs. 3 Z 9 vorbehalten sind und auch nicht zur laufenden Geschäftsführung durch den Direktor nach § 77 Abs. 2 Z 4 gehören.
+
+## § 80
+<!-- {"label":"§ 80","id":"NOR12105852","since":"1992-01-01"} -->
+
+**Abschnitt 10**
+**Bundesarbeitskammer**
+**Organe**
+§ 80. Organe der Bundesarbeitskammer sind
+- 1. die Hauptversammlung,
+- 2. der Vorstand der Bundesarbeitskammer,
+- 3. der Präsident der Bundesarbeitskammer.
+
+## § 81
+<!-- {"label":"§ 81","id":"NOR12105853","since":"1992-01-01"} -->
+
+**Hauptversammlung**
+§ 81. (1) Die Hauptversammlung besteht aus den Präsidenten der Arbeiterkammern und weiteren 58 Kammerräten.
+(2) Der Vorstand der Bundesarbeitskammer hat auf Grund der Wählerlisten (§§ 35, 36) nach Abschluß allfälliger Einspruchsverfahren jeweils für die kommende Funktionsperiode die Sitze der weiteren 58 Kammerräte auf die Arbeiterkammern nach dem Verhältnis der Zahl der zur Wahl der einzelnen Vollversammlungen Wahlberechtigten zur Gesamtzahl der Wahlberechtigten aufzuteilen.
+(3) Die gemäß der Aufteilung nach Abs. 2 von einer Arbeiterkammer zu entsendenden Kammerräte werden für die Dauer der Funktionsperiode vom Vorstand der jeweiligen Arbeiterkammer in dessen erster Sitzung bestellt. Zugleich sind doppelt so viele Ersatzmitglieder zu bestellen. Die Bestellung hat nach dem Verhältnis, in dem die wahlwerbenden Gruppen in der Vollversammlung vertreten sind, und auf deren Vorschlag zu erfolgen.
+
+## § 82
+<!-- {"label":"§ 82","id":"NOR12105854","since":"1992-01-01"} -->
+
+**Tagungen der Hauptversammlung**
+§ 82. (1) Die Hauptversammlung tagt öffentlich. Sie wird vom Präsidenten der Bundesarbeitskammer nach Bedarf, mindestens aber zweimal im Jahr, zu einer Tagung einberufen. Zu jeder Tagung ist die Aufsichtsbehörde einzuladen.
+(2) Außerordentliche Tagungen der Hauptversammlung sind einzuberufen, wenn dies von mindestens zwei Präsidenten oder einem Drittel der Mitglieder der Hauptversammlung schriftlich verlangt wird.
+(3) Die Tagesordnung ist vor jeder Tagung den Arbeiterkammern und der Aufsichtsbehörde bekanntzugeben. Die Arbeiterkammern haben die Tagesordnung den jeweiligen Mitgliedern der Hauptversammlung zu übermitteln. Dringende Angelegenheiten, die nicht in der Tagesordnung enthalten sind, können während der Tagung über Beschluß der Hauptversammlung behandelt werden.
+(4) Die Hauptversammlung ist beschlußfähig, wenn die Präsidenten von mindestens fünf Arbeiterkammern und mindestens 29 entsandte Kammerräten anwesend sind. Die Beschlüsse werden mit einfacher Mehrheit der abgegebenen Stimmen gefaßt. Bei Stimmengleichheit ist die Meinung angenommen, für die der Präsident der Bundesarbeitskammer gestimmt hat.
+(5) Jeder Direktor hat an der Hauptversammlung mit beratender Stimme teilzunehmen.
+(6) Über die Tagungen ist ein Protokoll anzufertigen, das vom Präsidenten der Bundesarbeitskammer und vom Direktor der Arbeiterkammer für Wien zu unterzeichnen ist. Das Protokoll ist nach den Bestimmungen der Geschäftsordnungen in den Arbeiterkammern zur Einsicht für die kammerzugehörigen Arbeitnehmer aufzulegen. Den Mitgliedern der Hauptversammlung ist ein Auszug aus dem Protokoll, der alle Beschlüsse zu enthalten hat, auszufolgen.
+
+## § 83
+<!-- {"label":"§ 83","id":"NOR12105855","since":"1992-01-01"} -->
+
+**Aufgaben der Hauptversammlung**
+§ 83. Der Hauptversammlung obliegt:
+- 1. die Wahl des Präsidenten und der Vizepräsidenten der Bundesarbeitskammer;
+- 2. die Wahl der weiteren Vorstandsmitglieder;
+- 3. die Festlegung der Höhe der Kammerumlage (§ 61);
+- 4. die Erlassung der Rahmen-Haushaltsordnung und die Genehmigung der Haushaltsordnungen der Arbeiterkammern (§ 63);
+- 5. die Erlassung der Rahmengeschäftsordnung für die Arbeiterkammern sowie die Genehmigung der Geschäftsordnungen der Arbeiterkammern (§ 60);
+- 6. die Erlassung des Rahmen-Rechtsschutzregulativs und die Genehmigung der Rechtsschutzregulative der Arbeiterkammern (§ 7);
+- 7. die Erlassung von Richtlinien zur Regelung der Funktionsgebühren und Pensionen (§§ 73 und 74) sowie zur Regelung des Arbeitsverhältnisses des Direktors und dessen Stellvertreter (§ 77);
+- 8. die Erlassung von Richtlinien über die Gewährung von Aufwandsentschädigungen für die Mitglieder der Wahlbehörden und über die Gewährung pauschalierter Aufwandsentschädigungen gemäß § 71 Abs. 3;
+- 9. die Regelung der Geschäftsordnung der Bundesarbeitskammer, wobei § 60 sinngemäß anzuwenden ist;
+- 10. die Beschlußfassung über Kollektivverträge beziehungsweise Richtlinien zur Regelung der Arbeitsverhältnisse der Arbeitnehmer der Arbeiterkammern (§ 78);
+- 11. die Beratung und Festlegung von Grundsätzen der Tätigkeit der Bundesarbeitskammer im Rahmen ihres Aufgabenbereichs und die Behandlung von Berichten des Präsidenten;
+- 12. die Erledigung sonstiger Aufgaben, die durch Gesetz der Hauptversammlung übertragen sind.
+
+## § 84
+<!-- {"label":"§ 84","id":"NOR12105856","since":"1992-01-01"} -->
+
+**Wahl des Vorstandes der Bundesarbeitskammer**
+§ 84. (1) Der Vorstand der Bundesarbeitskammer besteht aus den Präsidenten der Arbeiterkammern und weiteren sieben von der Hauptversammlung aus ihrer Mitte gewählten Mitgliedern.
+(2) Für die Wahl der weiteren Mitglieder gilt § 49 mit der Maßgabe, daß diese Sitze im Vorstand auf die in der Hauptversammlung vertretenen Fraktionen (Abs. 3) nach deren Größe verhältnismäßig aufzuteilen sind.
+(3) Mitglieder der Hauptversammlung, die auf Grund von Vorschlägen der gleichen wahlwerbenden Gruppen von den Vorständen der Arbeiterkammern bestellt worden sind, bilden für die Dauer der Funktionsperiode der Hauptversammlung eine Fraktion. Nach außen wird die Fraktion von einem Vorsitzenden vertreten, den sie aus der Mitte ihrer Angehörigen namhaft zu machen und der Hauptversammlung bekanntzugeben hat.
+
+## § 85
+<!-- {"label":"§ 85","id":"NOR12105857","since":"1992-01-01"} -->
+
+**Aufgaben des Vorstandes**
+§ 85. (1) Dem Vorstand obliegt:
+- 1. die Vorbereitung der Beratungen der Hauptversammlung,
+- 2. die Berichterstattung gegenüber der Hauptversammlung,
+- 3. die Überwachung der Geschäftsführung der Bundesarbeitskammer und die Vollziehung der Beschlüsse der Hauptversammlung,
+- 4. die Genehmigung von Verträgen, die auf Grund der Richtlinien der Hauptversammlung gemäß §§ 73 und 74 bzw. § 77 Abs. 6 geschlossen worden sind,
+- 5. die Genehmigung der Bestellung des Direktors der Arbeiterkammer für Wien,
+- 6. die Verhandlung über Kollektivverträge gemäß § 78 und die Vorlage der Vertragsentwürfe an die Hauptversammlung,
+- 7. die Beschlußfassung über Stellungnahmen und Gutachten zu Gesetzes- und Verordnungsentwürfen, wenn dies von mindestens drei Arbeiterkammern verlangt wird,
+- 8. die Beschlußfassung über Maßnahmen gemäß § 9 Abs. 2 Z 3.
+(2) Der Präsident der Bundesarbeitskammer hat zu den Sitzungen des Vorstandes nach Bedarf, tunlichst monatlich, mindestens jedoch jeden zweiten Monat, einzuberufen. Eine Sitzung ist auch einzuberufen, wenn dies von mindestens fünf Präsidenten oder mindestens neun Vorstandsmitgliedern verlangt wird. Der Präsident der Bundesarbeitskammer leitet die Sitzungen des Vorstandes.
+(3) Der Vorstand ist beschlußfähig, wenn mindestens fünf Präsidenten und vier weitere Vorstandsmitglieder anwesend sind. Beschlüsse werden mit einfacher Mehrheit gefaßt. Bei Stimmengleichheit ist jene Meinung angenommen, für die der Präsident der Bundesarbeitskammer gestimmt hat. Beschlüsse in Angelegenheiten des § 9 Abs. 2 Z 3 mit unmittelbaren finanziellen Auswirkungen für einzelne Arbeiterkammern sind jedoch nur rechtswirksam, wenn die Präsidenten aller Arbeiterkammern diesem Beschluß zugestimmt haben. Durch Beschluß mit Zustimmung aller Präsidenten der Arbeiterkammern kann auch ein bestimmter Prozentsatz der Kammerumlagen für diese Zwecke bestimmt werden. In diesem Fall gelten im beschlossenen Rahmen auch hinsichtlich der unmittelbar für die Arbeiterkammern finanzwirksamen Beschlüsse die einfachen Beschlußerfordernisse (erster bis dritter Satz dieses Absatzes).
+(4) Die Direktoren aller Arbeiterkammern haben an den Beratungen des Vorstandes mit beratender Stimme teilzunehmen. Bezüglich der Teilnahme anderer Bediensteter der Arbeiterkammer gilt § 54 Abs. 4 letzter Satz.
+
+## § 86
+<!-- {"label":"§ 86","id":"NOR12105858","since":"1992-01-01"} -->
+
+**Wahl des Präsidenten der Bundesarbeitskammer**
+§ 86. Der Präsident der Bundesarbeitskammer wird von der Hauptversammlung aus dem Kreis der Präsidenten der Arbeiterkammern mit einfacher Mehrheit gewählt.
+
+## § 87
+<!-- {"label":"§ 87","id":"NOR12105859","since":"1992-01-01"} -->
+
+**Wahl der Vizepräsidenten der Bundesarbeitskammer**
+§ 87. Die Hauptversammlung wählt aus dem Kreis der Vorstandsmitglieder der Bundesarbeitskammer vier Vizepräsidenten, wobei von jeder vorschlagsberechtigten Fraktion höchstens ein Vorstandsmitglied, das nicht gleichzeitig Präsident einer Arbeiterkammer ist, zum Vizepräsidenten gewählt werden kann. Für die Wahl gilt § 49 Abs. 1 bis 4 mit der Maßgabe, daß die Mandate der Vizepräsidenten auf die in der Hauptversammlung vertretenen Fraktionen verhältnismäßig nach deren Vertretung in der Hauptversammlung aufzuteilen sind. Die Einschränkung der Wählbarkeit von Vorstandsmitgliedern, die nicht gleichzeitig Präsident einer Arbeiterkammer sind (erster Satz), gilt nicht, wenn die vorschlagsberechtigte Fraktion bei Anwendung des ersten Satzes nicht alle ihr zukommenden Funktionen eines Vizepräsidenten der Bundesarbeitskammer besetzen könnte.
+
+## § 88
+<!-- {"label":"§ 88","id":"NOR12105860","since":"1992-01-01"} -->
+
+**Aufgaben des Präsidenten**
+§ 88. (1) Der Präsident ist der gesetzliche Vertreter der Bundesarbeitskammer.
+(2) Er leitet die Sitzungen des Vorstands und die Tagungen der Hauptversammlung.
+(3) Er leitet die Geschäfte der Bundesarbeitskammer nach den Beschlüssen des Vorstandes und unterfertigt alle Geschäftsstücke unter Mitzeichnung des Direktors der Arbeiterkammer für Wien.
+(4) Bei besonderer Dringlichkeit, insbesondere dann, wenn der Vorstand innerhalb der von Behörden gesetzten Frist keinen Beschluß fassen kann, hat der Präsident in Angelegenheiten, die in die Zuständigkeit des Vorstandes fallen, gegen nachträgliche Berichterstattung an den Vorstand zu entscheiden.
+(5) Für den Fall seiner Verhinderung hat der Präsident schriftlich einen Vizepräsidenten mit der Geschäftsführung zu betrauen. Die Betrauung ist den übrigen Vorstandsmitgliedern und dem Büro der Bundesarbeitskammer zur Kenntnis zu bringen. Ist dies infolge einer plötzlichen Verhinderung des Präsidenten nicht möglich, so hat das älteste Vorstandsmitglied den Vorstand einzuberufen. Dieser hat einem Vizepräsidenten die Geschäftsführung zu übertragen.
+
+## § 89
+<!-- {"label":"§ 89","id":"NOR12105861","since":"1992-01-01"} -->
+
+**Funktionsperiode, Abberufung und Neuwahl**
+§ 89. (1) Die Funktionsperiode der Hauptversammlung beginnt mit ihrer Konstituierung, die spätestens acht Wochen nach der Konstituierung aller Vollversammlungen nach einer allgemeinen Neuwahl (§ 48 Abs. 1) zu erfolgen hat, und dauert bis zur Konstituierung nach der nächsten Neuwahl, längstens aber fünf Jahre und sechs Monate. Die frühere Beendigung der Funktionsperiode einer Vollversammlung hat weder einen Einfluß auf die Funktionsperiode der Hauptversammlung noch auf die Mitgliedschaft der in dieser Vollversammlung vertretenen Kammerräte. Diese Mitgliedschaft erlischt wegen Beendigung der Funktionsperiode der jeweiligen Vollversammlung erst dann, wenn der Kammerrat in der neu konstituierten Vollversammlung nicht mehr vertreten ist.
+(2) Die Wahl der übrigen Organe der Bundesarbeitskammer erfolgt grundsätzlich für die Dauer der Funktionsperiode der Hauptversammlung. Eine Wiederwahl ist zulässig.
+(3) Eine Neuwahl ist vorzunehmen, wenn der Präsident oder ein Vizepräsident oder eines der weiteren Vorstandsmitglieder
+- 1. seine Wählbarkeit für diese Funktion verliert oder aus dieser Funktion ausscheidet oder
+- 2. aus dieser Funktion von der Hauptversammlung abberufen wird (Abs. 4 und 5).
+(4) Die Hauptversammlung kann den Präsidenten mit einer Mehrheit von zwei Dritteln aller Mitglieder der Hauptversammlung abberufen.
+(5) Für die Abberufung eines Vizepräsidenten oder eines der weiteren Vorstandsmitglieder gilt § 51 Abs. 3 sinngemäß.
+
+## § 90
+<!-- {"label":"§ 90","id":"NOR12105862","since":"1992-01-01"} -->
+
+**Büro der Bundesarbeitskammer**
+§ 90. (1) Die Bürogeschäfte der Bundesarbeitskammer werden durch das Kammerbüro der Arbeiterkammer für Wien als Büro der Bundesarbeitskammer besorgt.
+(2) Der Direktor der Arbeiterkammer für Wien leitet das Büro der Bundesarbeitskammer.
+(3) Der Arbeiterkammer für Wien ist von den anderen Arbeiterkammern ein Kostenbeitrag in der Höhe von 3% der jährlichen Einnahmen aus Kammerumlagen spätestens zwei Wochen nach Genehmigung ihres Rechnungsabschlusses zu leisten.
+
+## § 91
+<!-- {"label":"§ 91","id":"NOR12105863","since":"1992-01-01"} -->
+
+**Abschnitt 11**
+**Aufsicht**
+§ 91. (1) Die Arbeiterkammern und die Bundesarbeitskammer unterliegen der Aufsicht des Bundesministers für Arbeit und Soziales. Bei Ausübung der Aufsicht (Abs. 2) ist die Gesetzmäßigkeit und die Einhaltung der nach diesem Gesetz ergangenen Vorschriften (Verordnungen, Richtlinien) zu prüfen.
+(2) In Ausübung der Aufsicht hat der Bundesminister für Arbeit und Soziales
+- 1. die Vollversammlung einer Arbeiterkammer aufzulösen (§ 53 Abs. 2);
+- 2. Beschlüsse von Organen der Arbeiterkammern und der Bundesarbeitskammer, die gegen Gesetze oder nach diesem Gesetz ergangene Vorschriften verstoßen, aufzuheben;
+- 3. die Jahresvoranschläge und Rechnungsabschlüsse der Arbeiterkammern zu genehmigen;
+- 4. die von der Hauptversammlung erlassenen Vorschriften (Rahmengeschäftsordnung, Rahmen-Haushaltsordnung, Rahmen-Rechtsschutzregulativ, Richtlinien gemäß §§ 71, 73, 74, 77 Abs. 6 und 78 Abs. 2) zu genehmigen;
+- 5. Verträge auf Grund der Richtlinien gemäß §§ 73 und 74 sowie sonstige Verträge gemäß § 75 Abs. 2 zu genehmigen.
+(3) Der Bundesminister für Arbeit und Soziales oder ein von ihm damit betrauter Vertreter kann an den Tagungen der Vollversammlungen und der Hauptversammlung teilnehmen.
+(4) Die Arbeiterkammern und die Bundesarbeitskammer sind verpflichtet, auf Verlangen alle für die Wahrnehmung der Aufsicht erforderlichen Auskünfte zu geben und die erforderlichen Unterlagen zur Verfügung zu stellen.
+(5) Die Arbeiterkammern und die Bundesarbeitskammer haben in den sie betreffenden Aufsichtsverfahren Parteistellung, unbeschadet einer allfälligen Parteistellung weiterer betroffener Personen.
+
+## § 92
+<!-- {"label":"§ 92","id":"NOR12105864","since":"1992-01-01"} -->
+
+**Abschnitt 12**
+**Schlußbestimmungen**
+**Datenschutz**
+§ 92. (1) Die Arbeiterkammern und die Bundesarbeitskammer sind im Sinne des Datenschutzgesetzes, BGBl. Nr. 565/1978, in der jeweils geltenden Fassung, ermächtigt, persönliche, auf das Arbeits- oder Beschäftigungsverhältnis bezogene Daten der kammerzugehörigen Arbeitnehmer zu ermitteln und zu verarbeiten. Zu diesen Daten zählen insbesondere die in § 45 angeführten Daten.
+(2) Die Übermittlung von Daten zwischen Arbeiterkammern oder zwischen Arbeiterkammern und Bundesarbeitskammer ist zulässig.
+(3) Die Arbeiterkammern und die Bundesarbeitskammer sind berechtigt, die zur Vertretung der Arbeitnehmerinteressen erforderlichen Daten im Sinne des Datenschutzgesetzes an kollektivvertragsfähige freiwillige Berufsvereinigungen zu übermitteln. Diese dürfen die übermittelten Daten nicht weitergeben.
+
+## § 93
+<!-- {"label":"§ 93","id":"NOR12105865","since":"1992-01-01"} -->
+
+**Verhältnis zu Behörden und Körperschaften**
+§ 93. (1) (Verfassungsbestimmung) Behörden und Ämter des Bundes, der Länder, der Gemeinden, die Handelskammern, die Landwirtschaftskammern und alle sonstigen auf Grund gesetzlicher Bestimmungen zur Vertretung wirtschaftlicher Interessen berufenen oder auf Grund freier Vereinbarung hiezu errichteten Körperschaften sowie die Einrichtungen der Sozialversicherung sind, soweit nicht besondere gesetzliche Vorschriften entgegenstehen, verpflichtet, den Arbeiterkammern und der Bundesarbeitskammer auf Verlangen die zur Erfüllung ihrer Obliegenheiten erforderlichen Auskünfte zu erteilen und sie in ihrer Wirksamkeit zu unterstützen. Zu dem gleichen Verhalten gegenüber den vorgenannten Behörden und Körperschaften sind die Arbeiterkammern und die Bundesarbeitskammer verpflichtet.
+(2) Entwürfe von Gesetzen sind vor ihrer Einbringung in die jeweilige gesetzgebende Körperschaft der zuständigen Arbeiterkammer, wenn sie jedoch den Zuständigkeitsbereich einer Arbeiterkammer überschreiten, der Bundesarbeitskammer zur Stellungnahme, beziehungsweise Begutachtung, zu übermitteln. Das gleiche gilt für Verordnungen und Kundmachungen vor ihrer Erlassung, soweit sie den Aufgabenbereich der Arbeiterkammern berühren. Den Arbeiterkammern beziehungsweise der Bundesarbeitskammer ist hiefür eine ausreichende Frist einzuräumen.
+
+## § 94
+<!-- {"label":"§ 94","id":"NOR12105866","since":"1992-01-01"} -->
+
+**Paritätische Ausschüsse**
+§ 94. Der Bundesminister für Arbeit und Soziales kann im Einvernehmen mit den sachlich zuständigen Bundesministerien verfügen, daß einzelne Arbeiterkammern oder die Bundesarbeitskammer mit anderen zur Vertretung wirtschaftlicher Interessen berufenen Körperschaften gemeinsame Ausschüsse zur Beratung gemeinsamer Angelegenheiten oder zur Leitung gemeinsamer Einrichtungen schaffen, in denen diese Körperschaften gleichmäßig vertreten sind.
+
+## § 95
+<!-- {"label":"§ 95","id":"NOR12105867","since":"1992-01-01"} -->
+
+**Pflichten der Arbeitgeber**
+§ 95. (1) Die Arbeitgeber sind verpflichtet, den als Kammerräte tätigen Arbeitnehmern die zur Erfüllung ihrer Obliegenheiten als Funktionäre der Arbeiterkammer erforderliche Freizeit zu gewähren.
+(2) Den Arbeitnehmern ist vom Arbeitgeber die zur Tätigkeit als Mitglied in Wahlkommissionen und zur Ausübung des Wahlrechts erforderliche Freizeit einzuräumen.
+
+## § 96
+<!-- {"label":"§ 96","id":"NOR12105868","since":"1992-01-01"} -->
+
+**Wahlschutz**
+§ 96. Die nach diesem Bundesgesetz abgehaltenen Wahlen stehen unter dem Schutz der Bestimmungen der §§ 262 bis 268 des Strafgesetzbuches, BGBl. Nr. 60/1974, in der jeweils geltenden Fassung.
+
+## § 97
+<!-- {"label":"§ 97","id":"NOR12105869","since":"1992-01-01"} -->
+
+**Verhältniswahlrecht**
+§ 97. Wird in diesem Bundesgesetz bei der Ermittlung von Wahlergebnissen, ferner bei Vorschlagsrechten und Delegierungen die Verhältnismäßigkeit vorgeschrieben, so ist das Ergebnis, sofern nicht ausdrücklich anderes bestimmt ist, nach den Grundsätzen des d’Hondtschen Systems zu bestimmen.
+
+## § 98
+<!-- {"label":"§ 98","id":"NOR12105870","since":"1992-01-01"} -->
+
+**Strafbestimmungen**
+§ 98. (1) Wer den ihm gemäß § 33 obliegenden Verpflichtungen trotz nachweislicher Aufforderungen nicht oder nicht rechtzeitig nachkommt oder bewußt unwahre Angaben macht, begeht eine Verwaltungsübertretung und wird, wenn die Handlung nicht nach anderen Bestimmungen einer strengeren Strafe unterliegt, von der Bezirksverwaltungsbehörde mit einer Geldstrafe bis zu 10 000 S bestraft.
+(2) Wer unbefugt amtliche Stimmzettel oder wer dem amtlichen Stimmzettel gleiche oder ähnliche Stimmzettel in Auftrag gibt, herstellt, vertreibt oder verteilt, begeht eine Verwaltungsübertretung und wird, wenn darin keine strenger zu bestrafende Handlung gelegen ist, von der Bezirksverwaltungsbehörde mit einer Geldstrafe bis zu 20 000 S bestraft. Hiebei können unbefugt hergestellte amtliche Stimmzettel oder Stimmzettel, die dem amtlichen Stimmzettel gleichen oder ähnlich sind, für verfallen erklärt werden, ohne Rücksicht darauf, wem sie gehören.
+(3) Der Strafe nach Abs. 2 unterliegt auch, wer unbefugt amtliche Stimmzettel, die zur Ausgabe für die Wahl bestimmt sind, auf irgendeine Weise kennzeichnet.
+
+## § 99
+<!-- {"label":"§ 99","id":"NOR12105871","since":"1992-01-01"} -->
+
+**Gebührenfreiheit**
+§ 99. Der gesamte Schriftverkehr der Arbeiterkammern und der Bundesarbeitskammer mit den in § 93 genannten Behörden, Ämtern und Körperschaften, ausgenommen im gerichtlichen Verfahren, ist von Stempel- und Rechtsgebühren des Bundes befreit.
+
+## § 100
+<!-- {"label":"§ 100","id":"NOR12105872","since":"1992-01-01"} -->
+
+**Abschnitt 13**
+**Inkrafttreten, Übergangsbestimmungen und Vollziehung**
+**Inkrafttreten**
+§ 100. (1) Dieses Bundesgesetz tritt mit 1. Jänner 1992 in Kraft.
+(2) Mit Ablauf des 31. Dezember 1991 tritt das Arbeiterkammergesetz, BGBl. Nr. 105/1954, zuletzt geändert durch das Bundesgesetz BGBl. Nr. 202/1982, außer Kraft.
+
+## § 101
+<!-- {"label":"§ 101","id":"NOR12105873","since":"1992-01-01"} -->
+
+**Rechtsüberleitung**
+§ 101. (1) Die auf Grund des Arbeiterkammergesetzes, BGBl. Nr. 105/1954, errichteten Arbeiterkammern und der Arbeiterkammertag bleiben als Arbeiterkammern und als Bundesarbeitskammer im Sinne dieses Gesetzes bestehen.
+(2) Die sich aus dem Verfassungsgesetz vom 12. Oktober 1945, StGBl. Nr. 196, in Verbindung mit dem Arbeiterkammergesetz, StGBl. Nr. 95/1945, ergebende Zugehörigkeit von land- und forstwirtschaftlichen Arbeitnehmern zur Arbeiterkammer bleibt unberührt.
+(3) Im Zeitpunkt des Inkrafttretens dieses Gesetzes bestehende Verträge zwischen Arbeiterkammern und deren (früheren) Funktionären, aus denen diesen Anwartschaften oder Leistungen auf laufende Bezüge, Abfertigungen oder Pensionen zustehen, bleiben in Geltung.
+
+## § 102
+<!-- {"label":"§ 102","id":"NOR12105874","since":"1992-01-01"} -->
+
+**Übergangsvorschriften**
+§ 102. (1) Die im Zeitpunkt des Inkrafttretens laufenden Funktionsperioden auf Grund der bis zum 31. Dezember 1991 geltenden Vorschriften werden ausgeschöpft, für die Festlegung des Termines der nächsten Wahlen der Vollversammlungen gilt § 18.
+(2) Regulative und Richtlinien, die durch dieses Bundesgesetz neu geregelt werden, können nach dessen Kundmachung beschlossen werden, treten aber frühestens am 1. Jänner 1992 in Kraft. Geschäftsordnungen, Haushaltsordnungen, Regulative und Richtlinien, die erst nach dem Inkrafttreten dieses Bundesgesetzes beschlossen werden, können rückwirkend mit 1. Jänner 1992 in Kraft gesetzt werden.
+(3) Vor dem Inkrafttreten nach den bis 31. Dezember 1991 geltenden Vorschriften gewählte bzw. bestellte Organe und Funktionsträger der Arbeiterkammern bzw. des Österreichischen Arbeiterkammertages üben ihre Funktion bis zum gesetzlich vorgesehenen Ende ihrer Funktionsperiode weiter aus, die Organe (Funktionsträger) des Österreichischen Arbeiterkammertages als Organe (Funktionsträger) der Bundesarbeitskammer. Ändert sich die Zusammensetzung der Organe nach diesem Bundesgesetz oder ergibt sich auf Grund einer Neuerung in diesem Bundesgesetz die Notwendigkeit der Neubesetzung bzw. der Neuwahl für Funktionsträger, so ist die entsprechende Änderung (Neuwahl) innerhalb eines halben Jahres ab dem Inkrafttreten nach den Vorschriften dieses Bundesgesetzes vorzunehmen.
+(4) Der Kontrollausschuß ist innerhalb eines halben Jahres ab Inkrafttreten dieses Bundesgesetzes zu wählen. Bis zur konstituierenden Sitzung des Kontrollausschusses üben die nach den bis 31. Dezember 1991 geltenden Vorschriften gewählten Rechnungsprüfer ihre Funktion weiter aus.
+(5) Aufsichts- und Kontrollrechte der Aufsichtsbehörde, des Rechnungshofes, des Kontrollausschusses und der Abschlußprüfer, die in diesem Bundesgesetz oder in Vorschriften, auf die dieses Bundesgesetz Bezug nimmt, festgelegt werden, beziehen sich nur auf Vorgänge und Rechnungszeiträume ab dem 1. Jänner 1992. Bis dahin stattgefundene Vorgänge und Rechnungszeiträume sind – soweit dieses Bundesgesetz nicht anderes vorsieht – nach den bis 31. Dezember 1991 geltenden Vorschriften zu beaufsichtigen bzw. zu prüfen.
+(6) Auf Grund des Arbeiterkammergesetzes, BGBl. Nr. 105/1954, zuletzt geändert durch das Bundesgesetz BGBl. Nr. 202/1982, am 31. Dezember 1991 geltende Geschäftsordnungen, Rahmen-Geschäftsordnungen und sonstige Richtlinien, die für Organe der Selbstverwaltung verbindliche Wirkung haben, bleiben bis zu einer Neuregelung (Abs. 2), längstens aber bis 30. Juni 1992 in Kraft.
+(7) Haushaltsordnungen (§ 63 Abs. 1 und 5) sind bis spätestens 30. Juni 1992 zu erlassen, sie gelten erstmals für das Rechnungsjahr 1993.
+(8) Der Rechnungsabschluß 1991 ist, auch wenn die Beschlußfassung sowie die Genehmigung durch die Aufsichtsbehörde erst nach Inkrafttreten dieses Bundesgesetzes erfolgt, noch nach den Grundsätzen zu erstellen und von der Aufsichtsbehörde zu prüfen, die am 31. Dezember 1991 maßgeblich sind.
+
+## § 103
+<!-- {"label":"§ 103","id":"NOR12105875","since":"1992-01-01"} -->
+
+**Vollziehung**
+§ 103. Mit der Vollziehung dieses Bundesgesetzes ist der Bundesminister für Arbeit und Soziales betraut.
