@@ -51,11 +51,11 @@ language_status: "official"
 (BGBl. Nr. 79/1969, Art. I Z 2)
 
 ## § 6
-<!-- {"label":"§ 6","id":"NOR12041055","since":"1999-07-23","amended_by":"BGBl. I Nr. 111/1999"} -->
+<!-- {"label":"§ 6","id":"NOR40024986","since":"2002-01-01","amended_by":"BGBl. I Nr. 143/2001"} -->
 
 § 6. (1) Es ist untersagt, im geschäftlichen Verkehr zur Kennzeichnung von Waren oder Dienstleistungen oder als Bestandteil von Waren- oder Dienstleistungskennzeichnungen unbefugt das Staatswappen, die Staatsfahne, ein anderes staatliches Hoheitszeichen oder das Wappen einer inländischen Gebietskörperschaft oder ohne Zustimmung der Berechtigten die im § 4 Abs. 1 Z 1 lit. c genannten Zeichen zu benutzen. Ebenfalls untersagt ist die Benutzung eines Prüfungs- oder Gewährzeichens ohne Zustimmung der das Prüfungs- oder Gewährzeichen verleihenden Behörde zur Kennzeichnung oder als Bestandteil der Kennzeichnung solcher Waren oder Dienstleistungen, für die das Zeichen eingeführt ist, oder ähnlicher Waren oder Dienstleistungen.
 (2) Auf ausländische staatliche Hoheitszeichen und amtliche Prüfungs- oder Gewährzeichen ist Abs. 1 nur anzuwenden, wenn eine zwischenstaatliche Vereinbarung oder Gegenseitigkeit besteht und wenn das ausländische Zeichen im Bundesgesetzblatt kundgemacht worden ist. Wird in die Kundmachung keine Darstellung der amtlichen Ausführungsform des Zeichens aufgenommen, so ist zu verlautbaren, wo eine solche Darstellung öffentlich zugänglich ist.
-(3) Wer dem Verbot (Abs. 1) zuwiderhandelt, wird von der Bezirksverwaltungsbehörde mit Geldstrafe bis zu 3000 S oder mit Arrest bis zu einem Monat bestraft. Bei erschwerenden Umständen können diese Strafen auch nebeneinander verhängt werden.
+(3) Wer dem Verbot (Abs. 1) zuwiderhandelt, wird von der Bezirksverwaltungsbehörde mit Geldstrafe bis zu 218 € oder mit Arrest bis zu einem Monat bestraft. Bei erschwerenden Umständen können diese Strafen auch nebeneinander verhängt werden.
 
 ## § 7
 <!-- {"label":"§ 7","id":"NOR12041056","since":"1999-07-23","amended_by":"BGBl. I Nr. 111/1999"} -->
@@ -156,18 +156,18 @@ gegen eine Bestimmung des Lizenzvertrages verstößt.
 (6) Das Markenregister und die über seinen Inhalt anzulegenden Kataloge stehen jedermann zur Einsicht offen. Von den Eintragungen ist auf Verlangen eine beglaubigte Abschrift auszustellen.
 
 ## § 18
-<!-- {"label":"§ 18","id":"NOR12041068","since":"1999-07-23","amended_by":"BGBl. I Nr. 111/1999"} -->
+<!-- {"label":"§ 18","id":"NOR40024987","since":"2002-01-01"} -->
 
-§ 18. (1) Für die Anmeldung einer Marke sind eine Anmeldegebühr von 950 S, darin enthalten ein Entgelt für die Recherche (§ 21) in Höhe von 400 S, und eine Klassengebühr zu zahlen. Die Klassengebühr beträgt 220 S, sofern das Verzeichnis der Waren und Dienstleistungen nicht mehr als drei Klassen umfaßt; für jede weitere Klasse erhöht sie sich um je 290 S.
-(2) Vor der Registrierung einer Marke sind nach Aufforderung eine Schutzdauergebühr von 2 000 S und ein Druckkostenbeitrag für die Veröffentlichung (§ 17 Abs. 5) zu zahlen (§ 72 Abs. 1).
+§ 18. (1) Für die Anmeldung einer Marke sind eine Anmeldegebühr von 69 €, darin enthalten ein Entgelt für die Recherche (§ 21) in Höhe von 29 €, und eine Klassengebühr zu zahlen. Die Klassengebühr beträgt 15 €, sofern das Verzeichnis der Waren und Dienstleistungen nicht mehr als drei Klassen umfaßt; für jede weitere Klasse erhöht sie sich um je 21 €.
+(2) Vor der Registrierung einer Marke sind nach Aufforderung eine Schutzdauergebühr von 145 € und ein Druckkostenbeitrag für die Veröffentlichung (§ 17 Abs. 5) zu zahlen (§ 72 Abs. 1).
 (3) Bereits gezahlte Gebühren gemäß Abs. 2 sind zurückzuerstatten, wenn die Anmeldung nicht zur Registrierung führt. Das gleiche gilt für den Druckkostenbeitrag (Abs. 2).
-(4) Für den Antrag auf internationale Registrierung einer Marke nach dem Madrider Abkommen über die internationale Registrierung von Marken, BGBl. Nr. 400/1973, und dem Protokoll zum Madrider Abkommen über die internationale Registrierung von Marken, BGBl. III Nr. 32/1999, beide in der jeweils geltenden Fassung, ist neben der an das Internationale Büro zu zahlenden Gebühr eine Inlandsgebühr von 1 200 S zu zahlen. Wird die internationale Registrierung sowohl nach dem Madrider Abkommen über die internationale Registrierung von Marken als auch nach dem Protokoll zum Madrider Abkommen über die internationale Registrierung von Marken beantragt, so ist jedenfalls nur eine Inlandsgebühr zu zahlen.
+(4) Für den Antrag auf internationale Registrierung einer Marke nach dem Madrider Abkommen über die internationale Registrierung von Marken, BGBl. Nr. 400/1973, und dem Protokoll zum Madrider Abkommen über die internationale Registrierung von Marken, BGBl. III Nr. 32/1999, beide in der jeweils geltenden Fassung, ist neben der an das Internationale Büro zu zahlenden Gebühr eine Inlandsgebühr von 87 € zu zahlen. Wird die internationale Registrierung sowohl nach dem Madrider Abkommen über die internationale Registrierung von Marken als auch nach dem Protokoll zum Madrider Abkommen über die internationale Registrierung von Marken beantragt, so ist jedenfalls nur eine Inlandsgebühr zu zahlen.
 
 ## § 19
-<!-- {"label":"§ 19","id":"NOR12028539","since":"1977-08-01","amended_by":"BGBl. Nr. 350/1977"} -->
+<!-- {"label":"§ 19","id":"NOR40024988","since":"2002-01-01","amended_by":"BGBl. I Nr. 143/2001"} -->
 
 § 19. (1) Das Markenrecht entsteht mit dem Tag der Eintragung in das Markenregister (Registrierung). Die Schutzdauer endet zehn Jahre nach dem Ende des Monates, in dem die Marke registriert worden ist. Sie kann durch rechtzeitige Erneuerung der Registrierung (Abs. 2 und 3) immer wieder um zehn Jahre verlängert werden. Die neue Schutzdauer ist ohne Rücksicht auf den Tag der Erneuerung vom Ende der unmittelbar vorangegangenen Schutzdauer an zu berechnen.
-(2) Die Registrierung wird durch Einzahlung einer Erneuerungsgebühr im Ausmaß der zweieinhalbfachen Schutzdauergebühr (§ 18 Abs. 2) erneuert.
+(2) Die Registrierung wird durch Einzahlung einer Erneuerungsgebühr im Ausmaß von 363 € erneuert.
 (3) Die Erneuerungsgebühr (Abs. 2) kann frühestens ein Jahr vor dem Ende der Schutzdauer und spätestens sechs Monate nach deren Ende eingezahlt werden. Bei jeder Zahlung nach dem Ende der Schutzdauer ist außer der Erneuerungsgebühr ein Zuschlag von 20 v. H. dieser Gebühr zu entrichten.
 
 ## § 20
@@ -236,13 +236,13 @@ gegen eine Bestimmung des Lizenzvertrages verstößt.
 (5) Wird die Prioritätserklärung nicht rechtzeitig abgegeben oder werden die Prioritätsbelege nach amtlicher Aufforderung nicht fristgerecht vorgelegt, so bestimmt sich die Priorität nach dem Tag der Anmeldung.
 
 ## § 28
-<!-- {"label":"§ 28","id":"NOR12041078","since":"1999-07-23","amended_by":"BGBl. I Nr. 111/1999"} -->
+<!-- {"label":"§ 28","id":"NOR40024989","since":"2002-01-01","amended_by":"BGBl. I Nr. 143/2001"} -->
 
 2. Änderungen des Registerstandes
 § 28. (1) Die Umschreibung der Marke, die Eintragung und Löschung von Lizenz- und Pfandrechten erfolgen auf schriftlichen Antrag eines Beteiligten und Vorlage einer Urkunde. Wenn die Urkunde keine öffentliche ist, muß sie mit der ordnungsgemäß beglaubigten Unterschrift des über sein Recht Verfügenden versehen sein. Die Eintragung und Löschung von Pfandrechten erfolgt auch auf gerichtliches Ersuchen.
 (2) Rechtsstreitigkeiten über Rechte an Marken sowie die Verfahren auf Löschung (§§ 30 bis 34 und § 66), auf Übertragung (§ 30a) sowie auf nachträgliche Feststellung der Ungültigkeit einer Marke (§ 69a) sind auf Antrag im Markenregister anzumerken (Streitanmerkung).
 (3) Im übrigen gelten § 43 Abs. 3, 4 und 7 und § 45 Abs. 2 des Patentgesetzes 1970, BGBl. Nr. 259, sinngemäß.
-(4) Für jeden der im Abs. 1 erwähnten Anträge ist eine Gebühr im Ausmaß der Anmeldegebühr, für einen Antrag nach Abs. 2 eine Gebühr in Höhe von 330 S zu zahlen.
+(4) Für jeden der im Abs. 1 erwähnten Anträge ist eine Gebühr im Ausmaß der Anmeldegebühr, für einen Antrag nach Abs. 2 eine Gebühr in Höhe von 23 € zu zahlen.
 (5) Die im Abs. 1 erwähnten Eintragungen sind auf Antrag in der amtlichen Bestätigung über die Registereintragung (§ 17 Abs. 4) zu vermerken.
 (6) Die Umschreibung der Marke ist zu veröffentlichen.
 
@@ -360,9 +360,9 @@ kann sich der Markeninhaber jedoch nicht berufen, sofern der Löschungsantrag in
 (BGBl. Nr. 226/1965, Art. I Z. 1)
 
 ## § 40
-<!-- {"label":"§ 40","id":"NOR12036145","since":"1992-11-01","amended_by":"BGBl. Nr. 418/1992"} -->
+<!-- {"label":"§ 40","id":"NOR40024990","since":"2002-01-01"} -->
 
-§ 40. (1) Für die Beschwerde ist eine Gebühr von 900 S für jede angemeldete oder registrierte Marke, deretwegen Beschwerde erhoben wird, zu zahlen. Für jeden vor der Nichtigkeitsabteilung zu verhandelnden Antrag (§ 37) ist eine Gebühr von 2 900 S, für die Berufung (§ 39) eine Gebühr von 4 400 S für jede Marke, auf die sich der Antrag (die Berufung) bezieht, zu zahlen.
+§ 40. (1) Für die Beschwerde ist eine Gebühr von 65 € für jede angemeldete oder registrierte Marke, deretwegen Beschwerde erhoben wird, zu zahlen. Für jeden vor der Nichtigkeitsabteilung zu verhandelnden Antrag (§ 37) ist eine Gebühr von 210 €, für die Berufung (§ 39) eine Gebühr von 319 € für jede Marke, auf die sich der Antrag (die Berufung) bezieht, zu zahlen.
 (2) Die Beschwerdegebühr (Abs. 1) ist zurückzuerstatten, wenn die Beschwerde im wesentlichen Erfolg hat und das Verfahren ohne Gegenpartei durchgeführt worden ist. Die Gebühr für die vor der Nichtigkeitsabteilung zu verhandelnden Anträge oder für die Berufung ist zur Hälfte zurückzuerstatten, wenn der vor der Nichtigkeitsabeitlung zu verhandelnde Antrag oder die Berufung zurückgewiesen oder das Verfahren eingestellt wird, ohne daß es zur mündlichen Verhandlung gekommen ist.
 
 ## § 41
@@ -479,9 +479,9 @@ Strafbare Kennzeichenverletzungen
 § 60b. Für das Strafverfahren bei Markenverletzungen und Kennzeichenverletzungen gelten § 52 dieses Bundesgesetzes (Beseitigung) sowie § 119 Abs. 2 (Ausschluß der Öffentlichkeit) und § 149 (Urteilsveröffentlichung) des Patentgesetzes 1970, BGBl. Nr. 259, sinngemäß. Auf Strafverfahren bei Markenverletzungen ist auch § 57 (Vorfragen) anzuwenden.
 
 ## § 60c
-<!-- {"label":"§ 60c","id":"NOR12041098","since":"1999-07-23","amended_by":"BGBl. I Nr. 111/1999"} -->
+<!-- {"label":"§ 60c","id":"NOR40024991","since":"2002-01-01","amended_by":"BGBl. I Nr. 143/2001"} -->
 
-§ 60c. Wer den Vorschriften einer auf Grund des § 9 erlassenen Verordnung zuwiderhandelt, wird von der Bezirksverwaltungsbehörde mit Geld bis zu 1000 S oder mit Arrest bis zu einem Monat bestraft. Bei erschwerenden Umständen können diese Strafen auch nebeneinander verhängt werden. Im Fall der Verurteilung ist stets auf den Verfall der betreffenden Waren zu erkennen.
+§ 60c. Wer den Vorschriften einer auf Grund des § 9 erlassenen Verordnung zuwiderhandelt, wird von der Bezirksverwaltungsbehörde mit Geld bis zu 72 € oder mit Arrest bis zu einem Monat bestraft. Bei erschwerenden Umständen können diese Strafen auch nebeneinander verhängt werden. Im Fall der Verurteilung ist stets auf den Verfall der betreffenden Waren zu erkennen.
 
 ## § 61
 <!-- {"label":"§ 61","id":"NOR12041102","since":"1999-07-23","amended_by":"BGBl. I Nr. 111/1999"} -->
@@ -547,14 +547,14 @@ für die die Marke betreffenden Angelegenheiten als Wohnsitz oder Niederlassung 
 § 67. Der nach den geltenden Bestimmungen bestehende Anspruch des Verbandes auf Entschädigung wegen unbefugter Benutzung der Verbandsmarke umfaßt auch den einem Mitglied erwachsenen Schaden.
 
 ## § 68
-<!-- {"label":"§ 68","id":"NOR12041097","since":"1999-07-23","amended_by":"BGBl. I Nr. 111/1999"} -->
+<!-- {"label":"§ 68","id":"NOR40024993","since":"2002-01-01","amended_by":"BGBl. I Nr. 143/2001"} -->
 
 VII. Abschnitt
 Geographische Angaben und Ursprungsbezeichnungen gemäß der
 Verordnung (EWG) Nr. 2081/92 zum Schutz von geographischen Angaben
 und Ursprungsbezeichnungen für Agrarerzeugnisse und Lebensmittel, ABl. Nr. L 208 vom 24. Juli 1992, S 1, zuletzt geändert durch die Verordnung (EG) Nr. 1068/97, ABl. Nr. L 156 vom 13. Juni 1997, S 10
 § 68. (1) Anträge auf Eintragung einer geographischen Angabe oder Ursprungsbezeichnung in das von der Kommission der Europäischen Gemeinschaften geführte Verzeichnis der geschützten Ursprungsbezeichnungen und der geschützten geographischen Angaben sowie Beilagen hierzu sind beim Patentamt in dreifacher Ausfertigung einzureichen.
-(2) Für den Antrag ist eine Gebühr in Höhe von 8 000 S zu zahlen.
+(2) Für den Antrag ist eine Gebühr in Höhe von 581 € zu zahlen.
 (3) Durch Verordnung des Präsidenten des Patentamtes können Form und Inhalt des Antrages näher geregelt werden. Bei der Erlassung dieser Verordnung ist auf möglichste Zweckmäßigkeit und Einfachheit sowie auf die Erfordernisse der Veröffentlichung des Antrages Bedacht zu nehmen.
 (4) Entspricht der Antrag nicht den vorgeschriebenen Anforderungen, so ist der Antragsteller aufzufordern, die Mängel innerhalb einer bestimmten, auf Antrag verlängerbaren Frist zu beheben. Nicht verbesserte Anträge sind mit Beschluß zurückzuweisen.
 (5) Von der im Abs. 2 festgesetzten Gebühr ist die Hälfte zurückzuerstatten, wenn der Antrag gemäß Abs. 4 zurückgewiesen oder vor der Weiterleitung an die Kommission der Europäischen Gemeinschaften zurückgezogen worden ist.
@@ -682,25 +682,25 @@ vorzulegen. Entspricht der Antrag nicht den genannten Voraussetzungen, ist er mi
 (3) Betrifft der Antrag eine internationale Registrierung, bei der zum Zeitpunkt der Löschung die Frist zur Schutzverweigerung gemäß Art. 5 Abs. 2 des Protokolls bereits ungenützt verstrichen ist, so ist die Marke nicht auf Gesetzmäßigkeit (§ 20) zu prüfen.
 
 ## § 71
-<!-- {"label":"§ 71","id":"NOR12041123","since":"1999-07-23","amended_by":"BGBl. I Nr. 111/1999"} -->
+<!-- {"label":"§ 71","id":"NOR40024995","since":"2002-01-01","amended_by":"BGBl. I Nr. 143/2001"} -->
 
-X. ABSCHNITT
-Verbot der Winkelschreiberei
+**X. ABSCHNITT**
+**Verbot der Winkelschreiberei**
 § 71. (1) Wer auf dem Gebiet des Markenschutzes, ohne im Inland zur berufsmäßigen Parteienvertretung in solchen Angelegenheiten befugt zu sein, gewerbsmäßig
 - 1. für das Verfahren vor inländischen oder ausländischen Behörden schriftliche Anbringen oder Urkunden verfaßt,
 - 2. Auskünfte erteilt,
 - 3. vor inländischen Behörden Parteien vertritt oder
 - 4. sich zu einer der unter Z 1 bis 3 erwähnten Tätigkeiten anbietet,
-macht sich der Winkelschreiberei schuldig und ist von der Bezirksverwaltungsbehörde mit einer Geldstrafe bis zu 60 000 S zu bestrafen.
+macht sich der Winkelschreiberei schuldig und ist von der Bezirksverwaltungsbehörde mit einer Geldstrafe bis zu 4 360 € zu bestrafen.
 (2) Die Vertretung einer juristischen Person durch Angestellte einer anderen, mit ihr wirtschaftlich verbundenen juristischen Person gilt nicht als Winkelschreiberei. Den juristischen Personen sind andere Rechtsträger mit Ausnahme natürlicher Personen gleichgestellt.
 (3) Die besonderen Vorschriften über die Behandlung der Winkelschreiber bei den ordentlichen Gerichten bleiben unberührt.
 
 ## § 72
-<!-- {"label":"§ 72","id":"NOR12041124","since":"1999-07-23","amended_by":"BGBl. I Nr. 111/1999"} -->
+<!-- {"label":"§ 72","id":"NOR40024996","since":"2002-01-01"} -->
 
 XI. ABSCHNITT
 Besondere Gebühren
-§ 72. (1) Durch Verordnung können Druckkostenbeiträge sowie besondere Gebühren für amtliche Ausfertigungen, Veröffentlichungen, Bestätigungen und Beglaubigungen sowie für Registerauszüge festgesetzt werden. Bei der Festsetzung des einzelnen Gebührensatzes, der 1 200 S nicht übersteigen darf, ist der für die amtliche Tätigkeit erforderliche Arbeits- und Sachaufwand zu berücksichtigen. Soweit die Höhe der Gebühren von der Zahl der Seiten oder Blätter abhängt, ist § 166 Abs. 10 des Patentgesetzes 1970, BGBl. Nr. 259, in der jeweils geltenden Fassung sinngemäß anzuwenden.
+§ 72. (1) Durch Verordnung können Druckkostenbeiträge sowie besondere Gebühren für amtliche Ausfertigungen, Veröffentlichungen, Bestätigungen und Beglaubigungen sowie für Registerauszüge festgesetzt werden. Bei der Festsetzung des einzelnen Gebührensatzes, der 87 € nicht übersteigen darf, ist der für die amtliche Tätigkeit erforderliche Arbeits- und Sachaufwand zu berücksichtigen. Soweit die Höhe der Gebühren von der Zahl der Seiten oder Blätter abhängt, ist § 166 Abs. 10 des Patentgesetzes 1970, BGBl. Nr. 259, in der jeweils geltenden Fassung sinngemäß anzuwenden.
 (2) Anträge auf amtliche Veröffentlichungen und Anträge, deren Bewilligung eine amtliche Veröffentlichung auf Grund einer das Markenrecht regelnden Vorschrift zur Folge hat, sind zurückzuweisen, wenn die hierauf entfallenden Gebühren oder Druckkostenbeiträge nicht gezahlt werden.
 
 ## § 73
