@@ -13,7 +13,7 @@ language_status: "official"
 # ÖIAG-Gesetz 2000
 
 ## Art. 1 § 1
-<!-- {"label":"Art. 1 § 1","id":"NOR40007558","since":"2000-05-17"} -->
+<!-- {"label":"Art. 1 § 1","id":"NOR40043754","since":"2003-08-21","amended_by":"BGBl. I Nr. 71/2003"} -->
 
 Artikel I
 Organisation/Satzung/Aufgaben der ÖIAG
@@ -22,7 +22,7 @@ Firma, Gegenstand, Grundkapital
 (2) Wesentliche Aufgaben der Gesellschaft sind
 - a) die Abgabe von Anteilen (Privatisierungsmanagement),
 - b) das Halten, die Verwaltung und die Ausübung von Anteilsrechten (Beteiligungsmanagement) an Unternehmen, an denen die ÖIAG beteiligt ist oder die ihr künftig durch Bundesgesetz oder Rechtsgeschäft übertragen werden (Beteiligungsgesellschaften), sowie
-- c) der Erwerb von Anteilsrechten gemäß § 9 Abs. 2 und 3.
+- c) der Erwerb von Anteilsrechten gemäß § 9 Abs. 3 und 4.
 Die genannten Aufgaben sind jedenfalls in die Satzung der Gesellschaft aufzunehmen.
 (3) Das Grundkapital beträgt 363 365 000 Euro und ist geteilt in 5 000 Stück Stückaktien.
 
@@ -64,12 +64,13 @@ Die genannten Aufgaben sind jedenfalls in die Satzung der Gesellschaft aufzunehm
 § 6. Mit Ablauf jener Hauptversammlung, die nach Inkrafttreten dieses Gesetzes stattfindet, scheiden alle bisherigen Mitglieder des Aufsichtsrates aus ihrer Funktion. In dieser Hauptversammlung ist der gesamte Aufsichtsrat neu zu wählen. Die Aufsichtsratsmitglieder im Sinne des § 4 sind über Vorschlag der Bundesregierung zu wählen. Bei der Wahl ist ausdrücklich festzuhalten, welche Mitglieder auf die Gruppe nach § 4 entfallen und welche Mitglieder auf Vorschlag der Bundesarbeitskammer gemäß § 5 gewählt werden. Bei den Aufsichtsratsmitgliedern, die erstmals als Mitglieder nach § 4 gewählt werden, ist bei der Wahl die Reihenfolge ihres Ausscheidens festzulegen.
 
 ## Art. 1 § 7
-<!-- {"label":"Art. 1 § 7","id":"NOR40007564","since":"2000-05-17"} -->
+<!-- {"label":"Art. 1 § 7","id":"NOR40043755","since":"2003-08-21","amended_by":"BGBl. I Nr. 71/2003"} -->
 
-Privatisierungsmanagement
+**Privatisierungsmanagement**
 § 7. (1) In Erfüllung des jeweils für eine Legislaturperiode von der Bundesregierung beschlossenen Privatisierungsauftrages ist die ÖIAG mit der gänzlichen oder teilweisen Privatisierung jener Unternehmen betraut, deren Anteile ihr übertragen sind oder ihr künftig durch Bundesgesetz oder Rechtsgeschäft zur Privatisierung übertragen werden.
 (2) Die ÖIAG kann durch Bundesgesetz oder Rechtsgeschäft mit der Beratung und Durchführung der Privatisierung sonstiger im öffentlichen Eigentum stehender Unternehmen und Anteile betraut werden. Die ÖIAG kann in diesem Fall gemäß § 8 Abs. 1 bis 3 vorgehen.
 (3) Die ÖIAG entscheidet nach dem pflichtgemäßen Ermessen ihrer Organe, wann und in welchem Umfang Privatisierungen erfolgen. Dabei sind die Interessen der jeweiligen Beteiligungsgesellschaft, der ÖIAG sowie die Interessen des Bundes insbesondere im Hinblick auf die Bedienung der Schulden der ÖIAG angemessen zu berücksichtigen.
+(4) Die Privatisierungen sollen zu einer möglichst hohen Wertsteigerung der Unternehmen führen und dadurch auch langfristig sichere Arbeitsplätze in Österreich schaffen bzw. erhalten, möglichst hohe Erlöse für den Eigentümer erbringen, die Entscheidungszentralen und die Forschungs- und Entwicklungskapazitäten der zu privatisierenden Unternehmen wenn möglich in Österreich halten und den österreichischen Kapitalmarkt berücksichtigen.
 
 ## Art. 1 § 8
 <!-- {"label":"Art. 1 § 8","id":"NOR40007565","since":"2000-05-17"} -->
@@ -82,16 +83,17 @@ Privatisierungsmanagement
 (5) Der Vorstand der ÖIAG hat der Hauptversammlung anlässlich der Vorlage des Jahresabschlusses über den Fortgang der Umsetzung des Privatisierungsprogrammes zu berichten. Der Bundesminister für Finanzen berichtet in der Folge der Bundesregierung.
 
 ## Art. 1 § 9
-<!-- {"label":"Art. 1 § 9","id":"NOR40007566","since":"2000-05-17"} -->
+<!-- {"label":"Art. 1 § 9","id":"NOR40043756","since":"2003-08-21","amended_by":"BGBl. I Nr. 71/2003"} -->
 
-Beteiligungsmanagement
-§ 9. (1) Im Rahmen des Beteiligungsmanagements hat die ÖIAG an ihren Beteiligungsgesellschaften jenen Einfluss aufrechtzuerhalten, der es ihr ermöglicht, entweder
+**Beteiligungsmanagement**
+§ 9. (1) Im Rahmen des Beteiligungsmanagements hat die ÖIAG unter Berücksichtigung der öffentlichen Interessen an der Sicherung Österreichs als Wirtschafts- und Forschungsstandort sowie an der Sicherung und Schaffung von Arbeitsplätzen auf eine Werterhaltung und Wertsteigerung der Beteiligungsgesellschaften Bedacht zu nehmen.
+(2) Im Rahmen des Beteiligungsmanagements hat die ÖIAG an ihren Beteiligungsgesellschaften jenen Einfluss aufrechtzuerhalten, der es ihr ermöglicht, entweder
 - a) auf Grund des Haltens einer Beteiligung von 25% und einer Aktie am stimmberechtigten Grundkapital, oder
 - b) auf Grund von Rechten oder Verträgen mit Dritten
 Hauptversammlungsbeschlüsse, die nach dem Aktiengesetz mindestens einer Dreiviertelmehrheit bedürfen, mitzubestimmen. Dabei ist auf das nach der Satzung höchstmögliche stimmberechtigte Grundkapital abzustellen, so dass Höchststimmrechte außer Ansatz bleiben.
-(2) Die ÖIAG ist berechtigt, zur Aufrechterhaltung ihres Einflusses und, soweit dies zur Einhaltung bestehender Verträge erforderlich ist, an Kapitalerhöhungen teilzunehmen.
-(3) Der Erwerb von Anteilen an Beteiligungsgesellschaften ist insoweit zulässig, als dies auf Grund bestehender Verträge, zur Sicherstellung eines Mindestanteils gemäß § 9 Abs. 1 lit. a oder im Rahmen von Umstrukturierungen geboten ist; der Erwerb von Anteilen an Beteiligungsgesellschaften, an denen die ÖIAG vor diesem Erwerb bereits mindestens 25% und eine Aktie hält, ist lediglich vorübergehend zulässig.
-(4) Die ÖIAG ist weiters berechtigt, alle Maßnahmen zu ergreifen, die die Beteiligungsgesellschaften und deren Geschäftsbetrieb fördern. Zu diesem Zweck kann die ÖIAG geeignete Kooperationspartner am Grundkapital der Beteiligungsgesellschaft durch Abgabe von Anteilen oder über Kapitalerhöhungen beteiligen.
+(3) Die ÖIAG ist berechtigt, zur Aufrechterhaltung ihres Einflusses und, soweit dies zur Einhaltung bestehender Verträge erforderlich ist, an Kapitalerhöhungen teilzunehmen.
+(4) Der Erwerb von Anteilen an Beteiligungsgesellschaften ist insoweit zulässig, als dies auf Grund bestehender Verträge, zur Sicherstellung eines Mindestanteils gemäß § 9 Abs. 2 lit. a), im Rahmen von Umstrukturierungen oder im Rahmen des Portfoliomanagements geboten ist; der Erwerb von Anteilen an Beteiligungsgesellschaften, an denen die ÖIAG vor diesem Erwerb bereits mindestens 25% und eine Aktie hält, ist lediglich vorübergehend zulässig.
+(5) Die ÖIAG ist weiters berechtigt, alle Maßnahmen zu ergreifen, die die Beteiligungsgesellschaften und deren Geschäftsbetrieb fördern. Zu diesem Zweck kann die ÖIAG geeignete Kooperationspartner am Grundkapital der Beteiligungsgesellschaft durch Abgabe von Anteilen oder über Kapitalerhöhungen beteiligen.
 
 ## Art. 1 § 10
 <!-- {"label":"Art. 1 § 10","id":"NOR40007567","since":"2000-05-17"} -->
@@ -139,15 +141,14 @@ Verschmelzungsstichtag ist der 31. Dezember 1999. Der Verschmelzung sind die Jah
 (3) Die Gewinne aus Privatisierungen im Sinne von § 13 Abs. 1 und 2 errechnen sich wie folgt: Vom jeweiligen Veräußerungserlös abzüglich dem jeweiligen Buchwert gemäß letztem Jahresabschluss sind alle mit der Vorbereitung und der Durchführung der Veräußerung verbundenen Aufwendungen sowie die allfälligen Steuern, Abgaben und Vorausleistungen der ÖIAG abzuziehen.
 
 ## Art. 3 § 14
-<!-- {"label":"Art. 3 § 14","id":"NOR40007571","since":"2000-05-17"} -->
+<!-- {"label":"Art. 3 § 14","id":"NOR40043757","since":"2003-08-21","amended_by":"BGBl. I Nr. 71/2003"} -->
 
 § 14. (1) Die zum Zeitpunkt des Inkrafttretens dieses Bundesgesetzes bestehenden Haftungen des Bundes für Verbindlichkeiten der ÖIAG bleiben aufrecht.
 (2) Der Bund ist verpflichtet, der ÖIAG die Ausgaben für Zinsen und Tilgungen von Anleihen, Darlehen und Krediten, die die ÖIAG mit Bundeshaftung aufgenommen hat und für die eine Refundierungsverpflichtung des Bundes besteht, so rechtzeitig zu ersetzen, dass die ÖIAG ihre diesbezüglichen Verpflichtungen termingerecht erfüllen kann. Dies gilt auch für Anleihen, Darlehen und Kredite, welche die ÖIAG im Wege der Umschuldung oder zum Zweck der Umschuldung mit Haftung des Bundes aufgenommen hat, sowie für Darlehen, welche die ÖIAG zum Zweck von Umschuldungen beim Bund, vertreten durch die Österreichische Bundesfinanzierungsagentur, aufgenommen hat oder aufnehmen wird und für die gleichfalls noch eine Refundierungsverpflichtung des Bundes vorliegt. Die Verbindlichkeiten der ÖIAG, für die der Bundesminister für Finanzen zu Refundierungen verpflichtet ist, und die entsprechenden Refundierungsbeträge sind im Jahresabschluss der ÖIAG als Verbindlichkeit bzw. Vermögensgegenstände gesondert auszuweisen.
-(3) Die jeweiligen Zinsenzahlungen für ein Jahr sind aus dem Bilanzgewinn des Jahresabschlusses des Vorjahres zu bedecken. Die Refundierungsverpflichtung des Bundes für Zinsen eines jeden Jahres verringert sich daher maximal um den im Jahresabschluss des jeweiligen Vorjahres ausgewiesenen und zur Deckung der Zinsenzahlungen herangezogenen Bilanzgewinn, der insoweit von der Gewinnverteilung ausgeschlossen ist. Bei der Aufstellung des Jahresabschlusses ist sicherzustellen, dass zumindest die im ersten Satz genannten Zinsenzahlungen des Folgejahres aus dem Bilanzgewinn bedeckt werden können. Die Vermögens- und Finanzlage der ÖIAG darf dadurch nicht nachhaltig beeinträchtigt werden; insbesondere bedarf es keiner Auflösung nicht gebundener Kapitalrücklagen.
-(4) Umschuldungsmaßnahmen für Tilgungsausgaben sind über Veranlassung des Bundesministers für Finanzen von der ÖIAG durchzuführen.
-(5) Die Refundierungsverpflichtung des Bundes gemäß § 14 Abs. 2 erlischt in dem Ausmaß, in dem ihr nach Maßgabe des Zufließens von Privatisierungsgewinnen bei der ÖIAG entstandene Genussrechtsansprüche gemäß § 13 Abs. 2 aufrechenbar gegenüberstehen (§ 1438 ABGB).
-(6) Die Refundierungsverpflichtung des Bundes gemäß § 14 Abs. 2 erlischt auch und insoweit, als nach vollständiger Tilgung jener Verbindlichkeiten, die durch die Verschmelzung gemäß Artikel II auf die ÖIAG übergehen, liquide Mittel der ÖIAG zur Verfügung stehen, die aus Privatisierungserlösen stammen und zur Tilgung von Verbindlichkeiten, für die der Bund zur Refundierung von Zinsen und Tilgungen verpflichtet ist, verwendet werden können. In diesem Fall sind in Höhe der erlöschenden Refundierungsansprüche auch gebundene Kapitalrücklagen aufzulösen. Falls nach den genannten Maßnahmen weitere liquide Mittel, die aus Privatisierungserlösen stammen, der ÖIAG zur Verfügung stehen, sind sie für die Tilgung des nachrangigen Gesellschafterdarlehens gemäß § 13 Abs. 1 zu verwenden.
-(7) Nach Tilgung des nachrangigen Gesellschafterdarlehens gemäß § 13 Abs. 1 und Tilgung der Refundierungsansprüche gemäß § 14 Abs. 2 sowie der Tilgung jener Verbindlichkeiten, die durch die Verschmelzung gemäß Artikel II auf die ÖIAG übergehen, sind Privatisierungserlöse im rechtlich zulässigen Höchstausmaß im Jahresabschluss der ÖIAG als Gewinn darzustellen. Dabei sind bis zur Höhe von mindestens 50% der Buchwerte der veräusserten Beteiligungen gebundene Kapitalrücklagen aufzulösen.
+(3) Umschuldungsmaßnahmen für Tilgungsausgaben sind über Veranlassung des Bundesministers für Finanzen von der ÖIAG durchzuführen.
+(4) Die Refundierungsverpflichtung des Bundes gemäß § 14 Abs. 2 erlischt in dem Ausmaß, in dem ihr nach Maßgabe des Zufließens von Privatisierungsgewinnen bei der ÖIAG entstandene Genussrechtsansprüche gemäß § 13 Abs. 2 aufrechenbar gegenüberstehen (§ 1438 ABGB).
+(5) Die Refundierungsverpflichtung des Bundes gemäß § 14 Abs. 2 erlischt auch und insoweit, als nach vollständiger Tilgung jener Verbindlichkeiten, die durch die Verschmelzung gemäß Artikel II auf die ÖIAG übergehen, liquide Mittel der ÖIAG zur Verfügung stehen, die aus Privatisierungserlösen stammen und zur Tilgung von Verbindlichkeiten, für die der Bund zur Refundierung von Zinsen und Tilgungen verpflichtet ist, verwendet werden können. In diesem Fall sind in Höhe der erlöschenden Refundierungsansprüche auch gebundene Kapitalrücklagen aufzulösen. Falls nach den genannten Maßnahmen weitere liquide Mittel, die aus Privatisierungserlösen stammen, der ÖIAG zur Verfügung stehen, sind sie für die Tilgung des nachrangigen Gesellschafterdarlehens gemäß § 13 Abs. 1 zu verwenden.
+(6) Bei Aufstellung des Jahresabschlusses darf der Jahresüberschuss nicht in freie Gewinnrücklagen eingestellt werden. In den Vorschlag für die Gewinnverteilung hat der Vorstand eine Vorschaurechnung aufzunehmen, in welchem Ausmaß Privatisierungserlöse für das laufende und das folgende Geschäftsjahr für Zinsenzahlungen gemäß Abs. 2 auf Grundlage einer vorsichtigen Finanzplanung benötigt werden. Der Bilanzgewinn unterliegt den allgemeinen aktienrechtlichen Bestimmungen über die Gewinnverteilung. Der Vorstand kann bei Aufstellung des Jahresabschlusses gebundene Kapitalrücklagen auflösen, wenn die Vermögens- und Finanzlage der ÖIAG durch die Gewinnverteilung nicht nachhaltig beeinträchtigt wird. Nach Tilgung des nachrangigen Gesellschafterdarlehens gemäß § 13 Abs. 1 und Tilgung der Refundierungsansprüche gemäß § 14 Abs. 2 sowie jener Verbindlichkeiten, die durch die Verschmelzung gemäß Art. II auf die ÖIAG übergehen, sind bei der Ermittlung des Bilanzgewinnes gebundene Kapitalrücklagen in der Höhe der Buchwerte der veräußerten Beteiligungen aufzulösen. Die Bestimmungen dieses Absatzes sind erstmals auf den Jahresabschluss über das Geschäftsjahr 2002 anzuwenden.
 
 ## Art. 3 § 15
 <!-- {"label":"Art. 3 § 15","id":"NOR40007572","since":"2000-05-17"} -->
