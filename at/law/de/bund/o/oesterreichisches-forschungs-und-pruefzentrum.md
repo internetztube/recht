@@ -13,11 +13,11 @@ language_status: "official"
 # Österreichisches Forschungs- und Prüfzentrum Arsenal Gesellschaft mit beschränkter Haftung
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR12157330","since":"1997-01-01"} -->
+<!-- {"label":"§ 1","id":"NOR40026678","since":"2002-01-01","amended_by":"BGBl. I Nr. 32/2002"} -->
 
 **Errichtung**
 § 1. (1) Zur Wahrnehmung des bisher von der betriebsähnlichen Einrichtung des Bundes Bundesforschungs- und Prüfzentrum Arsenal wahrgenommenen Aufgaben wird eine Gesellschaft mit beschränkter Haftung errichtet. Diese Gesellschaft führt die Firma „Österreichisches Forschungs- und Prüfzentrum Arsenal Gesellschaft m. b. H.“ (im folgenden: die Gesellschaft) und steht zu 100% im Eigentum des Bundes. Die Gesellschaft entsteht unter Ausschluß des § 2 Abs. 1 GmbH-Gesetz mit Inkrafttreten dieses Bundesgesetzes. Im übrigen ist, soweit dieses Gesetz keine abweichenden Vorschriften enthält, das Gesetz über die Gesellschaften mit beschränkter Haftung, RGBl. Nr. 58/1906, anzuwenden.
-(2) Das Stammkapital der Gesellschaft beträgt Nominale 1 Million Schilling. Es ist durch den Vermögensübergang gemäß § 2 aufgebracht. Auf den Vermögensübergang sind gemäß § 6a Abs. 4 GmbH-Gesetz die aktienrechtlichen Vorschriften über die Gründung mit Sacheinlagen anzuwenden.
+(2) Das Stammkapital der Gesellschaft beträgt Nominale 72 672 Euro. Es ist durch den Vermögensübergang gemäß § 2 aufgebracht. Auf den Vermögensübergang sind gemäß § 6a Abs. 4 GmbH-Gesetz die aktienrechtlichen Vorschriften über die Gründung mit Sacheinlagen anzuwenden.
 (3) Der Sitz der Gesellschaft ist Wien. Das Geschäftsjahr ist das Kalenderjahr. Die Ausübung der Gesellschafterrechte für den Bund obliegt dem Bundesminister für Wissenschaft, Verkehr und Kunst.
 
 ## § 2

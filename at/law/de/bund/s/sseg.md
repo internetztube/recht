@@ -180,10 +180,10 @@ auszustellen.
 (5) Hat die Behörde wegen der Kontrolle von Klassifikationsgesellschaften Amtshandlungen im Ausland durchzuführen, sind deren Kosten, einschließlich der Reise- und Aufenthaltskosten, der Behörde von der Klassifikationsgesellschaft zu ersetzen.
 
 ## § 16
-<!-- {"label":"§ 16","id":"NOR12157041","since":"1996-08-01"} -->
+<!-- {"label":"§ 16","id":"NOR40026676","since":"2002-01-01","amended_by":"BGBl. I Nr. 32/2002"} -->
 
-Strafbestimmungen
-§ 16. (1) Sofern die Tat nicht den Tatbestand einer in die Zuständigkeit der Gerichte fallenden strafbaren Handlung bildet, begeht, auch wenn die Tat im Ausland begangen wird, eine Verwaltungsübertretung und ist mit Geldstrafe bis zu 100 000 S zu bestrafen, wer
+**Strafbestimmungen**
+§ 16. (1) Sofern die Tat nicht den Tatbestand einer in die Zuständigkeit der Gerichte fallenden strafbaren Handlung bildet, begeht, auch wenn die Tat im Ausland begangen wird, eine Verwaltungsübertretung und ist mit Geldstrafe bis zu 7 267 Euro zu bestrafen, wer
 - 1. als Reeder eines österreichischen Seeschiffes der Verpflichtung nicht nachkommt, das Seeschiff in einem solchen Zustand zu erhalten, daß es den Bestimmungen des SOLAS-, MARPOL- oder LOAD LINE-Übereinkommens sowie der auf Grund der §§ 6 und 7 erlassenen Verordnungen und Bewilligungen entspricht (§ 12 Abs. 1);
 - 2. als Reeder eines österreichischen Seeschiffes dieses ohne die nach dem SOLAS-, MARPOL- und LOAD LINE-Übereinkommen erforderlichen Zeugnisse zur Seeschiffahrt verwendet (§ 12 Abs. 2);
 - 3. als Reeder eines österreichischen Seeschiffes nicht dafür Sorge trägt, daß die nach dem LOAD LINE-Übereinkommen vorgesehenen Freibordzeichen und Lademarken dauerhaft und deutlich sichtbar am Seeschiff angebracht werden (§ 12 Abs. 3);
