@@ -822,6 +822,18 @@ in allen diesen Fällen jedoch mindestens mit dem 1,1667fachen dieser Rente;
 (2) Rechtsmittel gegen Bescheide nach Abs. 1 haben keine aufschiebende Wirkung.
 (3) Zur Hereinbringung der nach Abs. 1 zu erstattenden Beträge kann mangels anderweitiger ausreichender Deckung auf rückständige Rentenbeträge und auf solche für die Zeit des vollständigen Unterhalts in einer Anstalt bis zu ihrer vollen Höhe, auf andere Rentenbeträge bis zu ihrer halben Höhe gegriffen werden. Kinderzuschüsse und Waisenrenten dürfen nicht herangezogen werden.
 
+## Art. 2
+<!-- {"label":"Art. 2","id":"NOR12160977","since":"1959-01-01","amended_by":"BGBl. Nr. 293/1958"} -->
+
+**Artikel II.**
+**(Anm.: aus BGBl. Nr. 266/1956, zu BGBl. Nr. 189/1955)**
+(1) Dieses Bundesgesetz tritt, soweit im folgenden nichts anderes bestimmt wird, am 1. Jänner 1957 in Kraft.
+(2) Es treten in Kraft
+- a) rückwirkend mit dem 1. Jänner 1956 die Bestimmung des Art. I Z. 8;
+(Anm.: lit. b aufgehoben durch BGBl. Nr. 293/1958)
+(3) Ergibt sich aus der Anwendung des Art. I Z. 6 und des § 292a Abs. 3 in Art. I Z. 7 ein geringerer Richtsatz oder eine geringere Richtsatzsumme als bisher, so sind die bisherigen Bestimmungen über die Richtsätze solange weiter anzuwenden, als nicht bei der Anwendung der neuen Bestimmungen diese Beträge überschritten werden.
+(4) Ergibt sich aus der Anwendung der Bestimmungen des Art. I Z. 15 bis 17 ein geringerer Anspruch als vor der Bemessung der Rente auf Grund der Bestimmungen des Art. I Z. 15 bis 17, so verbleibt dem Berechtigten der bisherige Rentenanspruch in unveränderter Höhe.
+
 ## Art. 3
 <!-- {"label":"Art. 3","id":"NOR12160980","since":"1958-01-01"} -->
 
