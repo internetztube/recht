@@ -103,12 +103,11 @@ und
 (3) Parkraumbewirtschaftung im Sinne des Abs. 1 liegt vor, wenn das Abstellen von Kraftfahrzeugen auf öffentlichen Verkehrsflächen für einen bestimmten Zeitraum gebührenpflichtig ist.
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR40025091","since":"2001-12-01"} -->
+<!-- {"label":"§ 5","id":"NOR40048165","since":"2003-12-24","amended_by":"BGBl. II Nr. 582/2003"} -->
 
-**Zinsenersparnisse bei zinsverbilligten oder unverzinslichen**
-**Arbeitgeberdarlehen (Gehaltsvorschüssen)**
-§ 5. (1) Die Zinsenersparnis bei unverzinslichen Gehaltsvorschüssen und Arbeitgeberdarlehen ist mit 4,5% anzusetzen.
-(2) Die Höhe der Raten und die Rückzahlungsdauer haben keinen Einfluss auf das Ausmaß des Sachbezuges. Die Zinsenersparnis ist mit 4,5% des aushaftenden Kapitals (abzüglich allfälliger vom Arbeitgeber verrechneter Zinsen) zu berechnen. Die Zinsenersparnis ist ein sonstiger Bezug im Sinne des § 67 Abs. 1 und 2 des Einkommensteuergesetzes 1988. Für Zinsenersparnisse aus Gehaltsvorschüssen und Arbeitgeberdarlehen bis zu insgesamt 7 300 Euro ist kein Sachbezug anzusetzen. Übersteigen Gehaltsvorschüsse und Arbeitgeberdarlehen den Betrag von 7 300 Euro, ist ein Sachbezug nur vom übersteigenden Betrag zu ermitteln.
+**Zinsenersparnisse bei zinsverbilligten oder unverzinslichen Arbeitgeberdarlehen (Gehaltsvorschüssen)**
+§ 5. (1) Die Zinsenersparnis bei unverzinslichen Gehaltsvorschüssen und Arbeitgeberdarlehen ist mit 3,5% anzusetzen.
+(2) Die Höhe der Raten und die Rückzahlungsdauer haben keinen Einfluss auf das Ausmaß des Sachbezuges. Die Zinsenersparnis ist mit 3,5% des aushaftenden Kapitals (abzüglich allfälliger vom Arbeitgeber verrechneter Zinsen) zu berechnen. Die Zinsenersparnis ist ein sonstiger Bezug im Sinne des § 67 Abs. 1 und 2 des Einkommensteuergesetzes 1988. Für Zinsenersparnisse aus Gehaltsvorschüssen und Arbeitgeberdarlehen bis zu insgesamt 7 300 Euro ist kein Sachbezug anzusetzen. Übersteigen Gehaltsvorschüsse und Arbeitgeberdarlehen den Betrag von 7 300 Euro, ist ein Sachbezug nur vom übersteigenden Betrag zu ermitteln.
 
 ## § 6
 <!-- {"label":"§ 6","id":"NOR40025092","since":"2001-12-01"} -->
@@ -156,6 +155,6 @@ Unentgeltlich oder verbilligt bereitgestellte landwirtschaftliche Maschinen und 
 § 7. Der Wert von an Mitarbeiter kostenlos oder verbilligt abgegebenen Optionen, die Wirtschaftsgüter darstellen, zum Erwerb von Beteiligungen (zB Aktien) ist mit dem gemeinen Wert der Option anzusetzen. Bei Optionen, die an einer Börse notieren, entspricht der gemeine Wert dem Börsenkurs am Tag des Überganges der Verfügungsmacht (der Einräumung der Option). Notiert die Option nicht an der Börse, ist der Wert der Option unter Berücksichtigung des inneren Wertes und des Zeitwertes zu ermitteln. Der innere Wert der Option ergibt sich aus der Differenz des gemeinen Wertes der Beteiligung (bei börsenotierten Wertpapieren der Börsenkurs) zum Zeitpunkt der Einräumung der Option und des (niedrigeren) Ausübungspreises. Bei einem über dem Tageskurs liegenden Ausübungspreis ergibt sich ein negativer innerer Wert. Der Zeitwert der Option ist in Höhe eines Prozentsatzes pro Kalendermonat der Laufzeit der Option vom gemeinen Wert der Beteiligung (bei börsenotierten Wertpapieren der Börsenkurs) zum Zeitpunkt der Einräumung der Option anzusetzen. Dieser Prozentsatz berücksichtigt den nicht erforderlichen Kapitaleinsatz für das Halten der Beteiligung sowie den Ausschluss eines Kursrisikos unter Abzug einer allfälligen Dividendenzahlung während der Laufzeit der Option. Für die ersten zwölf Monate der Laufzeit beträgt der Prozentsatz 1,4% pro Kalendermonat, für die restliche Laufzeit 1% pro Kalendermonat. Der gemeine Wert ergibt sich aus der Summe des inneren Wertes und des Zeitwertes, wobei durch einen negativen inneren Wert der Zeitwert maximal auf ein Drittel reduziert werden kann.
 
 ## § 8
-<!-- {"label":"§ 8","id":"NOR40025094","since":"2001-12-01"} -->
+<!-- {"label":"§ 8","id":"NOR40048166","since":"2003-12-24","amended_by":"BGBl. II Nr. 582/2003"} -->
 
-§ 8. Die Verordnung ist erstmals für Lohnzahlungszeiträume anzuwenden, die nach dem 31. Dezember 2001 enden.
+§ 8. Die Verordnung ist erstmals für Lohnzahlungszeiträume anzuwenden, die nach dem 31. Dezember 2001 enden. § 5 Abs. 1 und 2 in der Fassung der Verordnung BGBl. II Nr. 582/2003 ist erstmals für Lohnzahlungszeiträume anzuwenden, die nach dem 31. Dezember 2003 enden.
