@@ -465,14 +465,14 @@ Zwecken in andere Mitgliedstaaten oder Drittländer
 (3) Auf Zwischenerzeugnisse sind vorbehaltlich des §42 die §§1 Abs.2 bis 5, 2 Abs.2 und 3 sowie die §§4 bis 39 sinngemäß anzuwenden.
 
 ## § 41
-<!-- {"label":"§ 41","id":"NOR12053320","since":"1995-01-01"} -->
+<!-- {"label":"§ 41","id":"NOR40007945","since":"2000-06-01","amended_by":"BGBl. I Nr. 29/2000"} -->
 
-**Steuersätze**
-§ 41. (1) Die Zwischenerzeugnissteuer beträgt 700 S je Hektoliter.
+Steuersätze
+§ 41. (1) Die Zwischenerzeugnissteuer beträgt 73 Euro je Hektoliter. Für Zwischenerzeugnisse, für welche die Steuerschuld nach dem 31. Mai 2000 und vor dem 1. Jänner 2002 entsteht, beträgt die Zwischenerzeugnissteuer 1 000 S je Hektoliter.
 (2) Abweichend von Abs. 1 beträgt die Steuer für Zwischenerzeugnisse
 - 1. in Flaschen mit Schaumweinstopfen, der durch eine besondere Haltevorrichtung befestigt ist, oder
-- 2. die bei +20 ºC einen auf gelöstes Kohlendioxid zurückzuführenden Überdruck von 3 bar oder mehr aufweisen,
-2 000 S je Hektoliter.
+- 2. die bei + 20 Grad C einen auf gelöstes Kohlendioxid zurückzuführenden Überdruck von 3 bar oder mehr aufweisen,
+145 Euro je Hektoliter. Für in Z 1 und 2 angeführte Zwischenerzeugnisse, für welche die Steuerschuld nach dem 31. Mai 2000 und vor dem 1. Jänner 2002 entsteht, beträgt die Zwischenerzeugnissteuer 2 000 S je Hektoliter.
 
 ## § 42
 <!-- {"label":"§ 42","id":"NOR12055342","since":"1996-09-01","amended_by":"BGBl. Nr. 427/1996"} -->
@@ -545,6 +545,11 @@ Verkehr mit Wein mit anderen Mitgliedstaaten
 <!-- {"label":"§ 48a","id":"NOR12055365","since":"1996-08-21","amended_by":"BGBl. Nr. 427/1996"} -->
 
 § 48a. § 2 Abs. 2, § 4 Abs. 1 und Abs. 2 Z 3 und Z 4, § 6 Abs. 3 bis 6, § 7 Abs. 1, 2 und 6, § 8 Abs. 2, § 9 Abs. 4, § 10 Abs. 2 Z 4, § 11 Abs. 1 Z 2 und Abs. 3, § 12, § 13 Abs. 1 vorletzter und letzter Satz und Abs. 3, § 14 Abs. 2, § 15 Abs. 1 erster Satz, Abs. 3 und 4, § 16 Abs. 2 bis 4, § 17 Abs. 2, § 18, § 19 Abs. 3, § 20 Abs. 3 bis 5, § 22 Abs. 1 und 2, § 25 Abs. 3, § 26 Abs. 1 bis 3 und 5 bis 9, § 27 einschließlich der Überschrift, § 29 Abs. 1 und 3, § 32 Abs. 1 und 2, § 33, § 34 Abs. 4, die Überschrift vor § 35, § 35 Abs. 2 Z 3 lit. b und Z 5 lit. a, § 36a, § 38 Abs. 1, § 42 Abs. 1, § 44 Abs. 6 zweiter Satz, § 45 Abs. 3 in der Fassung des Bundesgesetzes BGBl. Nr. 427/1996 treten am 1. September 1996 in Kraft. § 25 Abs. 4 tritt mit Ablauf des 31. August 1996 außer Kraft.
+
+## § 48b
+<!-- {"label":"§ 48b","id":"NOR40007946","since":"2000-06-01","amended_by":"BGBl. I Nr. 29/2000"} -->
+
+§ 48b. § 41 Abs. 1 erster Satz und Abs. 2 erster Satz in der Fassung des Bundesgesetzes BGBl. I Nr. 29/2000 sind auf Zwischenerzeugnisse anzuwenden, für welche die Steuerschuld nach dem 31. Dezember 2001 entsteht. § 41 Abs. 1 in der Fassung des Bundesgesetzes BGBl. Nr. 427/1996 ist weiterhin auf Zwischenerzeugnisse anzuwenden, für welche die Steuerschuld vor dem 1. Juni 2000 entsteht.
 
 ## § 49
 <!-- {"label":"§ 49","id":"NOR12053328","since":"1995-01-01"} -->
