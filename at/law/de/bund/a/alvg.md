@@ -280,7 +280,7 @@ Beginn des Bezuges
 (2) Waren jedoch die Voraussetzungen für den Anspruch auf Arbeitslosengeld bereits ab einem Samstag, Sonntag oder gesetzlichen Feiertag erfüllt und hat der Anspruch während dieses Samstages, Sonntages oder gesetzlichen Feiertages gemäß § 16 nicht geruht, so gebührt das Arbeitslosengeld rückwirkend ab dem betreffenden Samstag, Sonntag bzw. gesetzlichen Feiertag, sofern der Arbeitslose seinen Anspruch am darauffolgenden Werktag geltend gemacht hat.
 
 ## Art. 2 § 18
-<!-- {"label":"Art. 2 § 18","id":"NOR40018149","since":"2001-01-01","amended_by":"BGBl. I Nr. 47/2001"} -->
+<!-- {"label":"Art. 2 § 18","id":"NOR40018151","since":"2001-04-18","amended_by":"BGBl. I Nr. 47/2001"} -->
 
 Dauer des Bezuges
 § 18. (1) Das Arbeitslosengeld wird für 20 Wochen gewährt. Es wird für 30 Wochen gewährt, wenn in den letzten fünf Jahren vor Geltendmachung des Anspruches arbeitslosenversicherungspflichtige Beschäftigungen in der Dauer von 156 Wochen nachgewiesen werden.
@@ -367,7 +367,7 @@ Der Familienzuschlag gebührt nicht, wenn den zuschlagsberechtigten Personen zug
 (2) Das gleiche gilt für die Zeit eines laufenden Verfahrens auf Zuerkennung einer im Abs. 1 genannten Leistung. Wird ein derartiger Antrag rechtskräftig abgelehnt, ist eine allfällige gemäß § 23 Abs. 1 gewährte Leistung in Arbeitslosengeld bzw. Notstandshilfe umzuwandeln.
 
 ## Art. 2 § 23
-<!-- {"label":"Art. 2 § 23","id":"NOR40011487","since":"2001-01-01","amended_by":"BGBl. I Nr. 101/2000"} -->
+<!-- {"label":"Art. 2 § 23","id":"NOR40017945","since":"2001-04-18","amended_by":"BGBl. I Nr. 33/2001"} -->
 
 **Bevorschussung von Leistungen aus der Pensionsversicherung**
 § 23. (1) Arbeitslosen, die die Zuerkennung
@@ -421,12 +421,12 @@ Weiterbildungsgeld
 (8) Das Weiterbildungsgeld gilt als Ersatzleistung gemäß § 3 Abs. 1 Z 5 lit. a des Einkommensteuergesetzes 1988, BGBl. Nr. 400.
 
 ## Art. 2 § 26a
-<!-- {"label":"Art. 2 § 26a","id":"NOR40011488","since":"2000-10-01","amended_by":"BGBl. I Nr. 101/2000"} -->
+<!-- {"label":"Art. 2 § 26a","id":"NOR40017946","since":"2001-04-18","amended_by":"BGBl. I Nr. 33/2001"} -->
 
 § 26a. Personen, die das 45. Lebensjahr vollendet haben, gebührt ein Weiterbildungsgeld gemäß § 26 in der Höhe des Arbeitslosengeldes, mindestens jedoch in der Höhe des Karenzgeldes.
 
 ## Art. 2 § 27
-<!-- {"label":"Art. 2 § 27","id":"NOR40011822","since":"2000-10-01","amended_by":"BGBl. I Nr. 101/2000"} -->
+<!-- {"label":"Art. 2 § 27","id":"NOR40017947","since":"2001-04-18","amended_by":"BGBl. I Nr. 33/2001"} -->
 
 **Altersteilzeitgeld**
 § 27. (1) Ein Arbeitgeber, der ältere ArbeitnehmerInnen beschäftigt, die ihre Arbeitszeit verringern, und diesen einen Lohnausgleich gewährt, hat Anspruch auf Altersteilzeitgeld.
@@ -468,9 +468,9 @@ Voraussetzungen des Anspruches
 - 3. nach Beendigung (Unterbrechung) des Karenzgeldbezuges ein unverbrauchter Restanspruch von nicht mehr als 183 Tagen besteht.
 
 ## Art. 2 § 34
-<!-- {"label":"Art. 2 § 34","id":"NOR40011490","since":"2000-10-01","amended_by":"BGBl. I Nr. 101/2000"} -->
+<!-- {"label":"Art. 2 § 34","id":"NOR40017948","since":"2001-04-18","amended_by":"BGBl. I Nr. 33/2001"} -->
 
-Sicherung der Ersatzzeiten in der Pensionsversicherung
+**Sicherung der Ersatzzeiten in der Pensionsversicherung**
 § 34. (1) Wer wegen der Berücksichtigung des Einkommens des Ehepartners (des Lebensgefährten bzw. der Lebensgefährtin) mangels Notlage keinen Anspruch auf Notstandshilfe hat und als Arbeitsloser im Jahr 2000 dem Jahrgang 1940, im Jahr 2001 dem Jahrgang 1940 oder 1941 und im Jahr 2002 dem Jahrgang 1940, 1941 oder 1942 angehört und als Arbeitslose im Jahr 2000 dem Jahrgang 1945, im Jahr 2001 dem Jahrgang 1945 oder 1946 und im Jahr 2002 dem Jahrgang 1945, 1946 oder 1947 angehört, erwirbt für die Dauer der Erfüllung der übrigen Voraussetzungen für die Notstandshilfe eine Ersatzzeit und eine Anspruchsvoraussetzung für die vorzeitige Alterspension bei Arbeitslosigkeit in der Pensionsversicherung aus dem Titel einer Geldleistung aus der Arbeitslosenversicherung.
 (2) Zur Abgeltung der Wirkung als Ersatzzeit in der Pensionsversicherung ist für jede Arbeitslose bzw. für jeden Arbeitslosen im Wege des zuständigen Krankenversicherungsträgers für jeden Tag eines solchen Anspruches ein Beitrag in der Höhe von 22,8 vH des durchschnittlichen Tagsatzes der Notstandshilfe des Vorjahres zu überweisen.
 
@@ -864,7 +864,7 @@ Strafbestimmungen
 (2) Mit der Vollziehung des § 60 Abs. 2 lit. b ist der Bundesminister für Familie, Jugend und Konsumentenschutz betraut.
 
 ## Art. 7 § 79
-<!-- {"label":"Art. 7 § 79","id":"NOR40013507","since":"2000-12-30","amended_by":"BGBl. I Nr. 142/2000"} -->
+<!-- {"label":"Art. 7 § 79","id":"NOR40017979","since":"2001-04-18","amended_by":"BGBl. I Nr. 33/2001"} -->
 
 **Inkrafttreten**
 § 79. (1) § 14 Abs. 7, § 18 Abs. 8, § 31a Abs. 10 bis 12, § 40a erster Satz und § 60 Abs. 2 lit. b in der Fassung des Bundesgesetzes BGBl. Nr. 833/1992 treten mit 1. Jänner 1993 in Kraft.
@@ -920,17 +920,17 @@ Strafbestimmungen
 (53) § 6, § 21 Abs. 1 und 8, § 26 Abs. 5 bis 8, § 27, § 28, § 40 Abs. 1, § 44 Abs. 1 und § 50 Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 179/1999 treten mit 1. Jänner 2000 in Kraft.
 (54) § 16 Abs. 1 und 4, § 42 Abs. 1 und § 43a Abs. 1 Z 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 44/2000 treten mit 1. Jänner 2001 in Kraft.
 (55) § 18 Abs. 2 lit. c in der Fassung des Bundesgesetzes BGBl. I Nr. 44/2000 tritt mit 1. Juli 2000 in Kraft und gilt auch für Personen, die am 30. Juni 2000 im Bezug von Arbeitslosengeld gemäß § 18 Abs. 2 lit. b stehen oder deren Anspruch auf eine solche Leistung an diesem Tag gemäß § 16 Abs. 1 ruht.
-(56) § 23 Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 101/2000 tritt mit 1. Juli 2000 in Kraft; auf vor diesem Tag zuerkannte oder beantragte Vorschüsse ist § 23 in der Fassung des Bundesgesetzes BGBl. I Nr. 47/1997 weiterhin anzuwenden.
-(57) Die §§ 26a und 27 in der Fassung des Bundesgesetzes BGBl. I Nr. 101/2000 treten mit 1. Oktober 2000 in Kraft und gelten für Vereinbarungen, deren Laufzeit nach dem 30. September 2000 beginnt. Für die übrigen Fälle gelten die §§ 26 und 27 in der Fassung vor diesem Bundesgesetz.
-(58) Die §§ 16 Abs. 1, 18 Abs. 4, 34 und 36 Abs. 6 in der Fassung des Bundesgesetzes BGBl. I Nr. 101/2000 treten mit 1. Oktober 2000 in Kraft.
-(59) Die §§ 14 Abs. 4, 15 Abs. 1 und 5 sowie 21 in der Fassung des Bundesgesetzes BGBl. I Nr. 101/2000 treten mit 1. Oktober 2000 in Kraft und gelten für Neuansprüche ab 1. Oktober 2000, wobei Zeiten, für die ein Sicherungsbeitrag gemäß § 5d AMPFG in der Fassung des Bundesgesetzes BGBl. I Nr. 148/1998 entrichtet wurde, nur dann auf die Anwartschaft anzurechnen sind, wenn sie nicht bereits gemäß § 15 Abs. 5 in der Fassung des Bundesgesetzes BGBl. I Nr. 148/1998 zur Rahmenfristerstreckung herangezogen wurden.
-(60) § 23 Abs. 4 in der Fassung des Bundesgesetzes BGBl. I Nr. 101/2000 tritt mit 1. Jänner 2001 in Kraft; für Vorschüsse auf eine Leistung gemäß § 23 Abs. 1 Z 1 mit einem Pensionsstichtag vor dem 1. Jänner 2001 gilt jedoch weiterhin die bisherige Obergrenze, wenn diese höher als die neue Obergrenze ist.
+(56) § 23 Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 92/2000 tritt mit 1. Juli 2000 in Kraft; auf vor diesem Tag zuerkannte oder beantragte Vorschüsse ist § 23 in der Fassung des Bundesgesetzes BGBl. I Nr. 47/1997 weiterhin anzuwenden.
+(57) Die §§ 26a und 27 in der Fassung des Bundesgesetzes BGBl. I Nr. 92/2000 treten mit 1. Oktober 2000 in Kraft und gelten für Vereinbarungen, deren Laufzeit nach dem 30. September 2000 beginnt. Für die übrigen Fälle gelten die §§ 26 und 27 in der Fassung vor diesem Bundesgesetz.
+(58) Die §§ 16 Abs. 1, 18 Abs. 4, 34 und 36 Abs. 6 in der Fassung des Bundesgesetzes BGBl. I Nr. 92/2000 treten mit 1. Oktober 2000 in Kraft.
+(59) Die §§ 14 Abs. 4, 15 Abs. 1 und 5 sowie 21 in der Fassung des Bundesgesetzes BGBl. I Nr. 92/2000 treten mit 1. Oktober 2000 in Kraft und gelten für Neuansprüche ab 1. Oktober 2000, wobei Zeiten, für die ein Sicherungsbeitrag gemäß § 5d AMPFG in der Fassung des Bundesgesetzes BGBl. I Nr. 148/1998 entrichtet wurde, nur dann auf die Anwartschaft anzurechnen sind, wenn sie nicht bereits gemäß § 15 Abs. 5 in der Fassung des Bundesgesetzes BGBl. I Nr. 148/1998 zur Rahmenfristerstreckung herangezogen wurden.
+(60) § 23 Abs. 4 in der Fassung des Bundesgesetzes BGBl. I Nr. 92/2000 tritt mit 1. Jänner 2001 in Kraft; für Vorschüsse auf eine Leistung gemäß § 23 Abs. 1 Z 1 mit einem Pensionsstichtag vor dem 1. Jänner 2001 gilt jedoch weiterhin die bisherige Obergrenze, wenn diese höher als die neue Obergrenze ist.
 (61) Die §§ 15 Abs. 3 Z 4, 16 Abs. 5, 20 Abs. 4 und 5, 36 Abs. 1, 3 und 5 sowie 49 Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 142/2000 treten mit 1. Jänner 2001 in Kraft.
 (62) Die §§ 11, 12 Abs. 4, 14 Abs. 1 und 2, 19 Abs. 1 und 2, 20 Abs. 1, 21 und 26 in der Fassung des Bundesgesetzes BGBl. I Nr. 142/2000 treten mit 1. Jänner 2001 in Kraft und gelten für neue Ansprüche auf Arbeitslosengeld oder Weiterbildungsgeld und Zuerkennungen von Notstandshilfe, die nach Ablauf des 31. Dezember 2000 anfallen.
 (63) Die §§ 71, 72 und 73 in der Fassung des Bundesgesetzes BGBl. I Nr. 142/2000 treten mit 1. Jänner 2001 in Kraft und sind auf Sachverhalte anzuwenden, die sich nach Ablauf des 31. Dezember 2000 ereignen.
 
 ## Art. 7 § 80
-<!-- {"label":"Art. 7 § 80","id":"NOR40011825","since":"2000-09-08","amended_by":"BGBl. I Nr. 102/2000"} -->
+<!-- {"label":"Art. 7 § 80","id":"NOR40017949","since":"2001-04-18","amended_by":"BGBl. I Nr. 33/2001"} -->
 
 **Außerkrafttreten**
 § 80. (1) § 18 Abs. 2 lit. c und Abs. 4 sowie die Verordnung des Bundesministers für Arbeit, Gesundheit und Soziales, mit der Regionen festgelegt werden, in denen ältere Arbeitnehmer einen längeren Arbeitslosengeldbezug haben, BGBl. Nr. 635/1991, treten mit Ablauf des 31. Juli 1993 außer Kraft. Vor dem Außerkrafttreten dieser Bestimmung geltend gemachte Ansprüche (§ 46) werden nicht berührt. Eine Geltendmachung liegt auch vor, wenn der Anspruch ruht.
@@ -941,8 +941,8 @@ Strafbestimmungen
 (6) Abschnitt 2 (§§ 26 bis 32) und § 59 treten mit Ablauf des 30. Juni 1997 außer Kraft; sie sind jedoch für Ansprüche auf Grund von Geburten vor dem 1. Juli 1997 in der am 30. Juni 1997 geltenden Fassung mit Ausnahme des § 32 weiterhin anzuwenden. Soweit § 79 Abs. 39 Abweichendes bestimmt, gilt dieses.
 (7) § 34 in der Fassung des Bundesgesetzes BGBl. I Nr. 179/1999 tritt mit Ablauf des 31. Juli 1999 außer Kraft.
 (8) Die §§ 6, 27, 28, 40 Abs. 1, 44 Abs. 1 Z 3 und 50 Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 139/1997 treten mit Ablauf des 31. Dezember 1999 außer Kraft; sie sind jedoch auf laufende Fälle weiter anzuwenden. Für die Bemessung des Grundbetrages des Arbeitslosengeldes nach dem Bezug einer Solidaritätsprämie gilt § 21 Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 139/1997.
-(9) Die §§ 26a und 27 in der Fassung des Bundesgesetzes BGBl. I Nr. 101/2000 und § 28 in der Fassung des Bundesgesetzes BGBl. I Nr. 179/1999 treten mit Ablauf des 31. Dezember 2003 außer Kraft; sie sind jedoch auf laufende Fälle weiter anzuwenden.
-(10) Die §§ 15 Abs. 5 und 18 Abs. 4 in der Fassung des Bundesgesetzes BGBl. I Nr. 101/2000 treten mit Ablauf des 31. Dezember 2003 außer Kraft; sie sind jedoch auf laufende Fälle weiter anzuwenden.
+(9) Die §§ 26a und 27 in der Fassung des Bundesgesetzes BGBl. I Nr. 92/2000 und § 28 in der Fassung des Bundesgesetzes BGBl. I Nr. 179/1999 treten mit Ablauf des 31. Dezember 2003 außer Kraft; sie sind jedoch auf laufende Fälle weiter anzuwenden.
+(10) Die §§ 15 Abs. 5 und 18 Abs. 4 in der Fassung des Bundesgesetzes BGBl. I Nr. 92/2000 treten mit Ablauf des 31. Dezember 2003 außer Kraft; sie sind jedoch auf laufende Fälle weiter anzuwenden.
 
 ## Art. 7 § 81
 <!-- {"label":"Art. 7 § 81","id":"NOR40013508","since":"2000-12-30","amended_by":"BGBl. I Nr. 142/2000"} -->
