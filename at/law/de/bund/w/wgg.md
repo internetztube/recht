@@ -83,7 +83,7 @@ so gelten – frühestens mit Wirkung ab 1. Jänner 1994 – die Bestimmungen di
 (3) Die Übertragung von Geschäftsanteilen an einer Gesellschaft mit beschränkter Haftung oder die Übertragung von Aktien muß an die Zustimmung des Aufsichtsrates gebunden sein.
 
 ## Art. 1 § 7
-<!-- {"label":"Art. 1 § 7","id":"NOR40013776","since":"2001-01-01","amended_by":"BGBl. I Nr. 142/2000"} -->
+<!-- {"label":"Art. 1 § 7","id":"NOR40026529","since":"2001-12-29","amended_by":"BGBl. I Nr. 162/2001"} -->
 
 **Geschäftskreis**
 § 7. (1) Die Bauvereinigung hat sich nach ihrem Genossenschaftsvertrag (Gesellschaftsvertrag, Satzung) und tatsächlich mit der Errichtung und Verwaltung von Wohnungen mit einer Nutzfläche von höchstens 150 m2 mit normaler Ausstattung, von Eigenheimen mit höchstens zwei Wohnungen dieser Art und von Heimen sowie mit Sanierungen größeren Umfanges im Inland zu befassen und ihr Eigenkapital vornehmlich für diese Zwecke einzusetzen. Diesfalls wird die Bauvereinigung im eigenen Namen und auf eigene Rechnung tätig. Mit der Errichtung und Verwaltung zusammenhängende Geschäfte und Tätigkeiten können auch für andere gemeinnützige Bauvereinigungen vorgenommen werden. Die Verwaltung schließt alle Maßnahmen der Gebäudebewirtschaftung, insbesondere die Instandhaltung und Instandsetzung samt der Errichtung von Hauswerkstätten zur Durchführung kleinerer Instandhaltungs- und Instandsetzungsarbeiten im Umfang des nötigen Bedarfs sowie die Verbesserung mit ein.
@@ -102,7 +102,9 @@ so gelten – frühestens mit Wirkung ab 1. Jänner 1994 – die Bestimmungen di
 - 8. den Erwerb von Baustoffen und Ausstattungsgegenständen, die zur Errichtung von Baulichkeiten gemäß Abs. 1 und den Z. 1 und 2 dieses Absatzes oder zur Instandhaltung, Instandsetzung und Verbesserung von verwalteten Baulichkeiten bestimmt sind;
 - 9. die Beteiligung an gemeinnützigen Bauvereinigungen sowie die Mitgliedschaft bei nicht auf Gewinn ausgerichteten Vereinen, deren Tätigkeit die Förderung des Wohnungs- und Siedlungswesens zum Ziel hat.
 - 10. die Beteiligung an Kreditinstituten in der Rechtsform der Genossenschaft mit beschränkter Haftung, soweit sie im gegebenen Falle zur Kreditbeschaffung für die Bauvereinigung erforderlich ist, sowie die Beteiligung an Bausparkassen und den Abschluß von Bausparverträgen als Bausparer;
-- 11. die Einrichtung von Stellen, die sich unentgeltlich mit der Auskunftserteilung über Bauvorhaben und über bestehende Bauten gemeinnütziger Bauvereinigungen und mit der Information von Wohnungsuchenden und Wohnungsinhabern (Mitgliedern) über rechtliche, technische und finanzielle Belange befassen.
+- 11. die Einrichtung von Stellen, die sich unentgeltlich mit der Auskunftserteilung über Bauvorhaben und über bestehende Bauten gemeinnütziger Bauvereinigungen und mit der Information von Wohnungsuchenden und Wohnungsinhabern (Mitgliedern) über rechtliche, technische und finanzielle Belange befassen;
+(Anm.: Z 12 tritt mit 1.1.2002 in Kraft)
+- 13. die Zurverfügungstellung von Wohnraum im Sinne des § 1 Abs. 2 lit. 1a MRG.
 (4) Andere im Rahmen ordnungsmäßiger Wirtschaftsführung notwendig werdende Geschäfte einer Bauvereinigung als die in den Abs. 1 bis 3 angeführten bedürfen der Zustimmung der Landesregierung. Der Beteiligung einer gemeinnützigen Bauvereinigung an anderen als den in Abs. 3 Z. 9 und 10 angeführten Unternehmungen darf die Landesregierung nur zustimmen, wenn
 - 1. dies zur Durchführung der Aufgaben der Bauvereinigung erforderlich ist,
 - 2. die Unternehmung in der Rechtsform einer Kapitalgesellschaft errichtet ist und
@@ -114,6 +116,7 @@ so gelten – frühestens mit Wirkung ab 1. Jänner 1994 – die Bestimmungen di
 - 3. die Mehrheit der Anteile im Eigentum der Bauvereinigung oder anderer Bauvereinigungen stehen und
 - 4. das Kapital der Bauvereinigung durch die Beteiligung nicht übermäßig gebunden wird.
 Die Gesellschaft gilt diesfalls als Unternehmen im Sinne des § 1 Abs. 2 des Genossenschaftsrevisionsgesetzes 1997 der beteiligten Bauvereinigung(en).
+(4c) Der Bundesminister für Wirtschaft und Arbeit kann durch Verordnung nähere Bestimmungen zu Abs. 4 festlegen. Vor Erlassung ist auch jeder Revisionsverband im Sinne des § 5 Abs. 1 zu hören.
 (5) Hat eine Bauvereinigung Wohnungen im eigenen Namen tatsächlich errichtet und muß sie diese Tätigkeit später wegen Fehlens der wirtschaftlichen Voraussetzungen (Wohnungsbedarf oder Finanzierungsmöglichkeit) zeitweise einstellen, so hat sie bei der Landesregierung einen Antrag auf Bewilligung der Unterbrechung der Bautätigkeit einzubringen. Die Landesregierung kann nach Anhörung der nach dem Sitz der Bauvereinigung zuständigen Finanzlandesdirektion einen Zeitraum von höchstens fünf Jahren festlegen, innerhalb dessen die Bautätigkeit unterbrochen werden darf.
 (6) Verfügt eine Bauvereinigung über Eigenkapital, das nicht zur Deckung langfristiger Vermögensbestände oder der vorausschauenden Sicherung des laufenden Geschäftsbetriebes und sich daraus ergebender Finanzierungserfordernisse verwendet wurde, so hat sie dieses Eigenkapital (Reservekapital) innerhalb der folgenden fünf Geschäftsjahre für Geschäfte im Sinne der Abs. 1 bis 3 zu verwenden. In diesen Zeitraum werden Geschäftsjahre, für die im Sinne des Abs. 5 von der Landesregierung festgelegt wurde, daß die Bautätigkeit unterbrochen werden darf, nicht eingerechnet.
 (7) Verbindlichkeiten der Bauvereinigung, die der langfristigen Finanzierung von Baulichkeiten dienen und dem Entgelt für die Überlassung des Gebrauchs (§ 14 Abs. 1 Z 1 und 2) oder dem Preis für die Übertragung ins Eigentum (§§ 15 und 15a) von Wohnungen und Geschäftsräumen zugrunde liegen, sind bei der Errechnung der fiktiven Schuldentilgungsdauer gemäß § 24 Abs. 1 des Unternehmensreorganisationsgesetzes, BGBl. I Nr. 114/1997, in dem Ausmaß zu berücksichtigen, das dem Ausfallsrisiko an Mieten, Nutzungsentgelten oder Kaufpreiszahlungen entspricht.
@@ -418,7 +421,7 @@ Grundkosten neben dem Entgelt
 (4) Für die von der Bauvereinigung zur Umfinanzierung eingesetzten Eigen- oder Fremdmittel können auch die Beträge gemäß § 14 Abs. 7 Z 1 verwendet werden.
 
 ## Art. 1 § 18
-<!-- {"label":"Art. 1 § 18","id":"NOR40008351","since":"2000-07-01","amended_by":"BGBl. I Nr. 36/2000"} -->
+<!-- {"label":"Art. 1 § 18","id":"NOR40026531","since":"2001-12-29","amended_by":"BGBl. I Nr. 162/2001"} -->
 
 **Zwingende Vertragsbestimmungen**
 § 18. (1) In Verträgen im Sinne des § 13 Abs. 1 sind die zu erbringenden Grund- und Baukosten getrennt anzuführen und Berechnungsgrundlagen (Preisbasis) aufzunehmen, die nicht länger als ein Jahr, gerechnet vom Vertragsabschluß, zurückliegen und die, sofern mit der Bauführung nicht innerhalb eines Jahres begonnen wird, mit Baubeginn entsprechend berichtigt werden. Ferner sind in den Miet- oder sonstigen Nutzungsverträgen der in § 17 Abs. 4 erster Satz angeführte Zeitpunkt sowie jene Beträge anzuführen, die im Zusammenhang mit dem erstmaligen Bezug des Miet- oder sonstigen Nutzungsgegenstandes als Grund- und Baukostenbeiträge zu leisten waren oder sind.
@@ -426,6 +429,8 @@ Grundkosten neben dem Entgelt
 (3) Einwendungen gegen die Höhe
 - 1. der dem Entgelt (Preis) zugrunde gelegten gesamten Herstellungskosten (§ 13 Abs. 2) oder
 - 2. eines offenkundig unangemessenen Fixpreises sind binnen drei Kalenderjahren ab erstmaligem Bezug der Baulichkeit (Wohnung, Geschäftsraum) gerichtlich geltend zu machen. Diese Frist verlängert sich im Falle der Z 1 jeweils um ein Kalenderjahr, sofern die Bauvereinigung nicht spätestens sechs Monate vor ihrem Ablauf dem Mieter oder sonstigen Nutzungsberechtigten die endgültige Höhe des Entgelts (Preis) bekanntgegeben hat.
+(Anm.: Abs. 3a tritt mit 1.1.2002 in Kraft)
+(3b) Ein Fixpreis gemäß §§ 15a und 15d ist offenkundig unangemessen, wenn er den ortsüblichen Preis für frei finanzierte gleichartige Objekte - in den Fällen des § 15d unter Berücksichtigung der vom Mieter oder sonstigen Nutzungsberechtigten zu übernehmenden Verpflichtungen der Bauvereinigung - übersteigt.
 (4) Einwendungen gegen die Höhe des Entgeltes auf Grund offenkundig unangemessener Zinssatzvereinbarungen (§ 14 Abs. 1 Z 2) können auch nach Ablauf der Frist gemäß Abs. 3 gerichtlich geltend gemacht werden.
 (5) Beträge die auf Grund einer unwirksamen (teilunwirksamen) Vereinbarung im Sinne des § 21 Abs. 1 Z 1 geleistet wurden, können innerhalb der Frist des Abs. 3 zurückgefordert werden.
 
@@ -685,7 +690,7 @@ sind die Bestimmungen der §§ 13 bis 22 und § 39 Abs. 8 bis 13, 18, 19, 21 und
 (2) Neben der Strafe kann angeordnet werden, daß das Straferkenntnis innerhalb bestimmter Frist auf Kosten des Verpflichteten zu veröffentlichen ist. Die Veröffentlichung umfaßt den Spruch des Straferkenntnisses. Wenn besondere Umstände dafür sprechen, kann auch die Veröffentlichung der Begründung des Straferkenntnisses, allenfalls auch des Tatbestandes angeordnet werden. Die Art der Veröffentlichung ist in dem Straferkenntnis zu bestimmen.
 
 ## Art. 1 § 39
-<!-- {"label":"Art. 1 § 39","id":"NOR40043767","since":"2001-01-01","amended_by":"BGBl. I Nr. 63/2003"} -->
+<!-- {"label":"Art. 1 § 39","id":"NOR40043768","since":"2001-12-29","amended_by":"BGBl. I Nr. 63/2003"} -->
 
 **Übergangsbestimmungen**
 § 39. (1) Bauvereinigungen, die im Zeitpunkt des Inkrafttretens dieses Bundesgesetzes auf Grund der Bestimmungen des Gesetzes über die Gemeinnützigkeit im Wohnungswesen vom 29. Feber 1940, deutsches RGBl. I S. 438, und der Verordnung zur Durchführung des Gesetzes über die Gemeinnützigkeit im Wohnungswesen vom 23. Juli 1940, deutsches RGBl. I S. 1012, als gemeinnützige Wohnungsunternehmen anerkannt sind, gelten unter Wahrung ihres örtlichen Geschäftsbereiches als auf Grund dieses Bundesgesetzes als gemeinnützig anerkannte Bauvereinigungen. Auf solche Bauvereinigungen finden die Bestimmungen dieses Bundesgesetzes mit Ausnahme der in § 6 Abs. 1 enthaltenen Regelung über die Mindestanzahl der Genossenschafter Anwendung.
@@ -766,7 +771,7 @@ Das Körperschaftsteuergesetz 1988, zuletzt geändert durch BGBl. Nr. 699/1991, 
   - b) Eigenkapital im Sinne des § 7 Abs. 6 des Wohnungsgemeinnützigkeitsgesetzes, das zu Beginn des ersten Wirtschaftsjahres, das nach dem 31. Dezember 1992 endet, vorhanden ist, gilt am Schluß des unmittelbar vorangegangenen Wirtschaftsjahres als gebildet.
 
 ## Art. 4
-<!-- {"label":"Art. 4","id":"NOR40023657","since":"2001-11-28","amended_by":"BGBl. I Nr. 136/2001"} -->
+<!-- {"label":"Art. 4","id":"NOR40026154","since":"2001-12-29","amended_by":"BGBl. I Nr. 162/2001"} -->
 
 **ARTIKEL IV**
 **Inkrafttreten und Vollziehung**
@@ -789,12 +794,14 @@ Das Körperschaftsteuergesetz 1988, zuletzt geändert durch BGBl. Nr. 699/1991, 
 (1f) § 7 Abs. 3 Z 6a, § 7 Abs. 4b, § 9b, § 20 Abs. 1 Z 3, § 39 Abs. 6a bis 6d und § 39 Abs. 27 in der Fassung des Bundesgesetzes BGBl. I Nr. 142/2000 treten mit 1. Jänner 2001 in Kraft.
 (1g) § 39 Abs. 6a in der Fassung des Bundesgesetzes BGBl. I Nr. 47/2001 tritt mit 1. Jänner 2001 in Kraft.
 (1g) § 6 Abs. 1 und 2, § 14d Abs. 2 Z 1 und § 38 Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 136/2001 treten mit 1. Jänner 2002 in Kraft.
+(1h) § 7 Abs. 3 Z 6a, § 7 Abs. 3 Z 12, § 7 Abs. 4b, § 7 Abs. 6 und 6a, § 13 Abs. 1, § 15 Abs. 1, § 15a, § 15b, § 15c lit. b, §§ 15d bis f, § 17a, § 17b, § 18 Abs. 3 und Abs. 3a, § 23 Abs. 4b und Abs. 4c, § 39 Abs. 6e, 6f, 21 bis 21c in der Fassung des Bundesgesetzes BGBl. I Nr. 162/2001 treten mit 1. Jänner 2002 in Kraft.
+(1i) § 15c lit. a in der Fassung des Bundesgesetzes BGBl. I Nr. 162/2001 tritt mit 1. Juli 2000 in Kraft.
 (2) Mit der Vollziehung sind betraut:
 - 1. der Bundesminister für Justiz hinsichtlich des § 9a Abs. 1, des § 10a, soweit er die Rechtsunwirksamkeit von Vereinbarungen betrifft, des § 13 Abs. 4, 5 und 6, des § 14 Abs. 1 bis 6, der §§ 14a, 14b, 14c und 14d, des § 15 Abs. 1, der §§ 15a und 15b, des § 15c Abs. 2 und 3, der §§ 16 bis 22, des § 37 Abs. 1 und 2, des § 39 Abs. 4, 8 bis 13, 16, 18 Z 1 bis 4 und 10 sowie Abs. 19;
 - 2. der Bundesminister für Finanzen hinsichtlich des § 36a;
 - 3. der Bundesminister für Justiz im Einvernehmen mit dem Bundesminister für Finanzen hinsichtlich des § 30;
 - 4. die Landesregierungen, unbeschadet des Abs. 3, hinsichtlich der übrigen Bestimmungen.
-(3) Die Erlassung von Durchführungsverordnungen – ausgenommen die Verordnung gemäß § 39 Abs. 18 Z 6 – und die Wahrnehmung der Rechte des Bundes gemäß Art. 15 Abs. 8 B-VG obliegt dem Bundesminister für wirtschaftliche Angelegenheiten, wobei die Verordnungen gemäß § 19 Abs. 3 und § 23 Abs. 4 im Einvernehmen mit dem Bundesminister für Justiz zu erlassen sind.
+(3) Die Erlassung von Durchführungsverordnungen – ausgenommen die Verordnungen gemäß § 7 Abs. 6a und § 39 Abs. 18 Z 6 – und die Wahrnehmung der Rechte des Bundes gemäß Art. 15 Abs. 8 B-VG obliegt dem Bundesminister für wirtschaftliche Angelegenheiten, wobei die Verordnungen gemäß § 19 Abs. 3 und § 23 Abs. 4 im Einvernehmen mit dem Bundesminister für Justiz zu erlassen sind.
 ____________________
 *) Die Kundmachung des Abkommens und seines Inkrafttretens wird zu einem späteren Zeitpunkt erfolgen.
 
