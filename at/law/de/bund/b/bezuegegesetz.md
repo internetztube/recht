@@ -94,34 +94,29 @@ Auf ehemalige Mitglieder des Nationalrates und des Bundesrates, die vor dem 1. F
 § 11. Für die Ermittlung der Höhe der Sonderzahlung gilt § 3 Abs. 3 des Gehaltsgesetzes 1956, BGBl. Nr. 54, sinngemäß.
 
 ## Art. 2 § 12
-<!-- {"label":"Art. 2 § 12","id":"NOR12016269","since":"1997-01-01","amended_by":"BGBl. I Nr. 3/1997"} -->
+<!-- {"label":"Art. 2 § 12","id":"NOR12016235","since":"1997-08-01","amended_by":"BGBl. I Nr. 64/1997"} -->
 
 § 12. (1) Die obersten Organe haben einen monatlichen Pensionsbeitrag sowie einen Pensionsbeitrag von jeder Sonderzahlung zu entrichten, sofern sie nicht gemäß § 23j oder § 49c auf die Pensionsversorgung verzichtet haben.
 (2) Der monatliche Pensionsbeitrag beträgt für
 1. die Mitglieder des Nationalrates und des Bundesrates
 a) für Zeiten bis zum Ablauf des 31. Dezember 1995 ...... 13%,
-b) für Zeiten ab dem 1. Jänner 1996 ..................... 14,5%,
+b) für Zeiten ab dem 1. Jänner 1996 .................. 18,49%.
 2. die übrigen im § 1 Abs. 1 genannten Organe
 a) für Zeiten bis zum Ablauf des 31. Dezember 1995 ...... 16%,
-b) für Zeiten ab dem 1. Jänner 1996 ..................... 17,5%,
+b) für Zeiten ab dem 1. Jänner 1996 .................. 21,49%.
 des Bezuges und der Sonderzahlungen.
 (3) Werden als Mitglied eines Landtages verbrachte Zeiten gemäß
 § 25 Abs. 2 lit. b eingerechnet, so ist nachträglich ein Beitrag zu
 leisten. Dieser beträgt
 1. für Zeiten vom 1. Jänner 1955 bis 31. Dezember 1977 ..... 5%,
-2. für Zeiten vom 1. Jänner 1978 bis 31. Dezember 1978 ..... 5,5%,
+2. für Zeiten vom 1. Jänner 1978 bis 31. Dezember 1978 ... 5,5%,
 3. für Zeiten vom 1. Jänner 1979 bis 31. Dezember 1979 ..... 6%,
-4. für Zeiten vom 1. Jänner 1980 bis 31. Dezember 1980 ..... 6,5%,
+4. für Zeiten vom 1. Jänner 1980 bis 31. Dezember 1980 ... 6,5%,
 5. für Zeiten vom 1. Jänner 1981 bis 30. November 1990 ..... 7%,
-6. für Zeiten vom 1. Dezember 1990 bis 31. Dezember 1995 ... 13%,
-7. für Zeiten vom 1. Jänner 1996 an ........................ 14,5%
+6. für Zeiten vom 1. Dezember 1990 bis 31. Dezember 1994 ... 13%,
+7. für Zeiten ab dem 1. Jänner 1995 ..................... 18,49%
 der während dieser Zeiten als Mitglied des Landtages erhaltenen Entschädigung samt Sonderzahlungen.
-(4) Für die Einrechnung von Zeiten vom 1. Jänner 1995 bis zum Inkrafttreten der nächsten Novelle des Bezügegesetzes ist abweichend vom Abs. 3 Z 6 und 7 ein Beitrag von 18,49% der während dieser Zeiten als Mitglied des Landtages erhaltenen Entschädigung samt Sonderzahlungen zu leisten.
-
-## Art. 2 § 13
-<!-- {"label":"Art. 2 § 13","id":"NOR12007560","since":"1972-07-01"} -->
-
-§ 13. Der Beitrag, den der Bund nach den bestehenden Bestimmungen den einzelnen Ländern als Entschädigung für die Stellvertreter des Landeshauptmannes zu leisten hat, beträgt 80 v. H. des einem Landeshauptmann nach § 6 zukommenden Anfangsbezuges.
+(4) (Anm.: aufgehoben durch BGBl. I Nr. 64/1997)
 
 ## Art. 2 § 14
 <!-- {"label":"Art. 2 § 14","id":"NOR12015624","since":"1996-02-03","amended_by":"BGBl. Nr. 44/1996"} -->
@@ -304,13 +299,13 @@ angetreten, so gilt je nachdem, von wo die Reise tatsächlich angetreten wurde, 
 § 23f. Auf die Ermittlung der Höhe der Sonderzahlung ist § 3 Abs. 3 des Gehaltsgesetzes 1956 anzuwenden.
 
 ## Art. 3 § 23g
-<!-- {"label":"Art. 3 § 23g","id":"NOR12016271","since":"1997-01-01","amended_by":"BGBl. I Nr. 3/1997"} -->
+<!-- {"label":"Art. 3 § 23g","id":"NOR12016236","since":"1997-08-01","amended_by":"BGBl. I Nr. 64/1997"} -->
 
 § 23g. (1) Die Mitglieder des Europäischen Parlaments haben einen monatlichen Pensionsbeitrag sowie einen Pensionsbeitrag von jeder Sonderzahlung zu entrichten, sofern sie nicht gemäß § 23j oder § 49c auf die Pensionsversorgung verzichtet haben.
 (2) Der monatliche Pensionsbeitrag für die Mitglieder des
 Europäischen Parlaments beträgt
-1. für Zeiten bis zum Ablauf des 31. Dezember 1995 ......... 13 %,
-2. für Zeiten ab dem 1. Jänner 1996 ........................ 14,5%,
+1. für Zeiten bis zum Ablauf des 31. Dezember 1995 ........ 13 %,
+2. für Zeiten ab dem 1. Jänner 1996 ....................... 18,49%.
 des Bezuges und der Sonderzahlungen.
 (3) Werden als Mitglied eines Landtages verbrachte Zeiten gemäß
 § 44b Abs. 2 Z 3 eingerechnet, so ist nachträglich ein Beitrag zu
@@ -786,9 +781,113 @@ Für diese obersten Organe gelten aber folgende Bestimmungen:
 
 § 49c. § 23j ist nur auf Personen anzuwenden, die am 31. Dezember 1996 noch keine Anwartschaft auf Pensionsversorgung nach Art. IV bis VIa dieses Bundesgesetzes erworben haben.
 
-## Art. 7 § 50
-<!-- {"label":"Art. 7 § 50","id":"NOR12015347","since":"1995-01-01","amended_by":"BGBl. Nr. 19/1995"} -->
+## Art. 8 § 49d
+<!-- {"label":"Art. 8 § 49d","id":"NOR12016238","since":"1997-08-01","amended_by":"BGBl. I Nr. 64/1997"} -->
 
+**Artikel VIII**
+**Besondere Übergangsbestimmungen für die Zeit nach dem Ablauf des 31. Juli 1997**
+**Zeitlicher Geltungsbereich**
+§ 49d. Die §§ 49e bis 49j sind auf Zeiträume anzuwenden, die nach dem Ablauf des 31. Juli 1997 liegen, § 49k ist auf Zeiträume anzuwenden, die nach dem im § 49k Abs. 6 genannten Zeitpunkt liegen.
+
+## Art. 8 § 49e
+<!-- {"label":"Art. 8 § 49e","id":"NOR12016239","since":"1997-08-01","amended_by":"BGBl. I Nr. 64/1997"} -->
+
+**Weiteranwendung der Bestimmungen über Ruhe- und Versorgungsbezüge kraft Gesetzes**
+§ 49e. (1) Einen Anspruch auf Ruhebezug nach diesem Bundesgesetz können nur mehr Personen erwerben, die mit Ablauf des 31. Juli 1997
+- 1. zehn Jahre an ruhebezugsfähiger Gesamtzeit im Sinne der §§ 24 und 25 oder der §§ 44a und 44b oder
+- 2. vier Jahre an ruhebezugsfähiger Funktionsdauer im Sinne der §§ 35 und 36
+aufweisen.
+(2) Der Bundespräsident kann einen Anspruch auf Ruhebezug nach diesem Bundesgesetz nur mehr dann erwerben, wenn er diese Funktion bereits vor dem 1. August 1997 ausgeübt hat.
+(3) Die Voraussetzungen der Abs. 1 und 2 gelten auch für die Erlangung eines Anspruchs auf Versorgungsbezug nach einer im betreffenden Absatz angeführten Person.
+(4) Auf Personen nach den Abs. 1 bis 3 sind für die Zeit nach dem 31. Juli 1997 folgende Rechtsvorschriften anzuwenden:
+- 1. das Bundesbezügegesetz mit Ausnahme der §§ 12 bis 15,
+- 2. folgende in Betracht kommenden Bestimmungen dieses Bundesgesetzes:
+  - a) vom Abschnitt I nurmehr die §§ 12 und 23g,
+  - b) Abschnitt II, wenn die Voraussetzungen für den Anfall eines Ruhe- oder Versorgungsbezuges erfüllt sind oder wenn es sich um die Anwendung des § 23j handelt, und
+  - c) Abschnitt III, soweit er sich auf die anzuwendenden Bestimmungen der Abschnitte I und II bezieht.
+(5) Auf Personen nach den Abs. 1 bis 3 sind die §§ 12 und 23g und die Bestimmungen dieses Bundesgesetzes über Ruhe- und Versorgungsbezüge mit der Maßgabe anzuwenden, daß dem Pensionsbeitrag, dem allfälligen Ruhebezug und dem allfälligen Versorgungsbezug nicht die Bezüge (hinsichtlich des Pensionsbeitrages auch die Sonderzahlung) nach dem Bundesbezügegesetz zugrunde zu legen sind, sondern die Bezüge (hinsichtlich des Pensionsbeitrages auch die Sonderzahlung), auf die die betreffende Person jeweils nach diesem Bundesgesetz Anspruch hätte.
+
+## Art. 8 § 49f
+<!-- {"label":"Art. 8 § 49f","id":"NOR12016240","since":"1997-08-01","amended_by":"BGBl. I Nr. 64/1997"} -->
+
+**Optionsrecht**
+§ 49f. (1) Personen, die am 31. Juli 1997 eine im Bundesbezügegesetz angeführte Funktion bekleiden und mit Ablauf des 31. Juli 1997 eine geringere als im § 49e Abs. 1 Z 1 oder 2 genannte ruhebezugsfähige Gesamtzeit oder ruhebezugsfähige Funktionsdauer aufweisen, können bis zum Ablauf des 31. Dezember 1997 schriftlich erklären, daß auf sie weiterhin die im § 49e Abs. 4 Z 2 angeführten Rechtsvorschriften anzuwenden sind.
+(2) Personen, die vor Ablauf des 31. Juli 1997 aus einer in diesem Bundesgesetz angeführten Funktion ohne Anspruch auf Ruhebezug nach diesem Bundesgesetz ausgeschieden sind und am 31. Juli 1997 keine solche Funktion bekleiden, können, wenn sie in der Zeit nach dem 31. Juli 1997 mit einer Funktion nach dem Bundesbezügegesetz betraut werden, innerhalb von drei Monaten nach Übernahme der Funktion schriftlich erklären, daß auf sie weiterhin die Rechtsvorschriften nach § 49e Abs. 4 Z 2 anzuwenden sind.
+
+## Art. 8 § 49g
+<!-- {"label":"Art. 8 § 49g","id":"NOR12016241","since":"1997-08-01","amended_by":"BGBl. I Nr. 64/1997"} -->
+
+Rechtsfolgen einer Option
+§ 49g. (1) Auf Personen, die innerhalb offener Frist eine schriftliche Erklärung im Sinne des § 49f Abs. 1 oder 2 abgeben, sind die im § 49e Abs. 4 angeführten Rechtsvorschriften und § 49e Abs. 5 nach Maßgabe der Abs. 2 bis 9 anzuwenden.
+(2) Für den Erwerb eines Anspruches auf Ruhebezug sind auch in den Fällen des Abs. 1
+- 1. zehn Jahre an ruhebezugsfähiger Gesamtzeit im Sinne der §§ 24 und 25 oder der §§ 44a und 44b oder
+- 2. vier Jahre an ruhebezugsfähiger Funktionsdauer im Sinne der §§ 35 und 36
+erforderlich. Für die Bemessung des Ruhebezuges zählen diese Zeiten jedoch nur, soweit sie vor dem 1. August 1997 liegen.
+(3) An die Stelle des im § 26 Abs. 2 und im § 44c Abs. 2 angeführten Ausmaßes der Bemessungsgrundlage von 60% tritt ein Prozentsatz, der sich aus der Multiplikation der ganzzahligen Anzahl der vor dem 1. August 1997 liegenden Monate nach Abs. 2 Z 1 mit der Zahl 0,5 ergibt.
+(4) An die Stelle des im § 37 Abs. 1 angeführten Ausmaßes der Bemessungsgrundlage von 50% tritt ein Prozentsatz, der sich aus Multiplikation der ganzzahligen Anzahl der vor dem 1. August 1997 liegenden Monate nach Abs. 2 Z 2 mit der Zahl 1,04167 ergibt.
+(5) Die Abs. 2 bis 4 sind auch bei der Bemessung von Versorgungsbezügen für Hinterbliebene nach den im Abs. 1 angeführten Personen anzuwenden.
+(6) Die im Abs. 1 angeführten Personen haben für Zeiten der ruhebezugsfähigen Gesamtzeit nach Abs. 2 Z 1 oder der ruhebezugsfähigen Funktionsdauer nach Abs. 2 Z 2, die nach dem 31. Juli 1997 liegen, einen Pensionsbeitrag zu leisten. Die Pensionsbeitragspflicht endet mit dem Monat, mit dem eine solche Person die im Abs. 2 Z 1 oder 2 angeführte Gesamtsumme an ruhebezugsfähiger Gesamtzeit oder an ruhebezugsfähiger Funktionsdauer erreicht.
+(7) Für die Bemessung des Pensionsbeitrages nach Abs. 6 ist der für die Höhe des Pensionsbeitrages gesetzlich vorgesehene Prozentsatz
+- 1. im Fall des § 12 Abs. 2 Z 1 lit. b oder Abs. 3 Z 7 oder des § 23g Abs. 2 Z 2 mit der Anzahl der vor dem 1. August 1997 liegenden Monate nach Abs. 2 Z 1 zu vervielfachen und durch die Zahl 120 zu teilen,
+- 2. im Fall des § 12 Abs. 2 Z 2 lit. b mit der Anzahl der vor dem 1. August 1997 liegenden Monate nach Abs. 2 Z 2 zu vervielfachen und durch die Zahl 48 zu teilen.
+(8) Ergibt die Summe der vor dem 1. August 1997 liegenden Monate nach Abs. 2 keine ganze Zahl, sind die übersteigenden Bruchteile eines Monats bei der Berechnung nach Abs. 7 zu vernachlässigen. Das Berechnungsergebnis ist in allen Fällen auf zwei Dezimalstellen zu runden.
+(9) Auf eine im Abs. 1 genannte Person ist § 15 des Bundesbezügegesetzes bei Vorliegen der dort genannten Voraussetzungen mit der Maßgabe anzuwenden, daß der dort genannte Prozentsatz des vom Bund zu leistenden Betrages
+- 1. im Fall des Abs. 3 durch 120 zu teilen und anschließend mit der Zahl der Monate zu vervielfachen ist, um die die Zahl 120 die ganzzahlige Anzahl der vor dem 1. August 1997 liegenden Monate nach Abs. 2 Z 1 übersteigt,
+- 2. im Fall des Abs. 4 durch 48 zu teilen und anschließend mit der Zahl der Monate zu vervielfachen ist, um die die Zahl 48 die ganzzahlige Anzahl der vor dem 1. August 1997 liegenden Monate nach Abs. 2 Z 2 übersteigt.
+Der Beitrag des Bundes gemäß § 4 Abs. 1 Pensionskassenvorsorgegesetz, BGBl. I Nr. 64/1997, verringert sich entsprechend.
+(10) Wird Abs. 9 auf § 15 Abs. 2 des Bundesbezügegesetzes angewendet, so verringern sich die nach den §§ 3 und 4 des Bundesbezügegesetzes gebührenden Bezüge abweichend vom § 15 Abs. 2 Z 1 des Bundesbezügegesetzes auf das Ausmaß, das sich aus der Teilung der Zahl 100 durch den um 100 erhöhten Prozentsatz gemäß Abs. 9 Z 1 ergibt.
+
+## Art. 8 § 49h
+<!-- {"label":"Art. 8 § 49h","id":"NOR12016242","since":"1997-08-01","amended_by":"BGBl. I Nr. 64/1997"} -->
+
+Vollständiger Übergang auf das Bundesbezügegesetz
+§ 49h. (1) Auf Personen,
+- 1. die unter § 49f fallen, aber innerhalb offener Frist eine schriftliche Erklärung im Sinne des § 49f nicht abgeben, oder
+- 2. die erst nach dem 31. Juli 1997 erstmals mit einer im Bundesbezügegesetz angeführten Funktion betraut werden,
+ist - soweit nicht § 49i ausdrücklich anderes anordnet - anstelle dieses Bundesgesetzes das Bundesbezügegesetz anzuwenden.
+(2) Die Pensionsbeiträge, die von den im Abs. 1 Z 1 angeführten Personen nach den §§ 12, 19a und 23g geleistet worden sind, sind mit den monatlich von der Oesterreichischen Nationalbank veröffentlichten Sekundärmarktrenditen der Bundesanleihen bis zum Stichtag 31. Juli 1997 entsprechend aufzuzinsen und für die Überweisungsbeträge gemäß Abs. 3 und 4 zu verwenden.
+(3) Der Bund hat
+- 1. für Personen nach § 49f Abs. 1, die innerhalb offener Frist eine schriftliche Erklärung im Sinne des § 49f nicht abgeben, bis zum 31. März 1998 und
+- 2. für Personen nach § 49f Abs. 2, die innerhalb offener Frist eine schriftliche Erklärung im Sinne des § 49f nicht abgeben, innerhalb von drei Monaten nach dem Ende der Frist für die in § 49f Abs. 2 vorgesehene Erklärung
+einen Überweisungsbetrag an jenen Pensionsversicherungsträger zu leisten, der auf Grund der ausgeübten Erwerbstätigkeit zuständig ist oder auf Grund der zuletzt ausgeübten Erwerbstätigkeit zuständig war. War das Organ bis zum 31. Juli 1997 nach keinem anderen Bundesgesetz in der Pensionsversicherung pflichtversichert, so ist der Anrechnungsbetrag an die Pensionsversicherungsanstalt der Angestellten zu leisten. Dies gilt nicht für Organe, die in einem pensionsversicherungsfreien Dienstverhältnis standen. Für die Höhe des Überweisungsbetrages gilt § 311 ASVG mit der Maßgabe, daß der Berechnung des Überweisungsbetrages Entgelte nur soweit zugrundezulegen sind, als das Organ insgesamt die Höchstbeitragsgrundlage nicht erreicht hat. Die Monate, für die ein Überweisungsbetrag geleistet wird, gelten als Beitragsmonate der Pflichtversicherung nach den vom jeweiligen Pensionsversicherungsträger anzuwendenden sozialversicherungsrechtlichen Vorschriften. § 70 ASVG, § 127b GSVG und § 118b BSVG sind nicht anzuwenden.
+(4) Der nach der Überweisung gemäß Abs. 3 verbleibende restliche Betrag nach Abs. 2 ist als Deckungserfordernis im Sinne des § 48 des Pensionskassengesetzes (PKG), BGBl. Nr. 281/1990, an die in einer Erklärung gemäß dem § 3 Abs. 2 des Pensionskassenvorsorgegesetzes (PKVG), BGBl. I Nr. 64/1997, festgelegte Pensionskasse zu übertragen, mit der der Bund einen Pensionskassenvertrag gemäß § 3 Abs. 1 PKVG abgeschlossen hat. Wird keine Erklärung gemäß § 3 Abs. 2 PKVG abgegeben, ist der nach der Überweisung gemäß Abs. 3 verbleibende restliche Betrag nach Abs. 2 einem Versicherungsunternehmen für einen Versicherungsvertrag für eine Rentenversicherung ohne Rückkaufsrecht zu überweisen, sofern das Organ einen solchen Versicherungsvertrag abgeschlossen hat.
+
+## Art. 8 § 49i
+<!-- {"label":"Art. 8 § 49i","id":"NOR12016243","since":"1997-08-01","amended_by":"BGBl. I Nr. 64/1997"} -->
+
+**Weiteranwendung der Bestimmungen über Ruhe- und Versorgungsbezüge bei Unfähigkeit zur weiteren Funktionsausübung**
+§ 49i. (1) Auf Personen nach § 49h Abs. 1 Z 1, die
+- 1. wegen Unfähigkeit zur weiteren Funktionsausübung aus ihrer Funktion ausscheiden und
+- 2. bereits am 31. Juli 1997 die für ihre zum Zeitpunkt dieses Ausscheidens ausgeübte Funktion maßgebenden zeitlichen Voraussetzungen des § 24 Abs. 2 oder des § 44a Abs. 2 erfüllt haben,
+sind ab dem Zeitpunkt des Ausscheidens Abschnitt II und soweit er sich auf Abschnitt II bezieht Abschnitt III dieses Bundesgesetzes anzuwenden.
+(2) Für Personen nach § 49h Abs. 1 Z 1, die wegen Unfähigkeit zur weiteren Funktionsausübung aus ihrer Funktion als oberstes Organ des Bundes ausscheiden, gelten die Voraussetzungen des Abs. 1 Z 2 auch dann als erfüllt, wenn sie vor dem 1. August 1997 die Funktion eines obersten Organes des Bundes bekleidet haben.
+(3) Scheidet eine Person gemäß Abs. 1 oder 2 mit Anspruch auf Pensionsversorgung nach Abschnitt II und soweit er sich auf Abschnitt II bezieht Abschnitt III dieses Bundesgesetzes aus der Funktion aus, ist § 13 Bundesbezügegesetz nicht anzuwenden.
+
+## Art. 8 § 49j
+<!-- {"label":"Art. 8 § 49j","id":"NOR12016244","since":"1997-08-01","amended_by":"BGBl. I Nr. 64/1997"} -->
+
+**Fortzahlung der Bezüge und einmalige Entschädigung**
+§ 49j. (1) Auf Personen, die mit Ablauf des 31. Juli 1997 abgesehen vom Ausscheiden aus der Funktion die zeitlichen Voraussetzungen für eine Fortzahlung der Bezüge oder eine einmalige Entschädigung nach § 14 erfüllen, ist § 14 abweichend von den §§ 49e bis 49i mit der Maßgabe anzuwenden, daß der für die Bemessung von Ansprüchen maßgebenden Zeitdauer nur Zeiten zugrunde gelegt werden können, die vor dem 1. August 1997 liegen.
+(2) § 14 ist in allen Fällen mit der Maßgabe anzuwenden, daß der Fortzahlung der Bezüge und der einmaligen Entschädigung nicht die Bezüge (hinsichtlich der einmaligen Entschädigung auch die Sonderzahlung) nach dem Bundesbezügegesetz zugrunde zu legen sind, sondern die Bezüge (hinsichtlich der einmaligen Entschädigung auch die Sonderzahlung), auf die die betreffende Person jeweils nach diesem Bundesgesetz Anspruch hätte.
+
+## Art. 8 § 49k
+<!-- {"label":"Art. 8 § 49k","id":"NOR12016245","since":"1997-08-01","amended_by":"BGBl. I Nr. 64/1997"} -->
+
+**Landeshauptmänner**
+§ 49k. (1) Für Landeshauptmänner und deren Hinterbliebene gelten anstelle der §§ 49e bis 49j die nachstehenden Abs. 2 bis 5.
+(2) Abschnitt I und die darauf Bezug nehmenden Bestimmungen des Abschnittes III sind ab dem Zeitpunkt nach Abs. 6 auf Landeshauptmänner nicht mehr anzuwenden.
+(3) Die Bestimmungen dieses Bundesgesetzes über die Ruhebezüge für Landeshauptmänner sind ab dem Zeitpunkt nach Abs. 6 nur mehr in den Fällen anzuwenden, in denen zu diesem Zeitpunkt ein Anspruch auf einen solchen Ruhebezug bestanden hat.
+(4) Die Bestimmungen dieses Bundesgesetzes über die Versorgungsbezüge nach einem Landeshauptmann sind ab dem Zeitpunkt nach Abs. 6 nur mehr in den Fällen anzuwenden, in denen zu diesem Zeitpunkt 1. ein Anspruch auf einen solchen Versorgungsbezug oder
+2. ein Anspruch auf den diesem Versorgungsbezug zugrunde liegenden Ruhebezug
+bestanden hat.
+(5) Für Landeshauptmänner, bei denen zum Zeitpunkt des Abs. 6 kein Anspruch auf Ruhebezug bestanden hat, hat der Bund innerhalb von drei Monaten den einzelnen Ländern einen Überweisungsbetrag zu leisten. Die Höhe des Überweisungsbetrages bestimmt sich nach den gemäß den §§ 12, 19a oder 23g geleisteten Pensionsbeiträgen.
+(6) Der Bund ersetzt ab dem Zeitpunkt, in dem für das betreffende Land § 32 des Übergangsgesetzes vom 1. Oktober 1920, in der Fassung des BGBl. Nr. 368/1925, außer Kraft tritt, dem jeweiligen Land monatlich im vorhinein den Aufwand für den Bezug und allfälligen Ruhebezug des Landeshauptmannes und einen allfälligen Versorgungsbezug nach dem Landeshauptmann sowie den Bezug für einen (den ersten) Stellvertreter des Landeshauptmannes in der vom Land zu leistenden Höhe.
+
+## Art. 9 § 50
+<!-- {"label":"Art. 9 § 50","id":"NOR12016246","since":"1997-08-01","amended_by":"BGBl. I Nr. 64/1997"} -->
+
+**Artikel IX**
+**Schlußbestimmungen**
 § 50. (Verfassungsbestimmung) Soweit sich die Bestimmungen dieses Bundesgesetzes auf Mitglieder des Nationalrates, des Bundesrates, des Europäischen Parlaments und der Volksanwaltschaft sowie auf den Präsidenten und den Vizepräsidenten des Rechnungshofes beziehen, obliegen die zu treffenden Maßnahmen dem Präsidenten des Nationalrates. Auf das Verfahren ist das Allgemeine Verwaltungsverfahrensgesetz 1991, BGBl. Nr. 51, anzuwenden.
 
 ## Art. 9 § 51
