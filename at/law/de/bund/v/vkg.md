@@ -76,7 +76,7 @@ bekanntzugeben. Mit der Bekanntgabe sind die anspruchsbegründenden Umstände na
 (5) Die §§ 6 und 7 sind anzuwenden.
 
 ## § 6
-<!-- {"label":"§ 6","id":"NOR12104510","since":"1990-07-01","amended_by":"BGBl. Nr. 408/1990"} -->
+<!-- {"label":"§ 6","id":"NOR12104823","since":"1990-10-01","amended_by":"BGBl. Nr. 450/1990"} -->
 
 **Kündigungs- und Entlassungsschutz**
 § 6. (1) Der männliche Arbeitnehmer, der einen Karenzurlaub in Anspruch nimmt, darf weder gekündigt noch entlassen werden, sofern Abs. 4 nicht anderes bestimmt. Der Kündigungs- und Entlassungsschutz beginnt mit der Bekanntgabe eines Karenzurlaubes (§§ 4, 5 Abs. 3, 9), jedoch nicht vor Geburt des Kindes. Der Kündigungs- und Entlassungsschutz endet vier Wochen
@@ -85,7 +85,7 @@ bekanntzugeben. Mit der Bekanntgabe sind die anspruchsbegründenden Umstände na
 - 3. nach Ablauf des letzten Karenzurlaubes, wenn der Karenzurlaub während des ersten Lebensjahres des Kindes geteilt wird, spätestens jedoch vier Wochen nach Ablauf des ersten Lebensjahres des Kindes,
 - 4. nach dem Ende eines Karenzurlaubes oder einer vereinbarten Teilzeitbeschäftigung, der oder die infolge der Verhinderung einer in Karenzurlaub oder einer Teilzeitbeschäftigung befindlichen Mutter in Anspruch genommen wird.
 (2) Endet der Karenzurlaub gemäß § 3 Abs. 5 vorzeitig, so endet der Kündigungs- und Entlassungsschutz jedenfalls vier Wochen nach dem Ende des Karenzurlaubes.
-(3) Der Ablauf der Beschäftigungsbewilligung oder des Befreiungsscheines (§§ 4 und 15 des Ausländerbeschäftigungsgesetzes, BGBl. Nr. 218/ 1975) eines Ausländers wird bis zu dem Tag gehemmt, zu dem das Arbeitsverhältnis unter Bedachtnahme auf den Kündigungs- und Entlassungsschutz rechtsgültig beendet werden kann.
+(3) Der Ablauf der Beschäftigungsbewilligung, der Arbeitserlaubnis oder des Befreiungsscheines (§§ 4, 14 a und 15 des Ausländerbeschäftigungsgesetzes, BGBl. Nr. 218/1975, in der jeweils geltenden Fassung) eines Ausländers wird bis zu dem Tag gehemmt, zu dem das Arbeitsverhältnis unter Bedachtnahme auf den Kündigungs- und Entlassungsschutz rechtsgültig beendet werden kann.
 (4) Die §§ 10 Abs. 3 bis 7, 12 Abs. 1 und 13 MSchG, sowie für Heimarbeiter § 31 Abs. 3 MSchG sind anzuwenden.
 
 ## § 7
