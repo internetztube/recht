@@ -13,7 +13,7 @@ language_status: "official"
 # Bundesministeriengesetz 1986
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR12013425","since":"1991-02-01","amended_by":"BGBl. Nr. 45/1991"} -->
+<!-- {"label":"§ 1","id":"NOR12015147","since":"1995-01-01","amended_by":"BGBl. Nr. 1105/1994"} -->
 
 Abschnitt I
 Zahl der Bundesministerien
@@ -107,13 +107,12 @@ Einrichtung der Bundesministerien
 (3) Die Abs. 1 und 2 lassen die den gesetzlichen beruflichen Interessenvertretungen gesetzlich übertragenen Aufgaben unberührt und stehen der Zuziehung von Sachverständigen durch die Bundesminister bei Besorgung der einzelnen Geschäfte nicht entgegen, die den von ihnen geleiteten Bundesministerien obliegen.
 
 ## § 9
-<!-- {"label":"§ 9","id":"NOR12011929","since":"1987-04-01","amended_by":"BGBl. Nr. 78/1987"} -->
+<!-- {"label":"§ 9","id":"NOR12015019","since":"1995-01-01","amended_by":"BGBl. Nr. 550/1994"} -->
 
 2. Geschäftsordnung
-§ 9. Der Bundesminister hat mit der Leitung der Sektionen und Abteilungen sowie allfälliger Gruppen und Referate des von ihm geleiteten Bundesministeriums geeignete Beamte der Allgemeinen Verwaltung der Verwendungsgruppe A oder hinsichtlich der Anstellungserfordernisse gleichzuwertende Beamte anderer Besoldungsgruppen zu betrauen und ihre Vertretung bei ihrer Verhinderung zu regeln. Ausnahmsweise kann auch ein Beamter der Allgemeinen Verwaltung der Verwendungsgruppe B oder ein hinsichtlich der Anstellungserfordernisse gleichzuwertender Beamter einer anderen Besoldungsgruppe mit der Leitung einer Abteilung oder eines Referates betraut werden, wenn dies im Hinblick auf die Art der Geschäfte, die der betreffenden Abteilung oder dem betreffenden Referat zur Besorgung zugewiesen sind, vertretbar und der betreffende Beamte dazu besonders geeignet ist. Ferner kann für einen fünf Jahre nicht übersteigenden Zeitraum eine geeignete Person im Sinne des Ausschreibungsgesetzes, BGBl. Nr. 700/1974, auch durch Dienstvertrag betraut werden, wobei neuerliche Betrauungen zulässig sind:
-- 1. mit der Leitung des Verfassungsdienstes im Bundeskanzleramt, der Generaldirektion für die öffentliche Sicherheit und der Generaldirektion für die Post- und Telegraphenverwaltung;
-- 2. mit der Funktion des Generalsekretärs für auswärtige Angelegenheiten;
-- 3. mit der Leitung von Sektionen, die überwiegend die Koordination der Tätigkeit sämtlicher Bundesministerien auf bestimmten Sachgebieten besorgen.
+§ 9. (1) Der Bundesminister hat mit der Leitung der Sektionen, Gruppen, Abteilungen und Referate des von ihm geleiteten Bundesministeriums geeignete Beamte des Allgemeinen Verwaltungsdienstes der Verwendungsgruppe A 1 oder hinsichtlich der Ernennungserfordernisse gleichzuwertende Beamte anderer Besoldungsgruppen zu betrauen und ihre Vertretung bei ihrer Verhinderung zu regeln.
+(2) Ausnahmsweise kann ein Beamter der Verwendungsgruppe A 2 oder ein hinsichtlich der Ernennungserfordernisse gleichzuwertender Beamter einer anderen Besoldungsgruppe mit der Leitung einer Abteilung oder eines Referates betraut werden, wenn der Beamte dazu besonders geeignet ist.
+(3) Ferner kann auch eine nicht in einem öffentlich-rechtlichen Dienstverhältnis zum Bund stehende Person durch Dienstvertrag mit einer solchen Funktion betraut werden, wenn die im Abs. 1 genannte Leitungsfunktion durch Verordnung des zuständigen Bundesministers im Einvernehmen mit dem Bundeskanzler vorübergehend eingerichtet ist oder sonstige wichtige Gründe vorliegen, die einer Übernahme in ein öffentlich-rechtliches Dienstverhältnis entgegenstehen.
 
 ## § 10
 <!-- {"label":"§ 10","id":"NOR12011680","since":"1986-02-21"} -->
@@ -176,7 +175,7 @@ Verkehr mit dem Ausland
 (3) Die gemäß Abs. 1 ermächtigten Bundesministerien haben mit den ausländischen Vertretungsbehörden in Österreich sowie mit den österreichischen Vertretungsbehörden im Ausland im Wege des Bundesministeriums für Auswärtige Angelegenheiten zu verkehren.
 
 ## § 16
-<!-- {"label":"§ 16","id":"NOR12011686","since":"1986-02-21"} -->
+<!-- {"label":"§ 16","id":"NOR12015148","since":"1995-01-01","amended_by":"BGBl. Nr. 1105/1994"} -->
 
 Abschnitt VI
 Schlußbestimmungen
@@ -250,7 +249,7 @@ Schlußbestimmungen
 (2) § 9 in der Fassung des Bundesgesetzes BGBl. Nr. 550/1994 tritt mit 1. Jänner 1995 in Kraft.
 
 ## § 17b
-<!-- {"label":"§ 17b","id":"NOR12015150","since":"1994-12-31","amended_by":"BGBl. Nr. 1105/1994"} -->
+<!-- {"label":"§ 17b","id":"NOR12015491","since":"1995-01-01","amended_by":"BGBl. Nr. 522/1995"} -->
 
 § 17b. (1) § 1 Abs. 1, §§ 16 und 16a, § 17b Abs. 3 sowie im Teil 2 der Anlage zu § 2 der sechste und siebente Tatbestand in Z 1 und die Z 13 im Abschnitt A, die Anfügung der Tatbestände im Abschnitt B, die Z 9, die Ersetzung eines Begriffes in Z 17 und die Z 25 im Abschnitt C, die Überschrift, der Entfall der Z 6 und die Neubezeichnung der bisherigen Z 7 im Abschnitt F, Abschnitt H, die Neubezeichnungen der bisherigen Abschnitte H bis J, die Neubezeichnung des bisherigen Abschnittes K einschließlich der Überschrift und der Entfall der Z 3 bis 7 und Z 9 bis 12, die Neubezeichnung des bisherigen Abschnittes L einschließlich der Überschrift und der Z 2 dieses Abschnittes, die Neubezeichnung des bisherigen Abschnittes M, die Z 10 sowie die Neubezeichnung des bisherigen Abschnittes N einschließlich der Überschrift, der Anfügung in Z 2 und Z 3 in der Fassung des Bundesgesetzes BGBl. Nr. 1105/1994 treten mit 1. Jänner 1995 in Kraft.
 (2) Bescheide und Dienstgebererklärungen auf Grund des § 16 Z 2 und 3 in der Fassung des Bundesgesetzes BGBl. Nr. 1105/1994 können bereits ab seiner Kundmachung erlassen oder abgegeben werden, sie dürfen jedoch frühestens mit 1. Jänner 1995 in Kraft gesetzt werden.
@@ -368,7 +367,7 @@ TEIL 1
 - 17. Legalisierung (Überbeglaubigung) von Urkunden, deren Ausstellung in den Ressortbereich fällt.
 
 ## Anl. 2a
-<!-- {"label":"Anl. 2a","id":"NOR12013426","since":"1991-02-01","amended_by":"BGBl. Nr. 45/1991"} -->
+<!-- {"label":"Anl. 2a","id":"NOR12015152","since":"1995-01-01","amended_by":"BGBl. Nr. 1105/1994"} -->
 
 Anlage zu § 2
 -------------
@@ -420,7 +419,7 @@ Dazu gehören insbesondere auch die Angelegenheiten der österreichischen Delega
 - 14. Angelegenheiten der Gleichbehandlungskommission.
 
 ## Anl. 2b
-<!-- {"label":"Anl. 2b","id":"NOR12013427","since":"1991-02-01","amended_by":"BGBl. Nr. 45/1991"} -->
+<!-- {"label":"Anl. 2b","id":"NOR12015153","since":"1995-01-01","amended_by":"BGBl. Nr. 1105/1994"} -->
 
 Anlage zu § 2
 -------------
@@ -443,7 +442,7 @@ Angelegenheiten der Konsulargebühren.
 Verwaltung aller Bauten und Liegenschaften der dem Bundesministerium für auswärtige Angelegenheiten unterstehenden österreichischen Vertretungsbehörden im Ausland.
 
 ## Anl. 2c
-<!-- {"label":"Anl. 2c","id":"NOR12011932","since":"1987-04-01","amended_by":"BGBl. Nr. 78/1987"} -->
+<!-- {"label":"Anl. 2c","id":"NOR12015154","since":"1995-01-01","amended_by":"BGBl. Nr. 1105/1994"} -->
 
 **Anlage zu § 2**
 **C. BUNDESMINISTERIUM FÜR WIRTSCHAFTLICHE ANGELEGENHEITEN**
@@ -574,7 +573,7 @@ Angelegenheiten der finanziellen Durchführung des Staatsvertrages vom 15. Mai 1
 - 11. Verhandlungen über die Aufnahme von Anleihen bei der Internationalen Bank für Wiederaufbau und Entwicklung oder bei sonstigen Völkerrechtssubjekten. Verhandlungen über die Gewährung von Staatskrediten. Angelegenheiten internationaler Finanzinstitutionen und des Rates für die Zusammenarbeit auf dem Gebiet des Zollwesens sowie des Verkehrs mit diesen.
 
 ## Anl. 2f
-<!-- {"label":"Anl. 2f","id":"NOR12013429","since":"1991-02-01","amended_by":"BGBl. Nr. 45/1991"} -->
+<!-- {"label":"Anl. 2f","id":"NOR12015155","since":"1995-01-01","amended_by":"BGBl. Nr. 1105/1994"} -->
 
 Anlage zu § 2
 -------------
@@ -648,7 +647,7 @@ Angelegenheiten des Namensrechts, Führung der Personenstandsverzeichnisse und a
 - 12. Angelegenheiten der staatlichen Verwaltung, die nicht ausdrücklich einem anderen Bundesministerium zugewiesen sind.
 
 ## Anl. 2h
-<!-- {"label":"Anl. 2h","id":"NOR12014448","since":"1993-07-01","amended_by":"BGBl. Nr. 256/1993"} -->
+<!-- {"label":"Anl. 2h","id":"NOR12015156","since":"1995-01-01"} -->
 
 **Anlage zu § 2**
 **H. BUNDESMINISTERIUM FÜR JUSTIZ**
@@ -679,7 +678,7 @@ Angelegenheiten des Dienstbetriebes der Justizwache. Angelegenheiten der Auslief
 - 11. Angelegenheiten der Gerichts- und Justizverwaltungsgebühren.
 
 ## Anl. 2i
-<!-- {"label":"Anl. 2i","id":"NOR12013432","since":"1991-02-01","amended_by":"BGBl. Nr. 45/1991"} -->
+<!-- {"label":"Anl. 2i","id":"NOR12015157","since":"1995-01-01","amended_by":"BGBl. Nr. 1105/1994"} -->
 
 Anlage zu § 2
 -------------
@@ -699,7 +698,7 @@ Angelegenheiten der Schiffahrt, des Kraftfahrwesens, des Fernmelde- und des Verm
 Angelegenheiten der militärischen Stiftungen und Fonds. Verwaltung der Heeres-Land- und Forstwirtschaft Allentsteig.
 
 ## Anl. 2j
-<!-- {"label":"Anl. 2j","id":"NOR12013433","since":"1991-02-01","amended_by":"BGBl. Nr. 45/1991"} -->
+<!-- {"label":"Anl. 2j","id":"NOR12015158","since":"1995-01-01","amended_by":"BGBl. Nr. 1105/1994"} -->
 
 Anlage zu § 2
 -------------
@@ -735,7 +734,7 @@ Verwaltung des öffentlichen Wassergutes, soweit diese nicht in die Zuständigke
 - 15. Wahrung der wasserrechtlichen und wasserwirtschaftlichen Belange bezüglich aller Grenzgewässer und der wasserbautechnischen Belange bezüglich der Grenzgewässer gegenüber dem Ausland, soweit es sich dabei nicht um die schiffbaren Flüsse Donau und March und die Thaya von der Staatsgrenze bei Bernhardsthal bis zur Mündung in die March handelt.
 
 ## Anl. 2k
-<!-- {"label":"Anl. 2k","id":"NOR12013434","since":"1991-02-01","amended_by":"BGBl. Nr. 45/1991"} -->
+<!-- {"label":"Anl. 2k","id":"NOR12015159","since":"1995-01-01","amended_by":"BGBl. Nr. 1105/1994"} -->
 
 Anlage zu § 2
 -------------
@@ -769,7 +768,7 @@ Dazu gehören insbesondere auch:
 Allgemeine Angelegenheiten und Koordination der Jugendpolitik. Ideelle und finanzielle Förderung von Einrichtungen und Veranstaltungen der außerschulischen Jugenderziehung. Ausbildung und Fortbildung von Mitarbeitern der außerschulischen Jugenderziehung, soweit sie nicht in Schulen erfolgt.
 
 ## Anl. 2l
-<!-- {"label":"Anl. 2l","id":"NOR12013435","since":"1991-02-01","amended_by":"BGBl. Nr. 45/1991"} -->
+<!-- {"label":"Anl. 2l","id":"NOR12015160","since":"1995-01-01","amended_by":"BGBl. Nr. 1105/1994"} -->
 
 Anlage zu § 2
 -------------
@@ -782,7 +781,7 @@ L. BUNDESMINISTERIUM FÜR UNTERRICHT UND KUNST
 - 6. Angelegenheiten der Förderung der Schul- und Kulturfilme.
 
 ## Anl. 2m
-<!-- {"label":"Anl. 2m","id":"NOR12014449","since":"1993-07-01","amended_by":"BGBl. Nr. 256/1993"} -->
+<!-- {"label":"Anl. 2m","id":"NOR12015161","since":"1995-01-01","amended_by":"BGBl. Nr. 1105/1994"} -->
 
 Anlage zu § 2
 -------------
@@ -810,7 +809,7 @@ der Gemeinnützigen Wohnungsgesellschaft m.b.H. ,Salzachkohle' sowie die Angeleg
 - 13. Verkehrspolitische und schiffahrtsspezifische Angelegenheiten des Wasserbaues hinsichtlich Wasserstraßen; verkehrspolitische Angelegenheiten des Straßenbaus.
 
 ## Anl. 2n
-<!-- {"label":"Anl. 2n","id":"NOR12013437","since":"1991-02-01","amended_by":"BGBl. Nr. 45/1991"} -->
+<!-- {"label":"Anl. 2n","id":"NOR12015162","since":"1995-01-01","amended_by":"BGBl. Nr. 1105/1994"} -->
 
 Anlage zu § 2
 -------------
