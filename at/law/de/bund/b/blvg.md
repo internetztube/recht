@@ -60,7 +60,7 @@ wobei je Lehrbesuch, Lehrübung oder Lehrbesprechung die Einrechnung nur einem L
 (11) Die Bildung der Supplierreserve an Übungsschulen hat in der Weise zu erfolgen, daß jeweils ein Prozentsatz der Lehrverpflichtung eines Lehrers oder mehrerer Lehrer der Supplierreserve zugewiesen wird. Werteinheiten gemäß Abs. 10 Z 1 sind, sofern nicht § 3 Abs. 7 zweiter Satz anzuwenden ist, vorrangig für Supplierungen an der Übungsschule zu verwenden.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR12104818","since":"1990-09-01","amended_by":"BGBl. Nr. 447/1990"} -->
+<!-- {"label":"§ 3","id":"NOR12107437","since":"1993-09-01","amended_by":"BGBl. Nr. 518/1993"} -->
 
 § 3. (1) Das Ausmaß der Lehrverpflichtung der Leiter der unter § 1 Abs. 1 fallenden Schulen und der Leiter der Bundeskonvikte vermindert sich je nach der Zuweisung dieser Schulen und Bundeskonvikte zu den Dienstzulagengruppen im Sinne des § 57 des Gehaltsgesetzes 1956, BGBl. Nr. 54. Das Ausmaß der Verminderung der Lehrverpflichtung des Leiters beträgt bei Zuweisung der Schule zur
 - a) Dienstzulagengruppe V 8 Wochenstunden,
@@ -151,11 +151,22 @@ das Ausmaß der Lehrverpflichtung durch Verordnung festzusetzen. Maßgebend hief
 (3) Die Einreihung des Unterrichtsgegenstandes "Aktuelle Fachgebiete" an berufsbildenden Lehranstalten sowie die Einreihung der Freigegenstände (Vorlesungen und Seminare) und unverbindlichen Übungen an Pädagogischen Akademien in eine der Lehrverpflichtungsgruppen I bis VI hat im Einzelfall durch das zuständige Bundesministerium nach Maßgabe der Belastung des Lehrers im Vergleich zu den im § 2 Abs. 1 geregelten Unterrichtsgegenständen zu erfolgen.
 
 ## § 8
-<!-- {"label":"§ 8","id":"NOR12095177","since":"1982-02-01","amended_by":"BGBl. Nr. 567/1981"} -->
+<!-- {"label":"§ 8","id":"NOR12106572","since":"1993-09-01","amended_by":"BGBl. Nr. 873/1992"} -->
 
 § 8. (1) Über das Ausmaß der Lehrverpflichtung hinaus kann ein Lehrer nur aus zwingenden Gründen zu Mehrdienstleistungen bis zu einem Viertel des Ausmaßes seiner Lehrverpflichtung verhalten werden.
-(2) Die Lehrverpflichtung kann auf Ansuchen des Lehrers herabgesetzt werden (Lehrpflichtermäßigung). Eine Lehrpflichtermäßigung ist nur im öffentlichen Interesse - sofern dies unter Bedachtnahme auf die Erfordernisse des Unterrichtes möglich ist - oder aus gesundheitlichen Gründen, die in der Person des Lehrers liegen, zulässig; im letzteren Falle darf die Ermäßigung nicht mehr als die Hälfte des Ausmaßes der Lehrverpflichtung betragen.
-(3) Eine im öffentlichen Interesse gewährte Lehrpflichtermäßigung ist mit einer anteiligen Minderung der Bezüge höchstens bis zum Ausmaß der Vertretungskosten zu verbinden, wenn und soweit der Lehrer aus der Tätigkeit, die zur Lehrpflichtermäßigung Anlaß gab, Einkünfte bezieht; hievon kann vom zuständigen Bundesministerium im Einvernehmen mit dem Bundeskanzleramt und dem Bundesministerium für Finanzen nur aus wichtigen öffentlichen Interessen abgegangen werden. Das Ausmaß der Vertretungskosten ist nach dem Entgelt eines Vertragslehrers der der Verwendungsgruppe des vertretenen Lehrers entsprechenden Entlohnungsgruppe des Entlohnungsschemas II L zu berechnen.
+(2) Die Lehrverpflichtung kann auf Ansuchen des Lehrers herabgesetzt werden (Lehrpflichtermäßigung). Eine Lehrpflichtermäßigung ist nur zulässig:
+- 1. aus gesundheitlichen Gründen, die in der Person des Lehrers liegen, oder
+- 2. im öffentlichen Interesse zur Ausübung von Tätigkeiten auf dem Unterrichtsgebiet des Lehrers, die pädagogische Praxis voraussetzen und mit der Gewinnung von Erfahrungen verbunden sind, die eine positive Rückwirkung auf die konkrete Unterrichtsarbeit des Lehrers erwarten lassen, oder
+- 3. zur Ausübung anderer der Aufgabe der österreichischen Schule gemäßen Tätigkeiten auf kulturellem, sozialem, religiösem, sportlichem oder wissenschaftlichem Gebiet, wenn dem Bund, von der Einrichtung, für die der Lehrer tätig wird, Ersatz nach Abs. 7 geleistet wird.
+(3) Eine Lehrpflichtermäßigung nach Abs. 2 Z 2 oder 3 darf nur dann eingeräumt werden, wenn
+- 1. dies unter Bedachtnahme auf die Erfordernisse des Unterrichtes möglich ist und
+- 2. die Ausübung der Tätigkeit, für die die Lehrpflichtermäßigung beantragt ist, nicht neben den lehramtlichen Pflichten ausgeübt werden kann.
+(4) Das Ausmaß der Lehrpflichtermäßigung beträgt in den Fällen des Abs. 2 Z 1 50%. Lehrpflichtermäßigungen gemäß Abs. 2 Z 2 und 3 dürfen nur bis zu jenem Ausmaß gewährt werden, das sicherstellt, daß mit der verbleibenden Unterrichtsverpflichtung eine dauernde Unterrichtserteilung in zumindest einem Unterrichtsgegenstand erfolgt.
+(5) Lehrpflichtermäßigungen nach Abs. 2 Z 2 sind nur im Gesamtausmaß von höchstens fünf Jahren, Lehrpflichtermäßigungen nach Abs. 2 Z 3 nur im Gesamtausmaß von höchstens zehn Jahren zulässig. Lehrpflichtermäßigungen nach Abs. 2 Z 2 und nach Abs. 2 Z 3 dürfen zusammen ein Gesamtausmaß von zehn Jahren nicht übersteigen.
+(6) Eine Lehrpflichtermäßigung nach Abs. 2 Z 2 hat eine anteilige Minderung der Bezüge zur Folge. Davon kann der zuständige Bundesminister im Einvernehmen mit dem Bundesminister für Finanzen aus wichtigen öffentlichen Interessen abgehen. Die anteilige Minderung der Bezüge tritt nicht ein, wenn dem Bund die dem Ausmaß der Lehrpflichtermäßigung entsprechenden anteiligen Bezüge ersetzt werden.
+(7) Der Ersatz gemäß Abs. 2 Z 3 hat zu umfassen:
+- 1. den dem Ausmaß der Lehrpflichtermäßigung entsprechenden Aktivitätsaufwand für den Lehrer und
+- 2. einen Zuschlag im Ausmaß von 50% der dem Ausmaß der Lehrpflichtermäßigung entsprechenden Bezüge, von denen der Lehrer einen Pensionsbeitrag gemäß § 22 des Gehaltsgesetzes 1956 oder gemäß § 3 des Nebengebührenzulagengesetzes, BGBl. Nr. 485/1971, zu leisten hat.
 
 ## § 9
 <!-- {"label":"§ 9","id":"NOR12107150","since":"1993-07-01","amended_by":"BGBl. Nr. 256/1993"} -->
@@ -230,10 +241,12 @@ Mitverwendung an einer Schule im Ausland
 (6) Erhält der Lehrer für oder im Zusammenhang mit seiner Verwendung nach Abs. 1 Zuwendungen von dritter Seite, hat er diese dem Bund abzuführen.
 
 ## § 12
-<!-- {"label":"§ 12","id":"NOR12105354","since":"1991-02-01","amended_by":"BGBl. Nr. 362/1991"} -->
+<!-- {"label":"§ 12","id":"NOR12106574","since":"1993-09-01","amended_by":"BGBl. Nr. 873/1992"} -->
 
 Übergangs- und Schlußbestimmungen
-§ 12. (Anm.: Gegenstandslos.)
+§ 12. (1) (Anm.: Gegenstandslos.)
+(2) (Anm.: Gegenstandslos)
+(3) Lehrpflichtermäßigungen im öffentlichen Interesse, die nach § 8 in der bis 31. August 1993 geltenden Fassung gewährt wurden, sind auf das Gesamtausmaß von zehn Jahren gemäß § 8 Abs. 5 in der ab 1. September 1993 geltenden Fassung, höchstens jedoch mit fünf Jahren anzurechnen.
 
 ## § 13
 <!-- {"label":"§ 13","id":"NOR12105355","since":"1991-02-01","amended_by":"BGBl. Nr. 362/1991"} -->
