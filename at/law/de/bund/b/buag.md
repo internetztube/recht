@@ -65,6 +65,26 @@ Parkettlegerbetriebe;
 (5) Ist eine Einheitlichkeit der Urlaubs- und Abfertigungsregelungen aus Gründen der betrieblichen Verwaltungsarbeit erforderlich und führt sie zur Beseitigung von sich sonst ergebenden Härten für die Arbeitnehmer, können auf gemeinsamen Antrag der zuständigen gesetzlichen Interessenvertretung der Arbeitgeber und des Österreichischen Gewerkschaftsbundes, Gewerkschaft der Bau- und Holzarbeiter, sämtliche Arbeitnehmer im Sinne des §1 Abs.1, die in einem Mischbetrieb beschäftigt werden, durch Verordnung des Bundesministers für Arbeit und Soziales in den Geltungsbereich dieses Bundesgesetzes einbezogen werden. Die Einbeziehung ist auf gemeinsamen Antrag der genannten Interessenvertretungen oder von Amts wegen aufzuheben, wenn die Voraussetzungen für die Einbeziehungen weggefallen sind.
 (6) Unterliegt in einem Unternehmen die überwiegende Zahl der Arbeitnehmer dem Geltungsbereich für den Sachbereich der Abfertigungsregelung, so kann der Arbeitgeber an die Urlaubs- und Abfertigungskasse den Antrag auf Einbeziehung aller dem Geltungsbereich für den Sachbereich der Urlaubsregelung unterliegenden Arbeitnehmer der Unternehmens in den Sachbereich für die Abfertigungsregelung stellen. Die Urlaubs- und Abfertigungskasse hat bei Zutreffen der Voraussetzung die Einbeziehung mit dem Zeitpunkt der Antragstellung vorzunehmen. Lehnt die Urlaubs- und Abfertigungskasse den Antrag ab oder erledigt sie den Antrag nicht binnen sechs Wochen, so kann der Arbeitgeber binnen zwei Wochen bei der zuständigen Bezirksverwaltungsbehörde die bescheidmäßige Erledigung seines Antrages begehren. Auf dieses Verfahren finden die Bestimmungen des §25 Abs.3 und 5 sinngemäß Anwendung.
 
+## § 4
+<!-- {"label":"§ 4","id":"NOR40040257","since":"2001-07-02","amended_by":"BGBl. I Nr. 44/2000"} -->
+
+**ABSCHNITT II**
+**URLAUBSBESTIMMUNGEN**
+**Urlaubsanspruch und Anwartschaft**
+§ 4. (1) Nach Beschäftigungszeiten von jeweils
+47 Anwartschaftswochen (Anwartschaftsperiode) gebührt dem Arbeitnehmer ein Urlaub von 30 Werktagen; er erhöht sich auf 36 Werktage, wenn Beschäftigungszeiten von mindestens 1 150 Anwartschaftswochen erreicht wurden.
+(1a) Der Anspruch auf Urlaub entsteht nach 26 Anwartschaftswochen im halben Ausmaß. In weiterer Folge erhöht er sich im Verhältnis zu den in der Anwartschaftsperiode weiters zurückgelegten Beschäftigungswochen.
+(2) Der Arbeitnehmer erwirbt für jeden vom Arbeitgeber für den Sachbereich der Urlaubsregelung zu leistenden Zuschlag zum Lohn (§ 21) eine Anwartschaft auf den Zuschlagswert. Die Anwartschaften sind entsprechend dem Urlaubsausmaß auf gemeinsamen Antrag der zuständigen kollektivvertragsfähigen Körperschaften der Arbeitnehmer und der Arbeitgeber durch Verordnung des Bundesministers für soziale Verwaltung festzusetzen. Hiebei hat die sich aus den in der Anwartschaftsperiode erworbenen Anwartschaften ergebende Leistung (Urlaubsentgelt) einer der Urlaubsdauer entsprechenden Lohnfortzahlung in der Höhe des Lohnes gemäß § 21 Abs. 3 zuzüglich eines Urlaubszuschusses im gleichen Ausmaß zu entsprechen. Erfordert es die Gebarung der Urlaubs- und Abfertigungskasse (§ 14) für den Sachbereich der Urlaubsregelung, so hat der Bundesminister für soziale Verwaltung in Verbindung mit einer Regelung gemäß § 21 Abs. 1 letzter Satz durch Verordnung die entsprechende Änderung der Anwartschaften vorzunehmen.
+(3) Für die Bemessung der Urlaubsdauer sind außer den Beschäftigungszeiten gemäß Abs. 1 anzurechnen:
+- a) Zeiten, für welche eine Haftentschädigung gemäß § 13a Abs. 1 oder § 13c Abs. 1 des Opferfürsorgegesetzes 1947, BGBl. Nr. 183, gebührt;
+- b) Zeiten des Grundwehr- oder Ausbildungs- oder ordentlichen Zivildienstes, sofern entweder bereits vor der Einberufung zum Grundwehr- oder Ausbildungsdienst oder der Zuweisung zum ordentlichen Zivildienst Beschäftigungszeiten im Sinne des § 5 zurückgelegt wurden oder ein Arbeitsverhältnis im Sinne dieses Bundesgesetzes binnen sechs Werktagen nach Leistung des Grundwehr- oder Ausbildungs- oder ordentlichen Zivildienstes aufgenommen wird;
+- c) Zeiten eines Beschäftigungsverbotes nach dem Mutterschutzgesetz, BGBl. Nr. 76/1957, sofern kein Entgeltanspruch gegen den Arbeitgeber bestand;
+- d) Zeiten einer vom Arbeitgeber oder von dessen Bevollmächtigten ausdrücklich genehmigten Betriebsabwesenheit zur Teilnahme an Ausbildung-, Fortbildungs- und Schulungskursen;
+- e) Zeiten einer erweiterten Bildungsfreistellung gemäß § 119 des Arbeitsverfassungsgesetzes, BGBl. Nr. 22/1974;
+- f) Zeiten der Tätigkeit als Entwicklungshelfer für eine Entwicklungshilfeorganisation im Sinne des § 1 Abs. 2 des Bundesgesetzes vom 10. Juli 1974, BGBl. Nr. 474;
+- g) Zeiten einer Ausbildung in einer Bauhandwerkerschule gemäß § 59 Schulorganisationsgesetz, BGBl. Nr. 435/1995, in der jeweils geltenden Fassung.
+(4) Zeiten nach Abs. 3 sind für die Bemessung der Urlaubsdauer nur insoweit anzurechnen, als sie nicht bereits als Beschäftigungszeiten gemäß Abs. 1 berücksichtigt wurden.
+
 ## § 5
 <!-- {"label":"§ 5","id":"NOR40040258","since":"1998-01-01","amended_by":"BGBl. I Nr. 30/1998"} -->
 
@@ -94,6 +114,22 @@ Anwartschaftswoche
 - 1. Die 52. Kalenderwoche im zweiten Kalenderjahr ist keine Anwartschaftswoche für den Sachbereich der Urlaubsregelung, sofern im folgenden nicht anderes bestimmt ist.
 - 2. Fallen in die 52. Kalenderwoche im zweiten Kalenderjahr Beschäftigungszeiten nach § 5 lit. b oder h, so ist die letzte vorangehende Beschäftigungswoche (§ 6 in Verbindung mit § 5 lit. a und lit. c bis g) keine Anwartschaftswoche für den Sachbereich der Urlaubsregelung.
 - 3. Wird das Arbeitsverhältnis vor der 52. Kalenderwoche im zweiten Kalenderjahr beendet, so ist die letzte der Beendigung des Arbeitsverhältnisses vorangehende Beschäftigungswoche (§ 6 in Verbindung mit § 5 lit. a und lit. c bis g) keine Anwartschaftswoche für den Sachbereich der Urlaubsregelung.
+
+## § 7
+<!-- {"label":"§ 7","id":"NOR40040260","since":"2001-07-02","amended_by":"BGBl. I Nr. 44/2000"} -->
+
+**Urlaubsverbrauch**
+§7. (1) Der Urlaub kann nur während des Bestandes eines Arbeitsverhältnisses verbraucht werden. Er kann in Teilen verbraucht werden, wobei ein Teil mindestens sechs Werktage oder ein Vielfaches davon betragen muss.
+(2) Der Zeitpunkt des Urlaubsantrittes ist im Einvernehmen zwischen Arbeitgeber und Arbeitnehmer unter Rücksichtnahme auf die Erfordernisse des Betriebes sowie die Erholungsmöglichkeit des Arbeitnehmers so zu bestimmen, dass der Urlaub im Ausmaß des entstandenen Anspruchs ab der 27. Anwartschaftswoche, jedenfalls aber innerhalb der auf die Anwartschaftsperiode (§4 Abs.1) folgenden weiteren 47 Anwartschaftswochen (Urlaubsperiode) verbraucht werden kann.
+(3) Für Zeiträume, während deren ein Arbeitnehmer aus einem der im §2 Entgeltfortzahlungsgesetz1974, BGBl. Nr.399, genannten Gründen an der Arbeitsleistung verhindert ist, während deren er Anspruch auf Pflegefreistellung oder während deren er sonst Anspruch auf Entgeltfortzahlung bei Entfall der Arbeitsleistung hat, darf der Urlaubsantritt nicht vereinbart werden, wenn diese Umstände bereits bei Abschluß der Vereinbarung bekannt waren. Geschieht dies dennoch, gilt der Zeitraum der Arbeitsverhinderung nicht als Urlaub.
+(4) Wird über den Urlaubsantritt innerhalb einer Woche keine Einigung erzielt, kann der Urlaub nach Ablauf von weiteren sechs Wochen angetreten werden. Der Tag des Urlaubsbeginns ist in diesem Falle dem Arbeitgeber spätestens zwei Wochen vor Urlaubsantritt bekanntzugeben.
+(5) Hat der Arbeitnehmer zum Zeitpunkt der Kündigung einen Urlaubsanspruch erworben und macht er ihn geltend, so ist ihm der Urlaub zu gewähren. Reicht die Zeit, die zwischen dem Ausspruch der Kündigung und der Beendigung des Arbeitsverhältnisses liegt, zum Verbrauch des Urlaubes nicht aus, so verlängert sich das Arbeitsverhältnis um diesen Zeitraum.
+(5a) Unbeschadet der Vereinbarung über den Urlaub gemäß Abs.2 gilt in Betrieben gemäß §2 Abs.2a: in den Monaten Dezember und Jänner ist ein Urlaub im Ausmaß von zwei Wochen oder eines kürzeren Zeitraumes, wenn der Arbeitnehmer nur einen entsprechend kürzeren Urlaubsanspruch erworben hat, durch Betriebsvereinbarung oder Einzelvereinbarung zu vereinbaren und zu halten. Wird das Arbeitsverhältnis in diesem Zeitraum aufgelöst und hat der Arbeitnehmer zum Zeitpunkt der Auflösung einen Urlaubsanspruch erworben, so sind davon jedenfalls zwei Wochen oder ein kürzerer Zeitraum, wenn der Arbeitnehmer nur einen entsprechend kürzeren Urlaubsanspruch erworben hat, als Urlaub zu halten. Das Arbeitsverhältnis verlängert sich um diesen Zeitraum; für die Haltung eines länger als zwei Wochen dauernden Urlaubs gilt Abs.5.
+(6) Der Urlaubsanspruch verfällt, wenn der Arbeitnehmer den Urlaub innerhalb der Urlaubsperiode nicht verbraucht hat. Dieser Verfall tritt nicht ein, wenn der Arbeitnehmer aus Gründen, die nicht von ihm zu vertreten sind, den Urlaub nicht verbrauchen konnte. Nach Wegfall des Hinderungsgrundes ist der Urlaub spätestens vor Ablauf von drei Monaten anzutreten und anschließend zur Gänze zu verbrauchen.
+(7) Der Arbeitgeber hat Aufzeichnungen zu führen, aus denen für jeden Arbeitnehmer hervorgeht,
+- a) der Beginn des Arbeitsverhältnisses;
+- b) die Zeit, in der der Arbeitnehmer seinen bezahlten Urlaub genommen hat;
+- c) das Entgelt, das der Arbeitnehmer für die Dauer des verbrauchten Urlaubs erhalten hat.
 
 ## § 7a
 <!-- {"label":"§ 7a","id":"NOR40040261","since":"1976-12-27","amended_by":"BGBl. Nr. 393/1976"} -->
