@@ -2871,11 +2871,33 @@ sind beendet, wenn der Hauptverband innerhalb von sechs Monaten ab der Übernahm
 (4) Kosten, die von einer Partei durch Mutwillen, Verschleppung oder Irreführung veranlaßt worden sind, hat ihr der Versicherungsträger zum Ersatz aufzuerlegen.
 (5) Lehnt der Versicherungsträger den Kostenersatz gemäß Abs. 2 ganz oder zum Teil ab, so hat er die Ablehnung auf Antrag bescheidmäßig auszusprechen. Ein Kostenersatz gemäß Abs. 4 ist auf jeden Fall bescheidmäßig aufzuerlegen. Gegen Bescheide über Kostenersatz im Verfahren in Verwaltungssachen ist das gegen Bescheide der Versicherungsträger in Verwaltungssachen vorgesehene Rechtsmittel zulässig.
 
+## § 363
+<!-- {"label":"§ 363","id":"NOR12093912","since":"1994-09-01","amended_by":"BGBl. I Nr. 131/2006"} -->
+
+**Unfallsanzeige.**
+§ 363. (1) Die Dienstgeber und die sonstigen meldepflichtigen Personen oder Stellen (§§ 33 bis 37, 39) haben jeden Arbeitsunfall, durch den eine unfallversicherte Person getötet oder mehr als drei Tage völlig oder teilweise arbeitsunfähig geworden ist, längstens binnen fünf Tagen dem zuständigen Träger der Unfallversicherung auf einem von diesem aufzulegenden Vordruck in dreifacher Ausfertigung anzuzeigen. Auf die gleiche Weise haben die meldepflichtigen Personen (Stellen) die Berufskrankheit eines Unfallversicherten binnen fünf Tagen nach dem Beginn der Krankheit (§ 120 Z. 1) dem zuständigen Träger der Unfallversicherung anzuzeigen.
+(2) Der Arzt, der bei einem Versicherten eine Berufskrankheit oder Krankheitserscheinungen feststellt, die den begründeten Verdacht einer solchen Krankheit rechtfertigen, hat diese Feststellung dem zuständigen Träger der Unfallversicherung binnen fünf Tagen auf einem von diesem aufzulegenden Vordruck in dreifacher Ausfertigung anzuzeigen. Der Versicherungsträger hat dem Arzt hiefür eine Vergütung von 80 S zu leisten. Ein Arzt, welcher der ihm obliegenden Verpflichtung zur Erstattung der Anzeige nicht oder nicht rechtzeitig nachkommt, begeht eine Verwaltungsübertretung und ist, wenn er nicht nach anderen Vorschriften einer strengeren Strafe unterliegt, von der Bezirksverwaltungsbehörde mit Geld bis zu 6000 S, im Falle der Uneinbringlichkeit mit Arrest bis zu zwei Wochen zu bestrafen.
+(3) Der Träger der Unfallversicherung hat eine der bei ihm eingelangten Ausfertigungen der Anzeige über einen Arbeitsunfall oder eine Berufskrankheit unverzüglich weiterzuleiten
+- 1. an das zuständige Arbeitsinspektorat, wenn der Unfall (die Berufskrankheit) den Dienstnehmer eines Betriebes betraf, der nach dem Arbeitsinspektionsgesetz 1993, BGBl. Nr. 27, in der jeweils geltenden Fassung dem Wirkungsbereich der Arbeitsinspektion unterliegt;
+- 2. an das Verkehrs-Arbeitsinspektorat, wenn der Unfall (die Berufskrankheit) den Dienstnehmer eines Betriebes betraf, der nach dem Bundesgesetz über die Verkehrs-Arbeitsinspektion, BGBl. Nr. 650/1994, in der jeweils geltenden Fassung dem Wirkungsbereich des Verkehrs-Arbeitsinspektorates unterliegt;
+- 3. an die zuständige Land- und Forstwirtschaftsinspektion, wenn der Unfall (die Berufskrankheit) den Dienstnehmer eines Betriebes betraf, der nach dem Landarbeitsgesetz 1984, BGBl. Nr. 287, in der jeweils geltenden Fassung dem Wirkungsbereich der Land- und Forstwirtschaftsinspektion unterliegt;
+- 4. an die zuständige Berghauptmannschaft, wenn der Unfall (die Berufskrankheit) den Dienstnehmer eines Betriebes betraf, der nach dem Berggesetz 1975 der Aufsicht der Bergbehörde unterliegt.
+Eine weitere Ausfertigung der Anzeige über eine Berufskrankheit hat der Träger der Unfallversicherung dem Arbeitsinspektionsarzt beim Zentralarbeitsinspektorat unverzüglich zu übersenden.
+(4) Die im § 8 Abs. 1 Z. 3 lit. h und i genannten Schulen, Lehranstalten und Universitäten haben jeden Unfall im Sinne des § 175 Abs. 4 oder 5 bzw. § 176 Abs. 1 Z 11 oder 12, durch den eine nach § 8 Abs. 1 Z. 3 lit. h oder i unfallversicherte Person getötet oder körperlich geschädigt worden ist, längstens binnen fünf Tagen dem zuständigen Träger der Unfallversicherung auf einem von diesem aufzulegenden Vordruck in dreifacher Ausfertigung anzuzeigen. Auf die gleiche Weise haben die anzeigepflichtigen Stellen die Berufskrankheit eines nach § 8 Abs. 1 Z. 3 lit. h und i in der Unfallversicherung Teilversicherten binnen fünf Tagen nach dem Beginn der Krankheit (§ 120 Z. 1) dem zuständigen Träger der Unfallversicherung anzuzeigen.
+
 ## § 364
 <!-- {"label":"§ 364","id":"NOR12093913","since":"1956-01-01"} -->
 
 **Erhebung von Arbeitsunfällen durch den Versicherungsträger.**
 § 364. Der Unfallversicherungsträger läßt nach Einlangen einer Unfallsanzeige unverzüglich die Tatsachen feststellen, welche für die Ermittlung, ob und in welcher Höhe eine Entschädigung in Betracht kommt, erforderlich sind.
+
+## § 365
+<!-- {"label":"§ 365","id":"NOR12093914","since":"1994-09-01","amended_by":"BGBl. I Nr. 131/2006"} -->
+
+**Behördliche Erhebung von Arbeitsunfällen.**
+§ 365. (1) Ein Arbeitsunfall ist behördlich zu erheben, wenn es der Träger der Unfallversicherung bei der nach dem Unfallorte zuständigen Bezirksverwaltungsbehörde, sofern es sich aber um Betriebe handelt, die der Aufsicht der Bergbehörde unterstehen, bei der nach dem Unfallorte zuständigen Berghauptmannschaft beantragt.
+(2) Unfallserhebungen sind nach Einlangen des Antrages ohne Verzug und in der Regel an Ort und Stelle vorzunehmen. Der Erhebung ist nach Möglichkeit der Versehrte beizuziehen. Außerdem sind von der Vornahme der Erhebung der Träger der Unfallversicherung, das zuständige Arbeitsinspektorat (Verkehrs-Arbeitsinspektorat, Land- und Forstwirtschaftsinspektion) sowie, wenn der Unfall einen Dienstnehmer betroffen hat, der Dienstgeber und der Betriebsrat (die Vertrauensmänner) des Betriebes zu verständigen. Diese Stellen können sich durch Vertreter an der Erhebung beteiligen. Das Ergebnis der Erhebungen ist dem Unfallversicherungsträger sobald wie möglich mitzuteilen.
+(3) § 21 des Arbeitsinspektionsgesetzes 1993, BGBl. Nr. 27, und § 21 des Bundesgesetzes über die Verkehrs-Arbeitsinspektion, BGBl. Nr. 650/1994, beide in der jeweils geltenden Fassung, sowie die auf Grund des § 92 des Landarbeitsgesetzes 1984, BGBl. Nr. 287, in der jeweils geltenden Fassung erlassenen Ausführungsbestimmungen werden durch die Abs. 1 und 2 nicht berührt.
 
 ## § 366
 <!-- {"label":"§ 366","id":"NOR12093915","since":"1956-01-01"} -->
