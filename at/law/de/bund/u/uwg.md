@@ -274,19 +274,17 @@ VERWALTUNGSRECHTLICHE BESTIMMUNGEN
 (3) Wer dem im Abs. 1 ausgesprochenen Verbot und den Vorschriften der auf Grund des Abs. 2 erlassenen Verordnungen zuwiderhandelt, begeht eine Verwaltungsübertretung und ist von der Bezirksverwaltungsbehörde mit Geldstrafe bis zu 40 000 S zu bestrafen.
 
 ## § 32
-<!-- {"label":"§ 32","id":"NOR12036005","since":"1992-04-01","amended_by":"BGBl. Nr. 147/1992"} -->
+<!-- {"label":"§ 32","id":"NOR40009466","since":"2000-09-01","amended_by":"BGBl. I Nr. 55/2000"} -->
 
-4. Vorschriften über Kennzeichnungen
-§ 32. (1) Mit Verordnung kann angeordnet werden, daß bestimmte Waren
+**4. Vorschriften über Kennzeichnungen**
+§ 32. (1) Mit Verordnung kann angeordnet werden, dass bestimmte Waren
 - 1. nur in vorgeschriebenen Mengen, Verpackungen oder unter Einhaltung eines bestimmten Verhältnisses zwischen Verpackungsgröße und Füllmenge,
 - 2. nur unter Ersichtlichmachung
   - a) des Namens (Firma) und des Geschäftssitzes des Erzeugers oder Händlers,
   - b) der Menge (Gewicht, Maß, Zahl),
   - c) der Beschaffenheit (einschließlich der für die Verwendung wesentlichen Angaben),
-  - d) der für den ordnungsgemäßen Gebrauch und die Pflege wesentlichen Angaben,
-  - e) des Preises für Waren, die nicht dem Preisauszeichnungsgesetz, BGBl. Nr. 146/1992, in der jeweils geltenden Fassung unterliegen,
-  - f) des Preises in Beziehung auf bestimmte Gewichts- oder Mengeneinheiten sowie
-  - g) der örtlichen Herkunft
+  - d) der für den ordnungsgemäßen Gebrauch und die Pflege wesentlichen Angaben sowie
+  - e) der örtlichen Herkunft
 gewerbsmäßig feilgehalten oder sonst in Verkehr gesetzt werden dürfen.
 (2) Mit Verordnung kann angeordnet werden, daß bestimmte Dienstleistungen
 - 1. nur in vorgeschriebenen Mengeneinheiten (insbesondere Leistungs-, Maß- oder Zeiteinheiten),
