@@ -28,7 +28,7 @@ language_status: "official"
 § 3. Diese Verordnung tritt mit 1. Jänner 1998 in Kraft.
 
 ## Anl. 1
-<!-- {"label":"Anl. 1","id":"NOR12140553","since":"1998-01-01"} -->
+<!-- {"label":"Anl. 1","id":"NOR40048551","since":"2003-12-31","amended_by":"BGBl. II Nr. 607/2003"} -->
 
 Anhang
 1. Stoffe des Anhangs III des Übereinkommens der Vereinten Nationen
@@ -71,6 +71,7 @@ Fencamfamin 32,0
 Fenproporex 8,0
 Fludiazepam 0,3
 Flurazepam 12,0
+GHB 200,0
 Halazepam 40,0
 Haloxazolam 3,0
 Ketazolam 12,0
