@@ -1213,7 +1213,7 @@ Behandlung durch Personen, die gemäß § 7 des Bundesgesetzes über die Regelun
 (5) Ein Kostenzuschuß für die Hilfe eines selbständig tätigen approbierten Arztes (§ 44 Abs. 1 des Ärztegesetzes 1998), der nicht gemäß Artikel 36 Abs. 2 der Richtlinie 93/16/EWG das Recht erworben hat, den ärztlichen Beruf als Arzt für Allgemeinmedizin im Rahmen eines Sozialversicherungssystems auszuüben, ist ausgeschlossen.
 
 ## § 89
-<!-- {"label":"§ 89","id":"NOR40027132","since":"2002-01-01","amended_by":"BGBl. I Nr. 3/2002"} -->
+<!-- {"label":"§ 89","id":"NOR40120797","since":"2002-04-20","amended_by":"BGBl. I Nr. 61/2010"} -->
 
 **Gewährung der Pflege in Krankenanstalten, die über Landesfonds finanziert werden, oder der medizinischen Hauskrankenpflege**
 § 89. (1) Pflege in der allgemeinen Gebührenklasse einer Krankenanstalt, die über Landesfonds finanziert wird (landesfondsfinanzierte Krankenanstalt), ist, sofern im Sprengel der für den Erkrankten zuständigen Landesstelle eine solche Krankenanstalt besteht und der Erkrankte nicht mit seiner Zustimmung in einer anderen Krankenanstalt untergebracht wird, zu gewähren, wenn und solange es die Art der Krankheit erfordert. § 84 gilt entsprechend. Wenn und solange es die Art der Krankheit zuläßt, ist anstelle von Anstaltspflege medizinische Hauskrankenpflege zu gewähren (§ 94). Die Anstaltspflege kann auch gewährt werden, wenn die Möglichkeit einer medizinischen Hauskrankenpflege nicht gegeben ist.
@@ -1223,7 +1223,7 @@ Behandlung durch Personen, die gemäß § 7 des Bundesgesetzes über die Regelun
 - c) wenn der Erkrankte wiederholt den Bestimmungen der Krankenordnung zuwidergehandelt hat, oder
 - d) wenn es sich um eine ansteckende Krankheit handelt.
 (3) Ist die Anstaltspflege oder die medizinische Hauskrankenpflege nicht durch die Notwendigkeit ärztlicher Behandlung bedingt (Asylierung), so wird sie nicht gewährt.
-(4) Als Anstaltspflege gilt nicht die Unterbringung in einem Heim für Genesende, die ärztlicher Behandlung und besonderer Pflege bedürfen (§ 2 Abs. 1 Z. 3 Krankenanstaltengesetz, BGBl. Nr. 1/1957), in einer Pflegeanstalt für chronisch Kranke, die ärztlicher Betreuung und besonderer Pflege bedürfen (§ 2 Abs. 1 Z. 4 Krankenanstaltengesetz, BGBl. Nr. 1/1957), oder in einer Sonderkrankenanstalt, die vorwiegend der Rehabilitation von Versicherten dient.
+(4) Als Anstaltspflege gilt nicht die Unterbringung in einem Heim für Genesende, die ärztlicher Behandlung und besonderer Pflege bedürfen (§ 2 Abs. 1 Z. 3 des Bundesgesetzes über Krankenanstalten und Kuranstalten – KAKuG, BGBl. Nr. 1/1957), in einer Pflegeanstalt für chronisch Kranke, die ärztlicher Betreuung und besonderer Pflege bedürfen (§ 2 Abs. 1 Z. 4 KAKuG), oder in einer Sonderkrankenanstalt, die vorwiegend der Rehabilitation von Versicherten dient.
 (5) Sofern der körperliche Zustand des Erkrankten oder die Entfernung seines Wohnsitzes seine Beförderung in die oder aus der Anstalt erfordert, sind auch die notwendigen Kosten einer solchen Beförderung vom Versicherungsträger unter Bedachtnahme auf § 85 Abs. 4 zu übernehmen.
 
 ## § 90
@@ -3522,11 +3522,11 @@ Name (Familienname und Vorname), Versicherungsnummer und Anschrift
 (3) Die Bediensteten sind an die Verschwiegenheitspflicht auch im Verhältnis außer Dienst, im Ruhestand sowie nach Auflösung des Dienstverhältnisses gebunden.
 
 ## § 219a
-<!-- {"label":"§ 219a","id":"NOR40027161","since":"2002-01-01","amended_by":"BGBl. I Nr. 3/2002"} -->
+<!-- {"label":"§ 219a","id":"NOR40120851","since":"2002-04-20","amended_by":"BGBl. I Nr. 61/2010"} -->
 
 **Abschnitt IX**
 **Elektronische Datenverarbeitung**
-§ 219a. Der Versicherungsträger ist insoweit zur Ermittlung, Verarbeitung und Übermittlung von personenbezogenen Daten im Sinne des Datenschutzgesetzes 2000 ermächtigt, als dies zur Erfüllung der ihm gesetzlich übertragenen Aufgaben eine wesentliche Voraussetzung ist. Zu den ihm gesetzlich übertragenen Aufgaben zählt auch die Übermittlung der bei der Einhebung der im § 27a des Krankenanstaltengesetzes vorgesehenen Kostenbeiträge notwendigen Daten.
+§ 219a. Der Versicherungsträger ist insoweit zur Ermittlung, Verarbeitung und Übermittlung von personenbezogenen Daten im Sinne des Datenschutzgesetzes 2000 ermächtigt, als dies zur Erfüllung der ihm gesetzlich übertragenen Aufgaben eine wesentliche Voraussetzung ist. Zu den ihm gesetzlich übertragenen Aufgaben zählt auch die Übermittlung der bei der Einhebung der im § 27a des Bundesgesetzes über Krankenanstalten und Kuranstalten vorgesehenen Kostenbeiträge notwendigen Daten.
 
 ## § 220
 <!-- {"label":"§ 220","id":"NOR40006332","since":"1979-01-01"} -->
