@@ -46,12 +46,6 @@ language_status: "official"
 
 § 4. Das Bundesministerium für Handel und Wiederaufbau kann für den Bergbau Ausnahmen von der Feiertagsruhe bewilligen.
 
-## Art. 2 § 5
-<!-- {"label":"Art. 2 § 5","id":"NOR12094417","since":"1984-07-01"} -->
-
-Artikel II.
-§ 5. (Anm.: aufgehoben durch § 31 Z 9, BGBl. Nr. 144/1983.)
-
 ## Art. 3 § 6
 <!-- {"label":"Art. 3 § 6","id":"NOR12094418","since":"1957-07-12"} -->
 
