@@ -13,11 +13,11 @@ language_status: "official"
 # Gasölkennzeichnungsverordnung
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR40025468","since":"2001-12-20"} -->
+<!-- {"label":"§ 1","id":"NOR40048726","since":"2003-12-31","amended_by":"BGBl. II Nr. 617/2003"} -->
 
 § 1. Gasöl, das besonders zu kennzeichnen ist, sind folgende Kennzeichnungsstoffe, jeweils gleichmäßig verteilt, beizumengen:
 - 1. Ein benzinlöslicher roter Farbstoff in einer solchen Menge, dass ein Gemisch aus einem Teil gefärbtem und zehn Teilen ungefärbtem Gasöl eine noch mit freiem Auge erkennbar rote oder rötliche Färbung aufweist;
-- 2. auf 1 000 Liter Gasöl bei 15 °C mindestens 6 Gramm N-Ethyl-N-[2-(1-Isobutoxyethoxy)ethyl]-4-(phenylazo)anilin (Identifizierung nach dem Colour Index: Solvent Yellow 124).
+- 2. auf 1 000 Liter Gasöl bei 15 °C mindestens 6 und höchstens 9 Gramm N-Ethyl-N-[2-(1-Isobutoxyethoxy)ethyl]-4-(phenylazo) anilin (Identifizierung nach dem Colour Index: Solvent Yellow 124).
 
 ## § 2
 <!-- {"label":"§ 2","id":"NOR40025470","since":"2001-12-20"} -->
@@ -27,6 +27,7 @@ language_status: "official"
 (3) Wurden nach der Verordnung BGBl. Nr. 5/1995 gekennzeichnetes Gasöl oder Gemische von nach dieser Verordnung und nach der Verordnung BGBl. Nr. 5/1995 gekennzeichnetem Gasöl vor dem 1. August 2002 in den freien Verkehr entnommen oder übergeführt, gelten sie als nach dieser Verordnung gekennzeichnetes Gasöl. Die Vermischung von nach dieser Verordnung und nach der Verordnung BGBl. Nr. 5/1995 gekennzeichnetem Gasöl gilt nicht als Beeinträchtigung der Kennzeichnung.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR40025469","since":"2001-12-20"} -->
+<!-- {"label":"§ 3","id":"NOR40048727","since":"2003-12-31","amended_by":"BGBl. II Nr. 617/2003"} -->
 
-§ 3. Durch diese Verordnung werden die Richtlinie 95/60/EG des Rates vom 27. November 1995 über die steuerliche Kennzeichnung von Gasöl und Kerosin, ABl. Nr. L 291 vom 6. Dezember 1995, S 46, sowie die Entscheidung 2001/574/EG der Kommission vom 13. Juli 2001 zur Bestimmung eines gemeinsamen Stoffs zur steuerlichen Kennzeichnung von Gasölen und Kerosin, ABl. Nr. L 203 vom 28. Juli 2001, S 20, in der Fassung der Berichtigung ABl. Nr. L 208 vom 1. August 2001, S 48, umgesetzt.
+§ 3. (1) Durch diese Verordnung werden die Richtlinie 95/60/EG des Rates vom 27. November 1995 über die steuerliche Kennzeichnung von Gasöl und Kerosin, ABl. Nr. L 291 vom 6. Dezember 1995, S 46, sowie die Entscheidung 2001/574/EG der Kommission vom 13. Juli 2001 zur Bestimmung eines gemeinsamen Stoffs zur steuerlichen Kennzeichnung von Gasölen und Kerosin, ABl. Nr. L 203 vom 28. Juli 2001, S 20, in der Fassung der Berichtigung ABl. Nr. L 208 vom 1. August 2001, S 48, umgesetzt.
+(2) § 1 Z 2 in der Fassung des BGBl. II Nr. 617/2003 ist ab 1. Jänner 2004 anzuwenden.
