@@ -1418,21 +1418,16 @@ von der Hilfe zur Entlastung der Wöchnerin verrichtet wird.
 § 102. Die Pensionsversicherung trifft Vorsorge für die Versicherungsfälle des Alters, der Erwerbsunfähigkeit und des Todes sowie für die Rehabilitation und für Maßnahmen der Gesundheitsvorsorge.
 
 ## § 103
-<!-- {"label":"§ 103","id":"NOR40011611","since":"2000-07-01","amended_by":"BGBl. I Nr. 43/2000"} -->
+<!-- {"label":"§ 103","id":"NOR40043376","since":"2004-07-01","amended_by":"BGBl. I Nr. 71/2003"} -->
 
 **Leistungen**
-§ 103. (1) In der Pensionsversicherung nach diesem Bundesgesetz sind zu gewähren:
-- 1. aus den Versicherungsfällen des Alters
-  - a) die Alterspension (§ 121),
-  - b) die vorzeitige Alterspension bei langer Versicherungsdauer (§ 122),
-  - c) die vorzeitige Alterspension bei Arbeitslosigkeit (§ 122a),
-  - d) die Gleitpension (§ 122b);
-(Anm.: lit. e aufgehoben durch BGBl. I Nr. 43/2000)
-- 2. aus dem Versicherungsfall der Erwerbsunfähigkeit die Erwerbsunfähigkeitspension (§ 123);
+§103. (1) In der Pensionsversicherung nach diesem Bundesgesetz sind zu gewähren:
+- 1. aus dem Versicherungsfall des Alters die Alterspension;
+- 2. aus dem Versicherungsfall der Erwerbsunfähigkeit die Erwerbsunfähigkeitspension (§123);
 - 3. aus dem Versicherungsfall des Todes
-  - a) die Hinterbliebenenpensionen (§ 126),
-  - b) die Abfindung (§ 139a).
-(2) Der Versicherungsträger trifft überdies Maßnahmen der Rehabilitation (§ 150a); er kann Maßnahmen der Gesundheitsvorsorge (§ 161) treffen.
+  - a) die Hinterbliebenenpensionen (§126),
+  - b) die Abfindung (§139a).
+(2) Der Versicherungsträger trifft überdies Maßnahmen der Rehabilitation (§150a); er kann Maßnahmen der Gesundheitsvorsorge (§161) treffen.
 
 ## § 104
 <!-- {"label":"§ 104","id":"NOR40006135","since":"1996-09-01","amended_by":"BGBl. I Nr. 140/1998"} -->
@@ -1599,7 +1594,7 @@ Beitragszeit der freiwilligen Versicherung.
   - a) die Z 1 und 3 anzuwenden, so ist dieser Monat als Versicherungsmonat sowohl gemäß Z 1 als auch gemäß Z 3 zu zählen;
 
 ## § 110a
-<!-- {"label":"§ 110a","id":"NOR40034970","since":"2002-09-01","amended_by":"BGBl. I Nr. 142/2002"} -->
+<!-- {"label":"§ 110a","id":"NOR40043378","since":"2004-07-01","amended_by":"BGBl. I Nr. 71/2003"} -->
 
 **Berücksichtigung von Versicherungsmonaten**
 § 110a. (1) Für die Bildung der Bemessungsgrundlagen (§§ 113 und 114), die Berücksichtigung der Bemessungsgrundlagen bei der Berechnung des Steigerungsbetrages (§ 116), die Berücksichtigung der Beitragsgrundlagen in der Bemessungsgrundlage (§ 118) und für die Bemessung des Steigerungsbetrages (§ 130) sind Versicherungsmonate, die sich zeitlich decken, nur einfach zu zählen, wobei folgende Reihenfolge gilt:
@@ -1608,7 +1603,7 @@ leistungswirksamer Ersatzmonat mit Ausnahme von Ersatzmonaten nach den §§ 107a
 Beitragsmonat der freiwilligen Versicherung,
 Ersatzmonat nach den §§ 107a und 107b,
 leistungsunwirksamer Ersatzmonat.
-(2) Für die Feststellung und Erfüllung der Wartezeit (§ 111) und für die Erfüllung der Anspruchsvoraussetzungen nach den §§ 122 Abs. 1 Z 2, 122a Abs. 1 Z 2 und 122b Abs. 1 Z 1 sind Versicherungsmonate, die sich zeitlich decken, nur einfach zu zählen, wobei folgende Reihenfolge gilt:
+(2) Für die Feststellung und Erfüllung der Wartezeit (§ 111) sind Versicherungsmonate, die sich zeitlich decken, nur einfach zu zählen, wobei folgende Reihenfolge gilt:
 Beitragsmonat der Pflichtversicherung,
 Ersatzmonat nach den §§ 107a und 107b, der als Beitragsmonat (der Pflichtversicherung) zu berücksichtigen ist,
 leistungswirksamer Ersatzmonat mit Ausnahme von Ersatzmonaten nach den §§ 107a und 107b,
@@ -1618,7 +1613,7 @@ leistungsunwirksamer Ersatzmonat.
 (3) Wurden für einen vollen Kalendermonat, der als leistungsunwirksamer Ersatzmonat anzusehen ist, Beiträge einer freiwilligen Versicherung in der Pensionsversicherung ausgenommen die Höherversicherung, geleistet, ist dieser Kalendermonat für die Bemessung des Steigerungsbetrages (§ 130) als leistungswirksamer Ersatzmonat zu zählen.
 
 ## § 111
-<!-- {"label":"§ 111","id":"NOR40050061","since":"2004-01-01","amended_by":"BGBl. I Nr. 145/2003"} -->
+<!-- {"label":"§ 111","id":"NOR40050062","since":"2004-07-01","amended_by":"BGBl. I Nr. 145/2003"} -->
 
 **Wartezeit**
 § 111. (1) Der Anspruch auf jede der im § 103 Abs. 1 angeführten Leistungen ist, abgesehen von den im 2. Unterabschnitt festgesetzten besonderen Voraussetzungen, an die allgemeine Voraussetzung geknüpft, daß die Wartezeit durch Versicherungsmonate, ausgenommen Zeiten einer Selbstversicherung gemäß § 16a des Allgemeinen Sozialversicherungsgesetzes, soweit sie zwölf Versicherungsmonate überschreiten, im Sinne des § 110 erfüllt ist.
@@ -1798,35 +1793,17 @@ Ist ein Pensionist gleichzeitig Versicherter, so gilt er für die Feststellung d
 (Anm.: Z 3 aufgehoben durch BGBl. I Nr. 101/2000)
 
 ## § 121
-<!-- {"label":"§ 121","id":"NOR40018031","since":"2001-04-18","amended_by":"BGBl. I Nr. 33/2001"} -->
+<!-- {"label":"§ 121","id":"NOR40043383","since":"2004-07-01","amended_by":"BGBl. I Nr. 71/2003"} -->
 
 **2. Unterabschnitt**
 **Besondere Bestimmungen**
 **Alterspension**
 § 121. (1) Anspruch auf Alterspension hat der Versicherte nach Vollendung des 65. Lebensjahres (Regelpensionsalter), die Versicherte nach Vollendung des 60. Lebensjahres (Regelpensionsalter), wenn die Wartezeit (§ 111) erfüllt ist.
-(Anm.: Abs. 2 aufgehoben durch BGBl. I Nr. 101/2000)
-(3) Ein Antrag auf Alterspension gemäß Abs. 1 ist nicht zulässig, wenn bereits Anspruch auf eine vorzeitige Alterspension bei Arbeitslosigkeit (§ 122 a), eine vorzeitige Alterspension bei langer Versicherungsdauer (§ 122) oder eine Gleitpension (§ 122b) besteht.
-
-## § 122
-<!-- {"label":"§ 122","id":"NOR40023090","since":"2002-01-01"} -->
-
-**Vorzeitige Alterspension bei langer Versicherungsdauer**
-§ 122. (1) Anspruch auf vorzeitige Alterspension bei langer Versicherungsdauer hat der Versicherte nach Vollendung des 738. Lebensmonates, die Versicherte nach Vollendung des 678. Lebensmonates, wenn
-- 1. die Wartezeit (§ 111) erfüllt ist,
-  - 2. a) am Stichtag 450 für die Bemessung der Leistung zu berücksichtigende Versicherungsmonate oder
-  - b) 420 Beitragsmonate der Pflichtversicherung erworben sind, wobei die im § 111 Abs. 7 genannten Ersatzzeiten als Beitragszeiten der Pflichtversicherung gelten,
-(Anm.: Z 3 aufgehoben durch BGBl. Nr. 201/1996)
-- 4. der (die) Versicherte am Stichtag (§ 104 Abs. 2) weder der Pflichtversicherung in der Pensionsversicherung nach diesem Bundesgesetz, dem Allgemeinen Sozialversicherungsgesetz, dem Gewerblichen Sozialversicherungsgesetz und (oder) dem Bundesgesetz über die Sozialversicherung freiberuflich selbständig Erwerbstätiger unterliegt noch aus sonstigen selbständigen oder unselbständigen Erwerbstätigkeiten ein Erwerbseinkommen bezieht, das das gemäß § 5 Abs. 2 des Allgemeinen Sozialversicherungsgesetzes jeweils in Betracht kommende Monatseinkommen übersteigt. Eine Pflichtversicherung auf Grund einer Beschäftigung als Hausbesorger im Sinne des Hausbesorgergesetzes bleibt hiebei außer Betracht, sofern das aus dieser Beschäftigung erzielte Entgelt das nach § 5 Abs. 2 des Allgemeinen Sozialversicherungsgesetzes jeweils in Betracht kommende Monatseinkommen nicht übersteigt; das gleiche gilt für eine Pflichtversicherung in der Pensionsversicherung nach diesem Bundesgesetz, wenn der Einheitswert des land(forst)wirtschaftlichen Betriebes 2 400 € nicht übersteigt. Eine Pflichtversicherung für die Zeit des Bezuges einer Ersatzleistung für Urlaubsentgelt (Urlaubsabfindung, Urlaubsentschädigung) gemäß § 11 Abs. 2 zweiter Satz des Allgemeinen Sozialversicherungsgesetzes bleibt ebenfalls außer Betracht.
-(2) Die Pension gemäß Abs. 1 fällt mit dem Tag weg, an dem der (die) Versicherte eine Erwerbstätigkeit ausübt, die das Entstehen eines Anspruches gemäß Abs. 1 Z 4 ausschließen würde. Ist die Pension aus diesem Grund weggefallen und endet die Erwerbstätigkeit, so lebt die Pension auf die dem Versicherungsträger erstattete Anzeige über das Ende der Erwerbstätigkeit im früher gewährten Ausmaß mit dem dem Ende der Erwerbstätigkeit folgenden Tag wieder auf. Zeiten, in denen die Pflichtversicherung in der Pensionsversicherung
-- 1. nach § 471h ASVG trotz Nichtüberschreitung der Geringfügigkeitsgrenze (§ 5 Abs. 2 ASVG) oder
-- 2. nach § 2 Abs. 1 Z 4 GSVG trotz Nichtüberschreitung des zwölffachen Betrages nach § 5 Abs. 2 Z 2 ASVG bei Einkünften nach § 25 Abs. 1 GSVG aus dieser Erwerbstätigkeit
-(weiter) besteht, führen nicht zum Wegfall der Pension; in den Fällen der Z 2 gilt dies jedoch nur dann, wenn sowohl die Aufnahme der Ausübung der Erwerbstätigkeit als auch deren Unterbrechung oder Beendigung rechtzeitig (§ 18 GSVG) gemeldet wird.
-(3) Als Zeiten einer Erwerbstätigkeit im Sinne des Abs. 2 gelten auch Zeiten des Bezuges einer Ersatzleistung für Urlaubsentgelt (Urlaubsabfindung, Urlaubsentschädigung).
-(4) Bei Vollendung des 65. Lebensjahres bei männlichen Versicherten, des 60. Lebensjahres bei weiblichen Versicherten, ist die gemäß § 130 ermittelte Pension zu diesem Zeitpunkt gemäß § 134 zu erhöhen; sie gebührt ab dem folgenden Monatsersten als Alterspension gemäß § 121 Abs. 1.
-(5) Ein Antrag auf vorzeitige Alterspension bei langer Versicherungsdauer gemäß Abs. 1 ist nicht zulässig, wenn bereits ein bescheidmäßig zuerkannter Anspruch auf eine Pension aus einer gesetzlichen Pensionsversicherung mit Ausnahme von Pensionen aus dem Versicherungsfall des Todes besteht.
+(Anm.: Abs. 2 aufgehoben)
+(Anm.: Abs. 3 aufgehoben durch BGBl. I Nr. 71/2003)
 
 ## § 123
-<!-- {"label":"§ 123","id":"NOR40050064","since":"2004-01-01","amended_by":"BGBl. I Nr. 145/2003"} -->
+<!-- {"label":"§ 123","id":"NOR40050066","since":"2004-07-01","amended_by":"BGBl. I Nr. 145/2003"} -->
 
 **Erwerbsunfähigkeitspension**
 § 123. (1) Anspruch auf Erwerbsunfähigkeitspension hat der (die) Versicherte, wenn
@@ -1981,7 +1958,7 @@ sofern und solange die Frau (der Mann) nicht eine neue Ehe geschlossen hat.
 (2) Der Kinderzuschuß beträgt 29,07 € monatlich.
 
 ## § 136
-<!-- {"label":"§ 136","id":"NOR40050070","since":"2004-01-01","amended_by":"BGBl. II Nr. 611/2003"} -->
+<!-- {"label":"§ 136","id":"NOR40060118","since":"2004-07-01","amended_by":"BGBl. I Nr. 142/2004"} -->
 
 **Witwen(Witwer)pension, Ausmaß**
 § 136. (1) Das Ausmaß der Witwen(Witwer)pension ergibt sich aus einem Hundertsatz der Pension des (der) Versicherten. Als Pension gilt, wenn der (die) Versicherte im Zeitpunkt des Todes
@@ -3466,7 +3443,7 @@ Name (Familienname und Vorname), Versicherungsnummer und Anschrift
 (3) Das Verfahren der Übermittlung und der Zeitpunkt der erstmaligen Übermittlung von den in Abs. 1 genannten Daten sind vom Bundesminister für Finanzen im Einvernehmen mit dem Bundesminister für Umwelt, Jugend und Familie und dem Bundesminister für Arbeit und Soziales nach Maßgabe der technisch-organisatorischen Möglichkeiten zu bestimmen.
 
 ## § 217b
-<!-- {"label":"§ 217b","id":"NOR40006328","since":"1995-01-01","amended_by":"BGBl. Nr. 132/1995"} -->
+<!-- {"label":"§ 217b","id":"NOR40055187","since":"2004-07-01","amended_by":"BGBl. I Nr. 105/2004"} -->
 
 **Mitwirkung für Zwecke der Ermittlung der Höhe der Witwen(Witwer)pension**
 § 217b. Die zur Durchführung der im § 136 Abs. 5 genannten Rechtsvorschriften zuständigen Stellen gelten für Zwecke der Ermittlung der Höhe der Witwen(Witwer)pension als Versicherungsträger im Sinne des § 171.
@@ -4445,7 +4422,7 @@ gebührt zu der für Februar 2001 auszuzahlenden Pension eine zusätzliche Ausgl
 (2) § 26 Abs. 1a in der Fassung der Z 3 tritt rückwirkend mit Ablauf des 31. März 2003 außer Kraft.
 
 ## § 287
-<!-- {"label":"§ 287","id":"NOR40060121","since":"2004-01-01","amended_by":"BGBl. I Nr. 142/2004"} -->
+<!-- {"label":"§ 287","id":"NOR40060122","since":"2004-07-01","amended_by":"BGBl. I Nr. 142/2004"} -->
 
 **Schlussbestimmungen zu Art. 75 Teil 2 des Budgetbegleitgesetzes 2003, BGBl. I Nr. 71**
 § 287. (1) Es treten in Kraft:
