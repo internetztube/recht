@@ -2385,6 +2385,12 @@ Die Anwartschaft (Pension) darf das im § 132 Abs. 5 und den darauf beruhenden R
 - 2. mit 1. Oktober 2001, die §§ 1 Abs. 1 Z 18 und 19, 5 Abs. 1 Z 4, 6 Abs. 1 Z 3, 13 Abs. 1 Z 6 und 7, 19 Abs. 1 Z 5 und 6, 26 Abs. 1 Z 4 und 5, 30a in der Fassung der Z 10a und 84 in der Fassung des Bundesgesetzes BGBl. I Nr. 102/2001.
 (2) § 151a tritt mit Ablauf des 31. Juli 2001 außer Kraft.
 
+## § 201
+<!-- {"label":"§ 201","id":"NOR40021562","since":"2001-08-08","amended_by":"BGBl. I Nr. 103/2001"} -->
+
+Schlussbestimmung zum Bundesgesetz BGBl. I Nr. 103/2001
+§ 201. Die §§ 1 Abs. 1 Z 18 und 19, 3 Z 3 und 4, 5 Abs. 1 Z 5 und 6 sowie 6 Abs. 1 Z 4 und 5 in der Fassung des Bundesgesetzes BGBl. I Nr. 103/2001 treten mit 1. Jänner 2002 in Kraft.
+
 ## Art. 2
 <!-- {"label":"Art. 2","id":"NOR12161195","since":"1990-07-01"} -->
 
