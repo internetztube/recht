@@ -264,7 +264,7 @@ Allgemeine Seniorenförderung
 § 26. Bei den in diesem Bundesgesetz verwendeten personenbezogenen Bezeichnungen (zB Senioren) gilt die gewählte Form für beide Geschlechter.
 
 ## § 27
-<!-- {"label":"§ 27","id":"NOR40009836","since":"2000-07-12","amended_by":"BGBl. I Nr. 46/2000"} -->
+<!-- {"label":"§ 27","id":"NOR40019326","since":"2001-07-11","amended_by":"BGBl. I Nr. 68/2001"} -->
 
 Inkrafttreten, Übergangsbestimmungen
 § 27. (1) Dieses Bundesgesetz tritt mit 1. Juli 1998 in Kraft.
@@ -274,6 +274,7 @@ Inkrafttreten, Übergangsbestimmungen
 - a) die Funktion der für die laufende Funktionsperiode gemäß § 4 Abs. 2 Z 1 bis 3 bestellten Beiratsmitglieder unbeschadet § 9 aufrecht bleibt und
 - b) die Funktion der gemäß § 4 Abs. 2 Z 4 und 5 in der Fassung vor Inkrafttreten des Bundesgesetzes BGBl. I Nr. 46/2000 bestellten weiteren Beiratsmitglieder mit der Neubestellung der Beiratsmitglieder gemäß § 4 Abs. 2 Z 4 und 5 endet, die binnen drei Monaten ab Kundmachung dieses Bundesgesetzes zu erfolgen hat.
 (5) Der gemäß § 24 zwischen der Republik Österreich und dem Österreichischen Seniorenrat abgeschlossene Vertrag über die Führung der Bürogeschäfte der Seniorenkurie, die Vergabe von Förderungen gemäß § 19 und die Abwicklung und die Kontrolle der Förderungen sowie die gemäß § 19 Abs. 4 erlassenen Richtlinien bleiben unberührt.
+(6) § 19 Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 68/2001 tritt mit 1. Jänner 2002 in Kraft.
 
 ## § 28
 <!-- {"label":"§ 28","id":"NOR40009837","since":"2000-07-12","amended_by":"BGBl. I Nr. 46/2000"} -->
