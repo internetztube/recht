@@ -12,6 +12,35 @@ language_status: "official"
 
 # Auslandsrenten-Übernahmegesetz
 
+## § 1
+<!-- {"label":"§ 1","id":"NOR12094525","since":"1961-01-01","amended_by":"BGBl. Nr. 114/1962"} -->
+
+**ABSCHNITT I.**
+**Gemeinsame Bestimmungen.**
+**Sachlicher Geltungsbereich.**
+§ 1. (1) Dieses Bundesgesetz regelt unbeschadet zwischenstaatlicher Vereinbarungen, ob und inwieweit zu berücksichtigen sind
+- 1. in der österreichischen Pensions(Renten)versicherung
+  - a) Rentenansprüche und Versicherungszeiten, die vor dem 27. November 1961 in Rentenversicherungen anderer Staaten (§ 1 Abs. 3) nach dem Recht dieser Staaten erworben worden sind,
+  - b) nicht als Versicherungszeiten nach lit. a geltende Zeiten einer Beschäftigung, die vor dem 27. November 1961 in Gebieten anderer Staaten (§ 1 Abs. 3) zurückgelegt worden sind, und vor diesem Zeitpunkt zurückgelegte sonstige Zeiten;
+- 2. in der österreichischen Unfallversicherung Leistungsansprüche
+aus Arbeitsunfällen (Berufskrankheiten), die vor dem 27. November 1961 in Gebieten anderer Staaten (§ 1 Abs. 3) eingetreten sind.
+(2) Rentenansprüche und Zeiten nach Abs. 1 Z 1 sowie Leistungsansprüche aus Arbeitsunfällen (Berufskrankheiten) nach Abs. 1 Z 2 sind in der österreichischen Pensions(Renten)versicherung beziehungsweise in der österreichischen Unfallversicherung nur insoweit zu berücksichtigen, als sie nicht von Versicherungsträgern in der Bundesrepublik Deutschland zu übernehmen sind.
+(3) Als Gebiete anderer Staaten nach Abs. 1 gelten Gebiete, die am 31. Dezember 1937 zum Territorium der nachstehenden Staaten gehört haben: Albanien, Bulgarien, Freie Stadt Danzig, Deutsches Reich, Estland, Jugoslawien, Lettland, Litauen, Polen, Rumänien, Tschechoslowakei, Ungarn, Union der Sozialistischen Sowjetrepubliken.
+(4) Als Zeiten nach Abs. 1 Z 1 lit. a gelten auch Zeiten, die im Zusammenhang mit einer Beschäftigung in einem Gebiet im Sinne des Abs. 3, aber außerhalb dieses Gebietes zurückgelegt worden sind, wenn die Beschäftigung einer Rentenversicherung unterlegen ist.
+(5) Als Arbeitsunfälle (Berufskrankheiten) nach Abs. 1 Z 2 gelten auch Arbeitsunfälle (Berufskrankheiten), die im Zusammenhang mit einer Beschäftigung in einem Gebiet im Sinne des Abs. 3 außerhalb dieses Gebietes eingetreten sind, wenn die Beschäftigung einer Unfallversicherung unterlegen ist.
+
+## § 2
+<!-- {"label":"§ 2","id":"NOR12094526","since":"1961-01-01","amended_by":"BGBl. Nr. 114/1962"} -->
+
+**Persönlicher Geltungsbereich.**
+§ 2. (1) Die Regelung nach § 1 gilt, soweit nichts anderes bestimmt ist, für Personen,
+- a) die sich am 11. Juli 1953, am 1. Jänner 1961 oder am 27. November 1961 im Gebiete der Republik Österreich nicht nur vorübergehend aufgehalten haben und an dem danach in Betracht kommenden Tag entweder österreichische oder deutsche Staatsangehörige waren oder als Volksdeutsche (Personen deutscher Sprachzugehörigkeit, die staatenlos sind oder deren Staatsangehörigkeit ungeklärt ist) anzusehen sind,
+- b) die als deutsche Staatsangehörige oder Volksdeutsche im Sinne der lit. a anzusehen sind, wenn ihnen die Einreise nach Österreich bis zum 27. November 1961 bewilligt wurde, und die nachweislich ohne ihr Verschulden erst später in das Gebiet der Republik Österreich einreisen konnten,
+- c) die als österreichische Staatsangehörige nachweislich ohne ihr Verschulden ihren Wohnsitz erst nach dem 27. November 1961 in das Gebiet der Republik Österreich verlegen konnten,
+- d) die als österreichische oder deutsche Staatsangehörige oder als Volksdeutsche im Sinne der lit. a nach dem 27. November 1961 aus der Kriegsgefangenschaft oder Zivilinternierung in die Republik Österreich entlassen wurden.
+Eine nur vorübergehende Unterbrechung des Inlandsaufenthaltes bis zur Dauer von neun Monaten hat außer Betracht zu bleiben.
+(2) Bei der Anwendung der Bestimmungen des Abs. 1 sind Bestimmungen in zwischenstaatlichen Vereinbarungen der Republik Österreich über die Behandlung als österreichischer Staatsbürger nicht zu berücksichtigen.
+
 ## § 3
 <!-- {"label":"§ 3","id":"NOR12094527","since":"1961-01-01"} -->
 
@@ -33,6 +62,19 @@ soweit es sich um Versicherungszeiten, Beschäftigungszeiten oder sonstige Zeite
 (2) Erfaßt eine Rentenversicherung des anderen Staates (§ 1 Abs. 3, § 3) für die Fälle der Invalidität (Berufsunfähigkeit), des Alters oder des Todes gemeinsam Arbeiter und Angestellte, sieht sie jedoch für die Angestellten eine besondere Versicherungsgruppe vor, so entspricht die Versicherung in dieser Gruppe der österreichischen Pensions(Renten)versicherung der Angestellten.
 (3) Für die Feststellung der Versicherungs(Leistungs)zuständigkeit ist, wenn dies nicht schon aus der Art der Versicherung (Abs. 1) hervorgeht, die Beschäftigung so zu berücksichtigen, als ob sie im Gebiet der Republik Österreich ausgeübt worden wäre. Dies gilt entsprechend auch für Zeiten eines Rentenbezuges aus dem Versicherungsfall des Alters oder einem Versicherungsfall der geminderten Arbeitsfähigkeit aus der Rentenversicherung anderer Staaten (§ 1 Abs. 3, § 3).
 (4) Läßt sich die Versicherungs(Leistungs)zuständigkeit nach Abs. 3 hinsichtlich der Art der maßgebenden Beschäftigung für einen bestimmten Zeitraum nicht mehr feststellen, so werden die auf dieser Beschäftigung beruhenden Zeiten so berücksichtigt, als ob sie auf einem Versicherungsverhältnis beruht hätten, für das die Pensionsversicherungsanstalt der Arbeiter zuständig gewesen wäre.
+
+## § 5
+<!-- {"label":"§ 5","id":"NOR12094529","since":"1961-01-01","amended_by":"BGBl. Nr. 114/1962"} -->
+
+**ABSCHNITT II.**
+**Pensionsversicherung.**
+**Berücksichtigung von Rentenansprüchen.**
+§ 5. (1) Ein Rentenanspruch im Sinne des Abschnittes I ist in der österreichischen Pensions(Renten)versicherung zu berücksichtigen, wenn vor dem 27. November 1961 die Rente aus der Versicherung in dem anderen Staate (§ 1 Abs. 3, § 3) zuerkannt war
+- a) auf Grund des Versicherungsfalles des Alters, jedoch erst von dem Tage an, an dem das Anfallsalter für eine Altersrente aus der österreichischen Pensions(Renten)versicherung vollendet ist,
+- b) auf Grund eines Versicherungsfalles der geminderten Arbeitsfähigkeit, wenn diese geminderte Arbeitsfähigkeit bis zur Einbringung des Antrages auf Feststellung der auf Grund dieses Leistungsanspruches aus der österreichischen Versicherung zu gewährenden Rente oder bis zu dem vor der Antragstellung eingetretenen Tod des Versicherten gedauert hat,
+- c) auf Grund des Versicherungsfalles des Todes, wenn anspruchsberechtigte Hinterbliebene nach den Bestimmungen der österreichischen Pensionsversicherung vorhanden sind.
+Für die Feststellung der Rente gelten die allgemeinen Voraussetzungen für die entsprechenden Renten der österreichischen Pensionsversicherung als erfüllt.
+(2) Für die Bemessung der Rente sind die Zeiten nach § 6 zu berücksichtigen. Erreichen diese Zeiten nicht das Ausmaß der für die Rente in der österreichischen Pensions(Renten)versicherung erforderlichen Wartezeit, so sind der Rentenbemessung Zeiten in diesem Ausmaß zugrunde zu legen.
 
 ## § 6
 <!-- {"label":"§ 6","id":"NOR12094530","since":"1961-01-01"} -->
@@ -66,6 +108,47 @@ soweit es sich um Versicherungszeiten, Beschäftigungszeiten oder sonstige Zeite
 - c) für die Knappschaftsvollrente bei Männern 4,60 S, bei Frauen 3 S für jeden anrechenbaren Monat,
 - d) für die Knappschaftsrente bei Männern 2,90 S und bei Frauen 1,90 S für jeden anrechenbaren Monat.
 Die Sätze der Steigerungsbeträge erhöhen sich für anrechenbare Wochen über 1560 Wochen und für anrechenbare Monate über 360 Monate um 50 v. H.
+
+## § 9
+<!-- {"label":"§ 9","id":"NOR12094533","since":"1961-01-01","amended_by":"BGBl. Nr. 114/1962"} -->
+
+**Sonderregelung für die Bemessung der Renten, auf welche die Bestimmungen des Vierten Teiles des Allgemeinen Sozialversicherungsgesetzes anzuwenden sind.**
+§ 9. (1) Bei der Bemessung der Renten, auf welche die Bestimmungen des Vierten Teiles des Allgemeinen Sozialversicherungsgesetzes anzuwenden sind, gelten für Zeiten, die nach § 6 zu übernehmen oder zu berücksichtigen sind, die nachstehenden Beitragsgrundlagen:
+- 1. in der Pensionsversicherung der Arbeiter mit Ausnahme der Zeiten freiwilliger Versicherung
+  - a) für gelernte Facharbeiter in Industrie und Handwerk 235 S monatlich,
+  - b) für Arbeiter in der Landwirtschaft 120 S monatlich,
+  - c) für sonstige Arbeiter einschließlich der Arbeiter in der Forstwirtschaft 170 S monatlich,
+  - d) für Hausgehilfen 65 S monatlich,
+  - e) für Hausbesorger 30 S monatlich;
+- 2. in der Pensionsversicherung der Angestellten mit Ausnahme der Zeiten freiwilliger Versicherung
+  - a) für Angestellte mit einfacher oder schematischer Tätigkeit, für die eine besondere Berufsausbildung nicht erforderlich ist (Hilfskräfte), für die Zeit
+| bis Juni 1942 ......................... | 160 S monatlich, |
+| ab Juli 1942 .......................... | 200 S monatlich; |
+  - b) für Angestellte mit einer Tätigkeit, die Fachkenntnisse und Erfahrungen voraussetzt, wie sie in der Regel durch mehrjährige Tätigkeit oder durch eine abgeschlossene Berufsausbildung erworben werden, für die Zeit
+| bis Juni 1942 ...................... | 200 S monatlich, |
+| ab Juli 1942 ....................... | 260 S monatlich; |
+  - c) für Angestellte mit schwieriger und selbständiger Tätigkeit, die umfangreiche Kenntnisse und mehrjährige praktische Erfahrungen, ferner gutes theoretisches Wissen erfordert, für die Zeit
+bis Juni 1927
+| für männliche Angestellte .......... | 281∙50 S monatlich, |
+| für weibliche Angestellte .......... | 225∙- S monatlich; |
+| ab Juli 1927 |
+| bis Dezember 1938 .................. | 300∙- S monatlich, |
+| ab Jänner 1939 |
+| bis Juni 1942 ...................... | 250∙- S monatlich, |
+| ab Juli 1942 ....................... | 300∙-S monatlich; |
+- 3. in der knappschaftlichen Pensionsversicherung mit Ausnahme der Zeiten freiwilliger Versicherung
+  - a) für Vollhauer 245 S monatlich,
+  - b) für sonstige Arbeiter unter Tage 220 S monatlich,
+  - c) für männliche Arbeiter über Tage 203 S monatlich,
+  - d) für wesentlich bergmännisch tätige Angestellte 300 S monatlich,
+  - e) für sonstige Dienstnehmer die ihrer Tätigkeit entsprechenden Beitragsgrundlagen nach Z 1 und 2.
+Soweit Beitragsgrundlagen nach Z 2 in Betracht kommen, gehören
+| zu Gruppe a): | insbesondere Lohnrechner, einfache Stenotypisten, Hilfszeichner und Pauser; |
+| zu Gruppe b): | insbesondere Buchhalter, Rechnungsprüfer, fremdsprachliche Stenotypisten, Expedienten, Werkstattechniker, technische Revisoren, Zeichner, Werkmeister, Platzmeister, Lagermeister; |
+| zu Gruppe c): | insbesondere fremdsprachliche Korrespondenten (mehrsprachig), Gruppenführer, erste Einkäufer, Konstrukteure und Werkstattingenieure. |
+(2) Bei der Ermittlung der gemäß § 238 Abs. 2 ASVG. für die Bemessungszeit in Betracht kommenden Versicherungsmonate sind Monate der freiwilligen Versicherung, die nach § 6 Abs. 1 als Beitragszeiten zu übernehmen sind, nicht zu berücksichtigen.
+(3) Bei der Anwendung der Aufwertungsfaktoren gemäß § 242 Abs. 3 ASVG. (Anlage 5) sind die Beitragsgrundlagen nach Abs. 1 ungeachtet ihrer zeitlichen Lagerung mit dem für das Jahr 1946 geltenden Faktor aufzuwerten. Die aufgewertete Beitragsgrundlage darf jedoch für die Zeit ab 1. Jänner 1939 nicht höher sein als die jeweils in Geltung gestandene gemäß § 242 Abs. 3 ASVG. ihrer zeitlichen Lagerung entsprechend aufgewertete Höchstbeitragsgrundlage.
+(4) Sind nach § 6 Zeiten zu übernehmen oder zu berücksichtigen, für welche im Abs. 1 verschiedene Beitragsgrundlagen festgesetzt sind, so ist für diese Zeiten bei der Ermittlung der Bemessungsgrundlage die Beitragsgrundlage anzusetzen, welche für die innerhalb der Bemessungszeit nach der angeführten Bestimmung überwiegende Zeit gilt.
 
 ## § 10
 <!-- {"label":"§ 10","id":"NOR12094534","since":"1961-01-01"} -->
@@ -103,6 +186,12 @@ Die Sätze der Steigerungsbeträge erhöhen sich für anrechenbare Wochen über 
 - b) zur Pensions(Renten)versicherung der Angestellten zugehörig gewesen wäre, 28.620 S, bei Frauen 19.080 S,
 - c) zur knappschaftlichen Pensions(Renten)versicherung zugehörig gewesen wäre, 23.850 S, bei Frauen 16.218 S.
 (2) Bei selbständiger Erwerbstätigkeit in der Landwirtschaft oder in der Forstwirtschaft im Zeitpunkt des Unfalles gelten als Bemessungsgrundlage 7200 S, bei sonstiger selbständiger Erwerbstätigkeit in diesem Zeitpunkt 9000 S.
+
+## § 15
+<!-- {"label":"§ 15","id":"NOR12094539","since":"1961-01-01","amended_by":"BGBl. Nr. 114/1962"} -->
+
+**Zwischenstaatliche Vereinbarungen.**
+§ 15. Die in der österreichischen Unfallversicherung nach diesem Abschnitt berücksichtigten Arbeitsunfälle (Berufskrankheiten) in anderen Staaten (§ 1 Abs. 3, § 3) sowie die Leistungsansprüche aus solchen Unfällen gelten als solche der österreichischen Unfallversicherung auch für zwischenstaatliche Vereinbarungen der Republik Österreich, soweit solche Vereinbarungen sozialversicherungsrechtliche Bestimmungen enthalten und in den Vereinbarungen nichts anderes bestimmt ist.
 
 ## § 16
 <!-- {"label":"§ 16","id":"NOR12094540","since":"1961-01-01"} -->
@@ -182,3 +271,11 @@ Die Sätze der Steigerungsbeträge erhöhen sich für anrechenbare Wochen über 
 
 **Vollziehung.**
 § 25. Mit der Vollziehung dieses Bundesgesetzes ist das Bundesministerium für soziale Verwaltung, hinsichtlich der Bestimmungen der §§ 18 und 21 das Bundesministerium für soziale Verwaltung im Einvernehmen mit dem Bundesministerium für Finanzen betraut.
+
+## Art. 2
+<!-- {"label":"Art. 2","id":"NOR40255283","since":"1961-01-01"} -->
+
+**Artikel II.**
+**(Anm.: aus BGBl. Nr. 114/1962, zu BGBl. Nr. 290/1961)**
+(Anm.: Abs. 1 tritt mit 1.1.1962 in Kraft)
+(2) Die Träger der Pensionsversicherung und Unfallversicherung nach dem Allgemeinen Sozialversicherungsgesetz haben rückwirkend vom 1. Jänner 1961 die Vergütungsbeträge des Bundes für auf ausländische Leistungen gewährte Vorschüsse zurückzuzahlen, wenn solche Vorschüsse in Leistungen nach dem Auslandsrenten-Übernahmegesetz umgewandelt werden.
