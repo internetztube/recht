@@ -105,12 +105,12 @@ daß die Mitglieder der ERP-Kreditkommission berechtigt sind, Auskünfte über d
 (2) Die Funktionen der Geschäftsführung sind, soweit nicht gemäß § 15 einzelne Funktionen den Bundesministern übertragen sind, von den Geschäftsführern der Austria Wirtschaftsservice Gesellschaft mit beschränkter Haftung auszuüben.
 
 ## § 10
-<!-- {"label":"§ 10","id":"NOR40034387","since":"2002-10-01","amended_by":"BGBl. I Nr. 130/2002"} -->
+<!-- {"label":"§ 10","id":"NOR40048083","since":"2003-12-31","amended_by":"BGBl. I Nr. 133/2003"} -->
 
-III.
-Jahresprogramm und Richtlinien.
-§ 10.
-(1) Die Geschäftsführung hat bis Ende April eines jeden Jahres ein Jahresprogramm für das kommende Wirtschaftsjahr zusammen mit einer Stellungnahme des Bundesministeriums für Finanzen dazu und einem Gutachten der Oesterreichischen Nationalbank über die Auswirkungen des Jahresprogrammes auf die Währungslage der Bundesregierung zur Genehmigung vorzulegen.
+**III.**
+**Jahresprogramm und Richtlinien.**
+**§ 10.**
+(1) Die Geschäftsführung hat bis Ende Oktober eines jeden Jahres ein Jahresprogramm für das kommende Wirtschaftsjahr zusammen mit einer Stellungnahme des Bundesministers für Finanzen dazu und einem Gutachten der Oesterreichischen Nationalbank über die Auswirkungen des Jahresprogrammes auf die Währungslage der Bundesregierung zur Genehmigung vorzulegen.
 (2) In dem Jahresprogramm ist unter Bedachtnahme auf die in Abs. 1 genannten Unterlagen und auf den vordringlichen Investitionsbedarf der österreichischen Wirtschaft, der nach seinen volkswirtschaftlichen Auswirkungen zu beurteilen ist, das ziffernmäßige Ausmaß der im kommenden Wirtschaftsjahr einzusetzenden Fondsmittel und ihre Aufteilung auf die einzelnen Zweige der Wirtschaft festzusetzen. Im Jahresprogramm ist auch festzusetzen, welche sonstigen Maßnahmen gemäß § 5 Abs. 2 der Fonds neben der Gewährung von Investitionskrediten treffen kann.
 (3) Hat die Bundesregierung bis spätestens zwei Wochen nach Ablauf eines Wirtschaftsjahres kein Jahresprogramm für das neue Wirtschaftsjahr genehmigt, so kann die Geschäftsführung bis zur Genehmigung des Jahresprogrammes durch die Bundesregierung, längstens jedoch auf die Dauer von drei Monaten, die Geschäfte des Fonds unter Zugrundelegung eines monatlichen Rahmens von einem Zwölftel jenes Jahresprogrammes führen, das sie der Bundesregierung gemäß Abs. 1 vorgelegt hat. Darüber hinaus darf der Fonds bis zur Genehmigung des Jahresprogrammes durch die Bundesregierung nur solche Leistungen erbringen, zu denen der Fonds auf Grund bereits eingegangener rechtsverbindlicher Zusagen verpflichtet ist.
 (4) Das Wirtschaftsjahr des Fonds ist mit dem Kalenderjahr ident. Es beginnt am 1. Jänner und endet am 31. Dezember eines jeden Jahres.
