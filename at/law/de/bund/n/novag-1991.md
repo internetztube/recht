@@ -103,11 +103,11 @@ language_status: "official"
 § 10. Der Unternehmer hat bei der Lieferung und gewerblichen Vermietung eines Kraftfahrzeuges eine Bescheinigung über die ordnungsgemäße Berechnung und Abfuhr der Normverbrauchsabgabe auszustellen.
 
 ## § 11
-<!-- {"label":"§ 11","id":"NOR12051119","since":"1991-12-31"} -->
+<!-- {"label":"§ 11","id":"NOR12051683","since":"1992-07-31","amended_by":"BGBl. Nr. 449/1992"} -->
 
 **Abgabenerhebung**
-§ 11. (1) Die Erhebung der Abgabe obliegt in den Fällen des § 7 Abs. 1 Z 1 und 2 und der Änderung der Bemessungsgrundlage nach § 8 dem Finanzamt, das für die Einhebung der Umsatzsteuer des Abgabenschuldners zuständig ist. Der Abgabenschuldner hat spätestens am zehnten Tag (Fälligkeitstag) des auf den Kalendermonat, in dem die Steuerschuld entstanden ist (Anmeldungszeitraum), zweitfolgenden Monat eine Anmeldung beim Finanzamt einzureichen, in der er den für den Anmeldungszeitraum zu entrichtenden Betrag selbst zu berechnen hat. Die Anmeldung gilt als Abgabenerklärung. Der Abgabenschuldner hat die Abgabe spätestens am Fälligkeitstag zu entrichten.
-(2) Die Erhebung der Abgabe obliegt in den Fällen des § 7 Abs. 1 Z 3 dem Finanzamt, das für die Erhebung der Kraftfahrzeugsteuer zuständig ist. Der Abgabenschuldner hat spätestens einen Monat nach der Zulassung eine Anmeldung (Fälligkeitstag) beim Finanzamt einzureichen, in der er den zu entrichtenden Betrag selbst zu berechnen hat. Die Anmeldung gilt als Abgabenerklärung. Der Abgabenschuldner hat die Abgabe spätestens am Fälligkeitstag zu entrichten.
+§ 11. (1) Die Erhebung der Abgabe obliegt in den Fällen des § 7 Abs. 1 Z 1 und 2 und der Änderung der Bemessungsgrundlage nach § 8 dem Finanzamt, das für die Erhebung der Umsatzsteuer des Abgabenschuldners zuständig ist. Der Abgabenschuldner hat spätestens am zehnten Tag (Fälligkeitstag) des auf den Kalendermonat, in dem die Steuerschuld entstanden ist (Anmeldungszeitraum), zweitfolgenden Monats eine Anmeldung bei dem für die Einhebung der Umsatzsteuer zuständigen Finanzamt einzureichen, in der er den für den Anmeldungszeitraum zu entrichtenden Betrag selbst zu berechnen hat. Die Anmeldung gilt als Abgabenerklärung. Der Abgabenschuldner hat die Abgabe spätestens am Fälligkeitstag zu entrichten.
+(2) Die Erhebung der Abgabe obliegt in den Fällen des § 7 Abs. 1 Z 3 dem Finanzamt, in dessen Amtsbereich der Steuerpflichtige seinen Sitz, seinen (Haupt)Wohnsitz oder seinen gewöhnlichen Aufenthalt hat. Der Abgabenschuldner hat spätestens einen Monat nach der Zulassung eine Anmeldung (Fälligkeitstag) beim Finanzamt einzureichen, in der er den zu entrichtenden Betrag selbst zu berechnen hat. Die Anmeldung gilt als Abgabenerklärung. Der Abgabenschuldner hat die Abgabe spätestens am Fälligkeitstag zu entrichten.
 (3) Ein gemäß § 201 BAO festgesetzter Abgabenbetrag hat den in den Abs. 1 oder 2 genannten Fälligkeitstag.
 
 ## § 12
