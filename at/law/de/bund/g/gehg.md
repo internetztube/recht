@@ -3514,13 +3514,13 @@ b) Sonn- und Feiertagsentschädigung ................. 2,91%.”
 (8) An Stelle oder neben der im Abs. 7 angeführten Leistungsprämie können auch Belohnungen in Form von nichtmonetären, aber geldwerten Leistungen gewährt werden. Solche Leistungen können zB darin bestehen, dem Beamten eine von ihm angestrebte, nicht im Rahmen des allgemeinen Fortbildungsplanes vorgesehene berufliche Fortbildung zu ermöglichen, oder Freizeit einzuräumen. Der Gegenwert solcher Belohnungen ist auf die im Abs. 7 angeführte Untergrenze anzurechnen.
 
 ## § 113c
-<!-- {"label":"§ 113c","id":"NOR40034647","since":"2003-01-01","amended_by":"BGBl. I Nr. 119/2002"} -->
+<!-- {"label":"§ 113c","id":"NOR40042872","since":"2003-08-21"} -->
 
 Ruhegenußfähigkeit von Fixgehältern
-§ 113c. (1) Auf die Bemessung des Ruhegenusses eines Beamten sind anstelle der für die Pensionsbemessung maßgebenden sonstigen Bestimmungen dieses Bundesgesetzes und des Pensionsgesetzes 1965 die für die Pensionsbemessung maßgebenden Bestimmungen dieses Bundesgesetzes und des Pensionsgesetzes 1965 in der bis zum Ablauf des 31. Dezember 2002 geltenden Fassung weiterhin anzuwenden, wenn dieser Beamte
+§ 113c. (1) Bei der Bemessung des Ruhegenusses eines Beamten sind die dafür maßgebenden Bestimmungen dieses Bundesgesetzes in der bis zum Ablauf des 31. Dezember 2002 geltenden Fassung sowie § 4 Abs. 1, § 5 und § 12 des Pensionsgesetzes 1965 in der bis zum Ablauf des 31. Dezember 2002 geltenden Fassung anstelle der §§ 3a und 4 Pensionsgesetz 1965 in der geltenden Fassung weiterhin anzuwenden, wenn dieser Beamte
 - 1. im Dezember 2002 oder in den Jahren 2003, 2004, 2005 oder 2006 aus dem Dienststand ausscheidet,
 - 2. für wenigstens einen Kalendermonat seiner Laufbahn ein Fixgehalt nach den §§ 31 oder 87 bezogen hat und
-- 3. eine nach den §§ 32 oder 88 in der bis zum Ablauf des 31. Dezember 2002 geltenden Fassung für die Ruhegenußfähigkeit des Fixgehaltes maßgebende Zeit von weniger als neun Jahren aufweist.
+- 3. eine nach den §§ 32 oder 88 in der bis zum Ablauf des 31. Dezember 2002 geltenden Fassung für die Ruhegenussfähigkeit des Fixgehaltes maßgebende Zeit von weniger als neun Jahren aufweist.
 (2) Bei der Anwendung des Abs. 1 Z 3 ist der für die Ruhegenußfähigkeit des Fixgehaltes maßgebenden Zeit jene Zeit gleichzuhalten, die für die Ruhegenußfähigkeit des Fixgehaltes ausschließlich aus dem Grund nicht mehr zu berücksichtigen ist, weil am letzten Tag des Dienststandes der letzte Bezug eines Fixgehaltes länger als drei Jahre zurückliegt.
 (3) Die Abs. 1 und 2 gelten auch für die Bemessung von Versorgungsgenüssen nach den von Abs. 1 - allenfalls in Verbindung mit Abs. 2 - erfaßten Beamten.
 
@@ -3563,6 +3563,26 @@ gebührt dem Beamten, der ausschließlich aus diesem Grund mit einem niedriger b
 
 **Abfertigung**
 § 113f. Bei Austritt aus Anlass einer zwischen dem 30. Jänner 2000 und dem 1. Jänner 2002 erfolgten Eheschließung oder einer zwischen dem 30. Jänner 1996 und dem 1. Jänner 2002 erfolgten Geburt im Sinne des § 26 Abs. 3 Z 2 ist § 26 Abs. 3 in der am 31. Dezember 2001 geltenden Fassung weiter anzuwenden.
+
+## § 113g
+<!-- {"label":"§ 113g","id":"NOR40042873","since":"2003-08-21","amended_by":"BGBl. I Nr. 71/2003"} -->
+
+**Maßnahmen im Bereich der Zollwache**
+§ 113g. (1) Dem Beamten, der auf Grund einer Organisationsänderung im Bereich der Zollwache von der Besoldungsgruppe des Exekutivdienstes oder der Besoldungsgruppe der Wachebeamten in die Besoldungsgruppe des Allgemeinen Verwaltungsdienstes überstellt worden ist, gebühren an Stelle der Ergänzungszulage nach § 12b eine ruhegenussfähige Ergänzungszulage und ein Differenzausgleich.
+(2) Die Höhe der Ergänzungszulage nach Abs. 1 ergibt sich aus dem Unterschied zwischen
+- 1. dem Monatsbezug (mit Ausnahme der Kinderzulage), der der vom Beamten im letzten Monat vor der Überstellung im Exekutivdienst oder als Wachebeamter erreichten besoldungsrechtlichen Stellung entspricht, und
+- 2. dem Monatsbezug (mit Ausnahme der Kinderzulage), der dem Beamten nach der Überstellung in die Besoldungsgruppe Allgemeiner Verwaltungsdienst gebührt,
+solange der in Z 1 angeführte Bezug den in Z 2 angeführten Bezug übersteigt.
+(3) Die Höhe des Differenzausgleiches nach Abs. 1 ergibt sich aus dem Unterschied zwischen
+- 1. der Summe der Vergütungen gemäß den §§ 82, 82a und 83, auf die der Beamte vor der Überstellung unmittelbar Anspruch gehabt hat, und
+- 2. der Summe der Nebengebühren gemäß den §§ 18, 19a, 19b und Art. XII der 47. GehG-Novelle, Vergütungen und Abgeltungen, die dem Beamten nach der Überstellung auf dem neuen Arbeitsplatz gebühren,
+solange die in Z 1 angeführte Summe die in Z 2 angeführte Summe übersteigt. Bei monatlich unterschiedlich gebührenden Nebengebühren (stunden- oder tageweise Bemessung) ist bei Ermittlung des Betrages nach Z 1 der Durchschnitt der letzten sechs Monate vor Überstellung heranzuziehen.
+(4) Auf den nach Abs. 3 gebührenden Differenzausgleich sind anzuwenden:
+- 1. § 15 Abs. 4 und 5 und
+- 2. § 15a Abs. 2.
+(5) Übersteigt der sich aus Abs. 3 Z 2 ergebende Betrag den sich aus Abs. 3 Z 1 ergebenden Betrag, vermindert sich eine allfällige Ergänzungszulage nach Abs. 2 um 6/7 der Differenz zwischen den Beträgen, die sich aus Abs. 3 Z 1 und 2 ergeben. Übersteigt der sich aus Abs. 2 Z 2 ergebende Betrag den sich aus Abs. 2 Z 1 ergebenden Betrag, vermindert sich ein allfälliger Differenzausgleich nach Abs. 3 um 7/6 der Differenz zwischen den Beträgen, die sich aus Abs. 2 Z 1 und 2 ergeben.
+(6) Der Anspruch auf Ergänzungszulage und Differenzausgleich nach Abs. 1 erlischt, wenn die Höhe des jeweiligen Monatsbezuges (mit Ausnahme der Kinderzulage) samt Nebengebühren gemäß den §§ 18, 19a, 19b und Art. XII der 47. GehG-Novelle, Vergütungen und Abgeltungen, die dem Beamten in der neuen Verwendung gebühren, die Höhe des Betrages erreicht, der dem Monatsbezug (mit Ausnahme der Kinderzulage) samt Vergütungen und Nebengebühren gemäß Abs. 2 Z 1 und Abs. 3 Z 1, auf die der Beamte vor seiner Überstellung Anspruch gehabt hat, entspricht.
+(7) § 83a ist auf Beamte, die gemäß Abs. 1 von der Besoldungsgruppe des Exekutivdienstes oder der Besoldungsgruppe der Wachebeamten in die Besoldungsgruppe des Allgemeinen Verwaltungsdienstes überstellt worden sind, im Falle ihrer Versetzung in den Ruhestand wegen dauernder Dienstunfähigkeit mit der Maßgabe weiter anzuwenden, dass die tatsächlich im Exekutivdienst zurückgelegte Dienstzeit spätestens mit dem Tag vor der Wirksamkeit der Überstellung endet.
 
 ## § 114
 <!-- {"label":"§ 114","id":"NOR40042875","since":"2003-07-01","amended_by":"BGBl. I Nr. 71/2003"} -->
@@ -5264,7 +5284,7 @@ Einmalige Abfindung
 § 174. Verordnungen auf Grund dieses Bundesgesetzes und seiner Novellen können ab dem Tage der Kundmachung dieses Bundesgesetzes oder der betreffenden Novelle erlassen werden. Die Verordnungen treten frühestens mit dem Tag in Kraft, mit dem die betreffende Verordnungsermächtigung in Kraft tritt.
 
 ## § 175
-<!-- {"label":"§ 175","id":"NOR40038933","since":"2003-02-15","amended_by":"BGBl. I Nr. 7/2003"} -->
+<!-- {"label":"§ 175","id":"NOR40042883","since":"2003-08-21","amended_by":"BGBl. I Nr. 71/2003"} -->
 
 Inkrafttreten
 § 175. (1) Dieses Bundesgesetz tritt am 1. Feber 1956 in Kraft.
@@ -5522,6 +5542,9 @@ Die Aufhebung des § 53 tritt mit 1. März 2002 in Kraft. § 12g und § 22 Abs. 
 (43) In der Fassung des Bundesgesetzes BGBl. I Nr. 7/2003 treten in Kraft:
 - 1. § 28 Abs. 1, § 30 Abs. 1, § 31 Abs. 2, § 40a Abs. 1, § 40b Abs. 2, § 40c Abs. 1, § 42 Abs. 1, § 44, § 48 Abs. 1, § 48a Abs. 1, § 50 Abs. 4, § 52 Abs. 1, § 53b Abs. 1, § 55 Abs. 1, § 57 Abs. 2, § 58 Abs. 2, 4 und 6, § 59 Abs. 2, § 59a Abs. 1, § 59a Abs. 2, 2a, 3 und 5a, § 59b Abs. 1, § 59b Abs. 2, § 59b Abs. 3 bis 6, § 60 Abs. 1, 3 und 4, § 60a Abs. 2, § 61 Abs. 8, § 61a Abs. 1, § 61b Abs. 1, § 61c Abs. 1, § 61d Abs. 1, § 61e Abs. 1, § 61e Abs. 2, § 62a Abs. 2, 3 und 5, § 63b Abs. 1, § 63b Abs. 5, § 65 Abs. 1, § 72 Abs. 1, § 74 Abs. 1, § 74a samt Überschrift, § 75 Abs. 5 und 6, § 76 Abs. 10, § 77 Abs. 7 und 9, § 78 Abs. 4a, § 81 Abs. 2, § 83 Abs. 1, § 85 Abs. 1, § 87 Abs. 2, § 89 Abs. 1, § 91 Abs. 1, § 98 Abs. 2, § 101 Abs. 2, § 109 Abs. 1, § 111 Abs. 2, § 112 Abs. 1, § 114 Abs. 2, § 114 Abs. 3, § 115 Abs. 1, § 117a Abs. 2, § 117c Abs. 1 und 3, § 118 Abs. 3 bis 5, § 120 Abs. 1, § 123 Abs. 2, § 124 Abs. 2, § 130, § 131 Abs. 1 und 2, § 140 Abs. 1 und 3, § 141, § 142 Abs. 1, § 143 Abs. 1, § 150, § 151 Abs. 1, § 152 Abs. 1, § 153 Abs. 2, § 158 Abs. 2, § 159, § 161 Abs. 1 und § 165 Abs. 1, 3 und 4 mit 1. Jänner 2003 und
 - 2. § 74b samt Überschrift und § 77 Abs. 8 mit 31. Dezember 2002.
+(44) In der Fassung des Bundesgesetzes BGBl. I Nr. 71/2003 treten in Kraft:
+- 1. § 28 Abs. 1, § 31 Abs. 2, § 42 Abs. 1, § 48 Abs. 1, § 48a Abs. 1, § 55 Abs. 1, § 65 Abs. 1, § 72 Abs. 1, § 74a Abs. 1, § 85 Abs. 1, § 87 Abs. 2, § 89 Abs. 1, § 109 Abs. 1, § 114 Abs. 2, § 117a Abs. 2, § 118 Abs. 3 bis 5, § 158 Abs. 2, § 165 Abs. 1 und § 170a mit 1. Juli 2003,
+- 2. § 83a Abs. 1 mit 1. Jänner 2004; zugleich tritt § 83a Abs. 1a und 5 außer Kraft.
 
 ## § 176
 <!-- {"label":"§ 176","id":"NOR12117453","since":"1999-09-01","amended_by":"BGBl. I Nr. 127/1999"} -->
