@@ -474,13 +474,18 @@ Artikel 27 ESZB/EZB-Statut jährlich zwei Rechnungsprüfer und zwei Ersatzrechnu
 (3) Für den Tag der Übernahme ist eine Abschlußbilanz aufzustellen.
 
 ## Art. 15 § 79
-<!-- {"label":"Art. 15 § 79","id":"NOR12057019","since":"1999-01-01","amended_by":"BGBl. I Nr. 60/1998"} -->
+<!-- {"label":"Art. 15 § 79","id":"NOR40028949","since":"2002-03-30","amended_by":"BGBl. I Nr. 55/2002"} -->
 
-ARTIKEL XV
-Verfahrens- und Strafbestimmungen
-§ 79. (1) Die Oesterreichische Nationalbank, die Münze Österreich Aktiengesellschaft, die Kreditinstitute und die öffentlichen Kassen sind verpflichtet, auf welche Weise immer in ihre Innehabung gelangte, der Fälschung oder Verfälschung verdächtige umlauffähige Banknoten und Münzen zum Zwecke der Überprüfung gegen Bestätigung einzubehalten. Zur Durchführung oder Veranlassung dieser Überprüfung ist hinsichtlich Münzen, die in Österreich gesetzliches Zahlungsmittel sind, die Münze Österreich Aktiengesellschaft, hinsichtlich der anderen Münzen sowie der Banknoten die Oesterreichische Nationalbank zuständig.
+**ARTIKEL XV**
+**Verfahrens- und Strafbestimmungen**
+§ 79. (1) Die Oesterreichische Nationalbank, die Münze Österreich Aktiengesellschaft, die Kreditinstitute, die Wechselstuben und die öffentlichen Kassen sind verpflichtet, auf welche Weise immer in ihre Innehabung gelangte, der Fälschung oder Verfälschung verdächtige umlauffähige Banknoten und Münzen zum Zwecke der Überprüfung gegen Bestätigung einzubehalten. Zur Durchführung oder Veranlassung dieser Überprüfung ist hinsichtlich Münzen, die in Österreich gesetzliches Zahlungsmittel sind, die Münze Österreich Aktiengesellschaft, hinsichtlich der anderen Münzen sowie der Banknoten die Oesterreichische Nationalbank zuständig.
 (2) Die auf Grund der Überprüfung als gefälscht oder verfälscht erkannten Banknoten und Münzen sind zur weiteren Verfügung der Strafgerichte zu verwahren. Die Verwahrung obliegt hinsichtlich der Münzen, die in Österreich gesetzliches Zahlungsmittel sind, der Münze Österreich Aktiengesellschaft, und hinsichtlich der anderen Münzen sowie der Banknoten der Oesterreichischen Nationalbank. Die Oesterreichische Nationalbank und die Münze Österreich Aktiengesellschaft haben dem Bundesminister für Inneres über das Ergebnis der Überprüfung einen schriftlichen Bericht zu erstatten und dieses Ergebnis der Person bekanntzugeben, von der die Banknoten oder Münzen einbehalten wurden.
 (3) Die Entscheidung über die Rückgabe sowie die weitere Verfügung über die verwahrten Banknoten und Münzen obliegt den Strafgerichten. Gefälschte oder verfälschte Banknoten sowie gefälschte oder verfälschte Münzen aus unedlen Metallen dürfen nicht zurückgegeben werden. Eine Rückgabe gefälschter oder verfälschter Münzen aus Edelmetallen oder Edelmetallegierungen ist zulässig, sofern diese Münzen zuvor unbrauchbar gemacht wurden. Die Oesterreichische Nationalbank und die Münze Österreich Aktiengesellschaft sind berechtigt, die als gefälscht oder verfälscht erkannten Banknoten und Münzen nach zehnjähriger Verwahrung den Strafgerichten zur weiteren Veranlassung zurückzustellen, sofern durch die Strafgerichte keine kürzere Verwahrungsfrist bestimmt wurde.
+
+## Art. 15 § 79a
+<!-- {"label":"Art. 15 § 79a","id":"NOR40028950","since":"2002-03-30","amended_by":"BGBl. I Nr. 55/2002"} -->
+
+§ 79a. Wer es entgegen § 79 Abs. 1 unterlässt, der Fälschung oder Verfälschung verdächtige umlauffähige Banknoten oder Münzen aus dem Verkehr zu ziehen und der Oesterreichischen Nationalbank oder der Münze Österreich Aktiengesellschaft zu übermitteln, begeht, sofern die Tat nicht den Tatbestand einer in die Zuständigkeit der Gerichte fallenden strafbaren Handlung bildet oder nach anderen Verwaltungsstrafbestimmungen mit strengerer Strafe bedroht ist, eine Verwaltungsübertretung und ist von der Bezirksverwaltungsbehörde mit einer Geldstrafe bis 7 000 Euro zu bestrafen.
 
 ## Art. 15 § 80
 <!-- {"label":"Art. 15 § 80","id":"NOR12057020","since":"1999-01-01","amended_by":"BGBl. I Nr. 60/1998"} -->
