@@ -331,12 +331,12 @@ Studienerfolg an Konservatorien
 ## § 25
 <!-- {"label":"§ 25","id":"NOR12125329","since":"1993-10-01"} -->
 
-Studienerfolg an medizinisch-technischen Schulen
-§ 25. (1) An medizinisch-technischen Schulen ist der Nachweis des günstigen Studienerfolges zu erbringen:
-- 1. im ersten Ausbildungsjahr durch Vorlage eines Reifeprüfungszeugnisses bzw. eines diesem gemäß § 29 Z 2 und 3 des Bundesgesetzes BGBl. Nr. 102/1961 für die Aufnahme in eine medizinisch-technische Schule gleichwertigen Diploms oder Zeugnisses;
-- 2. im zweiten Ausbildungsjahr durch eine Bestätigung der Schulleitung über die abgelegten Einzelprüfungen, deren Notendurchschnitt nicht schlechter als 2,5 sein darf;
-- 3. nach dem zweiten Ausbildungsjahr durch Vorlage einer Bestätigung der Schulleitung, aus der hervorgeht, daß die Leistungen des Schülers nicht unter dem Durchschnitt liegen.
-(2) Ein günstiger Studienerfolg liegt nicht vor, wenn ein Studierender ein Ausbildungsjahr wiederholt oder wenn er wegen voraussichtlichen Nichterreichens des Ausbildungszieles gemäß § 12 Abs. 1 des Bundesgesetzes BGBl. Nr. 102/1961 vom weiteren Besuch der Schule ausgeschlossen wird.
+**Studienerfolg an medizinisch-technischen Akademien**
+§ 25. (1) An medizinisch-technischen Akademien ist der Nachweis des günstigen Studienerfolges zu erbringen:
+- 1. im ersten Ausbildungsjahr durch den Nachweis der Aufnahme als Studierender gemäß den §§ 16 und 17 des Bundesgesetzes über die Regelung der medizinisch-technischen Dienste (MTD-Gesetz), BGBl. Nr. 460/1992;
+- 2. im zweiten und dritten Ausbildungsjahr durch die Vorlage einer Bestätigung der Direktion über die Ablegung der Einzelprüfungen, deren Notendurchschnitt nicht schlechter als 2,5 sein darf;
+- 3. nach dem dritten Ausbildungsjahr durch die Vorlage einer Bestätigung der Direktion, aus der hervorgeht, daß die Leistungen des Studierenden nicht unter dem Durchschnitt liegen.
+(2) Ein günstiger Studienerfolg liegt auch nicht vor, wenn ein Studierender ein Ausbildungsjahr wiederholt oder wegen Nichterreichens des Ausbildungszieles gemäß § 17 Abs. 3 MTD-Gesetz vom weiteren Besuch der Einrichtung ausgeschlossen wurde.
 
 ## § 26
 <!-- {"label":"§ 26","id":"NOR12123987","since":"1992-09-01"} -->
@@ -853,6 +853,7 @@ Strafbestimmungen
 (4) Bei Studienrichtungen mit einem Hauptfach darf die Note im Hauptfach nicht schlechter als 2 sein. Bei Studienrichtungen mit zwei bis vier Hauptfächern darf der Notendurchschnitt in den Hauptfächern nicht schlechter als 2,5, bei Studienrichtungen mit mehr als vier Hauptfächern darf er nicht schlechter als 2,8 sein.
 (5) Ist die Zahl der Semesterwochenstunden aus allen vorgeschriebenen Nebenfächern nicht größer als acht, so darf der Notendurchschnitt aus diesen Nebenfächern nicht schlechter als 2,5 sein; ist die Zahl neun bis sechzehn, so darf der Notendurchschnitt nicht schlechter als 2,7 sein; ist diese Zahl größer als sechzehn, so darf der Notendurchschnitt nicht schlechter als 2,9 sein. Ist aber bei Studienrichtungen mit einem Hauptfach die Note im Hauptfach 1, so erhöhen sich die Obergrenzen für die genannten Notendurchschnitte aus allen vorgeschriebenen Nebenfächern von 2,5 auf 2,8, von 2,7 auf 2,9 und von 2,9 auf 3.
 (6) Der Studiennachweis gemäß Abs. 3 Z 2 ist nach dem zweiten, dem vierten, dem achten, dem zwölften und dem sechzehnten Semester zu erbringen.
+(7) Für Schüler, die Ausbildungen in den gehobenen medizinisch-technischen Diensten nach dem Krankenpflegegesetz, BGBl. Nr. 102/1961, absolvieren, gelten hinsichtlich der Zuerkennung von Studienförderungsmaßnahmen die Bestimmungen für Studierende an medizinisch-technischen Akademien.
 
 ## § 75
 <!-- {"label":"§ 75","id":"NOR12124036","since":"1992-09-01"} -->
