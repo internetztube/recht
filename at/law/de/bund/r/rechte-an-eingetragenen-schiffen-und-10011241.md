@@ -476,6 +476,13 @@ Zur Sicherung von Geldforderungen kann die Eintragung einer Vormerkung nach § 1
 **§ 40**
 Eine einstweilige Verfügung, auf Grund deren eine Vormerkung nach § 10 des Gesetzes über Rechte an eingetragenen Schiffen und Schiffsbauwerken oder ein Widerspruch nach § 21 dieses Gesetzes eingetragen werden soll, kann auch das Amtsgericht erlassen, in dessen Bezirk sich der Heimathafen oder der Heimatort des Schiffs oder der Bauort des Schiffsbauwerks befindet.
 
+## Art. 22 § 41
+<!-- {"label":"Art. 22 § 41","id":"NOR12144925","since":"1982-06-24","amended_by":"BGBl. Nr. 279/1982"} -->
+
+**§ 41**
+(1) Eine auf Grund einer einstweiligen Verfügung angeordnete Untersagung der Veräußerung, Belastung oder Verpfändung eines eingetragenen Schiffs oder Schiffsbauwerks oder eines eingetragenen Rechts an einem solchen Schiff oder Schiffsbauwerk ist, wenn das Registergericht die Anordnung erlassen hat, von Amts wegen in das Register einzutragen, sonst ist das Registergericht um die Eintragung zu ersuchen.
+(2) Auf die Sicherungsbeschlagnahme im Sinn des Protokolls Nr. 2 über die Sicherungsbeschlagnahme und die Zwangsvollstreckung betreffend Binnenschiffe zum Übereinkommen über die Eintragung von Binnenschiffen vom 25. Jänner 1965, BGBl. Nr. 278/1982, ist, soweit nicht dieses Protokoll anderes bestimmt, der Zweite Abschnitt des Zweiten Teiles der Exekutionsordnung sinngemäß anzuwenden.
+
 ## Art. 22 § 42
 <!-- {"label":"Art. 22 § 42","id":"NOR12144926","since":"1941-01-01"} -->
 
