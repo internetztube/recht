@@ -3057,6 +3057,11 @@ Gemeinschaftliche Rechte der Theilhaber.
 
 § 849. Was bisher von der Gemeinschaft überhaupt bestimmt worden ist, läßt sich auch auf die einer Familie, als einer Gemeinschaft, zustehenden Rechte und Sachen, z. B. Stiftungen, Fideicommisse u. dgl. anwenden.
 
+## § 852
+<!-- {"label":"§ 852","id":"NOR12018576","since":"1812-08-01"} -->
+
+§ 852. Die wichtigsten Behelfe bey einer Gränzberichtigung sind: die Ausmessung und Beschreibung, oder auch die Abzeichnung des streitigen Grundes; dann, die sich darauf beziehenden öffentlichen Bücher und andere Urkunden; endlich, die Aussagen sachkündiger Zeugen, und das von Sachverständigen nach vorgenommenem Augenscheine gegebene Gutachten.
+
 ## § 854
 <!-- {"label":"§ 854","id":"NOR12019264","since":"1812-01-01"} -->
 
