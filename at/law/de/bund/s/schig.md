@@ -58,7 +58,7 @@ language_status: "official"
 
 **Finanzierungsbestimmungen**
 § 5. (1) Die Mittel der Gesellschaft werden aufgebracht:
-- 1. durch Benützungsentgelte für die Benützung der Schieneninfrastruktur gemäß § 3 (für die Infrastruktur der Österreichischen Bundesbahnen ab dem 1. Jänner 1998);
+- 1. durch den jährlich gemäß § 2 Abs. 7 Bundesbahngesetz 1992 zu leistenden Teil der Benützungsentgelte;
 - 2. durch Aufnahme von Anleihen, Darlehen, Krediten und sonstigen Kreditoperationen in in- und ausländischer Währung einschließlich Währungstauschverträgen.
 - 3. durch Zahlungen aus Verträgen gemäß § 3 Z 4;
 - 4. durch Zahlungen von im jeweiligen Bundesfinanzgesetz für Zwecke dieser Gesellschaft veranschlagten Mitteln;
