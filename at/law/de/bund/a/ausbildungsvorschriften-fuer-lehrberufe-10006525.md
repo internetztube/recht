@@ -52,6 +52,21 @@ Die Bestimmungen der Artikel I bis III (Anm.: jeder Artikel der Sammelnovelle BG
 - 1. (Anm.: Inkrafttretensdatum der V BGBl. Nr. 578/1982)
 - 2. Die Bestimmungen der Artikel I bis III (Anm.: jeder Artikel der Sammelnovelle BGBl. Nr. 578/1982 ändert die Ausbildungsvorschriften bzw. das Lehrberufsbild eines oder mehrerer Lehrberufe) sind auf Lehrlinge, deren Ausbildung vor dem 1. Jänner 1982 begonnen hat, nicht anzuwenden; auf diese Lehrlinge finden die am 31. Dezember 1982 geltenden Bestimmungen über Berufsbilder Anwendung.
 
+## Art. 7
+<!-- {"label":"Art. 7","id":"NOR12161913","since":"1983-05-01"} -->
+
+**Artikel VII**
+**(Anm.: aus BGBl. Nr. 253/1983, zu BGBl. Nr. 533/1976)**
+Die Bestimmungen der Artikel I bis VI (Anm.: jeder Artikel der Sammelnovelle BGBl. Nr. 253/1983 ändert die Ausbildungsvorschriften bzw. das Lehrberufsbild eines oder mehrerer Lehrberufe) sind auf die Fälle der gleichzeitigen Ausbildung eines Lehrlings in zwei Lehrberufen sinngemäß mit der Maßgabe anzuwenden, daß dem Lehrling die Inhalte der jeweils in Betracht kommenden beiden Berufsbilder in der in diesen Berufsbildern festgelegten zeitlichen Reihenfolge und unter Bedachtnahme auf die sich in solchen Fällen gemäß § 6 Abs. 2 des Berufsausbildungsgesetzes ergebende Lehrzeitdauer vermittelt werden.
+
+## Art. 8
+<!-- {"label":"Art. 8","id":"NOR12161914","since":"1983-05-01"} -->
+
+**Artikel VIII**
+**(Anm.: aus BGBl. Nr. 253/1983, zu BGBl. Nr. 533/1976)**
+- 1. (Anm.: Inkrafttretensdatum der V BGBl. Nr. 253/1983)
+- 2. Die Bestimmungen der Artikel I bis VI (Anm.: jeder Artikel der Sammelnovelle BGBl. Nr. 253/1983 ändert die Ausbildungsvorschriften bzw. das Lehrberufsbild eines oder mehrerer Lehrberufe) sind auf Lehrlinge, deren Ausbildung vor dem 1. Mai 1982 begonnen hat, nicht anzuwenden; auf diese Lehrlinge finden die am 30. April 1983 geltenden Bestimmungen über Berufsbilder Anwendung.
+
 ## Art. 11
 <!-- {"label":"Art. 11","id":"NOR12161888","since":"1981-02-07"} -->
 
@@ -202,6 +217,127 @@ Werden in einem Betrieb in mehreren Lehrberufen Lehrlinge ausgebildet, sind jene
 Besitzt ein Ausbilder die erforderlichen Fachkenntnisse zur Ausbildung in mehreren Lehrberufen, so wird er der Ermittlung der Verhältniszahl jeweils in den Lehrberufen zugrunde gelegt, in denen er Lehrlinge ausbilden soll.
 Gemäß § 8 Abs. 3 lit. b Berufsausbildungsgesetz
 Sofern Ausbilder bestellt wurden, die nicht ausschließlich mit Ausbildungsaufgaben betraut sind, auf je 5 Lehrlinge zumindest 1 Ausbilder.
+Sofern ein Ausbilder bestellt wurde, der ausschließlich mit Ausbildungsaufgaben betraut ist, auf je 15 Lehrlinge zumindest 1 Ausbilder.
+Die Zahl der Lehrlinge darf jedoch die sich aus der Verhältniszahl nach § 8 Abs. 3 lit. a Berufsausbildungsgesetz ergebende Zahl der Lehrlinge nicht überschreiten.
+Besitzt ein Ausbilder die fachliche Eignung zur Ausbildung in mehreren Lehrberufen, so darf er - unter Beachtung der für die einzelnen Lehrberufe geltenden Höchstzahlen - insgesamt höchstens so viele Lehrlinge ausbilden, als der Verhältniszahl in jenem dieser Lehrberufe entspricht, dessen Ausbildungsvorschrift die höchste Verhältniszahl im Sinne des § 8 Abs. 3 lit. b Berufsausbildungsgesetz vorsieht.
+
+## Anl. 2
+<!-- {"label":"Anl. 2","id":"NOR12073674","since":"1983-05-01"} -->
+
+Anlage 2
+------------
+Ausbildungsvorschriften
+für den Lehrberuf Chemischputzer
+Berufsbild
+--------------------------------------------------------------------
+1. Lehrjahr ! 2. Lehrjahr ! 3. Lehrjahr
+--------------------------------------------------------------------
+Handhaben der Materialien und Hilfsstoffe, ihrer Eigenschaften und
+Verwendungsmöglichkeiten
+--------------------------------------------------------------------
+- !Kenntnis der Wirkungsweise der Reinigungs-
+!anlagen
+--------------------------------------------------------------------
+Handhaben und Instandhalten der zu verwendenden Reinigungsanlagen
+und Arbeitsgeräte
+--------------------------------------------------------------------
+Beurteilen des Verschmutzungsgrades und ! -
+Sortieren der Ware !
+---------------------------------------------!----------------------
+Fleckerkennen !Fleckerkennen und
+!Einsatz von Detachur-
+!mittel
+--------------------------------------------------------------------
+- !Grundbehandlung in den verschiedenen
+!Reinigungsanlagen (A, P, F), Steuerung der
+!Reinigungsanlagen
+----------------------!---------------------------------------------
+- ! - !Programmieren der
+! !Reinigungsanlagen
+----------------------!---------------------------------------------
+- !Einsatz von Reinigungsverstärkern
+----------------------!---------------------------------------------
+Chemisch Feucht- !Chemisch Feuchtreinigen, Bleichen,
+reinigen !Appretieren, Imprägnieren, flammhemmend
+!ausrüsten
+--------------------------------------------------------------------
+Dämpfen, Bügeln der anfallenden Textilien
+--------------------------------------------------------------------
+- ! - !Reinigen von Kunst-
+! !stoffartikeln (zB
+! !Alcantara)
+----------------------!---------------------------------------------
+- ! Reinigen von Polstermöbeln
+----------------------!---------------------------------------------
+- ! - !Reinigen von Teppichen
+----------------------!---------------------------------------------
+- !Erkennen der bei der Reinigung auftretenden
+!Fehler
+----------------------!---------------------------------------------
+- ! - !Beheben der bei der
+! !Reinigung auftretenden
+! !Fehler am Warengut
+----------------------!---------------------------------------------
+- !Reinigungsgut annehmen, Kundenberatung
+----------------------!---------------------------------------------
+- ! - !Kenntnis des Fahrzeug-
+! !innenreinigens (Sitze
+! !und Tapezierung)
+----------------------!----------------------!----------------------
+Kenntnis der Pflege- ! - ! -
+kennzeichnung ! !
+----------------------!---------------------------------------------
+- !Kenntnis von Fehlerquellen an den
+!maschinellen Anlagen
+--------------------------------------------------------------------
+Kenntnis der Ware in Hinblick auf das Verhalten der Fasern,
+Färbungen und Drucke sowie der Applikationen bei der Reinigung unter
+Bedachtnahme auf die schonungsvollste Reinigungsart
+--------------------------------------------------------------------
+Kenntnis der ! - ! -
+Chemikalien für die ! !
+Vor- und Nachdetachur ! !
+----------------------!---------------------------------------------
+- !Handhaben der Chemikalien bei der Vor- und
+!Nachdetachur
+--------------------------------------------------------------------
+Kenntnis der Gefahren der in der Chemischreinigung angewendeten
+Chemikalien
+--------------------------------------------------------------------
+- ! - !Kenntnis der ein-
+! !schlägigen Vor-
+! !schriften zur Wahrung
+! !des Umweltschutzes
+! !(zB Emmissionswerte,
+! !Kanaleinmündungsbe-
+! !stimmungen,
+! !Abluftwerte)
+--------------------------------------------------------------------
+Grundkenntnisse der sich aus dem Lehrvertrag ergebenden
+Verpflichtungen (§§ 9 und 10 Berufsausbildungsgesetz)
+--------------------------------------------------------------------
+Kenntnis der einschlägigen Sicherheitsvorschriften sowie der
+sonstigen in Betracht kommenden Vorschriften zum Schutze des Lebens
+und der Gesundheit
+--------------------------------------------------------------------
+Grundkenntnisse der aushangpflichtigen arbeitsrechtlichen
+Vorschriften
+--------------------------------------------------------------------
+Die angeführten Fertigkeiten und Kenntnisse sind dem Lehrling spätestens in dem jeweils angegebenen Lehrjahr beginnend derart zu vermitteln, daß sie nach einer Einführung erweitert und vertieft und schließlich in der betrieblichen Praxis zur Anwendung gebracht werden.
+Verhältniszahlen
+Gemäß § 8 Abs. 3 lit. a Berufsausbildungsgesetz
+1- 2 fachlich einschlägig ausgebildete Personen 1 Lehrling
+3- 5 fachlich einschlägig ausgebildete Personen 2 Lehrlinge
+6-10 fachlich einschlägig ausgebildete Personen 3 Lehrlinge
+ab 11 fachlich einschlägig ausgebildeten Personen
+auf je weitere 5 fachlich einschlägig
+ausgebildete Personen 1 weiterer Lehrling
+Auf die Höchstzahl sind Lehrlinge in den letzten 4 Monaten ihrer Lehrzeit nicht zu zählen; ebenso nicht Lehrlinge, denen unter Anwendung der §§ 28 und 29 Berufsausbildungsgesetz mindestens 2 Lehrjahre ersetzt wurden.
+Auf die Zahl der fachlich einschlägig ausgebildeten Personen sind Personen nicht anzurechnen, die nur vorübergehend oder aushilfsweise im Betrieb beschäftigt sind.
+Werden in einem Betrieb in mehreren Lehrberufen Lehrlinge ausgebildet, sind jene Personen, die als fachlich einschlägig ausgebildet für mehr als einen Lehrberuf gelten, nur jeweils bei der Verhältniszahl eines dieser Lehrberufe anzurechnen; wenn jedoch nur eine einzige im Betrieb beschäftigte Person, die die erforderlichen fachlichen Kenntnisse zur Ausbildung für mehrere Lehrberufe besitzt, Lehrlinge in diesen Lehrberufen ausbilden soll, dürfen - unter Bedachtnahme auf die für die einzelnen Lehrberufe geltenden Höchstzahlen - insgesamt nicht mehr als 2 Lehrlinge ausgebildet werden.
+Besitzt ein Ausbilder die erforderlichen Fachkenntnisse zur Ausbildung in mehreren Lehrberufen, so wird er der Ermittlung der Verhältniszahl jeweils in den Lehrberufen zugrunde gelegt, in denen er Lehrlinge ausbilden soll.
+Gemäß § 8 Abs. 3 lit. b Berufsausbildungsgesetz
+Sofern ein Ausbilder bestellt wurde, der nicht ausschließlich mit Ausbildungsaufgaben betraut ist, auf je 5 Lehrlinge zumindest 1 Ausbilder.
 Sofern ein Ausbilder bestellt wurde, der ausschließlich mit Ausbildungsaufgaben betraut ist, auf je 15 Lehrlinge zumindest 1 Ausbilder.
 Die Zahl der Lehrlinge darf jedoch die sich aus der Verhältniszahl nach § 8 Abs. 3 lit. a Berufsausbildungsgesetz ergebende Zahl der Lehrlinge nicht überschreiten.
 Besitzt ein Ausbilder die fachliche Eignung zur Ausbildung in mehreren Lehrberufen, so darf er - unter Beachtung der für die einzelnen Lehrberufe geltenden Höchstzahlen - insgesamt höchstens so viele Lehrlinge ausbilden, als der Verhältniszahl in jenem dieser Lehrberufe entspricht, dessen Ausbildungsvorschrift die höchste Verhältniszahl im Sinne des § 8 Abs. 3 lit. b Berufsausbildungsgesetz vorsieht.
@@ -564,6 +700,208 @@ fachlich einschlägig ausgebildeten Person
 auf je 10 fachlich einschlägig
 ausgebildete Personen 1 weiterer Lehrling
 Auf die Höchstzahl sind Lehrlinge in den letzten 4 Monaten ihrer Lehrzeit nicht zu zählen; ebenso nicht Lehrlinge, denen unter Anwendung der §§ 28 und 29 Berufsausbildungsgesetz mindestens ein Lehrjahr ersetzt wurde.
+Auf die Zahl der fachlich einschlägig ausgebildeten Personen sind Personen nicht anzurechnen, die nur vorübergehend oder aushilfsweise im Betrieb beschäftigt sind.
+Werden in einem Betrieb in mehreren Lehrberufen Lehrlinge ausgebildet, sind jene Personen, die als fachlich einschlägig ausgebildet für mehr als einen Lehrberuf gelten, nur jeweils bei der Verhältniszahl eines dieser Lehrberufe anzurechnen; wenn jedoch nur eine einzige im Betrieb beschäftigte Person, die die erforderlichen fachlichen Kenntnisse zur Ausbildung für mehrere Lehrberufe besitzt, Lehrlinge in diesen Lehrberufen ausbilden soll, dürfen - unter Bedachtnahme auf die für die einzelnen Lehrberufe geltenden Höchstzahlen - insgesamt nicht mehr als 2 Lehrlinge ausgebildet werden.
+Besitzt ein Ausbilder, der ausschließlich mit Ausbildungsaufgaben betraut ist, die erforderlichen Fachkenntnisse zur Ausbildung in mehreren Lehrberufen, so wird er der Ermittlung der Verhältniszahl jeweils in den Lehrberufen zugrunde gelegt, in denen er Lehrlinge ausbilden soll.
+Gemäß § 8 Abs. 3 lit. b Berufsausbildungsgesetz
+Sofern Ausbilder bestellt wurden, die nicht ausschließlich mit Ausbildungsaufgaben betraut sind, auf je 3 Lehrlinge zumindest 1 Ausbilder.
+Sofern Ausbilder bestellt wurden, die ausschließlich mit Ausbildungsaufgaben betraut sind, auf je 15 Lehrlinge zumindest 1 Ausbilder.
+Die Zahl der Lehrlinge darf jedoch die sich aus der Verhältniszahl nach § 8 Abs. 3 lit. a Berufsausbildungsgesetz ergebende Zahl der Lehrlinge nicht überschreiten.
+Besitzt ein Ausbilder die fachliche Eignung zur Ausbildung in mehreren Lehrberufen, so darf er - unter Beachtung der für die einzelnen Lehrberufe geltenden Höchstzahlen - insgesamt höchstens so viele Lehrlinge ausbilden, als der Verhältniszahl in jenem dieser Lehrberufe entspricht, dessen Ausbildungsvorschrift die höchste Verhältniszahl im Sinne des § 8 Abs. 3 lit. b Berufsausbildungsgesetz vorsieht.
+
+## Anl. 9
+<!-- {"label":"Anl. 9","id":"NOR12073675","since":"1983-05-01","amended_by":"BGBl. Nr. 253/1983"} -->
+
+Anlage 9
+------------
+Ausbildungsvorschriften
+für den Lehrberuf Kappenmacher
+Berufsbild
+--------------------------------------------------------------------
+1. Lehrjahr ! 2. Lehrjahr
+--------------------------------------------------------------------
+Handhaben und Instandhalten der zu verwendenden Werkzeuge, Maschinen
+und Arbeitsbehelfe
+--------------------------------------------------------------------
+Kenntnis der Roh- und Hilfsstoffe, ihrer Eigenschaften und
+Be- und Verarbeitungsmöglichkeiten
+--------------------------------------------------------------------
+Kenntnis der Stoffarten und deren Verwendungsmöglichkeiten
+--------------------------------------------------------------------
+Aufzeichnen von Schablonen
+--------------------------------------------------------------------
+Zuschneiden von Hand
+--------------------------------------------------------------------
+- !Zuschneiden mit Maschine
+--------------------------------------------------------------------
+Nähen des zugeschnittenen Materials auf Flachnähmaschinen
+--------------------------------------------------------------------
+Drahten
+--------------------------------------------------------------------
+Ösen !Ösen mit Maschine
+--------------------------------------------------------------------
+Bügeln
+--------------------------------------------------------------------
+Handnähen und Adjustieren der Kappen
+--------------------------------------------------------------------
+- !Auswählen und Beurteilen des zu
+!verarbeitenden Materials
+---------------------------------!----------------------------------
+- !Berechnen des Materialbedarfes
+---------------------------------!----------------------------------
+- !Nähen auf Spezialmaschinen
+---------------------------------!----------------------------------
+- !Kenntnis der Lagerung und Ver-
+!packung des verarbeiteten
+!Materials
+--------------------------------------------------------------------
+Grundkenntnisse der sich aus dem Lehrvertrag ergebenden
+Verpflichtungen (§§ 9 und 10 Berufsausbildungsgesetz)
+--------------------------------------------------------------------
+Kenntnis der einschlägigen Sicherheitsvorschriften sowie der
+sonstigen in Betracht kommenden Vorschriften zum Schutze des Lebens
+und der Gesundheit
+--------------------------------------------------------------------
+Grundkenntnisse der aushangpflichtigen arbeitsrechtlichen
+Vorschriften
+--------------------------------------------------------------------
+Die angeführten Fertigkeiten und Kenntnisse sind dem Lehrling spätestens in dem jeweils angegebenen Lehrjahr beginnend derart zu vermitteln, daß sie nach einer Einführung erweitert und vertieft und schließlich in der betrieblichen Praxis zur Anwendung gebracht werden.
+**Verhältniszahlen**
+Gemäß § 8 Abs. 3 lit. a Berufsausbildungsgesetz
+1 fachlich einschlägig ausgebildete Person 2 Lehrlinge
+2-3 fachlich einschlägig ausgebildete Personen 3 Lehrlinge
+4-5 fachlich einschlägig ausgebildete Personen 4 Lehrlinge
+6-9 fachlich einschlägig ausgebildete Personen 5 Lehrlinge
+von der 10. bis 59.
+fachlich einschlägig ausgebildeten Person
+auf je 5 fachlich einschlägig
+ausgebildete Personen 1 weiterer Lehrling
+ab der 60.
+fachlich einschlägig ausgebildeten Person
+auf je 10 fachlich einschlägig
+ausgebildete Personen 1 weiterer Lehrling
+Auf die Höchstzahl sind Lehrlinge in den letzten 4 Monaten ihrer Lehrzeit nicht zu zählen; ebenso nicht Lehrlinge, denen unter Anwendung der §§ 28 und 29 Berufsausbildungsgesetz mindestens ein Lehrjahr ersetzt wurde.
+Auf die Zahl der fachlich einschlägig ausgebildeten Personen sind Personen nicht anzurechnen, die nur vorübergehend oder aushilfsweise im Betrieb beschäftigt sind.
+Werden in einem Betrieb in mehreren Lehrberufen Lehrlinge ausgebildet, sind jene Personen, die als fachlich einschlägig ausgebildet für mehr als einen Lehrberuf gelten, nur jeweils bei der Verhältniszahl eines dieser Lehrberufe anzurechnen; wenn jedoch nur eine einzige im Betrieb beschäftigte Person, die die erforderlichen fachlichen Kenntnisse zur Ausbildung für mehrere Lehrberufe besitzt, Lehrlinge in diesen Lehrberufen ausbilden soll, dürfen - unter Bedachtnahme auf die für die einzelnen Lehrberufe geltenden Höchstzahlen - insgesamt nicht mehr als 2 Lehrlinge ausgebildet werden.
+Besitzt ein Ausbilder, der ausschließlich mit Ausbildungsaufgaben betraut ist, die erforderlichen Fachkenntnisse zur Ausbildung in mehreren Lehrberufen, so wird er der Ermittlung der Verhältniszahl jeweils in den Lehrberufen zugrunde gelegt, in denen er Lehrlinge ausbilden soll.
+Gemäß § 8 Abs. 3 lit. b Berufsausbildungsgesetz
+Sofern Ausbilder bestellt wurden, die nicht ausschließlich mit Ausbildungsaufgaben betraut sind, auf je 3 Lehrlinge zumindest 1 Ausbilder.
+Sofern Ausbilder bestellt wurden, die ausschließlich mit Ausbildungsaufgaben betraut sind, auf je 15 Lehrlinge zumindest 1 Ausbilder.
+Die Zahl der Lehrlinge darf jedoch die sich aus der Verhältniszahl nach § 8 Abs. 3 lit. a Berufsausbildungsgesetz ergebende Zahl der Lehrlinge nicht überschreiten.
+Besitzt ein Ausbilder die fachliche Eignung zur Ausbildung in mehreren Lehrberufen, so darf er - unter Beachtung der für die einzelnen Lehrberufe geltenden Höchstzahlen - insgesamt höchstens so viele Lehrlinge ausbilden, als der Verhältniszahl in jenem dieser Lehrberufe entspricht, dessen Ausbildungsvorschrift die höchste Verhältniszahl im Sinne des § 8 Abs. 3 lit. b Berufsausbildungsgesetz vorsieht.
+
+## Anl. 10
+<!-- {"label":"Anl. 10","id":"NOR12073676","since":"1983-05-01","amended_by":"BGBl. Nr. 253/1983"} -->
+
+Anlage 10
+-------------
+Ausbildungsvorschriften
+für den Lehrberuf Miedererzeuger
+Berufsbild
+--------------------------------------------------------------------
+1. Lehrjahr ! 2. Lehrjahr ! 3. Lehrjahr
+--------------------------------------------------------------------
+Handhaben und Instandhalten der zu verwendenden Werkzeuge,
+Maschinen, Geräte und Arbeitsbehelfe
+--------------------------------------------------------------------
+Kenntnis der Werk- und Hilfsstoffe, des Zubehörs und des
+modischen Aufputzes, deren Eigenschaften, Verarbeitungs- und
+Verwendungsmöglichkeiten
+--------------------------------------------------------------------
+Hand- und Maschinnähen (Geradstich, Zierstiche, elastische Stiche)
+--------------------------------------------------------------------
+- !Fertigen von Verschlüssen (Haken-, Zipp-,
+!Knopf- und Ösenverschluß)
+----------------------!---------------------------------------------
+Einfassen ! - ! -
+----------------------!----------------------!----------------------
+Versäubern der Nähte ! - ! -
+mit Bändern ! !
+----------------------!----------------------!----------------------
+- !Rollieren ! -
+--------------------------------------------------------------------
+Ausfertigen und Komplettieren
+--------------------------------------------------------------------
+Annähen von Knöpfen ! - ! -
+----------------------!---------------------------------------------
+- ! Bügeln
+--------------------------------------------------------------------
+Schnüren
+--------------------------------------------------------------------
+- ! Kenntnis der anatomischen Körperformen
+----------------------!---------------------------------------------
+- ! Maßnehmen
+----------------------!---------------------------------------------
+- ! Zusammennähen von Maßproben, Kontrolle der
+! vorgegebenen Maße
+----------------------!---------------------------------------------
+- ! Maßstücke anziehen, abstecken, Änderungen
+! vornehmen
+----------------------!---------------------------------------------
+- !Grundkenntnisse über !Kenntnis über das
+!das Anfertigen von !Anfertigen von
+!Schnittzeichnungen !Schnittzeichnungen
+----------------------!----------------------!----------------------
+- !Grundkenntnisse im !Kenntnis im Zuschnitt
+!Zuschnitt !
+----------------------!----------------------!----------------------
+- ! - !Grundkenntnisse über
+! !Veränderungen der
+! !Brust, des Bauches und
+! !der Wirbelsäule
+----------------------!----------------------!----------------------
+- ! - !Grundkenntnisse über
+! !chirurgisch veränderte
+! !Körperformen
+----------------------!----------------------!----------------------
+- ! - !Formgebung, Stützung,
+! !Verlagerung und
+! !Haltung des ver-
+! !änderten Körpers
+----------------------!----------------------!----------------------
+- ! - !Anfertigen und Ein-
+! !arbeiten von Aus-
+! !gleichspolster, Hebe-
+! !und Innenmieder
+----------------------!----------------------!----------------------
+- ! - !Einarbeiten von Brust-
+! !prothesen
+----------------------!----------------------!----------------------
+- ! - !Grundkenntnisse über
+! !Veränderungen der
+! !Körperform von
+! !werdenden Müttern
+----------------------!----------------------!----------------------
+- ! - !Anfertigen von
+! !Umstands- und Nach-
+! !miedern
+--------------------------------------------------------------------
+Grundkenntnisse der sich aus dem Lehrvertrag ergebenden
+Verpflichtungen (§§ 9 und 10 Berufsausbildungsgesetz)
+--------------------------------------------------------------------
+Kenntnis der einschlägigen Sicherheitsvorschriften sowie der
+sonstigen in Betracht kommenden Vorschriften zum Schutze des Lebens
+und der Gesundheit
+--------------------------------------------------------------------
+Grundkenntnisse der aushangpflichtigen, arbeitsrechtlichen
+Vorschriften
+--------------------------------------------------------------------
+Die angeführten Fertigkeiten und Kenntnisse sind dem Lehrling spätestens in dem jeweils angegebenen Lehrjahr beginnend derart zu vermitteln, daß sie nach einer Einführung erweitert und vertieft und schließlich in der betrieblichen Praxis zur Anwendung gebracht werden.
+**Verhältniszahlen**
+Gemäß § 8 Abs. 3 lit. a Berufsausbildungsgesetz
+1 fachlich einschlägig ausgebildete Person 2 Lehrlinge
+2-3 fachlich einschlägig ausgebildete Personen 3 Lehrlinge
+4-5 fachlich einschlägig ausgebildete Personen 4 Lehrlinge
+6-9 fachlich einschlägig ausgebildete Personen 5 Lehrlinge
+von der 10. bis 59.
+fachlich einschlägig ausgebildeten Person
+auf je 5 fachlich einschlägig
+ausgebildete Personen 1 weiterer Lehrling
+ab der 60.
+fachlich einschlägig ausgebildeten Person
+auf je 10 fachlich einschlägig
+ausgebildete Personen 1 weiterer Lehrling
+Auf die Höchstzahl sind Lehrlinge in den letzten 4 Monaten ihrer Lehrzeit nicht zu zählen; ebenso nicht Lehrlinge, denen unter Anwendung der §§ 28 und 29 Berufsausbildungsgesetz mindestens 2 Lehrjahre ersetzt wurden.
 Auf die Zahl der fachlich einschlägig ausgebildeten Personen sind Personen nicht anzurechnen, die nur vorübergehend oder aushilfsweise im Betrieb beschäftigt sind.
 Werden in einem Betrieb in mehreren Lehrberufen Lehrlinge ausgebildet, sind jene Personen, die als fachlich einschlägig ausgebildet für mehr als einen Lehrberuf gelten, nur jeweils bei der Verhältniszahl eines dieser Lehrberufe anzurechnen; wenn jedoch nur eine einzige im Betrieb beschäftigte Person, die die erforderlichen fachlichen Kenntnisse zur Ausbildung für mehrere Lehrberufe besitzt, Lehrlinge in diesen Lehrberufen ausbilden soll, dürfen - unter Bedachtnahme auf die für die einzelnen Lehrberufe geltenden Höchstzahlen - insgesamt nicht mehr als 2 Lehrlinge ausgebildet werden.
 Besitzt ein Ausbilder, der ausschließlich mit Ausbildungsaufgaben betraut ist, die erforderlichen Fachkenntnisse zur Ausbildung in mehreren Lehrberufen, so wird er der Ermittlung der Verhältniszahl jeweils in den Lehrberufen zugrunde gelegt, in denen er Lehrlinge ausbilden soll.
