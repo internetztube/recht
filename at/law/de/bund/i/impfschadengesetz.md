@@ -129,7 +129,7 @@ zu leisten.
 § 8d. Versorgungsberechtigten, die im Dezember 2001 eine vom Einkommen abhängige Leistung nach diesem Bundesgesetz beziehen, gebührt zu den im Dezember 2001 auszuzahlenden Versorgungsleistungen eine Zusatzzahlung, sofern weder sie noch ihr im gemeinsamen Haushalt lebender Ehegatte Anspruch auf eine zusätzliche Ausgleichszulage 2001 nach den sozialversicherungsrechtlichen Vorschriften haben. Die Zusatzzahlung beträgt für Versorgungsberechtigte, die mit dem Ehegatten im gemeinsamen Haushalt leben, 500 S (36,34 Euro) und für die übrigen Versorgungsberechtigten 350 S (25,44 Euro). Haben beide Ehegatten Anspruch auf eine vom Einkommen abhängige Leistung und leben sie im gemeinsamen Haushalt, gebührt die Zusatzzahlung zur jeweils höheren einkommensabhängigen Versorgungsleistung. Diese Beträge gelten bei der Bemessung einkommensabhängiger Leistungen nach diesem Bundesgesetz und den übrigen Versorgungsgesetzen nicht als Einkommen.
 
 ## § 9
-<!-- {"label":"§ 9","id":"NOR40020006","since":"2001-07-11","amended_by":"BGBl. I Nr. 70/2001"} -->
+<!-- {"label":"§ 9","id":"NOR40035663","since":"2002-08-24","amended_by":"BGBl. I Nr. 150/2002"} -->
 
 § 9. (1) Dieses Bundesgesetz tritt mit 1. August 1973 in Kraft.
 (2) § 8b in der Fassung des Bundesgesetzes BGBl. I Nr. 139/1997 tritt mit 1. Jänner 1998 in Kraft.
@@ -137,6 +137,9 @@ zu leisten.
 (4) Es treten in Kraft:
 - 1. mit 1. Dezember 2001 § 8d;
 - 2. mit 1. Jänner 2002 die §§ 2 Abs. 1 lit. c Z 1, 2a Abs. 2, 3 Abs. 2 und 4, 8b und 8c in der Fassung des Bundesgesetzes BGBl. I Nr. 70/2001.
+(5)
+- 1. (Verfassungsbestimmung) § 3 Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 150/2002 tritt mit 1. Jänner 2003 in Kraft.
+- 2. § 3 Abs. 2 bis 5 in der Fassung des Bundesgesetzes BGBl. I Nr. 150/2002 tritt mit 1. Jänner 2003 in Kraft.
 
 ## § 10
 <!-- {"label":"§ 10","id":"NOR12131787","since":"1992-01-01","amended_by":"BGBl. Nr. 278/1991"} -->
