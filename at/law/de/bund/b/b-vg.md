@@ -220,7 +220,7 @@ Artikel 25. (1) Der Sitz des Nationalrates ist die Bundeshauptstadt Wien.
 (2) Für die Dauer außerordentlicher Verhältnisse kann der Bundespräsident auf Antrag der Bundesregierung den Nationalrat in einen anderen Ort des Bundesgebietes berufen.
 
 ## Art. 26
-<!-- {"label":"Art. 26","id":"NOR12002414","since":"1930-01-03"} -->
+<!-- {"label":"Art. 26","id":"NOR12003106","since":"1932-12-01","amended_by":"BGBl. Nr. 244/1932"} -->
 
 Artikel 26. (1) Der Nationalrat wird vom Bundesvolk auf Grund des gleichen, unmittelbaren, geheimen und persönlichen Wahlrechtes der Männer und Frauen, die das einundzwanzigste Lebensjahr vollendet haben, nach den Grundsätzen der Verhältniswahl gewählt. Ob und unter welchen Voraussetzungen auf Grund staatsvertraglich gewährleisteter Gegenseitigkeit auch Personen, die nicht die Bundesbürgerschaft besitzen, das Wahlrecht zusteht, wird in dem Bundesgesetz über die Wahlordnung geregelt. Für die Wahl besteht Wahlpflicht in den Bundesländern, in denen dies durch Landesgesetz angeordnet wird. Durch Bundesgesetz werden die näheren Bestimmungen über das Wahlverfahren und die allfällige Wahlpflicht getroffen. In diesem Bundesgesetz sind insbesondere auch die Gründe festzusetzen, aus denen eine Nichtteilnahme an der Wahl trotz Wahlpflicht als entschuldigt gilt.
 (2) Das Bundesgebiet wird in räumlich geschlossene Wahlkreise geteilt, deren Grenzen die Landesgrenzen nicht schneiden dürfen. Die Zahl der Abgeordneten ist auf die Wahlberechtigten eines Wahlkreises (Wahlkörper) im Verhältnis der Bürgerzahl der Wahlkreise, das ist der Zahl der Bundesbürger zu verteilen, die nach dem Ergebnis der letzten Volkszählung in den Wahlkreisen ihren ordentlichen Wohnsitz hatten. Eine Gliederung der Wählerschaft in andere Wahlkörper ist nicht zulässig.
@@ -228,8 +228,7 @@ Artikel 26. (1) Der Nationalrat wird vom Bundesvolk auf Grund des gleichen, unmi
 (4) Wählbar ist jeder Wahlberechtigte, der vor dem 1. Jänner des Jahres der Wahl das neunundzwanzigste Lebensjahr überschritten hat.
 (5) Die Ausschließung vom Wahlrecht und von der Wählbarkeit kann nur die Folge einer gerichtlichen Verurteilung oder Verfügung sein.
 (6) Zur Durchführung und Leitung der Wahlen zum Nationalrat, der Wahl des Bundespräsidenten und von Volksabstimmungen nach Artikel 46 sowie zur Mitwirkung bei der Überprüfung von Volksbegehren sind Wahlbehörden zu bestellen, denen als stimmberechtigte Beisitzer Vertreter der wahlwerbenden Parteien anzugehören haben, bei der Hauptwahlbehörde überdies Beisitzer, die dem richterlichen Stand angehören oder angehört haben. Die in der Wahlordnung festzusetzende Anzahl dieser Beisitzer ist - abgesehen von den dem richterlichen Berufsstande entstammenden Beisitzern - auf die wahlwerbenden Parteien nach ihrer bei der letzten Wahl zum Nationalrat festgestellten Stärke aufzuteilen.
-(7) Die Grundlage für die Durchführung von Wahlen, Volksabstimmungen und Volksbegehren bilden ständige Wählerverzeichnisse, die alljährlich am 1. Jänner und am 1. Juni durch einen Monat zur allgemeinen Einsicht aufgelegt werden. Während dieser Auflagefristen haben die Bundesbürger (Absatz 1, erster und zweiter Satz) das Recht, die Richtigstellung der Wählerverzeichnisse zu verlangen. Als Stichtag für die Beurteilung der Wahlrechtserfordernisse hat jeweils der letzte Tag der Auflagefrist zu gelten. Das Nähere bestimmt ein Bundesgesetz, das auch regelt, inwiefern vor jeder Wahl ein Richtigstellungsverfahren durchgeführt wird.
-(8) Die Wählerverzeichnisse werden von den Gemeinden, sofern aber Gemeinden zum örtlichen Wirkungsbereich einer Bundespolizeibehörde gehören, von dieser unter Mitwirkung der Gemeinde angelegt.
+(7) Die Wählerverzeichnisse werden von den Gemeinden, in Gemeinden aber, wo eine Bundespolizeibehörde ihren Sitz hat, von dieser unter Mitwirkung der Gemeinde angelegt.
 
 ## Art. 27
 <!-- {"label":"Art. 27","id":"NOR12002415","since":"1930-01-03"} -->
@@ -247,9 +246,9 @@ Artikel 28. (1) Der Bundespräsident beruft den Nationalrat in jedem Jahr zu zwe
 (5) Innerhalb einer Tagung beruft und schließt die einzelnen Sitzungen des Nationalrates sein Präsident. Dieser ist verpflichtet, innerhalb einer Tagung eine Sitzung spätestens binnen fünf Tagen einzuberufen, wenn dies wenigstens ein Viertel der Mitglieder des Nationalrates oder die Bundesregierung verlangt.
 
 ## Art. 29
-<!-- {"label":"Art. 29","id":"NOR12002417","since":"1930-01-03"} -->
+<!-- {"label":"Art. 29","id":"NOR12003107","since":"1932-12-01","amended_by":"BGBl. Nr. 244/1932"} -->
 
-Artikel 29. (1) Der Bundespräsident kann den Nationalrat auflösen, er darf dies jedoch nur einmal aus dem gleichen Anlaß verfügen. Die Neuwahl ist in diesem Fall von der Bundesregierung so anzuordnen, daß der neugewählte Nationalrat längstens am neunzigsten Tag nach der Auflösung zusammentreten kann.
+Artikel 29. (1) Der Bundespräsident kann den Nationalrat auflösen, er darf dies jedoch nur einmal aus dem gleichen Anlaß verfügen. Die Neuwahl ist in diesem Fall von der Bundesregierung so anzuordnen, daß der neugewählte Nationalrat längstens am hundertsten Tag nach der Auflösung zusammentreten kann.
 (2) Vor Ablauf der Gesetzgebungsperiode kann der Nationalrat durch einfaches Gesetz seine Auflösung beschließen.
 (3) Nach einer gemäß Absatz 2 erfolgten Auflösung sowie nach Ablauf der Zeit, für die der Nationalrat gewählt ist, dauert die Gesetzgebungsperiode bis zum Tag, an dem der neugewählte Nationalrat zusammentritt.
 
@@ -684,14 +683,14 @@ Artikel 93. Amnestien wegen gerichtlich strafbarer Handlungen werden durch Bunde
 Artikel 94. Die Justiz ist von der Verwaltung in allen Instanzen getrennt.
 
 ## Art. 95
-<!-- {"label":"Art. 95","id":"NOR12002483","since":"1930-01-03"} -->
+<!-- {"label":"Art. 95","id":"NOR12003108","since":"1932-12-01","amended_by":"BGBl. Nr. 244/1932"} -->
 
 Viertes Hauptstück.
 Gesetzgebung und Vollziehung der Länder.
 A. Allgemeine Bestimmungen.
 Artikel 95. (1) Die Gesetzgebung der Länder wird von den Landtagen ausgeübt. Deren Mitglieder werden auf Grund des gleichen, unmittelbaren, geheimen und persönlichen Verhältniswahlrechtes aller nach den Landtagswahlordnungen wahlberechtigten männlichen und weiblichen Bundesbürger gewählt, die im Land ihren ordentlichen Wohnsitz haben. Die Bestimmungen des Artikels 26, Absatz 1, letzter Satz, finden sinngemäß Anwendung; die Gründe, aus denen die Nichtteilnahme an der Wahl als entschuldigt gilt, dürfen nicht weiter gezogen sein als in der Wahlordnung zum Nationalrat.
 (2) Die Landtagswahlordnungen dürfen die Bedingungen des aktiven und passiven Wahlrechtes nicht enger ziehen als die Wahlordnung zum Nationalrat.
-(3) Die Wähler üben ihr Wahlrecht in Wahlkreisen aus, von denen jeder ein geschlossenes Gebiet umfassen muß. Die Zahl der Abgeordneten ist auf die Wahlkreise im Verhältnis der Bürgerzahl zu verteilen. Eine Gliederung der Wählerschaft in andere Wahlkörper ist nicht zulässig. Den Wahlen sind die ständigen Wählerverzeichnisse für die Wahlen zum Nationalrat (Artikel 26, Absatz 7) zugrunde zu legen.
+(3) Die Wähler üben ihr Wahlrecht in Wahlkreisen aus, von denen jeder ein geschlossenes Gebiet umfassen muß. Die Zahl der Abgeordneten ist auf die Wahlkreise im Verhältnis der Bürgerzahl zu verteilen. Eine Gliederung der Wählerschaft in andere Wahlkörper ist nicht zulässig.
 (4) Die Zahl der Mitglieder der Landtage ist durch die Landesgesetzgebung nach der Bürgerzahl so zu bemessen, daß sie höchstens beträgt:
 bei Ländern mit einer Bürgerzahl bis zu 250.000: sechsundzwanzig,
 bei Ländern mit einer Bürgerzahl bis zu 500.000: sechsunddreißig,
