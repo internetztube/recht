@@ -211,6 +211,17 @@ grundbücherlich sichergestellt sind, haben als Beitrag 5 v. H. der nach diesem 
 **Drittes Hauptstück.**
 § 29. Der Altmieter, der nach Inkrafttreten dieses Bundesgesetzes ohne Inanspruchnahme öffentlicher Mittel die bis zur Kriegseinwirkung von ihm benützten Räume wiederherstellt, hat Anspruch auf die wiederhergestellten Mieträume. Die Bestimmungen des § 20 sind sinngemäß anzuwenden.
 
+## § 31
+<!-- {"label":"§ 31","id":"NOR12145151","since":"1994-01-01","amended_by":"BGBl. Nr. 830/1992"} -->
+
+**Viertes Hauptstück.**
+**Fünftes Hauptstück.**
+§ 31. (Anm.: Abs. 1 und 2 aufgehoben durch BGBl. Nr. 830/1992)
+(3) Die Anmerkung ist auf Antrag des Grundeigentümers zu löschen, wenn
+- a) durch eine Amtsbestätigung des Bundesministeriums für Handel und Wiederaufbau nachgewiesen wird, daß der Antrag auf Fondshilfe zurückgezogen oder abschlägig beschieden wurde;
+- b) wenn seit dem Tage der Erteilung der baubehördlichen Bewohnungs- und Benützungsbewilligung, in Ermangelung einer solchen seit dem Tage der Vollendung der Wiederherstellungsarbeiten ein Jahr verstrichen ist.
+(Anm.: Abs. 4 aufgehoben durch BGBl. Nr. 830/1992)
+
 ## § 31a
 <!-- {"label":"§ 31a","id":"NOR12145152","since":"1967-02-16","amended_by":"BGBl. Nr. 54/1967"} -->
 
