@@ -127,6 +127,14 @@ ABSCHNITT V.
 
 § 15. Die gemäß § 18 Anmeldegesetz für die Entgegennahme von Anmeldungen zuständige Finanzlandesdirektion hat den Entschädigungsanspruch zu prüfen und dem Geschädigten oder dem Berechtigten, insoweit sie dessen Begehren für begründet ansieht, einen Entschädigungsbetrag anzubieten. Hiebei hat die Finanzlandesdirektion auf einen etwa vorliegenden Beweisnotstand in der Weise Bedacht zu nehmen, daß sie aus den persönlichen und beruflichen Umständen des Geschädigten und den am Schadensort gegebenen Verhältnissen auf Art und Umfang eines behaupteten Schadens schließt.
 
+## § 16
+<!-- {"label":"§ 16","id":"NOR12006141","since":"1970-12-17","amended_by":"BGBl. Nr. 375/1970"} -->
+
+§ 16. (1) Wird von der Finanzlandesdirektion ein Entschädigungbetrag angeboten und kommt innerhalb von sechs Monaten nach Empfang des Anbotes durch den Geschädigten oder Berechtigten keine schriftliche Einigung zustande, so kann der Geschädigte oder Berechtigte nach Ablauf dieser Frist den Anspruch auf Entschädigung binnen einer weiteren Frist von sechs Monaten bei der Bundesentschädigungskommission (§ 20 des Besatzungsschädengesetzes, BGBl. Nr. 126/1958) geltend machen. Wenn der Geschädigte oder Berechtigte den Anspruch bei der Bundesentschädigungskommission nicht fristgerecht geltend macht und auch keine schriftliche Einigung bis zum Ablauf dieser Frist zustande gekommen ist, so ist die Finanzlandesdirektion an das Anbot nicht mehr gebunden; der Anspruch auf Entschädigung ist wie ein ausdrücklich abgelehnter zu behandeln.
+(2) Wird von der Finanzlandesdirektion die Zahlung einer Entschädigung ausdrücklich abgelehnt, so kann der Geschädigte oder Berechtigte den Anspruch auf Entschädigung innerhalb einer Frist von sechs Monaten nach Empfang der Ablehnung bei der Bundesentschädigungskommission geltend machen.
+(3) Wird von der Finanzlandesdirektion auf Grund einer nach diesem Bundesgesetz fristgerecht eingebrachten Anmeldung innerhalb eines Jahres nach Ablauf der Anmeldefrist weder ein Entschädigungsbetrag angeboten, noch die Zahlung einer Entschädigung ausdrücklich abgelehnt, so kann der Geschädigte oder Berechtigte den Anspruch auf Entschädigung binnen einer weiteren Frist von sechs Monaten bei der Bundesentschädigungskommission geltend machen.
+(4) Das Bundesministerium für Finanzen hat durch Verordnung den Zeitpunkt, von dem an die Geltendmachung von Ansprüchen auf Entschädigung bei der Bundesentschädigungskommission zulässig ist, für sämtliche Ansprüche oder für Gruppen von Ansprüchen, die durch die Verordnung zu bestimmen sind, um längstens zwei Jahre hinauszuschieben, wenn der Anfall an Anmeldungen dies erforderlich macht.
+
 ## § 17
 <!-- {"label":"§ 17","id":"NOR12006142","since":"1962-10-11"} -->
 
