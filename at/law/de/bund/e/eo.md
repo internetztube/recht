@@ -2188,7 +2188,7 @@ Erste Abtheilung.
 Execution auf körperliche Sachen.
 §. 249.
 (1) Die Execution auf bewegliche körperliche Sachen erfolgt durch Pfändung und Verkauf derselben.
-(2) (Anm.: tritt mit 1. 7. 1996 in Kraft)
+(2) Die Übergabe des Exekutionsakts an das Vollstreckungsorgan enthält den Auftrag, Exekutionshandlungen so lange vorzunehmen, bis der Erfolg oder Nichterfolg feststeht. Die Vollstreckungsorgane dürfen die Grenzen ihres Gebiets sowie die Grenzen des Bezirksgerichtssprengels überschreiten und die Amtshandlung im Sprengel ihres bzw. des benachbarten Bezirksgerichts und im ganzen Ort vornehmen. Sie dürfen stattdessen auch das nach der Lage der beweglichen körperlichen Sachen zuständige Vollstreckungsorgan um die Vornahme der Amtshandlung ersuchen. Das ersuchte Vollstreckungsorgan wird dabei im Auftrag des Gerichts, das den Vollzug angeordnet hat, tätig. Werden Gegenstände gepfändet oder ein Vermögensverzeichnis aufgenommen, so hat das Gericht seine Unzuständigkeit auszusprechen und das Verfahren dem zuständigen Exekutionsgericht zu überweisen.
 (3) Im vereinfachten Bewilligungsverfahren dürfen Vollzugshandlungen frühestens 14 Tage nach Zustellung der Bewilligung der Exekution vorgenommen werden. Sonst ist der Beschluß, durch welchen die Pfändung bewilligt wurde, dem Verpflichteten erst bei Vornahme der Pfändung zuzustellen.
 
 ## § 249a
@@ -2322,10 +2322,10 @@ Aufschiebung
 
 Pfändung.
 §. 253.
-(1) Die Pfändung der in der Gewahrsame des Verpflichteten befindlichen körperlichen Sachen wird dadurch bewirkt, dass das Vollstreckungsorgan dieselben in einem Protokolle verzeichnet und beschreibt (Pfändungsprotokoll).
+(1) Die Pfändung der in der Gewahrsame des Verpflichteten befindlichen körperlichen Sachen wird dadurch bewirkt, dass das Vollstreckungsorgan dieselben in einem Protokolle verzeichnet und beschreibt (Pfändungsprotokoll). Das Vollstreckungsorgan hat auch den voraussichtlich erzielbaren Erlös anzugeben. Werden die Pfandstücke nicht verwahrt, so ist die Pfändung in einer für jedermann leicht erkennbaren Weise ersichtlich zu machen.
 (2) In das Protokoll ist die Erklärung aufzunehmen, dass die verzeichneten Gegenstände zu Gunsten der vollstreckbaren Forderung des zu benennenden Gläubigers in Pfändung genommen wurden. Die Forderung ist im Protokolle nach Capital und Nebengebüren unter Bezugnahme auf den Executionstitel anzugeben. Die Pfändung kann nur für eine ziffermäßig bestimmte Geldsumme stattfinden; ziffermäßige Angabe der vom Verpflichteten zu leistenden Nebengebüren ist nicht nothwendig. Im Pfändungsprotokolle ist der Wohnort des Gläubigers und seines Vertreters anzugeben.
-(3) Behaupten dritte Personen bei der Pfändung an den im Protokolle verzeichneten Sachen solche Rechte, welche die Vornahme der Execution unzulässig machen würden, so sind diese Ansprüche im Pfändungsprotokolle anzumerken.
-(4) Von dem Vollzuge der Pfändung sind der betreibende Gläubiger und der Verpflichtete in Kenntnis zu setzen, es sei denn, daß sie bei der Pfändung anwesend oder vertreten waren oder daß ihnen eine Ausfertigung des Versteigerungsediktes unverweilt zugestellt wird.
+(3) Behaupten dritte Personen oder der Verpflichtete bei der Pfändung an den im Protokoll verzeichneten Sachen solche Rechte, die die Vornahme der Exekution unzulässig machen würden, so sind diese Ansprüche im Pfändungsprotokoll anzumerken. Werden Name und genaue Anschrift des Dritten bekanntgegeben, so ist dieser vom Vollstreckungsorgan von der Pfändung zu verständigen.
+(4) Von dem Vollzuge der Pfändung sind der betreibende Gläubiger und der Verpflichtete in Kenntnis zu setzen, es sei denn, daß sie bei der Pfändung anwesend oder vertreten waren oder daß ihnen eine Ausfertigung des Versteigerungsediktes unverweilt zugestellt wird. Eine Ablichtung des Pfändungsprotokolls ist dem betreibenden Gläubiger auf Antrag und gegen Kostenersatz zu übersenden.
 
 ## § 253a
 <!-- {"label":"§ 253a","id":"NOR12038131","since":"1996-07-01","amended_by":"BGBl. Nr. 519/1995"} -->
