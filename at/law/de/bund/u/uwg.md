@@ -79,12 +79,14 @@ ZIVILRECHTLICHE UND STRAFRECHTLICHE BESTIMMUNGEN
 (2) Abs. 1 ist auch auf geographische Angaben zur Kennzeichnung der Herkunft von Dienstleistungen anzuwenden.
 
 ## § 9
-<!-- {"label":"§ 9","id":"NOR12033582","since":"1984-11-23"} -->
+<!-- {"label":"§ 9","id":"NOR12041137","since":"1999-07-23","amended_by":"BGBl. I Nr. 111/1999"} -->
 
 **Mißbrauch von Kennzeichen eines Unternehmens**
-§ 9. (1) Wer im geschäftlichen Verkehr einen Namen, eine Firma oder die besondere Bezeichnung eines Unternehmens oder eines Druckwerkes, für das § 80 des Urheberrechtsgesetzes nicht gilt, in einer Weise benützt, die geeignet ist, Verwechslungen mit dem Namen, der Firma oder der besonderen Bezeichnung hervorzurufen, deren sich ein anderer befugterweise bedient, kann von diesem auf Unterlassung der Benützung in Anspruch genommen werden. (BGBl. Nr. 111/1936, § 113 Abs. 3)
+§ 9. (1) Wer im geschäftlichen Verkehr einen Namen, eine Firma, die besondere Bezeichnung eines Unternehmens oder eines Druckwerkes, für das § 80 des Urheberrechtsgesetzes nicht gilt, oder eine registrierte Marke in einer Weise benützt, die geeignet ist, Verwechslungen mit dem Namen, der Firma oder der besonderen Bezeichnung hervorzurufen, deren sich ein anderer befugterweise bedient, kann von diesem auf Unterlassung in Anspruch genommen werden.
 (2) Der Benützende ist dem Verletzten zum Ersatz des Schadens verpflichtet, wenn er wußte oder wissen mußte, daß die mißbräuchliche Art der Benützung geeignet war, Verwechslungen hervorzurufen.
-(3) Der besonderen Bezeichnung eines Unternehmens stehen registrierte Marken, ferner solche Geschäftsabzeichen und sonstige zur Unterscheidung des Unternehmens von anderen Unternehmen bestimmte Einrichtungen, insbesondere auch Ausstattungen von Waren, ihrer Verpackung oder Umhüllung und von Geschäftspapieren, gleich, die innerhalb beteiligter Verkehrskreise als Kennzeichen des Unternehmens gelten.
+(3) Der besonderen Bezeichnung eines Unternehmens stehen Geschäftsabzeichen und sonstige zur Unterscheidung des Unternehmens von anderen Unternehmen bestimmte Einrichtungen, insbesondere auch Ausstattungen von Waren, ihrer Verpackung oder Umhüllung und von Geschäftspapieren, gleich, die innerhalb beteiligter Verkehrskreise als Kennzeichen des Unternehmens gelten.
+(4) Ergänzend zu den nach diesem Bundesgesetz aus Verletzungen von Kennzeichenrechten nach den Abs. 1 und 3 erwachsenden Ansprüchen gelten § 150 Abs. 1 und Abs. 2 lit. b (angemessenes Entgelt und Herausgabe des Gewinns) sowie die §§ 151 (Rechnungslegung) und 152 Abs. 2 (Unternehmerhaftung) des Patentgesetzes 1970, BGBl. Nr. 259, in der jeweils geltenden Fassung, sinngemäß. § 1489 ABGB gilt für alle Ansprüche in Geld und den Anspruch auf Rechnungslegung. Die Verjährung aller dieser Ansprüche wird auch durch die Klage auf Rechnungslegung unterbrochen.
+(5) § 58 des Markenschutzgesetzes 1970, BGBl. Nr. 260, in der jeweils geltenden Fassung, ist hinsichtlich der in den Abs. 1 und 3 genannten Kennzeichen sinngemäß anzuwenden.
 
 ## § 9a
 <!-- {"label":"§ 9a","id":"NOR12036638","since":"1993-04-03","amended_by":"BGBl. Nr. 227/1993"} -->
@@ -404,13 +406,20 @@ gewerbsmäßig angeboten oder erbracht werden dürfen. Z 2 lit. d gilt nicht fü
 § 41. Wenn im Ausland Waren, die aus dem Geltungsgebiet dieses Gesetzes stammen, bei der Einfuhr oder Durchfuhr hinsichtlich der Bezeichnung ungünstiger als die Waren anderer Länder behandelt werden, kann mit Verordnung der Bundesregierung ein Vergeltungsrecht in Anwendung gebracht werden.
 
 ## § 42
-<!-- {"label":"§ 42","id":"NOR12033615","since":"1984-11-23"} -->
+<!-- {"label":"§ 42","id":"NOR12041138","since":"1999-07-23","amended_by":"BGBl. I Nr. 111/1999"} -->
 
-**Vollziehung**
-§ 42. (Entfällt; Art. IV der Kundmachung)
+**Übergangsbestimmungen**
+§ 42. (1) Auf vor dem Inkrafttreten des Bundesgesetzes BGBl. I Nr. 111/1999 gemäß § 9 eingebrachte Klagen ist dieses Bundesgesetz in der vor dem Inkrafttreten des Bundesgesetzes BGBl. I Nr. 111/1999 geltenden Fassung weiter anzuwenden.
+(2) Der Lauf der im § 58 des Markenschutzgesetzes 1970, BGBl. Nr. 260, in der jeweils geltenden Fassung, in Verbindung mit § 9 Abs. 5 geregelten Fünfjahresfrist beginnt hinsichtlich der im Zeitpunkt des Inkrafttretens des Bundesgesetzes BGBl. I Nr. 111/1999 bestehenden bestehender Ansprüche gegen den Inhaber einer vor dem Inkrafttreten dieses Bundesgesetzes BGBl. I Nr. 111/1999 registrierten Marke bzw. eines vor diesem Zeitpunkt erworbenen Kennzeichenrechts mit dem Inkrafttreten dieses Bundesgesetzes. Eine allfällig bereits eingetretene Verjährung bleibt von dieser Regelung unberührt.
 
 ## § 43
 <!-- {"label":"§ 43","id":"NOR12033616","since":"1984-11-23"} -->
 
 § 43. (1) Mit der Vollziehung dieses Gesetzes sind die Bundesminister für Handel, Gewerbe und Industrie, für Finanzen, für Land- und Forstwirtschaft und für Justiz betraut; hinsichtlich der Erlassung von Verordnungen gemäß § 32, soweit es sich um Lebensmittel, Verzehrprodukte und Zusatzstoffe handelt, jedoch im Einvernehmen mit dem Bundesminister für Gesundheit und Umweltschutz. (BGBl. Nr. 74/1971, Art. I Z 13; BGBl. Nr. 88/1975, Art. I Z 6)
 (2) Der Erlassung einer Verordnung auf Grund des zweiten Abschnittes dieses Gesetzes hat die Anhörung der Körperschaften voranzugehen, denen gesetzlich die Vertretung der in Betracht kommenden Interessen obliegt.
+
+## § 44
+<!-- {"label":"§ 44","id":"NOR12041139","since":"1999-07-23","amended_by":"BGBl. I Nr. 111/1999"} -->
+
+**Inkrafttreten**
+§ 44. § 8 tritt rückwirkend mit 1. Jänner 1996 in Kraft.
