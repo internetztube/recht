@@ -330,12 +330,6 @@ Enteignungsverfahren
 (4) Ist der nach § 15 Wohnhaus-Wiederaufbaugesetz in der jeweils geltenden Fassung errechnete jährliche Hauptmietzins eines Mietobjektes niedriger als der auf das Jahr umgerechnete zulässige Hauptmietzins nach § 16 Abs. 1 Z 1 bzw. Abs. 2 bis 4 Mietrechtsgesetz, BGBl. Nr. 520/1981, in der geltenden Fassung, kann bei Wiedervermietungen dieser verlangt werden. War bei bestehenden Hauptmietverträgen der gegenüber dem nach § 15 Wohnhaus-Wiederaufbaugesetz errechneten höhere zulässige Hauptmietzins nach § 2 Abs. 1 lit. a Mietengesetz in der am 31. Dezember 1981 in Geltung gestandenen Fassung verlangt worden, können den Hauptmietern die sich aus Abs. 3 nach Erhöhung der Tilgungsrate ergebenden Beträge angerechnet werden, wobei die Aufteilung in demselben Verhältnis zu erfolgen hat, wie die Tilgungsraten in den letzten zwei Jahren überwälzt wurden.
 (5) Die Tilgungsraten sind bei der Hauptmietzinsabrechnung als Ausgaben auszuweisen.
 
-## Art. 1 § 34
-<!-- {"label":"Art. 1 § 34","id":"NOR12148246","since":"1988-01-01"} -->
-
-Abgabenrechtliche Vorschriften
-§ 34. (1) (Anm.: aufgehoben durch BGBl. Nr. 640/1987)
-
 ## Art. 1 § 35
 <!-- {"label":"Art. 1 § 35","id":"NOR12148247","since":"1988-01-01","amended_by":"BGBl. Nr. 640/1987"} -->
 
