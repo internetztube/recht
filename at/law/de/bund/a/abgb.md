@@ -390,11 +390,49 @@ Bestreitung der Ehelichkeit
 § 159. (1) Die Bestreitung der Ehelichkeit erfolgt bei Lebzeiten des Kindes durch Erhebung der Klage. Die Klage ist gegen das Kind zu richten. Wird sie zurückgenommen, so ist die Bestreitung als nicht erfolgt anzusehen.
 (2) Nach dem Tode des Kindes kann nur der Staatsanwalt die Ehelichkeit bestreiten. Die Bestreitung erfolgt durch Antrag auf Feststellung der Unehelichkeit. Über den Antrag entscheidet das Vormundschaftsgericht.
 
+## § 160
+<!-- {"label":"§ 160","id":"NOR12017858","since":"1984-01-01"} -->
+
+§ 160. (Anm.: Aufgehoben durch Art. I Z 1, BGBl. Nr. 566/1983.)
+
+## § 161
+<!-- {"label":"§ 161","id":"NOR12017859","since":"1984-01-01","amended_by":"BGBl. Nr. 566/1983"} -->
+
+Legitimation der unehelichen Kinder
+b) durch die nachfolgene Ehe
+§ 161. (1) Ist die Vaterschaft zum Kind festgestellt (§ 163b) und schließen Vater und Mutter des Kindes die Ehe, so wird das Kind zum Zeitpunkt der Eheschließung seiner Eltern ehelich.
+(2) Wird die Vaterschaft nach der Eheschließung festgestellt, so bleiben die vor der Feststellung für das Kind gesetzten Vertretungshandlungen unberührt.
+(3) Die Wirkungen der Legitimation treten nur auf Grund einer gerichtlichen Entscheidung außer Kraft, die in einem für die Beseitigung der Feststellung der Vaterschaft vorgesehenen Verfahren ergeht.
+
 ## § 162
 <!-- {"label":"§ 162","id":"NOR12017860","since":"1812-01-01"} -->
 
 **c) durch Begünstigung des Landesfürsten.**
 § 162. Die uneheliche Geburt kann einem Kinde an seiner bürgerlichen Achtung und an seinem Fortkommen keinen Abbruch thun. Zu diesem Ende bedarf es keiner besondern Begünstigung des Landesfürsten, wodurch das Kind als ein eheliches erklärt wird. Nur die Aeltern können um solche ansuchen, wenn sie das Kind gleich einem ehelichen der Standesvorzüge oder des Rechtes an dem frey vererblichen Vermögen theilhaft machen wollen. In Rücksicht auf die übrigen Familien-Glieder hat diese Begünstigung keine Wirkung.
+
+## § 162a
+<!-- {"label":"§ 162a","id":"NOR12017861","since":"1984-01-01","amended_by":"BGBl. Nr. 566/1983"} -->
+
+§ 162a. (1) Das legitimierte Kind erhält den gemeinsamen Familiennamen der Eltern. Stimmen die Familiennamen der Eltern nicht überein, so erhält das legitimierte Kind den Familiennamen des Vaters.
+(2) Wird ein bereits mündiges Kind legitimiert, so gilt der Abs. 1 nur, wenn das Kind der Namensänderung zustimmt.
+
+## § 162b
+<!-- {"label":"§ 162b","id":"NOR12017862","since":"1984-01-01","amended_by":"BGBl. Nr. 566/1983"} -->
+
+§ 162b. Wird ein Ehegatte legitimiert, so ändert sich der Familienname, den die Ehegatten gemeinsam führen, nur, wenn beide Ehegatten der Namensänderung zustimmen; sonst führen sie den bisherigen Familiennamen weiter, es ändert sich, unter der Voraussetzung des § 162a Abs. 2, nur der Geschlechtsname des Legitimierten.
+
+## § 162c
+<!-- {"label":"§ 162c","id":"NOR12017863","since":"1984-01-01","amended_by":"BGBl. Nr. 566/1983"} -->
+
+§ 162c. (1) Führt ein Kind des Legitimierten einen von diesem allein abgeleiteten Familiennamen, so geht der vom Legitimierten erworbene Familienname (Geschlechtsname) auf das Kind über.
+(2) Ist das Kind des Legitimierten im Zeitpunkt der Legitimation bereits mündig, so gilt der Abs. 1 nur, wenn das Kind der Namensänderung zustimmt.
+(3) Leitet das Kind aber seinen Familiennamen auch vom Ehegatten oder einem noch lebenden früheren Ehegatten des Legitimierten ab, so tritt der Übergang nur ein, wenn der Ehegatte dem Übergang zugestimmt hat.
+
+## § 162d
+<!-- {"label":"§ 162d","id":"NOR12017864","since":"1984-01-01","amended_by":"BGBl. Nr. 566/1983"} -->
+
+§ 162d. (1) Eine Zustimmung nach den §§ 162a bis 162c ist dem Standesbeamten in öffentlicher oder öffentlich-beglaubigter Urkunde zu erklären; ihre namensrechtlichen Wirkungen treten ein, sobald sie dem Standesbeamten zukommt.
+(2) Eine Zustimmung ist unwirksam, wenn sie dem Standesbeamten später als drei Jahre nach der Verständigung des Zustimmungsberechtigten vom Eintritt der Legitimation durch den Standesbeamten zugekommen ist.
 
 ## § 165
 <!-- {"label":"§ 165","id":"NOR12017874","since":"1978-01-01","amended_by":"BGBl. Nr. 403/1977"} -->
@@ -7504,3 +7542,17 @@ Insonderheit durch Verzögerung der Zahlung.
 
 **Entsagung oder Verlängerung der Verjährung.**
 § 1502. Der Verjährung kann weder im voraus entsagt, noch kann eine längere Verjährungsfrist, als durch die Gesetze bestimmt ist, bedungen werden.
+
+## Art. 10
+<!-- {"label":"Art. 10","id":"NOR12160106","since":"1984-01-01"} -->
+
+**ARTIKEL X**
+**Schluß- und Übergangsbestimmungen**
+**(Anm.: aus BGBl. Nr. 566/1983, zu den §§ 161, 162a bis 162d ABGB, JGS Nr. 946/1811)**
+- 1. Dieses Bundesgesetz tritt mit 1. Jänner 1984 in Kraft.
+- 2. (1) Für die vor dem Inkrafttreten dieses Bundesgesetzes wirksam gewordenen Legitimationen und deren Rechtsfolgen ist das bisher geltende Recht einschließlich des § 31 Abs. 1 des Personenstandsgesetzes vom 3. November 1937, deutsches RGBl. I S 1146, und des § 22 Abs. 2, 5 bis 7 der Ersten Verordnung zur Ausführung des Personenstandsgesetzes vom 19. Mai 1938, deutsches RGBl. I S 533, maßgebend.
+(2) Die bisher geltenden Vorschriften sind in denjenigen gerichtlichen Verfahren weiter anzuwenden, die vor dem Inkrafttreten dieses Bundesgesetzes anhängig gemacht worden sind.
+(3) Auf die vor dem Inkrafttreten dieses Bundesgesetzes anhängig gemachten Verfahren sind die bisher geltenden Bestimmungen des Gerichts- und Justizverwaltungsgebührengesetzes 1962 weiter anzuwenden.
+- 3. – 5. (Anm.: Die Ziffern 3 bis 5 betreffen andere Rechtsvorschriften)
+- 6. (Anm.: Vollziehungsklausel)
+- 7. (Anm.: Vollziehungsklausel)
