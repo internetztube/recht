@@ -1191,13 +1191,13 @@ vorzulegen. Zur administrativen Vorbereitung und Durchführung der Rechtsakte im
 Die gemäß Z 1 und 2 jeweils anzuwendenden Ausgabenansätze bilden die Höchstgrenzen der zulässigen Ausgaben, wobei für jeden Monat ein Zwölftel dieser Ausgabenansätze als Grundlage dient. Die zur Erfüllung von Verpflichtungen erforderlichen Ausgaben sind jedoch nach Maßgabe ihrer Fälligkeit zu leisten.
 
 ## § 91
-<!-- {"label":"§ 91","id":"NOR12142729","since":"1998-11-11"} -->
+<!-- {"label":"§ 91","id":"NOR40022918","since":"2002-01-01","amended_by":"BGBl. I Nr. 110/2001"} -->
 
 § 91. (1) Zur Bestreitung des Sachaufwandes, des Aufwandes für die Organe, des Personalaufwandes und der anderen finanziellen Erfordernisse für die Durchführung der den Ärztekammern übertragenen Aufgaben (§ 84), ausgenommen für den Wohlfahrtsfonds, sowie zur Erfüllung der gegenüber der Österreichischen Ärztekammer bestehenden Umlageverpflichtung heben die Ärztekammern von sämtlichen Kammerangehörigen die Kammerumlage ein.
 (2) Die Kurienversammlung kann zur Bestreitung der finanziellen Erfordernisse für kurienspezifische Maßnahmen eine Kurienumlage von den Kurienmitgliedern einheben.
 (3) Die Umlagen sind unter Bedachtnahme auf die wirtschaftliche Leistungsfähigkeit und unter Berücksichtigung der Art der Berufsausübung der Kammerangehörigen festzusetzen. Die Höchstgrenze der Kammerumlage beträgt 3 vH der Einnahmen aus ärztlicher Tätigkeit. Die Umlagenordnung kann einen Mindestsatz für die Kammerumlage vorsehen.
 (4) Die Umlagenordnung hat nähere Bestimmungen, insbesondere über die Festsetzung und Entrichtung der Kammerumlage und der monatlichen oder vierteljährlichen Vorauszahlungen sowie über die Einbehalte der Kammerumlage und Vorauszahlungen vom Kassenhonorar durch die gesetzlichen Sozialversicherungsträger und Krankenfürsorgeanstalten bei Vertragsärzten, vorzusehen. Die Umlagenordnung kann vorsehen, daß Kammerangehörige, die den ärztlichen Beruf nicht ausschließlich in einem Dienstverhältnis ausüben, verpflichtet sind, alljährlich bis zu einem in der Umlagenordnung zu bestimmenden Zeitpunkt schriftlich alle für die Errechnung der Kammerumlage erforderlichen Angaben zu machen und auf Verlangen die geforderten Nachweise über die Richtigkeit dieser Erklärung vorzulegen; wenn dieser Verpflichtung nicht rechtzeitig und vollständig entsprochen wird, erfolgt die Vorschreibung auf Grund einer Schätzung; diese ist unter Berücksichtigung aller für die Errechnung der Kammerumlage bedeutsamen Umstände vorzunehmen.
-(5) Die gesetzlichen Sozialversicherungsträger und Krankenfürsorgeanstalten haben die Kammerumlagen, die in der jeweiligen Umlagenordnung als Schillingbeträge oder Prozentsätze ausgewiesen sind, bei den Honorarabrechnungen einzubehalten und sie längstens bis zum 15. Tag nach Fälligkeit der Honorarzahlung an die zuständige Ärztekammer abzuführen, sofern dies in der Umlagenordnung vorgesehen ist. Sie haben den Ärztekammern über deren Verlangen zur Überprüfung der Berechnung der Kammerumlagen im Einzelfall das arztbezogene Kassenhonorar, die arztbezogenen Fallzahlen sowie eine Aufschlüsselung des Bruttoumsatzes eines Arztes nach den jeweiligen Einzelleistungen zu übermitteln. Eine Übermittlung dieser Daten durch die Ärztekammer ist unzulässig.
+(5) Die gesetzlichen Sozialversicherungsträger und Krankenfürsorgeanstalten haben die Kammerumlagen, die in der jeweiligen Umlagenordnung als Eurobeträge oder Prozentsätze ausgewiesen sind, bei den Honorarabrechnungen einzubehalten und sie längstens bis zum 15. Tag nach Fälligkeit der Honorarzahlung an die zuständige Ärztekammer abzuführen, sofern dies in der Umlagenordnung vorgesehen ist. Sie haben den Ärztekammern über deren Verlangen zur Überprüfung der Berechnung der Kammerumlagen im Einzelfall das arztbezogene Kassenhonorar, die arztbezogenen Fallzahlen sowie eine Aufschlüsselung des Bruttoumsatzes eines Arztes nach den jeweiligen Einzelleistungen zu übermitteln. Eine Übermittlung dieser Daten durch die Ärztekammer ist unzulässig.
 (6) Die Kammerumlagen sind bei Kammerangehörigen, die den ärztlichen Beruf ausschließlich im Dienstverhältnis ausüben, vom Dienstgeber einzubehalten und spätestens bis zum 15. Tag nach Ablauf des Kalendermonates an die zuständige Ärztekammer abzuführen. Dies gilt sinngemäß für Teilnehmer an zahnärztlichen Lehrgängen gemäß der Verordnung betreffend Regelung der Ausbildung zum Zahnarzt in der jeweils geltenden Fassung des Bundesgesetzes BGBl. Nr. 184/1986. Über Verlangen der Ärztekammer sind vom Dienstgeber die zur Feststellung der Bemessungsgrundlage der Kammerumlage erforderlichen Daten zu übermitteln. Eine Weitergabe dieser Daten durch die Ärztekammer an Dritte ist unzulässig.
 (7) Erste Instanz für das Verfahren über die Kammerumlage gemäß Abs. 1 ist der Präsident. Gegen Beschlüsse des Präsidenten steht den Betroffenen das Recht der Beschwerde an den Vorstand zu.
 (8) Erste Instanz für das Verfahren über die Kurienumlage gemäß Abs. 2 ist der Kurienobmann. Gegen Beschlüsse des Kurienobmannes steht den Betroffenen das Recht der Beschwerde an die Kurienversammlung zu.
@@ -1227,10 +1227,10 @@ Die gemäß Z 1 und 2 jeweils anzuwendenden Ausgabenansätze bilden die Höchstg
 (4) Eine zivilgerichtliche Klage darf erst eingebracht und eine Privatanklage darf erst erhoben werden, sobald entweder die im Abs. 3 genannte Zeit verstrichen oder noch vor Ablauf dieser Zeit das Schlichtungsverfahren beendet ist.
 
 ## § 95
-<!-- {"label":"§ 95","id":"NOR12142733","since":"1998-11-11"} -->
+<!-- {"label":"§ 95","id":"NOR40022923","since":"2002-01-01","amended_by":"BGBl. I Nr. 110/2001"} -->
 
 **Ordnungsstrafen**
-§ 95. (1) Der Kammervorstand kann gegen Kammerangehörige wegen Vernachlässigung der ihnen gegenüber der Ärztekammer obliegenden Pflichten (§ 69), sofern nicht disziplinär vorzugehen ist, wegen Nichterscheines trotz Vorladung, auch in Verfahren gemäß § 94, oder wegen Störung der Ordnung in der Kammer Ordnungsstrafen bis zu 20 000 S verhängen.
+§ 95. (1) Der Kammervorstand kann gegen Kammerangehörige wegen Vernachlässigung der ihnen gegenüber der Ärztekammer obliegenden Pflichten (§ 69), sofern nicht disziplinär vorzugehen ist, wegen Nichterscheinens trotz Vorladung, auch in Verfahren gemäß § 94, oder wegen Störung der Ordnung in der Kammer Ordnungsstrafen bis zu 1 450 Euro verhängen.
 (2) Vor der Verhängung einer Ordnungsstrafe ist dem Betroffenen, außer im Falle der Störung der Ordnung in der Kammer, Gelegenheit zu geben, sich mündlich oder schriftlich zu rechtfertigen.
 (3) Die Ordnungsstrafen können nach dem Verwaltungsvollstreckungsgesetz 1991 eingebracht werden.
 (4) Die gemäß Abs. 1 verhängten Ordnungsstrafen fließen der Ärztekammer zu, in deren Bereich sie verhängt wurden.
@@ -1256,7 +1256,7 @@ Die gemäß Z 1 und 2 jeweils anzuwendenden Ausgabenansätze bilden die Höchstg
 - 3. an Hinterbliebene im Falle des Ablebens eines anspruchsberechtigten Kammerangehörigen.
 
 ## § 98
-<!-- {"label":"§ 98","id":"NOR40022925","since":"2001-08-11","amended_by":"BGBl. I Nr. 110/2001"} -->
+<!-- {"label":"§ 98","id":"NOR40023167","since":"2002-01-01","amended_by":"BGBl. I Nr. 110/2001"} -->
 
 § 98. (1) Aus den Mitteln des Wohlfahrtsfonds sind im einzelnen folgende Versorgungsleistungen zu gewähren:
 - 1. Altersversorgung,
@@ -1369,7 +1369,7 @@ Gruppenkrankenversicherungen, die die Voraussetzungen des § 5 des Gewerblichen 
 (2) Bei Erfüllung seiner Aufgaben kann sich der Verwaltungsausschuss sachverständiger externer Berater bedienen und diese als unabhängige Experten bei seinen die Vermögensveranlagung betreffenden Beratungen beiziehen.
 
 ## § 109
-<!-- {"label":"§ 109","id":"NOR40022935","since":"2001-08-11","amended_by":"BGBl. I Nr. 110/2001"} -->
+<!-- {"label":"§ 109","id":"NOR40022936","since":"2002-01-01","amended_by":"BGBl. I Nr. 110/2001"} -->
 
 **Beiträge zum Wohlfahrtsfonds**
 § 109. (1) Die Kammerangehörigen sind nach Maßgabe der folgenden Bestimmungen verpflichtet, Beiträge zum Wohlfahrtsfonds jener Ärztekammer zu leisten, in deren Bereich sie zuerst den ärztlichen Beruf aufgenommen haben, solange diese Tätigkeit aufrecht ist. Übt ein Kammerangehöriger seinen Beruf im Bereich mehrerer Ärztekammern aus, so bleibt er Mitglied im Wohlfahrtsfonds jener Ärztekammer, in deren Bereich er zuerst die Berufstätigkeit aufgenommen hat, solange diese Tätigkeit in dem betreffenden Bundesland aufrecht ist. Eine Unterbrechung dieser Tätigkeit für weniger als sechs Monate gilt diesbezüglich als ununterbrochene Berufsausübung. Nimmt er seine ärztliche Tätigkeit gleichzeitig im Bereich mehrerer Ärztekammern auf, so obliegt ihm die Wahl, zu welchem Wohlfahrtsfonds er seine Beiträge leistet.
@@ -1692,10 +1692,10 @@ Die gemäß Z 1 und 2 jeweils anzuwendenden Ausgabenansätze bilden die Höchstg
 (5) Für Verfahren gemäß Abs. 3 und 4 ist das Allgemeine Verwaltungsverfahrensgesetz 1991 anzuwenden.
 
 ## § 133
-<!-- {"label":"§ 133","id":"NOR12142771","since":"1998-11-11"} -->
+<!-- {"label":"§ 133","id":"NOR40022953","since":"2002-01-01","amended_by":"BGBl. I Nr. 110/2001"} -->
 
 **Ordnungsstrafen**
-§ 133. (1) Der Vorstand der Österreichischen Ärztekammer kann gegen Kammerangehörige der Ärztekammern in den Bundesländern wegen Vernachlässigung der ihnen gegenüber der Österreichischen Ärztekammer obliegenden Pflichten Ordnungsstrafen bis zur Höhe von 20 000 S verhängen. Die Strafgelder fließen der Österreichischen Ärztekammer zu.
+§ 133. (1) Der Vorstand der Österreichischen Ärztekammer kann gegen Kammerangehörige der Ärztekammern in den Bundesländern wegen Vernachlässigung der ihnen gegenüber der Österreichischen Ärztekammer obliegenden Pflichten Ordnungsstrafen bis zur Höhe von 1 450 Euro verhängen. Die Strafgelder fließen der Österreichischen Ärztekammer zu.
 (2) Vor der Verhängung einer Ordnungsstrafe ist dem Betroffenen, außer im Falle der Störung der Ordnung in der Kammer, Gelegenheit zu geben, sich mündlich oder schriftlich zu rechtfertigen.
 (3) Die Ordnungsstrafen können nach dem Verwaltungsvollstreckungsgesetz 1991 eingebracht werden.
 
@@ -1721,7 +1721,7 @@ Die gemäß Z 1 und 2 jeweils anzuwendenden Ausgabenansätze bilden die Höchstg
 (2) Außerordentliche Kammerangehörige sind hinsichtlich der disziplinarrechtlichen Bestimmungen den Ärzten gemäß Abs. 1 gleichgestellt.
 
 ## § 136
-<!-- {"label":"§ 136","id":"NOR40022956","since":"2001-08-11","amended_by":"BGBl. I Nr. 110/2001"} -->
+<!-- {"label":"§ 136","id":"NOR40023184","since":"2002-01-01","amended_by":"BGBl. I Nr. 110/2001"} -->
 
 **2. Abschnitt**
 **Disziplinarvergehen**
@@ -1765,13 +1765,13 @@ Werden in einem oder mehreren Urteilen Freiheitsstrafen und Geldstrafen (nebenei
 (7) Eine über den Disziplinarbeschuldigten verhängte einstweilige Maßnahme bleibt im Fall des § 188 Abs. 1 auch über die rechtskräftige Beendigung des Disziplinarverfahrens hinaus so lange wirksam, bis das Disziplinarerkenntnis vollzogen werden darf. Abs. 3 erster Satz ist jedoch anzuwenden.
 
 ## § 139
-<!-- {"label":"§ 139","id":"NOR12142777","since":"1998-11-11"} -->
+<!-- {"label":"§ 139","id":"NOR40022958","since":"2002-01-01","amended_by":"BGBl. I Nr. 110/2001"} -->
 
 **4. Abschnitt**
 **Disziplinarstrafen**
 § 139. (1) Disziplinarstrafen sind
 - 1. der schriftliche Verweis,
-- 2. die Geldstrafe bis zum Betrag von 500 000 S,
+- 2. die Geldstrafe bis zum Betrag von 36 340 Euro,
 - 3. die befristete Untersagung der Berufsausübung,
 - 4. die Streichung aus der Ärzteliste.
 (2) Die Strafe gemäß Abs. 1 Z 3 darf im Falle eines Disziplinarvergehens gemäß § 136 Abs. 2 höchstens auf die Zeit von drei Jahren verhängt werden. In den übrigen Fällen darf die Strafe gemäß Abs. 1 Z 3 höchstens für die Dauer eines Jahres, das erste Mal höchstens für die Dauer von drei Monaten verhängt werden. Die Untersagung der Berufsausübung gemäß Abs. 1 Z 3 bezieht sich auf die Ausübung des ärztlichen Berufes im Inland mit Ausnahme der ärztlichen Berufsausübung im Zusammenhang mit den Dienstpflichten von Ärzten, die ihren Beruf im Rahmen eines Dienstverhältnisses bei einer Gebietskörperschaft oder einer anderen Körperschaft öffentlichen Rechts mit eigenem Disziplinarrecht ausüben.
@@ -1801,7 +1801,7 @@ Werden in einem oder mehreren Urteilen Freiheitsstrafen und Geldstrafen (nebenei
 § 141. Die Vertretung der Anzeigen beim Disziplinarrat der Österreichischen Ärztekammer obliegt dem Disziplinaranwalt, der rechtskundig sein muß. Auf Weisung des Bundesministers für Arbeit, Gesundheit und Soziales oder des Präsidenten der Österreichischen Ärztekammer ist der Disziplinaranwalt zur Disziplinarverfolgung und zur Ergreifung von Rechtsmitteln verpflichtet. Der Disziplinaranwalt und drei Stellvertreter sind vom Vorstand der Österreichischen Ärztekammer zu bestellen.
 
 ## § 142
-<!-- {"label":"§ 142","id":"NOR40022959","since":"2001-08-11","amended_by":"BGBl. I Nr. 110/2001"} -->
+<!-- {"label":"§ 142","id":"NOR40023186","since":"2002-01-01","amended_by":"BGBl. I Nr. 110/2001"} -->
 
 § 142. Eine Person, über die rechtskräftig von einem in- oder ausländischen Gericht wegen einer oder mehrerer vorsätzlich begangener strafbarer Handlungen eine Freiheitsstrafe oder eine Geldstrafe von zumindest 360 Tagessätzen oder eine Geldstrafe von mehr als 500 000 S oder von einer Disziplinarbehörde eine Disziplinarstrafe verhängt worden ist, kann vor deren Tilgung nicht zum Mitglied einer Disziplinarkommission oder zum Disziplinaranwalt bestellt werden.
 
@@ -1831,7 +1831,7 @@ Werden in einem oder mehreren Urteilen Freiheitsstrafen und Geldstrafen (nebenei
 (6) Der Disziplinarrat und der Disziplinaranwalt haben die zur Belastung und die zur Verteidigung des Beschuldigten dienenden Umstände mit gleicher Sorgfalt zu berücksichtigen.
 
 ## § 146
-<!-- {"label":"§ 146","id":"NOR40022960","since":"2001-08-11","amended_by":"BGBl. I Nr. 110/2001"} -->
+<!-- {"label":"§ 146","id":"NOR40023189","since":"2002-01-01","amended_by":"BGBl. I Nr. 110/2001"} -->
 
 § 146. (1) Von der Teilnahme am Disziplinarverfahren ist ein Mitglied des Disziplinarrates ausgeschlossen, wenn
 - 1. das Mitglied durch das Disziplinarvergehen selbst betroffen oder Anzeiger oder
@@ -2107,11 +2107,11 @@ Werden in einem oder mehreren Urteilen Freiheitsstrafen und Geldstrafen (nebenei
 § 186. Jede in Rechtskraft erwachsene Disziplinarstrafe ist in ein von der Österreichischen Ärztekammer zu führendes Disziplinarregister einzutragen (§ 118 Abs. 6). Den Präsidenten der Ärztekammern in den Bundesländern sind Abschriften der Eintragungen, die Kammerangehörige ihrer Kammern betreffen, zu übermitteln. Von der Disziplinarstrafe nach § 139 Abs. 1 Z 3 und 4 sind die zuständige Bezirksverwaltungsbehörde sowie das zuständige Amt der Landesregierung zu verständigen.
 
 ## § 187
-<!-- {"label":"§ 187","id":"NOR12142825","since":"1998-11-11"} -->
+<!-- {"label":"§ 187","id":"NOR40022965","since":"2002-01-01"} -->
 
 § 187. (1) Die verhängten Geldstrafen sowie die vom Bestraften zu tragenden Kosten des Disziplinarverfahrens fließen der Österreichischen Ärztekammer zu und können von dieser nach dem Verwaltungsvollstreckungsgesetz 1991 eingebracht werden.
 (2) Wenn der Disziplinarbeschuldigte eine über ihn verhängte Geldstrafe und die Verfahrenskosten nicht unverzüglich nach Eintritt der Rechtskraft erlegt, ist er schriftlich aufzufordern, die Strafe und die Kosten binnen vierzehn Tagen zu zahlen, widrigenfalls sie zwangsweise eingetrieben werden.
-(3) Wenn die unverzügliche Zahlung einer Geldstrafe oder der Verfahrenskosten den Zahlungspflichtigen unbillig hart träfe, hat die Disziplinarkommission bzw. der Disziplinarsenat auf Antrag durch Bescheid einen angemessenen Aufschub zu gewähren. Der Aufschub darf bei Geldstrafen (einschließlich der Verfahrenskosten) bis zu 200 000 S bei Bezahlung der ganzen Schuld oder bei Entrichtung von Teilbeträgen insgesamt nicht mehr als ein Jahr, bei Geldstrafen (einschließlich der Verfahrenskosten) über 200 000 S insgesamt nicht mehr als zwei Jahre betragen.
+(3) Wenn die unverzügliche Zahlung einer Geldstrafe oder der Verfahrenskosten den Zahlungspflichtigen unbillig hart träfe, hat die Disziplinarkommission bzw. der Disziplinarsenat auf Antrag durch Bescheid einen angemessenen Aufschub zu gewähren. Der Aufschub darf bei Geldstrafen (einschließlich der Verfahrenskosten) bis zu 14 530 Euro bei Bezahlung der ganzen Schuld oder bei Entrichtung von Teilbeträgen insgesamt nicht mehr als ein Jahr, bei Geldstrafen (einschließlich der Verfahrenskosten) über 14 530 Euro insgesamt nicht mehr als zwei Jahre betragen.
 (4) § 409a Abs. 3 und 4 StPO sind sinngemäß anzuwenden.
 (5) Gegen den Bescheid gemäß Abs. 3 steht kein Rechtsmittel zu.
 (6) Wenn nach eingetretener Rechtskraft eines Disziplinarerkenntnisses gewichtige Milderungsgründe hervorkommen, die zur Zeit der Fällung des Erkenntnisses noch nicht vorhanden oder doch nicht bekannt waren und die offenbar eine mildere Bemessung der Strafe herbeigeführt hätten, so hat die Disziplinarkommission, sobald sie sich vom Vorhandensein dieser Milderungsgründe überzeugt hat, von Amts wegen oder auf Antrag mit Beschluß über die Strafmilderung zu entscheiden.
@@ -2147,11 +2147,11 @@ Werden in einem oder mehreren Urteilen Freiheitsstrafen und Geldstrafen (nebenei
 § 191. Wird jemand zu mehr als einer Disziplinarstrafe oder vor Ablauf der Tilgungsfrist erneut zu einer Disziplinarstrafe rechtskräftig verurteilt, so werden alle Disziplinarstrafen nur gemeinsam getilgt. Die Tilgungsfrist bestimmt sich in diesem Fall nach der Einzelfrist, die am spätesten enden würde, verlängert sich aber um so viele Jahre, als rechtskräftige und noch nicht getilgte Verurteilungen vorliegen. Die zuletzt rechtskräftig gewordene Verurteilung ist mitzuzählen.
 
 ## § 192
-<!-- {"label":"§ 192","id":"NOR40023196","since":"2001-08-11","amended_by":"BGBl. I Nr. 110/2001"} -->
+<!-- {"label":"§ 192","id":"NOR40022966","since":"2002-01-01"} -->
 
 **12. Abschnitt**
 **Ordnungsstrafen**
-§ 192. (1) Die Vorsitzenden der Disziplinarkommissionen und des Disziplinarsenates haben für die Aufrechterhaltung der Ordnung und für die Wahrung des Anstandes im Disziplinarverfahren zu sorgen. Personen, die die Disziplinarverhandlung stören oder durch ungeziemendes Benehmen den Anstand verletzen, sind vom Vorsitzenden zu ermahnen. Bleibt die Ermahnung erfolglos, so kann ihnen nach vorausgegangener Androhung durch den Vorsitzenden von der Disziplinarkommission bzw. vom Disziplinarsenat das Wort entzogen und ihre Entfernung verfügt oder gegen sie eine Ordnungsstrafe bis zur Höhe von 20 000 S verhängt werden.
+§ 192. (1) Die Vorsitzenden der Disziplinarkommissionen und des Disziplinarsenates haben für die Aufrechterhaltung der Ordnung und für die Wahrung des Anstandes im Disziplinarverfahren zu sorgen. Personen, die die Disziplinarverhandlung stören oder durch ungeziemendes Benehmen den Anstand verletzen, sind vom Vorsitzenden zu ermahnen. Bleibt die Ermahnung erfolglos, so kann ihnen nach vorausgegangener Androhung durch den Vorsitzenden der Disziplinarkommission bzw. vom Disziplinarsenat das Wort entzogen und ihre Entfernung verfügt oder gegen sie eine Ordnungsstrafe bis zur Höhe von 1 450 Euro verhängt werden.
 (2) Entspricht der Verteidiger des Beschuldigten der Ermahnung des Vorsitzenden, die Ordnung nicht zu stören oder den Anstand nicht durch ungeziemendes Verhalten zu verletzen, nicht, so kann dem Beschuldigten aufgetragen werden, einen anderen Verteidiger zu bestellen.
 (3) Die gleichen Ordnungsstrafen können gegen Personen verhängt werden, die sich in schriftlichen Eingaben einer beleidigenden Schreibweise bedienen sowie gegen Zeugen, die sich ihrer Verpflichtung zum Erscheinen (§ 153 Abs. 2) entziehen.
 (4) Vor der Verhängung der Ordnungsstrafe ist dem Betroffenen gemäß § 45 Abs. 3 Allgemeines Verwaltungsverfahrensgesetz 1991 Gelegenheit zu geben, sich schriftlich oder mündlich zu rechtfertigen.
@@ -2210,7 +2210,7 @@ Die Genehmigung ist zu erteilen, wenn die Bestellung diesem Bundesgesetz nicht w
 (2) (Grundsatzbestimmung) Auf die Zahl der gemäß Abs. 1 zu beschäftigenden, in Ausbildung zum Arzt für Allgemeinmedizin stehenden Ärzte können in Ausbildung zum Facharzt stehende Ärzte angerechnet werden, sofern sie auf Ausbildungsstellen beschäftigt werden, die wegen des dringenden Bedarfes an Fachärzten der betreffenden Sonderfächer nach dem 31. Dezember 1987 geschaffen worden sind oder geschaffen werden; diese Sonderfächer sind von der Landesregierung durch Verordnung zu bestimmen. In Ausbildung zum Facharzt eines solchen Sonderfaches stehende Ärzte können auch während der Absolvierung der erforderlichen Ausbildung in den hiefür einschlägigen Nebenfächern entsprechend angerechnet werden.
 
 ## § 197
-<!-- {"label":"§ 197","id":"NOR40022968","since":"2001-08-11","amended_by":"BGBl. I Nr. 110/2001"} -->
+<!-- {"label":"§ 197","id":"NOR40022969","since":"2002-01-01","amended_by":"BGBl. I Nr. 110/2001"} -->
 
 § 197. (1) Distrikts-, Gemeinde-, Kreis- und Sprengelärzte sind verpflichtet, als nichtamtliche Sachverständige Untersuchungen zwecks Ausstellung einer Bescheinigung gemäß § 8 Unterbringungsgesetz, BGBl. Nr. 155/1990, vorzunehmen, wenn hiefür ein anderer im öffentlichen Sanitätsdienst stehender Arzt oder ein Polizeiarzt nicht zur Verfügung steht.
 (2) Distrikts-, Gemeinde-, Kreis- und Sprengelärzten, die für eine Tätigkeit gemäß Abs. 1 herangezogen werden, gebührt hiefür eine pauschale Abgeltung in der Höhe von 1 200 S zuzüglich der allfälligen Abgeltung der Kosten für die Benützung eines eigenen Kraftfahrzeuges in der nach der Reisegebührenvorschrift für Bundesbeamte hiefür vorgesehenen Vergütung.
@@ -2223,7 +2223,7 @@ Die Genehmigung ist zu erteilen, wenn die Bestellung diesem Bundesgesetz nicht w
 § 198. Die Ausführungsgesetze zu § 196 sind binnen sechs Monaten zu erlassen (Art. 15 Abs. 6 B-VG).
 
 ## § 199
-<!-- {"label":"§ 199","id":"NOR40023197","since":"2001-08-11","amended_by":"BGBl. I Nr. 110/2001"} -->
+<!-- {"label":"§ 199","id":"NOR40022970","since":"2002-01-01","amended_by":"BGBl. I Nr. 110/2001"} -->
 
 **6. Hauptstück**
 **Strafbestimmungen**
@@ -2325,7 +2325,7 @@ sind ungeachtet des Mangels des Erfordernisses gemäß § 18 Abs. 3 oder 4 Z 1 n
 § 213. Die Bestimmungen des dritten Hauptstückes dieses Bundesgesetzes sind ab dem Inkrafttreten dieses Bundesgesetzes auch auf die zu diesem Zeitpunkt bereits anhängigen Disziplinarverfahren anzuwenden.
 
 ## § 214
-<!-- {"label":"§ 214","id":"NOR40010418","since":"2000-08-09","amended_by":"BGBl. I Nr. 81/2000"} -->
+<!-- {"label":"§ 214","id":"NOR40022976","since":"2002-01-01","amended_by":"BGBl. I Nr. 110/2001"} -->
 
 § 214. (1) Soweit sich Bestimmungen dieses Bundesgesetzes auf Zahnärzte im Sinne der §§ 18 Abs. 3 oder 19 beziehen, treten diese mit 1. Jänner 1999 in Kraft.
 (2) Durchführungsverordnungen zu diesem Bundesgesetz dürfen bereits vor Inkrafttreten dieses Bundesgesetzes erlassen werden. Sie dürfen jedoch frühestens mit dem Inkrafttreten dieses Bundesgesetzes in Kraft gesetzt werden.
@@ -2333,6 +2333,12 @@ sind ungeachtet des Mangels des Erfordernisses gemäß § 18 Abs. 3 oder 4 Z 1 n
 (4) Die Verordnung des Bundesministers für Arbeit, Gesundheit und Soziales über die Ausbildung zum Arzt für Allgemeinmedizin und zum Facharzt (Ärzte-Ausbildungsordnung), BGBl. Nr. 152/1994, in der Fassung BGBl. II Nr. 228/1998, gilt, sofern sie nicht diesem Bundesgesetz widerspricht, als Bundesgesetz bis zur Erlassung einer Verordnung gemäß § 24 dieses Bundesgesetzes weiter. § 4 Abs. 3 Z 2 sowie alle übrigen Bestimmungen dieses Bundesgesetzes, soweit sie sich auf Fachärzte für Mund-, Kiefer- und Gesichtschirurgie oder auf Turnusärzte in Ausbildung zum Facharzt für Mund-, Kiefer- und Gesichtschirurgie beziehen, treten mit Inkrafttreten dieser Verordnung in Kraft.
 (5) Die zuletzt nach dem Ärztegesetz 1984 bestellten Disziplinarorgane und gewählten Organe der Ärztekammern in den Bundesländern und der Österreichischen Ärztekammer gelten bis zur Annahme der Wahl oder der Bestellung durch die erstmals nach diesem Bundesgesetz gewählten oder bestellten Organe, längstens jedoch bis zum Ablauf eines Jahres nach Inkrafttreten dieses Bundesgesetzes, als Disziplinarorgane oder Organe der Ärztekammern in den Bundesländern oder der Österreichischen Ärztekammer im Sinne dieses Bundesgesetzes. Wahlvorgänge, die bei Inkrafttreten dieses Bundesgesetzes noch nicht abgeschlossen sind, sind beendet, ausgenommen die Wahl ist an einem Wahltag, der vor dem Inkrafttreten dieses Bundesgesetzes gelegen ist, durchgeführt worden.
 (6) § 195 Abs. 5 in der Fassung des Bundesgesetzes BGBl. I Nr. 81/2000 tritt unbeschadet des § 212 am 1. Jänner 2000 in Kraft und ist auch auf Beitragsordnungen und Satzungen anzuwenden, die, wenn auch nur teilweise, auf Grund der durch das Ärztegesetz 1998 aufgehobenen gesetzlichen Bestimmungen erlassen worden sind.
+(7) Im § 98 Abs. 3 wird die Wortfolge “in der Höhe von 9 860 S” durch die Wortfolge “in der Höhe von 716,55 Euro” ersetzt.
+(8) Im § 136 Abs. 2 wird die Wortfolge “Geldstrafe von mehr als 500 000 S” durch die Wortfolge “Geldstrafe von mehr als 36 340 Euro” ersetzt.
+(9) Im § 142 wird die Wortfolge “Geldstrafe von mehr als 500 000 S” durch die Wortfolge “Geldstrafe von mehr als 36 340 Euro” ersetzt.
+(10) Im § 146 Abs. 2 wird die Wortfolge “Geldstrafe von mehr als 500 000 S” durch die Wortfolge “Geldstrafe von mehr als 36 340 Euro” ersetzt.
+(11) Im § 199 Abs. 3 wird die Wortfolge “Geldstrafe bis zu 30 000 S” durch die Wortfolge “Geldstrafe bis zu 2 180 Euro” ersetzt.
+(12) Die Abs. 7 bis 12 sowie weiters § 91 Abs. 5 erster Satz, § 95 Abs. 1, § 109 Abs. 5 erster Satz, § 133 Abs. 1 erster Satz, § 139 Abs. 1 Z 2, § 187 Abs. 3 zweiter Satz, § 192 Abs. 1 letzter Satz, § 197 Abs. 2 und § 199 Abs. 1, 2 und 4 jeweils in der Fassung des Bundesgesetzes BGBl. I Nr. 110/2001 (2. Ärztegesetz-Novelle), treten mit 1. Jänner 2002 in Kraft.
 
 ## § 215
 <!-- {"label":"§ 215","id":"NOR12142853","since":"1998-11-11"} -->
