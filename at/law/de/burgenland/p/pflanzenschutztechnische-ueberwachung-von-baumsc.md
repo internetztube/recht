@@ -31,17 +31,17 @@ Baumschulen und Handelsbetriebe für Baumschulerzeugnisse sind jährlich mindest
 Bei Feststellung gefährlicher Schädlinge und Krankheiten sind von der Burgenländischen Landwirtschaftskammer die vom Betriebsinhaber durchzuführen den erforderlichen Pflanzenschutzmaßnahmen der zuständigen Bezirksverwaltungsbehörde schriftlich zur Vorschreibung vorzuschlagen.
 
 ## § 4
-<!-- {"label":"§ 4","id":"LBG12002962","since":"1985-06-02"} -->
+<!-- {"label":"§ 4","id":"LBG40001742","since":"2002-01-01","amended_by":"LGBl. Nr. 55/2001"} -->
 
 **§ 4**
 (1) Die Kosten der Überprüfung der Baumschulen und Handelsbetriebe für Baumschulerzeugnisse sind vom Betriebsinhaber zu tragen.
 (2) Für diese Überprüfung sind Kosten nach folgendem Tarif zu entrichten:
-- a) für Ziergehölze
-Grundgebühr für das erste ha S 170,--
-für jedes weitere halbe ha S 45,--
-- b) für Obstgehölze und Erdbeeren
-Grundgebühr für das erste ha S 210,--
-für jedes weitere halbe ha S 50,--
-- c) Begasungskontrolle
-je Begasungskammer S 40,--
+| a) | für Ziergehölze |
+| Grundgebühr für das erste ha | 12,3 Euro |
+| für jedes weitere halbe ha | 3,2 Euro |
+| b) | für Obstgehölze und Erdbeeren |
+| Grundgebühr für das erste ha | 15,2 Euro |
+| für jedes weitere halbe ha | 3,6 Euro |
+| c) | Begasungskontrolle |
+| je Begasungskammer | 2,9 Euro |
 (3) Diese Kostenersätze fließen der Burgenländischen Landwirtschaftskammer zu.
