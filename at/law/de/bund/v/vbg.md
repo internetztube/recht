@@ -112,21 +112,17 @@ Wahrnehmung der Dienstgeberzuständigkeit
 ## § 3
 <!-- {"label":"§ 3","id":"NOR40034665","since":"2002-09-01","amended_by":"BGBl. I Nr. 119/2002"} -->
 
-Aufnahme
-§ 3. (1) Als Vertragsbedienstete dürfen nur Personen aufgenommen werden, bei denen nachstehende Voraussetzungen zutreffen:
-  - 1. a) bei Verwendungen gemäß § 6c die österreichische Staatsbürgerschaft,
+**Aufnahme**
+§3. (1) Als Vertragsbedienstete dürfen nur Personen aufgenommen werden, bei denen nachstehende Voraussetzungen zutreffen:
+  - 1. a) bei Verwendungen gemäß §6c die österreichische Staatsbürgerschaft,
   - b) bei sonstigen Verwendungen die österreichische Staatsbürgerschaft oder die Staatsangehörigkeit eines Landes, dessen Angehörigen Österreich auf Grund eines Staatsvertrages im Rahmen der europäischen Integration dieselben Rechte für den Berufszugang zu gewähren hat wie österreichischen Staatsbürgern (Inländern),
 - 2. die volle Handlungsfähigkeit, ausgenommen ihre Beschränkung wegen Minderjährigkeit,
 - 3. die persönliche und fachliche Eignung für die Erfüllung der Aufgaben, die mit der vorgesehenen Verwendung verbunden sind, sowie die Erfüllung der in besonderen Vorschriften festgesetzten Bedingungen, und
-- 4. ein Lebensalter von mindestens 18 Jahren.
-(1a) Die Voraussetzung der fachlichen Eignung gemäß Abs. 1 Z 3 umfaßt auch die Beherrschung der deutschen Sprache in Wort und Schrift. Bei Verwendungen, für deren Ausübung die Beherrschung der deutschen Sprache in geringerem Umfang genügt, ist ihre Beherrschung in dem für diese Verwendung erforderlichen Ausmaß nachzuweisen.
-(2) Wenn geeignete Bewerber, die das betreffende Erfordernis erfüllen, nicht zur Verfügung stehen, kann
-- 1. der Dienstgeber vom Erfordernis der österreichischen Staatsbürgerschaft,
-- 2. der Dienstgeber vom Erfordernis des Mindestalters von 18 Jahren,
-- 3. die Bundesregierung von den Voraussetzungen des Abs. 1 Z 3
-in begründeten Ausnahmefällen absehen.
-(3) Eine vor Vollendung des 18. Lebensjahres im Dienstverhältnis zurückgelegte Zeit ist für Rechte, die von der Dauer des Dienstverhältnisses oder von der Dauer einer bestimmten Dienstzeit abhängen, nur in den Fällen der §§ 24, 27a und 28b zu berücksichtigen.
-(4) Abweichend vom Abs. 1 Z 4 gilt für Vertragsbedienstete der Entlohnungsgruppen v5, v4, h5, h4, e, d, p 5 und p 4 ein Lebensalter von mindestens 15 Jahren oder die Erfüllung der Schulpflicht. Eine Nachsicht von diesem Erfordernis ist nicht zulässig.
+- 4. ein Lebensalter von mindestens 15 Jahren.
+(1a) Die Voraussetzung der fachlichen Eignung gemäß Abs.1 Z3 umfaßt auch die Beherrschung der deutschen Sprache in Wort und Schrift. Bei Verwendungen, für deren Ausübung die Beherrschung der deutschen Sprache in geringerem Umfang genügt, ist ihre Beherrschung in dem für diese Verwendung erforderlichen Ausmaß nachzuweisen.
+(2) Wenn geeignete Bewerber, die das betreffende Erfordernis erfüllen, nicht zur Verfügung stehen, kann der Dienstgeber vom Erfordernis der österreichischen Staatsbürgerschaft in begründeten Ausnahmefällen absehen.
+(3) Eine vor Vollendung des 18. Lebensjahres im Dienstverhältnis zurückgelegte Zeit ist für Rechte, die von der Dauer des Dienstverhältnisses oder von der Dauer einer bestimmten Dienstzeit abhängen, nur in den Fällen der §§24, 27a und 28b zu berücksichtigen.
+(4) (Anm.: aufgehoben durch BGBl.I Nr.119/2002)
 
 ## § 3a
 <!-- {"label":"§ 3a","id":"NOR40033160","since":"2002-07-01","amended_by":"BGBl. I Nr. 100/2002"} -->
@@ -317,7 +313,7 @@ _____________________________________________________________________
 ## § 13
 <!-- {"label":"§ 13","id":"NOR40034666","since":"2002-09-01","amended_by":"BGBl. I Nr. 119/2002"} -->
 
-Entlohnungsgruppe des Entlohnungsschemas II
+**Entlohnungsgruppen des Entlohnungsschemas II**
 § 13. Die in der Anlage 1 zum Beamten-Dienstrechtsgesetz 1979, BGBl. Nr. 333, geregelten Ernennungserfordernisse für die Beamten in handwerklicher Verwendung gelten als Bestimmungen über die Voraussetzungen für die Einreihung in die Entlohnungsgruppen des Entlohnungsschemas II.
 Hiebei entsprechen
 der Verwendungsgruppe P 1 die Entlohnungsgruppe p 1,
@@ -325,7 +321,6 @@ der Verwendungsgruppe P 2 die Entlohnungsgruppe p 2,
 der Verwendungsgruppe P 3 die Entlohnungsgruppe p 3,
 der Verwendungsgruppe P 4 die Entlohnungsgruppe p 4,
 der Verwendungsgruppe P 5 die Entlohnungsgruppe p 5.
-§ 4 Abs. 4 des Beamten-Dienstrechtsgesetzes 1979 gilt sinngemäß.
 
 ## § 14
 <!-- {"label":"§ 14","id":"NOR40013546","since":"2002-01-01","amended_by":"BGBl. I Nr. 142/2000"} -->
@@ -555,8 +550,8 @@ worden ist.
 § 26. (1) Der Vorrückungsstichtag ist dadurch zu ermitteln, daß - unter Ausschluß der vor der Vollendung des 18. Lebensjahres liegenden Zeiten und unter Beachtung der einschränkenden Bestimmungen der Abs. 4 bis 8 - dem Tag der Anstellung vorangesetzt werden:
 - 1. die im Abs. 2 angeführten Zeiten zur Gänze,
 - 2. sonstige Zeiten,
-  - a) die die Erfordernisse des Abs. 3 erfüllen, zur Gänze,
-  - b) die die Erfordernisse des Abs. 3 nicht erfüllen, soweit sie insgesamt drei Jahre nicht übersteigen, zur Hälfte.
+  - a) die die Erfordernisse der Abs. 3 oder 3a erfüllen, zur Gänze,
+  - b) die die Erfordernisse der Abs. 3 oder 3a nicht erfüllen, soweit sie insgesamt drei Jahre nicht übersteigen, zur Hälfte.
 (2) Gemäß Abs. 1 Z 1 sind voranzusetzen:
 - 1. die Zeit, die
   - a) in einem Dienstverhältnis zu einer inländischen Gebietskörperschaft oder zu einem inländischen Gemeindeverband oder
@@ -603,23 +598,27 @@ für die Ermittlung des Vorrückungsstichtages zu berücksichtigen.
 (2f) Soweit Abs. 2 die Berücksichtigung von Dienstzeiten oder Zeiten im Lehrberuf von der Zurücklegung bei einer inländischen Gebietskörperschaft, einer inländischen Schule oder sonst genannten inländischen Einrichtung abhängig macht, sind diese Zeiten auch dann zur Gänze für den Vorrückungsstichtag zu berücksichtigen, wenn sie
 - 1. nach dem 7. November 1968 bei einer vergleichbaren Einrichtung eines Staates zurückgelegt worden sind, der oder dessen Rechtsnachfolger nunmehr Mitgliedstaat des Europäischen Wirtschaftsraumes ist, oder
 - 2. nach dem 31. Dezember 1979 bei einer vergleichbaren Einrichtung des Staates zurückgelegt worden sind, mit dem das Assoziierungsabkommen vom 29. 12. 1964, 1229/1964, geschlossen worden ist.
-(3) Zeiten gemäß Abs. 1 Z 2, in denen der Vertragsbedienstete eine Tätigkeit ausgeübt oder ein Studium betrieben hat, können mit Zustimmung des Bundesministers für öffentliche Leistung und Sport im öffentlichen Interesse insoweit zur Gänze berücksichtigt werden, als die Tätigkeit oder das Studium für die erfolgreiche Verwendung des Vertragsbediensteten von besonderer Bedeutung ist. Solche Zeiten sind jedoch ohne Zustimmung des Bundesministers für öffentliche Leistung und Sport zur Gänze zu berücksichtigen,
-- 1. soweit sie bereits im unmittelbar vorangegangenen Bundesdienstverhältnis nach dem ersten Satz oder nach einer gleichartigen Bestimmung einer anderen Rechtsvorschrift zur Gänze berücksichtigt worden sind und
+(3) Zeiten gemäß Abs. 1 Z 2, in denen der Vertragsbedienstete eine Tätigkeit ausgeübt oder ein Studium betrieben hat, können im öffentlichen Interesse insoweit zur Gänze berücksichtigt werden, als die Tätigkeit oder das Studium für die erfolgreiche Verwendung des Vertragsbediensteten von besonderer Bedeutung ist. Solche Zeiten können jedoch höchstens in folgendem Ausmaß zur Gänze berücksichtigt werden:
+- 1. in den Entlohnungsgruppen v1, v2 oder in gleichwertigen Entlohnungsgruppen fünf Jahre,
+- 2. in den Entlohnungsgruppen v3, h1 oder in gleichwertigen Entlohnungsgruppen drei Jahre und
+- 3. in den Entlohnungsgruppen v4, h2, h3 oder in gleichwertigen Entlohnungsgruppen zwei Jahre.
+(3a) Zeiten gemäß Abs. 3 sind jedenfalls zur Gänze zu berücksichtigen,
+- 1. soweit sie bereits im unmittelbar vorangegangenen Bundesdienstverhältnis nach Abs. 3 oder nach einer gleichartigen Bestimmung einer anderen Rechtsvorschrift zur Gänze berücksichtigt worden sind und
 - 2. der Vertragsbedienstete bei Beginn des nunmehrigen Dienstverhältnisses nach wie vor die hiefür maßgebende Verwendung ausübt.
 (4) Zeiträume, in die die nachstehend angeführten Zeiten fallen, sind von einer Voransetzung nach Abs. 1 ausgeschlossen:
 - 1. die Zeit, die nach Abs. 2 Z 1 oder Z 4 lit. e, f oder g oder nach Abs. 2f zu berücksichtigen wäre, wenn der Vertragsbedienstete auf Grund einer solchen Beschäftigung einen Ruhegenuss bezieht, es sei denn, dass der Ruhegenuss nach den hiefür geltenden Bestimmungen wegen des bestehenden vertraglichen Dienstverhältnisses zum Bund zur Gänze ruht oder infolge der Berücksichtigung der Dienstzeit für die Ermittlung des Vorrückungsstichtages ruhen würde,
 - 2. die Dienstzeit in einem öffentlichen Dienstverhältnis, soweit sie nach den Vorschriften, die für dieses Dienstverhältnis gegolten haben, für die Vorrückung in höhere Bezüge nicht wirksam gewesen ist,
 - 3. die Zeit, die im Zustand der Ämterunfähigkeit zurückgelegt worden ist.
 Die Einschränkung der Z 2 gilt nicht für Zeiten, die nur deshalb nicht voll für die Vorrückung in höhere Bezüge wirksam waren, weil sie in einem Beschäftigungsausmaß zurückgelegt wurden, das unter der Hälfte des für eine Vollbeschäftigung vorgeschriebenen Beschäftigungsausmaßes lag. Waren solche Zeiten aus anderen Gründen für die Vorrückung nicht oder nicht voll wirksam (zB wegen eines Karenzurlaubes), ist die Z 2 hingegen anzuwenden.
-(5) Aus berücksichtigungswürdigen Gründen kann der zuständige Bundesminister im Einvernehmen mit dem Bundesminister für öffentliche Leistung und Sport Nachsicht von den Ausschlußbestimmungen des Abs. 4 Z 2 gewähren.
+(5) (Anm.: aufgehoben durch BGBl. I Nr. 119/2002)
 (6) Die im Abs. 2 Z 1 und 4 lit. d bis g angeführten Zeiten sind in dem Ausmaß voranzusetzen, in dem sie im Falle einer Überstellung aus der entsprechenden niedrigeren Entlohnungsgruppe in die höhere Entlohnungsgruppe gemäß § 15 für die Vorrückung anrechenbar wären, wenn sie
 - 1. in den Fällen, in denen das gegenwärtige Dienstverhältnis in einer der Entlohnungsgruppen l 2a begonnen hat, vor Erfüllung des Erfordernisses der erfolgreichen Absolvierung einer Akademie oder den Akademien verwandten Lehranstalt oder eines Erfordernisses liegen, das dieses Erfordernis ersetzt oder an seine Stelle tritt;
 - 2. in den Fällen, in denen das gegenwärtige Dienstverhältnis in einer im § 15 Abs. 2 Z 3 angeführten Entlohnungsgruppe begonnen hat, vor der Erfüllung des für entsprechend eingestufte Beamte vorgeschriebenen Ernennungserfordernisses der abgeschlossenen Hochschulbildung oder der Erfüllung eines Ernennungserfordernisses liegen, das bei entsprechend eingestuften Beamten das erstgenannte Ernennungserfordernis ersetzt oder an seine Stelle tritt;
 - 3. in den Fällen der Z 1 und 2 zwar nach der Erfüllung der angeführten Erfordernisse liegen, aber in einer Einstufung zurückgelegt worden sind, die der Entlohnungsgruppe, in der das gegenwärtige Dienstverhältnis begonnen hat, nicht mindestens gleichwertig ist.
-(7) Die gemäß Abs. 1 Z 2 lit. b, Abs. 2 Z 7 und 8 und Abs. 3 berücksichtigten Zeiträume sind in dem Ausmaß voranzusetzen, in dem sie im Falle einer Überstellung aus der entsprechenden niedrigeren Entlohnungsgruppe in die höhere Entlohnungsgruppe für die Vorrückung anrechenbar wären, wenn auf sie die Voraussetzungen des Abs. 6 Z 1 oder 2 zutreffen.
+(7) Die gemäß Abs. 1 Z 2 lit. b, Abs. 2 Z 7 und 8 und Abs. 3 und 3a berücksichtigten Zeiträume sind in dem Ausmaß voranzusetzen, in dem sie im Falle einer Überstellung aus der entsprechenden niedrigeren Entlohnungsgruppe in die höhere Entlohnungsgruppe für die Vorrückung anrechenbar wären, wenn auf sie die Voraussetzungen des Abs. 6 Z 1 oder 2 zutreffen.
 (8) Die mehrfache Berücksichtigung ein und desselben Zeitraumes ist - abgesehen von den Fällen des § 6 Abs. 6 des Opferfürsorgegesetzes, BGBl. Nr. 183/1947 - unzulässig. Nicht voranzusetzen sind ferner die in Abs. 2 Z 2 und 3 angeführten Zeiten, soweit sie in einen gemäß Abs. 2 Z 7 oder 8 zu berücksichtigenden Zeitraum fallen.
 (9) Der Vorrückungsstichtag ist im Dienstvertrag oder in einem Nachtrag zum Dienstvertrag anzuführen und soll möglichst gleichzeitig mit der Aufnahme des Vertragsbediensteten festgestellt werden.
-(10) Wird ein Vertragsbediensteter in eine der im Abs. 2 Z 6 angeführten Entlohnungsgruppen überstellt, so ist sein Vorrückungsstichtag mit Wirkung vom Tag der Überstellung insoweit zu verbessern, als sich aus der Anwendung des Abs. 2 Z 6 bis 8 eine Verbesserung für seine neue Entlohnungsgruppe ergibt. Soweit sie in Betracht kommen, sind hiebei die Abs. 4, 5, 7 und 8 anzuwenden.
+(10) Wird ein Vertragsbediensteter in eine der im Abs. 2 Z 6 angeführten Entlohnungsgruppen überstellt, so ist sein Vorrückungsstichtag mit Wirkung vom Tag der Überstellung insoweit zu verbessern, als sich aus der Anwendung des Abs. 2 Z 6 bis 8 eine Verbesserung für seine neue Entlohnungsgruppe ergibt. Soweit sie in Betracht kommen, sind hiebei die Abs. 4, 7 und 8 anzuwenden.
 (11) Vollendet ein Vertragsbediensteter der Entlohnungsgruppe v1 oder einer im § 15 Abs. 2 Z 3 angeführten Entlohnungsgruppe
 - 1. das Studium, das für eine entsprechende Einstufung als Beamter als Ernennungserfordernis vorgeschrieben ist, oder
 - 2. das Doktoratsstudium zu einem solchen Studium
@@ -898,8 +897,17 @@ Eine teilweise Dienstfreistellung ist unzulässig.
 ## § 29k
 <!-- {"label":"§ 29k","id":"NOR40034672","since":"2002-09-01","amended_by":"BGBl. I Nr. 119/2002"} -->
 
-Sicherheitsvertrauenspersonen, Sicherheitsfachkräfte
-§ 29k. Sicherheitsvertrauenspersonen und Vertragsbedienstete, die als Sicherheitsfachkräfte oder als deren Fach- oder Hilfspersonal beschäftigt sind, dürfen wegen der Ausübung dieser Tätigkeit im Zusammenhang mit ihrem Dienstverhältnis weder benachteiligt, insbesondere nicht bei der dienstlichen Verwendung und dem beruflichen Aufstieg, noch aus diesem Grunde gekündigt oder entlassen werden.
+Familienhospizfreistellung
+§ 29k. (1) Dem Vertragsbediensteten ist auf sein Ansuchen die zum Zwecke der Sterbebegleitung eines nahen Angehörigen im Sinne des § 29f Abs. 2 für einen bestimmten, drei Monate nicht übersteigenden Zeitraum erforderliche
+- 1. Dienstplanerleichterung (zB Diensttausch, Einarbeitung),
+- 2. Herabsetzung der regelmäßigen Wochendienstzeit in dem von ihm beantragten prozentuellen Ausmaß unter anteiliger Kürzung seiner Bezüge oder
+- 3. gänzliche Dienstfreistellung gegen Entfall der Bezüge
+zu gewähren. Eine solche Maßnahme ist auch für die Sterbebegleitung von Geschwistern, Schwiegereltern und Schwiegerkindern zu gewähren. Dienstplanerleichterungen dürfen nicht zu einer erheblichen Beeinträchtigung des Dienstbetriebes führen. Auf die Herabsetzung der regelmäßigen Wochendienstzeit sind die §§ 50c und 50d Abs. 1 und 2 BDG 1979 anzuwenden. Dem Vertragsbediensteten ist auf sein Ansuchen eine Verlängerung der Maßnahme zu gewähren, wobei die Gesamtdauer der Maßnahmen pro Anlassfall sechs Monate nicht überschreiten darf.
+(2) Der Vertragsbedienstete hat sowohl den Grund für die Maßnahme und deren Verlängerung als auch das Angehörigenverhältnis glaubhaft zu machen. Auf Verlangen der Personalstelle ist eine schriftliche Bescheinigung über das Angehörigenverhältnis vorzulegen.
+(3) Die Personalstelle hat über die vom Vertragsbediensteten beantragte Maßnahme innerhalb von fünf Arbeitstagen, über die Verlängerung innerhalb von zehn Arbeitstagen ab Einlangen des Ansuchens zu entscheiden.
+(4) Die Abs. 1 bis 3 sind auch bei der Betreuung von im gemeinsamen Haushalt lebenden, schwerst erkrankten Kindern (Wahl- oder Pflegekindern) des Vertragsbediensteten anzuwenden.
+(5) Auf die Zeit der Herabsetzung der regelmäßigen Wochendienstzeit nach Abs. 1 Z 2 ist § 12e Abs. 1 GehG und auf die Zeit der gänzlichen Dienstfreistellung nach Abs. 1 Z 3 sind § 12c Abs. 4 GehG und § 29c Abs. 2 anzuwenden.
+(6) Die Abs. 1 bis 5 sind abweichend von § 1 auf alle vertraglichen Bediensteten des Bundes anzuwenden.
 
 ## § 29l
 <!-- {"label":"§ 29l","id":"NOR40031223","since":"2002-09-01","amended_by":"BGBl. I Nr. 87/2002"} -->
@@ -1104,7 +1112,7 @@ Ausschreibung und Besetzung freier Planstellen für Vertragslehrer
 <!-- {"label":"§ 40","id":"NOR40034673","since":"2002-09-01","amended_by":"BGBl. I Nr. 119/2002"} -->
 
 Entlohnungsgruppen des Entlohnungsschemas I L
-§ 40. (1) Das Entlohnungsschema I L umfaßt die Entlohnungsgruppen l pa, l 1, l 2a 2, l 2a 1, l 2b 3, l 2b 2, l 2b 1 und l 3.
+§ 40. (1) Das Entlohnungsschema I L umfasst die Entlohnungsgruppen l pa, l 1, l 2a 2, l 2a 1, l 2b 1 und l 3.
 (2) Die im § 4a, im § 202 BDG 1979 und in der Anlage 1 zum BDG 1979 sowie in den hiezu ergangenen Übergangsregelungen enthaltenen Bestimmungen über die Ernennungserfordernisse für Lehrer gelten als Bestimmungen über die Voraussetzungen für die Einreihung in die Entlohnungsgruppen l pa, l 1, l 2 und l 3. Hiebei entsprechen
 der Verwendungsgruppe L PA die Entlohnungsgruppe l pa,
 der Verwendungsgruppe L 1 die Entlohnungsgruppe l 1,
@@ -1124,7 +1132,13 @@ Personen, die je nach Verwendung die Befähigungsprüfung für Kindergärtnerinn
   - 2. a) eine Befähigungsprüfung für Kindergärtnerinnen (und Horterzieherinnen) gemeinsam mit einer Reifeprüfung an einer höheren Schule oder eine Reife- und Befähigungsprüfung für Kindergärten (und Horte) und
   - b) eine Befähigungsprüfung für Sonderkindergärtnerinnen oder für Sonderkindergärten und Frühförderung
 aufweisen.
-(5) § 4 Abs. 4 und 5 BDG 1979 ist auf die Nachsicht von Erfordernissen für Vertragslehrer des Entlohnungsschemas I L anzuwenden.
+(5) Die Nichterfüllung nachstehender gemäß Abs. 2 vorgeschriebener Voraussetzungen für die Einreihung in die Entlohnungsgruppen kann aus dienstlichen Gründen nachgesehen werden, wenn ein gleich geeigneter Bewerber, der allen Erfordernissen entspricht, nicht vorhanden ist:
+- 1. Zurücklegung einer Berufspraxis nach Abschluss der vorgeschriebenen Ausbildung gemäß § 202 Abs. 1 BDG 1979,
+- 2. Berufspraxis gemäß Anlage 1 Z 23.1 Abs. 2 BDG 1979,
+- 3. Berufspraxis gemäß Anlage 1 Z 23.1 Abs. 4 lit. b BDG 1979,
+- 4. Unterrichtspraktikum gemäß Anlage 1 Z 23.1 Abs. 6 BDG 1979,
+- 5. Berufspraxis gemäß Anlage 1 Z 23.5 lit. b BDG 1979,
+- 6. Berufspraxis gemäß Anlage 1 Z 24.1 Abs. 4 BDG 1979.
 
 ## § 41
 <!-- {"label":"§ 41","id":"NOR40034674","since":"2002-09-01","amended_by":"BGBl. I Nr. 119/2002"} -->
@@ -1135,29 +1149,29 @@ Schul- und Unterrichtspraktika im Entlohnungsschema I L
 ____________________________________________________________________
 in in der Entlohnungsgruppe
 der ___________________________________________________________
-Entloh- l pa l 1 l 2a 2 l 2a 1 l 2b 3 l 2b 2 l 2b 1 l 3
+Entloh- l pa l 1 l 2a 2 l 2a 1 l 2b 1 l 3
 nungs- ___________________________________________________________
 stufe Euro
 ____________________________________________________________________
-1 1942,8 1755,1 1596,0 1491,8 1506,4 1455,1 1361,5 1220,1
-2 1942,8 1812,2 1644,3 1536,3 1528,5 1477,1 1386,9 1241,5
-3 1942,8 1869,7 1692,3 1581,1 1550,8 1499,3 1413,8 1262,5
-4 2107,9 1934,0 1740,6 1626,0 1573,3 1521,4 1440,7 1283,8
-5 2273,8 2072,8 1788,6 1670,7 1595,8 1544,0 1468,7 1305,1
-6 2439,4 2218,6 1887,4 1762,3 1685,6 1633,9 1541,2 1338,0
-7 2604,6 2364,5 2006,1 1856,9 1775,5 1723,9 1615,1 1389,4
-8 2770,0 2505,3 2124,2 1951,5 1865,4 1813,5 1688,8 1443,9
-9 2936,2 2651,0 2260,6 2060,2 1955,3 1903,5 1762,0 1499,4
-10 3102,8 2800,7 2397,0 2169,4 2045,2 1993,4 1835,6 1555,9
-11 3269,6 2933,1 2535,0 2279,8 2134,8 2083,3 1908,8 1613,0
-12 3437,1 3078,0 2672,8 2389,4 2242,4 2190,9 2010,4 1669,2
-13 3603,9 3222,7 2810,1 2500,1 2349,7 2298,1 2112,0 1726,4
-14 3770,8 3367,7 2947,8 2610,4 2457,6 2405,7 2213,2 1783,8
-15 3938,1 3512,4 3085,5 2720,4 2564,8 2513,2 2314,6 1862,0
-16 4170,7 3652,9 3207,6 2816,5 2659,2 2607,6 2404,2 1940,7
-17 4392,3 3836,0 3336,3 2918,6 2758,4 2707,2 2497,8 2018,7
-18 4613,8 3836,0 3473,2 3027,6 2864,8 2813,7 2597,9 2097,0
-19 4834,6 4110,3 3598,3 3126,5 2961,1 2910,1 2689,1 2175,2
+1 1942,8 1755,1 1596,0 1491,8 1361,5 1220,1
+2 1942,8 1812,2 1644,3 1536,3 1386,9 1241,5
+3 1942,8 1869,7 1692,3 1581,1 1413,8 1262,5
+4 2107,9 1934,0 1740,6 1626,0 1440,7 1283,8
+5 2273,8 2072,8 1788,6 1670,7 1468,7 1305,1
+6 2439,4 2218,6 1887,4 1762,3 1541,2 1338,0
+7 2604,6 2364,5 2006,1 1856,9 1615,1 1389,4
+8 2770,0 2505,3 2124,2 1951,5 1688,8 1443,9
+9 2936,2 2651,0 2260,6 2060,2 1762,0 1499,4
+10 3102,8 2800,7 2397,0 2169,4 1835,6 1555,9
+11 3269,6 2933,1 2535,0 2279,8 1908,8 1613,0
+12 3437,1 3078,0 2672,8 2389,4 2010,4 1669,2
+13 3603,9 3222,7 2810,1 2500,1 2112,0 1726,4
+14 3770,8 3367,7 2947,8 2610,4 2213,2 1783,8
+15 3938,1 3512,4 3085,5 2720,4 2314,6 1862,0
+16 4170,7 3652,9 3207,6 2816,5 2404,2 1940,7
+17 4392,3 3836,0 3336,3 2918,6 2497,8 2018,7
+18 4613,8 3836,0 3473,2 3027,6 2597,9 2097,0
+19 4834,6 4110,3 3598,3 3126,5 2689,1 2175,2
 (2) Den Vertragslehrern des Entlohnungsschemas I L gebühren Dienstzulagen und die Erzieherzulage im Ausmaß der um 5 vH erhöhten Dienstzulagen bzw. Erzieherzulage, auf die die vergleichbaren Lehrer, die im öffentlich-rechtlichen Dienstverhältnis stehen, nach den §§ 57 bis 60a des Gehaltsgesetzes 1956, BGBl. Nr. 54, Anspruch haben. Hiebei ist § 60a Abs. 1 Z 2 und Abs. 5 des Gehaltsgesetzes 1956 mit der Maßgabe anzuwenden, daß die dort angeführte Erziehertätigkeit nicht neben einer unterrichtlichen Verwendung ausgeübt werden muß.
 § 17 bleibt unberührt. Die Dienstzulagen, auf die § 58 Abs. 7, § 59a Abs. 5 oder 5a, § 59b oder § 60 Abs. 6 bis 8 des Gehaltsgesetzes 1956 anzuwenden sind, und die Erzieherzulage bleiben vom § 21 unberührt.
 (3) Vertragslehrer des Entlohnungsschemas I L, die an land- und forstwirtschaftlichen Lehranstalten zwar für eine dauernde Beschäftigung aufgenommen werden, aber nur während eines Teiles des Schuljahres zur Unterrichtserteilung herangezogen werden oder deren Beschäftigungsausmaß sich während des Schuljahres ändert, gebührt während der Zeit der Unterrichtserteilung das Monatsentgelt nach dem tatsächlichen Beschäftigungsausmaß. In den Monaten Juli und August gebührt ein Monatsentgelt in der Höhe von je einem Zehntel der Summe der während der Unterrichtserteilung im betreffenden Schuljahr bezogenen Monatsentgelte und der Kinderzulage.
@@ -1288,10 +1302,8 @@ Entlohnungsschema I L
 <!-- {"label":"§ 43","id":"NOR40034675","since":"2002-09-01","amended_by":"BGBl. I Nr. 119/2002"} -->
 
 Entlohnungsgruppen des Entlohnungsschemas II L
-§ 43. (1) Das Entlohnungsschema II L umfaßt die Entlohnungsgruppen l pa, l 1, l 2a 2, l 2a 1, l 2b 3, l 2b 2, l 2b 1 und l 3.
-(2) Es sind anzuwenden:
-- 1. § 40 Abs. 2 bis 4 auf die Einreihung in die Entlohnungsgruppen des Entlohnungsschemas II L und
-- 2. § 4 Abs. 4 und 5 BDG 1979 auf die Nachsicht von Erfordernissen für Vertragslehrer des Entlohnungsschemas II L.
+§ 43. (1) Das Entlohnungsschema II L umfasst die Entlohnungsgruppen l pa, l 1, l 2a 2, l 2a 1, l 2b 1 und l 3.
+(2) § 40 Abs. 2 bis 5 ist auf die Einreihung in die Entlohnungsgruppen des Entlohnungsschemas II L anzuwenden.
 
 ## § 44
 <!-- {"label":"§ 44","id":"NOR40034676","since":"2002-09-01","amended_by":"BGBl. I Nr. 119/2002"} -->
@@ -1319,8 +1331,6 @@ V 1 015,2
 _____________________________________________________________________
 l 2a 2 894,0
 l 2a 1 835,2
-l 2b 3 798,0
-l 2b 2 771,6
 l 2b 1 734,4
 l 3 694,8
 
@@ -1341,8 +1351,8 @@ In der Entlohnungsgruppe l 3 erhöht sich diese Dienstzulage bei den in Abs.1 Z1
 (4) Vertragslehrern des Entlohnungsschemas II L
 - 1. der Entlohnungsgruppe l 2a 1, die, ohne die Voraussetzungen für die Einreihung in die Entlohnungsgruppe l 2a 2 zu erfüllen, an Hauptschulen, Sonderschulen, Polytechnischen Schulen oder an Berufsschulen unterrichten, gebührt für jede Jahreswochenstunde eine Dienstzulage von 32,0Euro jährlich;
 - 2. der Entlohnungsgruppe l 2b 1, die, ohne die bis zum 31.Dezember 1977 geltenden Voraussetzungen für die Einreihung in die Entlohnungsgruppe l 2b 2 zu erfüllen, an Hauptschulen oder Sonderschulen unterrichten, gebührt für jede Jahreswochenstunde eine Dienstzulage von 32,0Euro jährlich;
-- 3. der Entlohnungsgruppe l 2b 1, die, ohne die bis zum 31.Dezember 1977 geltenden Voraussetzungen für die Einreihung in die Entlohnungsgruppe l 2b 3 zu erfüllen, an Polytechnischen Schulen oder an Berufsschulen unterrichten, gebührt für jede Jahreswochenstunde eine Dienstzulage von 58,6Euro jährlich;
-- 4. der Entlohnungsgruppe l 2b 2, die, ohne die bis zum 31.Dezember 1977 geltenden Voraussetzungen für die Einreihung in die Entlohnungsgruppe l 2b 3 zu erfüllen, an Polytechnischen Schulen oder an Berufsschulen unterrichten, gebührt für jede Jahreswochenstunde eine Dienstzulage von 26,3Euro jährlich.
+- 3. der Entlohnungsgruppe l 2b 1, die, ohne die bis zum 31.Dezember 1977 geltenden Voraussetzungen für die Einreihung in die Entlohnungsgruppe l 2b 3 zu erfüllen, an Polytechnischen Schulen oder an Berufsschulen unterrichten, gebührt für jede Jahreswochenstunde eine Dienstzulage von 58,6Euro jährlich.
+- 4. (Anm.: aufgehoben durch BGBl.I Nr.119/2002)
 (5) Für jede Jahreswochenstunde gebührt eine Dienstzulage von 21,0Euro jährlich:
 - 1. Vertragslehrern der Entlohnungsgruppe l 3 des Entlohnungsschemas II L, die, ohne die im Abs.1 Z3 oder 4 angeführten Befähigungen aufzuweisen, in einer der in diesen Bestimmungen angeführten Verwendungen beschäftigt werden, und
 - 2. Religionslehrern der Entlohnungsgruppe l 3 des Entlohnungsschemas II L, die an Hauptschulen, Sonderschulen oder Polytechnischen Schulen verwendet werden;
@@ -1874,8 +1884,8 @@ Vertragslehrer
 § 50. (1) Die §§ 155 bis 160a, der Unterabschnitt E des 6. Abschnittes des Besonderen Teiles sowie die Anlage 1 Z 21a des BDG 1979 sind auf Vertragslehrer, die ausschließlich an Universitäten und an Universitäten der Künste verwendet werden, sinngemäß mit der Maßgabe anzuwenden, daß der Verwendungsgruppe L 1 die Entlohnungsgruppe l 1 des Entlohnungsschemas I L entspricht.
 (2) Auf die im Abs. 1 angeführten Vertragslehrer sind, soweit in diesem Abschnitt nicht anderes bestimmt ist, folgende Bestimmungen anzuwenden:
 - 1. Abschnitt I - ausgenommen § 1 Abs. 3 Z 2 und § 30 Abs. 5 und 6 -,
-- 2. die für Vertragslehrer der Entlohnungsgruppe l 1 des Entlohnungsschemas I L geltenden Bestimmungen der §§ 38, 41, 45 und 92c,
-- 3. § 4 Abs. 4 und 5 BDG 1979.
+- 2. die für Vertragslehrer der Entlohnungsgruppe l 1 des Entlohnungsschemas I L geltenden Bestimmungen der §§ 38, 41, 45 und 92c.
+- 3. (Anm.: aufgehoben durch BGBl. I Nr. 119/2002)
 (3) § 53a des Gehaltsgesetzes 1956 ist auf einen Vertragslehrer, der eine der aufgezählten akademischen Funktionen gemäß UOG 1993 oder KUOG ausübt, anzuwenden.
 (4) Die §§ 47a bis 50 (Dienstzeit) des BDG 1979 sind auf die im Abs. 1 angeführten Vertragslehrer nicht anzuwenden.
 
@@ -2213,15 +2223,14 @@ In diesen Fällen gilt das Erfordernis des Abs. 1 Z 1 nur dann als erfüllt, wen
 ## § 60
 <!-- {"label":"§ 60","id":"NOR40034687","since":"2002-09-01","amended_by":"BGBl. I Nr. 119/2002"} -->
 
-Entlohnungsgruppen des Entlohnungsschemas K
-§ 60. (1) Die im § 231b BDG 1979 und in der Anlage 1 zum BDG 1979 geregelten Ernennungserfordernisse für die Beamten des Krankenpflegedienstes gelten als Voraussetzungen für die Einreihung in die Entlohnungsgruppen des Entlohnungsschemas K. Hiebei entsprechen
+**Entlohnungsgruppen des Entlohnungsschemas K**
+§ 60. Die im § 231b BDG 1979 und in der Anlage 1 zum BDG 1979 geregelten Ernennungserfordernisse für die Beamten des Krankenpflegedienstes gelten als Voraussetzungen für die Einreihung in die Entlohnungsgruppen des Entlohnungsschemas K. Hiebei entsprechen
 der Verwendungsgruppe K 1 die Entlohnungsgruppe k 1,
 der Verwendungsgruppe K 2 die Entlohnungsgruppe k 2,
 der Verwendungsgruppe K 3 die Entlohnungsgruppe k 3,
 der Verwendungsgruppe K 4 die Entlohnungsgruppe k 4,
 der Verwendungsgruppe K 5 die Entlohnungsgruppe k 5,
 der Verwendungsgruppe K 6 die Entlohnungsgruppe k 6.
-(2) § 4 Abs. 4 BDG 1979 ist anzuwenden.
 
 ## § 61
 <!-- {"label":"§ 61","id":"NOR40013567","since":"2002-01-01","amended_by":"BGBl. I Nr. 142/2000"} -->
@@ -2286,7 +2295,7 @@ Vergütung für Vertragsbedienstete des Krankenpflegedienstes
 ## § 65
 <!-- {"label":"§ 65","id":"NOR40034708","since":"2002-09-01","amended_by":"BGBl. I Nr. 119/2002"} -->
 
-Einteilung
+**Einteilung**
 § 65. (1) Das Entlohnungsschema v umfaßt die Entlohnungsgruppen v1 bis v5, das Entlohnungsschema h umfaßt die Entlohnungsgruppen h1 bis h5.
 (2) Die Entlohnungsgruppen v1 bis v4, h1 und h2 werden in folgende Bewertungsgruppen unterteilt:
 - 1. die Entlohnungsgruppe v1 in die Bewertungsgruppen v1/1 bis v1/7,
@@ -2296,53 +2305,38 @@ Einteilung
 - 5. die Entlohnungsgruppe h1 in die Bewertungsgruppen h1/1 bis h1/4,
 - 6. die Entlohnungsgruppe h2 in die Bewertungsgruppen h2/1 bis h2/3.
 (3) Die Einreihung in die Entlohnungsschemata v oder h setzt eine Verwendung auf einem nach § 137 BDG 1979 bewerteten und entsprechend den Richtverwendungen der Anlage 1 Z 1 bis 7 BDG 1979 einer Verwendungs- bzw. Funktionsgruppe zugeordneten Arbeitsplatz des Allgemeinen Verwaltungsdienstes voraus.
-(4) Die Zuordnungen nach dem BDG 1979 gelten für die
-Vertragsbediensteten der Entlohnungsschemata v und h mit der
-Maßgabe, daß
---------------------------------------------------------------------
-den Verwendungs- und folgende Entlohnungs- und
-Funktionsgruppen des BDG 1979 Bewertungsgruppen entsprechen:
---------------------------------------------------------------------
-Verwendungsgruppe A 1 Entlohnungsgruppe v1
-Grundlaufbahn und
-Funktionsgruppe 1 Bewertungsgruppe v1/1
-Funktionsgruppe 2 Bewertungsgruppe v1/2
-Funktionsgruppen 3 und 4 Bewertungsgruppe v1/3
-Funktionsgruppen 5 und 6 Bewertungsgruppe v1/4
-Funktionsgruppe 7 Bewertungsgruppe v1/5
-Funktionsgruppe 8 Bewertungsgruppe v1/6
-Funktionsgruppe 9 Bewertungsgruppe v1/7
---------------------------------------------------------------------
-Verwendungsgruppe A 2 Entlohnungsgruppe v2
-Grundlaufbahn und
-Funktionsgruppe 1 Bewertungsgruppe v2/1
-Funktionsgruppe 2 Bewertungsgruppe v2/2
-Funktionsgruppen 3 und 4 Bewertungsgruppe v2/3
-Funktionsgruppen 5 und 6 Bewertungsgruppe v2/4
-Funktionsgruppe 7 Bewertungsgruppe v2/5
-Funktionsgruppe 8 Bewertungsgruppe v2/6
---------------------------------------------------------------------
-Verwendungsgruppe A 3 Entlohnungsgruppen v3 und h1
-Grundlaufbahn und
-Funktionsgruppe 1 Bewertungsgruppen v3/1 und h1/1
-Funktionsgruppe 2 Bewertungsgruppen v3/2 und h1/2
-Funktionsgruppen 3 und 4 Bewertungsgruppen v3/3 und h1/3
-Funktionsgruppen 5 und 6 Bewertungsgruppen v3/4 und h1/4
-Funktionsgruppen 7 und 8 Bewertungsgruppe v3/5
---------------------------------------------------------------------
-Verwendungsgruppe A 4 Entlohnungsgruppen v4 und h2
-Grundlaufbahn Bewertungsgruppen v4/2 und h2/1
-Funktionsgruppe 1 Bewertungsgruppen v4/2 und h2/2
-Funktionsgruppe 2 Bewertungsgruppen v4/3 und h2/3
---------------------------------------------------------------------
-Verwendungsgruppe A 5 Entlohnungsgruppe v4
-Bewertungsgruppe v4/1 und
-Entlohnungsgruppe h3
---------------------------------------------------------------------
-Verwendungsgruppe A 6 Entlohnungsgruppe h4
---------------------------------------------------------------------
-Verwendungsgruppe A 7 Entlohnungsgruppen v5 und h5
---------------------------------------------------------------------
+(4) Die Zuordnungen nach dem BDG 1979 gelten für die Vertragsbediensteten der Entlohnungsschemata v und h mit der Maßgabe, daß
+| den Verwendungs- und Funktionsgruppen des BDG 1979 | folgende Entlohnungs- und Bewertungsgruppen entsprechen: |
+| Verwendungsgruppe A 1 | Entlohnungsgruppe v1 |
+| Grundlaufbahn und Funktionsgruppe 1 | Bewertungsgruppe v1/1 |
+| Funktionsgruppe 2 | Bewertungsgruppe v1/2 |
+| Funktionsgruppen 3 und 4 | Bewertungsgruppe v1/3 |
+| Funktionsgruppen 5 und 6 | Bewertungsgruppe v1/4 |
+| Funktionsgruppe 7 | Bewertungsgruppe v1/5 |
+| Funktionsgruppe 8 | Bewertungsgruppe v1/6 |
+| Funktionsgruppe 9 | Bewertungsgruppe v1/7 |
+| Verwendungsgruppe A 2 | Entlohnungsgruppe v2 |
+| Grundlaufbahn und Funktionsgruppe 1 | Bewertungsgruppe v2/1 |
+| Funktionsgruppe 2 | Bewertungsgruppe v2/2 |
+| Funktionsgruppen 3 und 4 | Bewertungsgruppe v2/3 |
+| Funktionsgruppen 5 und 6 | Bewertungsgruppe v2/4 |
+| Funktionsgruppe 7 | Bewertungsgruppe v2/5 |
+| Funktionsgruppe 8 | Bewertungsgruppe v2/6 |
+| Verwendungsgruppe A 3 | Entlohnungsgruppen v3 und h1 |
+| Grundlaufbahn und Funktionsgruppe 1 | Bewertungsgruppen v3/1 und h1/1 |
+| Funktionsgruppe 2 | Bewertungsgruppen v3/2 und h1/2 |
+| Funktionsgruppen 3 und 4 | Bewertungsgruppen v3/3 und h1/3 |
+| Funktionsgruppen 5 und 6 | Bewertungsgruppen v3/4 und h1/4 |
+| Funktionsgruppen 7 und 8 | Bewertungsgruppe v3/5 |
+| Verwendungsgruppe A 4 | Entlohnungsgruppen v4 und h2 |
+| Grundlaufbahn | Bewertungsgruppen v4/2 und h2/1 |
+| Funktionsgruppe 1 | Bewertungsgruppen v4/2 und h2/2 |
+| Funktionsgruppe 2 | Bewertungsgruppen v4/3 und h2/3 |
+| Verwendungsgruppe A 5 | Entlohnungsgruppe v4 |
+| Bewertungsgruppe v4/1 und |
+| Entlohnungsgruppe h3 |
+| Verwendungsgruppe A 6 | Entlohnungsgruppe h4 |
+| Verwendungsgruppe A 7 | Entlohnungsgruppen v5 und h5 |
 (5) Die für die Beamten des Allgemeinen Verwaltungsdienstes geltenden Bewertungs- und Zuordnungsbestimmungen des BDG 1979 sind auch auf die Arbeitsplätze in der Post- und Fernmeldehoheitsverwaltung anzuwenden.
 (6) Die in der Anlage 1 zum BDG 1979 geregelten Ernennungserfordernisse für die in handwerklicher Verwendung befindlichen Beamten des Allgemeinen Verwaltungsdienstes gelten als Bestimmungen über die Voraussetzungen für die Einreihung in die Entlohnungsgruppen des Entlohnungsschemas h. Es entsprechen
 der Verwendungsgruppe A 3 die Entlohnungsgruppe h1,
@@ -2350,8 +2344,7 @@ der Verwendungsgruppe A 4 die Entlohnungsgruppe h2,
 der Verwendungsgruppe A 5 die Entlohnungsgruppe h3,
 der Verwendungsgruppe A 6 die Entlohnungsgruppe h4,
 der Verwendungsgruppe A 7 die Entlohnungsgruppe h5.
-(7) Die Nichterfüllung eines im Abs. 6 umschriebenen Ernennungserfordernisses oder eines Teiles desselben kann aus dienstlichen Gründen nachgesehen werden, wenn ein gleichgeeigneter Bewerber, der allen Erfordernissen entspricht, nicht vorhanden und nicht in besonderen Vorschriften oder in der Anlage 1 zum BDG 1979 die Nachsicht ausgeschlossen ist.
-(8) Ein Vertragsbediensteter des Verwaltungsdienstes, der mit einer Leitungsfunktion gemäß § 9 des Bundesministeriengesetzes betraut wird, hat in der Regel die für die Ernennung von Beamten auf die betreffende Planstelle im Zusammenhang mit der Vor- und Ausbildung vorgeschriebenen gesetzlichen Ernennungserfordernisse zu erfüllen.
+(7) Ein Vertragsbediensteter des Verwaltungsdienstes, der mit einer Leitungsfunktion gemäß § 9 des Bundesministeriengesetzes betraut wird, hat in der Regel die für die Ernennung von Beamten auf die betreffende Planstelle im Zusammenhang mit der Vor- und Ausbildung vorgeschriebenen gesetzlichen Ernennungserfordernisse zu erfüllen.
 
 ## § 66
 <!-- {"label":"§ 66","id":"NOR40034709","since":"2002-09-01","amended_by":"BGBl. I Nr. 119/2002"} -->
@@ -2362,12 +2355,12 @@ Ausbildungsphase
 - 1. in den Entlohnungsgruppen v1 und v2 die ersten vier Jahre,
 - 2. in den Entlohnungsgruppen v3 und h1 die ersten beiden Jahre und
 - 3. in den Entlohnungsgruppen v4, h2 und h3 das erste Jahr des Dienstverhältnisses.
-(3) Mit Zustimmung des Bundesministers für öffentliche Leistung und Sport können
-- 1. Zeiten, die der Vertragsbedienstete vor Beginn des Dienstverhältnisses in einem anderen Dienstverhältnis zu einer inländischen Gebietskörperschaft zurückgelegt hat,
-- 2. Zeiten in einem Ausbildungsverhältnis nach § 26 Abs. 2 Z 4 lit. b, c oder d oder in einem Dienstverhältnis nach § 26 Abs. 2 Z 4 lit. f,
-- 3. Zeiten einer Tätigkeit oder eines Studiums, die nach § 26 Abs. 3 zur Gänze für die Festsetzung des Vorrückungsstichtages berücksichtigt worden sind, und
+(3) Auf die Zeit der Ausbildungsphase können
+- 1. Zeiten, die der Vertragsbedienstete vor Beginn des Dienstverhältnisses in einem anderen Dienstverhältnis zu einer inländischen oder gemäß § 26 Abs. 2f gleichzuhaltenden Gebietskörperschaft zurückgelegt hat,
+- 2. Zeiten in einem Ausbildungsverhältnis nach § 26 Abs. 2 Z 4 lit. b, c, d oder f oder in einem Dienstverhältnis nach § 26 Abs. 2 Z 4 lit. g,
+- 3. Zeiten einer Tätigkeit oder eines Studiums, die nach § 26 Abs. 3 oder 3a zur Gänze für die Festsetzung des Vorrückungsstichtages berücksichtigt worden sind, und
 - 4. Zeiten eines Wehrdienstes als Zeitsoldat
-auf die Zeit der Ausbildungsphase angerechnet werden, soweit sie für die Verwendung des Vertragsbediensteten von besonderer Bedeutung und dazu geeignet sind, die erforderliche Ausbildungszeit ganz oder teilweise zu ersetzen.
+angerechnet werden, soweit sie für die Verwendung des Vertragsbediensteten von besonderer Bedeutung und dazu geeignet sind, die erforderliche Ausbildungszeit ganz oder teilweise zu ersetzen.
 (4) In der Ausbildungsphase sind Vertragsbedienstete - ausgenommen Ersatzkräfte - nicht zu Vertretungstätigkeiten heranzuziehen, solange nicht zwingende Gründe eine Ausnahme erfordern. Probeweise Verwendungen auf wechselnden Arbeitsplätzen gelten nicht als eine Vertretungstätigkeit.
 (5) Der Ablauf der Ausbildungsphase wird gehemmt, solange der Vertragsbedienstete eine für seine gegenwärtige Verwendung vorgeschriebene Grundausbildung noch nicht erfolgreich absolviert hat. Dies gilt nicht hinsichtlich der im § 21 der Verordnung über die Grundausbildung für die Verwendungsgruppe A, BGBl. Nr. 468/1980, für die Verwendung im Rechnungshof vorgesehenen zusätzlichen Ausbildung.
 (6) Die Abs. 1 bis 5 sind nicht anzuwenden auf
@@ -2909,13 +2902,13 @@ Kinderheilkunde, Gynäkologie und Geburtshilfe, Geriatrische Pflege, Haut- und G
 ## § 89
 <!-- {"label":"§ 89","id":"NOR40034718","since":"2002-09-01","amended_by":"BGBl. I Nr. 119/2002"} -->
 
-Überleitung
+**Überleitung**
 § 89. (1) Ein Vertragsbediensteter, der einer der Entlohnungsgruppen a bis e oder p 1 bis p 5 angehört, kann durch schriftliche Erklärung seine Überleitung in die Entlohnungsschemata v oder h bewirken. Eine solche schriftliche Erklärung kann rechtswirksam frühestens am 1. Juli 2002 abgegeben werden. Sie ist rechtsunwirksam, wenn ihr der Vertragsbedienstete eine Bedingung beigefügt hat.
 (2) Die Überleitung in die Entlohnungsschemata v und h auf Grund einer nach Abs. 1 abgegebenen Erklärung wird mit dem Monatsersten wirksam, der der Abgabe der Erklärung folgt.
 (3) Hat ein in das Entlohnungsschema v oder h übergeleiteter Vertragsbediensteter mit Ablauf des 31. Dezember 1998 eine Gesamtdienstzeit aufgewiesen, die der Länge der Ausbildungsphase für seine Entlohnungsgruppe entspricht, ist er hinsichtlich der Einstufung und Besoldung im neuen Schema so zu behandeln, als hätte er die nach § 67 für seine Verwendung in Betracht kommende Ausbildung erfolgreich abgelegt. Eine allenfalls dienstvertraglich eingegangene Verpflichtung zur Ablegung einer Dienstprüfung wird dadurch nicht berührt.
 (4) Der Dienstgeber hat den übergeleiteten, von Abs. 3 nicht erfassten Vertragsbediensteten, deren laufendes Dienstverhältnis schon am 31. Dezember 1998 bestanden hat und die noch keine nach § 67 in Betracht kommende Ausbildung aufweisen, diese Ausbildung so rechtzeitig anzubieten, dass sie diese innerhalb von 18 Monaten nach Wirksamwerden der Überleitung abschließen können. Wird die Ausbildung innerhalb dieses Zeitraumes abgeschlossen oder bietet der Dienstgeber die Ausbildung dem Vertragsbediensteten nicht so rechtzeitig an, dass er sie innerhalb dieses Zeitraumes abschließen kann, gilt die Ausbildungsphase abweichend vom § 66 Abs. 5 als mit dem Tag vollendet, der sich aus § 66 Abs. 2 ergibt, frühestens aber mit dem Tag der Wirksamkeit der Überleitung. § 4 Abs. 2 Z 7 ist auf die im ersten Satz angeführten Vertragsbediensteten nicht anzuwenden.
 (5) Der Vertragsbedienstete wird in jene Entlohnungsgruppe der Entlohnungsschemata v oder h übergeleitet, die seiner Verwendung entspricht. Für die Überleitung ist jene Verwendung maßgebend, mit der der Vertragsbedienstete am Tag der Wirksamkeit dieser Überleitung dauernd betraut ist. Die Entlohnungsstufe und der nächste Vorrückungstermin im neuen Schema sind unter Anwendung des § 77 Abs. 2 und 3 zu ermitteln. Werden für den Übergeleiteten die Bestimmungen über die Ausbildungsphase wirksam, gebührt ihm, wenn es für ihn günstiger ist, das für die Ausbildungsphase vorgesehene Monatsentgelt in der Höhe der Summe des Monatsentgeltes und der Verwaltungsdienstzulage, die ihm bei Verbleib im Entlohnungsschema I oder II gebühren würden.
-(6) Bewirkt die Überleitung eine Einstufung in das Entlohnungsschema h, gilt Abs. 5 erster Satz nur, wenn der Vertragsbedienstete auch die nach § 65 Abs. 7 für die betreffende Entlohnungsgruppe maßgebenden Einstufungserfordernisse erfüllt. Erfüllt ein solcher Vertragsbediensteter diese Erfordernisse nur für eine niedrigere Entlohnungsgruppe des neuen Entlohnungsschemas, wird er nach den für ihn geltenden Bestimmungen der Abs. 1 bis 4 in diese Entlohnungsgruppe übergeleitet. Kommt hiefür mehr als eine Entlohnungsgruppe in Betracht, erfolgt die Überleitung in die höchste dieser Entlohnungsgruppen. Ist ein Vertragsbediensteter am Tag der Wirksamkeit der Überleitung dauernd mit einem der Entlohnungsgruppe h1 zugeordneten Arbeitsplatz betraut und erfüllt er lediglich die Ernennungserfordernisse für die Entlohnungsgruppe h2, ist er in die Bewertungsgruppe 3 der Entlohnungsgruppe h2 überzuleiten.
+(6) Bewirkt die Überleitung eine Einstufung in das Entlohnungsschema h, gilt Abs. 5 erster Satz nur, wenn der Vertragsbedienstete auch die nach § 65 Abs. 6 für die betreffende Entlohnungsgruppe maßgebenden Einstufungserfordernisse erfüllt. Erfüllt ein solcher Vertragsbediensteter diese Erfordernisse nur für eine niedrigere Entlohnungsgruppe des neuen Entlohnungsschemas, wird er nach den für ihn geltenden Bestimmungen der Abs. 1 bis 4 in diese Entlohnungsgruppe übergeleitet. Kommt hiefür mehr als eine Entlohnungsgruppe in Betracht, erfolgt die Überleitung in die höchste dieser Entlohnungsgruppen. Ist ein Vertragsbediensteter am Tag der Wirksamkeit der Überleitung dauernd mit einem der Entlohnungsgruppe h1 zugeordneten Arbeitsplatz betraut und erfüllt er lediglich die Ernennungserfordernisse für die Entlohnungsgruppe h2, ist er in die Bewertungsgruppe 3 der Entlohnungsgruppe h2 überzuleiten.
 (7) Die schriftliche Erklärung nach Abs. 1 tritt rückwirkend außer Kraft, wenn
   - 1. a) der Dienstgeber den Vertragsbediensteten bei gleich gebliebenem Arbeitsplatz in eine andere Entlohnungsgruppe der neuen Schemata überleitet oder dem Vertragsbediensteten auf dem gleich gebliebenen Arbeitsplatz in der betreffenden Entlohnungsgruppe eine geringere Funktionszulage gebührt, als ihm vor Abgabe der schriftlichen Erklärung vom Dienstgeber mitgeteilt worden ist, oder
   - b) dem Vertragsbediensteten bei gleich gebliebenem Arbeitsplatz entgegen einer solchen Mitteilung des Dienstgebers innerhalb der betreffenden Entlohnungsgruppe keine Funktionszulage gebührt und
@@ -3287,16 +3280,10 @@ im Sinne des Abschnittes IV des Vertragsbedienstetengesetzes 1948.
 ## Art. 11
 <!-- {"label":"Art. 11","id":"NOR40035134","since":"2002-09-01","amended_by":"BGBl. I Nr. 119/2002"} -->
 
-Artikel XI
-(Anm.: zu § 40 Abs. 2)
-(1) Die Ernennung eines Lehrers an Volksschulen der Verwendungsgruppe L 2a 1 in die Verwendungsgruppe L 2a 2 kann frühestens mit Wirkung vom 1. Jänner 1992 erfolgen, wenn dieser Lehrer die für diese Verwendungsgruppe vorgesehenen Erfordernisse
-- 1. gemäß Anlage Artikel II Abschnitt 2 Z 3 Abs. 2 (allenfalls in Verbindung mit Z 3 Abs. 3) des Landeslehrer-Dienstrechtsgesetzes 1984 in der Fassung des Art. I oder
-- 2. gemäß Anlage 1 Z 24.7 Abs. 2 (allenfalls in Verbindung mit Z 24.7 Abs. 3) BDG 1979 in der Fassung des Art. III
-erfüllt.
-(2) Die Ernennung eines Religionslehrers an Volksschulen der Verwendungsgruppe L 2a 1 in die Verwendungsgruppe L 2a 2 kann frühestens mit Wirkung vom 1. Jänner 1992 erfolgen, wenn dieser Lehrer die für diese Verwendungsgruppe vorgesehenen Erfordernisse
-- 1. gemäß Anlage Artikel II Abschnitt 2 Z 4 Abs. 2 (allenfalls in Verbindung mit Z 4 Abs. 3) des Landeslehrer-Dienstrechtsgesetzes 1984 in der Fassung des Art. I oder
-- 2. gemäß Anlage 1 Z 24.8 Abs. 2 (allenfalls in Verbindung mit Z 24.8 Abs. 3) BDG 1979 in der Fassung des Art. III
-erfüllt.
+**Artikel XI**
+**(Anm.: aus BGBl. Nr. 372/1989, zu § 40 Abs. 2, BGBl. Nr. 86/1948)**
+(1) (Anm.: aufgehoben durch BGBl. I Nr. 119/2002)
+(2) (Anm.: aufgehoben durch BGBl. I Nr. 119/2002)
 (3) Für die in der Anlage Artikel II Abschnitt 2 Z 3 Abs. 2 lit. b und Z 4 Abs. 2 lit. b des Landeslehrer-Dienstrechtsgesetzes 1984 und in der Anlage 1 Z 24.7 Abs. 2 lit. b und Z 24.8 Abs. 2 lit. b BDG 1979 vorgesehenen Ergänzungsstudien an einem Pädagogischen Institut, Religionspädagogischen Institut, an einer Pädagogischen Akademie oder Religionspädagogischen Akademie (einschließlich der Ablegung der Zusatzprüfungen aus diesen Ergänzungsstudien) hat der Lehrer bei der Anmeldung einen Beitrag von 400 S zu leisten. Für die Teilnahme an den genannten Studienveranstaltungen stehen dem Lehrer keine Reisegebühren zu.
 
 ## Art. 24
