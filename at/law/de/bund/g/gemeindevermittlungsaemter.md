@@ -51,6 +51,15 @@ b) in Besitzstreitigkeiten, wenn der Vergleich sich auf die Wiederherstellung de
 In allen anderen Fällen ist für die Eintragung von Vergleichen in das Amtsbuch die Gebühr wie von gerichtlichen Vergleichen zu entrichten und hat das Vermittlungsamt innerhalb acht Tagen nach Abschluß des Vergleiches zum Zwecke der Gebührenbemessung einen stempelfreien Auszug aus dem Amtsbuche dem zur Bemessung zuständigen Amte zu übergeben.
 Alle vor dem Vermittlungsamte aufgenommenen Protokolle, die bei demselben überreichten Ansuchen und Eingaben und die erste Ausfertigung einer Amtsurkunde sind stempelfrei. Die weiteren Ausfertigungen einer Amtsurkunde unterliegen demselben Stempel wie Ausfertigungen gerichtlicher Vergleiche.
 
+## Art. 2 § 1
+<!-- {"label":"Art. 2 § 1","id":"NOR40027087","since":"1975-01-01","amended_by":"BGBl. Nr. 422/1974"} -->
+
+**Artikel II.**
+**§ 1.**
+Das aus Vertrauensmännern der Gemeinde gebildete Vermittlungsamt ist nach Maßgabe der folgenden Bestimmungen zur Vornahme von Sühneversuchen in Ehrenbeleidigungssachen zuständig.
+Wenn der Privatankläger und der Beschuldigte in dem Sprengel desselben Vermittlungsamtes ihren Wohnsitz haben und dieses zur Vornahme von Sühneversuchen befugt ist, kann das Verfahren wegen strafbarer Handlungen gegen die Ehre nach § 111 bis 117 StGB erst dann bei Gericht eingeleitet werden, wenn der Sühneversuch vor dem Vermittlungsamte erfolglos geblieben ist. Wenn die Bescheinigung hierüber nicht bei Einbringung der Privatanklage vorgelegt wird, ist die Klage von Amts wegen dem zuständigen Vermittlungsamte zur Vornahme des Sühneversuches abzutreten.
+Diese Bestimmung findet keine Anwendung, wenn die strafbare Handlung durch den Inhalt einer Druckschrift begangen worden ist.
+
 ## Art. 2 § 2
 <!-- {"label":"Art. 2 § 2","id":"NOR40027088","since":"1907-06-05"} -->
 
@@ -84,6 +93,12 @@ Die Aufnahme von Protokollen über die Sühneverhandlung ist nicht statthaft.
 **§ 6.**
 Der Umstand, daß die Sühneverhandlung den Bestimmungen dieses Gesetzes zuwider unterlassen wurde, kann nach Eröffnung der Hauptverhandlung weder von einer der Parteien noch von Amts wegen geltend gemacht werden. Es ist ohne Rücksicht auf diesen Mangel in der Hauptsache zu erkennen.
 Der Verurteilte kann nicht wegen Unterbleibens der Sühneverhandlung Berufung ergreifen.
+
+## Art. 2 § 7
+<!-- {"label":"Art. 2 § 7","id":"NOR40027093","since":"1975-01-01","amended_by":"BGBl. Nr. 422/1974"} -->
+
+**§ 7.**
+Die weiteren Vorschriften über das von den Vertrauensmännern bei Sühneversuchen wegen der im § 1 bezeichneten strafbaren Handlungen gegen die Ehre zu beobachtende Verfahren bleibt der Landesgesetzgebung vorbehalten.
 
 ## Art. 3
 <!-- {"label":"Art. 3","id":"NOR40027094","since":"1907-06-05"} -->
