@@ -280,20 +280,20 @@ Wahlrecht
 (4) Ist ein Wahlberechtigter im Wählerverzeichnis mehrerer Orte (Gemeinden, Wahlsprengel) eingetragen, so ist er unverzüglich aus dem Wählerverzeichnis, in das er zu Unrecht eingetragen wurde, zu streichen. Hiervon sind der Wahlberechtigte und die Gemeinde, in deren Wählerverzeichnis er zu verbleiben hat, unverzüglich zu verständigen.
 
 ## § 25
-<!-- {"label":"§ 25","id":"NOR12013922","since":"1993-05-01"} -->
+<!-- {"label":"§ 25","id":"NOR12017101","since":"1999-01-01","amended_by":"BGBl. I Nr. 161/1998"} -->
 
 Auflegung des Wählerverzeichnisses
-§ 25. (1) Am einundzwanzigsten Tag nach dem Stichtag ist das Wählerverzeichnis in einem allgemein zugänglichen Amtsraum durch zehn Tage zur öffentlichen Einsicht aufzulegen. In Wien ist in jedem Gemeindebezirk mindestens eine Auflegungsstelle einzurichten.
-(2) Die Auflegung des Wählerverzeichnisses hat der Bürgermeister vor Beginn der Einsichtsfrist ortsüblich kundzumachen. Die Kundmachung hat auch die Einsichtsfrist, die für die Einsichtnahme bestimmten Tagesstunden, die nicht unter vier Stunden bemessen sein dürfen, die Bezeichnung der Amtsräume, in denen das Wählerverzeichnis aufliegt, die Amtsstelle, bei der Einsprüche gegen das Wählerverzeichnis eingebracht werden können, sowie die Bestimmungen des Abs. 3 und der §§ 28 und 33 zu enthalten. Bei der Festsetzung der für die Einsichtnahme bestimmten Tagesstunden ist darauf Bedacht zu nehmen, daß die Einsichtnahme auch außerhalb der normalen Arbeitszeit ermöglicht wird.
-(3) Innerhalb der Einsichtsfrist kann jedermann in das Wählerverzeichnis Einsicht nehmen oder Vervielfältigungen herstellen.
+§ 25. (1) Am einundzwanzigsten Tag nach dem Stichtag ist das Wählerverzeichnis in einem allgemein zugänglichen Amtsraum durch zehn Tage zur öffentlichen Einsicht aufzulegen. In Gemeinden, in denen Kundmachungen gemäß § 26 angeschlagen werden, kann der Einsichtszeitraum auf eine Woche verkürzt werden. In diesen Fällen beginnt der Einsichtszeitraum am vierundzwanzigsten Tag nach dem Stichtag. In Wien ist in jedem Gemeindebezirk mindestens eine Auflegungsstelle einzurichten.
+(2) Die Auflegung des Wählerverzeichnisses hat der Bürgermeister vor Beginn des Einsichtszeitraums ortsüblich kundzumachen. Die Kundmachung hat auch den Einsichtszeitraum, die für die Einsichtnahme bestimmten Tagesstunden, die nicht unter vier Stunden bemessen sein dürfen, die Bezeichnung der Amtsräume, in denen das Wählerverzeichnis aufliegt, die Amtsstelle, bei der Einsprüche gegen das Wählerverzeichnis eingebracht werden können, sowie die Bestimmungen des Abs. 3 und der §§ 28 und 33 zu enthalten. Bei der Festsetzung der für die Einsichtnahme bestimmten Tagesstunden ist darauf Bedacht zu nehmen, daß die Einsichtnahme auch außerhalb der normalen Arbeitszeit ermöglicht wird.
+(3) Innerhalb des Einsichtszeitraums kann jedermann in das Wählerverzeichnis Einsicht nehmen oder Vervielfältigungen herstellen.
 (4) Vom ersten Tag der Auflegung an dürfen Änderungen in den Wählerverzeichnissen nur mehr auf Grund des Einspruchs- und Berufungsverfahrens vorgenommen werden. Ausgenommen hiervon sind Streichungen nach § 24 Abs. 6, die Beseitigung von offenbaren Unrichtigkeiten in den Eintragungen von Wahlberechtigten sowie die Behebung von Formgebrechen, insbesondere die Berichtigung von Schreibfehlern.
 
 ## § 26
-<!-- {"label":"§ 26","id":"NOR12013923","since":"1993-05-01"} -->
+<!-- {"label":"§ 26","id":"NOR12017102","since":"1999-01-01","amended_by":"BGBl. I Nr. 161/1998"} -->
 
-**Kundmachung in den Häusern**
-§ 26. (1) In Gemeinden mit mehr als 20 000 Einwohnern ist vor dem Beginn der Einsichtsfrist in jedem Haus an einer den Hausbewohnern zugänglichen Stelle (Hausflur) eine Kundmachung anzuschlagen, welche die Zahl der männlichen und weiblichen Wahlberechtigten, nach Lage und Türnummer der Wohnung geordnet, oder ihre Familien- und Vornamen sowie die Amtsstelle angibt, bei der Einsprüche gegen das Wählerverzeichnis eingebracht werden können.
-(2) Solche Kundmachungen sind auch in anderen Gemeinden anzuschlagen, wenn es die zuständige Bezirkshauptmannschaft, in Städten mit eigenem Statut der Landeshauptmann, anordnet.
+Kundmachung in den Häusern
+§ 26. (1) In Gemeinden mit mehr als 10 000 Einwohnern ist vor dem Beginn des Einsichtszeitraums in jedem Haus an einer den Hausbewohnern zugänglichen Stelle (Hausflur) eine Kundmachung anzuschlagen, welche die Zahl der männlichen und weiblichen Wahlberechtigten, nach Lage und Türnummer der Wohnung geordnet, oder ihre Familien- und Vornamen sowie die Amtsstelle angibt, bei der Einsprüche gegen das Wählerverzeichnis eingebracht werden können.
+(2) Solche Kundmachungen können auch in anderen Gemeinden angeschlagen werden, sie sind jedenfalls anzuschlagen, wenn es die zuständige Bezirkshauptmannschaft, in Städten mit eigenem Statut der Landeshauptmann, anordnet.
 
 ## § 27
 <!-- {"label":"§ 27","id":"NOR12013924","since":"1993-05-01"} -->
@@ -304,11 +304,11 @@ Auflegung des Wählerverzeichnisses
 (3) Unter denselben Voraussetzungen sind auch allfällige Nachträge zum Wählerverzeichnis auszufolgen.
 
 ## § 28
-<!-- {"label":"§ 28","id":"NOR12013925","since":"1993-05-01"} -->
+<!-- {"label":"§ 28","id":"NOR12017103","since":"1999-01-01","amended_by":"BGBl. I Nr. 161/1998"} -->
 
 Einsprüche
-§ 28. (1) Innerhalb der Einsichtsfrist kann jeder Staatsbürger unter Angabe seines Namens und der Wohnadresse gegen das Wählerverzeichnis bei der zur Entgegennahme von Einsprüchen bezeichneten Amtsstelle (§ 25 Abs. 2) schriftlich oder mündlich Einspruch erheben. Der Einspruchswerber kann die Aufnahme eines Wahlberechtigten in das Wählerverzeichnis oder die Streichung eines nicht Wahlberechtigten aus dem Wählerverzeichnis begehren.
-(2) Die Einsprüche müssen bei der Amtsstelle, bei der sie einzubringen sind, noch vor Ablauf der Einsichtsfrist einlangen.
+§ 28. (1) Innerhalb des Einsichtszeitraums kann jeder Staatsbürger unter Angabe seines Namens und der Wohnadresse gegen das Wählerverzeichnis bei der zur Entgegennahme von Einsprüchen bezeichneten Amtsstelle (§ 25 Abs. 2) schriftlich oder mündlich Einspruch erheben. Der Einspruchswerber kann die Aufnahme eines Wahlberechtigten in das Wählerverzeichnis oder die Streichung eines nicht Wahlberechtigten aus dem Wählerverzeichnis begehren.
+(2) Die Einsprüche müssen bei der Amtsstelle, bei der sie einzubringen sind, noch vor Ablauf des Einsichtszeitraums einlangen.
 (3) Der Einspruch ist, falls er schriftlich eingebracht wird, für jeden Einspruchsfall gesondert zu überreichen. Hat der Einspruch die Aufnahme eines Wahlberechtigten zum Gegenstand, so sind auch die zur Begründung des Einspruches notwendigen Belege, insbesondere ein vom vermeintlich Wahlberechtigten, soweit es sich nicht um einen im Ausland lebenden Staatsbürger handelt, ausgefülltes Wähleranlageblatt (Muster Anlage 1 des Wählerevidenzgesetzes 1973) anzuschließen. Wird im Einspruch die Streichung eines nicht Wahlberechtigten begehrt, so ist der Grund hierfür anzugeben. Alle Einsprüche, auch mangelhaft belegte, sind von den hierzu berufenen Stellen entgegenzunehmen und weiterzuleiten. Ist ein Einspruch von mehreren Einspruchswerbern unterzeichnet, so gilt, wenn kein Zustellungsbevollmächtigter genannt ist, der an erster Stelle Unterzeichnete als zustellungsbevollmächtigt.
 (4) Wer offensichtlich mutwillige Einsprüche erhebt, begeht eine Verwaltungsübertretung und ist mit Geldstrafe bis zu 3 000 S, im Fall der Uneinbringlichkeit mit Ersatzfreiheitsstrafe bis zu zwei Wochen zu bestrafen.
 
@@ -320,10 +320,10 @@ Einsprüche
 (2) Die Namen der Einspruchswerber unterliegen der Amtsverschwiegenheit. Den Strafgerichten sind sie auf Verlangen bekanntzugeben.
 
 ## § 30
-<!-- {"label":"§ 30","id":"NOR12013927","since":"1993-05-01"} -->
+<!-- {"label":"§ 30","id":"NOR12017104","since":"1999-01-01","amended_by":"BGBl. I Nr. 161/1998"} -->
 
-Entscheidung über Einsprüche
-§ 30. (1) Über den Einspruch hat binnen sechs Tagen nach Ende der Einsichtsfrist außerhalb von Wien die Gemeindewahlbehörde, in Wien die Bezirkswahlbehörde zu entscheiden. § 7 des Allgemeinen Verwaltungsverfahrensgesetzes 1991 findet Anwendung.
+**Entscheidung über Einsprüche**
+§ 30. (1) Über den Einspruch hat binnen sechs Tagen nach Ende des Einsichtszeitraums außerhalb von Wien die Gemeindewahlbehörde, in Wien die Bezirkswahlbehörde zu entscheiden. § 7 des Allgemeinen Verwaltungsverfahrensgesetzes 1991 findet Anwendung.
 (2) Die Gemeinde hat die Entscheidung dem Einspruchswerber sowie dem von der Entscheidung Betroffenen unverzüglich schriftlich mitzuteilen.
 
 ## § 31
@@ -341,10 +341,10 @@ Entscheidung über Einsprüche
 (3) Die Bestimmungen der §§ 28 Abs. 2 bis 4 und 30 Abs. 2 sowie § 31 finden sinngemäß Anwendung.
 
 ## § 33
-<!-- {"label":"§ 33","id":"NOR12013930","since":"1993-05-01"} -->
+<!-- {"label":"§ 33","id":"NOR12017105","since":"1999-01-01","amended_by":"BGBl. I Nr. 161/1998"} -->
 
 **Behandlung der nach dem Wählerevidenzgesetz 1973 erhobenen Einsprüche und Berufungen**
-§ 33. Auf die zu Beginn der Einsichtsfrist nach den Vorschriften des Wählerevidenzgesetzes 1973 in der geltenden Fassung (§§ 4 bis 8) noch nicht entschiedenen Einsprüche und Berufungen gegen die Wählerevidenz sind die vorstehenden Bestimmungen der §§ 28 bis 32 anzuwenden.
+§ 33. Auf die zu Beginn des Einsichtszeitraums nach den Vorschriften des Wählerevidenzgesetzes 1973 in der geltenden Fassung (§§ 4 bis 8) noch nicht entschiedenen Einsprüche und Berufungen gegen die Wählerevidenz sind die vorstehenden Bestimmungen der §§ 28 bis 32 anzuwenden.
 
 ## § 34
 <!-- {"label":"§ 34","id":"NOR12013931","since":"1993-05-01"} -->
@@ -499,7 +499,7 @@ Landeswahlvorschläge mit gleichen Wahlwerbern
 § 51. Wird ein Landeswahlvorschlag nicht veröffentlicht, so ist der Kostenbeitrag (§ 43 Abs. 4) zurückzuerstatten.
 
 ## § 52
-<!-- {"label":"§ 52","id":"NOR12013949","since":"1993-05-01"} -->
+<!-- {"label":"§ 52","id":"NOR12017106","since":"1999-01-01","amended_by":"BGBl. I Nr. 161/1998"} -->
 
 **IV. HAUPTSTÜCK**
 Abstimmungsverfahren
@@ -510,7 +510,8 @@ Abstimmungsverfahren
 (2) Außerhalb Wiens bestimmen die Gemeindewahlbehörden, ob eine Gemeinde gemäß § 53 in Wahlsprengel einzuteilen ist. Die Gemeindewahlbehörden, in Wien der Magistrat, setzen die Wahlsprengel fest und bestimmen nach Maßgabe der folgenden Vorschriften auch die zugehörigen Wahllokale, die im § 58 Abs. 1 vorgesehenen Verbotszonen und die Wahlzeit. Das Ende der Wahlzeit darf nicht später als auf 18 Uhr festgelegt werden. Die Wahlsprengel, Wahllokale, Verbotszonen und die Wahlzeit sind rechtzeitig, mit Ausnahme der besonderen Wahlsprengel spätestens am fünften Tag vor dem Wahltag festzusetzen.
 (3) Die getroffenen Verfügungen sind spätestens am fünften Tag vor dem Wahltag von der Gemeinde ortsüblich, jedenfalls aber auch durch Anschlag am Gebäude des Wahllokals kundzumachen. In der Kundmachung ist auch an das im § 58 ausgesprochene Verbot der Wahlwerbung, der Ansammlungen und des Waffentragens zu erinnern und darauf hinzuweisen, daß Übertretungen dieser Verbote bestraft werden.
 (4) Die Gemeindewahlbehörden, in Wien der Magistrat, haben zugleich mit der Festsetzung der besonderen Wahlsprengel auch zu bestimmen, wieviele besondere Wahlbehörden gemäß § 73 eingerichtet werden. Diese Verfügung ist sogleich ortsüblich kundzumachen.
-(5) Die von der Gemeindewahlbehörde getroffenen Verfügungen sind der Bezirkswahlbehörde unverzüglich mitzuteilen.
+(5) Nach Maßgabe der technischen Möglichkeiten ist vorzusehen, daß in jeder Gemeinde, in Wien in jedem Bezirk, zumindest ein für Körperbehinderte barrierefrei erreichbares Wahllokal vorhanden ist. Für blinde und schwer sehbehinderte Wähler sind nach Maßgabe der technischen Möglichkeiten geeignete Leitsysteme vorzusehen.
+(6) Die von der Gemeindewahlbehörde getroffenen Verfügungen sind der Bezirkswahlbehörde unverzüglich mitzuteilen.
 
 ## § 53
 <!-- {"label":"§ 53","id":"NOR12013950","since":"1993-05-01"} -->
@@ -564,13 +565,13 @@ Wahlzeit
 § 59. Der Beginn und die Dauer der Stimmenabgabe (Wahlzeit) ist unter Beachtung des § 52 Abs. 2 so festzusetzen, daß die Ausübung des Wahlrechts für alle Wähler gesichert wird.
 
 ## § 60
-<!-- {"label":"§ 60","id":"NOR12013957","since":"1993-05-01"} -->
+<!-- {"label":"§ 60","id":"NOR12017107","since":"1999-01-01","amended_by":"BGBl. I Nr. 161/1998"} -->
 
 Stimmenabgabe durch Wahlberechtigte im Ausland
 § 60. (1) Wähler, die sich voraussichtlich am Wahltag im Ausland aufhalten werden, können dort ihr Wahlrecht, wenn sie im Besitz einer Wahlkarte sind, in der Form ausüben, daß sie die Wahlkarte unter Beachtung der Bestimmungen der Abs. 2 bis 6 rechtzeitig an die zuständige Landeswahlbehörde, deren Anschrift auf der Wahlkarte angegeben ist, übermitteln.
 (2) Für den Fall, daß der Wähler von der im Abs. 1 eingeräumten Möglichkeit Gebrauch macht, bedarf es auf der Wahlkarte der Bestätigung durch eine einem österreichischen Notar vergleichbare Person beziehungsweise nach dem Recht des Aufenthaltsstaates zur amtlichen Beglaubigung berechtigte Einrichtung oder durch den Leiter einer österreichischen Vertretungsbehörde, allenfalls eines von ihm hierzu bestimmten Beamten. Aus der Bestätigung haben die Identität des Wählers sowie der Ort und der Zeitpunkt (Datum und Uhrzeit) hervorzugehen, in welchem er das Wahlkuvert verschlossen in die Wahlkarte zurückgelegt hat. Die Bestätigung muß vor Schließung des letzten Wahllokals in Österreich ausgestellt worden sein.
 (3) Handelt es sich um wahlberechtigte Mitglieder einer auf Ersuchen einer internationalen Organisation um Hilfeleistung in das Ausland entsendeten Einheit, so ist diese Bestätigung vom Vorgesetzten der Einheit oder einem von diesem hierzu bestimmten Mitglied der Einheit auszustellen.
-(4) Weiters kann die Bestätigung durch zwei volljährige Zeugen mit österreichischer Staatsbürgerschaft erfolgen, die über gültige österreichische Reisepässe verfügen, deren Ausstellungsdaten bei sonstiger Nichtigkeit der Stimmenabgabe auf der Wahlkarte einzutragen sind.
+(4) Weiters kann die Bestätigung durch einen volljährigen Zeugen mit österreichischer Staatsbürgerschaft erfolgen, der über einen gültigen österreichischen Reisepaß verfügt, dessen Ausstellungsdaten bei sonstiger Nichtigkeit der Stimmabgabe auf der Wahlkarte einzutragen sind.
 (5) Jene Arten der Ausübung des Wahlrechts, die der betreffende Staat nicht zuläßt, haben zu unterbleiben.
 (6) Die Wahlkarte samt dem darin enthaltenen ungeöffneten Wahlkuvert muß bis spätestens am achten Tag nach dem Wahltag, 12 Uhr, bei der zuständigen Landeswahlbehörde einlangen. Verspätet einlangende Wahlkuverts sind bei der Ermittlung des Wahlergebnisses nicht zu berücksichtigen.
 
@@ -615,11 +616,11 @@ Betreten des Wahllokals
 (2) Sofern es zur ungestörten Durchführung der Wahl erforderlich erscheint, kann der Wahlleiter verfügen, daß die Wähler nur einzeln in das Wahllokal eingelassen werden.
 
 ## § 66
-<!-- {"label":"§ 66","id":"NOR12013963","since":"1993-05-01"} -->
+<!-- {"label":"§ 66","id":"NOR12017108","since":"1999-01-01","amended_by":"BGBl. I Nr. 161/1998"} -->
 
 Persönliche Ausübung des Wahlrechts
-§ 66. (1) Das Wahlrecht ist persönlich auszuüben; blinde, schwer sehbehinderte und gebrechliche Wähler dürfen sich von einer Geleitperson, die sie sich selbst auswählen können, führen und sich von dieser bei der Wahlhandlung helfen lassen. Von diesen Fällen abgesehen, darf die Wahlzelle jeweils nur von einer Person betreten werden.
-(2) Gebrechliche Personen sind solche, die gelähmt oder des Gebrauches der Hände unfähig oder von solcher körperlicher Verfassung sind, daß ihnen die Ausfüllung des amtlichen Stimmzettels ohne fremde Hilfe nicht zugemutet werden kann.
+§ 66. (1) Das Wahlrecht ist persönlich auszuüben; körper- oder sinnesbehinderte Wähler dürfen sich von einer Person, die sie selbst auswählen können und gegenüber dem Wahlleiter bestätigen müssen, führen und sich bei der Wahlhandlung helfen lassen. Von diesen Fällen abgesehen, darf eine Wahlzelle jeweils nur von einer Person betreten werden.
+(2) Als körper- oder sinnesbehindert gelten Personen, denen die Ausfüllung des amtlichen Stimmzettels ohne fremde Hilfe nicht zugemutet werden kann.
 (3) Über die Zulässigkeit der Inanspruchnahme einer Geleitperson entscheidet im Zweifelsfall die Wahlbehörde. Jede Stimmenabgabe mit Hilfe einer Geleitperson ist in der Niederschrift festzuhalten.
 (4) Wer sich fälschlich als blind, schwer sehbehindert oder gebrechlich ausgibt, begeht eine Verwaltungsübertretung und wird von der Bezirksverwaltungsbehörde mit Geldstrafe bis zu 3 000 S, im Fall der Uneinbringlichkeit mit Ersatzfreiheitsstrafe bis zu zwei Wochen bestraft.
 (5) Über die Ausübung des Wahlrechts von Pfleglingen in Heil- und Pflegeanstalten enthält der § 72 die näheren Bestimmungen.
@@ -663,7 +664,7 @@ Stimmenabgabe
 (2) Die Entscheidung der Wahlbehörde muß vor Fortsetzung des Wahlaktes erfolgen. Sie ist endgültig.
 
 ## § 72
-<!-- {"label":"§ 72","id":"NOR12013969","since":"1993-05-01"} -->
+<!-- {"label":"§ 72","id":"NOR12017109","since":"1999-01-01","amended_by":"BGBl. I Nr. 161/1998"} -->
 
 **4. Abschnitt**
 **Besondere Erleichterungen für die Ausübung des Wahlrechts**
@@ -671,8 +672,7 @@ Stimmenabgabe
 § 72. (1) Um den in öffentlichen oder privaten Heil- und Pflegeanstalten untergebrachten Pfleglingen die Ausübung des Wahlrechts zu erleichtern, kann die Gemeindewahlbehörde, in Wien der Magistrat, für den örtlichen Bereich des Anstaltsgebäudes einen oder mehrere besondere Wahlsprengel errichten. Die Bestimmungen der §§ 52 bis 54 sind hierbei sinngemäß zu beachten.
 (2) Werden Wahlsprengel gemäß Abs. 1 errichtet, so haben die gehfähigen Pfleglinge ihr Wahlrecht in den Wahllokalen der nach Abs. 1 zuständigen Sprengelwahlbehörden auszuüben. Das gleiche gilt für gehfähige Pfleglinge, die ihre Stimme mittels Wahlkarte abgeben.
 (3) Die nach Abs. 1 zuständige Sprengelwahlbehörde kann sich mit ihren Hilfsorganen und den Wahlzeugen zum Zweck der Entgegennahme der Stimmen bettlägeriger Pfleglinge auch in deren Liegeräume begeben. Hierbei ist durch entsprechende Einrichtungen (zum Beispiel Aufstellen eines Wandschirmes und dergleichen) vorzusorgen, daß der Pflegling unbeobachtet von allen anderen im Liegeraum befindlichen Personen seinen Stimmzettel ausfüllen und in das ihm vom Wahlleiter zu übergebende Wahlkuvert einlegen kann.
-(4) In Anstalten unter ärztlicher Leitung kann diese in Einzelfällen den in den Abs. 2 und 3 bezeichneten gehfähigen und bettlägerigen Pfleglingen die Ausübung des Wahlrechts aus gewichtigen medizinischen Gründen untersagen.
-(5) Im übrigen sind auch bei der Ausübung des Wahlrechts nach den Abs. 2 und 3 die Bestimmungen dieses Bundesgesetzes, insbesondere die der §§ 39 und 40 sowie 68 und 70 über die Teilnahme an der Wahl und die Ausübung des Wahlrechts mittels Wahlkarten zu beachten.
+(4) Im übrigen sind auch bei der Ausübung des Wahlrechts nach den Abs. 2 und 3 die Bestimmungen dieses Bundesgesetzes, insbesondere die der §§ 39 und 40 sowie 68 und 70 über die Teilnahme an der Wahl und die Ausübung des Wahlrechts mittels Wahlkarten zu beachten.
 
 ## § 73
 <!-- {"label":"§ 73","id":"NOR12013970","since":"1993-05-01"} -->
@@ -1280,11 +1280,11 @@ Anlage 2
 (Anm.: Anlage 2 nicht darstellbar, es wird auf die gedruckte Form des BGBl. verwiesen)
 
 ## Anl. 3
-<!-- {"label":"Anl. 3","id":"NOR12014029","since":"1993-05-01"} -->
+<!-- {"label":"Anl. 3","id":"NOR12017110","since":"1999-01-01","amended_by":"BGBl. I Nr. 161/1998"} -->
 
 Anlage 3
---------
-(Anm.: Anlage 3 nicht darstellbar, es wird auf die gedruckte Form des BGBl. verwiesen)
+(Anm: Anlage (Formular) nicht darstellbar, es wird daher auf die
+gedruckte Form des BGBl. verwiesen.)
 
 ## Anl. 4
 <!-- {"label":"Anl. 4","id":"NOR12014030","since":"1993-05-01"} -->
