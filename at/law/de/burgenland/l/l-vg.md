@@ -49,7 +49,7 @@ Die Existenz und Vielfalt politischer Parteien sind wesentliche Bestandteile der
 
 Artikel 5
 Landesbürger
-Österreichische Staatsbürger, die in einer Gemeinde des Burgenlandes ihren ordentlichen Wohnsitz haben, sind Burgenländische Landesbürger.
+Österreichische Staatsbürger, die in einer Gemeinde des Burgenlandes ihren Wohnsitz haben, sind Burgenländische Landesbürger.
 
 ## Art. 6
 <!-- {"label":"Art. 6","id":"LBG12002354","since":"1982-10-04"} -->
@@ -93,18 +93,28 @@ Artikel 10
 Zusammensetzung und Wahl des Landtages
 (1) Der Landtag besteht aus 36 Mitgliedern (Landtagsabgeordneten). Bei Abstimmungen und Anträgen im Landtag ist von dieser Zahl auszugehen.
 (2) Die Mitglieder des Landtages werden auf Grund des gleichen, unmittelbaren, geheimen und persönlichen Verhältniswahlrechtes gewählt.
-(3) Wahlberechtigt sind alle österreichischen Staatsbürger, die am Stichtag der Wahl das 19. Lebensjahr vollendet, ihren ordentlichen wohnsitz im Burgenland haben und vom Wahlrecht nicht ausgeschlossen sind. Der Stichtag ist von der Landesregierung festzusetzen.
-(4) Wählbar sind alle Wahlberechtigten, die am Stichtag der Wahl das 21. Lebensjahr vollendet haben.
+(3) Wahlberechtigt sind alle Landesbürger, die am Stichtag oder zwischen Stichtag und dem 1. Jänner des Jahres der Wahl das 18. Lebensjahr vollendet haben und vom Wahlrecht nicht ausgeschlossen sind. Der Stichtag ist von der Landesregierung mit Verordnung festzusetzen.
+(4) Wählbar sind alle Wahlberechtigten, die am Stichtag oder zwischen Stichtag und dem 1. Jänner des Jahres der Wahl das 19. Lebensjahr vollendet haben.
 (5) Die Ausschließung vom Wahlrecht und von der Wählbarkeit kann nur die Folge einer gerichtlichen Verurteilung oder Verfügung sein.
 (6) Der Wahltag muß ein Sonntag oder ein anderer öffentlicher Ruhetag sein.
 
 ## Art. 11
 <!-- {"label":"Art. 11","id":"LBG12005900","since":"1996-01-26","amended_by":"LGBl. Nr. 3/1996"} -->
 
-**Artikel 11**
-**Wahlkreiseeinteilung**
-(1) Das Landesgebiet wird in räumlich geschlossene Wahlkreise geteilt, deren Grenzen die Grenzen der politischen Bezirke nicht schneiden dürfen. Die Zahl der Landtagsabgeordneten ist auf die Wahlberechtigten eines Wahlkreises (Wahlkörpers) im Verhältnis der Bürgerzahl der Wahlkreise, das ist die Zahl der Staatsbürger, zu verteilen, die nach dem Ergebnis der letzten Volkszählung in den Wahlkreisen ihren ordentlichen Wohnsitz hatten. Eine Gliederung der Wählerschaft in andere Wahlkörper ist nicht zulässig.
-(2) Die näheren Bestimmungen über die Bildung der Wahlkreise, über die Verteilung der Landtagsabgeordneten auf diese, über die Wahlberechtigten und die Wählbarkeit sowie das Wahlverfahren sind durch die Landtagswahlordnung zu treffen.
+Artikel 11
+Wahlkreise
+(1) Für die Wahl in den Landtag wird das Burgenland in sieben Wahlkreise eingeteilt.
+(2) Die Wahlkreise umfassen folgende Gebiete:
+Wahlkreis 1: den politischen Bezirk Neusiedl am See;
+Wahlkreis 2: die Städte mit eigenem Statut Eisenstadt und Rust sowie
+den politischen Bezirk Eisenstadt-Umgebung;
+Wahlkreis 3: den politischen Bezirk Mattersburg;
+Wahlkreis 4: den politischen Bezirk Oberpullendorf;
+Wahlkreis 5: den politischen Bezirk Oberwart;
+Wahlkreis 6: den politischen Bezirk Güssing;
+Wahlkreis 7: den politischen Bezirk Jennersdorf.
+(3) Die Zahl der Mitglieder des Landtages ist auf die Wahlberechtigten eines Wahlkreises (Wahlkörper) im Verhältnis der Bürgerzahl der Wahlkreise zu verteilen. Die Bürgerzahl der Wahlkreise ist die Zahl der Staatsbürger, die nach dem endgültigen Ergebnis der jeweils letzten Ordentlichen oder Außerordentlichen Volkszählung im Burgenland ihren Hauptwohnsitz hatten. Eine Gliederung der Wählerschaft in andere Wahlkörper ist nicht zulässig.
+(4) Die näheren Bestimmungen über die Verteilung der Mitglieder des Landtages auf die Wahlkreise, über die Wahlberechtigten und die Wählbarkeit sowie das Wahlverfahren sind (einschließlich Regelungen über den Wohnsitz) durch die Landtagswahlordnung zu treffen.
 
 ## Art. 12
 <!-- {"label":"Art. 12","id":"LBG12002358","since":"1982-10-04"} -->
@@ -137,12 +147,13 @@ Mitglieder des Landtages derselben wahlwerbenden Partei haben das Recht, sich in
 **Wahl der Präsidenten des Landtages**
 (1) Der Landtag wählt aus seiner Mitte den Präsidenten, den Zweiten Präsidenten und den Dritten Präsidenten. Die Präsidenten des Landtages bleiben auch nach Ablauf der Gesetzgebungsperiode oder nach Auflösung des Landtages im Amt, bis der neue Landtag die neuen Präsidenten gewählt hat.
 (2) Der Präsident, der Zweite Präsident und der Dritte Präsident werden vom Landtag mit einfacher Stimmenmehrheit auf Grund eines gemeinsamen Wahlvorschlages jener Parteien gewählt, denen nach den Grundsätzen der Verhältniswahl ein Präsident zukommt; der Wahlvorschlag muß jeweils von mehr als der Hälfte der Landtagsabgeordneten dieser Parteien unterfertigt sein.
-(3) Wird ein gemeinsamer Wahlvorschlag nicht eingebracht oder erhält er nicht die erforderliche Stimmenanzahl, so sind der Präsident, der Zweite Präsident und der Dritte Präsident nach den Bestimmungen der Absätze 4 bis 7 zu wählen.
-(4) Der Präsident wird vom Landtag auf Grund eines Wahlvorschlages
-der mandatsstärksten Partei mit mindestens der Hälfte der abgegebenen Stimmen gewählt. erhält dieser Wahlvorschlag nicht die erforderliche Stimmenanzahl, dann wird der Präsident in einem gesonderten Wahlgang ohne Bindung an diesen Wahlvorschlag mit einfacher Stimmenmehrheit gewählt.
+(3) Wird ein gemeinsamer Wahlvorschlag nicht eingebracht oder erhält er nicht die erforderliche Stimmenanzahl, so sind der Präsident, der Zweite Präsident und der Dritte Präsident nach den Bestimmungen der Absätze 4 bis 8 zu wählen.
+(4) Der Präsident wird vom Landtag mit einfacher Stimmenmehrheit gewählt. Wahlvorschlagsberechtigt sind dabei - bis zur Erzielung der erforderlichen Stimmenanzahl - diejenigen Parteien, denen nach dem Grundsatz der Verhältniswahl (Methode nach d`Hondt) ein Präsident zukommt, in der Reihenfolge absteigender Mandatsstärke; bei gleicher Mandatsstärke ist die Stimmenanzahl nach dem Ergebnis der letzten Landtagswahl maßgeblich. Dieses Verfahren ist im Falle der Nichterzielung der erforderlichen Stimmenanzahl einmal zu wiederholen. Erhält auch keiner dieser Wahlvorschläge die erforderliche Stimmenanzahl, dann wird der Präsident in einem weiteren Wahlgang aufgrund eines Wahlvorschlages der mandatsstärksten, bei gleicher Mandatsstärke von der nach dem Ergebnis der letzten Landtagswahl an Stimmen stärksten Partei mit einfacher Stimmenmehrheit gewählt.
 (5) Der Zweite Präsident wird auf Grund eines Wahlvorschlages der an Mandaten zweitstärksten, bei gleicher Mandatsstärke von der nach dem Ergebnis der letzten Landtagswahl an Stimmen zweitstärksten Partei gewählt. Der Zweite Präsident ist gewählt, wenn der Wahlvorschlag mindestens zwei Drittel der Anzahl an Stimmen, bezogen auf die Zahl der Landtagsabgeordneten jener Partei, die den Wahlvorschlag eingebracht hat, erhält. Erhält dieser Wahlvorschlag nicht die erforderliche Stimmenanzahl, dann wird der Zweite Präsident in einem gesonderten Wahlgang ohne Bindung an diesen Wahlvorschlag mit einfacher Stimmenmehrheit gewählt.
 (6) Die Erstattung des Wahlvorschlages für den Zweiten Präsidenten obliegt jedoch der an Mandaten stärksten, bei gleicher Mandatsstärke der nach dem Ergebnis der letzten Landtagswahl an Stimmen stärksten Partei, sofern sie nicht den Präsidenten stellt. Für das Wahlverfahren ist Absatz 5 anzuwenden.
-(7) Der Dritte Präsident wird in sinngemäßer Anwendung des Artikels 53 Absatz 7 und 8 gewählt.
+(7) Der Dritte Präsident wird in sinngemäßer Anwendung des Artikels 53 Absatz 7 gewählt.
+(8) Erstattet eine Partei, der nach den Bestimmungen dieses Artikels ein Präsident zukommt, keinen oder nur einen ungültigen Wahlvorschlag, dann wird der betreffende Präsident auf Vorschlag der übrigen anspruchsberechtigten Parteien in der Reihenfolge absteigender Mandatsstärke (bei gleicher Mandatsstärke in der Reihenfolge absteigender Stimmenanzahl nach dem Ergebnis der letzten Landtagswahl) mit einfacher Stimmenmehrheit gewählt.
+(9) Gehört ein nach den Bestimmungen dieses Artikels gewählter Präsident nicht derjenigen Partei an, aufgrund deren Wahlvorschlag er gewählt wurde, so wird sein Amt dieser Partei zugerechnet.
 
 ## Art. 16
 <!-- {"label":"Art. 16","id":"LBG12005902","since":"1996-01-26","amended_by":"LGBl. Nr. 3/1996"} -->
@@ -150,9 +161,9 @@ der mandatsstärksten Partei mit mindestens der Hälfte der abgegebenen Stimmen 
 **Artikel 16**
 **Abberufung der Präsidenten des Landtages**
 (1) Der Landtag kann den Präsidenten, den Zweiten Präsidenten sowie den Dritten Präsidenten durch Beschluß abberufen.
-(2) Ein Antrag auf Abberufung des Präsidenten kann gültig nur von mehr als der Hälfte der Mitglieder des Landtages gestellt werden. Ein Antrag auf Abberufung des Zweiten und Dritten Präsidenten kann gültig nur von mehr als der Hälfte der Landtagsabgeordneten jener Parteien gestellt werden, über deren Wahlvorschlag sie gewählt wurden.
-(3) Ein Beschluß, mit dem der Präsident abberufen wird, kann nur bei Anwesenheit von mindestens der Hälfte der Mitglieder des Landtages und mit einer Stimme mehr als der einfachen Mehrheit der abgegebenen Stimmen gefaßt werden. Ein Beschluß, mit dem der Zweite und Dritte Präsident abberufen wird, kann nur mit einer Mehrheit von mindestens zwei Dritteln der Anzahl der Stimmen, bezogen auf die Zahl der Landtagsabgeordneten jener Parteien, über deren Wahlvorschlag sie gewählt wurden, gefaßt werden.
-(4) Wurden die Präsidenten in einem gesonderten Wahlgang ohne Bindung an einen Wahlvorschlag gewählt, kann ein Beschluß, mit dem ein so gewählter Präsident abberufen wird, gültig nur bei Anwesenheit von mindestens der Hälfte der Landtagsabgeordneten und mit einer Stimme mehr als der einfachen Mehrheit der abgegebenen Stimmen gefaßt werden.
+(2) Ein Antrag auf Abberufung des Präsidenten kann gültig nur von mindestens der Hälfte der Mitglieder des Landtages gestellt werden. Ein Antrag auf Abberufung des Zweiten und Dritten Präsidenten kann gültig nur von mehr als der Hälfte der Landtagsabgeordneten jener Parteien gestellt werden, über deren Wahlvorschlag sie gewählt wurden.
+(3) Ein Beschluß, mit dem der Präsident abberufen wird, kann nur bei Anwesenheit von mindestens der Hälfte der Mitglieder des Landtages und mit einfacher Mehrheit der abgegebenen Stimmen gefaßt werden. Ein Beschluß, mit dem der Zweite und Dritte Präsident abberufen wird, kann nur mit einer Mehrheit von mindestens zwei Dritteln der Anzahl der Stimmen, bezogen auf die Zahl der Landtagsabgeordneten jener Parteien, über deren Wahlvorschlag sie gewählt wurden, gefaßt werden.
+(4) Wurde der Zweite oder der Dritte Präsident in einem gesonderten Wahlgang ohne Bindung an einen Wahlvorschlag gewählt, kann ein Beschluß, mit dem ein so gewählter Präsident abberufen wird, gültig nur bei Anwesenheit von mindestens der Hälfte der Landtagsabgeordneten und mit einfacher Mehrheit der abgegebenen Stimmen gefaßt werden.
 
 ## Art. 17
 <!-- {"label":"Art. 17","id":"LBG12002361","since":"1982-10-04"} -->
@@ -180,7 +191,7 @@ Vertretung der Präsidenten des Landtages
 Artikel 19
 Landtagsdirektion
 (1) Die Landtagsdirektion ist die Geschäftsstelle des Landtages. Diese besteht aus dem Landtagsdirektor, dem Landtagsdirektor-Stellvertreter und den übrigen Bediensteten.
-(2) Der Präsident bestellt nach Maßgabe der Bestimmungen der Geschäftsordnung des Landtages den Landtagsdirektor und die Bediensteten der Landtagsdirektion.
+(2) Der Präsident bestellt nach Maßgabe der Bestimmungen der Geschäftsordnung des Landtages den Landtagsdirektor, den Landtagsdirektor-Stellvertreter und die Bediensteten der Landtagsdirektion.
 (3) Dem Landtagsdirektor obliegt die Leitung des inneren Dienstes der Landtagsdirektion. Der Landtagsdirektor und sein Stellvertreter müssen rechtskundige Verwaltungsbeamte sein.
 
 ## Art. 20
@@ -203,10 +214,13 @@ Artikel 20
 ## Art. 22
 <!-- {"label":"Art. 22","id":"LBG12005904","since":"1996-01-26","amended_by":"LGBl. Nr. 3/1996"} -->
 
-B. STELLUNG DER MITGLIEDER DES LANDTAGES
-Artikel 22
-Freies Mandat
-Die Mitglieder des Landtages sind bei Ausübung dieses Berufes an keinen Auftrag gebunden.
+**B. STELLUNG DER MITGLIEDER DES LANDTAGES**
+**Artikel 22**
+**Freies Mandat, erneute Zuweisung eines Mandats**
+(1) Die Mitglieder des Landtages sind bei Ausübung dieses Berufes an keinen Auftrag gebunden.
+(2) Hat ein Mitglied des Landtages aus Anlaß seiner Wahl zum Mitglied der Landesregierung auf sein Mandat verzichtet, so ist ihm nach dem Ausscheiden aus diesem Amt, im Falle des Artikels 58 nach dem Ende der Betrauung mit der Fortführung der Verwaltung, von der zuständigen Wahlbehörde das Mandat erneut zuzuweisen, wenn dieses Mitglied nicht binnen acht Tagen auf die Wiederausübung des Mandates verzichtet hat.
+(3) Durch die erneute Zuweisung endet das Mandat jenes Mitgliedes des Landtages, welches das Mandat des vorübergehend ausgeschiedenen Mitgliedes innegehabt hat.
+(4) Die Absätze 2 und 3 gelten auch, wenn ein Bewerber die auf ihn gefallene Wahl zum Mitglied des Landtages aus Anlaß seiner Wahl zum Mitglied der Landesregierung nicht angenommen hat.
 
 ## Art. 23
 <!-- {"label":"Art. 23","id":"LBG12002746","since":"1983-03-16","amended_by":"LGBl. Nr. 6/1983"} -->
@@ -231,9 +245,9 @@ Persönliche Immunität
 ## Art. 25
 <!-- {"label":"Art. 25","id":"LBG12005905","since":"1996-01-26","amended_by":"LGBl. Nr. 3/1996"} -->
 
-Artikel 25
-Unvereinbarkeiten
-(1) Die Mitglieder des Landtages dürfen nicht gleichzeitig Mitglieder des Nationalrates, des Bundesrates oder der Bundesregierung sein.
+**Artikel 25**
+**Unvereinbarkeiten**
+(1) Die Mitglieder des Landtages dürfen nicht gleichzeitig Mitglieder des Europäischen Parlamentes, des Nationalrates, des Bundesrates oder der Bundesregierung sein.
 (2) Die Mitglieder des Landtages haben sich aller Verpflichtungen zu enthalten, die ihre politische Unabhängigkeit beeinträchtigen.
 (3) Für die Mitglieder des Landtages gelten weiters die in bundesgesetzlichen Vorschriften geregelten Unvereinbarkeiten.
 
@@ -270,10 +284,12 @@ Mandatsverlust
 ## Art. 29
 <!-- {"label":"Art. 29","id":"LBG12005906","since":"1996-01-26","amended_by":"LGBl. Nr. 3/1996"} -->
 
-C. WEG DER LANDESGESETZGEBUNG
-Artikel 29
-Gesetzesvorschläge
-Gesetzesvorschläge gelangen an den Landtag als Anträge seiner Mitglieder oder Ausschüsse, als Vorlagen der Landesregierung oder als Volksbegehren.
+**C. WEG DER LANDESGESETZGEBUNG**
+**Artikel 29**
+**Gesetzesvorschläge**
+(1) Gesetzesvorschläge gelangen an den Landtag als Anträge seiner Mitglieder oder Ausschüsse, als Vorlagen der Landesregierung oder als Volksbegehren.
+(2) Jeder Gesetzesvorschlag, der technische Vorschriften enthält oder ändert, ist der Kommission der Europäischen Gemeinschaften zu übermitteln, es sei denn, es handelt sich lediglich um eine vollständige Übertragung einer internationalen oder europäischen Norm. In diesem Fall genügt die Mitteilung, um welche Norm es sich handelt.
+(3) Die Beschlußfassung eines Landesgesetzes im Sinne des Absatz 2 im Landtag darf erst nach Vorliegen der in den maßgeblichen europäischen Vorschriften vorgesehenen Voraussetzungen erfolgen. Die näheren Bestimmungen sind durch die jeweils in Betracht kommenden landesrechtlichen Vorschriften zu treffen.
 
 ## Art. 30
 <!-- {"label":"Art. 30","id":"LBG12002372","since":"1982-10-04"} -->
@@ -408,7 +424,7 @@ Landesausschüsse
 **Artikel 42a**
 **Hauptausschuß**
 (1) Dem Hauptausschuß obliegt die Mitwirkung an der Erlassung von Notverordnungen durch die Landesregierung (Artikel 50).
-(2) Der Hauptausschuß besteht aus dem Obmann, dem Obmann-Stellvertreter und der vom Landtag zu bestimmenden Zahl von weiteren Mitgliedern, die jedoch sieben nicht übersteigen darf. Alle Mitglieder des Hauptausschusses werden vom Landtag aus seiner Mitte nach dem Grundsatz der Verhältniswahl gewählt, wobei jedoch unter Bedachtnahme auf diesen Grundsatz dem Hauptausschuß mindestens ein Mitglied jeder im Landtag vertretenen Partei angehören muß.
+(2) Der Hauptausschuß besteht aus dem Obmann, dem Obmann-Stellvertreter und der vom Landtag zu bestimmenden Zahl von weiteren Mitgliedern, die jedoch sieben nicht übersteigen darf. Alle Mitglieder des Hauptausschusses werden vom Landtag aus seiner Mitte nach dem Grundsatz der Verhältniswahl gewählt, wobei jedoch unter Bedachtnahme auf diesen Grundsatz dem Hauptausschuß mindestens ein Mitglied jeder im Landtag vertretenen Partei angehören muß. Sollte eine Partei einen ihr zustehenden Wahlvorschlag nicht erstatten, hindert dies nicht die Aufnahme der Tätigkeit des Ausschusses, sofern mindestens zwei Drittel der Ausschußmitglieder gewählt worden sind.
 (3) Für den Obmann, den Obmann-Stellvertreter sowie jedes weitere Mitglied ist in gleicher Weise ein Ersatzmitglied zu bestellen. Der Hauptausschuß wählt aus seiner Mitte einen Ersten und Zweiten Schriftführer.
 (4) Die näheren Bestimmungen sind durch die Geschäftsordnung des Landtages zu treffen. Darin ist insbesondere vorzusorgen, daß der Hauptausschuß jederzeit einberufen werden und zusammentreten kann.
 
@@ -512,40 +528,40 @@ Der Landtag hat auf Beschluß oder auf Verlangen von mindestens einem Drittel se
 ## Art. 52
 <!-- {"label":"Art. 52","id":"LBG12005909","since":"1996-01-26","amended_by":"LGBl. Nr. 3/1996"} -->
 
-Artikel 52
-Unvereinbarkeiten
-(1) Ein Mitglied der Landesregierung darf nicht gleichzeitig Mitglied des Nationalrates, des Bundesrates, der Bundesregierung, eines Gemeindevorstandes (Stadtsenates) oder eines Vorstandes eines Gemeindeverbandes sein.
+**Artikel 52**
+**Unvereinbarkeiten**
+(1) Ein Mitglied der Landesregierung darf nicht gleichzeitig Mitglied des Europäischen Parlamentes, des Nationalrates, des Bundesrates, der Bundesregierung, eines Gemeindevorstandes (Stadtsenates) oder eines Vorstandes eines Gemeindeverbandes sein.
 (2) Ein Mitglied der Landesregierung hat sich aller Verpflichtungen zu enthalten, die seine politische Unabhängigkeit beeinträchtigen.
 (3) Für die Mitglieder der Landesregierung gelten weiters die in bundesgesetzlichen Vorschriften geregelten Unvereinbarkeiten.
 
 ## Art. 53
 <!-- {"label":"Art. 53","id":"LBG12005910","since":"1996-01-26","amended_by":"LGBl. Nr. 3/1996"} -->
 
-Artikel 53
-Wahl der Mitglieder der Landesregierung
+**Artikel 53**
+**Wahl der Mitglieder der Landesregierung**
 (1) Die Landesregierung wird vom Landtag für die Dauer der Gesetzgebungsperiode in der ersten Sitzung des Landtages gewählt. Die Mitglieder der Landesregierung bleiben jedoch auch nach Ablauf der Gesetzgebungsperiode oder nach Auflösung des Landtages im Amt bis die neue Landesregierung gewählt ist.
 (2) Der Landeshauptmann, der Landeshauptmann-Stellvertreter und die übrigen Mitglieder der Landesregierung werden vom Landtag mit einfacher Stimmenmehrheit auf Grund eines gemeinsamen Wahlvorschlages jener Parteien gewählt, denen nach den Grundsätzen der Verhältniswahl ein Mandat in der Landesregierung zukommt; der Wahlvorschlag muß jeweils von mehr als der Hälfte der Landtagsabgeordneten dieser Parteien unterfertigt sein.
 (3) Wird ein gemeinsamer Wahlvorschlag nicht eingebracht oder erhält er nicht die erforderliche Stimmenanzahl, so sind der Landeshauptmann, der Landeshauptmann-Stellvertreter und die übrigen Mitglieder der Landesregierung nach den Bestimmungen der Absätze 4 bis 8 zu wählen.
-(4) Der Landeshauptmann wird vom Landtag auf Grund eines Wahlvorschlages der mandatstärksten, bei gleicher Mandatsstärke von der nach dem Ergebnis der letzten Landtagswahl an Stimmen stärksten partei mit mindestens der Hälfte der abgegebenen Stimmen gewählt. Erhält dieser Wahlvorschlag nicht die erforderliche Stimmenanzahl, dann wird der Landeshauptmann in einem gesonderten Wahlgang ohne Bindung an diesen Wahlvorschlag mit einfacher Stimmenmehrheit gewählt.
+(4) Der Landeshauptmann wird vom Landtag mit einfacher Stimmenmehrheit gewählt. Wahlvorschlagsberechtigt sind dabei - bis zur Erzielung der erforderlichen Stimmenanzahl - diejenigen Parteien, denen nach dem Grundsatz der Verhältniswahl (Methode nach d`Hondt) ein Mandat in der Landesregierung zukommt, in der Reihenfolge absteigender Mandatsstärke; bei gleicher Mandatsstärke ist die Stimmenanzahl nach dem Ergebnis der letzten Landtagswahl maßgeblich. Dieses Verfahren ist im Falle der Nichterzielung der erforderlichen Stimmenanzahl einmal zu wiederholen. Erhält auch keiner dieser Wahlvorschläge die erforderliche Stimmenanzahl, dann wird der Landeshauptmann in einem weiteren Wahlgang aufgrund eines Wahlvorschlages der mandatsstärksten, bei gleicher Mandatsstärke von der nach dem Ergebnis der letzten Landtagswahl an Stimmen stärksten Partei mit einfacher Stimmenmehrheit gewählt.
 (5) Der Landeshauptmann-Stellvertreter wird auf Grund eines Wahlvorschlages der an Mandaten zweitstärksten, bei gleicher Mandatsstärke von der nach dem Ergebnis der letzten Landtagswahl an Stimmen zweitstärksten Partei gewählt. Der Landeshauptmann-Stellvertreter ist gewählt, wenn der Wahlvorschlag mindestens zwei Drittel der Anzahl an Stimmen, bezogen auf die Zahl der Landtagsabgeordneten jener Partei, die den Wahlvorschlag eingebracht hat, erhält. Erhält dieser Wahlvorschlag nicht die erforderliche Stimmenanzahl, dann wird der Landeshauptmann-Stellvertreter in einem gesonderten Wahlgang ohne Bindung an diesen Wahlvorschlag mit einfacher Stimmenmehrheit gewählt.
-(6) Erhält der Wahlvorschlag der mandatsstärksten, bei gleicher Mandatsstärke der nach dem Ergebnis der letzten Landtagswahl an Stimmen stärksten Partei nicht die erforderliche Stimmenanzahl und stellt diese Partei auch auf Grund eines gesonderten Wahlganges nicht den Landeshauptmann, dann steht dieser Partei das Vorschlagsrecht für die Wahl des Landeshauptmann-Stellvertreters zu. Der Absatz 5 zweiter und dritter Satz ist anzuwenden.
+(6) Die Erstattung eines Wahlvorschlages für den Landeshauptmann-Stellvertreter obliegt jedoch der an Mandaten stärksten, bei gleicher Mandatsstärke der nach dem Ergebnis der letzten Landtagswahl an Stimmen stärksten Partei, sofern sie nicht den Landeshauptmann stellt. Absatz 5 zweiter und dritter Satz ist anzuwenden.
 (7) Die übrigen Mitglieder der Landesregierung werden unter Einrechnung des Landeshauptmannes und des Landeshauptmann-Stellvertreters nach den Grundsätzen der Verhältniswahl wie folgt gewählt:
 - 1. Die Zahl der nach dem Verhältniswahlrecht den einzelnen Parteien zukommenden Mandate ist wie folgt zu berechnen:
 Die Zahlen der Mandate der einzelnen Parteien im Landtag sind, nach ihrer Größe geordnet, nebeneinander zu schreiben; unter jede dieser Zahlen ist die Hälfte zu schreiben, darunter das Drittel, das Viertel usw. Alle so angeschriebenen Zahlen sind nach ihrer Größe geordnet und beginnend mit der größten Zahl, mit Leitzahlen (1, 2, 3 usw.) bis zu jener Zahl zu numerieren, die der Anzahl der zu vergebenden Mandate entspricht. Die auf diese Weise mit der letzten Leitzahl bezeichnete Zahl ist die Wahlzahl. Jede Partei erhält soviele Mandate, wie die Wahlzahl in der Zahl ihrer Mandate im Landtag enthalten ist.
 - 2. Haben danach zwei oder mehrere Parteien den gleichen Anspruch auf ein oder mehrere Mandate, ist unter Zugrundelegung der Parteilandessummen sinngemäß wie unter Ziffer 1 vorzugehen. Ist auch hiedurch eine Zuteilung von Mandaten nicht möglich, entscheidet das Los.
 - 3. Die Wahl erfolgt auf Grund von Wahlvorschlägen jener Parteien, denen die betreffenden Mandate in der Landesregierung zukommen. Die auf den Wahlvorschlägen genannten Bewerber sind gewählt, wenn die Wahlvorschläge mindestens zwei Drittel der Anzahl an Stimmen, bezogen auf die Zahl der Landtagsabgeordneten jener Parteien, die die Wahlvorschläge eingebracht haben, erhalten. Erhalten diese Wahlvorschläge nicht die erforderliche Stimmenanzahl, dann werden die betreffenden Mitglieder der Landesregierung in einem gesonderten Wahlgang ohne Bindung an diese Wahlvorschläge mit einfacher Stimmenmehrheit gewählt.
-(8) Erstattet eine Partei, der gemäß Absatz 7 Mandate in der Landesregierung zukommen, keinen oder nur
-einen ungültigen Wahlvorschlag, dann werden die betreffenden Mitglieder der Landesregierung mit einfacher Stimmenmehrheit gewählt.
-(9) Die Wahlvorschläge für die Mitglieder der Landesregierung sind gültig, wenn sie von mehr als der Hälfte der Landtagsabgeordneten jener Parteien unterfertigt sind, die die Wahlvorschläge eingebracht haben.
+(8) Erstattet eine Partei, der gemäß den Bestimmungen dieses Artikels Mandate in der Landesregierung zukommen, keinen oder nur einen ungültigen Wahlvorschlag, dann werden die betreffenden Mitglieder der Landesregierung auf Vorschlag der übrigen anspruchsberechtigten Parteien in der Reihenfolge absteigender Mandatsstärke (bei gleicher Mandatsstärke in der Reihenfolge absteigender Stimmenanzahl nach dem Ergebnis der letzten Landtagswahl) mit einfacher Stimmenmehrheit gewählt.
+(9) Gehört ein nach den Bestimmungen dieses Artikels gewähltes Mitglied der Landesregierung nicht derjenigen Partei an, aufgrund deren Wahlvorschlag es gewählt wurde, so wird sein Mandat dieser Partei zugerechnet.
+(10) Die Wahlvorschläge für die Mitglieder der Landesregierung sind gültig, wenn sie von mehr als der Hälfte der Landtagsabgeordneten jener Parteien unterfertigt sind, die die Wahlvorschläge eingebracht haben.
 
 ## Art. 54
 <!-- {"label":"Art. 54","id":"LBG12005911","since":"1996-01-26","amended_by":"LGBl. Nr. 3/1996"} -->
 
-Artikel 54
-Angelobung
-(1) Der Landeshauptmann leistet bei Antritt seines Amtes vor dem Landtag das Gelöbnis: "Ich gelobe, daß ich die Verfassung und alle Gesetze des Landes getreu beachten und meine Pflichten nach bestem Wissen und Gewissen erfüllen werde."
+**Artikel 54**
+**Angelobung**
+(1) Der Landeshauptmann leistet bei Antritt seines Amtes vor dem Landtag das Gelöbnis: “Ich gelobe, daß ich die Verfassung und alle Gesetze des Landes getreu beachten und meine Pflichten nach bestem Wissen und Gewissen erfüllen werde.”
 (2) Die übrigen Mitglieder der Landesregierung leisten dieses Gelöbnis vor dem Landtag in die Hand des Landeshauptmannes.
-(3) Die Mitglieder der Landesregierung werden überdies nach den Bestimmungen des Bundes-Verfassungsgesetzes 1920 in der Fassung von 1929 auf die Bundesverfassung angelobt.
+(3) Die Mitglieder der Landesregierung werden überdies nach den Bestimmungen des B-VG auf die Bundesverfassung angelobt.
 
 ## Art. 55
 <!-- {"label":"Art. 55","id":"LBG12002391","since":"1982-10-04"} -->
@@ -560,21 +576,21 @@ Angelobung
 ## Art. 56
 <!-- {"label":"Art. 56","id":"LBG12005912","since":"1996-01-26","amended_by":"LGBl. Nr. 3/1996"} -->
 
-Artikel 56
-Politische Verantwortlichkeit der Landesregierung gegenüber dem Landtag; Amtsverzicht
+**Artikel 56**
+**Politische Verantwortlichkeit der Landesregierung gegenüber dem Landtag; Amtsverzicht**
 (1) Die Landesregierung ist dem Landtag hinsichtlich des selbständigen Wirkungsbereiches des Landes verantwortlich.
 (2) Die Mitglieder der Landesregierung können auf Grund eines Mißtrauensantrages durch Beschluß abberufen werden.
-(3) Ein Mißtrauensantrag gegen den Landeshauptmann kann gültig nur von mehr als der Hälfte der Mitglieder des Landtages gestellt werden. Ein Mißtrauensantrag gegen die übrigen Mitglieder der Landesregierung kann gültig nur von mehr als der Hälfte der Landtagsabgeordneten jener Parteien gestellt werden, über deren Wahlvorschlag sie gewählt wurden.
-(4) Ein Beschluß, mit dem der Landeshauptmann abberufen wird, kann nur bei Anwesenheit von mindestens der Hälfte der Mitglieder des Landtages und mit einer Stimme mehr als der einfachen Mehrheit der abgegebenen Stimmen gefaßt werden. Ein Beschluß, mit dem die übrigen Mitglieder der Landesregierung abberufen werden, kann nur mit einer Mehrheit von mindestens zwei Dritteln der Anzahl der Stimmen, bezogen auf die Zahl der Landtagsabgeordneten jener Parteien, über deren Wahlvorschlag sie gewählt wurden, gefaßt werden.
-(5) Wurde ein Mitglied der Landesregierung auf Grund der Bestimmungen des Artikels 53 Absatz 8 gewählt, kann ein Beschluß, mit dem dieses Mitglied abberufen wird, gültig nur bei Anwesenheit von mindestens der Hälfte der Mitglieder des Landtages und mit einer Stimme mehr als der einfachen Mehrheit der abgegebenen Stimmen gefaßt werden.
+(3) Ein Mißtrauensantrag gegen den Landeshauptmann kann gültig nur von mindestens der Hälfte der Mitglieder des Landtages gestellt werden. Ein Mißtrauensantrag gegen die übrigen Mitglieder der Landesregierung kann gültig nur von mehr als der Hälfte der Landtagsabgeordneten jener Parteien gestellt werden, über deren Wahlvorschlag sie gewählt wurden.
+(4) Ein Beschluß, mit dem der Landeshauptmann abberufen wird, kann nur bei Anwesenheit von mindestens der Hälfte der Mitglieder des Landtages und mit einfacher Mehrheit der abgegebenen Stimmen gefaßt werden. Ein Beschluß, mit dem die übrigen Mitglieder der Landesregierung abberufen werden, kann nur mit einer Mehrheit von mindestens zwei Dritteln der Anzahl der Stimmen, bezogen auf die Zahl der Landtagsabgeordneten jener Parteien, über deren Wahlvorschlag sie gewählt wurden, gefaßt werden.
+(5) Wurde der Landeshauptmann-Stellvertreter auf Grund des Artikels 53 Absatz 5 letzter Satz oder ein weiteres Mitglied der Landesregierung auf Grund des Artikels 53 Absatz 7 Z 3 letzter Satz oder des Artikels 53 Absatz 8 gewählt, kann ein Beschluß, mit dem dieses Mitglied abberufen wird, gültig nur bei Anwesenheit von mindestens der Hälfte der Mitglieder des Landtages und mit einfacher Mehrheit der abgegebenen Stimmen gefaßt werden.
 (6) Ein Mitglied der Landesregierung kann sein Amt vorzeitig zurücklegen. Die Erklärung über die Zurücklegung ist schriftlich abzugeben. Sie wird mit der Übergabe an den Landeshauptmann wirksam. Die Erklärung des Landeshauptmannes über die Zurücklegung seines Amtes wird mit der Übergabe an den Präsidenten des Landtages wirksam.
 
 ## Art. 57
 <!-- {"label":"Art. 57","id":"LBG12005913","since":"1996-01-26","amended_by":"LGBl. Nr. 3/1996"} -->
 
-Artikel 57
-Rechtliche Verantwortlichkeit der Mitglieder der Landesregierung
-(1) Die Mitglieder der Landesregierung sind dem Landtag hinsichtlich des selbständigen Wirkungsbereiches gemäß Artikel 142 und 143 des Bundes-Verfassungsgesetzes 1920 in der Fassung von 1929 verantwortlich.
+**Artikel 57**
+**Rechtliche Verantwortlichkeit der Mitglieder der Landesregierung**
+(1) Die Mitglieder der Landesregierung sind dem Landtag hinsichtlich des selbständigen Wirkungsbereiches des Landes gemäß Artikel 142 und 143 B-VG verantwortlich.
 (2) Zu einem Beschluß, mit dem Anklage wegen Gesetzesverletzung erhoben wird, bedarf es der Anwesenheit von mehr als der Hälfte der Mitglieder des Landtages.
 (3) Der Geltendmachung dieser Verantwortung steht die Immunität nicht im Wege.
 
@@ -673,7 +689,7 @@ Der Landeshauptmann wird durch den Landeshauptmann-Stellvertreter vertreten.
 **Artikel 68**
 **Bürgerinitiative und Bürgerbegutachtung**
 (1) Jeder Landesbürger hat das Recht, in allen Angelegenheiten, die von Organen des Landes wahrzunehmen sind, die Vornahme einer bestimmten, den Aufgabenbereich einer Gemeinde übersteigenden Maßnahme durch die Landesregierung zu beantragen.
-(2) Eine Initiative muß von der Landesregierung einer Beratung und Beschlußfassung unterzogen werden, wenn sie von mindestens 25 von Hundert zum Landtag wahlberechtigten Bürgern, die in einer Gemeinde, für die die Initiative von unmittelbarer Bedeutung ist, ihren ordentlichen Wohnsitz haben, unterstützt wird. Der Beschluß der Landesregierung ist kundzumachen.
+(2) Eine Initiative muß von der Landesregierung einer Beratung und Beschlußfassung unterzogen werden, wenn sie von mindestens 25 von Hundert zum Landtag wahlberechtigten Bürgern, die in einer Gemeinde, für die die Initiative von unmittelbarer Bedeutung ist, ihren Wohnsitz haben, unterstützt wird. Der Beschluß der Landesregierung ist kundzumachen.
 (3) In dem die Organisation der Gemeindeverwaltung regelnden Gesetz (Artikel 88) ist vorzusehen, daß das Recht der Bürgerinitiative auch insofern gewährleistet ist, als es Maßnahmen betrifft, die den Aufgabenbereich einer Gemeinde berühren.
 (4) Gesetzesvorschläge der Landesregierung von grundsätzlicher Bedeutung sollen der Öffentlichkeit in geeigneter Weise bekanntgegeben werden. Jeder Landesbürger hat das Recht, innerhalb von sechs Wochen nach Bekanntgabe eine Stellungnahme zu dem Gesetzesvorschlag abzugeben.
 (5) Verwaltungsrechtliche Vorschriften werden nicht berührt.
@@ -738,9 +754,10 @@ Landeskontrollausschuß
 - 1. Ist der Landeshauptmann auf Vorschlag der stärksten im Landtag vertretenen Partei gewählt bzw. gehört er dieser an, so wird der Obmann des Kontrollausschusses auf Vorschlag der zweitstärksten Partei, der Obmann-Stellvertreter auf Vorschlag der stärksten Partei gewählt. Gehört der Landeshauptmann nicht der stärksten im Landtag vertretenen Partei an bzw. ist er nicht auf Vorschlag dieser Partei gewählt, so ist der Obmann auf Vorschlag dieser Partei und der Obmann-Stellvertreter auf Vorschlag der zweitstärksten Partei zu wählen.
 - 2. Für die Wahl des Obmannes und des Obmann-Stellvertreters und der sieben weiteren Mitglieder gelten im übrigen die Bestimmungen des Artikels 53 sinngemäß.
 - 3. Für den Obmann, den Obmann-Stellvertreter sowie jedes weitere Mitglied ist in gleicher Weise ein Ersatzmitglied zu bestellen. Der Kontrollausschuß wählt aus seiner Mitte einen Ersten und Zweiten Schriftführer.
-(2) Die Stellung eines Mitgliedes der Landesregierung ist mit der Stellung eines Mitgliedes oder eines Ersatzmitgliedes des Kontrollausschusses unvereinbar.
-(3) Der Kontrollausschuß ist nur dem Landtag verantwortlich. Seine Mitglieder sind zur Verschwiegenheit verpflichtet, insoferne sie davon nicht vom Ausschuß selbst entbunden sind.
-(4) Die Mitglieder des Kontrollausschusses behalten ihre Funktion, bis ein neugewählter Landtag den Kontrollausschuß gewählt hat. Der Kontrollausschuß ist in der ersten Sitzung des Landtages zu wählen.
+(2) Erstattet eine Partei, der gemäß Absatz 1 Mitglieder im Landeskontrollausschuß zukommen, keinen oder nur einen ungültigen Wahlvorschlag, dann werden die betreffenden Mitglieder des Landeskontrollausschusses auf Vorschlag der übrigen anspruchsberechtigten Parteien in der Reihenfolge absteigender Mandatsstärke (bei gleicher Mandatsstärke in der Reihenfolge absteigender Stimmenanzahl nach dem Ergebnis der letzten Landtagswahl) mit einfacher Stimmenmehrheit gewählt. Dabei werden die so gewählten Mitglieder denjenigen Parteien zugerechnet, denen nach dem Grundsatz der Verhältniswahl das Wahlvorschlagsrecht zugekommen wäre.
+(3) Die Stellung eines Mitgliedes der Landesregierung ist mit der Stellung eines Mitgliedes oder eines Ersatzmitgliedes des Kontrollausschusses unvereinbar.
+(4) Der Kontrollausschuß ist nur dem Landtag verantwortlich. Seine Mitglieder sind zur Verschwiegenheit verpflichtet, insoferne sie davon nicht vom Ausschuß selbst entbunden sind.
+(5) Die Mitglieder des Kontrollausschusses behalten ihre Funktion, bis ein neugewählter Landtag den Kontrollausschuß gewählt hat. Der Kontrollausschuß ist in der ersten Sitzung des Landtages zu wählen.
 
 ## Art. 76
 <!-- {"label":"Art. 76","id":"LBG40010636","since":"1996-01-26","amended_by":"LGBl. Nr. 3/1996"} -->
@@ -817,6 +834,19 @@ Gegenstand der Staatsverträge und Vereinbarungen
 Artikel 84
 Anwendung völkerrechtlichen Vertragsrechtes
 Auf Vereinbarungen im Sinne des Artikel 82 Absatz 2 sind die Grundsätze des völkerrechtlichen Vertragsrechtes anzuwenden; dies gilt auch für Vereinbarungen im Sinne des Artikels 82 Absatz 3, soweit nicht durch übereinstimmende Verfassungsgesetze der beteiligten Länder anderes bestimmt wird.
+
+## Art. 84a
+<!-- {"label":"Art. 84a","id":"LBG40002505","since":"1996-01-26","amended_by":"LGBl. Nr. 3/1996"} -->
+
+**Artikel 84a**
+**Mitwirkung des Landtages in Angelegenheiten der europäischen Integration**
+(1) Die Landesregierung hat dem Landtag alle Vorhaben im Rahmen der europäischen Integration, die
+- 1. der Bund dem Land mitgeteilt hat und die Gesetzgebung des Landes betreffen oder
+- 2. sonst von wesentlichem Interesse für das Land sind,
+umgehend zur Kenntnis zu bringen. Die Landesregierung hat dem Landtag dabei die Frist, die der Bund dem Land für die Abgabe einer Stellungnahme eingeräumt hat, mitzuteilen.
+(2) Der Landtag kann seinen Standpunkt zu einem Vorhaben im Rahmen der europäischen Integration, das ihm nach Absatz 1 zur Kenntnis gebracht wurde, in einer Entschließung (Artikel 46 Absatz 1) äußern.
+(3) Die Landesregierung ist an den Inhalt von gemäß Absatz 2 vom Landtag fristgerecht mitgeteilten Entschließungen gebunden, wenn und soweit es sich um eine Angelegenheit handelt, die ganz oder in einzelnen Bestimmungen in die Gesetzgebungskompetenz des Landes fällt. Die Landesregierung darf davon nur aus zwingenden landes- oder integrationspolitischen Gründen abweichen. Diese Gründe sind dem Landtag unverzüglich mitzuteilen.
+(4) Der Landtag kann sich bei der Erfüllung der ihm nach diesem Artikel zukommenden Aufgaben des Ausschusses für europäische Integration und grenzüberschreitende Zusammenarbeit (Artikel 42b) bedienen.
 
 ## Art. 85
 <!-- {"label":"Art. 85","id":"LBG40002504","since":"1982-10-04"} -->
