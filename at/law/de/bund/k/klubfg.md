@@ -57,6 +57,11 @@ von 90 vH des Beitrages nach den §§ 2 bis 3.
 
 § 5. Die Beiträge und Zuwendungen nach den §§ 2 bis 4a sind den Klubs vierteljährlich jeweils im vorhinein anzuweisen.
 
+## § 5b
+<!-- {"label":"§ 5b","id":"NOR12016411","since":"1997-11-29"} -->
+
+§ 5b. Der Titel und § 5a in der Fassung des Bundesgesetzes BGBl. I Nr. 130/1997 treten mit 1. Jänner 1998 in Kraft.
+
 ## § 6
 <!-- {"label":"§ 6","id":"NOR12011370","since":"1985-05-01"} -->
 
