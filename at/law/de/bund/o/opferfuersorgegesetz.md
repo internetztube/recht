@@ -113,11 +113,11 @@ Als Hinterbliebene nach Opfern gelten ferner die in lit. a und b angeführten Pe
 - 6. Die Zeit, die ein Beamter oder Vertragsbediensteter des öffentlichen Dienstes in den Jahren 1938 bis 1945 wegen seiner politischen Gesinnung oder wegen tatsächlicher oder angeblicher Betätigung gegen die nationalsozialistische Gewaltherrschaft oder in den Jahren 1933 bis 1938 wegen seiner politischen Gesinnung oder wegen Betätigung für eine aufgelöste Partei, ausgenommen die NSDAP und den Heimatschutz (Richtung Kammerhofer) in gerichtlicher oder polizeilicher Haft zugebracht hat, ist, wenn die Zeit nach den geltenden Vorschriften für die Vorrückung in höhere Bezüge und für die Bemessung des Ruhegenusses anrechenbar ist, und wenn die Haft nicht auf Handlungen zurückgeht, die den Betroffenen der Begünstigung unwürdig erscheinen lassen, in doppeltem Ausmaß anzurechnen. Für die Bemessung des Ruhegenusses erfolgt diese doppelte Anrechnung nicht, wenn nach besonderen Bestimmungen wegen einer durch die Haft verursachten Dienstunfähigkeit oder wegen des durch die Haft verursachten Todes eine höhere Anrechnung stattfindet.
 
 ## § 7
-<!-- {"label":"§ 7","id":"NOR12092772","since":"1979-03-01","amended_by":"BGBl. Nr. 62/1979"} -->
+<!-- {"label":"§ 7","id":"NOR12111031","since":"1996-01-01","amended_by":"BGBl. Nr. 830/1995"} -->
 
 **Begünstigungen bei der Vergabe von Geschäftsstellen der Klassenlotterie, Lottokollekturen und Tabakverschleißgeschäften**
 § 7. (1) Von den jeweils zu vergebenden Geschäftsstellen der Klassenlotterie und Lottokollekturen ist ein Viertel an Bewerber mit einer Amtsbescheinigung zu vergeben, soweit zu berücksichtigende Anbote von geeigneten Bewerbern aus diesem Personenkreis vorliegen.
-(2) Inhaber einer Amtsbescheinigung oder eines Opferausweises und Empfänger einer Witwenrente oder Witwenbeihilfe nach diesem Bundesgesetz sind nach § 25 des Tabakmonopolgesetzes 1968, BGBl. Nr. 38, bei der Vergabe von Tabakverschleißgeschäften bevorzugt zu berücksichtigen.
+(2) Inhaber einer Amtsbescheinigung oder eines Opferausweises sowie Empfänger einer Witwen(Witwer)rente oder Witwen(Witwer)beihilfe nach diesem Bundesgesetz sind gemäß § 29 des Tabakmonopolgesetzes 1996, BGBl. Nr. 830/1995, bei der Vergabe von Tabaktrafiken bevorzugt zu berücksichtigen.
 
 ## § 8
 <!-- {"label":"§ 8","id":"NOR12092773","since":"1981-01-01","amended_by":"BGBl. Nr. 582/1980"} -->
