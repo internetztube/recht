@@ -3338,7 +3338,7 @@ Fixgehälter
 - 1. Funktionszulage nach § 30 Abs. 4, § 74 Abs. 4 oder § 91 Abs. 4,
 - 2. Fixgehalt nach den §§ 31 oder 87,
 - 3. Verwendungszulage nach § 34 Abs. 4 und 5, § 92 Abs. 4 und 5, § 121 Abs. 1 Z 3 oder nach § 30a Abs. 1 Z 3 in der bis zum Ablauf des 31. Dezember 1994 geltenden Fassung,
-- 4. Dienstzulage nach den §§ 49a oder 156d und für Beamte der Post- und Fernmeldehoheitsverwaltung die Dienstzulage nach § 105 Abs. 4 (für die Zeit ab dem 1. Juli 1997: nach § 105 Abs. 3) oder nach § 82c Abs. 4 in der bis zum Ablauf des 31. Dezember 1994 geltenden Fassung,
+- 4. Dienstzulage nach den §§ 49a oder 160 und für Beamte der Post- und Fernmeldehoheitsverwaltung die Dienstzulage nach § 105 Abs. 4 (für die Zeit vom 1. Juli 1997 bis zum 31. August 1999: nach § 105 Abs. 3; für die Zeit ab dem 1. September 1999: nach § 117c Abs. 2) oder nach § 82c Abs. 4 in der bis zum Ablauf des 31. Dezember 1994 geltenden Fassung,
 - 5. Dienstzulage nach § 169 des Richterdienstgesetzes.
 (2) Für die Zeit vom 1. Juni 1996 bis zum Ablauf des 31. Dezember 1996 sind bei den im Abs. 1 angeführten Personen der Bemessung von Pensionsansprüchen nach dem Pensionsgesetz 1965 die im Verhältnis 85,5 : 100 erhöhten Mehrleistungsanteile der im Abs. 1 angeführten Bezüge nach den jeweils geltenden Rechtsvorschriften zugrunde zu legen.
 (3) Für die Zeit ab dem 1. Jänner 1997 sind bei den im Abs. 1 angeführten Personen der Bemessung von Pensionsansprüchen nach dem Pensionsgesetz 1965 zugrunde zu legen:
@@ -4791,11 +4791,13 @@ angehört, so ist auf sie § 154 (allenfalls in Verbindung mit § 155) auch dann
 ## § 157
 <!-- {"label":"§ 157","id":"NOR12116469","since":"1999-09-01"} -->
 
-ABSCHNITT XII
-SCHLUSSBESTIMMUNGEN
-Teuerungszulagen
-§ 157. (1) Sofern es zur Anpassung der Monatsbezüge an geänderte Lebenshaltungskosten notwendig ist, können durch Verordnung der Bundesregierung im Einvernehmen mit dem Hauptausschuß des Nationalrates Teuerungszulagen gewährt werden. Diese Teuerungszulagen sind in Hundertsätzen festzusetzen. Sie können für die einzelnen Teile des Monatsbezuges (§ 3 Abs. 2) auch verschieden hoch festgesetzt werden.
-(2) Die Teuerungszulagen teilen das rechtliche Schicksal des Teiles des Monatsbezuges, zu dem sie gewährt werden.
+Unterabschnitt H
+Staatsanwälte der Gehaltsgruppen I bis III
+Überleitung in die Gehaltsgruppen St 1 bis St 3
+§ 157. (1) Ein Staatsanwalt des Dienststandes, der einer der Gehaltsgruppen I bis III angehört, kann durch eine schriftliche Erklärung nach Maßgabe der in § 42 Abs. 2 festgelegten Zuordnung seiner Planstelle seine Überleitung in die Gehaltsgruppen St 1 bis St 3 bewirken. Eine solche Erklärung ist rechtsunwirksam, wenn ihr der Staatsanwalt eine Bedingung beifügt.
+(2) Wird die Erklärung bis zum Ablauf des Jahres 1999 abgegeben, wird die Überleitung mit 1. Jänner 1999 oder mit dem in der Erklärung angegebenen Monatsersten des Jahres 1999 wirksam. Wird die Erklärung erst nach dem Jahr 1999 abgegeben, wird die Überleitung mit dem auf die Abgabe der Erklärung folgenden Monatsersten wirksam.
+(3) Wird ein Staatsanwalt der Gehaltsgruppen I bis III gemäß Abs. 1 in eine der Gehaltsgruppen St 1 bis St 3 übergeleitet, so bestimmen sich seine Gehaltsstufe und sein nächster Vorrückungstermin nach der Zeit, die für seine Vorrückung nach § 42 Abs. 3 maßgebend gewesen wäre. Eine (allfällige) Dienstzulage steht dem übergeleiteten Staatsanwalt nur nach Maßgabe des § 44 und eine (allfällige) Ergänzungszulage nur nach Maßgabe des § 43 zu. Die Aufwandsentschädigung des übergeleiteten Staatsanwaltes bestimmt sich nach § 45.
+(4) Eine Ernennung auf eine Planstelle der Gehaltsgruppen I bis III mit einem nach dem 31. Jänner 1999 gelegenen Wirksamkeitstermin ist nur mehr für jene Personen zulässig, die am 31. Jänner 1999 auf eine Planstelle dieser Gehaltsgruppen ernannt sind.
 
 ## § 158
 <!-- {"label":"§ 158","id":"NOR12117439","since":"1999-09-01","amended_by":"BGBl. I Nr. 127/1999"} -->
@@ -5098,8 +5100,22 @@ Mit Ablauf des 31. Juli 1999 tritt § 142 Abs. 2 und 3 in der bis zu diesem Zeit
 ## § 162
 <!-- {"label":"§ 162","id":"NOR12117445","since":"1999-09-01"} -->
 
-Vollziehung
-§ 162. Mit der Vollziehung dieses Bundesgesetzes ist die Bundesregierung, in Angelegenheiten jedoch, die nur den Wirkungsbereich eines Bundesministers betreffen, dieser Bundesminister betraut.
+Aufwandsentschädigung der Staatsanwälte der
+Gehaltsgruppen I bis III
+§ 162. Den Staatsanwälten der Gehaltsgruppen I bis III gebührt eine Aufwandsentschädigung; sie beträgt in Hundertsätzen des Gehaltes eines Staatsanwaltes der Gehaltsstufe 1 der Gehaltsgruppe I:
+Hundert-
+satz
+1. Staatsanwälte der Gehaltsstufen 1 bis 3 .............. 1,37
+2. Staatsanwälte der Gehaltsstufen 4 bis 6 .............. 1,64
+3. alle übrigen Staatsanwälte der Gehaltsgruppen ........ 2,50.
+I bis III
+
+## § 163
+<!-- {"label":"§ 163","id":"NOR12117446","since":"1999-09-01"} -->
+
+Ernennung eines Richters der Gehaltsgruppen I bis III zum
+Staatsanwalt
+§ 163. Wird ein Richter der Gehaltsgruppen I bis III zum Staatsanwalt ernannt, so ändern sich seine Gehaltsstufe und sein Vorrückungstermin nicht, sofern sich nicht aus § 42 Abs. 1 letzter Satz oder § 158 Abs. 5 oder 6 anderes ergibt.
 
 ## § 164
 <!-- {"label":"§ 164","id":"NOR12116470","since":"1999-09-01","amended_by":"BGBl. I Nr. 161/1999"} -->
