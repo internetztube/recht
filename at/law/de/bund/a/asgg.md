@@ -588,12 +588,12 @@ Verfahrensvereinfachungen
 § 60. In Rechtsstreitigkeiten über den Fortbestand des Arbeitsverhältnisses, in denen auch andere Ansprüche Streitgegenstand sind, kann ein Teilurteil (§ 391 ZPO) über den Fortbestand des Arbeitsverhältnisses nur auf Antrag gefällt werden.
 
 ## § 61
-<!-- {"label":"§ 61","id":"NOR12013250","since":"1990-07-14","amended_by":"BGBl. Nr. 408/1990"} -->
+<!-- {"label":"§ 61","id":"NOR12013465","since":"1992-03-01","amended_by":"BGBl. Nr. 210/1991"} -->
 
 Wirkungen von Entscheidungen
 § 61. (1) Die rechtzeitige Erhebung der Berufung gegen das erste Urteil des Gerichts erster Instanz hemmt nur den Eintritt der Rechtskraft, nicht jedoch den Eintritt der Verbindlichkeit der Feststellung, den der Rechtsgestaltungswirkung oder den der Vollstreckbarkeit in Rechtsstreitigkeiten.
 - 1. über den Fortbestand des Arbeitsverhältnisses und daraus abgeleitete Ansprüche auf das rückständige laufende Arbeitsentgelt;
-- 2. über Ansprüche auf das bei Beendigung des Arbeitsverhältnisses rückständige laufende Arbeitsentgelt;
+- 2. (Anm.: aufgehoben durch VfGH, BGBl. Nr. 210/1991)
 - 3. über die Herausgabe der dem Arbeitnehmer bei Auflösung des Arbeitsverhältnisses auszufolgenden Arbeitspapiere und herauszugebenden Gegenstände;
 - 4. über die Zurückstellung der dem Arbeitnehmer vom Arbeitgeber zur Ausübung der Arbeit zur Verfügung gestellten Gegenstände;
 - 5. nach § 50 Abs. 2.
