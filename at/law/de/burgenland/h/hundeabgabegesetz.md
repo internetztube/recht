@@ -103,13 +103,3 @@ Der Hundeabgabe unterliegen unbeschadet der Vorschriften des § 1 Abs. 2 nicht:
 **Strafen**
 (1) Handlungen oder Unterlassungen, durch die die Hundeabgabe verkürzt oder der Verkürzung ausgesetzt wird, insbesondere, wenn die im § 6 vorgeschriebene Meldung unterlassen wird, werden als Verwaltungsübertretungen bis zum Zehnfachen des Betrages bestraft, um den die Abgabe verkürzt oder der Verkürzung ausgesetzt wurde, mindestens aber mit dem Zweifachen dieses Betrages. Läßt sich das Ausmaß der Abgabenverkürzung oder Gefährdung nicht feststellen, so ist der Bemessung der Strafe der volle Abgabensatz zu Grunde zu legen. Im Falle der Uneinbringlichkeit tritt an Stelle der Geldstrafe Arrest bis zu 3 Monaten.
 (2) Sonstige Übertretungen der Vorschriften dieses Gesetzes oder der hiezu erlassenen Durchführungsbestimmungen werden als Verwaltungsübertretungen mit Geld bis zu 2.000 S, im Falle der Uneinbringlichkeit mit Arrest bis zu 2 Wochen bestraft.
-
-## § 13
-<!-- {"label":"§ 13","id":"LBG40010236","since":"1950-06-21"} -->
-
-**§ 13**
-**Schluß- und Übergangsbestimmungen**
-(1) Die Landesregierung ist ermächtigt, Durchführungsvorschriften zu erlassen. Soweit solche nicht erlassen werden, ist der Gemeinderat berechtigt, zur Anpassung an die örtlichen Verhältnisse, Durchführungsbestimmungen zu beschließen, die der Zustimmung der Landesregierung bedürfen.
-(2) Dieses Gesetz tritt mit 1. Jänner 1950 in Wirksamkeit.
-(3) Mit 31. Dezember 1949 treten alle die Hundeabgabe (Hundesteuer) im Lande Burgenland regelnden früheren Bestimmungen außer Kraft.
-(4) Solange nicht ein Gemeinderatsbeschluß über die Höhe der Abgabe im Sinne der §§ 1 und 2 rechtswirksam geworden ist, ist die Hundeabgabe nach den in diesem Gesetz festgesetzten Mindestsätzen einzuheben.
