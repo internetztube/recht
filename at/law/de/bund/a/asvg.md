@@ -57,7 +57,7 @@ language_status: "official"
 (5) Die Selbstversicherung endet, außer mit dem Wegfall der Voraussetzungen, mit dem Ende des Kalendermonates, in dem der (die) Versicherte seinen (ihren) Austritt erklärt hat.
 
 ## § 18
-<!-- {"label":"§ 18","id":"NOR12093455","since":"1992-01-01"} -->
+<!-- {"label":"§ 18","id":"NOR40060005","since":"2005-01-01","amended_by":"BGBl. I Nr. 142/2004"} -->
 
 **Selbstversicherung in der Pensionsversicherung für Zeiten der Kindererziehung (-pflege)**
 § 18. (1) Die im Abs. 2 genannten Personen, die sich der Pflege und Erziehung eines im gemeinsamen Haushalt lebenden Kindes widmen und deren Arbeitskraft aus diesem Grund überwiegend beansprucht wird, können sich, solange sie während dieses Zeitraumes ihren Wohnsitz im Inland haben, längstens jedoch bis zur Vollendung des 3. Lebensjahres des Kindes, in der Pensionsversicherung selbstversichern, soweit sie nicht zur Weiterversicherung in der Pensionsversicherung berechtigt sind. Der gemeinsame Haushalt besteht weiter, wenn sich das Kind nur zeitweilig wegen Heilbehandlung außerhalb der Hausgemeinschaft aufhält. Die Selbstversicherung ist für eine Zeit ausgeschlossen,
@@ -354,6 +354,22 @@ language_status: "official"
 - b) aus der Unfall- und Pensionsversicherung bei Zutreffen der übrigen Voraussetzungen die Hinterbliebenenrenten; in der Unfallversicherung ist hiebei anzunehmen, daß der Tod des Versehrten als Folge eines Arbeitsunfalles eingetreten sei, doch dürfen diese Hinterbliebenenrenten bei Lebzeiten des Versehrten zeitlich und der Höhe nach das Ausmaß der verwirkten Leistungen nicht übersteigen. Den Leistungsansprüchen der Hinterbliebenen nach dem Ableben des Versicherten (Versehrten) wird hiedurch nicht vorgegriffen.
 (3) Das Erfordernis eines rechtskräftigen Strafurteiles entfällt, wenn ein solches wegen des Todes, der Abwesenheit oder eines anderen in der betreffenden Person liegenden Grundes nicht gefällt werden kann.
 
+## § 89
+<!-- {"label":"§ 89","id":"NOR12093550","since":"1993-07-01","amended_by":"BGBl. Nr. 110/1993"} -->
+
+**Ruhen der Leistungsansprüche bei Haft und Auslandsaufenthalt**
+§ 89. (1) Die Leistungsansprüche ruhen
+- 1. in der Kranken-, Unfall- und Pensionsversicherung, solange der Anspruchsberechtigte oder sein Angehöriger (§ 123), für den die Leistung gewährt wird, eine Freiheitsstrafe verbüßt oder in den Fällen der §§ 21 Abs. 2, 22 und 23 des Strafgesetzbuches, BGBl. Nr. 60/1974, in einer der dort genannten Anstalten angehalten wird;
+- 2. in der Krankenversicherung überdies für die Dauer der Untersuchungshaft;
+- 3. in der Kranken-, Unfall- und Pensionsversicherung hinsichtlich der Geldleistungen, solange sich der Anspruchsberechtigte im Ausland aufhält;
+(2) Das Ruhen von Renten(Pensions)ansprüchen aus der Unfallversicherung und aus der Pensionsversicherung nach Abs. 1 tritt nicht ein, wenn die Freiheitsstrafe oder die Anhaltung nicht länger als einen Monat währt oder der Auslandsaufenthalt in einem Kalenderjahr nicht zwei Monate überschreitet.
+(3) Das Ruhen von Leistungsansprüchen tritt ferner im Falle des Abs. 1 Z. 3 nicht ein,
+- 1. wenn durch ein zwischenstaatliches Übereinkommen oder durch eine Verordnung, die der Zustimmung des Hauptausschusses des Nationalrates bedarf, zur Wahrung der Gegenseitigkeit anderes bestimmt wird;
+- 2. wenn der Versicherungsträger dem Anspruchsberechtigten die Zustimmung zum Auslandsaufenthalt erteilt.
+(4) Hat ein Versicherter, dessen Leistungsanspruch in der Krankenversicherung ruht, im Inland Angehörige (§ 123), so gebühren ihm die für diese Angehörigen vorgesehenen Leistungen.
+(5) Hat ein Versicherter, dessen Leistungsanspruch in der Unfallversicherung und in der Pensionsversicherung ruht, im Inland Angehörige, so gebührt diesen im Inland sich aufhaltenden Angehörigen, die im Falle des Todes des Versicherten – in der Unfallversicherung im Falle des Todes infolge des Arbeitsunfalles (der Berufskrankheit) – Anspruch auf Hinterbliebenenrente (Pension) haben, eine Rente (Pension) in der Höhe der halben ruhenden Rente (Pension) mit Ausnahme allfälliger Kinderzuschüsse. Zu dieser Rente (Pension) gebühren allfällige Kinderzuschüsse in der Höhe, wie sie zu der ruhenden Rente (Pension) gebühren. Der Anspruch steht in folgender Reihenfolge zu: Ehegatte, Kinder, Eltern, Geschwister.
+(6) Leistungen nach Abs. 4 und 5 gebühren Angehörigen nicht, deren Beteiligung an der strafbaren Handlung, die die Freiheitsstrafe oder die Anhaltung (Abs. 1 Z. 1) verursacht hat, durch rechtskräftiges Erkenntnis des Strafgerichtes oder durch rechtskräftigen Bescheid einer Verwaltungsbehörde festgestellt ist. § 88 Abs. 3 gilt entsprechend.
+
 ## § 90a
 <!-- {"label":"§ 90a","id":"NOR12093553","since":"1969-01-01","amended_by":"BGBl. Nr. 17/1969"} -->
 
@@ -374,6 +390,16 @@ language_status: "official"
 § 97. (1) Die Erhöhung einer Pension aus der Pensionsversicherung bzw. eine wiederzuerkannte oder neu festgestellte Versehrtenrente (§ 183) wird mit dem Zeitpunkt der Anmeldung des Anspruches bzw. der Einleitung des amtswegigen Verfahrens wirksam.
 (2) Die Erhöhung der Witwen(Witwer)rente aus der Unfallversicherung wegen Krankheit oder anderer Gebrechen ist auch für die Zeit der Minderung der Erwerbsfähigkeit vor der Anmeldung des Anspruches, längstens jedoch bis zu drei Monaten vor der Anmeldung zu gewähren. Das gleiche gilt in der Unfall- und in der Pensionsversicherung für die Erhöhung von Waisenrenten, für die Erhöhung von Renten infolge Zuerkennung von Kinderzuschüssen sowie für die Weitergewährung von Kinderzuschüssen oder Waisenrenten.
 (3) Die Herabsetzung einer Rente (Pension) wird, wenn der Herabsetzungsgrund in der Wiederherstellung oder Besserung des körperlichen oder geistigen Zustandes des Rentners (Pensionisten) oder seines Kindes (§ 252 Abs. 2 Z. 2) gelegen ist, mit dem Ablauf des Kalendermonates wirksam, der auf die Zustellung des Bescheides folgt, sonst mit dem Ende des Kalendermonates, in dem der Herabsetzungsgrund eingetreten ist.
+
+## § 98
+<!-- {"label":"§ 98","id":"NOR12093561","since":"1993-07-01","amended_by":"BGBl. Nr. 110/1993"} -->
+
+**Übertragung und Verpfändung von Leistungsansprüchen**
+§ 98. (1) Die Ansprüche auf Geldleistungen nach diesem Bundesgesetz können unbeschadet der Bestimmungen des Abs. 3 rechtswirksam nur in folgenden Fällen übertragen, oder verpfändet werden:
+- 1. zur Deckung von Vorschüssen, die dem Anspruchsberechtigten von Sozialversicherungsträgern, vom Dienstgeber oder von einem Träger der Sozialhilfe auf Rechnung der Versicherungsleistung nach deren Anfall, jedoch vor deren Flüssigmachung gewährt wurden;
+- 2. zur Deckung von gesetzlichen Unterhaltsansprüchen gegen den Anspruchsberechtigten mit der Maßgabe, daß § 291b EO sinngemäß anzuwenden ist.
+(2) Der Anspruchsberechtigte kann mit Zustimmung des Versicherungsträgers seine Ansprüche auf Geldleistungen auch in anderen als den im Abs. 1 angeführten Fällen ganz oder teilweise rechtswirksam übertragen; der Versicherungsträger darf die Zustimmung nur erteilen, wenn die Übertragung im Interesse des Anspruchsberechtigten oder seiner nahen Angehörigen gelegen ist.
+(3) Die nicht auf Geldleistungen gerichteten Ansprüche sowie die Anwartschaften nach diesem Bundesgesetz können weder übertragen noch verpfändet werden. Der Teilersatz der Bestattungskosten (§ 173 Z 2 lit. a) kann nur in den in Abs. 1 Z 1 angeführten Fällen übertragen oder verpfändet werden.
 
 ## § 98a
 <!-- {"label":"§ 98a","id":"NOR12093562","since":"1992-03-01","amended_by":"BGBl. Nr. 628/1991"} -->
@@ -398,16 +424,6 @@ language_status: "official"
 (2) Die Aufrechnung nach Abs. 1 Z. 1 und 2 ist nur bis zur Hälfte der zu erbringenden Geldleistung zulässig.
 (3) Ist im Zeitpunkt des Todes des Anspruchsberechtigten eine fällige Geldleistung noch nicht ausgezahlt, ist die Aufrechnung nach Abs. 1 Z. 1 und 2 ohne Begrenzung bis zur vollen Höhe der noch nicht ausgezahlten Geldleistung zulässig.
 
-## § 105a
-<!-- {"label":"§ 105a","id":"NOR12093570","since":"1979-01-01"} -->
-
-**Hilflosenzuschuß.**
-§ 105a. (1) Beziehern einer Rente aus der Pensionsversicherung mit Ausnahme der Knappschaftsrente, die derart hilflos sind, daß sie ständig der Wartung und Hilfe bedürfen, gebührt zu der Rente ein Hilflosenzuschuß. Unter den gleichen Voraussetzungen gebührt den Beziehern einer Vollrente aus der Unfallversicherung ein Hilflosenzuschuß, wenn die Hilflosigkeit durch den Arbeitsunfall oder die Berufskrankheit verursacht worden ist. Zu einer Waisenrente aus der Pensionsversicherung wird Hilflosenzuschuß frühestens ab dem Zeitpunkt gewährt, in dem die Waise das 14. Lebensjahr vollendet hat.
-(2) Der Hilflosenzuschuß gebührt für Bezieher einer Pension aus der Pensionsversicherung im halben Ausmaß der Pension, jedoch mindestens 1 231 S und höchstens 2 061 S; an die Stelle des Betrages von 1 231 S tritt ab 1. Jänner eines jeden Jahres der unter Bedachtnahme auf § 108i mit dem jeweiligen Anpassungsfaktor (§ 108f) vervielfachte Betrag. Der auf diese Weise für das Jahr 1978 ermittelte Betrag erhöht sich zum 1. Jänner 1978 um den Betrag von 200 S; der Vervielfachung ab 1. Jänner 1979 ist dieser erhöhte Betrag zugrunde zu legen. An die Stelle des Betrages von 2 061 S tritt ab 1. Jänner eines jeden Jahres der unter Bedachtnahme auf § 108i mit dem um 0,5 erhöhten halben Anpassungsfaktor (§ 108f) vervielfachte Betrag. Beziehern einer Vollrente aus der Unfallversicherung gebührt der Hilflosenzuschuß im Ausmaß der halben monatlichen Vollrente (§ 182a), höchstens jedoch im Ausmaß des doppelten jeweiligen Höchstbetrages für den Hilflosenzuschuß zu Leistungen aus der Pensionsversicherung. Gebühren neben dem Hilflosenzuschuß aus der Unfallversicherung kein Hilflosenzuschuß aus der Pensionsversicherung und keine sonstigen Einkünfte, die wegen des besonderen körperlichen Zustandes gewährt werden (§ 292 Abs. 4 lit. d), ist der Hilflosenzuschuß mindestens im Ausmaß des jeweiligen Mindestbetrages für den Hilflosenzuschuß zu Leistungen aus der Pensionsversicherung zu gewähren. Bei Bemessung des Hilflosenzuschusses bleiben Kinderzuschüsse, der Leistungszuschlag (§ 284 Abs. 6) und die Zusatzrente für Schwerversehrte (§ 205a) außer Betracht.
-(3) Der Hilflosenzuschuß ruht während der Pflege in einer Krankenanstalt, Heilanstalt oder Siechenanstalt ab dem Beginn der fünften Woche dieser Pflege, wenn ein Träger der Sozialversicherung die Kosten der Pflege trägt.
-(4) Treffen mehrere Rentenansprüche aus der Pensionsversicherung nach diesem oder einem anderen Bundesgesetz oder treffen Rentenansprüche aus einer dieser Pensionsversicherungen mit einem Rentenanspruch aus der Unfallversicherung zusammen, wobei in beiden in Betracht kommenden Versicherungszweigen die Voraussetzungen für den Hilflosenzuschuß (Abs. 1) erfüllt sein müssen, so ist der Hilflosenzuschuß von der Summe dieser Rentenansprüche unter Bedachtnahme auf die im Abs. 2 genannten Mindest- und Höchstbeträge zu ermitteln. Ist aber die halbe monatliche Vollrente aus der Unfallversicherung (§ 182a) höher als der im Abs. 2 genannte Höchstbetrag, gebührt der Hilflosenzuschuß in der Höhe der halben Vollrente.
-(5) In den Fällen des Abs. 4 erster Satz ist der Hilflosenzuschuß von dem Versicherungsträger festzustellen und flüssigzumachen, demgegenüber der höhere oder höchste Renten(Pensions)anspruch besteht. Erhöht sich jedoch nach Aufnahme der laufenden Zahlung des Hilflosenzuschusses der vom anderen Pensionsversicherungsträger flüssiggemachte Pensionsanspruch und wird dadurch zur höheren Leistung bzw. fällt eine höhere Pension neu an, tritt hinsichtlich der Zuständigkeit für die Feststellung bzw. Flüssigmachung des Hilflosenzuschusses keine Änderung ein. In den Fällen des Abs. 4 zweiter Satz ist der Hilflosenzuschuß vom Träger der Unfallversicherung festzustellen und flüssigzumachen.
-
 ## § 106
 <!-- {"label":"§ 106","id":"NOR12093571","since":"1988-01-01","amended_by":"BGBl. Nr. 609/1987"} -->
 
@@ -416,7 +432,7 @@ language_status: "official"
 (2) Wird wahrgenommen, daß Waisenrenten oder Kinderzuschüsse vom Zahlungsempfänger nicht zugunsten des Kindes verwendet werden, so kann der Versicherungsträger mit Zustimmung des Pflegschafts(Vormundschafts)gerichtes einen anderen Zahlungsempfänger bestellen.
 
 ## § 108i
-<!-- {"label":"§ 108i","id":"NOR12093583","since":"1986-01-01"} -->
+<!-- {"label":"§ 108i","id":"NOR40248133","since":"2022-10-01","amended_by":"BGBl. I Nr. 174/2022"} -->
 
 **Anpassung fester Beträge**
 § 108i. Sind nach den Bestimmungen dieses Bundesgesetzes feste Beträge mit der Aufwertungszahl beziehungsweise mit dem Anpassungsfaktor zu vervielfachen, ist diese Vervielfachung mit Wirksamkeit ab 1. Jänner eines jeden Jahres in der Weise vorzunehmen, daß der Vervielfachung mit der Aufwertungszahl beziehungsweise mit dem Anpassungsfaktor der am 31. Dezember des vorangegangenen Jahres in Geltung gestandene Betrag zugrunde zu legen ist. Die vervielfachten Beträge – ausgenommen der Meßbetrag nach § 108b Abs. 2 – sind auf volle Schillinge zu runden. Die sich hienach ergebenden Beträge sind durch Verordnung des Bundesministers für soziale Verwaltung festzustellen.
@@ -717,6 +733,25 @@ gewährt werden.
 **Wochengeld beim Tod der Wöchnerin**
 § 167. Stirbt eine Wöchnerin bei der Entbindung oder während der Dauer des Bezuges des Wochengeldes, so ist dieses bis zum Ablauf der gesetzlichen Höchstdauer an denjenigen weiterzuzahlen, der für den Unterhalt des Kindes sorgt.
 
+## § 173
+<!-- {"label":"§ 173","id":"NOR12093660","since":"1993-07-01","amended_by":"BGBl. Nr. 110/1993"} -->
+
+**Leistungen.**
+§ 173. Als Leistungen der Unfallversicherung werden nach Maßgabe der Bestimmungen dieses Bundesgesetzes gewährt:
+- 1. im Falle einer durch einen Arbeitsunfall oder eine Berufskrankheit verursachten körperlichen Schädigung des Versicherten:
+  - a) Unfallheilbehandlung (§§ 189 bis 194 und 197);
+  - b) Familien- und Taggeld sowie besondere Unterstützung (§§ 195, 196);
+  - c) berufliche und soziale Maßnahmen der Rehabilitation (§§ 198 bis 201);
+  - d) Beistellung von Körperersatzstücken, orthopädischen Behelfen und anderen Hilfsmitteln (§ 202);
+  - e) Versehrtenrente (§§ 203 bis 205a, 207 bis 210);
+  - f) Übergangsrente und Übergangsbetrag (§ 211);
+  - g) Versehrtengeld (§ 212);
+  - h) Witwen(Witwer)beihilfe (§ 213);
+  - i) Integritätsabgeltung (§ 213a);
+- 2. im Falle des durch einen Arbeitsunfall oder eine Berufskrankheit verursachten Todes des Versicherten:
+  - a) Teilersatz der Bestattungskosten (§ 214);
+  - b) Hinterbliebenenrenten (§§ 215 bis 220).
+
 ## § 174
 <!-- {"label":"§ 174","id":"NOR12093661","since":"1973-01-01","amended_by":"BGBl. Nr. 31/1973"} -->
 
@@ -800,6 +835,16 @@ gewährt werden.
 **Neufeststellung der Rente.**
 § 183. (1) Bei einer wesentlichen Änderung der Verhältnisse, die für die Feststellung einer Rente maßgebend waren, hat der Träger der Unfallversicherung auf Antrag oder von Amts wegen die Rente neu festzustellen. Als wesentlich gilt eine Änderung der Verhältnisse nur, wenn durch sie die Minderung der Erwerbsfähigkeit des Versehrten durch mehr als drei Monate um mindestens 10 vH geändert wird, durch die Änderung ein Rentenanspruch entsteht oder wegfällt (§§ 203, 210 Abs. 1) oder die Schwerversehrtheit entsteht oder wegfällt (§ 205 Abs. 4).
 (2) Sind zwei Jahre nach Eintritt des Versicherungsfalles abgelaufen oder ist innerhalb dieser Frist die Dauerrente (§ 209) festgestellt worden, so kann die Rente immer nur in Zeiträumen von mindestens einem Jahr nach der letzten Feststellung neu festgestellt werden. Diese Frist gilt nicht, wenn in der Zwischenzeit eine Heilbehandlung abgeschlossen oder eine vorübergehende Verschlimmerung der Folgen des Arbeitsunfalles oder der Berufskrankheit wieder behoben wurde.
+
+## § 184
+<!-- {"label":"§ 184","id":"NOR12093674","since":"1993-07-01","amended_by":"BGBl. Nr. 110/1993"} -->
+
+**Abfindung von Renten.**
+§ 184. (1) Versehrtenrenten von nicht mehr als 25 v. H. der Vollrente (§ 205 Abs. 2 Z. 1) können mit Zustimmung des Versehrten durch Gewährung eines dem Werte der Rente entsprechenden Kapitals abgefunden werden.
+(2) Auf Antrag des Anspruchsberechtigten kann der Träger der Unfallversicherung auch eine Versehrtenrente von mehr als 25 v. H. der Vollrente ganz oder teilweise mit dem dem Werte der Rente oder des Rententeiles entsprechenden Kapital abfinden, wenn die zweckmäßige Verwendung des Abfindungsbetrages gesichert ist. Vor der Entscheidung über den Antrag ist der zuständige Träger der Sozialhilfe anzuhören.
+(3) Der Anspruch auf Rente besteht trotz der Abfindung, solange die Folgen des Arbeitsunfalles oder der Berufskrankheit nachträglich eine wesentliche Verschlimmerung (§ 183 Abs. 1 zweiter Satz) erfahren. Die neuzubemessende Rente wird um den Betrag gekürzt, der dem Grad der der abgefundenen Rente zugrundegelegten Minderung der Erwerbsfähigkeit entspricht.
+(4) Durch die Abfindung werden Ansprüche auf Heilbehandlung und Berufsfürsorge, Ansprüche auf Versorgung mit Körperersatzstücken, orthopädischen Behelfen und anderen Hilfsmitteln sowie die Kinderzuschüsse und die Ansprüche der Hinterbliebenen nicht berührt.
+(5) Das Abfindungskapital ist nach versicherungsmathematischen Grundsätzen zu berechnen. Das Nähere wird durch Verordnung des Bundesministeriums für soziale Verwaltung geregelt. Die Verordnung bedarf der Zustimmung des Hauptausschusses des Nationalrates.
 
 ## § 185
 <!-- {"label":"§ 185","id":"NOR12093675","since":"1956-01-01"} -->
@@ -885,6 +930,13 @@ gewährt werden.
 **Besondere Unterstützung.**
 § 196. Für die Dauer einer Unfallheilbehandlung (§ 191) oder einer Krankenbehandlung (§ 119) kann der Träger der Unfallversicherung dem Versehrten oder seinen Angehörigen in Berücksichtigung der Schwere der Verletzungsfolgen und der langen Dauer der Behandlung eine besondere Unterstützung gewähren; eine solche Unterstützung kann unter Bedachtnahme auf die Familienverhältnisse des Versehrten und die wirtschaftliche Lage desselben bzw. der unterhaltspflichtigen Angehörigen auch zu dem Zweck gewährt werden, die Kosten des Transportes des Versehrten vom Ort der Behandlung an den Ort des Wohnsitzes ganz oder teilweise zu ersetzen.
 
+## § 197
+<!-- {"label":"§ 197","id":"NOR12093689","since":"1993-07-01","amended_by":"BGBl. Nr. 110/1993"} -->
+
+**Versagung der Versehrtenrente und allfälliger Zuschüsse bei Zuwiderhandlung**
+§ 197. (1) Befolgt der Versehrte eine die Unfallheilbehandlung oder die Krankenbehandlung (§ 119) betreffende Anordnung ohne triftigen Grund nicht und wird dadurch seine Erwerbsfähigkeit ungünstig beeinflußt, so können ihm die Versehrtenrente und allfällige Zuschüsse auf Zeit ganz oder teilweise versagt werden, wenn er vorher auf die Folgen seines Verhaltens schriftlich hingewiesen worden ist.
+(2) Für die Dauer der Versagung gebührt den im Inland sich aufhaltenden Angehörigen, die im Falle des Todes des Versicherten infolge des Arbeitsunfalles (der Berufskrankheit) Anspruch auf Hinterbliebenenrenten hätten, eine Rente in der Höhe der Hälfte der versagten Rente bzw. des versagten Teiles der Rente mit Ausnahme allfälliger Kinderzuschüsse. Zu dieser Rente gebühren allfällige Kinderzuschüsse in der Höhe der versagten Kinderzuschüsse bzw. des versagten Teiles dieser Zuschüsse. Der Anspruch steht in folgender Reihenfolge zu: Ehegatte, Kinder, Eltern, Geschwister. Den Leistungsansprüchen der Hinterbliebenen nach dem Ableben des Versicherten wird hiedurch nicht vorgegriffen.
+
 ## § 201a
 <!-- {"label":"§ 201a","id":"NOR12093694","since":"1977-01-01","amended_by":"BGBl. Nr. 704/1976"} -->
 
@@ -934,13 +986,6 @@ gewährt werden.
 **Zusatzrente für Schwerversehrte.**
 § 205a. (1) Schwerversehrten (§ 205 Abs. 4) gebührt eine Zusatzrente in der Höhe von 20 v. H. ihrer Versehrtenrente beziehungsweise der Summe ihrer Versehrtenrenten.
 (2) Auf die Zusatzrente sind die Bestimmungen über die Versehrtenrenten entsprechend anzuwenden.
-
-## § 206
-<!-- {"label":"§ 206","id":"NOR12093700","since":"1979-01-01"} -->
-
-**Pflegegeld**
-§ 206. (1) Den nach § 8 Abs. 1 Z. 3 lit. h und i teilversicherten Schülern und Studenten, die infolge eines Arbeitsunfalles oder einer Berufskrankheit derart hilflos sind, daß sie ständiger Wartung und Hilfe bedürfen, gebührt ab dem Tage nach Abschluß der Heilbehandlung bis zu dem im § 204 Abs. 4 bestimmten Zeitpunkt ein Pflegegeld im Ausmaß des jeweiligen Mindestbetrages für den Hilflosenzuschuß zu Leistungen aus der Pensionsversicherung. Die Bestimmung des § 105a Abs. 3 gilt für das Pflegegeld entsprechend.
-(2) In den Monaten Mai bzw. Oktober gebührt das Pflegegeld im Ausmaß des doppelten sich nach Abs. 1 ergebenden Betrages.
 
 ## § 208
 <!-- {"label":"§ 208","id":"NOR12093702","since":"1973-01-01","amended_by":"BGBl. Nr. 31/1973"} -->
@@ -1121,7 +1166,7 @@ an Ersatzzeit als erworben. Ein Rest von weniger als 12 Kalendermonaten der Aus�
 (5) Die Vorschriften des Abs. 4 gelten auch, wenn der Versicherungsfall schon vor dem 1. Jänner 1956 eingetreten ist.
 
 ## § 255a
-<!-- {"label":"§ 255a","id":"NOR12093768","since":"1991-04-01"} -->
+<!-- {"label":"§ 255a","id":"NOR40167630","since":"2014-01-01","amended_by":"BGBl. I Nr. 2/2015"} -->
 
 **Feststellung der Invalidität**
 § 255a. Insoweit in einem Verfahren auf Zuerkennung einer Invaliditätspension nicht entschieden worden ist, weil der (die) Versicherte am Stichtag (§ 223 Abs. 2) entweder in der Pensionsversicherung nach diesem Bundesgesetz oder in der Pensionsversicherung nach dem Gewerblichen Sozialversicherungsgesetz oder in der Pensionsversicherung nach dem Bauern-Sozialversicherungsgesetz pflichtversichert ist oder Anspruch auf einen der im § 23 Abs. 2 des Bezügegesetzes bezeichneten Bezüge hat, ist er (sie) berechtigt, einen Antrag auf Feststellung der Invalidität zu stellen, über den der Versicherungsträger in einem gesonderten Verfahren (§ 354 Z 4) zu entscheiden hat.
@@ -1139,7 +1184,7 @@ an Ersatzzeit als erworben. Ein Rest von weniger als 12 Kalendermonaten der Aus�
 § 260. Anspruch auf Waisenrente haben nach dem Tode des (der) Versicherten die Kinder im Sinne des § 252 Abs. 1 Z. 1 bis 4 und Abs. 2. Über das vollendete 18. Lebensjahr hinaus wird Waisenrente nur auf besonderen Antrag gewährt.
 
 ## § 273a
-<!-- {"label":"§ 273a","id":"NOR12093791","since":"1991-04-01"} -->
+<!-- {"label":"§ 273a","id":"NOR40167632","since":"2014-01-01","amended_by":"BGBl. I Nr. 2/2015"} -->
 
 **Feststellung der Berufsunfähigkeit**
 § 273a. Insoweit in einem Verfahren auf Zuerkennung einer Berufsunfähigkeitspension nicht entschieden worden ist, weil der (die) Versicherte am Stichtag (§ 223 Abs. 2) entweder in der Pensionsversicherung nach diesem Bundesgesetz oder in der Pensionsversicherung nach dem Gewerblichen Sozialversicherungsgesetz oder in der Pensionsversicherung nach dem Bauern-Sozialversicherungsgesetz pflichtversichert ist oder Anspruch auf einen der im § 23 Abs. 2 des Bezügegesetzes bezeichneten Bezüge hat, ist er (sie) berechtigt, einen Antrag auf Feststellung der Berufsunfähigkeit zu stellen, über den der Versicherungsträger in einem gesonderten Verfahren (§ 354 Z 4) zu entscheiden hat.
