@@ -774,7 +774,7 @@ ein Anspruch auf Wochengeld entstanden ist.
 (2) Wurde die Notstandshilfe im Jahre 1992 für die Dauer von 39 Wochen zuerkannt und liegt das Höchstausmaß im Jahre 1993, so verlängert sich die Dauer ohne Antrag auf 52 Wochen.
 
 ## Art. 2 § 36
-<!-- {"label":"Art. 2 § 36","id":"NOR12110583","since":"1995-05-01","amended_by":"BGBl. Nr. 297/1995"} -->
+<!-- {"label":"Art. 2 § 36","id":"NOR12112128","since":"1996-04-01","amended_by":"BGBl. Nr. 411/1996"} -->
 
 § 36. (1) Der Bundesminister für soziale Verwaltung erläßt nach Anhörung der gesetzlichen Interessenvertretungen der Dienstgeber und der Dienstnehmer Richtlinien über das Ausmaß der Notstandshilfe. In diesen Richtlinien kann das Ausmaß insbesondere nach Familienstand, Sorgepflichten, Alter des Arbeitslosen und Dauer der Arbeitslosigkeit abgestuft werden. Die Notstandshilfe darf jedoch mit keinem höheren Betrag als dem des Arbeitslosengeldes festgesetzt werden und unbeschadet der Bestimmungen des Abs. 2 nicht unter 75 v. H. des Arbeitslosengeldes sinken. Wurde die Notstandshilfe vor mehr als zwei Jahren zuerkannt, so ist sie mit Wirkung vom 1. Jänner eines jeden darauffolgenden Jahres mit dem Anpassungsfaktor des betreffenden Kalenderjahres (§ 108f ASVG) zu vervielfachen. Die erste Vervielfachung ist mit Wirkung vom 1. Jänner 1979 vorzunehmen. Die Bestimmung, wonach die Notstandshilfe mit keinem höheren Betrag als dem des Arbeitslosengeldes festgesetzt werden darf sowie § 21 Abs. 5 finden auf diese Fälle keine Anwendung.
 (2) In den nach Abs. 1 zu erlassenden Richtlinien sind auch die näheren Voraussetzungen im Sinne des § 33 Abs. 4 festzulegen, unter denen Notlage als gegeben anzusehen ist. Bei der Beurteilung der Notlage sind die gesamten wirtschaftlichen Verhältnisse des (der) Arbeitslosen selbst sowie des mit dem Arbeitslosen (der Arbeitslosen) im gemeinsamen Haushalt lebenden Ehepartners (des Lebensgefährten bzw. der Lebensgefährtin) zu berücksichtigen. Durch eine vorübergehende Abwesenheit (Kur-, Krankenhausaufenthalt, Arbeitsverrichtung an einem anderen Ort u. a.) wird der gemeinsame Haushalt nicht aufgelöst. Weiters sind unter Beachtung der vorstehenden Grundsätze Bestimmungen darüber zu treffen, inwieweit für den Fall, daß das der Beurteilung zugrundeliegende Einkommen nicht ausreicht, um die Befriedigung der notwendigen Lebensbedürfnisse des Arbeitslosen sicherzustellen, Notstandshilfe unter Anrechnung des Einkommens mit einem Teilbetrag gewährt werden kann. Bei der Anrechnung von Notstandshilfe auf Notstandshilfe ist sicherzustellen, daß die Anrechnung nicht wechselseitig erfolgt.
@@ -1090,16 +1090,16 @@ Kontrollmeldungen
 (BGBl. Nr. 92/1959, Art. 6 lit. d)
 
 ## Art. 6 § 71
-<!-- {"label":"Art. 6 § 71","id":"NOR12098239","since":"1989-08-01","amended_by":"BGBl. Nr. 364/1989"} -->
+<!-- {"label":"Art. 6 § 71","id":"NOR12111399","since":"1996-04-01","amended_by":"BGBl. Nr. 153/1996"} -->
 
-**Strafbestimmungen**
-§ 71. (1) Dienstgeber oder deren Beauftragte, die die Ausstellung der im § 46 Abs. 4 vorgesehenen Bestätigungen grundlos verweigern, in den Bestätigungen wissentlich unwahre Angaben machen oder der ihnen nach § 69 Abs. 2 obliegenden Auskunftspflicht nicht nachkommen, werden, sofern die Tat nicht nach einem anderen Gesetz einer strengeren Strafe unterliegt, von der Bezirksverwaltungsbehörde mit Geldstrafen von 30 S bis 3000 S oder mit Arrest von einem Tag bis zu drei Monaten bestraft.
-(2) Wer vorsätzlich Leistungen der Arbeitslosenversicherung in Anspruch nimmt oder genießt, ohne dazu berechtigt zu sein, oder zu solchen Mißbräuchen anstiftet oder Hilfe leistet, wird, sofern die Tat nicht nach einem anderen Gesetz einer strengeren Strafe unterliegt, von der Bezirksverwaltungsbehörde mit Geldstrafen von 30 S bis 3000 S oder mit Arrest von einem Tag bis zu drei Monaten bestraft.
+Strafbestimmungen
+§ 71. (1) Dienstgeber oder deren Beauftragte, die die Ausstellung der im § 46 Abs. 4 vorgesehenen Bestätigungen grundlos verweigern, in den Bestätigungen wissentlich unwahre Angaben machen oder der ihnen nach § 69 Abs. 2 obliegenden Auskunftspflicht nicht nachkommen, werden, sofern die Tat nicht nach einem anderen Gesetz einer strengeren Strafe unterliegt, von der Bezirksverwaltungsbehörde mit Geldstrafen von 500 S bis 15 000 S oder mit Freiheitsstrafe von sieben Tagen bis zu drei Monaten bestraft.
+(2) Wer vorsätzlich Leistungen der Arbeitslosenversicherung in Anspruch nimmt oder genießt, ohne dazu berechtigt zu sein, oder zu solchen Mißbräuchen anstiftet oder Hilfe leistet, wird, sofern die Tat nicht nach einem anderen Gesetz einer strengeren Strafe unterliegt, von der Bezirksverwaltungsbehörde mit Geldstrafen von 500 S bis 15 000 S oder mit Freiheitsstrafe von sieben Tagen bis zu drei Monaten bestraft.
 
 ## Art. 6 § 72
-<!-- {"label":"Art. 6 § 72","id":"NOR12109079","since":"1994-07-01","amended_by":"BGBl. Nr. 314/1994"} -->
+<!-- {"label":"Art. 6 § 72","id":"NOR12111400","since":"1996-04-01","amended_by":"BGBl. Nr. 153/1996"} -->
 
-§ 72. (1) Gegen Bezieher von Leistungen der Arbeitslosenversicherung, die eine ihnen nach diesem Bundesgesetz obliegende Anzeige unterlassen oder unwahre Angaben machen, kann die regionale Geschäftsstelle, unbeschadet der Bestimmungen des § 71 Abs. 2, eine Geldstrafe bis zu 200 S verhängen.
+§ 72. (1) Gegen Bezieher von Leistungen der Arbeitslosenversicherung, die eine ihnen nach diesem Bundesgesetz obliegende Anzeige unterlassen oder unwahre Angaben machen, kann die regionale Geschäftsstelle, unbeschadet der Bestimmungen des § 71 Abs. 2, eine Geldstrafe bis zu 2 000 S verhängen.
 (2) Gemäß Abs. 1 verhängte Geldstrafen können auch durch Abzüge vom Arbeitslosengeld und von der Notstandshilfe eingebracht werden.
 
 ## Art. 6 § 73
