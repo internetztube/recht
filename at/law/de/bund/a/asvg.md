@@ -1236,6 +1236,12 @@ in einem Hundertsatz der Beitragsgrundlage zu entrichten. Beitragsgrundlage hins
 **Verlängerte Frist für die Weiterversicherung in der Pensionsversicherung in der Übergangszeit.**
 § 516. Die Weiterversicherung in der Pensionsversicherung ist bis 31. Dezember 1957 für Personen zulässig, die am 31. Dezember 1955 nach bisheriger Vorschrift das Recht zur Weiterversicherung in einer oder mehreren Rentenversicherungen hatten.
 
+## § 516a
+<!-- {"label":"§ 516a","id":"NOR12094119","since":"1979-01-01","amended_by":"BGBl. Nr. 560/1978"} -->
+
+**Weiterversicherung in der Pensionsversicherung für selbständige bildende Künstler.**
+§ 516a. Selbständige bildende Künstler, die am 31. Dezember 1957 in der Pensionsversicherung nach diesem Bundesgesetz pflichtversichert waren und nicht unter den Personenkreis der in der Pensionsversicherung nach dem Gewerblichen Sozialversicherungsgesetz Pflichtversicherten fallen, gelten ab 1. Jänner 1958 als in der Pensionsversicherung gemäß § 17 Weiterversicherte.
+
 ## § 517
 <!-- {"label":"§ 517","id":"NOR12094120","since":"1956-01-01"} -->
 
@@ -1393,6 +1399,14 @@ in allen diesen Fällen jedoch mindestens mit dem 1,1667fachen dieser Rente;
 **Behandlung von Versicherungszeiten, die beim ehemaligen Arbeiter-Kranken- und Renteninstitut der Stadtgemeinde Graz erworben wurden.**
 § 529a. Bei Versicherten, die dem ehemaligen Arbeiter-Kranken- und Renteninstitut der Stadtgemeinde Graz beziehungsweise der Arbeiter-Pensionskasse der Stadtgemeinde als Mitglieder angehört haben, gelten Zeiten, die nach den „Überleitungsbestimmungen vom Arbeiter-Kranken- und Renteninstitut der Stadtgemeinde Graz in die Rentenversicherung nach der Reichsversicherungsordnung“ bei der Bemessung der Rentenleistung zu berücksichtigen sind und gemäß Punkt 17 der angeführten Überleitungsbestimmungen von der Landesversicherungsanstalt Graz mittels Bescheides anerkannt wurden, als Versicherungszeiten im Sinne des § 226.
 
+## § 531
+<!-- {"label":"§ 531","id":"NOR12094148","since":"1979-01-01","amended_by":"BGBl. Nr. 560/1978"} -->
+
+**Nachversicherung; Leistung von Überweisungsbeträgen für versicherungsfreie Dienstverhältnisse bei reichsdeutschen Dienststellen; Rückzahlung von Überweisungsbeträgen**
+§ 531. (1) Zeiten eines pensions(renten)versicherungsfreien Dienstverhältnisses, die nicht schon als Versicherungszeiten gelten und für die nach bisher in Geltung gestandenen Vorschriften eine Nachversicherung durchzuführen gewesen wäre, gelten als nachversichert.
+(2) Für Zeiten eines pensions(renten)versicherungsfreien Dienstverhältnisses, für die nach § 311 Abs. 1 ein Überweisungsbetrag zu leisten gewesen wäre bzw. zu leisten ist, gilt, soweit für die Zeit der Besetzung der Republik Österreich in der Zeit vom 13. März 1938 bis 30. April 1945 reichsdeutsche Dienststellen (§ 1 des Behörden-ÜG, StGBl. Nr. 94/1945) als Dienstgeber in Betracht kommen, der Überweisungsbetrag als geleistet.
+(3) Wenn aus Anlaß des Eintrittes in das pensions(renten)versicherungsfreie Dienstverhältnis, dessen Zeiten nachversichert worden sind oder nach Abs. 1 als nachversichert gelten, an den Dienstgeber oder an den Dienstnehmer ein Überweisungsbetrag geleistet wurde, so gilt dieser Überweisungsbetrag als an den zuständigen Versicherungsträger zurückgezahlt. Die der Berechnung des Überweisungsbetrages zugrunde gelegten Beitrags- und Ersatzzeiten sind für den Anfall und das Ausmaß der Leistungen aus der Pensionsversicherung sowie für die Berechnung eines Überweisungsbetrages oder einer Beitragserstattung nach den §§ 308 und 529 dieses Bundesgesetzes, nach § 172 des Gewerblichen Sozialversicherungsgesetzes oder nach § 164 des Bauern-Sozialversicherungsgesetzes so zu berücksichtigen, wie wenn seinerzeit der Überweisungsbetrag nicht geleistet worden wäre.
+
 ## § 532
 <!-- {"label":"§ 532","id":"NOR12094149","since":"1972-01-01","amended_by":"BGBl. Nr. 31/1973"} -->
 
@@ -1517,7 +1531,7 @@ in allen diesen Fällen jedoch mindestens mit dem 1,1667fachen dieser Rente;
 (6) Die Bestimmungen des § 447b des Allgemeinen Sozialversicherungsgesetzes in der Fassung des Art. I Z. 70 dieses Bundesgesetzes treten am 1. Jänner 1968 mit der Maßgabe in Kraft, daß im Geschäftsjahr 1968 Anspruch auf Zuschüsse besteht, wenn die Voraussetzungen hiefür im Geschäftsjahr 1967 erfüllt waren; sie treten mit 31. Dezember 1970 außer Kraft.
 
 ## Art. 6
-<!-- {"label":"Art. 6","id":"NOR12161035","since":"1973-01-01","amended_by":"BGBl. Nr. 23/1974"} -->
+<!-- {"label":"Art. 6","id":"NOR12161059","since":"1979-01-01"} -->
 
 **Artikel VI**
 **Übergangsbestimmungen**
@@ -1594,7 +1608,7 @@ im übrigen finden auf diese Fälle die vor dem 1. Jänner 1972 in Geltung gesta
 (44) Leidet ein Versicherter am 1. Jänner 1973 an einer Krankheit, die erst auf Grund der Bestimmung des Art. V Z. 86 als Berufskrankheit anerkannt wird, so sind ihm die Leistungen der Unfallversicherung zu gewähren, wenn der Versicherungsfall nach dem 31. Dezember 1955 eingetreten ist und der Antrag bis 31. Dezember 1973 gestellt wird. Die Leistungen sind frühestens ab 1. Jänner 1973 zu gewähren. Wird der Antrag später gestellt, gebühren die Leistungen ab dem auf die Antragstellung folgenden Monatsersten.
 
 ## Art. 7
-<!-- {"label":"Art. 7","id":"NOR12161036","since":"1973-01-01"} -->
+<!-- {"label":"Art. 7","id":"NOR12161060","since":"1979-01-01"} -->
 
 **Artikel VII**
 **Eingliederung der Landwirtschaftskrankenkassen**
