@@ -1476,6 +1476,13 @@ Verordnungen auf Grund der in Z 2 bis 4 genannten Bestimmungen können bereits v
 (3) Für Absolventen des Vorbereitungslehrganges, die den Studiengang für das Lehramt an Volksschulen besuchen, entfallen die mit der Ausbildung für Werkerziehung (textiler Bereich) zusammenhängenden Pflichtgegenstände und für jene, die den Studiengang für das Lehramt an Hauptschulen oder Polytechnischen Lehrgängen besuchen, entfällt der Pflichtgegenstand gemäß § 120 Abs. 3 lit. b und die diesem entsprechenden Fachdidaktiken; sie sind jedoch zum Besuch dieser Pflichtgegenstände berechtigt.
 (4) Die erfolgreiche Ablegung einer Lehramtsprüfung an einer Pädagogischen Akademie nach dem Besuch eines Vorbereitungslehrganges berechtigt zum Besuch einschlägiger Studienrichtungen an einer Hochschule, für die die Reifeprüfung Immatrikulationsvoraussetzung ist. Welche Studienrichtungen einschlägig und in welchen Fällen Zusatzprüfungen abzulegen sind, ist durch Verordnung des Bundesministers für Unterricht und Kunst im Einvernehmen mit dem Bundesminister für Wissenschaft und Forschung zu bestimmen.
 
+## § 131e
+<!-- {"label":"§ 131e","id":"NOR12125584","since":"1994-09-01"} -->
+
+Schulversuche zum Fremdsprachenunterricht in der Volksschule
+§ 131e. (1) An Volksschulen ist schulversuchsweise der Unterricht in Lebender Fremdsprache als verbindliche Übung ab der 1. Schulstufe ohne Erhöhung der Gesamtwochenstundenzahl in der Grundschule während der Schuljahre 1994/95 bis 1997/98 zu erproben.
+(2) Für die Durchführung dieser Schulversuche gilt § 7 mit der Maßgabe, daß derartige Schulversuche 10 vH der Anzahl der Klassen an öffentlichen Volksschulen im jeweiligen Bundesland nicht übersteigen dürfen; gleiches gilt sinngemäß für private Volksschulen mit Öffentlichkeitsrecht.
+
 ## § 132
 <!-- {"label":"§ 132","id":"NOR12118548","since":"1962-08-09"} -->
 
