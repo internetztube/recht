@@ -416,11 +416,11 @@ zur Anwendung kommt. Die Vereinbarung ist im Verzeichnis der Jugendlichen (§26)
 (BGBl. Nr.229/1982, Art.I Z18)
 
 ## Art. 1 § 30
-<!-- {"label":"Art. 1 § 30","id":"NOR12103123","since":"1987-12-19"} -->
+<!-- {"label":"Art. 1 § 30","id":"NOR40022529","since":"2002-01-01","amended_by":"BGBl. I Nr. 98/2001"} -->
 
 **Strafbestimmungen**
-§30. Wer diesem Bundesgesetz oder einer auf Grund dieses Bundesgesetzes erlassenen Verordnung zuwiderhandelt, ist, sofern die Tat nicht nach anderen Gesetzen einer strengeren Strafe unterliegt, von der Bezirksverwaltungsbehörde (Berghauptmannschaft) mit Geldstrafe von 1000S bis 15000S, im Wiederholungsfall von 3000S bis 30000S, oder mit Arrest von drei Tagen bis zu sechs Wochen zu bestrafen. Beide Strafen können auch nebeneinander verhängt werden. Die Verjährungsfrist (§31 Abs.2 VStG1950, BGBl. Nr.172, in der jeweils geltenden Fassung) beträgt sechs Monate.
-(BGBl. Nr.331/1973, Art.I Z12 und Art.VI Abs.12 der Kundmachung)
+§30. (1) Wer den Bestimmungen des Abschnittes 2 dieses Bundesgesetzes zuwiderhandelt, ist, sofern die Tat nicht nach anderen Gesetzen einer strengeren Strafe unterliegt, von der Bezirksverwaltungsbehörde mit einer Geldstrafe von 72Euro bis 1 090 Euro, im Wiederholungsfall von 218Euro bis 2 180Euro zu bestrafen.
+(2) Ebenso sind Dienstgeber und deren Bevollmächtigte zu bestrafen, die den Bestimmungen der Abschnitte 3 und 4 dieses Bundesgesetzes oder einer auf Grund einer Bestimmung dieser Abschnitte erlassenen Verordnung zuwiderhandeln.
 
 ## Art. 2 § 33
 <!-- {"label":"Art. 2 § 33","id":"NOR12113253","since":"1997-07-01","amended_by":"BGBl. I Nr. 79/1997"} -->
