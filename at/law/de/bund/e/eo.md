@@ -1294,13 +1294,13 @@ Anordnung und Vorbereitung der Schätzung; Zubehör
 (3) Zugleich mit der Schätzung ist das auf der Liegenschaft befindliche Zubehör derselben (§§ 294 bis 297a ABGB; § 169 Berggesetz 1975) zu Gunsten der vollstreckbaren Forderung des betreibenden Gläubigers zu beschreiben und zu schätzen. Für die Beschreibung des Liegenschaftszubehörs sind §§ 253, 254 Abs. 2 und § 257 sinngemäß anzuwenden.
 
 ## § 141
-<!-- {"label":"§ 141","id":"NOR40009510","since":"2000-10-01","amended_by":"BGBl. I Nr. 59/2000"} -->
+<!-- {"label":"§ 141","id":"NOR40009511","since":"2001-09-01","amended_by":"BGBl. I Nr. 59/2000"} -->
 
 Vornahme der Schätzung
 § 141. (1) Die Schätzung ist nach dem Liegenschaftsbewertungsgesetz vorzunehmen, soweit im folgenden nicht anderes bestimmt wird. Der für die Schätzung maßgebliche Stichtag ist der Tag der Befundaufnahme.
 (2) Sind Grundstücke verschiedener Kulturgattung, Flächenwidmung oder Nutzung zu schätzen, so sind für die einzelnen Arten von Grundstücken besondere Sachverständige beizuziehen, wenn dies zur richtigen Ermittlung des Wertes unerlässlich erscheint.
 (3) Zur Befundaufnahme und Beschreibung der Liegenschaft sind der Verpflichtete, der betreibende Gläubiger sowie unter gleichzeitiger Verständigung von der Bewilligung der Versteigerung alle Personen zu laden, für die nach dem Inhalt der dem Gericht darüber vorliegenden Urkunden auf der Liegenschaft dingliche Rechte und Lasten begründet sind.
-(4) Der Sachverständige hat in das Gutachten auch einen Lageplan und bei Gebäuden auch einen Grundriss sowie zumindest ein Bild aufzunehmen.
+(4) Der Sachverständige hat in das Gutachten auch einen Lageplan und bei Gebäuden auch einen Grundriss sowie zumindest ein Bild aufzunehmen. Er hat dem Gericht eine Kurzfassung des Gutachtens, die auch einen Lageplan und bei Gebäuden einen Grundriss sowie zumindest ein Bild enthalten muss, in elektronischer Form zur Verfügung zu stellen.
 (5) Der Sachverständige haftet nach § 1299 ABGB dem Ersteher und allen Beteiligten für Vermögensnachteile, die er ihnen durch pflichtwidrige Führung seines Amtes verursacht.
 
 ## § 142
