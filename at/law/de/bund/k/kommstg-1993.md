@@ -1,0 +1,144 @@
+---
+title: "Kommunalsteuergesetz 1993"
+short: "KommStG 1993"
+type: "bundesgesetze"
+first_published: "BGBl. Nr. 819/1993"
+source_id: "10004841"
+country: "at"
+level: "bund"
+language: "de"
+language_status: "official"
+---
+
+# Kommunalsteuergesetz 1993
+
+## § 1
+<!-- {"label":"§ 1","id":"NOR12052697","since":"1993-12-01"} -->
+
+**Steuergegenstand**
+§ 1. Der Kommunalsteuer unterliegen die Arbeitslöhne, die jeweils in einem Kalendermonat an die Dienstnehmer einer im Inland (Bundesgebiet) gelegenen Betriebsstätte des Unternehmens gewährt worden sind.
+
+## § 2
+<!-- {"label":"§ 2","id":"NOR12052698","since":"1993-12-01"} -->
+
+Dienstnehmer
+§ 2. Dienstnehmer sind Personen, die in einem Dienstverhältnis im Sinne des § 47 Abs. 2 des Einkommensteuergesetzes 1988 stehen, sowie an Kapitalgesellschaften beteiligte Personen im Sinne des § 22 Z 2 des Einkommensteuergesetzes 1988.
+
+## § 3
+<!-- {"label":"§ 3","id":"NOR12052699","since":"1993-12-01"} -->
+
+Unternehmen, Unternehmer
+§ 3. (1) Das Unternehmen umfaßt die gesamte gewerbliche oder berufliche Tätigkeit des Unternehmers. Gewerblich oder beruflich ist jede nachhaltige Tätigkeit zur Erzielung von Einnahmen, auch wenn die Absicht, Gewinn (Überschuß) zu erzielen, fehlt oder eine Personenvereinigung nur gegenüber ihren Mitgliedern tätig wird. Holdinggesellschaften und Mitunternehmerschaften im Sinne des Einkommensteuergesetzes 1988 gelten stets als Unternehmen.
+(2) Unternehmer ist, wer eine gewerbliche oder berufliche Tätigkeit selbständig ausübt. Die gewerbliche oder berufliche Tätigkeit wird nicht selbständig ausgeübt, soweit natürliche Personen, einzeln oder zusammengeschlossen, einem Unternehmen derart eingegliedert sind, daß sie den Weisungen des Unternehmers zu folgen verpflichtet sind.
+(3) Die Körperschaften des öffentlichen Rechts sind nur im Rahmen ihrer Betriebe gewerblicher Art (§ 2 des Körperschaftsteuergesetzes 1988) und ihrer land- oder forstwirtschaftlichen Betriebe gewerblich oder beruflich tätig. Als Betriebe gewerblicher Art im Sinne dieses Bundesgesetzes gelten jedoch stets Wasserwerke, Schlachthöfe, Anstalten zur Müllbeseitigung, zur Tierkörpervernichtung und zur Abfuhr von Spülwasser sowie die Vermietung und Verpachtung von Grundstücken durch öffentlich-rechtliche Körperschaften.
+
+## § 4
+<!-- {"label":"§ 4","id":"NOR12052700","since":"1993-12-01"} -->
+
+**Betriebsstätte**
+§ 4. (1) Als Betriebsstätte gilt jede feste örtliche Anlage oder Einrichtung, die mittelbar oder unmittelbar der Ausübung der unternehmerischen Tätigkeit dient. § 29 Abs. 2 und § 30 der Bundesabgabenordnung sind sinngemäß mit der Maßgabe anzuwenden, daß bei Eisenbahn- und Bergbauunternehmen auch Mietwohnhäuser, Arbeiterwohnstätten, Erholungsheime und dergleichen als Betriebsstätten gelten.
+(2) Bei einem Schiffahrtsunternehmen gilt als im Inland gelegene Betriebsstätte auch der inländische Heimathafen oder der inländische Ort, an dem ein Schiff in einem Schiffsregister eingetragen ist. Gleiches gilt für auf solchen Schiffen befindliche Einrichtungen zur Ausübung einer unternehmerischen Tätigkeit.
+
+## § 5
+<!-- {"label":"§ 5","id":"NOR12052701","since":"1993-12-01"} -->
+
+Bemessungsgrundlage
+§ 5. (1) Bemessungsgrundlage ist die Summe der Arbeitslöhne, die an die Dienstnehmer der in der Gemeinde gelegenen Betriebsstätte gewährt worden sind, gleichgültig, ob die Arbeitslöhne beim Empfänger der Einkommensteuer (Lohnsteuer) unterliegen. Arbeitslöhne sind Bezüge gemäß § 25 Abs. 1 Z 1 lit. a und b des Einkommensteuergesetzes 1988 sowie Gehälter und sonstige Vergütungen jeder Art im Sinne des § 22 Z 2 des Einkommensteuergesetzes 1988.
+(2) Zur Bemessungsgrundlage gehören nicht:
+- a) Ruhe- und Versorgungsbezüge;
+- b) die im § 67 Abs. 3 und 6 des Einkommensteuergesetzes 1988 genannten Bezüge;
+- c) die im §3 Abs. 1 Z 10, 11 und 13 bis 21 des Einkommensteuergesetzes 1988 genannten Bezüge;
+- d) Gehälter und sonstige Vergütungen jeder Art, die für eine ehemalige Tätigkeit im Sinne des § 22 Z 2 des Einkommensteuergesetzes 1988 gewährt werden;
+- e) Arbeitslöhne an Dienstnehmer, die als begünstigte Personen gemäß den Vorschriften des Behinderteneinstellungsgesetzes beschäftigt werden.
+(3) Die Arbeitslöhne sind nur insoweit steuerpflichtig, als sie mit der unternehmerischen Tätigkeit zusammenhängen. Ist die Feststellung der mit der unternehmerischen Tätigkeit zusammenhängenden Arbeitslöhne mit einem unverhältnismäßigen Aufwand verbunden, können die erhebungsberechtigten Gemeinden mit dem Steuerschuldner eine Vereinbarung über die Höhe der Bemessungsgrundlage treffen.
+
+## § 6
+<!-- {"label":"§ 6","id":"NOR12052702","since":"1993-12-01"} -->
+
+Steuerschuldner
+§ 6. Steuerschuldner ist der Unternehmer. Wird das Unternehmen für Rechnung mehrerer Personen betrieben, sind diese Personen und der Unternehmer Gesamtschuldner; dies gilt auch für Mitunternehmer im Sinne des Einkommensteuergesetzes 1988.
+
+## § 7
+<!-- {"label":"§ 7","id":"NOR12052703","since":"1993-12-01"} -->
+
+Erhebungsberechtigte Gemeinde
+§ 7. (1) Das Unternehmen unterliegt der Kommunalsteuer in der Gemeinde, in der eine Betriebsstätte (§ 4) unterhalten wird.
+(2) Erstreckt sich eine Betriebsstätte über mehrere Gemeinden (mehrgemeindliche Betriebsstätte), wird die Kommunalsteuer von jeder Gemeinde nach Maßgabe des § 10 erhoben.
+(3) Wanderunternehmen unterliegen der Kommunalsteuer in den Gemeinden, in denen das Unternehmen ausgeübt wird. Unter Wanderunternehmen wird eine ohne örtlich feste Betriebsstätte im Inland im Umherziehen ausgeübte unternehmerische Tätigkeit verstanden.
+(4) Schiffahrtsunternehmen, die im Inland eine feste örtliche Anlage oder Einrichtung zur Ausübung des Unternehmens nicht unterhalten, unterliegen der Kommunalsteuer in der Gemeinde, in der die inländischen Heimathäfen der Schiffe gelegen sind, oder, wenn kein inländischer Heimathafen vorhanden ist, in der Gemeinde, in der die Schiffe in einem inländischen Schiffsregister eingetragen sind; gleiches gilt für auf solchen Schiffen unterhaltene Betriebsstätten. Dies gilt nicht für Schiffe, die im regelmäßigen Liniendienst ausschließlich zwischen ausländischen Häfen verkehren.
+
+## § 8
+<!-- {"label":"§ 8","id":"NOR12052704","since":"1993-12-01"} -->
+
+Steuerbefreiungen
+§ 8. Von der Kommunalsteuer sind befreit:
+- 1. Die österreichischen Bundesbahnen;
+- 2. Körperschaften, Personenvereinigungen oder Vermögensmassen, soweit sie mildtätigen Zwecken und/oder gemeinnützigen Zwecken auf dem Gebiet der Gesundheitspflege, Kinder-, Jugend-, Familien-, Kranken-, Behinderten-, Blinden- und Altenfürsorge dienen (§§ 34 bis 37, §§ 39 bis 47 der Bundesabgabenordnung).
+
+## § 9
+<!-- {"label":"§ 9","id":"NOR12052705","since":"1993-12-01"} -->
+
+Steuersatz
+§ 9. Die Steuer beträgt 3% der Bemessungsgrundlage. Übersteigt bei einem Unternehmen, das nur eine einzige Betriebsstätte unterhält, die Bemessungsgrundlage im Kalendermonat nicht 20 000 S, wird von ihr 15 000 S abgezogen.
+
+## § 10
+<!-- {"label":"§ 10","id":"NOR12052706","since":"1993-12-01"} -->
+
+Zerlegung und Zuteilung der Bemessungsgrundlage
+§ 10. (1) Erstreckt sich eine Betriebsstätte über mehrere Gemeinden (mehrgemeindliche Betriebsstätte), ist die Bemessungsgrundlage vom Unternehmer auf die beteiligten Gemeinden zu zerlegen. Dabei sind die örtlichen Verhältnisse und die durch das Vorhandensein der Betriebsstätte erwachsenden Gemeindelasten zu berücksichtigen.
+(2) Bei Wanderunternehmen ist die Bemessungsgrundlage vom Unternehmer im Verhältnis der Betriebsdauer auf die Gemeinden zu zerlegen.
+(3) Einigen sich die Gemeinden mit dem Steuerschuldner über die Zerlegung, ist die Kommunalsteuer nach Maßgabe der Einigung zu erheben.
+(4) Auf Antrag einer beteiligten Gemeinde hat das Finanzamt die Zerlegung mit Zerlegungsbescheid durchzuführen, wenn ein berechtigtes Interesse an der Zerlegung dargetan wird. § 196 Abs. 2 bis Abs. 4 und § 297 Abs. 2 erster Satz der Bundesabgabenordnung sind sinngemäß anzuwenden. In der Zerlegung der Bemessungsgrundlage liegt auch die Feststellung der sachlichen und persönlichen Abgabepflicht. Der Antrag kann nur bis zum Ablauf von fünfzehn Jahren ab Entstehung der Steuerschuld (§ 11 Abs. 1) gestellt werden.
+(5) Auf Antrag des Steuerschuldners oder einer beteiligten Gemeinde hat das Finanzamt die Bemessungsgrundlage zuzuteilen, wenn zwei oder mehrere Gemeinden die auf einen Dienstnehmer entfallende Bemessungsgrundlage ganz oder teilweise für sich in Anspruch nehmen und ein berechtigtes Interesse an der Zuteilung dargetan wird. Der Antrag kann nur bis zum Ablauf von fünfzehn Jahren ab Entstehung der Steuerschuld (§ 11 Abs. 1) gestellt werden. Der Zuteilungsbescheid hat an den Steuerschuldner und die beteiligten Gemeinden zu ergehen. Auf die Zuteilung finden die für die Festsetzung der Abgaben geltenden Vorschriften sinngemäß Anwendung.
+(6) Ist ein Kommunalsteuerbescheid von einem Zerlegungs- oder Zuteilungsbescheid abzuleiten ist er ohne Rücksicht darauf, ob die Rechtskraft eingetreten ist, im Falle der nachträglichen Abänderung, Aufhebung oder Erlassung des Zerlegungs oder Zuteilungsbescheides von Amts wegen von der Gemeinde durch einen neuen Kommunalsteuerbescheid zu ersetzen, oder, wenn die Voraussetzungen für die Erlassung eines abgeleiteten Kommunalsteuerbescheides nicht mehr vorliegen, aufzuheben.
+
+## § 11
+<!-- {"label":"§ 11","id":"NOR12052707","since":"1993-12-01"} -->
+
+Entstehung der Steuerschuld, Selbstberechnung, Fälligkeit und
+Steuererklärung
+§ 11. (1) Die Steuerschuld entsteht mit Ablauf des Kalendermonates, in dem Arbeitslöhne gewährt worden sind.
+(2) Die Kommunalsteuer ist vom Unternehmer für jeden Kalendermonat selbst zu berechnen und bis zum 15. des darauffolgenden Monates (Fälligkeitstag) an die Gemeinde zu entrichten.
+(3) Erweist sich die Selbstberechnung des Unternehmers als nicht richtig oder wird die selbstberechnete Kommunalsteuer nicht oder nicht vollständig entrichtet, hat die Gemeinde einen Kommunalsteuerbescheid zu erlassen.
+(4) Für jedes abgelaufene Kalenderjahr ist bis 31. März des darauffolgenden Kalenderjahres der Gemeinde eine nach Kalendermonaten aufgegliederte Steuererklärung über die Berechnungsgrundlagen abzugeben; im Falle der Aufgabe einer Betriebsstätte ist die Steuererklärung binnen einem Monat ab Aufgabe abzugeben.
+
+## § 12
+<!-- {"label":"§ 12","id":"NOR12052708","since":"1993-12-01"} -->
+
+Eigener Wirkungsbereich der Gemeinde
+§ 12. Die in den §§ 5, 10 und 11 geregelten Aufgaben der Gemeinde sind solche des eigenen Wirkungsbereiches.
+
+## § 13
+<!-- {"label":"§ 13","id":"NOR12052709","since":"1993-12-01"} -->
+
+**Örtliche Zuständigkeit des Finanzamtes**
+§ 13. (1) Für die Zerlegung und Zuteilung der Bemessungsgrundlage ist das Finanzamt örtlich zuständig, in dessen Bereich sich die Unternehmensleitung befindet.
+(2) Ist diese im Ausland, ist das Finanzamt örtlich zuständig, in dessen Bereich sich die wirtschaftlich bedeutendste inländische Betriebsstätte des ausländischen Unternehmers befindet; für Wanderunternehmen ist die (voraussichtlich) längste inländische Betriebsdauer maßgebend, bei gleich langer Dauer die zuletzt ausgeübte unternehmerische Tätigkeit.
+
+## § 14
+<!-- {"label":"§ 14","id":"NOR12052710","since":"1993-12-01"} -->
+
+Beistandsleistung
+§ 14. (1) Die erhebungsberechtigten Gemeinden haben den Abgabenbehörden des Bundes die anläßlich einer gemeindebehördlichen Prüfung der Kommunalsteuer rechtskräftig festgestellten Bemessungsgrundlagen mitzuteilen. Die Abgabenbehörden des Bundes haben den erhebungsberechtigten Gemeinden die anläßlich einer abgabenbehördlichen Prüfung des Dienstgeberbeitrags rechtskräftig festgestellten Bemessungsgrundlagen mitzuteilen.
+(2) Die in einer Gemeinde zum 31. Dezember eines jeden Jahres erfaßten Dienstgeber sowie die Summe der ihnen für dieses Jahr gebarungsmäßig vorgeschriebenen Dienstgeberbeiträge sind der jeweiligen Gemeinde von der Bundesfinanzverwaltung bis 15. Februar des Folgejahres bekanntzugeben. Eine Bekanntgabe dieser Daten hat erstmalig für das Kalenderjahr 1993 bis 15. Februar 1994 zu erfolgen.
+
+## § 15
+<!-- {"label":"§ 15","id":"NOR12052711","since":"1993-12-01"} -->
+
+Strafbestimmungen
+§ 15. (1) Handlungen oder Unterlassungen, durch welche die Kommunalsteuer verkürzt wird, sind als Verwaltungsübertretungen mit Geldstrafe bis zum Zweifachen des verkürzten Betrages, höchstens aber mit 800 000 S, zu bestrafen; für den Fall der Uneinbringlichkeit der Geldstrafe ist eine Ersatzfreiheitsstrafe bis zu sechs Wochen festzusetzen.
+(2) Wer die Kommunalsteuer nicht bis zum Zeitpunkt der Fälligkeit entrichtet oder die Steuererklärung nicht termingemäß einreicht, begeht eine Verwaltungsübertretung und ist, soweit die Tat nicht nach Abs. 1 zu bestrafen ist, mit Geldstrafen bis zu 6 000 S zu bestrafen; für den Fall der Uneinbringlichkeit der Geldstrafe ist eine Ersatzfreiheitsstrafe bis zu zwei Wochen festzusetzen.
+(3) Die Ahndung der Verwaltungsübertretungen richtet sich nach dem Verwaltungsstrafgesetz 1991.
+
+## § 16
+<!-- {"label":"§ 16","id":"NOR12052712","since":"1993-12-01"} -->
+
+Inkrafttreten
+§ 16. (1) Die Bestimmungen dieses Bundesgesetzes sind erstmals für den Monat Jänner 1994 anzuwenden.
+(2) In anderen Bundesgesetzen vorgesehene Befreiungen von bundesgesetzlich geregelten Abgaben gelten nicht für die Kommunalsteuer mit der Maßgabe, daß die auf völkerrechtlichen Verträgen beruhenden sowie internationalen Organisationen eingeräumten Begünstigungen unberührt bleiben.
+
+## § 17
+<!-- {"label":"§ 17","id":"NOR12052713","since":"1993-12-01"} -->
+
+**Vollziehung**
+§ 17. Mit der Vollziehung dieses Bundesgesetzes ist der Bundesminister für Finanzen betraut.
