@@ -99,7 +99,7 @@ Erbringung von Leistungen und Schaffung der dafür erforderlichen Voraussetzunge
 (7) Eigentumsübertragungen und sonstige Änderungen, die auf Grund des vorliegenden Bundesgesetzes erfolgen, lösen die Rechtsfolgen des § 12a Abs. 3 MRG keinesfalls aus.
 
 ## § 11
-<!-- {"label":"§ 11","id":"NOR12157291","since":"1996-12-21","amended_by":"BGBl. Nr. 797/1996"} -->
+<!-- {"label":"§ 11","id":"NOR12157648","since":"1997-08-15","amended_by":"BGBl. I Nr. 97/1997"} -->
 
 **Post und Telekombeteiligungsverwaltungsgesellschaft**
 § 11. (1) Mit Inkrafttreten dieses Bundesgesetzes wird die „Post und Telekombeteiligungsverwaltungsgesellschaft“ als Gesellschaft mit beschränkter Haftung errichtet. Die Anteilsrechte der Post und Telekombeteiligungsverwaltungsgesellschaft werden vom Bundesminister für Finanzen verwaltet. Die Gesellschaft führt die Firma „Post und Telekombeteiligungsverwaltungsgesellschaft“. Die Bezeichnung kann als „PTBG“ abgekürzt werden.
@@ -108,6 +108,21 @@ Erbringung von Leistungen und Schaffung der dafür erforderlichen Voraussetzunge
 (4) Die Organe der Post und Telekombeteiligungsverwaltungsgesellschaft sind der Vorstand, der Aufsichtsrat und die Generalversammlung.
 (5) Der Vorstand der Gesellschaft besteht aus zwei Mitgliedern, die vom Bundesminister für Finanzen auf höchstens sechs Jahre bestellt werden. Ihre Funktionen sind öffentlich auszuschreiben; hierbei finden die Bestimmungen des Bundesgesetzes vom 8. Oktober 1982 über die öffentliche Ausschreibung von Funktionen in Kapitalgesellschaften, an denen Bund, Länder oder Gemeinden beteiligt sind, BGBl. Nr. 521, Anwendung.
 (6) Der Aufsichtsrat besteht aus sechs Mitgliedern, sofern die Gesellschaft neben dem Vorstand auch andere Arbeitnehmer beschäftigt, sonst aus vier Mitgliedern. Der Bundesminister für Finanzen bestellt vier Mitglieder. Sofern die Gesellschaft neben dem Vorstand auch andere Arbeitnehmer beschäftigt, entsendet zwei Mitglieder die betriebliche Arbeitnehmervertretung aus ihrem Kreis. Die Bestellung der Aufsichtsratsmitglieder erfolgt auf sechs Jahre.
+(7) Wird ein Vorstandsmitglied der Gesellschaft in Aufsichtsräte von mehreren Aktiengesellschaften oder Gesellschaften mit beschränkter Haftung, an denen die Gesellschaft direkt oder indirekt eine Beteiligung hält, gewählt, so werden diese Sitze nur als ein Sitz gerechnet. Diese Bestimmung darf aber nicht dazu führen, daß jemand mehr als 20 Aufsichtsratssitze inne hat.
+
+## § 11a
+<!-- {"label":"§ 11a","id":"NOR12157649","since":"1997-08-15","amended_by":"BGBl. I Nr. 97/1997"} -->
+
+§ 11a. (1) Der Vorstand hat nach Befassung des Aufsichtsrates der Generalversammlung Privatisierungskonzepte vorzulegen. Diese Privatisierungskonzepte haben insbesondere die Art und das Ausmaß sowie die Termine der geplanten Privatisierungen zu enthalten.
+(2) Der Bundesminister für Finanzen hat vor einem Beschluß der Generalversammlung über ein Privatisierungskonzept die Zustimmung der Bundesregierung zu diesem Privatisierungskonzept einzuholen.
+
+## § 11b
+<!-- {"label":"§ 11b","id":"NOR12157650","since":"1997-08-15","amended_by":"BGBl. I Nr. 97/1997"} -->
+
+§ 11b. (1) Jeder Bewerber ist vertraglich dazu zu verpflichten, Informationen, welche die zu privatisierende Beteiligung betreffen und die ihm während des Privatisierungsprozesses offengelegt werden, vertraulich zu behandeln und ausschließlich für die Teilnahme am Privatisierungsverfahren zu verwenden.
+(2) Die Vorstände der Gesellschaften, an denen zu privatisierende Beteiligungen bestehen, sind verpflichtet, die für die Privatisierung erforderlichen Informationen zu erteilen, soweit dadurch keine wesentlichen Interessen des eigenen Unternehmens gefährdet werden.
+(3) Der Zuschlag bedarf der Zustimmung der Generalversammlung, wenn die Privatisierung nicht über die Börse erfolgt. Die Republik Österreich wird bei der Beschlußfassung über diese Angelegenheit durch den Bundesminister für Finanzen und den Bundesminister für wirtschaftliche Angelegenheiten vertreten.
+(4) Der Vorstand hat dem Bundesminister für Finanzen über die erfolgte Veräußerung zu berichten; der Bundesminister für Finanzen hat diesen Bericht der Bundesregierung zur Kenntnis zu bringen und darüber dem Hauptausschuß des Nationalrates zu berichten.
 
 ## § 12
 <!-- {"label":"§ 12","id":"NOR12156872","since":"1996-05-01"} -->
