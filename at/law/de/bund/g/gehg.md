@@ -2787,7 +2787,7 @@ Diese weiteren Gehaltsstufen sind bei der Beurteilung des Anspruches auf eine Di
 § 89. Auf Personen, die in einem öffentlich-rechtlichen Dienstverhältnis zu Fonds, Stiftungen oder Anstalten stehen, die von Organen des Bundes oder von Personen (Personengemeinschaften) verwaltet werden, die hiezu von Organen des Bundes bestellt sind, sind die Bestimmungen dieses Bundesgesetzes dem Sinne nach so weit anzuwenden, als nicht etwas anderes bestimmt ist.
 
 ## § 90
-<!-- {"label":"§ 90","id":"NOR12107211","since":"1993-05-27","amended_by":"BGBl. Nr. 334/1993"} -->
+<!-- {"label":"§ 90","id":"NOR12107487","since":"1993-07-31","amended_by":"BGBl. Nr. 519/1993"} -->
 
 § 90. (1) Dieses Bundesgesetz tritt - unbeschadet der Vorschrift des § 91 - am 1. Feber 1956 in Kraft.
 (2) Es treten in Kraft:
@@ -2884,7 +2884,7 @@ Artikel II
 Die besoldungsrechtliche Stellung des Beamten, der sowohl am 31. März als auch am 1. April 1986 ordentlicher Universitäts(Hochschul)professor des Dienststandes ist, ist mit Wirkung vom 1. April 1986 um ein Jahr zu verbessern. Diese Verbesserung gilt jedoch nicht für die im § 50a Abs. 1 des Gehaltsgesetzes 1956 vorgesehene Dienstzeit von 15 Jahren.
 
 ## Art. 3
-<!-- {"label":"Art. 3","id":"NOR12161393","since":"1985-01-01"} -->
+<!-- {"label":"Art. 3","id":"NOR12161573","since":"1993-07-31"} -->
 
 Artikel III
 (Anm.: Zu den §§ 48, 55 und 56 des Gehaltsgesetzes 1956, BGBl. Nr. 54)
@@ -3073,6 +3073,16 @@ durchzuführen.
 **Artikel X**
 **(Anm.: aus BGBl. Nr. 372/1989, zu § 55 Abs. 1, BGBl. Nr. 54/1956)**
 Ergänzungszulagen gemäß Artikel VII, VIII und IX treten an die Stelle allfälliger Dienstzulagen, die in einem Unterschiedsbetrag zwischen dem Gehalt (Monatsentgelt) der Verwendungs(Entlohnungs)gruppe L 2a 1 (l 2a 1) und dem Gehalt (Monatsentgelt) der Verwendungs(Entlohnungs)gruppe L 2a 2 (l 2a 2) bemessen sind.
+
+## Art. 12
+<!-- {"label":"Art. 12","id":"NOR12161571","since":"1993-07-31","amended_by":"BGBl. Nr. 518/1993"} -->
+
+Artikel XII
+(Anm.: Zu den §§ 15 bis 20d des Gehaltsgesetzes 1956,
+BGBl. Nr. 54/1956)
+(1) Nebengebühren, die für Beamte bestimmter Verwendungen oder in bestimmten Verwendungsbereichen vor dem 1. Dezember 1972 eingeführt und bis zum 30. Juni 1988 gezahlt worden sind, gebühren diesen Beamten weiter, sofern sie nicht durch Nebengebühren auf Grund der §§ 16 bis 20d des Gehaltsgesetzes 1956 oder durch andere besoldungsrechtliche Regelungen ersetzt werden. Dies gilt auch für Beamte, die in diesen Verwendungsbereichen nach dem 30. November 1972 zu den gleichen Verwendungen herangezogen worden sind oder herangezogen werden.
+(2) Nebengebühren, die nach Art. VI Abs. 1 der 24. Gehaltsgesetz-Novelle, BGBl. Nr. 214/1972, bisher weitergezahlt worden sind, sind auf Ansprüche nach Abs. 1 anzurechnen. Art. VI der 24. Gehaltsgesetz-Novelle wird aufgehoben; Art. IV der 1. Nebengebührenzulagengesetz-Novelle, BGBl. Nr. 22/1973, ist auf die unter Abs. 1 fallenden Nebengebühren weiter anzuwenden.
+(3) Die Ansprüche nach Abs. 1 sind ab 1. Juli 1988 mit jenem Schillingbetrag oder mit jenem Hundertsatz des Gehaltes der Gehaltsstufe 2 der Dienstklasse V der Beamten der Allgemeinen Verwaltung zu bemessen, mit denen sie für den Juni 1988 zu bemessen waren. Ansprüche nach Abs. 1, die bis zum 1. Juli 1988 nach den individuellen Bezügen bemessen worden sind, sind weiterhin auf diese Weise zu bemessen.
 
 ## Art. 13
 <!-- {"label":"Art. 13","id":"NOR12161388","since":"1985-01-01"} -->
