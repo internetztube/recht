@@ -612,13 +612,13 @@ Rechtsmittel.
 (2) Rechtsmittel gegen Beschlüsse, womit der Konkurs eröffnet wird, haben keine aufschiebende Wirkung.
 
 ## § 72
-<!-- {"label":"§ 72","id":"NOR12023313","since":"1992-03-01","amended_by":"BGBl. Nr. 628/1991"} -->
+<!-- {"label":"§ 72","id":"NOR12037591","since":"1994-07-01","amended_by":"BGBl. Nr. 314/1994"} -->
 
 Konkurshindernisse.
 §72.
 (1) Ist nur ein persönlicher Gläubiger vorhanden, reicht aber das Vermögen zur Deckung der Kosten des Konkursverfahrens voraussichtlich hin, so ist dem Antrage auf Konkurseröffnung dennoch stattzugeben, wenn der Antragsteller den Bestand eines Anfechtungsanspruches glaubhaft macht. Vor Abweisung des Antrages ist der Antragsteller einzuvernehmen.
 (2) Fehlt es an einem zur Deckung der Kosten des Konkursverfahrens voraussichtlich hinreichenden Vermögen, so ist der Konkurs dennoch zu eröffnen, wenn der Antragsteller einen Anfechtungsanspruch glaubhaft macht oder auf Anordnung des Gerichtes innerhalb einer bestimmten Frist einen von diesem zu bestimmenden Betrag zur Deckung der Kosten vorschußweise erlegt. Einen solchen Kostenvorschuß kann das Gericht auch dann fordern, wenn ein Anfechtungsanspruch glaubhaft gemacht wird. Wenn der Vorschuß nicht rechtzeitig erlegt wird, ist der Antrag sofort abzuweisen; darauf ist der Antragsteller zugleich mit der Anordnung aufmerksam zu machen. Die Anordnung des Kostenvorschusses erfolgt durch Beschluß; dieser ist auch jedem bevorrechteten Gläubigerschutzverband zuzustellen. Er ist nicht abgesondert anfechtbar und nicht vollstreckbar. Erlegt der Antragsteller den Kostenvorschuß rechtzeitig, so kann er dessen Ersatz nur als Masseforderung geltend machen.
-(3) Wird der Konkurs mangels hinreichenden Vermögens nicht eröffnet, so ist der Beschluß nach dem Eintritt seiner Rechtskraft öffentlich bekanntzumachen (§79 Abs.1) und dem Arbeitsamt (§75 Abs.3 Z7) sowie jedem bevorrechteten Gläubigerschutzverband zuzustellen. Der Schuldner hat auf Antrag eines Gläubigers ein Vermögensverzeichnis vorzulegen und vor Gericht zu unterfertigen (§§100, 101). Kommt hiebei Vermögen zum Vorschein, so kann ungeachtet des §70 Abs.3 die Konkurseröffnung neuerlich beantragt werden.
+(3) Wird der Konkurs mangels hinreichenden Vermögens nicht eröffnet, so ist der Beschluß nach dem Eintritt seiner Rechtskraft öffentlich bekanntzumachen (§79 Abs.1) und dem Bundesamt für Soziales und Behindertenwesen (§75 Abs.3 Z7) sowie jedem bevorrechteten Gläubigerschutzverband zuzustellen. Der Schuldner hat auf Antrag eines Gläubigers ein Vermögensverzeichnis vorzulegen und vor Gericht zu unterfertigen (§§100, 101). Kommt hiebei Vermögen zum Vorschein, so kann ungeachtet des §70 Abs.3 die Konkurseröffnung neuerlich beantragt werden.
 
 ## § 73
 <!-- {"label":"§ 73","id":"NOR12023314","since":"1983-01-01","amended_by":"BGBl. Nr. 370/1982"} -->
@@ -647,7 +647,7 @@ Bekanntmachung der Eröffnung des Konkurses.
 (3) Die erste Gläubigerversammlung ist in der Regel nicht über vierzehn Tage, die Anmeldungsfrist in der Regel auf dreißig bis neunzig Tage nach der Konkurseröffnung und die allgemeine Prüfungstagsatzung in der Regel auf vierzehn Tage nach Ablauf der Anmeldungsfrist anzuordnen.
 
 ## § 75
-<!-- {"label":"§ 75","id":"NOR12023316","since":"1991-01-01","amended_by":"BGBl. Nr. 10/1991"} -->
+<!-- {"label":"§ 75","id":"NOR12037592","since":"1994-07-01","amended_by":"BGBl. Nr. 314/1994"} -->
 
 §75. (1) Das Edikt ist anzuschlagen:
 - 1. am Tag der Konkurseröffnung an der Gerichtstafel des Konkursgerichts; eine Bestätigung über den Vollzug dieser Anordnung ist bei den Akten aufzubewahren;
@@ -664,16 +664,16 @@ Bekanntmachung der Eröffnung des Konkurses.
 - 3. der Finanzprokuratur;
 - 4. jedem bevorrechteten Gläubigerschutzverband;
 - 5. dem nach der Anschrift des Gemeinschuldners und dem Sitz des Unternehmens (der Niederlassung) örtlich zuständigen Finanzamt mit allgemeinem Aufgabenkreis, wenn jedoch der Gemeinschuldner eine juristische Person ist, die ihren Sitz in Wien hat, dem Finanzamt für Körperschaften in Wien;
-- 6. dem nach dem Sitz des Unternehmens (der Niederlassung) örtlich zuständigen Landesarbeitsamt;
-- 7. dem nach §5 Abs.1 Insolvenz-Entgeltsicherungsgesetz zuständigen Arbeitsamt.
+- 6. der nach dem Sitz des Unternehmens (der Niederlassung) örtlich zuständigen Landesgeschäftsstelle des Arbeitsmarktservice;
+- 7. dem nach §5 Abs.1 Insolvenz-Entgeltsicherungsgesetz zuständigen Bundesamt für Soziales und Behindertenwesen.
 (4) Ausfertigungen des Ediktes sind, wenn der Gemeinschuldner Unternehmer ist, der für ihn und der für seine Arbeitnehmer zuständigen gesetzlichen Interessenvertretung zuzustellen. Hat der Gemeinschuldner das Vermögensverzeichnis und die Bilanz (§100) bereits vorgelegt, so sind sie anzuschließen.
 
 ## § 76
-<!-- {"label":"§ 76","id":"NOR12023317","since":"1983-01-01","amended_by":"BGBl. Nr. 370/1982"} -->
+<!-- {"label":"§ 76","id":"NOR12037593","since":"1994-07-01","amended_by":"BGBl. Nr. 314/1994"} -->
 
 **Anhörung der gesetzlichen Interessenvertretungen**
 **und des Landesarbeitsamts**
-§76. Die gesetzlichen Interessenvertretungen (§75 Abs.4) und das Landesarbeitsamt (§75 Abs.3 Z6) können sich innerhalb dreier Wochen über die im §81 Abs.1 bezeichneten Umstände äußern. Die Äußerungen sind dem Masseverwalter und dem Gläubigerausschuß zur Kenntnis zu bringen. Wenn die hiefür notwendigen Abschriften beigebracht werden, sind die Äußerungen auf Verlangen der Äußerungsberechtigten auch den Gläubigern zuzustellen.
+§76. Die gesetzlichen Interessenvertretungen (§75 Abs.4) und das Bundesamt für Soziales und Behindertenwesen sowie die Landesgeschäftsstelle des Arbeitsmarktservice (§75 Abs.3 Z6) können sich innerhalb dreier Wochen über die im §81 Abs.1 bezeichneten Umstände äußern. Die Äußerungen sind dem Masseverwalter und dem Gläubigerausschuß zur Kenntnis zu bringen. Wenn die hiefür notwendigen Abschriften beigebracht werden, sind die Äußerungen auf Verlangen der Äußerungsberechtigten auch den Gläubigern zuzustellen.
 
 ## § 77
 <!-- {"label":"§ 77","id":"NOR12023318","since":"1991-01-01","amended_by":"BGBl. Nr. 10/1991"} -->
@@ -931,11 +931,11 @@ Vermögensverzeichnis und Bilanz.
 (3) Absonderungsgläubiger, die ihre Forderungen auch als Konkursgläubiger geltend machen, haben den Sachverhalt unter genauer Angabe des Gegenstandes der Absonderung darzulegen und anzugeben, bis zu welchem Betrage ihre Forderungen voraussichtlich durch das Absonderungsrecht gedeckt sind.
 
 ## § 104
-<!-- {"label":"§ 104","id":"NOR12023346","since":"1983-01-01","amended_by":"BGBl. Nr. 370/1982"} -->
+<!-- {"label":"§ 104","id":"NOR12037594","since":"1994-07-01","amended_by":"BGBl. Nr. 314/1994"} -->
 
 Einbringung und Behandlung der Anmeldungen.
 §104.
-(1) Die Forderungen sind beim Konkursgericht schriftlich oder mündlich zu Protokoll anzumelden. Der schriftlichen Anmeldung kann der Antrag auf Insolvenz-Ausfallgeld beigefügt werden. Diesen hat das Gericht ohne weitere Prüfung unverzüglich dem zur Entscheidung zuständigen Arbeitsamt zu übersenden; das zur Vorlage beim Arbeitsamt bestimmte, mit dem gerichtlichen Eingangsvermerk versehene Stück der Forderungsanmeldung ist anzuschließen.
+(1) Die Forderungen sind beim Konkursgericht schriftlich oder mündlich zu Protokoll anzumelden. Der schriftlichen Anmeldung kann der Antrag auf Insolvenz-Ausfallgeld beigefügt werden. Diesen hat das Gericht ohne weitere Prüfung unverzüglich dem zur Entscheidung zuständigen Bundesamt für Soziales und Behindertenwesen zu übersenden; das zur Vorlage beim Bundesamt für Soziales und Behindertenwesen bestimmte, mit dem gerichtlichen Eingangsvermerk versehene Stück der Forderungsanmeldung ist anzuschließen.
 (2) Mit der Anmeldung im Konkurs einer Handelsgesellschaft kann die Anmeldung derselben Forderung im Konkurs der Gesellschafter vereinigt werden.
 (3) Schriftliche Anmeldungen sind in doppelter Ausfertigung zu überreichen. Von den in Urschrift vorgelegten Beilagen ist eine Abschrift anzuschließen. Konkursgläubiger, die im Ausland ihren Wohnsitz oder ihre Niederlassung haben, müssen einen im Inlande wohnenden Zustellungsbevollmächtigten namhaft machen, widrigens ihnen ein solcher auf ihre Gefahr und Kosten vom Konkursgericht zu bestellen ist.
 (4) Die zweite Ausfertigung der schriftlichen Anmeldungen und amtliche Abschriften der zu Protokoll gegebenen Anmeldungen sowie Abschriften der Beilagen sind dem Masseverwalter zuzustellen. Im Anschlußkonkurs hat der Ausgleichsverwalter die früher bezeichneten, ihm vom Ausgleichsgericht zugestellten Schriftstücke dem Masseverwalter zu übergeben.
