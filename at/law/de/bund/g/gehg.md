@@ -1822,10 +1822,11 @@ Sie beträgt:
 --------------------------------+------------------------------------
 in der Verwendungsgruppe I Schilling
 --------------------------------+------------------------------------
-W 3 I 624
-W 2 I 731
-W 1 I 837
-(2) Von der Wachdienstzulage und dem der Wachdienstzulage entsprechenden Teil der Sonderzahlung ist der Pensionsbeitrag zu entrichten.
+W 3 642
+W 2 752
+W 1 861
+(2) Für den Wachebeamten, der auf Grund seiner Ausbildung zur Verwendung als Pilot befähigt ist und als solcher im Rahmen des Exekutivdienstes regelmäßig zu Einsatzflügen herangezogen wird, erhöht sich die Wachdienstzulage um das 6,3fache des im § 73b Abs. 1 genannten Betrages.
+(3) Von der Wachdienstzulage und dem der Wachdienstzulage entsprechenden Teil der Sonderzahlung ist der Pensionsbeitrag zu entrichten.
 
 ## § 75
 <!-- {"label":"§ 75","id":"NOR12101803","since":"1986-01-01","amended_by":"BGBl. Nr. 295/1985"} -->
