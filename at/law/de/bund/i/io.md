@@ -754,7 +754,7 @@ Bekanntmachung der Eröffnung des Konkurses.
 (3) Die erste Gläubigerversammlung ist in der Regel nicht über 14 Tage, die allgemeine Prüfungstagsatzung in der Regel auf 60 bis 90 Tage nach der Konkurseröffnung und die Anmeldungsfrist in der Regel auf 14 Tage vor der allgemeinen Prüfungstagsatzung anzuordnen.
 
 ## § 75
-<!-- {"label":"§ 75","id":"NOR12041151","since":"1999-07-23","amended_by":"BGBl. I Nr. 123/1999"} -->
+<!-- {"label":"§ 75","id":"NOR12041196","since":"2000-01-01","amended_by":"BGBl. I Nr. 123/1999"} -->
 
 §75. (1) Ausfertigungen des Ediktes sind zuzustellen:
 - 1. jedem Konkursgläubiger, dessen Anschrift bekannt ist;
@@ -769,11 +769,10 @@ Bekanntmachung der Eröffnung des Konkurses.
 (2) Ausfertigungen des Ediktes sind, wenn der Gemeinschuldner Unternehmer ist, der für ihn und der für seine Arbeitnehmer zuständigen gesetzlichen Interessenvertretung zuzustellen. Hat der Gemeinschuldner das Vermögensverzeichnis und die Bilanz (§100) bereits vorgelegt, so sind sie anzuschließen.
 
 ## § 76
-<!-- {"label":"§ 76","id":"NOR12039495","since":"1997-10-01","amended_by":"BGBl. I Nr. 114/1997"} -->
+<!-- {"label":"§ 76","id":"NOR12040942","since":"2000-01-01","amended_by":"BGBl. I Nr. 73/1999"} -->
 
-**Anhörung der gesetzlichen Interessenvertretungen**
-**und des Landesarbeitsamts**
-§76. Die gesetzlichen Interessenvertretungen (§75 Abs.2) und das Bundesamt für Soziales und Behindertenwesen sowie die Landesgeschäftsstelle des Arbeitsmarktservice (§75 Abs.1 Z6) können sich innerhalb dreier Wochen über die im §81a Abs.1 bezeichneten Umstände äußern. Die Äußerungen sind dem Masseverwalter und dem Gläubigerausschuß zur Kenntnis zu bringen. Wenn die hiefür notwendigen Abschriften beigebracht werden, sind die Äußerungen auf Verlangen der Äußerungsberechtigten auch den Gläubigern zuzustellen.
+**Anhörung der gesetzlichen Interessenvertretungen und des Landesarbeitsamts**
+§76. Die gesetzlichen Interessenvertretungen (§75 Abs.2) und das Bundesamt für Soziales und Behindertenwesen sowie die Landesgeschäftsstelle des Arbeitsmarktservice können sich innerhalb dreier Wochen über die im §81a Abs.1 bezeichneten Umstände äußern. Die Äußerungen sind dem Masseverwalter und dem Gläubigerausschuß zur Kenntnis zu bringen. Wenn die hiefür notwendigen Abschriften beigebracht werden, sind die Äußerungen auf Verlangen der Äußerungsberechtigten auch den Gläubigern zuzustellen.
 
 ## § 77
 <!-- {"label":"§ 77","id":"NOR12023318","since":"1991-01-01","amended_by":"BGBl. Nr. 10/1991"} -->
@@ -1235,16 +1234,16 @@ Die Bestimmungen der §§110 und 112 gelten auch für die Fortsetzung und Entsch
 (4) (Anm.: aufgehoben durch BGBl.I Nr.114/1997)
 
 ## § 114a
-<!-- {"label":"§ 114a","id":"NOR12039505","since":"1997-10-01","amended_by":"BGBl. I Nr. 114/1997"} -->
+<!-- {"label":"§ 114a","id":"NOR12040950","since":"2000-01-01","amended_by":"BGBl. I Nr. 73/1999"} -->
 
 **Fortführung des Unternehmens**
 §114a. (1) Der Masseverwalter hat das Unternehmen bis zur Berichtstagsatzung fortzuführen, es sei denn, es ist offenkundig, daß eine Fortführung des Unternehmens zu einer Erhöhung des Ausfalls führen wird, den die Konkursgläubiger erleiden. Solange das Unternehmen fortgeführt wird, kann es nur als Ganzes und nur dann veräußert werden, wenn der Verkauf offenkundig dem gemeinsamen Interesse der Konkursgläubiger entspricht.
 (2) Der Masseverwalter kann ein Unternehmen oder einzelne Unternehmensbereiche nur nach Bewilligung durch das Konkursgericht schließen oder wiedereröffnen. Vor der Beschlußfassung hierüber hat das Gericht den Gläubigerausschuß sowie, wenn es rechtzeitig möglich ist, auch den Gemeinschuldner und sonstige Auskunftspersonen (§173 Abs.5) zu vernehmen. Waren das Unternehmen oder einzelne Unternehmensbereiche zur Zeit der Konkurseröffnung bereits geschlossen, bestehen aber noch aufrechte Arbeitsverhältnisse und kommt es zu keiner Wiedereröffnung, so hat das Gericht dies mit Beschluß festzustellen.
-(3) Beschlüsse des Gerichts über die Schließung, die Wiedereröffnung und die Feststellung, daß das bereits geschlossene Unternehmen geschlossen bleibt, sind, wenn sie gleichzeitig mit der Eröffnung des Konkurses gefaßt werden, im Edikt, sonst gesondert, öffentlich bekanntzumachen. Sie sind dem Bundesamt für Soziales und Behindertenwesen und den gesetzlichen Interessenvertretungen zuzustellen.
+(3) Beschlüsse des Gerichts über die Schließung, die Wiedereröffnung und die Feststellung, daß das bereits geschlossene Unternehmen geschlossen bleibt, sind, wenn sie gleichzeitig mit der Eröffnung des Konkurses gefaßt werden, im Edikt, sonst gesondert, öffentlich bekanntzumachen.
 (4) Können ein Unternehmen oder einzelne Unternehmensbereiche nicht fortgeführt werden, so hat der Gläubigerausschuß auf Vorschlag des Masseverwalters und mit Genehmigung des Gerichts die für die Beteiligten günstigste Art der Verwertung des Unternehmens oder einzelner Unternehmensbereiche zu bestimmen; hiebei ist stets zu prüfen, ob statt der Abwicklung des Vermögens eine andere Art der Verwertung, insbesondere die Gesamtveräußerung des Unternehmens oder einzelner Unternehmensbereiche, vorteilhafter ist.
 
 ## § 114b
-<!-- {"label":"§ 114b","id":"NOR12040951","since":"1999-05-01","amended_by":"BGBl. I Nr. 73/1999"} -->
+<!-- {"label":"§ 114b","id":"NOR12040952","since":"2000-01-01","amended_by":"BGBl. I Nr. 73/1999"} -->
 
 **Inhalt der Berichtstagsatzung**
 §114b. (1) Der Masseverwalter hat in der Berichtstagsatzung zu berichten, ob die Voraussetzungen für eine sofortige Schließung des gesamten Unternehmens oder einzelner Unternehmensbereiche, eine auf bestimmte Zeit befristete Fortführung oder eine Fortführung auf einstweilen unbestimmte Zeit gegeben sind sowie ob ein Zwangsausgleich dem gemeinsamen Interesse der Konkursgläubiger entspricht und ob dessen Erfüllung voraussichtlich möglich sein wird. In der Begründung seines Berichts hat der Masseverwalter in einer der Größe und Bedeutung des Falles angemessenen Weise auf die Markt-, Unternehmens- und Finanzlage einzugehen.
@@ -1492,12 +1491,12 @@ Nach der Schlußverteilung freiwerdendes oder zum Vorschein kommendes Konkursver
 (4) Konkursgläubiger, die weniger als 100S erhalten würden, sind nicht zu berücksichtigen. Dieser Betrag erhöht die den anderen Konkursgläubigern zukommenden Beträge.
 
 ## § 139
-<!-- {"label":"§ 139","id":"NOR12039516","since":"1997-10-01","amended_by":"BGBl. I Nr. 114/1997"} -->
+<!-- {"label":"§ 139","id":"NOR12040957","since":"2000-01-01","amended_by":"BGBl. I Nr. 73/1999"} -->
 
-Aufhebung des Konkurses.
-§139.
+**Aufhebung des Konkurses.**
+**§139.**
 (1) Ist der Vollzug der Schlußverteilung nachgewiesen, so ist der Konkurs vom Konkursgerichte aufzuheben.
-(2) Für die Aufhebung des Konkurses gelten die Vorschriften des §79. Der Beschluß ist dem Bundesamt für Soziales und Behindertenwesen zuzustellen.
+(2) Für die Aufhebung des Konkurses gelten die Vorschriften des §79. Der Eintritt der Rechtskraft des Beschlusses über die Aufhebung des Konkurses nach dieser und den sonstigen Bestimmungen ist in der Insolvenzdatei anzumerken.
 
 ## § 140
 <!-- {"label":"§ 140","id":"NOR12039517","since":"1997-10-01","amended_by":"BGBl. I Nr. 114/1997"} -->
@@ -1622,12 +1621,12 @@ Rechte der Masse- und Konkursgläubiger.
 Die Rechte der Konkursgläubiger gegen Bürgen oder Mitschuldner des Gemeinschuldners sowie gegen Rückgriffsverpflichtete können ohne ausdrückliche Zustimmung der Berechtigten durch den Ausgleich nicht beschränkt werden.
 
 ## § 152
-<!-- {"label":"§ 152","id":"NOR12039521","since":"1997-10-01","amended_by":"BGBl. I Nr. 114/1997"} -->
+<!-- {"label":"§ 152","id":"NOR12040959","since":"2000-01-01","amended_by":"BGBl. I Nr. 73/1999"} -->
 
 Gerichtliche Bestätigung des Ausgleiches.
 §152.
 (1) Der Ausgleich bedarf der Bestätigung durch das Konkursgericht.
-(2) Die Entscheidung des Konkursgerichts über die Bestätigung des Ausgleichs ist allen Konkursgläubigern, den übrigen Beteiligten und dem Bundesamt für Soziales und Behindertenwesen zuzustellen. Wird der Ausgleich bestätigt, so hat die Entscheidung dessen wesentliche Bestimmungen anzugeben; sie ist öffentlich bekanntzumachen.
+(2) Die Entscheidung des Konkursgerichts über die Bestätigung des Ausgleichs ist allen Konkursgläubigern und den übrigen Beteiligten zuzustellen. Wird der Ausgleich bestätigt, so hat die Entscheidung dessen wesentliche Bestimmungen anzugeben; sie ist öffentlich bekanntzumachen.
 
 ## § 153
 <!-- {"label":"§ 153","id":"NOR12023396","since":"1983-01-01","amended_by":"BGBl. Nr. 370/1982"} -->
@@ -1845,11 +1844,11 @@ Ausgleich im Konkurs eines persönlich haftenden Gesellschafters.
 (2) Der ausdrücklichen Zustimmung eines Gläubigers bedarf es nicht, wenn seine Forderung befriedigt oder sichergestellt worden ist oder wenn bei bestrittenen Forderungen die Klagefrist abgelaufen und die Klage nicht spätestens an dem Tage, an dem die Aufhebung des Konkurses beantragt wird, angebracht worden ist.
 
 ## § 168
-<!-- {"label":"§ 168","id":"NOR12039524","since":"1997-10-01","amended_by":"BGBl. I Nr. 114/1997"} -->
+<!-- {"label":"§ 168","id":"NOR12040962","since":"2000-01-01","amended_by":"BGBl. I Nr. 73/1999"} -->
 
-Verfügungen bei Aufhebung des Konkurses.
-§168.
-Für die Aufhebung des Konkurses gemäß §§166 oder 167 gelten die Vorschriften des §79. Der Beschluß ist dem Bundesamt für Soziales und Behindertenwesen zuzustellen.
+**Verfügungen bei Aufhebung des Konkurses.**
+**§168.**
+Für die Aufhebung des Konkurses gemäß §§166 oder 167 gelten die Vorschriften des §79.
 
 ## § 169
 <!-- {"label":"§ 169","id":"NOR12023421","since":"1989-08-01","amended_by":"BGBl. Nr. 343/1989"} -->
