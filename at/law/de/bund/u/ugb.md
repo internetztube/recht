@@ -12,6 +12,25 @@ language_status: "official"
 
 # Unternehmensgesetzbuch
 
+## § 1
+<!-- {"label":"§ 1","id":"NOR12021533","since":"1960-07-28","amended_by":"BGBl. Nr. 153/1960"} -->
+
+Erstes Buch.
+Handelsstand.
+**Erster Abschnitt.**
+**Kaufleute.**
+§ 1. (1) Kaufmann im Sinne dieses Gesetzbuchs ist, wer ein Handelsgewerbe betreibt.
+(2) Als Handelsgewerbe gilt jeder Gewerbebetrieb, der eine der nachstehend bezeichneten Arten von Geschäften zum Gegenstande hat:
+- 1. die Anschaffung und Weiterveräußerung von beweglichen Sachen (Waren) oder Wertpapieren, ohne Unterschied, ob die Waren unverändert oder nach einer Bearbeitung weiter veräußert werden;
+- 2. die Übernahme der Verarbeitung oder Verarbeitung von Waren für Andere, sofern der Betrieb über den Umfang des Handwerks hinausgeht;
+- 3. die Übernahme von Versicherungen gegen Prämie;
+- 4. die Bankier- und Geldwechslergeschäfte;
+- 5. die Übernahme der Beförderung von Gütern oder Reisenden zur See, die Geschäfte der Frachtführer oder der zur Beförderung von Personen zu Lande oder auf Binnengewässern bestimmten Anstalten sowie die Geschäfte der Schleppschiffahrtsunternehmer;
+- 6. die Geschäfte der Kommissionäre, der Spediteure oder der Lagerhalter;
+- 7. die Geschäfte der Handelsvertreter oder der Handelsmäkler;
+- 8. die Verlagsgeschäfte sowie die sonstigen Geschäfte des Buch- oder Kunsthandels;
+- 9. die Geschäfte der Druckereien, sofern ihr Vertrieb über den Umfang des Handwerks hinausgeht.
+
 ## § 6
 <!-- {"label":"§ 6","id":"NOR12021538","since":"1939-03-01"} -->
 
