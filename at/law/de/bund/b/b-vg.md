@@ -536,10 +536,17 @@ Art. 57. (1) Die Mitglieder des Nationalrates dürfen wegen der in Ausübung ihr
 Artikel 58. Die Mitglieder des Bundesrates genießen während der ganzen Dauer ihrer Funktion die Immunität von Mitgliedern des Landtages, der sie entsendet hat.
 
 ## Art. 59
-<!-- {"label":"Art. 59","id":"NOR12007828","since":"1975-01-01","amended_by":"BGBl. Nr. 444/1974"} -->
+<!-- {"label":"Art. 59","id":"NOR12010676","since":"1984-01-01","amended_by":"BGBl. Nr. 611/1983"} -->
 
-Artikel 59. (1) Niemand kann gleichzeitig dem Nationalrat und dem Bundesrat angehören.
-(2) Öffentliche Bedienstete, einschließlich der Angehörigen des Bundesheeres, bedürfen zur Ausübung eines Mandates im Nationalrat oder im Bundesrat keines Urlaubes. Bewerben sie sich um Mandate im Nationalrat, ist ihnen die dazu erforderliche freie Zeit zu gewähren. Das Nähere bestimmen die Dienstesvorschriften.
+Artikel 59. Niemand kann gleichzeitig dem Nationalrat und dem Bundesrat angehören.
+
+## Art. 59a
+<!-- {"label":"Art. 59a","id":"NOR12010547","since":"1984-01-01","amended_by":"BGBl. Nr. 611/1983"} -->
+
+Art. 59a. (1) Öffentlich Bediensteten ist, wenn sie sich um ein Mandat im Nationalrat bewerben oder wenn sie zu Mitgliedern des Nationalrates oder des Bundesrates gewählt wurden, die für die Bewerbung um das Mandat oder für die Ausübung des Mandates erforderliche freie Zeit zu gewähren. Die Dienstbezüge dieser öffentlich Bediensteten sind für die Dauer der Mandatsausübung um 25 vH zu kürzen.
+(2) Für den Fall, daß solche Bedienstete an ihrem bisherigen Arbeitsplatz nicht eingesetzt werden können, haben die Dienstvorschriften anzuordnen, daß ihnen eine zumutbare gleichwertige Tätigkeit zuzuweisen ist.
+(3) Ist die Fortsetzung der Berufstätigkeit von öffentlich Bediensteten, die Mitglieder des Nationalrates oder des Bundesrates sind, aus besonderen Gründen nicht möglich, so sind sie außer Dienst zu stellen; die Dienstvorschriften haben diese Gründe zu bezeichnen. Die Bezüge dieser öffentlich Bediensteten dürfen keinesfalls höher sein, als sie im Fall des Abs. 1 wären.
+(4) Für den Fall von Meinungsverschiedenheiten zwischen dem Dienstgeber und den betroffenen öffentlich Bediensteten über die Zumutbarkeit oder Gleichwertigkeit einer zugewiesenen Tätigkeit oder über die Voraussetzung für die Außerdienststellung zur Ausübung des Mandates haben die Dienstvorschriften vorzusehen, daß der Präsident des Nationalrates oder der Vorsitzende des Bundesrates zu hören ist.
 
 ## Art. 60
 <!-- {"label":"Art. 60","id":"NOR12010215","since":"1982-10-01","amended_by":"BGBl. Nr. 354/1982"} -->
@@ -819,7 +826,7 @@ Artikel 93. Amnestien wegen gerichtlich strafbarer Handlungen werden durch Bunde
 Artikel 94. Die Justiz ist von der Verwaltung in allen Instanzen getrennt.
 
 ## Art. 95
-<!-- {"label":"Art. 95","id":"NOR12008923","since":"1978-01-01","amended_by":"BGBl. Nr. 539/1977"} -->
+<!-- {"label":"Art. 95","id":"NOR12010548","since":"1984-01-01","amended_by":"BGBl. Nr. 611/1983"} -->
 
 Viertes Hauptstück.
 Gesetzgebung und Vollziehung der Länder.
@@ -827,7 +834,7 @@ A. Allgemeine Bestimmungen.
 Artikel 95. (1) Die Gesetzgebung der Länder wird von den Landtagen ausgeübt. Deren Mitglieder werden auf Grund des gleichen, unmittelbaren, geheimen und persönlichen Verhältniswahlrechtes aller nach den Landtagswahlordnungen wahlberechtigten männlichen und weiblichen Bundesbürger gewählt, die im Land ihren ordentlichen Wohnsitz haben. Die Bestimmungen des Artikels 26, Absatz 1, letzter Satz, finden sinngemäß Anwendung; die Gründe, aus denen die Nichtteilnahme an der Wahl als entschuldigt gilt, dürfen nicht weiter gezogen sein als in der Wahlordnung zum Nationalrat.
 (2) Die Landtagswahlordnungen dürfen die Bedingungen des aktiven und passiven Wahlrechtes nicht enger ziehen als die Wahlordnung zum Nationalrat.
 (3) Die Wähler üben ihr Wahlrecht in Wahlkreisen aus, von denen jeder ein geschlossenes Gebiet umfassen muß. Die Zahl der Abgeordneten ist auf die Wahlkreise im Verhältnis der Bürgerzahl zu verteilen. Eine Gliederung der Wählerschaft in andere Wahlkörper ist nicht zulässig.
-(4) Öffentlichen Bediensteten, einschließlich der Angehörigen des Bundesheeres, ist, im Falle sie sich um ein Mandat in einem Landtage bewerben oder zu Abgeordneten eines Landtages gewählt werden, die für die Bewerbung um ein Landtagsmandat oder die Ausübung eines solchen erforderliche freie Zeit zu gewähren. Das Nähere bestimmen die Dienstvorschriften.
+(4) Öffentlich Bediensteten, die sich um ein Mandat im Landtag bewerben oder die zu Abgeordneten eines Landtages gewählt werden, ist die für die Bewerbung um das Mandat oder für die Ausübung des Mandates erforderliche freie Zeit zu gewähren. Durch Landesverfassungsgesetz kann für solche öffentlich Bedienstete auch im übrigen eine dem Art. 59a entsprechende Regelung getroffen werden.
 
 ## Art. 96
 <!-- {"label":"Art. 96","id":"NOR12002770","since":"1945-12-19","amended_by":"StGBl. Nr. 4/1945"} -->
