@@ -121,15 +121,18 @@ oder einer höheren Funktionsgruppe der betreffenden Verwendungsgruppe zugeordne
 (3) Vor der Betrauung einer Person mit einem Arbeitsplatz der Verwendungsstufen A 1 oder B 1 im Bereich der Österreichischen Bundesforste ist dieser auszuschreiben.
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR12109175","since":"1995-01-01","amended_by":"BGBl. Nr. 550/1994"} -->
+<!-- {"label":"§ 5","id":"NOR12111922","since":"1996-08-01","amended_by":"BGBl. Nr. 375/1996"} -->
 
 Abschnitt III
 Ausschreibung und Bewerbung
 § 5. (1) Die Ausschreibung nach den §§ 2 und 3 hat jene Zentralstelle zu veranlassen, in deren Bereich die Betrauung mit einer Funktion wirksam werden soll. In den Fällen des § 4 haben die Ausschreibungen von jenen Dienststellen zu erfolgen, die Dienstbehörden erster Instanz sind und in deren Bereich die Betrauung mit dem Arbeitsplatz wirksam werden soll. Im Bereich der Österreichischen Bundesforste kommt diese Aufgabe der Generaldirektion der Österreichischen Bundesforste zu.
 (2) Die Ausschreibung hat neben den Aufnahme- oder Ernennungserfordernissen jene besonderen Kenntnisse und Fähigkeiten zu enthalten, die für die Erfüllung der mit der ausgeschriebenen Funktion oder des Arbeitsplatzes verbundenen Anforderungen von den Bewerbern erwartet werden. Diese besonderen Kenntnisse und Fähigkeiten sind in Übereinstimmung mit den in der Geschäftseinteilung vorgesehenen Aufgaben der jeweiligen Organisationseinheit festzulegen. Die Ausschreibung hat darüber hinaus über die Aufgaben des Inhabers der ausgeschriebenen Funktion oder des Arbeitsplatzes Aufschluß zu geben. Handelt es sich bei der Funktion oder dem Arbeitsplatz um eine gemäß § 1 Abs. 3 Inländern vorbehaltene Verwendung, ist in der Ausschreibung darauf hinzuweisen.
 (3) Die Ausschreibung hat möglichst drei Monate vor, spätestens jedoch innerhalb eines Monates nach Freiwerden der Funktion oder des Arbeitsplatzes zu erfolgen. Die Frist von einem Monat verlängert sich auf drei Monate, wenn noch nicht feststeht, ob diese Funktion oder dieser Arbeitsplatz bestehenbleiben oder aufgelassen werden soll. Wird eine Funktion neu begründet oder ein Arbeitsplatz neu geschaffen, so sind diese innerhalb eines Monates ab dem Tag der diesbezüglichen organisatorischen Maßnahme auszuschreiben.
-(4) Die in den §§ 2 und 3 umschriebenen Funktionen sind im „Amtsblatt zur Wiener Zeitung'' auszuschreiben. Die Ausschreibung dieser Funktionen kann daneben auch auf andere geeignete Weise, insbesondere in den Amtsblättern und Verordnungsblättern, verlautbart werden. Für Funktionen nach § 3 gilt ferner, daß eine Bekanntgabe nach Abs. 2 im „Amtsblatt zur Wiener Zeitung'' aus Kostengründen entfallen kann, wenn diese Bekanntgabe auf geeignete Weise behördenintern erfolgt und für alle Bewerber die Kenntnisnahme ermöglicht wird. Die im § 4 genannten Arbeitsplätze sind behördenintern auf geeignete Weise auszuschreiben.
-(5) Für die Überreichung der Bewerbungsgesuche ist eine Frist zu setzen, die nicht weniger als einen Monat betragen darf.
+(4) Die in den §§ 2 und 3 genannten Funktionen sowie die im § 4 Abs. 1 Z 1 umschriebenen und die diesen gemäß § 4 Abs. 2 gleichzuhaltenden Arbeitsplätze sind im „Amtsblatt zur Wiener Zeitung'' auszuschreiben. Die Ausschreibung dieser Funktionen und Arbeitsplätze kann daneben auch auf andere geeignete Weise, insbesondere in den Amtsblättern und Verordnungsblättern, verlautbart werden.
+(5) Für Funktionen nach § 3 sowie Arbeitsplätze nach § 4 Abs. 1 Z 1 und die diesen gemäß § 4 Abs. 2 gleichzuhaltenden Arbeitsplätze kann eine Bekanntgabe nach Abs. 2 im „Amtsblatt zur Wiener Zeitung'' aus Kostengründen entfallen, wenn diese Bekanntgabe auf geeignete Weise behördenintern erfolgt und für alle Bewerber die Kenntnisnahme ermöglicht wird.
+(6) Abweichend von den Abs. 4 und 5 sind in Dienstbereichen, in denen es nach der Natur des Dienstes notwendig ist, die Beamten nach einiger Zeit zu einer anderen Dienststelle zu versetzen, jene Arbeitsplätze, die den im § 4 Abs. 1 Z 1 umschriebenen und gemäß § 4 Abs. 2 gleichzuhaltenden Arbeitsplätzen zugeordnet sind, nur behördenintern auf geeignete Weise auszuschreiben.
+(7) Die im § 4 Abs. 1 Z 2 genannten, diesen gemäß § 4 Abs. 2 gleichzuhaltenden und die im § 4 Abs. 3 genannten Arbeitsplätze sind behördenintern auf geeignete Weise auszuschreiben.
+(8) Für die Überreichung der Bewerbungsgesuche ist eine Frist zu setzen, die nicht weniger als einen Monat betragen darf.
 
 ## § 6
 <!-- {"label":"§ 6","id":"NOR12104162","since":"1990-01-01"} -->
@@ -188,13 +191,13 @@ Tätigkeit der Begutachtungskommission
 § 11. Auf das Verfahren der Begutachtungskommission sind die §§ 6 Abs. 1, 7, 13, 14 bis 16 sowie 18 bis 22, 32, 33, 45 und 46 AVG, BGBl. Nr. 51/1991, anzuwenden.
 
 ## § 12
-<!-- {"label":"§ 12","id":"NOR12104174","since":"1990-01-01"} -->
+<!-- {"label":"§ 12","id":"NOR12111923","since":"1996-08-01","amended_by":"BGBl. Nr. 375/1996"} -->
 
 § 12. (1) Die Sitzungen der Begutachtungskommission sind vom Vorsitzenden vorzubereiten und einzuberufen.
 (2) Zur Beschlußfähigkeit der Begutachtungskommission ist die Anwesenheit sämtlicher gemäß § 7 Abs. 2 entsendeter und gegebenenfalls gemäß § 8 Z 2 in Betracht kommender Mitglieder erforderlich. Sind zu einer ordnungsgemäß einberufenen Sitzung nicht alle Mitglieder erschienen, so hat der Vorsitzende frühestens nach Ablauf von zwei Wochen eine neuerliche Sitzung einzuberufen. Sind auch zu dieser Sitzung nicht alle Mitglieder erschienen, so hat der Vorsitzende frühestens nach Ablauf von zwei weiteren Wochen eine dritte Sitzung einzuberufen. Auf dieser und auf den folgenden Sitzungen ist die Begutachtungskommission auch dann beschlußfähig, wenn außer dem Vorsitzenden mindestens ein weiteres Mitglied anwesend ist.
 (3) Die Begutachtungskommission hat ihre Beschlüsse mit Stimmenmehrheit zu fassen. Eine Stimmenthaltung ist unzulässig. Bei Stimmengleichheit entscheidet die Stimme des Vorsitzenden.
 (4) Bei der Abstimmung hat der Vorsitzende seine Stimme als letzter abzugeben.
-(5) Die Begutachtungskommission hat ihr Gutachten gemäß § 10 innerhalb von drei Monaten ab dem Ablauf der Bewerbungsfrist (§ 5 Abs. 5) der ausschreibenden Stelle zu erstatten. Das Gutachten hat auch die Meinung jener Kommissionsmitglieder zu enthalten, die bei der Abstimmung in der Minderheit geblieben sind.
+(5) Die Begutachtungskommission hat ihr Gutachten gemäß § 10 innerhalb von drei Monaten ab dem Ablauf der Bewerbungsfrist (§ 5 Abs. 8) der ausschreibenden Stelle zu erstatten. Das Gutachten hat auch die Meinung jener Kommissionsmitglieder zu enthalten, die bei der Abstimmung in der Minderheit geblieben sind.
 (6) Hat jedoch bei der Abstimmung wegen Stimmengleichheit die Stimme des Vorsitzenden den Ausschlag gegeben, so können die bei der Abstimmung in der Minderheit gebliebenen Kommissionsmitglieder stattdessen beschließen, der ausschreibenden Stelle gemeinsam ein eigenes Gutachten vorzulegen.
 
 ## § 13
@@ -251,14 +254,15 @@ Folgen der Weiterbestellung und der Nichtweiterbestellung
 (2) Macht der Inhaber der Funktion in den Fällen des § 17 Abs. 1 oder 2 von seinem Antragsrecht innerhalb der Frist von zwei Wochen keinen Gebrauch, lehnt er eine neuerliche Betrauung mit der Funktion schriftlich ab oder entscheidet der Leiter der zuständigen Zentralstelle nach Abgabe des Gutachtens der Weiterbestellungskommission neuerdings auf Nichtweiterbestellung, so ist ein Ausschreibungsverfahren nach Abschnitt III durchzuführen.
 
 ## § 20
-<!-- {"label":"§ 20","id":"NOR12105042","since":"1991-09-01","amended_by":"BGBl. Nr. 366/1991"} -->
+<!-- {"label":"§ 20","id":"NOR12111924","since":"1996-08-01","amended_by":"BGBl. Nr. 375/1996"} -->
 
 Abschnitt VII
 Aufnahme in den Bundesdienst
 Unterabschnitt A
 Allgemeine Bestimmungen
-Ausschreibungspflicht
-§ 20. Jede frei werdende oder neu geschaffene Planstelle, die besetzt werden soll, ist öffentlich auszuschreiben.
+Bekanntmachung und Ausschreibungspflicht
+§ 20. (1) Vor der Besetzung einer freigewordenen oder neu geschaffenen Planstelle hat die für die Aufnahme zuständige Dienststelle festzustellen, ob die Planstelle mit einem oder einer geeigneten Bundesbediensteten besetzt werden kann. Zu diesem Zweck ist die zur Besetzung gelangende Planstelle ressortintern in geeigneter Weise und durch Mitteilung an das Bundeskanzleramt bekanntzugeben.
+(2) Gelangt die für die Aufnahme zuständige Dienststelle nach Durchführung ihrer Feststellungen nach Abs. 1 zur Auffassung, daß die Planstelle nicht mit einem oder einer geeigneten Bundesbediensteten besetzt werden kann, ist eine öffentliche Ausschreibung durchzuführen.
 
 ## § 21
 <!-- {"label":"§ 21","id":"NOR12105043","since":"1991-09-01","amended_by":"BGBl. Nr. 366/1991"} -->
@@ -536,10 +540,10 @@ Ergebnis der Eignungsprüfung
 (2) Von der im Abs. 1 angeführten Reihenfolge darf nur abgewichen werden, soweit dies mit Rücksicht auf die Art der dienstlichen Aufgaben unbedingt erforderlich ist.
 
 ## § 46
-<!-- {"label":"§ 46","id":"NOR12105068","since":"1991-09-01","amended_by":"BGBl. Nr. 366/1991"} -->
+<!-- {"label":"§ 46","id":"NOR12111925","since":"1996-08-01","amended_by":"BGBl. Nr. 375/1996"} -->
 
-Informationsgespräch
-§ 46. (1) Hält es die das Aufnahmeverfahren durchführende Dienststelle im Hinblick auf die Art der zu erbringenden Tätigkeit für erforderlich, kann sie die bestgereihten Bewerber und Bewerberinnen, und zwar um zwei mehr als Planstellen zu vergeben sind, zu einem Informationsgespräch einladen.
+**Informationsgespräch**
+§ 46. (1) Hält es die das Aufnahmeverfahren durchführende Dienststelle im Hinblick auf die Art der zu erbringenden Tätigkeit für erforderlich, kann sie die bestgereihten Bewerber und Bewerberinnen, und zwar um zumindest zwei mehr als Planstellen zu vergeben sind, zu einem Informationsgespräch einladen.
 (2) Das Informationsgespräch haben zu führen:
 - 1. die Person,
   - a) die nach erfolgter Aufnahme eines Bewerbers oder einer Bewerberin voraussichtlich unmittelbar mit der Dienstaufsicht betraut sein wird oder
@@ -980,7 +984,7 @@ den dort bestehenden Organen der Vertretung der Dienstnehmer und Dienstnehmerinn
 § 89. Soweit in diesem Bundesgesetz auf andere Bundesgesetze verwiesen wird und nicht ausdrücklich anderes bestimmt ist, sind diese Bundesgesetze in der jeweils geltenden Fassung anzuwenden.
 
 ## § 90
-<!-- {"label":"§ 90","id":"NOR12110628","since":"1995-08-09","amended_by":"BGBl. Nr. 522/1995"} -->
+<!-- {"label":"§ 90","id":"NOR12111928","since":"1996-08-01","amended_by":"BGBl. Nr. 375/1996"} -->
 
 **Inkrafttreten**
 § 90. (1) (Verfassungsbestimmung) § 7 Abs. 6, § 18 Abs. 3 und § 34 Abs. 1 treten mit 1. September 1991 in Kraft.
@@ -996,7 +1000,10 @@ den dort bestehenden Organen der Vertretung der Dienstnehmer und Dienstnehmerinn
 - 9. § 1, § 5 Abs. 2 und § 22 Abs. 3 in der Fassung des Bundesgesetzes BGBl. Nr. 389/1994 mit 1. Jänner 1994,
 - 10. § 2, § 4, § 5 Abs. 1 und 4, die Überschrift zu Abschnitt VI, die §§ 16 und 17 samt Überschriften, die Überschrift zu § 18, § 18 Abs. 1 und 4, § 19 samt Überschrift, § 22 Abs. 6, § 50 Abs. 2 Z 2 lit. b, § 54 Z 1, § 64 Z 1 bis 3, § 83 Abs. 3 bis 6 und § 83a samt Überschrift in der Fassung des Bundesgesetzes BGBl. Nr. 550/1994 mit 1. Jänner 1995,
 - 11. § 28 samt Überschrift, § 36a samt Überschrift und § 58 in der Fassung des Bundesgesetzes BGBl. Nr. 43/1995 sowie der Entfall des § 53 samt Überschrift mit 1. Jänner 1995,
-- 12. § 83a samt Überschrift in der Fassung des Bundesgesetzes BGBl. Nr. 522/1995 mit 1. Jänner 1995.
+- 12. § 83a samt Überschrift in der Fassung des Bundesgesetzes BGBl. Nr. 522/1995 mit 1. Jänner 1995,
+- 12. in der Fassung des Bundesgesetzes BGBl. Nr. 375/1996 treten in Kraft:
+  - a) § 3 Z 12 und 13, § 64 samt Überschrift und § 87 Z 1 mit 1. Mai 1996,
+  - b) § 5 Abs. 4 bis 8, § 12 Abs. 5, § 20 samt Überschrift und § 46 Abs. 1 mit dem auf die Verlautbarung des Bundesgesetzes BGBl. Nr. 375/1996 folgenden Tag.
 (3) Verordnungen auf Grund dieses Bundesgesetzes können bereits ab dem Tag seiner Kundmachung erlassen werden. Sie dürfen jedoch frühestens mit dem 1. Jänner 1990 in Kraft gesetzt werden.
 (4) Abweichend vom Abs. 2
 - 1. sind Aufnahmen als Ersatzkräfte gemäß § 24 Z 1 in der ab 1. September 1991 geltenden Fassung bereits ab 1. Juli 1991 zulässig,
