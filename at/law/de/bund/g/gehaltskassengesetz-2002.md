@@ -730,11 +730,12 @@ Abfertigung
 (5) Die Neuwahl des Vorstandes ist spätestens drei Monate nach Ernennung des Verwalters vorzunehmen.
 
 ## § 74
-<!-- {"label":"§ 74","id":"NOR40026088","since":"2002-01-01"} -->
+<!-- {"label":"§ 74","id":"NOR40033204","since":"2002-07-11","amended_by":"BGBl. I Nr. 100/2002"} -->
 
-6. Hauptstück
-Übergangs- und Schlussbestimmungen
+**6. Hauptstück**
+**Übergangs- und Schlussbestimmungen**
 § 74. (1) Dieses Bundesgesetz tritt mit 1. Jänner 2002 in Kraft.
+(1a) § 33 Abs. 3 und 4 in der Fassung des Bundesgesetzes BGBl. I Nr. 100/2002 tritt mit 1. Jänner 2003 in Kraft, soweit nicht durch Verordnung gemäß § 46 Abs. 1 letzter Satz BMVG etwas anderes angeordnet wird.
 (2) Mit In-Kraft-Treten dieses Bundesgesetzes tritt das Gehaltskassengesetz 1959, BGBl. Nr. 254, außer Kraft.
 (3) Bis zur Beschlussfassung des Vorstandes im Sinne der §§ 8 Abs. 1, 9 Abs. 5, 14 Abs. 1, 20 Abs. 2, sowie 66 Abs. 7 dieses Bundesgesetzes gelten die zuletzt in Kraft stehenden Gehaltsschemata, Sonderzahlungen, Familienzulagen, Riskenausgleichsbeiträge, Umlagen, Mitgliedsbeiträge, Dienstzeitanrechnungsbeträge und der Verwaltungskostenschlüssel weiter.
 (4) Sollte nach In-Kraft-Treten dieses Bundesgesetzes ein Dispensant in einer öffentlichen Apotheke oder Anstaltsapotheke tätig werden, so sind die vor In-Kraft-Treten dieses Bundesgesetzes für Dispensanten geltenden Bestimmungen (Mitgliedschaft, Meldeverpflichtung, Mitgliedsbeiträge und Höhe des Gehaltsschemas und der Umlage) auf diese Person sinngemäß anzuwenden.
