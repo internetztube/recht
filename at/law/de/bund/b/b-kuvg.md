@@ -688,7 +688,7 @@ gewährt werden.
 (5) Beim Tod des Versicherten, des sonst nach § 55 Anspruchsberechtigten oder eines Angehörigen (§ 56) kann durch die Satzung nach Maßgabe der finanziellen Leistungsfähigkeit der Versicherungsanstalt ein Zuschuß zu den Bestattungskosten gewährt werden. Dieser Zuschuß kann unter Bedachtnahme auf die wirtschaftlichen Verhältnisse desjenigen, der die Kosten der Bestattung getragen hat, bis zur Höhe von 6 000 S gezahlt werden.
 
 ## § 52
-<!-- {"label":"§ 52","id":"NOR40011950","since":"2000-10-01","amended_by":"BGBl. I Nr. 101/2000"} -->
+<!-- {"label":"§ 52","id":"NOR40017981","since":"2001-04-18","amended_by":"BGBl. I Nr. 33/2001"} -->
 
 **Leistungen**
 § 52. Als Leistungen der Krankenversicherung werden nach Maßgabe der Bestimmungen dieses Bundesgesetzes gewährt:
@@ -741,7 +741,7 @@ Zur Inanspruchnahme der Leistungen aus den Versicherungsfällen der Krankheit un
 (4) Tritt im Falle des – gemäß § 84 anzuwendenden – § 134 Abs. 2 und 3 ASVG während der Gewährung von Leistungen aus dem Versicherungsfall der Krankheit eine Änderung in der Versicherungszuständigkeit ein, so geht die Leistungszuständigkeit auf den versicherungszuständig gewordenen Träger der Krankenversicherung über. Dies gilt auch, wenn die Versicherungszuständigkeit auf den Träger einer nach einem anderen Bundesgesetz geregelten Krankenversicherung übergeht, mit der Maßgabe, daß die Leistungen vom versicherungszuständig gewordenen Träger der Krankenversicherung nach den für ihn geltenden Vorschriften weiter zu gewähren sind.
 
 ## § 56
-<!-- {"label":"§ 56","id":"NOR40011951","since":"2000-08-25","amended_by":"BGBl. I Nr. 101/2000"} -->
+<!-- {"label":"§ 56","id":"NOR40017982","since":"2001-04-18","amended_by":"BGBl. I Nr. 33/2001"} -->
 
 **Anspruchsberechtigung der Angehörigen**
 § 56. (1) Angehörige haben Anspruch auf die Leistungen, wenn sie ihren gewöhnlichen Aufenthalt im Inland haben und weder nach den Vorschriften dieses Bundesgesetzes noch nach anderer gesetzlicher Vorschrift krankenversichert sind und für sie auch seitens einer Krankenfürsorgeeinrichtung eines öffentlich-rechtlichen Dienstgebers Krankenfürsorge nicht vorgesehen ist. Der gewöhnliche Aufenthalt im Inland ist auch dann anzunehmen, wenn sich der (die) Angehörige
@@ -865,16 +865,18 @@ Behandlung durch Personen, die gemäß § 7 des Bundesgesetzes über die Regelun
 (4) In den durch die Satzung unter Bedachtnahme auf eine ökonomische Beistellung der ärztlichen Hilfe und auf die finanzielle Leistungsfähigkeit der Versicherungsanstalt festzusetzenden Fällen der Inanspruchnahme der ärztlichen Hilfe hat der Versicherte einen Behandlungsbeitrag in der Höhe von 20 v. H. des jeweiligen Vertragshonorares zu entrichten. § 22 Abs. 6 erster Satz gilt entsprechend. Für jene Leistungen, die durch Zahlungen der Landesfonds abgegolten werden oder die die Versicherungsanstalt mit einem Pauschale abgilt, kann die Höhe des Behandlungsbeitrages in der Satzung bestimmt werden. Diese Behandlungsbeiträge haben sich an jenen Beträgen zu orientieren, die bei Inanspruchnahme eines Vertragspartners mit Einzelleistungshonorierung vorgeschrieben werden. Der Behandlungsbeitrag ist in der Regel nachträglich vorzuschreiben. Er ist längstens innerhalb eines Monates nach erfolgter Vorschreibung einzuzahlen. Erfolgt die Einzahlung nicht innerhalb dieser Zeit, erhöht sich der Behandlungsbeitrag um 10 v. H. Zur Eintreibung des Behandlungsbeitrages wird der Versicherungsanstalt die Einbringung im Verwaltungswege gewährt (§ 3 Abs. 3 des Verwaltungsvollstreckungsgesetzes 1950). Die Versicherungsanstalt kann bei Vorliegen einer besonderen sozialen Schutzbedürftigkeit des Versicherten von der Einhebung des Behandlungsbeitrages absehen oder einen bereits entrichteten Behandlungsbeitrag rückerstatten.
 
 ## § 64
-<!-- {"label":"§ 64","id":"NOR40011954","since":"2000-10-01","amended_by":"BGBl. I Nr. 101/2000"} -->
+<!-- {"label":"§ 64","id":"NOR40017985","since":"2001-04-18","amended_by":"BGBl. I Nr. 33/2001"} -->
 
 **Heilmittel**
 § 64. (1) Die Heilmittel umfassen
 - 1. die notwendigen Arzneien und
 - 2. die sonstigen Mittel, die zur Beseitigung oder Linderung der Krankheit oder zur Sicherung des Heilerfolges dienen.
 (2) Die Kosten der Heilmittel werden von der Versicherungsanstalt durch Abrechnung mit den Apotheken übernommen.
-(3) Für jedes auf einem Rezept verordnete und auf Rechnung des Versicherungsträgers bezogene Heilmittel ist, soweit im Folgenden nichts anderes bestimmt wird, eine Rezeptgebühr in der Höhe von 55 S zu zahlen. An die Stelle des Betrages von 55 S tritt ab 1. Jänner eines jeden Jahres der unter Bedachtnahme auf § 108 Abs. 9 ASVG mit der jeweiligen Aufwertungszahl (§ 108a Abs. 1 ASVG) vervielfachte Betrag. Die Rezeptgebühr ist bei Abgabe des Heilmittels an die abgebende Stelle für Rechnung der Versicherungsanstalt zu zahlen.
+(3) Für jedes auf einem Rezept verordnete und auf Rechnung des Versicherungsträgers bezogene Heilmittel ist, soweit im Folgenden nichts anderes bestimmt wird, eine Rezeptgebühr in der Höhe von 55 S (Anm. 1) zu zahlen. An die Stelle des Betrages von 55 S (Anm. 1) tritt ab 1. Jänner eines jeden Jahres der unter Bedachtnahme auf § 108 Abs. 9 ASVG mit der jeweiligen Aufwertungszahl (§ 108a Abs. 1 ASVG) vervielfachte Betrag. Die Rezeptgebühr ist bei Abgabe des Heilmittels an die abgebende Stelle für Rechnung der Versicherungsanstalt zu zahlen.
 (4) Bei anzeigepflichtigen übertragbaren Krankheiten darf eine Rezeptgebühr nicht eingehoben werden.
 (5) Die Versicherungsanstalt hat bei Vorliegen einer besonderen sozialen Schutzbedürftigkeit der Anspruchsberechtigten nach Maßgabe der Richtlinien des Hauptverbandes von der Einhebung der Rezeptgebühr abzusehen oder eine bereits entrichtete Rezeptgebühr rückzuerstatten.
+(___________________
+Anm. 1: gemäß BGBl. II Nr. 421/2000 für 2001: 56 S)
 
 ## § 65
 <!-- {"label":"§ 65","id":"NOR12095540","since":"1993-07-01","amended_by":"BGBl. Nr. 23/1994"} -->
@@ -2322,15 +2324,15 @@ Die Anwartschaft (Pension) darf das im § 132 Abs. 5 und den darauf beruhenden R
 (2) Alle Versicherungsvertreter nach diesem Bundesgesetz sind bis längstens 31. Dezember 2000 neu zu bestellen; mit dem Tag der Neubestellung gilt jedes amtierende Mitglied als seines Amtes enthoben.
 
 ## § 196
-<!-- {"label":"§ 196","id":"NOR40011957","since":"2000-09-08","amended_by":"BGBl. I Nr. 102/2000"} -->
+<!-- {"label":"§ 196","id":"NOR40017986","since":"2001-04-18","amended_by":"BGBl. I Nr. 33/2001"} -->
 
-**Schlussbestimmungen zu Art. 4 des Sozialrechts-Änderungsgesetzes 2000, BGBl. I Nr. 101**
+**Schlussbestimmungen zu Art. 4 des Sozialrechts-Änderungsgesetzes 2000, BGBl. I Nr. 92**
 § 196. (1) Es treten in Kraft:
-- 1. mit 1. Oktober 2000 die §§ 52 Z 3 lit. c und 64 Abs. 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 101/2000;
-- 2. mit 1. Jänner 2001 die §§ 63 Abs. 4 und 63a samt Überschrift in der Fassung des Bundesgesetzes BGBl. I Nr. 101/2000;
-- 3. mit 1. Jänner 2003 § 27 in der Fassung des Bundesgesetzes BGBl. I Nr. 101/2000.
-(2) Die §§ 52 Z 3 lit. d, 79 und 81 treten mit Ablauf des 30. September 2000 außer Kraft.
-(2a) Die landesgesetzlichen Ausführungsbestimmungen zu § 68 Abs. 1 Z 4a in der Fassung des Bundesgesetzes BGBl. I Nr. 101/2000 sind innerhalb von sechs Monaten nach dessen Inkrafttreten mit 1. Jänner 2001 (§ 184 Abs. 3) zu erlassen.
+- 1. mit 1. Oktober 2000 die §§ 52 Z 3 lit. c und 64 Abs. 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 92/2000;
+- 2. mit 1. Jänner 2001 die §§ 63 Abs. 4 und 63a samt Überschrift in der Fassung des Bundesgesetzes BGBl. I Nr. 92/2000;
+- 3. mit 1. Jänner 2003 § 27 in der Fassung des Bundesgesetzes BGBl. I Nr. 92/2000.
+(2) Die §§ 52 Abs. 3 lit. d, 79 und 81 treten mit Ablauf des 30. September 2000 außer Kraft.
+(2a) Die landesgesetzlichen Ausführungsbestimmungen zu § 68 Abs. 1 Z 4a in der Fassung des Bundesgesetzes BGBl. I Nr. 92/2000 sind innerhalb von sechs Monaten nach dessen Inkrafttreten mit 1. Jänner 2001 (§ 184 Abs. 3) zu erlassen.
 (3) Die §§ 79 und 81 in der am 30. September 2000 geltenden Fassung sind für Geburten weiterhin anzuwenden, die vor dem 1. Jänner 2001 erfolgen.
 
 ## § 197
