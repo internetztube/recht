@@ -42,7 +42,7 @@ language_status: "official"
 § 4. Unter den in den §§ 5 bis 10 genannten Schulen sind öffentliche oder mit dem Öffentlichkeitsrecht ausgestattete Schulen zu verstehen.
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR12121403","since":"1985-02-22"} -->
+<!-- {"label":"§ 5","id":"NOR12124057","since":"1992-09-01","amended_by":"BGBl. Nr. 456/1992"} -->
 
 Schulbesuch in den einzelnen Schuljahren
 § 5. (1) Die allgemeine Schulpflicht wird durch den Besuch von
@@ -53,11 +53,12 @@ Schularten erfüllt:
   - a) durch den Besuch einer Volksschule oder
   - b) durch den Besuch einer Hauptschule;
 - 3. im 9. Schuljahr der allgemeinen Schulpflicht
-  - a) durch den Besuch eines Polytechnischen Lehrganges oder (BGBl. Nr. 322/1975, Art. I Z 19)
+  - a) durch den Besuch eines Polytechnischen Lehrganges oder
   - b) durch den Weiterbesuch einer Volks- oder Hauptschule;
 - 4. in allen Schuljahren erforderlichenfalls durch den Besuch einer Sonderschule.
 (2) Schüler, die dem Pflichtsprengel einer Hauptschule angehören und den schulrechtlichen Aufnahmsbedingungen für diese Hauptschule genügen, können die allgemeine Schulpflicht im 5. bis 8. Schuljahr nicht durch den Besuch einer Volksschule erfüllen.
 (3) Ab dem 5. Schuljahr kann die allgemeine Schulpflicht auch durch den Besuch einer allgemeinbildenden höheren Schule, im 9. Schuljahr auch durch den Besuch einer berufsbildenden mittleren Schule (einschließlich der land- und forstwirtschaftlichen Fachschulen) oder einer berufsbildenden höheren Schule (einschließlich der höheren land- und forstwirtschaftlichen Lehranstalten) erfüllt werden.
+(4) Schüler, die infolge des Überspringens von Schulstufen gemäß § 26 des Schulunterrichtsgesetzes, BGBl. Nr. 472/1986, in seiner jeweils geltenden Fassung, die 9. Schulstufe vor Erfüllung der allgemeinen Schulpflicht erfolgreich abgeschlossen haben, sind verpflichtet, das 9. Jahr der allgemeinen Schulpflicht an einer mittleren oder höheren Schule zu erfüllen. Diese Schüler sind bei Anwendung des § 5 Abs. 4 des Schulunterrichtsgesetzes bevorzugt zu reihen.
 
 ## § 6
 <!-- {"label":"§ 6","id":"NOR12121404","since":"1985-02-22"} -->
