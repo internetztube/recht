@@ -86,7 +86,9 @@ language_status: "official"
 - 12. Personen, die eine Geldleistung gemäß § 4 des Militärberufsförderungsgesetzes, BGBl. Nr. 524/1994, beziehen;
 - 13. geistliche Amtsträger der Evangelischen Kirchen AB und HB hinsichtlich der Seelsorgetätigkeit und der sonstigen Tätigkeit, die sie in Erfüllung ihrer geistlichen Verpflichtung ausüben, zum Beispiel des Religionsunterrichtes, ferner Lehrvikare, Pfarramtskandidaten, Diakonissen und die Mitglieder der evangelischen Kirchenleitung, letztere soweit sie nicht ehrenamtlich tätig sind;
 - 14. die den Dienstnehmern im Sinne des Abs. 4 gleichgestellten Personen.
-(2) Dienstnehmer im Sinne dieses Bundesgesetzes ist, wer in einem Verhältnis persönlicher und wirtschaftlicher Abhängigkeit gegen Entgelt beschäftigt wird; hiezu gehören auch Personen, bei deren Beschäftigung die Merkmale persönlicher und wirtschaftlicher Abhängigkeit gegenüber den Merkmalen selbständiger Ausübung der Erwerbstätigkeit überwiegen. Als Dienstnehmer gilt jedenfalls auch, wer gemäß § 47 Abs. 1 in Verbindung mit Abs. 2 EStG 1988 lohnsteuerpflichtig ist.
+(2) Dienstnehmer im Sinne dieses Bundesgesetzes ist, wer in einem Verhältnis persönlicher und wirtschaftlicher Abhängigkeit gegen Entgelt beschäftigt wird; hiezu gehören auch Personen, bei deren Beschäftigung die Merkmale persönlicher und wirtschaftlicher Abhängigkeit gegenüber den Merkmalen selbständiger Ausübung der Erwerbstätigkeit überwiegen. Als Dienstnehmer gilt jedenfalls auch, wer nach § 47 Abs. 1 in Verbindung mit Abs. 2 EStG 1988 lohnsteuerpflichtig ist, es sei denn, es handelt sich um
+- 1. Bezieher von Einkünften nach § 25 Abs. 1 Z 4 lit. a oder b EStG 1988 oder
+- 2. Bezieher von Einkünften nach § 25 Abs. 1 Z 4 lit. c EStG 1988, die in einem öffentlich-rechtlichen Verhältnis zu einer Gebietskörperschaft stehen.
 (Anm.: Abs. 3 aufgehoben durch BGBl. I Nr. 139/1997)
 (4) Den Dienstnehmern stehen im Sinne dieses Bundesgesetzes Personen gleich, die sich auf Grund freier Dienstverträge auf bestimmte oder unbestimmte Zeit zur Erbringung von Dienstleistungen verpflichten, und zwar für
 - 1. einen Dienstgeber im Rahmen seines Geschäftsbetriebes, seiner Gewerbeberechtigung, seiner berufsrechtlichen Befugnis (Unternehmen, Betrieb usw.) oder seines statutenmäßigen Wirkungsbereiches (Vereinsziel usw.), mit Ausnahme der bäuerlichen Nachbarschaftshilfe,
@@ -1583,7 +1585,7 @@ Anm. 5: für 2000: 1 571 S)
 <!-- {"label":"§ 80","id":"NOR40023521","since":"2001-01-01","amended_by":"BGBl. I Nr. 99/2001"} -->
 
 **Beitrag des Bundes ab 1. Jänner 1998**
-§ 80. (1) In der Pensionsversicherung leistet der Bund für jedes Geschäftsjahr einen Beitrag in der Höhe des Betrages, um den die Aufwendungen die Erträge übersteigen. Hiebei sind bei den Aufwendungen die Ausgleichszulagen, bei den Erträgen der Bundesbeitrag und die Ersätze für Ausgleichszulagen außer Betracht zu lassen.
+§ 80. (1) In der Pensionsversicherung leistet der Bund für jedes Geschäftsjahr einen Beitrag in der Höhe des Betrages, um den die Aufwendungen die Erträge übersteigen. Hiebei sind bei den Aufwendungen die Ausgleichszulagen, der Wertausgleich und die Leistungen nach dem Kriegsgefangenenentschädigungsgesetz, BGBl. I Nr. 142/2001, und bei den Erträgen der Bundesbeitrag sowie die Ersätze für Ausgleichszulagen, für den Wertausgleich und für die Leistungen nach dem Kriegsgefangenenentschädigungsgesetz außer Betracht zu lassen.
 (2) Der den einzelnen Trägern der Pensionsversicherung nach Abs. 1 gebührende Beitrag des Bundes ist monatlich im erforderlichen Ausmaß unter Bedachtnahme auf die Kassenlage des Bundes zu bevorschussen.
 
 ## § 80a
