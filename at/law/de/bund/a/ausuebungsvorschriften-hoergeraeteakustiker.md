@@ -18,17 +18,18 @@ language_status: "official"
 § 1. Betriebsstätten, die der Ausübung des gebundenen Gewerbes der Hörgeräteakustiker (§ 103 Abs. 1 lit. b Z 28 GewO 1973) dienen, müssen einen Anpaßraum aufweisen.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR12071247","since":"1976-03-01"} -->
+<!-- {"label":"§ 2","id":"NOR12077001","since":"1991-01-01","amended_by":"BGBl. Nr. 676/1990"} -->
 
 § 2. Der Anpaßraum muß folgende Voraussetzungen erfüllen:
 - 1. Er muß vom übrigen Geschäftsbetrieb so getrennt sein, daß keine die akustischen Messungen störenden Geräusche auftreten können.
 - 2. Er muß mindestens ausgestattet sein mit
-  - a) einer elektrischen Ringleitung zur Überprüfung der induktiven Übertragungseinrichtungen,
-  - b) einem Tonaudiometer,
+  - a) einem Tonaudiometer,
+  - b) (Anm.: tritt mit 1.1.1993 in Kraft)
   - c) elektrischen Meßgeräten für die Prüfung von Stromquellen,
   - d) einer Einrichtung zur Abnahme von Ohrplastiken,
-  - e) einem Heißluftgerät und
-  - f) einer Einrichtung zur Nachbearbeitung von Ohrplastiken.
+  - e) einem Heißluftgerät,
+  - f) einer Einrichtung zur Nachbearbeitung von Ohrplastiken und
+  - g) einer elektrischen Ringleitung oder einer gleichwertigen technischen Einrichtung zur Überprüfung der induktiven Übertragungseinrichtungen.
 
 ## § 3
 <!-- {"label":"§ 3","id":"NOR12071248","since":"1976-03-01"} -->
