@@ -115,6 +115,27 @@ Auszahlung
 (3) Hat sich der Beamte in den Fällen des Abs. 1 Z 1 und 2 nach dem Ablauf des Hemmungszeitraumes durch drei aufeinanderfolgende Jahre tadellos verhalten und ist in diesem Zeitraum keine Hemmung im Sinne des Abs. 1 Z 1 eingetreten, so ist ihm auf Antrag der Hemmungszeitraum für die Vorrückung anzurechnen. Diese Anrechnung wird mit dem auf die Antragstellung folgenden Monatsersten wirksam.
 (4) Der im Abs. 1 Z 3 angeführte Hemmungszeitraum wird mit dem Tag des Wiederantrittes des Dienstes zur Hälfte für die Vorrückung wirksam.
 
+## § 13
+<!-- {"label":"§ 13","id":"NOR12100080","since":"1984-01-01","amended_by":"BGBl. Nr. 612/1983"} -->
+
+Kürzung und Entfall der Bezüge
+§ 13. (1) Ist der Beamte suspendiert und sein Monatsbezug aus diesem Anlaß gekürzt worden, so wird die Kürzung endgültig, wenn
+- 1. der Beamte strafgerichtlich verurteilt wird,
+- 2. über ihn im Disziplinarverfahren eine Geldstrafe oder die Entlassung verhängt wird oder
+- 3. er während des strafgerichtlichen oder des Disziplinarverfahrens aus dem Dienstverhältnis austritt.
+Treffen diese Voraussetzungen nicht zu, so sind die infolge der Kürzung einbehaltenen Beträge dem Beamten nachzuzahlen.
+(2) Wenn die Endgültigkeit der Kürzung der Bezüge mit Rücksicht auf die Beschaffenheit der Tat und das Ausmaß der Schuld sowie auf die persönlichen und familiären Verhältnisse des Beamten eine außerordentliche Härte bedeuten würde, so hat der zuständige Bundesminister auf Antrag des Beamten zu verfügen, daß die einbehaltenen Beträge dem Beamten insoweit auszuzahlen sind, als dies zur Beseitigung der
+außerordentlichen Härte notwendig ist. Die Verfügung bedarf der Zustimmung des Bundeskanzlers und des Bundesministers für Finanzen.
+(3) Die Bezüge entfallen
+- 1. für die Dauer eines Karenzurlaubes;
+- 2. wenn der Beamte eigenmächtig länger als drei Tage dem Dienst fernbleibt, ohne einen ausreichenden Entschuldigungsgrund nachzuweisen, für die Gesamtdauer der ungerechtfertigten Abwesenheit vom Dienst.
+(4) In den Fällen des Abs. 3 ist für jeden Kalendertag vom ersten Tag der ungerechtfertigten Abwesenheit bzw. des Karenzurlaubes bis zum Tag des Wiederantrittes des Dienstes ein Dreißigstel des Monatsbezuges abzuziehen. Umfaßt ein solcher Fall einen ganzen Kalendermonat, entfällt für den betreffenden Monat der Anspruch auf Monatsbezug. Bereits ausbezahlte, nicht gebührende Bezüge sind hereinzubringen.
+(5) Die Dienstbezüge eines Beamten, dem gemäß § 17 Abs. 1 BDG 1979 die zur Ausübung seines Mandates erforderliche freie Zeit zu gewähren ist oder der als Abgeordneter des Nationalrates, Mitglied des Bundesrates oder Abgeordneter eines Landtages gemäß § 154 Abs. 4 BDG 1979 außer Dienst zu stellen ist, gebühren in einem um 25 vH, verminderten Ausmaß. Diese Verminderung wird abweichend vom § 6 für jenen Zeitraum wirksam, für den dem Beamten auf Grund einer der im § 17 BDG 1979 angeführten Funktionen ein Bezug nach dem Bezügegesetz, BGBl. Nr. 273/1972, oder einer entsprechenden landesgesetzlichen Vorschrift gebührt. Auf Ansprüche nach der Reisegebührenvorschrift 1955, BGBl. Nr. 133, ist diese Verminderung nicht anzuwenden.
+(6) Dem Beamten, der gemäß § 17 Abs. 3 oder 5 BDG 1979 oder gemäß § 82 Abs. 2 RDG außer Dienst gestellt ist, gebühren abweichend von den sonstigen, den Anspruch auf Dienstbezüge regelnden Vorschriften ein Monatsbezug in der Höhe des Ruhebezuges und Sonderzahlungen, auf die er Anspruch hätte, wenn er jeweils mit Ablauf des letzten Kalenderjahres in den Ruhestand versetzt worden wäre. Würde der Monatsbezug den monatlichen Dienstbezug übersteigen, der dem Beamten gemäß Abs. 5 zukäme, so ist er auf dieses Ausmaß zu kürzen. Der Hundertsatz einer solchen Kürzung ist auf alle Bestandteile des Monatsbezuges in gleicher Weise anzuwenden.
+(7) Dienstbezüge im Sinne der Abs. 5 und 6 sind alle auf Grund des Dienstverhältnisses nach dienst- und besoldungsrechtlichen Vorschriften gebührende Geldleistungen.
+(8) Auf den im Abs. 6 genannten Beamten sind die §§ 2 und 3 des Nebengebührenzulagengesetzes, BGBl. Nr. 485/1971, so anzuwenden, als würde er für jeden Monat der Außerdienststellung anspruchsbegründende Nebengebühren in der Höhe beziehen, die jeweils einem Zwölftel der Nebengebührenwerte entspricht, welche für ihn für das letzte Jahr vor der Außerdienststellung festgehalten worden sind.
+(9) Die Abs. 5 bis 8 sind auf einen Beamten, der Abgeordneter eines Landtages ist nur dann anzuwenden, wenn gemäß Art. 95 Abs. 4 B-VG durch Landesverfassungsgesetz eine dem Art. 59a B-VG entsprechende Regelung getroffen wurde.
+
 ## § 13a
 <!-- {"label":"§ 13a","id":"NOR12095213","since":"1966-07-13","amended_by":"BGBl. Nr. 109/1966"} -->
 
@@ -831,7 +852,7 @@ wirksam.
 (7) Bei den unter Abs. 1 Z 1 angeführten Beamten kann aus Anlaß einer Beförderung, die auf Grund der Abs. 2 bis 6 zum 1. Juli 1983 möglich gewesen wäre, bestimmt werden, daß ihnen für die Zeit vom 1. Juli 1983 bis zum Wirksamwerden der Beförderung anstelle ihrer Bezüge die Bezüge gebühren, die diesen Beamten gebührt hätten, wenn sie mit Wirkung vom 1. Juli 1983 befördert worden wären. Abs. 6 ist sinngemäß anzuwenden.
 
 ## Art. 3
-<!-- {"label":"Art. 3","id":"NOR12161331","since":"1981-07-01"} -->
+<!-- {"label":"Art. 3","id":"NOR12161361","since":"1984-01-01"} -->
 
 Artikel III
 (1) (Anm.: Zu § 12 Abs. 2 Z 7 des Gehaltsgesetzes 1956, BGBl. Nr. 54) § 12 Abs. 2 Z 7 des Gehaltsgesetzes 1956 in der Fassung des Art. I ist mit der Maßgabe anzuwenden, daß sich das für die Anrechnung von Praxiszeiten dort vorgesehene Höchstausmaß entsprechend vermindert, wenn dem Beamten bereits zuvor solche Praxiszeiten nach § 12 Abs. 3 des Gehaltsgesetzes 1956 für die Ermittlung des Vorrückungsstichtages angerechnet wurden.
@@ -845,7 +866,7 @@ Artikel III
 (9) (Anm.: Aufgehoben durch Art. XI Z 5 des Bundesgesetzes BGBl. Nr. 306/1981)
 
 ## Art. 4
-<!-- {"label":"Art. 4","id":"NOR12161332","since":"1981-07-01"} -->
+<!-- {"label":"Art. 4","id":"NOR12161362","since":"1984-01-01","amended_by":"BGBl. Nr. 656/1983"} -->
 
 Artikel IV
 (1) (Anm.: Gegenstandslos)
