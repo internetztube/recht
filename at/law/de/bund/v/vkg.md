@@ -95,33 +95,37 @@ bekanntzugeben. Mit der Bekanntgabe sind die anspruchsbegründenden Umstände na
 § 7. Für den Anspruch auf sonstige, insbesondere einmalige Bezüge (§ 67 Abs. 1 des Einkommensteuergesetzes 1988) und für Rechtsansprüche des Arbeitnehmers, die sich nach der Dauer der Dienstzeit richten, gilt § 15 Abs. 2 MSchG, für den Urlaubsanspruch § 15 Abs. 3 MSchG und für den Anspruch auf eine Dienstwohnung gilt während der Dauer seines Kündigungs- und Entlassungsschutzes § 16 MSchG.
 
 ## § 8
-<!-- {"label":"§ 8","id":"NOR12104511","since":"1990-07-01","amended_by":"BGBl. Nr. 408/1990"} -->
+<!-- {"label":"§ 8","id":"NOR12106562","since":"1993-01-01","amended_by":"BGBl. Nr. 833/1992"} -->
 
 **Teilzeitbeschäftigung**
 § 8. (1) Teilzeitbeschäftigung, ihr Beginn, ihre Dauer, ihr Ausmaß und ihre Lage sind zwischen Arbeitgeber und Arbeitnehmer zu vereinbaren. In Betrieben, in denen ein für den Arbeitnehmer zuständiger Betriebsrat errichtet ist, ist dieser auf Verlangen des Arbeitnehmers den Verhandlungen beizuziehen.
-(2) Der männliche Arbeitnehmer kann im zweiten Lebensjahr des Kindes die Herabsetzung der Arbeitszeit um mindestens zwei Fünftel der gesetzlichen oder in einem Kollektivvertrag festgesetzten wöchentlichen Normalarbeitszeit unter den Voraussetzungen der Abs. 1, 6 und 7 in Anspruch nehmen, wenn im zweiten Lebensjahr des Kindes kein Karenzurlaub in Anspruch genommen wird und
-- 1. ein Karenzurlaub nach diesem Bundesgesetz, dem MSchG oder gleichartigen österreichischen Rechtsvorschriften bis zum Ablauf des ersten Lebensjahres des Kindes in Anspruch genommen wird oder
-- 2. die Mutter wegen selbständiger Erwerbstätigkeit im ersten Lebensjahr des Kindes keinen Anspruch auf Karenzurlaub gehabt hat, jedoch infolge Erwerbstätigkeit im zweiten Lebensjahr des Kindes an seiner Betreuung verhindert ist.
-(3) Nehmen die Eltern im zweiten Lebensjahr des Kindes Teilzeitbeschäftigung nicht gleichzeitig in Anspruch, kann der Arbeitnehmer auch für das dritte Lebensjahr des Kindes eine Teilzeitbeschäftigung in Anspruch nehmen, sofern nicht die Mutter Teilzeitbeschäftigung in Anspruch nimmt.
-(4) Die Teilzeitbeschäftigung kann zwischen den Eltern nur einmal geteilt werden und beginnt mit dem auf den Ablauf des ersten Lebensjahres des Kindes oder dem Ablauf der Teilzeitbeschäftigung der Mutter folgenden Tag. Sie muß mindestens drei Monate dauern.
-(5) Erfolgt die Annahme an Kindes Statt oder die Übernahme in unentgeltliche Pflege (§ 2 Abs. 2) im zweiten oder im dritten Lebensjahr des Kindes, kann der Arbeitnehmer
-- 1. eine Teilzeitbeschäftigung bis zum Ablauf des zweiten Lebensjahres des Kindes in Anspruch nehmen, wenn von ihm oder der Mutter kein Karenzurlaub in Anspruch genommen wird, oder
-- 2. bis zum Ablauf des dritten Lebensjahres des Kindes eine Teilzeitbeschäftigung in Anspruch nehmen, wenn im zweiten Lebensjahr des Kindes von ihm oder der Mutter weder Karenzurlaub noch von beiden gleichzeitig Teilzeitbeschäftigung in Anspruch genommen wird.
+(2) Der männliche Arbeitnehmer kann die Herabsetzung seiner Arbeitszeit um mindestens zwei Fünftel seiner gesetzlichen oder in einem Kollektivvertrag festgesetzten wöchentlichen Normalarbeitszeit oder der vereinbarten wöchentlichen Arbeitszeit bis zum Ablauf des vierten Lebensjahres des Kindes in Anspruch nehmen, wenn kein Karenzurlaub in Anspruch genommen wird. Nimmt gleichzeitig auch die Mutter eine Teilzeitbeschäftigung in Anspruch, besteht der Anspruch auf Teilzeitbeschäftigung nur bis zum Ablauf des zweiten Lebensjahres des Kindes.
+(3) Wird nur im ersten Lebensjahr des Kindes ein Karenzurlaub nach diesem Bundesgesetz, dem MSchG oder gleichartigen österreichischen Rechtsvorschriften in Anspruch genommen, hat der Arbeitnehmer Anspruch auf Teilzeitbeschäftigung
+- 1. bis zum Ablauf des zweiten Lebensjahres des Kindes, wenn gleichzeitig auch die Mutter eine Teilzeitbeschäftigung in Anspruch nimmt;
+- 2. bis zum Ablauf des dritten Lebensjahres des Kindes, wenn entweder nur der Vater oder beide Elternteile abwechselnd eine Teilzeitbeschäftigung in Anspruch nehmen.
+(4) Die Teilzeitbeschäftigung kann zwischen den Eltern nur einmal geteilt werden. Die Teilzeitbeschäftigung des Arbeitnehmers muß mindestens drei Monate dauern und beginnt
+- 1. mit dem Ablauf eines Beschäftigungsverbotes der Mutter nach Geburt eines Kindes (§ 5 Abs. 1 MSchG oder gleichartige österreichische Rechtsvorschriften) oder
+- 2. mit dem Ablauf von acht bzw. bei Früh-, Mehrlings- oder Kaiserschnittgeburten zwölf Wochen nach der Geburt, wenn die Mutter nicht Arbeitnehmerin ist ( Fälle des § 2 Abs. 1 Z 2); § 3 Abs. 2 zweiter Satz ist anzuwenden, oder
+- 3. im Anschluß an einen Karenzurlaub im ersten Lebensjahr des Kindes nach diesem Bundesgesetz, dem MSchG oder anderen gleichartigen österreichischen Rechtsvorschriften oder
+- 4. im Anschluß an eine Teilzeitbeschäftigung der Mutter.
+(5) Erfolgt die Annahme an Kindes Statt oder die Übernahme in unentgeltliche Pflege (§ 2 Abs. 2) im ersten, zweiten, dritten oder vierten Lebensjahr des Kindes, hat der Arbeitnehmer Anspruch auf Teilzeitbeschäftigung
+- 1. bis zum Ablauf des vierten Lebensjahres des Kindes, wenn kein Karenzurlaub in Anspruch genommen wird oder
+- 2. bis zum Ablauf des dritten Lebensjahres des Kindes, wenn im zweiten Lebensjahr des Kindes weder Karenzurlaub noch von beiden Elternteilen gleichzeitig Teilzeitbeschäftigung in Anspruch genommen wird oder
+- 3. bis zum Ablauf des zweiten Lebensjahres des Kindes, wenn gleichzeitig auch die Mutter eine Teilzeitbeschäftigung in Anspruch nimmt.
 (6) Der Arbeitnehmer hat seinem Arbeitgeber die Absicht, Teilzeitbeschäftigung in Anspruch zu nehmen und deren Dauer, Ausmaß und Lage
 - 1. spätestens vier Wochen nach der Geburt,
 - 2. bei Annahme an Kindes Statt oder Übernahme in unentgeltliche Pflege (§ 2 Abs. 2) unverzüglich
-bekanntzugeben und dem Arbeitgeber nachzuweisen, daß die Mutter keinen Karenzurlaub in Anspruch nimmt.
-Lehnt der Arbeitgeber die begehrte Teilzeitbeschäftigung innerhalb von zwei Wochen nach der Meldung ab, so hat der Arbeitnehmer, auch wenn seine Klage nach Abs. 7 abgewiesen wird, bis zum Ende der Schutzfrist der Mutter (gemäß § 5 Abs. 1 MSchG oder gleichartigen österreichischen Rechtsvorschriften), im Fall der Z 2 binnen weiteren zwei Wochen, bekanntzugeben, ob er anstelle der Teilzeitbeschäftigung einen Karenzurlaub während des zweiten Lebensjahres des Kindes in Anspruch nehmen will.
+bekanntzugeben und dem Arbeitgeber nachzuweisen, daß die Mutter keinen Karenzurlaub in Anspruch nimmt. Lehnt der Arbeitgeber die begehrte Teilzeitbeschäftigung innerhalb von zwei Wochen nach der Meldung ab, so hat der Arbeitnehmer bis zum Ende der Schutzfrist der Mutter (gemäß § 5 Abs. 1 MSchG oder gleichartigen österreichischen Rechtsvorschriften), im Fall der Z 2 binnen weiteren zwei Wochen, bekanntzugeben, ob er anstelle der Teilzeitbeschäftigung einen Karenzurlaub in Anspruch nehmen will.
 (7) Kommt keine Einigung zustande, so kann der Arbeitnehmer den Arbeitgeber auf Einwilligung in eine Teilzeitbeschäftigung einschließlich deren Beginn, Dauer, Lage und Ausmaß klagen. Das Gericht hat die Klage insoweit abzuweisen, als der Arbeitgeber aus sachlichen Gründen die Einwilligung in die begehrte Teilzeitbeschäftigung verweigert hat. In solchen Rechtsstreitigkeiten steht keiner Partei ein Kostenersatzanspruch an die andere zu, ist gegen ein Urteil des Gerichtes erster Instanz eine Berufung nicht zulässig und sind - unabhängig vom Wert des Streitgegenstandes - Beschlüsse des Gerichtes erster Instanz nur aus den Gründen des § 517 ZPO sowie wegen Nichtzulassung einer Klagsänderung anfechtbar.
 (8) Der Arbeitgeber ist verpflichtet, seinem Arbeitnehmer auf dessen Verlangen eine Bestätigung über Beginn und Dauer der Teilzeitbeschäftigung oder die Nichtinanspruchnahme der Teilzeitbeschäftigung auszustellen. Diese Bestätigung ist vom männlichen Arbeitnehmer mitzuunterfertigen. Derartige Bestätigungen sind von Stempelgebühren und Bundesverwaltungsabgaben befreit.
 (9) Fallen in ein Kalenderjahr auch Zeiten einer Teilzeitbeschäftigung, gebühren dem Arbeitnehmer sonstige, insbesondere einmalige Bezüge im Sinne des § 67 Abs. 1 EStG 1988 in dem der Vollzeit- und Teilzeitbeschäftigung entsprechenden Ausmaß im Kalenderjahr.
 (10) Der Kündigungs- und Entlassungsschutz beginnt mit der Erklärung, Teilzeitbeschäftigung in Anspruch nehmen zu wollen, jedoch nicht vor Geburt des Kindes und endet vier Wochen nach Beendigung der Teilzeitbeschäftigung. § 6 Abs. 3 dieses Bundesgesetzes und die §§ 10 Abs. 3 bis 7, 12 Abs. 1 und 13 MSchG, sowie für Heimarbeiter § 31 Abs. 3 MSchG sind anzuwenden. Die Bestimmungen über den Kündigungs- und Entlassungsschutz gelten auch während eines Rechtsstreites nach Abs. 7, wenn der Arbeitnehmer die Klage bei Gericht binnen vier Monaten nach der Geburt des Kindes eingebracht hat.
 
 ## § 9
-<!-- {"label":"§ 9","id":"NOR12104512","since":"1990-07-01","amended_by":"BGBl. Nr. 408/1990"} -->
+<!-- {"label":"§ 9","id":"NOR12106563","since":"1993-01-01","amended_by":"BGBl. Nr. 833/1992"} -->
 
 **Spätere Geltendmachung des Karenzurlaubes**
-§ 9. (1) Hat der Arbeitgeber der Mutter, Adoptiv- oder Pflegemutter eine Teilzeitbeschäftigung abgelehnt und nimmt die Mutter keinen Karenzurlaub für das zweite Lebensjahr des Kindes in Anspruch, kann der Arbeitnehmer längstens bis zum Ablauf des zweiten Lebensjahres des Kindes Karenzurlaub in Anspruch nehmen.
+§ 9. (1) Lehnt der Arbeitgeber der Mutter, Adoptiv- oder Pflegemutter eine Teilzeitbeschäftigung ab und nimmt die Mutter keinen Karenzurlaub für diese Zeit in Anspruch, so kann der Arbeitnehmer für diese Zeit, längstens bis zum Ablauf des zweiten Lebensjahres des Kindes, Karenzurlaub in Anspruch nehmen.
 (2) Der Arbeitnehmer hat Beginn und Dauer des Karenzurlaubes unverzüglich nach Ablehnung der Teilzeitbeschäftigung durch den Arbeitgeber der Mutter bekanntzugeben und die anspruchsbegründenden Umstände nachzuweisen.
 
 ## § 10
@@ -164,6 +168,25 @@ RDG.
 <!-- {"label":"§ 11","id":"NOR12104514","since":"1990-07-01","amended_by":"BGBl. Nr. 408/1990"} -->
 
 § 11. Soweit in diesem Bundesgesetz auf andere Bundesgesetze verwiesen wird, sind diese in der jeweils geltenden Fassung anzuwenden.
+
+## § 12
+<!-- {"label":"§ 12","id":"NOR12106564","since":"1993-01-01","amended_by":"BGBl. Nr. 833/1992"} -->
+
+**Übergangsbestimmungen**
+§ 12. (1) Ansprüche, die durch das Bundesgesetz BGBl. Nr. 833/1992 neu geschaffen wurden, haben nur Eltern, Adoptiv- oder Pflegeeltern, wenn das Kind nach dem 31. Dezember 1992 geboren wurde. Die Meldefristen für die Inanspruchnahme von Karenzurlauben oder von zu vereinbarenden Teilzeitbeschäftigungen verlängern sich nach Geburten, die zwischen dem 1. Jänner 1993 und der Kundmachung des Bundesgesetzes BGBl. Nr. 833/1992 erfolgen, um vier Wochen nach der Kundmachung dieses Bundesgesetzes. Ansprüche von Eltern, Adoptiv- oder Pflegeeltern, deren Kind vor dem 1. Jänner 1993 geboren wurde, richten sich nach den gesetzlichen Bestimmungen, die unmittelbar vor ihrer Änderung durch dieses Bundesgesetz gegolten haben.
+(2) Bestehende Regelungen in Normen der kollektiven Rechtsgestaltung oder in Einzelvereinbarungen über die Anrechnung von Zeiten eines Karenzurlaubes für Ansprüche, die sich nach der Dauer der Dienstzeit richten, werden auf den Anspruch nach § 7 (§ 15 Abs. 2 letzter Satz MSchG) angerechnet.
+
+## § 13
+<!-- {"label":"§ 13","id":"NOR12106565","since":"1993-01-01","amended_by":"BGBl. Nr. 833/1992"} -->
+
+**Vollziehung**
+§ 13. Mit der Vollziehung dieses Bundesgesetzes sind betraut:
+- 1. für Dienstverhältnisse zum Bund die Bundesregierung, in Angelegenheiten jedoch, die nur den Wirkungsbereich eines Bundesministers betreffen, dieser Bundesminister;
+  - 2. a) für Dienstverhältnisse der Lehrer für
+öffentliche Pflichtschulen (Art. 14 Abs. 2 B-VG) und
+  - b) für Dienstverhältnisse der Lehrer für öffentliche land- und forstwirtschaftliche Berufs- und Fachschulen und Erzieher für öffentliche Schülerheime, die ausschließlich oder vorwiegend für Schüler der öffentlichen land- und forstwirtschaftlichen Berufs- und Fachschulen bestimmt sind (Art. 14a Abs. 3 B-VG), das Land;
+- 3. hinsichtlich der Befreiung von Stempelgebühren (§ 4 Abs. 2) der Bundesminister für Finanzen,
+- 4. im übrigen der Bundesminister für Arbeit und Soziales, hinsichtlich der Befreiung von Bundesverwaltungsabgaben im Einvernehmen mit dem Bundesminister für Finanzen.
 
 ## § 14
 <!-- {"label":"§ 14","id":"NOR12106566","since":"1992-12-30","amended_by":"BGBl. Nr. 833/1992"} -->
