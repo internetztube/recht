@@ -412,11 +412,6 @@ Fachwarenkunde, Verkauf und Kundenberatung
 (2) Die Themenstellung hat dem Zweck der Lehrabschlußprüfung und den Anforderungen der Berufspraxis zu entsprechen. Unter Bedachtnahme auf das Warensortiment des Lehrbetriebs und den warengruppenspezifischen Besonderheiten des Fachbereichs ist die Prüfung in Form eines möglichst lebendigen Verkaufsgesprächs zu führen. Auf verkaufsbezogene rechtliche Bestimmungen und Berufsvorschriften des Fachbereichs ist Bedacht zu nehmen. Die Prüfung ist in Form eines möglichst lebendigen Gesprächs (Gesprächsvorgabe durch Schilderung von Situationen bzw. Problemen) zu führen.
 (3) Die Prüfung soll für jeden Prüfling zumindest 15 Minuten dauern. Sie ist nach 20 Minuten zu beenden. Eine Verlängerung um höchstens zehn Minuten hat im Einzelfall zu erfolgen, wenn der Prüfungskommission ansonsten eine zweifelsfreie Bewertung der Leistung des Prüflings nicht möglich ist.
 
-## § 8
-<!-- {"label":"§ 8","id":"NOR12090581","since":"1998-05-14"} -->
-
-§ 8. (Anm.: § 8 wurde nicht vergeben)
-
 ## § 9
 <!-- {"label":"§ 9","id":"NOR12090446","since":"1998-05-14"} -->
 
