@@ -13,7 +13,7 @@ language_status: "official"
 # Beamten-Kranken- und Unfallversicherungsgesetz
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR12095341","since":"1997-08-01","amended_by":"BGBl. I Nr. 64/1997"} -->
+<!-- {"label":"§ 1","id":"NOR12116100","since":"1998-08-01","amended_by":"BGBl. I Nr. 142/1998"} -->
 
 **ERSTER TEIL**
 **Allgemeine Bestimmungen**
@@ -21,11 +21,11 @@ language_status: "official"
 **Umfang der Versicherung**
 **Versicherungspflicht in der Kranken- und Unfallversicherung**
 § 1. (1) In der Kranken- und Unfallversicherung sind, sofern nicht eine Ausnahme nach den §§ 2 oder 3 gegeben ist, versichert:
-- 1. die in einem öffentlich-rechtlichen Dienstverhältnis zum Bund, einem Bundesland, einem Gemeindeverband oder einer Gemeinde stehenden Dienstnehmer, soweit nicht nach ihren dienstrechtlichen Vorschriften der Entfall ihrer Dienstbezüge wegen Übernahme einer Funktion nach dem Bezügegesetz, BGBl. Nr. 273/1972, oder einem bezügerechtlichen Landesgesetz oder als Mitglied der Kommission der Europäischen Union vorgesehen ist;
+- 1. die in einem öffentlich-rechtlichen Dienstverhältnis zum Bund, einem Bundesland, einem Gemeindeverband oder einer Gemeinde stehenden Dienstnehmer, soweit nicht nach ihren dienstrechtlichen Vorschriften der Entfall ihrer Dienstbezüge wegen Übernahme einer Funktion nach dem Bundesbezügegesetz, BGBl. I Nr. 64/1997, oder einem bezügerechtlichen Landesgesetz oder als Mitglied der Kommission der Europäischen Union oder wegen Ernennung zum Mitglied des Verfassungsgerichtshofes vorgesehen ist;
 - 2. die Dienstnehmer von öffentlichen Fonds, Stiftungen, Anstalten und Betrieben, die von einer der in Z. 1 angeführten Körperschaften verwaltet werden, ferner die Dienstnehmer des Dorotheums, alle diese, wenn
   - a) sie in einem öffentlich-rechtlichen oder in einem unkündbaren privatrechtlichen Dienstverhältnis oder im Vorbereitungsdienst für ein unkündbares privatrechtliches Dienstverhältnis stehen, der bei Erfüllung der vorgeschriebenen Voraussetzungen den Anspruch auf Übernahme in das unkündbare Dienstverhältnis begründet, und
   - b) ihnen aus diesem Dienstverhältnis die Anwartschaft auf Ruhe(Versorgungs)bezüge – im Falle des Vorbereitungsdienstes spätestens mit Ablauf dieses Dienstes – zusteht;
-- 3. die Dienstnehmer der Bundestheater, auf deren Dienstverhältnis das Bundestheaterpensionsgesetz, BGBl. Nr. 159/1958, Anwendung findet;
+- 3. die Dienstnehmer, auf deren Dienstverhältnis das Bundestheaterpensionsgesetz, BGBl. Nr. 159/1958, Anwendung findet;
 - 4. die Dienstnehmer, denen auf Grund ihres Dienstverhältnisses zur Oesterreichischen Nationalbank ausschließlich gegen diese Anwartschaftsrechte auf Ruhe- und Hinterbliebenenversorgung (Pension) zustehen;
 - 5. die unkündbaren Dienstnehmer der Versicherungsanstalt öffentlich Bediensteter;
 - 6. die Versicherungsvertreter in den Verwaltungskörpern der Versicherungsanstalt öffentlich Bediensteter sowie die Mitglieder des Beirates gemäß den §§ 149a ff.;
@@ -34,7 +34,7 @@ language_status: "official"
   - b) Personen, die von einem der in Z. 1 bis 5 genannten Dienstgeber einen außerordentlichen Versorgungsgenuß beziehen;
 - 8. die Mitglieder des Nationalrates, des Bundesrates und die von Österreich entsandten Mitglieder des Europäischen Parlaments;
 - 9. der Bundespräsident, die Mitglieder der Bundesregierung, die Staatssekretäre, der Präsident sowie der Vizepräsident des Rechnungshofes und die Mitglieder der Volksanwaltschaft;
-  - 10. a) die Mitglieder der Landtage und der Landesregierungen und
+  - 10. a) die Mitglieder der Landtage und der Landesregierungen, die Landesrechnungshofdirektoren und ihre Stellvertreter sowie
   - b) die Bürgermeister und die übrigen Mitglieder der Gemeindevertretungen sowie die Ortsvorsteher (Ortsvertreter), sofern sie nicht Mitglieder der Gemeindevertretung sind;
 - 11. der Präsident, der Vizepräsident und die übrigen Mitglieder des Verfassungsgerichtshofes;
 - 12. Personen, die auf Grund einer der in Z. 8 bis 11 angeführten Funktionen einen Ruhe(Versorgungs)bezug, eine laufende Zuwendung oder nach landesgesetzlicher Regelung einen außerordentlichen Versorgungsgenuß beziehen, solange sie ihren Wohnsitz im Inland haben;
@@ -371,12 +371,12 @@ der Beitragsgrundlage.
 (3) Für die nach § 4 durch Verordnung einbezogenen Versicherten gelten die Bestimmungen des Abs. 1 Z. 1 und des Abs. 2 entsprechend.
 
 ## § 26a
-<!-- {"label":"§ 26a","id":"NOR12095493","since":"1996-08-01","amended_by":"BGBl. Nr. 414/1996"} -->
+<!-- {"label":"§ 26a","id":"NOR12116104","since":"1998-08-01","amended_by":"BGBl. I Nr. 142/1998"} -->
 
 **Beiträge**
 § 26a. (1) Für jeden in § 26 genannten Versicherten ist ein Beitrag zu entrichten, dessen Höhe mit einem Hundertsatz der Beitragsgrundlage (§ 26), höchstens mit 0,5 v. H. dieser Grundlage, durch die Satzung der Versicherungsanstalt öffentlich Bediensteter festzusetzen ist. Der Hundertsatz darf durch die Satzung nicht höher festgesetzt werden, als dies zur Erfüllung der Aufgaben der Unfallversicherung notwendig ist.
 (2) Einen Beitrag in der Höhe von 175 S (Anm. 1) jährlich haben zu entrichten:
-- 1. für jeden nach § 1 Abs. 1 Z. 6 versicherten Versicherungsvertreter bzw. jedes nach dieser Bestimmung versicherte Beitragsmitglied die Versicherungsanstalt;
+- 1. für jeden nach § 1 Abs. 1 Z. 6 versicherten Versicherungsvertreter bzw. jedes nach dieser Bestimmung versicherte Beiratsmitglied die Versicherungsanstalt;
 - 2. für jeden nach § 1 Abs. 1 Z. 10 lit. b versicherten Gemeindevertreter die Gemeinde, deren Gemeindevertretung er angehört;
 - 3. für jeden nach § 1 Abs. 1 Z. 10 lit. b versicherten Ortsvorsteher (Ortsvertreter), sofern er nicht Mitglied der Gemeindevertretung ist, die Gemeinde, in der er tätig ist;
 - 4. für jeden nach § 1 Abs. 1 Z. 13 versicherten ehrenamtlich tätigen Bewährungshelfer die in Betracht kommende Dienststelle für Bewährungshilfe bzw. die in Betracht kommende private Vereinigung, der die Führung der Bewährungshilfe übertragen ist;
@@ -384,9 +384,9 @@ der Beitragsgrundlage.
 Die angeführten Stellen haben den Beitrag zur Gänze zu tragen.
 (3) An die Stelle des in Abs. 2 genannten Betrages tritt ab 1. Jänner eines jeden Jahres jener Betrag, der sich durch die Erhöhung um den jeweiligen auf eine Dezimalstelle gerundeten Hundertsatz ergibt, um den sich zu diesem Zeitpunkt das Gehalt der Gehaltsstufe 2 der Dienstklasse V nach dem Gehaltsgesetz 1956 einschließlich einer allfälligen Teuerungszulage gegenüber dem vergleichbaren Gehalt am 1. Jänner des vorangegangenen Jahres ändert oder geändert hat. Tritt eine Änderung des genannten Gehaltes am 1. Jänner des in Betracht kommenden Jahres nicht ein, so gilt der zuletzt festgestellte Betrag als Beitrag. § 19 Abs. 6 letzter Satz und § 22 Abs. 5 erster Satz gelten entsprechend.
 (_____________________
-Anm. 1: gemäß BGBl. Nr. 731/1996 für 1997: 201 S
-gemäß BGBl. II Nr. 432/1997 für 1998: 205 S
-gemäß BGBl. II Nr. 454/1998 für 1999: 210 S)
+Anm. 1: gemäß BGBl. II Nr. 454/1998 für 1999: 210 S
+gemäß BGBl. II Nr. 513/1999 für 2000: 213 S
+gemäß BGBl. II Nr. 408/2000 für 2001: 217 S)
 
 ## § 26b
 <!-- {"label":"§ 26b","id":"NOR12095494","since":"1992-01-01","amended_by":"BGBl. Nr. 679/1991"} -->
@@ -945,12 +945,12 @@ für 2001: 203 S)
 (Anm.: Abs. 3 aufgehoben durch BGBl. Nr. 23/1994)
 
 ## § 71
-<!-- {"label":"§ 71","id":"NOR12095551","since":"1993-07-01","amended_by":"BGBl. Nr. 335/1993"} -->
+<!-- {"label":"§ 71","id":"NOR12116107","since":"1998-08-01","amended_by":"BGBl. I Nr. 142/1998"} -->
 
 **Medizinische Hauskrankenpflege**
 § 71. (1) Wenn und solange es die Art der Krankheit erfordert, ist medizinische Hauskrankenpflege zu gewähren.
-(2) Die medizinische Hauskrankenpflege wird erbracht durch diplomierte Krankenschwestern bzw. diplomierte Krankenpfleger (§ 23 des Krankenpflegegesetzes, BGBl. Nr. 102/1961), die von der Versicherungsanstalt beigestellt werden oder die mit der Versicherungsanstalt in einem Vertragsverhältnis im Sinne des Sechsten Teiles des Allgemeinen Sozialversicherungsgesetzes stehen oder die im Rahmen von Vertragseinrichtungen tätig sind, die medizinische Hauskrankenpflege betreiben.
-(3) Die Tätigkeit der diplomierten Krankenschwester bzw. des diplomierten Krankenpflegers kann nur auf ärztliche Anordnung erfolgen. Die Tätigkeit umfaßt medizinische Leistungen und qualifizierte Pflegeleistungen, wie die Verabreichung von Injektionen, Sondenernährung, Dekubitusversorgung. Zur medizinischen Hauskrankenpflege gehören nicht die Grundpflege und die hauswirtschaftliche Versorgung des Kranken.
+(2) Die medizinische Hauskrankenpflege wird erbracht durch Angehörige des gehobenen Dienstes für Gesundheits- und Krankenpflege (§ 12 des Gesundheits- und Krankenpflegegesetzes, BGBl. I Nr. 108/1997), die von der Versicherungsanstalt beigestellt werden oder die mit der Versicherungsanstalt in einem Vertragsverhältnis im Sinne des Sechsten Teiles des Allgemeinen Sozialversicherungsgesetzes stehen oder die im Rahmen von Vertragseinrichtungen tätig sind, die medizinische Hauskrankenpflege betreiben.
+(3) Die Tätigkeit des Angehörigen des gehobenen Dienstes für Gesundheits- und Krankenpflege kann nur auf ärztliche Anordnung erfolgen. Die Tätigkeit umfaßt medizinische Leistungen und qualifizierte Pflegeleistungen, wie die Verabreichung von Injektionen, Sondenernährung, Dekubitusversorgung. Zur medizinischen Hauskrankenpflege gehören nicht die Grundpflege und die hauswirtschaftliche Versorgung des Kranken.
 (4) Hat der (die) Anspruchsberechtigte nicht die Vertragspartner (§ 128) oder die eigenen Einrichtungen (Vertragseinrichtungen) der Versicherungsanstalt in Anspruch genommen, so gebührt ihm (ihr) Kostenersatz gemäß § 59.
 (5) Die medizinische Hauskrankenpflege wird für ein und denselben Versicherungsfall für die Dauer von längstens vier Wochen gewährt. Darüber hinaus wird sie nach Vorliegen einer chef- oder kontrollärztlichen Bewilligung weitergewährt.
 (6) Medizinische Hauskrankenpflege wird nicht gewährt, wenn der (die) Anspruchsberechtigte in einer der im § 66 Abs. 4 bezeichneten Einrichtungen oder in einer Sonderkrankenanstalt, die vorwiegend der Rehabilitation dient, untergebracht ist.
@@ -1091,7 +1091,7 @@ notwendig sind und sich nicht aus der Benützung öffentlicher Verkehrsmittel in
 (3) Verbotswidriges Handeln schließt die Annahme eines Dienstunfalles nicht aus.
 
 ## § 91
-<!-- {"label":"§ 91","id":"NOR12095571","since":"1981-01-01","amended_by":"BGBl. Nr. 589/1980"} -->
+<!-- {"label":"§ 91","id":"NOR12116108","since":"1998-08-01","amended_by":"BGBl. I Nr. 142/1998"} -->
 
 **Dienstunfällen gleichgestellte Unfälle**
 § 91. (1) Den Dienstunfällen sind Unfälle gleichgestellt, die sich ereignen:
@@ -1099,14 +1099,14 @@ notwendig sind und sich nicht aus der Benützung öffentlicher Verkehrsmittel in
 - 2. bei der Ausübung des Wahlrechtes zu einer gesetzlichen Vertretung des Personals;
 - 3. beim Besuch von Kursen, die der Vorbereitung zur Ablegung von Dienstprüfungen dienen, oder von dienstlichen Lehrveranstaltungen;
 - 4. beim Besuch beruflicher Schulungs(Fortbildungs)kurse, soweit dieser Besuch geeignet ist, das berufliche Fortkommen des Versicherten zu fördern.
-(2) Den Dienstunfällen sind ferner Ereignisse gleichgestellt, durch die eine Person, die von der Bundesregierung auf Ersuchen internationaler Organisationen um Hilfeleistung im Rahmen einer österreichischen Einheit in das Ausland entsendet wird, eine körperliche Schädigung erlitten hat, sofern das schädigende Ereignis im örtlichen, zeitlichen und ursächlichen Zusammenhang mit dem Auslandseinsatz steht und nicht aus demselben schädigenden Ereignis ein Versorgungsanspruch nach dem Heeresversorgungsgesetz besteht. Die Leistungen der Unfallversicherung werden auch gewährt, wenn die betreffende Person nicht nach diesem Bundesgesetz unfallversichert ist.
+(2) Den Dienstunfällen sind ferner Ereignisse gleichgestellt, durch die eine Person, die gemäß dem Bundesverfassungsgesetz über Kooperation und Solidarität bei der Entsendung von Einheiten und Einzelpersonen in das Ausland (KSE-BVG), BGBl. I Nr. 38/1997, entsendet wird, eine körperliche Schädigung erlitten hat, sofern das schädigende Ereignis im örtlichen, zeitlichen und ursächlichen Zusammenhang mit dem Auslandseinsatz steht und nicht aus demselben schädigenden Ereignis ein Versorgungsanspruch nach dem Heeresversorgungsgesetz besteht. Die Leistungen der Unfallversicherung werden auch gewährt, wenn die betreffende Person nicht nach diesem Bundesgesetz unfallversichert ist.
 (3) Die Bestimmungen des § 90 Abs. 2 Z. 1 und Abs. 3 sind entsprechend anzuwenden.
 
 ## § 92
-<!-- {"label":"§ 92","id":"NOR12095572","since":"1986-01-01","amended_by":"BGBl. Nr. 115/1986"} -->
+<!-- {"label":"§ 92","id":"NOR12116109","since":"1998-08-01","amended_by":"BGBl. I Nr. 142/1998"} -->
 
 **Berufskrankheiten**
-§ 92. (1) Als Berufskrankheiten gelten die in der Anlage 1 des Allgemeinen Sozialversicherungsgesetzes bezeichneten Krankheiten unter den dort angeführten Voraussetzungen; wenn sie durch Ausübung des die Versicherung begründenden Dienstverhältnisses in einem in Spalte 3 dieser Anlage bezeichneten Unternehmen verursacht sind, mit der Maßgabe, daß unter dem in der Anlage 1 zum Allgemeinen Sozialversicherungsgesetz verwendeten Begriff der Unternehmen entsprechend auch die Dienststätten der nach diesem Bundesgesetz unfallversicherten Personen zu verstehen sind.
+§ 92. (1) Als Berufskrankheiten gelten die in der Anlage 1 des Allgemeinen Sozialversicherungsgesetzes bezeichneten Krankheiten unter den dort angeführten Voraussetzungen; wenn sie durch Ausübung des die Versicherung begründenden Dienstverhältnisses in einem in Spalte 3 dieser Anlage bezeichneten Unternehmen verursacht sind, mit der Maßgabe, daß unter dem in der Anlage 1 zum Allgemeinen Sozialversicherungsgesetz verwendeten Begriff der Unternehmen entsprechend auch die Dienststätten der nach diesem Bundesgesetz unfallversicherten Personen zu verstehen sind. Hautkrankheiten gelten nur dann als Berufskrankheiten, wenn und solange sie zur Aufgabe schädigender Tätigkeiten zwingen. Dies gilt nicht, wenn die Hautkrankheit eine Erscheinungsform einer Allgemeinerkrankung ist, die durch Aufnahme einer oder mehrerer der in der Anlage 1 zum ASVG angeführten schädigenden Stoffe in den Körper verursacht wurde.
 (2) Die in der Anlage 1 zum Allgemeinen Sozialversicherungsgesetz bezeichneten Krankheiten mit Ausnahme der unter den laufenden Nummern 25, 29, 30 und 34 bis 36 genannten Krankheiten gelten auch als Berufskrankheiten, wenn sie bei den in § 91 Abs. 2 bezeichneten Personen im Zusammenhang mit dem Auslandseinsatz eingetreten sind und nicht auf Grund einer solchen Krankheit ein Versorgungsanspruch nach dem Heeresversorgungsgesetz besteht.
 (3) Eine Krankheit, die ihrer Art nach nicht in Anlage 1 zum Allgemeinen Sozialversicherungsgesetz im Sinne des Abs. 1 oder 2 enthalten ist, gilt im Einzelfall als Berufskrankheit, wenn die Versicherungsanstalt auf Grund gesicherter wissenschaftlicher Erkenntnisse feststellt, daß diese Krankheit ausschließlich oder überwiegend durch die Verwendung schädigender Stoffe oder Strahlen bei einer vom Versicherten ausgeübten Beschäftigung oder bei einem Auslandseinsatz (§ 91 Abs. 2) entstanden ist; diese Feststellung bedarf zu ihrer Wirksamkeit der Zustimmung des Bundesministeriums für soziale Verwaltung.
 
@@ -1813,10 +1813,14 @@ gebühren.
 (3) Beschlüsse der Verwaltungskörper über von den Vorschriften der Abs. 1 und 2 abweichende Vermögensanlagen bedürfen zu ihrer Wirksamkeit der Genehmigung des Bundesministers für Arbeit und Soziales im Einvernehmen mit dem Bundesminister für Finanzen. Gegenstand solcher Beschlüsse können sowohl konkrete Vermögensanlagen in einem einzelnen Fall als auch durch gemeinsame Gruppenmerkmale gekennzeichnete und voraussichtlich vorzunehmende Vermögensanlagen sein; letzterenfalls sind die wesentlichen Gruppenmerkmale (zB die Art und die sonstigen näheren Umstände der beabsichtigten Vermögensanlagen, insbesondere auch der vorzusehende Mindestertrag) im Beschlußwortlaut festzulegen.
 
 ## § 153
-<!-- {"label":"§ 153","id":"NOR12095649","since":"1994-01-12","amended_by":"BGBl. Nr. 23/1994"} -->
+<!-- {"label":"§ 153","id":"NOR12116112","since":"1998-08-01","amended_by":"BGBl. I Nr. 142/1998"} -->
 
-**Genehmigung der Veränderungen von Vermögensbeständen**
-§ 153. Beschlüsse der Verwaltungskörper über Veränderungen im Bestand von Liegenschaften, insbesondere über die Erwerbung, Belastung oder Veräußerung von Liegenschaften, ferner über die Errichtung oder Erweiterung von Gebäuden bedürfen – nach Zustimmung des Hauptverbandes der österreichischen Sozialversicherungsträger gemäß § 31 Abs. 7 Z 1 des Allgemeinen Sozialversicherungsgesetzes – zu ihrer Wirksamkeit der Genehmigung des Bundesministers für Arbeit und Soziales im Einvernehmen mit dem Bundesminister für Finanzen. Das gleiche gilt für Umbauten von Gebäuden, wenn damit eine Änderung des Verwendungszweckes verbunden ist. Erhaltungs- oder Instandsetzungsarbeiten, sofern sie nicht mit diesen Vorhaben in einem ursächlichen Zusammenhang stehen, fallen nicht unter die Genehmigungspflicht.
+**Genehmigung zu Veränderungen von Vermögensbeständen**
+§ 153. (1) Beschlüsse der Verwaltungskörper über Veränderungen im Bestand von Liegenschaften, insbesondere über deren Erwerbung, Belastung oder Veräußerung, oder über die Errichtung oder Erweiterung von Gebäuden bedürfen – nach Zustimmung des Hauptverbandes gemäß § 31 Abs. 7 Z 1 ASVG – zu ihrer Wirksamkeit der Genehmigung des Bundesministers für Arbeit, Gesundheit und Soziales im Einvernehmen mit dem Bundesminister für Finanzen. Das gleiche gilt für den Umbau von Gebäuden, wenn damit eine Änderung des Verwendungszweckes verbunden ist.
+(2) Die Genehmigung gemäß Abs. 1 ist nicht erforderlich,
+- 1. wenn dem Beschluß ein Betrag zugrunde liegt, der das Dreitausendfache der Höchstbeitragsgrundlage gemäß § 45 Abs. 1 ASVG nicht übersteigt, oder
+- 2. wenn Erhaltungs- oder Instandsetzungsarbeiten mit genehmigungspflichtigen Vorhaben in keinem ursächlichen Zusammenhang stehen.
+(3) Beschlüsse der Verwaltungskörper über Angelegenheiten gemäß Abs. 2 sind binnen einem Monat nach Beschlußfassung dem Bundesminister für Arbeit, Gesundheit und Soziales anzuzeigen.
 
 ## § 153a
 <!-- {"label":"§ 153a","id":"NOR12095650","since":"1992-01-01","amended_by":"BGBl. Nr. 679/1991"} -->
@@ -2033,8 +2037,9 @@ Name (Familienname und Vorname), Versicherungsnummer und Anschrift
 (4) Die Ausführungsgesetze der Länder zu den grundsatzgesetzlichen Bestimmungen der §§ 68 und 96 Abs. 4 sind binnen sechs Monaten nach Kundmachung dieses Bundesgesetzes zu erlassen.
 
 ## § 173
-<!-- {"label":"§ 173","id":"NOR12095676","since":"1991-12-28","amended_by":"BGBl. Nr. 679/1991"} -->
+<!-- {"label":"§ 173","id":"NOR12116113","since":"1998-08-01","amended_by":"BGBl. I Nr. 142/1998"} -->
 
+**Schlußbestimmungen zum Bundesgesetz BGBl. Nr. 679/1991 (21. Novelle)**
 § 173. (1) Es treten in Kraft:
 - 1. mit 1. Jänner 1992 die §§ 20, 20a, 21 Abs. 2, 24a, 26a Abs. 2 und 3, 26b, 32 Abs. 3, 51 Abs. 1 bis 5, 52 Z 2, 56 Abs. 4, 60a, 63 Abs. 1, 65 Abs. 8, 65a, 65b, 66 Abs. 1 und 3, 70, 70a Abs. 1 und 2, 70b Abs. 1 bis 3, 71, 72 Abs. 1 Z 3 und 4, 74 Abs. 1, 76, 82, 83 Abs. 5, 90 Abs. 2, 94 Abs. 2, 121 Abs. 3, 128, 134, 136, 142 Abs. 5 bis 7, 143, 153a, 156 Abs. 1, 170a in der Fassung des Bundesgesetzes BGBl. Nr. 679/1991;
 - 2. rückwirkend mit 1. Juli 1991 § 2 Abs. 1 Z 2 in der Fassung des Bundesgesetzes BGBl. Nr. 679/1991.
@@ -2046,22 +2051,25 @@ Name (Familienname und Vorname), Versicherungsnummer und Anschrift
 (7) Im Falle des durch eine Krankheit verursachten Todes des Versicherten, die erst auf Grund der Anlage 1 zum Allgemeinen Sozialversicherungsgesetz in der Fassung der 50. Novelle zum Allgemeinen Sozialversicherungsgesetz, BGBl. Nr. 676/1991, als Berufskrankheit anerkannt wird, sind die Leistungen der Unfallversicherung an die Hinterbliebenen zu gewähren, wenn der Versicherungsfall nach dem 30. Juni 1967 eingetreten ist und der Antrag bis 31. Mai 1992 gestellt wird. Die Leistungen sind frühestens ab 1. Dezember 1991 zu gewähren. Wird der Antrag später gestellt, so gebühren die Leistungen ab dem Tag der Antragstellung.
 
 ## § 174
-<!-- {"label":"§ 174","id":"NOR12095677","since":"1992-08-05","amended_by":"BGBl. Nr. 474/1992"} -->
+<!-- {"label":"§ 174","id":"NOR12116114","since":"1998-08-01","amended_by":"BGBl. I Nr. 142/1998"} -->
 
+**Schlußbestimmungen zu Art. IV des Sozialrechts-Änderungsgesetzes 1992, BGBl. Nr. 474**
 § 174. (1) Die §§ 56 Abs. 3 Z 1, 105 Abs. 3 Z 1, 159d und 171 Abs. 4 treten mit 1. September 1992 in Kraft.
 (2) Der Anspruch auf die Leistungen der Krankenversicherung für Personen, die am 31. August 1992 als Angehörige galten, nach den Bestimmungen des Bundesgesetzes BGBl. Nr. 474/1992 aber nicht mehr als Angehörige gelten, bleibt auch über das Ende der Angehörigeneigenschaft aufrecht, solange die Voraussetzungen für einen am 31. August 1992 bestandenen Leistungsanspruch gegeben sind.
 (3) § 105 Abs. 3 Z 1 in der Fassung des Bundesgesetzes BGBl. Nr. 474/1992 ist in allen Fällen anzuwenden, in denen das Kind das 18. Lebensjahr nach dem 31. Dezember 1987 vollendet.
 (4) § 105 Abs. 3 Z 1 erster Halbsatz in der vor dem 1. September 1992 geltenden Fassung, ist in allen Fällen weiter anzuwenden, in denen das Kind das 18. Lebensjahr vor dem 1. September 1992 vollendet hat und eine im § 1 des Studienförderungsgesetzes 1983, BGBl. Nr. 436, genannte Einrichtung besucht hat.
 
 ## § 175
-<!-- {"label":"§ 175","id":"NOR12095678","since":"1993-05-27","amended_by":"BGBl. Nr. 335/1993"} -->
+<!-- {"label":"§ 175","id":"NOR12116115","since":"1998-08-01","amended_by":"BGBl. I Nr. 142/1998"} -->
 
+**Schlußbestimmungen zu Art. II des Sozialrechts-Änderungsgesetzes 1993, BGBl. Nr. 335 (22. Novelle)**
 § 175. (1) § 22 Abs. 3 tritt rückwirkend mit 1. Jänner 1992 in Kraft.
 (2) Die §§ 63 Abs. 1 Z 1 und 71 Abs. 2 treten mit 1. Juli 1993 in Kraft.
 
 ## § 176
-<!-- {"label":"§ 176","id":"NOR12095679","since":"1994-01-12","amended_by":"BGBl. Nr. 23/1994"} -->
+<!-- {"label":"§ 176","id":"NOR12116116","since":"1998-08-01","amended_by":"BGBl. I Nr. 142/1998"} -->
 
+**Schlußbestimmungen zum Bundesgesetz BGBl. Nr. 23/1994 (23. Novelle)**
 § 176. (1) Es treten in Kraft:
 - 1. die §§ 28 Abs. 2, 70b Abs. 3, die Abschnitte I und II des Vierten Teiles (§§ 130 bis 139, 139a, 140 bis 147, 147a bis 149), der Abschnitt IIa des Vierten Teiles (§§ 149a bis 149g), die §§ 151 Abs. 5, 152 Abs. 1 und 3, 153, 154 Abs. 2 und 3, 155 Abs. 1, 4 und 5, 158, 159, der Abschnitt X des Vierten Teiles (§ 159e) und § 176 Abs. 2 bis 6 in der Fassung des Bundesgesetzes BGBl. Nr. 23/1994;
 - 2. rückwirkend mit 1. Juli 1993 die §§ 19 Abs. 1 Z 4 und Abs. 5, 64 Abs. 3 und 65 Abs. 2 in der Fassung des Bundesgesetzes BGBl. Nr. 23/1994.
@@ -2075,28 +2083,33 @@ Die Anwartschaft (Pension) darf das im § 132 Abs. 5 und den darauf beruhenden R
 (6) Die Bestimmungen des § 132 Abs. 5 in der am 31. Dezember 1993 in Geltung gestandenen Fassung und die darauf beruhenden Rechtsvorschriften sind, soweit sie sich auf Entschädigungsleistungen an ausgeschiedene Funktionäre und deren Hinterbliebene beziehen, auf die im Abs. 3 angeführten, aber aus ihrer Funktion bis spätestens zum Ende der Amtsdauer der alten Verwaltungskörper ausgeschiedenen Personen sowie deren Hinterbliebene weiterhin anzuwenden.
 
 ## § 177
-<!-- {"label":"§ 177","id":"NOR12095680","since":"1994-04-29","amended_by":"BGBl. Nr. 314/1994"} -->
+<!-- {"label":"§ 177","id":"NOR12116117","since":"1998-08-01","amended_by":"BGBl. I Nr. 142/1998"} -->
 
+**Schlußbestimmung zu Art. 32 des Arbeitsmarktservice-Begleitgesetzes, BGBl. Nr. 314/1994**
 § 177. Die §§ 99b und 159b in der Fassung des Bundesgesetzes BGBl. Nr. 314/1994 treten mit 1. Juli 1994 in Kraft.
 
 ## § 178
-<!-- {"label":"§ 178","id":"NOR12095681","since":"1995-01-13","amended_by":"BGBl. Nr. 43/1995"} -->
+<!-- {"label":"§ 178","id":"NOR12116118","since":"1998-08-01","amended_by":"BGBl. I Nr. 142/1998"} -->
 
+**Schlußbestimmung zu Art. XIX des Bundesgesetzes BGBl. Nr. 43/1995**
 § 178. § 1 Abs. 1 Z 8 in der Fassung des Bundesgesetzes BGBl. Nr. 43/1995 tritt mit 1. Jänner 1995 in Kraft.
 
 ## § 179
-<!-- {"label":"§ 179","id":"NOR12095682","since":"1995-05-05","amended_by":"BGBl. Nr. 297/1995"} -->
+<!-- {"label":"§ 179","id":"NOR12116119","since":"1998-08-01","amended_by":"BGBl. I Nr. 142/1998"} -->
 
+**Schlußbestimmung zu Art. XVIb des Strukturanpassungsgesetzes, BGBl. Nr. 297/1995**
 § 179. § 1 Abs. 1 Z 1 in der Fassung des Bundesgesetzes BGBl. Nr. 297/1995 tritt mit 1. Mai 1995 in Kraft.
 
 ## § 180
-<!-- {"label":"§ 180","id":"NOR12095683","since":"1995-12-22","amended_by":"BGBl. Nr. 832/1995"} -->
+<!-- {"label":"§ 180","id":"NOR12116120","since":"1998-08-01","amended_by":"BGBl. I Nr. 142/1998"} -->
 
+**Schlußbestimmung zu Art. VII des Sozialrechts-Änderungsgesetzes 1995, BGBl. Nr. 832**
 § 180. Die §§ 12a, 27a und 159a in der Fassung des Bundesgesetzes BGBl. Nr. 832/1995 treten mit 1. Jänner 1996 in Kraft.
 
 ## § 181
-<!-- {"label":"§ 181","id":"NOR12095684","since":"1997-01-01","amended_by":"BGBl. Nr. 764/1996"} -->
+<!-- {"label":"§ 181","id":"NOR12116121","since":"1998-08-01","amended_by":"BGBl. I Nr. 142/1998"} -->
 
+**Schlußbestimmungen zu Art. 38 des Strukturanpassungsgesetzes 1996, BGBl. Nr. 201**
 § 181. (1) Es treten in Kraft:
 - 1. mit 1. Juli 1996 die §§ 56 Abs. 3 Z 1, 65a Abs. 5 und 70a Abs. 3 und 4 in der Fassung des Bundesgesetzes BGBl. Nr. 201/1996;
 - 2. mit 1. Jänner 1997 die §§ 32 Abs. 2, 41 und 45 Abs. 1 in der Fassung des Bundesgesetzes BGBl. Nr. 201/1996.
@@ -2105,7 +2118,7 @@ Die Anwartschaft (Pension) darf das im § 132 Abs. 5 und den darauf beruhenden R
 (4) Die §§ 65a Abs. 5 und 70a Abs. 3 in der Fassung des Bundesgesetzes BGBl. Nr. 201/1996 sind nur auf Fälle anzuwenden, in denen die Unterbringung nach dem 30. Juni 1996 beginnt.
 
 ## § 182
-<!-- {"label":"§ 182","id":"NOR12116122","since":"1996-08-21","amended_by":"BGBl. I Nr. 142/1998"} -->
+<!-- {"label":"§ 182","id":"NOR12116123","since":"1998-08-01","amended_by":"BGBl. I Nr. 142/1998"} -->
 
 § 182. (1) Es treten in Kraft:
 - 1. mit 1. August 1996 die §§ 1 Abs. 1 Z 1, 6, 7 und 12, 2 Abs. 1 Z 4, 4, 5 Abs. 3, 7, 17, 19 Abs. 4 bis 7, 21 Abs. 1, 22 Abs. 4, 22a Abs. 1, 26a Abs. 2 Z 1 und Abs. 3, 26c, 43 Abs. 3, 50 Abs. 1, 55 Abs. 3, 56 Abs. 9 und 11, 59 Abs. 3, 64 Abs. 3, 83 Abs. 1 und 2, 96 Abs. 2 und 3, 108 Abs. 4, 112 Abs. 6, 119, 132 Abs. 5 Z 1, 133 Abs. 1, 136, 146 Abs. 3, 151 Abs. 4 sowie 160 Abs. 1 in der Fassung des Bundesgesetzes BGBl. Nr. 414/1996 und die Aufhebung des § 2 Abs. 1 Z 3;
@@ -2119,13 +2132,15 @@ Die Anwartschaft (Pension) darf das im § 132 Abs. 5 und den darauf beruhenden R
 (4) Im Falle des durch eine Krankheit verursachten Todes des Versicherten, die erst auf Grund der Anlage 1 zum Allgemeinen Sozialversicherungsgesetz in der Fassung des Bundesgesetzes BGBl. Nr. 411/1996 als Berufskrankheit anerkannt wird, sind die Leistungen der Unfallversicherung an die Hinterbliebenen zu gewähren, wenn der Versicherungsfall nach dem 30. Juni 1967 eingetreten ist und der Antrag bis 1. Juli 1997 gestellt wird. Die Leistungen sind frühestens ab 1. August 1996 zu gewähren. Wird der Antrag später gestellt, so gebühren die Leistungen ab dem Tag der Antragstellung.
 
 ## § 183
-<!-- {"label":"§ 183","id":"NOR12095686","since":"1996-11-01","amended_by":"BGBl. Nr. 600/1996"} -->
+<!-- {"label":"§ 183","id":"NOR12116124","since":"1998-08-01","amended_by":"BGBl. I Nr. 142/1998"} -->
 
+**Schlußbestimmung zu Art. IV des Bundesgesetzes BGBl. Nr. 600/1996**
 § 183. § 24b in der Fassung des Bundesgesetzes BGBl. Nr. 600/1996 tritt mit 1. Jänner 1997 in Kraft.
 
 ## § 184
-<!-- {"label":"§ 184","id":"NOR12095687","since":"1996-12-31","amended_by":"BGBl. Nr. 764/1996"} -->
+<!-- {"label":"§ 184","id":"NOR12116125","since":"1998-08-01","amended_by":"BGBl. I Nr. 142/1998"} -->
 
+**Schlußbestimmungen zu Art. IV des 2. Sozialrechts-Änderungsgesetzes 1996, BGBl. Nr. 764**
 § 184. (1) Es treten in Kraft:
 - 1. mit 1. Jänner 1997 die §§ 19 Abs. 1 Z 1 lit. f, 46 Abs. 1, 3 und 4, 58 Abs. 4, 62 Abs. 6 und 181 Abs. 3 in der Fassung des Bundesgesetzes BGBl. Nr. 764/1996;
 - 2. rückwirkend mit 1. August 1996 § 64 Abs. 3 in der Fassung des Bundesgesetzes BGBl. Nr. 764/1996;
@@ -2138,26 +2153,30 @@ Die Anwartschaft (Pension) darf das im § 132 Abs. 5 und den darauf beruhenden R
 (7) § 24a ist für Zusatzbeiträge in der Krankenversicherung (§ 20a), die für die Jahre 1997 bis 2000 geleistet werden, nicht anzuwenden.
 
 ## § 185
-<!-- {"label":"§ 185","id":"NOR12095351","since":"1997-07-04","amended_by":"BGBl. I Nr. 64/1997"} -->
+<!-- {"label":"§ 185","id":"NOR12116126","since":"1998-08-01","amended_by":"BGBl. I Nr. 142/1998"} -->
 
+**Schlußbestimmung zu Art. 23 des Bezügebegrenzungsgesetzes, BGBl. I Nr. 64/1997**
 § 185. § 1 Abs. 1 Z 15 und 16, § 5 Abs. 1 Z 4, § 6 Abs. 1 Z 3, § 13 Abs. 2, § 19 Abs. 1 Z 3, § 26 Abs. 1 Z 3 und § 132 Abs. 5 Z 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 64/1997 treten mit 1. August 1997 in Kraft.
 
 ## § 186
-<!-- {"label":"§ 186","id":"NOR12095352","since":"1997-07-01","amended_by":"BGBl. I Nr. 61/1997"} -->
+<!-- {"label":"§ 186","id":"NOR12116127","since":"1998-08-01","amended_by":"BGBl. I Nr. 142/1998"} -->
 
-§ 186. § 1 Abs. 1 Z 16 in der Fassung des Bundesgesetzes BGBl. I Nr. 61/1997 tritt mit dem Zeitpunkt in Kraft, in dem für das betreffende Land des Amtsführenden Präsidenten und des Vizepräsidenten eines Landesschulrates (des Stadtschulrates für Wien) § 32 des Übergangsgesetzes vom 1. Oktober 1920, in der Fassung BGBl. Nr. 368/1925, außer Kraft tritt.
+**Schlußbestimmung zu Art. XXVII des Bundesgesetzes BGBl. I Nr. 61/1997**
+§ 186. § 1 Abs. 1 Z 16 in der Fassung des Bundesgesetzes BGBl. I Nr. 61/1997 tritt mit dem Zeitpunkt in Kraft, in dem für das betreffende Land des Amtsführenden Präsidenten und des Vizepräsidenten eines Landesschulrates (des Stadtschulrates für Wien) § 32 des Übergangsgesetzes vom 1. Oktober 1920, in der Fassung BGBl. Nr. 368/1925, gemäß Art. 5 des Bezügebegrenzungsgesetzes, BGBl. I Nr. 64/1997, außer Kraft tritt.
 
 ## § 187
-<!-- {"label":"§ 187","id":"NOR12113521","since":"1997-12-30","amended_by":"BGBl. I Nr. 139/1997"} -->
+<!-- {"label":"§ 187","id":"NOR12116128","since":"1998-08-01","amended_by":"BGBl. I Nr. 142/1998"} -->
 
+**Schlußbestimmungen zu Art. 12 des Arbeits- und Sozialrechts-Änderungsgesetzes 1997, BGBl. I Nr. 139 (25. Novelle)**
 § 187. (1) § 56 Abs. 9 lit. a in der Fassung des Bundesgesetzes BGBl. I Nr. 139/1997 tritt mit 1. Jänner 1998 in Kraft.
 (2) Die §§ 24b Abs. 1 und 57 in der Fassung des Bundesgesetzes BGBl. I Nr. 139/1997 treten mit 1. Jänner 2000 in Kraft.
 (3) § 2 Abs. 1 Z 5 tritt mit Ablauf des 31. Dezember 1999 außer Kraft.
 (4) Bezieher eines Ruhe(Versorgungs)bezuges, die am 31. Dezember 1999 gemäß § 2 Abs. 1 Z 5 von der Krankenversicherung nach diesem Bundesgesetz ausgenommen sind, bleiben ausgenommen, solange jener Sachverhalt unverändert bleibt, der für die Ausnahme von der Krankenversicherung am 31. Dezember 1999 maßgeblich war.
 
 ## § 188
-<!-- {"label":"§ 188","id":"NOR12115515","since":"1998-01-15","amended_by":"BGBl. I Nr. 30/1998"} -->
+<!-- {"label":"§ 188","id":"NOR12116129","since":"1998-08-01","amended_by":"BGBl. I Nr. 142/1998"} -->
 
+**Schlußbestimmung zu Art. 11 des Gesetzes über die Ausbildung von Frauen im Bundesheer, BGBl. I Nr. 30/1998**
 § 188. § 22a und § 26c, jeweils samt Überschrift, sowie § 55 Abs. 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 30/1998 treten mit 1. Jänner 1998 in Kraft.
 
 ## Art. 2
