@@ -126,6 +126,14 @@ Ist hingegen keine dieser Bedingungen (lit. a und b) gegeben, so ist der Geschä
 
 § 38. Mit der Vollziehung dieses Bundesgesetzes ist das Bundesministerium für Finanzen betraut.
 
+## Art. 2
+<!-- {"label":"Art. 2","id":"NOR12160458","since":"1965-04-28"} -->
+
+**Artikel II**
+**(Anm.: aus BGBl. Nr. 87/1965, zu § 14 TP 16, BGBl. Nr. 267/1957)**
+(1) Die Bestimmungen dieses Bundesgesetzes finden auf jene Tatbestände Anwendung, für die die Gebührenschuld nach dem 30. April 1965 eintritt.
+(2) Mit der Vollziehung dieses Bundesgesetzes ist das Bundesministerium für Finanzen betraut.
+
 ## Art. 3
 <!-- {"label":"Art. 3","id":"NOR12160457","since":"1963-06-02"} -->
 
