@@ -341,8 +341,8 @@ zu Tode kommt.
 (2) Die Bereitstellungsprämie ist einzustellen für die Dauer
 - 1. des Bezuges der Auslandszulage oder
 - 2. einer mehr als einmonatigen krankheitsbedingten Abwesenheit (ausgenommen Dienstunfall).
-(3) (Anm.: Tritt mit 1. 1. 2005 in Kraft.)
-(4) Besteht der Anspruch auf Bereitstellungsprämie nicht für einen vollen Kalendermonat, so gebührt für jeden Kalendertag, für den ein Anspruch besteht, ein Dreißigstel der entsprechenden Bereitstellungsprämie.
+(3) Besteht der Anspruch auf Bereitstellungsprämie nicht für einen vollen Kalendermonat, so gebührt für jeden Kalendertag, für den ein Anspruch besteht, der verhältnismäßige Teil der entsprechenden Bereitstellungsprämie.
+(4) (Anm.: Tritt mit Ablauf des 31. 12. 2004 außer Kraft)
 
 ## § 29
 <!-- {"label":"§ 29","id":"NOR40048833","since":"2003-12-01","amended_by":"BGBl. I Nr. 130/2003"} -->
