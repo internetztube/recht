@@ -813,7 +813,7 @@ Zur Entgegennahme mündlicher Anbringen ist die Abgabenbehörde nur während der
 (3) Gegen die Ablehnung eines Antrages auf Verlängerung einer Frist ist ein abgesondertes Rechtsmittel nicht zulässig.
 
 ## § 111
-<!-- {"label":"§ 111","id":"NOR12056845","since":"1998-01-10","amended_by":"BGBl. I Nr. 9/1998"} -->
+<!-- {"label":"§ 111","id":"NOR40025130","since":"2002-01-01","amended_by":"BGBl. I Nr. 144/2001"} -->
 
 **J. Zwangs-, Ordnungs- und Mutwillensstrafen**
 §111. (1) Die Abgabenbehörden sind berechtigt, die Befolgung ihrer auf Grund gesetzlicher Befugnisse getroffenen Anordnungen zur Erbringung von Leistungen, die sich wegen ihrer besonderen Beschaffenheit durch einen Dritten nicht bewerkstelligen lassen, durch Verhängung einer Zwangsstrafe zu erzwingen.
@@ -822,7 +822,7 @@ Zur Entgegennahme mündlicher Anbringen ist die Abgabenbehörde nur während der
 (4) Gegen die Androhung einer Zwangsstrafe ist ein abgesondertes Rechtsmittel nicht zulässig.
 
 ## § 112
-<!-- {"label":"§ 112","id":"NOR12043885","since":"1980-04-19","amended_by":"BGBl. Nr. 151/1980"} -->
+<!-- {"label":"§ 112","id":"NOR40025133","since":"2002-01-01","amended_by":"BGBl. I Nr. 144/2001"} -->
 
 §112. (1) Das Organ einer Abgabenbehörde, das eine Amtshandlung leitet, hat für die Aufrechterhaltung der Ordnung und für die Wahrung des Anstandes zu sorgen.
 (2) Personen, die die Amtshandlung stören oder durch ungeziemendes Benehmen den Anstand verletzen, sind zu ermahnen; bleibt die Ermahnung erfolglos, so kann ihnen nach vorausgegangener Androhung das Wort entzogen, ihre Entfernung verfügt und ihnen die Bestellung eines Bevollmächtigten aufgetragen oder gegen sie eine Ordnungsstrafe bis 2000S verhängt werden.
@@ -831,7 +831,7 @@ Zur Entgegennahme mündlicher Anbringen ist die Abgabenbehörde nur während der
 (5) Gegen öffentliche Organe, die in Ausübung ihres Amtes als Vertreter einschreiten, und gegen Bevollmächtigte, die zur berufsmäßigen Parteienvertretung befugt sind, ist, wenn sie einem Disziplinarrecht unterstehen, keine Ordnungsstrafe zu verhängen, sondern die Anzeige an die Disziplinarbehörde zu erstatten.
 
 ## § 112a
-<!-- {"label":"§ 112a","id":"NOR12056846","since":"1998-01-10","amended_by":"BGBl. I Nr. 9/1998"} -->
+<!-- {"label":"§ 112a","id":"NOR40025134","since":"2002-01-01","amended_by":"BGBl. I Nr. 144/2001"} -->
 
 §112a. Gegen Personen, die offenbar mutwillig die Tätigkeit der Abgabenbehörde in Anspruch nehmen oder in der Absicht der Verschleppung der Angelegenheit unrichtige Angaben machen, kann die Abgabenbehörde eine Mutwillensstrafe bis 5000S verhängen.
 
@@ -1455,11 +1455,11 @@ C. Steuermeßbeträge.
 § 203. Bei Abgaben, die nach den Abgabenvorschriften in Wertzeichen (Stempelmarken) zu entrichten sind, ist ein Abgabenbescheid nur zu erlassen, wenn die Abgabe in Wertzeichen nicht vorschriftsmäßig entrichtet worden ist.
 
 ## § 204
-<!-- {"label":"§ 204","id":"NOR12043978","since":"1969-05-09","amended_by":"BGBl. Nr. 134/1969"} -->
+<!-- {"label":"§ 204","id":"NOR40018892","since":"2002-01-01","amended_by":"BGBl. I Nr. 59/2001"} -->
 
-§204. (1) Der festgesetzte Abgabenbetrag oder die Summe der in einem Bescheid festgesetzten Abgabenbeträge ist auf einen vollen Schillingbetrag abzurunden oder aufzurunden. Hiebei werden Beträge bis einschließlich 50 Groschen abgerundet, Beträge über 50 Groschen aufgerundet.
-(2) Für die Selbstberechnung von Abgaben (§201) gilt Abs.1 sinngemäß.
-(3) Obliegt einem abgabenrechtlich Haftungspflichtigen die Selbstberechnung und Abfuhr einbehaltener Steuerabzugsbeträge (§202), gilt Abs.1 sinngemäß für die Endsumme des abzuführenden Betrages.
+§ 204. (1) Der festgesetzte Abgabenbetrag oder die Summe der in einem Bescheid festgesetzten Abgabenbeträge ist auf volle Cent abzurunden oder aufzurunden. Hiebei sind Beträge unter 0,5 Cent abzurunden, Beträge ab 0,5 Cent aufzurunden.
+(2) Für die Selbstberechnung von Abgaben (§ 201) gilt Abs. 1 sinngemäß.
+(3) Obliegt einem abgabenrechtlich Haftungspflichtigen die Selbstberechnung und Abfuhr einbehaltener Steuerabzugsbeträge (§ 202), gilt Abs. 1 sinngemäß für die Endsumme des abzuführenden Betrages.
 
 ## § 205
 <!-- {"label":"§ 205","id":"NOR40018893","since":"2001-06-27","amended_by":"BGBl. I Nr. 59/2001"} -->
@@ -1546,11 +1546,10 @@ C. Steuermeßbeträge.
 (4) Die Entrichtung von Abgaben durch Hingabe von Wechseln ist unzulässig.
 
 ## § 212
-<!-- {"label":"§ 212","id":"NOR40013960","since":"2000-12-30","amended_by":"BGBl. I Nr. 142/2000"} -->
+<!-- {"label":"§ 212","id":"NOR40018894","since":"2002-01-01","amended_by":"BGBl. I Nr. 59/2001"} -->
 
 §212. (1) Auf Ansuchen des Abgabepflichtigen kann die Abgabenbehörde für Abgaben, hinsichtlich derer ihm gegenüber auf Grund eines Rückstandsausweises (§229) Einbringungsmaßnahmen für den Fall des bereits erfolgten oder späteren Eintrittes aller Voraussetzungen hiezu in Betracht kommen, den Zeitpunkt der Entrichtung der Abgaben hinausschieben (Stundung) oder die Entrichtung in Raten bewilligen, wenn die sofortige oder die sofortige volle Entrichtung der Abgaben für den Abgabepflichtigen mit erheblichen Härten verbunden wäre und die Einbringlichkeit der Abgaben durch den Aufschub nicht gefährdet wird. Eine vom Ansuchen abweichende Bewilligung von Zahlungserleichterungen kann sich auch auf Abgaben, deren Gebarung mit jener der den Gegenstand des Ansuchens bildenden Abgaben zusammengefaßt verbucht wird (§213), erstrecken.
-(2) Für Abgabenschuldigkeiten, die den Betrag von insgesamt 10000
-S übersteigen, sind,
+(2) Für Abgabenschuldigkeiten, die den Betrag von insgesamt 750Euro übersteigen, sind,
 - a) solange auf Grund eines Ansuchens um Zahlungserleichterungen, über das noch nicht entschieden wurde, Einbringungsmaßnahmen weder eingeleitet noch fortgesetzt werden dürfen (§230 Abs.3) oder
 - b) soweit infolge einer gemäß Abs.1 erteilten Bewilligung von Zahlungserleichterungen ein Zahlungsaufschub eintritt,
 Stundungszinsen in Höhe von vier Prozent über dem jeweils geltenden Zinsfuß für Eskontierungen der Oesterreichischen Nationalbank (Anm.: Basiszinssatz) pro Jahr zu entrichten. Im Fall eines Terminverlustes gilt der Zahlungsaufschub im Sinn dieser Bestimmung erst im Zeitpunkt der Ausstellung des Rückstandsausweises (§229) als beendet. Im Fall der nachträglichen Herabsetzung einer Abgabenschuld hat auf Antrag des Abgabepflichtigen die Berechnung der Stundungszinsen unter rückwirkender Berücksichtigung des Herabsetzungsbetrages zu erfolgen.
@@ -1809,10 +1808,10 @@ Der Antrag kann bis zum Ablauf des fünften Kalenderjahres, das auf das Jahr der
 (3) Anträge nach Abs. 1 und 2 können bis zum Ablauf des dritten Kalenderjahres gestellt werden, das auf das Jahr folgt, in dem der Betrag zu Unrecht entrichtet wurde.
 
 ## § 242
-<!-- {"label":"§ 242","id":"NOR12057376","since":"1999-01-13","amended_by":"BGBl. I Nr. 28/1999"} -->
+<!-- {"label":"§ 242","id":"NOR40018895","since":"2002-01-01","amended_by":"BGBl. I Nr. 59/2001"} -->
 
 **H. Behandlung von Kleinbeträgen.**
-§242. Abgabenbeträge unter 200S sind nicht zu vollstrecken. Dies gilt nicht für Abgaben, die in Wertzeichen (Stempelmarken) zu entrichten sind, und für die zu diesen zu erhebenden Nebenansprüche.
+§ 242. Abgabenbeträge unter 20 Euro sind nicht zu vollstrecken. Dies gilt nicht für Abgaben, die in Wertzeichen (Stempelmarken) zu entrichten sind, und für die zu diesen zu erhebenden Nebenansprüche.
 
 ## § 243
 <!-- {"label":"§ 243","id":"NOR12044019","since":"1962-01-01"} -->
