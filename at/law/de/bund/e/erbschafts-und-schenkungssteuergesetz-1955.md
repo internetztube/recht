@@ -164,9 +164,9 @@ des Wertes der durch die Zuwendung erworbenen Grundstücke.
 § 10. Hat der Erblasser die Entrichtung der von dem Erwerber geschuldeten Steuer einem anderen auferlegt, so ist die Steuer so zu berechnen, wie wenn die Auflage nicht erfolgt wäre. Dies gilt nicht für Schenkungen, bei denen der Geschenkgeber die Zahlung der Steuer übernimmt.
 
 ## § 11
-<!-- {"label":"§ 11","id":"NOR12042601","since":"1955-07-15"} -->
+<!-- {"label":"§ 11","id":"NOR12057822","since":"1999-07-15","amended_by":"BGBl. I Nr. 106/1999"} -->
 
-§ 11. (1) Mehrere innerhalb zehn Jahren von derselben Person anfallende Vermögensvorteile werden in der Weise zusammengerechnet, daß dem letzten Erwerbe die früheren Erwerbe nach ihrem früheren Werte zugerechnet werden und von der Steuer für den Gesamtbetrag die Steuer abgezogen wird, welche für die früheren Erwerbe zur Zeit des letzten zu erheben gewesen wäre.
+§ 11. (1) Mehrere innerhalb zehn Jahren von derselben Person anfallende Vermögensvorteile werden in der Weise zusammengerechnet, daß dem letzten Erwerbe die früheren Erwerbe nach ihrem früheren Werte zugerechnet werden und von der Steuer für den Gesamtbetrag die Steuer abgezogen wird, welche für die früheren Erwerbe zur Zeit des letzten zu erheben gewesen wäre. Erwerbe, für die sich nach den steuerlichen Bewertungsvorschriften kein positiver Wert ergeben hat, bleiben unberücksichtigt.
 (2) Die durch jeden weiteren Erwerb veranlaßte Steuer darf nicht mehr betragen als 60 v. H. dieses Erwerbes.
 
 ## § 12
@@ -212,7 +212,7 @@ mit dem Zeitpunkt des Eintrittes der Verpflichtung des Beschwerten.
 (3) Bei Schenkungen unter Lebenden zwischen Ehegatten bleiben neben dem Freibetrag nach Abs. 1 Z 1 100 000 S steuerfrei.
 
 ## § 15
-<!-- {"label":"§ 15","id":"NOR12055702","since":"1996-12-31","amended_by":"BGBl. Nr. 797/1996"} -->
+<!-- {"label":"§ 15","id":"NOR12057823","since":"1999-07-15","amended_by":"BGBl. I Nr. 106/1999"} -->
 
 § 15. (1) Steuerfrei bleiben außerdem
   - 1. a) Hausrat (einschließlich Wäsche und Kleidungsstücke) beim Erwerb durch Personen der Steuerklasse I oder II ohne Rücksicht auf den Wert,
@@ -240,11 +240,32 @@ Die Befreiung gilt nicht für Gegenstände, die zum land- und forstwirtschaftlic
   - d) ausländische Vereinigungen und Institutionen der in lit. a und b genannten Art, soweit Gegenseitigkeit besteht;
 - 14a. Zuwendungen unter Lebenden von körperlichen beweglichen Sachen und Geldforderungen, die ausschließlich gemeinnützigen, mildtätigen oder kirchlichen Zwecken gewidmet sind, sofern die Verwendung zu dem begünstigten Zweck gesichert ist; dies gilt auch für solche Zuwendungen in das Ausland, soweit Gegenseitigkeit besteht.
 - 15. Zuwendungen öffentlich-rechtlicher Körperschaften;
-- 16. Ruhegehälter und ähnliche Zuwendungen, die Ehegatten oder Kinder auf Grund eines vom Erblasser mit seinem Dienstgeber geschlossenen Pensionsvertrages oder auf Grund eines für die Pensionsansprüche geltenden Kollektivvertrages oder auf Grund einer Pensionszusage des Dienstgebers oder von einer Pensionskasse des Betriebes des Dienstgebers beziehen;
-- 17. Erwerbe von Todes wegen von Kapitalvermögen, soweit dessen Erträge im Zeitpunkt des Todes des Erblassers der Steuerabgeltung gemäß § 97 Abs. 1 erster Satz sowie § 97 Abs. 2 erster bis dritter Satz des Einkommensteuergesetzes 1988, in der Fassung des Bundesgesetzes, BGBl. Nr. 12/1993 unterliegen; dies gilt für Forderungswertpapiere nur dann, wenn sie bei ihrer Begebung sowohl in rechtlicher als auch in tatsächlicher Hinsicht einem unbestimmten Personenkreis angeboten werden.
+- 16. Ruhegehälter und ähnliche Zuwendungen, die Ehegatten oder Kinder auf Grund eines vom Erblasser mit seinem Dienstgeber geschlossenen Pensionsvertrages oder auf Grund eines für die Pensionsansprüche geltenden Kollektivvertrages oder auf Grund einer Pensionszusage des Dienstgebers oder von einer Pensionskasse des Betriebes des Dienstgebers beziehen, weiters Pensionen, die Ehegatten und Kinder auf Grund einer vom Erblasser abgeschlossenen Pensionszusatzversicherung (§ 108b des Einkommensteuergesetzes 1988) beziehen;
+- 17. Erwerbe von Todes wegen von Kapitalvermögen, soweit dessen Erträge im Zeitpunkt des Todes des Erblassers der Steuerabgeltung gemäß § 97 Abs. 1 erster Satz sowie § 97 Abs. 2 erster bis dritter Satz des Einkommensteuergesetzes 1988, in der Fassung des Bundesgesetzes, BGBl. Nr. 12/1993 unterliegen; dies gilt für Forderungswertpapiere nur dann, wenn sie bei ihrer Begebung sowohl in rechtlicher als auch in tatsächlicher Hinsicht einem unbestimmten Personenkreis angeboten werden; weiters Erwerbe von Todes wegen von Anteilscheinen an Pensionsinvestmentfonds im Sinne des Abschnittes I.a. des Investmentfondsgesetzes 1993 durch Personen der Steuerklasse I.
 - 18. was bei Herausgabe von Vermögen einer Privatstiftung oder deren Aufhebung erworben wird.
 (2) Angemessen im Sinne des Abs. 1 Z. 9 ist eine den Vermögensverhältnissen und der Lebensstellung des Bedachten entsprechende Zuwendung. Eine dieses Maß übersteigende Zuwendung ist in vollem Umfang steuerpflichtig.
 (3) Jede Befreiungsbestimmung ist für sich anzuwenden.
+
+## § 15a
+<!-- {"label":"§ 15a","id":"NOR12057824","since":"1999-07-15","amended_by":"BGBl. I Nr. 106/1999"} -->
+
+§ 15a. (1) Erwerbe von Todes wegen und Schenkungen unter Lebenden von Vermögen gemäß Abs. 2, sofern der Erwerber eine natürliche Person ist und der Geschenkgeber das 55. Lebensjahr vollendet hat oder wegen körperlicher oder geistiger Gebrechen in einem Ausmaß erwerbsunfähig ist, daß er nicht in der Lage ist, seinen Betrieb fortzuführen oder die mit seiner Stellung als Gesellschafter verbundenen Aufgaben oder Verpflichtungen zu erfüllen, bleiben nach Maßgabe der Abs. 3 und 4 bis zu einem Wert von fünf Millionen Schilling (Freibetrag) steuerfrei.
+(2) Zum Vermögen zählen nur
+- 1. inländische Betriebe und inländische Teilbetriebe, die der Einkunftserzielung gemäß § 2 Abs. 3 Z 1 bis 3 des Einkommensteuergesetzes 1988, in der jeweils geltenden Fassung, dienen;
+- 2. Mitunternehmeranteile, das sind Anteile an inländischen Gesellschaften, bei denen die Gesellschafter als Mitunternehmer anzusehen sind, wenn der Erblasser oder Geschenkgeber im Zeitpunkt des Entstehens der Steuerschuld mindestens zu einem Viertel unmittelbar am Vermögen der Gesellschaft beteiligt ist;
+- 3. Kapitalanteile, das sind Anteile an inländischen Kapitalgesellschaften, wenn der Erblasser oder Geschenkgeber im Zeitpunkt des Entstehens der Steuerschuld mindestens zu einem Viertel des gesamten Nennkapitals unmittelbar beteiligt ist.
+(3) Der Freibetrag (Freibetragsteil gemäß Abs. 4) steht bei jedem Erwerb von Vermögen gemäß Abs. 2 zu, wenn Gegenstand der Zuwendung des Erblassers (Geschenkgebers) ist
+- 1. ein Anteil von mindestens einem Viertel des Betriebes,
+- 2. ein gesamter Teilbetrieb oder ein Anteil des Teilbetriebes, vorausgesetzt der Wert des Teilbetriebes oder der Anteil desselben beträgt mindestens ein Viertel des gesamten Betriebes,
+- 3. ein Mitunternehmeranteil oder ein Kapitalanteil in dem im Abs. 2 Z 2 und 3 angeführten Ausmaß.
+(4) Der Freibetrag steht beim Erwerb
+- 1. eines Anteiles eines Betriebes nur entsprechend dem Anteil des erworbenen Vermögens zu;
+- 2. eines Teilbetriebes oder eines Anteiles daran nur in dem Verhältnis zu, in dem der Wert des Teilbetriebes (Anteil des Teilbetriebes) zum Wert des gesamten Betriebes steht;
+- 3. eines Mitunternehmeranteiles (Teil eines Mitunternehmeranteiles) oder Kapitalanteiles (Teil eines Kapitalanteiles) nur in dem Ausmaß zu, der dem übertragenen Anteil am Vermögen der Gesellschaft oder am Nennkapital der Gesellschaft entspricht;
+Bei einem Erwerb durch mehrere Erwerber steht jedem Erwerber unter Berücksichtigung der Z 1 bis 3 der seinem Anteil am erworbenen Vermögen entsprechende Teil des Freibetrages zu.
+(5) Die Steuer ist nachzuerheben, wenn der Erwerber innerhalb von fünf Jahren nach dem Erwerb das zugewendete Vermögen oder wesentliche Grundlagen davon entgeltlich oder unentgeltlich überträgt, betriebsfremden Zwecken zuführt oder wenn der Betrieb oder Teilbetrieb aufgegeben wird.
+(6) Abs. 5 gilt nicht, wenn die Vermögensübertragung einen nach Abs. 1 bis 3 steuerbegünstigten Erwerb darstellt oder das zugewendete Vermögen Gegenstand einer Umgründung nach dem Umgründungssteuergesetz, BGBl. Nr. 699/1991, in der jeweils geltenden Fassung, ist, sofern für das an seine Stelle getretene Vermögen kein im Abs. 5 angeführter Grund für eine Nacherhebung der Steuer eintritt.
+(7) Der Erwerber des begünstigten Vermögens hat Umstände, die zur Nacherhebung der Steuer führen, innerhalb eines Monats nach ihrem Eintritt dem Finanzamt anzuzeigen.
 
 ## § 16
 <!-- {"label":"§ 16","id":"NOR12053983","since":"1994-08-27","amended_by":"BGBl. Nr. 680/1994"} -->
@@ -295,12 +316,12 @@ Die Befreiung gilt nicht für Gegenstände, die zum land- und forstwirtschaftlic
 § 21. Hat der Erwerber nach Vollendung des 15. Lebensjahres im Haushalt oder im Betriebe des Erblassers ohne Barlohn Dienste geleistet und dadurch eine fremde Arbeitskraft erspart, so wird auf Antrag ein der Arbeit und der Dienstzeit angemessener Betrag von dem Anfall abgezogen. Dienste, die früher als drei Jahre vor dem Tode des Erblassers geleistet wurden, werden nicht berücksichtigt.
 
 ## § 22
-<!-- {"label":"§ 22","id":"NOR12042608","since":"1955-07-15"} -->
+<!-- {"label":"§ 22","id":"NOR12057825","since":"1999-07-15","amended_by":"BGBl. I Nr. 106/1999"} -->
 
 **III. TEIL.**
 **Veranlagung und Einhebung.**
 **1. Steuererklärung.**
-§ 22. (1) Jeder der Steuer nach diesem Bundesgesetz unterliegende Erwerb ist vom Erwerber, bei einer Zweckzuwendung vom Beschwerten binnen einer Frist von drei Monaten nach erlangter Kenntnis von dem Anfall oder von dem Eintritt der Verpflichtung dem Finanzamt anzumelden.
+§ 22. (1) Jeder der Steuer nach diesem Bundesgesetz unterliegende Erwerb ist vom Erwerber, bei einer Zweckzuwendung vom Beschwerten binnen einer Frist von drei Monaten nach erlangter Kenntnis von dem Anfall oder von dem Eintritt der Verpflichtung dem Finanzamt anzumelden. Diese Verpflichtung entfällt bei Rechtsvorgängen, für die gemäß § 23a eine Selbstberechnung der Steuer erfolgt.
 (2) Erfolgt der steuerpflichtige Erwerb durch ein Rechtsgeschäft unter Lebenden, so ist zur Anmeldung auch derjenige verpflichtet, aus dessen Vermögen der Erwerb stammt.
 
 ## § 23
@@ -308,6 +329,24 @@ Die Befreiung gilt nicht für Gegenstände, die zum land- und forstwirtschaftlic
 
 § 23. (1) In den Fällen des § 22 kann das Finanzamt von den zur Anmeldung Verpflichteten innerhalb einer von ihm zu bestimmenden Frist die Abgabe einer Erklärung verlangen. Die Frist muß mindestens einen Monat betragen.
 (2) Die Erklärung hat ein Verzeichnis der zum Nachlaß gehörenden Gegenstände und die sonstigen für die Feststellung des Gegenstandes und des Wertes des Erwerbes erforderlichen Angaben nach näherer Bestimmung des Bundesministeriums für Finanzen zu enthalten.
+
+## § 23a
+<!-- {"label":"§ 23a","id":"NOR12057826","since":"1999-07-15","amended_by":"BGBl. I Nr. 106/1999"} -->
+
+**1a. Selbstberechnung der Schenkungssteuer durch Parteienvertreter**
+§ 23a. (1) Rechtsanwälte und Notare (Parteienvertreter) sind nach Maßgabe der Abs. 1 bis 5 befugt, die Steuer für die in § 3 und § 4 Z 2 bezeichneten Rechtsvorgänge, mit Ausnahme der in § 3 Abs. 5 und § 15 Abs. 1 Z 9 genannten Rechtsvorgänge, als Bevollmächtigte eines Steuerschuldners auf dem amtlichen Vordruck selbst zu berechnen (Selbstberechnungsbescheinigung), wenn die Selbstberechnung innerhalb der Anmeldungsfrist (§ 22 Abs. 1) erfolgt. Die Selbstberechnungsbescheinigung gilt als Abgabenerklärung. Die Anwendung der §§ 29 bis 31 ist im Falle einer Selbstberechnung der Schenkungssteuer ausgeschlossen. Für Grundstücksschenkungen unter einer Auflage sowie für Grundstücksschenkungen, die teils entgeltlich und teils unentgeltlich sind, ist eine Selbstberechnung nur dann zulässig, wenn auch die Grunderwerbsteuer vom Parteienvertreter selbst berechnet wird (§§ 11 bis 15 des Grunderwerbsteuergesetzes 1987).
+(2) Parteienvertreter haben für Rechtsvorgänge, für die sie eine Selbstberechnung vornehmen, spätestens am 15. Tag (Fälligkeitstag) des auf den Kalendermonat (Anmeldungszeitraum), in dem die Selbstberechnung erfolgt, zweitfolgenden Kalendermonats eine Anmeldung über die selbst berechneten Rechtsvorgänge beim Finanzamt (§ 63 Abs. 2, § 64 Abs. 2 der Bundesabgabenordnung) vorzulegen. Die Eintragungen in der Anmeldung sind nach der Zeitfolge der Selbstberechnung vorzunehmen. Die Anmeldung gilt als Abgabenerklärung. Der Parteienvertreter hat eine Abschrift (Durchschrift) der Anmeldung sieben Jahre aufzubewahren. Im übrigen ist § 132 der Bundesabgabenordnung anzuwenden. Die Abgabenbehörden sind befugt, Prüfungen hinsichtlich sämtlicher in die Selbstberechnungsbescheinigung aufzunehmenden Angaben durchzuführen. Ist über den Rechtsvorgang eine Urkunde aufgenommen worden, so ist auf dieser ein Vermerk über den Umstand der Selbstberechnung sowie die Nummer, unter der der Rechtsvorgang in der Anmeldung erfaßt wurde, anzubringen. Der Parteienvertreter hat eine Abschrift (Durchschrift, Gleichschrift) der über den Rechtsvorgang ausgefertigten Schrift sieben Jahre aufzubewahren.
+(3) Der Anmeldung gemäß Abs. 2 sind die Abschriften (Durchschriften) der im Anmeldungszeitraum ausgestellten Selbstberechnungsbescheinigungen anzuschließen.
+(4) Der Bundesminister für Finanzen wird ermächtigt, ein Verfahren der automatisationsunterstützten Übermittlung der Daten der Anmeldungen gemäß Abs. 2 sowie der Daten der Selbstberechnungsbescheinigungen gemäß Abs. 1 durch Verordnung festzulegen, soweit sich die Regelungen auf die gerichtlichen Eintragungsgebühren beziehen, im Einvernehmen mit dem Bundesminister für Justiz. In der Verordnung ist der Inhalt der Anmeldung und der Selbstberechnungsbescheinigung sowie der Beginn der Datenübermittlung nach Maßgabe der technisch-organisatorischen Gegebenheiten festzulegen. Dabei ist auch auf die Datenübermittlung zur Sicherung der Zusammenrechnung gemäß § 11 Bedacht zu nehmen und auch die Zugriffsmöglichkeit auf diese Daten für den Bevollmächtigten sicherzustellen. Weiters kann vorgesehen werden, daß sich die Abgabenbehörde einer bestimmten öffentlich-rechtlichen oder privatrechtlichen Übermittlungsstelle bedienen darf.
+(5) Die selbst berechnete Steuer ist spätestens am Fälligkeitstag zu entrichten. Im Zweifel ist bei den betreffenden Steuerschuldnern eine verhältnismäßige Entrichtung anzunehmen. Eine gemäß § 201 der Bundesabgabenordnung festgesetzte Steuer hat den in Abs. 2 genannten Fälligkeitstag.
+(6) Der Parteienvertreter ist befugt, unter Verwendung des amtlichen Vordrucks gegenüber dem Grundbuchsgericht je Rechtsvorgang zu erklären, daß eine Selbstberechnung der Schenkungssteuer vorgenommen worden ist und die Schenkungssteuer sowie die Eintragungsgebühr nach dem Gerichtsgebührengesetz gemäß Abs. 5 abgeführt werden. Auf der Selbstberechnungserklärung sind überdies anzugeben
+- 1. der Wert, der der Selbstberechnung der Eintragungsgebühr nach dem Gerichtsgebührengesetz zugrunde gelegt worden ist (Bemessungsgrundlage),
+- 2. der Betrag der selbst berechneten Eintragungsgebühr,
+- 3. die Erklärung, daß die Eintragungsgebühr nicht zurückgezahlt und kein Antrag auf Zurückzahlung der Eintragungsgebühr gestellt worden ist. Diese Erklärung ist vom Parteienvertreter nach seinem Wissensstand zum Zeitpunkt der Ausstellung der Erklärung abzugeben.
+Die Selbstberechnungserklärung muß diese Angaben auch dann enthalten, wenn keine Schenkungssteuer bzw. Eintragungsgebühr anfällt.
+(7) Der Parteienvertreter haftet für die Entrichtung der selbstberechneten Steuer.
+(8) Das für die Erhebung der Steuer sachlich zuständige Finanzamt, von dessen Bereich aus der Parteienvertreter seine Berufstätigkeit vorwiegend ausübt, kann die Befugnisse gemäß Abs. 1 mit Bescheid aberkennen, wenn der Parteienvertreter vorsätzlich oder wiederholt grob fahrlässig die Bestimmungen der Abs. 1 bis 6 verletzt. Die Aberkennung kann für mindestens drei Jahre oder unbefristet erfolgen. Sie ist hinsichtlich des Amtsbereiches aller sachlich zuständigen Finanzämter wirksam. Von der Aberkennung sowie von deren Aufhebung sind die vier Präsidenten der Oberlandesgerichte zu verständigen. Bei unbefristeter Aberkennung kann frühestens fünf Jahre nach Aberkennung auf Antrag des Parteienvertreters der Aberkennungsbescheid aufgehoben werden, wenn glaubhaft ist, daß der Parteienvertreter in Hinkunft seinen abgabenrechtlichen Pflichten nachkommen wird.
+(9) Stellt sich die Unrichtigkeit der Bemessungsgrundlage für die Selbstberechnung bei der Schenkungssteuer, von der eine gerichtliche Eintragungsgebühr abhängig ist, oder eine unrichtige Entrichtung der selbstberechneten Eintragungsgebühr nach dem Gerichtsgebührengesetz (Fehlbetrag nach § 4 Abs. 5a des Gerichtsgebührengesetzes) heraus, so hat das Finanzamt ohne unnötigen Aufschub dem Grundbuchsgericht die richtige Bemessungsgrundlage oder den zu entrichtenden Betrag an selbstberechneter Eintragungsgebühr mitzuteilen. Dies gilt sinngemäß, wenn eine Selbstberechnungserklärung ausgestellt worden ist, aber eine Selbstberechnung der Eintragungsgebühr unterblieben ist.
 
 ## § 24
 <!-- {"label":"§ 24","id":"NOR12042610","since":"1955-07-15"} -->
@@ -368,14 +407,14 @@ Die Befreiung gilt nicht für Gegenstände, die zum land- und forstwirtschaftlic
 - b) wenn und insoweit ein Erwerb von Todes wegen herausgegeben werden mußte, eine Änderung der Steuer nicht mehr möglich ist und das herausgegebene Vermögen beim Empfänger einen Erwerb von Todes wegen darstellt.
 
 ## § 34
-<!-- {"label":"§ 34","id":"NOR12054988","since":"1996-05-01","amended_by":"BGBl. Nr. 201/1996"} -->
+<!-- {"label":"§ 34","id":"NOR12057827","since":"1999-07-15","amended_by":"BGBl. I Nr. 106/1999"} -->
 
 **IV. TEIL.**
 **Übergangs- und Schlußbestimmungen.**
-§ 34. (1)
-- 1. Die Bestimmungen dieses Bundesgesetzes sind auf alle Vorgänge anzuwenden, für die die Steuerschuld nach dem Inkrafttreten dieses Bundesgesetzes eintritt. Auf diese Vorgänge sind mit Ausnahme der Bestimmungen im Artikel II des Bundesgesetzes vom 6. Juli 1954, BGBl. Nr. 181, auch alle im Zeitpunkt des Inkrafttretens dieses Bundesgesetzes in Geltung stehenden gesetzlichen Bestimmungen anzuwenden, die auf die Erbschaftssteuer oder auf das Erbschaftssteuergesetz hinweisen und nicht im Widerspruch zu den Bestimmungen dieses Bundesgesetzes stehen.
+§ 34. (1) 1. Die Bestimmungen dieses Bundesgesetzes sind auf alle Vorgänge anzuwenden, für die die Steuerschuld nach dem Inkrafttreten dieses Bundesgesetzes eintritt. Auf diese Vorgänge sind mit Ausnahme der Bestimmungen im Artikel II des Bundesgesetzes vom 6. Juli 1954, BGBl. Nr. 181, auch alle im Zeitpunkt des Inkrafttretens dieses Bundesgesetzes in Geltung stehenden gesetzlichen Bestimmungen anzuwenden, die auf die Erbschaftssteuer oder auf das Erbschaftssteuergesetz hinweisen und nicht im Widerspruch zu den Bestimmungen dieses Bundesgesetzes stehen.
 - 2. § 8 Abs. 4 und Abs. 5 sowie § 29 Abs. 2, jeweils in der Fassung des Bundesgesetzes BGBl. Nr. 201/1996, sind auf alle Vorgänge anzuwenden, für die die Steuerschuld nach dem 31. Mai 1996 entsteht.
 - 3. § 15 Abs. 1 Z 17 in der Fassung des Bundesgesetzes BGBl. Nr. 201/1996 ist auf alle Erwerbe von Todes wegen nach Personen anzuwenden, die nach dem 31. Mai 1996 verstorben sind.
+- 4. §§ 15 Abs. 1 Z 17, 15a, 22 Abs. 1 und 23a, jeweils in der Fassung des Bundesgesetzes BGBl. I Nr. 106/1999, sind auf Rechtsvorgänge anzuwenden, für die die Steuerschuld nach dem 31. Dezember 1999 entsteht.
 (2) Artikel I des Bundesgesetzes vom 27. Mai 1952, BGBl. Nr. 108, bleibt unberührt.
 (3) Mit der Vollziehung dieses Bundesgesetzes ist das Bundesministerium für Finanzen betraut.
 
