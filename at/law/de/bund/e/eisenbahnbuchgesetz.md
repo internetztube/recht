@@ -362,14 +362,15 @@ In Beziehung auf das weitere Verfahren haben die Bestimmungen der §§. 24, 25, 
 (3) Im Uebrigen sind die Bestimmungen über Recurse im Verfahren außer Streitsachen in sinngemäße Anwendung zu bringen.
 
 ## § 44
-<!-- {"label":"§ 44","id":"NOR12144026","since":"1874-06-02"} -->
+<!-- {"label":"§ 44","id":"NOR40043973","since":"2003-08-21","amended_by":"BGBl. I Nr. 71/2003"} -->
 
-**F. Veränderung der Einlage durch Bildung neuer bücherlicher Einheiten.**
+**F. Veränderung der Einlage**
 **§. 44.**
 (1) Die Vereinigung mehrerer bücherlicher Einheiten durch Zuschreibung derselben zu der in einer Einlage enthaltenen bücherlichen Einheit kann begehrt werden, wenn in der Verschiedenheit der im Eigenthumsblatte und in der ersten Abtheilung des Lastenblattes enthaltenen Eintragungen ein rechtliches Hinderniß der Vereinigung nicht besteht, oder dasselbe gleichzeitig mit der Vereinigung beseitigt werden soll.
 (2) Die Abschreibung eines Theiles einer eine bücherliche Einheit bildenden Bahn, und die Eröffnung einer selbständigen Einlage für denselben kann nur dann erfolgen, wenn die Bewilligung zu dieser Theilung in mehrere bücherliche Einheiten schon durch die Concession oder durch eine besondere Ermächtigung des Handelsministeriums ertheilt worden ist. In die neu eröffnete Einlage sind die auf die Rechte Dritter sich beziehenden Eintragungen zu übertragen.
 (3) Werden durch eine Zuschreibung oder Abschreibung die maßgebenden Voraussetzungen für die Zuständigkeit des zur Führung des Eisenbahnbuches berufenen Gerichtshofe verändert, so ist die geänderte Einlage, beziehungsweise die neu eröffnete Einlage nebst den sich auf die Einlage beziehenden Theilen der Urkundensammlung und der übrigen Acten an den zuständig gewordenen Gerichtshof zu senden, sofern die Unternehmung nicht mit Genehmigung des Handelsministeriums begehrt, daß die Uebertragung der Eisenbahneinlage in ein anderen Eisenbahnbuch unterbleibe.
 (4) Die Uebertragung einer Eisenbahneinlage in ein anderes Eisenbahnbuch ist durch ein Edict kundzumachen, welches bei den betheiligten Gerichtshöfen anzuschlagen und durch einmalige Einschaltung in die zu amtlichen Kundmachungen bestimmte Zeitung des Landes, beziehungsweise der Länder, die durch die in Frage stehenden Bahnstrecken berührt werden, zu verlautbaren ist.
+(5) Die Abschreibung einzelner Grundstücke und Grundstücksteile aus einer Eisenbahneinlage und deren Zuschreibung in das allgemeine Grundbuch ist nach den Bestimmungen des Liegenschaftsteilungsgesetzes ohne weitere Voraussetzungen auch dann zulässig, wenn diese Grundstücke und Grundstücksteile weiterhin dem Betrieb der Eisenbahn zu dienen haben.
 
 ## § 45
 <!-- {"label":"§ 45","id":"NOR12144027","since":"1874-06-02"} -->
@@ -455,12 +456,13 @@ Durch die Bestimmungen dieses Gesetzes über die bücherliche Sicherung der Pfan
 (5) An dem Umfange der Gegenstände, deren Werth bei der Bemessung des Gebührenäquivalentes in Anschlag zu bringen ist, wird durch die Bestimmungen dieses Gesetzes nichts geändert.
 
 ## § 55
-<!-- {"label":"§ 55","id":"NOR12144037","since":"1874-06-02"} -->
+<!-- {"label":"§ 55","id":"NOR40043974","since":"2003-08-21","amended_by":"BGBl. I Nr. 71/2003"} -->
 
 **3. Vollzugsbestimmung.**
 **§. 55.**
 (1) Die Wirksamkeit dieses Gesetz beginnt mit dem Tage seiner Kundmachung.
 (2) Mit dem Vollzuge desselben sind die Minister der Justiz, des Innern, des Handels und der Finanzen beauftragt.
+(3) § 44 Abs. 5 in der Fassung des Budgetbegleitgesetzes 2003, BGBl. I Nr. 71, gilt auch für Fälle, in denen der Antrag auf Ab- und Zuschreibung vor dem In-Kraft-Treten des genannten Bundesgesetzes bei dem Grundbuchsgericht eingelangt ist.
 
 ## Art. 96
 <!-- {"label":"Art. 96","id":"NOR40021403","since":"2002-01-01"} -->
