@@ -55,18 +55,18 @@ haben Anspruch auf Leistungen zur Abgeltung der dadurch entstandenen wirtschaftl
 (2) Alle Amtshandlungen, Eingaben, Vollmachten und sonstige Urkunden über Rechtsgeschäfte sowie Zeugnisse in Angelegenheit der Durchführung dieses Bundesgesetzes sind von bundesgesetzlich geregelten Gebühren und Verwaltungsabgaben sowie von Gerichts- und Justizverwaltungsgebühren befreit.
 
 ## § 6
-<!-- {"label":"§ 6","id":"NOR12005689","since":"1958-07-05"} -->
+<!-- {"label":"§ 6","id":"NOR12015236","since":"1994-07-01","amended_by":"BGBl. Nr. 314/1994"} -->
 
-Behörden.
-§ 6. Die Entscheidung über Ansprüche nach diesem Bundesgesetz obliegt in erster Instanz dem Landesinvalidenamt, in zweiter und letzter Instanz dem Landeshauptmann.
+**Behörden.**
+§ 6. Die Entscheidung über Ansprüche nach diesem Bundesgesetz obliegt in erster Instanz dem Bundesamt für Soziales und Behindertenwesen, in zweiter und letzter Instanz dem Landeshauptmann.
 
 ## § 7
-<!-- {"label":"§ 7","id":"NOR12005691","since":"1958-07-05"} -->
+<!-- {"label":"§ 7","id":"NOR12015237","since":"1994-07-01","amended_by":"BGBl. Nr. 314/1994"} -->
 
-Verfahrensbestimmungen.
-§ 7. (1) Auf das Verfahren vor dem Landesinvalidenamt finden die Vorschriften des Allgemeinen Verwaltungsverfahrensgesetzes 1950 Anwendung, soweit das vorliegende Bundesgesetz nichts anderes bestimmt.
+**Verfahrensbestimmungen.**
+§ 7. (1) Auf das Verfahren vor dem Bundesamt für Soziales und Behindertenwesen finden die Vorschriften des Allgemeinen Verwaltungsverfahrensgesetzes 1950 Anwendung, soweit das vorliegende Bundesgesetz nichts anderes bestimmt.
 (2) Bescheide, die den materiellrechtlichen Bestimmungen dieses Bundesgesetzes widersprechen, leiden an einem mit Nichtigkeit bedrohten Fehler.
-(3) Auf das Verfahren vor dem Landesinvalidenamt finden weiters sinngemäß die Bestimmungen der §§ 87 Abs. 1 und 88 Abs. 1 des Kriegsopferversorgungsgesetzes 1957, BGBl. Nr. 152, Anwendung.
+(3) Auf das Verfahren vor dem Bundesamt für Soziales und Behindertenwesen finden weiters sinngemäß die Bestimmungen der §§ 87 Abs. 1 und 88 Abs. 1 des Kriegsopferversorgungsgesetzes 1957, BGBl. Nr. 152, Anwendung.
 
 ## § 8
 <!-- {"label":"§ 8","id":"NOR12005693","since":"1958-07-05"} -->
