@@ -237,6 +237,15 @@ Annahme an Kindesstatt
 § 33. (1) Dingliche Rechte an den in einem Register eingetragenen Wasser- und Luftfahrzeugen sind, vorbehaltlich des Abs. 2, nach dem Recht des Registerstaates zu beurteilen; für Eisenbahnfahrzeuge ist das Recht des Staates maßgebend, in dem das Eisenbahnunternehmen, in dessen Betrieb die Fahrzeuge eingesetzt sind, den tatsächlichen Sitz seiner Hauptverwaltung hat.
 (2) Für gesetzliche oder zwangsweise begründete Pfandrechte oder gesetzliche Zurückbehaltungsrechte zur Sicherung von Ansprüchen auf Ersatz der durch das Fahrzeug verursachten Schäden oder der Aufwendungen für dieses gilt der § 31.
 
+## § 33a
+<!-- {"label":"§ 33a","id":"NOR40046932","since":"2003-12-01","amended_by":"BGBl. I Nr. 117/2003"} -->
+
+**Im Effektengiro übertragbare Wertpapiere**
+§ 33a. (1) Die Rechtsnatur und der Inhalt dinglicher Rechte an im Effektengiro übertragbaren Wertpapieren (§ 3 Abs. 1 Z 7 des Finanzsicherheiten-Gesetzes FinSG, BGBl. I Nr. 117/2003) sowie der Erwerb dinglicher Rechte daran einschließlich des Besitzes sind nach den Sachnormen des Staates zu beurteilen, in dem das maßgebliche Konto (§ 3 Abs. 1 Z 8 FinSG) geführt wird.
+(2) Nach dem im Abs. 1 bezeichneten Recht ist zudem zu beurteilen,
+- 1. ob das Eigentum oder sonstige dingliche Rechte an im Effektengiro übertragbaren Wertpapieren durch das Eigentum oder durch sonstige dingliche Rechte eines Dritten verdrängt werden oder diesem gegenüber nachrangig sind oder ein gutgläubiger Erwerb eingetreten ist;
+- 2. ob und welche Schritte zur Verwertung von im Effektengiro übertragbaren Wertpapieren nach Eintritt des Verwertungs- oder Beendigungsfalls (§ 3 Abs. 1 Z 12 FinSG) erforderlich sind.
+
 ## § 34
 <!-- {"label":"§ 34","id":"NOR12031320","since":"1979-01-01"} -->
 
