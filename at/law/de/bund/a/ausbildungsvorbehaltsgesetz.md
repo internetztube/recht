@@ -1,0 +1,37 @@
+---
+title: "Ausbildungsvorbehaltsgesetz"
+short: "Ausbildungsvorbehaltsgesetz"
+type: "bundesgesetze"
+first_published: "BGBl. Nr. 378/1996"
+source_id: "10010984"
+country: "at"
+level: "bund"
+language: "de"
+language_status: "official"
+---
+
+# Ausbildungsvorbehaltsgesetz
+
+## § 1
+<!-- {"label":"§ 1","id":"NOR12139624","since":"1996-08-01"} -->
+
+§ 1. Die Ausbildung zu Tätigkeiten, die durch das 1. Bundesgesetz über die Ausübung des ärztlichen Berufes und die Standesvertretung der Ärzte (Ärztegesetz 1984 - ÄrzteG), BGBl. Nr. 373/1984,
+- 2. Bundesgesetz betreffend die Regelung des Dentistenberufes (Dentistengesetz), BGBl. Nr. 90/1949,
+- 3. Bundesgesetz über den Hebammenberuf (Hebammengesetz - HebG), BGBl. Nr. 310/1994,
+- 4. Bundesgesetz betreffend die Regelung des Krankenpflegefachdienstes, des medizinisch-technischen Fachdienstes und der Sanitätshilfsdienste (Krankenpflegegesetz - KrankenpflegeG), BGBl. Nr. 102/1961,
+- 5. Bundesgesetz über die Regelung der gehobenen medizinisch-technischen Dienste (MTD-Gesetz), BGBl. Nr. 460/1992,
+- 6. Bundesgesetz über die Führung der Berufsbezeichnung „Psychologe“ oder „Psychologin“ und über die Ausübung des psychologischen Berufes im Bereich des Gesundheitswesens (Psychologengesetz), BGBl. Nr. 360/1990,
+- 7. Bundesgesetz über die Ausübung der Psychotherapie (Psychotherapiegesetz), BGBl. Nr. 361/1990, oder
+- 8. Bundesgesetz über den Tierarzt und seine berufliche Vertretung (Tierärztegesetz), BGBl. Nr. 16/1975,
+jeweils in der geltenden Fassung, geregelt sind, obliegt ausschließlich den nach diesen Bundesgesetzen dafür vorgesehenen Einrichtungen. Das Anbieten oder Vermitteln solcher Ausbildungen durch andere Personen oder Einrichtungen ist verboten.
+(2) Der Versuch ist strafbar. Werbung gilt als Versuch.
+
+## § 2
+<!-- {"label":"§ 2","id":"NOR12139625","since":"1996-08-01"} -->
+
+§ 2. Wer durch Handlungen oder Unterlassungen gegen § 1 Abs. 1 verstößt, begeht, sofern die Tat nicht den Tatbestand einer in die Zuständigkeit der Gerichte fallenden strafbaren Handlung bildet, eine Verwaltungsübertretung und ist hiefür mit Geldstrafe bis zu 500 000 S zu bestrafen.
+
+## § 3
+<!-- {"label":"§ 3","id":"NOR12139626","since":"1996-08-01"} -->
+
+§ 3. Mit der Vollziehung dieses Bundesgesetzes ist der Bundesminister für Gesundheit und Konsumentenschutz betraut.
