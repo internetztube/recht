@@ -473,7 +473,7 @@ Bezugnahme auf Richtlinien
 - 4. Richtlinie 1999/95/EG des Europäischen Parlaments und des Rates zur Durchsetzung der Arbeitszeitregelung für Seeleute an Bord von Schiffen, die Gemeinschaftshäfen anlaufen, vom 13. Dezember 1999 (ABl. Nr. L 14 vom 20.01.2000 S. 29).
 
 ## § 33
-<!-- {"label":"§ 33","id":"NOR40051232","since":"2004-04-28","amended_by":"BGBl. I Nr. 30/2004"} -->
+<!-- {"label":"§ 33","id":"NOR40060444","since":"2004-12-31","amended_by":"BGBl. I Nr. 175/2004"} -->
 
 Inkrafttreten
 § 33. (1) Dieses Bundesgesetz tritt mit 1. Juli 1984 in Kraft.
@@ -486,6 +486,8 @@ Inkrafttreten
 (1g) § 27 Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 98/2001 tritt mit 1. Jänner 2002 in Kraft.
 (1h) Die §§ 13, 13a, 18 Abs. 1, 19 Abs. 1 lit. f, 22 Abs. 1, 22d, 23, 24, 27 Abs. 1 und 32 in der Fassung des Bundesgesetzes BGBl. I Nr. 48/2003 treten gleichzeitig mit dem Öffnungszeitengesetz 2003 in Kraft.
 (1i) § 1 Abs. 2 Z 2, 3 und 6 lit. e, § 19 Abs. 1, § 25a sowie § 32b in der Fassung des Bundesgesetzes BGBl. I Nr. 30/2004 treten mit 1. Mai 2004 in Kraft.
+(1j) Die §§ 7 Abs. 3, 19 Abs. 4 und 5 sowie 32b Z 5 in der Fassung des Bundesgesetzes BGBl. I Nr. 159/2004 treten mit 1. Jänner 2005 in Kraft. Gleichzeitig tritt § 1 Abs. 2 Z 3 außer Kraft.
+(1k) § 22c in der Fassung des Bundesgesetzes BGBl. I Nr. 175/2004 tritt mit 5. Mai 2005 in Kraft.
 (2) Verordnungen auf Grund dieses Bundesgesetzes können bereits von dem seiner Kundmachung folgenden Tag an erlassen werden. Diese Verordnungen dürfen frühestens mit dem im Abs. 1 bezeichneten Tag in Kraft gesetzt werden.
 
 ## § 34
