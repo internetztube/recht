@@ -116,6 +116,7 @@ leisten. Dieser beträgt
 6. für Zeiten vom 1. Dezember 1990 bis 31. Dezember 1995 ... 13%,
 7. für Zeiten vom 1. Jänner 1996 an ........................ 14,5%
 der während dieser Zeiten als Mitglied des Landtages erhaltenen Entschädigung samt Sonderzahlungen.
+(4) Für die Einrechnung von Zeiten vom 1. Jänner 1995 bis zum 31. Dezember 1996 ist abweichend vom Abs. 3 Z 6 und 7 ein Beitrag von 18,49% der während dieser Zeiten als Mitglied des Landtages erhaltenen Entschädigung samt Sonderzahlungen zu leisten.
 
 ## Art. 2 § 13
 <!-- {"label":"Art. 2 § 13","id":"NOR12007560","since":"1972-07-01"} -->
@@ -234,10 +235,9 @@ auf Grund der nachfolgend aufgezählten Tätigkeiten, früheren Tätigkeiten, Fu
 ## Art. 3 § 19a
 <!-- {"label":"Art. 3 § 19a","id":"NOR12015540","since":"1996-01-01","amended_by":"BGBl. Nr. 820/1995"} -->
 
-§ 19a. (1) Für die Zeit vom 1. Jänner 1995 bis zum 31. Dezember 1995 erhöhen sich
-- 1. der nach § 12 Abs. 2 für Mitglieder des Nationalrates und des Bundesrates und der nach § 23g Abs. 2 für Mitglieder des Europäischen Parlaments vorgesehene Pensionsbeitrag von 13% auf 18,49%,
-- 2. der nach § 12 Abs. 2 für die übrigen im § 1 Abs. 1 genannten Organe vorgesehene Pensionsbeitrag von 16% auf 21,49% des Bezuges und der Sonderzahlungen.
-(2) Bei der Anwendung des § 12 Abs. 3 und des § 23g Abs. 3 ist für die Einrechnungen von Zeiten vom 1. Jänner 1995 bis zum 31. Dezember 1995 abweichend von den genannten Bestimmungen ein Beitrag von 18,49% der während dieser Zeiten als Mitglied des Landtages erhaltenen Entschädigung samt Sonderzahlungen zu leisten.
+§ 19a. Für die Zeit vom 1. Jänner 1996 bis zum 31. Dezember 1996 erhöhen sich
+- 1. der nach § 12 Abs. 2 Z 1 lit. b für Mitglieder des Nationalrates und des Bundesrates und der nach § 23g Abs. 2 Z 2 für Mitglieder des Europäischen Parlaments vorgesehene Pensionsbeitrag von 14,5% auf 18,49%,
+- 2. der nach § 12 Abs. 2 Z 2 lit. b für die übrigen im § 1 Abs. 1 genannten Organe vorgesehene Pensionsbeitrag von 17,5% auf 21,49% des Bezuges und der Sonderzahlungen.
 
 ## Art. 3 § 20
 <!-- {"label":"Art. 3 § 20","id":"NOR12007567","since":"1972-07-01"} -->
@@ -313,6 +313,7 @@ leisten. Dieser beträgt
 6. für Zeiten vom 1. Dezember 1990 bis 31. Dezember 1995 ... 13 %,
 7. für Zeiten vom 1. Jänner 1996 an ........................ 14,5%
 der während dieser Zeiten als Mitglied des Landtages erhaltenen Entschädigung samt Sonderzahlungen.
+(4) Für die Einrechnung von Zeiten vom 1. Jänner 1995 bis zum 31. Dezember 1996 ist abweichend vom Abs. 3 Z 6 und 7 ein Beitrag von 18,49% der während dieser Zeiten als Mitglied des Landtages erhaltenen Entschädigung samt Sonderzahlungen zu leisten.
 
 ## Art. 3 § 23h
 <!-- {"label":"Art. 3 § 23h","id":"NOR12015412","since":"1995-01-01","amended_by":"BGBl. Nr. 297/1995"} -->
@@ -640,7 +641,9 @@ des Ruhebezuges, der der ruhegenußfähigen Gesamtzeit des Mitgliedes des Europ�
 Artikel VIb
 § 44m. Die Bestimmungen über die Festsetzung, die Höhe und die Entrichtung des Pensionssicherungsbeitrages gemäß den §§ 13a bis 13d des Pensionsgesetzes 1965, BGBl. Nr. 340/1965, sind mit folgenden Maßgaben anzuwenden:
 - 1. An die Stelle des Ausdrucks ,monatlich wiederkehrende Geldleistungen nach diesem Bundesgesetz' tritt der Ausdruck „monatlich wiederkehrende Geldleistungen nach den Art. IV bis VIa dieses Bundesgesetzes''.
-- 2. Für die Zeit vom 1. Jänner 1995 bis zum 31. Dezember 1995 erhöht sich der für Ansprüche nach Z 1 zu leistende Pensionssicherungsbeitrag um 5,49% der Bemessungsgrundlage.
+- 2. Der für Ansprüche nach Z 1 zu leistende Pensionssicherungsbeitrag erhöht sich für die Zeit
+  - a) vom 1. Jänner 1995 bis zum 31. Dezember 1995 um 5,49%,
+  - b) vom 1. Jänner 1996 bis zum 31. Dezember 1996 um 3,99% der Bemessungsgrundlage.
 
 ## Art. 7 § 45
 <!-- {"label":"Art. 7 § 45","id":"NOR12015543","since":"1995-12-16","amended_by":"BGBl. Nr. 820/1995"} -->
