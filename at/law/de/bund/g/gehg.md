@@ -49,70 +49,33 @@ Bezüge
 (3) Außer den Monatsbezügen gebührt dem Beamten für jedes Kalendervierteljahr eine Sonderzahlung in der Höhe von 50 vH des Monatsbezuges, der ihm für den Monat der Auszahlung zusteht. Steht ein Beamter während des Kalendervierteljahres, für das die Sonderzahlung gebührt, nicht ununterbrochen im Genuß des vollen Monatsbezuges, so gebührt ihm als Sonderzahlung nur der entsprechende Teil. Als Monat der Auszahlung gilt bei Ausscheiden aus dem Dienststand jedenfalls der Monat des Ausscheidens aus dem Dienststand.
 
 ## § 4
-<!-- {"label":"§ 4","id":"NOR12110470","since":"1995-05-01","amended_by":"BGBl. Nr. 297/1995"} -->
+<!-- {"label":"§ 4","id":"NOR12111207","since":"1996-09-01","amended_by":"BGBl. Nr. 375/1996"} -->
 
 Kinderzulage
-§ 4. (1) Eine Kinderzulage von 200 S monatlich gebührt - soweit in den Abs. 2 bis 10 nicht anderes bestimmt ist - für jedes der folgenden Kinder:
+§ 4. (1) Eine Kinderzulage von 200 S monatlich gebührt - soweit in den Abs. 4 und 5 nicht anderes bestimmt ist - für jedes der folgenden Kinder, für das Familienbeihilfe nach dem Familienlastenausgleichsgesetz, BGBl. Nr. 376/1967, bezogen wird:
 - 1. eheliche Kinder,
 - 2. legitimierte Kinder,
 - 3. Wahlkinder,
 - 4. uneheliche Kinder,
 - 5. sonstige Kinder, wenn sie dem Haushalt des Beamten angehören und der Beamte überwiegend für die Kosten des Unterhaltes aufkommt.
-(2) Der Anspruch auf die Kinderzulage endet, soweit in den folgenden Absätzen nicht anderes bestimmt ist, mit dem Ablauf des Monates, in dem das Kind das 18. Lebensjahr vollendet.
-(3) Für ein Kind, das das 18., aber noch nicht das 27. Lebensjahr vollendet hat, gebührt die Kinderzulage auch dann, wenn es
-- 1. den Präsenzdienst nach dem Wehrgesetz 1990, BGBl. Nr. 305, oder den Zivildienst nach dem Zivildienstgesetz 1986, BGBl. Nr. 679, leistet,
-- 2. in einer Schul- oder Berufsausbildung steht, die seine Arbeitskraft überwiegend beansprucht,
-- 3. nach Ablegung der Reifeprüfung nicht unmittelbar den Präsenz- oder Zivildienst antritt, für einen Zeitraum von höchstens sechs Monaten,
-- 4. nach Ableistung des Präsenz- oder Zivildienstes nicht unmittelbar das Hochschulstudium beginnt, für einen Zeitraum von höchstens sechs Monaten oder
-- 5. nach Abschluß der Schul- oder Berufsausbildung oder nach Ableistung des Präsenz- oder Zivildienstes nicht unmittelbar in das Erwerbsleben eintritt, für einen Zeitraum von höchstens drei Monaten,
-und weder das Kind noch sein Ehegatte über eigene Einkünfte verfügt, die die Hälfte des Anfangsgehaltes der Verwendungsgruppe C (zuzüglich allfälliger Teuerungszulagen) erreichen.
-(4) Hat der Beamte oder eine andere Person für ein Kind, das das 27. Lebensjahr noch nicht vollendet hat, gemäß § 2 Abs. 1 lit. b des Familienlastenausgleichsgesetzes, BGBl. Nr. 376/1967, Anspruch auf Familienbeihilfe, so gelten die Voraussetzungen des Abs. 3 Z 2 als erfüllt.
-(5) Trifft die Voraussetzung des Abs. 4 nicht zu, so gilt für die Prüfung der Voraussetzungen des Abs. 3 Z 2 folgendes:
-- 1. Besucht ein Kind eine im § 3 des Studienförderungsgesetzes 1992, BGBl. Nr. 305, genannte Einrichtung, gilt das Erfordernis des Abs. 3 Z 2 nur dann als erfüllt, wenn es ein ordentliches Studium ernsthaft und zielstrebig betreibt. Das Studium wird ernsthaft und zielstrebig betrieben, wenn das Kind im ersten Studienabschnitt nach jedem Studienjahr nachweist:
-  - a) die Ablegung einer Teilprüfung der ersten Diplomprüfung oder des ersten Rigorosums oder
-  - b) die Ablegung von Prüfungen aus Pflicht- oder Wahlfächern des betriebenen Studiums im Gesamtumfang von acht Semesterwochenstunden.
-- 2. Die Aufnahme als ordentlicher Hörer gilt als Anspruchsvoraussetzung für das erste Studienjahr. Die Erbringung des Studiennachweises ist Voraussetzung für den Anspruch ab dem zweiten Studienjahr und in den folgenden Studienjahren des ersten Studienabschnittes.
-- 3. Der Nachweis ist unabhängig von einem Wechsel der Einrichtung oder des Studiums durch Bestätigungen der im § 3 des Studienförderungsgesetzes 1992 genannten Einrichtungen zu erbringen.
-- 4. Der Nachweiszeitraum wird verlängert durch
-  - a) eine vollständige Studienbehinderung infolge eines unvorhergesehenen oder unabwendbaren Ereignisses (zB Krankheit) oder
-  - b) ein nachgewiesenes Auslandsstudium.
-Eine Studienbehinderung von jeweils drei Monaten bewirkt dabei eine Verlängerung des Nachweiszeitraumes um ein Semester.
-- 5. Der Ablauf des Nachweiszeitraumes wird gehemmt durch
-  - a) Zeiten des Mutterschutzes oder
-  - b) Zeiten der Pflege und Erziehung eines eigenen Kindes bis zur Vollendung des zweiten Lebensjahres.
-(6) Zur Schul- oder Berufsausbildung zählt auch ein angemessener Zeitraum für die Vorbereitung auf die Ablegung der entsprechenden Abschlußprüfungen und auf die Erwerbung eines akademischen Grades. Im übrigen sind für die Beurteilung, ob die Schul- oder Berufsausbildung beendet ist, das gewählte Studien- oder Berufsziel und die für das Erreichen des gewählten Zieles geltenden Ausbildungsvorschriften maßgebend.
-(7) Für ein Kind, das das 18., aber noch nicht das 27. Lebensjahr vollendet hat, kann vom zuständigen Bundesminister im Einvernehmen mit dem Bundesminister für Finanzen die Kinderzulage gewährt werden, wenn
+(2) Für ein Kind, das seit dem Zeitpunkt, in dem der Anspruch auf die Kinderzulage nach Abs. 1 wegfällt, infolge Krankheit oder Gebrechens erwerbsunfähig ist, gebührt die Kinderzulage, wenn weder das Kind noch dessen Ehegatte über eigene Einkünfte gemäß § 2 Abs. 3 des Einkommensteuergesetzes 1988, BGBl. Nr. 400, verfügt, die den Betrag nach § 5 Abs. 2 lit. c des Allgemeinen Sozialversicherungsgesetzes (ASVG), BGBl. Nr. 189/1955, monatlich übersteigen.
+(3) Für ein Kind, das das 19., aber noch nicht das 26. Lebensjahr vollendet hat, kann vom zuständigen Bundesminister im Einvernehmen mit dem Bundesminister für Finanzen die Kinderzulage gewährt werden, wenn
 - 1. berücksichtigungswürdige Gründe vorliegen und
-- 2. weder das Kind noch sein Ehegatte über eigene Einkünfte verfügt, die die Hälfte des Anfangsgehaltes der Verwendungsgruppe C (zuzüglich allfälliger Teuerungszulagen) erreichen.
-(8) Für ein Kind, das seit dem Zeitpunkt, in dem der Anspruch auf die Kinderzulage gemäß den Abs. 2 bis 7 wegfällt, infolge Krankheit oder Gebrechens erwerbsunfähig ist, gebührt die Kinderzulage, wenn weder das Kind noch dessen Ehegatte über eigene Einkünfte verfügt, die die Hälfte des Anfangsgehaltes der Verwendungsgruppe C (zuzüglich allfälliger Teuerungszulagen) erreichen.
-(9) Ein Beamter hat keinen Anspruch auf die Kinderzulage für sein uneheliches Kind, wenn es nicht seinem Haushalt angehört und er - abgesehen von der Familienbeihilfe nach dem Familienlastenausgleichsgesetz 1967 - für das Kind nicht einen Unterhaltsbeitrag leistet, der mindestens so hoch ist wie die Kinderzulage.
-(10) Für ein und dasselbe Kind gebührt die Kinderzulage nur einmal. Hätten mehrere Personen für ein und dasselbe Kind Anspruch auf diese Zulage oder eine ähnliche Leistung aus einem Dienstverhältnis zu einer inländischen Gebietskörperschaft, so gebührt die Kinderzulage nur dem Beamten, dessen Haushalt das Kind angehört. Hiebei geht der früher entstandene Anspruch dem später entstandenen vor. Bei gleichzeitigem Entstehen der Ansprüche geht der Anspruch des älteren Beamten vor.
-
-## § 5
-<!-- {"label":"§ 5","id":"NOR12110467","since":"1995-05-01"} -->
-
-§ 5. (1) Dem Haushalt des Beamten gehört ein Kind an, wenn es bei einheitlicher Wirtschaftsführung unter der Leitung des Beamten dessen Wohnung teilt oder aus Gründen der Erziehung, Ausbildung, Krankheit oder eines Gebrechens woanders untergebracht ist. Durch die Ableistung des Präsenzdienstes bzw. des Zivildienstes wird die Haushaltszugehörigkeit nicht berührt.
-(2) Einkünfte im Sinne dieses Bundesgesetzes sind die im § 2 des Einkommensteuergesetzes 1988, BGBl. Nr. 400, angeführten Einkünfte, soweit sie nicht steuerfrei sind. Als Einkünfte aus nichtselbständiger Arbeit gelten auch
-- 1. wiederkehrende Geldleistungen aus der gesetzlichen Unfall- und Krankenversicherung, nach dem Opferfürsorgegesetz, BGBl. Nr. 183/1947, dem Kriegsopferversorgungsgesetz 1957, BGBl. Nr. 152, dem Heeresversorgungsgesetz, BGBl. Nr. 27/1964, dem Arbeitslosenversicherungsgesetz 1977, BGBl. Nr. 609, dem Karenzurlaubsgeldgesetz, BGBl. Nr. 395/1974, sowie nach dem Bundesgesetz über die Gewährung von Überbrückungshilfen an ehemalige Bundesbedienstete, BGBl. Nr. 174/1963, und gleichartigen landesgesetzlichen Vorschriften, jedoch mit Ausnahme des Hilflosenzuschusses, der Pflegezulage und der Blindenzulage,
-- 2. die Barbezüge (abzüglich der Fahrtkostenvergütung), die Verpflegung, die Abfindung für die Verpflegung, der Familienunterhalt, die Wohnkostenbeihilfe und die Entschädigung bei Übungen nach dem Heeresgebührengesetz 1985, BGBl. Nr. 87,
-- 3. die Geldleistungen nach § 3 des Bundesgesetzes über die Entsendung von Angehörigen des Bundesheeres zur Hilfeleistung in das Ausland, BGBl. Nr. 233/1965,
-- 4. die Beihilfen nach dem Arbeitsmarktförderungsgesetz, BGBl. Nr. 31/1969, und
-- 5. die Barbezüge (abzüglich des Quartiergeldes, des Kleidergeldes, des Ersatzes der Kosten für Wasch- und Putzzeug sowie der Reisekostenvergütung), die Verpflegung, der Familienunterhalt und die Wohnkostenbeihilfe nach dem Zivildienstgesetz 1986.
-Bei der Ermittlung der Einkünfte bleiben Bezüge außer Betracht, die ein Kind, welches sich in Schulausbildung befindet, auf Grund einer ausschließlich während der Schul(Hochschul)ferien ausgeübten Beschäftigung bezieht.
-(3) Bei der Ermittlung der Einkünfte aus nichtselbständiger Arbeit einschließlich der Einkünfte, die Anspruch auf den Pensionistenabsetzbetrag begründen, ist stets der volle Pauschbetrag für Werbungskosten abzusetzen, der im Einkommensteuergesetz 1988 für den Fall der monatlichen Lohnzahlung vorgesehen ist.
-(4) Werden Einkünfte für einen längeren Zeitraum bezogen als für einen Monat, so sind sie verhältnismäßig umzurechnen. Hiebei gelten Einkünfte, die für einen nicht feststellbaren Zeitraum zufließen, als jährliche Einkünfte des betreffenden Kalenderjahres.
-(5) Bei Einkünften in Güterform ist der Wert der Wohnung mit 15 vH, der Wert der vollständigen monatigen Verpflegung mit 60 vH, der Wert der vollständigen monatigen Verpflegung nebst Wohnung, Kleidung und Wäsche mit 90 vH und der Wert der Bestreitung des gesamten Lebensunterhaltes durch die Beistellung von Sachwerten mit 100 vH der Hälfte des Anfangsgehaltes der Verwendungsgruppe C (einschließlich allfälliger Teuerungszulagen) zu veranschlagen.
-(6) Der Beamte ist verpflichtet, alle Tatsachen, die für den Anfall, die Änderung oder die Einstellung der Kinderzulage von Bedeutung sind, binnen einem Monat nach dem Eintritt der Tatsache, wenn er aber nachweist, daß er von dieser Tatsache erst später Kenntnis erlangt hat, binnen einem Monat nach Kenntnis, seiner Dienstbehörde zu melden.
+- 2. weder das Kind noch sein Ehegatte über eigene Einkünfte verfügt, die die Einkommensgrenze nach Abs. 2 übersteigen.
+(4) Ein Beamter hat keinen Anspruch auf die Kinderzulage für sein uneheliches Kind, wenn es nicht seinem Haushalt angehört und er - abgesehen von der Familienbeihilfe nach dem Familienlastenausgleichsgesetz 1967 - für das Kind nicht einen Unterhaltsbeitrag leistet, der mindestens so hoch ist wie die Kinderzulage.
+(5) Für ein und dasselbe Kind gebührt die Kinderzulage nur einmal. Hätten mehrere Personen für ein und dasselbe Kind Anspruch auf diese Zulage oder eine ähnliche Leistung aus einem Dienstverhältnis zu einer inländischen Gebietskörperschaft, so gebührt die Kinderzulage nur dem Beamten, dessen Haushalt das Kind angehört. Hiebei geht der früher entstandene Anspruch dem später entstandenen vor. Bei gleichzeitigem Entstehen der Ansprüche geht der Anspruch des älteren Beamten vor.
+(6) Dem Haushalt des Beamten gehört ein Kind an, wenn es bei einheitlicher Wirtschaftsführung unter der Leitung des Beamten dessen Wohnung teilt oder aus Gründen der Erziehung, Ausbildung, Krankheit oder eines Gebrechens woanders untergebracht ist. Durch die Ableistung des Präsenzdienstes bzw. des Zivildienstes wird die Haushaltszugehörigkeit nicht berührt.
+(7) Der Beamte ist verpflichtet, alle Tatsachen, die für den Anfall, die Änderung oder die Einstellung der Kinderzulage von Bedeutung sind, binnen einem Monat nach dem Eintritt der Tatsache, wenn er aber nachweist, daß er von dieser Tatsache erst später Kenntnis erlangt hat, binnen einem Monat nach Kenntnis, seiner Dienstbehörde zu melden.
 
 ## § 6
-<!-- {"label":"§ 6","id":"NOR12110471","since":"1995-05-01","amended_by":"BGBl. Nr. 297/1995"} -->
+<!-- {"label":"§ 6","id":"NOR12111208","since":"1996-09-01","amended_by":"BGBl. Nr. 375/1996"} -->
 
 Anfall und Einstellung des Monatsbezuges
 § 6. (1) Der Anspruch auf den Monatsbezug beginnt mit dem auf den Tag des Dienstantrittes nächstfolgenden Monatsersten oder, wenn der Dienst an einem Monatsersten angetreten wird, mit diesem Tage. Der Anspruch auf Monatsbezug beginnt auch dann mit einem Monatsersten, wenn der Dienst zwar nicht am Ersten des Monats, wohl aber am ersten Arbeitstag des betreffenden Monats angetreten wird.
 (2) Der Anspruch auf den Monatsbezug endet mit Ablauf des Monates, in dem der Beamte aus dem Dienststand ausscheidet.
 (3) Änderungen des Monatsbezuges werden mit dem auf den maßgebenden Tag folgenden Monatsersten oder, wenn der maßgebende Tag der Monatserste ist, mit diesem Tag wirksam. Maßgebend ist, unbeschadet der Bestimmungen der Abs. 4 und 5, wenn die Änderungen keiner bescheidmäßigen Verfügung bedürfen, der Tag des die Änderung bewirkenden Ereignisses, wenn sie durch Bescheid verfügt werden, der im Bescheid festgesetzte Tag oder, wenn ein solcher nicht festgesetzt ist, der Tag des Eintrittes der Rechtskraft des Bescheides.
-(4) Hat der Beamte die Meldung nach § 5 Abs. 6 rechtzeitig erstattet, so gebührt die Kinderzulage schon ab dem Monat, in dem die Voraussetzungen für den Anspruch eintreten.
-(5) Hat der Beamte die Meldung nach § 5 Abs. 6 nicht rechtzeitig erstattet, so gebührt die Kinderzulage erst von dem der Meldung nächstfolgenden Monatsersten oder, wenn die Meldung an einem Monatsersten erstattet wurde, von diesem Tag an.
+(4) Hat der Beamte die Meldung nach § 4 Abs. 7 rechtzeitig erstattet, so gebührt die Kinderzulage schon ab dem Monat, in dem die Voraussetzungen für den Anspruch eintreten.
+(5) Hat der Beamte die Meldung nach § 4 Abs. 7 nicht rechtzeitig erstattet, so gebührt die Kinderzulage erst von dem der Meldung nächstfolgenden Monatsersten oder, wenn die Meldung an einem Monatsersten erstattet wurde, von diesem Tag an.
 
 ## § 7
 <!-- {"label":"§ 7","id":"NOR12097668","since":"1976-01-01","amended_by":"BGBl. Nr. 396/1975"} -->
@@ -275,7 +238,7 @@ Ergänzungszulage aus Anlaß einer Überstellung
 (4) Ist jedoch in der neuen Verwendungsgruppe die Summe aus Gehalt und ruhegenußfähigen Zulagen unter Einschluß der Ergänzungszulage nach Abs. 3 und der im Abs. 3 Z 1 bis 4 genannten Zulagen höher als der sich aus den Abs. 1 und 2 ergebende Vergleichsbezug unter Einschluß allfälliger im Abs. 3 Z 1 bis 4 genannten Zulagen, so vermindert sich die Ergänzungszulage um den Differenzbetrag zwischen diesen beiden Vergleichsbezügen.
 
 ## § 13
-<!-- {"label":"§ 13","id":"NOR12113881","since":"1996-08-01","amended_by":"BGBl. I Nr. 61/1997"} -->
+<!-- {"label":"§ 13","id":"NOR12113882","since":"1996-09-01","amended_by":"BGBl. I Nr. 61/1997"} -->
 
 Kürzung und Entfall der Bezüge
 § 13. (1) Ist der Beamte suspendiert und sein Monatsbezug aus diesem Anlaß gekürzt worden, so wird die Kürzung endgültig, wenn
@@ -581,7 +544,7 @@ entstanden sind, deren Ursache zwingend in der früheren Auslandsverwendung lieg
 (13) Die Abs. 1 bis 10 und 12 sind auch auf den Beamten anzuwenden, der seinen Dienstort in einem österreichischen Zollausschlußgebiet hat.
 
 ## § 22
-<!-- {"label":"§ 22","id":"NOR12111237","since":"1996-08-01","amended_by":"BGBl. Nr. 392/1996"} -->
+<!-- {"label":"§ 22","id":"NOR12111238","since":"1996-09-01","amended_by":"BGBl. Nr. 392/1996"} -->
 
 Pensionsbeitrag
 § 22. (1) Der Beamte hat, soweit gesetzlich nicht anderes bestimmt ist, für jeden Kalendermonat seiner ruhegenußfähigen Bundesdienstzeit im voraus einen monatlichen Pensionsbeitrag zu entrichten.
@@ -1461,7 +1424,7 @@ Dienstalterszulage
 (2) Für Lehrer der Verwendungsgruppen L 2b 3 und L 2b 2 beträgt die Dienstalterszulage abweichend vom Abs. 1 jedoch 3 129 S.
 
 ## § 57
-<!-- {"label":"§ 57","id":"NOR12111848","since":"1996-06-01","amended_by":"BGBl. Nr. 329/1996"} -->
+<!-- {"label":"§ 57","id":"NOR12111233","since":"1996-09-01","amended_by":"BGBl. Nr. 376/1996"} -->
 
 Dienstzulagen
 § 57. (1) Den Leitern von Unterrichtsanstalten (mit Ausnahme der Pädagogischen Institute) gebührt eine Dienstzulage, die durch die Verwendungsgruppe, die Dienstzulagengruppe und die Gehaltsstufe bestimmt wird. Die Dienstzulagengruppe richtet sich nach Bedeutung und Umfang der Anstalt. Die Einreihung der Anstalten in die Dienstzulagengruppen ist vom zuständigen Bundesminister im Einvernehmen mit dem Bundeskanzler durch Verordnung festzusetzen.
@@ -1902,7 +1865,7 @@ L 3 2 962 3 106 3 386 3 692 4 000
 (12) Von der Erzieherzulage und dem der Erzieherzulage entsprechenden Teil der Sonderzahlung ist der Pensionsbeitrag zu entrichten.
 
 ## § 61
-<!-- {"label":"§ 61","id":"NOR12110481","since":"1995-09-01","amended_by":"BGBl. Nr. 297/1995"} -->
+<!-- {"label":"§ 61","id":"NOR12111213","since":"1996-09-01","amended_by":"BGBl. Nr. 375/1996"} -->
 
 Vergütung für Mehrdienstleistung
 § 61. (1) Wird durch
@@ -1914,8 +1877,8 @@ BLVG
 das Ausmaß der Lehrverpflichtung überschritten, so gebührt hiefür dem Lehrer an Stelle der in den §§ 16 bis 18 angeführten Nebengebühren eine besondere Vergütung.
 (2) Bei Lehrern, auf die das BLVG oder § 194 des BDG 1979 anzuwenden ist, sind der Bemessung der Vergütung die Werteinheiten zugrunde zu legen, um die das Ausmaß der Lehrverpflichtung überschritten wird.
 (3) Bei Lehrern, auf die Abs. 2 nicht anzuwenden ist, sind für die Bemessung der Vergütung Mehrleistungswochenstunden nach dem für sie geltenden Höchstausmaß der Lehrverpflichtung mit den Werteinheiten zu berücksichtigen, die sich aus der Teilung der Zahl 21 durch die um 1 erhöhte Wochenstundenzahl des Höchstausmaßes der betreffenden Lehrverpflichtung ergeben.
-(4) Die Vergütung beträgt für jede volle Werteinheit im Monat 6,8 vH des Gehaltes des Lehrers; für die Berechnung dieser Vergütung sind Ergänzungszulagen, Teuerungszulagen, die Dienstalterszulage und die Dienstzulage nach § 58 Abs. 4 bis 8, § 59 Abs. 3 bis 12, § 59a Abs. 1 bis 5a, § 60 und § 115 dem Gehalt zuzurechnen.
-(5) Die Vergütung nach Abs. 1 gebührt auch den Lehrern, die zur Vertretung eines vorübergehend an der Erfüllung seiner lehramtlichen Pflichten oder seiner Erziehertätigkeit gehinderten Lehrers herangezogen werden, wenn der Grund oder die Gründe der Verhinderung länger als einen Kalendertag besteht oder bestehen. Die Vergütung gebührt in diesem Fall ab dem ersten Tag der Vertretung und beträgt für jede Unterrichtsstunde 25 vH der gemäß Abs. 1 bis 4 für den Monat gebührenden Vergütung.
+(4) Die Vergütung beträgt für jede volle Werteinheit im Monat 6,43 vH des Gehaltes des Lehrers; für die Berechnung dieser Vergütung sind Ergänzungszulagen, Teuerungszulagen, die Dienstalterszulage und die Dienstzulage nach § 58 Abs. 4 bis 8, § 59 Abs. 3 bis 12, § 59a Abs. 1 bis 5a, § 60 und § 115 dem Gehalt zuzurechnen.
+(5) Die Vergütung nach Abs. 1 gebührt auch den Lehrern, die zur Vertretung eines vorübergehend an der Erfüllung seiner lehramtlichen Pflichten oder seiner Erziehertätigkeit gehinderten Lehrers herangezogen werden, wenn der Grund oder die Gründe der Verhinderung länger als einen Kalendertag besteht oder bestehen. Die Vergütung gebührt in diesem Fall ab dem ersten Tag der Vertretung und beträgt für jede Unterrichtsstunde einer zwanzigstündigen Lehrverpflichtung 1,7 vH des Gehaltes des Lehrers und der diesem Gehalt gemäß Abs. 4 zuzurechnenden Zulagen. Vertretungen durch einen Lehrer, auf den Abs. 2 nicht anzuwenden ist, sind dabei je Unterrichtsstunde mit jener Zahl von Unterrichtsstunden einer zwanzigstündigen Lehrverpflichtung anzusetzen, die sich aus der Teilung der Zahl 21 durch die um eins erhöhte Wochenstundenzahl des Höchstausmaßes der betreffenden Lehrverpflichtung ergibt.
 (6) Abs. 5 gilt für Lehrer, die an Internatsschulen oder Schülerheimen des Bundes oder an gleichartigen Anstalten verwendet werden und die zur Vertretung eines vorübergehend an der Erfüllung seiner Erziehertätigkeit gehinderten Lehrers herangezogen werden, mit der Maßgabe, daß an die Stelle der mehr als eintägigen Dauer des Grundes oder der Gründe der Verhinderung das Erfordernis mindestens einer vollen Vertretung durch den vertretenden Lehrer während der Dauer dieser Verhinderung tritt. Eine volle Vertretung liegt dann vor, wenn der Lehrer die Vertretung zumindest vom Ende des Vormittagsunterrichtes bis zum Beginn des Nachtdienstes übernimmt.
 (7) Wird ein Lehrer im Betreuungsteil an ganztägigen Schulformen (ausgenommen in der gegenstandsbezogenen Lernzeit) zur Vertretung eines vorübergehend an der Erfüllung seiner Betreuungstätigkeit gehinderten Lehrers herangezogen, so gilt hiefür Abs. 5 mit der Maßgabe, daß an die Stelle der mehr als eintägigen Dauer des Grundes oder der Gründe der Verhinderung das Erfordernis von mindestens einer vollen Vertretung durch den vertretenden Lehrer während der Dauer dieser Verhinderung tritt. Eine volle Vertretung liegt dann vor, wenn der Lehrer die Vertretung für einen ganzen Nachmittag (ausgenommen die gegenstandsbezogene Lernzeit), mindestens jedoch im Ausmaß von drei Betreuungsstunden, übernimmt.
 (8) Abs. 7 ist auf Lehrer nicht anzuwenden, denen auf Grund gesetzlicher Bestimmungen solche Vertretungen nur mit Zustimmung des betreffenden Lehrers übertragen werden können.
@@ -1931,10 +1894,10 @@ unterbleibt und der Grund oder die Gründe für das Unterbleiben länger als ein
 (11) Für die Anwendung des Abs. 10 sind die Tage, an denen eine Unterrichtserteilung oder eine Tätigkeit gemäß Abs. 1 Z 3 oder 4 unterblieben ist, zusammenzuzählen. Die im Abs. 10 Z 1 bis 3 angeführten Tage sind dabei nicht mitzuzählen. Eine solche Zusammenzählung wird durch einen dazwischenliegenden Tag (durch dazwischenliegende Tage) nur dann unterbrochen, wenn der Lehrer mindestens an einem dieser dazwischenliegenden Tage
 - 1. tatsächlich Unterricht erteilt oder eine Tätigkeit gemäß Abs. 1 Z 3 oder 4 ausübt oder
 - 2. mit Genehmigung der Dienstbehörde an Schulungsveranstaltungen nach Abs. 9 Z 1 oder 2 teilnimmt.
-(12) Die Vergütung nach Abs. 1 gebührt auch Lehrern, die an Internatsschulen oder Schülerheimen des Bundes oder an gleichartigen Anstalten verwendet werden und die vorübergehend - aber nicht zu Vertretungszwecken - zu Mehrdienstleistungen herangezogen werden. Auf das Ausmaß der Vergütung ist Abs. 5 letzter Satz anzuwenden.
+(12) Die Vergütung nach Abs. 1 gebührt auch Lehrern, die an Internatsschulen oder Schülerheimen des Bundes oder an gleichartigen Anstalten verwendet werden und die vorübergehend - aber nicht zu Vertretungszwecken - zu Mehrdienstleistungen herangezogen werden. Auf das Ausmaß der Vergütung ist Abs. 5 zweiter Satz anzuwenden.
 (13) Die Abs. 1 bis 12 sind auf Zeiten, mit denen ein Lehrer, dessen Lehrverpflichtung nach den §§ 50a oder 50b auf die Hälfte herabgesetzt worden ist oder der eine Teilzeitbeschäftigung nach § 15c MSchG oder nach § 8 EKUG in Anspruch nimmt, lediglich das Ausmaß einer auf die Hälfte herabgesetzten - und nicht einer vollen - Lehrverpflichtung überschreitet, mit der Abweichung anzuwenden, daß
-- 1. an die Stelle der im Abs. 4 angeführten Vergütung von 6,8 vH eine Vergütung von 5 vH und
-- 2. an die Stelle des im Abs. 5 angeführten Ausmaßes von 25 vH das Ausmaß von 23,1 vH tritt.
+- 1. an die Stelle der im Abs. 4 angeführten Vergütung von 6,43 vH eine Vergütung von 5 vH und
+- 2. an die Stelle der im Abs. 5 angeführten Vergütung von 1,7 vH eine Vergütung von 1,15 vH tritt.
 
 ## § 62
 <!-- {"label":"§ 62","id":"NOR12101773","since":"1985-02-01","amended_by":"BGBl. Nr. 268/1985"} -->
@@ -3196,15 +3159,16 @@ Vergütung für Beamte des Krankenpflegedienstes
 in dem Ausmaß, das der Arbeitszeit entspricht. Diese Verringerung der Vergütung wird abweichend vom Abs. 4a für den Zeitraum wirksam, für den die Maßnahme nach Z 1, 2 oder 3 gilt.
 
 ## § 112a
-<!-- {"label":"§ 112a","id":"NOR12110483","since":"1995-05-01","amended_by":"BGBl. Nr. 297/1995"} -->
+<!-- {"label":"§ 112a","id":"NOR12111223","since":"1996-09-01","amended_by":"BGBl. Nr. 375/1996"} -->
 
 ABSCHNITT XI
 ÜBERGANGSBESTIMMUNGEN
 UNTERABSCHNITT A
 Allgemeine Übergangsbestimmungen
-Übergang von der Haushaltszulage auf die Kinderzulage
+Haushaltszulage und Kinderzulage
 § 112a. (1) Ansprüche auf den Grundbetrag der Haushaltszulage enden spätestens mit Ablauf des 30. April 1995.
 (2) Wenn die Voraussetzungen nach wie vor gegeben sind, gelten Ansprüche auf einen Steigerungsbetrag der Haushaltszulage ab 1. Mai 1995 als Ansprüche auf Kinderzulage.
+(3) Dem Beamten gebührt auf Antrag längstens bis zum Ablauf des 31. August 1998 eine Kinderzulage abweichend vom § 4 Abs. 1 für ein Kind, solange dessen Einkünfte oder die Einkünfte des Ehegatten des Kindes den Betrag von 5 098 S nicht übersteigen, auch dann, wenn für dieses nur deswegen keine Familienbeihilfe bezogen wird, weil dessen Einkünfte im Sinne des § 5 Abs. 2 bis 5 in der bis zum Ablauf des 31. August 1996 geltenden Fassung die Einkommensgrenze nach § 4 Abs. 2 übersteigen.
 
 ## § 112b
 <!-- {"label":"§ 112b","id":"NOR12110484","since":"1995-05-01","amended_by":"BGBl. Nr. 297/1995"} -->
