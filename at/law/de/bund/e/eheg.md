@@ -12,6 +12,13 @@ language_status: "official"
 
 # Ehegesetz
 
+## § 2
+<!-- {"label":"§ 2","id":"NOR12024697","since":"1938-08-01"} -->
+
+**§ 2**
+**Geschäftsunfähigkeit**
+Wer geschäftsunfähig ist, kann eine Ehe nicht eingehen.
+
 ## § 6
 <!-- {"label":"§ 6","id":"NOR12024705","since":"1938-08-01"} -->
 
@@ -199,6 +206,16 @@ Hat der gesetzliche Vertreter eines geschäftsunfähigen Ehegatten die Aufhebung
 § 45
 Ist eine Ehe gemäß § 43 Abs. 2 aufgelöst, so regelt sich das Recht, für die Person eines Kindes aus dieser Ehe zu sorgen, sowie die Verpflichtung eines der Ehegatten, dem anderen einen Beitrag zu dem Unterhalt dieses Kindes zu leisten, in gleicher Weise, wie wenn die Ehe ohne Schuldausspruch geschieden worden wäre.
 
+## § 47
+<!-- {"label":"§ 47","id":"NOR12024786","since":"1938-08-01"} -->
+
+B. Ehescheidungsgründe
+I. Scheidung wegen Verschuldens (Eheverfehlungen)
+§ 47
+Ehebruch
+(1) Ein Ehegatte kann Scheidung begehren, wenn der andere die Ehe gebrochen hat.
+(2) Er hat kein Recht auf Scheidung, wenn er dem Ehebruch zugestimmt oder ihn durch sein Verhalten absichtlich ermöglicht oder erleichtert hat.
+
 ## § 48
 <!-- {"label":"§ 48","id":"NOR12024787","since":"1938-08-01"} -->
 
@@ -220,6 +237,13 @@ Ein Ehegatte kann Scheidung begehren, wenn der andere durch eine sonstige schwer
 **§ 50**
 **Auf geistiger Störung beruhendes Verhalten**
 Ein Ehegatte kann Scheidung begehren, wenn die Ehe infolge eines Verhaltens des anderen Ehegatten, das nicht als Eheverfehlung betrachtet werden kann, weil es auf einer geistigen Störung beruht, so tief zerrüttet ist, daß die Wiederherstellung einer dem Wesen der Ehe entsprechenden Lebensgemeinschaft nicht erwartet werden kann.
+
+## § 51
+<!-- {"label":"§ 51","id":"NOR12024790","since":"1938-08-01"} -->
+
+**§ 51**
+**Geisteskrankheit**
+Ein Ehegatte kann Scheidung begehren, wenn der andere geisteskrank ist, die Krankheit einen solchen Grad erreicht hat, daß die geistige Gemeinschaft zwischen den Ehegatten aufgehoben ist, und eine Wiederherstellung dieser Gemeinschaft nicht erwartet werden kann.
 
 ## § 52
 <!-- {"label":"§ 52","id":"NOR12024791","since":"1938-08-01"} -->
@@ -270,6 +294,33 @@ Bei Scheidung wegen Verschuldens
 **§ 62**
 **Grundsatz**
 Die geschiedene Frau behält den Familiennamen des Mannes.
+
+## § 63
+<!-- {"label":"§ 63","id":"NOR12024803","since":"1938-08-01"} -->
+
+§ 63
+Wiederannahme eines früheren Namens
+(1) Die geschiedene Frau kann durch Erklärung gegenüber dem Standesbeamten ihren Familiennamen wieder annehmen. Die Erklärung bedarf der öffentlichen Beglaubigung.
+(2) In gleicher Weise kann die Frau einen früheren Ehenamen, den sie bei Eingehung der geschiedenen Ehe hatte, wieder annehmen, wenn aus der früheren Ehe Nachkommenschaft vorhanden ist. Die Wiederannahme ist ausgeschlossen, wenn die Frau allein oder überwiegend für schuldig erklärt ist.
+
+## § 64
+<!-- {"label":"§ 64","id":"NOR12024804","since":"1938-08-01"} -->
+
+§ 64
+Untersagung der Namensführung
+durch den Mann
+(1) Ist die Frau allein oder überwiegend schuldig, so kann ihr der Mann durch Erklärung gegenüber dem Standesbeamten die Weiterführung seines Namens untersagen. Die Erklärung bedarf der öffentlichen Beglaubigung. Der Standesbeamte soll der Frau die Erklärung mitteilen.
+(2) Mit dem Verlust des Mannesnamens erhält die Frau ihren Familiennamen wieder.
+
+## § 65
+<!-- {"label":"§ 65","id":"NOR12024805","since":"1938-08-01"} -->
+
+§ 65
+Untersagung der Namensführung
+durch das Vormundschaftsgericht
+(1) Macht die Frau sich nach der Scheidung einer schweren Verfehlung gegen den Mann schuldig oder führt sie gegen seinen Willen einen ehrlosen oder unsittlichen Lebenswandel, so kann ihr das Vormundschaftsgericht auf Antrag des Mannes die Weiterführung seines Namens untersagen. Ist der Mann gestorben, so kann ein naher Angehöriger den Antrag stellen, wenn die Frau gegen seinen Willen einen ehrlosen oder unsittlichen Lebenswandel führt oder wenn sie sich einer schweren Verfehlung gegen den Verstorbenen schuldig macht; nahe Angehörige in diesem Sinne sind Verwandte des Mannes bis zum zweiten Grade und, wenn er sich wieder verheiratet hatte, die Witwe.
+(2) Abs. 1 gilt entsprechend, wenn die Frau nach § 63 Abs. 2 einen früheren Ehenamen wieder angenommen hat.
+(3) Der Beschluß, der die Weiterführung des Namens untersagt, wird erst mit der Rechtskraft wirksam. Die Frau erhält damit ihren Familiennamen wieder.
 
 ## § 68
 <!-- {"label":"§ 68","id":"NOR12024808","since":"1938-08-01"} -->
