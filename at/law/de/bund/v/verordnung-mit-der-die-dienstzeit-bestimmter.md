@@ -18,12 +18,16 @@ language_status: "official"
 § 1. Die Wochendienstzeit der Soldaten, die dem Bundesheer auf Grund eines Dienstverhältnisses angehören, beträgt 41 Stunden.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR12110828","since":"1995-09-01"} -->
+<!-- {"label":"§ 2","id":"NOR12112251","since":"1996-09-01","amended_by":"BGBl. Nr. 596/1996"} -->
 
-§ 2. (1) Die Wochendienstzeit der Soldaten an der Theresianischen Militärakademie, die
-- 1. am Grundausbildungslehrgang für die Verwendungsgruppe H2 oder
-- 2. an der Truppenoffiziersausbildung
-teilnehmen, beträgt 50 Stunden.
+§ 2. (1) Die Wochendienstzeit der Soldaten
+- 1. an der Heeresunteroffiziersakademie, die am III. und IV. Abschnitt der Grundausbildung für die Verwendungsgruppe M BUO 2,
+- 2. an der Theresianischen Militärakademie, die
+  - a) am Vorbereitungssemester oder
+  - b) am Grundausbildungslehrgang für die Verwendungsgruppe H 2 oder
+  - c) an der Truppenoffiziersausbildung,
+- 3. an der Landesverteidigungsakademie, die am Generalstabskurs teilnehmen,
+beträgt 50 Stunden.
 (2) Diese Wochendienstzeit ist im mehrmonatlichen Durchschnitt zu erbringen.
 
 ## § 3
