@@ -1620,7 +1620,7 @@ für die weitere Dauer der Arbeitslosigkeit. Bei der Feststellung der Voraussetz
 (9) Ein Antrag auf Gleitpension gemäß Abs. 1 ist nicht zulässig, wenn bereits ein Anspruch auf eine vorzeitige Alterspension wegen Erwerbsunfähigkeit (§ 131c) besteht.
 
 ## § 131c
-<!-- {"label":"§ 131c","id":"NOR12098624","since":"1996-09-01","amended_by":"BGBl. Nr. 412/1996"} -->
+<!-- {"label":"§ 131c","id":"NOR12113218","since":"1996-11-01","amended_by":"BGBl. I Nr. 47/1997"} -->
 
 **Vorzeitige Alterspension wegen Erwerbsunfähigkeit**
 § 131c. (1) Anspruch auf vorzeitige Alterspension wegen Erwerbsunfähigkeit hat der Versicherte nach Vollendung des 57. Lebensjahres, die Versicherte nach Vollendung des 55. Lebensjahres, wenn er (sie)
@@ -3284,6 +3284,13 @@ gebührt zu der im Jänner 1997 bzw. Juli 1997 auszuzahlenden Pension eine zusä
 (2) Der Anwendung des § 134 Abs. 2 in der Fassung des Bundesgesetzes BGBl. Nr. 412/1996 steht die Rechtskraft bereits ergangener Bescheide nicht entgegen.
 (3) Art. II Abs. 5 und 6 der 17. Novelle zum Gewerblichen Sozialversicherungsgesetz, BGBl. Nr. 295/1990, ist, sofern § 122 in der Fassung des Bundesgesetzes BGBl. Nr. 336/1993 zur Anwendung kommt, auf Versicherungsfälle, in denen der Stichtag nach dem 30. Juni 1993 liegt, nicht anzuwenden.
 (4) Für das Jahr 1995 ist unter Berücksichtigung der ab 1. April 1995 gemäß Art. XXX Z 1 des Strukturanpassungsgesetzes, BGBl. Nr. 297/1995, erfolgten vollen Hinzurechnung der Beiträge zur Kranken- und Pensionsversicherung eine durchschnittliche Beitragsgrundlage zu bilden. Ergibt sich hiebei ohne Anwendung des § 25 Abs. 5 dieses Bundesgesetzes ein Betrag, der über dem Betrag liegt, der sich aus der Summe der auf die Kalendermonate der Pflichtversicherung in der Pensionsversicherung nach diesem Bundesgesetz entfallenden Mindestbeitragsgrundlagen gemäß § 25 Abs. 5 dieses Bundesgesetzes in der Fassung BGBl. Nr. 158/1987 in Verbindung mit der Verordnung des Bundesministers für Arbeit und Soziales, BGBl. Nr. 1026/1994, bzw. in der Fassung BGBl. Nr. 297/1995, geteilt durch die Anzahl dieser Kalendermonate, ergibt, dann ist bei der Berechnung der Beiträge zur Pensionsversicherung nach diesem Bundesgesetz in den Monaten Jänner bis März 1995 § 25 Abs. 5 dieses Bundesgesetzes nicht anzuwenden.
+
+## § 268
+<!-- {"label":"§ 268","id":"NOR12098780","since":"1996-11-01","amended_by":"BGBl. Nr. 600/1996"} -->
+
+§ 268. Es treten in Kraft:
+- 1. mit 1. Jänner 1997 die §§ 2 Abs. 1 Z 3 und 36 in der Fassung des Bundesgesetzes BGBl. Nr. 600/1996;
+- 2. rückwirkend mit 1. September 1996 § 266 Abs. 21 in der Fassung des Bundesgesetzes BGBl. Nr. 600/1996.
 
 ## Art. 2
 <!-- {"label":"Art. 2","id":"NOR12161291","since":"1993-07-01","amended_by":"BGBl. Nr. 336/1993"} -->
