@@ -20,11 +20,11 @@ language_status: "official"
 (2) Im Verwaltungsstrafverfahren und im Verwaltungsvollstreckungsverfahren sind keine Verwaltungsabgaben zu entrichten.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR40037262","since":"2002-12-18","amended_by":"BGBl. II Nr. 460/2002"} -->
+<!-- {"label":"§ 2","id":"NOR40061804","since":"2005-01-14","amended_by":"BGBl. II Nr. 11/2005"} -->
 
 § 2. (1) Die Pflicht zur Entrichtung der Verwaltungsabgabe tritt in dem Zeitpunkt ein, in dem die Berechtigung rechtskräftig verliehen ist oder die Amtshandlung vorgenommen wird.
 (2) Soweit eine Verwaltungsabgabenschuld nicht besteht oder nachträglich weggefallen ist, sind hierauf entrichtete Beträge zu erstatten.
-(3) Die durch das Hochwasser im August 2002 veranlassten Amtshandlungen, die der Ersatzausstellung von Urkunden oder der Schadensfeststellung, Schadensabwicklung oder Schadensbereinigung dienen, sind von den Verwaltungsabgaben befreit, sofern der Antrag, durch den die Amtshandlung veranlasst ist, vor dem 1. Februar 2003 bei der Behörde einlangt.
+(3) Die durch die Folgen eines durch höhere Gewalt ausgelösten Notstandes, vor allem durch Katastrophenschäden (insbesondere Hochwasser-, Erdrutsch-, Vermurungs- und Lawinenschäden) veranlassten Amtshandlungen, die der Ersatzausstellung von Urkunden oder der Schadensfeststellung, Schadensabwicklung oder der Schadensbereinigung dienen, sind von den Verwaltungsabgaben befreit.
 
 ## § 3
 <!-- {"label":"§ 3","id":"NOR12060864","since":"1983-03-01"} -->
@@ -50,7 +50,7 @@ language_status: "official"
 § 6. Die Verwaltungsabgaben sind bei den Bundesbehörden durch Barzahlung, durch Einzahlung mit Erlagschein, mittels Bankomat- oder Kreditkarte oder durch andere bargeldlose elektronische Zahlungsformen zu entrichten. Die über die Barzahlung und Einzahlung mit Erlagschein hinausgehenden zulässigen Entrichtungsarten sind bei der Behörde, bei der die Verwaltungsabgaben zu entrichten sind, nach Maßgabe der technisch-organisatorischen Voraussetzungen zu bestimmen und entsprechend bekannt zu machen. Die Behörde hat die Höhe der entrichteten Verwaltungsabgaben im bezughabenden Verwaltungsakt in nachprüfbarer Weise festzuhalten.
 
 ## § 7
-<!-- {"label":"§ 7","id":"NOR40037263","since":"2002-12-18","amended_by":"BGBl. II Nr. 460/2002"} -->
+<!-- {"label":"§ 7","id":"NOR40061805","since":"2005-01-14","amended_by":"BGBl. II Nr. 11/2005"} -->
 
 **IV. Schlußbestimmungen**
 § 7. (1) Diese Verordnung tritt mit 1. März 1983 in Kraft.
@@ -61,6 +61,7 @@ language_status: "official"
 (6) § 6 und die festen Abgabenansätze des Tarifes der Bundesverwaltungsabgabenverordnung 1983, jeweils in der Fassung der Verordnung BGBl. II Nr. 462/2001, treten mit 1. Jänner 2002 in Kraft.
 (7) Die Tarifpost 17 in der Fassung der Verordnung BGBl. II Nr. 101/2002 tritt mit 1. März 2002 in Kraft.
 (8) § 2 Abs. 3 gilt auch für Amtshandlungen, die vor dem In-Kraft-Treten der Verordnung BGBl. II Nr. 460/2002 beantragt wurden. Die Tarifposten 15, 16, 16a und 453 in der Fassung der Verordnung BGBl. II Nr. 460/2002 treten mit 1. Jänner 2003 in Kraft.
+(9) § 2 Abs. 3 in der Fassung des BGBl. II Nr. 11/2005 gilt auch für Amtshandlungen, die vor dem In-Kraft-Treten der Verordnung BGBl. II Nr. 11/2005 beantragt wurden. § 2 Abs. 3 in der Fassung des BGBl. II Nr. 460/2002 ist auf Amtshandlungen anzuwenden, die durch einen vor dem 1. Februar 2003 eingelangten Antrag veranlasst wurden.
 
 ## Anl. 1
 <!-- {"label":"Anl. 1","id":"NOR40166499","since":"2003-01-01","amended_by":"BGBl. II Nr. 460/2002"} -->
