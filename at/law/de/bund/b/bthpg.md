@@ -378,6 +378,15 @@ bis einschließlich 1. Oktober 1940 ............... 720.
 (3) Bläsern bleibt die Höhe ihrer bis zum 30. September 2000 erworbenen Anwartschaften auf Pensionsversorgung gewahrt.
 (4) Auf Bundestheaterbedienstete, die bis spätestens 30. Juni 2000 einen Antrag nach § 2a Abs. 1 gestellt haben und zu diesem Zeitpunkt bereits ihr 59. Lebensjahr vollendet haben, ist § 2a Abs. 1 in der am 30. September 2000 geltenden Fassung weiterhin anzuwenden.
 
+## § 18i
+<!-- {"label":"§ 18i","id":"NOR40031420","since":"2000-10-01","amended_by":"BGBl. I Nr. 87/2002"} -->
+
+§ 18i. (1) (Anm.: tritt mit 1. 1. 2001 in Kraft)
+(2) § 5 Abs. 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 87/2001 ist
+- 1. von Amts wegen auf Ruhegenüsse anzuwenden, die erstmals ab 1. Jänner 2002 gebühren, und
+- 2. auf Antrag auf Ruhegenüsse anzuwenden, die erstmals im Zeitraum zwischen 1. Oktober 2000 bis einschließlich 1. Dezember 2001 gebührten.
+Wird im Fall der Z 2 dem Antrag stattgegeben, so ist der Ruhegenuss rückwirkend ab dem Anfall neu zu bemessen und eine sich daraus ergebende Differenz im Rahmen der für Bundesbeamte geltenden Verjährungsbestimmungen nachzuzahlen.
+
 ## § 19
 <!-- {"label":"§ 19","id":"NOR12094453","since":"1958-09-01"} -->
 
