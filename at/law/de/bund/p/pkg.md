@@ -119,7 +119,7 @@ der Gerichtshof entscheidet im Verfahren außer Streitsachen.
 <!-- {"label":"§ 8","id":"NOR40026600","since":"2002-04-01","amended_by":"BGBl. I Nr. 9/2002"} -->
 
 **Konzession**
-§ 8. (1) Der Betrieb einer Pensionskasse bedarf der Konzession des Bundesministers für Finanzen. Die Konzession ist bei sonstiger Nichtigkeit schriftlich zu erteilen; sie kann mit entsprechenden Bedingungen und Auflagen versehen werden.
+§ 8. (1) Der Betrieb einer Pensionskasse bedarf der Konzession der FMA. Die Konzession ist bei sonstiger Nichtigkeit schriftlich zu erteilen; sie kann mit entsprechenden Bedingungen und Auflagen versehen werden.
 (2) Der Antrag auf Erteilung einer Konzession hat alle zur Feststellung des maßgeblichen Sachverhaltes erforderlichen Angaben zu enthalten, insbesondere über:
 - 1. den Sitz;
 - 2. die Satzung;
@@ -666,7 +666,7 @@ Veranlagungs- und Risikogemeinschaften zur Gesamtanzahl der Veranlagungs- und Ri
 <!-- {"label":"§ 36","id":"NOR40028180","since":"2002-04-01","amended_by":"BGBl. I Nr. 9/2002"} -->
 
 **Anzeigepflichten**
-§ 36. (1) Die Pensionskasse hat dem Bundesminister für Finanzen unverzüglich schriftlich anzuzeigen:
+§ 36. (1) Die Pensionskasse hat der FMA unverzüglich schriftlich anzuzeigen:
 - 1. Die Verlegung des Sitzes der Pensionskasse;
 - 2. jede Satzungsänderung;
 - 3. jede Änderung der Voraussetzungen gemäß § 9 Z 9 bis 12 und 15 bei Mitgliedern des Vorstandes;
@@ -678,7 +678,7 @@ Veranlagungs- und Risikogemeinschaften zur Gesamtanzahl der Veranlagungs- und Ri
 - 9. jede Kündigung eines Pensionskassenvertrages gemäß § 17 Abs. 1 sowie jeden Wechsel der Pensionskasse gemäß § 17 Abs. 3;
 - 10. jede Beauftragung oder jeden Entzug der Beauftragung einer Depotbank;
 - 11. Umstände, die eine Gefährdung der Erfüllung der auf Grund der Pensionskassenverträge zu erbringenden Leistungen bewirken können, insbesondere nachhaltige Wertminderungen der den Veranlagungs- und Risikogemeinschaften zugeordneten Vermögenswerte.
-(2) Die Pensionskassen haben binnen drei Wochen nach den Stichtagen 31. März, 30. Juni und 30. September dem Bundesministerium für Finanzen das tatsächliche Vorhandensein von mindestens 90 vH der zu einer Veranlagungs- und Risikogemeinschaft gehörigen Vermögenswerte (Anlage 2 zu § 30, Formblatt A, Aktiva, Pos. I. - X.) jeweils zu diesen Stichtagen nachzuweisen.
+(2) Die Pensionskassen haben binnen drei Wochen nach den Stichtagen 31. März, 30. Juni und 30. September der FMA das tatsächliche Vorhandensein von mindestens 90 vH der zu einer Veranlagungs- und Risikogemeinschaft gehörigen Vermögenswerte (Anlage 2 zu § 30, Formblatt A, Aktiva, Pos. I. - X.) jeweils zu diesen Stichtagen nachzuweisen.
 (3) Abweichend von Abs. 2 muß bei Veranlagungen gemäß § 25 Abs. 1 Z 1 lit. b sublit. aa und Z 3 in bezug auf im Inland gelegene Grundstücke und Gebäude der Nachweis nur jeweils zum Stichtag 30. Juni erbracht werden.
 
 ## § 37
