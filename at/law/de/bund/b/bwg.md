@@ -46,7 +46,7 @@ sofern der Handel nicht für das Privatvermögen erfolgt.
 - 18. die Vermittlung von Geschäften nach
   - a) Z 1, ausgenommen durch Unternehmen der Vertragsversicherung;
   - b) Z 3 ausgenommen die im Rahmen der Gewerbe der Immobilienmakler und der Vermittlung von Personalkrediten, Hypothekarkrediten und Vermögensberatung vorgenommene Vermittlung von Hypothekar- und Personalkrediten;
-  - c) Z 7 lit. b, soweit diese das Devisengeschäft betrifft;
+  - c) Z 7 lit. a, soweit diese das Devisengeschäft betrifft;
   - d) Z 8.
 - 19. die Erbringung folgender Dienstleistungen in bezug auf Finanzinstrumente, sofern diese Dienstleistungen das Halten von Geld, Wertpapieren oder sonstigen Instrumenten nicht umfassen, sodaß der Erbringer der Dienstleistungen diesbezüglich zu keiner Zeit Schuldner seiner Kunden werden kann (Finanzdienstleistungsgeschäft):
   - a) die Beratung über die Veranlagung von Kundenvermögen;
@@ -54,7 +54,7 @@ sofern der Handel nicht für das Privatvermögen erfolgt.
   - c) die Vermittlung von Geschäftsgelegenheiten zum Erwerb oder zur Veräußerung von einem oder mehrerer der in Z 7 lit. b bis f genannten Instrumente;
 (2) Ein Finanzinstitut ist, wer kein Kreditinstitut im Sinne des Abs. 1 ist und berechtigt ist, eine oder mehrere der folgenden Tätigkeiten gewerbsmäßig durchzuführen, sofern er diese als Haupttätigkeit betreibt:
 - 1. Der Abschluß von Leasingverträgen (Leasinggeschäft);
-- 2. der schaltermäßige Ankauf von ausländischen Zahlungsmitteln (zB Geldsorten, Schecks, Reisekreditbriefen und Anweisungen) und der schaltermäßige Verkauf von ausländischen Geldsorten und Schilling-Reiseschecks (Wechselstubengeschäft);
+- 2. der schaltermäßige Ankauf von ausländischen Zahlungsmitteln (zB Geldsorten, Schecks, Reisekreditbriefen und Anweisungen) und der schaltermäßige Verkauf von ausländischen Geldsorten sowie von Reiseschecks (Wechselstubengeschäft);
 - 3. die Beratung von Unternehmen über die Kapitalstruktur, die industrielle Strategie und in damit verbundenen Fragen sowie die Beratung und die Erbringung von Dienstleistungen auf dem Gebiet der Zusammenschlüsse und Übernahme von Unternehmen;
 - 4. (Anm.: aufgehoben durch BGBl. Nr. 753/1996)
 - 5. die Erteilung von Handelsauskünften;
