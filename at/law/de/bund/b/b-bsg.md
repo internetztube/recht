@@ -689,11 +689,11 @@ Umkleideräume müssen nur dann vorhanden sein, wenn ein Wechsel der Bekleidung 
 (6) Der Leiter der vorgesetzten Dienststelle (Zentralstelle) entscheidet auf der Grundlage der erstellten Befunde und Beurteilungen möglichst nach Anhörung des Arztes, der die Untersuchung durchgeführt hat, und des zuständigen Arbeitsinspektorates; diese, sowie der betroffene Bedienstete, sind von den Entscheidungen des Leiters der vorgesetzten Dienststelle (Zentralstelle) zu verständigen.
 
 ## § 56
-<!-- {"label":"§ 56","id":"NOR12117090","since":"1999-06-01"} -->
+<!-- {"label":"§ 56","id":"NOR40010279","since":"2000-04-01","amended_by":"BGBl. I Nr. 94/2000"} -->
 
 **Ermächtigung der Ärzte**
-§ 56. (1) Eignungs- und Folgeuntersuchungen sowie wiederkehrende Untersuchungen der Hörfähigkeit und sonstige besondere Untersuchungen, für die die Voraussetzungen des § 56 Abs. 6 ASchG zutreffen, sind von hiezu vom Bundesminister für Arbeit, Gesundheit und Soziales gemäß § 56 ASchG ermächtigten Ärzten durchzuführen und zu beurteilen.
-(2) Der Bundesminister für Arbeit, Gesundheit und Soziales hat eine Liste der ermächtigten Ärzte auf Anfrage den Dienststellenleitern und sonstigen Bundesbediensteten zu übermitteln. Die Liste hat zu enthalten: Namen, Anschrift und Telefonnummer der Ärzte sowie die Art der Untersuchung, für die eine Ermächtigung vorliegt.
+§ 56. (1) Eignungs- und Folgeuntersuchungen sowie wiederkehrende Untersuchungen der Hörfähigkeit und sonstige besondere Untersuchungen, für die die Voraussetzungen des § 56 Abs. 6 ASchG zutreffen, sind von hiezu vom Bundesminister für Wirtschaft und Arbeit gemäß § 56 ASchG ermächtigten Ärzten durchzuführen und zu beurteilen.
+(2) Der Bundesminister für Wirtschaft und Arbeit hat eine Liste der ermächtigten Ärzte auf Anfrage den Dienststellenleitern und sonstigen Bundesbediensteten zu übermitteln. Die Liste hat zu enthalten: Namen, Anschrift und Telefonnummer der Ärzte sowie die Art der Untersuchung, für die eine Ermächtigung vorliegt.
 
 ## § 57
 <!-- {"label":"§ 57","id":"NOR12117091","since":"1999-06-01"} -->
@@ -773,13 +773,13 @@ Umkleideräume müssen nur dann vorhanden sein, wenn ein Wechsel der Bekleidung 
 (7) Der Dienstgeber hat ein Verzeichnis jener Bediensteten zu führen, die Tätigkeiten im Sinne der Abs. 2 bis 5 durchführen. Dieses Verzeichnis muß auch Angaben über den Nachweis der Fachkenntnisse enthalten. Das Verzeichnis ist stets auf dem aktuellen Stand zu halten.
 
 ## § 63
-<!-- {"label":"§ 63","id":"NOR12117097","since":"1999-06-01"} -->
+<!-- {"label":"§ 63","id":"NOR40010280","since":"2000-04-01","amended_by":"BGBl. I Nr. 94/2000"} -->
 
 **Nachweis der Fachkenntnisse**
 § 63. (1) Der Nachweis der Fachkenntnisse gemäß § 62 ist
 - 1. durch ein Zeugnis einer hiefür in Betracht kommenden Unterrichtsanstalt,
-- 2. durch ein Zeugnis einer anderen Einrichtung, die hiezu vom Bundesminister für Arbeit, Gesundheit und Soziales gemäß § 63 Abs. 2 ASchG ermächtigt wurde,
-- 3. durch ein Zeugnis einer anderen Einrichtung, die hiezu vom Bundesminister für Wissenschaft und Verkehr ermächtigt wurde, wenn diese Einrichtung oder deren Betreiber der Aufsicht der Verkehrs-Arbeitsinspektion unterliegt oder
+- 2. durch ein Zeugnis einer anderen Einrichtung, die hiezu vom Bundesminister für Wirtschaft und Arbeit gemäß § 63 Abs. 2 ASchG ermächtigt wurde,
+- 3. durch ein Zeugnis einer anderen Einrichtung, die hiezu vom Bundesminister für Verkehr, Innovation und Technologie ermächtigt wurde, wenn diese Einrichtung oder deren Betreiber der Aufsicht der Verkehrs-Arbeitsinspektion unterliegt oder
 - 4. im Bereich der Bundesministerien für Landesverteidigung und für Inneres durch erfolgreiche Absolvierung einer ressortinternen Ausbildung, die der Ausbildung einer der Einrichtungen nach Z 1 bis 3 gleichwertig ist,
 zu erbringen.
 (2) Bei der Beurteilung der Verläßlichkeit nach diesem Bundesgesetz ist § 8 des Waffengesetzes 1996, BGBl. I Nr. 12/1997, anzuwenden, wobei auch entsprechend schwerwiegende Verwaltungsübertretungen zu berücksichtigen sind.
@@ -901,7 +901,7 @@ zu erbringen.
 - 6. die Tätigkeiten und Bedingungen, bei denen Arbeitskleidung zur Verfügung gestellt werden muß.
 
 ## § 73
-<!-- {"label":"§ 73","id":"NOR12117107","since":"1999-06-01"} -->
+<!-- {"label":"§ 73","id":"NOR40010281","since":"2000-04-01","amended_by":"BGBl. I Nr. 94/2000"} -->
 
 **7. Abschnitt**
 **Präventivdienste**
@@ -909,8 +909,8 @@ zu erbringen.
 § 73. (1) Der Dienstgeber hat für die unter den Geltungsbereich dieses Bundesgesetzes fallenden Dienststellen Sicherheitsfachkräfte zu bestellen. Diese Verpflichtung kann erfüllt werden:
 - 1. durch Beschäftigung von Sicherheitsfachkräften im Rahmen eines Dienstverhältnisses (eigene Sicherheitsfachkräfte) oder
 - 2. durch Inanspruchnahme externer Sicherheitsfachkräfte oder
-- 3. durch Inanspruchnahme eines sicherheitstechnischen Zentrums gemäß § 75 ASchG, das in der aktuellen Liste der sicherheitstechnischen Zentren des Bundesministers für Arbeit, Gesundheit und Soziales enthalten ist.
-(2) Als Sicherheitsfachkräfte dürfen nur Personen bestellt werden, die die erforderlichen Fachkenntnisse in Form einer vom Bundesminister für Arbeit, Gesundheit und Soziales gemäß § 74 ASchG anerkannten Fachausbildung nachweisen.
+- 3. durch Inanspruchnahme eines sicherheitstechnischen Zentrums gemäß § 75 ASchG, das in der aktuellen Liste der sicherheitstechnischen Zentren des Bundesministers für Wirtschaft und Arbeit enthalten ist.
+(2) Als Sicherheitsfachkräfte dürfen nur Personen bestellt werden, die die erforderlichen Fachkenntnisse in Form einer vom Bundesminister für Wirtschaft und Arbeit gemäß § 74 ASchG anerkannten Fachausbildung nachweisen.
 (3) (Verfassungsbestimmung) Sicherheitsfachkräfte sind bei Anwendung ihrer Fachkunde weisungsfrei.
 (4) Der Dienstgeber ist verpflichtet, den Sicherheitsfachkräften das für die Durchführung ihrer Aufgaben notwendige Hilfspersonal sowie die erforderlichen Räume, Ausstattung und Mittel zur Verfügung zu stellen.
 (5) Bei Inanspruchnahme eines sicherheitstechnischen Zentrums nach § 75 ASchG entfällt die Verpflichtung des Dienstgebers zur Beistellung des Hilfspersonals, der Ausstattung und der Mittel. Bei Inanspruchnahme externer Sicherheitsfachkräfte entfällt diese Verpflichtung des Dienstgebers insoweit, als die externen Sicherheitsfachkräfte nachweislich das erforderliche Hilfspersonal, die erforderliche Ausstattung und die erforderlichen Mittel beistellen.
@@ -960,11 +960,11 @@ Stunden.
 - 9. die Koordination der Tätigkeit mehrerer Sicherheitsfachkräfte.
 
 ## § 76
-<!-- {"label":"§ 76","id":"NOR12117110","since":"1999-06-01"} -->
+<!-- {"label":"§ 76","id":"NOR40010282","since":"2000-04-01","amended_by":"BGBl. I Nr. 94/2000"} -->
 
 **Arbeitsmedizinische Betreuung**
 § 76. (1) Der Dienstgeber hat für die unter den Geltungsbereich dieses Bundesgesetzes fallenden Dienststellen eine arbeitsmedizinische Betreuung einzurichten.
-(2) Die arbeitsmedizinische Betreuung hat durch arbeitsmedizinische Zentren gemäß § 80 ASchG, die in der aktuellen Liste der arbeitsmedizinischen Zentren des Bundesministers für Arbeit, Gesundheit und Soziales enthalten sind, zu erfolgen.
+(2) Die arbeitsmedizinische Betreuung hat durch arbeitsmedizinische Zentren gemäß § 80 ASchG, die in der aktuellen Liste der arbeitsmedizinischen Zentren des Bundesministers für Wirtschaft und Arbeit enthalten sind, zu erfolgen.
 
 ## § 77
 <!-- {"label":"§ 77","id":"NOR12117111","since":"1999-06-01"} -->
@@ -1120,26 +1120,26 @@ Stunden.
 (7) Die Erzeuger, Vertreiber und akkreditierten Stellen sind verpflichtet, den Verlangen im Sinne des Abs. 7 zu entsprechen. Für die Ablichtung und Übermittlung der Unterlagen gebührt kein Ersatz der Aufwendungen.
 
 ## § 90
-<!-- {"label":"§ 90","id":"NOR12117124","since":"1999-06-01"} -->
+<!-- {"label":"§ 90","id":"NOR40010819","since":"2000-04-01","amended_by":"BGBl. I Nr. 94/2000"} -->
 
 **Sofortmaßnahmen bei offenbar gefährdenden Mißständen**
-§ 90. (1) In Fällen unmittelbar drohender Gefahr für Leben oder Gesundheit von Bediensteten hat das Arbeitsinspektorat den Dienststellenleiter oder dessen Bevollmächtigten aufzufordern, unverzüglich die Herstellung des Zustandes zu veranlassen, der den Bestimmungen dieses Bundesgesetzes und der dazu erlassenen Verordnungen entspricht und erforderlichenfalls die Unterlassung der Beschäftigung von Bediensteten oder die gänzliche oder teilweise Schließung der Dienststelle, Arbeitsstätte oder auswärtigen Arbeitsstelle, die Stillegung von Maschinen oder sonstige Sicherheitsmaßnahmen zu verlangen. Fällt die Beseitigung des Mißstandes in den Aufgabenbereich des staatlichen Hochbaues, so ist diese Aufforderung (dieses Verlangen) auch an die für diese Aufgabe zuständige nachgeordnete Dienststelle des Bundesministeriums für wirtschaftliche Angelegenheiten zu richten.
-(2) Wird dieser Aufforderung (diesem Verlangen) nicht entsprochen, so hat das Arbeitsinspektorat den Mißstand jener Dienststelle, die der überprüften Dienststelle unmittelbar übergeordnet ist, und dem zuständigen Leiter der Zentralstelle schriftlich bekanntzugeben. Eine Ausfertigung dieser Bekanntgabe ist dem bei der überprüften Dienststelle eingerichteten zuständigen Organ der Personalvertretung und - sofern es sich um Mißstände handelt, deren Beseitigung in den Wirkungsbereich des Bundesministeriums für wirtschaftliche Angelegenheiten fällt - dem Bundesministerium für wirtschaftliche Angelegenheiten zu übermitteln.
+§ 90. (1) In Fällen unmittelbar drohender Gefahr für Leben oder Gesundheit von Bediensteten hat das Arbeitsinspektorat den Dienststellenleiter oder dessen Bevollmächtigten aufzufordern, unverzüglich die Herstellung des Zustandes zu veranlassen, der den Bestimmungen dieses Bundesgesetzes und der dazu erlassenen Verordnungen entspricht und erforderlichenfalls die Unterlassung der Beschäftigung von Bediensteten oder die gänzliche oder teilweise Schließung der Dienststelle, Arbeitsstätte oder auswärtigen Arbeitsstelle, die Stillegung von Maschinen oder sonstige Sicherheitsmaßnahmen zu verlangen. Fällt die Beseitigung des Mißstandes in den Aufgabenbereich des staatlichen Hochbaues, so ist diese Aufforderung (dieses Verlangen) auch an die für diese Aufgabe zuständige nachgeordnete Dienststelle des Bundesministeriums für Wirtschaft und Arbeit zu richten.
+(2) Wird dieser Aufforderung (diesem Verlangen) nicht entsprochen, so hat das Arbeitsinspektorat den Mißstand jener Dienststelle, die der überprüften Dienststelle unmittelbar übergeordnet ist, und dem zuständigen Leiter der Zentralstelle schriftlich bekanntzugeben. Eine Ausfertigung dieser Bekanntgabe ist dem bei der überprüften Dienststelle eingerichteten zuständigen Organ der Personalvertretung und - sofern es sich um Mißstände handelt, deren Beseitigung in den Wirkungsbereich des Bundesministeriums für Wirtschaft und Arbeit fällt - dem Bundesministerium für Wirtschaft und Arbeit zu übermitteln.
 
 ## § 91
-<!-- {"label":"§ 91","id":"NOR12117125","since":"1999-06-01"} -->
+<!-- {"label":"§ 91","id":"NOR40010820","since":"2000-04-01","amended_by":"BGBl. I Nr. 94/2000"} -->
 
 **Bekanntgabe von Beanstandungen und Maßnahmen, Empfehlungen**
 § 91. (1) Stellt die Arbeitsinspektion eine Verletzung der Bestimmungen dieses Bundesgesetzes oder einer der dazu erlassenen Verordnung fest, so ist der Dienststellenleiter oder sein Bevollmächtigter nach Möglichkeit im erforderlichen Umfang mit dem Ziel einer möglichst wirksamen Umsetzung des Bundesbedienstetenschutzes zu beraten und hat das Arbeitsinspektorat den Dienststellenleiter schriftlich aufzufordern, innerhalb einer angemessenen Frist den den Rechtsvorschriften und den empfohlenen Maßnahmen entsprechenden Zustand herzustellen. Eine Ablichtung der Aufforderung ist dem zuständigen Organ der Personalvertretung zur Kenntnis zu übermitteln. Den Sicherheitsvertrauenspersonen sowie den Sicherheitsfachkräften und den Arbeitsmedizinern ist eine Ablichtung der Aufforderung zur Kenntnis zu übermitteln, soweit deren Aufgabenbereich berührt ist.
 (2) Wird der Aufforderung nach Abs. 1 innerhalb der festgelegten Frist nicht entsprochen, so hat das Arbeitsinspektorat die Beanstandungen und die empfohlenen Maßnahmen dem zuständigen Leiter der Zentralstelle bekanntzugeben und hierüber den Leiter der überprüften Dienststelle, das zuständige Organ der Personalvertretung und, soweit deren Aufgabenbereich berührt ist, die Sicherheitsvertrauenspersonen, die Sicherheitsfachkräfte und die Arbeitsmediziner zu verständigen.
 (3) Der zuständige Leiter der Zentralstelle hat zu den mitgeteilten Beanstandungen und empfohlenen Maßnahmen ehestmöglich unter Bekanntgabe der allenfalls bereits getroffenen Maßnahmen Stellung zu nehmen.
-(4) Handelt es sich bei den Beanstandungen um Mißstände, deren Beseitigung in den Wirkungsbereich des Bundesministeriums für wirtschaftliche Angelegenheiten fällt, so hat der Dienststellenleiter eine Stellungnahme der für die Aufgaben des staatlichen Hochbaues in dieser Dienststelle zuständigen nachgeordneten Dienststelle des Bundesministeriums für wirtschaftliche Angelegenheiten einzuholen und diese Stellungnahme dem zuständigen Leiter der Zentralstelle bekanntzugeben und darüber das zuständige Arbeitsinspektorat zu verständigen.
+(4) Handelt es sich bei den Beanstandungen um Mißstände, deren Beseitigung in den Wirkungsbereich des Bundesministeriums für Wirtschaft und Arbeit fällt, so hat der Dienststellenleiter eine Stellungnahme der für die Aufgaben des staatlichen Hochbaues in dieser Dienststelle zuständigen nachgeordneten Dienststelle des Bundesministeriums für Wirtschaft und Arbeit einzuholen und diese Stellungnahme dem zuständigen Leiter der Zentralstelle bekanntzugeben und darüber das zuständige Arbeitsinspektorat zu verständigen.
 
 ## § 92
-<!-- {"label":"§ 92","id":"NOR12117126","since":"1999-06-01"} -->
+<!-- {"label":"§ 92","id":"NOR40010283","since":"2000-04-01","amended_by":"BGBl. I Nr. 94/2000"} -->
 
 **Berichte**
-§ 92. Die Arbeitsinspektorate haben zu Jahresbeginn dem Bundesminister für Arbeit, Gesundheit und Soziales Bericht über ihre Tätigkeit und ihre Wahrnehmungen im vorangegangenen Jahr auf dem Gebiete des Bundesbedienstetenschutzes zu erstatten. Diese Berichte sind vom Bundesminister für Arbeit, Gesundheit und Soziales in zusammenfassender Darstellung im Wege der Bundesregierung dem Nationalrat vorzulegen. Den Berichten ist eine Dringlichkeitsreihung der auf Grund der Beanstandungen zu treffenden Maßnahmen anzuschließen.
+§ 92. Die Arbeitsinspektorate haben zu Jahresbeginn dem Bundesminister für Wirtschaft und Arbeit Bericht über ihre Tätigkeit und ihre Wahrnehmungen im vorangegangenen Jahr auf dem Gebiete des Bundesbedienstetenschutzes zu erstatten. Diese Berichte sind vom Bundesminister für Wirtschaft und Arbeit in zusammenfassender Darstellung im Wege der Bundesregierung dem Nationalrat vorzulegen. Den Berichten ist eine Dringlichkeitsreihung der auf Grund der Beanstandungen zu treffenden Maßnahmen anzuschließen.
 
 ## § 93
 <!-- {"label":"§ 93","id":"NOR12117127","since":"1999-06-01"} -->
@@ -1229,12 +1229,12 @@ ADSV.
 - 9. die Verordnung über die Aufstellung und den Betrieb von Dampfkesseln - ABV, BGBl. Nr. 353/1995.
 
 ## § 99
-<!-- {"label":"§ 99","id":"NOR12117133","since":"1999-06-01"} -->
+<!-- {"label":"§ 99","id":"NOR40010821","since":"2000-04-01","amended_by":"BGBl. I Nr. 94/2000"} -->
 
 **Allgemeine Übergangsbestimmungen betreffend Arbeitsstoffe**
 § 99. (1) § 41 Abs. 2 bis 6 tritt mit 1. Juli 1999 in Kraft. Die Umsetzung der in § 41 Abs. 2 bis 6 festgelegten Verpflichtungen muß spätestens mit 31. Dezember 2000 fertiggestellt sein. § 42 Abs. 6 tritt erst mit Inkrafttreten einer Verordnung nach diesem Bundesgesetz, die die Meldung von biologischen Arbeitsstoffen regelt, in Kraft.
 (2) § 44 Abs. 2 und 5 tritt erst mit Inkrafttreten einer Verordnung nach diesem Bundesgesetz, die die Kennzeichnung von gefährlichen Arbeitsstoffen regelt, in Kraft.
-(3) Bis zum Inkrafttreten einer Verordnung nach diesem Bundesgesetz über Grenzwerte gelten die gemäß § 16 Abs. 2 der Allgemeinen Arbeitnehmerschutzverordnung in den Amtlichen Nachrichten des Bundesministeriums für Arbeit, Gesundheit und Soziales „Arbeit - Gesundheit - Soziales“, Sondernummer 2/1993 vom 28. Dezember 1994, verlautbarten Grenzwerte als Grenzwerte im Sinne des § 45.
+(3) Bis zum Inkrafttreten einer Verordnung nach diesem Bundesgesetz über Grenzwerte gelten die gemäß § 16 Abs. 2 der Allgemeinen Arbeitnehmerschutzverordnung in den Amtlichen Nachrichten des Bundesministeriums für Wirtschaft und Arbeit „Arbeit - Gesundheit - Soziales”, Sondernummer 2/1993 vom 28. Dezember 1994, verlautbarten Grenzwerte als Grenzwerte im Sinne des § 45.
 (4) § 46 tritt erst mit Inkrafttreten einer Verordnung nach diesem Bundesgesetz, die Messungen gemäß § 48 Abs. 1 Z 4 regelt, in Kraft.
 (5) Bis zum Inkrafttreten einer Verordnung nach diesem Bundesgesetz zur Durchführung des 4. Abschnittes gelten die nachstehend angeführten Bestimmungen der Allgemeinen Arbeitnehmerschutzverordnung (AAV) als Bundesgesetz: Für Schutzmaßnahmen gegen Gase, Dämpfe, Schwebstoffe und sonstige Beeinträchtigungen gilt § 16 Abs. 3 bis 11, für Arbeiten mit gesundheitsgefährdenden Arbeitsstoffen § 52 Abs. 3 bis 6, für Arbeiten mit infektiösen Arbeitsstoffen § 53 Abs. 1 bis 8, für Arbeiten mit brandgefährlichen und explosionsgefährlichen Arbeitsstoffen § 54 Abs. 2 bis 9, für den Ersatz und das Verbot von Arbeitsstoffen und Arbeitsverfahren und die Verwendungsbeschränkungen § 55 Abs. 2 bis 10 und für die Lagerung von besonderen Arbeitsstoffen § 65 AAV.
 
@@ -1332,8 +1332,8 @@ ADSV.
 (3) Verordnungen auf Grund dieses Bundesgesetzes können bereits vor dem in Abs. 1 und 2 genannten Zeitpunkt erlassen werden, sie treten aber frühestens mit diesem Zeitpunkt in Kraft.
 
 ## § 108
-<!-- {"label":"§ 108","id":"NOR12117142","since":"1999-06-01"} -->
+<!-- {"label":"§ 108","id":"NOR40010285","since":"2000-04-01","amended_by":"BGBl. I Nr. 94/2000"} -->
 
 **Vollziehung**
 § 108. (1) Mit der Vollziehung dieses Bundesgesetzes ist, soweit im folgenden nicht anderes bestimmt ist, die Bundesregierung, in Angelegenheiten jedoch, die nur den Wirkungsbereich eines Bundesministeriums betreffen, dieser Bundesminister betraut.
-(2) Mit der Vollziehung der die Tätigkeit der Organe der Arbeitsinspektion regelnden Bestimmungen dieses Bundesgesetzes ist der Bundesminister für Arbeit, Gesundheit und Soziales betraut.
+(2) Mit der Vollziehung der die Tätigkeit der Organe der Arbeitsinspektion regelnden Bestimmungen dieses Bundesgesetzes ist der Bundesminister für Wirtschaft und Arbeit betraut.
