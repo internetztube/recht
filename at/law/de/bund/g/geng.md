@@ -232,3 +232,12 @@ Durch dieses Bundesgesetz werden für Genossenschaften geltende Bestimmungen in 
 
 **(Anm.: aus BGBl. Nr. 81/1974, zu den §§ 55, 78 und 79, RGBl. Nr. 70/1873)**
 § 3. Der Art. I Z 9 bis 11 gilt nicht für Genossenschaften, die vor dem Inkrafttreten dieses Bundesgesetzes aufgelöst worden, und für Genossenschafter, die vor diesem Zeitpunkt ausgeschieden sind. Auf sie sind die diesbezüglichen bisherigen Bestimmungen anzuwenden.
+
+## Art. 35
+<!-- {"label":"Art. 35","id":"NOR12160140","since":"1976-04-01"} -->
+
+**Artikel XXXV**
+**(Anm.: aus BGBl. Nr. 91/1976, zu § 87, RGBl. Nr. 70/1873)**
+1. Dieses Bundesgesetz tritt, soweit im folgenden nicht anderes bestimmt wird, mit dem 1. April 1976 in Kraft.
+2. Die Art. III, IV, V, VI Z 2, VIII, IX, XI Z 2, 3 und 4, XII Z 2, XVIII, XIX, XX Z 3, XXV, XXVIII, XXXI Z 2, XXXIII Z 2 und 3 sind auf Verhalten nicht anzuwenden, die vor Inkrafttreten dieses Bundesgesetzes gesetzt worden sind.
+(Anm.: Z 3 10 betreffen Übergangsrecht zu verschiedenen Artikeln der Sammelnovelle, BGBl. Nr. 91/1976.)
