@@ -13,7 +13,7 @@ language_status: "official"
 # Arbeitskräfteüberlassungsgesetz
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR12107373","since":"1993-07-01","amended_by":"BGBl. Nr. 460/1993"} -->
+<!-- {"label":"§ 1","id":"NOR12108739","since":"1994-07-01","amended_by":"BGBl. Nr. 314/1994"} -->
 
 **Abschnitt I**
 **Allgemeine Bestimmungen**
@@ -33,7 +33,7 @@ die überlassenen Arbeitskräfte als Fachkräfte erforderlich sind und der Wert 
 - 5. die Überlassung von Arbeitskräften zwischen Konzernunternehmen innerhalb eines Konzerns im Sinne des § 15 des Aktiengesetzes 1965, BGBl. Nr. 98, und des § 115 des Gesetzes über Gesellschaften mit beschränkter Haftung, RGBl. Nr. 58/1906, sofern die Überlassung nicht zum Betriebszweck des überlassenden Unternehmens gehört;
 - 6. die Überlassung von Arbeitskräften im Rahmen sozialer Dienste öffentlicher oder öffentlich geförderter Einrichtungen;
 - 7. die Überlassung von Arbeitskräften bei der Entwicklungshilfe nach dem Entwicklungshilfegesetz, BGBl. Nr. 474/1974.
-(3) Der Abschnitt III (§§ 10 bis 14) dieses Bundesgesetzes ist nur auf die konzessionspflichtige Überlassung von Arbeitskräften anzuwenden.
+(3) Der Abschnitt III (§§ 10 bis 14) dieses Bundesgesetzes ist nur auf die bewilligungspflichtige Überlassung von Arbeitskräften anzuwenden.
 (4) § 10 Abs. 1, 3 und 4 ist jedoch bei Überlassung von Arbeitskräften zwischen Konzernunternehmungen (Abs. 1 Z 5) anzuwenden, sofern die Überlassung nicht nur vorübergehend erfolgt.
 
 ## § 2
@@ -146,7 +146,7 @@ die überlassenen Arbeitskräfte als Fachkräfte erforderlich sind und der Wert 
 (2) Bei Endigung der Gewerbeberechtigung hat der Überlasser unverzüglich jede überlassene Arbeitskraft und jeden Beschäftiger nachweislich schriftlich zu informieren.
 
 ## § 13
-<!-- {"label":"§ 13","id":"NOR12103818","since":"1988-07-01"} -->
+<!-- {"label":"§ 13","id":"NOR12108740","since":"1994-07-01","amended_by":"BGBl. Nr. 314/1994"} -->
 
 **Aufzeichnungen**
 § 13. (1) Der Überlasser hat ab Aufnahme der Überlassungtätigkeit (Anm.: richtig: Überlassungstätigkeit) laufend Aufzeichnungen über die Überlassung von Arbeitskräften zu führen.
@@ -155,10 +155,11 @@ die überlassenen Arbeitskräfte als Fachkräfte erforderlich sind und der Wert 
 - 2. Namen der Beschäftiger und deren gesetzliche Interessenvertretung, bei Zugehörigkeit zur Landeskammer der gewerblichen Wirtschaft auch deren zuständige Fachgruppe nach der Fachgruppenordnung, BGBl. Nr. 223/1947,
 - 3. Beginn und Ende der Überlassungen für jede überlassene Arbeitskraft.
 (3) Der Überlasser hat die Aufzeichnungen gemäß Abs. 2 sowie die Ausfertigungen der Dienstzettel gemäß § 11 Abs. 4 und der Mitteilungen gemäß § 12 bis zum Ablauf von drei Jahren nach der letzten Eintragung aufzubewahren.
-(4) Der Überlasser hat dem zuständigen Landesarbeitsamt (§ 19 Abs. 1) einmal jährlich zum Stichtag Ende Juli folgende Daten, geordnet nach den gesetzlichen Interessenvertretungen und Fachgruppen der Beschäftiger, zu übermitteln:
+(4) Der Überlasser hat dem zuständigen Bundesamt für Soziales und Behindertenwesen (§ 19 Abs. 1) einmal jährlich zum Stichtag Ende Juli folgende Daten, geordnet nach den gesetzlichen Interessenvertretungen und Fachgruppen der Beschäftiger, zu übermitteln:
 - 1. Anzahl der überlassenen Arbeitskräfte, gegliedert nach Geschlecht, Staatsbürgerschaft, Arbeitern und Angestellten,
 - 2. Anzahl der Beschäftiger,
 - 3. Anzahl der laufenden Überlassungen, gegliedert nach ihrer bisherigen Dauer in solche bis einen Monat, bis drei Monate, bis sechs Monate, bis ein Jahr und über ein Jahr.
+(5) Die Bundesämter für Soziales und Behindertenwesen haben die Daten gemäß Abs. 4 dem Arbeitsmarktservice zur Verfügung zu stellen.
 
 ## § 14
 <!-- {"label":"§ 14","id":"NOR12103819","since":"1988-07-01"} -->
@@ -169,12 +170,12 @@ die überlassenen Arbeitskräfte als Fachkräfte erforderlich sind und der Wert 
 (3) Bei Insolvenz des Überlassers entfällt die Haftung des Beschäftigers als Bürge, wenn die überlassene Arbeitskraft Anspruch auf Insolvenz-Ausfallgeld nach dem Insolvenz-Entgeltsicherungsgesetz, BGBl. Nr. 324/1977, hat, soweit dadurch die Befriedigung der in Abs. 1 erwähnten Ansprüche tatsächlich gewährleistet ist.
 
 ## § 15
-<!-- {"label":"§ 15","id":"NOR12103820","since":"1988-07-01"} -->
+<!-- {"label":"§ 15","id":"NOR12108741","since":"1994-07-01","amended_by":"BGBl. Nr. 314/1994"} -->
 
 Abschnitt IV
 Gemeinsame Bestimmungen
 Verordnungsermächtigung
-§ 15. (1) Der Bundesminister für Arbeit und Soziales kann nach Anhörung des Beirates für Arbeitsmarktpolitik im Einvernehmen mit dem Bundesminister für wirtschaftliche Angelegenheiten durch Verordnung festlegen, daß für den Bereich bestimmter gesetzlicher Interessenvertretungen der Beschäftiger oder für bestimmte Fachgruppen
+§ 15. (1) Der Bundesminister für Arbeit und Soziales kann nach Anhörung der gesetzlichen Interessenvertretungen und der kollektivvertragsfähigen Berufsvereinigungen der Arbeitgeber und der Arbeitnehmer im Einvernehmen mit dem Bundesminister für wirtschaftliche Angelegenheiten durch Verordnung festlegen, daß für den Bereich bestimmter gesetzlicher Interessenvertretungen der Beschäftiger oder für bestimmte Fachgruppen
 - 1. die Beschäftigung von überlassenen Arbeitskräften im Betrieb eines Beschäftigers nur bis zu einem bestimmten Anteil
   - a) der unselbständig Beschäftigten,
   - b) der Arbeiter oder
@@ -205,35 +206,35 @@ des Betriebes zulässig ist;
 (7) Die Bewilligung nach Abs. 4 ist zu widerrufen, wenn die für die Erteilung wesentlichen Voraussetzungen nicht mehr vorliegen.
 
 ## § 17
-<!-- {"label":"§ 17","id":"NOR12103822","since":"1988-07-01"} -->
+<!-- {"label":"§ 17","id":"NOR12108742","since":"1994-07-01","amended_by":"BGBl. Nr. 314/1994"} -->
 
 **Anzeigepflicht**
-§ 17. Der Überlasser, der gemäß § 323a Abs. 2 Z 1 der Gewerbeordnung 1973 keine Konzession benötigt, hat die Überlassung von Arbeitskräften spätestens bis zum Ablauf des auf die erstmalige Überlassung folgenden Monates dem zuständigen Landesarbeitsamt anzuzeigen.
+§ 17. Der Überlasser, der gemäß § 257 Abs. 2 Z 1 der Gewerbeordnung 1994, BGBl. Nr. 194, nicht der Bewilligungspflicht unterliegt, hat die Überlassung von Arbeitskräften spätestens bis zum Ablauf des auf die erstmalige Überlassung folgenden Monates dem zuständigen Bundesamt für Soziales und Behindertenwesen anzuzeigen.
 
 ## § 18
-<!-- {"label":"§ 18","id":"NOR12103823","since":"1988-07-01"} -->
+<!-- {"label":"§ 18","id":"NOR12108748","since":"1994-07-01","amended_by":"BGBl. Nr. 314/1994"} -->
 
 **Untersagung**
-§ 18. (1) Die Überlassung von Arbeitskräften durch Überlasser, die keine Konzession gemäß § 323a der Gewerbeordnung 1973 benötigen, ist zu untersagen, wenn der Überlasser die ihm auf Grund des Arbeitskräfteüberlassungsgesetzes obliegenden Verpflichtungen, insbesondere gegenüber einer Arbeitskraft, erheblich oder wiederholt verletzt hat und trotz schriftlicher Androhung der Untersagung neuerlich verletzt.
+§ 18. (1) Die Überlassung von Arbeitskräften durch Überlasser, die gemäß § 257 Abs. 2 der Gewerbeordnung 1994 nicht der Bewilligungspflicht unterliegen, ist zu untersagen, wenn der Überlasser die ihm auf Grund des Arbeitskräfteüberlassungsgesetzes obliegenden Verpflichtungen, insbesondere gegenüber einer Arbeitskraft, erheblich oder wiederholt verletzt hat und trotz schriftlicher Androhung der Untersagung neuerlich verletzt.
 (2) Die Untersagung ist nur innerhalb von sechs Monaten ab dem Zeitpunkt zulässig, in dem die zuständige Behörde von dem Sachverhalt Kenntnis erhalten hat, welcher die Untersagung rechtfertigt.
 (3) Die Verträge zwischen dem Überlasser und den überlassenen Arbeitskräften werden durch die Untersagung der Überlassung von Arbeitskräften nicht berührt. Die Untersagung bildet jedoch für die überlassenen Arbeitskräfte binnen drei Monaten ab Kenntnis einen wichtigen, vom Überlasser verschuldeten Grund zur vorzeitigen Vertragsauflösung.
 
 ## § 19
-<!-- {"label":"§ 19","id":"NOR12103824","since":"1988-07-01"} -->
+<!-- {"label":"§ 19","id":"NOR12108743","since":"1994-07-01","amended_by":"BGBl. Nr. 314/1994"} -->
 
 **Zuständigkeit und Verfahren**
-§ 19. (1) Der Antrag auf Erteilung der Bewilligung der grenzüberschreitenden Überlassung von Arbeitskräften von Österreich in das Ausland ist bei dem nach dem Sitz des Betriebes zuständigen Landesarbeitsamt einzubringen. Über diesen Antrag sowie über die Untersagung der Überlassung von Arbeitskräften entscheidet das zuständige Landesarbeitsamt.
-(2) Vor der Entscheidung ist der beim Landesarbeitsamt gemäß § 44 des Arbeitsmarktförderungsgesetzes, BGBl. Nr. 31/1969, errichtete Verwaltungsausschuß anzuhören; im Falle der Untersagung der Überlassung von Arbeitskräften überdies das zuständige Arbeitsinspektorat oder die sonst zur Wahrnehmung des Arbeitnehmerschutzes zuständige Behörde.
-(3) Über Berufungen gegen Bescheide des Landesarbeitsamtes entscheidet der Bundesminister für Arbeit und Soziales.
+§ 19. (1) Der Antrag auf Erteilung der Bewilligung der grenzüberschreitenden Überlassung von Arbeitskräften von Österreich in das Ausland ist bei dem nach dem Sitz des Betriebes zuständigen Bundesamt für Soziales und Behindertenwesen einzubringen. Über diesen Antrag sowie über die Untersagung der Überlassung von Arbeitskräften entscheidet das zuständige Bundesamt für Soziales und Behindertenwesen.
+(2) Vor der Entscheidung sind die gesetzlichen Interessenvertretungen und die kollektivvertragsfähigen Berufsvereinigungen der Arbeitgeber und der Arbeitnehmer anzuhören; im Falle der Untersagung der Überlassung von Arbeitskräften überdies das zuständige Arbeitsinspektorat oder die sonst zur Wahrnehmung des Arbeitnehmerschutzes zuständige Behörde.
+(3) Über Berufungen gegen Bescheide des Bundesamtes für Soziales und Behindertenwesen entscheidet der Bundesminister für Arbeit und Soziales.
 (4) Berufungen gegen die Untersagung der Überlassung von Arbeitskräften haben keine aufschiebende Wirkung.
 (5) Der Antrag auf Erteilung der Bewilligung der grenzüberschreitenden Überlassung vom Ausland nach Österreich ist beim Bundesministerium für Arbeit und Soziales einzubringen. Über diesen Antrag sowie über den Widerruf der Bewilligung der grenzüberschreitenden Überlassung vom Ausland nach Österreich entscheidet der Bundesminister für Arbeit und Soziales im Einvernehmen mit dem Bundesminister für wirtschaftliche Angelegenheiten.
 (6) Vor der Entscheidung gemäß Abs. 5 sind die gesetzlichen Interessenvertretungen und die kollektivvertragsfähigen Berufungsvereinigungen der Arbeitgeber und der Arbeitnehmer anzuhören.
 
 ## § 20
-<!-- {"label":"§ 20","id":"NOR12103825","since":"1988-07-01"} -->
+<!-- {"label":"§ 20","id":"NOR12108744","since":"1994-07-01","amended_by":"BGBl. Nr. 314/1994"} -->
 
 **Überwachung und Auskunftspflicht**
-§ 20. (1) Der Bundesminister für Arbeit und Soziales, die Landesarbeitsämter und die Arbeitsämter sowie hinsichtlich der dem Arbeitnehmerschutz dienenden Bestimmungen die Arbeitsinspektorate und die sonst zur Wahrnehmung des Arbeitnehmerschutzes berufenen Behörden und hinsichtlich der sozialversicherungsrechtlichen Bestimmungen die Träger der Sozialversicherung sind zuständig, die Einhaltung der Vorschriften des Arbeitskräfteüberlassungsgesetzes zu überwachen.
+§ 20. (1) Der Bundesminister für Arbeit und Soziales und die Bundesämter für Soziales und Behindertenwesen sowie hinsichtlich der dem Arbeitnehmerschutz dienenden Bestimmungen die Arbeitsinspektorate und die sonst zur Wahrnehmung des Arbeitnehmerschutzes berufenen Behörden und hinsichtlich der sozialversicherungsrechtlichen Bestimmungen die Träger der Sozialversicherung sind zuständig, die Einhaltung der Vorschriften des Arbeitskräfteüberlassungsgesetzes zu überwachen.
 (2) Die Überlasser und die Beschäftiger von Arbeitskräften haben den im Abs. 1 genannten zuständigen Behörden und Sozialversicherungsträgern auf deren Verlangen
 - 1. alle für eine Überprüfung erforderlichen Auskünfte zu erteilen,
 - 2. die hiefür benötigten Unterlagen zur Einsicht vorzulegen und
@@ -241,10 +242,10 @@ des Betriebes zulässig ist;
 (3) Die Überlasser und die Beschäftiger haben den im Abs. 1 genannten zuständigen Behörden und Sozialversicherungsträgern Zutritt zum Betrieb und Einsicht in alle die Arbeitskräfteüberlassung betreffenden Unterlagen zu gewähren.
 
 ## § 21
-<!-- {"label":"§ 21","id":"NOR12103826","since":"1988-07-01"} -->
+<!-- {"label":"§ 21","id":"NOR12108745","since":"1994-07-01","amended_by":"BGBl. Nr. 314/1994"} -->
 
 **Amtshilfe**
-§ 21. (1) Alle Behörden und alle öffentlich-rechtlichen Körperschaften, insbesondere die gesetzlichen Interessenvertretungen der Arbeitgeber und der Arbeitnehmer und die Träger der Sozialversicherung, haben im Rahmen ihres Wirkungsbereiches den Bundesminister für Arbeit und Soziales, die Landesarbeitsämter, die Arbeitsämter, die Arbeitsinspektorate und die sonst zur Wahrnehmung des Arbeitnehmerschutzes berufenen Behörden bei der Erfüllung ihrer Aufgaben nach dem Arbeitskräfteüberlassungsgesetz zu unterstützen.
+§ 21. (1) Alle Behörden und alle öffentlich-rechtlichen Körperschaften, insbesondere die gesetzlichen Interessenvertretungen der Arbeitgeber und der Arbeitnehmer und die Träger der Sozialversicherung, haben im Rahmen ihres Wirkungsbereiches den Bundesminister für Arbeit und Soziales, die Bundesämter für Soziales und Behindertenwesen, die Arbeitsinspektorate und die sonst zur Wahrnehmung des Arbeitnehmerschutzes berufenen Behörden bei der Erfüllung ihrer Aufgaben nach dem Arbeitskräfteüberlassungsgesetz zu unterstützen.
 (2) Diese Unterstützung besteht insbesondere auch darin, daß sie den in Abs. 1 genannten zuständigen Behörden
 - 1. den Namen, die Geburtsdaten, die Anschrift, das Geschlecht, die Staatsbürgerschaft, den Beschäftigungsort, die Arbeits- und Vertragsbedingungen sowie die Pensions-, Unfall- und Krankenversicherungsdaten der überlassenen Arbeitskraft,
 - 2. den Namen, die Geburtsdaten, die Anschrift, den Betriebsgegenstand und den Sitz des Betriebes des Überlassers und
@@ -252,7 +253,7 @@ des Betriebes zulässig ist;
 übermitteln.
 
 ## § 22
-<!-- {"label":"§ 22","id":"NOR12103827","since":"1988-07-01"} -->
+<!-- {"label":"§ 22","id":"NOR12108746","since":"1994-07-01","amended_by":"BGBl. Nr. 314/1994"} -->
 
 **Strafbestimmungen**
 § 22. (1) Sofern die Tat nicht den Tatbestand einer in die Zuständigkeit der Gerichte fallenden strafbaren Handlung bildet, begeht eine Verwaltungsübertretung und ist von der Bezirksverwaltungsbehörde zu bestrafen
@@ -272,7 +273,7 @@ des Betriebes zulässig ist;
   - c) die Anfertigung von Abschriften, Auszügen oder Ablichtungen dieser Unterlagen verwehrt (§ 20 Abs. 2 Z 3),
   - d) den Zutritt zum Betrieb oder die Einsicht in die die Arbeitskräfteüberlassung betreffenden Unterlagen verwehrt (§ 20 Abs. 3).
 (2) Bei der Bemessung der Höhe der Geldstrafe nach Abs. 1 ist insbesondere auf den durch die Überlassung erzielten Ertrag oder sonstigen wirtschaftlichen Vorteil Bedacht zu nehmen.
-(3) Die Eingänge aus den gemäß Abs. 1 verhängten Geldstrafen fließen dem Reservefonds gemäß § 64 des Arbeitslosenversicherungsgesetzes 1977, BGBl. Nr. 609, zu.
+(3) Die Eingänge aus den gemäß Abs. 1 verhängten Geldstrafen fließen dem Arbeitsmarktservice zu.
 
 ## § 23
 <!-- {"label":"§ 23","id":"NOR12108747","since":"1994-04-29","amended_by":"BGBl. Nr. 314/1994"} -->
