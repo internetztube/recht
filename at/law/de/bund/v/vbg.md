@@ -1187,13 +1187,13 @@ Auszahlung der Jahresentlohnung und der Dienstzulagen
 (2) Abs. 1 gilt bei der Anwendung des § 8a Abs. 1 zweiter Satz für die Berechnung des monatlichen Teilbetrages der Dienstzulagen sinngemäß.
 
 ## § 45
-<!-- {"label":"§ 45","id":"NOR12104075","since":"1989-09-01","amended_by":"BGBl. Nr. 345/1989"} -->
+<!-- {"label":"§ 45","id":"NOR12110542","since":"1995-09-01","amended_by":"BGBl. Nr. 297/1995"} -->
 
 Vergütung für Mehrdienstleistung
 § 45. (1) Soweit die folgenden Absätze nicht anderes bestimmen, ist
 § 61 des Gehaltsgesetzes 1956 auf Vertragslehrer sinngemäß
 anzuwenden.
-(2) Ein teilbeschäftigter Vertragslehrer des Entlohnungsschemas I L kann, wenn der Unterricht sonst nicht sichergestellt ist, in einem seine vertraglich bestimmte Lehrverpflichtung überschreitenden Ausmaß zur Vertretung eines vorübergehend an der Erfüllung seiner lehramtlichen Pflichten oder seiner Erziehertätigkeit gehinderten Lehrers herangezogen werden. Soweit dadurch eine volle Lehrverpflichtung nicht überschritten wird, ist auf die Vergütung § 61 Abs. 9 Z 2 des Gehaltsgesetzes 1956 in Verbindung mit § 61 Abs. 9 Z 1 des Gehaltsgesetzes 1956 sinngemäß anzuwenden.
+(2) Ein teilbeschäftigter Vertragslehrer des Entlohnungsschemas I L kann, wenn der Unterricht sonst nicht sichergestellt ist, in einem seine vertraglich bestimmte Lehrverpflichtung überschreitenden Ausmaß zur Vertretung eines vorübergehend an der Erfüllung seiner lehramtlichen Pflichten oder seiner Erziehertätigkeit gehinderten Lehrers herangezogen werden. Soweit dadurch eine volle Lehrverpflichtung nicht überschritten wird, ist auf die Vergütung § 61 Abs. 13 Z 2 des Gehaltsgesetzes 1956 in Verbindung mit § 61 Abs. 13 Z 1 des Gehaltsgesetzes 1956 sinngemäß anzuwenden.
 (3) Ein Vertragslehrer des Entlohnungsschemas II L kann unter den Voraussetzungen des Abs. 2 erster Satz zur Vertretung herangezogen werden. Für jede Stunde einer solchen Vertretung gebührt ihm 1,92 vH der für eine entsprechende Jahreswochenstunde gebührenden Jahresentlohnung. Für die Berechnung dieser Vergütung sind Teuerungszulagen und die Dienstzulagen gemäß § 44a der Jahresentlohnung zuzurechnen.
 
 ## § 46
