@@ -12,6 +12,15 @@ language_status: "official"
 
 # Pflichtschulerhaltungs-Grundsatzgesetz
 
+## § 1
+<!-- {"label":"§ 1","id":"NOR12118171","since":"1993-07-31","amended_by":"BGBl. Nr. 515/1993"} -->
+
+**Abschnitt I.**
+Für die Gesetzgebung der Länder auf dem Gebiete der Errichtung, Erhaltung, Auflassung und der Sprengel der öffentlichen Pflichtschulen und der öffentlichen Schülerheime, die ausschließlich oder vorwiegend für Schüler von Pflichtschulen bestimmt sind, werden folgende Grundsätze aufgestellt:
+§ 1. (1) Öffentliche Pflichtschulen im Sinne dieses Bundesgesetzes sind die vom gesetzlichen Schulerhalter errichteten und erhaltenen Volks-, Haupt- und Sonderschulen, Polytechnischen Lehrgänge sowie Berufsschulen einschließlich der hauswirtschaftlichen Berufsschulen jedoch mit Ausnahme der land- und forstwirtschaftlichen Berufsschulen; öffentliche Schülerheime im Sinne dieses Bundesgesetzes sind die vom gesetzlichen Heimerhalter errichteten und erhaltenen Schülerheime, die ausschließlich oder vorwiegend für Schüler von Pflichtschulen bestimmt sind; nicht darunter fallen öffentliche Übungsschulen und öffentliche Übungsschülerheime, die einer öffentlichen Schule zum Zwecke lehrplanmäßig vorgesehener Übungen eingegliedert sind, sowie öffentliche Schülerheime, die ausschließlich oder vorwiegend für Schüler solcher Übungsschulen bestimmt sind, ferner das Bundes-Blindenerziehungsinstitut in Wien, das Bundesinstitut für Gehörlosenbildung in Wien und die Bundes-Berufsschule für Uhrmacher in Karlstein in Niederösterreich.
+(2) Die Errichtung, Erhaltung und Auflassung der öffentlichen Pflichtschulen sowie die Bestimmung und Aufhebung der Bestimmung einer öffentlichen Volks-, Haupt- oder Sonderschule oder eines öffentlichen Polytechnischen Lehrganges als ganztägige Schulform obliegt den gesetzlichen Schulerhaltern; die Errichtung, Erhaltung und Auflassung der öffentlichen Schülerheime kommt den gesetzlichen Heimerhaltern zu.
+(3) Als gesetzliche Schulerhalter der öffentlichen Pflichtschulen und gesetzliche Heimerhalter der öffentlichen Schülerheime sind das Land, die Gemeinden oder Gemeindeverbände zu bestimmen.
+
 ## § 2
 <!-- {"label":"§ 2","id":"NOR12118172","since":"1955-08-06"} -->
 
@@ -21,6 +30,11 @@ language_status: "official"
 <!-- {"label":"§ 3","id":"NOR12118173","since":"1955-08-06"} -->
 
 § 3. Öffentliche Hauptschulen haben unter Bedachtnahme auf eine für die Schulführung erforderliche Mindestschülerzahl in solcher Zahl und an solchen Orten zu bestehen, daß möglichst alle, jedenfalls aber die in dichtbesiedelten oder verkehrsbegünstigten Gebieten wohnenden hauptschulfähigen Kinder bei einem ihnen zumutbaren Schulweg eine Hauptschule besuchen können.
+
+## § 4
+<!-- {"label":"§ 4","id":"NOR12118174","since":"1993-07-31","amended_by":"BGBl. Nr. 515/1993"} -->
+
+§ 4. Öffentliche Sonderschulen oder an öffentliche Volks- oder Hauptschulen angeschlossene Sonderschulklassen haben nach Maßgabe des Bedarfes unter Bedachtnahme auf eine für die Schulführung erforderliche Mindestschülerzahl und erforderlichenfalls unter Angliederung eines Schülerheimes (§ 6) in solcher Zahl und an solchen Orten zu bestehen, daß möglichst alle Kinder mit einem sonderpädagogischen Förderbedarf (§ 8 Abs. 1 des Schulpflichtgesetzes 1985, BGBl. Nr. 76, in der Fassung BGBl. Nr. 513/1993), die nicht eine allgemeine Schule besuchen, eine ihrer Behinderung entsprechende Sonderschule oder Sonderschulklasse bei einem ihnen zumutbaren Schulweg besuchen können.
 
 ## § 4a
 <!-- {"label":"§ 4a","id":"NOR12118175","since":"1975-06-12","amended_by":"BGBl. Nr. 325/1975"} -->
@@ -58,6 +72,18 @@ language_status: "official"
 
 § 9. Sämtliche noch bestehenden, mit öffentlichen Pflichtschulen verbundenen Schulpatronate werden aufgehoben und können nicht neu begründet werden.
 
+## § 10
+<!-- {"label":"§ 10","id":"NOR12118181","since":"1993-07-31","amended_by":"BGBl. Nr. 515/1993"} -->
+
+§ 10. Im Sinne dieses Bundesgesetzes ist unter Errichtung einer Schule ihre Gründung und die Festsetzung ihrer örtlichen Lage, unter Erhaltung einer Schule die Bereitstellung und Instandhaltung des Schulgebäudes und der übrigen Schulliegenschaften, deren Reinigung, Beleuchtung und Beheizung, die Anschaffung und Instandhaltung der Einrichtung und Lehrmittel, die Deckung des sonstigen Sachaufwandes sowie die Beistellung des zur Betreuung des Schulgebäudes und der übrigen Schulliegenschaften allenfalls erforderlichen Hilfspersonals (wie Schulwart, Reinigungspersonal, Heizer), bei ganztägigen Schulformen auch die Vorsorge für die Verpflegung zu verstehen. Die Beistellung der erforderlichen Lehrer obliegt dem Land. Ferner ist für die Beistellung von Schulärzten sowie an ganztägigen Schulformen für die Beistellung der für den Betreuungsteil (ausgenommen die Lernzeiten) erforderlichen Lehrer oder Erzieher in einer Weise vorzusorgen, daß die ihnen auf Grund schulrechtlicher Vorschriften obliegenden Aufgaben durchgeführt werden können.
+
+## § 11
+<!-- {"label":"§ 11","id":"NOR12118182","since":"1993-07-31","amended_by":"BGBl. Nr. 515/1993"} -->
+
+§ 11. (1) Die Errichtung und Auflassung einer öffentlichen Pflichtschule sowie die Bestimmung und Aufhebung der Bestimmung einer öffentlichen Schule als ganztägige Schulform bedarf der Bewilligung der Landesregierung nach Anhörung des Landesschulrates (Kollegium). Im Verfahren zur Bestimmung und Aufhebung der Bestimmung einer öffentlichen Schule als ganztägige Schulform sind die betroffenen Erziehungsberechtigten und Lehrer zu hören.
+(2) Die Landesregierung kann nach Anhörung des Landesschulrates die Auflassung einer öffentlichen Pflichtschule von Amts wegen anordnen, wenn die Voraussetzungen für deren Bestand nicht mehr gegeben sind.
+(Anm.: Abs. 3 aufgehoben durch BGBl. Nr. 69/1971.)
+
 ## § 12
 <!-- {"label":"§ 12","id":"NOR12118183","since":"1971-03-13","amended_by":"BGBl. Nr. 69/1971"} -->
 
@@ -66,6 +92,28 @@ language_status: "official"
 (3) Nach rechtskräftig gewordener Bewilligung gemäß Absatz 1 dürfen die in Betracht kommenden Baulichkeiten und Liegenschaften - soweit sich aus den Absätzen 4 und 5 nichts anderes ergibt - nur mehr für Schulzwecke verwendet werden.
 (4) Baulichkeiten und Liegenschaften, die gemäß Absatz 3 Schulzwecken gewidmet sind, darf der Schulerhalter - von Katastrophenfällen abgesehen - einer, wenn auch nur vorübergehenden Mitverwendung für andere Zwecke nur mit vorheriger Bewilligung der nach dem Ausführungsgesetz zuständigen Behörde unter Mitwirkung des Landes- oder Bezirksschulrates zuführen.
 (5) Die Widmung von Baulichkeiten und Liegenschaften für Schulzwecke kann vom gesetzlichen Schulerhalter nur mit Bewilligung der nach dem Ausführungsgesetz zuständigen Behörde unter Mitwirkung des Landesschulrates aufgehoben werden. Die nach dem Ausführungsgesetz zuständige Behörde kann nach Anhörung des Landesschulrates die Aufhebung der Widmung von Amts wegen anordnen, wenn die Baulichkeiten oder Liegenschaften für Schulzwecke nicht mehr geeignet sind.
+
+## § 13
+<!-- {"label":"§ 13","id":"NOR12118184","since":"1993-07-31","amended_by":"BGBl. Nr. 515/1993"} -->
+
+§ 13. (1) Für jede öffentliche Pflichtschule hat ein Schulsprengel zu bestehen.
+(2) Der Schulsprengel kann für die Vorschulstufen der Volksschulen und für Haupt- und Sonderschulen - unbeschadet der die Schulpflicht regelnden Vorschriften - in einen Pflichtsprengel und einen Berechtigungssprengel geteilt werden.
+(3) Die Schulsprengel der Volksschulen (soweit nicht Abs. 2 in Betracht kommt) und der Polytechnischen Lehrgänge sowie zumindest die Berechtigungssprengel der Vorschulstufen der Volksschulen sowie der Hauptschulen und der einzelnen Arten der Sonderschulen, ferner die Schulsprengel der für die einzelnen Lehrberufe in Betracht kommenden Berufsschulen haben lückenlos aneinanderzugrenzen.
+(3a) Bestehen in einer Gemeinde oder im Gebiet eines Gemeindeverbandes mehrere Schulen derselben Schulart, so kann für mehrere oder alle Schulen derselben Schulart ein gemeinsamer Schulsprengel festgelegt werden. In diesen Fällen hat die Landesausführungsgesetzgebung zu bestimmen, wer zur Entscheidung darüber zuständig ist, welche dieser Schulen die sprengelangehörigen Schüler zu besuchen haben.
+(3b) Für Hauptschulen und Hauptschulklassen mit besonderer Berücksichtigung der musischen oder sportlichen Ausbildung können eigene Schulsprengel (Berechtigungssprengel) vorgesehen werden, für die Abs. 3 nicht gilt.
+(4) Soferne sich ein Schulsprengel auf zwei oder mehrere Bundesländer oder auf das gesamte Bundesgebiet erstrecken soll, haben die Bundesländer einvernehmlich vorzugehen.
+(5) Die Festsetzung (Bildung, Änderung und Aufhebung) der Schulsprengel erfolgt durch die nach dem Ausführungsgesetz zuständige Behörde unter Mitwirkung des Landes- oder Bezirksschulrates nach Anhörung aller betroffenen gesetzlichen Schulerhalter und Gebietskörperschaften.
+(6) Jeder Schulpflichtige ist in die für ihn nach der Schulart in Betracht kommende Schule, deren Schulsprengel er angehört, aufzunehmen. Die Aufnahme eines dem Schulsprengel nicht angehörigen Schulpflichtigen kann vom gesetzlichen Schulerhalter der um die Aufnahme ersuchten Schule verweigert werden.
+(7) Sprengelangehörig sind jene Schulpflichtigen, die im Schulsprengel, wenn auch nur zum Zwecke des Schulbesuches, wohnen. Bei Personen, die der Berufsschulpflicht (ausgenommen der hauswirtschaftlichen Berufsschulpflicht) unterliegen, ist statt des Wohnortes der Betriebsstandort maßgeblich; bezüglich jener Personen, die gemäß § 21 Abs. 2 zweiter Satz des Schulpflichtgesetzes 1985, BGBl. Nr. 76, zum Besuch einer Berufsschule berechtigt sind, kann die Ausführungsgesetzgebung den Wohnort als maßgeblich festlegen.
+(8) Den Schulpflichtigen sind jene Personen gleichzuhalten, die nach den die Schulpflicht regelnden Vorschriften zum freiwilligen Besuch einer Pflichtschule berechtigt sind.
+
+## § 14
+<!-- {"label":"§ 14","id":"NOR12118185","since":"1993-07-31","amended_by":"BGBl. Nr. 515/1993"} -->
+
+§ 14. (1) Der Besuch der öffentlichen Pflichtschulen ist für alle Schüler unentgeltlich.
+(2) Von der Schulgeldfreiheit gemäß Abs. 1 sind Beiträge für die Unterbringung, Verpflegung und Betreuung in öffentlichen Schülerheimen sowie im Freizeitbereich öffentlicher ganztägiger Schulformen (§ 8 lit. i sublit. cc des Schulorganisationsgesetzes, BGBl. Nr. 242/1962, in der Fassung des Bundesgesetzes BGBl. Nr. 512/1993) ausgenommen. Die Beiträge dürfen höchstens kostendeckend sein und haben auf die finanzielle Leistungsfähigkeit der Schüler (Unterhaltspflichtigen) Bedacht zu nehmen.
+(3) An Berufsschulen sowie im Betreuungsteil sonstiger Pflichtschulen können Lern- und Arbeitsmittelbeiträge eingehoben werden.
+(4) Die in den Absätzen 2 und 3 angeführten Beiträge haben jene Personen zu leisten, die für den Unterhalt des Schülers aufzukommen haben.
 
 ## § 15
 <!-- {"label":"§ 15","id":"NOR12118186","since":"1955-08-06"} -->
@@ -91,6 +139,16 @@ Als unmittelbar anzuwendendes Bundesrecht haben die nachfolgenden Bestimmungen d
 **Abschnitt III.**
 Für die Gesetzgebung des Landes Salzburg wird abweichend von den Bestimmungen der §§ 9 und 19 im § 18 folgender weiterer Grundsatz aufgestellt:
 § 18. Das Wirksamwerden der Aufhebung der auf dem Gesetz vom 24. November 1863, Landes-Gesetz- und Verordnungsblatt für das Herzogtum Salzburg Nr. 18/1864, beruhenden Patronatspflicht des Bundes gegenüber Gemeinden des Landes Salzburg bleibt einem gesonderten Bundesgesetz und einem Ausführungsgesetz des Landes Salzburg vorbehalten.
+
+## § 19
+<!-- {"label":"§ 19","id":"NOR12118190","since":"1993-07-31","amended_by":"BGBl. Nr. 515/1993"} -->
+
+Abschnitt IV.
+Gemeinsame Bestimmungen.
+§ 19. (1) Dieses Bundesgesetz tritt gegenüber den Ländern für die Ausführungsgesetzgebung mit dem Tage der Kundmachung, im übrigen in jedem Bundesland gleichzeitig mit dem in dem betreffenden Bundesland erlassenen Ausführungsgesetz in Kraft.
+(2) Die Ausführungsgesetze der Bundesländer sind binnen eines Jahres, vom Tage der Kundmachung dieses Bundesgesetzes an gerechnet, zu erlassen.
+(3) § 4, § 8 Abs. 2 und § 13 Abs. 3a und 3b in der Fassung des Bundesgesetzes BGBl. Nr. 515/1993 treten gegenüber den Ländern für die Ausführungsgesetzgebung mit Ablauf des Tages der Kundmachung dieser Novelle im Bundesgesetzblatt in Kraft. Die Ausführungsgesetze sind hinsichtlich des § 4 und des § 8 Abs. 2 mit 1. September 1993 in Kraft zu setzen.
+(4) § 1 Abs. 2, § 10, § 11 Abs. 1 sowie § 14 Abs. 2 und 3 in der Fassung des Bundesgesetzes BGBl. Nr. 515/1993 treten gegenüber den Ländern für die Ausführungsgesetzgebung mit Ablauf des Tages der Kundmachung im Bundesgesetzblatt in Kraft. Die Ausführungsgesetze sind innerhalb eines Jahres zu erlassen.
 
 ## § 20
 <!-- {"label":"§ 20","id":"NOR12118191","since":"1955-08-06"} -->
