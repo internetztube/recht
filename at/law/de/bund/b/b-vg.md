@@ -1673,7 +1673,7 @@ Artikel 150. (1) Der Übergang zu der durch dieses Gesetz eingeführten bundesst
 (2) Gesetze, die erst einer neuen Fassung bundesverfassungsgesetzlicher Bestimmungen entsprechen, dürfen von der Kundmachung des die Änderung bewirkenden Bundesverfassungsgesetzes an erlassen werden. Sie dürfen jedoch nicht vor dem Inkrafttreten der neuen bundesverfassungsgesetzlichen Bestimmungen in Kraft treten, soweit sie nicht lediglich Maßnahmen vorsehen, die für ihre mit dem Inkrafttreten der neuen bundesverfassungsgesetzlichen Bestimmungen beginnende Vollziehung erforderlich sind.
 
 ## Art. 151
-<!-- {"label":"Art. 151","id":"NOR40024406","since":"2001-11-17","amended_by":"BGBl. I Nr. 121/2001"} -->
+<!-- {"label":"Art. 151","id":"NOR40031756","since":"2002-06-29","amended_by":"BGBl. I Nr. 99/2002"} -->
 
 Artikel151. (1) Die Art.78d und 118 Abs.8 in der Fassung des Bundesverfassungsgesetzes BGBl. Nr.565/1991 treten mit 1.Jänner 1992 in Kraft. Am 1.Jänner 1992 vorhandene Wachkörper bleiben in ihrem Bestand unberührt; diese Bestimmung tritt mit 1.Jänner 1992 in Kraft.
 (2) Die Art.10 Abs.1 Z7, 52a, 78a bis 78c, Art.102 Abs.2, die Bezeichnungsänderungen im dritten Hauptstück und in Art.102 in der Fassung des Bundesverfassungsgesetzes BGBl. Nr.565/1991 treten mit 1.Mai 1993 in Kraft.
@@ -1719,6 +1719,7 @@ Artikel151. (1) Die Art.78d und 118 Abs.8 in der Fassung des Bundesverfassungsge
 - 3. Art.147 Abs.2 erster Satz mit 1.August 1999;
 - 4. Art.18 Abs.4, Art.23b Abs.2, Art.39 Abs.2 und Art.91 Abs.2 mit 1.Jänner 2002;
 - 5. Art.23f Abs.1 bis 3 gleichzeitig mit dem Vertrag von Nizza. Der Bundeskanzler hat diesen Zeitpunkt im Bundesgesetzblatt I kundzumachen.
+(27) Art.14b, Art.102 Abs.2 und Art.131 Abs.3 in der Fassung des Bundesgesetzes BGBl.I Nr.99/2002 treten mit 1.Jänner 2003 in Kraft. §2, §4 Abs.1, §5 und §6 Abs.1 und 2 des Übergangsgesetzes, BGBl. Nr.368/1925, gelten sinngemäß. Ein gemäß dem zweiten Satz mit 1.Jänner 2003 zu einem Bundesgesetz gewordenes Landesgesetz tritt mit dem In-Kraft-Treten eines auf Grund des Art.14b Abs.3 ergehenden Landesgesetzes, spätestens jedoch mit Ablauf des 30.Juni 2003 außer Kraft; gleichzeitig treten die entsprechenden Bestimmungen des Bundesvergabegesetzes2002, BGBl.I Nr.99/2002, insoweit in Kraft.
 ---------------------------------------------------------------------
 *1) Die Kundmachung des Vertrages und seines Inkrafttretens wird zu einem späteren Zeitpunkt erfolgen.
 
