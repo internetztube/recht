@@ -1056,8 +1056,8 @@ für 2001: 203 S)
 ## § 81
 <!-- {"label":"§ 81","id":"NOR12117006","since":"1999-01-01"} -->
 
-**Wochengeld beim Tod der Wöchnerin**
-§ 81. Stirbt eine Wöchnerin bei der Entbindung oder innerhalb von drei Monaten danach, so wird das gebührende Wochengeld an denjenigen gezahlt, der für den Unterhalt des Kindes sorgt.
+**Sonderwochengeld beim Tod der Wöchnerin**
+§ 81. Stirbt eine Wöchnerin bei der Entbindung oder innerhalb von drei Monaten danach, so wird das gebührende Sonderwochengeld an denjenigen gezahlt, der für den Unterhalt des Kindes sorgt.
 
 ## § 82
 <!-- {"label":"§ 82","id":"NOR12095562","since":"1992-01-01","amended_by":"BGBl. Nr. 679/1991"} -->
@@ -1873,6 +1873,12 @@ gebühren.
 (4) Soweit die Einnahmen nach § 22 Abs. 3 die Aufwendungen eines Geschäftsjahres für die erweiterte Heilbehandlung sowie die medizinischen Maßnahmen der Rehabilitation übersteigen, sind sie einer gesonderten Rücklage zuzuführen. Diese Rücklage darf nur zur Anschaffung oder Herstellung abnutzbarer Wirtschaftsgüter für die Zwecke der erweiterten Heilbehandlung verwendet werden.
 (5) Die Versicherungsanstalt hat die von der Generalversammlung beschlossene Erfolgsrechnung binnen vier Monaten nach der Beschlußfassung in der Fachzeitschrift „Soziale Sicherheit“ zu verlautbaren.
 
+## § 151a
+<!-- {"label":"§ 151a","id":"NOR12117812","since":"1999-01-01"} -->
+
+**Gebarungsaufzeichnungen**
+§ 151a. Im Jahresbericht sind die Erfolgsrechnung und die statistischen Nachweisungen für die Krankenversicherung der im § 1 Abs. 1 Z 17 und 18 bezeichneten Versicherten und für die Krankenversicherung der übrigen bei der Anstalt Versicherten getrennt aufzustellen. Die Schlußbilanz ist gemeinsam für beide Krankenversicherungen zu erstellen.
+
 ## § 152
 <!-- {"label":"§ 152","id":"NOR12095648","since":"1994-01-12","amended_by":"BGBl. Nr. 23/1994"} -->
 
@@ -2252,19 +2258,6 @@ Die Anwartschaft (Pension) darf das im § 132 Abs. 5 und den darauf beruhenden R
 
 **Schlußbestimmung zu Art. 11 des Gesetzes über die Ausbildung von Frauen im Bundesheer, BGBl. I Nr. 30/1998**
 § 188. § 22a und § 26c, jeweils samt Überschrift, sowie § 55 Abs. 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 30/1998 treten mit 1. Jänner 1998 in Kraft.
-
-## § 189
-<!-- {"label":"§ 189","id":"NOR12116099","since":"1998-08-15","amended_by":"BGBl. I Nr. 174/1999"} -->
-
-**Schlußbestimmungen zum Bundesgesetz BGBl. I Nr. 142/1998 (26. Novelle)**
-§ 189. (1) Es treten in Kraft:
-- 1. mit 1. August 1998 die §§ 1 Abs. 1 Z 1, 3 und 10 lit. a, 26a Abs. 2 Z 1, 71 Abs. 2 und 3, 91 Abs. 2, 92 Abs. 1, 153 samt Überschrift und 186 sowie die Überschriften zu den §§ 173 bis 188 in der Fassung des Bundesgesetzes BGBl. I Nr. 142/1998;
-- 2. mit 1. Jänner 1999 die §§ 19 Abs. 6, 69 Abs. 3 und 108 Abs. 1 bis 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 142/1998;
-- 3. rückwirkend mit 1. Jänner 1998 die §§ 24b Abs. 3, 56 Abs. 9 lit. a bis e und 135 Abs. 1 Z 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 142/1998;
-- 4. rückwirkend mit 21. August 1996 § 182 Abs. 3 und 4 in der Fassung des Bundesgesetzes BGBl. I Nr. 142/1998.
-(2) § 24b Abs. 1 in der bis zum Ablauf des 31. Dezember 1999 geltenden Fassung ist in den Kalenderjahren 1997, 1998 und 1999 mit der Maßgabe anzuwenden, daß eine Pflichtversicherung gemäß § 1 Abs. 1 Z 7, 12 oder 14 lit. b einer Krankenversicherung auf Grund einer Erwerbstätigkeit gleichzuhalten ist.
-(3) § 24b Abs. 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 142/1998 ist erstmals für das Beitragsjahr 1998 anzuwenden.
-(4) Leidet der (die) Versicherte am 1. August 1998 an einer Krankheit, die erst auf Grund der Anlage 1 zum ASVG in der Fassung des Bundesgesetzes BGBl. I Nr. 138/1998 als Berufskrankheit gilt, oder ist er (sie) vor dem 1. August 1998 an einer solchen Krankheit gestorben, so sind an ihn (sie) oder an seine (ihre) Hinterbliebenen die Leistungen der Unfallversicherung zu erbringen, wenn der Versicherungsfall nach dem 31. Dezember 1955 eingetreten ist; die Leistungen sind frühestens ab 1. August 1998 zu erbringen, wenn der Antrag bis zum Ablauf des 31. Juli 1999 gestellt wird; wird der Antrag nach dem 31. Juli 1999 gestellt, so gebühren die Leistungen frühestens ab dem Tag der Antragstellung.
 
 ## § 190
 <!-- {"label":"§ 190","id":"NOR12117017","since":"1999-01-01","amended_by":"BGBl. I Nr. 10/1999"} -->
