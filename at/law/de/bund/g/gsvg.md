@@ -297,7 +297,7 @@ zu errichten, zu erwerben und zu betreiben oder sich an solchen Einrichtungen zu
 (2) Der allgemeine Gerichtsstand des Versicherungsträgers ist das sachlich und örtlich zuständige Gericht seines Sitzes.
 
 ## § 18
-<!-- {"label":"§ 18","id":"NOR12113544","since":"1998-01-01","amended_by":"BGBl. I Nr. 139/1997"} -->
+<!-- {"label":"§ 18","id":"NOR12116012","since":"1998-08-01","amended_by":"BGBl. I Nr. 139/1998"} -->
 
 **ABSCHNITT IV**
 **Meldungen und Auskunftspflicht**
@@ -305,7 +305,7 @@ zu errichten, zu erwerben und zu betreiben oder sich an solchen Einrichtungen zu
 § 18. (1) Die nach diesem Bundesgesetz Pflichtversicherten haben den Eintritt der Voraussetzungen für den Beginn und das Ende der Pflichtversicherung binnen einem Monat nach deren Eintritt dem Versicherungsträger zu melden. Die gleiche Meldepflicht hat der von der Pflichtversicherung gemäß § 4 Ausgenommene im Falle des Eintrittes oder des Wegfalles des Ausnahmegrundes.
 (2) Die gemäß Abs. 1 Meldepflichtigen haben innerhalb der dort angegebenen Frist alle für das Versicherungsverhältnis bedeutsamen Änderungen sowie maßgebenden Ereignisse und Tatsachen nach deren Eintritt dem Versicherungsträger bekanntzugeben.
 (3) Die Meldepflichten für die im § 3 Abs. 2 und 5 genannten Pflichtversicherten obliegen dem Träger der Einrichtung, in der die Ausbildung erfolgt.
-(4) Von der Ausstellung von Ausweisen über Berechtigungen zur Ausübung der die Pflichtversicherung nach diesem Bundesgesetz begründenden Erwerbstätigkeit sowie vom Erlöschen solcher Berechtigungen hat die zuständige Behörde den Versicherungsträger unverzüglich zu verständigen. Dies gilt auch für jene Daten, die gemäß § 365 Abs. 3 der Gewerbeordnung 1994, BGBl. Nr. 194, für eine Verarbeitung im Gewerberegister vorgesehen sind, soweit diese zur Wahrnehmung der den Versicherungsträgern gesetzlich übertragenen Aufgaben eine wesentliche Voraussetzung bilden. Der Bundesminister für Arbeit und Soziales hat im Einvernehmen mit dem Bundesminister für wirtschaftliche Angelegenheiten mit Verordnung zu bestimmen, welche Daten dem Versicherungsträger von den zuständigen Behörden nach Maßgabe der technisch organisatorischen Möglichkeiten zu übermitteln sind.
+(4) Von der Ausstellung von Ausweisen über Berechtigungen zur Ausübung der die Pflichtversicherung nach diesem Bundesgesetz begründenden Erwerbstätigkeit sowie vom Erlöschen solcher Berechtigungen hat die zuständige Behörde den Versicherungsträger unverzüglich zu verständigen. Dies gilt auch für jene Daten, die gemäß § 365c der Gewerbeordnung 1994, BGBl. Nr. 194, für eine Verarbeitung im Gewerberegister vorgesehen sind, soweit diese zur Wahrnehmung der den Versicherungsträgern gesetzlich übertragenen Aufgaben eine wesentliche Voraussetzung bilden.
 
 ## § 19
 <!-- {"label":"§ 19","id":"NOR12098486","since":"1979-01-01"} -->
@@ -524,7 +524,7 @@ des jeweiligen Beitrages (Zusatzbeitrages) des Pflichtversicherten. Hiebei sind 
 § 34b. Der Bund leistet in den Geschäftsjahren 1996 und 1997 zur Tragung des Verwaltungs- und Verrechnungsaufwandes des Versicherungsträgers als Pensionsversicherungsträger mit Ausnahme der Vergütungen an Sozialversicherungsträger einen Beitrag in der Höhe des Verwaltungs- und Verrechnungsaufwandes des Jahres 1995 mit Ausnahme der Vergütungen an Sozialversicherungsträger. Unterschreitet der tatsächliche Verwaltungs- und Verrechnungsaufwand des Versicherungsträgers als Pensionsversicherungsträger im betreffenden Geschäftsjahr den für ihn geltenden Betrag, so leistet der Bund den Zuschuß in der Höhe des tatsächlichen Aufwandes.
 
 ## § 35
-<!-- {"label":"§ 35","id":"NOR12116025","since":"1998-01-01","amended_by":"BGBl. I Nr. 139/1998"} -->
+<!-- {"label":"§ 35","id":"NOR12116026","since":"1998-08-01","amended_by":"BGBl. I Nr. 139/1998"} -->
 
 **Fälligkeit und Einzahlung der Beiträge; Verzugszinsen**
 § 35. (1) Die Beiträge sind, sofern im folgenden nichts anderes bestimmt wird, mit dem Ablauf des Kalendermonates fällig, für den sie zu leisten sind. Der Beitragsschuldner hat auf seine Gefahr und Kosten die Beiträge an den Versicherungsträger unaufgefordert einzuzahlen. Sie bilden mit den Beiträgen zur Unfallversicherung eine einheitliche Schuld. Soweit der Versicherungsträger Beiträge für die Allgemeine Unfallversicherungsanstalt (§ 250) einhebt, wird er auch dann als deren Vertreter tätig, wenn er alle Beitragsforderungen in einem Betrag geltend macht. Dies gilt auch für die Einhebung von Verzugszinsen und sonstigen Nebengebühren (§ 37 Abs. 2) sowie im Verfahren vor Gerichten und Verwaltungsbehörden. Teilzahlungen werden anteilsmäßig und bei Beitragsrückständen auf den jeweils ältesten Rückstand angerechnet.
@@ -1205,7 +1205,7 @@ Als freiwillige Leistung kann der Versicherungsträger in solchen Fällen überd
 (3) Ist die Anstaltspflege oder die medizinische Hauskrankenpflege nicht durch die Notwendigkeit ärztlicher Behandlung bedingt (Asylierung), so wird sie nicht gewährt.
 
 ## § 96
-<!-- {"label":"§ 96","id":"NOR12116032","since":"1998-01-01","amended_by":"BGBl. I Nr. 139/1998"} -->
+<!-- {"label":"§ 96","id":"NOR12116033","since":"1998-08-01","amended_by":"BGBl. I Nr. 139/1998"} -->
 
 **Kostentragung und Kostenersatz an Versicherte bei Anstaltspflege**
 § 96. (1) Anstaltspflege ist in der allgemeinen Gebührenklasse einer Krankenanstalt zu gewähren.
@@ -1237,12 +1237,12 @@ Als freiwillige Leistung kann der Versicherungsträger in solchen Fällen überd
 § 98a. Wenn ein Anspruch auf Anstaltspflege als Sachleistung gegeben ist, der Anspruchsberechtigte jedoch die Sachleistung nicht in Anspruch nimmt, so hat der Versicherungsträger dem Versicherten einen Pflegekostenzuschuß zu leisten. Der Pflegekostenzuschuß ist in der Satzung des Versicherungsträgers in einem Ausmaß festzusetzen, das der Regelung in den Verträgen gemäß § 149 Abs. 3 des Allgemeinen Sozialversicherungsgesetzes entspricht. Kommen keine Verträge zustande, so ist das Ausmaß des Pflegekostenzuschusses unter Bedachtnahme auf die finanzielle Leistungsfähigkeit des Versicherungsträgers als Krankenversicherungsträger sowie das wirtschaftliche Bedürfnis des Versicherten festzusetzen.
 
 ## § 99
-<!-- {"label":"§ 99","id":"NOR12098579","since":"1993-07-01","amended_by":"BGBl. Nr. 336/1993"} -->
+<!-- {"label":"§ 99","id":"NOR12116034","since":"1998-08-01","amended_by":"BGBl. I Nr. 139/1998"} -->
 
 **Medizinische Hauskrankenpflege**
 § 99. (1) Wenn und solange es die Art der Krankheit erfordert, ist medizinische Hauskrankenpflege zu gewähren.
-(2) Die medizinische Hauskrankenpflege wird erbracht durch diplomierte Krankenschwestern bzw. diplomierte Krankenpfleger (§ 23 des Krankenpflegegesetzes, BGBl. Nr. 102/1961), die vom Versicherungsträger beigestellt werden oder die mit dem Versicherungsträger in einem Vertragsverhältnis im Sinne des Sechsten Teiles des Allgemeinen Sozialversicherungsgesetzes stehen oder die im Rahmen von Vertragseinrichtungen tätig sind, die medizinische Hauskrankenpflege betreiben.
-(3) Die Tätigkeit der diplomierten Krankenschwester bzw. des diplomierten Krankenpflegers kann nur auf ärztliche Anordnung erfolgen. Die Tätigkeit umfaßt medizinische Leistungen und qualifizierte Pflegeleistungen, wie die Verabreichung von Injektionen, Sondenernährung, Dekubitusversorgung. Zur medizinischen Hauskrankenpflege gehören nicht die Grundpflege und die hauswirtschaftliche Versorgung des Kranken.
+(2) Die medizinische Hauskrankenpflege wird erbracht durch Angehörige des gehobenen Dienstes für Gesundheits- und Krankenpflege (§ 12 des Gesundheits- und Krankenpflegegesetzes, BGBl. I Nr. 108/1997), die vom Versicherungsträger beigestellt werden oder die mit dem Versicherungsträger in einem Vertragsverhältnis im Sinne des Sechsten Teiles des Allgemeinen Sozialversicherungsgesetzes stehen oder die im Rahmen von Vertragseinrichtungen tätig sind, die medizinische Hauskrankenpflege betreiben.
+(3) Die Tätigkeit des Angehörigen des gehobenen Dienstes für Gesundheits- und Krankenpflege kann nur auf ärztliche Anordnung erfolgen. Die Tätigkeit umfaßt medizinische Leistungen und qualifizierte Pflegeleistungen, wie die Verabreichung von Injektionen, Sondenernährung, Dekubitusversorgung. Zur medizinischen Hauskrankenpflege gehören nicht die Grundpflege und die hauswirtschaftliche Versorgung des Kranken.
 (4) Hat der (die) Anspruchsberechtigte nicht die Vertragspartner (§ 338 des Allgemeinen Sozialversicherungsgesetzes) oder die eigenen Einrichtungen (Vertragseinrichtungen) des Versicherungsträgers in Anspruch genommen, so gebührt ihm Kostenersatz gemäß § 85 Abs. 2 lit. b.
 (5) Die medizinische Hauskrankenpflege wird für ein und denselben Versicherungsfall für die Dauer von längstens vier Wochen gewährt. Darüber hinaus wird sie nach Vorliegen einer chef- oder kontrollärztlichen Bewilligung weitergewährt.
 (6) Medizinische Hauskrankenpflege wird nicht gewährt, wenn der (die) Anspruchsberechtigte in einer der im § 95 Abs. 2 bezeichneten Einrichtungen untergebracht ist.
@@ -1394,7 +1394,7 @@ notwendig sind und sich nicht aus der Benützung öffentlicher Verkehrsmittel in
 (6) Durch die Satzung kann unter Bedachtnahme auf Abs. 2 und § 86 im Zusammenhang mit der Unterbringung in Sonderkrankenanstalten die Übernahme von Reise(Fahrt)- und Transportkosten als freiwillige Leistung vorgesehen werden. Durch die Satzung kann unter Bedachtnahme auf Abs. 2 und § 86 ferner die Übernahme der im Zusammenhang mit den Gesundenuntersuchungen und den Maßnahmen zur Erhaltung der Volksgesundheit entstehenden Fahrtkosten nach Maßgabe der Bestimmungen des Abs. 2 als freiwillige Leistung vorgesehen werden.
 
 ## § 105
-<!-- {"label":"§ 105","id":"NOR12098587","since":"1983-01-01","amended_by":"BGBl. Nr. 648/1982"} -->
+<!-- {"label":"§ 105","id":"NOR12116035","since":"1998-08-01","amended_by":"BGBl. I Nr. 139/1998"} -->
 
 **3. Unterabschnitt**
 **Leistungen bei Bestand einer Zusatzversicherung auf Kranken- und Taggeld**
@@ -1402,7 +1402,7 @@ notwendig sind und sich nicht aus der Benützung öffentlicher Verkehrsmittel in
 § 105. (1) Die Leistungen bei Bestand einer Zusatzversicherung auf Kranken- und Taggeld (§ 9) umfassen
 - 1. Krankengeld gemäß § 106;
 - 2. Taggeld gemäß § 108.
-(2) Die Anspruchsberechtigung auf Leistungen gemäß Abs. 1 entsteht nach Ablauf von sechs Monaten ab Beginn der Zusatzversicherung. Bei Feststellung der Anspruchsberechtigung hat eine Unterbrechung der Zusatzversicherung wegen einer Ausnahme von der Pflichtversicherung in der Krankenversicherung in der Dauer von weniger als 12 Monaten außer Betracht zu bleiben. Die Anspruchsberechtigung auf Leistungen der Zusatzversicherung endet mit dem Ende der Zusatzversicherung.
+(2) Die Anspruchsberechtigung auf Leistungen gemäß Abs. 1 entsteht nach Ablauf von sechs Monaten ab Beginn der Zusatzversicherung. Das Erfordernis der Erfüllung der Wartezeit entfällt, wenn die Leistung gemäß Abs. 1 infolge eines Arbeitsunfalles, der nach dem Antrag auf Zusatzversicherung eingetreten ist, gebührt. Bei Feststellung der Anspruchsberechtigung hat eine Unterbrechung der Zusatzversicherung wegen einer Ausnahme von der Pflichtversicherung in der Krankenversicherung in der Dauer von weniger als 12 Monaten außer Betracht zu bleiben. Die Anspruchsberechtigung auf Leistungen der Zusatzversicherung endet mit dem Ende der Zusatzversicherung.
 
 ## § 106
 <!-- {"label":"§ 106","id":"NOR12116036","since":"1998-01-01","amended_by":"BGBl. I Nr. 139/1998"} -->
@@ -1571,6 +1571,12 @@ die Zeit dieser Erziehung im Inland im Ausmaß von höchstens 48 Kalendermonaten
 (3) Anspruch für ein und dasselbe Kind besteht in den jeweiligen Zeiträumen nur für den Elternteil, der das Kind tatsächlich und überwiegend erzogen hat. Dabei besteht die Vermutung, daß die weibliche Versicherte das Kind tatsächlich und überwiegend erzogen hat. Der männliche Versicherte kann diese Vermutung widerlegen.
 (4) Im Falle des Abs. 3 ist die Widerlegung der Vermutung bis spätestens zu dem Zeitpunkt zulässig, zu dem der Pensionsantrag eines der beiden Elternteile bescheidmäßig erledigt ist.
 
+## § 116c
+<!-- {"label":"§ 116c","id":"NOR12116040","since":"1998-08-01","amended_by":"BGBl. I Nr. 139/1998"} -->
+
+**Behandlung von Ersatzzeiten als Beitragszeiten der freiwilligen Versicherung**
+§ 116c. Ersatzzeiten gemäß § 116 Abs. 7, für die ein Beitrag gemäß § 116 Abs. 9 und 10 entrichtet wurde, gelten als Beitragszeiten der freiwilligen Versicherung.
+
 ## § 117
 <!-- {"label":"§ 117","id":"NOR12098601","since":"1993-07-01","amended_by":"BGBl. Nr. 336/1993"} -->
 
@@ -1578,10 +1584,10 @@ die Zeit dieser Erziehung im Inland im Ausmaß von höchstens 48 Kalendermonaten
 § 117. Zeiten einer Anhaltung, in Ansehung derer ein österreichisches Gericht rechtskräftig einen Entschädigungsanspruch für strafgerichtliche Anhaltung oder Verurteilung zuerkannt hat, und die nicht schon auf Grund anderer Bestimmungen als Versicherungszeiten erworben wurden, gelten, sofern der Versicherte vor der Anhaltung Beitragszeiten oder Ersatzzeiten in der Pensionsversicherung nach diesem Bundesgesetz erworben hat, als Versicherungszeiten dieser Pensionsversicherung. Hiebei gelten die vor dem Zeitpunkt, ab dem von der betreffenden Versichertengruppe (§ 2 bzw. § 3) erstmals Beiträge zur Gewerblichen Selbständigen-Pensionsversicherung entrichtet werden konnten, gelegenen Anhaltungszeiten als Ersatzzeiten und die nach diesem Zeitpunkt gelegenen Anhaltungszeiten als Beitragszeiten der Pflichtversicherung. Die auf diese Beitragszeiten entfallenden Beiträge hat der Bund an den Versicherungsträger nach den jeweils in Geltung gestandenen Vorschriften nachzuentrichten. Die Beitragsgrundlage ist unter Zugrundelegung der letzten vor der Anhaltungszeit in Betracht kommenden Einkünfte aus der im § 116 Abs. 1 Z. 1 genannten Erwerbstätigkeit zu ermitteln; § 127 Abs. 5 ist entsprechend anzuwenden. Für das Ausmaß der Beiträge gilt der nach der zeitlichen Lagerung der Zeiten jeweils in Betracht kommende Beitragssatz. Als Beitragsgrundlage im Sinne des § 127 gilt bei Beitragszeiten die für die Beitragsbemessung herangezogene Beitragsgrundlage, bei Ersatzzeiten der auf den Versicherungsmonat entfallende Teil der letzten vor der Anhaltungszeit in Betracht kommenden Einkünfte des Versicherten aus der im § 116 Abs. 1 Z. 1 angeführten Erwerbstätigkeit.
 
 ## § 117a
-<!-- {"label":"§ 117a","id":"NOR12098602","since":"1981-01-01","amended_by":"BGBl. Nr. 586/1980"} -->
+<!-- {"label":"§ 117a","id":"NOR12116042","since":"1998-08-01","amended_by":"BGBl. I Nr. 139/1998"} -->
 
 **Feststellung von Versicherungszeiten der Pensionsversicherung**
-§ 117a. Der Versicherte ist berechtigt, frühestens zwei Jahre vor Vollendung eines für eine Leistung aus einem Versicherungsfall des Alters maßgebenden Lebensalters beim Versicherungsträger einen Antrag auf Feststellung der Versicherungszeiten zu stellen. Für die Antragstellung ist § 113 Abs. 2 entsprechend anzuwenden.
+§ 117a. Der Versicherte ist berechtigt, frühestens zwei Jahre vor Vollendung eines für eine Leistung aus einem Versicherungsfall des Alters maßgebenden Lebensalters beim Versicherungsträger einen Antrag auf Feststellung der nach den österreichischen Rechtsvorschriften zu berücksichtigenden Versicherungszeiten zu stellen. Für die Antragstellung ist § 113 Abs. 2 entsprechend anzuwenden.
 
 ## § 117b
 <!-- {"label":"§ 117b","id":"NOR12098603","since":"1981-01-01","amended_by":"BGBl. Nr. 586/1980"} -->
@@ -1605,16 +1611,19 @@ die Zeit dieser Erziehung im Inland im Ausmaß von höchstens 48 Kalendermonaten
 - h) auf Beiträge, die zur Erhöhung von Leistungen gemäß § 143 führen.
 
 ## § 119
-<!-- {"label":"§ 119","id":"NOR12098605","since":"1996-08-01","amended_by":"BGBl. Nr. 412/1996"} -->
+<!-- {"label":"§ 119","id":"NOR12116043","since":"1998-08-01","amended_by":"BGBl. I Nr. 139/1998"} -->
 
 **Versicherungsmonat**
 § 119. Zur Feststellung der Leistungen aus der Pensionsversicherung und der Überweisungsbeträge nach den §§ 172 und 175 gilt folgendes:
-- 1. Für alle Versicherungszeiten mit Ausnahme von Zeiten der Kindererziehung gemäß § 116a oder § 116b: Versicherungsmonat ist jeder Kalendermonat einer Beitrags- oder Ersatzzeit im Sinne der §§ 115, 116 und 117. Solche Versicherungszeiten, die sich zeitlich decken, sind nur einfach zu zählen, wobei folgende Reihenfolge gilt:
+- 1. Für alle Versicherungszeiten mit Ausnahme von Ersatzzeiten gemäß § 116 Abs. 7, für die kein Beitrag gemäß § 116 Abs. 9 und 10 entrichtet wurde, sowie mit Ausnahme von Zeiten der Kindererziehung gemäß § 116a oder § 116b: Versicherungsmonat ist jeder Kalendermonat einer Beitrags- oder Ersatzzeit im Sinne der §§ 115, 116 und 117. Solche Versicherungszeiten, die sich zeitlich decken, sind nur einfach zu zählen, wobei folgende Reihenfolge gilt:
 Beitragszeit der Pflichtversicherung,
 Ersatzzeit,
 Beitragszeit der freiwilligen Versicherung.
-- 2. Für Versicherungszeiten gemäß § 116a oder § 116b (Zeiten der Kindererziehung): Der erste volle Kalendermonat nach der Erfüllung der Voraussetzungen gemäß § 116a oder § 116b und die folgenden Kalendermonate sind Versicherungsmonate. Letzter Versicherungsmonat ist der Kalendermonat, in dem die Voraussetzungen gemäß § 116a oder § 116b wegfallen.
-- 3. Ist für ein und denselben Kalendermonat Z 1 und 2 anzuwenden, ist dieser Monat sowohl als Versicherungsmonat gemäß Z 1 als auch 2 zu zählen.
+- 2. Für Versicherungszeiten gemäß § 116 Abs. 7, für die kein Beitrag gemäß § 116 Abs. 9 und 10 entrichtet wurde: Ein Kalendermonat gilt nur dann als Versicherungsmonat, wenn kein sonstiger leistungswirksamer Versicherungsmonat nach Z 1 vorliegt.
+- 3. Für Versicherungszeiten gemäß den §§ 116a und 116b (Zeiten der Kindererziehung): Der erste volle Kalendermonat nach der Erfüllung der Voraussetzungen gemäß den §§ 116a oder 116b und die folgenden Kalendermonate sind Versicherungsmonate. Letzter Versicherungsmonat ist der Kalendermonat, in dem die Voraussetzungen gemäß den §§ 116a oder 116b wegfallen.
+- 4. Sind für ein und denselben Kalendermonat
+  - a) die Z 1 und 3 anzuwenden, so ist dieser Monat als Versicherungsmonat sowohl gemäß Z 1 als auch gemäß Z 3 zu zählen;
+  - b) die Z 2 und 3 anzuwenden, so ist dieser Monat als Versicherungsmonat sowohl gemäß Z 2 als auch gemäß Z 3 zu zählen.
 
 ## § 119a
 <!-- {"label":"§ 119a","id":"NOR12098606","since":"1996-08-01","amended_by":"BGBl. Nr. 412/1996"} -->
@@ -1629,13 +1638,13 @@ leistungsunwirksamer Ersatzmonat.
 (2) Wurden für einen vollen Kalendermonat, der als leistungsunwirksamer Ersatzmonat anzusehen ist, Beiträge einer freiwilligen Versicherung in der Pensionsversicherung ausgenommen die Höherversicherung, geleistet, ist dieser Kalendermonat für die Bemessung des Steigerungsbetrages (§ 139) als leistungswirksamer Ersatzmonat zu zählen.
 
 ## § 120
-<!-- {"label":"§ 120","id":"NOR12115468","since":"1998-01-01","amended_by":"BGBl. I Nr. 30/1998"} -->
+<!-- {"label":"§ 120","id":"NOR12116045","since":"1998-08-01","amended_by":"BGBl. I Nr. 139/1998"} -->
 
 **Wartezeit**
 § 120. (1) Der Anspruch auf jede der im § 112 Abs. 1 angeführten Leistungen ist, abgesehen von den im 2. Unterabschnitt festgesetzten besonderen Voraussetzungen, an die allgemeine Voraussetzung geknüpft, daß die Wartezeit durch Versicherungsmonate, ausgenommen Zeiten einer Selbstversicherung gemäß § 16a des Allgemeinen Sozialversicherungsgesetzes, soweit sie zwölf Versicherungsmonate überschreiten, im Sinne des § 119 erfüllt ist.
 (2) Die Wartezeit entfällt für eine Leistung aus dem Versicherungsfall der Erwerbsunfähigkeit oder aus dem Versicherungsfall des Todes,
 - a) wenn der Versicherungsfall die Folge eines Arbeitsunfalles oder einer Berufskrankheit (§§ 175 und 176 bzw. 177 des Allgemeinen Sozialversicherungsgesetzes) ist, der (die) bei einem in der Pensionsversicherung nach diesem oder einem anderen Bundesgesetz Pflichtversicherten bzw. bei einem nach § 19a des Allgemeinen Sozialversicherungsgesetzes Selbstversicherten eingetreten ist, oder
-- b) wenn der Stichtag (§ 113 Abs. 2) vor dem vollendeten 27. Lebensjahr des (der) Versicherten liegt und der (die) Versicherte mindestens sechs Versicherungsmonate, die nicht auf einer Selbstversicherung gemäß § 16a des Allgemeinen Sozialversicherungsgesetzes beruhen, erworben hat, oder
+(Anm.: lit. b aufgehoben durch BGBl. I Nr. 139/1998)
 - c) wenn der Versicherungsfall die Folge einer anerkannten Dienstbeschädigung im Sinne der für Wehrpflichtige oder für Frauen im Ausbildungsdienst geltenden versorgungsrechtlichen Vorschriften ist.
 (3) Die Wartezeit ist erfüllt, wenn am Stichtag (§ 113 Abs. 2) Versicherungsmonate im Sinne dieses Bundesgesetzes in folgender Mindestzahl vorliegen:
 - 1. für eine Leistung aus einem Versicherungsfall der Erwerbsunfähigkeit sowie aus dem Versicherungsfall des Todes
@@ -1644,7 +1653,8 @@ leistungsunwirksamer Ersatzmonat.
 - 2. für eine Leistung aus einem Versicherungsfall des Alters, und zwar
   - a) für die Alterspension 180 Monate;
   - b) für die vorzeitige Alterspension wegen Erwerbsunfähigkeit 180 Beitragsmonate der Pflichtversicherung;
-  - c) für die vorzeitige Alterspension bei Arbeitslosigkeit, die vorzeitige Alterspension bei langer Versicherungsdauer und die Gleitpension 240 Monate.
+  - c) für die vorzeitige Alterspension bei Arbeitslosigkeit, die vorzeitige Alterspension bei langer Versicherungsdauer und die Gleitpension 240 Monate;
+  - d) für eine Leistung aus einem Versicherungsfall der Erwerbsunfähigkeit sowie aus dem Versicherungsfall des Todes, wenn der Versicherungsfall vor der Vollendung des 27. Lebensjahres des (der) Versicherten eingetreten ist und bis zu diesem Zeitpunkt mindestens sechs Versicherungsmonate, die nicht auf einer Selbstversicherung gemäß § 16a ASVG beruhen, erworben sind.
 (4) Die gemäß Abs. 3 für die Erfüllung der Wartezeit erforderliche Mindestzahl von Versicherungsmonaten muß
 - 1. im Falle des Abs. 3 Z 1 innerhalb der letzten 120 Kalendermonate vor dem Stichtag liegen; dieser Zeitraum verlängert sich, wenn der Stichtag nach Vollendung des 50. Lebensjahres liegt, je nach dem Lebensalter des (der) Versicherten für jeden weiteren Lebensmonat um jeweils zwei Kalendermonate bis zum Höchstausmaß von 360 Kalendermonaten;
 - 2. im Falle des Abs. 3 Z 2 lit. a bis c innerhalb der letzten 360 Kalendermonate vor dem Stichtag liegen.
@@ -1831,7 +1841,7 @@ Ist ein Pensionist gleichzeitig Versicherter, so gilt er für die Feststellung d
 (5) Ein Antrag auf vorzeitige Alterspension bei langer Versicherungsdauer gemäß Abs. 1 ist nicht zulässig, wenn bereits ein bescheidmäßig zuerkannter Anspruch auf eine Pension aus einer gesetzlichen Pensionsversicherung mit Ausnahme von Pensionen aus dem Versicherungsfall des Todes besteht.
 
 ## § 131a
-<!-- {"label":"§ 131a","id":"NOR12116054","since":"1998-01-01","amended_by":"BGBl. I Nr. 139/1998"} -->
+<!-- {"label":"§ 131a","id":"NOR12116055","since":"1998-08-01","amended_by":"BGBl. I Nr. 139/1998"} -->
 
 **Vorzeitige Alterspension bei Arbeitslosigkeit**
 § 131a. (1) Anspruch auf vorzeitige Alterspension bei Arbeitslosigkeit hat der Versicherte nach Vollendung des 60. Lebensjahres, die Versicherte nach Vollendung des 55. Lebensjahres, wenn
@@ -1853,7 +1863,7 @@ für die weitere Dauer der Arbeitslosigkeit. Bei der Feststellung der Voraussetz
 (5) Ein Antrag auf vorzeitige Alterspension bei Arbeitslosigkeit gemäß Abs. 1 ist nicht zulässig, wenn bereits ein bescheidmäßig zuerkannter Anspruch auf eine Pension aus einer gesetzlichen Pensionsversicherung mit Ausnahme von Pensionen aus dem Versicherungsfall des Todes besteht. Dies gilt nicht für einen Anspruch auf Gleitpension gemäß § 131b Abs. 1 Z 1 lit. b.
 
 ## § 131b
-<!-- {"label":"§ 131b","id":"NOR12116056","since":"1998-01-01","amended_by":"BGBl. I Nr. 139/1998"} -->
+<!-- {"label":"§ 131b","id":"NOR12116057","since":"1998-08-01","amended_by":"BGBl. I Nr. 139/1998"} -->
 
 **Gleitpension**
 § 131b. (1) Anspruch auf Gleitpension hat der Versicherte nach Vollendung des 60. Lebensjahres, die Versicherte nach Vollendung des 55. Lebensjahres, wenn
@@ -1965,7 +1975,7 @@ wenn er (sie) infolge von Krankheit oder anderen Gebrechen oder Schwäche seiner
 § 135. Als Hinterbliebenenpensionen werden Witwenpensionen, Witwerpensionen und Waisenpensionen gewährt, wenn die Wartezeit (§ 120) und die besonderen Voraussetzungen gemäß den §§ 136 und 138 erfüllt sind. Die Wartezeit gilt jedenfalls als erfüllt, wenn der (die) Versicherte bis zum Tod Anspruch auf Pension aus der Pensionsversicherung nach diesem Bundesgesetz hatte.
 
 ## § 136
-<!-- {"label":"§ 136","id":"NOR12098631","since":"1996-07-01","amended_by":"BGBl. Nr. 412/1996"} -->
+<!-- {"label":"§ 136","id":"NOR12116059","since":"1998-08-01","amended_by":"BGBl. I Nr. 139/1998"} -->
 
 **Witwen(Witwer)pension**
 § 136. (1) Anspruch auf Witwen(Witwer)pension hat die Witwe nach dem Tod des versicherten Ehegatten bzw. der Witwer nach dem Tod der versicherten Ehegattin. Nimmt die Witwe (der Witwer) die Alters(Erwerbsunfähigkeits)pension gemäß § 134 in Anspruch, so steht ihr (ihm) ein Anspruch auf Witwen(Witwer)pension nicht zu.
@@ -1976,7 +1986,7 @@ wenn er (sie) infolge von Krankheit oder anderen Gebrechen oder Schwäche seiner
   - b) die Ehe mindestens fünf Jahre gedauert und der Altersunterschied der Ehegatten nicht mehr als 25 Jahre betragen hat oder
   - c) die Ehe mindestens zehn Jahre gedauert und der Altersunterschied der Ehegatten mehr als 25 Jahre betragen hat;
 - 3. wenn der überlebende Ehegatte bei Eintritt des Versicherungsfalles des Todes des (der) Versicherten das 35. Lebensjahr bereits vollendet hat und die Ehe in einem Zeitpunkt geschlossen wurde, in dem der Ehegatte bereits das 65. Lebensjahr (die Ehegattin bereits das 60. Lebensjahr) überschritten und keinen bescheidmäßig zuerkannten Anspruch auf eine in Z 2 bezeichnete Pension hatte, es wäre denn, daß die Ehe zwei Jahre gedauert hat.
-Wäre der überlebende Ehegatte im Zeitpunkt des Ablaufs der Frist, für die die Pension zuerkannt wurde, in sinngemäßer Anwendung der §§ 254 Abs. 1 Z 1 und 255 Abs. 3 des Allgemeinen Sozialversicherungsgesetzes als invalid anzusehen und wurde die Weitergewährung der Pension spätestens innerhalb eines Monats nach deren Wegfall beantragt, so ist die Pension für die weitere Dauer der Invalidität zuzuerkennen. Der Anspruch auf eine befristet zuerkannte bzw. für die Dauer der Invalidität weitergewährte Witwen(Witwer)pension erlischt ohne weiteres Verfahren, wenn sich der Bezieher (die Bezieherin) einer solchen Pension wiederverehelicht.
+Wäre der überlebende Ehegatte im Zeitpunkt des Ablaufs der Frist, für die die Pension zuerkannt wurde, in sinngemäßer Anwendung der §§ 254 Abs. 1 Z 1 und 255 Abs. 3 des Allgemeinen Sozialversicherungsgesetzes als invalid anzusehen und wurde die Weitergewährung der Pension spätestens innerhalb von drei Monaten nach deren Wegfall beantragt, so ist die Pension für die weitere Dauer der Invalidität zuzuerkennen. Der Anspruch auf eine befristet zuerkannte bzw. für die Dauer der Invalidität weitergewährte Witwen(Witwer)pension erlischt ohne weiteres Verfahren, wenn sich der Bezieher (die Bezieherin) einer solchen Pension wiederverehelicht.
 (3) Abs. 2 gilt nicht,
 - 1. wenn in der Ehe ein Kind geboren oder durch die Ehe ein Kind legitimiert wurde oder die Witwe sich im Zeitpunkt des Todes des Ehegatten erwiesenermaßen im Zustand der Schwangerschaft befunden hatte oder in diesem Zeitpunkt dem Haushalt der Witwe (des Witwers) ein Kind des (der) Verstorbenen angehörte, das Anspruch auf Waisenpension hat;
 - 2. wenn die Ehe von Personen geschlossen wurde, die bereits früher miteinander verheiratet gewesen sind und bei Fortdauer der früheren Ehe der Witwen(Witwer)pensionsanspruch nicht ausgeschlossen gewesen wäre.
@@ -2076,7 +2086,7 @@ der Alterspension gemäß § 130 Abs. 1, die nach den am Stichtag der erhöhten 
 (2) Der Kinderzuschuß beträgt 300 S monatlich.
 
 ## § 145
-<!-- {"label":"§ 145","id":"NOR40012025","since":"1998-01-01","amended_by":"BGBl. I Nr. 101/2000"} -->
+<!-- {"label":"§ 145","id":"NOR40012026","since":"1998-08-01","amended_by":"BGBl. I Nr. 101/2000"} -->
 
 **Witwen(Witwer)pension, Ausmaß**
 § 145. (1) Das Ausmaß der Witwen(Witwer)pension ergibt sich aus einem Hundertsatz der Pension des (der) Versicherten. Als Pension gilt, wenn der (die) Versicherte im Zeitpunkt des Todes
@@ -2315,11 +2325,11 @@ gleichviel ob und in welcher Höhe die Unterhaltsleistung tatsächlich erbracht 
 (4) Die Gewährung von Maßnahmen zur Festigung der Gesundheit bzw. von Maßnahmen der Gesundheitsvorsorge (§§ 100 und 169) zählt nicht zu den Aufgaben der Rehabilitation.
 
 ## § 158
-<!-- {"label":"§ 158","id":"NOR12098655","since":"1979-01-01"} -->
+<!-- {"label":"§ 158","id":"NOR12116066","since":"1998-08-01","amended_by":"BGBl. I Nr. 139/1998"} -->
 
 **Maßnahmen der Rehabilitation**
 § 158. (1) Zur Erreichung des im § 157 Abs. 3 angestrebten Zieles dienen die Maßnahmen gemäß den §§ 160 bis 162. Der Versicherungsträger gewährt diese Maßnahmen nach pflichtgemäßem Ermessen unter Berücksichtigung der Neigung, Eignung und der bisherigen Tätigkeit des Behinderten, bei den im § 157 Abs. 1 bezeichneten Pensionsbeziehern auch unter Berücksichtigung des Alters, des Zustandes des Leidens oder Gebrechens sowie der Dauer des Pensionsbezuges, sofern und solange die Erreichung dieses Zieles zu erwarten ist.
-(2) Unter Berücksichtigung der Auslastung der eigenen Einrichtungen kann der Versicherungsträger auch Angehörigen (§ 159) eines Versicherten oder eines Pensionisten oder Beziehern von Waisenpensionen (§ 138), die an einer körperlichen, geistigen oder psychischen Behinderung leiden, Maßnahmen der Rehabilitation gemäß § 160 Abs. 1 Z. 1 und 4 und § 162 gewähren; ihre Gewährung ist an die Voraussetzung geknüpft, daß ohne diese Maßnahmen dem Versicherten (Pensionisten) Auslagen erwachsen würden, die seine wirtschaftlichen Verhältnisse übersteigen.
+(2) Unter Berücksichtigung der Auslastung der eigenen Einrichtungen kann der Versicherungsträger auch Angehörigen (§ 159) eines Versicherten oder eines Pensionisten oder Beziehern von Waisenpensionen (§ 138), die an einer körperlichen, geistigen oder psychischen Behinderung leiden, Maßnahmen der Rehabilitation gemäß § 160 Abs. 1 Z. 1 und § 162 gewähren; ihre Gewährung ist an die Voraussetzung geknüpft, daß ohne diese Maßnahmen dem Versicherten (Pensionisten) Auslagen erwachsen würden, die seine wirtschaftlichen Verhältnisse übersteigen.
 
 ## § 159
 <!-- {"label":"§ 159","id":"NOR12098656","since":"1986-01-01","amended_by":"BGBl. Nr. 112/1986"} -->
@@ -2379,13 +2389,13 @@ gemäß BGBl. II Nr. 421/2000 für 2001: 80 S)
 § 163. Der Behinderte ist vom Versicherungsträger über das Ziel und die Möglichkeiten der Rehabilitation nachweislich in geeigneter Weise zu informieren und zu beraten. Der Behinderte hat bei der Durchführung der Maßnahmen der Rehabilitation entsprechend mitzuwirken.
 
 ## § 164
-<!-- {"label":"§ 164","id":"NOR12098661","since":"1996-07-01","amended_by":"BGBl. I Nr. 139/1997"} -->
+<!-- {"label":"§ 164","id":"NOR12116067","since":"1998-08-01","amended_by":"BGBl. I Nr. 139/1998"} -->
 
 **Übergangsgeld**
 § 164. (1) Der Versicherungsträger hat dem Versicherten für die Dauer der Gewährung von medizinischen Maßnahmen der Rehabilitation oder einer Ausbildung gemäß § 161 Abs. 2 Z. 1 ein Übergangsgeld zu leisten. Werden in den Fällen des § 194 Abs. 1 Z 2 lit. a medizinische oder berufliche Maßnahmen der Rehabilitation gewährt, so gebührt Übergangsgeld ab dem Zeitpunkt, in dem die Pension aus dem Versicherungsfall der Erwerbsunfähigkeit mangels dieser Rehabilitationsmaßnahmen angefallen wäre.
 (2) Das Übergangsgeld gebührt monatlich im Ausmaß der Berechnungsgrundlage; Berechnungsgrundlage ist die Pension aus dem Versicherungsfall der Erwerbsunfähigkeit, die zu diesem Zeitpunkt gebührt hätte; ein allenfalls gebührender Zurechnungszuschlag ist ohne Anwendung des § 140 Abs. 3 zu ermitteln. Die Berechnungsgrundlage ist für die Angehörigen des Versicherten (§ 83) zu erhöhen, und zwar für den Ehegatten um 10 vH und für jeden sonstigen Angehörigen um 5 vH. Die Berechnungsgrundlage darf die Bemessungsgrundlage (§§ 122 Abs. 1 bzw. 126) nicht übersteigen. Das Übergangsgeld ist unter Bedachtnahme auf § 51 mit Wirksamkeit ab 1. Jänner eines jeden Jahres mit dem Anpassungsfaktor zu vervielfachen.
 (3) Das Übergangsgeld gemäß Abs. 2 ist mindestens im Ausmaß des jeweils in Betracht kommenden Richtsatzes für die Ausgleichszulage festzusetzen.
-(4) Auf das Übergangsgeld sind ein dem Versicherten gebührendes Erwerbseinkommen bzw. eine Beihilfe zur Deckung des Lebensunterhaltes durch das Arbeitsmarktservice anzurechnen. Hinsichtlich der Ermittlung des Erwerbseinkommens aus einem land(forst)wirtschaftlichen Betrieb ist § 149 Abs. 5 und 6 entsprechend anzuwenden.
+(4) Auf das Übergangsgeld sind ein dem Versicherten gebührendes Erwerbseinkommen bzw. Arbeitslosengeld nach dem AlVG oder eine Beihilfe zur Deckung des Lebensunterhaltes durch das Arbeitsmarktservice anzurechnen. Hinsichtlich der Ermittlung des Erwerbseinkommens aus einem land(forst)wirtschaftlichen Betrieb ist § 149 Abs. 5 und 6 entsprechend anzuwenden.
 (5) Während der Dauer einer Ausbildung gemäß § 161 Abs. 2 Z. 1 kann der Versicherungsträger dem Versicherten einen Beitrag zu den Kosten des Unterhaltes für ihn und seine Angehörigen (§ 159) leisten, soweit billigerweise anzunehmen ist, daß der Versicherte die Kosten der bisherigen Lebensführung aus einem anderen Einkommen nicht decken kann.
 (6) Der Versicherungsträger kann für die Dauer der Gewährung der im § 158 Abs. 2 bezeichneten medizinischen Maßnahmen der Rehabilitation an Angehörige (§ 159) dem Versicherten einen Beitrag zu den Kosten des Unterhaltes für ihn und seine Angehörigen gewähren, wenn der Versicherte im Zusammenhang mit der Inanspruchnahme der Rehabilitation durch den Angehörigen in dieser Zeit eine erhebliche finanzielle Mehrbelastung zu tragen hat.
 
@@ -2665,7 +2675,7 @@ In den Fällen der lit. b kann der Versicherungsträger den Schadenersatzanspruc
 - 6. die Bestimmungen des § 350 Abs. 2 des Allgemeinen Sozialversicherungsgesetzes auch auf Verschreibungen von Heilmitteln in den Fällen des § 85 Abs. 2 lit. b anzuwenden sind.
 
 ## § 194
-<!-- {"label":"§ 194","id":"NOR12098692","since":"1997-01-01","amended_by":"BGBl. Nr. 764/1996"} -->
+<!-- {"label":"§ 194","id":"NOR12116070","since":"1998-08-01","amended_by":"BGBl. I Nr. 139/1998"} -->
 
 **ABSCHNITT V**
 **Verfahren**
@@ -2673,11 +2683,18 @@ In den Fällen der lit. b kann der Versicherungsträger den Schadenersatzanspruc
 - 1. zur Gewährung der Rechts- und Verwaltungshilfe im Sinne des § 360 Abs. 1 des Allgemeinen Sozialversicherungsgesetzes, insbesondere in Beitragsangelegenheiten auch die Kammern, die als gesetzliche berufliche Vertretungen der gemäß den §§ 2 und 3 Versicherten in Betracht kommen, verpflichtet sind; die Kammern sind insbesondere verpflichtet, dem Versicherungsträger auch unaufgefordert alle zur Durchführung der Versicherung erforderlichen Mitteilungen über ihre Mitglieder zu machen. Beginn und Ende der Kammermitgliedschaft eines jeden Mitgliedes sind dem Versicherungsträger unverzüglich bekanntzugeben;
   - 2. a) an Stelle eines Antrages auf eine Pension aus den Versicherungsfällen der geminderten Arbeitsfähigkeit der Antrag auf eine Pension aus den Versicherungsfällen der Erwerbsunfähigkeit auch als Antrag auf Leistungen der Rehabilitation gilt;
   - b) an Stelle der im § 361 Abs. 2 des Allgemeinen Sozialversicherungsgesetzes angeführten Kostenersätze und Pflegekostenzuschüsse die Kostenersätze gemäß § 85 Abs. 2 lit. b und c sowie die Pflegekostenzuschüsse gemäß § 98a zu treten haben und diese Kostenersätze von den gemäß § 77 bezugsberechtigten Personen beantragt werden können;
-- 3. als Leistungssache im Sinne des § 354 des Allgemeinen Sozialversicherungsgesetzes (Sozialrechtssache im Sinne des § 65 Z 4 des Arbeits- und Sozialgerichtsgesetzes) auch die Feststellung von Versicherungszeiten der Pensionsversicherung (§ 117a) und die Feststellung der Erwerbsunfähigkeit (§ 133a) außerhalb des Leistungsfeststellungsverfahrens auf Antrag des Versicherten gilt.
-(Anm.: Z 4 bis 6 aufgehoben durch BGBl. Nr. 104/1985)
+- 3. als Leistungssache im Sinne des § 354 des Allgemeinen Sozialversicherungsgesetzes (Sozialrechtssache im Sinne des § 65 Z 4 des Arbeits- und Sozialgerichtsgesetzes) auch die Feststellung von Versicherungszeiten der Pensionsversicherung (§ 117a) und die Feststellung der Erwerbsunfähigkeit (§ 133a) außerhalb des Leistungsfeststellungsverfahrens auf Antrag des Versicherten gilt;
+- 4. daß bezüglich der Feststellung der Pflichtversicherung und der Beitragspflicht für Pflichtversicherte gemäß § 2 Abs. 1 Z 4 ein Bescheid gemäß § 410 Abs. 1 Z 7 ASVG in Verbindung mit § 410 Abs. 2 ASVG innerhalb von sechs Monaten ab Antragstellung, spätestens jedoch sechs Monate nach Rechtskraft des maßgeblichen Einkommensteuerbescheides, zu erlassen ist.
+(Anm.: Z 5 und 6 aufgehoben durch BGBl. Nr. 104/1985)
 (2) Ist im Verfahren vor dem Versicherungsträger oder vor den Verwaltungsbehörden über die Versicherungspflicht strittig, ob eine freiberufliche Tätigkeit als bildender Künstler im Sinne des § 3 Abs. 3 Z. 4 gegeben ist, ist ein Gutachten des Bundesministeriums für Unterricht und Kunst (Anm. 1) einzuholen. In allen jenen Fällen, in denen keine vom Bundesminister für Unterricht und Kunst (Anm. 1) im Einvernehmen mit dem Bundesminister für soziale Verwaltung durch Verordnung bezeichnete Kunstschule absolviert wurde, hat das Bundesministerium für Unterricht und Kunst (Anm. 1) eine Kommission zu hören. Diese Kommission besteht aus einem Vertreter des Bundesministeriums für Unterricht und Kunst (Anm. 1) als Vorsitzenden und sechs Mitgliedern von Vereinigungen bildender Künstler. Die näheren Bestimmungen über die Errichtung und Tätigkeit der Kommission sowie über die Bestellung ihrer Mitglieder werden durch Verordnung des Bundesministers für Unterricht und Kunst (Anm. 1) im Einvernehmen mit dem Bundesminister für soziale Verwaltung getroffen. Diese Verordnung hat auch ein Verzeichnis der Vereinigungen bildender Künstler zu enthalten, die zur Entsendung von Mitgliedern der Kommission berufen sind. Als solche kommen Vereinigungen bildender Künstler nicht in Betracht, die sich vorwiegend mit der Förderung von wirtschaftlichen Interessen befassen und deren Satzungen die Aufnahme von Personen zulassen, die keine Gewähr für eine schöpferische Kunstentfaltung bieten.
 (________________
 Anm. 1: Z 76 der Novelle BGBl. Nr. 412/1996 lautet: „Im § 194 Abs. 2 wird jeweils der Ausdruck „Bundesministerium für Unterricht, Kunst und Sport“ mit seinen entsprechenden Endungen durch den Ausdruck „Bundesministerium für Wissenschaft, Verkehr und Kunst“ mit seinen entsprechenden Endungen und jeweils der Ausdruck „Bundesminister für Unterricht, Kunst und Sport“ mit seinen entsprechenden Endungen durch den Ausdruck „Bundesminister für Wissenschaft, Verkehr und Kunst“ mit seinen entsprechenden Endungen ersetzt.“. Diese Anordnung konnte nicht durchgeführt werden.)
+
+## § 194a
+<!-- {"label":"§ 194a","id":"NOR12116072","since":"1998-08-01","amended_by":"BGBl. I Nr. 139/1998"} -->
+
+**Feststellungsbescheid**
+§ 194a. Der Versicherungsträger hat in Verwaltungssachen auf Antrag mit Bescheid festzustellen, ob die in § 2 Abs. 1 Z 4 erster Satz genannten Voraussetzungen vorliegen. Dabei darf das Vorliegen der Pflichtversicherung gemäß § 4 Abs. 4 ASVG als Vorfrage nicht beurteilt werden. Der Versicherungsträger hat vielmehr die Einleitung des Verfahrens beim zuständigen Krankenversicherungsträger zu beantragen und das eigene Verfahren bis zur Rechtskraft der Entscheidung im Verwaltungsverfahren auszusetzen (zu unterbrechen). Der zuständige Krankenversicherungsträger hat binnen einem Monat ab Zustellung des Antrages des Versicherungsträgers zu entscheiden, widrigenfalls der Versicherungsträger über die Vorfrage selbst zu entscheiden hat. Die Entscheidung über die Vorfrage ist für den darüber als Hauptfrage zur Entscheidung zuständigen Krankenversicherungträger solange bindend, als er nicht selbst einen Bescheid erläßt (§ 10 Abs. 1a ASVG).
 
 ## § 195
 <!-- {"label":"§ 195","id":"NOR12098693","since":"1994-01-01","amended_by":"BGBl. Nr. 21/1994"} -->
@@ -3009,10 +3026,14 @@ gebühren.
 § 218a. Beschlüsse der Verwaltungskörper über eine Beteiligung an fremden Einrichtungen gemäß § 15 Abs. 2 bedürfen zu ihrer Wirksamkeit der Genehmigung durch den Bundesminister für Arbeit und Soziales im Einvernehmen mit dem Bundesminister für Finanzen.
 
 ## § 219
-<!-- {"label":"§ 219","id":"NOR12098723","since":"1994-01-01","amended_by":"BGBl. Nr. 21/1994"} -->
+<!-- {"label":"§ 219","id":"NOR12116073","since":"1998-08-01","amended_by":"BGBl. I Nr. 139/1998"} -->
 
-**Genehmigung der Veränderungen von Vermögensbeständen**
-§ 219. Beschlüsse der Verwaltungskörper über Veränderungen im Bestand von Liegenschaften, insbesondere über die Erwerbung, Belastung oder Veräußerung von Liegenschaften, ferner über die Errichtung oder Erweiterung von Gebäuden bedürfen – nach Zustimmung des Hauptverbandes gemäß § 31 Abs. 7 Z 1 des Allgemeinen Sozialversicherungsgesetzes – zu ihrer Wirksamkeit der Genehmigung des Bundesministers für Arbeit und Soziales im Einvernehmen mit dem Bundesminister für Finanzen. Das gleiche gilt für Umbauten von Gebäuden, wenn damit eine Änderung des Verwendungszweckes verbunden ist. Erhaltungs- oder Instandsetzungsarbeiten, sofern sie nicht mit diesen Vorhaben in einem ursächlichen Zusammenhang stehen, fallen nicht unter die Genehmigungspflicht.
+**Genehmigung zu Veränderungen von Vermögensbeständen**
+§ 219. (1) Beschlüsse der Verwaltungskörper über Veränderungen im Bestand von Liegenschaften, insbesondere über deren Erwerbung, Belastung oder Veräußerung, oder über die Errichtung oder Erweiterung von Gebäuden bedürfen – nach Zustimmung des Hauptverbandes gemäß § 31 Abs. 7 Z 1 ASVG – zu ihrer Wirksamkeit der Genehmigung des Bundesministers für Arbeit, Gesundheit und Soziales im Einvernehmen mit dem Bundesminister für Finanzen. Das gleiche gilt für den Umbau von Gebäuden, wenn damit eine Änderung des Verwendungszweckes verbunden ist.
+(2) Die Genehmigung gemäß Abs. 1 ist nicht erforderlich,
+- 1. wenn dem Beschluß ein Betrag zugrunde liegt, der das Dreitausendfache der Höchstbeitragsgrundlage gemäß § 45 Abs. 1 ASVG nicht übersteigt, oder
+- 2. wenn Erhaltungs- oder Instandsetzungsarbeiten mit genehmigungspflichtigen Vorhaben in keinem ursächlichen Zusammenhang stehen.
+(3) Beschlüsse der Verwaltungskörper über Angelegenheiten gemäß Abs. 2 sind binnen einem Monat nach Beschlußfassung dem Bundesminister für Arbeit, Gesundheit und Soziales anzuzeigen.
 
 ## § 220
 <!-- {"label":"§ 220","id":"NOR12098724","since":"1994-01-01","amended_by":"BGBl. Nr. 21/1994"} -->
@@ -3417,8 +3438,9 @@ Die Überweisungen nach lit. a sind monatlich in der Höhe eines Zwölftels des 
 (2) Zur Vorbereitung der Durchführung können schon vor dem 1. Jänner 1979 von dem der Kundmachung dieses Bundesgesetzes folgenden Tag an Maßnahmen getroffen sowie Verordnungen erlassen werden. Solche Verordnungen treten frühestens mit 1. Jänner 1979 in Kraft.
 
 ## § 256
-<!-- {"label":"§ 256","id":"NOR12098768","since":"1991-12-28","amended_by":"BGBl. Nr. 677/1991"} -->
+<!-- {"label":"§ 256","id":"NOR12116076","since":"1998-08-01","amended_by":"BGBl. I Nr. 139/1998"} -->
 
+**Schlußbestimmungen zu Art. I des Bundesgesetzes BGBl. Nr. 677/1991 (18. Novelle)**
 § 256. (1) Die §§ 3 Abs. 3 Z 1, 12 Abs. 1 lit. b, Abs. 4 und 5, 20 Abs. 1 und 2, 21 Abs. 1, 25 Abs. 2, 7 und 8, 26a Abs. 1, 27 Abs. 1 Z 1, 27a, 27b, 28 Abs. 2, 29 Abs. 3, 30 Abs. 4, 33 Abs. 6, 34a, 40 Abs. 1, 41 Abs. 1, 48 Abs. 2, 49a, 61a Abs. 1, 78 Abs. 1, 2, 3 und 4, 79 Abs. 1 Z 1 und 2, 83 Abs. 9, 86 Abs. 5 lit. a, 90 Abs. 1 lit. b und d, 91 Abs. 1, 93 Abs. 6, 94 Abs. 2, 95 Abs. 1 und 3, 96 Abs. 2, 99, 99a, 99b, 100 Abs. 1 und 2, 101 Abs. 1 Z 4, 115 Abs. 1 Z 3, 116 Abs. 1 Z 3 und Abs. 9, 120 Abs. 1, 2 lit. b und Abs. 6, 122 Abs. 2 und Abs. 4 Z 1, 123 Abs. 2 Z 2, 130 Abs. 6 und 7, 131a Abs. 1 Z 4, 139 Abs. 5, 150 Abs. 1, 160 Abs. 2, 169 Abs. 2 Z 5, 185 Abs. 3, 193, 199, 201, 204 Abs. 5, 205, 218a, 223 Abs. 1, 229a und 253a in der Fassung des Bundesgesetzes BGBl. Nr. 677/1991 treten mit 1. Jänner 1992 in Kraft.
 (2) Personen, die nach den am 31. Dezember 1991 in Geltung gestandenen Vorschriften des § 12 Abs. 1 lit. b zur Weiterversicherung in der Pensionsversicherung nach diesem Bundesgesetz berechtigt waren, es aber nach den Bestimmungen des § 12 Abs. 1 lit. b in der Fassung des Bundesgesetzes BGBl. Nr. 677/1991 nicht mehr gewesen wären, können das Recht auf freiwillige Weiterversicherung in der Pensionsversicherung noch bis zum 30. Juni 1992 geltend machen.
 (3) Personen, die gemäß § 115 Abs. 1 Z 3 in der am 31. Dezember 1991 in Geltung gestandenen Fassung Beiträge wirksam entrichten konnten, es aber nach den Bestimmungen des § 115 Abs. 1 Z 3 in der Fassung des Bundesgesetzes BGBl. Nr. 677/1991 nicht mehr können, können diese Beiträge bis 31. Dezember 1992 wirksam entrichten.
@@ -3428,21 +3450,24 @@ Die Überweisungen nach lit. a sind monatlich in der Höhe eines Zwölftels des 
 (7) § 131a Abs. 1 Z 4 in der Fassung des Bundesgesetzes BGBl. Nr. 677/1991 ist nur auf Versicherungsfälle anzuwenden, in denen der Stichtag nach dem 31. Dezember 1991 liegt.
 
 ## § 257
-<!-- {"label":"§ 257","id":"NOR12098769","since":"1992-08-05","amended_by":"BGBl. Nr. 474/1992"} -->
+<!-- {"label":"§ 257","id":"NOR12116077","since":"1998-08-01","amended_by":"BGBl. I Nr. 139/1998"} -->
 
+**Schlußbestimmungen zu Art. II des Sozialrechts-Änderungsgesetzes 1992, BGBl. Nr. 474**
 § 257. (1) Die §§ 83 Abs. 4 Z 1, 128 Abs. 2 Z 1, 149 Abs. 4 lit. b, 229b und 254 lit. i und j treten mit 1. September 1992 in Kraft.
 (2) Der Anspruch auf die Leistungen der Krankenversicherung für Personen, die am 31. August 1992 als Angehörige galten, nach den Bestimmungen des Bundesgesetzes BGBl. Nr. 474/1992 aber nicht mehr als Angehörige gelten, bleibt auch über das Ende der Angehörigeneigenschaft aufrecht, solange die Voraussetzungen für einen am 31. August 1992 bestandenen Leistungsanspruch gegeben sind.
 (3) § 128 Abs. 2 Z 1 in der Fassung des Bundesgesetzes BGBl. Nr. 474/1992 ist in allen Fällen anzuwenden, in denen das Kind das 18. Lebensjahr nach dem 31. Dezember 1987 vollendet.
 (4) § 128 Abs. 2 Z 1 erster Halbsatz in der vor dem 1. September 1992 geltenden Fassung, ist in allen Fällen weiter anzuwenden, in denen das Kind das 18. Lebensjahr vor dem 1. September 1992 vollendet hat und eine im § 1 des Studienförderungsgesetzes 1983, BGBl. Nr. 436, genannte Einrichtung besucht hat.
 
 ## § 258
-<!-- {"label":"§ 258","id":"NOR12098770","since":"1993-01-13","amended_by":"BGBl. Nr. 17/1993"} -->
+<!-- {"label":"§ 258","id":"NOR12116078","since":"1998-08-01","amended_by":"BGBl. I Nr. 139/1998"} -->
 
+**Schlußbestimmung zu Art. II des 2. Sozialrechts-Änderungsgesetzes 1992, BGBl. Nr. 17/1993**
 § 258. Die Abs. 1 und 2 des § 150 in der Fassung des Bundesgesetzes BGBl. Nr. 17/1993 treten mit 1. Jänner 1993 in Kraft.
 
 ## § 259
-<!-- {"label":"§ 259","id":"NOR12098771","since":"1996-08-01","amended_by":"BGBl. Nr. 412/1996"} -->
+<!-- {"label":"§ 259","id":"NOR12116079","since":"1998-08-01","amended_by":"BGBl. I Nr. 139/1998"} -->
 
+**Schlußbestimmungen zu Art. I des Bundesgesetzes BGBl. Nr. 336/1993 (19. Novelle)**
 § 259. (1) Es treten in Kraft:
 - 1. rückwirkend mit 1. Jänner 1992 die §§ 32 Abs. 2, 79 Abs. 1, 86 Abs. 5 lit. a, 93 Abs. 6, 172 Abs. 1 lit. a in der Fassung des Bundesgesetzes BGBl. Nr. 336/1993;
 - 2. rückwirkend mit 1. Juli 1992 § 198 Abs. 2 zweiter Satz in der Fassung des Bundesgesetzes BGBl. Nr. 336/1993;
@@ -3474,8 +3499,9 @@ Die Pension gemäß Z 1 unterliegt sämtlichen Bestimmungen des ab 1. Juli 1993 
 (16) § 116a in der Fassung des Art. I Z 33 ist für vor dem 1. Jänner 1956 gelegene Zeiten mit der Maßgabe anzuwenden, daß die (der) Versicherte im Zeitpunkt der Geburt des Kindes ihren (seinen) Wohnsitz im Inland hatte.
 
 ## § 260
-<!-- {"label":"§ 260","id":"NOR12098772","since":"1994-01-12","amended_by":"BGBl. Nr. 21/1994"} -->
+<!-- {"label":"§ 260","id":"NOR12116080","since":"1998-08-01","amended_by":"BGBl. I Nr. 139/1998"} -->
 
+**Schlußbestimmungen zum Bundesgesetz BGBl. Nr. 21/1994 (20. Novelle)**
 § 260. (1) Es treten in Kraft:
 - 1. rückwirkend mit 1. Jänner 1993 § 35a in der Fassung des Bundesgesetzes BGBl. Nr. 21/1994;
 - 2. rückwirkend mit 1. Juli 1993 die §§ 29 Abs. 1, 116a, 127b Abs. 1 erster Satz, erster Halbsatz und letzter Satz, 127b Abs. 2 letzter Satz, 139 Abs. 2 und 4, 140 Abs. 2 und 3, 143 Abs. 3 bis 6, 149 Abs. 3, 259 Abs. 1 Z 3 und 5 und 259 Abs. 5 bis 16 in der Fassung des Bundesgesetzes BGBl. Nr. 21/1994;
@@ -3492,21 +3518,24 @@ Die Anwartschaft (Pension) darf das im § 197 Abs. 5 und den darauf beruhenden R
 (8) Der Bundesbeitrag gemäß § 34 Abs. 3 lit. b gebührt letztmalig als Zuschuß zu den vor dem 1. Jänner 1993 aufgewendeten Mitteln für den Umbau von Gebäuden, der gemäß § 219 in Verbindung mit § 31 Abs. 6 lit. a des Allgemeinen Sozialversicherungsgesetzes in der am 31. Dezember 1993 in Geltung gestandenen Fassung deshalb nicht genehmigungspflichtig ist, weil damit keine Änderung des Verwendungszwecks verbunden ist.
 
 ## § 261
-<!-- {"label":"§ 261","id":"NOR12098773","since":"1994-04-29","amended_by":"BGBl. Nr. 314/1994"} -->
+<!-- {"label":"§ 261","id":"NOR12116081","since":"1998-08-01","amended_by":"BGBl. I Nr. 139/1998"} -->
 
+**Schlußbestimmung zu Art. 2 des Arbeitsmarktservice-Begleitgesetzes, BGBl. Nr. 314/1994**
 § 261. Die §§ 41 Abs. 5, 122 Abs. 2 Z 3, 131a Abs. 1 Z 6, 162 Abs. 4, 166 Abs. 2 und 3 und 168 erster Satz in der Fassung des Bundesgesetzes BGBl. Nr. 314/1994 treten mit 1. Juli 1994 in Kraft.
 
 ## § 262
-<!-- {"label":"§ 262","id":"NOR12098774","since":"1995-02-23","amended_by":"BGBl. Nr. 132/1995"} -->
+<!-- {"label":"§ 262","id":"NOR12116082","since":"1998-08-01","amended_by":"BGBl. I Nr. 139/1998"} -->
 
+**Schlußbestimmungen zu Art. II des Bundesgesetzes BGBl. Nr. 132/1995**
 § 262. (1) Die §§ 145, 229c in der Fassung des Bundesgesetzes BGBl. Nr. 132/1995 sowie die Aufhebung der §§ 148 und 259 Abs. 1 Z 7 und Abs. 14 treten am 1. Jänner 1995 in Kraft.
 (2) § 145 in der Fassung des Bundesgesetzes BGBl. Nr. 132/1995 ist anzuwenden:
 - 1. auf alle Versicherungsfälle des Todes, in denen der Stichtag nach dem 31. Dezember 1994 liegt. In den Fällen des § 145 Abs. 1 Z 4 und 5 ist, sofern der Stichtag der Pension des (der) Verstorbenen vor dem 1. Juli 1993 liegt, § 145 Abs. 1 in der am 30. Juni 1993 geltenden Fassung mit der Maßgabe anzuwenden, daß der Hundertsatz von 60 durch den im § 145 Abs. 1 erster Satz in der ab 1. Jänner 1995 geltenden Fassung genannten Hundertsatz ersetzt wird;
 - 2. auf die gemäß § 136 des Gewerblichen Sozialversicherungsgesetzes in der Fassung des Art. I Z 6 der 4. Novelle zum Gewerblichen Sozialversicherungsgesetz, BGBl. Nr. 283/1981, gebührenden Witwerpensionen, in denen der Versicherungsfall nach dem 31. Mai 1981 eingetreten ist, mit Ausnahme der im Art. II Abs. 5 der 4. Novelle zum Gewerblichen Sozialversicherungsgesetz bezeichneten Pensionen.
 
 ## § 263
-<!-- {"label":"§ 263","id":"NOR12098775","since":"1996-01-01","amended_by":"BGBl. Nr. 832/1995"} -->
+<!-- {"label":"§ 263","id":"NOR12116083","since":"1998-08-01","amended_by":"BGBl. I Nr. 139/1998"} -->
 
+**Schlußbestimmungen zu Art. XXX des Strukturanpassungsgesetzes, BGBl. Nr. 297/1995**
 § 263. (1) Es treten in Kraft:
 - 1. mit 1. Jänner 1995 § 34a Abs. 2 in der Fassung des Bundesgesetzes BGBl. Nr. 297/1995;
 - 2. mit 1. März 1995 § 29 Abs. 2 in der Fassung des Bundesgesetzes BGBl. Nr. 297/1995;
@@ -3516,18 +3545,21 @@ Die Anwartschaft (Pension) darf das im § 197 Abs. 5 und den darauf beruhenden R
 (3) § 131 Abs. 3 in der am 31. Dezember 1995 geltenden Fassung ist für das Kalenderjahr 1995 anzuwenden.
 
 ## § 264
-<!-- {"label":"§ 264","id":"NOR12098776","since":"1995-12-22","amended_by":"BGBl. Nr. 832/1995"} -->
+<!-- {"label":"§ 264","id":"NOR12116084","since":"1998-08-01","amended_by":"BGBl. I Nr. 139/1998"} -->
 
+**Schlußbestimmung zu Art. IV des Sozialrechts-Änderungsgesetzes 1995, BGBl. Nr. 832**
 § 264. § 263 Abs. 2 in der Fassung des Bundesgesetzes BGBl. Nr. 832/1995 tritt am 1. Jänner 1996 in Kraft.
 
 ## § 265
-<!-- {"label":"§ 265","id":"NOR12098777","since":"1996-03-30","amended_by":"BGBl. Nr. 153/1996"} -->
+<!-- {"label":"§ 265","id":"NOR12116085","since":"1998-08-01","amended_by":"BGBl. I Nr. 139/1998"} -->
 
+**Schlußbestimmung zu Art. 5 des Arbeitsmarktpolitikgesetzes 1996, BGBl. Nr. 153**
 § 265. § 131a Abs. 1 Z 7 in der Fassung des Bundesgesetzes BGBl. Nr. 153/1996 tritt am 1. April 1996 in Kraft.
 
 ## § 266
-<!-- {"label":"§ 266","id":"NOR12098778","since":"1996-07-01","amended_by":"BGBl. I Nr. 139/1997"} -->
+<!-- {"label":"§ 266","id":"NOR12116086","since":"1998-08-01","amended_by":"BGBl. I Nr. 139/1998"} -->
 
+**Schlußbestimmung zu Art. 35 des Strukturanpassungsgesetzes 1996, BGBl. Nr. 201**
 § 266. (1) Es treten in Kraft:
 - 1. rückwirkend mit 1. Jänner 1996 die §§ 34 Überschrift und 34 Abs. 2 in der Fassung des Art. 35 Z 4 und 5 und 34b in der Fassung des Bundesgesetzes BGBl. Nr. 201/1996;
 - 2. mit 1. April 1996 der § 27 Abs. 1 Z 2 in der Fassung des Bundesgesetzes BGBl. Nr. 201/1996;
@@ -3597,8 +3629,9 @@ gebührt zu der im Jänner 1997 bzw. Juli 1997 auszuzahlenden Pension eine zusä
 (21) Für Personen, denen vor dem 1. Jänner 1996 ein Arbeitslosengeld gemäß § 18 Abs. 2 lit. c des Arbeitslosenversicherungsgesetzes 1977 in der am 31. Juli 1993 geltenden Fassung zuerkannt wurde, ist § 131c Abs. 1 in der am 31. August 1996 geltenden Fassung weiterhin anzuwenden.
 
 ## § 267
-<!-- {"label":"§ 267","id":"NOR12098779","since":"1996-08-21","amended_by":"BGBl. Nr. 412/1996"} -->
+<!-- {"label":"§ 267","id":"NOR12116087","since":"1998-08-01","amended_by":"BGBl. I Nr. 139/1998"} -->
 
+**Schlußbestimmungen zu Art. I des Bundesgesetzes BGBl. Nr. 412/1996 (21. Novelle)**
 § 267. (1) Es treten in Kraft:
 - 1. mit 1. August 1996 die §§ 4 Abs. 1 Z 1, 6 Abs. 1 Z 2, Z 3 und Z 5 sowie Abs. 3 Z 2 und Z 3, 7 Abs. 1 Z 2 und Z 3 sowie Abs. 2 Z 2 und Z 3, 8 Abs. 1 lit. c, 10 Abs. 3, 12 Abs. 4 lit. c, 18 Abs. 4, 22 Abs. 1, 28 Abs. 1, 29 Abs. 1 und 2, 31 Abs. 1, 35 Abs. 5, 44 Abs. 2 Z 2, 59, 60, 61a, 70 Abs. 3, 77 Abs. 1, 83 Abs. 6 lit. c und d sowie Abs. 10, 85 Abs. 3, 92 Abs. 3, 99a Abs. 2, 103 Abs. 2, 3 und 6, 114, 116 Abs. 1 Z 1, 116a Überschrift, 116a Abs. 1 und 8, 116b, 119 Z 1 und 2, 119a Abs. 1, 129 Abs. 4 lit. b, 139 Abs. 2 Z 1, 142, 143 Abs. 5, 146 Abs. 4, 149 Abs. 1, 153 Abs. 4, 160 Abs. 1, 169 Abs. 3, 183 Abs. 1, 194 Abs. 1 Z 2 lit. a und b sowie Abs. 2, 197 Abs. 5 Z 1, 201, 225 Abs. 3, 226 Abs. 1 und 2, 229 Abs. 2 Z 1, 247, 250 Abs. 1, 259 Abs. 4 und 5 in der Fassung des Bundesgesetzes BGBl. Nr. 412/1996 und die Aufhebung des § 150 Abs. 5;
 - 2. mit 1. September 1996 die §§ 131a Abs. 1 und 2, 145 Abs. 3 Z 2 und Abs. 4 Z 2 in der Fassung des Bundesgesetzes BGBl. Nr. 412/1996;
@@ -3615,15 +3648,17 @@ gebührt zu der im Jänner 1997 bzw. Juli 1997 auszuzahlenden Pension eine zusä
 (4) Für das Jahr 1995 ist unter Berücksichtigung der ab 1. April 1995 gemäß Art. XXX Z 1 des Strukturanpassungsgesetzes, BGBl. Nr. 297/1995, erfolgten vollen Hinzurechnung der Beiträge zur Kranken- und Pensionsversicherung eine durchschnittliche Beitragsgrundlage zu bilden. Ergibt sich hiebei ohne Anwendung des § 25 Abs. 5 dieses Bundesgesetzes ein Betrag, der über dem Betrag liegt, der sich aus der Summe der auf die Kalendermonate der Pflichtversicherung in der Pensionsversicherung nach diesem Bundesgesetz entfallenden Mindestbeitragsgrundlagen gemäß § 25 Abs. 5 dieses Bundesgesetzes in der Fassung BGBl. Nr. 158/1987 in Verbindung mit der Verordnung des Bundesministers für Arbeit und Soziales, BGBl. Nr. 1026/1994, bzw. in der Fassung BGBl. Nr. 297/1995, geteilt durch die Anzahl dieser Kalendermonate, ergibt, dann ist bei der Berechnung der Beiträge zur Pensionsversicherung nach diesem Bundesgesetz in den Monaten Jänner bis März 1995 § 25 Abs. 5 dieses Bundesgesetzes nicht anzuwenden.
 
 ## § 268
-<!-- {"label":"§ 268","id":"NOR12098780","since":"1996-11-01","amended_by":"BGBl. Nr. 600/1996"} -->
+<!-- {"label":"§ 268","id":"NOR12116088","since":"1998-08-01","amended_by":"BGBl. I Nr. 139/1998"} -->
 
+**Schlußbestimmung zu Art. II des Bundesgesetzes BGBl. Nr. 600/1996**
 § 268. Es treten in Kraft:
 - 1. mit 1. Jänner 1997 die §§ 2 Abs. 1 Z 3 und 36 in der Fassung des Bundesgesetzes BGBl. Nr. 600/1996;
 - 2. rückwirkend mit 1. September 1996 § 266 Abs. 21 in der Fassung des Bundesgesetzes BGBl. Nr. 600/1996.
 
 ## § 269
-<!-- {"label":"§ 269","id":"NOR12098781","since":"1996-12-31","amended_by":"BGBl. Nr. 764/1996"} -->
+<!-- {"label":"§ 269","id":"NOR12116089","since":"1998-08-01","amended_by":"BGBl. I Nr. 139/1998"} -->
 
+**Schlußbestimmungen zu Art. II des 2. Sozialrechts-Änderungsgesetzes 1996, BGBl. Nr. 764**
 § 269. (1) Es treten in Kraft:
 - 1. mit 1. Jänner 1997 die §§ 73 Abs. 1, 3 und 4 und 266 Abs. 3 in der Fassung des Bundesgesetzes BGBl. Nr. 764/1996;
 - 2. rückwirkend mit 1. August 1996 § 92 Abs. 3 in der Fassung des Bundesgesetzes BGBl. Nr. 764/1996.
@@ -3635,23 +3670,25 @@ gebührt zu der im Jänner 1997 bzw. Juli 1997 auszuzahlenden Pension eine zusä
 (7) § 27b ist für Zusatzbeiträge in der Krankenversicherung (§ 27a), die für die Jahre 1997 bis 2000 geleistet werden, nicht anzuwenden.
 
 ## § 270
-<!-- {"label":"§ 270","id":"NOR12113219","since":"1997-04-25","amended_by":"BGBl. I Nr. 47/1997"} -->
+<!-- {"label":"§ 270","id":"NOR12116090","since":"1998-08-01","amended_by":"BGBl. I Nr. 139/1998"} -->
 
+**Schlußbestimmungen zu Art. 8 des Bundesgesetzes BGBl. I Nr. 47/1997**
 § 270. (1) Die §§ 4 Abs. 2 Z 7, 116a Abs. 5 Z 1 und Abs. 6 und 122 Abs. 2 Z 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 47/1997 treten mit 1. Juli 1997 in Kraft. Für Ansprüche auf Grund von Geburten vor dem 1. Juli 1997 sind die genannten Bestimmungen weiterhin in der am 30. Juni 1997 geltenden Fassung anzuwenden.
 (2) § 131c Abs. 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 47/1997 tritt rückwirkend mit 1. November 1996 in Kraft.
 
 ## § 271
-<!-- {"label":"§ 271","id":"NOR12116091","since":"1997-08-01","amended_by":"BGBl. I Nr. 139/1998"} -->
+<!-- {"label":"§ 271","id":"NOR12116132","since":"1998-08-01","amended_by":"BGBl. I Nr. 139/1998"} -->
 
 § 271. Die §§ 115 Abs. 1 Z 4 und 5, 118 Abs. 2 lit. d, 127 Abs. 2 lit. d und e, 127b Abs. 4 sowie 197 Abs. 5 Z 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 64/1997 treten mit 1. August 1997 in Kraft. Bei ihrer Anwendung sind die auf Grund der Ermächtigung gemäß § 2 Abs. 3 des Bundesverfassungsgesetzes über die Begrenzung von Bezügen öffentlicher Funktionäre erlassenen landesgesetzlichen Regelungen den Bestimmungen des 4. Abschnittes des Bundesbezügegesetzes sowie des § 49h Abs. 3 des Bezügegesetzes, jeweils in der Fassung des Bezügebegrenzungsgesetzes, BGBl. I Nr. 64/1997, gleichzuhalten.
 
 ## § 272
-<!-- {"label":"§ 272","id":"NOR12113104","since":"1997-07-01","amended_by":"BGBl. I Nr. 61/1997"} -->
+<!-- {"label":"§ 272","id":"NOR12116092","since":"1998-08-01","amended_by":"BGBl. I Nr. 139/1998"} -->
 
+**Schlußbestimmung zu Art. XXIX des Bundesgesetzes BGBl. I Nr. 61/1997**
 § 272. § 145 Abs. 5 Z 10a in der Fassung des Bundesgesetzes BGBl. I Nr. 61/1997 tritt mit 1. Jänner 1997 in Kraft.
 
 ## § 273
-<!-- {"label":"§ 273","id":"NOR12117249","since":"1998-01-01","amended_by":"BGBl. I Nr. 86/1999"} -->
+<!-- {"label":"§ 273","id":"NOR12117250","since":"1998-08-01","amended_by":"BGBl. I Nr. 86/1999"} -->
 
 § 273. (1) Es treten in Kraft:
 - 1. mit 1. Jänner 1998 § 1, § 2 Abs. 1 Z 3 und 4, § 3 Abs. 1 in der Fassung der Z 4, § 4 Abs. 1 Z 5 und 6 sowie Abs. 2 Z 6, § 5 samt Überschrift, § 6 Abs. 1 Z 6 in der Fassung der Z 10, Abs. 4 und 5, § 7 Abs. 1 Z 6 in der Fassung der Z 16, Abs. 4 und 5, und die §§ 18 Abs. 1, 25 Abs. 1 bis 6 in der Fassung der Z 22 und Abs. 8, 25a samt Überschrift, 26 Abs. 1, 27 Abs. 1 in der Fassung der Z 29 und Abs. 8, 29 Abs. 1 und 2 in der Fassung der Z 35 und 36, 33 Abs. 6, 8 und 9, 34 Abs. 1 in der Fassung ab 1. Jänner 1998, 35 Abs. 3 und 4, 54, 60 Abs. 1, 60 Abs. 2 in der Fassung der Z 47, 61 samt Überschrift, 61a, 71 Abs. 1 Z 4 und 5, 79 Abs. 1 Z 3, 83 Abs. 6 lit. a, 84, 102 Abs. 5, 102a bis 102d samt Überschriften, 118 Abs. 2 lit. e, 130 Abs. 1 und 2, 131 Abs. 1 Z 4 und Abs. 5, 131a Abs. 2 Z 1, Abs. 2a und 5, 131b, 131c Abs. 1 Z 2 und 3, 132 Abs. 1 Z 3, 143 Abs. 1 und 3, 145 Abs. 1 Z 5 und Abs. 6 Z 2, 149 Abs. 1 und 7, 217 samt Überschrift, 229 bis 229d sowie 254 lit. c, i, j und k in der Fassung des Bundesgesetzes BGBl. I Nr. 139/1997;
@@ -3726,7 +3763,7 @@ der gemäß § 139 ohne den besonderen Steigerungsbetrag (§ 141) ermittelten Pe
 (28) § 156 ist für die zusätzliche Ausgleichszulage nicht anzuwenden. Der Aufwand ist vom Bund zu tragen.
 
 ## § 274
-<!-- {"label":"§ 274","id":"NOR12116094","since":"1997-12-30","amended_by":"BGBl. I Nr. 139/1998"} -->
+<!-- {"label":"§ 274","id":"NOR12116095","since":"1998-08-01","amended_by":"BGBl. I Nr. 139/1998"} -->
 
 § 274. (1) Die §§ 4 Abs. 2 Z 6, 6 Abs. 1 Z 5, 35b, 36 Abs. 1, 87 und 102 Abs. 5 treten mit 1. Jänner 2000 in Kraft.
 (2) Der § 4 Abs. 2 Z 1, 3 bis 5, 7 und 8 tritt mit Ablauf des 31. Dezember 1999 außer Kraft.
@@ -3744,8 +3781,9 @@ der gemäß § 139 ohne den besonderen Steigerungsbetrag (§ 141) ermittelten Pe
 der Beiträge gemäß den §§ 27 Abs. 1 Z 1 und 27a zu entrichten.
 
 ## § 275
-<!-- {"label":"§ 275","id":"NOR12115469","since":"1998-01-15","amended_by":"BGBl. I Nr. 30/1998"} -->
+<!-- {"label":"§ 275","id":"NOR12116096","since":"1998-08-01","amended_by":"BGBl. I Nr. 139/1998"} -->
 
+**Schlußbestimmung zu Art. 9 des Gesetzes über die Ausbildung von Frauen im Bundesheer, BGBl. I Nr. 30/1998**
 § 275. Die §§ 4 Abs. 2 Z 8 und Abs. 3 Z 4, 8 Abs. 1 lit. c, 12 Abs. 4 lit. c, 28 samt Überschrift, 55 Abs. 4, 59 samt Überschrift, 116 Abs. 1 Z 3 sowie 120 Abs. 2 lit. c in der Fassung des Bundesgesetzes BGBl. I Nr. 30/1998 treten mit 1. Jänner 1998 in Kraft.
 
 ## Art. 2
