@@ -759,7 +759,7 @@ Sprengelrichter
 (2) Für die Sprengelrichter dürfen keine eigenen Gerichtsabteilungen eröffnet werden.
 
 ## § 66
-<!-- {"label":"§ 66","id":"NOR40014196","since":"2002-01-01","amended_by":"BGBl. I Nr. 142/2000"} -->
+<!-- {"label":"§ 66","id":"NOR40038975","since":"2003-01-01","amended_by":"BGBl. I Nr. 7/2003"} -->
 
 Gehalt des Richters
 § 66. (1) Das Gehalt des Richters wird durch die Gehaltsgruppe und in ihr durch die Gehaltsstufe bestimmt. Es beträgt:
@@ -804,7 +804,7 @@ Ein festes Gehalt gebührt:
 (12) Dem Präsidenten eines Gerichtshofes erster Instanz gebührt bis einschließlich der Gehaltsstufe 7 eine ruhegenußfähige Ergänzungszulage im Ausmaß des Unterschiedsbetrages zwischen seinem Gehalt und dem Gehalt der Gehaltsstufe 7 der Gehaltsgruppe R 2 und in der Gehaltsstufe 8 auf das Gehalt der Gehaltsstufe 8 der Gehaltsgruppe R 2.
 
 ## § 67
-<!-- {"label":"§ 67","id":"NOR40014197","since":"2002-01-01","amended_by":"BGBl. I Nr. 142/2000"} -->
+<!-- {"label":"§ 67","id":"NOR40038977","since":"2003-01-01","amended_by":"BGBl. I Nr. 7/2003"} -->
 
 Gehalt des Richteramtsanwärters
 § 67. Das Gehalt beträgt
@@ -812,7 +812,7 @@ Gehalt des Richteramtsanwärters
 - 2. für Richteramtsanwärter mit Prüfung 1 885,0 Euro. § 66 Abs. 3 erster Satz ist anzuwenden.
 
 ## § 68
-<!-- {"label":"§ 68","id":"NOR40014198","since":"2002-01-01","amended_by":"BGBl. I Nr. 142/2000"} -->
+<!-- {"label":"§ 68","id":"NOR40038978","since":"2003-01-01","amended_by":"BGBl. I Nr. 7/2003"} -->
 
 Dienstzulage
 § 68. Eine ruhegenußfähige Dienstzulage gebührt folgenden Richtern im nachgenannten Ausmaß:
@@ -1095,14 +1095,14 @@ auf die Hälfte zu ermäßigen (Herabsetzung der Auslastung).
 (5) Soweit für eine neuerliche Herabsetzung der Auslastung nur mehr weniger als ein Jahr zur Verfügung steht, kann abweichend vom § 76a Abs. 2 die Auslastung für diesen kürzeren Zeitraum herabgesetzt werden.
 
 ## § 76d
-<!-- {"label":"§ 76d","id":"NOR40031352","since":"2002-01-01","amended_by":"BGBl. I Nr. 87/2002"} -->
+<!-- {"label":"§ 76d","id":"NOR40035490","since":"2003-01-01","amended_by":"BGBl. I Nr. 119/2002"} -->
 
 § 76d. (1) Der Monatsbezug und die Aufwandsentschädigung des Richters nach den §§ 68c oder 170a gebühren im halben Ausmaß, wenn
 - 1. seine Auslastung nach den §§ 76a oder 76b auf die Hälfte herabgesetzt worden ist oder
 - 2. er eine Teilauslastung nach den §§ 15h und 15i MSchG oder nach den §§ 8 oder 8a VKG in Anspruch nimmt.
 Diese Verminderung wird abweichend vom § 6 des Gehaltsgesetzes 1956 für den Zeitraum wirksam, für den die Maßnahme nach der Z 1 oder 2 gilt.
 (2) Für den Zeitraum der Herabsetzung der Auslastung oder der Teilauslastung umfaßt die Bemessungsgrundlage des Pensionsbeitrages nach § 22 des Gehaltsgesetzes 1956 die nach Abs. 1 halbierten Bezüge.
-(3) § 15a des Gehaltsgesetzes 1956 und § 2 Abs. 1a des Nebengebührenzulagengesetzes, BGBl. Nr. 485/1971, sind mit der Maßgabe anzuwenden, daß
+(3) § 15a des Gehaltsgesetzes 1956 und § 59 Abs. 2 des Pensionsgesetzes 1965 sind mit der Maßgabe anzuwenden, daß
 - 1. an die Stelle des Begriffes der Herabsetzung der regelmäßigen Wochendienstzeit der Begriff der Herabsetzung der Auslastung und
 - 2. an die Stelle des Begriffes der Teilzeitbeschäftigung der Begriff der Teilauslastung treten.
 (4) Ein Zuschlag gemäß § 16 Gehaltsgesetz 1956 für zusätzliche Dienstleistungen (zB auf Grund einer Inanspruchnahme im Rahmen der Rufbereitschaft) gebührt nur dann, wenn damit das Ausmaß des regelmäßigen Dienstes bei voller Auslastung überschritten wird.
@@ -1906,7 +1906,7 @@ bis einschließlich 1. Oktober 1940 ............... 720.
 (4) Eine Ernennung auf eine Planstelle der Gehaltsgruppen I bis III mit einem nach dem 31. Jänner 1999 gelegenen Wirksamkeitstermin ist nur mehr für jene Personen zulässig, die am 31. Jänner 1999 auf eine Planstelle dieser Gehaltsgruppen ernannt sind.
 
 ## § 168
-<!-- {"label":"§ 168","id":"NOR40014201","since":"2002-01-01","amended_by":"BGBl. I Nr. 142/2000"} -->
+<!-- {"label":"§ 168","id":"NOR40038979","since":"2003-01-01","amended_by":"BGBl. I Nr. 7/2003"} -->
 
 Planstellen und ihre Zuordnung zu den Gehaltsgruppen I bis III
 § 168. (1) Für die in den Gehaltsgruppen I bis III ernannten Richter sind folgende Planstellen vorgesehen:
@@ -1966,7 +1966,7 @@ ____________________________________________________________________
 (8) § 66 Abs. 5 bis 9 ist anzuwenden.
 
 ## § 168a
-<!-- {"label":"§ 168a","id":"NOR40014202","since":"2002-01-01","amended_by":"BGBl. I Nr. 142/2000"} -->
+<!-- {"label":"§ 168a","id":"NOR40038980","since":"2003-01-01","amended_by":"BGBl. I Nr. 7/2003"} -->
 
 Begünstigungen für ehemals politisch Verfolgte
 § 168a. (1) Die Zeit, die ein Richter in den Jahren 1938 bis 1945 wegen seiner politischen Gesinnung oder wegen tatsächlicher oder angeblicher Betätigung gegen die nationalsozialistische Gewaltherrschaft oder in den Jahren 1933 bis 1938 wegen Betätigung für eine aufgelöste Partei, ausgenommen die NSDAP und den Heimatschutz (Richtung Kammerhofer), in gerichtlicher oder polizeilicher Haft zugebracht hat, ist, wenn die Zeit nach den geltenden Vorschriften für die Vorrückung anrechenbar ist und wenn die Haft nicht auf Handlungen zurückgeht, die den Betroffenen der Begünstigung unwürdig erscheinen lassen, in doppeltem Ausmaß anzurechnen.
@@ -2001,13 +2001,13 @@ Begünstigungen für ehemals politisch Verfolgte
 | b) Präsidenten eines Gerichtshofes erster Instanz | 14,12. |
 
 ## § 169a
-<!-- {"label":"§ 169a","id":"NOR40014203","since":"2002-01-01","amended_by":"BGBl. I Nr. 142/2000"} -->
+<!-- {"label":"§ 169a","id":"NOR40038981","since":"2003-01-01","amended_by":"BGBl. I Nr. 7/2003"} -->
 
 Dienstalterszulage der Richter der Gehaltsgruppen I bis III
 § 169a. Den Richtern der Gehaltsgruppen I bis III, die vier Jahre in der Gehaltsstufe 16 verbracht haben, gebührt eine ruhegenußfähige Dienstalterszulage von 312,2 Euro. Die §§ 8 und 10 des Gehaltsgesetzes 1956 und § 66 Abs. 5 bis 8 sind auf diesen Zeitraum anzuwenden.
 
 ## § 170
-<!-- {"label":"§ 170","id":"NOR40014204","since":"2002-01-01","amended_by":"BGBl. I Nr. 142/2000"} -->
+<!-- {"label":"§ 170","id":"NOR40038982","since":"2003-01-01","amended_by":"BGBl. I Nr. 7/2003"} -->
 
 Leistungsstrukturzulage für bestimmte Richter der
 Gehaltsgruppen I und II
