@@ -48,7 +48,7 @@ language_status: "official"
 (4) Der Wohnsitz in Grenzorten der benachbarten Staaten ist dem Wohnsitz im Inland gleichzuhalten. Als Grenzort gilt ein im Ausland gelegener Ort, wenn die Ortsgrenze von der österreichischen Staatsgrenze nicht mehr als zehn Kilometer in der Luftlinie entfernt ist.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR12095342","since":"1996-08-01","amended_by":"BGBl. Nr. 414/1996"} -->
+<!-- {"label":"§ 2","id":"NOR12116098","since":"1998-07-01","amended_by":"BGBl. I Nr. 123/1998"} -->
 
 **Ausnahmen von der Krankenversicherung**
 § 2. (1) Von der Krankenversicherung sind – unbeschadet der Bestimmung des Abs. 2 – ausgenommen:
@@ -75,7 +75,7 @@ Krankenfürsorgeanstalt der Beamten der Landeshauptstadt Bregenz,
 Krankenfürsorgeeinrichtung der Beamten der Stadtgemeinde Hallein;
 (Anm.: Z 3 aufgehoben durch BGBl. Nr. 414/1996)
 - 4. die Versicherungsvertreter in den Verwaltungskörpern der Versicherungsanstalt öffentlich Bediensteter sowie die Mitglieder des Beirates gemäß den §§ 149a ff.;
-- 5. die in § 1 Abs. 1 Z. 8, 9, 10 lit. a, 11 und 12 genannten Personen, sofern sie nach anderer gesetzlicher Bestimmung in der Krankenversicherung pflichtversichert sind, und die in § 1 Abs. 1 Z. 10 lit. b genannten Personen;
+- 5. die in § 1 Abs. 1 Z. 8, 9, 10 lit. a, 11 und 12 genannten Personen, sofern sie nach anderer gesetzlicher Bestimmung in der Krankenversicherung pflichtversichert sind, und die in § 1 Abs. 1 Z. 10 lit. b genannten Personen soweit es sich nicht um Bürgermeister und Mitglieder eines Stadtsenates oder eines Gemeindevorstandes (Stadtrates) – ausgenommen Wien – handelt, die für die Dauer dieser Funktion als öffentlich-rechtliche Bedienstete im Sinne des § 1 Abs. 1 Z 1 außer Dienst gestellt sind;
 - 6. die ehrenamtlich tätigen Bewährungshelfer im Sinne des Bewährungshilfegesetzes;
 - 7. die Mitglieder der Vollzugskommissionen nach § 18 des Strafvollzugsgesetzes;
 - 8. die im § 1 Abs. 1 bezeichneten Personen, die Zivildienst im Sinne des Zivildienstgesetzes 1986, BGBl. Nr. 679, leisten.
