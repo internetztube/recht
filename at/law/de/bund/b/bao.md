@@ -216,6 +216,12 @@ language_status: "official"
 
 § 47. Die Betätigung einer Körperschaft für Zwecke der Verwaltung ihres Vermögens (§ 32) steht der Gewährung von Begünstigungen auf abgabenrechtlichem Gebiet (§ 34) nicht entgegen.
 
+## § 48
+<!-- {"label":"§ 48","id":"NOR12043820","since":"1969-05-09","amended_by":"BGBl. Nr. 134/1969"} -->
+
+**D. Verhältnis zum Ausland.**
+§48. Das Bundesministerium für Finanzen kann bei Abgabepflichtigen, die der Abgabenhoheit mehrerer Staaten unterliegen, soweit dies zur Ausgleichung der in- und ausländischen Besteuerung oder zur Erzielung einer den Grundsätzen der Gegenseitigkeit entsprechenden Behandlung erforderlich ist, anordnen, bestimmte Gegenstände der Abgabenerhebung ganz oder teilweise aus der Abgabepflicht auszuscheiden oder ausländische, auf solche Gegenstände entfallende Abgaben ganz oder teilweise auf die inländischen Abgaben anzurechnen.
+
 ## § 49
 <!-- {"label":"§ 49","id":"NOR12043822","since":"1962-01-01"} -->
 
@@ -395,6 +401,11 @@ Zur Entgegennahme mündlicher Anbringen ist die Abgabenbehörde nur während der
 <!-- {"label":"§ 95","id":"NOR12043868","since":"1962-01-01"} -->
 
 § 95. Sonstige Erledigungen einer Abgabenbehörde können mündlich ergehen, soweit nicht die Partei eine schriftliche Erledigung verlangt. Der Inhalt mündlicher Erledigungen mit Ausnahme solcher der Zollämter im Reiseverkehr und kleinen Grenzverkehr ist in Aktenvermerken festzuhalten.
+
+## § 96
+<!-- {"label":"§ 96","id":"NOR12043869","since":"1969-05-09","amended_by":"BGBl. Nr. 134/1969"} -->
+
+§96. Alle schriftlichen Ausfertigungen der Abgabenbehörden müssen die Bezeichnung der Behörde enthalten sowie mit Datum und mit der Unterschrift dessen versehen sein, der die Erledigung genehmigt hat. An die Stelle der Unterschrift des Genehmigenden kann, soweit nicht in Abgabenvorschriften die eigenhändige Unterfertigung angeordnet ist, die Beglaubigung treten, daß die Ausfertigung mit der genehmigten Erledigung des betreffenden Geschäftsstückes übereinstimmt und das Geschäftsstück die eigenhändig beigesetzte Genehmigung aufweist. Ausfertigungen, die in Lochkartentechnik oder in einem ähnlichen Verfahren hergestellt werden, bedürfen weder einer Unterschrift noch einer Beglaubigung.
 
 ## § 109
 <!-- {"label":"§ 109","id":"NOR12043882","since":"1962-01-01"} -->
@@ -761,6 +772,13 @@ nicht auch für die Erhebung der Abgaben vom Einkommen und Vermögen des Unterne
 
 § 203. Bei Abgaben, die nach den Abgabenvorschriften in Wertzeichen (Stempelmarken) zu entrichten sind, ist ein Abgabenbescheid nur zu erlassen, wenn die Abgabe in Wertzeichen nicht vorschriftsmäßig entrichtet worden ist.
 
+## § 204
+<!-- {"label":"§ 204","id":"NOR12043978","since":"1969-05-09","amended_by":"BGBl. Nr. 134/1969"} -->
+
+§204. (1) Der festgesetzte Abgabenbetrag oder die Summe der in einem Bescheid festgesetzten Abgabenbeträge ist auf einen vollen Schillingbetrag abzurunden oder aufzurunden. Hiebei werden Beträge bis einschließlich 50 Groschen abgerundet, Beträge über 50 Groschen aufgerundet.
+(2) Für die Selbstberechnung von Abgaben (§201) gilt Abs.1 sinngemäß.
+(3) Obliegt einem abgabenrechtlich Haftungspflichtigen die Selbstberechnung und Abfuhr einbehaltener Steuerabzugsbeträge (§202), gilt Abs.1 sinngemäß für die Endsumme des abzuführenden Betrages.
+
 ## § 216
 <!-- {"label":"§ 216","id":"NOR12043991","since":"1962-01-01"} -->
 
@@ -923,6 +941,13 @@ b) Berufungskommissionen - Berufungssenate.
 
 §268. Die entsendeten Mitglieder und Stellvertreter behalten ihr Mandat, auch wenn während der Amtsdauer die zur Entsendung berechtigten Berufsvertretungen in der zur Zeit der Entsendung bestandenen Zusammensetzung nicht mehr bestehen.
 
+## § 270
+<!-- {"label":"§ 270","id":"NOR12044045","since":"1969-05-09","amended_by":"BGBl. Nr. 134/1969"} -->
+
+§270. (1) Der Präsident der Finanzlandesdirektion bildet aus der Berufungskommission (§263) die Berufungssenate und weist diesen die Senatsmitglieder und Stellvertreter in erforderlicher Anzahl zu.
+(2) Die Zusammensetzung der Berufungssenate und deren Geschäftsverteilung, die der Präsident der Finanzlandesdirektion bestimmt, sind durch Anschlag an der Amtstafel zu veröffentlichen.
+(3) Über Berufungen gemäß §260 Abs.2 entscheidet ein fünfgliedriger Berufungssenat, der sich aus dem Präsidenten der Finanzlandesdirektion oder einem von ihm bestimmten rechtskundigen Finanzbeamten als Vorsitzenden und vier Beisitzern zusammensetzt. Von den Beisitzern haben einer der Gruppe der ernannten und drei der Gruppe der entsendeten Mitglieder der Berufungskommission anzugehören. Ein Mitglied muß von einer gesetzlichen Berufsvertretung selbständiger Berufe, ein weiteres von einer gesetzlichen Berufsvertretung unselbständiger Berufe entsendet sein, während das dritte Mitglied von der gesetzlichen Berufsvertretung des Berufungswerbers entsendet sein soll.
+
 ## § 271
 <!-- {"label":"§ 271","id":"NOR12044046","since":"1962-01-01"} -->
 
@@ -963,6 +988,11 @@ a) Allgemeine Bestimmungen.
 
 §279. (1) Im Berufungsverfahren haben die Abgabenbehörden zweiter Instanz die Obliegenheiten und Befugnisse, die den Abgabenbehörden erster Instanz auferlegt und eingeräumt sind.
 (2) Die Abgabenbehörden zweiter Instanz können notwendige Ergänzungen des Ermittlungsverfahrens auch durch die Abgabenbehörden erster Instanz vornehmen lassen.
+
+## § 280
+<!-- {"label":"§ 280","id":"NOR12044055","since":"1969-05-09","amended_by":"BGBl. Nr. 134/1969"} -->
+
+§280. Auf neue Tatsachen, Beweise und Anträge, die der Abgabenbehörde zweiter Instanz im Laufe des Berufungsverfahrens zur Kenntnis gelangen, ist Bedacht zu nehmen, auch wenn dadurch das Berufungsbegehren geändert oder ergänzt wird.
 
 ## § 281
 <!-- {"label":"§ 281","id":"NOR12044056","since":"1962-01-01"} -->
