@@ -24,7 +24,7 @@ language_status: "official"
 - 4. die Wiedereinstellungsbeihilfe.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR12113725","since":"1997-07-01"} -->
+<!-- {"label":"§ 2","id":"NOR12115471","since":"1998-01-01","amended_by":"BGBl. I Nr. 6/1998"} -->
 
 **Abschnitt 2**
 **Karenzgeld**
@@ -54,7 +54,7 @@ language_status: "official"
 der (das) die Geringfügigkeitsgrenze des § 5 Abs. 2 lit. c ASVG übersteigt, für diesen Kalendermonat.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR12113726","since":"1997-07-01"} -->
+<!-- {"label":"§ 3","id":"NOR12115816","since":"1998-01-01","amended_by":"BGBl. I Nr. 148/1998"} -->
 
 **Anwartschaft**
 § 3. (1) Die Anwartschaft ist erfüllt, wenn die Antragstellerin (der Antragsteller gemäß § 5) innerhalb der letzten 24 Monate vor der Geltendmachung des Anspruches (Rahmenfrist) insgesamt 52 Wochen im Inland arbeitslosenversicherungspflichtig beschäftigt war.
@@ -72,7 +72,7 @@ der (das) die Geringfügigkeitsgrenze des § 5 Abs. 2 lit. c ASVG übersteigt, f
 (7) Die in den Abs. 4 bis 6 genannten Zeiten dürfen jeweils nur einmal auf die Anwartschaft angerechnet werden.
 
 ## § 4
-<!-- {"label":"§ 4","id":"NOR12113727","since":"1997-07-01"} -->
+<!-- {"label":"§ 4","id":"NOR12115537","since":"1998-01-01","amended_by":"BGBl. I Nr. 30/1998"} -->
 
 **Verlängerung der Rahmenfrist**
 § 4. (1) Die Rahmenfrist (§ 3 Abs. 1 bis 3) verlängert sich um höchstens drei Jahre um Zeiträume, in denen die Antragstellerin (der Antragsteller) im Inland
@@ -97,7 +97,7 @@ der (das) die Geringfügigkeitsgrenze des § 5 Abs. 2 lit. c ASVG übersteigt, f
 (6) Zeiten, die gemäß § 3 anwartschaftsbegründend wirken, können zur Rahmenfristerstreckung nicht mehr herangezogen werden.
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR12113728","since":"1997-07-01"} -->
+<!-- {"label":"§ 5","id":"NOR12112655","since":"1998-01-01","amended_by":"BGBl. I Nr. 139/1997"} -->
 
 **Anspruch des Vaters**
 § 5. (1) Anspruch auf Karenzgeld hat ein Mann, dessen Kind (Adoptivkind, Pflegekind), abgesehen von einer allfälligen Pflege in einer Krankenanstalt, mit ihm im gemeinsamen Haushalt lebt und von ihm überwiegend selbst betreut wird, wenn er
@@ -121,7 +121,7 @@ der (das) die Geringfügigkeitsgrenze des § 5 Abs. 2 lit. c ASVG übersteigt, f
 (2) Mit Wirkung ab 1. Jänner eines jeden Jahres ist das Karenzgeld mit dem Anpassungsfaktor des jeweiligen Kalenderjahres (§ 108f ASVG) zu vervielfachen. Der vervielfachte Betrag ist auf volle zehn Groschen zu runden, wobei Beträge unter fünf Groschen zu vernachlässigen sind.
 
 ## § 8
-<!-- {"label":"§ 8","id":"NOR12113731","since":"1997-07-01"} -->
+<!-- {"label":"§ 8","id":"NOR12115473","since":"1998-01-01","amended_by":"BGBl. I Nr. 6/1998"} -->
 
 **Zuschläge**
 § 8. (1) Zum Karenzgeld gebühren Zuschläge für die in den Abs. 2 und 3 angeführten Personen, ausgenommen für das neugeborene Kind, sofern der anspruchsberechtigte Elternteil zum Unterhalt dieser Personen wesentlich beiträgt und diesen Personen nicht zugemutet werden kann, den Aufwand für ihren Lebensunterhalt aus eigenen Kräften, insbesondere durch eigene Arbeit, zu bestreiten. Bei Mehrlingsgeburten gebührt für das zweite und jedes weitere Kind je ein Zuschlag.
@@ -175,7 +175,7 @@ ASVG;
 - 3. der zweite Elternteil auf Grund einer schweren körperlichen, geistigen, psychischen oder Sinnesbehinderung außerstande ist, das Kind ohne fremde Hilfe zu betreuen.
 
 ## § 12
-<!-- {"label":"§ 12","id":"NOR12115533","since":"1997-07-01","amended_by":"BGBl. I Nr. 6/1998"} -->
+<!-- {"label":"§ 12","id":"NOR12115474","since":"1998-01-01","amended_by":"BGBl. I Nr. 6/1998"} -->
 
 **Karenzgeld bei Teilzeitbeschäftigung**
 § 12. (1) Für den Anspruch auf Karenzgeld bei Teilzeitbeschäftigung muß der betreffende Elternteil, wenn er nicht bereits Karenzgeld aus Anlaß der Geburt des Kindes, wegen der die Teilzeitbeschäftigung aufgenommen wird, bezogen hat, die Voraussetzungen gemäß § 2 oder § 5 erfüllen. Der Bezug von Karenzgeld bei Teilzeitbeschäftigung ist ausgeschlossen, wenn ein Elternteil das volle Karenzgeld gemäß § 7 oder nach dem KUG oder nach gleichartigen österreichischen Rechtsvorschriften bezieht.
@@ -197,7 +197,7 @@ ASVG;
 (6) Hat ein Elternteil ein vermindertes Karenzgeld wegen Teilzeitbeschäftigung erhalten, ist aber die Teilzeitbeschäftigung ohne sein Verschulden beendet worden und hat er anschließend das volle Karenzgeld gemäß § 7 bezogen, so gebühren ihm danach, sofern kein Anspruch auf Arbeitslosengeld besteht, 50 vH des Karenzgeldes gemäß § 7 für die Dauer, die dem Bezugszeitraum des verminderten Karenzgeldes entspricht.
 
 ## § 14
-<!-- {"label":"§ 14","id":"NOR12113737","since":"1997-07-01"} -->
+<!-- {"label":"§ 14","id":"NOR12115538","since":"1998-01-01","amended_by":"BGBl. I Nr. 30/1998"} -->
 
 **Abschnitt 3**
 **Teilzeitbeihilfe für unselbständig erwerbstätige Mütter**
@@ -207,7 +207,7 @@ ASVG;
 (4) Bei der Beurteilung des Anspruches des Vaters auf Karenzgeld gemäß § 5 steht die Teilzeitbeihilfe dem Anspruch der Mutter auf Karenzgeld gleich.
 
 ## § 15
-<!-- {"label":"§ 15","id":"NOR12113738","since":"1997-07-01"} -->
+<!-- {"label":"§ 15","id":"NOR12112656","since":"1998-01-01","amended_by":"BGBl. I Nr. 139/1997"} -->
 
 **Abschnitt 4**
 **Zuschuß zum Karenzgeld oder zur Teilzeitbeihilfe**
@@ -264,7 +264,7 @@ ASVG;
 § 22. Der Zuschuß bei Anspruch auf Teilzeitbeihilfe gemäß § 14 beträgt 41,10 S täglich.
 
 ## § 23
-<!-- {"label":"§ 23","id":"NOR12113746","since":"1997-07-01"} -->
+<!-- {"label":"§ 23","id":"NOR12112657","since":"1998-01-01","amended_by":"BGBl. I Nr. 139/1997"} -->
 
 **Teilzeitbeihilfe gemäß BHG**
 § 23. Der Zuschuß bei Anspruch auf Teilzeitbeihilfe gemäß BHG beträgt 41,10 S täglich.
@@ -282,13 +282,27 @@ ASVG;
 § 25. Die Beträge gemäß den §§ 17, 20, 22 und 23 sind mit Wirkung ab 1. Jänner eines jeden Jahres mit dem Anpassungsfaktor des jeweiligen Kalenderjahres (§ 108f ASVG) zu vervielfachen. Die vervielfachten Beträge sind auf volle zehn Groschen zu runden, wobei Beträge unter fünf Groschen zu vernachlässigen sind.
 
 ## § 26
-<!-- {"label":"§ 26","id":"NOR12113749","since":"1997-07-01"} -->
+<!-- {"label":"§ 26","id":"NOR12115819","since":"1998-01-01","amended_by":"BGBl. I Nr. 148/1998"} -->
 
 **Datenübermittlung**
 § 26. Die Gebietskrankenkassen und die für die Gewährung des Zuschusses zur Teilzeitbeihilfe gemäß BHG zuständigen Träger der Krankenversicherung haben den Finanzämtern die Daten, die für die Finanzämter zur Wahrnehmung der ihnen durch dieses Gesetz übertragenen Aufgaben eine wesentliche Voraussetzung bilden, im Wege automationsunterstützter Datenübermittlung mitzuteilen.
 
+## § 33
+<!-- {"label":"§ 33","id":"NOR12113756","since":"1998-01-01"} -->
+
+**Abschnitt 6**
+**Wiedereinstellungsbeihilfe**
+§ 33. (1) Wird Karenzgeld nach diesem Bundesgesetz oder Karenzurlaubsgeld nach dem AlVG bis zur Vollendung des 18. Lebensmonates des Kindes oder darüber hinaus nur von einem Elternteil in Anspruch genommen, erhält der Arbeitgeber nach Maßgabe der folgenden Bestimmungen eine Wiedereinstellungsbeihilfe.
+(2) Beschäftigt der Arbeitgeber zum Zeitpunkt der Wiedereinstellung
+- 1. bis zu zehn Arbeitnehmerinnen (Arbeitnehmer), beträgt die Beihilfe 66 vH,
+- 2. elf bis 50 Arbeitnehmerinnen (Arbeitnehmer), beträgt die Beihilfe 40 vH
+des der wiedereingestellten Arbeitnehmerin (dem wiedereingestellten Arbeitnehmer) zustehenden Bruttolohnes für die ersten drei Monate.
+(3) Endet das Arbeitsverhältnis, das Anlaß für eine Beihilfe nach Abs. 2 war, nach der Wiedereinstellung durch Verschulden oder durch Kündigung des Arbeitgebers vor Ablauf eines Jahres nach dem Ende des gesetzlichen Kündigungsschutzes (vier Wochen), ist die Beihilfe nach Abs. 2 zur Gänze zurückzuzahlen.
+(4) Der Antrag auf Wiedereinstellungsbeihilfe ist spätestens innerhalb von fünf Monaten nach der erfolgten Wiedereinstellung (Abs. 2) zu stellen.
+(5) Die Abs. 1 bis 4 gelten nicht für den Bund, die Länder, die Gemeindeverbände und die Gemeinden, die von diesen Körperschaften verwalteten Betriebe, Unternehmungen, Anstalten, Stiftungen oder Fonds und für Körperschaften des öffentlichen Rechts.
+
 ## § 34
-<!-- {"label":"§ 34","id":"NOR12113757","since":"1997-07-01"} -->
+<!-- {"label":"§ 34","id":"NOR12112658","since":"1998-01-01","amended_by":"BGBl. I Nr. 139/1997"} -->
 
 **Abschnitt 7**
 **Verfahren**
@@ -346,7 +360,7 @@ ASVG;
 (8) Eine Verpflichtung zum Ersatz des unberechtigt Empfangenen einschließlich der Aberkennung des Anspruches auf Karenzgeld oder Teilzeitbeihilfe oder eine Verfügung zur Nachzahlung ist für Zeiträume unzulässig, die länger als fünf Jahre, gerechnet ab der Kenntnis des maßgeblichen Sachverhaltes durch den Krankenversicherungsträger, zurückliegen. Ebenso tritt ein Bescheid über eine Rückforderung von Karenzgeld oder Teilzeitbeihilfe nach Ablauf von fünf Jahren ab dem Eintritt der Rechtskraft außer Kraft, wenn er bis zu diesem Zeitpunkt nicht vollzogen wurde.
 
 ## § 40
-<!-- {"label":"§ 40","id":"NOR12113763","since":"1997-07-01"} -->
+<!-- {"label":"§ 40","id":"NOR12115475","since":"1998-01-01","amended_by":"BGBl. I Nr. 6/1998"} -->
 
 **Einkommen**
 § 40. (1) Bei der Feststellung des Einkommens nach diesem Bundesgesetz ist nach den folgenden Absätzen vorzugehen.
@@ -387,7 +401,7 @@ ASVG;
 (7) Wenn der Leistungsbezieher oder dessen Angehöriger (Lebensgefährte) keine Nachweise nach § 40 Abs. 5 und § 41 Abs. 2 vorlegt bzw. keine Erklärung nach § 40 Abs. 6 und § 41 Abs. 2 abgibt, so ist für den Leistungsbezieher kein geringfügiges Einkommen anzunehmen bzw. kein Anspruch des Leistungsbeziehers auf Zuschlag gegeben.
 
 ## § 43
-<!-- {"label":"§ 43","id":"NOR12113766","since":"1997-07-01"} -->
+<!-- {"label":"§ 43","id":"NOR12115823","since":"1998-01-01","amended_by":"BGBl. I Nr. 148/1998"} -->
 
 **Abschnitt 9**
 **Krankenversicherung**
@@ -404,7 +418,7 @@ ASVG;
 (4) Erhalten erkrankte oder in Anstaltspflege befindliche Bezieher von Karenzgeld oder Teilzeitbeihilfe in den ersten drei Tagen auf Grund der für die Krankenversicherung maßgebenden Bestimmungen kein Krankengeld, so gebührt ihnen für diese Zeit Karenzgeld bzw. Teilzeitbeihilfe.
 
 ## § 45
-<!-- {"label":"§ 45","id":"NOR12113768","since":"1997-07-01"} -->
+<!-- {"label":"§ 45","id":"NOR12115477","since":"1998-01-01","amended_by":"BGBl. I Nr. 6/1998"} -->
 
 **Höhe des Krankenversicherungsbeitrages**
 § 45. (1) Die Höhe des Krankenversicherungsbeitrages ist nach den §§ 51 Abs. 1 Z 1 lit. e und 51b Abs. 1 erster Satz ASVG zu ermitteln.
@@ -441,7 +455,7 @@ ASVG;
 § 49. Für den Bereich der Gemeinden Jungholz und Mittelberg können anstelle der Schillingbeträge, die in diesem Bundesgesetz enthalten sind, jene DM-Beträge herangezogen werden, die sich aus der Anwendung der gemäß § 66 AlVG erlassenen Verordnung des Bundesministers für Arbeit, Gesundheit und Soziales ergeben.
 
 ## § 50
-<!-- {"label":"§ 50","id":"NOR12113773","since":"1997-04-25"} -->
+<!-- {"label":"§ 50","id":"NOR12115539","since":"1998-01-01","amended_by":"BGBl. I Nr. 30/1998"} -->
 
 **Abschnitt 11**
 **Finanzierung**
