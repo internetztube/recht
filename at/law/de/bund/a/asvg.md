@@ -7630,7 +7630,7 @@ Die Anwartschaft (Pension) darf das im § 420 Abs. 5 und den darauf beruhenden R
 § 562. Die §§ 253a Abs. 1 Z 7 und 276a Abs. 1 Z 7 in der Fassung des Bundesgesetzes BGBl. Nr. 153/1996 treten am 1. April 1996 in Kraft.
 
 ## § 563
-<!-- {"label":"§ 563","id":"NOR12115978","since":"1998-08-01","amended_by":"BGBl. I Nr. 138/1998"} -->
+<!-- {"label":"§ 563","id":"NOR40003912","since":"2000-01-12","amended_by":"BGBl. I Nr. 2/2000"} -->
 
 **Schlußbestimmungen zu Art. 34 des Strukturanpassungsgesetzes 1996, BGBl. Nr. 201**
 § 563. (1) Es treten in Kraft:
@@ -7860,7 +7860,7 @@ Diese Beträge sind spätestens bis zum 31. Dezember 2000 zu überweisen, wobei 
 (2) Die §§ 51 Abs. 2 und 53 Abs. 2 zweiter Satz treten mit Ablauf des 30. Juni 1997 außer Kraft.
 
 ## § 572
-<!-- {"label":"§ 572","id":"NOR12117680","since":"1999-08-20","amended_by":"BGBl. I Nr. 173/1999"} -->
+<!-- {"label":"§ 572","id":"NOR40003914","since":"2000-01-12","amended_by":"BGBl. I Nr. 2/2000"} -->
 
 **Schlußbestimmungen zu Art. 7 des Arbeits- und Sozialrechts-Änderungsgesetzes 1997, BGBl. I Nr. 139 (54. Novelle)**
 § 572. (1) Es treten in Kraft:
@@ -7946,7 +7946,7 @@ für jeden Versicherungsmonat für Zeiten der Kindererziehung erhöht. Abs. 12 z
 § 574. Die §§ 8 Abs. 1 Z 1 lit. c, 12 Abs. 6, 17 Abs. 5 lit. d, 30 Abs. 4, 37c samt Überschrift, 56a samt Überschrift, 86 Abs. 5, 89a samt Überschrift, 122 Abs. 2 Z 2 lit. a, 227 Abs. 1 Z 7 und 8, 235 Abs. 3 lit. c sowie 447g Abs. 3 Z 1 lit. d in der Fassung des Bundesgesetzes BGBl. I Nr. 30/1998 treten mit 1. Jänner 1998 in Kraft.
 
 ## § 575
-<!-- {"label":"§ 575","id":"NOR12116991","since":"1999-01-14","amended_by":"BGBl. I Nr. 15/1999"} -->
+<!-- {"label":"§ 575","id":"NOR40003915","since":"2000-01-12","amended_by":"BGBl. I Nr. 2/2000"} -->
 
 **Schlußbestimmungen zum Bundesgesetz BGBl. I Nr. 138/1998 (55. Novelle)**
 § 575. (1) Es treten in Kraft:
@@ -8019,7 +8019,7 @@ gebührt zu der für Jänner 1999 auszuzahlenden Pension eine zusätzliche Ausgl
 (2) Für die der WIENER STADTWERKE Holding AG zur Dienstleistung in dem im Abs. 1 genannten Zeitpunkt zugewiesenen, in einem durch Vertrag begründeten Dienstverhältnis zur Gemeinde Wien stehenden Beschäftigten bleibt die Zuständigkeit hinsichtlich der Durchführung der Krankenversicherung gemäß § 26 Abs. 1 der Betriebskrankenkasse der Wiener Verkehrsbetriebe, hinsichtlich der Durchführung der Unfallversicherung gemäß § 28 Z 3 bzw. der Pensionsversicherung gemäß § 29 Abs. 1 und 2 der Versicherungsanstalt der österreichischen Eisenbahnen bis zum Ausscheiden aus dem Dienstverhältnis zur Gemeinde Wien oder bis zum Widerruf der Zuweisung zur WIENER STADTWERKE Holding AG gewahrt.
 
 ## § 581
-<!-- {"label":"§ 581","id":"NOR12117681","since":"1999-08-20","amended_by":"BGBl. I Nr. 173/1999"} -->
+<!-- {"label":"§ 581","id":"NOR40003916","since":"2000-01-12","amended_by":"BGBl. I Nr. 2/2000"} -->
 
 **Schlußbestimmungen zum Bundesgesetz BGBl. I Nr. 173/1999 (57. Novelle)**
 § 581. (1) Es treten in Kraft:
@@ -8058,11 +8058,26 @@ Leistungsteile für Beitragsgrundlagen über der jeweils geltenden Höchstbeitra
 (2) § 110 Abs. 2 tritt mit Ablauf des 30. September 1999 außer Kraft.
 (3) § 110 Abs. 1 und 2 in der am 30. September 1999 geltenden Fassung ist dann weiterhin auf zivilgerichtliche Verfahren oder auf Exekutionsverfahren (§ 10 Abs. 3 des Gerichtsgebührengesetzes) anzuwenden, wenn die Klage, der verfahrenseinleitende Antrag, die Rechtsmittelschrift oder der Exekutionsantrag vor dem 1. Oktober 1999 bei Gericht angebracht wurde.
 
-## § 584
-<!-- {"label":"§ 584","id":"NOR12117689","since":"1999-08-20","amended_by":"BGBl. I Nr. 179/1999"} -->
+## § 583
+<!-- {"label":"§ 583","id":"NOR40003884","since":"2000-01-12","amended_by":"BGBl. I Nr. 1/2000"} -->
 
 **Schlußbestimmung zu Art. 6 des Bundesgesetzes BGBl. I Nr. 179/1999**
-§ 584. Die §§ 44 Abs. 1, 227 Abs. 1 Z 5, 253c Abs. 2 Z 4, Abs. 7 und Abs. 9 bis 12, 261b Abs. 1, 276c Abs. 2 Z 4, Abs. 7 und Abs. 9 bis 12, 284b Abs. 1 und 447g Abs. 3 Z 1 lit. a in der Fassung des Bundesgesetzes BGBl. I Nr. 179/1999 treten mit 1. Jänner 2000 in Kraft.
+§ 583. Die §§ 44 Abs. 1, 227 Abs. 1 Z 5, 253c Abs. 2 Z 4, Abs. 7 und Abs. 9 bis 12, 261b Abs. 1, 276c Abs. 2 Z 4, Abs. 7 und Abs. 9 bis 12, 284b Abs. 1 und 447g Abs. 3 Z 1 lit. a in der Fassung des Bundesgesetzes BGBl. I Nr. 179/1999 treten mit 1. Jänner 2000 in Kraft.
+
+## § 584
+<!-- {"label":"§ 584","id":"NOR40003910","since":"2000-01-12","amended_by":"BGBl. I Nr. 1/2000"} -->
+
+**Schlussbestimmungen zu Art. 1 des Sozialrechts-Änderungsgesetzes 1999, BGBl. I Nr. 1/2000**
+§ 584. (1) § 293 Abs. 1 und 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 1/2000 tritt mit 1. Jänner 2000 in Kraft.
+(2) § 108 Abs. 5 vorletzter Satz ist im Kalenderjahr 1999 nicht anzuwenden.
+(3) Beträgt das Gesamtpensionseinkommen einer Person (Abs. 4) nicht mehr als 10 400 S monatlich, so ist die Pensionserhöhung für das Kalenderjahr 2000 abweichend von § 108h nicht mit dem Anpassungsfaktor, sondern wie folgt vorzunehmen: Das Gesamtpensionseinkommen ist zu erhöhen
+- 1. wenn es nicht mehr als 7 000 S monatlich beträgt, um 1,5%;
+- 2. wenn es über 7 000 S bis zu 8 000 S monatlich beträgt, um jenen Prozentsatz, der sich aus der Summe des Betrages des Prozentsatzes nach Z 1 und jenem Betrag ergibt, der sich im Verhältnis des um 7 000 verminderten Gesamtpensionseinkommenswertes zur Zahl 1 000 errechnet;
+- 3. wenn es über 8 000 S bis zu 9 750 S monatlich beträgt, um 200 S;
+- 4. wenn es über 9 750 S bis zu 10 400 S monatlich beträgt, um jenen Betrag, der sich aus der Verminderung des Erhöhungsbetrages nach Z 3 um zehn Groschen für jeden Schilling, der 9 750 S übersteigt, ergibt.
+Beträgt das Gesamtpensionseinkommen mehr als 10 400 S monatlich, so ist es jedenfalls um mindestens 135 S zu erhöhen.
+(4) Das Gesamtpensionseinkommen einer Person ist die Summe aller ihrer Pensionen aus der gesetzlichen Pensionsversicherung, auf die nach den am 31. Dezember 1999 in Geltung gestandenen Vorschriften Anspruch bestand, jedoch mit Ausnahme der Kinderzuschüsse, der Ausgleichszulage und des besonderen Steigerungsbetrages und vor Anwendung von Ruhensbestimmungen.
+(5) Bezieht eine Person zwei oder mehrere Pensionen aus der gesetzlichen Pensionsversicherung, so ist der Erhöhungsbetrag nach Abs. 3 auf die einzelne Pension im Verhältnis der Pensionen zueinander aufzuteilen.
 
 ## Art. 2
 <!-- {"label":"Art. 2","id":"NOR12161101","since":"1989-01-01"} -->
