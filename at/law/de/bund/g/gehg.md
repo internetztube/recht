@@ -286,6 +286,8 @@ Treffen diese Voraussetzungen nicht zu, so sind die infolge der Kürzung einbeha
 (7) Dienstbezüge im Sinne der Abs. 2, 5 und 6 sind alle auf Grund des Dienstverhältnisses nach dienst- und besoldungsrechtlichen Vorschriften gebührende Geldleistungen.
 (8) Auf den im Abs. 6 genannten Beamten sind die §§ 2 und 3 des Nebengebührenzulagengesetzes, BGBl. Nr. 485/1971, so anzuwenden, als würde er für jeden Monat der Außerdienststellung anspruchsbegründende Nebengebühren in der Höhe beziehen, die jeweils einem Zwölftel der Nebengebührenwerte entspricht, welche für ihn für das letzte Jahr vor der Außerdienststellung festgehalten worden sind.
 (9) Die Abs. 5 bis 8 sind auf einen Beamten, der Abgeordneter eines Landtages ist nur dann anzuwenden, wenn gemäß Art. 95 Abs. 4 B-VG durch Landesverfassungsgesetz eine dem Art. 59a B-VG entsprechende Regelung getroffen wurde.
+(9a) Die Dienstbezüge eines Beamten, der Mitglied des Europäischen Parlaments oder der Kommission der Europäischen Gemeinschaften ist, entfallen für die Dauer der Ausübung dieses Mandates. Abs. 4 ist mit der Maßgabe anzuwenden, daß an die Stelle des Karenzurlaubes die Mandatsausübung und an die Stelle des Monatsbezuges die Dienstbezüge im Sinne des Abs. 7 treten.
+(9b) Unbeschadet des Abs. 9a kann ein Universitäts(Hochschul)professor oder ein Universitäts(Hochschul)dozent Ansprüche nach dem Bundesgesetz über die Abgeltung von Lehr- und Prüfungstätigkeiten an Hochschulen, BGBl. Nr. 463/1974, erwerben. Diese Ansprüche sind auf die Monate des Anspruchszeitraumes aufzuteilen und gebühren je Monat bis zum Ausmaß von höchstens 25% jener Dienstbezüge, auf die der Beamte Anspruch hätte, wenn er nicht außer Dienst gestellt wäre.
 (10) Der Monatsbezug des Beamten gebührt im halben Ausmaß, wenn
 - 1. seine Wochendienstzeit nach den §§ 50a oder 50b BDG 1979 auf die Hälfte herabgesetzt worden ist oder
 - 2. er eine Teilzeitbeschäftigung nach § 15c MSchG oder nach § 8 EKUG in Anspruch nimmt.
@@ -3950,6 +3952,14 @@ in der Gehaltsstufe Schilling
 (3) Der Wachebeamte ist bei seiner Anstellung in die Dienstklasse III einzureihen. Wenn es jedoch besondere dienstliche Rücksichten geboten erscheinen lassen, kann der Wachebeamte bei der Anstellung durch Verfügung des Bundespräsidenten unmittelbar in eine höhere, für seine Verwendungsgruppe vorgesehene Dienstklasse eingereiht werden.
 (4) Wenn es besondere dienstliche Rücksichten geboten erscheinen lassen, kann dem Wachebeamten bei der Anstellung durch Verfügung des Bundespräsidenten unmittelbar eine höhere Gehaltsstufe zuerkannt werden.
 (5) Bei Anwendung der Abs. 3 und 4 ist nach Maßgabe der Bestimmungen über den Vorrückungsstichtag auf die bisherige Berufslaufbahn und auf die künftige Verwendung des Beamten Bedacht zunehmen.
+
+## § 139
+<!-- {"label":"§ 139","id":"NOR12110486","since":"1995-01-01","amended_by":"BGBl. Nr. 297/1995"} -->
+
+**Dienstalterszulage, Verwendungszulage und Verwendungsabgeltung**
+§ 139. Es sind anzuwenden:
+- 1. § 119 Einleitung und Z 1 auf die Wachebeamten der Verwendungsgruppen W 1 und W 2,
+- 2. § 121 und § 122 auf Wachebeamte aller Verwendungsgruppen.
 
 ## § 140
 <!-- {"label":"§ 140","id":"NOR12110219","since":"1995-01-01","amended_by":"BGBl. Nr. 43/1995"} -->
