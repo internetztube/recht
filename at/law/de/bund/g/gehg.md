@@ -1880,7 +1880,7 @@ L 3 2 962 3 106 3 386 3 692 4 000
 (12) Von der Erzieherzulage und dem der Erzieherzulage entsprechenden Teil der Sonderzahlung ist der Pensionsbeitrag zu entrichten.
 
 ## § 61
-<!-- {"label":"§ 61","id":"NOR12113906","since":"1997-07-01","amended_by":"BGBl. I Nr. 61/1997"} -->
+<!-- {"label":"§ 61","id":"NOR12113100","since":"1997-07-25","amended_by":"BGBl. I Nr. 82/1997"} -->
 
 Vergütung für Mehrdienstleistung
 § 61. (1) Wird durch
@@ -1910,7 +1910,7 @@ unterbleibt und der Grund oder die Gründe für das Unterbleiben länger als ein
 - 1. tatsächlich Unterricht erteilt oder eine Tätigkeit gemäß Abs. 1 Z 3 oder 4 ausübt oder
 - 2. mit Genehmigung der Dienstbehörde an Schulungsveranstaltungen nach Abs. 9 Z 1 oder 2 teilnimmt.
 (12) Die Vergütung nach Abs. 1 gebührt auch Lehrern, die an Internatsschulen oder Schülerheimen des Bundes oder an gleichartigen Anstalten verwendet werden und die vorübergehend - aber nicht zu Vertretungszwecken - zu Mehrdienstleistungen herangezogen werden. Auf das Ausmaß der Vergütung ist Abs. 5 zweiter Satz anzuwenden.
-(13) Die Abs. 1 bis 12 sind auf Zeiten, mit denen ein Lehrer, dessen Lehrverpflichtung nach den §§ 50a oder 50b dieses Bundesgesetzes oder nach § 8 BLVG herabgesetzt worden ist oder der eine Teilzeitbeschäftigung nach § 15c MSchG oder nach § 8 EKUG in Anspruch nimmt, lediglich das Ausmaß der herabgesetzten - und nicht einer vollen - Lehrverpflichtung überschreitet, mit der Abweichung anzuwenden, daß
+(13) Die Abs. 1 bis 12 sind auf Zeiten, mit denen ein Lehrer, dessen Lehrverpflichtung nach den §§ 50a oder 50b BDG 1979 oder nach § 8 BLVG herabgesetzt worden ist oder der eine Teilzeitbeschäftigung nach § 15c MSchG oder nach § 8 EKUG in Anspruch nimmt, lediglich das Ausmaß der herabgesetzten - und nicht einer vollen - Lehrverpflichtung überschreitet, mit der Abweichung anzuwenden, daß
 - 1. an die Stelle der im Abs. 4 angeführten Vergütung von 6,43 vH eine Vergütung von 5 vH und
 - 2. an die Stelle der im Abs. 5 angeführten Vergütung von 1,7 vH eine Vergütung von 1,15 vH
 tritt.
