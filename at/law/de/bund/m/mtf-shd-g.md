@@ -84,6 +84,27 @@ Wird die Schule nicht von einer Gebietskörperschaft geführt, hat der Kommissio
 (2) Die Kommission ist beschlußfähig, wenn alle Kommissionsmitglieder ordnungsgemäß geladen, und außer dem Vorsitzenden oder dessen Stellvertreter mindestens die Hälfte der übrigen Mitglieder oder deren Stellvertreter anwesend sind. Die Kommission entscheidet mit einfacher Stimmenmehrheit.
 (3) In eine Krankenpflegeschule sind nach Maßgabe der verfügbaren Plätze jene Bewerber(innen) aufzunehmen, welche die im § 9 Abs. 1 in Zusammenhalt mit Abs. 8 angeführten Voraussetzungen erfüllen oder denen gemäß den Bestimmungen des § 9 Abs. 2 und 7 eine Nachsicht hievon erteilt worden ist. Übersteigt die Zahl der Bewerber(innen) die Zahl der verfügbaren Plätze, so sind jene Bewerber(innen) aufzunehmen, die nach dem Urteil der Kommission für die Ausübung des Krankenpflegeberufes besonders geeignet sind.
 
+## § 9
+<!-- {"label":"§ 9","id":"NOR12130827","since":"1994-01-01"} -->
+
+§ 9. (1) Personen, die sich um die Aufnahme in eine Krankenpflegeschule bewerben, haben nachzuweisen:
+- a) die österreichische Staatsbürgerschaft oder eine Staatsbürgerschaft einer Vertragspartei des Abkommens über den Europäischen Wirtschaftsraum (EWR-Abkommen),
+- b) ein Lebensalter nicht über 35 Jahre,
+- c) die zur Erfüllung der Berufspflichten nötige körperliche, geistige und gesundheitliche Eignung,
+- d) die Unbescholtenheit,
+- e) den erfolgreichen Besuch des ersten Ausbildungsjahres (§ 6 Abs. 2) nach erfolgreicher Absolvierung der allgemeinen Schulpflicht.
+(2) Eine Überschreitung der Lebensaltersgrenze (Abs. 1 lit. b) kann von der Aufnahmekommission nachgesehen werden, wenn nicht die Ausbildung betreffende Rücksichten entgegenstehen.
+(3) Die Nachweise der in Abs. 1 lit. c und d angeführten Aufnahmeerfordernisse sind durch ein amtsärztliches Zeugnis und durch eine Strafregisterbescheinigung zu erbringen, die zum Zeitpunkt der Einbringung des Aufnahmeansuchens nicht älter als drei Monate sein dürfen.
+(4) Der Rechtsträger der Krankenpflegeschule hat die Frist zur Einbringung der Aufnahmeansuchen, die in diesen Ansuchen nachzuweisenden Zulassungserfordernisse (Abs. 1), die Höchstzahl der aufzunehmenden Personen und den Schulbeginn rechtzeitig zu verlautbaren.
+(5) Bei Bewerbung um Aufnahme in eine Krankenpflegeschule sind österreichischen Staatsbürgern gleichzuhalten:
+- 1. Flüchtlinge gemäß Artikel 1 der Konvention über die Rechtsstellung der Flüchtlinge, BGBl. Nr. 55/1955, die sich erlaubterweise auf dem Gebiet der Republik Österreich aufhalten oder um die österreichische Staatsbürgerschaft angesucht haben, und
+- 2. Ausländer, welche die in § 15 Abs. 1 des Ausländerbeschäftigungsgesetzes, BGBl. Nr. 218/1975, in der Fassung BGBl. Nr 231/1988, genannten Anforderungen erfüllen.
+(6) (Anm.: Aufgehoben durch Art I BGBl. Nr. 426/1975.)
+(7) In anderen als den im Abs. 5 erwähnten Fällen kann die Nachsicht vom Erfordernis der österreichischen Staatsbürgerschaft durch die Aufnahmekommission erteilt werden, wenn der (die) Bewerber(in) die Kosten der Ausbildung selbst trägt, eine schriftliche Erklärung des Rechtsträgers der Krankenpflegeschule vorliegt, daß gegen die Aufnahme kein Einwand besteht und freie Ausbildungsplätze vorhanden sind. Staatsangehörige einer Vertragspartei des Abkommens über den Europäischen Wirtschaftsraum (EWR-Abkommen) haben die Kosten der Ausbildung selbst zu tragen, ausgenommen Kinder eines Staatsangehörigen einer Vertragspartei, der in Österreich beschäftigt ist oder gewesen ist, wenn sie in Österreich wohnen.
+(8) Der Nachweis gemäß Abs. 1 lit. e entfällt für Personen, die nach erfolgreicher Absolvierung der allgemeinen Schulpflicht
+- a) mindestens eine Klasse einer allgemeinbildenden höheren Schule, einer berufsbildenden mittleren oder höheren Schule oder einer Bildungsanstalt für Arbeitslehrerinnen, für Kindergärtnerinnen oder für Erzieher erfolgreich besucht haben oder
+- b) nach Vollendung des 16. Lebensjahres vor der Aufnahmekommission ein solches Maß an Allgemeinbildung nachweisen, das erwarten läßt, daß sie dem theoretischen und praktischen Unterricht im Krankenpflegefachdienst zu folgen vermögen.
+
 ## § 10
 <!-- {"label":"§ 10","id":"NOR12130828","since":"1973-09-01"} -->
 
@@ -448,6 +469,56 @@ Sonstige Sanitätshilfsdienste.
 von Blinden: "Heilmasseur" - "Heilmasseurin";
 - i) "Ergotherapiegehilfe" - "Ergotherapiegehilfin" (§ 44 lit. i),
 - k) "Desinfektionsgehilfe" - "Desinfektionsgehilfin" (§ 44 lit. k).
+
+## § 52
+<!-- {"label":"§ 52","id":"NOR12130881","since":"1994-01-01","amended_by":"BGBl. Nr. 872/1992"} -->
+
+**V. Teil.**
+**Gemeinsame Bestimmungen.**
+**1. Hauptstück**
+**Berufsmäßige Ausübung des Krankenpflegefachdienstes, des medizinisch-technischen Fachdienstes und der Sanitätshilfsdienste**
+§ 52. (1) Zur Ausübung eines in diesem Bundesgesetz geregelten Berufes sind berechtigt:
+- 1. Personen, die ein nach diesem Bundesgesetz ausgestelltes Diplom oder Zeugnis besitzen,
+- 2. Personen, deren im Ausland erworbene Ausbildung als gleichwertig anerkannt wurde und die die im Anerkennungsbescheid vorgeschriebenen Bedingungen erfüllt haben,
+- 3. Personen, die eine Bestätigung des Landeshauptmannes hinsichtlich der Gleichwertigkeit der ausländischen Urkunde sowie eine Bestätigung über die erfolgreiche Absolvierung der erforderlichen Ergänzungsprüfungen besitzen,
+- 4. Staatsangehörige einer Vertragspartei des Abkommens über den Europäischen Wirtschaftsraum (EWR-Abkommen), die im Besitz eines nach Inkrafttreten dieses Abkommens ausgestellten, in der Anlage zu diesem Gesetz angeführten Diploms, Prüfungszeugnisses oder sonstigen Befähigungsnachweises in der allgemeinen Krankenpflege sind,
+- 5. Staatsangehörige einer Vertragspartei des Abkommens über den Europäischen Wirtschaftsraum (EWR-Abkommen), die im Besitz eines vor Inkrafttreten dieses Abkommens ausgestellten Diploms, Prüfungszeugnisses oder sonstigen Befähigungsnachweises in der allgemeinen Krankenpflege sind, das den Mindestanforderungen des Artikels 1 der im Anhang VII Abschnitt C Z 8 zum EWR-Abkommen enthaltenen Richtlinie 77/453/EWG vom 27. Juni 1977 (ABl. EG Nr. L 176 S. 8) nicht entspricht, sofern sie eine Bestätigung des Heimat- oder Herkunftsstaates vorlegen, aus der sich ergibt, daß diese Personen während der letzten fünf Jahre vor Ausstellung der Bestätigung mindestens drei Jahre lang tatsächlich und rechtmäßig in der allgemeinen Krankenpflege berufsmäßig tätig waren,
+- 6. Personen, die die schulversuchsweise Führung einer berufsbildenden höheren Schule zur Krankenpflegeausbildung erfolgreich abgeschlossen haben.
+(2) Die Berechtigung zur Berufsausübung erstreckt sich nur auf den in der jeweiligen Urkunde bezeichneten Beruf.
+(3) Eine Berufsausübung gemäß Abs. 1 und 2 darf nur
+- 1. im Dienstverhältnis zu einer Krankenanstalt oder
+- 2. im Dienstverhältnis zu sonstigen unter ärztlicher Leitung oder Aufsicht stehenden Einrichtungen, die der Vorbeugung, Feststellung oder Heilung von Krankheiten oder der Betreuung pflegebedürftiger Personen dienen, oder
+- 3. im Dienstverhältnis zu freiberuflich tätigen Ärzt(inn)en
+erfolgen.
+(4) Freiberuflich darf nur der Krankenpflegefachdienst (§ 5) mit Bewilligung des auf Grund des Berufssitzes des (der) Bewerbers(in) zuständigen Landeshauptmannes ausgeübt werden. Die Bewilligung ist zu erteilen, wenn der (die) Bewerber(in) innerhalb der letzten zehn Jahre diesen Beruf befugtermaßen durch zwei Jahre vollbeschäftigt oder entsprechend länger bei Teilzeitbeschäftigung in einem Dienstverhältnis gemäß Abs. 3 ausgeübt hat. Die Berechtigung zur freiberuflichen Berufsausübung ist zu entziehen, wenn die Berechtigung zur Berufsausübung gemäß § 56 zurückgenommen wird. Für die freiberufliche Ausübung des Krankenpflegefachdienstes ist ein Berufssitz in Österreich erforderlich. Berufssitz ist der Ort, an dem oder von dem aus die freiberufliche Tätigkeit regelmäßig ausgeübt wird. Jede Änderung des Berufssitzes ist dem Landeshauptmann anzuzeigen.
+(5) Die Ausübung des Berufes als Pflegehelfer(in) darf weiters im Rahmen von Institutionen, die Hauskrankenpflege anbieten, jeweils unter der Führung diplomierter Krankenpflegepersonen erfolgen. Die Berechtigung zur Ausübung des Berufes als Stationsgehilfe (Stationsgehilfin) erlischt mit Ablauf des 31. Dezember 1995.
+(6) Im Zusammenhang mit der freiberuflichen Tätigkeit ist eine dem beruflichen Ansehen abträgliche, insbesondere jede vergleichende, diskriminierende, unsachliche oder marktschreierische Anpreisung oder Werbung verboten.
+(7) Eine der im § 44 angeführten Tätigkeiten in den Sanitätshilfsdiensten - die in lit. h des § 44 genannten Tätigkeiten ausgenommen - darf berufsmäßig bereits vor Ablegung der in den §§ 45 bis 50 vorgesehenen kursmäßigen Ausbildung ausgeübt werden. Die erfolgreiche Absolvierung dieser Ausbildung ist innerhalb von zwei Jahren ab Berufsantritt nachzuweisen. Kann nach Ablauf der zweijährigen Frist die erfolgreiche Absolvierung der Ausbildung nicht nachgewiesen werden, erlischt die Berechtigung zur weiteren berufsmäßigen Ausübung der Tätigkeit im Sanitätshilfsdienst. Die Unterbrechung einer Tätigkeit in den Sanitätshilfsdiensten infolge Präsenzdienstleistung nach dem Wehrgesetz 1990, BGBl. Nr. 305, in der jeweils geltenden Fassung, infolge Ableistung des Zivildienstes gemäß Zivildienstgesetz 1986, BGBl. Nr. 679, in der jeweils geltenden Fassung, infolge Karenzurlaubes nach dem Mutterschutzgesetz 1979, BGBl. Nr. 221, in der jeweils geltenden Fassung, oder infolge einer länger als drei Monate dauernden Erkrankung hemmt den Lauf der zweijährigen Frist.
+(8) Ein über den erfolgreichen Abschluß des zweiten Ausbildungsjahres in der allgemeinen Krankenpflege oder in der Kinderkranken- und Säuglingspflege oder des ersten Ausbildungsjahres in der psychiatrischen Krankenpflege ausgestelltes Zeugnis berechtigt zur berufsmäßigen Ausübung der im § 44 lit. a, b, f und g genannten Tätigkeiten ohne Ablegung der in den §§ 45 bis 50 vorgesehenen kursmäßigen Ausbildung.
+(9) Personen, die zur freiberuflichen Ausübung gemäß Abs. 4 berechtigt sind, sowie Personen, die im Rahmen von Institutionen, die Hauskrankenpflege anbieten, gemäß Abs. 5 tätig sind, ist auf Antrag von der nach dem Wohnsitz des (der) Antragstellers (Antragstellerin) zuständigen Bezirksverwaltungsbehörde ein mit Lichtbild versehener Berufsausweis, der die betreffende Berufsbezeichnung (§§ 23, 43 i Abs. 2) enthält, auszustellen. Der Bundesminister für Gesundheit, Sport und Konsumentenschutz hat nähere Bestimmungen über Form und Inhalt der Berufsausweise durch Verordnung festzulegen.
+
+## § 52a
+<!-- {"label":"§ 52a","id":"NOR12130882","since":"1994-01-01"} -->
+
+**Fortbildung bei Ausbildung im Ausland**
+§ 52a. (1) Personen, die eine außerhalb Österreichs erworbene Urkunde über eine mit Erfolg abgeschlossene Ausbildung besitzen, die einer in diesem Bundesgesetz geregelten Ausbildung gleichwertig ist, dürfen zum Zweck ihrer Fortbildung diese Tätigkeit beruflich gemäß einer vom Landeshauptmann erteilten Bewilligung ausüben.
+(2) Diese Bewilligung ist unter Bedachtnahme auf die Kenntnisse und Fähigkeiten, die in der außerhalb Österreichs abgeschlossenen Berufsausbildung vermittelt worden sind, zu erteilen. Fehlendes grundlegendes Wissen in berufsspezifischen Fächern oder mangelnde Deutschkenntnisse schließen eine Tätigkeit zum Zwecke der Fortbildung aus.
+(3) Die Bewilligung ist auf die Ausübung der Tätigkeit
+- 1. in einer bestimmten Krankenanstalt oder
+- 2. in einer bestimmten sonstigen unter ärztlicher Leitung oder Aufsicht stehenden Einrichtung, die der Vorbeugung, Feststellung oder Heilung von Krankheiten oder der Betreuung pflegebedürftiger Personen dient, oder
+- 3. bei einem (einer) bestimmten freiberuflich tätigen Arzt (Ärztin)
+zu beschränken.
+(4) Die Bewilligung darf nur bis zur Höchstdauer von zwei Jahren erteilt werden. Vor ihrer Erteilung ist die gesetzliche Interessenvertretung der Dienstnehmer(innen) zu hören.
+(5) Gegen Bescheide des Landeshauptmannes gemäß Abs. 1 ist eine Berufung nicht zulässig.
+(6) Eine Bewilligung gemäß Abs. 1 ist für Staatsangehörige des Europäischen Wirtschaftsraumes, die gemäß § 52 Abs. 1 zur berufsmäßigen Ausübung der allgemeinen Krankenpflege berechtigt sind, nicht erforderlich.
+
+## § 52b
+<!-- {"label":"§ 52b","id":"NOR12130883","since":"1994-01-01","amended_by":"BGBl. Nr. 872/1992"} -->
+
+Nostrifikation ausländischer Urkunden
+§ 52b. (1) Außerhalb Österreichs erworbene Urkunden über eine mit Erfolg abgeschlossene Ausbildung, die einer durch dieses Bundesgesetz geregelten Ausbildung entsprechen, ausgenommen Sonderausbildungen, sind vom Landeshauptmann als österreichischen Zeugnissen oder Diplomen gleichwertig anzuerkennen, wenn nachgewiesen wird, daß die im Ausland absolvierte Ausbildung die für die Ausübung des entsprechenden Berufes in Österreich notwendigen Kenntnisse und Fähigkeiten vermittelt hat. Für den Nachweis der Gleichwertigkeit kann ein Sachverständigengutachten eines (einer) Direktors (Direktorin) einer Krankenpflegeschule oder einer medizinischtechnischen Akademie eingeholt werden.
+(2) Die Anerkennung kann an die Bedingungen geknüpft werden, daß die im Ausland zurückgelegte Ausbildung durch eine theoretische und/oder praktische Ausbildung an einer gemäß diesem Bundesgesetz bewilligten Ausbildungseinrichtung ergänzt wird und/oder kommissionelle Ergänzungsprüfungen mit Erfolg abgelegt bzw. Nachweise über erfolgreich absolvierte Praktika erbracht werden.
+(3) Eine Nostrifikation gemäß Abs. 1 und 2 ist für Staatsangehörige des Europäischen Wirtschaftsraumes, die gemäß § 52 Abs. 1 zur berufsmäßigen Ausübung der allgemeinen Krankenpflege berechtigt sind, nicht erforderlich.
 
 ## § 52c
 <!-- {"label":"§ 52c","id":"NOR12130884","since":"1993-01-01"} -->
