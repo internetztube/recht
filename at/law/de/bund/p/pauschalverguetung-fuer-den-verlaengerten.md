@@ -44,7 +44,8 @@ des Gehaltes (einschließlich allfälliger Teuerungszulagen) der Gehaltsstufe 2 
 § 4. Die pauschalierte Aufwandsentschädigung beträgt für Offiziere und Unteroffiziere monatlich 200 S und für Chargen 110 S.
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR12110032","since":"1995-09-15"} -->
+<!-- {"label":"§ 5","id":"NOR12112361","since":"1996-12-21","amended_by":"BGBl. Nr. 739/1996"} -->
 
 § 5. (1) § 3 tritt mit 1. September 1995 in Kraft.
 (2) Die Verordnung des Bundesministers für Landesverteidigung über die Festsetzung der Pauschalvergütung für den verlängerten Dienstplan und einer pauschalierten Aufwandsentschädigung für bestimmte Angehörige des Bundesheeres, BGBl. Nr. 24/1975, tritt außer Kraft.
+(3) § 3 in der Fassung der Verordnung BGBl. Nr. 739/1996 tritt mit 1. September 1996 in Kraft.
