@@ -29,19 +29,20 @@ language_status: "official"
 (2) Soweit in diesem Bundesgesetz auf Bestimmungen anderer Bundesgesetze verwiesen wird, sind diese in ihrer jeweils geltenden Fassung anzuwenden.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR12140574","since":"1997-09-01"} -->
+<!-- {"label":"§ 3","id":"NOR12143564","since":"1999-07-23","amended_by":"BGBl. I Nr. 116/1999"} -->
 
 § 3. (1) Die Gesundheits- und Krankenpflegeberufe dürfen nur nach Maßgabe dieses Bundesgesetzes ausgeübt werden.
 (2) Auf die Ausübung dieser Berufe findet die Gewerbeordnung 1994, BGBl. Nr. 194, keine Anwendung.
 (3) Hilfeleistungen in der Nachbarschafts-, Familien- und Haushaltshilfe sowie die der Gewerbeordnung 1994 unterliegenden Tätigkeiten der Fußpfleger, Kosmetiker und Masseure werden durch dieses Bundesgesetz nicht berührt.
 (4) Durch dieses Bundesgesetz werden das 1. Apothekengesetz, RGBl. Nr. 5/1907,
-- 2. Ärztegesetz 1984, BGBl. Nr. 373,
+- 2. Ärztegesetz 1998, BGBl. I Nr. 169,
 - 3. Dentistengesetz, BGBl. Nr. 90/1949,
 - 4. Hebammengesetz, BGBl. Nr. 310/1994,
-- 5. Krankenpflegegesetz, BGBl. Nr. 102/1961,
-- 6. MTD-Gesetz, BGBl. Nr. 460/1992,
-- 7. Psychologengesetz, BGBl. Nr. 360/1990,
-- 8. Psychotherapiegesetz, BGBl. Nr. 361/1990, und 9. Tierärztegesetz, BGBl. Nr. 16/1974,
+- 5. Kardiotechnikergesetz, BGBl. I Nr. 96/1998,
+- 6. MTF-SHD-G, BGBl. Nr. 102/1961,
+- 7. MTD-Gesetz, BGBl. Nr. 460/1992,
+- 8. Psychologengesetz, BGBl. Nr. 360/1990,
+- 9. Psychotherapiegesetz, BGBl. Nr. 361/1990 und 10. Tierärztegesetz, BGBl. Nr. 16/1974,
 nicht berührt.
 
 ## § 4
@@ -74,23 +75,24 @@ nicht berührt.
 - 3. Mitteilungen des Angehörigen eines Gesundheits- und Krankenpflegeberufes über den Versicherten an Träger der Sozialversicherung und Krankenanstalten zum Zweck der Honorarabrechnung, auch im automationsunterstützten Verfahren, erforderlich sind.
 
 ## § 7
-<!-- {"label":"§ 7","id":"NOR12140578","since":"1997-09-01"} -->
+<!-- {"label":"§ 7","id":"NOR12143565","since":"1999-07-23","amended_by":"BGBl. I Nr. 116/1999"} -->
 
 **Anzeigepflicht**
-§ 7. (1) Angehörige des gehobenen Dienstes für Gesundheits- und Krankenpflege, die gemäß § 35 Abs. 1 Z 1 und 6 und § 36 freiberuflich tätig sind, sind verpflichtet, der Staatsanwaltschaft oder der Sicherheitsbehörde unverzüglich Anzeige zu erstatten, wenn sich in Ausübung ihres Berufes der Verdacht ergibt, daß
-- 1. durch eine gerichtlich strafbare Handlung der Tod oder die schwere Körperverletzung eines Menschen (§ 84 Abs. 1 Strafgesetzbuch - StGB, BGBl. Nr. 60/1974) herbeigeführt wurde oder
-- 2. ein Unmündiger, Minderjähriger oder Wehrloser durch das Quälen oder Vernachlässigen (§ 92 StGB) am Körper verletzt oder an der Gesundheit geschädigt wurde (§ 83 Abs. 1 StGB) oder
-- 3. ein Unmündiger oder Minderjähriger durch Beischlaf oder auf andere Weise zur Unzucht mißbraucht wurde (§§ 206, 207 und 212 StGB).
-(2) Die Anzeigepflicht besteht nicht, wenn
-- 1. die Anzeige eine Tätigkeit der Gesundheits- und Krankenpflege beeinträchtigen würde, deren Wirksamkeit eines persönlichen Vertrauensverhältnisses bedarf oder
-- 2. in den Fällen des Abs. 1 ein Unmündiger oder Minderjähriger betroffen ist und der Jugendwohlfahrtsträger unverzüglich verständigt wurde, sofern nicht durch eine gerichtlich strafbare Handlung der Tod des Unmündigen oder Minderjährigen herbeigeführt wurde.
+§ 7. (1) Angehörige der Gesundheits- und Krankenpflegeberufe sind verpflichtet, der Sicherheitsbehörde unverzüglich Anzeige zu erstatten, wenn sich in Ausübung ihres Berufes der Verdacht ergibt, daß durch eine gerichtlich strafbare Handlung der Tod oder die schwere Körperverletzung eines Menschen herbeigeführt wurde.
+(2) Die Anzeigepflicht besteht nicht, wenn die Anzeige in den Fällen schwerer Körperverletzung eine Tätigkeit der Gesundheits- und Krankenpflege beeinträchtigte, deren Wirksamkeit eines persönlichen Vertrauensverhältnisses bedarf. In diesem Fall hat der Angehörige des Gesundheits- und Krankenpflegeberufes die betroffene Person über bestehende anerkannte Opferschutzeinrichtungen zu informieren.
 
 ## § 8
-<!-- {"label":"§ 8","id":"NOR12140579","since":"1997-09-01"} -->
+<!-- {"label":"§ 8","id":"NOR12143566","since":"1999-07-23","amended_by":"BGBl. I Nr. 116/1999"} -->
 
 **Meldepflicht**
-§ 8. (1) Angehörige der Gesundheits- und Krankenpflege, die ihren Beruf im Rahmen eines Dienstverhältnisses gemäß § 35 Abs. 1 Z 2, 3, 4 und 5 oder § 90 ausüben, sind verpflichtet, dem Dienstgeber unverzüglich Meldung zu erstatten, wenn sich in Ausübung ihres Berufes der Verdacht ergibt, daß einer der in § 7 Abs. 1 angeführten Tatbestände vorliegt. Für den Dienstgeber gilt § 7.
-(2) Die Meldepflicht gemäß Abs. 1 besteht nicht, wenn die Meldung eine Tätigkeit der Gesundheits- und Krankenpflege beeinträchtigen würde, deren Wirksamkeit eines persönlichen Vertrauensverhältnisses bedarf.
+§ 8. (1) Angehörige der Gesundheits- und Krankenpflegeberufe sind ermächtigt, persönlich betroffenen Personen, Behörden oder öffentlichen Dienststellen Mitteilung zu machen, wenn sich in Ausübung ihres Berufes der Verdacht ergibt, daß
+- 1. durch eine gerichtlich strafbare Handlung der Tod oder die Körperverletzung eines Menschen herbeigeführt wurde oder
+- 2. ein Minderjähriger oder eine sonstige Person, die ihre Interessen nicht selbst wahrzunehmen vermag, mißhandelt, gequält, vernachlässigt oder sexuell mißbraucht wurde,
+sofern das Interesse an der Mitteilung das Geheimhaltungsinteresse überwiegt.
+(2) Im Falle des Abs. 1 Z 2 sind Angehörige der Gesundheits- und Krankenpflegeberufe verpflichtet,
+- 1. an den zuständigen Jugendwohlfahrtsträger bei Minderjährigen oder
+- 2. an das Pflegschaftsgericht bei sonstigen Personen, die ihre Interessen nicht selbst wahrzunehmen vermögen,
+Meldung zu erstatten, sofern dies zur Verhinderung einer weiteren erheblichen Gefährdung des Wohls der betroffenen Person erforderlich ist.
 
 ## § 9
 <!-- {"label":"§ 9","id":"NOR12140580","since":"1997-09-01"} -->
@@ -516,19 +518,15 @@ erfolgen.
 darf nur erfolgen, sofern der Angehörige des gehobenen Dienstes für Gesundheits- und Krankenpflege zur freiberuflichen Ausübung des gehobenen Dienstes für Gesundheits- und Krankenpflege gemäß § 36 berechtigt ist.
 
 ## § 36
-<!-- {"label":"§ 36","id":"NOR12140607","since":"1997-09-01"} -->
+<!-- {"label":"§ 36","id":"NOR12143567","since":"1999-07-23","amended_by":"BGBl. I Nr. 116/1999"} -->
 
 Freiberufliche Ausübung des gehobenen Dienstes für Gesundheits- und Krankenpflege
-§ 36. (1) Die freiberufliche Ausübung des gehobenen Dienstes für Gesundheits- und Krankenpflege bedarf einer Bewilligung des auf Grund eines Berufssitzes gemäß § 37 zuständigen Landeshauptmannes. Voraussetzung für die Erteilung einer Bewilligung ist
-- 1. die Berufsberechtigung gemäß § 27 und
-- 2. der Nachweis einer rechtmäßigen zweijährigen vollbeschäftigten Berufsausübung im gehobenen Dienst für Gesundheits- und Krankenpflege oder entsprechend länger bei Teilzeitbeschäftigung innerhalb der letzten zehn Jahre in einem Dienstverhältnis gemäß § 35 Z 2 bis 5 dieses Bundesgesetzes oder gemäß § 52 Abs. 3 Krankenpflegegesetz.
+§ 36. (1) Die freiberufliche Ausübung des gehobenen Dienstes für Gesundheits- und Krankenpflege bedarf einer Bewilligung des auf Grund des Berufssitzes zuständigen Landeshauptmannes. Voraussetzung für die Erteilung einer Bewilligung ist die Berufsberechtigung gemäß § 27.
 (2) Zum Nachweis der Berufsberechtigung sind
 - 1. eine Strafregisterbescheinigung oder bei EWR-Staatsangehörigen ein gleichwertiger Nachweis des Heimat- oder Herkunftsstaates und
 - 2. ein ärztliches Zeugnis über die körperliche und geistige Eignung
 vorzulegen, die bei Vorlage nicht älter als drei Monate sein dürfen.
-(3) Als Nachweis gemäß Abs. 1 Z 2 gilt
-- 1. für EWR-Staatsangehörige eine Bestätigung über eine in einem EWR-Vertragsstaat innerhalb der letzten zehn Jahre rechtmäßig ausgeübte zweijährige vollbeschäftigte oder bei Teilzeitbeschäftigung entsprechend längere Berufstätigkeit in der Krankenpflege und
-- 2. für Staatsangehörige eines Staates, der nicht EWR-Vertragsstaat ist, ausschließlich eine in Österreich rechtmäßig ausgeübte zweijährige vollbeschäftigte oder bei Teilzeitbeschäftigung entsprechend längere Berufstätigkeit im gehobenen Dienst für Gesundheits- und Krankenpflege.
+(3) (Anm.: aufgehoben durch BGBl. I Nr. 116/1999)
 (4) Die freiberufliche Ausübung des gehobenen Dienstes für Gesundheits- und Krankenpflege hat persönlich und unmittelbar zu erfolgen, allenfalls in Zusammenarbeit mit anderen Angehörigen von Gesundheitsberufen. Zur Unterstützung bei der Ausübung dieser beruflichen Tätigkeiten können Pflegehelfer herangezogen werden.
 (5) Der Landeshauptmann hat die Berechtigung zur freiberuflichen Ausübung des gehobenen Dienstes für Gesundheits- und Krankenpflege zurückzunehmen, wenn die Voraussetzungen gemäß Abs. 1 bereits anfänglich nicht gegeben waren oder weggefallen sind. Anläßlich der Zurücknahme der Berechtigung zur freiberuflichen Berufsausübung ist der Vermerk der Freiberuflichkeit im Berufsausweis zu streichen.
 
@@ -902,7 +900,7 @@ innerhalb von jeweils fünf Jahren Fortbildungen in der Dauer von mindestens 40 
 (6) Die erfolgreiche Absolvierung einer Weiterbildung berechtigt zur Führung einer Zusatzbezeichnung gemäß § 12 Abs. 2.
 
 ## § 65
-<!-- {"label":"§ 65","id":"NOR12142400","since":"1998-07-01","amended_by":"BGBl. I Nr. 95/1998"} -->
+<!-- {"label":"§ 65","id":"NOR12143568","since":"1999-07-23","amended_by":"BGBl. I Nr. 116/1999"} -->
 
 **Sonderausbildungen**
 § 65. (1) Angehörige des gehobenen Dienstes für Gesundheits- und Krankenpflege sind verpflichtet, eine Sonderausbildung zu absolvieren, sofern sie in einem erweiterten Tätigkeitsbereich gemäß § 17 Abs. 1 tätig werden. Sonderausbildungen haben die zur Ausübung von
@@ -926,9 +924,12 @@ erfolgreich absolviert wurden, sind auf die entsprechenden Prüfungen und Prakti
 (7) Nach Abschluß einer Sonderausbildung gemäß Abs. 1 ist eine kommissionelle Prüfung abzunehmen. Über die erfolgreich abgelegte Prüfung ist ein Diplom auszustellen.
 (8) Die erfolgreiche Absolvierung einer Sonderausbildung berechtigt zur Führung einer Zusatzbezeichnung gemäß § 12 Abs. 2.
 (9) Der Bundesminister für Arbeit, Gesundheit und Soziales hat durch Verordnung festzustellen, daß
-- 1. Hochschullehrgänge gemäß § 18 Allgemeines Hochschul-Studiengesetz, BGBl. Nr. 177/1966,
-- 2. Lehrgänge gemäß § 40a leg. cit. oder
-- 3. Universitätslehrgänge gemäß § 23 Universitäts-Studiengesetz, BGBl. I Nr. 48/1997, oder Lehrgänge gemäß § 27 leg. cit.,
+- 1. Universitätslehrgänge gemäß § 23 Universitäts-Studiengesetz - UniStG, BGBl. I Nr. 48/1997,
+- 2. Lehrgänge universitären Charakters gemäß § 27 UniStG,
+- 3. Hochschullehrgänge gemäß § 78 UniStG,
+- 4. Lehrgänge universitären Charakters gemäß § 79 UniStG,
+- 5. ordentliche Studien gemäß Anlagen 1 und 2 UniStG oder
+- 6. Fachhochschul-Studiengänge gemäß Fachhochschul-Studiengesetz, BGBl. Nr. 340/1993,
 den gemäß Abs. 1 eingerichteten Sonderausbildungen für Lehr- und Führungsaufgaben gleichgehalten sind, sofern sie die Vermittlung einer die Erfordernisse des gehobenen Dienstes für Gesundheits- und Krankenpflege berücksichtigenden ausreichenden Ausbildung gewährleisten.
 
 ## § 66
@@ -1439,15 +1440,17 @@ erfolgreich absolviert wurden, sind auf die entsprechenden Prüfungen und Prakti
 festzulegen.
 
 ## § 105
-<!-- {"label":"§ 105","id":"NOR12140676","since":"1997-09-01"} -->
+<!-- {"label":"§ 105","id":"NOR12143569","since":"1999-07-23","amended_by":"BGBl. I Nr. 116/1999"} -->
 
 **4. Hauptstück**
 **Strafbestimmungen**
-§ 105. (1) Wer
-- 1. berufsmäßig eine unter dieses Bundesgesetz fallende Tätigkeit ausübt, ohne hiezu berechtigt zu sein, oder jemanden, der hiezu nicht berechtigt ist, zu einer derartigen Tätigkeit heranzieht oder
-- 2. eine Tätigkeit unter einer der in diesem Bundesgesetz festgelegten Berufsbezeichnungen (§§ 12 und 83) ausübt, ohne hiezu berechtigt zu sein, oder
-- 3. einer oder mehreren in § 4 Abs. 3, § 6, § 12 Abs. 6, § 37 Abs. 2 bis 4, § 38, § 39 Abs. 1 Z 1, § 50 Abs. 1, § 52 Abs. 3, § 64 Abs. 3, § 65 Abs. 5, § 83 Abs. 3, § 96 Abs. 1
-enthaltenen Anordnungen oder Verboten zuwiderhandelt, begeht eine Verwaltungsübertretung und ist mit Geldstrafe bis zu 50 000 S zu bestrafen, sofern die Tat nicht den Tatbestand einer in die Zuständigkeit der Gerichte fallenden strafbaren Handlung bildet.
+§ 105. (1) Sofern die Tat nicht den Tatbestand einer in die Zuständigkeit der Gerichte fallenden strafbaren Handlung bildet, begeht eine Verwaltungsübertretung und ist mit einer Geldstrafe bis zu 50 000 S zu bestrafen, wer
+- 1. eine Tätigkeit des gehobenen Dienstes für Gesundheits- und Krankenpflege oder der Pflegehilfe ausübt, ohne hiezu durch dieses Bundesgesetz oder eine andere gesetzliche Vorschrift berechtigt zu sein, oder
+- 2. jemanden, der hiezu durch dieses Bundesgesetz oder eine andere gesetzliche Vorschrift nicht berechtigt ist, zu einer Tätigkeit des gehobenen Dienstes für Gesundheits- und Krankenpflege oder der Pflegehilfe heranzieht, oder
+- 3. eine Tätigkeit unter einer der in diesem Bundesgesetz festgelegten Berufsbezeichnungen (§§ 12 und 83) ausübt, ohne hiezu berechtigt zu sein, oder
+- 4. einer oder mehreren in § 4 Abs. 3, § 6, § 12 Abs. 6, § 36 Abs. 1, 4 und 5, § 37 Abs. 2 bis 4, § 38, § 39 Abs. 1 Z 1, § 50 Abs. 1, § 52 Abs. 3, § 64 Abs. 3, § 65 Abs. 5, § 83 Abs. 3 oder § 96 Abs. 1
+enthaltenen Anordnungen oder Verboten zuwiderhandelt, oder
+- 5. Anordnungen oder Verboten zuwiderhandelt, die in den auf Grund dieses Bundesgesetzes erlassenen Verordnungen enthalten sind.
 (2) Der Versuch ist strafbar.
 
 ## § 106
@@ -1474,12 +1477,12 @@ sind zur Ausübung der allgemeinen Gesundheits- und Krankenpflege im Rahmen von 
 festzulegen.
 
 ## § 108
-<!-- {"label":"§ 108","id":"NOR12142404","since":"1998-07-01","amended_by":"BGBl. I Nr. 95/1998"} -->
+<!-- {"label":"§ 108","id":"NOR12143571","since":"1999-07-23","amended_by":"BGBl. I Nr. 116/1999"} -->
 
 § 108. (1) Angehörige des gehobenen Dienstes für Gesundheits- und Krankenpflege, die auf Grund § 57b Krankenpflegegesetz eine Sonderausbildung für Spezialaufgaben erfolgreich absolviert haben, sind berechtigt, die entsprechenden Spezialaufgaben auszuüben.
 (2) Der Landeshauptmann hat Angehörigen des gehobenen Dienstes für Gesundheits- und Krankenpflege, die in den letzten acht Jahren vor Inkrafttreten dieses Bundesgesetzes mindestens fünf Jahre vollbeschäftigt oder entsprechend länger bei Teilzeitbeschäftigung Spezialaufgaben nach dem Krankenpflegegesetz ausgeübt haben, ohne eine entsprechende Sonderausbildung absolviert zu haben, auf Antrag eine Bestätigung über die absolvierte Berufspraxis auszustellen. Diese Bestätigung berechtigt zur Ausübung der entsprechenden Spezialaufgaben.
 (3) Angehörige des gehobenen Dienstes für Gesundheits- und Krankenpflege, die in den letzten fünf Jahren vor Inkrafttreten dieses Bundesgesetzes mindestens drei Jahre vollbeschäftigt oder entsprechend länger bei Teilzeitbeschäftigung Spezialaufgaben nach dem Krankenpflegegesetz ausgeübt haben, ohne eine entsprechende Sonderausbildung absolviert zu haben, sind berechtigt, diese Aufgaben bis 31. Dezember 2006 auszuüben. Ab 1. Jänner 2007 dürfen diese Personen Spezialaufgaben nur nach erfolgreicher Absolvierung der entsprechenden kommissionellen Prüfung gemäß § 65 Abs. 7 ausüben.
-(4) Angehörige des gehobenen Dienstes für Gesundheits- und Krankenpflege, die Spezialaufgaben nach dem Krankenpflegegesetz ausgeübt haben, ohne die Voraussetzungen der Abs. 1 bis 3 zu erfüllen, sind berechtigt, diese Aufgaben bis 31. Dezember 2001 auszuüben. Ab 1. Jänner 2002 dürfen diese Personen Spezialaufgaben nur nach erfolgreicher Absolvierung der entsprechenden Sonderausbildung ausüben.
+(4) Angehörige des gehobenen Dienstes für Gesundheits- und Krankenpflege, die Spezialaufgaben nach dem Krankenpflegegesetz ausgeübt haben, ohne die Voraussetzungen der Abs. 1 bis 3 zu erfüllen, sind berechtigt, diese Aufgaben bis 31. Dezember 2005 auszuüben. Ab 1. Jänner 2006 dürfen diese Personen Spezialaufgaben nur nach erfolgreicher Absolvierung der entsprechenden Sonderausbildung ausüben.
 (5) Zeiten
 - 1. der Beschäftigungsverbote nach dem Mutterschutzgesetz 1979, BGBl. Nr. 221,
 - 2. eines Karenzurlaubes nach dem Mutterschutzgesetz 1979 oder dem Eltern-Karenzurlaubsgesetz, BGBl. Nr. 651/1989,
@@ -1488,7 +1491,7 @@ festzulegen.
 die in die achtjährige beziehungsweise fünfjährige Frist der Abs. 2 und 3 fallen, verlängern diese entsprechend.
 
 ## § 109
-<!-- {"label":"§ 109","id":"NOR12142405","since":"1998-07-01","amended_by":"BGBl. I Nr. 95/1998"} -->
+<!-- {"label":"§ 109","id":"NOR12143572","since":"1999-07-23","amended_by":"BGBl. I Nr. 116/1999"} -->
 
 § 109. (1) Angehörige des gehobenen Dienstes für Gesundheits- und Krankenpflege, die
 - 1. auf Grund § 57b Krankenpflegegesetz eine Sonderausbildung für Lehr- oder Führungsaufgaben erfolgreich absolviert haben oder
@@ -1499,6 +1502,19 @@ sind berechtigt, Lehr- oder Führungsaufgaben auszuüben.
 - 1. zur Ausübung von Lehraufgaben,
 - 2. zur Ausübung von Führungsaufgaben oder
 - 3. zur Ausübung der entsprechenden Spezialaufgaben berechtigt sind.
+(4) Die Berechtigung gemäß Abs. 1 erstreckt sich auch auf Personen, die zum Zeitpunkt des Inkrafttretens dieses Bundesgesetzes in seiner Stammfassung auf Grund
+- 1. der Beschäftigungsverbote nach dem Mutterschutzgesetz 1979,
+- 2. eines Karenzurlaubes nach dem Mutterschutzgesetz 1979 oder dem Eltern-Karenzurlaubsgesetz,
+- 3. des Präsenzdienstes nach dem Wehrgesetz 1990 oder
+- 4. des Zivildienstes nach dem Zivildienstgesetz 1986
+ihren Beruf nicht tatsächlich ausübten, Lehr- und Führungsaufgaben aber vor diesem Zeitpunkt tatsächlich ausgeübt haben.
+
+## § 109a
+<!-- {"label":"§ 109a","id":"NOR12143573","since":"1999-07-23","amended_by":"BGBl. I Nr. 116/1999"} -->
+
+§ 109a. Personen, die auf Grund
+- 1. des § 108 Abs. 2 und 3 zur Ausübung von Spezialaufgaben oder
+- 2. des § 109 Abs. 1 zur Ausübung von Lehr- und Führungsaufgaben berechtigt sind, dürfen die entsprechenden Zusatzbezeichnungen zur Berufsbezeichnung gemäß § 12 Abs. 2 führen.
 
 ## § 110
 <!-- {"label":"§ 110","id":"NOR12140681","since":"1997-09-01"} -->
@@ -1540,21 +1556,29 @@ können nach den Bestimmungen des Krankenpflegegesetzes fortgesetzt und abgeschl
 gelten als Weiterbildungen gemäß § 64 dieses Bundesgesetzes.
 
 ## § 116
-<!-- {"label":"§ 116","id":"NOR12140687","since":"1997-09-01"} -->
+<!-- {"label":"§ 116","id":"NOR12143574","since":"1999-07-23","amended_by":"BGBl. I Nr. 116/1999"} -->
 
 § 116. (1) Ausbildungen im Krankenpflegefachdienst und in der Pflegehilfe, die vor dem 1. September 1997 begonnen wurden und noch nicht abgeschlossen sind, sind nach den bisher geltenden Bestimmungen des Krankenpflegegesetzes fortzusetzen und abzuschließen.
-(2) Bis zum Ablauf des 31. August 1998 können Ausbildungen im Krankenpflegefachdienst und in der Pflegehilfe nach den Bestimmungen des Krankenpflegegesetzes begonnen werden. Diese Ausbildungen sind nach den bisher geltenden Bestimmungen des Krankenpflegegesetzes fortzusetzen und abzuschließen.
+(2) Bis zum Ablauf des 31. August 1998 können Ausbildungen im Krankenpflegefachdienst und in der Pflegehilfe nach den Bestimmungen des Krankenpflegegesetzes begonnen werden. Diese Ausbildungen sind nach den bisher geltenden Bestimmungen des Krankenpflegegesetzes fortzusetzen und abzuschließen. Im Rahmen dieser Ausbildungen ist der Erwerb eines zweiten Diploms in einem weiteren Zweig des Krankenpflegefachdienstes zulässig.
 (3) Personen, die
 - 1. eine Ausbildung zum Sanitätsunteroffizier im Österreichischen Bundesheer mit Erfolg abgeschlossen haben und
 - 2. die Einzelprüfungen des dritten Ausbildungsjahres der Ausbildung im Krankenpflegefachdienst nach den Bestimmungen des Krankenpflegegesetzes abgelegt haben,
 sind berechtigt, das vierte Ausbildungsjahr einer Ausbildung im Krankenpflegefachdienst gemäß Abs. 1 oder 2 zu absolvieren. Prüfungen, die im Rahmen der Ausbildung zum Sanitätsunteroffizier im Österreichischen Bundesheer erfolgreich absolviert wurden, sind durch den Direktor insoweit auf die Einzelprüfungen gemäß Z 2 anzurechnen, als sie nach Inhalt und Umfang gleichwertig sind. Die Anrechnung befreit von der Ablegung der entsprechenden Prüfung.
+(4) Personen, die eine Ausbildung im Krankenpflegefachdienst nach den Bestimmungen des Krankenpflegegesetzes in den letzten sechs Jahren vor Inkrafttreten dieses Bundesgesetzes begonnen und diese auf Grund
+- 1. der Beschäftigungsverbote nach dem Mutterschutzgesetz 1979,
+- 2. eines Karenzurlaubes nach dem Mutterschutzgesetz 1979 oder dem Eltern-Karenzurlaubsgesetz,
+- 3. des Präsenzdienstes nach dem Wehrgesetz 1990 oder
+- 4. des Zivildienstes nach dem Zivildienstgesetz 1986
+unterbrochen haben, sind unter der Voraussetzung der erfolgreichen Absolvierung von Ausbildungsjahren berechtigt, die Ausbildung nach den Bestimmungen dieses Bundesgesetzes fortzusetzen und abzuschließen.
 
 ## § 117
-<!-- {"label":"§ 117","id":"NOR12140688","since":"1997-09-01"} -->
+<!-- {"label":"§ 117","id":"NOR12143575","since":"1999-07-23","amended_by":"BGBl. I Nr. 116/1999"} -->
 
 **Inkrafttreten**
 § 117. (1) Dieses Bundesgesetz tritt mit 1. September 1997 in Kraft.
 (2) Verordnungen auf Grund dieses Bundesgesetzes können bereits ab dem seiner Kundmachung folgenden Tag erlassen werden. Sie treten frühestens mit dem Inkrafttreten dieses Bundesgesetzes in Kraft.
+(3) § 105 tritt mit Ablauf des 31. Dezember 2001 außer Kraft.
+(4) § 105a in der Fassung des Bundesgesetzes BGBl. I Nr. 116/1999 tritt mit 1. Jänner 2002 in Kraft.
 
 ## § 118
 <!-- {"label":"§ 118","id":"NOR12140689","since":"1997-09-01"} -->
