@@ -526,10 +526,10 @@ für alle weiteren Beträge .......... 80vH.
 § 49. Die dem Glücksspielmonopol unterliegenden Ziehungen bei Glückshäfen, Juxausspielungen und Tombolaspielen sind sicherheitspolizeilich zu überwachen. Die notwendigen Kosten der Überwachung hat der Veranstalter zu tragen.
 
 ## § 50
-<!-- {"label":"§ 50","id":"NOR12051269","since":"1991-04-01","amended_by":"BGBl. Nr. 344/1991"} -->
+<!-- {"label":"§ 50","id":"NOR40047185","since":"2003-12-20","amended_by":"BGBl. I Nr. 125/2003"} -->
 
 Behörden und Verfahren
-§ 50. Für Strafverfahren nach diesem Bundesgesetz sind in erster Instanz die Bezirksverwaltungsbehörde, im örtlichen Wirkungsbereich einer Bundespolizeidirektion diese, und in zweiter Instanz die unabhängigen Verwaltungssenate gemäß § 51 Abs. 1 VStG 1950 zuständig. Diese Behörden können sich dabei der Mitwirkung der Organe des öffentlichen Sicherheitsdienstes bedienen.
+§ 50. Für Strafverfahren und für Betriebsschließungen nach diesem Bundesgesetz sind in erster Instanz die Bezirksverwaltungsbehörde, im örtlichen Wirkungsbereich einer Bundespolizeidirektion diese, und in zweiter Instanz die unabhängigen Verwaltungssenate gemäß § 51 Abs. 1 VStG 1950 zuständig. Diese Behörden können sich dabei der Mitwirkung der Organe des öffentlichen Sicherheitsdienstes bedienen.
 
 ## § 51
 <!-- {"label":"§ 51","id":"NOR40041913","since":"2003-06-15","amended_by":"BGBl. I Nr. 35/2003"} -->
@@ -544,11 +544,11 @@ Spielgeheimnis
 - 5. in Fällen des § 25 Abs. 6 und 7.
 
 ## § 52
-<!-- {"label":"§ 52","id":"NOR40041914","since":"2003-06-15","amended_by":"BGBl. I Nr. 35/2003"} -->
+<!-- {"label":"§ 52","id":"NOR40047186","since":"2003-12-20","amended_by":"BGBl. I Nr. 125/2003"} -->
 
 Straf- und Verfahrensbestimmungen
 § 52. (1) Es begeht eine Verwaltungsübertretung und ist von der Behörde mit Geldstrafe bis zu 22 000 Euro zu bestrafen,
-- 1. wer Glücksspiele entgegen den Vorschriften dieses Bundesgesetzes veranstaltet;
+- 1. wer Glücksspiele entgegen den Vorschriften dieses Bundesgesetzes veranstaltet, diese bewirbt oder deren Bewerbung ermöglicht;
 - 2. wer gewerbsmäßig ohne Berechtigung Spielanteile eines von diesem Bundesgesetz erfaßten Glücksspieles oder Urkunden, durch welche solche Spielanteile zum Eigentum oder zum Gewinnbezug übertragen werden, veräußert oder an andere überläßt;
 - 3. wer die Bewilligungsbedingungen eines genehmigten Glücksspieles nicht einhält;
 - 4. wer ein Glücksspiel trotz Untersagung oder nach Zurücknahme der Spielbewilligung durchführt;
@@ -592,12 +592,13 @@ Straf- und Verfahrensbestimmungen
 (3) Geld, das sich in beschlagnahmten Gegenständen befindet, ist dem Veranstalter auf die Geldstrafe anzurechnen, ansonsten auszufolgen. Meldet sich der Veranstalter innerhalb eines Zeitraumes von drei Jahren nach Bestrafung oder nach selbständiger Einziehung nicht bei der Behörde, so geht das Geld in das Eigentum des Bundes über.
 
 ## § 56
-<!-- {"label":"§ 56","id":"NOR40018952","since":"2002-01-01","amended_by":"BGBl. I Nr. 59/2001"} -->
+<!-- {"label":"§ 56","id":"NOR40047187","since":"2003-12-20","amended_by":"BGBl. I Nr. 125/2003"} -->
 
 Teilnahme an ausländischen Glücksspielen
 § 56. (1) Verboten ist:
-- 1. Das Entgegennehmen von Einsätzen für ausländische Glücksspiele im Inland;
-- 2. die Zurverfügungstellung oder die Ermöglichung der Zurverfügungstellung von Möglichkeiten zur Teilnahme an ausländischen Glücksspielen aus dem Inland.
+- 1. Das Entgegennehmen von Einsätzen für ausländische Glücksspiele im Inland sowie die Weiterleitung solcher Einsätze aus dem Inland;
+- 2. die Bereithaltung von Einrichtungen zur Einsatzleistung an ausländischen Glücksspielen aus dem Inland oder die Ermöglichung einer solchen Einsatzleistung auf andere Art und Weise;
+- 3. die Bewerbung oder die Ermöglichung der Bewerbung ausländischer Glücksspiele.
 (2) Der Verstoß gegen die in Abs. 1 enthaltenen Verbote wird bei vorsätzlicher Begehung mit einer Geldstrafe bis zu 22 000 Euro, ansonsten mit einer Geldstrafe bis zu 3 000 Euro geahndet.
 (3) Verboten ist auch die Teilnahme an ausländischen Glücksspielen, wenn die erforderlichen Einsätze vom Inland aus geleistet werden. Der Verstoß gegen dieses Verbot wird bei vorsätzlicher Begehung mit einer Geldstrafe bis zu 7 500 Euro, ansonsten mit einer Geldstrafe bis zu 1 500 Euro geahndet.
 
