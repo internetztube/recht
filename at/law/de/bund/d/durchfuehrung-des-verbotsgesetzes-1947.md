@@ -349,17 +349,21 @@ language_status: "official"
 (4) Gegen die Erkenntnisse der Kommissionen ist kein Rechtsmittel zulässig.
 
 ## § 53
-<!-- {"label":"§ 53","id":"NOR40220805","since":"1952-12-25","amended_by":"BGBl. Nr. 221/1952"} -->
+<!-- {"label":"§ 53","id":"NOR40220807","since":"1954-04-28","amended_by":"BGBl. Nr. 76/1954"} -->
 
 **Abschnitt VI**
 **Bestimmungen privatrechtlicher und strafverfahrensrechtlicher Art.**
 § 53. Die Bestimmungen des § 20 Abs. 1 des Verbotsgesetzes 1947 gelten nicht
-  - a) für die bücherliche Eintragung und Löschung von Dienstbarkeiten, Reallasten, Vor- und Wiederkaufsrechten und Bestandrechten;
-  - b) für die Abschreibung geringwertiger Trennstücke nach § 13 des Liegenschaftsteilungsgesetzes, BGBl. Nr. 3/1930;
-  - c) für die Eintragung und Löschung von Pfandrechten zugunsten öffentlicher Abgaben, einschließlich von Beiträgen, Umlagen und Zuschlägen, oder zugunsten von Forderungen eines öffentlichen Kreditinstitutes oder des Wohnhaus-Wiederaufbaufonds;
-  - d) für die Zwangsvollstreckung zur Sicherung oder Hereinbringung der in lit. c genannten Forderungen;
-  - e) für die Löschung exekutiv begründeter Pfandrechte;
-  - f) in sonstigen Fällen, wenn die zur Einhebung der Sühneabgabe zuständige Behörde, um die Zahlung oder Sicherstellung der Sühneabgabe zu ermöglichen, erklärt, gegen die rechtsgeschäftliche oder im Weg der Zwangsvollstreckung zu treffende Verfügung keine Einwendungen zu erheben.
+  - a) für die Eintragung des Eigentumsrechtes;
+  - b) für die Ab- und Zuschreibung;
+  - c) für die Eintragung und Löschung von Pfandrechten sowie für sonstige Eintragungen und Löschungen, die sich auf Pfandrechte beziehen;
+  - d) für die Eintragung und Löschung von Dienstbarkeiten, Reallasten, Vor- und Wiederkaufsrechten, Bestandrechten, Baurechten und des Wohnungseigentums sowie für sonstige Beschränkungen des Eigentumsrechtes;
+  - e) für die Anmerkung der Rangordnung und ihre Löschung;
+  - f) für die Zwangsvollstreckung zur Hereinbringung oder Sicherung sowie für einstweilige Verfügungen;
+  - g) für die Löschung exekutiv begründeter Pfandrechte;
+  - h) für die Urkundenhinterlegung;
+  - i) für nicht fällige Ansprüche aus Versicherungsverträgen einschließlich des Anspruches auf Rückkauf und Gewährung von Vorauszahlungen (Polizzendarlehen) aus Lebensversicherungsverträgen;
+  - j) in sonstigen Fällen, wenn die zur Einhebung der Sühneabgabe zuständige Behörde, um die Zahlung oder Sicherstellung der Sühneabgabe zu ermöglichen, erklärt, gegen die rechtsgeschäftliche Verfügung keine Einwendungen zu erheben.
 
 ## § 54
 <!-- {"label":"§ 54","id":"NOR12003634","since":"1947-04-19"} -->
