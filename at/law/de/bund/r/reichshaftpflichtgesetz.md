@@ -31,17 +31,10 @@ language_status: "official"
 Wer ein Bergwerk, einen Steinbruch, eine Gräberei (Grube) oder eine Fabrik betreibt, haftet, wenn ein Bevollmächtigter oder ein Repräsentant oder eine zur Leitung oder Beaufsichtigung des Betriebes oder der Arbeiter angenommene Person durch ein Verschulden in Ausführung der Dienstverrichtungen den Tod oder die Körperverletzung eines Menschen herbeigeführt hat, für den dadurch entstandenen Schaden.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR12019846","since":"1943-09-01","amended_by":"dRGBl. I S 489/1943"} -->
+<!-- {"label":"§ 3","id":"NOR12039764","since":"1998-07-01","amended_by":"BGBl. I Nr. 140/1997"} -->
 
-§. 3.
-Im Falle der Tödtung ist der Schadenersatz (§§. 1, 1a und 2) durch Ersatz der Kosten einer versuchten Heilung sowie des Vermögensnachtheils zu leisten, den der Getödtete dadurch erlitten hat, daß während der Krankheit seine Erwerbsfähigkeit aufgehoben oder gemindert oder eine Vemehrung seiner Bedürfnisse eingetreten war. Der Ersatzpflichtige hat außerdem die Kosten der Beerdigung demjenigen zu ersetzen, dem die Verpflichtung obliegt, diese Kosten zu tragen.
-Stand der Getödtete zur Zeit der Verletzung zu einem Dritten in einem Verhältnisse, vermöge dessen er diesem gegenüber kraft Gesetzes unterhaltspflichtig war oder unterhaltspflichtig werden konnte, und ist dem Dritten in Folge der Tödtung das Recht auf den Unterhalt entzogen, so hat der Ersatzpflichtige dem Dritten insoweit Schadenersatz zu leisten, als der Getödtete während der muthmaßlichen Dauer seines Lebens zur Gewährung des Unterhalts verpflichtet gewesen sein würde. Die Ersatzpflicht tritt auch dann ein, wenn der Dritte zur Zeit der Verletzung erzeugt, aber noch nicht geboren war.
-
-## § 3a
-<!-- {"label":"§ 3a","id":"NOR12019847","since":"1943-09-01"} -->
-
-§. 3a.
-Im Falle einer Körperverletzung ist der Schadenersatz (§§. 1, 1a und 2) durch Ersatz der Kosten der Heilung sowie des Vermögensnachtheils zu leisten, den der Verletzte dadurch erleidet, daß in Folge der Verletzung zeitweise oder dauernd seine Erwerbsfähigkeit aufgehoben oder gemindert oder eine Vermehrung seiner Bedürnisse eingetreten ist.
+**§. 3.**
+§ 3. Für die in diesem Gesetz vorgesehenen Ersatzansprüche gelten die §§ 12 und 13 EKHG über den Gegenstand des Ersatzes sinngemäß.
 
 ## § 4
 <!-- {"label":"§ 4","id":"NOR12019848","since":"1943-09-01","amended_by":"dRGBl. I S 489/1943"} -->
@@ -50,44 +43,44 @@ Im Falle einer Körperverletzung ist der Schadenersatz (§§. 1, 1a und 2) durch
 War der Getödtete oder Verletzte unter Mitleistung von Prämien oder anderen Beiträgen durch den Betriebs-Unternehmer oder den im § 1a bezeichneten Inhaber der Anlage bei einer Versicherungsanstalt, Knappschafts-, Unterstützungs-, Kranken- oder ähnlichen Kasse gegen den Unfall versichert, so ist die Leistung der Letzteren an den Ersatzberechtigten auf die Entschädigung einzurechnen, wenn die Mitleistung des Betriebs-Unternehmers oder des im § 1a bezeichneten Inhabers der Anlage nicht unter einem Drittel der Gesamtleistung beträgt.
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR12019849","since":"1943-09-01","amended_by":"dRGBl. I S 489/1943"} -->
+<!-- {"label":"§ 5","id":"NOR12039765","since":"1998-07-01","amended_by":"BGBl. I Nr. 140/1997"} -->
 
-§. 5.
-Die in den §§. 1. und 2. bezeichneten Unternehmer und der im § 1a bezeichnete Inhaber der Anlage sind nicht befugt, die Anwendung der in den §§. 1. bis 3a. enthaltenen Bestimmungen zu ihrem Vortheil durch Verträge (mittelst Reglements oder durch besondere Uebereinkunft) im Voraus auszuschließen oder zu beschränken.
+**§. 5.**
+Die im § 2 bezeichneten Unternehmer und der im § 1a bezeichnete Inhaber der Anlage sind nicht befugt, die Anwendung der in den §§ 1a bis 3 enthaltenen Bestimmungen zu ihrem Vortheil durch Verträge (mittelst Reglements oder durch besondere Uebereinkunft) im Voraus auszuschließen oder zu beschränken.
 Vertragsbestimmungen, welche dieser Vorschrift entgegenstehen, haben keine rechtliche Wirkung.
 
 ## § 7
-<!-- {"label":"§ 7","id":"NOR12019851","since":"1992-03-01","amended_by":"BGBl. Nr. 628/1991"} -->
+<!-- {"label":"§ 7","id":"NOR12039766","since":"1998-07-01","amended_by":"BGBl. I Nr. 140/1997"} -->
 
-§. 7.
-Der Schadenersatz wegen Aufhebung oder Minderung der Erwerbsfähigkeit und wegen Vermehrung der Bedürfnisse des Verletzten sowie der nach §. 3 Abs. 2 einem Dritten zu gewährende Schadenersatz ist für die Zukunft durch Entrichtung einer Geldrente zu leisten.
-Die Geldrente ist für drei Monate vorauszuzahlen. Statt der Rente kann der Ersatzberechtigte eine Abfindung in Kapital verlangen, wenn ein wichtiger Grund vorliegt. Der Anspruch auf die Geldrente wird nicht dadurch ausgeschlossen, daß ein Dritter dem Verletzten Unterhalt zu gewähren hat. Für die Geldrente gilt § 1418 Satz 3 ABGB sinngemäß.
+**§. 7.**
+§ 7. (1) Der Schadenersatz wegen Aufhebung oder Minderung der Erwerbsfähigkeit, wegen Vermehrung der Bedürfnisse und wegen der Unterhaltsansprüche Dritter ist für die Zukunft durch Entrichtung einer Geldrente zu leisten.
+(2) Die Geldrente ist für einen Monat im voraus zu zahlen. Statt der Rente kann der Ersatzberechtigte aus wichtigen Gründen eine Abfindung in Kapital verlangen, wenn die einmalige Zahlung dem Ersatzpflichtigen wirtschaftlich zumutbar ist. Der Anspruch auf die Geldrente wird nicht dadurch ausgeschlossen, daß ein Dritter dem Verletzten Unterhalt zu gewähren hat. Für die Geldrente gilt § 1418 Satz 3 ABGB sinngemäß.
 
 ## § 7a
-<!-- {"label":"§ 7a","id":"NOR12019852","since":"1989-08-01","amended_by":"BGBl. Nr. 343/1989"} -->
+<!-- {"label":"§ 7a","id":"NOR12039767","since":"1998-07-01","amended_by":"BGBl. I Nr. 140/1997"} -->
 
 §. 7a.
-Der im §. 1a bezeichnete Inhaber der Anlage und der im § 2 bezeichnete Unternehmer haften im Falle des § 7 Abs. 1 nur bis zu einer Jahresrente von 150 000 S.
+Der im §. 1a bezeichnete Inhaber der Anlage und der im § 2 bezeichnete Unternehmer haften im Falle des § 7 Abs. 1 nur bis zu einer Jahresrente von 240 000 S.
 
 ## § 7b
-<!-- {"label":"§ 7b","id":"NOR12019853","since":"1989-08-01","amended_by":"BGBl. Nr. 343/1989"} -->
+<!-- {"label":"§ 7b","id":"NOR12039768","since":"1998-07-01","amended_by":"BGBl. I Nr. 140/1997"} -->
 
 §. 7b.
-(1) Im Falle des § 1a haftet der Inhaber der Anlage für Sachschaden nur bis zum Betrag von 750 000 S, auch wenn durch dasselbe Ereignis mehrere Sachen beschädigt werden.
-(2) Sind auf Grund desselben Ereignisses an mehrere Personen Entschädigungen zu leisten, die insgesamt den Höchstbetrag von 750 000 S übersteigen, so verringern sich die einzelnen Entschädigungen in dem Verhältnis, in dem ihr Gesamtbetrag zu dem Höchstbetrag steht.
+(1) Im Falle des § 1a haftet der Inhaber der Anlage für Sachschaden nur bis zum Betrag von 2 000 000 S, auch wenn durch dasselbe Ereignis mehrere Sachen beschädigt werden.
+(2) Sind auf Grund desselben Ereignisses an mehrere Personen Entschädigungen zu leisten, die insgesamt den Höchstbetrag von 2 000 000 S übersteigen, so verringern sich die einzelnen Entschädigungen in dem Verhältnis, in dem ihr Gesamtbetrag zu dem Höchstbetrag steht.
 (3) Abs. 1 und 2 gelten nicht für die Beschädigung von Grundstücken.
 
 ## § 8
-<!-- {"label":"§ 8","id":"NOR12019854","since":"1940-06-01","amended_by":"dRGBl. I S 713/1940"} -->
+<!-- {"label":"§ 8","id":"NOR12039769","since":"1998-07-01","amended_by":"BGBl. I Nr. 140/1997"} -->
 
-§. 8.
-Die Forderungen auf Schadenersatz (§§. 1 bis 3a) verjähren in zwei Jahren von dem Unfall an. Gegen denjenigen, welchem der Getödtete Unterhalt zu gewähren hatte (§. 3 Abs. 2), beginnt die Verjährung mit dem Tode. Im Uebrigen finden die Vorschriften des Allgemeinen Bürgerlichen Gesetzbuchs über die Verjährung Anwendung.
+**§. 8.**
+§ 8. Die Ersatzansprüche nach diesem Gesetz verjähren in drei Jahren von dem Zeitpunkt an, in dem der Ersatzberechtigte von dem Schaden und von der Person des Ersatzpflichtigen Kenntnis erlangt, ohne Rücksicht auf diese Kenntnis in dreißig Jahren vom Unfall an. Gegen denjenigen, welchem der Getötete Unterhalt zu gewähren hatte, beginnt die Verjährung mit dem Tode. Im übrigen finden die Vorschriften des allgemeinen bürgerlichen Gesetzbuches über die Verjährung Anwendung.
 
 ## § 9
-<!-- {"label":"§ 9","id":"NOR12019855","since":"1940-06-01","amended_by":"dRGBl. I S 713/1940"} -->
+<!-- {"label":"§ 9","id":"NOR12039770","since":"1998-07-01","amended_by":"BGBl. I Nr. 140/1997"} -->
 
-§. 9.
-Die gesetzlichen Vorschriften, nach welchen außer den in diesem Gesetze vorgesehenen Fällen der Unternehmer einer in den §§. 1, 2 bezeichneten Anlage oder eine andere Person, insbesondere wegen eines eigenen Verschuldens, für den bei dem Betriebe der Anlage durch Tödtung oder Körperverletzung eines Menschen entstandenen Schaden haftet, bleiben unberührt.
+**§. 9.**
+Die gesetzlichen Vorschriften, nach welchen außer den in diesem Gesetze vorgesehenen Fällen der Unternehmer einer im § 2 bezeichneten Anlage oder eine andere Person, insbesondere wegen eines eigenen Verschuldens, für den bei dem Betriebe der Anlage durch Tödtung oder Körperverletzung eines Menschen entstandenen Schaden haftet, bleiben unberührt.
 
 ## § 9a
 <!-- {"label":"§ 9a","id":"NOR12019856","since":"1943-09-01","amended_by":"dRGBl. I S 489/1943"} -->
