@@ -13,7 +13,7 @@ language_status: "official"
 # Meldegesetz 1991
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR40016931","since":"2001-04-01","amended_by":"BGBl. I Nr. 28/2001"} -->
+<!-- {"label":"§ 1","id":"NOR40016957","since":"2002-03-01","amended_by":"BGBl. I Nr. 28/2001"} -->
 
 Begriffsbestimmungen
 § 1. (1) Unterkünfte sind Räume, die zum Wohnen oder Schlafen benutzt werden.
@@ -45,34 +45,32 @@ Meldepflicht und Ausnahmen von der Meldepflicht
 - 4. die als Angehörige des Bundesheeres, der Bundespolizei, der Bundesgendarmerie, der Zoll- oder Justizwache oder die im Rahmen eines Katastrophenhilfsdienstes in einer Gemeinschaftsunterkunft untergebracht sind.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR12065235","since":"1995-06-01","amended_by":"BGBl. Nr. 352/1995"} -->
+<!-- {"label":"§ 3","id":"NOR40016966","since":"2002-03-01","amended_by":"BGBl. I Nr. 28/2001"} -->
 
 Unterkunft in Wohnungen; Anmeldung
 § 3. (1) Wer in einer Wohnung Unterkunft nimmt, ist innerhalb von drei Tagen danach bei der Meldebehörde anzumelden.
-(2) Für jeden anzumeldenden Menschen ist die jeweils vorgeschriebene Anzahl von Meldezetteln (§ 9 Abs. 2) vollständig auszufüllen.
-(3) Für die Anmeldung sind die ausgefüllten Meldezettel (Abs. 2) und öffentliche Urkunden erforderlich, aus denen die Identitätsdaten (§ 1 Abs. 5) des Unterkunftnehmers hervorgehen; dieser ist verpflichtet, an der Feststellung seiner Identität mitzuwirken. War der zu Meldende bereits bisher bei einer Meldebehörde im Bundesgebiet angemeldet, so ist
-- 1. gleichzeitig die Abmeldung vorzunehmen oder
-- 2. die erfolgte Abmeldung oder
-- 3. die weiterhin aufrechte Anmeldung samt der allenfalls erforderlichen Ummeldung nachzuweisen.
-(4) Die Meldebehörde hat die erfolgte Anmeldung durch Anbringung des Anmeldevermerkes auf sämtlichen Meldezetteln zu bestätigen. Zwei dieser Meldezettel sind für den Meldepflichtigen als Nachweis der Anmeldung bestimmt.
-(5) Die Meldebehörde kann, sofern dies aus verwaltungstechnischen Gründen im Rahmen automationsunterstützter Verarbeitung der Meldedaten tunlich ist, durch Verordnung bestimmen, daß für die Anmeldung nur ein Meldezettel erforderlich ist. Diesfalls sind die für den Meldepflichtigen bestimmten beiden Meldezettel von der Meldebehörde auszufertigen; sie haben die Meldedaten zu enthalten und den Anmeldevermerk aufzuweisen.
+(2) Für jeden anzumeldenden Menschen ist der Meldezettel entsprechend vollständig auszufüllen.
+(3) Für die Anmeldung sind der entsprechend ausgefüllte Meldezettel und öffentliche Urkunden erforderlich, aus denen die Identitätsdaten (§ 1 Abs. 5a) des Unterkunftnehmers - ausgenommen die Melderegisterzahl - hervorgehen; dieser ist verpflichtet, an der Feststellung seiner Identität mitzuwirken. Erfolgt die Anmeldung mit Hauptwohnsitz und ist der zu Meldende bereits im Bundesgebiet mit Hauptwohnsitz angemeldet, so ist die Abmeldung oder Ummeldung (§ 11 Abs. 2) für diese Unterkunft gleichzeitig bei der nunmehr für den Hauptwohnsitz zuständigen Meldebehörde vorzunehmen.
+(4) Die Meldebehörde hat die Anmeldung und gegebenenfalls die Um- oder Abmeldung schriftlich zu bestätigen. Dies hat durch Anbringung des Meldevermerkes auf einer Ausfertigung zu erfolgen, auf der die aufrechten Anmeldungen aus dem Gesamtdatensatz ausgewiesen sind, oder - auf Verlangen des Meldepflichtigen - auf einer Ausfertigung der zuletzt geänderten Meldedaten. Erfolgt im Zuge einer Anmeldung eine Ummeldung bei einer gemäß Abs. 3 zuständigen Meldebehörde, so erfolgt die Berichtigung des Zentralen Melderegisters durch diese; der betroffenen Meldebehörde (Abs. 1) ist im Wege des Zentralen Melderegisters die Möglichkeit zu bieten, sich darüber in Kenntnis zu setzen.
+(5) (Anm.: aufgehoben durch § 23 Abs. 5 idF BGBl. I Nr. 28/2001)
 
 ## § 4
-<!-- {"label":"§ 4","id":"NOR12065236","since":"1995-06-01","amended_by":"BGBl. Nr. 352/1995"} -->
+<!-- {"label":"§ 4","id":"NOR40016967","since":"2002-03-01","amended_by":"BGBl. I Nr. 28/2001"} -->
 
-Unterkunft in Wohnungen; Abmeldung
+**Unterkunft in Wohnungen; Abmeldung**
 § 4. (1) Wer seine Unterkunft in einer Wohnung aufgibt, ist innerhalb von drei Tagen davor oder danach bei der Meldebehörde abzumelden.
-(2) Die Abmeldung kann auch bei der für die nächste meldepflichtige Unterkunft zuständigen Meldebehörde erfolgen, sofern gleichzeitig die Anmeldung vorgenommen wird.
-(3) Für die Abmeldung sind die beiden dem Meldepflichtigen als Nachweis der Anmeldung dienenden Meldezettel erforderlich, auf denen die Ortsgemeinde der nächsten meldepflichtigen Unterkunft angegeben ist.
-(4) Die Meldebehörde hat die erfolgte Abmeldung durch Anbringung des Abmeldevermerkes auf den beiden Meldezetteln zu bestätigen. Einer dieser Meldezettel ist für den Meldepflichtigen als Nachweis der Abmeldung bestimmt. Erfolgte die Abmeldung bei der für die nächste meldepflichtige Unterkunft zuständigen Meldebehörde, so hat diese den ihr verbliebenen Meldezettel unverzüglich an die Meldebehörde (Abs. 1) weiterzuleiten oder ihr die Abmeldedaten im Wege der Datenfernübertragung zu übermitteln.
+(2) Die Abmeldung kann anlässlich einer Anmeldung auch bei der für die Anmeldung zuständigen Meldebehörde bei Nachweis der Identität des Meldepflichtigen erfolgen.
+(3) Für jeden abzumeldenden Menschen ist ein Meldezettel entsprechend vollständig auszufüllen.
+(4) Die Meldebehörde hat die Abmeldung auf der schriftlichen Ausfertigung des Gesamtdatensatzes (§ 16) des Betroffenen oder auf dessen Verlangen auf einer Ausfertigung der zuletzt geänderten Meldedaten durch Anbringung des Meldevermerkes zu bestätigen, der dem Meldepflichtigen als Nachweis der Abmeldung zu übergeben ist. Erfolgt eine Abmeldung bei einer gemäß Abs. 2 oder § 3 Abs. 3 zuständigen Meldebehörde, so erfolgt die Berichtigung des Zentralen Melderegisters durch diese; der betroffenen Meldebehörde (Abs. 1) ist im Wege des Zentralen Melderegisters die Möglichkeit zu bieten, sich darüber in Kenntnis zu setzen.
 
 ## § 4a
-<!-- {"label":"§ 4a","id":"NOR12065237","since":"1995-06-01","amended_by":"BGBl. Nr. 352/1995"} -->
+<!-- {"label":"§ 4a","id":"NOR40016968","since":"2002-03-01","amended_by":"BGBl. I Nr. 28/2001"} -->
 
-Vornahme der An- und der Abmeldung
-§ 4a. (1) Die An- und die Abmeldung sind erfolgt, sobald der Meldebehörde die erforderlichen, vollständig ausgefüllten Meldezettel vorliegen.
+**Vornahme der An- und der Abmeldung**
+§ 4a. (1) Die An- und Abmeldung ist erfolgt, sobald der Meldebehörde der entsprechend vollständig ausgefüllte Meldezettel vorliegt.
 (2) Der An- und der Abmeldevermerk bestehen aus der Amtsstampiglie, dem Datum der Anbringung des Vermerks und der Unterschrift des Amtsorgans.
-(3) Die für den Meldepflichtigen bestimmten Meldezettel (§ 3 Abs. 4 und 5 sowie § 4 Abs. 4) sind diesem unverzüglich auszufolgen oder zuzuleiten; sie verbleiben im Falle der Anmeldung bei der Behörde, solange die Identität des zu Meldenden nicht mit der jeweils gebotenen Verläßlichkeit festgestellt ist.
+(3) Die für den Meldepflichtigen bestimmte Ausfertigung der Meldedaten (§§ 3 Abs. 4 sowie 4 Abs. 4) sowie der vorgelegte Meldezettel sind diesem unverzüglich auszufolgen oder zuzuleiten; sie verbleiben bei der Behörde, solange die Identität des zu Meldenden nicht mit der jeweils gebotenen Verlässlichkeit festgestellt ist. Zu Dokumentationszwecken ist die Behörde ermächtigt, eine Ablichtung des Meldezettels aufzubewahren.
+(4) Ist auf Grund eines vollständig ausgefüllten Meldezettels die Unterkunft des Betroffenen in einem Haus mit mehreren Wohnungen nicht eindeutig einer bestimmten Wohnung zuordenbar, ist die Behörde ermächtigt, eine solche Zuordnung von sich aus durch Ergänzungen des Meldezettels hinsichtlich Stiege und Türnummer vorzunehmen; der Meldepflichtige hat die dazu erforderlichen Angaben zu machen.
 
 ## § 5
 <!-- {"label":"§ 5","id":"NOR12063631","since":"1992-03-01"} -->
@@ -108,25 +106,25 @@ Vornahme der An- und der Abmeldung
 (2) Hat der Unterkunftgeber Grund zur Annahme, daß für jemanden, dem er Unterkunft gewährt oder gewährt hat, die Meldepflicht bei der Meldebehörde nicht erfüllt wurde, so ist er verpflichtet, dies der Meldebehörde binnen 14 Tagen mitzuteilen, es sei denn, die Meldepflicht hätte ihn selbst getroffen. Von dieser Mitteilung hat der Unterkunftgeber nach Möglichkeit auch den Meldepflichtigen in Kenntnis zu setzen.
 
 ## § 9
-<!-- {"label":"§ 9","id":"NOR12064742","since":"1995-01-01","amended_by":"BGBl. Nr. 505/1994"} -->
+<!-- {"label":"§ 9","id":"NOR40016969","since":"2002-03-01","amended_by":"BGBl. I Nr. 28/2001"} -->
 
-Meldezettel
-§ 9. (1) Der Meldezettel hat hinsichtlich Inhalt und Form dem Muster der Anlage A (Anm.: Anlage nicht darstellbar) zu entsprechen; die Rubrik für die Eintragung des Religionsbekenntnisses darf jedoch nur jener Meldezettel aufweisen, der dazu bestimmt ist, bei der Meldebehörde zu verbleiben. In einer Verordnung gemäß § 3 Abs. 5 kann die Behörde für die von ihr ausgefertigten Meldezettel Abweichungen hinsichtlich der Form festlegen.
-(2) Sofern nicht durch Verordnung bestimmt ist, daß die Anmeldung durch Übergabe nur eines Meldezettels zu erfolgen hat (§ 3 Abs. 5), sind für jeden anzumeldenden Menschen drei, für Menschen, die der besonderen Meldepflicht unterliegen (§ 6), jedoch vier Meldezettel vorzulegen. Die Meldebehörde kann nach Maßgabe verwaltungstechnischer Erfordernisse durch Verordnung die Vorlage weiterer Meldezettel bis zum Höchstausmaß von insgesamt sechs Stück vorschreiben.
+**Meldezettel**
+§ 9. Der Meldezettel hat hinsichtlich Inhalt und Form der Anlage A zu entsprechen.
 
 ## § 10
-<!-- {"label":"§ 10","id":"NOR12064743","since":"1995-01-01","amended_by":"BGBl. Nr. 505/1994"} -->
+<!-- {"label":"§ 10","id":"NOR40016970","since":"2002-03-01","amended_by":"BGBl. I Nr. 28/2001"} -->
 
-Gästeblattsammlung
-§ 10. (1) Die Inhaber von Beherbergungsbetrieben oder deren Beauftragte haben zur Erfüllung der Meldepflicht eine von der Meldebehörde signierte Gästeblattsammlung aufzulegen. Die für die Eintragung der Meldedaten bestimmten Blätter der Gästeblattsammlung haben eine laufende Numerierung aufzuweisen und hinsichtlich Inhalt und Form dem Muster der Anlage B (Anm.: Anlage nicht darstellbar) zu entsprechen; nach Maßgabe lokalen Bedarfes kann der Text jedoch zusätzlich fremdsprachig vorgedruckt werden.
+**Gästeblattsammlung**
+§10. (1) Die Inhaber von Beherbergungsbetrieben oder deren Beauftragte haben zur Erfüllung der Meldepflicht eine von der Meldebehörde signierte Gästeblattsammlung aufzulegen. Die für die Eintragung der Meldedaten bestimmten Blätter der Gästeblattsammlung haben eine laufende Numerierung aufzuweisen und hinsichtlich Inhalt und Form dem Muster der Anlage B (Anm.: Anlage nicht darstellbar) zu entsprechen; nach Maßgabe lokalen Bedarfes kann der Text jedoch zusätzlich fremdsprachig vorgedruckt werden.
 (2) Die Inhaber von Beherbergungsbetrieben oder deren Beauftragte haben Vorsorge zu treffen, daß den Meldepflichtigen kein anderes, für Dritte ausgefülltes Gästeblatt zugänglich gemacht wird. Dies gilt nicht für die Gästeblattsammlung unbewirtschafteter Schutzhütten.
 (3) Die Eintragungen in der Gästeblattsammlung sind fortlaufend und für jeden Gast gesondert vorzunehmen; bei Familien (Ehegatten, Eltern, Kinder), die gleichzeitig Unterkunft nehmen, genügt die gemeinsame Eintragung in ein Gästeblatt, sofern alle Familienmitglieder denselben Familiennamen führen und dieselbe Staatsangehörigkeit besitzen.
-(4) In den Fällen des § 5 Abs. 3 ist im Gästeblatt auch die Gesamtzahl der Mitglieder der Reisegruppe einzutragen. Das Herkunftsland der Reiseteilnehmer ist, zahlenmäßig gegliedert, gesondert anzugeben.
-(5) Der Meldepflichtige, bei einer gemeinsamen Eintragung nach Abs. 3 der Ersteingetragene, hat mit seiner Unterschrift die Richtigkeit der Meldedaten zu bestätigen. Der Reiseleiter hat bei einer Anmeldung nach Abs. 4 mit seiner Unterschrift außerdem die Richtigkeit der Angaben über die Anzahl der Mitglieder der Reisegruppe und über deren Herkunftsland zu bestätigen.
+(4) In den Fällen des §5 Abs.3 ist im Gästeblatt auch die Gesamtzahl der Mitglieder der Reisegruppe einzutragen. Das Herkunftsland der Reiseteilnehmer ist, zahlenmäßig gegliedert, gesondert anzugeben.
+(5) Der Meldepflichtige, bei einer gemeinsamen Eintragung nach Abs.3 der Ersteingetragene, hat mit seiner Unterschrift die Richtigkeit der Meldedaten zu bestätigen. Der Reiseleiter hat bei einer Anmeldung nach Abs.4 mit seiner Unterschrift außerdem die Richtigkeit der Angaben über die Anzahl der Mitglieder der Reisegruppe und über deren Herkunftsland zu bestätigen.
 (6) Die Gästeblattsammlung ist drei Jahre ab dem Zeitpunkt der letzten Eintragung aufzubewahren. Der Meldebehörde und den Organen des öffentlichen Sicherheitsdienstes ist auf Verlangen jederzeit in diese Einsicht zu gewähren.
+(7) Anstelle der Auflegung einer Gästeblattsammlung gemäß Abs.1 können Inhaber eines Beherbergungsbetriebes die Meldedaten der Gäste automationsunterstützt verarbeiten. Diesfalls erfolgt die Anmeldung gemäß §5 durch Bekanntgabe der entsprechenden Daten durch den Gast an den Inhaber des Beherbergungsbetriebes; Unterschriftsleistungen gemäß Abs.5 erfolgen auf schriftlichen Wiedergaben der zum vorgenommenen Meldevorgang verarbeiteten Daten. So gespeicherte Daten sind drei Jahre zu speichern und danach zu löschen und die unterschriebenen schriftlichen Wiedergaben zu vernichten. Der Meldebehörde und den Organen des öffentlichen Sicherheitsdienstes ist auf Verlangen jederzeit Zugriff auf die Daten zu gewähren und erforderlichenfalls sind ihnen schriftliche Wiedergaben der Meldevorgänge auszuhändigen. Der Bundesminister für Inneres kann durch Verordnung Regelungen über Datensicherheitsmaßnahmen bei der automationsunterstützten Verarbeitung von Meldedaten in Beherbergungsbetrieben festlegen.
 
 ## § 11
-<!-- {"label":"§ 11","id":"NOR40016936","since":"2001-04-01","amended_by":"BGBl. I Nr. 28/2001"} -->
+<!-- {"label":"§ 11","id":"NOR40016972","since":"2002-03-01","amended_by":"BGBl. I Nr. 28/2001"} -->
 
 Änderung von Meldedaten
 § 11. (1) Eine Ab- und gleichzeitige Neuanmeldung (Ummeldung) hat bei der Änderung eines Namens oder der Staatsangehörigkeit eines bei der Meldebehörde angemeldeten Menschen innerhalb von drei Monaten nach dem Eintritt der Änderung zu erfolgen.
@@ -144,20 +142,20 @@ Gästeblattsammlung
 In den Fällen der Z 1 ist die Auskunftspflicht erfüllt, wenn der Unterkunftgeber Namen und Geburtsdatum des Unterkunftnehmers mitteilt.
 
 ## § 13
-<!-- {"label":"§ 13","id":"NOR12063639","since":"1992-03-01"} -->
+<!-- {"label":"§ 13","id":"NOR40016973","since":"2002-03-01","amended_by":"BGBl. I Nr. 28/2001"} -->
 
-2. ABSCHNITT:
-Meldebehörden, Melderegister und
-Verwenden der Meldedaten
-Meldebehörden
-§ 13. (1) Meldebehörden sind die Bürgermeister, in Orten, für die Bundespolizeidirektionen bestehen, diese.
+**2. ABSCHNITT:**
+**Meldebehörden, Melderegister und Verwenden der Meldedaten**
+**Meldebehörden**
+§ 13. (1) Meldebehörden sind die Bürgermeister.
 (2) Über Berufungen gegen Bescheide der Meldebehörden hat in letzter Instanz die Sicherheitsdirektion zu entscheiden.
 
 ## § 14
-<!-- {"label":"§ 14","id":"NOR12064745","since":"1995-01-01","amended_by":"BGBl. Nr. 505/1994"} -->
+<!-- {"label":"§ 14","id":"NOR40017044","since":"2002-03-01","amended_by":"BGBl. I Nr. 28/2001"} -->
 
 Melderegister
-§ 14. (1) Die Meldebehörden haben die Meldedaten aller bei ihnen angemeldeten Menschen einschließlich der zugehörigen Abmeldungen evident zu halten; sie sind ermächtigt, mit den Daten eines angemeldeten Menschen Hinweise auf Verwaltungsverfahren (Behörde, Aktenzeichen, Datum der Speicherung) zu verarbeiten, wenn diese für den Grund zur Annahme maßgeblich sind, daß der Betroffene die Unterkunft aufgegeben habe. Sofern die Meldebehörden das Melderegister automationsunterstützt führen, darf nicht vorgesehen werden, daß die Gesamtmenge der Meldedaten nach dem Religionsbekenntnis geordnet werden kann; bei Bundespolizeidirektionen darf überdies die Auswählbarkeit der Meldedaten aus der Gesamtmenge nach einem bestimmten Religionsbekenntnis nicht vorgesehen werden.
+§ 14. (1) Die Meldebehörden haben die Meldedaten aller bei ihnen angemeldeten Menschen einschließlich der zugehörigen Abmeldungen evident zu halten (lokales Melderegister); sie sind ermächtigt, mit den Daten eines angemeldeten Menschen Hinweise auf Verwaltungsverfahren (Behörde, Aktenzeichen, Datum der Speicherung) zu verarbeiten. Es darf nicht vorgesehen werden, dass die Gesamtmenge der Meldedaten nach dem Religionsbekenntnis geordnet werden kann; andere Auswahlkriterien sind zulässig.
+(1a) Die Meldebehörden können ihr lokales Melderegister auch im Rahmen des ZMR führen. Sie haben Meldedaten, die zur Änderung des lokalen Melderegisters führen, unverzüglich dem Betreiber des Zentralen Melderegisters zu überlassen und sicherzustellen, dass Anmeldungen gemäß § 3 Abs. 3 und Abmeldungen gemäß § 4 Abs. 2 im lokalen Melderegister nachvollzogen werden.
 (2) Die Meldebehörden sind ermächtigt, die Identitätsdaten eines Menschen, der nicht gemeldet ist, zu ermitteln, sofern dessen Anmeldung oder ein ihn betreffender Antrag gemäß § 19 Abs. 2 für eine Fahndung oder ein bestimmtes Verwaltungsverfahren von Bedeutung ist (Personenhinweis). In solchen Fällen sind über Ersuchen der zuständigen Behörde die Identitätsdaten im Melderegister samt einem Hinweis auf die Fahndung (Art und Grund) oder das Verwaltungsverfahren (Behörde und Aktenzeichen) sowie auf die Gültigkeitsdauer des Personenhinweises (Datum des Ersuchens und spätestes Datum der Löschung) zu verarbeiten. Bezieht sich dieses Ersuchen auf ein Verwaltungsverfahren, so ist die Verarbeitung nur zulässig, wenn die ersuchende Behörde bestätigt, daß das öffentliche Interesse am Personenhinweis das Geheimhaltungsinteresse des Betroffenen überwiegt.
 (3) Die Meldebehörden sind ermächtigt, die Meldedaten zum Zwecke der Aktualisierung des Melderegisters oder zum Zwecke der Erstellung eines automationsunterstützt geführten Melderegisters aus Datenverarbeitungen zu ermitteln, die von Organen der Gemeinde geführt werden. Diese sind auf Verlangen verpflichtet, die gewünschten Meldedaten zu übermitteln; hiefür ist im Falle der Übermittlung von Daten an eine Bundespolizeidirektion angemessener Kostenersatz zu leisten.
 (4) Die im Melderegister evident gehaltenen Meldedaten sind von der Meldebehörde nach Ablauf von 30 Jahren ab der Abmeldung zu löschen. Personenbezogene Daten, die darüber hinaus gemäß Abs. 1 und 2 verarbeitet wurden, sind zu löschen, sobald sie für die Erfüllung der Aufgabe, für die sie verwendet worden sind, nicht mehr benötigt werden.
@@ -182,7 +180,7 @@ Melderegister
 (2) Die mit der Wohnsitzerklärung ermittelten Daten sind vier Monate nach Einlangen beim Bürgermeister zu löschen, es sei denn, dieser hatte die Einleitung eines Reklamationsverfahrens beantragt. Nach Beendigung eines Reklamationsverfahrens sind die Daten jedenfalls zu löschen. Eine weitere Wohnsitzerklärung darf von einem solchen Menschen in dieser Gemeinde erst nach Ablauf von drei Jahren verlangt werden, es sei denn, dass sich die tatsächlichen Verhältnisse, die für den Mittelpunkt der Lebensbeziehungen des Betroffenen maßgeblich sind, offensichtlich geändert haben.
 
 ## § 16
-<!-- {"label":"§ 16","id":"NOR40016940","since":"2001-04-01","amended_by":"BGBl. I Nr. 28/2001"} -->
+<!-- {"label":"§ 16","id":"NOR40017045","since":"2002-03-01","amended_by":"BGBl. I Nr. 28/2001"} -->
 
 Zentrales Melderegister; Informationsverbundsystem
 § 16. (1) Das zentrale Melderegister ist insofern ein öffentliches Register, als der Hauptwohnsitz eines Menschen oder jener Wohnsitz, an dem dieser Mensch zuletzt mit Hauptwohnsitz gemeldet war, abgefragt werden kann, wenn der Anfragende den Menschen durch Vor- und Familiennamen, das Geburtsdatum und ein zusätzliches Merkmal, wie etwa Geburtsort, ZMR-Zahl oder einen bisherigen Wohnsitz, bestimmt. Über andere gemeldete Wohnsitze dieses Menschen darf einem Abfragenden nur bei Nachweis eines berechtigten Interesses Auskunft erteilt werden.
@@ -219,7 +217,7 @@ Zulässigkeit des Verwendens der Daten des Zentralen Melderegisters
 (11) Der Bundesminister für Inneres wird ermächtigt, die im Zentralen Melderegister verarbeiteten Daten Angemeldeter mit von Sicherheitsbehörden geführten Fahndungsevidenzen abzugleichen.
 
 ## § 16b
-<!-- {"label":"§ 16b","id":"NOR40016942","since":"2001-04-01","amended_by":"BGBl. I Nr. 28/2001"} -->
+<!-- {"label":"§ 16b","id":"NOR40017046","since":"2002-03-01","amended_by":"BGBl. I Nr. 28/2001"} -->
 
 Errichtung des Zentralen Melderegisters
 § 16b. (1) Für die Erstellung des Zentralen Melderegisters haben die Bürgermeister, soweit sie Meldebehörden sind, die Meldedaten und Gemeinden, in denen Bundespolizeidirektionen bestehen, die den Meldedaten entsprechenden Daten aus den von ihnen geführten Datenanwendungen dem Bundesminister für Inneres zu überlassen. Soweit sie die von der Statistik Österreich gemäß § 11 des Volkszählungsgesetzes 1980 zur Verfügung gestellte EDV-Applikation verwenden, hat die Überlassung im Wege dieser Applikation zu erfolgen. Für Daten von Gemeinden, in denen Bundespolizeibehörden Meldebehörden sind, gilt die Kostenregelung des § 14 Abs. 3 entsprechend.
@@ -229,18 +227,6 @@ Errichtung des Zentralen Melderegisters
 (5) Alle Daten, die nur für die Errichtung des ZMR verarbeitet wurden, sind, sobald sie nicht mehr benötigt werden, spätestens mit dem durch die Verordnung gemäß Abs. 4 festgelegten Zeitpunkt zu löschen. Als Dokumentationsdaten können sie zur Sicherung der Nachvollziehbarkeit der Datenverwendung drei Jahre nach diesem Zeitpunkt aufbewahrt (§ 14 Abs. 5 Datenschutzgesetz 2000) werden.
 (6) Während der Errichtung des Zentralen Melderegisters verarbeiten die Bürgermeister in Städten, in denen Bundespolizeibehörden bestehen, die ihnen gemäß § 20 Abs. 2 übermittelten Meldedaten mit Ausnahme des Religionsbekenntnisses im ZMR bis zu dem gemäß Abs. 4 festgelegten Zeitpunkt für die zuständige Meldebehörde.
 (7) Wird im Zuge der Errichtung des Zentralen Melderegisters offenkundig, dass ein Mensch mehr als einmal mit Hauptwohnsitz gemeldet ist, sind gemäß § 15 Abs. 7 erforderliche Ummeldungen von der dafür jeweils zuständigen Meldebehörde vorzunehmen.
-
-## § 16c
-<!-- {"label":"§ 16c","id":"NOR40016938","since":"2001-04-01","amended_by":"BGBl. I Nr. 28/2001"} -->
-
-Wanderungsstatistik
-§ 16c. (1) Die Meldebehörden haben dem Österreichischen Statistischen Zentralamt laufend die für die Wanderungsstatistik benötigten Meldedaten der bei ihnen vorgenommenen Anmeldungen einschließlich der zugehörigen Abmeldungen zu übermitteln.
-(2) Die Art der gemäß Abs. 1 zu übermittelnden Meldedaten ist vom Bundesminister für Inneres im Einvernehmen mit dem Bundeskanzler durch Verordnung festzulegen.
-(3) Meldebehörden, die das Melderegister automationsunterstützt führen oder bei Dienstleistungen im Datenverkehr andere Rechtsträger in Anspruch nehmen, haben die Meldedaten gemäß Abs. 1 dem Österreichischen Statistischen Zentralamt durch Austausch maschinell lesbarer Datenträger oder im Wege der Datenfernübertragung zu übermitteln. Dieser Verpflichtung kann die Meldebehörde auch dadurch entsprechen, daß sie sämtliche Meldedaten mit Ausnahme der Angaben zum Religionsbekenntnis übermittelt.
-(4) Meldebehörden, die das Melderegister nicht automationsunterstützt führen, können die Meldedaten gemäß Abs. 1 mittels eines vom Meldepflichtigen zusätzlich ausgefüllten Meldezettels übermitteln. Die Vorlage dieses Meldezettels ist mit Verordnung gemäß § 9 Abs. 2 vorzuschreiben.
-(5) Das Österreichische Statistische Zentralamt ist verpflichtet,
-- 1. die ihm übermittelten personenbezogenen Daten zu anonymisieren und
-- 2. den Ländern und Gemeinden die sie betreffenden Daten aus der Wanderungsstatistik unentgeltlich zur Verfügung zu stellen.
 
 ## § 17
 <!-- {"label":"§ 17","id":"NOR40016943","since":"2001-04-01","amended_by":"BGBl. I Nr. 28/2001"} -->
@@ -257,7 +243,7 @@ Wanderungsstatistik
 (6) Gegen den Bescheid können die Bürgermeister, die im Verfahren Parteienstellung hatten, Beschwerde wegen Rechtswidrigkeit an den Verwaltungsgerichtshof erheben.
 
 ## § 18
-<!-- {"label":"§ 18","id":"NOR40016944","since":"2001-04-01","amended_by":"BGBl. I Nr. 28/2001"} -->
+<!-- {"label":"§ 18","id":"NOR40017047","since":"2002-03-01","amended_by":"BGBl. I Nr. 28/2001"} -->
 
 Meldeauskunft
 § 18. (1) Die Meldebehörde hat auf Verlangen aus dem Melderegister Auskunft zu erteilen. Die Auskunft hat sich auf die Mitteilung zu beschränken, ob und zutreffendenfalls wo innerhalb ihres Wirkungsbereiches ein bestimmbarer Mensch angemeldet ist oder zuletzt angemeldet war. In der Auskunft über abgemeldete Menschen ist nach Möglichkeit auch die Ortsgemeinde der nächsten meldepflichtigen Unterkunft anzugeben. Scheint der gesuchte Mensch im Melderegister weder als angemeldet noch als abgemeldet auf, so hat die Auskunft zu lauten: „Es liegen über den/die Gesuchte(n) keine Daten für eine Meldeauskunft vor”.
@@ -271,11 +257,11 @@ Meldeauskunft
 (6) (Anm.: aufgehoben durch § 23 Abs. 4 idF BGBl. I Nr. 28/2001)
 
 ## § 19
-<!-- {"label":"§ 19","id":"NOR12063645","since":"1992-03-01"} -->
+<!-- {"label":"§ 19","id":"NOR40017048","since":"2002-03-01","amended_by":"BGBl. I Nr. 28/2001"} -->
 
-Meldebestätigung
+**Meldebestätigung**
 § 19. (1) Die Meldebehörde hat auf Grund der im Melderegister enthaltenen Meldedaten auf Antrag zu bestätigen, daß, seit wann und wo der Antragsteller oder ein Mensch, für den ihn die Meldepflicht trifft, angemeldet ist (Meldebestätigung).
-(2) Auf begründeten Antrag hat sich eine Meldebestätigung auf frühere Anmeldungen einschließlich der zugehörigen Abmeldungen innerhalb einer Ortsgemeinde zu beziehen.
+(2) Auf begründeten Antrag hat sich eine Meldebestätigung auf frühere Anmeldungen einschließlich der zugehörigen Abmeldungen innerhalb einer Ortsgemeinde zu beziehen. Meldebestätigungen auf Grund der im Zentralen Melderegister enthaltenen Daten beziehen sich stets auf alle aufrechten Anmeldungen im Bundesgebiet oder die letzte Abmeldung; die dafür zu entrichtenden Verwaltungsabgaben sind in der gemäß § 16a Abs. 8 zu erlassenden Verordnung festzusetzen.
 
 ## § 19a
 <!-- {"label":"§ 19a","id":"NOR40016945","since":"2001-04-01","amended_by":"BGBl. I Nr. 28/2001"} -->
@@ -290,7 +276,7 @@ Meldebestätigung
 (5) § 9 gilt für Hauptwohnsitzbestätigungen entsprechend.
 
 ## § 20
-<!-- {"label":"§ 20","id":"NOR40016946","since":"2001-04-01","amended_by":"BGBl. I Nr. 28/2001"} -->
+<!-- {"label":"§ 20","id":"NOR40017051","since":"2002-03-01","amended_by":"BGBl. I Nr. 28/2001"} -->
 
 Sonstige Übermittlungen
 § 20. (1) Sofern die Meldebehörde die Adresse als Auswahlkriterium für das Melderegister einsetzt, hat sie dem Eigentümer eines Hauses auf sein Verlangen bei Nachweis des Eigentums Namen und Adresse aller in dem Haus, einer Stiege oder einer Wohnung angemeldeten Menschen aus dem Melderegister bekanntzugeben. § 18 Abs. 5 gilt mit der Maßgabe, daß im Falle einer Auskunftssperre
@@ -322,7 +308,7 @@ Volkszählung 2001
 (5) Der Bundesminister für Inneres kann der Bundesanstalt Statistik Österreich auf deren Verlangen den Zugriff auf das Zentrale Melderegister in der Weise eröffnen, dass sie, soweit dies zur Erfüllung der ihr bei der Durchführung der Volkszählung 2001 übertragenen Aufgaben erforderlich ist, Meldedaten im Datenfernverkehr unentgeltlich ermitteln und verwenden kann.
 
 ## § 22
-<!-- {"label":"§ 22","id":"NOR40021147","since":"2002-01-01","amended_by":"BGBl. I Nr. 98/2001"} -->
+<!-- {"label":"§ 22","id":"NOR40017056","since":"2002-03-01","amended_by":"BGBl. I Nr. 28/2001"} -->
 
 3. ABSCHNITT:
 Straf-, Übergangs- und
@@ -347,7 +333,7 @@ begeht eine Verwaltungsübertretung und ist mit Geldstrafe bis zu 360 Euro, im W
 (3) Eine Verwaltungsübertretung liegt nicht vor, wenn eine Tat nach dem Abs. 1 oder 2 den Tatbestand einer in die Zuständigkeit der Gerichte fallenden strafbaren Handlung bildet.
 (4) Eine Verwaltungsübertretung gemäß Abs. 1 Z 1 liegt nicht vor, wenn die Behörde von dem Sachverhalt auf Grund einer Mitteilung des Unterkunftgebers gemäß § 8 Abs. 2 Kenntnis erlangt und es sich um einen Verwandten oder Verschwägerten des Unterkunftgebers in auf- oder absteigender Linie, seine Geschwisterkinder oder Personen, die mit ihm noch näher verwandt oder im gleichen Grade verschwägert sind, den anderen Eheteil oder um seine Wahl- und Pflegeeltern handelt. In diesen Fällen hat der Meldepflichtige die amtlichen Urkunden, die er gemäß § 3 Abs. 2 vorzulegen gehabt hätte, der Meldebehörde für die Anmeldung von Amts wegen binnen drei Tagen nachzubringen; § 15 Abs. 4 gilt.
 (5) Wegen einer nicht oder nicht rechtzeitig vorgenommenen An-, Ab- oder Ummeldung ist ein Betroffener nicht strafbar, wenn die Übertretung der Behörde im Zusammenhang mit Erhebungen gemäß § 21a Abs. 3 oder im Zusammenhang mit einer Wohnsitzerklärung (§§ 15a und 21a Abs. 1) bekannt wurde und der Betroffene innerhalb eines Monats ab Erteilung der Auskunft die Richtigstellung vorgenommen hat.
-(6) Die Durchführung der Verwaltungsstrafverfahren obliegt den Bezirksverwaltungsbehörden, im Wirkungsbereich von Bundespolizeidirektionen diesen.
+(6) Die Durchführung der Verwaltungsstrafverfahren obliegt den Bezirksverwaltungsbehörden.
 
 ## § 23
 <!-- {"label":"§ 23","id":"NOR40021148","since":"2001-08-08","amended_by":"BGBl. I Nr. 98/2001"} -->
@@ -380,11 +366,81 @@ Inkrafttreten und Übergangsbestimmungen
 Artikel I Z 6 tritt am 1. Jänner 1997 in Kraft; Meldezettel in der bis dahin geltenden Form können bis 1. Jänner 1998 verwendet werden.
 
 ## Anl. 1
-<!-- {"label":"Anl. 1","id":"NOR12065242","since":"1997-01-01","amended_by":"BGBl. Nr. 352/1995"} -->
+<!-- {"label":"Anl. 1","id":"NOR40017060","since":"2002-03-01","amended_by":"BGBl. I Nr. 28/2001"} -->
 
 Anlage A
---------
-(Anm.: Anlage nicht darstellbar, es wird auf die gedruckte Form des BGBl. verwiesen.)
+Meldezettel
+Zutreffendes bitte ankreuzen x! Erläuterungen auf der
+Rückseite!
+____________________________________________________________________
+FAMILIENNAME (in Blockschrift), AKAD. GRAD (abgekürzt)
+____________________________________________________________________
+VORNAME lt. Geburtsurkunde (bei Fremden laut Reisepass)
+____________________________________________________________________
+Familienname vor der ersten Eheschließung
+____________________________________________________________________
+GEBURTSDATUM GESCHLECHT RELIGIONSBEKENNTNIS
+männlich O weiblich O
+____________________________________________________________________
+GEBURTSORT lt. Reisedokument (bei österr. Staatsbürgern auch lt. Geburtsurkunde); Bundesland (Inland) und Staat (Ausland)
+____________________________________________________________________
+STAATSANGEHÖRIGKEIT
+Östrreich O anderer Staat O - Name des Staates:
+____________________________________________________________________
+Angabe der ZMR-Zahl (soweit bekannt): ______ ______ ______ ______
+______ ______ ______ ______
+____________________________________________________________________
+REISEDOKUMENT bei Fremden
+Art, zB Reisepass,
+Personalausweis: Ausstellungsdatum:
+Nummer:
+ausstellende Behörde, Staat:
+____________________________________________________________________
+Straße (Platz) bzw. Ort ohne
+ANMELDUNG Straßennamen Haus-Nr. Stiege Tür-Nr.
+der
+Unterkunft ________________________________________________________
+in ..... Postleitzahl Ortsgemeinde, Bundesland
+____________________________________________________________________
+Ist diese Unterkunft Hauptwohnsitz: ja O nein O
+____________________________________________________________________
+wenn nein, Straße (Platz) bzw. Ort ohne
+Hauptwohn- Straßennamen Haus-Nr. Stiege Tür-Nr.
+sitz
+bleibt ________________________________________________________
+in ..... Postleitzahl Ortsgemeinde, Bundesland
+____________________________________________________________________
+Zuzug aus dem Ausland?
+nein O ja O - Angabe des Staates:
+____________________________________________________________________
+Straße (Platz) bzw. Ort ohne
+ABMELDUNG Straßennamen Haus-Nr. Stiege Tür-Nr.
+der
+Unterkunft ________________________________________________________
+in ..... Postleitzahl Ortsgemeinde, Bundesland
+____________________________________________________________________
+Sie verziehen ins Ausland?
+nein O ja O - Angabe des Staates:
+____________________________________________________________________
+Im Falle einer Anmeldung: Unterschrift des Meldepflichtigen
+Unterkunftgeber (Name in (Bestätigung der Richtigkeit
+Blockschrift, Unterschrift) der Meldedaten)
+____________________________________________________________________
+Vorderseite
+Information für den Meldepflichtigen
+- 1. Eine Anmeldung ist innerhalb von drei Tagen ab Beziehen der Unterkunft, eine Abmeldung innerhalb von drei Tagen vor oder nach Aufgabe der Unterkunft vorzunehmen.
+- 2. Bei der Anmeldung benötigen Sie folgende Dokumente:
+o Öffentliche Urkunden, aus denen Familien- und Vornamen,
+Familiennamen vor der ersten Eheschließung, Geburtsdatum, Geburtsort und Staatsangehörigkeit des Unterkunftnehmers hervorgehen, zB Reisepass und Geburtsurkunde;
+o Unterkunftnehmer, die nicht die österreichische
+Staatsbürgerschaft besitzen (Fremde): Reisedokument (zB Reisepass);
+o wenn an der bisherigen Unterkunft aus dem Hauptwohnsitz ein
+"weiterer Wohnsitz" wird, ist dort vor Anmeldung des neuen Hauptwohnsitzes eine Ummeldung erforderlich.
+- 3. Für den Inhalt des Meldezettels ist, unabhängig davon, wer den Meldezettel ausfüllt, immer der Meldepflichtige verantwortlich. Kontrollieren Sie daher bitte den Meldezettel auf Vollständigkeit und Richtigkeit der Eintragungen, auch dann, wenn er von der Behörde ausgefertigt wird.
+- 4. Ihr Hauptwohnsitz ist an jener Unterkunft begründet, an der Sie sich in der Absicht niedergelassen haben, diese zum Mittelpunkt Ihrer Lebensbeziehungen zu machen; trifft diese sachliche Voraussetzung auf mehrere Wohnsitze zu, so haben Sie jenen als Hauptwohnsitz zu bezeichnen, zu dem Sie das überwiegende Naheverhältnis haben. Für den "Mittelpunkt der Lebensbeziehung" sind vor allem folgende Bestimmungskriterien maßgeblich:
+Aufenthaltsdauer, Lage des Arbeitsplatzes oder der Ausbildungsstätte, Ausgangspunkt des Weges zum Arbeitsplatz oder zur Ausbildungsstätte, Wohnsitz der übrigen, insbesondere der minderjährigen Familienangehörigen und der Ort, an dem sie ihrer Erwerbstätigkeit nachgehen, ausgebildet werden oder die Schule oder den Kindergarten besuchen, Funktionen in öffentlichen und privaten Körperschaften. Der Hauptwohnsitz ist für die Eintragung in die "Bundes-Wählerevidenz" sowie für verschiedene andere Rechtsbereiche (zB Kfz-Zulassung, waffenrechtliche Urkunden, Sozialhilfe) maßgeblich.
+- 5. Bedenken Sie bitte, dass eine Änderung des Hauptwohnsitzes oder eines weiteren Wohnsitzes auch noch weitere Mitteilungspflichten (zB Kfz-Zulassung, waffenrechtliche Urkunden) begründen kann.
+Rückseite
 
 ## Anl. 2
 <!-- {"label":"Anl. 2","id":"NOR12064780","since":"1995-01-01","amended_by":"BGBl. Nr. 505/1994"} -->
