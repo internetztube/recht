@@ -785,7 +785,7 @@ der Verwendungsgruppe L 3 die Entlohnungsgruppe l 3.
 (4) § 4 Abs. 4 und 5 des Beamten-Dienstrechtsgesetzes 1979 gilt sinngemäß.
 
 ## § 41
-<!-- {"label":"§ 41","id":"NOR12101926","since":"1986-01-01","amended_by":"BGBl. Nr. 573/1985"} -->
+<!-- {"label":"§ 41","id":"NOR12102472","since":"1986-07-01","amended_by":"BGBl. Nr. 388/1986"} -->
 
 Monatsentgelt, Dienstzulagen und Erzieherzulage des
 Entlohnungsschemas I L
@@ -797,8 +797,8 @@ Entloh- l pa l 1 l 2a 2 l 2a 1 l 2b 3 l 2b 2 l 2b 1 l 3
 nungs- -------------------------------------------------------------
 stufe Schilling
 ---------------------------------------------------------------------
-1 16 334 16 090 14 335 13 305 13 450 12 940 12 005 10 670
-2 17 146 16 660 14 809 13 747 13 671 13 159 12 261 10 893
+1 17 958 16 090 14 335 13 305 13 450 12 940 12 005 10 670
+2 17 958 16 660 14 809 13 747 13 671 13 159 12 261 10 893
 3 17 958 17 230 15 281 14 188 13 892 13 380 12 528 11 117
 4 19 601 17 870 15 754 14 629 14 112 13 601 12 795 11 341
 ---------------------------------------------------------------------
@@ -1083,11 +1083,12 @@ BGBl. Nr. 86)
 Art. VI der 45. Gehaltsgesetz-Novelle, BGBl. Nr. 387/1986, ist auf Vertragslehrer des Entlohnungsschemas I L sinngemäß anzuwenden.
 
 ## Art. 6
-<!-- {"label":"Art. 6","id":"NOR12161419","since":"1985-09-01"} -->
+<!-- {"label":"Art. 6","id":"NOR12161435","since":"1986-07-01"} -->
 
-**Artikel VI**
-**(Anm.: aus BGBl. Nr. 573/1985, zu § 41, BGBl. Nr. 86/1948)**
-Art. VIII der 44. Gehaltsgesetz-Novelle, BGBl. Nr. 572/1985, ist auf Vertragslehrer des Entlohnungsschemas I L sinngemäß anzuwenden.
+Artikel VI
+(Anm.: Zu § 41 Abs. 1 des
+Vertragsbedienstetengesetzes 1948, BGBl. Nr.86)
+Die besoldungsrechtliche Stellung des Vertragslehrers der Entlohnungsgruppe l pa des Entlohnungsschemas I L, der sowohl am 30. Juni 1986 als auch am 1. Juli 1986 dieser Entlohnungsgruppe angehört, ist mit Wirkung vom 1. Juli 1986 um sechs Monate zu verbessern.
 
 ## Art. 7
 <!-- {"label":"Art. 7","id":"NOR12161344","since":"1983-09-01"} -->
