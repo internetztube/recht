@@ -1977,9 +1977,9 @@ Ausschließungsgründe liegen insbesondere vor, wenn:
 - 5. die Zuordnung von Positionen in das Wertpapier-Handelsbuch sowie etwaige Umbuchungen gemäß den internen Kriterien für deren Einbeziehung in das Wertpapier-Handelsbuch;
 - 6. bei Kreditinstituten, die § 22b Abs. 2 nicht anwenden,
   - a) die Kriterien für die Festlegung der qualifizierten Aktiva;
-  - b) die Verfahren zur Ermittlung des Marktpreises gemäß § 22a Abs. 2;
-  - c) das Modell der Bewertung von Optionen, insbesondere die Festlegung der Volatilitäten und der sonstigen Parameter für die Ermittlung des Delta-Faktors gemäß § 22e Abs. 2;
-  - d) die Ermittlung der sonstigen, mit Optionen verbundenen Risiken gemäß § 22e Abs. 3.
+  - b) die Verfahren zur Ermittlung des Marktpreises gemäß § 22a Z 2;
+  - c) das Modell der Bewertung von Optionen, insbesondere die Festlegung der Volatilitäten und der sonstigen Parameter für die Ermittlung des Delta-Faktors gemäß § 22e Abs. 3;
+  - d) die Ermittlung der sonstigen mit Optionen verbundenen Risiken gemäß § 22e Abs. 4.
 (5) Das Ergebnis dieser Prüfung ist in einen gesonderten bankaufsichtlichen Prüfungsbericht aufzunehmen. Dieser Bericht ist den Geschäftsleitern, den nach Gesetz oder Satzung bestehenden Aufsichtsorganen der Kreditinstitute gleichzeitig mit dem Prüfungsbericht über den Jahresabschluß so zeitgerecht zu übermitteln, daß die Vorlagefrist des § 44 Abs. 1 eingehalten werden kann.
 (6) Der Bankprüfer hat die Angaben gemäß § 44 Abs. 4 von Zweigstellen von Kreditinstituten gemäß § 9 Abs. 1 und Finanzinstituten gemäß § 11 Abs. 1 und § 13 Abs. 1, die Tätigkeiten gemäß § 1 Abs. 1 Z 2 bis 8, 11 und 15 bis 17 in Österreich erbringen, zu prüfen. Die Prüfung hat zu umfassen:
 - 1. die Richtigkeit und Übereinstimmung mit dem Jahresabschluß (§ 44 Abs. 3);
