@@ -35,6 +35,12 @@ Schnellstraßen-Finanzierungs-Aktiengesellschaft
 (4) Kreditoperationen gemäß Abs. 2 und Abs. 3 dürfen nur mit Zustimmung des Bundesministers für Finanzen als Vertreter des Haftungsträgers Bund gemäß § 6 vorbereitet und abgeschlossen werden.
 (5) Die Autobahnen- und Schnellstraßen-Finanzierungs-Aktiengesellschaft und die im § 2 Abs. 3 genannten Gesellschaften haben bei der Führung ihrer Geschäfte die Grundsätze der Sparsamkeit, Wirtschaftlichkeit und Zweckmäßigkeit zu beachten.
 
+## Art. 2 § 12
+<!-- {"label":"Art. 2 § 12","id":"NOR12149204","since":"1982-11-01","amended_by":"BGBl. Nr. 288/1984"} -->
+
+§ 12. (Anm.: Art. II) (1) Die Autobahnen- und Schnellstraßen-Finanzierungs-Aktiengesellschaft ist von den bundesgesetzlich geregelten Abgaben vom Einkommen und Vermögen, von der Gewerbesteuer nach dem Gewerbeertrag und dem Gewerbekapital sowie von der Umsatzsteuer befreit, wenn sich ihre Tätigkeit auf die Durchführung der ihr gesetzlich zugewiesenen Aufgaben beschränkt.
+(2) Eine kumulative Schuldübernahme (Schuldbeitritt) im Sinne des § 3 Abs. 1 ist von Gebühren gem. § 33 TP 7 Gebührengesetz 1957, BGBl. Nr. 267/1957, befreit.
+
 ## Art. 3 § 1
 <!-- {"label":"Art. 3 § 1","id":"NOR12149206","since":"1982-11-01"} -->
 
