@@ -250,3 +250,11 @@ Dolmetscherlisten
 
 Vollziehung
 § 17. Mit der Vollziehung dieses Bundesgesetzes ist der Bundesminister für Justiz betraut.
+
+## Art. 3
+<!-- {"label":"Art. 3","id":"NOR40047125","since":"2003-12-17"} -->
+
+**Artikel III**
+**Justizverwaltungsmaßnahmen**
+**(Anm.: aus BGBl. I Nr. 115/2003, zu den §§ 1 bis 4a, 6 bis 10, 12, 14, 14a, 16a und 16b, BGBl. Nr. 137/1975)**
+Mit Rücksicht auf dieses Bundesgesetz dürfen bereits vor seinem In-Kraft-Treten die notwendigen organisatorischen und personellen Maßnahmen getroffen werden.
