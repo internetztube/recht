@@ -12,151 +12,105 @@ language_status: "official"
 
 # Arbeitsmarktförderungsgesetz
 
-## § 9
-<!-- {"label":"§ 9","id":"NOR12095844","since":"1990-09-07","amended_by":"BGBl. Nr. 572/1990"} -->
+## § 1
+<!-- {"label":"§ 1","id":"NOR40029973","since":"2002-07-01","amended_by":"BGBl. I Nr. 68/2002"} -->
 
-Abschnitt III
-Arbeitsvermittlung
-Begriff
-§ 9. (1) Arbeitsvermittlung im Sinne dieses Bundesgesetzes ist jede Tätigkeit, die darauf gerichtet ist, Arbeitsuchende mit Dienstgebern zur Begründung von Dienstverhältnissen oder mit Auftraggebern (Zwischenmeistern, Mittelspersonen) zur Begründung von Heimarbeitsverhältnissen im Sinne des Heimarbeitsgesetzes 1960, BGBl. Nr. 105/1961, zusammenzuführen, es sei denn, daß diese Tätigkeit nur gelegentlich und unentgeltlich oder auf Einzelfälle beschränkt ausgeübt wird. Unter den Begriff Arbeitsvermittlung fällt auch die Vermittlung von Arbeitsuchenden von Österreich in das Ausland und vom Ausland nach Österreich.
+Abschnitt 1
+Ziele und Aufgaben
+Verantwortung für den Arbeitsmarkt
+§ 1. (1) Der Bundesminister für Wirtschaft und Arbeit hat mit allen zu Gebote stehenden Mitteln zur Erreichung und Aufrechterhaltung der Vollbeschäftigung und zur optimalen Funktionsfähigkeit des Arbeitsmarktes beizutragen.
+(2) Die Aufgaben des Bundesministers für Wirtschaft und Arbeit gegenüber dem Arbeitsmarktservice richten sich nach dem Arbeitsmarktservicegesetz (AMSG), BGBl. Nr. 313/1994.
+(3) Der Bundesminister für Wirtschaft und Arbeit kann geeignete Unternehmen oder Einrichtungen mit der Wahrnehmung bestimmter Aufgaben nach diesem Bundesgesetz oder nach dem Arbeitskräfteüberlassungsgesetz (AÜG), BGBl. Nr. 196/1988, beauftragen.
+(4) Die Beauftragung mit Aufgaben gemäß Abs. 3 hat nach den Grundsätzen der sparsamen, wirtschaftlichen und zweckmäßigen Erreichung der Ziele dieses Bundesgesetzes und des AÜG zu erfolgen. Die Leistungen sind in Form von Dienst- oder Werkleistungen zu erbringen.
+(5) Bei der Erbringung der Leistungen ist auf einen angemessenen Ausgleich der Interessen der Arbeitgeber und der Arbeitnehmer zu achten.
+
+## § 2
+<!-- {"label":"§ 2","id":"NOR40029974","since":"2002-07-01","amended_by":"BGBl. I Nr. 68/2002"} -->
+
+**Abschnitt 2**
+**Arbeitsvermittlung**
+**Begriff**
+§ 2. (1) Arbeitsvermittlung im Sinne dieses Bundesgesetzes ist jede Tätigkeit, die darauf gerichtet ist, Arbeitsuchende mit Arbeitgebern (Dienstgebern) zur Begründung von Arbeitsverhältnissen (Dienstverhältnissen) oder mit Auftraggebern (Zwischenmeistern, Mittelspersonen) zur Begründung von Heimarbeitsverhältnissen im Sinne des Heimarbeitsgesetzes 1960, BGBl. Nr. 105/1961, zusammenzuführen, es sei denn, dass diese Tätigkeit nur gelegentlich und unentgeltlich oder auf Einzelfälle beschränkt ausgeübt wird. Unter den Begriff Arbeitsvermittlung fällt auch die Vermittlung von Arbeitsuchenden und von Au-pair-Kräften von Österreich in das Ausland und vom Ausland nach Österreich.
 (2) Unentgeltlich im Sinne des Abs. 1 ist die Tätigkeit der Arbeitsvermittlung, wenn sie nicht auf Gewinn gerichtet ist und ohne sonstigen wirtschaftlichen Nutzen ausgeübt wird.
-(3) Als Tätigkeit im Sinne des Abs. 1 gilt auch die Herausgabe und der Vertrieb sowie der Aushang von Listen über Stellenangebote und Stellengesuche einschließlich der den Listen gleichzuachtenden Sonderdrucke und Auszüge aus periodischen Druckschriften. Die Aufnahme von Stellenangeboten und Stellengesuchen in Zeitungen, Zeitschriften, Fachblättern und ähnlichen periodisch erscheinenden Druckschriften wird hiedurch nicht eingeschränkt, es sei denn, daß die Veröffentlichung von Stellenangeboten und Stellengesuchen der Hauptzweck des Druckwerkes ist.
+(3) Als Tätigkeit im Sinne des Abs. 1 gilt auch die Veröffentlichung und Verbreitung von Stellenangeboten und Stellengesuchen, es sei denn, dass diese nicht der Hauptzweck ist.
 (4) Als Tätigkeit im Sinne des Abs. 1 gilt auch die Überlassung von Arbeitskräften zur Arbeitsleistung an Dritte, sofern der Überlasser nicht die Pflichten des Arbeitgebers trägt.
-(5) Jede auf Arbeitsvermittlung gerichtete Tätigkeit, die durch die Bestimmungen dieses Bundesgesetzes oder andere gesetzliche Vorschriften nicht gedeckt wird, ist untersagt.
+(5) Jede auf Arbeitsvermittlung gerichtete Tätigkeit, die den Vorschriften dieses Bundesgesetzes widerspricht, ist untersagt.
 
-## § 10
-<!-- {"label":"§ 10","id":"NOR12095845","since":"1976-07-01"} -->
+## § 3
+<!-- {"label":"§ 3","id":"NOR40029975","since":"2002-07-01","amended_by":"BGBl. I Nr. 68/2002"} -->
 
-§ 10. Für die Arbeitsvermittlung gelten insbesondere nachstehende Richtlinien:
-- a) die Inanspruchnahme der Arbeitsvermittlung ist freiwillig,
-- b) niemand kann gezwungen werden, eine ihm angebotene Arbeit anzunehmen - die Bestimmungen des Arbeitslosenversicherungsgesetzes 1958, BGBl. Nr. 199, werden hiedurch nicht berührt,
-- c) niemand kann gezwungen werden, eine angebotene Arbeitskraft einzustellen,
-- d) die Arbeitsvermittlung hat dahin zu wirken, daß Arbeitsuchenden offene Stellen nachgewiesen werden und die Dienstgeber die angeforderten Arbeitskräfte erhalten können,
-- e) die Arbeitsvermittlung ist unentgeltlich und unparteiisch durchzuführen,
-- f) bei der Arbeitsvermittlung sind die Fähigkeiten, Wünsche, die psychische und physische Eignung und die sozialen Verhältnisse des Arbeitsuchenden einerseits und die Wünsche des Dienstgebers und die Erfordernisse des Arbeitsplatzes anderseits zu berücksichtigen.
-- g) Arbeitsuchende dürfen nur zu Arbeiten vermittelt werden, die ihren körperlichen Fähigkeiten angemessen sind, ihre Gesundheit und Sittlichkeit nicht gefährden und angemessen entlohnt sind, wobei als angemessen eine Entlohnung dann gilt, wenn sie den jeweils anzuwendenden kollektivvertraglichen beziehungsweise gesetzlichen Bestimmungen entspricht,
-- h) zu einer der Feststellung der Eignung des Arbeitsuchenden vorausgehenden psychologischen oder ärztlichen Untersuchung bedarf es der Zustimmung des Arbeitsuchenden, bei einem Minderjährigen auch des Erziehungsberechtigten (§ 39 des Jugendwohlfahrtsgesetzes, BGBl. Nr. 99/1954),
-- i) ein Rechtsanspruch auf Vermittlung eines bestimmten Arbeitsplatzes oder einer bestimmten Arbeitskraft besteht nicht.
+**Grundsätze**
+§ 3. Für die Arbeitsvermittlung gelten insbesondere nachstehende Grundsätze:
+- 1. Die Inanspruchnahme der Arbeitsvermittlung ist freiwillig.
+- 2. Niemand kann gezwungen werden, eine angebotene Arbeit anzunehmen die Bestimmungen des Arbeitslosenversicherungsgesetzes 1977, BGBl. Nr. 609, werden dadurch nicht berührt.
+- 3. Niemand kann gezwungen werden, eine angebotene Arbeitskraft einzustellen.
+- 4. Die Arbeitsvermittlung hat dahin zu wirken, dass Arbeitsuchenden offene Stellen nachgewiesen werden und Arbeitgeber die angeforderten Arbeitskräfte erhalten können.
+- 5. Die Arbeitsvermittlung ist unparteiisch durchzuführen.
+- 6. Bei der Arbeitsvermittlung sind die Fähigkeiten, Wünsche, die psychische und physische Eignung und die sozialen Verhältnisse der Arbeitsuchenden einerseits sowie die Wünsche der Arbeitgeber und die Erfordernisse des Arbeitsplatzes andererseits zu berücksichtigen.
+- 7. Arbeitsuchende dürfen nur zu Arbeiten vermittelt werden, die ihren körperlichen Fähigkeiten angemessen sind, ihre Gesundheit und Sittlichkeit nicht gefährden und angemessen entlohnt sind, wobei als angemessen eine Entlohnung dann gilt, wenn sie den jeweils anzuwendenden gesetzlichen und kollektivvertraglichen Bestimmungen entspricht.
+- 8. Zu einer der Feststellung der Eignung des Arbeitsuchenden vorausgehenden psychologischen oder ärztlichen Untersuchung bedarf es der Zustimmung der Arbeitsuchenden, bei Minderjährigen auch der Erziehungsberechtigten.
+- 9. Ein Rechtsanspruch auf Vermittlung eines bestimmten Arbeitsplatzes oder einer bestimmten Arbeitskraft besteht nicht.
+- 10. Die Vermittlung in einen von Streik oder Aussperrung betroffenen Betrieb sowie die Vermittlung von streikenden oder ausgesperrten Dienstnehmern ist unzulässig.
 
-## § 11
-<!-- {"label":"§ 11","id":"NOR12108774","since":"1994-07-01"} -->
+## § 4
+<!-- {"label":"§ 4","id":"NOR40029976","since":"2002-07-01","amended_by":"BGBl. I Nr. 68/2002"} -->
 
-§ 11. (1) Eine Vermittlung in einen von Streik oder Aussperrung betroffenen Betrieb sowie die Vermittlung von streikenden oder ausgesperrten Dienstnehmern ist unzulässig.
-(2) Die nach dem Standort des Betriebes zuständige regionale Geschäftsstelle des Arbeitsmarktservice ist durch die zuständigen Interessenvertretungen der Dienstgeber von einer verfügten Aussperrung und durch die zuständigen Interessenvertretungen der Dienstnehmer von dem Ausbruch eines Streiks, sofort nach dem die Interessenvertretungen von der Aussperrung beziehungsweise dem Streik Kenntnis erlangt haben, auf kürzestem Weg zu verständigen. In gleicher Weise von der Beendigung einer Aussperrung oder eines Streiks Mitteilung zu machen.
+Berechtigung zur Arbeitsvermittlung
+§ 4. (1) Arbeitsvermittlung darf unter Beachtung der Bestimmungen dieses Bundesgesetzes ausgeübt werden
+- 1. vom Arbeitsmarktservice,
+- 2. von gesetzlichen Interessenvertretungen und kollektivvertragsfähigen Berufsvereinigungen,
+- 3. von gemeinnützigen Einrichtungen,
+- 4. von Inhabern einer Gewerbeberechtigung für das Gewerbe der Arbeitsvermittler oder, soweit ausschließlich Führungskräfte vermittelt werden, der Unternehmensberater einschließlich der Unternehmensorganisatoren.
+(2) Die Gewerbebehörden und der Bundesminister für Wirtschaft und Arbeit sowie die vom Bundesminister für Wirtschaft und Arbeit beauftragten Unternehmen und Einrichtungen sind berechtigt, Auskünfte über die Durchführung der Arbeitsvermittlung und Einsicht in die Unterlagen zu verlangen. Bei Bedarf nach regelmäßigen Informationen zum Zweck der Arbeitsmarktbeobachtung kann der Bundesminister für Wirtschaft und Arbeit durch Verordnung festlegen, dass bis zu zweimal jährlich bestimmte Eckdaten der Vermittlungstätigkeit mitzuteilen sind. Diese Verpflichtung kann abhängig vom Umfang der Vermittlungstätigkeit unterschiedlich festgelegt werden.
+(3) Die beabsichtigte Aufnahme der Vermittlungstätigkeit durch gemeinnützige Einrichtungen ist dem Bundesminister für Wirtschaft und Arbeit anzuzeigen. Die Anzeige hat die Vereinsstatuten und Angaben zur beabsichtigten Vermittlungstätigkeit zu enthalten.
+(4) Der Bundesminister für Wirtschaft und Arbeit kann den gemeinnützigen Einrichtungen Auflagen zur Sicherstellung der Einhaltung der Bestimmungen dieses Bundesgesetzes erteilen.
+(5) Der Bundesminister für Wirtschaft und Arbeit hat einer gemeinnützigen Einrichtung die Vermittlungstätigkeit zu untersagen, wenn sie diese nicht unentgeltlich im Sinne des § 2 Abs. 2 ausgeübt hat oder wiederholt oder in grober Weise gegen die Vorschriften dieses Bundesgesetzes verstoßen hat. Der Bundesminister für Wirtschaft und Arbeit hat einer gemeinnützigen Einrichtung die Vermittlungstätigkeit auch zu untersagen, wenn auf Grund bestimmter Tatsachen angenommen werden muss, dass die Vermittlungstätigkeit nicht unentgeltlich ausgeübt werden wird oder wiederholt oder in grober Weise gegen die Vorschriften dieses Bundesgesetzes verstoßen werden wird.
+(6) Der Arbeitsvermittler darf nur jene offenen Stellen anbieten, über deren Anforderungen er Auskunft geben kann. Hat der Arbeitsvermittler falsche oder fehlerhafte Angaben gemacht oder Daten über Arbeitsuchende weitergegeben, die er nicht weitergeben darf, hat er den Arbeitsuchenden für den dadurch entstandenen Schaden Ersatz zu leisten.
+(7) Der Arbeitsvermittler muss über angemessene Geschäftsräume verfügen. Die Berechtigung zur Arbeitsvermittlung ist den Kunden in geeigneter Weise mitzuteilen.
+(8) Arbeitsuchende, die nicht die Staatsbürgerschaft einer Vertragspartei des EWR-Abkommens besitzen, dürfen, soweit es sich nicht um Künstler handelt, von den Berechtigten gemäß Abs. 1 Z 3 und 4 nur vermittelt werden, wenn die Arbeitsuchenden zur Ausübung einer unselbständigen Beschäftigung in Österreich ohne Beschäftigungsbewilligung nach dem Ausländerbeschäftigungsgesetz, BGBl. Nr. 218/1975, nachweislich berechtigt sind oder die Vermittlung im Einvernehmen mit dem Arbeitsmarktservice erfolgt.
 
-## § 13
-<!-- {"label":"§ 13","id":"NOR12108772","since":"1994-07-01"} -->
+## § 5
+<!-- {"label":"§ 5","id":"NOR40029977","since":"2002-07-01","amended_by":"BGBl. I Nr. 68/2002"} -->
 
-§ 13. (1) Zur Durchführung der Arbeitsvermittlung sind in dem hiefür erforderlichen Ausmaß insbesondere zu erstellen und zu führen:
-- a) Vormerkungen über die Arbeitsuchenden, ihre berufliche Befähigung und Erfahrung sowie über die angestrebte Beschäftigung,
-- b) Vormerkungen über Aufträge zur Besetzung offener Stellen oder Ausbildungsstellen, über die Voraussetzungen, unter denen sie besetzt werden sollen, und über die Arbeitsbedingungen,
-- c) Unterlagen über Betriebe.
-(2) Das Arbeitsmarktservice hat für eine Veröffentlichung gemeldeter freier Arbeitsplätze und Ausbildungsstellen sowie der Arbeitsgesuche zu sorgen, soweit dies zur erfolgreichen Durchführung der Arbeitsvermittlung zweckmäßig und unter Berücksichtigung des damit verbundenen Aufwandes gerechtfertigt erscheint.
+Durchführung der Arbeitsvermittlung
+§ 5. (1) Die Arbeitsvermittlung ist von den Berechtigten gemäß § 4 Abs. 1 Z 1 bis 3 unentgeltlich durchzuführen.
+(2) Inhaber einer Gewerbeberechtigung für das Gewerbe der Arbeitsvermittler oder einer Gewerbeberechtigung für das Gewerbe der Unternehmensberater einschließlich der Unternehmensorganisatoren, die zur Ausübung der auf den Personenkreis der Führungskräfte eingeschränkten Arbeitsvermittlung berechtigt sind, haben die Arbeitsvermittlung für die Arbeitsuchenden, soweit es sich nicht um Künstler handelt, unentgeltlich durchzuführen.
+(3) Bei der Vermittlung von Künstlern darf ein Vermittlungsentgelt verlangt oder entgegengenommen werden, wenn der Arbeitsvertrag durch die Vermittlungstätigkeit zulässig zustande gekommen ist. Das bei der Vermittlung von Künstlern von den Arbeitnehmern (Arbeitnehmerinnen) zu leistende Vermittlungsentgelt muss in einem angemessenen Verhältnis zu den für diesen Arbeitnehmer (diese Arbeitnehmerin) getätigten Vermittlungsaufwendungen stehen und darf eine Obergrenze von 10 vH des gesamten Bruttoarbeitsentgelts nicht übersteigen.
+(4) Alleinvermittlungsaufträge sind nur zulässig, soweit eine sachliche Rechtfertigung hiefür besteht.
+(5) Zur Durchführung der Arbeitsvermittlung sind in dem hiefür erforderlichen Ausmaß insbesondere zu erstellen und zu führen:
+- 1. Vormerkungen über die Arbeitsuchenden, ihre berufliche Befähigung und Erfahrung sowie über die angestrebte Beschäftigung,
+- 2. Vormerkungen über Aufträge zur Besetzung offener Stellen oder Ausbildungsstellen, über die Voraussetzungen, unter denen sie besetzt werden sollen, und über die Arbeitsbedingungen,
+- 3. Unterlagen über Betriebe.
 
-## § 14
-<!-- {"label":"§ 14","id":"NOR12095849","since":"1991-12-28"} -->
+## § 6
+<!-- {"label":"§ 6","id":"NOR40029978","since":"2002-07-01","amended_by":"BGBl. I Nr. 68/2002"} -->
 
-§ 14. Bei der Arbeitsvermittlung dürfen nur solche Daten erhoben und verarbeitet werden, die in einem unmittelbaren sachlichen Zusammenhang mit der beabsichtigten Besetzung der offenen Stelle oder mit der beabsichtigten beruflichen Verwendung des Arbeitsuchenden stehen. Insbesondere dürfen Daten, welche ausschließlich die persönliche oder religiöse Sphäre betreffen, und Daten über die Mitgliedschaft in Parteien oder Vereinen nicht erfaßt werden. Die Aufnahme einer offenen Stelle und die Vormerkung eines Arbeitsuchenden gelten als Zustimmung zur Weitergabe der Daten an Arbeitsuchende bzw. Arbeitgeber. Bei der Weitergabe der Daten ist auf gerechtfertigte Einschränkungen, insbesondere auf sachlich gebotene Sperrvermerke, Rücksicht zu nehmen. Auf Verlangen sind den Arbeitsuchenden schriftliche Unterlagen über die konkret angebotene Stelle auszuhändigen.
+**Erhebung, Verarbeitung und Veröffentlichung von Daten**
+§ 6. (1) Bei der Arbeitsvermittlung dürfen nur solche Daten erhoben und verarbeitet werden, die in einem unmittelbaren sachlichen Zusammenhang mit der Besetzung der offenen Stelle oder mit der beabsichtigten beruflichen Verwendung der Arbeitsuchenden stehen. Insbesondere dürfen Daten, welche ausschließlich die persönliche oder religiöse Sphäre betreffen, und Daten über die Mitgliedschaft in Parteien oder Vereinen nicht erfasst werden. Die erhobenen und verarbeiteten Daten dürfen ausschließlich zum Zweck der Arbeitsvermittlung verwendet und nur jenen Personen zugänglich gemacht werden, die mit der Arbeitsvermittlung befasst sind.
+(2) Die Aufnahme einer offenen Stelle gilt als Zustimmung zur Weitergabe der Daten an Arbeitsuchende; gerechtfertigte Einschränkungen, insbesondere sachlich gebotene Sperrvermerke, sind jedoch zu beachten. Auf Verlangen sind den Arbeitsuchenden schriftliche Unterlagen über die angebotene Stelle zur Verfügung zu stellen.
+(3) Die Vormerkung einer arbeitsuchenden Person gilt als Zustimmung zur Weitergabe der Daten an Arbeitgeber; gerechtfertigte Einschränkungen, insbesondere sachlich gebotene Sperrvermerke, sind jedoch zu beachten.
+(4) Das Arbeitsmarktservice hat für eine Veröffentlichung gemeldeter freier Arbeitsplätze und Ausbildungsstellen sowie der Arbeitsgesuche zu sorgen, soweit dies zur erfolgreichen Durchführung der Arbeitsvermittlung zweckmäßig und unter Berücksichtigung des damit verbundenen Aufwandes gerechtfertigt ist.
+(5) Gesetzliche Interessenvertretungen, kollektivvertragsfähige Berufsvereinigungen, gemeinnützige Einrichtungen und gewerbliche Arbeitsvermittler sind zur Veröffentlichung gemeldeter freier Arbeitsplätze und Ausbildungsstellen sowie der Arbeitsgesuche berechtigt.
 
-## § 15
-<!-- {"label":"§ 15","id":"NOR12109039","since":"1994-07-01"} -->
+## § 7
+<!-- {"label":"§ 7","id":"NOR40029979","since":"2002-07-01","amended_by":"BGBl. I Nr. 68/2002"} -->
 
-§ 15. Zur Durchführung der Arbeitsvermittlung sind solche Personen heranzuziehen, die auf Grund ihrer beruflichen Tätigkeit oder Vorbildung die erforderliche fachliche und überdies die notwendige persönliche Eignung haben.
+**Fachliche und persönliche Eignung zur Arbeitsvermittlung**
+§ 7. Die Arbeitsvermittlung darf nur von solchen Personen durchgeführt werden, die auf Grund ihrer beruflichen Tätigkeit oder Vorbildung fachlich und persönlich geeignet sind.
 
-## § 17
-<!-- {"label":"§ 17","id":"NOR12109040","since":"1994-07-01"} -->
+## § 8
+<!-- {"label":"§ 8","id":"NOR40029980","since":"2002-07-01","amended_by":"BGBl. I Nr. 68/2002"} -->
 
-Einrichtungen zur Arbeitsvermittlung außerhalb des
-Arbeitsmarktservice
-§ 17. (1) Arbeitsvermittlung darf von karitativen Einrichtungen maßgeblicher Bedeutung sowie von den gesetzlichen Interessenvertretungen und kollektivvertragsfähigen Berufsvereinigungen hinsichtlich ihrer Mitglieder unter nachstehenden Bedingungen ausgeübt werden:
-- a) Die Ausübung der Arbeitsvermittlung hat entsprechend den für die Arbeitsvermittlung gemäß § 10 geltenden Richtlinien zu erfolgen und ist dem Bundesminister für Arbeit und Soziales innerhalb von drei Monaten nach Inkrafttreten dieses Bundesgesetzes anzuzeigen; in der Anzeige sind der Ort und der Umfang der Vermittlungstätigkeit sowie der Personenkreis, auf den sich die Vermittlungstätigkeit bezieht, bekanntzugeben; bei erstmaliger Ausübung der Vermittlungstätigkeit ist die Anzeige vor Aufnahme derselben zu erstatten,
-- b) das Ausmaß der Vermittlungstätigkeit muß sich, verglichen mit dem Ausmaß der den genannten Institutionen obliegenden einzelnen wesentlichen Aufgaben, in jenen Grenzen halten, die diese Vermittlungstätigkeit als geringfügig erscheinen lassen.
-(2) Die Vermittlungstätigkeit gemäß Abs. 1 ist zu untersagen, wenn bei ihrer Durchführung wiederholt oder in grober Weise gegen die Vorschriften dieses Bundesgesetzes verstoßen wurde.
-(3) Darüber hinaus kann der Bundesminister für Arbeit und Soziales auf Antrag auch anderen Einrichtungen die Durchführung der unentgeltlichen Arbeitsvermittlung für bestimmte Berufsgruppen oder Personengruppen übertragen, wenn hiefür ein Bedarf nicht nur für einen verhältnismäßig kurzen Zeitraum besteht und es die Besonderheit der Arbeitsvermittlung in diesen Berufsgruppen oder Personengruppen zweckmäßig erscheinen läßt. Überdies muß die Gewähr dafür gegeben sein, daß der Antragsteller die für eine erfolgreiche Vermittlung in diesen Berufsgruppen oder Personengruppen nötigen Voraussetzungen aufweist und die unentgeltliche Arbeitsvermittlung gemäß den für die Arbeitsvermittlung geltenden Richtlinien (§ 10) und im Einklang mit den sonstigen Bestimmungen dieses Bundesgesetzes durchführen wird. Vor der Entscheidung sind die gesetzlichen Interessenvertretungen und die kollektivvertragsfähigen Berufsvereinigungen der Arbeitgeber und der Arbeitnehmer anzuhören.
-(4) Die Übertragung der unentgeltlichen Arbeitsvermittlung kann mit Auflagen verbunden werden, die die Einhaltung der Bestimmungen dieses Bundesgesetzes sicherstellen sollen.
-(5) Auf Verlangen ist dem Bundesminister für Arbeit und Soziales sowie dem zuständigen Bundesamt für Soziales und Behindertenwesen Einsicht in die Aufzeichnungen und sonstigen Unterlagen über die Vermittlungstätigkeit gemäß Abs. 1 und 3 zu gewähren und über diese Tätigkeit jede verlangte Auskunft zu erteilen. Diese Bestimmung gilt nicht für gesetzliche Interessenvertretungen, die bereits auf Grund anderer bundes- oder landesgesetzlicher Vorschriften zur Auskunftserteilung verpflichtet sind. Die Bundesämter für Soziales und Behindertenwesen haben die ermittelten Daten dem Arbeitsmarktservice zur Verfügung zu stellen.
-(6) Die Übertragung ist vom Bundesminister für Arbeit und Soziales zu widerrufen, wenn die Voraussetzungen, die hiefür maßgebend waren, nicht mehr vorliegen, ferner dann, wenn bei der Durchführung der unentgeltlichen Arbeitsvermittlung gegen die Vorschriften dieses Bundesgesetzes oder gegen die sich aus den Auflagen (Abs. 4) ergebenden Verpflichtungen wiederholt oder in grober Weise verstoßen wurde oder andere öffentliche Interessen verletzt worden sind.
-(7) Die Übertragung kann vom Bundesminister für Arbeit und Soziales widerrufen werden, wenn von der erteilten Befugnis während eines Zeitraumes von mindestens zwölf aufeinanderfolgenden Monaten kein Gebrauch gemacht wurde oder während eines solchen Zeitraumes Vermittlungen in so geringem Umfang vorgenommen wurden, daß dies einer Nichtausübung der Vermittlungstätigkeit gleichkommt.
+**Abschnitt 3**
+**Sonstige Bestimmungen**
+**Sprachliche Gleichbehandlung**
+§ 8. Soweit in diesem Bundesgesetz personenbezogene Bezeichnungen nur in männlicher Form angeführt sind, beziehen sie sich auf Frauen und Männer in gleicher Weise, es sei denn, dass ausdrücklich anderes angeordnet ist.
 
-## § 17a
-<!-- {"label":"§ 17a","id":"NOR12108778","since":"1994-07-01"} -->
+## § 9
+<!-- {"label":"§ 9","id":"NOR40029981","since":"2002-07-01","amended_by":"BGBl. I Nr. 68/2002"} -->
 
-§ 17a. (1) Inhaber der Berechtigung zur Ausübung des Gewerbes der Arbeitsvermittlung dürfen, wenn sie dem zuständigen Bundesamt für Soziales und Behindertenwesen die beabsichtigte Aufnahme der Vermittlungstätigkeit angezeigt haben und ihnen diese nicht binnen drei Monaten aus einem der im § 17d Abs. 1 oder in einer Verordnung gemäß § 17d Abs. 3 genannten Gründe untersagt wurde, die Arbeitsvermittlung nach Maßgabe folgender Bestimmungen durchführen. Stellt das zuständige Landesarbeitsamt vor Ablauf von drei Monaten fest, daß keine Untersagungsgründe vorliegen, darf die Vermittlungstätigkeit sofort aufgenommen werden.
-(2) Die Anzeige an das zuständige Bundesamt für Soziales und Behindertenwesen hat zu enthalten:
-- 1. den Nachweis über das Vorliegen einer Berechtigung zur Ausübung des Gewerbes der Arbeitsvermittler gemäß § 128 der Gewerbeordnung 1994, BGBl. Nr. 194;
-- 2. die genaue Angabe des Standortes der Ausübung der Arbeitsvermittlung einschließlich aller Zweigstellen und Niederlassungen;
-- 3. den Nachweis, daß eigene Geschäftsräume gemäß Abs. 6 zur Verfügung stehen;
-- 4. den Nachweis, daß die für die Durchführung der Arbeitsvermittlung verwendeten Personen die fachliche Qualifikation gemäß Abs. 8 besitzen.
-Der Bundesminister für Arbeit und Soziales kann im Einvernehmen mit dem Bundesminister für wirtschaftliche Angelegenheiten verordnen, daß die Anzeige zusätzliche Angaben von ähnlicher Bedeutung zu enthalten hat.
-(3) Für die Durchführung der Arbeitsvermittlung gelten die Bestimmungen der §§ 10, 11 Abs. 1, 13 Abs. 1, 14 und 15, soweit im folgenden nicht anderes bestimmt ist.
-(4) Der Arbeitsvermittler darf nur jene offenen Stellen anbieten, über deren konkrete Anforderungen er Auskunft geben kann. Hat der Arbeitsvermittler falsche oder fehlerhafte Angaben gemacht oder Daten über den Arbeitsuchenden weitergegeben, die er nicht weitergeben darf, hat er dem Arbeitsuchenden für den dadurch entstandenen Schaden Schadenersatz zu leisten. Wenn dadurch zu Unrecht Leistungen aus der Arbeitslosenversicherung gewährt wurden, hat er dem Rechtsträger der Arbeitslosenversicherung in jedem Fall die zu Unrecht erbrachten Leistungen zu ersetzen. Der Bundesminister für Arbeit und Soziales kann nach Anhörung der gesetzlichen Interessenvertretungen oder der freiwilligen Berufsvereinigungen der Arbeitgeber und Arbeitnehmer Pauschalbeträge für die Schadenersatzleistungen festsetzen, welche sich an der Schwere der Pflichtverletzung und am Ausmaß des Schadens zu orientieren haben.
-(5) Der Arbeitsvermittler ist verpflichtet, vor jeder Vermittlungstätigkeit dem Kunden seine Vermittlungsberechtigung nachzuweisen. In den Geschäftsräumen des Arbeitsvermittlers kann dieser Nachweis auch durch einen entsprechenden Aushang an gut sichtbarer Stelle erfolgen.
-(6) Für die Durchführung der Arbeitsvermittlung müssen eigene Geschäftsräume mit einer für die Durchführung der Arbeitsvermittlung notwendigen Mindestausstattung zur Verfügung stehen. Diese Geschäftsräume dürfen nicht mit Räumen in unmittelbarer Verbindung stehen, in denen eine andere selbständige Erwerbstätigkeit ausgeübt wird. Die Vorschriften dieses Absatzes stehen der gemeinsamen Ausübung des Gewerbes der Arbeitsvermittlung und der Unternehmensberatung gemäß § 172 der Gewerbeordnung 1994 nicht entgegen.
-(7) Der Arbeitsvermittler darf Arbeitsuchende, die die österreichische Staatsbürgerschaft nicht besitzen, nur vermitteln, wenn deren Beschäftigung dem Ausländerbeschäftigungsgesetz nicht unterliegt oder wenn sie eine Arbeitserlaubnis oder einen Befreiungsschein besitzen.
-(8) Die fachliche Eignung der Personen, derer sich der Arbeitsvermittler bei der Durchführung der Vermittlung bedient, ist durch eine Prüfung nachzuweisen. Der Bundesminister für Arbeit und Soziales hat im Einvernehmen mit dem Bundesminister für wirtschaftliche Angelegenheiten durch Verordnung die Voraussetzungen für die Zulassung zur Prüfung, die Prüfungskommission und die Prüfungsgegenstände festzulegen. Dabei ist vorzusehen, daß ähnliche Kriterien herangezogen werden, wie sie für die fachliche Schulung und die entsprechenden Prüfungen der mit der Arbeitsvermittlung betrauten Bediensteten gelten.
-(9) Der Arbeitsvermittler hat dem Bundesamt für Soziales und Behindertenwesen vierteljährlich über die Vermittlungstätigkeit durch Übermittlung der Zahl der vorgemerkten Arbeitsuchenden, der gemeldeten offenen Stellen sowie der erfolgten Vermittlungen, gegliedert nach Wirtschaftszweigen und beruflichen Qualifikationen, auf einem von der Arbeitsmarktverwaltung erstellten Formblatt zu berichten.
-
-## § 17b
-<!-- {"label":"§ 17b","id":"NOR12095854","since":"1992-01-01"} -->
-
-§ 17b. (1) Abweichend von der Bestimmung des § 10 lit. e sind Entgeltleistungen der Dienstgeber für die Tätigkeit von Inhabern einer Gewerbeberechtigung für Arbeitsvermittler zulässig.
-(2) Entgeltvereinbarungen mit dem Arbeitsuchenden sind unzulässig. Allenfalls von ihm im Zusammenhang mit der Vermittlung erbrachte Geldleistungen oder geldwerte Leistungen sind zurückzuerstatten. Vereinbarungen zwischen dem Arbeitsuchenden und dem Anbieter der offenen Stelle über eine Abgeltung der an den Arbeitsvermittler durch den Anbieter erbrachten Leistungen sind unzulässig.
-(3) Für die Durchführung der Arbeitsvermittlung darf der Arbeitsvermittler keine öffentlichen Mittel in Anspruch nehmen.
-
-## § 17c
-<!-- {"label":"§ 17c","id":"NOR12109042","since":"1994-07-01"} -->
-
-§ 17c. (1) Das Bundesamt für Soziales und Behindertenwesen hat die Einhaltung der Bestimmungen der §§ 17a und 17b zu überwachen. Zu diesem Zweck hat der Arbeitsvermittler dem Bundesamt für Soziales und Behindertenwesen Einsicht in die Aufzeichnungen und sonstigen Unterlagen über die Vermittlungstätigkeit zu gewähren und auf Verlangen Auskunft über diese Tätigkeit zu erteilen.
-(2) Bei begründetem Verdacht auf Verletzungen von Vorschriften dieses Bundesgesetzes sind dem Bundesamt für Soziales und Behindertenwesen Kopien oder Abschriften der in Betracht kommenden Aufzeichnungen auszufolgen.
-(3) Die Bundesämter für Soziales und Behindertenwesen haben die Daten gemäß Abs. 1 und Abs. 2 sowie gemäß § 17a Abs. 1, 2 und 9 dem Arbeitsmarktservice zur Verfügung zu stellen.
-
-## § 17d
-<!-- {"label":"§ 17d","id":"NOR12108779","since":"1994-07-01"} -->
-
-§ 17d. (1) Das zuständige Bundesamt für Soziales und Behindertenwesen hat dem Arbeitsvermittler die Ausübung der Vermittlung zu untersagen, wenn er
-- 1. für die Vermittlungstätigkeit Entgeltleistungen von Arbeitskräften fordert oder entgegennimmt oder
-- 2. Arbeitskräfteüberlassung betreibt oder Dienstverschaffungsverträge vermittelt oder
-- 3. bei Streik oder Aussperrung Arbeitskräfte vermittelt oder
-- 4. Arbeitskräfte an ein Unternehmen vermittelt, das die Lohn- und Arbeitsbedingungen nicht einhält oder
-- 5. die Vermittlungstätigkeit ohne die erforderliche fachliche Eignung durchführt oder Mitarbeiter verwendet, die nicht die erforderliche fachliche Eignung für die Vermittlungstätigkeit aufweisen, oder
-- 6. widerrechtlich Daten weitergibt oder
-- 7. Aufzeichnungs- oder Meldepflichten nicht nachkommt oder Einsichtsrechte verletzt oder
-- 8. Arbeitskräfte zu Arbeiten vermittelt, die ihre Gesundheit gefährden, oder
-- 9. Arbeitskräfte unter Vorspiegelung falscher Tatsachen zur Aufnahme einer bestimmten Arbeit verleitet und dadurch schädigt.
-(2) In den Fällen des Abs. 1 Z 3 bis 9 ist der Arbeitsvermittler zunächst aufzufordern, den gesetzmäßigen Zustand unverzüglich herzustellen bzw. in Hinkunft das gesetzwidrige Verhalten zu unterlassen. Kommt er dieser Aufforderung nicht nach, so ist gemäß Abs. 1 vorzugehen. Im Fall des Abs. 1 Z 3 bedarf es jedoch keiner Aufforderung, wenn der Arbeitsvermittler vom Streik oder von der Aussperrung Kenntnis hatte oder haben mußte.
-(3) Der Bundesminister für Arbeit und Soziales kann im Einvernehmen mit dem Bundesminister für wirtschaftliche Angelegenheiten durch Verordnung festlegen, daß auch bei anderen Verstößen gegen wesentliche Grundsätze dieses Bundesgesetzes die Arbeitsvermittlung zu untersagen ist.
-
-## § 17e
-<!-- {"label":"§ 17e","id":"NOR12108781","since":"1994-07-01"} -->
-
-§ 17e. (1) Die Vermittlung von Führungskräften im Sinne des
-§ 172 der Gewerbeordnung 1994 ist die Vermittlungstätigkeit (§ 9 Abs. 1) in bezug auf offene Stellen, die nach dem Inhalt der Tätigkeit von leitenden Angestellten, denen maßgebender Einfluß auf die Führung des Betriebes zusteht, welche gemäß § 36 Abs. 2 Z 3 des Arbeitsverfassungsgesetzes, BGBl. Nr. 22/1974, nicht als Arbeitnehmer gelten, ausgeübt werden und hinsichtlich derer das angebotene Entgelt zumindest die Höhe der Höchstbeitragsgrundlage in der Pensionsversicherung nach § 45 des Allgemeinen Sozialversicherungsgesetzes erreicht.
-(2) Auf Personen, auf welche § 376 Z 14a der Gewerbeordnung 1994 anzuwenden ist, ist § 17a Abs. 2 Z 4 nicht anzuwenden. Auf Personen, welche am 1. Jänner 1992 bei Inhabern einer solchen Berechtigung beschäftigt waren, ist § 17a Abs. 8 nicht anzuwenden.
-
-## § 18
-<!-- {"label":"§ 18","id":"NOR12116709","since":"1999-01-01"} -->
-
-Künstlervermittlung
-§ 18. (1) Das Bundesamt für Soziales und Behindertenwesen hat auf Antrag nach Anhörung der gesetzlichen Interessenvertretungen und der kollektivvertragsfähigen Berufsvereinigungen der Arbeitgeber und der Arbeitnehmer die Ausübung der entgeltlichen Arbeitsvermittlung zu bewilligen für die
-- 1. Konzertvermittlung, das ist die Vermittlung von Personen, die bei Instrumental- oder Vokalkonzerten, Gesangs- oder anderen Vorträgen oder Darbietungen, an denen ein künstlerisches oder wissenschaftliches Interesse besteht, mitwirken,
-- 2. Artistenvermittlung, das ist die Vermittlung von Personen, die artistische oder artistisch-künstlerische Leistungen erbringen,
-- 3. Bühnenvermittlung, das ist die Vermittlung von Personen, die bühnenkünstlerische Leistungen erbringen,
-- 4. Filmvermittlung, das ist die Vermittlung von Personen, die filmkünstlerische Leistungen erbringen,
-- 5. Musikervermittlung, das ist die Vermittlung von Personen, die allein oder in Gruppen als Musiker oder Diskjockey tätig werden.
-(2) Die Ausübung der entgeltlichen Arbeitsvermittlung darf nur bewilligt werden, wenn der Antragsteller (die Antragstellerin) oder, im Falle juristischer Personen, eine zur Vertretung nach außen befugte natürliche Person
-- 1. die Staatsbürgerschaft eines Mitgliedstaates des Europäischen Wirtschaftsraumes besitzt,
-- 2. die persönliche und fachliche Eignung für die jeweiligen Vermittlungssparten besitzt,
-- 3. die entgeltliche Arbeitsvermittlung hauptberuflich ausüben wird und
-- 4. über angemessene Geschäftsräume verfügt.
-(3) Die Zuständigkeit des Bundesamtes für Soziales und Behindertenwesen richtet sich nach dem Standort (der Zweigniederlassung) des Antragstellers (der Antragstellerin). Für Antragsteller (Antragstellerinnen) aus einem Mitgliedstaat des Europäischen Wirtschaftsraumes, die weder einen Standort noch eine Zweigniederlassung im Bundesgebiet begründen wollen, ist das in Wien bestehende Bundesamt für Soziales und Behindertenwesen zuständig. Über Berufungen gegen Bescheide des Bundesamtes für Soziales und Behindertenwesen entscheidet der Bundesminister für Arbeit, Gesundheit und Soziales.
-(4) Abweichend von der Vorschrift des Abs. 2 Z 1 ist anderen Staatsangehörigen gegen Nachweis der materiellen Gegenseitigkeit durch den Staat, dem sie angehören, die Ausübung der entgeltlichen Arbeitsvermittlung zu bewilligen. Die Bewilligungsvoraussetzungen gemäß Abs. 2 Z 2 bis 4 gelten als erfüllt, wenn der Antragsteller (die Antragstellerin) die entgeltliche Arbeitsvermittlung für Künstler in einem Mitgliedstaat des Europäischen Wirtschaftsraumes befugt ausübt und weder einen Standort noch eine Zweigniederlassung im Bundesgebiet begründet.
-(5) Das Vermittlungsentgelt darf nur verlangt oder entgegengenommen werden, wenn der Arbeitsvertrag durch die Vermittlungstätigkeit zulässig zustande gekommen ist. Das von den Arbeitnehmern (Arbeitnehmerinnen) zu leistende Vermittlungsentgelt muß in einem angemessenen Verhältnis zu den für diesen Arbeitnehmer (diese Arbeitnehmerin) getätigten Vermittlungsaufwendungen stehen und darf eine Obergrenze von 10 vH des gesamten Bruttoarbeitsentgelts nicht übersteigen. Vereinbarungen, die ohne sachliche Rechtfertigung darauf gerichtet sind, daß ein Arbeitgeber (eine Arbeitgeberin) oder ein Arbeitnehmer (eine Arbeitnehmerin) sich ausschließlich bestimmter Arbeitsvermittler (Arbeitsvermittlerinnen) bedienen, sind verboten.
-(6) Die Bewilligung der entgeltlichen Arbeitsvermittlung ist weiters mit Auflagen zu verbinden, die die Einhaltung der für die Arbeitsvermittlung geltenden Vorschriften, insbesondere jene des § 10, mit Ausnahme der lit. e, sicherstellen sollen.
-(7) Auf Verlangen ist dem Bundesamt für Soziales und Behindertenwesen sowie dem Bundesministerium für Arbeit, Gesundheit und Soziales Einsicht in die Aufzeichnungen und sonstigen Unterlagen über die Vermittlungstätigkeit zu gewähren und über diese Tätigkeit jede verlangte Auskunft zu erteilen.
-(8) Die Bewilligung ist vom Bundesamt für Soziales und Behindertenwesen zu widerrufen, wenn sich erweist, daß
-- 1. die erforderlichen Voraussetzungen nicht mehr vorliegen oder
-- 2. die gemäß Abs. 4 zweiter Satz angenommenen Voraussetzungen nicht vorliegen oder
-- 3. bei der Durchführung der entgeltlichen Arbeitsvermittlung gegen die Vorschriften dieses Bundesgesetzes oder gegen die sich aus den Auflagen (Abs. 6) ergebenden Verpflichtungen wiederholt oder in grober Weise verstoßen wurde oder andere öffentliche Interessen verletzt worden sind.
+**Verweisungen**
+§ 9. Soweit in diesem Bundesgesetz auf Bestimmungen anderer Bundesgesetze ohne Bezugnahme auf eine bestimmte Fassung verwiesen wird, sind diese in ihrer jeweils geltenden Fassung anzuwenden.
 
 ## § 18a
 <!-- {"label":"§ 18a","id":"NOR12108838","since":"1994-07-01","amended_by":"BGBl. Nr. 314/1994"} -->
@@ -300,14 +254,6 @@ ausgesprochen werden.
 (7) Bei den Beratungen gemäß Abs. 6 ist vom Arbeitsmarktservice auf einen weitestmöglichen Einsatz aller in Betracht kommenden Förderungsmaßnahmen nach diesem Bundesgesetz und nach dem Arbeitslosenversicherungsgesetz 1977, BGBl. Nr. 609, in der jeweils geltenden Fassung, besonders Bedacht zu nehmen. Die zuständige regionale Geschäftsstelle des Arbeitsmarktservice hat vor allem auch darauf hinzuwirken, daß eine Beschäftigung der betroffenen älteren Arbeitnehmer (Abs. 1 Z 4) im bisherigen oder in einem anderen Betrieb ermöglicht wird.
 (8) Die Landesgeschäftsstelle des Arbeitsmarktservice kann nach Anhörung des Landesdirektoriums die Zustimmung zum Ausspruch der Kündigung vor Ablauf der Frist des Abs. 2 erteilen, wenn hiefür vom Arbeitgeber wichtige wirtschaftliche Gründe, wie zum Beispiel der Abschluß einer Betriebsvereinbarung im Sinne des § 97 Abs. 1 Z 4 in Verbindung mit § 109 Abs. 1 Z 1 des Arbeitsverfassungsgesetzes (Sozialplan), nachgewiesen werden. Dabei ist auch zu berücksichtigen, ob dem Arbeitgeber die fristgerechte Anzeige der beabsichtigten Kündigung möglich oder zumutbar war. Die Landesgeschäftsstelle des Arbeitsmarktservice hat den Verwaltungsausschuß unverzüglich zum ehestens Zeitpunkt einzuberufen. Den Beratungen können erforderlichenfalls Experten beigezogen werden. Von der Zustimmung der Landesgeschäftsstelle des Arbeitsmarktservice ist der Arbeitgeber zu verständigen.
 
-## § 45b
-<!-- {"label":"§ 45b","id":"NOR12109049","since":"1994-07-01"} -->
-
-§ 45b. (1) Der Bundesminister für Arbeit und Soziales kann nach Anhörung des Verwaltungsrates des Arbeitsmarktservice auf Grund besonderer arbeitsmarktpolitischer Erfordernisse für bestimmte örtliche oder fachliche Bereiche und für eine bestimmte Dauer durch Verordnung festlegen, daß Dienstgeber die bei ihnen vorhandenen offenen Arbeitsplätze, Lehrstellen und sonstigen Ausbildungsplätze der nach dem Standort des Betriebes zuständigen regionalen Geschäftsstelle des Arbeitsmarktservice zur Erfüllung des Arbeitsmarktservice nach diesem Bundesgesetz übertragenen Aufgaben zu melden haben. Die auf Grund anderer bundesgesetzlicher Vorschriften bereits bestehenden Verpflichtungen dieser Art für Dienstgeber bleiben unberührt.
-(2) Arbeitsplätze, Lehrstellen und sonstige Ausbildungsplätze gelten nicht als offen im Sinne des Abs. 1, wenn sie
-- a) voraussichtlich mit Personen besetzt werden, die bereits in einem Dienstverhältnis zum betreffenden Dienstgeber stehen, oder
-- b) auf Grund einer durch Rechtsvorschriften geregelten Personalplanung festgelegt, jedoch zur Einziehung vorgesehen sind.
-
 ## § 46
 <!-- {"label":"§ 46","id":"NOR12109050","since":"1994-07-01","amended_by":"BGBl. Nr. 450/1994"} -->
 
@@ -316,10 +262,10 @@ ausgesprochen werden.
 (2) Die Richtlinien gemäß § 41 Abs. 3 des Allgemeinen Sozialversicherungsgesetzes über Form und Inhalt der An- und Abmeldungen von Dienstnehmern zur Sozialversicherung haben auf die dem Arbeitsmarktservice übertragenen Aufgaben Bedacht zu nehmen.
 
 ## § 47
-<!-- {"label":"§ 47","id":"NOR12108795","since":"1994-07-01","amended_by":"BGBl. Nr. 314/1994"} -->
+<!-- {"label":"§ 47","id":"NOR40029982","since":"2002-07-01","amended_by":"BGBl. I Nr. 68/2002"} -->
 
-Abgabenrechtliche Vorschriften
-§ 47. Die im Verfahren nach diesem Bundesgesetz erforderlichen Eingaben, Beilagen und Vollmachten sind von den Stempel- und Rechtsgebühren des Bundes befreit. Diese Befreiung gilt jedoch nicht im Verfahren gemäß §§ 17, 17a und 18.
+**Abgabenrechtliche Vorschriften**
+§ 47. Die im Verfahren nach diesem Bundesgesetz erforderlichen Eingaben, Beilagen und Vollmachten sind von den Stempel- und Rechtsgebühren des Bundes befreit. Diese Befreiung gilt jedoch nicht für die Anzeige gemäß § 4 Abs. 3.
 
 ## § 47a
 <!-- {"label":"§ 47a","id":"NOR12108796","since":"1994-07-01","amended_by":"BGBl. Nr. 314/1994"} -->
@@ -327,19 +273,19 @@ Abgabenrechtliche Vorschriften
 § 47a. Beihilfen, die auf Grund dieses Bundesgesetzes zum Zwecke der Arbeitsmarktförderung an Unternehmen gewährt werden, stellen kein Entgelt im Sinne des Umsatzsteuergesetzes 1972, BGBl. Nr. 223, dar.
 
 ## § 48
-<!-- {"label":"§ 48","id":"NOR40023566","since":"2002-01-01","amended_by":"BGBl. I Nr. 136/2001"} -->
+<!-- {"label":"§ 48","id":"NOR40029983","since":"2002-07-01","amended_by":"BGBl. I Nr. 68/2002"} -->
 
-Strafbestimmungen
-§ 48. (1) Wer eine auf Arbeitsmarktvermittlung gerichtete Tätigkeit ausübt, die gegen dieses Bundesgesetz (§ 9) oder andere gesetzliche Bestimmungen verstößt, begeht, sofern die Tat weder eine in die Zuständigkeit der Gerichte fallende noch eine nach dem Arbeitskräfteüberlassungsgesetz, BGBl. Nr. 196/1988, strafbare Handlung bildet, eine Verwaltungsübertretung und ist mit Geldstrafe von 726 € bis zu 3 600 €, im Wiederholungsfall von 1 450 € bis zu 7 260 € zu bestrafen.
+**Strafbestimmungen**
+§ 48. (1) Wer eine auf Arbeitsmarktvermittlung gerichtete Tätigkeit ausübt, die gegen dieses Bundesgesetz oder andere gesetzliche Bestimmungen verstößt, begeht, sofern die Tat weder eine in die Zuständigkeit der Gerichte fallende noch eine nach dem Arbeitskräfteüberlassungsgesetz, BGBl. Nr. 196/1988, strafbare Handlung bildet, eine Verwaltungsübertretung und ist mit Geldstrafe von 726 € bis zu 3 600 €, im Wiederholungsfall von 1 450 € bis zu 7 260 € zu bestrafen.
 (2) Die Eingänge aus den gemäß Abs. 1 verhängten Geldstrafen fließen dem Arbeitsmarktservice zu.
 
 ## § 49
-<!-- {"label":"§ 49","id":"NOR12095909","since":"1969-01-01"} -->
+<!-- {"label":"§ 49","id":"NOR40029985","since":"2002-07-01","amended_by":"BGBl. I Nr. 68/2002"} -->
 
 **Abschnitt VII**
 **Übergangsbestimmungen**
 **Weitergelten von Berechtigungen zur Arbeitsvermittlung**
-§ 49. Alle seit April 1945 vom Bundesministerium für soziale Verwaltung erteilten Genehmigungen zur Ausübung der gemeinnützigen oder erwerbsmäßigen Arbeitsvermittlung bleiben unter den erteilten Auflagen aufrecht. Alle sonstigen Berechtigungen zur Ausübung der Arbeitsvermittlung erlöschen drei Monate nach Inkrafttreten dieses Bundesgesetzes.
+§ 49. Gemeinnützige Einrichtungen, die am 30. Juni 2002 zur Durchführung der unentgeltlichen Arbeitsvermittlung berechtigt waren, dürfen die Arbeitsvermittlung ohne Anzeige gemäß § 4 Abs. 3 weiter ausüben.
 
 ## § 51a
 <!-- {"label":"§ 51a","id":"NOR40013485","since":"2000-12-30","amended_by":"BGBl. I Nr. 142/2000"} -->
