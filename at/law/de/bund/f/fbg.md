@@ -88,13 +88,17 @@ bei Gesellschaften mit beschränkter Haftung außerdem:
 - 6. Name und Geburtsdatum der Gesellschafter, gegebenenfalls ihre Firmenbuchnummer sowie ihre Stammeinlagen und die darauf geleisteten Einzahlungen.
 
 ## § 6
-<!-- {"label":"§ 6","id":"NOR12036749","since":"1993-07-01","amended_by":"BGBl. Nr. 458/1993"} -->
+<!-- {"label":"§ 6","id":"NOR12039223","since":"1998-01-01","amended_by":"BGBl. I Nr. 127/1997"} -->
 
-§ 6. Bei Erwerbs- und Wirtschaftsgenossenschaften sind ferner einzutragen:
+§ 6. (1) Bei Erwerbs- und Wirtschaftsgenossenschaften sind ferner einzutragen:
 - 1. das Datum des Genossenschaftsvertrags;
 - 2. die Höhe des Geschäftsanteils und des Haftungsbetrags sowie die Art der Haftung der Genossenschafter;
 - 3. die Art und Weise der von der Genossenschaft ausgehenden Bekanntmachungen;
-- 4. die Verschmelzung nach dem Genossenschaftsverschmelzungsgesetz.
+- 4. die Verschmelzung nach dem Genossenschaftsverschmelzungsgesetz;
+- 5. die Zugehörigkeit zu einem bestimmten Revisionsverband oder die Befreiung von der Verbandspflicht;
+- 6. die Durchführung der Revision und die Zeit, während welcher sie vorgenommen wurde, sowie der Tag der Einreichung eines Mängelberichts;
+- 7. der Abschlußstichtag sowie der Tag der Einreichung des Jahres- und Konzernabschlusses (§§ 277 bis 280 HGB), falls die Einreichung des Jahresabschlusses oder des Konzernabschlusses vorgeschrieben ist.
+(2) Eintragungen gemäß Abs. 1 Z 6 und 7 gelten als bekanntgemacht und müssen nicht veröffentlicht werden.
 
 ## § 7
 <!-- {"label":"§ 7","id":"NOR12035633","since":"1991-01-01"} -->
@@ -202,10 +206,10 @@ Allgemeines
 bleiben unberührt.
 
 ## § 22
-<!-- {"label":"§ 22","id":"NOR12039261","since":"1996-07-01","amended_by":"BGBl. I Nr. 10/1997"} -->
+<!-- {"label":"§ 22","id":"NOR12039224","since":"1998-01-01","amended_by":"BGBl. I Nr. 127/1997"} -->
 
 **Benachrichtigungen**
-§ 22. (1) Von allen Eintragungen ist das zuständige Finanzamt für Gebühren und Verkehrsteuern (in Vorarlberg das Finanzamt Feldkirch) zu benachrichtigen.
+§ 22. (1) Von allen Eintragungen ist das zuständige Finanzamt für Gebühren und Verkehrsteuern (in Vorarlberg das Finanzamt Feldkirch) zu benachrichtigen. Der Bundesminister für Justiz wird ermächtigt, nach Maßgabe der technischen und personellen Möglichkeiten sowie unter Bedachtnahme auf die wirtschaftliche Vertretbarkeit im Einvernehmen mit dem Bundesminister für Finanzen anzuordnen, daß diese Benachrichtigungen auf elektronischem Wege erfolgen; er kann hiebei zur Vereinfachung von Verwaltungsabläufen bestimmen, auf welche Daten die Benachrichtigungspflicht beschränkt wird und an welche Organisationseinheiten diese Daten zu übermitteln sind.
 (2) Die Sozialversicherungsanstalt der gewerblichen Wirtschaft ist zu benachrichtigen
 - a) von der Eintragung eines persönlich haftenden Gesellschafters einer Personengesellschaft des Handelsrechts oder einer Erwerbsgesellschaft sowie des Geschäftsführers einer Gesellschaft mit beschränkter Haftung und von der Löschung solcher Eintragungen, jeweils unter Anführung des Tages, an dem die Anmeldung bei Gericht eingelangt ist;
 - b) von der Eintragung eines Gesellschafters einer Gesellschaft mit beschränkter Haftung und der Löschung solcher Eintragungen;
