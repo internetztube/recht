@@ -403,7 +403,7 @@ innerhalb von jeweils fünf Jahren Fortbildungen mit einer Stundenanzahl von min
 (2) Über den Besuch einer Fortbildung ist vom Veranstalter eine Bestätigung auszustellen.
 
 ## § 34
-<!-- {"label":"§ 34","id":"NOR12142442","since":"1999-01-01"} -->
+<!-- {"label":"§ 34","id":"NOR40021263","since":"2002-01-01","amended_by":"BGBl. I Nr. 98/2001"} -->
 
 **4. Abschnitt**
 **Strafbestimmungen**
@@ -411,7 +411,7 @@ innerhalb von jeweils fünf Jahren Fortbildungen mit einer Stundenanzahl von min
 - 1. eine unter dieses Bundesgesetz fallende Tätigkeit ausübt, ohne hiezu berechtigt zu sein, oder jemand, der hiezu nicht berechtigt ist, zu einer derartigen Tätigkeit heranzieht oder
 - 2. eine Tätigkeit unter der in diesem Bundesgesetz festgelegten Berufsbezeichnung ausübt, ohne hiezu berechtigt zu sein, oder
 - 3. einer oder mehreren in § 4 Abs. 3 oder §§ 5, 6, 7, 8 und 15 enthaltenen Anordnungen oder Verboten zuwiderhandelt,
-begeht, sofern die Tat nicht den Tatbestand einer in die Zuständigkeit der Gerichte fallenden strafbaren Handlung bildet, eine Verwaltungsübertretung und ist mit Geldstrafe bis zu 50 000 S zu bestrafen.
+begeht, sofern die Tat nicht den Tatbestand einer in die Zuständigkeit der Gerichte fallenden strafbaren Handlung bildet, eine Verwaltungsübertretung und ist mit Geldstrafe bis zu 3 600 Euro zu bestrafen.
 (2) Der Versuch ist strafbar.
 
 ## § 35

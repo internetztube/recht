@@ -144,9 +144,9 @@ die Teilnehmer eines Systems sind und für die Erfüllung der finanziellen Verpf
 § 20. Die Oesterreichische Nationalbank hat die ihr gemäß § 75 Abs. 1 Z 9 KO und § 5 Abs. 1 Z 5 AO erstatteten Mitteilungen unverzüglich an die anderen Behörden gemäß Art. 6 Abs. 2 der Richtlinie 98/26/EG weiterzuleiten.
 
 ## § 21
-<!-- {"label":"§ 21","id":"NOR12057965","since":"1999-12-10"} -->
+<!-- {"label":"§ 21","id":"NOR40021101","since":"2002-01-01","amended_by":"BGBl. I Nr. 98/2001"} -->
 
-§ 21. Die Teilnehmer, einschließlich der indirekten Teilnehmer, jedes Systems haben sich der Oesterreichischen Nationalbank gegenüber als Teilnehmer oder als indirekte Teilnehmer zu deklarieren. Jede Änderung in der Teilnehmerschaft oder der indirekten Teilnehmerschaft ist vom jeweiligen Teilnehmer der Oesterreichischen Nationalbank unverzüglich mitzuteilen. Wer diese Mitteilungen unterläßt begeht eine Verwaltungsübertretung und ist von der Behörde mit Geldstrafe bis zu 300 000 S zu bestrafen.
+§ 21. Die Teilnehmer, einschließlich der indirekten Teilnehmer, jedes Systems haben sich der Oesterreichischen Nationalbank gegenüber als Teilnehmer oder als indirekte Teilnehmer zu deklarieren. Jede Änderung in der Teilnehmerschaft oder der indirekten Teilnehmerschaft ist vom jeweiligen Teilnehmer der Oesterreichischen Nationalbank unverzüglich mitzuteilen. Wer diese Mitteilungen unterläßt begeht eine Verwaltungsübertretung und ist von der Behörde mit Geldstrafe bis zu 21 800 Euro zu bestrafen.
 
 ## § 22
 <!-- {"label":"§ 22","id":"NOR12057966","since":"1999-12-10"} -->
