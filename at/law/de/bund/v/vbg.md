@@ -455,7 +455,13 @@ Vorschuß und Geldaushilfe
 - a) die im Abs. 2 angeführten Zeiten zur Gänze;
 - b) die sonstigen Zeiten zur Hälfte.
 (2) Gemäß Abs. 1 lit. a sind voranzusetzen:
-- 1. die Zeit, die in einer Beschäftigung mit mindestens der Hälfte des für Vollbeschäftigte vorgeschriebenen Ausmaßes entweder in einem Dienstverhältnis zu einer inländischen Gebietskörperschaft oder im Lehrberuf an einer inländischen öffentlichen Schule oder an einer mit Öffentlichkeitsrecht ausgestatteten inländischen Privatschule zurückgelegt worden ist;
+- 1. die Zeit, die in einer Beschäftigung mit mindestens der Hälfte des für Vollbeschäftigte vorgeschriebenen Ausmaßes
+  - a) in einem Dienstverhältnis zu einer inländischen Gebietskörperschaft oder
+  - b) im Lehrberuf
+    - aa) an einer inländischen öffentlichen Schule, Universität oder Hochschule oder
+    - bb) an der Akademie der bildenden Künste oder
+    - cc) an einer mit Öffentlichkeitsrecht ausgestatteten inländischen Privatschule
+zurückgelegt worden ist;
 - 2. die Zeit der Ableistung des Präsenzdienstes nach dem Wehrgesetz 1990, BGBl. Nr. 305, und des Zivildienstes nach dem Zivildienstgesetz 1986, BGBl. Nr. 679;
 - 3. die Zeit, in der der Vertragsbedienstete auf Grund des Heeresversorgungsgesetzes, BGBl. Nr. 27/1964, Anspruch auf eine Beschädigtenrente entsprechend einer Minderung der Erwerbsfähigkeit von mindestens 90 vH gehabt hat;
 - 4. die Zeit
@@ -463,28 +469,34 @@ Vorschuß und Geldaushilfe
   - b) der Gerichtspraxis (Rechtspraktikantenzeit),
   - c) der nach dem Ärztegesetz 1984, BGBl. Nr. 373, zur ärztlichen Berufsausübung vorgeschriebenen praktischen Tätigkeit an einer zugelassenen Ausbildungsstätte,
   - d) der Eignungsausbildung nach den §§ 2b bis 2d, soweit sie in einer Beschäftigung mit mindestens der Hälfte des für vollbeschäftigte Dienstnehmer vorgeschriebenen Ausmaßes zurückgelegt wurde,
-  - e) einer Tätigkeit oder Ausbildung bei einer inländischen Gebietskörperschaft, soweit auf sie die arbeitsmarktpolitischen Förderungsmaßnahmen des Arbeitsmarktförderungsgesetzes, BGBl. Nr. 31/1969, anzuwenden waren und diese Zeit in einer Beschäftigung mit mindestens der Hälfte des für vollbeschäftigte Dienstnehmer vorgeschriebenen Ausmaßes zurückgelegt wurde;
+  - e) einer Tätigkeit oder Ausbildung bei einer inländischen Gebietskörperschaft, soweit auf sie die arbeitsmarktpolitischen Förderungsmaßnahmen des Arbeitsmarktförderungsgesetzes, BGBl. Nr. 31/1969, anzuwenden waren und diese Zeit in einer Beschäftigung mit mindestens der Hälfte des für vollbeschäftigte Dienstnehmer vorgeschriebenen Ausmaßes zurückgelegt wurde,
+  - f) in einer Beschäftigung mit mindestens der Hälfte des für Vollbeschäftigte vorgeschriebenen Ausmaßes in einem Dienstverhältnis, das im Rahmen der Rechtsfähigkeit einer inländischen Universität oder Hochschule, der Akademie der bildenden Künste, der Akademie der Wissenschaften, der Österreichischen Nationalbibliothek oder einer sonstigen wissenschaftlichen Einrichtung gemäß Forschungsorganisationsgesetz, BGBl. Nr. 341/1981, oder eines Bundesmuseums eingegangen worden ist;
 - 5. die Zeit einer Verwendung oder Ausbildung, wenn sie für entsprechend eingestufte Beamte in der Anlage 1 des Beamten-Dienstrechtsgesetzes 1979, in einer Verordnung zu diesem Bundesgesetz oder in einer gemäß § 233 Abs. 4 BDG 1979 weiter anzuwendenden Rechtsvorschrift für die Verwendung des Beamten a) in einer der Verwendungsgruppen A,
 L PA oder L 1 über
 das Erfordernis der abgeschlossenen Hochschulbildung hinaus vorgeschrieben ist;
   - b) in einer der Verwendungsgruppen B, L 2b, K 1 oder K 2 über das Erfordernis der erfolgreichen Ablegung der Reifeprüfung an einer höheren Schule hinaus vorgeschrieben ist;
 ferner die nach der Erlangung des Reifezeugnisses einer höheren Schule für die Ausbildung zur Ablegung der Befähigungsprüfung für den Fremdsprachunterricht aufgewendeten Zeit, soweit sie ein Jahr nicht übersteigt;
-- 6. bei Vertragsbediensteten, die in die Entlohnungsgruppen a, b, l pa, l 1, l 2, k 1 oder k 2 aufgenommen werden, die Zeit des erfolgreichen Studiums an einer höheren Schule bis zu dem Zeitpunkt, an dem der Vertragsbedienstete den Abschluß dieser Ausbildung auf Grund der schulrechtlichen Vorschriften frühestens hätte erreichen können; mögliche schulrechtliche Ausnahmegenehmigungen sind nicht zu berücksichtigen. Als Zeitpunkt des möglichen Schulabschlusses ist bei Studien, die mit dem Schuljahr enden, der 30. Juni und bei Studien, die mit dem Kalenderjahr enden, der 31. Dezember anzunehmen;
+- 6. bei Vertragsbediensteten, die in die Entlohnungsgruppen a, b, l pa, l 1, l 2, k 1 oder k 2 aufgenommen werden, die Zeit des erfolgreichen Studiums
+  - a) an einer höheren Schule oder
+  - b) - solange der Vertragsbedienstete damals noch keine Reifeprüfung erfolgreich abgelegt hat - an einer Akademie für Sozialarbeit
+bis zu dem Zeitpunkt, an dem der Vertragsbedienstete den Abschluß dieser Ausbildung hätte erreichen können; mögliche schulrechtliche Ausnahmegenehmigungen sind nicht zu berücksichtigen. Als Zeitpunkt des möglichen Schulabschlusses ist bei Studien, die mit dem Schuljahr enden, der 30. Juni und bei Studien, die mit dem Kalenderjahr enden, der 31. Dezember anzunehmen;
 - 7. die Zeit eines abgeschlossenen Studiums an einer Akademie oder den Akademien verwandten Lehranstalt, das für den Vertragsbediensteten Aufnahmeerfordernis gewesen ist, sowie die zurückgelegte Berufspraxis, wenn sie nach den jeweils geltenden Prüfungsvorschriften für die Erlangung der Lehrbefähigung für eine Verwendung in der Entlohnungsgruppe l 2a 2 vorgeschrieben war, in beiden Fällen bis zum Höchstausmaß von insgesamt zwei Jahren, sofern jedoch das Studium lehrplanmäßig länger dauert, bis zum Höchstausmaß des lehrplanmäßig vorgesehenen Studiums;
-- 8. die Zeit eines abgeschlossenen Studiums an einer Universität (wissenschaftlichen Hochschule), Kunsthochschule oder einer staatlichen Kunstakademie, das für den Vertragsbediensteten Aufnahmeerfordernis gewesen ist,
+- 8. die Zeit eines abgeschlossenen Studiums an einer Universität (wissenschaftlichen Hochschule), Kunsthochschule oder einer staatlichen Kunstakademie, das für den Vertragsbediensteten in einer der Entlohnungsgruppen a, l pa oder l 1 oder für den Vertragsassistenten Aufnahmeerfordernis gewesen ist,
   - a) bei Studien, auf die die Bestimmungen des Allgemeinen Hochschul-Studiengesetzes, BGBl. Nr. 177/1966, und die nach ihm erlassenen besonderen Studiengesetze anzuwenden sind, bis zu der in den Studiengesetzen und Studienordnungen für die betreffende Studienrichtung oder den betreffenden Studienzweig vorgesehenen Studiendauer; hat der Vertragsbedienstete an das Diplomstudium, auf das bereits die Bestimmungen des Allgemeinen Hochschul-Studiengesetzes anzuwenden waren, das zugehörige Doktoratsstudium angeschlossen, und
     - aa) waren auf dieses Doktoratsstudium die Bestimmungen des Allgemeinen Hochschul-Studiengesetzes noch nicht anzuwenden oder
     - bb) wird die Dauer des Doktoratsstudiums in den neuen Studienvorschriften nicht genau festgelegt,
 so ist die tatsächliche Dauer des Doktoratsstudiums bis zum Höchstausmaß von einem Jahr für die Ermittlung des Vorrückungsstichtages zu berücksichtigen;
   - b) bei Studien, auf die die Bestimmungen des Allgemeinen Hochschul-Studiengesetzes und die nach ihm erlassenen besonderen Studiengesetze nicht anzuwenden sind, bis zu dem in der Anlage festgesetzten Höchstausmaß; zum Studium zählt auch die für die Erwerbung eines akademischen Grades erforderliche Vorbereitungszeit.
 Als Laufzeit des Sommersemesters ist die Zeit vom 1. Jänner bis zum 30. Juni, als Laufzeit des Wintersemesters ist die Zeit vom 1. Juli bis zum 31. Dezember anzusehen. Wurde das Studium mit einem Trimester begonnen, so ist als Beginn des Studiums, wenn das erste Trimester ein Sommer- oder Herbsttrimester war, der 1. Juli, wenn das erste Trimester ein Wintertrimester war, der 1. Jänner des betreffenden Jahres anzusehen.
-(3) Zeiten gemäß Abs. 1 lit. b, in denen der Vertragsbedienstete eine Tätigkeit ausgeübt oder ein Studium betrieben hat, können mit Zustimmung des Bundeskanzlers und des Bundesministers für Finanzen im öffentlichen Interesse insoweit zur Gänze berücksichtigt werden, als die Tätigkeit oder das Studium für die erfolgreiche Verwendung des Vertragsbediensteten von besonderer Bedeutung ist. Soweit solche Zeiten bereits im unmittelbar vorangegangenen Bundesdienstverhältnis nach dem ersten Satz oder nach einer gleichartigen Bestimmung einer anderen Rechtsvorschrift zur Gänze berücksichtigt worden sind und der Vertragsbedienstete nach wie vor die hiefür maßgebende Verwendung ausübt, sind diese Zeiten zur Gänze zu berücksichtigen; eine solche Maßnahme bedarf nicht der Zustimmung des Bundeskanzlers und des Bundesministers für Finanzen.
+(3) Zeiten gemäß Abs. 1 lit. b, in denen der Vertragsbedienstete eine Tätigkeit ausgeübt oder ein Studium betrieben hat, können mit Zustimmung des Bundeskanzlers im öffentlichen Interesse insoweit zur Gänze berücksichtigt werden, als die Tätigkeit oder das Studium für die erfolgreiche Verwendung des Vertragsbediensteten von besonderer Bedeutung ist. Solche Zeiten sind jedoch ohne Zustimmung des Bundeskanzlers zur Gänze zu berücksichtigen,
+- 1. soweit sie bereits im unmittelbar vorangegangenen Bundesdienstverhältnis nach dem ersten Satz oder nach einer gleichartigen Bestimmung einer anderen Rechtsvorschrift zur Gänze berücksichtigt worden sind und
+- 2. der Vertragsbedienstete bei Beginn des nunmehrigen Dienstverhältnisses nach wie vor die hiefür maßgebende Verwendung ausübt.
 (4) Zeiträume, in die die nachstehend angeführten Zeiten fallen, sind von einer Voransetzung nach Abs. 1 ausgeschlossen:
 - 1. die Zeit, die gemäß Abs. 2 Z 1 zu berücksichtigen wäre, wenn der Vertragsbedienstete auf Grund einer solchen Beschäftigung einen Ruhegenuß bezieht, es sei denn, daß der Ruhegenuß nach den hiefür geltenden Bestimmungen wegen des bestehenden vertraglichen Dienstverhältnisses zum Bund zur Gänze ruht oder infolge der Berücksichtigung der Dienstzeit für die Ermittlung des Vorrückungsstichtages ruhen würde;
 - 2. die Dienstzeit in einem öffentlichen Dienstverhältnis, soweit sie nach den Vorschriften, die für dieses Dienstverhältnis gegolten haben, für die Vorrückung in höhere Bezüge nicht wirksam gewesen ist; diese Bestimmung ist auf Karenzurlaube nach den §§ 15 bis 15b und 15d MSchG oder nach den §§ 2 bis 5 und 9 des Eltern-Karenzurlaubsgesetzes (EKUG), BGBl. Nr. 651/1989, nicht und auf sonstige Karenzurlaube mit der Maßgabe anzuwenden, daß diese Zeiten zur Hälfte für die Ermittlung des Vorrückungsstichtages unter sinngemäßer Anwendung des Abs. 6 zu berücksichtigen sind, soweit für diese Zeiten keine anderen Ausschlußgründe nach diesem Absatz vorliegen;
 - 3. die Zeit, die im Zustand der Ämterunfähigkeit zurückgelegt worden ist.
 (5) Aus berücksichtigungswürdigen Gründen kann das zuständige Bundesministerium im Einvernehmen mit dem Bundeskanzleramt Nachsicht von den Ausschlußbestimmungen des Abs. 4 Z 2 und 3 gewähren.
-(6) Die im Abs. 2 Z 1 und 4 lit. d und e angeführten Zeiten sind in dem Ausmaß voranzusetzen, in dem sie im Falle einer Überstellung aus der entsprechenden niedrigeren Entlohnungsgruppe in die höhere Entlohnungsgruppe gemäß § 15 für die Vorrückung anrechenbar wären, wenn sie
+(6) Die im Abs. 2 Z 1 und 4 lit. d bis f angeführten Zeiten sind in dem Ausmaß voranzusetzen, in dem sie im Falle einer Überstellung aus der entsprechenden niedrigeren Entlohnungsgruppe in die höhere Entlohnungsgruppe gemäß § 15 für die Vorrückung anrechenbar wären, wenn sie
 - 1. in den Fällen, in denen das gegenwärtige Dienstverhältnis in einer der Entlohnungsgruppen l 2a begonnen hat, vor Erfüllung des Erfordernisses der erfolgreichen Absolvierung einer Akademie oder den Akademien verwandten Lehranstalt oder eines Erfordernisses liegen, das dieses Erfordernis ersetzt oder an seine Stelle tritt;
 - 2. in den Fällen, in denen das gegenwärtige Dienstverhältnis in den Entlohnungsgruppen a, l pa oder l 1 begonnen hat, vor der Erfüllung des für entsprechend eingestufte Beamte vorgeschriebenen Ernennungserfordernisses der abgeschlossenen Hochschulbildung oder der Erfüllung eines Ernennungserfordernisses liegen, das bei entsprechend eingestuften Beamten das erstgenannte Ernennungserfordernis ersetzt oder an seine Stelle tritt;
 - 3. in den Fällen der Z 1 und 2 zwar nach der Erfüllung der angeführten Erfordernisse liegen, aber in einer Einstufung zurückgelegt worden sind, die der Entlohnungsgruppe, in der das gegenwärtige Dienstverhältnis begonnen hat, nicht mindestens gleichwertig ist.
@@ -826,8 +838,20 @@ das Dienstverhältnis kündigt.
 (3b) Abweichend vom Abs. 2 gebührt eine Abfertigung einem Vertragsbediensteten auch dann, wenn das Dienstverhältnis
 - 1. mindestens zehn Jahre ununterbrochen gedauert hat und
   - a) bei Männern nach der Vollendung des 65. Lebensjahres, bei Frauen nach der Vollendung des 60. Lebensjahres oder
-  - b) wegen der Inanspruchnahme der vorzeitigen Alterspension bei langer Versicherungsdauer aus einer gesetzlichen Pensionsversicherung durch den Vertragsbediensteten gekündigt wird oder
-- 2. wegen Inanspruchnahme einer Pension aus einem Versicherungsfall der geminderten Arbeitsfähigkeit aus einer gesetzlichen Pensionsversicherung durch den Vertragsbediensteten gekündigt wird.
+  - b) wegen der Inanspruchnahme der vorzeitigen Alterspension bei langer Versicherungsdauer aus einer gesetzlichen Pensionsversicherung oder
+- 2. wegen Inanspruchnahme
+  - a) einer Pension aus einem Versicherungsfall der geminderten Arbeitsfähigkeit aus einer gesetzlichen Pensionsversicherung oder
+  - b) einer vorzeitigen Alterspension wegen geminderter Arbeitsfähigkeit aus einer gesetzlichen Pensionsversicherung
+durch den Vertragsbediensteten gekündigt wird.
+(3c) Abweichend vom Abs. 2 gebührt einem Vertragsbediensteten eine Abfertigung auch dann, wenn das Dienstverhältnis mindestens zehn Jahre ununterbrochen gedauert hat und er wegen Inanspruchnahme einer Gleitpension aus einer gesetzlichen Pensionsversicherung das Dienstverhältnis
+- 1. kündigt oder
+- 2. mit einem im § 253c Abs. 2 ASVG genannten verminderten Arbeitszeitausmaß fortsetzt.
+Der Anspruch auf Abfertigung gemäß Z 2 entsteht mit dem Zeitpunkt der Herabsetzung der Arbeitszeit.
+(3d) Hat der Vertragsbedienstete eine Abfertigung gemäß Abs. 3c erhalten, sind die bis zum Zeitpunkt des Wirksamwerdens der Gleitpension zurückgelegten Dienstzeiten für einen weiteren Abfertigungsanspruch nicht zu berücksichtigen.
+(3e) Hat eine Abfertigung gemäß Abs. 3c das nach Abs. 4 mögliche Höchstausmaß erreicht, so entsteht ab dem Zeitpunkt des Wirksamwerdens der Gleitpension kein weiterer Abfertigungsanspruch. In allen übrigen Fällen entsteht ein weiterer Abfertigungsanspruch nur insoweit, als
+- 1. die Anzahl der der Abfertigung zugrundegelegten Monatsentgelte (samt allfälligen Haushaltszulagen) anläßlich der Inanspruchnahme der Gleitpension und
+- 2. die Anzahl der der Abfertigung zugrundegelegten Monatsentgelte (samt allfälligen Haushaltszulagen) anläßlich der Beendigung der Inanspruchnahme der Gleitpension
+zusammen das nach Abs. 4 mögliche Höchstausmaß nicht übersteigen.
 (4) Die Abfertigung beträgt nach einer Dauer des Dienstverhältnisses von
 3 Jahren das Zweifache,
 5 Jahren das Dreifache,
@@ -1514,11 +1538,20 @@ Verweisungen auf andere Bundesgesetze
 ## § 72a
 <!-- {"label":"§ 72a","id":"NOR12107429","since":"1993-07-01","amended_by":"BGBl. Nr. 518/1993"} -->
 
-Übergangsbestimmung zu § 26
+Übergangsbestimmungen zu § 26
 § 72a. (1) Für Vertragslehrer, die sich am 1. September 1992 in einem Bundesdienstverhältnis befinden, ist auf deren Antrag der Vorrückungsstichtag gemäß § 26 neu festzusetzen, wenn dieser Vorrückungsstichtag unter Anwendung der Anlage 1 Z 23.1 Abs. 2 BDG 1979 in der ab 1. September 1992 geltenden Fassung in Verbindung mit § 40 Abs. 2 günstiger ist als der auf Grund der bisherigen Bestimmungen geltende Vorrückungsstichtag.
 (2) Diese Maßnahme wird wirksam:
 - 1. mit 1. September 1992, wenn der Antrag vor Ablauf des Jahres 1992 gestellt wird,
 - 2. mit dem auf die Antragstellung folgenden Monatsersten, wenn der Antrag später gestellt wird.
+
+## § 72b
+<!-- {"label":"§ 72b","id":"NOR12107430","since":"1993-07-01","amended_by":"BGBl. Nr. 518/1993"} -->
+
+§ 72b. (1) Wurde ein früheres Bundesdienstverhältnis des Vertragsbediensteten wegen Ausgliederung der Einrichtung, an der er tätig war, aus dem Bund beendet und hat der Vertragsbedienstete im Rahmen eines Dienstverhältnisses weiterhin an derselben Einrichtung Dienst versehen, so ist die Zeit dieses späteren Dienstverhältnisses bei der Festsetzung des Vorrückungsstichtages wie eine Dienstzeit zu einer inländischen Gebietskörperschaft zu behandeln.
+(2) Eine Berücksichtigung nach Abs. 1 ist ausgeschlossen, wenn
+- 1. dem Vertragsbediensteten aus Anlaß der Ausgliederung die Möglichkeit eingeräumt worden ist, seinen Dienst an der ausgegliederten Einrichtung weiterhin im Rahmen eines Bundesdienstverhältnisses auszuüben, und er sich für die Beendigung des Bundesdienstverhältnisses entschieden hat oder
+- 2. der Vertragsbedienstete nicht innerhalb von drei Jahren nach Beendigung dieses Bundesdienstverhältnisses ein Dienstverhältnis zu einer inländischen Gebietskörperschaft eingegangen ist oder
+- 3. der Vertragsbedienstete beim Ausscheiden aus dem Bundesdienst eine Abfertigung erhalten und diese dem Bund nicht zurückgezahlt hat.
 
 ## § 73
 <!-- {"label":"§ 73","id":"NOR12105584","since":"1991-01-01","amended_by":"BGBl. Nr. 277/1991"} -->
