@@ -1980,6 +1980,15 @@ Es gliedert sich in drei Abteilungen:
 (3) Wurde jedoch ein Betrag eingezahlt, für den der Zahlungsgrund nicht feststeht, so hat der Rechnungsführer die erforderlichen Erhebungen zu pflegen. Sind solche Beträge zurückzuzahlen, so ist nach Abs. 2 vorzugehen.
 (4) Im übrigen sind für die Führung der Amtsrechnung und des Geldbuches die Bestimmungen des 4. Kapitels sinngemäß anzuwenden.
 
+## § 224
+<!-- {"label":"§ 224","id":"NOR12004069","since":"1988-06-01","amended_by":"BGBl. Nr. 267/1988"} -->
+
+§ 224. Einleitung der Eintreibung.
+(1) Die Einbringungsstelle hat das Einlangen der im Kostenvorschreibungsbuch eingetragenen Beträge zu überwachen. Nach fruchtlosem Ablauf der Zahlungsfrist hat sie die ordnungsgemäße Zustellung des Zahlungsauftrages zu prüfen und die zwangsweise Eintreibung namens des Bundesschatzes beim Zahlungspflichtigen einzuleiten.
+(2) Von der Eintreibung ist abzusehen, wenn der einzutreibende Betrag 2 S nicht übersteigt. Diese Kleinbeträge sind am Ende eines jeden Jahres im Kostenvorschreibungsbuch zu löschen (§ 227 Abs. 1 lit. b), sofern seit der Abfertigung des Zahlungsauftrages bereits ein Monat verstrichen ist. Auf Geldstrafen finden die vorstehenden Bestimmungen keine Anwendung.
+(3) Zum Zwecke der Eintreibung hat die Einbringungsstelle einen Exekutionsantrag unter Anschluß des mit der Bestätigung der Vollstreckbarkeit versehenen Zahlungsauftrages (§ 220 Abs. 3) und eines Erlagscheines der Einbringungsstelle dem zuständigen Exekutionsgericht zu übermitteln. Die Wahl des Exekutionsmittels bleibt der Einbringungsstelle überlassen. Von einer Exekution durch zwangsweise Pfandrechtsbegründung ist bei Einbringung von Beträgen unter 50 S abzusehen. Eine Zwangsverwaltung oder Zwangsversteigerung von Liegenschaften ist nur zu beantragen, wenn deren Durchführung im Hinblick auf die Höhe des einzutreibenden Betrages und sonstige Umstände nicht unzweckmäßig ist.
+(4) (Anm.: aufgehoben durch Art. I Z 1, BGBl. Nr. 267/1988).
+
 ## § 225
 <!-- {"label":"§ 225","id":"NOR12004070","since":"1953-01-01"} -->
 
@@ -2163,6 +2172,20 @@ Im Strafverfahren sind die durch die Beschlagnahme von Sachen, insbesondere von 
 (5) Bei Bestimmung der Ersatzbeträge sind Zeiträume, die weniger als sechs Stunden betragen, unberücksichtigt zu lassen, größere Bruchteile eines Tages aber als ganze Tage zu rechnen. Geht eine nicht auf die Strafe angerechnete Verwahrungs- oder Untersuchungshaft unmittelbar in die Strafhaft über, so ist der Ersatzbetrag für den Tag, an dem die Strafhaft beginnt, nach dem für die Kosten der Vollstreckung von Freiheitsstrafen aufgestellten Satz zu bemessen.
 (6) Für die Berechnung der Ersatzbeträge sind, soweit nicht ausdrücklich etwas anderes bestimmt ist, ausschließlich die im Zeitpunkt ihrer gerichtlichen Bestimmung in Geltung stehenden Vergütungssätze maßgebend.
 (7) Die mit der Beförderung des Verurteilten in das Arbeitshaus verbundenen Kosten werden von Fall zu Fall festgestellt.
+
+## § 241
+<!-- {"label":"§ 241","id":"NOR12004086","since":"1988-06-01","amended_by":"BGBl. Nr. 267/1988"} -->
+
+**§ 241. Bestimmung und Einbringung der Kosten der Verwahrungs- und Untersuchungshaft, der Kosten des Strafvollzuges und der Unterbringung in einem Arbeitshaus.**
+(1) Die Kosten der Verwahrungs- und Untersuchungshaft sind auf Grund der im Akt enthaltenen Angaben über Beginn und Ende der Haft und auf Grund der hierüber allenfalls vom Leiter des Gefangenhauses eingeholten Auskunft nach den Vergütungssätzen des § 240 vom Kostenbeamten zu bestimmen.
+(2) Die zu ersetzenden Kosten des Vollzuges von Freiheitsstrafen, die auf Grund der allgemeinen Strafgesetze verhängt worden sind, einschließlich der Kosten der Vorführung zum Strafantritt, sind in der Regel (§ 242), wenn die Kosten des Strafverfahrens nicht für uneinbringlich erklärt worden sind, auf Grund der Berichte über den Strafvollzug (§ 605) nach Verbüßung der Strafe, im Falle einer bedingten Entlassung nach dieser, wenn aber die Freiheitsstrafe ein Jahr übersteigt, nach und nach für je ein Jahr und sodann nach Verbüßung dar Strafe oder nach der bedingten Entlassung im Sinne des 1. und 2. Kapitels zu bestimmen und einzubringen.
+(3) Die Kosten der Vollstreckung von anderen als Freiheitsstrafen sind vom Rechnungsführer sogleich nach ihrer Auszahlung der Geschäftsabteilung mitzuteilen, die ihre Bestimmung und Einhebung zu veranlassen hat.
+(4) Wenn es zweckmäßig ist und ohne Gefährdung der Einbringung geschehen kann, ist die Einbringung der Kosten des Strafverfahrens mit der Einbringung der Kosten des Strafvollzuges, insbesondere der Vollstreckung kurzer Freiheitsstrafen, zu verbinden.
+(5) Die Bestimmungen des Abs. 1 gelten dem Sinne nach für die Kosten der Unterbringung in einem Arbeitshaus (§ 240 Abs. 3 lit. c, Abs. 4 lit. c) und für die Kosten der Beförderung des Verurteilten in das Arbeitshaus (§ 240 Abs. 7).
+(6) Die Geschäftsabteilung hat die Fristen für die Bestimmung der Kosten des Strafvollzuges im Kalender zu überwachen.
+(7) Zum Ersatz von Haftkosten sind auch, soweit die Exekution zulässig ist, Pensionen und Renten aus der Sozialversicherung und nach den Versorgungsgesetzen sowie Unterstützungsbeträge, die einem Verhafteten während der Haft angewiesen worden sind, zu verwenden. Werden einem gerichtlichen Gefangenhaus, einer Strafanstalt (Sonderanstalt) oder einem Arbeitshaus für einen Gefangenen oder Insassen Geldbeträge oder andere Gegenstände, auf die zur Hereinbringung des Kostenersatzes gegriffen werden darf, übergeben, so hat das gerichtliche Gefangenhaus, die Strafanstalt (Sonderanstalt) oder das Arbeitshaus hievon das erkennende Gericht zu benachrichtigen und diese Gegenstände bis zur Entscheidung des Gerichtes zurückzubehalten, sofern der Wert dieser Gegenstände insgesamt die Pfändungsfreigrenze nach § 5 Abs. 1 Z 1 LPfG um mindestens die Hälfte übersteigt.
+(8) Strafkostenersätze dürfen nur insoweit eingetrieben werden, als dadurch weder der notdürftige Unterhalt des Ersatzpflichtigen und der Personen, zu deren Unterhalt ihn das Gesetz verpflichtet, noch die Erfüllung der aus der strafbaren Handlung entspringenden Pflicht zur Schadensgutmachung gefährdet wird (§ 391 Abs. 1 StPO.).
+(9) Die Bestimmungen der Abs. 6 bis 8 finden dem Sinne nach auf die Ersatzbeträge für die Kosten der Unterbringung in einem Arbeitshaus Anwendung.
 
 ## § 242
 <!-- {"label":"§ 242","id":"NOR12004087","since":"1953-01-01"} -->
@@ -5416,6 +5439,15 @@ ersichtlich zu machen.
 (1) Bei der Bestimmung des Haftraumes, in dem ein Gefangener unterzubringen ist, hat der Leiter des Gefangenhauses nach den bestehenden Vorschriften sowie nach den vom Gerichtsvorsteher oder von dem mit der Strafsache befaßten Richter allenfalls getroffenen Anordnungen vorzugehen.
 (2) Personen, die an derselben strafbaren Handlung beteiligt sind, müssen während der Untersuchungshaft gesondert verwahrt werden. Das gleiche gilt für alle Gefangenen, bei denen die Besorgnis besteht, daß sie sich über ein Strafverfahren, einen Fluchtversuch oder die Verübung einer strafbaren Handlung verabreden könnten.
 (3) Der Haftraum, in dem ein Untersuchungsgefangener verwahrt wird, ist im Übernahmsbericht anzuführen. Jede Versetzung eines Untersuchungsgefangenen in einen anderen Haftraum ist dem mit der Strafsache befaßten Richter anzuzeigen.
+
+## § 631
+<!-- {"label":"§ 631","id":"NOR12004476","since":"1988-06-01"} -->
+
+§ 631. Verwahrnisse der Gefangenen.
+(1) Für jeden Gefangenen, dem bei der Aufnahme in das Gefangenhaus Sachen abgenommen werden oder für den später Sachen im Gefangenhaus erlegt werden, die ihm während der Haft nicht ausgefolgt werden können, ist ein Standblatt anzulegen. Die Standblätter sind mit Nummern zu versehen, die den Postzahlen des Gefangenenvormerkes entsprechen, und nach diesen Nummern geordnet aufzubewahren.
+(2) In jedem Standblatt sind anzuführen: der Vor- und Zuname des Gefangenen, die in Verwahrung genommenen Gegenstände, der Tag der Übernahme und bei Gegenständen, die für den Gefangenen erlegt worden sind, die Bezeichnung des Erlegers, ferner der Ort der Aufbewahrung, der Tag der Ausfolgung und die Person oder Stelle, an welche die Gegenstände ausgefolgt worden sind.
+(3) Der Gefangene und die Aufsichtsperson, die die Durchsuchung seiner Person und seiner Kleider vorgenommen oder ihr beigewohnt hat, haben die Richtigkeit und Vollständigkeit der dem Gefangenen abgenommenen Gegenstände durch ihre Unterschrift auf dem Standblatt zu bestätigen. Dem Gefangenen ist auf Verlangen eine schriftliche Empfangsbestätigung auszustellen.
+(4) Bei Untersuchungsgefangenen sind die ihnen abgenommenen Gegenstände auf dem Übernahmsbericht (§ 628 Abs. 1) kurz anzuführen oder dem Gericht durch Vorlegung einer Abschrift des im Standblatt enthaltenen Verzeichnisses bekanntzugeben. Der mit der Strafsache befaßte Richter hat das Verzeichnis zu prüfen. Sind darin Gegenstände angeführt, dir als Beweismittel zu behandeln sind, dem Verfall unterliegen oder wegen ihrer Bedenklichkeit (§ 375 StPO.) in gerichtliche Verwahrung zu nehmen sind, so hat er ihre Verwahrung nach den für die Verwahrung von Beweisgegenständen geltenden Vorschriften (§§ 609 bis 619) zu verfügen. Befinden sich unter den Verwahrnissen eines Gefangenen Bargeld oder andere Wertgegenstände, die zur Sicherung eines allfälligen Anspruches des Bundes auf Ersatz der Kosten des Strafverfahrens oder auf Zahlung einer Geldstrafe dienen können (§ 5 Abs. 2 GEG. 1962); so hat der Richter anzuordnen, daß sie ohne Bewilligung des Gerichtes nicht ausgefolgt werden dürfen.
 
 ## § 632
 <!-- {"label":"§ 632","id":"NOR12004477","since":"1953-01-01"} -->
