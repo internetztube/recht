@@ -479,6 +479,11 @@ Revision und Rekurs an den Obersten Gerichtshof
 § 47. (1) Die Rekursbeschränkungen des § 528 Abs. 1 Z 1 und 5 ZPO gelten nicht.
 (2) In besonderen Feststellungsverfahren nach § 54 Abs. 1 sowie in Verfahren über wiederkehrende Leistungen in Sozialrechtssachen und über vertragliche Ruhegenüsse ist der § 528 Abs. 2 ZPO nicht anzuwenden.
 
+## § 48
+<!-- {"label":"§ 48","id":"NOR12011308","since":"1987-01-01"} -->
+
+§ 48. Bestätigt der Oberste Gerichtshof das Urteil (den Beschluß) des Berufungs-(Rekurs)gerichts und erachtet er dessen Begründung für zutreffend, so reicht es aus, wenn er auf deren Richtigkeit hinweist; im übrigen bleibt der § 510 Abs. 3 ZPO unberührt.
+
 ## § 49
 <!-- {"label":"§ 49","id":"NOR12011309","since":"1987-01-01"} -->
 
