@@ -135,11 +135,11 @@ language_status: "official"
 (3) Dem Arbeitsinspektorat steht das Recht der Berufung gegen Bescheide sowie des Einspruches gegen Strafverfügungen zu.
 
 ## § 12
-<!-- {"label":"§ 12","id":"NOR12106834","since":"1993-04-01"} -->
+<!-- {"label":"§ 12","id":"NOR12113077","since":"1997-07-01","amended_by":"BGBl. I Nr. 63/1997"} -->
 
 **Beteiligung der Arbeitsinspektion an Verwaltungsverfahren**
 § 12. (1) In Verwaltungsverfahren in Angelegenheiten, die den Arbeitnehmerschutz berühren, ist das zuständige Arbeitsinspektorat (§ 15 Abs. 7) Partei.
-(2) Findet eine mündliche Verhandlung statt, so ist das Arbeitsinspektorat zu laden und sind ihm die zur Beurteilung der Sachlage notwendigen Unterlagen mindestens zwei Wochen vor dem Verhandlungstag zu übersenden. Hat das Arbeitsinspektorat an der Verhandlung nicht teilgenommen, so sind ihm auf Verlangen die Verhandlungsakten vor Erlassung des Bescheides zur Stellungnahme zu übersenden. Das Verlangen auf Aktenübersendung ist binnen einer Woche ab dem Verhandlungstag zu stellen. Das Arbeitsinspektorat hat seine Stellungnahme ohne Verzug, längstens jedoch binnen vier Wochen, unter Rückstellung der Verhandlungsakten abzugeben.
+(2) Findet eine mündliche Verhandlung statt, so ist das Arbeitsinspektorat zu laden und sind ihm die zur Beurteilung der Sachlage notwendigen Unterlagen mindestens zwei Wochen vor dem Verhandlungstag zu übersenden. Hat das Arbeitsinspektorat an der Verhandlung nicht teilgenommen, so sind ihm auf Verlangen Kopien der Verhandlungsakten vor Erlassung des Bescheides zur Stellungnahme zu übersenden. Das Verlangen auf Übersendung ist binnen drei Tagen ab dem Verhandlungstag zu stellen. Das Arbeitsinspektorat hat seine Stellungnahme ohne Verzug, längstens jedoch binnen zwei Wochen, abzugeben.
 (3) Abs. 2 zweiter bis letzter Satz gilt nicht für das Verfahren der unabhängigen Verwaltungssenate.
 (4) Dem Arbeitsinspektorat steht das Recht der Berufung zu.
 (5) In Berufungsverfahren ist auch dem Bundesminister für Arbeit und Soziales vor Erlassung des Bescheides Gelegenheit zur Stellungnahme zu geben, wenn Berufungsbehörde ein Bundesminister ist.
