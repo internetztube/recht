@@ -65,7 +65,7 @@ besitzen und
 (4) Der zuständige Bundesminister kann den Teilnehmer jederzeit ohne Begründung von der weiteren Teilnahme an der Eignungsausbildung ausschließen.
 
 ## § 2c
-<!-- {"label":"§ 2c","id":"NOR40013526","since":"2001-01-01","amended_by":"BGBl. I Nr. 142/2000"} -->
+<!-- {"label":"§ 2c","id":"NOR40013544","since":"2002-01-01","amended_by":"BGBl. I Nr. 142/2000"} -->
 
 § 2c. (1) Durch die Teilnahme an der Eignungsausbildung wird kein Dienstverhältnis begründet.
 (2) Dem Teilnehmer an der Eignungsausbildung gebührt für die Dauer der ordnungsgemäßen Teilnahme ein Ausbildungsbeitrag. Dieser Ausbildungsbeitrag beträgt monatlich in der Ausbildung
@@ -276,7 +276,7 @@ Entlohnungsgruppe d = mittlerer Dienst,
 Entlohnungsgruppe e = Hilfsdienst.
 
 ## § 11
-<!-- {"label":"§ 11","id":"NOR40013527","since":"2001-01-01","amended_by":"BGBl. I Nr. 142/2000"} -->
+<!-- {"label":"§ 11","id":"NOR40013545","since":"2002-01-01","amended_by":"BGBl. I Nr. 142/2000"} -->
 
 Monatsentgelt des Entlohnungsschemas I
 § 11. (1) Das Monatsentgelt des vollbeschäftigten Vertragsbediensteten des Entlohnungsschemas I beträgt:
@@ -330,7 +330,7 @@ der Verwendungsgruppe P 5 die Entlohnungsgruppe p 5.
 § 4 Abs. 4 des Beamten-Dienstrechtsgesetzes 1979 gilt sinngemäß.
 
 ## § 14
-<!-- {"label":"§ 14","id":"NOR40013528","since":"2001-01-01","amended_by":"BGBl. I Nr. 142/2000"} -->
+<!-- {"label":"§ 14","id":"NOR40013546","since":"2002-01-01","amended_by":"BGBl. I Nr. 142/2000"} -->
 
 Monatsentgelt des Entlohnungsschemas II
 § 14. (1) Das Monatsentgelt des vollbeschäftigten Vertragsbediensteten des Entlohnungsschemas II beträgt:
@@ -429,7 +429,7 @@ Anfall und Einstellung des Entgeltes
 (5) Die Bestimmungen der Abs. 1 bis 4 sind auf die Kinderzulage sinngemäß anzuwenden.
 
 ## § 18
-<!-- {"label":"§ 18","id":"NOR12117464","since":"1999-08-01","amended_by":"BGBl. I Nr. 127/1999"} -->
+<!-- {"label":"§ 18","id":"NOR12117465","since":"2002-01-01","amended_by":"BGBl. I Nr. 127/1999"} -->
 
 Auszahlung
 § 18. (1) Das Monatsentgelt und die Kinderzulage sind für den Kalendermonat zu berechnen und am 15. jedes Monats oder, wenn dieser Tag kein Arbeitstag ist, am vorhergehenden Arbeitstag für den laufenden Kalendermonat, spätestens aber am Ende des Dienstverhältnisses auszuzahlen.
@@ -476,21 +476,21 @@ Auf die in Z 2 angeführte Obergrenze von fünf Jahren zählen auch Zeiten in fr
 (2) Abweichend vom Abs. 1 entfällt bei einem nicht vollbeschäftigten Vertragsbediensteten des Entlohnungsschemas v jener Teil der Funktionszulage oder des fixen Monatsentgelts, mit dem zeit- und mengenmäßige Mehrleistungen abgegolten werden. Dieser Entfall tritt nicht ein, wenn der Vertragsbedienstete in einem Ausmaß zu zeitlichen Mehrleistungen herangezogen wird, daß er mit seiner gesamten Dienstleistung die im betreffenden Kalendermonat für Vollbeschäftigung vorgesehene Dienstzeit überschreitet.
 
 ## § 22
-<!-- {"label":"§ 22","id":"NOR40010493","since":"2000-08-12","amended_by":"BGBl. I Nr. 94/2000"} -->
+<!-- {"label":"§ 22","id":"NOR40013547","since":"2002-01-01","amended_by":"BGBl. I Nr. 142/2000"} -->
 
 Nebengebühren, Zulagen und Vergütungen
-§ 22. (1) Für die Nebengebühren gelten die einschlägigen Bestimmungen für die Bundesbeamten sinngemäß. Die Jubiläumszuwendung für den teilbeschäftigten Vertragsbediensteten ist jedoch nach jenem Teil des seiner Einstufung entsprechenden Monatsentgeltes (und der Kinderzulage) zu bemessen, der seinem durchschnittlichen Beschäftigungsausmaß in seinem bisherigen Dienstverhältnis entspricht. § 15a, § 16 Abs. 8 und § 17 Abs. 5 des Gehaltsgesetzes 1956 sind auf alle Fälle von Teilbeschäftigungen anzuwenden.
+§ 22. (1) Für die Nebengebühren gelten die einschlägigen Bestimmungen für die Bundesbeamten sinngemäß. Die Jubiläumszuwendung für den teilbeschäftigten Vertragsbediensteten ist jedoch nach jenem Teil des seiner Einstufung entsprechenden Monatsentgeltes (und der Kinderzulage) zu bemessen, der seinem durchschnittlichen Beschäftigungsausmaß in seinem bisherigen Dienstverhältnis entspricht. § 15a, § 16 Abs. 8 und § 17 Abs. 6 des Gehaltsgesetzes 1956 sind auf alle Fälle von Teilbeschäftigungen anzuwenden.
 (2) Den Vertragsbediensteten des Entlohnungsschemas I und des
 Entlohnungsschemas II gebührt eine Verwaltungsdienstzulage. Sie
 beträgt
 ---------------------------+----------------------+---------------
-in der Entlohnungsgruppe I Entlohnungsstufe I Schilling
+in der Entlohnungsgruppe I Entlohnungsstufe I Euro
 ---------------------------I----------------------I---------------
 p 1 bis p 5, e, d, c, b I I
----------------------------I----------------------I 1 693
+---------------------------I----------------------I 124,1
 a I 1 bis 8 I
 ---------------------------I----------------------I----------------
-a I ab 9 I 2 152
+a I ab 9 I 157,6
 (3) Ein Anspruch auf Verwaltungsdienstzulage besteht nicht für Zeiträume, für die ein Anspruch auf die Heeresdienstzulage nach § 85 besteht.
 (4) Für den Anspruch auf Omnibuslenkerzulage, Pflegedienstzulage und Pflegedienst-Chargenzulage gelten die einschlägigen gesetzlichen Bestimmungen für die Bundesbeamten sinngemäß mit der Maßgabe, daß Vertragsbediensteten des Krankenpflegefachdienstes und Hebammen bis zur Entlohnungsstufe 10 die niedrigere und ab der Entlohnungsstufe 11 die höhere Pflegedienstzulage gebührt.
 (5) § 113a Abs. 6 bis 8 des Gehaltsgesetzes 1956 ist auf Vertragsbedienstete mit der Maßgabe anzuwenden, daß an die Stelle des Monatsbezuges des Beamten das Monatsentgelt des Vertragsbediensteten tritt. Der Bezug einer Leistungsprämie nach dem ersten Satz in Verbindung mit § 113a Abs. 7 des Gehaltsgesetzes 1956 schließt für das betreffende Kalenderjahr den Bezug einer Leistungsprämie nach § 76 aus.
@@ -629,7 +629,7 @@ erst nach seiner Einstufung in diese Entlohnungsgruppe, ist sein Vorrückungssti
 § 27. Der Vertragsbedienstete hat in jedem Kalenderjahr Anspruch auf Erholungsurlaub.
 
 ## § 27a
-<!-- {"label":"§ 27a","id":"NOR12114655","since":"1999-01-01","amended_by":"BGBl. I Nr. 123/1998"} -->
+<!-- {"label":"§ 27a","id":"NOR40031210","since":"2002-01-01","amended_by":"BGBl. I Nr. 87/2002"} -->
 
 Ausmaß des Erholungsurlaubes
 § 27a. (1) Das Urlaubsausmaß beträgt in jedem Kalenderjahr
@@ -703,7 +703,7 @@ Erkrankung während des Erholungsurlaubes
 (5) Die Bestimmungen der Abs. 1 bis 4 gelten auch für den Vertragsbediensteten, der infolge eines Unfalles dienstunfähig war.
 
 ## § 27h
-<!-- {"label":"§ 27h","id":"NOR40001982","since":"2000-01-01","amended_by":"BGBl. I Nr. 6/2000"} -->
+<!-- {"label":"§ 27h","id":"NOR40031211","since":"2002-01-01","amended_by":"BGBl. I Nr. 87/2002"} -->
 
 Verfall des Erholungsurlaubes
 § 27h. Der Anspruch auf Erholungsurlaub verfällt, wenn der Vertragsbedienstete den Erholungsurlaub nicht bis zum 31. Dezember des dem Urlaubsjahr folgenden Kalenderjahres verbraucht hat. Ist der Verbrauch bis zu diesem Zeitpunkt aus dienstlichen Gründen nicht möglich, so tritt der Verfall erst mit Ablauf des folgenden Kalenderjahres ein. Hat der Vertragsbedienstete einen Karenzurlaub nach den §§ 15 bis 15d und 15i MSchG oder nach den §§ 2 bis 6 und 9 EKUG in Anspruch genommen, so wird der Verfallstermin um jenen Zeitraum hinausgeschoben, um den dieser Karenzurlaub das Ausmaß von zehn Monaten übersteigt.
@@ -716,7 +716,7 @@ Verfall des Erholungsurlaubes
 (2) Konnte ein Vertragsbediensteter wegen einer solchen abändernden Verfügung den Erholungsurlaub nicht zum festgesetzten Tag antreten oder ist der Vertragsbedienstete aus dem Urlaub zurückberufen worden, sind ihm die hiedurch entstandenen unvermeidlichen Mehrauslagen zu ersetzen, soweit sie nicht gemäß § 15 der Reisegebührenvorschriften 1955 zu ersetzen sind. Die Ersatzpflicht umfaßt auch die entstandenen unvermeidlichen Mehrauslagen für die mit ihm im gemeinsamen Haushalt lebenden nahen Angehörigen im Sinne des § 29f Abs. 2, wenn ihnen ein Urlaubsantritt oder eine Fortsetzung des Urlaubes ohne den Vertragsbediensteten nicht zumutbar ist.
 
 ## § 28b
-<!-- {"label":"§ 28b","id":"NOR40010601","since":"2001-01-01","amended_by":"BGBl. I Nr. 102/2000"} -->
+<!-- {"label":"§ 28b","id":"NOR40031212","since":"2002-01-01","amended_by":"BGBl. I Nr. 87/2002"} -->
 
 Ansprüche bei Beendigung des Dienstverhältnisses
 § 28b. (1) Dem Vertragsbediensteten gebührt für das Kalenderjahr, in dem das Dienstverhältnis endet, zum Zeitpunkt der Beendigung des Dienstverhältnisses eine Ersatzleistung als Abgeltung für den der Dauer der Dienstzeit in diesem Kalenderjahr im Verhältnis zum gesamten Kalenderjahr entsprechenden Erholungsurlaub. Bereits verbrauchter Erholungsurlaub dieses Kalenderjahres ist auf das aliquote Urlaubsausmaß anzurechnen.
@@ -753,7 +753,7 @@ Sonderurlaub
 (4) Die Gewährung eines Sonderurlaubes, der ununterbrochen mehr als drei Monate dauern soll, bedarf der Zustimmung des Bundesministers für öffentliche Leistung und Sport.
 
 ## § 29b
-<!-- {"label":"§ 29b","id":"NOR40010513","since":"2000-04-01","amended_by":"BGBl. I Nr. 94/2000"} -->
+<!-- {"label":"§ 29b","id":"NOR40031214","since":"2002-01-01","amended_by":"BGBl. I Nr. 87/2002"} -->
 
 Karenzurlaub
 § 29b. (1) Dem Vertragsbediensteten kann auf Antrag ein Urlaub unter Entfall der Bezüge (Karenzurlaub) gewährt werden, sofern nicht zwingende dienstliche Gründe entgegenstehen.
@@ -775,7 +775,7 @@ längstens bis zum Beginn der Schulpflicht des betreffenden Kindes gewährt word
 (5) Abs. 2 Z 1 und § 30 Abs. 1 Z 7 sind auf alle Bundesbediensteten, nicht jedoch auf Beamte, anzuwenden.
 
 ## § 29c
-<!-- {"label":"§ 29c","id":"NOR40019832","since":"2001-08-01","amended_by":"BGBl. I Nr. 87/2001"} -->
+<!-- {"label":"§ 29c","id":"NOR40031215","since":"2002-01-01","amended_by":"BGBl. I Nr. 87/2002"} -->
 
 Berücksichtigung des Karenzurlaubes für zeitabhängige Rechte
 § 29c. (1) Die Zeit eines Karenzurlaubes ist, soweit im folgenden nicht anderes bestimmt wird, für Rechte, die von der Dauer des Dienstverhältnisses abhängen, nicht zu berücksichtigen.
@@ -791,7 +791,7 @@ gewährt worden ist: für alle von Z 2 erfassten Karenzurlaube insgesamt fünf J
 (6) Zeiten eines früheren Karenzurlaubes, die für Rechte, die von der Dauer des Dienstverhältnisses abhängen, berücksichtigt worden sind, sind auf die Höchstdauer nach Abs. 4 Z 2 anzurechnen. Dies gilt nicht für berücksichtigte Zeiten eines Karenzurlaubes, der kraft Gesetzes eingetreten ist oder auf dessen Gewährung ein Rechtsanspruch bestanden hat.
 
 ## § 29d
-<!-- {"label":"§ 29d","id":"NOR40001987","since":"2000-01-01","amended_by":"BGBl. I Nr. 6/2000"} -->
+<!-- {"label":"§ 29d","id":"NOR40031216","since":"2002-01-01","amended_by":"BGBl. I Nr. 87/2002"} -->
 
 Auswirkungen des Karenzurlaubes auf den Arbeitsplatz
 § 29d. (1) Mit dem Antritt eines die Dauer von sechs Monaten übersteigenden Karenzurlaubes ist, wenn gesetzlich nichts anderes bestimmt ist, die Abberufung des Vertragsbediensteten von seinem Arbeitsplatz verbunden. In den letzten zwölf Monaten vor Antritt des Karenzurlaubes zurückgelegte Karenzurlaubszeiten sind für die Berechnung der Sechsmonatsfrist zusammenzuzählen.
@@ -819,14 +819,14 @@ Karenzurlaub zur Pflege eines behinderten Kindes
 - 3. keine wichtigen dienstlichen Interessen entgegenstehen.
 
 ## § 29f
-<!-- {"label":"§ 29f","id":"NOR40001988","since":"2000-01-01","amended_by":"BGBl. I Nr. 6/2000"} -->
+<!-- {"label":"§ 29f","id":"NOR40013549","since":"2002-01-01","amended_by":"BGBl. I Nr. 142/2000"} -->
 
 Pflegefreistellung
 § 29f. (1) Der Vertragsbedienstete hat - unbeschadet des § 29a - Anspruch auf Pflegefreistellung, wenn er aus einem der folgenden Gründe nachweislich an der Dienstleistung verhindert ist:
 - 1. wegen der notwendigen Pflege eines im gemeinsamen Haushalt lebenden erkrankten oder verunglückten nahen Angehörigen oder
 - 2. wegen der notwendigen Betreuung seines Kindes, Wahl- oder Pflegekindes, wenn die Person, die das Kind ständig betreut hat, aus den Gründen des § 15d Abs. 2 Z 1 bis 4 MSchG für diese Pflege ausfällt.
 (2) Als nahe Angehörige sind der Ehegatte und Personen anzusehen, die mit dem Beamten in gerader Linie verwandt sind, ferner Geschwister, Stief-, Wahl- und Pflegekinder sowie die Person, mit der der Vertragsbedienstete in Lebensgemeinschaft lebt.
-(3) Die Pflegefreistellung nach Abs. 1 darf im Kalenderjahr das Ausmaß der auf eine Woche entfallenden dienstplanmäßigen Dienstzeit des Vertragsbediensteten nicht übersteigen. Sie vermindert sich entsprechend, wenn der Bedienstete teilbeschäftigt ist.
+(3) Die Pflegefreistellung nach Abs. 1 darf im Kalenderjahr das Ausmaß der regelmäßigen Wochendienstzeit des Vertragsbediensteten nach § 48 Abs. 2 oder 6 BDG 1979 nicht übersteigen. Sie vermindert sich entsprechend, wenn der Bedienstete teilbeschäftigt ist.
 (4) Darüber hinaus besteht - unbeschadet des § 29a - Anspruch auf Pflegefreistellung bis zum Höchstausmaß einer weiteren Woche der im Abs. 3 angeführten Dienstzeit im Kalenderjahr, wenn der Vertragsbedienstete
 - 1. den Anspruch auf Pflegefreistellung nach Abs. 1 verbraucht hat und
 - 2. wegen der notwendigen Pflege seines im gemeinsamen Haushalt lebenden erkrankten Kindes, Wahl- oder Pflegekindes, das das zwölfte Lebensjahr noch nicht überschritten hat, an der Dienstleistung neuerlich verhindert ist.
@@ -835,7 +835,7 @@ Pflegefreistellung
 (7) Ist der Anspruch auf Pflegefreistellung erschöpft, kann zu einem in Abs. 4 genannten Zweck noch nicht verbrauchter Erholungsurlaub ohne vorherige Vereinbarung mit dem Dienstgeber angetreten werden.
 
 ## § 29g
-<!-- {"label":"§ 29g","id":"NOR40001984","since":"2000-01-01","amended_by":"BGBl. I Nr. 6/2000"} -->
+<!-- {"label":"§ 29g","id":"NOR40031217","since":"2002-01-01","amended_by":"BGBl. I Nr. 87/2002"} -->
 
 Dienstfreistellung für Gemeindemandatare
 § 29g. (1) Dem vollbeschäftigten Vertragsbediensteten, der
@@ -932,7 +932,7 @@ nicht zu berücksichtigen.
 § 31. Beim Ausscheiden aus dem Dienstverhältnis ist dem Vertragsbediensteten ein schriftliches Zeugnis über die Dauer und die Art seiner Dienstleistung auszustellen.
 
 ## § 32
-<!-- {"label":"§ 32","id":"NOR40019834","since":"2001-08-01","amended_by":"BGBl. I Nr. 87/2001"} -->
+<!-- {"label":"§ 32","id":"NOR40031226","since":"2002-01-01","amended_by":"BGBl. I Nr. 87/2002"} -->
 
 Kündigung
 § 32. (1) Der Dienstgeber kann ein Dienstverhältnis, das ununterbrochen ein Jahr gedauert hat, nur schriftlich und mit Angabe des Grundes kündigen.
@@ -1007,7 +1007,7 @@ Sie hat, wenn sie nach Wochen bemessen ist, mit dem Ablauf einer Woche, wenn sie
 (5) Ein wichtiger Grund, der den Dienstnehmer zur vorzeitigen Auflösung des Dienstverhältnisses (Austritt) berechtigt, liegt insbesondere vor, wenn der Vertragsbedienstete zur Dienstleistung unfähig wird oder die Dienstleistung ohne Schaden für seine Gesundheit nicht mehr fortsetzen kann.
 
 ## § 35
-<!-- {"label":"§ 35","id":"NOR40001990","since":"2000-01-01","amended_by":"BGBl. I Nr. 6/2000"} -->
+<!-- {"label":"§ 35","id":"NOR40031227","since":"2002-01-01","amended_by":"BGBl. I Nr. 87/2002"} -->
 
 Abfertigung
 § 35. (1) Dem Vertragsbediensteten gebührt beim Enden des Dienstverhältnisses nach Maßgabe der folgenden Bestimmungen eine Abfertigung.
@@ -1123,7 +1123,7 @@ Ausschreibung und Besetzung freier Planstellen für Vertragslehrer
 (3) Bei Vertragslehrern mit einer Gesamtverwendungsdauer im Lehrberuf an einer im §26 Abs.2 Z1 lit.b angeführten Einrichtung im Ausmaß von weniger als sieben Jahren können die Stunden der nicht gesicherten Verwendung vom Dienstgeber ohne Zustimmung des Dienstnehmers in Wegfall gebracht werden, wobei sich das Monatsentgelt entsprechend ändert.
 
 ## § 40
-<!-- {"label":"§ 40","id":"NOR12117473","since":"1999-08-01","amended_by":"BGBl. I Nr. 127/1999"} -->
+<!-- {"label":"§ 40","id":"NOR40031228","since":"2002-01-01","amended_by":"BGBl. I Nr. 87/2002"} -->
 
 Entlohnungsgruppen des Entlohnungsschemas I L
 § 40. (1) Das Entlohnungsschema I L umfaßt die Entlohnungsgruppen l pa, l 1, l 2a 2, l 2a 1, l 2b 3, l 2b 2, l 2b 1 und l 3.
@@ -1151,7 +1151,7 @@ aufweisen.
 (5) § 4 Abs. 4 und 5 BDG 1979 ist auf die Nachsicht von Erfordernissen für Vertragslehrer des Entlohnungsschemas I L anzuwenden.
 
 ## § 41
-<!-- {"label":"§ 41","id":"NOR40013530","since":"2001-09-01","amended_by":"BGBl. I Nr. 142/2000"} -->
+<!-- {"label":"§ 41","id":"NOR40031229","since":"2002-01-01","amended_by":"BGBl. I Nr. 87/2002"} -->
 
 Monatsentgelt, Dienstzulagen, Erzieherzulage und Vergütungen für
 Schul- und Unterrichtspraktika im Entlohnungsschema I L
@@ -1262,7 +1262,7 @@ gebührt für die Dauer dieser Verwendung eine monatliche Dienstzulage, wenn sie
 (4) § 4 Abs. 4 ist auf Vertragslehrer des Entlohnungsschemas II L nicht anzuwenden.
 
 ## § 42c
-<!-- {"label":"§ 42c","id":"NOR40001993","since":"2000-01-01","amended_by":"BGBl. I Nr. 6/2000"} -->
+<!-- {"label":"§ 42c","id":"NOR40031230","since":"2002-01-01","amended_by":"BGBl. I Nr. 87/2002"} -->
 
 Vertretung
 § 42c. (1) Eine Vertretung gemäß § 42b Abs. 2 Z 1 liegt vor, wenn die vertretene Person
@@ -1287,7 +1287,7 @@ gesicherter Verwendung
 (2) Abs. 1 ist auf Vertragslehrer des Entlohnungsschemas II L im Sinne des § 42b Abs. 1 letzter Satz nicht anzuwenden.
 
 ## § 42f
-<!-- {"label":"§ 42f","id":"NOR40001994","since":"2000-01-01","amended_by":"BGBl. I Nr. 6/2000"} -->
+<!-- {"label":"§ 42f","id":"NOR40031231","since":"2002-01-01","amended_by":"BGBl. I Nr. 87/2002"} -->
 
 Einrechnung in die Gesamtverwendungsdauer
 § 42f. (1) In die im § 39 Abs. 3, im § 42e Abs. 1 und im § 47e angeführte Gesamtverwendungsdauer sind bis zum Höchstausmaß von insgesamt zwei Jahren einzurechnen:
@@ -1318,7 +1318,7 @@ Entlohnungsgruppen des Entlohnungsschemas II L
 - 2. § 4 Abs. 4 und 5 BDG 1979 auf die Nachsicht von Erfordernissen für Vertragslehrer des Entlohnungsschemas II L.
 
 ## § 44
-<!-- {"label":"§ 44","id":"NOR40013531","since":"2001-01-01","amended_by":"BGBl. I Nr. 142/2000"} -->
+<!-- {"label":"§ 44","id":"NOR40013551","since":"2002-01-01","amended_by":"BGBl. I Nr. 142/2000"} -->
 
 Jahresentlohnung des Entlohnungsschemas II L
 § 44. Die Jahresentlohnung der Vertragslehrer des Entlohnungsschemas II L beträgt:
@@ -1349,7 +1349,7 @@ l 2b 1 10 020
 l 3 9 480
 
 ## § 44a
-<!-- {"label":"§ 44a","id":"NOR40001996","since":"2000-01-01","amended_by":"BGBl. I Nr. 6/2000"} -->
+<!-- {"label":"§ 44a","id":"NOR40013552","since":"2002-01-01","amended_by":"BGBl. I Nr. 142/2000"} -->
 
 **Dienstzulagen und Erzieherzulage der Vertragslehrer des Entlohnungsschemas II L**
 §44a. (1) Den nachstehend angeführten Gruppen von Vertragslehrern der Entlohnungsgruppe l 3 des Entlohnungsschemas II L gebührt für jede Jahreswochenstunde eine Dienstzulage:
@@ -1358,50 +1358,51 @@ l 3 9 480
 - 3. Lehrern für Werkerziehung an Hauptschulen, Sonderschulen oder Polytechnischen Schulen mit der Befähigung zum Unterricht in Werkerziehung (für Mädchen) und Hauswirtschaft an Hauptschulen,
 - 4. Lehrerinnen für Werkerziehung (für Mädchen) oder für Hauswirtschaft an mittleren und höheren Schulen (einschließlich der Übungsschulen) mit der Befähigung zum Unterricht in Werkerziehung (für Mädchen) und Hauswirtschaft an Hauptschulen.
 (2) Vertragslehrern des Entlohnungsschemas II L, die auf den in Abs.1 Z3 und 4 angeführten Arbeitsplätzen verwendet werden und die auch die dort angeführte Befähigung aufweisen, gebührt eine Dienstzulage auch dann, wenn sie der Entlohnungsgruppe l 2b 1 angehören. Die Dienstzulage beträgt für jede Jahreswochenstunde
-in der Entlohnungsgruppe l 3 ..................... 653,10S,
-in der Entlohnungsgruppe l 2b 1 .................. 196,20S.
-In der Entlohnungsgruppe l 3 erhöht sich diese Dienstzulage bei den in Abs.1 Z1 genannten Fremdsprachlehrern an Polytechnischen Schulen und bei den in Abs.1 Z3 genannten Lehrern für Werkerziehung an Polytechnischen Schulen um 237,10S jährlich. In der Entlohnungsgruppe l 2b 1 erhöht sich die im zweiten Satz angeführte Dienstzulage bei den in Abs.1 Z3 genannten Lehrern für Werkerziehung an Polytechnischen Schulen um 71,20S jährlich.
-(3) Vertragslehrern der Entlohnungsgruppe l 2b 1 des Entlohnungsschemas II L, die an Hauptschulen Fremdsprachen unterrichten, gebührt für jede Jahreswochenstunde eine Dienstzulage von 437,10S jährlich. Vertragslehrern der Entlohnungsgruppe l 2b 1 des Entlohnungsschemas II L, die an Polytechnischen Schulen Fremdsprachen unterrichten, gebührt für jede Jahreswochenstunde eine Dienstzulage von 800,40S jährlich.
+in der Entlohnungsgruppe l 3 ..................... 47,8 Euro,
+in der Entlohnungsgruppe l 2b 1 .................. 14,4 Euro.
+In der Entlohnungsgruppe l 3 erhöht sich diese Dienstzulage bei den in Abs.1 Z1 genannten Fremdsprachlehrern an Polytechnischen Schulen und bei den in Abs.1 Z3 genannten Lehrern für Werkerziehung an Polytechnischen Schulen um 17,4Euro jährlich. In der Entlohnungsgruppe l 2b 1 erhöht sich die im zweiten Satz angeführte Dienstzulage bei den in Abs.1 Z3 genannten Lehrern für Werkerziehung an Polytechnischen Schulen um 5,2Euro jährlich.
+(3) Vertragslehrern der Entlohnungsgruppe l 2b 1 des Entlohnungsschemas II L, die an Hauptschulen Fremdsprachen unterrichten, gebührt für jede Jahreswochenstunde eine Dienstzulage von 32,0Euro jährlich. Vertragslehrern der Entlohnungsgruppe l 2b 1 des Entlohnungsschemas II L, die an Polytechnischen Schulen Fremdsprachen unterrichten, gebührt für jede Jahreswochenstunde eine Dienstzulage von 58,6Euro jährlich.
 (4) Vertragslehrern des Entlohnungsschemas II L
-- 1. der Entlohnungsgruppe l 2a 1, die, ohne die Voraussetzungen für die Einreihung in die Entlohnungsgruppe l 2a 2 zu erfüllen, an Hauptschulen, Sonderschulen, Polytechnischen Schulen oder an Berufsschulen unterrichten, gebührt für jede Jahreswochenstunde eine Dienstzulage von 437,10S jährlich;
-- 2. der Entlohnungsgruppe l 2b 1, die, ohne die bis zum 31.Dezember 1977 geltenden Voraussetzungen für die Einreihung in die Entlohnungsgruppe l 2b 2 zu erfüllen, an Hauptschulen oder Sonderschulen unterrichten, gebührt für jede Jahreswochenstunde eine Dienstzulage von 437,10S jährlich;
-- 3. der Entlohnungsgruppe l 2b 1, die, ohne die bis zum 31.Dezember 1977 geltenden Voraussetzungen für die Einreihung in die Entlohnungsgruppe l 2b 3 zu erfüllen, an Polytechnischen Schulen oder an Berufsschulen unterrichten, gebührt für jede Jahreswochenstunde eine Dienstzulage von 800,40S jährlich;
-- 4. der Entlohnungsgruppe l 2b 2, die, ohne die bis zum 31.Dezember 1977 geltenden Voraussetzungen für die Einreihung in die Entlohnungsgruppe l 2b 3 zu erfüllen, an Polytechnischen Schulen oder an Berufsschulen unterrichten, gebührt für jede Jahreswochenstunde eine Dienstzulage von 359,20S jährlich.
-(5) Für jede Jahreswochenstunde gebührt eine Dienstzulage von 286,00S jährlich:
+- 1. der Entlohnungsgruppe l 2a 1, die, ohne die Voraussetzungen für die Einreihung in die Entlohnungsgruppe l 2a 2 zu erfüllen, an Hauptschulen, Sonderschulen, Polytechnischen Schulen oder an Berufsschulen unterrichten, gebührt für jede Jahreswochenstunde eine Dienstzulage von 32,0Euro jährlich;
+- 2. der Entlohnungsgruppe l 2b 1, die, ohne die bis zum 31.Dezember 1977 geltenden Voraussetzungen für die Einreihung in die Entlohnungsgruppe l 2b 2 zu erfüllen, an Hauptschulen oder Sonderschulen unterrichten, gebührt für jede Jahreswochenstunde eine Dienstzulage von 32,0Euro jährlich;
+- 3. der Entlohnungsgruppe l 2b 1, die, ohne die bis zum 31.Dezember 1977 geltenden Voraussetzungen für die Einreihung in die Entlohnungsgruppe l 2b 3 zu erfüllen, an Polytechnischen Schulen oder an Berufsschulen unterrichten, gebührt für jede Jahreswochenstunde eine Dienstzulage von 58,6Euro jährlich;
+- 4. der Entlohnungsgruppe l 2b 2, die, ohne die bis zum 31.Dezember 1977 geltenden Voraussetzungen für die Einreihung in die Entlohnungsgruppe l 2b 3 zu erfüllen, an Polytechnischen Schulen oder an Berufsschulen unterrichten, gebührt für jede Jahreswochenstunde eine Dienstzulage von 26,3Euro jährlich.
+(5) Für jede Jahreswochenstunde gebührt eine Dienstzulage von 21,0Euro jährlich:
 - 1. Vertragslehrern der Entlohnungsgruppe l 3 des Entlohnungsschemas II L, die, ohne die im Abs.1 Z3 oder 4 angeführten Befähigungen aufzuweisen, in einer der in diesen Bestimmungen angeführten Verwendungen beschäftigt werden, und
 - 2. Religionslehrern der Entlohnungsgruppe l 3 des Entlohnungsschemas II L, die an Hauptschulen, Sonderschulen oder Polytechnischen Schulen verwendet werden;
-die Dienstzulage erhöht sich bei den an Polytechnischen Schulen verwendeten Vertragslehrern um 237,10S. Der erste Satz ist auf Vertragslehrer der Entlohnungsgruppe l 2b 1 des Entlohnungsschemas II L, die die gemäß §43 Abs.2 auf Vertragslehrer der Entlohnungsgruppe l 2b 1 anzuwendenden Erfordernisse der Anlage 1 zum BDG1979 ausschließlich nach Z26.2 lit.b oder Z26.8 dieser Anlage erfüllen, sinngemäß mit der Maßgabe anzuwenden, daß die Dienstzulage 86,00S und die für die Verwendung an Polytechnischen Schulen vorgesehene Erhöhung der Dienstzulage 71,20S beträgt; Abs.4 ist auf diese Lehrer nicht anzuwenden.
-(6) Vertragslehrern des Entlohnungsschemas II L an zweisprachigen Schulklassen mit der Befähigung zur Unterrichtserteilung in beiden Sprachen gebührt, wenn sie den Unterricht tatsächlich in beiden Sprachen zu erteilen haben, für die Dauer dieser Verwendung für jede Jahreswochenstunde eine Dienstzulage von 486,40S jährlich.
-(7) Vertragslehrern des Entlohnungsschemas II L im Sinne des §16a Z3 des Minderheiten-Schulgesetzes für Kärnten, BGBl. Nr.101/1959, mit Zusatzausbildung in Slowenisch gebührt, wenn Abs.6 auf sie nicht anzuwenden ist, für jede Jahreswochenstunde eine Dienstzulage von 103,50S jährlich.
+die Dienstzulage erhöht sich bei den an Polytechnischen Schulen verwendeten Vertragslehrern um 17,4 Euro. Der erste Satz ist auf Vertragslehrer der Entlohnungsgruppe l 2b 1 des Entlohnungsschemas II L, die die gemäß §43 Abs.2 auf Vertragslehrer der Entlohnungsgruppe l 2b 1 anzuwendenden Erfordernisse der Anlage 1 zum BDG1979 ausschließlich nach Z26.2 lit.b oder Z26.8 dieser Anlage erfüllen, sinngemäß mit der Maßgabe anzuwenden, daß die Dienstzulage 6,3Euro und die für die Verwendung an Polytechnischen Schulen vorgesehene Erhöhung der Dienstzulage 5,2Euro beträgt; Abs.4 ist auf diese Lehrer nicht anzuwenden.
+(6) Vertragslehrern des Entlohnungsschemas II L an zweisprachigen Schulklassen mit der Befähigung zur Unterrichtserteilung in beiden Sprachen gebührt, wenn sie den Unterricht tatsächlich in beiden Sprachen zu erteilen haben, für die Dauer dieser Verwendung für jede Jahreswochenstunde eine Dienstzulage von 35,6Euro jährlich.
+(7) Vertragslehrern des Entlohnungsschemas II L im Sinne des §16a Z3 des Minderheiten-Schulgesetzes für Kärnten, BGBl. Nr.101/1959, mit Zusatzausbildung in Slowenisch gebührt, wenn Abs.6 auf sie nicht anzuwenden ist, für jede Jahreswochenstunde eine Dienstzulage von 7,6Euro jährlich.
 (8) Vertragslehrern des Entlohnungsschemas II L gebührt für die Dauer einer Verwendung als Klassenlehrer an Volksschulen (Sonderschulklassen) mit mehreren Schulstufen eine Dienstzulage. Die Dienstzulage beträgt für jede Jahreswochenstunde der Verwendung als Klassenlehrer
-- 1. an Volksschulklassen (Sonderschulklassen) mit mehreren Schulstufen in mehrklassigen Volksschulen (Sonderschulen), soweit nicht Z2 anzuwenden ist, 474,30S,
-- 2. an ungeteilten einklassigen Volksschulen (Sonderschulen) und an geteilten Klassen zweiklassiger Volksschulen (Sonderschulen) 719,90S,
-- 3. an geteilten einklassigen Volksschulen (Sonderschulen) 987,90 S
+- 1. an Volksschulklassen (Sonderschulklassen) mit mehreren Schulstufen in mehrklassigen Volksschulen (Sonderschulen), soweit nicht Z2 anzuwenden ist, 34,7 Euro,
+- 2. an ungeteilten einklassigen Volksschulen (Sonderschulen) und an geteilten Klassen zweiklassiger Volksschulen (Sonderschulen) 52,7 Euro,
+- 3. an geteilten einklassigen Volksschulen (Sonderschulen) 72,4Euro
 jährlich.
-(9) Vertragslehrern des Entlohnungsschemas II L an der Höheren technischen Bundeslehranstalt, Bundes-Handelsakademie und Bundes-Handelsschule Wien III, an Blindeninstituten und an Instituten für Gehörlosenbildung, die in Klassen zu unterrichten oder als Erzieher oder Sonderkindergärtnerinnen Gruppen zu betreuen haben, in denen sich Schüler mit verschiedenen Arten von Behinderungen befinden, gebührt für die Dauer einer solchen Verwendung für jede Jahreswochenstunde eine Dienstzulage von 834,80S jährlich.
+(9) Vertragslehrern des Entlohnungsschemas II L an der Höheren technischen Bundeslehranstalt, Bundes-Handelsakademie und Bundes-Handelsschule Wien III, an Blindeninstituten und an Instituten für Gehörlosenbildung, die in Klassen zu unterrichten oder als Erzieher oder Sonderkindergärtnerinnen Gruppen zu betreuen haben, in denen sich Schüler mit verschiedenen Arten von Behinderungen befinden, gebührt für die Dauer einer solchen Verwendung für jede Jahreswochenstunde eine Dienstzulage von 61,2Euro jährlich.
 
 ## § 44b
-<!-- {"label":"§ 44b","id":"NOR40001997","since":"2000-01-01","amended_by":"BGBl. I Nr. 6/2000"} -->
+<!-- {"label":"§ 44b","id":"NOR40013560","since":"2002-01-01","amended_by":"BGBl. I Nr. 142/2000"} -->
 
 § 44b. (1) An Hauptschulen, an Sonderschulen, die nach dem Lehrplan einer Hauptschule geführt werden, und in Polytechnischen Schulen gebührt Vertragslehrern des Entlohnungsschemas II L, die in den Unterrichtsgegenständen Deutsch, Mathematik bzw. Lebende Fremdsprache leistungsdifferenzierten Unterricht erteilen, für die Dauer dieser Verwendung eine Dienstzulage. Diese Dienstzulage beträgt jährlich
-- 1. 7 804 S, wenn sie in einer Schülergruppe oder Klasse,
-- 2. 9 753 S, wenn sie in zwei oder mehr Schülergruppen oder Klassen im selben Unterrichtsgegenstand,
-- 3. 11 717 S, wenn sie in zwei oder mehr Schülergruppen oder Klassen in verschiedenen Unterrichtsgegenständen
+- 1. 571,6 Euro, wenn sie in einer Schülergruppe oder Klasse,
+- 2. 714,4 Euro, wenn sie in zwei oder mehr Schülergruppen oder Klassen
+im selben Unterrichtsgegenstand,
+- 3. 858,3 Euro, wenn sie in zwei oder mehr Schülergruppen oder Klassen in verschiedenen Unterrichtsgegenständen
 leistungsdifferenzierten Unterricht erteilen.
 (2) Vertragslehrern des Entlohnungsschemas II L, die an Berufsschulen in den leistungsdifferenzierten Pflichtgegenständen im Bereich des betriebswirtschaftlichen und fachtheoretischen Unterrichts unterrichten, gebührt für die Dauer der Verwendung eine Dienstzulage. Diese Dienstzulage beträgt jährlich
-- 1. 7 804 S, wenn sie in einer oder zwei,
-- 2. 9 753 S, wenn sie in drei oder vier,
-- 3. 10 776 S, wenn sie in fünf oder mehr
+- 1. 571,6 Euro, wenn sie in einer oder zwei,
+- 2. 714,4 Euro, wenn sie in drei oder vier,
+- 3. 789,4 Euro, wenn sie in fünf oder mehr
 Schülergruppen je Schuljahr leistungsdifferenzierten Unterricht erteilen. Abweichend vom ersten Satz gebührt die Dienstzulage an lehrgangsmäßigen Berufsschulen für die Dauer des betreffenden Schuljahres.
 
 ## § 44c
-<!-- {"label":"§ 44c","id":"NOR40001998","since":"2000-01-01","amended_by":"BGBl. I Nr. 6/2000"} -->
+<!-- {"label":"§ 44c","id":"NOR40013561","since":"2002-01-01","amended_by":"BGBl. I Nr. 142/2000"} -->
 
 § 44c. (1) Vertragslehrern (Vertragserziehern) des Entlohnungsschemas II L, die im Ausmaß von mindestens drei Viertel ihrer Lehrverpflichtung als Erzieher an Internatsschulen oder Schülerheimen des Bundes oder an gleichartigen Anstalten verwendet werden, gebührt - sofern nicht § 10 Abs. 9 BLVG anzuwenden ist - für die Dauer der Verwendung eine Erzieherzulage. Die Erzieherzulage beträgt jährlich
-in der Entlohnungsgruppe l 1 ........................... 46 732 S,
-in den Entlohnungsgruppen l 2a .......................... 41 280 S,
-in den Entlohnungsgruppen l 2b .......................... 34 315 S,
-in der Entlohnungsgruppe l 3 ........................... 25 775 S.
+in der Entlohnungsgruppe l 1 ....................... 3 423,3 Euro,
+in den Entlohnungsgruppen l 2a ...................... 3 023,9 Euro,
+in den Entlohnungsgruppen l 2b ...................... 2 513,8 Euro,
+in der Entlohnungsgruppe l 3 ....................... 1 888,1 Euro.
 § 60a Abs. 3, 4, 8 und 9 des Gehaltsgesetzes 1956 ist sinngemäß
 anzuwenden.
 (2) Vertragslehrern des Entlohnungsschemas II L, die zwar nicht in
@@ -1493,7 +1494,7 @@ Herabsetzung der Lehrverpflichtung mit geblockter Dienstleistung
 (2) Die Freistellung nach Abs. 1 kann in einer Rahmenzeit von höchstens zehn Schuljahren in der Dauer von höchstens fünf Schuljahren gewährt werden, wobei die Dienstleistungszeit mindestens die Hälfte der Rahmenzeit betragen muß. Die Freistellung ist nur für die Dauer eines oder mehrerer Schuljahre zulässig. Während der Dienstleistungszeit hat der Vertragslehrer den regelmäßigen Dienst zu leisten. Die Freistellung darf erst nach Zurücklegung der Dienstleistungszeit angetreten werden und endet frühestens mit Ablauf des Monats, in dem der Vertragslehrer das 60. Lebensjahr vollendet.
 
 ## § 47c
-<!-- {"label":"§ 47c","id":"NOR12114663","since":"1998-01-01","amended_by":"BGBl. I Nr. 123/1998"} -->
+<!-- {"label":"§ 47c","id":"NOR40031235","since":"2002-01-01","amended_by":"BGBl. I Nr. 87/2002"} -->
 
 § 47c. (1) Der Antrag auf Gewährung einer Freistellung nach § 47a oder § 47b hat Angaben über Beginn und Dauer der Rahmenzeit sowie über Beginn und Dauer der Freistellung zu enthalten.
 (2) Die Freistellung ist ungeteilt zu verbrauchen. Der Vertragslehrer darf während ihrer Dauer nicht zur Dienstleistung herangezogen werden.
@@ -1655,7 +1656,7 @@ Die Hochschulbildung im Sinne der Z 1 kann auch durch eine gleich zu wertende k�
 (9) § 32 Abs. 2 Z 4 und Abs. 3 bis 5 ist nicht anzuwenden. Eine Kündigung ist weiters dann nicht zulässig, wenn sie wegen der vom Universitätsprofessor in Forschung (Entwicklung und Erschließung der Künste) oder Lehre vertretenen Auffassung oder Methode (Vorliegen eines verpönten Motivs) erfolgt. § 32 Abs. 2 Z 7 ist mit der Maßgabe anzuwenden, dass eine Kündigung erst mit Wirksamkeit des Ablaufs des Studienjahres erfolgen darf, in dem der Professor das 65. Lebensjahr vollendet.
 
 ## § 49g
-<!-- {"label":"§ 49g","id":"NOR40019843","since":"2001-09-30","amended_by":"BGBl. I Nr. 87/2001"} -->
+<!-- {"label":"§ 49g","id":"NOR40031264","since":"2002-01-01","amended_by":"BGBl. I Nr. 87/2002"} -->
 
 Verlängerung des Dienstverhältnisses
 § 49g. (1) Das zeitlich befristete Dienstverhältnis als Vertragsprofessor verlängert sich um Zeiten
@@ -1669,7 +1670,7 @@ längstens jedoch um drei Jahre. Eine solche Verlängerung tritt nicht ein, wenn
 (4) Zwei der Experten gemäß Abs. 3 Z 2 müssen als Universitätsprofessoren oder Wissenschafter (Künstler) gleich zu wertender Qualifikation im Ausland tätig sein, wenigstens ein Experte soll an einer anderen inländischen Universität (Universität der Künste) als Professor tätig sein. Im Rahmen der Evaluierung der Lehre ist auch eine Stellungnahme des Studiendekans einzuholen; auf die Bewertungen von Lehrveranstaltungen durch die Studierenden ist Bedacht zu nehmen.
 
 ## § 49h
-<!-- {"label":"§ 49h","id":"NOR40019844","since":"2001-09-30","amended_by":"BGBl. I Nr. 87/2001"} -->
+<!-- {"label":"§ 49h","id":"NOR40019845","since":"2002-01-01","amended_by":"BGBl. I Nr. 87/2001"} -->
 
 Besondere Aufgaben
 § 49h. (1) Der Professor hat nach Maßgabe der Organisations- und Studienvorschriften
@@ -1694,7 +1695,7 @@ Rechte
 (3) Der Verbrauch des Erholungsurlaubes ist nicht auf die lehrveranstaltungsfreie Zeit beschränkt, er ist aber unter Berücksichtigung der dienstlichen Interessen kalendermäßig festzulegen, wobei auf die persönlichen Verhältnisse des Professors angemessen Rücksicht zu nehmen ist.
 
 ## § 49j
-<!-- {"label":"§ 49j","id":"NOR40019847","since":"2001-09-30","amended_by":"BGBl. I Nr. 87/2001"} -->
+<!-- {"label":"§ 49j","id":"NOR40038822","since":"2002-01-01","amended_by":"BGBl. I Nr. 7/2003"} -->
 
 Entgelt
 § 49j. (1) Das Entgelt des vollbeschäftigten Professors ist unter Berücksichtigung seiner Aufgaben und Funktionen, der Stellung des zu vertretenden Faches an der betreffenden Universität oder Universität der Künste, des Bedarfs nach den Studienvorschriften und der budgetären Bedeckbarkeit mit einem Jahresbruttobetrag in einem Rahmen von 600 000 S bis 1 800 000 S zu vereinbaren. Für die Zeit ab 1. Jänner 2002 treten an die Stelle des Betrages von 600 000 S der Betrag von 43 952,5 Euro und an die Stelle des Betrages von 1 800 000 S der Betrag von 131 857,6 Euro.
@@ -1705,7 +1706,7 @@ Entgelt
 (6) Mit dem Entgelt sind auch alle mengenmäßigen und zeitlichen Mehrleistungen abgegolten, ausgenommen sind ärztliche, zahnärztliche und tierärztliche Journal- und Bereitschaftsdienste sowie Dienstleistungen in deren Rahmen. Ausgenommen sind weiters Tätigkeiten im Rahmen der Teilrechtsfähigkeit der Universität (Universität der Künste), soweit hiefür eine gesonderte Abgeltung (§ 49c Abs. 4) erfolgt. Für außergewöhnliche Leistungen können jederzeit widerrufbare Leistungsprämien zuerkannt werden.
 
 ## § 49k
-<!-- {"label":"§ 49k","id":"NOR40019848","since":"2001-09-30","amended_by":"BGBl. I Nr. 87/2001"} -->
+<!-- {"label":"§ 49k","id":"NOR40031266","since":"2002-01-01","amended_by":"BGBl. I Nr. 87/2002"} -->
 
 Abfertigung
 § 49k. (1) Bei Beendigung des Dienstverhältnisses durch Zeitablauf gebührt dem Vertragsprofessor abweichend von § 35 Abs. 2 Z 1 eine Abfertigung, sofern er zu diesem Zeitpunkt wenigstens eine ununterbrochene fünfjährige tatsächliche Verwendung in dieser Funktion aufweist. Zeiten, in denen der Professor nach § 49d freigestellt war, Zeiten eines Beschäftigungsverbotes nach den §§ 3 bis 5 MSchG und eines Karenzurlaubs nach den §§ 15 bis 15d und 15i MSchG oder nach den §§ 2 bis 6 und 9 EKUG sind in die tatsächliche Verwendungsdauer einzurechnen.
@@ -1734,7 +1735,7 @@ Aufnahme
 (5) Personen, die weder die österreichische Staatsbürgerschaft noch eine Staatsangehörigkeit eines vom § 3 Abs. 1 Z 1 lit. b erfassten Landes besitzen, können abweichend vom § 3 als Assistenten aufgenommen werden, wenn die Aufnahme im Hinblick auf die vom Assistenten zu erfüllenden Aufgaben notwendig ist und der aufzunehmende Assistent eine Vorbildung aufweist, die der für Assistenten vorgeschriebenen Ausbildung inhaltlich gleichwertig ist; eine formelle Nostrifizierung (§ 70 UniStG) ist nicht erforderlich.
 
 ## § 49m
-<!-- {"label":"§ 49m","id":"NOR40019850","since":"2001-09-30","amended_by":"BGBl. I Nr. 87/2001"} -->
+<!-- {"label":"§ 49m","id":"NOR40031268","since":"2002-01-01","amended_by":"BGBl. I Nr. 87/2002"} -->
 
 Verwendungsdauer
 § 49m. (1) Die Dauer des Dienstverhältnisses des Assistenten ist vom Rektor je nach Bedarf mit vier bis sechs Jahren festzusetzen. Eine Befristung auf einen kürzeren Zeitraum ist vorzunehmen, wenn dies auf Grund anderer gesetzlicher Bestimmungen erforderlich ist.
@@ -1770,7 +1771,7 @@ der Semesterstunde anzurechnen.
 (6) Der Assistent hat seine dienstlichen Aufgaben persönlich und, soweit der Gegenstand nicht anderes erfordert, an der Universität (Universität der Künste) zu erfüllen.
 
 ## § 49o
-<!-- {"label":"§ 49o","id":"NOR40019852","since":"2001-09-30","amended_by":"BGBl. I Nr. 87/2001"} -->
+<!-- {"label":"§ 49o","id":"NOR40019853","since":"2002-01-01","amended_by":"BGBl. I Nr. 87/2001"} -->
 
 Dienstzeit
 § 49o. (1) Die Dienstzeit ist vom Institutsvorstand nach Anhörung des Assistenten im Voraus einzuteilen. Dabei ist auf die Institutsaufgaben sowie die berechtigten Interessen des Assistenten Bedacht zu nehmen.
@@ -1808,7 +1809,7 @@ Entgelt
 (7) Wird ein Assistent in eine andere Entlohnungsgruppe überstellt, so ist der für die neue Entlohnungsgruppe geltende Vorrückungsstichtag so zu ermitteln, als ob der Vertragsbedienstete in diesem Zeitpunkt in die neue Entlohnungsgruppe aufgenommen worden wäre. § 15a ist sinngemäß anzuwenden.
 
 ## § 49r
-<!-- {"label":"§ 49r","id":"NOR40019856","since":"2001-09-30","amended_by":"BGBl. I Nr. 87/2001"} -->
+<!-- {"label":"§ 49r","id":"NOR40031271","since":"2002-01-01","amended_by":"BGBl. I Nr. 87/2002"} -->
 
 Abfertigung
 § 49r. (1) Bei Beendigung des Dienstverhältnisses durch Zeitablauf gebührt dem Assistenten abweichend von § 35 Abs. 2 Z 1 eine Abfertigung im Ausmaß von 40% des für ein volles Jahr gebührenden Bruttoentgelts, sofern er zu diesem Zeitpunkt wenigstens eine ununterbrochene vierjährige tatsächliche Verwendung in dieser Funktion aufweist. Zeiten, in denen der Assistent nach § 49d freigestellt war, Zeiten eines Beschäftigungsverbotes nach den §§ 3 bis 5 MSchG und eines Karenzurlaubs nach den §§ 15 bis 15d und 15i MSchG oder nach den §§ 2 bis 6 und 9 EKUG sind in die tatsächliche Verwendungsdauer einzurechnen.
@@ -1924,7 +1925,7 @@ Vertragsassistenten
 (6) Aufnahmen gemäß Abs. 2 bis 5 mit Wirksamkeit nach dem 30. September 2001 sind unzulässig.
 
 ## § 52
-<!-- {"label":"§ 52","id":"NOR40019862","since":"2001-09-30","amended_by":"BGBl. I Nr. 87/2001"} -->
+<!-- {"label":"§ 52","id":"NOR40031273","since":"2002-01-01","amended_by":"BGBl. I Nr. 87/2002"} -->
 
 Verwendungsdauer
 § 52. (1) Das Dienstverhältnis des Vertragsassistenten ist vorerst mit zwei Jahren zu befristen. Eine kürzere Dauer des Dienstverhältnisses kann in begründeten Fällen vereinbart werden. Sie ist jedenfalls dann zu vereinbaren, wenn dies auf Grund anderer gesetzlicher Bestimmungen erforderlich ist. Eine Weiterbestellung ist nach Maßgabe der wissenschaftlichen oder künstlerischen Eignung des Vertragsassistenten möglich, soweit nicht § 51 Abs. 3 Z 2 entgegensteht.
@@ -1950,7 +1951,7 @@ Verwendungsdauer
 Für Ärzte (einschließlich der Fachärzte für Zahn-, Mund- und Kieferheilkunde) tritt an die Stelle der Voraussetzung gemäß Z 1 der Erwerb des Doktorats der gesamten Heilkunde und der Abschluss der Ausbildung zum Facharzt eines für die Verwendung in Betracht kommenden oder der Verwendung nahe stehenden Sonderfaches. Der Rektor hat vor seiner Entscheidung Stellungnahmen des (der) Dienstvorgesetzten und zwei voneinander unabhängige Gutachten fachzuständiger Universitätsprofessoren oder von Universitätsprofessoren eines verwandten Faches über die fachliche Qualifikation des Antragstellers einzuholen. Der Antragsteller hat das Recht, von sich aus Gutachten vorzulegen.
 
 ## § 52a
-<!-- {"label":"§ 52a","id":"NOR40019863","since":"2001-09-30","amended_by":"BGBl. I Nr. 87/2001"} -->
+<!-- {"label":"§ 52a","id":"NOR40031275","since":"2002-01-01","amended_by":"BGBl. I Nr. 87/2002"} -->
 
 § 52a. (1) Auf Antrag des Vertragsassistenten kann sein zeitlich befristetes Dienstverhältnis (§ 52) um sechs Jahre verlängert werden, soweit nicht § 51 Abs. 3 Z 2 entgegensteht.
 (2) Eine Verlängerung nach Abs. 1 ist nur zulässig, wenn
@@ -1998,7 +1999,7 @@ beträgt; eine darüber hinausgehende Beauftragung bis zu insgesamt acht Semeste
 - 4. § 186 Abs. 2 mit der Erweiterung, daß auch Planstellen für Universitätsassistenten und für Bundeslehrer an Universitäten und an Universitäten der Künste in Betracht kommen.
 
 ## § 54
-<!-- {"label":"§ 54","id":"NOR40013534","since":"2001-01-01","amended_by":"BGBl. I Nr. 142/2000"} -->
+<!-- {"label":"§ 54","id":"NOR40013562","since":"2002-01-01","amended_by":"BGBl. I Nr. 142/2000"} -->
 
 Monatsentgelt
 § 54. Das Monatsentgelt des vollbeschäftigten Vertragsassistenten beträgt:
@@ -2058,7 +2059,7 @@ Abgeltung der Lehr- und Prüfungstätigkeit
 § 54d. § 53a des Gehaltsgesetzes 1956 ist auf einen Vertragsassistenten, der eine der aufgezählten akademischen Funktionen gemäß UOG 1993 oder KUOG ausübt, anzuwenden.
 
 ## § 54e
-<!-- {"label":"§ 54e","id":"NOR40019871","since":"1999-01-01","amended_by":"BGBl. I Nr. 87/2001"} -->
+<!-- {"label":"§ 54e","id":"NOR40019872","since":"2002-01-01","amended_by":"BGBl. I Nr. 87/2001"} -->
 
 Vergütung für die Erfüllung von ärztlichen oder
 zahnärztlichen Aufgaben im Rahmen einer öffentlichen
@@ -2096,7 +2097,7 @@ Dienstvertrag und Funktionsbezeichnung
 (2) Der Vertragsdozent führt die Funktionsbezeichnung „Außerordentlicher Universitätsprofessor''.
 
 ## § 56
-<!-- {"label":"§ 56","id":"NOR40013535","since":"2001-01-01","amended_by":"BGBl. I Nr. 142/2000"} -->
+<!-- {"label":"§ 56","id":"NOR40013564","since":"2002-01-01","amended_by":"BGBl. I Nr. 142/2000"} -->
 
 Monatsentgelt
 § 56. Das Monatsentgelt des vollbeschäftigten Vertragsdozenten beträgt:
@@ -2152,7 +2153,7 @@ Abgeltung der Lehr- und Prüfungstätigkeit
 § 56d. § 53a des Gehaltsgesetzes 1956 ist auf einen Vertragsdozenten, der eine der aufgezählten akademischen Funktionen gemäß UOG 1993 oder KUOG ausübt, anzuwenden.
 
 ## § 56e
-<!-- {"label":"§ 56e","id":"NOR40019877","since":"1999-01-01","amended_by":"BGBl. I Nr. 87/2001"} -->
+<!-- {"label":"§ 56e","id":"NOR40019878","since":"2002-01-01","amended_by":"BGBl. I Nr. 87/2001"} -->
 
 Vergütung für die Erfüllung von ärztlichen oder
 zahnärztlichen Aufgaben im Rahmen einer öffentlichen
@@ -2190,14 +2191,14 @@ Dienstvertrag und Funktionsbezeichnung
 (2) Der Vertragsprofessor führt die Funktionsbezeichnung „Universitätsprofessor''.
 
 ## § 58
-<!-- {"label":"§ 58","id":"NOR40010580","since":"2000-04-01","amended_by":"BGBl. I Nr. 94/2000"} -->
+<!-- {"label":"§ 58","id":"NOR40013566","since":"2002-01-01","amended_by":"BGBl. I Nr. 142/2000"} -->
 
 Entgelt
-§ 58. (1) Das Entgelt des vollbeschäftigten Vertragsprofessors ist unter Berücksichtigung seiner Aufgaben und Funktionen, der Stellung des zu vertretenden Faches an der betreffenden Universität oder Universität der Künste, des Bedarfs nach den Studienvorschriften und der budgetären Bedeckbarkeit mit einem Jahresbruttobetrag in einem Rahmen von 560 000 S bis 1 120 000 S zu vereinbaren.
+§ 58. (1) Das Entgelt des vollbeschäftigten Vertragsprofessors ist unter Berücksichtigung seiner Aufgaben und Funktionen, der Stellung des zu vertretenden Faches an der betreffenden Universität oder Universität der Künste, des Bedarfs nach den Studienvorschriften und der budgetären Bedeckbarkeit mit einem Jahresbruttobetrag in einem Rahmen von 43 589,1 Euro bis 87 178,2 Euro zu vereinbaren.
 (2) Bei Teilbeschäftigung gebührt gemäß § 21 der entsprechende Anteil.
 (3) Wird der Vertragsprofessor nur während eines Teiles des Jahres verwendet, ist das Entgelt anteilig zu kürzen.
 (4) Das Jahresentgelt ist in 14 gleiche Teile zu teilen, zwölf davon sind als Monatsentgelt, zwei als Sonderzahlungen gemäß § 8a Abs. 2 auszuzahlen.
-(5) Der im Abs. 1 genannte Rahmen sowie der gemäß Abs. 1 vereinbarte Jahresbruttobetrag erhöhen sich jeweils um den Prozentsatz, um den sich das Gehalt der Gehaltsstufe 5 eines Universitätsprofessors (§ 21 UOG 1993, § 22 KUOG) gemäß § 48 Abs. 1 des Gehaltsgesetzes 1956 einschließlich einer allfälligen Teuerungszulage erhöht.
+(5) Der im Abs. 1 genannte Rahmen sowie der gemäß Abs. 1 vereinbarte Jahresbruttobetrag erhöhen sich jeweils um den Prozentsatz, um den sich das Gehalt der Gehaltsstufe 5 eines Universitätsprofessors (§ 21 UOG 1993, § 22 KUOG) gemäß § 48 Abs. 1 des Gehaltsgesetzes 1956 einschließlich einer allfälligen Teuerungszulage nach dem 1. Jänner 2002 erhöht.
 (6) In den Fällen des § 57 Abs. 4 bedarf die Festsetzung des Monatsentgelts gemäß Abs. 1 der Zustimmung des für die Angelegenheiten der Universitäten der Künste zuständigen Bundesministers und des Bundesministers für öffentliche Leistung und Sport.
 
 ## § 58a
@@ -2213,7 +2214,7 @@ Abgeltung der Lehr- und Prüfungstätigkeit
 § 58b. Die §§ 53 und 53a des Gehaltsgesetzes 1956 sind auf einen Vertragsprofessor, der eine der aufgezählten akademischen Funktionen ausübt, anzuwenden.
 
 ## § 58c
-<!-- {"label":"§ 58c","id":"NOR40002003","since":"2000-01-01","amended_by":"BGBl. I Nr. 6/2000"} -->
+<!-- {"label":"§ 58c","id":"NOR40031279","since":"2002-01-01","amended_by":"BGBl. I Nr. 87/2002"} -->
 
 Abfertigung
 § 58c. (1) Abweichend von § 35 Abs. 2 Z 1 gebührt dem Vertragsprofessor eine Abfertigung nach einer ununterbrochenen fünfjährigen tatsächlichen Verwendung in dieser Funktion. Zeiten, in denen der Vertragsprofessor gemäß § 160 BDG 1979 freigestellt war, Zeiten eines Beschäftigungsverbotes nach den §§ 3 bis 5 MSchG und eines Karenzurlaubes nach den §§ 15 bis 15d und 15i MSchG oder nach den §§ 2 bis 6 und 9 EKUG sind in die tatsächliche Verwendungsdauer einzurechnen.
@@ -2257,7 +2258,7 @@ der Verwendungsgruppe K 6 die Entlohnungsgruppe k 6.
 (2) § 4 Abs. 4 BDG 1979 ist anzuwenden.
 
 ## § 61
-<!-- {"label":"§ 61","id":"NOR40013536","since":"2001-01-01","amended_by":"BGBl. I Nr. 142/2000"} -->
+<!-- {"label":"§ 61","id":"NOR40013567","since":"2002-01-01","amended_by":"BGBl. I Nr. 142/2000"} -->
 
 Monatsentgelt des Entlohnungsschemas K
 § 61. (1) Das Monatsentgelt des vollbeschäftigten Vertragsbediensteten des Entlohnungsschemas K beträgt:
@@ -2464,7 +2465,7 @@ Ist jedoch in diesen Fällen der Arbeitsplatz, mit dem der Vertragsbedienstete b
 (3) Steht ein Arbeitsplatz nach Abs. 1 nicht zur Verfügung, ist die Kündigung sofort zulässig. Steht ein Arbeitsplatz nach Abs. 1 zur Verfügung, ist der Vertragsbedienstete von diesem und den mit diesem Arbeitsplatz verbundenen Anforderungen in der künftigen Dienststelle mit dem Beifügen zu verständigen, daß bei Nichtannahme dieses Arbeitsplatzes innerhalb einer Frist von zwei Wochen ab Zustellung dieser Verständigung seine Kündigung in Aussicht genommen ist. Auf die nachweisliche Zustellung dieser Verständigung ist § 24 Abs. 9 anzuwenden. Nimmt der Vertragsbedienstete dieses Angebot nachweislich innerhalb einer Frist von zwei Wochen nach dessen nachweislicher Zustellung an, ist seine Kündigung unzulässig. Eine Ausschreibung des vom Vertragsbediensteten innerhalb dieser Frist angenommenen Arbeitsplatzes hat zu unterbleiben.
 
 ## § 71
-<!-- {"label":"§ 71","id":"NOR40013537","since":"2001-01-01","amended_by":"BGBl. I Nr. 142/2000"} -->
+<!-- {"label":"§ 71","id":"NOR40013568","since":"2002-01-01","amended_by":"BGBl. I Nr. 142/2000"} -->
 
 Monatsentgelt der Entlohnungsschemata v und h
 § 71. (1) Das Monatsentgelt des vollbeschäftigten
@@ -2534,7 +2535,7 @@ _____________________________________________________________________
 (4) Abweichend von den Abs. 1 bis 3 ist das Monatsentgelt des vollbeschäftigten Vertragsbediensteten der Entlohnungsschemata v und h bis zur Vollendung des 18. Lebensjahres nach dem Monatsentgelt der Entlohnungsstufe 1 abzüglich des Unterschiedsbetrages zwischen dem Monatsentgelt der Entlohnungsstufen 2 und 1 zu bemessen.
 
 ## § 72
-<!-- {"label":"§ 72","id":"NOR40013538","since":"2001-01-01","amended_by":"BGBl. I Nr. 142/2000"} -->
+<!-- {"label":"§ 72","id":"NOR40013569","since":"2002-01-01","amended_by":"BGBl. I Nr. 142/2000"} -->
 
 Höhe des Monatsentgelts während der Ausbildungsphase
 § 72. (1) Während der Ausbildungsphase gebührt das Monatsentgelt des vollbeschäftigten Vertragsbediensteten der Entlohnungsgruppen v1, v2, v3 und v4 abweichend vom § 71 Abs. 1 in folgender Höhe:
@@ -2597,7 +2598,7 @@ _____________________________________________________________________
 21 23 889 22 242 21 699
 
 ## § 73
-<!-- {"label":"§ 73","id":"NOR40002007","since":"2000-01-01","amended_by":"BGBl. I Nr. 6/2000"} -->
+<!-- {"label":"§ 73","id":"NOR40031281","since":"2002-01-01","amended_by":"BGBl. I Nr. 87/2002"} -->
 
 Funktionszulage
 § 73. (1) Dem Vertragsbediensteten der Entlohnungsschemata v und h gebührt eine Funktionszulage, wenn er dauernd mit einem Arbeitsplatz betraut ist, der nach § 65 Abs. 4 oder 5 in Verbindung mit § 137 BDG 1979 einer der nachstehend angeführten Bewertungsgruppen zugeordnet ist. Eine solche dauernde Betrauung ist auch in befristeten Dienstverhältnissen und bei Ersatzkräften zulässig. Eine dauernde Betrauung mit einem Arbeitsplatz ist jedoch immer nur dann möglich, wenn keine andere Person mit diesem Arbeitsplatz dauernd betraut ist.
@@ -2628,7 +2629,7 @@ v4/3, h2/3 989
 (6) Während der Ausbildungsphase am Beginn des Dienstverhältnisses nach § 66 besteht kein Anspruch auf Funktionszulage.
 
 ## § 74
-<!-- {"label":"§ 74","id":"NOR40013539","since":"2001-01-01","amended_by":"BGBl. I Nr. 142/2000"} -->
+<!-- {"label":"§ 74","id":"NOR40013571","since":"2002-01-01","amended_by":"BGBl. I Nr. 142/2000"} -->
 
 Fixes Monatsentgelt
 § 74. (1) Dem Vertragsbediensteten der Bewertungsgruppen v1/5, v1/6 und v1/7 gebührt anstelle des Monatsentgelts nach den §§ 71 oder 72 und einer Funktionszulage ein fixes Monatsentgelt nach Abs. 2.
@@ -2954,7 +2955,7 @@ gilt nicht als Verlängerung des Dienstverhältnisses nach § 4 Abs. 4.
 (4) Bei erfolglosem Ablauf dieser Frist ist der Vertragsbedienstete wieder jener Verwendung zuzuweisen, die er vor der Betrauung innehatte. Ist er im Zusammenhang mit der Betrauung in eine höhere Entlohnungsgruppe überstellt worden, so ist er bei erfolglosem Ablauf der Frist in jene Entlohnungsgruppe zu überstellen, der er vor der seinerzeitigen Überstellung angehört hat. Die angeführten Maßnahmen bedürfen nicht der Zustimmung des Vertragsbediensteten. Der Vertragsbedienstete ist danach so zu behandeln, als wäre die seinerzeitige Betrauung (Überstellung) unterblieben.
 
 ## § 95
-<!-- {"label":"§ 95","id":"NOR40013542","since":"2001-01-01","amended_by":"BGBl. I Nr. 142/2000"} -->
+<!-- {"label":"§ 95","id":"NOR40013572","since":"2002-01-01","amended_by":"BGBl. I Nr. 142/2000"} -->
 
 Abschnitt IX
 Schlußbestimmungen
