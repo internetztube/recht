@@ -384,17 +384,3 @@ begeht, sofern die Tat nicht eine gerichtlich strafbare Handlung darstellt, eine
 **Anlage 3a**
 -------------
 (Anm.: Anlage 3a kann nicht dargestellt werden, es wird daher auf die gedruckte Form des BGBl. verwiesen.)
-
-## Anl. 4
-<!-- {"label":"Anl. 4","id":"NOR12063625","since":"1993-01-01"} -->
-
-**Anlage 4**
-------------
-(Anm.: Anlage 4 kann nicht dargestellt werden, es wird daher auf die gedruckte Form des BGBl. verwiesen.)
-
-## Anl. 5
-<!-- {"label":"Anl. 5","id":"NOR12063626","since":"1993-01-01"} -->
-
-**Anlage 5**
-------------
-(Anm.: Anlage 5 kann nicht dargestellt werden, es wird daher auf die gedruckte Form des BGBl. verwiesen.)
