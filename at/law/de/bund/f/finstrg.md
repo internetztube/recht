@@ -133,10 +133,10 @@ Keine Strafe ohne Schuld.
 (3) Bei Finanzvergehen, deren Ahndung nicht dem Gericht vorbehalten ist, darf eine Freiheitsstrafe nur in den Fällen des §58 Abs.2 lit.a verhängt werden; sie darf das Höchstmaß von drei Monaten nicht übersteigen.
 
 ## Art. 1 § 16
-<!-- {"label":"Art. 1 § 16","id":"NOR40024953","since":"2002-01-01","amended_by":"BGBl. I Nr. 144/2001"} -->
+<!-- {"label":"Art. 1 § 16","id":"NOR40051961","since":"2004-06-05","amended_by":"BGBl. I Nr. 57/2004"} -->
 
 Geldstrafen.
-§ 16. Die Mindestgeldstrafe beträgt 7,25 Euro. Die Geldstrafen fließen dem Bund zu.
+§ 16. Die Mindestgeldstrafe beträgt 10 Euro. Die Geldstrafen fließen dem Bund zu.
 
 ## Art. 1 § 17
 <!-- {"label":"Art. 1 § 17","id":"NOR12054009","since":"1995-01-01","amended_by":"BGBl. Nr. 681/1994"} -->
@@ -183,11 +183,11 @@ Hiebei genügt es, wenn der Vorwurf zwar nicht den Eigentümer des Gegenstands, 
 (7) Der Wertersatz fließt dem Bund zu.
 
 ## Art. 1 § 20
-<!-- {"label":"Art. 1 § 20","id":"NOR12057453","since":"2000-01-01","amended_by":"BGBl. I Nr. 55/1999"} -->
+<!-- {"label":"Art. 1 § 20","id":"NOR40051962","since":"2004-06-05","amended_by":"BGBl. I Nr. 57/2004"} -->
 
-Ersatzfreiheitsstrafen.
+**Ersatzfreiheitsstrafen.**
 § 20. (1) Wird auf eine Geldstrafe oder auf Wertersatz erkannt, so ist zugleich die für den Fall der Uneinbringlichkeit an deren Stelle tretende Ersatzfreiheitsstrafe festzusetzen.
-(2) Die gemäß Abs. 1 anstelle einer Geldstrafe und eines Wertersatzes festzusetzenden Ersatzfreiheitsstrafen dürfen bei Finanzvergehen, deren Ahndung dem Gericht vorbehalten ist, das Höchstmaß von je einem Jahr, wenn jedoch die Geldstrafdrohung das Zweifache des Betrages, nach dem sich sonst die Strafdrohung richtet, übersteigt, das Höchstmaß von je eineinhalb Jahren, bei Finanzvergehen, deren Ahndung in den Fällen des § 58 Abs. 2 lit. a dem Spruchsenat vorbehalten ist, das Höchstmaß von je drei Monaten und bei den übrigen Finanzvergehen das Höchstmaß von je sechs Wochen nicht übersteigen.
+(2) Die gemäß Abs. 1 anstelle einer Geldstrafe und eines Wertersatzes festzusetzenden Ersatzfreiheitsstrafen dürfen bei Finanzvergehen, deren Ahndung dem Gericht vorbehalten ist, das Höchstmaß von je einem Jahr, wenn jedoch die Geldstrafdrohung das Zweifache des Betrages, nach dem sich sonst die Strafdrohung richtet, übersteigt, das Höchstmaß von je eineinhalb Jahren und wenn dieser Betrag 500.000 Euro übersteigt, das Höchstmaß von je zwei Jahren nicht übersteigen; bei Finanzvergehen, deren Ahndung in den Fällen des § 58 Abs. 2 lit. a dem Spruchsenat vorbehalten ist, dürfen die Ersatzfreiheitsstrafen das Höchstmaß von je drei Monaten und bei den übrigen Finanzvergehen das Höchstmaß von je sechs Wochen nicht übersteigen.
 
 ## Art. 1 § 21
 <!-- {"label":"Art. 1 § 21","id":"NOR12043052","since":"1976-01-01","amended_by":"BGBl. Nr. 335/1975"} -->
@@ -199,24 +199,26 @@ Ersatzfreiheitsstrafen.
 (4) Ist die Zusatzstrafe (Abs.3) im verwaltungsbehördlichen Finanzstrafverfahren zu verhängen, so ist es ohne Einfluß, ob die vorangegangene Bestrafung durch eine Finanzstrafbehörde anderer sachlicher oder örtlicher Zuständigkeit oder durch das Gericht erfolgt ist. Wird die Zusatzstrafe durch ein Gericht verhängt, so hat dieses auch die vorangegangene Bestrafung durch eine Finanzstrafbehörde zu berücksichtigen.
 
 ## Art. 1 § 22
-<!-- {"label":"Art. 1 § 22","id":"NOR12043053","since":"1976-01-01","amended_by":"BGBl. Nr. 335/1975"} -->
+<!-- {"label":"Art. 1 § 22","id":"NOR40051963","since":"2004-06-05","amended_by":"BGBl. I Nr. 57/2004"} -->
 
-§ 22. (1) Hat jemand durch eine Tat oder durch mehrere selbständige Taten Finanzvergehen und strafbare Handlungen anderer Art begangen und wird über diese vom Gericht gleichzeitig erkannt, so sind die Strafen für die Finanzvergehen nach Maßgabe des § 21 gesondert von den Strafen für die anderen strafbaren Handlungen zu verhängen.
+§22. (1) Hat jemand durch eine Tat oder durch mehrere selbständige Taten Finanzvergehen und strafbare Handlungen anderer Art begangen und wird über diese vom Gericht gleichzeitig erkannt, so sind die Strafen für die Finanzvergehen nach Maßgabe des §21 gesondert von den Strafen für die anderen strafbaren Handlungen zu verhängen.
 (2) Ist ein Finanzvergehen auf betrügerische Weise oder durch Täuschung begangen worden, so ist die Tat ausschließlich als Finanzvergehen zu ahnden.
+(3) Sind von einem Täter Finanzvergehen und im Zusammenhang damit strafbare Handlungen nach §223 StGB oder §293 StGB begangen worden, so sind ausschließlich die Finanzvergehen zu ahnden.
 
 ## Art. 1 § 23
-<!-- {"label":"Art. 1 § 23","id":"NOR12054010","since":"1995-01-01","amended_by":"BGBl. Nr. 681/1994"} -->
+<!-- {"label":"Art. 1 § 23","id":"NOR40051964","since":"2004-06-05","amended_by":"BGBl. I Nr. 57/2004"} -->
 
-Strafbemessung; Anrechnung der Vorhaft.
-§ 23. (1) Grundlage für die Bemessung der Strafe ist die Schuld des Täters.
-(2) Bei Bemessung der Strafe sind die Erschwerungs- und die Milderungsgründe, soweit sie nicht schon die Strafdrohung bestimmen, gegeneinander abzuwägen. Im übrigen gelten die §§ 32 bis 35 StGB sinngemäß.
+**Strafbemessung; Anrechnung der Vorhaft.**
+§23. (1) Grundlage für die Bemessung der Strafe ist die Schuld des Täters.
+(2) Bei Bemessung der Strafe sind die Erschwerungs- und die Milderungsgründe, soweit sie nicht schon die Strafdrohung bestimmen, gegeneinander abzuwägen. Im übrigen gelten die §§32 bis 35 StGB sinngemäß.
 (3) Bei Bemessung der Geldstrafe sind auch die persönlichen Verhältnisse und die wirtschaftliche Leistungsfähigkeit des Täters zu berücksichtigen.
-(4) Die verwaltungsbehördliche und die gerichtliche Verwahrung sowie die verwaltungsbehördliche und die gerichtliche Untersuchungshaft sind auf die Strafe anzurechnen, wenn der Täter die Haft
+(4) Bei Finanzvergehen, deren Strafdrohung sich nach einem Wertbetrag richtet, ist die Bemessung der Geldstrafe mit einem ein Zehntel des Höchstmaßes der angedrohten Geldstrafe unterschreitenden Betrag nur zulässig, wenn besondere Gründe vorliegen.
+(5) Die verwaltungsbehördliche und die gerichtliche Verwahrung sowie die verwaltungsbehördliche und die gerichtliche Untersuchungshaft sind auf die Strafe anzurechnen, wenn der Täter die Haft
 - a) in dem Verfahren wegen des Finanzvergehens, für das er bestraft wird, oder
 - b) sonst nach der Begehung dieser Tat wegen des Verdachts eines Finanzvergehens oder, bei Anrechnung durch das Gericht, wegen des Verdachts einer anderen mit Strafe bedrohten Handlung
 erlitten hat, jedoch in beiden Fällen nur, soweit die Haft nicht bereits auf eine andere Strafe angerechnet oder der Verhaftete dafür entschädigt worden ist. Wird auf mehrere Strafen erkannt, so hat die Anrechnung zunächst auf diejenigen Strafen zu erfolgen, die nicht bedingt nachgesehen werden, im übrigen zunächst auf die Freiheitsstrafe, sodann auf die Geldstrafe und schließlich auf den Wertersatz.
-(5) Für die Anrechnung der Vorhaft auf die Geldstrafe und den Wertersatz sind die an deren Stelle tretenden Ersatzfreiheitsstrafen maßgebend.
-(6) Hat der Täter für die Tat, derentwegen er im Inland bestraft wird, schon im Ausland eine Strafe verbüßt, so ist sie auf die im Inland verhängte Strafe anzurechnen.
+(6) Für die Anrechnung der Vorhaft auf die Geldstrafe und den Wertersatz sind die an deren Stelle tretenden Ersatzfreiheitsstrafen maßgebend.
+(7) Hat der Täter für die Tat, derentwegen er im Inland bestraft wird, schon im Ausland eine Strafe verbüßt, so ist sie auf die im Inland verhängte Strafe anzurechnen.
 
 ## Art. 1 § 24
 <!-- {"label":"Art. 1 § 24","id":"NOR12057454","since":"2000-01-01","amended_by":"BGBl. I Nr. 55/1999"} -->
@@ -284,7 +286,7 @@ Haftung.
 (3) Wird die im § 15 BAO vorgeschriebene Anzeige innerhalb der dort vorgeschriebenen Frist ordnungsgemäß erstattet, so ist sie einer Selbstanzeige derjenigen, welche die im § 15 BAO bezeichnete Erklärung abzugeben unterlassen oder unrichtig oder unvollständig abgegeben haben, gleichzuhalten; die Bestimmungen des § 29 gelten sinngemäß.
 
 ## Art. 1 § 31
-<!-- {"label":"Art. 1 § 31","id":"NOR12057455","since":"2000-01-01","amended_by":"BGBl. I Nr. 55/1999"} -->
+<!-- {"label":"Art. 1 § 31","id":"NOR40051965","since":"2004-06-05","amended_by":"BGBl. I Nr. 57/2004"} -->
 
 Verjährung der Strafbarkeit.
 § 31. (1) Die Strafbarkeit eines Finanzvergehens erlischt durch Verjährung. Die Verjährungsfrist beginnt, sobald die mit Strafe bedrohte Tätigkeit abgeschlossen ist oder das mit Strafe bedrohte Verhalten aufhört. Gehört zum Tatbestand ein Erfolg, so beginnt die Verjährungsfrist erst mit dessen Eintritt zu laufen. Sie beginnt aber nie früher zu laufen als die Verjährungsfrist für die Festsetzung der Abgabe, gegen die sich die Straftat richtet.
@@ -295,7 +297,7 @@ Verjährung der Strafbarkeit.
 - b) die Zeit, während der wegen der Tat gegen den Täter ein Strafverfahren bei Gericht oder bei einer Finanzstrafbehörde anhängig ist;
 - c) die Zeit, während der bezüglich des Finanzstrafverfahrens oder der mit diesem im Zusammenhang stehenden Abgaben- oder Monopolverfahren ein Verfahren beim Verfassungsgerichtshof oder beim Verwaltungsgerichtshof anhängig ist;
 - d) die Probezeit nach § 90f Abs. 1 StPO sowie die Fristen zur Zahlung eines Geldbetrages samt allfälliger Schadensgutmachung und zur Erbringung gemeinnütziger Leistungen samt allfälligem Tatfolgenausgleich (§§ 90c Abs. 2 und 3, 90d Abs. 1 und 3 StPO).
-(5) Bei Finanzvergehen, für deren Verfolgung die Finanzstrafbehörde zuständig ist, erlischt die Strafbarkeit jedenfalls, wenn seit dem Beginn der Verjährungsfrist zehn Jahre verstrichen sind.
+(5) Bei Finanzvergehen, für deren Verfolgung die Finanzstrafbehörde zuständig ist, erlischt die Strafbarkeit jedenfalls, wenn seit dem Beginn der Verjährungsfrist zehn Jahre und gegebenenfalls die in Abs. 4 lit. c genannte Zeit verstrichen sind.
 (6) Die Bestimmungen der Abs. 1 bis 5 gelten dem Sinne nach auch für die Nebenbeteiligten (§ 76) und für das selbständige Verfahren (§§ 148 und 243).
 
 ## Art. 1 § 32
@@ -376,14 +378,14 @@ bewirkt und dies nicht nur für möglich, sondern für gewiß hält.
 (5) Die Abgabenhehlerei ist auch dann strafbar, wenn die Person, die den Schmuggel, die Verzollungsumgehung oder die Verkürzung von Verbrauchsteuern oder von Eingangs- oder Ausgangsabgaben begangen hat, nicht bestraft werden kann.
 
 ## Art. 1 § 38
-<!-- {"label":"Art. 1 § 38","id":"NOR12057367","since":"1999-01-13","amended_by":"BGBl. I Nr. 28/1999"} -->
+<!-- {"label":"Art. 1 § 38","id":"NOR40051966","since":"2004-06-05","amended_by":"BGBl. I Nr. 57/2004"} -->
 
 Strafe bei Vorliegen erschwerender Umstände.
 § 38. (1) Mit Geldstrafe bis zum Dreifachen des Betrages, nach dem sich sonst die Strafdrohung richtet, ist zu bestrafen,
 - a) wer einen Schmuggel, eine Abgabenhinterziehung oder eine Hinterziehung von Eingangs- oder Ausgangsabgaben oder eine Abgabenhehlerei nach § 37 Abs. 1 begeht, wobei es ihm darauf ankommt, sich durch die wiederkehrende Begehung eine fortlaufende Einnahme zu verschaffen (gewerbsmäßige Begehung);
 - b) wer den Schmuggel als Mitglied einer Bande von mindestens drei Personen, die sich zum Schmuggeln verbunden haben, unter Mitwirkung (§ 11) eines anderen Bandenmitglieds begeht;
 - c) wer einen Schmuggel begeht, bei dem er oder mit seinem Wissen ein anderer an der Tat Beteiligter eine Waffe oder ein anderes Mittel bei sich führt, wobei es ihm darauf ankommt, damit den Widerstand einer Person zu überwinden oder zu verhindern.
-Daneben ist nach Maßgabe des § 15 auf Freiheitsstrafe bis zu drei Jahren zu erkennen. Außerdem sind die Bestimmungen der §§ 33, 35 und 37 über den Verfall anzuwenden; der Verfall umfaßt auch die Beförderungsmittel im Sinne des § 17 Abs. 2 lit. c Z 3.
+Daneben ist nach Maßgabe des § 15 auf Freiheitsstrafe bis zu drei Jahren, beträgt der strafbestimmende Wertbetrag jedoch mehr als 500.000 Euro, auf Freiheitsstrafe bis zu fünf Jahren zu erkennen. Außerdem sind die Bestimmungen der §§ 33, 35 und 37 über den Verfall anzuwenden; der Verfall umfaßt auch die Beförderungsmittel im Sinne des § 17 Abs. 2 lit. c Z 3.
 (2) Die Strafdrohung gilt nur für diejenigen Beteiligten, deren Vorsatz die im Abs. 1 bezeichneten erschwerenden Umstände umfaßt.
 
 ## Art. 1 § 39
