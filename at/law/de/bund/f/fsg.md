@@ -13,7 +13,7 @@ language_status: "official"
 # Führerscheingesetz
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR12159041","since":"1998-07-22","amended_by":"BGBl. I Nr. 94/1998"} -->
+<!-- {"label":"§ 1","id":"NOR40017078","since":"2001-07-01","amended_by":"BGBl. I Nr. 25/2001"} -->
 
 **1. Abschnitt**
 **Allgemeiner Teil**
@@ -26,10 +26,12 @@ language_status: "official"
 - 1. Kraftfahrzeugen mit einer Bauartgeschwindigkeit von nicht mehr als 10 km/h;
 - 2. Motorfahrrädern, die den Bestimmungen des KFG 1967 unterliegen, sowie von vierrädrigen Leichtkraftfahrzeugen;
 - 3. Invalidenkraftfahrzeugen.
-(6) Das Lenken von Kraftfahrzeugen gemäß Abs. 5 ohne Lenkberechtigung ist jedoch nur zulässig, wenn:
+(6) Das Lenken von Kraftfahrzeugen gemäß Abs. 5 ist jedoch nur zulässig, wenn:
 - 1. der Lenker eines in Abs. 5 Z 1 genannten Kraftfahrzeuges das 16. Lebensjahr vollendet hat;
-- 2. der Lenker eines Motorfahrrades oder eines vierrädrigen Leichtkraftfahrzeuges das 16. Lebensjahr vollendet hat; bis zum vollendeten 24. Lebensjahr muß der Lenker jedoch einen Mopedausweis (§ 31) besitzen;
-- 3. der Lenker eines Invalidenkraftfahrzeuges mit einer Bauartgeschwindigkeit von mehr als 10 km/h das 16. Lebensjahr vollendet hat und bis zum vollendeten 24. Lebensjahr einen Mopedausweis (§ 31) besitzt.
+- 2. der Lenker eines Motorfahrrades das 16. Lebensjahr – bei Vorliegen der Voraussetzungen des § 31 Abs. 2 und 3 das 15. Lebensjahr – vollendet hat; bis zum vollendeten 24. Lebensjahr muss der Lenker jedoch einen Mopedausweis (§ 31) besitzen;
+- 3. der Lenker eines vierrädrigen Leichtkraftfahrzeuges das 16. Lebensjahr vollendet hat und einen Mopedausweis mit der Eintragung “vierrädriges Leichtkraftfahrzeug” (§ 31 Abs. 3a) besitzt;
+- 4. der Lenker eines Invalidenkraftfahrzeuges mit einer Bauartgeschwindigkeit von mehr als 10 km/h das 16. Lebensjahr vollendet hat und bis zum vollendeten 24. Lebensjahr einen Mopedausweis (§ 31) besitzt.
+Ein Mopedausweis gemäß § 31 Abs. 3a berechtigt auch zum Lenken von in Z 2 und 4 genannten Kraftfahrzeugen. Der Besitz eines Mopedausweises zum Lenken von in Z 2 bis 4 genannten Kraftfahrzeugen ist nicht erforderlich, wenn der Lenker im Besitz einer Lenkberechtigung ist.
 
 ## § 2
 <!-- {"label":"§ 2","id":"NOR40017079","since":"2001-03-31","amended_by":"BGBl. I Nr. 25/2001"} -->
@@ -581,7 +583,7 @@ so hat die Entziehungsdauer mindestens drei Monate zu betragen.
 (3) Betrifft das Verfahren gemäß Abs. 1 den Besitzer einer in einem EWR-Staat erteilten Lenkberechtigung, der seinen Hauptwohnsitz nach Österreich verlegt hat, so hat die Behörde eine Entziehung auszusprechen und den Führerschein des Betroffenen einzuziehen und der Ausstellungsbehörde zurückzustellen. Nach Ablauf der Entziehungsdauer hat der Betroffene einen Antrag auf Ausstellung und Ausfolgung eines österreichischen Führerscheines gemäß § 15 Abs. 3 zu stellen, oder, falls die Entziehungsdauer 18 Monate oder mehr war, auf Erteilung einer österreichischen Lenkberechtigung.
 
 ## § 31
-<!-- {"label":"§ 31","id":"NOR40017498","since":"2001-03-31","amended_by":"BGBl. I Nr. 25/2001"} -->
+<!-- {"label":"§ 31","id":"NOR40017081","since":"2001-07-01","amended_by":"BGBl. I Nr. 25/2001"} -->
 
 **6. Abschnitt**
 **Andere Dokumente**
@@ -720,12 +722,13 @@ Diese ermächtigten Stellen unterliegen hinsichtlich der auf Grund dieser Ermäc
 § 37a. Wer entgegen der Bestimmung des § 14 Abs. 8 ein Kraftfahrzeug in Betrieb nimmt oder lenkt, begeht eine Verwaltungsübertretung und ist, sofern nicht auch ein Verstoß gegen § 99 Abs. 1 StVO 1960 vorliegt, mit einer Geldstrafe von 3 000 S bis 50 000 S, im Falle ihrer Uneinbringlichkeit mit einer Ersatzfreiheitsstrafe bis zu sechs Wochen zu bestrafen. Bei der Strafbemessung sind auch der Grad der Alkoholisierung und die Häufigkeit der Verstöße zu berücksichtigen.
 
 ## § 38
-<!-- {"label":"§ 38","id":"NOR12157959","since":"1997-11-01"} -->
+<!-- {"label":"§ 38","id":"NOR40017084","since":"2001-07-01","amended_by":"BGBl. I Nr. 25/2001"} -->
 
 **Zwangsmaßnahmen**
 § 38. (1) Die Organe des öffentlichen Sicherheitsdienstes und der Straßenaufsicht sind berechtigt, Personen am Lenken oder an der Inbetriebnahme eines Fahrzeuges zu hindern, wenn diese hiedurch eine Übertretung begehen oder begehen würden:
 - 1. des § 1 Abs. 3 (Lenken ohne gültige Lenkberechtigung für die betreffende Klasse),
-- 2. des § 1 Abs. 6 Z 2 und 3 (Lenken eines Motorfahrrades oder eines Invalidenkraftfahrzeuges vor dem 24. Lebensjahr ohne Mopedausweis oder trotz verhängtem Lenkverbot),
+- 2. des § 1 Abs. 6 Z 2 und 4 (Lenken eines Motorfahrrades oder eines Invalidenkraftfahrzeuges vor dem 24. Lebensjahr ohne Mopedausweis oder trotz verhängtem Lenkverbot),
+- 2a. des § 1 Abs. 6 Z 3 (Lenken eines vierrädrigen Leichtkraftfahrzeuges ohne Mopedausweis mit der Eintragung “vierrädriges Leichtkraftfahrzeug” oder trotz aufrechtem Lenkverbot),
 - 3. des § 1 Abs. 6 Z 1 (Lenken eines dort genannten Kraftfahrzeuges vor Vollendung des 16. Lebensjahres),
 - 4. des § 14 Abs. 1, wenn der Besitz der vorgeschriebenen Lenkberechtigung nicht glaubhaft gemacht werden kann oder wenn die Lenkberechtigung gemäß §§ 24 bis 26 entzogen oder der Führerschein gemäß § 39 vorläufig abgenommen wurde.
 (2) Zu diesem Zweck sind erforderlichenfalls, je nach Lage des Falles und Art des Fahrzeuges oder der Beladung, Zwangsmaßnahmen, wie etwa Abnahme der Fahrzeugschlüssel, Absperren oder Einstellen des Fahrzeuges, Anbringen von technischen Sperren und dergleichen anzuwenden. Solche Zwangsmaßnahmen sind unverzüglich aufzuheben, wenn der Grund für ihre Anwendung weggefallen ist oder wenn eine andere Person, bei der keine Hinderungsgründe gegeben sind, beabsichtigt, das Fahrzeug in Betrieb zu nehmen und zu lenken.
@@ -741,7 +744,7 @@ Diese ermächtigten Stellen unterliegen hinsichtlich der auf Grund dieser Ermäc
 (5) Das Lenken von Kraftfahrzeugen, für die der Besitz einer Lenkberechtigung vorgeschrieben ist, vor der Wiederausfolgung des vorläufig abgenommenen Führerscheines ist unzulässig.
 
 ## § 40
-<!-- {"label":"§ 40","id":"NOR40017085","since":"2001-03-31","amended_by":"BGBl. I Nr. 25/2001"} -->
+<!-- {"label":"§ 40","id":"NOR40017086","since":"2001-07-01","amended_by":"BGBl. I Nr. 25/2001"} -->
 
 **9. Abschnitt**
 **Übergangs- und Schlußbestimmungen**
