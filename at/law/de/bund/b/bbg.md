@@ -89,12 +89,12 @@ language_status: "official"
 (4) Der Bundesbehindertenbeirat schlägt dem Bundesminister für Arbeit und Soziales aus seiner Mitte die Mitglieder des Kuratoriums des Nationalfonds vor (§ 31).
 
 ## § 9
-<!-- {"label":"§ 9","id":"NOR12108175","since":"1994-01-01","amended_by":"BGBl. Nr. 26/1994"} -->
+<!-- {"label":"§ 9","id":"NOR12116478","since":"1999-09-01","amended_by":"BGBl. I Nr. 177/1999"} -->
 
 § 9. (1) Dem Beirat gehören als stimmberechtigte Mitglieder an:
 - 1. der Vorsitzende,
 - 2. je ein Vertreter der im Nationalrat vertretenen Parteien,
-- 3. je ein Vertreter des Bundesministeriums für Arbeit und Soziales, des Bundesministeriums für Finanzen, des Bundesministeriums für Umwelt, Jugend und Familie und des Bundesministeriums für Gesundheit, Sport und Konsumentenschutz,
+- 3. zwei Vertreter des Bundesministeriums für Arbeit, Gesundheit und Soziales, je ein Vertreter des Bundesministeriums für Finanzen und des Bundesministeriums für Umwelt, Jugend und Familie,
 - 4. zwei Vertreter der Bundesländer,
 - 5. ein Vertreter des Hauptverbandes der österreichischen Sozialversicherungsträger,
 - 6. je drei Vertreter der Dienstgeber- und Dienstnehmerorganisationen,
@@ -105,14 +105,14 @@ language_status: "official"
 (5) Die Bürogeschäfte des Beirates sind vom Bundesministerium für Arbeit und Soziales zu führen.
 
 ## § 10
-<!-- {"label":"§ 10","id":"NOR12104693","since":"1990-07-01"} -->
+<!-- {"label":"§ 10","id":"NOR12116479","since":"1999-09-01","amended_by":"BGBl. I Nr. 177/1999"} -->
 
 § 10. (1) Die im § 9 Abs. 1 Z 2 bis 7 genannten Mitglieder werden vom Bundesminister für Arbeit und Soziales in den Beirat berufen. Das Vorschlagsrecht steht zu:
 - 1. Für die im § 9 Abs. 1 Z 2 genannten Mitglieder den Klubs der im Nationalrat vertretenen Parteien, und wenn kein Klub vorhanden ist, den Abgeordneten der Partei gemeinsam;
 - 2. für die im § 9 Abs. 1 Z 3 und Abs. 3 genannten Mitglieder den zuständigen Bundesministern;
 - 3. für die im § 9 Abs. 1 Z 4 genannten Mitglieder den Bundesländern gemeinsam;
 - 4. für das im § 9 Abs. 1 Z 5 genannte Mitglied dem Hauptverband der österreichischen Sozialversicherungsträger;
-- 5. für die im § 9 Abs. 1 Z 6 genannten Mitglieder hinsichtlich je eines Vertreters der Bundeskammer der gewerblichen Wirtschaft, der Präsidentenkonferenz der Landwirtschaftskammern Österreichs, der Vereinigung Österreichischer Industrieller, dem Österreichischen Arbeiterkammertag, dem Österreichischen Landarbeiterkammertag und dem Österreichischen Gewerkschaftsbund;
+- 5. für die im § 9 Abs. 1 Z 6 genannten Mitglieder hinsichtlich je eines Vertreters der Wirtschaftskammer Österreich, der Präsidentenkonferenz der Landwirtschaftskammern Österreichs, der Vereinigung der Österreichischen Industrie, der Bundesarbeitskammer, dem Österreichischen Landarbeiterkammertag und dem Österreichischen Gewerkschaftsbund;
 - 6. für die im § 9 Abs. 1 Z 7 genannten Mitglieder der Vereinigung, die für das gesamte Bundesgebiet als Dachorganisation konstituiert ist und in der die Mehrzahl jener Vereinigungen vertreten ist, die gemäß deren Satzungen für das ganze Bundesgebiet gebildet sind, Zweigorganisationen besitzen und die Förderung der wirtschaftlichen, sozialen und kulturellen Interessen von behinderten Menschen zum Ziele haben.
 (2) Bestehen nebeneinander mehrere Vereinigungen, auf die die Voraussetzungen des Abs. 1 Z 6 zutreffen, so ist für die Aufteilung des Vorschlagsrechtes das zwischen ihnen erzielte Übereinkommen maßgebend. Kommt eine Vereinbarung über das Vorschlagsrecht nicht zustande, so entscheidet hierüber der Bundesminister für Arbeit und Soziales unter Bedachtnahme auf die Mitgliederstärke der in Betracht kommenden Vereinigungen.
 (3) Wird der Vorschlag nicht innerhalb von zwei Monaten nach Einladung durch den Bundesminister für Arbeit und Soziales erstattet, so verringert sich für die Dauer der Nichtausübung des Vorschlagsrechtes die Mitgliederzahl des Beirates um die Anzahl der nicht zur Besetzung vorgeschlagenen Mitglieder.
@@ -125,11 +125,11 @@ language_status: "official"
 (2) Die Mitgliedschaft im Beirat ist ein unbesoldetes Ehrenamt. Den Mitgliedern (Ersatzmitgliedern) und den gemäß § 9 Abs. 3 beigezogenen Fachleuten gebührt für die Teilnahme an den Sitzungen des Beirates, seiner Ausschüsse und des Kuratoriums der Ersatz der Reise- und Aufenthaltskosten unter Anwendung der für Schöffen und Geschworne geltenden Bestimmungen des Gebührenanspruchsgesetzes 1975, BGBl. Nr. 136.
 
 ## § 12
-<!-- {"label":"§ 12","id":"NOR12108176","since":"1994-01-01","amended_by":"BGBl. Nr. 26/1994"} -->
+<!-- {"label":"§ 12","id":"NOR12116480","since":"1999-09-01","amended_by":"BGBl. I Nr. 177/1999"} -->
 
 § 12. (1) Die Sitzungen des Beirates werden vom Vorsitzenden nach Bedarf einberufen, mindestens aber einmal im Jahr. Der Beirat ist auch dann einzuberufen, wenn mindestens ein Drittel seiner Mitglieder dies unter schriftlicher Bekanntgabe des Verhandlungsgegenstandes beantragt.
 (2) Die Einladungen an die Mitglieder sollen mit der Tagesordnung nach Möglichkeit 14 Tage vor der Sitzung zugestellt werden.
-(3) Wenn alle Mitglieder ordnungsgemäß geladen sind, ist der Beirat bei Anwesenheit von mindestens der Hälfte seiner Mitglieder beschlußfähig. Er faßt seine Beschlüsse mit einfacher Mehrheit der abgegebenen Stimmen. Bei Stimmengleichheit entscheidet die Stimme des Vorsitzenden.
+(3) Wenn alle Mitglieder ordnungsgemäß geladen sind, ist der Beirat bei Anwesenheit von mindestens der Hälfte seiner Mitglieder beschlußfähig. Wurden die Mitglieder ordnungsgemäß geladen, ist der Beirat auch dann beschlußfähig, wenn nach Ablauf von 30 Minuten ab dem anberaumten Sitzungsbeginn weniger als die Hälfte der geladenen Mitglieder anwesend ist. Er faßt seine Beschlüsse mit einfacher Mehrheit der abgegebenen Stimmen. Bei Stimmengleichheit entscheidet die Stimme des Vorsitzenden.
 (4) Der Beirat hat aus seiner Mitte einen Schriftführer zu wählen. Über jede Sitzung ist durch Bedienstete des Bundesministeriums für Arbeit und Soziales ein Protokoll zu führen, das vom Schriftführer und vom Vorsitzenden zu unterfertigen ist. Den Mitgliedern und Ersatzmitgliedern ist eine Protokollausfertigung zu übermitteln.
 
 ## § 13
@@ -141,25 +141,26 @@ language_status: "official"
 - 3. wenn das Mitglied (Ersatzmitglied) sich der Vernachlässigung seiner Pflichten schuldig gemacht hat.
 
 ## § 14
-<!-- {"label":"§ 14","id":"NOR12109822","since":"1994-07-01","amended_by":"BGBl. Nr. 314/1994"} -->
+<!-- {"label":"§ 14","id":"NOR12116481","since":"1999-09-01","amended_by":"BGBl. I Nr. 177/1999"} -->
 
 **ABSCHNITT III**
 **AUSKUNFT, BERATUNG UND BETREUUNG**
 **Sozial-Service**
 § 14. (1) Behinderten und von konkreter Behinderung bedrohten Menschen ist zur Bewältigung ihrer Lebensumstände Hilfe zu gewähren, wenn sie aus eigener Kraft nicht fähig sind, ihre Schwierigkeiten zu beseitigen, zu mildern oder deren Verschlimmerung zu verhüten.
-(2) Die Hilfe ist von den Bundesämtern für Soziales und Behindertenwesen als Sozial-Service anzubieten und hat alle Sach- und Rechtsfragen zu umfassen, die für den Hilfesuchenden von Bedeutung sein können.
+(1a) Über den im Abs. 1 angeführten Personenkreis hinaus können auch an andere Personen Auskünfte erteilt und andere Personen beraten werden, wenn dies der Erreichung des im § 1 umschriebenen Zieles dient.
+(2) Die Hilfe ist von den Bundesämtern für Soziales und Behindertenwesen als Sozial-Service anzubieten und hat alle Sach- und Rechtsfragen zu umfassen, die für den Hilfesuchenden vor allem im Zusammenhang mit der Behinderung von Bedeutung sind.
 (3) Zur Durchführung der Hilfsmaßnahmen ist jenes Bundesamt für Soziales und Behindertenwesen zuständig, in dessen Sprengel der Hilfesuchende seinen ständigen Aufenthalt hat.
 (4) Die Hilfe ist auch außerhalb des Sitzes der Bundesämter für Soziales und Behindertenwesen in Form von mobilen Beratungsdiensten anzubieten. Ständige Beratungsstellen außerhalb des Sitzes der Bundesämter für Soziales und Behindertenwesen sind einzurichten, wenn dies im Interesse der Zweckmäßigkeit, Raschheit, Einfachheit und Kostenersparnis gelegen ist.
 
 ## § 15
-<!-- {"label":"§ 15","id":"NOR12109823","since":"1994-07-01","amended_by":"BGBl. Nr. 314/1994"} -->
+<!-- {"label":"§ 15","id":"NOR12116482","since":"1999-09-01","amended_by":"BGBl. I Nr. 177/1999"} -->
 
 **Maßnahmen der Hilfe**
 § 15. (1) Als Maßnahmen der Hilfe kommen vor allem in Betracht:
 - 1. die Aufklärung über die nach den einschlägigen Gesetzen bestehenden Rechte und Pflichten,
 - 2. die Vermittlung an die zuständigen Stellen,
 - 3. die Unterstützung bei der Erlangung von Hilfen,
-- 4. die Beratung in Hilfsmittelangelegenheiten unter Heranziehung der Informationen aus der Zentralen Hilfsmittelberatungsstelle,
+- 4. die Beratung über Hilfsmittel (§ 18),
 - 5. die Vermittlung der Inanspruchnahme aller Arten der Hilfe aus der freien Wohlfahrt.
 (2) Die Bundesämter für Soziales und Behindertenwesen sind verpflichtet, Anträge und Eingaben unverzüglich an die zuständigen Stellen weiterzuleiten.
 (3) Die Bundesämter für Soziales und Behindertenwesen haben mit den Gebietskörperschaften, mit Einrichtungen des öffentlichen und privaten Rechts und mit sonstigen Institutionen zusammenzuarbeiten, wenn dies der Erreichung des im § 1 umschriebenen Zieles dient. Wenn und soweit es erforderlich ist, haben sie zu diesem Zweck Vereinbarungen zu schließen.
@@ -171,19 +172,18 @@ language_status: "official"
 § 16. Hilfesuchende haben alle Tatsachen anzugeben und Beweismittel beizubringen, die für die Maßnahmen nach § 15 erheblich sind, soweit der maßgebende Sachverhalt nicht durch das Bundesamt für Soziales und Behindertenwesen festgestellt werden kann.
 
 ## § 17
-<!-- {"label":"§ 17","id":"NOR12109825","since":"1994-07-01","amended_by":"BGBl. Nr. 314/1994"} -->
+<!-- {"label":"§ 17","id":"NOR12116483","since":"1999-09-01","amended_by":"BGBl. I Nr. 177/1999"} -->
 
 **Beratungsdienst für entwicklungsgestörte Kinder und Jugendliche**
 § 17. (1) Das Bundesamt für Soziales und Behindertenwesen kann Beratungsdienste für entwicklungsgestörte und von Entwicklungsstörungen bedrohte Kinder und Jugendliche bis zum vollendeten 19. Lebensjahr einrichten, wenn die Notwendigkeit eines solchen Dienstes vom Bundesminister für Arbeit und Soziales im Einvernehmen mit dem Bundesminister für Umwelt, Jugend und Familie und dem betreffenden Land festgestellt wird.
-(2) Diese Dienste haben die Untersuchung, Beratung und Betreuung durch Ärzte, Psychologen, Sozialarbeiter und anderes Fachpersonal zu umfassen.
+(2) Diese Dienste haben die Untersuchung, Beratung und Betreuung durch Ärzte, Psychologen, diplomierte Sozialarbeiter und anderes Fachpersonal zu umfassen.
 
 ## § 18
-<!-- {"label":"§ 18","id":"NOR12109826","since":"1994-07-01","amended_by":"BGBl. Nr. 314/1994"} -->
+<!-- {"label":"§ 18","id":"NOR12116484","since":"1999-09-01","amended_by":"BGBl. I Nr. 177/1999"} -->
 
-**Zentrale Hilfsmittelberatungsstelle**
-§ 18. (1) Das Bundesamt für Soziales und Behindertenwesen für Wien, Niederösterreich und Burgenland hat mit Hilfe der automationsunterstützten Datenverarbeitung eine Zentrale Hilfsmittelberatungsstelle zur Erfassung und Dokumentation von Hilfsmitteln für behinderte Menschen zu führen.
-(2) Über den im § 14 angeführten Personenkreis hinaus können auch an andere Personen Auskünfte erteilt und andere Personen beraten werden, wenn dies der Erreichung des im § 1 umschriebenen Zieles dient.
-(3) Beim Aufbau der Dokumentation sowie bei der Auskunftserteilung und Beratung sind erforderlichenfalls Ärzte, Ergotherapeuten, Psychologen, sonstige Sachverständige und das Forschungsinstitut für Orthopädietechnik beizuziehen.
+**Hilfsmittelberatung**
+§ 18. (1) Die Bundesämter für Soziales und Behindertenwesen haben über die am österreichischen Markt angebotenen Hilfsmittel für behinderte Menschen zu beraten.
+(2) Bei der Auskunftserteilung und Beratung sind erforderlichenfalls Ärzte, Ergotherapeuten, Psychologen, sonstige Sachverständige und das Forschungsinstitut für Orthopädietechnik beizuziehen.
 
 ## § 19
 <!-- {"label":"§ 19","id":"NOR12109827","since":"1994-07-01","amended_by":"BGBl. Nr. 314/1994"} -->
@@ -193,15 +193,6 @@ language_status: "official"
 - 1. der Aufbau und die Führung einer Dokumentation über alle für die Auskunft, Beratung und Betreuung erforderlichen Unterlagen und Informationen;
 - 2. die Beobachtung der Probleme von behinderten und hilfesuchenden Menschen;
 - 3. die Herausgabe von Informationsmaterial für die Auskunft, Beratung und Betreuung.
-
-## § 20
-<!-- {"label":"§ 20","id":"NOR12109828","since":"1994-07-01"} -->
-
-§ 20. Zusätzlich zu den im § 19 genannten Aufgaben obliegt dem Bundesamt für Soziales und Behindertenwesen für Wien, Niederösterreich und Burgenland
-- 1. die Führung der Zentralen Hilfsmittelberatungsstelle (§ 18) und die Weitergabe der Informationen an die anderen Bundesämter für Soziales und Behindertenwesen;
-- 2. die Teilnahme an den Arbeiten des Österreichischen Normungsinstituts.
-(Anm.: Z 3 aufgehoben durch BGBl. Nr. 26/1994)
-(Anm.: Z 4 aufgehoben durch BGBl. Nr. 26/1994)
 
 ## § 21
 <!-- {"label":"§ 21","id":"NOR12109829","since":"1994-07-01","amended_by":"BGBl. Nr. 314/1994"} -->
@@ -228,11 +219,11 @@ language_status: "official"
 § 23. Als begünstigte Vereine im Sinne dieses Abschnittes sind jene anzusehen, die sich überwiegend die Betreuung behinderter Menschen zur Aufgabe gestellt haben und die eine angestrebte, im öffentlichen Interesse gelegene Rehabilitationsmaßnahme aus eigenen Mitteln nicht zu finanzieren vermögen.
 
 ## § 24
-<!-- {"label":"§ 24","id":"NOR12104709","since":"1990-07-01"} -->
+<!-- {"label":"§ 24","id":"NOR12116485","since":"1999-09-01","amended_by":"BGBl. I Nr. 177/1999"} -->
 
 **Zuwendungen**
-§ 24. (1) Die Zuwendungen erfolgen nach Maßgabe der Fondsmittel in Form von Geld- und Sachleistungen entsprechend den vom Kuratorium beschlossenen und in den „Amtlichen Nachrichten Arbeit – Gesundheit – Soziales“ kundgemachten Richtlinien.
-(2) Diese haben insbesondere nähere Bestimmungen über die Voraussetzungen, unter denen Hilfen gewährt werden können, über Art und Höhe der Zuwendungen sowie über den Entscheidungsrahmen der Fondsverwaltung zu enthalten.
+§ 24. (1) Die Zuwendungen erfolgen nach Maßgabe der Fondsmittel in Form von Geld- und Sachleistungen entsprechend den vom Kuratorium beschlossenen Richtlinien. Diese Richtlinien haben sowohl im Bundesministerium für Arbeit, Gesundheit und Soziales als auch in den Bundesämtern für Soziales und Behindertenwesen zur Einsichtnahme aufzuliegen.
+(2) Diese Richtlinien haben insbesondere nähere Bestimmungen über die Voraussetzungen, unter denen Hilfen gewährt werden können, über Art und Höhe der Zuwendungen sowie über den Entscheidungsrahmen der Fondsverwaltung zu enthalten.
 
 ## § 25
 <!-- {"label":"§ 25","id":"NOR12104710","since":"1990-07-01"} -->
@@ -277,7 +268,7 @@ language_status: "official"
 § 30. Alle Organe des Bundes und der durch die Bundesgesetzgebung zu regelnden Selbstverwaltung haben dem Fonds diejenigen Auskünfte zu erteilen, deren dieser zur Beurteilung der Frage bedarf, ob die Voraussetzungen für eine Zuwendung gemäß §§ 22 bis 24 gegeben sind. Die Auskunftspflicht erstreckt sich jedoch nicht auf die Tatsachen, die aus finanzbehördlichen Bescheiden des Leistungswerbers ersichtlich sind. Die Weitergabe solcher Daten ist nur in Durchführung des § 5 Abs. 3 zulässig.
 
 ## § 31
-<!-- {"label":"§ 31","id":"NOR12108181","since":"1994-01-01","amended_by":"BGBl. Nr. 26/1994"} -->
+<!-- {"label":"§ 31","id":"NOR12116486","since":"1999-09-01","amended_by":"BGBl. I Nr. 177/1999"} -->
 
 **Kuratorium**
 § 31. (1) Organ des Fonds ist das Kuratorium. Seine Mitglieder und Ersatzmitglieder werden vom Bundesminister für Arbeit und Soziales unter Bedachtnahme auf die Vorschläge des Bundesbehindertenbeirates bestellt. Dem Kuratorium gehören jedenfalls an:
@@ -287,13 +278,13 @@ language_status: "official"
 - 4. zwei Vertreter der Bundesländer;
 - 5. ein Vertreter des Hauptverbandes der österreichischen Sozialversicherungsträger;
 - 6. fünf Vertreter der im § 10 Abs. 1 Z 6 angeführten Vereinigung.
-(2) Die Amtsdauer des Kuratoriums beträgt vier Jahre. Eine Wiederbestellung oder frühere Abberufung ist zulässig.
+(2) Die Funktionsperiode des Kuratoriums beträgt vier Jahre. Nach Ablauf der Funktionsperiode hat das alte Kuratorium so lange die Geschäfte weiterzuführen, bis das neue Kuratorium zusammentritt. Die Zeit der Weiterführung der Geschäfte durch das alte Kuratorium zählt auf die vierjährige Funktionsperiode des neuen Kuratoriums. Für die Enthebung eines Mitgliedes (Ersatzmitgliedes) des Kuratoriums sind die Bestimmungen des § 13 anzuwenden. Eine Wiederbestellung oder frühere Abberufung ist zulässig.
 
 ## § 32
-<!-- {"label":"§ 32","id":"NOR12104717","since":"1990-07-01"} -->
+<!-- {"label":"§ 32","id":"NOR12116487","since":"1999-09-01","amended_by":"BGBl. I Nr. 177/1999"} -->
 
 **Sitzungen des Kuratoriums**
-§ 32. (1) Die Sitzungen des Kuratoriums finden mindestens viermal im Jahr statt und sind nicht öffentlich.
+§ 32. (1) Die Sitzungen des Kuratoriums finden nach Bedarf, mindestens aber zweimal im Jahr statt und sind nicht öffentlich.
 (2) An den Sitzungen nimmt ein Vertreter der Fondsverwaltung mit beratender Stimme teil. Erforderlichenfalls können vom Vorsitzenden Fachleute mit beratender Stimme beigezogen werden.
 (3) Für die Einberufung der Sitzungen, die Ladung der Mitglieder, die Beschlußfähigkeit und die Protokollführung gelten die Bestimmungen über den Bundesbehindertenbeirat.
 
@@ -334,7 +325,7 @@ language_status: "official"
 § 35. Der aus der Vollziehung der Bestimmungen über den „Nationalfonds zur besonderen Hilfe für behinderte Menschen“ erwachsende Verwaltungsaufwand ist vom Bund zu tragen.
 
 ## § 36
-<!-- {"label":"§ 36","id":"NOR12109832","since":"1994-07-01","amended_by":"BGBl. Nr. 314/1994"} -->
+<!-- {"label":"§ 36","id":"NOR12116488","since":"1999-09-01","amended_by":"BGBl. I Nr. 177/1999"} -->
 
 **ABSCHNITT V**
 **FÖRDERUNGEN BEI ANKAUF VON KRAFTFAHRZEUGEN**
@@ -342,7 +333,10 @@ language_status: "official"
 (2) Zuwendungen für die Abgeltung der Belastung können nach Maßgabe der für diesen Zweck im jeweiligen Bundesfinanzgesetz verfügbaren Ausgabenbeträge unter folgenden Voraussetzungen an behinderte Menschen gewährt werden:
 - 1. Zulassung des Kraftfahrzeuges für den behinderten Menschen;
 - 2. eigene Lenkerberechtigung des behinderten Menschen; von einem behinderten Menschen, der keine Lenkerberechtigung erlangen kann, ist glaubhaft zu machen, daß das Kraftfahrzeug überwiegend für seine persönliche Beförderung benützt wird und der Lenker des Kraftfahrzeuges mit ihm im gemeinsamen Haushalt lebt;
-- 3. Nachweis der dauernden starken Gehbehinderung durch einen Ausweis gemäß § 29b der Straßenverkehrsordnung 1960, BGBl. Nr. 159, oder Feststellung der Unzumutbarkeit der Benützung öffentlicher Verkehrsmittel wegen dauernder Gesundheitsschädigung auf Grund eines Gutachtens eines Arztes des zuständigen Bundesamtes für Soziales und Behindertenwesen;
+- 3. Nachweis der dauernden starken Gehbehinderung durch
+  - – einen Ausweis gemäß § 29b der Straßenverkehrsordnung 1960, BGBl. Nr. 159;
+  - – die Eintragung einer dauernden starken Gehbehinderung, der Unzumutbarkeit der Benützung öffentlicher Verkehrsmittel wegen dauernder Gesundheitsschädigung oder Blindheit im Behindertenpaß gemäß §§ 40 ff;
+  - – eine Feststellung der Unzumutbarkeit der Benützung öffentlicher Verkehrsmittel wegen dauernder Gesundheitsschädigung auf Grund eines Gutachtens eines Arztes des zuständigen Bundesamtes für Soziales und Behindertenwesen;
 - 4. Nachweis über den durch den behinderten Menschen erfolgten Erwerb des Kraftfahrzeuges.
 (3) Der Berechnung der Belastung ist der Kaufpreis des Kraftfahrzeuges bis zu einem Betrag von 250 000 S zuzüglich der Kosten für die durch die Behinderung notwendige Zusatzausstattung zugrunde zu legen.
 (4) Die Gewährung einer neuerlichen Zuwendung ist, sofern nicht besonders berücksichtigungswürdige Umstände vorliegen, erst nach Ablauf von fünf Jahren zulässig. Für die Berechnung dieser Frist sind die Daten der Zulassung der Kraftfahrzeuge maßgebend.
@@ -363,6 +357,16 @@ language_status: "official"
 <!-- {"label":"§ 39","id":"NOR12108185","since":"1994-01-01","amended_by":"BGBl. Nr. 26/1994"} -->
 
 § 39. Die § 22 Abs. 2 Z 1, §§ 25, 26 und 30 sind bei Entscheidungen über die Gewährung von Zuwendungen zur Abgeltung der Belastung anzuwenden.
+
+## § 39a
+<!-- {"label":"§ 39a","id":"NOR12116489","since":"1999-09-01","amended_by":"BGBl. I Nr. 177/1999"} -->
+
+**ABSCHNITT Va**
+**BLINDENFÜHRHUNDE**
+§ 39a. (1) Ein Blindenführhund ist ein Hund, der sich bei Nachweis der erforderlichen Gesundheit und seiner wesensmäßigen Eignung sowie nach Absolvierung einer speziellen Ausbildung – vor allem im Hinblick auf Gehorsam und Führfähigkeit – besonders zur Unterstützung eines blinden oder hochgradig sehbehinderten Menschen eignet.
+(2) Der Blindenführhund soll den behinderten Menschen im Bereich der Mobilität weitgehend unterstützen, die Wahrnehmungsprobleme blinder oder hochgradig sehbehinderter Menschen ausgleichen und ihnen eine gefahrlose Bewegung sowohl in vertrauter als auch in fremder Umgebung ermöglichen.
+(3) Voraussetzung für die Bezeichnung als „Blindenführhund“ und für die Gewährung einer finanziellen Unterstützung aus öffentlichen Mitteln zur Anschaffung eines Blindenführhundes ist die positive Beurteilung durch ein gemeinsames Gutachten von Sachverständigen, zu denen jedenfalls ein blinder oder hochgradig sehbehinderter Mensch gehören muß. Bei dieser Beurteilung ist vor allem auf Gehorsam, Verhalten und Führfähigkeit des Hundes sowie auf das funktionierende Zusammenspiel des blinden oder hochgradig sehbehinderten Menschen mit dem Hund Bedacht zu nehmen.
+(4) Nähere Bestimmungen über die Kriterien zur Beurteilung von Blindenführhunden sind vom Bundesminister für Arbeit, Gesundheit und Soziales in Form von Richtlinien festzulegen. Diese Richtlinien haben im Bundesministerium für Arbeit, Gesundheit und Soziales sowie bei allen Rehabilitationsträgern (§ 3) zur Einsichtnahme aufzuliegen.
 
 ## § 40
 <!-- {"label":"§ 40","id":"NOR12109834","since":"1994-07-01","amended_by":"BGBl. Nr. 314/1994"} -->
@@ -404,16 +408,16 @@ language_status: "official"
 (2) Wenn der Behindertenpaß gemäß Abs. 1 ungültig ist oder der Verlust des Behindertenpasses glaubhaft gemacht wurde, ist ein neuer Behindertenpaß auszustellen.
 
 ## § 45
-<!-- {"label":"§ 45","id":"NOR12109838","since":"1994-07-01","amended_by":"BGBl. Nr. 314/1994"} -->
+<!-- {"label":"§ 45","id":"NOR12116490","since":"1999-09-01","amended_by":"BGBl. I Nr. 177/1999"} -->
 
-§ 45. (1) Anträge auf Ausstellung eines Behindertenpasses oder auf Einschätzung des Grades der Behinderung sind unter Anschluß der erforderlichen Nachweise bei dem Bundesamt für Soziales und Behindertenwesen einzubringen, in dessen Sprengel der behinderte Mensch seinen gewöhnlichen Aufenthalt hat.
+§ 45. (1) Anträge auf Ausstellung eines Behindertenpasses, auf Vornahme einer Zusatzeintragung oder auf Einschätzung des Grades der Behinderung sind unter Anschluß der erforderlichen Nachweise bei dem Bundesamt für Soziales und Behindertenwesen einzubringen, in dessen Sprengel der behinderte Mensch seinen gewöhnlichen Aufenthalt hat.
 (2) Ein Bescheid ist nur dann zu erteilen, wenn einem Antrag gemäß Abs. 1 nicht stattgegeben oder der Paß eingezogen wird.
 (3) Über Berufungen gegen Bescheide des Bundesamtes für Soziales und Behindertenwesen gemäß Abs. 2 entscheidet der Landeshauptmann. Gegen seine Entscheidung ist eine weitere Berufung unzulässig.
 
 ## § 46
-<!-- {"label":"§ 46","id":"NOR12104731","since":"1990-07-01"} -->
+<!-- {"label":"§ 46","id":"NOR12116491","since":"1999-09-01","amended_by":"BGBl. I Nr. 177/1999"} -->
 
-§ 46. Auf das Verfahren zur Ausstellung und zur Einziehung eines Behindertenpasses finden, soweit dieses Bundesgesetz nichts anderes bestimmt, die Vorschriften des Allgemeinen Verwaltungsverfahrensgesetzes 1950 und des Verwaltungsvollstreckungsgesetzes 1950, BGBl. Nr. 172, Anwendung.
+§ 46. Auf das Verfahren zur Ausstellung und Einziehung eines Behindertenpasses finden, soweit dieses Bundesgesetz nichts anderes bestimmt, die Vorschriften des Allgemeinen Verwaltungsverfahrensgesetzes 1991, BGBl. Nr. 51, und des Verwaltungsvollstreckungsgesetzes 1991, BGBl. Nr. 53, Anwendung.
 
 ## § 47
 <!-- {"label":"§ 47","id":"NOR12104732","since":"1990-07-01"} -->
@@ -475,12 +479,6 @@ language_status: "official"
 (3) §§ 3 Abs. 1, 9 Abs. 1, 12 Abs. 1 und 4, 13, 19, 20, 22 Abs. 2, 31 Abs. 1, 36 Abs. 2 und 3, 37, 38 Abs. 2, 39, 40 Abs. 1, 41, 42 Abs. 1, 45 Abs. 1 und 2, 48, 50, 55 und 56 in der Fassung des Bundesgesetzes BGBl. Nr. 26/1994 treten mit 1. Jänner 1994 in Kraft.
 (4) § 7 Abs. 3 in der Fassung des Bundesgesetzes BGBl. Nr. 314/1994 tritt mit 1. Juli 1994 in Kraft.
 (5) § 9 Abs. 1 Z 3, § 10 Abs. 1 Z 5, § 12 Abs. 3, § 14 Abs. 1a und 2, § 15 Abs. 1 Z 4, § 17 Abs. 2, § 18 samt Überschrift, § 24, § 31 Abs. 2, § 32 Abs. 1, § 36 Abs. 2 Z 3, Abschnitt Va, § 45 Abs. 1 und § 46 in der Fassung des Bundesgesetzes BGBl. I Nr. 177/1999 sowie die Aufhebung des § 20 und des § 55 samt Überschrift treten mit 1. September 1999 in Kraft.
-
-## § 55
-<!-- {"label":"§ 55","id":"NOR12108193","since":"1994-01-01"} -->
-
-**Übergangsbestimmungen**
-§ 55. Personen, denen zum 31. Dezember 1993 eine Fahrpreisermäßigung auf Grund von § 48 Z 1 in der Fassung des Bundesgesetzes BGBl. Nr. 283/1990 eingeräumt war, zählen bis zum 31. Dezember 1994 zum berechtigten Personenkreis des § 48, sofern nicht eine Untersuchung vor diesem Zeitpunkt ergibt, daß die Voraussetzungen des § 48 Z 1 nicht vorliegen.
 
 ## § 56
 <!-- {"label":"§ 56","id":"NOR12108194","since":"1994-01-01","amended_by":"BGBl. Nr. 26/1994"} -->
