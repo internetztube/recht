@@ -652,6 +652,18 @@ Ausgleich von Benachteiligungen
 § 97. (1) Auf den Anspruch auf Aufteilung ehelichen Gebrauchsvermögens nach den §§ 81 bis 96 kann im voraus rechtswirksam nicht verzichtet werden. Verträge, die die Aufteilung ehelicher Ersparnisse im voraus regeln, bedürfen zu ihrer Rechtswirksamkeit der Form eines Notariatsaktes.
 (2) Der Abs. 1 gilt nicht für Vereinbarungen, die die Ehegatten im Zusammenhang mit dem Verfahren auf Scheidung, Aufhebung oder Nichtigerklärung der Ehe über die Aufteilung ehelichen Gebrauchsvermögens und ehelicher Ersparnisse schließen.
 
+## § 98
+<!-- {"label":"§ 98","id":"NOR12024839","since":"1986-01-01","amended_by":"BGBl. Nr. 481/1985"} -->
+
+**Haftung für Kredite**
+§ 98. (1) Entscheidet das Gericht (§ 92) oder vereinbaren die Ehegatten (§ 97 Abs. 2, gegebenenfalls § 55a Abs. 2), wer von beiden im Innenverhältnis zur Zahlung von Kreditverbindlichkeiten, für die beide haften, verpflichtet ist, so hat das Gericht auf Antrag mit Wirkung für den Gläubiger auszusprechen, daß derjenige Ehegatte, der im Innenverhältnis zur Zahlung verpflichtet ist, Hauptschuldner, der andere Ausfallsbürge wird. Dieser Antrag muß in der Frist nach § 95 gestellt werden.
+(2) Der Ausfallsbürge nach Abs. 1 kann - vorbehaltlich des § 1356 ABGB - nur wegen des Betrags belangt werden, der vom Hauptschuldner nicht in angemessener Frist hereingebracht werden kann, obwohl der Gläubiger gegen ihn nach Erwirkung eines Exekutionstitels
+- 1. Fahrnis- oder Gehaltsexekution und
+- 2. Exekution auf eine dem Gläubiger bekannte Liegenschaft des Hauptschuldners, die offensichtlich für die Forderung Deckung bietet, geführt sowie
+- 3. Sicherheiten, die dem Gläubiger zur Verfügung stehen, verwertet hat.
+Müßte der Exekutionstitel im Ausland erwirkt oder müßten die angeführten Exekutionsmaßnahmen im Ausland durchgeführt werden, bedarf es ihrer nicht, soweit sie dem Gläubiger nicht möglich oder nicht zumutbar sind.
+(3) Überdies kann der Bürge, dem der Rechtsstreit gegen den Hauptschuldner rechtzeitig verkündet worden ist (§ 21 ZPO), dem Gläubiger Einwendungen, die nicht in seiner Person begründet sind, nur entgegenhalten, soweit sie auch der Hauptschuldner erheben kann.
+
 ## § 99
 <!-- {"label":"§ 99","id":"NOR12024840","since":"1984-01-01"} -->
 
