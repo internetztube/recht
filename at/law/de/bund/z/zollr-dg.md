@@ -544,10 +544,10 @@ Zu Art. 66 ZK
 § 58. Wenn Waren dem Anmelder aus den in Artikel 75 ZK angeführten Gründen nicht überlassen werden können, gilt § 51 sinngemäß, sofern keine andere zollrechtliche Verfügung über die Waren zulässig ist.
 
 ## § 59
-<!-- {"label":"§ 59","id":"NOR12054553","since":"1995-08-01","amended_by":"BGBl. Nr. 516/1995"} -->
+<!-- {"label":"§ 59","id":"NOR12054239","since":"1995-08-05","amended_by":"BGBl. Nr. 516/1995"} -->
 
 Zu Art. 76 ZK
-§ 59. (1) Die ergänzende Anmeldung im Sinn des Artikels 76 Abs. 2 ZK hat eine vollständige Anmeldung für jede nach Artikel 76 Abs. 1 ZK in ein Zollverfahren übergeführte Sendung zu sein.
+§ 59. (1) Die ergänzende Anmeldung im Sinn des Artikels 76 Abs. 2 ZK hat eine vollständige Anmeldung für jede nach Artikel 76 Abs. 1 ZK in ein Zollverfahren übergeführte Sendung zu sein. Für die Erteilung der Bewilligung im Sinn des Art. 76 Abs. 1 ZK ist das Zollamt zuständig, bei dem die Waren in das betreffende Zollverfahren übergeführt werden.
 (2) Das Hauptzollamt kann jedoch zur Vereinfachung des Verfahrens auf Antrag bewilligen, daß für alle in einem Kalendermonat in ein Zollverfahren übergeführten Sendungen nachträglich gesammelt eine ergänzende globale Anmeldung (Sammelanmeldung) abgegeben wird.
 (3) Elektrische Energie und Wasser sind, sofern nicht im Hinblick auf den Entfall der Erhebung von Abgaben und der anderweitigen Erfüllung sonstiger Verpflichtungen Ausnahmen zugelassen werden, mit Sammelanmeldung anzumelden.
 (4) Zuständig ist in den Fällen des Abs. 2 jeweils das Hauptzollamt, in dessen Bereich der Antragsteller seinen normalen Wohnsitz oder Sitz hat.
