@@ -66,7 +66,7 @@ Keine Strafe ohne Schuld.
 Zurechnungsunfähigkeit.
 § 7. (1) Wer zur Zeit der Tat wegen einer Geisteskrankheit, wegen Schwachsinns, wegen einer tiefgreifenden Bewußtseinsstörung oder wegen einer anderen schweren, einem dieser Zustände gleichwertigen seelischen Störung unfähig ist, das Unrecht seiner Tat einzusehen oder nach dieser Einsicht zu handeln, handelt nicht schuldhaft.
 (2) Nicht strafbar ist, wer zur Zeit der Tat das 14. Lebensjahr noch nicht vollendet hat.
-(3) War der Täter zur Zeit der Tat zwar 14, aber noch nicht 18 Jahre alt, so ist er nicht strafbar, wenn er aus besonderen Gründen noch nicht reif genug war, das Unrecht der Tat einzusehen oder nach dieser Einsicht zu handeln.
+(3) Ist der Täter zur Zeit der Tat zwar 14, aber noch nicht 19 Jahre alt, so ist er nicht strafbar, wenn er aus bestimmten Gründen noch nicht reif genug ist, das Unrecht der Tat einzusehen oder nach dieser Einsicht zu handeln.
 
 ## Art. 1 § 8
 <!-- {"label":"Art. 1 § 8","id":"NOR12043039","since":"1976-01-01","amended_by":"BGBl. Nr. 335/1975"} -->
@@ -212,9 +212,9 @@ erlitten hat, jedoch in beiden Fällen nur, soweit die Haft nicht bereits auf ei
 ## Art. 1 § 24
 <!-- {"label":"Art. 1 § 24","id":"NOR12049661","since":"1989-01-01","amended_by":"BGBl. Nr. 599/1988"} -->
 
-Sonderbestimmungen für Jugendstraftaten.
-§ 24. (1) Für Jugendstraftaten (§ 1 Z. 3 des Jugendgerichtsgesetzes 1961), die vom Gericht zu ahnden sind, gelten neben den Bestimmungen dieses Hauptstückes die §§ 2, 3, 12, 13, 17 und 21 des Jugendgerichtsgesetzes 1961 mit der Maßgabe, daß im Sinne des § 13 des Jugendgerichtsgesetzes 1961 die Strafe des Wertersatzes einer Geldstrafe gleichsteht.
-(2) Bei Jugendstraftaten, die von der Finanzstrafbehörde zu ahnden sind, sind der Ausspruch und die Vollstreckung der Geldstrafe und der Strafe des Wertersatzes für eine Probezeit von einem bis zu drei Jahren vorläufig aufzuschieben, wenn anzunehmen ist, daß der Schuldspruch allein oder in Verbindung mit den nach § 2 des Jugendgerichtsgesetzes 1961 getroffenen Verfügungen genügen werde, um den Täter von weiteren Finanzvergehen abzuhalten, und es nicht des Ausspruchs und der Vollstreckung der Strafe bedarf, um der Begehung von Finanzvergehen durch andere entgegenzuwirken. Die Probezeit beginnt mit der Rechtskraft der Entscheidung. Zeigt sich innerhalb der Probezeit, daß die Besserung sonst nicht erzielt werden kann, so ist die Strafe auszusprechen und zu vollziehen. Wird die Strafe nicht spätestens sechs Monate nach Ablauf der Probezeit oder nach rechtskräftiger Beendigung eines bei Ablauf der Probezeit gegen den schuldig Erkannten anhängigen Strafverfahrens wegen eines Finanzvergehens ausgesprochen, so darf sie nicht mehr verhängt werden.
+Sonderbestimmungen für Jugendstraftaten
+§ 24. (1) Für Jugendstraftaten (§ 1 Z 3 des Jugendgerichtsgesetzes 1988), die vom Gericht zu ahnden sind, gelten neben den Bestimmungen dieses Hauptstückes die §§ 2, 3, 5 Z 6, 9 bis 16 und 19 bis 22 des Jugendgerichtsgesetzes 1988.
+(2) Für Jugendstraftaten, die von der Finanzstrafbehörde zu ahnden sind, gelten die §§ 5 Z 6 und 13 bis 15 des Jugendgerichtsgesetzes 1988 sinngemäß.
 
 ## Art. 1 § 25
 <!-- {"label":"Art. 1 § 25","id":"NOR12043056","since":"1976-01-01","amended_by":"BGBl. Nr. 335/1975"} -->
@@ -229,7 +229,7 @@ Strafwürdigkeit der Tat.
 <!-- {"label":"Art. 1 § 26","id":"NOR12049663","since":"1989-01-01","amended_by":"BGBl. Nr. 599/1988"} -->
 
 Bedingte Strafnachsicht; bedingte Entlassung.
-§ 26. (1) Für die bedingte Nachsicht der durch die Gerichte für Finanzvergehen verhängten Geldstrafen und Freiheitsstrafen sowie für die bedingte Entlassung aus einer solchen Freiheitsstrafe gelten die §§ 43, 44 Abs. 1, 46, 48 bis 53, 55 und 56 StGB dem Sinne nach. Die Strafen des Verfalls und des Wertersatzes dürfen nicht bedingt nachgesehen werden.
+§ 26 (1) Für die bedingte Nachsicht der durch die Gerichte für Finanzvergehen verhängten Geldstrafen und Freiheitsstrafen sowie für die bedingte Entlassung aus einer solchen Freiheitsstrafe gelten die §§ 43, 43a, 44 Abs. 1, 46, 48 bis 53, 55 und 56 StGB sinngemäß. Die Strafe des Verfalls darf nicht bedingt nachgesehen werden; die des Wertersatzes nur bei Jugendstraftaten.
 (2) War mit dem Finanzvergehen eine Abgabenverkürzung oder ein sonstiger Einnahmenausfall verbunden, so hat das Gericht dem Verurteilten die Weisung zu erteilen, den Betrag, den er schuldet oder für den er zur Haftung herangezogen werden kann, zu entrichten. Wäre die unverzügliche Entrichtung für den Verurteilten unmöglich oder mit besonderen Härten verbunden, so ist ihm hiefür eine angemessene Frist zu setzen, die ein Jahr nicht übersteigen darf.
 
 ## Art. 1 § 27
@@ -391,7 +391,7 @@ Wertzeichenvergehen.
 <!-- {"label":"Art. 1 § 41","id":"NOR12049665","since":"1989-01-01","amended_by":"BGBl. Nr. 599/1988"} -->
 
 Strafschärfung bei Rückfall.
-§ 41. (1) Ist der Täter schon zweimal wegen eines der in den §§ 33, 35 oder 37 Abs. 1 bezeichneten Finanzvergehen bestraft worden und wurden die Strafen wenigstens zum Teil, wenn auch nur durch Anrechnung einer Vorhaft, vollzogen, so kann, wenn er nach Vollendung des achtzehnten Lebensjahres neuerlich ein solches Finanzvergehen begeht, das Höchstmaß der angedrohten Freiheitsstrafe oder Geldstrafe um die Hälfte überschritten werden.
+§ 41. (1) Ist der Täter schon zweimal wegen eines der in den §§ 33, 35 oder 37 Abs. 1 bezeichneten Finanzvergehen bestraft worden und wurden die Strafen wenigstens zum Teil, wenn auch nur durch Anrechnung einer Vorhaft, vollzogen, so kann, wenn er nach Vollendung des neunzehnten Lebensjahres neuerlich ein solches Finanzvergehen begeht, das Höchstmaß der angedrohten Freiheitsstrafe oder Geldstrafe um die Hälfte überschritten werden.
 (2) Eine frühere Strafe bleibt außer Betracht, wenn seit ihrem Vollzug bis zur folgenden Tat mehr als fünf Jahre vergangen sind. In diese Frist werden Zeiten, in denen der Bestrafte auf behördliche Anordnung angehalten worden ist, nicht eingerechnet. Ist die Strafe nur durch Anrechnung einer Vorhaft vollzogen worden, so beginnt die Frist erst mit Rechtskraft der Entscheidung.
 (3) Die Strafschärfung gilt nur für diejenigen Beteiligten, bei denen die Voraussetzungen des Abs. 1 vorliegen.
 
@@ -461,7 +461,7 @@ Auf Verfall ist nach Maßgabe des § 17 zu erkennen; er umfaßt auch die Branntw
 <!-- {"label":"Art. 1 § 47","id":"NOR12049667","since":"1989-01-01","amended_by":"BGBl. Nr. 599/1988"} -->
 
 Strafschärfung bei Rückfall.
-§ 47. (1) Ist der Täter schon zweimal wegen eines der in den §§ 42, 44 oder 46 Abs. 1 bezeichneten Finanzvergehen bestraft worden und wurden die Strafen wenigstens zum Teil, wenn auch nur durch Anrechnung einer Vorhaft, vollzogen, so kann, wenn er nach Vollendung des achtzehnten Lebensjahres neuerlich ein solches Finanzvergehen begeht, das Höchstmaß der angedrohten Freiheitsstrafe oder Geldstrafe um die Hälfte überschritten werden.
+§ 47. (1) Ist der Täter schon zweimal wegen eines der in den §§ 42, 44 oder 46 Abs. 1 bezeichneten Finanzvergehen bestraft worden und wurden die Strafen wenigstens zum Teil, wenn auch nur durch Anrechnung einer Vorhaft, vollzogen, so kann, wenn er nach Vollendung des neunzehnten Lebensjahres neuerlich ein solches Finanzvergehen begeht, das Höchstmaß der angedrohten Freiheitsstrafe oder Geldstrafe um die Hälfte überschritten werden.
 (2) Eine frühere Strafe bleibt außer Betracht, wenn seit ihrem Vollzug bis zur folgenden Tat mehr als fünf Jahre vergangen sind. In diese Frist werden Zeiten, in denen der Bestrafte auf behördliche Anordnung angehalten worden ist, nicht eingerechnet. Ist die Strafe nur durch Anrechnung einer Vorhaft vollzogen worden, so beginnt die Frist erst mit Rechtskraft der Entscheidung.
 (3) Die Strafschärfung gilt nur für diejenigen Beteiligten, bei denen die Voraussetzungen des Abs. 1 vorliegen.
 
@@ -1574,16 +1574,17 @@ Vollzug der Freiheitsstrafen (Ersatzfreiheitsstrafen).
 ## Art. 1 § 180
 <!-- {"label":"Art. 1 § 180","id":"NOR12049669","since":"1989-01-01","amended_by":"BGBl. Nr. 599/1988"} -->
 
-X. Hauptstück.
-Sonderbestimmungen für das Verfahren gegen Jugendliche.
-§ 180. (1) Die Finanzstrafbehörden sollen sich in Strafverfahren gegen Jugendliche (§ 1 des Jugendgerichtsgesetzes 1961) nach Möglichkeit der Mithilfe der öffentlichen Unterrichts(Erziehungs)anstalten und der mit der Jugendfürsorge betrauten Behörden sowie solcher Personen und Körperschaften bedienen, die in der Jugendfürsorge tätig sind und sich den Behörden zur Verfügung stellen (Jugendgerichtshilfe). Die Mithilfe kann insbesondere in der Erhebung der persönlichen Verhältnisse des Jugendlichen, in der Fürsorge für seine Person und in dem Beistand bestehen, dessen er im Verfahren bedarf.
+**X. Hauptstück.**
+**Sonderbestimmungen für das Verfahren gegen Jugendliche.**
+§ 180. (1) Die Finanzstrafbehörden sollen sich in Strafverfahren gegen Jugendliche (§ 1 Z 2 des Jugendgerichtsgesetzes 1988) nach Möglichkeit der Mithilfe der öffentlichen Unterrichts(Erziehungs)anstalten und der mit der Jugendfürsorge betrauten Behörden sowie solcher Personen und Körperschaften bedienen, die in der Jugendfürsorge tätig sind und sich den Behörden zur Verfügung stellen (Jugendgerichtshilfe). Die Mithilfe kann insbesondere in der Erhebung der persönlichen Verhältnisse des Jugendlichen, in der Fürsorge für seine Person und in dem Beistand bestehen, dessen er im Verfahren bedarf.
 (2) Einem jugendlichen Beschuldigten ist von Amts wegen ein Verteidiger zu bestellen, wenn sein gesetzlicher Vertreter an der strafbaren Tat beteiligt ist oder wenn es wegen der geringeren geistigen Entwicklung des Beschuldigten notwendig oder zweckmäßig ist und die Verteidigung durch den gesetzlichen Vertreter aus irgend einem Grund nicht Platz greifen kann. Dieser Verteidiger hat die Rechte des gesetzlichen Vertreters. Als Verteidiger kann ein Beamter der Finanzstrafbehörde erster Instanz oder eine andere geeignete Person bestellt werden.
 
 ## Art. 1 § 181
 <!-- {"label":"Art. 1 § 181","id":"NOR12049671","since":"1989-01-01","amended_by":"BGBl. Nr. 599/1988"} -->
 
-§ 181. (1) Bei Jugendlichen ist die Untersuchungshaft nur zulässig, wenn ihr Zweck nicht durch andere Maßregeln, insbesondere durch Unterbringung in einer Anstalt oder bei einer vertrauenswürdigen Familie, erreicht werden kann.
+(1) Bei Jugendlichen ist die Untersuchungshaft nur zulässig, wenn ihr Zweck nicht durch andere Maßnahmen, insbesondere familienrechtlicher oder jugendwohlfahrtsrechtlicher Art, erreicht werden kann. Überdies darf die Untersuchungshaft nur dann verhängt werden, wenn die mit ihr verbundenen Nachteile für die Persönlichkeitsentwicklung und für das Fortkommen des Jugendlichen nicht außer Verhältnis zur Bedeutung der Tat und zu der zu erwartenden Strafe stehen.
 (2) Wird die Untersuchungshaft verhängt, so ist sie möglichst abgesondert von Häftlingen der polizeilichen und gerichtlichen Strafrechtspflege und von Erwachsenen zu vollziehen. Der Jugendliche ist während der Untersuchungshaft zu beschäftigen.
+(3) Der Befragung eines angehaltenen Jugendlichen zur Sache durch Organe der Finanz- oder Zollämter, der Zollwache oder des öffentlichen Sicherheitsdienstes und seiner förmlichen Vernehmung durch die Finanzstrafbehörde ist auf Verlangen des Jugendlichen sein gesetzlicher Vertreter, ein Erziehungsberechtigter oder ein Vertreter des Jugendwohlfahrtsträgers, der Jugendgerichtshilfe oder der Bewährungshilfe beizuziehen, sofern damit keine unangemessene Verlängerung der Anhaltung verbunden wäre. Über das Recht auf Beiziehung ist der Jugendliche zu belehren, nachdem er festgenommen worden ist.
 
 ## Art. 1 § 182
 <!-- {"label":"Art. 1 § 182","id":"NOR12043212","since":"1976-01-01","amended_by":"BGBl. Nr. 335/1975"} -->
@@ -1602,7 +1603,7 @@ Sonderbestimmungen für das Verfahren gegen Jugendliche.
 ## Art. 1 § 184
 <!-- {"label":"Art. 1 § 184","id":"NOR12049673","since":"1989-01-01","amended_by":"BGBl. Nr. 599/1988"} -->
 
-§ 184. Für Personen, die zum Zeitpunkt des Antrittes einer Ersatzfreiheitsstrafe das 18. Lebensjahr noch nicht vollendet haben, gelten die Bestimmungen über den Jugendstrafvollzug im IX. Hauptstück des Jugendgerichtsgesetzes 1961 sinngemäß.
+§ 184. Für Personen, die zum Zeitpunkt des Antrittes einer Ersatzfreiheitsstrafe das 19. Lebensjahr noch nicht vollendet haben, gelten die Bestimmungen des Jugendgerichtsgesetzes 1988 über den Jugendstrafvollzug sinngemäß.
 
 ## Art. 1 § 185
 <!-- {"label":"Art. 1 § 185","id":"NOR12049675","since":"1989-01-01","amended_by":"BGBl. Nr. 599/1988"} -->
@@ -1622,7 +1623,7 @@ Die in lit. b und c bezeichneten Kosten sind nur insoweit zu ersetzen, als sie d
 (4) Die in den Abs. 1 und 2 bezeichneten Kosten, ausgenommen die Kosten des Vollzuges einer Freiheitsstrafe (Ersatzfreiheitsstrafe), werden mit Ablauf eines Monats nach Rechtskraft der Entscheidung, mit der die Kosten festgesetzt wurden, fällig; § 171 Abs. 1 Satz 2 gilt entsprechend.
 (5) Die Einhebung, Sicherung und Einbringung der Kosten, ausgenommen jener für den Vollzug einer Freiheitsstrafe (Ersatzfreiheitsstrafe), obliegt den Finanzstrafbehörden erster Instanz. Hiebei gelten, soweit dieses Bundesgesetz nicht anderes bestimmt, die Bundesabgabenordnung und die Abgabenexekutionsordnung sinngemäß. § 172 Abs. 2 gilt entsprechend.
 (6) Personen, an denen eine Freiheitsstrafe (Ersatzfreiheitsstrafe) vollzogen wird, haben für jeden Tag einen Beitrag zu den Kosten des Vollzuges in der im § 32 Abs. 5 des Strafvollzugsgesetzes bestimmten Höhe zu leisten, für Stunden den entsprechenden Teil. Die Verpflichtung zur Leistung eines Kostenbeitrages entfällt, soweit diese Personen im Rahmen ihrer Heranziehung zu einer Tätigkeit (§ 175 Abs. 5) eine zufriedenstellende Arbeitsleistung erbracht haben. Den Kostenbeitrag hat das Vollzugsgericht nach Beendigung des Strafvollzuges zu bestimmen und seine Eintreibung nach den für die Einbringung der Kosten des Vollzuges gerichtlicher Strafen geltenden gesetzlichen Vorschriften zu veranlassen; hievon ist abzusehen, wenn die um den Vollzug ersuchende Finanzstrafbehörde mitteilt, daß der Bestrafte offenbar nicht in der Lage ist, einen Kostenbeitrag zu leisten, oder wenn das Gericht auf Grund der ihm bekannten Verhältnisse des Bestraften den Kostenbeitrag in sinngemäßer Anwendung des § 391 StPO für uneinbringlich erklärt.
-(7) Für die Kosten des Strafverfahrens und des Strafvollzuges wegen einer Jugendstraftat (§ 1 Z. 3 des Jugendgerichtsgesetzes 1961) gelten die §§ 44 und 62 des Jugendgerichtsgesetzes 1961.
+(7) Für die Kosten des Strafverfahrens und des Strafvollzuges wegen einer Jugendstraftat (§ 1 Z 3 des Jugendgerichtsgesetzes 1988) gelten die §§ 45 und 60 des Jugendgerichtsgesetzes 1988.
 (8) Wird einem Antrag auf Wiederaufnahme des Finanzstrafverfahrens nicht stattgegeben, so gelten hinsichtlich des Kostenersatzes die Abs. 1 bis 5 und 7 sinngemäß.
 
 ## Art. 1 § 186
@@ -1942,13 +1943,6 @@ Zum XX. Hauptstück.
 (2) Hat das Gericht die Strafe für Finanzvergehen, zu deren Ahndung die Finanzstrafbehörde zuständig wäre, nach dem ersten Absatz bestimmt, so sind mit dieser Bestrafung nicht die Folgen einer gerichtlichen Verurteilung, sondern nur die einer Ahndung durch die Finanzstrafbehörde verbunden; dies ist im Urteil festzustellen.
 (3) Die Bestimmungen der Abs. 1 und 2 sind dem Sinne nach anzuwenden, wenn die Wiederaufnahmsbewilligung zwar den strafbestimmenden Wertbetrag unberührt läßt, aber Gründe für die Zuständigkeit der Finanzstrafbehörde sprechen.
 
-## Art. 1 § 225
-<!-- {"label":"Art. 1 § 225","id":"NOR12043257","since":"1959-01-31"} -->
-
-§ 225. (1) Die Wiederaufnahme des Strafverfahrens nach § 354 StPO. kann nach dem Tode des Verurteilten jeder seiner Erben begehren.
-(2) Auch wenn der Verurteilte nach bewilligter Wiederaufnahme gestorben ist, oder wenn die Wiederaufnahme erst nach seinem Tode bewilligt worden ist, hat das Gericht die Geldstrafe und den Wertersatz nach dem ersten Absatz des § 224 zu bestimmen. Rechtsmittel gegen den Strafausspruch kann in diesem Fall jeder ergreifen, der die Wiederaufnahme begehrt hat.
-(3) Die Wiederaufnahme des Verfahrens wegen Unzuständigkeit des Gerichtes (§ 221) darf das Gericht nach dem Tode des Verurteilten nicht bewilligen.
-
 ## Art. 1 § 226
 <!-- {"label":"Art. 1 § 226","id":"NOR12043258","since":"1959-01-01"} -->
 
@@ -2221,3 +2215,18 @@ Artikel IV.
 **Verwaltungsmaßnahmen**
 **(Anm.: aus BGBl. Nr. 233/1988, zu § 192, BGBl. Nr. 129/1958)**
 § 3. Bereits von dem der Kundmachung dieses Bundesgesetzes folgenden Tag (Anm.: Das ist der 12. Mai 1988) an können organisatorische und personelle Maßnahmen im Zusammenhang mit den Art. I bis VII vorbereitet und Durchführungsverordnungen erlassen werden; sie dürfen aber erst mit dem im § 1 genannten Zeitpunkt (Anm.: Das ist der 1. Jänner 1989) in Wirksamkeit gesetzt werden.
+
+## Art. 9
+<!-- {"label":"Art. 9","id":"NOR12160589","since":"1989-01-01"} -->
+
+**Artikel IX**
+**Übergangs- und Schlußbestimmungen**
+**(Anm.: aus BGBl. Nr. 599/1988, zu den §§ 7, 24, 26, 41 und 47, BGBl. Nr. 129/1958)**
+(1) Der dritte und vierte Abschnitt dieses Bundesgesetzes, die durch den Art. II geänderten Bestimmungen des Strafgesetzbuches und die durch Art. V Z 1 bis 4 geänderten Bestimmungen des Finanzstrafgesetzes sind in Strafsachen nicht anzuwenden, in denen vor ihrem Inkrafttreten das Urteil oder Erkenntnis in erster Instanz gefällt worden ist. Nach Aufhebung eines Urteils oder Erkenntnisses infolge Nichtigkeitsbeschwerde, Berufung oder Wiederaufnahme des Strafverfahrens ist jedoch im Sinne der §§ 1, 61 StGB vorzugehen.
+(2) Die nachträgliche Straffestsetzung zu einer bedingten Verurteilung richtet sich nach den §§ 15 und 16 dieses Bundesgesetzes.
+(3) Soweit in einem Strafverfahren vor Inkrafttreten dieses Bundesgesetzes vormundschafts- oder pflegschaftsbehördliche oder jugendwohlfahrtsrechtliche Verfügungen getroffen werden, gelten für die Erhebung eines Rechtsmittels und das Verfahren hierüber die bisherigen Bestimmungen.
+(4) Änderungen der sachlichen Zuständigkeit und der Zusammensetzung der Gerichte durch dieses Bundesgesetz haben auf anhängige Strafverfahren keinen Einfluß. Ist jedoch im Zeitpunkt des Inkrafttretens dieses Bundesgesetzes eine Anklageschrift oder ein Strafantrag noch nicht eingebracht worden, so sind diese beim nunmehr zuständigen Gericht einzubringen. Dieses Gericht ist auch zuständig, wenn nach Inkrafttreten dieses Bundesgesetzes ein Urteil infolge einer Nichtigkeitsbeschwerde, Berufung oder Wiederaufnahme des Strafverfahrens aufgehoben wird.
+(5) Die durch Art. III geänderten Bestimmungen des Tilgungsgesetzes 1972 sind auf Verurteilungen nicht anzuwenden, die vor dem 1. Jänner 1990 rechtskräftig werden.
+(6) Im Strafregister sind Verurteilungen nach den §§ 12 und 13 dieses Bundesgesetzes sowie alle sich auf solche Verurteilungen beziehenden Entschließungen, Entscheidungen und Mitteilungen bis zum 31. Dezember 1989 unter den Bezeichnungen der §§ 12 und 13 des Jugendgerichtsgesetzes 1961 ersichtlich zu machen. Mit 1. Jänner 1990 sind alle Verurteilungen nach den §§ 12 und 13 des Jugendgerichtsgesetzes 1961 und den §§ 12 und 13 dieses Bundesgesetzes sowie alle sich auf solche Verurteilungen beziehenden Entschließungen, Entscheidungen und Mitteilungen unter den neuen Bezeichnungen der §§ 12 und 13 dieses Bundesgesetzes ersichtlich zu machen.
+(7) Verordnungen auf Grund dieses Bundesgesetzes können bereits von dem seiner Kundmachung folgenden Tag an erlassen werden. Sie dürfen frühestens gleichzeitig mit denjenigen Bestimmungen dieses Bundesgesetzes in Kraft treten, auf die sie sich gründen.
+(8) Verweisungen in diesem Bundesgesetz auf andere Rechtsvorschriften des Bundes sind als Verweisungen auf die jeweils geltende Fassung zu verstehen. Wird in anderen Bundesgesetzen auf Bestimmungen verwiesen, an deren Stelle mit dem Inkrafttreten dieses Bundesgesetzes neue Bestimmungen wirksam werden, so sind diese Verweisungen auf die entsprechenden neuen Bestimmungen zu beziehen.
