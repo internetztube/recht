@@ -80,12 +80,16 @@ language_status: "official"
 (5) Für an gesetzlichen Feiertagen geleistete Arbeit ist ein Entgelt zu leisten, das nach den Bestimmungen der Verordnung über die Lohnzahlung an Feiertagen, StGBl. Nr. 212/1945, zu berechnen ist.
 
 ## § 7
-<!-- {"label":"§ 7","id":"NOR12094860","since":"1962-09-01"} -->
+<!-- {"label":"§ 7","id":"NOR40260919","since":"1969-01-01","amended_by":"BGBl. Nr. 94/1969"} -->
 
 **Schutz jugendlicher und minderjähriger Dienstnehmer.**
 § 7. (1) Bei Verwendung Jugendlicher ist auf ihre Körperkräfte besondere Rücksicht zu nehmen. Der Dienstgeber ist verpflichtet, jene Maßnahmen zur Wahrung der Sittlichkeit zu treffen, die durch Alter und Geschlecht des Jugendlichen geboten sind. Bei Dienstantritt ist der Jugendliche auf die mit der Dienstleistung allenfalls verbundenen Gefahren aufmerksam zu machen und über die zur Abwendung dieser Gefahren getroffenen Einrichtungen und deren Benützung zu unterweisen.
-(2) Zur Überwachung des Gesundheitszustandes ist der Jugendliche halbjährlich mindestens einmal einer ärztlichen Untersuchung zu unterziehen.
-(3) Die Erziehungsberechtigten können ihre Erziehungsgewalt über den Dienstnehmer, mit Ausnahme des Züchtigungsrechtes, an volljährige Dienstgeber übertragen.
+(2) Zwecks Überwachung ihres Gesundheitszustandes sind die Jugendlichen jährlich mindestens einmal einer ärztlichen Untersuchung zu unterziehen.
+(3) Die Durchführung der ärztlichen Untersuchung obliegt dem Träger der Krankenversicherung, bei dem der Jugendliche pflichtversichert ist.
+(4) Der zuständige Krankenversicherungsträger hat dem Jugendlichen die im Zusammenhang mit der Untersuchung entstehenden Fahrtkosten zu ersetzen, soweit sie sich nicht aus der Benützung öffentlicher Verkehrsmittel innerhalb des Stadtgebietes (Straßenbahn, Autobus) ergeben.
+(5) Der Dienstgeber ist verpflichtet, den Jugendlichen die für die Durchführung der Untersuchung erforderliche Freizeit unter Fortzahlung des Entgeltes zu gewähren.
+(6) Der Bund hat dem Träger der Krankenversicherung (Abs. 3) 50 v. H. der tatsächlich entstandenen, nachgewiesenen Untersuchungskosten gemäß Abs. 2 sowie 60 v. H. des Aufwandes nach Abs. 4 zu ersetzen.
+(7) Die Erziehungsberechtigten können ihre Erziehungsgewalt über den Dienstnehmer, mit Ausnahme des Züchtigungsrechtes, an volljährige Dienstgeber übertragen.
 
 ## § 8
 <!-- {"label":"§ 8","id":"NOR12094861","since":"1962-09-01"} -->
@@ -178,11 +182,11 @@ Außerordentliches Entgelt.
 § 20. Die dem Dienstnehmer auf Grund dieses Bundesgesetzes zustehenden Rechte können, soweit es nicht selbst etwas anderes bestimmt, durch Kollektivvertrag, Mindestlohntarif oder Einzeldienstvertrag weder aufgehoben noch beschränkt werden. Eine während des Dienstverhältnisses oder innerhalb einer Woche nach Auflösung des Dienstverhältnisses vom Dienstnehmer abgegebene Erklärung über Entgeltansprüche ist rechtsunwirksam.
 
 ## § 21
-<!-- {"label":"§ 21","id":"NOR12094875","since":"1962-09-01"} -->
+<!-- {"label":"§ 21","id":"NOR40260933","since":"1969-01-01","amended_by":"BGBl. Nr. 94/1969"} -->
 
 ABSCHNITT III.
 Sonderbestimmungen für Dienstnehmer, die in der Regel durch nicht mehr als 24 Stunden wöchentlich beschäftigt sind.
-§ 21. (1) Für die in § 1 Abs. 3 angeführten Dienstnehmer gelten von den Vorschriften des Abschnittes II nur § 2 Abs. 1 und 3, § 3, § 4 Abs. 3, § 5 Abs. 4 bis 6, § 6 Abs. 5, § 7 Abs. 1 und 3, § 8, § 9 Abs. 1 bis 5, § 18, §.19 und § 20.
+§ 21. (1) Für die in § 1 Abs. 3 angeführten Dienstnehmer gelten von den Vorschriften des Abschnittes II nur § 2 Abs. 1 und 3, § 3, § 4 Abs. 3, § 5 Abs. 4 bis 6, § 6 Abs. 5, § 7 Abs. 1 und 7, § 8, § 9 Abs. 1 bis 5, § 18, §.19 und § 20.
 (2) Die tägliche Arbeitszeit ist einvernehmlich zwischen Dienstgeber und Dienstnehmer festzulegen und einzuteilen.
 
 ## § 22
