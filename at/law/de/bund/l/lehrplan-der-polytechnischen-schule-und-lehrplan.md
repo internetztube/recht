@@ -48,7 +48,7 @@ Auf Grund des § 2 Abs. 2 des Religionsunterrichtsgesetzes, BGBl. Nr. 190/1949, 
 Die in der Anlage unter Abschnitt VI wiedergegebenen Lehrpläne für den Religionsunterricht wurden von den betreffenden Kirchen und Religionsgesellschaften erlassen und werden hiermit gemäß § 2 Abs. 2 des Religionsunterrichtsgesetzes bekanntgemacht.
 
 ## Anl. 1
-<!-- {"label":"Anl. 1","id":"NOR40007548","since":"2000-09-01","amended_by":"BGBl. II Nr. 137/2000"} -->
+<!-- {"label":"Anl. 1","id":"NOR40041662","since":"2003-09-01","amended_by":"BGBl. II Nr. 283/2003"} -->
 
 **Anlage**
 **LEHRPLAN DER POLYTECHNISCHEN SCHULE**
@@ -171,139 +171,168 @@ Schulautonomie bei ganztägigen Polytechnischen Schulen
 Durch schulautonome Lehrplanbestimmungen kann das im Betreuungsplan für ganztägige Schulformen festgelegte Ausmaß der gegenstandsbezogenen Lernzeit unter Bedachtnahme auf pädagogische, räumliche und ausstattungsmäßige Gegebenheiten mit zwei oder vier Wochenstunden festgesetzt werden; in diesen Fällen beträgt das Ausmaß der individuellen Lernzeit sechs Wochenstunden (bei zwei Wochenstunden gegenstandsbezogener Lernzeit) oder zwei Wochenstunden (bei vier Wochenstunden gegenstandsbezogener Lernzeit).
 IV. STUNDENTAFEL
 - 1. Soweit keine schulautonomen Lehrplanbestimmungen bestehen:
---------------------------------------------------------------------
-Wochen-
-A. Pflichtgegenstände stunden
---------------------------------------------------------------------
-Religion ................................................... 2
-Berufsorientierung und Lebenskunde ......................... 2
-Politische Bildung und Wirtschaftskunde .................... 2
-Deutsch .................................................... 3
-Lebende Fremdsprache (Englisch) 1) ......................... 3
-Mathematik ................................................. 3
-Naturkunde und Ökologie, Gesundheitslehre .................. 2
-Leibesübungen .............................................. 2
---------------------------------------------------------------------
-Zwischensumme (A) ... 19
---------------------------------------------------------------------
---------------------------------------------------------------------
-FACHBEREICHE
-B. Alternative Me- Elek- Han- Dienst- Tou-
-Pflichtgegenstände tall tro Holz Bau del- lei- ris-
-Büro stun- mus
-gen
---------------------------------------------------------------------
-Technisches Seminar 2) 3) .... 4 4 2 2 - - -
-Technisches Zeichnen 4) ...... 2 2 4 4 - - -
-Fachkunde .................... 2 2 2 2 - - -
-Werkstätte ................... 7 7 7 7 - - -
+____________________________________________________________________
+A. Pflichtgegenstände Wochenstunden
+____________________________________________________________________
+Religion ............................................ 2
+Berufsorientierung und Lebenskunde .................. 2
+Politische Bildung und Wirtschaftskunde ............. 2
+Deutsch ............................................. 3
+Lebende Fremdsprache (Englisch) *1) ................. 3
+Mathematik .......................................... 3
+Naturkunde und Ökologie, Gesundheitslehre ........... 1
+Leibesübungen ....................................... 2
+____________________________________________________________________
+Zwischensumme (A) 18
+____________________________________________________________________
+B. Alternative FACHBEREICHE
+Pflichtgegenstände Metall Elektro Holz Bau
+____________________________________________________________________
+Technisches Seminar *2) *3) .. 4 4 2 2
+Technisches Zeichnen *4) ..... 2 2 4 4
+Fachkunde .................... 1 1 1 1
+Werkstätte ................... 7 7 7 7
 Betriebswirtschaftliches
-Seminar 5) ................. - - - - 4 - -
-Human-kreatives Seminar 6) ... - - - - - 4 4
-Buchführung 7) ............... - - - - 4 2 2
-Textverarbeitung ............. - - - - 3 3 3
-Fachpraktische Übungen ....... - - - - 4 - -
+Seminar *5) .................. - - - -
+Human-kreatives Seminar *6) .. - - - -
+Buchführung *7) .............. - - - -
+Textverarbeitung ............. - - - -
+Fachpraktische Übungen ....... - - - -
 Ernährung, Küchenführung,
-Service ...................... - - - - - 4 4
-Kreatives Gestalten .......... - - - - - 2 -
-Zweite lebende Fremdsprache 8) - - - - - - 2
---------------------------------------------------------------------
-Zwischensumme (B) ... 15 15 15 15 15 15 15
---------------------------------------------------------------------
-Summe (A, B) ... 34 34 34 34 34 34 34
---------------------------------------------------------------------
---------------------------------------------------------------------
-Wochen-
-C. Freigegenstände stunden
---------------------------------------------------------------------
-Angewandte Informatik ...................................... 2
-Kommunikation, Werbung ..................................... 2
-Textiles Werken ............................................ 2
-Erweiterte Gesundheitslehre ................................ 2
-Muttersprachlicher Unterricht .............................. 3
---------------------------------------------------------------------
-D. Unverbindliche Übungen
---------------------------------------------------------------------
-Interessen- und Begabungsförderung, Sport .................. 2
-Verkehrserziehung .......................................... 1
-Muttersprachlicher Unterricht .............................. 3
---------------------------------------------------------------------
-E. Förderunterricht 10)
---------------------------------------------------------------------
-2. Ermächtigung für schulautonome Lehrplanbestimmungen:
---------------------------------------------------------------------
-Wochen-
-A. Pflichtgegenstände stunden
---------------------------------------------------------------------
-Religion ................................................... 2
-Berufsorientierung und Lebenskunde ......................... 2-3
-Politische Bildung und Wirtschaftskunde .................... 2-3
-Deutsch .................................................... 2-4
-Lebende Fremdsprache 1) 8) ................................. 2-4
-Mathematik ................................................. 2-4
-Naturkunde und Ökologie, Gesundheitslehre .................. 2-3
-Leibesübungen .............................................. 2-4
---------------------------------------------------------------------
-Zwischensumme (A) ... 17-21
---------------------------------------------------------------------
---------------------------------------------------------------------
-FACHBEREICHE
-B. Alternative Me- Elek- Han- Dienst- Tou- Auto-
-Pflichtgegenstände tall tro Holz Bau del- lei- ris- nom
-Büro stun- mus
-gen
---------------------------------------------------------------------
-Technisches Seminar
-2) 3) ............ 3-5 3-5 2-3 2-3 - - - 0-5
-Technisches Zeichnen
-4) ............... 2-3 2-3 3-5 3-5 - - - 0-5
-Fachkunde .......... 2-3 2-3 2-3 2-3 - - - 0-3
-Werkstätte ......... 5-9 5-9 5-9 5-9 - - - 0,9
-Betriebswirtschaft-
-liches Seminar 5) - - - - 3-5 - - 0-5
-Human-kreatives
-Seminar 6) ....... - - - - - 3-5 3-5 0-5
-Buchführung 7) ..... - - - - 3-5 2-3 2-3 0-5
-Textverarbeitung ... - - - - 2-4 2-4 2-4 0-4
-Fachpraktische
-Übungen .......... - - - - 3-5 - - 0-5
-Ernährung,
-Küchenführung,
-Service .......... - - - - - 3-5 3-5 0-5
-Kreatives Gestalten - - - - - 1-3 - 0-3
+Service ...................... - - - -
+Kreatives Gestalten .......... - - - -
 Zweite lebende
-Fremdsprache 8) .. - - - - - - 2-3 0-3
-Zusätzliche
-alternative
-Pflichtgegenstände
-9) ............... 0-4 0-4 0-4 0-4 0-4 0-4 0-4 0-6
---------------------------------------------------------------------
-Zwischensumme (B) .. 13-17 13-17 13-17 13-17 13-17 13-17 13-17 13-17
---------------------------------------------------------------------
-C. Verbindliche
-Übung - - - - - - - 0-1
---------------------------------------------------------------------
-Summe (A, B, C) ... 34 34 34 34 34 34 34 34
---------------------------------------------------------------------
-D. Freigegenstände ........................................... 0-4
---------------------------------------------------------------------
-E. Unverbindliche Übungen .................................... 0-4
---------------------------------------------------------------------
-F. Förderunterricht 10)
---------------------------------------------------------------------
--------------
-- 1) Einschließlich Fachsprache.
-- 2) Technisches Seminar und Grundlagen der Mechanik im Fachbereich
+Fremdsprache *8) ............. - - - -
+____________________________________________________________________
+Zwischensumme (B) 14 14 14 14
+____________________________________________________________________
+Summe (A, B) 32 32 32 32
+____________________________________________________________________
+B. Alternative FACHBEREICHE
+Pflichtgegenstände Handel Dienst- Tourismus
+- Büro leistungen
+____________________________________________________________________
+Technisches Seminar *2) *3) .. - - -
+Technisches Zeichnen *4) ..... - - -
+Fachkunde .................... - - -
+Werkstätte ................... - - -
+Betriebswirtschaftliches
+Seminar *5) .................. 4 - -
+Human-kreatives Seminar *6) .. - 4 4
+Buchführung *7) .............. 3 2 2
+Textverarbeitung ............. 3 2 2
+Fachpraktische Übungen ....... 4 - -
+Ernährung, Küchenführung,
+Service ...................... - 4 4
+Kreatives Gestalten .......... - 2 -
+Zweite lebende
+Fremdsprache *8) ............. - - 2
+____________________________________________________________________
+Zwischensumme (B) 14 14 14
+____________________________________________________________________
+Summe (A, B) 32 32 32
+____________________________________________________________________
+C. Freigegenstände
+____________________________________________________________________
+Angewandte Informatik .............................. 2
+Kommunikation, Werbung ............................. 2
+Textiles Werken .................................... 2
+Erweiterte Gesundheitslehre ........................ 2
+Muttersprachlicher Unterricht ...................... 3
+____________________________________________________________________
+D. Unverbindliche Übungen
+____________________________________________________________________
+Interessen- und Begabungsförderung, Sport .......... 2
+Verkehrserziehung .................................. 1
+Muttersprachlicher Unterricht ...................... 3
+____________________________________________________________________
+E. Förderunterricht *10)
+____________________________________________________________________
+2. Ermächtigung für schulautonome Lehrplanbestimmungen:
+____________________________________________________________________
+A. Pflichtgegenstände Wochenstunden
+____________________________________________________________________
+Religion ........................................... 2
+Berufsorientierung und Lebenskunde ................. 2-3
+Politische Bildung und Wirtschaftskunde ............ 1-3
+Deutsch ............................................ 2-4
+Lebende Fremdsprache *1) *8) ....................... 2-4
+Mathematik ......................................... 2-4
+Naturkunde und Ökologie, Gesundheitslehre .......... 1-3
+Leibesübungen ...................................... 1-3
+____________________________________________________________________
+Zwischensumme (A) 16-20
+____________________________________________________________________
+B. Alternative FACHBEREICHE
+Pflichtgegenstände Metall Elektro Holz Bau
+____________________________________________________________________
+Technisches Seminar *2) *3) .. 3-5 3-5 2-3 2-3
+Technisches Zeichnen *4) ..... 2-3 2-3 3-5 3-5
+Fachkunde .................... 1-2 1-2 1-2 1-2
+Werkstätte ................... 5-9 5-9 5-9 5-9
+Betriebswirtschaftliches
+Seminar *5) .................. - - - -
+Human-kreatives Seminar *6) .. - - - -
+Buchführung *7) .............. - - - -
+Textverarbeitung ............. - - - -
+Fachpraktische Übungen ....... - - - -
+Ernährung, Küchenführung,
+Service ...................... - - - -
+Kreatives Gestalten .......... - - - -
+Zweite lebende
+Fremdsprache *8) ............. - - - -
+Zusätzliche alternative
+Pflichtgegenstände *9) ....... 0-4 0-4 0-4 0-4
+____________________________________________________________________
+Zwischensumme (B) 12-16 12-16 12-16 12-16
+____________________________________________________________________
+C. Verbindliche Übung
+____________________________________________________________________
+Summe (A, B, C) 32 32 32 32
+____________________________________________________________________
+B. Alternative FACHBEREICHE
+Pflichtgegenstände Handel Dienst- Tourismus Auto-
+- Büro leistungen nom
+____________________________________________________________________
+Technisches Seminar *2) *3) .. - - - 0-5
+Technisches Zeichnen *4) ..... - - - 0-5
+Fachkunde .................... - - - 0-3
+Werkstätte ................... - - - 0-9
+Betriebswirtschaftliches
+Seminar *5) .................. 3-5 - - 0-5
+Human-kreatives Seminar *6) .. - 3-5 3-5 0-5
+Buchführung *7) .............. 3-4 1-3 1-3 0-5
+Textverarbeitung ............. 2-4 2-3 2-3 0-4
+Fachpraktische Übungen ....... 3-6 - - 0-5
+Ernährung, Küchenführung,
+Service ...................... - 2-4 3-5 0-5
+Kreatives Gestalten .......... 1-4 - 0-3
+Zweite lebende
+Fremdsprache *8) ............. - - 2-3 0-3
+Zusätzliche alternative
+Pflichtgegenstände *9) ....... 0-4 0-4 0-4 0-6
+____________________________________________________________________
+Zwischensumme (B) 12-16 12-16 12-16 12-16
+____________________________________________________________________
+C. Verbindliche Übung 0-1
+____________________________________________________________________
+Summe (A, B, C) 32 32 32 32
+____________________________________________________________________
+D. Freigegenstände 0-4
+____________________________________________________________________
+E. Unverbindliche Übungen 0-4
+____________________________________________________________________
+F. Förderunterricht *10)
+____________________________________________________________________
+____________________________________________________________________
+*1) einschließlich Fachsprache.
+*2) Technisches Seminar und Grundlagen der Mechanik im Fachbereich
 METALL.
-- 3) Technisches Seminar und Grundlagen der Elektrotechnik im Fachbereich ELEKTRO.
-- 4) Technisches Zeichnen und Konstruktionsübungen im Fachbereich
-HOLZ bzw. BAU.
-- 5) Betriebswirtschaftliches Seminar und angewandte Informatik.
-- 6) Human-kreatives Seminar und fachpraktische Übungen.
-- 7) Buchführung und Wirtschaftsrechnen im Fachbereich HANDEL-BÜRO.
-- 8) Die Fremdsprache ist in Klammer einzusetzen.
-- 9) Die Festlegung erfolgt durch schulautonome Lehrplanbestimmungen.
-- 10) Siehe Abschnitt II Unterabschnitt F Z 1.
+*3) Technisches Seminar und Grundlagen der Elektrotechnik im Fachbereich ELEKTRO.
+*4) Technisches Zeichnen und Konstruktionsübungen im Fachbereich HOLZ bzw. BAU.
+*5) Betriebswirtschaftliches Seminar und angewandte Informatik. *6) Human-kreatives Seminar und fachpraktische Übungen. *7) Buchführung und Wirtschaftsrechnen im Fachbereich HANDEL - BÜRO. *8) Die Fremdsprache ist in Klammer einzusetzen.
+*9) Die Festlegung erfolgt durch schulautonome Lehrplanbestimmungen. *10) Siehe Abschnitt II Unterabschnitt F Z 1.
+_____________________________________________________________________
 V. ALLGEMEINE DIDAKTISCHE GRUNDSÄTZE
 Der Unterricht geht von den Erfahrungen, dem Bildungsstand und der persönlichen Lebenssituation der Schüler aus.
 Für die Auswahl und Gewichtung der Lehrinhalte sowie die Gestaltung der Arbeitsweisen (insbesondere durch handlungsorientierten Unterricht) sind sowohl die Interessen und Fähigkeiten als auch die Anwendbarkeit auf die berufliche und private Lebenssituation der Schüler maßgeblich, sodaß die erworbenen Kenntnisse, Fertigkeiten und Verhaltensweisen ein breites Spektrum von beruflichen bzw. schulischen Möglichkeiten eröffnen.
