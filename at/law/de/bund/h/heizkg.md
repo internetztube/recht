@@ -21,7 +21,7 @@ language_status: "official"
 § 1. Zur rationellen und sparsamen Energieverwendung in Gebäuden mit mindestens vier Nutzungsobjekten, die durch gemeinsame Wärmeversorgungsanlagen mit Wärme versorgt werden, sind die Heiz- und Warmwasserkosten unabhängig von der Rechtsform zum überwiegenden Teil auf der Grundlage des tatsächlichen Verbrauchs abzurechnen, sofern die Wärmeabnehmer Einfluß auf den Verbrauch haben und die erwartete Energieeinsparung die Kosten übersteigt, die sich aus dem Einbau und Betrieb der Vorrichtungen zur Ermittlung der Verbrauchsanteile ergeben.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR12081732","since":"1994-01-01","amended_by":"BGBl. Nr. 800/1993"} -->
+<!-- {"label":"§ 2","id":"NOR40008288","since":"2000-07-01","amended_by":"BGBl. I Nr. 36/2000"} -->
 
 **Begriffsbestimmungen**
 § 2. Im Sinne dieses Bundesgesetzes bedeuten:
@@ -39,7 +39,7 @@ denjenigen, der ein mit Wärme versorgtes Nutzungsobjekt im Sinn der Z 5 entwede
   - b) als einer, der sein Benützungsrecht am Nutzungsobjekt unmittelbar vom Eigentümer oder Fruchtnießer des Gebäudes ableitet, oder
   - c) als Wohnungseigentümer nutzt;
 - 5. Nutzungsobjekte:
-die mit Wärme versorgten Wohnungen oder sonstigen selbständigen Räumlichkeiten (wie Geschäftsräumlichkeiten) im Sinn des § 12 Abs. 2 Z 2 des Wohnungseigentumsgesetzes 1975, BGBl. Nr. 417, einschließlich solcher, die der allgemeinen Benützung dienen, und jener, deren Zweckbestimmung einer aus schließlichen Benützung entgegensteht (wie Hausbesorgerwohnung, Hobbyraum und Sauna);
+die mit Wärme versorgten Wohnungen oder sonstigen selbständigen Räumlichkeiten (wie Geschäftsräumlichkeiten) im Sinn des § 12 Abs. 2 Z 2 des Wohnungseigentumsgesetzes 1975, BGBl. Nr. 417, einschließlich solcher, die der allgemeinen Benützung dienen, und jener, deren Zweckbestimmung einer aus schließlichen Benützung entgegensteht (wie Hobbyraum und Sauna);
 - 6. beheizbare Nutzfläche:
   - a) jedenfalls die Nutzfläche im Sinn des § 6 des Wohnungseigentumsgesetzes 1975, ausgenommen jener offener Loggien und
   - b) die Flächen von sonstigen Räumen im Sinn der Z 5 sowie von Keller-, Dachboden- und Hobbyräumen, Garagen und Saunen;
@@ -209,12 +209,12 @@ und
 (3) Ein Wohnungseigentümer, der sein Benützungsrecht am Nutzungsobjekt nicht selbst ausübt, sondern dieses vermietet hat, hat dem Mieter auf dessen Verlangen binnen einem Monat Einsicht in die Information über die Abrechnung (Abs. 1) zu gewähren oder ihm eine Ausfertigung (Abschrift, Ablichtung) der Information zu übermitteln.
 
 ## § 19
-<!-- {"label":"§ 19","id":"NOR12091305","since":"2000-01-01","amended_by":"BGBl. I Nr. 147/1999"} -->
+<!-- {"label":"§ 19","id":"NOR40008289","since":"2000-07-01","amended_by":"BGBl. I Nr. 36/2000"} -->
 
 **Einsicht in Abrechnung und Belegsammlung**
 § 19. (1) Der Wärmeabgeber hat die der Abrechnung zugrunde liegenden Belege in übersichtlicher und nachprüfbarer Weise so zu sammeln, daß sie den Kostengruppen (§ 18 Abs. 1 Z 2) eindeutig zugeordnet werden können; im Fall von Belegen auf Datenträgern sind Ausdrucke der Belege anzufertigen.
 (2) Der Belegsammlung ist eine Liste aller Heiz- und Warmwasserkosten sowie eine Darstellung jener Rechenschritte, die zur Ermittlung der im § 18 Abs. 1 Z 8 angeführten betragsmäßigen Anteile vorgenommen worden sind, voranzustellen.
-(3) Die Abrechnung samt der Belegsammlung ist beim Hausbesorger oder an einer sonst geeigneten Stelle zur Einsicht durch die Wärmeabnehmer aufzulegen. Der Zeitraum für die Einsicht muß mindestens vier Wochen betragen. Auf Verlangen eines Wärmeabnehmers sind von den Belegen sowie der Gesamtaufstellung (Abs. 2) auf seine Kosten Abschriften, Ablichtungen oder weitere Ausdrucke für ihn anzufertigen.
+(3) Die Abrechnung samt der Belegsammlung ist an einer geeigneten Stelle zur Einsicht durch die Wärmeabnehmer aufzulegen. Der Zeitraum für die Einsicht muß mindestens vier Wochen betragen. Auf Verlangen eines Wärmeabnehmers sind von den Belegen sowie der Gesamtaufstellung (Abs. 2) auf seine Kosten Abschriften, Ablichtungen oder weitere Ausdrucke für ihn anzufertigen.
 
 ## § 20
 <!-- {"label":"§ 20","id":"NOR12078892","since":"1992-10-01"} -->
