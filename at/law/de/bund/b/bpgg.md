@@ -109,7 +109,7 @@ Personen, deren Pflegebedarf nach Abs. 1 durchschnittlich mehr als 180 Stunden m
 - 4. Mindesteinstufungen für bestimmte Gruppen von behinderten Personen mit einem weitgehend gleichartigen Pflegebedarf.
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR12107000","since":"1993-07-01"} -->
+<!-- {"label":"§ 5","id":"NOR12108163","since":"1994-01-01","amended_by":"BGBl. Nr. 27/1994"} -->
 
 **3. ABSCHNITT**
 **Pflegegeld**
@@ -121,7 +121,7 @@ Stufe 4 8 100 S,
 Stufe 5 11 000 S,
 Stufe 6 15 000 S und in Stufe 7 20 000 S.
 (2) An die Stelle dieser Beträge treten mit Wirkung vom 1. Jänner 1994 und in der Folge mit Wirkung vom 1. Jänner 1995 die mit dem Anpassungsfaktor des § 108f ASVG vervielfachten und gemäß § 18 Abs. 3 auf volle Schillingbeträge gerundeten Beträge. Der Vervielfachung sind die für das jeweils vorangegangene Jahr ermittelten und gerundeten Beträge zugrunde zu legen.
-(3) Der Bundesminister für Arbeit und Soziales hat die sich gemäß Abs. 2 ergebenden Beträge für jedes Jahr durch Verordnung festzustellen.
+(3) Der Bundesminister für Arbeit und Soziales hat die sich gemäß Abs. 2 ergebenden Beträge für jedes Jahr durch Verordnung festzustellen. Diese Verordnung kann auch rückwirkend in Kraft gesetzt werden.
 (4) Die Anpassung des Pflegegeldes ist von Amts wegen vorzunehmen.
 
 ## § 6
