@@ -94,12 +94,12 @@ language_status: "official"
 (4) (Anm.: aufgehoben durch BGBl. I Nr. 47/2000)
 
 ## § 15
-<!-- {"label":"§ 15","id":"NOR12120714","since":"1988-01-01","amended_by":"BGBl. Nr. 655/1987"} -->
+<!-- {"label":"§ 15","id":"NOR40023659","since":"2002-01-01"} -->
 
 **D. FORSCHUNG AN UNIVERSITÄTEN UND KUNSTHOCHSCHULEN**
 **Durchführung wissenschaftlicher Arbeiten im Auftrag Dritter**
 § 15. (1) Die Universitäten, Fakultäten, Institute und besonderen Universitätseinrichtungen, die Kunsthochschulen und ihre Abteilungen und Institute sowie die Akademie der Bildenden Künste und ihre Institute können nach Maßgabe der folgenden Bestimmungen die Durchführung wissenschaftlicher Arbeiten im Auftrage Dritter oder für andere Bundesdienststellen übernehmen.
-(2) Die Übernahme solcher Arbeiten im Auftrag Dritter ist zulässig, wenn hiedurch der ordnungsgemäße Lehr- und Forschungsbetrieb nicht beeinträchtigt wird. Ein schriftlicher Vertrag ist auszufertigen, der insbesondere den Ersatz der Kosten zu enthalten hat. Die Vereinbarung eines darüber hinausgehenden Entgeltes ist zulässig. Die Verträge sind dem Bundesminister für Wissenschaft und Forschung zur Kenntnis zu bringen. Wenn die zu vereinbarende Tätigkeit voraussichtlich länger als sechs Monate dauern wird, oder das zu vereinbarende Gesamtentgelt eines derartigen Vertrages 5 Millionen Schilling übersteigt, bedarf der Vertragsabschluß der vorherigen Genehmigung des Bundesministers für Wissenschaft und Forschung. Über die Erteilung dieser Genehmigung ist binnen einem Monat zu entscheiden. Erfolgt binnen einem Monat keine diesbezügliche Entscheidung des Bundesministers für Wissenschaft und Forschung, gilt die Genehmigung als erteilt. Wenn es sich voraussichtlich um laufende gleichartige Arbeiten handelt und der Bundesminister für Wissenschaft und Forschung die zuständigen Organe der Universitäten der Kunsthochschulen bzw. der Akademie der bildenden Künste zum Abschluß solcher Verträge generell ermächtigt, entfällt die Vorlage des Vertragsentwurfes im Einzelfall. Über die Erteilung der Ermächtigung ist binnen einem Monat zu entscheiden. Erfolgt binnen einem Monat keine diesbezügliche Entscheidung des Bundesministers für Wissenschaft und Forschung, gilt die Ermächtigung als erteilt.
+(2) Die Übernahme solcher Arbeiten im Auftrag Dritter ist zulässig, wenn hiedurch der ordnungsgemäße Lehr- und Forschungsbetrieb nicht beeinträchtigt wird. Ein schriftlicher Vertrag ist auszufertigen, der insbesondere den Ersatz der Kosten zu enthalten hat. Die Vereinbarung eines darüber hinausgehenden Entgeltes ist zulässig. Die Verträge sind dem Bundesminister für Wissenschaft und Forschung zur Kenntnis zu bringen. Wenn die zu vereinbarende Tätigkeit voraussichtlich länger als sechs Monate dauern wird oder das zu vereinbarende Gesamtentgelt eines derartigen Vertrages 363 364 Euro übersteigt, bedarf der Vertragsabschluss der vorherigen Genehmigung des Bundesministers für Bildung, Wissenschaft und Kultur. Über die Erteilung dieser Genehmigung ist binnen einem Monat zu entscheiden. Erfolgt binnen einem Monat keine diesbezügliche Entscheidung des Bundesministers für Wissenschaft und Forschung, gilt die Genehmigung als erteilt. Wenn es sich voraussichtlich um laufende gleichartige Arbeiten handelt und der Bundesminister für Wissenschaft und Forschung die zuständigen Organe der Universitäten der Kunsthochschulen bzw. der Akademie der bildenden Künste zum Abschluß solcher Verträge generell ermächtigt, entfällt die Vorlage des Vertragsentwurfes im Einzelfall. Über die Erteilung der Ermächtigung ist binnen einem Monat zu entscheiden. Erfolgt binnen einem Monat keine diesbezügliche Entscheidung des Bundesministers für Wissenschaft und Forschung, gilt die Ermächtigung als erteilt.
 (3) Handelt es sich um die Übernahme der Durchführung wissenschaftlicher Arbeiten im Auftrage anderer Bundesdienststellen, ist Abs. 2 sinngemäß nach Maßgabe haushaltsrechtlicher Bestimmungen anzuwenden.
 (4) Den Universitäten, Fakultäten, Instituten, den besonderen Universitätseinrichtungen, den Kunsthochschulen und ihren Abteilungen und Instituten sowie der Akademie der Bildenden Künste und ihren Instituten kann vom obersten Kollegialorgan und vom Bundesminister für Wissenschaft und Forschung die Durchführung von im öffentlichen Interesse liegenden wissenschaftlichen Arbeiten übertragen werden. Der ordnungsgemäße Lehr- und Forschungsbetrieb darf durch solche Arbeiten nicht beeinträchtigt werden. Ein Anspruch auf ein Entgelt für solche Arbeiten besteht nicht. Der Bundesminister für Wissenschaft und Forschung kann diesen Einrichtungen auch Forschungsaufträge und Aufträge zur Durchführung sonstiger wissenschaftlicher Untersuchungen unter sinngemäßer Anwendung des § 12 und des § 13 erteilen.
 (5) Einnahmen aus solchen Arbeiten, soweit sie nicht unter § 2 Abs. 2 lit. b UOG fallen, gemäß Abs. 2 bis 4 sind im Sinne des § 17 Abs. 5 des Bundeshaushaltsgesetzes, BGBl. Nr. 213/1986, für die Zwecke der jeweiligen Einrichtungen (Abs. 1) unter Bedachtnahme auf deren Zielsetzungen und Aufgaben für Personalausgaben sowie Aufwendungen für Geräte und Einrichtung sowie Betriebsmittel und sonstige Ausgaben zu verwenden.
@@ -226,62 +226,6 @@ language_status: "official"
 <!-- {"label":"§ 27","id":"NOR12120726","since":"1981-07-25"} -->
 
 § 27. Der § 25 gilt sinngemäß.
-
-## § 28
-<!-- {"label":"§ 28","id":"NOR12120727","since":"1992-01-01"} -->
-
-**Österreichische Nationalbibliothek**
-§ 28. (1) Die Österreichische Nationalbibliothek ist eine Einrichtung des Bundes. Sie untersteht dem Bundesminister für Wissenschaft und Forschung.
-(2) Der Österreichischen Nationalbibliothek kommt im Umfang des § 31a Abs. 1 in der geltenden Fassung Rechtspersönlichkeit zu; hiebei ist § 31 a Abs. 1 bis 8 sinngemäß anzuwenden.
-(3) Ihre Aufgaben umfassen insbesondere:
-- 1. die Sammlung und Archivierung der in Österreich erschienenen oder hergestellten Literatur und sonstigen Informationsträger,
-- 2. die Beschaffung oder, soweit dies nicht möglich oder nicht tunlich ist, die Erfassung und Dokumentation im Ausland erschienener Literatur und sonstiger Informationsträger, die Österreich oder Österreicher oder österreichisches Geistes- und Kulturleben betreffen,
-- 3. die Herstellung und Archivierung von Informationsträgern, die Österreich oder Österreicher oder österreichisches Geistes- und Kulturleben betreffen,
-- 4. die Beschaffung weiterer ausländischer Literatur und sonstiger Informationsträger in Abstimmung mit den anderen wissenschaftlichen Bibliotheken,
-- 5. die Pflege und tunlichste Vermehrung der ihr aus historischen Gründen oder speziellen Vereinbarungen zugewachsenen Kulturgüter,
-- 6. die Erhaltung sowie die Aufschließung und Bereitstellung der gemäß Z 1 bis 5 erworbenen Bestände für Zwecke der Wissenschaft und Forschung sowie für die Öffentlichkeit,
-- 7. die Durchführung von bibliothekarischen Auskunfts- und Informationsdienstleistungen,
-- 8. die Durchführung zentraler und subsidiärer Dienstleistungen des Bibliotheks-, Dokumentations- und Informationswesens, insbesondere die Ermittlung, Verarbeitung und Übermittlung der Daten für die österreichische Bibliographie,
-- 9. die zusammenfassende Durchführung gemeinsamer Unternehmungen des Bibliotheks-, Dokumentations- und Informationswesens,
-- 10. die Wahrnehmung zentraler Aufgaben der Ausbildung und der Weiterbildung im Bibliotheks-, Dokumentations- und Informationswesen,
-- 11. die Herausgabe einschlägiger Publikationen und die Durchführung von Ausstellungen und anderen Veranstaltungen zur Bekanntmachung ihrer Bestände,
-- 12. die Unterstützung des Bundesministeriums für Wissenschaft und Forschung bei der Planung des wissenschaftlichen Bibliotheks-, Dokumentations- und Informationswesens,
-- 13. die Durchführung einschlägiger Forschungen und Untersuchungen.
-(4) Die Durchführung von Aufgaben gemäß Abs. 3 Z 8 bis 12 bedarf eines Auftrages oder der Genehmigung durch den Bundesminister für Wissenschaft und Forschung.
-(5) Für die Durchführung von Aufgaben gemäß Abs. 3 Z 13 gilt Abs. 4, soweit es sich dabei um Forschungen handelt, die für den Bund mit Kosten verbunden sind.
-(6) Die in Abs. 3 genannten Aufgaben können gemeinsam mit einschlägigen öffentlichen oder privaten Institutionen durchgeführt werden. Diesbezügliche Vereinbarungen bedürfen der Genehmigung durch den Bundesminister für Wissenschaft und Forschung.
-(7) Die Österreichische Nationalbibliothek hat bei der Durchführung ihrer Aufgaben auf die Vermeidung unnötiger Überschneidungen mit der Tätigkeit anderer Bibliotheken sowie Dokumentations- und Informationseinrichtungen und auf die Zusammenarbeit mit diesen sowie erforderlichenfalls auch mit ausländischen Einrichtungen zu achten. Absprachen gemäß Abs. 3 Z 4 sind dem Bundesminister für Wissenschaft und Forschung zur Kenntnis zu bringen.
-(8) Aufgaben, die der Österreichischen Nationalbibliothek auf Grund anderer gesetzlicher Vorschriften obliegen, werden durch die Bestimmungen dieses Bundesgesetzes nicht berührt.
-
-## § 29
-<!-- {"label":"§ 29","id":"NOR12120728","since":"1992-01-01"} -->
-
-§ 29. (1) Der Bundesminister für Wissenschaft und Forschung hat für die Österreichische Nationalbibliothek eine Bibliotheksordnung zu erlassen. Diese hat insbesondere Bestimmungen über die folgenden Angelegenheiten zu enthalten:
-- 1. organisatorische Gliederung der Österreichischen Nationalbibliothek,
-- 2. Richtlinien für die Benützung (einschließlich der Dienstleistungen gemäß § 28 Abs. 3 Z 7) und für die Öffnungszeiten sowie für die Bereitstellung von Beständen für Ausstellungs- oder Reproduktionszwecke,
-- 3. Ordnung und Sicherheit in der Österreichischen Nationalbibliothek und ihre Sicherstellung durch Androhung bzw. Verhängung von angemessenen Benützungsbeschränkungen bzw. Benützungsverboten unter Beachtung des Grundsatzes der Verhältnismäßigkeit der Mittel,
-- 4. Sicherstellung des Inventars und der Bestände und die Leistung von Entschädigungen im Falle der Beschädigung, des Verlustes oder der Zerstörung durch den Benützer sowie der verspäteten Rückstellung entlehnter Bestände,
-- 5. Berichterstattung an das Bundesministerium für Wissenschaft und Forschung.
-(2) Nähere Regelungen über die Benützung und über die Öffnungszeiten der Österreichischen Nationalbibliothek (Benützungsordnung) sowie über die Bereitstellung von Beständen für Ausstellungs- und Reproduktionszwecke sind nach Maßgabe der Bibliotheksordnung vom Leiter der Österreichischen Nationalbibliothek festzulegen.
-(3) Für die Anfertigung von Kopien ist in sinngemäßer Anwendung des § 7 Hochschultaxengesetz, BGBl. Nr. 76/1972, ein Entgelt zu entrichten.
-(4) Für Dienstleistungen, die die Österreichische Nationalbibliothek von anderen Einrichtungen erbringen läßt, sind die von diesen in Rechnung gestellten Entgelte vom Benützer einzuheben, sofern nicht in der Bibliotheksordnung pauschalierte Beiträge vorgesehen werden.
-(5) § 31 Abs. 3 und 4 in der geltenden Fassung ist auf die Österreichische Nationalbibliothek sinngemäß anzuwenden.
-
-## § 30
-<!-- {"label":"§ 30","id":"NOR12120729","since":"1981-07-25"} -->
-
-§ 30. (1) Beim Bundesministerium für Wissenschaft und Forschung ist zur Beratung in Angelegenheiten der Österreichischen Nationalbibliothek ein „Wissenschaftlicher Beirat der Österreichischen Nationalbibliothek“ zu bestellen. Seine Mitglieder sind vom Bundesminister für Wissenschaft und Forschung für eine Funktionsperiode von vier Jahren zu bestellen.
-(2) Dem Wissenschaftlichen Beirat der Österreichischen Nationalbibliothek haben je ein
-- 1. von der Österreichischen Akademie der Wissenschaften,
-- 2. vom Fonds zur Förderung der wissenschaftlichen Forschung,
-- 3. von der Österreichischen Rektorenkonferenz,
-- 4. vom Bundesminister für Unterricht und Kunst aus dem Kreis der Vertreter der Erwachsenenbildung,
-vorgeschlagenes Mitglied sowie
-- 5. der Leiter der Österreichischen Nationalbibliothek anzugehören.
-Ein sechstes Mitglied ist vom Bundesminister für Wissenschaft und Forschung aus dem Kreis der Vertreter des wissenschaftlichen Bibliotheks-, Dokumentations- und Informationswesens zu bestellen.
-(3) Der Vorsitzende des Wissenschaftlichen Beirates der Österreichischen Nationalbibliothek ist vom Bundesminister für Wissenschaft und Forschung aus dem Kreis der Mitglieder zu bestellen.
-(4) Zur Beratung einzelner Angelegenheiten können weitere Experten beigezogen werden. Soweit vom Beirat Angelegenheiten einer Sammlung und sonstigen Einrichtungen der Österreichischen Nationalbibliothek behandelt werden, ist der Leiter derselben der Beratung als Auskunftsperson beizuziehen.
-(5) Die Geschäftsordnung für den Wissenschaftlichen Beirat der Österreichischen Nationalbibliothek ist vom Bundesminister für Wissenschaft und Forschung zu erlassen.
 
 ## § 31
 <!-- {"label":"§ 31","id":"NOR12120731","since":"1989-07-01","amended_by":"BGBl. Nr. 246/1989"} -->

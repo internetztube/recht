@@ -1,0 +1,283 @@
+---
+title: "Bundesmuseen-Gesetz 2002"
+short: "Bundesmuseen-Gesetz 2002"
+type: "bundesgesetze"
+first_published: "BGBl. I Nr. 14/2002"
+source_id: "20001728"
+country: "at"
+level: "bund"
+language: "de"
+language_status: "official"
+---
+
+# Bundesmuseen-Gesetz 2002
+
+## § 1
+<!-- {"label":"§ 1","id":"NOR40027199","since":"2002-01-01"} -->
+
+**Abschnitt 1**
+**Anwendungsbereich**
+§ 1. Dieses Bundesgesetz gilt für die nachstehend aufgezählten Einrichtungen des Bundes:
+- 1. Albertina,
+- 2. Kunsthistorisches Museum mit Museum für Völkerkunde und Österreichischem Theatermuseum,
+- 3. Österreichische Galerie Belvedere,
+- 4. MAK - Österreichisches Museum für angewandte Kunst,
+- 5. Museum moderner Kunst Stiftung Ludwig Wien (MUMOK),
+- 6. Naturhistorisches Museum,
+- 7. Technisches Museum Wien mit Österreichischer Mediathek,
+- 8. Österreichische Nationalbibliothek.
+
+## § 2
+<!-- {"label":"§ 2","id":"NOR40027200","since":"2002-01-01"} -->
+
+**Abschnitt 2**
+**Bundesmuseen**
+§ 2. (1) Die in § 1 Z 1 bis 7 genannten Einrichtungen sind wissenschaftliche Anstalten öffentlichen Rechts des Bundes, denen unbewegliche und bewegliche Denkmale im Besitz des Bundes zur Erfüllung ihres kulturpolitischen und wissenschaftlichen Auftrags als gemeinnützige öffentliche Aufgabe anvertraut sind und die mit In-Kraft-Treten der Museumsordnung (§ 6) eigene Rechtspersönlichkeit erlangen. Die im Folgenden als Bundesmuseen bezeichneten Anstalten sind kulturelle Institutionen, die im Rahmen eines permanenten gesellschaftlichen Diskurses die ihnen anvertrauten Zeugnisse der Geschichte und Gegenwart der Künste, der Technik, der Natur sowie der sie erforschenden Wissenschaften sammeln, konservieren, wissenschaftlich aufarbeiten und dokumentieren und einer breiten Öffentlichkeit zugänglich machen sollen. Sie sind ein Ort der lebendigen und zeitgemäßen Auseinandersetzung mit dem ihnen anvertrauten Sammlungsgut. Ihr Wirkungsbereich wird, entsprechend den jeweiligen historischen und sammlungsspezifischen Voraussetzungen, in den einzelnen Museumsordnungen geregelt. Die Bundesmuseen sind dazu bestimmt, das ihnen anvertraute Sammlungsgut zu mehren und zu bewahren und es derart der Öffentlichkeit zu präsentieren, dass durch die Aufbereitung Verständnis für Entwicklungen und Zusammenhänge zwischen Gesellschafts-, Kunst-, Technik-, Natur- und Wissenschaftsphänomenen geweckt wird. Als bedeutende kulturelle Institutionen Österreichs sind sie dazu aufgerufen, das österreichische Kulturleben zu bereichern, das Kulturschaffen der Gegenwart, die aktuellen Entwicklungen der Technik und die Veränderungen der Natur zu registrieren und deren Zeugnisse gezielt zu sammeln und das Sammlungsgut im Sinne des spezifisch kulturpolitischen Auftrags jedes Hauses ständig zu ergänzen. Dabei pflegen sie den Austausch mit Museen in Österreich und anderen Ländern im Ausstellungs- und Forschungsbereich. Als umfassende Bildungseinrichtungen entwickeln sie zeitgemäße und innovative Formen der Vermittlung besonders für Kinder und Jugendliche. Sie sind zu einer möglichst zweckmäßigen, wirtschaftlichen und sparsamen Gebarung verpflichtet.
+(2) Die Bundesmuseen können für sich Rechte und Pflichten begründen; für diese trifft den Bund keine Haftung.
+(3) Den Geschäftsführern der Bundesmuseen obliegt bei ihrer Geschäftsführung die Sorgfaltspflicht eines ordentlichen Geschäftsmannes. Sie haben dem Bundesminister für Bildung, Wissenschaft und Kultur jährlich einen Jahresbericht (§ 8) sowie einen mit dem Prüfbericht und Bestätigungsvermerk eines Wirtschaftsprüfers versehenen Jahresabschluss samt Lagebericht vorzulegen. Der Prüfbericht des Wirtschaftsprüfers hat sich auch auf die Einhaltung der Grundsätze der Zweckmäßigkeit, Wirtschaftlichkeit und Sparsamkeit zu erstrecken.
+(4) Die Bundesmuseen unterliegen der Kontrolle durch den Rechnungshof.
+
+## § 3
+<!-- {"label":"§ 3","id":"NOR40027201","since":"2002-01-01"} -->
+
+§ 3. (1) Die Bundesmuseen unterliegen der Aufsicht des Bundesministers für Bildung, Wissenschaft und Kultur. Die Aufsicht bezieht sich auf die Einhaltung der Gesetze und Verordnungen.
+(2) Der Bundesminister für Bildung, Wissenschaft und Kultur ist berechtigt, in Erfüllung seiner Aufsichtspflicht Überprüfungen vorzunehmen und die von ihm angeforderten Unterlagen einzusehen. Jedes Bundesmuseum ist verpflichtet, dem Bundesminister für Bildung, Wissenschaft und Kultur alle zweckdienlichen Auskünfte zu erteilen, Geschäftsstücke und Unterlagen über die von ihm bezeichneten Gegenstände vorzulegen und von ihm angeordnete Erhebungen anzustellen.
+(3) Dem Bundesminister für Bildung, Wissenschaft und Kultur obliegen die Prüfung und Feststellung des Jahresabschlusses und die Verteilung der Basisabgeltung gemäß § 5 Abs. 4 an die Bundesmuseen, ferner die Entlastung des (der) Geschäftsführer(s) sowie des Kuratoriums.
+
+## § 4
+<!-- {"label":"§ 4","id":"NOR40027202","since":"2002-01-01"} -->
+
+§ 4. (1) Der allen Bundesmuseen (§ 2) gemeinsame Zweck ist der Ausbau, die Bewahrung, wissenschaftliche Bearbeitung und Erschließung, Präsentation und Verwaltung des dem jeweiligen Bundesmuseum auf Dauer oder bestimmte Zeit gemäß § 5 Abs. 1 überlassenen oder von ihm erworbenen Sammlungsgutes unter Beachtung der Grundsätze der Zweckmäßigkeit, Wirtschaftlichkeit und Sparsamkeit; entgeltliche Neuerwerbungen gehen zunächst in das Eigentum des Bundesmuseums und erst mit Eintritt der Lastenfreiheit kostenfrei in das Bundeseigentum über und sind als solches zu inventarisieren. Der Eintritt der Lastenfreiheit darf nicht unsachlich verzögert werden. Ebenso geht das gemäß § 31a FOG erworbene Sammlungsgut lastenfrei in das Eigentum des Bundes über.
+(2) Die besondere Zweckbestimmung jedes einzelnen Bundesmuseums (§ 2) ist in der Museumsordnung (§ 6) zu regeln.
+
+## § 5
+<!-- {"label":"§ 5","id":"NOR40027203","since":"2002-01-01"} -->
+
+§ 5. (1) Der Bundesminister für Finanzen ist ermächtigt, im Einvernehmen mit dem Bundesminister für Bildung, Wissenschaft und Kultur und dem Bundesminister für Wirtschaft und Arbeit die in der Anlage A verzeichneten Immobilien (bzw. Teile von Immobilien) samt Zubehör den Bundesmuseen zum entgeltlichen Gebrauch zu überlassen, wobei sich das Entgelt am Kategoriemietzins D orientiert. Die Überlassung erfolgt auf Grund eines Überlassungsvertrages, der gleichzeitig mit der Erlassung der Museumsordnung des jeweiligen Bundesmuseums abzuschließen ist. Im Überlassungsvertrag ist festzulegen, dass die Erhaltung der Immobilie im Äußeren und in den konstruktiven Teilen vom für den staatlichen Hochbau zuständigen Bundesminister (derzeit Bundesminister für Wirtschaft und Arbeit) wahrgenommen wird; weiters, welche Teile der Liegenschaftsverwaltung vom jeweiligen Museum zu übernehmen sind; weiters Bestimmungen über die Verpflichtungen des jeweiligen Museums zur Erhaltung des betriebsbereiten Zustandes für dessen Zwecke, über das Zustimmungsverfahren des Bundes bei baubewilligungspflichtigen Maßnahmen des Museums und über die Inanspruchnahme technischer Dienstleistungen der Burghauptmannschaft Österreich; weiters unter welchen Bedingungen der Vertrag aufzulösen ist. Weiters ist der Bundesminister für Finanzen ermächtigt, gleichzeitig mit Erlassung der Museumsordnung und im Einvernehmen mit dem Bundesminister für Bildung, Wissenschaft und Kultur
+- 1. das bereits vorhandene sowie das vom Bund gemäß § 31a FOG und das gemäß § 4 Abs. 1 erworbene Sammlungsgut dem jeweiligen Bundesmuseum als Leihgabe zu überlassen;
+- 2. die mobile Ausstattung und die Nutzungsrechte an immateriellen Gütern ins Eigentum des jeweiligen Bundesmuseums zu übertragen. Hiezu ist vom Bundesministerium für Finanzen eine Amtsbestätigung auszustellen. Eine solche Amtsbestätigung gilt als Urkunde im Sinne des § 33 des Allgemeinen Grundbuchsgesetzes 1955, BGBl. Nr. 39.
+(2) Ebenso gehen zum selben Zeitpunkt die gemäß § 31a FOG erworbenen sonstigen Vermögenswerte einschließlich aller zugehörenden Rechte, Forderungen und Schulden auf die Bundesmuseen über. Das Bundesmuseum haftet jedoch nur bis zur Höhe des übernommenen Vermögens anteilsmäßig für noch offene in Geld zu entrichtende Verbindlichkeiten der aufgelösten Einrichtungen gemäß § 31a FOG.
+(3) Die Wertansätze für das übergegangene Vermögen und die eingeräumten Rechte sind anlässlich der Eröffnungsbilanzen festzulegen, die binnen sechs Monaten ab dem Vermögensübergang gemäß Abs. 1 zu erstellen sind. Für die Bestimmung der Wertansätze in den Eröffnungsbilanzen besteht keine Bindung an die Anschaffungs- und Herstellungskosten. Die Wertansätze der technischen Einrichtungen und Anlagen sind entsprechend ihrer Nutzungsmöglichkeiten unter Berücksichtigung des gegenwärtigen Standes der Technik festzulegen. Die Eröffnungsbilanzen haben jeweils als Anlage eine zusammenfassende Darstellung der Aktiven und Passiven des Bundesmuseums zu enthalten, die nachvollziehbar und betriebsnotwendig dem jeweiligen Bereich auf Grund der Aufgabenverteilung gemäß § 4 zuzuordnen sind und aus der die übergehenden Gläubiger- und Schuldnerpositionen erkennbar sind. Die Anlagen haben darüber hinaus alle nicht aus der Bilanz ersichtlichen Vermögenswerte und Haftungen zu enthalten, die zu dem jeweiligen Bundesmuseum gehören. Die Wertansätze der Eröffnungsbilanzen sind durch einen gerichtlich bestellten Prüfer zu prüfen und zu bestätigen. Die Eröffnungsbilanzen sind zum Firmenbuch einzureichen.
+§ 10 Abs. 1 HGB ist anzuwenden.
+(4) Der Bund leistet den Bundesmuseen gemäß § 2 in Verbindung mit
+§ 6 für die Aufwendungen, die ihnen in Erfüllung ihres kulturpolitischen Auftrags entstehen, ab dem 1. Jänner 2001 eine jährliche Basisabgeltung in Höhe von 68 748 502 €. Bis zum Eintritt der Rechtspersönlichkeit sämtlicher Anstalten gemäß § 2 in Verbindung mit § 6 verringert sich diese Basisabgeltung im jeweiligen Finanzjahr um den Saldo aus Einnahmen und Ausgaben, die im jeweiligen Bundesfinanzgesetz für die noch nicht als Bundesmuseen mit Rechtspersönlichkeit eingerichteten Einrichtungen gemäß § 1 Z 1 bis 7 veranschlagt sind. Ergibt sich aus dem Gebarungsvollzug ein vom veranschlagten Saldo abweichender Betrag, so ist dieser bei der Basisabgeltung des jeweils folgenden Finanzjahres gegenzuverrechnen. Die Aufteilung dieser Mittel auf die einzelnen Bundesmuseen obliegt dem Bundesminister für Bildung, Wissenschaft und Kultur. Er hat hiebei die besondere Zweckbestimmung der einzelnen Bundesmuseen zu berücksichtigen. Dazu gehören insbesondere der Personalbedarf, der Sachbedarf der wissenschaftlichen Aktivitäten und der Ausstellungen, die Neuerwerbungen sowie die Instandhaltungserfordernisse.
+(5) Die zum 2. Mai 1998 in Durchführung begriffenen baulichen Investitionsvorhaben sind vom bisherigen Auftraggeber auf seine Kosten fertig zu stellen.
+(6) Der Bund kann von ihm überlassenes Sammlungsgut bzw. Teile davon einem Bundesmuseum zur Abwendung materieller Schäden oder aus zwingenden staatspolitischen Interessen nach vorheriger Rücksprache entziehen. Für durch die Entziehung entstandene Schäden kann der Bund nicht haftbar gemacht werden.
+
+## § 6
+<!-- {"label":"§ 6","id":"NOR40027204","since":"2002-01-01"} -->
+
+§ 6. (1) Der Bundesminister für Bildung, Wissenschaft und Kultur erlässt für das Kunsthistorische Museum bis zum 31. Dezember 1998 mit spätester Wirksamkeit zum 1. Jänner 1999, für die Österreichische Galerie, das Österreichische Museum für angewandte Kunst und das Technische Museum Wien bis zum 31. Dezember 1999 mit spätester Wirksamkeit zum 1. Jänner 2000, für die übrigen in § 1 Z 1, 5 und 6 aufgezählten Bundesmuseen so rasch wie möglich, spätestens aber bis zum 31. Dezember 2002 mit spätester Wirksamkeit zum 1. Jänner 2003 auf Vorschlag des jeweiligen Bundesmuseums oder nach dessen Anhörung eine Museumsordnung, in der jedenfalls folgende Angelegenheiten zu regeln sind:
+- 1. Gliederung in Sammlungen;
+- 2. Errichtung, Benennung und Auflösung von Abteilungen und sonstigen Organisationseinheiten unter Berücksichtigung der fachlichen Ausrichtungen und der Größe des Bundesmuseums;
+- 3. Aufbauorganisation, wobei zumindest folgende Organe vorzusehen sind:
+3.1. ein oder zwei am Bundesmuseum bestellte Geschäftsführer, die nach Anhörung des Kuratoriums vom Bundesminister für Bildung, Wissenschaft und Kultur nach einer von diesem durchgeführten öffentlichen Ausschreibung auf fünf Jahre bestellt werden; Wiederbestellungen sind möglich. Die vorzeitige Abberufung der/des Geschäftsführer(s) bedarf eines Antrags des Kuratoriums, für den eine Mehrheit von zwei Dritteln der Stimmen erforderlich ist. Ist das Kuratorium säumig und Gefahr in Verzug, kann der Bundesminister für Bildung, Wissenschaft und Kultur auch ohne Antrag tätig werden. Sieht die Museumsordnung zwei Geschäftsführer vor, ist bis zum Ende der Dienstzeit des derzeit bestellten Direktors nur die zweite Position mit Schwerpunkt kaufmännische Geschäftsführung auszuschreiben;
+3.2. ein vom Bundesminister für Bildung, Wissenschaft und Kultur bestelltes Kuratorium als wirtschaftliches Aufsichtsorgan der Geschäftsführung, insbesondere in Bezug auf Voranschlag, Budgetvollzug und Rechnungsabschluss;
+- 4. ein Verzeichnis der dem Bundesmuseum überlassenen Immobilien mit einer stichtagsbezogenen Zustandsbeschreibung;
+- 5. Verzeichnis der beweglichen Ausstattung (Inventar laut RIM), wobei die Nachschaffung dem Bundesmuseum obliegt;
+- 6. Dokumentation der Sammlung/en und ihrer Bestandteile in sachadäquater Form;
+- 7. Leitlinien für die besondere Zweckbestimmung (§ 4);
+- 8. Aufgabenkatalog des Bundesmuseums;
+- 9. Grundsätze der strukturellen - und Ablauf - Organisation der wissenschaftlichen, wirtschaftlichen und technischen Verwaltung und Betreuung der dem Bundesmuseum überlassenen oder von diesem erworbenen Sachen;
+- 10. Rechte und Pflichten des Kuratoriums und des/der Geschäftsführer(s) in sinngemäßer Anwendung der den Aufsichtsrat und die Geschäftsführung betreffenden Bestimmungen des GmbH-Gesetzes.
+(2) Bis zur Bestellung des/der ersten Geschäftsführer(s) wird die Funktion vom jeweiligen Direktor ausgeübt. Er kann mit seiner Zustimmung auch zum Geschäftsführer des Bundesmuseums bestellt werden.
+(3) Die Museumsordnung ist als Verordnung des Bundesministers für Bildung, Wissenschaft und Kultur kundzumachen.
+(4) Gleichzeitig mit der Erlassung der Museumsordnung hat der Bundesminister für Bildung, Wissenschaft und Kultur die Geschäftsordnungen für den/die Geschäftsführer und für das Kuratorium zu erlassen.
+(5) Geht ein/e öffentlich-rechtlich Bedienstete/r des Bundes als Geschäftsführer/in ein Dienstverhältnis mit einem der im § 1 Z 1 bis 7 genannten Bundesmuseen ein, so ist er/sie für die Dauer dieses Dienstverhältnisses gegen Entfall der Bezüge beurlaubt.
+
+## § 7
+<!-- {"label":"§ 7","id":"NOR40027205","since":"2002-01-01"} -->
+
+§ 7. (1) Die Kuratorien gemäß § 6 setzen sich wie folgt zusammen:
+- 1. aus zwei vom Bundesminister für Bildung, Wissenschaft und Kultur bestellten Mitgliedern,
+- 2. aus einem vom Bundesminister für Finanzen entsandten Mitglied,
+- 3. aus einem vom Bundeskanzler entsandten Mitglied,
+- 4. aus einem vom Bundesminister für Wirtschaft und Arbeit entsandten Mitglied,
+- 5. aus einem vom Bundesminister für Bildung, Wissenschaft und Kultur bestellten, auf dem Forschungsgebiet des betreffenden Bundesmuseums tätigen Wissenschafter, der nicht Bediensteter dieses Bundesmuseums sein darf,
+- 6. aus einem vom Bundesminister für Bildung, Wissenschaft und Kultur bestellten Mitglied aus dem Kreis der Förderer des betreffenden Bundesmuseums,
+- 7. aus einem vom zuständigen Betriebsrat entsandten Mitglied,
+- 8. aus einem von der Gewerkschaft Öffentlicher Dienst entsandten Mitglied.
+(2) Der Bundesminister für Bildung, Wissenschaft und Kultur bestellt aus dem Kreis der Mitglieder des Kuratoriums einen Vorsitzenden sowie dessen Stellvertreter.
+(3) Die Geschäftsordnung des Kuratoriums hat vorzusehen, dass bei Stimmengleichheit die Stimme des Vorsitzenden entscheidet. Weiters ist vorzusehen, dass der Jahresbericht gemäß § 8 Abs. 1 auch der Zustimmung der Vertreter des Bundesministers für Finanzen und des Bundesministers für Bildung, Wissenschaft und Kultur bedarf.
+(4) Die Kosten für das Kuratorium (laufende Bürogeschäfte sowie Aufwandersätze) sind von dem Bundesmuseum zu veranschlagen und zu tragen.
+
+## § 8
+<!-- {"label":"§ 8","id":"NOR40027206","since":"2002-01-01"} -->
+
+§ 8. (1) Der/Die Geschäftsführer eines Bundesmuseums hat/haben (das erste Mal beginnend mit dem Jahr der Erlassung der Museumsordnung nach § 6) jährlich für das nächste Kalenderjahr sowie für mindestens die darauf folgenden zwei Kalenderjahre einen Jahresbericht (Vorhabensbericht), bestehend aus einem Strategiebericht und der Vorschaurechnung (Plan- Gewinn- und Verlust- Rechnung, Planbilanz, Plan- Finanzierungsrechnung) zu erstellen. Der Jahresbericht ist unter Beachtung der Grundsätze der Zweckmäßigkeit, Wirtschaftlichkeit und Sparsamkeit zu erstellen. Der Jahresbericht ist nach Genehmigung des Kuratoriums dem Bundesminister für Bildung, Wissenschaft und Kultur bis spätestens sechs Wochen vor Beginn des nächsten Kalenderjahres zur Genehmigung vorzulegen. Sofern der Bundesminister für Bildung, Wissenschaft und Kultur die Genehmigung des Jahresberichts nicht innerhalb von sechs Wochen ab Vorlage untersagt, gilt der Jahresbericht als genehmigt.
+(2) Zusätzlich zu der Abgeltung gemäß § 5 Abs. 4 kann der Bund nach Maßgabe der im jährlichen Bundesfinanzgesetz für diese Zwecke vorgesehenen Mittel erhöhte Aufwendungen gemäß § 5 Abs. 4 unter der Voraussetzung vergüten, dass dies trotz zweckmäßiger, wirtschaftlicher und sparsamer Gebarung des Bundesmuseums und unter Bedachtnahme auf Rationalisierungsmaßnahmen erforderlich ist.
+(3) Die Abgeltungen gemäß § 5 Abs. 4 und gemäß Abs. 2 hat der Bund den Anstalten nach Bedarf monatlich im Voraus zu überweisen.
+(4) Der/die Geschäftsführer hat/haben für die Errichtung eines Planungs- und Berichterstattungssystems zu sorgen, das die Erfüllung der Berichterstattungspflichten durch die Anstaltsleitungen nach den gesetzlichen Vorschriften und den Vorgaben des Bundesministers für Finanzen hinsichtlich der Einrichtung eines Beteiligungs- und Finanzcontrolling gewährleistet.
+
+## § 9
+<!-- {"label":"§ 9","id":"NOR40027207","since":"2002-01-01"} -->
+
+§ 9. Alle Vorgänge gemäß diesem Bundesgesetz im Zusammenhang mit der Erlangung der eigenen Rechtspersönlichkeit, der Vermögensübertragung und der Übertragung bzw. Einräumung von Rechten, Forderungen und Verbindlichkeiten vom Bund an die Bundesmuseen sind von allen bundesgesetzlich geregelten Gebühren, Steuern und Abgaben befreit.
+
+## § 10
+<!-- {"label":"§ 10","id":"NOR40027208","since":"2002-01-01"} -->
+
+§ 10. (1) Die Bundesmuseen gemäß § 2 Abs. 1 sind Arbeitgeber ihres Personals; auf Dienstverträge ist das privatrechtlich jeweils erforderliche Gesetz, insbesondere das Angestelltengesetz, anzuwenden.
+(2) Beamte, die am Tag vor Erlangung der Rechtspersönlichkeit einer Einrichtung gemäß § 1 Z 1 bis 7 deren Personalstand angehören, werden mit In-Kraft-Treten der Museumsordnung in das Bundesministerium für Bildung, Wissenschaft und Kultur - Zentralleitung versetzt und gleichzeitig jenem Bundesmuseum, dessen Aufgaben sie überwiegend besorgen, zur dauernden Dienstleistung zugewiesen, solange sie nicht zu einer anderen Bundesdienststelle versetzt werden. Der für die Personalangelegenheiten dieser Beamten zuständige Geschäftsführer ist in dieser Funktion an die Weisungen des Bundesministers für Bildung, Wissenschaft und Kultur gebunden.
+(3) Bundesbeamte gemäß Abs. 2 haben, wenn sie innerhalb von fünf Jahren ab dem Zeitpunkt der Gesamtrechtsnachfolge ihren Austritt aus dem Bundesdienst erklären, mit Wirksamkeit von dem dem Austritt folgenden Monatsersten Anspruch auf Aufnahme in ein Arbeitsverhältnis zum Bundesmuseum zu den zu diesem Zeitpunkt für neu eintretende Arbeitnehmer geltenden Bestimmungen. Die beim Bund verbrachte Dienstzeit ist dabei für alle zeitabhängigen Ansprüche anzurechnen.
+(4) Für die Bundesbeamten gemäß Abs. 2 hat das Bundesmuseum dem Bund den gesamten Aktivitätsaufwand samt Nebenkosten zu ersetzen und einen Beitrag zur Deckung des Pensionsaufwandes zu leisten. Dieser Beitrag beträgt 31,8 vH des Aufwandes an Aktivbezügen. Als Aktivbezüge gelten alle Geldleistungen, von denen ein Pensionsbeitrag zu entrichten ist. Die von den Bundesbeamten einbehaltenen Pensionsbeiträge sind anzurechnen. Im Falle einer künftigen Änderung der Höhe des Pensionsbeitrags der Bundesbeamten gemäß § 22 des GG 1956, BGBl. Nr. 54, ändert sich der Prozentsatz des Deckungsbeitrags im gleichen Verhältnis. Sind ab dem Zeitpunkt des In-Kraft-Tretens der Museumsordnung von Versicherungsträgern Überweisungsbeiträge geleistet worden, sind diese in voller Höhe unverzüglich an den Bund zu überweisen. Die sonstigen Zahlungen des Bundesmuseums an den Bund sind jeweils am 10. des betreffenden Monats fällig.
+(5) Vertragsbedienstete des Bundes, die am Tag vor der Erlangung der Rechtspersönlichkeit einer Einrichtung gemäß § 1 Z 1 bis 7 angehören, werden ab dem Zeitpunkt der Erlangung der Rechtspersönlichkeit Arbeitnehmer jenes Bundesmuseums, dessen Aufgaben sie überwiegend besorgen. Das Bundesmuseum setzt die Rechte und Pflichten des Bundes gegenüber den Vertragsbediensteten fort. Für diese gelten die Bestimmungen des Dienst- und Besoldungsrechts, insbesondere des Vertragsbedienstetengesetzes 1948, BGBl. Nr. 86, in der jeweils geltenden Fassung, weiter; der Abschluss sondervertraglicher Regelungen nach § 36 des Vertragsbedienstetengesetzes ist nicht mehr zulässig. Diese Arbeitnehmer haben, wenn sie innerhalb eines Jahres nach dem Wirksamwerden des für die neu eintretenden Bediensteten geltenden Kollektivvertrages oder einer Betriebs- oder Einzelvereinbarung ihre Bereitschaft zum Ausscheiden aus dem Dienstverhältnis nach den auf sie weiter anzuwendenden Bestimmungen des Vertragsbedienstetengesetzes 1948 erklären, Anspruch auf gleichzeitige Aufnahme in ein Arbeitsverhältnis zum Bundesmuseum nach den für Neueintretende geltenden Rechtsgrundlagen. Ein Anspruch auf Abfertigung besteht im Zusammenhang mit diesem Ausscheiden nicht. Die im vorangegangenen Dienstverhältnis verbrachte Dienstzeit ist in diesem Fall für alle zeitabhängigen Rechte zu berücksichtigen.
+(6) Die Bediensteten gemäß Abs. 3 und 5 sind hinsichtlich der Nutzung von Dienst- oder Naturalwohnungen so zu behandeln, als ob sie Bundesbedienstete wären. Dadurch wird kein Bestandverhältnis an der Wohnung begründet, und die Bestimmungen des § 80 des BDG 1979, BGBl. Nr. 333, und der §§ 24a bis 24c des GG 1956, BGBl. Nr. 54, finden weiterhin sinngemäß Anwendung. Die Rechte des Dienstgebers im Sinne des § 80 des BDG 1979 nimmt der Bundesminister für Bildung, Wissenschaft und Kultur wahr.
+(7) Wechseln die Arbeitnehmer gemäß Abs. 5 von diesem Dienstverhältnis zum Bundesmuseum unmittelbar in ein Dienstverhältnis zum Bund, so sind sie so zu behandeln, als ob dieses Dienstverhältnis zum Bundesmuseum ein solches zum Bund gewesen wäre.
+(8) Für die Befriedigung der bezugsrechtlichen Ansprüche der in den Abs. 3 und 5 genannten Bediensteten hat der Bund wie ein Ausfallsbürge (§ 1356 des Allgemeinen Bürgerlichen Gesetzbuches) zu haften. Die Höhe der Haftung ist mit jenem Betrag begrenzt, der sich zum Zeitpunkt der Erlangung der Rechtspersönlichkeit des Bundesmuseums bzw. dem Tag der Wirksamkeit des Austrittes aus dem Bundesdienst aus der für die genannten Bediensteten maßgeblich gewesenen besoldungsrechtlichen Stellung unter Berücksichtigung ihrer Verwendung zu diesem Zeitpunkt ergibt, zuzüglich der nach diesem Zeitpunkt zurückgelegten Dienstzeit, der vorgesehenen regelmäßigen Vorrückungen und allgemeinen Gehaltserhöhungen.
+(9) In aufrechte Dienstverhältnisse gemäß § 31a FOG tritt das Bundesmuseum mit In-Kraft-Treten der Museumsordnung als Arbeitgeber ein.
+(10) Forderungen des Bundes gegenüber Bediensteten, die gemäß Abs. 3 und 5 Arbeitnehmer des Bundesmuseums werden, gehen mit dem Zeitpunkt der Begründung bzw. des Überganges dieses Arbeitsverhältnisses auf das Bundesmuseum über und sind von diesem dem Bund zu refundieren.
+(11) Anwartschaften auf Abfertigungen und Jubiläumszuwendungen von Bediensteten, die gemäß Abs. 3 und 5 Arbeitnehmer des Bundesmuseums werden, werden von dem Bundesmuseum übernommen.
+
+## § 11
+<!-- {"label":"§ 11","id":"NOR40027209","since":"2002-01-01"} -->
+
+§ 11. (1) Beamte, die am 31. Dezember 2000 dem Personalstand des Museums für Völkerkunde, des Österreichischen Theatermuseums oder der Österreichischen Phonothek angehören, werden mit In-Kraft-Treten dieses Bundesgesetzes in das Bundesministerium für Bildung, Wissenschaft und Kultur-Zentralleitung versetzt. Gleichzeitig werden die Beamten des Museums für Völkerkunde und des Österreichischen Theatermuseums dem Kunsthistorischen Museum, die Beamten der Österreichischen Phonothek dem Technischen Museum Wien zur dauernden Dienstleistung zugewiesen, solange sie nicht zu einer anderen Bundesdienststelle versetzt werden. Die für die Personalangelegenheiten dieser Beamten zuständigen Geschäftsführer sind in dieser Funktion an die Weisungen des Bundesministers für Bildung, Wissenschaft und Kultur gebunden.
+(2) Vertragsbedienstete des Bundes, die am 31. Dezember 2000 dem Museum für Völkerkunde oder dem Österreichischen Theatermuseum angehören, werden mit In-Kraft-Treten dieses Bundesgesetzes Arbeitnehmer des Kunsthistorischen Museums, die der Österreichischen Phonothek angehören, Arbeitnehmer des Technischen Museums Wien. Die Bundesmuseen setzen die Rechte und Pflichten des Bundes gegenüber den Vertragsbediensteten fort. Den Vertragsbediensteten bleiben die am 31. Dezember 2000 zustehenden Rechte, insbesondere hinsichtlich Vorrückungen, Beförderungen und Einbeziehung in die allgemeinen Bezugserhöhungen, gewahrt.
+(3) Auf die Dienstverhältnisse gemäß Abs. 1 und 2 sind die Bestimmungen des § 10 anzuwenden.
+(4) In Dienstverhältnisse gemäß § 31a FOG des Museums für Völkerkunde und des Österreichischen Theatermuseums tritt mit In-Kraft-Treten dieses Bundesgesetzes das Kunsthistorische Museum, in die der Österreichischen Phonothek das Technische Museum Wien als Arbeitgeber ein.
+
+## § 12
+<!-- {"label":"§ 12","id":"NOR40027210","since":"2002-01-01"} -->
+
+§ 12. Dem zum Zeitpunkt der Erlangung der Rechtspersönlichkeit am jeweiligen Bundesmuseum eingerichteten Dienststellenausschuss obliegt ab In-Kraft-Treten der jeweiligen Museumsordnung die Funktion des Betriebsrates des Bundesmuseums im Sinne des Arbeitsverfassungsgesetzes, BGBl. Nr. 22/1974. Er hat für die Ausschreibung von Betriebsratswahlen so zeitgerecht Sorge zu tragen, dass der neu gewählte Betriebsrat spätestens ein Jahr nach In-Kraft-Treten der Museumsordnung seine Tätigkeit aufnehmen kann. Auf die Tätigkeit dieser Betriebsratskörperschaften und die Rechtsstellung der Mitglieder der Organe der Arbeitnehmerschaft sind zusätzlich § 70 und § 72 Abs. 2 bis 4 Post-Betriebsverfassungsgesetz, BGBl. Nr. 326/1996, sinngemäß anzuwenden, wobei der Wahlvorstand dem dortigen Wahlausschuss und die jeweils sachlich zuständige Betriebsratskörperschaft im Museumsbereich dem dortigen Personalvertretungsorgan entspricht. Die dem jeweiligen Bundesmuseum zugewiesenen Beamten gehören darüber hinaus weiterhin dem Wirkungsbereich des zuständigen Zentralausschusses beim Bundesministerium für Bildung, Wissenschaft und Kultur an.
+
+## § 13
+<!-- {"label":"§ 13","id":"NOR40027211","since":"2002-01-01"} -->
+
+**Abschnitt 3**
+**Nationalbibliothek**
+§ 13. (1) Die Österreichische Nationalbibliothek ist eine wissenschaftliche Anstalt öffentlichen Rechtes des Bundes, der unbewegliche und bewegliche Denkmale im Besitz des Bundes zur Erfüllung ihres kulturpolitischen und wissenschaftlichen Auftrags als gemeinnützige öffentliche Aufgabe anvertraut sind und die mit In-Kraft-Treten der Bibliotheksordnung (§ 16) eigene Rechtspersönlichkeit erlangt. Sie ist eine Stätte der geistig-kulturellen Identität Österreichs, ein Ort der kulturellen Begegnung und des wissenschaftlichen Diskurses und bewahrt in ihren historischen Sammlungen einmalige Quellen zum Weltkulturerbe.
+(2) Sie trägt Verantwortung für die Bewahrung, den Ausbau, die wissenschaftliche Bearbeitung und die Präsentation des ihr anvertrauten kulturellen Erbes. Als umfassende Bildungseinrichtung entwickelt sie zeitgemäße und innovative Formen der Wissens- und Kulturvermittlung und pflegt den fachlichen Diskurs sowie die Zusammenarbeit mit in- und ausländischen Einrichtungen des Bibliotheks- und Forschungsbereiches.
+(3) Zweck der Österreichischen Nationalbibliothek ist der Ausbau, die wissenschaftliche Bearbeitung und Erschließung, die Bereitstellung und langfristige Erhaltung sowie die Verwaltung des ihr auf Dauer oder bestimmte Zeit sinngemäß nach § 5 Abs. 1 überlassenen oder von ihr erworbenen Sammlungsgutes unter Beachtung der Grundsätze der Zweckmäßigkeit, Wirtschaftlichkeit und Sparsamkeit.
+(4) Die Österreichische Nationalbibliothek kann für sich Rechte und Pflichten begründen; für diese trifft den Bund keine Haftung.
+(5) Aufgaben, die der Österreichischen Nationalbibliothek auf Grund anderer gesetzlicher Vorschriften obliegen, werden durch die Bestimmungen dieses Bundesgesetzes nicht berührt.
+
+## § 14
+<!-- {"label":"§ 14","id":"NOR40027212","since":"2002-01-01"} -->
+
+§ 14. (1) Die §§ 10 und 12 sind mit der Maßgabe anzuwenden, dass an die Stelle
+- 1. der Begriffe “Bundesmuseum” oder “Bundesmuseen” sowie des Ausdruckes “einer Einrichtung gemäß § 1 Z 1 bis 7” der Begriff “Österreichische Nationalbibliothek”,
+- 2. des Ausdruckes “jenem Bundesmuseum, dessen Aufgaben sie überwiegend besorgen” oder “jenes Bundesmuseums, dessen Aufgaben sie überwiegend besorgen” der Ausdruck “der Österreichischen Nationalbibliothek”,
+- 3. des Ausdruckes “mit In-Kraft-Treten der Museumsordnung” der Ausdruck “mit Erlangung der Rechtspersönlichkeit” und
+- 4. des Ausdruckes “ab dem Zeitpunkt des In-Kraft-Tretens der Museumsordnung” der Ausdruck “ab dem Zeitpunkt der Erlangung der Rechtspersönlichkeit” im jeweils richtigen grammatikalischen Zusammenhang tritt.
+(2) Soweit im Folgenden nicht anderes bestimmt wird, sind die übrigen Bestimmungen des Abschnittes 2, ausgenommen § 11, auf die Österreichische Nationalbibliothek anzuwenden.
+
+## § 15
+<!-- {"label":"§ 15","id":"NOR40027213","since":"2002-01-01"} -->
+
+§ 15. (1) Der Bund leistet der Österreichischen Nationalbibliothek für die Aufwendungen, die ihr in Erfüllung ihres kulturpolitischen Auftrages entstehen, ab dem 1. Jänner 2002 eine jährliche Basisabgeltung in Höhe von 20 602 000 €.
+(2) Zusätzlich zu der Abgeltung gemäß Abs. 1 kann der Bund nach Maßgabe der im jährlichen Bundesfinanzgesetz für diese Zwecke vorgesehenen Mittel erhöhte Aufwendungen unter der Voraussetzung vergüten, dass dies trotz zweckmäßiger, wirtschaftlicher und sparsamer Gebarung der Anstalt und unter Bedachtnahme auf Rationalisierungsmaßnahmen erforderlich ist.
+(3) Die Abgeltungen gemäß Abs. 1 und Abs. 2 hat der Bund der Österreichischen Nationalbibliothek nach Bedarf monatlich im Voraus zu überweisen.
+(4) Die zum 31. Dezember 2001 in Durchführung begriffenen baulichen Investitionsvorhaben sind vom bisherigen Auftraggeber auf seine Kosten fertig zu stellen.
+
+## § 16
+<!-- {"label":"§ 16","id":"NOR40027214","since":"2002-01-01"} -->
+
+§ 16. (1) Der Bundesminister für Bildung, Wissenschaft und Kultur erlässt für die Österreichische Nationalbibliothek bis zum 31. Dezember 2001 mit Wirksamkeit zum 1. Jänner 2002 auf Vorschlag der Österreichischen Nationalbibliothek oder nach deren Anhörung eine Bibliotheksordnung, in der jedenfalls folgende Angelegenheiten zu regeln sind:
+- 1. Gliederung in Sammlungen und Abteilungen;
+- 2. Aufbauorganisation, wobei ein/e Geschäftsführer/in und ein Kuratorium (§ 7) vorzusehen sind;
+- 3. ein Verzeichnis der der Österreichischen Nationalbibliothek überlassenen bzw. zugeordneten Immobilien mit einer stichtagsbezogenen Zustandsbeschreibung;
+- 4. Verzeichnis der beweglichen Ausstattung (Inventar laut RIM), wobei die Nachschaffung der Österreichischen Nationalbibliothek obliegt;
+- 5. Dokumentation der Sammlung/en und ihrer Bestandteile in sachadäquater Form;
+- 6. Leitlinien für die Zweckbestimmung (§ 13);
+- 7. Grundsätze der strukturellen - und Ablauf - Organisation der wissenschaftlichen, wirtschaftlichen und technischen Verwaltung und Betreuung der der Österreichischen Nationalbibliothek überlassenen oder von dieser erworbenen Sachen.
+- 8. Rechte und Pflichten des Kuratoriums und des/der Geschäftsführer/in in sinngemäßer Anwendung der den Aufsichtsrat und die Geschäftsführung betreffenden Bestimmungen des GmbH-Gesetzes.
+(2) Die Bibliotheksordnung ist als Verordnung des Bundesministers für Bildung, Wissenschaft und Kultur kundzumachen.
+(3) Gleichzeitig mit der Erlassung der Bibliotheksordnung hat der Bundesminister für Bildung, Wissenschaft und Kultur Geschäftsordnungen für den/die Geschäftsführer/in und für das Kuratorium zu erlassen.
+(4) Geht ein/e öffentlich-rechtlich Bedienstete/r des Bundes als Geschäftsführer/in ein Dienstverhältnis mit der Österreichischen Nationalbibliothek ein, so ist er/sie für die Dauer dieses Dienstverhältnisses gegen Entfall der Bezüge beurlaubt.
+
+## § 17
+<!-- {"label":"§ 17","id":"NOR40027215","since":"2002-01-01"} -->
+
+**Abschnitt 4**
+**Sonstige Bestimmungen**
+§ 17. Für Aufträge des Bundes an die Bundesmuseen oder Österreichische Nationalbibliothek sowie auf die Inanspruchnahme von Leistungen von Dienststellen des Bundes durch diese Anstalten ist, auch wenn dies jeweils entgeltlich erfolgt, das Bundesvergabegesetz 1997 nicht anzuwenden. Gleiches gilt für die Inanspruchnahme von Leistungen sonstiger Rechtsträger, die im Alleineigentum des Bundes stehen.
+
+## § 18
+<!-- {"label":"§ 18","id":"NOR40027216","since":"2002-01-01"} -->
+
+§ 18. (1) Die Anstalten sind in das Firmenbuch einzutragen.
+(2) Örtlich zuständig ist jenes Gericht (§ 120 Abs. 1 Z 1 JN), in dessen Sprengel die Anstalten ihren Sitz haben.
+(3) § 3 Firmenbuchgesetz ist sinngemäß anzuwenden, darüber hinaus sind einzutragen:
+- 1. kurze Angabe des Anstaltszwecks;
+- 2. das Datum der Anstaltsordnung und jede Änderung dieser Urkunde;
+- 3. Name und Geburtsdatum des/der Geschäftsführer(s) und von Prokuristen;
+- 4. Name und Geburtsdatum des Vorsitzenden, seiner Stellvertreter und der übrigen Mitglieder des Kuratoriums;
+- 5. der Tag der Einreichung des Jahresabschlusses sowie der Abschlussstichtag.
+
+## § 19
+<!-- {"label":"§ 19","id":"NOR40027217","since":"2002-01-01"} -->
+
+§ 19. Soweit in diesem Bundesgesetz auf Bestimmungen anderer Bundesgesetze verwiesen wird, sind diese in ihrer jeweils geltenden Fassung anzuwenden.
+
+## § 20
+<!-- {"label":"§ 20","id":"NOR40027218","since":"2002-01-01"} -->
+
+§ 20. Auf die Arbeitnehmer der Anstalten ist das Bundes-Gleichbehandlungsgesetz, BGBl. Nr. 100/1993, mit Ausnahme des dritten Teiles, Abschnitt 4 und 5 und des fünften Teiles, anzuwenden.
+
+## § 21
+<!-- {"label":"§ 21","id":"NOR40027219","since":"2002-01-01"} -->
+
+§ 21. Mit der Vollziehung dieses Bundesgesetzes sind betraut:
+- 1. hinsichtlich des § 4 Abs. 1 der Bundesminister für Finanzen im Einvernehmen mit dem Bundesminister für Justiz und dem Bundesminister für Bildung, Wissenschaft und Kultur;
+- 2. hinsichtlich des § 5 Abs. 1 erster bis vierter Satz der Bundesminister für Finanzen im Einvernehmen mit dem Bundesminister für Wirtschaft und Arbeit und dem Bundesminister für Bildung, Wissenschaft und Kultur;
+- 3. hinsichtlich des § 5 Abs. 1 fünfter bis letzter Satz der Bundesminister für Finanzen im Einvernehmen mit dem Bundesminister für Bildung, Wissenschaft und Kultur;
+- 4. hinsichtlich § 5 Abs. 5, § 6 Abs. 1 Z 4 sowie hinsichtlich § 15 Abs. 4 der Bundesminister für Wirtschaft und Arbeit im Einvernehmen mit dem Bundesminister für Bildung, Wissenschaft und Kultur;
+- 5. hinsichtlich § 7 Abs. 1 Z 2 der Bundesminister für Finanzen;
+- 6. hinsichtlich § 7 Abs. 1 Z 3 der Bundeskanzler;
+- 7. hinsichtlich § 7 Abs. 1 Z 4 der Bundesminister für Wirtschaft und Arbeit;
+- 8. hinsichtlich § 9 der Bundesminister für Finanzen, soweit Gerichts- und Justizverwaltungsgebühren betroffen sind, der Bundesminister für Justiz;
+- 9. hinsichtlich § 18 der Bundesminister für Justiz;
+- 10. im Übrigen der Bundesminister für Bildung, Wissenschaft und Kultur.
+
+## § 22
+<!-- {"label":"§ 22","id":"NOR40027220","since":"2002-01-01"} -->
+
+§ 22. Dieses Bundesgesetz sowie die Anlage A treten mit 1. Jänner 2002 in Kraft. Das Bundesmuseen-Gesetz, BGBl. I Nr. 115/1998, in der Fassung des Bundesgesetzes BGBl. I Nr. 142/2000 tritt mit Ablauf des 31. Dezember 2001 außer Kraft.
+
+## Anl. 1
+<!-- {"label":"Anl. 1","id":"NOR40027221","since":"2002-01-01"} -->
+
+**Anlage A**
+Vom jeweiligen Überlassungsvertrag können folgende Liegenschaften bzw. Liegenschaftsteile im derzeit genutzten Ausmaß erfasst sein. Im Überlassungsvertrag sind die Flächen planlich darzustellen:
+____________________________________________________________________
+Museum KG Nr. Katastralgemeinde EZ Anmerkung
+____________________________________________________________________
+Albertina 01004 Innere Stadt 14 Teile
+01004 Innere Stadt 1747 Teile
+____________________________________________________________________
+Kunsthistorisches
+Museum mit Museum 01004 Innere Stadt 10 Zur Gänze
+für Völkerkunde 01004 Innere Stadt 1 Teile
+und 01004 Innere Stadt 5 Teile
+Österreichischem 01004 Innere Stadt 1839 Teile
+Theatermuseum 81102 Ambras 105 Teile
+____________________________________________________________________
+Museum moderner
+Kunst Stiftung 01006 Landstraße 4158 Zur Gänze
+Ludwig Wien 01006 Landstraße 4159 Zur Gänze
+____________________________________________________________________
+Naturhistorisches
+Museum 01004 Innere Stadt 9 Zur Gänze
+____________________________________________________________________
+Österreichische 01006 Landstraße 1302 Teile
+Galerie Belvedere 01657 Leopoldstadt 5805 Zur Gänze
+____________________________________________________________________
+MAK - 01004 Innere Stadt 1268 Zur Gänze
+Österreichisches 01006 Landstraße 932 Teile
+Museum für Flakturm Arenberg 3404 Super-
+angewandte Kunst ädifikat
+01510 Pötzleinsdorf 151 Zur Gänze
+01510 Pötzleinsdorf 327 Zur Gänze
+____________________________________________________________________
+Technisches
+Museum Wien mit
+Österreichischer 01210 Penzing 1846 Zur Gänze
+Mediathek 01009 Mariahilf 1190 Teile
+____________________________________________________________________
+Österreichische 01004 Innere Stadt 1 Teile
+National- 01004 Innere Stadt 14 Teile
+bibliothek 01004 Innere Stadt 7448 Zur Gänze
+____________________________________________________________________
+Das Palais Mollard, 1010 Wien, Herrengasse 9, (KG Nr. 01004, Innere Stadt, EZ 7448) wird der Österreichischen Nationalbibliothek erst nach Teilneubau und Generalsanierung zur Verfügung stehen. Die von der Österreichischen Nationalbibliothek zu tragenden Kosten sind daher in der Basisabgeltung gemäß § 15 Abs. 1 nicht enthalten.
