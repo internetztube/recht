@@ -252,77 +252,13 @@ Annahme an Kindesstatt
 (2) Für Immaterialgüterrechte, die mit der Tätigkeit eines Arbeitnehmers im Rahmen seines Arbeitsverhältnisses zusammenhängen, ist für das Verhältnis zwischen dem Arbeitgeber und dem Arbeitnehmer die für das Arbeitsverhältnis geltende Verweisungsnorm (§ 44) maßgebend.
 
 ## § 35
-<!-- {"label":"§ 35","id":"NOR12031321","since":"1979-01-01"} -->
+<!-- {"label":"§ 35","id":"NOR12040151","since":"1998-12-01","amended_by":"BGBl. I Nr. 119/1998"} -->
 
-ABSCHNITT 7
-SCHULDRECHT
-Allgemeine Regeln
-§ 35. (1) Schuldverhältnisse sind nach dem Recht zu beurteilen, das die Parteien ausdrücklich oder schlüssig bestimmen (§ 11); einer schlüssigen Bestimmung steht gleich, wenn sich aus den Umständen ergibt, daß die Parteien eine bestimmte Rechtsordnung als maßgebend angenommen haben.
-(2) Soweit eine Rechtswahl nicht getroffen oder nach diesem Bundesgesetz unbeachtlich ist, sind die §§ 36 bis 49 maßgebend.
-
-## § 36
-<!-- {"label":"§ 36","id":"NOR12031322","since":"1979-01-01"} -->
-
-§ 36. Gegenseitige Verträge, nach denen die eine Partei der anderen zumindest überwiegend Geld schuldet, sind nach dem Recht des Staates zu beurteilen, in dem die andere Partei ihren gewöhnlichen Aufenthalt hat. Schließt diese Partei den Vertrag als Unternehmer, so ist statt des gewöhnlichen Aufenthalts die Niederlassung maßgebend, in deren Rahmen der Vertrag geschlossen wird.
-
-## § 37
-<!-- {"label":"§ 37","id":"NOR12031323","since":"1979-01-01"} -->
-
-§ 37. Einseitig verpflichtende Verträge und schuldbegründende einseitige Rechtsgeschäfte sind nach dem Recht des Staates zu beurteilen, in dem der Schuldner seinen gewöhnlichen Aufenthalt (seine Niederlassung, § 36 zweiter Satz) hat.
-
-## § 38
-<!-- {"label":"§ 38","id":"NOR12031324","since":"1979-01-01"} -->
-
-Bankgeschäfte und Versicherungsverträge
-§ 38. (1) Bankgeschäfte sind nach dem Recht des Staates zu beurteilen, in dem das Kreditunternehmen seine Niederlassung (§ 36 zweiter Satz) hat; bei Bankgeschäften zwischen Kreditunternehmen ist die Niederlassung des beauftragten Kreditunternehmens maßgebend.
-(2) Versicherungsverträge sind nach dem Recht des Staates zu beurteilen, in dem der Versicherer seine Niederlassung (§ 36 zweiter Satz) hat.
-
-## § 39
-<!-- {"label":"§ 39","id":"NOR12031325","since":"1979-01-01"} -->
-
-Börsegeschäfte und ähnliche Verträge
-§ 39. Börsegeschäfte und Verträge, die auf Märkten und Messen geschlossen werden, sind nach dem Recht des Staates zu beurteilen, in dem sich die Börse oder der Markt befindet bzw. die Messe stattfindet.
-
-## § 40
-<!-- {"label":"§ 40","id":"NOR12031326","since":"1979-01-01"} -->
-
-Verkäufe durch Versteigerung
-§ 40. Verkäufe durch Versteigerung sind nach dem Recht des Staates zu beurteilen, in dem die Versteigerung stattfindet.
-
-## § 41
-<!-- {"label":"§ 41","id":"NOR12031327","since":"1979-01-01"} -->
-
-Verbraucherverträge
-§ 41. (1) Verträge, bei denen das Recht des Staates, in dem eine Partei ihren gewöhnlichen Aufenthalt hat, dieser als Verbraucher besonderen privatrechtlichen Schutz gewährt, sind nach diesem Recht zu beurteilen, wenn sie im Zusammenhang mit einer in diesem Staat entfalteten, auf die Schließung solcher Verträge gerichteten Tätigkeit des Unternehmers oder der von ihm hiefür verwendeten Personen zustande gekommen sind.
-(2) Soweit es sich um die zwingenden Bestimmungen dieses Rechtes handelt, ist eine Rechtswahl zum Nachteil des Verbrauchers unbeachtlich.
-
-## § 42
-<!-- {"label":"§ 42","id":"NOR12031328","since":"1979-01-01"} -->
-
-Verträge über die Benützung unbeweglicher Sachen
-§ 42. (1) Verträge über die Benützung unbeweglicher Sachen oder Überbauten sind nach dem Recht des Staates zu beurteilen, in dem sich die Sache befindet.
-(2) Soweit es sich um die zwingenden bestandrechtlichen Bestimmungen dieses Rechtes handelt, ist eine Rechtswahl zum Nachteil des Bestandnehmers unbeachtlich.
-
-## § 43
-<!-- {"label":"§ 43","id":"NOR12031329","since":"1979-01-01"} -->
-
-Verträge über Immaterialgüterrechte
-§ 43. (1) Verträge über Immaterialgüterrechte sind nach dem Recht des Staates zu beurteilen, für den das Immaterialgüterrecht übertragen oder eingeräumt wird. Bezieht sich der Vertrag auf mehrere Staaten, so ist das Recht des Staates maßgebend, in dem der Erwerber (Lizenznehmer) seinen gewöhnlichen Aufenthalt (seine Niederlassung, § 36 zweiter Satz) hat.
-(2) Für Verträge über Immaterialgüterrechte, die mit der Tätigkeit eines Arbeitnehmers im Rahmen seines Arbeitsverhältnisses zusammenhängen, ist die für das Arbeitsverhältnis geltende Verweisungsnorm (§ 44) maßgebend.
-
-## § 44
-<!-- {"label":"§ 44","id":"NOR12031330","since":"1979-01-01"} -->
-
-Arbeitsverträge
-§ 44. (1) Arbeitsverträge sind nach dem Recht des Staates zu beurteilen, in dem der Arbeitnehmer seine Arbeit gewöhnlich verrichtet. Dieses Recht bleibt auch maßgebend, wenn der Arbeitnehmer an einen Arbeitsort in einem anderen Staat entsandt wird.
-(2) Verrichtet der Arbeitnehmer seine Arbeit gewöhnlich in mehr als einem Staat oder hat er keinen gewöhnlichen Arbeitsort, so ist das Recht des Staates maßgebend, in dem der Arbeitgeber seinen gewöhnlichen Aufenthalt (seine Niederlassung, § 36 zweiter Satz) hat.
-(3) Eine Rechtswahl ist nur beachtlich, wenn sie ausdrücklich getroffen worden ist. Soweit es sich jedoch um die zwingenden Bestimmungen der in den Abs. 1 und 2 genannten Rechte handelt, ist auch eine ausdrückliche Rechtswahl unbeachtlich, sofern sie zum Nachteil des Arbeitnehmers getroffen worden ist.
-
-## § 45
-<!-- {"label":"§ 45","id":"NOR12031331","since":"1979-01-01"} -->
-
-Abhängige Rechtsgeschäfte
-§ 45. Ein Rechtsgeschäft, dessen Wirkungen begrifflich von einer bestehenden Verbindlichkeit abhängen, ist nach den Sachnormen des Staates zu beurteilen, dessen Sachnormen für die Verbindlichkeit maßgebend sind. Das gilt besonders für Rechtsgeschäfte, die die Sicherung oder Umänderung einer Verbindlichkeit zum Gegenstand haben. Der § 38 Abs. 1 bleibt unberührt.
+**ABSCHNITT 7**
+**SCHULDRECHT**
+**Allgemeine Regeln**
+§ 35. (1) Schuldverhältnisse, die nicht in den Anwendungsbereich des Übereinkommens vom 19. Juni 1980 über das auf vertragliche Schuldverhältnisse anzuwendende Recht fallen, sind nach dem Recht zu beurteilen, das die Parteien ausdrücklich oder schlüssig bestimmen (§ 11).
+(2) Soweit für diese Schuldverhältnisse eine Rechtswahl nicht getroffen oder nach diesem Bundesgesetz unbeachtlich ist, sind die §§ 46 bis 49 maßgebend.
 
 ## § 46
 <!-- {"label":"§ 46","id":"NOR12031332","since":"1979-01-01"} -->
@@ -390,7 +326,7 @@ SCHLUSSBESTIMMUNGEN
 - 6. der § 34 des Schiffahrtsanlagengesetzes.
 
 ## § 53
-<!-- {"label":"§ 53","id":"NOR12031339","since":"1979-01-01"} -->
+<!-- {"label":"§ 53","id":"NOR12040687","since":"1998-12-01","amended_by":"BGBl. I Nr. 18/1999"} -->
 
 § 53. Bestimmungen zwischenstaatlicher Vereinbarungen werden durch dieses Bundesgesetz nicht berührt.
 
