@@ -415,7 +415,7 @@ In den Fällen der Z 1 und 2 tritt an die Stelle der Nächtigungsgebühr die Rei
 (4) Wird der Beamte bei Dienstreisen oder bei Dienstverrichtungen im Dienstort, für die er eine Bauschvergütung bezieht, wegen Verhinderung - abgesehen von dem Falle des normalmäßigen Erholungsurlaubes - vertreten, so wird die Bauschvergütung verhältnismäßig gekürzt.
 
 ## § 22
-<!-- {"label":"§ 22","id":"NOR12114734","since":"1998-07-01","amended_by":"BGBl. I Nr. 123/1998"} -->
+<!-- {"label":"§ 22","id":"NOR12117516","since":"1999-08-01","amended_by":"BGBl. I Nr. 127/1999"} -->
 
 **ABSCHNITT V**
 **Dienstzuteilung**
@@ -423,7 +423,7 @@ In den Fällen der Z 1 und 2 tritt an die Stelle der Nächtigungsgebühr die Rei
 (2) Die Zuteilungsgebühr beträgt:
 - 1. für die ersten 30 Tage der Dienstzuteilung 100% der Tagesgebühr nach Tarif I und der Nächtigungsgebühr nach §13;
 - 2. ab dem 31. Tag der Dienstzuteilung
-  - a) für Beamte, wenn ihnen oder ihrem Ehegatten mindestens eine Kinderzulage gebührt, 75% der Tagesgebühr nach Tarif I und der Nächtigungsgebühr nach §13,
+  - a) für Beamte, wenn ihnen oder ihrem Ehegatten oder früherem Ehegatten mindestens eine Kinderzulage gebührt, 75% der Tagesgebühr nach Tarif I und der Nächtigungsgebühr nach §13,
   - b) für verheiratete Beamte, wenn weder ihnen noch ihrem Ehegatten eine Kinderzulage gebührt, 50% der Tagesgebühr nach Tarif I und der Nächtigungsgebühr nach §13,
   - c) für die übrigen Beamten 25% der Tagesgebühr nach Tarif I und der Nächtigungsgebühr nach §13.
 (3) Beträgt die fahrplanmäßige Fahrzeit für die Strecke von dem der Wohnung nächstgelegenen für die Fahrt in Betracht kommenden Bahnhof zum Zuteilungsort und zurück zusammen nicht mehr als zwei Stunden, ohne daß durch die Rückfahrt eine ununterbrochene elfstündige Ruhezeit verhindert wird, so erhält der Beamte an Stelle der Zuteilungsgebühr
@@ -557,13 +557,13 @@ nicht übersteigt. Zu den Frachtkosten gehören auch die Kosten der üblichen Ve
 (3) Der Ersatz der Frachtkosten darf dadurch, daß die Familie des Beamten nicht zur gleichen Zeit übersiedelt wie der Beamte selbst, keine Erhöhung erfahren.
 
 ## § 31
-<!-- {"label":"§ 31","id":"NOR12114042","since":"1997-02-15","amended_by":"BGBl. I Nr. 61/1997"} -->
+<!-- {"label":"§ 31","id":"NOR12117518","since":"1999-08-01","amended_by":"BGBl. I Nr. 127/1999"} -->
 
-§31. (1) Wenn der Beamte verpflichtet wird, ohne Wechsel des Dienstortes eine Dienstwohnung zu beziehen, so gebührt ihm der Frachtkostenersatz. Er wird ihm auch dann gewährt, wenn der Beamte aus einer Dienstwohnung binnen sechs Monaten nach Aufhören der Verpflichtung, sie zu benützen, übersiedelt.
-(2) Verlegt der Beamte aus dem Anlaß seines Ausscheidens aus dem Dienststand seinen Wohnsitz außerhalb des letzten Dienstortes, so kann ihm die Reisekostenvergütung und der Frachtkostenersatz vom zuständigen Bundesminister im Einvernehmen mit dem Bundesminister für Finanzen ganz oder zum Teil gewährt werden, wenn an der Räumung der bisherigen Wohnung ein dienstliches Interesse besteht. Unter diesen Voraussetzungen kann auch bei einem Wohnungswechsel im Dienstort der Frachtkostenersatz bewilligt werden.
+§ 31. (1) Wenn der Beamte verpflichtet wird, ohne Wechsel des Dienstortes eine Dienstwohnung zu beziehen, so gebührt ihm der Frachtkostenersatz. Er wird ihm auch dann gewährt, wenn der Beamte aus einer Dienstwohnung binnen sechs Monaten nach Aufhören der Verpflichtung, sie zu benützen, übersiedelt.
+(2) Verlegt der Beamte aus dem Anlaß seines Ausscheidens aus dem Dienststand seinen Wohnsitz außerhalb des letzten Dienstortes, so kann ihm die Reisekostenvergütung und der Frachtkostenersatz ganz oder zum Teil gewährt werden, wenn an der Räumung der bisherigen Wohnung ein dienstliches Interesse besteht. Unter diesen Voraussetzungen kann auch bei einem Wohnungswechsel im Dienstort der Frachtkostenersatz bewilligt werden.
 (3) Der Frachtkostenersatz wird auch hinterbliebenen Familienmitgliedern eines Beamten, der eine Dienstwohnung innehatte, gewährt, wenn sie innerhalb von sechs Monaten nach dessen Ableben im Dienstort übersiedeln.
-(4) Abs.2 findet auch auf versorgungsberechtigte Familienmitglieder nach einem im Dienststand oder im Ruhestand verstorbenen Beamten sinngemäß Anwendung, wenn die Übersiedlung binnen sechs Monaten nach dem Tode erfolgt.
-(5) Die in den Abs.1 bis 4 vorgesehenen Fristen können in berücksichtigungswürdigen Fällen vom zuständigen Bundesministerium verlängert werden.
+(4) Abs. 2 findet auch auf versorgungsberechtigte Familienmitglieder nach einem im Dienststand oder im Ruhestand verstorbenen Beamten sinngemäß Anwendung, wenn die Übersiedlung binnen sechs Monaten nach dem Tode erfolgt.
+(5) Die in den Abs. 1 bis 4 vorgesehenen Fristen können in berücksichtigungswürdigen Fällen vom zuständigen Bundesministerium verlängert werden.
 
 ## § 32
 <!-- {"label":"§ 32","id":"NOR12110400","since":"1995-05-01","amended_by":"BGBl. Nr. 297/1995"} -->
@@ -578,10 +578,10 @@ des Monatsbezuges, der für den Monat gebührt, in dem die Übersiedlung stattfi
 (3) Übersiedelt ein Beamter, dem die Umzugsvergütung in dem Ausmaß gebührt, das in Abs. 2 Z 2 bis 4 festgesetzt ist, allein und verlegt er nicht gleichzeitig den Familienhaushalt in den neuen Dienstort oder in den anläßlich der Versetzung gewählten neuen Wohnort, so gebührt ihm vorerst eine Teil-Umzugsvergütung im Ausmaß von 20% des Monatsbezuges, der für den Monat gebührt, in dem er allein übersiedelt. Der Unterschied auf das in Abs. 2 Z 2 bis 4 festgesetzte Ausmaß der Umzugsvergütung gebührt nach Durchführung der Übersiedlung des Familienhaushaltes und ist von dem Monatsbezug zu berechnen, der für den Monat gebührt, in dem die Übersiedlung des Haushaltes stattfindet.
 
 ## § 33
-<!-- {"label":"§ 33","id":"NOR12114043","since":"1997-02-15","amended_by":"BGBl. I Nr. 61/1997"} -->
+<!-- {"label":"§ 33","id":"NOR12117519","since":"1999-08-01","amended_by":"BGBl. I Nr. 127/1999"} -->
 
-§33. (1) Die Mietzinsentschädigung gebührt dem Beamten, wenn er wegen seiner Übersiedlung in den neuen Dienstort seine bisherige Wohnung nicht rechtzeitig kündigen konnte und deshalb den Mietzins für eine über den Tag der vollständigen Räumung der Wohnung hinausreichende Zeit entrichten muß. Die Entschädigung umfaßt den Mietzins (einschließlich der Betriebskosten und sonstiger vom Mieter zu entrichtenden Abgaben), der für den 14 Tage nach der vollständigen Räumung der Wohnung beginnenden Zeitraum zu entrichten ist. Sie gebührt nicht, wenn sich der Beamte durch Weitervermietung schadlos halten konnte.
-(2) In Ausnahmefällen kann der Bundesminister für Finanzen den Ersatz der Kosten einer Einlagerung von Übersiedlungsgut, soweit diese nicht mehr als vier Jahre dauert, ganz oder zum Teil bewilligen. Einlagerungskosten, die den Wert des eingelagerten Übersiedlungsgutes übersteigen, dürfen nicht ersetzt werden.
+§ 33. (1) Die Mietzinsentschädigung gebührt dem Beamten, wenn er wegen seiner Übersiedlung in den neuen Dienstort seine bisherige Wohnung nicht rechtzeitig kündigen konnte und deshalb den Mietzins für eine über den Tag der vollständigen Räumung der Wohnung hinausreichende Zeit entrichten muß. Die Entschädigung umfaßt den Mietzins (einschließlich der Betriebskosten und sonstiger vom Mieter zu entrichtenden Abgaben), der für den 14 Tage nach der vollständigen Räumung der Wohnung beginnenden Zeitraum zu entrichten ist. Sie gebührt nicht, wenn sich der Beamte durch Weitervermietung schadlos halten konnte.
+(2) In Ausnahmefällen kann die Dienstbehörde den Ersatz der Kosten einer Einlagerung von Übersiedlungsgut, soweit diese nicht mehr als vier Jahre dauert, ganz oder zum Teil bewilligen. Einlagerungskosten, die den Wert des eingelagerten Übersiedlungsgutes übersteigen, dürfen nicht ersetzt werden.
 
 ## § 34
 <!-- {"label":"§ 34","id":"NOR12108009","since":"1994-04-01","amended_by":"BGBl. Nr. 665/1994"} -->
@@ -709,15 +709,14 @@ auf, so gebührt dem Beamten einmal im Jahr eine Entschädigung zur Abdeckung de
 - 4. die abgerechneten Reisegebühren den gewährten Vorschuß unterschreiten.
 
 ## § 37
-<!-- {"label":"§ 37","id":"NOR12093291","since":"1965-02-01","amended_by":"BGBl. Nr. 54/1956"} -->
+<!-- {"label":"§ 37","id":"NOR12117521","since":"1999-08-01","amended_by":"BGBl. I Nr. 127/1999"} -->
 
-§37. (1) Der Amtsvorstand hat die Reiserechnung einzusehen und auf ihr zu vermerken, ob ein amtlicher Auftrag für die Dienstreise (Dienstverrichtung im Dienstort) oder eine Dienstzuteilung vorlag und die Bestimmungen dieser Verordnung eingehalten wurden. Dies gilt sinngemäß auch für Übersiedlungen.
-(2) Der Rechnungsleger ist für die Richtigkeit der Angaben in der Reiserechnung, der Amtsvorstand für die Richtigkeit des von ihm beigesetzten Vermerkes verantwortlich.
+§ 37. Der Rechnungsleger ist für die Richtigkeit seiner Angaben in der Reiserechnung verantwortlich.
 
 ## § 38
-<!-- {"label":"§ 38","id":"NOR12093292","since":"1965-02-01","amended_by":"BGBl. Nr. 54/1956"} -->
+<!-- {"label":"§ 38","id":"NOR12117522","since":"1999-08-01","amended_by":"BGBl. I Nr. 127/1999"} -->
 
-§38. Die anweisende Dienststelle überprüft die Reiserechnung und veranlaßt ohne Verzug die Auszahlung des gebührlich befundenen Betrages.
+§ 38. Die anweisende Dienststelle hat die Reiserechnung zu überprüfen und die Auszahlung des dem Rechnungsleger gebührenden Betrages zu veranlassen. Wird von den Angaben des Beamten abgewichen, ist ihm dies mitzuteilen.
 
 ## § 39
 <!-- {"label":"§ 39","id":"NOR12114736","since":"1998-07-01","amended_by":"BGBl. I Nr. 123/1998"} -->
@@ -781,12 +780,14 @@ der Bundespolizeibehörden anzuwenden.
 §46. Die Übersiedlungsgebühren und die Trennungsgebühr (der Trennungszuschuß) entfallen, wenn ein Richter in Vollziehung der über ihn verhängten Disziplinarstrafe der Versetzung an einen anderen Dienstort (§104 Abs.1 lit.d RDG) ernannt wurde.
 
 ## § 47
-<!-- {"label":"§ 47","id":"NOR12103448","since":"1988-07-01","amended_by":"BGBl. Nr. 288/1988"} -->
+<!-- {"label":"§ 47","id":"NOR12117524","since":"1999-08-01","amended_by":"BGBl. I Nr. 127/1999"} -->
 
-**Justizwachebeamte und Jugenderzieher an Justizanstalten**
-§47. (1) Für die mit dem regelmäßigen Dienstbetriebe der Justizanstalt, und zwar sowohl bei der Gefangenenaufsicht als auch im Wirtschafts- und Arbeitsbetriebe verbundenen Gänge und auswärtigen Dienstverrichtungen besteht in der Regel kein Anspruch auf Gebühren nach §4.
-(2) Die für diese Dienste allenfalls anfallenden Gebühren sind in besonderen Vorschriften geregelt.
-(3) Wenn ausnahmsweise die Benützung eines Massenbeförderungsmittels bewilligt und dieses auch tatsächlich benützt wird, so hat die Reisekostenvergütung nach der niedrigsten Klasse des Massenbeförderungsmittels zu erfolgen, wobei auf die §§7 und 8 Bedacht zu nehmen ist.
+**Strafvollzugsbedienstete an Justizanstalten**
+§ 47. (1) Für die mit dem regelmäßigen Dienstbetrieb der Justizanstalt, und zwar sowohl bei der Gefangenenaufsicht als auch im Wirtschafts- und Arbeitsbetrieb verbundenen Gänge und auswärtigen Dienstverrichtungen besteht in der Regel kein Anspruch auf Gebühren nach § 4.
+(2) Strafvollzugsbediensteten, die zu regelmäßigen Dienstverrichtungen in außerhalb ihres Dienstortes liegenden Außenstellen von Justizanstalten oder solchen Krankenanstalten herangezogen werden, gebühren
+- 1. unter Ausschluß einer Nächtigungsgebühr die nach den §§ 13 und 17 ermittelte Tagesgebühr im halben Ausmaß und
+- 2. eine Reisekostenvergütung in der Höhe der Kosten der Beförderung der Person und des notwendigen Reise- und Dienstgepäcks mit einem Massenbeförderungsmittel von der Dienststelle zur Außenstelle oder zur Krankenanstalt.
+(3) Wenn in anderen Fällen ausnahmsweise die Benützung eines Massenbeförderungsmittels bewilligt und dieses auch tatsächlich benützt wird, gebührt die Reisekostenvergütung nach der niedrigsten Klasse des Massenbeförderungsmittels. Auf die §§ 7 und 8 ist dabei Bedacht zu nehmen.
 
 ## § 48
 <!-- {"label":"§ 48","id":"NOR12103449","since":"1988-07-01","amended_by":"BGBl. Nr. 288/1988"} -->
@@ -903,12 +904,6 @@ auszugehen ist. Ein tatsächlicher Mehraufwand für die Nächtigung ist darüber
 **Agrardienst**
 § 61. (1) Vermessungen, Absteckungen, Vermarkungen und ähnliche Dienstgänge im Agrardienst, die als regelmäßige Dienstverrichtungen anzusehen und in der Natur des Dienstes gelegen sind, begründen keinen Anspruch auf das Kilometergeld.
 (2) Für technische Beamte im Agrardienst ist bei Durchführung der Feldarbeit § 64 sinngemäß anzuwenden.
-
-## § 62
-<!-- {"label":"§ 62","id":"NOR12093314","since":"1956-02-01"} -->
-
-**Österreichische Bundesforste**
-§62. Für die Beamten der Österreichischen Bundesforste richten sich die Vergütungen bei Dienstreisen, Dienstverrichtungen im Dienstort, Dienstzuteilungen und Versetzungen nach besonderen Vorschriften.
 
 ## § 63
 <!-- {"label":"§ 63","id":"NOR12093315","since":"1956-02-01","amended_by":"BGBl. Nr. 54/1956"} -->
