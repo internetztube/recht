@@ -74,10 +74,44 @@ Es sind dies die Vereinbarungen mit dem Bundesland
 (4) Kreditoperationen gemäß Abs. 2 und Abs. 3 dürfen nur mit Zustimmung des Bundesministers für Finanzen als Vertreter des Haftungsträgers Bund gemäß § 6 vorbereitet und abgeschlossen werden.
 (5) Die Autobahnen- und Schnellstraßen-Finanzierungs-Aktiengesellschaft und die im § 2 Abs. 3 genannten Gesellschaften haben bei der Führung ihrer Geschäfte die Grundsätze der Sparsamkeit, Wirtschaftlichkeit und Zweckmäßigkeit zu beachten.
 
+## Art. 2 § 6
+<!-- {"label":"Art. 2 § 6","id":"NOR12149198","since":"1991-08-03","amended_by":"BGBl. Nr. 419/1991"} -->
+
+§ 6. (Anm.: Art. II) (1) Der Bundesminister für Finanzen wird ermächtigt, für die von der Autobahnen- und Schnellstraßen-Finanzierungs-Aktiengesellschaft gemäß § 5 durchzuführenden Kreditoperationen namens des Bundes Haftungen als Bürge und Zahler gemäß § 1357 des Allgemeinen bürgerlichen Gesetzbuches oder in der Form von Garantien zu übernehmen.
+(2) Der Bundesminister für Finanzen darf von der in Abs. 1 erteilten Ermächtigung nur Gebrauch machen, wenn
+- a) der jeweils ausstehende Gesamtbetrag (Gegenwert) der Haftung 77 400 Millionen Schilling an Kapital und 77 400 Millionen Schilling an Zinsen und Kosten nicht übersteigt.
+- b) die Kreditoperation im Einzelfall den Betrag (Gegenwert) von 6 000 Millionen Schilling an Kapital nicht übersteigt,
+- c) die Laufzeit der Kreditoperation im Einzelfall 30 Jahre nicht übersteigt,
+- d) die Laufzeit der Kreditoperation nicht nach dem 31. Dezember 2015 endet,
+- e) die prozentuelle Gesamtbelastung bei Kreditoperationen in inländischer Währung unter Zugrundelegung der folgenden Formel nicht mehr als das Zweieinhalbfache des im Zeitpunkt des Vertragsabschlusses geltenden Zinsfußes für Eskontierungen der Oesterreichischen Nationalbank (§ 48 Abs. 2 des Nationalbankgesetzes 1955, BGBl. Nr. 184, in der jeweils geltenden Fassung) beträgt:
+Rückzahlungskurs abzüglich
+Nettoerlös der Kreditoperation in Hundertsätzen
+100 x (Zinsfuß + ------------------------------)
+mittlere Laufzeit
+-----------------------------------------------
+Nettoerlös der Kreditoperation in Hundertsätzen,
+- f) die prozentuelle Gesamtbelastung bei Kreditoperationen in ausländischer Währung nach der Formel laut lit. e nicht mehr als das Zweieinhalbfache des arithmetischen Mittels aus den im Zeitpunkt des Vertragsabschlusses geltenden offiziellen Diskontsätzen in Belgien, der Bundesrepublik Deutschland, Frankreich, Großbritannien, den Niederlanden, Schweden, der Schweiz und den USA (New York) beträgt.
+(3) Zur Feststellung des Nettoerlöses gemäß Abs. 2 lit. e und f sind die Emissions- und Zuzählungsverluste, Begebungsprovisionen, Werbe- und Druckkosten (Begebungskosten) vom Bruttoerlös in Abzug zu bringen.
+(4) Für die Beurteilung der Gesamtbelastung bei Kreditoperationen, bei welchen die Zinssätze jeweils für bestimmte Zeitabschnitte variabel festgesetzt werden, ist für die vertragliche Laufzeit die Gesamtbelastung nach der Formel laut Abs. 2 lit. e und f zum Zeitpunkt der ersten Inanspruchnahme maßgebend. Für die Ermittlung der Gesamtbelastung bei Anleihen sind vertraglich vorgesehene Tilgungsmöglichkeiten durch freihändigen Rückkauf nicht zu berücksichtigen.
+(5) Vorzeitige Rückzahlungsermächtigungen (Kündigungsrechte) sind für die Beurteilung der Laufzeit nicht zu berücksichtigen.
+(6) Wird die Haftung des Bundes gemäß Abs. 1 und Abs. 2 für Kreditoperationen in ausländischer Währung übernommen, so sind diese zu den im Zeitpunkt der Haftungsübernahme vom Bundesminister für Finanzen jeweils festgesetzten Kassenwerten auf die genannten Höchstbeträge anzurechnen.
+(7) Der Bundesminister für Finanzen wird ermächtigt, die gemäß Abs. 1 und Abs. 2 übernommenen Haftungen über die vertraglich vereinbarte Laufzeit zu erstrecken,
+- a) wenn eine Prolongierung der Fälligkeit der Verpflichtungen aus Kreditoperationen vertraglich vorgesehen ist und vom Schuldner in Anspruch genommen wird oder zur Vermeidung einer Inanspruchnahme des Bundes aus der Haftung infolge unvorhersehbar eingetretener wirtschaftlicher und finanzieller Schwierigkeiten des Hauptschuldners geboten ist und der Gläubiger zustimmt,
+- b) wenn die Mehrleistungen an Zinsen im Haftungsrahmen für Zinsen und Kosten Deckung finden und
+- c) wenn die sich jeweils ergebende Gesamtlaufzeit die in Abs. 2 lit. c und d festgesetzte Laufzeit nicht übersteigt.
+
 ## Art. 2 § 7
 <!-- {"label":"Art. 2 § 7","id":"NOR12149199","since":"1987-01-01"} -->
 
 § 7. (Anm.: Art. II) Für die Übernahme der Haftung durch den Bund ist kein Entgelt zu entrichten.
+
+## Art. 2 § 8
+<!-- {"label":"Art. 2 § 8","id":"NOR12149200","since":"1991-08-03"} -->
+
+§ 8. (Anm.: Art. II) (1) Die Autobahnen- und Schnellstraßen-Finanzierungs-Aktiengesellschaft hat den in § 2 Abs. 3 genannten Gesellschaften die zur Erfüllung ihrer Aufgaben notwendigen Gelder auf Grund des Bauzeit- und Kostenplanes bzw. Finanzierungsplanes (Abs. 2) je nach Bedarf zuzuweisen.
+(2) Die im § 2 Abs. 3 genannten Gesellschaften haben im Wege der Autobahnen- und Schnellstraßen-Finanzierungs-Aktiengesellschaft dem Bundesminister für wirtschaftliche Angelegenheiten bezüglich jener Bundesstraßenteilstrecken, mit deren Planung und Errichtung sie betraut sind, rechtzeitig Bauzeit- und Kostenpläne und bezüglich jener Bundesstraßenteilstrecken, mit deren Erhaltung sie betraut sind, auch Pläne für Erhaltungsmaßnahmen und allfällige Erweiterungsmaßnahmen zur Genehmigung vorzulegen. Die Autobahnen- und Schnellstraßen-Finanzierungs-Aktiengesellschaft hat dem Bundesminister für Finanzen jährlich bis 30. Juni detaillierte Finanzierungspläne für das Folgejahr vorzulegen.
+(3) Die Verwendung der Gelder ist gegenüber der Autobahnen- und Schnellstraßen-Finanzierungs-Aktiengesellschaft entsprechend nachzuweisen.
+(4) Die Autobahnen- und Schnellstraßen-Finanzierungs-Aktiengesellschaft hat weiters die aus der Bestimmung des § 2 Abs. 2 erwachsenden Verpflichtungen in der Form zu erfüllen, daß die entsprechenden Beträge dem Bund (Bundesministerium für wirtschaftliche Angelegenheiten) über Anforderung überwiesen werden.
 
 ## Art. 2 § 9
 <!-- {"label":"Art. 2 § 9","id":"NOR12149201","since":"1988-07-01","amended_by":"BGBl. Nr. 325/1988"} -->
@@ -127,12 +161,44 @@ Bundesstraßen B; Anlagen'' mit 165 300 000 Schilling, 1/64313 „Bundesstraßen
 Anlagen'' mit 329 300 000 Schilling und 1/64333 Bundesstraßenverwaltung (sonstige Gebarung); Bundesstraßen A;
 Anlagen'' mit 1 005 400 000 Schilling genehmigten Überschreitungen heranzuziehen. Demgemäß vermindert sich die im § 2 lit. b des Bundesgesetzes BGBl. Nr. 167/1982 angeführte Bedeckung um den Betrag von 1 500 000 000 Schilling.
 
+## Art. 4 § 1
+<!-- {"label":"Art. 4 § 1","id":"NOR12149209","since":"1991-08-03"} -->
+
+Artikel IV
+Übertragung der Planung, Errichtung und Erhaltung von
+Bundesstraßenteilstrecken
+§ 1. (1) Der Bund kann den in Artikel II § 2 Abs. 3 angeführten Gesellschaften zusätzlich zu den ihnen bundesgesetzlich übertragenen Aufgaben noch die Planung und Errichtung und teilweise auch die Erhaltung der im folgenden angeführten Bundesstraßenteilstrecken (Autobahnen, Schnellstraßen, Bundesstraßen B) übertragen, sofern der in Artikel II § 6 Abs. 2 angeführte Haftungsrahmen dadurch nicht überschritten wird. Dieser Berechnung sind die Kosten der verkehrswirksamen Abschnitte der zu übertragenden Baumaßnahmen unter Bedachtnahme auf die allfällige Leistung von Zuschüssen gemäß Artikel II § 5 Abs. 1 und verstärkten Kostenersätzen gemäß Artikel II § 10 Abs. 2 zugrunde zu legen.
+(2) Der Zeitpunkt der Übertragung der in den §§ 2 bis 7 angeführten Strecken ist durch den Bundesminister für wirtschaftliche Angelegenheiten im Einvernehmen mit dem Bundesminister für Finanzen durch Verordnung nach Maßgabe konjunkturpolitischer Erfordernisse und vorhandener finanzieller Mittel unter den Voraussetzungen des Abs. 1, letzter Halbsatz, festzusetzen; diese Verordnung hat einen Bauzeit- und Kostenrahmen zu enthalten.
+
 ## Art. 4 § 2
 <!-- {"label":"Art. 4 § 2","id":"NOR12149210","since":"1987-07-25"} -->
 
 § 2. (Anm.: Art. IV) Im Falle der Übertragung nach § 1 ist der Brenner Autobahn Aktiengesellschaft zur Planung und Errichtung zu übertragen:
 - a) die Teilstrecke der A 12 Inntal Autobahn von Telfs bis Imst.
 - b) (Anm.: aufgehoben durch Art. I Z 1, BGBl. Nr. 339/1987)
+Nach Fertigstellung von verkehrswirksamen Abschnitten sind diese Strecken dem Bund (Bundesstraßenverwaltung) zur Erhaltung zu übergeben.
+
+## Art. 4 § 3
+<!-- {"label":"Art. 4 § 3","id":"NOR12149211","since":"1991-08-03"} -->
+
+§ 3. (Anm.: Art. IV) Im Falle der Übertragung nach § 1 ist der Tauernautobahn Aktiengesellschaft zur Planung und zur Errichtung zu übertragen:
+- a) die Teilstrecke der A 10 Tauern Autobahn von Spittal/Drau bis Villach,
+- b) die Teilstrecke der A 11 Karawanken Autobahn von Villach (A 2, A 10) bis Winkl im Rosental,
+- c) A 2 Süd Autobahn im Abschnitt Umfahrung Klagenfurt,
+- d) die Teilstrecke der B 311 Pinzgauer Straße im Abschnitt Umfahrung Zell/See,
+- e) B 311 Pinzgauer Straße/B 312 Loferer Straße im Abschnitt Umfahrung Lofer.
+Nach Fertigstellung von verkehrswirksamen Abschnitten sind diese Strecken dem Bund (Bundesstraßenverwaltung) zur Erhaltung zu übergeben.
+Weiters ist der Tauernautobahn Aktiengesellschaft zur Planung, Errichtung und Erhaltung der Vollausbau des Katschberg- und des Tauerntunnels zu übertragen.
+Die Übertragung der Teilstrecke der A 2 Süd Autobahn Umfahrung Klagenfurt zur Planung und Errichtung umfaßt auch die Planung und Errichtung der Verlegung der Bundesstraßen B 83 Kärntner Straße und B 95 Turracher Straße im Bereich des Knotens Klagenfurt/Nord der A 2.
+
+## Art. 4 § 5
+<!-- {"label":"Art. 4 § 5","id":"NOR12149213","since":"1991-08-03"} -->
+
+§ 5. (Anm.: Art. IV) Im Falle der Übertragung nach § 1 ist der Autobahnen- und Schnellstraßen-Aktiengesellschaft zur Planung und Errichtung zu übertragen:
+- a) die Teilstrecke der A 8 Innkreis Autobahn von Ried/Innkreis bis Wels,
+- b) die Teilstrecke der A 2 Süd Autobahn von Sinnersdorf bis zur Anschlußstelle Lafnitztal einschließlich der Teilstrecke B 50 Oberwarter Straße Umfahrung Allhau,
+- c) die Teilstrecke der A 4 Ost Autobahn von Fischamend/West bis Parndorf (B 50).
+- d) Die Teilstrecke der A 4 Ostautobahn von Parndorf zur Staatsgrenze bei Nickelsdorf
 Nach Fertigstellung von verkehrswirksamen Abschnitten sind diese Strecken dem Bund (Bundesstraßenverwaltung) zur Erhaltung zu übergeben.
 
 ## Art. 4 § 7
@@ -145,6 +211,23 @@ Nach Fertigstellung von verkehrswirksamen Abschnitten sind diese Strecken dem Bu
 <!-- {"label":"Art. 4 § 8","id":"NOR12149216","since":"1988-07-01"} -->
 
 § 8. (Anm.: Art. IV) Die Autobahnen- und Schnellstraßen-Finanzierungs-Aktiengesellschaft hat die Finanzierung der Aufgaben der Autobahnen- und Schnellstraßen-Aktiengesellschaft bereits ab 1. Jänner 1982 zu übernehmen. In gleicher Weise hat die Autobahnen- und Schnellstraßen-Finanzierungs-Aktiengesellschaft die Finanzierung der in Artikel II § 2 Abs. 2 umschriebenen Aufgaben bereits ab 1. Jänner 1982 zu übernehmen. Soweit die Kosten dieser Aufgaben im Jahre 1982 durch den Bund aus den für den Bau und die Erhaltung von Bundesstraßen zweckgebundenen Mitteln bedeckt worden sind, sind sie durch Mittel aus Kreditoperationen, die von der Autobahn- und Schnellstraßen-Finanzierungs-Aktiengesellschaft zu tätigen sind, zu ersetzen.
+
+## Art. 4 § 9
+<!-- {"label":"Art. 4 § 9","id":"NOR12149224","since":"1991-08-03"} -->
+
+§ 9. (Anm.: Art. IV) Der Bund kann für die Benützung der nach diesem Artikel an Straßengesellschaften zur Planung und Errichtung übertragenen Straßenstrecken ein Entgelt einheben. Die Strecken, für die ein Entgelt einzuheben ist, sind durch Verordnung nach verkehrspolitischen, funktionellen und wirtschaftlichen Gesichtspunkten festzulegen.
+
+## Art. 4 § 10
+<!-- {"label":"Art. 4 § 10","id":"NOR12149225","since":"1991-08-03"} -->
+
+§ 10. (Anm.: Art. IV) (1) Die Höhe des jeweiligen Entgeltes ist vom Bundesminister für wirtschaftliche Angelegenheiten im Einvernehmen mit dem Bundesminister für Finanzen nach der Fahrzeuggattung festzusetzen. Bei der Festsetzung der Höhe des Entgeltes ist auch auf die Kosten der Herstellung und Erhaltung dieser Strecken und auf die Tarifgestaltung vergleichbarer Straßen Bedacht zu nehmen. Die Höhe des Entgeltes kann auch von anderen Merkmalen als der Fahrzeuggattung, wie Häufigkeit der Benützung, abhängig gemacht werden, soweit dies im Interesse der Wirtschaftlichkeit des Straßenbetriebes geboten ist.
+(2) Einsatzfahrzeuge und Fahrzeuge des Straßendienstes im Sinne der straßenpolizeilichen Vorschriften sowie Fahrzeuge des Bundesheeres oder der Heeresverwaltung, die bei einem Einsatz gemäß § 2 des Wehrgesetzes 1990, BGBl. Nr. 305, zur Vorbereitung dieses Einsatzes oder zu Übungszwecken verwendet werden, sind von der Entgeltleistung ausgenommen.
+
+## Art. 4 § 11
+<!-- {"label":"Art. 4 § 11","id":"NOR12149226","since":"1991-08-03"} -->
+
+§ 11. (Anm.: Art. IV) (1) Der Bund hat die Einhebung des Benützungsentgeltes einer oder mehreren der in Artikel II § 2 Abs. 3 genannten Gesellschaften, sofern diese mit der Einhebung von Benützungsentgelten betraut sind, zu übertragen.
+(2) Diese Benützungsentgelte sind der Autobahnen- und Schnellstraßen-Finanzierungs-Aktiengesellschaft abzuführen.
 
 ## Art. 5 § 1
 <!-- {"label":"Art. 5 § 1","id":"NOR12149217","since":"1982-11-01"} -->
@@ -176,7 +259,53 @@ Der jeweils ausstehende Gesamtbetrag (Gegenwert) der Haftung darf 5 000 Millione
 
 § 3. (Anm.: Art. VI) Für den Kostenersatz des Bundes an die Autobahnen- und Schnellstraßen-Finanzierungs-Aktiengesellschaft und deren Forderung gegen den Bund auf Kostenersatz gelten die Bestimmungen des Artikels II § 10 und § 11 sinngemäß.
 
+## Art. 7 § 2
+<!-- {"label":"Art. 7 § 2","id":"NOR12149223","since":"1991-08-03","amended_by":"BGBl. Nr. 419/1991"} -->
+
+§ 2. (Anm.: Art. VII) (1) Für die zur Erfüllung der Aufgabe gemäß § 1 erforderlichen Kreditoperationen der Autobahnen- und Schnellstraßen-Finanzierungs-Aktiengesellschaft und Haftungsübernahmen des Bundes gelten die Bestimmungen des Artikels II § 5 und § 6 sinngemäß.
+(2) Der jeweils ausstehende Gesamtbetrag (Gegenwert) der Haftung darf 23 000 Millionen Schilling an Kapital und 23 000 Millionen Schilling an Zinsen und Kosten nicht übersteigen.
+
 ## Art. 7 § 4
 <!-- {"label":"Art. 7 § 4","id":"NOR12149228","since":"1989-03-24","amended_by":"BGBl. Nr. 136/1989"} -->
 
 § 4. (Anm.: Art. VII) Für den Kostenersatz des Bundes an die Autobahnen- und Schnellstraßen-Finanzierungs-Aktiengesellschaft und deren Forderung gegen den Bund auf Kostenersatz gelten die Bestimmungen des Artikels II § 10 und § 11 sinngemäß.''
+
+## Art. 8 § 1
+<!-- {"label":"Art. 8 § 1","id":"NOR12149229","since":"1991-08-03"} -->
+
+Artikel VIII
+Mauteinhebung an sonstigen Bundesstraßen
+§ 1. Der Bund kann auch für andere als die im Artikel IV § 9 genannten Bundesstraßenstrecken ein Entgelt einheben, insofern dies aus verkehrspolitischen, funktionellen oder wirtschaftlichen Gründen zweckmäßig ist. Die Festlegung jener Bundesstraßenstrecken, für die ein Entgelt einzuheben ist, hat durch Verordnung zu erfolgen. Zur verkehrspolitischen Beurteilung dieser Fragen ist der Bundesminister für öffentliche Wirtschaft und Verkehr zuständig.
+
+## Art. 8 § 2
+<!-- {"label":"Art. 8 § 2","id":"NOR12149230","since":"1991-08-03"} -->
+
+§ 2. (1) (Anm.: Art. VIII) Die Höhe des jeweiligen Entgeltes ist vom Bundesminister für wirtschaftliche Angelegenheiten im Einvernehmen mit dem Bundesminister für Finanzen nach der Fahrzeuggattung festzulegen. Bei der Festsetzung der Höhe des Entgeltes ist auch auf die Kosten der Herstellung und Erhaltung dieser Strecken und auf die Tarifgestaltung vergleichbarer Straßen Bedacht zu nehmen. Die Höhe des Entgeltes kann auch von anderen Merkmalen als der Fahrzeuggattung, wie Häufigkeit der Benützung, abhängig gemacht werden, soweit dies im Interesse der Wirtschaftlichkeit des Straßenbetriebes geboten ist.
+(2) Einsatzfahrzeuge und Fahrzeuge des Straßendienstes im Sinne der straßenpolizeilichen Vorschriften sowie Fahrzeuge des Bundesheeres oder der Heeresverwaltung, die bei einem Einsatz gemäß § 2 des Wehrgesetzes 1990, BGBl. Nr. 305, zur Vorbereitung dieses Einsatzes oder zu Übungszwecken verwendet werden, sind von der Entgeltleistung ausgenommen.
+
+## Art. 8 § 3
+<!-- {"label":"Art. 8 § 3","id":"NOR12149231","since":"1991-08-03"} -->
+
+§ 3. (Anm.: Art. VIII) (1) Der Bund hat die Einhebung des Benützungsentgeltes einer der in Artikel II § 2 Abs. 3 genannten Gesellschaften, sofern diese mit der Einhebung von Benützungsentgelten betraut ist, zu übertragen.
+(2) Diese Benützungsentgelte sind der Autobahnen- und Schnellstraßen-Finanzierungs-Aktiengesellschaft abzuführen.
+
+## Art. 8 § 4
+<!-- {"label":"Art. 8 § 4","id":"NOR12149232","since":"1991-08-03"} -->
+
+§ 4. (Anm.: Art. VIII) Der Bundesminister für wirtschaftliche Angelegenheiten ist im Einvernehmen mit dem Bundesminister für Finanzen ermächtigt, einem Dritten die Errichtung und Erhaltung einzelner Bundesstraßenstrecken gemäß § 1 zu übertragen. Hiefür kann dem Dritten ein von diesem zu erhebendes Benützungsentgelt überlassen werden, soweit dies zur Abdeckung der von diesem getragenen Ausgaben der Errichtung und Erhaltung dieser Bundesstraßenstrecken, einschließlich einer angemessenen Verzinsung, sowie eines angemessenen Zuschlages für Wagnis und Gewinn erforderlich ist.
+
+## Art. 9 § 1
+<!-- {"label":"Art. 9 § 1","id":"NOR12149233","since":"1991-08-03","amended_by":"BGBl. Nr. 419/1991"} -->
+
+Artikel IX
+Inkrafttreten
+Vollziehung
+§ 1. Dieses Bundesgesetz tritt mit 1. November 1982 in Kraft.
+
+## Art. 9 § 2
+<!-- {"label":"Art. 9 § 2","id":"NOR12149234","since":"1991-08-03","amended_by":"BGBl. Nr. 419/1991"} -->
+
+§ 2. (Anm.: Art. IX) Mit der Vollziehung sind betraut: hinsichtlich des Art. II § 8 Abs. 2 erster Satz der Bundesminister für wirtschaftliche Angelegenheiten, hinsichtlich des Art. II § 2 Abs. 2, §§ 9 und 10 der Bundesminister für wirtschaftliche Angelegenheiten im Einvernehmen mit dem Bundesminister für Finanzen, hinsichtlich der übrigen Bestimmungen des Art. II der Bundesminister für Finanzen;
+hinsichtlich des Art. IV der Bundesminister für wirtschaftliche Angelegenheiten im Einvernehmen mit dem Bundesminister für Finanzen;
+hinsichtlich des Art. V § 1 der Bundesminister für Finanzen,
+hinsichtlich des Art. V § 2 der Bundesminister für wirtschaftliche Angelegenheiten; hinsichtlich des Art. VI der Bundesminister für Finanzen; hinsichtlich des Artikels VII § 3 Abs. 2 erster Satz der Bundesminister für öffentliche Wirtschaft und Verkehr, hinsichtlich der übrigen Bestimmungen des Artikels VII der Bundesminister für Finanzen.
