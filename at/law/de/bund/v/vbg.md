@@ -463,6 +463,12 @@ tritt.
 Im Ausland verwendete Vertragsbedienstete
 § 22a. Für die Bezüge und Nebengebühren der im Ausland verwendeten Vertragsbediensteten gelten die einschlägigen gesetzlichen Bestimmungen für die Bundesbeamten sinngemäß. Dabei entspricht dem Anspruch auf Gehalt (§ 21 Abs. 1 letzter Satz des Gehaltsgesetzes 1956) der Anspruch auf Monatsentgelt oder laufende Barleistungen des Sozialversicherungsträgers für die Zeit des Beschäftigungsverbotes nach § 3 Abs. 1 bis 3 und § 5 Abs. 1 des Mutterschutzgesetzes 1979.
 
+## § 22b
+<!-- {"label":"§ 22b","id":"NOR40060252","since":"2004-01-01","amended_by":"BGBl. I Nr. 176/2004"} -->
+
+**Leistungsprämie im Rahmen der Flexibilisierungsklausel**
+§ 22b. § 112j Abs. 1 bis 3 des Gehaltsgesetzes 1956 ist auf Vertragsbedienstete mit der Maßgabe anzuwenden, dass an die Stelle des Monatsbezuges des Beamten das Monatsentgelt des Vertragsbediensteten tritt. Der Bezug einer Leistungsprämie nach dem ersten Satz in Verbindung mit § 112j Abs. 2 des Gehaltsgesetzes 1956 schließt für das betreffende Kalenderjahr den Bezug einer Leistungsprämie nach § 76 aus.
+
 ## § 23
 <!-- {"label":"§ 23","id":"NOR12116653","since":"1999-01-01","amended_by":"BGBl. I Nr. 6/1999"} -->
 
@@ -1549,27 +1555,27 @@ Der Anspruch nach Z 2 ist bei sonstigem Anspruchsverlust spätestens vor Ablauf 
 ## § 49a
 <!-- {"label":"§ 49a","id":"NOR40060272","since":"2004-01-01","amended_by":"BGBl. I Nr. 176/2004"} -->
 
-Abschnitt IIa
-Sonderbestimmungen für das wissenschaftliche und künstlerische
-Personal an Universitäten und Universitäten der Künste
-1. Unterabschnitt
-Bestimmungen für alle Universitätslehrer
-Anwendungsbereich
-§ 49a. Dieser Unterabschnitt ist auf Professoren und Assistenten an Universitäten und Universitäten der Künste anzuwenden, deren privatrechtliches Dienstverhältnis nach dem 30. September 2001 begründet wird.
+**Abschnitt IIa**
+**Sonderbestimmungen für das wissenschaftliche und künstlerische Personal an Universitäten**
+**1. Unterabschnitt**
+**Bestimmungen für alle Universitätslehrer**
+**Anwendungsbereich**
+§ 49a. Dieser Unterabschnitt ist auf Professoren und Assistenten an Universitäten anzuwenden, deren privatrechtliches Dienstverhältnis nach dem 30. September 2001 begründet wird.
 
 ## § 49b
 <!-- {"label":"§ 49b","id":"NOR40060273","since":"2004-01-01","amended_by":"BGBl. I Nr. 176/2004"} -->
 
-Aufgaben der Universitätslehrer (Rechte und Pflichten)
-§ 49b. (1) Die Aufgaben der Universitätslehrer umfassen Forschung (Entwicklung und Erschließung der Künste), Lehre einschließlich Prüfungstätigkeit, Betreuung der Studierenden, Heranbildung des wissenschaftlichen (künstlerischen) Nachwuchses sowie zusätzlich Organisations- und Verwaltungstätigkeit, Management und Mitwirkung bei Evaluierungsmaßnahmen. Sie erstrecken sich auch auf Angelegenheiten im Rahmen der Teilrechtsfähigkeit (§§ 3 bis 4 des Bundesgesetzes über die Organisation der Universitäten - UOG 1993, BGBl. Nr. 805, §§ 3 bis 4 des Bundesgesetzes über die Organisation der Universitäten der Künste - KUOG, BGBl. I Nr. 130/1998). Die Erfüllung der Aufgaben ist in regelmäßigen Abständen, zumindest jedoch alle fünf Jahre, zu evaluieren.
-(2) Die Universitätslehrer haben ihre Aufgaben in Forschung (Entwicklung und Erschließung der Künste) und Lehre in Verbindung mit den fachlich in Betracht kommenden Bereichen in und außerhalb der Universität (Universität der Künste) zu erfüllen.
+**Aufgaben der Universitätslehrer (Rechte und Pflichten)**
+§ 49b. (1) Die Aufgaben der Universitätslehrer umfassen Forschung (Entwicklung und Erschließung der Künste), Lehre einschließlich Prüfungstätigkeit, Betreuung der Studierenden, Heranbildung des wissenschaftlichen (künstlerischen) Nachwuchses sowie zusätzlich Organisations- und Verwaltungstätigkeit, Management und Mitwirkung bei Evaluierungsmaßnahmen. Sie erstrecken sich auch auf Tätigkeiten gemäß § 27 und § 56 des Universitätsgesetzes 2002. Die Erfüllung der Aufgaben ist in regelmäßigen Abständen, zumindest jedoch alle fünf Jahre, zu evaluieren.
+(2) Die Universitätslehrer haben ihre Aufgaben in Forschung (Entwicklung und Erschließung der Künste) und Lehre in Verbindung mit den fachlich in Betracht kommenden Bereichen in und außerhalb der Universität zu erfüllen.
 (3) Die Universitätslehrer sind zur fachlichen, pädagogischen und didaktischen Weiterbildung verpflichtet. Soweit sie Organisations- und Verwaltungstätigkeiten sowie Managementaufgaben auszuüben und an Evaluierungsmaßnahmen mitzuwirken haben, sind sie auch zu einer entsprechenden und zeitgerechten Aus- und Weiterbildung verpflichtet.
-(4) Universitätslehrer, die an der Universität in ärztlicher (§§ 2 und 3 des Ärztegesetzes 1998) oder zahnärztlicher (§§ 16 und 17 des Ärztegesetzes 1998) Verwendung stehen, haben außerdem an der Erfüllung der Aufgaben mitzuwirken, die den Universitätseinrichtungen im Rahmen des öffentlichen Gesundheitswesens und der Untersuchung und Behandlung von Menschen obliegen (§ 63 UOG 1993).
-(5) Das Krankenanstalten-Arbeitszeitgesetz (KA-AZG), BGBl. I Nr. 8/1997, ist auf Universitätslehrer in ärztlicher und zahnärztlicher Verwendung im Klinischen Bereich einer Medizinischen Fakultät anzuwenden, soweit sie nicht eine leitende Funktion (§ 1 Abs. 3 KA-AZG) ausüben. Die Heranziehung zu ärztlichen oder zahnärztlichen Journal- und Bereitschaftsdiensten bedarf bei Universitätslehrern in Teilbeschäftigung der Zustimmung des Universitätslehrers, es sei denn der Spitalsbetrieb kann anders nicht aufrechterhalten werden.
+(4) Universitätslehrer, die an der Universität in ärztlicher (§§ 2 und 3 des Ärztegesetzes 1998) oder zahnärztlicher (§§ 16 und 17 des Ärztegesetzes 1998) Verwendung stehen, haben außerdem an der Erfüllung der Aufgaben mitzuwirken, die den Universitätseinrichtungen im Rahmen des öffentlichen Gesundheitswesens und der Untersuchung und Behandlung von Menschen obliegen (§ 29 Abs. 4 Z 1 des Universitätsgesetzes 2002).
+(5) Das Krankenanstalten-Arbeitszeitgesetz (KA-AZG), BGBl. I Nr. 8/1997, ist auf Universitätslehrer in ärztlicher und zahnärztlicher Verwendung im Klinischen Bereich einer Medizinischen Universität anzuwenden, soweit sie nicht eine leitende Funktion (§ 1 Abs. 3 KA-AZG) ausüben. Die Heranziehung zu ärztlichen oder zahnärztlichen Journal- und Bereitschaftsdiensten bedarf bei Universitätslehrern in Teilbeschäftigung der Zustimmung des Universitätslehrers, es sei denn der Spitalsbetrieb kann anders nicht aufrechterhalten werden.
 (6) Universitätslehrer mit einem abgeschlossenen Studium der Studienrichtung Veterinärmedizin, die an der Universität als Tierärzte in Verwendung stehen, haben außerdem an der Erfüllung der Aufgaben mitzuwirken, die den Universitätseinrichtungen im Rahmen der Untersuchung und Behandlung von Tieren obliegen.
 (7) Bei der Auslegung der folgenden Bestimmungen über die Rechte und Pflichten hat die in den Abs. 1 bis 4 und 6 umschriebene Aufgabenstellung im Vordergrund zu stehen. Der Schwerpunkt der Aufgabenstellung des Universitätslehrers ergibt sich aus seiner organisatorischen Eingliederung in den universitären Bereich, aus der dienstrechtlichen Stellung und aus seiner fachlichen Qualifikation.
 (8) In den Fällen des § 29i bleiben alle Rechte unberührt, die sich aus der Lehrbefugnis (venia docendi) als Universitätsprofessor oder als Universitätsdozent ergeben.
 (9) Die Universitätslehrer haben die für die jeweiligen Universitätseinrichtungen geltenden Ordnungsvorschriften einzuhalten.
+(10) Die Lehrverpflichtung der Universitätslehrer wird in Semesterstunden festgesetzt. Eine Semesterstunde entspricht so vielen Unterrichtseinheiten, wie das Semester Unterrichtswochen umfasst. Eine Unterrichtseinheit dauert 45 Minuten.
 
 ## § 49c
 <!-- {"label":"§ 49c","id":"NOR40047693","since":"2004-01-01","amended_by":"BGBl. I Nr. 130/2003"} -->
@@ -1593,18 +1599,20 @@ Aufgaben der Universitätslehrer (Rechte und Pflichten)
 ## § 49e
 <!-- {"label":"§ 49e","id":"NOR40060274","since":"2004-01-01","amended_by":"BGBl. I Nr. 176/2004"} -->
 
-Sonderbestimmungen für akademische Funktionäre
-§ 49e. (1) Ein in einem Bundesdienstverhältnis stehender Universitätslehrer, der gemäß § 53 UOG 1993 oder gemäß § 54 KUOG zum hauptamtlichen Rektor einer Universität oder Universität der Künste oder gemäß § 54 UOG 1993 zum hauptamtlichen Vizerektor einer Universität gewählt wird, ist für die Dauer der Ausübung dieses Amtes gegen Entfall der Bezüge beurlaubt. Die Zeit dieses Karenzurlaubes ist für Rechte, die von der Dauer des Dienstverhältnisses abhängen, zu berücksichtigen. Abweichend von § 29d Abs. 1 führt dieser Karenzurlaub nicht zur Abberufung des Universitätslehrers von seinem Arbeitsplatz. Während dieses Karenzurlaubes behält der hauptamtliche Rektor oder Vizerektor das sich aus den Organisationsvorschriften ergebende Recht zur Ausübung der Lehrbefugnis sowie zur Benützung der Universitätseinrichtungen für Zwecke der Forschung oder der Entwicklung und Erschließung der Künste.
-(2) § 53a des Gehaltsgesetzes 1956 ist auf Universitätslehrer anzuwenden, die eine der dort aufgezählten akademischen Funktionen ausüben.
-(3) Wird ein Universitätslehrer Mitglied des Nationalrates, des Bundesrates, eines Landtages, des Europäischen Parlaments oder des Verfassungsgerichtshofes, ruhen seine Funktion gemäß UOG 1993 oder KUOG als nicht hauptamtlicher Rektor, Vizerektor, Dekan, Vizedekan, Studiendekan oder Vizestudiendekan und sein Anspruch auf Amtszulage.
-(4) Universitätslehrer haben nach der Ausübung einer der folgenden akademischen Funktionen gemäß UOG 1993 oder KUOG während einer vollen Funktionsperiode Anspruch auf Freistellung für Forschung oder Entwicklung und Erschließung der Künste (Forschungssemester) unter Beibehaltung des Entgelts in folgendem Ausmaß:
+**Sonderbestimmungen für akademische Funktionäre**
+§ 49e. (1) Ein Universitätslehrer, der zum Rektor oder hauptamtlichen Vizerektor einer Universität gewählt wird, ist für die Dauer der Ausübung dieses Amtes gegen Entfall der Bezüge beurlaubt. Die Zeit dieses Karenzurlaubes ist für Rechte, die von der Dauer des Dienstverhältnisses abhängen, zu berücksichtigen. Abweichend von § 29d Abs. 1 führt dieser Karenzurlaub nicht zur Abberufung des Universitätslehrers von seinem Arbeitsplatz. Während dieses Karenzurlaubes behält der hauptamtliche Rektor oder Vizerektor das sich aus den Organisationsvorschriften ergebende Recht zur Ausübung der Lehrbefugnis sowie zur Benützung der Universitätseinrichtungen für Zwecke der Forschung oder der Entwicklung und Erschließung der Künste.
+(2) Wird ein Universitätslehrer Mitglied des Nationalrates, des Bundesrates, eines Landtages, des Europäischen Parlaments oder des Verfassungsgerichtshofes, ruht seine Funktion als nicht hauptamtlicher Vizerektor (§ 24 des Universitätsgesetzes 2002), als Vorsitzender des Senats (§ 25 des Universitätsgesetzes 2002) oder als das für die studienrechtlichen Angelegenheiten zuständige Organ (§ 19 Abs. 2 Z 2 des Universitätsgesetzes 2002).
+(3) Universitätslehrer haben nach der Ausübung einer der folgenden akademischen Funktionen gemäß UOG 1993 oder KUOG während einer vollen Funktionsperiode Anspruch auf Freistellung für Forschung oder Entwicklung und Erschließung der Künste (Forschungssemester) unter Beibehaltung des Entgelts in folgendem Ausmaß:
 - 1. ein Semester für den:
   - a) Studiendekan oder Vizestudiendekan,
   - b) Vorsitzenden des Senats, des Universitätskollegiums oder eines Fakultätskollegiums;
 - 2. zwei Semester für den:
   - a) Rektor oder Vizerektor,
   - b) Dekan oder Vizedekan.
-(5) Im Falle der Ausübung einer der im Abs. 4 genannten akademischen Funktionen während einer weiteren Funktionsperiode oder mehrerer weiterer Funktionsperioden besteht Anspruch auf Freistellung für insgesamt ein weiteres Semester.
+(4) Universitätslehrer haben nach Ausübung einer der folgenden akademischen Funktionen gemäß des Universitätsgesetzes 2002 während einer vollen Funktionsperiode Anspruch auf Freistellung für Forschung oder Entwicklung und Erschließung der Künste (Forschungssemester) unter Beibehaltung des Entgelts in folgendem Ausmaß:
+- 1. ein Semester für den Vorsitzenden des Senats (§ 25 des Universitätsgesetzes 2002) und für das für studienrechtliche Angelegenheiten zuständige Organ (§ 19 Abs. 2 Z 2 des Universitätsgesetzes 2002);
+- 2. zwei Semester für den Rektor oder Vizerektor.
+(5) Im Falle der Ausübung einer der im Abs. 3 und Abs. 4 genannten akademischen Funktionen während einer weiteren Funktionsperiode oder mehrerer weiterer Funktionsperioden besteht Anspruch auf Freistellung für insgesamt ein weiteres Semester.
 (6) Während des Forschungssemesters ist der Universitätslehrer von den dienstlichen Aufgaben mit Ausnahme der Verpflichtung zur Forschung oder zur Entwicklung und Erschließung der Künste freigestellt.
 (7) Der Anspruch auf diese Freistellung ist bis zum dritten auf die Beendigung der Ausübung der akademischen Funktion folgenden Studienjahr geltend zu machen und möglichst ein Jahr vor dem beabsichtigten Antritt anzumelden.
 
@@ -1614,11 +1622,7 @@ Sonderbestimmungen für akademische Funktionäre
 2. Unterabschnitt
 Professoren
 Dienstverhältnis
-§ 49f. (1) Professoren sind Bedienstete des Bundes, die die Funktion eines Universitätsprofessors im Sinne
-- 1. des § 21 UOG 1993 oder
-- 2. des § 22 KUOG oder
-- 3. des § 9 Abs. 1 Z 1 des Kunsthochschul-Organisationsgesetzes (KH-OG), BGBl. Nr. 54/1970,
-ausüben. Diese Professoren und Vertragsprofessoren gemäß § 57 sind einander in funktioneller Hinsicht gleichgestellt.
+§ 49f. (1) Professoren üben die Funktion eines Universitätsprofessors (§ 97 des Universitätsgesetzes 2002) aus. Diese Professoren und Vertragsprofessoren gemäß § 57 sind einander in funktioneller Hinsicht gleichgestellt.
 (2) Professoren gemäß Abs. 1 stehen in einem zeitlich befristeten oder in einem unbefristeten Dienstverhältnis. Das zeitlich befristete Dienstverhältnis ist mit längstens sieben Jahren zu begrenzen.
 (3) Anstellungserfordernisse für Professoren der wissenschaftlichen Fächer sind:
 - 1. eine der Verwendung entsprechende abgeschlossene inländische oder gleichwertige ausländische Hochschulbildung,
@@ -1636,25 +1640,25 @@ ausüben. Diese Professoren und Vertragsprofessoren gemäß § 57 sind einander 
 - 5. facheinschlägige Auslandserfahrung,
 - 6. facheinschlägige außeruniversitäre Praxis, soweit diese in dem zu besetzenden Fach möglich und sinnvoll ist.
 Die Hochschulbildung im Sinne der Z 1 kann auch durch eine gleich zu wertende künstlerische oder künstlerisch-wissenschaftliche Eignung ersetzt werden.
-(5) Die Universität (Universität der Künste) hat sich bei ihrer Meinungsbildung einer anerkannten Methode der Personalauswahl zu bedienen.
-(6) Im Dienstvertrag sind die Fachbezeichnung und die Universität oder Universität der Künste anzuführen.
-(7) Auf Professoren ist der Abschnitt I mit Ausnahme der §§ 2b bis 2d, 3 Abs. 2 und 3, 3b, 4 Abs. 4, 4a, 10 bis 15a, 19, 22 Abs. 2 bis 6, 22a, 26, 27a Abs. 1 und 4 bis 7, 27d, 28b sowie 30 Abs. 5 und 6 insoweit anzuwenden, als sich aus den folgenden Bestimmungen nicht anderes ergibt.
-(8) Eine Versetzung (§ 6) oder eine Dienstzuteilung (§ 6a) ist nur mit Zustimmung des Professors zulässig. Keiner solchen Zustimmung bedarf es bei Auflassung des betreffenden Faches an der Universität (Universität der Künste) im Rahmen studienrechtlicher Änderungen. Die Versetzung oder Dienstzuteilung obliegt dem Bundesminister für Bildung, Wissenschaft und Kultur und ist an die Zustimmung der beteiligten Universitäten (Universitäten der Künste) gebunden.
+(5) Die Universität hat sich bei ihrer Meinungsbildung einer anerkannten Methode der Personalauswahl zu bedienen.
+(6) Im Dienstvertrag sind die Fachbezeichnung und die Universität anzuführen.
+(7) Auf Professoren ist der Abschnitt I mit Ausnahme der §§ 3 Abs. 2 und 3, 3b, 4 Abs. 4, 4a, 10 bis 15a, 19, 22 Abs. 2 bis 4 und 6, 22a, 22b, 26, 27a Abs. 1 und 4 bis 8 und 10, 27c, 28b sowie 30 Abs. 5 und 6 insoweit anzuwenden, als sich aus den folgenden Bestimmungen nicht anderes ergibt.
+(8) Eine Versetzung (§ 6) oder eine Dienstzuteilung (§ 6a) ist nur mit Zustimmung des Professors zulässig. Keiner solchen Zustimmung bedarf es bei Auflassung des betreffenden Faches an der Universität im Rahmen studienrechtlicher Änderungen. Die Versetzung oder Dienstzuteilung obliegt dem Bundesminister für Bildung, Wissenschaft und Kultur und ist an die Zustimmung der beteiligten Universitäten gebunden.
 (9) § 32 Abs. 2 Z 4 und Abs. 3 bis 5 ist nicht anzuwenden. Eine Kündigung ist weiters dann nicht zulässig, wenn sie wegen der vom Universitätsprofessor in Forschung (Entwicklung und Erschließung der Künste) oder Lehre vertretenen Auffassung oder Methode (Vorliegen eines verpönten Motivs) erfolgt. § 32 Abs. 2 Z 7 ist mit der Maßgabe anzuwenden, dass eine Kündigung erst mit Wirksamkeit des Ablaufs des Studienjahres erfolgen darf, in dem der Professor das 65. Lebensjahr vollendet.
 
 ## § 49g
 <!-- {"label":"§ 49g","id":"NOR40060276","since":"2004-01-01","amended_by":"BGBl. I Nr. 176/2004"} -->
 
-Verlängerung des Dienstverhältnisses
+**Verlängerung des Dienstverhältnisses**
 § 49g. (1) Das zeitlich befristete Dienstverhältnis als Vertragsprofessor verlängert sich um Zeiten
 - 1. eines Beschäftigungsverbotes nach den §§ 3 bis 5 MSchG,
 - 2. einer Karenz nach dem MSchG oder dem VKG,
 längstens jedoch um drei Jahre. Eine solche Verlängerung tritt nicht ein, wenn der Vertragsprofessor als Ersatzkraft für einen unter Entfall der Bezüge beurlaubten oder freigestellten Universitätsprofessor oder Vertragsprofessor aufgenommen worden ist.
 (2) Das zeitlich befristete Dienstverhältnis als Vertragsprofessor kann vom Rektor mit Zustimmung des Professors auf unbestimmte Zeit verlängert werden.
 (3) Eine Verlängerung gemäß Abs. 2 darf nur erfolgen, wenn
-- 1. das oberste Kollegialorgan der Universität (Universität der Künste) den Bedarf nach einer zeitlich unbefristeten Professur für das betreffende Fach bestätigt (§ 22 Abs. 1 Z 2 UOG 1993, § 23 Abs. 1 Z 2 KUOG) und
+- 1. der Bedarf nach einer zeitlich unbefristeten Professur für das betreffende Fach im Entwicklungsplan der Universität (§ 98 Abs. 1 des Universitätsgesetzes 2002) ausgewiesen ist und
 - 2. eine vom Rektor veranlasste Evaluierung der Leistungen des Vertragsprofessors durch vier facheinschlägige oder zumindest fachverwandte Experten für alle Aufgabenbereiche zu einem positiven Ergebnis kommt.
-(4) Zwei der Experten gemäß Abs. 3 Z 2 müssen als Universitätsprofessoren oder Wissenschafter (Künstler) gleich zu wertender Qualifikation im Ausland tätig sein, wenigstens ein Experte soll an einer anderen inländischen Universität (Universität der Künste) als Professor tätig sein. Im Rahmen der Evaluierung der Lehre ist auch eine Stellungnahme des Studiendekans einzuholen; auf die Bewertungen von Lehrveranstaltungen durch die Studierenden ist Bedacht zu nehmen.
+(4) Zwei der Experten gemäß Abs. 3 Z 2 müssen als Universitätsprofessoren oder Wissenschafter (Künstler) gleich zu wertender Qualifikation im Ausland tätig sein, wenigstens ein Experte soll an einer anderen inländischen Universität als Professor tätig sein. Im Rahmen der Evaluierung der Lehre ist auch auf die Bewertung der Lehrveranstaltungen durch die Studierenden Bedacht zu nehmen.
 
 ## § 49h
 <!-- {"label":"§ 49h","id":"NOR40047702","since":"2004-01-01","amended_by":"BGBl. I Nr. 130/2003"} -->
@@ -1684,13 +1688,13 @@ längstens jedoch um drei Jahre. Eine solche Verlängerung tritt nicht ein, wenn
 ## § 49j
 <!-- {"label":"§ 49j","id":"NOR40060277","since":"2004-01-01","amended_by":"BGBl. I Nr. 176/2004"} -->
 
-Entgelt
-§ 49j. (1) Das Entgelt des vollbeschäftigten Professors ist unter Berücksichtigung seiner Aufgaben und Funktionen, der Stellung des zu vertretenden Faches an der betreffenden Universität oder Universität der Künste, des Bedarfs nach den Studienvorschriften und der budgetären Bedeckbarkeit mit einem Jahresbruttobetrag in einem Rahmen von 43 952,5 € bis 131 857,6 € zu vereinbaren.
+**Entgelt**
+§ 49j. (1) Das Entgelt des vollbeschäftigten Professors ist unter Berücksichtigung seiner Aufgaben und Funktionen, der Stellung des zu vertretenden Faches an der betreffenden Universität, des Bedarfs nach den Studienvorschriften und der budgetären Bedeckbarkeit mit einem Jahresbruttobetrag in einem Rahmen von 43 952,5 € bis 131 857,6 € zu vereinbaren.
 (2) Bei Teilbeschäftigung gebührt nach § 21 der entsprechende Anteil.
 (3) Das Jahresentgelt ist in 14 gleiche Teile zu teilen, zwölf davon sind als Monatsentgelt, zwei als Sonderzahlungen nach § 8a Abs. 2 auszuzahlen.
 (4) Wird der Professor nur während eines Teiles des Jahres verwendet, gebührt das Entgelt nach den Regeln des § 8a anteilig.
-(5) Der im Abs. 1 genannte Rahmen sowie der nach Abs. 1 vereinbarte Jahresbruttobetrag erhöhen sich jeweils um den Prozentsatz, um den sich das Gehalt der Gehaltsstufe 5 eines Universitätsprofessors (§ 21 UOG 1993, § 22 KUOG) nach § 48 Abs. 1 des Gehaltsgesetzes 1956 einschließlich einer allfälligen Teuerungszulage nach dem 1. Jänner 2002 erhöht.
-(6) Mit dem Entgelt sind auch alle mengenmäßigen und zeitlichen Mehrleistungen abgegolten, ausgenommen sind ärztliche, zahnärztliche und tierärztliche Journal- und Bereitschaftsdienste sowie Dienstleistungen in deren Rahmen. Ausgenommen sind weiters Tätigkeiten im Rahmen der Teilrechtsfähigkeit der Universität (Universität der Künste), soweit hiefür eine gesonderte Abgeltung (§ 49c Abs. 4) erfolgt. Für außergewöhnliche Leistungen können jederzeit widerrufbare Leistungsprämien zuerkannt werden.
+(5) Der im Abs. 1 genannte Rahmen sowie der nach Abs. 1 vereinbarte Jahresbruttobetrag erhöhen sich jeweils um den Prozentsatz, um den sich das Gehalt der Gehaltsstufe 5 eines Universitätsprofessors nach § 48 Abs. 1 des Gehaltsgesetzes 1956 einschließlich einer allfälligen Teuerungszulage nach dem 1. Jänner 2002 erhöht.
+(6) Mit dem Entgelt sind auch alle mengenmäßigen und zeitlichen Mehrleistungen abgegolten, ausgenommen sind ärztliche, zahnärztliche und tierärztliche Journal- und Bereitschaftsdienste sowie Dienstleistungen in deren Rahmen. Ausgenommen sind weiters Tätigkeiten gemäß § 26 Abs. 1 und § 27 des Universitätsgesetzes 2002, soweit hiefür eine gesonderte Abgeltung (§ 49c Abs. 4) erfolgt. Für außergewöhnliche Leistungen können jederzeit widerrufbare Leistungsprämien zuerkannt werden.
 
 ## § 49k
 <!-- {"label":"§ 49k","id":"NOR40047708","since":"2004-01-01","amended_by":"BGBl. I Nr. 130/2003"} -->
@@ -1711,16 +1715,16 @@ zurückzuzahlen.
 ## § 49l
 <!-- {"label":"§ 49l","id":"NOR40060278","since":"2004-01-01","amended_by":"BGBl. I Nr. 176/2004"} -->
 
-3. Unterabschnitt
-Assistenten
-Aufnahme
-§ 49l. (1) Auf Assistenten ist der Abschnitt I mit Ausnahme der §§ 2b bis 2d, 4 Abs. 4, 4a, 10 bis 15a, 19, 22 Abs. 2 bis 6, 22a, 26, 27d sowie § 30 Abs. 5 und 6 insoweit anzuwenden, als sich aus den folgenden Bestimmungen nicht anderes ergibt.
+**3. Unterabschnitt**
+**Assistenten**
+**Aufnahme**
+§ 49l. (1) Auf Assistenten ist der Abschnitt I mit Ausnahme der §§ 4 Abs. 4, 4a, 10 bis 15a, 19, 22 Abs. 2 bis 4 und 6, 22a, 22b, 26, 27a Abs. 8, 27c sowie § 30 Abs. 5 und 6 insoweit anzuwenden, als sich aus den folgenden Bestimmungen nicht anderes ergibt.
 (2) Zum Assistenten können Personen bestellt werden, die
 - 1. ein für die Verwendung in Betracht kommendes Doktoratsstudium abgeschlossen haben oder
 - 2. eine für die Verwendung in Betracht kommende und dem Doktorat gleich zu wertende künstlerische, künstlerisch-wissenschaftliche oder wissenschaftliche Befähigung besitzen.
 (3) Ärzte (§§ 2 und 3 des Ärztegesetzes 1998) haben die Befugnis zur selbständigen Ausübung des ärztlichen Berufs als Facharzt eines für die Verwendung in Betracht kommenden Sonderfaches nachzuweisen. Dies gilt auch für Fachärzte für Zahn-, Mund- und Kieferheilkunde (§§ 16 und 17 des Ärztegesetzes 1998). Ärzte und Zahnärzte, die das Studium der Humanmedizin (Anlage 1 Z 4.3 des UniStG) oder der Zahnmedizin (Anlage 1 Z 4.4 des UniStG) absolviert haben, müssen außerdem das Doktorat der Medizinischen Wissenschaft (Anlage 2 Z 2.4 des UniStG) besitzen.
 (4) Eine Beschäftigung als teilbeschäftigter Assistent ist nur in besonders begründeten Ausnahmefällen zulässig, in denen es Umstände in Forschung (Entwicklung und Erschließung der Künste) und Lehre erfordern oder nur ein Teil einer Planstelle zur Verfügung steht. Das Beschäftigungsausmaß darf nicht unter der Hälfte des für Vollbeschäftigte vorgesehenen Ausmaßes liegen.
-(5) Personen, die weder die österreichische Staatsbürgerschaft noch eine Staatsangehörigkeit eines vom § 3 Abs. 1 Z 1 lit. b erfassten Landes besitzen, können abweichend vom § 3 als Assistenten aufgenommen werden, wenn die Aufnahme im Hinblick auf die vom Assistenten zu erfüllenden Aufgaben notwendig ist und der aufzunehmende Assistent eine Vorbildung aufweist, die der für Assistenten vorgeschriebenen Ausbildung inhaltlich gleichwertig ist; eine formelle Nostrifizierung (§ 70 UniStG) ist nicht erforderlich.
+(5) Personen, die weder die österreichische Staatsbürgerschaft noch eine Staatsangehörigkeit eines vom § 3 Abs. 1 Z 1 lit. b erfassten Landes besitzen, können abweichend vom § 3 als Assistenten aufgenommen werden, wenn die Aufnahme im Hinblick auf die vom Assistenten zu erfüllenden Aufgaben notwendig ist und der aufzunehmende Assistent eine Vorbildung aufweist, die der für Assistenten vorgeschriebenen Ausbildung inhaltlich gleichwertig ist; eine formelle Nostrifizierung (§ 90 des Universitätsgesetzes 2002) ist nicht erforderlich.
 
 ## § 49m
 <!-- {"label":"§ 49m","id":"NOR40031268","since":"2002-01-01","amended_by":"BGBl. I Nr. 87/2002"} -->
@@ -1739,24 +1743,24 @@ Verlängerungszeiträume gemäß Z 1 und 2 dürfen zusammen fünf Jahre nicht ü
 ## § 49n
 <!-- {"label":"§ 49n","id":"NOR40060279","since":"2004-01-01","amended_by":"BGBl. I Nr. 176/2004"} -->
 
-Besondere Aufgaben
-§ 49n. (1) Der Assistent hat nach Maßgabe der Organisations- und Studienvorschriften an der Erfüllung der Aufgaben des Instituts in Forschung (Entwicklung und Erschließung der Künste) und Lehre mitzuwirken. Dazu zählen
+**Besondere Aufgaben**
+§ 49n. (1) Der Assistent hat nach Maßgabe der Organisations- und Studienvorschriften an der Erfüllung der Aufgaben der Organisationseinheit, der der Assistent zugeordnet ist, in Forschung (Entwicklung und Erschließung der Künste) und Lehre mitzuwirken. Dazu zählen
 - 1. die selbständige Forschung (Entwicklung und Erschließung der Künste),
 - 2. die Mitwirkung an Forschungsprojekten (Projekten zur Entwicklung und Erschließung der Künste) des Instituts,
-- 3. die Abhaltung von Lehrveranstaltungen (einschließlich der Prüfungstätigkeit) nach Maßgabe der Beauftragung durch den Studiendekan,
+- 3. die Abhaltung von Lehrveranstaltungen (einschließlich der Prüfungstätigkeit) nach Maßgabe der Beauftragung durch das Rektorat,
 - 4. die Betreuung von Studierenden,
 - 5. die Mitwirkung an Organisations- und Verwaltungsaufgaben und an Evaluierungsmaßnahmen,
 - 6. allfällige weitere Pflichten gemäß § 49b Abs. 4 oder 6.
-(2) Die Aufgaben des Assistenten gemäß Abs. 1 sind anlässlich der Aufnahme vom Institutsvorstand schriftlich festzulegen und bei Bedarf anzupassen. Der Assistent und sein unmittelbarer Dienstvorgesetzter sind hiezu anzuhören. Bei der Festlegung der Aufgaben ist auf die Einräumung angemessener Zeit zur Erbringung selbständiger wissenschaftlicher oder künstlerischer Leistungen Bedacht zu nehmen.
-(3) Der Studiendekan hat den Assistenten auf Vorschlag oder nach Anhörung des Institutsvorstandes und des Assistenten selbst mit der selbständigen Abhaltung von Lehrveranstaltungen im Ausmaß von vier Semesterstunden, bei Teilbeschäftigung im Ausmaß von zwei Semesterstunden, im Durchschnitt eines Studienjahres zu beauftragen. Bei der Beauftragung sind der sich aus den Studienvorschriften ergebende Bedarf und die Qualifikation des Assistenten zu berücksichtigen. Eine Unterschreitung dieses Stundenausmaßes ist zulässig, wenn es der sich aus den Studienvorschriften ergebende Bedarf erfordert.
-(4) Assistenzärzte im Klinischen Bereich einer Medizinischen Fakultät sind abweichend von Abs. 3 nur insoweit in der Lehre einzusetzen, als der Studienbetrieb dies erfordert.
+(2) Die Aufgaben des Assistenten gemäß Abs. 1 sind anlässlich der Aufnahme vom Leiter der Organisationseinheit, der der Assistent zugeordnet ist, schriftlich festzulegen und bei Bedarf anzupassen. Der Assistent und sein unmittelbarer Dienstvorgesetzter sind hiezu anzuhören. Bei der Festlegung der Aufgaben ist auf die Einräumung angemessener Zeit zur Erbringung selbständiger wissenschaftlicher oder künstlerischer Leistungen Bedacht zu nehmen.
+(3) Das Rektorat hat den Assistenten auf Vorschlag oder nach Anhörung des Leiters der Organisationseinheit, der der Assistent zugeordnet ist, und des Assistenten selbst mit der selbständigen Abhaltung von Lehrveranstaltungen im Ausmaß von vier Semesterstunden, bei Teilbeschäftigung im Ausmaß von zwei Semesterstunden, im Durchschnitt eines Studienjahres zu beauftragen. Bei der Beauftragung sind der sich aus den Studienvorschriften ergebende Bedarf und die Qualifikation des Assistenten zu berücksichtigen. Eine Unterschreitung dieses Stundenausmaßes ist zulässig, wenn es der sich aus den Studienvorschriften ergebende Bedarf erfordert.
+(4) Assistenzärzte im Klinischen Bereich einer Medizinischen Universität sind abweichend von Abs. 3 nur insoweit in der Lehre einzusetzen, als der Studienbetrieb dies erfordert.
 (5) Auf eine Semesterstunde gemäß Abs. 3 sind
 - 1. Lehrveranstaltungen aus einem wissenschaftlichen Fach mit 100%,
 - 2. Lehrveranstaltungen aus einem künstlerischen, Zentralen Künstlerischen oder praktischen Fach mit 75%,
-- 3. Lehrveranstaltungen in einem Zentralen Künstlerischen Fach oder im gleichzuhaltenden künstlerischen Fach der Lehramtsstudien, jeweils im Rahmen des künstlerischen Gesamtkonzepts eines Universitätslehrers mit der Lehrbefugnis für das gesamte Fach ("Künstlerische Assistenz") mit 65%,
+- 3. Lehrveranstaltungen in einem Zentralen Künstlerischen Fach oder im gleichzuhaltenden künstlerischen Fach der Lehramtsstudien, jeweils im Rahmen des künstlerischen Gesamtkonzepts eines Universitätslehrers mit der Lehrbefugnis für das gesamte Fach („Künstlerische Assistenz“) mit 65%,
 - 4. Lehrveranstaltungen, bei denen der Lehrveranstaltungsleiter eine überwiegend anleitende oder kontrollierende Tätigkeit ausübt, mit 50%
 der Semesterstunde anzurechnen.
-(6) Der Assistent hat seine dienstlichen Aufgaben persönlich und, soweit der Gegenstand nicht anderes erfordert, an der Universität (Universität der Künste) zu erfüllen.
+(6) Der Assistent hat seine dienstlichen Aufgaben persönlich und, soweit der Gegenstand nicht anderes erfordert, an der Universität zu erfüllen.
 
 ## § 49o
 <!-- {"label":"§ 49o","id":"NOR40047713","since":"2004-01-01","amended_by":"BGBl. I Nr. 130/2003"} -->
@@ -1781,22 +1785,22 @@ der Semesterstunde anzurechnen.
 Entgelt
 § 49q. (1) Das jährliche Bruttoentgelt bei Vollbeschäftigung beträgt
 - 1. für Assistenten, die nicht von Z 2 oder 3 erfasst sind,
-  - a) 37 660,9 €,
-  - b) 45 140,1 €, wenn der Assistent Lehrveranstaltungen gemäß § 49n Abs. 3 im Ausmaß von durchschnittlich vier Semesterstunden abhält;
+  - a) 38 357,6 €,
+  - b) 45 975,2 €, wenn der Assistent Lehrveranstaltungen gemäß § 49n Abs. 3 im Ausmaß von durchschnittlich vier Semesterstunden abhält;
 - 2. für Assistenten in ärztlicher Verwendung im nichtklinischen Bereich
-  - a) 41 400,5 €,
-  - b) 48 879,7 €, wenn der Assistent Lehrveranstaltungen gemäß § 49n Abs. 3 im Ausmaß von durchschnittlich vier Semesterstunden abhält;
-- 3. für Assistenten in ärztlicher oder zahnärztlicher Verwendung im Klinischen Bereich einer Medizinischen Fakultät
-  - a) 45 140,1 €,
-  - b) 52 619,4 €, wenn der Assistent Lehrveranstaltungen gemäß § 49n Abs. 3 im Ausmaß von durchschnittlich vier Semesterstunden abhält.
+  - a) 42 166,4 €,
+  - b) 49 784,0 €, wenn der Assistent Lehrveranstaltungen gemäß § 49n Abs. 3 im Ausmaß von durchschnittlich vier Semesterstunden abhält;
+- 3. für Assistenten in ärztlicher oder zahnärztlicher Verwendung im Klinischen Bereich einer Medizinischen Universität
+  - a) 45 975,2 €,
+  - b) 53 592,9 €, wenn der Assistent Lehrveranstaltungen gemäß § 49n Abs. 3 im Ausmaß von durchschnittlich vier Semesterstunden abhält.
 (1a) Für die Dauer der Wirksamkeit einer Vereinbarung gemäß § 3 Abs. 4 und § 4 KA-AZG, die die nach diesen Bestimmungen zulässigen Arbeitszeitgrenzen voll ausschöpft, tritt an die Stelle
-- 1. des Betrages im Abs. 1 Z 3 lit. a der Betrag 46 475,6 €,
-- 2. des Betrages im Abs. 1 Z 3 lit. b der Betrag 53 954,9 €.
+- 1. des Betrages im Abs. 1 Z 3 lit. a der Betrag 47 335,4 €,
+- 2. des Betrages im Abs. 1 Z 3 lit. b der Betrag 54 953,1 €.
 (2) Bei Teilbeschäftigung gebührt nach § 21 der entsprechende Anteil.
 (3) Das Jahresentgelt ist in 14 gleiche Teile zu teilen, zwölf davon sind als Monatsentgelt, zwei als Sonderzahlungen nach § 8a Abs. 2 auszuzahlen.
 (4) Wird der Assistent nur während eines Teiles des Jahres verwendet, ist das Entgelt anteilig zu kürzen. Wird der Assistent während eines Kalenderjahres teils im Klinischen, teils im nichtklinischen Bereich als Arzt verwendet, gebührt das Entgelt gemäß Abs. 1 Z 2 und 3 anteilig nach der Dauer der Verwendung im jeweiligen Bereich.
 (5) Hält der Assistent nur in einem Semester, nicht aber im Durchschnitt eines Studienjahres, Lehrveranstaltungen im Ausmaß von wenigstens vier Semesterstunden ab, gebührt das Bruttoentgelt gemäß lit. b des Abs. 1 Z 1 bis 3 anteilig für dieses Semester.
-(6) Mit dem Entgelt sind auch alle mengenmäßigen und zeitlichen Mehrleistungen abgegolten. Ausgenommen sind ärztliche, zahnärztliche und tierärztliche Journal- und Bereitschaftsdienste sowie Dienstleistungen in deren Rahmen. Ausgenommen sind weiters Tätigkeiten im Rahmen der Teilrechtsfähigkeit der Universität (Universität der Künste), soweit hiefür eine gesonderte Abgeltung (§ 49c Abs. 4) erfolgt. Für außergewöhnliche Leistungen können jederzeit widerrufbare Leistungsprämien zuerkannt werden.
+(6) Mit dem Entgelt sind auch alle mengenmäßigen und zeitlichen Mehrleistungen abgegolten. Ausgenommen sind ärztliche, zahnärztliche und tierärztliche Journal- und Bereitschaftsdienste sowie Dienstleistungen in deren Rahmen. Ausgenommen sind weiters Tätigkeiten gemäß § 27 des Universitätsgesetzes 2002, soweit hiefür eine gesonderte Abgeltung (§ 49c Abs. 4) erfolgt. Für außergewöhnliche Leistungen können jederzeit widerrufbare Leistungsprämien zuerkannt werden.
 (7) Wird ein Assistent in eine andere Entlohnungsgruppe überstellt, so ist der für die neue Entlohnungsgruppe geltende Vorrückungsstichtag so zu ermitteln, als ob der Vertragsbedienstete in diesem Zeitpunkt in die neue Entlohnungsgruppe aufgenommen worden wäre. § 15a ist sinngemäß anzuwenden.
 
 ## § 49r
@@ -1816,28 +1820,29 @@ zurückzuzahlen.
 ## § 49s
 <!-- {"label":"§ 49s","id":"NOR40060282","since":"2004-01-01","amended_by":"BGBl. I Nr. 176/2004"} -->
 
-4. Unterabschnitt
-Staff Scientists
-Allgemeines
+**4. Unterabschnitt**
+**Staff Scientists**
+**Allgemeines**
 § 49s. (1) Staff Scientists sind Vertragsbedienstete des Bundes der Entlohnungsgruppe u1 in einem zeitlich unbefristeten Dienstverhältnis. Zum Staff Scientist können Personen bestellt werden, die
 - 1. ein für die Verwendung in Betracht kommendes Doktoratsstudium abgeschlossen haben oder
 - 2. eine für die Verwendung in Betracht kommende und dem Doktorat gleich zu wertende künstlerische, künstlerisch-wissenschaftliche oder wissenschaftliche Befähigung besitzen.
 (2) Auf Staff Scientists sind anzuwenden:
-- 1. der Abschnitt 1 mit Ausnahme der §§ 2b bis 2d, 10 bis 14, 22 Abs. 2 bis 6, 22a, 27d sowie 30 Abs. 5 und 6 insoweit, als sich aus den folgenden Bestimmungen nicht anderes ergibt;
+- 1. der Abschnitt I mit Ausnahme der §§ 10 bis 14, 22 Abs. 2 bis 4 und 6, 22a, 22b, 27a Abs. 8, 27c sowie 30 Abs. 5 und 6 insoweit, als sich aus den folgenden Bestimmungen nicht anderes ergibt;
 - 2. die §§ 49b bis 49e sowie § 49o und § 49p Abs. 2, 3 und 5 insoweit, als dies der Art ihrer Verwendung im Sinne der Organisationsvorschriften entspricht.
 (3) Arbeitsplätze für Staff Scientists dürfen von der Universitätsleitung nur dann eingerichtet werden, wenn
-- 1. in der betreffenden Organisationseinheit der Universität (Universität der Künste) der Bedarf nach einem solchen Arbeitsplatz besteht und
+- 1. in der betreffenden Organisationseinheit der Universität der Bedarf nach einem solchen
+Arbeitsplatz besteht und
 - 2. die hiefür erforderlichen Personalpunkte als budgetäre Bedeckung vorhanden sind.
-(4) Die Prüfung des Bedarfs erfolgt durch die Universitätsleitung auf Antrag des Institutsvorstandes oder auf Antrag eines Assistenten. Zu einem Antrag eines Assistenten ist eine Stellungnahme des Institutsvorstandes einzuholen.
+(4) Die Prüfung des Bedarfs erfolgt durch die Universitätsleitung auf Antrag des Leiters der Organisationseinheit, der der Staff Scientist zugeordnet ist, oder auf Antrag eines Assistenten. Zu einem Antrag eines Assistenten ist eine Stellungnahme des Institutsvorstandes einzuholen.
 (5) Der Besetzung des Arbeitsplatzes eines Staff Scientist hat, sofern die Besetzung nicht gemäß § 49t erfolgt, eine öffentliche Ausschreibung voranzugehen.
 (6) Eine Kündigung ist nicht zulässig, wenn sie wegen der vom Staff Scientist in Forschung (Entwicklung und Erschließung der Künste) oder Lehre vertretenen Auffassung oder Methode (Vorliegen eines verpönten Motivs) erfolgt.
 
 ## § 49t
 <!-- {"label":"§ 49t","id":"NOR40060283","since":"2004-01-01","amended_by":"BGBl. I Nr. 176/2004"} -->
 
-Sonderbestimmungen für die Überstellung von Assistenten
+**Sonderbestimmungen für die Überstellung von Assistenten**
 § 49t. (1) Zum Staff Scientist darf ein Assistent (3. Unterabschnitt) nur überstellt werden, wenn er alle für diese Verwendung erforderlichen Qualifikationen und die fachliche Eignung für den zu besetzenden Arbeitsplatz besitzt.
-(2) Beabsichtigt der Rektor, einen Arbeitsplatz für einen Staff Scientist ohne öffentliche Ausschreibung einem Assistenten zu übertragen, hat er die Prüfung der erforderlichen Qualifikation und der fachlichen Eignung des in Aussicht genommenen Assistenten einzuleiten. Der Rektor hat eine ausführlich begründete Stellungnahme des Institutsvorstandes und eines allfälligen Abteilungsleiters einzuholen sowie die Institutskonferenz anzuhören. Er hat weiters zwei voneinander unabhängige Gutachten fachzuständiger Universitätsprofessoren oder von Universitätsprofessoren eines verwandten Faches (oder von Wissenschaftern oder Künstlern mit einer entsprechenden Lehrbefugnis) über die Erfüllung der Voraussetzungen des Abs. 1 einzuholen. Die Gutachter sind aus vom Präsidenten der Österreichischen Akademie der Wissenschaften und vom Präsidenten des Fonds zur Förderung der wissenschaftlichen Forschung zu erstellenden Listen mit Vorschlägen zu entnehmen. Diese Listen haben Gutachterinnen in angemessener Anzahl zu enthalten. Sind in diesen Listen keine Gutachter für das betreffende Fach oder für ein nahe verwandtes Fach enthalten, steht es dem Rektor frei, andere geeignete Personen zu Gutachtern zu bestellen.
+(2) Beabsichtigt der Rektor, einen Arbeitsplatz für einen Staff Scientist ohne öffentliche Ausschreibung einem Assistenten zu übertragen, hat er die Prüfung der erforderlichen Qualifikation und der fachlichen Eignung des in Aussicht genommenen Assistenten einzuleiten. Der Rektor hat eine ausführlich begründete Stellungnahme des unmittelbaren Dienstvorgesetzten einzuholen. Er hat weiters zwei voneinander unabhängige Gutachten fachzuständiger Universitätsprofessoren oder von Universitätsprofessoren eines verwandten Faches (oder von Wissenschaftern oder Künstlern mit einer entsprechenden Lehrbefugnis) über die Erfüllung der Voraussetzungen des Abs. 1 einzuholen. Die Gutachter sind aus vom Präsidenten der Österreichischen Akademie der Wissenschaften und vom Präsidenten des Fonds zur Förderung der wissenschaftlichen Forschung zu erstellenden Listen mit Vorschlägen zu entnehmen. Diese Listen haben Gutachterinnen in angemessener Anzahl zu enthalten. Sind in diesen Listen keine Gutachter für das betreffende Fach oder für ein nahe verwandtes Fach enthalten, steht es dem Rektor frei, andere geeignete Personen zu Gutachtern zu bestellen.
 
 ## § 49u
 <!-- {"label":"§ 49u","id":"NOR40047718","since":"2004-01-01","amended_by":"BGBl. I Nr. 130/2003"} -->
@@ -1971,17 +1976,18 @@ Für Ärzte (einschließlich der Fachärzte für Zahn-, Mund- und Kieferheilkund
 ## § 53
 <!-- {"label":"§ 53","id":"NOR40060285","since":"2004-01-01","amended_by":"BGBl. I Nr. 176/2004"} -->
 
-Anwendung von Bestimmungen des BDG 1979
+**Anwendung von Bestimmungen des BDG 1979**
 § 53. Von den für Universitätsassistenten geltenden Bestimmungen des 6. Abschnittes des Besonderen Teiles des BDG 1979 sind auf Vertragsassistenten sinngemäß anzuwenden:
 - 1. die §§ 155 bis 160a, 179, 182, 183, 186 Abs. 1 und 4, 187 Abs. 1 Z 4 und 189 Abs. 4;
-- 2. die §§ 180, 180a und 181 mit der Einschränkung, daß § 180 Abs. 3 Z 1, § 180a Abs. 3 Z 1 und § 181 Abs. 1 Z 1 nur insoweit anzuwenden sind, als dies in der vom Vertragsassistenten geforderten Qualifikation begründet ist;
+- 2. die §§ 180a und 181 mit der Einschränkung, daß § 180a Abs. 3 Z 1 und § 181 Abs. 1 Z 1 nur insoweit
+anzuwenden sind, als dies in der vom Vertragsassistenten geforderten Qualifikation begründet ist;
 - 3. § 180b mit der Maßgabe, daß
   - a) § 180b Abs. 7 nur auf Vertragsassistenten gemäß § 52b anzuwenden ist,
   - b) bei Teilbeschäftigung die Lehrverpflichtung
     - aa) im Falle des § 180b Abs. 2 vier Semesterstunden und
     - bb) im Falle des § 180b Abs. 3 und 5 zwei Semesterstunden
 beträgt; eine darüber hinausgehende Beauftragung bis zu insgesamt acht Semesterstunden im Falle des § 180b Abs. 2 oder bis zu insgesamt vier Semesterstunden im Falle des § 180b Abs. 3 und 5 bedarf der Zustimmung des Vertragsassistenten;
-- 4. § 186 Abs. 2 mit der Erweiterung, daß auch Planstellen für Universitätsassistenten und für Bundeslehrer an Universitäten und an Universitäten der Künste in Betracht kommen.
+- 4. § 186 Abs. 2 mit der Erweiterung, daß auch Planstellen für Universitätsassistenten und für Bundeslehrer an Universitäten in Betracht kommen.
 
 ## § 54
 <!-- {"label":"§ 54","id":"NOR40047730","since":"2004-01-01","amended_by":"BGBl. I Nr. 130/2003"} -->
@@ -2060,13 +2066,13 @@ Krankenanstalt
 
 Abschnitt IV
 Sonderbestimmungen für Vertragsprofessoren an Universitäten und
-Vertragsdozenten an Universitäten und Universitäten der Künste
+Vertragsdozenten an Universitäten
 Vertragsdozenten
-§ 55. (1) Ein Vertragsassistent mit der Lehrbefugnis als Universitätsdozent (§ 27 Abs. 3 UOG 1993, § 35 Abs. 1 UOG, § 28 Abs. 3 KUOG, § 18 AOG, BGBl. Nr. 25/1988) ist auf Ansuchen und unter Bindung der bisher innegehabten Planstelle mit Beginn des auf die Verleihung der Lehrbefugnis als Universitätsdozent folgenden Semesters in die Entlohnungsgruppe der Vertragsdozenten zu überstellen, wenn die Lehrbefugnis für seine Verwendung als Vertragsassistent in Betracht kommt. Eine Änderung der organisationsrechtlichen Gruppenzugehörigkeit tritt hiedurch nicht ein.
-(1a) Abs. 1 ist auf einen Vertragslehrer an Universitäten und Universitäten der Künste (§ 50) und auf einen Vertragsbediensteten des höheren Dienstes in wissenschaftlicher Verwendung mit einer für ihre Verwendung in Betracht kommenden Lehrbefugnis als Universitätsdozent anzuwenden, wenn sie organisationsrechtlich zur Gruppe der Universitätsassistenten (§ 29 UOG 1993, § 30 KUOG) gehören oder wie ein Vertragsassistent verwendet werden.
+§ 55. (1) Ein Vertragsassistent mit der Lehrbefugnis als Universitätsdozent ist auf Ansuchen und unter Bindung der bisher innegehabten Planstelle mit Beginn des auf die Verleihung der Lehrbefugnis als Universitätsdozent folgenden Semesters in die Entlohnungsgruppe der Vertragsdozenten zu überstellen, wenn die Lehrbefugnis für seine Verwendung als Vertragsassistent in Betracht kommt. Eine Änderung der organisationsrechtlichen Gruppenzugehörigkeit tritt hiedurch nicht ein.
+(1a) Abs. 1 ist auf einen Vertragslehrer an Universitäten (§ 50) und auf einen Vertragsbediensteten des höheren Dienstes in wissenschaftlicher Verwendung mit einer für ihre Verwendung in Betracht kommenden Lehrbefugnis als Universitätsdozent anzuwenden, wenn sie organisationsrechtlich zum wissenschaftlichen und künstlerischen Universitätspersonal (§ 94 Abs. 1 Z 4 des Universitätsgesetzes 2002) gehören oder wie ein Vertragsassistent verwendet werden.
 (2) Ein vor der Überstellung allenfalls noch gemäß den §§ 52 oder 52a zeitlich befristetes Dienstverhältnis wird mit dem Zeitpunkt der Überstellung zum Vertragsdozenten auf unbestimmte Zeit verlängert.
 (3) Auf Vertragsdozenten sind die §§ 155 bis 160a, 172, 172a und 172c sowie die Anlage 1 Z 20 des BDG 1979 anzuwenden.
-(4) Auf Vertragsdozenten ist der Abschnitt I mit Ausnahme der §§ 2b, 3 Abs. 2 und 3, 3b, 4 Abs. 4, 4a, 10 bis 14, 20, 22 Abs. 2 bis 4, 27a Abs. 1 und 4 bis 7, 27d, 30 Abs. 5 und 6 sowie § 36 insoweit anzuwenden, als sich aus den folgenden Bestimmungen nicht anderes ergibt.
+(4) Auf Vertragsdozenten ist der Abschnitt I mit Ausnahme der §§ 3 Abs. 2 und 3, 3b, 4 Abs. 4, 4a, 10 bis 14, 20, 22 Abs. 2 bis 4, 27a Abs. 1 und 4 bis 8 und 10, 27c, 30 Abs. 5 und 6 sowie § 36 insoweit anzuwenden, als sich aus den folgenden Bestimmungen nicht anderes ergibt.
 (5) Personen, die am 1. Oktober 1997 in einem Dienstverhältnis als Vertragsassistent stehen und eine für ihre Verwendung in Betracht kommende Lehrbefugnis als Universitäts(Hochschul)dozent besitzen, gelten ab diesem Tag als Vertragsdozenten gemäß Abs. 1. Diese Vertragsdozenten sind vom Rektor der betreffenden Universität (Hochschule) vom Wirksamwerden der Überleitung schriftlich zu verständigen. Eine solche Überleitung unterbleibt, wenn der Vertragsassistent dem Rektor bis spätestens 30. September 1997 schriftlich mitteilt, daß er sie nicht wünscht.
 
 ## § 55a
@@ -2141,7 +2147,7 @@ Krankenanstalt
 
 Vertragsprofessoren
 Aufnahme
-§ 57. (1) Vertragsprofessoren sind Bedienstete des Bundes, die die Funktion eines Universitäts(Hochschul)professors (§ 21 UOG 1993, § 23 Abs. 1 lit. a Z 1 UOG, § 22 KUOG, § 9 Abs. 1 Z 1 KH-OG, § 14 AOG) ausüben. Sie stehen in einem zeitlich befristeten (Abs. 2) oder in einem unbefristeten (Abs. 3) Dienstverhältnis. Das zeitlich befristete Dienstverhältnis ist mit längstens fünf Jahren zu begrenzen, eine einmalige Verlängerung um höchstens fünf Jahre ist zulässig.
+§ 57. (1) Vertragsprofessoren üben die Funktion eines Universitätsprofessors (§ 97 des Universitätsgesetzes 2002) aus. Sie stehen in einem zeitlich befristeten (Abs. 2) oder in einem unbefristeten (Abs. 3) Dienstverhältnis. Das zeitlich befristete Dienstverhältnis ist mit längstens fünf Jahren zu begrenzen, eine einmalige Verlängerung um höchstens fünf Jahre ist zulässig.
 (2) Die Aufnahme in ein zeitlich befristetes Dienstverhältnis darf erfolgen:
 - 1. als Ersatzkraft für einen unter Entfall der Bezüge beurlaubten oder freigestellten (§ 160 BDG 1979) Universitätsprofessor oder
 - 2. als teilbeschäftigter Vertragsprofessor oder
@@ -2150,9 +2156,9 @@ Aufnahme
 - 5. in den Fällen des § 76 Abs. 2 Z 4 KUOG.
 (3) Das Dienstverhältnis ist in den Fällen des § 76 Abs. 2 Z 4 KUOG unbefristet, wenn die Bestellung zum Gastprofessor ohne zeitliche Begrenzung erfolgt ist.
 (4) (Anm.: aufgehoben durch BGBl. I Nr. 119/2002)
-(5) Personen, die weder die österreichische Staatsbürgerschaft noch die Staatsangehörigkeit eines vom § 3 Abs. 1 Z 1 lit. b erfaßten Landes besitzen, können mit Zustimmung des für die Angelegenheiten der Universitäten und Universitäten der Künste zuständigen Bundesministers aufgenommen werden.
+(5) Personen, die weder die österreichische Staatsbürgerschaft noch die Staatsangehörigkeit eines vom § 3 Abs. 1 Z 1 lit. b erfaßten Landes besitzen, können mit Zustimmung des für die Angelegenheiten der Universitäten zuständigen Bundesministers aufgenommen werden.
 (6) Auf Vertragsprofessoren sind die §§ 155 bis 160a, 165 und 167 sowie die Anlage 1 Z 19 BDG 1979 anzuwenden.
-(7) Auf Vertragsprofessoren ist der Abschnitt I mit Ausnahme der §§ 2b, 3 Abs. 2 und 3, 3b, 4 Abs. 4, 4a, 5a bis 6c, 10 bis 15, 19, 20, 22 Abs. 2 bis 4, 22a, 26, 27a Abs. 1 und 4 bis 7, 27d, 28b, 30 Abs. 5 und 6 sowie § 36 insoweit anzuwenden, als sich aus den folgenden Bestimmungen nicht anderes ergibt.
+(7) Auf Vertragsprofessoren ist der Abschnitt I mit Ausnahme der §§ 3 Abs. 2 und 3, 3b, 4 Abs. 4, 4a, 5a bis 6c, 10 bis 15, 19, 20, 22 Abs. 2 bis 4, 22a, 26, 27a Abs. 1 und 4 bis 8 und 10, 27c, 28b, 30 Abs. 5 und 6 sowie § 36 insoweit anzuwenden, als sich aus den folgenden Bestimmungen nicht anderes ergibt.
 (8) Aufnahmen gemäß Abs. 2 mit Wirksamkeit nach dem 30. September 2001 sind unzulässig.
 
 ## § 57a
