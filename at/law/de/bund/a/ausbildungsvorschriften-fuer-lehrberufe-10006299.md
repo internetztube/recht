@@ -45,6 +45,163 @@ language_status: "official"
 **(Anm.: aus BGBl. Nr. 291/1979, zu BGBl. Nr. 171/1972)**
 Die Bestimmungen der Artikel I bis XVI (Anm.: jeder Artikel der Sammelnovelle BGBl. Nr. 291/1979 ändert die Ausbildungsvorschriften bzw. das Lehrberufsbild eines oder mehrerer Lehrberufe) sind auf die Fälle der gleichzeitigen Ausbildung eines Lehrlings in zwei Lehrberufen sinngemäß mit der Maßgabe anzuwenden, daß dem Lehrling die Inhalte der jeweils in Betracht kommenden beiden Berufsbilder in der in diesen Berufsbildern festgelegten zeitlichen Reihenfolge und unter Bedachtnahme auf die sich in solchen Fällen gemäß § 6 Abs. 2 des Berufsausbildungsgesetzes ergebende Lehrzeitdauer vermittelt werden.
 
+## Anl. 1
+<!-- {"label":"Anl. 1","id":"NOR12072373","since":"1979-07-01"} -->
+
+Anlage 1
+------------
+Ausbildungsvorschriften
+für den Lehrberuf Betriebselektriker
+Berufsbild
+--------------------------------------------------------------------
+1. Lehrjahr ! 2. Lehrjahr ! 3. Lehrjahr ! 4. Lehrjahr
+--------------------------------------------------------------------
+Handhaben und Instandhalten der zu verwendenden Werkzeuge,
+Arbeitsbehelfe, Maschinen, Geräte und Vorrichtungen
+--------------------------------------------------------------------
+Kenntnis der Werk- und Hilfsstoffe, ihrer Eigenschaften,
+Verwendungs- und Bearbeitungsmöglichkeiten
+--------------------------------------------------------------------
+Messen ! Messen ! - ! -
+----------------!----------------!-----------------!----------------
+Anreißen ! Anreißen ! - ! -
+----------------!----------------!-----------------!----------------
+Stempeln ! - ! - ! -
+----------------!----------------!-----------------!----------------
+Feilen ! Feilen ! - ! -
+----------------!----------------!-----------------!----------------
+Schärfen ! Schärfen ! - ! -
+----------------!----------------!-----------------!----------------
+- ! Trennschleifen ! - ! -
+----------------!----------------!-----------------!----------------
+Meißeln ! - ! - ! -
+----------------!----------------!-----------------!----------------
+Sägen ! - ! - ! -
+----------------!----------------!-----------------!----------------
+Bohren und ! Bohren und ! - ! -
+Senken ! Senken ! !
+----------------!----------------!-----------------!----------------
+Reiben ! Reiben ! - ! -
+----------------!----------------!-----------------!----------------
+Passen ! Passen ! - ! -
+----------------!----------------!-----------------!----------------
+Gewindeschneiden! Gewinde- ! - ! -
+von Hand ! schneiden ! !
+----------------!----------------!-----------------!----------------
+Richten und ! Richten und ! - ! -
+Biegen ! Biegen ! !
+----------------!----------------!-----------------!----------------
+Nieten ! - ! - ! -
+----------------!----------------!-----------------!----------------
+- ! Kleben ! - ! -
+----------------!----------------!-----------------!----------------
+Weichlöten ! Weich- und ! Hartlöten ! -
+! Hartlöten ! !
+----------------!----------------------------------!----------------
+- ! Gasschmelzschweißen ohne Zwangs- ! -
+! lage !
+----------------!----------------------------------!----------------
+Warmbehandeln ! - ! - ! -
+----------------!----------------------------------!----------------
+- ! Elektroschweißen ohne Zwangslage ! -
+----------------!----------------------------------!----------------
+- ! - ! Schutzgas- ! -
+! ! schweißen !
+----------------!----------------!-----------------!----------------
+- ! Einfaches ! Einfaches ! -
+! Drehen ! Drehen !
+----------------!----------------!-----------------!----------------
+- ! Einfaches ! Einfaches ! -
+! Fräsen ! Fräsen !
+----------------!----------------------------------!----------------
+Zurichten von ! Zurichten und Verlegen von ! -
+blanken und ! blanken und isolierten Leitungen !
+isolierten ! !
+Leitungen ! !
+----------------!----------------------------------!----------------
+- ! Isolieren ! - ! -
+----------------!---------------------------------------------------
+- ! Messen elektrischer Größen
+----------------!---------------------------------------------------
+- ! Aufstellen und Anschließen elektrischer Maschinen
+! und Geräte nach Anleitung und Plänen
+----------------!---------------------------------------------------
+- ! Aufsuchen von ! Aufsuchen und Beseitigen von
+! Fehlern in ! Fehlern in elektrischen Anlagen
+! elektrischen !
+! Anlagen !
+----------------!---------------------------------------------------
+Anwenden der ! Anwenden und Überprüfen der elektrischen und
+mechanischen ! mechanischen Schutzmaßnahmen
+Schutzmaßnahmen !
+----------------!---------------------------------------------------
+- ! Ausbauen, Zerlegen und Zusammenbauen von
+! elektrischen Maschinen und Geräten
+----------------!---------------------------------------------------
+- ! Anfertigen von Ersatzteilen
+----------------!---------------------------------------------------
+- ! Herstellen von Kabelverbindungen (Muffen)
+----------------!---------------------------------------------------
+- ! Schalten nach Schaltplänen
+----------------!---------------------------------------------------
+Lesen von Werk- ! Lesen von Werkzeichnungen, Montage-, Stromlauf-
+zeichnungen ! und Schaltplänen
+----------------!---------------------------------------------------
+Anfertigen von ! Anfertigen von Montage- und Schaltskizzen
+einfachen !
+Skizzen !
+----------------!---------------------------------------------------
+- ! Grundkenntnisse! - ! -
+! der Wicklungen ! !
+----------------!---------------------------------------------------
+- ! Grundkenntnisse der Pneumatik und Hydraulik
+----------------!---------------------------------------------------
+- ! - ! Grundkenntnisse elektronischer
+! ! Bauteile und Schaltungen
+----------------!----------------!----------------------------------
+- ! - ! Grundkenntnisse von Steuer- und
+! ! Regelvorgängen auch in Verbindung
+! ! mit elektronischen Systemen
+--------------------------------------------------------------------
+Kenntnis der elektrotechnischen Sicherheitsvorschriften (ÖVE-
+Vorschriften, Technischen Anschlußbestimmungen)
+--------------------------------------------------------------------
+Kenntnis der sonstigen in Betracht kommenden Vorschriften zum
+Schutze des Lebens und der Gesundheit
+--------------------------------------------------------------------
+Kenntnis der sich aus dem Lehrvertrag ergebenden Verpflichtungen
+(§§ 9 und 10 Berufsausbildungsgesetz)
+--------------------------------------------------------------------
+Grundkenntnisse der aushangpflichtigen arbeitsrechtlichen
+Vorschriften
+--------------------------------------------------------------------
+Die angeführten Fertigkeiten und Kenntnisse sind dem Lehrling spätestens in dem jeweils angegebenen Lehrjahr beginnend derart zu vermitteln, daß sie nach einer Einführung erweitert und vertieft und schließlich in der betrieblichen Praxis zur Anwendung gebracht werden.
+Verhältniszahlen
+Gemäß § 8 Abs. 3 lit. a Berufsausbildungsgesetz
+1 fachlich einschlägig ausgebildete Person 2 Lehrlinge
+2 fachlich einschlägig ausgebildete Personen 3 Lehrlinge
+3 fachlich einschlägig ausgebildete Personen 4 Lehrlinge
+4 fachlich einschlägig ausgebildete Personen 5 Lehrlinge
+5 fachlich einschlägig ausgebildete Personen 6 Lehrlinge
+von der 6. bis 50.
+fachlich einschlägig ausgebildeten Person für jede Person
+1 weiterer Lehrling
+von der 51. bis 102.
+fachlich einschlägig ausgebildeten Person für je 3 fachlich
+einschlägig ausgebildete Personen 1 weiterer Lehrling
+ab der 103.
+fachlich einschlägig ausgebildeten Person für je 5 fachlich
+einschlägig ausgebildete Personen 1 weiterer Lehrling
+Auf die Höchstzahl sind Lehrlinge in den letzten 7 Monaten ihrer Lehrzeit nicht zu zählen; ebenso nicht Lehrlinge, denen unter Anwendung der §§ 28 und 29 Berufsausbildungsgesetz mindestens zwei Lehrjahre ersetzt wurden.
+Auf die Zahl der fachlich einschlägig ausgebildeten Personen sind Personen nicht anzurechnen, die nur vorübergehend oder aushilfsweise im Betrieb beschäftigt sind.
+Werden in einem Betrieb in mehreren Lehrberufen Lehrlinge ausgebildet, sind jene Personen, die als fachlich einschlägig ausgebildet für mehr als einen Lehrberuf gelten, nur jeweils bei der Verhältniszahl eines dieser Lehrberufe anzurechnen; wenn jedoch nur eine einzige im Betrieb beschäftigte Person, die die erforderlichen fachlichen Kenntnisse zur Ausbildung für mehrere Lehrberufe besitzt, Lehrlinge in diesen Lehrberufen ausbilden soll, dürfen - unter Bedachtnahme auf die für die einzelnen Lehrberufe geltenden Höchstzahlen - insgesamt nicht mehr als 3 Lehrlinge ausgebildet werden.
+Besitzt ein Ausbilder die erforderlichen Fachkenntnisse zur Ausbildung in mehreren Lehrberufen, so wird er der Ermittlung der Verhältniszahl jeweils in den Lehrberufen zugrunde gelegt, in denen er Lehrlinge ausbilden soll.
+Gemäß § 8 Abs. 3 lit. b Berufsausbildungsgesetz
+Sofern Ausbilder bestellt wurden, die nicht ausschließlich mit Ausbildungsaufgaben betraut sind, auf je 5 Lehrlinge zumindest 1 Ausbilder.
+Sofern Ausbilder bestellt wurden, die ausschließlich mit Ausbildungsaufgaben betraut sind, auf je 15 Lehrlinge zumindest 1 Ausbilder.
+Die Zahl der Lehrlinge darf jedoch die sich aus der Verhältniszahl nach § 8 Abs. 3 lit. a Berufsausbildungsgesetz ergebende Zahl der Lehrlinge nicht überschreiten.
+Besitzt ein Ausbilder die fachliche Eignung zur Ausbildung in mehreren Lehrberufen, so darf er - unter Beachtung der für die einzelnen Lehrberufe geltenden Höchstzahlen - insgesamt höchstens so viele Lehrlinge ausbilden, als der Verhältniszahl in jenem dieser Lehrberufe entspricht, dessen Ausbildungsvorschrift die höchste Verhältniszahl im Sinne des § 8 Abs. 3 lit. b Berufsausbildungsgesetz vorsieht.
+
 ## Anl. 5
 <!-- {"label":"Anl. 5","id":"NOR12072374","since":"1979-07-01"} -->
 
@@ -125,6 +282,205 @@ Sofern Ausbilder bestellt wurden, die ausschließlich mit Ausbildungsaufgaben be
 **Anlage 8**
 **Ausbildungsvorschriften für den Lehrberuf Karosseriespengler**
 (Anm.: aufgehoben durch V BGBl. Nr. 291/1979)
+
+## Anl. 9
+<!-- {"label":"Anl. 9","id":"NOR12072377","since":"1979-07-01"} -->
+
+Anlage 9
+------------
+Ausbildungsvorschriften
+für den Lehrberuf Kraftfahrzeugmechaniker
+Berufsbild
+-------------------------------------------------------------------
+1. Lehrjahr ! 2. Lehrjahr ! 3. Lehrjahr ! 4. Lehrjahr
+-------------------------------------------------------------------
+Handhaben und Instandhalten der zu verwendenden Werkzeuge,
+Maschinen, Vorrichtungen, Einrichtungen, Arbeitsbehelfe, Meßgeräte,
+Prüfeinrichtungen und Testgeräte
+--------------------------------------------------------------------
+Kenntnis der Werk- und Hilfsstoffe, ihrer Eigenschaften, Ver-
+wendungs- und Bearbeitungsmöglichkeiten
+--------------------------------------------------------------------
+Messen ! Messen ! Messen ! Messen
+----------------!----------------!-----------------!----------------
+Anreißen ! Anreißen ! - ! -
+----------------!----------------!-----------------!----------------
+Feilen ! - ! - ! -
+----------------!----------------!-----------------!----------------
+Sägen ! - ! - ! -
+----------------!----------------!-----------------!----------------
+Meißeln ! - ! - ! -
+----------------!----------------!-----------------!----------------
+Biegen ! - ! - ! -
+----------------!----------------!-----------------!----------------
+Schneiden mit ! Schneiden mit ! - ! -
+Schere ! Schere ! !
+----------------!----------------!-----------------!----------------
+Bohren ! Bohren ! - ! -
+----------------!----------------!-----------------!----------------
+Senken ! Senken ! - ! -
+----------------!----------------!-----------------!----------------
+Reiben ! Reiben ! - ! -
+----------------!----------------!-----------------!----------------
+Nieten ! - ! - ! -
+----------------!----------------!-----------------!----------------
+Gewindeschneiden! Gewinde- ! - ! -
+von Hand ! schneiden ! !
+----------------!----------------!-----------------!----------------
+Weichlöten ! Weich- und ! Hartlöten ! -
+! Hartlöten ! !
+----------------!----------------!-----------------!----------------
+Schleifen ! Trennschleifen ! - ! -
+----------------!----------------!-----------------!----------------
+- ! Gasschmelz- ! Gasschmelz- ! -
+! schweißen ! schweißen !
+! ohne Zwangs- ! !
+! lage ! !
+----------------!----------------!-----------------!----------------
+- ! - ! Schutzgas- ! -
+! ! schweißen !
+----------------!----------------!-----------------!----------------
+- ! Brennschneiden ! - ! -
+----------------!----------------!-----------------!----------------
+- ! Elektro- ! Elektro- ! -
+! schweißen ohne ! schweißen ohne !
+! Zwangslage ! Zwangslage !
+----------------!----------------!-----------------!----------------
+Kenntnis von ! Wartungsaufga- ! - ! -
+Wartungsaufgaben! ben an Rahmen, ! !
+! an der Karos- ! !
+! serie, an Aus- ! !
+! puffanlagen, ! !
+! Batterie-, ! !
+! Zünd- und ! !
+! Lichtanlagen, ! !
+! Filtern; Öl- ! !
+! wechsel, Ab- ! !
+! schmieren ! !
+----------------!----------------!-----------------!----------------
+- ! Beseitigen von ! - ! -
+! Korrosions- ! !
+! schäden ! !
+----------------!----------------!-----------------!----------------
+Einführung in ! Fehlerfest- ! Fehler- ! -
+die Fehlerfest- ! stellung ! beurteilung und !
+stellung ! ! -behebung !
+----------------!----------------!-----------------!----------------
+- ! Felgen- und ! Auswuchten von ! -
+! Reifenwartung ! Rädern !
+----------------!----------------!-----------------!----------------
+- ! Aus- und Einbau! - ! -
+! von Teilen und ! !
+! Aggregaten ! !
+----------------!----------------!-----------------!----------------
+- ! Warten und ! - ! -
+! Prüfen von ! !
+! Walzlagern ! !
+----------------!----------------!-----------------!----------------
+- ! Instandsetzen ! - ! -
+! von Kupplungen ! !
+----------------!----------------!-----------------!----------------
+- ! Instandsetzen, ! - ! -
+! Warten und ! !
+! Prüfen von ! !
+! Zylinderköpfen ! !
+! und Ventilen ! !
+----------------!---------------------------------------------------
+- ! Demontieren, Montieren und Prüfen des Motors
+! einschließlich der Kolben, der Lager, der
+! Kurbelwelle und der übrigen Motortriebwerksteile,
+! Aggregate sowie Wartung der Aggregate
+----------------!---------------------------------------------------
+- ! Aus- und Einbau! - ! -
+! elektrischer ! !
+! Aggregate ein- ! !
+! schließlich der! !
+! Zündanlage ! !
+----------------!----------------!-----------------!----------------
+- ! - ! Einstellen von ! -
+! ! Getrieben, Stoß-!
+! ! dämpfern und !
+! ! Achsschenkeln !
+----------------!----------------!-----------------!----------------
+- ! - ! Mechanische und ! -
+! ! optische Ver- !
+! ! messung der !
+! ! Lenkgeometrie !
+----------------!----------------!-----------------!----------------
+- ! - ! Einstellen von ! -
+! ! Scheinwerfern, !
+! ! Richtungs- und !
+! ! Warnblinkanlagen!
+----------------!----------------!----------------------------------
+- ! Aus- und Einbau! Prüfen und Instandsetzen von
+! und Erneuerung ! Bremsanlagen
+! von !
+! Bremsbelägen !
+----------------!----------------!----------------------------------
+- ! Lesen von ! Lesen von ! -
+! Fertigungs- ! Fertigungs- !
+! zeichnungen und! zeichnungen und !
+! Funktions- ! Funktions- !
+! schemen ! schemen !
+----------------!----------------!----------------------------------
+- ! Kenntnis von ! Kenntnis der Benzineinspritzungen
+! Einspritz- !
+! pumpen !
+----------------!----------------!----------------------------------
+- ! - ! Kenntnis von ! -
+! ! halb- und voll- !
+! ! automatischen !
+! ! Getrieben !
+----------------!----------------------------------!----------------
+- ! Grundkenntnisse der Blech- ! -
+! bearbeitung mit Lackierung !
+----------------!----------------------------------!----------------
+- ! Grundkenntnisse der Fahrzeug- ! -
+! konstruktion !
+--------------------------------------------------------------------
+Kenntnis der Teil- und Gesamtfunktion von Motoren, Fahrgestell,
+Karosserien, elektrischen Einrichtungen, Bremsfunktionen,
+Aggregaten, Einzelteilen
+--------------------------------------------------------------------
+Grundkenntnisse der kraftfahrzeugtechnischen Bestimmungen
+--------------------------------------------------------------------
+Grundkenntnisse der sich aus dem Lehrvertrag ergebenden
+Verpflichtungen (§§ 9 und 10 Berufsausbildungsgesetz)
+--------------------------------------------------------------------
+Kenntnis der einschlägigen Sicherheitsvorschriften sowie der
+jeweiligen in Betracht kommenden Vorschriften zum Schutze des Lebens
+und der Gesundheit
+--------------------------------------------------------------------
+Grundkenntnisse der aushangpflichtigen arbeitsrechtlichen
+Vorschriften
+--------------------------------------------------------------------
+Die angeführten Fertigkeiten und Kenntnisse sind dem Lehrling spätestens in dem jeweils angegebenen Lehrjahr beginnend derart zu vermitteln, daß sie nach einer Einführung erweitert und vertieft und schließlich in der betrieblichen Praxis zur Anwendung gebracht werden.
+Verhältniszahlen
+Gemäß § 8 Abs. 3 lit. a Berufsausbildungsgesetz
+1 fachlich einschlägig ausgebildete Person 2 Lehrlinge
+2 fachlich einschlägig ausgebildete Personen 3 Lehrlinge
+3 fachlich einschlägig ausgebildete Personen 4 Lehrlinge
+4 fachlich einschlägig ausgebildete Personen 5 Lehrlinge
+5 fachlich einschlägig ausgebildete Personen 6 Lehrlinge
+von der 6. bis 50.
+fachlich einschlägig ausgebildeten Person für jede Person
+1 weiterer Lehrling
+von der 51. bis 102.
+fachlich einschlägig ausgebildeten Person für je 3 fachlich
+einschlägig ausgebildete Personen 1 weiterer Lehrling
+ab der 103.
+fachlich einschlägig ausgebildeten Person für je 5 fachlich
+einschlägig ausgebildete Personen 1 weiterer Lehrling
+Auf die Höchstzahl sind Lehrlinge in den letzten 7 Monaten ihrer Lehrzeit nicht zu zählen; ebenso nicht Lehrlinge, denen unter Anwendung der §§ 28 und 29 Berufsausbildungsgesetz mindestens zwei Lehrjahre ersetzt wurden.
+Auf die Zahl der fachlich einschlägig ausgebildeten Personen sind Personen nicht anzurechnen, die nur vorübergehend oder aushilfsweise im Betrieb beschäftigt sind.
+Werden in einem Betrieb in mehreren Lehrberufen Lehrlinge ausgebildet, sind jene Personen, die als fachlich einschlägig ausgebildet für mehr als einen Lehrberuf gelten, nur jeweils bei der Verhältniszahl eines dieser Lehrberufe anzurechnen; wenn jedoch nur eine einzige im Betrieb beschäftigte Person, die die erforderlichen fachlichen Kenntnisse zur Ausbildung für mehrere Lehrberufe besitzt, Lehrlinge in diesen Lehrberufen ausbilden soll, dürfen - unter Bedachtnahme auf die für die einzelnen Lehrberufe geltenden Höchstzahlen - insgesamt nicht mehr als 3 Lehrlinge ausgebildet werden.
+Besitzt ein Ausbilder die erforderlichen Fachkenntnisse zur Ausbildung in mehreren Lehrberufen, so wird er der Ermittlung der Verhältniszahl jeweils in den Lehrberufen zugrunde gelegt, in denen er Lehrlinge ausbilden soll.
+Gemäß § 8 Abs. 3 lit. b Berufsausbildungsgesetz
+Sofern Ausbilder bestellt wurden, die nicht ausschließlich mit Ausbildungsaufgaben betraut sind, auf je 5 Lehrlinge zumindest 1 Ausbilder.
+Sofern Ausbilder bestellt wurden, die ausschließlich mit Ausbildungsaufgaben betraut sind, auf je 18 Lehrlinge zumindest 1 Ausbilder.
+Die Zahl der Lehrlinge darf jedoch die sich aus der Verhältniszahl nach § 8 Abs. 3 lit. a Berufsausbildungsgesetz ergebende Zahl der Lehrlinge nicht überschreiten.
+Besitzt ein Ausbilder die fachliche Eignung zur Ausbildung in mehreren Lehrberufen, so darf er - unter Beachtung der für die einzelnen Lehrberufe geltenden Höchstzahlen - insgesamt höchstens so viele Lehrlinge ausbilden, als der Verhältniszahl in jenem dieser Lehrberufe entspricht, dessen Ausbildungsvorschrift die höchste Verhältniszahl im Sinne des § 8 Abs. 3 lit. b Berufsausbildungsgesetz vorsieht.
+Fehlerfeststellung, Fehlerbeurteilung, Fehlerbehebung, Felgenwartung, Stoßdämpfer, Vermessung, Richtungsblinkanlage, Bremsbelag, Funktionsschema, Fertigungszeichnung, Einspritzpumpe, Blechbearbeitung, Fahrzeugkonstruktion, Teilfunktion
 
 ## Anl. 14
 <!-- {"label":"Anl. 14","id":"NOR12072378","since":"1979-07-01","amended_by":"BGBl. Nr. 291/1979"} -->
@@ -266,6 +622,176 @@ Sofern Ausbilder bestellt wurden, die nicht ausschließlich mit Ausbildungsaufga
 Sofern Ausbilder bestellt wurden, die ausschließlich mit Ausbildungsaufgaben betraut sind, auf je 15 Lehrlinge zumindest 1 Ausbilder.
 Die Zahl der Lehrlinge darf jedoch die sich aus der Verhältniszahl nach § 8 Abs. 3 lit. a Berufsausbildungsgesetz ergebende Zahl der Lehrlinge nicht überschreiten.
 Besitzt ein Ausbilder die fachliche Eignung zur Ausbildung in mehreren Lehrberufen, so darf er - unter Beachtung der für die einzelnen Lehrberufe geltenden Höchstzahlen - insgesamt höchstens so viele Lehrlinge ausbilden, als der Verhältniszahl in jenem dieser Lehrberufe entspricht, dessen Ausbildungsvorschrift die höchste Verhältniszahl im Sinne des § 8 Abs. 3 lit. b Berufsausbildungsgesetz vorsieht.
+
+## Anl. 15
+<!-- {"label":"Anl. 15","id":"NOR12072379","since":"1979-07-01"} -->
+
+Anlage 15
+-------------
+Ausbildungsvorschriften
+für den Lehrberuf Starkstrommonteur
+Berufsbild
+-------------------------------------------------------------------
+1. Lehrjahr ! 2. Lehrjahr ! 3. Lehrjahr ! 4. Lehrjahr
+-------------------------------------------------------------------
+Handhaben und Instandhalten der zu verwendenden Einrichtungen,
+Werkzeuge, Maschinen und Arbeitsbehelfe
+--------------------------------------------------------------------
+Kenntnis der Werk- und Hilfsstoffe, ihrer Eigenschaften, Ver-
+wendungs- und Bearbeitungsmöglichkeiten
+--------------------------------------------------------------------
+Messen ! Messen ! - ! -
+----------------!----------------!-----------------!----------------
+Anreißen ! Anreißen ! - ! -
+----------------!----------------!-----------------!----------------
+Stempeln ! - ! - ! -
+----------------!----------------!-----------------!----------------
+Feilen ! Feilen ! - ! -
+----------------!----------------!-----------------!----------------
+Schärfen ! Schärfen ! - ! -
+----------------!----------------!-----------------!----------------
+Meißeln ! - ! - ! -
+----------------!----------------!-----------------!----------------
+Sägen ! Sägen ! - ! -
+----------------!----------------!-----------------!----------------
+- ! Trennen ! - ! -
+----------------!----------------!-----------------!----------------
+Bohren ! Bohren ! - ! -
+----------------!----------------!-----------------!----------------
+Senken ! - ! - ! -
+----------------!----------------!-----------------!----------------
+Gewinde- ! Gewinde- ! - ! -
+schneiden von ! schneiden mit ! !
+Hand ! Maschine ! !
+----------------!----------------!-----------------!----------------
+Richten und ! Richten und ! - ! -
+Biegen ! Biegen ! !
+----------------!----------------!-----------------!----------------
+- ! Herstellen von ! - ! -
+! Schraubver- ! !
+! bindungen ! !
+----------------!----------------!-----------------!----------------
+Nieten ! - ! - ! -
+----------------!----------------!-----------------!----------------
+- ! Kleben ! Kleben ! -
+----------------!----------------!-----------------!----------------
+Weichlöten ! Weich- und ! Hartlöten ! -
+! Hartlöten ! !
+----------------!----------------!-----------------!----------------
+- ! Verzinnen ! Verzinnen ! -
+----------------!----------------!-----------------!----------------
+Einfaches Warm- ! Härten ! - ! -
+behandeln ! ! !
+----------------!----------------!-----------------!----------------
+- ! Einfaches ! - ! -
+! Schmieden ! !
+----------------!----------------!-----------------!----------------
+Einfache Blech- ! Blech- ! Blech- ! -
+bearbeitung ! bearbeitung ! bearbeitung !
+----------------!----------------!-----------------!----------------
+- ! Einfaches ! Elektro- und ! Elektro- und
+! Elektro- und ! Gasschmelz- ! Gasschmelz-
+! Gasschmelz- ! schweißen ! schweißen
+! schweißen ! !
+----------------!----------------!-----------------!----------------
+- ! - ! Schutzgas- ! Schutzgas-
+! ! schweißen ! schweißen
+----------------!----------------!-----------------!----------------
+- ! Einfaches ! - ! -
+! Längs- und ! !
+! Plandrehen ! !
+----------------!----------------!-----------------!----------------
+- ! Einfaches ! - ! -
+! Fräsen ! !
+----------------!----------------!-----------------!----------------
+- ! Anfertigen ! Anfertigen von ! -
+! einfacher ! Vorrichtungen !
+! Vorrichtungen ! !
+----------------!----------------!-----------------!----------------
+Zurichten von ! Verlegen und ! Verlegen und ! Verlegen und
+blanken und ! Anschließen ! Anschließen ! Anschließen
+isolierten ! von blanken und! von blanken und ! von blanken und
+Leitungen ! isolierten ! isolierten ! isolierten
+! Leitungen ! Leitungen ! Leitungen
+----------------!---------------------------------------------------
+- ! Herstellen von Kabelendverschlüssen und
+! Kabelmuffen
+--------------------------------------------------------------------
+Aufstellen, Anschließen und Inbetriebsetzen von elektrischen
+Maschinen und Geräten nach Anleitungen und Plänen
+--------------------------------------------------------------------
+- ! Aufsuchen von ! Beseitigen von Fehlern
+! elektrischen ! elektrischer und mechanischer Art
+! und mechani- !
+! schen Feldern !
+----------------!---------------------------------------------------
+- ! Anwenden der elektrischen und mechanischen
+! Schutzmaßnahmen
+----------------!---------------------------------------------------
+- ! Messen elektrischer und mechanischer Größen
+----------------!---------------------------------------------------
+Lesen von ! Lesen von ! Lesen von Fertigungszeichnungen,
+einfachen ! Fertigungs- ! Schalt- (Stromlauf-) und
+Fertigungs- ! zeichnungen ! Bauplänen
+zeichnungen ! und einfachen !
+! Schalt- (Strom-!
+! lauf)Plänen !
+----------------!----------------!----------------------------------
+Anfertigen ein- ! Anfertigen ! Anfertigen von Schalt- und
+facher Skizzen ! einfacher ! Leitungsplänen
+mechanischer ! Schalt- und !
+Teile ! Leitungspläne !
+----------------!---------------------------------------------------
+- ! Grundkenntnisse über Wickelungen
+----------------!---------------------------------------------------
+- ! Grundkenntnisse der Zusammen- ! -
+! hänge in der Nieder- und !
+! Hochfrequenz-Technik !
+----------------!---------------------------------------------------
+- ! - ! Kenntnis der Zusammenhänge der
+! ! Nieder- und Hochfrequenz-Technik
+! ! zum Verständnis von Steuer- und
+! ! Regelvorgängen in Verbindung mit
+! ! elektronischen Systemen
+--------------------------------------------------------------------
+Kenntnis der einschlägigen Sicherheitsvorschriften sowie der
+sonstigen in Betracht kommenden Vorschriften zum Schutze des Lebens
+und der Gesundheit, insbesondere der ÖVE-Vorschriften und der
+jeweiligen technischen Anschlußbestimmungen
+--------------------------------------------------------------------
+Grundkenntnisse der sich aus dem Lehrvertrag ergebenden
+Verpflichtungen (§§ 9 und 10 Berufsausbildungsgesetz)
+--------------------------------------------------------------------
+Grundkenntnisse der aushangpflichtigen arbeitsrechtlichen
+Vorschriften
+--------------------------------------------------------------------
+Die angeführten Fertigkeiten und Kenntnisse sind dem Lehrling spätestens in dem jeweils angegebenen Lehrjahr beginnend derart zu vermitteln, daß sie nach einer Einführung erweitert und vertieft und schließlich in der betrieblichen Praxis zur Anwendung gebracht werden.
+**Verhältniszahlen**
+Gemäß § 8 Abs. 3 lit. a Berufsausbildungsgesetz
+1 fachlich einschlägig ausgebildete Person 2 Lehrlinge
+2 fachlich einschlägig ausgebildete Personen 3 Lehrlinge
+3 fachlich einschlägig ausgebildete Personen 4 Lehrlinge
+4 fachlich einschlägig ausgebildete Personen 5 Lehrlinge
+5 fachlich einschlägig ausgebildete Personen 6 Lehrlinge
+von der 6. bis 50.
+fachlich einschlägig ausgebildeten Person für jede Person
+1 weiterer Lehrling
+von der 51. bis 102.
+fachlich einschlägig ausgebildeten Person für je 3 fachlich
+einschlägig ausgebildete Personen 1 weiterer Lehrling
+ab der 103.
+fachlich einschlägig ausgebildeten Person für je 5 fachlich
+einschlägig ausgebildete Personen 1 weiterer Lehrling
+Auf die Höchstzahl sind Lehrlinge in den letzten 7 Monaten ihrer Lehrzeit nicht zu zählen; ebenso nicht Lehrlinge, denen unter Anwendung der §§ 28 und 29 Berufsausbildungsgesetz mindestens zwei Lehrjahre ersetzt wurden.
+Auf die Zahl der fachlich einschlägig ausgebildeten Personen sind Personen nicht anzurechnen, die nur vorübergehend oder aushilfsweise im Betrieb beschäftigt sind.
+Werden in einem Betrieb in mehreren Lehrberufen Lehrlinge ausgebildet, sind jene Personen, die als fachlich einschlägig ausgebildet für mehr als einen Lehrberuf gelten, nur jeweils bei der Verhältniszahl eines dieser Lehrberufe anzurechnen; wenn jedoch nur eine einzige im Betrieb beschäftigte Person, die die erforderlichen fachlichen Kenntnisse zur Ausbildung für mehrere Lehrberufe besitzt, Lehrlinge in diesen Lehrberufen ausbilden soll, dürfen - unter Bedachtnahme auf die für die einzelnen Lehrberufe geltenden Höchstzahlen - insgesamt nicht mehr als 3 Lehrlinge ausgebildet werden.
+Besitzt ein Ausbilder die erforderlichen Fachkenntnisse zur Ausbildung in mehreren Lehrberufen, so wird er der Ermittlung der Verhältniszahl jeweils in den Lehrberufen zugrunde gelegt, in denen er Lehrlinge ausbilden soll.
+Gemäß § 8 Abs. 3 lit. b Berufsausbildungsgesetz
+Sofern Ausbilder bestellt wurden, die nicht ausschließlich mit Ausbildungsaufgaben betraut sind, auf je 5 Lehrlinge zumindest 1 Ausbilder.
+Sofern Ausbilder bestellt wurden, die ausschließlich mit Ausbildungsaufgaben betraut sind, auf je 15 Lehrlinge zumindest 1 Ausbilder.
+Die Zahl der Lehrlinge darf jedoch die sich aus der Verhältniszahl nach § 8 Abs. 3 lit. a Berufsausbildungsgesetz ergebende Zahl der Lehrlinge nicht überschreiten.
+Besitzt ein Ausbilder die fachliche Eignung zur Ausbildung in mehreren Lehrberufen, so darf er - unter Beachtung der für die einzelnen Lehrberufe geltenden Höchstzahlen - insgesamt höchstens so viele Lehrlinge ausbilden, als der Verhältniszahl in jenem dieser Lehrberufe entspricht, dessen Ausbildungsvorschrift die höchste Verhältniszahl im Sinne des § 8 Abs. 3 lit. b Berufsausbildungsgesetz vorsieht.
+Niederfrequenz-Technik, Steuervorgang, ÖVE Vorschrift
 
 ## Anl. 16
 <!-- {"label":"Anl. 16","id":"NOR12072380","since":"1979-07-01","amended_by":"BGBl. Nr. 291/1979"} -->
