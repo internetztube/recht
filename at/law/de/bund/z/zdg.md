@@ -647,7 +647,6 @@ eingerichtet.
 - 3. den Jahresbericht nach § 54 Abs. 3 zu erstatten,
 - 4. Beschwerden nach § 37 zu behandeln und über die Erledigung Empfehlungen an den Bundesminister für Inneres zu beschließen sowie
 - 5. Gutachten nach § 4 Abs. 5 zu erstatten.
-- 6. Weiters hat sie über Berufungen gegen Straferkenntnisse der Bezirksverwaltungsbehörden in den Fällen der §§ 60 bis 69 zu entscheiden.
 (4) (Verfassungsbestimmung) Die Zivildienstkommission ist als Bundesbehörde errichtet. Ihre Mitglieder sind in Ausübung ihres Amtes an keine Weisungen gebunden.
 
 ## § 44
