@@ -181,6 +181,20 @@ Qualitätssicherung
 § 7a. (1) In Abteilungen und sonstigen Organisationseinheiten von Krankenanstalten, die als Universitätskliniken oder als Klinische Institute in Klinische Abteilungen gegliedert sind, kommt die Verantwortung für die zu erfüllenden ärztlichen Aufgaben nicht dem gemäß § 7 Abs. 4 mit der Führung der Abteilung bzw. sonstigen Organisationseinheit betrauten Arzt, sondern dem Leiter der Klinischen Abteilung zu.
 (2) In Gemeinsamen Einrichtungen von Kliniken und Instituten an Medizinischen Fakultäten, zu deren Aufgaben auch die Erbringung ärztlicher Leistungen gehört, kommt die Verantwortung für diese ärztlichen Aufgaben dem Vorstand der Gemeinsamen Einrichtung zu.
 
+## § 8
+<!-- {"label":"§ 8","id":"NOR12130349","since":"1997-01-01","amended_by":"BGBl. Nr. 751/1996"} -->
+
+§ 8. (1) Der ärztliche Dienst muß so eingerichtet sein, daß
+- 1. ärztliche Hilfe in der Anstalt jederzeit sofort erreichbar ist;
+- 2. in Zentralkrankenanstalten uneingeschränkt eine Anwesenheit von Fachärzten aller in Betracht kommenden Sonderfächer gegeben ist;
+- 3. in Schwerpunktkrankenanstalten jedenfalls in Abteilungen und Organisationseinheiten für Anästhesiologie und Intensivmedizin, Chirurgie, Innere Medizin, Frauenheilkunde und Geburtshilfe, Kinder- und Jugendheilkunde, Psychiatrie und Unfallchirurgie ein Facharzt des betreffenden Sonderfaches in der Anstalt dauernd anwesend ist; im übrigen kann im Nacht- sowie vorübergehend im Wochenend- und Feiertagsdienst von einer ständigen Anwesenheit von Fachärzten der sonst in Betracht kommenden Sonderfächer abgesehen werden, wenn statt dessen eine Rufbereitschaft eingerichtet ist;
+- 4. in Standardkrankenanstalten im Nacht- und Wochenend- und Feiertagsdienst jederzeit eine sofortige notfallmedizinische Versorgung durch einen in der Krankenanstalt anwesenden Facharzt aus den Sonderfächern Anästhesiologie und Intensivmedizin oder Chirurgie oder Innere Medizin oder Unfallchirurgie gewährleistet ist sowie eine Rufbereitschaft von Fachärzten der jeweiligen sonst in Betracht kommenden Sonderfächer gegeben ist; im übrigen müssen auch in Standardkrankenanstalten Fachärzte der in Betracht kommenden Sonderfächer in der Anstalt dauernd anwesend sein;
+- 5. in Krankenanstalten in der Betriebsform selbständiger Ambulatorien für physikalische Therapie, in denen keine Turnusärzte ausgebildet werden, kann anstelle einer dauernden ärztlichen Anwesenheit der ärztliche Dienst so organisiert sein, daß ärztliche Hilfe jederzeit erreichbar ist und durch regelmäßige tägliche Anwesenheiten die erforderliche Aufsicht über das in Betracht kommende Personal nach dem Krankenpflegegesetz, zuletzt geändert durch das Bundesgesetz BGBl. Nr. 872/1992, sowie nach dem Bundesgesetz über die Regelung der gehobenen medizinisch-technischen Dienste (MTD-Gesetz), BGBl. Nr. 460/1992 idF BGBl. Nr. 327/1996, gewährleistet ist;
+- 6. die in der Krankenanstalt tätigen Ärzte sich im erforderlichen Ausmaß fortbilden können;
+- 7. in Krankenanstalten bzw. Organisationseinheiten, die als Ausbildungsstätten oder Lehrambulatorien anerkannt sind, die Ausbildung der Turnusärzte gewährleistet ist.
+(2) Pfleglinge von Krankenanstalten dürfen nur nach den Grundsätzen und anerkannten Methoden der medizinischen Wissenschaft ärztlich behandelt werden.
+(3) Besondere Heilbehandlungen einschließlich operativer Eingriffe dürfen an einem Pflegling nur mit dessen Zustimmung, wenn aber der Pflegling das 18. Lebensjahr noch nicht zurückgelegt hat oder er mangels geistiger Reife oder Gesundheit die Notwendigkeit oder Zweckmäßigkeit der Behandlung nicht beurteilen kann, nur mit Zustimmung seines gesetzlichen Vertreters durchgeführt werden. Die Zustimmung ist nicht erforderlich, wenn die Behandlung so dringend notwendig ist, daß der mit der Einholung der Zustimmung des Pfleglings oder seines gesetzlichen Vertreters oder mit der Bestellung eines gesetzlichen Vertreters verbundene Aufschub das Leben gefährden würde oder mit der Gefahr einer schweren Schädigung der Gesundheit verbunden wäre. Über die Notwendigkeit und Dringlichkeit einer Behandlung entscheidet der ärztliche Leiter der Krankenanstalt oder der für die Leitung der betreffenden Anstaltsabteilung verantwortliche Arzt.
+
 ## § 8a
 <!-- {"label":"§ 8a","id":"NOR12130350","since":"1993-11-27","amended_by":"BGBl. Nr. 801/1993"} -->
 
@@ -488,16 +502,6 @@ Landesfonds
 (4) Die LKF-Gebühren, die Pflegegebühren und allfälligen Sondergebühren einer öffentlichen Krankenanstalt, die nicht von einer Gebietskörperschaft verwaltet wird, dürfen nicht niedriger sein als die LKF-Gebühren, die Pflege- und allfälligen Sondergebühren der nächstgelegenen von einer Gebietskörperschaft betriebenen öffentlichen Krankenanstalt mit gleichartigen oder annähernd gleichwertigen Einrichtungen, wie sie durch die Funktion dieser Krankenanstalt erforderlich sind. Die Feststellung der Gleichartigkeit oder annähernden Gleichwertigkeit obliegt der Landesregierung.
 (5) In den Fällen der Befundung oder Begutachtung gemäß § 22 Abs. 3 zweiter Halbsatz sind die LKF-Gebühren oder die Pflegegebühren von den Trägern der Sozialversicherung in voller Höhe zu entrichten.
 
-## § 28a
-<!-- {"label":"§ 28a","id":"NOR12130381","since":"1991-01-01","amended_by":"BGBl. Nr. 474/1995"} -->
-
-§ 28a. (1) Bei der Festsetzung der Höhe der Pflegegebührenersätze nach § 28 Abs. 12 ist die Schiedskommission an die mit Zustimmung des Bundesministers für Arbeit und Soziales festgesetzten Erhöhungssätze gemäß § 28 Abs. 5 bis 10 gebunden.
-(2) Entscheidungen der Landesregierung gemäß § 28 Abs. 3 über die Gleichartigkeit oder annähernde Gleichwertigkeit dürfen von der Schiedskommission nicht berücksichtigt werden, wenn die Feststellung der Gleichartigkeit oder annähernden Gleichwertigkeit
-- 1. Krankenanstalten betrifft, die nach dem Krankenanstaltenplan nicht ausdrücklich als gleichartig oder annähernd gleichwertig bezeichnet sind, oder
-- 2. Krankenanstalten betrifft, deren Ausstattung hinsichtlich der Zahl der Abteilungen, der Bettenzahl, des Personalstandes oder der medizinisch-technischen Geräte wesentliche Unterschiede aufweist, oder
-- 3. dazu führen würde, daß Krankenanstalten, die für Gebiete mit deutlich unterschiedlicher Größe und Bevölkerungszahl bestimmt sind (§ 33 Abs. 1), als gleichartig oder annähernd gleichwertig bezeichnet werden.
-(3) In den Fällen des Abs. 2 hat die Schiedskommission nach den von ihr angenommenen sachlichen Kriterien zu entscheiden.
-
 ## § 29
 <!-- {"label":"§ 29","id":"NOR12130383","since":"1996-12-31","amended_by":"BGBl. Nr. 751/1996"} -->
 
@@ -646,6 +650,22 @@ Hauptstück E.
 Gemeinsame Bestimmungen.
 § 42. Bewilligungen und Genehmigungen sowie deren Zurücknahme, ferner die Bestellung oder Abberufung leitender Ärzte, die die Landesbehörden auf Grund der einschlägigen Bestimmungen der Ausführungsgesetze der Länder zu diesem Teil dieses Bundesgesetzes erteilen beziehungsweise verfügen, sind dem Landeshauptmann unverzüglich bekanntzugeben. Bewilligungen und Genehmigungen sowie deren Zurücknahme sind überdies unverzüglich der Strukturkommission (§ 59d) bekanntzugeben.
 
+## § 43
+<!-- {"label":"§ 43","id":"NOR12130403","since":"1997-01-01","amended_by":"BGBl. Nr. 751/1996"} -->
+
+ZWEITER TEIL.
+Unmittelbar anwendbares Bundesrecht.
+Hauptstück A.
+Besondere Vorschriften für Universitätskliniken
+und für Bundes-Hebammenakademien.
+§ 43. (1) An Universitätskliniken, die Krankenabteilungen öffentlicher Krankenanstalten sind, dürfen ausnahmsweise auch Personen, die nicht anstaltsbedürftig oder sonst für die Aufnahme in die Krankenanstalt nicht geeignet sind, für Zwecke des Unterrichtes und der medizinischen Forschung aufgenommen und Pfleglinge länger verpflegt werden, als es nach den Bestimmungen dieses Bundesgesetzes zulässig ist.
+(2) Die Bestimmungen des Abs. 1 sind sinngemäß auch auf die für den Unterricht an Bundes-Hebammenakademien bestimmten Krankenabteilungen öffentlicher Krankenanstalten anzuwenden.
+
+## § 44
+<!-- {"label":"§ 44","id":"NOR12130404","since":"1997-01-01","amended_by":"BGBl. Nr. 751/1996"} -->
+
+§ 44. Personen, die an Universitätskliniken oder an sonstigen Krankenanstalten, in denen klinischer Unterricht erteilt wird, oder an Bundes-Hebammenakademien behandelt werden, dürfen nur, soweit es ihrem Gesundheitszustand nicht abträglich ist und sie nicht ausdrücklich Widerspruch erhoben haben, für Unterrichtszwecke herangezogen werden.
+
 ## § 46
 <!-- {"label":"§ 46","id":"NOR12130406","since":"1993-11-27","amended_by":"BGBl. Nr. 801/1993"} -->
 
@@ -660,6 +680,13 @@ Gemeinsame Bestimmungen.
 **Besondere Vorschriften für Pflegegebührenforderungen.**
 (Anm.: § 47 aufgehoben durch BGBl. Nr. 282/1988)
 
+## § 48
+<!-- {"label":"§ 48","id":"NOR12130408","since":"1997-01-01","amended_by":"BGBl. Nr. 751/1996"} -->
+
+Übergang von Schadenersatzansprüchen an eine
+öffentliche Krankenanstalt.
+§ 48. Ist die Erkrankung, die zur Anstaltsbehandlung des Pfleglings geführt hat, auf ein Verschulden zurückzuführen, für das zufolge gesetzlicher Vorschriften ein Dritter haftet, geht der Schadenersatzanspruch, der aus dem Grunde des Heilungskostenersatzes entstanden ist, bis zur Höhe der noch unbeglichenen LKF-Gebühren oder Pflegegebühren auf den Rechtsträger der Krankenanstalt über.
+
 ## § 49
 <!-- {"label":"§ 49","id":"NOR12130409","since":"1991-01-01","amended_by":"BGBl. Nr. 157/1990"} -->
 
@@ -670,6 +697,182 @@ Gemeinsame Bestimmungen.
 <!-- {"label":"§ 50","id":"NOR12130410","since":"1993-11-27","amended_by":"BGBl. Nr. 801/1993"} -->
 
 § 50. Die Strafgerichte sind berechtigt, Personen, die sich in Untersuchungshaft befinden, zum Zwecke der Untersuchung und Beobachtung ihres Geisteszustandes in öffentliche Krankenanstalten für Psychiatrie höchstens für die Dauer der Untersuchungshaft, aber in keinem Falle für mehr als drei Monate einzuweisen. Die Rechtsträger dieser Krankenanstalten sind verpflichtet, die eingewiesenen Personen in die Krankenanstalt aufzunehmen, die erforderlichen Untersuchungen und Beobachtungen durchzuführen und dem Gerichte das Ergebnis unverzüglich zur Kenntnis zu bringen. Die von Strafgerichten eingewiesenen Personen müssen in jedem Falle wieder zum Strafgericht überstellt werden.
+
+## § 55
+<!-- {"label":"§ 55","id":"NOR12130274","since":"1997-01-01","amended_by":"BGBl. Nr. 751/1996"} -->
+
+§ 55. Der Bund ersetzt:
+- 1. die Mehrkosten, die sich bei der Errichtung, Ausgestaltung und Erweiterung der zugleich dem Unterricht an medizinischen Fakultäten oder an Bundes-Hebammenakademien dienenden öffentlichen Krankenanstalten aus den Bedürfnissen des Unterrichtes ergeben;
+- 2. die Mehrkosten, die sich beim Betriebe der unter Z. 1 genannten Krankenanstalten aus den Bedürfnissen des Unterrichtes ergeben;
+- 3. Pflegegebühren der allgemeinen Gebührenklasse oder die auf Grund der Unterbringung tatsächlich entstandenen Kosten für zu Unterrichtszwecken im Sinne des § 43 herangezogene Personen.
+
+## § 56
+<!-- {"label":"§ 56","id":"NOR12130416","since":"1997-01-01","amended_by":"BGBl. Nr. 751/1996"} -->
+
+§ 56. Die näheren Vorschriften über die im § 55 vorgesehenen Kostenersätze des Bundes werden bei Universitätskliniken vom Bundesminister für Wissenschaft und Forschung im Einvernehmen mit dem Bundesminister für Finanzen nach Anhörung der in Betracht kommenden Landesregierungen, bei Bundes-Hebammenakademien vom Bundeskanzler im Einvernehmen mit dem Bundesminister für Finanzen nach Anhörung der in Betracht kommenden Landesregierungen durch Verordnung bestimmt.
+
+## § 57
+<!-- {"label":"§ 57","id":"NOR12130417","since":"1997-01-01","amended_by":"BGBl. Nr. 751/1996"} -->
+
+Zweckzuschüsse des Bundes
+§ 57. (1) Der Bund hat den Ländern (Landesfonds) insgesamt jährlich die folgenden Zweckzuschüsse für die Finanzierung von öffentlichen Krankenanstalten gemäß § 2 Abs. 1 Z 1 und 2 mit Ausnahme der Pflegeabteilungen in öffentlichen Krankenanstalten für Psychiatrie und private Krankenanstalten der im § 2 Abs. 1 Z 1 bezeichneten Art, die gemäß § 16 gemeinnützig geführte Krankenanstalten sind, zu gewähren:
+- 1. Zweckzuschüsse in der Höhe von 1,416 vH des Aufkommens an der Umsatzsteuer im betreffenden Jahr nach Abzug des im § 7 Abs. 2 Z 2 des Finanzausgleichsgesetzes 1997 genannten Betrages;
+- 2. Zweckzuschüsse in der Höhe von 330 Millionen Schilling;
+- 3. Zweckzuschüsse in der Höhe von 1 250 Millionen Schilling.
+(2) Der Bund hat jährlich Mittel in der Höhe von 1 750 Millionen Schilling an den Strukturfonds (§ 59) zu leisten.
+
+## § 58
+<!-- {"label":"§ 58","id":"NOR12130418","since":"1997-01-01","amended_by":"BGBl. Nr. 751/1996"} -->
+
+§ 58. (1) Die Zweckzuschüsse gemäß § 57 Abs. 1 Z 1 und 2 sind auf die Länder (Landesfonds) nach folgendem Hundertsatzverhältnis aufzuteilen:
+Burgenland .............................. 2,572
+Kärnten ................................. 6,897
+Niederösterreich ........................ 14,451
+Oberösterreich .......................... 13,692
+Salzburg ................................ 6,429
+Steiermark .............................. 12,884
+Tirol ................................... 7,982
+Vorarlberg .............................. 3,717
+Wien .................................... 31,376
+(2) Der Zweckzuschuß gemäß § 57 Abs. 1 Z 1 ist mit Wirksamkeit 1. Jänner 1997 für das jeweilige Budgetjahr in monatlichen Vorschüssen, deren Höhe sich nach den Bestimmungen über die Berechnung der Vorschüsse auf die Ertragsanteile der Länder an der Umsatzsteuer richtet, an die Länder (Landesfonds) zu den gesetzlichen Terminen der Vorschußleistungen auf die Ertragsanteile der Länder an den gemeinschaftlichen Bundesabgaben zu überweisen. Die Zwischenabrechnung und die endgültige Abrechnung haben im Rahmen der Abrechnung der Vorschüsse auf die Ertragsanteile an den gemeinschaftlichen Bundesabgaben gemäß § 11 Abs. 1 FAG 1997, BGBl. Nr. 746/1996, zu erfolgen. Dabei entstehende Übergenüsse oder Guthaben der Länder (Landesfonds) sind auszugleichen.
+(3) Der Zweckzuschuß gemäß § 57 Abs. 1 Z 2 ist in vier gleich hohen Teilbeträgen jeweils am Ende eines jeden Kalenderviertels an die Länder (Landesfonds) zu überweisen.
+(4) Der Zweckzuschuß gemäß § 57 Abs. 1 Z 3 ist auf die Länder nach folgendem Hundertsatzverhältnis aufzuteilen:
+Burgenland .............................. 2,559
+Kärnten ................................. 6,867
+Niederösterreich ........................ 14,406
+Oberösterreich .......................... 13,677
+Salzburg ................................ 6,443
+Steiermark .............................. 12,869
+Tirol ................................... 8,006
+Vorarlberg .............................. 3,708
+Wien .................................... 31,465
+(5) Dieser Zweckzuschuß ist in vier gleich hohen Teilbeträgen jeweils am Ende eines jeden Kalenderviertels an die Länder (Landesfonds) zu überweisen.
+(6) Die Mittel gemäß § 57 Abs. 2 sind in vier gleich hohen Teilbeträgen jeweils am 15. April, 15. Juli, 15. Oktober und 15. Jänner des Folgejahres an den Strukturfonds zu überweisen.
+
+## § 59
+<!-- {"label":"§ 59","id":"NOR12130419","since":"1997-01-01","amended_by":"BGBl. Nr. 751/1996"} -->
+
+**Strukturfonds**
+§ 59. Zur Wahrnehmung der Aufgaben im Sinne der nachfolgenden Bestimmungen ist beim Bundesministerium für Gesundheit und Konsumentenschutz der Strukturfonds mit eigener Rechtspersönlichkeit einzurichten.
+
+## § 59a
+<!-- {"label":"§ 59a","id":"NOR12130420","since":"1997-01-01","amended_by":"BGBl. Nr. 751/1996"} -->
+
+§ 59a. Aufgaben des Strukturfonds sind insbesondere
+- 1. Weiterentwicklung des Gesundheitssystems,
+- 2. Weiterentwicklung der leistungsorientierten Vergütungssysteme unter Berücksichtigung aller Gesundheitsbereiche,
+- 3. Festlegung des zu einem Leistungsangebotsplan weiterentwickelten Österreichischen Krankenanstaltenplanes einschließlich des Großgeräteplanes im Einvernehmen mit den Ländern,
+- 4. Qualitätssicherung einschließlich der Überprüfung der der LKF-Bepunktung zugrundeliegenden Leistungen,
+- 5. Erlassung von Grundsätzen für die Verwendung von Mitteln für die Finanzierung von strukturverbessernden Maßnahmen auf Grundlage der Vereinbarung gemäß Art. 15a B-VG über die Reform des Gesundheitswesens und der Krankenanstaltenfinanzierung für die Jahre 1997 bis 2000,
+- 6. Festlegung des Ambulanz(leistungs)planes unter Berücksichtigung des niedergelassenen Bereiches im Einvernehmen mit den Ländern,
+- 7. Klärung überregionaler Fragen bei der Umsetzung des Österreichischen Krankenanstaltenplanes,
+- 8. Handhabung des Sanktionsmechanismus gemäß § 59d,
+- 9. Entscheidung über einen allfälligen Mehrbedarf an Mitteln zur Förderung des Transplantationswesens gemäß § 59c Abs. 1 Z 2.
+
+## § 59b
+<!-- {"label":"§ 59b","id":"NOR12130457","since":"1997-01-01"} -->
+
+§ 59b. Organe des Bundes und Beauftragte der Strukturkommission können in die Krankengeschichten und in die die Betriebsführung der Krankenanstalten betreffenden Unterlagen Einsicht nehmen sowie Erhebungen über die Betriebsorganisation und den Betriebsablauf der Krankenanstalten durchführen, soweit dies zur Wahrnehmung der diesen obliegenden Aufgaben erforderlich ist und sofern es sich um
+- 1. öffentliche Krankenanstalten gemäß § 2 Abs. 1 Z 1 und 2 oder
+- 2. private Krankenanstalten der in § 2 Abs. 1 Z 1 bezeichneten Art, die gemäß § 16 gemeinnützig geführt sind,
+handelt.
+
+## § 59c
+<!-- {"label":"§ 59c","id":"NOR12130458","since":"1997-01-01"} -->
+
+§ 59c. (1) Die Mittel des Strukturfonds gemäß § 57 Abs. 2 sind gemäß der nachfolgenden Bestimmungen aufzuteilen:
+- 1. Zunächst sind von den 1 750 Millionen Schilling jährlich Vorweganteile abzuziehen und folgendermaßen zu verteilen:
+  - a) 50 Millionen Schilling für das Bundesland (den Landesfonds) Oberösterreich;
+  - b) 60 Millionen Schilling für das Bundesland (den Landesfonds) Steiermark;
+  - c) 50 Millionen Schilling für das Bundesland (den Landesfonds) Tirol.
+- 2. Sodann sind von den verbleibenden 1 590 Millionen Schilling die Mittel zur Förderung des Transplantationswesens im Ausmaß von 30 Millionen Schilling jährlich, bei einem Mehrbedarf jedoch bis höchstens 40 Millionen Schilling jährlich, die Mittel für die Finanzierung von allgemeinen Planungskonzepten und Grundlagenarbeit im Ausmaß von 30 Millionen Schilling jährlich abzuziehen und vom Strukturfonds einzubehalten und gemäß § 59e und § 59f zu verwenden. Von dem sodann verbleibenden Betrag sind weiters allfällige für Anstaltspflege im Ausland aufzuwendende Mittel jährlich abzuziehen und gemäß Art. 27 Abs. 3 der Vereinbarung gemäß Art. 15a B-VG über die Reform des Gesundheitswesens und der Krankenanstaltenfinanzierung für die Jahre 1997 bis 2000 zu verwenden.
+- 3. Die nach dem Abzug gemäß Z 2 verbleibenden Mittel sind entsprechend der Volkszahl, die sich nach dem vom Österreichischen Statistischen Zentralamt auf Grund der ordentlichen Volkszählung 1991 festgestellten Ergebnis bestimmt, wobei die entsprechenden Hundertsätze auf drei Kommastellen kaufmännisch gerundet zu errechnen sind, den Ländern (Landesfonds) nach Maßgabe des § 59d zu überweisen.
+- 4. Im Ausmaß der Landesquoten gemäß Z 3 sind allenfalls in einem Rechnungsjahr nicht ausgeschöpfte Mittel zur Förderung des Transplantationswesens und für die Finanzierung von allgemeinen Planungskonzepten und Grundlagenarbeit den einzelnen Ländern (Landesfonds) zuzuteilen.
+(2) Die Mittel gemäß Abs. 1 Z 3 sind in vier gleich hohen Teilbeträgen jeweils am 20. April, 20. Juli, 20. Oktober und 20. Jänner, wobei die erste Rate am 20. April 1997 fällig ist, an die Länder (Landesfonds) zu überweisen, sofern die Voraussetzungen des § 59d erfüllt sind.
+
+## § 59d
+<!-- {"label":"§ 59d","id":"NOR12130459","since":"1997-01-01"} -->
+
+§ 59d. Bei maßgeblichen Verstößen gegen den Krankenanstaltenplan einschließlich des Großgeräteplanes und Verstößen gegen die Dokumentationspflicht auf Grund des Bundesgesetzes über die Dokumentation im Gesundheitswesen, BGBl. Nr. 745/1996, hat der Strukturfonds den entsprechenden Länderanteil aus den Mitteln gemäß § 57 Abs. 2 zurückzuhalten, bis der Landesfonds (das Land) Maßnahmen zur Herstellung des plan- bzw. gesetzeskonformen Zustandes gegenüber den Krankenanstalten eingeleitet hat.
+
+## § 59e
+<!-- {"label":"§ 59e","id":"NOR12130460","since":"1997-01-01"} -->
+
+§ 59e. Der Strukturfonds hat die Mittel zur Förderung des Transplantationswesens (§ 59c Abs. 1 Z 2) überregional an die Leistungserbringer für die Organgewinnung einschließlich der Vorbereitung und Transporte sowie für die HLA-A,B-Typisierung der zu registrierenden potentiellen Knochenmarkspender gemäß der nachfolgenden Bestimmungen zu verteilen:
+- 1. Organgewinnung:
+  - a) Für die Organgewinnung sind folgende Kostenersätze zu leisten:
+17 000 S ............................ Entnahmekosten Niere
+34 000 S ............................ Entnahmekosten Leber
+34 000 S ............................ Entnahmekosten Herz
+34 000 S ............................ Entnahmekosten Lunge
+8 500 S ............................ Transportkosten Niere
+26 500 S ............................ Transportkosten Leber
+26 500 S ............................ Transportkosten Herz
+26 500 S ............................ Transportkosten Lunge
+b) Die Kostenersätze gemäß lit. a sind jeweils an die
+Leistungserbringer (Kostenträger), welche die nachstehend
+angeführten Einzelleistungen im Verlaufe einer Explantation
+erbringen, im nachfolgenden Ausmaß zu verteilen:
+- Intensivbetreuung des Spenders und
+Laborbefundung .................................. 37,1%
+- Spezialdiagnostik (Ultraschall usw.) ............ 12,9%
+- Hirntoddiagnostik ............................... 3,2%
+- HLA-Bestimmung .................................. 19,4%
+- Organentnahme (operative Leistung) .............. 12,9%
+- Koordination und Organisation
+Transplantationskoordinator ..................... 6,5%
+- ÖBIG-Transplant ................................. 8,0%
+-------
+100,0%
+2. Knochenmarkspende (HLA-A,B-Typisierung):
+a) Für die Typisierung und Knochenmarkspenderbetreuung ist
+folgender Kostenersatz zu leisten:
+2 500 S .............................. HLA-A,B-Typisierung.
+  - b) Zusätzlich sind an die Organisation „Knochenmarkspende Österreich'' bzw. an einen allfälligen Rechtsnachfolger
+jährlich pro HLA-A,B-Typisierung 250 S,
+jedoch insgesamt höchstens 500 000 S zu
+leisten.
+- 3. Die Abrechnung der Beitragsleistungen hat jeweils bis 30. April des Folgejahres zu erfolgen. Allenfalls nicht ausgeschöpfte Mittel sind entsprechend der Volkszahl an die einzelnen Länder (Landesfonds) zu überweisen.
+
+## § 59f
+<!-- {"label":"§ 59f","id":"NOR12130461","since":"1997-01-01"} -->
+
+§ 59f. Über den Einsatz der für die Finanzierung von allgemeinen Planungskonzepten und Grundlagenarbeit gemäß § 59c Abs. 1 Z 2 einzubehaltenden Mittel entscheidet die Strukturkommission.
+
+## § 59g
+<!-- {"label":"§ 59g","id":"NOR12130462","since":"1997-01-01","amended_by":"BGBl. Nr. 751/1996"} -->
+
+§ 59g. (1) Organ des Strukturfonds ist die Strukturkommission. Die Strukturkommission ist beim Bundesministerium für Gesundheit und Konsumentenschutz einzurichten. Die Führung der Geschäfte der Strukturkommission obliegt dem Bundesministerium für Gesundheit und Konsumentenschutz.
+(2) Die Strukturkommission besteht aus 25 Mitgliedern, die nach Maßgabe der nachfolgenden Bestimmungen zu bestellen sind:
+- 1. 7 Mitglieder bestellt die Bundesregierung;
+- 2. je ein Mitglied bestellt jede Landesregierung aus dem Kreis der Mitglieder der jeweiligen Landeskommission;
+- 3. 6 Mitglieder bestellt der Hauptverband der österreichischen Sozialversicherungsträger;
+- 4. je ein Mitglied bestellen die Interessensvertretungen der Städte und der Gemeinden;
+- 5. ein Mitglied bestellt die Österreichische Bischofskonferenz gemeinsam mit dem Evangelischen Oberkirchenrat.
+- 6. Für jedes der so bestellten Mitglieder der Strukturkommission kann ein ständiges, stimmberechtigtes Ersatzmitglied bestellt werden. Darüber hinaus ist im Einzelfall eine Vertretung durch Vollmacht möglich.
+(3) Mitglied der Strukturkommission kann nur sein, wer zum Nationalrat wählbar ist.
+(4) Ist die Bestellung von Mitgliedern der Strukturkommission erforderlich, so hat das Bundesministerium für Gesundheit und Konsumentenschutz die gemäß Abs. 2 in Betracht kommenden Stellen schriftlich dazu aufzufordern. Machen die zur Bestellung von Mitgliedern der Strukturkommission Berechtigten von diesem Recht keinen Gebrauch und bestellen keine Mitglieder, so bleiben die nichtbestellten Mitglieder bei der Feststellung der Beschlußfähigkeit der Strukturkommission außer Betracht.
+(5) Den Vorsitz in der Strukturkommission hat der Bundesminister für Gesundheit und Konsumentenschutz zu führen.
+(6) Die Strukturkommission hat sich ihre Geschäftsordnung selbst zu geben.
+(7) Die Beschlüsse der Strukturkommission werden mit einfacher Mehrheit der Stimmen gefaßt.
+(8) Zur Erfüllung ihrer Aufgaben und zur Bearbeitung spezieller Themenbereiche ist bei der Strukturkommission ein Beirat einzurichten, dem neben den in der Strukturkommission vertretenen Institutionen insbesondere Vertretungen der Gesundheitsberufe und Interessensvertretungen der verschiedenen Bereiche des Gesundheitswesens anzugehören haben.
+
+## § 59h
+<!-- {"label":"§ 59h","id":"NOR12130463","since":"1997-01-01"} -->
+
+§ 59h. Der Strukturfonds hat gegenüber jenen Stellen, die zur Bestellung von Mitgliedern der Strukturkommission berechtigt sind, jährlich Bericht über seine Tätigkeit zu erstatten.
+
+## § 59i
+<!-- {"label":"§ 59i","id":"NOR12130464","since":"1997-01-01"} -->
+
+§ 59i. Die Gebarung des Strukturfonds unterliegt der Kontrolle durch den Rechnungshof.
+
+## § 59j
+<!-- {"label":"§ 59j","id":"NOR12130465","since":"1997-01-01"} -->
+
+§ 59j. (1) Der Strukturfonds ist von allen Abgaben befreit.
+(2) Die vom Strukturfonds in unmittelbarer Erfüllung seiner Aufgaben ausgestellten Schriften und die von ihm abgeschlossenen Rechtsgeschäfte sind von den Stempel- und Rechtsgebühren befreit.
+(3) Die finanziellen Leistungen des Strukturfonds an die Landesfonds und die Mittel für Transplantationen unterliegen weder der Umsatzsteuer noch den Steuern vom Einkommen und Vermögen.
 
 ## § 60
 <!-- {"label":"§ 60","id":"NOR12130421","since":"1993-11-27","amended_by":"BGBl. Nr. 801/1993"} -->
@@ -711,6 +914,23 @@ zum Zwecke der Transplantation
 
 § 62c. Wer dem § 62 a zuwiderhandelt, begeht, sofern nicht eine gerichtlich strafbare Tat vorliegt, eine Verwaltungsübertretung und ist mit Geldstrafe bis 30 000 S zu bestrafen.
 
+## § 62d
+<!-- {"label":"§ 62d","id":"NOR12130427","since":"1997-01-01"} -->
+
+Hauptstück G
+Diagnosen- und Leistungserfassung
+§ 62d. (Anm.: aufgehoben durch BGBl. Nr. 751/1996)
+
+## § 62e
+<!-- {"label":"§ 62e","id":"NOR12130428","since":"1997-01-01"} -->
+
+§ 62e. (Anm.: aufgehoben durch BGBl. Nr. 751/1996)
+
+## § 62f
+<!-- {"label":"§ 62f","id":"NOR12130429","since":"1997-01-01"} -->
+
+§62f. (Anm.: aufgehoben durch BGBl. Nr.751/1996)
+
 ## § 63
 <!-- {"label":"§ 63","id":"NOR12130430","since":"1957-01-08"} -->
 
@@ -719,6 +939,11 @@ zum Zwecke der Transplantation
 § 63. (1) Rechte zur Führung öffentlicher Krankenanstalten sowie Bewilligungen und Genehmigungen, die den Rechtsträgern von Krankenanstalten auf Grund bisher geltender Vorschriften verliehen oder erteilt worden sind, werden durch die Bestimmungen dieses Bundesgesetzes nicht berührt.
 (2) Sind private Krankenanstalten bisher auf Grund ihrer Satzung gemeinnützig betrieben worden und erfüllen sie die Voraussetzungen des § 16 Abs. 1 lit. a bis f, sind sie auch weiterhin als gemeinnützige Krankenanstalten im Sinne des § 16 zu betrachten.
 (3) Durch die Bestimmungen dieses Bundesgesetzes werden die Vorschriften des Allgemeinen Sozialversicherungsgesetzes (ASVG.), insbesondere die §§ 23 bis einschließlich 25, 31, 144 bis einschließlich 149, 189, 301, 338, 339 und 534, soweit in diesen das Krankenanstaltenwesen regelnde Vorschriften enthalten sind, nicht berührt.
+
+## § 64
+<!-- {"label":"§ 64","id":"NOR12130431","since":"1997-01-01","amended_by":"BGBl. Nr. 751/1996"} -->
+
+§ 64. Die Rechtsträger öffentlicher Krankenanstalten sind hinsichtlich aller im Rahmen dieses Bundesgesetzes vorkommenden Eingaben, Beilagen, schriftlichen Ausfertigungen und Rechtsurkunden von den Stempel- und Rechtsgebühren befreit. Die von den Pfleglingen zu entrichtenden Kostenbeiträge (§ 27a) sind kein Entgelt im Sinne des Umsatzsteuergesetzes 1994. Die Landesfonds sind von allen bundesgesetzlich geregelten Abgaben befreit.
 
 ## § 65
 <!-- {"label":"§ 65","id":"NOR12130432","since":"1957-01-08"} -->
@@ -739,6 +964,19 @@ zum Zwecke der Transplantation
 - 6. das Gesetz vom 15. Juli 1920, StGBl. Nr. 327, über die Errichtung, die Erhaltung und den Betrieb öffentlicher Heil- und Pflegeanstalten (Krankenanstaltengesetz), in der Fassung des Bundesgesetzes vom 3. Februar 1923, BGBl. Nr. 72;
 - 7. das Bundesgesetz vom 18. Juli 1924, BGBl. Nr. 255, betreffend die Verwaltung der Wiener Fondskrankenanstalten (Fondskrankenanstaltengesetz);
 - 8. Abschnitt C der Ersten Ausführungsanordnung zur XVII. Verordnung zur Einführung steuergesetzlicher Vorschriften in Österreich, RMBliV Nr. 34/1939, S. 1727.
+
+## § 67
+<!-- {"label":"§ 67","id":"NOR12130434","since":"1997-01-01","amended_by":"BGBl. Nr. 751/1996"} -->
+
+§ 67. (1) Mit der Wahrnehmung der Rechte des Bundes gemäß Art. 15 Abs. 8 B-VG hinsichtlich der im Ersten Teil dieses Bundesgesetzes enthaltenen Angelegenheiten ist der Bundeskanzler betraut.
+(2) Mit der Vollziehung
+- 1. der §§ 43 und 44 ist, soweit damit Angelegenheiten der Universitätskliniken geregelt werden, der Bundesminister für Wissenschaft, Verkehr und Kunst, soweit damit Angelegenheiten der Bundes-Hebammenakademien geregelt werden, der Bundesminister für Gesundheit und Konsumentenschutz,
+- 2. des § 46 ist der Bundesminister für Wissenschaft, Verkehr und Kunst im Einvernehmen mit dem Bundesminister für Finanzen,
+- 3. der §§ 48 und 50 ist der Bundesminister für Justiz,
+- 4. der §§ 55 bis 59i ist der Bundesminister für Gesundheit und Konsumentenschutz im Einvernehmen mit dem Bundesminister für Finanzen,
+- 5. der §§ 59j und 64 ist der Bundesminister für Finanzen und
+- 6. ist im übrigen hinsichtlich des zweiten Teiles der Bundesminister für Gesundheit und Konsumentenschutz
+betraut.
 
 ## Art. 2
 <!-- {"label":"Art. 2","id":"NOR40011629","since":"1995-11-04"} -->
