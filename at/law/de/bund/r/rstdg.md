@@ -728,10 +728,15 @@ Dienstalterszulage
 (2) Für die im § 66 Abs. 2 letzter Satz angeführten Richter fällt die Dienstalterszulage mit dem Zeitpunkt an, in dem ihre gemäß § 66 Abs. 3, 4 und 6 bis 9 für die Vorrückung anrechenbare Dienstzeit die für den Anfall der Dienstalterszulage gemäß Abs. 1 erforderliche Dauer erreicht.
 
 ## § 68
-<!-- {"label":"§ 68","id":"NOR12103665","since":"1988-01-01","amended_by":"BGBl. Nr. 230/1988"} -->
+<!-- {"label":"§ 68","id":"NOR12104906","since":"1990-08-01","amended_by":"BGBl. Nr. 455/1990"} -->
 
 Dienstzulage.
-§ 68. Den Richtern und Richteramtsanwärtern gebührt eine ruhegenußfähige Dienstzulage, mit der alle mengenmäßigen und zeitlichen Mehrleistungen abgegolten werden. Ausgenommen sind bei Richtern der für Strafsachen zuständigen Gerichtshöfe erster Instanz Nebengebühren für Journaldienste, für Rufbereitschaft und für Dienstleistungen auf Grund einer Inanspruchnahme im Rahmen der Rufbereitschaft. Die Hälfte der Dienstzulage gilt als Abgeltung für zeitliche Mehrleistungen.
+§ 68. Den Richtern und Richteramtsanwärtern gebührt eine ruhegenußfähige Dienstzulage, mit der alle mengenmäßigen und zeitlichen Mehrleistungen abgegolten werden. Ausgenommen sind
+- 1. bei Richtern der für Strafsachen zuständigen Gerichtshöfe erster Instanz Nebengebühren für Journaldienste, für Rufbereitschaft und für Dienstleistungen auf Grund einer Inanspruchnahme im Rahmen der Rufbereitschaft,
+- 2. bei Richtern der für Strafsachen zuständigen Bezirksgerichte Nebengebühren für zeitliche Mehrleistungen
+  - a) für die Dauer der an Samstagen, Sonn- und Feiertagen gemäß § 451 Abs. 3 in Verbindung mit § 453 der Strafprozeßordnung 1975 durchgeführten Hauptverhandlungen und
+  - b) für den mit der Vorbereitung und Durchführung dieser Hauptverhandlungen verbundenen Zeitaufwand im Ausmaß jeweils der Hälfte der Hauptverhandlungsdauer.
+Die Hälfte der Dienstzulage gilt als Abgeltung für zeitliche Mehrleistungen.
 
 ## § 68a
 <!-- {"label":"§ 68a","id":"NOR12104904","since":"1990-07-01","amended_by":"BGBl. Nr. 330/1990"} -->
