@@ -971,6 +971,20 @@ Verfügungen über das Massevermögen und Rechnungslegung.
 (2) Als vermeidbar ist die Erhöhung des Ausfalls jedenfalls dann anzusehen, wenn sich eine oder mehrere Personen in gegenüber dem Gericht abgegebenen schriftlichen Erklärungen ausdrücklich verpflichten, den Konkursgläubigern in betraglich und zeitlich ausreichendem Umfang für den Ausfall zu haften, den diese auf Grund der Fortführung erleiden können, und keine Bedenken gegen die Einhaltung dieser Verpflichtungen bestehen. Die Verpflichtung ist als ausreichend anzusehen, wenn ihr ein nicht vor dem Ablauf des dritten auf die Konkurseröffnung folgenden Monats endender Fortführungszeitraum zugrunde liegt und wenn sie für diesen Zeitraum dem anteiligen Betrag entspricht, der sich aus der Ermittlung des ordentlichen Betriebserfolgs der letzten zwölf Monate vor der Konkurseröffnung, wenn jedoch der Konkurs als Anschlußkonkurs eröffnet wurde, vor der Eröffnung des Ausgleichsverfahrens (Vorverfahrens), ergibt.
 (3) Die Wiedereröffnung eines Unternehmens darf das Konkursgericht nur anordnen oder bewilligen, wenn bei dieser eine Erhöhung des Ausfalls voraussichtlich vermeidbar ist; Abs.1 und 2 sind entsprechend anzuwenden.
 
+## § 116
+<!-- {"label":"§ 116","id":"NOR12023358","since":"1989-08-01","amended_by":"BGBl. Nr. 343/1989"} -->
+
+**Der Genehmigung des Gläubigerausschusses**
+vorbehaltene Geschäfte,
+- a) mit Rücksicht auf den Wert des Gegenstandes.
+§116.
+Der Genehmigung des Gläubigerausschusses bedarf, wenn es sich um einen Wert von mehr als 500000S handelt, die Entscheidung:
+- 1. über die freiwillige Veräußerung einer unbeweglichen Sache, eines Seeschiffes oder von Gerechtsamen des Gemeinschuldners;
+- 2. über den Abschluß von Vergleichen oder von Schiedsverträgen;
+- 3. über die Verwertung von Ansprüchen auf fortlaufende Bezüge, Renten und wiederkehrende Leistungen von unbestimmter Dauer;
+- 4. über die Erfüllung oder Aufhebung von Rechtsgeschäften des Gemeinschuldners;
+- 5. über die Anerkennung von Aussonderungs-, Absonderungs-, Aufrechnungsansprüchen und Masseforderungen sowie über die Einlösung von Pfändern.
+
 ## § 117
 <!-- {"label":"§ 117","id":"NOR12023359","since":"1983-01-01","amended_by":"BGBl. Nr. 370/1982"} -->
 
@@ -1506,6 +1520,18 @@ Verfügungen bei Aufhebung des Konkurses.
 §168.
 Für die Aufhebung des Konkurses gemäß §§166 oder 167 gelten die Vorschriften des §79.
 
+## § 169
+<!-- {"label":"§ 169","id":"NOR12023421","since":"1989-08-01","amended_by":"BGBl. Nr. 343/1989"} -->
+
+**Zweites Hauptstück.**
+Geringfügige Konkurse.
+Geringfügigkeit der Konkurse.
+§169.
+(1) Als geringfügig ist ein Konkurs anzusehen, wenn das zur Konkursmasse gehörige Vermögen voraussichtlich nicht mehr als 500000S beträgt.
+(2) Ob ein Konkurs als geringfügig anzusehen ist, entscheidet das Konkursgericht bei der Konkurseröffnung. Die Entscheidung kann, wenn erhebliche Vorteile für das Ergebnis des Konkursverfahrens zu erwarten sind, noch im Laufe des ordentlichen Konkursverfahrens getroffen werden.
+(3) Stellt sich heraus, daß der Konkurs nicht als geringfügig anzusehen ist, so ist der nach Abs.1 gefaßte Beschluß abzuändern.
+(4) Rechtsmittel gegen die Entscheidung des Konkursgerichtes über die Art des Verfahrens sind unzulässig.
+
 ## § 170
 <!-- {"label":"§ 170","id":"NOR12023422","since":"1983-01-01","amended_by":"BGBl. Nr. 370/1982"} -->
 
@@ -1604,3 +1630,16 @@ Verständigungen.
 **(Anm.: aus BGBl. Nr. 370/1982, zu § 50, RGBL. Nr. 337/1914)**
 § 8. (1) Soweit in Gesetzen oder Verordnungen auf Bestimmungen verwiesen ist, die durch dieses Bundesgesetz geändert oder aufgehoben werden, erhält die Verweisung ihren Inhalt aus den entsprechenden Bestimmungen dieses Bundesgesetzes.
 (2) An die Stelle von Verweisungen auf die bisher geltenden § 51 KO (erste Klasse der Konkursforderungen) und § 52 KO (zweite Klasse der Konkursforderungen) treten Verweisungen auf § 50 KO (Konkursforderung); an die Stelle von Verweisungen auf den bisher geltenden § 23 AO (bevorrechtete Forderung) tritt, sofern die betreffende Forderung im Konkurs gemäß den bisher geltenden §§ 51 und 52 KO bevorrechtet war, der Begriff „Ausgleichsforderung“.
+
+## Art. 41
+<!-- {"label":"Art. 41","id":"NOR12160181","since":"1989-08-01"} -->
+
+**Artikel XLI**
+**Inkrafttreten, Übergangsbestimmungen**
+**(Anm.: aus BGBl. Nr. 343/1989, zu §§ 116, 169 KO, RGBl. Nr. 337/1914)**
+- 1. Dieses Bundesgesetz tritt mit dem 1. August 1989 in Kraft; dies soweit im folgenden nichts anderes bestimmt wird.
+(Anm.: Z 2 bis 7 betreffen andere Gesetzesnovellen.)
+- 8. Die Art. X Z 7 (§ 332 ZPO), XVI Z 1 (§ 116 KO), XXII Z 3 (hinsichtlich des § 8 Abs. 1 zweiter Satz AHG) und Art. XXVII Z 1 (§ 2 GEG 1962) sind anzuwenden, wenn das Datum des Beschlusses, der Art. X Z 3 (§ 54 a ZPO), wenn das Datum der Kostenentscheidung nach dem 31. Juli 1989 liegt.
+(Anm.: Z 9 bis 13 betreffen andere Gesetzesnovellen.)
+- 14. Der Art. XVI Z 2 (§ 169 KO) ist auf Konkurs- und Anschlußkonkursverfahren anzuwenden, die nach dem 31. Juli 1989 eröffnet worden sind; im Fall der Wiederaufnahme eines Konkurses (§ 158 Abs. 2 KO) ist der Tag des Wiederaufnahmebeschlusses maßgebend.
+(Anm.: Z 15 bis 18 betreffen andere Gesetzesnovellen.)
