@@ -103,7 +103,7 @@ Schlafwagen und Kabine
 § 11. Dem Zeugen gebührt die Vergütung des Fahrpreises für einen Schlafwagen auf der Eisenbahn oder für eine Kabine auf einem Schiff nur dann, wenn das Gericht (der Vorsitzende), vor dem die Beweisaufnahme stattfinden soll oder stattgefunden hat, das Vorliegen der Voraussetzung für diese Vergütung bestätigt. Diese Voraussetzung ist, daß der Zeuge, um möglichst wenig Zeit zu verlieren, die Reise zur Nachtzeit (22 Uhr bis 6 Uhr) antreten oder nach Mitternacht beenden muß.
 
 ## § 12
-<!-- {"label":"§ 12","id":"NOR12036020","since":"1992-05-01","amended_by":"BGBl. Nr. 214/1992"} -->
+<!-- {"label":"§ 12","id":"NOR12039720","since":"1998-01-01","amended_by":"BGBl. II Nr. 407/1997"} -->
 
 Kilometergeld
 § 12. (1) Dem Zeugen gebührt für Wegstrecken, die er zu Fuß zurücklegen muß, ab dem zweiten Kilometer ein Kilometergeld von 7 S für jeden angefangenen Kilometer,
@@ -121,7 +121,7 @@ Kilometergeld
 - 2. die Kosten für die unvermeidliche Nächtigung während der Reise und am Ort der Vernehmung.
 
 ## § 14
-<!-- {"label":"§ 14","id":"NOR12036021","since":"1992-05-01","amended_by":"BGBl. Nr. 214/1992"} -->
+<!-- {"label":"§ 14","id":"NOR12039721","since":"1998-01-01","amended_by":"BGBl. II Nr. 407/1997"} -->
 
 Verpflegung
 § 14. (1) Dem Zeugen sind als Mehraufwand für die Verpflegung zu
@@ -132,7 +132,7 @@ vergüten
 (2) Der Mehraufwand für das Frühstück ist zu vergüten, wenn der Zeuge die Reise vor 7 Uhr antreten, der Mehraufwand für das Mittagessen, wenn er sie vor 11 Uhr antreten und nach 14 Uhr beenden hat müssen, derjenige für das Abendessen, wenn er die Reise nach 19 Uhr beenden hat müssen.
 
 ## § 15
-<!-- {"label":"§ 15","id":"NOR12036022","since":"1992-05-01","amended_by":"BGBl. Nr. 214/1992"} -->
+<!-- {"label":"§ 15","id":"NOR12039722","since":"1998-01-01","amended_by":"BGBl. II Nr. 407/1997"} -->
 
 Nächtigung
 § 15. (1) Dem Zeugen ist, sofern ihm nicht ein Anspruch auf Vergütung des Fahrpreises für einen Schlafwagen oder eine Kabine zusteht, für jede unvermeidliche Nächtigung ein Betrag von 128 S zu vergüten. Als unvermeidlich ist die Nächtigung auch dann anzusehen, wenn die Reise zur Nachtzeit (22 Uhr bis 6 Uhr) angetreten oder beendet werden müßte.
@@ -151,7 +151,7 @@ Nächtigung
 § 17. Die Entschädigung für Zeitversäumnis (§ 3 Abs. 1 Z 2) bezieht sich, vorbehaltlich des § 4, auf den Zeitraum, den der Zeuge wegen seiner Vernehmung außerhalb seiner Wohnung bzw. Arbeitsstätte bis zur möglichen Wiederaufnahme der Arbeit verbringen muß.
 
 ## § 18
-<!-- {"label":"§ 18","id":"NOR12036023","since":"1992-05-01","amended_by":"BGBl. Nr. 214/1992"} -->
+<!-- {"label":"§ 18","id":"NOR12039723","since":"1998-01-01","amended_by":"BGBl. II Nr. 407/1997"} -->
 
 Ausmaß der Entschädigung für Zeitversäumnis
 § 18. (1) Als Entschädigung für Zeitversäumnis gebühren dem Zeugen
@@ -180,11 +180,11 @@ Bestimmung der Gebühr
 (3) Die Gebührenbeträge sind auf volle Schilling aufzurunden.
 
 ## § 21
-<!-- {"label":"§ 21","id":"NOR12035040","since":"1989-08-01","amended_by":"BGBl. Nr. 343/1989"} -->
+<!-- {"label":"§ 21","id":"NOR12039866","since":"1998-01-01","amended_by":"BGBl. I Nr. 140/1997"} -->
 
 Bekanntgabe der Gebühr. Zustellung
 § 21. (1) Die bestimmte Gebühr ist dem Zeugen mündlich bekanntzugeben; eine schriftliche Ausfertigung, binnen einer Woche, hat an ihn nur zu ergehen, wenn es der Zeuge bei der mündlichen Bekanntgabe verlangt; über dieses Recht ist der Zeuge bei der mündlichen Bekanntgabe zu belehren. Hat der Zeuge seine Gebühr schriftlich geltend gemacht oder kann über den Antrag nicht sofort entschieden werden, so entfällt die mündliche Bekanntgabe und es ist dem Zeugen, binnen einer Woche nach dem Einlangen des Begehrens bzw. dem Abschluß der Ermittlungen, eine schriftliche Ausfertigung zuzustellen.
-(2) Übersteigt die bestimmte Gebühr 1 000 S, so ist eine schriftliche Ausfertigung der Entscheidung über die Gebührenbestimmung außerdem zuzustellen
+(2) Übersteigt die bestimmte Gebühr 1 300 S, so ist eine schriftliche Ausfertigung der Entscheidung über die Gebührenbestimmung außerdem zuzustellen
 - 1. in Zivilsachen
   - a) den Parteien und
   - b) dem Revisor, sofern diese Gebühr nicht ganz aus einem bereits erlegten Vorschuß gezahlt werden kann,
@@ -265,7 +265,7 @@ Reisekosten
 - 2. die Reise- und Aufenthaltskosten der Hilfskräfte unter sinngemäßer Anwendung der Bestimmungen über die Gebühr der Zeugen (§§ 6 bis 15).
 
 ## § 31
-<!-- {"label":"§ 31","id":"NOR12036024","since":"1992-05-01","amended_by":"BGBl. Nr. 214/1992"} -->
+<!-- {"label":"§ 31","id":"NOR12039724","since":"1998-01-01","amended_by":"BGBl. II Nr. 407/1997"} -->
 
 **Sonstige Kosten**
 § 31. Dem Sachverständigen sind die sonst mit seiner Tätigkeit notwendigerweise verbundenen Kosten zu ersetzen. Dazu zählen besonders
@@ -277,7 +277,7 @@ Reisekosten
 - 6. die von der Sachverständigengebühr zu entrichtende Umsatzsteuer; sie ist gesondert an- und zuzusprechen.
 
 ## § 32
-<!-- {"label":"§ 32","id":"NOR12037747","since":"1995-01-01","amended_by":"BGBl. Nr. 623/1994"} -->
+<!-- {"label":"§ 32","id":"NOR12039725","since":"1998-01-01","amended_by":"BGBl. II Nr. 407/1997"} -->
 
 Entschädigung für Zeitversäumnis
 § 32. (1) Der Sachverständige hat für die Zeit, die er wegen seiner Tätigkeit im gerichtlichen Verfahren außerhalb seiner Wohnung oder seiner gewöhnlichen Arbeitsstätte bis zur möglichen Wiederaufnahme der Arbeit besonders aufwenden muß, Anspruch auf eine Entschädigung für Zeitversäumnis im Ausmaß von 235 S, handelt es sich aber um eine Tätigkeit nach § 34 Abs. 3, von 157 S für jede, wenn auch nur begonnene Stunde.
@@ -288,14 +288,14 @@ Entschädigung für Zeitversäumnis
   - b) er bei Benützung des eigenen Kraftfahrzeugs die Gebühr für die Nächtigung in Anspruch nimmt.
 
 ## § 33
-<!-- {"label":"§ 33","id":"NOR12037765","since":"1995-01-01","amended_by":"BGBl. Nr. 623/1994"} -->
+<!-- {"label":"§ 33","id":"NOR12039726","since":"1998-01-01","amended_by":"BGBl. II Nr. 407/1997"} -->
 
 Erhöhung der Entschädigung für Zeitversäumnis. Aufteilung
 § 33. (1) Liegt der Ort, der für die Bestimmung der Reisekosten maßgebend ist (§§ 6 und 27 Abs. 1), mehr als 30 km vom Ort der Tätigkeit des Sachverständigen im gerichtlichen Verfahren entfernt, so erhöht sich die Entschädigung für Zeitversäumnis auf 291 S, handelt es sich aber um eine Tätigkeit nach § 34 Abs. 3, auf 196 S.
 (2) Nimmt ein Sachverständiger in zumindest annähernd zeitlichem und räumlichem Zusammenhang an einem Tag an mehreren Verhandlungen oder Ermittlungen teil, so ist bei der Bestimmung der Entschädigung für Zeitversäumnis die insgesamt versäumte Zeit auf die mehreren Fälle zu gleichen Teilen aufzuteilen.
 
 ## § 34
-<!-- {"label":"§ 34","id":"NOR12037748","since":"1995-01-01","amended_by":"BGBl. Nr. 623/1994"} -->
+<!-- {"label":"§ 34","id":"NOR12039727","since":"1998-01-01","amended_by":"BGBl. II Nr. 407/1997"} -->
 
 Gebühr für Mühewaltung
 § 34. (1) Die Gebühr für Mühewaltung steht dem Sachverständigen für die Aufnahme des Befundes und die Erstattung des Gutachtens zu. Soweit im folgenden nicht anderes bestimmt ist, ist die Gebühr nach richterlichem Ermessen nach der aufgewendeten Zeit und Mühe und nach den Einkünften, die der Sachverständige für eine gleiche oder ähnliche Tätigkeit im außergerichtlichen Erwerbsleben üblicherweise bezöge, zu bestimmen.
@@ -308,14 +308,14 @@ Gebühr für Mühewaltung
 (5) Würde die Feststellung der für eine gleiche oder ähnliche außergerichtliche Tätigkeit vom Sachverständigen üblicherweise bezogenen Einkünfte einen unverhältnismäßigen Verfahrensaufwand erfordern, so ist § 273 ZPO sinngemäß anzuwenden.
 
 ## § 35
-<!-- {"label":"§ 35","id":"NOR12037749","since":"1995-01-01","amended_by":"BGBl. Nr. 623/1994"} -->
+<!-- {"label":"§ 35","id":"NOR12039728","since":"1998-01-01","amended_by":"BGBl. II Nr. 407/1997"} -->
 
 Gebühr für die Teilnahme an einer Verhandlung
 § 35. (1) Für die Zeit der Teilnahme an einer Verhandlung, einem gerichtlichen Augenschein oder einer im Auftrag des Gerichts durchgeführten Ermittlung hat der Sachverständige, soweit er für diese Zeit nicht eine Gebühr für Mühewaltung nach Abs. 2 oder § 34 geltend macht, Anspruch auf eine besondere Gebühr für Mühewaltung für jede, wenn auch nur begonnene Stunde in der Höhe von 350 S, handelt es sich aber um eine Tätigkeit nach § 34 Abs. 3, in der Höhe von 235 S; fällt die Teilnahme in die Zeit von 20 Uhr bis 6 Uhr oder auf einen Samstag, Sonntag oder gesetzlichen Feiertag, so erhöht sich die besondere Gebühr für Mühewaltung für jede, wenn auch nur begonnene Stunde auf 544 S, handelt es sich aber um eine Tätigkeit nach § 34 Abs. 3, auf 388 S.
 (2) Ergänzt der Sachverständige das schriftlich erstattete Gutachten in der Verhandlung oder gibt er darüber wesentliche Aufklärungen oder Erläuterungen, so hat er Anspruch auf eine weitere Gebühr für Mühewaltung; sie ist in einem je nach der aufgewendeten Zeit und Mühe entsprechend niedrigeren Verhältnis zu der Gebühr für die Grundleistung nach richterlichem Ermessen zu bestimmen.
 
 ## § 36
-<!-- {"label":"§ 36","id":"NOR12036029","since":"1992-05-01","amended_by":"BGBl. Nr. 214/1992"} -->
+<!-- {"label":"§ 36","id":"NOR12039729","since":"1998-01-01","amended_by":"BGBl. II Nr. 407/1997"} -->
 
 Gebühr für Aktenstudium
 § 36. Für das Studium des ersten Aktenbandes gebührt dem Sachverständigen je nach Schwierigkeit und Umfang der Akten ein Betrag von 79 S bis 466 S, für das Studium jedes weiteren Aktenbandes jeweils bis zu 410 S mehr.
@@ -357,10 +357,10 @@ Zustellung
 (2) Der Beschluß über die Gewährung eines Vorschusses ist nur dem Sachverständigen zuzustellen.
 
 ## § 41
-<!-- {"label":"§ 41","id":"NOR12037754","since":"1995-01-01","amended_by":"BGBl. Nr. 623/1994"} -->
+<!-- {"label":"§ 41","id":"NOR12039867","since":"1998-01-01","amended_by":"BGBl. I Nr. 140/1997"} -->
 
 Rechtsmittel
-§ 41. (1) Gegen jeden Beschluß, mit dem eine Sachverständigengebühr bestimmt wird, können die im § 40 genannten Personen binnen 14 Tagen nach der Zustellung dieses Beschlusses an sie in Zivilsachen den Rekurs, in Strafsachen die Beschwerde an den übergeordneten Gerichtshof erheben. Übersteigt die Gebühr, deren Zuspruch oder Aberkennung beantragt wird, 3 000 S, so ist die Rechtsmittelschrift oder eine Abschrift des sie ersetzenden Protokolls in Zivilsachen den in § 40 Abs. 1 Z 1 und 3 und in Strafsachen den in § 40 Abs. 1 Z 2 und 3 genannten Personen zuzustellen. Diese Personen können binnen 14 Tagen nach Zustellung eine Rekurs- beziehungsweise Beschwerdebeantwortung anbringen.
+§ 41. (1) Gegen jeden Beschluß, mit dem eine Sachverständigengebühr bestimmt wird, können die im § 40 genannten Personen binnen 14 Tagen nach der Zustellung dieses Beschlusses an sie in Zivilsachen den Rekurs, in Strafsachen die Beschwerde an den übergeordneten Gerichtshof erheben. Übersteigt die Gebühr, deren Zuspruch oder Aberkennung beantragt wird, 3 900 S, so ist die Rechtsmittelschrift oder eine Abschrift des sie ersetzenden Protokolls in Zivilsachen den in § 40 Abs. 1 Z 1 und 3 und in Strafsachen den in § 40 Abs. 1 Z 2 und 3 genannten Personen zuzustellen. Diese Personen können binnen 14 Tagen nach Zustellung eine Rekurs- beziehungsweise Beschwerdebeantwortung anbringen.
 (2) Gegen den Beschluß, mit dem ein Antrag des Sachverständigen auf Gewährung eines Vorschusses ganz oder teilweise abgewiesen worden ist, kann nur der Sachverständige das im Abs. 1 genannte Rechtsmittel erheben. Gegen die Gewährung eines Vorschusses ist ein Rechtsmittel nicht zulässig.
 (3) Parteien, die nicht durch einen Rechtsanwalt vertreten oder verteidigt sind, können Rechtsmittel oder Rechtsmittelbeantwortungen auch mündlich zu Protokoll erklären; ihre schriftlichen Rechtsmittel oder Rechtsmittelbeantwortungen bedürfen nicht der Unterschrift eines Rechtsanwalts. Ein Kostenersatz findet nicht statt.
 
@@ -373,7 +373,7 @@ Zahlung. Zurückzahlung
 (3) Wird die Gebühr vor ihrer rechtskräftigen Bestimmung gezahlt und durch eine Rechtsmittelentscheidung herabgesetzt oder übersteigt der dem Sachverständigen gezahlte Vorschuß die rechtskräftig bestimmte Gebühr, so hat der Sachverständige den zuviel gezahlten Betrag zurückzuzahlen. Hierzu ist er vom Gericht (vom Vorsitzenden) unter Setzung einer Frist von 14 Tagen aufzufordern. Bei nicht rechtzeitiger Zurückzahlung ist der Betrag vom Sachverständigen nach den für die Einbringung der gerichtlichen Gebühren und Kosten geltenden Vorschriften einzubringen.
 
 ## § 43
-<!-- {"label":"§ 43","id":"NOR12037756","since":"1995-01-01","amended_by":"BGBl. Nr. 623/1994"} -->
+<!-- {"label":"§ 43","id":"NOR12039730","since":"1998-01-01","amended_by":"BGBl. II Nr. 407/1997"} -->
 
 TARIFE
 Ärzte
@@ -509,7 +509,7 @@ lichkeit ............................................... 485 S.
 (2) Soweit sich dies nicht bereits aus dem Abs. 1 ergibt, hat der Sachverständige für die Untersuchung mehrerer Personen oder Gegenstände Anspruch je auf die volle Gebühr.
 
 ## § 44
-<!-- {"label":"§ 44","id":"NOR12036031","since":"1992-05-01","amended_by":"BGBl. Nr. 214/1992"} -->
+<!-- {"label":"§ 44","id":"NOR12039731","since":"1998-01-01","amended_by":"BGBl. II Nr. 407/1997"} -->
 
 Anthropologen
 § 44. Die Gebühr für Mühewaltung für die Untersuchung samt Befund
@@ -527,7 +527,7 @@ schlußmöglichkeit oder der Vaterschaftswahrscheinlich-
 keit .................................................... 485 S.
 
 ## § 45
-<!-- {"label":"§ 45","id":"NOR12036032","since":"1992-05-01","amended_by":"BGBl. Nr. 214/1992"} -->
+<!-- {"label":"§ 45","id":"NOR12039732","since":"1998-01-01","amended_by":"BGBl. II Nr. 407/1997"} -->
 
 Dentisten
 § 45. Die Gebühr für Mühewaltung beträgt für Befund und Gutachten
@@ -543,7 +543,7 @@ Untersuchung von Materialproben ..................... 410 S
 3. über Materialien und deren Verarbeitung ................ 544 S.
 
 ## § 46
-<!-- {"label":"§ 46","id":"NOR12037757","since":"1995-01-01","amended_by":"BGBl. Nr. 623/1994"} -->
+<!-- {"label":"§ 46","id":"NOR12039733","since":"1998-01-01","amended_by":"BGBl. II Nr. 407/1997"} -->
 
 Tierärzte
 § 46. (1) Die Gebühr für Mühewaltung beträgt
@@ -724,7 +724,7 @@ Tierversuch ......................................... 485 S.
 (2) Soweit sich dies nicht bereits aus dem Abs. 1 ergibt, hat der Sachverständige für die Untersuchung mehrerer Tiere oder Gegenstände, ausgenommen für die Massentieruntersuchung in den Fällen der Z. 2 Buchstaben b und c, Anspruch je auf die volle Gebühr.
 
 ## § 47
-<!-- {"label":"§ 47","id":"NOR12036034","since":"1992-05-01","amended_by":"BGBl. Nr. 214/1992"} -->
+<!-- {"label":"§ 47","id":"NOR12039734","since":"1998-01-01","amended_by":"BGBl. II Nr. 407/1997"} -->
 
 Sachverständige für chemische Untersuchungen
 § 47. (1) Die Gebühr für Mühewaltung für chemische Untersuchungen,
@@ -762,7 +762,7 @@ Dünnschicht - Gaschromatographie, Spektralanalysen
 (3) Der Abs. 1 ist auf pharmakologische und pharmakognostische Untersuchungen nicht anzuwenden.
 
 ## § 48
-<!-- {"label":"§ 48","id":"NOR12037766","since":"1995-01-01","amended_by":"BGBl. Nr. 623/1994"} -->
+<!-- {"label":"§ 48","id":"NOR12039735","since":"1998-01-01","amended_by":"BGBl. II Nr. 407/1997"} -->
 
 Sachverständige für das Kraftfahrwesen
 § 48. Die Gebühr für Mühewaltung beträgt für Befund und Gutachten
@@ -818,7 +818,7 @@ widersprüchlichen Ergebnissen von Befundaufnahmen ausführlich auseinandersetze
   - b) sonst die Hälfte der für Befund und Gutachten festgesetzten Gesamtgebühr.
 
 ## § 51
-<!-- {"label":"§ 51","id":"NOR12036037","since":"1992-05-01","amended_by":"BGBl. Nr. 214/1992"} -->
+<!-- {"label":"§ 51","id":"NOR12039736","since":"1998-01-01","amended_by":"BGBl. II Nr. 407/1997"} -->
 
 Sachverständige für die Schätzungen von Häusern und Baugründen
 § 51. (1) Die Gebühr für Mühewaltung für Befund und Gutachten über die Schätzung von Häusern und Baugründen beträgt
@@ -859,7 +859,7 @@ Umfang. Geltendmachung und Bestimmung der Gebühr
 (2) Unter dem Dolmetscher im Sinn dieses Bundesgesetzes ist auch der Übersetzer zu verstehen.
 
 ## § 54
-<!-- {"label":"§ 54","id":"NOR12037760","since":"1995-01-01","amended_by":"BGBl. Nr. 623/1994"} -->
+<!-- {"label":"§ 54","id":"NOR12039737","since":"1998-01-01","amended_by":"BGBl. II Nr. 407/1997"} -->
 
 Gebühr für Mühewaltung
 § 54. (1) Die Gebühr des Dolmetschers beträgt
@@ -969,6 +969,18 @@ Vollziehung
 (Anm.: Z 3 Inkrafttretensbestimmung)
 - 4. Maßnahmen zur Vollziehung dieses Bundesgesetzes können bereits von dem der Kundmachung dieses Bundesgesetzes folgenden Tag an getroffen werden. Sie dürfen frühestens mit dem Inkrafttreten der betreffenden Bestimmung in Wirksamkeit gesetzt werden.
 - 5. Verweisungen in diesem Bundesgesetz auf andere Rechtsvorschriften des Bundes sind als Verweisungen auf die jeweils geltende Fassung zu verstehen. Wird in anderen Bundesgesetzen auf Bestimmungen verwiesen, an deren Stelle mit dem Inkrafttreten dieses Bundesgesetzes neue Bestimmungen wirksam werden, so sind diese Verweisungen auf die entsprechenden neuen Bestimmungen zu beziehen.
+
+## Art. 32
+<!-- {"label":"Art. 32","id":"NOR12160357","since":"1998-01-01"} -->
+
+**Artikel XXXII**
+**Inkrafttreten, Aufhebung eines Gesetzes, Übergangsbestimmungen**
+**(Anm.: aus BGBl. I Nr. 140/1997, zu den §§ 21 und 41, BGBl. Nr. 136/1975)**
+(Anm.: Z 1 Inkrafttretensbestimmung)
+(Anm.: Z 2 Außerkrafttretensbestimmung)
+(Anm.: Z 3 bis 10 ÜR zu einem anderen Artikel der Sammelnovelle BGBl. I Nr. 140/1997)
+- 11. Der Art. XIX (§§ 21 und 41 GebAG 1975) ist anzuwenden, wenn das Datum des Beschlusses nach dem 31. Dezember 1997 liegt.
+(Anm.: Z 12 bis 20 ÜR zu anderen Artikel der Sammelnovelle BGBl. I Nr. 140/1997)
 
 ## Art. 41
 <!-- {"label":"Art. 41","id":"NOR12160257","since":"1989-08-01"} -->
