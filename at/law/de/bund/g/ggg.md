@@ -548,8 +548,8 @@ post I I
 -------I-------------------------------------I-----------------------
 5 I Eingabengebühren: I
 I a) Anträge eines Gläubigers auf I
-I Eröffnung des Konkurses; I 370 S
-I b) Forderungsanmeldungen I 170 S
+I Eröffnung des Konkurses; I 420 S
+I b) Forderungsanmeldungen I 220 S
 I I
 Anmerkungen
 - 1. Protokolle, wenn sie die Stelle einer Eingabe vertreten, unterliegen der Eingabengebühr nach Tarifpost 5. 2. Neben den Eingabengebühren nach Tarifpost 5 sind mit Ausnahme der in Tarifpost 6 angeführten Gebühren keine weiteren Gerichtsgebühren zu entrichten; dies gilt auch dann, wenn ein Rechtsmittel erhoben wird.
