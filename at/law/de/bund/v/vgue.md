@@ -64,7 +64,7 @@ language_status: "official"
 (2) Bei Durchführung von Untersuchungen gemäß § 50 Abs. 2 ASchG hat der/die untersuchende Arzt/Ärztin dem Arbeitgeber/der Arbeitgeberin eine Bestätigung darüber zu übermitteln, daß eine Untersuchung durchgeführt wurde.
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR12112424","since":"1998-11-01"} -->
+<!-- {"label":"§ 5","id":"NOR40035722","since":"2002-08-01","amended_by":"BGBl. II Nr. 343/2002"} -->
 
 **Sonstige besondere Untersuchungen gemäß § 51 ASchG**
 § 5. (1) Arbeitgeber/innen müssen dafür sorgen, daß Arbeitnehmer/innen, die eine Tätigkeit ausüben, bei der sie einer der nachstehenden Einwirkungen ausgesetzt sind, sich auf eigenen Wunsch vor Aufnahme dieser Tätigkeit sowie bei Fortdauer der Tätigkeit in regelmäßigen Zeitabständen einer ärztlichen Untersuchung unterziehen können:
@@ -74,7 +74,8 @@ Sondernummer 2/1993, vom 28. Dezember 1994 kundgemachten Maximalen Arbeitsplatzk
 (2) Im Falle des Abs. 1 Z 1 und 2 gilt § 2 Abs. 2 sinngemäß.
 (3) Arbeitgeber/innen müssen dafür sorgen, daß Arbeitnehmer/innen
 - 1. die regelmäßig Nachtarbeit leisten oder
-- 2. die an mindestens 30 Tagen im Kalenderjahr Nachtarbeit leisten, sich auf eigenen Wunsch vor Aufnahme dieser Tätigkeit sowie bei Fortdauer der Tätigkeit in regelmäßigen Zeitabständen einer allgemeinen ärztlichen Untersuchung unterziehen können. Als Nachtarbeit gilt eine Tätigkeit von mindestens drei Stunden im Zeitraum zwischen 22 und 6 Uhr.
+- 2. die in mindestens 30 Nächten im Kalenderjahr Nachtarbeit leisten,
+sich auf eigenen Wunsch vor Aufnahme dieser Tätigkeit sowie bei Fortdauer der Tätigkeit in regelmäßigen Zeitabständen einer allgemeinen ärztlichen Untersuchung unterziehen können. Als Nachtarbeit gilt eine Tätigkeit von mindestens drei Stunden im Zeitraum zwischen 22 und 6 Uhr.
 (4) Sonstige besondere Untersuchungen gemäß Abs. 1 und 3 dürfen nur von Ärzten/Ärztinnen vorgenommen werden, die den Anforderungen für Arbeitsmediziner gemäß § 79 Abs. 2 ASchG entsprechen.
 
 ## § 6
@@ -141,7 +142,7 @@ Fassung des Bundesgesetzes BGBl. Nr. 259/1975.
 (8) Durch diese Verordnung wird hinsichtlich der Tätigkeit in mineralgewinnenden Betrieben Art. 8 der Richtlinie 92/104/EWG in österreichisches Recht umgesetzt.
 
 ## Anl. 1
-<!-- {"label":"Anl. 1","id":"NOR40001630","since":"2000-01-01","amended_by":"BGBl. II Nr. 412/1999"} -->
+<!-- {"label":"Anl. 1","id":"NOR40035725","since":"2002-08-01","amended_by":"BGBl. II Nr. 343/2002"} -->
 
 Anlage 1
 zur Verordnung über die
@@ -243,9 +244,13 @@ Lärm 5 Jahre
 Zeitabstände
 Einwirkungen nach § 51 (ausgenommen Verkürzungen nach
 Anlage 2)
----------------------------------------------------------------------
-Nachtarbeit 3 Jahre
----------------------------------------------------------------------
+____________________________________________________________________
+Nachtarbeit zwei Jahre, für Arbeitnehmer/innen
+nach Vollendung des
+50. Lebensjahres oder nach zehn
+Jahren als Nachtarbeitnehmer/innen
+ein Jahr
+____________________________________________________________________
 Krebserzeugende Arbeitsstoffe 5 Jahre
 ---------------------------------------------------------------------
 Biologische Arbeitsstoffe 1 Jahr
