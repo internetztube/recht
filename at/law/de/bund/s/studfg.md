@@ -931,7 +931,7 @@ Außerkrafttreten
 § 77. Das Studienförderungsgesetz 1983 tritt mit Ablauf des 31. August 1992 außer Kraft.
 
 ## § 78
-<!-- {"label":"§ 78","id":"NOR12126018","since":"1995-09-01","amended_by":"BGBl. Nr. 513/1995"} -->
+<!-- {"label":"§ 78","id":"NOR12126272","since":"1996-05-01","amended_by":"BGBl. Nr. 201/1996"} -->
 
 **Inkrafttreten**
 § 78. (1) Dieses Bundesgesetz tritt mit 1. September 1992 in Kraft.
@@ -940,3 +940,4 @@ Außerkrafttreten
 (4) Der § 3 Abs. 1 Z 8, der § 25, der § 37 Abs. 3 und Abs. 5, der § 38 Abs. 2, 4 und 7, der § 39 Abs. 2 und 3, der § 46 Abs. 1 Z 4, der § 47 Abs. 1 Z 3, der § 48 Abs. 1, der § 50 Abs. 4, der § 74 Abs. 7 und der § 76 Abs. 1 Z 3 in der Fassung des Bundesgesetzes BGBl. Nr. 29/1994 treten mit 1. Oktober 1993 in Kraft.
 (5) Der § 3 Abs. 1, der § 5 Abs. 1, der § 6, der § 7 Abs. 1 und 2, der § 8 Abs. 1, 2 und 4, der § 9, der § 10, der § 11, der § 12, der § 14, der § 19 Abs. 6, der § 20 Abs. 1, der § 25a, der § 26 Abs. 1 und 2, der § 27 Abs. 1, der § 28, der § 30 Abs. 3, der § 31 Abs. 1 und 3, der § 32 Abs. 1, 2 und 4, der § 37 Abs. 1 und 3, der § 38, der § 39 Abs. 2 und 8, der § 46 Abs. 1, der § 47 Abs. 1, der § 48, der § 49, der § 50 Abs. 2 und 5, der § 51 Abs. 1 und 3, der § 53 Abs. 1, der § 53a, der § 54, der § 55, der § 56, der § 56a, der § 63, der § 66, der § 67 Abs. 3, der § 68a, der § 75 Abs. 1 und 7, der § 76 Abs. 1 und der § 78 Abs. 2 und 5 in der Fassung des Bundesgesetzes BGBl. Nr. 619/1994 treten mit 1. September 1994 mit der Maßgabe in Kraft, daß die höheren Beträge für die Höchststudienbeihilfen (§ 26 Abs. 1 und 2, § 27 Abs. 1, § 28) erst ab 1. September 1995 zur Berechnung der Studienbeihilfe heranzuziehen sind. Für Studienbeihilfenbezieher, die auf Grund eines Antrages im Sommersemester 1994 auch im Wintersemester 1994/95 Anspruch auf Studienbeihilfe haben, ist die Studienbeihilfe ohne weiteres Ermittlungsverfahren unter Berücksichtigung der erhöhten Bemessungsgrundlagen (§ 31 Abs. 1 und 3) und Absetzbeträge (§ 32 Abs. 1 und 2) für das Wintersemester 1994/95 neu zu berechnen.
 (6) Der § 27 Abs. 1, der § 28, der § 39 Abs. 4, der § 40 Abs. 1, 5, 6 und 7, der § 52 und der § 78 Abs. 6 in der Fassung des Bundesgesetzes BGBl. Nr. 513/1995 treten mit 1. September 1995 in Kraft.
+(7) § 1, § 6, § 8 Abs. 2, § 11 Abs. 1, § 12 Abs. 4, § 16 Abs. 1 und Abs. 2, § 17, § 19 Abs. 9, § 35 Abs. 1 und 2, § 39 Abs. 2 und Abs. 7, § 40 Abs. 1, § 41 Abs. 1, § 47 Abs. 1 und 2, § 48 Abs. 1, § 51 Abs. 1 Z 5, § 52, § 53, § 58 Abs. 1, § 62 Abs. 1, § 63, § 75 Abs. 8 bis 10 und § 77 Abs. 1 und 2 in der Fassung des Bundesgesetzes BGBl. Nr. 201/1996 treten mit 1. September 1996 in Kraft.
