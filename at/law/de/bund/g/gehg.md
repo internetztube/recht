@@ -155,7 +155,13 @@ der Rechtskraft der Feststellung ist die Endgültigkeit des Beurteilungsergebnis
 - a) die im Abs. 2 angeführten Zeiten zur Gänze;
 - b) die sonstigen Zeiten zur Hälfte.
 (2) Gemäß Abs. 1 lit. a sind voranzusetzen:
-- 1. die Zeit, die in einer Beschäftigung mit mindestens der Hälfte des für Vollbeschäftigte vorgeschriebenen Ausmaßes entweder in einem Dienstverhältnis zu einer inländischen Gebietskörperschaft oder im Lehrberuf an einer inländischen öffentlichen Schule oder an einer mit Öffentlichkeitsrecht ausgestatteten inländischen Privatschule zurückgelegt worden ist;
+- 1. die Zeit, die in einer Beschäftigung mit mindestens der Hälfte des für Vollbeschäftigte vorgeschriebenen Ausmaßes
+  - a) in einem Dienstverhältnis zu einer inländischen Gebietskörperschaft oder
+  - b) im Lehrberuf
+    - aa) an einer inländischen öffentlichen Schule, Universität oder Hochschule oder
+    - bb) an der Akademie der bildenden Künste oder
+    - cc) an einer mit Öffentlichkeitsrecht ausgestatteten inländischen Privatschule
+zurückgelegt worden ist;
 - 2. die Zeit der Ableistung des Präsenzdienstes nach dem Wehrgesetz 1990 und des Zivildienstes nach dem Zivildienstgesetz 1986 sowie die Zeit der Tätigkeit als Fachkraft der Entwicklungshilfe im Sinne des Entwicklungshelfergesetzes, BGBl. Nr. 574/1983;
 - 3. die Zeit, in der der Beamte auf Grund des Heeresversorgungsgesetzes, BGBl. Nr. 27/1964, Anspruch auf eine Beschädigtenrente entsprechend einer Minderung der Erwerbsfähigkeit von mindestens 90 vH gehabt hat;
 - 4. die Zeit
@@ -163,28 +169,34 @@ der Rechtskraft der Feststellung ist die Endgültigkeit des Beurteilungsergebnis
   - b) der Gerichtspraxis (Rechtspraktikantenzeit),
   - c) der nach dem Ärztegesetz 1984, BGBl. Nr. 373, zur ärztlichen Berufsausübung vorgeschriebenen praktischen Tätigkeit an einer zugelassenen Ausbildungsstätte,
   - d) der Eignungsausbildung nach den §§ 2b bis 2d des Vertragsbedienstetengesetzes 1948, BGBl. Nr. 86, soweit sie in einer Beschäftigung mit mindestens der Hälfte des für vollbeschäftigte Dienstnehmer vorgeschriebenen Ausmaßes zurückgelegt wurde,
-  - e) einer Tätigkeit oder Ausbildung bei einer inländischen Gebietskörperschaft, soweit auf sie die arbeitsmarktpolitischen Förderungsmaßnahmen des Arbeitsmarktförderungsgesetzes, BGBl. Nr. 31/1969, anzuwenden waren und diese Zeit in einer Beschäftigung mit mindestens der Hälfte des für vollbeschäftigte Dienstnehmer vorgeschriebenen Ausmaßes zurückgelegt wurde;
+  - e) einer Tätigkeit oder Ausbildung bei einer inländischen Gebietskörperschaft, soweit auf sie die arbeitsmarktpolitischen Förderungsmaßnahmen des Arbeitsmarktförderungsgesetzes, BGBl. Nr. 31/1969, anzuwenden waren und diese Zeit in einer Beschäftigung mit mindestens der Hälfte des für vollbeschäftigte Dienstnehmer vorgeschriebenen Ausmaßes zurückgelegt wurde,
+  - f) in einer Beschäftigung mit mindestens der Hälfte des für Vollbeschäftigte vorgeschriebenen Ausmaßes in einem Dienstverhältnis, das im Rahmen der Rechtsfähigkeit einer inländischen Universität oder Hochschule, der Akademie der bildenden Künste, der Akademie der Wissenschaften, der Österreichischen Nationalbibliothek oder einer sonstigen wissenschaftlichen Einrichtung gemäß Forschungsorganisationsgesetz, BGBl. Nr. 341/1981, oder eines Bundesmuseums eingegangen worden ist;
 - 5. die Zeit einer Verwendung oder Ausbildung, wenn sie in der Anlage 1 des Beamten-Dienstrechtsgesetzes 1979, in einer Verordnung zu diesem Bundesgesetz oder in einer gemäß § 233 Abs. 4 BDG 1979 weiter anzuwendenden Rechtsvorschrift für die Verwendung des Beamten
   - a) in einer der im § 12a Abs. 2 Z 3 angeführten Besoldungs- oder Verwendungsgruppen über das Erfordernis der abgeschlossenen Hochschulbildung hinaus vorgeschrieben ist;
   - b) in einer der Verwendungsgruppen B, L 2b, W 1, H 2, K 1 oder
 K 2 über das Erfordernis der erfolgreichen Ablegung der Reifeprüfung an einer höheren Schule hinaus vorgeschrieben ist;
 ferner die nach der Erlangung des Reifezeugnisses einer höheren Schule für die Ausbildung zur Ablegung der Befähigungsprüfung für den Fremdsprachunterricht aufgewendete Zeit, soweit sie ein Jahr nicht übersteigt;
-- 6. bei Beamten, die in die Verwendungsgruppen B, L 2b, H 2, PT 1 bis PT 4, K1 oder K 2 in eine der im § 12a Abs. 2 Z 2 und 3 angeführten Besoldungs- oder Verwendungsgruppen aufgenommen werden, die Zeit des erfolgreichen Studiums an einer höheren Schule bis zu dem Zeitpunkt, an dem der Beamte den Abschluß dieser Ausbildung auf Grund der schulrechtlichen Vorschriften frühestens hätte erreichen können; mögliche schulrechtliche Ausnahmegenehmigungen sind nicht zu berücksichtigen. Als Zeitpunkt des möglichen Schulabschlusses ist bei Studien, die mit dem Schuljahr enden, der 30. Juni und bei Studien, die mit dem Kalenderjahr enden, der 31. Dezember anzunehmen;
+- 6. bei Beamten, die in die Verwendungsgruppen B, L 2b, W 1, H 2, PT 1 bis PT 4, K 1 oder K 2 oder in eine der im § 12a Abs. 2 Z 2 und 3 angeführten Besoldungs- oder Verwendungsgruppen aufgenommen werden, die Zeit des erfolgreichen Studiums
+  - a) an einer höheren Schule oder
+  - b) - solange der Beamte damals noch keine Reifeprüfung erfolgreich abgelegt hat - an einer Akademie für Sozialarbeit
+bis zu dem Zeitpunkt, an dem der Beamte den Abschluß dieser Ausbildung hätte erreichen können; mögliche schulrechtliche Ausnahmegenehmigungen sind nicht zu berücksichtigen. Als Zeitpunkt des möglichen Schulabschlusses ist bei Studien, die mit dem Schuljahr enden, der 30. Juni und bei Studien, die mit dem Kalenderjahr enden, der 31. Dezember anzunehmen;
 - 7. die Zeit eines abgeschlossenen Studiums an einer Akademie oder den Akademien verwandten Lehranstalt, das für den Beamten Ernennungserfordernis gewesen ist, sowie die zurückgelegte Berufspraxis, wenn sie nach den jeweils geltenden Prüfungsvorschriften für die Erlangung der Lehrbefähigung für eine Verwendung in der Verwendungsgruppe L 2a 2 vorgeschrieben war, in beiden Fällen bis zum Höchstausmaß von insgesamt zwei Jahren, sofern jedoch das Studium lehrplanmäßig länger dauert, bis zum Höchstausmaß des lehrplanmäßig vorgesehenen Studiums;
-- 8. die Zeit eines abgeschlossenen Studiums an einer Universität (wissenschaftlichen Hochschule), Kunsthochschule oder einer staatlichen Kunstakademie, das für den Beamten Ernennungserfordernis gewesen ist,
+- 8. die Zeit eines abgeschlossenen Studiums an einer Universität (wissenschaftlichen Hochschule), Kunsthochschule oder einer staatlichen Kunstakademie, das für den Beamten in einer der Verwendungsgruppen A, L PA, L 1, S 1, H 1, PT 1, PT 2 (mit Hochschulbildung) oder für einen Richteramtsanwärter, Richter, Staatsanwalt oder Universitäts(Hochschul)assistenten Ernennungserfordernis gewesen ist,
   - a) bei Studien, auf die die Bestimmungen des Allgemeinen Hochschul-Studiengesetzes, BGBl. Nr. 177/1966, und die nach ihm erlassenen besonderen Studiengesetze anzuwenden sind, bis zu der in den Studiengesetzen und Studienordnungen für die betreffende Studienrichtung oder den betreffenden Studienzweig vorgesehenen Studiendauer; hat der Beamte an das Diplomstudium, auf das bereits die Bestimmungen des Allgemeinen Hochschul-Studiengesetzes anzuwenden waren, das zugehörige Doktoratsstudium angeschlossen, und
     - aa) waren auf dieses Doktoratsstudium die Bestimmungen des Allgemeinen Hochschul-Studiengesetzes noch nicht anzuwenden oder
     - bb) wird die Dauer des Doktoratsstudiums in den neuen Studienvorschriften nicht genau festgelegt,
 so ist die tatsächliche Dauer des Doktoratsstudiums bis zum Höchstausmaß von einem Jahr für die Ermittlung des Vorrückungsstichtages zu berücksichtigen;
   - b) bei Studien, auf die die Bestimmungen des Allgemeinen Hochschul-Studiengesetzes und die nach ihm erlassenen besonderen Studiengesetze nicht anzuwenden sind, bis zu dem in der Anlage festgesetzten Höchstausmaß; zum Studium zählt auch die für die Erwerbung eines akademischen Grades erforderliche Vorbereitungszeit.
 Als Laufzeit des Sommersemesters ist die Zeit vom 1. Jänner bis zum 30. Juni, als Laufzeit des Wintersemesters ist die Zeit vom 1. Juli bis zum 31. Dezember anzusehen. Wurde das Studium mit einem Trimester begonnen, so ist als Beginn des Studiums, wenn das erste Trimester ein Sommer- oder Herbsttrimester war, der 1. Juli, wenn das erste Trimester ein Wintertrimester war, der 1. Jänner des betreffenden Jahres anzusehen.
-(3) Zeiten gemäß Abs. 1 lit. b, in denen der Beamte eine Tätigkeit ausgeübt oder ein Studium betrieben hat, können mit Zustimmung des Bundeskanzlers und des Bundesministers für Finanzen im öffentlichen Interesse insoweit zur Gänze berücksichtigt werden, als die Tätigkeit oder das Studium für die erfolgreiche Verwendung des Beamten von besonderer Bedeutung ist. Soweit solche Zeiten bereits im unmittelbar vorangegangenen Bundesdienstverhältnis nach dem ersten Satz, nach § 26 Abs. 3 des Vertragsbedienstetengesetzes 1948 oder nach einer gleichartigen Bestimmung einer anderen Rechtsvorschrift zur Gänze berücksichtigt worden sind und der Beamte nach wie vor die hiefür maßgebende Verwendung ausübt, sind diese Zeiten zur Gänze zu berücksichtigen; eine solche Maßnahme bedarf nicht der Zustimmung des Bundeskanzlers und des Bundesministers für Finanzen.
+(3) Zeiten gemäß Abs. 1 lit. b, in denen der Beamte eine Tätigkeit ausgeübt oder ein Studium betrieben hat, können mit Zustimmung des Bundeskanzlers im öffentlichen Interesse insoweit zur Gänze berücksichtigt werden, als die Tätigkeit oder das Studium für die erfolgreiche Verwendung des Beamten von besonderer Bedeutung ist. Solche Zeiten sind jedoch ohne Zustimmung des Bundeskanzlers zur Gänze zu berücksichtigen,
+- 1. soweit sie bereits im unmittelbar vorangegangenen Bundesdienstverhältnis nach dem ersten Satz, nach § 26 Abs. 3 des Vertragsbedienstetengesetzes 1948 oder nach einer gleichartigen Bestimmung einer anderen Rechtsvorschrift zur Gänze berücksichtigt worden sind und
+- 2. der Beamte bei Beginn des öffentlich-rechtlichen Dienstverhältnisses nach wie vor die hiefür maßgebende Verwendung ausübt.
 (4) Zeiträume, in die die nachstehend angeführten Zeiten fallen, sind von einer Voransetzung nach Abs. 1 ausgeschlossen:
 - 1. die Zeit, die gemäß Abs. 2 Z 1 zu berücksichtigen wäre, wenn der Beamte auf Grund einer solchen Beschäftigung einen Anspruch auf laufende Pensionsleistungen erworben und diese nicht dem Bund abgetreten hat;
 - 2. die Dienstzeit in einem öffentlichen Dienstverhältnis, soweit sie nach den Vorschriften, die für dieses Dienstverhältnis gegolten haben, für die Vorrückung in höhere Bezüge nicht wirksam gewesen ist; diese Bestimmung ist auf Karenzurlaube nach den §§ 15 bis 15b und 15d MSchG oder nach den §§ 2 bis 5 und 9 EKUG, in der geltenden Fassung, nicht und auf sonstige Karenzurlaube mit der Maßgabe anzuwenden, daß diese Zeiten zur Hälfte für die Ermittlung des Vorrückungsstichtages unter sinngemäßer Anwendung des Abs. 6 zu berücksichtigen sind, soweit für diese Zeiten keine anderen Ausschlußgründe nach diesem Absatz vorliegen;
 - 3. die Zeit, die im Zustand der Ämterunfähigkeit zurückgelegt worden ist.
 (5) Aus berücksichtigungswürdigen Gründen kann das zuständige Bundesministerium im Einvernehmen mit dem Bundeskanzleramt Nachsicht von den Ausschlußbestimmungen des Abs. 4 Z 2 und 3 gewähren.
-(6) Die im Abs. 2 Z 1 und 4 lit. d und e angeführten Zeiten sind in dem Ausmaß voranzusetzen, in dem sie im Falle einer Überstellung aus der entsprechenden niedrigeren Verwendungsgruppe in die höhere Besoldungs- oder Verwendungsgruppe gemäß § 12a für die Vorrückung anrechenbar wären, wenn sie
+(6) Die im Abs. 2 Z 1 und 4 lit. d bis f angeführten Zeiten sind in dem Ausmaß voranzusetzen, in dem sie im Falle einer Überstellung aus der entsprechenden niedrigeren Verwendungsgruppe in die höhere Besoldungs- oder Verwendungsgruppe gemäß § 12a für die Vorrückung anrechenbar wären, wenn sie
 - 1. in den Fällen, in denen das gegenwärtige Dienstverhältnis in einer der Verwendungsgruppen L 2a begonnen hat, vor der Erfüllung des Ernennungserfordernisses der erfolgreichen Absolvierung einer Akademie oder einer den Akademien verwandten Lehranstalt oder eines Ernennungserfordernisses liegen, das dieses Erfordernis ersetzt oder an seine Stelle tritt;
 - 2. in den Fällen, in denen das gegenwärtige Dienstverhältnis in einer der im § 12a Abs. 2 Z 3 angeführten Besoldungs- oder Verwendungsgruppen begonnen hat, vor der Erfüllung des Ernennungserfordernisses der abgeschlossenen Hochschulbildung oder der Erfüllung eines Ernennungserfordernisses liegen, das das erstgenannte Erfordernis ersetzt oder an seine Stelle tritt;
 - 3. in den Fällen der Z 1 und 2 zwar nach der Erfüllung der angeführten Erfordernisse liegen, aber in einer Einstufung zurückgelegt worden sind, die der Besoldungs- oder Verwendungsgruppe, in der das gegenwärtige Dienstverhältnis begonnen hat, nicht mindestens gleichwertig ist.
@@ -260,7 +272,7 @@ Treffen diese Voraussetzungen nicht zu, so sind die infolge der Kürzung einbeha
 (10) Der Monatsbezug des Beamten gebührt im halben Ausmaß, wenn
 - 1. seine Wochendienstzeit nach den §§ 50a oder 50b BDG 1979 auf die Hälfte herabgesetzt worden ist oder
 - 2. er eine Teilzeitbeschäftigung nach § 15c MSchG oder nach § 8 EKUG in Anspruch nimmt.
-Diese Verminderung wird abweichend vom § 6 für den Zeitraum wirksam, für den die Maßnahme nach den Z 1 und 2 gilt.''
+Diese Verminderung wird abweichend vom § 6 für den Zeitraum wirksam, für den die Maßnahme nach den Z 1 und 2 gilt. In den Fällen der Z 2 ruht der Anspruch auf Haushaltszulage, soweit diese gemäß § 3 Abs. 3 des Karenzurlaubsgeldgesetzes, BGBl. Nr. 395/1974, eine Erhöhung des Karenzurlaubsgeldes bewirkt.
 (11) Dienstzulagen, auf die § 58 Abs. 7, § 59a Abs. 5 oder 5a, § 59b oder § 60 Abs. 6 bis 8 anzuwenden sind, und die Erzieherzulage bleiben vom Abs. 10 unberührt. Die Dienstzulage nach § 49a entfällt abweichend vom Abs. 10 erster Satz für die Dauer der Herabsetzung der Wochendienstzeit zur Gänze.
 
 ## § 13a
@@ -995,12 +1007,11 @@ Justizverwaltungsaufgaben wahrnehmen ........ 13,26.
 <!-- {"label":"§ 45","id":"NOR12107464","since":"1993-07-01","amended_by":"BGBl. Nr. 518/1993"} -->
 
 Aufwandsentschädigung
-§ 45. Den Staatsanwälten gebührt eine Aufwandsentschädigung; sie beträgt in Hundertsätzen des Gehaltes eines Staatsanwaltes der Gehaltsgruppe I, Gehaltsstufe 1:
-Hundert-
-satz
-1. Staatsanwälte der Gehaltsstufen 1 bis 3 ................ 1,46
-2. Staatsanwälte der Gehaltsstufen 4 bis 6 ................ 1,75
-3. alle übrigen Staatsanwälte ............................. 2,63
+§ 45. Den Staatsanwälten gebührt eine Aufwandsentschädigung; sie beträgt in Hundertsätzen des Gehaltes eines Staatsanwaltes der Gehaltsgruppe 1, Gehaltsstufe 1 für
+Hundertsatz
+1. Staatsanwälte der Gehaltsstufen 1 bis 3 ..... 1,37
+2. Staatsanwälte der Gehaltsstufen 4 bis 6 ..... 1,64
+3. alle übrigen Staatsanwälte .................. 2,50.
 
 ## § 46
 <!-- {"label":"§ 46","id":"NOR12102442","since":"1986-07-01","amended_by":"BGBl. Nr. 164/1986"} -->
@@ -2261,10 +2272,10 @@ Dienstzulage, Dienstabgeltung
 § 82c. (1) Dem Beamten der Post- und Telegraphenverwaltung, der dauernd mit der Ausübung einer im Abs. 2 oder in einer Verordnung gemäß Abs. 3 angeführten Funktion betraut ist, gebührt eine ruhegenußfähige Dienstzulage. Sie beträgt:
 ---------------------------------------------------------------------
 in den Gehaltsstufen ab der
-auf Arbeits- in der -------------------------- Gehalts-
-plätzen der Dienstzu- 1 bis 10 11 bis 14 stufe 15
-Verwendungsgruppe lagengruppe ---------------------------------------
-Schilling
+auf Arbeits- in der ------------------------ Gehaltsstufe
+plätzen der Dienst- 1 bis 10 11 bis 14 15
+Verwendungs- zulagen- ----------------------------------------
+gruppe gruppe Schilling
 ---------------------------------------------------------------------
 S 12 887 24 606 39 369
 1 11 351 14 187 25 537
@@ -2272,6 +2283,7 @@ PT 1 2 8 512 11 351 22 697
 3 7 802 10 641 14 187
 3b 7 091 9 932 14 187
 ---------------------------------------------------------------------
+S 11 680 16 582 20 608
 1 7 091 9 932 12 059
 1b 1 420 6 384 12 059
 PT 2 2 2 838 6 384 8 512
@@ -2280,8 +2292,8 @@ PT 2 2 2 838 6 384 8 512
 3b 994 2 838 5 675
 ---------------------------------------------------------------------
 1 1 420 2 838 4 257
-PT 3 1b 994 2 838 4 257
-2 994 1 986 2 978
+1b 994 2 838 4 257
+PT 3 2 994 1 986 2 978
 3 708 1 135 1 559
 ---------------------------------------------------------------------
 PT 4 1 634 922 1 346
@@ -2289,141 +2301,135 @@ PT 4 1 634 922 1 346
 PT 5 1 284 425 569
 (2) Den Dienstzulagengruppen werden folgende Richtfunktionen
 zugewiesen:
---------------------------------------------------------------------
+---------------------------------------------------------------------
 in der der im
-Verwen- Dienst- --------------------------------------------------
+Verwen- Dienst- ---------------------------------------------------
 dungs- zulagen- Verwaltungs- Post- Postauto- Fernmelde-
 gruppe gruppe dienst dienst dienst dienst
---------------------------------------------------------------------
+---------------------------------------------------------------------
 Leiter einer Leiter des
-Gruppe in Fernmelde-
-S einer Dion - - technischen
+S Gruppe in - - Fernmelde-
+einer Dion technischen
 Zentral-
 amtes
-------------------------------------------------------------
+-------------------------------------------------------------
 Leiter der Leiter des
 Postauto- Fernmelde-
 1 - - leitung betriebs-
 Wien amtes Wien,
 Graz oder
 Linz
-------------------------------------------------------------
-PT 1 Leiter einer Leiter Leiter
-Abteilung in einer eines
-2 einer Dion - sonstigen sonstigen
+-------------------------------------------------------------
+Leiter einer - Leiter Leiter
+PT 1 2 Abteilung in einer eines
+einer Dion sonstigen sonstigen
 Postauto- Fernmelde-
 leitung betriebs-
 amtes
-------------------------------------------------------------
-Leiter des Stellver-
-Bilanz- und treter des
-Prüfungs- Leiters
-3 wesens in - Postauto- eines
-der GenDion dienst- Fernmelde-
-Controller betriebs-
-A amtes
-------------------------------------------------------------
-3b Referent A in - - -
-der GenDion
---------------------------------------------------------------------
-Referent A Leiter Leiter Leiter der
-in einer eines einer Technischen
-1 Dion Postamtes Abteilung Stelle in
-I. Klasse, in einer einem Fern-
-erster Postauto- meldebe-
-Stufe leitung triebsamt
-------------------------------------------------------------
-Referent B
-in der
-1b GenDion; - - -
-Referent B 1
-in einer
-Dion
-------------------------------------------------------------
-Stellvertre- Leiter Leiter Leiter
-ter des Lei- eines einer eines
-ters des Postamtes Post- Betriebs-
-Rechen- I. Klasse autostelle bezirkes
-zentrums zweiter (bzw. mit mehr
-Stufe Post- als
-garage) I 15 000
-2 Teilneh-
-PT 2 mern oder
-eines Be-
-triebsbe-
-zirkes B
-in einem
-Fernmelde-
-betriebs-
-amt
-------------------------------------------------------------
-Referent B2 Referent in
-in einer gehobener
-Dion technischer
-2b - - Verwendung
-im Fernmel-
-detechni-
-schen Zen-
-tralamt
-------------------------------------------------------------
-Leiter der Leiter ei- Leiter ei- Leiter eines
-RZ-Planung nes Post- ner Post- Kabelmeß-
-3 amtes autostelle und
-I. Klasse, (bzw. Instand-
-dritter Post- haltungs-
-Stufe garge) II dienstes
-------------------------------------------------------------
-Referent
-3b B 3 in ei- - - -
-ner Dion
---------------------------------------------------------------------
-Anwendungs- Leiter ei- Leiter ei- Leiter ei-
-organisator nes Post- ner Post- ner Pla-
-amtes II. auto- nungsgrup-
-1 Klasse, stelle pe in ei-
-erster (bzw. ner Bau-
-Stufe Post- und Pla-
-garge) II nungs-
-stelle
-------------------------------------------------------------
-Referent
-1b B4 in ei- - - -
-ner Dion
-------------------------------------------------------------
-Program- Leiter ei- Leiter ei- Meßspezia-
-mierer nes Post- ner Post- list
-PT 3 2 amtes II. autostelle
+-------------------------------------------------------------
+Postauto- Stellver-
+dienst treter des
+3 - - Control- Leiters
+ler A eines Fern-
+meldebe-
+triebsamtes
+-------------------------------------------------------------
+Referent A in
+3b der GenDion - - -
+---------------------------------------------------------------------
+S Leiter des FGA - - -
+-------------------------------------------------------------
+Referent A in Leiter Leiter Leiter
+einer Dion eines einer der Techni-
+1 Postamtes Abteilung schen
+I. Klasse, in einer Stelle in
+erster Postauto- einem Fern-
+Stufe leitung meldebe-
+triebsamt
+-------------------------------------------------------------
+Referent B in
+der GenDion,
+1b Referent B 1 - - -
+in einer Dion
+-------------------------------------------------------------
+Stellvertreter Leiter Leiter Leiter
+des Leiters eines einer eines
+des Rechen- Postamtes Postauto- Betriebsbe-
+zentrums I. Klasse, stelle zirkes mit
+2 zweiter (bzw. Post- mehr als
+PT 2 Stufe garage) I 15 000
+Teilnehmern
+oder eines
+Betriebsbe-
+zirkes B in
+einem Fern-
+meldebe-
+triebsamt
+-------------------------------------------------------------
+Referent B 2 Referent in
+in einer Dion gehobener
+2b - - technischer
+Verwendung
+im Fern-
+meldetech-
+nischen
+Zentralamt
+-------------------------------------------------------------
+Leiter der Leiter Leiter Leiter
+3 RZ-Planung eines einer eines
+Postamtes Postauto- Kabelmeß-
+I. Klasse, stelle und
+dritter (bzw. Post- Instandhal-
+Stufe garage) II tungs-
+dienstes
+-------------------------------------------------------------
+Referent B 3
+3b in einer Dion - - -
+---------------------------------------------------------------------
+Anwendungsor- Leiter Leiter Leiter
+ganisator eines einer einer
+1 Postamtes Postauto- Planungs-
+II. stelle gruppe in
+Klasse, (bzw. einer Bau-
+erster Postgarage) und Pla-
+Stufe III nungsstelle
+-------------------------------------------------------------
+Referent B 4 - - -
+1b in einer Dion
+-------------------------------------------------------------
+PT 3 Programmierer Leiter Leiter Meßspe-
+2 eines einer zialist
+Postamtes Postauto-
+II. stelle
 Klasse, (bzw.
-zweiter Post-
-Stufe garage) IV
-------------------------------------------------------------
-Leiter ei- Leiter System-
-nes Post- einer techniker
-amtes II. Post- OES im
-Klasse, auto- Turnus-
-3 - dritter stelle dienst mit
-Stufe (bzw. regelmä-
-Post- ßigem
-garage) Nacht-
-V dienst
---------------------------------------------------------------------
-Leiter ei- Heimauf-
-nes Post- sicht in
-PT 4 1 - amtes II. - einem
-Klasse, Lehrlings-
-Stufe 4b wohnheim
---------------------------------------------------------------------
-Leiter ei-
-PT 5 1 - nes Post- - -
-amtes III.
-Klasse
+zweiter Postgarage)
+Stufe IV
+-------------------------------------------------------------
+Leiter Leiter Systemtech-
+eines einer niker/OES
+3 - Postamtes Postauto- im Turnus-
+II. stelle dienst mit
+Klasse, (bzw. regelmäßi-
+dritter Postgarage) gem Nacht-
+Stufe V dienst
+---------------------------------------------------------------------
+Leiter Heimauf-
+PT 4 1 - eines - aufsicht in
+Postamtes einem Lehr-
+II. Klasse, lingswohn-
+Stufe 4b heim
+---------------------------------------------------------------------
+PT 5 1 - Leiter
+eines - -
+Postamtes
+III. Klasse
 Die in der Tabelle verwendeten Abkürzungen bedeuten:
 - 1. "Dion": Post- und Telegraphendirektion,
 - 2. "GenDion": Generaldirektion für die Post- und Telegraphenverwaltung,
 - 3. "OES": Österreichisches elektronisches System (Österreichisches digitales Telefonsystem) und
 - 4. "RZ": Rechenzentrum.
 (3) Durch Verordnung sind den Dienstzulagengruppen weitere Funktionen zuzuordnen, die den im Abs. 2 angeführten Richtfunktionen hinsichtlich ihrer Bedeutung und der mit ihrer Ausübung verbundenen Verantwortung gleichzuhalten sind. Bei der Zuordnung der Funktionen sind insbesondere Art und Schwierigkeit der Tätigkeit, der Umfang des Aufgabenbereiches, die dem Arbeitsplatzinhaber in seinem Aufgabenbereich eingeräumte Selbständigkeit, die Verfügungsberechtigung, die Eigenverantwortlichkeit der Tätigkeit und die organisatorische Stellung des Arbeitsplatzes zu berücksichtigen. Diese Verordnung ist vom Bundesminister für Verkehr im Einvernehmen mit dem Bundeskanzler zu erlassen.
-(4) Durch die für die Verwendungsgruppe PT 1 vorgesehene Dienstzulage gelten alle Mehrleistungen des Beamten in zeitlicher und mengenmäßiger Hinsicht als abgegolten. Jeweils die Hälfte dieser Dienstzulage gilt als Abgeltung für zeitliche Mehrleistungen.
+(4) Durch die für die Verwendungsgruppe PT 1 und für die Dienstzulagengruppe S der Verwendungsgruppe PT 2 vorgesehene Dienstzulage gelten alle Mehrleistungen des Beamten in zeitlicher und mengenmäßiger Hinsicht als abgegolten. Jeweils die Hälfte dieser Dienstzulage gilt als Abgeltung für zeitliche Mehrleistungen.
 (5) Dem Beamten der Post- und Telegraphenverwaltung, der dauernd mit der Ausübung einer der nachstehend angeführten Verwendungen betraut ist, gebührt eine ruhegenußfähige Dienstzulage. Sie beträgt:
 ---------------------------------------------------------------------
 in der in der für die
@@ -2464,6 +2470,10 @@ Die für den Omnibuslenkerdienst vorgesehene Dienstzulage gebührt auch dann, we
 (7) Übt ein Beamter der Post- und Telegraphenverwaltung eine im Abs. 2 oder 5 angeführte oder gemäß Verordnung nach Abs. 3 oder 6 gleichzuhaltende Verwendung nicht dauernd, aber mindestens während eines Kalendermonates aus, so gebührt ihm hiefür eine nicht ruhegenußfähige Dienstabgeltung im Ausmaß der Dienstzulage, die sich gemäß den entsprechenden Bestimmungen des Abs. 2 beziehungsweise Abs. 5 ergibt. Hat der Beamte bereits Anspruch auf eine Dienstzulage, so gebührt die Dienstabgeltung nur in dem diese Dienstzulage übersteigenden Ausmaß. Abs. 4 ist sinngemäß anzuwenden.
 (8) Auf Beamte, die mit der vertretungsweisen Wahrnehmung wechselnder Arbeitsplätze betraut sind, sind Abs. 7 und gegebenenfalls § 82d Abs. 3 mit der Maßgabe anzuwenden, daß die verschiedenen Vertretungstätigkeiten wie eine durchgehende Vertretungstätigkeit zu werten sind. Die Höhe der Dienstabgeltung und einer allfälligen Verwendungsabgeltung nach § 82d Abs. 3 ist je nach ausgeübter Tätigkeit anteilsmäßig zu ermitteln. Arbeitsfreie Tage sind hiebei der unmittelbar zuvor ausgeübten Tätigkeit zuzurechnen.
 (9) Die Abs. 1 bis 8 sind nicht auf Zeiten anzuwenden, in denen die vom Beamten ausgeübte Verwendung einer niedrigeren Verwendungsgruppe zugeordnet ist als jener, der der Beamte angehört.
+(10) Übt ein Beamter der Post- und Telegraphenverwaltung eine im § 82a Abs. 5 angeführte Funktion nicht dauernd, aber mindestens während eines Kalendermonates aus, so gebührt ihm hiefür eine nicht ruhegenußfähige Dienstabgeltung in der Höhe von 50% des Unterschiedsbetrages von
+- 1. seinem Gehalt (einschließlich einer allfälligen Dienstzulage und der nach § 12b zu berücksichtigenden Zulagen) oder
+- 2. seinem Fixgehalt
+und dem für die vertretungsweise ausgeübte Funktion vorgesehenen, insgesamt höheren Fixgehalt.
 
 ## § 82d
 <!-- {"label":"§ 82d","id":"NOR12104085","since":"1990-01-01","amended_by":"BGBl. Nr. 344/1989"} -->
@@ -2559,12 +2569,7 @@ in dem Ausmaß, das der Arbeitszeit entspricht.
 
 ABSCHNITT XI
 Übergangs- und Schlußbestimmungen
-§ 85. Zulagen, auf die ein Beamter am 13. März 1938 auf Grund des § 14 des Gehaltsgesetzes 1927, BGBl. Nr. 105/1928, Anspruch hatte, gebühren ihm neben dem Monatsbezug in gleicher Höhe mit der Maßgabe weiter, daß die Schillingbeträge als Schillingbeträge im Sinne des Schillinggesetzes, StGBl. Nr. 231/1945, zu gelten haben. Die Bestimmungen der §§ 6, 7, 13, 14, 21, 22, 23 und 27 sind sinngemäß anzuwenden.
-
-## § 85a
-<!-- {"label":"§ 85a","id":"NOR12098117","since":"1978-01-01"} -->
-
-§ 85a. (Anm.: Gegenstandslos)
+§ 85. (Anm.: aufgehoben durch BGBl. Nr. 518/1993)
 
 ## § 85b
 <!-- {"label":"§ 85b","id":"NOR12106728","since":"1993-01-01","amended_by":"BGBl. Nr. 873/1992"} -->
@@ -2762,11 +2767,6 @@ Diese weiteren Gehaltsstufen sind bei der Beurteilung des Anspruches auf eine Di
 (3) Staatsanwälten, die dem im Abs. 1 umschriebenen Personenkreis angehören, gebührt nach zwei in der Gehaltsstufe 16 verbrachten Jahren eine Erhöhung des Gehaltes um 3 530 S. Die §§ 8 und 10 sind sinngemäß anzuwenden.
 (4) Abs. 3 ist auch auf die im § 43 Abs. 2 genannten Staatsanwälte anzuwenden, wenn ihre gemäß § 42 Abs. 6 für die Vorrückung anrechenbare Dienstzeit die für den Anfall der Erhöhung des Gehaltes gemäß Abs. 3 erforderliche Dauer erreicht.
 
-## § 87
-<!-- {"label":"§ 87","id":"NOR12110191","since":"1995-01-01","amended_by":"BGBl. Nr. 43/1995"} -->
-
-§ 87. (Anm.: Gegenstandslos)
-
 ## § 88
 <!-- {"label":"§ 88","id":"NOR12094273","since":"1956-02-01"} -->
 
@@ -2799,14 +2799,16 @@ Diese weiteren Gehaltsstufen sind bei der Beurteilung des Anspruches auf eine Di
 ## § 92
 <!-- {"label":"§ 92","id":"NOR12107468","since":"1993-07-01","amended_by":"BGBl. Nr. 518/1993"} -->
 
-§ 92. (1) Die Bestimmungen der auf Grund des Gehaltsüberleitungsgesetzes erlassenen Verordnungen besoldungsrechtlichen Inhaltes bleiben, soweit sie nicht mit den Bestimmungen dieses Bundesgesetzes im Widerspruch stehen, als Bundesgesetz in Geltung. Sie treten in dem Zeitpunkt außer Kraft, in dem entsprechende, auf Grund dieses Bundesgesetzes im Verordnungsweg erlassene Regelungen Geltung erlangen.
-(2) Soweit dieses Bundesgesetz Begriffe des Gehaltsüberleitungsgesetzes durch neue Begriffe ersetzt, sind bei Anwendung der gemäß Abs. 1 aufrecht bleibenden Bestimmungen die neuen Begriffe zu verwenden.
-(3) Verordnungen auf Grund dieses Bundesgesetzes und seiner Novellen können ab dem Tage der Kundmachung dieses Bundesgesetzes oder der betreffenden Novelle erlassen werden. Die Verordnungen treten frühestens mit dem Tag in Kraft, mit dem die betreffende Verordnungsermächtigung in Kraft tritt.
+Übergangsbestimmungen zu § 12
+§ 92. (1) Wurde ein früheres Bundesdienstverhältnis des Beamten wegen Ausgliederung der Einrichtung, an der er tätig war, aus dem Bund beendet und hat der Beamte im Rahmen eines Dienstverhältnisses weiterhin an derselben Einrichtung Dienst versehen, so ist die Zeit dieses späteren Dienstverhältnisses bei der Festsetzung des Vorrückungsstichtages wie eine Dienstzeit zu einer inländischen Gebietskörperschaft zu behandeln.
+(2) Eine Berücksichtigung nach Abs. 1 ist ausgeschlossen, wenn
+- 1. dem Beamten aus Anlaß der Ausgliederung die Möglichkeit eingeräumt worden ist, seinen Dienst an der ausgegliederten Einrichtung weiterhin im Rahmen eines Bundesdienstverhältnisses auszuüben, und er sich für die Beendigung des Bundesdienstverhältnisses entschieden hat oder
+- 2. der Beamte nicht innerhalb von drei Jahren nach Beendigung dieses Bundesdienstverhältnisses ein Dienstverhältnis zu einer inländischen Gebietskörperschaft eingegangen ist oder
+- 3. der Beamte beim Ausscheiden aus dem Bundesdienst eine Abfertigung erhalten und diese dem Bund nicht zurückgezahlt hat.
 
 ## § 92a
 <!-- {"label":"§ 92a","id":"NOR12107469","since":"1993-07-01","amended_by":"BGBl. Nr. 518/1993"} -->
 
-Übergangsbestimmung zu § 12
 § 92a. (1) Für Lehrer, die sich am 1. September 1992 im Dienststand befinden, ist auf deren Antrag der Vorrückungsstichtag gemäß § 12 neu festzusetzen, wenn dieser Vorrückungsstichtag unter Anwendung der Anlage 1 Z 23.1 Abs. 2 BDG 1979 in der ab 1. September 1992 geltenden Fassung günstiger ist als der auf Grund der bisherigen Bestimmungen geltende Vorrückungsstichtag.
 (2) Diese Maßnahme wird wirksam:
 - 1. mit 1. September 1992, wenn der Antrag vor Ablauf des Jahres 1992 gestellt wird,
@@ -2852,11 +2854,6 @@ so gebührt ihm unter den Voraussetzungen der Abs. 2 oder 3 eine Ergänzungszula
 - 1. dem Gehalt, das ihm gebühren würde, wenn er in der Verwendungsgruppe L 2a 1 geblieben wäre, und
 - 2. der Dienstzulage, die ihm in diesem Fall gemäß § 60 Abs. 1 Z 1 gebührt hätte.
 (4) Im übrigen teilt die Ergänzungszulage das rechtliche Schicksal der Dienstzulage, die im Fall des Verbleibens in der Verwendungsgruppe L 2a 1 gemäß § 59 Abs. 5 Z 1 oder gemäß § 60 Abs. 1 Z 1 gebührt hätte.
-
-## § 94a
-<!-- {"label":"§ 94a","id":"NOR40010733","since":"2000-08-12","amended_by":"BGBl. I Nr. 94/2000"} -->
-
-§ 94a. Wenn es für den Lehrer günstiger ist, sind in der Zeit vom 1. September 1992 bis zum 31. Jänner 1993 anstelle des § 58 Abs. 5, des § 59 Abs. 7 bis 13 und des § 60 Abs. 3 in der geltenden Fassung § 58 Abs. 5, § 59 Abs. 7 und 8 und § 60 Abs. 3 in der bis zum Ablauf des 31. August 1992 geltenden Fassung anzuwenden.
 
 ## § 95
 <!-- {"label":"§ 95","id":"NOR12105726","since":"1991-10-01"} -->
