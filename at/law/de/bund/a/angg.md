@@ -1,0 +1,284 @@
+---
+title: "Angestelltengesetz"
+short: "AngG"
+type: "bundesgesetze"
+first_published: "BGBl. Nr. 292/1921"
+source_id: "10008069"
+country: "at"
+level: "bund"
+language: "de"
+language_status: "official"
+---
+
+# Angestelltengesetz
+
+## Art. 1
+<!-- {"label":"Art. 1","id":"NOR12092412","since":"1921-07-01"} -->
+
+**Artikel I.**
+An dem Tage, an dem dieses Gesetz in Wirksamkeit tritt, erlischt die Wirksamkeit des Gesetzes vom 16. Jänner 1910, R. G. Bl. Nr. 20, über den Dienstvertrag der Handlungsgehilfen und anderer Dienstnehmer in ähnlicher Stellung (Handlungsgehilfengesetz) sowie die Wirksamkeit der Verordnung vom 22. März 1921, B. G. Bl. Nr. 187, über die Beschränkung der Kündigung bestimmter Dienstverhältnisse. Gleichzeitig treten die §§ 201, 202, 203, 205 und 208 des allgemeinen Berggesetzes vom 23. Mai 1854, R. G. Bl. Nr. 146, soweit sie sich auf Angestellte beziehen, außer Kraft.
+
+## Art. 1 § 3
+<!-- {"label":"Art. 1 § 3","id":"NOR12092372","since":"1921-07-01"} -->
+
+**§ 3.**
+Wird eine Unternehmung der in den §§ 1 oder 2 bezeichneten Art von einem öffentlichen Fonds, von einem Lande, von einem Bezirk oder von einer Gemeinde betrieben, so unterliegen die in diesen Unternehmungen vorwiegend zu kaufmännischen oder zu höheren, nicht kaufmännischen Diensten oder zu Kanzleiarbeiten verwendeten Personen den Bestimmungen dieses Gesetzes nur dann, wenn ihr Dienstverhältnis auf einem privatrechtlichen Vertrage beruht.
+
+## Art. 1 § 4
+<!-- {"label":"Art. 1 § 4","id":"NOR12092373","since":"1921-07-01"} -->
+
+**§ 4.**
+Das Dienstverhältnis der als Beamte oder Bedienstete des Bundes, einer Bundesanstalt oder eines vom Bund verwalteten Fonds angestellten Personen wird durch die Bestimmungen dieses Gesetzes nicht berührt.
+
+## Art. 1 § 5
+<!-- {"label":"Art. 1 § 5","id":"NOR12092374","since":"1921-07-01"} -->
+
+**§ 5.**
+Die Bestimmungen dieses Gesetzes finden keine Anwendung auf Lehrlinge im Sinne der Gewerbeordnung, ferner auf Angestellte der Seeschiffahrt und der Eisenbahnen sowie auf Angestellte in land- und forstwirtschaftlichen Betrieben, sofern letztere nicht Handlungsgehilfen sind.
+
+## Art. 1 § 7
+<!-- {"label":"Art. 1 § 7","id":"NOR12092376","since":"1921-07-01"} -->
+
+**Konkurrenzverbot.**
+**§ 7.**
+(1) Die im § 1 bezeichneten Angestellten dürfen ohne Bewilligung des Dienstgebers weder ein selbständiges kaufmännisches Unternehmen betreiben noch in dem Geschäftszweige des Dienstgebers für eigene oder fremde Rechnung Handelsgeschäfte machen.
+(2) Übertritt der Angestellte diese Vorschrift, so kann der Dienstgeber Ersatz des verursachten Schadens fordern oder statt dessen verlangen, daß die für Rechnung des Angestellten gemachten Geschäfte als für seine Rechnung geschlossen angesehen werden. Bezüglich der für fremde Rechnung geschlossenen Geschäfte kann er die Herausgabe der hiefür bezogenen Vergütung oder Abtretung des Anspruches auf Vergütung begehren.
+(3) Die Ansprüche des Dienstgebers erlöschen in drei Monaten von dem Zeitpunkt an, in dem er Kenntnis von dem Abschlusse des Geschäftes erlangt hat, jedenfalls aber in fünf Jahren von dem Abschlusse des Geschäftes an.
+(4) Angestellten, die bei den im § 2, Z. 5, bezeichneten Dienstgebern angestellt sind, ist untersagt, ohne Einwilligung des Dienstgebers Aufträge, die in das Gebiet der geschäftlichen Tätigkeit des Dienstgebers fallen, auf eigene oder fremde Rechnung zu übernehmen, sofern dadurch das geschäftliche Interesse des Dienstgebers beeinträchtigt wird; ferner ist ihnen untersagt, ohne Einwilligung des Dienstgebers gleichzeitig mit diesem an einem und demselben Wettbewerbe teilzunehmen. Übertritt der Angestellte diese Vorschrift, so kann der Dienstgeber Ersatz des verursachten Schadens fordern. Die Bestimmungen des vorhergehenden Absatzes sind sinngemäß anzuwenden.
+
+## Art. 1 § 10
+<!-- {"label":"Art. 1 § 10","id":"NOR12092379","since":"1921-07-01"} -->
+
+**Provision.**
+**§ 10.**
+(1) Ist bedungen, daß der Angestellte für Geschäfte, die von ihm geschlossen oder vermittelt werden, Provision erhalten soll, so gebührt ihm mangels Vereinbarung die für den betreffenden Geschäftszweig am Orte der Niederlassung, für die er tätig ist, übliche Provision.
+(2) Hat ein Angestellter, der nur mit der Vermittlung von Geschäften betraut ist, ein Geschäft im Namen des Dienstgebers mit dem Dritten abgeschlossen, so gilt es als vom Dienstgeber genehmigt, wenn dieser nicht ohne Verzug, nachdem er vom Abschluß des Geschäftes Kenntnis erhalten hat, dem Dritten erklärt, daß er das Geschäft ablehne.
+(3) Bei Verkaufsgeschäften gilt mangels Vereinbarung der Anspruch des Angestellten auf Provision als erworben, wenn eine Zahlung eingeht, und zwar nur nach dem Verhältnis des eingegangenen Betrages, bei anderen Geschäften mit dem Abschlusse des Geschäftes.
+(4) Die Abrechnung über die zu zahlenden Provisionen findet mangels Vereinbarung mit Ende jedes Kalendervierteljahres, wenn aber das Dienstverhältnis vor Ablauf eines Kalendervierteljahres gelöst wird, mit dem Dienstaustritte statt.
+(5) Der Angestellte kann, unbeschadet des nach anderen gesetzlichen Vorschriften bestehenden Rechtes auf Vorlegung der Bücher, die Mitteilung eines Buchauszuges über die durch seine Tätigkeit zustande gekommenen Geschäfte verlangen.
+
+## Art. 1 § 11
+<!-- {"label":"Art. 1 § 11","id":"NOR12092380","since":"1921-07-01"} -->
+
+**§ 11.**
+(1) Dem Angestellten gebührt im Zweifel die Provision auch für solche Geschäfte, die ohne seine unmittelbare Mitwirkung während der Dauer des Dienstverhältnisses zwischen der ihm zugewiesenen oder von ihm zugeführten Kundschaft und dem Dienstgeber zustande gekommen sind.
+(2) Ist der Angestellte ausdrücklich für einen bestimmten Bezirk als alleiniger Vertreter des Dienstgebers bestellt, so gebührt ihm mangels Vereinbarung die Provision auch für solche Geschäfte, die ohne seine Mitwirkung während der Dauer des Dienstverhältnisses durch den Dienstgeber oder für diesen in dem Bezirke abgeschlossen worden sind.
+(3) Ist die Ausführung eines vom Angestellten oder durch dessen Vermittlung abgeschlossenen Geschäftes oder die Gegenleistung des Dritten, mit dem das Geschäft abgeschlossen worden ist, infolge Verhaltens des Dienstgebers ganz oder teilweise unterblieben, ohne daß hiefür wichtige Gründe in der Person des Dritten vorlagen, so kann der Angestellte die volle Provision verlangen.
+(4) Nachlässe, die der Dienstgeber dem Dritten gewährt hat, dürfen mangels Vereinbarung oder mangels eines abweichenden für den betreffenden Geschäftszweig bestehenden Gebrauches bei Berechnung der Provision nur dann abgezogen werden, wenn sie bei Abschluß des Geschäftes vereinbart worden sind.
+
+## Art. 1 § 12
+<!-- {"label":"Art. 1 § 12","id":"NOR12092381","since":"1921-07-01"} -->
+
+**§ 12.**
+Wenn der Angestellte vom Dienstgeber vertragswidrig verhindert wird, Provisionen oder Taggelder (Diäten) in dem vereinbarten oder in dem nach den getroffenen Vereinbarungen zu erwartenden Umfange zu verdienen, so gebührt ihm eine angemessene Entschädigung.
+
+## Art. 1 § 13
+<!-- {"label":"Art. 1 § 13","id":"NOR12092382","since":"1921-07-01"} -->
+
+**§ 13.**
+(1) Ein mit dem Abschlusse oder der Vermittlung von Geschäften betrauter Angestellter darf vom Tage des Dienstantrittes ohne Einwilligung des Dienstgebers von dem Dritten, mit dem er für den Dienstgeber Geschäfte abschließt oder vermittelt, eine Provision oder eine sonstige Belohnung nicht annehmen.
+(2) Der Dienstgeber kann, unbeschadet allfälliger weiterer Schadenersatzansprüche, vom Angestellten die Herausgabe der unrechtmäßig empfangenen Provision oder Belohnung verlangen.
+(3) Dieser Anspruch des Dienstgebers erlischt innerhalb dreier Monate nach Kenntnis des pflichtwidrigen Verhaltens, jedenfalls aber in drei Jahren vom Entstehen des Anspruches an.
+
+## Art. 1 § 14
+<!-- {"label":"Art. 1 § 14","id":"NOR12092383","since":"1921-07-01"} -->
+
+**Gewinnbeteiligung.**
+**§ 14.**
+(1) Ist bedungen, daß das Entgelt ganz oder zum Teil in einem Anteil an dem Gewinn aus allen oder aus bestimmten Geschäften besteht oder daß der Gewinn in anderer Art für die Höhe des Entgeltes maßgebend sein soll, so findet mangels Vereinbarung die Abrechnung für das abgelaufene Geschäftsjahr auf Grund der Bilanz statt.
+(2) Der Angestellte kann die Einsicht der Bücher verlangen, soweit dies zur Prüfung der Richtigkeit der Abrechnung erforderlich ist.
+
+## Art. 1 § 15
+<!-- {"label":"Art. 1 § 15","id":"NOR12092384","since":"1921-07-01"} -->
+
+**Zahlungsfrist.**
+**§ 15.**
+Die Zahlung des dem Angestellten zukommenden fortlaufenden Gehaltes hat spätestens am Fünfzehnten und am Letzten eines jeden Monats in zwei annähernd gleichen Beträgen zu erfolgen. Die Zahlung für den Schluß eines jeden Kalendermonats kann vereinbart werden.
+
+## Art. 1 § 18
+<!-- {"label":"Art. 1 § 18","id":"NOR12092387","since":"1921-07-01"} -->
+
+**Fürsorgepflicht.**
+**§ 18.**
+(1) Der Dienstgeber ist verpflichtet, auf seine Kosten alle Einrichtungen bezüglich der Arbeitsräume und Gerätschaften herzustellen und zu erhalten, die mit Rücksicht auf die Beschaffenheit der Dienstleistung zum Schutze des Lebens und der Gesundheit der Angestellten erforderlich sind.
+(2) Wenn dem Angestellten vom Dienstgeber Wohnräume überlassen werden, dürfen zu diesem Zwecke keine gesundheitsschädlichen Räumlichkeiten verwendet werden.
+(3) Der Dienstgeber hat dafür zu sorgen, daß, soweit es die Art der Beschäftigung zuläßt, die Arbeitsräume während der Arbeitszeit licht, rein und staubfrei gehalten werden, daß sie im Winter geheizt und ausreichende Sitzplätze zur Benutzung für die Angestellten in den Arbeitspausen vorhanden sind.
+(4) Der Dienstgeber hat jene Maßnahmen zur Wahrung der Sittlichkeit zu treffen, die durch das Alter und Geschlecht der Angestellten geboten sind.
+
+## Art. 1 § 19
+<!-- {"label":"Art. 1 § 19","id":"NOR12092388","since":"1921-07-01"} -->
+
+**Endigung des Dienstverhältnisses durch Ablauf der Zeit.**
+**§ 19.**
+(1) Das Dienstverhältnis endet mit dem Ablaufe der Zeit, für die es eingegangen wurde.
+(2) Ein Dienstverhältnis auf Probe kann nur für die Höchstdauer eines Monats vereinbart und während dieser Zeit von jedem Vertragsteil jederzeit gelöst werden.
+
+## Art. 1 § 21
+<!-- {"label":"Art. 1 § 21","id":"NOR12092390","since":"1921-07-01"} -->
+
+**§ 21.**
+Ein für die Lebenszeit einer Person oder für länger als fünf Jahre vereinbartes Dienstverhältnis kann von dem Angestellten nach Ablauf von fünf Jahren unter Einhaltung einer Kündigungsfrist von sechs Monaten gekündigt werden.
+
+## Art. 1 § 24
+<!-- {"label":"Art. 1 § 24","id":"NOR12092393","since":"1921-07-01"} -->
+
+**Tod des Angestellten.**
+**§ 24.**
+(1) Stirbt ein Angestellter, dem vom Dienstgeber auf Grund des Dienstvertrages Wohnräume überlassen werden, so ist die Wohnung, wenn der Angestellte einen eigenen Haushalt führte, binnen einem Monat, sonst binnen vierzehn Tagen nach dessen Tode zu räumen.
+(2) Sind die Angehörigen des verstorbenen Angestellten, die mit ihm im gemeinsamen Haushalte gelebt haben, durch die Räumung binnen der Frist des Absatzes 1 der Gefahr der Obdachlosigkeit ausgesetzt, so kann das Bezirksgericht, in dessen Sprengel die Wohnung liegt, eine Verlängerung der Räumungsfrist um höchstens zwei Monate bewilligen. Nur unter besonders berücksichtigungswerten Umständen darf eine weitere Verlängerung um höchstens einen Monat bewilligt werden.
+(3) Der Dienstgeber kann jedoch die sofortige Räumung eines Teiles der Wohnung verlangen, soweit dies zur Unterbringung des Nachfolgers und seiner Einrichtung erforderlich ist.
+
+## Art. 1 § 25
+<!-- {"label":"Art. 1 § 25","id":"NOR12092394","since":"1921-07-01"} -->
+
+**Vorzeitige Auflösung.**
+**§ 25.**
+Das Dienstverhältnis kann, wenn es für bestimmte Zeit eingegangen wurde, vor Ablauf dieser Zeit, sonst aber ohne Einhaltung einer Kündigungsfrist von jedem Teile aus wichtigen Gründen gelöst werden.
+
+## Art. 1 § 26
+<!-- {"label":"Art. 1 § 26","id":"NOR12092395","since":"1921-07-01"} -->
+
+**§ 26.**
+Als ein wichtiger Grund, der den Angestellten zum vorzeitigen Austritte berechtigt, ist insbesondere anzusehen:
+- 1. Wenn der Angestellte zur Fortsetzung seiner Dienstleistung unfähig wird oder diese ohne Schaden für seine Gesundheit oder Sittlichkeit nicht fortsetzen kann;
+- 2. wenn der Dienstgeber das dem Angestellten zukommende Entgelt ungebührlich schmälert oder vorenthält, ihn bei Naturalbezügen durch Gewährung ungesunder oder unzureichender Kost oder ungesunder Wohnung benachteiligt oder andere wesentliche Vertragsbestimmungen verletzt;
+- 3. wenn der Dienstgeber den ihm zum Schutze des Lebens, der Gesundheit oder der Sittlichkeit des Angestellten gesetzlich obliegenden Verpflichtungen nachzukommen verweigert;
+- 4. wenn der Dienstgeber sich Tätlichkeiten, Verletzungen der Sittlichkeit oder erhebliche Ehrverletzungen gegen den Angestellten oder dessen Angehörige zuschulden kommen läßt oder es verweigert, den Angestellten gegen solche Handlungen eines Mitbediensteten oder eines Angehörigen des Dienstgebers zu schützen.
+
+## Art. 1 § 28
+<!-- {"label":"Art. 1 § 28","id":"NOR12092397","since":"1921-07-01"} -->
+
+**§ 28.**
+(1) Wenn der Angestellte ohne wichtigen Grund vorzeitig austritt oder wenn ihn ein Verschulden an der vorzeitigen Entlassung trifft, steht dem Dienstgeber der Anspruch auf Ersatz des ihm verursachten Schadens zu.
+(2) Für die schon bewirkten Leistungen, deren Entgelt noch nicht fällig ist, steht dem Angestellten ein Anspruch auf den entsprechenden Teil des Entgeltes nur insoweit zu, als sie nicht durch die vorzeitige Auflösung des Dienstverhältnisses für den Dienstgeber ihren Wert ganz oder zum größten Teil eingebüßt haben.
+
+## Art. 1 § 30
+<!-- {"label":"Art. 1 § 30","id":"NOR12092399","since":"1921-07-01"} -->
+
+**§ 30.**
+(1) Ist der Angestellte unter der ausdrücklichen Bedingung aufgenommen, daß er den Dienst genau an einem festbestimmten Tage anzutreten hat, so kann der Dienstgeber vom Vertrage zurücktreten, wenn der Angestellte, aus welchem Grund immer, den Dienst an dem bestimmten Tage nicht antritt.
+(2) Außer diesem Falle kann der Dienstgeber vor Antritt des Dienstes vom Vertrage zurücktreten, wenn der Angestellte, ohne durch ein unabwendbares Hindernis gehindert zu sein, den Dienst an dem vereinbarten Tage nicht antritt oder wenn sich infolge eines unabwendbaren Hindernisses der Dienstantritt um mehr als vierzehn Tage verzögert. Das gleiche gilt, wenn ein Grund vorliegt, der den Dienstgeber zur vorzeitigen Entlassung des Angestellten berechtigt.
+(3) Der Angestellte kann vor Antritt des Dienstes vom Vertrage zurücktreten, wenn ein Grund vorliegt, der ihn zum vorzeitigen Austritt aus dem Dienstverhältnisse berechtigt. Das gleiche gilt, wenn sich der Dienstantritt infolge Verschuldens des Dienstgebers oder infolge eines diesen treffenden Zufalles um mehr als vierzehn Tage verzögert. Tritt der Angestellte im letzteren Fall ungeachtet der Verzögerung den Dienst an, so gebührt ihm das Entgelt von dem Tage, an dem der Dienst hätte angetreten werden sollen.
+(4) Wird vor Antritt des Dienstes über das Vermögen des Dienstgebers der Konkurs eröffnet, so kann sowohl der Masseverwalter als der Angestellte vom Vertrage zurücktreten.
+
+## Art. 1 § 31
+<!-- {"label":"Art. 1 § 31","id":"NOR12092400","since":"1921-07-01"} -->
+
+**§ 31.**
+(1) Ist der Dienstgeber ohne wichtigen Grund vom Vertrage zurückgetreten oder hat er durch sein schuldbares Verhalten dem Angestellten zum Rücktritte begründeten Anlaß gegeben, so hat er dem Angestellten das Entgelt zu ersetzen, das diesem für den Zeitraum gebührt, der bei ordnungsmäßiger Kündigung durch den Dienstgeber vom Tage des Dienstantrittes bis zur Beendigung des Dienstverhältnisses hätte verstreichen müssen. Wenn das Dienstverhältnis auf bestimmte Zeit eingegangen wurde, hat der Dienstgeber dem Angestellten, falls die vereinbarte Dienstdauer drei Monate nicht übersteigt, das für die ganze Dauer entfallende Entgelt, falls die vereinbarte Dienstdauer dagegen drei Monate übersteigt, den für drei Monate entfallenden Teilbetrag des Entgeltes zu ersetzen. Allfällige weitere Schadenersatzansprüche werden durch die vorstehenden Bestimmungen nicht berührt.
+(2) Die gleichen Ansprüche stehen dem Angestellten zu, wenn der Masseverwalter vom Vertrage zurückgetreten ist.
+(3) Ist der Angestellte ohne wichtigen Grund vom Vertrage zurückgetreten oder hat er durch sein schuldbares Verhalten dem Dienstgeber zum Rücktritte begründeten Anlaß gegeben, so kann der Dienstgeber Schadenersatz verlangen.
+
+## Art. 1 § 32
+<!-- {"label":"Art. 1 § 32","id":"NOR12092401","since":"1921-07-01"} -->
+
+**§ 32.**
+Trifft beide Teile ein Verschulden an dem Rücktritt oder der vorzeitigen Lösung des Dienstverhältnisses, so hat der Richter nach freiem Ermessen zu entscheiden, ob und in welcher Höhe ein Ersatz gebührt.
+
+## Art. 1 § 33
+<!-- {"label":"Art. 1 § 33","id":"NOR12092402","since":"1921-07-01"} -->
+
+**Rangordnung der Ansprüche im Konkurs.**
+**§ 33.**
+Insoweit die vom Angestellten auf Grund der §§ 20, 23, 29 und 31 geltend gemachten Forderungen den Betrag des für ein Jahr entfallenden Entgeltes nicht übersteigen, gehören sie in die erste Klasse der Konkursforderungen (§ 51, Z. 2, KO.) und im Ausgleichsverfahren zu den ein Vorrecht genießenden Forderungen (§ 23, Z. 3, Ausgleichsordnung).
+
+## Art. 1 § 34
+<!-- {"label":"Art. 1 § 34","id":"NOR12092403","since":"1921-07-01"} -->
+
+**Frist zur Geltendmachung der Ansprüche.**
+**§ 34.**
+(1) Ersatzansprüche wegen vorzeitigen Austrittes oder vorzeitiger Entlassung im Sinne der §§ 28 und 29, ferner Ersatzansprüche wegen Rücktrittes vom Vertrage im Sinne des § 31 müssen bei sonstigem Ausschlusse binnen sechs Monaten gerichtlich geltend gemacht werden.
+(2) Die Frist beginnt bei Ansprüchen der erstgenannten Art mit dem Ablaufe des Tages, an dem der Austritt oder die Entlassung stattfand, bei Ansprüchen der letztgenannten Art mit dem Ablaufe des Tages, an dem der Dienstantritt hätte erfolgen sollen.
+
+## Art. 1 § 35
+<!-- {"label":"Art. 1 § 35","id":"NOR12092404","since":"1921-07-01"} -->
+
+**Kaution.**
+**§ 35.**
+Ist vom Angestellten Kaution geleistet, so kann er, wenn gegen ihn bei Beendigung des Dienstverhältnisses vom Dienstgeber Schadenersatzansprüche erhoben werden, verlangen, daß die Kaution bei Gericht erlegt werde.
+
+## Art. 1 § 36
+<!-- {"label":"Art. 1 § 36","id":"NOR12092405","since":"1921-07-01"} -->
+
+**Konkurrenzklausel.**
+**§ 36.**
+(1) Eine Vereinbarung, durch die der Angestellte für die Zeit nach Beendigung des Dienstverhältnisses in seiner Erwerbstätigkeit beschränkt wird (Konkurrenzklausel), ist unwirksam, wenn der Angestellte zur Zeit der Vereinbarung minderjährig ist oder das Entgelt zur Zeit der Beendigung des Dienstverhältnisses den Betrag von 120.000 K nicht übersteigt.
+(2) Bei höherem Entgelt ist eine solche Vereinbarung nur insoweit wirksam als:
+- 1. sich die Beschränkung auf die Tätigkeit in dem Geschäftszweige des Dienstgebers bezieht und den Zeitraum eines Jahres nicht übersteigt, und
+- 2. die Beschränkung nicht nach Gegenstand, Zeit oder Ort und im Verhältnisse zu dem geschäftlichen Interesse, das der Dienstgeber an ihrer Einhaltung hat, eine unbillige Erschwerung des Fortkommens des Angestellten enthält.
+
+## Art. 1 § 37
+<!-- {"label":"Art. 1 § 37","id":"NOR12092406","since":"1921-07-01"} -->
+
+**§ 37.**
+(1) Hat der Dienstgeber durch schuldbares Verhalten dem Angestellten begründeten Anlaß zum vorzeitigen Austritt oder zur Kündigung des Dienstverhältnisses gegeben, so kann er die durch die Konkurrenzklausel begründeten Rechte gegen den Angestellten nicht geltend machen.
+(2) Das gleiche gilt, wenn der Dienstgeber das Dienstverhältnis löst, es sei denn, daß der Angestellte durch schuldbares Verhalten hiezu begründeten Anlaß gegeben oder daß der Dienstgeber bei der Auflösung des Dienstverhältnisses erklärt hat, während der Dauer der Beschränkung dem Angestellten das ihm zuletzt zukommende Entgelt zu leisten.
+(3) Hat der Angestellte für den Fall des Zuwiderhandelns gegen die Konkurrenzklausel eine Konventionalstrafe versprochen, so kann der Dienstgeber nur die verwirkte Konventionalstrafe verlangen. Der Anspruch auf Erfüllung oder auf Ersatz eines weiteren Schadens ist ausgeschlossen.
+
+## Art. 1 § 38
+<!-- {"label":"Art. 1 § 38","id":"NOR12092407","since":"1921-07-01"} -->
+
+**Konventionalstrafen.**
+**§ 38.**
+Konventionalstrafen unterliegen dem richterlichen Mäßigungsrechte.
+
+## Art. 1 § 39
+<!-- {"label":"Art. 1 § 39","id":"NOR12092408","since":"1921-07-01"} -->
+
+**Zeugnis.**
+**§ 39.**
+(1) Der Dienstgeber ist verpflichtet, bei Beendigung des Dienstverhältnisses dem Angestellten auf Verlangen ein schriftliches Zeugnis über die Dauer und die Art der Dienstleistung auszustellen. Eintragungen und Anmerkungen im Zeugnisse, durch die dem Angestellten die Erlangung einer neuen Stelle erschwert wird, sind unzulässig.
+(2) Verlangt der Angestellte während der Dauer des Dienstverhältnisses ein Zeugnis, so ist ihm ein solches auf seine Kosten auszustellen.
+(3) Zeugnisse des Angestellten, die sich in der Verwahrung des Dienstgebers befinden, sind ihm auf Verlangen jederzeit auszufolgen.
+
+## Art. 1 § 41
+<!-- {"label":"Art. 1 § 41","id":"NOR12092410","since":"1921-07-01"} -->
+
+**§ 41.**
+Für Streitigkeiten aus den in diesem Gesetze geregelten Dienstverhältnissen sind die Gewerbegerichte zuständig.
+
+## Art. 1 § 42
+<!-- {"label":"Art. 1 § 42","id":"NOR12092411","since":"1921-07-01"} -->
+
+**§ 42.**
+(1) Insoweit dieses Gesetz nichts anderes bestimmt, finden die Vorschriften des allgemeinen bürgerlichen Rechtes über den Dienstvertrag auf die in diesem Gesetze geregelten Dienstverhältnisse Anwendung.
+(2) Desgleichen bleiben, insoweit dieses Gesetz nicht etwas anderes bestimmt, die Vorschriften der Gewerbeordnung, mit Ausnahme der §§ 72, 77 und 84, für die in diesem Gesetze geregelten Dienstverhältnisse, auf welche die Gewerbeordnung Anwendung findet, aufrecht.
+
+## Art. 3
+<!-- {"label":"Art. 3","id":"NOR12092414","since":"1921-07-01"} -->
+
+**Artikel III.**
+Die auf Grund dieses Gesetzes gebührende Abfertigung ist in die Abfertigung auf Grund der Vollzugsanweisungen vom 2. Juni 1919, St. G. Bl. Nr. 301, und vom 11. Juni 1920, St. G. Bl. Nr. 269, über den Schutz von Dienstnehmern bei Verlegung von Unternehmungen und bei Veräußerung von Betriebsmitteln ins Ausland einzurechnen.
+
+## Art. 4
+<!-- {"label":"Art. 4","id":"NOR12092415","since":"1921-07-01"} -->
+
+**Artikel IV.**
+Für Privatlehranstalten kann eine von den Bestimmungen des § 20 abweichende Regelung nach Anhörung der Körperschaften, denen die Vertretung der in Betracht kommenden Interessen obliegt, durch Verordnung getroffen werden.
+
+## Art. 5
+<!-- {"label":"Art. 5","id":"NOR12092416","since":"1921-07-01"} -->
+
+**Artikel V.**
+Auf Handlungslehrlinge im Sinne der Gewerbeordnung finden hinsichtlich des Urlaubes die Bestimmungen des Arbeiterurlaubsgesetzes vom 30. Juli 1919, St. G. Bl. Nr. 395, Anwendung.
+
+## Art. 6
+<!-- {"label":"Art. 6","id":"NOR12092417","since":"1921-07-01"} -->
+
+**Artikel VI.**
+(1) Nach Anhörung der Körperschaften, denen die Vertretung der in Betracht kommenden Interessen obliegt, kann unter Bedacht auf die Art des Unternehmens und die Bedürfnisse der Bevölkerung durch Verordnung bestimmt werden, daß die Vorschriften über die Sonntagsruhe und die achtstündige Arbeitszeit auf die im § 2 dieses Gesetzes angeführten Unternehmungen, soweit für diese nicht schon eine gesetzliche Regelung gilt, entsprechende Anwendung finden.
+(2) Die näheren Anordnungen über die Kompetenz und über die Befugnisse der Behörden zur Entgegennahme von Anzeigen und zur Ahndung von Zuwiderhandlungen, und zwar im Rahmen der Bestimmungen des § 133 Gew. O., sowie über die zulässigen Rechtsmittel sind durch Verordnung zu erlassen.
+
+## Art. 7
+<!-- {"label":"Art. 7","id":"NOR12092418","since":"1921-07-01"} -->
+
+**Artikel VII.**
+Unberührt bleiben:
+- 1. Die Bestimmungen des Journalistengesetzes vom 11. Februar 1920, St. G. Bl. Nr. 88, sofern sie für die Redakteure (Schriftleiter) günstiger sind als die Bestimmungen dieses Gesetzes.
+- 2. Die Bestimmungen des Gesetzes vom 30. Juli 1919, St. G. Bl. Nr. 410, betreffend die Schaffung einer Gehaltskasse zur Sicherung von Dienstaltersbezügen der in den öffentlichen und Anstaltsapotheken angestellten Pharmazeuten.
+
+## Art. 11
+<!-- {"label":"Art. 11","id":"NOR12092422","since":"1921-07-01"} -->
+
+**Artikel XI.**
+Mit dem Vollzuge dieses Gesetzes sind die Bundesminister für Justiz und für soziale Verwaltung im Einvernehmen mit den beteiligten Bundesministerien betraut.
