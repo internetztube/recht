@@ -2260,7 +2260,7 @@ Die Anwartschaft (Pension) darf das im § 132 Abs. 5 und den darauf beruhenden R
 § 188. § 22a und § 26c, jeweils samt Überschrift, sowie § 55 Abs. 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 30/1998 treten mit 1. Jänner 1998 in Kraft.
 
 ## § 190
-<!-- {"label":"§ 190","id":"NOR12117017","since":"1999-01-01","amended_by":"BGBl. I Nr. 10/1999"} -->
+<!-- {"label":"§ 190","id":"NOR12117009","since":"1999-01-13","amended_by":"BGBl. I Nr. 15/1999"} -->
 
 **Schlußbestimmungen zum Bundesgesetz BGBl. I Nr. 142/1998 (26. Novelle)**
 § 190. (1) Es treten in Kraft:
@@ -2271,6 +2271,7 @@ Die Anwartschaft (Pension) darf das im § 132 Abs. 5 und den darauf beruhenden R
 (2) § 24b Abs. 1 in der bis zum Ablauf des 31. Dezember 1999 geltenden Fassung ist in den Kalenderjahren 1997, 1998 und 1999 mit der Maßgabe anzuwenden, daß eine Pflichtversicherung gemäß § 1 Abs. 1 Z 7, 12 oder 14 lit. b einer Krankenversicherung auf Grund einer Erwerbstätigkeit gleichzuhalten ist.
 (3) § 24b Abs. 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 142/1998 ist erstmals für das Beitragsjahr 1998 anzuwenden.
 (4) Leidet der (die) Versicherte am 1. August 1998 an einer Krankheit, die erst auf Grund der Anlage 1 zum ASVG in der Fassung des Bundesgesetzes BGBl. I Nr. 138/1998 als Berufskrankheit gilt, oder ist er (sie) vor dem 1. August 1998 an einer solchen Krankheit gestorben, so sind an ihn (sie) oder an seine (ihre) Hinterbliebenen die Leistungen der Unfallversicherung zu erbringen, wenn der Versicherungsfall nach dem 31. Dezember 1955 eingetreten ist; die Leistungen sind frühestens ab 1. August 1998 zu erbringen, wenn der Antrag bis zum Ablauf des 31. Juli 1999 gestellt wird; wird der Antrag nach dem 31. Juli 1999 gestellt, so gebühren die Leistungen frühestens ab dem Tag der Antragstellung.
+(5) Besteht am 1. Jänner 1999 kein Gesamtvertrag gemäß § 343c Abs. 1 Z 1 und 2 ASVG, so dürfen die Zahnambulatorien ab diesem Zeitpunkt Leistungen des festsitzenden Zahnersatzes so lange erbringen, als kein solcher Gesamtvertrag besteht. Die Krankenversicherungsträger haben sich bei der Leistungserbringung des festsitzenden Zahnersatzes auf ständige Ambulatoriumspatienten, auf Patienten mit besonderen medizinischen Indikationen sowie auf Patienten in geringen Einkommens- bzw. Vermögensverhältnissen zu konzentrieren. Die Krankenversicherungsträger dürfen in den Zahnambulatorien im Bereich des festsitzenden Zahnersatzes keine kosmetischen Luxusleistungen, ebenso keine umfangreichen festsitzenden Zahnersatzkonstruktionen erbringen, die als Gesamtarbeit wegen ihrer Größe ein außergewöhnliches Risiko darstellen.
 
 ## § 191
 <!-- {"label":"§ 191","id":"NOR12117010","since":"1999-01-09","amended_by":"BGBl. I Nr. 10/1999"} -->
