@@ -869,6 +869,14 @@ Für die Sorgfaltspflicht und Verantwortlichkeit der Aufsichtsratsmitglieder gil
 (4) Entspricht weder der Vorstand noch der Aufsichtsrat dem Verlangen, so hat das Gericht die Aktionäre, die das Verlangen gestellt haben, zur Einberufung der Hauptversammlung oder zur Ankündigung des Gegenstandes zu ermächtigen. Zugleich hat das Gericht den Vorsitzenden der Versammlung zu bestimmen. Auf die Ermächtigung muß bei der Einberufung oder Ankündigung hingewiesen werden.
 (5) In den Fällen der Abs. 2 bis 4 beschließt die Versammlung darüber, ob die Kosten von der Gesellschaft getragen werden sollen.
 
+## § 107
+<!-- {"label":"§ 107","id":"NOR12027352","since":"1991-06-01","amended_by":"BGBl. Nr. 608/1990"} -->
+
+§. 107 Einberufungsfrist
+(1) Zwischen dem Tag der letzten Veröffentlichung der Einberufung und dem Tag der Hauptversammlung muß ein Zeitraum von mindestens vierzehn Tagen liegen.
+(2) Macht die Satzung die Ausübung des Stimmrechts davon abhängig, daß die Aktien bis zu einem bestimmten Zeitpunkt vor der Versammlung hinterlegt werden, so ist die Frist so zu bemessen, daß für die Hinterlegung mindestens vierzehn Tage frei bleiben. In diesem Fall genügt die Hinterlegung bei einem Notar oder bei der Hauptniederlassung einer inländischen Bank. Wenn die Satzung dies zuläßt, können in der Einberufung zur Hauptversammlung auch andere Unternehmen, die Bank- oder Sparkassengeschäfte betreiben (Kreditunternehmungen), als weitere Hinterlegungsstellen bestimmt werden.
+(3) Trifft die Satzung keine Bestimmung gemäß Abs. 2 erster Satz, so müssen die Aktionäre zur Ausübung des Stimmrechts zugelassen werden, wenn sie sich nicht später als am dritten Tag vor der Versammlung anmelden.
+
 ## § 108
 <!-- {"label":"§ 108","id":"NOR12027353","since":"1966-01-01"} -->
 
