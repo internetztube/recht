@@ -244,6 +244,11 @@ Urlaubs- und Abfertigungskarte
 - 1. Das Bauarbeiter-Urlaubsgesetz 1957, BGBl. Nr. 128, in der Fassung der Bundesgesetze BGBl. Nr. 108/1958, 270/1961, 311/1964, 68/1966, 408/1968 und 317/1971.
 - 2. Die Durchführungsverordnung zum Bauarbeiter-Urlaubsgesetz vom 26. Mai 1946, BGBl. Nr. 114, in der Fassung der Verordnungen BGBl. Nr. 192/1946, 260/1956 und 445/1971.
 
+## § 42
+<!-- {"label":"§ 42","id":"NOR40040314","since":"1993-04-21","amended_by":"BGBl. Nr. 256/1993"} -->
+
+§ 42. § 2 Abs. 4, § 3 Abs. 5 und § 41 in der Fassung des Bundesgesetzes BGBl. Nr. 256/1993 treten mit 1. Juli 1993 in Kraft. Die sich daraus ergebende Änderung der Zuständigkeit zur Erlassung der Verordnungen gilt für die Erlassung von Verordnungen nach dem 30. Juni 1993 und die Aufhebung von vor dem 1. Juli 1993 erlassenen Verordnungen.
+
 ## Art. 2
 <!-- {"label":"Art. 2","id":"NOR40040421","since":"1984-01-01"} -->
 
