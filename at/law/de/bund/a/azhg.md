@@ -165,7 +165,7 @@ Logistik (S 4) ........................... 3 Werteinheiten,
 § 11. Die Höhe des Unterkunfts- und Verpflegszuschlages ist nach Maßgabe des § 4 Z 7 durch den jeweils zuständigen Bundesminister im Einvernehmen mit dem Bundeskanzler festzusetzen.
 
 ## § 12
-<!-- {"label":"§ 12","id":"NOR12017531","since":"2002-01-01"} -->
+<!-- {"label":"§ 12","id":"NOR40048746","since":"2005-01-01","amended_by":"BGBl. I Nr. 130/2003"} -->
 
 **Auszahlung der Auslandszulage**
 § 12. (1) Die Auslandszulage ist monatlich im nachhinein auszuzahlen.
@@ -173,17 +173,17 @@ Logistik (S 4) ........................... 3 Werteinheiten,
 (3) Die Pfändbarkeit richtet sich nach der Exekutionsordnung, RGBl. Nr. 79/1896. Ausgenommen von der Pfändbarkeit sind folgende unpfändbaren Teile:
 - 1. der Unterkunfts- und Verpflegszuschlag gemäß § 11,
 - 2. 50% der nach Abzug von Z 1 verbleibenden Auslandszulage.
-(4) Ist der Betrag der auszuzahlenden Geldleistung nicht durch 10 Cent teilbar, sind Restbeträge von weniger als 5 Cent zu vernachlässigen und Restbeträge von 5 Cent und mehr als volle 10 Cent auszuzahlen („kaufmännische Rundung“).
+(4) Auszahlungsbeträge oder einzelne Bestandteile sind nötigenfalls auf ganze Cent kaufmännisch zu runden.
 (5) (Anm.: tritt mit Ablauf des 31. 12. 2001 außer Kraft)
 
 ## § 13
-<!-- {"label":"§ 13","id":"NOR12017521","since":"1999-04-01"} -->
+<!-- {"label":"§ 13","id":"NOR40048823","since":"2005-01-01","amended_by":"BGBl. I Nr. 130/2003"} -->
 
-Beginn, Enden und Änderungen des Anspruches
+**Beginn, Enden und Änderungen des Anspruches**
 § 13. Besteht der Anspruch auf den Sockelbetrag oder auf Zuschläge
 - 1. wegen des Beginns oder des Endens der Entsendung in das Ausland oder der Vorbereitung eines Auslandseinsatzes im Inland oder
 - 2. wegen einer Änderung des für die Bemessung der Zuschläge maßgebenden Sachverhaltes
-nicht für einen vollen Kalendermonat, so gebühren diese mit je einem Dreißigstel für jeden Tag dieses Kalendermonats, an dem ein solcher Anspruch besteht.
+nicht für einen vollen Kalendermonat, so gebühren diese nur mit dem verhältnismäßigen Teil.
 
 ## § 14
 <!-- {"label":"§ 14","id":"NOR40017127","since":"2001-04-01","amended_by":"BGBl. I Nr. 30/2001"} -->
@@ -221,7 +221,7 @@ der für sie jeweils nach Abs. 3 in Betracht kommenden Entlohnungsgruppe.
 § 15a. Die Vollziehung dieses Teiles obliegt, soweit der Zuständigkeitsbereich des Bundesministers für Landesverteidigung betroffen ist, dem Heerespersonalamt. Die Entscheidung über Berufungen obliegt dem Bundesminister für Landesverteidigung.
 
 ## § 16
-<!-- {"label":"§ 16","id":"NOR40048825","since":"2003-12-31","amended_by":"BGBl. I Nr. 130/2003"} -->
+<!-- {"label":"§ 16","id":"NOR40061726","since":"2005-01-01","amended_by":"BGBl. I Nr. 176/2004"} -->
 
 **2. TEIL**
 BESONDERE HILFELEISTUNGEN AN HINTERBLIEBENE
@@ -320,7 +320,7 @@ zu Tode kommt.
 - 2. die für die Evidenthaltung erforderlichen Meldepflichten zu erfüllen, die vom Bundesminister für Landesverteidigung durch Verordnung festzulegen sind.
 
 ## § 27
-<!-- {"label":"§ 27","id":"NOR40048829","since":"2003-12-01","amended_by":"BGBl. I Nr. 130/2003"} -->
+<!-- {"label":"§ 27","id":"NOR40061727","since":"2005-01-01","amended_by":"BGBl. I Nr. 176/2004"} -->
 
 **2. Abschnitt**
 **Bereitstellungsprämie**
@@ -332,7 +332,7 @@ zu Tode kommt.
 (5) Ist der Betrag der auszuzahlenden Geldleistung nicht durch 10 Cent teilbar, sind Restbeträge von weniger als 5 Cent zu vernachlässigen und Restbeträge von 5 Cent und mehr als volle 10 Cent auszuzahlen (“kaufmännische Rundung”).
 
 ## § 28
-<!-- {"label":"§ 28","id":"NOR40048831","since":"2003-12-01","amended_by":"BGBl. I Nr. 130/2003"} -->
+<!-- {"label":"§ 28","id":"NOR40048832","since":"2005-01-01","amended_by":"BGBl. I Nr. 130/2003"} -->
 
 **Dauer des Anspruches**
 § 28. (1) Der Anspruch auf die Bereitstellungsprämie beginnt
