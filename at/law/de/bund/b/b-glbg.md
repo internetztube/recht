@@ -559,13 +559,14 @@ Berichtswesen
 (4) Die Bundesregierung hat dem Nationalrat bis zum 1. Oktober jedes zweiten Jahres, erstmalig zum 1. Oktober 1996, unter Bedachtnahme auf die Berichte nach Abs. 1 einen umfassenden Bericht über den Stand der Verwirklichung der Gleichbehandlung und Frauenförderung im Bundesdienst (Gleichbehandlungsbericht) vorzulegen.
 
 ## § 54
-<!-- {"label":"§ 54","id":"NOR12110052","since":"1995-01-13","amended_by":"BGBl. Nr. 43/1995"} -->
+<!-- {"label":"§ 54","id":"NOR12110633","since":"1995-08-09","amended_by":"BGBl. Nr. 522/1995"} -->
 
 Inkrafttreten
 § 54. (1) Dieses Bundesgesetz tritt mit dem der Kundmachung im Bundesgesetzblatt folgenden Tag, § 21 mit 1. März 1993 in Kraft.
 (2) Dieses Bundesgesetz ist auf Sachverhalte anzuwenden, die nach dem der Kundmachung im Bundesgesetzblatt folgenden Tag verwirklicht wurden.
 (3) Die Überschrift nach § 49 im Inhaltsverzeichnis, § 2 Abs. 3a, § 4 erster Satz, § 18 Abs. 1, § 19 Abs. 1 erster Satz, § 20 Z 6, § 21 Abs. 2 Z 4, § 23 Abs. 4, § 32 Abs. 2 Z 2, § 41 Abs. 2, § 53 Abs. 1 und § 53 Abs. 4 in der Fassung des Bundesgesetzes BGBl. Nr. 16/1994 treten mit 1. Jänner 1994 in Kraft.
 (4) § 20 Z 6, § 23 Abs. 2 Z 5, § 27 Abs. 7 und § 28 Abs. 2 Z 2 in der Fassung des Bundesgesetzes BGBl. Nr. 43/1995 treten mit 1. Jänner 1995 in Kraft.
+(5) § 26 Abs. 8 und § 37 Abs. 6 in der Fassung des Bundesgesetzes BGBl. Nr. 522/1995 treten mit 1. Jänner 1995 in Kraft.
 
 ## § 55
 <!-- {"label":"§ 55","id":"NOR12106983","since":"1993-02-13"} -->
