@@ -37,6 +37,13 @@ Anwendungsbereich
 (4) Für die Vertragsbediensteten der Österreichischen Salinen, der Österreichischen Bundesbahnen, der "Österreichischen Bundesforste" und des Dorotheums, für die besondere Dienstordnungen bestehen, bleiben diese Dienstordnungen in Geltung. Sie können abgeändert oder durch neue Dienstordnungen ersetzt werden. Auf die unter eine solche Dienstordnung fallenden Vertragsbediensteten finden die Bestimmungen dieses Bundesgesetzes keine Anwendung.
 (5) Durch Verordnung der Bundesregierung können weitere Gruppen von Vertragsbediensteten des Bundes von der Anwendung dieses Bundesgesetzes ausgenommen und von der Anwendung ausgenommene Gruppen der Anwendung dieses Bundesgesetzes unterstellt werden.
 
+## § 2
+<!-- {"label":"§ 2","id":"NOR12097669","since":"1974-07-01","amended_by":"BGBl. Nr. 397/1975"} -->
+
+Kollektivverträge
+§ 2. (1) Werden Gruppen von Vertragsbediensteten nach § 1 Abs. 5 durch Verordnung der Bundesregierung von der Anwendung dieses Bundesgesetzes ausgenommen, so bleiben die Bestimmungen dieses Bundesgesetzes oder der im § 1 Abs. 4 bezeichneten Dienstordnungen bis zu dem Tage rechtsverbindlich, an dem für sie ein Kollektivvertrag oder eine Satzung im Sinne des Arbeitsverfassungsgesetzes, BGBl. Nr. 22/1974, rechtswirksam wird.
+(2) Werden Gruppen von Vertragsbediensteten nach § 1 Abs. 5 durch Verordnung der Bundesregierung der Anwendung dieses Bundesgesetzes unterstellt, so erlöschen die Rechtswirkungen eines für sie geltenden oder nach § 13 des Arbeitsverfassungsgesetzes weiterwirkenden Kollektivvertrages, einer für sie geltenden Satzung (§ 18 des Arbeitsverfassungsgesetzes) oder der sonst für sie geltenden Bestimmungen in dem Zeitpunkt, in dem für sie die Bestimmungen dieses Bundesgesetzes wirksam werden.
+
 ## § 4
 <!-- {"label":"§ 4","id":"NOR12094511","since":"1961-07-01","amended_by":"BGBl. Nr. 165/1961"} -->
 
