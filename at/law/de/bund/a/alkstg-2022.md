@@ -43,14 +43,14 @@ hergestellt worden ist.
 (3) Die Alkoholsteuer ermäßigt sich auf 90 vH des im Abs. 1 angeführten Steuersatzes für Alkohol, der unter Abfindung bis höchstens 100 l A über die Erzeugungsmenge hinaus hergestellt wird.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR12053331","since":"1995-01-01"} -->
+<!-- {"label":"§ 3","id":"NOR40030644","since":"2002-07-01","amended_by":"BGBl. I Nr. 84/2002"} -->
 
 **Bemessungsgrundlage**
 § 3. (1) Die Alkoholsteuer ist von der Alkoholmenge zu berechnen, die in der Ware enthalten ist, die der Steuerpflicht unterliegt, sofern die Alkoholmenge nicht pauschal zu ermitteln ist.
 (2) Alkoholmenge im Sinne dieses Bundesgesetzes ist die Menge an reinem Ethylalkohol in Liter, gemessen bei einer Temperatur von 20 ºC (l A), die in einem Erzeugnis enthalten ist.
 (3) Der Bundesminister für Finanzen kann für Waren,
 - 1. bei denen die Ermittlung der Alkoholmenge im Einzelfall einen unverhältnismäßig großen Arbeitsaufwand erfordern würde und
-- 2. deren Massegehalt an Alkohol um nicht mehr als 2,4% oder deren Volumenkonzentration an Alkohol um nicht mehr als 3% schwankt, den Alkoholgehalt, der bei Bemessung der Alkoholsteuer zugrunde zu legen ist, allgemein durch Verordnung oder im Einzelfall durch Bescheid pauschal festsetzen.
+- 2. deren Massegehalt an Alkohol um nicht mehr als 2,4% oder deren Volumenkonzentration an Alkohol um nicht mehr als 3% schwankt, den Alkoholgehalt, der bei Bemessung der Alkoholsteuer zugrunde zu legen ist, durch Verordnung pauschal festsetzen.
 
 ## § 4
 <!-- {"label":"§ 4","id":"NOR12055394","since":"1996-09-01","amended_by":"BGBl. Nr. 427/1996"} -->
@@ -225,7 +225,7 @@ Steuererstattung oder Steuervergütung bei Aufnahme in Steuerlager im Steuergebi
 (4) Das Zollamt kann dem Inhaber eines Freischeins über schriftlichen Antrag gestatten, Alkohol an einen anderen Inhaber eines Freischeins oder ein Alkohollager abzugeben. Für Alkohol, der im Verwendungsbetrieb untergeht oder unter amtlicher Überwachung vernichtet wird, gilt § 82 sinngemäß. Solcher Alkohol gilt nicht als weggebracht.
 
 ## § 17
-<!-- {"label":"§ 17","id":"NOR40014294","since":"2001-01-01","amended_by":"BGBl. I Nr. 142/2000"} -->
+<!-- {"label":"§ 17","id":"NOR40030646","since":"2002-07-01","amended_by":"BGBl. I Nr. 84/2002"} -->
 
 **Vergällung**
 § 17. (1) Alkohol, der gemäß § 4 Abs. 1 Z 2, 4, 5 und 8 genannten Zwecke verwendet werden soll, ist nach Maßgabe der Abs. 2 bis 5 zum menschlichen Genuß unbrauchbar zu machen (Vergällung).
@@ -235,45 +235,17 @@ Steuererstattung oder Steuervergütung bei Aufnahme in Steuerlager im Steuergebi
 - 1. in welcher Weise Vergällungen vorzunehmen sind und
 - 2. welche Mindestmengen an Vergällungsmitteln zur vollständigen Vergällung von 100 l A zugelassen werden.
 (5) Zur Vergällung von 100 l A werden folgende Mindestmengen an Vergällungsmittel zugelassen:
-1. allgemein 1,0 Liter Methylethylketon
-2. zur Herstellung von
-a) Brauglasur 6,0 Kilogramm Schellack oder
-1,0 Kilogramm
-Fichtenkolophonium
-b) wissenschaftlichen 1,0 Liter Petrolether oder
-Präparaten zu Lehrzwecken, 2,0 Liter Toluol
-zur Vornahme von chemischen
-Untersuchungen aller Art,
-zum Ansetzen von Chemikalien
-und Reagenzien für den
-eigenen Laborbedarf, zur
-Herstellung, Aufbewahrung
-und Sterilisation von
-medizinischem Nahtmaterial
-und zur Herstellung von
-Siegellack
-c) Emulsionen und ähnlichen 5,0 Liter Ethylether oder
-ähnlichen Zubereitungen 2,0 Liter Toluol
-für photographische Zwecke,
-Lichtdruck- und
-Lichtpausverfahren und zur
-Herstellung von
-Verbandstoffen mit Ausnahme
-von Kollodium
-d) Druckfarben 2,0 Liter Cyclohexan
-e) Essig 6,0 Kilogramm Essigsäure,
-gerechnet als wasserfreie
-Säure
-f) kosmetischen Mitteln oder 0,5 Kilogramm
-Mitteln zur Phthalsäurediethylester oder
-Geruchsverbesserung 0,5 Kilogramm Thymol
-g) (Anm.: aufgehoben durch BGBl. I Nr. 142/2000)
-3. zu Reinigungs- und 2,0 Liter Toluol oder
-Desinfektionszwecken, sofern 1,0 Liter Petroleumbenzin
-keine Heilwirkung beabsichtigt oder 1,0 Liter Karbolsäure
-ist, und anderen gewerblichen
-Zwecken
-(6) Sind die im Abs. 5 zugelassenen Vergällungsmittel im Einzelfall nach den Anforderungen des Inhabers eines Freischeines ungeeignet, kann der Bundesminister für Finanzen auf schriftlichen Antrag andere Vergällungsmittel mit Bescheid zulassen oder besondere Überwachungsmaßnahmen anordnen, wenn Gründe der Sicherung des Steueraufkommens oder des Gesundheitsschutzes nicht entgegenstehen.
+| 1. | allgemein | 1,0 Liter Methylethylketon |
+| 2. | zur Herstellung von |
+| a) | Brauglasur | 6,0 Kilogramm Schellack oder 1,0 Kilogramm Fichtenkolophonium |
+| b) | wissenschaftlichen Präparaten zu Lehrzwecken, zur Vornahme von chemischen Untersuchungen aller Art, zum Ansetzen von Chemikalien und Reagenzien für den eigenen Laborbedarf, zur Herstellung, Aufbewahrung und Sterilisation von medizinischem Nahtmaterial und zur Herstellung von Siegellack | 1,0 Liter Petrolether oder 2,0 Liter Toluol |
+| c) | Emulsionen und ähnlichen Zubereitungen für photographische Zwecke, Lichtdruck- und Lichtpausverfahren und zur Herstellung von Verbandstoffen mit Ausnahme von Kollodium | 5,0 Liter Ethylether oder 2,0 Liter Toluol |
+| d) | Druckfarben | 2,0 Liter Cyclohexan |
+| e) | Essig | 6,0 Kilogramm Essigsäure, gerechnet als wasserfreie Säure |
+| f) | kosmetischen Mitteln oder Mitteln zur Geruchsverbesserung | 0,5 Kilogramm Phthalsäurediethylester oder 0,5 Kilogramm Thymol |
+| (Anm.: lit. g aufgehoben durch BGBl. I Nr. 142/2000) |
+| 3. | zu Reinigungs- und Desinfektionszwecken, sofern keine Heilwirkung beabsichtigt ist, und anderen gewerblichen Zwecken | 2,0 Liter Toluol oder 1,0 Liter Petroleumbenzin oder 1,0 Liter Karbolsäure |
+(6) Sind die im Abs. 5 zugelassenen Vergällungsmittel im Einzelfall nach den Anforderungen des Inhabers eines Freischeines ungeeignet, kann das Zollamt auf schriftlichen Antrag andere Vergällungsmittel mit Bescheid zulassen oder besondere Überwachungsmaßnahmen anordnen, wenn Gründe der Sicherung des Steueraufkommens oder des Gesundheitsschutzes nicht entgegenstehen.
 (7) Soll Alkohol aus Mitgliedstaaten oder aus Drittländern bezogen werden, dem ein im Steuergebiet nicht zugelassenes Vergällungsmittel zugesetzt ist, gilt Abs. 6 sinngemäß.
 (8) Es ist verboten, einem vergällten Alkohol das Vergällungsmittel ganz oder teilweise zu entziehen oder dem Alkohol Stoffe beizufügen, die die Wirkung des Vergällungsmittels beeinträchtigen. Wird bei einem wiederholten Einsatz von Alkohol im Produktionsprozeß die Wirkung des Vergällungsmittels gemindert, ist er erneut zu vergällen. Das Zollamt kann Ausnahmen zulassen, wenn steuerliche Belange nicht beeinträchtigt werden.
 (9) Will der Inhaber eines Freischeines Waren herstellen, die keinen Alkohol enthalten und Ist eine Vergällung nicht möglich, kann das Zollamt mit Zustimmung des Bundesministers für Finanzen auf Antrag von einer Vergällung absehen.
@@ -307,7 +279,7 @@ soweit diesen eine Bewilligung gemäß § 20 Abs. 3 oder 31 Abs. 5 erteilt worde
 (4) Als Inhaber der Verschlußbrennerei gilt die Person oder Personenvereinigung, auf deren Namen oder Firma die Betriebsbewilligung lautet.
 
 ## § 21
-<!-- {"label":"§ 21","id":"NOR40014296","since":"2001-01-01","amended_by":"BGBl. I Nr. 142/2000"} -->
+<!-- {"label":"§ 21","id":"NOR40030651","since":"2002-07-01","amended_by":"BGBl. I Nr. 84/2002"} -->
 
 **Errichten und Betreiben von Verschlußbrennereien**
 § 21. (1) Der Antrag auf Erteilung einer Betriebsbewilligung ist bei dem Zollamt schriftlich einzubringen, in dessen Bereich sich der Betrieb befindet. Der Antrag hat zu enthalten:
@@ -322,7 +294,7 @@ soweit diesen eine Bewilligung gemäß § 20 Abs. 3 oder 31 Abs. 5 erteilt worde
 - 2. ein Grund- und Aufriß und eine Beschreibung jeder Herstellungsanlage,
 - 3. eine Beschreibung des Herstellungsverfahrens und der Lagerbehandlung,
 - 4. die Unterlagen für den Nachweis oder die Glaubhaftmachung der Angaben.
-(3) Das Zollamt hat das Ergebnis der Überprüfung der eingereichten Beschreibungen in einer mit dem Antragsteller aufzunehmenden Niederschrift (Befundprotokoll) festzuhalten. An der Überprüfung hat, soweit erforderlich, ein gemäß § 90 bestellter Prüfer mitzuwirken. Das Zollamt hat auf Kosten des Antragstellers die Verschlüsse für die Raum- und Anlagensicherung anzulegen, wenn die hiefür erforderlichen Voraussetzungen erfüllt sind und die Herstellungsanlage den Erfordernissen des § 28 Abs. 2 entspricht. Auf diese Beschreibungen kann in späteren Eingaben des Antragstellers Bezug genommen werden, soweit Änderungen der darin angegebenen Verhältnisse nicht eingetreten sind. Im Bewilligungsbescheid ist die örtliche Begrenzung des Betriebes anzugeben. In der Betriebsbewilligung sind anzugeben:
+(3) Das Zollamt hat das Ergebnis der Überprüfung der eingereichten Beschreibungen in einer mit dem Antragsteller aufzunehmenden Niederschrift (Befundprotokoll) festzuhalten. Das Zollamt hat auf Kosten des Antragstellers die Verschlüsse für die Raum- und Anlagensicherung anzulegen, wenn die hiefür erforderlichen Voraussetzungen erfüllt sind und die Herstellungsanlage den Erfordernissen des § 28 Abs. 2 entspricht. Auf diese Beschreibungen kann in späteren Eingaben des Antragstellers Bezug genommen werden, soweit Änderungen der darin angegebenen Verhältnisse nicht eingetreten sind. Im Bewilligungsbescheid ist die örtliche Begrenzung des Betriebesanzugeben. In der Betriebsbewilligung sind anzugeben:
 - 1. der Standort und die örtliche Begrenzung der Verschlußbrennerei,
 - 2. Art und Beschaffenheit jeder Vorrichtung zum Gewinnen und Reinigen von Alkohol,
 - 3. die zulässige Alkoholherstellung auf jeder Vorrichtung,
@@ -345,12 +317,12 @@ Das Zollamt hat einen die Betriebsbewilligung ändernden Bescheid zu erlassen.
 (2) Der Inhaber der Verschlußbrennerei ist verpflichtet, dem Zollamt andere als im Abs. 1 bezeichnete Änderungen der in den eingereichten Grund- und Aufrissen, Beschreibungen oder der im Befundprotokoll angegebenen Verhältnisse unverzüglich anzuzeigen. Das Befundprotokoll ist, soweit erforderlich, zu ändern.
 
 ## § 23
-<!-- {"label":"§ 23","id":"NOR40014299","since":"2001-01-01","amended_by":"BGBl. I Nr. 142/2000"} -->
+<!-- {"label":"§ 23","id":"NOR40030652","since":"2002-07-01","amended_by":"BGBl. I Nr. 84/2002"} -->
 
 § 23. (1) Der Inhaber einer Verschlußbrennerei ist verpflichtet, dem Zollamt den Zeitpunkt der ersten Aufnahme der Herstellung von Alkohol beziehungsweise Reinigens von Alkohol, jede länger als einen Monat dauernde Einstellung und den Zeitpunkt der Wiederaufnahme der Herstellung von Alkohol anzuzeigen. Die Anzeigen über die Aufnahme der Herstellung von Alkohol sind mindestens eine Woche im voraus, die anderen innerhalb einer Woche, gerechnet vom Eintritt des anzuzeigenden Ereignisses, schriftlich zu erstatten.
 (2) Der Inhaber der Verschlußbrennerei, dem in der Betriebsbewilligung die Herstellung von Alkohol aus einem Gemisch von Alkohol und vergorenen Stoffen bewilligt wurde, hat mindestens eine Woche vor der Aufnahme der Herstellung von Alkohol diese dem Zollamt schriftlich anzuzeigen. In der Anzeige ist der Zeitpunkt der Aufnahme der Herstellung von Alkohol, die Alkoholmenge und die Menge an vergorenen Stoffen anzugeben. Das Zollamt kann besondere Überwachungsmaßnahmen anordnen.
 (3) Der Inhaber der Verschlußbrennerei, dem in der Betriebsbewilligung das wiederholte Reinigen von Alkohol oder das Reinigen von in die Verschlußbrennerei aufgenommenen Alkohol bewilligt wurde, hat mindestens eine Woche vor der Aufnahme des Reinigens den Zeitpunkt der Aufnahme des Reinigens und die Alkoholmenge, die gereinigt werden soll, dem Zollamt schriftlich anzuzeigen. Das Zollamt kann besondere Überwachungsmaßnahmen anordnen.
-(4) Wird Alkohol durch Destillation hergestellt, so gilt als Aufnahme der Herstellung von Alkohol der Beginn des ersten Abtriebes. Wird Alkohol auf andere Weise als durch Destillation hergestellt, so hat der Bundesminister für Finanzen unter Berücksichtigung der zum Gewinnen von Alkohol verwendeten Waren und der hiebei angewandten Verfahren, allgemein durch Verordnung oder im Einzelfall durch Bescheid den Zeitpunkt zu bestimmen, der als Aufnahme der Herstellung von Alkohol anzusehen ist.
+(4) Wird Alkohol durch Destillation hergestellt, so gilt als Aufnahme der Herstellung von Alkohol der Beginn des ersten Abtriebes. Wird Alkohol auf andere Weise als durch Destillation hergestellt, so hat der Bundesminister für Finanzen unter Berücksichtigung der zum Gewinnen von Alkohol verwendeten Waren und der hiebei angewandten Verfahren, durch Verordnung den Zeitpunkt zu bestimmen, der als Aufnahme der Herstellung von Alkohol anzusehen ist.
 (5) In der Verordnung oder in dem Bescheid werden bestimmt:
 - 1. unter Verwendung der Begriffe der Kombinierten Nomenklatur die Bezeichnung der Waren, aus denen Alkohol hergestellt werden soll,
 - 2. die Beschreibung des Herstellungsverfahrens,
@@ -407,12 +379,12 @@ Das Zollamt hat einen die Betriebsbewilligung ändernden Bescheid zu erlassen.
 (7) Der Bundesminister für Finanzen hat durch Verordnung die Formen des amtlichen Verschlusses und die für Raum- und Anlagensicherung maßgeblichen Erfordernisse zu bestimmen.
 
 ## § 29
-<!-- {"label":"§ 29","id":"NOR12055404","since":"1996-09-01","amended_by":"BGBl. Nr. 427/1996"} -->
+<!-- {"label":"§ 29","id":"NOR40030654","since":"2002-07-01","amended_by":"BGBl. I Nr. 84/2002"} -->
 
 **Spirituskontrollmeßapparate, Probenmeßhähne**
 § 29. (1) Spirituskontrollmeßapparate sind Meßgeräte zur Bestimmung von Alkoholmengen. Sie sind so auszustatten, daß der Eintritt einer Störung angezeigt wird.
 (2) Probenmeßhähne sind Meßgeräte, die die Anzahl der entnommenen Alkoholproben anzeigen.
-(3) Spirituskontrollmeßapparate und Probenmeßhähne sind vom Bundesamt für Eich- und Vermessungswesen zur Eichung zuzulassen, wenn die Zweckmäßigkeit ihrer Einrichtung und die Tauglichkeit im Hinblick auf die Erfordernisse dieses Bundesgesetzes erfüllt werden. Bei Wiederholungsprüfungen ist die Meßrichtigkeit von Spirituskontrollmeßapparaten und Probenmeßhähnen von einem gemäß § 90 bestellten Prüfer zu prüfen.
+(3) Spirituskontrollmeßapparate und Probenmeßhähne sind vom Bundesamt für Eich- und Vermessungswesen zur Eichung zuzulassen, wenn die Zweckmäßigkeit ihrer Einrichtung und die Tauglichkeit im Hinblick auf die Erfordernisse dieses Bundesgesetzes erfüllt werden. Bei Wiederholungsprüfungen ist die Meßrichtigkeit von Spirituskontrollmeßapparaten und Probenmeßhähnen durch das Zollamt zu prüfen.
 
 ## § 30
 <!-- {"label":"§ 30","id":"NOR12053358","since":"1995-01-01"} -->
@@ -479,7 +451,7 @@ Das Zollamt hat einen die Betriebsbewilligung ändernden Bescheid zu erlassen.
 - 2. der zum Lagern von Alkohol bestimmte Raum unter amtlichem Verschluß steht und der Zutritt oder ein anderer Zugriff auf dem im Lager befindlichen Alkohol ohne Verletzung des Verschlusses oder eine leicht wahrnehmbare Beschädigung des Raumes nicht möglich ist.
 
 ## § 33
-<!-- {"label":"§ 33","id":"NOR40014326","since":"2001-01-01","amended_by":"BGBl. I Nr. 142/2000"} -->
+<!-- {"label":"§ 33","id":"NOR40030656","since":"2002-07-01","amended_by":"BGBl. I Nr. 84/2002"} -->
 
 § 33. (1) Das Zollamt hat das Ergebnis der Überprüfung der eingereichten Beschreibungen in einer mit dem Antragsteller aufzunehmenden Niederschrift (Befundprotokoll) festzuhalten. Auf diese Beschreibungen kann in späteren Eingaben des Antragstellers Bezug genommen werden, soweit Änderungen der darin angegebenen Verhältnisse nicht eingetreten sind. Im Bewilligungsbescheid ist die örtliche Begrenzung des Betriebes anzugeben.
 (2) Vor Erteilung der Lagerbewilligung ist Sicherheit in Höhe der Alkoholsteuer zu leisten, die voraussichtlich auf während eines Kalendermonats aus dem offenen Alkohollager weggebrachte und im Lager zum Verbrauch entnommene Erzeugnisse entfällt. Die Höhe der Sicherheitsleistung ist nach angemessener Zeit zu überprüfen und gegebenenfalls anzupassen. Das Zollamt kann auf Antrag die Höhe der Sicherheit bis zu einem Betrag in Höhe der Alkoholsteuer, die voraussichtlich während eines Kalendermonats für aus dem Alkohollager in den freien Verkehr entnommene Erzeugnisse entsteht, einschränken, wenn dieser Betrag den nach den Bestimmungen des ersten Satzes ermittelten Betrag wesentlich unterschreitet und wenn der zur Leistung der Sicherheit Verpflichtete seinen abgabenrechtlichen Verpflichtungen ordnungsgemäß nachkommt und auch sonst keine Umstände bekannt sind, die auf eine Gefährdung der Einbringlichkeit der Alkoholsteuer hinweisen. Bei Vorliegen dieser Voraussetzungen kann das Zollamt weiters in Fällen, in denen in einzelnen Kalendermonaten die Höhe der Sicherheit den monatlichen Durchschnittswert eines Kalenderjahres wesentlich überschreitet, auf Antrag zulassen, dass die Sicherheit unter Zugrundelegung dieses Durchschnittswertes bemessen wird.
@@ -489,7 +461,7 @@ Das Zollamt hat einen die Betriebsbewilligung ändernden Bescheid zu erlassen.
 - 3. die zulässigen Lagerwaren,
 - 4. das zulässige Reinigen von Alkohol auf jeder Vorrichtung,
 - 5. Art und Umfang der zugelassenen Lagerbehandlung.
-(4) Wird eine Lagerbewilligung für ein Alkoholverschlußlager erteilt, so hat bei der Überprüfung gemäß Abs. 1, soweit erforderlich, ein gemäß § 90 bestellter Prüfer mitzuwirken. Das Zollamt hat auf Kosten des Antragstellers die Verschlüsse für die Raumsicherung anzulegen, wenn die hiefür erforderlichen Voraussetzungen erfüllt sind. Das Zollamt hat als Teil des Befundprotokolls ein Verschlußverzeichnis zu führen, in dem festzuhalten sind:
+(4) Wird eine Lagerbewilligung für ein Alkoholverschlusslager erteilt, hat das Zollamt auf Kosten des Antragstellers die Verschlüsse für die Raumsicherung anzulegen, wenn die hiefür erforderlichen Voraussetzungen erfüllt sind. Das Zollamt hat als Teil des Befundprotokolls ein Verschlußverzeichnis zu führen, in dem festzuhalten sind:
 - 1. Ort und Anzahl der angelegten Verschlüsse,
 - 2. Tag und Stunde einer jeden Öffnung und Wiederverschließung des Lagers sowie Anzahl und Ort der hiebei abgenommenen und wiederangelegten Verschlüsse.
 (5) Eine Bewilligung darf nicht erteilt werden, wenn
@@ -874,7 +846,7 @@ Auf diese Unterlagen kann in späteren Eingaben des Antragstellers Bezug genomme
 (2) Das Zollamt hat die Steuer abweichend festzusetzen, soweit die Herstellung von Alkohol infolge höherer Gewalt anders als in der Abfindungsanmeldung vorgesehen erfolgt und dies vom Abfindungsberechtigten dem Zollamt unverzüglich angezeigt wird.
 
 ## § 69
-<!-- {"label":"§ 69","id":"NOR12053397","since":"1995-01-01"} -->
+<!-- {"label":"§ 69","id":"NOR40030658","since":"2002-07-01","amended_by":"BGBl. I Nr. 84/2002"} -->
 
 **Probebetrieb**
 § 69. (1) Ein Probebetrieb ist die Herstellung von Alkohol auf einem einfachen Brenngerät unter amtlicher Überwachung zur Ermittlung der tatsächlich erzielbaren Alkoholausbeute oder der tatsächlichen Brenndauer,
@@ -882,7 +854,7 @@ Auf diese Unterlagen kann in späteren Eingaben des Antragstellers Bezug genomme
 - 2. von Amts wegen.
 Die Probebetriebe sind im Rahmen angemeldeter Brennverfahren vorzunehmen.
 (2) Die Auswertung der Ergebnisse der Probebetriebe obliegt dem Bundesministerium für Finanzen.
-(3) Der Antrag auf Durchführung eines Probebetriebes ist spätestens mit der Abfindungsanmeldung bei dem Zollamt, in dessen Bereich die Herstellung des Alkohols erfolgen soll, schriftlich einzubringen. Beim Probebetrieb ist Alkohol aus einer hinreichenden Menge des alkoholbildenden Stoffes von durchschnittlicher Beschaffenheit herzustellen. Dem Probebetrieb ist ein nach § 90 bestellter Prüfer beizuziehen. Das Zollamt hat für einen alkoholbildenden Stoff einen besonderen Ausbeutesatz oder eine besondere Formel für die Ermittlung der Brenndauer festzusetzen, wenn die bei einem Probebetrieb festgestellte Alkoholausbeute von der in der Verordnung festgesetzten um mehr als 20% abweicht oder die festgestellte Brenndauer, die nach der Verordnung vorgesehene, übersteigt. Die mit der Durchführung des Probebetriebs gemäß Abs. 1 Z 1 im Zusammenhang stehenden Kosten hat der Abfindungsberechtigte zu tragen. Das Ergebnis des Probebetriebs gilt für die weitere Verarbeitung alkoholbildender Stoffe einer Ernte.
+(3) Der Antrag auf Durchführung eines Probebetriebes ist spätestens mit der Abfindungsanmeldung bei dem Zollamt, in dessen Bereich die Herstellung des Alkohols erfolgen soll, schriftlich einzubringen. Beim Probebetrieb ist Alkohol aus einer hinreichenden Menge des alkoholbildenden Stoffes von durchschnittlicher Beschaffenheit herzustellen. Das Zollamt hat für einen alkoholbildenden Stoff einen besonderen Ausbeutesatz oder eine besondere Formel für die Ermittlung der Brenndauer festzusetzen, wenn die bei einem Probebetrieb festgestellte Alkoholausbeute von der in der Verordnung festgesetzten um mehr als 20% abweicht oder die festgestellte Brenndauer, die nach der Verordnung vorgesehene, übersteigt. Die mit der Durchführung des Probebetriebs gemäß Abs. 1 Z 1 im Zusammenhang stehenden Kosten hat der Abfindungsberechtigte zu tragen. Das Ergebnis des Probebetriebs gilt für die weitere Verarbeitung alkoholbildender Stoffe einer Ernte.
 
 ## § 70
 <!-- {"label":"§ 70","id":"NOR12055421","since":"1996-09-01","amended_by":"BGBl. Nr. 427/1996"} -->
@@ -1070,14 +1042,14 @@ ersichtlich sind. § 71 Abs. 3 gilt sinngemäß.
 § 84. Wer ein zugelassenes einfaches Brenngerät oder eine zur Herstellung von Alkohol geeignete amtlich gesicherte Vorrichtung zu anderen Zwecken als zum Herstellen von Alkohol verwenden will, hat dem Zollamt den Beginn und das voraussichtliche Ende der Benützung mindestens eine Woche im Voraus, gerechnet vom Eintritt des anzuzeigenden Ereignisses, schriftlich anzuzeigen.
 
 ## § 85
-<!-- {"label":"§ 85","id":"NOR12055426","since":"1996-09-01","amended_by":"BGBl. Nr. 427/1996"} -->
+<!-- {"label":"§ 85","id":"NOR40030663","since":"2002-07-01","amended_by":"BGBl. I Nr. 84/2002"} -->
 
 § 85. (1) Wer eine geeignete und üblicherweise zur Herstellung von Alkohol verwendete Vorrichtung mit einem Rauminhalt von mehr als zwei Liter herstellt, erwirbt oder veräußert, hat dies dem für die amtliche Aufsicht zuständigen Zollamt innerhalb einer Woche, gerechnet vom Eintritt des anzuzeigenden Ereignisses, schriftlich anzuzeigen.
 (2) Die Anzeige hat zu enthalten:
 - 1. den Tag des Erwerbes, der Veräußerung oder an dem die Herstellung abgeschlossen worden ist,
 - 2. die Bezeichnung der Vorrichtung und, wenn eine Vorrichtung neuer Art erstmals veräußert wird, eine Beschreibung,
 - 3. in den Fällen einer Veräußerung den Namen oder die Firma und die Anschrift des Erwerbers.
-(3) Der Bundesminister für Finanzen kann allgemein durch Verordnung oder im Einzelfall durch Bescheid für bestimmte Vorrichtungen, die üblicherweise nicht zur Herstellung von Alkohol verwendet werden, eine Anzeigepflicht nach Abs. 1 vorsehen.
+(3) Der Bundesminister für Finanzen kann durch Verordnung für bestimmte Vorrichtungen, die üblicherweise nicht zur Herstellung von Alkohol verwendet werden, eine Anzeigepflicht nach Abs. 1 vorsehen.
 (4) Für den Untergang einer zur Herstellung von Alkohol geeigneten Vorrichtung gelten die Abs. 1 bis 3 sinngemäß.
 
 ## § 86
@@ -1134,11 +1106,6 @@ ersichtlich sind. § 71 Abs. 3 gilt sinngemäß.
 - 1. der Inhaber einer Verschlußbrennerei zu dem für die Aufnahme der Alkoholherstellung vorgesehenen Zeitpunkt, wenn die Anzeige über die Aufnahme der Alkoholherstellung ordnungsgemäß erstattet worden ist,
 - 2. der Abfindungsberechtigte mit Beginn der ersten in der Abfindungsanmeldung festgelegten Brennfrist,
 - 3. der Inhaber einer im § 87 Z 3 lit. b und c bezeichneten Vorrichtungen, zu dem für die Benützung vorgesehenen Zeitpunkt, wenn eine Anzeige über die Aufnahme oder Benützung erstattet worden ist.
-
-## § 90
-<!-- {"label":"§ 90","id":"NOR12053418","since":"1995-01-01"} -->
-
-§ 90. Der Bundesminister für Finanzen hat für die Prüfung technischer Fragen, die sich auf Grund dieses Bundesgesetzes ergeben, Beamte oder Vertragsbedienstete als Prüfer zu bestellen, die insbesondere die Verkehrsfähigkeit von Spirituskontrollmeßapparaten im Sinne des Maß- und Eichgesetzes, BGBl. Nr. 152/1950, zu prüfen haben (Meßrichtigkeitsprüfung). Die Bestellung ist an den Nachweis der erforderlichen technischen Kenntnisse geknüpft. Über das Ergebnis jeder Prüfung ist eine Niederschrift aufzunehmen, die, sofern es sich nicht um die Zulassung eines Meßgerätes handelt, dem Befundprotokoll anzuschließen ist. Der Prüfer kann durch geeignete Maßnahmen die Meßgeräte oder Teile davon gegen eine Veränderung sichern, soweit nicht eine eichbehördliche Sicherung erfolgt.
 
 ## § 91
 <!-- {"label":"§ 91","id":"NOR40014356","since":"2001-01-01","amended_by":"BGBl. I Nr. 142/2000"} -->
