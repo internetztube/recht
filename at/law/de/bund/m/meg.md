@@ -166,34 +166,33 @@ das Dezibel (dB) = 0,1 Bel (10 hoch -1 B);
 (7) Die Produkte und Quotienten der in den Abs. 1 bis 6 angeführten Einheiten, ausgenommen die Millimeter-Quecksilbersäule (Abs. 6 Z 8).
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR12153042","since":"1992-04-25","amended_by":"BGBl. Nr. 213/1992"} -->
+<!-- {"label":"§ 3","id":"NOR12155529","since":"1994-08-20","amended_by":"BGBl. Nr. 636/1994"} -->
 
 § 3. (1) Die in § 2 vorgesehene Bildung von Vielfachen und Teilen hat durch Multiplikation eines der in Abs. 4 angeführten Faktoren mit den in § 2 jeweils angegebenen Maßeinheiten zu erfolgen.
 (2) Die Namen der Vielfachen und Teile gemäß Abs. 1 sind mit dem entsprechenden in Abs. 4 angeführten Vorsatz zu bilden; er ist unmittelbar vor den Namen der Maßeinheit zu setzen.
 (3) Die Zeichen der Vielfachen und Teile gemäß Abs. 1 sind mit dem im Abs. 4 angeführten Zeichen des entsprechenden Vorsatzes zu bilden; es ist unmittelbar vor das Zeichen der Maßeinheit zu setzen. Ein Potenzexponent der Maßeinheit hat sich auf das ganze hiebei entstehende neue Zeichen zu beziehen.
 (4)
-Zeichen der
-Faktoren Vorsätze Vorsätze
-10 hoch 24 Yotta Y
-10 hoch 21 Zetta Z
-10 hoch 18 Exa E
-10 hoch 15 Peta P
-10 hoch 12 Tera T
-10 hoch 9 Giga G
-10 hoch 6 Mega M
-10 hoch 3 Kilo k
-10 hoch 2 Hekto h
-10 hoch 1 Deka da
-10 hoch -1 Dezi d
-10 hoch -2 Zenti c
-10 hoch -3 Milli m
-10 hoch -6 Mikro my
-10 hoch -9 Nano n
-10 hoch -12 Piko p
-10 hoch -15 Femto f
-10 hoch -18 Atto a
-10 hoch -21 Zepto z
-10 hoch -24 Yocto y
+| Faktoren | Vorsätze | Zeichen der Vorsätze |
+| 1024 | Yotta | Y |
+| 1021 | Zetta | Z |
+| 1018 | Exa | E |
+| 1015 | Peta | P |
+| 1012 | Tera | T |
+| 109 | Giga | G |
+| 106 | Mega | M |
+| 103 | Kilo | k |
+| 102 | Hekto | h |
+| 101 | Deka | da |
+| 10-1 | Dezi | d |
+| 10-2 | Zenti | c |
+| 10-3 | Milli | m |
+| 10-6 | Mikro | µ |
+| 10-9 | Nano | n |
+| 10-12 | Piko | p |
+| 10-15 | Femto | f |
+| 10-18 | Atto | a |
+| 10-21 | Zepto | z |
+| 10-24 | Yokto | y |
 
 ## § 4
 <!-- {"label":"§ 4","id":"NOR12145301","since":"1988-12-31","amended_by":"BGBl. Nr. 742/1988"} -->
@@ -210,7 +209,7 @@ weiterzugeben.
 (4) Die Verordnungen gemäß Abs. 1 Z 2 und Abs. 3 sind in dem vom Bundesamt für Eich- und Vermessungswesen herauszugebenden „Amtsblatt für das Eichwesen“ kundzumachen. Sie treten mit dem auf ihre Kundmachung folgenden Tag in Kraft, soweit darin kein späterer Wirksamkeitsbeginn bestimmt wird.
 
 ## § 7
-<!-- {"label":"§ 7","id":"NOR12145304","since":"1988-12-31","amended_by":"BGBl. Nr. 742/1988"} -->
+<!-- {"label":"§ 7","id":"NOR12155530","since":"1994-08-20","amended_by":"BGBl. Nr. 636/1994"} -->
 
 **Zweiter Teil**
 **Eichwesen**
@@ -219,9 +218,10 @@ weiterzugeben.
 § 7. (1) Meßgeräte, deren Richtigkeit durch ein rechtlich geschütztes Interesse gefordert wird, sind nach Maßgabe der Bestimmungen des Abschnittes A eichpflichtig.
 (2) Wer ein eichpflichtiges Meßgerät verwendet oder bereit hält, ist dafür verantwortlich, daß das Meßgerät geeicht ist.
 (3) Bereitgehalten im Sinne dieses Bundesgesetzes ist ein Meßgerät, wenn die äußeren Umstände erkennen lassen, daß es ohne besondere Vorbereitung in Gebrauch genommen werden kann. Ein Meßgerät gilt nicht als bereitgehalten, wenn glaubhaft gemacht werden kann, daß es ausschließlich dekorativen oder musealen Zwecken dient.
+(4) Auf Nichtselbsttätigen Waagen, die nicht der Eichpflicht unterliegen, müssen zumindest die Höchstlast in der Form „Max ...“ und der Hersteller angegeben sein.
 
 ## § 8
-<!-- {"label":"§ 8","id":"NOR12153043","since":"1992-04-25","amended_by":"BGBl. Nr. 213/1992"} -->
+<!-- {"label":"§ 8","id":"NOR12155531","since":"1994-08-20","amended_by":"BGBl. Nr. 636/1994"} -->
 
 1. Meßgeräte im amtlichen und im rechtsgeschäftlichen Verkehr
 § 8. (1) Der Eichpflicht unterliegen die nachstehend genannten Meßgeräte, wenn sie im amtlichen oder im rechtsgeschäftlichen Verkehr verwendet oder bereitgehalten werden:
@@ -251,11 +251,13 @@ weiterzugeben.
 - 3. zur Ermittlung des Arbeitslohnes,
 - 4. zur Prüfung von Arbeitsleistungen, sofern die Richtigkeit ihrer Beurteilung durch ein rechtlich zu schützendes Interesse gefordert wird,
 - 5. zur Messung von Sachentschädigungen,
-- 6. für Prüfungen, welche von staatlich autorisierten technischen Versuchsanstalten im Rahmen ihrer Autorisation, von Ziviltechnikern im Rahmen ihrer Befugnis und von Gewerbetreibenden im Rahmen ihrer Gewerbeberechtigung durchgeführt werden,
+- 6. für Prüfungen, welche von Ziviltechnikern im Rahmen ihrer Befugnis oder von Gewerbetreibenden im Rahmen ihrer Gewerbeberechtigung durchgeführt werden,
 - 7. zur Erstattung von Gutachten für gerichtliche Verfahren oder Schiedsgerichtsverfahren sowie von Gutachten für amtliche Zwecke.
 (4) Der Eichpflicht unterliegen die im Abs. 1 Z 2 angeführten Gewichtsstücke und Waagen auch dann, wenn sie in öffentlichen Wägeanstalten verwendet oder bereitgehalten werden.
 (5) Die im Abs. 1 genannten Meßgeräte unterliegen nicht der Eichpflicht, wenn sie ausschließlich zur Herstellung von Fertigpackungen dienen, die gemäß § 19 von der Eichbehörde überwacht werden.
 (6) Viehwaagen, das sind Waagen zur Bestimmung der Masse von Lebendvieh mit einer Höchstlast bis zu 1 500 kg, die nur für den innerbetrieblichen Gebrauch verwendet werden, unterliegen nicht der Eichpflicht. Diese Waagen müssen deutlich und gut sichtbar die Aufschrift „Nicht zulässig im rechtsgeschäftlichen Verkehr“ tragen und sind der Eichbehörde zu melden.
+(7) Die Meßgeräte in staatlich akkreditierten Beglaubigungsstellen (§ 10 MEG) sowie in staatlich akkreditierten Kalibrierstellen (§ 58 MEG) unterliegen nicht der Eichpflicht.
+(8) Die Meßgeräte in staatlich akkreditierten Prüf- und Überwachungsstellen unterliegen nicht der Eichpflicht, sofern die Richtigkeit und Zuverlässigkeit der verwendeten Meßgeräte für die beabsichtigte Verwendung im Rahmen der Akkreditierung nachgewiesen wird.
 
 ## § 9
 <!-- {"label":"§ 9","id":"NOR12145306","since":"1973-04-14","amended_by":"BGBl. Nr. 174/1973"} -->
@@ -263,13 +265,37 @@ weiterzugeben.
 § 9. (1) Lager- und Transportbehälter müssen geeicht sein, wenn sie als Meßgeräte zur Bestimmung des Rauminhaltes im amtlichen oder im rechtsgeschäftlichen Verkehr verwendet werden.
 (2) Abs. 1 gilt nicht für Transportbehälter, in denen Flüssigkeiten aus dem Ausland eingeführt werden und ohne Umfüllung zum Verkauf gelangen.
 
+## § 10
+<!-- {"label":"§ 10","id":"NOR12155532","since":"1994-08-20"} -->
+
+Beglaubigung von Meßgeräten
+§ 10. (1) Bei folgenden Meßgerätearten kann die innerstaatliche Eichung durch eine von einer staatlich akkreditierten Beglaubigungsstelle vorgenommene Beglaubigung ersetzt werden:
+- 1. Mengenmeßgeräte für Gas;
+- 2. Mengenmeßgeräte für Wasser;
+- 3. Mengenmeßgeräte für kalorische Energie (Wärmezähler);
+- 4. Elektrizitätszähler ohne und mit Zusatzeinrichtungen oder Tarifeinrichtungen sowie elektrische Tarifgeräte in Verbindung mit Elektrizitätszählern.
+(2) Jede physische oder juristische Person oder Personengesellschaft des Handelsrechtes, die sich mit dem meßtechnischen Beurteilen von Meßgeräten nach Abs. 1 befaßt, kann vom Bundesminister für wirtschaftliche Angelegenheiten als staatlich akkreditierte Beglaubigungsstelle zugelassen werden.
+(3) Der Beglaubigung hat eine meßtechnische Prüfung voranzugehen, bei der die Einhaltung der Bestimmungen über die Zulassung zur Eichung und die Übereinstimmung mit den Eichvorschriften geprüft wird. Meßgeräte dürfen nur dann beglaubigt werden, wenn sie eichfähig sind und den Anforderungen der Zulassung genügen.
+(4) Die Beglaubigung geschieht durch Anbringung der Beglaubigungszeichen. Meßgeräte, deren Art oder Bauart zur EG-Ersteichung zugelassen sind und die Bestimmungen der entsprechenden EG-Richtlinien erfüllen, können bei der ersten Beglaubigung durch staatlich akkreditierte Beglaubigungsstellen anstatt mit dem Zeichen der Beglaubigung mit dem Zeichen für die EG-Ersteichung beglaubigt werden, wenn dies im Akkreditierungsumfang enthalten ist.
+(5) Der Bundesminister für wirtschaftliche Angelegenheiten ist ermächtigt, unter Bedachtnahme auf den Stand der Wissenschaft und Technik, vergleichbare Vorschriften des Auslandes sowie Richtlinien internationaler Organisationen durch Verordnung festzulegen:
+- 1. die Rechte und Pflichten von Beglaubigungsstellen;
+- 2. die Anforderungen an Beglaubigungsstellen, insbesondere hinsichtlich Personal und Ausstattung;
+- 3. die Überwachung und Kontrolle von Beglaubigungsstellen;
+- 4. die Zeichen der Beglaubigungsstellen;
+- 5. die Haftung für die Tätigkeit der Beglaubigungsstellen;
+- 6. die Meßgeräte für die in § 10 Abs. 1 genannten Meßgerätearten.
+(6) Soweit dieses Bundesgesetz oder die Verordnung nach Abs. 5 nicht besondere Regelungen enthalten, sind die Bestimmungen des § 7 sowie der Abschnitte II bis VI des Akkreditierungsgesetzes, BGBl. Nr. 468/1992, anzuwenden.
+(7) Als beglaubigt dürfen Meßgeräte nur dann bezeichnet werden, wenn sie von Stellen nach Abs. 2 beglaubigt wurden.
+
 ## § 11
-<!-- {"label":"§ 11","id":"NOR12153044","since":"1992-04-25","amended_by":"BGBl. Nr. 213/1992"} -->
+<!-- {"label":"§ 11","id":"NOR12155533","since":"1994-08-20","amended_by":"BGBl. Nr. 636/1994"} -->
 
 2. Meßgeräte im Gesundheitswesen und für den Umweltschutz
 § 11. Der Eichpflicht unterliegen
 - 1. Meßgeräte gemäß § 8 Abs. 1, die zur Herstellung und Kontrolle von Arzneimitteln verwendet oder bereitgehalten werden,
-- 2. Säuglingswaagen, die in Krankenanstalten, Mütterberatungs- und Fürsorgestellen, in ärztlichen Ordinationen oder von Hebammen verwendet oder bereitgehalten werden,
+- 2. Waagen zur Bestimmung der Masse
+  - a) bei der Ausübung der Heilkunde beim Wiegen von Patienten aus Gründen der ärztlichen Überwachung, Untersuchung und Behandlung,
+  - b) bei Analysen in medizinischen und pharmazeutischen Laboratorien,
 - 3. Dosimeter für ionisierende Strahlung, und zwar Photonenstrahlung und von Beschleunigern erzeugte Elektronenstrahlung, die in der Heilkunde verwendet oder bereitgehalten werden, sofern sie nicht der meßtechnischen Kontrolle gemäß § 12b unterliegen,
 - 4. Meßgeräte zur Bestimmung von Kennwerten des Schalls einschließlich der zugehörigen Prüfeinrichtungen, wenn sie zur Feststellung einer Gesundheitsgefährdung oder der Notwendigkeit von Schallschutzmaßnahmen verwendet oder bereitgehalten werden,
 - 5. Meßgeräte zur Bestimmung der Aktivität von Radionukliden, wenn sie in der Heilkunde verwendet oder bereitgehalten werden.
@@ -302,6 +328,13 @@ weiterzugeben.
 (2) Die meßtechnische Kontrolle ist auf Antrag der Auswertestelle vom Bundesamt für Eich- und Vermessungswesen durch monatliche stichprobenweise Prüfung der von den Auswertestellen ausgegebenen Dosimeter vorzunehmen. Die Prüfung hat sich auf 1% der monatlich ausgegebenen Dosimeter, jedoch mindestens 20 Stück, aber höchstens 100 Stück, zu erstrecken. Die näheren Bestimmungen über die Durchführung der meßtechnischen Kontrolle sind in den Eichvorschriften festzulegen.
 (3) Das Bundesamt für Eich- und Vermessungswesen hat in den Eichvorschriften die meßtechnischen Bedingungen für die Zulassung und die Aufhebung der Zulassung von Auswertestellen festzulegen, wobei auf § 38 Abs. 2 Bedacht zu nehmen ist.
 
+## § 12c
+<!-- {"label":"§ 12c","id":"NOR12155534","since":"1994-08-20","amended_by":"BGBl. Nr. 636/1994"} -->
+
+§12c. (1) Meßeinrichtungen zur Bestimmung der Aktivität von Radionukliden, die auf dem gammaspektroskopischen Meßprinzip beruhen und deren technische Ausführung eine Sicherung gegen Eingriffe nicht zuläßt, dürfen nur verwendet werden, wenn sie vom Bundesamt für Eich- und Vermessungswesen zugelassen worden sind und regelmäßig einer meßtechnischen Kontrolle (Abs.2) unterzogen werden.
+(2) Die meßtechnische Kontrolle ist durch jährliche Vergleichsmessungen durchzuführen. Die näheren Bestimmungen über die Durchführung der meßtechnischen Kontrolle sind in den Eichvorschriften festzulegen.
+(3) Das Bundesamt für Eich- und Vermessungswesen hat in den Eichvorschriften die meßtechnischen Bedingungen für die Zulassung und die Aufhebung der Zulassung der Meßeinrichtungen (Abs.1) festzulegen, wobei auf die Erfordernisse des §38 Abs.2 Bedacht zu nehmen ist.
+
 ## § 13
 <!-- {"label":"§ 13","id":"NOR12153046","since":"1992-04-25","amended_by":"BGBl. Nr. 213/1992"} -->
 
@@ -329,7 +362,7 @@ weiterzugeben.
 § 14. Die eichpflichtigen Meßgeräte sind innerhalb bestimmter Fristen zur Nacheichung vorzulegen.
 
 ## § 15
-<!-- {"label":"§ 15","id":"NOR12153048","since":"1992-04-25","amended_by":"BGBl. Nr. 213/1992"} -->
+<!-- {"label":"§ 15","id":"NOR12155535","since":"1994-08-20","amended_by":"BGBl. Nr. 636/1994"} -->
 
 § 15. Die Nacheichfrist beträgt:
 - 1. ein Jahr
@@ -338,13 +371,13 @@ bei Meßgeräten zur Bestimmung des Wassergehaltes von Getreide,
 bei allen Meßgeräten, soweit in den Z 1 und 3 bis 9 nicht ausdrücklich eine andere Frist festgesetzt ist,
 - 3. drei Jahre
   - a) bei Transportbehältern aus Holz mit Ausnahme der ausgepichten Transportbehälter,
-  - b) bei Verkehrsgeschwindigkeitsmessern mit nicht mechanischen Anzeigemitteln,
+  - b) bei Verkehrsgeschwindigkeitsmeßgeräten,
+  - c) bei Brückenwaagen auf Bauernhöfen,
 - 4. vier Jahre
-  - a) bei Längenmaßstäben und bei Peilstäben mit nach Längenmaß geteilter Skala,
-  - b) bei Elektrizitätszählern mit mechanischen Zusatzeinrichtungen mit Ausnahme jener, für die die Nacheichfristen in Z 6 und in Z 9 lit. b festgesetzt sind,
+  - a) bei Längenmaßstäben, Längenmaßbändern, Peilstäben und Peilbändern, wenn ihre Skala nach Längeneinheiten geteilt ist,
+  - b) bei Elektrizitätszählern mit mechanischen Zusatzeinrichtungen mit Ausnahme jener, für die die Nacheichfristen in Z 6 und in Z 9 festgesetzt sind,
   - c) bei Elektrizitätszählern besser als Genauigkeitsklasse 1,0 gemäß den Österreichischen Bestimmungen für Elektrotechnik, ÖVE P 30/1991,
-  - d) bei Wärmezählern,
-  - e) bei Härteprüfdiamanten,
+  - d) bei Härteprüfdiamanten,
 - 5. fünf Jahre
   - a) bei Kalt-, Warm- und Heißwasserzählern,
   - b) bei Meßgeräten zur Bestimmung des Flammpunktes brennbarer Flüssigkeiten,
@@ -352,6 +385,7 @@ bei allen Meßgeräten, soweit in den Z 1 und 3 bis 9 nicht ausdrücklich eine a
   - d) bei Transportbehältern mit Ausnahme der Transportbehälter aus Holz und der Milchkannen,
   - e) bei Flüssigkeitsglasthermometern mit Ausnahme der medizinischen Thermometer und der in Aräometern oder Pyknometern eingebauten Thermometer,
   - f) bei Meßgeräten zur Bestimmung der Viskosität von Flüssigkeiten, sofern diese Meßgeräte nicht gemäß § 17 Z 1 von der Nacheichung befreit sind,
+  - g) bei Wärmezählern,
 - 6. acht Jahre
   - a) bei statischen (elektronischen) Elektrizitätszählern, auch mit statischen (elektronischen) Zusatzeinrichtungen,
   - b) bei Induktions-Elektrizitätszählern mit statischen (elektronischen) Zusatzeinrichtungen, auch mit mechanischem Zweitarifzählwerk,
@@ -360,17 +394,15 @@ bei allen Meßgeräten, soweit in den Z 1 und 3 bis 9 nicht ausdrücklich eine a
 - 7. 10 Jahre
   - a) bei Lagerbehältern mit Ausnahme der in § 17 Z 3 und 4 angeführten,
   - b) bei Peilstäben mit einer nach dem Rauminhalt geteilten Skala,
-  - c) bei Transportbehältern auf Schiffen,
+  - c) (Anm.: aufgehoben durch BGBl. Nr. 636/1994)
 - 8. zwölf Jahre
-bei Balgengaszählern,
-- 9. sechzehn Jahre
-  - a) bei Mengenmeßgeräten für Gase mit Ausnahme von Balgengaszählern,
-  - b) bei Induktions-Elektrizitätszählern
-    - aa) ohne Zusatzeinrichtung,
-    - bb) mit einer vom Zählerläufer berührungslos gesteuerten Impulsgabeeinrichtung, auch mit mechanischem Zweitarifzählwerk,
-    - cc) mit mechanischem Zweitarifzählwerk,
-- 10. zwanzig Jahre
-bei Meßwandlern.
+  - a) bei Balgengaszählern,
+  - b) bei Transportbehältern auf Schiffen,
+- 9. sechzehn Jahre bei Induktions-Elektrizitätszählern
+  - a) ohne Zusatzeinrichtung,
+  - b) mit einer vom Zählerläufer berührungslos gesteuerten Impulsgabeeinrichtung, auch mit mechanischem Zweitarifzählwerk,
+  - c) mit mechanischem Zweitarifzählwerk.
+- 10. (Anm.: aufgehoben durch BGBl. Nr. 636/1994)
 
 ## § 16
 <!-- {"label":"§ 16","id":"NOR12145315","since":"1950-11-18"} -->
@@ -378,7 +410,7 @@ bei Meßwandlern.
 § 16. Die Nacheichfrist beginnt mit dem der letzten Eichung folgenden Kalenderjahr.
 
 ## § 17
-<!-- {"label":"§ 17","id":"NOR12153049","since":"1992-04-25","amended_by":"BGBl. Nr. 213/1992"} -->
+<!-- {"label":"§ 17","id":"NOR12155536","since":"1994-08-20","amended_by":"BGBl. Nr. 636/1994"} -->
 
 § 17. Von der Nacheichung sind befreit:
 - 1. Meßgeräte, die nur aus Glas, Porzellan oder Steingut bestehen,
@@ -393,17 +425,25 @@ bei Meßwandlern.
 - 10. Spirituskontrollmeßapparate und Probenmeßhähne,
 - 11. Fässer aus Edelstahl bis höchstens 50 l,
 - 12. Härtevergleichsplatten,
-- 13. Drehkolbengaszähler und Schraubenradgaszähler.
+- 13. Drehkolbengaszähler und Turbinenradgaszähler,
+- 14. elektrische Meßwandler.
 
 ## § 18
-<!-- {"label":"§ 18","id":"NOR12153050","since":"1992-04-25","amended_by":"BGBl. Nr. 213/1992"} -->
+<!-- {"label":"§ 18","id":"NOR12155537","since":"1994-08-20","amended_by":"BGBl. Nr. 636/1994"} -->
 
 5. Ermächtigungen
 § 18. Der Bundesminister für wirtschaftliche Angelegenheiten ist ermächtigt, durch Verordnung
 - 1. für bestimmte Arten von Betrieben und bestimmte Arten von Waren, möglichst auf den Verkehr nach und vom Ausland beschränkt, die Anwendung und Bereithaltung von Meßgeräten, die in anderen als in § 2 enthaltenen Maßeinheiten anzeigen, im eichpflichtigen Verkehr zulässig zu erklären,
 - 2. im Einvernehmen mit den beteiligten Bundesministern anzuordnen, daß bestimmte eichpflichtige Meßgeräte nur geeicht in den Handel gebracht werden dürfen,
-- 3. die gemäß § 15 bestehende Nacheichfrist hinsichtlich bestimmter Meßgeräte um höchstens das Einfache der dort jeweils festgelegten Nacheichfrist zu verlängern, wenn die Richtigkeit und Zuverlässigkeit dieser Meßgeräte für diesen Zeitraum gewährleistet ist,
-- 4. unter Bedachtnahme auf den Stand der Wissenschaft und Technik, völkerrechtliche Verpflichtungen der Republik Österreich, vergleichbare Vorschriften des Auslandes sowie Richtlinien internationaler Organisationen und Staatengemeinschaften Anforderungen festzulegen, um die Gegenseitigkeit und Gleichwertigkeit im Hinblick auf die §§ 12a, 20, 29, 36, 38 und 58 sicherzustellen.
+- 3. die gemäß § 15 bestehende Nacheichfrist hinsichtlich bestimmter Meßgeräte
+  - a) um höchstens das Einfache der dort jeweils festgelegten Nacheichfrist zu verlängern, wenn die Richtigkeit und Zuverlässigkeit dieser Meßgeräte für diesen Zeitraum gewährleistet ist,
+  - b) um jeweils höchstens 5 Jahre zu verlängern, wenn durch Prüfungen von Teilmengen der in einem bestimmten Jahr geeichten Meßgeräte nach festzulegenden allgemein anerkannten statistischen Verfahren zu erwarten ist, daß die Richtigkeit und Zuverlässigkeit dieser Meßgeräte für diesen Zeitraum gewährleistet ist,
+- 4. unter Bedachtnahme auf den Stand der Wissenschaft und Technik, völkerrechtliche Verpflichtungen der Republik Österreich, vergleichbare Vorschriften des Auslandes sowie Richtlinien internationaler Organisationen und Staatengemeinschaften Anforderungen festzulegen, um die Gegenseitigkeit und Gleichwertigkeit im Hinblick auf die §§ 12a, 20, 29, 36, 38 und 58 sicherzustellen,
+- 5. unter Bedachtnahme auf den Stand der Wissenschaft und Technik, völkerrechtliche Verpflichtungen der Republik Österreich, vergleichbare Vorschriften des Auslandes sowie Richtlinien internationaler Organisationen und Staatengemeinschaften
+  - a) Verfahren zur Feststellung der Konformität von Meßgeräten mit bestimmten Rechtsvorschriften (Konformitätsfeststellungsverfahren), die der Zulassung zur Eichung und der Eichung gleichwertig sind,
+  - b) die Anforderungen an Stellen, die in diese Verfahren eingebunden sind,
+  - c) Konformitätszeichen, die der Zulassungsbezeichnung zur Eichung und dem Eichstempel als gleichwertig anzusehen sind,
+festzulegen.
 
 ## § 18a
 <!-- {"label":"§ 18a","id":"NOR12145318","since":"1988-12-31"} -->
@@ -543,21 +583,25 @@ Abfertigungsstellen für die Eichung von Meßgeräten können auf Antrag und auf
 - 2. in besonderen Fällen die Tätigkeit der Eichämter selbst zu übernehmen.
 
 ## § 36
-<!-- {"label":"§ 36","id":"NOR12153060","since":"1992-04-25","amended_by":"BGBl. Nr. 213/1992"} -->
+<!-- {"label":"§ 36","id":"NOR12155538","since":"1994-08-20","amended_by":"BGBl. Nr. 636/1994"} -->
 
 2. Eichtechnische Prüfung und Stempelung.
 § 36. (1) Die Eichung besteht aus der eichtechnischen Prüfung und Stempelung von Meßgeräten durch die Eichbehörde.
-(2) Die Eichung eines ungeeichten Meßgerätes heißt Ersteichung (Neueichung). Die innerhalb der Nacheichfrist vorgenommene Eichung heißt Nacheichung.
+(2) Die erstmalige Eichung eines neuen Meßgerätes heißt Ersteichung. Die Eichung eines ungeeichten Meßgerätes heißt Neueichung. Die Eichung während der Gültigkeitsdauer der Eichung des jeweiligen Meßgerätes heißt Nacheichung.
 (3) Die Ausführungsformen der bei der Eichung zu verwendenden Stempel sind durch Verordnung des Bundesministers für wirtschaftliche Angelegenheiten festzulegen.
 (4) Die ausländische Ersteichung eines Meßgerätes ist der inländischen gleichwertig, wenn die Gegenseitigkeit und Gleichwertigkeit der Eichungen durch internationale Übereinkommen gesichert sind. Der Bundesminister für wirtschaftliche Angelegenheiten hat das Vorliegen von Gegenseitigkeit und Gleichwertigkeit durch Verordnung festzustellen.
+(5) Die Ersteichung, Neueichung oder Nacheichung kann durch die Beglaubigung durch Stellen gemäß § 10 ersetzt werden.
+(6) Die Ersteichung kann durch die Feststellung der Konformität nach einem Verfahren gemäß § 18 Z 5, das der Ersteichung entspricht, ersetzt werden.
 
 ## § 37
-<!-- {"label":"§ 37","id":"NOR12153061","since":"1992-04-25","amended_by":"BGBl. Nr. 213/1992"} -->
+<!-- {"label":"§ 37","id":"NOR12155539","since":"1994-08-20","amended_by":"BGBl. Nr. 636/1994"} -->
 
-§ 37. Als geeicht dürfen nur Meßgeräte bezeichnet werden, auf die die Voraussetzungen des § 36 Abs. 1 oder Abs. 4 zutreffen.
+§ 37. Als geeicht dürfen Meßgeräte nur dann bezeichnet werden, wenn entweder
+- 1. die Voraussetzungen des § 36 Abs. 1 oder Abs. 4 zutreffen oder
+- 2. die Konformität nach einem Verfahren gemäß § 18 Z 5 festgestellt und für dieses Verfahren durch Verordnung die Bezeichnung „Eichung'' festgelegt wurde.
 
 ## § 38
-<!-- {"label":"§ 38","id":"NOR12153062","since":"1992-04-25","amended_by":"BGBl. Nr. 213/1992"} -->
+<!-- {"label":"§ 38","id":"NOR12155540","since":"1994-08-20","amended_by":"BGBl. Nr. 636/1994"} -->
 
 Zulassung zur Eichung
 (Anm.: richtig: 3. Zulassung zur Eichung)
@@ -569,6 +613,7 @@ Zulassung zur Eichung
 (6) Die ausländische Zulassung von Meßgeräten oder Meßgeräteteilen ist der inländischen gleichwertig, wenn die Gegenseitigkeit und Gleichwertigkeit der Zulassungen durch internationale Übereinkommen gesichert sind. Der Bundesminister für wirtschaftliche Angelegenheiten hat das Vorliegen von Gegenseitigkeit und Gleichwertigkeit durch Verordnung festzustellen.
 (7) Ist es für die physikalisch-technische Untersuchung notwendig oder zweckmäßig, die Meßgeräte am Herstellungs- oder Aufstellungsort entsprechend den Anforderungen an die Meßgeräte zu prüfen, so können diese Meßgeräte - bei Einhalten der Eichfehlergrenzen - mit einem Eichstempel versehen werden und im eichpflichtigen Verkehr verwendet werden. Werden diese Meßgeräte nicht zur Eichung zugelassen, so ist mit dem Abschluß des Zulassungsverfahrens der Eichstempel zu entwerten.
 (8) Die näheren Bestimmungen über die Arten der Zulassung, die Zulassungsprüfung und Erprobung der Meßgeräte oder Meßgeräteteile, die Zulassungserteilung, die Beschränkung, die Aufhebung und das Erlöschen der Zulassung sind durch Verordnung des Bundesministers für wirtschaftliche Angelegenheiten festzulegen.
+(9) Die Zulassung zur Eichung kann durch die Feststellung der Konformität nach einem Verfahren gemäß § 18 Z 5, das der Zulassung zur Eichung entspricht, ersetzt werden.
 
 ## § 39
 <!-- {"label":"§ 39","id":"NOR12153063","since":"1992-04-25","amended_by":"BGBl. Nr. 213/1992"} -->
@@ -617,14 +662,14 @@ Zulassung zur Eichung
 §44. Ein geeichtes Meßgerät gilt nur bei Einhaltung der entsprechenden Zulassungsanforderungen und Verwendungsbestimmungen als geeicht.
 
 ## § 45
-<!-- {"label":"§ 45","id":"NOR12153065","since":"1992-04-25","amended_by":"BGBl. Nr. 213/1992"} -->
+<!-- {"label":"§ 45","id":"NOR12155541","since":"1994-08-20","amended_by":"BGBl. Nr. 636/1994"} -->
 
 4. Verkehrsfähigkeit
 § 45. (1) Nach der Eichung unrichtig gewordene Meßgeräte dürfen im eichpflichtigen Verkehr nicht verwendet oder bereitgehalten werden. Sie gelten als unrichtig, wenn die Verkehrsfehlergrenzen überschritten werden.
 (2) Um die Verwendung von Meßgeräten nach Reparaturen bis zur Eichung zu ermöglichen, kann die Eichbehörde durch Bescheid geeignete Personen ermächtigen, nach erfolgter Justierung der Meßgeräte diese mit den im Bescheid festgelegten Sicherungszeichen zu verschließen, um Eingriffe in das Meßgerät, die Einfluß auf die meßtechnischen Eigenschaften des Meßgerätes haben können, bis zur Eichung zu verhindern.
-(3) Die ermächtigte Person hat die erfolgte Anbringung des Sicherheitszeichens unverzüglich der Eichbehörde schriftlich zu melden.
-(4) Nach der Anbringung des Sicherheitszeichens ist unverzüglich der Antrag auf Eichung zu stellen.
-(5) Zur Anbringung von Sicherheitszeichen können nur Personen ermächtigt werden, die über eine für die betreffenden Meßgeräte einschlägige fachliche Ausbildung verfügen und eine mindestens dreijährige einschlägige Berufsausbildung nachweisen können. Die Eichbehörde hat sich vom Vorliegen der Voraussetzungen zu überzeugen und gegebenenfalls die Ermächtigung zu erteilen.
+(3) Die ermächtigte Person hat die erfolgte Anbringung des Sicherungszeichens unverzüglich der Eichbehörde schriftlich zu melden.
+(4) Nach der Anbringung des Sicherungszeichens ist unverzüglich der Antrag auf Eichung zu stellen.
+(5) Zur Anbringung von Sicherungszeichen können nur Personen ermächtigt werden, die über eine für die betreffenden Meßgeräte einschlägige fachliche Ausbildung verfügen und eine mindestens dreijährige einschlägige Berufsausbildung nachweisen können. Die Eichbehörde hat sich vom Vorliegen der Voraussetzungen zu überzeugen und gegebenenfalls die Ermächtigung zu erteilen.
 (6) Die Ermächtigung ist zu entziehen, wenn die Zuverlässigkeit oder die Voraussetzungen für die Erteilung nicht mehr gegeben sind.
 
 ## § 46
@@ -634,25 +679,26 @@ Zulassung zur Eichung
 (2) Im öffentlichen Verkehr sind die eichpflichtigen Meßgeräte, sofern die Eichvorschriften oder die Zulassungen nicht anders bestimmen, so zu verwenden, daß der Meßvorgang vom Käufer und Verkäufer einwandfrei beobachtet werden kann.
 
 ## § 47
-<!-- {"label":"§ 47","id":"NOR12145347","since":"1950-11-18"} -->
+<!-- {"label":"§ 47","id":"NOR12155542","since":"1994-08-20","amended_by":"BGBl. Nr. 636/1994"} -->
 
-§ 47. (1) Wenn die Verkehrsfähigkeit eines Meßgerätes bezweifelt wird, so hat die Eichbehörde das Meßgerät und seine Verwendung zu prüfen (Befundprüfung).
+§47. (1) Wenn die Verkehrsfähigkeit eines Meßgerätes bezweifelt wird, so hat die Eichbehörde das Meßgerät und seine Verwendung zu prüfen (Befundprüfung).
 (2) Einem Meßgerät ist die Verkehrsfähigkeit durch Beseitigung oder Entwertung des Eichstempels zu entziehen, wenn bei der Befundprüfung festgestellt wird, daß entweder
 - a) die Verkehrsfehlergrenzen überschritten sind oder
 - b) die in den Eichvorschriften oder bei der Zulassung festgelegten Bedingungen für die richtige Verwendung des Gerätes nicht eingehalten werden und der ordnungsgemäße Zustand nicht hergestellt werden kann.
+(3) Die Bestimmungen der Abs.1 und 2 sind auf beglaubigte Meßgeräte oder auf Meßgeräte, deren Konformität gemäß §18 Z5 festgestellt wurde, sinngemäß anzuwenden.
 
 ## § 48
-<!-- {"label":"§ 48","id":"NOR12153066","since":"1992-04-25","amended_by":"BGBl. Nr. 213/1992"} -->
+<!-- {"label":"§ 48","id":"NOR12155543","since":"1994-08-20","amended_by":"BGBl. Nr. 636/1994"} -->
 
 5. Ungültigwerden der Eichung.
-§ 48. (1) Die Eichung eines Meßgerätes verliert ihre Gültigkeit, wenn
+§ 48. (1) Meßgeräte dürfen im eichpflichtigen Verkehr nicht mehr verwendet oder bereitgehalten werden, wenn
 - a) die gesetzliche Nacheichfrist abgelaufen ist,
 - b) einer der vorgeschriebenen Stempel verletzt, beseitigt oder entwertet ist,
 - c) vorgeschriebene Bezeichnungen eigenmächtig geändert oder unzulässige Bezeichnungen, Maßgrößen, Einteilungen, Hervorhebungen, Aufschriften oder dergleichen hinzugefügt worden sind,
 - d) Änderungen, Ergänzungen oder Instandsetzungen vorgenommen wurden, die Einfluß auf die meßtechnischen Eigenschaften des Gerätes haben können oder seinen Verwendungsbereich erweitern,
-- e) auch bei noch gültigem Eichzeichen leicht zu erkennen ist, daß das Gerät unrichtig geworden ist oder sonst den Eichvorschriften nicht mehr entspricht.
+- e) auch bei noch gültigem Eichstempel, Beglaubigungszeichen nach § 10 oder Konformitätszeichen nach § 18 Z 5 leicht zu erkennen ist, daß das Meßgerät unrichtig geworden ist oder sonst der Zulassung nicht mehr entspricht.
 (2) Ein Meßgerät, dessen Eichung ungültig geworden ist, gilt als ungeeicht.
-(3) Meßgeräte mit gültigem Eichzeichen, die leicht erkennen lassen, daß sie unrichtig sind oder sonst den Eichvorschriften nicht entsprechen, gelten als ungeeicht und dürfen im eichpflichtigen Verkehr nicht angewendet oder bereitgehalten werden.
+(3) (Anm.: aufgehoben durch BGBl. Nr. 636/1994)
 
 ## § 49
 <!-- {"label":"§ 49","id":"NOR12145349","since":"1950-11-18"} -->
@@ -662,10 +708,10 @@ Zulassung zur Eichung
 § 49. Es ist die Aufgabe der eichpolizeilichen Revision, die Einhaltung der Bestimmungen des zweiten Teiles dieses Bundesgesetzes zu beaufsichtigen.
 
 ## § 50
-<!-- {"label":"§ 50","id":"NOR12145350","since":"1988-12-31","amended_by":"BGBl. Nr. 742/1988"} -->
+<!-- {"label":"§ 50","id":"NOR12155544","since":"1994-08-20","amended_by":"BGBl. Nr. 636/1994"} -->
 
 § 50. (1) Die eichpolizeiliche Revision der Meßgeräte obliegt den Eichbehörden.
-(2) Die Gemeinden im übertragenen Wirkungsbereich, ferner die Organe der Bundespolizei, der Bundesgendarmerie und die in § 35 des Lebensmittelgesetzes 1975, BGBl. Nr. 86, bezeichneten Aufsichtsorgane sind befugt, bei geeigneter Gelegenheit die ordnungsgemäße Verwendung und die Gültigkeit der Eichstempel eichpflichtiger Meßgeräte zu kontrollieren.
+(2) Die Gemeinden im übertragenen Wirkungsbereich, ferner die in § 35 des Lebensmittelgesetzes 1975, BGBl. Nr. 86, sowie die in § 16 des Preisauszeichnungsgesetzes, BGBl. Nr. 146/1992, bezeichneten Organwalter sind befugt, bei geeigneter Gelegenheit die ordnungsgemäße Verwendung und die Gültigkeit der Stempel eichpflichtiger Meßgeräte zu kontrollieren.
 (3) Vornahme und Ergebnis einer nach Abs. 2 durchgeführten Kontrolle sind der Eichbehörde zur Kenntnis zu bringen.
 
 ## § 51
@@ -680,11 +726,11 @@ Zulassung zur Eichung
 (2) Die der bergpolizeilichen Aufsicht unterstehenden Betriebe unterliegen auch nicht der Revision durch die Eichbehörden.
 
 ## § 52
-<!-- {"label":"§ 52","id":"NOR12145352","since":"1973-04-14","amended_by":"BGBl. Nr. 174/1973"} -->
+<!-- {"label":"§ 52","id":"NOR12155545","since":"1994-08-20","amended_by":"BGBl. Nr. 636/1994"} -->
 
 § 52. (1) Sämtliche eichpflichtigen Gegenstände, die in Betrieben verwendet werden, sind mindestens alle zwei Jahre zu revidieren.
 (2) Die Revision der Schankgefäße in Gast-, Schank- und Speisewirtschaften oder ähnlichen Betrieben ist ebenfalls mindestens alle zwei Jahre vorzunehmen.
-(3) Die Eichbehörden haben ferner stichprobenweise die Betriebe zur Herstellung von Schankgefäßen und Flaschen hinsichtlich der Einhaltung der Vorschriften der §§ 20 und 24 Abs. 1 und 2 sowie der Schankgefäßeverordnung und der Flaschenverordnung zu überwachen.
+(3) Die Betriebe zur Herstellung von Fertigpackungen, Maßbehältnissen und Schankgefäßen sind stichprobenweise auf die Einhaltung der Bestimmungen dieses Bundesgesetzes und der dazu erlassenen Verordnungen zu überwachen.
 
 ## § 53
 <!-- {"label":"§ 53","id":"NOR12145353","since":"1950-11-18"} -->
@@ -700,21 +746,19 @@ Zulassung zur Eichung
 (2) Die anläßlich einer eichpolizeilichen Revision beanstandeten Meßgeräte dürfen in vorschriftswidrigem Zustand im eichpflichtigen Verkehr nicht angewendet oder bereitgehalten werden. Zur Behebung der festgestellten Mängel kann eine Frist gewährt werden.
 
 ## § 55
-<!-- {"label":"§ 55","id":"NOR12145355","since":"1950-11-18"} -->
+<!-- {"label":"§ 55","id":"NOR12155546","since":"1994-08-20","amended_by":"BGBl. Nr. 636/1994"} -->
 
-§ 55. Die Eichbehörden haben
-- 1. die im § 50 Abs. 2 angeführten Organe zur Durchführung der ihnen zustehenden Kontrollen zu unterweisen,
-- 2. die Wäger der öffentlichen Wägeanstalten zu prüfen und zu vereidigen.
+§ 55. Die Eichbehörde hat die im § 50 Abs. 2 angeführten Organwalter zur Durchführung der ihnen zustehenden Kontrollen zu unterweisen.
 
 ## § 56
-<!-- {"label":"§ 56","id":"NOR12153319","since":"1993-04-01","amended_by":"BGBl. Nr. 779/1992"} -->
+<!-- {"label":"§ 56","id":"NOR12155547","since":"1994-08-20","amended_by":"BGBl. Nr. 636/1994"} -->
 
 Abschnitt E.
 Verfahren, Gebühren und Kosten.
 § 56. (1) Das Verfahren der Eichbehörden regelt, soweit sie behördliche Aufgaben nach diesem Bundesgesetz besorgen und nicht anders bestimmt ist, das Bundesgesetz vom 21. Juli 1925, BGBl. Nr. 274, über das Allgemeine Verwaltungsverfahren (Allgemeines Verwaltungsverfahrensgesetz-AVG.).
 (2) Der Antrag auf Eichung eines Meßgerätes kann bei jedem Eichamt oder beim Bundesamt für Eich- und Vermessungswesen gestellt werden.
 (3) Das Eichamt hat die eichtechnische Prüfung nach § 36 dieses Bundesgesetzes vorzunehmen oder, wenn es nach der gemäß § 32 Abs. 4 erlassenen Verordnung fachlich hiezu nicht befugt ist, den Antrag an die zuständige Eichbehörde weiterzuleiten.
-(4) Entspricht das Meßgerät den Eichvorschriften, so ist es durch Aufbringung des Eichstempels als geeicht zu kennzeichnen. Der Eichstempel besteht aus dem Eichzeichen und dem Jahreszeichen, denen in besonderen Fällen das Präzisionszeichen beigefügt wird. Entspricht das Meßgerät nicht den Eichvorschriften, so ist es zurückzuweisen.
+(4) Entspricht das Meßgerät den Eichvorschriften, so ist es durch Aufbringung des Eichstempels als geeicht zu kennzeichnen. Der Eichstempel besteht aus dem Eichzeichen und dem Jahreszeichen, denen in besonderen Fällen das Präzisionszeichen beigefügt wird. Entspricht das Meßgerät nicht der, Zulassung, so ist es mit Bescheid zurückzuweisen.
 (5) Über die Eichung und über die Prüfung der Verkehrsfähigkeit eines Meßgerätes ist ein Bescheid nicht zu erlassen.
 
 ## § 57
@@ -774,6 +818,22 @@ Prüfdienst
 (2) Der Bundesminister für wirtschaftliche Angelegenheiten hat das Recht, die Gebarung, die sich aus der Privatrechtsfähigkeit ergibt, auf die Übereinstimmung mit bestehenden Rechtsvorschriften und die ziffernmäßige Richtigkeit zu prüfen. Die Gebarung unterliegt der Kontrolle durch den Rechnungshof.
 (3) Auf Dienstverträge, die im Rahmen des Abs. 1 abgeschlossen werden, ist das Angestelltengesetz, BGBl. Nr. 292/1921, in der jeweils geltenden Fassung anzuwenden.
 
+## § 62a
+<!-- {"label":"§ 62a","id":"NOR12155548","since":"1994-08-20","amended_by":"BGBl. Nr. 636/1994"} -->
+
+**Abschnitt 6**
+**Öffentliche Wägeanstalten**
+§ 62a. (1) Als öffentliche Wägeanstalten werden solche Rechtsträger bezeichnet, welche zu Abwägungen von Erzeugnissen und der Ausstellung von Bescheinigungen über das Wägeergebnis von der Eichbehörde durch Bescheid ermächtigt worden sind.
+(2) Von öffentlichen Wägeanstalten ausgestellte Bescheinigungen sind öffentliche Urkunden.
+(3) Durch Verordnung des Bundesamtes für Eich- und Vermessungswesen sind unter Bedachtnahme auf die Erfordernisse der Öffentlichkeit im Hinblick auf die Richtigkeit und Zuverlässigkeit der Meßergebnisse festzulegen:
+- 1. die meßtechnischen Anforderungen an Waagen in öffentlichen Wägeanstalten;
+- 2. der Inhalt sowie die Art und Weise der Aufzeichnungen der Wägeergebnisse; diese Aufzeichnungen sind mindestens drei Jahre lang aufzubewahren;
+- 3. die Form der Wägebescheinigung;
+- 4. die Anforderungen an Wäger in öffentlichen Wägeanstalten.
+(4) Werden die Anforderungen an öffentliche Wägeanstalten nicht erfüllt, dürfen öffentliche Wägungen nicht durchgeführt werden. Kann der erforderliche Zustand in angemessener Frist nicht hergestellt werden, so ist die Ermächtigung zu entziehen.
+(5) Die Eichbehörde hat die Wäger der öffentlichen Wägeanstalten zu prüfen und zu vereidigen.
+(6) Die öffentlichen Wägeanstalten sind berechtigt, für ihre Tätigkeiten ein Entgelt zu verlangen. Dieses Entgelt kann vom Landeshauptmann unter Berücksichtigung der Kosten des Betriebes öffentlicher Wägeanstalten festgelegt werden.
+
 ## § 63
 <!-- {"label":"§ 63","id":"NOR12153072","since":"1992-04-25","amended_by":"BGBl. Nr. 213/1992"} -->
 
@@ -804,17 +864,18 @@ Fünfter Teil
 §66. Schankgefäße ohne Herstellerzeichen dürfen noch bis 31.Dezember 1994 zum entgeltlichen Ausschank verwendet werden.
 
 ## § 67
-<!-- {"label":"§ 67","id":"NOR12153076","since":"1992-04-25","amended_by":"BGBl. Nr. 213/1992"} -->
+<!-- {"label":"§ 67","id":"NOR12155549","since":"1994-08-20","amended_by":"BGBl. Nr. 636/1994"} -->
 
-4. Fertigpackungen
-§ 67. (1) Die Bestimmungen der §§ 8 Abs. 5 und 24 bis 29 treten mit 1. Jänner 1993 in Kraft.
-(2) Die Verordnung des Bundesministers für wirtschaftliche Angelegenheiten über eichrechtliche Vorschriften für Flaschen, BGBl. Nr. 315/1990, gilt bis zur Erlassung der Durchführungsverordnungen zu § 27 dieses Bundesgesetzes (Fertigpackungsverordnungen) als Verordnung im Sinne dieser Gesetzesbestimmung.
+4. Waagen im Gesundheitswesen
+§67. Bereits für die in §11 Z2 genannten Zwecke in Verwendung stehende Waagen dürfen bis zum 31.Dezember 2002 ungeeicht weiterverwendet werden.
 
 ## § 68
-<!-- {"label":"§ 68","id":"NOR12153077","since":"1992-04-25","amended_by":"BGBl. Nr. 213/1992"} -->
+<!-- {"label":"§ 68","id":"NOR12155550","since":"1994-08-20","amended_by":"BGBl. Nr. 636/1994"} -->
 
-5. Prüfwesen
-§ 68. Die Bestimmungen der §§ 58 bis 62 treten mit 1. Jänner 1993 in Kraft. Bis zu diesem Zeitpunkt gelten die derzeitigen Bestimmungen der §§ 58 bis 62 weiter.
+5. Öffentliche Wägeanstalten
+§68. (1) Das Gesetz über die Errichtung öffentlicher Wäg- und Meß-Anstalten, RGBl. Nr.85/1866 in der Fassung des Bundesgesetzes BGBl. Nr.548/1935, tritt, soweit es noch in Geltung steht, außer Kraft.
+(2) Nach den bisher geltenden Bestimmungen erteilte Berechtigungen zur Errichtung von öffentlichen Wägeanstalten bleiben unberührt.
+(3) Bestehende öffentliche Wägeanstalten haben ihre Tätigkeit bis zum 31.Dezember 1995 der Eichbehörde anzuzeigen und die bei ihnen beschäftigten Wäger namhaft zu machen.
 
 ## § 69
 <!-- {"label":"§ 69","id":"NOR12153078","since":"1992-04-25","amended_by":"BGBl. Nr. 213/1992"} -->
