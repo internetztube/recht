@@ -45,7 +45,7 @@ language_status: "official"
 (2) Für den Ehegatten eines Staatsbürgers, der in einem Dienstverhältnis zu einer inländischen Gebietskörperschaft steht und seinen Dienstort im Ausland hat (Auslandsbeamter), gilt unbeschadet der §§22 Abs.2 und 3, 37 Abs.2 und 41 Abs.2 für Belange dieses Bundesgesetzes Wien als ordentlicher Wohnsitz, sofern er Fremder ist, mit dem Auslandsbeamten in dauernder Haushaltsgemeinschaft lebt und keinen ordentlichen Wohnsitz im Inland hat. Das gleiche gilt sinngemäß für den Ehegatten eines Staatsbürgers, der in einem Dienstverhältnis zur Bundeskammer der gewerblichen Wirtschaft steht und seinen Dienstort im Ausland hat. (BGBl. Nr.170/1983, Art.I Z1; BGBl. Nr.202/1985, Art.I Z1)
 
 ## § 6
-<!-- {"label":"§ 6","id":"NOR12061353","since":"1985-07-31"} -->
+<!-- {"label":"§ 6","id":"NOR12064224","since":"1993-07-31","amended_by":"BGBl. Nr. 521/1993"} -->
 
 **ABSCHNITT II**
 **ERWERB DER STAATSBÜRGERSCHAFT**
@@ -54,8 +54,7 @@ language_status: "official"
 - 2. Verleihung (Erstreckung der Verleihung) (§§10 bis 24);
 - 3. Dienstantritt als Ordentlicher Universitätsprofessor oder als Ordentlicher Hochschulprofessor (§25 Abs.1); (BGBl. Nr.202/1985, Art.I Z3)
 - 4. Erklärung (§25 Abs.2);
-- 5. Anzeige der Wohnsitzbegründung (§58c).
-(BGBl. Nr.170/1983, Art.I Z2)
+- 5. Anzeige (§58c).
 
 ## § 7
 <!-- {"label":"§ 7","id":"NOR12061354","since":"1985-07-31"} -->
@@ -91,7 +90,7 @@ language_status: "official"
 (3) Abs. 1 gilt auch für Personen, die vor dem 1. September 1983 im Gebiet der Republik aufgefunden worden sind, Abs. 2 auch für Personen, die vor diesem Tag geboren worden sind, wenn ihr ehelicher Vater oder ihre uneheliche Mutter im Gebiet der Republik geboren worden ist. (BGBl. Nr. 170/1983, Art. I Z 6)
 
 ## § 10
-<!-- {"label":"§ 10","id":"NOR12061358","since":"1985-07-31"} -->
+<!-- {"label":"§ 10","id":"NOR12064225","since":"1993-07-31","amended_by":"BGBl. Nr. 521/1993"} -->
 
 **Verleihung**
 § 10. (1) Die Staatsbürgerschaft kann einem Fremden verliehen werden, wenn
@@ -99,21 +98,21 @@ language_status: "official"
 - 2. er durch ein inländisches Gericht
   - a) weder wegen einer oder mehrerer mit Vorsatz begangener strafbarer Handlungen zu einer Freiheitsstrafe von mehr als sechs Monaten
   - b) noch wegen eines Finanzvergehens zu einer Freiheitsstrafe rechtskräftig verurteilt worden ist;
-hiebei stehen der Verleihung der Staatsbürgerschaft auch Verurteilungen wegen einer strafbaren Handlung entgegen, die der Fremde vor der Vollendung des 18. Lebensjahres begangen hat; (BGBl. Nr. 170/1983, Art. I Z 8)
+hiebei stehen der Verleihung der Staatsbürgerschaft auch Verurteilungen wegen einer strafbaren Handlung entgegen, die der Fremde vor der Vollendung des 18. Lebensjahres begangen hat;
 - 3. gegen ihn nicht
   - a) wegen des Verdachtes einer oder mehrerer mit Vorsatz begangener strafbarer Handlungen, die mit einer Freiheitsstrafe von mehr als sechs Monaten bedroht sind, noch
   - b) wegen des Verdachtes eines mit Freiheitsstrafe bedrohten Finanzvergehens
-bei einem inländischen Gericht ein Strafverfahren anhängig ist; (BGBl. Nr. 170/1983, Art. I Z 8)
-- 4. er nicht von einem ausländischen Gericht wegen einer oder mehrerer mit Vorsatz begangener strafbarer Handlungen zu einer Freiheitsstrafe von mehr als sechs Monaten rechtskräftig verurteilt worden ist, die strafbaren Handlungen auch nach inländischem Recht gerichtlich strafbar sind und die Verurteilung in einem den Grundsätzen des Art. 6 der Europäischen Konvention zum Schutze der Menschenrechte und Grundfreiheiten, BGBl. Nr. 210/1958, entsprechenden Verfahren ergangen ist; (BGBl. Nr. 202/1985, Art. I Z 6)
-- 5. gegen ihn kein Aufenthaltsverbot besteht; (BGBl. Nr. 703/1974, Art. I Z 1)
+bei einem inländischen Gericht ein Strafverfahren anhängig ist;
+- 4. er nicht von einem ausländischen Gericht wegen einer oder mehrerer mit Vorsatz begangener strafbarer Handlungen zu einer Freiheitsstrafe von mehr als sechs Monaten rechtskräftig verurteilt worden ist, die strafbaren Handlungen auch nach inländischem Recht gerichtlich strafbar sind und die Verurteilung in einem den Grundsätzen des Art. 6 der Europäischen Konvention zum Schutze der Menschenrechte und Grundfreiheiten, BGBl. Nr. 210/1958, entsprechenden Verfahren ergangen ist;
+- 5. gegen ihn kein Aufenthaltsverbot besteht;
 - 6. er nach seinem bisherigen Verhalten Gewähr dafür bietet, daß er zur Republik Österreich bejahend eingestellt ist und keine Gefahr für die öffentliche Ruhe, Ordnung oder Sicherheit bildet;
 - 7. sein Lebensunterhalt hinreichend gesichert ist oder er sich ohne sein Verschulden in einer finanziellen Notlage befindet und
 - 8. er nicht mit fremden Staaten in solchen Beziehungen steht, daß die Verleihung der Staatsbürgerschaft die Interessen oder das Ansehen der Republik schädigen würde.
 (2) Einem Fremden, der eine fremde Staatsangehörigkeit besitzt, darf die Staatsbürgerschaft nicht verliehen werden, wenn er
-- a) die für das Ausscheiden aus seinem bisherigen Staatsverband erforderlichen Handlungen unterläßt, obwohl sie ihm möglich und zumutbar sind und er kein Flüchtling im Sinne der Konvention vom 28. Juli 1951, BGBl. Nr. 55/1955, oder des Protokolls, BGBl. Nr. 78/1974, über die Rechtsstellung der Flüchtlinge ist, oder (BGBl. Nr. 170/1983, Art. I Z 9)
+- a) die für das Ausscheiden aus seinem bisherigen Staatsverband erforderlichen Handlungen unterläßt, obwohl sie ihm möglich und zumutbar sind und er kein Flüchtling im Sinne der Konvention vom 28. Juli 1951, BGBl. Nr. 55/1955, oder des Protokolls, BGBl. Nr. 78/1974, über die Rechtsstellung der Flüchtlinge ist, oder
 - b) auf Grund seines Antrages oder auf andere Weise absichtlich die Beibehaltung seiner bisherigen Staatsangehörigkeit erwirkt.
-(3) Von der Voraussetzung des Abs. 1 Z 1 kann abgesehen werden, wenn es sich um einen Minderjährigen handelt oder wenn der Fremde seit mindestens vier Jahren ununterbrochen seinen ordentlichen Wohnsitz im Gebiet der Republik hat und ein besonders berücksichtigungswürdiger Grund für die Verleihung der Staatsbürgerschaft vorliegt. In solchen Fällen ist vor der Verleihung der Bundesminister für Inneres anzuhören. (BGBl. Nr. 394/1973, Art. I Z 4)
-(4) (Verfassungsbestimmung) Die Voraussetzungen des Abs. 1 Z 1 und 7 sowie des Abs. 2 entfallen, wenn die Bundesregierung bestätigt, daß die Verleihung der Staatsbürgerschaft wegen der vom Fremden bereits erbrachten oder von ihm noch zu erwartenden außerordentlichen Leistungen, insbesondere auf wissenschaftlichen, wirtschaftlichen, künstlerischen oder sportlichen Gebieten, im Interesse der Republik liegt. (BGBl. Nr. 394/1973, Art. I Z 5)
+(3) Von der Voraussetzung des Abs. 1 Z 1 kann abgesehen werden, wenn es sich um einen Minderjährigen handelt oder wenn der Fremde seit mindestens vier Jahren ununterbrochen seinen ordentlichen Wohnsitz im Gebiet der Republik hat und ein besonders berücksichtigungswürdiger Grund für die Verleihung der Staatsbürgerschaft vorliegt.
+(4) (Verfassungsbestimmung) Die Voraussetzungen des Abs. 1 Z 1 und 7 sowie des Abs. 2 entfallen, wenn die Bundesregierung bestätigt, daß die Verleihung der Staatsbürgerschaft wegen der vom Fremden bereits erbrachten oder von ihm noch zu erwartenden außerordentlichen Leistungen, insbesondere auf wissenschaftlichen, wirtschaftlichen, künstlerischen oder sportlichen Gebieten, im Interesse der Republik liegt.
 
 ## § 11
 <!-- {"label":"§ 11","id":"NOR12061359","since":"1985-07-31"} -->
@@ -513,15 +512,12 @@ der Dienstantritt eines Fremden als Ordentlicher Universitätsprofessor oder als
 § 56. Alle natürlichen Personen, alle Behörden und Ämter und die für die wirtschaftlichen, administrativen und technischen Angelegenheiten verantwortlichen Leiter der Krankenanstalten sind verpflichtet, den Gemeinden (Gemeindeverbänden) die von diesen verlangten, für die Staatsbürgerschaftsevidenz erforderlichen Auskünfte, wenn notwendig an Hand von amtlichen Urkunden, vollständig und wahrheitsgetreu zu erteilen.
 
 ## § 58c
-<!-- {"label":"§ 58c","id":"NOR12061409","since":"1985-07-31"} -->
+<!-- {"label":"§ 58c","id":"NOR12064226","since":"1993-07-31","amended_by":"BGBl. Nr. 521/1993"} -->
 
-§ 58c. (1) Ein Fremder erwirbt unter den Voraussetzungen des § 10 Abs. 1 Z 2 bis 8 die Staatsbürgerschaft, wenn er
-- 1. durch mindestens zehn Jahre ununterbrochen die Staatsbürgerschaft besessen,
-- 2. sich aus einem der im § 2 Abs. 3 vorletzter und letzter Satz des Staatsbürgerschafts-Überleitungsgesetzes 1949, BGBl. Nr. 276, angeführten Beweggründe in das Ausland begeben,
-- 3. während seines Aufenthaltes im Ausland eine fremde Staatsangehörigkeit durch Einbürgerung erworben hat und
-- 4. zum zeitlich unbeschränkten Aufenthalt im Bundesgebiet berechtigt ist, seinen ordentlichen Wohnsitz im Gebiet der Republik begründet und dies der zuständigen Behörde (§ 39) anzeigt.
-(2) Liegen die Voraussetzungen des Abs. 1 vor, so hat die Behörde (§ 39) mit schriftlichem Bescheid festzustellen, daß der Fremde mit dem Tag des Einlangens der Anzeige bei der Behörde (Abs. 1 Z 4) die Staatsbürgerschaft erworben hat. (BGBl. Nr. 202/1985, Art. I Z 29)
-(BGBl. Nr. 394/1973, Art. I Z 16)
+§ 58c. (1) Ein Fremder erwirbt unter den Voraussetzungen des § 10 Abs. 1 Z 2 bis 6 und 8 die Staatsbürgerschaft, wenn er der Behörde (§ 39) unter Bezugnahme auf dieses Bundesgesetz schriftlich anzeigt, sich als Staatsbürger vor dem 9. Mai 1945 in das Ausland begeben zu haben, weil er Verfolgungen durch Organe der NSDAP oder der Behörden des Dritten Reiches mit Grund zu befürchten hatte oder erlitten hat oder weil er wegen seines Eintretens für die demokratische Republik Österreich Verfolgungen ausgesetzt war oder solche zu befürchten hatte.
+(2) Liegen die Voraussetzungen des Abs. 1 vor, so hat die Behörde mit schriftlichem Bescheid festzustellen, daß der Einschreiter die Staatsbürgerschaft mit dem Tag des Einlangens der Anzeige bei der Behörde (§ 39) wiedererworben hat.
+(3) (Verfassungsbestimmung) Die Anzeige (Abs. 1) kann auch bei der gemäß § 41 Abs. 2 zuständigen Vertretungsbehörde eingebracht werden, die sie an die Behörde weiterzuleiten hat.
+(4) Die Anzeige (Abs. 1), der Bescheid (Abs. 2) und im Verfahren beizubringende Unterlagen wie insbesondere Zeugnisse, Personenstandsurkunden und Übersetzungen sind von den Stempelgebühren befreit.
 
 ## § 61
 <!-- {"label":"§ 61","id":"NOR12061412","since":"1985-07-31"} -->
@@ -549,16 +545,17 @@ der Dienstantritt eines Fremden als Ordentlicher Universitätsprofessor oder als
 (BGBl. Nr.703/1974, Art.I Z8)
 
 ## § 66
-<!-- {"label":"§ 66","id":"NOR12061417","since":"1985-07-31"} -->
+<!-- {"label":"§ 66","id":"NOR12064227","since":"1993-07-31","amended_by":"BGBl. Nr. 521/1993"} -->
 
 **Vollziehung**
 §66. Mit der Vollziehung dieses Bundesgesetzes sind betraut:
 - 1. soweit sie dem Bund zukommt, hinsichtlich
   - a) des §10 Abs.4 die Bundesregierung;
-  - b) des §7a Abs.5, §19 Abs.3, §27 Abs.2 letzter Satz, §28 Abs.3 letzter Satz, §29 Abs.2 letzter Satz sowie §53 Z2 und 3 der Bundesminister für Justiz im Einvernehmen mit dem Bundesminister für Inneres; (BGBl. Nr.170/1983, Art.I Z46; BGBl. Nr.202/1985, Art.IV Z1)
-  - c) des §41 Abs.2 sowie §53 Z4 der Bundesminister für Auswärtige Angelegenheiten im Einvernehmen mit dem Bundesminister für Inneres; (BGBl. Nr.170/1983, Art.I Z46 und Art.V Z1 lit.b)
-  - d) des §53 Z6 der Bundesminister für Wissenschaft und Forschung im Einvernehmen mit dem Bundesminister für Inneres; (BGBl. Nr.170/1983, Art.V Z1 lit.c)
-  - e) der übrigen Bestimmungen dieses Bundesgesetzes der Bundesminister für Inneres; (BGBl. Nr.170/1983, Art.I Z46)
+  - b) des §7a Abs.5, §19 Abs.3, §27 Abs.2 letzter Satz, §28 Abs.3 letzter Satz, §29 Abs.2 letzter Satz sowie §53 Z2 und 3 der Bundesminister für Justiz im Einvernehmen mit dem Bundesminister für Inneres;
+  - c) des §41 Abs.2, §53 Z4 sowie §58c Abs.3 der Bundesminister für auswärtige Angelegenheiten im Einvernehmen mit dem Bundesminister für Inneres;
+  - d) des §53 Z6 der Bundesminister für Wissenschaft und Forschung im Einvernehmen mit dem Bundesminister für Inneres;
+  - e) des §58c Abs.4 der Bundesminister für Finanzen;
+  - f) der übrigen Bestimmungen dieses Bundesgesetzes der Bundesminister für Inneres;
 - 2. soweit die Vollziehung dem Land zukommt, die Landesregierung.
 
 ## Art. 3
