@@ -13,16 +13,16 @@ language_status: "official"
 # Arbeitsverfassungsgesetz
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR12096969","since":"1975-07-01","amended_by":"BGBl. Nr. 360/1975"} -->
+<!-- {"label":"§ 1","id":"NOR12112271","since":"1996-10-01","amended_by":"BGBl. Nr. 601/1996"} -->
 
-I. TEIL
-Kollektive Rechtsgestaltung
-Geltungsbereich
-§ 1. (1) Die Bestimmungen des I. Teiles gelten - soweit im folgenden nicht anderes bestimmt ist - für Arbeitsverhältnisse aller Art, die auf einem privatrechtlichen Vertrag beruhen.
+**I. TEIL**
+**Kollektive Rechtsgestaltung**
+**Geltungsbereich**
+§ 1. (1) Die Bestimmungen des I. Teiles gelten – soweit im folgenden nicht anderes bestimmt ist – für Arbeitsverhältnisse aller Art, die auf einem privatrechtlichen Vertrag beruhen.
 (2) Ausgenommen von den Bestimmungen des 1. bis 4. Hauptstückes sind
-- 1. Arbeitsverhältnisse der land- und forstwirtschaftlichen Arbeiter, auf die Abschnitt 3 des Art. I des Landarbeitsgesetzes, BGBl. Nr. 140/1948, Anwendung findet;
+- 1. Arbeitsverhältnisse der land- und forstwirtschaftlichen Arbeiter, auf die Abschnitt 3 des Art. I des Landarbeitsgesetzes 1984, BGBl. Nr. 287, Anwendung findet;
 - 2. Arbeitsverhältnisse, die dem Heimarbeitsgesetz 1960, BGBl. Nr. 105/1961, unterliegen;
-- 3. Arbeitsverhältnisse zum Bund, zu den Ländern, Gemeindeverbänden und Gemeinen sowie zu den von diesen Gebietskörperschaften verwalteten Betrieben, Unternehmungen, Anstalten, Stiftungen und Fonds, für die auf Grund eines Gesetzes Vorschriften Anwendung finden, die den wesentlichen Inhalt des Arbeitsvertrages zwingend festlegen.
+- 3. Arbeitsverhältnisse zum Bund, zu den Ländern, Gemeindeverbänden und Gemeinden sowie zu den von diesen Gebietskörperschaften verwalteten Betrieben, Unternehmungen, Anstalten, Stiftungen und Fonds, für die auf Grund eines Gesetzes Vorschriften Anwendung finden, die den wesentlichen Inhalt des Arbeitsvertrages zwingend festlegen.
 (3) Die Bestimmungen des 5. Hauptstückes gelten nur für Betriebe, die den Bestimmungen des II. Teiles unterliegen.
 
 ## § 2
@@ -192,11 +192,11 @@ Kollektivvertragsangehörigkeit
 (Anm.: Abs. 5 aufgehoben durch Art. I Z 6, BGBl. Nr. 563/1986)
 
 ## § 21
-<!-- {"label":"§ 21","id":"NOR12109778","since":"1995-01-01","amended_by":"BGBl. Nr. 624/1994"} -->
+<!-- {"label":"§ 21","id":"NOR12112275","since":"1996-10-01","amended_by":"BGBl. Nr. 601/1996"} -->
 
-Kundmachung und Veröffentlichung der Satzung
-§ 21. (1) Die Erklärung eines Kollektivvertrages zur Satzung und der volle Wortlaut der Satzung sind im „Amtsblatt zur Wiener Zeitung'' kundzumachen. Die Kundmachungskosten hat der Bund zu tragen. Die Satzung ist einem Kataster einzuverleiben.
-(2) Das Bundeseinigungsamt hat dem Bundesministerium für soziale Verwaltung und jedem für Arbeits- und Sozialrechtssachen zuständigen Gerichtshof eine Ausfertigung der Satzung (Satzungserklärung und Wortlaut der Satzung) mit Angabe des Datums der Kundmachung im „Amtsblatt zur Wiener Zeitung'' und der Katasterzahl zu übermitteln sowie das Erlöschen einer Satzung bekanntzugeben.
+**Kundmachung und Veröffentlichung der Satzung**
+§ 21. (1) Die Erklärung eines Kollektivvertrages zur Satzung ist im „Amtsblatt zur Wiener Zeitung“ kundzumachen. Die Kundmachungskosten hat der Bund zu tragen. Die Satzung ist einem Kataster einzuverleiben.
+(2) Das Bundeseinigungsamt hat dem Bundesministerium für soziale Verwaltung und jedem für Arbeits- und Sozialrechtssachen zuständigen Gerichtshof eine Ausfertigung der Satzung (Satzungserklärung und Wortlaut der Satzung) mit Angabe des Datums der Kundmachung im „Amtsblatt zur Wiener Zeitung“ und der Katasterzahl zu übermitteln sowie das Erlöschen einer Satzung bekanntzugeben.
 
 ## § 22
 <!-- {"label":"§ 22","id":"NOR12096990","since":"1987-01-01","amended_by":"BGBl. Nr. 563/1986"} -->
@@ -470,12 +470,12 @@ Organe der Arbeitnehmerschaft
 § 48. Die Betriebs-(Gruppen-, Betriebshaupt)versammlungen sind nicht öffentlich. Jede zuständige freiwillige Berufsvereinigung und die zuständige gesetzliche Interessenvertretung der Arbeitnehmer sind berechtigt, zu allen Betriebsversammlungen Vertreter zu entsenden. Der Betriebsinhaber oder sein Vertretern im Betrieb kann auf Einladung der Einberufer an der Betriebsversammlung teilnehmen. Der Zeitpunkt und die Tagesordnung sind rechtzeitig schriftlich mitzuteilen.
 
 ## § 49
-<!-- {"label":"§ 49","id":"NOR12097017","since":"1990-08-01","amended_by":"BGBl. Nr. 411/1990"} -->
+<!-- {"label":"§ 49","id":"NOR12112277","since":"1996-10-01","amended_by":"BGBl. Nr. 601/1996"} -->
 
-Stimmberechtigung und Beschlußfassung
-§ 49. (1) In der Betriebs-(Gruppen-, Betriebshaupt)versammlung ist jeder betriebs(gruppen)zugehörige Arbeitnehmer ohne Unterschied der Staatsbürgerschaft stimmberechtigt, der das 18. Lebensjahr vollendet hat, am Tage der Betriebsversammlung im Betrieb beschäftigt ist und nicht gemäß §§ 23 und 24 der Nationalrats-Wahlordnung 1971, BGBl. Nr. 194, vom Wahlrecht zum Nationalrat ausgeschlossen ist. Heimarbeiter sind nur dann stimmberechtigt, wenn sie im Sinne des § 27 Heimarbeitsgesetz 1960, BGBl. Nr. 105/1961, regelmäßig beschäftigt werden.
-(2) Zur Beschlußfassung ist die Anwesenheit von mindestens der Hälfte der stimmberechtigten Arbeitnehmer erforderlich. Die Beschlüsse werden mit einfacher Mehrheit der abgegebenen Stimmen gefaßt. Beschlüsse über die Enthebung des Betriebsrates (§ 42 Abs. 1 Z 4) oder eines Betriebsratsmitgliedes (§ 42 Abs. 2) bedürfen der Mehrheit von zwei Drittel der abgegebenen Stimmen. Beschlüsse über die Bildung eines gemeinsamen Betriebsrates im Sinne des § 40 Abs. 3 bedürfen der Mehrheit von zwei Drittel der für die Wahl des jeweiligen Gruppenbetriebsrates aktiv Wahlberechtigten. Abstimmungen über die Bildung eines gemeinsamen Betriebsrates im Sinne des § 40 Abs. 3 und über Enthebungen haben geheim zu erfolgen.
-(3) Ist bei Beginn der Betriebsversammlung weniger als die Hälfte der stimmberechtigten Arbeitnehmer anwesend, so ist eine halbe Stunde zuzuwarten; nach Ablauf dieser Zeit ist die Betriebsversammlung ohne Rücksicht auf die Zahl der anwesenden stimmberechtigten Arbeitnehmer beschlußfähig. Diese Bestimmung gilt nicht in den Fällen der §§ 40 Abs. 3 und 42 Abs. 1 Z 3 bis 5 und 8. Wurde eine Betriebsversammlung gemäß § 45 Abs. 2 Z 2 von einer freiwilligen Berufsvereinigung oder gesetzlichen Interessenvertretung der Arbeitnehmer einberufen, so kann die Wahl des Wahlvorstandes nur vorgenommen werden, wenn mindestens ein Drittel der stimmberechtigten Arbeitnehmer anwesend ist.
+**Stimmberechtigung und Beschlußfassung**
+§49. (1) In der Betriebs(Gruppen-, Betriebshaupt)versammlung ist jeder betriebs(gruppen)zugehörige Arbeitnehmer ohne Unterschied der Staatsbürgerschaft stimmberechtigt, der das 18. Lebensjahr vollendet hat und am Tage der Betriebsversammlung im Betrieb beschäftigt ist. Heimarbeiter sind nur dann stimmberechtigt, wenn sie im Sinne des §27 Heimarbeitsgesetz1960, BGBl. Nr.105/1961, regelmäßig beschäftigt werden.
+(2) Zur Beschlußfassung ist die Anwesenheit von mindestens der Hälfte der stimmberechtigten Arbeitnehmer erforderlich. Die Beschlüsse werden mit einfacher Mehrheit der abgegebenen Stimmen gefaßt. Beschlüsse über die Enthebung des Betriebsrates (§42 Abs.1 Z4) oder eines Betriebsratsmitgliedes (§42 Abs.2) bedürfen der Mehrheit von zwei Drittel der abgegebenen Stimmen. Beschlüsse über die Bildung eines gemeinsamen Betriebsrates im Sinne des §40 Abs.3 bedürfen der Mehrheit von zwei Drittel der für die Wahl des jeweiligen Gruppenbetriebsrates aktiv Wahlberechtigten. Abstimmungen über die Bildung eines gemeinsamen Betriebsrates im Sinne des §40 Abs.3 und über Enthebungen haben geheim zu erfolgen.
+(3) Ist bei Beginn der Betriebsversammlung weniger als die Hälfte der stimmberechtigten Arbeitnehmer anwesend, so ist eine halbe Stunde zuzuwarten; nach Ablauf dieser Zeit ist die Betriebsversammlung ohne Rücksicht auf die Zahl der anwesenden stimmberechtigten Arbeitnehmer beschlußfähig. Diese Bestimmung gilt nicht in den Fällen der §§40 Abs.3 und 42 Abs.1 Z3 bis 5 und 8. Wurde eine Betriebsversammlung gemäß §45 Abs.2 Z2 von einer freiwilligen Berufsvereinigung oder gesetzlichen Interessenvertretung der Arbeitnehmer einberufen, so kann die Wahl des Wahlvorstandes nur vorgenommen werden, wenn mindestens ein Drittel der stimmberechtigten Arbeitnehmer anwesend ist.
 
 ## § 50
 <!-- {"label":"§ 50","id":"NOR12097018","since":"1974-07-01","amended_by":"BGBl. Nr. 833/1992"} -->
@@ -617,9 +617,9 @@ Durchführung der Wahl
 (3) Führt die rechtliche Verselbständigung von Betriebsteilen zur dauernden Einstellung des Betriebes oder zum Ausscheiden von Betriebsratsmitgliedern aus dem Betrieb, so treten für die Dauer der vorübergehenden Beibehaltung des Zuständigkeitsbereiches abweichend von § 62 Z 1 die Beendigung der Tätigkeitsdauer des Betriebsrates und abweichend von § 64 Abs. 1 Z 3 das Erlöschen der Mitgliedschaft zum Betriebsrat nicht ein.
 
 ## § 62c
-<!-- {"label":"§ 62c","id":"NOR12097033","since":"1993-07-01","amended_by":"BGBl. Nr. 460/1993"} -->
+<!-- {"label":"§ 62c","id":"NOR12112278","since":"1996-10-01","amended_by":"BGBl. Nr. 601/1996"} -->
 
-§ 62c. (1) Werden Betriebe oder Betriebsteile zu einem neuen Betrieb im Sinne des § 34 zusammengeschlossen, so bilden die Betriebsräte bis zur Neuwahl eines Betriebsrates, längstens aber bis zum Ablauf eines Jahres nach dem Zusammenschluß, ein Organ der Arbeitnehmerschaft (einheitlicher Betriebsrat); §§ 65 und 66 gelten sinngemäß.
+§ 62c. (1) Werden Betriebe oder Betriebsteile zu einem neuen Betrieb im Sinne des § 34 zusammengeschlossen, so bilden die Betriebsräte (Betriebsausschüsse) bis zur Neuwahl eines Betriebsrates, längstens aber bis zum Ablauf eines Jahres nach dem Zusammenschluß, ein Organ der Arbeitnehmerschaft (einheitlicher Betriebsrat). Der einheitliche Betriebsrat hat sich unter sinngemäßer Anwendung des § 66 unverzüglich zu konstituieren, wobei die Einberufung durch den Vorsitzenden eines der Betriebsräte (Betriebsausschüsse) zu erfolgen hat; im Falle mehrerer Einberufungen gilt die Einberufung des Vorsitzenden jenes Betriebsrates (Betriebsausschusses), der die größere Zahl von Arbeitnehmern vertritt. Für die Tätigkeitsdauer und die Geschäftsführung des einheitlichen Betriebsrates sowie für die Mitgliedschaft zum einheitlichen Betriebsrat und den Eintritt von Ersatzmitgliedern sind im übrigen die für den Betriebsrat geltenden Bestimmungen anzuwenden.
 (2) § 62b Abs. 2 erster Satz und Abs. 3 gelten sinngemäß.
 
 ## § 63
@@ -695,14 +695,14 @@ Durchführung der Wahl
 (5) Für die Sitzungen der Ausschüsse gemäß Abs. 2 bis 4 ist § 67 Abs. 4 sinngemäß anzuwenden. Die Mitglieder des Betriebsrates haben das Recht, an allen Ausschußsitzungen als Beobachter teilzunehmen.
 
 ## § 70
-<!-- {"label":"§ 70","id":"NOR12097041","since":"1974-07-01"} -->
+<!-- {"label":"§ 70","id":"NOR12112279","since":"1996-10-01","amended_by":"BGBl. Nr. 601/1996"} -->
 
-Autonome Geschäftsordnung
+**Autonome Geschäftsordnung**
 § 70. Der Betriebsrat kann mit Mehrheit von zwei Drittel seiner Mitglieder eine Geschäftsordnung beschließen. Die Geschäftsordnung kann insbesondere regeln:
 - 1. Die Errichtung, Zusammensetzung und Geschäftsführung von Ausschüssen im Sinne des § 69 Abs. 3 und 4;
 - 2. die Bezeichnung der Angelegenheiten, in denen geschäftsführenden Ausschüssen das Recht auf selbständige Beschlußfassung zukommt;
 - 3. die Festlegung von Art und Umfang der Vertretungsmacht der Vorsitzenden von geschäftsführenden Ausschüssen;
-- 4. die Zahl der Stellvertreter des Betriebsratsobmann und die Reihenfolge der Stellvertretung.
+- 4. die Zahl der Stellvertreter des Betriebsratsvorsitzenden und die Reihenfolge der Stellvertretung.
 
 ## § 71
 <!-- {"label":"§ 71","id":"NOR12097042","since":"1987-01-01","amended_by":"BGBl. Nr. 394/1986"} -->
@@ -1131,7 +1131,7 @@ Betriebsvereinbarungen
 (2) Die Rechtsunwirksamkeit einer entgegen Abs. 1 getroffenen Vereinbarung ist innerhalb einer Woche nach Ablauf der Frist gemäß Abs. 1 schriftlich geltend zu machen. Eine gerichtliche Geltendmachung hat innerhalb von drei Monaten nach Ablauf der Frist gemäß Abs. 1 zu erfolgen.
 
 ## § 105
-<!-- {"label":"§ 105","id":"NOR12112280","since":"1996-09-22","amended_by":"BGBl. Nr. 601/1996"} -->
+<!-- {"label":"§ 105","id":"NOR12112324","since":"1996-10-01","amended_by":"BGBl. Nr. 601/1996"} -->
 
 Anfechtung von Kündigungen
 § 105. (1) Der Betriebsinhaber hat vor jeder Kündigung eines Arbeitnehmers den Betriebsrat zu verständigen, der innerhalb von fünf Arbeitstagen hiezu Stellung nehmen kann.
@@ -1214,7 +1214,7 @@ Die Information nach Z1 bis 4 hat schriftlich zu erfolgen. Die Informations- und
 (3) Bringt eine Betriebsänderung im Sinne des Abs.1 Z1 bis 6 wesentliche Nachteile für alle oder erhebliche Teile der Arbeitnehmerschaft mit sich, so können in Betrieben, in denen dauernd mindestens 20 Arbeitnehmer beschäftigt sind, Maßnahmen zur Verhinderung, Beseitigung oder Milderung dieser Folgen durch Betriebsvereinbarung geregelt werden. Sind mit einer solchen Betriebsänderung Kündigungen von Arbeitnehmern verbunden, so soll die Betriebsvereinbarung auf die Interessen von älteren Arbeitnehmern besonders Bedacht nehmen. Kommt zwischen Betriebsinhaber und Betriebsrat über den Abschluß, die Abänderung oder Aufhebung einer solchen Betriebsvereinbarung eine Einigung nicht zustande, so entscheidet - insoweit eine Regelung durch Kollektivvertrag oder Satzung nicht vorliegt - auf Antrag eines der Streitteile die Schlichtungsstelle. Bei der Entscheidung der Schlichtungsstelle ist eine allfällige verspätete oder mangelhafte Information des Betriebsrates (Abs.1) bei der Festsetzung der Maßnahmen zugunsten der Arbeitnehmer in der Weise zu berücksichtigen, daß Nachteile, die die Arbeitnehmer durch die verspätete oder mangelhafte Information erleiden, zusätzlich abzugelten sind.
 
 ## § 110
-<!-- {"label":"§ 110","id":"NOR12097085","since":"1993-07-01","amended_by":"BGBl. Nr. 460/1993"} -->
+<!-- {"label":"§ 110","id":"NOR12112281","since":"1996-10-01","amended_by":"BGBl. Nr. 601/1996"} -->
 
 Mitwirkung im Aufsichtsrat
 § 110. (1) In Unternehmen, die in der Rechtsform einer Aktiengesellschaft geführt werden, entsendet der Zentralbetriebsrat oder, sofern nur ein Betrieb besteht, der Betriebsrat aus dem Kreise der Betriebsratsmitglieder, denen das aktive Wahlrecht zum Betriebsrat zusteht, für je zwei nach dem Aktiengesetz 1965, BGBl. Nr. 98/1965, oder der Satzung bestellte Aufsichtsratsmitglieder einen Arbeitnehmervertreter in den Aufsichtsrat. Ist die Zahl der nach dem Aktiengesetz 1965 oder der Satzung bestellten Aufsichtsratsmitglieder eine ungerade, ist ein weiterer Arbeitnehmervertreter zu entsenden.
@@ -1234,7 +1234,7 @@ Mitwirkung im Aufsichtsrat
 - 4. aufsichtsratspflichtige Genossenschaften
 einheitlich leitet (§ 15 Abs. 1 Aktiengesetz 1965) oder auf Grund einer unmittelbaren Beteiligung von mehr als 50 Prozent beherrscht, nehmen der Zentralbetriebsrat (Betriebsrat) des herrschenden Unternehmens und die Gesamtheit der Mitglieder aller in den beherrschten Unternehmen (Z 1 bis 4) bestellten Betriebsräte teil, sofern das herrschende Unternehmen höchstens halb so viele Arbeitnehmer beschäftigt als alle beherrschten Unternehmen zusammen. Der Zentralbetriebsrat (Betriebsrat) des herrschenden Unternehmens entsendet so viele Arbeitnehmervertreter, als dem Verhältnis der Zahl der im herrschenden Unternehmen beschäftigten Arbeitnehmer zur Zahl der in den beherrschten Unternehmen beschäftigten Arbeitnehmer entspricht, mindestens jedoch einen Arbeitnehmervertreter. Dieses Recht des Zentralbetriebsrates (Betriebsrates) des herrschenden Unternehmens, unabhängig vom Verhältnis der Zahl der im herrschenden Unternehmen beschäftigten Arbeitnehmer zur Zahl der in den beherrschten Unternehmen beschäftigten Arbeitnehmer einen Arbeitnehmervertreter zu entsenden, entfällt, wenn sich die Tätigkeit des herrschenden Unternehmens auf die Verwaltung von Unternehmensanteilen der beherrschten Unternehmen beschränkt. Die übrigen Arbeitnehmervertreter im Aufsichtsrat sind von der Gesamtheit der in den beherrschten Unternehmen (Z 1 bis 4) bestellten Betriebsräte aus dem Kreis der Betriebsratsmitglieder, denen das aktive Wahlrecht zum Betriebsrat zusteht, nach den Grundsätzen des Verhältniswahlrechtes geheim zu wählen; auf diese Wahl sind die Bestimmungen der §§ 51 Abs. 3, 54 Abs. 2, 56 Abs. 1, 57, 59, 60, 62 Z 2 bis 5, 64 Abs. 1 Z 1 bis 3 und Abs. 4, 65 Abs. 1 erster Satz und Abs. 2, 78 Abs. 4, 81 Abs. 1 zweiter Satz, Abs. 2 und Abs. 4 sowie 82 Abs. 1 erster Satz sinngemäß anzuwenden. Dieser Absatz gilt nicht für Banken (§ 1 Kreditwesengesetz, BGBl. Nr. 63/1979, in der jeweils geltenden Fassung) und Versicherungsunternehmungen.
 (6a) Abs. 6 gilt auch für herrschende Unternehmen, in denen kein Betriebsrat zu errichten ist, wenn deren Tätigkeit sich nicht nur auf die Verwaltung von Unternehmensanteilen der beherrschten Unternehmen beschränkt. Die Arbeitnehmervertreter im Aufsichtsrat sind von der Gesamtheit der in den beherrschten Unternehmen bestellten Betriebsräte nach Maßgabe der Bestimmungen des Abs. 6 vorletzter Satz zu wählen.
-(6b) Ist in einem Konzern im Sinne der Abs. 6 und 6a eine Konzernvertretung (§ 88a) errichtet, so hat diese die Arbeitnehmervertreter in den Aufsichtsrat des herrschenden Unternehmens zu entsenden. Die aus dem Zentralbetriebsrat (Betriebsrat) des herrschenden Unternehmens stammenden Konzernvertretungsmitglieder haben das Recht, so viele Arbeitnehmervertreter vorzuschlagen, wie dem Verhältnis der Zahl der im herrschenden Unternehmen beschäftigten Arbeitnehmer zur Zahl der in den beherrschten Unternehmen beschäftigten Arbeitnehmer entspricht; die übrigen Arbeitnehmervertreter werden von den aus den Zentralbetriebsräten (Betriebsräten) der beherrschten Unternehmen stammenden Konzernvertretungsmitglieder vorgeschlagen. Für die Ausübung des Vorschlagsrechts innerhalb der jeweiligen Gruppe der Konzernvertretungsmitglieder gilt Abs. 2 sinngemäß.
+(6b) Ist in einem Konzern im Sinne der Abs. 6 und 6a eine Konzernvertretung (§ 88a) errichtet, so hat diese die Arbeitnehmervertreter in den Aufsichtsrat des herrschenden Unternehmens zu entsenden. Die aus dem Zentralbetriebsrat (Betriebsrat) des herrschenden Unternehmens stammenden Konzernvertretungsmitglieder haben das Recht, so viele Arbeitnehmervertreter vorzuschlagen, wie dem Verhältnis der Zahl der im herrschenden Unternehmen beschäftigten Arbeitnehmer zur Zahl der in den beherrschten Unternehmen beschäftigten Arbeitnehmer entspricht, mindestens jedoch einen Arbeitnehmervertreter. Abs. 6 dritter Satz ist sinngemäß anzuwenden. Die übrigen Arbeitnehmervertreter werden von den aus den Zentralbetriebsräten (Betriebsräten) der beherrschten Unternehmen stammenden Konzernvertretungsmitgliedern vorgeschlagen. Für die Ausübung des Vorschlagsrechts innerhalb der jeweiligen Gruppe der Konzernvertretungsmitglieder gilt Abs. 2 sinngemäß.
 (7) Ist in einer Gesellschaft mit beschränkter Haftung, die persönlich haftender Gesellschafter in einer Kommanditgesellschaft ist, nach Gesetz oder Gesellschaftsvertrag ein Aufsichtsrat zu bestellen, so sind die Arbeitnehmervertreter im Aufsichtsrat der Gesellschaft mit beschränkter Haftung von der Gesamtheit der Mitglieder aller in den Unternehmen der Gesellschaft mit beschränkter Haftung und der Kommanditgesellschaft errichteten Betriebsräte aus dem Kreise der Betriebsratsmitglied, denen das aktive Wahlrecht zum Betriebsrat zusteht, nach den Grundsätzen des Verhältniswahlrechtes geheim zu wählen. Die Bestimmungen der §§ 51 Abs. 3, 54 Abs. 2, 56 Abs. 1, 57, 59, 60, 62 Z 2 bis 5, 64 Abs. 1, Z 1 bis 3 und Abs. 4, 65 Abs. 1 erster Satz und Abs. 2, 78 Abs. 4, 81 Abs. 1 zweiter Satz, Abs. 2 und Abs. 4 sowie 82 Abs. 1 erster Satz sind sinngemäß anzuwenden.
 (8) Die Mitwirkung von Arbeitnehmern im Kuratorium des Österreichischen Rundfunks richtet sich nach den Bestimmungen des Rundfunkgesetzes.
 (9) (Anm.: aufgehoben durch Art. IV Abs. 1, BGBl. Nr. 321/1987)
@@ -1253,15 +1253,15 @@ binnen drei Tagen ab Kenntnisnahme beim Betriebsinhaber Einspruch erheben. Diese
 (5) Schiedssprüche sowie vor der Schlichtungskommission abgeschlossene Schriftliche Vereinbarungen gelten als Betriebsvereinbarungen im Sinne des § 29.
 
 ## § 112
-<!-- {"label":"§ 112","id":"NOR12097087","since":"1974-07-01"} -->
+<!-- {"label":"§ 112","id":"NOR12112282","since":"1996-10-01","amended_by":"BGBl. Nr. 601/1996"} -->
 
-Staatliche Wirtschaftskommission
+**Staatliche Wirtschaftskommission**
 § 112. (1) In Betrieben, in denen dauernd mehr als 400 Arbeitnehmer beschäftigt sind, kann der Betriebsrat gegen Maßnahmen im Sinne des § 111 Abs. 1
 - 1. binnen einer weiteren Woche einen Einspruch bei der Staatlichen Wirtschaftskommission erheben, wenn innerhalb von zwei Wochen ab Antragstellung bei der Schlichtungskommission eine Einigung oder ein Schiedsspruch nicht zustande kommt, oder
 - 2. wenn eine Schlichtungskommission im Sinne des § 111 Abs. 3 nicht errichtet ist und zwischen Betriebsrat und Betriebsinhaber binnen einer Woche ab Erhebung des Einspruches gemäß § 111 Abs. 1 eine Einigung nicht zustande kommt, binnen einer weiteren Woche über den Österreichischen Gewerkschaftsbund einen Einspruch bei der Staatlichen Wirtschaftskommission erheben, wenn es sich um eine Angelegenheit von gesamtwirtschaftlicher Bedeutung handelt. Diese Bestimmungen gelten sinngemäß für Unternehmen der in § 40 Abs. 4 bezeichneten Art, wenn die Zahl der im Unternehmen beschäftigten Arbeitnehmer dauernd mehr als 400 beträgt und von der wirtschaftlichen Maßnahme mehr als 200 Arbeitnehmer betroffen sind.
 (2) Die Staatliche Wirtschaftskommission hat zwischen Betriebsrat und Betriebsinhaber zu vermitteln und zum Zwecke des Interessenausgleichs Vorschläge zur Beilegung der Streitfragen zu erstatten.
 (3) Kommt eine Einigung nicht zustande, hat der Betriebsinhaber der Staatlichen Wirtschaftskommission alle zur Behandlung des Einspruchs notwendigen und die ihm bezeichneten Unterlagen zu übermitteln. Die Staatliche Wirtschaftskommission hat in Form eines Gutachtens festzustellen, ob der Einspruch berechtigt ist.
-(4) Für die in der Anlage zu § 2 des Bundesministeriengesetzes 1973, BGBl. Nr. 389, Teil 2 A Z 11 genannten Betriebe und Unternehmungen ist beim Bundeskanzleramt unter dem Vorsitz des Bundeskanzlers oder eines von ihm bestellten Vertreters, für die nach der Anlage zu § 2 des Bundesministeriengesetzes 1973, Teil 2 M in die Kompetenz des Bundesministeriums für Verkehr fallenden Betriebe und Unternehmungen ist beim Bundesministerium für Verkehr, für die übrigen Betriebe und Unternehmungen ist beim Bundesministerium für Handel, Gewerbe und Industrie unter dem Vorsitz des zuständigen Bundesministers oder eines von ihm bestellten Vertreters eine Staatliche Wirtschaftskommission zu errichten. Die übrigen Mitglieder der beim Bundeskanzleramt, beim Bundesministerium für Verkehr und Bundesministerium für Handel, Gewerbe und Industrie errichteten Wirtschaftskommission werden in gleicher Anzahl von der Bundeskammer der gewerblichen Wirtschaft und vom Österreichischen Arbeiterkammertag entsendet.
+(4) Für die in der Anlage zu § 2 des Bundesministeriengesetzes 1973, BGBl. Nr. 389, Teil 2 A Z 11 genannten Betriebe und Unternehmungen ist beim Bundeskanzleramt unter dem Vorsitz des Bundeskanzlers oder eines von ihm bestellten Vertreters, für die nach der Anlage zu § 2 des Bundesministeriengesetzes 1973, Teil 2 M in die Kompetenz des Bundesministeriums für Verkehr fallenden Betriebe und Unternehmungen ist beim Bundesministerium für Verkehr, für die übrigen Betriebe und Unternehmungen ist beim Bundesministerium für Handel, Gewerbe und Industrie unter dem Vorsitz des zuständigen Bundesministers oder eines von ihm bestellten Vertreters eine Staatliche Wirtschaftskommission zu errichten. Die übrigen Mitglieder der beim Bundeskanzleramt, beim Bundesministerium für Verkehr und Bundesministerium für Handel, Gewerbe und Industrie errichteten Wirtschaftskommission werden in gleicher Anzahl von der Wirtschaftskammer Österreich und von der Bundeskammer für Arbeiter und Angestellte entsendet.
 
 ## § 113
 <!-- {"label":"§ 113","id":"NOR12112285","since":"1996-09-22","amended_by":"BGBl. Nr. 601/1996"} -->
@@ -1490,15 +1490,15 @@ Vorbereitung und Durchführung der Wahl des Jugendvertrauensrates
 (6) In Betrieben, in denen getrennte Betriebsräte bestehen, und die Mitglieder des Jugendvertrauensrates gemäß § 125 Abs. 2 getrennt gewählt wurden, ist bei der Entsendung von Mitgliedern zu den Beratungen eines Betriebsrates gemäß Abs. 4 oder 5 auf die Gruppenzugehörigkeit dieser Mitglieder Bedacht zu nehmen.
 
 ## § 129
-<!-- {"label":"§ 129","id":"NOR12097104","since":"1975-07-01","amended_by":"BGBl. Nr. 360/1975"} -->
+<!-- {"label":"§ 129","id":"NOR12112272","since":"1996-10-01","amended_by":"BGBl. Nr. 601/1996"} -->
 
-Aufgaben und Befugnisse des Jugendvertrauensrates
+**Aufgaben und Befugnisse des Jugendvertrauensrates**
 § 129. (1) Der Jugendvertrauensrat ist berufen, die wirtschaftlichen, sozialen, gesundheitlichen und kulturellen Interessen der jugendlichen Arbeitnehmer des Betriebes wahrzunehmen. Besteht im Betrieb ein Betriebsrat, so hat der Jugendvertrauensrat, sofern Abs. 3 nicht anderes bestimmt, seine Aufgaben im Einvernehmen mit dem Betriebsrat wahrzunehmen. § 39 ist sinngemäß anzuwenden.
 (2) In Erfüllung dieser Aufgabe hat der Jugendvertrauensrat den Betriebsrat zu beraten und zu unterstützen, der seinerseits verpflichtet ist, dem Jugendvertrauensrat bei der Wahrnehmung der besonderen Belange der jugendlichen Arbeitnehmer beizustehen.
 (3) In Wahrnehmung der Interessen der jugendlichen Arbeitnehmer ist der Jugendvertrauensrat insbesondere berufen:
 - 1. Bei allen Angelegenheiten, die die Interessen der jugendlichen Arbeitnehmer des Betriebes betreffen, beim Betriebsrat und, sofern ein solcher nicht besteht, beim Betriebsinhaber entsprechende Maßnahmen zu beantragen und auf die Beseitigung von Mängeln hinzuwirken;
 - 2. darüber zu wachen, daß die Vorschriften, die für das Arbeitsverhältnis jugendlicher Arbeitnehmer gelten, eingehalten werden, und über wahrgenommene Mängel dem Betriebsrat, dem Betriebsinhaber und erforderlichenfalls den zum Schutz jugendlicher Arbeitnehmer eingerichteten Stellen Mitteilung zu machen und auf Beseitigung dieser Mängel hinzuwirken;
-- 3. an den Unterweisungen gemäß § 24 des Bundesgesetzes über die Beschäftigung von Kindern und Jugendlichen, BGBl. Nr. 146/1948, durch ein Mitglied teilzunehmen;
+- 3. an den Unterweisungen gemäß § 24 des Bundesgesetzes über die Beschäftigung von Kindern und Jugendlichen 1987, BGBl. Nr. 599, durch ein Mitglied teilzunehmen;
 - 4. Vorschläge in Fragen der Berufsausbildung und der beruflichen Weiterbildung jugendlicher Arbeitnehmer zu erstatten;
 - 5. an den Beratungen zwischen Betriebsrat (Betriebsausschuß) und Betriebsinhaber (§§ 92, 94 Abs. 2 letzter Satz und Abs. 4, 109 Abs. 1) durch ein Mitglied teilzunehmen;
 - 6. an den Sitzungen des Betriebsrates (Betriebsausschusses) mit beratender Stimme teilzunehmen (§ 128 Abs. 4 und 5).
@@ -1643,18 +1643,18 @@ gelten in ihrer Gesamtheit als ein Betrieb im Sinne des § 34 Abs. 1; Arbeitsst�
 (2) Die sich aus der Bestellung eines Betriebsrates ergebenden Kosten treffen alle Häuser im Sinne des Abs. 1 zu gleichen Teilen. Diese Kosten gelten als Beitrag für die Hausbesorgerarbeiten gemäß § 23 des Mietrechtsgesetzes, BGBl. Nr. 520/1981.
 
 ## § 141
-<!-- {"label":"§ 141","id":"NOR12097125","since":"1987-01-01","amended_by":"BGBl. Nr. 563/1986"} -->
+<!-- {"label":"§ 141","id":"NOR12112283","since":"1996-10-01","amended_by":"BGBl. Nr. 601/1996"} -->
 
-III. TEIL
-Behörden und Verfahren
-1. HAUPTSTÜCK
-BUNDESEINIGUNGSAMT UND SCHLICHTUNGSSTELLEN
-Abschnitt 1
-Bundeseinigungsamt
-Errichtung und Zusammensetzung
+**III. TEIL**
+**Behörden und Verfahren**
+**1. HAUPTSTÜCK**
+**BUNDESEINIGUNGSAMT UND SCHLICHTUNGSSTELLEN**
+**Abschnitt 1**
+**Bundeseinigungsamt**
+**Errichtung und Zusammensetzung**
 § 141. (1) Beim Bundesministerium für soziale Verwaltung ist ein Bundeseinigungsamt zu errichten. Sein Wirkungsbereich erstreckt sich auf das ganze Bundesgebiet. Das Bundeseinigungsamt besteht aus einem Vorsitzenden und nach Bedarf aus einem oder mehreren Stellvertretern sowie aus der erforderlichen Zahl von Mitgliedern, die aus den Gruppen der Arbeitgeber und der Arbeitnehmer bestellt werden.
-(2) Der Vorsitzende und seine Stellvertreter werden vom Bundesminister für soziale Verwaltung nach Anhörung der Bundeskammer der gewerblichen Wirtschaft und des Österreichischen Arbeiterkammertages für unbestimmte Zeit und auf Widerruf ernannt. Sie haben, wenn sie nicht schon als öffentlich Bedienstete zur unparteiischen und gewissenhaften Ausübung der Amtspflichten verpflichtet wurden, dieses Gelöbnis vor dem Bundesminister für soziale Verwaltung zu leisten.
-(3) Die Mitglieder werden vom Bundesminister für soziale Verwaltung auf Grund von Vorschlägen bestellt, die von der Bundeskammer der gewerblichen Wirtschaft für die Mitglieder aus dem Kreise der Arbeitgeber und vom Österreichischen Arbeiterkammertag für die Mitglieder aus dem Kreise der Arbeitnehmer erstattet werden; soweit es sich um Personengruppen handelt, die nicht diesen gesetzlichen Interessenvertretungen angehören, obliegt die Erstattung der Vorschläge den zuständigen Kammern oder, wenn solche nicht bestehen, den sonstigen Interessenvertretungen der Arbeitgeber einerseits und der Arbeitnehmer andererseits. Wird das Vorschlagsrecht nicht binnen zwei Monaten nach Aufforderung ausgeübt, so ist der Bundesminister für soziale Verwaltung bei der Bestellung an Vorschläge nicht gebunden.
+(2) Der Vorsitzende und seine Stellvertreter werden vom Bundesminister für soziale Verwaltung nach Anhörung der Wirtschaftskammer Österreich und der Bundeskammer für Arbeiter und Angestellte für unbestimmte Zeit und auf Widerruf ernannt. Sie haben, wenn sie nicht schon als öffentlich Bedienstete zur unparteiischen und gewissenhaften Ausübung der Amtspflichten verpflichtet wurden, dieses Gelöbnis vor dem Bundesminister für soziale Verwaltung zu leisten.
+(3) Die Mitglieder werden vom Bundesminister für soziale Verwaltung auf Grund von Vorschlägen bestellt, die von der Wirtschaftskammer Österreich für die Mitglieder aus dem Kreise der Arbeitgeber und von der Bundeskammer für Arbeiter und Angestellte für die Mitglieder aus dem Kreise der Arbeitnehmer erstattet werden; soweit es sich um Personengruppen handelt, die nicht diesen gesetzlichen Interessenvertretungen angehören, obliegt die Erstattung der Vorschläge den zuständigen Kammern oder, wenn solche nicht bestehen, den sonstigen Interessenvertretungen der Arbeitgeber einerseits und der Arbeitnehmer andererseits. Wird das Vorschlagsrecht nicht binnen zwei Monaten nach Aufforderung ausgeübt, so ist der Bundesminister für soziale Verwaltung bei der Bestellung an Vorschläge nicht gebunden.
 (4) Hinsichtlich der Erfordernisse der Bestellung der Mitglieder ist § 24 ASGG sinngemäß anzuwenden.
 (5) Die Mitglieder werden für eine Amtsdauer von fünf Jahren bestellt. Sie haben vor Antritt ihres Amtes dem Vorsitzenden durch Handschlag gewissenhafte und unparteiische Ausübung des Amtes zu geloben. Das Amt von Mitgliedern, die innerhalb der allgemeinen fünfjährigen Amtsdauer bestellt wurden, endet mit deren Ablauf. Die infolge des Ablaufs der Amtsdauer ausscheidenden Mitglieder haben ihr Amt bis zur Wiederbesetzung auszuüben. Wiederbestellung ist zulässig.
 (6) Der Bundesminister für soziale Verwaltung hat ein Mitglied seines Amtes zu entheben, wenn ein gesetzliches Hindernis (Abs. 4) bekannt wird oder wenn es ohne genügende Entschuldigung die Pflichten seines Amtes wiederholt vernachlässigt. Ein Mitglied ist auch dann zu entheben, wenn in seiner Berufstätigkeit eine solche Änderung eintritt, daß es nicht mehr geeignet erscheint, die Interessen der Berufsgruppe wahrzunehmen, zu deren Vertretung es bestellt wurde oder wenn es selbst um seine Amtsenthebung ersucht.
@@ -1680,15 +1680,15 @@ Errichtung und Zusammensetzung
 (4) Die Streitteile haben die Einigung auf die Person des Vorsitzenden und die Nominierung der Beisitzer dem Präsidenten des in Betracht kommenden Gerichtshofes mitzuteilen, der den Vorsitzenden der Schlichtungsstelle und die Beisitzer unverzüglich zu bestellen hat.
 
 ## § 145
-<!-- {"label":"§ 145","id":"NOR12097129","since":"1990-08-01","amended_by":"BGBl. Nr. 411/1990"} -->
+<!-- {"label":"§ 145","id":"NOR12112284","since":"1996-10-01","amended_by":"BGBl. Nr. 601/1996"} -->
 
-Beisitzerliste
+**Beisitzerliste**
 § 145. (1) Der Bundesminister für soziale Verwaltung hat auf Grund von Vorschlägen eine Liste der Beisitzer aus dem Kreise der Arbeitgeber und eine Liste der Beisitzer aus dem Kreise der Arbeitnehmer zu erstellen. Bei Erstattung der Vorschläge und Erstellung der Listen ist auf die fachliche Qualifikation der Beisitzer und auf regionale Gesichtspunkte entsprechend Bedacht zu nehmen.
-(2) Die Vorschläge für die Liste der Beisitzer aus dem Kreise der Arbeitgeber sind von der Bundeskammer der gewerblichen Wirtschaft, jene für die Liste der Beisitzer aus dem Kreise der Arbeitnehmer vom Österreichischen Arbeiterkammertag zu erstatten, wobei die Bundeskammer auf Vorschläge der Landeskammern und der Österreichischen Arbeiterkammertag auf Vorschläge der Arbeiterkammern Bedacht zu nehmen haben.
+(2) Die Vorschläge für die Liste der Beisitzer aus dem Kreise der Arbeitgeber sind von der Wirtschaftskammer Österreich, jene für die Liste der Beisitzer aus dem Kreise der Arbeitnehmer von der Bundeskammer für Arbeiter und Angestellte zu erstatten, wobei die Bundeskammer auf Vorschläge der Landeskammern und die Bundeskammer für Arbeiter und Angestellte auf Vorschläge der Arbeiterkammern Bedacht zu nehmen haben.
 (2a) Die Aufnahme von Personen in eine der im Abs. 1 genannten Listen erfolgt für eine Amtsdauer von fünf Jahren. Das Amt von Beisitzern, die innerhalb der allgemeinen fünfjährigen Amtsdauer in die Liste aufgenommen werden, endet mit deren Ablauf. Die infolge des Ablaufs der Amtsdauer ausscheidenden Beisitzer haben ihr Amt bis zur Nachbesetzung auszuüben. Eine neuerliche Aufnahme von ausgeschiedenen Beisitzern ist zulässig.
 (3) Hinsichtlich der Erfordernisse zur Aufnahme von Personen in eine der in Abs. 1 genannten Listen ist § 24 ASGG sinngemäß anzuwenden. Der Bundesminister für soziale Verwaltung kann die Aufnahme einer vorgeschlagenen Person in eine Liste nur verweigern, wenn ein gesetzliches Hindernis vorliegt.
 (4) Die Aufnahme von Personen in eine der im Abs. 1 genannten Listen, die Ablehnung der Aufnahme einer vorgeschlagenen Person sowie die Streichung einer Person aus einer Liste vor Ablauf der Amtsdauer hat mit Bescheid zu erfolgen. § 141 Abs. 6 ist sinngemäß anzuwenden.
-(5) Ausfertigungen der Beisitzerlisten sind den mit Arbeits- und Sozialrechtssachen in erster Instanz befaßten Gerichtshöfen (§ 144 Abs. 1), der Bundeskammer der gewerblichen Wirtschaft und dem Österreichischen Arbeiterkammertag sowie binnen zwei Wochen ab Stellung eines Antrages auf Entscheidung der Schlichtungsstelle den Streitteilen zu übermitteln; dies gilt sinngemäß auch für Änderungen derselben.
+(5) Ausfertigungen der Beisitzerlisten sind den mit Arbeits- und Sozialrechtssachen in erster Instanz befaßten Gerichtshöfen (§ 144 Abs. 1), der Wirtschaftskammer Österreich und der Bundeskammer für Arbeiter und Angestellte sowie binnen zwei Wochen ab Stellung eines Antrages auf Entscheidung der Schlichtungsstelle den Streitteilen zu übermitteln; dies gilt sinngemäß auch für Änderungen derselben.
 (6) Die in Abs. 1 genannten Listen können bei den mit Arbeits- und Sozialrechtssachen in erster Instanz befaßten Gerichtshöfen (§ 144 Abs. 1) während der Amtsstunden von jedermann eingesehen werden.
 
 ## § 146
@@ -1777,7 +1777,7 @@ Beisitzerliste
 § 159. In allen Angelegenheiten, in denen das Gesetz bei Nichtzustandekommen einer Einigung über den Abschluß, die Aufhebung oder die Abänderung einer Betriebsvereinbarung die Anrufung der Schlichtungsstelle zuläßt, hat diese zwischen den Streitteilen zu vermitteln, Vorschläge zur Beilegung der Streitfragen zu erstatten und auf eine Vereinbarung der Streitteile hinzuwirken; falls erforderlich, hat sie eine Entscheidung zu fällen.
 
 ## § 160
-<!-- {"label":"§ 160","id":"NOR12097145","since":"1994-01-01","amended_by":"BGBl. Nr. 460/1993"} -->
+<!-- {"label":"§ 160","id":"NOR12112273","since":"1996-10-01","amended_by":"BGBl. Nr. 601/1996"} -->
 
 IV. TEIL
 Schluß- und Übergangsbestimmungen
@@ -1789,7 +1789,7 @@ Strafbestimmungen
 - 3. des § 108 Abs. 3 oder des § 109 Abs. 1 Z 1a und Abs. 1a das gemäß § 113 zuständige Organ der Arbeitnehmerschaft und,
 - 4. des § 115 Abs. 4 der Betriebsinhaber
 binnen sechs Wochen ab Kenntnis von der Übertretung und der Person des Täters, bei der zuständigen Bezirksverwaltungsbehörde einen Strafantrag stellt (Privatankläger).
-(3) Auf das Strafverfahren ist § 56 Abs. 2 bis 4 des Verwaltungsstrafgesetzes, BGBl. Nr. 172/1950, anzuwenden.
+(3) Auf das Strafverfahren ist § 56 Abs. 2 bis 4 des Verwaltungsstrafgesetzes 1991, BGBl. Nr. 52, anzuwenden.
 
 ## § 161
 <!-- {"label":"§ 161","id":"NOR12097146","since":"1987-01-01","amended_by":"BGBl. Nr. 563/1986"} -->
@@ -1842,35 +1842,11 @@ in der bis zum Inkrafttreten dieses Bundesgesetzes geltenden Fassung ihre Wirksa
 **Weiterbestehen der Kollektivvertragsfähigkeit**
 § 165. Eine im Zeitpunkt des Inkrafttretens dieses Bundesgesetzes bereits zuerkannte Kollektivvertragsfähigkeit von auf freiwilliger Mitgliedschaft beruhenden Berufsvereinigungen der Arbeitgeber und der Arbeitnehmer bleibt so lange aufrecht, als nicht auf Grund der Bestimmungen des I. Teiles dieses Bundesgesetzes eine gegenteilige Entscheidung erfolgt.
 
-## § 166
-<!-- {"label":"§ 166","id":"NOR12097151","since":"1974-07-01"} -->
-
-Anhängige Verfahren
-§ 166. (1) Die im Zeitpunkt des Inkrafttretens dieses Bundesgesetzes anhängigen Verfahren über die Zu- und Aberkennung der Kollektivvertragsfähigkeit, über die Erklärung von Kollektivverträgen zur Satzung sowie über die Festsetzung von Mindestlohntarifen und Lehrlingsentschädigungen sind nach den Bestimmungen dieses Bundesgesetzes durchzuführen.
-(2) Die im Zeitpunkt des Inkrafttretens dieses Bundesgesetzes bei den Einigungsämtern anhängigen Verfahren über die Erklärung von Kollektivverträgen zur Satzung sind von Amts wegen an das Obereinigungsamt abzutreten.
-(3) Die im Zeitpunkt des Inkrafttretens dieses Bundesgesetzes bei den Arbeitsgerichten anhängigen Verfahren auf Unwirksamerklärung einer Entlassung (§ 25 Abs. 8 Betriebsrätegesetz, BGBl. Nr. 97/1947), die bei den Einigungsämtern anhängigen Verfahren auf Anfechtung einer Kündigung (§ 25 Abs. 3 und 4 Betriebsrätegesetz, BGBl. Nr. 97/1947) und die Verfahren auf Erlassung, Abänderung oder Aufhebung einer Betriebsvereinbarung sind nach den bis zum Zeitpunkt des Inkrafttretens dieses Bundesgesetzes geltenden Rechtsvorschriften durchzuführen.
-
-## § 167
-<!-- {"label":"§ 167","id":"NOR12097152","since":"1974-01-16"} -->
-
-Weiterbestehen von Betriebsräten
-§ 167. (1) Der Ablauf der Tätigkeitsdauer (§ 8 Abs. 1 BRG und § 5 Abs. 1 JVRG) der im Zeitpunkt der Kundmachung dieses Bundesgesetzes bestehenden Vertrauensmänner, Betriebsräte, Zentralbetriebsräte und Jugendvertrauensräte wird bis zum Ablauf einer Frist von drei Monaten vom Tage des Inkrafttretens dieses Bundesgesetzes an gerechnet gehemmt.
-(2) Vertrauensmänner, Betriebsräte, Zentralbetriebsräte und Jugendvertrauensräte, die im Zeitpunkt des Inkrafttretens dieses Gesetzes bestehen, bleiben bis zur Beendigung ihrer Tätigkeitsdauer im Amt. Ihre Rechte und Pflichten richten sich nach den Bestimmungen dieses Bundesgesetzes.
-(3) Für Betriebe von öffentlichen Verkehrsunternehmungen, die nunmehr dem Geltungsbereich des II. Teiles dieses Bundesgesetzes unterliegen, gilt folgendes:
-- 1. Auf die im Zeitpunkt des Inkrafttretens dieses Bundesgesetzes auf Grund von Kollektivverträgen oder Betriebsvereinbarungen ordnungsgemäß bestellten Vertrauensmänner, Betriebsräte, Zentralbetriebsräte und Jugendvertrauensräte sind die Bestimmungen dieses Bundesgesetzes anzuwenden.
-- 2. Die Tätigkeitsdauer der in Z 1 genannten Organe endet in dem Zeitpunkt, in dem für den Betrieb nach den Bestimmungen dieses Bundesgesetzes Organe bestellt sind, spätestens ein Jahr nach Inkrafttreten dieses Bundesgesetzes.
-
-## § 168
-<!-- {"label":"§ 168","id":"NOR12097153","since":"1974-07-01"} -->
-
-Trennung gemeinsamer Betriebsratsfonds
-§ 168. Mit dem Inkrafttreten dieses Bundesgesetzes sind gemeinsame Betriebsratsfonds aufzulösen, wenn im Betrieb getrennte Betriebsräte bestehen oder nach den Bestimmungen dieses Bundesgesetzes zu errichten sind und ein Beschluß auf Bildung eines gemeinsamen Betriebsrates (§ 40 Abs. 3) nicht gefaßt wird. Das Vermögen ist nach dem Verhältnis der Zahl der gruppenangehörigen Arbeitnehmer auf die Betriebsratsfonds der einzelnen Arbeitnehmergruppen aufzuteilen.
-
 ## § 169
-<!-- {"label":"§ 169","id":"NOR12097154","since":"1974-07-01"} -->
+<!-- {"label":"§ 169","id":"NOR12112274","since":"1996-10-01","amended_by":"BGBl. Nr. 601/1996"} -->
 
-Fristenberechnung
-§ 169. Für die Berechnung und den Lauf der in diesem Bundesgesetz festgesetzten Fristen gelten die Bestimmungen der §§ 32 und 33 des Allgemeinen Verwaltungsverfahrensgesetzes, BGBl. Nr. 172/1950.
+**Fristenberechnung**
+§ 169. Für die Berechnung und den Lauf der in diesem Bundesgesetz festgesetzten Fristen gelten die Bestimmungen der §§ 32 und 33 des Allgemeinen Verwaltungsverfahrensgesetzes 1991, BGBl. Nr. 51.
 
 ## § 170
 <!-- {"label":"§ 170","id":"NOR12097155","since":"1993-07-01","amended_by":"BGBl. Nr. 460/1993"} -->
