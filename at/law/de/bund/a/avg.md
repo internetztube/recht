@@ -390,9 +390,9 @@ language_status: "official"
 (3) Die Verhandlungsschrift ist spätestens eine Woche nach Schluß der mündlichen Verhandlung bei der Behörde und bei der Gemeinde während der Amtsstunden mindestens drei Wochen zur öffentlichen Einsicht aufzulegen. Wurde eine Aufzeichnung oder ein Stenogramm in Vollschrift übertragen, so können die Beteiligten während der Einsichtsfrist bei der Behörde Einwendungen wegen behaupteter Unvollständigkeit oder Unrichtigkeit der Übertragung erheben. Die Beteiligten können sich von der Verhandlungsschrift Abschriften selbst anfertigen oder auf ihre Kosten Kopien anfertigen lassen. Erforderlichenfalls hat die Behörde der Gemeinde eine ausreichende Anzahl von Kopien zur Verfügung zu stellen. Nach Maßgabe der vorhandenen technischen Möglichkeiten hat die Behörde die Verhandlungsschrift im Internet bereitzustellen.
 
 ## § 44f
-<!-- {"label":"§ 44f","id":"NOR12066805","since":"1999-01-01","amended_by":"BGBl. I Nr. 158/1998"} -->
+<!-- {"label":"§ 44f","id":"NOR40000142","since":"1999-09-04","amended_by":"BGBl. I Nr. 194/1999"} -->
 
-§ 44f. (1) Ist der Antrag gemäß § 44a Abs. 1 kundgemacht worden, so kann die Behörde Schriftstücke durch Edikt zustellen. Hiezu hat sie gemäß § 44a Abs. 3 zu verlautbaren, daß ein Schriftstück bestimmten Inhalts bei der Behörde zu öffentlichen Einsicht aufliegt; auf die Bestimmungen des Abs. 2 ist hinzuweisen. Mit Ablauf von zwei Wochen nach dieser Verlautbarung gilt das Schriftstück als zugestellt.
+§ 44f. (1) Ist der Antrag gemäß § 44a Abs. 1 kundgemacht worden, so kann die Behörde Schriftstücke durch Edikt zustellen. Hiezu hat sie gemäß § 44a Abs. 3 zu verlautbaren, daß ein Schriftstück bestimmten Inhalts bei der Behörde zur öffentlichen Einsicht aufliegt; auf die Bestimmungen des Abs. 2 ist hinzuweisen. Mit Ablauf von zwei Wochen nach dieser Verlautbarung gilt das Schriftstück als zugestellt.
 (2) Die Behörde hat das Schriftstück während der Amtsstunden mindestens acht Wochen zur öffentlichen Einsicht aufzulegen. Sie hat den Beteiligten auf Verlangen Ausfertigungen des Schriftstückes auszufolgen und den Parteien auf Verlangen unverzüglich zuzusenden. Nach Maßgabe der vorhandenen technischen Möglichkeiten hat sie das Schriftstück im Internet bereitzustellen.
 
 ## § 44g

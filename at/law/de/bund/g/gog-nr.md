@@ -948,7 +948,7 @@ Im Fall der Z 3 ist die Verhandlung erledigt.
 (3) Werden gegen die sofortige Durchführung der Debatte (Abs. 1) Einwendungen erhoben, entscheidet der Nationalrat. In diesem Fall darf die Debatte jedoch nicht später als am Ende der nächstfolgenden Sitzung — bei Außerachtlassung der Sitzungen gemäß § 94 Abs. 5 dritter und vierter Satz — stattfinden.
 
 ## § 82
-<!-- {"label":"§ 82","id":"NOR12017128","since":"1998-10-23","amended_by":"BGBl. I Nr. 163/1998"} -->
+<!-- {"label":"§ 82","id":"NOR40000143","since":"1999-09-04","amended_by":"BGBl. I Nr. 194/1999"} -->
 
 **XII. Beschlüsse und Wahlen**
 **§ 82**
@@ -961,7 +961,7 @@ Im Fall der Z 3 ist die Verhandlung erledigt.
 - 5. Zu einem Beschluß des Nationalrates, mit dem eine Anklage gegen Mitglieder der Bundesregierung oder ihnen hinsichtlich der Verantwortlichkeit gleichgestellte Organe wegen Gesetzesverletzung erhoben wird, bedarf es der Anwesenheit von mehr als der Hälfte der Abgeordneten.
 - 6. Zu einem Beschluß des Nationalrates auf Einberufung der Bundesversammlung durch den Bundeskanzler gemäß Art. 60 Abs. 6 B-VG ist die Anwesenheit von mindestens der Hälfte der Abgeordneten und eine Mehrheit von zwei Dritteln der abgegebenen Stimmen erforderlich.
 - 7. Zu einem Gesetzesbeschluß des Nationalrates betreffend eine der im Art. 14 Abs. 10 und im Art. 14a Abs. 8 B-VG aufgezählten Angelegenheiten ist die Anwesenheit von mindestens der Hälfte der Abgeordneten und eine Mehrheit von zwei Dritteln der abgegebenen Stimmen notwendig. Das gleiche gilt für die Genehmigung des Abschlusses der die im Art. 14 Abs. 10 B-VG aufgezählten Angelegenheiten betreffenden Staatsverträge.
-- 7a. Zu einem Gesetzesbeschluß des Nationalrates, mit dem nähere Bestimmungen über die Stimmabgabe im Ausland bei Wahlen zum Nationalrat oder zum Europäischen Parlament„ der Wahl des Bundespräsidenten sowie bei Volksabstimmungen getroffen werden, ist die Anwesenheit von mindestens der Hälfte der Abgeordneten und eine Mehrheit von zwei Dritteln der abgegebenen Stimmen erforderlich (Art. 23a Abs. 5 und 26 Abs. 6 B-VG).
+- 7a. Zu einem Gesetzesbeschluß des Nationalrates, mit dem nähere Bestimmungen über die Stimmabgabe im Ausland bei Wahlen zum Nationalrat oder zum Europäischen Parlament, der Wahl des Bundespräsidenten sowie bei Volksabstimmungen getroffen werden, ist die Anwesenheit von mindestens der Hälfte der Abgeordneten und eine Mehrheit von zwei Dritteln der abgegebenen Stimmen erforderlich (Art. 23a Abs. 5 und 26 Abs. 6 B-VG).
 - 8. Ferner bedarf es in den Fällen der §§ 44 Abs. 2, 49 Abs. 5 und 6, 53 Abs. 7 und 57 Abs. 5 dieses Bundesgesetzes einer Mehrheit von zwei Dritteln der abgegebenen Stimmen.
 (3) Bei Wahlen sind die Bestimmungen des Abs. 1 sowie des § 87 anzuwenden.
 (4) Verfassungsgesetze und in einfachen Gesetzen enthaltene Verfassungsbestimmungen sowie Grundsatzgesetze und Grundsatzbestimmungen in Bundesgesetzen sind ausdrücklich als solche zu bezeichnen.

@@ -574,10 +574,10 @@ und keine Partei die Durchführung einer Verhandlung beantragt hat. Der Berufung
 (2) Im unmittelbaren Anschluß an eine gerichtliche Freiheitsstrafe, oder wenn andernfalls die Untersuchungshaft zu verhängen wäre, darf die von der Verwaltungsbehörde verhängte Freiheitsstrafe auch sonst in einem gerichtlichen Gefangenenhaus vollzogen werden; mit Zustimmung des Bestraften ist der Anschlußvollzug auch in einer Strafvollzugsanstalt zulässig.
 
 ## § 53a
-<!-- {"label":"§ 53a","id":"NOR12063151","since":"1991-02-01"} -->
+<!-- {"label":"§ 53a","id":"NOR40000134","since":"1999-09-04","amended_by":"BGBl. I Nr. 194/1999"} -->
 
 **Zuständige Behörde**
-§ 53a. Alle Anordnungen und Entscheidungen im Zusammenhang mit dem Vollzug der Freiheitsstrafe obliegen bis zum Strafantritt der Behörde, die in erster Instanz entschieden hat oder der der Strafvollzug gemäß § 29a übertragen worden ist. Mit Strafantritt stehen diese Anordnungen und Entscheidungen, soweit nicht das Vollzugsgericht zuständig ist, der Verwaltungsbehörde zu, der gemäß § 53d (Anm.: richtig: § 53) der Strafvollzug obliegt (Strafvollzugsbehörde).
+§ 53a. Alle Anordnungen und Entscheidungen im Zusammenhang mit dem Vollzug der Freiheitsstrafe obliegen bis zum Strafantritt der Behörde, die in erster Instanz entschieden hat oder der der Strafvollzug gemäß § 29a übertragen worden ist. Mit Strafantritt stehen diese Anordnungen und Entscheidungen, soweit nicht das Vollzugsgericht zuständig ist, der Verwaltungsbehörde zu, der gemäß § 53 der Strafvollzug obliegt (Strafvollzugsbehörde).
 
 ## § 53b
 <!-- {"label":"§ 53b","id":"NOR12065036","since":"1995-07-01","amended_by":"BGBl. Nr. 620/1995"} -->

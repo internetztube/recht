@@ -593,14 +593,14 @@ Gesetzen (Art. 140 des Bundes-Verfassungsgesetzes).
 § 65a. Wurde das Gesetzesprüfungsverfahren auf Antrag einer Person, die unmittelbar durch die Verfassungswidrigkeit des Gesetzes in ihren Rechten verletzt zu sein behauptet, eingeleitet, so sind ihr im Falle des Obsiegens die erwachsenen Prozeßkosten im Falle eines Bundesgesetzes vom Bund, im Falle eines Landesgesetzes vom betreffenden Land zu ersetzen.
 
 ## § 66
-<!-- {"label":"§ 66","id":"NOR12013217","since":"1991-01-01","amended_by":"BGBl. Nr. 329/1990"} -->
+<!-- {"label":"§ 66","id":"NOR40000137","since":"1999-09-04","amended_by":"BGBl. I Nr. 194/1999"} -->
 
 G. Bei Anfechtung der Rechtmäßigkeit eines Staatsvertrages (Artikel 140a des Bundes-Verfassungsgesetzes).
 § 66. Auf die Überprüfung der Rechtmäßigkeit von Staatsverträgen nach Art. 140a des Bundes-Verfassungsgesetzes sind, soweit es sich um mit Genehmigung des Nationalrates gemäß Art. 50 des Bundes-Verfassungsgesetzes abgeschlossene Staatsverträge oder um gesetzändernde oder gesetzesergänzende Staatsverträge gemäß Art. 16 Abs. 1 des Bundes-Verfassungsgesetzes handelt, die Bestimmungen des Abschnittes F, hinsichtlich anderer Staatsverträge die Bestimmungen des Abschnittes E dieses Bundesgesetzes sinngemäß mit folgender Maßgabe anzuwenden:
 - 1. Zur Verhandlung sind der Antragsteller und die Verwaltungsbehörde, die den Staatsvertrag abgeschlossen hat, zu laden. Zur Vertretung eines vom Bundespräsidenten abgeschlossenen Staatsvertrages ist die Bundesregierung, handelt es sich jedoch um einen Staatsvertrag gemäß Art. 16 Abs. 1 des Bundes-Verfassungsgesetzes, die Landesregierung berufen. Ist der Antrag von einem Gericht (unabhängigen Verwaltungssenat) gestellt worden, so sind auch die an der Sache beteiligten Parteien zu laden.
 - 2. Das Erkenntnis hat auszusprechen, ob der ganze Inhalt des Staatsvertrages oder bestimmte Stellen wegen Rechtswidrigkeit von den zu seiner Vollziehung berufenen Organen nicht anzuwenden sind.
 - 3. Das Erkenntnis des Verfassungsgerichtshofes ist auch jener Verwaltungsbehörde zuzustellen, die den Staatsvertrag abgeschlossen hat. Hat der Bundespräsident den Staatsvertrag abgeschlossen, so ist das Erkenntnis der Bundesregierung, handelt es sich jedoch um einen Staatsvertrag gemäß Art. 16 Abs. 1 des Bundes-Verfassungsgesetzes, der Landesregierung zuzustellen. Betrifft das Erkenntnis einen Staatsvertrag, der mit Genehmigung des Nationalrates abgeschlossen wurde, so ist es überdies dem Bundeskanzler zuzustellen, betrifft das Erkenntnis einen Staatsvertrag, der mit Genehmigung eines Landtages abgeschlossen wurde, so ist es überdies dem Landeshauptmann zuzustellen.
-- 4. Wird in dem Erkenntnis des Verfassungsgerichtshofes die Rechtswidrigkeit festgestellt, so muß in der nach Art. 140a des Bundes-Verfassungsgesetzes im Zusammenhang mit Art. 139 Abs. 5 oder Art. 140 Abs. 5 des Bundes-Verfassungsgesetzes zu erlassenden Kundmachung zum Ausdruck gebracht werden, daß der Staatsvertrag nach dem genau zu bezeichneten (Anm.: richtig: bezeichnenden) Erkenntnis des Verfassungsgerichtshofes von den zu seiner Vollziehung berufenen Organen nicht anzuwenden und die Wirksamkeit eines allfälligen, diesen Staatsvertrag betreffenden Genehmigungsbeschlusses oder einer allfälligen Anordnung, den Staatsvertrag durch Verordnung zu erfüllen, erloschen ist.
+- 4. Wird in dem Erkenntnis des Verfassungsgerichtshofes die Rechtswidrigkeit festgestellt, so muß in der nach Art. 140a des Bundes-Verfassungsgesetzes im Zusammenhang mit Art. 139 Abs. 5 oder Art. 140 Abs. 5 des Bundes-Verfassungsgesetzes zu erlassenden Kundmachung zum Ausdruck gebracht werden, daß der Staatsvertrag nach dem genau zu bezeichnenden Erkenntnis des Verfassungsgerichtshofes von den zu seiner Vollziehung berufenen Organen nicht anzuwenden und die Wirksamkeit eines allfälligen, diesen Staatsvertrag betreffenden Genehmigungsbeschlusses oder einer allfälligen Anordnung, den Staatsvertrag durch Verordnung zu erfüllen, erloschen ist.
 
 ## § 67
 <!-- {"label":"§ 67","id":"NOR12012700","since":"1989-01-01","amended_by":"BGBl. Nr. 732/1988"} -->
@@ -759,7 +759,7 @@ J. Bei Beschwerden wegen Verletzung verfassungsgesetzlich gewährleisteter Recht
 § 88. Der Partei, die unterliegt oder die den Beschwerdeführer klaglos gestellt hat, kann auf Antrag der Ersatz der Prozeßkosten auferlegt werden. Das gleiche gilt sinngemäß für den Fall, daß der Beschwerdeführer die Beschwerde vor der mündlichen Verhandlung zurückzieht, ohne klaglos gestellt worden zu sein.
 
 ## § 89
-<!-- {"label":"§ 89","id":"NOR12016154","since":"1997-08-14","amended_by":"BGBl. I Nr. 88/1997"} -->
+<!-- {"label":"§ 89","id":"NOR40000138","since":"1999-09-04","amended_by":"BGBl. I Nr. 194/1999"} -->
 
 **Dritter Abschnitt**
 **Schlußbestimmungen**
@@ -771,11 +771,11 @@ J. Bei Beschwerden wegen Verletzung verfassungsgesetzlich gewährleisteter Recht
 - 1. § 5b Abs. 2 und § 5c Abs. 1 mit 1. Mai 1996,
 - 2. § 5h mit 1. Juni 1996.
 (6) Auf Mitglieder des Verfassungsgerichtshofes, deren Amtsenthebung vor dem 16. Februar 1996 eingeleitet wurde, ist § 5b Abs. 2 in der bis zum Ablauf des 30. April 1996 geltenden Fassung anzuwenden.
-(4) (Anm.: richtig: (7)) (Verfassungsbestimmung) § 5i in der Fassung des Bundesgesetzes BGBl. Nr. 392/1996 tritt mit 1. August 1996 in Kraft.
+(7) (Verfassungsbestimmung) § 5i in der Fassung des Bundesgesetzes BGBl. Nr. 392/1996 tritt mit 1. August 1996 in Kraft.
 (8) § 5e Abs. 2 und § 5h Z 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 3/1997 treten mit 1. Jänner 1997 in Kraft.
 (9) § 4 Abs. 1, 3, 5 und 6, § 5b Abs. 2, § 5c Abs. 1, § 5d, § 5e und § 5h in der Fassung des Bundesgesetzes BGBl. I Nr. 64/1997 und die Aufhebung des § 5 durch das Bundesgesetz BGBl. I Nr. 64/1997 treten mit 1. August 1997 in Kraft. Soweit Personen mit 1. August 1997 die zeitlichen Voraussetzungen für eine Geldentschädigung nach § 5 erfüllen, ist § 5 weiter anzuwenden.
 (10) (Verfassungsbestimmung) § 5i in der Fassung des Bundesgesetzes BGBl. I Nr. 64/1997 tritt mit 1. August 1997 in Kraft.
-(5) (Anm.: richtig: (11)) § 17a und § 90 in der Fassung des Bundesgesetzes BGBl. I Nr. 88/1997 treten mit 1. August 1997 in Kraft.
+(11) § 17a und § 90 in der Fassung des Bundesgesetzes BGBl. I Nr. 88/1997 treten mit 1. August 1997 in Kraft.
 
 ## § 90
 <!-- {"label":"§ 90","id":"NOR12016155","since":"1997-08-01","amended_by":"BGBl. I Nr. 88/1997"} -->
