@@ -27,15 +27,16 @@ language_status: "official"
 2. die Grundstücke (§ 51 des Bewertungsgesetzes 1955). Den Grundstücken stehen die im § 60 Abs. 1 Z 1 des Bewertungsgesetzes 1955 bezeichneten Betriebsgrundstücke gleich.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR12042534","since":"1980-01-01","amended_by":"BGBl. Nr. 556/1979"} -->
+<!-- {"label":"§ 2","id":"NOR12048891","since":"1987-12-30","amended_by":"BGBl. Nr. 649/1987"} -->
 
 §2. Befreiungen.
 Keine Grundsteuer ist zu entrichten für:
 - 1. Grundbesitz
   - a) des Bundes, eines Landes, einer Gemeinde oder eines Gemeindeverbandes, wenn der Grundbesitz vom Eigentümer für einen öffentlichen Dienst oder Gebrauch benutzt wird (§6),
   - b) der Österreichischen Bundesbahnen, der für ihre Betriebs- oder Verwaltungszwecke benutzt wird. Die Befreiung beschränkt sich bei dem Grundbesitz, der für Betriebszwecke benutzt wird, auf die Hälfte der an sich zu entrichtenden Steuer;
-- 2. Grundbesitz der Österreichischen Gesellschaft vom Roten Kreuz
-und der ihr angeschlossenen Verbände, wenn der Grundbesitz vom Eigentümer für seine Aufgaben benutzt wird;
+- 2. Grundbesitz
+  - a) der Österreichischen Gesellschaft vom Roten Kreuz und der ihr angeschlossenen Verbände, wenn der Grundbesitz vom Eigentümer für seine Aufgaben benutzt wird,
+  - b) eines Landes-Feuerwehrverbandes und der ihm angeschlossenen Freiwilligen Feuerwehren, wenn der Grundbesitz vom Eigentümer für Aufgaben der Feuerwehr benutzt wird;
 - 3. Grundbesitz
   - a) des Bundes, eines Landes, einer Gemeinde oder eines Gemeindeverbandes,
   - b) einer inländischen Körperschaft, Personenvereinigung oder Vermögensmasse, die nach der Satzung, Stiftung oder sonstigen Verfassung und nach ihrer tatsächlichen Geschäftsführung ausschließlich und unmittelbar mildtätigen oder mildtätigen und gemeinnützigen Zwecken dient,
@@ -51,7 +52,8 @@ Zwecke benutzt wird (§7). Nicht begünstigt sind jedoch
 - 6. Grundbesitz einer der unter den Z1 bis 5 lit.a genannten
 Körperschaften, Personenvereinigungen, Vermögensmassen oder Verbände, der von einer anderen derartigen Körperschaft, Personenvereinigung, Vermögensmasse oder einem anderen derartigen Verband für ihre nach den Z1 bis 5 begünstigten Zwecke benutzt wird;
   - 7. a) Grundbesitz, der von einer Gebietskörperschaft oder einer anderen Körperschaft des öffentlichen Rechtes für Zwecke der Wissenschaft, des Unterrichtes oder der Erziehung, insbesondere für Zwecke von Schulen, Erziehungsanstalten, Schülerheimen, Halbinternaten, Tagesschulheimstätten, Lehrlingsheimen, Kindergärten, Kinderheimen, Horten oder Kindertagesstätten benutzt wird und nicht bereits nach den vorstehenden Vorschriften befreit ist. Wird der Grundbesitz nicht vom Eigentümer für die bezeichneten Zwecke benutzt, so tritt Befreiung nur ein, wenn der Eigentümer eine Körperschaft des öffentlichen Rechtes ist,
-  - b) Grundbesitz, der nicht von den unter lit.a genannten Körperschaften für die in lit.a bezeichneten Zwecke benutzt wird, wenn der Bundesminister für Finanzen im Einvernehmen mit dem für das Fachgebiet zuständigen Bundesminister anerkannt hat, daß der Benutzungszweck im öffentlichen Interesse liegt. Lit.a zweiter Satz gilt entsprechend;
+  - b) Grundbesitz, der nicht von den unter lit.a genannten Körperschaften für die in lit.a bezeichneten Zwecke benutzt wird, wenn der Bundesminister für Finanzen im Einvernehmen mit dem für das Fachgebiet zuständigen Bundesminister anerkannt hat, daß der Benutzungszweck im öffentlichen Interesse liegt. Lit.a zweiter Satz gilt entsprechend.
+Bei Vorliegen sämtlicher Befreiungsvoraussetzungen (einschließlich der Anerkennung) ist der Grundbesitz von der Entrichtung der Grundsteuer ab dem Beginn jenes Kalenderjahres befreit, das dem Kalenderjahr folgt, in dem dem Bundesminister für Finanzen bekanntgegeben wird, daß der Grundbesitz für die bezeichneten Zwecke benutzt wird;
 - 8. Grundbesitz, der für Zwecke einer Krankenanstalt gemäß §§1 und 2 des Krankenanstaltengesetzes, BGBl. Nr.1/1957, benutzt wird, wenn die Krankenanstalt gemäß §§34 bis 36 der Bundesabgabenordnung, BGBl. Nr.194/1961, als gemeinnützig anzusehen ist. Z7 lit.a zweiter Satz gilt entsprechend;
   - 9. a) die dem öffentlichen Verkehr dienenden Straßen, Wege, Plätze, Brücken, künstlichen Wasserläufe, Häfen und Schienenwege, einschließlich der Seitengräben, Böschungen, Schutzstreifen, Schneedämme und der zwischen den Gleisen oder Fahrbahnen liegenden Geländestreifen,
   - b) den dem Betrieb eines Flughafens des allgemeinen Verkehrs dienenden sowie den für den Flugsicherungdienst benutzten Grundbesitz,
@@ -71,29 +73,30 @@ Botschaften, Gesandtschaften oder Konsulaten dieses Staates benutzt wird, unter 
 - 2. bei Vorliegen von Wohnungseigentum nach dem Wohnungseigentumsgesetz BGBl. Nr. 417/1975 i.g.F., hinsichtlich jenes Teiles des Steuergegenstandes, für den das Recht auf ausschließliche Nutzung und alleinige Verfügung eingeräumt wurde und sämtliche Befreiungsvoraussetzungen erfüllt sind.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR12042536","since":"1980-01-01","amended_by":"BGBl. Nr. 556/1979"} -->
+<!-- {"label":"§ 3","id":"NOR12048892","since":"1987-12-30","amended_by":"BGBl. Nr. 649/1987"} -->
 
 §3. Steuerpflicht bei Benutzung zu Wohnzwecken.
-(1) Grundbesitz, der Wohnzwecken dient, ist nicht als für einen der nach §2 Z1 bis 8 und Z10 begünstigten Zwecke benutzt anzusehen; dies gilt auch für die zugehörigen Hofräume und Hausgärten. Den begünstigten Zwecken dient jedoch der unter Z1 bis 6 nachstehend bezeichnete Grundbesitz. Demnach ist unter den weiteren Voraussetzungen des §2 keine Grundsteuer zu entrichten für:
+(1) Grundbesitz, der Wohnzwecken dient, ist nicht als für einen der nach §2 begünstigten Zwecke benutzt anzusehen; dies gilt auch für die zugehörigen Hofräume und Hausgärten. Den begünstigten Zwecken dient jedoch der unter Z1 bis 6 nachstehend bezeichnete Grundbesitz. Demnach ist unter den weiteren Voraussetzungen des §2 keine Grundsteuer zu entrichten für:
 - 1. Die Kasernen und Lagerunterkünfte des Bundesheeres, der Polizei, der Gendarmerie, der Zollwache und der Justizwache einschließlich der Wohnungen, die den kasernenbenutzungspflichtigen Personen zugewiesen sind (Kasernenwohnungen);
 - 2. die Wohnräume in den Heimen der Österreichischen Gesellschaft vom Roten Kreuz und der ihr angeschlossenen Verbände, die für die Aufnahme erholungsbedürftiger oder hilfsbedürftiger Personen bestimmt sind;
   - 3. a) die Wohnräume der hilfsbedürftigen Personen in den Gebäuden, für die wegen Benutzung für mildtätige Zwecke keine Grundsteuer zu entrichten ist,
   - b) die Wohnräume jenes Grundbesitzes, der gemäß §2 Z5 lit.d benutzt wird;
   - 4. a) die Wohnräume für Schüler, Zöglinge, Lehrlinge oder Kinder bei Grundbesitz, der gemäß §2 Z7 lit.a benutzt wird,
-  - b) die Wohnräume für Schüler, Zöglinge, Lehrlinge oder Kinder bei Grundbesitz, der gemäß §2 Z7 lit.b für die in §2 Z7 lit.a genannten Zwecke benutzt wird, wenn der Bundesminister für Finanzen im Einvernehmen mit dem für das Fachgebiet zuständigen Bundesminister anerkannt hat, daß die Unterbringung der Schüler, Zöglinge, Lehrlinge oder Kinder in den Wohnräumen zur Erfüllung der im §2 Z7 bezeichneten Zwecke notwendig ist. Der besonderen Anerkennung bedarf es ohne Rücksicht darauf, ob hinsichtlich des Grundbesitzes, zu dem die Wohnräume gehören, eine Anerkennung im Sinne des §2 Z7 lit.b ausgesprochen wurde oder nicht;
+  - b) die Wohnräume für Schüler, Zöglinge, Lehrlinge oder Kinder bei Grundbesitz, der gemäß §2 Z7 lit.b für die in §2 Z7 lit.a genannten Zwecke benutzt wird, wenn der Bundesminister für Finanzen im Einvernehmen mit dem für das Fachgebiet zuständigen Bundesminister anerkannt hat, daß die Unterbringung der Schüler, Zöglinge, Lehrlinge oder Kinder in den Wohnräumen zur Erfüllung der im §2 Z7 bezeichneten Zwecke notwendig ist. Der besonderen Anerkennung bedarf es ohne Rücksicht darauf, ob hinsichtlich des Grundbesitzes, zu dem die Wohnräume gehören, eine Anerkennung im Sinne des §2 Z7 lit.b ausgesprochen wurde oder nicht.
+§2 Z7 lit.b letzter Satz gilt sinngemäß;
 - 5. Räume, in denen sich Personen für die Erfüllung der begünstigten
 Zwecke ständig bereithalten müssen (Bereitschaftsräume), wenn sie nicht zugleich die Wohnung des Inhabers darstellen;
 - 6. Grundbesitz eines fremden Staates, der den Wohnzwecken der Beamten und Angestellten der fremden Vertretung dient.
 (2) Gemeinschaftliche Speiseräume und sonstige gemeinschaftliche Aufenthaltsräume sowie Empfangsräume sind den im Abs.1 bezeichneten Räumen gleichzustellen.
 
 ## § 4
-<!-- {"label":"§ 4","id":"NOR12042537","since":"1956-01-01"} -->
+<!-- {"label":"§ 4","id":"NOR12048893","since":"1987-12-30","amended_by":"BGBl. Nr. 649/1987"} -->
 
-§4. Unmittelbare Benutzung des Steuergegenstandes als Voraussetzung für die Steuerbefreiung.
+**§4. Unmittelbare Benutzung des Steuergegenstandes als Voraussetzung für die Steuerbefreiung.**
 (1) Die Befreiung tritt nur ein, wenn der Steuergegenstand für die in den §§2 und 3 bezeichneten Zwecke unmittelbar benutzt wird.
 (2) Dient der Steuergegenstand auch anderen Zwecken und wird für die steuerbegünstigten Zwecke ein räumlich abgegrenzter Teil des Steuergegenstandes benutzt, so ist nur dieser Teil befreit.
 (3) Dient der Steuergegenstand oder ein Teil des Steuergegenstandes sowohl steuerbegünstigten als auch anderen Zwecken, ohne daß eine räumliche Abgrenzung für die verschiedenen Zwecke möglich ist, so ist der Steuergegenstand oder der Teil nur befreit, wenn die steuerbegünstigten Zwecke überwiegen.
-(4) Bei Werkstätten und ähnlichen Einrichtungen in Strafvollzugsanstalten, Arbeitshäusern, Erziehungsanstalten, Blinden- und Krüppelheimen und anderen derartigen Anstalten, die unter §2 fallen, ist eine unmittelbare Benutzung für steuerbegünstigte Zwecke anzunehmen, wenn die Beschäftigung der Anstaltsinsassen in den Werkstätten usw. zur Erfüllung des Anstaltszweckes (zum Beispiel aus Gründen der Besserung, der Erziehung oder der Gesundung) unerläßlich ist.
+(4) Bei Werkstätten und ähnlichen Einrichtungen in Strafvollzugsanstalten, Arbeitshäusern, Erziehungsanstalten, Blinden- und Behindertenheimen und anderen derartigen Anstalten, die unter §2 fallen, ist eine unmittelbare Benutzung für steuerbegünstigte Zwecke anzunehmen, wenn die Beschäftigung der Anstaltsinsassen in den Werkstätten usw. zur Erfüllung des Anstaltszweckes (zum Beispiel aus Gründen der Besserung, der Erziehung oder der Gesundung) unerläßlich ist.
 (5) Ein Steuergegenstand wird für steuerbegünstigte Zwecke erst von dem Zeitpunkt ab unmittelbar benutzt, in dem er dem Benutzungszweck tatsächlich zugeführt worden ist. Ist die Benutzung des Steuergegenstandes für steuerbegünstigte Zwecke in Aussicht genommen oder wird er für diese Zwecke hergerichtet, so ist die Voraussetzung für die Steuerbefreiung noch nicht erfüllt.
 
 ## § 5
@@ -155,14 +158,14 @@ Neben dem Steuerschuldner haften als Gesamtschuldner:
 Für die Grundsteuer samt Nebengebühren haftet auf dem Steuergegenstand ein gesetzliches Pfandrecht.
 
 ## § 12
-<!-- {"label":"§ 12","id":"NOR12042545","since":"1956-01-01"} -->
+<!-- {"label":"§ 12","id":"NOR12048894","since":"1987-12-30","amended_by":"BGBl. Nr. 649/1987"} -->
 
-ABSCHNITT II.
-Berechnung der Grundsteuer.
-UNTERABSCHNITT 1.
-Besteuerungsgrundlage.
-§12. Maßgebender Wert.
-Für die Besteuerung ist der Einheitswert maßgebend, der nach den Vorschriften des Bewertungsgesetzes1955 für den Steuergegenstand festgestellt worden ist.
+**ABSCHNITT II.**
+**Berechnung der Grundsteuer.**
+**UNTERABSCHNITT 1.**
+**Besteuerungsgrundlage.**
+**Maßgebender Wert**
+§ 12. Besteuerungsgrundlage ist der für den Veranlagungszeitpunkt maßgebende Einheitswert des Steuergegenstandes.
 
 ## § 13
 <!-- {"label":"§ 13","id":"NOR12042546","since":"1956-01-01"} -->
@@ -233,12 +236,16 @@ diese Steuermeßzahl ermäßigt sich
 (3) Die im Anschluß an die Hauptfeststellung der Einheitswerte festzusetzenden Grundsteuermeßbeträge werden erst mit den im § 20 Abs. 3 erster Satz des Bewertungsgesetzes 1955 genannten Zeitpunkten wirksam. Bis zu diesen Zeitpunkten gilt die bisherige Veranlagung, soweit nicht die Voraussetzungen für die Durchführung von Fortschreibungsveranlagungen oder Nachveranlagungen gemäß §§ 21 und 22 des Grundsteuergesetzes 1955 gegeben sind; beim Vorliegen der erwähnten Voraussetzungen sind Fortschreibungsveranlagungen und Nachveranlagungen der Grundsteuermeßbeträge auch zu den Hauptfeststellungszeitpunkten gemäß Abs. 1 Z 1 durchzuführen.
 
 ## § 21
-<!-- {"label":"§ 21","id":"NOR12042554","since":"1982-11-27","amended_by":"BGBl. Nr. 570/1982"} -->
+<!-- {"label":"§ 21","id":"NOR12048895","since":"1987-12-30","amended_by":"BGBl. Nr. 649/1987"} -->
 
-§21. Fortschreibungsveranlagung.
-(1) Im Falle einer Fortschreibung des Feststellungsbescheides über einen Einheitswert ist der neuen Veranlagung des Steuermeßbetrages (Fortschreibungsveranlagung) der Einheitswert zugrunde zu legen, der auf den Fortschreibungszeitpunkt (§21 Abs.4 des Bewertungsgesetzes1955) festgestellt worden ist. Entsprechendes gilt für die anderen im Fortschreibungsbescheid getroffenen Feststellungen.
-(2) Der Steuermeßbetrag ist auch dann neu zu veranlagen (Fortschreibungsveranlagung), wenn der Grund für eine Befreiung von der Grundsteuer für den ganzen Steuergegenstand eintritt oder für einen Teil des Steuergegenstandes eintritt oder wegfällt, eine Fortschreibung des Einheitswertes aber nicht zu erfolgen hat.
-(3) Die Fortschreibungsveranlagung gilt von dem Kalenderjahr an, das mit dem Fortschreibungszeitpunkt beginnt. Die bisherige Veranlagung gilt bis zu diesem Zeitpunkt.
+**§ 21. Fortschreibungsveranlagung.**
+(1) Im Falle einer Fortschreibung des Feststellungsbescheides über einen Einheitswert ist der neuen Veranlagung des Steuermeßbetrages (Fortschreibungsveranlagung) der Einheitswert zugrunde zu legen, der auf den Fortschreibungszeitpunkt (§ 21 Abs. 4 des Bewertungsgesetzes 1955) festgestellt worden ist. Entsprechendes gilt für die anderen im Fortschreibungsbescheid getroffenen Feststellungen.
+(2) Der Steuermeßbetrag ist auch dann neu zu veranlagen (Fortschreibungsveranlagung), wenn der Grund für eine Befreiung von der Grundsteuer für den ganzen Steuergegenstand eintritt oder für einen Teil des Steuergegenstandes eintritt oder wegfällt, eine Fortschreibung des Einheitswertes aber nicht zu erfolgen hat. Dies gilt auch, wenn dem Finanzamt bekannt wird, daß die letzte Veranlagung fehlerhaft ist.
+(3) Die Fortschreibungsveranlagung gilt
+- a) in den Fällen des Abs. 1 von dem Kalenderjahr an, das mit dem Fortschreibungszeitpunkt beginnt,
+- b) in den Fällen des Abs. 2 erster Satz von dem Kalenderjahr an, das dem Eintritt oder Wegfall des Steuerbefreiungsgrundes folgt,
+- c) in den Fällen des Abs. 2 zweiter Satz von dem Kalenderjahr an, in dem der Fehler dem Finanzamt bekannt wird.
+Die bisherige Veranlagung gilt bis zu diesem Zeitpunkt.
 
 ## § 22
 <!-- {"label":"§ 22","id":"NOR12042555","since":"1956-01-01"} -->
@@ -301,9 +308,9 @@ Der Jahresbetrag der Steuer ist mit Steuerbescheid festzusetzen. Diese Festsetzu
 (2) Der Zeitpunkt der Festsetzung und der Fälligkeit der Grundsteuer ist ohne Einfluß auf die Entstehung des Abgabenanspruches.
 
 ## § 28b
-<!-- {"label":"§ 28b","id":"NOR12042563","since":"1980-01-01","amended_by":"BGBl. Nr. 556/1979"} -->
+<!-- {"label":"§ 28b","id":"NOR12048896","since":"1987-12-30","amended_by":"BGBl. Nr. 649/1987"} -->
 
-§28b. Verjährung
+**§ 28b. Verjährung**
 (1) Das Recht, die Grundsteuer festzusetzen, unterliegt nach Maßgabe der nachstehenden Bestimmungen der Verjährung.
 (2) Die Verjährungsfrist beträgt fünf Jahre, im Falle der Hinterziehung zehn Jahre.
 (3) Die Verjährung beginnt mit Ablauf des Jahres, in dem der Abgabenanspruch entstanden ist.
@@ -311,26 +318,25 @@ Der Jahresbetrag der Steuer ist mit Steuerbescheid festzusetzen. Diese Festsetzu
 (5) Die Verjährung ist gehemmt,
 - a) solange die Geltendmachung des Anspruches innerhalb der letzten sechs Monate der Verjährungsfrist wegen höherer Gewalt nicht möglich ist;
 - b) solange die Entscheidung über eine Berufung gegen den Einheitswert- bzw. Grundsteuermeßbescheid oder Grundsteuerbescheid ausgesetzt ist.
-(6) Sind seit der Entstehung des Abgabenanspruches (§28 a) fünfzehn Jahre verstrichen, darf der Abgabenanspruch nicht mehr geltend gemacht werden.
+(6) Das Recht auf Festsetzung der Grundsteuer verjährt spätestens dann, wenn seit der Entstehung des Abgabenanspruches (§ 28 a) fünfzehn Jahre verstrichen sind.
 
 ## § 29
-<!-- {"label":"§ 29","id":"NOR12042564","since":"1975-01-01","amended_by":"BGBl. Nr. 406/1974"} -->
+<!-- {"label":"§ 29","id":"NOR12048897","since":"1987-12-30","amended_by":"BGBl. Nr. 649/1987"} -->
 
 ABSCHNITT III.
 Entrichtung der Grundsteuer.
-§29. Fälligkeit und Vorauszahlung.
-(1) Die Grundsteuer wird am 15.Februar, 15.Mai, 15.August und 15.November zu je einem Viertel ihres Jahresbetrages fällig.
-(2) Abweichend vom Abs.1 wird die Grundsteuer am 15.Mai mit ihrem Jahresbetrag fällig, wenn dieser 400 Schilling nicht übersteigt.
-(3) Im Falle einer Hauptveranlagung der Grundsteuermeßbeträge oder in den Fällen, in denen innerhalb eines Hauptveranlagungszeitraumes ein neuer Steuerbescheid zu erlassen ist (§28), hat der Steuerschuldner bis zur Zustellung des neuen Steuerbescheides zu den Fälligkeitszeitpunkten gemäß Abs.1 und 2 entsprechende Vorauszahlungen unter Zugrundelegung des zuletzt festgesetzten Jahresbetrages zu entrichten. Ändert sich der Hebesatz (§27) für das mit dem Hauptfeststellungszeitpunkt beginnende Kalenderjahr um mindestens 10v.H. des zuletzt festgesetzten Hebesatzes, so kann der Vorauszahlungsbetrag unter Zugrundelegung des zuletzt gültigen Grundsteuermeßbetrages und des geänderten Hebesatzes festgesetzt werden. Der festgesetzte Vorauszahlungsbetrag gilt auch für die folgenden Kalenderjahre bis zur Zustellung des neuen Steuerbescheides.
+**Fälligkeit**
+§29. (1) Die Grundsteuer wird am 15. Feber, 15.Mai, 15.August und 15.November zu je einem Viertel ihres Jahresbetrages fällig. Abweichend hievon wird die Grundsteuer am 15.Mai mit ihrem Jahresbetrag fällig, wenn dieser 400 Schilling nicht übersteigt.
+(2) Wird der Jahresbetrag im Laufe eines Kalenderjahres durch einen neuen Steuerbescheid geändert, so bleiben bereits fällig gewordene Beträge (Abs.1) unverändert. Ferner dürfen der innerhalb eines Monates ab Bekanntgabe des neuen Steuerbescheides fällig werdende Betrag sowie der am 15.August fällig werdende Vierteljahresbetrag, sofern die Bekanntgabe des neuen Steuerbescheides nicht spätestens am 8.Juli erfolgt, nicht erhöht werden. Der Unterschiedsbetrag ist anläßlich der der Änderung nächstfolgenden Vierteljahresfälligkeit (Abs.1), in den Fällen des zweiten Satzes anläßlich der der Änderung zweitfolgenden Vierteljahresfälligkeit auszugleichen. Die Termine der Vierteljahresfälligkeiten gelten auch für den Ausgleich bei Jahresbeträgen, die 400 Schilling nicht übersteigen. Unterschiedsbetrag ist die Differenz zwischen der Summe der von der Änderung nicht berührten Beträge und der Summe jener Beträge, die sich gemäß Abs.1 unter Zugrundelegung des neu festgesetzten Jahresbetrages zu den gleichen Terminen ergeben. Bei einer Erhöhung des Jahresbetrages nach dem 15.Oktober des laufenden Jahres ist der Unterschiedsbetrag innerhalb eines Monates ab Bekanntgabe des diesbezüglichen Bescheides zu entrichten. Bei einer Herabsetzung des Jahresbetrages nach dem 15.November des laufenden Jahres ist der Unterschiedsbetrag gutzuschreiben.
+(3) Wird durch einen Bescheid auch der Jahresbetrag für abgelaufene Kalenderjahre geändert oder erstmalig festgesetzt, so ist eine sich daraus ergebende Nachzahlung innerhalb eines Monates ab Bekanntgabe des Steuerbescheides zu entrichten.
 
 ## § 30
-<!-- {"label":"§ 30","id":"NOR12042565","since":"1956-01-01"} -->
+<!-- {"label":"§ 30","id":"NOR12048898","since":"1987-12-30","amended_by":"BGBl. Nr. 649/1987"} -->
 
-§30. Abrechnung über die Vorauszahlungen und Nachentrichtung der Steuer.
-(1) Ist die Summe der Vorauszahlungen, die bis zur Zustellung des neuen Steuerbescheides zu entrichten waren, kleiner als die Steuerschuld, die sich nach dem zugestellten Steuerbescheid für die vorangegangenen Fälligkeitszeitpunkte ergibt, so ist der Unterschiedsbetrag innerhalb eines Monates nach Zustellung des Steuerbescheides zu entrichten (Nachzahlung). Die Verpflichtung, rückständige Vorauszahlungen schon früher zu entrichten, bleibt unberührt.
-(2) Ist die Summe der Vorauszahlungen, die bis zur Zustellung des neuen Steuerbescheides entrichtet worden sind, größer als die Steuerschuld, die sich nach dem zugestellten Steuerbescheid für die vorangegangenen Fälligkeitszeitpunkte ergibt, so ist der Unterschiedsbetrag nach Zustellung des Steuerbescheides durch Aufrechnung oder Zurückzahlung auszugleichen.
-(3) Die Abs.1 und 2 gelten entsprechend, wenn die Steuerfestsetzung durch einen neuen Bescheid mit rückwirkender Kraft geändert wird.
-(4) Hatte der Steuerschuldner bis zur Zustellung des Steuerbescheides keine Vorauszahlungen zu entrichten, so hat er die nach dem Steuerbescheid für die vorangegangenen Fälligkeitszeitpunkte sich ergebende Steuerschuld innerhalb eines Monates nach Zustellung des Steuerbescheides zu entrichten.
+**Vorauszahlungen**
+§ 30. (1) Der Steuerschuldner hat nach Ablauf des Wirksamkeitszeitraumes einer Hauptveranlagung der Grundsteuermeßbeträge (§ 20 Abs. 3) bis zur Bekanntgabe eines neuen Steuerbescheides zu den Fälligkeitszeitpunkten gemäß § 29 Vorauszahlungen unter Zugrundelegung des zuletzt festgesetzten Jahresbetrages zu entrichten.
+(2) Auf Unterschiedsbeträge für das laufende Jahr und Nachzahlungen für abgelaufene Jahre, die sich nach Bekanntgabe des Steuerbescheides durch Anrechnung der bis dahin zu entrichtenden Vorauszahlungen (Abs. 1) ergeben, ist § 29 Abs. 2 und 3 sinngemäß anzuwenden.
+(3) Wird der Hebesatz (§ 27) in jenem Kalenderjahr, in dem die im Anschluß an die Hauptfeststellung der Einheitswerte festzusetzenden Grundsteuermeßbeträge gemäß § 20 Abs. 3 wirksam werden, um mehr als 10 vH des zuletzt festgesetzten Hebesatzes geändert, so kann der Vorauszahlungsbetrag unter Zugrundelegung des zuletzt gültigen Grundsteuermeßbetrages und des geänderten Hebesatzes festgesetzt werden. Der festgesetzte Vorauszahlungsbetrag gilt auch für die folgenden Kalenderjahre bis zur Bekanntgabe des neuen Steuerbescheides.
 
 ## § 31
 <!-- {"label":"§ 31","id":"NOR12042566","since":"1963-01-01","amended_by":"BGBl. Nr. 146/1963"} -->
@@ -351,8 +357,7 @@ Rechtsvorschriften.
 Mit der Vollziehung dieses Bundesgesetzes ist das Bundesministerium für Finanzen betraut.
 
 ## Art. 2
-<!-- {"label":"Art. 2","id":"NOR12160427","since":"1982-11-27"} -->
+<!-- {"label":"Art. 2","id":"NOR12160572","since":"1987-12-30"} -->
 
 **Artikel II**
-**(Anm.: aus BGBl. Nr. 570/1982, zu § 21 des Grundsteuergesetzes, BGBl. Nr. 149/1955)**
-Art. I ist erstmalig auf Veranlagungszeitpunkte anzuwenden, die nach dem 31. Dezember 1982 liegen.
+Artikel I ist erstmalig auf Feststellungs- und Veranlagungszeitpunkte oder Vorgänge anzuwenden, die nach dem 31. Dezember 1988 liegen oder eintreten.
