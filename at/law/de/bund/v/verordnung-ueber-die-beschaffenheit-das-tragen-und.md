@@ -49,3 +49,9 @@ der am oberen Rand mit violettem Samt passepoilierte Barettrand aus schwarzem Sa
 
 **Tragdauer des Amtskleides.**
 § 4. Die Tragdauer des Amtskleides beträgt fünf Jahre. Sie beginnt mit dem Tage der Beistellung des Amtskleides.
+
+## § 5
+<!-- {"label":"§ 5","id":"NOR40021831","since":"2001-09-01","amended_by":"BGBl. II Nr. 331/2001"} -->
+
+**In-Kraft-Treten**
+§ 5. § 2 Z 1, 3, 5 und 6 in der Fassung der Verordnung BGBl. II Nr. 331/2001 treten mit 1. Oktober 2001 in Kraft. Amtskleider, die vor dem 1. Oktober 2001 beigestellt worden sind, können weiterverwendet werden.
