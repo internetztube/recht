@@ -211,7 +211,7 @@ Sonderbestimmungen
 - 1. die dem Bund auf Grund bundesgesetzlicher Bestimmungen eingeräumten abgaben- und gebührenrechtlichen Begünstigungen, ausgenommen die Begünstigungen nach dem Gebührengesetz 1957
 - 2. die Bestimmungen der §§ 14 Abs. 2, 26 Abs. 2 und 29 Abs. 1 zweiter Satz des Eisenbahngesetzes 1957
 - 3. die Bestimmungen des Katastrophenfondsgesetzes 1986.
-(2) (Anm.: tritt mit 1. 1. 1994 in Kraft)
+(2) Es gelten nicht die haushaltsrechtlichen Vorschriften des Bundes.
 (3) Das Unternehmen ist vom Handelsgericht Wien unter Angabe der Firma, des Sitzes und des Gegenstandes in das Firmenbuch einzutragen. Die Vorstandsmitglieder, Prokuristen und deren Zeichnungsbefugnis sind vom Vorstand zur Eintragung anzumelden.
 (4) Erwerbsvorgänge zwischen dem Unternehmen und dem Bund im Sinne des § 1 Grunderwerbsteuergesetz 1987 unterliegen, wenn sie auf Grund dieser Gesetzesstelle abgeschlossen werden, nicht der Grunderwerbsteuer.
 (5) Die gemäß § 6 Abs. 4 und 6 gefertigten Urkunden gelten, wenn sie unter ausdrücklicher Anführung dieser Gesetzesstelle ausgestellt werden, als öffentliche.
@@ -237,8 +237,8 @@ Bildung der ersten Organe
 Übernahme der Bediensteten und der Ruhe- und
 Versorgungsgenußempfänger
 § 21. (1) Das Unternehmen Österreichische Bundesbahnen setzt die Rechte und Pflichten des Bundes gegenüber den aktiven Bediensteten und den Empfängern von Ruhe- und Versorgungsgenüssen fort.
-(2) (Anm.: tritt mit 1. 1. 1994 in Kraft)
-(3) (Anm.: tritt mit 1. 1. 1994 in Kraft)
+(2) Der Bund trägt den Pensionsaufwand für die Ruhe- und Versorgungsgenußempfänger der Österreichischen Bundesbahnen.
+(3) Die Österreichischen Bundesbahnen haben an den Bund monatlich einen Beitrag zur Deckung des Pensionsaufwandes zu leisten. Dieser Beitrag beträgt 26% des Aufwandes an Aktivbezügen für Bundesbahnbeamte. Die von den Bediensteten zu leistenden Pensionsbeiträge verbleiben beim Unternehmen Österreichische Bundesbahnen.
 
 ## § 22
 <!-- {"label":"§ 22","id":"NOR12078926","since":"1993-01-01"} -->
