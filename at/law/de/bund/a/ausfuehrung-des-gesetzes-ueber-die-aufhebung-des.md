@@ -48,6 +48,12 @@ language_status: "official"
 
 § 6. Wo in den folgenden Bestimmungen die Vorschriften des allgemeinen Rechtes bezogen sind, gehören dazu in den Bundesländern Tirol und Kärnten auch die durch die §§ 4 und 5 dort wieder in Kraft gesetzten Vorschriften.
 
+## § 7
+<!-- {"label":"§ 7","id":"NOR12025041","since":"1952-05-29","amended_by":"BGBl. Nr. 72/1952"} -->
+
+**Erbhofvermerk.**
+§ 7. Der Erbhofvermerk im Grundbuch und die Ersichtlichmachungen über die Zugehörigkeit von Grundstücken zu einem Erbhof im Grundbuch (§ 53 des Erbhofgesetzes, §§ 50 ff. der Erbhofverfahrensordnung, Artikel 4 der Verordnung vom 27. Juli 1938, Deutsches R. G. Bl. I S. 935) sind nach Ablauf von sieben Jahren seit dem Inkrafttreten dieses Bundesgesetzes von Amts wegen zu löschen.
+
 ## § 8
 <!-- {"label":"§ 8","id":"NOR12025042","since":"1947-05-29"} -->
 
