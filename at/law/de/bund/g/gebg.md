@@ -555,14 +555,14 @@ in dem für im Inland errichtete Urkunden maßgeblichen Zeitpunkt; wenn jedoch d
 (3) Enthält eine Schrift (Urkunde) mehrere Gegenstände, von denen jeder einer festen Gebühr unterliegt oder die teils festen und teils Hundertsatzgebühren unterliegen, so sind, unbeschadet der Bestimmungen der Abs. 1 und 2, alle Gebühren nebeneinander zu entrichten.
 
 ## § 20
-<!-- {"label":"§ 20","id":"NOR12042965","since":"1987-01-01","amended_by":"BGBl. Nr. 325/1986"} -->
+<!-- {"label":"§ 20","id":"NOR12049840","since":"1988-07-30","amended_by":"BGBl. Nr. 407/1988"} -->
 
 § 20. Der Gebührenpflicht unterliegen nicht
 - 1. die am Schluß einer Urkunde über ein durch einen Bevollmächtigten eingegangenes Geschäft beigesetzte Genehmigung (Ratifikation) des Machtgebers;
 - 2. die den Vollmachten beigefügten Erklärungen betreffend Stellvertretung und deren Annahme;
 - 3. die Bestätigung des Handzeichens eines Schreibunfähigen durch den Namensfertiger und durch den (die) Zeugen;
 - 4. die von dem abgetretenen Schuldner an Kreditunternehmen abgegebene Bestätigung, daß ihm die Abtretung der Forderung und der neue Gläubiger mitgeteilt wurden, sowie die Anerkennung der Richtigkeit (Liquidität) von seiten des Schuldners gegenüber einer Bank;
-- 5. Sicherungs- und Erfüllungsgeschäfte - ausgenommen Wechsel - zu Darlehensverträgen (§ 33 TP 8), Kreditverträgen (§ 33 TP 19) und Haftungs- und Garantiekreditverträgen mit Banken, der Oesterreichischen Nationalbank, den Versicherungsunternehmungen und den Bausparkassen, sofern über die genannten Verträge eine Urkunde in einer für das Entstehen der Gebührenschuld maßgeblichen Weise errichtet worden ist;
+- 5. Sicherungs- und Erfüllungsgeschäfte - ausgenommen Wechsel - zu Darlehensverträgen (§ 33 TP 8), Kreditverträgen (§ 33 TP 19) und Haftungs- und Garantiekreditverträgen mit Banken, der Oesterreichischen Nationalbank, den Versicherungsunternehmen und den Bausparkassen, sofern über die genannten Verträge spätestens gleichzeitig mit der Beurkundung des Nebengeschäftes eine Urkunde in einer für das Entstehen der Gebührenschuld maßgeblichen Weise errichtet worden ist;
 - 6. Rechtsgeschäfte, über die eine Urkunde im Ausland errichtet wurde, solange keine andere Voraussetzung für das Entstehen der Gebührenschuld gegeben ist als die Verwendung der Urkunde (beglaubigten Abschrift) bei einem Gericht (Schiedsgericht), das nur auf Grund einer Vereinbarung eines inländischen Gerichtsstandes zuständig ist.
 
 ## § 21
@@ -648,7 +648,7 @@ Ist hingegen keine dieser Bedingungen (lit. a und b) gegeben, so ist der Geschä
 § 32. Sind die Gebühren bescheidmäßig festzusetzen, so kann das Finanzamt nach der bei ihm erfolgten Gebührenanzeige auf Grund eines Antrages und nach Rechtsmittelverzicht des Gebührenschuldners den Bescheid mündlich erlassen; die Gebühr wird mit der Bekanntgabe des Bescheides fällig.
 
 ## § 33
-<!-- {"label":"§ 33","id":"NOR12049842","since":"1988-01-01","amended_by":"BGBl. Nr. 407/1988"} -->
+<!-- {"label":"§ 33","id":"NOR12049841","since":"1988-07-30","amended_by":"BGBl. Nr. 407/1988"} -->
 
 § 33. Tarif der Gebühren für Rechtsgeschäfte.
 Tarifpost
@@ -1013,11 +1013,11 @@ Tarifpost
 § 38. Mit der Vollziehung dieses Bundesgesetzes ist das Bundesministerium für Finanzen betraut.
 
 ## Art. 2
-<!-- {"label":"Art. 2","id":"NOR12160574","since":"1987-07-18"} -->
+<!-- {"label":"Art. 2","id":"NOR12160595","since":"1988-07-30"} -->
 
 **Artikel II**
-**(Anm.: aus BGBl. Nr. 312/1987, zu § 14 TP 14, TP 16, §§ 16 und 33 TP 19, BGBl. Nr. 267/1957)**
-Artikel I ist auf alle Sachverhalte anzuwenden, die nach dem 31. Dezember 1987 verwirklicht werden.
+**(Anm.: aus BGBl. Nr. 407/1988, zu § 20 und § 33 TP 16, 17, 20 und 22, BGBl. Nr. 267/1957)**
+Artikel I Z 1 und 5 treten mit 1. Jänner 1988 in Kraft. Die übrigen Bestimmungen des Artikels I sind auf alle Sachverhalte anzuwenden, für die die Gebührenschuld nach dem 31. Juli 1988 entsteht.
 
 ## Art. 3
 <!-- {"label":"Art. 3","id":"NOR12160462","since":"1983-09-01"} -->
