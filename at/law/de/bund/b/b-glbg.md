@@ -359,18 +359,20 @@ Beendigung des Dienst- oder Ausbildungsverhältnisses
 ## § 20
 <!-- {"label":"§ 20","id":"NOR40066911","since":"2004-07-01","amended_by":"BGBl. I Nr. 82/2005"} -->
 
-3. TEIL
-MIT DER GLEICHBEHANDLUNG UND FRAUENFÖRDERUNG BEFASSTE PERSONEN UND
-INSTITUTIONEN
-1. Abschnitt
-Einteilung
-§ 20. Personen und Institutionen, die sich mit der Gleichbehandlung und Frauenförderung im Sinne des 2. und des 4. Teiles dieses Bundesgesetzes besonders zu befassen haben, sind:
-- 1. die Gleichbehandlungskommission des Bundes (§§ 21 bis 25),
-- 2. die Gleichbehandlungsbeauftragten (§§ 26 und 27),
-- 3. die Arbeitsgruppen für Gleichbehandlungsfragen (§§ 28 bis 31),
-- 4. die Interministerielle Arbeitsgruppe für Gleichbehandlungsfragen (§§ 32 bis 34),
-- 5. die Kontaktfrauen (§§ 35 und 36) und
-- 6. die Arbeitskreise für Gleichbehandlungsfragen (in der Folge „Arbeitskreise'' genannt) gemäß § 39 des Bundesgesetzes über die Organisation der Universitäten (UOG 1993), BGBl. Nr. 805/1993, § 106a des Universitäts-Organisationsgesetzes (UOG), BGBl. Nr. 258/1975, §§ 39 und 40 des Bundesgesetzes über die Organisation der Universitäten der Künste (KUOG), BGBl. I Nr. 130/1998, § 14b des Kunsthochschul-Organisationsgesetzes, BGBl. Nr. 54/1970, und § 25a des Akademie-Organisationsgesetzes 1988, BGBl. Nr. 25.
+2. Abschnitt
+Geltendmachung von Ansprüchen
+Fristen
+§ 20. (1) Ansprüche von Bewerberinnen oder Bewerbern nach § 17 und von vertraglichen Dienstnehmerinnen oder Dienstnehmern nach § 18 und § 19 infolge Belästigung nach § 16 sind binnen sechs Monaten gerichtlich geltend zu machen. Die Frist für die Geltendmachung der Ansprüche nach den §§ 17 und 18 beginnt mit Ablauf des Tages, an dem die Bewerberin, der Bewerber, die Dienstnehmerin oder der Dienstnehmer Kenntnis von der Ablehnung der Bewerbung oder Beförderung erlangt hat. Ansprüche von vertraglichen Dienstnehmerinnen oder Dienstnehmern nach § 19 infolge Belästigung nach §§ 8 und 8a sind binnen eines Jahres gerichtlich geltend zu machen. Eine Kündigung oder Entlassung der vertraglichen Dienstnehmerin oder des vertraglichen Dienstnehmers nach § 18c oder § 20b ist binnen 14 Tagen ab ihrem Zugang bei Gericht anzufechten. Für Ansprüche nach §§ 17a bis 17c und 18b gilt die dreijährige Verjährungsfrist gemäß § 1486 des Allgemeinen Bürgerlichen Gesetzbuches.
+(2) Ansprüche von Beamtinnen oder Beamten gegenüber dem Bund nach § 18a und § 19 infolge Belästigung nach § 16 sind binnen sechs Monaten, Ansprüche nach § 19 infolge Belästigung nach §§ 8 und 8a binnen eines Jahres mit Antrag bei der für sie zuständigen Dienstbehörde geltend zu machen. Ansprüche von Beamtinnen oder Beamten gegenüber der Belästigerin oder dem Belästiger nach § 19 infolge Belästigung nach § 16 sind binnen sechs Monaten, Ansprüche nach § 19 infolge Belästigung nach §§ 8 und 8a binnen eines Jahres gerichtlich geltend zu machen. Die Frist für die Geltendmachung des Anspruches nach § 18a beginnt mit Ablauf des Tages, an dem die Beamtin oder der Beamte Kenntnis von der Ablehnung der Bewerbung oder Beförderung erlangt hat.
+(3) Der Antrag auf Erklärung der Rechtsunwirksamkeit der Kündigung einer provisorischen Beamtin oder eines provisorischen Beamten gemäß § 18c oder § 20b ist binnen 14 Tagen bei der für sie oder ihn zuständigen Dienstbehörde zu stellen. Die Frist beginnt mit Ablauf des Tages, an dem die Beamtin oder der Beamte von der Kündigung Kenntnis erlangt hat.
+(4) Das Dienstrechtsverfahrensgesetz 1984, BGBl. Nr. 29, und die dazu ergangenen Verordnungen sind auf die Zuständigkeit der Dienstbehörden zur Geltendmachung von Ersatzansprüchen durch Beamtinnen oder Beamte anzuwenden.
+(5) Die Einbringung des Antrages auf Prüfung der Verletzung des Gleichbehandlungsgebotes bei der Gleichbehandlungskommission bewirkt die Hemmung der Fristen nach Abs. 1 bis 3.
+
+## § 20a
+<!-- {"label":"§ 20a","id":"NOR40066914","since":"2004-07-01","amended_by":"BGBl. I Nr. 82/2005"} -->
+
+**Beweislast**
+§20a. Insoweit sich eine betroffene Person vor Gericht auf einen Diskriminierungstatbestand im Sinne der §§4, 8, 8a, 13 Abs.1 oder 16 beruft, hat sie diesen glaubhaft zu machen. Der oder dem Beklagten obliegt es bei Berufung auf §4 oder §13 Abs.1 zu beweisen, dass es bei Abwägung aller Umstände wahrscheinlicher ist, dass ein anderes von der oder dem Beklagten glaubhaft gemachtes Motiv für die unterschiedliche Behandlung ausschlaggebend war oder das andere Geschlecht unverzichtbare Voraussetzung für die auszuübende Tätigkeit ist oder ein Rechtfertigungsgrund im Sinne der §§4a Abs.2, 13a Abs.2 oder 13b vorliegt. Bei Berufung auf §8, §8a oder §16 obliegt es der oder dem Beklagten zu beweisen, dass es bei Abwägung aller Umstände wahrscheinlicher ist, dass die von der oder dem Beklagten glaubhaft gemachten Tatsachen der Wahrheit entsprechen.
 
 ## § 20b
 <!-- {"label":"§ 20b","id":"NOR40052849","since":"2004-07-01","amended_by":"BGBl. I Nr. 65/2004"} -->
@@ -448,6 +450,40 @@ Zusammensetzung der Senate
 § 23. (1) Die Senate der Kommission haben sich in ihrem Zuständigkeitsbereich (§ 22a) mit allen die Gleichbehandlung von Frauen und Männern, die Frauenförderung und die Gleichbehandlung ohne Unterschied der ethnischen Zugehörigkeit, der Religion oder der Weltanschauung, des Alters oder der sexuellen Orientierung im Bundesdienst betreffenden Fragen im Sinne dieses Bundesgesetzes zu befassen.
 (2) Entwürfe von Gesetzen und Verordnungen einer Zentralstelle des Bundes, die Angelegenheiten der Gleichbehandlung von Frauen und Männern, der Frauenförderung und der Gleichbehandlung ohne Unterschied der ethnischen Zugehörigkeit, der Religion oder der Weltanschauung, des Alters oder der sexuellen Orientierung im Bundesdienst unmittelbar berühren, sind der Kommission im Begutachtungsverfahren zur Erstellung eines Gutachtens zuzuleiten.
 
+## § 23a
+<!-- {"label":"§ 23a","id":"NOR40066916","since":"2004-07-01","amended_by":"BGBl. I Nr. 82/2005"} -->
+
+Gutachten
+§ 23a. (1) Auf Antrag einer der in Abs. 2 genannten Personen oder Institutionen oder von Amts wegen hat der damit befasste Senat der Kommission ein Gutachten zu erstatten,
+- 1. ob eine Verletzung des Gleichbehandlungsgebotes nach den §§ 4 und 5 bis 8a, 13 und 14 bis 16 oder
+- 2. ob eine Verletzung des Frauenförderungsgebotes nach den §§ 11 und 11b bis 11d vorliegt.
+(2) Zur Antragstellung an die Kommission sind berechtigt:
+- 1. jede Bewerberin und jeder Bewerber um Aufnahme in ein Dienst- oder Ausbildungsverhältnis, und
+- 2. jede Dienstnehmerin und jeder Dienstnehmer, die oder der
+  - a) eine ihr oder ihm zugefügte Diskriminierung nach den §§ 4 und 5 bis 8a, 13 und 14 bis 16,
+  - b) eine Benachteiligung nach § 20b oder
+  - c) eine Verletzung des Frauenförderungsgebotes nach den §§ 11 und 11b bis 11d
+behauptet,
+- 3. jede Arbeitsgruppe für Gleichbehandlungsfragen für ihren Ressortbereich,
+- 4. jede und jeder Gleichbehandlungsbeauftragte für ihren oder seinen Vertretungsbereich.
+(3) Betrifft ein Antrag gemäß Abs. 2 Z 3 oder 4 nicht eine Personengruppe, sondern eine Einzelperson, bedarf der Antrag der nachweislichen Zustimmung der betroffenen Bewerberin oder Dienstnehmerin oder des betroffenen Bewerbers oder Dienstnehmers.
+(4) Betrifft ein Antrag nach Abs. 2 Z 1 oder 2 lit. a eine Diskriminierung im Sinne des 2. Hauptstückes des I. Teiles, hat die Antragstellerin oder der Antragsteller das Recht, sich durch eine Person ihres oder seines Vertrauens, insbesondere durch eine Vertreterin oder einen Vertreter einer Interessenvertretung oder einer Nichtregierungsorganisation, im Verfahren vor der Kommission vertreten zu lassen. Der Senat hat auf Antrag der von der Diskriminierung im Sinne des 2. Hauptstückes des I. Teiles betroffenen Person eine Vertreterin oder einen Vertreter einer von dieser Person namhaft gemachten Nichtregierungsorganisation als Auskunftsperson gemäß § 24 Abs. 4a beizuziehen.
+(5) Ein Antrag an die Kommission ist nur binnen sechs Monaten ab Kenntnis der behaupteten Diskriminierung oder Verletzung des Frauenförderungsgebotes zulässig. Abweichend davon ist ein Antrag wegen einer Verletzung des Diskriminierungsverbotes nach §§ 8 und 8a binnen eines Jahres zulässig.
+(6) Sobald ein Verfahren bei der Kommission anhängig ist, hat die oder der Vorsitzende des befassten Senates hievon binnen zwei Wochen zu benachrichtigen:
+- 1. die Antragstellerin oder den Antragsteller,
+- 2. die Vertreterin oder den Vertreter des Dienstgebers, die oder der der Diskriminierung beschuldigt wird.
+(7) Der befasste Senat hat sein Gutachten innerhalb von sechs Monaten ab Einlangen des Antrages bei der Kommission
+- 1. der Antragstellerin oder dem Antragsteller und
+- 2. der Leiterin oder dem Leiter des zuständigen Ressorts zu erstatten.
+(8) Ist der befasste Senat der Auffassung, dass eine Verletzung des Gleichbehandlungsgebotes oder des Frauenförderungsgebotes vorliegt, so hat er
+- 1. der zuständigen Leiterin oder dem zuständigen Leiter des Ressorts schriftlich einen Vorschlag zur Verwirklichung der Gleichbehandlung zu übermitteln und
+- 2. sie oder ihn aufzufordern,
+  - a) die Diskriminierung zu beenden und
+  - b) die für die Verletzung des Gebotes verantwortliche Bundesbedienstete oder den für die Verletzung des Gebotes verantwortlichen Bundesbediensteten nach den dienst- oder disziplinarrechtlichen Vorschriften zu verfolgen.
+(9) Betreffen die Vorschläge nach Abs. 7 eine Verletzung des Gleichbehandlungsgebotes oder des Frauenförderungsgebotes nach dem
+1. Hauptstück des I. Teiles dieses Bundesgesetzes und kommt die Leiterin oder der Leiter des Ressorts diesen Vorschlägen nicht innerhalb von zwei Monaten nach, ist dieser Umstand in den dem Nationalrat vorzulegenden Bericht über die Tätigkeit der Kommission nach § 11a aufzunehmen.
+(10) Der befasste Senat hat Gutachten im Sinne des Abs. 1, sofern keine Rückschlüsse auf Einzelfälle gezogen werden können, im vollen Wortlaut, jedoch in anonymisierter Form, auf der Homepage des Bundesministeriums für Gesundheit und Frauen kostenlos zu veröffentlichen.
+
 ## § 24
 <!-- {"label":"§ 24","id":"NOR40052856","since":"2004-07-01","amended_by":"BGBl. I Nr. 65/2004"} -->
 
@@ -465,16 +501,16 @@ Zusammensetzung der Senate
 <!-- {"label":"§ 25","id":"NOR40066921","since":"2004-07-01","amended_by":"BGBl. I Nr. 82/2005"} -->
 
 Verfahren vor der Gleichbehandlungskommission
-§ 25. (1) Auf das Verfahren vor der Kommission sind die §§ 6 Abs. 1, 7, 13, 14 bis 16 sowie 18 bis 22, 32, 33, 45 und 46 AVG, BGBl. Nr. 51/1991, anzuwenden.
-(2) Die §§ 45 und 46 AVG sind jedoch mit der Maßgabe anzuwenden, daß eine Antragstellerin oder ein Antragsteller, der eine ihr oder ihm zugefügte Diskriminierung nach den §§ 3 bis 7, 46 und 47 oder eine Verletzung des Frauenförderungsgebotes nach den §§ 40 und 42 bis 44 behauptet, diesen Umstand lediglich glaubhaft zu machen hat. Die Vertreterin oder der Vertreter des Dienstgebers hat in diesem Fall darzulegen, daß
-- 1. nicht auf das Geschlecht bezogene Gründe für die unterschiedliche Behandlung maßgebend waren oder
-- 2. das Geschlecht unverzichtbare Voraussetzung für die Personalmaßnahme war oder ist.
-(3) Jede Vertreterin und jeder Vertreter des Dienstgebers ist verpflichtet, der Kommission die für die Durchführung ihrer Aufgaben erforderlichen Auskünfte zu erteilen.
-(4) Soweit keine Verpflichtung zur Amtsverschwiegenheit entgegensteht, ist der Kommission die Einsicht und Abschriftnahme (Ablichtung) in die für die Entscheidung des konkreten Falles notwendigen Bewerbungsunterlagen, Akten oder Aktenteile zu gestatten, deren Kenntnis für die Entscheidung des konkreten Falles erforderlich ist.
+§ 25. (1) Auf das Verfahren vor den Senaten der Kommission sind die §§ 6 Abs. 1, 7, 13, 14 bis 16 sowie 18 bis 22, 32, 33, 45 und 46 AVG, BGBl. Nr. 51/1991, anzuwenden. Für die Beiziehung von Dolmetschern und Übersetzern gelten die Bestimmungen der §§ 39a, 52 Abs. 3 und 4 sowie 53 AVG, wobei die Kosten von Amts wegen zu tragen sind.
+(2) Die §§ 45 und 46 AVG sind jedoch mit der Maßgabe anzuwenden, dass eine Antragstellerin oder ein Antragsteller, der eine ihr oder ihm zugefügte Diskriminierung nach den §§ 4, 4a, 6 bis 8a, 13 Abs. 1 und 14 bis 16 oder eine Verletzung des Frauenförderungsgebotes nach den §§ 11 und 11b bis 11d behauptet, diesen Umstand lediglich glaubhaft zu machen hat. Die Vertreterin oder der Vertreter des Dienstgebers hat darzulegen, dass
+- 1. bei Berufung auf § 4 oder § 13 Abs. 1 bei Abwägung aller Umstände eine höhere Wahrscheinlichkeit dafür spricht, dass ein anderes von ihr oder ihm glaubhaft gemachtes Motiv für die unterschiedliche Behandlung ausschlaggebend war oder das andere Geschlecht unverzichtbare Voraussetzung für die auszuübende Tätigkeit ist oder ein Rechtfertigungsgrund im Sinne des § 13b vorliegt,
+- 2. bei Berufung auf § 8, § 8a oder § 16 bei Abwägung aller Umstände eine höhere Wahrscheinlichkeit dafür spricht, dass die von ihr oder ihm glaubhaft gemachten Tatsachen der Wahrheit entsprechen.
+(3) Jede Vertreterin und jeder Vertreter des Dienstgebers ist verpflichtet, dem befassten Senat der Kommission die für die Durchführung ihrer Aufgaben erforderlichen Auskünfte zu erteilen.
+(4) Soweit keine Verpflichtung zur Amtsverschwiegenheit entgegensteht, ist den Senaten der Kommission die Einsicht und Abschriftnahme (Ablichtung) in die für die Entscheidung des konkreten Falles notwendigen Bewerbungsunterlagen, Akten oder Aktenteile zu gestatten, deren Kenntnis für die Entscheidung des konkreten Falles erforderlich ist.
 (5) Von der Akteneinsicht ausgenommen sind Aktenbestandteile, soweit deren Einsichtnahme durch die Kommission
 - 1. eine Schädigung berechtigter Interessen einer Dienstnehmerin oder eines Dienstnehmers oder eine Gefährdung der Aufgaben der Behörde herbeiführen oder
 - 2. den Zweck des Verfahrens beeinträchtigen würde.
-(6) Die Einsichtnahme in einen Personalakt ist nur mit Zustimmung der oder des betroffenen Bediensteten zulässig. Über personenbezogene Daten hat jedes Mitglied der Kommission gegenüber jedermann Stillschweigen zu bewahren.
+(6) Die Einsichtnahme in einen Personalakt ist nur mit Zustimmung der oder des betroffenen Bediensteten zulässig. Über personenbezogene Daten hat jedes Mitglied eines Senates der Kommission gegenüber jedermann Stillschweigen zu bewahren.
 
 ## § 26
 <!-- {"label":"§ 26","id":"NOR40052858","since":"2004-07-01","amended_by":"BGBl. I Nr. 65/2004"} -->
@@ -728,26 +764,21 @@ tritt.
 ## § 47
 <!-- {"label":"§ 47","id":"NOR40066924","since":"2004-07-01","amended_by":"BGBl. I Nr. 82/2005"} -->
 
-Diskriminierungsverbot im Zusammenhang mit einem Studium
-§ 47. (1) Studienwerberinnen, Studienwerber und Studierende an Universitäten dürfen im Zusammenhang mit ihrem Studium, insbesondere bei
-- 1. der Zulassung zum ordentlichen oder außerordentlichen Studium,
-- 2. dem Zugang zu Lehrveranstaltungen mit einer beschränkten Teilnehmerzahl,
-- 3. der Anmeldung zu Prüfungen,
-- 4. der Durchführung von Lehrveranstaltungen oder Prüfungen,
-- 5. der Beurteilung des Studienerfolges,
-- 6. der Festlegung des Themas und der Betreuung der Diplomarbeit oder Dissertation und
-- 7. der Einräumung der Möglichkeit zur Benützung der facheinschlägigen Lehr- und Forschungseinrichtungen der Universität
-nicht unmittelbar oder mittelbar auf Grund des Geschlechtes diskriminiert werden. § 2 Abs. 6 und § 4 sind anzuwenden.
-(2) Eine Diskriminierung auf Grund des Geschlechtes gemäß Abs. 1 liegt auch vor, wenn Studienwerberinnen, Studienwerber oder Studierende im Zusammenhang mit ihrem Studium
-- 1. durch eine Vertreterin oder einen Vertreter jener Universität, an der eine Zulassung zum Studium besteht, sexuell belästigt werden oder
-- 2. durch Dritte sexuell belästigt werden oder
-- 3. durch Dritte sexuell belästigt werden und die Vertreterin oder der Vertreter der Universität es schuldhaft unterläßt, eine angemessene Abhilfe zu schaffen.
-(3) Sexuelle Belästigung liegt vor, wenn ein der sexuellen Sphäre zugehöriges Verhalten gesetzt wird,
-- 1. das die Würde einer Person beeinträchtigt,
-- 2. das für die betroffene Person unerwünscht, unangebracht oder anstößig ist und
-  - 3. a) das ein einschüchterndes, feindseliges oder demütigendes Studienumfeld für die betroffene Person schafft oder
-  - b) bei dem der Umstand, daß die betroffene Person ein der sexuellen Sphäre zugehöriges Verhalten seitens einer Vertreterin oder eines Vertreters der Universität zurückweist oder duldet, ausdrücklich oder stillschweigend zur Grundlage einer Entscheidung mit Auswirkungen auf den Zugang dieser Person zum Studium, auf den Studienerfolg oder den Studienfortgang an dieser Universität gemacht wird.
-(4) § 46 Abs. 4 bis 7 ist auf Diskriminierungen gemäß Abs. 1 und 2 anzuwenden.
+Inkrafttreten
+§ 47. (1) Dieses Bundesgesetz tritt mit dem der Kundmachung im Bundesgesetzblatt folgenden Tag, § 21 mit 1. März 1993 in Kraft.
+(2) Dieses Bundesgesetz ist auf Sachverhalte anzuwenden, die nach dem der Kundmachung im Bundesgesetzblatt folgenden Tag verwirklicht wurden.
+(3) Die Überschrift nach § 49 im Inhaltsverzeichnis, § 2 Abs. 3a, § 4 erster Satz, § 18 Abs. 1, § 19 Abs. 1 erster Satz, § 20 Z 6, § 21 Abs. 2 Z 4, § 23 Abs. 4, § 32 Abs. 2 Z 2, § 41 Abs. 2, § 53 Abs. 1 und § 53 Abs. 4 in der Fassung des Bundesgesetzes BGBl. Nr. 16/1994 treten mit 1. Jänner 1994 in Kraft.
+(4) § 20 Z 6, § 23 Abs. 2 Z 5, § 27 Abs. 7 und § 28 Abs. 2 Z 2 in der Fassung des Bundesgesetzes BGBl. Nr. 43/1995 treten mit 1. Jänner 1995 in Kraft.
+(5) § 26 Abs. 8 und § 37 Abs. 6 in der Fassung des Bundesgesetzes BGBl. Nr. 522/1995 treten mit 1. Jänner 1995 in Kraft.
+(6) § 2 Abs. 3a in der Fassung des Bundesgesetzes BGBl. Nr. 375/1996 tritt mit 1. Mai 1996 in Kraft.
+(7) § 1 Abs. 1 Z 3 und 3a, § 2 Abs. 5 und § 39 Abs. 1 Z 2 lit. d in der Fassung des Bundesgesetzes BGBl. I Nr. 30/1998 treten mit 1. Jänner 1998 in Kraft.
+(8) Das Inhaltsverzeichnis, § 6, § 7 Abs. 1, § 9, § 10, § 14, § 15, § 18 Abs. 2, § 20 Z 6, § 21 Abs. 2 bis 4 und 6, § 23 Abs. 8, § 25 Abs. 3, § 27 Abs. 4, § 29 Abs. 2 Z 4 und Abs. 3, § 31 Abs. 2, § 34 Abs. 1, § 37 Abs. 4 bis 9, § 40 Abs. 2, § 41 Abs. 1 und 3 zweiter Satz, § 42, § 43, die Überschriften vor § 46, § 46 samt Überschrift, § 47 samt Überschrift, die Überschrift 7. Teil in der Fassung des Bundesgesetzes BGBl. I Nr. 132/1999 und die §§ 48 bis 52 sowie die Aufhebung des § 2 Abs. 3a, des § 29 Abs. 2 Z 5 und der §§ 46 bis 48, 50 und 51 samt Überschriften durch das Bundesgesetz BGBl. I Nr. 132/1999 treten mit 1. Jänner 2000 in Kraft.
+(9) § 21 Abs. 1, Abs. 2 Z 1 und 3 und Abs. 4 bis 6, § 24 Abs. 7, § 32 Abs. 1 und 4 und § 50 Abs. 1, 2 und 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 94/2000 treten mit 1. April 2000 in Kraft.
+(10) § 18 Abs. 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 142/2000 tritt mit 1. Jänner 2002 in Kraft.
+(11) In der Fassung des Bundesgesetzes BGBl. I Nr. 87/2001 treten in Kraft:
+- 1. das Inhaltsverzeichnis und die §§ 42 bis 44 samt Überschriften mit 1. September 2001,
+- 2. § 46 Abs. 1 mit 30. September 2001.
+(12) Das Inhaltsverzeichnis, der Titel, §§ 1 bis § 23a, § 24 Abs. 1 bis 4a, 6 und 7, §§ 25 bis 36, die Überschriften vor § 37, § 37 Abs. 5 und §§ 38 bis 48 sowie die Aufhebung des § 37 Abs. 6 bis 9 in der Fassung des Bundesgesetzes BGBl. I Nr. 65/2004 treten mit 1. Juli 2004 in Kraft.
 
 ## § 48
 <!-- {"label":"§ 48","id":"NOR40052880","since":"2004-07-01","amended_by":"BGBl. I Nr. 65/2004"} -->
