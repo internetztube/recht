@@ -719,19 +719,33 @@ Artikel IV
 (5) (Anm.: Aufgehoben durch Art. VII Z 4 des Bundesgesetzes BGBl. Nr. 307/1981)
 
 ## Art. 5
-<!-- {"label":"Art. 5","id":"NOR12161132","since":"1961-07-01"} -->
+<!-- {"label":"Art. 5","id":"NOR12161372","since":"1983-09-01"} -->
 
-**Artikel V**
-**(Anm.: aus BGBl. Nr. 165/1961, zu § 22, BGBl. Nr. 86/1948)**
-(1) Die Bestimmungen der auf Grund des § 22 des Vertragsbedienstetengesetzes 1948 in der bisher geltenden Fassung erlassenen Reisegebührenvorschrift 1955, BGBl. Nr. 113, bleiben als Bundesgesetz in Geltung. Sie treten in dem Zeitpunkt außer Kraft, in dem entsprechende, auf Grund des § 22 des Vertragsbedienstetengesetzes 1948 in der Fassung des Artikels I Z 15 dieses Bundesgesetzes im Verordnungsweg erlassene Regelungen Geltung erlangen.
-(2) (Anm.: Gegenstandslos)
+Artikel V
+(1) (Anm.: Zu den §§ 40 und 43 des Vertragsbedienstetengesetzes 1948, BGBl. Nr. 86) Die Einstufung eines unter den Anwendungsbereich des Vertragsbedienstetengesetzes 1948, BGBl. Nr. 86, fallenden Religionslehrers in die Entlohnungsgruppe l 2b 1 ist frühestens mit Wirkung vom 1. September 1983 zulässig, wenn dieser Religionslehrer die gemäß § 40 Abs. 2 oder § 43 Abs. 2 des Vertragsbedienstetengesetzes 1948 auch auf Vertragslehrer der Entlohnungsgruppe l 2b 1 anzuwendenden Erfordernisse der Anlage 1 zum BDG 1979 ausschließlich nach Z 26.2 lit. b dieser Anlage erfüllt.
+(2) (Anm.: Zu § 41 des Vertragsbedienstetengesetzes 1948, BGBl. Nr. 86) Wird ein im Abs. 1 angeführter Religionslehrer des Entlohnungsschemas I L in die Entlohnungsgruppe l 2b 1 eingestuft, so gebührt ihm abweichend vom § 41 des Vertragsbedienstetengesetzes 1948
+- 1. für die Zeit vom 1. September 1983 bis zum 30. April 1984 das für seine Entlohnungsstufe maßgebende Monatsentgelt der Entlohnungsgruppe l 2b 1, vermindert um 60 vH des Unterschiedsbetrages zwischen dem für ihn in der Entlohnungsgruppe l 2b 1 vorgesehenen Monatsentgelt und dem Monatsentgelt, das in der gleichen Entlohnungsstufe der Entlohnungsgruppe l 3 vorgesehen ist;
+- 2. für den Zeitraum vom 1. Mai 1984 bis zum 31. Dezember 1984 das für seine Entlohnungsstufe vorgesehene Monatsentgelt der Entlohnungsgruppe l 2b 1, vermindert um 30 vH des Unterschiedsbetrages zwischen dem für ihn in der Entlohnungsgruppe l 2b 1 vorgesehenen Monatsentgelt und dem Monatsentgelt, das in der gleichen Entlohnungsstufe der Entlohnungsgruppe l 3 vorgesehen ist.
+(3) (Anm.: Zu § 44 des Vertragsbedienstetengesetzes 1948, BGBl. Nr. 86) Wird ein im Abs. 1 angeführter Religionslehrer des Entlohnungsschemas II L in die Entlohnungsgruppe l 2b 1 eingestuft, so gebührt ihm abweichend vom § 44 des Vertragsbedienstetengesetzes 1948 für jede Jahreswochenstunde
+- 1. für die Zeit vom 1. September 1983 bis zum 30. April 1984 die für die Entlohnungsgruppe l 2b 1 vorgesehene Jahresentlohnung, vermindert um 60 vH des Unterschiedsbetrages zwischen der für die Entlohnungsgruppe l 2b 1 vorgesehenen Jahresentlohnung und der Jahresentlohnung, die für die Entlohnungsgruppe l 3 vorgesehen ist;
+- 2. für die Zeit vom 1. Mai 1984 bis zum 31. Dezember 1984 die für die Entlohnungsgruppe l 2b 1 vorgesehene Jahresentlohnung, vermindert um 30 vH des Unterschiedsbetrages zwischen der für die Entlohnungsgruppe l 2b 1 vorgesehenen Jahresentlohnung und der Jahresentlohnung, die für die Entlohnungsgruppe l 3 vorgesehen ist.
 
 ## Art. 6
-<!-- {"label":"Art. 6","id":"NOR12161334","since":"1981-07-01"} -->
+<!-- {"label":"Art. 6","id":"NOR12161373","since":"1983-09-01"} -->
 
-**Artikel VI**
-**(Anm.: aus BGBl. Nr. 307/1981, zu den §§ 13 und 40 Abs. 2, BGBl. Nr. 86/1948)**
-Die §§ 186 bis 188, 193 Abs. 2 und 198 des Beamten-Dienstrechtsgesetzes 1979, BGBl. Nr. 333, sind auf die entsprechenden Vertragsbediensteten des Entlohnungsschemas II und auf die entsprechenden Vertragslehrer sinngemäß anzuwenden.
+Artikel VI
+(1) (Anm.: Zu den §§ 40, 41, 43 und 44 des Vertragsbedienstetengesetzes 1948, BGBl. Nr. 86) Sind die Beträge, die sich gemäß Art. V Abs. 2 und 3 für die monatlichen Bezüge ergeben, nicht durch volle Schillingbeträge teilbar, so sind Restbeträge von weniger als 50 g zu vernachlässigen und Restbeträge von 50 g und mehr auf volle Schillingbeträge aufzurunden.
+(2) (Anm.: Zu § 44a des Vertragsbedienstetengesetzes 1948, BGBl. Nr. 86) Abs. 1 und Art. VII der 39. Gehaltsgesetz-Novelle, BGBl. Nr. 350/1982, sind auf die im § 44a Abs. 1 bis 7 des Vertragsbedienstetengesetzes 1948 angeführten Dienstzulagen mit der Maßgabe anzuwenden, daß Restbeträge von weniger als 5 g zu vernachlässigen und Restbeträge von 5 g und mehr auf den nächsthöheren, durch 10 g teilbaren Betrag aufzurunden sind.
+(3) (Anm.: Zu § 15 Abs. 8 des Vertragsbedienstetengesetzes 1948, BGBl. Nr. 86) Auf Überstellungen gemäß Art. VI Abs. 2 der 39. Gehaltsgesetz-Novelle und auf Überstellungen gemäß Art. V Abs. 2 dieses Bundesgesetzes ist § 15 Abs. 8 des Vertragsbedienstetengesetzes 1948 mit der Maßgabe anzuwenden, daß sich die Ausschlußbestimmung des letzten Satzes nicht auf die im § 58 Abs. 5 und 6, § 59 Abs. 7 und § 60 Abs. 3 des Gehaltsgesetzes 1956 angeführten und gemäß § 41 Abs. 2 des Vertragsbedienstetengesetzes 1948 auch für Vertragslehrer vorgesehenen Dienstzulagen bezieht.
+(4) (Anm.: Zu § 44a des Vertragsbedienstetengesetzes 1948, BGBl. Nr. 86) Wird ein Vertragslehrer des Entlohnungsschemas II gemäß Art. VI Abs. 1 der 39. Gehaltsgesetz-Novelle oder gemäß Art. V Abs. 1 dieses Bundesgesetzes in die Entlohnungsgruppe l 2b 1 eingestuft und hat er Anspruch auf eine Dienstzulage nach § 44a Abs. 5 des Vertragsbedienstetengesetzes 1948, so gebührt ihm, solange die Jahresentlohnung in der Entlohnungsgruppe l 2b 1 (einschließlich der Dienstzulagen gemäß § 44a Abs. 1, 2 und 5 des Vertragsbedienstetengesetzes 1948) unter der Jahresentlohnung in der Entlohnungsgruppe l 3 (einschließlich der gemäß § 44a Abs. 1, 2 und 5 des Vertragsbedienstetengesetzes 1948 für die betreffende Art der Verwendung vorgesehenen Dienstzulage) liegt, eine Ergänzungszulage im Ausmaß des Unterschiedsbetrages.
+(5) (Anm.: Zu § 41 Abs. 2 des Vertragsbedienstetengesetzes 1948, BGBl. Nr. 86) Auf die Berechnung einer allfälligen Dienstzulage nach § 59 Abs. 13 des Gehaltsgesetzes 1956, die gemäß § 41 Abs. 2 des Vertragsbedienstetengesetzes 1948 auch für Vertragslehrer vorgesehen ist, sind die im Art. VI der 39. Gehaltsgesetz-Novelle und die im Art. V dieses Bundesgesetzes vorgesehenen Verminderungen des Monatsentgeltes nicht anzuwenden.
+
+## Art. 7
+<!-- {"label":"Art. 7","id":"NOR12161344","since":"1983-09-01"} -->
+
+Artikel VII
+(Anm.: Zu den §§ 40, 41, 43 und 44 des Vertragsbedienstetengesetzes 1948, BGBl. Nr. 86)
+Sind die Beträge, die sich gemäß ... Art. VI Abs. 2 und 3 für die monatlichen Bezüge ergeben, nicht durch volle Schillingbeträge teilbar, so sind Restbeträge von weniger als 50 g zu vernachlässigen und Restbeträge von 50 g und mehr auf volle Schillingbeträge aufzurunden.
 
 ## Art. 10
 <!-- {"label":"Art. 10","id":"NOR12161340","since":"1981-09-01"} -->
