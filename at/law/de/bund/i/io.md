@@ -2587,6 +2587,17 @@ setzt voraus, dass sie für Österreich in einem Verfahren nach den §§82 bis 8
 **Bekanntmachungen und Registereintragungen**
 §242. Auf ausländische Insolvenzverfahren, deren Wirkungen nach §240 anzuerkennen sind, sind die §§218 und 219 entsprechend anzuwenden. Der die Bekanntmachung oder Eintragung begehrende Verwalter hat das Vorliegen der Anerkennungsvoraussetzung nach §240 Abs.1 Z1 durch eine öffentliche Urkunde nachzuweisen. Behauptet der Schuldner, dass die Voraussetzungen für eine Anerkennung nicht gegeben sind, so entscheidet das in §63 bezeichnete Gericht.
 
+## § 243
+<!-- {"label":"§ 243","id":"NOR40121824","since":"2003-04-19","amended_by":"BGBl. I Nr. 29/2010"} -->
+
+**Drittes Hauptstück**
+**Sonderbestimmungen für Kreditinstitute und Versicherungsunternehmen**
+**Erster Abschnitt**
+**Grenzüberschreitende österreichische Insolvenzverfahren**
+**Anwendungsbereich**
+§ 243. (1) §§ 244 und 246 bis 251 sind auf Kreditinstitute, die in einem Vertragsstaat des Europäischen Wirtschaftsraums (EWR-Staat) gemäß Art. 4 bis 11 der Richtlinie 2000/12/EG, und Versicherungsunternehmen, die in einem EWR-Staat gemäß Art. 6 der Richtlinie 73/239/EWG oder Art. 4 der Richtlinie 2002/83/EG zugelassen wurden, anzuwenden.
+(2) Auf Kreditinstitute und Versicherungsunternehmen mit Sitz außerhalb des EWR sind §§ 244 bis 251 dann anzuwenden, wenn in zumindest einem EWR-Staat eine Zweigstelle oder eine Zweigniederlassung besteht.
+
 ## § 244
 <!-- {"label":"§ 244","id":"NOR40041888","since":"2003-04-19","amended_by":"BGBl. I Nr. 36/2003"} -->
 
