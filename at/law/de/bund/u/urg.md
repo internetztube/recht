@@ -1,0 +1,250 @@
+---
+title: "Unternehmensreorganisationsgesetz"
+short: "URG"
+type: "bundesgesetze"
+first_published: "BGBl. I Nr. 114/1997"
+source_id: "10003479"
+country: "at"
+level: "bund"
+language: "de"
+language_status: "official"
+---
+
+# Unternehmensreorganisationsgesetz
+
+## § 1
+<!-- {"label":"§ 1","id":"NOR12039428","since":"1997-10-01"} -->
+
+**1. Abschnitt**
+**Anwendungsbereich**
+**Unternehmensreorganisation**
+§ 1. (1) Bedarf ein Unternehmen der Reorganisation, so kann der Unternehmer, sofern er nicht insolvent ist, die Einleitung eines Reorganisationsverfahrens beantragen.
+(2) Reorganisation ist eine nach betriebswirtschaftlichen Grundsätzen durchgeführte Maßnahme zur Verbesserung der Vermögens-, Finanz- und Ertragslage eines im Bestand gefährdeten Unternehmens, die dessen nachhaltige Weiterführung ermöglicht.
+(3) Reorganisationsbedarf ist insbesondere bei einer vorausschauend feststellbaren wesentlichen und nachhaltigen Verschlechterung der Eigenmittelquote anzunehmen.
+
+## § 2
+<!-- {"label":"§ 2","id":"NOR12039429","since":"1997-10-01"} -->
+
+**Ausnahmen**
+§ 2. Dieses Bundesgesetz ist auf Kreditinstitute, Pensionskassen, Versicherungsunternehmen und Wertpapierunternehmen nicht anzuwenden.
+
+## § 3
+<!-- {"label":"§ 3","id":"NOR12039430","since":"1997-10-01"} -->
+
+**2. Abschnitt**
+**Reorganisationsverfahren**
+**Zuständigkeit**
+§ 3. Für das Reorganisationsverfahren ist der Gerichtshof erster Instanz zuständig, in dessen Sprengel das Unternehmen betrieben wird, für den Bereich des Landesgerichts für Zivilrechtssachen Wien das Handelsgericht Wien.
+
+## § 4
+<!-- {"label":"§ 4","id":"NOR12039431","since":"1997-10-01"} -->
+
+**Antrag**
+§ 4. (1) Der Unternehmer hat im Antrag auf Einleitung des Reorganisationsverfahrens zu erklären, daß er nicht insolvent ist und das Unternehmen der Reorganisation bedarf.
+(2) Der Unternehmer hat durch Urkunden, etwa die Jahresabschlüsse für die letzten drei Jahre, andere Unterlagen des Rechnungswesens oder das Gutachten eines Wirtschaftsfachmanns, glaubhaft zu machen, daß das Unternehmen der Reorganisation bedarf.
+(3) Der Unternehmer kann dem Antrag auch den Reorganisationsplan beilegen.
+
+## § 5
+<!-- {"label":"§ 5","id":"NOR12039432","since":"1997-10-01"} -->
+
+**Einleitung des Verfahrens**
+§ 5. (1) Hat der Unternehmer den Reorganisationsbedarf glaubhaft gemacht und ist er nicht offenkundig insolvent, so hat das Gericht das Reorganisationsverfahren einzuleiten. Zugleich hat das Gericht nach Anhörung des Unternehmers, aber ohne an dessen Vorschläge gebunden zu sein, einen Reorganisationsprüfer zu bestellen und zur Deckung dessen Ansprüche (§ 15) dem Unternehmer den Erlag eines Kostenvorschusses aufzutragen.
+(2) Hat der Unternehmer dem Antrag nicht auch einen Reorganisationsplan beigelegt, so hat ihm das Gericht dessen Vorlage binnen 60 Tagen aufzutragen. Das Gericht kann diese Frist auf begründeten Antrag des Unternehmers um längstens 30 Tage verlängern; gegen die Abweisung dieses Antrags ist kein Rechtsmittel zulässig.
+(3) Der Beschluß auf Einleitung des Reorganisationsverfahrens ist dem Unternehmer und dem Reorganisationsprüfer zuzustellen. Die Einleitung des Verfahrens ist nicht öffentlich bekanntzumachen.
+
+## § 6
+<!-- {"label":"§ 6","id":"NOR12039433","since":"1997-10-01"} -->
+
+**Inhalt des Reorganisationsplans**
+§ 6. Im Reorganisationsplan sind die Ursachen des Reorganisationsbedarfs sowie jene Maßnahmen, die zur Verbesserung der Vermögens-, Finanz- und Ertragslage geplant sind, und deren Erfolgsaussichten darzustellen. Insbesondere hat sich der Reorganisationsplan mit einem allenfalls erforderlichen Reorganisationskredit und den Auswirkungen der geplanten Maßnahmen auf die Arbeitnehmer des Unternehmens auseinanderzusetzen sowie die für die Durchführung der Reorganisation vorgesehene Frist (Reorganisationszeitraum), die tunlichst zwei Jahre nicht übersteigen soll, anzugeben.
+
+## § 7
+<!-- {"label":"§ 7","id":"NOR12039434","since":"1997-10-01"} -->
+
+**Vorlage des Reorganisationsplans**
+§ 7. Der Unternehmer hat den Reorganisationsplan fristgerecht dem Gericht und dem Reorganisationsprüfer vorzulegen. Dabei hat er die Zustimmung der in den Reorganisationsplan einbezogenen Personen zu den sie jeweils betreffenden Maßnahmen nachzuweisen. Im Zweifel ist anzunehmen, daß diese Zustimmung unter der Bedingung der Aufhebung des Verfahrens (§ 12) erteilt worden ist.
+
+## § 8
+<!-- {"label":"§ 8","id":"NOR12039435","since":"1997-10-01"} -->
+
+**Auswahl des Reorganisationsprüfers**
+§ 8. (1) Zum Reorganisationsprüfer ist eine unbescholtene, verläßliche und geschäftskundige Person zu bestellen. Sie muß ausreichende Fachkenntnisse des Wirtschaftsrechts oder der Betriebswirtschaft haben oder eine erfahrene Persönlichkeit des Wirtschaftslebens sein.
+(2) Der Reorganisationsprüfer darf kein naher Angehöriger (§ 32 KO) des Unternehmers sein. Er muß von diesem und von den Gläubigern unabhängig und darf kein Konkurrent des Unternehmers sein.
+(3) Zum Reorganisationsprüfer kann auch eine juristische Person bestellt werden. Sie hat dem Gericht bekanntzugeben, wer sie bei der Besorgung der Aufgaben des Reorganisationsprüfers vertritt.
+
+## § 9
+<!-- {"label":"§ 9","id":"NOR12039436","since":"1997-10-01"} -->
+
+**Enthebung des Reorganisationsprüfers**
+§ 9. Das Gericht kann den Reorganisationsprüfer von Amts wegen oder auf Antrag aus wichtigen Gründen entheben.
+
+## § 10
+<!-- {"label":"§ 10","id":"NOR12039437","since":"1997-10-01"} -->
+
+**Aufgaben des Reorganisationsprüfers**
+§ 10. (1) Der Reorganisationsprüfer hat sich unverzüglich über die Vermögens-, Finanz- und Ertragslage des Unternehmens sowie über alle sonstigen für die geplante Reorganisation maßgebenden Umstände zu informieren. Er hat längstens innerhalb von 30 Tagen ab seiner Bestellung dem Gericht zu berichten, ob der Unternehmer insolvent ist.
+(2) Der Reorganisationsprüfer hat auch in jedem weiterem Stadium des Verfahrens zu beobachten, ob Insolvenz eintritt. Nimmt er wahr, daß der Unternehmer insolvent ist, so hat er dies unverzüglich dem Gericht, dem Unternehmer, den ihm bekannten Vertragspartnern von Überbrückungsmaßnahmen sowie allen in den Reorganisationsplan einbezogenen Personen mitzuteilen.
+(3) Der Reorganisationsprüfer hat innerhalb von 30 Tagen nach Erhalt des Reorganisationsplans dem Gericht ein Gutachten über die Zweckmäßigkeit der geplanten Reorganisationsmaßnahmen und deren Erfolgsaussichten vorzulegen. Je eine Ausfertigung des Gutachtens hat er dem Unternehmer und allen in den Reorganisationsplan einbezogenen Personen zu übersenden.
+
+## § 11
+<!-- {"label":"§ 11","id":"NOR12039438","since":"1997-10-01"} -->
+
+**Auskunftspflicht des Unternehmers**
+§ 11. Der Unternehmer ist verpflichtet, dem Reorganisationsprüfer alle zur Wahrnehmung seiner Aufgaben erforderlichen Auskünfte zu erteilen und ihm Einsicht in sämtliche hiefür erforderlichen Unterlagen zu gewähren.
+
+## § 12
+<!-- {"label":"§ 12","id":"NOR12039439","since":"1997-10-01"} -->
+
+**Aufhebung des Verfahrens**
+§ 12. (1) Das Gericht hat das Reorganisationsverfahren aufzuheben, wenn der Reorganisationsprüfer in seinem Gutachten zu dem Ergebnis gelangt, daß der Reorganisationsplan zweckmäßig ist und gute Aussichten auf dessen Verwirklichung bestehen.
+(2) Der Beschluß ist dem Unternehmer zuzustellen. Je eine Ausfertigung ist den in den Reorganisationsplan einbezogenen Personen zu übersenden.
+
+## § 13
+<!-- {"label":"§ 13","id":"NOR12039440","since":"1997-10-01"} -->
+
+**Einstellung des Verfahrens**
+§ 13. (1) Das Gericht hat das Reorganisationsverfahren einzustellen, wenn
+- 1. der Unternehmer insolvent ist oder
+- 2. der Unternehmer den Reorganisationsplan nicht rechtzeitig vorlegt oder
+- 3. der Unternehmer den Kostenvorschuß für die Ansprüche des Reorganisationsprüfers nicht rechtzeitig erlegt oder
+- 4. der Unternehmer seine Mitwirkungspflichten verletzt oder
+- 5. der Reorganisationsprüfer in seinem Gutachten nicht zu dem Ergebnis gelangt, daß der Reorganisationsplan zweckmäßig ist und gute Aussichten auf dessen Verwirklichung bestehen.
+(2) Der Beschluß ist dem Unternehmer zuzustellen. Je eine Ausfertigung ist den in den Reorganisationsplan einbezogenen Personen zu übersenden.
+(3) Vor Fassung des Beschlusses nach Abs. 1 Z 1 ist der Unternehmer anzuhören. Der Beschluß hat eine Belehrung über die Pflicht des Unternehmers nach § 69 Abs. 2 KO sowie über die Abwendung des Konkurses durch einen Ausgleichsantrag und über dessen Wesen zu enthalten. Je eine Ausfertigung ist samt dem Bericht des Reorganisationsprüfers auch den bevorrechteten Gläubigerschutzverbänden zu übersenden.
+
+## § 14
+<!-- {"label":"§ 14","id":"NOR12039441","since":"1997-10-01"} -->
+
+**Durchführung des Reorganisationsplans**
+§ 14. (1) Der Unternehmer hat während des Reorganisationszeitraums den in den Reorganisationsplan einbezogenen Personen halbjährlich über die Lage des Unternehmens und den Stand der Reorganisation sowie unverzüglich dann zu berichten, wenn sich die für die Durchführung des Reorganisationsplans maßgeblichen Umstände ändern.
+(2) Hat nach dem Reorganisationsplan der Reorganisationsprüfer die Durchführung der Reorganisation zu überwachen, so obliegt diesem die Berichtspflicht. In diesem Fall hat der Reorganisationsprüfer auch zu beobachten, ob der Unternehmer insolvent wird, und gegebenenfalls den Eintritt der Insolvenz dem Unternehmer, den ihm bekannten Vertragspartnern von Überbrückungsmaßnahmen, allen in den Reorganisationsplan einbezogenen Personen sowie den bevorrechteten Gläubigerschutzverbänden mitzuteilen.
+
+## § 15
+<!-- {"label":"§ 15","id":"NOR12039442","since":"1997-10-01"} -->
+
+**Ansprüche des Reorganisationsprüfers**
+§ 15. (1) Der Reorganisationsprüfer hat an den Unternehmer Anspruch auf Ersatz seiner Auslagen und auf Entlohnung für seine Mühewaltung. Er hat diese Ansprüche mit der Vorlage des Gutachtens (§ 10 Abs. 3) und, wenn er die Durchführung des Reorganisationsplans überwacht, für diese Tätigkeit nach jeweils drei Monaten beim Gericht anzumelden.
+(2) Nimmt der Reorganisationsprüfer wahr, daß seine Ansprüche die Höhe des erlegten Kostenvorschusses voraussichtlich erheblich übersteigen werden, so hat er das Gericht hierauf unverzüglich hinzuweisen. Das Gericht hat hierauf dem Unternehmer den ergänzenden Erlag eines Kostenvorschusses aufzutragen.
+(3) Das Gericht hat über die Ansprüche des Reorganisationsprüfers nach Anhörung des Unternehmers zu entscheiden. Soweit die Ansprüche nicht durch den Kostenvorschuß gedeckt sind, hat das Gericht durch einen vollstreckbaren Beschluß dem Unternehmer die Zahlung an den Reorganisationsprüfer aufzutragen. Vereinbarungen des Reorganisationsprüfers mit dem Unternehmer oder den in den Reorganisationsplan einbezogenen Personen über die Höhe der Ansprüche sind ungültig.
+(4) Hat der Reorganisationsprüfer aus seinem Verschulden das Gutachten nicht fristgerecht vorgelegt oder so mangelhaft abgefaßt, daß eine Ergänzung erforderlich ist, oder ist er nicht seiner Pflicht nach Abs. 2 nachgekommen, so kann das Gericht die Entlohnung unter Bedachtnahme auf das den Reorganisationsprüfer treffende Verschulden und das Ausmaß der Verzögerung mindern.
+
+## § 16
+<!-- {"label":"§ 16","id":"NOR12039443","since":"1997-10-01"} -->
+
+**Anspruch der bevorrechteten Gläubigerschutzverbände**
+§ 16. Die bevorrechteten Gläubigerschutzverbände haben an den Unternehmer Anspruch auf Ersatz ihrer Auslagen, die sie für die Vorbereitung des Reorganisationsplans zum Vorteil aller Gläubiger aufgewendet haben, wenn sie vom Unternehmer zu diesem Zweck beigezogen worden sind. Sie haben diesen Anspruch innerhalb von vier Monaten nach Einleitung des Reorganisationsverfahrens beim Gericht anzumelden. Dieses hat über den Anspruch der bevorrechteten Gläubigerschutzverbände nach Anhörung des Unternehmers zu entscheiden. Es hat durch einen vollstreckbaren Beschluß dem Unternehmer die Zahlung an die bevorrechteten Gläubigerschutzverbände aufzutragen.
+
+## § 17
+<!-- {"label":"§ 17","id":"NOR12039444","since":"1997-10-01"} -->
+
+**Anwendung der Konkursordnung und der Zivilprozeßordnung**
+§ 17. Soweit in diesem Bundesgesetz nichts anderes angeordnet ist, sind auf das Verfahren die allgemeinen Verfahrensbestimmungen der Konkursordnung, ausgenommen § 172 Abs. 3 Satz 4, sowie die Zivilprozeßordnung sinngemäß anzuwenden.
+
+## § 18
+<!-- {"label":"§ 18","id":"NOR12039445","since":"1997-10-01"} -->
+
+**3. Abschnitt**
+**Wirkungen des Verfahrens**
+**Anfechtungsfristen**
+§ 18. Die für die Anfechtung nach der Konkursordnung vom Tag der Konkurseröffnung zu berechnenden Fristen werden um die Dauer des Reorganisationsverfahrens verlängert, wenn es während der Anfechtungsfrist eingestellt worden ist.
+
+## § 19
+<!-- {"label":"§ 19","id":"NOR12039446","since":"1997-10-01"} -->
+
+**Verträge**
+§ 19. Die Vereinbarung eines Rücktrittsrechts, der Vertragsauflösung oder der Fälligkeit eines zugezählten Kredits für den Fall der Einleitung eines Reorganisationsverfahrens ist unzulässig.
+
+## § 20
+<!-- {"label":"§ 20","id":"NOR12039447","since":"1997-10-01"} -->
+
+**Anfechtbarkeit von Überbrückungs- und Reorganisationsmaßnahmen**
+§ 20. (1) Überbrückungsmaßnahmen sind Rechtshandlungen während des Verfahrens zur Aufrechterhaltung des gewöhnlichen Geschäftsbetriebs, Reorganisationsmaßnahmen Rechtshandlungen, die im Reorganisationsplan, auf Grund dessen das Verfahren aufgehoben worden ist, beschrieben sind und während des Verfahrens, binnen 30 Tagen nach dessen Aufhebung oder danach, solange ein Reorganisationsprüfer bestellt ist, vorgenommen werden.
+(2) Überbrückungsmaßnahmen, denen der Reorganisationsprüfer zugestimmt hat, und Reorganisationsmaßnahmen können nach §§ 28, 30 und 31 KO nur auf Grund von Umständen angefochten werden, die dem Reorganisationsprüfer nicht bekannt gewesen sind. Die Anfechtung setzt überdies voraus, daß der Anfechtungsgegner die Benachteiligung eines anderen Gläubigers bzw. seine Begünstigung und die entsprechende Absicht des Gemeinschuldners bzw. die Zahlungsunfähigkeit gekannt hat. Gleiches gilt für Befriedigungen und Sicherstellungen von Forderungen aus den genannten Maßnahmen, solange ein Reorganisationsprüfer bestellt war.
+(3) Überbrückungsmaßnahmen, die für die ersten 30 Tage nach Einleitung des Verfahrens ohne Zustimmung des Reorganisationsprüfers vorgenommen werden, können nicht deshalb nach der Konkursordnung angefochten werden, weil der Anfechtungsgegner die Zahlungsunfähigkeit kennen mußte. Gleiches gilt für Befriedigungen und Sicherstellungen von Forderungen aus diesen Maßnahmen, solange ein Reorganisationsprüfer bestellt war.
+
+## § 21
+<!-- {"label":"§ 21","id":"NOR12039458","since":"1997-10-01"} -->
+
+**Eigenkapitalersetzende Gesellschafterleistungen**
+§ 21. Reorganisationsmaßnahmen unterliegen nicht den Regeln des Eigenkapitalersatzrechts.
+
+## § 22
+<!-- {"label":"§ 22","id":"NOR12039448","since":"1997-10-01"} -->
+
+**4. Abschnitt**
+**Haftungsbestimmungen**
+**Voraussetzungen der Haftung**
+§ 22. (1) Wird über das Vermögen einer prüfpflichtigen juristischen Person, die ein Unternehmen betreibt, der Konkurs oder der Anschlußkonkurs eröffnet, so haften die Mitglieder des vertretungsbefugten Organs gegenüber der juristischen Person zur ungeteilten Hand, jedoch je Person nur bis zu einer Million Schilling, für die durch die Konkursmasse nicht gedeckten Verbindlichkeiten, wenn sie innerhalb der letzten zwei Jahre vor dem Konkurs- oder Ausgleichsantrag
+- 1. einen Bericht des Abschlußprüfers erhalten haben, wonach die Eigenmittelquote (§ 23) weniger als 8% und die fiktive Schuldentilgungsdauer (§ 24) mehr als 15 Jahre beträgt (Vermutung des Reorganisationsbedarfs), und nicht unverzüglich ein Reorganisationsverfahren beantragt oder nicht gehörig fortgesetzt haben oder
+- 2. einen Jahresabschluß nicht oder nicht rechtzeitig aufgestellt oder nicht unverzüglich den Abschlußprüfer mit dessen Prüfung beauftragt haben.
+(2) Abs. 1 gilt auch für Personengesellschaften des Handelsrechts, bei denen kein persönlich haftender Gesellschafter mit Vertretungsbefugnis eine natürliche Person ist. Es haften die Mitglieder des vertretungsbefugten Organs des persönlich haftenden Gesellschafters mit Vertretungsbefugnis.
+(3) Die Haftung besteht bei einem Gesamtvertretungsorgan nur für jene Mitglieder, die die Einleitung eines Reorganisationsverfahrens abgelehnt haben.
+(4) Sonstige Schadenersatzansprüche nach anderen Gesetzen bleiben unberührt.
+
+## § 23
+<!-- {"label":"§ 23","id":"NOR12039449","since":"1997-10-01"} -->
+
+**Eigenmittelquote**
+§ 23. Eigenmittelquote im Sinne dieses Gesetzes ist der Prozentsatz, der sich aus dem Verhältnis zwischen dem Eigenkapital (§ 224 Abs. 3 A HGB) und den unversteuerten Rücklagen (§ 224 Abs. 3 B HGB) einerseits sowie den Posten des Gesamtkapitals (§ 224 Abs. 3 HGB), vermindert um die nach § 225 Abs. 6 HGB von den Vorräten absetzbaren Anzahlungen andererseits, ergibt.
+
+## § 24
+<!-- {"label":"§ 24","id":"NOR12039450","since":"1997-10-01"} -->
+
+**Fiktive Schuldentilgungsdauer**
+§ 24. (1) Zur Errechnung der fiktiven Schuldentilgungsdauer sind die in der Bilanz ausgewiesenen Rückstellungen (§ 224 Abs. 3 C HGB) und Verbindlichkeiten (§ 224 Abs. 3 D HGB), vermindert um die im Unternehmen verfügbaren Aktiva nach § 224 Abs. 2 B III Z 2 und B IV HGB und die nach § 225 Abs. 6 HGB von den Vorräten absetzbaren Anzahlungen, durch den Mittelüberschuß aus der gewöhnlichen Geschäftstätigkeit zu dividieren.
+(2) Zur Ermittlung des Mittelüberschusses aus der gewöhnlichen Geschäftstätigkeit sind vom Ergebnis der gewöhnlichen Geschäftstätigkeit
+- 1. die auf die gewöhnliche Geschäftstätigkeit entfallenden Steuern vom Einkommen abzuziehen,
+- 2. die Abschreibungen auf das Anlagevermögen und Verluste aus dem Abgang von Anlagevermögen hinzuzuzählen und die Zuschreibungen zum Anlagevermögen und Gewinne aus dem Abgang von Anlagevermögen abzuziehen und
+- 3. die Veränderung der langfristigen Rückstellungen zu berücksichtigen.
+
+## § 25
+<!-- {"label":"§ 25","id":"NOR12039451","since":"1997-10-01"} -->
+
+**Haftung des Aufsichtsrats und der Gesellschafterversammlung**
+§ 25. Hat ein Mitglied des vertretungsbefugten Organs die Einleitung des Reorganisationsverfahrens vorgeschlagen, aber nicht die dafür notwendige Zustimmung des Aufsichtsrats bzw. der Gesellschafterversammlung erhalten oder wurde ihm wirksam die Weisung erteilt, das Verfahren nicht einzuleiten, so haftet es nicht. In diesem Fall haften die Mitglieder des Organs, die gegen die Einleitung gestimmt oder die die Weisung erteilt haben, zur ungeteilten Hand nach § 22 Abs. 1 in dem sich aus dieser Bestimmung ergebenden Gesamtumfang, jedoch je Person nur bis zu einer Million Schilling.
+
+## § 26
+<!-- {"label":"§ 26","id":"NOR12039452","since":"1997-10-01"} -->
+
+**Nichteintritt der Haftung**
+§ 26. (1) Die Haftung tritt nicht ein, wenn die Mitglieder des vertretungsbefugten Organs unverzüglich nach Erhalt des Berichtes des Abschlußprüfers über das Vorliegen der Voraussetzungen für die Vermutung eines Reorganisationsbedarfs (§ 22 Abs. 1 Z 1) ein Gutachten eines Wirtschaftstreuhänders, der zur Prüfung des Jahresabschlusses der juristischen Person befugt ist, eingeholt haben und dieses einen Reorganisationsbedarf verneint hat.
+(2) Das Gutachten des Wirtschaftstreuhänders hat insbesondere darauf einzugehen,
+- 1. ob die Fortbestandsprognose positiv ist,
+- 2. ob der Bestand des Unternehmens gefährdet ist,
+- 3. auf Grund welcher Umstände trotz Vorliegens der Kennzahlen nach § 22 Abs. 1 Z 1 kein Reorganisationsbedarf besteht,
+- 4. ob stille Reserven vorhanden sind und
+- 5. ob gesellschaftsrechtliche Beschlüsse, wie über eine Kapitalerhöhung, gefaßt worden sind oder ein Verlustabdeckungsvertrag abgeschlossen worden ist.
+(3) Die Haftung tritt weiters nicht ein, wenn innerhalb der Zweijahresfrist des § 22 Abs. 1 der mit der Prüfung eines weiteren Jahresabschlusses beauftragte Abschlußprüfer keinen weiteren Bericht über das Vorliegen der Voraussetzungen für die Vermutung eines Reorganisationsbedarfs erstattet.
+
+## § 27
+<!-- {"label":"§ 27","id":"NOR12039453","since":"1997-10-01"} -->
+
+**Entfall der Haftung**
+§ 27. Die Haftung entfällt, wenn bewiesen wird, daß die Insolvenz aus anderen Gründen als wegen der Unterlassung der Reorganisation eingetreten ist.
+
+## § 28
+<!-- {"label":"§ 28","id":"NOR12039454","since":"1997-10-01"} -->
+
+**Geltendmachung der Haftung**
+§ 28. (1) Der Anspruch nach § 22 und nach § 25 kann nur vom Masseverwalter für die Konkursmasse geltend gemacht werden.
+(2) Die juristische Person kann auf den Anspruch nicht verzichten. Gegen den Anspruch kann nicht mit Forderungen an die juristische Person aufgerechnet werden.
+
+## § 29
+<!-- {"label":"§ 29","id":"NOR12039455","since":"1997-10-01"} -->
+
+**5. Abschnitt**
+**Schlußbestimmungen**
+**Verweisungen**
+§ 29. Soweit in diesem Bundesgesetz auf Bestimmungen anderer Bundesgesetze verwiesen wird, sind diese in ihrer jeweils geltenden Fassung anzuwenden.
+
+## § 30
+<!-- {"label":"§ 30","id":"NOR12039456","since":"1997-10-01"} -->
+
+**Inkrafttreten**
+§ 30. Dieses Bundesgesetz tritt mit 1. Oktober 1997 in Kraft.
+
+## § 31
+<!-- {"label":"§ 31","id":"NOR12039457","since":"1997-10-01"} -->
+
+**Vollziehung**
+§ 31. Mit der Vollziehung dieses Bundesgesetzes ist der Bundesminister für Justiz betraut.
