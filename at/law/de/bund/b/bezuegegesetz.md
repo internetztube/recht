@@ -21,10 +21,13 @@ Artikel I
 (2) Außer den Bezügen gebühren den in Abs. 1 genannten obersten Organen des Bundes Sonderzahlungen.
 
 ## Art. 1 § 2
-<!-- {"label":"Art. 1 § 2","id":"NOR12012950","since":"1989-07-22","amended_by":"BGBl. Nr. 344/1989"} -->
+<!-- {"label":"Art. 1 § 2","id":"NOR12013327","since":"1990-12-01","amended_by":"BGBl. Nr. 731/1990"} -->
 
-§ 2. (1) Die Bezüge sind im voraus am Anfang eines jeden Monates, und zwar beginnend mit dem Monat, in dem die Angelobung geleistet wird, auszuzahlen. Im ersten Monat gebühren jedoch lediglich die entsprechenden Bezügeteile für den Zeitraum zwischen der Angelobung und dem Monatsende.
-(2) Mit dem Ausscheiden aus der Funktion erlischt der Bezugsanspruch.
+§ 2. (1) Die Bezüge gebühren vom Tag der Angelobung bis zum Tag des Ausscheidens aus der Funktion.
+(2) Im Monat der Angelobung gebühren lediglich die Bezügeteile für den Zeitraum ab dem Tag der Angelobung bis zum Monatsende. Im Monat des Ausscheidens aus der Funktion gebühren lediglich die Bezügeteile für den Zeitraum vom Monatsbeginn bis zum Tag des Ausscheidens aus der Funktion.
+(3) Scheidet ein im § 1 angeführtes oberstes Organ durch Tod aus seiner Funktion aus, gebührt der Bezug jedoch bis zum Ende des betreffenden Monats.
+(4) Die Bezüge sind im voraus am Anfang eines jeden Monats auszuzahlen. § 7 des Gehaltsgesetzes 1956, BGBl. Nr. 54, ist anzuwenden.
+(5) Die Abs. 2 bis 4 sind auch auf Amtszulagen, Auslagenersätze, Entfernungszulagen und Entschädigungen für nicht in Anspruch genommene Dienstwohnungen und Dienstwagen anzuwenden.
 
 ## Art. 2
 <!-- {"label":"Art. 2","id":"NOR12160007","since":"1983-02-01"} -->
@@ -55,18 +58,19 @@ Auf ehemalige Mitglieder des Nationalrates und des Bundesrates, die vor dem 1. F
 § 6. Der Anfangsbezug des Bundeskanzlers, des Vizekanzlers, eines Bundesministers, eines Landeshauptmannes und des Präsidenten des Rechnungshofes beträgt 200 vH, der eines Staatssekretärs, eines Mitgliedes der Volksanwaltschaft und des Vizepräsidenten des Rechnungshofes 180 vH des Anfangsbezuges eines Mitgliedes des Nationalrates.
 
 ## Art. 2 § 7
-<!-- {"label":"Art. 2 § 7","id":"NOR12007554","since":"1981-08-01","amended_by":"BGBl. Nr. 351/1981"} -->
+<!-- {"label":"Art. 2 § 7","id":"NOR12013328","since":"1990-12-01","amended_by":"BGBl. Nr. 731/1990"} -->
 
 § 7. (1) Die Mitglieder des Nationalrates rücken nach jeweils zwei Jahren in die nächsthöhere Gehaltsstufe der Dienstklasse IX vor. Ebenso erhöhen sich auch die Bezüge der anderen im § 1 Abs. 1 erwähnten obersten Organe - mit Ausnahme des Bundespräsidenten - entsprechend.
 (2) Zeiten, die als Bundespräsident, als Mitglied der Bundesregierung, als Staatssekretär, als Mitglied der Volksanwaltschaft, als Landeshauptmann, als Mitglied einer Landesregierung, als Präsident oder Vizepräsident des Rechnungshofes zurückgelegt wurden, sind zur Gänze für die Vorrückung in höhere Bezüge anzurechnen.
 (3) Zeiten, die als Mitglied des Nationalrates, des Bundesrates oder eines Landtages zurückgelegt wurden, sind den Organen im Sinne des Abs. 2 zu einem Drittel für die Vorrückung in höhere Bezüge anzurechnen.
 (4) Zeiten, die als Mitglied des Nationalrates oder eines Landtages zurückgelegt wurden, sind den Mitgliedern des Bundesrates, Zeiten, die als Mitglied des Bundesrates oder eines Landtages zurückgelegt wurden, sind den Mitgliedern des Nationalrates zur Gänze für die Vorrückung in höhere Bezüge anzurechnen.
+(5) Eine mehrfache Berücksichtigung desselben Zeitraumes ist bei der Anrechnung für die Vorrückung in höhere Bezüge unzulässig.
 
 ## Art. 2 § 8
-<!-- {"label":"Art. 2 § 8","id":"NOR12007555","since":"1981-01-01","amended_by":"BGBl. Nr. 545/1980"} -->
+<!-- {"label":"Art. 2 § 8","id":"NOR12013329","since":"1990-12-01","amended_by":"BGBl. Nr. 731/1990"} -->
 
 § 8. (1) Der Bezug der Präsidenten des Nationalrates, des Vorsitzenden des Bundesrates und seiner Stellvertreter erhöht sich für die Dauer ihrer Amtstätigkeit um eine Amtszulage, die 90 vH des ihnen gebührenden Bezuges (§§ 3, 4 und 7) beträgt; der Bezug der Obmänner der Klubs (im Falle der Bestellung eines geschäftsführenden Klubobmannes jedoch nur der Bezug dieses geschäftsführenden Klubobmannes) erhöht sich für die Dauer ihrer Amtstätigkeit um eine Amtszulage, die 66 vH des ihnen gebührenden Bezuges (§§ 3, 4 und 7) beträgt.
-(2) Die Amtszulage gebührt den Präsidenten des Nationalrates von dem Monat an, in dem sie gewählt werden, dem Vorsitzenden des Bundesrates und seinen Stellvertretern von dem Monat an, in dem ihre Berufung zum Vorsitzenden oder ihre Wahl zu Stellvertretern erfolgt, den Obmännern der Klubs von dem Monat ihrer Bestellung an.
+(2) Die Amtszulage gebührt den Präsidenten des Nationalrates, dem Vorsitzenden des Bundesrates und seinen Stellvertretern sowie den Obmännern der Klubs von dem Tag an, an dem ihre Funktion beginnt. Der Anspruch auf Amtszulage endet mit dem Tag des Ausscheidens aus der betreffenden Funktion.
 
 ## Art. 2 § 9
 <!-- {"label":"Art. 2 § 9","id":"NOR12007556","since":"1981-08-01","amended_by":"BGBl. Nr. 351/1981"} -->
@@ -88,16 +92,17 @@ Auf ehemalige Mitglieder des Nationalrates und des Bundesrates, die vor dem 1. F
 § 11. Für die Ermittlung der Höhe der Sonderzahlung gilt § 3 Abs. 3 des Gehaltsgesetzes 1956, BGBl. Nr. 54, sinngemäß.
 
 ## Art. 2 § 12
-<!-- {"label":"Art. 2 § 12","id":"NOR12007559","since":"1983-02-01","amended_by":"BGBl. Nr. 51/1983"} -->
+<!-- {"label":"Art. 2 § 12","id":"NOR12013330","since":"1990-12-01","amended_by":"BGBl. Nr. 731/1990"} -->
 
 § 12. (1) Die obersten Organe haben einen monatlichen Pensionsbeitrag sowie einen Pensionsbeitrag von jeder Sonderzahlung zu entrichten.
 (2) Der monatliche Pensionsbeitrag beträgt für die Mitglieder des Nationalrates und des Bundesrates 13 vH, für die übrigen im § 1 Abs. 1 genannten Organe 16 vH des Bezuges und der Sonderzahlungen.
 (3) Werden als Mitglied eines Landtages verbrachte Zeiten gemäß § 25 Abs. 2 lit. b eingerechnet, so ist nachträglich ein Beitrag zu leisten. Dieser beträgt
-- a) für Zeiten vom 1. Jänner 1955 bis 31. Dezember 1977 5 v. H.,
-- b) für Zeiten vom 1. Jänner 1978 bis 31. Dezember 1978 5,5 v. H.,
-- c) für Zeiten vom 1. Jänner 1979 bis 31. Dezember 1979 6 v. H.,
-- d) für Zeiten vom 1. Jänner 1980 bis 31. Dezember 1980 6,5 v. H.,
-- e) für Zeiten vom 1. Jänner 1981 an 7 v. H.
+- 1. für Zeiten vom 1. Jänner 1955 bis 31. Dezember 1977 5%,
+- 2. für Zeiten vom 1. Jänner 1978 bis 31. Dezember 1978 5,5%,
+- 3. für Zeiten vom 1. Jänner 1979 bis 31. Dezember 1979 6%,
+- 4. für Zeiten vom 1. Jänner 1980 bis 31. Dezember 1980 6,5%,
+- 5. für Zeiten vom 1. Jänner 1981 bis 30. November 1990 7%,
+- 6. für Zeiten vom 1. Dezember 1990 an 13%
 der während dieser Zeiten als Mitglied des Landtages erhaltenen Entschädigung samt Sonderzahlungen.
 
 ## Art. 2 § 13
@@ -123,10 +128,10 @@ der während dieser Zeiten als Mitglied des Landtages erhaltenen Entschädigung 
 - 5. Die Summe der Fortzahlungen der Bezüge und die der einmaligen Entschädigungen darf insgesamt jedoch nicht den im Abs. 1 erster Satz angeführten höchsten Betrag der Fortzahlung übersteigen.
 
 ## Art. 3 § 15
-<!-- {"label":"Art. 3 § 15","id":"NOR12007562","since":"1972-07-01"} -->
+<!-- {"label":"Art. 3 § 15","id":"NOR12013331","since":"1990-12-01","amended_by":"BGBl. Nr. 731/1990"} -->
 
 Artikel III
-§ 15. Für die in diesem Bundesgesetz geregelten Bezüge gilt - unbeschadet der Bestimmung des § 2 Abs. 1 und 2 - auch der Monat als ganzer, in den der Beginn oder das Ende der Amtswirksamkeit fällt.
+§ 15. Für die in diesem Bundesgesetz geregelten Bezüge gilt auch der Monat als ganzer, in den der Beginn oder das Ende der Amtswirksamkeit fällt. Dies gilt jedoch nicht für die Anwendung des § 2 (ausgenommen Abs. 3) und des § 8 Abs. 2.
 
 ## Art. 3 § 16
 <!-- {"label":"Art. 3 § 16","id":"NOR12013287","since":"1990-09-01","amended_by":"BGBl. Nr. 446/1990"} -->
@@ -210,12 +215,6 @@ zu erhöhen.
 <!-- {"label":"Art. 3 § 21","id":"NOR12007568","since":"1972-07-01"} -->
 
 § 21. Die Bezugsberechtigten dürfen auf die ihnen nach Abschnitt I dieses Bundesgesetzes zukommenden Bezüge und sonstigen Gebühren nicht verzichten.
-
-## Art. 3 § 22
-<!-- {"label":"Art. 3 § 22","id":"NOR12007569","since":"1972-07-01"} -->
-
-§ 22. (1) Die in den Art. I und II dieses Bundesgesetzes geregelten Bezüge und sonstigen Gebühren sind exekutionsfrei.
-(2) Dies gilt auch für Entschädigungen und sonstige Gebühren von Mitgliedern einer Landesregierung oder des Wiener Stadtsenates, wenn unter sinngemäßer Anwendung der Bestimmunen der Artikel I und II und unter Einbeziehung eines Bezuges gemäß den §§ 3 und 4 sowie einer Entschädigung für das Mitglied eines Landtages (des Wiener Gemeinderates) der Bezug des Landeshauptmannes (Bürgermeisters der Stadt Wien) nicht den Bezug eines Bundesministers, der eines Landeshauptmannstellvertreters (Vizebürgermeisters der Stadt Wien) nicht den Bezug eines Staatssekretärs oder der eines sonstigen Mitgliedes der Landesregierung (des Wiener Stadtsenates) nicht den Betrag von 90 v. H. des Bezuges eines Staatssekretärs überschreitet.
 
 ## Art. 3 § 23
 <!-- {"label":"Art. 3 § 23","id":"NOR12007570","since":"1985-01-01","amended_by":"BGBl. Nr. 489/1984"} -->
