@@ -1202,41 +1202,58 @@ Artikel 127a. (1) Der Kontrolle durch den Rechnungshof unterliegt die Gebarung d
 Artikel 128. Die näheren Bestimmungen über die Einrichtung und Tätigkeit des Rechnungshofes werden durch Bundesgesetz getroffen.
 
 ## Art. 129
-<!-- {"label":"Art. 129","id":"NOR12003564","since":"1946-12-25","amended_by":"BGBl. Nr. 211/1946"} -->
+<!-- {"label":"Art. 129","id":"NOR12012638","since":"1991-01-01","amended_by":"BGBl. Nr. 685/1988"} -->
 
 Sechstes Hauptstück.
 Garantien der Verfassung und Verwaltung.
-A. Verwaltungsgerichtshof.
-Artikel 129. Zur Sicherung der Gesetzmäßigkeit der gesamten öffentlichen Verwaltung ist der Verwaltungsgerichtshof in Wien berufen.
+Artikel 129. Zur Sicherung der Gesetzmäßigkeit der gesamten öffentlichen Verwaltung sind die unabhängigen Verwaltungssenate in den Ländern und der Verwaltungsgerichtshof in Wien berufen.
+
+## Art. 129a
+<!-- {"label":"Art. 129a","id":"NOR12012639","since":"1991-01-01","amended_by":"BGBl. Nr. 685/1988"} -->
+
+A. Unabhängige Verwaltungssenate in den Ländern
+Artikel 129a. (1) Die unabhängigen Verwaltungssenate erkennen nach Erschöpfung des administrativen Instanzenzuges, sofern ein solcher in Betracht kommt,
+- 1. in Verfahren wegen Verwaltungsübertretungen, ausgenommen Finanzstrafsachen des Bundes,
+- 2. über Beschwerden von Personen, die behaupten, durch die Ausübung unmittelbarer verwaltungsbehördlicher Befehls- und Zwangsgewalt in ihren Rechten verletzt zu sein, ausgenommen in Finanzstrafsachen des Bundes,
+- 3. in sonstigen Angelegenheiten, die ihnen durch die die einzelnen Gebiete der Verwaltung regelnden Bundes- oder Landesgesetze zugewiesen werden,
+- 4. über Beschwerden wegen Verletzung der Entscheidungspflicht in Angelegenheiten der Z 1, soweit es sich um Privatanklagesachen oder um das landesgesetzliche Abgabenstrafrecht handelt, und der Z 3.
+(2) Es kann gesetzlich vorgesehen werden, daß die Entscheidungen in erster Instanz unmittelbar beim unabhängigen Verwaltungssenat angefochten werden können. In den Angelegenheiten der mittelbaren Bundesverwaltung sowie der Art. 11 und 12 dürfen derartige Bundesgesetze nur mit Zustimmung der beteiligten Länder kundgemacht werden.
+(3) Art. 89 gilt sinngemäß auch für die unabhängigen Verwaltungssenate.
+
+## Art. 129b
+<!-- {"label":"Art. 129b","id":"NOR12012640","since":"1991-01-01","amended_by":"BGBl. Nr. 685/1988"} -->
+
+Artikel 129b. (1) Die unabhängigen Verwaltungssenate bestehen aus einem Vorsitzenden, einem Stellvertretenden Vorsitzenden und der erforderlichen Zahl von sonstigen Mitgliedern. Ihre Mitglieder werden von der Landesregierung für mindestens sechs Jahre ernannt. Wenigstens der vierte Teil der Mitglieder soll aus Berufsstellungen im Bund entnommen werden.
+(2) Die Mitglieder der unabhängigen Verwaltungssenate sind bei Besorgung der ihnen nach den Art. 129a und 129b zukommenden Aufgaben an keine Weisungen gebunden. Die Geschäfte sind auf die Mitglieder der unabhängigen Verwaltungssenate für die landesgesetzlich bestimmte Zeit im voraus zu verteilen; eine nach dieser Einteilung einem Mitglied eines unabhängigen Verwaltungssenates zufallende Sache darf ihm nur im Falle der Behinderung durch Verfügung des Vorsitzenden abgenommen werden.
+(3) Vor Ablauf der Bestellungsdauer dürfen die Mitglieder der unabhängigen Verwaltungssenate nur in den gesetzlich bestimmten Fällen und nur auf Beschluß des unabhängigen Verwaltungssenates ihres Amtes enthoben werden.
+(4) Die Mitglieder der unabhängigen Verwaltungssenate müssen rechtskundig sein. Sie dürfen für die Dauer ihres Amtes keine Tätigkeit ausüben, die Zweifel an der unabhängigen Ausübung ihres Amtes hervorrufen könnte.
+(5) Nach dem das Verfahren vor den unabhängigen Verwaltungssenaten regelnden Bundesgesetz entscheiden diese Behörden durch mehrere oder durch einzelne Mitglieder.
+(6) Die Organisation der unabhängigen Verwaltungssenate sowie das Dienstrecht ihrer Mitglieder werden durch Landesgesetze, das Verfahren durch Bundesgesetz geregelt.
 
 ## Art. 130
-<!-- {"label":"Art. 130","id":"NOR12008239","since":"1976-07-01","amended_by":"BGBl. Nr. 302/1975"} -->
+<!-- {"label":"Art. 130","id":"NOR12012641","since":"1991-01-01","amended_by":"BGBl. Nr. 685/1988"} -->
 
+B. Verwaltungsgerichtshof
 Artikel 130. (1) Der Verwaltungsgerichtshof erkennt über Beschwerden, womit
-- a) Rechtswidrigkeit von Bescheiden der Verwaltungsbehörden,
-- b) Rechtswidrigkeit der Ausübung unmittelbarer behördlicher Befehls- und Zwangsgewalt gegen eine bestimmte Person oder
-- c) Verletzung der Entscheidungspflicht der Verwaltungsbehörden
-behauptet wird. Der Verwaltungsgerichtshof erkennt außerdem über Beschwerden gegen Weisungen gemäß Artikel 81a Abs. 4.
+- a) Rechtswidrigkeit von Bescheiden der Verwaltungsbehörden einschließlich der unabhängigen Verwaltungssenate oder
+- b) Verletzung der Entscheidungspflicht der Verwaltungsbehörden einschließlich der unabhängigen Verwaltungssenate
+behauptet wird. Der Verwaltungsgerichtshof erkennt außerdem über Beschwerden gegen Weisungen gemäß Art. 81a Abs. 4.
 (2) Rechtswidrigkeit liegt nicht vor, soweit die Gesetzgebung von einer bindenden Regelung des Verhaltens der Verwaltungsbehörde absieht und die Bestimmung dieses Verhaltens der Behörde selbst überläßt, die Behörde aber von diesem freien Ermessen im Sinne des Gesetzes Gebrauch gemacht hat.
 
 ## Art. 131
-<!-- {"label":"Art. 131","id":"NOR12008240","since":"1975-04-28","amended_by":"BGBl. Nr. 316/1975"} -->
+<!-- {"label":"Art. 131","id":"NOR12012642","since":"1991-01-01","amended_by":"BGBl. Nr. 685/1988"} -->
 
 Artikel 131. (1) Gegen den Bescheid einer Verwaltungsbehörde kann wegen Rechtswidrigkeit Beschwerde erheben:
 - 1. wer durch den Bescheid in seinen Rechten verletzt zu sein behauptet, nach Erschöpfung des Instanzenzuges;
 - 2. in den Angelegenheiten der Art. 11, 12, 14 Abs. 2 und 3 und 14a Abs. 3 und 4 sowie in jenen Angelegenheiten, in denen dem Bescheid eines Landes- oder Bezirksschulrates ein kollegialer Beschluß zugrunde liegt, der zuständige Bundesminister, soweit die Parteien den Bescheid im Instanzenzug nicht mehr anfechten können.
 - 3. in den Angelegenheiten des Artikels 15 Absatz 5 erster Satz die zuständige Landesregierung gegen Bescheide des zuständigen Bundesministers.
 (2) Unter welchen Voraussetzungen auch in anderen als den in Abs. (1) angeführten Fällen Beschwerden gegen Bescheide von Verwaltungsbehörden wegen Rechtswidrigkeit zulässig sind, wird in den die einzelnen Gebiete der Verwaltung regelnden Bundes- oder Landesgesetzen bestimmt.
-
-## Art. 131a
-<!-- {"label":"Art. 131a","id":"NOR12008241","since":"1976-07-01"} -->
-
-Art. 131a. Gegen die Ausübung unmittelbarer behördlicher Befehls- und Zwangsgewalt gegen eine bestimmte Person kann diese Person Beschwerde erheben, wenn sie durch die betreffende Maßnahme in ihren Rechten verletzt zu sein behauptet.
+(3) Der Verwaltungsgerichtshof kann die Behandlung einer Beschwerde gegen einen Bescheid eines unabhängigen Verwaltungssenates in einer Verwaltungsstrafsache durch Beschluß ablehnen, wenn nur eine geringe Geldstrafe verhängt wurde und die Entscheidung nicht von der Lösung einer Rechtsfrage abhängt, der grundsätzliche Bedeutung zukommt, insbesondere weil der unabhängige Verwaltungssenat von der Rechtsprechung des Verwaltungsgerichtshofes abweicht, eine solche Rechtsprechung fehlt oder die zu lösende Rechtsfrage in der bisherigen Rechtsprechung des Verwaltungsgerichtshofes nicht einheitlich beantwortet wird.
 
 ## Art. 132
-<!-- {"label":"Art. 132","id":"NOR12010832","since":"1984-08-01","amended_by":"BGBl. Nr. 296/1984"} -->
+<!-- {"label":"Art. 132","id":"NOR12012643","since":"1991-01-01","amended_by":"BGBl. Nr. 685/1988"} -->
 
-Artikel 132. Beschwerde wegen Verletzung der Entscheidungspflicht kann erheben, wer im Verwaltungsverfahren als Partei zur Geltendmachung der Entscheidungspflicht berechtigt war. In Verwaltungsstrafsachen ist eine Beschwerde wegen Verletzung der Entscheidungspflicht nicht zulässig; dies gilt nicht für Privatanklage- und für Finanzstrafsachen.
+Artikel 132. Beschwerde wegen Verletzung der Entscheidungspflicht durch Verwaltungsbehörden einschließlich der unabhängigen Verwaltungssenate kann erheben, wer im Verwaltungsverfahren als Partei zur Geltendmachung der Entscheidungspflicht berechtigt war. In Verwaltungsstrafsachen ist eine Beschwerde wegen Verletzung der Entscheidungspflicht nicht zulässig; dies gilt nicht für Privatanklage- und für Finanzstrafsachen.
 
 ## Art. 133
 <!-- {"label":"Art. 133","id":"NOR12007995","since":"1975-01-01","amended_by":"BGBl. Nr. 444/1974"} -->
@@ -1271,9 +1288,9 @@ Art. 135. (1) Der Verwaltungsgerichtshof erkennt in Senaten, die von der Vollver
 Art. 136. Die näheren Bestimmungen über Einrichtung, Aufgabenkreis und Verfahren des Verwaltungsgerichtshofes werden durch ein besonderes Bundesgesetz und auf Grund dieses durch eine von der Vollversammlung zu beschließende Geschäftsordnung geregelt.
 
 ## Art. 137
-<!-- {"label":"Art. 137","id":"NOR12003563","since":"1946-12-25","amended_by":"BGBl. Nr. 211/1946"} -->
+<!-- {"label":"Art. 137","id":"NOR12012644","since":"1991-01-01","amended_by":"BGBl. Nr. 685/1988"} -->
 
-B. Verfassungsgerichtshof
+C. Verfassungsgerichtshof
 Artikel 137. Der Verfassungsgerichtshof erkennt über vermögensrechtliche Ansprüche an den Bund, die Länder, die Bezirke, die Gemeinden und Gemeindeverbände, die weder im ordentlichen Rechtsweg auszutragen, noch durch Bescheid einer Verwaltungsbehörde zu erledigen sind.
 
 ## Art. 138
@@ -1292,9 +1309,9 @@ Artikel 138a. (1) Auf Antrag der Bundesregierung oder einer beteiligten Landesre
 (2) Wenn es in einer Vereinbarung im Sinne des Artikels 15a Absatz 2 vorgesehen ist, stellt der Verfassungsgerichtshof ferner auf Antrag einer beteiligten Landesregierung fest, ob eine solche Vereinbarung vorliegt und ob die aus einer solchen Vereinbarung folgenden Verpflichtungen, soweit es sich nicht um vermögensrechtliche Ansprüche handelt, erfüllt worden sind.
 
 ## Art. 139
-<!-- {"label":"Art. 139","id":"NOR12008237","since":"1976-07-01","amended_by":"BGBl. Nr. 302/1975"} -->
+<!-- {"label":"Art. 139","id":"NOR12012645","since":"1991-01-01","amended_by":"BGBl. Nr. 685/1988"} -->
 
-Artikel 139. (1) Der Verfassungsgerichtshof erkennt über Gesetzwidrigkeit von Verordnungen einer Bundes- oder Landesbehörde auf Antrag eines Gerichtes, sofern aber der Verfassungsgerichtshof eine solche Verordnung in einer anhängigen Rechtssache anzuwenden hätte, von Amts wegen. Er erkennt über Gesetzwidrigkeit von Verordnungen einer Landesbehörde auch auf Antrag der Bundesregierung und über Gesetzwidrigkeit von Verordnungen einer Bundesbehörde auch auf Antrag einer Landesregierung und über Gesetzwidrigkeit von Verordnungen einer Gemeindeaufsichtsbehörde nach Art. 119a Abs. 6 auch auf Antrag der betreffenden Gemeinde. Er erkennt ferner über die Gesetzwidrigkeit von Verordnungen auf Antrag einer Person, die unmittelbar durch diese Gesetzwidrigkeit in ihren Rechten verletzt zu sein behauptet, sofern die Verordnung ohne Fällung einer gerichtlichen Entscheidung oder ohne Erlassung eines Bescheides für diese Person wirksam geworden ist; für solche Anträge gilt Art. 89 Abs. 3 sinngemäß.
+Artikel 139. (1) Der Verfassungsgerichtshof erkennt über Gesetzwidrigkeit von Verordnungen einer Bundes- oder Landesbehörde auf Antrag eines Gerichtes oder eines unabhängigen Verwaltungssenates, sofern aber der Verfassungsgerichtshof eine solche Verordnung in einer anhängigen Rechtssache anzuwenden hätte, von Amts wegen. Er erkennt über Gesetzwidrigkeit von Verordnungen einer Landesbehörde auch auf Antrag der Bundesregierung und über Gesetzwidrigkeit von Verordnungen einer Bundesbehörde auch auf Antrag einer Landesregierung und über Gesetzwidrigkeit von Verordnungen einer Gemeindeaufsichtsbehörde nach Art. 119a Abs. 6 auch auf Antrag der betreffenden Gemeinde. Er erkennt ferner über die Gesetzwidrigkeit von Verordnungen auf Antrag einer Person, die unmittelbar durch diese Gesetzwidrigkeit in ihren Rechten verletzt zu sein behauptet, sofern die Verordnung ohne Fällung einer gerichtlichen Entscheidung oder ohne Erlassung eines Bescheides für diese Person wirksam geworden ist; für solche Anträge gilt Art. 89 Abs. 3 sinngemäß.
 (2) Wird in einer beim Verfassungsgerichtshof anhängigen Rechtssache, in der der Verfassungsgerichtshof eine Verordnung anzuwenden hat, die Partei klaglos gestellt, so ist ein bereits eingeleitetes Verfahren zur Prüfung der Gesetzmäßigkeit der Verordnung dennoch fortzusetzen.
 (3) Der Verfassungsgerichtshof darf eine Verordnung nur insoweit als gesetzwidrig aufheben, als ihre Aufhebung ausdrücklich beantragt wurde oder als sie der Verfassungsgerichtshof in der bei ihm anhängigen Rechtssache anzuwenden hätte. Gelangt der Verfassungsgerichtshof jedoch zur Auffassung, daß die ganze
 Verordnung
@@ -1312,9 +1329,9 @@ wurde, so hat er die ganze Verordnung als gesetzwidrig aufzuheben. Dies gilt nic
 Art. 139a. Der Verfassungsgerichtshof erkennt über die Frage, ob bei der Wiederverlautbarung einer Rechtsvorschrift die Grenzen der erteilten Ermächtigung überschritten wurden, auf Antrag eines Gerichtes; sofern aber die Wiederverlautbarung der Rechtsvorschrift die Voraussetzung eines Erkenntnisses des Verfassungsgerichtshofes selbst bildet, von Amts wegen; bei Rechtsvorschriften, die vom Bund wiederverlautbart wurden, auch auf Antrag einer Landesregierung, bei Rechtsvorschriften, die von einem Land wiederverlautbart wurden, auch auf Antrag der Bundesregierung. Er erkennt ferner über die Frage, ob bei der Wiederverlautbarung einer Rechtsvorschrift die Grenzen der erteilten Ermächtigung überschritten wurden, auf Antrag einer Person, die dadurch unmittelbar in ihren Rechten verletzt zu sein behauptet, sofern die wiederverlautbarte Rechtsvorschrift ohne Fällung einer gerichtlichen Entscheidung oder ohne Erlassung eines Bescheides für diese Person wirksam geworden ist. Art. 89 Abs. 2, 3 und 5 sowie Art. 139 Abs. 2 bis 6 sind sinngemäß anzuwenden.
 
 ## Art. 140
-<!-- {"label":"Art. 140","id":"NOR12012617","since":"1988-07-01","amended_by":"BGBl. Nr. 341/1988"} -->
+<!-- {"label":"Art. 140","id":"NOR12012646","since":"1991-01-01","amended_by":"BGBl. Nr. 685/1988"} -->
 
-Art. 140. (1) Der Verfassungsgerichtshof erkennt über Verfassungswidrigkeit eines Bundes- oder Landesgesetzes auf Antrag des Verwaltungsgerichtshofes, des Obersten Gerichtshofes oder eines zur Entscheidung in zweiter Instanz berufenen Gerichtes, sofern aber der Verfassungsgerichtshof ein solches Gesetz in einer anhängigen Rechtssache anzuwenden hätte, von Amts wegen. Er erkennt über Verfassungswidrigkeit von Landesgesetzen auch auf Antrag der Bundesregierung und über Verfassungswidrigkeit von Bundesgesetzen auch auf Antrag einer Landesregierung, eines Drittels der Mitglieder des Nationalrates oder eines Drittels der Mitglieder des Bundesrates. Durch Landesverfassungsgesetz kann bestimmt werden, daß ein solches Antragsrecht hinsichtlich der Verfassungswidrigkeit von Landesgesetzen auch einem Drittel der Mitglieder des Landtages zusteht. Der Verfassungsgerichtshof erkennt ferner über Verfassungswidrigkeit von Gesetzen auf Antrag einer Person, die unmittelbar durch diese Verfassungswidrigkeit in ihren Rechten verletzt zu sein behauptet, sofern das Gesetz ohne Fällung einer gerichtlichen Entscheidung oder ohne Erlassung eines Bescheides für diese Person wirksam geworden ist; für solche Anträge gilt Art. 89 Abs. 3 sinngemäß.
+Art. 140. (1) Der Verfassungsgerichtshof erkennt über Verfassungswidrigkeit eines Bundes- oder Landesgesetzes auf Antrag des Verwaltungsgerichtshofes, des Obersten Gerichtshofes, eines zur Entscheidung in zweiter Instanz berufenen Gerichtes oder eines unabhängigen Verwaltungssenates, sofern aber der Verfassungsgerichtshof ein solches Gesetz in einer anhängigen Rechtssache anzuwenden hätte, von Amts wegen. Er erkennt über Verfassungswidrigkeit von Landesgesetzen auch auf Antrag der Bundesregierung und über Verfassungswidrigkeit von Bundesgesetzen auch auf Antrag einer Landesregierung, eines Drittels der Mitglieder des Nationalrates oder eines Drittels der Mitglieder des Bundesrates. Durch Landesverfassungsgesetz kann bestimmt werden, daß ein solches Antragsrecht hinsichtlich der Verfassungswidrigkeit von Landesgesetzen auch einem Drittel der Mitglieder des Landtages zusteht. Der Verfassungsgerichtshof erkennt ferner über Verfassungswidrigkeit von Gesetzen auf Antrag einer Person, die unmittelbar durch diese Verfassungswidrigkeit in ihren Rechten verletzt zu sein behauptet, sofern das Gesetz ohne Fällung einer gerichtlichen Entscheidung oder ohne Erlassung eines Bescheides für diese Person wirksam geworden ist; für solche Anträge gilt Art. 89 Abs. 3 sinngemäß.
 (2) Wird in einer beim Verfassungsgerichtshof anhängigen Rechtssache, in der der Verfassungsgerichtshof ein Gesetz anzuwenden hat, die Partei klaglos gestellt, so ist ein bereits eingeleitetes Verfahren zur Prüfung der Verfassungsmäßigkeit des Gesetzes dennoch fortzusetzen.
 (3) Der Verfassungsgerichtshof darf ein Gesetz nur insoweit als verfassungswidrig aufheben, als seine Aufhebung ausdrücklich beantragt wurde oder als der Verfassungsgerichtshof das Gesetz in der bei ihm anhängigen Rechtssache anzuwenden hätte. Gelangt der Verfassungsgerichtshof jedoch zu der Auffassung, daß das ganze Gesetz von einem nach der Kompetenzverteilung nicht berufenen Gesetzgebungsorgan erlassen oder in verfassungswidriger Weise kundgemacht wurde, so hat er das ganze Gesetz als verfassungswidrig aufzuheben. Dies gilt nicht, wenn die Aufhebung des ganzen Gesetzes offensichtlich den rechtlichen Interessen der Partei zuwiderläuft, die einen Antrag gemäß dem letzten Satz des Abs. 1 gestellt hat oder deren Rechtssache Anlaß für die Einleitung eines amtswegigen Gesetzesprüfungsverfahrens gegeben hat.
 (4) Ist das Gesetz im Zeitpunkt der Fällung des Erkenntnisses des Verfassungsgerichtshofes bereits außer Kraft getreten und wurde das Verfahren von Amts wegen eingeleitet oder der Antrag von einem Gericht oder von einer Person gestellt, die unmittelbar durch die Verfassungswidrigkeit des Gesetzes in ihren Rechten verletzt zu sein behauptet, so hat der Verfassungsgerichtshof auszusprechen, ob das Gesetz verfassungswidrig war. Abs. 3 gilt sinngemäß.
@@ -1363,7 +1380,7 @@ Artikel 142. (1) Der Verfassungsgerichtshof erkennt über die Anklage, mit der d
 Artikel 143. Die Anklage gegen die in Artikel 142 Genannten kann auch wegen strafgerichtlich zu verfolgender Handlungen erhoben werden, die mit der Amtstätigkeit des Anzuklagenden in Verbindung stehen. In diesem Falle wird der Verfassungsgerichtshof allein zuständig; die bei den ordentlichen Strafgerichten etwa bereits anhängige Untersuchung geht auf ihn über. Der Verfassungsgerichtshof kann in solchen Fällen neben dem Artikel 142, Absatz 4, auch die strafgesetzlichen Bestimmungen anwenden.
 
 ## Art. 144
-<!-- {"label":"Art. 144","id":"NOR12010833","since":"1984-08-01","amended_by":"BGBl. Nr. 296/1984"} -->
+<!-- {"label":"Art. 144","id":"NOR12017366","since":"1991-01-01","amended_by":"BGBl. I Nr. 8/1999"} -->
 
 Artikel 144. (1) Der Verfassungsgerichtshof erkennt über Beschwerden gegen Bescheide der Verwaltungsbehörden, soweit der Beschwerdeführer durch den Bescheid in einem verfassungsgesetzlich gewährleisteten Recht oder wegen Anwendung einer gesetzwidrigen Verordnung, eines verfassungswidrigen Gesetzes oder eines rechtswidrigen Staatsvertrages in seinen Rechten verletzt zu sein behauptet. Unter den gleichen Voraussetzungen erkennt der Verfassungsgerichtshof auch über Beschwerden gegen die Ausübung unmittelbarer verwaltungsbehördlicher Befehls- und Zwangsgewalt gegen eine bestimmte Person. Die Beschwerde kann erst nach Erschöpfung des Instanzenzuges erhoben werden, sofern ein solcher in Betracht kommt.
 (2) Der Verfassungsgerichtshof kann die Behandlung einer Beschwerde bis zur Verhandlung durch Beschluß ablehnen, wenn sie keine hinreichende Aussicht auf Erfolg hat oder von der Entscheidung die Klärung einer verfassungsrechtlichen Frage nicht zu erwarten ist. Die Ablehnung der Behandlung ist unzulässig, wenn es sich um einen Fall handelt, der nach Art. 133 von der Zuständigkeit des Verwaltungsgerichtshofes ausgeschlossen ist.
@@ -1461,7 +1478,7 @@ Art. 148i. (1) Durch Landesverfassungsgesetz können die Länder die Volksanwalt
 Art. 148j. Nähere Bestimmungen zur Ausführung dieses Hauptstückes sind bundesgesetzlich zu treffen.
 
 ## Art. 149
-<!-- {"label":"Art. 149","id":"NOR12017372","since":"1981-08-01","amended_by":"BGBl. I Nr. 8/1999"} -->
+<!-- {"label":"Art. 149","id":"NOR12017373","since":"1991-01-01","amended_by":"BGBl. I Nr. 8/1999"} -->
 
 Achtes Hauptstück
 Schlußbestimmungen.
