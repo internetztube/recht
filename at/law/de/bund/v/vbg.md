@@ -688,7 +688,7 @@ Erkrankung während des Erholungsurlaubes
 (2) Konnte ein Vertragsbediensteter wegen einer solchen abändernden Verfügung den Erholungsurlaub nicht zum festgesetzten Tag antreten oder ist der Vertragsbedienstete aus dem Urlaub zurückberufen worden, sind ihm die hiedurch entstandenen unvermeidlichen Mehrauslagen zu ersetzen, soweit sie nicht gemäß § 15 der Reisegebührenvorschriften 1955 zu ersetzen sind. Die Ersatzpflicht umfaßt auch die entstandenen unvermeidlichen Mehrauslagen für die mit ihm im gemeinsamen Haushalt lebenden nahen Angehörigen im Sinne des § 29f Abs. 2, wenn ihnen ein Urlaubsantritt oder eine Fortsetzung des Urlaubes ohne den Vertragsbediensteten nicht zumutbar ist.
 
 ## § 28b
-<!-- {"label":"§ 28b","id":"NOR40031212","since":"2002-01-01","amended_by":"BGBl. I Nr. 87/2002"} -->
+<!-- {"label":"§ 28b","id":"NOR40185704","since":"2004-08-02","amended_by":"BGBl. I Nr. 64/2016"} -->
 
 **Ansprüche bei Beendigung des Dienstverhältnisses**
 § 28b. (1) Dem Vertragsbediensteten gebührt für das Kalenderjahr, in dem das Dienstverhältnis endet, zum Zeitpunkt der Beendigung des Dienstverhältnisses eine Ersatzleistung als Abgeltung für den der Dauer der Dienstzeit in diesem Kalenderjahr im Verhältnis zum gesamten Kalenderjahr entsprechenden Erholungsurlaub. Bereits verbrauchter Erholungsurlaub dieses Kalenderjahres ist auf das aliquote Urlaubsausmaß anzurechnen.
@@ -1475,7 +1475,7 @@ des Gehaltsgesetzes 1956.
 (8) Die Bestimmungen des §24a sind mit der Abweichung anzuwenden, daß die Dienstbefreiung als Dienstverhinderung im Sinne des §46 Abs.2 bis 6 gilt.
 
 ## § 47
-<!-- {"label":"§ 47","id":"NOR12114661","since":"1997-07-01","amended_by":"BGBl. I Nr. 123/1998"} -->
+<!-- {"label":"§ 47","id":"NOR40160483","since":"2004-08-02","amended_by":"BGBl. I Nr. 210/2013"} -->
 
 **Ferien und Urlaub**
 § 47. (1) An Stelle der §§ 27 bis 28c ist auf die Ferien und den Urlaub der Vertragslehrer § 219 Abs. 1 bis 5 BDG 1979 anzuwenden.
@@ -1489,6 +1489,7 @@ im Sinne des § 2 Abs. 1 Satz 1 BLVG an Dienstleistung entfallen.
 - 4. Entfallen durch die Pflegefreistellung Zeiten einer Verwaltungstätigkeit, die in die Lehrverpflichtung einzurechnen ist, so ist jede Stunde als halbe Wochenstunde auf die Höchstdauer nach den Z 2 und 3 anzurechnen.
 - 5. Bei der Anwendung des § 29f Abs. 6 Satz 1 tritt an die Stelle des Kalenderjahres das Schuljahr.
 - 6. § 29f Abs. 6 Satz 2 und Abs. 7 sind nicht anzuwenden.
+(3) § 13e GehG ist auf Vertragslehrpersonen mit der Maßgabe sinngemäß anzuwenden, dass an die Stelle des gesetzlichen Pensionsalters das Regelpensionsalter nach § 253 ASVG tritt.
 
 ## § 47a
 <!-- {"label":"§ 47a","id":"NOR40042900","since":"2003-09-01","amended_by":"BGBl. I Nr. 71/2003"} -->
