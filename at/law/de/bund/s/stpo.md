@@ -1318,7 +1318,7 @@ Nimmt der Staatsanwalt später die vorbehaltene Verfolgung wieder auf, so ist ei
 - 2a. Personen, die durch die dem Beschuldigten zur Last gelegte strafbare Handlung in ihrer Geschlechtssphäre verletzt worden sein könnten, sofern die Parteien Gelegenheit hatten, sich an einer vorausgegangenen gerichtlichen Vernehmung zu beteiligen (§§ 162a, 247);
 - 3. Personen, die zur Zeit ihrer Vernehmung das vierzehnte Lebensjahr noch nicht zurückgelegt haben und durch die dem Beschuldigten zur Last gelegte strafbare Handlung verletzt worden sein könnten, sofern die Parteien Gelegenheit hatten, sich an einer vorausgegangenen gerichtlichen Vernehmung zu beteiligen (§§ 162a, 247);
 - 4. Verteidiger, Rechtsanwälte, Notare und Wirtschaftstreuhänder über das, was ihnen in dieser Eigenschaft bekannt geworden ist;
-- 5. Psychiater, Psychotherapeuten, Psychologen, Bewährungshelfer und Mitarbeiter anerkannter Einrichtungen zur psychosozialen Beratung und Betreuung über das, was ihnen in dieser Eigenschaft bekannt geworden ist;
+- 5. Psychiater, Psychotherapeuten, Psychologen, Bewährungshelfer, Mitarbeiter anerkannter Einrichtungen zur psychosozialen Beratung und Betreuung sowie Mediatoren, die im Sinn des § 99 Abs. 1 Ehegesetz zwischen Ehegatten vermitteln, über das, was ihnen in dieser Eigenschaft bekannt geworden ist;
 - 6. jedermann darüber, wie er sein Wahl- oder Stimmrecht ausgeübt hat, wenn dessen Ausübung gesetzlich für geheim erklärt ist.
 (2) Den in Abs. 1 Z 4 und 5 erwähnten Personen stehen deren Hilfskräfte und jene Personen gleich, die zur Ausbildung an der berufsmäßigen Tätigkeit teilnehmen.
 (3) Das Recht der in Abs. 1 Z 4 und 5 sowie in Abs. 2 erwähnten Personen, sich des Zeugnisses zu entschlagen, darf bei sonstiger Nichtigkeit nicht umgangen werden.

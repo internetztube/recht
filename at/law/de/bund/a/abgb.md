@@ -230,14 +230,16 @@ in ihrer Handlungsfähigkeit Beeinträchtigten
 § 89. Die persönlichen Rechte und Pflichten der Ehegatten im Verhältnis zueinander sind, soweit in diesem Hauptstück nicht anderes bestimmt ist, gleich.
 
 ## § 90
-<!-- {"label":"§ 90","id":"NOR12017779","since":"1976-01-01","amended_by":"BGBl. Nr. 412/1975"} -->
+<!-- {"label":"§ 90","id":"NOR12041153","since":"2000-01-01","amended_by":"BGBl. I Nr. 125/1999"} -->
 
-§ 90. Die Ehegatten sind einander zur umfassenden ehelichen Lebensgemeinschaft, besonders zum gemeinsamen Wohnen, sowie zur Treue, zur anständigen Begegnung und zum Beistand verpflichtet. Im Erwerb des anderen hat ein Ehegatte mitzuwirken, soweit ihm dies zumutbar und es nach den Lebensverhältnissen der Ehegatten üblich ist.
+§ 90. (1) Die Ehegatten sind einander zur umfassenden ehelichen Lebensgemeinschaft, besonders zum gemeinsamen Wohnen, sowie zur Treue, zur anständigen Begegnung und zum Beistand verpflichtet.
+(2) Im Erwerb des anderen hat ein Ehegatte mitzuwirken, soweit ihm dies zumutbar, es nach den Lebensverhältnissen der Ehegatten üblich und nicht anderes vereinbart ist.
 
 ## § 91
-<!-- {"label":"§ 91","id":"NOR12017780","since":"1976-01-01","amended_by":"BGBl. Nr. 412/1975"} -->
+<!-- {"label":"§ 91","id":"NOR12041154","since":"2000-01-01","amended_by":"BGBl. I Nr. 125/1999"} -->
 
-§ 91. Die Ehegatten sollen ihre eheliche Lebensgemeinschaft, besonders die Haushaltsführung und die Erwerbstätigkeit, unter Rücksichtnahme aufeinander und auf das Wohl der Kinder einvernehmlich gestalten.
+§ 91. (1) Die Ehegatten sollen ihre eheliche Lebensgemeinschaft, besonders die Haushaltsführung, die Erwerbstätigkeit, die Leistung des Beistandes und die Obsorge, unter Rücksichtnahme aufeinander und auf das Wohl der Kinder mit dem Ziel voller Ausgewogenheit ihrer Beiträge einvernehmlich gestalten.
+(2) Von einer einvernehmlichen Gestaltung kann ein Ehegatte abgehen, wenn dem nicht ein wichtiges Anliegen des anderen oder der Kinder entgegensteht oder, auch wenn ein solches Anliegen vorliegt, persönliche Gründe des Ehegatten, besonders sein Wunsch nach Aufnahme einer Erwerbstätigkeit, als gewichtiger anzusehen sind. In diesen Fällen haben sich die Ehegatten um ein Einvernehmen über die Neugestaltung der ehelichen Lebensgemeinschaft zu bemühen.
 
 ## § 92
 <!-- {"label":"§ 92","id":"NOR12017781","since":"1976-01-01","amended_by":"BGBl. Nr. 412/1975"} -->
@@ -259,16 +261,16 @@ in ihrer Handlungsfähigkeit Beeinträchtigten
 § 93a. Eine Person, deren Ehe aufgelöst ist, kann dem Standesbeamten gegenüber in öffentlicher oder öffentlich beglaubigter Urkunde erklären, einen früheren Familiennamen wieder anzunehmen. Ein Familienname, der von einem früheren Ehegatten aus einer geschiedenen oder aufgehobenen Ehe abgeleitet wird, darf nur wieder angenommen werden, wenn aus dieser früheren Ehe Nachkommenschaft vorhanden ist.
 
 ## § 94
-<!-- {"label":"§ 94","id":"NOR12017783","since":"1976-01-01","amended_by":"BGBl. Nr. 412/1975"} -->
+<!-- {"label":"§ 94","id":"NOR12041155","since":"2000-01-01","amended_by":"BGBl. I Nr. 125/1999"} -->
 
 § 94. (1) Die Ehegatten haben nach ihren Kräften und gemäß der Gestaltung ihrer ehelichen Lebensgemeinschaft zur Deckung der ihren Lebensverhältnissen angemessenen Bedürfnisse gemeinsam beizutragen.
 (2) Der Ehegatte, der den gemeinsamen Haushalt führt, leistet dadurch seinen Beitrag im Sinn des Abs. 1; er hat an den anderen einen Anspruch auf Unterhalt, wobei eigene Einkünfte angemessen zu berücksichtigen sind. Dies gilt nach der Aufhebung des gemeinsamen Haushalts zugunsten des bisher Unterhaltsberechtigten weiter, sofern nicht die Geltendmachung des Unterhaltsanspruchs, besonders wegen der Gründe, die zur Aufhebung des gemeinsamen Haushalts geführt haben, ein Mißbrauch des Rechtes wäre. Ein Unterhaltsanspruch steht einem Ehegatten auch zu, soweit er seinen Beitrag nach Abs. 1 nicht zu leisten vermag.
-(3) Auf den Unterhaltsanspruch an sich kann im vorhinein nicht verzichtet werden.
+(3) Auf Verlangen des unterhaltsberechtigten Ehegatten ist der Unterhalt auch bei aufrechter Haushaltsgemeinschaft ganz oder zum Teil in Geld zu leisten, soweit nicht ein solches Verlangen, insbesondere im Hinblick auf die zur Deckung der Bedürfnisse zur Verfügung stehenden Mittel, unbillig wäre. Auf den Unterhaltsanspruch an sich kann im vorhinein nicht verzichtet werden.
 
 ## § 95
-<!-- {"label":"§ 95","id":"NOR12017784","since":"1976-01-01","amended_by":"BGBl. Nr. 412/1975"} -->
+<!-- {"label":"§ 95","id":"NOR12041156","since":"2000-01-01","amended_by":"BGBl. I Nr. 125/1999"} -->
 
-§ 95. Die Ehegatten haben an der Führung des gemeinsamen Haushalts nach ihren persönlichen Verhältnissen, besonders unter Berücksichtigung ihrer beruflichen Belastung, mitzuwirken; ist jedoch ein Ehegatte nicht erwerbstätig, so obliegt diesem die Haushaltsführung.
+§ 95. Die Ehegatten haben an der Führung des gemeinsamen Haushalts nach ihren persönlichen Verhältnissen, besonders unter Berücksichtigung ihrer beruflichen Belastung, mitzuwirken. Ist jedoch ein Ehegatte nicht erwerbstätig, so obliegt diesem die Haushaltsführung; der andere ist nach Maßgabe des § 91 zur Mithilfe verpflichtet.
 
 ## § 96
 <!-- {"label":"§ 96","id":"NOR12017785","since":"1976-01-01","amended_by":"BGBl. Nr. 412/1975"} -->
@@ -8025,9 +8027,9 @@ Insonderheit durch Verzögerung der Zahlung.
 - 6. der Ärzte, Tierärzte, Hebammen, der Privatlehrer, der Rechtsanwälte, Notare, Patentanwälte und aller anderen zur Besorgung gewisser Angelegenheiten öffentlich bestellten Personen wegen Entlohnung ihrer Leistungen und Ersatzes ihrer Auslagen, sowie der Parteien wegen der Vorschüsse an diese Personen.
 
 ## § 1486a
-<!-- {"label":"§ 1486a","id":"NOR12019233","since":"1978-07-01","amended_by":"BGBl. Nr. 280/1978"} -->
+<!-- {"label":"§ 1486a","id":"NOR12041157","since":"2000-01-01","amended_by":"BGBl. I Nr. 125/1999"} -->
 
-§1486a. Der Anspruch eines Ehegatten auf Abgeltung seiner Mitwirkung im Erwerb des anderen (§98) verjährt in drei Jahren vom Ende des Monats, in dem die Leistung erbracht worden ist.
+§ 1486a. Der Anspruch eines Ehegatten auf Abgeltung seiner Mitwirkung im Erwerb des anderen (§ 98) verjährt in sechs Jahren vom Ende des Monats, in dem die Leistung erbracht worden ist.
 
 ## § 1487
 <!-- {"label":"§ 1487","id":"NOR12019234","since":"1916-04-01","amended_by":"RGBl. Nr. 69/1916"} -->

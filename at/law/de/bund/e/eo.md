@@ -3895,7 +3895,7 @@ wenn sie mit dem Antragsgegner in häuslicher Gemeinschaft leben oder innerhalb 
 (4) Eine einstweilige Verfügung nach Abs. 1 oder 2 kann unabhängig vom Fortbestehen der häuslichen Gemeinschaft der Parteien und auch ohne Zusammenhang mit einem Verfahren auf Scheidung, Aufhebung oder Nichtigerklärung der Ehe, einem Verfahren über die Aufteilung des ehelichen Gebrauchsvermögens und der ehelichen Ersparnisse oder einem Verfahren zur Klärung der Benützungsberechtigung an der Wohnung erlassen werden, doch darf, solange ein solches Verfahren nicht anhängig ist, die Zeit, für die eine derartige Verfügung getroffen wird, insgesamt drei Monate nicht übersteigen.
 
 ## § 382c
-<!-- {"label":"§ 382c","id":"NOR12038996","since":"1997-05-01","amended_by":"BGBl. Nr. 759/1996"} -->
+<!-- {"label":"§ 382c","id":"NOR12040736","since":"2000-01-01","amended_by":"BGBl. I Nr. 146/1999"} -->
 
 Verfahren und Anordnung
 § 382c. (1) Von der Anhörung des Antragsgegners vor Erlassung der einstweiligen Verfügung nach § 382b Abs. 1 ist insbesondere abzusehen, wenn eine weitere Gefährdung durch den Antragsgegner unmittelbar droht. Dies kann sich vor allem aus einem Bericht der Sicherheitsbehörde ergeben, den das Gericht von Amts wegen beizuschaffen hat; die Sicherheitsbehörden sind verpflichtet, solche Berichte den Gerichten unverzüglich zu übersenden. Wird jedoch der Antrag ohne unnötigen Aufschub nach einem Rückkehrverbot gestellt (§ 38a Abs. 7 SPG), ist dieser dem Antragsgegner unverzüglich zuzustellen.
@@ -3914,6 +3914,15 @@ Vollzug
 (2) Das Vollstreckungsorgan hat den Antragsgegner aus der Wohnung zu weisen und ihm alle Schlüssel zur Wohnung abzunehmen und bei Gericht zu erlegen. Es hat dem Antragsgegner Gelegenheit zur Mitnahme seiner persönlichen Wertsachen und Dokumente sowie jener Sachen zu gewähren, die seinem alleinigen persönlichen Gebrauch oder der Ausübung seines Berufs dienen.
 (3) Ist der Antragsgegner beim Vollzug nicht anwesend, so hat ihm das Vollstreckungsorgan auf seinen Antrag binnen zweier Tage Gelegenheit zu geben, seine Sachen im Sinn des Abs. 2 aus der Wohnung abzuholen. Auf dieses Recht ist der Antragsgegner vom Vollstreckungsorgan durch Hinterlassung einer Nachricht an der Wohnungstüre hinzuweisen.
 (4) Das Gericht kann auch die Sicherheitsbehörden mit dem Vollzug einer einstweiligen Verfügung nach § 382b Abs. 1 durch die ihnen zur Verfügung stehenden Organe des öffentlichen Sicherheitsdienstes beauftragen. In diesem Fall sind diese Organe als Vollstreckungsorgane jeweils auf Ersuchen des Antragstellers verpflichtet, den einer einstweiligen Verfügung nach § 382b Abs. 1 entsprechenden Zustand durch unmittelbare Befehls- und Zwangsgewalt herzustellen und dem Gericht, das die einstweilige Verfügung erlassen hat, darüber zu berichten.
+
+## § 382e
+<!-- {"label":"§ 382e","id":"NOR12041163","since":"2000-01-01","amended_by":"BGBl. I Nr. 125/1999"} -->
+
+Sicherung des dringenden Wohnbedürfnisses eines Ehegatten
+§ 382e. (1) Der Anspruch eines Ehegatten auf Befriedigung seines dringenden Wohnbedürfnisses sowie die ihm auf Grund einer Verletzung dieses Anspruchs zustehenden, nicht in Geld bestehenden Forderungen können insbesondere durch die Sicherungsmittel nach § 382 Abs. 1 Z 4 bis 7 gesichert werden.
+(2) Ist zwischen den Parteien ein Verfahren auf Scheidung, Aufhebung oder Nichtigerklärung der Ehe anhängig, so kann die einstweilige Verfügung nach Abs. 1 erlassen werden, auch wenn die in § 381 bezeichneten Voraussetzungen nicht zutreffen.
+(3) Von der Anhörung des Antragsgegners vor Erlassung der einstweiligen Verfügung ist insbesondere abzusehen, wenn zu besorgen ist, daß dadurch der Zweck der einstweiligen Verfügung vereitelt würde.
+(4) Die Zeit, für die die einstweilige Verfügung getroffen wird, darf über den Zeitpunkt nicht hinausgehen, ab dem ein die Ehewohnung betreffender Anspruch im Zusammenhang mit einem Verfahren auf Scheidung, Aufhebung oder Nichtigerklärung der Ehe nicht mehr geltend gemacht werden kann oder ein Verfahren darüber rechtskräftig beendet ist.
 
 ## § 383
 <!-- {"label":"§ 383","id":"NOR12021336","since":"1990-03-01","amended_by":"BGBl. Nr. 96/1990"} -->
@@ -4125,6 +4134,19 @@ Soweit noch bestehende Vorschriften gewisse Forderungen der Exekution wegen Geld
 - c) hinsichtlich seines Artikels III auf zum Zeitpunkt des Inkrafttretens dieses Bundesgesetzes anhängige Exekutionsverfahren, die Z 2, 4 und 5 jedoch nur dann, wenn die Schätzung der zu versteigernden Liegenschaft nach dem 30. Juni 1992 angeordnet wurde.
 (Anm.: Abs. 3 Außerkrafttretensregelungen)
 (Anm.: Abs. 4 Vollziehungsklausel)
+
+## Art. 7
+<!-- {"label":"Art. 7","id":"NOR12160384","since":"2000-01-01"} -->
+
+**Artikel VII**
+**Inkrafttreten, Aufhebung einer Gesetzesbestimmung, Übergangsbestimmungen**
+**(Anm.: Zu § 382e, RGBl. Nr. 79/1896)**
+- 1. Dieses Bundesgesetz tritt mit 1. Jänner 2000 in Kraft.
+- 2. Der ungarische Gesetz-Artikel XXXI vom Jahre 1894 über das Eherecht wird aufgehoben.
+- 3. Auf die im Zeitpunkt des Inkrafttretens dieses Bundesgesetzes noch nicht rechtskräftig abgeschlossenen Verfahren über Scheidungsklagen, die auf §§ 47 oder 48 Ehegesetz gestützt wurden, sind die bisher in Geltung gestandenen Bestimmungen anzuwenden.
+- 4. §§ 68a und 69b Ehegesetz sind auf Unterhaltsansprüche auf Grund von Scheidungen anzuwenden, bei denen die mündliche Streitverhandlung erster Instanz im Zeitpunkt des Inkrafttretens dieses Bundesgesetzes noch nicht geschlossen war.
+- 5. § 82 Abs. 2 und § 91 Ehegesetz sind in der Fassung dieses Bundesgesetzes auf Ansprüche auf Aufteilung ehelichen Gebrauchsvermögens und ehelicher Ersparnisse auf Grund von Scheidungen, bei denen die mündliche Streitverhandlung erster Instanz im Zeitpunkt des Inkrafttretens dieses Bundesgesetzes noch nicht geschlossen war, ansonsten aber in der bisher in Geltung gestandenen Fassung anzuwenden.
+- 6. § 382e Abs. 1, 2 und 4 EO ist in einem zum Zeitpunkt des Inkrafttretens dieses Bundesgesetzes anhängigen Verfahren über einen Antrag auf Erlassung einer einstweiligen Verfügung zur Sicherung des dringenden Wohnbedürfnisses eines Ehegatten anzuwenden, wenn die Entscheidung erster Instanz zum Zeitpunkt des Inkrafttretens dieses Bundesgesetzes noch nicht ergangen ist. § 382e Abs. 3 EO ist auf vor dem Inkrafttreten dieses Bundesgesetzes eingeleitete Verfahren dieser Art nicht anzuwenden.
 
 ## Art. 8
 <!-- {"label":"Art. 8","id":"NOR12160311","since":"1995-08-09"} -->
