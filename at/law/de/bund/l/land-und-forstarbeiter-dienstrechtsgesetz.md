@@ -193,7 +193,7 @@ Deputate
 (3) Der Anspruch des Dienstnehmers auf den verhältnismäßigen Anteil des Ernteertrages wird im Falle einer früheren Auflösung des Dienstverhältnisses zwei Wochen nach Einbringung der Ernte fällig. An Stelle des gebührenden Ernteertrages kann eine entsprechende Vergütung in Geld vereinbart werden.
 
 ## § 18
-<!-- {"label":"§ 18","id":"NOR12109795","since":"1994-07-01","amended_by":"BGBl. Nr. 314/1994"} -->
+<!-- {"label":"§ 18","id":"NOR40010359","since":"2000-04-01","amended_by":"BGBl. I Nr. 94/2000"} -->
 
 Anspruch auf Entgeltfortzahlung
 § 18. (1) Wird ein Dienstnehmer durch Krankheit (Unglücksfall) an
@@ -207,7 +207,7 @@ von
 5 Jahren ............................ 6 Wochen
 15 Jahren ............................ 8 Wochen
 25 Jahren ............................ 10 Wochen.
-(2) Kur- und Erholungsaufenthalte, Aufenthalte in Heil- und Pflegeanstalten, Rehabilitationszentren und Rekonvaleszentenheimen, die aus Gründen der Erhaltung, Besserung oder Wiederherstellung der Arbeitsfähigkeit von einem Träger der Sozialversicherung, dem Bundesminister für soziale Verwaltung gemäß § 12 Abs. 4 des Opferfürsorgegesetzes, einem Bundesamt für Soziales und Behindertenwesen oder auf Grund eines Behindertengesetzes (Sozialhilfegesetzes) von der hiefür zuständigen Behörde bewilligt oder angeordnet wurden, sind unbeschadet allfälliger Zuzahlungen durch den Versicherten (Beschädigten) der Dienstverhinderung gemäß Abs. 1 gleichzuhalten.
+(2) Kur- und Erholungsaufenthalte, Aufenthalte in Heil- und Pflegeanstalten, Rehabilitationszentren und Rekonvaleszentenheimen, die aus Gründen der Erhaltung, Besserung oder Wiederherstellung der Arbeitsfähigkeit von einem Träger der Sozialversicherung, dem Bundesminister für soziale Sicherheit und Generationen gemäß § 12 Abs. 4 des Opferfürsorgegesetzes, einem Bundesamt für Soziales und Behindertenwesen oder auf Grund eines Behindertengesetzes (Sozialhilfegesetzes) von der hiefür zuständigen Behörde bewilligt oder angeordnet wurden, sind unbeschadet allfälliger Zuzahlungen durch den Versicherten (Beschädigten) der Dienstverhinderung gemäß Abs. 1 gleichzuhalten.
 (3) Für die Bemessung der Dauer des Anspruches gemäß Abs. 1 sind Bundesdienstzeiten, die keine längeren Unterbrechungen als jeweils 60 Tage aufweisen, zusammenzurechnen. Diese Zusammenrechnung hat jedoch zu unterbleiben, wenn die Unterbrechung durch eine Kündigung des Dienstverhältnisses seitens des Dienstnehmers oder einen Austritt ohne wichtigen Grund oder eine vom Dienstnehmer verschuldete Entlassung eingetreten ist.
 (4) Wenn innerhalb eines halben Jahres nach Wiederaufnahme der Arbeit neuerlich eine Dienstverhinderung wegen Krankheit (Unglücksfall) eintritt, so ist zunächst ein allfälliger Restanspruch nach Abs. 1 zu verbrauchen. Soweit die Gesamtdauer der Dienstverhinderungen die Anspruchsdauer nach Abs. 1 übersteigt, gebühren noch 40 vH des Entgeltes für die halben Zeiträume nach Abs. 1.
 (5) Wird ein Dienstnehmer durch Arbeitsunfall oder Berufskrankheit im Sinne der Vorschriften über die gesetzliche Unfallversicherung an der Leistung seiner Dienste verhindert, ohne daß er die Verhinderung vorsätzlich oder durch grobe Fahrlässigkeit herbeigeführt hat, so behält er seinen Anspruch auf das Entgelt ohne Rücksicht auf andere Zeiten einer Dienstverhinderung bis zur Dauer von acht Wochen. Der Anspruch auf das Entgelt erhöht sich auf die Dauer von zehn Wochen, wenn das Dienstverhältnis 15 Jahre ununterbrochen gedauert hat. Bei wiederholten Dienstverhinderungen, die im unmittelbaren ursächlichen Zusammenhang mit einem Arbeitsunfall oder einer Berufskrankheit stehen, besteht ein Anspruch auf Fortzahlung des Entgeltes innerhalb eines Dienstjahres nur insoweit, als die Dauer des Anspruches nach dem ersten oder zweiten Satz noch nicht erschöpft ist. Wenn ein Dienstnehmer gleichzeitig noch bei anderen Dienstgebern beschäftigt ist, so entsteht ein Anspruch nach diesem Absatz nur dann, wenn die Dienstverhinderung im Sinne dieses Absatzes beim Dienstgeber Bund eingetreten ist; andernfalls entstehen Ansprüche nach Abs. 1.
@@ -1010,11 +1010,11 @@ Inkrafttreten
 (5) § 28 Abs. 4 Z 2 lit. a, b und c und Abs. 4a, § 50 Abs. 5 und § 54 Abs. 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 6/2000 treten mit 1. Jänner 2000 in Kraft.
 
 ## § 94
-<!-- {"label":"§ 94","id":"NOR12114069","since":"1997-02-15","amended_by":"BGBl. I Nr. 61/1997"} -->
+<!-- {"label":"§ 94","id":"NOR40010363","since":"2000-04-01","amended_by":"BGBl. I Nr. 94/2000"} -->
 
 9. ABSCHNITT
 Vollziehung
-§ 94. Mit der Vollziehung dieses Bundesgesetzes ist der Bundesminister für Finanzen, in Angelegenheiten jedoch, die nur den Wirkungsbereich eines Bundesministers betreffen, dieser Bundesminister, betraut.
+§ 94. Mit der Vollziehung dieses Bundesgesetzes ist der Bundesminister für öffentliche Leistung und Sport, in Angelegenheiten jedoch, die nur den Wirkungsbereich eines Bundesministers betreffen, dieser Bundesminister, betraut.
 
 ## Art. 3
 <!-- {"label":"Art. 3","id":"NOR12161323","since":"1982-01-01"} -->
