@@ -120,6 +120,11 @@ Ist hingegen keine dieser Bedingungen (lit. a und b) gegeben, so ist der Geschä
 (2) Die Finanzämter sind berechtigt, bei Behörden, Ämtern und öffentlich-rechtlichen Körperschaften die Einhaltung der Vorschriften dieses Bundesgesetzes von Zeit zu Zeit durch eine Nachschau zu überprüfen.
 (3) (Anm.: Aufgehoben durch § 264 Z 6 BG, BGBl. Nr. 129/1958)
 
+## § 37
+<!-- {"label":"§ 37","id":"NOR12042982","since":"1973-01-01"} -->
+
+§ 37. (Anm.: Aufgehoben durch Art. II Abs. 1 Z 6 BG, BGBl. Nr. 224/1972)
+
 ## § 38
 <!-- {"label":"§ 38","id":"NOR12042983","since":"1957-12-20"} -->
 
