@@ -70,10 +70,10 @@ und ihnen dadurch Heilungskosten erwachsen sind oder ihre Erwerbsfähigkeit gemi
 - 8. Ersatz der Bestattungskosten.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR12112668","since":"1998-01-01","amended_by":"BGBl. I Nr. 139/1997"} -->
+<!-- {"label":"§ 3","id":"NOR40020012","since":"2002-01-01","amended_by":"BGBl. I Nr. 70/2001"} -->
 
 **Ersatz des Verdienst- oder Unterhaltsentganges**
-§ 3. (1) Hilfe nach § 2 Z 1 ist monatlich jeweils in Höhe des Betrages zu erbringen, der dem Beschädigten durch die erlittene Körperverletzung oder Gesundheitsschädigung (§ 1 Abs. 4) als Verdienst oder den Hinterbliebenen durch den Tod des Unterhaltspflichtigen als Unterhalt entgangen ist oder künftighin entgeht. Sie darf jedoch zusammen mit dem Einkommen nach Abs. 2 den Betrag von monatlich 23 411 S nicht überschreiten. Diese Grenze erhöht sich auf 33 533 S, sofern der Anspruchsberechtigte seinen Ehegatten überwiegend erhält. Die Grenze erhöht sich weiters um 2 457 S für jedes Kind (§ 1 Abs. 6). Für Witwen (Witwer) bildet der Betrag von 23 411 S die Einkommensgrenze. Die Grenze beträgt für Waisen bis zur Vollendung des 24. Lebensjahres 8 740 S, falls beide Elternteile verstorben sind 13 133 S und nach Vollendung des 24. Lebensjahres 15 527 S, falls beide Elternteile verstorben sind 23 411 S. Diese Beträge sind ab 1. Jänner 1992 und in der Folge mit Wirkung vom 1. Jänner eines jeden Jahres mit dem für den Bereich des Allgemeinen Sozialversicherungsgesetzes festgesetzten Anpassungsfaktor zu vervielfachen. Die vervielfachten Beträge sind auf volle Schillinge zu runden. Übersteigt die Hilfe nach § 2 Z 1 zusammen mit dem Einkommen nach Abs. 2 die Einkommensgrenze, so ist der Ersatz des Verdienst- oder Unterhaltsentganges um den die Einkommensgrenze übersteigenden Betrag zu kürzen.
+§ 3. (1) Hilfe nach § 2 Z 1 ist monatlich jeweils in Höhe des Betrages zu erbringen, der dem Beschädigten durch die erlittene Körperverletzung oder Gesundheitsschädigung (§ 1 Abs. 4) als Verdienst oder den Hinterbliebenen durch den Tod des Unterhaltspflichtigen als Unterhalt entgangen ist oder künftighin entgeht. Sie darf jedoch zusammen mit dem Einkommen nach Abs. 2 den Betrag von monatlich 2 068,78 Euro nicht überschreiten. Diese Grenze erhöht sich auf 2 963,23 Euro, sofern der Anspruchsberechtigte seinen Ehegatten überwiegend erhält. Die Grenze erhöht sich weiters um 217,07 Euro für jedes Kind (§ 1 Abs. 6). Für Witwen (Witwer) bildet der Betrag von 2 068,78 Euro die Einkommensgrenze. Die Grenze beträgt für Waisen bis zur Vollendung des 24. Lebensjahres 772,37 Euro, falls beide Elternteile verstorben sind 1 160,51 Euro und nach Vollendung des 24. Lebensjahres 1 372,14 Euro, falls beide Elternteile verstorben sind 2 068,78 Euro. Diese Beträge sind ab 1. Jänner 2002 und in der Folge mit Wirkung vom 1. Jänner eines jeden Jahres mit dem für den Bereich des Allgemeinen Sozialversicherungsgesetzes festgesetzten Anpassungsfaktor zu vervielfachen. Die vervielfachten Beträge sind auf Beträge von vollen 10 Cent zu runden; hiebei sind Beträge unter 5 Cent zu vernachlässigen und Beträge von 5 Cent an auf 10 Cent zu ergänzen. Übersteigt die Hilfe nach § 2 Z 1 zusammen mit dem Einkommen nach Abs. 2 die Einkommensgrenze, so ist der Ersatz des Verdienst- oder Unterhaltsentganges um den die Einkommensgrenze übersteigenden Betrag zu kürzen.
 (2) Als Einkommen gelten alle tatsächlich erzielten und erzielbaren Einkünfte in Geld oder Güterform einschließlich allfälliger Erträgnisse vom Vermögen, soweit sie ohne Schmälerung der Substanz erzielt werden können, sowie allfälliger Unterhaltsleistungen, soweit sie auf einer Verpflichtung beruhen. Außer Betracht bleiben bei der Feststellung des Einkommens Familienbeihilfen nach dem Familienlastenausgleichsgesetz 1967, BGBl. Nr. 376, Leistungen der Sozialhilfe und der freien Wohlfahrtspflege sowie Einkünfte, die wegen des besonderen körperlichen Zustandes gewährt werden (Pflegegeld, Pflegezulage, Blindenzulage und gleichartige Leistungen). Auf einer Verpflichtung beruhende Unterhaltsleistungen sind nicht anzurechnen, soweit sie nur wegen der Handlung im Sinne des § 1 Abs. 2 gewährt werden.
 
 ## § 4
@@ -113,10 +113,10 @@ und ihnen dadurch Heilungskosten erwachsen sind oder ihre Erwerbsfähigkeit gemi
 § 6. Ist ein Beschädigter infolge einer Handlung im Sinne des § 1 Abs. 2 so hilflos, daß er für lebenswichtige Verrichtungen der Hilfe einer anderen Person bedarf, so ist ihm nach Maßgabe des § 18 des Kriegsopferversorgungsgesetzes 1957 eine Pflegezulage zu gewähren. Ist ein Beschädigter infolge einer Handlung im Sinne des § 1 Abs. 2 erblindet, so ist ihm nach Maßgabe des § 19 des Kriegsopferversorgungsgesetzes 1957 eine Blindenzulage zu gewähren. Hiebei ist eine Körperverletzung oder Gesundheitsschädigung im Sinne des § 1 Abs. 2 einer Dienstbeschädigung im Sinne des Kriegsopferversorgungsgesetzes 1957 gleichzuhalten.
 
 ## § 7
-<!-- {"label":"§ 7","id":"NOR12096401","since":"1991-01-01","amended_by":"BGBl. Nr. 741/1990"} -->
+<!-- {"label":"§ 7","id":"NOR40020013","since":"2002-01-01","amended_by":"BGBl. I Nr. 70/2001"} -->
 
 **Ersatz der Bestattungskosten**
-§ 7. Hatte eine Handlung im Sinne des § 1 Abs. 2 den Tod eines Menschen zur Folge, dann sind die Kosten der Bestattung demjenigen, der sie bestritten hat, bis zur Höhe des Betrages von 23 411 S zu ersetzen. Dieser Betrag ist ab 1. Jänner 1992 und in der Folge mit Wirkung vom 1. Jänner eines jeden Jahres mit dem für den Bereich des Allgemeinen Sozialversicherungsgesetzes festgesetzten Anpassungsfaktor zu vervielfachen. Der vervielfachte Betrag ist auf volle Schillinge zu runden. Auf diesen Betrag sind einmalige Leistungen, die aus Anlaß des Todes aus Mitteln der Sozialversicherung oder sonstigen öffentlichen Mitteln gewährt werden, anzurechnen.
+§ 7. Hatte eine Handlung im Sinne des § 1 Abs. 2 den Tod eines Menschen zur Folge, dann sind die Kosten der Bestattung demjenigen, der sie bestritten hat, bis zur Höhe des Betrages von 2 068,78 Euro zu ersetzen. Dieser Betrag ist ab 1. Jänner 2002 und in der Folge mit Wirkung vom 1. Jänner eines jeden Jahres mit dem für den Bereich des Allgemeinen Sozialversicherungsgesetzes festgesetzten Anpassungsfaktor zu vervielfachen. Der vervielfachte Betrag ist auf einen Betrag von vollen 10 Cent zu runden; hiebei ist ein Betrag unter 5 Cent zu vernachlässigen und ein Betrag von 5 Cent an auf 10 Cent zu ergänzen. Auf diesen Betrag sind einmalige Leistungen, die aus Anlass des Todes aus Mitteln der Sozialversicherung oder sonstigen öffentlichen Mitteln gewährt werden, anzurechnen.
 
 ## § 8
 <!-- {"label":"§ 8","id":"NOR12107119","since":"1993-07-01","amended_by":"BGBl. Nr. 112/1993"} -->
@@ -137,12 +137,12 @@ und ihnen dadurch Heilungskosten erwachsen sind oder ihre Erwerbsfähigkeit gemi
 (6) Von der orthopädischen Versorgung (§ 2 Z 3) sind Personen ausgeschlossen, die auf Grund gesetzlicher Vorschriften Anspruch auf gleichartige Leistungen haben. Schadenersatzansprüche auf Grund bürgerlichrechtlicher Vorschriften gelten nicht als gleichartige Leistungen.
 
 ## § 9
-<!-- {"label":"§ 9","id":"NOR12109808","since":"1994-07-01","amended_by":"BGBl. Nr. 314/1994"} -->
+<!-- {"label":"§ 9","id":"NOR40020014","since":"2002-01-01","amended_by":"BGBl. I Nr. 70/2001"} -->
 
 **Ansuchen um Hilfeleistungen und ihre Erledigung**
-§ 9. (1) Ansuchen um Hilfeleistungen sind von dem Bundesamt für Soziales und Behindertenwesen entgegenzunehmen, in dessen Sprengel der Leistungswerber seinen Wohnsitz hat; ist kein solcher begründet, so ist der Aufenthaltsort maßgebend. Hat der Leistungswerber seinen Wohnsitz im Ausland, hat das Bundesamt für Soziales und Behindertenwesen für Wien, Niederösterreich und Burgenland das Ansuchen entgegenzunehmen.
+§ 9. (1) Ansuchen um Hilfeleistungen sind von dem Bundesamt für Soziales und Behindertenwesen entgegenzunehmen, in dessen Sprengel der Leistungswerber seinen Wohnsitz hat; ist kein solcher begründet, so ist der Aufenthaltsort maßgebend. Hat der Leistungswerber seinen Wohnsitz im Ausland, hat das Bundesamt für Soziales und Behindertenwesen für Wien, Niederösterreich und Burgenland das Ansuchen entgegenzunehmen. Erfolgt das Ansuchen bei einer nicht zuständigen Behörde, bei einem Sozialversicherungsträger oder einem Gemeindeamt, so ist es unverzüglich an das örtlich zuständige Bundesamt für Soziales und Behindertenwesen weiterzuleiten und gilt als ursprünglich bei der zuständigen Behörde eingebracht.
 (2) Über Ansuchen um Gewährung von Hilfeleistungen nach § 2 befindet das örtlich zuständige Bundesamt für Soziales und Behindertenwesen.
-(3) Das Bundesamt für Soziales und Behindertenwesen hat festzustellen, ob wegen des dem Ansuchen zugrunde liegenden Sachverhaltes ein gerichtliches Strafverfahren eingeleitet worden ist und, gegebenenfalls, in welcher Lage sich dieses Verfahren befindet. Die Strafgerichte erster Instanz und die Staatsanwälte haben eine entsprechende Anfrage des Bundesamtes für Soziales und Behindertenwesen unverzüglich zu beantworten. Hat der Staatsanwalt die Anzeige zurückgelegt oder ist er von der Verfolgung oder der Anklage zurückgetreten, so hat er die Gründe hiefür mitzuteilen. Ferner haben die Finanzämter, Sicherheitsbehörden und Sozialversicherungsträger auf Verlangen über die im Rahmen ihres Wirkungsbereiches festgestellten Tatsachen Auskunft zu geben. Die Auskunftspflicht erstreckt sich jedoch nicht auf Tatsachen, die aus finanzbehördlichen Bescheiden des Leistungswerbers ersichtlich sind.
+(3) Das Bundesamt für Soziales und Behindertenwesen hat festzustellen, ob wegen des dem Ansuchen zugrunde liegenden Sachverhaltes ein gerichtliches Strafverfahren eingeleitet worden ist und, gegebenenfalls, in welcher Lage sich dieses Verfahren befindet. Die Strafgerichte erster Instanz und die Staatsanwaltschaft haben eine entsprechende Anfrage des Bundesamtes für Soziales und Behindertenwesen unverzüglich zu beantworten. Hat die Staatsanwaltschaft die Anzeige zurückgelegt oder ist sie von der Verfolgung oder der Anklage zurückgetreten, so hat sie die Gründe hiefür mitzuteilen. Ferner haben die Finanzämter, Sicherheitsbehörden, Gemeinden, öffentlichen und privaten Krankenanstalten, Krankenfürsorgeanstalten und Sozialversicherungsträger auf Verlangen über die im Rahmen ihres Wirkungsbereiches festgestellten Tatsachen Auskunft zu geben. Die Auskunftspflicht erstreckt sich jedoch nicht auf Tatsachen, die aus finanzbehördlichen Bescheiden des Leistungswerbers ersichtlich sind.
 (4) Soweit die Feststellung des Sachverhaltes von Fragen abhängt, die in das Gebiet ärztlichen Fachwissens fallen, sind die laut Verzeichnis der Bundesämter für Soziales und Behindertenwesen bestellten ärztlichen Sachverständigen zu befragen. Andere als die laut Verzeichnis der Bundesämter für Soziales und Behindertenwesen bestellten Sachverständigen dürfen nur dann beigezogen werden, wenn Gefahr im Verzug ist, die erforderliche Untersuchung des Beschädigten nicht oder nur mit Erschwernissen möglich wäre oder für ein Fach keine Sachverständigen bestellt sind. Für die Entlohnung für Zeitversäumnis und Mühewaltung der ärztlichen Sachverständigen gilt der § 91 des Kriegsopferversorgungsgesetzes 1957.
 
 ## § 9a
@@ -152,7 +152,7 @@ und ihnen dadurch Heilungskosten erwachsen sind oder ihre Erwerbsfähigkeit gemi
 § 9a. Reisekosten, die einem Hilfeleistungsempfänger (Hilfeleistungswerber) dadurch erwachsen, daß er einer Vorladung durch eine zur Durchführung dieses Bundesgesetzes berufene Stelle Folge leistet oder die ihm nach § 5 Abs. 4 entstehen, sind nach Maßgabe des § 49 des Kriegsopferversorgungsgesetzes 1957 zu ersetzen.
 
 ## § 10
-<!-- {"label":"§ 10","id":"NOR12112669","since":"1998-01-01","amended_by":"BGBl. I Nr. 139/1997"} -->
+<!-- {"label":"§ 10","id":"NOR40020015","since":"2002-01-01","amended_by":"BGBl. I Nr. 70/2001"} -->
 
 **Beginn und Ende der Hilfeleistungen, Rückersatz und Ruhen**
 § 10. (1) Leistungen nach § 2 Z. 1 und 7 dürfen nur von dem Monat an erbracht werden, in dem die Voraussetzungen hiefür erfüllt sind, sofern das Ansuchen binnen sechs Monaten nach der Körperverletzung oder Gesundheitsschädigung (§ 1 Abs. 2) bzw. nach dem Tod des Beschädigten (§ 1 Abs. 5) gestellt wird. Für die Leistungen nach § 2 Z. 2 bis 6 und Z. 8 beträgt diese Frist zwei Jahre. Wird ein Ansuchen erst nach Ablauf der jeweils vorgesehenen Frist gestellt, so sind die Leistungen nach § 2 Z 1 bis 7 mit Beginn des auf das Ansuchen folgenden Monates zu erbringen.
@@ -161,7 +161,7 @@ und ihnen dadurch Heilungskosten erwachsen sind oder ihre Erwerbsfähigkeit gemi
 - 1. jede für den Bezug der Leistung maßgebende Änderung unverzüglich dem zuständigen Bundesamt für Soziales und Behindertenwesen zu melden und
 - 2. unberechtigt empfangene Hilfeleistungen zu ersetzen, falls er den Bezug oder Fortbezug der Leistung vorsätzlich oder grob fahrlässig durch unwahre Angaben, Verschweigung maßgebender Tatsachen oder Verletzung der Meldepflicht nach Z. 1 herbeigeführt hat, dies vorbehaltlich sonstiger bürgerlich-rechtlicher Ansprüche des Bundes.
 (4) Auf die Rückforderung entgegen den Abs. 2 und 3 zu Unrecht bezogener Beträge kann das Bundesamt für Soziales und Behindertenwesen bei Vorliegen berücksichtigungswerter Umstände, besonders in Berücksichtigung der Familien-, Einkommens- und Vermögensverhältnisse des Empfängers oder wenn das Verfahren zur Schadloshaltung des Bundes mit Kosten oder Weiterungen verbunden wäre, die in keinem Verhältnis zum Schadensbetrage stünden, verzichten. Eine Vereinbarung über die Erstattung in Teilbeträgen ist zulässig; Stundungszinsen sind nicht vorzuschreiben.
-(5) Hilfe nach § 2 Z 7 ruht während einer mit voller Verpflegung verbundenen Heilbehandlung ab dem Tag, der auf den Beginn der Heilbehandlung folgt.
+(5) Hilfe nach § 2 Z 7 ruht während einer mit voller Verpflegung verbundenen Heilbehandlung ab dem Tag, der auf den Beginn der Heilbehandlung folgt. § 12 Abs. 1 des Heeresversorgungsgesetzes ist sinngemäß anzuwenden.
 
 ## § 11
 <!-- {"label":"§ 11","id":"NOR12096406","since":"1972-09-01"} -->
@@ -175,12 +175,6 @@ und ihnen dadurch Heilungskosten erwachsen sind oder ihre Erwerbsfähigkeit gemi
 
 **Übergang von Ersatzansprüchen**
 § 12. Können Personen, denen Leistungen nach diesem Bundesgesetz erbracht werden, den Ersatz des Schadens, der ihnen durch die Handlung im Sinne des § 1 Abs. 2 erwachsen ist, auf Grund anderer gesetzlicher Vorschriften beanspruchen, so geht der Anspruch auf den Bund insoweit über, als dieser Leistungen nach diesem Bundesgesetz erbringt. Für die Wirksamkeit dieses Forderungsüberganges gegenüber dem Schadenersatzpflichtigen gelten der letzte Satz des § 1395 und der erste Satz des § 1396 des allgemeinen bürgerlichen Gesetzbuches sinngemäß.
-
-## § 14
-<!-- {"label":"§ 14","id":"NOR12096409","since":"1990-01-01","amended_by":"BGBl. Nr. 648/1989"} -->
-
-**Belehrung**
-§ 14. Geschädigte, die für Hilfeleistungen nach diesem Bundesgesetz in Betracht kommen, sind über dieses Bundesgesetz zu belehren. Die Belehrung obliegt der Sicherheitsbehörde, welche die Tatsachenfeststellungen trifft und dem Strafgericht erster Instanz, wenn jedoch der Staatsanwalt die Anzeige zurücklegt, diesem.
 
 ## § 14a
 <!-- {"label":"§ 14a","id":"NOR12096410","since":"1978-01-01","amended_by":"BGBl. Nr. 620/1977"} -->
@@ -225,6 +219,12 @@ _________________________
 **Ersatz von Leistungen der Sozial- oder Behindertenhilfe**
 § 13. (1) Unterstützt ein Träger der Sozial- oder Behindertenhilfe auf Grund einer gesetzlichen Pflicht einen Beschädigten oder Hinterbliebenen für eine Zeit, für die ihm nachträglich Hilfe nach diesem Bundesgesetz gewährt wird, so sind dem Träger der Sozial- oder Behindertenhilfe die von diesem geleisteten Unterstützungen bis zur Höhe der nach diesem Bundesgesetz bewilligten Leistungen durch den Bund zu ersetzen. Dies gilt jedoch nicht für das nach Landesgesetzen erbrachte Pflegegeld.
 (2) Die Hilfe nach diesem Bundesgesetz vermindert sich um die Beträge, die zur Befriedigung des Ersatzanspruches des Trägers der Sozial- oder Behindertenhilfe aufgewendet wurden.
+
+## Art. 2 § 14
+<!-- {"label":"Art. 2 § 14","id":"NOR40020016","since":"2002-01-01","amended_by":"BGBl. I Nr. 70/2001"} -->
+
+**Belehrung**
+§ 14. Geschädigte, die für Hilfeleistungen nach diesem Bundesgesetz in Betracht kommen, sind über dieses Bundesgesetz zu belehren. Die Belehrung obliegt der Sicherheitsbehörde, welche die Tatsachenfeststellungen trifft und dem Strafgericht erster Instanz, wenn jedoch die Staatsanwaltschaft die Anzeige zurücklegt, dieser.
 
 ## Art. 2 § 15
 <!-- {"label":"Art. 2 § 15","id":"NOR12096411","since":"1972-09-01"} -->
