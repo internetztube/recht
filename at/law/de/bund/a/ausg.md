@@ -113,7 +113,7 @@ oder einer höheren Funktionsgruppe der betreffenden Verwendungsgruppe zugeordne
 (3) (Anm.: aufgehoben durch BGBl.I Nr.61/1997)
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR12114747","since":"1999-01-01","amended_by":"BGBl. I Nr. 123/1998"} -->
+<!-- {"label":"§ 5","id":"NOR12116394","since":"2000-01-01","amended_by":"BGBl. I Nr. 132/1999"} -->
 
 Abschnitt III
 Ausschreibung und Bewerbung
@@ -121,6 +121,7 @@ Ausschreibung
 § 5. (1) Die Ausschreibung nach den §§ 2 und 3 hat jene Zentralstelle zu veranlassen, in deren Bereich die Betrauung mit einer Funktion wirksam werden soll. In den Fällen des § 4 haben die Ausschreibungen von jenen Dienststellen zu erfolgen, die Dienstbehörden erster Instanz sind und in deren Bereich die Betrauung mit dem Arbeitsplatz wirksam werden soll.
 (2) Die Ausschreibung hat neben den Aufnahme- oder Ernennungserfordernissen jene besonderen Kenntnisse und Fähigkeiten zu enthalten, die für die Erfüllung der mit der ausgeschriebenen Funktion oder des Arbeitsplatzes verbundenen Anforderungen von den Bewerbern erwartet werden. Diese besonderen Kenntnisse und Fähigkeiten sind in Übereinstimmung mit den in der Geschäftseinteilung vorgesehenen Aufgaben der jeweiligen Organisationseinheit festzulegen. Die Ausschreibung hat darüber hinaus über die Aufgaben des Inhabers der ausgeschriebenen Funktion oder des Arbeitsplatzes Aufschluß zu geben. Handelt es sich bei der Funktion oder dem Arbeitsplatz um eine gemäß § 1 Abs. 3 Inländern vorbehaltene Verwendung, ist in der Ausschreibung darauf hinzuweisen.
 (2a) Für Bewerbungen um Funktionen oder Arbeitsplätze der Funktionsgruppe 5 der Verwendungsgruppe A 1, M BO 1 oder M ZO 1 oder einer höheren Funktionsgruppe der betreffenden Verwendungsgruppe hat die Ausschreibung den Hinweis zu enthalten, daß auch Erfahrungen aus qualifizierten Tätigkeiten oder Praktika im Gesamtausmaß von mindestens sechs Monaten in einem Tätigkeitsbereich außerhalb der Dienststelle, in deren Bereich die Betrauung mit dem ausgeschriebenen Arbeitsplatz (Funktion) wirksam werden soll (zB in Wirtschaftsunternehmen), erwünscht sind. Als qualifizierte Tätigkeiten oder Praktika kommen auch solche bei einer Einrichtung der Europäischen Gemeinschaften oder bei einer sonstigen zwischenstaatlichen Einrichtung in Betracht.
+(2b) Liegt in einer bestimmten Funktion oder Verwendung gemäß § 4 der Anteil der Frauen im Wirkungsbereich der jeweiligen Dienstbehörde unter 50%, ist in der Ausschreibung darauf hinzuweisen, daß Bewerbungen von Frauen für die zu besetzende Funktion (Arbeitsplatz) besonders erwünscht sind. Dies gilt nicht für Funktionen (Arbeitsplätze), für die ausschließlich Männer aufgenommen werden können.
 (3) Die Ausschreibung hat möglichst drei Monate vor, spätestens jedoch innerhalb eines Monates nach Freiwerden der Funktion oder des Arbeitsplatzes zu erfolgen. Die Frist von einem Monat verlängert sich auf drei Monate, wenn noch nicht feststeht, ob diese Funktion oder dieser Arbeitsplatz bestehenbleiben oder aufgelassen werden soll. Wird eine Funktion neu begründet oder ein Arbeitsplatz neu geschaffen, so sind diese innerhalb eines Monates ab dem Tag der diesbezüglichen organisatorischen Maßnahme auszuschreiben.
 (4) Die in den §§ 2 und 3 genannten Funktionen sowie die im § 4 Abs. 1 Z 1 umschriebenen und die diesen gemäß § 4 Abs. 2 gleichzuhaltenden Arbeitsplätze sind im „Amtsblatt zur Wiener Zeitung'' auszuschreiben. Die Ausschreibung dieser Funktionen und Arbeitsplätze kann daneben auch auf andere geeignete Weise, insbesondere in den Amtsblättern und Verordnungsblättern, verlautbart werden.
 (5) Für Funktionen nach § 3 sowie Arbeitsplätze nach § 4 Abs. 1 Z 1 und die diesen gemäß § 4 Abs. 2 gleichzuhaltenden Arbeitsplätze kann eine Bekanntgabe nach Abs. 2 im „Amtsblatt zur Wiener Zeitung'' aus Kostengründen entfallen, wenn diese Bekanntgabe auf geeignete Weise behördenintern erfolgt und für alle Bewerber die Kenntnisnahme ermöglicht wird.
@@ -316,18 +317,18 @@ Bekanntmachung und Ausschreibungspflicht
 - 3. sowohl die Ausschreibung als auch das Aufnahmeverfahren einer anderen sachlich geeigneten Dienststelle des Ressorts übertragen.
 
 ## § 22
-<!-- {"label":"§ 22","id":"NOR12109180","since":"1995-01-01","amended_by":"BGBl. Nr. 550/1994"} -->
+<!-- {"label":"§ 22","id":"NOR12116395","since":"2000-01-01","amended_by":"BGBl. I Nr. 132/1999"} -->
 
-Inhalt der Ausschreibung
+**Inhalt der Ausschreibung**
 § 22. (1) In der Ausschreibung sind alle Erfordernisse anzuführen, die die Rechtsvorschriften für die mit der ausgeschriebenen Planstelle verbundene Verwendung (Einstufung) vorsehen.
-(2) Soweit es für die Erfüllung der Aufgaben des vorgesehenen Arbeitsplatzes von wesentlicher Bedeutung ist, kann in der Ausschreibung die Erfüllung zusätzlicher Erfordernisse vorgeschrieben werden (Anforderungsprofil). Bei jedem zusätzlichen Erfordernis ist ausdrücklich anzuführen,
+(2) Soweit es für die Erfüllung der Aufgaben des vorgesehenen Arbeitsplatzes von wesentlicher Bedeutung ist, ist in der Ausschreibung die Erfüllung zusätzlicher Erfordernisse vorzuschreiben (Anforderungsprofil). Bei jedem zusätzlichen Erfordernis ist ausdrücklich anzuführen,
 - 1. ob es unbedingt zu erfüllen ist oder
 - 2. ob von seiner Erfüllung abgesehen wird, wenn sich weder ein geeigneter Bewerber noch eine geeignete Bewerberin meldet, der oder die dieses Erfordernis erfüllt.
 (3) In der Ausschreibung sind ferner anzuführen:
 - 1. die Art des vorgesehenen Auswahlverfahrens (Eignungsprüfung, Aufnahmegespräch, Aufnahmeverfahren nach § 67),
 - 2. die Dienststelle, bei der die Bewerbung einzubringen ist, und
-- 3. - sofern es sich um einen Inländern vorbehaltenen Arbeitsplatz handelt - der Hinweis auf diesen Umstand.
-(4) Liegt in einer bestimmten Verwendung der Anteil der Frauen im Ressort unter 50%, ist in der Ausschreibung darauf hinzuweisen, daß Bewerbungen von Frauen für Planstellen einer solchen Verwendung besonders erwünscht sind. Dies gilt nicht für Planstellen für Verwendungen, für die ausschließlich Männer aufgenommen werden können (zB bestimmte Verwendungen bei den Wachebeamten und im Bundesheer).
+- 3. sofern es sich um einen Inländern vorbehaltenen Arbeitsplatz handelt der Hinweis auf diesen Umstand.
+(4) Liegt in einer bestimmten Verwendung der Anteil der Frauen im Wirkungsbereich der jeweiligen Dienstbehörde unter 50%, ist in der Ausschreibung darauf hinzuweisen, daß Bewerbungen von Frauen für den zu besetzenden Arbeitsplatz besonders erwünscht sind. Dies gilt nicht für Arbeitsplätze, für die ausschließlich Männer aufgenommen werden können.
 (5) Betrifft eine Planstelle einen Arbeitsplatz mit behindertengerechter Ausstattung oder kann für diesen Arbeitsplatz eine behindertengerechte Ausstattung vorgesehen werden, kann die Ausschreibung auf Bewerber und Bewerberinnen beschränkt werden, die entsprechende Behinderungen aufweisen.
 (6) Betrifft die Ausschreibung einen Arbeitsplatz einer in Funktionsgruppen gegliederten Verwendungsgruppe des Allgemeinen Verwaltungsdienstes, des Exekutivdienstes oder des Militärischen Dienstes und soll dieser Arbeitsplatz von Beginn an im Rahmen eines öffentlich-rechtlichen Dienstverhältnisses besetzt werden, so ist in der Ausschreibung auch bekanntzugeben, welcher Funktionsgruppe der Arbeitsplatz zugeordnet ist oder ob es sich um einen der Grundlaufbahn zugeordneten Arbeitsplatz handelt. Ebenso ist in der Ausschreibung auf Art und Dauer der abweichenden Einstufung des Beamten in der Ausbildungsphase hinzuweisen.
 
