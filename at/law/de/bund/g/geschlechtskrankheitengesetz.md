@@ -68,12 +68,10 @@ _______________
 § 7. Aus dem Militärverband entlassene Geschlechtskranke und ansteckungsverdächtige Personen haben längstens innerhalb von zwei Wochen nach erfolgter Entlassung dem für sie zuletzt zuständig gewesenen Militärarzt den Nachweis darüber zu erbringen, daß sie in der Behandlung eines zur Ausübung der Praxis in Österreich berechtigten Arztes, in ambulatorischer Behandlung stehen oder in einem Krankenhause Aufnahme gefunden haben. Wird der Militärbehörde dieser Nachweis nicht innerhalb von längstens zwei Wochen nach Entlassung erbracht, hat diese der nach dem Wohnorte des Entlassenen zuständigen Sanitätsbehörde die Anzeige zu erstatten.
 
 ## § 8
-<!-- {"label":"§ 8","id":"NOR40256899","since":"1945-09-16"} -->
+<!-- {"label":"§ 8","id":"NOR12129675","since":"1993-05-29","amended_by":"BGBl. Nr. 345/1993"} -->
 
 **Belehrung Geschlechtskranker.**
-§ 8. (1) Jeder Arzt, der einen Geschlechtskranken untersucht oder behandelt, ist verpflichtet, ihm das vom Staatsamt für soziale Verwaltung auszugebende Merkblatt gegen Empfangsbestätigung auszuhändigen.
-(2) Bei Pflegebefohlenen hat die Aushändigung des Merkblattes an die die Aufsicht über den Pflegebefohlenen führende Person zu erfolgen.
-(3) Der Arzt hat die Empfangsbestätigung durch drei Jahre aufzubewahren. Erlischt die Berechtigung des Arztes zur Ausübung des Berufes, sind diese Vormerkungen der zuständigen Sanitätsbehörde zu übergeben.
+§ 8. Jeder Arzt, der einen Geschlechtskranken untersucht oder behandelt, ist zu einer eingehenden persönlichen Aufklärung und Beratung verpflichtet. Dabei hat der Arzt den Kranken insbesondere über die Infektionsmöglichkeiten sowie über die Verhaltensregeln zur Vermeidung einer solchen Infektion zu belehren.
 
 ## § 9
 <!-- {"label":"§ 9","id":"NOR12129676","since":"1945-09-16"} -->
@@ -93,11 +91,11 @@ die Ankündigung von Mitteln, Gegenständen oder Verfahren zur Heilung oder Lind
 (2) Ist der Erkrankte (zu Überwachende) nach den Vorschriften über die Sozialversicherung krankenversichert (als Angehöriger mitversichert), so hat der Träger der Sozialversicherung alle aus der Behandlung und Überwachung erwachsende Kosten zu tragen, auch wenn dem Erkrankten im Einzelfall ein Anspruch auf die Leistung nicht zusteht.
 
 ## § 11
-<!-- {"label":"§ 11","id":"NOR40256900","since":"1945-09-16"} -->
+<!-- {"label":"§ 11","id":"NOR12129678","since":"1993-05-29","amended_by":"BGBl. Nr. 345/1993"} -->
 
 **Besondere Ermächtigungen.**
 § 11. (1) Das Staatsamt für soziale Verwaltung wird ermächtigt, für das ganze Gebiet oder für bestimmte Gebietsteile der Republik Österreich eine über die Anordnung des § 4 hinausgehende Meldung der Erkrankungsfälle anzuordnen.
-(2) Ebenso können durch das Staatsamt für soziale Verwaltung im Einvernehmen mit dem Staatsamt für Inneres Vorschriften über gesundheitliche Vorkehrungen und zur Überwachung jener Personen erlassen werden, die mit ihrem Körper unzüchtiges Gewerbe treiben.
+(2) Der Bundesminister für Gesundheit, Sport und Konsumentenschutz kann im Einvernehmen mit dem Bundesminister für Inneres Vorschriften über gesundheitliche Vorkehrungen und zur Überwachung jener Personen erlassen, die gewerbsmäßig sexuelle Handlungen am eigenen Körper dulden oder solche Handlungen an anderen vornehmen.
 (3) Das Staatsamt für soziale Verwaltung kann das in der Anlage A enthaltene Muster für die nach § 4 vorgeschriebene Meldung durch Verordnung abändern oder ergänzen.
 (4) Durch Verordnung des Staatsamtes für soziale Verwaltung können ferner Vorschriften über die Zulassung und Inverkehrbringung von Mitteln, Gegenständen oder von Einrichtungen erlassen werden, die der Verhütung der Übertragung von Geschlechtskrankheiten dienen sollen.
 
