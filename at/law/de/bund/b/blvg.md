@@ -159,7 +159,7 @@ mit monatlich unterschiedlichem Beschäftigungsausmaß der Lehrer mit der Maßga
 sind drei gehaltene Unterrichtsstunden als vier Wochenstunden zu werten. Diese Umrechnung gilt nicht für an Samstag-Vormittagen gehaltene Unterrichtsstunden.
 
 ## § 6
-<!-- {"label":"§ 6","id":"NOR40035072","since":"2002-09-01","amended_by":"BGBl. I Nr. 119/2002"} -->
+<!-- {"label":"§ 6","id":"NOR40061811","since":"2004-09-01","amended_by":"BGBl. I Nr. 176/2004"} -->
 
 § 6. Soweit für einzelne Unterrichtsgegenstände lehrplanmäßig nicht die Erteilung wöchentlicher Unterrichtsstunden (Wochenstunden), sondern
 - 1. nur die Abhaltung von Exkursionen oder tageweisen Lehrveranstaltungen oder
@@ -199,7 +199,7 @@ werden. In diesen Fällen sind solche Verordnungen durch Anschlag in den betreff
 (Anm.: Abs. 8 und 9 aufgehoben durch BGBl. I Nr. 61/1997)
 
 ## § 9
-<!-- {"label":"§ 9","id":"NOR40035082","since":"2002-09-01","amended_by":"BGBl. I Nr. 119/2002"} -->
+<!-- {"label":"§ 9","id":"NOR40061813","since":"2004-09-01","amended_by":"BGBl. I Nr. 176/2004"} -->
 
 Einrechnung von Nebenleistungen
 § 9. (1) Die Tätigkeit des Lehrers, der mit der verwaltungsmäßigen Unterstützung des Direktors betraut ist, wird als eine halbe Wochenstunde der Lehrverpflichtungsgruppe III je Klasse der Schule in die Lehrverpflichtung eingerechnet.
@@ -242,7 +242,7 @@ der Lehrverpflichtungsgruppe II je Schule in die Lehrverpflichtung eines Lehrers
 § 9a. Die von einem Unterrichtspraktikanten in einem Unterrichtsgegenstand zu haltenden Unterrichtsstunden sind in die Lehrverpflichtung des Lehrers einzurechnen, der mit der Betreuung des Unterrichtspraktikanten im betreffenden Unterrichtsgegenstand betraut ist.
 
 ## § 10
-<!-- {"label":"§ 10","id":"NOR40035085","since":"2002-09-01","amended_by":"BGBl. I Nr. 119/2002"} -->
+<!-- {"label":"§ 10","id":"NOR40061815","since":"2004-09-01","amended_by":"BGBl. I Nr. 176/2004"} -->
 
 Einrechnung von Erziehertätigkeiten und Aufsichtsführung
 in die Lehrverpflichtung
@@ -295,14 +295,14 @@ Mitverwendung an einer Schule im Ausland
 (5) Die Beschäftigung von Lehrern in der Betreuung der individuellen Lernzeit und in der Betreuung der Freizeit im Betreuungsteil ganztägiger Schulformen ist ausgenommen die vertretungsweise Betreuung nur mit Zustimmung des Lehrers zulässig.
 
 ## § 13
-<!-- {"label":"§ 13","id":"NOR40043127","since":"2003-09-01","amended_by":"BGBl. I Nr. 71/2003"} -->
+<!-- {"label":"§ 13","id":"NOR40061817","since":"2004-09-01","amended_by":"BGBl. I Nr. 176/2004"} -->
 
-Übergangs- und Schlußbestimmungen
-§ 13. (1) An mittleren und höheren Schulen können für Lehrer, die mit der Implementierung der Software-Komponenten, die für die Vollziehung des Dienst- und Besoldungsrechtes der Lehrer erforderlich sind, an den Schulen betraut sind, in den Unterrichtsjahren 2003/2004 und 2004/2005 je Schule in die Lehrverpflichtung eingerechnet werden:
+**Übergangs- und Schlußbestimmungen**
+§ 13. (1) An mittleren und höheren Schulen können für Lehrer, die mit der Implementierung der Software-Komponenten, die für die Vollziehung des Dienst- und Besoldungsrechtes der Lehrer erforderlich sind, an den Schulen betraut sind, in den Unterrichtsjahren 2004/2005 bis 2006/2007 je Schule in die Lehrverpflichtung eingerechnet werden:
 - 1. bis zu einer Wochenstunde der Lehrverpflichtungsgruppe II bei bis zu zehn Klassen,
 - 2. bis zu zwei Wochenstunden der Lehrverpflichtungsgruppe II bei elf bis 19 Klassen,
 - 3. bis zu drei Wochenstunden der Lehrverpflichtungsgruppe II ab 20 Klassen.
-(2) (Anm.: aufgehoben durch BGBl. I Nr. 127/1999)
+(Anm.: Abs. 2 aufgehoben durch BGBl. I Nr. 127/1999)
 (3) Lehrpflichtermäßigungen im öffentlichen Interesse, die nach § 8 in der bis 31. August 1993 geltenden Fassung gewährt wurden, sind auf das Gesamtausmaß von zehn Jahren gemäß § 8 Abs. 5 in der ab 1. September 1993 geltenden Fassung, höchstens jedoch mit fünf Jahren anzurechnen.
 
 ## § 14
