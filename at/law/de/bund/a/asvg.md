@@ -607,7 +607,7 @@ zu errichten, zu erwerben und zu betreiben oder sich an solchen Einrichtungen zu
 (5) Die für das Land Wien bestehende Gebietskrankenkasse ist ausschließliche Trägerin der Krankenversicherung aller im § 3 Abs. 2 lit. f genannten Personen.
 
 ## § 31
-<!-- {"label":"§ 31","id":"NOR40016382","since":"2001-03-01","amended_by":"BGBl. I Nr. 142/2000"} -->
+<!-- {"label":"§ 31","id":"NOR40018057","since":"2001-04-19","amended_by":"BGBl. I Nr. 35/2001"} -->
 
 **3. UNTERABSCHNITT.**
 **Hauptverband der österreichischen Sozialversicherungsträger**
@@ -659,6 +659,7 @@ zu errichten, zu erwerben und zu betreiben oder sich an solchen Einrichtungen zu
 - 15. für das Zusammenwirken der Versicherungsträger untereinander und mit dem Hauptverband im Bereich des Vertragspartnerrechtes, der Leistungserbringung und Leistungsverrechnung;
 - 16. für die Befreiung von der Rezeptgebühr (Herabsetzung der Rezeptgebühr) sowie für die Befreiung von der Krankenscheingebühr bei Vorliegen einer besonderen sozialen Schutzbedürftigkeit des (der) Versicherten; in diesen Richtlinien ist der für die Befreiung (Herabsetzung) in Betracht kommende Personenkreis nach allgemeinen Gruppenmerkmalen zu umschreiben; darüber hinaus ist eine Befreiungs-(Herabsetzungs-)Möglichkeit im Einzelfall in Berücksichtigung der Familien-, Einkommens- und Vermögensverhältnisse des (der) Versicherten sowie der Art und Dauer der Erkrankung vorzusehen;
 - 16a. für die Befreiung vom Zusatzbeitrag (Herabsetzung des Zusatzbeitrages) für Angehörige nach § 51d bei Vorliegen einer besonderen sozialen Schutzbedürftigkeit des (der) Versicherten; in diesen Richtlinien ist der für die Befreiung (Herabsetzung) in Betracht kommende Personenkreis nach allgemeinen Gruppenmerkmalen zu umschreiben; darüber hinaus ist eine Befreiungs-(Herabsetzungs-)Möglichkeit im Einzelfall in Berücksichtigung der Familien-, Einkommens- und Vermögensverhältnisse des (der) Versicherten vorzusehen;
+- 16b. für die Nachsicht vom Behandlungsbeitrag – Ambulanz bei Vorliegen einer besonderen sozialen Schutzbedürftigkeit des (der) Versicherten;
 - 17. für die Durchführung und Auswertung der Ergebnisse der Jugendlichenuntersuchungen (§ 132a);
 - 18. für die Durchführung und Auswertung der Ergebnisse der Vorsorge(Gesunden)untersuchungen (§ 132b);
 - 19. für die Koordinierung der Aufgaben der Kranken-, Unfall- und Pensionsversicherungsträger bei der Gewährung freiwilliger Leistungen, insbesondere für das koordinierte Zusammenwirken bei der Behandlung von Anträgen;
@@ -2458,6 +2459,28 @@ Bei der Erstattung der Kosten der Krankenbehandlung gemäß § 131 Abs. 1 bis 3 
 (4) Im Falle der Notwendigkeit der Inanspruchnahme ärztlicher Hilfe kann der Ersatz der Reise(Fahrt)kosten nach Maßgabe der Bestimmungen der Satzung gewährt werden. Bei der Festsetzung des Ausmaßes des Kostenersatzes bzw. eines allfälligen Kostenanteiles des Versicherten ist auf die örtlichen Verhältnisse und auf den dem Versicherten für sich bzw. seinen Angehörigen bei Benützung des billigsten öffentlichen Verkehrsmittels erwachsenden Reisekostenaufwand Bedacht zu nehmen; dies gilt auch bei Benützung eines Privatfahrzeuges. Die Satzung kann überdies bestimmen, daß nach diesen Grundsätzen festgestellte Reise(Fahrt)kosten bei Kindern und gebrechlichen Personen auch für eine Begleitperson gewährt werden. Die tatsächliche Inanspruchnahme der Behandlungsstelle ist in jedem Fall nachzuweisen.
 (5) Die Satzung bestimmt unter Bedachtnahme auf Abs. 4, unter welchen Voraussetzungen für gehunfähig erkrankte Versicherte und Angehörige der Transport mit einem Krankentransportwagen zur Inanspruchnahme ärztlicher Hilfe sowie der Ersatz der Kosten für die Inanspruchnahme eines Lohnfuhrwerkes bzw. privaten Kraftfahrzeuges gewährt werden können. Die medizinische Notwendigkeit eines solchen Transportes muß ärztlich bescheinigt sein.
 (6) In den Fällen der Inanspruchnahme einer Leistung eines Psychotherapeuten (Abs. 1 Z 3) hat der (die) Versicherte an den Vertragspartner für Rechnung des Versicherungsträgers einen Behandlungsbeitrag in der Höhe von 20% des jeweiligen Vertragshonorares zu zahlen, wenn Gesamtverträge nach § 349 Abs. 2 bestehen.
+
+## § 135a
+<!-- {"label":"§ 135a","id":"NOR40018101","since":"2001-04-19","amended_by":"BGBl. I Nr. 35/2001"} -->
+
+**Behandlungsbeitrag – Ambulanz**
+§ 135a. (1) Für jede Inanspruchnahme einer ambulanten Behandlung nach diesem Abschnitt
+- 1. in Krankenanstalten, die über Landsfonds finanziert werden,
+- 2. in bettenführenden Vertragskrankenanstalten,
+- 3. in bettenführenden eigenen Einrichtungen der Versicherungsträger (mit Ausnahme der Sonderkrankenanstalten für Rehabilitation), soweit es sich nicht um eine Rehabilitationsmaßnahme oder Jugendlichen- oder Vorsorge-(Gesunden-)Untersuchung handelt,
+ist pro Ambulanzbesuch ein Behandlungsbeitrag zu zahlen. Liegt ein entsprechender Überweisungsschein vor, so beträgt der Behandlungsbeitrag 150 S, sonst 250 S. Der Behandlungsbeitrag darf pro Versicherten (Angehörigen) 1 000 S im Kalenderjahr nicht übersteigen. Der Behandlungsbeitrag ist jeweils für ein Quartal im Nachhinein, erstmalig spätestens am 1. Oktober 2001, einzuheben.
+(2) Der Behandlungsbeitrag darf nicht eingehoben werden
+- 1. für Kinder nach § 123 Abs. 2 Z 2 bis 6 und Abs. 4 sowie Kinder nach § 260 ohne anderes Einkommen,
+- 2. wenn in medizinischen Notfällen, wegen Lebensgefahr oder aus anderen Gründen unmittelbar eine stationäre Aufnahme erfolgt,
+- 3. in Fällen, in denen ein Auftrag eines Sozialversicherungsträgers oder eines Gerichts im Zusammenhang mit einem Verfahren über Leistungssachen zur Einweisung in eine Ambulanz zwecks Befundung und Begutachtung (§ 22 Abs. 3 zweiter Halbsatz KAG in der Fassung des Bundesgesetzes BGBl. I Nr. 5/2001) vorliegt,
+- 4. für Personen, die auf Grund der Richtlinien nach § 31 Abs. 5 Z 16 von der Rezeptgebühr befreit sind,
+- 5. für Personen, die Leistungen infolge einer Schwangerschaft im Rahmen des Mutter-Kind-Passes oder Leistungen aus dem Versicherungsfall der Mutterschaft in Anspruch nehmen,
+- 6. für Personen, die Teile des Körpers nach § 120 Abs. 2 oder Blut(plasma) spenden,
+- 7. bei Behandlung für Dialyse oder bei Strahlen- oder Chemotherapie in Ambulanzen,
+- 8. wenn der (die) Versicherte (Angehörige) im Zusammenhang mit ein und demselben Behandlungsfall an Ambulanzen anderer Fachrichtungen weiterüberwiesen wird.
+Dies gilt nicht, wenn der Ambulanzbesuch durch schuldhafte Beteiligung an einem Raufhandel bedingt ist oder sich als unmittelbare Folge von Trunkenheit oder Missbrauch von Suchtgiften erweist.
+(3) Die Einhebung des Behandlungsbeitrages erfolgt durch die zuständigen Krankenversicherungsträger, denen auch die Feststellung jener Fälle obliegt, in denen nach Abs. 2 kein Behandlungsbeitrag eingehoben werden darf. Der Krankenversicherungsträger hat nach Maßgabe der sozialen Schutzbedürftigkeit des Versicherten auf Antrag von der Einhebung des Behandlungsbeitrages abzusehen oder einen bereits entrichteten Behandlungsbeitrag rückzuerstatten.
+(4) Die mit der Einhebung des Behandlungsbeitrages verbundenen Verwaltungskosten der Krankenversicherungsträger dürfen je Kalenderjahr mit nicht mehr als 6,5% der Summe der in diesem Kalenderjahr vorgeschriebenen Behandlungsbeiträge verrechnet werden und sind bei der Rückführung des Verwaltungs- und Verrechnungsaufwandes nach § 588 Abs. 14 außer Acht zu lassen.
 
 ## § 136
 <!-- {"label":"§ 136","id":"NOR40018073","since":"2001-04-18","amended_by":"BGBl. I Nr. 33/2001"} -->
