@@ -111,10 +111,9 @@ von einem Gericht rechtskräftig verurteilt worden ist.
 (Anm.: Anlage A als PDF dokumentiert)
 
 ## Anl. 2
-<!-- {"label":"Anl. 2","id":"NOR12148754","since":"1992-01-01","amended_by":"BGBl. Nr. 549/1991"} -->
+<!-- {"label":"Anl. 2","id":"NOR40025183","since":"2002-01-01","amended_by":"BGBl. II Nr. 490/2001"} -->
 
-Anlage B
--------------
-zu § 5 Abs. 3
-Betriebsabrechnungsbogen
-(Anm.: Anlage nicht darstellbar, es wird auf die gedruckte Form des BGBl. verwiesen)
+**Anlage B zu § 5 Abs. 3**
+**Betriebsabrechnungsbogen**
+(Anm.: Anlage B als PDF dokumentiert)
+Die Novellierungsanweisung der Novelle BGBl. II Nr. 490/2001 konnte nicht eingearbeitet werden und lautet: „In Anlage B zu § 5 Abs. 3 werden die Bezeichnungen „S“ durch „EURO“ ersetzt.“.)
