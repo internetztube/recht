@@ -1707,48 +1707,6 @@ Sodann hat der Gerichtsvorsteher, falls er nicht eine Stellvertretung anzuordnen
 (5) Richtet sich die Ablehnung gegen einen Schriftführer oder eine andere bei Gericht oder in der Geschäftsstelle verwendete Person, so entscheidet über die Ablehnung der Gerichtsvorsteher. Über die Ablehnung eines Geschwornen oder Schöffen entscheidet vor der Hauptverhandlung die Ratskammer, während der Hauptverhandlung der Vorsitzende (§ 74a StPO.). Im übrigen sind die Bestimmungen der Abs. 1 bis 3 entsprechend anzuwenden (§§ 26, 27 JN., § 45 GOG., §§ 74, 74a StPO.).
 (6) Versuchen, durch Mißbrauch des Ablehnungsrechtes eine Verzögerung des Verfahrens herbeizuführen, ist entgegenzutreten. In bürgerlichen Rechtsachen hat der Richter trotz der Ablehnung alle Handlungen vorzunehmen, die keinen Aufschub gestatten; er hat ferner, wenn die Ablehnung offenbar unbegründet ist und die Absicht vermuten läßt, den Prozeß zu verschleppen, auch eine begonnene Verhandlung fortzusetzen, darf jedoch die Endentscheidung vor rechtskräftiger Zurückweisung der Ablehnung nicht fällen (§ 25 JN.). Wird in einem solchen Falle die Verhandlung bis zum Schlusse durchgeführt, so ist das Urteil binnen acht Tagen nach der rechtskräftigen Zurückweisung der Ablehnung zu fällen (§ 415 ZPO.).
 
-## § 188
-<!-- {"label":"§ 188","id":"NOR12004033","since":"1973-12-01"} -->
-
-§ 188. (Anm.: Aufgehoben durch Art. VIII, § 1, Z 3, BGBl. Nr. 569/1973)
-
-## § 189
-<!-- {"label":"§ 189","id":"NOR12004034","since":"1973-12-01"} -->
-
-§ 189. (Anm.: Aufgehoben durch Art. VIII, § 1, Z 3, BGBl. Nr. 569/1973)
-
-## § 190
-<!-- {"label":"§ 190","id":"NOR12004035","since":"1973-12-01"} -->
-
-§ 190. (Anm.: Aufgehoben durch Art. VIII, § 1, Z 3, BGBl. Nr. 569/1973)
-
-## § 191
-<!-- {"label":"§ 191","id":"NOR12004036","since":"1973-12-01"} -->
-
-§ 191. (Anm.: Aufgehoben durch Art. VIII, § 1, Z 3, BGBl. Nr. 569/1973)
-
-## § 192
-<!-- {"label":"§ 192","id":"NOR12004037","since":"1973-12-01"} -->
-
-§ 192. (Anm.: Aufgehoben durch Art. VIII, § 1, Z 3, BGBl. Nr. 569/1973)
-
-## § 193
-<!-- {"label":"§ 193","id":"NOR12004038","since":"1973-12-01"} -->
-
-§ 193. (Anm.: Aufgehoben durch Art. VIII, § 1, Z 3, BGBl. Nr. 569/1973)
-
-## § 194
-<!-- {"label":"§ 194","id":"NOR12004039","since":"1973-12-01"} -->
-
-§ 194. Befugnisse des amtlichen Armenvertreters und des Armenanwaltes.
-(Anm.: Aufgehoben durch Art. VIII, § 1, Z 3, BGBl. Nr. 569/1973)
-
-## § 195
-<!-- {"label":"§ 195","id":"NOR12004040","since":"1973-12-01"} -->
-
-§ 195. Dem Gerichte obliegende Rücksichten.
-(Anm.: Aufgehoben durch Art. VIII, § 1, Z 3, BGBl. Nr. 569/1973)
-
 ## § 196
 <!-- {"label":"§ 196","id":"NOR12004041","since":"1953-01-01"} -->
 
