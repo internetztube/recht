@@ -15,21 +15,22 @@ language_status: "official"
 ## § 1
 <!-- {"label":"§ 1","id":"NOR40013579","since":"2001-09-01","amended_by":"BGBl. I Nr. 142/2000"} -->
 
-I. HAUPTSTÜCK
-GELTUNGSBEREICH
-Studienförderungsmaßnahmen
-§ 1. (1) Dieses Bundesgesetz regelt die Ansprüche auf
+**I. HAUPTSTÜCK**
+**GELTUNGSBEREICH**
+**Studienförderungsmaßnahmen**
+§ 1. (1) Dieses Bundesgesetz regelt die Ansprüche von Studierenden, die ein Vollzeitstudium betreiben, auf
 - 1. Studienbeihilfen,
 - 2. Versicherungskostenbeiträge,
-- 3. Studienabschlussstipendien und
+- 3. Studienzuschüsse und
 - 4. Beihilfen für Auslandsstudien.
 (2) Weiters können auf Grund dieses Bundesgesetzes
 - 1. Fahrtkostenzuschüsse,
-- 2. Reisekostenzuschüsse,
-- 3. Sprachstipendien,
-- 4. Leistungsstipendien,
-- 5. Förderungsstipendien und
-- 6. Studienunterstützungen
+- 2. Studienabschluss-Stipendien,
+- 3. Reisekostenzuschüsse,
+- 4. Sprachstipendien,
+- 5. Leistungsstipendien,
+- 6. Förderungsstipendien und
+- 7. Studienunterstützungen
 zuerkannt werden.
 (3) Die Gewährung einer Studienförderung berührt einen Anspruch auf Unterhalt weder dem Grunde noch der Höhe nach.
 (4) Zur Beurteilung von Ansprüchen ist der Zeitpunkt der Antragstellung maßgeblich, soweit im folgenden nichts anderes festgelegt ist.
@@ -121,18 +122,14 @@ des Studierenden, seiner Eltern und seines Ehegatten.
 ## § 8
 <!-- {"label":"§ 8","id":"NOR40013580","since":"2001-09-01","amended_by":"BGBl. I Nr. 142/2000"} -->
 
-Einkommen
+**Einkommen**
 § 8. (1) Einkommen im Sinne dieses Bundesgesetzes ist
 - 1. das Einkommen gemäß § 2 Abs. 2 des Einkommensteuergesetzes 1988 (EStG 1988), BGBl. Nr. 400, in der jeweils geltenden Fassung zuzüglich
 - 2. der Hinzurechnungen gemäß § 9 und
 - 3. des Pauschalierungsausgleichs gemäß § 10.
 (2) Sind im Einkommen lohnsteuerpflichtige Einkünfte enthalten, so sind bei der Ermittlung des Einkommens nach Abs. 1 die lohnsteuerpflichtigen Einkünfte gemäß § 11 Abs. 1 anzusetzen. Eine Hinzurechnung derartiger Einkünfte hat auch dann zu erfolgen, wenn zwar nicht im zuletzt veranlagten, jedoch in dem gemäß § 11 Abs. 1 maßgeblichen Kalenderjahr lohnsteuerpflichtige Einkünfte zugeflossen sind. Dies gilt sinngemäß auch für steuerfreie Bezüge gemäß § 9 Z 1 und Z 3.
 (3) Haben Personen, deren Einkommen für die Beurteilung der sozialen Bedürftigkeit maßgeblich ist, im Inland weder ihren Wohnsitz noch ihren gewöhnlichen Aufenthalt oder genießen sie in Österreich auf Grund eines völkerrechtlichen Vertrages oder auf Grund des Bundesgesetzes über die Einräumung von Privilegien und Immunitäten an internationale Organisationen, BGBl. Nr. 677/1977, Befreiung von der Einkommensteuer, so ist das Einkommen unter Anwendung des § 184 der Bundesabgabenordnung (BAO), BGBl. Nr. 194/1961, zu schätzen.
-(4) Bei Feststellung des Einkommens haben bis zum Höchstausmaß von insgesamt 50 000 S jährlich außer Betracht zu bleiben:
-- 1. Einkünfte des Studierenden als höchstens halbbeschäftigter Aushilfsangestellter im Rahmen der Hochschulverwaltung;
-- 2. Entschädigungen gemäß § 13 Abs. 5 des Hochschülerschaftsgesetzes 1973, BGBl. Nr. 309;
-- 3. Einkünfte des Studierenden als Demonstrator, Tutor oder höchstens halbbeschäftigter Studienassistent;
-- 4. Einkünfte von Studierenden aus einer während der Ferien ausgeübten Tätigkeit.
+(Anm.: Abs. 4 aufgehoben durch BGBl. I Nr. 142/2000)
 
 ## § 9
 <!-- {"label":"§ 9","id":"NOR12125507","since":"1994-09-01","amended_by":"BGBl. Nr. 619/1994"} -->
@@ -167,10 +164,10 @@ Z 5, Z 7 und Z 8 EStG 1988, soweit sie bei der Ermittlung des Einkommens abgezog
 ## § 12
 <!-- {"label":"§ 12","id":"NOR40013581","since":"2001-09-01","amended_by":"BGBl. I Nr. 142/2000"} -->
 
-Sonderfälle der Einkommensbewertung
+**Sonderfälle der Einkommensbewertung**
 § 12. (1) Das im Kalenderjahr der Antragstellung zu erwartende Jahreseinkommen ist für die Beurteilung der sozialen Bedürftigkeit zu schätzen, wenn es voraussichtlich eine mindestens ein Jahr dauernde Verminderung um mindestens 10 Prozent gegenüber dem gemäß § 11 zu berücksichtigenden Einkommen erfährt. Eine Schätzung ist nicht zulässig bei Einkommensschwankungen infolge von Zahlungen gemäß den §§ 67 und 68 EStG 1988 oder bei saisonal bedingten Einkommensschwankungen.
 (2) Bei Ableben eines Elternteils, dessen Einkommen zur Beurteilung der sozialen Bedürftigkeit heranzuziehen gewesen wäre, ist das zu erwartende Einkommen aller für die Beurteilung maßgeblichen Personen zu schätzen. Diese Schätzung hat die infolge des Todesfalles anfallenden, regelmäßig wiederkehrenden Einkünfte zum Zeitpunkt der Antragstellung, umgerechnet auf ein Kalenderjahr, heranzuziehen.
-(3) Einkünfte aus Erwerbstätigkeit des Studierenden sowie seines Ehegatten sind zur Beurteilung der sozialen Bedürftigkeit nicht heranzuziehen, wenn vor der ersten Zuerkennung von Studienbeihilfe die Berufstätigkeit aus Studiengründen für mindestens ein Jahr aufgegeben wurde. Steuerfreie Bezüge gemäß § 9 Z 1 und 3 sind zur Beurteilung der sozialen Bedürftigkeit nicht heranzuziehen, wenn - abgesehen von Kapitalerträgen im Sinne des § 97 Abs. 1 und 2 EStG 1988 bis zu einem Höchstbetrag von 5 000 S - ab der Zuerkennung von Studienbeihilfe mindestens ein Jahr kein Einkommen mehr bezogen wird. Einkünfte aus den im § 8 Abs. 4 genannten Tätigkeiten oder Einkünfte aus Berufstätigkeit bis zu dem in § 5 Abs. 2 lit. c des Allgemeinen Sozialversicherungsgesetzes - ASVG, BGBl. Nr. 189/1955, genannten Betrag sind dabei nicht zu berücksichtigen.
+(3) Das Einkommen des Studierenden ist nur insoweit für die Beurteilung der sozialen Bedürftigkeit heranzuziehen, als es in Zeiträumen bezogen wird, für die auch Studienbeihilfe zuerkannt wird. Der Studierende hat anlässlich der Antragstellung eine Erklärung über sein Einkommen in den Zeiträumen abzugeben, für die er Studienbeihilfe beantragt.
 (4) Das Jahreseinkommen des letztvergangenen Kalenderjahres ist auf Antrag des Studierenden heranzuziehen, wenn er dieses Einkommen vollständig durch Einkommensnachweise im Sinne des § 11 Abs. 1 nachweisen kann.
 
 ## § 13
@@ -437,33 +434,33 @@ Höhe der Studienbeihilfe
 
 Zumutbare Unterhalts- und Eigenleistungen
 § 31. (1) Die zumutbare Unterhaltsleistung der Eltern beträgt
-bis zu 65 000 S ................................. 0%
-für die nächsten 65 000 S (bis 130 000 S) ....... 10%
-für die nächsten 75 000 S (bis 205 000 S) ....... 15%
-für die nächsten 150 000 S (bis 355 000 S) ...... 20%
-über 355 000 S .................................. 25%
-der Bemessungsgrundlage. Ein negatives Einkommen gemäß § 2 Abs. 2 EStG 1988 des einen Elternteiles vermindert das Einkommen des anderen Elternteiles nicht. Leben die Eltern nicht in gemeinsamem Haushalt, so beträgt die zumutbare Unterhaltsleistung die Summe der zunächst von jedem Elternteil getrennt zu berechnenden Unterhaltsleistungen.
+bis zu 4 725 Euro ........................................... 0%
+für die nächsten 4 725 Euro (bis 9 450 Euro) ................ 10%
+für die nächsten 5 450 Euro (bis 14 900 Euro) ............... 15%
+für die nächsten 10 905 Euro (bis 25 805 Euro) .............. 20%
+über 25 805 Euro ............................................ 25%
+der Bemessungsgrundlage. Ein negatives Einkommen gemäß § 2 Abs. 2 EStG 1988 des einen Elternteiles vermindert das Einkommen des anderen Elternteiles nicht. Leben die Eltern nicht im gemeinsamen Haushalt, so beträgt die zumutbare Unterhaltsleistung die Summe der zunächst von jedem Elternteil getrennt zu berechnenden Unterhaltsleistungen.
 (2) Von einer geringeren zumutbaren Unterhaltsleistung ist auszugehen, wenn der Studierende nachweist, daß der ihm von einem Elternteil geleistete Unterhalt nicht die sich aus Abs. 1 ergebende Höhe erreicht, obwohl auf Grund der Eignung des Studierenden für das gewählte Studium grundsätzlich ein Unterhaltsanspruch besteht. Der Nachweis ist nur erbracht, wenn das zuständige Gericht dem Studierenden trotz ausdrücklichem Antrag einen niedrigeren Unterhalt als nach den obigen Sätzen zugesprochen hat oder der Studierende den Unterhalt trotz einer zur Hereinbringung der laufenden Unterhaltsbeträge geführten Exekution auf wiederkehrende Leistungen, die künftig fällig werden (§ 291c der Exekutionsordnung, RGBl. Nr. 79/1896), gegebenenfalls einer Exekution zur Sicherstellung (§ 372 der Exekutionsordnung), nicht erhalten hat.
-(3) Die zumutbare Unterhaltsleistung des Ehegatten beträgt 30% des 51 000 S übersteigenden Betrages seiner Bemessungsgrundlage.
-(4) Die zumutbare Eigenleistung des Studierenden umfaßt den 30 000 S übersteigenden Betrag seiner Bemessungsgrundlage.
+(3) Die zumutbare Unterhaltsleistung des Ehegatten beträgt 30% des 3 707 Euro übersteigenden Betrages seiner Bemessungsgrundlage.
+(4) Die zumutbare Eigenleistung des Studierenden umfasst den 5 814 Euro übersteigenden Betrag seiner Bemessungsgrundlage. Bei Berechnung der Studienbeihilfe ist hinsichtlich der zumutbaren Eigenleistung vorerst von den Angaben des Studierenden gemäß § 12 Abs. 3 auszugehen. Nach Vorliegen sämtlicher Nachweise über das Jahreseinkommen ist eine abschließende Berechnung durchzuführen. Die Differenz der ausbezahlten Studienbeihilfe zu einer sich dabei ergebenden höheren Studienbeihilfe ist von der Studienbeihilfenbehörde an den Studierenden auszubezahlen.
 
 ## § 32
 <!-- {"label":"§ 32","id":"NOR40013583","since":"2001-09-01","amended_by":"BGBl. I Nr. 142/2000"} -->
 
 Bemessungsgrundlage
-§ 32. (1) Die Bemessungsgrundlage des Studierenden, der Eltern sowie des Ehegatten des Studierenden umfaßt das Einkommen gemäß den §§ 8 bis 10 abzüglich der Freibeträge gemäß Abs. 4 und der nachstehenden Absetzbeträge für die Personen, für die entweder der Studierende, einer seiner Elternteile oder sein Ehegatte kraft Gesetzes Unterhalt leistet:
-- 1. für jede noch nicht schulpflichtige Person 38 000 S;
-- 2. für jede schulpflichtige Person bis einschließlich der achten Schulstufe 51 000 S;
-- 3. für jede Person nach Absolvierung der achten Schulstufe mit Ausnahme der in Z 4 genannten 58 000 S;
-- 4. für jede Person, die eine der in § 3 genannten Einrichtungen als ordentlicher Studierender besucht oder einem solchen gemäß § 5 gleichgestellt ist, 62 000 S; sofern es sich jedoch um auswärtige Studierende im Sinne des § 26 Abs. 2 handelt, 94 000 S;
-- 5. für jedes erheblich behinderte Kind im Sinne des Familienlastenausgleichsgesetzes weitere 26 000 S.
-(2) Die Absetzbeträge vermindern sich um das 17 000 S übersteigende Einkommen der betreffenden Person. Für den Studierenden selbst steht kein Absetzbetrag zu. Für den zweiten Elternteil ist jedenfalls ein Absetzbetrag in der Höhe gemäß Abs. 1 2 3 zu berücksichtigen.
-(3) Leben die Eltern nicht in gemeinsamem Haushalt und leisten beide für eine Person kraft Gesetzes Unterhalt, so ist das Einkommen jedes Elternteiles um die Hälfte des für diese Person zu berücksichtigenden Absetzbetrages zu vermindern. Ist jedoch das Einkommen eines Elternteiles geringer als der demnach abzuziehende Betrag, so ist der sein Einkommen übersteigende Teilbetrag vom Einkommen des anderen Elternteiles abzuziehen.
+§ 32. (1) Die Bemessungsgrundlage des Studierenden, der Eltern sowie des Ehegatten des Studierenden umfasst das Einkommen gemäß den §§ 8 bis 10 abzüglich der Freibeträge gemäß Abs. 4 und der nachstehenden Absetzbeträge für die Personen, für die entweder der Studierende, einer seiner Elternteile oder sein Ehegatte kraft Gesetzes Unterhalt leistet:
+- 1. für jede Person bis zur Vollendung des 6. Lebensjahres 2 762 Euro;
+- 2. für jede Person nach Vollendung des 6. Lebensjahres bis zur Vollendung des 14. Lebensjahres 3 707 Euro;
+- 3. für jede Person nach Vollendung des 14. Lebensjahres bis zur Vollendung des 18. Lebensjahres 4 216 Euro;
+- 4. für jede Person nach Vollendung des 18. Lebensjahres, die gemäß § 123 Abs. 4 Z 1 ASVG als Angehörige gilt oder die gemäß § 76 Abs. 1 Z 2 ASVG begünstigt in der Krankenversicherung selbst versichert ist oder die Studienbeihilfe bezieht, ein Betrag in der Höhe der Höchststudienbeihilfe gemäß § 26 Abs. 1; sofern es sich jedoch um auswärtige Studierende im Sinne des § 26 Abs. 2 handelt, ein Betrag in der Höhe der Höchststudienbeihilfe gemäß § 26 Abs. 2;
+- 5. für jedes erheblich behinderte Kind im Sinne des Familienlastenausgleichsgesetzes 1967 weitere 1 890 Euro.
+(2) Für den Studierenden selbst steht kein Absetzbetrag zu. Für den zweiten Elternteil ist jedenfalls ein Absetzbetrag in der Höhe gemäß Abs. 1 Z 4 erster Fall zu berücksichtigen.
+(3) Leben die Eltern nicht im gemeinsamen Haushalt und leisten beide für eine Person kraft Gesetzes Unterhalt, so ist das Einkommen jedes Elternteiles um die Hälfte des für diese Person zu berücksichtigenden Absetzbetrages zu vermindern. Ist jedoch das Einkommen eines Elternteiles geringer als der demnach abzuziehende Betrag, so ist der sein Einkommen übersteigende Teilbetrag vom Einkommen des anderen Elternteiles abzuziehen.
 (4) Als Freibeträge sind zu berücksichtigen
 - 1. bei den Eltern sowie dem Ehegatten des Studierenden,
-  - a) wenn Einkünfte aus nichtselbständiger Arbeit im Sinne des § 25 Abs. 1 EStG 1988 zur Berechnung herangezogen werden, jeweils 20 000 S;
-  - b) wenn nur bei einem Elternteil Einkünfte im Sinne der lit. a herangezogen werden, bei diesem 28 000 S;
-- 2. beim Studierenden, seinen Eltern und seinem Ehegatten, sofern ausschließlich Einkünfte aus nichtselbständiger Arbeit im Sinne des § 25 Abs. 1 EStG 1988 und steuerfreie Bezüge gemäß § 9 Z 1 und Z 3 zur Berechnung herangezogen werden, jeweils weitere 19 000 S.
+  - a) wenn Einkünfte aus nichtselbständiger Arbeit im Sinne des § 25 Abs. 1 EStG 1988 zur Berechnung herangezogen werden, jeweils 1 454 Euro;
+  - b) wenn nur bei einem Elternteil Einkünfte im Sinne der lit. a herangezogen werden, bei diesem 2 035 Euro;
+- 2. beim Studierenden, seinen Eltern und seinem Ehegatten, sofern ausschließlich Einkünfte aus nichtselbständiger Arbeit im Sinne des § 25 Abs. 1 EStG 1988 und steuerfreie Bezüge gemäß § 9 Z 1 und Z 3 zur Berechnung herangezogen werden, jeweils weitere 1 381 Euro.
 (5) Die Freibeträge dürfen jedoch die Summe der Einkünfte der jeweiligen Personen aus nichtselbständiger Arbeit im Sinne des § 25 Abs. 1 EStG 1988 nicht überschreiten.
 
 ## § 33
@@ -486,12 +483,17 @@ Einrichtung
 ## § 35
 <!-- {"label":"§ 35","id":"NOR40013584","since":"2001-09-01","amended_by":"BGBl. I Nr. 142/2000"} -->
 
-Zuständigkeit der Studienbeihilfenbehörde
+**Zuständigkeit der Studienbeihilfenbehörde**
 § 35. (1) Die Studienbeihilfenbehörde ist in erster Instanz zuständig für die Erledigung von Anträgen auf
 - 1. Studienbeihilfen,
-- 2. Studienabschlussstipendien und
+- 2. Studienzuschüsse und
 - 3. Beihilfen für Auslandsstudien.
-(2) Die Studienbeihilfenbehörde ist zuständig für die Zuerkennung des Versicherungskostenbeitrages sowie nach Richtlinien des zuständigen Bundesministers für die Ermittlung und Anweisung des Fahrtkostenzuschusses, des Reisekostenzuschusses, der Sprachstipendien und von Studienunterstützungen.
+(2) Die Studienbeihilfenbehörde ist zuständig für die Zuerkennung des Versicherungskostenbeitrages sowie nach Richtlinien des zuständigen Bundesministers
+- 1. für die Gewährung von Studienabschluss-Stipendien,
+- 2. für die Ermittlung und Anweisung des Fahrtkostenzuschusses,
+- 3. für die Ermittlung und Anweisung des Reisekostenzuschusses,
+- 4. für die Ermittlung und Anweisung der Sprachstipendien und
+- 5. für die Ermittlung und Anweisung von Studienunterstützungen.
 (3) Die Studienbeihilfenbehörde ist weiters zur Beratung und Information der Studierenden in Fragen der Studienfinanzierung zuständig.
 
 ## § 36
@@ -558,13 +560,14 @@ Nachweispflichten
 - 9. Bank und Kontonummer des Beihilfenwerbers,
 - 10. Gewährung von Familienbeihilfe und Kinderabsetzbetrag,
 - 11. das Bestehen einer Selbstversicherung in der Krankenversicherung.
-(6) Die folgenden Einrichtungen haben der Studienbeihilfenbehörde auf Anfrage die zur Überprüfung der Anspruchsvoraussetzungen notwendigen und in ihrem Bereich verfügbaren Daten über Einkommen nach diesem Bundesgesetz (§§ 8 bis 10), wenn möglich im automationsunterstützten Datenverkehr, zu übermitteln:
+(6) Die folgenden Einrichtungen haben der Studienbeihilfenbehörde auf Anfrage die zur Überprüfung der Anspruchsvoraussetzungen notwendigen und in ihrem Bereich verfügbaren Daten über Einkommen nach diesem Bundesgesetz (§§ 8 bis 10), über den Bezug von Familienbeihilfe und über die Entrichtung des Studienbeitrages, wenn möglich im automationsunterstützten Datenverkehr zu übermitteln:
 - 1. die Abgabenbehörden des Bundes,
 - 2. die Träger der Sozialversicherung,
 - 3. das Arbeitsmarktservice,
-- 4. die Bundessozialämter.
-(7) Die im § 3 Abs. 1 genannten Einrichtungen haben der Studienbeihilfenbehörde auf Anfrage die zur Überprüfung der Anspruchsvoraussetzungen notwendigen und in ihrem Bereich verfügbaren Daten über Studiennachweise (§§ 20 bis 25a) und über Studienabschlüsse, wenn möglich im automationsunterstützten Datenverkehr, zu übermitteln.
-(8) Die Beschreibung der Daten, der Beginn und die Durchführung des automationsunterstützten Datenverkehrs gemäß Abs. 6 und 7 sind vom Bundesminister für Wissenschaft, Forschung und Kunst im Einvernehmen mit dem für die jeweilige Einrichtung zuständigen Bundesminister nach Maßgabe der technischen und organisatorischen Möglichkeiten durch Verordnung zu bestimmen.
+- 4. die Bundessozialämter,
+- 5. das Bundesrechenzentrum.
+(7) Die im § 3 Abs. 1 genannten Einrichtungen haben der Studienbeihilfenbehörde auf Anfrage die zur Überprüfung der Anspruchsvoraussetzungen notwendigen und in ihrem Bereich verfügbaren Daten über Studiennachweise (§§ 20 bis 25a), über Fortsetzungsmeldungen bzw. Inskriptionen und über Studienabschlüsse, wenn möglich im automationsunterstützten Datenverkehr, zu übermitteln.
+(8) Die Beschreibung der Daten, der Beginn und die Durchführung des automationsunterstützten Datenverkehrs gemäß Abs. 6 und 7 sind vom Bundesminister für Bildung, Wissenschaft und Kultur im Einvernehmen mit dem für die jeweilige Einrichtung zuständigen Bundesminister nach Maßgabe der technischen und organisatorischen Möglichkeiten durch Verordnung zu bestimmen.
 (9) Der Studienbeihilfenbehörde sind Verknüpfungen der nach Abs. 5 bis 7 ermittelten Daten gestattet.
 
 ## § 41
@@ -638,9 +641,9 @@ Nachweise
 <!-- {"label":"§ 49","id":"NOR40013589","since":"2001-09-01","amended_by":"BGBl. I Nr. 142/2000"} -->
 
 Ruhen des Anspruches
-§ 49. (1) Der Anspruch auf Studienbeihilfe ruht während der Semester, in denen Studierende nicht grundsätzlich im vollen Umfang zum Studien- und Prüfungsbetrieb zugelassen sind (§ 3 Abs. 4), und während der vollen Monate, in denen sie am Studium überwiegend behindert sind oder durch mehr als zwei Wochen den Präsenz- oder Zivildienst leisten.
+§ 49. (1) Der Anspruch auf Studienbeihilfe ruht während der Semester, in denen Studierende nicht grundsätzlich im vollen Umfang zum Studien- und Prüfungsbetrieb zugelassen sind (§ 3 Abs. 5), und während der vollen Monate, in denen sie am Studium überwiegend behindert sind oder durch mehr als zwei Wochen den Präsenz- oder Zivildienst leisten.
 (2) Der Anspruch ruht nicht während eines Studiums an einer Universität oder Hochschule künstlerischer Richtung im Ausland in der Dauer von höchstens vier Semestern sowie während eines Studiums an einer Fachhochschule oder an einer der Akademie gleichwertigen Einrichtung im Ausland in der Dauer von höchstens zwei Semestern.
-(3) Der Anspruch ruht während der Monate, in denen Studierende Leistungen nach dem Arbeitslosenversicherungsgesetz 1977, BGBl. Nr. 609, nach dem Karenzurlaubsgeldgesetz, BGBl. Nr. 395/1974, dem Karenzgeldgesetz, BGBl. I Nr. 139/1997, nach dem Arbeitsmarktservicegesetz - AMSG, BGBl. Nr. 313/1994, nach dem Arbeitsvertragsrechts-Anpassungsgesetz - AVRAG, BGBl. Nr. 459/1993, Krankengelder oder Einkünfte aus Berufstätigkeit beziehen, die den Betrag gemäß § 5 Abs. 2 lit. c ASVG übersteigen, ausgenommen hievon sind Einkünfte aus den in § 8 Abs. 4 genannten Tätigkeiten.
+(3) Der Anspruch auf Studienbeihilfe ruht während eines Kalenderjahres in dem Ausmaß, in dem die Bemessungsgrundlage des Studierenden 5 814 Euro übersteigt. Einkünfte des Studierenden in Monaten, für die keine Studienbeihilfe ausbezahlt wird, bleiben dabei außer Betracht.
 (4) (Anm.: aufgehoben durch BGBl. I Nr. 23/1999)
 (5) (Anm.: aufgehoben durch BGBl. I Nr. 98/1997)
 
@@ -717,6 +720,18 @@ Studienabschlussstipendium
 (4) Weist der Studierende nicht innerhalb von sechs Monaten nach der letzten Auszahlung eines Studienabschluss-Stipendiums den Abschluss des geförderten Studiums nach, hat die Studienbeihilfenbehörde den ausbezahlten Betrag mit Bescheid zurückzufordern. Der Antrag kann frühestens drei Monate vor Beginn und muss spätestens drei Monate nach Beginn der beantragten Zuerkennung bei der Studienbeihilfenbehörde eingebracht werden. Die Auszahlung erfolgt durch zwölf Monate.
 (5) Weist der Studierende nicht innerhalb von achtzehn Monaten ab Zuerkennung den Abschluss des Studiums nach, ist das ausbezahlte Studienabschlussstipendium zurückzuzahlen. Für das Erlöschen und für die Rückzahlung des Studienabschlussstipendiums sind § 50 Abs. 1 und § 51 Abs. 1 Z 1 bis 4, Abs. 2, Abs. 3 Z 2 sowie Abs. 4 bis 6 anzuwenden.
 
+## § 52c
+<!-- {"label":"§ 52c","id":"NOR40013592","since":"2001-09-01","amended_by":"BGBl. I Nr. 142/2000"} -->
+
+Studienzuschuss
+§ 52c. (1) Der Studienzuschuss ist eine Förderung zur Tragung des allgemeinen Studienbeitrages oder einer vergleichbaren Studiengebühr an Bildungseinrichtungen gemäß § 3 Abs. 1 oder gleichgestellten Bildungseinrichtungen.
+(2) Für Studienbeihilfenbezieher, die einen Studienbeitrag entrichtet haben, besteht Anspruch auf einen Studienzuschuss. Die Höhe des Studienzuschusses entspricht dem jeweils entrichteten Studienbeitrag für zwei Semester, höchstens jedoch dem allgemeinen Studienbeitrag nach dem Hochschul-Taxengesetz 1972, BGBl. Nr. 76/1972, für zwei Semester.
+(3) Für ordentliche Studierende an Bildungseinrichtungen gemäß § 3 Abs. 1 oder gleichgestellten Bildungseinrichtungen, die einen Studienbeitrag entrichten müssen und keinen Anspruch auf Studienbeihilfe haben, besteht Anspruch auf einen Studienzuschuss, wenn sie die allgemeinen Voraussetzungen für die Studienbeihilfe gemäß § 6 Z 2 bis 4 StudFG erfüllen und die Entrichtung des Studienbeitrages im jeweiligen Semester nachgewiesen haben.
+(4) Der Höchstbetrag des Studienzuschusses für Studierende, die keinen Anspruch auf Studienbeihilfe haben, richtet sich nach Abs. 2. Er vermindert sich jedoch um jenen Betrag, der gemäß § 30 Abs. 2 Z 1 bis 5 die jährlich jeweils mögliche Höchststudienbeihilfe übersteigt. Der sich so ergebende Betrag ist auf ganze Euro zu runden. Wenn der so errechnete jährliche Studienzuschuss 150 Euro unterschreitet, besteht kein Anspruch auf einen Studienzuschuss.
+(5) Der Studienzuschuss ist gemeinsam mit der Studienbeihilfe zu beantragen.
+(6) Der Studienzuschuss ist jährlich zweimal jeweils zur Hälfte im Wintersemester und im Sommersemester auszuzahlen.
+(7) Für das Erlöschen und für die Rückzahlung des Studienzuschusses sind die §§ 50 und 51 anzuwenden. § 49 ist nicht anzuwenden.
+
 ## § 53
 <!-- {"label":"§ 53","id":"NOR12128370","since":"1999-09-01","amended_by":"BGBl. I Nr. 23/1999"} -->
 
@@ -792,14 +807,14 @@ Beihilfe für ein Auslandsstudium an Akademien und Fachhochschulen
 Leistungsstipendien an Universitäten, Universitäten der Künste,
 Theologischen Lehranstalten und Fachhochschul-Studiengängen
 Förderungsziel
-§ 57. Leistungsstipendien an Universitäten, Universitäten der Künste, Theologischen Lehranstalten und für Studierende an Fachhochschul-Studiengängen dienen zur Anerkennung hervorragender Studienleistungen beim Abschluss eines ordentlichen Studiums oder eines Studienabschnittes.
+§ 57. Leistungsstipendien an Universitäten, Universitäten der Künste, Theologischen Lehranstalten und für Studierende an Fachhochschul-Studiengängen dienen zur Anerkennung hervorragender Studienleistungen.
 
 ## § 58
 <!-- {"label":"§ 58","id":"NOR40013594","since":"2001-09-01","amended_by":"BGBl. I Nr. 142/2000"} -->
 
 Zuweisung der Förderungsmittel
-§ 58. (1) Pro Studienjahr ist für Leistungsstipendien an Universitäten, Universitäten der Künste, Theologischen Lehranstalten und Fachhochschul-Studiengängen insgesamt ein Betrag von 1% der im Bereich des Bundesministeriums für Wissenschaft und Verkehr im letzten Kalenderjahr für die Studienförderung aufgewendeten Mittel zur Verfügung zu stellen.
-(2) Der Bundesminister für Wissenschaft und Verkehr hat durch Verordnung diese Budgetmittel auf die einzelnen Universitäten, Fakultäten, Universitäten der Künste, Theologischen Lehranstalten und Fachhochschul-Studiengänge nach der Zahl der im abgelaufenen Studienjahr erfolgten Studienabschlüsse österreichischer Studierender aufzuteilen. Bei im Aufbau befindlichen Ausbildungen ist die voraussichtliche Zahl von Absolventen zu berücksichtigen. Der Betrag darf je Zuweisung 10 000 S nicht unterschreiten.
+§ 58. (1) Pro Studienjahr ist für Leistungsstipendien an Universitäten, Universitäten der Künste, Theologischen Lehranstalten und Fachhochschul-Studiengängen insgesamt ein Betrag von 3% der im Bereich des Bundesministeriums für Bildung, Wissenschaft und Kultur, Vollziehungsbereich Wissenschaft (Budgetkapitel 14), im letzten Kalenderjahr für die Studienförderung aufgewendeten Mittel zur Verfügung zu stellen.
+(2) Der Bundesminister für Bildung, Wissenschaft und Kultur hat durch Verordnung diese Budgetmittel auf die einzelnen Universitäten, Fakultäten, Universitäten der Künste, Theologischen Lehranstalten und Fachhochschul-Studiengänge nach der Zahl der im abgelaufenen Studienjahr erfolgten Studienabschlüsse österreichischer Studierender aufzuteilen. Bei im Aufbau befindlichen Ausbildungen ist die voraussichtliche Zahl von Absolventen zu berücksichtigen. Der Betrag darf je Zuweisung 700 Euro nicht unterschreiten.
 
 ## § 59
 <!-- {"label":"§ 59","id":"NOR40010170","since":"2000-09-01","amended_by":"BGBl. I Nr. 76/2000"} -->
@@ -817,19 +832,18 @@ Ausschreibung
 ## § 60
 <!-- {"label":"§ 60","id":"NOR40013595","since":"2001-09-01","amended_by":"BGBl. I Nr. 142/2000"} -->
 
-Voraussetzungen
+**Voraussetzungen**
 § 60. (1) Voraussetzungen für die Zuerkennung eines Leistungsstipendiums sind:
-- 1. die Absolvierung des Studiums oder des Studienabschnittes innerhalb des jeweiligen Studienjahres,
-- 2. die Absolvierung des ordentlichen Studiums oder des Studienabschnittes innerhalb der Anspruchsdauer (§ 18) unter Berücksichtigung allfälliger wichtiger Gründe (§ 19),
-- 3. ein Notendurchschnitt der maßgeblichen Diplomprüfung oder des Rigorosums von nicht schlechter als 2,0 und
-- 4. die Erfüllung der Ausschreibungsbedingungen.
+- 1. die Einhaltung der Anspruchsdauer (§ 18) des jeweiligen Studienabschnittes unter Berücksichtigung allfälliger wichtiger Gründe (§ 19),
+- 2. ein Notendurchschnitt der zur Beurteilung herangezogenen Prüfungen, Lehrveranstaltungen und wissenschaftlichen Arbeiten von nicht schlechter als 2,0 und
+- 3. die Erfüllung der Ausschreibungsbedingungen.
 (2) Das Vorliegen der Voraussetzungen ist vom zuerkennenden Organ zu beurteilen.
 
 ## § 61
 <!-- {"label":"§ 61","id":"NOR40013596","since":"2001-09-01","amended_by":"BGBl. I Nr. 142/2000"} -->
 
 Zuerkennung
-§ 61. (1) Ein Leistungsstipendium darf 10 000 S nicht unterschreiten und 20 000 S nicht überschreiten.
+§ 61. (1) Ein Leistungsstipendium darf die Höhe des allgemeinen Studienbeitrages nach dem Hochschul-Taxengesetz 1972 für zwei Semester nicht unterschreiten und 1 500 Euro nicht überschreiten.
 (2) Die Zuerkennung der Leistungsstipendien erfolgt im Rahmen der Privatwirtschaftsverwaltung auf Grund von Bewerbungen der Studierenden. Auf die Zuerkennung besteht kein Rechtsanspruch.
 (3) An Universitäten und Universitäten der Künste erfolgt die Zuerkennung im selbständigen Wirkungsbereich durch das oberste akademische Kollegialorgan, an in Fakultäten gegliederten Universitäten durch das Fakultätskollegium; an Universitäten, die nach dem Universitätsorganisationsgesetz 1993 - UOG 1993, BGBl. Nr. 805, und an Universitäten der Künste, die nach dem KUOG eingerichtet sind, durch den Studiendekan; an Theologischen Lehranstalten und an Fachhochschul-Studiengängen durch den Leiter der Einrichtung nach Anhörung der an der Einrichtung bestehenden Vertretung der Studierenden.
 (4) Die Bewerber sind von der Entscheidung über ihre Bewerbung unverzüglich zu verständigen.
@@ -921,8 +935,8 @@ Studienunterstützungen
 ## § 70
 <!-- {"label":"§ 70","id":"NOR40013597","since":"2001-09-01","amended_by":"BGBl. I Nr. 142/2000"} -->
 
-Verfahren
-§ 70. Auf Verfahren über die Zuerkennung von Studienbeihilfe, Versicherungskostenbeitrag, Studienabschlussstipendium und Beihilfe für Auslandsstudien ist das AVG anzuwenden, soweit die §§ 39 bis 46 nichts anderes bestimmen.
+**Verfahren**
+§ 70. Auf Verfahren über die Zuerkennung von Studienbeihilfe, Versicherungskostenbeitrag, Studienzuschuss und Beihilfe für Auslandsstudien ist das AVG anzuwenden, soweit die §§ 39 bis 46 nichts anderes bestimmen.
 
 ## § 71
 <!-- {"label":"§ 71","id":"NOR12124032","since":"1992-09-01"} -->
@@ -1032,3 +1046,4 @@ Vollziehung
 (17) Der § 3 Abs. 2 Z 1, Abs. 3, 4, 5 und 6, der § 15 Abs. 3, 4 und 5, der § 56 Abs. 4, der § 56a Abs. 1, der § 56b Abs. 1, der § 56c Abs. 1, der § 59, der § 65, der § 67 Abs. 2, der § 75 Abs. 7 und 21 sowie der § 78 Abs. 17 in der Fassung des Bundesgesetzes BGBl. I Nr. 76/2000 treten mit 1. September 2000 in Kraft.
 (18) Der § 1 Abs. 1 und 2, der § 3 Abs. 1, der § 5 Abs. 1, 2 und 3, der § 11 Abs. 1, der § 17 Abs. 4, der § 18 Abs. 1 und 5, der § 19 Abs. 4 und 6, der § 20 Abs. 1, 3 bis 7, der § 21 Abs. 1, 3 und 4, der § 22a Abs. 1, der § 23 Abs. 5, der § 24, der § 26, der § 27 Abs. 1, der § 28, der § 29, der § 30 Abs. 2, 5 und 6, der § 31 Abs. 1, 3 und 4, der § 32, der § 33 Abs. 2 und 3, der § 34 Abs. 2, der § 35 Abs. 1 und 2, der § 37, der § 38, der § 39 Abs. 2, 4 und 5, der § 40 Abs. 6 und 8, der § 41 Abs. 3, der § 46 Abs. 1, der § 49 Abs. 1, der § 50 Abs. 2, der § 51 Abs. 2, 3, 4 und 6, der § 52a Abs. 1 und 2, der § 52b, der § 55, der § 56 Abs. 1, der § 58 Abs. 1 und 2, der § 61 Abs. 1, der § 62 Abs. 1, 2 und 4, der § 64 Abs. 1 und 2, der § 67 Abs. 1, der § 68, der § 68a Abs. 1 und 2, der § 69, der § 73 sowie der § 76 Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 76/2000 treten mit 1. September 2001 in Kraft.
 (19) (Verfassungsbestimmung) § 3 Abs. 2 Z 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 76/2000 tritt mit 1. September 2001 in Kraft.
+(20) § 1 Abs. 1, § 12 Abs. 3, § 31 Abs. 4, § 32 Abs. 1 Z 4, § 35 Abs. 1, § 40 Abs. 6 und 7, § 49 Abs. 3, § 52b Abs. 1 und 3, § 52c, § 57, § 58 Abs. 1, § 60 Abs. 1, § 61 Abs. 1, § 70 und § 78 Abs. 20 in der Fassung des Bundesgesetzes BGBl. I Nr. 142/2000 treten mit 1. September 2001 in Kraft. § 8 Abs. 4 tritt mit 31. August 2001 außer Kraft.
