@@ -753,37 +753,32 @@ Art. III der 28. Gehaltsgesetz-Novelle, BGBl. Nr. 396/1975, ist ab 1. September 
 ## Art. 3
 <!-- {"label":"Art. 3","id":"NOR12161331","since":"1981-07-01"} -->
 
-**Artikel III**
-**(Anm.: aus BGBl. Nr. 677/1978, zu den §§ 50 und 50a, BGBl. Nr. 54/1956)**
-Für das Erreichen der Dienstalterszulage gemäß § 50 des Gehaltsgesetzes 1956 und für die Berechnung des vierjährigen Zeitraumes gemäß § 50a Abs. 1 des Gehaltsgesetzes 1956 sind Personalzulagen, die Universitäts(Hochschul)professoren auf Grund des Gesetzes StGBl. Nr. 94/1920 im Ausmaß von Vorrückungsbeträgen zuerkannt wurden, mit zwei Jahren je Vorrückungsbetrag anzurechnen.
+Artikel III
+(1) (Anm.: Zu § 12 Abs. 2 Z 7 des Gehaltsgesetzes 1956, BGBl. Nr. 54) § 12 Abs. 2 Z 7 des Gehaltsgesetzes 1956 in der Fassung des Art. I ist mit der Maßgabe anzuwenden, daß sich das für die Anrechnung von Praxiszeiten dort vorgesehene Höchstausmaß entsprechend vermindert, wenn dem Beamten bereits zuvor solche Praxiszeiten nach § 12 Abs. 3 des Gehaltsgesetzes 1956 für die Ermittlung des Vorrückungsstichtages angerechnet wurden.
+(2) (Anm.: Aufgehoben durch Art. XI Z 5 des Bundesgesetzes BGBl. Nr. 306/1981)
+(3) (Anm.: Aufgehoben durch Art. XI Z 5 des Bundesgesetzes BGBl. Nr. 306/1981)
+(4) (Anm.: Aufgehoben durch Art. XI Z 5 des Bundesgesetzes BGBl. Nr. 306/1981)
+(5) (Anm.: Aufgehoben durch Art. XI Z 5 des Bundesgesetzes BGBl. Nr. 306/1981)
+(6) (Anm.: Aufgehoben durch Art. XI Z 5 des Bundesgesetzes BGBl. Nr. 306/1981)
+(7) (Anm.: Aufgehoben durch Art. XI Z 5 des Bundesgesetzes BGBl. Nr. 306/1981)
+(8) (Anm.: Aufgehoben durch Art. XI Z 5 des Bundesgesetzes BGBl. Nr. 306/1981)
+(9) (Anm.: Aufgehoben durch Art. XI Z 5 des Bundesgesetzes BGBl. Nr. 306/1981)
 
 ## Art. 4
 <!-- {"label":"Art. 4","id":"NOR12161332","since":"1981-07-01"} -->
 
 Artikel IV
 (1) (Anm.: Gegenstandslos)
-(2) (Anm.: Zu § 51b Abs. 2 des Gehaltsgesetzes 1956, BGBl. Nr. 54) Solange eine Statistik im Sinne des § 51b Abs. 2 des Gehaltsgesetzes 1956 für die nach § 12 und § 111 Abs. 4 des Universitäts-Organisationsgesetzes geteilten Fakultäten nicht vorliegt, gebührt den Dekanen und Prodekanen der nachstehend angeführten Fakultäten sowie den Ordentlichen Universitätsprofessoren, die die Funktion eines Dekans oder Prodekans an einer dieser Fakultäten ausüben, die Amtszulage entsprechend den nachstehend angeführten Amtszulagengruppen.
-Amtszulagengruppe II:
-Geisteswissenschaftliche Fakultät der Universität Wien
-Amtszulagengruppe III:
-Rechtswissenschaftliche Fakultät der Universität Wien Grund- und Integrativwissenschaftliche Fakultät der Universität
-Wien
-Formal- und Naturwissenschaftliche Fakultät der Universität Wien
-Geisteswissenschaftliche Fakultät der Universität Graz Naturwissenschaftliche Fakultät der Universität Graz Geisteswissenschaftliche Fakultät der Universität Salzburg Amtszulagengruppe IV:
-Sozial- und Wirtschaftswissenschaftliche Fakultät der Universität Wien
-Rechtswissenschaftliche Fakultät der Universität Graz Sozial- und Wirtschaftswissenschaftliche Fakultät der Universität Graz
-Rechtswissenschaftliche Fakultät der Universität Innsbruck Sozial- und Wirtschaftswissenschaftliche Fakultät der Universität Innsbruck
-Geisteswissenschaftliche Fakultät der Universität Innsbruck
-Naturwissenschaftliche Fakultät der Universität Innsbruck
-Naturwissenschaftliche Fakultät der Universität Salzburg Fakultät für Raumplanung und Architektur der Technischen
-Universität Wien
-Fakultät für Bauingenieurwesen der Technischen Universität Wien
-Fakultät für Maschinenbau der Technischen Universität Wien
-Fakultät für Elektrotechnik der Technischen Universität Wien
-Fakultät für Architektur der Technischen Universität Graz
-Fakultät für Bauingenieurwesen der Technischen Universität Graz
-Fakultät für Maschinenbau der Technischen Universität Graz
-Fakultät für Elektrotechnik der Technischen Universität Graz Rechtswissenschaftliche Fakultät der Universität Linz Sozial- und Wirtschaftswissenschaftliche Fakultät der Universität Linz
+(2) (Anm.: Gegenstandslos)
+(3) (Anm.: Gegenstandslos)
+(4) (Anm.: Gegenstandslos)
+(5) (Anm.: Gegenstandslos)
+(6) (Anm.: Zu § 28 des Gehaltsgesetzes 1956, BGBl. Nr. 54) Auf Beamte der Dienstklasse IV der Verwendungsgruppe D, die sich am 1. Juli 1981 in der Gehaltsstufe 1 oder 2 dieser Dienstklasse befinden, sind die bis zum 30. Juni 1981 geltenden Bestimmungen über die Gehaltsansätze der Gehaltsstufen 1 und 2 der Dienstklasse IV so lange weiter anzuwenden, bis diese Beamten im Wege der Vorrückung die Gehaltsstufe 3 erreichen. Diese Gehaltsansätze erhöhen sich im Falle einer allgemeinen Gehaltserhöhung für Bundesbeamte mit Wirksamkeit vom Tag dieser allgemeinen Gehaltserhöhung um jenen Hundertsatz, um den das Gehalt der Gehaltsstufe 2 der Dienstklasse V angehoben wird. Dabei sind Restbeträge von 50 g und mehr auf volle Schillingbeträge aufzurunden und Restbeträge von weniger als 50 g zu vernachlässigen.
+(7) (Anm.: Gegenstandslos)
+(8) (Anm.: Gegenstandslos)
+(9) (Anm.: Gegenstandslos)
+(10) (Anm.: Gegenstandslos)
+(11) (Anm.: Gegenstandslos)
 
 ## Art. 5
 <!-- {"label":"Art. 5","id":"NOR12161228","since":"1969-03-01"} -->
