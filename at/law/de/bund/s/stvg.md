@@ -12,6 +12,14 @@ language_status: "official"
 
 # Strafvollzugsgesetz
 
+## § 7
+<!-- {"label":"§ 7","id":"NOR12028167","since":"1972-01-01","amended_by":"BGBl. Nr. 480/1971"} -->
+
+**Zuständigkeit und Verfahren**
+§ 7. (1) Die Anordnung des Vollzuges (§ 3) und die Entscheidungen nach den §§ 4 bis 6 stehen dem Vorsitzenden (Einzelrichter) des erkennenden Gerichtes zu.
+(2) Die in den §§ 4 bis 6 bezeichneten Entscheidungen haben durch Beschluß zu erfolgen. Gegen diesen Beschluß steht dem öffentlichen Ankläger und dem Verurteilten die Beschwerde an den übergeordneten Gerichtshof offen. Die Beschwerde ist binnen vierzehn Tagen einzubringen.
+(3) Kann über einen Antrag auf eine der Entscheidungen nach den §§ 4 bis 6 nicht sofort entschieden werden oder wird gegen eine dieser Entscheidungen Beschwerde erhoben, so ist die Anordnung des Strafvollzuges bis zur Entscheidung erster oder zweiter Instanz vorläufig zu hemmen, wenn es nicht des unverzüglichen Vollzuges bedarf, um der Begehung strafbarer Handlungen durch andere entgegenzuwirken, und der Antrag oder die Beschwerde nicht offenbar aussichtslos ist.
+
 ## § 12
 <!-- {"label":"§ 12","id":"NOR12028172","since":"1970-01-01"} -->
 
@@ -281,6 +289,13 @@ language_status: "official"
 (2) Erhöht sich nach Inkrafttreten dieses Bundesgesetzes bis zum 1. März eines Kalenderjahres der vom Österreichischen Statistischen Zentralamt veröffentlichte Index der Verbraucherpreise gegenüber dem Stande im Zeitpunkt der Veröffentlichung dieses Bundesgesetzes in einem Ausmaß, daß eine entsprechende Erhöhung des im Abs. 1 lit. a genannten Betrages 10 g beträgt, so hat das Bundesministerium für Justiz durch Verordnung für das folgende Kalenderjahr die im Abs. 1 genannten Beträge entsprechend zu erhöhen. Ergeben sich dabei Beträge, die nicht durch 10 g teilbar sind, so sind sie, wenn die Endziffer des ermittelten Betrages wenigstens fünf erreicht, auf den nächsten durch 10 g teilbaren Betrag aufzurunden, andernfalls auf den nächsten durch 10 g teilbaren Betrag abzurunden.
 (3) Die Arbeitsvergütung kann statt als Zeitvergütung als Stückvergütung gewährt werden, insoweit dadurch ein Anreiz zu Mehrleistung zu erwarten ist. Die Höhe der Stückvergütung ist vom Bundesministerium für Justiz auf der Grundlage der Zeitvergütung nach Abs. 1 und 2 durch Verordnung festzustellen.
 
+## § 53
+<!-- {"label":"§ 53","id":"NOR12028212","since":"1972-01-01","amended_by":"BGBl. Nr. 480/1971"} -->
+
+**Außerordentliche Arbeitsvergütung**
+§ 53. (1) Als Vergünstigung kann besonders fleißigen Strafgefangenen eine außerordentliche Arbeitsvergütung bis zum Höchstmaß einer Monatsvergütung der höchsten Vergütungsstufe (§ 52 Abs. 1) gewährt werden. Der Gesamtbetrag der einem Strafgefangenen gewährten außerordentlichen Arbeitsvergütungen darf innerhalb eines Kalenderjahres das Doppelte dieses Höchstmaßes nicht übersteigen. Erstreckt sich die Strafzeit nur über einen Teil des Kalenderjahres, so verringert sich der zulässige Gesamtbetrag entsprechend.
+(2) Strafgefangenen kann als Vergünstigung auch gestattet werden, im Ausmaß des Abs. 1 Geldzuwendungen von privaten Auftraggebern als weitere außerordentliche Arbeitsvergütung anzunehmen (§ 54 Abs. 1). Eine Anrechnung solcher Zuwendungen auf die an die Anstalt zu zahlende Vergütung ist unzulässig.
+
 ## § 54
 <!-- {"label":"§ 54","id":"NOR12028213","since":"1970-01-01"} -->
 
@@ -332,11 +347,26 @@ language_status: "official"
 (2) Die Bücherei hat in ausreichendem Umfang bildende und schöngeistige Werke, von denen keine Gefährdung des erzieherischen Zwecks der Strafe zu befürchten ist, sowie religiöse Schriften zu umfassen. Es sind auch entsprechende Zeitschriften zu halten.
 (3) Bei der Ausgabe des Lesestoffes ist auf die Persönlichkeit des Strafgefangenen und die Art des Strafvollzuges Bedacht zu nehmen.
 
+## § 60
+<!-- {"label":"§ 60","id":"NOR12028219","since":"1972-01-01","amended_by":"BGBl. Nr. 480/1971"} -->
+
+**Eigene Bücher und Zeitschriften**
+§ 60. (1) Die Strafgefangenen dürfen sich zum Zwecke ihrer Fortbildung oder Unterhaltung auf eigene Kosten Bücher beschaffen und eine Zeitung oder Zeitschrift halten, soweit davon keine Gefährdung der Sicherheit und Ordnung in der Anstalt oder des erzieherischen Zwecks der Strafe zu befürchten ist. Für die Beschaffung von Büchern, die ihrer Fortbildung dienen, dürfen Strafgefangene auch Gelder verwenden, die ihnen sonst für die Verschaffung von Leistungen im Strafvollzug nicht zur Verfügung stehen.
+(2) Zeitungen und Zeitschriften sind ausschließlich durch Vermittlung der Anstalt zu beziehen. Die Anstalt hat Einzelnummern oder Teile derselben, von denen eine Gefährdung der im Abs. 1 bezeichneten Art zu besorgen ist, zurückzuhalten oder in einer dem Gebote der Wirtschaftlichkeit entsprechenden Weise unkenntlich zu machen. Zeitungen, die Strafgefangenen eingehändigt worden sind, sind ihnen wenigstens eine Woche hindurch zu belassen und sodann wieder abzunehmen; mit der Abnahme gehen sie in das Eigentum des Bundes über.
+
 ## § 61
 <!-- {"label":"§ 61","id":"NOR12028220","since":"1970-01-01"} -->
 
 **Arbeit in der Freizeit**
 § 61. Die Strafgefangenen dürfen in der Freizeit in ihren Hafträumen Arbeiten der im § 45 Abs. 2 zweiter Satz bezeichneten Art für Rechnung des Bundes (§ 51) verrichten oder für wohltätige Zwecke arbeiten. Ebenso dürfen sie für sich und ihre Angehörigen Gegenstände anfertigen, die zum persönlichen Gebrauch bestimmt sind. Arbeiten, durch die die Sicherheit und Ordnung in der Anstalt gefährdet oder Mitgefangene belästigt würden, sind verboten.
+
+## § 62
+<!-- {"label":"§ 62","id":"NOR12028221","since":"1972-01-01","amended_by":"BGBl. Nr. 480/1971"} -->
+
+**Schriftliche Arbeiten**
+§ 62. (1) Die Strafgefangenen dürfen zu ihrer Fortbildung oder zur Förderung ihres Fortkommens nach der Entlassung in der Freizeit in Hefte oder Bücher mit fortlaufend numerierten Blättern schreiben, darin rechnen oder technische Zeichnungen und dergleichen anfertigen. In solche Aufzeichnungen darf ohne Zustimmung des Strafgefangenen nur der Anstaltsleiter oder ein von ihm damit besonders beauftragter Strafvollzugsbediensteter Einsicht nehmen.
+(2) Die Aufzeichnungen müssen leserlich, verständlich, unzweideutig und im allgemeinen in deutscher Sprache abgefaßt und in Vollschrift geschrieben sein. Angehörigen einer inländischen sprachlichen Minderheit ist der Gebrauch ihrer Sprache gestattet. Strafgefangenen, die der deutschen Sprache nicht mächtig sind, ist der Gebrauch einer Fremdsprache zu gestatten.
+(3) Sind die Voraussetzungen für die Ausübung dieses Rechtes (§ 58 Abs. 2) weggefallen, so sind die Aufzeichnungen abzunehmen. Die Aufzeichnungen sind in diesem Falle zu den Personalakten zu nehmen und dem Strafgefangenen bei seiner Entlassung auszuhändigen, es sei denn zu besorgen, daß der Entlassene davon zum Zwecke der Begehung einer gerichtlich strafbaren Handlung Gebrauch machen werde.
 
 ## § 63
 <!-- {"label":"§ 63","id":"NOR12028222","since":"1970-01-01"} -->
@@ -623,6 +653,17 @@ Die Unterbrechung darf nur gewährt werden, wenn eine Unterkunft und der Unterha
 **Nichteinrechnung in die Strafzeit**
 § 115. Hat sich ein Strafgefangener durch eine Selbstbeschädigung oder durch eine andere Ordnungswidrigkeit vorsätzlich seiner Arbeitspflicht entzogen, so ist dem Strafgefangenen die wegen dieser Ordnungswidrigkeit im Hausarrest zugebrachte Zeit ganz oder teilweise nicht in die Strafzeit einzurechnen. Hierüber hat das Vollzugsgericht auf Antrag des Anstaltsleiters zu entscheiden (§ 16 Abs. 2 Z. 6).
 
+## § 116
+<!-- {"label":"§ 116","id":"NOR12028278","since":"1972-01-01","amended_by":"BGBl. Nr. 480/1971"} -->
+
+**Verfahren bei Ordnungswidrigkeiten**
+§ 116. (1) Über die Verhängung von Ordnungsstrafen hat unbeschadet der Bestimmung des § 108 die Vollzugsbehörde erster Instanz zu entscheiden. Richtet sich die Ordnungswidrigkeit aber gegen die Person des Leiters eines gerichtlichen Gefangenenhauses, so steht die Entscheidung der Vollzugsoberbehörde, richtet sie sich gegen die Person des Leiters einer Strafvollzugsanstalt, dem Bundesministerium für Justiz zu. Die Zuständigkeit bleibt auch erhalten, wenn der Strafgefangene während eines anhängigen Ordnungsstrafverfahrens in eine andere Anstalt überstellt wird.
+(2) Ist ein Strafgefangener einer mit einer Strafe zu ahndenden Ordnungswidrigkeit verdächtig und erscheint seine Absonderung von den übrigen Strafgefangenen zur Aufrechterhaltung der Sicherheit und Ordnung in der Anstalt zweckmäßig, so kann ihn der unmittelbar aufsichtführende Vollzugsbedienstete von den übrigen Strafgefangenen absondern und in einen besonderen Einzelraum oder, falls der Strafgefangene in Einzelhaft angehalten wird, auch in seinen gewöhnlichen Haftraum einweisen.
+(3) Wird ein Strafgefangener einer Ordnungswidrigkeit beschuldigt, wegen der eine Strafe zu verhängen wäre, so ist er zu dieser Anschuldigung zu hören. Soweit danach der Sachverhalt nicht genügend geklärt erscheint, sind weitere Erhebungen anzustellen. Wäre nach dem Ergebnis dieser Erhebungen eine Strafe zu verhängen, so ist der Strafgefangene neuerlich zu hören.
+(4) Ein Straferkenntnis hat, wenn sich die Ordnungswidrigkeit nicht gegen die Person des Anstaltsleiters gerichtet hat, dieser, sonst sein Stellvertreter dem Strafgefangenen zu verkünden. Zugleich ist der Strafgefangene über die Möglichkeit einer Beschwerde (§ 120) zu belehren. Auf sein Verlangen ist ihm eine schriftliche Ausfertigung des Erkenntnisses zuzustellen. Der wesentliche Inhalt des Erkenntnisses ist in den Personalakten des Strafgefangenen ersichtlich zu machen.
+(5) Soweit in diesem Bundesgesetz nichts anderes bestimmt wird, sind Strafen unverzüglich zu vollziehen. Ist an einem Strafgefangenen die Strafe des Hausarrestes vollzogen worden, so darf eine solche Strafe an ihm erst wieder nach Verstreichen eines Zeitraumes von vier Wochen vollzogen werden.
+(6) Die erkennende Behörde (Abs. 1) kann die im § 109 Z. 2, 3 und 5 angeführten Strafen ganz oder teilweise unbedingt oder unter Bestimmung einer Probezeit von einem bis zu sechs Monaten bedingt nachsehen, mildern oder mildernd umwandeln, wenn dies bei Berücksichtigung aller Umstände zweckmäßiger ist als der Vollzug oder weitere Vollzug der verhängten Strafe. Die Probezeit endet spätestens mit der Entlassung aus der Strafhaft. Wird der Strafgefangene innerhalb der Probezeit wegen einer weiteren Ordnungswidrigkeit schuldig erkannt, so ist die bedingte Nachsicht nach Anhörung des Strafgefangenen zu widerrufen und die Strafe zu vollziehen, sofern es nicht aus besonderen Gründen zweckmäßig erscheint, trotzdem von einem Widerruf abzusehen. Wegen einer in der Probezeit begangenen Ordnungswidrigkeit kann der Widerruf auch noch binnen sechs Wochen nach Ablauf der Probezeit stattfinden.
+
 ## § 117
 <!-- {"label":"§ 117","id":"NOR12028279","since":"1970-01-01"} -->
 
@@ -636,6 +677,15 @@ Die Unterbrechung darf nur gewährt werden, wenn eine Unterkunft und der Unterha
 **Ansuchen und Beschwerden**
 **Ansuchen**
 § 119. Die Strafgefangenen haben das Recht, hinsichtlich des ihre Person betreffenden Vollzuges in angemessener Form mündlich oder schriftlich Ansuchen zu stellen. Zu diesem Zweck haben sie sich in Fällen, die keinen Aufschub dulden, an den zunächst erreichbaren Strafvollzugsbediensteten, sonst zu der in der Hausordnung festzusetzenden Tageszeit an den hiefür zuständigen Strafvollzugsbediensteten zu wenden.
+
+## § 120
+<!-- {"label":"§ 120","id":"NOR12028282","since":"1972-01-01","amended_by":"BGBl. Nr. 480/1971"} -->
+
+**Beschwerden**
+§ 120. (1) Die Strafgefangenen können sich gegen jede ihre Rechte betreffende Entscheidung oder Anordnung und über jedes ihre Rechte betreffende Verhalten der Strafvollzugsbediensteten beschweren. Über die Art der ärztlichen Behandlung können sich die Strafgefangenen jedoch nur nach § 122 beschweren.
+(2) Beschwerden können außer bei Gefahr im Verzuge frühestens nach Ablauf einer Nacht, spätestens aber zwei Wochen nach Kenntnis des Beschwerdegrundes, wenn sie sich gegen eine Entscheidung richten, binnen zwei Wochen nach deren Verkündung oder Zustellung erhoben werden. Sie sind schriftlich oder zu der vom Anstaltsleiter festzusetzenden Tageszeit mündlich bei dem hiefür zuständigen Strafvollzugsbediensteten anzubringen.
+(3) Die Erhebung einer Beschwerde hat keine aufschiebende Wirkung. Der Anstaltsleiter und die mit der Beschwerde angerufene höhere Vollzugsbehörde können jedoch den Vollzug von Anordnungen, gegen die Beschwerde erhoben wird, bis zur Erledigung vorläufig aussetzen, wenn keine Gefahr im Verzuge ist.
+(4) Eine gemeinsame Beschwerde mehrerer Strafgefangener ist als unzulässig zurückzuweisen.
 
 ## § 121
 <!-- {"label":"§ 121","id":"NOR12028283","since":"1970-01-01"} -->
