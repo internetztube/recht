@@ -1308,40 +1308,42 @@ Die Dienstzulage nach Abs. 1 ist für den Ruhegenuß auch dann anrechenbar, wenn
 § 59b. (1) An Hauptschulen, an Sonderschulen, die nach dem Lehrplan einer Hauptschule geführt werden, und in Polytechnischen Lehrgängen gebührt den Lehrern für die Dauer einer der
 nachstehenden Verwendungen eine Dienstzulage. Die Dienstzulage beträgt für
 - 1. Lehrer in den Unterrichtsgegenständen Deutsch, Mathematik bzw. Lebende Fremdsprache
-  - a) 449 S, wenn sie in einer Schülergruppe oder Klasse leistungsdifferenzierten Unterricht erteilen,
-  - b) 561 S, wenn sie in zwei oder mehr Schülergruppen oder Klassen im selben Unterrichtsgegenstand leistungsdifferenzierten Unterricht erteilen,
-  - c) 674 S, wenn sie in zwei oder mehr Schülergruppen oder Klassen in verschiedenen Unterrichtsgegenständen leistungsdifferenzierten Unterricht erteilen,
+  - a) 468 S, wenn sie in einer Schülergruppe oder Klasse leistungsdifferenzierten Unterricht erteilen,
+  - b) 585 S, wenn sie in zwei oder mehr Schülergruppen oder Klassen im selben Unterrichtsgegenstand leistungsdifferenzierten Unterricht erteilen,
+  - c) 703 S, wenn sie in zwei oder mehr Schülergruppen oder Klassen in verschiedenen Unterrichtsgegenständen leistungsdifferenzierten Unterricht erteilen,
 - 2. Fachkoordinatoren für die Unterrichtsgegenstände Deutsch, Mathematik bzw. Lebende Fremdsprache
-  - a) 449 S, wenn sie an der betreffenden Schule die Unterrichtstätigkeit der Lehrer für insgesamt fünf bis elf,
-  - b) 561 S, wenn sie an der betreffenden Schule die Unterrichtstätigkeit der Lehrer insgesamt für mindestens zwölf
+  - a) 468 S, wenn sie an der betreffenden Schule in weniger als vier Schulstufen die Unterrichtstätigkeit der Lehrer für insgesamt fünf bis elf,
+  - b) 585 S, wenn sie an der betreffenden Schule in vier Schulstufen die Unterrichtstätigkeit der Lehrer für insgesamt fünf bis elf,
+  - c) 585 S, wenn sie an der betreffenden Schule in weniger als vier Schulstufen die Unterrichtstätigkeit der Lehrer insgesamt für mindestens zwölf,
+  - d) 703 S, wenn sie an der betreffenden Schule in vier Schulstufen die Unterrichtstätigkeit der Lehrer insgesamt für mindestens zwölf
 Schülergruppen zu koordinieren haben,
 - 3. Leiter einer Hauptschule, einer Sonderschule, die nach dem Lehrplan einer Hauptschule geführt wird, und eines als selbständige Schule geführten Polytechnischen Lehrganges sowie Lehrer, die mit der Leitung einer solchen Schule betraut sind,
-  - a) 449 S, wenn an der betreffenden Schule in weniger als 60 Schülergruppen,
-  - b) 561 S, wenn an der betreffenden Schule in mindestens 60 Schülergruppen
+  - a) 468 S, wenn an der betreffenden Schule in weniger als 60 Schülergruppen,
+  - b) 585 S, wenn an der betreffenden Schule in mindestens 60 Schülergruppen
 leistungsdifferenzierter Unterricht erteilt wird,
-- 4. Leiter einer sonstigen allgemeinbildenden Pflichtschule mit angeschlossenem Polytechnischen Lehrgang und Lehrer, die mit der Leitung einer solchen Schule betraut sind, 225 S.
+- 4. Leiter einer sonstigen allgemeinbildenden Pflichtschule mit angeschlossenem Polytechnischen Lehrgang und Lehrer, die mit der Leitung einer solchen Schule betraut sind, 235 S.
 Der Anspruch nach den Z 1 bis 4 besteht auch während des Beobachtungszeitraumes, der am Beginn des Schuljahres der Einstufung in die einzelnen Leistungsgruppen vorangeht.
 (2) An Berufsschulen gebührt den Lehrern für die Dauer einer der nachstehenden Verwendungen eine Dienstzulage. Die Dienstzulage beträgt für
 - 1. Lehrer für die leistungsdifferenzierten Pflichtgegenstände im Bereich des betriebswirtschaftlichen und fachtheoretischen Unterrichts
-  - a) 449 S, wenn sie in einer oder zwei,
-  - b) 561 S, wenn sie in drei oder vier,
-  - c) 620 S, wenn sie in fünf oder mehr
+  - a) 468 S, wenn sie in einer oder zwei,
+  - b) 585 S, wenn sie in drei oder vier,
+  - c) 646 S, wenn sie in fünf oder mehr
 Schülergruppen je Schuljahr leistungsdifferenzierten Unterricht erteilen,
 - 2. Fachkoordinatoren an ganzjährigen und saisonmäßigen Berufsschulen für die leistungsdifferenzierten Pflichtgegenstände im Bereich des betriebswirtschaftlichen und fachtheoretischen Unterrichts
-  - a) 449 S, wenn sie im Schuljahr an der betreffenden Schule die Unterrichtstätigkeit der Lehrer für fünf bis elf,
-  - b) 561 S, wenn sie im Schuljahr an der betreffenden Schule die Unterrichtstätigkeit der Lehrer für mindestens zwölf Schülergruppen zu koordinieren haben,
+  - a) 468 S, wenn sie im Schuljahr an der betreffenden Schule die Unterrichtstätigkeit der Lehrer für fünf bis elf,
+  - b) 585 S, wenn sie im Schuljahr an der betreffenden Schule die Unterrichtstätigkeit der Lehrer für mindestens zwölf Schülergruppen zu koordinieren haben,
 - 3. Fachkoordinatoren an lehrgangsmäßigen Berufsschulen für die leistungsdifferenzierten Pflichtgegenstände im Bereich des betriebswirtschaftlichen und fachtheoretischen Unterrichts
-  - a) 449 S, wenn sie an der betreffenden Schule die Unterrichtstätigkeit der Lehrer während eines Lehrganges für mindestens fünf, aber - bezogen auf das ganze Schuljahr - für weniger als zwölf,
-  - b) 561 S, wenn sie an der betreffenden Schule die Unterrichtstätigkeit der Lehrer - bezogen auf das ganze Schuljahr - für zwölf bis 16,
-  - c) 620 S, wenn sie an der betreffenden Schule die Unterrichtstätigkeit der Lehrer - bezogen auf das ganze Schuljahr - für mehr als 16
+  - a) 468 S, wenn sie an der betreffenden Schule die Unterrichtstätigkeit der Lehrer während eines Lehrganges für mindestens fünf, aber - bezogen auf das ganze Schuljahr - für weniger als zwölf,
+  - b) 585 S, wenn sie an der betreffenden Schule die Unterrichtstätigkeit der Lehrer - bezogen auf das ganze Schuljahr - für zwölf bis 16,
+  - c) 646 S, wenn sie an der betreffenden Schule die Unterrichtstätigkeit der Lehrer - bezogen auf das ganze Schuljahr - für mehr als 16
 Schülergruppen zu koordinieren haben,
-- 4. Leiter einer Berufsschule, an der leistungsdifferenzierter Unterricht erteilt wird, 443 S,
-- 5. Direktorstellvertreter einer Berufsschule, an der leistungsdifferenzierter Unterricht erteilt wird, 222 S.
+- 4. Leiter einer Berufsschule, an der leistungsdifferenzierter Unterricht erteilt wird, 462 S,
+- 5. Direktorstellvertreter einer Berufsschule, an der leistungsdifferenzierter Unterricht erteilt wird, 231 S.
 Der Anspruch nach den Z 1 bis 5 besteht auch während des Beobachtungszeitraumes, der am Beginn des Schuljahres der Einstufung in die einzelnen Leistungsgruppen vorangeht. Abweichend vom ersten Satz gebührt die Dienstzulage an lehrgangsmäßigen Berufsschulen für die Dauer des betreffenden Schuljahres.
 (3) An Schulen mit besonderer Berücksichtigung der musischen oder sportlichen Ausbildung gebührt den nach § 2 der Verordnung BGBl. Nr. 135/1985 bestellten Fachkoordinatoren für die Dauer dieser Verwendung eine Dienstzulage. Die Dienstzulage beträgt für Fachkoordinatoren, die den Unterricht an der betreffenden Schule in den den Schwerpunkt betreffenden Gegenständen in 4 bis 8 Klassen zu koordinieren haben,
-- 1. 674 S in einer der Verwendungsgruppen L 2 oder L 3,
-- 2. 790 S in der Verwendungsgruppe L 1.
-Diese Dienstzulage erhöht sich in der jeweiligen Verwendungsgruppe um 40 vH, wenn der Fachkoordinator den Unterricht an der betreffenden Schule in den den Schwerpunkt betreffenden Gegenständen in 9 bis 12 Klassen zu koordinieren hat. Sie erhöht sich in der jeweiligen Verwendungsgruppe um 80 vH, wenn der Fachkoordinator den Unterricht an der betreffenden Schule in den den Schwerpunkt betreffenden Gegenständen in 13 oder mehr Klassen zu koordinieren hat. Ergeben sich bei der Erhöhung um die angeführten Hundertsätze Restbeträge von 50 g und mehr, so sind diese auf volle Schillingbeträge aufzurunden, ergeben sich Restbeträge von weniger als 50 g, so sind diese zu vernachlässigen.
+- 1. 703 S in einer der Verwendungsgruppen L 2 oder L 3,
+- 2. 824 S in der Verwendungsgruppe L 1.
+Die Dienstzulage erhöht sich in der jeweiligen Verwendungsgruppe um 40 vH, wenn der Fachkoordinator den Unterricht an der betreffenden Schule in den den Schwerpunkt betreffenden Gegenständen in 9 bis 12 Klassen zu koordinieren hat. Sie erhöht sich in der jeweiligen Verwendungsgruppe um 80 vH, wenn der Fachkoordinator den Unterricht an der betreffenden Schule in den den Schwerpunkt betreffenden Gegenständen in 13 oder mehr Klassen zu koordinieren hat. Ergeben sich bei der Erhöhung um die angeführten Hundertsätze Restbeträge von 50 g und mehr, so sind diese auf volle Schillingbeträge aufzurunden, ergeben sich Restbeträge von weniger als 50 g, so sind diese zu vernachlässigen.
 
 ## § 59c
 <!-- {"label":"§ 59c","id":"NOR12101782","since":"1985-01-01","amended_by":"BGBl. Nr. 268/1985"} -->
@@ -1918,37 +1920,37 @@ Anwendungsbereich und Gehalt
 § 82a. (1) Dieser Abschnitt ist auf die Besoldungsgruppe der Beamten der Post- und Telegraphenverwaltung anzuwenden.
 (2) Das Gehalt des Beamten der Post- und Telegraphenverwaltung wird durch die Verwendungsgruppe und in ihr durch die Gehaltsstufe bestimmt und beträgt:
 -------+-------------------------------------------------------------
-in der ! in der Verwendungsgruppe
-der !-------------------------------------------------------------
-Ge- !PT 9 PT 8 PT 7 PT 6 PT 5 PT 4 PT 3 PT 2 PT 1
-halts- !-------------------------------------------------------------
-stufe ! Schilling
+in I in der Verwendungsgruppe
+der I------------------------------------------------------------
+Ge- I PT 9 PT 8 PT 7 PT 6 PT 5 PT 4 PT 3 PT 2 PT 1
+halts- I------------------------------------------------------------
+stufe I Schilling
 -------+-------------------------------------------------------------
-1 9.262 9.720 9.838 10.200 10.200 11.799 11.799 11.799 14.457
-2 9.360 9.852 10.004 10.351 10.351 12.070 12.070 12.070 14.457
-3 9.464 10.002 10.187 10.541 11.180 12.392 12.392 12.392 14.457
-4 9.573 10.168 10.387 10.768 11.230 12.770 12.779 12.779 15.252
-5 9.688 10.353 10.604 11.032 11.353 13.197 13.226 13.564 16.093
-6 9.808 10.555 10.838 11.334 11.547 13.672 13.733 14.081 16.983
-7 9.933 10.774 11.087 11.674 11.813 14.194 14.305 14.677 17.920
-8 10.064 11.011 11.355 12.050 12.151 14.764 14.935 15.351 18.906
-9 10.200 11.266 11.640 12.475 12.576 15.381 15.629 16.103 19.938
-10 10.341 11.538 11.940 12.948 13.080 16.048 16.383 16.934 21.019
-11 10.488 11.828 12.258 13.461 13.660 16.762 17.199 17.843 22.147
-12 10.640 12.135 12.608 14.012 14.315 17.523 18.078 18.831 23.323
-13 10.797 12.469 12.977 14.604 15.045 18.333 19.018 19.897 24.547
+1 9 812 10 280 10 388 10 770 10 770 12 300 12 300 12 300 15 071
+2 9 905 10 395 10 540 10 902 10 902 12 583 12 583 12 583 15 071
+3 10 004 10 531 10 712 11 078 11 690 12 919 12 919 12 919 15 071
+4 10 109 10 687 10 904 11 297 11 732 13 313 13 322 13 322 15 900
+5 10 220 10 864 11 117 11 559 11 853 13 758 13 788 14 140 16 777
+6 10 336 11 062 11 350 11 866 12 054 14 253 14 317 14 679 17 705
+7 10 458 11 281 11 603 12 215 12 334 14 797 14 913 15 301 18 682
+8 10 586 11 520 11 876 12 608 12 694 15 391 15 570 16 003 19 710
+9 10 720 11 780 12 170 13 045 13 134 16 035 16 293 16 787 20 785
+10 10 860 12 061 12 484 13 525 13 653 16 730 17 079 17 654 21 912
+11 11 005 12 362 12 818 14 049 14 252 17 474 17 930 18 601 23 088
+12 11 156 12 684 13 172 14 616 14 930 18 268 18 846 19 631 24 314
+13 11 314 13 027 13 547 15 227 15 688 19 112 19 826 20 743 25 590
 -------+-------------------------------------------------------------
-in der ! in der Verwendungsgruppe
-der !-------------------------------------------------------------
-Ge- !PT 9 PT 8 PT 7 PT 6 PT 5 PT 4 PT 3 PT 2 PT 1
-halts- !-------------------------------------------------------------
-stufe ! Schilling
+in I in der Verwendungsgruppe
+der I------------------------------------------------------------
+Ge- I PT 9 PT 8 PT 7 PT 6 PT 5 PT 4 PT 3 PT 2 PT 1
+halts- I------------------------------------------------------------
+stufe I Schilling
 -------+-------------------------------------------------------------
-14 10.960 12.827 13.362 15.234 15.852 19.189 20.017 21.044 25.819
-15 11.127 13.203 13.765 15.903 16.732 20.094 21.079 22.267 27.137
-16 11.301 13.597 14.187 16.612 17.689 21.048 22.203 23.570 28.504
-17 11.479 14.010 14.626 17.359 18.720 22.049 23.388 24.951 29.918
-(3) Den im § 184b Abs. 4 BDG 1979 angeführten Beamten gebührt während der Zeit ihrer innerbetrieblichen Ausbildung zu dem gemäß Abs. 2 in Betracht kommenden Gehalt eine ruhegenußfähige Ergänzungszulage von 2 088 S. Diese Ergänzungszulage erhöht sich nach zweijähriger Verwendung auf 2 277 S.
+14 11 476 13 390 13 942 15 881 16 526 20 005 20 868 21 938 26 916
+15 11 645 13 775 14 357 16 579 17 443 20 948 21 975 23 213 28 290
+16 11 820 14 179 14 792 17 320 18 440 21 943 23 147 24 572 29 715
+17 12 000 14 605 15 248 18 105 19 516 22 986 24 382 26 011 31 190
+(3) Den im § 184b Abs. 4 BDG 1979 angeführten Beamten gebührt während der Zeit ihrer innerbetrieblichen Ausbildung zu dem gemäß Abs. 2 in Betracht kommenden Gehalt eine ruhegenußfähige Ergänzungszulage von 2 177 S. Diese Ergänzungszulage erhöht sich nach zweijähriger Verwendung auf 2 374 S.
 (4) Das Gehalt des Beamten der Post- und Telegraphenverwaltung beginnt, soweit im folgenden nicht anderes bestimmt wird, mit der Gehaltsstufe 1. Wenn es jedoch besondere dienstliche Rücksichten geboten erscheinen lassen, kann dem Beamten der Post- und Telegraphenverwaltung bei der Anstellung durch Verfügung des Bundespräsidenten unmittelbar eine höhere Gehaltsstufe zuerkannt werden; hiebei ist nach Maßgabe der Bestimmungen über den Vorrückungsstichtag auf die bisherige Berufslaufbahn und die künftige Verwendung des Beamten Bedacht zu nehmen.
 
 ## § 82b
@@ -2180,88 +2182,91 @@ ABSCHNITT X
 
 § 86. (1) Die Zeit, die ein Beamter in den Jahren 1938 bis 1945 wegen seiner politischen Gesinnung oder wegen tatsächlicher oder angeblicher Betätigung gegen die nationalsozialistische Gewaltherrschaft oder in den Jahren 1933 bis 1938 wegen Betätigung für eine aufgelöste Partei, ausgenommen die NSDAP und den Heimatschutz (Richtung Kammerhofer), in gerichtlicher oder polizeilicher Haft zugebracht hat, ist, wenn die Zeit nach den geltenden Vorschriften für die Vorrückung anrechenbar ist und wenn die Haft nicht auf Handlungen zurückgeht, die den Betroffenen der Begünstigung unwürdig erscheinen lassen, in doppeltem Ausmaß anzurechnen.
 (2) Ein Beamter, der dem im Abs. 1 umschriebenen Personenkreis angehört, kann durch Vorrückung die nachstehenden weiteren Gehaltsstufen erreichen:
-- a) Beamte der Allgemeinen Verwaltung, Wachebeamte und Berufsoffiziere
-  - aa) in den Verwendungsgruppen E und D
---------------------+-----------+-------------------------------
+- 1. Beamte der Allgemeinen Verwaltung, Wachebeamte und Berufsoffiziere
+  - a) in den Verwendungsgruppen E und D
+------------------------------+--------------------------------------
 in der I in der
 Verwendungsgruppe E, I Verwendungsgruppe D,
 Dienstklasse III I Dienstklasse III
---------------------+-----------I--------------+----------------
-die Gehalts- I I die Gehalts- I
-stufe I Schilling I stufe I Schilling
---------------------+-----------+--------------+----------------
-19 I 10 156 I 18 I 12 657
-20 I 10 288 I 19 I 13 273
-- bb) in den Verwendungsgruppen A, H 1, B, W 1, H 2, C und W 2
------------+----------------------------------------------------
+--------------+---------------+-----------------+--------------------
+die Gehalts- I Schilling I die Gehalts- I Schilling
+stufe I I stufe I
+--------------+---------------+-----------------+--------------------
+19 I 10 656 I 18 I 13 195
+20 I 10 788 I 19 I 13 837
+- b) in den Verwendungsgruppen A, H 1, B, W 1, H 2, C und W 2
+----------+----------------------------------------------------------
 I die Gehaltsstufe
-in der +-------------+----------------------+---------------
+in der I----------------------------------------------------------
 Dienst- I 10 I 9 I 7
-klasse +-------------+----------------------+---------------
+klasse I----------------------------------------------------------
 I Schilling
------------+-------------+----------------------+---------------
-IV I 17 577 I - I -
-V I 21 456 I - I -
-VI I 27 231 I - I -
-VII I 38 722 I - I -
-VIII I - I 52 046 I -
-IX I - I - I 62 709
-- b) Beamte in handwerklicher Verwendung
--------+--------------------------------------------------------
+----------+----------------------------------------------------------
+I I I
+IV I 18 324 I - I -
+V I 22 368 I - I -
+VI I 28 388 I - I -
+VII I 40 368 I - I -
+VIII I - I 54 258 I -
+IX I - I - I 65 374
+- 2. Beamte in handwerklicher Verwendung
+----------+----------------------------------------------------------
 I in der Dienstklasse
-I---------+----------------------------------------------
+I-----------+----------------------------------------------
 die I IV I III
-Ge- I---------+-----------+------------+------------+--------
-halts- I P 1 I P 2 I P 3 I P 4 I P 5
-stufe I---------+-----------+------------+------------+--------
+Gehalts- I-----------+-----------+---------+---------+--------------
+stufe I P 1 I P 2 I P 3 I P 4 I P 5
+I-----------+-----------+---------+---------+--------------
 I Schilling
--------+---------+-----------+------------+------------+--------
-10 I 17.577 I -- I -- I -- I --
-18 I -- I 13.046 I 12.657 I -- I --
-19 I -- I 13.524 I 13.273 I 11.044 I 10.156
-20 I -- I -- I -- I 11.213 I 10.288
-- c) Universitäts(Hochschul)professoren
-----------+------------------------------+----------------------
-I Außerordentliche I Ordentliche
-die I Universitätsprofessoren I Universitäts(Hochschul)-
-Gehalts- I I professoren
-stufe I-----------------------------------------------------
+----------+-----------+-----------+---------+---------+--------------
+10 I 18 324 I - I - I - I -
+18 I - I 13 600 I 13 195 I - I -
+19 I - I 14 099 I 13 837 I 11 544 I 10 656
+20 I - I - I - I 11 713 I 10 788
+- 3. Universitäts(Hochschul)professoren
+-------------+-------------------------------------------------------
+I für
+I---------------------------+---------------------------
+in der I Außerordentliche I Ordentliche
+Gehalts- I Universitätsprofessoren I Universitäts(Hoch-
+stufe I I schul)professoren
+I---------------------------+---------------------------
 I Schilling
-----------+------------------------------+----------------------
-11 I -- I 51.956
-16 I 46.661 I --
-- d) Lehrer
-----------------------------------------------------------------
+-------------+---------------------------+---------------------------
+11 I - I 54 164
+16 I 48 644 I -
+- 4. Lehrer
+---------------------------------------------------------------------
 in der Verwendungsgruppe
-die --------------------------------------------------------
-Gehalts- L 3 L 2b 1 L 2b 2 L 2b 3 L 2a 1 L 2a 2 L 1 L PA
-stufe --------------------------------------------------------
-Schilling
-----------------------------------------------------------------
-18 17.882 22.379 24.257 24.722 26.261 30.293 -- --
-19 18.598 23.293 25.222 25.687 27.250 31.531 37.418 42.742
-20 -- -- -- -- -- -- 39.334 44.760
-- e) Beamte des Schulaufsichtsdienstes
-------------+---------------------------------------------------
+die --------------------------------------------------------------
+Ge- L 3 L 2b 1 L 2b 2 L 2b 3 L 2a 1 L 2a 2 L 1 L PA
+halts- --------------------------------------------------------------
+stufe Schilling
+---------------------------------------------------------------------
+18 18 642 23 330 25 288 25 773 27 377 31 580 - -
+19 19 388 24 283 26 294 26 779 28 408 32 871 39 008 44 559
+20 - - - - - - 41 006 46 662
+- 5. Beamte des Schulaufsichtsdienstes
+----------------+----------------------------------------------------
 I in der Verwendungsgruppe
-die I--------------------------+------------------------
-Gehalts- I S 2 I S 1
-stufe I--------------------------+------------------------
+die I------------------------+---------------------------
+Gehaltsstufe I S 2 I S 1
+I------------------------+---------------------------
 I Schilling
-------------+--------------------------+------------------------
-11 I 38.889 I 47.893
-- f) Beamte der Post- und Telegraphenverwaltung
----------------------------------------------------------------------
-die in der Verwendungsgruppe
-Ge- --------------------------------------------------------------
-halts- PT 9 PT 8 PT 7 PT 6 PT 5 PT 4 PT 3 PT 2 PT 1
-stufe --------------------------------------------------------------
-Schilling
----------------------------------------------------------------------
-18 11.658 14.422 15.063 18.108 19.751 23.050 24.574 26.332 31.333
-19 11.837 14.836 15.502 -- -- -- -- -- --
+----------------+------------------------+---------------------------
+11 I 40 542 I 49 928
+- 6. Beamte der Post- und Telegraphenverwaltung
+-------+-------------------------------------------------------------
+in I in der Verwendungsgruppe
+der I------------------------------------------------------------
+Ge- I PT 9 PT 8 PT 7 PT 6 PT 5 PT 4 PT 3 PT 2 PT 1
+halts- I------------------------------------------------------------
+stufe I Schilling
+-------+-------------------------------------------------------------
+18 12 180 15 031 15 704 18 890 20 592 24 030 25 618 27 451 32 665
+19 12 360 15 457 16 160 - - - - - -''
 Diese weiteren Gehaltsstufen sind bei der Beurteilung des Anspruches auf eine Dienstalterszulage außer Betracht zu lassen.
-(3) Staatsanwälten, die dem im Abs. 1 umschriebenen Personenkreis angehören, gebührt nach zwei in der Gehaltsstufe 16 verbrachten Jahren eine Erhöhung des Gehaltes um 2 675 S. Die §§ 8 und 10 sind sinngemäß anzuwenden.
+(3) Staatsanwälten, die dem im Abs. 1 umschriebenen Personenkreis angehören, gebührt nach zwei in der Gehaltsstufe 16 verbrachten Jahren eine Erhöhung des Gehaltes um 2 789 S. Die §§ 8 und 10 sind sinngemäß anzuwenden.
 (4) Abs. 3 ist auch auf die im § 43 Abs. 2 genannten Staatsanwälte anzuwenden, wenn ihre gemäß § 42 Abs. 6 für die Vorrückung anrechenbare Dienstzeit die für den Anfall der Erhöhung des Gehaltes gemäß Abs. 3 erforderliche Dauer erreicht.
 
 ## § 87
