@@ -29,12 +29,11 @@ zugunsten des Ente di rinascita agraria per le Tre Venezie enteignet wurden.
 - 2. Für den Verlust von Anteilsrechten an Agrargemeinschaften im Kanaltal, die auf Grund der im Jahre 1939 zwischen dem Deutschen Reich und dem Königreich Italien getroffenen Abreden über den Abschluß von Umsiedlungsverträgen nicht abgelöst worden sind.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR40208452","since":"1974-01-18"} -->
+<!-- {"label":"§ 2","id":"NOR40208471","since":"1978-12-14","amended_by":"BGBl. Nr. 599/1978"} -->
 
 § 2. Die Entschädigung ist zu gewähren:
 - 1. Personen, in deren Vermögen der Verlust unmittelbar eingetreten ist oder
-- 2. ihren Rechtsnachfolgern,
-wenn sie am 17. Juli 1971 als physische Personen österreichische Staatsbürger waren oder als juristische Personen ihren Sitz auf dem Gebiet der Republik Österreich gehabt haben.
+- 2. ihren Rechtsnachfolgern,.
 
 ## § 3
 <!-- {"label":"§ 3","id":"NOR40208453","since":"1974-01-18"} -->
