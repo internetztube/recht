@@ -45,7 +45,7 @@ erwächst.
 (5) Dienstort im Sinne dieser Verordnung ist die Ortsgemeinde, in der die Dienststelle liegt, der der Beamte dauernd zur Dienstleistung zugewiesen ist. Bei Ortsgemeinden mit besonders großer räumlicher Ausdehnung kann der Bundesminister für öffentliche Leistung und Sport festsetzen, daß als Dienstort nur bestimmte Ortsteile der Ortsgemeinde gelten.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR40035435","since":"2002-09-01","amended_by":"BGBl. I Nr. 119/2002"} -->
+<!-- {"label":"§ 3","id":"NOR40048880","since":"2003-01-01","amended_by":"BGBl. I Nr. 130/2003"} -->
 
 §3. (1) Es werden eingereiht:
 - 1. in die Gebührenstufe 1:
@@ -669,26 +669,34 @@ zugrunde zu legen.
 (3) Stirbt der Beamte im Ausland, ohne eine nach Abs. 2 anspruchsberechtigte Person zu hinterlassen, so werden über einen von den Erben binnen sechs Monaten nach erfolgter Einantwortung bei der letzten Dienstbehörde des Verstorbenen einzubringenden Antrag die tatsächlichen Kosten für die Überbringung seines Nachlasses ins Inland insoweit vom Bund getragen, als sie die im § 30 Abs. 1 festgesetzte Höchstgrenze nicht übersteigen.
 
 ## § 35i
-<!-- {"label":"§ 35i","id":"NOR12110403","since":"1995-05-01","amended_by":"BGBl. Nr. 297/1995"} -->
+<!-- {"label":"§ 35i","id":"NOR40035436","since":"2003-01-01","amended_by":"BGBl. I Nr. 119/2002"} -->
 
-§35i. (1) Liegt der Dienstort des Beamten im Ausland und hält sich zumindest ein Kind des Beamten, für das ihm nach §4 des Gehaltsgesetzes1956 eine Kinderzulage gebührt, aus Gründen der Erziehung, einer Ausbildung, einer Krankheit oder eines Gebrechens
+§ 35i. (1) Liegt der Dienstort des Beamten im Ausland und hält sich zumindest ein Kind des Beamten, für das ihm nach § 4 des Gehaltsgesetzes 1956 eine Kinderzulage gebührt, aus Gründen der Erziehung, einer Ausbildung, einer Krankheit oder eines Gebrechens
 - 1. im Inland,
 - 2. an einem früheren ausländischen Dienstort des Beamten,
 - 3. an einem Ort im Ausland im Zusammenhang mit der Krankheit oder dem Gebrechen oder
 - 4. im Heimatland eines der Elternteile
-auf, so gebührt dem Beamten einmal im Jahr eine Entschädigung zur Abdeckung der Kosten der in den Abs.2 bis 4 vorgesehenen Besuchsreisen.
-(2) Nach Abs.1 sind je Kalenderjahr abzugelten:
-- 1. wenn lediglich ein Kind des Beamten die Voraussetzungen des Abs.1 erfüllt,
+auf, so gebührt dem Beamten einmal im Jahr eine Entschädigung zur Abdeckung der Kosten der in den Abs. 2 bis 4 vorgesehenen Besuchsreisen.
+(2) Nach Abs. 1 sind je Kalenderjahr abzugelten:
+- 1. wenn lediglich ein Kind des Beamten die Voraussetzungen des Abs. 1 erfüllt,
   - a) eine Reise dieses Kindes zum Beamten oder,
   - b) wenn eine solche Reise wegen Krankheit oder Gebrechens des Kindes oder aus einem anderen von der Dienstbehörde als berücksichtigungswürdig anerkannten Grund nicht möglich ist, eine Reise des Beamten und seines im gemeinsamen Haushalt lebenden Ehegatten zum Kind,
-- 2. wenn mindestens zwei Kinder des Beamten die Voraussetzungen des Abs.1 erfüllen,
+- 2. wenn mindestens zwei Kinder des Beamten die Voraussetzungen des Abs. 1 erfüllen,
   - a) eine Reise jedes dieser Kinder zum Beamten oder,
   - b) eine Reise des Beamten und seines im gemeinsamen Haushalt lebenden Ehegatten zu diesen Kindern.
-(3) Halten sich die Kinder an verschiedenen Orten auf, so gebührt - ausgenommen im Fall des Abs.1 Z3 - die Entschädigung nur für die Reise zu jeweils einem der Kinder.
-(4) Die Entschädigung für die in den Abs.2 und 3 angeführten Reisen umfaßt den Ersatz der tatsächlich aufgelaufenen Reisekosten, Flugkosten jedoch nur bis zum Ausmaß des billigsten Flugtarifes im Rahmen der IATA-Vereinbarungen zwischen dem Wohnort des Beamten und dem Wohnort des Kindes.
-(5) Der Anspruch auf eine Entschädigung nach den Abs.1 bis 4 entfällt für das Kalenderjahr, in dem für den Beamten der Anspruch auf einen Heimaturlaub entsteht. Der Anspruch auf die Entschädigung entfällt jedoch nicht, wenn der Beamte schriftlich erklärt, daß er diesen Heimaturlaub erst im folgenden Kalenderjahr antreten wird. Eine solche Erklärung bewirkt
-- 1. den Ausschluß des Antrittes des Heimaturlaubes im laufenden Kalenderjahr und
-- 2. den Entfall des Anspruches auf Entschädigung nach den Abs.1 bis 4 für das folgende Kalenderjahr.
+(3) Halten sich die Kinder an verschiedenen Orten auf, so gebührt - ausgenommen im Fall des Abs. 1 Z 3 - die Entschädigung nur für die Reise zu jeweils einem der Kinder.
+(4) Die Entschädigung für die in den Abs. 2 und 3 angeführten Reisen umfaßt den Ersatz der tatsächlich aufgelaufenen Reisekosten, Flugkosten jedoch nur bis zum Ausmaß des billigsten Flugtarifes im Rahmen der IATA-Vereinbarungen zwischen dem Wohnort des Beamten und dem Wohnort des Kindes.
+(5) Für Personen, für die der Beamte im selben Kalenderjahr bereits den Ersatz der Reisekosten gemäß § 35j beansprucht hat, entfällt der Anspruch auf eine Entschädigung nach den Abs. 1 bis 4.
+
+## § 35j
+<!-- {"label":"§ 35j","id":"NOR40035437","since":"2003-01-01","amended_by":"BGBl. I Nr. 119/2002"} -->
+
+**Heimaturlaub**
+§35j. (1) Verbringt der Beamte seinen Heimaturlaub (§73 BDG1979) zumindest über einen geschlossenen Zeitraum von zwei Wochen in Österreich, hat er einmal für sich, seinen Ehegatten und jedes seiner Kinder, für das eine Kinderzulage gemäß §4 GehG gebührt, Anspruch auf Ersatz
+- 1. der nachgewiesenen Reisekosten bis zum Höchstmaß des billigsten Flugtarifes im Rahmen der IATA-Vereinbarungen und
+- 2. der nachgewiesenen Gepäcktransportkosten pro Person bis zum Höchstmaß der tarifmäßigen Kosten im Rahmen der IATA Vereinbarungen für insgesamt 30 kg begleitetes Reisegepäck
+zwischen seinem ausländischen Dienst- und Wohnort und Österreich.
+(2) Für Personen, für die der Beamte im selben Kalenderjahr bereits eine Entschädigung gemäß §35i beansprucht hat, entfällt der Ersatz der Kosten nach Abs.1 Z1.
 
 ## § 36
 <!-- {"label":"§ 36","id":"NOR12108010","since":"1994-04-01","amended_by":"BGBl. Nr. 665/1994"} -->
