@@ -370,15 +370,6 @@ Das Abschlußzeugnis (Anlage 2) ist jeweils mit dem Jahreszeugnis über die letz
 **Schulbesuchsbestätigung**
 Für die gemäß § 41 Abs. 8 des Burgenländischen Landwirtschaftlichen Schulgesetzes auszustellende Schulbesuchsbestätigung (Anlage 3) ist hinsichtlich der aufzunehmenden Vermerke § 21 Abs. 1 anzuwenden.
 
-## § 24
-<!-- {"label":"§ 24","id":"LBG12006290","since":"1997-05-03"} -->
-
-**7. Abschnitt**
-**Übergangs- und Schlußbestimmungen**
-**§ 24**
-**Übergangsbestimmung**
-Bis zum 31. August 1998 ist die Anwendung der neuen Rechtschreibung nicht als Fehler zu korrigieren und zu bewerten.
-
 ## § 25
 <!-- {"label":"§ 25","id":"LBG12006291","since":"1997-05-03"} -->
 
