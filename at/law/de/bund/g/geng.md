@@ -182,6 +182,17 @@ Mitglieder des Vorstandes und Liquidatoren, welche den Vorschriften der §§. 79
 **Besondere Bestimmungen für Genossenschaften mit Geschäftsanteilshaftung**
 § 86a. Auf die Genossenschaften mit Geschäftsanteilshaftung finden die Bestimmungen über Genossenschaften mit beschränkter Haftung mit den Änderungen sinngemäß Anwendung, die sich aus der Beschränkung der Haftung auf den Geschäftsanteil ergeben.
 
+## § 88
+<!-- {"label":"§ 88","id":"NOR12019951","since":"1975-01-01"} -->
+
+§ 88. Wer vorsätzlich als Mitglied des Vorstandes oder des Aufsichtsrates einer Erwerbs- und Wirtschaftsgenossenschaft bewirkt, zustimmt oder nicht hindert, daß die Tätigkeit der Genossenschaft über die durch dieses Gesetz oder den Genossenschaftsvertrag gezogenen Grenzen ausgedehnt wird, wird vom Gericht mit Freiheitsstrafe bis zu drei Monaten oder mit Geldstrafe bis zu 180 Tagessätzen bestraft.
+
+## § 89
+<!-- {"label":"§ 89","id":"NOR12019952","since":"1975-01-01","amended_by":"BGBl. Nr. 422/1974"} -->
+
+§. 89.
+Mitglieder des Vorstandes und des Aufsichtsrathes, ferner Liquidatoren und sonstige Beauftragte der Genossenschaft, welche in den Generalversammlungs-Protokollen, in den Rechnungsabschlüssen, Bilanzen und Geschäftsberichten, in dem Register der Mitglieder (§. 14), sowie in den, durch §. 35 angeordneten Mittheilungen wissentlich falsche Angaben machen oder bestätigen, sind, insoferne sie nach den allgemeinen Strafgesetzen nicht einer strengeren Behandlung unterliegen, vom Gericht mit Freiheitsstrafe bis zu drei Monaten oder mit Geldstrafe bis zu 180 Tagessätzen zu bestrafen.
+
 ## § 90
 <!-- {"label":"§ 90","id":"NOR12019953","since":"1873-07-01"} -->
 
