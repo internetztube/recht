@@ -13,10 +13,10 @@ language_status: "official"
 # Maßnahmen im Bereich der Bundesstraßengesellschaften
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR12153342","since":"1992-12-30"} -->
+<!-- {"label":"§ 1","id":"NOR12154388","since":"1993-09-18","amended_by":"BGBl. Nr. 639/1993"} -->
 
 § 1. (1) Die Autobahnen- und Schnellstraßen-Aktiengesellschaft, die Pyhrn Autobahn Aktiengesellschaft, die Tauernautobahn Aktiengesellschaft und die Wiener Bundesstraßen Aktiengesellschaft werden unter Ausschluß der Abwicklung zu einer neuen Aktiengesellschaft verschmolzen (§ 233 Aktiengesetz 1965). Die Verschmelzung erfolgt mit Wirkung vom 1. Jänner 1993.
-(2) Verschmelzungsbeschlüsse der Hauptversammlungen der sich vereinigenden Gesellschaften sind nicht erforderlich; ebenso entfällt ein Verschmelzungsantrag. Ein Treuhänder gemäß § 226 Abs. 2 das Aktiengesetzes 1965 ist nicht zu bestellen.
+(2) Verschmelzungsbeschlüsse der Hauptversammlungen der sich vereinigenden Gesellschaften sind nicht erforderlich; ebenso entfällt ein Verschmelzungsvertrag. Ein Treuhänder gemäß § 226 Abs. 2 das Aktiengesetzes 1965 ist nicht zu bestellen.
 
 ## § 2
 <!-- {"label":"§ 2","id":"NOR12153343","since":"1992-12-30"} -->
@@ -52,7 +52,7 @@ language_status: "official"
 § 6. Auf die Österreichische Autobahnen- und Schnellstraßen-Aktiengesellschaft und die Alpen Straßen Aktiengesellschaft sind die für Aktiengesellschaften allgemein geltenden gesetzlichen Bestimmungen anzuwenden, soweit sich aus diesem Bundesgesetz nichts anderes ergibt.
 
 ## § 7
-<!-- {"label":"§ 7","id":"NOR12153348","since":"1992-12-30"} -->
+<!-- {"label":"§ 7","id":"NOR12154389","since":"1993-09-18","amended_by":"BGBl. Nr. 639/1993"} -->
 
 § 7. (1) Der Österreichischen Autobahnen- und Schnellstraßen-Aktiengesellschaft kommen alle Aufgaben zu, welche den in § 1 genannten Aktiengesellschaften
 - a) nach dem Bundesgesetz betreffend die Errichtung einer Autobahnen- und Schnellstraßen-Gesellschaft, BGBl. Nr. 300/1981, zuletzt geändert durch das Bundesgesetz BGBl. Nr. 159/1990,
@@ -64,11 +64,11 @@ language_status: "official"
 zukommen.
 (2) Der Alpen Straßen Aktiengesellschaft kommen alle Aufgaben zu, welche den in § 3 genannten Aktiengesellschaften
 - a) nach dem Arlberg Schnellstraße Finanzierungsgesetz, BGBl. Nr. 113/1973, zuletzt geändert durch das Bundesgesetz BGBl. Nr. 591/1982,
-- b) nach dem Bundesgesetz betreffend die Finanzierung der Autobahn Innsbruck - Brenner, BGBl. Nr. 135/1964, zuletzt geändert durch das Bundesgesetz BGBl. Nr. 591/1982,
+- b) nach dem Bundesgesetz betreffend die Finanzierung der Autobahn Innsbruck – Brenner, BGBl. Nr. 135/1964, zuletzt geändert durch das Bundesgesetz BGBl. Nr. 591/1982,
 - c) nach dem ASFINAG-Gesetz BGBl. Nr. 591/1982, zuletzt geändert durch das Bundesgesetz BGBl. Nr. 419/1991, und der auf Grund dieses Gesetzes erlassenen Verordnungen
 zukommen.
 (3) Den Gesellschaften obliegt weiters die Unterstützung des Bundes bei der Erstellung von Konzepten über die künftige Bemautung des hochrangigen Straßennetzes sowie eines einheitlichen Erhaltungskonzeptes.
-(4) Die Gesellschaften (§§ 1 und 3) können sich von der Finanzprokuratur gemäß dem Prokuraturgesetz, StGBl. 172/1975, unbeschadet der Rechte und Pflichten der Gesellschaftsorgane, rechtlich beraten und vertreten lassen.
+(4) Die Gesellschaften (§§ 1 und 3) können sich von der Finanzprokuratur gemäß dem Prokuraturgesetz, StGBl. Nr. 172/1945, unbeschadet der Rechte und Pflichten der Gesellschaftsorgane, rechtlich beraten und vertreten lassen.
 
 ## § 8
 <!-- {"label":"§ 8","id":"NOR12153349","since":"1992-12-30"} -->
