@@ -82,7 +82,7 @@ Der Ruhebezug darf 50% der Ruhegenußbemessungsgrundlage nicht unterschreiten.
 § 5d. Besitzt ein ehemaliger Präsident, Vizepräsident oder ständiger Referent neben einem Anspruch auf Ruhebezug (Zulage) nach §§ 5b und 5c einen Anspruch auf Dienstbezüge oder Ruhegenüsse aus einem Dienstverhältnis gegenüber dem Bund, einem Bundesland, einem Gemeindeverband, einer Gemeinde, einer sonstigen Körperschaft des öffentlichen Rechts, einem Fonds, einer Stiftung oder Anstalt, die von Organen dieser Rechtsträger verwaltet werden, oder Unternehmungen, die solche Rechtsträger allein betreiben, oder an denen solche Rechtsträger beteiligt sind, so ist die Zulage nur in dem Maße flüssigzumachen, als die Summe der Dienstbezüge und Ruhegenüsse einschließlich des Ruhebezuges nach § 5b und der Zulage nach § 5c beim Präsidenten 150 vH, beim Vizepräsidenten und den Referenten 165 vH der Geldentschädigung nach § 4 Abs. 1 Z 1 bis 3 nicht übersteigt.
 
 ## § 5e
-<!-- {"label":"§ 5e","id":"NOR12015536","since":"1996-01-01","amended_by":"BGBl. Nr. 820/1995"} -->
+<!-- {"label":"§ 5e","id":"NOR12016266","since":"1997-01-01","amended_by":"BGBl. I Nr. 3/1997"} -->
 
 § 5e. (1) Das Mitglied kann auf die Anwartschaft auf Ruhebezug (Zulage) nach den §§ 5b und 5c oder auf einen von beiden verzichten.
 Soweit ein solcher Verzicht nicht ausgesprochen wurde, hat das
@@ -90,7 +90,7 @@ Mitglied
 1. für Zeiten bis zum Ablauf des 31. Dezember 1995 ......... 13 %,
 2. für Zeiten ab dem 1. Jänner 1996 ........................ 14,5%,
 der jeweils gebührenden Geldentschädigung oder im Falle des Teilverzichtes von dem entsprechenden Teil der Geldentschädigung sowie von den Sonderzahlungen im Abzugswege zu entrichten. Ein Widerruf des Verzichtes ist unzulässig.
-(2) Für die Zeit vom 1. Jänner 1996 bis 31. Dezember 1996 tritt im Abs. 1 Z 2 an die Stelle des Ausdrucks „14,5%“ der Ausdruck „18,49%“.
+(2) Für die Zeit vom 1. Jänner 1996 bis zum Inkrafttreten der nächsten Novelle des Verfassungsgesrichtshofgesetzes 1953 tritt im Abs. 1 Z 2 an die Stelle des Ausdrucks „14,5%“ der Ausdruck „18,49%“.
 
 ## § 5f
 <!-- {"label":"§ 5f","id":"NOR12004557","since":"1965-01-01","amended_by":"BGBl. Nr. 297/1964"} -->
@@ -103,11 +103,11 @@ der jeweils gebührenden Geldentschädigung oder im Falle des Teilverzichtes von
 § 5g. Die Bestimmungen der §§ 5b bis 5f finden auch auf ehemalige Mitglieder des Verfassungsgerichtshofes und auf deren Hinterbliebene Anwendung.
 
 ## § 5h
-<!-- {"label":"§ 5h","id":"NOR12015833","since":"1996-06-01","amended_by":"BGBl. Nr. 201/1996"} -->
+<!-- {"label":"§ 5h","id":"NOR12016267","since":"1997-01-01","amended_by":"BGBl. I Nr. 3/1997"} -->
 
 § 5h. Die Bestimmungen über den Beitrag gemäß § 13a des Pensionsgesetzes 1965, BGBl. Nr. 340/1965, sind mit folgenden Maßgaben anzuwenden:
 - 1. An die Stelle des Ausdrucks „monatlich wiederkehrende Geldleistungen nach diesem Bundesgesetz“ tritt der Ausdruck „Ruhe(Versorgungs)bezüge nach den §§ 5b bis 5g dieses Bundesgesetzes“.
-- 2. Der für Ansprüche nach Z 1 zu leistende Beitrag erhöht sich für die Zeit vom 1. Jänner 1996 bis zum 31. Dezember 1996 um 3,99% der Bemessungsgrundlage.
+- 2. Der für Ansprüche nach Z 1 zu leistende Beitrag erhöht sich für die Zeit vom 1. Jänner 1996 bis zum Inkrafttreten der nächsten Novelle des Verfassungsgerichtshofgesetzes 1953 um 3,99% der Bemessungsgrundlage.
 
 ## § 5i
 <!-- {"label":"§ 5i","id":"NOR12015881","since":"1996-08-01","amended_by":"BGBl. Nr. 392/1996"} -->
