@@ -1446,6 +1446,11 @@ Die Anwartschaft (Pension) darf das im § 132 Abs. 5 und den darauf beruhenden R
 
 § 178. § 1 Abs. 1 Z 8 in der Fassung des Bundesgesetzes BGBl. Nr. 43/1995 tritt mit 1. Jänner 1995 in Kraft.
 
+## § 179
+<!-- {"label":"§ 179","id":"NOR12095682","since":"1995-05-05","amended_by":"BGBl. Nr. 297/1995"} -->
+
+§ 179. § 1 Abs. 1 Z 1 in der Fassung des Bundesgesetzes BGBl. Nr. 297/1995 tritt mit 1. Mai 1995 in Kraft.
+
 ## Art. 2
 <!-- {"label":"Art. 2","id":"NOR12161195","since":"1990-07-01"} -->
 
