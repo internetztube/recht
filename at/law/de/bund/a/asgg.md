@@ -991,7 +991,7 @@ Ersatz des Aufwandes für Verfahren in Sozialrechtssachen
 § 97. (Anm.: Änderung des IESG)
 
 ## § 98
-<!-- {"label":"§ 98","id":"NOR40019661","since":"2001-08-01","amended_by":"BGBl. I Nr. 88/2001"} -->
+<!-- {"label":"§ 98","id":"NOR40022425","since":"2001-08-08","amended_by":"BGBl. I Nr. 103/2001"} -->
 
 FÜNFTES HAUPTSTÜCK
 Schluß- und Übergangsbestimmungen
@@ -1005,6 +1005,7 @@ Inkrafttreten
 (7) § 65 Abs. 1 Z 8 in der Fassung des Bundesgesetzes BGBl. I Nr. 47/1997 tritt mit 1. Juli 1997 in Kraft.
 (8) § 4 Abs. 1 Z 1 lit. e und § 65 Abs. 1 Z 8 in der Fassung des Bundesgesetzes BGBl. I Nr. 120/1999 treten mit 1. Jänner 2000 in Kraft und sind auf Sachverhalte anzuwenden, die sich nach dem 31. Dezember 1999 ereignen.
 (9) § 40 Abs. 1 Z 4 und § 66 Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 88/2001 treten mit 1. August 2001 in Kraft.
+(9) § 65 Abs. 1 Z 8 in der Fassung des Bundesgesetzes BGBl. I Nr. 103/2001 tritt mit 1. Jänner 2002 in Kraft. Für Rechtsstreitigkeiten über Ansprüche auf Grund von Geburten vor dem 1. Jänner 2002 ist § 65 Abs. 1 Z 8 in der Fassung des Bundesgesetzes BGBl. I Nr. 120/1999 weiter anzuwenden.
 
 ## § 99
 <!-- {"label":"§ 99","id":"NOR12011354","since":"1987-01-01"} -->
