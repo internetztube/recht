@@ -1986,10 +1986,10 @@ so gebührt ihm unter den Voraussetzungen der Abs. 2 oder 3 eine Ergänzungszula
 ## § 73b
 <!-- {"label":"§ 73b","id":"NOR12112923","since":"1998-01-01"} -->
 
-§ 73b. (1) § 39 Abs. 2 und 3 und § 47b sind auf Vertragslehrer nicht anzuwenden, die
+§ 73b. (1) § 39 Abs. 2 und 3 und § 47e sind auf Vertragslehrer nicht anzuwenden, die
 - 1. schon vor dem 1. Jänner 1996 dem Entlohnungsschema I L angehört haben und
 - 2. seither ununterbrochen in einem Dienstverhältnis (in Dienstverhältnissen) zu einer inländischen Gebietskörperschaft (zu inländischen Gebietskörperschaften) stehen.
-(2) Zeiten einer Gesamtverwendungsdauer im Lehrberuf gemäß § 39 Abs. 3, § 42e Abs. 1 und § 47b können auch vor dem 1. Jänner 1996 zurückgelegt worden sein.
+(2) Zeiten einer Gesamtverwendungsdauer im Lehrberuf gemäß § 39 Abs. 3, § 42e Abs. 1 und § 47e können auch vor dem 1. Jänner 1996 zurückgelegt worden sein.
 
 ## § 73c
 <!-- {"label":"§ 73c","id":"NOR12107431","since":"1993-07-01"} -->
