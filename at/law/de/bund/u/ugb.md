@@ -134,7 +134,7 @@ Firmenbuch.
 **Dritter Abschnitt.**
 **Handelsfirma.**
 § 17. (1) Die Firma eines Kaufmanns ist der Name, unter dem er im Handel seine Geschäfte betreibt und die Unterschrift abgibt.
-(2) Ein Kaufmann kann unter seiner Firma klagen und verklagt werden.
+(2) Ein Kaufmann kann in Verfahren vor Gerichten oder Verwaltungsbehörden seine Firma als Parteibezeichnung führen und mit seiner Firma als Partei bezeichnet werden. Dies gilt nicht in Strafverfahren.
 
 ## § 18
 <!-- {"label":"§ 18","id":"NOR12021551","since":"1939-03-01"} -->

@@ -13,25 +13,30 @@ language_status: "official"
 # Zustellgesetz
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR12060662","since":"1983-03-01"} -->
+<!-- {"label":"§ 1","id":"NOR12066866","since":"1999-01-01","amended_by":"BGBl. I Nr. 158/1998"} -->
 
 **ABSCHNITT I**
 **Allgemeine Bestimmungen**
 **Geltungsbereich**
 § 1. (1) Dieses Bundesgesetz regelt die Zustellung der von Gerichten und Verwaltungsbehörden in Vollziehung der Gesetze zu übermittelnden Schriftstücke sowie die durch sie vorzunehmende Zustellung von Schriftstücken ausländischer Behörden.
-(2) Für die Zustellung von Schriftstücken der Gerichte und Verwaltungsbehörden durch Organe der Post gelten, soweit nicht dieses Bundesgesetz selbst Regelungen trifft, die Vorschriften über die Zustellung von Postsendungen.
-(3) Bei Zustellungen ohne Zustellnachweis durch Organe der Post gelten neben den Vorschriften über die Zustellung von Postsendungen nur die §§ 6, 7, 8 Abs. 1, 9 bis 12 und sinngemäß auch § 26 Abs. 2 dieses Bundesgesetzes.
-
-## § 1a
-<!-- {"label":"§ 1a","id":"NOR12062811","since":"1991-01-01"} -->
-
-§ 1a. Wenn die Mitteilung behördlicher Erledigungen telegraphisch, fernschriftlich, im Wege automationsunterstützter Datenübertragung oder in einer anderen technisch möglichen Weise an den Empfänger erfolgt, so gilt dies als Zustellung. Hiebei gelten die §§ 6, 7, 8 und 9 sinngemäß sowie die §§ 24 und 26 Abs. 2. Für telegraphische Übermittlungen gilt überdies § 18 sinngemäß.
+(2) Soweit die Verfahrensvorschriften vorsehen, daß Erledigungen auch telegraphisch, fernschriftlich, mit Telefax, im Wege automationsunterstützter Datenübertragung oder in jeder anderen technisch möglichen Weise übermittelt werden können, gelten solche Übermittlungen als Zustellung. Außer den §§ 24 und 26a gelten für solche Übermittlungen die §§ 4, 6, 7, 8, 8a, 9 und 13, für die telegraphische Übermittlung auch § 18 sinngemäß.
+(3) (Anm.: aufgehoben durch BGBl. I Nr. 158/1998)
 
 ## § 2
 <!-- {"label":"§ 2","id":"NOR12060663","since":"1983-03-01"} -->
 
 **Durchführung der Zustellungen**
 § 2. Soweit die für das Verfahren geltenden Vorschriften nicht eine andere Form der Zustellung vorsehen, sind die Schriftstücke durch Organe der Post, durch Organe der Behörden oder, wenn dies im Interesse der Zweckmäßigkeit, Einfachheit und Raschheit gelegen ist, durch Organe der Gemeinden zuzustellen.
+
+## § 2a
+<!-- {"label":"§ 2a","id":"NOR12066868","since":"1999-01-01","amended_by":"BGBl. I Nr. 158/1998"} -->
+
+Zustellung durch Organe der Post
+§ 2a. (1) Im Sinne dieses Bundesgesetzes ist:
+- 1. „Post“ die PTA (§ 2 Z 2 des Postgesetzes 1997, BGBl. I Nr. 18/1998), wenn aber ein anderer Betreiber (§ 2 Z 1 des Postgesetzes 1997) mit dem Erbringen des Universaldienstes (§ 2 Z 6 des Postgesetzes 1997) betraut ist, dieser;
+- 2. „Organ der Post“ das von der Post mit der Durchführung der Zustellung beauftragte Zustellorgan (§ 7 Abs. 3 und 7 des Postgesetzes 1997);
+- 3. „Postamt“ ein für die Abgabe von Postsendungen bestimmter Abholpunkt.
+(2) Auf Zustellungen durch Organe der Post mit Zustellnachweis sind die Bestimmungen dieses Bundesgesetzes, auf Zustellungen ohne Zustellnachweis die §§ 6, 7, 8 Abs. 1, 8a, 9 bis 12 und sinngemäß auch § 26 Abs. 2 anzuwenden.
 
 ## § 3
 <!-- {"label":"§ 3","id":"NOR12060664","since":"1983-03-01"} -->
@@ -59,10 +64,10 @@ language_status: "official"
 § 6. Wird das gleiche Schriftstück mehrmals gültig zugestellt, so ist die erste Zustellung maßgebend.
 
 ## § 7
-<!-- {"label":"§ 7","id":"NOR12060668","since":"1983-03-01"} -->
+<!-- {"label":"§ 7","id":"NOR12066869","since":"1999-01-01","amended_by":"BGBl. I Nr. 158/1998"} -->
 
 **Heilung von Zustellmängeln**
-§ 7. Unterlaufen bei der Zustellung Mängel, so gilt sie als in dem Zeitpunkt vollzogen, in dem das Schriftstück der Person, für die es bestimmt ist (Empfänger), tatsächlich zugekommen ist.
+§ 7. Unterlaufen bei der Zustellung Mängel, so gilt sie als in dem Zeitpunkt bewirkt, in dem das Schriftstück dem von der Behörde angegebenen Empfänger tatsächlich zugekommen ist.
 
 ## § 8
 <!-- {"label":"§ 8","id":"NOR12060669","since":"1983-03-01"} -->
@@ -71,20 +76,25 @@ language_status: "official"
 § 8. (1) Eine Partei, die während eines Verfahrens, von dem sie Kenntnis hat, ihre bisherige Abgabestelle ändert, hat dies der Behörde unverzüglich mitzuteilen.
 (2) Wird diese Mitteilung unterlassen, so ist, soweit die Verfahrensvorschriften nicht anderes vorsehen, die Zustellung durch Hinterlegung ohne vorausgehenden Zustellversuch vorzunehmen, falls eine Abgabestelle nicht ohne Schwierigkeiten festgestellt werden kann.
 
-## § 9
-<!-- {"label":"§ 9","id":"NOR12060670","since":"1983-03-01"} -->
+## § 8a
+<!-- {"label":"§ 8a","id":"NOR12066870","since":"1999-01-01","amended_by":"BGBl. I Nr. 158/1998"} -->
 
-**Zustellungsbevollmächtigter**
-§ 9. (1) Ist eine im Inland wohnende Person gegenüber der Behörde zum Empfang von Schriftstücken bevollmächtigt, so hat die Behörde, sofern gesetzlich nicht ausdrücklich anderes bestimmt ist, diese Person als Empfänger zu bezeichnen. Geschieht dies nicht, gilt die Zustellung in dem Zeitpunkt als vollzogen, in dem das Schriftstück dem Zustellungsbevollmächtigten tatsächlich zugekommen ist.
-(2) Haben mehrere Personen einen gemeinsamen Zustellungsbevollmächtigten, so ist mit der Zustellung einer einzigen Ausfertigung des Schriftstückes an ihn die Zustellung an alle diese Personen bewirkt. Hat eine Person mehrere Zustellungsbevollmächtigte, so ist die Zustellung bewirkt, wenn sie auch nur an einen von ihnen vorgenommen worden ist.
-(3) Wird ein Anbringen von mehreren Personen gemeinsam eingebracht, so gilt im Zweifel die an erster Stelle genannte Person als gemeinsamer Zustellungsbevollmächtigter.
-(4) Der § 8 gilt für Zustellungsbevollmächtigte sinngemäß.
+**Zustellungsbevollmächtigte**
+§ 8a. (1) Soweit die Verfahrensvorschriften nicht anderes bestimmen, können die Parteien und Beteiligten natürliche Personen oder juristische Personen, Personengesellschaften des Handelsrechts und eingetragene Erwerbsgesellschaften gegenüber der Behörde zur Empfangnahme von Schriftstücken bevollmächtigen (Zustellungsvollmacht).
+(2) Einer natürlichen Person, die keinen Hauptwohnsitz im Inland hat, kann eine Zustellungsvollmacht nicht wirksam erteilt werden. Gleiches gilt für eine juristische Person, Personengesellschaft des Handelsrechts oder eingetragene Erwerbsgesellschaft, wenn diese keinen zur Empfangnahme von Schriftstücken befugten Vertreter mit Hauptwohnsitz im Inland hat.
+
+## § 9
+<!-- {"label":"§ 9","id":"NOR12066871","since":"1999-01-01","amended_by":"BGBl. I Nr. 158/1998"} -->
+
+§ 9. (1) Ist ein Zustellungsbevollmächtiger bestellt, so hat die Behörde, soweit gesetzlich nicht anderes bestimmt ist, diesen als Empfänger zu bezeichnen. Geschieht dies nicht, so gilt die Zustellung als in dem Zeitpunkt bewirkt, in dem das Schriftstück dem Zustellungsbevollmächtigten tatsächlich zugekommen ist.
+(2) Haben mehrere Parteien oder Beteiligte einen gemeinsamen Zustellungsbevollmächtigten, so gilt mit der Zustellung einer einzigen Ausfertigung des Schriftstückes an ihn die Zustellung an alle Parteien oder Beteiligte als bewirkt. Hat eine Partei oder hat ein Beteiligter mehrere Zustellungsbevollmächtigte, so gilt die Zustellung als bewirkt, sobald sie an einen von ihnen vorgenommen worden ist.
+(3) Wird ein Anbringen von mehreren Parteien oder Beteiligten gemeinsam eingebracht und kein Zustellungsbevollmächtigter namhaft gemacht, so gilt die an erster Stelle genannte Person als gemeinsamer Zustellungsbevollmächtigter.
+(4) § 8 gilt für Zustellungsbevollmächtigte sinngemäß.
 
 ## § 10
-<!-- {"label":"§ 10","id":"NOR12060671","since":"1983-03-01"} -->
+<!-- {"label":"§ 10","id":"NOR12066872","since":"1999-01-01","amended_by":"BGBl. I Nr. 158/1998"} -->
 
-**Namhaftmachung eines Zustellungsbevollmächtigten**
-§ 10. Einer sich nicht nur vorübergehend im Ausland aufhaltenden Partei oder einem solchen Beteiligten kann von der Behörde aufgetragen werden, innerhalb einer gleichzeitig zu bestimmenden mindestens zweiwöchigen Frist für ein bestimmtes oder für alle bei dieser Behörde anhängig werdenden, sie betreffenden Verfahren einen im Inland wohnhaften Zustellungsbevollmächtigten namhaft zu machen. Wird dieser Aufforderung nicht fristgerecht nachgekommen, so wird die Zustellung ohne Zustellversuch durch Hinterlegung bei der Behörde vorgenommen. Die Aufforderung, einen Zustellungsbevollmächtigten namhaft zu machen, muß einen Hinweis auf diese Rechtsfolge enthalten.
+§ 10. Einer sich nicht nur vorübergehend im Ausland aufhaltenden Partei oder einem solchen Beteiligten kann von der Behörde aufgetragen werden, innerhalb einer gleichzeitig zu bestimmenden mindestens zweiwöchigen Frist für ein bestimmtes oder für alle bei dieser Behörde anhängig werdenden, sie betreffenden Verfahren einen Zustellungsbevollmächtigten namhaft zu machen. Wird diesem Auftrag nicht fristgerecht nachgekommen, so wird die Zustellung ohne Zustellversuch durch Hinterlegung bei der Behörde vorgenommen. Der Auftrag, einen Zustellungsbevollmächtigten namhaft zu machen, muß einen Hinweis auf diese Rechtsfolge enthalten.
 
 ## § 11
 <!-- {"label":"§ 11","id":"NOR12060672","since":"1983-03-01"} -->
@@ -194,10 +204,13 @@ language_status: "official"
 (4) Die so hinterlegte Sendung gilt mit dem ersten Tag der Hinterlegung als zugestellt.
 
 ## § 24
-<!-- {"label":"§ 24","id":"NOR12062812","since":"1991-01-01","amended_by":"BGBl. Nr. 357/1990"} -->
+<!-- {"label":"§ 24","id":"NOR12066874","since":"1999-01-01","amended_by":"BGBl. I Nr. 158/1998"} -->
 
-**Unmittelbare Ausfolgung bei der Behörde**
-§ 24. Ein bereits versandbereites Schriftstück oder eine von der erlassenden Behörde einer anderen Dienststelle unter Einsatz automationsunterstützter Datenübertragung oder in einer anderen technisch möglichen Weise mitgeteilte Erledigung kann dem Empfänger unmittelbar bei dieser Dienststelle gegen eine schriftliche Übernahmsbestätigung ausgefolgt werden.
+**Unmittelbare Ausfolgung**
+§ 24. Dem Empfänger können ausgefolgt werden:
+- 1. versandbereite Schriftstücke unmittelbar bei der Behörde;
+- 2. Sendungen, die einer anderen Dienststelle telegraphisch, fernschriftlich, mit Telefax, im Wege automationsunterstützter Datenübertragung oder in einer anderen technisch möglichen Weise übermittelt worden sind, unmittelbar bei dieser Dienststelle.
+Die Ausfolgung ist von der Behörde (Dienststelle) zu beurkunden. § 22 Abs. 2 und 3 gilt sinngemäß.
 
 ## § 25
 <!-- {"label":"§ 25","id":"NOR12060686","since":"1983-03-01"} -->
@@ -207,11 +220,16 @@ language_status: "official"
 (2) Die Behörde kann die öffentliche Bekanntmachung in anderer geeigneter Weise ergänzen.
 
 ## § 26
-<!-- {"label":"§ 26","id":"NOR12062813","since":"1991-01-01","amended_by":"BGBl. Nr. 357/1990"} -->
+<!-- {"label":"§ 26","id":"NOR12066875","since":"1999-01-01","amended_by":"BGBl. I Nr. 158/1998"} -->
 
 **Zustellung ohne Zustellnachweis**
 § 26. (1) Dieser Abschnitt gilt sinngemäß auch für Zustellungen ohne Zustellnachweis, die durch Organe der Behörde oder der Gemeinde vorgenommen werden. Das zuzustellende Schriftstück gilt als zugestellt, wenn es in den für die Abgabestelle bestimmten Briefkasten (Briefeinwurf, Hausbrieffach) eingelegt oder an der Abgabestelle zurückgelassen wurde.
-(2) Zustellungen im Sinne des Abs. 1 gelten als mit dem dritten Werktag nach der Übergabe an die Gemeinde oder den behördlichen Zusteller bewirkt, es sei denn, es wäre behauptet, die Zustellung sei nicht oder zu einem späteren Zeitpunkt vorgenommen worden. In den Fällen der Mitteilung des Inhalts von Erledigungen im Wege automationsunterstützter Datenübertragung oder in einer anderen technisch möglichen Weise gilt die Zustellung im Zeitpunkt der Mitteilung als bewirkt. Im Zweifel obliegt es der Behörde, die Tatsache und den Zeitpunkt der Zustellung nachzuweisen. War der Empfänger oder dessen Vertreter im Sinne des § 13 Abs. 3 im Zeitpunkt der Zustellung vorübergehend von der Abgabestelle abwesend, so wird die Zustellung erst mit dem der Rückkehr an die Abgabestelle folgenden Tag wirksam. Dies gilt im Falle der Mitteilung des Inhalts von Erledigungen im Wege automationsunterstützter Datenübertragung oder in einer anderen technisch möglichen Weise auch dann, wenn die Mitteilung an eine Stelle erfolgt ist, die außerhalb einer Abgabestelle im Sinne des § 4 liegt und der Empfänger überdies von den Abgabestellen im Sinne des § 4 abwesend war.
+(2) Ist das Schriftstück der Gemeinde oder dem behördlichen Zusteller übergeben worden, so wird vermutet, daß die Zustellung am dritten Werktag nach der Übergabe vorgenommen wurde. Im Zweifel hat die Behörde die Tatsache und den Zeitpunkt der Zustellung von Amts wegen festzustellen. Die Zustellung gilt als nicht bewirkt, wenn sich ergibt, daß der Empfänger oder dessen Vertreter im Sinne des § 13 Abs. 3 wegen Abwesenheit von der Abgabestelle nicht rechtzeitig vom Zustellvorgang Kenntnis erlangen konnte, doch wird die Zustellung mit dem der Rückkehr an die Abgabestelle folgenden Tag wirksam.
+
+## § 26a
+<!-- {"label":"§ 26a","id":"NOR12066876","since":"1999-01-01"} -->
+
+§ 26a. Im Wege automationsunterstützter Datenübertragung oder in einer anderen technisch möglichen Weise übermittelte Sendungen gelten als zugestellt, sobald ihre Daten in den elektronischen Verfügungsbereich des Empfängers gelangt sind. Im Zweifel hat die Behörde die Tatsache und den Zeitpunkt des Einlangens von Amts wegen festzustellen. Die Zustellung gilt als nicht bewirkt, wenn sich ergibt, daß der Empfänger oder dessen Vertreter im Sinne des § 13 Abs. 3 wegen Abwesenheit von der Abgabestelle nicht rechtzeitig vom Zustellvorgang Kenntnis erlangen konnte, doch wird die Zustellung mit dem der Rückkehr an die Abgabestelle folgenden Tag wirksam.
 
 ## § 27
 <!-- {"label":"§ 27","id":"NOR12060688","since":"1983-03-01"} -->

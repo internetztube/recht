@@ -223,9 +223,9 @@ Insoweit sich nicht schon hieraus eine bestimmte Reihung ergibt, sind für deren
 (3) Hat die Partei innerhalb der Frist zur Erhebung der Beschwerde die Bewilligung der Verfahrenshilfe beantragt (§ 61), so beginnt für sie die Frist zur Erhebung der Beschwerde mit der Zustellung des Bescheides über die Bestellung des Rechtsanwaltes an diesen. Der Bescheid ist durch den Verwaltungsgerichtshof zuzustellen. Wird der rechtzeitig gestellte Antrag auf Bewilligung der Verfahrenshilfe abgewiesen, so beginnt die Frist zur Erhebung der Beschwerde mit der Zustellung des abweisenden Beschlusses an die Partei.
 
 ## § 27
-<!-- {"label":"§ 27","id":"NOR12015246","since":"1995-07-22","amended_by":"BGBl. Nr. 470/1995"} -->
+<!-- {"label":"§ 27","id":"NOR12016852","since":"1999-01-01","amended_by":"BGBl. I Nr. 158/1998"} -->
 
-§ 27. (1) Beschwerde wegen Verletzung der Entscheidungspflicht (Säumnisbeschwerde) nach Art. 132 B-VG kann erst erhoben werden, wenn die oberste Behörde, die im Verwaltungsverfahren, sei es im Instanzenzug, sei es im Wege eines Antrages auf Übergang der Entscheidungspflicht, oder der unabhängige Verwaltungssenat, der nach Erschöpfung des Instanzenzuges, sei es durch Berufung oder im Wege eines Antrages auf Übergang der Entscheidungspflicht, angerufen werden konnte, von einer Partei angerufen worden ist und nicht binnen sechs Monaten, wenn aber das das einzelne Gebiet der Verwaltung regelnde Gesetz für den Übergang der Entscheidungspflicht eine längere Frist vorsieht, nicht binnen dieser in der Sache entschieden hat. Die Frist läuft von dem Tag, an dem der Antrag auf Sachentscheidung bei der Stelle eingelangt ist, bei der er einzubringen war.
+§ 27. (1) Beschwerde wegen Verletzung der Entscheidungspflicht (Säumnisbeschwerde) nach Art. 132 B-VG kann erst erhoben werden, wenn die oberste Behörde, die im Verwaltungsverfahren, sei es im Instanzenzug, sei es im Wege eines Antrages auf Übergang der Entscheidungspflicht, oder der unabhängige Verwaltungssenat, der nach Erschöpfung des Instanzenzuges, sei es durch Berufung oder im Wege eines Antrages auf Übergang der Entscheidungspflicht, angerufen werden konnte, von einer Partei angerufen worden ist und nicht binnen sechs Monaten, wenn aber das das einzelne Gebiet der Verwaltung regelnde Gesetz für den Übergang der Entscheidungspflicht eine kürzere oder längere Frist vorsieht, nicht binnen dieser in der Sache entschieden hat. Die Frist läuft von dem Tag, an dem der Antrag auf Sachentscheidung bei der Stelle eingelangt ist, bei der er einzubringen war.
 (2) Wenn von der Behörde, bevor eine Säumnisbeschwerde eingebracht wurde, ein Antrag beim Verfassungsgerichtshof gemäß Art. 139, 139a, 140 oder 140a B-VG oder beim Gerichtshof der Europäischen Gemeinschaften ein Antrag auf Vorabentscheidung eingebracht und auch den Parteien des Verfahrens zugestellt wurde, dann ist eine Säumnisbeschwerde bis zur Beendigung des Verfahrens unzulässig.
 (3) Die Dauer eines Verfahrens vor dem Verfassungsgerichtshof gemäß Art. 139, 139a, 140 oder 140a B-VG oder eines Vorabentscheidungsverfahrens vor dem Gerichtshof der Europäischen Gemeinschaften ist in die Entscheidungsfristen nach Abs. 1 nicht einzurechnen.
 
@@ -457,7 +457,7 @@ die Beschwerde als unbegründet abzuweisen oder den angefochtenen Bescheid aufzu
 (5) Für den Aufwandersatz, der auf Grund dieses Bundesgesetzes von einer Behörde zu leisten ist, hat der Rechtsträger aufzukommen, in dessen Namen die Behörde in der Beschwerdesache gehandelt hat oder handeln hätte sollen. Diesen Rechtsträgern fließt auch der Aufwandersatz zu, der auf Grund dieses Bundesgesetzes an belangte Behörden zu leisten ist.
 
 ## § 48
-<!-- {"label":"§ 48","id":"NOR12016162","since":"1997-09-01","amended_by":"BGBl. I Nr. 88/1997"} -->
+<!-- {"label":"§ 48","id":"NOR12016853","since":"1999-01-01","amended_by":"BGBl. I Nr. 158/1998"} -->
 
 § 48. (1) Der Beschwerdeführer hat als obsiegende Partei Anspruch auf Ersatz
 - 1. der Stempel- und Kommissionsgebühren sowie der Gebühr nach § 24 Abs. 3, die er im Verfahren vor dem Verwaltungsgerichtshof zu entrichten sowie der Barauslagen des Verwaltungsgerichtshofes, für die er aufzukommen hat;
@@ -465,7 +465,7 @@ die Beschwerde als unbegründet abzuweisen oder den angefochtenen Bescheid aufzu
 - 3. der Reisekosten (Fahrt- und Aufenthaltskosten), die für ihn mit der Wahrnehmung seiner Parteirechte in Verhandlungen vor dem Verwaltungsgerichtshof verbunden waren;
 - 4. des sonstigen Aufwandes, der für ihn mit der Wahrnehmung seiner Parteirechte in Verhandlungen vor dem Verwaltungsgerichtshof verbunden war (Verhandlungsaufwand).
 (2) Die belangte Behörde hat als obsiegende Partei Anspruch auf Ersatz
-- 1. des Aufwandes, der für sie mit der Vorlage ihrer Akten an den Verwaltungsgerichtshof verbunden war (Vorlagenaufwand);
+- 1. des Aufwandes, der für sie mit der Vorlage ihrer Akten an den Verwaltungsgerichtshof verbunden war (Vorlageaufwand);
 - 2. des Aufwandes, der für sie mit der Einbringung der Gegenschrift verbunden war (Schriftsatzaufwand);
 - 3. der Reisekosten (Fahrt- und Aufenthaltskosten), die für sie mit der Wahrnehmung ihrer Parteirechte in Verhandlungen vor dem Verwaltungsgerichtshof verbunden waren;
 - 4. des sonstigen Aufwandes, der für sie mit der Wahrnehmung ihrer Parteirechte in Verhandlungen vor dem Verwaltungsgerichtshof verbunden war (Verhandlungsaufwand).
@@ -474,7 +474,7 @@ die Beschwerde als unbegründet abzuweisen oder den angefochtenen Bescheid aufzu
 - 2. des Aufwandes, der für ihn mit der Einbringung einer schriftlichen Äußerung zur Beschwerde verbunden war (Schriftsatzaufwand);
 - 3. der Reisekosten (Fahrt- und Aufenthaltskosten), die für ihn mit der Wahrnehmung seiner Parteirechte in Verhandlungen vor dem Verwaltungsgerichtshof verbunden waren;
 - 4. des sonstigen Aufwandes, der für ihn mit der Wahrnehmung seiner Parteirechte in Verhandlungen vor dem Verwaltungsgerichtshof verbunden war (Verhandlungsaufwand).
-(4) Hat es die belangte Behörde nach ausdrücklicher Aufforderung durch den Verwaltungsgerichtshof unterlassen, entscheidungserhebliche Rechtsvorschriften fristgerecht vorzulegen und fallen durch die deshalb an Ort und Stelle vorzunehmende notwendige Einsichtnahme des Verwaltungsgerichtshofes in diese Rechtsvorschriften Barauslagen an, so sind diese - unabhängig vom Ausgang des Verfahrens - der belangten Behörde aufzuerlegen.
+(4) Hat es die belangte Behörde nach ausdrücklicher Aufforderung durch den Verwaltungsgerichtshof unterlassen, entscheidungserhebliche Rechtsvorschriften fristgerecht vorzulegen und fallen durch die deshalb an Ort und Stelle vorzunehmende notwendige Einsichtnahme des Verwaltungsgerichtshofes in diese Rechtsvorschriften Barauslagen an, so sind diese - unabhängig vom Ausgang des Verfahrens - der belangten Behörde aufzuerlegen. (BGBl. Nr. 316/1976, Art. I Z 17)
 
 ## § 49
 <!-- {"label":"§ 49","id":"NOR12016163","since":"1997-09-01","amended_by":"BGBl. I Nr. 88/1997"} -->

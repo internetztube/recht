@@ -66,16 +66,16 @@ language_status: "official"
 (2) Wegen Versuches wird nicht bestraft, wer aus freien Stücken die Ausführung aufgibt oder verhindert oder den Erfolg abwendet.
 
 ## § 9
-<!-- {"label":"§ 9","id":"NOR12063091","since":"1991-02-01"} -->
+<!-- {"label":"§ 9","id":"NOR12066835","since":"1999-01-01","amended_by":"BGBl. I Nr. 158/1998"} -->
 
 **Besondere Fälle der Verantwortlichkeit**
-§ 9. (1) Für die Einhaltung der Verwaltungsvorschriften durch juristische Personen oder Personengemeinschaften ohne Rechtspersönlichkeit ist, sofern die Verwaltungsvorschriften nicht anderes bestimmen und soweit nicht verantwortliche Beauftragte (Abs. 2) bestellt sind, strafrechtlich verantwortlich, wer zur Vertretung nach außen berufen ist.
+§ 9. (1) Für die Einhaltung der Verwaltungsvorschriften durch juristische Personen, Personengesellschaften des Handelsrechts oder eingetragene Erwerbsgesellschaften ist, sofern die Verwaltungsvorschriften nicht anderes bestimmen und soweit nicht verantwortliche Beauftragte (Abs. 2) bestellt sind, strafrechtlich verantwortlich, wer zur Vertretung nach außen berufen ist.
 (2) Die zur Vertretung nach außen Berufenen sind berechtigt und, soweit es sich zur Sicherstellung der strafrechtlichen Verantwortlichkeit als erforderlich erweist, auf Verlangen der Behörde verpflichtet, aus ihrem Kreis eine oder mehrere Personen als verantwortliche Beauftragte zu bestellen, denen für das ganze Unternehmen oder für bestimmte räumlich oder sachlich abgegrenzte Bereiche des Unternehmens die Verantwortung für die Einhaltung der Verwaltungsvorschriften obliegt. Für bestimmte räumlich oder sachlich abgegrenzte Bereiche des Unternehmens können aber auch andere Personen zu verantwortlichen Beauftragten bestellt werden.
-(3) Eine physische Person, die Inhaber eines räumlich oder sachlich gegliederten Unternehmens ist, kann für bestimmte räumlich oder sachlich abgegrenzte Bereiche ihres Unternehmens einen verantwortlichen Beauftragten bestellen.
-(4) Verantwortlicher Beauftragter kann nur eine Person mit Wohnsitz im Inland sein, die strafrechtlich verfolgt werden kann, ihrer Bestellung nachweislich zugestimmt hat und der für den ihrer Verantwortung unterliegenden klar abzugrenzenden Bereich eine entsprechende Anordnungsbefugnis zugewiesen ist.
+(3) Eine natürliche Person, die Inhaber eines räumlich oder sachlich gegliederten Unternehmens ist, kann für bestimmte räumlich oder sachlich abgegrenzte Bereiche ihres Unternehmens einen verantwortlichen Beauftragten bestellen.
+(4) Verantwortlicher Beauftragter kann nur eine Person mit Hauptwohnsitz im Inland sein, die strafrechtlich verfolgt werden kann, ihrer Bestellung nachweislich zugestimmt hat und der für den ihrer Verantwortung unterliegenden klar abzugrenzenden Bereich eine entsprechende Anordnungsbefugnis zugewiesen ist.
 (5) Verletzt der verantwortliche Beauftragte auf Grund einer besonderen Weisung des Auftraggebers eine Verwaltungsvorschrift, so ist er dann nicht verantwortlich, wenn er glaubhaft zu machen vermag, daß ihm die Einhaltung dieser Verwaltungsvorschrift unzumutbar war.
 (6) Die zur Vertretung nach außen berufenen Personen im Sinne des Abs. 1 sowie Personen im Sinne des Abs. 3 bleiben trotz Bestellung eines verantwortlichen Beauftragten - unbeschadet der Fälle des § 7 - strafrechtlich verantwortlich, wenn sie die Tat vorsätzlich nicht verhindert haben.
-(7) Juristische Personen und Personengemeinschaften ohne Rechtspersönlichkeit sowie die in Abs. 3 genannten physischen Personen haften für die über die zur Vertretung nach außen Berufenen oder über einen verantwortlichen Beauftragten verhängten Geldstrafen, sonstige in Geld bemessene Unrechtsfolgen und die Verfahrenskosten zur ungeteilten Hand.
+(7) Juristische Personen, Personengesellschaften des Handelsrechts und eingetragene Erwerbsgesellschaften sowie die in Abs. 3 genannten natürlichen Personen haften für die über die zur Vertretung nach außen Berufenen oder über einen verantwortlichen Beauftragten verhängten Geldstrafen, sonstige in Geld bemessene Unrechtsfolgen und die Verfahrenskosten zur ungeteilten Hand.
 
 ## § 10
 <!-- {"label":"§ 10","id":"NOR12063092","since":"1991-02-01"} -->
@@ -180,9 +180,9 @@ erlitten hat.
 § 23. Wegen einer Verwaltungsübertretung darf eine Strafe nur auf Grund eines nach diesem Bundesgesetz durchgeführten Verfahrens verhängt werden.
 
 ## § 24
-<!-- {"label":"§ 24","id":"NOR12065024","since":"1995-07-01","amended_by":"BGBl. Nr. 620/1995"} -->
+<!-- {"label":"§ 24","id":"NOR12066836","since":"1999-01-01","amended_by":"BGBl. I Nr. 158/1998"} -->
 
-§ 24. Soweit sich aus diesem Bundesgesetz nicht anderes ergibt, gilt das AVG auch im Verwaltungsstrafverfahren. Die §§ 2, 3, 4, 11, 12, 41, 42, 51, 57, 63 Abs. 1, 64 Abs. 2, 66 Abs. 2, 67a bis 67d, 67f Abs. 3, 68 Abs. 2 und 3, 73 Abs. 1 bis 3, 75, 78, 78a, 79, 79a und 80 AVG gelten im Verwaltungsstrafverfahren nicht.
+§ 24. Soweit sich aus diesem Bundesgesetz nicht anderes ergibt, gilt das AVG auch im Verwaltungsstrafverfahren. Die §§ 2, 3, 4, 11, 12, 13 Abs. 8, 14 Abs. 3 zweiter Satz, 36 Abs. 2, 37 zweiter Satz, 39 Abs. 3, 41, 42, 44a bis 44g, 51, 51d, 57, 63 Abs. 1, 64 Abs. 2, 66 Abs. 2, 67a bis 67d, 68 Abs. 2 und 3, 75, 76a zweiter Satz, 78, 78a, 79, 79a, 80, 81 und 82 AVG sind im Verwaltungsstrafverfahren nicht anzuwenden.
 
 ## § 25
 <!-- {"label":"§ 25","id":"NOR12063108","since":"1991-02-01"} -->
@@ -221,9 +221,9 @@ erforderlich sind. Solche Amtshandlungen gelten als Amtshandlungen der sachlich 
 (2) Das Strafverfahren gegen alle diese Personen ist womöglich gleichzeitig durchzuführen. Die Behörde kann jedoch aus Zweckmäßigkeitsgründen, insbesondere zur Beschleunigung des Verfahrens, von der gemeinsamen Durchführung absehen und das Verfahren gegen einzelne Mitbeschuldigte abgesondert zum Abschluß bringen.
 
 ## § 29a
-<!-- {"label":"§ 29a","id":"NOR12065025","since":"1995-07-01","amended_by":"BGBl. Nr. 620/1995"} -->
+<!-- {"label":"§ 29a","id":"NOR12066837","since":"1999-01-01","amended_by":"BGBl. I Nr. 158/1998"} -->
 
-§ 29a. Wenn hiedurch das Verfahren wesentlich vereinfacht oder beschleunigt wird, kann die zuständige Behörde das Strafverfahren oder den Strafvollzug an die sachlich zuständige Behörde übertragen, in deren Sprengel der Beschuldigte seinen Wohnsitz oder Aufenthalt hat. Das Strafverfahren darf nur an eine Behörde im selben Bundesland, der Strafvollzug nur an eine Bezirksverwaltungsbehörde oder Bundespolizeibehörde übertragen werden.
+§ 29a. Wenn hiedurch das Verfahren wesentlich vereinfacht oder beschleunigt wird, kann die zuständige Behörde das Strafverfahren oder den Strafvollzug an die sachlich zuständige Behörde übertragen, in deren Sprengel der Beschuldigte seinen Hauptwohnsitz oder Aufenthalt hat. Das Strafverfahren darf nur an eine Behörde im selben Bundesland, der Strafvollzug nur an eine Bezirksverwaltungsbehörde oder Bundespolizeibehörde übertragen werden.
 
 ## § 30
 <!-- {"label":"§ 30","id":"NOR12063114","since":"1991-02-01"} -->
@@ -235,24 +235,25 @@ erforderlich sind. Solche Amtshandlungen gelten als Amtshandlungen der sachlich 
 (4) Die Gerichte und die sonst in Betracht kommenden Verwaltungsbehörden haben eine entgegen Abs. 3 vollstreckte Verwaltungsstrafe auf die von ihnen wegen derselben Tat verhängte Strafe anzurechnen.
 
 ## § 31
-<!-- {"label":"§ 31","id":"NOR12065026","since":"1995-07-01","amended_by":"BGBl. Nr. 620/1995"} -->
+<!-- {"label":"§ 31","id":"NOR12066838","since":"1999-01-01","amended_by":"BGBl. I Nr. 158/1998"} -->
 
 **Verjährung**
-§ 31. (1) Die Verfolgung einer Person ist unzulässig, wenn gegen sie binnen der Verjährungsfrist von der Behörde keine Verfolgungshandlung (§ 32 Abs. 2) vorgenommen worden ist.
+§ 31. (1) Die Verfolgung einer Person ist unzulässig, wenn gegen sie binnen der Verjährungsfrist von der Behörde keine Verfolgungshandlung (§ 32 Abs. 2 und 3) vorgenommen worden ist.
 (2) Die Verjährungsfrist beträgt bei den Verwaltungsübertretungen der Gefährdung, Verkürzung oder Hinterziehung von Landes- und Gemeindeabgaben ein Jahr, bei allen anderen Verwaltungsübertretungen sechs Monate. Diese Frist ist von dem Zeitpunkt zu berechnen, an dem die strafbare Tätigkeit abgeschlossen worden ist oder das strafbare Verhalten aufgehört hat; ist der zum Tatbestand gehörende Erfolg erst später eingetreten, so läuft die Frist erst von diesem Zeitpunkt.
 (3) Sind seit dem in Abs. 2 bezeichneten Zeitpunkt drei Jahre vergangen, so darf ein Straferkenntnis nicht mehr gefällt werden. Eine Strafe darf nicht mehr vollstreckt werden, wenn seit ihrer rechtskräftigen Verhängung drei Jahre vergangen sind. Die Zeit eines Verfahrens vor dem Verfassungsgerichtshof, vor dem Verwaltungsgerichtshof oder vor dem Gerichtshof der Europäischen Gemeinschaften sowie Zeiten, während deren die Strafvollstreckung unzulässig, ausgesetzt, aufgeschoben oder unterbrochen war, sind nicht einzurechnen.
 
 ## § 32
-<!-- {"label":"§ 32","id":"NOR12063116","since":"1991-02-01"} -->
+<!-- {"label":"§ 32","id":"NOR12066839","since":"1999-01-01","amended_by":"BGBl. I Nr. 158/1998"} -->
 
 **Beschuldigter**
 § 32. (1) Beschuldigter ist die im Verdacht einer Verwaltungsübertretung stehende Person von dem Zeitpunkt der ersten von der Behörde gegen sie gerichteten Verfolgungshandlung bis zum Abschluß der Strafsache. Der Beschuldigte ist Partei im Sinne des AVG.
 (2) Verfolgungshandlung ist jede von einer Behörde gegen eine bestimmte Person als Beschuldigten gerichtete Amtshandlung (Ladung, Vorführungsbefehl, Vernehmung, Ersuchen um Vernehmung, Auftrag zur Ausforschung, Strafverfügung u. dgl.), und zwar auch dann, wenn die Behörde zu dieser Amtshandlung nicht zuständig war, die Amtshandlung ihr Ziel nicht erreicht oder der Beschuldigte davon keine Kenntnis erlangt hat.
+(3) Eine Verfolgungshandlung, die gegen einen zur Vertretung nach außen Berufenen (§ 9 Abs. 1) gerichtet ist, gilt auch als Verfolgungshandlung gegen die anderen zur Vertretung nach außen Berufenen und die verantwortlichen Beauftragten. Eine Verfolgungshandlung, die gegen den Unternehmer (§ 9 Abs. 3) gerichtet ist, gilt auch als Verfolgungshandlung gegen die verantwortlichen Beauftragten.
 
 ## § 33
-<!-- {"label":"§ 33","id":"NOR12063117","since":"1991-02-01"} -->
+<!-- {"label":"§ 33","id":"NOR12066840","since":"1999-01-01","amended_by":"BGBl. I Nr. 158/1998"} -->
 
-§ 33. (1) Jeder Beschuldigte ist bei Beginn seiner ersten Vernehmung über Vor- und Familiennamen, Zeit und Ort der Geburt, Staatsbürgerschaft, Familienstand, Beschäftigung und Wohnort sowie über die Vermögens-, Einkommens- und Familienverhältnisse zu befragen. Sind die Angaben darüber schon in den Akten enthalten, so sind sie dem Beschuldigten zur Anerkennung oder Richtigstellung vorzuhalten.
+§ 33. (1) Jeder Beschuldigte ist bei Beginn seiner ersten Vernehmung über den Vor- und Familiennamen, Tag und Ort der Geburt, die Staatsangehörigkeit, den Familienstand, die Beschäftigung und den Wohnort sowie über die Vermögens-, Einkommens- und Familienverhältnisse zu befragen. Sind die Angaben darüber schon in den Akten enthalten, so sind sie dem Beschuldigten zur Anerkennung oder Richtigstellung vorzuhalten.
 (2) Der Beschuldigte kann zur Beantwortung der an ihn gestellten Fragen nicht gezwungen werden.
 (3) Eine Mutwillensstrafe darf gegen ihn nicht verhängt werden.
 
@@ -423,7 +424,7 @@ erforderlich sind. Solche Amtshandlungen gelten als Amtshandlungen der sachlich 
 (3) Wenn ein Einspruch nicht oder nicht rechtzeitig erhoben wird, dann ist die Strafverfügung zu vollstrecken.
 
 ## § 49a
-<!-- {"label":"§ 49a","id":"NOR12063136","since":"1991-02-01"} -->
+<!-- {"label":"§ 49a","id":"NOR12066841","since":"1999-01-01","amended_by":"BGBl. I Nr. 158/1998"} -->
 
 **Anonymverfügung**
 § 49a. (1) Die Behörde kann, soweit die Verwaltungsvorschriften nicht anderes bestimmen, durch Verordnung zur Verfahrensbeschleunigung einzelne Tatbestände von Verwaltungsübertretungen bestimmen, für die sie durch Anonymverfügung eine unter Bedachtnahme auf § 19 Abs. 1 im vorhinein festgesetzte Geldstrafe bis zu 1 000 S vorschreiben darf.
@@ -436,73 +437,86 @@ erforderlich sind. Solche Amtshandlungen gelten als Amtshandlungen der sachlich 
 - 3. die Verwaltungsvorschrift, die durch die Tat verletzt worden ist;
 - 4. die verhängte Strafe und die angewendete Gesetzesbestimmung;
 - 5. die Belehrung über die in Abs. 6 getroffene Regelung.
-(4) Der Anonymverfügung ist ein zur postalischen Einzahlung des Strafbetrages geeigneter Beleg beizugeben. § 50 Abs. 5 gilt sinngemäß.
+(4) Der Anonymverfügung ist ein zur postalischen Einzahlung des Strafbetrages geeigneter Beleg beizugeben. Der Beleg hat eine Identifikationsnummer zu enthalten, die automationsunterstützt gelesen werden kann. § 50 Abs. 5 gilt sinngemäß.
 (5) Die Anonymverfügung ist einer Person zuzustellen, von der die Behörde mit Grund annehmen kann, daß sie oder ein für sie gemäß § 9 verantwortliches Organ den Täter kennt oder leicht feststellen kann.
-(6) Die Anonymverfügung ist keine Verfolgungshandlung. Gegen sie ist kein Rechtsmittel zulässig. Sie wird gegenstandslos, wenn nicht binnen vier Wochen nach Ausfertigung die Einzahlung des Strafbetrages mittels Beleges (Abs. 4) erfolgt. Ist die Anonymverfügung gegenstandslos geworden, so hat die Behörde gemäß § 34 vorzugehen.
+(6) Die Anonymverfügung ist keine Verfolgungshandlung. Gegen sie ist kein Rechtsmittel zulässig. Sie wird gegenstandslos, wenn nicht binnen vier Wochen nach Ausfertigung die Einzahlung des Strafbetrages mittels Beleges (Abs. 4) erfolgt. Ist die Anonymverfügung gegenstandslos geworden, so hat die Behörde gemäß § 34 vorzugehen. Als fristgerechte Einzahlung des Strafbetrages mittels Beleges (Abs. 4) gilt auch die Überweisung des Strafbetrages auf das im Beleg angegebene Konto, wenn der Überweisungsauftrag die automationsunterstützt lesbare, vollständige und richtige Identifikationsnummer des Beleges enthält und der Strafbetrag dem Konto des Überweisungsempfängers fristgerecht gutgeschrieben wird.
 (7) Wird der Strafbetrag mittels Beleges (Abs. 4) fristgerecht eingezahlt, so hat die Behörde von der Ausforschung des unbekannten Täters endgültig Abstand zu nehmen und jede Verfolgungshandlung zu unterlassen.
 (8) Die Anonymverfügung darf weder in amtlichen Auskünften erwähnt noch bei der Strafbemessung im Verwaltungsstrafverfahren berücksichtigt werden. Jede über Abs. 5 und 6 hinausgehende Verknüpfung von Daten mit jenen einer Anonymverfügung im automationsunterstützten Datenverkehr ist unzulässig. Die Daten einer solchen Anonymverfügung sind spätestens sechs Monate nach dem Zeitpunkt, in dem sie gegenstandslos geworden oder die Einzahlung des Strafbetrages erfolgt ist, physisch zu löschen.
 (9) Wird der Strafbetrag nach Ablauf der in Abs. 6 bezeichneten Frist oder nicht mittels Beleges (Abs. 4) bezahlt und weist der Beschuldigte die Zahlung im Zuge des Verwaltungsstrafverfahrens nach, so ist der Strafbetrag zurückzuzahlen oder anzurechnen.
 
 ## § 50
-<!-- {"label":"§ 50","id":"NOR12064064","since":"1993-01-01","amended_by":"BGBl. Nr. 867/1992"} -->
+<!-- {"label":"§ 50","id":"NOR12066842","since":"1999-01-01","amended_by":"BGBl. I Nr. 158/1998"} -->
 
+**Organstrafverfügung**
 § 50. (1) Die Behörde kann besonders geschulte Organe der öffentlichen Aufsicht ermächtigen, wegen bestimmter von ihnen dienstlich wahrgenommener oder vor ihnen eingestandener Verwaltungsübertretungen mit Organstrafverfügung Geldstrafen einzuheben. Sofern in den Verwaltungsvorschriften für bestimmte Verwaltungsübertretungen der durch eine Organstrafverfügung einzuhebende Höchstbetrag nicht bestimmt ist, hat die Behörde einen einheitlich im vorhinein festzusetzenden Betrag bis zu 300 S zu bestimmen. Wenn die ermächtigende Behörde nicht zugleich Dienstbehörde ist, so kann die Ermächtigung nur mit Zustimmung der Dienstbehörde gegeben werden.
-(2) Die Behörde kann die Organe (Abs. 1) ermächtigen, bei bestimmten Verwaltungsübertretungen an Stelle der Einhebung eines Geldbetrages einen zur postalischen Einzahlung des Strafbetrages geeigneten Beleg dem Täter zu übergeben oder, wenn dieser am Tatort nicht anwesend ist, am Tatort zu hinterlassen.
+(2) Die Behörde kann die Organe (Abs. 1) ferner ermächtigen, dem Beanstandeten einen zur postalischen Einzahlung des Strafbetrages geeigneten Beleg zu übergeben, oder, wenn keine bestimmte Person beanstandet wird, am Tatort zu hinterlassen. Der Beleg hat eine Identifikationsnummer zu enthalten, die automationsunterstützt gelesen werden kann.
 (3) Der Inhalt der Ermächtigung ist in einer dem Organ zu übergebenden Urkunde anzuführen. Das Organ ist verpflichtet, bei der Amtshandlung diese Urkunde auf Verlangen des Beanstandeten vorzuweisen.
 (4) Eine Organstrafverfügung hat die Tat, die Zeit und den Ort ihrer Begehung, den Strafbetrag und die Behörde, in deren Namen eingeschritten wurde, anzugeben. Falls ein Beleg gemäß Abs. 2 verwendet wird, hat das Organ zusätzlich jene Daten festzuhalten, die für eine allfällige Anzeigenerstattung an die Behörde erforderlich sind.
 (5) Die Gestaltung der für die Organstrafverfügung zu verwendenden Drucksorten, die Art ihrer Ausstellung und die Gebarung mit diesen Drucksorten sowie mit den eingehobenen Strafbeträgen sind durch Verordnung der Bundesregierung zu regeln.
-(6) Gegen die Organstrafverfügung ist kein Rechtsmittel zulässig. Verweigert der Beanstandete die Zahlung des Strafbetrages oder die Entgegennahme des Beleges (Abs. 2), so ist die Organstrafverfügung gegenstandslos. Die Unterlassung der Einzahlung mittels Beleges (Abs. 2) binnen einer Frist von zwei Wochen gilt als Verweigerung der Zahlung des Strafbetrages; der Lauf der Frist beginnt mit Ablauf des Tages, an dem der Beleg am Tatort hinterlassen oder dem Täter übergeben wurde. Im Fall der Verweigerung der Zahlung des Strafbetrages oder der Entgegennahme des Beleges (Abs. 2) ist die Anzeige an die Behörde zu erstatten.
+(6) Gegen die Organstrafverfügung ist kein Rechtsmittel zulässig. Verweigert der Beanstandete die Zahlung des Strafbetrages oder die Entgegennahme des Beleges (Abs. 2), so ist die Organstrafverfügung gegenstandslos. Die Unterlassung der Einzahlung mittels Beleges (Abs. 2) binnen einer Frist von zwei Wochen gilt als Verweigerung der Zahlung des Strafbetrages; der Lauf der Frist beginnt mit Ablauf des Tages, an dem der Beleg am Tatort hinterlassen oder dem Täter übergeben wurde. Im Fall der Verweigerung der Zahlung des Strafbetrages oder der Entgegennahme des Beleges (Abs. 2) ist die Anzeige an die Behörde zu erstatten. Als fristgerechte Einzahlung des Strafbetrages mittels Beleges (Abs. 2) gilt auch die Überweisung des Strafbetrages auf das im Beleg angegebene Konto, wenn der Überweisungsauftrag die automationsunterstützt lesbare, vollständige und richtige Identifikationsnummer des Beleges enthält und der Strafbetrag dem Konto des Überweisungsempfängers fristgerecht gutgeschrieben wird.
 (7) Wird der Strafbetrag nach Ablauf der in Abs. 6 bezeichneten Frist oder nicht mittels Beleges (Abs. 2) bezahlt und weist der Beschuldigte die Zahlung im Zuge des Verwaltungsstrafverfahrens nach, so ist der Strafbetrag zurückzuzahlen oder anzurechnen.
-(8) Die Behörde kann die Organe (Abs. 1) ermächtigen, dem Beanstandeten zu gestatten, den einzuhebenden Strafbetrag auch in bestimmten fremden Währungen zu entrichten.
+(8) Die Behörde kann die Organe (Abs. 1) ermächtigen, dem Beanstandeten zu gestatten, den einzuhebenden Strafbetrag auch in bestimmten fremden Währungen oder mit Scheck oder Kreditkarte zu entrichten. Wird der Strafbetrag mit Kreditkarte entrichtet, so ist der mit dem Kreditkartenunternehmen vereinbarte Abschlag von demjenigen zu tragen, dem die Geldstrafe gewidmet ist.
 
 ## § 51
-<!-- {"label":"§ 51","id":"NOR12065030","since":"1995-07-01","amended_by":"BGBl. Nr. 620/1995"} -->
+<!-- {"label":"§ 51","id":"NOR12066843","since":"1999-01-01","amended_by":"BGBl. I Nr. 158/1998"} -->
 
 **5. Abschnitt: Rechtsschutz durch unabhängige Verwaltungssenate**
 **Berufung**
 § 51. (1) Im Verwaltungsstrafverfahren steht den Parteien das Recht der Berufung an den unabhängigen Verwaltungssenat jenes Landes zu, in dem die Behörde, die den Bescheid erlassen hat, ihren Sitz hat. Wenn der einer Behörde zugewiesene Sprengel gänzlich außerhalb des Bundeslandes liegt, in dem die Behörde ihren Sitz hat, dann steht die Berufung an den unabhängigen Verwaltungssenat des Landes zu, in dem der Sprengel liegt.
 (2) Ob und inwieweit Verwaltungsbehörden Berufung erheben können, bestimmen die Verwaltungsvorschriften.
-(3) Die Berufung kann auch mündlich eingebracht werden. Die Behörde hat die Gründe für die Berufungserhebung in der Niederschrift festzuhalten.
+(3) Die Berufung kann auch mündlich eingebracht werden und bedarf in diesem Fall keines begründeten Berufungsantrages. Die Behörde hat jedoch die Gründe des Beschuldigten für die Erhebung der Berufung in einer Niederschrift festzuhalten.
 (4) Der Beschuldigte kann während einer Anhaltung einen Berufungsverzicht (§ 63 Abs. 4 AVG) nicht wirksam abgeben.
-(5) Hat der Beschuldigte innerhalb der Berufungsfrist die Bewilligung der Verfahrenshilfe beantragt, so beginnt für ihn die Berufungsfrist mit dem Zeitpunkt zu laufen, in dem der Bescheid über die Bestellung des Rechtsanwalts und der anzufechtende Bescheid diesem zugestellt sind. Wird der rechtzeitig gestellte Antrag auf Bewilligung der Verfahrenshilfe abgewiesen, so beginnt die Berufungsfrist mit der Zustellung des abweisenden Bescheides an den Beschuldigten zu laufen.
+(5) Hat der Beschuldigte innerhalb der Berufungsfrist die Beigebung eines Verteidigers beantragt, so beginnt für ihn die Berufungsfrist mit dem Zeitpunkt zu laufen, in dem der Bescheid über die Bestellung des Rechtsanwalts zum Verteidiger und der anzufechtende Bescheid diesem zugestellt sind. Wird der rechtzeitig gestellte Antrag auf Beigebung eines Verteidigers abgewiesen, so beginnt die Berufungsfrist mit der Zustellung des abweisenden Bescheides an den Beschuldigten zu laufen.
 (6) Auf Grund einer vom Beschuldigten oder auf Grund einer zu seinen Gunsten erhobenen Berufung darf in einer Berufungsentscheidung oder Berufungsvorentscheidung keine höhere Strafe verhängt werden als im angefochtenen Bescheid.
-(7) Wenn eine Berufungsentscheidung nicht innerhalb von 15 Monaten ab Einlangen der Berufung erlassen wird, dann gilt der angefochtene Bescheid als aufgehoben und ist das Verfahren einzustellen. Dies gilt nicht in Sachen, in denen nicht nur der Beschuldigte das Recht der Berufung hat. Die Zeit eines Verfahrens vor dem Verfassungsgerichtshof oder vor dem Gerichtshof der Europäischen Gemeinschaften ist nicht in diese Frist einzurechnen.
+(7) Sind in einem Verfahren, in dem nur dem Beschuldigten das Recht der Berufung zusteht, seit dem Einlangen der Berufung gegen ein Straferkenntnis 15 Monate vergangen, so tritt das Straferkenntnis von Gesetzes wegen außer Kraft; das Verfahren ist einzustellen. Die Zeit eines Verfahrens vor dem Verfassungsgerichtshof oder vor dem Gerichtshof der Europäischen Gemeinschaften ist in diese Frist nicht einzurechnen.
 
 ## § 51a
-<!-- {"label":"§ 51a","id":"NOR12063139","since":"1991-02-01"} -->
+<!-- {"label":"§ 51a","id":"NOR12066844","since":"1999-01-01","amended_by":"BGBl. I Nr. 158/1998"} -->
 
-**Verfahrenshilfe**
-§ 51a. (1) Wenn der Beschuldigte außerstande ist, ohne Beeinträchtigung des für ihn und seine Familie, für deren Unterhalt er zu sorgen hat, zu einer einfachen Lebensführung notwendigen Unterhaltes die Kosten der Verteidigung zu tragen, dann hat der unabhängige Verwaltungssenat auf Antrag des Beschuldigten zu beschließen, daß diesem ein Verteidiger beigegeben wird, dessen Kosten der Beschuldigte nicht zu tragen hat, wenn und soweit dies im Interesse der Verwaltungsrechtspflege, vor allem im Interesse einer zweckentsprechenden Verteidigung erforderlich ist. Der Antrag ist, solange noch keine Berufung erhoben wurde, bei der Behörde, die den Bescheid in erster Instanz erlassen hat, im übrigen beim unabhängigen Verwaltungssenat einzubringen; dem Antrag ist eine Kopie des angefochtenen Bescheides anzuschließen. In Angelegenheiten, die in die Zuständigkeit einer Kammer fallen, entscheidet über den Antrag das nach den landesrechtlichen Vorschriften zuständige Mitglied der Kammer.
-(2) Hat der unabhängige Verwaltungssenat Verfahrenshilfe bewilligt, so hat er den Ausschuß der Rechtsanwaltskammer des betreffenden Landes unter Anschluß der Kopie des angefochtenen Bescheides zu benachrichtigen, damit dieser einen Rechtsanwalt zum Verteidiger bestelle.
+**Verfahrenshilfeverteidiger**
+§ 51a. (1) Ist der Beschuldigte außerstande, ohne Beeinträchtigung des für ihn und seine Familie, für deren Unterhalt er zu sorgen hat, zu einer einfachen Lebensführung notwendigen Unterhaltes die Kosten der Verteidigung zu tragen, so hat der unabhängige Verwaltungssenat auf Antrag des Beschuldigten zu beschließen, daß diesem ein Verteidiger beigegeben wird, dessen Kosten der Beschuldigte nicht zu tragen hat, wenn und soweit dies im Interesse der Verwaltungsrechtspflege, vor allem im Interesse einer zweckentsprechenden Verteidigung, erforderlich ist.
+(2) Der Antrag auf Beigebung eines Verteidigers kann schriftlich oder mündlich gestellt werden. Er ist ab Erlassung des Bescheides bis zur Vorlage der Berufung bei der Behörde, ab Vorlage der Berufung beim unabhängigen Verwaltungssenat einzubringen. Wird der Antrag innerhalb der Berufungsfrist beim unabhängigen Verwaltungssenat eingebracht, so gilt er als rechtzeitig gestellt. In dem Antrag ist die Strafsache bestimmt zu bezeichnen, für die die Beigebung eines Verteidigers begehrt wird.
+(3) Der unabhängige Verwaltungssenat hat über den Antrag durch Einzelmitglied zu entscheiden. Hat der unabhängige Verwaltungssenat die Beigebung eines Verteidigers beschlossen, so hat er den Ausschuß der nach dem Sitz des unabhängigen Verwaltungssenates zuständigen Rechtsanwaltskammer zu benachrichtigen, damit der Ausschuß einen Rechtsanwalt zum Verteidiger bestelle. Dabei hat der Ausschuß Wünschen des Beschuldigten zur Auswahl der Person des Verteidigers im Einvernehmen mit dem namhaft gemachten Rechtsanwalt nach Möglichkeit zu entsprechen.
+(4) Die Bestellung eines Verteidigers erlischt mit dem Einschreiten eines Bevollmächtigten.
+(5) In Privatanklagesachen und im landesgesetzlichen Abgabenstrafrecht sind die Abs. 1 bis 4 mit der Maßgabe anzuwenden, daß der Antrag auf Beigebung eines Verteidigers auch gestellt werden kann, wenn der Bescheid nicht innerhalb der Entscheidungsfrist erlassen worden ist. Er kann frühestens gleichzeitig mit dem Devolutionsantrag gestellt werden und ist beim unabhängigen Verwaltungssenat einzubringen.
 
 ## § 51c
-<!-- {"label":"§ 51c","id":"NOR12063141","since":"1991-02-01"} -->
+<!-- {"label":"§ 51c","id":"NOR12066845","since":"1999-01-01","amended_by":"BGBl. I Nr. 158/1998"} -->
 
-**Zusammensetzung des unabhängigen Verwaltungssenates**
-§ 51c. Die unabhängigen Verwaltungssenate entscheiden über Berufungen durch Kammern, die aus drei Mitgliedern bestehen, wenn aber im angefochtenen Bescheid weder eine primäre Freiheitsstrafe noch eine 10 000 S übersteigende Geldstrafe verhängt wurde, durch eines ihrer Mitglieder.
+**Besetzung**
+§ 51c. Wenn in dem mit Berufung angefochtenen Bescheid weder eine primäre Freiheitsstrafe noch eine 10 000 S übersteigende Geldstrafe verhängt wurde, entscheiden die unabhängigen Verwaltungssenate in den Ländern durch Einzelmitglied. Ansonsten entscheiden sie, abgesehen von den gesetzlich besonders geregelten Fällen, durch Kammern, die aus drei Mitgliedern bestehen.
 
 ## § 51d
-<!-- {"label":"§ 51d","id":"NOR12063142","since":"1991-02-01"} -->
+<!-- {"label":"§ 51d","id":"NOR12066846","since":"1999-01-01"} -->
 
 **Parteien**
-§ 51d. Neben dem Beschuldigten und der Verwaltungsbehörde, die den angefochtenen Bescheid erlassen hat, ist Partei, wer nach diesem Bundesgesetz oder nach den Verwaltungsvorschriften ein Recht zur Berufung hat.
+§ 51d. Partei des Berufungsverfahrens ist auch die Behörde, die den angefochtenen Bescheid erlassen hat, Partei des Verfahrens über den Devolutionsantrag auch die Unterbehörde.
 
 ## § 51e
-<!-- {"label":"§ 51e","id":"NOR12065031","since":"1995-07-01","amended_by":"BGBl. Nr. 620/1995"} -->
+<!-- {"label":"§ 51e","id":"NOR12066847","since":"1999-01-01","amended_by":"BGBl. I Nr. 158/1998"} -->
 
 **Öffentliche mündliche Verhandlung (Verhandlung)**
-§ 51e. (1) Wenn die Berufung nicht zurückzuweisen ist oder wenn nicht bereits aus der Aktenlage oder auf Grund ergänzender Erhebungen ersichtlich ist, daß der angefochtene Bescheid aufzuheben ist, dann ist eine öffentliche mündliche Verhandlung anzuberaumen. Zu dieser sind die Parteien und die zu hörenden Personen, insbesondere Zeugen und Sachverständige, zu laden.
-(2) Wenn in der Berufung nur eine unrichtige rechtliche Beurteilung behauptet wird oder wenn sich die Berufung gegen einen verfahrensrechtlichen Bescheid oder nur gegen die Höhe der Strafe richtet oder wenn im bekämpften Bescheid eine 3 000 S nicht übersteigende Geldstrafe verhängt wurde, dann kann eine Verhandlung unterbleiben, es sei denn, daß eine Partei die Durchführung einer Verhandlung ausdrücklich verlangt. Den Parteien ist eine von einer anderen Partei erhobene Berufung unter Hinweis auf diese Rechtsfolge mitzuteilen. Vor Erlassung des Bescheides ist den Parteien Gelegenheit zur Stellungnahme zum Ergebnis des Ermittlungsverfahrens zu geben.
-(3) Von der Verhandlung kann abgesehen werden, wenn die Parteien ausdrücklich darauf verzichten. Ein solcher Verzicht kann bis zum Beginn der Verhandlung erfolgen. Wenn die Verhandlung wegen einer noch ausstehenden Beweiserhebung vertagt wird, dann kann der Verzicht bis zum Beginn der fortgesetzten Verhandlung erklärt werden. Dem Beschuldigten ist vor der Fällung des Straferkenntnisses Gelegenheit zu geben, sich zum Ergebnis der vorgenommenen Erhebungen zu äußern. Trotz des Verzichts der Parteien kann der unabhängige Verwaltungssenat die Verhandlung durchführen, wenn er es für erforderlich erachtet.
-(4) Die Parteien sind so rechtzeitig zur Verhandlung zu laden, daß ihnen von der Zustellung der Ladung an mindestens zwei Wochen zur Vorbereitung zur Verfügung stehen.
-(5) Die gemeinsame Durchführung der Verhandlung in verschiedenen Verfahren ist zulässig, wenn dies auf Grund des sachlichen Zusammenhangs der den Verfahren zugrunde liegenden Verwaltungsübertretungen zweckmäßig ist. Die Entscheidung über die gemeinsame Durchführung ist von den zuständigen Organen des unabhängigen Verwaltungssenats einvernehmlich zu treffen. Die die Verhandlung betreffenden Anordnungen und Entscheidungen sind im Falle der gemeinsamen Durchführung einer Verhandlung in Verfahren, die einerseits in die Zuständigkeit einer Kammer fallen, andererseits in die Zuständigkeit eines einzelnen Mitglieds, von der Kammer zu treffen, in Verfahren, die in die Zuständigkeit verschiedener Kammern oder verschiedener einzelner Mitglieder fallen, von dem in der Geschäftsordnung des unabhängigen Verwaltungssenats für diesen Fall bestimmten Organ. Die Leitung der Verhandlung obliegt dem nach landesrechtlichen Vorschriften zuständigen Organ.
+§ 51e. (1) Der unabhängige Verwaltungssenat hat eine öffentliche mündliche Verhandlung durchzuführen.
+(2) Die Verhandlung entfällt, wenn
+- 1. der Antrag der Partei oder die Berufung zurückzuweisen ist oder bereits auf Grund der Aktenlage feststeht, daß der mit Berufung angefochtene Bescheid aufzuheben ist;
+- 2. der Devolutionsantrag zurückzuweisen oder abzuweisen ist.
+(3) Der unabhängige Verwaltungssenat kann von einer Berufungsverhandlung absehen, wenn
+- 1. in der Berufung nur eine unrichtige rechtliche Beurteilung behauptet wird oder
+- 2. sich die Berufung nur gegen die Höhe der Strafe richtet oder
+- 3. im angefochtenen Bescheid eine 3 000 S nicht übersteigende Geldstrafe verhängt wurde oder
+- 4. sich die Berufung gegen einen verfahrensrechtlichen Bescheid richtet
+und keine Partei die Durchführung einer Verhandlung beantragt hat. Der Berufungswerber hat die Durchführung einer Verhandlung in der Berufung zu beantragen. Etwaigen Berufungsgegnern ist Gelegenheit zu geben, einen Antrag auf Durchführung einer Verhandlung zu stellen. Ein Antrag auf Durchführung einer Verhandlung kann nur mit Zustimmung der anderen Parteien zurückgezogen werden.
+(4) Der unabhängige Verwaltungssenat kann ungeachtet eines Parteiantrages von einer Verhandlung absehen, wenn er einen verfahrensrechtlichen Bescheid zu erlassen hat, die Akten erkennen lassen, daß die mündliche Erörterung eine weitere Klärung der Sache nicht erwarten läßt, und dem nicht Art. 6 Abs. 1 der Konvention zum Schutze der Menschenrechte und Grundfreiheiten, BGBl. Nr. 210/1958, entgegensteht.
+(5) Der unabhängige Verwaltungssenat kann von der Durchführung (Fortsetzung) einer Verhandlung absehen, wenn die Parteien ausdrücklich darauf verzichten. Ein solcher Verzicht kann bis zum Beginn der (fortgesetzten) Verhandlung erklärt werden.
+(6) Die Parteien sind so rechtzeitig zur Verhandlung zu laden, daß ihnen von der Zustellung der Ladung an mindestens zwei Wochen zur Vorbereitung zur Verfügung stehen.
+(7) Die gemeinsame Durchführung der Verhandlung in verschiedenen Verfahren ist zulässig, wenn dies auf Grund des sachlichen Zusammenhangs der den Verfahren zugrunde liegenden Verwaltungsübertretungen zweckmäßig ist. Die Entscheidung über die gemeinsame Durchführung ist von den zuständigen Organen des unabhängigen Verwaltungssenats einvernehmlich zu treffen. Die die Verhandlung betreffenden Anordnungen und Entscheidungen sind im Falle der gemeinsamen Durchführung einer Verhandlung in Verfahren, die einerseits in die Zuständigkeit einer Kammer fallen, andererseits in die Zuständigkeit eines einzelnen Mitglieds, von der Kammer zu treffen, in Verfahren, die in die Zuständigkeit verschiedener Kammern oder verschiedener einzelner Mitglieder fallen, von dem in der Geschäftsordnung des unabhängigen Verwaltungssenats für diesen Fall bestimmten Organ. Die Leitung der Verhandlung obliegt dem nach landesrechtlichen Vorschriften zuständigen Organ.
 
 ## § 51f
-<!-- {"label":"§ 51f","id":"NOR12063144","since":"1991-02-01"} -->
+<!-- {"label":"§ 51f","id":"NOR12066848","since":"1999-01-01"} -->
 
 § 51f. (1) Die Verhandlung beginnt mit dem Aufruf der Sache. Zeugen haben daraufhin das Verhandlungszimmer zu verlassen.
 (2) Wenn eine Partei trotz ordnungsgemäßer Ladung nicht erschienen ist, dann hindert dies weder die Durchführung der Verhandlung noch die Fällung des Erkenntnisses.
-(3) Zu Beginn der Verhandlung ist der Gegenstand der Berufungsverhandlung zu bezeichnen und der bisherige Gang des Verfahrens zusammenzufassen. Sodann ist den Parteien Gelegenheit zu geben, sich zu äußern.
+(3) Zu Beginn der Verhandlung ist der Gegenstand der Verhandlung zu bezeichnen und der bisherige Gang des Verfahrens zusammenzufassen. Sodann ist den Parteien Gelegenheit zu geben, sich zu äußern.
 
 ## § 51g
 <!-- {"label":"§ 51g","id":"NOR12063145","since":"1991-02-01"} -->
@@ -526,10 +540,10 @@ erforderlich sind. Solche Amtshandlungen gelten als Amtshandlungen der sachlich 
 (4) Hierauf ist die Verhandlung zu schließen. Im Verfahren vor einer Kammer zieht sich diese zur Beratung und Abstimmung zurück. Der Spruch des Bescheides und seine wesentliche Begründung sind nach Möglichkeit sofort zu beschließen und zu verkünden.
 
 ## § 51i
-<!-- {"label":"§ 51i","id":"NOR12065033","since":"1995-07-01","amended_by":"BGBl. Nr. 620/1995"} -->
+<!-- {"label":"§ 51i","id":"NOR12066849","since":"1999-01-01"} -->
 
 **Unmittelbarkeit des Verfahrens**
-§ 51i. Wenn eine Verhandlung durchgeführt wurde, dann ist bei der Fällung des Erkenntnisses nur auf das Rücksicht zu nehmen, was in dieser Verhandlung vorgekommen ist. Auf Aktenstücke ist nur insoweit Rücksicht zu nehmen, als sie bei der Verhandlung verlesen wurden, es sei denn, der Beschuldigte hätte darauf verzichtet, oder als es sich um Beweiserhebungen handelt, deren Erörterung infolge des Verzichts auf eine fortgesetzte Verhandlung gemäß § 51e Abs. 3 dritter Satz entfallen ist.
+§ 51i. Wenn eine Verhandlung durchgeführt wurde, dann ist bei der Fällung des Erkenntnisses nur auf das Rücksicht zu nehmen, was in dieser Verhandlung vorgekommen ist. Auf Aktenstücke ist nur insoweit Rücksicht zu nehmen, als sie bei der Verhandlung verlesen wurden, es sei denn, der Beschuldigte hätte darauf verzichtet, oder als es sich um Beweiserhebungen handelt, deren Erörterung infolge des Verzichts auf eine fortgesetzte Verhandlung gemäß § 51e Abs. 5 entfallen ist.
 
 ## § 52
 <!-- {"label":"§ 52","id":"NOR12065034","since":"1995-07-01","amended_by":"BGBl. Nr. 620/1995"} -->
@@ -539,11 +553,17 @@ erforderlich sind. Solche Amtshandlungen gelten als Amtshandlungen der sachlich 
 § 52. Die Wiederaufnahme eines durch Einstellung abgeschlossenen Strafverfahrens ist nur innerhalb der in § 31 Abs. 2 bezeichneten Fristen zulässig.
 
 ## § 52a
-<!-- {"label":"§ 52a","id":"NOR12065035","since":"1995-07-01","amended_by":"BGBl. Nr. 620/1995"} -->
+<!-- {"label":"§ 52a","id":"NOR12066850","since":"1999-01-01","amended_by":"BGBl. I Nr. 158/1998"} -->
 
-**Amtswegige Aufhebung rechtskräftiger Bescheide**
-§ 52a. (1) Von Amts wegen kann ein rechtskräftiger erstinstanzlicher Bescheid, durch den zum Nachteil des Bestraften das Gesetz offenkundig verletzt worden ist, von der Behörde, die ihn erlassen hat, oder von der sachlich in Betracht kommenden Oberbehörde aufgehoben oder abgeändert werden. Das gleiche steht den unabhängigen Verwaltungssenaten für die von ihnen erlassenen rechtskräftigen Erkenntnisse zu. Auf die Ausübung dieses Rechtes hat niemand einen Anspruch.
+**Abänderung und Aufhebung von Amts wegen**
+§ 52a. (1) Von Amts wegen können der Berufung nicht oder nicht mehr unterliegende Bescheide, durch die das Gesetz zum Nachteil des Bestraften offenkundig verletzt worden ist, sowohl von der Behörde als auch in Ausübung des Aufsichtsrechtes von der sachlich in Betracht kommenden Oberbehörde aufgehoben oder abgeändert werden. § 68 Abs. 7 AVG gilt sinngemäß.
 (2) Die Folgen der Bestrafung sind wiedergutzumachen. Soweit dies nicht möglich ist, ist gemäß dem Strafrechtlichen Entschädigungsgesetz, BGBl. Nr. 270/1969, zu entschädigen.
+
+## § 52b
+<!-- {"label":"§ 52b","id":"NOR12066851","since":"1999-01-01","amended_by":"BGBl. I Nr. 158/1998"} -->
+
+**Entscheidungspflicht**
+§ 52b. § 73 AVG ist nur in Privatanklagesachen und im landesgesetzlichen Abgabenstrafrecht anzuwenden. Örtlich zuständig ist der unabhängige Verwaltungssenat des Landes, in dem die Unterbehörde ihren Sitz hat. Wenn der der Unterbehörde zugewiesene Sprengel zur Gänze außerhalb des Landes liegt, in dem diese ihren Sitz hat, ist der unabhängige Verwaltungssenat des Landes örtlich zuständig, in dem der Sprengel liegt.
 
 ## § 53
 <!-- {"label":"§ 53","id":"NOR12063150","since":"1991-02-01"} -->
@@ -642,12 +662,12 @@ erforderlich sind. Solche Amtshandlungen gelten als Amtshandlungen der sachlich 
 (2) Getilgte Verwaltungsstrafen dürfen in amtlichen Leumundszeugnissen oder Auskünften für Zwecke eines Strafverfahrens nicht erwähnt und bei der Strafbemessung im Verwaltungsstrafverfahren nicht berücksichtigt werden.
 
 ## § 56
-<!-- {"label":"§ 56","id":"NOR12063162","since":"1991-02-01"} -->
+<!-- {"label":"§ 56","id":"NOR12066853","since":"1999-01-01","amended_by":"BGBl. I Nr. 158/1998"} -->
 
 **Privatanklagesachen**
 § 56. (1) Die Verwaltungsübertretung der Ehrenkränkung ist nur zu verfolgen und zu bestrafen, wenn der Verletzte binnen sechs Wochen von dem Zeitpunkt an, in dem er von der Verwaltungsübertretung und der Person des Täters Kenntnis erlangt hat, bei der zuständigen Behörde einen Strafantrag stellt (Privatankläger).
 (2) Der Privatankläger ist Partei im Sinne des AVG. Er kann jederzeit von der Verfolgung zurücktreten. Leistet er einer Ladung ungerechtfertigt keine Folge oder kommt er einem sonstigen das Verfahren betreffenden Auftrag der Behörde innerhalb der gesetzten Frist nicht nach, so wird angenommen, daß er von der Verfolgung zurückgetreten ist. In diesen Fällen ist das Verfahren einzustellen.
-(3) Dem Privatankläger steht gegen die Einstellung die Berufung an den unabhängigen Verwaltungssenat zu, in dessen Sprengel die Behörde ihren Sitz hat, die den angefochtenen Bescheid erlassen hat. § 73 AVG gilt.
+(3) Dem Privatankläger steht gegen die Einstellung das Recht der Berufung zu.
 (4) Widerruft der Privatankläger den Strafantrag nach Fällung des Straferkenntnisses, so kann die Berufungsbehörde die verhängte Strafe in eine mildere Strafe umwandeln oder ganz nachsehen, auch wenn die Berufungsfrist bereits verstrichen ist.
 
 ## § 57
@@ -705,9 +725,9 @@ erforderlich sind. Solche Amtshandlungen gelten als Amtshandlungen der sachlich 
 (6) Wird einem Antrag des Bestraften auf Wiederaufnahme des Strafverfahrens nicht stattgegeben, so gelten hinsichtlich der Verpflichtung zur Tragung der Verfahrenskosten sinngemäß die vorhergehenden Bestimmungen.
 
 ## § 65
-<!-- {"label":"§ 65","id":"NOR12063171","since":"1991-02-01"} -->
+<!-- {"label":"§ 65","id":"NOR12066854","since":"1999-01-01"} -->
 
-§ 65. Die Kosten des Berufungsverfahrens sind dem Berufungswerber nicht aufzuerlegen, wenn der Berufung auch nur teilweise Folge gegeben oder die Strafe gemäß § 51 Abs. 4 abgeändert worden ist.
+§ 65. Die Kosten des Berufungsverfahrens sind dem Berufungswerber nicht aufzuerlegen, wenn der Berufung auch nur teilweise Folge gegeben worden ist.
 
 ## § 66
 <!-- {"label":"§ 66","id":"NOR12063172","since":"1991-02-01"} -->
@@ -716,10 +736,10 @@ erforderlich sind. Solche Amtshandlungen gelten als Amtshandlungen der sachlich 
 (2) Dem Privatankläger sind in solchen Fällen nur die durch sein Einschreiten tatsächlich verursachten Kosten aufzuerlegen.
 
 ## § 66a
-<!-- {"label":"§ 66a","id":"NOR12065037","since":"1995-07-01","amended_by":"BGBl. Nr. 620/1995"} -->
+<!-- {"label":"§ 66a","id":"NOR12066856","since":"1999-01-01","amended_by":"BGBl. I Nr. 158/1998"} -->
 
-**Verweise**
-§ 66a. Verweise in diesem Bundesgesetz auf andere Rechtsvorschriften des Bundes sind, soweit nicht ausdrücklich anderes bestimmt ist, als Verweise auf die jeweils geltende Fassung zu verstehen.
+**Verweisungen**
+§ 66a. Soweit in diesem Bundesgesetz auf Bestimmungen anderer Bundesgesetze verwiesen wird, sind diese in ihrer jeweils geltenden Fassung anzuwenden.
 
 ## § 66b
 <!-- {"label":"§ 66b","id":"NOR12066858","since":"1998-10-01","amended_by":"BGBl. I Nr. 158/1998"} -->

@@ -925,15 +925,14 @@ Verwaltungsstrafbehörden erster Instanz
 § 87. Jedermann hat Anspruch darauf, daß ihm gegenüber sicherheitspolizeiliche Maßnahmen nur in den Fällen und der Art ausgeübt werden, die dieses Bundesgesetz vorsieht.
 
 ## § 88
-<!-- {"label":"§ 88","id":"NOR12065562","since":"1996-07-01","amended_by":"BGBl. Nr. 201/1996"} -->
+<!-- {"label":"§ 88","id":"NOR12066884","since":"1999-01-01","amended_by":"BGBl. I Nr. 158/1998"} -->
 
 Beschwerden wegen Verletzung subjektiver Rechte
 § 88. (1) Die unabhängigen Verwaltungssenate erkennen über Beschwerden von Menschen, die behaupten, durch die Ausübung unmittelbarer sicherheitsbehördlicher Befehls- und Zwangsgewalt in ihren Rechten verletzt worden zu sein (Art. 129a Abs. 1 Z 2 B-VG).
 (2) Außerdem erkennen die unabhängigen Verwaltungssenate über Beschwerden von Menschen, die behaupten, auf andere Weise durch die Besorgung der Sicherheitsverwaltung in ihren Rechten verletzt worden zu sein, sofern dies nicht in Form eines Bescheides erfolgt ist.
 (3) Beschwerden gemäß Abs. 1, die sich gegen einen auf dieses Bundesgesetz gestützten Entzug der persönlichen Freiheit richten, können während der Anhaltung bei der Sicherheitsbehörde eingebracht werden, die sie unverzüglich dem unabhängigen Verwaltungssenat zuzuleiten hat.
 (4) Über Beschwerden gemäß Abs. 1 oder 2 entscheidet der unabhängige Verwaltungssenat durch eines seiner Mitglieder. Im übrigen gelten die §§ 67c bis 67g und 79a AVG.
-(5) Beschwerden, bei denen § 67c Abs. 2 AVG nicht eingehalten wurde, sind zur Behebung der Mängel unter Gewährung einer kurzen Frist zurückzustellen; die Versäumung dieser Frist gilt als Zurückziehung.
-(6) Ist für die Entscheidung des unabhängigen Verwaltungssenates gemäß Abs. 2 die Frage der Rechtmäßigkeit der Verwendung personenbezogener Daten nach den Bestimmungen des 4. Teiles maßgeblich, so hat der unabhängige Verwaltungssenat nach § 14 Abs. 3 des Datenschutzgesetzes vorzugehen.
+(5) Ist für die Entscheidung des unabhängigen Verwaltungssenates gemäß Abs. 2 die Frage der Rechtmäßigkeit der Verwendung personenbezogener Daten nach den Bestimmungen des 4. Teiles maßgeblich, so hat der unabhängige Verwaltungssenat nach § 14 Abs. 3 des Datenschutzgesetzes vorzugehen.
 
 ## § 89
 <!-- {"label":"§ 89","id":"NOR12065563","since":"1996-07-01","amended_by":"BGBl. Nr. 201/1996"} -->
