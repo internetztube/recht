@@ -221,7 +221,7 @@ zu errichten, zu erwerben und zu betreiben oder sich an solchen Einrichtungen zu
 § 16. Die Dienstgeber (§ 13) haben der Versicherungsanstalt über alle für das Versicherungsverhältnis maßgebenden Umstände auf Anfrage längstens binnen zwei Wochen wahrheitsgemäß Auskunft zu erteilen und den gehörig ausgewiesenen Bediensteten der Versicherungsanstalt während der Dienstzeit Einsicht in alle Bücher und Belege sowie sonstige Aufzeichnungen zu gewähren, die für das Versicherungsverhältnis von Bedeutung sind. Die Versicherungsanstalt ist ermächtigt, den Dienstgebern alle Informationen über die bei ihnen beschäftigten oder beschäftigt gewesenen Dienstnehmer zu erteilen, soweit die Dienstgeber diese Information für die Erfüllung der Verpflichtungen benötigen, die ihnen in sozialversicherungs- und arbeitsrechtlicher Hinsicht aus dem Beschäftigungsverhältnis der bei ihnen beschäftigten oder beschäftigt gewesenen Dienstnehmer erwachsen.
 
 ## § 17
-<!-- {"label":"§ 17","id":"NOR12095479","since":"1996-08-01","amended_by":"BGBl. Nr. 414/1996"} -->
+<!-- {"label":"§ 17","id":"NOR40016201","since":"2001-01-01","amended_by":"BGBl. I Nr. 142/2000"} -->
 
 **Auskunftspflicht der Versicherten und der Zahlungs(Leistungs)empfänger**
 § 17. Die Versicherten sowie die Zahlungs(Leistungs)empfänger sind verpflichtet, der Versicherungsanstalt über alle für das Versicherungsverhältnis und für die Prüfung bzw. Durchsetzung von Ansprüchen nach den §§ 125ff. maßgebenden Umstände längstens binnen 14 Tagen wahrheitsgemäß Auskunft zu erteilen.
@@ -358,7 +358,7 @@ der Beitragsgrundlage.
 § 24a. Die Versicherungsanstalt hat die in einem Kalendermonat bei ihr eingezahlten Zusatzbeiträge in der Krankenversicherung bis zum 20. des folgenden Kalendermonates an den Ausgleichsfonds für die Krankenanstaltenfinanzierung (§ 447f des Allgemeinen Sozialversicherungsgesetzes) abzuführen. Auf die Abfuhr dieser Zusatzbeiträge ist im übrigen § 63 des Allgemeinen Sozialversicherungsgesetzes anzuwenden.
 
 ## § 24b
-<!-- {"label":"§ 24b","id":"NOR12116103","since":"2000-01-01","amended_by":"BGBl. I Nr. 142/1998"} -->
+<!-- {"label":"§ 24b","id":"NOR40016204","since":"2001-01-01","amended_by":"BGBl. I Nr. 142/2000"} -->
 
 **Erstattung von Beiträgen in der Krankenversicherung**
 § 24b. (1) Überschreitet bei in der Krankenversicherung Pflichtversicherten nach diesem oder einem anderen Bundesgesetz in einem Kalenderjahr die Summe aller Beitragsgrundlagen der Pflichtversicherung, einschließlich der Sonderzahlungen, die Summe der Beträge des 35fachen der Höchstbeitragsgrundlagen gemäß § 45 des Allgemeinen Sozialversicherungsgesetzes für die im Kalenderjahr liegenden Monate der Pflichtversicherung in der Krankenversicherung (Abs. 2), wobei sich deckende Monate der Pflichtversicherung in der Krankenversicherung nur einmal zu zählen sind, so ist der Beitrag zur Krankenversicherung, der auf den Überschreitungsbetrag entfällt, dem Versicherten vom leistungszuständigen Versicherungsträger mit 4% zu erstatten.
@@ -832,7 +832,7 @@ Die Angehörigeneigenschaft bleibt in den Fällen der Z 2 lit. b längstens für
 (6) Die Versicherungsanstalt hat die für eine Organtransplantation notwendigen Anmelde- und Registrierungskosten als Leistung der Krankenbehandlung zu übernehmen. Der entsprechende Betrag wird an den gezahlt, der diese Kosten getragen hat. Das Nähere wird unter Bedachtnahme auf die im Einzelfall vorliegenden besonderen Erfordernisse des Anmelde- und Registrierungsverfahrens in der Satzung geregelt; dabei kann die Versicherungsanstalt unter Bedachtnahme auf ihre finanzielle Leistungsfähigkeit auch eine Obergrenze für die Übernahme der Anmelde- und Registrierungskosten vorsehen.
 
 ## § 63
-<!-- {"label":"§ 63","id":"NOR12095538","since":"1997-01-01","amended_by":"BGBl. Nr. 764/1996"} -->
+<!-- {"label":"§ 63","id":"NOR40011952","since":"2001-01-01","amended_by":"BGBl. I Nr. 101/2000"} -->
 
 **Ärztliche Hilfe**
 § 63. (1) Die ärztliche Hilfe wird durch Vertragsärzte, durch Wahlärzte (§ 59 Abs. 1) oder durch Ärzte in eigenen hiefür ausgestatteten Einrichtungen der Versicherungsanstalt (Vertragseinrichtungen) gewährt. Im Rahmen der Krankenbehandlung (§ 62 Abs. 2) ist der ärztlichen Hilfe gleichgestellt:
@@ -845,7 +845,26 @@ Behandlung durch Personen, die gemäß § 7 des Bundesgesetzes über die Regelun
 - 3. eine psychotherapeutische Behandlung durch Personen, die gemäß § 11 des Psychotherapiegesetzes, BGBl. Nr. 361/1990, zur selbständigen Ausübung der Psychotherapie berechtigt sind, wenn nachweislich vor oder nach der ersten, jedenfalls vor der zweiten psychotherapeutischen Behandlung innerhalb desselben Abrechnungszeitraumes eine ärztliche Untersuchung (§ 1 Abs. 2 Z 1 des Ärztegesetzes 1984, BGBl. Nr. 373) stattgefunden hat.
 (2) In der Regel soll die Auswahl zwischen mindestens zwei zur Behandlung berufenen, für den Erkrankten in angemessener Zeit erreichbaren Ärzten freigestellt sein. Bestehen bei der Versicherungsanstalt eigene Einrichtungen für die Gewährung der ärztlichen Hilfe oder wird diese durch Vertragseinrichtungen gewährt, muß die Wahl der Behandlung zwischen einer dieser Einrichtungen und einem oder mehreren Vertragsärzten (Wahlärzten) unter gleichen Bedingungen freigestellt sein. Insoweit Zuzahlungen zu den Leistungen vorgesehen sind, müssen diese in den Ambulatorien und bei den freiberuflich tätigen Vertragsärzten gleich hoch sein.
 (3) Bei Inanspruchnahme ärztlicher Hilfe durch einen Vertragsarzt oder in eigenen Einrichtungen (Vertragseinrichtungen) der Versicherungsanstalt hat der Erkrankte einen Behandlungsschein vorzulegen.
-(4) In den durch die Satzung unter Bedachtnahme auf eine ökonomische Beistellung der ärztlichen Hilfe und auf die finanzielle Leistungsfähigkeit der Versicherungsanstalt festzusetzenden Fällen der Inanspruchnahme der ärztlichen Hilfe hat der Versicherte einen Behandlungsbeitrag in der Höhe von 20 v. H. des jeweiligen Vertragshonorares zu entrichten. § 22 Abs. 5 gilt entsprechend. Für jene Leistungen, die durch Zahlungen der Landesfonds abgegolten werden oder die die Versicherungsanstalt mit einem Pauschale abgilt, kann die Höhe des Behandlungsbeitrages in der Satzung bestimmt werden. Diese Behandlungsbeiträge haben sich an jenen Beträgen zu orientieren, die bei Inanspruchnahme eines Vertragspartners mit Einzelleistungshonorierung vorgeschrieben werden. Der Behandlungsbeitrag ist in der Regel nachträglich vorzuschreiben. Er ist längstens innerhalb eines Monates nach erfolgter Vorschreibung einzuzahlen. Erfolgt die Einzahlung nicht innerhalb dieser Zeit, erhöht sich der Behandlungsbeitrag um 10 v. H. Zur Eintreibung des Behandlungsbeitrages wird der Versicherungsanstalt die Einbringung im Verwaltungswege gewährt (§ 3 Abs. 3 des Verwaltungsvollstreckungsgesetzes 1950). Die Versicherungsanstalt kann bei Vorliegen einer besonderen sozialen Schutzbedürftigkeit des Versicherten von der Einhebung des Behandlungsbeitrages absehen oder einen bereits entrichteten Behandlungsbeitrag rückerstatten.
+(4) In den durch die Satzung unter Bedachtnahme auf eine ökonomische Beistellung der ärztlichen Hilfe und auf die finanzielle Leistungsfähigkeit der Versicherungsanstalt festzusetzenden Fällen der Inanspruchnahme der ärztlichen Hilfe hat der Versicherte einen Behandlungsbeitrag in der Höhe von 20 v. H. des jeweiligen Vertragshonorares zu entrichten. § 22 Abs. 5 gilt entsprechend. Der Behandlungsbeitrag ist in der Regel nachträglich vorzuschreiben. Er ist längstens innerhalb eines Monates nach erfolgter Vorschreibung einzuzahlen. Erfolgt die Einzahlung nicht innerhalb dieser Zeit, erhöht sich der Behandlungsbeitrag um 10 v. H. Zur Eintreibung des Behandlungsbeitrages wird der Versicherungsanstalt die Einbringung im Verwaltungswege gewährt (§ 3 Abs. 3 des Verwaltungsvollstreckungsgesetzes 1950). Die Versicherungsanstalt kann bei Vorliegen einer besonderen sozialen Schutzbedürftigkeit des Versicherten von der Einhebung des Behandlungsbeitrages absehen oder einen bereits entrichteten Behandlungsbeitrag rückerstatten.
+
+## § 63a
+<!-- {"label":"§ 63a","id":"NOR40011953","since":"2001-01-01","amended_by":"BGBl. I Nr. 101/2000"} -->
+
+**Behandlungsbeitrag-Ambulanz**
+§ 63a. (1) Für jede Inanspruchnahme einer ambulanten Behandlung nach diesem Abschnitt
+- 1. in Krankenanstalten, die über Landesfonds finanziert werden,
+- 2. in bettenführenden Vertragskrankenanstalten,
+- 3. in eigenen Einrichtungen der Versicherungsträger (mit Ausnahme der Sonderkrankenanstalten für Rehabilitation und der Ambulatorien für physikalische Medizin), soweit es sich nicht um eine Rehabilitationsmaßnahme oder Jugendlichen- oder Vorsorge-(Gesunden-)Untersuchung handelt,
+ist pro Ambulanzbesuch ein Behandlungsbeitrag zu zahlen. Liegt ein entsprechender Überweisungsschein vor, so beträgt der Behandlungsbeitrag 150 S, sonst 250 S. Der Behandlungsbeitrag darf pro Versicherten (Angehörigen) 1 000 S im Kalenderjahr nicht übersteigen. Er ist einmal im Kalenderjahr einzuheben.
+(2) Der Behandlungsbeitrag darf nicht eingehoben werden
+- 1. in medizinischen Notfällen (Abs. 3),
+- 2. in Fällen der Befundung und Begutachtung nach § 22 Abs. 3 zweiter Halbsatz KAG,
+- 3. für Personen, die auf Grund der Richtlinien nach § 31 Abs. 5 Z 16 ASVG von der Rezeptgebühr befreit sind,
+- 4. für Personen, die Leistungen aus dem Versicherungsfall der Mutterschaft in Anspruch nehmen,
+- 5. für Personen, die Teile des Körpers nach § 53 Abs. 2 oder Blut(plasma) spenden,
+- 6. wenn Untersuchungs- oder Behandlungsmethoden erforderlich sind, die außerhalb der Krankenanstalt (eigenen Einrichtung) in angemessener Entfernung vom Wohnort des (der) Versicherten nicht in geeigneter Weise oder nur unzureichend zur Verfügung stehen.
+Dies gilt nicht, wenn der Ambulanzbesuch durch schuldhafte Beteiligung an einem Raufhandel bedingt ist oder sich als unmittelbare Folge von Trunkenheit oder Missbrauch von Suchtgiften erweist.
+(3) Ein medizinischer Notfall liegt vor, wenn Lebensgefahr besteht oder wenn die ambulante Behandlung unmittelbar eine stationäre Behandlung nach sich zieht.
 
 ## § 64
 <!-- {"label":"§ 64","id":"NOR40011954","since":"2000-10-01","amended_by":"BGBl. I Nr. 101/2000"} -->
@@ -925,7 +944,7 @@ gemäß BGBl. II Nr. 421/2000 für 2001: 80 S)
 § 67. Wird der Erkrankte bei der Gewährung der Anstaltspflege gemäß § 66 in einer Krankenanstalt, mit der die Versicherungsanstalt in einem Vertragsverhältnis steht, aufgenommen, so hat die Krankenanstalt die Aufnahme binnen acht Tagen der Versicherungsanstalt anzuzeigen.
 
 ## § 68
-<!-- {"label":"§ 68","id":"NOR12095545","since":"1997-01-01","amended_by":"BGBl. Nr. 764/1996"} -->
+<!-- {"label":"§ 68","id":"NOR40016210","since":"2001-01-01","amended_by":"BGBl. I Nr. 5/2001"} -->
 
 **Beziehungen zu den Krankenanstalten**
 § 68. (1) (Grundsatzbestimmung) Für die Regelung der Beziehungen der Versicherungsanstalt zu den landesfondsfinanzierten Krankenanstalten sind die Bestimmungen des § 148 des Allgemeinen Sozialversicherungsgesetzes mit der Maßgabe anzuwenden, daß die Krankenanstalten verpflichtet sind, die gemäß § 66 anspruchsberechtigten Erkrankten in die allgemeine Gebührenklasse aufzunehmen und die Versicherungsanstalt abweichend von § 148 Z 10 dritter Satz des Allgemeinen Sozialversicherungsgesetzes berechtigt ist, vertragliche Vereinbarungen über Leistungen im Sinne des § 59 Abs. 1 zweiter Satz zu treffen.
@@ -1306,7 +1325,7 @@ In den Fällen der Z 1 bis 4 sowie im Zusammenhang mit der körpergerechten Anpa
 (3) Versehrte, die Anspruch auf eine Versehrtenrente von mindestens 50 v. H. oder auf mehrere Versehrtenrenten nach diesem oder einem anderen Bundesgesetz haben, deren Hundertsätze zusammen die Zahl 50 erreichen, gelten als Schwerversehrte.
 
 ## § 104
-<!-- {"label":"§ 104","id":"NOR12095590","since":"1967-07-01"} -->
+<!-- {"label":"§ 104","id":"NOR40016206","since":"2001-01-01","amended_by":"BGBl. I Nr. 142/2000"} -->
 
 **Zusatzrente für Schwerversehrte**
 § 104. (1) Schwerversehrten (§ 103 Abs. 3) gebührt eine Zusatzrente in der Höhe von 20 v. H. ihrer Versehrtenrente beziehungsweise der Summe ihrer Versehrtenrenten.
@@ -1455,7 +1474,7 @@ Die unter lit. c genannte Voraussetzung entfällt, wenn
 (4) Die Ersatzansprüche sind vom jeweils ersatzberechtigten Versicherungsträger bei sonstigem Verlust des Anspruches binnen sechs Jahren von dem Tag an geltend zu machen, an dem die letzte Leistung, auf die sich der Ersatzanspruch gründet, erbracht wurde.
 
 ## § 118a
-<!-- {"label":"§ 118a","id":"NOR12095605","since":"1979-01-01","amended_by":"BGBl. Nr. 685/1978"} -->
+<!-- {"label":"§ 118a","id":"NOR40016213","since":"2001-01-01","amended_by":"BGBl. I Nr. 5/2001"} -->
 
 **Belastungsausgleich für den Aufwand für Anstalts(Entbindungsheim)pflege**
 § 118a. Für den Ausgleich der sich aus der Durchführung der Bestimmungen des § 28 des Krankenanstaltengesetzes ergebenden unterschiedlichen Belastungen der Krankenversicherungsträger ist § 322a des Allgemeinen Sozialversicherungsgesetzes entsprechend anzuwenden.
@@ -2208,7 +2227,7 @@ Die Anwartschaft (Pension) darf das im § 132 Abs. 5 und den darauf beruhenden R
 § 183. § 24b in der Fassung des Bundesgesetzes BGBl. Nr. 600/1996 tritt mit 1. Jänner 1997 in Kraft.
 
 ## § 184
-<!-- {"label":"§ 184","id":"NOR40016215","since":"2000-10-01","amended_by":"BGBl. I Nr. 5/2001"} -->
+<!-- {"label":"§ 184","id":"NOR40016217","since":"2001-01-01","amended_by":"BGBl. I Nr. 5/2001"} -->
 
 **Schlußbestimmungen zu Art. IV des 2. Sozialrechts-Änderungsgesetzes 1996, BGBl. Nr. 764**
 § 184. (1) Es treten in Kraft:
