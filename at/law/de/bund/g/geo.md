@@ -2037,6 +2037,50 @@ Sonderbestimmungen für die Einbringung von Gebühren und Kosten des Strafverfah
 (3) Sind die Kosten des Strafverfahrens nicht als uneinbringlich erkannt worden, so hat der Richter die Höhe des Pauschalkostenbeitrages (§ 236) und die sonstigen Kosten zu bestimmen, deren Bemessung ihm obliegt.
 (4) Im übrigen gelten für die Einbringung der Gebühren und Kosten die Bestimmungen des 1. und 2. Kapitels mit folgender Ausnahme: Wurde im Verfahren vor dem Volksgericht der Vermögensverfall ausgesprochen (Volksgerichtsverfahrens- und Vermögensverfallsgesetz 1947 BGBl. Nr. 213, in der Fassung der II. Strafgesetznovelle 1947 BGBl. Nr. 243 und der Strafgesetznovelle 1950 BGBl. Nr. 89), so sind die bis zum Zeitpunkt der Urteilsfällung entstandenen Kosten des Strafverfahrens vom Volksgericht der Einbringungsstelle mit dem ausgefertigten Zahlungsauftrag bekanntzugeben und von dieser im Kostenvorschreibungsbuch einzutragen. Der Ausspruch über den Vermögensverfall ist im Zahlungsauftrag zu vermerken. Ausfertigungen des Zahlungsauftrages werden von der Einbringungsstelle an den Zahlungspflichtigen und an die Verwertungsstelle (Bundesministerium für Finanzen) zugestellt. Diese Zustellung gilt als Anmeldung der Forderung bei der Verwertungsstelle (§ 21 des oben genannten Verfassungsgesetzes). Können die Kosten auf diese Weise nicht hereingebracht werden oder handelt es sich um Kosten des Strafverfahrens im engeren Sinne oder des Strafvollzuges, die erst nach Urteilsfällung entstanden sind, so sind solche Kosten aus dem etwa später erworbenen Vermögen des Zahlungspflichtigen nach den Bestimmungen des 1. und 2. Kapitels einzubringen.
 
+## § 236
+<!-- {"label":"§ 236","id":"NOR12004081","since":"1968-06-01"} -->
+
+§ 236. Pauschalkostenbeitrag, Sätze.
+Der Pauschalkostenbeitrag gemäß § 381 Abs. 1 Z 1 StPO. beträgt:
+I. bei einem Schuldspruch
+- 1.
+wenn aber die Strafe durch Strafverfügung rechtskräftig festgesetzt
+wurde .......................................... 25 bis 200 S;
+2. wegen eines Verbrechens oder Vergehens
+a) bei Entscheidung durch den Einzelrichter .. 250 bis 2.000 S,
+b) bei Entscheidung durch ein Schöffengericht 500 bis 5.000 S,
+c) bei Entscheidung durch ein
+Geschwornengericht oder Standgericht ...... 1.000 bis 10.000 S.
+II. Falls das Strafverfahren auf andere Weise als durch ein
+verurteilendes Erkenntnis beendet worden und der Privatankläger,
+Privatbeteiligte oder Anzeiger kostenersatzpflichtig ist (§ 390
+Abs. 1 und 4 StPO.):
+1. Wenn eine Hauptverhandlung stattgefunden hat
+a) vor dem Geschwornengericht oder
+Standgericht .............................. 1.000 bis 10.000 S,
+b) vor dem Schöffengericht ................... 500 bis 5.000 S,
+c) vor dem Einzelrichter ..................... 250 bis 2.000 S,
+d) in Übertretungsfällen ..................... 50 bis 500 S;
+2. wenn keine Hauptverhandlung stattgefunden hat
+a) beim Gerichtshof .......................... 250 bis 1.000 S,
+b) beim Bezirksgericht ....................... 25 bis 200 S.
+- 3. Im Verfahren auf Grund einer Privatanklage ist jedoch im Falle
+der Z 2 lit. b kein Pauschalkostenbeitrag zu entrichten, wenn keine Zeugen- oder Sachverständigengebühren erwachsen sind.
+
+## § 237
+<!-- {"label":"§ 237","id":"NOR12004082","since":"1968-06-01","amended_by":"BGBl. Nr. 61/1988"} -->
+
+§ 237. Weitere Bestimmungen über den Pauschalkostenbeitrag.
+(1) Bei Bemessung des Pauschalkostenbeitrages im Rahmen der im § 236 festgesetzten Mindest- und Höchstbeträge sind folgende Umstände zu berücksichtigen:
+- a) (anm.: aufgehoben durch VfGH, BGBl. Nr. 61/1968),
+- b) die Belastung der Sicherheitsbehörden und Gerichte durch das Verfahren,
+- c) die dem Gerichte erwachsenen, nicht besonders zu ersetzenden Auslagen (§ 381 Abs. 1 Z 1 StPO.), insbesondere die Gebühren der Zeugen, Geschwornen, Schöffen sowie die Gebühren für auswärtige Amtshandlungen,
+und zwar in den Fällen b und c unter Bedachtnahme auf die in Betracht kommenden Anschuldigungspunkte. Der Pauschalkostenbeitrag ist insbesondere dann mit einem höheren Betrag zu bemessen, wenn der Ersatzpflichtige erfolglos ein Rechtsmittel ergriffen hat.
+(2) Ist der Beschuldigte in einem Strafverfahren mehrerer strafbarer Handlungen schuldig erkannt worden, so bestimmt sich der Pauschalkostenbeitrag nach der strafbaren Handlung, auf die der höchste Pauschalkostenbeitrag entfällt. Dies gilt sinngemäß, wenn ein Strafverfahren gegen denselben Beschuldigten wegen aller strafbarer Handlungen auf andere Weise als durch Schuldspruch beendet wurde.
+(3) Ist der Beschuldigte teils verurteilt, teils freigesprochen oder außer Verfolgung gesetzt und der Ersatz der Kosten hinsichtlich der auf andere Weise als durch Verurteilung erledigten Anschuldigungspunkte dem Privatankläger, Privatbeteiligten oder Anzeiger auferlegt worden (§ 390 StPO.), so ist derselbe Pauschalkostenbeitrag zu entrichten, als wenn die bezeichneten Anschuldigungspunkte den einzigen Gegenstand des Verfahrens gebildet hätten.
+(4) Wird über mehrere, demselben Beschuldigten zur Last gelegte strafbare Handlungen abgesondert entschieden, so ist kein höherer Pauschalkostenbeitrag zu entrichten, als wenn das Verfahren durch eine einzige Entscheidung beendet worden wäre.
+(5) Wird die rechtskräftige Entscheidung nachträglich aufgehoben, zum Beispiel infolge einer Wiederaufnahme des Verfahrens, auf Grund einer Nichtigkeitsbeschwerde zur Wahrung des Gesetzes oder anläßlich der Überprüfung eines Erkenntnisses des Volksgerichtes (BGBl. Nr. 4/1946), so ist der im früheren Verfahren entrichtete Pauschalkostenbeitrag zurückzuerstatten, soweit er nicht auch nach dem Ergebnis des neuen Verfahrens zu entrichten ist. Ist der nach dem Ergebnis des neuen Verfahrens zu entrichtende Pauschalkostenbeitrag höher als der im früheren Verfahren entrichtete, so ist nur der Mehrbetrag zu ersetzen.
+
 ## § 238
 <!-- {"label":"§ 238","id":"NOR12004083","since":"1961-01-01"} -->
 
