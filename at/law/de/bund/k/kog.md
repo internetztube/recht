@@ -283,15 +283,14 @@ Der Erstattung eines Besetzungsvorschlages gemäß lit. a hat eine Ausschreibung
 § 16. Sofern in diesem Bundesgesetz auf Bestimmungen anderer Bundesgesetze verwiesen wird und nicht ausdrücklich auf eine bestimmte Fassung verwiesen wird, sind diese jeweils in ihrer geltenden Fassung anzuwenden.
 
 ## § 17
-<!-- {"label":"§ 17","id":"NOR40048067","since":"2003-12-31","amended_by":"BGBl. I Nr. 136/2003"} -->
+<!-- {"label":"§ 17","id":"NOR40054440","since":"2004-07-31","amended_by":"BGBl. I Nr. 97/2004"} -->
 
 **In-Kraft-Treten**
 § 17. (1) Dieses Bundesgesetz tritt mit 1. April 2001 in Kraft.
 (2) § 5, §§ 9a bis 9h, § 17 und § 18 in der Fassung des Bundesgesetzes BGBl. I Nr. 71/2003 treten mit 1. Jänner 2004 in Kraft. Die für die Aufnahme der Tätigkeit der RTR-GmbH und des Fachbeirats notwendigen organisatorischen und personellen Maßnahmen können bereits vor In-Kraft-Treten dieser Bestimmungen getroffen werden. Förderungen gemäß § 9b können auch für Projekte gewährt werden, die vor dem In-Kraft-Treten dieses Bundesgesetzes begonnen wurden.
 (3) Personen und Unternehmen, die zum Zeitpunkt des In-Kraft-Tretens des TKG 2003, BGBl. I Nr. 70/2003, eine Konzession nach dem TKG innehaben, haben bis zum 31. Dezember 2003 Finanzierungsbeiträge nach § 10 KOG idF BGBl. I Nr. 32/2001 zu leisten.
 (4) § 10 in der Fassung des Bundesgesetzes BGBl. I Nr. 136/2003 tritt mit 1. Jänner 2004 in Kraft. Die für die Aufnahme der Tätigkeit der KommAustria in Angelegenheiten des Presseförderungsgesetzes 2004 und des Publizistikförderungsgesetzes notwendigen organisatorischen und personellen Maßnahmen können bereits vor In-Kraft-Treten dieser Bestimmungen getroffen werden.
-(5) (Anm.: aufgehoben durch BGBl. I Nr. 71/2003)
-(6) (Anm.: aufgehoben durch BGBl. I Nr. 136/2003)
+(5) Die Bestimmungen der §§ 2 Abs. 1, 4 Abs. 1 und 8, 5 Abs. 3, 8 Abs. 7, 9b, 9c Abs. 2, 11 Abs. 2, 11a, 14 Abs. 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 97/2004 treten am 1. August 2004 in Kraft.
 
 ## § 18
 <!-- {"label":"§ 18","id":"NOR40042850","since":"2004-01-01","amended_by":"BGBl. I Nr. 71/2003"} -->
