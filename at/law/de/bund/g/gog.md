@@ -250,6 +250,16 @@ Ebenso entscheidet er über Revisionen in bürgerlichen Rechtsstreitigkeiten in 
 **§. 48.**
 Soweit im gegenwärtigen Gesetze oder in der Jurisdictionsnorm, der Civilprocessordnung, der Executionsordnung und in den dazu erlassenen Einführungsgesetzen nicht etwas anderen angeordnet ist, bleiben die Vorschriften der mit Ministerialverordnung vom 19. Jänner 1853, R. G. Bl. Nr. 10, kundgemachten Allerhöchsten Entschließung vom 14. September 1852, über die Einrichtung der Gerichtsbehörden, die Vorschriften des Gesetzes vom 26. April 1873, R. G. Bl. Nr. 62, betreffend den Vorgang bei Änderungen in den Sprengeln der Gerichtshöfe erster Instanz, und die Bestimmungen des §. 2 des Gesetzes vom 11. Juni 1868, R. G. Bl. Nr. 59, betreffend die Organisirung der Bezirksgerichte, in Wirksamkeit.
 
+## § 48a
+<!-- {"label":"§ 48a","id":"NOR12013422","since":"1991-01-01","amended_by":"BGBl. Nr. 20/1991"} -->
+
+§ 48a. Nach Maßgabe der personellen und technischen Voraussetzungen sind die Bestimmungen des Bundesgesetzes über den Obersten Gerichtshof, BGBl. Nr. 328/1968, über die allgemeine Zugänglichkeit von Entscheidungen auch bei den Gerichten zweiter Instanz sinngemäß anzuwenden.
+
+## § 48b
+<!-- {"label":"§ 48b","id":"NOR12013423","since":"1991-01-01","amended_by":"BGBl. Nr. 20/1991"} -->
+
+§ 48b. Der Bundesminister für Justiz wird ermächtigt, nach Maßgabe der technischen Ausstattungen und Möglichkeiten sowie unter Bedachtnahme auf die wirtschaftliche Vertretbarkeit die Speicherung des Wortlauts rechtskräftiger gerichtlicher Entscheidungen und ihrer Aufbereitung im Sinne des § 14 Abs. 2 des Bundesgesetzes über den Obersten Gerichtshof, BGBl. Nr. 328/1968, mittels automationsunterstützter Datenverarbeitung anzuordnen und den Zugang zu diesen Daten zu regeln.
+
 ## § 49
 <!-- {"label":"§ 49","id":"NOR12012988","since":"1989-08-01","amended_by":"BGBl. Nr. 343/1989"} -->
 
@@ -556,6 +566,11 @@ die Haftung ist ausgeschlossen, wenn der Schaden durch ein unabwendbares Ereigni
 Amtshilfe der Sozialversicherungsträger
 § 89h. Die Sozialversicherungsträger und deren Hauptverband haben den Gerichten auf deren Ersuchen Auskünfte über verfahrenserhebliche Umstände zu erteilen; die Ersuchen und die Auskünfte haben möglichst automationsunterstützt zu erfolgen (§ 31 Abs. 3 Z 15 ASVG). Vorschriften, die für bestimmte Verfahren besonderes anordnen, bleiben unberührt.
 
+## § 89i
+<!-- {"label":"§ 89i","id":"NOR12013424","since":"1991-01-01","amended_by":"BGBl. Nr. 20/1991"} -->
+
+§ 89i. Soweit Parteien und Beteiligten ein Recht auf Akteneinsicht zusteht, haben sie nach Maßgabe der vorhandenen technischen Möglichkeiten Anspruch darauf, Ablichtungen der ihre Sache betreffenden Akten und Aktenteile gegen Kostenersatz zu erhalten. Ein Kostenersatz ist nicht zu leisten, soweit nach anderen Vorschriften eine entsprechende Gebührenfreiheit besteht.
+
 ## § 90
 <!-- {"label":"§ 90","id":"NOR12012935","since":"1989-08-01","amended_by":"BGBl. Nr. 343/1989"} -->
 
@@ -598,6 +613,12 @@ Auf die Geschäfte der Strafrechtspflege sind die Bestimmungen des gegenwärtige
 
 §. 99.
 Mit dem Vollzuge dieses Gesetzes ist Mein Justizminister beauftragt. Derselbe hat alle zu dessen Durchführung erforderlichen Verordnungen und Anordnungen zu erlassen.
+
+## Art. 4 § 2
+<!-- {"label":"Art. 4 § 2","id":"NOR12160067","since":"1991-01-01"} -->
+
+**(Anm.: aus BGBl. Nr. 20/1991, zu den §§ 48a, 48b, RGBl. Nr. 217/1896)**
+§ 2. Soweit in diesem Bundesgesetz auf Bestimmungen anderer Bundesgesetze verwiesen wird, sind diese in ihrer jeweils geltenden Fassung anzuwenden.
 
 ## Art. 23
 <!-- {"label":"Art. 23","id":"NOR12160069","since":"1991-01-01"} -->
