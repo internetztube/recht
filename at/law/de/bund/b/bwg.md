@@ -58,7 +58,7 @@ Z 5 dieses Bundesgesetzes oder besonderer bundesgesetzlicher Regelungen berechti
 (4) Der Bundesminister für Finanzen kann durch Verordnung die Liste der Tätigkeiten der Abs. 1 und 2 ändern oder ergänzen, wenn dies auf Grund von inhaltlich ausreichend bestimmten Verpflichtungen der Republik Österreich, die sich aus dem EWR-Abkommen ergeben, erforderlich ist; sofern die Liste der Tätigkeiten des Abs. 2 geändert oder ergänzt wird, hat der Bundesminister für Finanzen die Verordnung im Einvernehmen mit dem Bundesminister für wirtschaftliche Angelegenheiten zu erlassen.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR12052366","since":"1994-01-01"} -->
+<!-- {"label":"§ 2","id":"NOR12054277","since":"1995-01-01","amended_by":"BGBl. Nr. 22/1995"} -->
 
 **Begriffsbestimmungen**
 § 2. Im Sinne dieses Bundesgesetzes sind:
@@ -69,7 +69,9 @@ Z 5 dieses Bundesgesetzes oder besonderer bundesgesetzlicher Regelungen berechti
 - 2. Beteiligung: Anteile an anderen Unternehmen, die bestimmt sind, dem eigenen Geschäftsbetrieb durch eine dauernde Verbindung zu diesem Unternehmen zu dienen; dabei ist es unerheblich, ob die Anteile in Wertpapieren verbrieft sind oder nicht; als Beteiligung gelten im Zweifel Anteile an einer Kapitalgesellschaft oder an einer Genossenschaft, deren Nennbeträge insgesamt 20 vH des Nennkapitals dieser Gesellschaft erreichen oder überschreiten; die Beteiligung als persönlich haftender Gesellschafter an einer Personengesellschaft des Handelsrechts gilt stets als Beteiligung; für andere Beteiligungen an Personengesellschaften gelten die ersten drei Halbsätze sinngemäß;
 - 3. Qualifizierte Beteiligung: das direkte oder indirekte Halten von wenigstens 10 vH des Kapitals oder der Stimmrechte oder die Möglichkeit der Wahrnehmung eines maßgeblichen Einflusses auf die Geschäftsführung eines Unternehmens, an dem eine Beteiligung gehalten wird; bei der Feststellung der Stimmrechte hinsichtlich der §§ 4 Abs. 3 Z 5, 5 Abs. 1 Z 3 und 20 ist § 92 Börsegesetz anzuwenden;
 - 4. Satzung: entsprechend der Rechtsform des Unternehmens die Satzung, der Gesellschafts- oder der Genossenschaftsvertrag;
-- 5. Mitgliedstaat: jeder Staat, der dem Europäischen Wirtschaftsraum angehört;
+- 5. Mitgliedstaat:
+  - a) jeder Staat, der dem Europäischen Wirtschaftsraum angehört;
+  - b) abweichend von lit. a umfaßt der Begriff Mitgliedstaat in § 8 Abs. 6 jeden Staat, der dem Europäischen Wirtschaftsraum angehört, ohne jedoch gleichzeitig der Europäischen Union anzugehören;
 - 6. Herkunftmitgliedstaat: der Mitgliedstaat, in dem ein Kreditinstitut im Sinne von Artikel 1 erster Gedankenstrich der Richtlinie 77/780/EWG zugelassen ist und in dem es seinen Sitz hat;
 - 7. Aufnahmemitgliedstaat: der Mitgliedstaat, in dem
   - a) ein Kreditinstitut oder
@@ -217,25 +219,27 @@ Z 5 dieses Bundesgesetzes oder besonderer bundesgesetzlicher Regelungen berechti
 (3) Die Zurücklegung einer Konzession (Abs. 1 Z 3) ist nur schriftlich zulässig und nur dann, wenn zuvor sämtliche Bankgeschäfte abgewickelt worden sind.
 
 ## § 8
-<!-- {"label":"§ 8","id":"NOR12052373","since":"1994-01-01"} -->
+<!-- {"label":"§ 8","id":"NOR12054278","since":"1995-01-01","amended_by":"BGBl. Nr. 22/1995"} -->
 
 **Beziehungen zu Drittländern**
-§ 8. (1) Der Bundesminister für Finanzen hat der EFTA-Überwachungsbehörde und dem Ständigen Ausschuß der EFTA-Staaten mitzuteilen:
+§ 8. (1) Der Bundesminister für Finanzen hat der Europäischen Kommission mitzuteilen:
 - 1. Jede Konzessionserteilung gemäß § 4; wird einem direkten oder indirekten Tochterunternehmen eines oder mehrerer Unternehmen, die ausländische Kreditinstitute sind, die Konzession erteilt, so ist der Aufbau der Gruppe zusätzlich anzugeben;
-- 2. jeden Erwerb einer Beteiligung an einem in Österreich zugelassenen Kreditinstitut durch ein ausländisches Kreditinstitut, durch den das Kreditinstitut zu einem Tochterunternehmen dieses ausländischen Kreditinstitutes wird;
+- 2. jeden Erwerb einer Beteiligung an einem in Österreich zugelassenen Kreditinstitut, durch den das Kreditinstitut zu einem Tochterunternehmen eines ausländischen Kreditinstitutes wird;
 - 3. Schwierigkeiten, auf die ein österreichisches Kreditinstitut bei der Niederlassung oder bei der Ausübung von Bankgeschäften in einem Drittland stößt;
 - 4. jeden Entzug der Konzession gemäß § 6.
-(2) Benachteiligt ein Drittland österreichische Kreditinstitute gegenüber Kreditinstituten im Sinne von Art. 1 erster Gedankenstrich der Richtlinie 77/780/EWG, die in einem EG-Mitgliedstaat ihren Sitz haben, bei der Konzessionsvergabe oder durch sonstige behördliche Maßnahmen, so kann der Bundesminister für Finanzen unter Berücksichtigung dieser Diskriminierung mittels Verordnung feststellen, daß ausländische Kreditinstitute des betreffenden Drittlandes, die eine Zulassung in einem EG-Mitgliedstaat erhalten, nicht berechtigt sind, die Bestimmungen über die Niederlassungs- und Dienstleistungsfreiheit in Österreich in Anspruch zu nehmen; dies hat er gleichzeitig der EFTA-Überwachungsbehörde und dem Ständigen Ausschuß der EFTA-Staaten mitzuteilen.
-(3) Faßt die EG-Kommission einen Beschluß im Sinne des Art. 9 Abs. 4 zweiter Unterabsatz der Richtlinie 89/646/EWG und beschränkt oder setzt der Bundesminister für Finanzen trotz dieses Beschlusses seine Entscheidung über zum Zeitpunkt des Beschlusses eingebrachte oder künftige Anträge auf Erteilung einer Konzession zum Betrieb von Bankgeschäften nach § 1 Abs. 1 oder über den Erwerb von Beteiligungen direkter oder indirekter, dem Recht des betreffenden Drittlandes unterliegenden Mutterunternehmen nicht aus, so dürfen die betroffenen Kreditinstitute die Bestimmungen über die Niederlassungs- und Dienstleistungsfreiheit nur in Anspruch nehmen, sofern die einzelnen Mitgliedstaaten dies vorsehen.
-(4) Die Beschränkungen der Niederlassungs- und Dienstleistungsfreiheit Abs. 2 und 3 gelten nicht für solche Kreditinstitute und deren Tochterunternehmen, die bereits im Hoheitsgebiet eines Mitgliedstaates zugelassen sind.
-(5) Suchen ein Tochterunternehmen oder eine Zweigstelle eines ausländischen Kreditinstitutes um Erteilung einer Konzession an oder melden sie die Absicht eines Erwerbes im Sinne des Abs. 6 Z 2, so hat der Bundesminister für Finanzen die Konzession zu versagen oder Einspruch zu erheben, wenn
-- 1. auf Grund der gesetzlichen Vorschriften im betreffenden Drittland die Einhaltung der Bestimmungen dieses Bundesgesetzes in Österreich nicht gewährleistet ist oder
-- 2. die Erteilung einer Konzession an ein Tochterunternehmen oder eine Zweigstelle eines österreichischen Kreditinstitutes im betreffenden Drittland nicht unter vergleichbaren Voraussetzungen gewährt wird oder
-- 3. die Erteilung der Konzession oder der Erwerb im Sinne des Abs. 6 Z 2 nicht dem volkswirtschaftlichen Interesse entspricht.
-(6) Trifft die EG-Kommission eine Feststellung im Sinne des Art. 9 Abs. 3 oder 4 der Richtlinie 89/646/EWG, so hat der Bundesminister für Finanzen der EFTA-Überwachungsbehörde und dem Ständigen Ausschuß der EFTA-Staaten auf Verlangen mitzuteilen:
-- 1. Jeden Antrag auf Konzessionserteilung eines Unternehmens mit mindestens einem Mutterunternehmen, das ein Kreditinstitut des betreffenden Drittlandes ist;
-- 2. jede ihm nach Art. 11 der Richtlinie 89/646/EWG gemeldete Absicht des Erwerbes einer Beteiligung an einem in Österreich zugelassenen Kreditinstitut durch ein solches Unternehmen, dessen Tochterunternehmen dieses Kreditinstitut durch den Erwerb würde.
-(7) Die Mitteilungspflicht nach Abs. 2 besteht nicht mehr, sobald mit dem in Abs. 3 und 6 genannten Drittland ein Abkommen im Sinne von Art. 9 Abs. 5 der Richtlinie 89/646/EWG geschlossen wurde oder wenn die in Art. 9 Abs. 4 zweiter und dritter Unterabsatz der Richtlinie 89/646/EWG genannten Maßnahmen nicht mehr zur Anwendung kommen.
+(2) Faßt die Europäische Kommission einen Beschluß im Sinne des Art. 9 Abs. 4 zweiter Unterabsatz der Richtlinie 89/646/EWG, so hat der Bundesminister für Finanzen seine Entscheidung über
+- 1. zum Zeitpunkt des Beschlusses eingebrachte oder ab diesem Zeitpunkt einlangende Anträge auf Erteilung einer Konzession zum Betrieb von Bankgeschäften gemäß § 4 und
+- 2. zum Zeitpunkt des Beschlusses eingelangte Meldungen gemäß § 20 über den beabsichtigten Erwerb einer Beteiligung direkter oder indirekter Mutterunternehmen, die dem Recht eines Drittlandes unterliegen,
+für einen Zeitraum von längstens drei Monaten ab dem Beschluß der Europäischen Kommission mit Bescheid auszusetzen. Die Frist gemäß § 73 Abs. 1 AVG wird durch einen solchen Bescheid unterbrochen.
+(3) Faßt der Rat der Europäischen Union einen Beschluß im Sinne von Art. 9 Abs. 4 dritter Unterabsatz der Richtlinie 89/646/EWG, so hat der Bundesminister für Finanzen die Fortführung der Aussetzung gemäß Abs. 2, gegebenenfalls für die im Beschluß des Rates enthaltene Frist, mit Bescheid zu verfügen.
+(4) Die in Abs. 2 und 3 genannten Maßnahmen finden keine Anwendung auf
+- 1. die Gründung von Tochterunternehmen durch in einem Mitgliedstaat zum Zeitpunkt des Beschlusses gemäß Abs. 2 oder 3 ordnungsgemäß zugelassene Kreditinstitute,
+- 2. Tochterunternehmen von Kreditinstituten gemäß Z 1 und
+- 3. den Erwerb von Beteiligungen an einem in einem Mitgliedstaat ordnungsgemäß zugelassenen Kreditinstitut durch ebensolche Kreditinstitute und deren Tochterunternehmen.
+(5) Trifft die Europäische Kommission eine Feststellung im Sinne des Art. 9 Abs. 3 oder 4 der Richtlinie 89/646/EWG, so hat der Bundesminister für Finanzen der Europäischen Kommission auf deren Verlangen mitzuteilen:
+- 1. jeden Antrag auf Zulassung eines direkten oder indirekten Tochterunternehmens mit mindestens einem Mutterunternehmen, das dem Recht des betreffenden Drittstaates unterliegt;
+- 2. jede gemäß § 20 gemeldete Absicht des Erwerbs einer Beteiligung an einem in einem Mitgliedstaat ordnungsgemäß zugelassenen Kreditinstitut durch ein solches Unternehmen, dessen Tochterunternehmen das Kreditinstitut durch den Erwerb wurde.
+(6) Zulassungen, die die zuständige Behörde eines Mitgliedstaates entgegen einem Beschluß der Europäischen Kommission oder des Rates der Europäischen Union im Sinne der Abs. 2 und 3 erteilt hat, berechtigen nicht zur Ausübung der Dienstleistungs- und Niederlassungsfreiheit gemäß den §§ 9, 11 und 13.
 
 ## § 9
 <!-- {"label":"§ 9","id":"NOR12052374","since":"1994-01-01"} -->
@@ -254,7 +258,7 @@ Z 5 dieses Bundesgesetzes oder besonderer bundesgesetzlicher Regelungen berechti
 (8) Kreditinstitute gemäß Abs. 1, die Tätigkeiten in Österreich im Wege des freien Dienstleistungsverkehrs erbringen, haben die §§ 31 bis 41, 66 bis 68, 75, 93 Abs. 7, 94 und 95 Abs. 3 und 4 sowie die auf Grund dieser Bestimmungen erlassenen Verordnungen und Bescheide einzuhalten.
 
 ## § 10
-<!-- {"label":"§ 10","id":"NOR12052375","since":"1994-01-01"} -->
+<!-- {"label":"§ 10","id":"NOR12054279","since":"1995-01-01","amended_by":"BGBl. Nr. 22/1995"} -->
 
 **Österreichische Kreditinstitute in Mitgliedstaaten**
 § 10. (1) Ein Kreditinstitut darf seine Tätigkeiten in den Mitgliedstaaten über eine Zweigstelle oder im Wege des freien Dienstleistungsverkehrs ausüben, soweit seine Konzession es dazu berechtigt.
@@ -270,7 +274,7 @@ Z 5 dieses Bundesgesetzes oder besonderer bundesgesetzlicher Regelungen berechti
 (5) Das Kreditinstitut hat dem Bundesminister für Finanzen jede Änderung der Bedingungen der Angaben nach Abs. 2 Z 2 bis 4 und Abs. 4 Z 2 mindestens einen Monat vor deren Durchführung schriftlich anzuzeigen. Der Bundesminister für Finanzen hat diese Angaben binnen drei Monaten der zuständigen Behörde des Aufnahmemitgliedstaates zu übermitteln.
 (6) Jedes Kreditinstitut, das seine Tätigkeiten erstmals im Hoheitsgebiet eines anderen Mitgliedstaates im Rahmen des freien Dienstleistungsverkehrs ausüben möchte, hat dem Bundesminister für Finanzen diejenigen Tätigkeiten nach Z 1 bis 14 des Anhangs zur Richtlinie 89/646/EWG anzuzeigen, die es in diesem Mitgliedstaat ausüben möchte.
 (7) Der Bundesminister für Finanzen hat die Anzeige nach Abs. 6 der zuständigen Behörde des Aufnahmemitgliedstaates binnen eines Monats nach deren Einlangen zu übermitteln.
-(8) Der Bundesminister für Finanzen hat der EFTA-Überwachungsbehörde und dem Ständigen Ausschuß der EFTA-Staaten Anzahl und Art jener Fälle mitzuteilen, in denen er die Übermittlung von Angaben gemäß Abs. 3 an die zuständige Behörde des Aufnahmemitgliedstaates verweigert hat.
+(8) Der Bundesminister für Finanzen hat der Europäischen Kommission Anzahl und Art jener Fälle mitzuteilen, in denen er die Übermittlung von Angaben gemäß Abs. 3 an die zuständige Behörde des Aufnahmemitgliedstaates verweigert hat.
 
 ## § 11
 <!-- {"label":"§ 11","id":"NOR12052376","since":"1994-01-01"} -->
@@ -306,16 +310,18 @@ In gleicher Weise sind alle auf Grund der vorstehenden Bestimmungen erlassenen V
 In gleicher Weise sind alle auf Grund der vorstehenden Bestimmungen erlassenen Verordnungen und Bescheide einzuhalten.
 
 ## § 12
-<!-- {"label":"§ 12","id":"NOR12052377","since":"1994-01-01"} -->
+<!-- {"label":"§ 12","id":"NOR12054280","since":"1995-01-01"} -->
 
 **Österreichische Finanzinstitute in Mitgliedstaaten**
+**(Anm.: die Überschrift wurde formell mit Ablauf des 31.12.2006**
+**durch BGBl. I Nr. 141/2006 aufgehoben)**
 § 12. (1) Ein Finanzinstitut gemäß § 1 Abs. 2 mit Sitz in Österreich darf seine Tätigkeiten in den Mitgliedstaaten über eine Zweigstelle oder im Wege des freien Dienstleistungsverkehrs erbringen, soweit es auf Grund der österreichischen Vorschriften dazu berechtigt ist und es die Voraussetzungen des § 11 Abs. 1 Z 1 bis 5 erfüllt.
 (2) § 11 Abs. 2 ist anzuwenden.
 (3) Das Finanzinstitut hat dem Bundesminister für Finanzen die im § 10 Abs. 2 enthaltenen Angaben zu übermitteln. Jede Änderung der Angaben gemäß § 10 Abs. 2 Z 2 bis 4 ist dem Bundesminister für Finanzen mindestens einen Monat vor deren Durchführung anzuzeigen.
 (4) Der Bundesminister für Finanzen hat die Einhaltung der Voraussetzungen gemäß Abs. 1 und Abs. 2 zu überprüfen, die Angaben gemäß Abs. 3 der zuständigen Behörde des Aufnahmemitgliedstaates binnen drei Monaten nach Einlangen aller Angaben zu übermitteln und dem Finanzinstitut darüber binnen obiger Frist bescheidmäßig abzusprechen.
 (5) Jedes Finanzinstitut mit Sitz in Österreich, das seine Tätigkeiten erstmals im Hoheitsgebiet eines anderen Mitgliedstaates im Rahmen des freien Dienstleistungsverkehrs ausüben möchte, hat dem Bundesminister für Finanzen diejenigen Tätigkeiten nach Z 2 bis 14 des Anhangs zur Richtlinie 89/646/EWG anzuzeigen, die es ausüben möchte.
 (6) Der Bundesminister für Finanzen hat der zuständigen Behörde des Aufnahmemitgliedstaates Anzeigen gemäß Abs. 5 binnen eines Monats nach deren Einlangen zu übermitteln.
-(7) Der Bundesminister für Finanzen hat der EFTA-Überwachungsbehörde und dem Ständigen Ausschuß der EFTA-Staaten Anzahl und Art jener Fälle mitzuteilen, in denen er die Übermittlung von Angaben gemäß Abs. 4 an die zuständige Behörde des Aufnahmemitgliedstaates verweigert hat.
+(7) Der Bundesminister für Finanzen hat der Europäischen Kommission Anzahl und Art jener Fälle mitzuteilen, in denen er die Übermittlung von Angaben gemäß Abs. 4 an die zuständige Behörde des Aufnahmemitgliedstaates verweigert hat.
 
 ## § 13
 <!-- {"label":"§ 13","id":"NOR12052378","since":"1994-01-01"} -->
@@ -342,27 +348,29 @@ In gleicher Weise sind alle auf Grund der vorstehenden Bestimmungen erlassenen V
 In gleicher Weise sind alle auf Grund der vorstehenden Bestimmungen erlassenen Verordnungen und Bescheide einzuhalten.
 
 ## § 14
-<!-- {"label":"§ 14","id":"NOR12052379","since":"1994-01-01"} -->
+<!-- {"label":"§ 14","id":"NOR12054281","since":"1995-01-01"} -->
 
 **Tochterunternehmen von österreichischen**
 **Finanzinstituten in den Mitgliedstaaten**
+**(Anm.: die Überschrift wurde formell mit Ablauf des 31.12.2006**
+**durch BGBl. I Nr. 141/2006 aufgehoben)**
 § 14. (1) Ein Finanzinstitut gemäß § 1 Abs. 2 mit Sitz in Österreich darf seine Tätigkeiten in den Mitgliedstaaten durch eine Zweigstelle oder im Wege des freien Dienstleistungsverkehrs ausüben, sofern es ein Tochterunternehmen von solchen Finanzinstituten ist, die die in § 11 Abs. 1 Z 1 bis 5 oder § 11 Abs. 2 genannten Voraussetzungen erfüllen.
 (2) Weiters müssen die Voraussetzungen des § 13 Abs. 2 erfüllt werden.
 (3) Das Finanzinstitut hat dem Bundesminister für Finanzen die im § 10 Abs. 2 enthaltenen Angaben zu übermitteln. Jede Änderung der Angaben gemäß § 10 Abs. 2 Z 2 bis 4 ist dem Bundesminister für Finanzen mindestens einen Monat vor deren Durchführung anzuzeigen.
 (4) Der Bundesminister für Finanzen hat die Einhaltung der Voraussetzungen gemäß Abs. 1 und Abs. 2 zu überprüfen, die Angaben gemäß Abs. 3 der zuständigen Behörde des Aufnahmemitgliedstaates binnen drei Monaten nach Einlangen aller Angaben zu übermitteln und gegenüber dem Finanzinstitut darüber binnen obiger Frist bescheidmäßig abzusprechen.
 (5) Jedes Finanzinstitut gemäß Abs. 1 mit Sitz in Österreich, das seine Tätigkeiten erstmals im Hoheitsgebiet eines anderen Mitgliedstaates im Rahmen des freien Dienstleistungsverkehrs ausüben möchte, hat dem Bundesminister für Finanzen diejenigen Tätigkeiten nach Z 2 bis 14 des Anhangs zur Richtlinie 89/646/EWG anzuzeigen, die es ausüben möchte.
 (6) Der Bundesminister für Finanzen hat die Anzeige nach Abs. 5 der zuständigen Behörde des Aufnahmemitgliedstaates binnen eines Monats nach deren Einlangen zu übermitteln.
-(7) Der Bundesminister für Finanzen hat der EFTA-Überwachungsbehörde und dem Ständigen Ausschuß der EFTA-Staaten Anzahl und Art jener Fälle mitzuteilen, in denen er die Übermittlung von Angaben gemäß Abs. 4 an die zuständige Behörde des Aufnahmemitgliedstaates verweigert hat.
+(7) Der Bundesminister für Finanzen hat der Europäischen Kommission Anzahl und Art jener Fälle mitzuteilen, in denen er die Übermittlung von Angaben gemäß Abs. 4 an die zuständige Behörde des Aufnahmemitgliedstaates verweigert hat.
 
 ## § 15
-<!-- {"label":"§ 15","id":"NOR12052380","since":"1994-01-01"} -->
+<!-- {"label":"§ 15","id":"NOR12054282","since":"1995-01-01","amended_by":"BGBl. Nr. 22/1995"} -->
 
 Aufsicht im Rahmen der Niederlassungs- und Dienstleistungsfreiheit
 § 15. (1) Verletzt ein Kreditinstitut, das seine Tätigkeiten in Österreich durch eine Zweigstelle oder im Wege des freien Dienstleistungsverkehrs erbringt, Bestimmungen der §§ 25, 31 bis 41, 66 bis 68, 74, 75, 93 Abs. 7, 94 und 95 Abs. 3 und 4 oder auf Grund dieser Bestimmungen erlassene Verordnungen oder Bescheide, so ist ihm, unbeschadet der Anwendung der §§ 96 bis 98 und 99 Z 7 vom Bundesminister für Finanzen aufzutragen, binnen drei Monaten den entsprechenden Zustand herzustellen. Kommt das Kreditinstitut der Aufforderung nicht nach, so hat der Bundesminister für Finanzen die zuständigen Behörden des Herkunftmitgliedstaates davon in Kenntnis zu setzen.
-(2) Verletzt das Kreditinstitut gemäß Abs. 1 trotz der vom Herkunftmitgliedstaat gesetzten oder zu setzenden Maßnahmen weiter die im Abs. 1 genannten Bestimmungen, so hat der Bundesminister für Finanzen unter gleichzeitiger Verständigung der zuständigen Behörden des Herkunftmitgliedstaates, der EFTA-Überwachungsbehörde und des Ständigen Ausschusses der EFTA-Staaten
+(2) Verletzt das Kreditinstitut gemäß Abs. 1 trotz der vom Herkunftmitgliedstaat gesetzten oder zu setzenden Maßnahmen weiter die im Abs. 1 genannten Bestimmungen, so hat der Bundesminister für Finanzen unter gleichzeitiger Verständigung der zuständigen Behörden des Herkunftmitgliedstaates und der Europäischen Kommission
 - 1. den verantwortlichen Leitern der Zweigstelle des Kreditinstitutes die Geschäftsführung ganz oder teilweise zu untersagen und/oder
 - 2. bei weiteren Verstößen die Aufnahme neuer Geschäftstätigkeiten in Österreich zu untersagen.
-(3) Bei dringender Gefahr für die Erfüllung der Verpflichtungen des Kreditinstitutes gemäß Abs. 1 gegenüber seinen Gläubigern, insbesondere für die Sicherheit der ihm anvertrauten Vermögenswerte, kann der Bundesminister für Finanzen zur Abwendung dieser Gefahr befristete Maßnahmen nach Abs. 2 Z 1 und 2 durch Bescheid unter gleichzeitiger Information der zuständigen Behörden des Herkunftmitgliedstaates, der EFTA-Überwachungsbehörde und des Ständigen Ausschusses der EFTA-Staaten anordnen, die spätestens 18 Monate nach Wirksamkeitsbeginn außer Kraft treten.
+(3) Bei dringender Gefahr für die Erfüllung der Verpflichtungen des Kreditinstitutes gemäß Abs. 1 gegenüber seinen Gläubigern, insbesondere für die Sicherheit der ihm anvertrauten Vermögenswerte, kann der Bundesminister für Finanzen zur Abwendung dieser Gefahr befristete Maßnahmen nach Abs. 2 Z 1 und 2 durch Bescheid unter gleichzeitiger Information der zuständigen Behörden des Herkunftmitgliedstaates und der Europäischen Kommission anordnen, die spätestens 18 Monate nach Wirksamkeitsbeginn außer Kraft treten.
 (4) Wird dem Kreditinstitut gemäß Abs. 1 die Zulassung entzogen, so hat ihm der Bundesminister für Finanzen unverzüglich die Aufnahme neuer Geschäftstätigkeiten zu untersagen. § 6 Abs. 4 und 5 sind anzuwenden.
 
 ## § 16
@@ -372,10 +380,10 @@ Aufsicht im Rahmen der Niederlassungs- und Dienstleistungsfreiheit
 (2) Wird einem österreichischen Kreditinstitut die Konzession entzogen, so hat der Bundesminister für Finanzen dies den zuständigen Behörden der Mitgliedstaaten, in denen es seine Tätigkeiten ausübt, unverzüglich schriftlich zur Kenntnis zu bringen.
 
 ## § 17
-<!-- {"label":"§ 17","id":"NOR12052382","since":"1994-01-01"} -->
+<!-- {"label":"§ 17","id":"NOR12054283","since":"1995-01-01","amended_by":"BGBl. Nr. 22/1995"} -->
 
 § 17. (1) Verletzt ein Finanzinstitut, das seine Tätigkeiten in Österreich durch eine Zweigstelle oder im Wege des freien Dienstleistungsverkehrs erbringt, Bestimmungen der §§ 33 bis 41, 74, 75 und 94 oder auf Grund dieser Bestimmungen erlassener Verordnungen oder Bescheide, so ist ihm, unbeschadet der Anwendung der §§ 96 und 99, vom Bundesminister für Finanzen unter Androhung einer Zwangsstrafe aufzutragen, binnen drei Monaten den entsprechenden Zustand herzustellen. Kommt das Finanzinstitut der Aufforderung nicht nach, so hat der Bundesminister für Finanzen die zuständigen Behörden des Herkunftmitgliedstaates davon in Kenntnis zu setzen.
-(2) Verletzt das Finanzinstitut gemäß Abs. 1 trotz der vom Herkunftmitgliedstaat gesetzten oder zu setzenden Maßnahmen weiter die im Abs. 1 genannten Bestimmungen, so hat der Bundesminister für Finanzen unter gleichzeitiger Verhängung der Zwangsstrafe sowie gleichzeitiger Verständigung der zuständigen Behörden des Herkunftmitgliedstaates, der EFTA-Überwachungsbehörde und des Ständigen Ausschusses der EFTA-Staaten
+(2) Verletzt das Finanzinstitut gemäß Abs. 1 trotz der vom Herkunftmitgliedstaat gesetzten oder zu setzenden Maßnahmen weiter die im Abs. 1 genannten Bestimmungen, so hat der Bundesminister für Finanzen unter gleichzeitiger Verhängung der Zwangsstrafe sowie gleichzeitiger Verständigung der zuständigen Behörden des Herkunftmitgliedstaates und der Europäischen Kommission
 - 1. den verantwortlichen Leitern der Zweigstelle des Finanzinstitutes die Geschäftsführung ganz oder teilweise zu untersagen und/oder
 - 2. bei weiteren Verstößen die Aufnahme neuer Geschäftstätigkeiten in Österreich zu untersagen.
 (3) Verliert das Finanzinstitut gemäß Abs. 1 die Berechtigung zur Ausübung seiner Tätigkeiten, so hat ihm der Bundesminister für Finanzen unverzüglich die Aufnahme neuer Geschäftstätigkeiten zu untersagen. § 6 Abs. 4 und 5 ist anzuwenden.
@@ -432,7 +440,7 @@ der Gerichtshof entscheidet im Verfahren außer Streitsachen.
 (3) Bewilligungen gemäß Abs. 1 Z 1 dürfen nur dann in das Firmenbuch eingetragen werden, wenn die entsprechenden rechtskräftigen Bescheide in Urschrift oder beglaubigter Abschrift (Kopie) vorliegen. Das zuständige Gericht hat Verfügungen und Beschlüsse über solche Firmenbucheintragungen auch dem Bundesministerium für Finanzen und der Oesterreichischen Nationalbank zuzustellen.
 
 ## § 22
-<!-- {"label":"§ 22","id":"NOR12052389","since":"1994-01-01"} -->
+<!-- {"label":"§ 22","id":"NOR12054284","since":"1995-01-01","amended_by":"BGBl. Nr. 22/1995"} -->
 
 **V. Ordnungsnormen**
 **Solvabilität**
@@ -445,7 +453,7 @@ der Gerichtshof entscheidet im Verfahren außer Streitsachen.
 - 1. Gewicht Null:
   - a) Kassenbestand in Schilling und in Valuten in frei konvertierbarer Fremdwährung, gemünzte Edelmetalle, soweit sie inländische oder ausländische gesetzliche Zahlungsmittel sind;
   - b) Forderungen an den Bund, die Länder, die Gemeinden und an Zentralregierungen sowie Zentralbanken der Zone A;
-hinsichtlich der Länder und Gemeinden hat der Bundesminister für Finanzen die EFTA-Überwachungsbehörde und den ständigen Ausschuß der EFTA-Staaten zu unterrichten;
+hinsichtlich der Länder und Gemeinden hat der Bundesminister für Finanzen die Europäische Kommission zu unterrichten;
   - c) Forderungen an die Europäischen Gemeinschaften;
   - d) Forderungen mit ausdrücklicher Haftung des Bundes, der Länder, der Gemeinden, der Zentralregierungen oder der Zentralbanken der Zone A;
   - e) Forderungen an Zentralregierungen und Zentralbanken der Zone B, die auf die nationale Währung des jeweiligen Kreditnehmers lauten und auch in dieser Währung refinanziert sind;
@@ -469,7 +477,7 @@ hinsichtlich der Länder und Gemeinden hat der Bundesminister für Finanzen die 
     - dd) Wertpapiere mit ausdrücklicher Haftung einer Gemeinde,
     - ee) Einlagen bei anderen Kreditinstituten der Zone A oder durch
     - ff) Einlagenzertifikate oder durch ähnliche Wertpapiere anderer Kreditinstitute der Zone A
-ausreichend besichert sind; der Bundesminister für Finanzen hat die EFTA-Überwachungsbehörde und den Ständigen Ausschuß der EFTA-Staaten über die für diese Regelung maßgeblichen Gründe zu unterrichten;
+ausreichend besichert sind; der Bundesminister für Finanzen hat die Europäische Kommission über die für diese Regelung maßgeblichen Gründe zu unterrichten;
   - h) Forderungen an Kreditinstitute der Zone A, sofern sie bei diesen nicht Eigenmittel darstellen;
   - i) Forderungen an Kreditinstitute der Zone B mit einer Laufzeit bis zu einem Jahr, ausgenommen Forderungen, die Eigenmittel dieser Kreditinstitute sind;
   - j) Aktivposten mit ausdrücklicher Haftung eines Kreditinstituts der Zone A;
@@ -483,8 +491,8 @@ ausreichend besichert sind; der Bundesminister für Finanzen hat die EFTA-Überw
   - b) jene Rechnungsabgrenzungsposten, für die das Kreditinstitut den Vertragspartner nicht bestimmen kann;
 - 4. Investmentfondsanteile, die Miteigentumsrechte vermitteln, können mit den anteiligen Werten aus der Risikogewichtung des Fondsvermögens angesetzt werden; sie können anteilig auch mit jenen Gewichten versehen werden, die sich aus der größtmöglichen Ausnutzung der gemäß Fondsbestimmungen zulässigen höchsten Risikokategorien ergeben;
 - 5. Aktivposten aus dem Leasinggeschäft sind mit dem Barwert der diskontierten Leasingforderungen anzusetzen und mit dem Gewicht des Leasingnehmers zu versehen;
-- 6. der Bundesminister für Finanzen kann durch Verordnung ein Gewicht von 10 vH für jene Forderungen an Kreditinstitute festlegen, die in Österreich auf den Interbankenmarkt und den Markt für öffentliche Anleihen spezialisiert sind, wenn diese Forderungen durch eine Verbindung von Aktivposten, die in Z 1 oder 2 genannt sind, ausreichend gesichert sind; hinsichtlich gleichartiger Forderungen an in Mitgliedstaaten zugelassene Kreditinstitute kann der Bundesminister für Finanzen die Verordnung erlassen, wenn eine Mitteilung der EFTA-Überwachungsbehörde oder des Ständigen Ausschusses der EFTA-Staaten an den Bundesminister für Finanzen vorliegt, wonach die zuständigen Behörden des Ursprungsmitgliedstaates das Vorliegen der zuvor genannten Voraussetzungen bestätigen; der Bundesminister für Finanzen hat die EFTA-Überwachungsbehörde und den Ständigen Ausschuß der EFTA-Staaten über die Erlassung der Verordnungen und die hiefür maßgeblichen Gründe zu unterrichten;
-- 7. der Bundesminister für Finanzen kann durch Verordnung ein Gewicht von 20 vH für jene Aktivposten festlegen, die durch Sicherheiten in Form von Wertpapieren der sonstigen Regionalregierungen oder sonstigen örtlichen Gebietskörperschaften der Zone A ausreichend gesichert sind, wenn dies im volkswirtschaftlichen Interesse an einem funktionsfähigen Bankwesen gelegen ist; der Bundesminister für Finanzen hat die EFTA-Überwachungsbehörde und den Ständigen Ausschuß der EFTA-Staaten über die Erlassung der Verordnung und die hiefür maßgeblichen Gründe zu unterrichten;
+- 6. der Bundesminister für Finanzen kann durch Verordnung ein Gewicht von 10 vH für jene Forderungen an Kreditinstitute festlegen, die in Österreich auf den Interbankenmarkt und den Markt für öffentliche Anleihen spezialisiert sind, wenn diese Forderungen durch eine Verbindung von Aktivposten, die in Z 1 oder 2 genannt sind, ausreichend gesichert sind; hinsichtlich gleichartiger Forderungen an in Mitgliedstaaten zugelassene Kreditinstitute kann der Bundesminister für Finanzen die Verordnung erlassen, wenn eine Mitteilung der Europäischen Kommission an den Bundesminister für Finanzen vorliegt, wonach die zuständigen Behörden des Ursprungsmitgliedstaates das Vorliegen der zuvor genannten Voraussetzungen bestätigen; der Bundesminister für Finanzen hat die Europäische Kommission über die Erlassung der Verordnungen und die hiefür maßgeblichen Gründe zu unterrichten;
+- 7. der Bundesminister für Finanzen kann durch Verordnung ein Gewicht von 20 vH für jene Aktivposten festlegen, die durch Sicherheiten in Form von Wertpapieren der sonstigen Regionalregierungen oder sonstigen örtlichen Gebietskörperschaften der Zone A ausreichend gesichert sind, wenn dies im volkswirtschaftlichen Interesse an einem funktionsfähigen Bankwesen gelegen ist; der Bundesminister für Finanzen hat die Europäische Kommission über die Erlassung der Verordnung und die hiefür maßgeblichen Gründe zu unterrichten;
 - 8. Optionsscheine, Optionsrechte und Gewinnansprüche aus der Marktwertbewertung besonderer außerbilanzmäßiger Finanzgeschäfte sind nicht als Aktivposten, sondern als besondere außerbilanzmäßige Finanzgeschäfte gemäß Abs. 5 und 6 zu gewichten.
 (4) Die außerbilanzmäßigen Geschäfte gemäß Anlage 1 sind zunächst mit folgenden Hundertsätzen zu multiplizieren:
 - 1. Posten mit hohem Kreditrisiko: 100 vH;
@@ -523,13 +531,13 @@ Bei Zinssatzverträgen kann entweder die Ursprungs- oder die Restlaufzeit gewäh
 (8) Werden Aktivposten, außerbilanzmäßige Geschäfte oder besondere außerbilanzmäßige Finanzgeschäfte auf Grund einer ausdrücklichen Haftung oder einer entsprechenden Sicherheit niedriger gewichtet, so gilt das niedrigere Gewicht nur für den Teil, der durch die Haftung oder die entsprechende Sicherheit im vollem Umfang gesichert ist.
 (9) Abweichend zu Abs. 3 können Forderungen an Regionalregierungen und örtliche Gebietskörperschaften der Mitgliedstaaten unter den Voraussetzungen der Z 1 und 2 mit 0 vH gewichtet werden. Dies gilt auch für außerbilanzmäßige Geschäfte, die für diese entstehen, sowie für Forderungen anderer und für zugunsten anderer entstandene außerbilanzmäßige Geschäfte, die durch die betreffenden Regionalregierungen und örtlichen Gebietskörperschaften garantiert werden:
 - 1. Ein Mitgliedstaat hat gemäß Art. 7 der Richtlinie 89/647/EWG ein Gewicht von 0 vH für die jeweilige eigene Regionalregierung oder örtliche Gebietskörperschaft festgelegt und
-- 2. der Ständige Ausschuß der EFTA-Staaten oder die EFTA-Überwachungsbehörde hat dies dem Bundesministerium für Finanzen mitgeteilt.
-(10) Der Bundesminister für Finanzen kann durch Verordnung nachfolgende Bestimmungen ändern, wenn dies auf Grund von inhaltlich ausreichend bestimmten Verpflichtungen der Republik Österreich, die sich aus dem EWR-Abkommen ergeben, erforderlich ist:
+- 2. die Europäische Kommission hat dies dem Bundesministerium für Finanzen mitgeteilt.
+(10) Der Bundesminister für Finanzen kann durch Verordnung nachfolgende Bestimmungen ändern, wenn dies auf Grund von inhaltlich ausreichend bestimmten Verpflichtungen der Republik Österreich, die sich aus dem Beitritt zur Europäischen Union ergeben, erforderlich ist:
 - 1. Die vorübergehende Herabsetzung des Hundertsatzes gemäß Abs. 1 oder der in Abs. 3 vorgesehenen Gewichte zur Berücksichtigung von besonderen Situationen;
 - 2. die Definition der Zone A (§ 2 Z 18);
 - 3. die Liste der multilateralen Entwicklungsbanken (Anlage 3);
 - 4. die Änderung der in Abs. 3 genannten Aktivposten zur Berücksichtigung der Entwicklungen auf den Finanzmärkten;
-- 5. die Liste, die Klassifizierung und die Bewertung der außerbilanzmäßigen Geschäfte (Anlage 1) sowie der besonderen außerbilanzmäßigen Finanzgeschäfte (Anlage 2); der Bundesminister für Finanzen wird die EFTA-Überwachungsbehörde und den Ständigen Ausschuß der EFTA-Staaten unterrichten, wenn in Anlage 1 ein neues außerbilanzmäßiges Geschäft aufgenommen wird.
+- 5. die Liste, die Klassifizierung und die Bewertung der außerbilanzmäßigen Geschäfte (Anlage 1) sowie der besonderen außerbilanzmäßigen Finanzgeschäfte (Anlage 2); der Bundesminister für Finanzen wird die Europäische Kommission unterrichten, wenn in Anlage 1 ein neues außerbilanzmäßiges Geschäft aufgenommen wird.
 
 ## § 23
 <!-- {"label":"§ 23","id":"NOR12052391","since":"1994-01-01"} -->
@@ -1391,7 +1399,7 @@ verlangen.
 (4) Der Bundesminister für Finanzen hat die für die Meldung maßgebende Gliederung der Kreditarten sowie Zeitpunkt, Umfang und Form der Meldungen durch Verordnung festzulegen; bei Erlassung dieser Verordnung hat er auf das volkswirtschaftliche Interesse an einem funktionsfähigen Bankwesen Bedacht zu nehmen.
 
 ## § 76
-<!-- {"label":"§ 76","id":"NOR12054378","since":"1994-12-31","amended_by":"BGBl. Nr. 22/1995"} -->
+<!-- {"label":"§ 76","id":"NOR12054285","since":"1995-01-01","amended_by":"BGBl. Nr. 22/1995"} -->
 
 **Staatskommissär**
 § 76. (1) Sofern gesetzlich nichts anderes bestimmt ist, hat der Bundesminister für Finanzen zur Ausübung seines Aufsichtsrechtes bei Kreditinstituten, deren Bilanzsumme 5 Milliarden Schilling übersteigt, einen Staatskommissär und dessen Stellvertreter zu bestellen. Sie sind in dieser Funktion den Weisungen des Bundesministers für Finanzen unterworfen.
