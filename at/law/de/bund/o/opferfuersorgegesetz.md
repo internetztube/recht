@@ -168,12 +168,11 @@ Haben beide Ehegatten (Lebensgefährten) Anspruch auf Unterhaltsrente, gebührt 
 (4) Der für das Kalenderjahr 1990 gemäß Abs. 1 festgesetzte Anpassungsfaktor ist um 0,01 zu erhöhen; die mit dem erhöhten Anpassungsfaktor vervielfachten Beträge sind mit Wirkung vom 1. Jänner 1991 und in der Folge mit Wirkung vom 1. Jänner eines jeden Jahres der Anpassung zugrunde zu legen.
 
 ## § 11b
-<!-- {"label":"§ 11b","id":"NOR12105938","since":"1992-01-01","amended_by":"BGBl. Nr. 687/1991"} -->
+<!-- {"label":"§ 11b","id":"NOR12105770","since":"1992-03-01","amended_by":"BGBl. Nr. 628/1991"} -->
 
-**Pfändung und Abtretung von Versorgungsleistungen.**
-§ 11b. (1) Die Ansprüche auf Geldleistungen nach diesem Bundesgesetz können, soweit im folgenden nichts anderes bestimmt wird, rechtswirksam nur zur Deckung von gesetzlichen Unterhaltsansprüchen gegen den Versorgungsberechtigten verpfändet oder gepfändet werden, und zwar mit der Beschränkung, daß der nach § 5 des Lohnpfändungsgesetzes 1955, BGBl. Nr. 51, nicht der Pfändung unterliegende Betrag, mindestens jedoch die Hälfte der Bezüge freibleiben muß. Die Hilflosenzulage (§ 11 Abs. 12), das Sterbegeld (§ 12a) und die gemäß § 2 Abs. 2 in sinngemäßer Anwendung der Bestimmungen des Kriegsopferversorgungsgesetzes 1957 zu leistende Pflege- oder Blindenzulage (§§ 18, 19 KOVG 1957), Blindenführzulage (§ 20 KOVG 1957), Zuschuß (§§ 14 und 46b KOVG 1957) sowie das Kleider- und Wäschepauschale (§ 20a KOVG 1957) können weder verpfändet noch gepfändet werden.
-(2) Die Anwendung der Bestimmungen des Abs. 1 kann durch ein zwischen dem Verpflichteten und dem Gläubiger getroffenes Übereinkommen weder ausgeschlossen noch begrenzt werden. Jede dieser Vorschrift widersprechende Verfügung durch Abtretung, Anweisung oder durch ein anderes Rechtsgeschäft ist ohne rechtliche Wirkung.
-(3) Der Versorgungsberechtigte kann bei Vorliegen berücksichtigungswürdiger Gründe seine Versorgungsgebühren für bestimmte Zeit ganz oder zum Teil abtreten. Es bedarf hiezu der Zustimmung des Landeshauptmannes, der vorher die Rentenkommission zu hören hat.
+**Pfändung, Verpfändung und Abtretung von Versorgungsleistungen**
+§ 11b. (1) Inwieweit Leistungsansprüche nach diesem Bundesgesetz pfändbar sind, wird durch die Exekutionsordnung, RGBl. Nr. 79/1896, geregelt.
+(2) Mit Zustimmung des Landeshauptmannes, der vorher die Rentenkommission zu hören hat, kann der Versorgungsberechtigte beim Vorliegen berücksichtigungswürdiger Gründe seine Versorgungsgebühren ganz oder zum Teil abtreten oder verpfänden. Die Zustimmung gilt als erteilt, wenn der Landeshauptmann binnen drei Monaten nicht abschlägig entschieden hat und dem Abtretungsbegehren entsprochen wurde.
 
 ## § 11c
 <!-- {"label":"§ 11c","id":"NOR12092779","since":"1981-01-01","amended_by":"BGBl. Nr. 582/1980"} -->
@@ -432,3 +431,19 @@ Bei Beziehern von Arbeitslosengeld muß der Anfallstag der Leistung vor dem 2. S
 (7) Der Abgeltungsbetrag beträgt 1 000 S und ist im Monat Jänner 1991 flüssigzumachen.
 (8) Die Abgeltungsbeträge für Bezieher von Leistungen nach dem Arbeitslosenversicherungsgesetz 1977 (AlVG) gelten als Aufwand gemäß § 60 AlVG und sind bei der Bemessung des Bundesbeitrages (§ 60 Abs. 3 AlVG) zu berücksichtigen. Die Abgeltungsbeträge für Bezieher von Sonderunterstützung gelten als Kosten gemäß § 12 des Sonderunterstützungsgesetzes. Art. II Abschnitt 5 AlVG ist nicht anzuwenden.
 (9) Ein schriftlicher Bescheid ist nur im Falle der Ablehnung und auch dann nur auf Begehren des Berechtigten zu erteilen.
+
+## Art. 34
+<!-- {"label":"Art. 34","id":"NOR12161544","since":"1992-03-01"} -->
+
+**Artikel XXXIV**
+**Schluß- und Übergangsbestimmungen**
+**(Anm.: aus BGBl. Nr. 628/1991, zu § 11b, BGBl. Nr. 183/1947)**
+(1) Dieses Bundesgesetz tritt mit 1. März 1992 in Kraft. Es ist auf Exekutionsverfahren anzuwenden, in denen der Exekutionsantrag nach dem 29. Februar 1992 bei Gericht eingelangt ist.
+(2) Für Leistungen, die am Tag des Inkrafttretens dieses Bundesgesetzes oder später fällig werden, gelten die neuen Vorschriften, auch wenn die Exekution bereits vor diesem Zeitpunkt beantragt wurde. Auf Antrag des betreibenden Gläubigers, des Verpflichteten oder des Drittschuldners hat das Exekutionsgericht die Exekutionsbewilligung entsprechend zu ändern.
+(3) Abs. 2 ist auch bei jeder Änderung durch Verordnung nach § 292g EO anzuwenden (Anm.: tritt mit Ablauf des 31. 12. 2003 außer Kraft, vgl. Art. III Z 4, BGBl. I Nr. 31/2003).
+(Anm.: Abs. 4 bis Abs. 10 betreffen die Exekutionsordnung)
+(Anm.: Abs. 11 und Abs. 12 betreffen die Konkursordnung, die Ausgleichsordnung und die Zivilprozeßordnung)
+(13) Soweit in anderen Bundesgesetzen und Verordnungen auf Bestimmungen verwiesen wird, die durch dieses Bundesgesetz geändert oder aufgehoben werden, erhält die Verweisung ihren Inhalt aus den entsprechenden Bestimmungen dieses Bundesgesetzes.
+(14) Soweit in diesem Bundesgesetz auf Bestimmungen anderer Bundesgesetze verwiesen wird, sind diese in ihrer jeweils geltenden Fassung anzuwenden.
+(15) Verordnungen nach diesem Bundesgesetz können bereits ab dem auf seine Kundmachung folgenden Tag erlassen werden. Sie dürfen jedoch frühestens mit diesem Bundesgesetz in Kraft treten.
+(Anm.: Abs. 16 Außerkrafttretensbestimmung zur Exekutionsordnung)
