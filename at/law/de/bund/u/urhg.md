@@ -127,12 +127,12 @@ Vervielfältigungsrecht.
 (4) Bei Plänen und Entwürfen zu Werken der bildenden Künste umfaßt das Vervielfältigungsrecht auch das ausschließliche Recht, das Werk danach auszuführen.
 
 ## § 16
-<!-- {"label":"§ 16","id":"NOR12038392","since":"1996-04-01","amended_by":"BGBl. Nr. 151/1996"} -->
+<!-- {"label":"§ 16","id":"NOR40012102","since":"2000-10-26","amended_by":"BGBl. I Nr. 110/2000"} -->
 
 Verbreitungsrecht.
 § 16. (1) Der Urheber hat das ausschließliche Recht, Werkstücke zu verbreiten. Kraft dieses Rechtes dürfen Werkstücke ohne seine Einwilligung weder feilgehalten noch auf eine Art, die das Werk der Öffentlichkeit zugänglich macht, in Verkehr gebracht werden.
 (2) Solange ein Werk nicht veröffentlicht ist, umfaßt das Verbreitungsrecht auch das ausschließliche Recht, das Werk durch öffentliches Anschlagen, Auflegen, Aushängen, Ausstellen oder durch eine ähnliche Verwendung von Werkstücken der Öffentlichkeit zugänglich zu machen.
-(3) Dem Verbreitungsrecht unterliegen - vorbehaltlich der §§ 16a und 16b - Werkstücke nicht, die mit Einwilligung des Berechtigten durch Übertragung des Eigentums in Verkehr gebracht worden sind; ist aber die Einwilligung nur für ein bestimmtes Gebiet erteilt worden, so bleibt das Recht, die dort in Verkehr gebrachten Werkstücke außerhalb dieses Gebietes zu verbreiten, unberührt; diese Ausnahme gilt nicht für Werkstücke, die in einem Mitgliedstaat der Europäischen Wirtschaftsgemeinschaft oder der Europäischen Freihandelsassoziation mit Einwilligung des Berechtigten in Verkehr gebracht worden sind.
+(3) Dem Verbreitungsrecht unterliegen - vorbehaltlich des § 16a - Werkstücke nicht, die mit Einwilligung des Berechtigten durch Übertragung des Eigentums in Verkehr gebracht worden sind; ist aber die Einwilligung nur für ein bestimmtes Gebiet erteilt worden, so bleibt das Recht, die dort in Verkehr gebrachten Werkstücke außerhalb dieses Gebietes zu verbreiten, unberührt; diese Ausnahme gilt nicht für Werkstücke, die in einem Mitgliedstaat der Europäischen Wirtschaftsgemeinschaft oder der Europäischen Freihandelsassoziation mit Einwilligung des Berechtigten in Verkehr gebracht worden sind.
 (4) Dem an einem Werke der bildenden Künste bestehenden Verbreitungsrecht unterliegen Werkstücke nicht, die Zugehör einer unbeweglichen Sache sind.
 (5) Wo sich dieses Gesetz des Ausdrucks "ein Werk verbreiten" bedient, ist darunter nur die nach den Absätzen 1 bis 3 dem Urheber vorbehalten Verbreitung von Werkstücken zu verstehen.
 
@@ -147,14 +147,6 @@ Verbreitungsrecht.
 - 1. für das Vermieten und Verleihen zum Zweck der Rundfunksendung (§ 17) sowie des öffentlichen Vortrags und der öffentlichen Aufführung und Vorführung (§ 18),
 - 2. für Werke der angewandten Kunst (des Kunstgewerbes).
 (5) Gestattet ein Werknutzungsberechtigter oder der nach § 38 Abs. 1 berechtigte Filmhersteller gegen Entgelt anderen das Vermieten oder Verleihen von Werkstücken, so hat der Urheber gegen den Werknutzungsberechtigten beziehungsweise den Filmhersteller einen unverzichtbaren Anspruch auf einen angemessenen Anteil an diesem Entgelt. Steht der Vergütungsanspruch für das Verleihen von Werkstücken nach dem Gesetz oder auf Grund eines Vertrages einem anderen zu, so hat der Urheber einen unverzichtbaren Anspruch auf einen angemessenen Anteil an der Vergütung.
-
-## § 16b
-<!-- {"label":"§ 16b","id":"NOR12038393","since":"1996-04-01"} -->
-
-Ausstellen
-§ 16b. (1) § 16 Abs. 2 und 3 gilt für das öffentliche Ausstellen von Werkstücken mit der Maßgabe, daß der Urheber einen Anspruch auf angemessene Vergütung hat, wenn Werkstücke der bildenden Künste zu Erwerbszwecken entgeltlich ausgestellt werden. Solche Ansprüche können nur von Verwertungsgesellschaften geltend gemacht werden.
-§ 16a Abs. 5 gilt sinngemäß.
-(2) Abs. 1 gilt nicht für Werke der angewandten Kunst (des Kunstgewerbes).
 
 ## § 17
 <!-- {"label":"§ 17","id":"NOR12024418","since":"1980-07-23","amended_by":"BGBl. Nr. 321/1980"} -->
@@ -802,7 +794,7 @@ Ausnahmen.
 (2) Derart hergestellte Laufbilder (kinematographische Erzeugnisse) unterliegen, unbeschadet der urheberrechtlichen Vorschriften zum Schutze von Filmwerken, den für Lichtbilder geltenden Vorschriften.
 
 ## § 74
-<!-- {"label":"§ 74","id":"NOR12038420","since":"1996-04-01","amended_by":"BGBl. Nr. 151/1996"} -->
+<!-- {"label":"§ 74","id":"NOR40012103","since":"2000-10-26","amended_by":"BGBl. I Nr. 110/2000"} -->
 
 Schutzrecht.
 § 74. (1) Wer ein Lichtbild aufnimmt (Hersteller), hat mit den vom Gesetz bestimmten Beschränkungen das ausschließliche Recht, das Lichtbild zu vervielfältigen, zu verbreiten, durch optische Einrichtungen öffentlich vorzuführen und durch Rundfunk zu senden. Bei gewerbsmäßig hergestellten Lichtbildern gilt der Inhaber des Unternehmens als Hersteller.
@@ -811,7 +803,7 @@ Schutzrecht.
 (4) Bei den mit einer Herstellerbezeichnung versehenen Vervielfältigungsstücken darf auch die Gegenstandsbezeichnung von der vom Hersteller angegebenen nur so weit abweichen, als es der Übung des redlichen Verkehrs entspricht.
 (5) Nach dem Tode des Herstellers kommt der ihm durch die Absätze 3 und 4 gewährte Schutz den Personen zu, auf die die Verwertungsrechte übergehen. Werden die Verwertungsrechte auf einen anderen übertragen, so kann dem Erwerber auch das Recht eingeräumt werden, sich als Hersteller des Lichtbildes zu bezeichnen. In diesem Falle gilt der Erwerber fortan als Hersteller und genießt, wenn er als solcher auf den Lichtbildstücken genannt ist, auch Schutz nach den Vorschriften der Absätze 3 und 4.
 (6) Das Schutzrecht an Lichtbildern erlischt fünfzig Jahre nach der Aufnahme, wenn aber das Lichtbild vor dem Ablauf dieser Frist veröffentlicht wird, fünfzig Jahre nach der Veröffentlichung. Die Fristen sind nach § 64 zu berechnen.
-(7) Die §§ 5, 7 bis 9, 11 bis 13, 14 Abs. 2, § 15 Abs. 1, §§ 16, 16a, 16b, 17, 17a, 17b, 18 Abs. 3, § 23 Abs. 2 und 4, §§ 24, 25 Abs. 2 bis 6, §§ 26, 27 Abs. 1, 3, 4 und 5, § 31 Abs. 1, § 32 Abs. 1, § 33 Abs. 2, §§ 36, 37, 41, 42, 42a, 42b, 42c, 54 Abs. 1 Z 3, 3a und 4 und Abs. 2, §§ 56, 56a, 56b, 59a und 59b gelten für Lichtbilder, die §§ 56c und 56d für kinematographische Erzeugnisse entsprechend; § 42a zweiter Satz Z 1 gilt jedoch nicht für die Vervielfältigung von gewerbsmäßig hergestellten Lichtbildern nach einer Vorlage, die in einem photographischen Verfahren hergestellt worden ist.
+(7) Die §§ 5, 7 bis 9, 11 bis 13, 14 Abs. 2, § 15 Abs. 1, §§ 16, 16a, 17, 17a, 17b, 18 Abs. 3, § 23 Abs. 2 und 4, §§ 24, 25 Abs. 2 bis 6, §§ 26, 27 Abs. 1, 3, 4 und 5, § 31 Abs. 1, § 32 Abs. 1, § 33 Abs. 2, §§ 36, 37, 41, 42, 42a, 42b, 42c, 54 Abs. 1 Z 3, 3a und 4 und Abs. 2, §§ 56, 56a, 56b, 59a und 59b gelten für Lichtbilder, die §§ 56c und 56d für kinematographische Erzeugnisse entsprechend; § 42a zweiter Satz Z 1 gilt jedoch nicht für die Vervielfältigung von gewerbsmäßig hergestellten Lichtbildern nach einer Vorlage, die in einem photographischen Verfahren hergestellt worden ist.
 
 ## § 75
 <!-- {"label":"§ 75","id":"NOR12024481","since":"1936-07-01"} -->
