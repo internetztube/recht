@@ -472,10 +472,10 @@ auf unentgeltliche Verpflegung. Er ist verpflichtet, an dieser Verpflegung teilz
 - 1b. bei Beendigung des Grundlehrganges die Rückreise auf der in Z 1a genannten Strecke,
 - 2. bei Beendigung des Zivildienstes die Rückreise auf der in Z 1 genannten Strecke,
 - 3. die bei Antritt und Beendigung einer Dienstfreistellung nach § 23a notwendige Hin- und Rückreise auf der in Z 1 genannten Strecke,
-- 4. die Hin- und Rückreise zweimal im Monat während des Grundzivildienstes auf der in Z 1 genannten Strecke, insoweit im selben Monat nicht Z 2 oder Z 3 anzuwenden ist und sofern es die jeweiligen Erfordernisse des Zivildienstes sonst zulassen, daß der Zivildienstleistende seine Einrichtung verläßt,
+- 4. vier Fahrten im Monat während des Grundzivildienstes in beliebiger Richtung auf der in Z 1 genannten Strecke, soweit im selben Monat nicht Z 2 oder Z 3 anzuwenden ist und sofern es die jeweiligen Erfordernisse des Zivildienstes sonst zulassen, daß der Zivildienstleistende seine Einrichtung verläßt,
 - 5. bei Versetzung nach § 18 die Reise von der bisherigen Einrichtung zur neuen Einrichtung,
-- 6. die täglichen Fahrten zwischen der Unterkunft (Wohnung) im Dienstort und der Einrichtung (Dienstverrichtungsstelle), soweit diese Wegstrecke mehr als zwei Kilometer beträgt,
-- 7. die täglichen Fahrten nach § 27 Abs. 3,
+- 6. die täglichen Fahrten zwischen der Unterkunft (Wohnung) im Dienstort und der Einrichtung (Dienstverrichtungsstelle),
+- 7. die täglichen Fahrten nach § 27 Abs. 2,
 - 8. Reisen im Auftrag der Einrichtung.
 (2) Notwendige Fahrtkosten im Sinne des Abs. 1 sind jene Kosten, die bei Benützung eines Massenbeförderungsmittels unter Bedachtnahme auf die den Zivildienstpflichtigen zumutbare sowie den dienstlichen Erfordernissen entsprechende Fahrtdauer den geringsten Aufwand verursachen. § 6 der Reisegebührenvorschrift 1955 ist sinngemäß anzuwenden.
 (3) Der Bundesminister für Inneres kann für die nach Abs. 1 Z 6 und 7 gebührenden Vergütungen nach Anhörung des Zivildienstrates durch Verordnung Pauschalsätze und den Auszahlungstermin festlegen. Bei Festsetzung dieser Vergütungen ist auf Abs. 2 Bedacht zu nehmen.
