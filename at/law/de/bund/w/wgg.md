@@ -83,7 +83,7 @@ so gelten – frühestens mit Wirkung ab 1. Jänner 1994 – die Bestimmungen di
 (3) Die Übertragung von Geschäftsanteilen an einer Gesellschaft mit beschränkter Haftung oder die Übertragung von Aktien muß an die Zustimmung des Aufsichtsrates gebunden sein.
 
 ## Art. 1 § 7
-<!-- {"label":"Art. 1 § 7","id":"NOR40008341","since":"2000-07-01","amended_by":"BGBl. I Nr. 36/2000"} -->
+<!-- {"label":"Art. 1 § 7","id":"NOR40013776","since":"2001-01-01","amended_by":"BGBl. I Nr. 142/2000"} -->
 
 **Geschäftskreis**
 § 7. (1) Die Bauvereinigung hat sich nach ihrem Genossenschaftsvertrag (Gesellschaftsvertrag, Satzung) und tatsächlich mit der Errichtung und Verwaltung von Wohnungen mit einer Nutzfläche von höchstens 150 m2 mit normaler Ausstattung, von Eigenheimen mit höchstens zwei Wohnungen dieser Art und von Heimen sowie mit Sanierungen größeren Umfanges im Inland zu befassen und ihr Eigenkapital vornehmlich für diese Zwecke einzusetzen. Diesfalls wird die Bauvereinigung im eigenen Namen und auf eigene Rechnung tätig. Mit der Errichtung und Verwaltung zusammenhängende Geschäfte und Tätigkeiten können auch für andere gemeinnützige Bauvereinigungen vorgenommen werden. Die Verwaltung schließt alle Maßnahmen der Gebäudebewirtschaftung, insbesondere die Instandhaltung und Instandsetzung samt der Errichtung von Hauswerkstätten zur Durchführung kleinerer Instandhaltungs- und Instandsetzungsarbeiten im Umfang des nötigen Bedarfs sowie die Verbesserung mit ein.
@@ -97,6 +97,7 @@ so gelten – frühestens mit Wirkung ab 1. Jänner 1994 – die Bestimmungen di
 - 4b. die Verwaltung von Baulichkeiten, die im Miteigentum der verwaltenden Bauvereinigung stehen oder an denen sie eine Sanierung größeren Umfanges durchgeführt hat oder deren Errichtung aus öffentlichen Mitteln gefördert wurde;
 - 5. die Übernahme von aus öffentlichen Mitteln geförderten Aufgaben der Wohnhaussanierung, von Maßnahmen der Stadt- oder Dorferneuerung insbesondere im Rahmen von Stadt- oder Dorferneuerungsplänen von Gemeinden und von Assanierungen und Aufgaben nach dem Stadterneuerungsgesetz BGBl. Nr. 287/1974;
 - 6. alle Rechtsgeschäfte, die mit der Errichtung, Erwerbung, Finanzierung und Überlassung ihrer Bauten und Anlagen in dem üblichen Rahmen ordnungsmäßiger Wohnungswirtschaft zusammenhängen, insbesondere den Erwerb, die Belastung und Übertragung von Grundstücken und Baurechten oder die Einräumung des Wohnungseigentums und die Aufnahme von Zwischenkrediten und Baudarlehen;
+- 6a. alle Rechtsgeschäfte, die – unter Bedachtnahme auf die Grundsätze des § 23 – mit der nachträglichen Übertragung des Eigentums (Miteigentums) an ihren Bauten und Anlagen zusammenhängen, bei Wohnungen und Geschäftsräumen jedoch nur nach vorheriger Einladung der Mieter oder sonstigen Nutzungsberechtigten zu einer Antragstellung gemäß § 15c;
 - 7. die Entgegennahme von Geldern von Genossenschaftern, Gesellschaftern und Aktionären auch in Form von Darlehen, Einlagen und dergleichen;
 - 8. den Erwerb von Baustoffen und Ausstattungsgegenständen, die zur Errichtung von Baulichkeiten gemäß Abs. 1 und den Z. 1 und 2 dieses Absatzes oder zur Instandhaltung, Instandsetzung und Verbesserung von verwalteten Baulichkeiten bestimmt sind;
 - 9. die Beteiligung an gemeinnützigen Bauvereinigungen sowie die Mitgliedschaft bei nicht auf Gewinn ausgerichteten Vereinen, deren Tätigkeit die Förderung des Wohnungs- und Siedlungswesens zum Ziel hat.
@@ -107,6 +108,12 @@ so gelten – frühestens mit Wirkung ab 1. Jänner 1994 – die Bestimmungen di
 - 2. die Unternehmung in der Rechtsform einer Kapitalgesellschaft errichtet ist und
 - 3. das Kapital der Bauvereinigung durch die Beteiligung nicht übermäßig gebunden wird.
 (4a) Im Zusammenhang mit der Gebäudebewirtschaftung (Abs. 1 vierter Satz) erbrachte wohnungsbezogene Dienstleistungen, die vorwiegend den Bewohnern der von der Bauvereinigung verwalteten Wohnungen dienen, bedürfen nicht der Zustimmung der Landesregierung.
+(4b) Die Beteiligung einer Bauvereinigung an anderen als den in Abs. 3 Z 9 und 10 angeführten Unternehmungen bedarf nicht der Zustimmung der Landesregierung, wenn
+- 1. die Unternehmung in der Rechtsform einer Gesellschaft mit beschränkter Haftung errichtet ist,
+- 2. die Gesellschaft ihren Geschäftskreis auf Tätigkeiten im Sinne der Abs. 1 bis 3 und 4a beschränkt,
+- 3. die Mehrheit der Anteile im Eigentum der Bauvereinigung oder anderer Bauvereinigungen stehen und
+- 4. das Kapital der Bauvereinigung durch die Beteiligung nicht übermäßig gebunden wird.
+Die Gesellschaft gilt diesfalls als Unternehmen im Sinne des § 1 Abs. 2 des Genossenschaftsrevisionsgesetzes 1997 der beteiligten Bauvereinigung(en).
 (5) Hat eine Bauvereinigung Wohnungen im eigenen Namen tatsächlich errichtet und muß sie diese Tätigkeit später wegen Fehlens der wirtschaftlichen Voraussetzungen (Wohnungsbedarf oder Finanzierungsmöglichkeit) zeitweise einstellen, so hat sie bei der Landesregierung einen Antrag auf Bewilligung der Unterbrechung der Bautätigkeit einzubringen. Die Landesregierung kann nach Anhörung der nach dem Sitz der Bauvereinigung zuständigen Finanzlandesdirektion einen Zeitraum von höchstens fünf Jahren festlegen, innerhalb dessen die Bautätigkeit unterbrochen werden darf.
 (6) Verfügt eine Bauvereinigung über Eigenkapital, das nicht zur Deckung langfristiger Vermögensbestände oder der vorausschauenden Sicherung des laufenden Geschäftsbetriebes und sich daraus ergebender Finanzierungserfordernisse verwendet wurde, so hat sie dieses Eigenkapital (Reservekapital) innerhalb der folgenden fünf Geschäftsjahre für Geschäfte im Sinne der Abs. 1 bis 3 zu verwenden. In diesen Zeitraum werden Geschäftsjahre, für die im Sinne des Abs. 5 von der Landesregierung festgelegt wurde, daß die Bautätigkeit unterbrochen werden darf, nicht eingerechnet.
 (7) Verbindlichkeiten der Bauvereinigung, die der langfristigen Finanzierung von Baulichkeiten dienen und dem Entgelt für die Überlassung des Gebrauchs (§ 14 Abs. 1 Z 1 und 2) oder dem Preis für die Übertragung ins Eigentum (§§ 15 und 15a) von Wohnungen und Geschäftsräumen zugrunde liegen, sind bei der Errechnung der fiktiven Schuldentilgungsdauer gemäß § 24 Abs. 1 des Unternehmensreorganisationsgesetzes, BGBl. I Nr. 114/1997, in dem Ausmaß zu berücksichtigen, das dem Ausfallsrisiko an Mieten, Nutzungsentgelten oder Kaufpreiszahlungen entspricht.
@@ -149,10 +156,10 @@ dürfen, bei sonstiger Rechtsunwirksamkeit, nur abgeschlossen werden, wenn der A
 (4) In Anwendung der vorstehenden Absätze sind einer natürlichen Person gemäß §9 Abs.1 ihr Ehegatte sowie mit ihr in gerader Linie oder im zweiten Grad der Seitenlinie Verwandte oder in gerader Linie Verschwägerte sowie Personen gleichzuhalten, die zu ihr im Verhältnis der Wahlkindschaft stehen oder mit ihr in einer in wirtschaftlicher Hinsicht gleich einer Ehe eingerichteten Haushaltsgemeinschaft leben.
 
 ## Art. 1 § 9b
-<!-- {"label":"Art. 1 § 9b","id":"NOR12154526","since":"1994-01-01","amended_by":"BGBl. Nr. 800/1993"} -->
+<!-- {"label":"Art. 1 § 9b","id":"NOR40013777","since":"2001-01-01","amended_by":"BGBl. I Nr. 142/2000"} -->
 
 **Ausnahmeregelung**
-§ 9b. Die Bestimmungen der §§ 9 und 9a gelten nicht für Bauvereinigungen von Unternehmen im Sinne des § 9 Abs. 1, die ihre Tätigkeit auf die Errichtung von Wohnungen für Dienstnehmer des eigenen Unternehmens beschränken. Gemeinnützige Bauvereinigungen, Gebietskörperschaften und juristische Personen, deren sich Gebietskörperschaften zur Verwaltung ihrer Beteiligungen bedienen, zählen nicht zum Personenkreis gemäß § 9 Abs. 1.
+§ 9b. Die Bestimmungen der §§ 9 und 9a gelten nicht für Bauvereinigungen von Unternehmen im Sinne des § 9 Abs. 1, die ihre Tätigkeit auf die Errichtung von Wohnungen für Dienstnehmer des eigenen Unternehmens beschränken. Gemeinnützige Bauvereinigungen und deren Gesellschaften gemäß § 7 Abs. 4b, Gebietskörperschaften und juristische Personen, deren sich Gebietskörperschaften zur Verwaltung ihrer Beteiligungen bedienen, zählen nicht zum Personenkreis gemäß § 9 Abs. 1.
 
 ## Art. 1 § 10
 <!-- {"label":"Art. 1 § 10","id":"NOR12159391","since":"1999-09-01","amended_by":"BGBl. I Nr. 147/1999"} -->
@@ -431,7 +438,7 @@ Grundkosten neben dem Entgelt
 (3) Der Bundesminister für wirtschaftliche Angelegenheiten kann durch Verordnung ÖNORMEN bezeichnen, die in besonderem Maß geeignet sind, das Vorliegen der Voraussetzungen für eine ordnungsgemäße Abrechnung nach Abs. 1 festzustellen.
 
 ## Art. 1 § 20
-<!-- {"label":"Art. 1 § 20","id":"NOR12159404","since":"1999-09-01","amended_by":"BGBl. I Nr. 147/1999"} -->
+<!-- {"label":"Art. 1 § 20","id":"NOR40013779","since":"2001-01-01","amended_by":"BGBl. I Nr. 142/2000"} -->
 
 **Anwendung mietrechtlicher Bestimmungen**
 § 20. (1) Für die Überlassung des Gebrauches einer Wohnung oder eines Geschäftsraumes aus dem Titel eines Miet- oder sonstigen Nutzungsvertrages in einer Baulichkeit, die von einer Bauvereinigung im eigenen Namen errichtet worden ist oder auf die die Voraussetzungen des § 20a zutreffen, wird folgendes bestimmt:
@@ -439,7 +446,10 @@ Grundkosten neben dem Entgelt
   - a) gelten die §§ 3 bis 6, § 10, § 13 Abs. 3 zweiter Satz, die §§ 15 bis 18b, § 18c Abs. 1, 3 und 4, §§ 19 und 20, § 21 Abs. 1 Z 7 und Abs. 6, § 22 sowie die Verteilungsgrundsätze des § 24 Abs. 1 und die §§ 43, 45 und 47 des Mietrechtsgesetzes nicht; dessen §§ 37 bis 40 nur nach Maßgabe des § 22 dieses Bundesgesetzes;
   - b) sind § 2 und die §§ 7 bis 9 sowie die §§ 11 bis 14, ausgenommen § 13 Abs. 3 zweiter Satz, § 18c Abs. 2, § 21 – ausgenommen dessen Abs. 1 Z 7 und Abs. 6 – und die §§ 23 und 24 – ausgenommen die Verteilungsgrundsätze des Abs. 1 –, die §§ 25 bis 42a, 46 – dessen Abs. 2 jedoch nach Maßgabe der §§ 13 Abs. 4 und 6 und 39 Abs. 18 Z 2 dieses Bundesgesetzes – und 46a bis 46c, 49a und 52a des Mietrechtsgesetzes auf die Überlassung des Gebrauches einer Wohnung oder eines Geschäftsraumes aus dem Titel eines Miet- oder sonstigen Nutzungsvertrages auch in den Fällen anzuwenden, in denen § 1 des Mietrechtsgesetzes anderes bestimmt.
 - 2. Z 1 gilt auch, wenn aus Anlaß der Errichtung neben der Überlassung des Gebrauches von Wohnungen oder Geschäftsräumen aus dem Titel eines Miet- oder sonstigen Nutzungsvertrages an Wohnungen oder Geschäftsräumen, an Einstellplätzen oder an Garagen Wohnungseigentum eingeräumt oder später ein bestehendes Miet- oder Nutzungsverhältnis zugunsten des bisherigen Mieters oder sonstigen Nutzungsberechtigten in Wohnungseigentum umgewandelt wird; für einen Mieter eines so im Wohnungseigentum stehenden Miet- oder Nutzungsgegenstandes gelten nach Wohnungseigentumsbegründung die Bestimmungen des Mietrechtsgesetzes nach Maßgabe dessen § 1 Abs. 1, 2 und 4.
-- 3. Wenn nach der Errichtung der Baulichkeit das Eigentum (Baurecht) aber an einen Erwerber übergeht, der keine gemeinnützige Bauvereinigung ist, sind die Bestimmungen der §§ 13 bis 22 und § 39 Abs. 8 bis 13 und 18 dieses Bundesgesetzes weiterhin sinngemäß anzuwenden.
+- 3. Wenn nach der Errichtung der Baulichkeit
+  - a) das Eigentum (Baurecht) an einen Erwerber übergeht, der keine gemeinnützige Bauvereinigung ist oder
+  - b) die Bauvereinigung die Gemeinnützigkeit verliert,
+sind die Bestimmungen der §§ 13 bis 22 und § 39 Abs. 8 bis 13, 18, 19, 21 und 24 bis 27 dieses Bundesgesetzes weiterhin sinngemäß anzuwenden.
 - 4. Der Artikel IV des 2. Wohnrechtsänderungsgesetzes ist sinngemäß anzuwenden.
 (2) Als weitere, die Bauvereinigung zur Kündigung berechtigende wichtige Gründe im Sinne des § 30 des Mietrechtsgesetzes sind anzusehen:
 - 1. ab 1. Jänner 1989, wenn für das Miet- oder sonstige Nutzungsverhältnis gemäß § 1 Abs. 2 Z 2 des Mietrechtsgesetzes auch seit dem 1. Jänner 1986 nicht dessen §§ 30 bis 36, wohl aber die §§ 19 bis 23 des Mietengesetzes anzuwenden waren, und sich der Mieter oder sonstige Nutzungsberechtigte weigert, der Erhöhung des Entgelts für die Überlassung des Gebrauches seines Miet- oder Nutzungsgegenstandes auf den Betrag zuzustimmen, der nach den Vorschriften dieses Bundesgesetzes zu entrichten wäre;
@@ -675,7 +685,7 @@ Grundkosten neben dem Entgelt
 (2) Neben der Strafe kann angeordnet werden, daß das Straferkenntnis innerhalb bestimmter Frist auf Kosten des Verpflichteten zu veröffentlichen ist. Die Veröffentlichung umfaßt den Spruch des Straferkenntnisses. Wenn besondere Umstände dafür sprechen, kann auch die Veröffentlichung der Begründung des Straferkenntnisses, allenfalls auch des Tatbestandes angeordnet werden. Die Art der Veröffentlichung ist in dem Straferkenntnis zu bestimmen.
 
 ## Art. 1 § 39
-<!-- {"label":"Art. 1 § 39","id":"NOR40043766","since":"2000-07-01","amended_by":"BGBl. I Nr. 63/2003"} -->
+<!-- {"label":"Art. 1 § 39","id":"NOR40043767","since":"2001-01-01","amended_by":"BGBl. I Nr. 63/2003"} -->
 
 **Übergangsbestimmungen**
 § 39. (1) Bauvereinigungen, die im Zeitpunkt des Inkrafttretens dieses Bundesgesetzes auf Grund der Bestimmungen des Gesetzes über die Gemeinnützigkeit im Wohnungswesen vom 29. Feber 1940, deutsches RGBl. I S. 438, und der Verordnung zur Durchführung des Gesetzes über die Gemeinnützigkeit im Wohnungswesen vom 23. Juli 1940, deutsches RGBl. I S. 1012, als gemeinnützige Wohnungsunternehmen anerkannt sind, gelten unter Wahrung ihres örtlichen Geschäftsbereiches als auf Grund dieses Bundesgesetzes als gemeinnützig anerkannte Bauvereinigungen. Auf solche Bauvereinigungen finden die Bestimmungen dieses Bundesgesetzes mit Ausnahme der in § 6 Abs. 1 enthaltenen Regelung über die Mindestanzahl der Genossenschafter Anwendung.
