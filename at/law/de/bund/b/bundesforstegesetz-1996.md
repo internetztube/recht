@@ -29,15 +29,18 @@ wobei in diesen Angelegenheiten dem in § 10 Abs. 2 Z 2 genannten Mitglied des A
 (6) Soweit eine Verordnung nach Abs. 2 erster Satz militärisch genutzte Liegenschaften, insbesondere ständige Übungsflächen, militärische Munitionslager, militärische Befestigungsanlagen oder militärische Anlagen für Zwecke der Luftraumüberwachung, erfaßt, dürfen diese Liegenschaften ihrem Verwendungszweck nicht entzogen werden.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR12088377","since":"1996-12-31"} -->
+<!-- {"label":"§ 2","id":"NOR40059361","since":"2005-01-01","amended_by":"BGBl. I Nr. 136/2004"} -->
 
 **Österreichische Bundesforste AG**
 § 2. (1) Zur Fortführung des Betriebes „Österreichische Bundesforste“ wird eine Aktiengesellschaft mit dem Firmenwortlaut „Österreichische Bundesforste AG“ errichtet. Die Gesellschaft entsteht in Abweichung von und unter Ausschluß der Wirkung des § 34 Aktiengesetz mit 1. Jänner 1997. Die Gesellschaft ist unverzüglich vom Vorstand zur Eintragung in das Firmenbuch anzumelden. Soweit in diesem Gesetz die gemäß § 17 Aktiengesetz geforderten Angaben nicht enthalten sind, sind diese in die Satzung der Gesellschaft aufzunehmen.
 (2) Der Wirtschaftskörper „Österreichische Bundesforste“ geht mit dem gesamten ihm zuzurechnenden Vermögen, Rechten, Pflichten, Schulden und sonstigen Lasten, insbesondere auch aus mit dem Wirtschaftskörper „Österreichische Bundesforste“ abgeschlossenen Verwaltungsübereinkommen, einschließlich der Pensionsanwartschaften und Pensionsverpflichtungen als Sacheinlage mit 1. Jänner 1997 kraft Gesamtrechtsnachfolge auf die Gesellschaft über, die Liegenschaften jedoch nur, soweit sie in der Anlage angeführt sind. Die Gesamtrechtsnachfolge mit 1. Jänner 1997 gilt auch hinsichtlich des Abgabenrechts.
+(2a) Die Pensionsanwartschaften und Pensionsverpflichtungen im Sinne des Abs. 2 werden gemäß § 13 Abs. 1a vom Bund fortgesetzt.
+(2b) Die Gesellschaft hat dem Bund für die von ihm gemäß § 13 Abs. 1a übernommenen Verpflichtungen und die damit verbundenen administrativen Aufwendungen den Betrag von 100 Millionen Euro bis zum 31. März 2005 zu leisten.
+(2c) Wenn ein Arbeitnehmer im Sinne des § 13 Abs. 1 Zuschüsse gemäß Abschnitt XI des Pensionsgesetzes 1965, die ihm erstmals nach dem 31. Dezember 2004 gebühren, in Anspruch nimmt, hat die Gesellschaft innerhalb eines Monats nach erfolgter Verständigung über die Geltendmachung des Anspruchs auf Leistungen gemäß § 81 Abs. 4 des Pensionsgesetzes 1965, frühestens jedoch innerhalb eines Monats nach Beendigung des Dienstverhältnisses, den dem Abfertigungsanspruch nach § 67 des Kollektivvertrages gemäß § 13 Abs. 6 entsprechenden Betrag an den Bund zu leisten.
 (3) (Verfassungsbestimmung) Die in der Anlage angeführten Liegenschaften gehen als Bestandteil der Sacheinlage zu dem in Abs. 2 genannten Zeitpunkt in das Eigentum der Gesellschaft über. Die Eigentümerbezeichnung ist von den Gerichten von Amts wegen zu berichtigen.
 (4) Die Sacheinlage erfolgt ohne Erhöhung des Grundkapitals gemäß Abs. 6, wobei der Gegenwert in eine ungebundene Kapitalrücklage einzustellen ist (§ 229 Abs. 2 HGB).
 (5) Die Aktionärsrechte werden vom Bundesminister für Land- und Forstwirtschaft wahrgenommen. Alleinaktionär bleibt der Bund.
-(6) Das Grundkapital der Gesellschaft beträgt 200 Millionen Schilling und ist zu einem Viertel vor Anmeldung der Gesellschaft einzuzahlen. Die ausstehende Einlage ist bis 1. Juli 1997 zu leisten. Alleiniger Gründer der Gesellschaft ist der Bund, vertreten durch den Bundesminister für Land- und Forstwirtschaft.
+(6) Das Grundkapital der Gesellschaft beträgt mindestens 150 Millionen Euro. Alleiniger Gründer der Gesellschaft ist der Bund, vertreten durch den Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft. Die Kapitalerhöhung von 200 Millionen Schilling auf 150 Millionen Euro erfolgt durch Umwandlung eines Teils der ungebundenen Kapitalrücklage gemäß Abs. 2 und 4 rückwirkend zum 31. Dezember 2003 unter Zugrundelegung der Bilanz zum 31. Dezember 2003. § 2 Abs. 4, 5 und 6, § 3 Abs. 1, § 4 und § 5 des Kapitalberichtigungsgesetzes, BGBl. Nr. 171/1967, sind nicht anzuwenden; die übrigen Bestimmungen des genannten Bundesgesetzes sind sinngemäß anzuwenden. Die Satzung ist unverzüglich anzupassen und die Änderung beim Firmenbuch anzumelden.
 (7) Die §§ 20, 24 bis 27, 28 Abs. 2, 29 Abs. 2 Z 1, 2, 4 und 5, 31 und 33 des Aktiengesetzes 1965, BGBl. Nr. 98, sind, unbeschadet § 9 zweiter Satz, nicht anzuwenden. Im übrigen sind die Bestimmungen des Aktiengesetzes, soweit in diesem Bundesgesetz nicht anderes bestimmt ist, anzuwenden.
 (8) Die Gesellschaft ist als Arbeitgeber kollektivvertragsfähig. Dies gilt auch für Unternehmen, an denen die Gesellschaft mehrheitlich beteiligt ist.
 
@@ -145,11 +148,12 @@ zu nominieren sind.
 (2) Die Übertragung von Liegenschaften zwischen dem Bund und der Gesellschaft ist von allen bundesgesetzlich geregelten Abgaben befreit. § 1 Abs. 2a dritter Satz gilt sinngemäß.
 
 ## § 13
-<!-- {"label":"§ 13","id":"NOR12088388","since":"1996-12-31"} -->
+<!-- {"label":"§ 13","id":"NOR40059362","since":"2005-01-01","amended_by":"BGBl. I Nr. 136/2004"} -->
 
 **Personalregelungen**
 § 13. (1) Die bisher beim Bund/Wirtschaftskörper Österreichische Bundesforste beschäftigten Angestellten werden zu dem in § 2 Abs. 2 genannten Zeitpunkt Arbeitnehmer der Gesellschaft. Die Gesellschaft setzt die Rechte und Pflichten des Bundes gegenüber diesen Arbeitnehmern sowie ehemaligen Arbeitnehmern und deren Hinterbliebenen, die zu dem in § 17 genannten Zeitpunkt Anwartschaften oder Ansprüche gegenüber dem Bund haben, fort. Diesen Personen bleiben die zu dem in § 17 genannten Zeitpunkt bestehenden Rechte gewahrt.
-(2) Der Bund haftet für Entgeltansprüche der Angestellten, die zu dem in § 17 genannten Zeitpunkt beim Bund/Wirtschaftskörper Österreichische Bundesforste beschäftigt sind, sowie für Ansprüche der ehemaligen Arbeitnehmer und der Hinterbliebenen im Sinne des Abs. 1 ohne Rücksicht auf den Zeitpunkt der Entstehung dieser Ansprüche in dem Ausmaß, auf das die Genannten bei Weitergeltung der Bundesforste-Dienstordnung 1986 als Gesetz Anspruch gehabt hätten.
+(1a) Die zum 31. Dezember 2004 bestehenden Rechte und Pflichten gegenüber der Gesellschaft im Zusammenhang mit Pensionsanwartschaften und Pensionsansprüchen im Sinne des Abs. 1 gehen mit 1. Jänner 2005 auf den Bund über.
+(2) Der Bund haftet für Entgeltansprüche der Angestellten, die zu dem in § 17 genannten Zeitpunkt beim Bund/Wirtschaftskörper Österreichische Bundesforste beschäftigt sind, ohne Rücksicht auf den Zeitpunkt der Entstehung dieser Ansprüche in dem Ausmaß, auf das die Genannten bei Weitergeltung der Bundesforste-Dienstordnung 1986 als Gesetz Anspruch gehabt hätten.
 (3) Die bisher beim Bund/Wirtschaftskörper Österreichische Bundesforste beschäftigten Arbeiter werden zu dem in § 2 Abs. 2 genannten Zeitpunkt Arbeiter der Gesellschaft. Abs. 1 zweiter und dritter Satz sowie Abs. 2 gelten für diese Arbeitnehmer. Der Kollektivvertrag für die Arbeiter und die Arbeiterinnen in den Betrieben der Österreichischen Bundesforste gilt ab diesem Zeitpunkt als Kollektivvertrag mit der Gesellschaft als Arbeitgeber.
 (4) (Verfassungsbestimmung) Auf dem Gebiet des Arbeitsrechts und des Arbeiter- und Angestelltenschutzes bleibt hinsichtlich der Arbeitnehmer der Gesellschaft die Zuständigkeit des Bundes in Gesetzgebung und Vollziehung erhalten.
 (5) Das Land- und Forstarbeiter-Dienstrechtsgesetz, BGBl. Nr. 280/1980, findet weiterhin Anwendung. Das Vertragsbedienstetengesetz 1948, BGBl. Nr. 86, gilt nur hinsichtlich der diesem Gesetz zu dem in § 17 genannten Zeitpunkt unterliegenden Arbeitnehmer. Anstelle des Bundes-Gleichbehandlungsgesetzes, BGBl. Nr. 100/1993, sind die Vorschriften des I. Teiles des Gleichbehandlungsgesetzes, BGBl. Nr. 108/1979, anzuwenden. Darüber hinaus finden insbesondere das Arbeitsverfassungsgesetz, BGBl. Nr. 22/1974, auch hinsichtlich seines II. Teils, das ArbeitnehmerInnenschutzgesetz, BGBl. Nr. 450/1994 und das Arbeitsinspektionsgesetz, BGBl. Nr. 27/1993, weiterhin Anwendung.
@@ -160,7 +164,7 @@ Die gemäß Z 2 außer Kraft tretenden Bestimmungen der Bundesforste-Dienstordnu
 (7) Ab dem in § 2 Abs. 2 genannten Zeitpunkt neu aufgenommene Angestellte unterliegen bis zum Inkrafttreten eines für sie geltenden Kollektivvertrages dem Kollektivvertrag gemäß Abs. 6 mit Ausnahme der in den §§ 4, 5 und 70 Abs. 4 und den in Abschnitt VII enthaltenen Bestimmungen. Anstelle der Kündigungsbestimmungen des Kollektivvertrages treten die Kündigungsbestimmungen des Gutsangestelltengesetzes.
 (8) Angestellte, auf deren Dienstverhältnisse Abs. 6 anwendbar ist und deren Dienstverhältnis weder befristet noch gekündigt ist, haben, wenn sie dies innerhalb von 5 Jahren ab dem Inkrafttreten eines Kollektivvertrages für ab dem in § 2 Abs. 2 genannten Zeitpunkt eintretende Angestellte unter sofortigem Verzicht auf zusätzliche Leistungen zu den Pensionen aus der gesetzlichen Pensionsversicherung erklären, mit Wirksamkeit von dem der Erklärung folgenden Monatsersten Anspruch auf Anwendung des genannten Kollektivvertrages. Auch in diesem Fall werden bisher für die Zuschußpension entrichtete Beiträge nicht rückerstattet.
 (9) Im Regelungsbereich des Abs. 6 sind Dienstzeiten zur Gesellschaft und Dienstzeiten zum Bund wechselseitig einander gleichzuhalten.
-(10) Abweichend von § 14 Abs. 5 und Abs. 7 Z 7 des Einkommensteuergesetzes 1988, BGBl. Nr. 400, kann statt der Wertpapierdeckung eine Deckung der Abfertigungsrückstellung sowie der Pensionsrückstellung durch Grundstücke erfolgen. In diesem Fall tritt an die Stelle des Nennbetrages der Wertpapiere der gemeine Wert der Grundstücke. Die Bestimmungen des § 14 Abs. 5 Z 1 bis 3 des Einkommensteuergesetzes 1988 sind sinngemäß anzuwenden.
+(10) Abweichend von § 14 Abs. 5 und Abs. 7 Z 7 des Einkommensteuergesetzes 1988, BGBl. Nr. 400, kann statt der Wertpapierdeckung eine Deckung der Abfertigungsrückstellung durch Grundstücke erfolgen. In diesem Fall tritt an die Stelle des Nennbetrages der Wertpapiere der gemeine Wert der Grundstücke. Die Bestimmungen des § 14 Abs. 5 Z 1 bis 3 des Einkommensteuergesetzes 1988 sind sinngemäß anzuwenden.
 (11) Auf Antrag des Zentralbetriebsrates sind zwei Mitglieder des Zentralbetriebsrates von der Arbeitsleistung unter Fortzahlung des Entgelts freizustellen.
 
 ## § 14
@@ -170,10 +174,10 @@ Die gemäß Z 2 außer Kraft tretenden Bestimmungen der Bundesforste-Dienstordnu
 § 14. Die Finanzprokuratur kann die Gesellschaft über deren Ersuchen entgeltlich vertreten.
 
 ## § 15
-<!-- {"label":"§ 15","id":"NOR12088390","since":"1996-12-31"} -->
+<!-- {"label":"§ 15","id":"NOR40059363","since":"2005-01-01","amended_by":"BGBl. I Nr. 136/2004"} -->
 
-**Mitwirkung des Bundespensionsamtes und der Bundesrechenzentrum GmbH**
-§ 15. Das Bundespensionsamt und die Bundesrechenzentrum GmbH haben die bisher dem Bundesrechenamt obliegenden Aufgaben für die Gesellschaft auf deren Verlangen gegen Entgelt weiterhin zu übernehmen.
+**Mitwirkung der Bundesrechenzentrum GmbH**
+§ 15. Die Bundesrechenzentrum GmbH hat die bis zu dem in § 17 genannten Zeitpunkt dem Bundesrechenamt obliegenden Aufgaben, soweit diese nicht in die Zuständigkeit des Bundespensionsamtes fallen, für die Gesellschaft auf deren Verlangen gegen Entgelt weiterhin zu übernehmen.
 
 ## § 16
 <!-- {"label":"§ 16","id":"NOR12088391","since":"1996-12-31"} -->
