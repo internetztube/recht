@@ -68,11 +68,11 @@ das Notarversicherungsgesetz 1972, BGBl. Nr. 66/1972, in der jeweils geltenden F
 - 2. Der nach den österreichischen Rechtsvorschriften für die Gewährung des Kinderzuschusses oder der Waisenrente zuständige Träger hat die für die Feststellung der Zulage erforderlichen Verfahrensschritte zu koordinieren.
 
 ## § 6a
-<!-- {"label":"§ 6a","id":"NOR40011147","since":"2000-01-01","amended_by":"BGBl. I Nr. 93/2000"} -->
+<!-- {"label":"§ 6a","id":"NOR40011148","since":"2000-10-01"} -->
 
 § 6a. Besteht bei Anwendung eines Abkommens ein Leistungsanspruch nach den österreichischen Rechtsvorschriften nur unter Zusammenrechnung der Versicherungszeiten und ist die Leistung ausschließlich auf Grund der österreichischen Versicherungszeiten festzustellen, so beträgt
 - a) die Verminderung der Leistung wegen Inanspruchnahme vor Erreichung des Regelpensionsalters für je zwölf Monate der früheren Inanspruchnahme höchstens 5% der Summe der Steigerungspunkte,
-- b) (Anm.: tritt mit 1. 10. 2000 in Kraft)
+- b) die Erhöhung der Leistung wegen Inanspruchnahme nach Erreichung des Regelpensionsalters für je zwölf Monate der späteren Inanspruchnahme 5% der Summe der Steigerungspunkte.
 Bleibt ein Rest von weniger als zwölf Monaten, so wird für jeden Restmonat ein Zwölftel von 5% berücksichtigt. Der Prozentsatz ist auf drei Dezimalstellen zu runden.
 
 ## § 6b
