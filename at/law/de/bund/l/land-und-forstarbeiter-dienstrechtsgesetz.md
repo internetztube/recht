@@ -13,12 +13,13 @@ language_status: "official"
 # Land- und Forstarbeiter-Dienstrechtsgesetz
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR12099414","since":"1980-07-01"} -->
+<!-- {"label":"§ 1","id":"NOR12114051","since":"1997-07-01","amended_by":"BGBl. I Nr. 61/1997"} -->
 
-1. ABSCHNITT
-Geltungsbereich
-§ 1. (1) Dieses Bundesgesetz ist auf die Land- und Forstarbeiter des Bundes, ausgenommen die ständig bei der Verwaltung der Bundesgärten verwendeten Arbeiter, anzuwenden.
+**1. ABSCHNITT**
+**Geltungsbereich**
+§1. (1) Dieses Bundesgesetz ist auf die Land- und Forstarbeiter des Bundes, ausgenommen die ständig bei der Verwaltung der Bundesgärten verwendeten Arbeiter, anzuwenden.
 (2) Land- und Forstarbeiter im Sinne dieses Bundesgesetzes sind jene Personen, die vertragsmäßig Dienstleistungen in land- und forstwirtschaftlichen Betrieben des Bundes gegen Entgelt verrichten und nicht vorwiegend zur Leistung höherer oder kaufmännischer Dienste oder zu Kanzleiarbeiten angestellt sind.
+(3) Bei den in diesem Bundesgesetz verwendeten personenbezogenen Bezeichnungen gilt die gewählte Form für beide Geschlechter.
 
 ## § 2
 <!-- {"label":"§ 2","id":"NOR12099415","since":"1980-07-01"} -->
@@ -36,11 +37,31 @@ Geltungsbereich
 § 3. Der Abschluß des Dienstvertrages ist an keine bestimmte Form gebunden.
 
 ## § 4
-<!-- {"label":"§ 4","id":"NOR12099417","since":"1980-07-01"} -->
+<!-- {"label":"§ 4","id":"NOR12114052","since":"1997-07-01","amended_by":"BGBl. I Nr. 61/1997"} -->
 
 Dienstschein
-§ 4. (1) Wird der Dienstvertrag mündlich abgeschlossen, so ist dem Dienstnehmer auf Verlangen eine schriftliche Aufzeichnung (Dienstschein) über die wesentlichen Rechte und Pflichten aus dem Dienstvertrag auszufolgen. Der Dienstschein ist vom Dienstgeber zu unterfertigen.
-(2) Dienstscheine sind von den Stempel- und Rechtsgebühren des Bundes befreit.
+§ 4. (1) Der Dienstgeber hat dem Dienstnehmer unverzüglich nach Beginn des Dienstverhältnisses eine schriftliche Aufzeichnung über die wesentlichen Rechte und Pflichten aus dem Dienstvertrag (Dienstschein) auszuhändigen.
+(2) Der Dienstschein hat folgende Angaben zu enthalten:
+- 1. Name und Anschrift des Dienstgebers,
+- 2. Name und Anschrift des Dienstnehmers,
+- 3. Beginn des Dienstverhältnisses,
+- 4. bei Dienstverhältnissen auf bestimmte Zeit das Ende des Dienstverhältnisses,
+- 5. Dauer der Kündigungsfrist, Kündigungstermine,
+- 6. gewöhnlicher Arbeits(Einsatz)ort, erforderlichenfalls Hinweis auf wechselnde Arbeits(Einsatz)orte,
+- 7. anrechenbare Vordienstzeiten, allfällige Einstufung in ein generelles Schema,
+- 8. vorgesehene Verwendung,
+- 9. Anfangsbezug (Grundlohn, weitere Entgeltbestandteile wie zB Sonderzahlungen), Fälligkeit des Entgelts,
+- 10. Ausmaß des jährlichen Erholungsurlaubes,
+- 11. vereinbarte Tagesarbeitszeit oder regelmäßige Wochenarbeitszeit des Dienstnehmers und
+- 12. Bezeichnung der auf den Dienstvertrag allenfalls anzuwendenden Normen der kollektiven Rechtsgestaltung (Kollektivvertrag, Satzung, Betriebsvereinbarung) und Hinweis auf den Raum im Betrieb, in dem diese zur Einsichtnahme aufliegen.
+(3) Keine Verpflichtung zur Aushändigung eines Dienstscheines besteht, wenn
+- 1. die Dauer des Dienstverhältnisses höchstens einen Monat beträgt oder
+- 2. ein schriftlicher Dienstvertrag ausgehändigt wurde, der alle in Abs. 2 genannten Angaben enthält, oder
+- 3. ein Dienstverhältnis über Gelegenheitsarbeit in der Dauer von höchstens zwei Monaten vorliegt.
+(4) Die Angaben gemäß Abs. 2 Z 5, 6 und 9 bis 11 können auch durch Verweisung auf die für das Dienstverhältnis geltenden Bestimmungen im Gesetz oder in Normen der kollektiven Rechtsgestaltung erfolgen.
+(5) Jede Änderung der Angaben gemäß Abs. 2 ist dem Dienstnehmer unverzüglich, spätestens jedoch einen Monat nach ihrem Wirksamkeitsbeginn schriftlich mitzuteilen, es sei denn, die Änderung erfolgte durch Änderung von gesetzlichen Bestimmungen oder Normen der kollektiven Rechtsgestaltung, auf die gemäß Abs. 4 verwiesen wurde.
+(6) Bei zum Zeitpunkt des Inkrafttretens dieser Bestimmungen bereits bestehenden Dienstverhältnissen ist dem Dienstnehmer auf sein Verlangen binnen zwei Monaten ein Dienstschein gemäß Abs. 1 und 2 auszuhändigen. Eine solche Verpflichtung des Dienstgebers besteht nicht, wenn ein früher ausgestellter Dienstschein oder ein schriftlicher Dienstvertrag alle nach diesen Bestimmungen erforderlichen Angaben enthält.
+(7) Dienstscheine sind von den Stempel- und Rechtsgebühren des Bundes befreit.
 
 ## § 5
 <!-- {"label":"§ 5","id":"NOR12099418","since":"1980-07-01"} -->
@@ -65,6 +86,31 @@ Dauer des Dienstvertrages
 **Probedienstverhältnis**
 § 7. (1) Ein Probedienstverhältnis darf längstens auf die Dauer eines Monates eingegangen werden; es kann innerhalb dieser Zeit von beiden Teilen jederzeit gelöst werden.
 (2) Läuft die Probezeit ohne Lösung des Dienstverhältnisses ab, so geht das Probedienstverhältnis mangels einer anderweitigen Vereinbarung in ein Dienstverhältnis auf unbestimmte Zeitdauer über.
+
+## § 7a
+<!-- {"label":"§ 7a","id":"NOR12114053","since":"1997-07-01","amended_by":"BGBl. I Nr. 61/1997"} -->
+
+Teilzeitarbeit
+§ 7a. (1) Teilzeitarbeit liegt vor, wenn die vereinbarte Wochenarbeitszeit im Durchschnitt
+- 1. die gesetzliche regelmäßige Wochenarbeitszeit (§ 37) oder
+- 2. eine kollektivvertraglich festgelegte kürzere regelmäßige Wochenarbeitszeit oder
+- 3. eine durch Dienstvertrag im Betrieb üblicherweise allgemein festgelegte regelmäßige Wochenarbeitszeit, die kürzer als die regelmäßige Wochenarbeitszeit gemäß Z 1 oder 2 ist,
+unterschreitet.
+(2) Ausmaß und Lage der Arbeitszeit gemäß Abs. 1 und ihre Änderung sind zu vereinbaren, sofern sie nicht durch Betriebsvereinbarung festgesetzt werden.
+(3) Abweichend von Abs. 2 kann die Lage der Arbeitszeit vom Dienstgeber geändert werden, wenn
+- 1. dies aus objektiven, in der Art der Arbeitsleistung gelegenen Gründen sachlich gerechtfertigt ist,
+- 2. dem Dienstnehmer die Lage der Arbeitszeit für die jeweilige Woche mindestens zwei Wochen im vorhinein mitgeteilt wird, sofern Normen der kollektiven Rechtsgestaltung nicht anderes bestimmen,
+- 3. berücksichtigungswürdige Interessen des Dienstnehmers dieser Einteilung nicht entgegenstehen und
+- 4. keine Vereinbarung entgegensteht.
+(4) Teilzeitbeschäftigte Dienstnehmer sind zur Arbeitsleistung über das vereinbarte Ausmaß (Mehrarbeit) nur insoweit verpflichtet, als
+- 1. gesetzliche Regelungen, Normen der kollektiven Rechtsgestaltung oder der Dienstvertrag dies vorsehen,
+- 2. ein erhöhter Arbeitsbedarf vorliegt und
+- 3. berücksichtigungswürdige Interessen des Dienstnehmers nicht entgegenstehen.
+(5) Bei Leistung von Mehrarbeit über das vereinbarte Ausmaß findet Abs. 4 Z 3 in den Fällen des § 42 Abs. 5 keine Anwendung.
+(6) Teilzeitbeschäftigte Dienstnehmer dürfen wegen der Teilzeitarbeit gegenüber vollzeitbeschäftigten Dienstnehmern nicht benachteiligt werden, es sei denn, sachliche Gründe rechtfertigen eine unterschiedliche Behandlung.
+(7) Sofern in Normen der kollektiven Rechtsgestaltung oder in Dienstverträgen Ansprüche nach dem Ausmaß der Arbeitszeit bemessen werden, ist bei Teilzeitbeschäftigung die regelmäßig geleistete Mehrarbeit zu berücksichtigen, dies insbesondere bei der Bemessung der Sonderzahlungen.
+(8) Durch Normen der kollektiven Rechtsgestaltung können für spezifisch wetterabhängige Erfordernisse abweichende Regelungen von den Bestimmungen des Abs. 2 und Abs. 3 Z 2 getroffen werden.
+(9) Die Abs. 2 bis 5, 7 und 8 gelten nicht für Teilzeitbeschäftigungen nach Mutterschutzgesetz 1979 - MSchG, BGBl. Nr. 221, und Eltern-Karenzurlaubsgesetz - EKUG, BGBl. Nr. 651/1989.
 
 ## § 8
 <!-- {"label":"§ 8","id":"NOR12099421","since":"1980-07-01"} -->
@@ -201,11 +247,12 @@ von
 § 22. Kollektivverträge, Arbeits(Dienst)ordnungen, Betriebsvereinbarungen und Dienstverträge, die den Anspruch auf Fortzahlung des Entgeltes bei Dienstverhinderung durch Krankheit (Unglücksfall) sowie Arbeitsunfall oder Berufskrankheit hinsichtlich Wartezeit (§ 18 Abs. 1), Verschuldensgrad (§ 18 Abs. 1 und 5) oder Anspruchsdauer (§ 18 Abs. 1, 4 und 5) günstiger regeln, bleiben insoweit unberührt.
 
 ## § 23
-<!-- {"label":"§ 23","id":"NOR12099436","since":"1980-07-01"} -->
+<!-- {"label":"§ 23","id":"NOR12114054","since":"1997-07-01","amended_by":"BGBl. I Nr. 61/1997"} -->
 
 § 23. (1) Der Dienstnehmer behält ferner den Anspruch auf das Entgelt für die tatsächliche Dauer der Dienstverhinderung, jedoch höchstens auf die Dauer von einer Woche, wenn er durch andere wichtige, seine Person betreffende Gründe ohne sein Verschulden an der Dienstleistung verhindert ist.
 (2) Wichtige Gründe der Dienstverhinderung sind insbesondere:
 - 1. Schwere Erkrankung oder Todesfall von nahen Familienmitgliedern,
+- 1a. notwendige Betreuung eines Kindes (Wahl- oder Pflegekindes) bis zum zwölften Lebensjahr infolge Ausfalls der ständigen Betreuungsperson durch Erkrankung, Tod, Aufenthalt in einer Heil- oder Pflegeanstalt, Verbüßen einer Freiheitsstrafe,
 - 2. eigene Verehelichung oder Verehelichung der Kinder,
 - 3. Niederkunft der Gattin,
 - 4. Begräbnis des Gatten (der Gattin), der Kinder, der Eltern oder Schwiegereltern, der Geschwister,
@@ -243,16 +290,14 @@ von
 § 27. Hat ein Dienstverhältnis, das auf unbestimmte Zeit eingegangen wurde, während der arbeitsschwachen Zeit gedauert, so darf es vom Dienstnehmer außer aus wichtigen Gründen, die seinen vorzeitigen Austritt rechtfertigen (§ 30), erst zum Abschluß der Erntearbeit (im Forstbetrieb: der Schlägerungs- und Bringungsarbeiten) unter Einhaltung der gesetzlichen Kündigungsfrist gekündigt werden.
 
 ## § 28
-<!-- {"label":"§ 28","id":"NOR12107453","since":"1993-07-01","amended_by":"BGBl. Nr. 518/1993"} -->
+<!-- {"label":"§ 28","id":"NOR12114055","since":"1997-07-01","amended_by":"BGBl. I Nr. 61/1997"} -->
 
 Abfertigung
 § 28. (1) War der Dienstnehmer durch eine bestimmte Zeit ununterbrochen beim Bund oder in demselben Betrieb beschäftigt, so gebührt ihm bei Auflösung des Dienstverhältnisses oder wenn dieses unter Inanspruchnahme einer Gleitpension aus einer gesetzlichen Pensionsversicherung beim Bund mit einem im § 253c Abs. 2 ASVG genannten verminderten Arbeitszeitausmaß fortgesetzt wird, eine Abfertigung. Das Mindestausmaß der Abfertigung beträgt nach drei vollendeten Dienstjahren 12 vH des Jahresentgeltes und erhöht sich für jedes weitere vollendete Dienstjahr um 4 vH bis zum vollendeten
 25. Dienstjahr. Ab dem vollendeten 40. Dienstjahr erhöht sich die Abfertigung für jedes weitere vollendete Dienstjahr um 3 vH.
 (2) Das Jahresentgelt umfaßt den Barlohn und die Naturalbezüge (§ 5 Abs. 2). Im Falle einer Ablösung der Naturalbezüge in Geld gelten für deren Bewertung die für die Zwecke der Sozialversicherung festgesetzten Bewertungssätze.
 (3) Der Anspruch auf Abfertigung besteht nicht, wenn der Dienstnehmer ohne wichtigen Grund vorzeitig austritt, wenn ihn ein Verschulden an der vorzeitigen Entlassung trifft oder wenn er selbst kündigt.
-(3a) (Anm.: wurde nicht vergeben)
-(3b) (Anm.: wurde nicht vergeben)
-(3c) Bei Fortsetzung des Dienstverhältnisses beim Bund oder in demselben Betrieb unter Inanspruchnahme einer Gleitpension wird die Abfertigung mit dem Zeitpunkt der Herabsetzung der Arbeitszeit auf ein im § 253c Abs. 2 ASVG genanntes Ausmaß fällig.
+(3a) Bei Fortsetzung des Dienstverhältnisses beim Bund oder in demselben Betrieb unter Inanspruchnahme einer Gleitpension wird die Abfertigung mit dem Zeitpunkt der Herabsetzung der Arbeitszeit auf ein im § 253c Abs. 2 ASVG genanntes Ausmaß fällig.
 (4) Der Anspruch auf Abfertigung bleibt erhalten, wenn
 - 1. Dienstnehmer
   - a) ab Erreichung der für die (vorzeitige) Alterspension erforderlichen Altersgrenze oder
@@ -270,11 +315,17 @@ das Dienstverhältnis auflösen. Die Abfertigung nach der Z 2 kann für ein und 
 (5) Wird das Dienstverhältnis durch den Tod des Dienstnehmers aufgelöst, so gebührt dessen gesetzlichen Erben, zu deren Erhaltung der Dienstnehmer im Zeitpunkt seines Todes gesetzlich verpflichtet war, eine Abfertigung nach Maßgabe der Abs. 1 und 2.
 
 ## § 29
-<!-- {"label":"§ 29","id":"NOR12099442","since":"1980-07-01"} -->
+<!-- {"label":"§ 29","id":"NOR12114056","since":"1997-07-01","amended_by":"BGBl. I Nr. 61/1997"} -->
 
-Zeit zum Aufsuchen eines neuen Dienstplatzes
-§ 29. (1) Dem Dienstnehmer ist im Falle der Kündigung oder vier Wochen vor Ablauf des auf bestimmte Zeit abgeschlossenen Dienstvertrages nach mindestens dreimonatiger Beschäftigungsdauer zum Aufsuchen eines neuen Dienstplatzes auf Verlangen eine freie Zeit ohne Schmälerung des Entgeltes zu gewähren.
-(2) Die freie Zeit beträgt bei einem auf bestimmte Zeit abgeschlossenen Dienstvertrag und bei vierzehntägiger Kündigungsfrist zwei Werktage, bei einer Kündigungsfrist von einem Monat drei Werktage, bei einer solchen von zwei Monaten vier Werktage und bei einer zwei Monate übersteigenden Kündigungsfrist fünf Werktage. Die freien Tage können auch aufeinanderfolgend genommen werden.
+Freizeit bei Beendigung des Dienstverhältnisses
+§ 29. (1) Dem Dienstnehmer ist im Falle der Kündigung oder vier Wochen vor Ablauf des auf bestimmte Zeit abgeschlossenen Dienstvertrages nach mindestens dreimonatiger Beschäftigungsdauer auf Verlangen freie Zeit ohne Schmälerung des Entgelts zu gewähren.
+(2) Die freie Zeit beträgt bei einem auf bestimmte Zeit abgeschlossenen Dienstvertrag und bei 14tägiger Kündigungsfrist zwei Werktage, bei einer Kündigungsfrist von einem Monat drei Werktage, bei einer solchen von zwei Monaten vier Werktage und bei einer zwei Monate übersteigenden Kündigungsfrist fünf Werktage. Die freien Tage können auch aufeinanderfolgend genommen werden.
+(3) Bei Kündigung durch den Dienstnehmer gebührt der Anspruch gemäß Abs. 1 und 2 mindestens im halben Ausmaß. Ergibt diese Berechnung Bruchteile von Werktagen, sind diese auf ganze Werktage aufzurunden.
+(4) Ansprüche nach Abs. 1 bis 3 bestehen nicht
+- 1. bei Kündigung durch den Dienstnehmer wegen Inanspruchnahme einer Pension aus der gesetzlichen Pensionsversicherung;
+- 2. bei Kündigung durch den Dienstgeber, wenn der Dienstnehmer einen Anspruch auf eine Pension aus der gesetzlichen Pensionsversicherung hat, sofern eine Bescheinigung über die vorläufige Krankenversicherung vom Pensionsversicherungsträger ausgestellt wurde (§ 10 Abs. 7 ASVG).
+(5) Abs. 4 gilt nicht bei Kündigung wegen Inanspruchnahme einer Pension gemäß § 253c ASVG.
+(6) Durch Normen der kollektiven Rechtsgestaltung können abweichende Regelungen getroffen werden.
 
 ## § 30
 <!-- {"label":"§ 30","id":"NOR12099443","since":"1980-07-01"} -->
@@ -423,11 +474,11 @@ Entlohnung der Überstunden und der Sonn- und Feiertagsarbeit
 § 47. Dienstnehmern mit eigener Wirtschaft ist die zur Verrichtung von unaufschiebbaren Arbeiten notwendige Zeit in gegenseitigem Einvernehmen ohne Entlohnung freizugeben. Diese Freizeit bedeutet keine Unterbrechung des Dienstverhältnisses.
 
 ## § 48
-<!-- {"label":"§ 48","id":"NOR12099461","since":"1984-01-01","amended_by":"BGBl. Nr. 657/1983"} -->
+<!-- {"label":"§ 48","id":"NOR12114057","since":"1997-07-01","amended_by":"BGBl. I Nr. 61/1997"} -->
 
 Urlaub
 § 48. (1) Dem Dienstnehmer gebührt für jedes Dienstjahr ein ununterbrochener bezahlter Urlaub. Das Urlaubsausmaß beträgt bei einer Dienstzeit von weniger als 25 Jahren 30 Werktage und erhöht sich nach Vollendung des 25. Jahres auf 36 Werktage.
-(2) Der Anspruch auf Urlaub entsteht im ersten Dienstjahr nach Zurücklegung einer ununterbrochenen Dienstzeit von sechs Monaten (Wartezeit), sonst mit Beginn des Dienstjahres.
+(2) Der Anspruch auf Urlaub entsteht in den ersten sechs Monaten des ersten Dienstjahres im Verhältnis zu der im Dienstjahr zurückgelegten Dienstzeit, nach sechs Monaten in voller Höhe. Ab dem zweiten Dienstjahr entsteht der gesamte Urlaubsanspruch mit Beginn des Dienstjahres.
 (3) Alle Zeiten, die der Dienstnehmer in unmittelbar vorangegangenen Dienst(Lehr)verhältnissen zum Bund zurückgelegt hat, gelten für die Erfüllung der Wartezeit, die Bemessung des Urlaubsausmaßes und die Berechnung des Urlaubsjahres als Dienstzeiten.
 (4) Anstelle des Dienstjahres kann durch Kollektivvertrag oder Betriebsvereinbarung das Kalenderjahr als Urlaubsjahr festgelegt werden. Solche Vereinbarungen können unbeschadet der Bestimmung des § 89 vorsehen, daß
 - 1. Dienstnehmer, deren Dienstvertrag im laufenden Urlaubsjahr begründet wurde und welche die Wartezeit zu Beginn des neuen Urlaubsjahres noch nicht erfüllt haben, für jeden begonnenen Monat 1/12 des Jahresurlaubes erhalten; ist die Wartezeit erfüllt, gebührt der volle Urlaub;
@@ -486,7 +537,7 @@ Urlaubsentgelt
 § 53. Vereinbarungen zwischen Dienstgeber und Dienstnehmer, die für den Nichtverbrauch des Urlaubes Geld oder sonstige vermögenswerte Leistungen des Dienstgebers vorsehen, sind rechtsunwirksam.
 
 ## § 54
-<!-- {"label":"§ 54","id":"NOR12104540","since":"1990-07-01","amended_by":"BGBl. Nr. 408/1990"} -->
+<!-- {"label":"§ 54","id":"NOR12114058","since":"1997-07-01","amended_by":"BGBl. I Nr. 61/1997"} -->
 
 Urlaubsentschädigung
 § 54. (1) Dem Dienstnehmer gebührt eine Entschädigung in der Höhe des noch ausstehenden Urlaubsentgeltes, wenn das Dienstverhältnis nach Entstehung des Urlaubsanspruches, jedoch vor Verbrauch des Urlaubes endet durch:
@@ -494,7 +545,8 @@ Urlaubsentschädigung
 - 2. begründeten vorzeitigen Austritt des Dienstnehmers;
 - 3. Kündigung seitens des Dienstgebers, wenn die Kündigungsfrist weniger als drei Monate beträgt;
 - 4. Kündigung seitens des Dienstgebers, wenn die Kündigungsfrist mindestens drei Monate beträgt und der Urlaub während der Kündigungsfrist nicht verbraucht werden konnte oder dem Dienstnehmer der Urlaubsverbrauch während der Kündigungsfrist nicht zumutbar war;
-- 5. Zeitablauf, einvernehmliche Lösung oder Kündigung seitens des Dienstnehmers, wenn in diesen Fällen bereits mehr als die Hälfte des Urlaubsjahres verstrichen ist.
+- 5. Zeitablauf und einvernehmliche Lösung, wenn bereits mehr als die Hälfte des Urlaubsjahres verstrichen ist;
+- 6. Kündigung seitens des Dienstnehmers ab dem zweiten Dienstjahr, wenn bereits mehr als die Hälfte des Urlaubsjahres verstrichen ist.
 (2) Endet das Dienstverhältnis nach dem Entstehen des Urlaubsanspruches, jedoch vor Verbrauch des Urlaubes während einer Teilzeitbeschäftigung gemäß § 15c MSchG oder § 8 EKUG durch
 - 1. Entlassung ohne Verschulden des Dienstnehmers,
 - 2. begründeten vorzeitigen Austritt des Dienstnehmers,
@@ -530,16 +582,39 @@ Schutz der Frauen
 § 59. Weibliche Dienstnehmer, die einen eigenen Haushalt führen, sind ohne Schmälerung des Entgeltes von der Pflicht zur Leistung von Arbeiten an Sonn- und Feiertagen sowie an den Vortagen vor Weihnachten, Ostern und Pfingsten befreit. Allein die bei der Viehpflege und beim Melken notwendigen Arbeiten müssen von ihnen auch an diesen Tagen verrichtet werden.
 
 ## § 60
-<!-- {"label":"§ 60","id":"NOR12099473","since":"1984-01-01","amended_by":"BGBl. Nr. 657/1983"} -->
+<!-- {"label":"§ 60","id":"NOR12114059","since":"1997-07-01","amended_by":"BGBl. I Nr. 61/1997"} -->
 
 Schutz der Jugendlichen
-§ 60. (1) Unter Jugendlichen im Sinne dieses Bundesgesetzes sind Minderjährige zu verstehen, die nicht als Kinder im Sinne des § 61 Abs. 6 gelten und das 18. Lebensjahr noch nicht vollendet haben, jedenfalls aber solange sie in einem Lehr- oder sonstigen, mindestens einjährigen Ausbildungsverhältnis stehen.
-(2) Bei der Beschäftigung von Jugendlichen ist auf deren Gesundheit und körperliche Entwicklung besonders Rücksicht zu nehmen. Es ist ihnen die zum Besuch der Berufsschule (Kurse) notwendige freie Zeit ohne Schmälerung des Entgeltes zu gewähren.
-(3) Jugendliche (Abs. 1) dürfen zur Nachtarbeit (§ 43) und zu Überstundenarbeit (§ 42) nicht herangezogen werden. Arbeiten an Sonn- und Feiertagen sind nur in besonders dringlichen Fällen (§ 45 Abs. 5) zulässig.
-(4) Jugendliche, die das 16. Lebensjahr noch nicht vollendet haben, dürfen nicht zu Akkordarbeiten, akkordähnlichen Arbeiten, leistungsbezogenen Prämienarbeiten und sonstigen Arbeiten, bei denen durch ein gesteigertes Arbeitstempo ein höheres Entgelt erzielt werden kann, wie beispielsweise Arbeiten, für die Entgelt gebührt, das auf Arbeits(Persönlichkeits)bewertungsverfahren, statistischen Verfahren, Datenerfassungsverfahren, Kleinstzeitverfahren oder ähnlichen Entgeltfindungsmethoden beruht, wenn die damit verbundene durchschnittliche Arbeitsleistung die Kräfte des Jugendlichen übersteigt, sowie zu Fließarbeiten mit vorgeschriebenem Arbeitstempo herangezogen werden.
-(5) Die regelmäßige Wochenarbeitszeit darf für Jugendliche die im § 37 Abs. 1 festgelegte Stundenzahl nicht überschreiten. § 38 gilt sinngemäß.
-(6) Den Dienstnehmern ist die für die Durchführung der Jugendlichenuntersuchungen gemäß § 132a ASVG erforderliche Freizeit unter Fortzahlung des Entgeltes zu gewähren.
-(7) Die Jugendlichenuntersuchungen gemäß § 132a ASVG sind bei Jugendlichen, die erstmalig eine Beschäftigung angetreten haben, tunlichst binnen zwei Monaten durchzuführen.
+§ 60. (1) Jugendliche im Sinne dieses Bundesgesetzes sind Personen, die nicht als Kinder im Sinne des § 61 Abs. 6 gelten,
+- 1. bis zur Vollendung des 18. Lebensjahres oder
+- 2. bis zur Beendigung eines Lehr- oder sonstigen mindestens einjährigen Ausbildungsverhältnisses, längstens jedoch bis zur Vollendung des 19. Lebensjahres.
+(2) Die regelmäßige Wochenarbeitszeit der Jugendlichen darf 40 Stunden, die Tagesarbeitszeit neun Stunden nicht überschreiten. § 38 ist anzuwenden.
+(3) Jugendlichen ist nach Beendigung der täglichen Arbeitszeit eine ununterbrochene Ruhezeit von mindestens zwölf Stunden zu gewähren. Für Jugendliche, die mit der Viehpflege und Melkung (Stallarbeit) beschäftigt sind, kann die Ruhezeit ab Vollendung des 16. Lebensjahres auf zehn Stunden verkürzt werden.
+(4) Jugendliche dürfen zur Nachtarbeit (§ 43) und zur Überstundenarbeit (§ 42) nicht herangezogen werden.
+(5) Den Jugendlichen ist wöchentlich eine ununterbrochene Freizeit von 41 Stunden zu gewähren, in die der Sonntag zu fallen hat. Diese Wochenfreizeit soll nach Möglichkeit spätestens am Samstag um 13 Uhr beginnen. Arbeiten während der Wochenfreizeit und an Feiertagen sind nur in besonders dringlichen Fällen (§ 45 Abs. 5) zulässig.
+(6) Jugendliche, die während der Wochenfreizeit (Abs. 5) beschäftigt werden, haben in der folgenden Woche unter Fortzahlung des Entgelts Anspruch auf Freizeit in folgendem Ausmaß:
+- 1. Bei einer Beschäftigung am Samstag nach 13 Uhr im Ausmaß der geleisteten Arbeit;
+- 2. bei einer Beschäftigung am Sonntag im doppelten Ausmaß der geleisteten Arbeit;
+- 3. bei einer Beschäftigung während der Wochenfreizeit am Samstag nach 13 Uhr und am Sonntag eine ununterbrochene Wochenfreizeit von 41 Stunden.
+Jedes zweite Wochenende muß arbeitsfrei bleiben. Eine Beschäftigung während der Wochenfreizeit ist an höchstens 15 Wochenenden im Kalenderjahr erlaubt.
+
+## § 60a
+<!-- {"label":"§ 60a","id":"NOR12114060","since":"1997-07-01"} -->
+
+§ 60a. (1) Bei der Beschäftigung Jugendlicher ist auf ihre Gesundheit und körperliche Entwicklung besonders Rücksicht zu nehmen.
+(2) Folgende Arbeiten dürfen wegen der damit verbundenen besonderen Gefahren nur unter Anleitung und Aufsicht des Lehrberechtigten oder einer anderen fachlich geeigneten Person verrichtet werden:
+- 1. Bedienung von Kettensägen, Kreissägen, Motorsägen, Holzschälmaschinen und Holzspaltmaschinen;
+- 2. Bedienung von Mähdreschern und Vollerntemaschinen und das Einlegen in Dreschmaschinen, wenn das Berühren der Trommel oder ein Absturz auf diese nicht ausgeschlossen ist;
+- 3. Führen von motorisch betriebenen Flurförderzeugen.
+(3) Jugendliche, die das 16. Lebensjahr noch nicht vollendet haben oder in einem Lehr- oder sonstigen mindestens einjährigen Ausbildungsverhältnis stehen, dürfen nicht zu Akkordarbeiten, akkordähnlichen Arbeiten, leistungsbezogenen Prämienarbeiten und sonstigen Arbeiten, bei denen durch ein gesteigertes Arbeitstempo ein höheres Entgelt erzielt werden kann, herangezogen werden. Lehrlinge oder Jugendliche, die in einem sonstigen mindestens einjährigen Ausbildungsverhältnis stehen, dürfen nach Vollendung des 16. Lebensjahres zu Ausbildungszwecken fallweise bei den in Satz 1 genannten Tätigkeiten mitarbeiten, jedoch darf sich ihre Entlohnung nicht nach ihrer erbrachten Leistung richten.
+(4) Der Dienstgeber ist verpflichtet, den Jugendlichen die für die Durchführung der Jugendlichenuntersuchungen gemäß § 132a ASVG erforderliche Freizeit unter Fortzahlung des Entgelts zu gewähren.
+(5) Außerhalb des Betriebes dürfen Jugendliche nicht zur Beförderung höherer Geld- oder Sachwerte unter eigener Verantwortung herangezogen werden.
+
+## § 60b
+<!-- {"label":"§ 60b","id":"NOR12114061","since":"1997-07-01"} -->
+
+§ 60b. (1) Körperliche Züchtigung oder erhebliche wörtliche Beleidigung ist verboten.
+(2) Geldstrafen dürfen über Jugendliche als Disziplinarmaßnahmen nicht verhängt werden.
 
 ## § 61
 <!-- {"label":"§ 61","id":"NOR12099474","since":"1980-07-01"} -->
@@ -565,13 +640,13 @@ Kinderarbeit
 - 2. die fachliche Fortbildung.
 
 ## § 63
-<!-- {"label":"§ 63","id":"NOR12099476","since":"1980-07-01"} -->
+<!-- {"label":"§ 63","id":"NOR12114062","since":"1997-07-01","amended_by":"BGBl. I Nr. 61/1997"} -->
 
 Lehrverhältnis
 § 63. (1) Das Lehrverhältnis ist ein Ausbildungsverhältnis.
 (2) Als Lehrling kann aufgenommen werden, wer körperlich und geistig geeignet ist und die allgemeine Schulpflicht erfüllt hat.
 (3) Jedem Lehrling gebührt eine Lehrlingsentschädigung, wobei auf gewährte Naturalleistungen entsprechend Rücksicht zu nehmen ist.
-(4) Auf Verlangen des Lehrlings ist dieser noch drei Monate nach Beendigung des Lehrverhältnisses zu behalten (Behaltspflicht).
+(4) Der Dienstgeber ist verpflichtet, den Lehrling nach Ablauf der Lehrzeit drei Monate im erlernten Beruf weiter zu verwenden (Behaltepflicht).
 
 ## § 64
 <!-- {"label":"§ 64","id":"NOR12099477","since":"1980-07-01"} -->
@@ -598,20 +673,26 @@ Lehrverhältnis
 (6) Der Lehrvertrag erlischt mit Beendigung des Lehrverhältnisses (§ 69).
 
 ## § 66
-<!-- {"label":"§ 66","id":"NOR12099479","since":"1980-07-01"} -->
+<!-- {"label":"§ 66","id":"NOR12114063","since":"1997-07-01","amended_by":"BGBl. I Nr. 61/1997"} -->
 
-Pflichten des Lehrlings
-§ 66. (1) Der Lehrling hat den Anordnungen der Vorgesetzten willig und genau nachzukommen und die ihm übertragenen Arbeiten gehorsam, fleißig und gewissenhaft auszuführen.
-(2) Der Lehrling ist verpflichtet, die Unfallverhütungsvorschriften genau zu beachten, die ihm anvertrauten Geräte und Maschinen pfleglich zu behandeln und mit den ihm anvertrauten Tieren sorgsam umzugehen.
-(3) Er ist schließlich verpflichtet, den vorgeschriebenen Berufsschulunterricht und die Fachkurse regelmäßig und pünktlich zu besuchen.
+**Pflichten des Lehrlings**
+§ 66. (1) Der Lehrling hat sich zu bemühen, die für den Lehrberuf erforderlichen Fertigkeiten und Kenntnisse zu erwerben. Er hat die ihm im Rahmen der Ausbildung übertragenen Aufgaben ordnungsgemäß zu erfüllen, die Unfallverhütungsvorschriften genau zu beachten und die ihm anvertrauten Tiere, Geräte und Maschinen sorgsam zu behandeln.
+(2) Der Lehrling hat den Unterricht in der Berufsschule und die vorgeschriebenen Fachkurse regelmäßig und pünktlich zu besuchen. Er hat dem Dienstgeber (Vorgesetzten) das Zeugnis der Berufsschule (des Fachkurses) unmittelbar nach Erhalt und auf Verlangen die Hefte und sonstigen Unterlagen, insbesondere auch die Schularbeiten, vorzulegen.
 
 ## § 67
-<!-- {"label":"§ 67","id":"NOR12099480","since":"1980-07-01"} -->
+<!-- {"label":"§ 67","id":"NOR12114064","since":"1997-07-01","amended_by":"BGBl. I Nr. 61/1997"} -->
 
-Ausbildungspflicht
-§ 67. (1) Der Lehrling ist in seinem Fach gründlich auszubilden und mit allen Arbeiten, die für den Beruf notwendig sind, vertraut zu machen.
-(2) Dem Lehrling ist die zum Besuch der Berufsschule und der vorgeschriebenen Fachkurse notwendige Zeit ohne Schmälerung des Entgeltes freizugeben und es sind ihm die hiefür erforderlichen tatsächlichen Fahrtkosten für die Benützung eines öffentlichen Massenbeförderungsmittels zum und vom Schulort zu ersetzen. Er ist zum Besuch des Unterrichtes anzuhalten; die Überwachung des Schulbesuches ist durch An- und Abmeldung bei der Schulleitung zu ermöglichen.
-(3) Der Lehrling ist auf die Gefahren der Arbeit und insbesondere auf die Unfallverhütungsvorschriften aufmerksam zu machen. Die notwendigen Geräte und Maschinen sind ihm in unfallsicherem Zustand zur Verfügung zu stellen.
+**Ausbildungspflicht**
+§ 67. (1) Für die Ausbildung und Unterweisung des Lehrlings ist unter Bedachtnahme auf die Ausbildungsvorschriften des Lehrberufes zu sorgen.
+(2) Der Lehrling darf nur zu Tätigkeiten herangezogen werden, die mit dem Wesen der Ausbildung vereinbar sind.
+(3) Der Lehrling ist zur ordnungsgemäßen Erfüllung seiner Aufgaben und zu verantwortungsbewußtem Verhalten anzuleiten und auf die Unfallverhütungsvorschriften aufmerksam zu machen.
+(4) Dem Lehrling ist die zum Besuch der Berufsschule und der vorgeschriebenen Fachkurse notwendige Zeit ohne Schmälerung des Entgeltes freizugeben. Die hiefür erforderlichen tatsächlichen Fahrtkosten für die Benützung eines öffentlichen Massenbeförderungsmittels zum und vom Schulort sind ihm zu ersetzen. Der Lehrling ist zum regelmäßigen Besuch des Unterrichts anzuhalten.
+(5) Die Unterrichtszeit in der Berufsschule (den Fachkursen), zu deren Besuch der Lehrling gesetzlich verpflichtet ist, ist auf die Dauer der wöchentlichen Arbeitszeit anzurechnen.
+(6) In die Unterrichtszeit sind einzurechnen:
+- 1. Pausen in der Berufsschule, mit Ausnahme der Mittagspause;
+- 2. der Besuch von Freigegenständen und unverbindlichen Übungen im Ausmaß von höchstens zwei Unterrichtsstunden, Förderunterricht und Schulveranstaltungen in der Berufsschule im Sinne der §§ 12 und 13 Schulunterrichtsgesetz, BGBl. Nr. 472/1986.
+(7) Während der Dauer der Lehrzeit und der Behaltepflicht (§ 63 Abs. 4) ist dem Lehrling die zur erstmaligen Ablegung der Facharbeiter- bzw. Gehilfenprüfung und der in den Ausbildungsvorschriften vorgesehenen Zwischenprüfungen erforderliche Zeit unter Fortzahlung des Entgelts freizugeben.
+(8) Schülervertretern und Mitgliedern von Schülerbeiräten ist für die Erfüllung ihrer gesetzlichen Obliegenheiten die erforderliche Freizeit unter Fortzahlung des Entgelts zu gewähren, soweit die Wahrnehmung dieser Verpflichtungen in die Arbeitszeit fällt.
 
 ## § 68
 <!-- {"label":"§ 68","id":"NOR12099481","since":"1980-07-01"} -->
@@ -626,33 +707,42 @@ Betriebliche Lehrlingsausbildung
 - 4. Personen, die in dem jeweiligen Ausbildungszweig die Meisterprüfung abgelegt haben.
 
 ## § 69
-<!-- {"label":"§ 69","id":"NOR12099482","since":"1980-07-01"} -->
+<!-- {"label":"§ 69","id":"NOR12114065","since":"1997-07-01","amended_by":"BGBl. I Nr. 61/1997"} -->
 
-Beendigung des Lehrverhältnisses
+**Beendigung des Lehrverhältnisses**
 § 69. Das Lehrverhältnis endet in folgenden Fällen:
 - 1. Mit Ablauf der in § 64 angeführten Zeit;
 - 2. Tod des Lehrlings;
 - 3. Unmöglichkeit auf seiten des Lehrherrn oder des Lehrlings, die eingegangenen Verpflichtungen zu erfüllen;
 - 4. durch Auflösung aus wichtigen Gründen (§ 70);
-- 5. durch Kündigung (§ 71);
-- 6. bei Auflösung des Lehrbetriebes.
+- 5. durch einvernehmliche Auflösung (§ 70a);
+- 6. durch Kündigung (§ 71);
+- 7. bei Auflösung des Lehrbetriebes.
 
 ## § 70
-<!-- {"label":"§ 70","id":"NOR12099483","since":"1980-07-01"} -->
+<!-- {"label":"§ 70","id":"NOR12114066","since":"1997-07-01","amended_by":"BGBl. I Nr. 61/1997"} -->
 
-Auflösung des Lehrverhältnisses
-§ 70. (1) Das Lehrverhältnis kann vor Ablauf der Lehrzeit nur aus wichtigen Gründen gelöst werden; solche sind insbesondere auf Seite
-- a) des Lehrherrn,
-  - 1. wenn sich unzweifelhaft herausstellt, daß der Lehrling zur Erlernung des Berufes untauglich ist;
-  - 2. wenn der Lehrling sich eines Diebstahles, einer Veruntreuung oder einer sonstigen strafbaren Handlung schuldig gemacht hat, welche ihn vertrauensunwürdig erscheinen läßt;
-  - 3. wenn der Lehrling die Arbeit wiederholt unbefugt verlassen hat oder beharrlich seine Pflichten vernachlässigt;
-  - 4. wenn der Lehrling über sechs Monate wegen Krankheit an der Arbeit verhindert ist;
-  - 5. wenn der Lehrling durch mehr als drei Monate in Haft gehalten wird;
-- b) des Lehrlings oder seines gesetzlichen Vertreters;
-  - 1. wenn die Ausbildungspflicht nicht erfüllt wird;
-  - 2. wenn der Lehrling nicht ohne Schaden für seine Gesundheit im Lehrverhältnis bleiben kann;
-  - 3. wenn der Dienstgeber (Vorgesetzte) sich weigert, den Lehrling gegen Tätlichkeiten, Verletzungen der Sittlichkeit oder erhebliche Ehrverletzungen eines Mitbeschäftigten zu schützen;
-  - 4. wenn die Bestimmungen des § 60 (Schutz der Jugendlichen) dauernd verletzt werden.
+**Auflösung des Lehrverhältnisses**
+§ 70. (1) Das Lehrverhältnis kann vor Ablauf der Lehrzeit rechtswirksam nur aus wichtigen Gründen gelöst werden; solche sind insbesondere auf Seite
+- 1. des Lehrherrn,
+  - a) wenn der Lehrling sich eines Diebstahls, einer Veruntreuung oder einer sonstigen strafbaren Handlung schuldig gemacht hat, welche ihn vertrauensunwürdig erscheinen läßt;
+  - b) wenn der Lehrling die Arbeit wiederholt unbefugt verlassen hat oder beharrlich seine Pflichten vernachlässigt;
+  - c) wenn der Lehrling unfähig wird, den Lehrberuf zu erlernen, sofern innerhalb der vereinbarten Lehrzeit eine Wiedererlangung dieser Fähigkeit nicht zu erwarten ist;
+  - d) wenn der Lehrling durch mehr als drei Monate in Haft, ausgenommen Untersuchungshaft, gehalten wird;
+- 2. des Lehrlings oder seines gesetzlichen Vertreters,
+  - a) wenn die Ausbildungspflicht nicht erfüllt wird;
+  - b) wenn der Lehrling nicht ohne Schaden für seine Gesundheit im Lehrverhältnis bleiben kann;
+  - c) wenn Vorgesetzte den Lehrling zu unsittlichen oder gesetzwidrigen Handlungen zu verleiten suchen, ihn mißhandeln, körperlich züchtigen oder erheblich wörtlich beleidigen oder es unterlassen, den Lehrling vor Mißhandlungen, körperlicher Züchtigung, erheblicher wörtlicher Beleidigung oder unsittlichen Handlungen durch Vorgesetzte oder Dienstnehmer des Betriebes zu schützen;
+  - d) wenn der Dienstgeber wiederholt gegen die §§ 60, 60a oder 60b verstößt.
+(2) Die vorzeitige Auflösung des Lehrverhältnisses nach Abs. 1 kann rechtswirksam nur schriftlich erfolgen. Wird das Lehrverhältnis von einem minderjährigen Lehrling aus den in Abs. 1 Z 2 genannten Gründen vorzeitig aufgelöst, ist hiezu die Zustimmung seines gesetzlichen Vertreters erforderlich.
+
+## § 70a
+<!-- {"label":"§ 70a","id":"NOR12114067","since":"1997-07-01","amended_by":"BGBl. I Nr. 61/1997"} -->
+
+**Einvernehmliche Auflösung des Lehrverhältnisses**
+§ 70a. (1) Das Lehrverhältnis kann vor Ablauf der Lehrzeit einvernehmlich aufgelöst werden.
+(2) Die einvernehmliche Auflösung des Lehrverhältnisses nach Abs. 1 kann rechtswirksam nur schriftlich erfolgen und bedarf im Falle der Minderjährigkeit des Lehrlings der Zustimmung seines gesetzlichen Vertreters.
+(3) Bei einvernehmlicher Auflösung des Lehrverhältnisses muß eine Amtsbestätigung eines Gerichts (§ 92 Arbeits- und Sozialgerichtsgesetz – ASGG, BGBl. Nr. 104/1985) oder der gesetzlichen Interessenvertretung der Dienstnehmer vorliegen, aus der hervorgeht, daß der Lehrling über die Bestimmungen betreffend die Endigung und die einvernehmliche Auflösung des Lehrverhältnisses belehrt wurde.
 
 ## § 71
 <!-- {"label":"§ 71","id":"NOR12099484","since":"1980-07-01"} -->
@@ -818,12 +908,15 @@ Auflösung des Lehrverhältnisses
 § 92a. Soweit in diesem Bundesgesetz auf andere Bundesgesetze verwiesen wird, sind diese in der jeweils geltenden Fassung anzuwenden.
 
 ## § 93
-<!-- {"label":"§ 93","id":"NOR12107454","since":"1993-07-31","amended_by":"BGBl. Nr. 518/1993"} -->
+<!-- {"label":"§ 93","id":"NOR12114068","since":"1997-07-01","amended_by":"BGBl. I Nr. 61/1997"} -->
 
 8. ABSCHNITT
 Inkrafttreten
 § 93. (1) Dieses Bundesgesetz tritt mit 1. Juli 1980 in Kraft.
 (2) § 13 Abs. 3, § 14 Abs. 4, § 28 Abs. 1, 3c, 4, 4c und 4d in der Fassung des Bundesgesetzes BGBl. Nr. 518/1993 treten mit 1. Juli 1993 in Kraft.
+(3) In der Fassung des Bundesgesetzes BGBl. I Nr. 61/1997 treten in Kraft:
+- 1. § 94 mit 15. Februar 1997,
+- 2. § 1 Abs. 3, § 4, § 7a samt Überschrift, § 23 Abs. 2 Z 1a, § 28 Abs. 3a, § 29 samt Überschrift, § 48 Abs. 2, § 54 Abs. 1 Z 5 und 6, § 60 samt Überschrift, § 60a, § 60b, § 63 Abs. 4, die §§ 66 und 67 samt Überschriften, § 69 Z 5 bis 7 und die §§ 70 und 70a samt Überschriften mit 1. Juli 1997.
 
 ## § 94
 <!-- {"label":"§ 94","id":"NOR12114069","since":"1997-02-15","amended_by":"BGBl. I Nr. 61/1997"} -->
