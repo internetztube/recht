@@ -96,3 +96,8 @@ Anm. 1: „Hauptverband der österreichischen Sozialversicherungsträger“ ab 1
 <!-- {"label":"§ 15","id":"NOR12055555","since":"1996-12-31"} -->
 
 § 15. Mit der Vollziehung dieses Bundesgesetzes ist der Bundesminister für Finanzen, soweit die Sozialversicherungsträger und ihr Verband betroffen sind, im Einvernehmen mit dem Bundesminister für Arbeit und Soziales betraut.
+
+## § 16
+<!-- {"label":"§ 16","id":"NOR12056931","since":"1998-05-01","amended_by":"BGBl. I Nr. 62/1998"} -->
+
+§ 16. § 2 Abs. 1 und § 8 in der Fassung des Bundesgesetzes BGBl. I Nr. 62/1998 treten mit 1. Jänner 1998 in Kraft und sind auf Sachverhalte anzuwenden, die nach dem 31. Dezember 1997 verwirklicht wurden.
