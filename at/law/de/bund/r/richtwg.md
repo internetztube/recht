@@ -13,12 +13,12 @@ language_status: "official"
 # Richtwertgesetz
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR12037193","since":"1993-12-01"} -->
+<!-- {"label":"§ 1","id":"NOR40022132","since":"2002-01-01","amended_by":"BGBl. I Nr. 98/2001"} -->
 
 **I. Abschnitt**
 **Richtwert**
 § 1. (1) Der Richtwert ist jener Betrag, der für die mietrechtliche Normwohnung (§ 2) festgesetzt ist. Er bildet die Grundlage für die Berechnung des angemessenen Hauptmietzinses nach § 16 Abs. 2 MRG.
-(2) Der Bundesminister für Justiz hat für jedes Bundesland einen Richtwert in Schillingbeträgen je Quadratmeter der Nutzfläche und Monat für die mietrechtliche Normwohnung unter Bedachtnahme auf das Gutachten des Beirates (§ 7) und die in § 3 genannten Grundsätze durch Verordnung festzusetzen.
+(2) Der Bundesminister für Justiz hat für jedes Bundesland einen Richtwert in Eurobeträgen je Quadratmeter der Nutzfläche und Monat für die mietrechtliche Normwohnung unter Bedachtnahme auf das Gutachten des Beirates (§ 7) und die in § 3 genannten Grundsätze durch Verordnung festzusetzen.
 
 ## § 2
 <!-- {"label":"§ 2","id":"NOR12037194","since":"1993-12-01"} -->
@@ -47,10 +47,10 @@ language_status: "official"
 (2) Der Richtwert ist erstmals bis spätestens 28. Februar 1994 für jedes Bundesland festzusetzen und wird mit 1. März 1994 wirksam.
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR12037197","since":"1993-12-01"} -->
+<!-- {"label":"§ 5","id":"NOR40022133","since":"2002-01-01","amended_by":"BGBl. I Nr. 98/2001"} -->
 
 **Wertsicherung der Richtwerte**
-§ 5. Die Richtwerte vermindern oder erhöhen sich jährlich in dem Maß, das sich aus der Veränderung des vom Österreichischen Statistischen Zentralamt verlautbarten Verbraucherpreisindex 1986 oder des an seine Stelle tretenden Index im Jahresabstand gegenüber dem Zeitpunkt des Inkraftretens dieser Bestimmung oder gegenüber dem Zeitpunkt der neuerlichen Festsetzung der Richtwerte ergibt. Bei der Berechnung der jeweiligen neuen Richtwerte sind Beträge, die 5 Groschen nicht übersteigen, auf die nächstniedrigeren 10 Groschen abzurunden und Beträge, die 5 Groschen übersteigen, auf die nächsthöheren 10 Groschen aufzurunden. Die jeweiligen neuen Beträge gelten ab dem der Verlautbarung der Indexveränderung durch das Österreichische Statistische Zentralamt folgenden übernächsten Monatsersten. Der Bundesminister für Justiz hat die geänderten Richtwerte und den Zeitpunkt, an dem die Richtwertveränderung mietrechtlich wirksam wird, sowie die früheren Richtwerte und deren Geltungsdauer im Bundesgesetzblatt kundzumachen.
+§ 5. Die Richtwerte vermindern oder erhöhen sich jährlich in dem Maß, das sich aus der Veränderung des von der Bundesanstalt Statistik Österreich verlautbarten Verbraucherpreisindex 1986 oder des an seine Stelle tretenden Index im Jahresabstand gegenüber dem Zeitpunkt des In-Kraft-Tretens dieser Bestimmung oder gegenüber dem Zeitpunkt der neuerlichen Festsetzung der Richtwerte ergibt. Bei der Berechnung der neuen Richtwerte sind Beträge, die einen halben Cent nicht übersteigen, auf den nächstniedrigeren ganzen Cent abzurunden und Beträge, die einen halben Cent übersteigen, auf den nächsthöheren ganzen Cent aufzurunden. Die neuen Beträge gelten ab dem der Verlautbarung der Indexveränderung durch die Bundesanstalt Statistik Österreich folgenden übernächsten Monatsersten. Der Bundesminister für Justiz hat die geänderten Richtwerte und den Zeitpunkt, in dem die Richtwertveränderung mietrechtlich wirksam wird, im Bundesgesetzblatt kundzumachen.
 
 ## § 6
 <!-- {"label":"§ 6","id":"NOR40008302","since":"2000-07-01"} -->
