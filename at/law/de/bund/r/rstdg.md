@@ -638,6 +638,21 @@ Urlaubsanspruch.
 (2) Dem Richter kann bei Vorliegen besonders berücksichtigungswürdiger Umstände auf seinen Antrag der Verbrauch des ganzen oder eines Teiles des im nächsten Kalenderjahr gebührenden Urlaubes gewährt werden.
 (3) Die kalendermäßige Festlegung des Erholungsurlaubes ist unter Berücksichtigung der dienstlichen Interessen und der persönlichen Interessen des Richters so vorzunehmen, daß der Erholungsurlaub nach Möglichkeit ungeteilt verbraucht werden kann.
 
+## § 72
+<!-- {"label":"§ 72","id":"NOR12094630","since":"1986-01-01","amended_by":"BGBl. Nr. 574/1985"} -->
+
+Urlaubsausmaß.
+§ 72. (1) Hat das Dienstverhältnis ununterbrochen sechs Monate gedauert, so beträgt der Erholungsurlaub in jedem Kalenderjahr
+- 1. 30 Werktage für Richteramtsanwärter,
+- 2. 30 Werktage bei einer Dienstzeit von weniger als 14 Jahren,
+- 3. 32 Werktage bei einer Dienstzeit von 14 oder mehr Jahren und
+- 4. 36 Werktage bei einer Dienstzeit von 21 oder mehr Jahren und für die Richter der Gehaltsgruppe III sowie für die Richter mit festem Gehalt.
+(2) Für die Berechnung des Urlaubsausmaßes ist die vom Vorrückungsstichtag errechnete Gesamtdienstzeit maßgebend. Stichtag für die Ermittlung des Urlaubsausmaßes ist jeweils der 1. Juli.
+(3) Die für das höhere Urlaubsausmaß maßgebende Dienstzeit gilt auch dann als am 1. Juli erreicht, wenn sie vor Ablauf des dem 1. Juli folgenden 30. September vollendet wird.
+(4) In dem Kalenderjahr, in dem das öffentlichrechtliche Dienstverhältnis begründet wurde, beträgt das Urlaubsausmaß für jeden begonnenen Monat des Dienstverhältnisses ein Zwölftel des jährlichen Ausmaßes. Hat das Dienstverhältnis in diesem Kalenderjahr ununterbrochen sechs Monate gedauert, so gebührt der volle Urlaub. Der erstmalige Anspruch auf Erholungsurlaub entsteht, wenn das Dienstverhältnis ununterbrochen sechs Monate gedauert hat.
+(5) Fallen in ein Kalenderjahr Zeiten eines Karenzurlaubes, so gebührt ein Erholungsurlaub, soweit er noch nicht verbraucht worden ist, in dem Ausmaß, das dem um die Dauer des Karenzurlaubes verkürzten Kalenderjahr entspricht.
+(6) Ergeben sich bei der Ermittlung des Urlaubsausmaßes gemäß Abs. 4 und 5 Teile von Tagen, so sind sie auf ganze Tage aufzurunden.
+
 ## § 72a
 <!-- {"label":"§ 72a","id":"NOR12094631","since":"1984-10-13","amended_by":"BGBl. Nr. 395/1984"} -->
 
@@ -1450,6 +1465,16 @@ ARTIKEL III.
 Richteramtsanwärter.
 (1) Richteramtsanwärter sind die Bundesbeamten im richterlichen Vorbereitungsdienst.
 (2) Soweit dieses Bundesgesetz nicht besondere Vorschriften für die Richteramtsanwärter enthält, sind die für die Richter geltenden Vorschriften sinngemäß auf die Richteramtsanwärter anzuwenden; ausgenommen die Vorschriften der §§ 25 Abs. 3 und 4, 30 bis 33, 36 bis 49, 70, 77, 81, 82, 90, 92 bis 98.
+
+## Art. 4
+<!-- {"label":"Art. 4","id":"NOR12161139","since":"1986-01-01"} -->
+
+**Artikel IV**
+**(Anm.: aus BGBl. Nr. 574/1985, zu BGBl. Nr. 305/1961)**
+(1) Solange beim Arbeits- und Sozialgericht Wien (§ 2 Abs. 2 des Arbeits- und Sozialgerichtsgesetzes, BGBl. Nr. 104/1985) kein Personalsenat gebildet ist, hat die Aufgaben dieses Personalsenates der Personalsenat des Oberlandesgerichtes Wien wahrzunehmen; abweichend vom § 32 Abs. 1 des Richterdienstgesetzes ist nur ein Besetzungsvorschlag zu erstatten.
+(2) Der Präsident des Arbeits- und Sozialgerichtes Wien hat spätestens am 8. Jänner 1987 Tag und Stunde des Beginnes und des Endes der Wahl des Personalsenates zu bestimmen und den wahlberechtigten Richtern so rechtzeitig bekanntzugeben, daß ihnen die Verständigung spätestens eine Woche vor der Wahl zukommt. Die im § 38 Abs. 2 des Richterdienstgesetzes vorgesehene Einspruchsfrist sowie die im § 46 Abs. 1 des Richterdienstgesetzes vorgesehene Anfechtungsfrist werden bei der erstmaligen Wahl des Personalsenates des Arbeits- und Sozialgerichtes Wien auf jeweils eine Woche verkürzt; die Wahlkommission besteht aus dem Präsidenten des Arbeits- und Sozialgerichtes Wien als Vorsitzendem und den zwei an Lebensjahren ältesten Richtern dieses Gerichtshofes.
+(3) Mit der Bekanntgabe des Wahlergebnisses ist der Personalsenat zu seiner ersten Sitzung einzuberufen; diese Sitzung soll tunlichst innerhalb einer Woche stattfinden. Eine allfällige Wahlanfechtung hat keine aufschiebende Wirkung. Die Funktionsdauer auf Grund der erstmaligen Wahl endet mit Ablauf des 31. Dezember 1989.
+(4) Soweit die Amtsdauer von Beisitzern der Arbeitsgerichte, der arbeitsgerichtlichen Berufungssenate und des besonderen Senates des Obersten Gerichtshofes während des Jahres 1986 enden würde, wird die Amtsdauer bis zum Ablauf des 31. Dezember 1986 verlängert.
 
 ## Art. 5
 <!-- {"label":"Art. 5","id":"NOR12161135","since":"1979-07-01"} -->
