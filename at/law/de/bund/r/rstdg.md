@@ -385,7 +385,7 @@ Bildung der Personalsenate
 (4) Die Außensenatsmitglieder (Außensenatsersatzmitglieder) des Personalsenates des Obersten Gerichtshofes werden von den Wahlmitgliedern der Personalsenate der Oberlandesgerichte aus dem Kreis aller zum Stichtag (§ 37 Abs. 4) bei den Oberlandesgerichten und beim Obersten Gerichtshof wählbaren Richter gewählt.
 
 ## § 37
-<!-- {"label":"§ 37","id":"NOR12107802","since":"1995-10-01","amended_by":"BGBl. Nr. 507/1994"} -->
+<!-- {"label":"§ 37","id":"NOR12115525","since":"1998-01-01","amended_by":"BGBl. I Nr. 30/1998"} -->
 
 Wahlrecht
 § 37. (1) Wahlberechtigt sind - vorbehaltlich des Abs. 3 - beim Gerichtshof erster Instanz die bei diesem Gerichtshof und bei den ihm unterstellten Bezirksgerichten ernannten Richter, bei den anderen Gerichtshöfen die dort ernannten Richter. Die Richter für den Sprengel des Oberlandesgerichtes sind beim Oberlandesgericht wahlberechtigt.
@@ -753,44 +753,44 @@ Präsident des Obersten Gerichtshofes Gehalt
 Für die Sprengelrichter dürfen keine eigenen Gerichtsabteilungen eröffnet werden.
 
 ## § 65a
-<!-- {"label":"§ 65a","id":"NOR12110068","since":"1995-01-01","amended_by":"BGBl. Nr. 43/1995"} -->
+<!-- {"label":"§ 65a","id":"NOR12112743","since":"1998-01-01","amended_by":"BGBl. I Nr. 138/1997"} -->
 
 Gehalt des Richteramtsanwärters
-§ 65a. Das Gehalt des Richteramtsanwärters beträgt 21 830 S.
+§ 65a. Das Gehalt des Richteramtsanwärters beträgt 22 296 S.
 
 ## § 66
-<!-- {"label":"§ 66","id":"NOR12110069","since":"1995-01-01","amended_by":"BGBl. Nr. 43/1995"} -->
+<!-- {"label":"§ 66","id":"NOR12112744","since":"1998-01-01","amended_by":"BGBl. I Nr. 138/1997"} -->
 
 Gehalt des Richters.
 § 66. (1) Der Richter ist bei seiner Ernennung zum Richter in die Gehaltsgruppe I einzureihen. Wenn es jedoch besondere dienstliche Rücksichten geboten erscheinen lassen, kann der Richter durch Verfügung des Bundespräsidenten unmittelbar in eine höhere Gehaltsgruppe eingereiht werden; hiebei ist nach Maßgabe der Bestimmungen über den Vorrückungsstichtag auf die bisherige Berufslaufbahn und auf die künftige Verwendung des Richters Bedacht zu nehmen.
 (2) Das Gehalt des Richters wird durch die Gehaltsgruppe und in ihr durch die Gehaltsstufe bestimmt. Es beträgt:
----------------------------------------------------------------------
+--------------------------------------------------------------------
 in der Gehaltsgruppe
 in der ----------------------------------------------------
 Gehaltsstufe I II III
 ----------------------------------------------------
 Schilling
----------------------------------------------------------------------
-1 24 398 - -
-2 27 079 - -
-3 29 764 - -
-4 32 449 - -
-5 35 133 - -
-6 37 817 - -
-7 40 505 - -
-8 42 265 44 515 -
-9 44 816 47 198 47 827
-10 47 369 49 884 50 511
-11 49 924 52 570 55 882
-12 52 475 55 254 63 936
-13 55 026 57 935 66 620
-14 57 712 63 304 69 305
-15 60 394 68 672 71 987
-16 63 081 71 358 74 673
-Ein festes Gehalt gebührt dem
-- 1. Präsidenten des Oberlandesgerichtes im Ausmaß von 81 761 S,
-- 2. Vizepräsidenten des Obersten Gerichtshofes im Ausmaß von 81 761 S und
-- 3. dem Präsidenten des Obersten Gerichtshofes im Ausmaß von 90 895 S.
+--------------------------------------------------------------------
+1 24 864 - -
+2 27 545 - -
+3 30 230 - -
+4 32 915 - -
+5 35 599 - -
+6 38 283 - -
+7 40 971 - -
+8 42 731 44 981 -
+9 45 282 47 664 48 293
+10 47 835 50 350 50 977
+11 50 390 53 036 56 348
+12 52 941 55 720 64 402
+13 55 492 58 401 67 086
+14 58 178 63 770 69 771
+15 60 860 69 138 72 453
+16 63 547 71 824 75 139
+Ein festes Gehalt gebührt
+- 1. dem Präsidenten des Oberlandesgerichtes im Ausmaß von 82 227 S,
+- 2. dem Vizepräsidenten des Obersten Gerichtshofes im Ausmaß von 82 227 S und
+- 3. dem Präsidenten des Obersten Gerichtshofes im Ausmaß von 91 361 S.
 (3) Dem Richter ist die Zeit, die für die Festsetzung des Vorrückungsstichtages berücksichtigt worden ist, für die Vorrückung so weit anzurechnen, als sie vier Jahre übersteigt. Die Zeit, die der Richter nach Ablauf einer vierjährigen Rechtspraxis bis zur Ablegung der Richteramtsprüfung zurückgelegt hat, ist für die Vorrückung nicht anrechenbar, sofern den Richter an der verspäteten Ablegung der Richteramtsprüfung ein Verschulden trifft.
 (4) Wenn es besondere dienstliche Rücksichten geboten erscheinen lassen, kann bei der Ernennung zum Richter durch Verfügung des Bundespräsidenten unmittelbar eine höhere Gehaltsstufe zuerkannt werden. Abs. 1 letzter Halbsatz ist auch in diesen Fällen anzuwenden.
 (5) Der Richter der Gehaltsgruppe I erreicht die Gehaltsstufe 8 nur dann, wenn er mindestens eine seinem Dienstalter entsprechende Durchschnittsleistung erbringt.
