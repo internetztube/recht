@@ -420,7 +420,7 @@ zu errichten, zu erwerben und zu betreiben oder sich an solchen Einrichtungen zu
 § 24. Die Mittel der Kranken- und Pensionsversicherung sind durch Beiträge der Versicherten, in der Pensionsversicherung auch durch einen Beitrag des Bundes aufzubringen.
 
 ## § 25
-<!-- {"label":"§ 25","id":"NOR12116014","since":"1999-01-01","amended_by":"BGBl. I Nr. 139/1998"} -->
+<!-- {"label":"§ 25","id":"NOR12117777","since":"1999-08-20","amended_by":"BGBl. I Nr. 175/1999"} -->
 
 **Beitragsgrundlage**
 § 25. (1) Für die Ermittlung der Beitragsgrundlage für Pflichtversicherte gemäß § 2 Abs. 1 und § 3 Abs. 3 sind, soweit im folgenden nichts anderes bestimmt wird, die im jeweiligen Kalenderjahr auf einen Kalendermonat der Erwerbstätigkeit im Durchschnitt entfallenden Einkünfte aus einer oder mehreren Erwerbstätigkeiten, die der Pflichtversicherung nach diesem Bundesgesetz, unbeschadet einer Ausnahme gemäß § 4 Abs. 1 Z 5 und 6, unterliegen, heranzuziehen; als Einkünfte gelten die Einkünfte im Sinne des Einkommensteuergesetzes 1988. Als Einkünfte aus einer die Pflichtversicherung begründenden Erwerbstätigkeit gelten auch die Einkünfte als Geschäftsführer und die Einkünfte des zu einem Geschäftsführer bestellten Gesellschafters der Gesellschaft mit beschränkter Haftung.
@@ -430,13 +430,12 @@ zu errichten, zu erwerben und zu betreiben oder sich an solchen Einrichtungen zu
 - 3. vermindert um die auf Veräußerungsgewinne nach den Vorschriften des EStG 1988 entfallenden Beträge im Durchschnitt der Monate der Erwerbstätigkeit; diese Minderung tritt jedoch nur dann ein, wenn der Versicherte es beantragt und nur soweit, als der auf derartige Gewinne entfallende Betrag dem Sachanlagevermögen eines Betriebes des Versicherten oder einer Gesellschaft mit beschränkter Haftung, an der der Versicherte mit mehr als 25% beteiligt ist, zugeführt worden ist; diese Minderung ist bei der Feststellung der Ausnahme von der Pflichtversicherung gemäß § 4 Abs. 1 Z 5 und 6 nicht zu berücksichtigen; ein Antrag auf Minderung ist binnen einem Jahr ab dem Zeitpunkt des Eintritts der Fälligkeit des ersten Teilbetrags (§ 35 Abs. 3) der endgültigen Beiträge für jenen Zeitraum, für den eine Verminderung um den Veräußerungsgewinn begehrt wird, zu stellen.
 (3) Hat der Pflichtversicherte Einkünfte aus mehreren die Pflichtversicherung nach diesem Bundesgesetz begründenden Erwerbstätigkeiten, so ist die Summe der Einkünfte aus diesen Erwerbstätigkeiten für die Ermittlung der Beitragsgrundlage heranzuziehen.
 (4) Die Beitragsgrundlage gemäß Abs. 2 beträgt für jeden Beitragsmonat
-- 1. für Pflichtversicherte gemäß § 2 Abs. 1 Z 1 bis 3 und § 3 Abs. 3 mindestens 13 761 S (Anm. 1). Im Jahr 2002 ist der zum 1. Jänner festgestellte Betrag um 500 S zu erhöhen. Im Kalenderjahr des erstmaligen Eintritts einer Pflichtversicherung gemäß § 2 Abs. 1 Z 1 bis 3 oder § 3 Abs. 3 und in den darauffolgenden zwei Kalenderjahren tritt an die Stelle des Betrages von 13 761 S (Anm. 1) der in Z 2 lit. a genannte Betrag;
+- 1. für Pflichtversicherte gemäß § 2 Abs. 1 Z 1 bis 3 und § 3 Abs. 3 mindestens 13 761 S (Anm. 1). Im Kalenderjahr des erstmaligen Eintritts einer Pflichtversicherung gemäß § 2 Abs. 1 Z 1 bis 3 oder § 3 Abs. 3 und in den darauffolgenden zwei Kalenderjahren tritt an die Stelle des Betrages von 13 761 S der in Z 2 lit. a genannte Betrag;
 - 2. für Pflichtversicherte gemäß § 2 Abs. 1 Z 4
   - a) sofern sie ausschließlich eine betriebliche Tätigkeit ausüben, mindestens 7 400 S;
   - b) sofern sie sonstige Erwerbstätigkeiten ausüben oder Leistungen im Sinne des § 4 Abs. 1 Z 6 lit. b beziehen, mindestens 3 830 S (Anm. 2);
 - 3. für Pflichtversicherte gemäß § 3 Abs. 1 Z 2 mindestens 7 400 S.
-Besteht für einen Beitragsmonat eine Pflichtversicherung gemäß § 2 Abs. 1 Z 1 bis 3 bzw. § 3 Abs. 3 und § 2 Abs. 1 Z 4, gilt die Mindestbeitragsgrundlage eines Pflichtversicherten gemäß § 2 Abs. 1 Z 1 bis 3 bzw. § 3 Abs. 3.
-An die Stelle der Beträge gemäß Z 1 und Z 2 lit. b treten ab 1. Jänner eines jeden Jahres, erstmals ab 1. Jänner 1999, die unter Bedachtnahme auf § 51 mit der jeweiligen Aufwertungszahl (§ 47) vervielfachten Beträge.
+Besteht für einen Beitragsmonat eine Pflichtversicherung gemäß § 2 Abs. 1 Z 1 bis 3 bzw. § 3 Abs. 3 und § 2 Abs. 1 Z 4, gilt die Mindestbeitragsgrundlage eines Pflichtversicherten gemäß § 2 Abs. 1 Z 1 bis 3 bzw. § 3 Abs. 3. An die Stelle der Beträge gemäß Z 1 und Z 2 lit. b treten ab 1. Jänner eines jeden Jahres, erstmals ab 1. Jänner 1999, die unter Bedachtnahme auf § 51 mit der jeweiligen Aufwertungszahl (§ 47) vervielfachten Beträge.
 (5) Die Beitragsgrundlage darf die Höchstbeitragsgrundlage nicht überschreiten. Höchstbeitragsgrundlage für den Beitragsmonat ist der gemäß § 48 jeweils festgesetzte Betrag.
 (6) Die endgültige Beitragsgrundlage tritt an die Stelle der vorläufigen Beitragsgrundlage, sobald die hiefür notwendigen Nachweise vorliegen.
 (7) Vorläufige Beitragsgrundlagen gemäß § 25a, die gemäß Abs. 6 zum Stichtag (§ 113 Abs. 2) noch nicht nachbemessen sind, gelten als Beitragsgrundlagen gemäß Abs. 2.
@@ -524,11 +523,11 @@ der Beitragsgrundlage zu leisten. Besteht für einen Beitragsmonat eine Pflichtv
 (2) Der Bund hat an den Versicherungsträger einen Pauschalbetrag (Zusatzbeitrag) für jeden Angehörigen gemäß § 83 des im Präsenz- oder Ausbildungsdienst stehenden Versicherten in der jeweils gemäß § 56a Abs. 2 des Allgemeinen Sozialversicherungsgesetzes geltenden Höhe sowie für jeden Familienangehörigen des im Präsenz- oder Ausbildungsdienst stehenden Versicherten, für den eine Familienversicherung abgeschlossen wurde (§ 10), den Familienbeitrag in der bisherigen Höhe zu leisten.
 
 ## § 29
-<!-- {"label":"§ 29","id":"NOR12113603","since":"1998-01-01","amended_by":"BGBl. I Nr. 139/1997"} -->
+<!-- {"label":"§ 29","id":"NOR12117780","since":"1999-08-20","amended_by":"BGBl. I Nr. 175/1999"} -->
 
 **Beiträge in der Krankenversicherung für Pensionisten (Übergangsgeldbezieher)**
 § 29. (1) Von jeder an eine der im § 3 Abs. 1 Z 1 genannten Personen zur Auszahlung gelangenden Pension und Pensionssonderzahlung mit Ausnahme von Waisenpensionen wie auch von jedem Übergangsgeld, das an eine der im § 3 Abs. 1 Z 1 genannten Personen ausgezahlt wird, ist ein Betrag von 3,75 vH einzubehalten, wenn und solange sich der in Betracht kommende Pensionist (Übergangsgeldbezieher) ständig im Inland aufhält und nicht gemäß § 4 Abs. 1 oder 2 von der Pflichtversicherung ausgenommen ist. Zu den Pensionen sowie zu den Pensionssonderzahlungen zählen auch die Kinderzuschüsse und die Ausgleichszulagen. Der Einbehalt ist auch vorzunehmen, wenn sich der Pensionist (Übergangsgeldbezieher) ständig in einem Staat aufhält, mit dem ein zwischenstaatliches Übereinkommen besteht, auf Grund dessen Anspruch auf Sachleistungen bei Krankheit und Mutterschaft zu Lasten der österreichischen Sozialversicherung besteht, es sei denn, daß das Übereinkommen Gegenteiliges bestimmt.
-(2) Als Beitrag für die Pensionisten (Übergangsgeldbezieher) hat der Versicherungsträger als Träger der Pensionsversicherung nach diesem Bundesgesetz 250%, im Jahre 1998 247%, der gemäß Abs. 1 einbehaltenen Beträge, soweit diese Beträge nicht von gemäß § 8 Abs. 1 Z 1 lit. d des Allgemeinen Sozialversicherungsgesetzes pflichtversicherten Pensionisten (Übergangsgeldbezieher) einbehalten werden, an die von ihm durchgeführte Krankenversicherung nach diesem Bundesgesetz zu überweisen.
+(2) Als Beitrag für die Pensionisten (Übergangsgeldbezieher) hat der Versicherungsträger als Träger der Pensionsversicherung nach diesem Bundesgesetz 232%, in den Jahren 1999 und 2000 jeweils 250%, im Jahr 2001 220% und in den Jahren 2002 und 2003 jeweils 202%, der gemäß Abs. 1 einbehaltenen Beträge, soweit diese Beträge nicht von gemäß § 8 Abs. 1 Z 1 lit. d des Allgemeinen Sozialversicherungsgesetzes pflichtversicherten Pensionisten (Übergangsgeldbezieher) einbehalten werden, an die von ihm durchgeführte Krankenversicherung nach diesem Bundesgesetz zu überweisen.
 
 ## § 30
 <!-- {"label":"§ 30","id":"NOR12116022","since":"1998-01-01","amended_by":"BGBl. I Nr. 139/1998"} -->
@@ -3767,7 +3766,7 @@ gebührt zu der im Jänner 1997 bzw. Juli 1997 auszuzahlenden Pension eine zusä
 § 272. § 145 Abs. 5 Z 10a in der Fassung des Bundesgesetzes BGBl. I Nr. 61/1997 tritt mit 1. Jänner 1997 in Kraft.
 
 ## § 273
-<!-- {"label":"§ 273","id":"NOR12117250","since":"1998-08-01","amended_by":"BGBl. I Nr. 86/1999"} -->
+<!-- {"label":"§ 273","id":"NOR12117785","since":"1999-08-20","amended_by":"BGBl. I Nr. 175/1999"} -->
 
 **Schlußbestimmungen zu Art. 8, Abschnitt I des Arbeits- und Sozialrechts-Änderungsgesetzes 1997, BGBl. I Nr. 139 (Abschnitt I der 22. Novelle)**
 § 273. (1) Es treten in Kraft:
@@ -3785,7 +3784,7 @@ gebührt zu der im Jänner 1997 bzw. Juli 1997 auszuzahlenden Pension eine zusä
 - 2. die in § 3 Abs. 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 61/1997 angeführten selbständig Erwerbstätigen;
 - 3. die in § 4 Abs. 3 Z 1 bis 9 und 11 des Allgemeinen Sozialversicherungsgesetzes in der Fassung des Bundesgesetzes BGBl. I Nr. 79/1997 angeführten selbständig Erwerbstätigen;
 - 4. die in § 3 des Notarversicherungsgesetzes 1972 in der Fassung des Bundesgesetzes BGBl. Nr. 416/1996 angeführten selbständig Erwerbstätigen.
-(3a) Der Pflichtversicherungstatbestand des § 2 Abs. 1 Z 4 wird für Personen hinsichtlich ihrer Tätigkeit als Kunstschaffende erst mit 1. Jänner 2000 wirksam.
+(3a) Der Pflichtversicherungstatbestand des § 2 Abs. 1 Z 4 wird für Personen hinsichtlich ihrer Tätigkeit als Kunstschaffende erst mit 1. Jänner 2001 wirksam.
 (Anm.: Abs. 4 aufgehoben durch BGBl. I Nr. 86/1999)
 (5) Mitglieder der Kammer der Wirtschaftstreuhänder, der Österreichischen Dentistenkammer und der Tierärztekammern, freiberuflich tätige Journalisten und freiberuflich tätige bildende Künstler, die am 31. Dezember 1999 gemäß § 3 Abs. 3 der Pflichtversicherung in der Pensionsversicherung unterliegen, bleiben auch dann in der Pensionsversicherung nach diesem Bundesgesetz pflichtversichert, wenn sie ab dem 1. Jänner 2000 gemäß § 4 Abs. 1 Z 5 von der Pflichtversicherung in der Pensionsversicherung ausgenommen wären und sie das beantragen. Ein solcher Antrag ist bis zum 31. Dezember 2003 zu stellen.
 (6) Freiberuflich tätige bildende Künstler, freiberuflich tätige Pflichtmitglieder der Tierärztekammern und freiberuflich tätige Mitglieder der Österreichischen Dentistenkammer, die eine selbständige Erwerbstätigkeit ausüben und die am 31. Dezember 1999 nach den zu diesem Zeitpunkt geltenden Vorschriften des Allgemeinen Sozialversicherungsgesetzes in der Kranken- und Unfallversicherung pflichtversichert sind, nunmehr aber nach den Bestimmungen dieses Bundesgesetzes pflichtversichert wären, bleiben weiterhin nach den genannten Vorschriften des Allgemeinen Sozialversicherungsgesetzes in der Kranken- und Unfallversicherung pflichtversichert, so lange die selbständige Erwerbstätigkeit, welche die Pflichtversicherung nach den bisherigen Vorschriften begründet hat, weiter ausgeübt wird und keine Änderung des maßgeblichen Sachverhaltes eintritt. Dabei gilt der Anfall einer Pension nach diesem oder einem anderen Bundesgesetz nicht als Änderung des maßgeblichen Sachverhaltes.
@@ -3947,6 +3946,40 @@ der Beitragsgrundlage zu leisten.
 § 280. (1) Die §§ 35 Abs. 1, 46 Abs. 1 und 71 Abs. 1 Z 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 106/1999 treten mit 1. Oktober 1999 in Kraft.
 (2) § 46 Abs. 2 tritt mit Ablauf des 30. September 1999 außer Kraft.
 (3) § 46 Abs. 1 und 2 in der am 30. September 1999 geltenden Fassung ist dann weiterhin auf zivilgerichtliche Verfahren oder auf Exekutionsverfahren (§ 10 Abs. 3 des Gerichtsgebührengesetzes) anzuwenden, wenn die Klage, der verfahrenseinleitende Antrag, die Rechtsmittelschrift oder der Exekutionsantrag vor dem 1. Oktober 1999 bei Gericht angebracht wurde.
+
+## § 281
+<!-- {"label":"§ 281","id":"NOR12117786","since":"1999-08-20","amended_by":"BGBl. I Nr. 175/1999"} -->
+
+**Schlußbestimmungen zum Bundesgesetz BGBl. I Nr. 175/1999 (24. Novelle)**
+§ 281. (1) Es treten in Kraft:
+- 1. mit 1. Juli 1999 der 5. Unterabschnitt des Abschnittes II des Ersten Teiles und § 229e in der Fassung des Bundesgesetzes BGBl. I Nr. 175/1999;
+- 2. mit 1. Jänner 2000 die §§ 26 Überschrift, Abs. 3 und 5, 85 Abs. 3, 86 Abs. 5 lit. d und e sowie 87 Abs. 1 und 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 175/1999.
+(2) Für den Fall, daß
+- 1. die Mitglieder einer der im § 3 Abs. 3 Z 1 und Z 3 genannten Berufsgruppen,
+- 2. die Mitglieder einer der im § 2 des Bundesgesetzes über die Sozialversicherung freiberuflich selbständig Erwerbstätiger, BGBl. Nr. 624/1978, genannten Berufsgruppen und
+- 3. Personen, die gemäß § 3 NVG 1972 versichert sind oder eine Pension nach dem NVG 1972 beziehen,
+ab dem 1. Jänner 2000 in der Kranken- und Pensionsversicherung nach diesem Bundesgesetz, dem FSVG oder dem NVG 1972 pflichtversichert sind, unterliegen jene Mitglieder dieser Berufsgruppen, die eine Pension beziehen, deren Stichtag vor dem 1. Jänner 2000 liegt, auf Antrag der Krankenversicherung nach § 3 Abs. 1 Z 1, wobei § 29 anzuwenden ist. Der Antrag ist bis zum 31. Dezember 2000 zu stellen.
+(3) Für Pensionen, deren Stichtag nach dem 31. Dezember 1999 liegt und deren Bezieher während ihrer freiberuflichen Erwerbstätigkeit ab dem 1. Jänner 2000 nach § 2 Abs. 1 Z 4 in der Krankenversicherung pflichtversichert waren, sind die Voraussetzungen des § 4 Abs. 2 Z 6 lit. a erst ab dem 1. Jänner 2000 zu prüfen.
+(4) Personen, die am 31. Dezember 1999 von der Pflichtversicherung in der Krankenversicherung ausgenommen waren, sind Personen gleichzuhalten, die gemäß § 5 von der Pflichtversicherung in der Krankenversicherung ausgenommen sind.
+(4a) Die im § 3 Abs. 3 Z 4 in der am 31. Dezember 1999 geltenden Fassung genannten freiberuflich tätigen bildenden Künstler sind bis zum Ablauf des 31. Dezember 2000, unter Anwendung des § 194 Abs. 2 in der am 31. Dezember 1999 geltenden Fassung, nach den für sie jeweils geltenden Bestimmungen dieses Bundesgesetzes pflichtversichert.
+(4b) Personen, die im Jahr 1999 durch mindestens sechs Monate gemäß § 85 Abs. 2 lit. c in Verbindung mit Abs. 3 anstelle von Sachleistungen Anspruch auf die Gewährung von baren Leistungen haben und für die in der Zeit vom 1. Jänner 2000 bis längstens 31. Dezember 2001 auch nach anderen bundesgesetzlichen Vorschriften eine Pflichtversicherung in der Krankenversicherung begründet wird, haben weiterhin Anspruch auf die Gewährung von baren Leistungen, solange keine Änderung des maßgeblichen Sachverhaltes eintritt und unbeschadet der Bestimmungen des § 274 Abs. 4 die vollen Beiträge entrichtet werden. Voraussetzung für einen solchen Anspruch ist die Entrichtung eines Beitrages gemäß § 25a Abs. 4.
+(5) § 259 Abs. 9 ist ab 1. Jänner 2000 mit folgenden Maßgaben anzuwenden:
+- 1. § 130 Abs. 2 in der am 30. Juni 1993 geltenden Fassung ist weiterhin maßgebend, sofern nach dem Stichtag der weggefallenen Leistung kein weiterer Beitragsmonat der Pflichtversicherung erworben worden ist.
+- 2. Abweichend von § 139 in der am 30. Juni 1993 geltenden Fassung ist der Steigerungsbetrag nach den Z 3 bis 5 zu ermitteln, sofern mindestens ein Beitragsmonat der Pflichtversicherung nach dem Stichtag der weggefallenen Leistung erworben worden ist (§ 130 Abs. 3).
+- 3. Die Summe der Hundertsätze nach § 139 Abs. 2 in der am 30. Juni 1993 geltenden Fassung bzw. nach § 139 Abs. 2 und 3 in der am 31. Dezember 1984 geltenden Fassung der weggefallenen Leistung ist um einen Faktor zu vervielfachen, der sich aus der Teilung der Versicherungsmonate zum Stichtag der neu anfallenden Leistung durch die Versicherungsmonate zum Stichtag der weggefallenen Leistung errechnet. Dabei ist die Zahl der Versicherungsmonate der neu anfallenden Leistung auf Grund der am Stichtag der neu anfallenden Leistung geltenden Rechtslage zu ermitteln.
+- 4. Die für die Ermittlung des Steigerungsbetrages der neu anfallenden Leistung zu berücksichtigende Bemessungsgrundlage ergibt sich aus der Teilung des Steigerungsbetrages der weggefallenen Leistung durch die Summe der für diesen Steigerungsbetrag maßgebenden Hundertsätze unter Anwendung des § 50 Abs. 4. Ist die Bemessungsgrundlage nach § 122 zu der am Stichtag der neu anfallenden Leistung geltenden Rechtslage jedoch höher, so ist für die Berechnung des Steigerungsbetrages ausschließlich diese Bemessungsgrundlage heranzuziehen.
+- 5. Der Steigerungsbetrag nach Z 4 ist nach oben hin mit 80% der zur Anwendung kommenden Bemessungsgrundlage begrenzt.
+- 6. Die Z 3 bis 5 sind auch bei einem Antrag auf vorzeitige Alterspension nach § 131 oder § 131a anzuwenden, wenn bereits ein rechtskräftig zuerkannter Anspruch auf eine Pension aus dem Versicherungsfall der dauernden Erwerbsunfähigkeit nach diesem Bundesgesetz oder dem BSVG oder aus dem Versicherungsfall der Invalidität oder Berufsunfähigkeit nach dem ASVG, deren Stichtag vor dem 1. Juli 1993 liegt, besteht oder bestanden hat und nicht entzogen wurde.
+(6) Personen, die am 31. Dezember 1999 Anspruch auf eine Zuschußleistung des Pensionsinstitutes für Verkehr und öffentliche Einrichtungen haben, gebührt ein besonderer Steigerungsbetrag im Sinne des § 141 Abs. 7 nach Maßgabe der folgenden Sätze. Die Beiträge, die der Bemessung dieses besonderen Steigerungsbetrages zugrunde zu legen sind, gelten als zur Höherversicherung geleistet. Über den besonderen Steigerungsbetrag hat das Pensionsinstitut für Verkehr und öffentliche Einrichtungen einen Bescheid zum Stichtag 31. Dezember 1999 zu erlassen. Der besondere Steigerungsbetrag gebührt
+- 1. im Ausmaß der Ruhegenuß-Zuschußleistung zum 31. Dezember 1999, wenn diese Leistung vor dem 1. Jänner 1983 angefallen ist;
+- 2. im Ausmaß der Hinterbliebenenversorgungsgenuß-Zuschußleistung zum 31. Dezember 1999, wenn diese Leistung auf eine Ruhegenuß-Zuschußleistung zurückgeht, die vor dem 1. Jänner 1983 angefallen ist;
+- 3. im Ausmaß der Ruhegenuß-Zuschußleistung zum 31. Dezember 1999, wenn
+  - a) diese Leistung nach dem 31. Dezember 1982 angefallen ist und
+  - b) die Ruhegenuß-Zuschußleistung zum 31. Dezember 1999, die aus Leistungsteilen für Beitragsgrundlagen unter der jeweils geltenden Höchstbeitragsgrundlage entstanden ist, nicht um mehr als 175 S monatlich höher ist als bei Neuberechnung dieser Leistung unter Anwendung des am 1. Jänner 1999 geltenden Leistungsrechtes;
+- 4. im Ausmaß der Hinterbliebenenversorgungsgenuß-Zuschußleistung zum 31. Dezember 1999, wenn
+  - a) diese Leistung auf eine Ruhegenuß-Zuschußleistung zurückgeht, die nach dem 31. Dezember 1982 angefallen ist, und
+  - b) die Hinterbliebenenversorgungsgenuß-Zuschußleistung zum 31. Dezember 1999, die aus Leistungsteilen für Beitragsgrundlagen unter der jeweils geltenden Höchstbeitragsgrundlage entstanden ist, nicht um mehr als 175 S monatlich höher ist als bei Neuberechnung dieser Leistung unter Anwendung des am 1. Jänner 1999 geltenden Leistungsrechtes.
+Leistungsteile für Beitragsgrundlagen über der jeweils geltenden Höchstbeitragsgrundlage sind der Bemessung des besonderen Steigerungsbetrages nicht zugrunde zu legen, wenn sich dieser dadurch um mehr als 100 S monatlich erhöhen würde.
 
 ## Art. 2
 <!-- {"label":"Art. 2","id":"NOR12161291","since":"1993-07-01","amended_by":"BGBl. Nr. 336/1993"} -->
