@@ -41,20 +41,20 @@ Kollektivverträge
 (2) Werden Gruppen von Vertragsbediensteten nach § 1 Abs. 4 durch Verordnung der Bundesregierung der Anwendung dieses Bundesgesetzes unterstellt, so erlöschen die Rechtswirkungen eines für sie geltenden oder nach § 13 des Arbeitsverfassungsgesetzes weiterwirkenden Kollektivvertrages, einer für sie geltenden Satzung (§ 18 des Arbeitsverfassungsgesetzes) oder der sonst für sie geltenden Bestimmungen in dem Zeitpunkt, in dem für sie die Bestimmungen dieses Bundesgesetzes wirksam werden.
 
 ## § 2a
-<!-- {"label":"§ 2a","id":"NOR12113382","since":"1998-01-01","amended_by":"BGBl. I Nr. 130/1997"} -->
+<!-- {"label":"§ 2a","id":"NOR40010487","since":"2000-04-01","amended_by":"BGBl. I Nr. 94/2000"} -->
 
 Stellenplan und Planstellen
 § 2a. (1) Der Stellenplan ist jener Teil des jährlichen Bundesfinanzgesetzes, der durch die Festlegung von Planstellen die höchstzulässige Personalkapazität des Bundes für das betreffende Jahr bestimmt. Im Stellenplan sind die Planstellen nach dienstrechtlichen Merkmalen unter Berücksichtigung der Arbeitsplatzbewertung auszuweisen.
 (2) Im Stellenplan dürfen Planstellen für Vertragsbedienstete nur in der Art und Anzahl vorgesehen werden, die zur Bewältigung der Aufgaben des Bundes zwingend notwendig sind.
-(3) Die für die Bundesbeamten geltenden gesetzlichen Bestimmungen über die Mitwirkung des Bundesministers für Finanzen an der Besetzung einer Planstelle und die Antragstellung hiefür sind auch auf Vertragsbedienstete anzuwenden.
+(3) Die für die Bundesbeamten geltenden gesetzlichen Bestimmungen über die Mitwirkung des Bundesministers für öffentliche Leistung und Sport an der Besetzung einer Planstelle und die Antragstellung hiefür sind auch auf Vertragsbedienstete anzuwenden.
 (4) Die Abs. 1 bis 3 sind abweichend von den Bestimmungen des § 1 auf alle Bundesbediensteten anzuwenden, die nicht Beamte sind.
 (5) Durch die Abs. 1 bis 4 werden die wechselseitigen Rechtsbeziehungen zwischen Dienstgeber und Dienstnehmer nicht berührt.
 
 ## § 2b
-<!-- {"label":"§ 2b","id":"NOR12116799","since":"1999-01-01","amended_by":"BGBl. I Nr. 10/1999"} -->
+<!-- {"label":"§ 2b","id":"NOR40010488","since":"2000-04-01","amended_by":"BGBl. I Nr. 94/2000"} -->
 
 Eignungsausbildung
-§ 2b. (1) Zur fachlichen Vorbereitung und Feststellung der Eignung von Bewerbern für Verwendungen des Gehobenen und des Mittleren Dienstes kann der jeweils zuständige Bundesminister in seinem Ressort eine Eignungsausbildung einrichten. Er hat die Anzahl der jährlich zur Eignungsausbildung zuzulassenden Teilnehmer im voraus im Einvernehmen mit dem Bundesminister für Finanzen festzulegen.
+§ 2b. (1) Zur fachlichen Vorbereitung und Feststellung der Eignung von Bewerbern für Verwendungen des Gehobenen und des Mittleren Dienstes kann der jeweils zuständige Bundesminister in seinem Ressort eine Eignungsausbildung einrichten. Er hat die Anzahl der jährlich zur Eignungsausbildung zuzulassenden Teilnehmer im voraus im Einvernehmen mit dem Bundesminister für öffentliche Leistung und Sport festzulegen.
 (2) Zu dieser Eignungsausbildung kann der zuständige Bundesminister Bewerber zulassen, die
   - 1. a) bei Tätigkeiten, die den im § 6c genannten Verwendungen entsprechen, die österreichische Staatsbürgerschaft,
   - b) bei sonstigen Tätigkeiten die österreichische Staatsbürgerschaft oder die Staatsangehörigkeit eines vom § 3 Abs. 1 Z 1 lit. b erfaßten Landes
@@ -541,17 +541,17 @@ Im Ausland verwendete Vertragsbedienstete
 (4) Eine Dienstfreistellung nach Abs. 1 und 2 gilt als eine durch Krankheit verursachte Abwesenheit vom Dienst.
 
 ## § 25
-<!-- {"label":"§ 25","id":"NOR12096056","since":"1970-09-01","amended_by":"BGBl. Nr. 246/1970"} -->
+<!-- {"label":"§ 25","id":"NOR40010503","since":"2000-04-01","amended_by":"BGBl. I Nr. 94/2000"} -->
 
 Vorschuß und Geldaushilfe
 § 25. (1) Ist der Vertragsbedienstete unverschuldet in Notlage geraten oder liegen sonst berücksichtigungswürdige Gründe vor, so kann ihm auf Ansuchen ein Vorschuß bis zur Höhe des zweifachen Monatsentgeltes gewährt werden. Die Gewährung des Vorschusses kann von Sicherstellungen abhängig gemacht werden.
 (2) Der Vorschuß ist durch Abzug vom gebührenden Monatsentgelt längstens binnen 18 Monaten hereinzubringen; bei der Festsetzung der Abzugsraten ist auf die wirtschaftlichen Verhältnisse des Vertragsbediensteten billige Rücksicht zu nehmen. Der Vertragsbedienstete kann den Vorschuß auch vorzeitig zurückzahlen. Scheidet der Vertragsbedienstete aus dem Dienstverhältnis aus, so können zur Deckung eines noch nicht zur Gänze zurückgezahlten Vorschusses die dem ausscheidenden Vertragsbediensteten zustehenden Geldleistungen herangezogen werden.
-(3) Wenn besonders berücksichtigungswürdige Gründe vorliegen, können auch ein höherer Vorschuß und längere Rückzahlungsfristen bewilligt werden. Zur Gewährung eines Vorschusses, der die Höhe des zweifachen Monatsentgeltes übersteigt oder der binnen einem Zeitraum von mehr als 18 Monaten zurückgezahlt werden soll, ist die Zustimmung des Bundesministeriums für Finanzen erforderlich.
+(3) Wenn besonders berücksichtigungswürdige Gründe vorliegen, können auch ein höherer Vorschuß und längere Rückzahlungsfristen bewilligt werden. Zur Gewährung eines Vorschusses, der die Höhe des zweifachen Monatsentgeltes übersteigt oder der binnen einem Zeitraum von mehr als 18 Monaten zurückgezahlt werden soll, ist die Zustimmung des Bundesministeriums für öffentliche Leistung und Sport erforderlich.
 (4) Die Bestimmungen der Abs. 1 bis 3 sind auf Vertragsbedienstete, mit denen ein Dienstverhältnis auf bestimmte Zeit eingegangen wurde, nicht anzuwenden.
 (5) Ist der Vertragsbedienstete unverschuldet in Notlage geraten oder liegen sonst berücksichtigungswürdige Gründe vor, so kann ihm auch eine Geldaushilfe gewährt werden.
 
 ## § 26
-<!-- {"label":"§ 26","id":"NOR40019824","since":"2000-01-14","amended_by":"BGBl. I Nr. 87/2001"} -->
+<!-- {"label":"§ 26","id":"NOR40019826","since":"2000-04-01","amended_by":"BGBl. I Nr. 87/2001"} -->
 
 § 26. (1) Der Vorrückungsstichtag ist dadurch zu ermitteln, daß - unter Ausschluß der vor der Vollendung des 18. Lebensjahres liegenden Zeiten und unter Beachtung der einschränkenden Bestimmungen der Abs. 4 bis 8 - dem Tag der Anstellung vorangesetzt werden:
 - 1. die im Abs. 2 angeführten Zeiten zur Gänze,
@@ -758,24 +758,25 @@ Heimaturlaub
 (4) Das Nähere ist durch Verordnung der Bundesregierung zu regeln, insbesondere inwieweit dem Vertragsbediensteten anläßlich des Heimaturlaubes für ihn, für seinen Ehegatten und für die bei der Bemessung der Kinderzulage berücksichtigten Kinder die Kosten der Reise vom Dienstort nach Österreich und zurück zu ersetzen sind.
 
 ## § 29a
-<!-- {"label":"§ 29a","id":"NOR12113044","since":"1997-02-15","amended_by":"BGBl. I Nr. 61/1997"} -->
+<!-- {"label":"§ 29a","id":"NOR40010512","since":"2000-04-01","amended_by":"BGBl. I Nr. 94/2000"} -->
 
 Sonderurlaub
 § 29a. (1) Dem Vertragsbediensteten kann auf sein Ansuchen aus wichtigen persönlichen oder familiären Gründen oder aus einem sonstigen besonderen Anlaß ein Sonderurlaub gewährt werden.
 (2) Für die Zeit des Sonderurlaubes behält der Vertragsbedienstete den Anspruch auf die vollen Bezüge.
 (3) Der Sonderurlaub darf nur gewährt werden, wenn keine zwingenden dienstlichen Erfordernisse entgegenstehen, und darf die dem Anlaß angemessene Dauer nicht übersteigen.
-(4) Die Gewährung eines Sonderurlaubes, der ununterbrochen mehr als drei Monate dauern soll, bedarf der Zustimmung des Bundesministers für Finanzen.
+(4) Die Gewährung eines Sonderurlaubes, der ununterbrochen mehr als drei Monate dauern soll, bedarf der Zustimmung des Bundesministers für öffentliche Leistung und Sport.
 
 ## § 29b
-<!-- {"label":"§ 29b","id":"NOR40001985","since":"2000-01-01","amended_by":"BGBl. I Nr. 6/2000"} -->
+<!-- {"label":"§ 29b","id":"NOR40010513","since":"2000-04-01","amended_by":"BGBl. I Nr. 94/2000"} -->
 
 Karenzurlaub
 § 29b. (1) Dem Vertragsbediensteten kann auf Antrag ein Urlaub unter Entfall der Bezüge (Karenzurlaub) gewährt werden, sofern nicht zwingende dienstliche Gründe entgegenstehen.
 (2) Ein Vertragsbediensteter,
 - 1. mit dem ein befristetes Dienstverhältnis zu einem Land oder zur Gemeinde Wien als Mitglied eines unabhängigen Verwaltungssenates begründet wird oder
 - 2. der befristet zum Mitglied eines Organes einer zwischenstaatlichen Einrichtung über Vorschlag der oder im Einvernehmen mit der Republik Österreich bestellt wird oder
-- 3. der zum Vizepräsidenten eines Landesschulrates oder des Stadtschulrates für Wien bestellt wird,
-ist für die Dauer der Mitgliedschaft zum unabhängigen Verwaltungssenat oder zu einem Organ einer zwischenstaatlichen Einrichtung oder der Bestellung zum Vizepräsidenten gegen Entfall der Bezüge beurlaubt.
+- 3. der zum Vizepräsidenten eines Landesschulrates oder des Stadtschulrates Wien bestellt wird oder
+- 4. der mit der Funktion eines Generalsekretärs gemäß § 7 Abs. 11 des Bundesministeriengesetzes 1986, BGBl. Nr. 76, für einen fünf Jahre nicht übersteigenden Zeitraum durch Dienstvertrag betraut wird, wobei neuerliche Betrauungen zulässig sind,
+ist für die Dauer der Mitgliedschaft zum unabhängigen Verwaltungssenat oder zu einem Organ einer zwischenstaatlichen Einrichtung oder der Bestellung zum Vizepräsidenten oder der Betrauung mit der Funktion eines Generalsekretärs gegen Entfall der Bezüge beurlaubt.
 (3) Ein Karenzurlaub endet spätestens mit Ablauf des Kalendermonates, in dem er gemeinsam mit früheren Karenzurlauben oder Freistellungen nach § 160 Abs. 2 Z 2 BDG 1979 eine Gesamtdauer von zehn Jahren erreicht. Auf die Gesamtdauer von zehn Jahren sind frühere, nach dienstrechtlichen Vorschriften des Bundes gewährte Karenzurlaube anzurechnen, ausgenommen Karenzurlaube nach den §§ 15 bis 15d und 15i MSchG oder nach den §§ 2 bis 6 und 9 EKUG.
 (4) Abs. 3 gilt nicht für Karenzurlaube,
 - 1. die zur Betreuung
@@ -1085,11 +1086,11 @@ Die in Z 2 lit. b angeführten Ausschlußgründe liegen nicht vor, wenn das Dien
 hat, innerhalb von sechs Monaten nach Beendigung dieses Dienstverhältnisses in ein Dienstverhältnis zu einer inländischen Gebietskörperschaft aufgenommen, so hat er dem Bund die anläßlich der Beendigung des bisherigen Dienstverhältnisses erhaltene Abfertigung zurückzuerstatten.
 
 ## § 36
-<!-- {"label":"§ 36","id":"NOR12116822","since":"1999-01-01","amended_by":"BGBl. I Nr. 10/1999"} -->
+<!-- {"label":"§ 36","id":"NOR40010515","since":"2000-04-01","amended_by":"BGBl. I Nr. 94/2000"} -->
 
 Sonderverträge
-§ 36. (1) In Ausnahmefällen können im Dienstvertrag Regelungen getroffen werden, die von diesem Bundesgesetz abweichen. Solche Dienstverträge sind als Sonderverträge zu bezeichnen und bedürfen der Genehmigung des Bundesministers für Finanzen.
-(2) Der Bundesminister für Finanzen kann bei Bedarf verbindliche Richtlinien für die einheitliche Gestaltung bestimmter Arten von Sonderverträgen festlegen. Für den Abschluß solcher Sonderverträge kann vom Bundesminister für Finanzen eine generelle Genehmigung erteilt werden.
+§ 36. (1) In Ausnahmefällen können im Dienstvertrag Regelungen getroffen werden, die von diesem Bundesgesetz abweichen. Solche Dienstverträge sind als Sonderverträge zu bezeichnen und bedürfen der Genehmigung des Bundesministers für öffentliche Leistung und Sport.
+(2) Der Bundesminister für öffentliche Leistung und Sport kann bei Bedarf verbindliche Richtlinien für die einheitliche Gestaltung bestimmter Arten von Sonderverträgen festlegen. Für den Abschluß solcher Sonderverträge kann vom Bundesminister für öffentliche Leistung und Sport eine generelle Genehmigung erteilt werden.
 (3) Bei Bedarf kann in den Richtlinien nach Abs. 2 auch bestimmt werden, daß der Abschluß solcher Sonderverträge nur mit Inhabern bestimmter, in den Richtlinien angeführter Arten von Arbeitsplätzen zulässig ist.
 (4) Auf Sonderverträge, die anläßlich der Betrauung mit einer Leitungsfunktion befristet abgeschlossen werden, ist § 4 Abs. 4 nicht anzuwenden.
 
@@ -1590,7 +1591,7 @@ Vertragsassistenten
 (6) Überdies dürfen Vertragsassistenten, deren Personalaufwand nicht vom Bund, sondern von einem Dritten getragen wird, vorübergehend weiterverwendet werden; Neuaufnahmen sind unzulässig.
 
 ## § 52
-<!-- {"label":"§ 52","id":"NOR40001999","since":"2000-01-01","amended_by":"BGBl. I Nr. 6/2000"} -->
+<!-- {"label":"§ 52","id":"NOR40010541","since":"2000-04-01","amended_by":"BGBl. I Nr. 94/2000"} -->
 
 Verwendungsdauer
 § 52. (1) Das Dienstverhältnis des Vertragsassistenten ist vorerst mit zwei Jahren zu befristen. Eine kürzere Dauer des Dienstverhältnisses kann in begründeten Fällen vereinbart werden. Sie ist jedenfalls dann zu vereinbaren, wenn dies auf Grund anderer gesetzlicher Bestimmungen erforderlich ist. Eine Weiterbestellung ist nach Maßgabe der wissenschaftlichen oder künstlerischen Eignung des Vertragsassistenten möglich, soweit nicht § 51 Abs. 3 Z 2 entgegensteht.
@@ -1607,7 +1608,7 @@ Verwendungsdauer
 - 1. Zeiten, in denen der Vertragsassistent nach Art. VI des Bundesgesetzes BGBl. Nr. 612/1983 oder nach § 29f in der bis zum 30. Juni 1997 geltenden Fassung oder gemäß § 29h oder § 29i freizustellen war oder Anspruch auf Gewährung der erforderlichen freien Zeit hatte,
 - 2. Zeiten von Karenzurlauben gemäß § 29b Abs. 8.
 (6) Das Dienstverhältnis eines Vertragsassistenten, der sich am 30. September 1996 seit mehr als zwei Jahren in dieser Verwendung befindet und der bis zum spätest möglichen Zeitpunkt der Antragstellung auf Verlängerung seines Dienstverhältnisses gemäß § 52a Abs. 1 zwar die Voraussetzungen des § 52a Abs. 2 Z 4, noch nicht aber die des § 52a Abs. 2 Z 2 erfüllt, ist abweichend von Abs. 2 bis 5 auf Antrag um zwei Jahre zu verlängern. Wird innerhalb dieses Zeitraumes das fehlende Erfordernis erbracht, so gilt das Dienstverhältnis mit dem auf die Erfüllung des Erfordernisses folgenden Monatsersten als gemäß § 52a Abs. 1 verlängert.
-(7) Die Weiterbestellung eines gemäß § 51 Abs. 5 aufgenommenen Vertragsassistenten bedarf der Zustimmung des Bundesministers für Wissenschaft und Verkehr.
+(7) (Anm.: aufgehoben durch BGBl. I Nr. 94/2000)
 
 ## § 52a
 <!-- {"label":"§ 52a","id":"NOR40002000","since":"2000-01-01","amended_by":"BGBl. I Nr. 6/2000"} -->
@@ -1626,13 +1627,13 @@ Verwendungsdauer
 - 3. Zeiten von Karenzurlauben gemäß § 29b Abs. 8.
 
 ## § 52b
-<!-- {"label":"§ 52b","id":"NOR12117695","since":"2000-01-01","amended_by":"BGBl. I Nr. 132/1999"} -->
+<!-- {"label":"§ 52b","id":"NOR40010551","since":"2000-04-01","amended_by":"BGBl. I Nr. 94/2000"} -->
 
 Dienstverhältnis auf unbestimmte Zeit
 § 52b. (1) Auf Antrag des Vertragsassistenten ist eine Verlängerung seines Dienstverhältnisses auf unbestimmte Zeit zulässig.
 Voraussetzungen dafür sind:
 - 1. die Erfüllung der Bedingungen des § 52a Abs. 2;
-- 2. die Feststellung des Bundesministers für Wissenschaft und Verkehr, daß der Antragsteller die für eine unbefristete Verwendung in der betreffenden Universitäts(Hochschul)einrichtung erforderlichen Leistungsnachweise in
+- 2. die Feststellung des Bundesministers für Bildung, Wissenschaft und Kultur, daß der Antragsteller die für eine unbefristete Verwendung in der betreffenden Universitäts(Hochschul)einrichtung erforderlichen Leistungsnachweise in
   - a) der wissenschaftlichen, künstlerischen oder künstlerisch-wissenschaftlichen Tätigkeit (Forschung bzw. Entwicklung und Erschließung der Künste),
   - b) im Lehrbetrieb unter Bedachtnahme auf die pädagogische und didaktische Befähigung sowie
   - c) bei der mit der Erfüllung der wissenschaftlichen, künstlerischen oder künstlerisch-wissenschaftlichen Aufgaben der betreffenden Universität oder Universität der Künste verbundenen Verwaltungstätigkeit im erforderlichen Ausmaß erbracht hat.
@@ -1818,7 +1819,7 @@ Krankenanstalt
 (2) § 54e Abs. 2 bis 4 ist anzuwenden.
 
 ## § 57
-<!-- {"label":"§ 57","id":"NOR12117491","since":"1999-10-01","amended_by":"BGBl. I Nr. 127/1999"} -->
+<!-- {"label":"§ 57","id":"NOR40010569","since":"2000-04-01","amended_by":"BGBl. I Nr. 94/2000"} -->
 
 Vertragsprofessoren
 Aufnahme
@@ -1833,7 +1834,7 @@ Aufnahme
 (4) Ausschließlich an Universitäten der Künste verwendete Vertragslehrer sind auf ihr Ansuchen unter folgenden Voraussetzungen mit Wirkung vom 1. März 2000 in ein zeitlich unbefristetes Dienstverhältnis als Vertragsprofessor überzuleiten:
 - 1. selbständige Lehrtätigkeit in einem Zentralen Künstlerischen Fach oder einem gleichzuhaltenden künstlerischen Fach der Lehramtsstudien seit dem Wintersemester 1988/89 und im Ausmaß von mindestens neun Semesterstunden einer Lehrverpflichtung gemäß § 194 Abs. 1 Z 2 lit. b BDG 1979 im Sommersemester 1998 oder im Durchschnitt der Studienjahre 1995/96 bis 1997/98;
 - 2. Bestätigung des zuständigen Kollegialorgans der betreffenden Universität der Künste, daß diese selbständige Lehrtätigkeit der Lehrtätigkeit eines (Ordentlichen) Universitätsprofessors gleichwertig ist und weiterhin Bedarf an dieser Lehrtätigkeit im Zentralen Künstlerischen Fach oder im gleichzuhaltenden künstlerischen Fach der Lehramtsstudien besteht.
-Das Ausmaß der Lehrtätigkeit als Vertragsprofessor ist anläßlich der Überstellung festzulegen. Dabei ist vom Ausmaß der Lehrtätigkeit als Vertragslehrer in dem für die Überstellung relevanten Zeitraum auszugehen. Diese Festlegung bedarf der Zustimmung des für die Angelegenheiten der Universitäten der Künste zuständigen Bundesministers und des Bundesministers für Finanzen.
+Das Ausmaß der Lehrtätigkeit als Vertragsprofessor ist anläßlich der Überstellung festzulegen. Dabei ist vom Ausmaß der Lehrtätigkeit als Vertragslehrer in dem für die Überstellung relevanten Zeitraum auszugehen. Diese Festlegung bedarf der Zustimmung des für die Angelegenheiten der Universitäten der Künste zuständigen Bundesministers und des Bundesministers für öffentliche Leistung und Sport.
 (5) Personen, die weder die österreichische Staatsbürgerschaft noch die Staatsangehörigkeit eines vom § 3 Abs. 1 Z 1 lit. b erfaßten Landes besitzen, können mit Zustimmung des für die Angelegenheiten der Universitäten und Universitäten der Künste zuständigen Bundesministers aufgenommen werden.
 (6) Auf Vertragsprofessoren sind die §§ 155 bis 160a, 165 und 167 sowie die Anlage 1 Z 19 BDG 1979 anzuwenden.
 (7) Auf Vertragsprofessoren ist der Abschnitt I mit Ausnahme der §§ 2b, 3 Abs. 2 bis 4, 3b, 4 Abs. 4, 4a, 5a bis 6c, 9 bis 15, 19, 20, 22 Abs. 2 bis 4, 22a, 26, 27a Abs. 1 und 4 bis 7, 27d, 28a bis c, 29, 30 Abs. 5 und 6 sowie § 36 insoweit anzuwenden, als sich aus den folgenden Bestimmungen nicht anderes ergibt.
@@ -1846,7 +1847,7 @@ Dienstvertrag und Funktionsbezeichnung
 (2) Der Vertragsprofessor führt die Funktionsbezeichnung „Universitätsprofessor''.
 
 ## § 58
-<!-- {"label":"§ 58","id":"NOR12117493","since":"1999-10-01","amended_by":"BGBl. I Nr. 127/1999"} -->
+<!-- {"label":"§ 58","id":"NOR40010580","since":"2000-04-01","amended_by":"BGBl. I Nr. 94/2000"} -->
 
 Entgelt
 § 58. (1) Das Entgelt des vollbeschäftigten Vertragsprofessors ist unter Berücksichtigung seiner Aufgaben und Funktionen, der Stellung des zu vertretenden Faches an der betreffenden Universität oder Universität der Künste, des Bedarfs nach den Studienvorschriften und der budgetären Bedeckbarkeit mit einem Jahresbruttobetrag in einem Rahmen von 560 000 S bis 1 120 000 S zu vereinbaren.
@@ -1854,7 +1855,7 @@ Entgelt
 (3) Wird der Vertragsprofessor nur während eines Teiles des Jahres verwendet, ist das Entgelt anteilig zu kürzen.
 (4) Das Jahresentgelt ist in 14 gleiche Teile zu teilen, zwölf davon sind als Monatsentgelt, zwei als Sonderzahlungen gemäß § 8a Abs. 2 auszuzahlen.
 (5) Der im Abs. 1 genannte Rahmen sowie der gemäß Abs. 1 vereinbarte Jahresbruttobetrag erhöhen sich jeweils um den Prozentsatz, um den sich das Gehalt der Gehaltsstufe 5 eines Universitätsprofessors (§ 21 UOG 1993, § 22 KUOG) gemäß § 48 Abs. 1 des Gehaltsgesetzes 1956 einschließlich einer allfälligen Teuerungszulage erhöht.
-(6) In den Fällen des § 57 Abs. 4 bedarf die Festsetzung des Monatsentgelts gemäß Abs. 1 der Zustimmung des für die Angelegenheiten der Universitäten der Künste zuständigen Bundesministers und des Bundesministers für Finanzen.
+(6) In den Fällen des § 57 Abs. 4 bedarf die Festsetzung des Monatsentgelts gemäß Abs. 1 der Zustimmung des für die Angelegenheiten der Universitäten der Künste zuständigen Bundesministers und des Bundesministers für öffentliche Leistung und Sport.
 
 ## § 58a
 <!-- {"label":"§ 58a","id":"NOR12117494","since":"1999-10-01","amended_by":"BGBl. I Nr. 127/1999"} -->
@@ -1877,7 +1878,7 @@ Abfertigung
 (3) Soweit nicht Abs. 2 anzuwenden ist, ist bei einer einverständlichen Lösung des Dienstverhältnisses eine Vereinbarung über die Abfertigung nur dann zulässig, wenn das Dienstverhältnis unter den in § 35 Abs. 3 angeführten Voraussetzungen aufgelöst worden ist und wenigstens drei Jahre gedauert hat.
 
 ## § 59
-<!-- {"label":"§ 59","id":"NOR12114670","since":"1997-09-01","amended_by":"BGBl. I Nr. 123/1998"} -->
+<!-- {"label":"§ 59","id":"NOR40010582","since":"2000-04-01","amended_by":"BGBl. I Nr. 94/2000"} -->
 
 ABSCHNITT V
 Sonderbestimmungen für Vertragsbedienstete des
@@ -1892,7 +1893,7 @@ Anwendungsbereich
 für die Ausübung einer in diesen Bundesgesetzen geregelten Tätigkeit erfüllt,
 - 2. die betreffende Tätigkeit tatsächlich ausübt und
 - 3. nicht nach § 11 des Wehrgesetzes 1990, BGBl. Nr. 305, zur Ausübung einer Unteroffiziersfunktion herangezogen ist.
-(2) Werden medizinisch-technische Tätigkeiten außerhalb einer Krankenanstalt, einer Justizanstalt, einer Stellungskommission oder einer Feldambulanz ausgeübt, bedarf ihre Zuordnung zum Abs. 1 des Einvernehmens mit dem Bundesminister für Finanzen.
+(2) Werden medizinisch-technische Tätigkeiten außerhalb einer Krankenanstalt, einer Justizanstalt, einer Stellungskommission oder einer Feldambulanz ausgeübt, bedarf ihre Zuordnung zum Abs. 1 des Einvernehmens mit dem Bundesminister für öffentliche Leistung und Sport.
 (3) Den im MTD-Gesetz geregelten Tätigkeiten der medizinisch-technischen Dienste sind bei der Anwendung des Abs. 1 ferner folgende Tätigkeiten gleichzuhalten:
 - 1. Tätigkeiten der veterinärmedizinisch-technischen Dienste und
 - 2. medizinisch-technische Tätigkeiten an bakteriologischserologischen Bundesanstalten.
@@ -2043,7 +2044,7 @@ der Verwendungsgruppe A 7 die Entlohnungsgruppe h5.
 (8) Ein Vertragsbediensteter des Verwaltungsdienstes, der mit einer Leitungsfunktion gemäß § 9 des Bundesministeriengesetzes betraut wird, hat in der Regel die für die Ernennung von Beamten auf die betreffende Planstelle im Zusammenhang mit der Vor- und Ausbildung vorgeschriebenen gesetzlichen Ernennungserfordernisse zu erfüllen.
 
 ## § 66
-<!-- {"label":"§ 66","id":"NOR12117497","since":"1999-01-01","amended_by":"BGBl. I Nr. 127/1999"} -->
+<!-- {"label":"§ 66","id":"NOR40010584","since":"2000-04-01","amended_by":"BGBl. I Nr. 94/2000"} -->
 
 Ausbildungsphase
 § 66. (1) Unabhängig von der Zuordnung des Arbeitsplatzes zu einer Bewertungsgruppe sind die Vertragsbediensteten der Entlohnungsgruppen v1 bis v4, h1 und h2 am Beginn des Dienstverhältnisses bis zum Abschluß der Ausbildungsphase in die niedrigste Bewertungsgruppe ihrer Entlohnungsgruppe einzustufen.
@@ -2051,7 +2052,7 @@ Ausbildungsphase
 - 1. in den Entlohnungsgruppen v1 und v2 die ersten vier Jahre,
 - 2. in den Entlohnungsgruppen v3 und h1 die ersten beiden Jahre und
 - 3. in den Entlohnungsgruppen v4, h2 und h3 das erste Jahr des Dienstverhältnisses.
-(3) Mit Zustimmung des Bundesministers für Finanzen können
+(3) Mit Zustimmung des Bundesministers für öffentliche Leistung und Sport können
 - 1. Zeiten, die der Vertragsbedienstete vor Beginn des Dienstverhältnisses in einem anderen Dienstverhältnis zu einer inländischen Gebietskörperschaft zurückgelegt hat,
 - 2. Zeiten in einem Ausbildungsverhältnis nach § 26 Abs. 2 Z 4 lit. b, c oder d oder in einem Dienstverhältnis nach § 26 Abs. 2 Z 4 lit. f,
 - 3. Zeiten einer Tätigkeit oder eines Studiums, die nach § 26 Abs. 3 zur Gänze für die Festsetzung des Vorrückungsstichtages berücksichtigt worden sind, und
@@ -2359,7 +2360,7 @@ Exekutivdienstzulage und Vergütungen
 § 78. § 40a Abs. 1 und 3 bis 5, § 40b Abs. 1, 2, 4, 4a und 5 und § 40c Abs. 1 bis 4 und 6 des Gehaltsgesetzes 1956 sind auf entsprechend verwendete Vertragsbedienstete der Entlohnungsschemata v und h mit der Maßgabe anzuwenden, dass an die Stelle der im § 40b Abs. 5 und im § 40c Abs. 4 des Gehaltsgesetzes 1956 angeführten Arten von Teilbeschäftigungen eine Teilbeschäftigung oder Teilzeitbeschäftigung des Vertragsbediensteten tritt. § 40c Abs. 6 des Gehaltsgesetzes 1956 ist auf entsprechend verwendete Vertragsbedienstete des Entlohnungsschemas v mit der Maßgabe anzuwenden, dass an die Stelle der Zugehörigkeit zum Dienststand das Bestehen des Dienstverhältnisses des Vertragsbediensteten tritt.
 
 ## § 78a
-<!-- {"label":"§ 78a","id":"NOR12117503","since":"1999-08-01","amended_by":"BGBl. I Nr. 127/1999"} -->
+<!-- {"label":"§ 78a","id":"NOR40010595","since":"2000-04-01","amended_by":"BGBl. I Nr. 94/2000"} -->
 
 Pensionskassenvorsorge
 § 78a. (1) Der Bund hat allen
@@ -2367,7 +2368,7 @@ Pensionskassenvorsorge
 - 2. Beamten, auf deren öffentlich-rechtliches Dienstverhältnis gemäß § 136b Abs. 4 BDG 1979 die für Vertragsbedienstete des Bundes geltenden besoldungs- und sozialversicherungsrechtlichen Vorschriften anzuwenden sind,
 ab 1. Jänner 2000 eine Pensionskassenzusage im Sinne des § 2 Z 1 des Betriebspensionsgesetzes (BPG), BGBl. Nr. 282/1990, zu erteilen. Zu diesem Zweck hat der Bund einen Kollektivvertrag nach Abs. 2 in Verbindung mit § 3 BPG mit dem Österreichischen Gewerkschaftsbund - Gewerkschaft Öffentlicher Dienst sowie einen Pensionskassenvertrag nach § 15 PKG abzuschließen. Das BPG ist auch auf die in Z 2 angeführten Beamten anzuwenden.
 (2) Soweit dies zur Regelung der Pensionskassenvorsorge der in Abs. 1 genannten Bediensteten erforderlich ist, ist abweichend von § 1 Abs. 2 Z 3 des Arbeitsverfassungsgesetzes (ArbVG) und § 3 Abs. 1a Z 1 BPG ein Kollektivvertrag abzuschließen. Der Kollektivvertrag hat insbesondere Regelungen über die Errichtung der betrieblichen Pensionskasse sowie das Beitrags- und Leistungsrecht entsprechend dem BPG und PKG zu enthalten. Im übrigen finden auf diesen Kollektivvertrag die Bestimmungen des 1. Hauptstückes des I. Teiles des ArbVG Anwendung.
-(3) Der Bund wird hinsichtlich des Abschlusses des Kollektivvertrages durch den Bundesminister für Finanzen im Einvernehmen mit dem Bundesminister für Arbeit, Gesundheit und Soziales, hinsichtlich des Abschlusses des Pensionskassenvertrages durch den Bundesminister für Finanzen vertreten.
+(3) Der Bund wird hinsichtlich des Abschlusses des Kollektivvertrages durch die Bundesministerin für öffentliche Leistung und Sport im Einvernehmen mit dem Bundesminister für Wirtschaft und Arbeit, hinsichtlich des Abschlusses des Pensionskassenvertrages durch die Bundesministerin für öffentliche Leistung und Sport vertreten.
 
 ## § 79
 <!-- {"label":"§ 79","id":"NOR12116844","since":"1999-01-01","amended_by":"BGBl. I Nr. 10/1999"} -->
@@ -2479,7 +2480,7 @@ treten.
 (4) Nicht vollbeschäftigte Vertragsbedienstete erhalten den ihrer Arbeitszeit entsprechenden Teil der Vergütung.
 
 ## § 87
-<!-- {"label":"§ 87","id":"NOR12116849","since":"1999-01-01","amended_by":"BGBl. I Nr. 10/1999"} -->
+<!-- {"label":"§ 87","id":"NOR40010597","since":"2000-04-01","amended_by":"BGBl. I Nr. 94/2000"} -->
 
 Vertragsbedienstete in Unteroffiziersfunktion
 in einer Verwendung des Krankenpflegedienstes
@@ -2487,7 +2488,7 @@ in einer Verwendung des Krankenpflegedienstes
 - 1. nach § 11 des Wehrgesetzes 1990 zur Ausübung einer Unteroffiziersfunktion herangezogen wird und
 - 2. außerdem die Erfordernisse des § 59 Abs. 1 Z 1 und 2 erfüllt,
 gebühren für die Dauer einer im Abs. 3 umschriebenen Verwendung eine Ergänzungszulage nach den Abs. 4 und 5 und eine Vergütung nach den Abs. 6 und 7.
-(2) Für die Bemessung der Ergänzungszulage gilt das Erfordernis des § 59 Abs. 1 Z 1 auch dann als erfüllt, wenn der Vertragsbedienstete eine Sanitätsausbildung aufweist, die vom Bundesminister für Arbeit, Gesundheit und Soziales als gleichwertig anerkannt wird. Dabei sind jedoch die folgenden Gebiete nicht zu berücksichtigen:
+(2) Für die Bemessung der Ergänzungszulage gilt das Erfordernis des § 59 Abs. 1 Z 1 auch dann als erfüllt, wenn der Vertragsbedienstete eine Sanitätsausbildung aufweist, die vom Bundesminister für soziale Sicherheit und Generationen als gleichwertig anerkannt wird. Dabei sind jedoch die folgenden Gebiete nicht zu berücksichtigen:
 Kinderheilkunde, Gynäkologie und Geburtshilfe, Geriatrische Pflege, Haut- und Geschlechtskrankheiten, Hals-, Nasen- und Ohrenkrankheiten, Augenkrankheiten, Rehabilitation und Psychosomatik.
 (3) Anspruchsbegründende Tätigkeiten im Sinne des Abs. 1 sind:
 - 1. Tätigkeiten des gehobenen medizinisch-technischen Dienstes und des medizinisch-technischen Fachdienstes,
@@ -2605,11 +2606,11 @@ Sonderverträge und Teuerungszulage
 (5) Die Teuerungszulagen teilen das rechtliche Schicksal des Teiles der Bezüge, zu dem sie gewährt werden.
 
 ## § 96
-<!-- {"label":"§ 96","id":"NOR12117506","since":"1999-09-01","amended_by":"BGBl. I Nr. 127/1999"} -->
+<!-- {"label":"§ 96","id":"NOR40010599","since":"2000-04-01","amended_by":"BGBl. I Nr. 94/2000"} -->
 
 Automationsunterstützte Datenverarbeitung
-§ 96. (1) Im Sinne des § 280 BDG 1979 ist der Bundesminister für Finanzen ermächtigt, soweit dies zur Wahrnehmung der ihm in Vollziehung dieses Bundesgesetzes übertragenen Mitwirkungsbefugnisse eine wesentliche Voraussetzung bildet, in die von § 280 Abs. 1 BDG 1979 erfaßten Personaldatensysteme direkt Einsicht zu nehmen. Die Einsichtnahme ist nur in jenen Bereichen zulässig, in denen dem Bundesminister für Finanzen ein Mitwirkungsrecht zukommt.
-(2) Der Bundesminister für Finanzen ist weiters ermächtigt, Daten aus den von § 280 Abs. 1 BDG 1979 erfaßten Personaldatensystemen für statistische Auswertungen zu verwenden, soweit dies zur Wahrnehmung der ihm gesetzlich übertragenen Aufgaben im Bereich der allgemeinen Personalangelegenheiten öffentlich Bediensteter und der finanziellen Angelegenheiten des Dienstverhältnisses öffentlich Bediensteter eine wesentliche Voraussetzung bildet.
+§ 96. (1) Im Sinne des § 280 BDG 1979 ist der Bundesminister für öffentliche Leistung und Sport ermächtigt, soweit dies zur Wahrnehmung der ihm in Vollziehung dieses Bundesgesetzes übertragenen Mitwirkungsbefugnisse eine wesentliche Voraussetzung bildet, in die von § 280 Abs. 1 BDG 1979 erfaßten Personaldatensysteme direkt Einsicht zu nehmen. Die Einsichtnahme ist nur in jenen Bereichen zulässig, in denen dem Bundesminister für öffentliche Leistung und Sport ein Mitwirkungsrecht zukommt.
+(2) Der Bundesminister für öffentliche Leistung und Sport ist weiters ermächtigt, Daten aus den von § 280 Abs. 1 BDG 1979 erfaßten Personaldatensystemen für statistische Auswertungen zu verwenden, soweit dies zur Wahrnehmung der ihm gesetzlich übertragenen Aufgaben im Bereich der allgemeinen Personalangelegenheiten öffentlich Bediensteter und der finanziellen Angelegenheiten des Dienstverhältnisses öffentlich Bediensteter eine wesentliche Voraussetzung bildet.
 (3) Die Abs. 1 und 2 sind abweichend von den Bestimmungen des § 1 auf alle Bundesbediensteten anzuwenden, die nicht Beamte sind.
 
 ## § 97
