@@ -251,21 +251,20 @@ Dieses Gericht ist berufen:
 (2) Bei den Gerichtshöfen erster Instanz und bei den Staatsanwaltschaften soll die Bearbeitung von Jugendstrafsachen und Jugendschutzsachen jeweils in denselben Abteilungen und Referaten vereinigt werden.
 
 ## § 27
-<!-- {"label":"§ 27","id":"NOR12034452","since":"1989-01-01"} -->
+<!-- {"label":"§ 27","id":"NOR12040888","since":"1999-04-10","amended_by":"BGBl. I Nr. 55/1999"} -->
 
 **Sachliche Zuständigkeit in Jugendstrafsachen**
-§ 27. (1) In Jugendstrafsachen obliegt dem Geschwornengericht die Hauptverhandlung und Urteilsfällung
+§ 27. (1) In Jugendstrafsachen obliegt dem Geschworenengericht die Hauptverhandlung und Urteilsfällung
 - 1. wegen der im § 14 Abs. 1 Z 1 bis 10 StPO angeführten strafbaren Handlungen und
 - 2. in den Fällen, in denen gemäß § 5 Z 2 lit. a auf eine mehr als zehnjährige Freiheitsstrafe erkannt werden kann.
 (2) Für die Abgrenzung der Zuständigkeit zwischen Einzelrichter und Schöffengericht sowie zwischen Bezirksgericht und Gerichtshof erster Instanz bleibt die Herabsetzung der Strafdrohungen nach § 5 Z 4 außer Betracht.
 
 ## § 28
-<!-- {"label":"§ 28","id":"NOR12034453","since":"1989-01-01"} -->
+<!-- {"label":"§ 28","id":"NOR12040889","since":"1999-04-10","amended_by":"BGBl. I Nr. 55/1999"} -->
 
-**Besetzung der Geschwornenbank und des Schöffengerichtes in**
-**Jugendstrafsachen**
-§ 28. (1) Jedem Geschwornengericht müssen vier im Lehrberuf, als Erzieher oder in der öffentlichen oder privaten Jugendwohlfahrt oder Jugendbetreuung tätige oder tätig gewesene Personen als Geschworne angehören. Jedem Schöffengericht muß eine solche Person angehören.
-(2) Dem Geschwornengericht müssen mindestens zwei Geschworne, dem Schöffengericht muß mindestens ein Schöffe des Geschlechtes des Angeklagten angehören.
+**Besetzung der Geschworenenbank und des Schöffengerichtes in Jugendstrafsachen**
+§ 28. (1) Jedem Geschworenengericht müssen vier im Lehrberuf, als Erzieher oder in der öffentlichen oder privaten Jugendwohlfahrt oder Jugendbetreuung tätige oder tätig gewesene Personen als Geschworene angehören. Jedem Schöffengericht muß eine solche Person angehören.
+(2) Dem Geschworenengericht müssen mindestens zwei Geschworene, dem Schöffengericht muß mindestens ein Schöffe des Geschlechtes des Angeklagten angehören.
 
 ## § 29
 <!-- {"label":"§ 29","id":"NOR12034454","since":"1989-01-01"} -->
@@ -288,11 +287,11 @@ Dieses Gericht ist berufen:
 § 31. Soweit sich aus den Bestimmungen dieses Bundesgesetzes nichts anderes ergibt, gelten für Jugendstrafsachen die allgemeinen Vorschriften für das Strafverfahren.
 
 ## § 32
-<!-- {"label":"§ 32","id":"NOR12034456","since":"1989-01-01"} -->
+<!-- {"label":"§ 32","id":"NOR12040916","since":"1999-04-10","amended_by":"BGBl. I Nr. 55/1999"} -->
 
 **Besondere Verfahrensbestimmungen**
 § 32. (1) Der Umstand, daß das Verfahren vom erkennenden Gericht nicht nach § 9 vorläufig eingestellt worden ist, bildet einen Nichtigkeitsgrund (§ 281 Abs. 1 Z 9 lit. b StPO).
-(2) Die §§ 427, 455 Abs. 3, 459 zweiter und dritter Satz und 478 StPO sind bei jugendlichen Beschuldigten nicht anzuwenden; ein trotz Ausbleiben des jugendlichen Beschuldigten von der Hauptverhandlung gefälltes Urteil ist nichtig.
+(2) Die §§ 427, 455 Abs. 2, 459 zweiter und dritter Satz und 478 StPO sind bei jugendlichen Beschuldigten nicht anzuwenden; ein trotz Ausbleiben des jugendlichen Beschuldigten von der Hauptverhandlung gefälltes Urteil ist nichtig.
 (3) Ein Protokollsvermerk (§ 458 Abs. 2 StPO) ist im Falle eines Schuldspruchs unter Vorbehalt der Strafe nicht zulässig.
 (4) Die §§ 460 bis 462 StPO sind bei jugendlichen Beschuldigten nicht anzuwenden.
 (5) Gegen Entscheidungen der Gerichte in Jugendstrafsachen steht den Beteiligten, soweit nicht der Rechtszug ausdrücklich ausgeschlossen oder anders geregelt ist, das binnen vierzehn Tagen einzubringende Rechtsmittel der Beschwerde an den übergeordneten Gerichtshof zu.
@@ -363,14 +362,14 @@ Verwahrungs- und Untersuchungshaft bei jugendlichen Beschuldigten
 (6) Sind beide Elternteile gesetzliche Vertreter, ist aber trotz ordnungsgemäßer Benachrichtigung nur einer von ihnen zu einer vom Gericht angeordneten Untersuchungshandlung oder zur Hauptverhandlung erschienen, so ist anzunehmen, daß der Nichterschienene in Zukunft auf Zustellungen und Verständigungen verzichtet, es sei denn, daß sich aus seinem Verhalten offenbar etwas anderes ergibt. Anträge und Rechtsmittel kann der nach den vorstehenden Bestimmungen nicht mehr zu verständigende Elternteil nur innerhalb der Frist einbringen, die dem verständigten Elternteil offensteht.
 
 ## § 39
-<!-- {"label":"§ 39","id":"NOR12036828","since":"1994-01-01","amended_by":"BGBl. Nr. 526/1993"} -->
+<!-- {"label":"§ 39","id":"NOR12040894","since":"1999-04-10","amended_by":"BGBl. I Nr. 55/1999"} -->
 
 **Notwendige Verteidigung**
 § 39. (1) Einem jugendlichen Beschuldigten muß, wenn für seine Verteidigung nicht anderweitig gesorgt ist, von Amts wegen ein Verteidiger, wenn aber die Verpflichtung zur Zahlung der Verteidigungskosten sein Fortkommen erschweren würde oder die Voraussetzungen des § 41 Abs. 2 StPO vorliegen, nach dieser Gesetzesstelle ein Verteidiger beigegeben werden:
-- 1. im Verfahren vor den Gerichtshöfen und den Geschwornengerichten für das gesamte Verfahren;
+- 1. im Verfahren vor den Gerichtshöfen und den Geschworenengerichten für das gesamte Verfahren;
 - 2. im bezirksgerichtlichen Verfahren, wenn und solange sich der Jugendliche in Untersuchungshaft befindet oder dies sonst im Interesse der Rechtspflege, vor allem zur Wahrung der Rechte des Jugendlichen, notwendig oder zweckmäßig ist.
 (2) Zur Verteidigung im bezirksgerichtlichen Verfahren können, wenn sich der Jugendliche nicht in Untersuchungshaft befindet und die Beigebung eines in die Verteidigerliste eingetragenen Verteidigers nicht möglich oder tunlich ist, auch andere geeignete Personen berufen werden, die zur Übernahme der Verteidigung bereit sind.
-(3) Ein von einem Geschwornengericht oder einem Gerichtshof erster Instanz gefälltes Urteil, mit dem ein Jugendlicher schuldig gesprochen wird, ist nichtig, wenn nicht während der ganzen Hauptverhandlung ein Verteidiger des Jugendlichen anwesend war.
+(3) Ein von einem Geschworenengericht oder einem Gerichtshof erster Instanz gefälltes Urteil, mit dem ein Jugendlicher schuldig gesprochen wird, ist nichtig, wenn nicht während der ganzen Hauptverhandlung ein Verteidiger des Jugendlichen anwesend war.
 
 ## § 40
 <!-- {"label":"§ 40","id":"NOR12034464","since":"1989-01-01"} -->
@@ -414,9 +413,9 @@ Verwahrungs- und Untersuchungshaft bei jugendlichen Beschuldigten
 (2) Im übrigen hat das Gericht die vom Verurteilten zu ersetzenden Kosten des Strafverfahrens ganz oder teilweise auch dann für uneinbringlich zu erklären (§ 391 StPO), wenn die Verpflichtung zum Kostenersatz das Fortkommen des Verurteilten erschweren würde.
 
 ## § 46
-<!-- {"label":"§ 46","id":"NOR12034470","since":"1989-01-01"} -->
+<!-- {"label":"§ 46","id":"NOR12040896","since":"1999-04-10","amended_by":"BGBl. I Nr. 55/1999"} -->
 
-§ 46. Ist einem Rechtsbrecher die Weisung erteilt worden, sich einer notwendigen ärztlichen Behandlung zu unterziehen (§ 51 Abs. 3 StGB) und hat weder er selbst noch ein anderer für ihn Anspruch auf entsprechende Leistungen aus einer gesetzlichen Krankenversicherung oder einer Krankenfürsorgeeinrichtung eines öffentlich-rechtlichen Dienstgebers, so hat die Kosten der Behandlung der Bund zu übernehmen, jedoch nur bis zu dem Ausmaß, in dem die Versicherungsanstalt öffentlich Bediensteter für die Kosten aufkäme, wenn der Rechtsbrecher in der Krankenversicherung öffentlich Bediensteter versichert wäre; einen Behandlungsbeitrag (§ 63 Abs. 4 des Beamten-, Kranken- und Unfallversicherungsgesetzes, BGBl. Nr. 200/1967) hat er nicht zu erbringen. Die Entscheidung über die Übernahme der Kosten steht dem für die Erteilung der Weisung zuständigen Gericht zu.
+§ 46. Ist einem Rechtsbrecher die Weisung erteilt worden, sich einer Entwöhnungsbehandlung, einer psychotherapeutischen oder einer medizinischen Behandlung zu unterziehen (§ 51 Abs. 3 StGB) und hat weder er selbst noch ein anderer für ihn Anspruch auf entsprechende Leistungen aus einer gesetzlichen Krankenversicherung oder einer Krankenfürsorgeeinrichtung eines öffentlich-rechtlichen Dienstgebers, so hat die Kosten der Behandlung der Bund zu übernehmen, jedoch nur bis zu dem Ausmaß, in dem die Versicherungsanstalt öffentlich Bediensteter für die Kosten aufkäme, wenn der Rechtsbrecher in der Krankenversicherung öffentlich Bediensteter versichert wäre; einen Behandlungsbeitrag (§ 63 Abs. 4 des Beamten-, Kranken- und Unfallversicherungsgesetzes, BGBl. Nr. 200/1967) hat er nicht zu erbringen. Die Entscheidung über die Übernahme der Kosten steht dem für die Erteilung der Weisung zuständigen Gericht zu.
 
 ## § 47
 <!-- {"label":"§ 47","id":"NOR12034471","since":"1989-01-01"} -->
