@@ -1462,9 +1462,9 @@ C. Steuermeßbeträge.
 (3) Obliegt einem abgabenrechtlich Haftungspflichtigen die Selbstberechnung und Abfuhr einbehaltener Steuerabzugsbeträge (§ 202), gilt Abs. 1 sinngemäß für die Endsumme des abzuführenden Betrages.
 
 ## § 205
-<!-- {"label":"§ 205","id":"NOR40018893","since":"2001-06-27","amended_by":"BGBl. I Nr. 59/2001"} -->
+<!-- {"label":"§ 205","id":"NOR40030675","since":"2002-05-25","amended_by":"BGBl. I Nr. 84/2002"} -->
 
-§205. (1) Differenzbeträge an Einkommensteuer und Körperschaftsteuer, die sich aus Abgabenbescheiden unter Außerachtlassung von Anzahlungen (Abs.3), nach Gegenüberstellung mit Vorauszahlungen oder mit der bisher festgesetzt gewesenen Abgabe ergeben, sind für den Zeitraum ab 1.Juli des dem Jahr des Entstehens des Abgabenanspruchs folgenden Jahres bis zum Zeitpunkt der Bekanntgabe dieser Bescheide zu verzinsen (Anspruchszinsen). Dies gilt sinngemäß für Differenzbeträge aus
+§205. (1) Differenzbeträge an Einkommensteuer und Körperschaftsteuer, die sich aus Abgabenbescheiden unter Außerachtlassung von Anzahlungen (Abs.3), nach Gegenüberstellung mit Vorauszahlungen oder mit der bisher festgesetzt gewesenen Abgabe ergeben, sind für den Zeitraum ab 1.Oktober des dem Jahr des Entstehens des Abgabenanspruchs folgenden Jahres bis zum Zeitpunkt der Bekanntgabe dieser Bescheide zu verzinsen (Anspruchszinsen). Dies gilt sinngemäß für Differenzbeträge aus
 - a) Aufhebungen von Abgabenbescheiden,
 - b) Bescheiden, die aussprechen, dass eine Veranlagung unterbleibt,
 - c) auf Grund völkerrechtlicher Verträge oder gemäß §240 Abs.3 erlassenen Rückzahlungsbescheiden.
@@ -2328,13 +2328,13 @@ Kosten.
 § 313a. Ist eine Partei gehörlos oder hörbehindert, so ist erforderlichenfalls ein Dolmetscher beizustellen. § 181 gilt sinngemäß; die Gebühr für die Mühewaltung richtet sich nach § 54 Gebührenanspruchsgesetz 1975.
 
 ## § 314
-<!-- {"label":"§ 314","id":"NOR12056854","since":"1998-01-10","amended_by":"BGBl. I Nr. 9/1998"} -->
+<!-- {"label":"§ 314","id":"NOR40030676","since":"2002-05-25","amended_by":"BGBl. I Nr. 84/2002"} -->
 
 **B. Kosten im Verbrauchsteuer- und Monopolverfahren.**
 §314. Im Verbrauchsteuer- und Monopolverfahren besteht Kostenpflicht
 - 1. für alle Amtshandlungen, die auf Antrag zu einer vom Antragsteller gewünschten bestimmten Zeit vorgenommen werden;
 - 2. für besondere Überwachungsmaßnahmen im Sinn des §155;
-- 3. für die vierte und jede weitere Alkoholfeststellung innerhalb eines Kalendermonats in derselben Verschlußbrennerei, wenn sie im Interesse des Inhabers der Brennerei vorgenommen wird;
+- 3. für die zweite und jede weitere Alkoholfestsetzung innerhalb eines Kalendermonats in derselben Verschlussbrennerei, wenn sie im Interesse des Inhabers der Brennerei vorgenommen wird;
 - 4. für die Vergällung von Alkohol;
 - 5. für Sachverständigengutachten und für chemische oder technische Untersuchungen von Waren anläßlich der Prüfung von Anträgen auf Gewährung von Begünstigungen.
 - 6. (Anm.: aufgehoben durch BGBl. Nr.681/1994)
@@ -2406,7 +2406,7 @@ S. 489;
 § 322. (Anm.: Änderung des Bundesgesetzes betreffend das Finanzstrafrecht und das Finanzstrafverfahrensrecht, BGBl. Nr. 129/1958.)
 
 ## § 323
-<!-- {"label":"§ 323","id":"NOR40025139","since":"2001-12-19","amended_by":"BGBl. I Nr. 144/2001"} -->
+<!-- {"label":"§ 323","id":"NOR40030678","since":"2002-05-25","amended_by":"BGBl. I Nr. 84/2002"} -->
 
 §323. (1) Dieses Bundesgesetz tritt am 1.Jänner 1962 in Kraft.
 (2) §44 Abs.2 und die Bezeichnung des früheren §323 Abs.2 als §324 in der Fassung des Bundesgesetzes BGBl. Nr.257/1993 treten mit 1.Juli 1993 in Kraft. Auf zu diesem Zeitpunkt anhängige Verfahren sind sie jedoch noch nicht anzuwenden.
@@ -2417,7 +2417,7 @@ S. 489;
 (7) Bewilligungen gemäß §131 Abs.1 vierter Satz verlieren mit Inkrafttreten der Neufassung des §131 Abs.1 durch das Bundesgesetz BGBl.I Nr.142/2000 ihre Wirksamkeit. §205 in der Fassung des Bundesgesetzes BGBl.I Nr.142/2000 ist erstmals auf Abgaben anzuwenden, für die der Abgabenanspruch nach dem 31.Dezember 1999 entstanden ist; abweichend von §205 Abs.1 ist für Abgaben, für die der Abgabenanspruch vor dem 1.Jänner 2001 entsteht, anstelle des 1.Juli der 1.Oktober 2001 für den Beginn der Verzinsung maßgebend.
 §214 Abs.4 lit.e in der Fassung des Bundesgesetzes BGBl.I Nr.142/2000 ist erstmals auf Abgaben anzuwenden, für die der Abgabenanspruch am 31.Dezember 2000 entstanden ist. §240 in der Fassung des Bundesgesetzes BGBl.I Nr.142/2000 ist erstmals auf Abgaben anzuwenden, für die der Abgabenanspruch nach dem 31.Dezember 2000 entsteht.
 (8) Die §§210 Abs.6, 212 Abs.2 lit.a, 212 Abs.3, 212a Abs.7, 214 Abs.5, 217 sowie 230 in der Fassung des Bundesgesetzes BGBl.I Nr.142/2000 sind erstmals auf Abgaben anzuwenden, für die der Abgabenanspruch nach dem 31.Dezember 2001 entsteht. Auf Abgaben, für die der Abgabenanspruch vor dem 1.Jänner 2002 entsteht, sind die §§212 Abs.3 sowie 218 Abs.2 und 6 (jeweils in der Fassung vor dem Bundesgesetz BGBl.I Nr.142/2000) weiterhin mit der Maßgabe anzuwenden, dass die dort genannten Zweiwochenfristen jeweils einen Monat betragen.
-(9) §45a und §125 Abs.1 lit.a, jeweils in der Fassung des Bundesgesetzes BGBl.I Nr.58/2001, sind erstmals auf im Jahr 2002 ausgeführte Umsätze anzuwenden. §204, §212 Abs.2 und §242, jeweils in der Fassung des Bundesgesetzes BGBl.I Nr.58/2001, sowie §111 Abs.3, §112 Abs.2, §112a, jeweils in der Fassung des Bundesgesetzes BGBl.I Nr.144/2001, treten mit 1.Jänner 2002 in Kraft. §125 Abs.1 lit.b in der Fassung des Bundesgesetzes BGBl.I Nr.58/2001 ist erstmals auf Werte zum 1.Jänner 2002 anzuwenden.
+(9) §45a und §125 Abs.1 lit.a, jeweils in der Fassung des Bundesgesetzes BGBl.I Nr.59/2001, sind erstmals auf im Jahr 2002 ausgeführte Umsätze anzuwenden. §204, §212 Abs.2 und §242, jeweils in der Fassung des Bundesgesetzes BGBl.I Nr.59/2001, sowie §111 Abs.3, §112 Abs.2, §112a, jeweils in der Fassung des Bundesgesetzes BGBl.I Nr.144/2001, treten mit 1.Jänner 2002 in Kraft. §125 Abs.1 lit.b in der Fassung des Bundesgesetzes BGBl.I Nr.59/2001 ist erstmals auf Werte zum 1.Jänner 2002 anzuwenden.
 §188 in der Fassung vor dem Bundesgesetz BGBl.I Nr.144/2001 ist letztmalig auf das Jahr 2000 betreffende Feststellungen anzuwenden.
 
 ## § 324
