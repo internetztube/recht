@@ -942,12 +942,6 @@ Bei Verhandlungen vor Gerichtshöfen hat der Vorsitzende des Senates für die Au
 (1) Die nach den vorstehenden Bestimmungen gefassten Beschlüsse sind sofort vollstreckbar.
 (2) Im Verfahren vor Gerichtshöfen kann die Entfernung einer an der Verhandlung betheiligten Person nur durch Beschluss des Senates verhängt werden.
 
-## § 202
-<!-- {"label":"§ 202","id":"NOR12020335","since":"1920-10-01"} -->
-
-§. 202.
-(Anm.: Aufgehoben durch § 18 Z 4, StGBl. Nr. 321/1920)
-
 ## § 203
 <!-- {"label":"§ 203","id":"NOR12020336","since":"1898-01-01"} -->
 
