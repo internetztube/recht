@@ -18,16 +18,6 @@ language_status: "official"
 **II. Wohnhaus-Wiederaufbaufonds.**
 § 3. Zur Finanzierung der Wiederherstellung der unter die Bestimmungen dieses Bundesgesetzes fallenden Wohnhäuser sowie zur Finanzierung eines Ersatzes des zerstörten Hausrates wird ein Wohnhaus-Wiederaufbaufonds (von nun ab Fonds genannt) geschaffen.
 
-## § 11
-<!-- {"label":"§ 11","id":"NOR12145131","since":"1948-08-06"} -->
-
-§ 11. Der Beitragspflicht nach § 7, Abs. (1), Z. 2, lit. a und c, dieses Bundesgesetzes unterliegen auch die vom Hauseigentümer selbst benützten Wohn- und Geschäftsräume.
-
-## § 12
-<!-- {"label":"§ 12","id":"NOR12145132","since":"1948-08-06"} -->
-
-§ 12. Von dem im Eigentum des Bundes, eines Landes oder einer Gemeinde stehenden Grundvermögen, das öffentlichen Zwecken dient, sowie von Kirchen und Friedhöfen der gesetzlich anerkannten, Kirchen und Religionsgesellschaften ist ein Fondsbeitrag nicht zu leisten.
-
 ## § 13
 <!-- {"label":"§ 13","id":"NOR12145133","since":"1948-08-06"} -->
 
