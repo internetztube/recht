@@ -75,12 +75,12 @@ language_status: "official"
 (2) Handelt es sich um zu einem Haushalt gehörige Gegenstände (Hausrat), so ist nach den Bestimmungen der Anlage zu diesem Bundesgesetz vorzugehen.
 
 ## § 9
-<!-- {"label":"§ 9","id":"NOR12005674","since":"1958-07-05"} -->
+<!-- {"label":"§ 9","id":"NOR40220837","since":"1959-04-11","amended_by":"BGBl. Nr. 98/1959"} -->
 
 § 9. (1) Die Entschädigung wegen Beschädigung einer Sache ist mit zwei Drittel der für die Instandsetzung der Sache zu ihrem gewöhnlichen Gebrauch notwendigen Kosten zu bestimmen. Dabei sind Kosten für besonderes Material oder eine besondere Ausführung, die zur Wiederherstellung der Sache in ihren früheren Zustand notwendig wären, nicht zu berücksichtigen.
 (2) Die notwendigen Kosten sind unter Berücksichtigung des Zustandes der Sache im Zeitpunkt des Schadenseintrittes nach dem Wert- und Preisverhältnissen im Zeitpunkt der Festsetzung der Entschädigung zu ermitteln.
-(3) War eine beschädigte Sache zur Zeit des Schadenseintrittes weder neu noch neuwertig, so ist von den gemäß Abs. 1 und 2 ermittelten Kosten im Hinblick auf die bereits bestandenen Zeitschäden ein Abschlag vorzunehmen, der in der Regel so zu ermitteln ist, daß er sich zu den Instandsetzungskosten verhält wie die Nutzungsdauer der Sache bis zur Beendigung der Inanspruchnahme zur erfahrungsgemäßen Gesamtnutzungsdauer.
-(4) Bestanden zur Zeit des Eintrittes des Nichtkampfschadens außer Zeitschäden wegen gewöhnlicher Abnützung auch sonstige Schäden und lassen sich die Kosten der Instandsetzung wegen dieser Schäden nicht absondern, so sind die gemäß Abs. 1 und 2 ermittelten Kosten auf die sonstigen Schäden und die Nichtkampfschäden verhältnismäßig aufzuteilen. Hinsichtlich des auf die Nichtkampfschäden entfallenden Teiles ist sodann gemäß Abs. 3 vorzugehen.
+(3) War eine beschädigte Sache zur Zeit des Schadenseintrittes weder neu noch neuwertig, so ist von den gemäß Abs. 1 und 2 ermittelten Kosten im Hinblick auf die bereits bestandenen Zeitschäden ein Abschlag vorzunehmen, der in der Regel so zu ermitteln ist, daß er sich zu den Instandsetzungskosten verhält wie die Nutzungsdauer der Sache bis zum Schadenseintritt zur erfahrungsgemäßen Gesamtnutzungsdauer.
+(Abs. 4 aufgehoben durch BGBl. Nr. 98/1959)
 
 ## § 10
 <!-- {"label":"§ 10","id":"NOR12005675","since":"1958-07-05"} -->
@@ -143,11 +143,11 @@ von jedem weiteren Mehrbetrag
 (3) Nähere Vorschriften über die Ausgabe und Ausstattung der Bundesschuldverschreibungen und über den Vorgang bei ihrer Verwendung zur Abgabenentrichtung erläßt das Bundesministerium für Finanzen mit Verordnung.
 
 ## § 16
-<!-- {"label":"§ 16","id":"NOR12005684","since":"1958-07-05"} -->
+<!-- {"label":"§ 16","id":"NOR40220838","since":"1959-04-11","amended_by":"BGBl. Nr. 98/1959"} -->
 
 **ABSCHNITT III.**
 **Verfahren.**
-§ 16. (1) Ansprüche auf Entschädigung erlöschen, wenn sie nicht bis längstens 30. Juni 1959 bei der Finanzlandesdirektion angemeldet werden, in deren Amtsbereich sich die weggenommene, zerstörte oder beschädigte Sache im Zeitpunkt des Schadenseintrittes befunden hat.
+§ 16. (1) Ansprüche auf Entschädigung erlöschen, wenn sie nicht bis längstens 31. Dezember 1959 bei der Finanzlandesdirektion angemeldet werden, in deren Amtsbereich sich die weggenommene, zerstörte oder beschädigte Sache im Zeitpunkt des Schadenseintrittes befunden hat.
 (2) Anmeldungen, die nach dem 1. April 1954 auf dem amtlich aufgelegten Formblatt, betreffend einen Antrag auf Entschädigung für Besatzungsschäden, bei der zuständigen Finanzlandesdirektion oder beim Amt der Landesregierung des Landes, in dessen Gebiet sich die weggenommenen, verlorenen, zerstörten oder beschädigten Sachen im Zeitpunkt des Schadenseintrittes befunden haben, vor Inkrafttreten dieses Bundesgesetzes eingebracht worden sind, gelten als Anmeldungen im Sinne des Abs. 1.
 
 ## § 17
