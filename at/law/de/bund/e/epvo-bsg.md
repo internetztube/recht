@@ -52,10 +52,10 @@ language_status: "official"
 § 6. Die Prüfung kann im Falle des Nichtbestehens frühestens nach zwei Monaten wiederholt werden.
 
 ## § 7
-<!-- {"label":"§ 7","id":"NOR12155766","since":"1995-07-26"} -->
+<!-- {"label":"§ 7","id":"NOR40031679","since":"2002-06-15","amended_by":"BGBl. II Nr. 225/2002"} -->
 
 **Prüfungsgebühr**
-§ 7. (1) Der Prüfungswerber hat als Kostenbeitrag zur Durchführung der Prüfung eine Gebühr von 12 vH des Gehalts eines Bundesbediensteten der Dienstklasse V, Gehaltsstufe 2, einschließlich einer allfälligen Teuerungszulage, aufgerundet auf einen durch fünfzig teilbaren Schillingbetrag, zu entrichten.
+§ 7. (1) Der Prüfungswerber hat als Kostenbeitrag zur Durchführung der Prüfung eine Gebühr von 12 vH des Gehalts eines Bundesbediensteten die Dienstklasse V, Gehaltsstufe 2, einschließlich einer allfälligen Teuerungszulage, aufgerundet auf einen durch fünf teilbaren Eurobetrag, zu entrichten.
 (2) Zur Bezahlung der Entschädigung an die Mitglieder der Prüfungskommission hat der Landeshauptmann neun Zehntel der Prüfungsgebühr auf die Mitglieder der Prüfungskommission zu gleichen Teilen aufzuteilen. Das verbleibende Zehntel ist zur Abdeckung des durch die Abhaltung der Prüfung entstandenen sonstigen besonderen Verwaltungsaufwandes zu verwenden.
 
 ## § 8
