@@ -435,10 +435,10 @@ gemäß BGBl. II Nr. 289/2014 für 2015: 20,50 €)
 (2) Zulässig ist auch die Errichtung (Gründung) von oder die Beteiligung an Vereinen, Fonds und Gesellschaften mit beschränkter Haftung im Rahmen von Finanzierungs- und Betreibermodellen, wenn sie der Verbesserung der Servicequalität oder der Erzielung von Einsparungen dient; dabei können auch Gebietskörperschaften einbezogen werden. Unter den gleichen Voraussetzungen ist die Beteiligung von natürlichen oder juristischen Personen an Vereinen, Fonds und Gesellschaften mit beschränkter Haftung, die von der Versicherungsanstalt errichtet (gegründet) wurden, zulässig.
 
 ## § 27a
-<!-- {"label":"§ 27a","id":"NOR40043420","since":"2003-05-01","amended_by":"BGBl. I Nr. 71/2003"} -->
+<!-- {"label":"§ 27a","id":"NOR40050210","since":"2003-05-31","amended_by":"BGBl. I Nr. 145/2003"} -->
 
 **Informations- und Aufklärungspflicht**
-§ 27a. Die Versicherungsanstalt, das Bundesministerium für Gesundheit und Frauen bzw. und das Bundesministerium für soziale Sicherheit und Generationen haben die Versicherten (Dienstgeber, LeistungsbezieherInnen) über ihre Rechte und Pflichten nach diesem Bundesgesetz zu informieren und aufzuklären. Die Versicherungsanstalt hat Informationen und Aufklärungen im Sinne des ersten Satzes mit jenen des Bundesministeriums für Gesundheit und Frauen bzw. des Bundesministeriums für soziale Sicherheit und Generationen abzustimmen; Informationen (Aufklärungen) gelten als abgestimmt, wenn sich das Bundesministerium für Gesundheit und Frauen bzw. das Bundesministerium für soziale Sicherheit und Generationen binnen 48 Stunden nach Zustellung nicht dazu äußert; § 108 BAO gilt entsprechend.
+§ 27a. Die Versicherungsanstalt, das Bundesministerium für Gesundheit und Frauen bzw. das Bundesministerium für soziale Sicherheit und Generationen haben die Versicherten (Dienstgeber, LeistungsbezieherInnen) über ihre Rechte und Pflichten nach diesem Bundesgesetz zu informieren und aufzuklären. Die Versicherungsanstalt hat Informationen und Aufklärungen im Sinne des ersten Satzes mit jenen des Bundesministeriums für Gesundheit und Frauen bzw. des Bundesministeriums für soziale Sicherheit und Generationen abzustimmen; Informationen (Aufklärungen) gelten als abgestimmt, wenn sich das Bundesministerium für Gesundheit und Frauen bzw. das Bundesministerium für soziale Sicherheit und Generationen binnen 48 Stunden nach Zustellung nicht dazu äußert; § 108 BAO gilt entsprechend.
 
 ## § 27b
 <!-- {"label":"§ 27b","id":"NOR40027196","since":"2002-01-01","amended_by":"BGBl. I Nr. 4/2002"} -->
