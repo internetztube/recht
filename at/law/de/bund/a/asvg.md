@@ -64,7 +64,7 @@ language_status: "official"
 § 3a. Soweit im folgenden personenbezogene Bezeichnungen nur in männlicher Form angeführt sind, beziehen sie sich auf Frauen und Männer in gleicher Weise. Bei der Anwendung auf bestimmte Personen ist die jeweils geschlechtsspezifische Form zu verwenden.
 
 ## § 4
-<!-- {"label":"§ 4","id":"NOR12115827","since":"2000-01-01","amended_by":"BGBl. I Nr. 138/1998"} -->
+<!-- {"label":"§ 4","id":"NOR40022614","since":"2001-01-01","amended_by":"BGBl. I Nr. 99/2001"} -->
 
 **ABSCHNITT II.**
 **Umfang der Versicherung.**
@@ -242,11 +242,11 @@ ferner die Witwen und Deszendenten, für deren Rechnung ein Witwenfortbetrieb bz
 § 10a. Die im § 4 Abs. 4 genannten Personen gelten von der Aufnahme der versicherungspflichtigen Tätigkeit (§ 10 Abs. 2) an bis zum Ende der Pflichtversicherung (§ 12 Abs. 1) – unabhängig von der Verteilung der Arbeitsleistung – als durchgehend versichert.
 
 ## § 11
-<!-- {"label":"§ 11","id":"NOR12093447","since":"1996-07-01","amended_by":"BGBl. Nr. 417/1996"} -->
+<!-- {"label":"§ 11","id":"NOR40011858","since":"2001-01-01","amended_by":"BGBl. I Nr. 44/2000"} -->
 
 **Ende der Pflichtversicherung.**
 § 11. (1) Die Pflichtversicherung der im § 10 Abs. 1 bezeichneten Personen erlischt, soweit in den Abs. 2 bis 6 nichts anderes bestimmt wird, mit dem Ende des Beschäftigungs-, Lehr- oder Ausbildungsverhältnisses. Fällt jedoch der Zeitpunkt, an dem der Anspruch auf Entgelt endet, nicht mit dem Zeitpunkt des Endes des Beschäftigungsverhältnisses zusammen, so erlischt die Pflichtversicherung mit dem Ende des Entgeltanspruches.
-(2) Wird ein gerichtlicher oder außergerichtlicher Vergleich über den dem Dienstnehmer nach Beendigung des Dienstverhältnisses gebührenden Arbeitslohn oder Gehalt abgeschlossen, so verlängert sich die Pflichtversicherung um den Zeitraum, der durch den Vergleichsbetrag (Pauschbetrag) nach Ausscheidung allfälliger, gemäß § 49 nicht zum Entgelt im Sinne dieses Bundesgesetzes gehörender Bezüge, gemessen an den vor dem Austritt aus der Beschäftigung gebührenden Bezügen, gedeckt ist. Die Pflichtversicherung besteht weiter für die Zeit des Bezuges einer Urlaubsentschädigung oder Urlaubsabfindung sowie für die Zeit des Bezuges einer Kündigungsentschädigung. Die zum Zeitpunkt der Beendigung des Dienstverhältnisses fällig werdende pauschalierte Kündigungsentschädigung ist auf den entsprechenden Zeitraum der Kündigungsfrist umzulegen. Gebühren sowohl eine Kündigungsentschädigung als auch eine Urlaubsentschädigung (Urlaubsabfindung), so ist zur Bestimmung des maßgeblichen Zeitraumes zunächst die Kündigungsentschädigung heranzuziehen und im Anschluß daran die Urlaubsentschädigung (Urlaubsabfindung). Wird Urlaubsabfindung nach dem Bauarbeiter-Urlaubs- und Abfertigungsgesetz gewährt, so ist für die Versicherung die Wiener Gebietskrankenkasse zuständig. Die Versicherung beginnt mit dem achten Tag, der auf die Zahlbarstellung durch die Bauarbeiter-Urlaubs- und Abfertigungskasse folgt. Der Dienstgeberanteil (§§ 51, 51a und 51b) ist von der Bauarbeiter-Urlaubs- und Abfertigungskasse zu entrichten.
+(2) Wird ein gerichtlicher oder außergerichtlicher Vergleich über den dem Dienstnehmer nach Beendigung des Dienstverhältnisses gebührenden Arbeitslohn oder Gehalt abgeschlossen, so verlängert sich die Pflichtversicherung um den Zeitraum, der durch den Vergleichsbetrag (Pauschbetrag) nach Ausscheidung allfälliger, gemäß § 49 nicht zum Entgelt im Sinne dieses Bundesgesetzes gehörender Bezüge, gemessen an den vor dem Austritt aus der Beschäftigung gebührenden Bezügen, gedeckt ist. Die Pflichtversicherung besteht weiter für die Zeit des Bezuges einer Ersatzleistung für Urlaubsentgelt (Urlaubsabfindung, Urlaubsentschädigung) sowie für die Zeit des Bezuges einer Kündigungsentschädigung. Die zum Zeitpunkt der Beendigung des Dienstverhältnisses fällig werdende pauschalierte Kündigungsentschädigung ist auf den entsprechenden Zeitraum der Kündigungsfrist umzulegen. Gebühren sowohl eine Kündigungsentschädigung als auch eine Ersatzleistung für Urlaubsentgelt (Urlaubsabfindung, Urlaubsentschädigung), so ist zur Bestimmung des maßgeblichen Zeitraumes zunächst die Kündigungsentschädigung heranzuziehen und im Anschluss daran die Ersatzleistung für Urlaubsentgelt (Urlaubsabfindung, Urlaubsentschädigung). Wird Urlaubsabfindung nach dem Bauarbeiter-Urlaubs- und Abfertigungsgesetz gewährt, so ist für die Versicherung die Wiener Gebietskrankenkasse zuständig. Die Versicherung beginnt mit dem achten Tag, der auf die Zahlbarstellung durch die Bauarbeiter-Urlaubs- und Abfertigungskasse folgt. Der Dienstgeberanteil (§§ 51, 51a und 51b) ist von der Bauarbeiter-Urlaubs- und Abfertigungskasse zu entrichten.
 (2a) Die Pflichtversicherung besteht für die Zeit des Bezuges einer Winterfeiertagsvergütung (§ 13j des Bauarbeiter-Urlaubs- und Abfertigungsgesetzes); sofern die Winterfeiertagsvergütung nicht gemeinsam mit dem Urlaubsentgelt ausbezahlt wird, gelten im übrigen die Bestimmungen wie für die Urlaubsabfindung nach dem Bauarbeiter-Urlaubs- und Abfertigungsgesetz.
 (3) Die Pflichtversicherung besteht, wenn das Beschäftigungsverhältnis nicht früher beendet wird, weiter
 - a) für die Zeit einer Arbeitsunterbrechung infolge Urlaubes ohne Entgeltzahlung, sofern dieser Urlaub die Dauer eines Monates nicht überschreitet,
@@ -605,7 +605,7 @@ zu errichten, zu erwerben und zu betreiben oder sich an solchen Einrichtungen zu
 (5) Die für das Land Wien bestehende Gebietskrankenkasse ist ausschließliche Trägerin der Krankenversicherung aller im § 3 Abs. 2 lit. f genannten Personen.
 
 ## § 31
-<!-- {"label":"§ 31","id":"NOR40011868","since":"2000-10-01","amended_by":"BGBl. I Nr. 101/2000"} -->
+<!-- {"label":"§ 31","id":"NOR40016381","since":"2001-01-01","amended_by":"BGBl. I Nr. 142/2000"} -->
 
 **3. UNTERABSCHNITT.**
 **Hauptverband der österreichischen Sozialversicherungsträger**
@@ -943,14 +943,14 @@ längstens binnen 14 Tagen wahrheitsgemäß Auskunft über alle für das Versich
 § 42a. Die Inhaber (Bevollmächtigten) von knappschaftlichen und diesen gleichgestellten Betrieben sind verpflichtet, der Versicherungsanstalt des österreichischen Bergbaues jene nichtknappschaftlichen Betriebe bekanntzugeben, die mit Arbeiten im Bereich des knappschaftlichen oder gleichgestellten Betriebes befaßt sind; sie sind ferner verpflichtet, der Versicherungsanstalt des österreichischen Bergbaues alle für die Feststellung der Versicherungszugehörigkeit nach § 15 Abs. 4 erforderlichen Auskünfte über die Art der im Bereich des knappschaftlichen oder gleichgestellten Betriebes vergebenen Arbeiten zu erteilen. § 42 gilt entsprechend.
 
 ## § 43
-<!-- {"label":"§ 43","id":"NOR12115846","since":"1998-08-01","amended_by":"BGBl. I Nr. 138/1998"} -->
+<!-- {"label":"§ 43","id":"NOR40016383","since":"2001-01-01","amended_by":"BGBl. I Nr. 142/2000"} -->
 
 **Auskunftspflicht der Versicherten und der Zahlungs(Leistungs)empfänger**
 § 43. (1) Die Versicherten sowie die Zahlungs(Leistungs)empfänger sind verpflichtet, den Versicherungsträgern über alle für das Versicherungsverhältnis und für die Prüfung bzw. Durchsetzung von Ansprüchen nach den §§ 332 ff. maßgebenden Umstände längstens binnen 14 Tagen wahrheitsgemäß Auskunft zu erteilen.
 (2) Die gemäß § 4 Abs. 4 versicherten Personen sind verpflichtet, dem Dienstgeber im Sinne des § 4 Abs. 4 Z 1 und 2 Auskunft über das Bestehen einer die Pflichtversicherung gemäß § 4 Abs. 4 ausschließenden anderen Pflichtversicherung auf Grund ein und derselben Tätigkeit zu erteilen. Die §§ 111 bis 113 sind anzuwenden.
 
 ## § 44
-<!-- {"label":"§ 44","id":"NOR40003911","since":"2000-01-01","amended_by":"BGBl. I Nr. 2/2000"} -->
+<!-- {"label":"§ 44","id":"NOR40016384","since":"2001-01-01","amended_by":"BGBl. I Nr. 142/2000"} -->
 
 **ABSCHNITT V.**
 **Mittel der Sozialversicherung.**
@@ -1070,16 +1070,17 @@ der Höchstbeitragsgrundlage nach Abs. 1.
 § 50. Für die Bewertung der Sachbezüge gilt die Bewertung für Zwecke der Lohnsteuer.
 
 ## § 51
-<!-- {"label":"§ 51","id":"NOR12115850","since":"2000-01-01","amended_by":"BGBl. I Nr. 138/1998"} -->
+<!-- {"label":"§ 51","id":"NOR40011859","since":"2001-01-01","amended_by":"BGBl. I Nr. 44/2000"} -->
 
 **Allgemeine Beiträge für Vollversicherte.**
 § 51. (1) Für vollversicherte Dienstnehmer (Lehrlinge) sowie für die gemäß § 4 Abs. 1 Z 3, 8 und 10 und Abs. 4 pflichtversicherten, nicht als Dienstnehmer beschäftigten Personen ist, sofern im folgenden nichts anderes bestimmt wird, als allgemeiner Beitrag zu leisten:
 - 1. in der Krankenversicherung
   - a) für Dienstnehmer, deren Beschäftigungsverhältnis durch das Angestelltengesetz, BGBl. Nr. 292/1921, Gutsangestelltengesetz, BGBl. Nr. 538/1923, Journalistengesetz, StGBl. Nr. 88/1920, oder Schauspielergesetz, BGBl. Nr. 441/1922, geregelt ist oder die gemäß § 14 Abs. 1 Z. 2 oder Abs. 4 zur Pensionsversicherung der Angestellten gehören sowie für Versicherte gemäß § 4 Abs. 1 Z 5, 9, 10, 12 und 13 6,3 vH
-  - b) für Dienstnehmer, die unter den Geltungsbereich des Entgeltfortzahlungsgesetzes fallen, für Dienstnehmer, die gemäß § 1 Abs. 3 des Entgeltfortzahlungsgesetzes davon ausgenommen sind und zur Pensionsversicherung der Arbeiter gehören, für alle Versicherten, auf die Art. II, III oder IV des Entgeltfortzahlungsgesetzes anzuwenden ist, sowie für Heimarbeiter 7,4 vH
+  - b) für Dienstnehmer, die unter den Geltungsbereich des Entgeltfortzahlungsgesetzes fallen, für Dienstnehmer, die gemäß § 1 Abs. 3 des Entgeltfortzahlungsgesetzes davon ausgenommen sind und zur Pensionsversicherung der Arbeiter gehören, für alle Versicherten, auf die Art. II, III oder IV des Entgeltfortzahlungsgesetzes anzuwenden ist, sowie für Heimarbeiter 7,1%
   - c) für Dienstnehmer, deren Beschäftigungsverhältnis dem Landarbeitsgesetz 1984, BGBl. Nr. 287,, unterliegt 7,4 vH
-  - d) für Vollversicherte gemäß § 4 Abs. 4 6 vH
-  - e) für die übrigen Vollversicherten 8,6 vH
+  - d) für Dienstnehmer, auf die im Falle der Entgeltfortzahlung § 1154b ABGB anzuwenden ist 8,3%,
+  - e) für Vollversicherte gemäß § 4 Abs. 4 6 vH
+  - f) für die übrigen Vollversicherten 8,6 vH
 der allgemeinen Beitragsgrundlage;
 - 2. in der Unfallversicherung 1,4 vH
 der allgemeinen Beitragsgrundlage;
@@ -1087,13 +1088,22 @@ der allgemeinen Beitragsgrundlage;
   - b) in der knappschaftlichen Pensionsversicherung 24,0 vH
 der allgemeinen Beitragsgrundlage.
 (Anm.: Abs. 2 aufgehoben durch BGBl. I Nr. 79/1997)
-(3) Von den nach Abs. 1 festgesetzten Beiträgen entfallen, unbeschadet der Sondervorschrift des § 53:
-- 1. in der Krankenversicherung je die Hälfte auf den Versicherten und seinen Dienstgeber;
-- 2. in der Unfallversicherung der gesamte Beitrag auf den Dienstgeber;
-- 3. in der Pensionsversicherung, und zwar
-  - a) in der Pensionsversicherung der Arbeiter und Angestellten auf den Versicherten und dessen Dienstgeber je 9,25 vH,
-  - b) in der knappschaftlichen Pensionsversicherung auf den Versicherten 9,25 vH,
-auf dessen Dienstgeber 14,75 vH
+(3) Unbeschadet des § 53 sind die Beiträge nach Abs. 1 – mit Ausnahme des Beitrages zur Unfallversicherung, der zur Gänze vom Dienstgeber zu zahlen ist – vom Versicherten und seinem Dienstgeber anteilig zu tragen, und zwar wie folgt:
+- 1. In der Krankenversicherung
+  - a) der in Abs. 1 Z 1 lit. b genannten Personen beläuft sich der Beitragsteil
+des Versicherten auf 3,70%,
+des Dienstgebers auf 3,40%
+der allgemeinen Beitragsgrundlage;
+  - b) der in Abs. 1 Z 1 lit. d genannten Personen beläuft sich der Beitragsteil
+des Versicherten auf 4,30%,
+des Dienstgebers auf 4,00%
+der allgemeinen Beitragsgrundlage;
+  - c) der übrigen in Abs. 1 Z 1 genannten Personen ist der Beitrag vom Versicherten und vom Dienstgeber jeweils zur Hälfte zu tragen;
+  - 2. a) in der Pensionsversicherung der Arbeiter und in der Pensionsversicherung der Angestellten belaufen sich der Beitragsteil des Versicherten und der Beitragsteil des Dienstgebers
+jeweils auf 9,25%,
+  - b) in der knappschaftlichen Pensionsversicherung beläuft sich der Beitragsteil
+des Versicherten auf 9,25%,
+des Dienstgebers auf 14,75%
 der allgemeinen Beitragsgrundlage.
 (4) Die Bestimmungen der Abs. 1 und 3 gelten auch für die in einem Ausbildungsverhältnis stehenden Pflichtversicherten (§ 4 Abs. 1 Z. 4 und 5), für die pflichtversicherten Heimarbeiter und die diesen gleichgestellten Personen (§ 4 Abs. 1 Z. 7) sowie für Entwicklungshelfer und Experten (§ 4 Abs. 1 Z. 9) mit der Maßgabe, daß der auf den Dienstgeber entfallende Teil des Beitrages vom Träger der Einrichtung, in der die Ausbildung erfolgt, bzw. vom Auftraggeber im Sinne der gesetzlichen Vorschriften über die Heimarbeit bzw. von der Entwicklungshilfeorganisation, in der die Pflichtversicherten beschäftigt oder ausgebildet werden, zu tragen ist.
 (5) Für die gemäß § 4 Abs. 1 Z 6 Vollversicherten sind die Beiträge mit den gleichen Hundertsätzen der allgemeinen Beitragsgrundlage zu bemessen, wie sie für vollversicherte Dienstnehmer in der betreffenden Versicherung für die in Betracht kommende Versichertengruppe gemäß Abs. 1 festgesetzt sind. Diese Beiträge sind zur Gänze vom Versicherten zu tragen, jedoch hat dieser gegenüber der Unternehmung, bei der er tätig ist, Anspruch auf Erstattung der Hälfte der Beiträge.
@@ -1128,11 +1138,11 @@ der allgemeinen Beitragsgrundlage.
 § 51c. Für Personen gemäß § 51 Abs. 1 Z 1 lit. a ist ein Ergänzungsbeitrag im Ausmaß von 0,1 vH der allgemeinen Beitragsgrundlage zur Finanzierung der Krankenversicherung der Lehrlinge zu leisten. Dieser Beitrag entfällt zur Gänze auf den Dienstgeber.
 
 ## § 52
-<!-- {"label":"§ 52","id":"NOR12113454","since":"2000-01-01","amended_by":"BGBl. I Nr. 139/1997"} -->
+<!-- {"label":"§ 52","id":"NOR40011860","since":"2001-01-01","amended_by":"BGBl. I Nr. 44/2000"} -->
 
 **Allgemeine Beiträge für Teilversicherte.**
 § 52. (1) Für Teilversicherte nach § 7 ist in den Versicherungen, in die sie einbezogen sind, unbeschadet der Sondervorschriften des § 71, als allgemeiner Beitrag der nach § 51 Abs. 1 in Betracht kommende Hundertsatz von deren allgemeiner Beitragsgrundlage zu entrichten. In der Unfallversicherung der öffentlichen Verwalter (§ 7 Z. 3 lit. c) ist der Beitrag zur Gänze vom Versicherten zu tragen. Im übrigen gilt für die Aufteilung der Beiträge zwischen Versicherten und Dienstgebern § 51 Abs. 3 unbeschadet der Sondervorschriften des § 53.
-(2) Für Teilversicherte nach § 8 Abs. 1 Z. 4 sind die Beiträge mit dem gleichen Hundertsatz der Beitragsgrundlage (§ 44 Abs. 6 lit. a) zu bemessen, wie er im § 51 Abs. 1 Z 1 lit. e bzw. Z. 2 festgesetzt ist; diese Beiträge sind zur Gänze vom Bund bzw. vom jeweiligen Rechtsträger gemäß § 12b Abs. 3 des Zivildienstgesetzes zu tragen.
+(2) Für Teilversicherte nach § 8 Abs. 1 Z. 4 sind die Beiträge mit dem gleichen Hundertsatz der Beitragsgrundlage (§ 44 Abs. 6 lit. a) zu bemessen, wie er im § 51 Abs. 1 Z 1 lit. f bzw. Z. 2 festgesetzt ist; diese Beiträge sind zur Gänze vom Bund bzw. vom jeweiligen Rechtsträger gemäß § 12b Abs. 3 des Zivildienstgesetzes zu tragen.
 (3) Für Teilversicherte nach § 8 Abs. 1 Z 1 lit. e und Z 5 sind die Beiträge mit dem gleichen Hundertsatz der Beitragsgrundlage (§ 44 Abs. 1 Z 7) zu bemessen, wie er in § 51 Abs. 1 Z 1 lit. a bzw. Z 3 lit. a festgesetzt ist; diese Beiträge sind zur Gänze vom Bund zu tragen.
 
 ## § 53
@@ -1382,7 +1392,7 @@ eingezahlt, so sind von diesen rückständigen Beiträgen, wenn nicht gemäß §
 (5) Versicherte, die im Rahmen eines pensionsversicherungsfreien Dienstverhältnisses gegen Entfall der Bezüge beurlaubt sind (Karenzurlaub) und während des Karenzurlaubes eine die Pflichtversicherung in der Pensionsversicherung nach diesem Bundesgesetz begründende Erwerbstätigkeit ausüben, können beantragen, daß ihnen die auf Grund dieser Erwerbstätigkeit für nach dem 31. Dezember 1994 liegende Zeiten des Karenzurlaubes, soweit diese für die ruhegenußfähige Gesamtdienstzeit angerechnet werden, entrichteten Beiträge erstattet werden; hiebei ist als Beitragssatz jeweils die Hälfte der Summe der Beitragssätze gemäß § 51 Abs. 1 Z 3 lit. a und § 51a zur Zeit der Entrichtung heranzuziehen. Der Antrag auf Erstattung ist beim zuständigen Pensionsversicherungsträger zu stellen und bedarf zu seiner Wirksamkeit einer Bestätigung über die Anrechenbarkeit des Karenzurlaubes für die ruhegenußfähige Gesamtdienstzeit. Die Beiträge sind aufgewertet mit dem der zeitlichen Lagerung entsprechenden Aufwertungsfaktor (§ 108 Abs. 4) zu erstatten. Mit der Erstattung der Beiträge erlöschen alle Ansprüche und Berechtigungen aus der Pensionsversicherung, die aus den Versicherungsmonaten erhoben werden können, für die die Beiträge erstattet wurden.
 
 ## § 70a
-<!-- {"label":"§ 70a","id":"NOR12115861","since":"2000-01-01","amended_by":"BGBl. I Nr. 138/1998"} -->
+<!-- {"label":"§ 70a","id":"NOR40016387","since":"2001-01-01","amended_by":"BGBl. I Nr. 142/2000"} -->
 
 **Erstattung von Beiträgen in der Krankenversicherung**
 § 70a. (1) Überschreitet bei in der Krankenversicherung Pflichtversicherten nach diesem oder einem anderen Bundesgesetz in einem Kalenderjahr die Summe aller Beitragsgrundlagen der Pflichtversicherung einschließlich der Sonderzahlungen die Summe der Beträge des 35fachen der Höchstbeitragsgrundlage gemäß § 45 Abs. 1 für die im Kalenderjahr liegenden Monate der Pflichtversicherung in der Krankenversicherung (Abs. 2), wobei sich deckende Monate der Pflichtversicherung in der Krankenversicherung nur einmal zu zählen sind, so ist der Beitrag zur Krankenversicherung, der auf den Überschreitungsbetrag entfällt, dem Versicherten vom leistungszuständigen Versicherungsträger mit 4% zu erstatten.
@@ -1401,7 +1411,7 @@ eingezahlt, so sind von diesen rückständigen Beiträgen, wenn nicht gemäß §
 (4) Der Beitrag gemäß Abs. 1 und 2 tritt an die Stelle der in den §§ 51 bis 54 vorgesehenen Beiträge zur Unfallversicherung. Im übrigen sind die Bestimmungen der §§ 49, 50, 59, 64 bis 68 entsprechend anzuwenden.
 
 ## § 73
-<!-- {"label":"§ 73","id":"NOR12117675","since":"1999-08-01","amended_by":"BGBl. I Nr. 173/1999"} -->
+<!-- {"label":"§ 73","id":"NOR40016388","since":"2001-01-01","amended_by":"BGBl. I Nr. 142/2000"} -->
 
 **Beiträge in der Krankenversicherung für Pensionisten (Übergangsgeldbezieher)**
 § 73. (1) Von jeder auszuzahlenden Pension und Pensionssonderzahlung mit Ausnahme von Waisenpensionen sowie von jedem auszuzahlenden Übergangsgeld ist, wenn und solange sich der in Betracht kommende Pensionist (Übergangsgeldbezieher) ständig im Inland aufhält, ein Betrag einzubehalten, und zwar
@@ -1495,7 +1505,7 @@ Anm. 1: gemäß BGBl. II Nr. 513/1999 für 2000: 243 S
 gemäß BGBl. II Nr. 421/2000 für 2001: 249 S)
 
 ## § 76b
-<!-- {"label":"§ 76b","id":"NOR12115865","since":"1998-01-01","amended_by":"BGBl. I Nr. 138/1998"} -->
+<!-- {"label":"§ 76b","id":"NOR40016389","since":"2001-01-01","amended_by":"BGBl. I Nr. 142/2000"} -->
 
 **Beitragsgrundlage für Selbstversicherte**
 § 76b. (1) Beitragsgrundlage für den Kalendertag ist für in der Unfallversicherung Selbstversicherte der durch die Satzung des Versicherungsträgers festgesetzte Betrag, der nicht niedriger als 93 S (Anm. 1) täglich und nicht höher als die Höchstbeitragsgrundlage sein darf; an die Stelle des Betrages von 93 S (Anm. 1) tritt ab 1. Jänner eines jeden Jahres der unter Bedachtnahme auf § 108 Abs. 9 mit der jeweiligen Aufwertungszahl (§ 108a Abs. 1) vervielfachte Betrag.
@@ -1510,7 +1520,7 @@ gemäß BGBl. II Nr. 455/1998 für 1999: 162 S
 gemäß BGBl. II Nr. 513/1999 für 2000: 165 S)
 
 ## § 77
-<!-- {"label":"§ 77","id":"NOR40066283","since":"2000-01-01","amended_by":"BGBl. I Nr. 71/2005"} -->
+<!-- {"label":"§ 77","id":"NOR40066284","since":"2001-01-01","amended_by":"BGBl. I Nr. 71/2005"} -->
 
 **Ausmaß und Entrichtung.**
 § 77. (1) In der Krankenversicherung ist für Selbstversicherte, ausgenommen für Selbstversicherte nach § 19a, als Beitragssatz der gleiche Hundertsatz der Beitragsgrundlage wie im § 51 Abs. 1 Z 1 lit. a heranzuziehen. § 51b ist anzuwenden. Zahlungen, die für Gruppen von Selbstversicherten von einer Einrichtung zur wirtschaftlichen Selbsthilfe auf Grund einer Vereinbarung mit dem den Beitrag einziehenden Versicherungsträger geleistet werden, sind auf den Beitrag anzurechnen.
@@ -1557,7 +1567,7 @@ Anm. 5: für 2000: 1 571 S)
 § 79a. Die Finanzierung der Pensionsversicherung ist durch Beiträge der Versicherten und Bundesbeiträge sicherzustellen. Übersteigt die Summe der gebührenden Beiträge des Bundes gemäß § 80 Abs. 1 ein Drittel der Gesamtaufwendungen in der Pensionsversicherung nach diesem Bundesgesetz, sind Mehraufwendungen der Pensionsversicherung gleichmäßig auf Bundesbeiträge und Beiträge für Pflichtversicherte aufzuteilen.
 
 ## § 80
-<!-- {"label":"§ 80","id":"NOR12094198","since":"1998-01-01","amended_by":"BGBl. Nr. 201/1996"} -->
+<!-- {"label":"§ 80","id":"NOR40023521","since":"2001-01-01","amended_by":"BGBl. I Nr. 99/2001"} -->
 
 **Beitrag des Bundes ab 1. Jänner 1998**
 § 80. (1) In der Pensionsversicherung leistet der Bund für jedes Geschäftsjahr einen Beitrag in der Höhe des Betrages, um den die Aufwendungen die Erträge übersteigen. Hiebei sind bei den Aufwendungen die Ausgleichszulagen, bei den Erträgen der Bundesbeitrag und die Ersätze für Ausgleichszulagen außer Betracht zu lassen.
@@ -1713,7 +1723,7 @@ der Erträge an Versicherungsbeiträgen nicht übersteigen.
 (2) Das Ruhen gemäß Abs. 1 tritt jedoch in dem Ausmaß nicht ein, in dem die Rente unmittelbar vor der Arbeitsunfähigkeit gebührte.
 
 ## § 91
-<!-- {"label":"§ 91","id":"NOR40011876","since":"2000-10-01","amended_by":"BGBl. I Nr. 101/2000"} -->
+<!-- {"label":"§ 91","id":"NOR40011877","since":"2001-01-01","amended_by":"BGBl. I Nr. 101/2000"} -->
 
 **Berücksichtigung von Erwerbseinkommen bei Leistungen**
 § 91. (1) Als Erwerbseinkommen gilt, sofern in diesem Bundesgesetz nicht anderes bestimmt wird, bei einer
@@ -2567,7 +2577,7 @@ in allen diesen Fällen, wenn der Versicherte vorher auf die Folgen seines Verha
 (2) In Fällen, in denen mit der Aufnahme in die Anstaltspflege bis zur Einweisung durch den Versicherungsträger ohne Gefahr für den Erkrankten nicht zugewartet werden konnte, ist die Aufnahme in eine landesfondsfinanzierte Krankenanstalt der Einweisung durch den Versicherungsträger gleichzuhalten, sofern die übrigen Voraussetzungen für den Anspruch auf Anstaltspflege gegeben sind. Die Krankenanstalt zeigt dem Versicherungsträger die Aufnahme binnen acht Tagen an.
 
 ## § 148
-<!-- {"label":"§ 148","id":"NOR12115875","since":"1997-01-01","amended_by":"BGBl. I Nr. 138/1998"} -->
+<!-- {"label":"§ 148","id":"NOR40016444","since":"2001-01-01","amended_by":"BGBl. I Nr. 5/2001"} -->
 
 **Beziehungen zu den Krankenanstalten, die über Landesfonds finanziert werden**
 § 148. (Grundsatzbestimmung) Die Beziehungen der Versicherungsträger zu den Rechtsträgern von Krankenanstalten, die über Landesfonds nach Art. 2 der Vereinbarung gemäß Art. 15a B-VG über die Reform des Gesundheitswesens und der Krankenanstaltenfinanzierung für die Jahre 1997 bis 2000 finanziert werden, sind gemäß Art. 12 Abs. 1 Z 1 B-VG nach folgenden Grundsätzen zu regeln:
@@ -2592,7 +2602,7 @@ Ausgenommen davon sind Leistungen im Rahmen der Mutter-Kind-Paß-Untersuchungen,
 - 10. Die Beziehungen der Versicherungsträger zu den Krankenanstalten werden durch privatrechtliche Verträge geregelt. Ansprüche auf Zahlungen können durch diese Verträge nicht rechtsgültig begründet werden, sofern es sich nicht um Leistungen nach Z 3 zweiter Satz handelt. Die Verträge sind zwischen dem Hauptverband im Einvernehmen mit den in Betracht kommenden Versicherungsträgern einerseits und dem Rechtsträger der Krankenanstalt andererseits im Einvernehmen mit dem zuständigen Landesfonds abzuschließen. Diese Verträge sind nur dann gültig, wenn sie schriftlich abgeschlossen wurden.
 
 ## § 149
-<!-- {"label":"§ 149","id":"NOR12115876","since":"1998-08-01","amended_by":"BGBl. I Nr. 138/1998"} -->
+<!-- {"label":"§ 149","id":"NOR40016449","since":"2001-01-01","amended_by":"BGBl. I Nr. 5/2001"} -->
 
 **Beziehungen zu anderen als in § 148 genannten Krankenanstalten**
 § 149. (1) Der Erkrankte kann auch in eine eigene Krankenanstalt des Versicherungsträgers oder in eine andere als in § 148 genannte Krankenanstalt eingewiesen werden, mit der der leistungszuständige Versicherungsträger in einem Vertragsverhältnis steht, wenn im Sprengel des Versicherungsträgers keine Krankenanstalt im Sinne des § 148 besteht oder der Erkrankte zustimmt. In diesem Fall ist die Pflege in einer solchen Krankenanstalt der Pflege in einer Krankenanstalt im Sinne des § 148 bei der Anwendung der Bestimmungen des § 145 Abs. 2 gleichzuhalten. § 144 Abs. 3 gilt entsprechend.
@@ -2602,7 +2612,7 @@ Ausgenommen davon sind Leistungen im Rahmen der Mutter-Kind-Paß-Untersuchungen,
 (5) § 447f Abs. 6 ist mit der Maßgabe anzuwenden, daß der 10%ige Kostenbeitrag von den mit der Krankenanstalt vereinbarten Verpflegskosten zu berechnen und an den Träger der Sozialversicherung zu leisten ist.
 
 ## § 150
-<!-- {"label":"§ 150","id":"NOR12115877","since":"1997-01-01","amended_by":"BGBl. I Nr. 138/1998"} -->
+<!-- {"label":"§ 150","id":"NOR40016451","since":"2001-01-01","amended_by":"BGBl. I Nr. 5/2001"} -->
 
 **Pflegekostenzuschuß des Versicherungsträgers bei Anstaltspflege**
 § 150. (1) War die Anstaltspflege notwendig und unaufschiebbar, so hat der Versicherungsträger dem Versicherten einen Pflegekostenzuschuß zu leisten, wenn
@@ -3119,7 +3129,7 @@ In den Fällen der Z 1 bis 4 sowie im Zusammenhang mit der körpergerechten Anpa
 § 194a. Der Träger der Unfallversicherung kann unter Bedachtnahme auf seine finanzielle Leistungsfähigkeit durch die Satzung bestimmen, ob, unter welchen Voraussetzungen und inwieweit Versehrten, für die kein Anspruch auf Leistungen aus einer gesetzlichen Krankenversicherung besteht und die die Unfallheilbehandlung nicht in Anspruch genommen haben, an deren Stelle Geldleistungen zu gewähren sind.
 
 ## § 195
-<!-- {"label":"§ 195","id":"NOR12093687","since":"1992-01-01","amended_by":"BGBl. Nr. 676/1991"} -->
+<!-- {"label":"§ 195","id":"NOR40016391","since":"2001-01-01","amended_by":"BGBl. I Nr. 142/2000"} -->
 
 **Familien- und Taggeld bei Gewährung von Anstaltspflege**
 § 195. (1) Gewährt der Träger der Unfallversicherung als Unfallheilbehandlung Pflege in einer Kranken-, Kur- oder sonstigen Anstalt oder gewährt ein Träger der Krankenversicherung Anstaltspflege wegen der Folgen eines Arbeitsunfalles oder wegen einer Berufskrankheit, so gebührt dem Versehrten Familiengeld für seine Angehörigen (§ 123 Abs. 2, 4 und 7) bzw. Taggeld nach Maßgabe der Abs. 2 bis 6. Das Familiengeld kann unmittelbar den Angehörigen ausgezahlt werden.
@@ -3232,7 +3242,7 @@ In den Fällen der Z 1 bis 4 sowie im Zusammenhang mit der körpergerechten Anpa
 (4) Versehrte, die Anspruch auf eine Versehrtenrente von mindestens 50 vH oder auf mehrere Versehrtenrenten nach diesem oder einem anderen Bundesgesetz haben, deren Hundertsätze zusammen die Zahl 50 erreichen, gelten als Schwerversehrte.
 
 ## § 205a
-<!-- {"label":"§ 205a","id":"NOR12093699","since":"1961-01-01","amended_by":"BGBl. Nr. 294/1960"} -->
+<!-- {"label":"§ 205a","id":"NOR40016392","since":"2001-01-01","amended_by":"BGBl. I Nr. 142/2000"} -->
 
 **Zusatzrente für Schwerversehrte.**
 § 205a. (1) Schwerversehrten (§ 205 Abs. 4) gebührt eine Zusatzrente in der Höhe von 20 v. H. ihrer Versehrtenrente beziehungsweise der Summe ihrer Versehrtenrenten.
@@ -3568,7 +3578,7 @@ Die dem eingezahlten Betrag entsprechenden Versicherungszeiten werden mit seinem
 (Anm.: Abs. 6 aufgehoben durch BGBl. Nr. 20/1994)
 
 ## § 227a
-<!-- {"label":"§ 227a","id":"NOR12113225","since":"1997-07-01","amended_by":"BGBl. I Nr. 47/1997"} -->
+<!-- {"label":"§ 227a","id":"NOR40016393","since":"2001-01-01","amended_by":"BGBl. I Nr. 142/2000"} -->
 
 **Ersatzzeiten für Zeiten der Kindererziehung nach dem 31. Dezember 1955**
 § 227a. (1) Als Ersatzzeiten aus der Zeit nach dem 31. Dezember 1955 gelten überdies in dem Zweig der Pensionsversicherung, in dem die letzte vorangegangene Beitragszeit bzw. beim Fehlen einer solchen, in dem die erste nachfolgende Beitragszeit vorliegt, bei einer (einem) Versicherten, die (der) ihr (sein) Kind (Abs. 2) tatsächlich und überwiegend erzogen hat, die Zeit dieser Erziehung im Inland im Ausmaß von höchstens 48 Kalendermonaten, gezählt ab der Geburt des Kindes.
@@ -4035,7 +4045,7 @@ Die in Z. 4 und 5 genannten Personen gelten nur dann als Kinder, wenn sie mit de
 (3) Ein Antrag auf Alterspension gemäß Abs. 1 ist nicht zulässig, wenn bereits Anspruch auf eine vorzeitige Alterspension bei Arbeitslosigkeit (§ 253a), eine vorzeitige Alterspension bei langer Versicherungsdauer (§ 253b) oder eine Gleitpension (§ 253c) besteht.
 
 ## § 253a
-<!-- {"label":"§ 253a","id":"NOR40011902","since":"2000-10-01","amended_by":"BGBl. I Nr. 101/2000"} -->
+<!-- {"label":"§ 253a","id":"NOR40011903","since":"2001-01-01","amended_by":"BGBl. I Nr. 101/2000"} -->
 
 **Vorzeitige Altersrente bei Arbeitslosigkeit.**
 § 253a. (1) Anspruch auf vorzeitige Alterspension bei Arbeitslosigkeit hat der Versicherte nach Vollendung des 738. Lebensmonates, die Versicherte nach Vollendung des 678. Lebensmonates, wenn
@@ -4057,7 +4067,7 @@ für die weitere Dauer der Arbeitslosigkeit. Bei der Feststellung der Voraussetz
 (5) Ein Antrag auf vorzeitige Alterspension bei Arbeitslosigkeit gemäß Abs. 1 ist nicht zulässig, wenn bereits ein bescheidmäßig zuerkannter Anspruch auf eine Pension aus einer gesetzlichen Pensionsversicherung mit Ausnahme von Pensionen aus dem Versicherungsfall des Todes besteht. Dies gilt nicht für einen Anspruch auf Gleitpension gemäß § 253c Abs. 1 Z 1 lit. b.
 
 ## § 253b
-<!-- {"label":"§ 253b","id":"NOR40011905","since":"2000-10-01","amended_by":"BGBl. I Nr. 101/2000"} -->
+<!-- {"label":"§ 253b","id":"NOR40011906","since":"2001-01-01","amended_by":"BGBl. I Nr. 101/2000"} -->
 
 **Vorzeitige Altersrente bei langer Versicherungsdauer.**
 § 253b. (1) Anspruch auf vorzeitige Alterspension bei langer Versicherungsdauer hat der Versicherte nach Vollendung des 738. Lebensmonates, die Versicherte nach Vollendung des 678. Lebensmonates, wenn
@@ -4124,7 +4134,7 @@ Anm. 4: für 2000: 24 506 S
 für 2001: 24 702 S)
 
 ## § 254
-<!-- {"label":"§ 254","id":"NOR12113528","since":"1998-01-01","amended_by":"BGBl. I Nr. 139/1997"} -->
+<!-- {"label":"§ 254","id":"NOR12113489","since":"2001-01-01","amended_by":"BGBl. I Nr. 139/1997"} -->
 
 **Invaliditätsrente.**
 § 254. (1) Anspruch auf Invaliditätspension hat der (die) Versicherte, wenn
@@ -4202,7 +4212,7 @@ sofern und solange die Frau (der Mann) nicht eine neue Ehe geschlossen hat.
 § 260. Anspruch auf Waisenrente haben nach dem Tode des (der) Versicherten die Kinder im Sinne des § 252 Abs. 1 Z. 1 bis 4 und Abs. 2. Über das vollendete 18. Lebensjahr hinaus wird Waisenrente nur auf besonderen Antrag gewährt.
 
 ## § 261
-<!-- {"label":"§ 261","id":"NOR40011909","since":"2000-10-01","amended_by":"BGBl. I Nr. 101/2000"} -->
+<!-- {"label":"§ 261","id":"NOR40011910","since":"2001-01-01","amended_by":"BGBl. I Nr. 101/2000"} -->
 
 **Alters(Invaliditäts)pension, Ausmaß**
 § 261. (1) Die Leistungen aus den Versicherungsfällen des Alters und die Invaliditätspension bestehen aus dem Steigerungsbetrag, bei Vorliegen einer Höherversicherung auch aus dem besonderen Steigerungsbetrag gemäß § 248 Abs. 1. Der Steigerungsbetrag ist ein Prozentsatz der Gesamtbemessungsgrundlage (§ 240).
@@ -4237,14 +4247,14 @@ zu vervielfachen. War ein Jahresausgleich durchzuführen, so ist die gemäß § 
 (2) Für die Berechnung der Alterspension gemäß § 261 sind auch die nach der Erreichung des Anfallsalters erworbenen Versicherungszeiten heranzuziehen.
 
 ## § 262
-<!-- {"label":"§ 262","id":"NOR12093778","since":"1993-07-01","amended_by":"BGBl. Nr. 335/1993"} -->
+<!-- {"label":"§ 262","id":"NOR40016394","since":"2001-01-01","amended_by":"BGBl. I Nr. 142/2000"} -->
 
 **Kinderzuschüsse**
 § 262. (1) Zu den Leistungen aus den Versicherungsfällen des Alters und zur Invaliditätspension gebührt für jedes Kind (§ 252) ein Kinderzuschuß. Für die Dauer des Anspruches auf Kinderzuschuß gebührt für ein und dasselbe Kind kein weiterer Kinderzuschuß. Über das vollendete 18. Lebensjahr wird der Kinderzuschuß nur auf besonderen Antrag gewährt.
 (2) Der Kinderzuschuß beträgt 300 S monatlich.
 
 ## § 264
-<!-- {"label":"§ 264","id":"NOR40011914","since":"2000-10-01","amended_by":"BGBl. I Nr. 101/2000"} -->
+<!-- {"label":"§ 264","id":"NOR40011915","since":"2001-01-01","amended_by":"BGBl. I Nr. 101/2000"} -->
 
 **Witwen(Witwer)pension, Ausmaß**
 § 264. (1) Das Ausmaß der Witwen(Witwer)pension ergibt sich aus einem Hundertsatz der Pension des (der) Versicherten. Als Pension gilt, wenn der (die) Versicherte im Zeitpunkt des Todes
@@ -4344,7 +4354,7 @@ Anm. 1: gemäß BGBl. II Nr. 513/1999 für 2000: 16 936 S)
 § 270. In der Pensionsversicherung der Angestellten gelten für die Begründung der Ansprüche auf die Alterspension, die erhöhte Alterspension, die vorzeitige Alterspension bei Arbeitslosigkeit, die vorzeitige Alterspension bei langer Versicherungsdauer, die Gleitpension, die Hinterbliebenenpensionen und die Abfindung sowie für die Bemessung dieser Leistungen, für die Gewährung von Zuschüssen zu diesen und für die Abfertigung der Witwen(Witwer)pension die in Abschnitt II für die bezüglichen Leistungen aus der Pensionsversicherung der Arbeiter getroffenen Bestimmungen entsprechend.
 
 ## § 271
-<!-- {"label":"§ 271","id":"NOR12115922","since":"1998-01-01","amended_by":"BGBl. I Nr. 138/1998"} -->
+<!-- {"label":"§ 271","id":"NOR12115923","since":"2001-01-01","amended_by":"BGBl. I Nr. 138/1998"} -->
 
 **Berufsunfähigkeitsrente.**
 § 271. (1) Anspruch auf Berufsunfähigkeitspension hat der (die) Versicherte, wenn
@@ -4401,7 +4411,7 @@ Anm. 1: gemäß BGBl. II Nr. 513/1999 für 2000: 16 936 S)
 § 278. Als dienstunfähig gilt der Versicherte, der infolge seines körperlichen oder geistigen Zustandes weder imstande ist, die von ihm bisher verrichtete Tätigkeit noch andere im wesentlichen gleichartige und nicht erheblich geringer entlohnte Tätigkeiten von Personen mit ähnlicher Ausbildung sowie gleichwertigen Kenntnissen und Fähigkeiten auszuüben.
 
 ## § 279
-<!-- {"label":"§ 279","id":"NOR12113501","since":"1998-01-01","amended_by":"BGBl. I Nr. 139/1997"} -->
+<!-- {"label":"§ 279","id":"NOR12113502","since":"2001-01-01","amended_by":"BGBl. I Nr. 139/1997"} -->
 
 **Knappschaftsvollrente.**
 § 279. (1) Anspruch auf Knappschaftsvollpension hat der (die) Versicherte, wenn
@@ -4544,7 +4554,7 @@ für 2001: 165 781 S)
 § 291. § 269 ist entsprechend anzuwenden.
 
 ## § 292
-<!-- {"label":"§ 292","id":"NOR40011921","since":"2000-08-25","amended_by":"BGBl. I Nr. 101/2000"} -->
+<!-- {"label":"§ 292","id":"NOR40011922","since":"2001-01-01","amended_by":"BGBl. I Nr. 101/2000"} -->
 
 **ABSCHNITT V**
 **Ausgleichszulage zu Pensionen aus der Pensionsversicherung und Wertausgleich**
@@ -4998,7 +5008,7 @@ In den Fällen der lit. b und c kann der Dienstnehmer oder sein anspruchsberecht
 (2) Kommt eine Vereinbarung im Sinne des Abs. 1 nicht zustande, setzt der Hauptverband die Verpflegskosten mit verbindlicher Wirkung fest.
 
 ## § 322a
-<!-- {"label":"§ 322a","id":"NOR12093860","since":"1997-01-01","amended_by":"BGBl. Nr. 764/1996"} -->
+<!-- {"label":"§ 322a","id":"NOR40027931","since":"2001-01-01","amended_by":"BGBl. I Nr. 1/2002"} -->
 
 **Belastungsausgleich der Krankenversicherungsträger für den Aufwand für Anstalts(Entbindungsheim)pflege**
 § 322a. (1) Die sich aus der Durchführung der Vereinbarung gemäß Art. 15a B-VG über die Reform des Gesundheitswesens und der Krankenanstaltenfinanzierung für die Jahre 1997 bis 2000 ergebenden unterschiedlichen Belastungen der Krankenversicherungsträger werden über ein vom Hauptverband zu führendes Verrechnungskonto nach Maßgabe der folgenden Abs. 2 bis 7 ausgeglichen.
@@ -5487,7 +5497,7 @@ sind beendet, wenn der Hauptverband innerhalb von sechs Monaten ab der Übernahm
 (5) Die Personenstandsbehörde, die das Sterbebuch führt, hat jeden Todesfall der Gebietskrankenkasse ihres Zuständigkeitsbereiches mitzuteilen.
 
 ## § 361
-<!-- {"label":"§ 361","id":"NOR12093910","since":"1997-01-01","amended_by":"BGBl. Nr. 764/1996"} -->
+<!-- {"label":"§ 361","id":"NOR40016395","since":"2001-01-01","amended_by":"BGBl. I Nr. 142/2000"} -->
 
 **ABSCHNITT II.**
 **Verfahren in Leistungssachen.**
@@ -6167,7 +6177,7 @@ anzugehören haben.
 (3) Beschlüsse der Verwaltungskörper über Angelegenheiten gemäß Abs. 2 sind binnen einem Monat nach Beschlußfassung dem Bundesminister für Arbeit, Gesundheit und Soziales anzuzeigen.
 
 ## § 447a
-<!-- {"label":"§ 447a","id":"NOR12094011","since":"1997-01-01","amended_by":"BGBl. Nr. 764/1996"} -->
+<!-- {"label":"§ 447a","id":"NOR40016456","since":"2001-01-01","amended_by":"BGBl. I Nr. 5/2001"} -->
 
 **Ausgleichsfonds der Krankenversicherungsträger.**
 § 447a. (1) Der beim Hauptverband errichtete Ausgleichsfonds hat eine ausgeglichene Gebarung bzw. eine ausreichende Liquidität der Gebietskrankenkassen, der Versicherungsanstalt des österreichischen Bergbaues und der Sozialversicherungsanstalt der gewerblichen Wirtschaft als Träger der Krankenversicherung zu gewährleisten. Das Vermögen dieses Fonds ist getrennt vom sonstigen Vermögen des Hauptverbandes zu verwalten. Für jedes Jahr ist ein Rechnungsabschluß zu erstellen, der jedenfalls aus einer Erfolgsrechnung und einer Schlußbilanz zum Ende des Jahres bestehen muß. Weiters ist zum Abschluß eines jeden Jahres ein Geschäftsbericht zu verfassen und mit dem Rechnungsabschluß dem Bundesministerium für soziale Verwaltung vorzulegen.
@@ -6182,7 +6192,7 @@ anzugehören haben.
 - 3. ein Betrag von jährlich 200 Millionen Schilling, erstmals für das Geschäftsjahr 1994. Dieser Betrag wird durch Überweisungen aller dem Hauptverband angehörenden Krankenversicherungsträger nach einem Schlüssel aufgebracht, der nach dem Verhältnis der Zusatzbeiträge der einzelnen Krankenversicherungsträger berechnet wird. Der Betrag ist entsprechend der Veränderung der Zusatzbeiträge in der Krankenversicherung gegenüber dem Jahr 1994 jährlich aufzuwerten.
 
 ## § 447b
-<!-- {"label":"§ 447b","id":"NOR12094012","since":"1994-07-01","amended_by":"BGBl. Nr. 450/1994"} -->
+<!-- {"label":"§ 447b","id":"NOR40011930","since":"2001-01-01","amended_by":"BGBl. I Nr. 101/2000"} -->
 
 **Zuschüsse aus dem Ausgleichsfonds**
 § 447b. (1) Den beitragspflichtigen Krankenversicherungsträgern (§ 447a Abs. 3) gebühren nach Maßgabe der Abs. 2 bis 7 für ein Geschäftsjahr Zuschüsse aus dem Ausgleichsfonds, wenn in diesem Geschäftsjahr die durchschnittliche Beitragseinnahme je Pflichtversicherten die Ausgleichsgrenze (Abs. 2) nicht erreicht.
@@ -6238,7 +6248,7 @@ anzugehören haben.
 (8) Die Bestimmungen des § 447c Abs. 4 gelten entsprechend.
 
 ## § 447f
-<!-- {"label":"§ 447f","id":"NOR12115944","since":"1999-01-01","amended_by":"BGBl. I Nr. 138/1998"} -->
+<!-- {"label":"§ 447f","id":"NOR40027958","since":"2001-01-01","amended_by":"BGBl. I Nr. 1/2002"} -->
 
 **Beiträge der Träger der Sozialversicherung für die Krankenanstaltenfinanzierung; Ausgleichsfonds**
 § 447f. (1) Die Träger der Sozialversicherung leisten an die Länder (Landesfonds) für die Jahre 1997 bis 2000 einen Pauschalbeitrag für Leistungen der Krankenanstalten gemäß § 148 Z 3. Der Pauschalbeitrag für das Jahr 1997 errechnet sich aus
@@ -6742,10 +6752,10 @@ der Pensionsversicherung der Angestellten oder der knappschaftlichen Pensionsver
 (3) Die Satzung und die Krankenordnung der Versicherungsanstalt der österreichischen Eisenbahnen haben je einen besonderen Teil für die Krankenversicherung gemäß § 472 zu enthalten.
 
 ## § 474
-<!-- {"label":"§ 474","id":"NOR12094062","since":"1996-07-01","amended_by":"BGBl. Nr. 201/1996"} -->
+<!-- {"label":"§ 474","id":"NOR40011865","since":"2001-01-01","amended_by":"BGBl. I Nr. 44/2000"} -->
 
 **Leistungen in der allgemeinen Krankenversicherung der Eisenbahnbediensteten.**
-§ 474. (1) Auf die bei der Versicherungsanstalt der österreichischen Eisenbahnen Versicherten, die nicht zu den im § 472 bezeichneten Personen gehören, sind die Bestimmungen der §§ 55 Abs. 1 und 2, 59 bis 61, 61b, 62 bis 70a, 71, 74 Abs. 1, 76 bis 78, 82 und 83 des Bundesgesetzes über die Kranken- und Unfallversicherung öffentlich Bediensteter mit den sich aus § 472 Abs. 2 Z. 1 bis 3 ergebenden Änderungen entsprechend anzuwenden, die Bestimmung des § 70 jedoch nur hinsichtlich der Maßnahmen zur Festigung der Gesundheit und die Bestimmungen des § 74 Abs. 1 nur hinsichtlich der Leistungen des ärztlichen Beistandes und des Hebammenbeistandes, der Heilmittel und Heilbehelfe und Pflege in einer Krankenanstalt. Die Bestimmungen des § 51 Abs. 1 Z 1 sind auf die im ersten Satz genannten Versicherten, soweit es sich um Personen handelt, die im Erkrankungsfall Anspruch auf Weiterzahlung ihrer Dienstbezüge durch mindestens sechs Wochen haben, mit der Maßgabe anzuwenden, daß der Beitragssatz ab dem Beitragszeitraum Juli 1993 6,8 vH beträgt; für alle übrigen im ersten Satz genannten Versicherten gilt der im § 51 Abs. 1 Z 1 lit. b bzw. e bezeichnete Beitragssatz. Der Beitragssatz in der Krankenversicherung für Selbstversicherte mit Ausnahme der Selbstversicherten nach § 19a beträgt ab dem Beitragszeitraum Juli 1993 6,8 vH der Beitragsgrundlage.
+§ 474. (1) Auf die bei der Versicherungsanstalt der österreichischen Eisenbahnen Versicherten, die nicht zu den im § 472 bezeichneten Personen gehören, sind die Bestimmungen der §§ 55 Abs. 1 und 2, 59 bis 61, 61b, 62 bis 70a, 71, 74 Abs. 1, 76 bis 78, 82 und 83 des Bundesgesetzes über die Kranken- und Unfallversicherung öffentlich Bediensteter mit den sich aus § 472 Abs. 2 Z. 1 bis 3 ergebenden Änderungen entsprechend anzuwenden, die Bestimmung des § 70 jedoch nur hinsichtlich der Maßnahmen zur Festigung der Gesundheit und die Bestimmungen des § 74 Abs. 1 nur hinsichtlich der Leistungen des ärztlichen Beistandes und des Hebammenbeistandes, der Heilmittel und Heilbehelfe und Pflege in einer Krankenanstalt. Die Bestimmungen des § 51 Abs. 1 Z 1 sind auf die im ersten Satz genannten Versicherten, soweit es sich um Personen handelt, die im Erkrankungsfall Anspruch auf Weiterzahlung ihrer Dienstbezüge durch mindestens sechs Wochen haben, mit der Maßgabe anzuwenden, daß der Beitragssatz ab dem Beitragszeitraum Juli 1993 6,8 vH beträgt; für alle übrigen im ersten Satz genannten Versicherten gilt der im § 51 Abs. 1 Z 1 lit. b oder f bezeichnete Beitragssatz. Der Beitragssatz in der Krankenversicherung für Selbstversicherte mit Ausnahme der Selbstversicherten nach § 19a beträgt ab dem Beitragszeitraum Juli 1993 6,8 vH der Beitragsgrundlage.
 (2) Durch die Satzung der Versicherungsanstalt kann für die im Abs. 1 bezeichneten Versicherten auch bestimmt werden, daß die laufenden Geldleistungen aus der Krankenversicherung sowie das Versehrten-, Familien- und Taggeld aus der Unfallversicherung für alle diese Versicherten oder für einzelne Versichertengruppen in kürzeren oder längeren Zeitabschnitten als wöchentlich, längstens aber monatlich, im nachhinein ausgezahlt werden.
 
 ## § 475
@@ -7750,7 +7760,7 @@ nicht anzuwenden.
 (2) Eine bis zur Kundmachung des Bundesgesetzes BGBl. Nr. 600/1996 gemeldete Pflichtversicherung auf Grund des § 4 Abs. 4 oder 5 in der Fassung des Bundesgesetzes BGBl. Nr. 411/1996 bleibt bis zum Ablauf des Kalendermonates der Kundmachung aufrecht, wenn dies der Versicherte wünscht. Auf nach der Kundmachung gemeldete Pflichtversicherungen gemäß § 4 Abs. 4 und 5 sind die Bestimmungen des Bundesgesetzes BGBl. Nr. 600/1996 anzuwenden.
 
 ## § 567
-<!-- {"label":"§ 567","id":"NOR40016458","since":"2000-10-01","amended_by":"BGBl. I Nr. 5/2001"} -->
+<!-- {"label":"§ 567","id":"NOR40016459","since":"2001-01-01","amended_by":"BGBl. I Nr. 5/2001"} -->
 
 **Schlußbestimmungen zu Art. I des 2. Sozialrechts-Änderungsgesetzes 1996, BGBl. Nr. 764**
 § 567. (1) Es treten in Kraft:

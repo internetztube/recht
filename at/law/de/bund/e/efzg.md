@@ -43,13 +43,13 @@ sofern auf diese Arbeitsverhältnisse gesetzliche oder dienst- und besoldungsrec
 in der jeweils geltenden Fassung, unterliegt, sofern die Artikel II, III und IV nicht anderes bestimmen.
 
 ## Art. 1 § 2
-<!-- {"label":"Art. 1 § 2","id":"NOR12097390","since":"1990-06-01","amended_by":"BGBl. Nr. 300/1990"} -->
+<!-- {"label":"Art. 1 § 2","id":"NOR40009473","since":"2001-01-01","amended_by":"BGBl. I Nr. 44/2000"} -->
 
 **Anspruch auf Entgeltfortzahlung**
-§ 2. (1) Ist ein Arbeitnehmer durch Krankheit (Unglücksfall) an der Leistung seiner Arbeit verhindert, ohne daß er die Verhinderung vorsätzlich oder durch grobe Fahrlässigkeit herbeigeführt hat, so behält er seinen Anspruch auf das Entgelt, sofern das Arbeitsverhältnis bereits vierzehn Tage gedauert hat, bis zur Dauer von vier Wochen. Der Anspruch auf das Entgelt erhöht sich auf die Dauer von sechs Wochen, wenn das Arbeitsverhältnis fünf Jahre, von acht Wochen, wenn es fünfzehn Jahre und von zehn Wochen, wenn es fünfundzwanzig Jahre ununterbrochen gedauert hat.
+§ 2. (1) Ist ein Arbeitnehmer nach Antritt des Dienstes durch Krankheit (Unglücksfall) an der Leistung seiner Arbeit verhindert, ohne dass er die Verhinderung vorsätzlich oder durch grobe Fahrlässigkeit herbeigeführt hat, so behält er seinen Anspruch auf das Entgelt bis zur Dauer von sechs Wochen. Der Anspruch auf das Entgelt erhöht sich auf die Dauer von acht Wochen, wenn das Arbeitsverhältnis fünf Jahre, von zehn Wochen, wenn es 15 Jahre und von zwölf Wochen, wenn es 25 Jahre ununterbrochen gedauert hat. Durch jeweils weitere vier Wochen behält der Arbeitnehmer den Anspruch auf das halbe Entgelt.
 (2) Kur- und Erholungsaufenthalte, Aufenthalte in Heil- und Pflegeanstalten, Rehabilitationszentren und Rekonvaleszentenheimen, die aus Gründen der Erhaltung, Besserung oder Wiederherstellung der Arbeitsfähigkeit von einem Träger der Sozialversicherung, dem Bundesministerium für soziale Verwaltung gemäß § 12 Abs. 4 Opferfürsorgegesetz, einem Landesinvalidenamt oder einer Landesregierung aufgrund eines Behindertengesetzes auf deren Rechnung bewilligt oder angeordnet wurden, sind unbeschadet allfälliger Zuzahlungen durch den Versicherten (Beschädigten) der Arbeitsverhinderung gemäß Abs. 1 gleichzuhalten.
 (3) Für die Bemessung der Dauer des Anspruches gemäß Abs. 1 und 5 sind Dienstzeiten bei demselben Arbeitgeber, die keine längeren Unterbrechungen als jeweils 60 Tage aufweisen, zusammenzurechnen. Diese Zusammenrechnung unterbleibt jedoch, wenn die Unterbrechung durch eine Kündigung des Arbeitsverhältnisses seitens des Arbeitnehmers oder einen Austritt ohne wichtigen Grund oder eine vom Arbeitnehmer verschuldete Entlassung eingetreten ist.
-(3a) Dienstzeiten aus einem vorausgegangenen Arbeitsverhältnis zu einem anderen Arbeitgeber sind für die Wartefrist und die Bemessung der Dauer des Anspruches gemäß Abs. 1 und 5 in Verbindung mit § 8 anzurechnen, wenn
+(3a) Dienstzeiten aus einem vorausgegangenen Arbeitsverhältnis zu einem anderen Arbeitgeber sind für die Bemessung der Dauer des Anspruches gemäß Abs. 1 und 5 anzurechnen, wenn
 - 1. der Arbeitgeberwechsel durch den Übergang des Unternehmens, Betriebes oder Betriebsteiles, in dem der Arbeitnehmer beschäftigt ist, erfolgte,
 - 2. die Anrechnung der im vorausgegangenen Arbeitsverhältnis zurückgelegten Dienstzeit für die Bemessung der Dauer des Urlaubes, der Kündigungsfrist sowie der Entgeltfortzahlung vereinbart wurde,
 - 3. die Dienstzeiten keine längere Unterbrechung als 60 Tage aufweisen und
@@ -95,10 +95,10 @@ in der jeweils geltenden Fassung, unterliegt, sofern die Artikel II, III und IV 
 § 6. Die Rechte, die dem Arbeitnehmer auf Grund dieses Bundesgesetzes zustehen, können durch Arbeitsvertrag, Arbeits(Dienst)ordnung, Betriebsvereinbarung oder, soweit in diesem Bundesgesetz nicht anderes bestimmt ist, durch Kollektivvertrag weder aufgehoben noch beschränkt werden.
 
 ## Art. 1 § 7
-<!-- {"label":"Art. 1 § 7","id":"NOR12097395","since":"1974-09-01"} -->
+<!-- {"label":"Art. 1 § 7","id":"NOR40009474","since":"2001-01-01","amended_by":"BGBl. I Nr. 44/2000"} -->
 
 **Günstigere Regelungen**
-§ 7. Gesetzliche Vorschriften, Kollektivverträge, Arbeits(Dienst)ordnungen, Betriebsvereinbarungen, Arbeitsverträge, die den Anspruch auf Fortzahlung des Entgelts bei Arbeitsverhinderung durch Krankheit (Unglücksfall) sowie Arbeitsunfall oder Berufskrankheit hinsichtlich Wartezeit (§ 2 Abs. 1), Verschuldensgrad (§ 2 Abs. 1 und 5) oder Anspruchsdauer (§ 2 Abs. 1, 4 und 5) günstiger regeln, bleiben insoweit unberührt. Jedoch gelten für die Anspruchsdauer nach diesem Bundesgesetz dessen Bestimmungen an Stelle anderer Regelungen.
+§ 7. Gesetzliche Vorschriften, Kollektivverträge, Arbeits(Dienst)ordnungen, Betriebsvereinbarungen, Arbeitsverträge, die den Anspruch auf Fortzahlung des Entgelts bei Arbeitsverhinderung durch Krankheit (Unglücksfall) sowie Arbeitsunfall oder Berufskrankheit hinsichtlich Verschuldensgrad (§ 2 Abs. 1 und 5) oder Anspruchsdauer (§ 2 Abs. 1, 4 und 5) günstiger regeln, bleiben insoweit unberührt. Jedoch gelten für die Anspruchsdauer nach diesem Bundesgesetz dessen Bestimmungen an Stelle anderer Regelungen.
 
 ## Art. 1 § 8
 <!-- {"label":"Art. 1 § 8","id":"NOR12113125","since":"1998-01-01"} -->
@@ -228,7 +228,7 @@ Das Vermögen des Fonds ist getrennt vom sonstigen Vermögen zu verwalten. Der M
 (2) Die Erstattungsregelung gilt für Arbeitnehmer, auf die Abschnitt 2 des Urlaubsgesetzes anzuwenden ist.
 
 ## Art. 1 § 19a
-<!-- {"label":"Art. 1 § 19a","id":"NOR40009475","since":"2000-07-01","amended_by":"BGBl. I Nr. 44/2000"} -->
+<!-- {"label":"Art. 1 § 19a","id":"NOR40013489","since":"2001-01-01","amended_by":"BGBl. I Nr. 142/2000"} -->
 
 **Übergangsbestimmungen**
 § 19a. (1) Für Dienstverhinderungen, die nach Ablauf des 30. September 2000 eingetreten sind, besteht kein Anspruch auf Erstattung gemäß §§ 8 und 19.

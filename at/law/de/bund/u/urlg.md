@@ -102,32 +102,24 @@ Umstellungszeitraum ist der Zeitraum vom Beginn des Arbeitsjahres bis zum Ende d
 - 4. wenn das Urlaubsjahr nicht nach dem Arbeitsjahr berechnet wird, der Zeitpunkt, ab dem die Umstellung gilt, und die Norm, auf Grund der die Umstellung erfolgt ist, sowie das Ausmaß der dem Arbeitnehmer für den Umstellungszeitraum gebührenden Urlaubsansprüche und der Zeitraum, in dem dieser Urlaub verbraucht wurde.
 (2) Die Verpflichtung nach Abs. 1 ist auch dann erfüllt, wenn diese Angaben aus Aufzeichnungen hervorgehen, die der Arbeitgeber zum Nachweis der Erfüllung anderer Verpflichtungen führt.
 
-## § 9
-<!-- {"label":"§ 9","id":"NOR12097978","since":"1995-12-01"} -->
+## § 10
+<!-- {"label":"§ 10","id":"NOR40009487","since":"2001-01-01","amended_by":"BGBl. I Nr. 44/2000"} -->
 
-**Urlaubsentschädigung**
-§ 9. (1) Dem Arbeitnehmer gebührt eine Entschädigung in der Höhe des noch ausstehenden Urlaubsentgeltes, wenn das Arbeitsverhältnis nach Entstehung des Urlaubsanspruches, jedoch vor Verbrauch des Urlaubes endet durch:
-- 1. Entlassung ohne Verschulden des Arbeitnehmers;
-- 2. begründeten vorzeitigen Austritt des Arbeitnehmers;
-- 3. Kündigung seitens des Arbeitgebers, wenn die Kündigungsfrist weniger als drei Monate beträgt;
-- 4. Kündigung seitens des Arbeitgebers, wenn die Kündigungsfrist mindestens drei Monate beträgt und der Urlaub während der Kündigungsfrist nicht verbraucht werden konnte oder dem Arbeitnehmer der Urlaubsverbrauch während der Kündigungsfrist nicht zumutbar war;
-- 5. Zeitablauf und einvernehmliche Lösung, wenn bereits mehr als die Hälfte des Urlaubsjahres verstrichen ist;
-- 6. Kündigung seitens des Arbeitnehmers ab dem zweiten Arbeitsjahr, wenn bereits mehr als die Hälfte des Urlaubsjahres verstrichen ist.
-Ist zum Zeitpunkt der Beendigung des Arbeitsverhältnisses der Arbeitnehmer an der Dienstleistung verhindert, ohne daß der Anspruch auf das Entgelt zur Gänze fortbesteht, so ist bei Berechnung der Urlaubsentschädigung das ungeschmälerte Entgelt zugrunde zu legen, das zum Beendigungszeitpunkt bei Fortfall der Dienstverhinderung zugestanden wäre.
-(2) Endet des Arbeitsverhältnis während einer Teilzeitbeschäftigung gemäß EKUG oder MSchG nach Entstehung des Urlaubsanspruches, jedoch vor Verbrauch des Urlaubs durch
+**Ansprüche bei Beendigung des Arbeitsverhältnisses**
+§ 10. (1) Dem Arbeitnehmer gebührt für das Urlaubsjahr, in dem das Arbeitsverhältnis endet, zum Zeitpunkt der Beendigung des Arbeitsverhältnisses eine Ersatzleistung als Abgeltung für den der Dauer der Dienstzeit in diesem Urlaubsjahr im Verhältnis zum gesamten Urlaubsjahr entsprechenden Urlaub. Bereits verbrauchter Jahresurlaub ist auf das aliquote Urlaubsausmaß anzurechnen. Urlaubsentgelt für einen über das aliquote Ausmaß hinaus verbrauchten Jahresurlaub ist nicht rückzuerstatten, außer bei Beendigung des Arbeitsverhältnisses durch
+- 1. unberechtigten vorzeitigen Austritt oder
+- 2. verschuldete Entlassung.
+Der Erstattungsbetrag hat dem für den zu viel verbrauchten Urlaub zum Zeitpunkt des Urlaubsverbrauchs erhaltenen Urlaubsentgelt zu entsprechen.
+(2) Eine Ersatzleistung gebührt nicht, wenn der Arbeitnehmer ohne wichtigen Grund vorzeitig austritt.
+(3) Für nicht verbrauchten Urlaub aus vorangegangenen Urlaubsjahren gebührt anstelle des noch ausständigen Urlaubsentgelts eine Ersatzleistung in vollem Ausmaß des noch ausständigen Urlaubsentgelts, soweit der Urlaubsanspruch noch nicht verjährt ist.
+(4) Endet das Arbeitsverhältnis während einer Teilzeitbeschäftigung gemäß EKUG oder MSchG durch
 - 1. Entlassung ohne Verschulden des Arbeitnehmers,
 - 2. begründeten vorzeitigen Austritt des Arbeitnehmers,
 - 3. Kündigung seitens des Arbeitgebers oder
-- 4. einvernehmliche Auflösung, so ist der Berechnung der Entschädigung im Sinne des Abs. 1 jene Arbeitszeit zugrunde zu legen, die in dem Urlaubsjahr, in dem der zu entschädigende Urlaubsanspruch entstanden ist, vom Arbeitnehmer überwiegend zu leisten war.
-(3) Eine Entschädigung im Sinne des Abs. 1 gebührt den Erben, wenn das Arbeitsverhältnis nach Entstehung des Urlaubsanspruches, jedoch vor Verbrauch des Urlaubes durch den Tod des Arbeitnehmers endet.
-
-## § 10
-<!-- {"label":"§ 10","id":"NOR12097979","since":"1995-12-01","amended_by":"BGBl. Nr. 832/1995"} -->
-
-**Urlaubsabfindung**
-§ 10. (1) Dem Arbeitnehmer gebührt eine Abfindung, wenn das Arbeitsverhältnis vor Verbrauch des Urlaubes endet und kein Anspruch auf Urlaubsentschädigung besteht. Die Abfindung beträgt für jede Woche seit Beginn des Urlaubsjahres, in dem ein Urlaub nicht verbraucht wurde, ein Zweiundfünfzigstel des Urlaubsentgeltes. Bei Berechnung der Urlaubsabfindung ist § 9 Abs. 1 letzter Satz sinngemäß anzuwenden.
-(2) Die Abfindung gebührt nicht, wenn der Arbeitnehmer ohne wichtigen Grund vorzeitig austritt.
-(3) Eine Abfindung im Sinne des Abs. 1 gebührt den Erben, wenn das Arbeitsverhältnis durch Tod des Arbeitnehmers endet.
+- 4. einvernehmliche Auflösung,
+ist der Berechnung der Ersatzleistung im Sinne des Abs. 1 jene Arbeitszeit zugrunde zu legen, die in dem Urlaubsjahr, in dem der Urlaubsanspruch entstanden ist, vom Arbeitnehmer überwiegend zu leisten war.
+(5) Die Ersatzleistung im Sinne der Abs. 1, 3 und 4 gebührt den Erben, wenn das Arbeitsverhältnis durch Tod des Arbeitnehmers endet.
+(6) Für den Zusatzurlaub bei Nachtschwerarbeit gilt § 10a.
 
 ## § 10a
 <!-- {"label":"§ 10a","id":"NOR12116511","since":"2000-01-01","amended_by":"BGBl. I Nr. 181/1999"} -->
@@ -229,7 +221,7 @@ ferner, insoweit nicht die Länder gemäß Art. 21 B VG zur Regelung zuständig 
 (2) Soweit in anderen Bundesgesetzen auf die durch dieses Bundesgesetz aufgehobenen Vorschriften verwiesen wird, treten an deren Stelle die entsprechenden Bestimmungen dieses Bundesgesetzes.
 
 ## Art. 9
-<!-- {"label":"Art. 9","id":"NOR12097997","since":"1976-08-04"} -->
+<!-- {"label":"Art. 9","id":"NOR40014739","since":"2001-01-01","amended_by":"BGBl. I Nr. 7/2001"} -->
 
 **Artikel IX**
 **Übergangsbestimmungen**

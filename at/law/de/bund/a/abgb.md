@@ -6106,10 +6106,14 @@ Besondere Verhältnisse zwischen Gutsbesitzern und Unterthanen.
 § 1154a. Der nach Stück oder Einzelleistungen entlohnte Dienstnehmer kann einen den geleisteten Diensten und seinen Auslagen entsprechenden Vorschuß vor Fälligkeit des Entgelts verlangen.
 
 ## § 1154b
-<!-- {"label":"§ 1154b","id":"NOR12018885","since":"1917-01-01","amended_by":"RGBl. Nr. 69/1916"} -->
+<!-- {"label":"§ 1154b","id":"NOR40009450","since":"2001-01-01","amended_by":"BGBl. I Nr. 44/2000"} -->
 
-§ 1154b. (1) Der Dienstnehmer behält seinen Anspruch auf das Entgelt, wenn er nach mindestens vierzehntägiger Dienstleistung durch Krankheit oder Unglücksfall für eine verhältnismäßig kurze, jedoch eine Woche nicht übersteigende Zeit an der Dienstleistung verhindert wird, ohne dies vorsätzlich oder durch grobe Fahrlässigkeit verschuldet zu haben. Dasselbe gilt, wenn er durch andere wichtige, seine Person betreffende Gründe ohne sein Verschulden an der Dienstleistung verhindert wird.
-(2) Beträge, die der Dienstnehmer für die Zeit der Verhinderung auf Grund einer öffentlichen Versicherung bezieht, kann der Dienstgeber mit jenem Teile in Abzug bringen, der dem Verhältnisse seiner tatsächlichen Beitragsleistung zu dem Gesamtversicherungsbeitrag entspricht.
+§ 1154b. (1) Der Dienstnehmer behält seinen Anspruch auf das Entgelt, wenn er nach Antritt des Dienstes durch Krankheit oder Unglücksfall an der Dienstleistung verhindert ist, ohne dies vorsätzlich oder durch grobe Fahrlässigkeit verschuldet zu haben, bis zur Dauer von sechs Wochen. Der Anspruch auf das Entgelt erhöht sich auf die Dauer von acht Wochen, wenn das Dienstverhältnis fünf Jahre, von zehn Wochen, wenn es 15 Jahre und von zwölf Wochen, wenn es 25 Jahre ununterbrochen gedauert hat. Durch jeweils weitere vier Wochen behält der Dienstnehmer den Anspruch auf das halbe Entgelt.
+(2) Bei wiederholter Dienstverhinderung durch Krankheit (Unglücksfall) innerhalb eines Arbeitsjahres besteht ein Anspruch auf Fortzahlung des Entgelts nur insoweit, als die Dauer des Anspruchs gemäß Abs. 1 noch nicht erschöpft ist.
+(3) Wird ein Dienstnehmer durch Arbeitsunfall oder Berufskrankheit im Sinne der Vorschriften über die gesetzliche Unfallversicherung an der Leistung seiner Dienste verhindert, ohne dass er die Verhinderung vorsätzlich oder durch grobe Fahrlässigkeit herbeigeführt hat, so behält er seinen Anspruch auf das Entgelt ohne Rücksicht auf andere Zeiten einer Dienstverhinderung bis zur Dauer von acht Wochen. Der Anspruch auf das Entgelt erhöht sich auf die Dauer von zehn Wochen, wenn das Dienstverhältnis 15 Jahre ununterbrochen gedauert hat. Bei wiederholten Dienstverhinderungen, die im unmittelbaren ursächlichen Zusammenhang mit einem Arbeitsunfall oder einer Berufskrankheit stehen, besteht ein Anspruch auf Fortzahlung des Entgelts innerhalb eines Dienstjahres nur insoweit, als die Dauer des Anspruchs nach dem ersten oder zweiten Satz noch nicht erschöpft ist. Ist ein Dienstnehmer gleichzeitig bei mehreren Dienstgebern beschäftigt, so entsteht ein Anspruch nach diesem Absatz nur gegenüber jenem Dienstgeber, bei dem die Dienstverhinderung im Sinne dieses Absatzes eingetreten ist; gegenüber den anderen Dienstgebern entstehen Ansprüche nach Abs. 1.
+(4) Kur- und Erholungsaufenthalte, Aufenthalte in Heil- und Pflegeanstalten, Rehabilitationszentren und Rekonvaleszentenheimen, die wegen eines Arbeitsunfalles oder einer Berufskrankheit von einem Träger der Sozialversicherung, dem Bundesministerium für soziale Sicherheit und Generationen gemäß § 12 Abs. 4 Opferfürsorgegesetz, einem Bundesamt für Soziales und Behindertenwesen oder einer Landesregierung auf Grund eines Behindertengesetzes auf deren Rechnung bewilligt oder angeordnet werden, sind einer Dienstverhinderung gemäß Abs. 3 gleichzuhalten.
+(5) Der Dienstnehmer behält ferner den Anspruch auf das Entgelt, wenn er durch andere wichtige, seine Person betreffende Gründe ohne sein Verschulden während einer verhältnismäßig kurzen Zeit an der Dienstleistung verhindert wird.
+(6) Durch Kollektivvertrag können von Abs. 5 abweichende Regelungen getroffen werden. Bestehende Kollektivverträge gelten als abweichende Regelungen.
 
 ## § 1155
 <!-- {"label":"§ 1155","id":"NOR12018886","since":"1917-01-01","amended_by":"RGBl. Nr. 69/1916"} -->
@@ -6118,25 +6122,10 @@ Besondere Verhältnisse zwischen Gutsbesitzern und Unterthanen.
 (2) Wurde er infolge solcher Umstände durch Zeitverlust bei der Dienstleistung verkürzt, so gebührt ihm angemessene Entschädigung.
 
 ## § 1156
-<!-- {"label":"§ 1156","id":"NOR12018887","since":"1917-01-01","amended_by":"RGBl. Nr. 69/1916"} -->
+<!-- {"label":"§ 1156","id":"NOR40009451","since":"2001-01-01","amended_by":"BGBl. I Nr. 44/2000"} -->
 
-Pflichten des Dienstgebers im Falle der
-Erkrankung.
-§ 1156. (1) Ist der Dienstnehmer bei einem Dienstverhältnisse, das seine Erwerbstätigkeit hauptsächlich in Anspruch nimmt, in die Hausgemeinschaft des Dienstgebers aufgenommen, so hat ihm dieser im Falle einer weder vorsätzlich noch durch grobe Fahrlässigkeit herbeigeführten Erkrankung nebst den Geldbezügen die erforderliche Verpflegung und ärztliche Behandlung und die nothwendigen Heilmittel bis zu vierzehn Tagen zu gewähren, wenn das Dienstverhältnis schon vierzehn Tage, und bis zu vier Wochen, wenn es schon ein halbes Jahr gedauert hat.
-(2) Die Verpflegung und Behandlung, kann auch durch Aufnahme in eine Krankenanstalt oder mit Zustimmung des Dienstnehmers bei dritten Personen gewährt werden. Sofern die Natur der Krankheit dies notwendig macht, kann der Dienstnehmer Pflege in einer Krankenanstalt fordern.
-(3) Die nach diesen Bestimmungen dem Dienstgeber obliegenden Verpflichtungen treten nicht ein, wenn das Dienstverhältnis nur für die Zeit eines vorübergehenden Bedarfes eingegangen wurde und noch nicht einen Monat gedauert hat.
-
-## § 1156a
-<!-- {"label":"§ 1156a","id":"NOR12018888","since":"1917-01-01"} -->
-
-§ 1156a. (1) Barauslagen für die ärztliche Behandlung und die Beschaffung der notwendigen Heilmittel sowie die Kosten der Pflege in einer Krankenanstalt oder bei dritten Personen können auf die für die Zeit der Erkrankung entfallenden Geldbezüge des Dienstnehmers angerechnet werden.
-(2) Auf die Geldbezüge dürfen Beträge, die der Dienstnehmer für die Zeit der Erkrankung auf Grund einer öffentlichen Versicherung bezieht, mit jenem Teile angerechnet werden, der dem Verhältnisse der tatsächlichen Beitragsleistung des Dienstgebers zu dem Gesamtversicherungsbeitrage entspricht. Die übrigen im § 1156 bezeichneten Verpflichtungen des Dienstgebers entfallen insoweit, als dem Dienstnehmer auf Grund einer Versicherung die gleichen Leistungen gewährt werden.
-
-## § 1156b
-<!-- {"label":"§ 1156b","id":"NOR12018889","since":"1917-01-01"} -->
-
-Erlöschen der Ansprüche.
-§ 1156b. Die dem Dienstgeber nach den §§ 1154b und 1156 obliegenden Verpflichtungen erlöschen, wenn das Dienstverhältnis infolge Ablaufes der Zeit, für die es eingegangen wurde, oder infolge einer früheren Kündigung oder einer Entlassung endet, die nicht durch die Erkrankung oder sonstige die Person des Dienstnehmers betreffende wichtige Gründe im Sinne des § 1154b verursacht ist. Wird der Dienstnehmer wegen der Verhinderung entlassen oder wird ihm während der Verhinderung gekündigt, so bleibt die dadurch herbeigeführte Beendigung des Dienstverhältnisses in Ansehung der bezeichneten Ansprüche außer Betracht.
+**Erlöschen der Ansprüche.**
+§ 1156. Die dem Dienstgeber nach § 1154b obliegenden Verpflichtungen erlöschen, wenn das Dienstverhältnis infolge Ablaufes der Zeit, für die es eingegangen wurde, oder infolge einer früheren Kündigung oder einer Entlassung endet, die nicht durch die Erkrankung oder sonstige die Person des Dienstnehmers betreffende wichtige Gründe im Sinne des § 1154b verursacht ist. Wird der Dienstnehmer wegen der Verhinderung entlassen oder wird ihm während der Verhinderung gekündigt, so bleibt die dadurch herbeigeführte Beendigung des Dienstverhältnisses in Ansehung der bezeichneten Ansprüche außer Betracht.
 
 ## § 1157
 <!-- {"label":"§ 1157","id":"NOR12018890","since":"1917-01-01","amended_by":"RGBl. Nr. 69/1916"} -->
@@ -6178,14 +6167,12 @@ wenn bei einem Dienstverhältnisse, das keine Dienste höherer Art zum Gegenstan
 § 1159c. Die Kündigungsfrist muß immer für beide Teile gleich sein. Wurden ungleiche Fristen vereinbart, so gilt für beide Teile die längere Frist.
 
 ## § 1160
-<!-- {"label":"§ 1160","id":"NOR12036755","since":"1993-07-30","amended_by":"BGBl. Nr. 502/1993"} -->
+<!-- {"label":"§ 1160","id":"NOR40009452","since":"2001-01-01","amended_by":"BGBl. I Nr. 44/2000"} -->
 
-Freizeit während der Kündigungsfrist
-§ 1160. (1) Während der Kündigungsfrist sind dem Dienstnehmer auf sein Verlangen wöchentlich mindestens acht Arbeitsstunden ohne Schmälerung des Entgelts freizugeben, bei Kündigung durch den Dienstnehmer mindestens vier Stunden.
-(2) Ansprüche nach Abs. 1 bestehen nicht
-- 1. bei Kündigung durch den Dienstnehmer wegen Inanspruchnahme einer Pension aus der gesetzlichen Pensionsversicherung;
-- 2. bei Kündigung durch den Dienstgeber, wenn der Dienstnehmer einen Anspruch auf eine Pension aus der gesetzlichen Pensionsversicherung hat, sofern eine Bescheinigung über die vorläufige Krankenversicherung vom Pensionsversicherungsträger ausgestellt wurde (§ 10 Abs. 7 ASVG).
-(3) Abs. 2 gilt nicht bei Kündigung wegen Inanspruchnahme einer Pension gemäß § 253c des Allgemeinen Sozialversicherungsgesetzes (ASVG), BGBl. Nr. 189/1955, in der jeweils geltenden Fassung.
+**Freizeit während der Kündigungsfrist**
+§ 1160. (1) Bei Kündigung durch den Dienstgeber ist dem Dienstnehmer während der Kündigungsfrist auf sein Verlangen wöchentlich mindestens ein Fünftel der regelmäßigen wöchentlichen Arbeitszeit ohne Schmälerung des Entgelts freizugeben.
+(2) Ansprüche nach Abs. 1 bestehen nicht, wenn der Dienstnehmer einen Anspruch auf eine Pension aus der gesetzlichen Pensionsversicherung hat, sofern eine Bescheinigung über die vorläufige Krankenversicherung vom Pensionsversicherungsträger ausgestellt wurde.
+(3) Abs. 2 gilt nicht bei Kündigung wegen Inanspruchnahme einer Gleitpension gemäß § 253c ASVG.
 (4) Durch Kollektivvertrag können abweichende Regelungen getroffen werden.
 
 ## § 1161
@@ -6228,11 +6215,13 @@ Freizeit während der Kündigungsfrist
 (2) Zeugnisse des Dienstnehmers, die sich in Verwahrung des Dienstgebers befinden, sind dem Dienstnehmer auf Verlangen jederzeit auszufolgen.
 
 ## § 1164
-<!-- {"label":"§ 1164","id":"NOR12018904","since":"1947-02-22","amended_by":"BGBl. Nr. 159/1947"} -->
+<!-- {"label":"§ 1164","id":"NOR40009453","since":"2001-01-01","amended_by":"BGBl. I Nr. 44/2000"} -->
 
-Zwingende Vorschriften.
-§ 1164. (1) Die Berechtigungen des Dienstnehmers, die sich aus den Bestimmungen der §§ 1154, Absatz 3, 1156 bis 1159b, 1160 und 1162a bis 1163 ergeben, können durch den Dienstvertrag nicht aufgehoben oder beschränkt werden.
-(2) Der Anspruch des Dienstnehmers, auf das Entgeld nach § 1154b, Abs. (1), erster Satz, kann, wenn die Verhinderung länger als drei Tage gedauert hat, für die ersten drei Tage weder durch Einzeldienstvertrag noch durch Arbeitsordnung (Dienstordnung) aufgehoben oder beschränkt werden.
+**Zwingende Vorschriften**
+§ 1164. (1) Die Berechtigungen des Dienstnehmers, die sich aus den Bestimmungen der §§ 1154 Abs. 3, 1154b Abs. 1 bis 4, 1156 bis 1159b, 1160 und 1162a bis 1163 ergeben, können durch den Dienstvertrag oder durch Normen der kollektiven Rechtsgestaltung nicht aufgehoben oder beschränkt werden.
+(2) Die §§ 1154b, 1156 und 1164 in der Fassung des Bundesgesetzes BGBl. I Nr. 44/2000 sind auf Dienstverhinderungen anzuwenden, die in nach dem 31. Dezember 2000 begonnenen Arbeitsjahren eingetreten sind.
+(3) Die verlängerte Anspruchsdauer nach § 1154b Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 44/2000 bewirkt keine Verlängerung einer in Normen der kollektiven Rechtsgestaltung oder Dienstverträgen vorgesehenen längeren Anspruchsdauer. Sehen Normen der kollektiven Rechtsgestaltung oder Dienstverträge einen zusätzlichen Anspruch im Anschluss an den Anspruch nach § 1154b Abs. 1 vor, wird die Gesamtdauer der Ansprüche nicht verlängert.
+(4) Im Zeitpunkt des Inkrafttretens des Bundesgesetzes BGBl. I Nr. 44/2000 für die Dienstnehmer günstigere Regelungen in Dienstverträgen oder in Normen der kollektiven Rechtsgestaltung werden durch die Neuregelung des Bundesgesetzes BGBl. I Nr. 44/2000 nicht berührt.
 
 ## § 1165
 <!-- {"label":"§ 1165","id":"NOR12018905","since":"1917-01-01","amended_by":"RGBl. Nr. 69/1916"} -->

@@ -197,13 +197,12 @@ Die Zahlung des dem Angestellten zukommenden fortlaufenden Gehaltes hat spätest
 Ein für die Lebenszeit einer Person oder für länger als fünf Jahre vereinbartes Dienstverhältnis kann von dem Angestellten nach Ablauf von fünf Jahren unter Einhaltung einer Kündigungsfrist von sechs Monaten gekündigt werden.
 
 ## Art. 1 § 22
-<!-- {"label":"Art. 1 § 22","id":"NOR12092426","since":"1993-08-01","amended_by":"BGBl. Nr. 502/1993"} -->
+<!-- {"label":"Art. 1 § 22","id":"NOR40009490","since":"2001-01-01","amended_by":"BGBl. I Nr. 44/2000"} -->
 
-§ 22. (1) Während der Kündigungsfrist sind dem Angestellten auf sein Verlangen wöchentlich mindestens acht Arbeitsstunden ohne Schmälerung des Entgeltes freizugeben, bei Kündigung durch den Angestellten mindestens vier Stunden.
-(2) Ansprüche nach Abs. 1 bestehen nicht
-- 1. bei Kündigung durch den Angestellten wegen Inanspruchnahme einer Pension aus der gesetzlichen Pensionsversicherung;
-- 2. bei Kündigung durch den Dienstgeber, wenn der Angestellte einen Anspruch auf eine Pension aus der gesetzlichen Pensionsversicherung hat, sofern eine Bescheinigung über die vorläufige Krankenversicherung vom Pensionsversicherungsträger ausgestellt wurde (§ 10 Abs. 7 ASVG).
-(3) Abs. 2 gilt nicht bei Kündigung wegen Inanspruchnahme einer Pension gemäß § 253c des Allgemeinen Sozialversicherungsgesetzes (ASVG), BGBl. Nr. 189/1955, in der jeweils geltenden Fassung.
+**Freizeit während der Kündigungsfrist**
+§ 22. (1) Bei Kündigung durch den Dienstgeber ist dem Angestellten während der Kündigungsfrist auf sein Verlangen wöchentlich mindestens ein Fünftel der regelmäßigen wöchentlichen Arbeitszeit ohne Schmälerung des Entgelts freizugeben.
+(2) Ansprüche nach Abs. 1 bestehen nicht, wenn der Angestellte einen Anspruch auf eine Pension aus der gesetzlichen Pensionsversicherung hat, sofern eine Bescheinigung über die vorläufige Krankenversicherung vom Pensionsversicherungsträger ausgestellt wurde.
+(3) Abs. 2 gilt nicht bei Kündigung wegen Inanspruchnahme einer Gleitpension gemäß § 253c ASVG.
 (4) Durch Kollektivvertrag können abweichende Regelungen getroffen werden.
 
 ## Art. 1 § 23
