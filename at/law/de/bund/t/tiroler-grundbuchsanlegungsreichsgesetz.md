@@ -51,6 +51,13 @@ Die Kosten dieses Verfahrens sind, soweit sie nicht durch ein ungerechtfertigtes
 (Anm.: Abs. 1 ist gegenstandslos.)
 Nach Ablauf der zehnjährigen Frist kann nur mehr der ganze Hof der Executionsführung unterzogen werden. Zum Zwecke der Vertheilung des Feilbietungserlöses sind aber die einzelnen Liegenschaften oder Gruppen von Liegenschaften, die eine verschiedene Belastung aufweisen, abgesondert zu schätzen und die ermittelten Schätzungswerte der verhältnismäßigen Auftheilung des Meistbotes zugrunde zu legen.
 
+## Art. 7
+<!-- {"label":"Art. 7","id":"NOR12021502","since":"1955-06-11","amended_by":"BGBl. Nr. 39/1955"} -->
+
+**Artikel VII.**
+Von den grundbücherlichen Eintragungen (auch Löschungen), welche in dem durch die §§ 35 bis 67 AllgGAG geregelten Richtigstellungsverfahren vorgenommen werden, sind die Parteien nach Maßgabe der §§ 119 und 120 GBG 1955 zu verständigen.
+(Anm.: Abs. 2 ist gegenstandslos.)
+
 ## Art. 10
 <!-- {"label":"Art. 10","id":"NOR12021505","since":"1897-03-24"} -->
 
