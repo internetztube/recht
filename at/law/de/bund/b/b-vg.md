@@ -62,9 +62,10 @@ Artikel 7. (1) Alle Bundesbürger sind vor dem Gesetz gleich. Vorrechte der Gebu
 (4) Den öffentlichen Bediensteten, einschließlich der Angehörigen des Bundesheeres, ist die ungeschmälerte Ausübung ihrer politischen Rechte gewährleistet.
 
 ## Art. 8
-<!-- {"label":"Art. 8","id":"NOR12002682","since":"1945-12-19","amended_by":"StGBl. Nr. 4/1945"} -->
+<!-- {"label":"Art. 8","id":"NOR40010109","since":"2000-08-01","amended_by":"BGBl. I Nr. 68/2000"} -->
 
-Artikel 8. Die deutsche Sprache ist, unbeschadet der den sprachlichen Minderheiten bundesgesetzlich eingeräumten Rechte, die Staatssprache der Republik.
+Art. 8. (1) Die deutsche Sprache ist, unbeschadet der den sprachlichen Minderheiten bundesgesetzlich eingeräumten Rechte, die Staatssprache der Republik.
+(2) Die Republik (Bund, Länder und Gemeinden) bekennt sich zu ihrer gewachsenen sprachlichen und kulturellen Vielfalt, die in den autochthonen Volksgruppen zum Ausdruck kommt. Sprache und Kultur, Bestand und Erhaltung dieser Volksgruppen sind zu achten, zu sichern und zu fördern.
 
 ## Art. 8a
 <!-- {"label":"Art. 8a","id":"NOR12010019","since":"1981-08-01","amended_by":"BGBl. Nr. 350/1981"} -->
