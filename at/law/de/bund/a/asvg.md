@@ -790,6 +790,13 @@ in allen diesen Fällen jedoch mindestens mit dem 1,1667fachen dieser Rente;
 (2) Rechtsmittel gegen Bescheide nach Abs. 1 haben keine aufschiebende Wirkung.
 (3) Zur Hereinbringung der nach Abs. 1 zu erstattenden Beträge kann mangels anderweitiger ausreichender Deckung auf rückständige Rentenbeträge und auf solche für die Zeit des vollständigen Unterhalts in einer Anstalt bis zu ihrer vollen Höhe, auf andere Rentenbeträge bis zu ihrer halben Höhe gegriffen werden. Kinderzuschüsse und Waisenrenten dürfen nicht herangezogen werden.
 
+## Art. 3
+<!-- {"label":"Art. 3","id":"NOR12160980","since":"1958-01-01"} -->
+
+**Artikel III.**
+**(Anm.: aus BGBl. Nr. 157/1958, zu BGBl. Nr. 189/1955)**
+Beiträge zur Pensionsversicherung, die von den in die Pflichtversicherung nach dem Gewerblichen Selbständigen-Pensionsversicherungsgesetz einbezogenen freiberuflich tätigen bildenden Künstlern für die Zeit ab 1. Jänner 1956 in der Pensionsversicherung der Angestellten entrichtet worden sind, sind von der Pensionsversicherungsanstalt der Angestellten an die Pensionsversicherungsanstalt der gewerblichen Wirtschaft zu überweisen. Die Pensionsversicherungsanstalt der gewerblichen Wirtschaft hat die einlangenden Beträge, soweit sie die Zeit ab 1. Jänner 1958 betreffen, zur Bedeckung der Beitragsschuldigkeiten zu verwenden, die für die in Betracht kommenden Versicherten seit 1. Jänner 1958 unter Zugrundelegung der Beitragsgrundlage gemäß § 17 und des Beitragssatzes gemäß § 18 Abs. 1 lit. b entstanden sind. Verbleibende Restbeträge sind von der Pensionsversicherungsanstalt der gewerblichen Wirtschaft zur Abdeckung künftig fällig werdender Beitragsschuldigkeiten zu verwenden. Soweit dies nicht möglich ist, gelten sie als Beiträge zur Höherversicherung.
+
 ## Art. 4
 <!-- {"label":"Art. 4","id":"NOR12160979","since":"1958-01-01"} -->
 
