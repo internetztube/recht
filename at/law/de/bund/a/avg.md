@@ -709,6 +709,11 @@ Kosten bei Beschwerden wegen Ausübung unmittelbarer
 verwaltungsbehördlicher Befehls- und Zwangsgewalt
 § 79a. Der Partei, die in Fällen einer Beschwerde wegen der Ausübung unmittelbarer verwaltungsbehördlicher Befehls- und Zwangsgewalt (§ 67c) obsiegt, steht der Ersatz der zur zweckentsprechenden Rechtsverfolgung notwendigen Kosten zu.
 
+## § 79b
+<!-- {"label":"§ 79b","id":"NOR12064063","since":"1992-12-31","amended_by":"BGBl. Nr. 866/1992"} -->
+
+§ 79b. § 78 Abs. 2 in der Fassung des Bundesgesetzes BGBl. Nr. 866/1992 tritt mit 1. Jänner 1993 in Kraft.
+
 ## § 80
 <!-- {"label":"§ 80","id":"NOR12063081","since":"1991-02-01"} -->
 
