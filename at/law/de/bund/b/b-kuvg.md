@@ -287,6 +287,13 @@ language_status: "official"
 - 9. § 12 Abs. 1 zweiter Satz des Bundesgesetzes vom 22. März 1961, BGBl. Nr. 98, über Ersatzleistungen an öffentlich Bedienstete während des Karenzurlaubes aus Anlaß der Mutterschaft;
 - 10. § 14 des Bundesgesetzes vom 15. Dezember 1961, BGBl. Nr. 16/1962, mit dem bestimmten obersten Organen der Vollziehung und des Rechnungshofes Ruhebezüge gewährt werden, und das Bundesgesetz vom 29. Feber 1956, BGBl. Nr. 57, über die Bezüge der Mitglieder des Nationalrates und des Bundesrates, bestimmter oberster Organe der Vollziehung und des Präsidenten des Rechnungshofes abgeändert und ergänzt wird.
 
+## Art. 2
+<!-- {"label":"Art. 2","id":"NOR12161169","since":"1969-01-01"} -->
+
+**Artikel II**
+**(Anm.: aus BGBl. Nr. 24/1969, zu BGBl. Nr. 200/1967)**
+Personen, die nach den Bestimmungen des Bundesgesetzes BGBl. Nr. 284/1968 in die Unfallversicherung nach dem Beamten-Kranken- und Unfallversicherungsgesetz einbezogen wurden und die bei einem Versicherungsunternehmen am 1. Juli 1968 vertragsmäßig unter Einschluß von Dienstunfällen unfallversichert sind, können den Versicherungsvertrag bis zum 31. Dezember 1969 zum Ablauf des auf die Aufkündigung folgenden Kalendermonates aufkündigen. Für einen Zeitraum nach dem Erlöschen des Versicherungsvertrages bereits entrichtete Versicherungsbeiträge (Prämien) sind vom Versicherungsunternehmen nicht zu erstatten. Über Verlangen des Versicherungsunternehmens ist der Bestand der Unfallversicherung nach dem Beamten-Kranken- und Unfallversicherungsgesetz nachzuweisen.
+
 ## Art. 4
 <!-- {"label":"Art. 4","id":"NOR12161167","since":"1968-07-01"} -->
 
