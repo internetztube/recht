@@ -714,7 +714,7 @@ Gemeinsame Bestimmungen
 (3) Weiterbildungsgeld und Solidaritätsprämie gelten als Ersatzleistungen gemäß § 3 Abs. 1 Z 5 lit. a des Einkommensteuergesetzes 1988, BGBl. Nr. 400.
 
 ## Art. 2 § 33
-<!-- {"label":"Art. 2 § 33","id":"NOR12115448","since":"1998-01-01","amended_by":"BGBl. I Nr. 6/1998"} -->
+<!-- {"label":"Art. 2 § 33","id":"NOR12115449","since":"1998-04-01","amended_by":"BGBl. I Nr. 6/1998"} -->
 
 **Abschnitt 3**
 **Notstandshilfe**
@@ -729,22 +729,15 @@ Gemeinsame Bestimmungen
 (5) Der Anspruch auf Karenz(urlaubs)geld ist erschöpft, wenn das Höchstausmaß erreicht ist. Der Anspruch auf Karenz(urlaubs)geld gilt auch als erschöpft, wenn nach Beendigung des Bezuges von Karenz(urlaubs)geld wegen Aufnahme eines Dienstverhältnisses das Dienstverhältnis vor Erfüllung der Anwartschaft endet. Der Anspruch auf Karenz(urlaubs)geld gilt weiters als erschöpft, wenn die Voraussetzungen für den Bezug von Karenz(urlaubs)geld deshalb weggefallen sind, weil die Pflege bzw. Betreuung des Kindes rechtlich oder faktisch unmöglich ist.
 
 ## Art. 2 § 34
-<!-- {"label":"Art. 2 § 34","id":"NOR12113788","since":"1997-07-01","amended_by":"BGBl. I Nr. 47/1997"} -->
+<!-- {"label":"Art. 2 § 34","id":"NOR12115106","since":"1998-04-01"} -->
 
-§ 34. (1) Wenn die Lage auf dem Arbeitsmarkt für bestimmte Gruppen von Arbeitslosen oder für bestimmte Gebiete andauernd günstig ist, kann der Bundesminister für soziale Verwaltung nach Anhörung der gesetzlichen Interessenvertretungen der Dienstgeber und der Dienstnehmer für solche Gruppen von Arbeitslosen oder für solche Gebiete die Gewährung der Notstandshilfe ausschließen.
-(2) Der Bundesminister für soziale Verwaltung kann die Gewährung der Notstandshilfe an arbeitslose Angehörige eines anderen Staates zulassen, wenn dieser Staat eine der österreichischen Notstandshilfe gleichwertige Einrichtung besitzt, die auf österreichische Staatsbürger in gleicher Weise wie auf eigene Staatsangehörige angewendet wird.
-(3) Für den Anspruch auf Notstandshilfe stehen den Arbeitslosen, die die österreichische Staatsbürgerschaft besitzen, folgende Arbeitslose gleich:
-- 1. Flüchtlinge im Sinne des Artikels 1 des am 28. Juli 1951 in Genf unterzeichneten Abkommens über die Rechtsstellung der Flüchtlinge;
-- 2. Staatenlose im Sinne des Artikels 1 des am 28. September 1954 in New York unterzeichneten Abkommens über die Rechtsstellung der Staatenlosen;
-- 3. Personen, die im Bereich des gegenwärtigen Staatsgebietes der Republik Österreich geboren sind und in diesem Gebiet seither ununterbrochen ihren Wohnsitz haben;
-- 4. Personen, die seit 1. Jänner 1930 ununterbrochen im Bereich des gegenwärtigen Staatsgebietes der Republik Österreich ihren Wohnsitz haben;
-- 5. ausländische Staatsbürger, soweit dies durch zwischenstaatliche Abkommen oder internationale Verträge geregelt ist;
-- 6. Inhaber von Befreiungsscheinen und ihnen gleichgestellte Personen nach Maßgabe des Abs. 4;
-- 7. versetzte Personen, die im Besitz eines von einer österreichischen Behörde ausgestellten Personalausweises sind;
-- 8. Südtiroler- und Canaltaler-Umsiedler.
-(4) Nach Erschöpfung eines Anspruches auf Arbeitslosengeld oder Karenzgeld sind zum Bezug der Notstandshilfe für die Anspruchsdauer von 52 Wochen oder Sondernotstandshilfe für die Anspruchsdauer gemäß § 39 Abs. 1 zugelassen:
-- 1. Personen, für die im Zeitpunkt der Geltendmachung der Notstandshilfe ein gültiger Befreiungsschein gemäß dem Ausländerbeschäftigungsgesetz, BGBl. Nr. 218/1975, in der jeweils geltenden Fassung ausgestellt ist;
-- 2. Personen, die nicht die österreichische Staatsbürgerschaft besitzen, jedoch im Zeitpunkt der Geltendmachung der Notstandshilfe die Voraussetzungen für einen Befreiungsschein erfüllen und für die nur deshalb kein Befreiungsschein ausgestellt wurde, weil ihre Beschäftigung nicht dem Ausländerbeschäftigungsgesetz unterliegt.
+§ 34. (1) Voraussetzung für den Anspruch auf Notstandshilfe ist, daß der (die) Arbeitslose
+- 1. in den letzten zehn Jahren vor Geltendmachung des Anspruches auf Arbeitslosengeld oder Karenzurlaubsgeld bzw. Karenzgeld arbeitslosenversicherungspflichtige Beschäftigungen von 416 Wochen nachweist oder
+- 2. bei Geltendmachung des Anspruches auf Arbeitslosengeld oder Karenzurlaubsgeld bzw. Karenzgeld vor Vollendung des 25. Lebensjahres die Schulpflicht zumindest zur Hälfte im Bundesgebiet erfüllt und auch beendet hat oder
+- 3. in Österreich geboren wurde oder
+- 4. vor Geltendmachung des Anspruches auf Arbeitslosengeld oder Karenzurlaubsgeld bzw. Karenzgeld zumindest die halbe Lebenszeit den Hauptwohnsitz bzw. ordentlichen Wohnsitz im Sinne der jeweils geltenden Vorschriften in Österreich gehabt hat.
+(2) Bei der Anwendung des Abs. 1 Z 1 sind anwartschaftsbegründende Zeiten gemäß § 14 Abs. 4 und 5 wie arbeitslosenversicherungspflichtige Beschäftigungszeiten zu behandeln.
+(3) Die Frist von zehn Jahren gemäß Abs. 1 Z 1 verlängert sich um Zeiten des Bezuges von Karenz(urlaubs)geld und Teilzeitbeihilfe.
 
 ## Art. 2 § 35
 <!-- {"label":"Art. 2 § 35","id":"NOR12098201","since":"1993-01-01","amended_by":"BGBl. Nr. 18/1993"} -->
