@@ -406,6 +406,13 @@ Autonome Geschäftsordnung
 **Personelles Informationsrecht**
 § 98. Der Betriebsinhaber hat den Betriebsrat über den künftigen Bedarf an Arbeitnehmern und die im Zusammenhang damit in Aussicht genommenen personellen Maßnahmen rechtzeitig zu unterrichten.
 
+## § 99a
+<!-- {"label":"§ 99a","id":"NOR12097073","since":"1981-07-01"} -->
+
+Mitwirkung an der Bestellung der betriebseigenen betriebsärztlichen
+Betreuung und des Leiters des sicherheitstechnischen Dienstes
+§ 99a. Der Betriebsinhaber hat vor der Bestellung des Leiters eines sicherheitstechnischen Dienstes und des Leiters einer eigenen betriebsärztlichen Betreuung den Betriebsrat schriftlich zu verständigen. Der Betriebsinhaber hat über die in Aussicht genommene Bestellung mit dem Betriebsrat zu beraten. Der Betriebsrat hat das Recht, das Arbeitsinspektorat zu den Beratungen zuzuziehen. Wird eine Einstellung ohne Verständigung oder Beratung mit dem Betriebsrat vorgenommen, so ist diese rechtsunwirksam.
+
 ## § 100
 <!-- {"label":"§ 100","id":"NOR12097074","since":"1974-07-01"} -->
 
