@@ -41,10 +41,10 @@ Kollektivverträge
 (2) Werden Gruppen von Vertragsbediensteten nach § 1 Abs. 4 durch Verordnung der Bundesregierung der Anwendung dieses Bundesgesetzes unterstellt, so erlöschen die Rechtswirkungen eines für sie geltenden oder nach § 13 des Arbeitsverfassungsgesetzes weiterwirkenden Kollektivvertrages, einer für sie geltenden Satzung (§ 18 des Arbeitsverfassungsgesetzes) oder der sonst für sie geltenden Bestimmungen in dem Zeitpunkt, in dem für sie die Bestimmungen dieses Bundesgesetzes wirksam werden.
 
 ## § 2a
-<!-- {"label":"§ 2a","id":"NOR12113034","since":"1997-02-15","amended_by":"BGBl. I Nr. 61/1997"} -->
+<!-- {"label":"§ 2a","id":"NOR12113382","since":"1998-01-01","amended_by":"BGBl. I Nr. 130/1997"} -->
 
 Stellenplan und Planstellen
-§ 2a. (1) Der Stellenplan ist jener Teil des jährlichen Bundesfinanzgesetzes, der durch die Festlegung von Planstellen die zulässige Anzahl der Bundesbediensteten für das betreffende Jahr bestimmt. Im Stellenplan sind die Planstellen nach Bereichen der Personalverwaltung (Planstellenbereichen) und innerhalb dieser nach dienstrechtlichen Merkmalen zu gliedern.
+§ 2a. (1) Der Stellenplan ist jener Teil des jährlichen Bundesfinanzgesetzes, der durch die Festlegung von Planstellen die höchstzulässige Personalkapazität des Bundes für das betreffende Jahr bestimmt. Im Stellenplan sind die Planstellen nach dienstrechtlichen Merkmalen unter Berücksichtigung der Arbeitsplatzbewertung auszuweisen.
 (2) Im Stellenplan dürfen Planstellen für Vertragsbedienstete nur in der Art und Anzahl vorgesehen werden, die zur Bewältigung der Aufgaben des Bundes zwingend notwendig sind.
 (3) Die für die Bundesbeamten geltenden gesetzlichen Bestimmungen über die Mitwirkung des Bundesministers für Finanzen an der Besetzung einer Planstelle und die Antragstellung hiefür sind auch auf Vertragsbedienstete anzuwenden.
 (4) Die Abs. 1 bis 3 sind abweichend von den Bestimmungen des § 1 auf alle Bundesbediensteten anzuwenden, die nicht Beamte sind.
@@ -65,7 +65,7 @@ besitzen und
 (4) Der zuständige Bundesminister kann den Teilnehmer jederzeit ohne Begründung von der weiteren Teilnahme an der Eignungsausbildung ausschließen.
 
 ## § 2c
-<!-- {"label":"§ 2c","id":"NOR12110101","since":"1995-01-01","amended_by":"BGBl. Nr. 43/1995"} -->
+<!-- {"label":"§ 2c","id":"NOR12112907","since":"1998-01-01","amended_by":"BGBl. I Nr. 138/1997"} -->
 
 § 2c. (1) Durch die Teilnahme an der Eignungsausbildung wird kein Dienstverhältnis begründet.
 (2) Dem Teilnehmer an der Eignungsausbildung gebührt für die Dauer der ordnungsgemäßen Teilnahme ein Ausbildungsbeitrag. Dieser Ausbildungsbeitrag beträgt monatlich in der Ausbildung
@@ -155,7 +155,7 @@ eingegangen wurde, gilt eine befristete Fortsetzung des Dienstverhältnisses nic
 (2) Abs. 1 gilt auch für vertragliche Dienstverhältnisse zum Bund, auf die die Bestimmungen dieses Bundesgesetzes nicht anzuwenden sind.
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR12111992","since":"1996-08-01","amended_by":"BGBl. Nr. 375/1996"} -->
+<!-- {"label":"§ 5","id":"NOR12111993","since":"1998-01-01","amended_by":"BGBl. Nr. 375/1996"} -->
 
 Allgemeine Dienstpflichten und Pflichtenangelobung
 § 5. (1) Der Vertragsbedienstete ist verpflichtet, die ihm übertragenen Arbeiten und Verrichtungen fleißig und gewissenhaft nach bestem Wissen und Können zu vollziehen. Er hat seinen Vorgesetzten und Mitbediensteten mit Achtung zu begegnen, die dienstlichen Anordnungen der Vorgesetzten zu befolgen, sich sowohl im Dienste wie außerhalb des Dienstes seiner Stellung angemessen und ehrenhaft zu betragen. Er hat das Dienstgeheimnis, auch nach Ende des Dienstverhältnisses, treu zu bewahren, die Dienststunden genau einzuhalten, nötigenfalls seine Tätigkeit auch über die Dienststunden auszudehnen und vorübergehend außerhalb des ihm zugewiesenen Pflichtenkreises andere dienstliche Arbeiten auszuführen. § 44 Abs. 3 und § 46 Abs. 1 bis 4 BDG 1979, BGBl. Nr. 333, sind sinngemäß anzuwenden.
@@ -229,7 +229,7 @@ Entlohnungsgruppe d = mittlerer Dienst,
 Entlohnungsgruppe e = Hilfsdienst.
 
 ## § 11
-<!-- {"label":"§ 11","id":"NOR12110102","since":"1995-01-01","amended_by":"BGBl. Nr. 43/1995"} -->
+<!-- {"label":"§ 11","id":"NOR12112908","since":"1998-01-01","amended_by":"BGBl. I Nr. 138/1997"} -->
 
 Monatsentgelt des Entlohnungsschemas I
 § 11. (1) Das Monatsentgelt des vollbeschäftigten Vertragsbediensteten des Entlohnungsschemas I beträgt:
@@ -283,7 +283,7 @@ der Verwendungsgruppe P 5 die Entlohnungsgruppe p 5.
 § 4 Abs. 4 des Beamten-Dienstrechtsgesetzes 1979 gilt sinngemäß.
 
 ## § 14
-<!-- {"label":"§ 14","id":"NOR12110103","since":"1995-01-01","amended_by":"BGBl. Nr. 43/1995"} -->
+<!-- {"label":"§ 14","id":"NOR12112909","since":"1998-01-01","amended_by":"BGBl. I Nr. 138/1997"} -->
 
 Monatsentgelt des Entlohnungsschemas II
 § 14. (1) Das Monatsentgelt des vollbeschäftigten Vertragsbediensteten des Entlohnungsschemas II beträgt:
@@ -486,7 +486,7 @@ Vorschuß und Geldaushilfe
 (5) Ist der Vertragsbedienstete unverschuldet in Notlage geraten oder liegen sonst berücksichtigungswürdige Gründe vor, so kann ihm auch eine Geldaushilfe gewährt werden.
 
 ## § 26
-<!-- {"label":"§ 26","id":"NOR40019817","since":"1997-02-15","amended_by":"BGBl. I Nr. 87/2001"} -->
+<!-- {"label":"§ 26","id":"NOR40019818","since":"1998-01-01","amended_by":"BGBl. I Nr. 87/2001"} -->
 
 § 26. (1) Der Vorrückungsstichtag ist dadurch zu ermitteln, daß - unter Ausschluß der vor der Vollendung des 18. Lebensjahres liegenden Zeiten und unter Beachtung der einschränkenden Bestimmungen der Abs. 4 bis 8 - dem Tag der Anstellung vorangesetzt werden:
 - 1. die im Abs. 2 angeführten Zeiten zur Gänze,
@@ -1060,7 +1060,7 @@ aufweisen.
 (5) Die Bestimmungen des § 4 Abs. 4 und 5 des BDG 1979 über die Nachsicht von Trennungserfordernissen sind auf Vertragslehrer des Entlohnungsschemas I L anzuwenden.
 
 ## § 41
-<!-- {"label":"§ 41","id":"NOR12110536","since":"1995-05-01","amended_by":"BGBl. Nr. 297/1995"} -->
+<!-- {"label":"§ 41","id":"NOR12112910","since":"1998-01-01","amended_by":"BGBl. I Nr. 138/1997"} -->
 
 Monatsentgelt, Dienstzulagen, Erzieherzulage und Vergütungen für
 Schul- und Unterrichtspraktika im Entlohnungsschema I L
@@ -1191,7 +1191,7 @@ gesicherter Verwendung
 (2) Abs. 1 ist auf Vertragslehrer des Entlohnungsschemas II L im Sinne des § 42b Abs. 1 letzter Satz nicht anzuwenden.
 
 ## § 42f
-<!-- {"label":"§ 42f","id":"NOR12110788","since":"1996-01-01","amended_by":"BGBl. Nr. 522/1995"} -->
+<!-- {"label":"§ 42f","id":"NOR12115482","since":"1998-01-01","amended_by":"BGBl. I Nr. 30/1998"} -->
 
 Einrechnung in die Gesamtverwendungsdauer
 § 42f. (1) In die im § 39 Abs. 3, im § 42e Abs. 1 und im § 47b angeführte Gesamtverwendungsdauer sind bis zum Höchstausmaß von insgesamt zwei Jahren einzurechnen:
@@ -1222,7 +1222,7 @@ Entlohnungsgruppen des Entlohnungsschemas II L
 - 2. § 4 Abs. 4 und 5 BDG 1979 auf die Nachsicht von Erfordernissen für Vertragslehrer des Entlohnungsschemas II L.
 
 ## § 44
-<!-- {"label":"§ 44","id":"NOR12110109","since":"1995-01-01","amended_by":"BGBl. Nr. 43/1995"} -->
+<!-- {"label":"§ 44","id":"NOR12112912","since":"1998-01-01","amended_by":"BGBl. I Nr. 138/1997"} -->
 
 Jahresentlohnung des Entlohnungsschemas II L
 § 44. Die Jahresentlohnung der Vertragslehrer des Entlohnungsschemas II L beträgt:
@@ -1367,7 +1367,7 @@ im Sinne des § 2 Abs. 1 Satz 1 BLVG an Dienstleistung entfallen.
 - 6. § 29f Abs. 6 Satz 2 und Abs. 7 sind nicht anzuwenden.
 
 ## § 47a
-<!-- {"label":"§ 47a","id":"NOR12113057","since":"1997-07-01","amended_by":"BGBl. I Nr. 61/1997"} -->
+<!-- {"label":"§ 47a","id":"NOR12114662","since":"1998-01-01","amended_by":"BGBl. I Nr. 123/1998"} -->
 
 Dienstfreistellung für Gemeindemandatare
 § 47a. (1) § 29g ist auf Vertragslehrer mit folgenden Abweichungen anzuwenden:
@@ -1379,7 +1379,7 @@ Dienstfreistellung für Gemeindemandatare
 (2) § 29g ist auf Vertragslehrer, die eine im § 8 Abs. 1 BDG 1979 angeführte Leitungsfunktion ausüben, und auf Klassenlehrer nicht anzuwenden.
 
 ## § 47b
-<!-- {"label":"§ 47b","id":"NOR12110794","since":"1996-01-01","amended_by":"BGBl. Nr. 522/1995"} -->
+<!-- {"label":"§ 47b","id":"NOR12112915","since":"1998-01-01","amended_by":"BGBl. I Nr. 138/1997"} -->
 
 Kündigung der Vertragslehrer des Entlohnungsschemas I L
 § 47b. Bei Vertragslehrern des Entlohnungsschemas I L mit einer Gesamtverwendungsdauer im Lehrberuf an einer im § 26 Abs. 2 Z 1 lit. b angeführten Einrichtung von weniger als sieben Jahren ist der Kündigungsgrund des § 32 Abs. 2 lit. g auch dann erfüllt, wenn der Vertragslehrer nicht mehr innerhalb des Landesschulratsbereiches an einer Schule (oder an mehreren Schulen) zumindest im Ausmaß seiner gesicherten Stunden beschäftigt werden kann. Die im § 32 Abs. 2 lit. g enthaltene Kündigungsbeschränkung ist auch in diesem Fall anzuwenden.
@@ -1433,7 +1433,7 @@ Vertragsassistenten
 (6) Überdies dürfen Vertragsassistenten, deren Personalaufwand nicht vom Bund, sondern von einem Dritten getragen wird, vorübergehend weiterverwendet werden; Neuaufnahmen sind unzulässig.
 
 ## § 52
-<!-- {"label":"§ 52","id":"NOR12114665","since":"1997-07-01","amended_by":"BGBl. I Nr. 123/1998"} -->
+<!-- {"label":"§ 52","id":"NOR12114666","since":"1998-01-01","amended_by":"BGBl. I Nr. 123/1998"} -->
 
 Verwendungsdauer
 § 52. (1) Das Dienstverhältnis des Vertragsassistenten ist vorerst mit zwei Jahren zu befristen. Eine kürzere Dauer des Dienstverhältnisses kann in begründeten Fällen vereinbart werden. Sie ist jedenfalls dann zu vereinbaren, wenn dies auf Grund anderer gesetzlicher Bestimmungen erforderlich ist. Eine Weiterbestellung ist nach Maßgabe der wissenschaftlichen oder künstlerischen Eignung des Vertragsassistenten möglich, soweit nicht § 51 Abs. 3 Z 2 entgegensteht.
@@ -1499,7 +1499,7 @@ eine darüberhinausgehende Beauftragung bedarf der Zustimmung des Vertragsassist
 - 4. § 186 Abs. 2 mit der Erweiterung, daß auch Planstellen für Universitäts(Hochschul)assistenten und für Bundeslehrer an Universitäten (Hochschulen) in Betracht kommen.
 
 ## § 54
-<!-- {"label":"§ 54","id":"NOR12112001","since":"1996-10-01","amended_by":"BGBl. Nr. 375/1996"} -->
+<!-- {"label":"§ 54","id":"NOR12112919","since":"1998-01-01","amended_by":"BGBl. I Nr. 138/1997"} -->
 
 Monatsentgelt
 § 54. Das Monatsentgelt des vollbeschäftigten Vertragsassistenten beträgt:
@@ -1585,7 +1585,7 @@ Dienstvertrag und Funktionsbezeichnung
 (2) Der Vertragsdozent führt je nach Zuordnung zu einer Universität oder zu einer Hochschule künstlerischer Richtung die Funktionsbezeichnung „Außerordentlicher Universitätsprofessor'' oder „Außerordentlicher Hochschulprofessor''.
 
 ## § 56
-<!-- {"label":"§ 56","id":"NOR12113263","since":"1997-10-01","amended_by":"BGBl. I Nr. 109/1997"} -->
+<!-- {"label":"§ 56","id":"NOR12112920","since":"1998-01-01","amended_by":"BGBl. I Nr. 138/1997"} -->
 
 Monatsentgelt
 § 56. (1) Das Monatsentgelt des vollbeschäftigten Vertragsdozenten beträgt:
@@ -1731,7 +1731,7 @@ der Verwendungsgruppe K 6 die Entlohnungsgruppe k 6.
 (2) § 4 Abs. 4 BDG 1979 ist anzuwenden.
 
 ## § 61
-<!-- {"label":"§ 61","id":"NOR12110114","since":"1995-01-01","amended_by":"BGBl. Nr. 43/1995"} -->
+<!-- {"label":"§ 61","id":"NOR12112921","since":"1998-01-01","amended_by":"BGBl. I Nr. 138/1997"} -->
 
 Monatsentgelt des Entlohnungsschemas K
 § 61. (1) Das Monatsentgelt des vollbeschäftigten Vertragsbediensteten des Entlohnungsschemas K beträgt:
@@ -1854,7 +1854,7 @@ Kinderheilkunde, Gynäkologie und Geburtshilfe, Geriatrische Pflege, Haut- und G
 (7) Ist das jeweilige Monatsentgelt (einschließlich der im Abs. 5 Z 1 angeführten Zulagen) des im Abs. 1 angeführten Vertragsbediensteten höher als das Monatsentgelt (einschließlich der im Abs. 5 Z 2 angeführten Zulagen), das einem Vertragsbediensteten mit gleich langer, für die Vorrückung maßgebender Gesamtdienstzeit in der vergleichbaren Entlohnungsgruppe des Entlohnungsschemas K zukommen würde, so vermindert sich die im Abs. 6 angeführte Vergütung um 116,7% des übersteigenden Betrages.
 
 ## § 70
-<!-- {"label":"§ 70","id":"NOR12113064","since":"1997-02-15","amended_by":"BGBl. I Nr. 61/1997"} -->
+<!-- {"label":"§ 70","id":"NOR12112922","since":"1998-01-01","amended_by":"BGBl. I Nr. 138/1997"} -->
 
 § 70. (1) Das monatliche Sonderentgelt (mit Ausnahme der Haushaltszulage) jener Vertragsbediensteten, mit denen vor dem 1. Jänner 1995 gemäß § 36 ein Sondervertrag abgeschlossen worden ist, wird ab 1. Jänner 1995 um 2,87% erhöht.
 (2) Ergeben sich bei Anwendung des Abs. 1 im Endergebnis Restbeträge von 50 g und mehr, so sind diese auf volle Schillingbeträge aufzurunden. Ergeben sich jedoch Restbeträge von weniger als 50 g, so sind diese zu vernachlässigen. Die nach Abs. 1 erforderlichen Maßnahmen bedürfen nicht der im § 36 vorgesehenen Genehmigung des Bundesministers für Finanzen.
@@ -1876,7 +1876,7 @@ Verweisungen auf andere Bundesgesetze
 § 72. Verordnungen auf Grund dieses Bundesgesetzes und seiner Novellen können ab dem Tage der Kundmachung dieses Bundesgesetzes oder der betreffenden Novelle erlassen werden. Die Verordnungen treten frühestens mit dem Tag in Kraft, mit dem die betreffende Verordnungsermächtigung in Kraft tritt.
 
 ## § 72a
-<!-- {"label":"§ 72a","id":"NOR12114674","since":"1997-07-01","amended_by":"BGBl. I Nr. 123/1998"} -->
+<!-- {"label":"§ 72a","id":"NOR12114675","since":"1998-01-01","amended_by":"BGBl. I Nr. 123/1998"} -->
 
 Karenzurlaub
 § 72a. (1) Auf Karenzurlaube, die vor dem 1. Mai 1995 angetreten worden sind, ist § 29b Abs. 6 in der bis zum Ablauf des 30. April 1995 geltenden Fassung weiterhin anzuwenden.
@@ -1942,7 +1942,7 @@ so gebührt ihm unter den Voraussetzungen der Abs. 2 oder 3 eine Ergänzungszula
 (4) Im übrigen teilt die Ergänzungszulage das rechtliche Schicksal der Dienstzulage, die im Fall des Verbleibens in der Entlohnungsgruppe l 2a 1 gemäß den §§ 59 Abs. 5 Z 1 und 60 Abs. 1 Z 1 des Gehaltsgesetzes 1956 in Verbindung mit § 41 Abs. 2 gebührt hätte.
 
 ## § 73b
-<!-- {"label":"§ 73b","id":"NOR12110800","since":"1996-01-01","amended_by":"BGBl. Nr. 522/1995"} -->
+<!-- {"label":"§ 73b","id":"NOR12112923","since":"1998-01-01"} -->
 
 § 73b. (1) § 39 Abs. 2 und 3 und § 47b sind auf Vertragslehrer nicht anzuwenden, die
 - 1. schon vor dem 1. Jänner 1996 dem Entlohnungsschema I L angehört haben und
