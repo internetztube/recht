@@ -242,6 +242,13 @@ Hat der Beklagte durch sein Verhalten zur Erhebung der Klage nicht Veranlassung 
 (1) Die Kosten eines abgeschlossenen Vergleiches sind, wenn nicht etwas anderes vereinbart wird, als gegenseitig aufgehoben anzusehen. Dasselbe gilt von den Kosten des durch Vergleich erledigten Rechtsstreites, soweit deren Ersatz nicht bereits einer der Parteien rechtskräftig auferlegt ist.
 (2) Bleiben Vergleichsverhandlungen erfolglos, so ist die Verpflichtung zum Ersatze der mit denselben verbundenen Kosten von der Entscheidung der Hauptsache abhängig.
 
+## § 51
+<!-- {"label":"§ 51","id":"NOR12020183","since":"1898-01-01","amended_by":"BGBl. Nr. 135/1983"} -->
+
+**§. 51.**
+(1) Wenn das Verfahren infolge eines Rechtsmittels oder von amtswegen aufgehoben oder dessen Nichtigkeit ausgesprochen wird, und wenn es zugleich einer der Parteien zum Verschulden zugerechnet werden kann, dass das Verfahren trotz des vorhandenen Aufhebungs- oder Nichtigkeitsgrundes eingeleitet oder fortgeführt wurde, oder wenn der Grund der Aufhebung im Verschulden einer Partei selbst gelegen ist, so kann dieser Partei auf Antrag oder von amtswegen der Ersatz der Kosten des aufgehobenen Verfahrens, sowie des etwaigen Rechtsmittelverfahrens auferlegt werden.
+(2) Außer diesen Fällen sind die Kosten gegenseitig aufzuheben.
+
 ## § 52
 <!-- {"label":"§ 52","id":"NOR12020184","since":"1898-01-01"} -->
 
