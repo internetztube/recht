@@ -63,10 +63,10 @@ Verfahren.
 § 8. Der Geschädigte hat zunächst den Rechtsträger, gegen den er den Ersatzanspruch geltend machen will, zur Anerkennung des Ersatzanspruches schriftlich aufzufordern. Kommt dem Geschädigten binnen drei Monaten nach Einlangen dieser Aufforderung beim Rechtsträger eine Erklärung über sein Begehren nicht zu oder wird innerhalb dieser Frist der Ersatz ganz oder zum Teile verweigert, so kann er den Ersatzanspruch durch Klage gegen den Rechtsträger geltend machen.
 
 ## § 9
-<!-- {"label":"§ 9","id":"NOR12003790","since":"1987-01-01","amended_by":"BGBl. Nr. 104/1985"} -->
+<!-- {"label":"§ 9","id":"NOR12012703","since":"1989-01-01","amended_by":"BGBl. Nr. 233/1988"} -->
 
 § 9. (1) Zur Entscheidung über die Klage des Geschädigten gegen den Rechtsträger auf Ersatz ist in erster Instanz das mit der Ausübung der Gerichtsbarkeit in bürgerlichen Rechtssachen betraute Landesgericht, in dessen Sprengel die Rechtsverletzung begangen wurde, ausschließlich zuständig.
-(2) Vorbehaltlich des Abs. 4 erstreckt sich für den Anwendungsbereich dieses Bundesgesetzes der Sprengel des Landesgerichts auf das Bundesland, in dem sich das Landesgericht befindet; wenn aber die Rechtsverletzung in Wien oder in Niederösterreich begangen wurde, ist das Landesgericht für Zivilrechtssachen Wien zuständig.
+(2) Vorbehaltlich des Abs. 4 erstreckt sich für den Anwendungsbereich dieses Bundesgesetzes der Sprengel des Landesgerichtes auf das Bundesland, in dem sich das Landesgericht befindet.
 (3) Die Gerichtsbarkeit wird ohne Rücksicht auf den Wert des Streitgegenstandes durch Senate ausgeübt.
 (4) Vorbehaltlich des Abs. 5 ist auf Klagen des Rechtsträgers gegen das schuldtragende Organ auf Rückersatz das Arbeits- und Sozialgerichtsgesetz anzuwenden.
 (5) Wird der Ersatzanspruch aus einer Verfügung des Präsidenten eines Gerichtshofes erster Instanz oder eines Oberlandesgerichts oder aus einem kollegialen Beschluß eines dieser Gerichtshöfe abgeleitet, die nach den Bestimmungen dieses Bundesgesetzes unmittelbar oder im Instanzenzuge zuständig wären, so ist ein anderes Gericht gleicher Gattung zur Verhandlung und Entscheidung der Rechtssache vom übergeordneten Gericht zu bestimmen.
@@ -142,3 +142,19 @@ die Verordnung des Justizministers und des Finanzministers vom 6. Juni 1918, R. 
 **Artikel III**
 **(Anm.: aus BGBl. Nr. 537/1984, zu § 3, BGBl. Nr. 20/1949)**
 Auf Schadensfälle, die vor dem Inkrafttreten dieses Bundesgesetzes eingetreten sind, sind die bisherigen Bestimmungen anzuwenden.
+
+## Art. 8 § 2
+<!-- {"label":"Art. 8 § 2","id":"NOR12160043","since":"1989-01-01"} -->
+
+**Übergangsbestimmungen**
+**(Anm.: aus BGBl. Nr. 233/1988, zu § 9 Abs. 2, BGBl. Nr. 20/1949)**
+§ 2. (1) Auf Verfahren, die vor dem 1. Jänner 1989 anhängig geworden sind, sind die bisherigen Vorschriften anzuwenden. Dies gilt auch für Entscheidungen und Verfügungen, die nach der rechtskräftigen Beendigung dieser Verfahren etwa auch infolge einer Nichtigkeits- oder Wiederaufnahmsklage zu treffen sind.
+(2) Wird aber ein vom Landesgericht für Strafsachen Wien rechtskräftig beendetes Strafverfahren nach dem 31. Dezember 1988 erneuert (§§ 292, 359, 362 StPO), so richtet sich die Zuständigkeit für dieses Verfahren nach dem Art. VII.
+(3) Soweit in anderen Vorschriften als in den Art. I bis VII auf die Zuständigkeitsbereiche des Landesgerichtes für Zivilrechtssachen Wien, des Landesgerichtes für Strafsachen Wien oder des Handelsgerichtes Wien verwiesen wird, sind die bisher geltenden Bestimmungen anzuwenden.
+
+## Art. 8 § 3
+<!-- {"label":"Art. 8 § 3","id":"NOR12160044","since":"1989-01-01"} -->
+
+**Verwaltungsmaßnahmen**
+**(Anm.: aus BGBl. Nr. 233/1988, zu § 9 Abs. 2, BGBl. Nr. 20/1949)**
+§ 3. Bereits von dem der Kundmachung dieses Bundesgesetzes folgenden Tag (Anm.: das ist der 12. Mai 1988) an können organisatorische und personelle Maßnahmen im Zusammenhang mit den Art. I bis VII vorbereitet und Durchführungsverordnungen erlassen werden; sie dürfen aber erst mit dem im § 1 genannten Zeitpunkt (Anm.: das ist der 1. Jänner 1989) in Wirksamkeit gesetzt werden.
