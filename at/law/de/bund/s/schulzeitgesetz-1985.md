@@ -21,7 +21,7 @@ Geltungsbereich
 (BGBl. Nr. 142/1978, Art. I Z 1; BGBl. Nr. 369/1982, Art. I Z 1)
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR12125972","since":"1995-07-22","amended_by":"BGBl. Nr. 467/1995"} -->
+<!-- {"label":"§ 2","id":"NOR12125973","since":"1995-09-01","amended_by":"BGBl. Nr. 467/1995"} -->
 
 Schuljahr
 § 2. (1) Das Schuljahr beginnt in den Bundesländern Burgenland, Niederösterreich und Wien am ersten Montag, in den Bundesländern Kärnten, Oberösterreich, Salzburg, Steiermark, Tirol und Vorarlberg am zweiten Montag im September und dauert bis zum Beginn des nächsten Schuljahres.
@@ -120,10 +120,10 @@ Lehrgänge
 (4) An ganztägigen Schulformen ist der Betreuungsteil an allen Schultagen mit Ausnahme des Samstags bis mindestens 16.00 Uhr anzubieten; während der Unterrichtsstunden (einschließlich der dazugehörenden Pausen) für die zum Betreuungsteil angemeldeten Schüler entfällt die Betreuung. Eine Stunde des Betreuungsteiles darf 50 Minuten nicht unterschreiten, wobei eine Teilung der Stunde zulässig ist.
 
 ## § 10
-<!-- {"label":"§ 10","id":"NOR12124441","since":"1993-07-31","amended_by":"BGBl. Nr. 516/1993"} -->
+<!-- {"label":"§ 10","id":"NOR12125981","since":"1995-09-01","amended_by":"BGBl. Nr. 467/1995"} -->
 
-Unterabschnitt B
-Grundsätze für Berufsschulen (einschließlich der hauswirtschaftlichen Berufsschulen)
+**Unterabschnitt B**
+**Grundsätze für Berufsschulen**
 § 10. (1) Das Schuljahr hat im September zu beginnen und bis zum Beginn des nächsten Schuljahres zu dauern. Es besteht aus dem Unterrichtsjahr und den Hauptferien. Das Unterrichtsjahr beginnt mit dem Schuljahr und endet mit dem Beginn der Hauptferien. Es besteht an ganzjährigen Berufsschulen aus zwei Semestern.
 (2) Die Hauptferien dauern mindestens sieben, höchstens neun zusammenhängende Wochen am Ende des Schuljahres.
 (3) Schultage sind
@@ -170,7 +170,7 @@ Befreiung vom Schulbesuch aus religiösen Gründen
 § 14. Das letzte Schuljahr der allgemeinen Schulpflicht im Sinne des Schulpflichtgesetzes, BGBl. Nr. 76/1985, endet für die betreffenden Schüler mit dem Ende des letzten Unterrichtsjahres.
 
 ## § 15
-<!-- {"label":"§ 15","id":"NOR12125982","since":"1995-07-22","amended_by":"BGBl. Nr. 467/1995"} -->
+<!-- {"label":"§ 15","id":"NOR12125983","since":"1995-09-01","amended_by":"BGBl. Nr. 467/1995"} -->
 
 Anwendung auf Privatschulen
 § 15. (1) Soweit gesetzliche Vorschriften über die Unterrichtszeit gemäß § 13 Abs. 2 lit. c des Privatschulgesetzes, BGBl. Nr. 244/1962, bzw. gemäß dieser Bestimmung in Verbindung mit § 1 des Land- und forstwirtschaftlichen Privatschulgesetzes, BGBl. Nr. 318/1975, auf Privatschulen mit Öffentlichkeitsrecht anzuwenden sind, gilt die Einschränkung, daß bei gleichem Ausmaß der tatsächlich gehaltenen Unterrichtsstunden geringfügige Abweichungen von den für öffentliche Schulen gleicher Art geltenden Bestimmungen zulässig sind.
