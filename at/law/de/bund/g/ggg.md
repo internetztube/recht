@@ -222,10 +222,10 @@ Bewertung des Streitgegenstandes mangels anderer Grundlagen
 ## Art. 1 § 19
 <!-- {"label":"Art. 1 § 19","id":"NOR40058247","since":"2005-01-01","amended_by":"BGBl. I Nr. 128/2004"} -->
 
-b) Im Exekutionsverfahren
+**b) Im Exekutionsverfahren**
 § 19. (1) Im Exekutionsverfahren ist Bemessungsgrundlage der Betrag des durchzusetzenden oder zu sichernden Anspruches.
-(2) Für die Bewertung des Anspruches gelten die §§ 14 bis 17 sinngemäß. Ist dem Exekutionsverfahren ein denselben Anspruch betreffender Zivilprozeß vorausgegangen, so bleibt der in diesem Prozeß maßgebende Wert des Streitgegenstandes auch im Exekutionsverfahren für die Bewertung des durchzusetzenden oder zu sichernden Anspruches maßgebend. Betrifft jedoch das Exekutionsverfahren nur einen Teil des ursprünglichen Streitgegenstandes, so kommt nur der Wert dieses Teiles in Betracht. Wird die Exekution nicht zur Hereinbringung eines Geldanspruches geführt, so hat in diesen Fällen der betreibende Gläubiger den Teilwert im Exekutionsantrag anzuführen; unterläßt er dies, ist der Bemessung der Pauschalgebühr für das Exekutionsverfahren der für den vorangegangenen Zivilprozeß maßgebende Wert des Streitgegenstandes zugrunde zu legen. Prozeßkosten oder Nebengebühren sind nur dann zu berücksichtigen, wenn sie allein den Gegenstand des durchzusetzenden oder zu sichernden Anspruches bilden.
-(3) (Anm.: aufgehoben durch BGBl. I Nr. 131/2001)
+(2) Für die Bewertung des Anspruches gelten die §§ 14 bis 17 und § 23 Abs. 1 sinngemäß. Ist dem Exekutionsverfahren ein denselben Anspruch betreffender Zivilprozeß vorausgegangen, so bleibt der in diesem Prozeß maßgebende Wert des Streitgegenstandes auch im Exekutionsverfahren für die Bewertung des durchzusetzenden oder zu sichernden Anspruches maßgebend. Betrifft jedoch das Exekutionsverfahren nur einen Teil des ursprünglichen Streitgegenstandes, so kommt nur der Wert dieses Teiles in Betracht. Wird die Exekution nicht zur Hereinbringung eines Geldanspruches geführt, so hat in diesen Fällen der betreibende Gläubiger den Teilwert im Exekutionsantrag anzuführen; unterläßt er dies, ist der Bemessung der Pauschalgebühr für das Exekutionsverfahren der für den vorangegangenen Zivilprozeß maßgebende Wert des Streitgegenstandes zugrunde zu legen. Prozeßkosten oder Nebengebühren sind nur dann zu berücksichtigen, wenn sie allein den Gegenstand des durchzusetzenden oder zu sichernden Anspruches bilden.
+(Anm.: Abs. 3 aufgehoben durch BGBl. I Nr. 131/2001)
 (4) Eine Änderung der Bemessungsgrundlage für die Pauschalgebühren tritt nicht ein, wenn das Exekutionsverfahren auf einen Teil des vollstreckbaren oder zu sichernden Anspruches eingeschränkt wird.
 
 ## Art. 1 § 19a
@@ -265,9 +265,9 @@ Reorganisationsverfahren
 ## Art. 1 § 23
 <!-- {"label":"Art. 1 § 23","id":"NOR40058248","since":"2005-01-01","amended_by":"BGBl. I Nr. 128/2004"} -->
 
-II. Gebühren für Entscheidungen über Unterhaltsansprüche in
-außerstreitigen Verfahren
-§ 23. (1) Der Wert des Unterhaltsanspruchs ist nach § 15 Abs. 5 sowie nach § 58 JN zu berechnen, soweit in den Anmerkungen zur Tarifpost 7 nichts anderes bestimmt wird.
+**II. Gebühren für Entscheidungen über Unterhaltsansprüche in**
+**außerstreitigen Verfahren**
+§ 23. (1) Bemessungsgrundlage für den für die Vergangenheit zuerkannten Unterhaltsanspruch ist der zugesprochene Betrag. Für die Zuerkennung künftigen Unterhalts ist das Einfache der Jahresleistung als Bemessungsgrundlage anzunehmen; wird der Anspruch aber auf eine kürzere Zeit als ein Jahr zuerkannt, so dient der Gesamtbetrag der zugesprochenen Leistungen als Bemessungsgrundlage. Bei gemeinsamer Zuerkennung von künftigem und bereits fällig gewordenem Unterhalt sind der sich nach dem vorstehenden Satz ergebende Betrag für den künftigen Unterhalt und der für die Vergangenheit zugesprochene Betrag zusammenzurechnen.
 (2) Die Entscheidungsgebühr ist von demjenigen zu entrichten, dem die Unterhaltsleistung auferlegt wurde.
 (3) In den Fällen, in denen ein Unterhaltsherabsetzungsantrag auch nur zum Teil erfolglos geblieben ist, trifft die Zahlungspflicht den Antragsteller. Ist hingegen der Antragsteller mit seinem Begehren auf Unterhaltsherabsetzung zur Gänze durchgedrungen, entfällt eine Zahlungspflicht nach Tarifpost 7 lit. b.
 
