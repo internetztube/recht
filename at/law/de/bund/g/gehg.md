@@ -130,7 +130,7 @@ Auszahlung
 (4) Der im Abs. 1 Z 3 angeführte Hemmungszeitraum wird mit dem Tag des Wiederantrittes des Dienstes zur Hälfte für die Vorrückung wirksam.
 
 ## § 12
-<!-- {"label":"§ 12","id":"NOR12100997","since":"1985-01-01","amended_by":"BGBl. Nr. 548/1984"} -->
+<!-- {"label":"§ 12","id":"NOR12102962","since":"1986-08-01","amended_by":"BGBl. Nr. 237/1987"} -->
 
 **Vorrückungsstichtag**
 § 12. (1) Der Vorrückungsstichtag ist dadurch zu ermitteln, daß - unter Ausschluß der vor der Vollendung des 18. Lebensjahres liegenden Zeiten und unter Beachtung der einschränkenden Bestimmungen der Abs. 4 bis 8 - dem Tag der Anstellung vorangesetzt werden:
@@ -140,7 +140,12 @@ Auszahlung
 - 1. die Zeit, die in einer Beschäftigung mit mindestens der Hälfte des für Vollbeschäftigte vorgeschriebenen Ausmaßes entweder in einem Dienstverhältnis zu einer inländischen Gebietskörperschaft oder im Lehrberuf an einer inländischen öffentlichen Schule oder an einer mit Öffentlichkeitsrecht ausgestatteten inländischen Privatschule zurückgelegt worden ist;
 - 2. die Zeit der Ableistung des Präsenzdienstes nach dem Wehrgesetz 1978 und des Zivildienstes nach dem Zivildienstgesetz sowie die Zeit der Tätigkeit als Fachkraft der Entwicklungshilfe im Sinne des Entwicklungshelfergesetzes, BGBl. Nr. 574/1983;
 - 3. die Zeit, in der der Beamte auf Grund des Heeresversorgungsgesetzes, BGBl. Nr. 27/1964, Anspruch auf eine Beschädigtenrente entsprechend einer Minderung der Erwerbsfähigkeit von mindestens 90 vH gehabt hat;
-- 4. die Zeit der Einführung in das praktische Lehramt, der Gerichtspraxis (Rechtspraktikantenzeit) und der nach dem Ärztegesetz 1984, BGBl. Nr. 373, zur ärztlichen Berufsausübung vorgeschriebenen praktischen Tätigkeit an einer zugelassenen Ausbildungsstätte;
+- 4. die Zeit
+  - a) der Einführung in das praktische Lehramt,
+  - b) der Gerichtspraxis (Rechtspraktikantenzeit),
+  - c) der nach dem Ärztegesetz 1984, BGBl. Nr. 373, zur ärztlichen Berufsausübung vorgeschriebenen praktischen Tätigkeit an einer zugelassenen Ausbildungsstätte,
+  - d) der Eignungsausbildung nach den §§ 2b bis 2d des Vertragsbedienstetengesetzes 1948, BGBl. Nr. 86, soweit sie in einer Beschäftigung mit mindestens der Hälfte des für vollbeschäftigte Dienstnehmer vorgeschriebenen Ausmaßes zurückgelegt wurde,
+  - e) einer Tätigkeit oder Ausbildung bei einer inländischen Gebietskörperschaft, soweit auf sie die arbeitsmarktpolitischen Förderungsmaßnahmen des Arbeitsmarktförderungsgesetzes, BGBl. Nr. 31/1969, anzuwenden waren und diese Zeit in einer Beschäftigung mit mindestens der Hälfte des für vollbeschäftigte Dienstnehmer vorgeschriebenen Ausmaßes zurückgelegt wurde;
 - 5. die Zeit einer Verwendung oder Ausbildung, wenn sie in der Anlage 1 des Beamten-Dienstrechtsgesetzes 1979, in einer Verordnung zu diesem Bundesgesetz oder in einer gemäß § 186 Abs. 4 des Beamten-Dienstrechtsgesetzes 1979 weiter anzuwendenden Rechtsvorschrift für die Verwendung des Beamten
   - a) in einer der im § 12a Abs. 2 Z 3 angeführten Besoldungs- oder Verwendungsgruppen über das Erfordernis der abgeschlossenen Hochschulbildung hinaus vorgeschrieben ist;
   - b) in einer der Verwendungsgruppen B, L 2b, W 1 oder H 2 über das Erfordernis der erfolgreichen Ablegung der Reifeprüfung an einer höheren Schule hinaus vorgeschrieben ist;
@@ -160,7 +165,7 @@ Als Laufzeit des Sommersemesters ist die Zeit vom 1. Jänner bis zum 30. Juni, a
 - 2. die Dienstzeit in einem öffentlichen Dienstverhältnis, soweit sie nach den Vorschriften, die für dieses Dienstverhältnis gegolten haben, für die Vorrückung in höhere Bezüge nicht wirksam gewesen ist; diese Bestimmung ist auf Karenzurlaube nach § 15 des Mutterschutzgesetzes 1979, in der geltenden Fassung, nicht und auf sonstige Karenzurlaube mit der Maßgabe anzuwenden, daß diese Zeiten zur Hälfte für die Ermittlung des Vorrückungsstichtages unter sinngemäßer Anwendung des Abs. 6 zu berücksichtigen sind, soweit für diese Zeiten keine anderen Ausschlußgründe nach diesem Absatz vorliegen;
 - 3. die Zeit, die im Zustand der Ämterunfähigkeit zurückgelegt worden ist.
 (5) Aus berücksichtigungswürdigen Gründen kann das zuständige Bundesministerium im Einvernehmen mit dem Bundeskanzleramt Nachsicht von den Ausschlußbestimmungen des Abs. 4 Z 2 und 3 gewähren.
-(6) Die im Abs. 2 Z 1 angeführten Zeiten sind in dem Ausmaß voranzusetzen, in dem sie im Falle einer Überstellung aus der entsprechenden niedrigeren Verwendungsgruppe in die höhere Besoldungs- oder Verwendungsgruppe gemäß § 12a für die Vorrückung anrechenbar wären, wenn sie
+(6) Die im Abs. 2 Z 1 und 4 lit. d und e angeführten Zeiten sind in dem Ausmaß voranzusetzen, in dem sie im Falle einer Überstellung aus der entsprechenden niedrigeren Verwendungsgruppe in die höhere Besoldungs- oder Verwendungsgruppe gemäß § 12a für die Vorrückung anrechenbar wären, wenn sie
 - 1. in den Fällen, in denen das gegenwärtige Dienstverhältnis in einer der Verwendungsgruppen L 2a begonnen hat, vor der Erfüllung des Ernennungserfordernisses der erfolgreichen Absolvierung einer Akademie oder einer den Akademien verwandten Lehranstalt oder eines Ernennungserfordernisses liegen, das dieses Erfordernis ersetzt oder an seine Stelle tritt;
 - 2. in den Fällen, in denen das gegenwärtige Dienstverhältnis in einer der im § 12a Abs. 2 Z 3 angeführten Besoldungs- oder Verwendungsgruppen begonnen hat, vor der Erfüllung des Ernennungserfordernisses der abgeschlossenen Hochschulbildung oder der Erfüllung eines Ernennungserfordernisses liegen, das das erstgenannte Erfordernis ersetzt oder an seine Stelle tritt;
 - 3. in den Fällen der Z 1 und 2 zwar nach der Erfüllung der angeführten Erfordernisse liegen, aber in einer Einstufung zurückgelegt worden sind, die der Besoldungs- oder Verwendungsgruppe, in der das gegenwärtige Dienstverhältnis begonnen hat, nicht mindestens gleichwertig ist.
@@ -2494,11 +2499,21 @@ Die Dienstzulage beträgt im Fall der Z 1 50 vH und im Fall der Z 2 75 vH der im
 Auf die Vergütung nach § 62a Abs. 2, 3 und 5 des Gehaltsgesetzes 1956 sind die für die nebengebührenzulagenrechtliche Behandlung der Mehrdienstleistungsvergütung gemäß § 61 des Gehaltsgesetzes 1956 maßgebenden Bestimmungen des Nebengebührenzulagengesetzes, BGBl. Nr. 485/1971, sinngemäß anzuwenden.
 
 ## Art. 8
-<!-- {"label":"Art. 8","id":"NOR12161432","since":"1986-07-01"} -->
+<!-- {"label":"Art. 8","id":"NOR12161445","since":"1986-08-01"} -->
 
 Artikel VIII
-(Anm.: Zu den §§ 55 und 56 des Gehaltsgesetzes 1956, BGBl. Nr. 54)
-Die besoldungsrechtliche Stellung des Lehrers der Verwendungsgruppe L PA, der sowohl am 30. Juni 1986 als auch am 1. Juli 1986 dem Dienststand angehört, ist mit Wirkung vom 1. Juli 1986 um sechs Monate zu verbessern.
+(Anm.: Zu § 12 des Gehaltsgesetzes BGBl. Nr. 54/1956)
+(1) Der Vorrückungsstichtag eines Beamten, der
+- 1. bereits am 31. Juli 1986 dem Dienststand angehört hat und
+- 2. vor diesem Zeitpunkt eine nach dem Arbeitsmarktförderungsgesetz, BGBl. Nr. 31/1969, geförderte Ausbildung zurückgelegt hat, die die Voraussetzungen des § 12 Abs. 2 Z 4 lit. e des Gehaltsgesetzes 1956 erfüllt,
+ist auf seinen Antrag neu festzusetzen, wenn dieser Vorrückungsstichtag infolge der Neuregelungen der 45. und 46. Gehaltsgesetz-Novelle günstiger ist als der bisherige Vorrückungsstichtag.
+(2) Wurde nach Abs. 1 ein neuer Vorrückungsstichtag festgesetzt, ist die dienst- und besoldungsrechtliche Stellung zu verbessern. Der Zeitraum der Verbesserung ist der Unterschied zwischen dem gemäß § 8 Abs. 2 des Gehaltsgesetzes 1956 auf den nächstliegenden Vorrückungstermin gerundeten bisherigen Vorrückungsstichtag und dem ebenso gerundeten neuen Vorrückungsstichtag.
+(3) Bei Beamten, die unmittelbar in eine höhere Dienstklasse ernannt worden sind, kann im Einvernehmen mit dem Bundeskanzler die dienst- und besoldungsrechtliche Stellung unter sinngemäßer Anwendung des Abs. 2 verbessert werden.
+(4) Die Neufestsetzung des Vorrückungsstichtages nach Abs. 1 und die Verbesserung der dienst- und besoldungsrechtlichen Stellung nach den Abs. 2 und 3 sind,
+- 1. wenn der Antrag gemäß Abs. 1 bis zum 30. Juni 1987 gestellt wird, mit Wirksamkeit vom 1. August 1986,
+- 2. wenn der Antrag gemäß Abs. 1 nach dem 30. Juni 1987 gestellt wird, mit Wirksamkeit von dem auf den Tag der Antragstellung folgenden Monatsersten
+durchzuführen.
+(5) Bei Beamten, auf die Abs. 1 angewendet worden ist und die innerhalb eines Jahres ab dem Wirksamwerden dieser Maßnahme in die nächsthöhere Dienstklasse befördert wurden oder werden, kann aus Anlaß dieser Beförderung mit ihrer Wirksamkeit die besoldungsrechtliche Stellung im Einvernehmen mit dem Bundeskanzler unter Bedachtnahme auf Abs. 2 günstiger festgesetzt werden, als sich aus § 33 des Gehaltsgesetzes 1956 ergibt.
 
 ## Art. 9
 <!-- {"label":"Art. 9","id":"NOR12161412","since":"1985-02-01"} -->
