@@ -123,11 +123,13 @@ language_status: "official"
 (3) Der Antrag kann binnen fünf Jahren ab der Verwirklichung des Vergütungstatbestandes gestellt werden.
 
 ## § 13
-<!-- {"label":"§ 13","id":"NOR12051121","since":"1991-12-31"} -->
+<!-- {"label":"§ 13","id":"NOR12053998","since":"1994-08-27","amended_by":"BGBl. Nr. 681/1994"} -->
 
 **Mitwirkung anderer Behörden**
-§ 13. (1) Im Falle einer erstmaligen Zulassung zum Verkehr im Inland hat die Zulassungsbehörde zu überprüfen, ob eine Bescheinigung im Sinne des § 10 vorliegt.
-(2) Die Zulassungsbehörde hat dem Finanzamt, das für die Erhebung der Kraftfahrzeugsteuer zuständig ist, jedenfalls halbjährlich jene Zulassungsfälle zu übermitteln, in denen die erstmalige Zulassung zum Verkehr im Inland vorgenommen wird, ohne daß eine Bescheinigung im Sinne des § 10 vorliegt. Von der Meldepflicht sind Vorführkraftfahrzeuge sowie Fahrzeuge, die unter § 3 Z 4 lit. b fallen, ausgenommen.
+§ 13. (1) Im Falle einer erstmaligen Zulassung zum Verkehr im Inland hat die Zulassungsbehörde zu überprüfen, ob eine Bescheinigung im Sinne des § 10 vorliegt. Liegt keine Bescheinigung vor, so hat die Zulassungsbehörde auf Grund der zur Zulassung vorgelegten Unterlagen zu prüfen, ob das Kraftfahrzeug von einem inländischen Unternehmer im Inland erworben wurde oder von einem inländischen Unternehmer angemietet worden ist.
+(2) Die Zulassungsbehörde hat dem Finanzamt, das für die Erhebung der Kraftfahrzeugsteuer zuständig ist, jedenfalls halbjährlich Zulassungsfälle zu übermitteln, bei denen die erstmalige Zulassung zum Verkehr im Inland vorgenommen wurde und
+- a) weder eine Bescheinigung im Sinne des § 10 vorliegt
+- b) noch sich aus den zur Zulassung vorgelegten Unterlagen ergibt, daß das Kraftfahrzeug von einem inländischen Unternehmer im Inland erworben wurde oder von einem inländischen Unternehmer angemietet worden ist.
 
 ## § 14
 <!-- {"label":"§ 14","id":"NOR12051122","since":"1991-12-31"} -->
