@@ -36,13 +36,13 @@ language_status: "official"
 § 4. Werden in einzelnen Fällen Lern- und Arbeitsmittelbeiträge eingehoben, so haben diese kostendeckend zu sein.
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR12123742","since":"1992-09-01","amended_by":"BGBl. Nr. 496/1992"} -->
+<!-- {"label":"§ 5","id":"NOR12125003","since":"1993-09-01","amended_by":"BGBl. Nr. 571/1993"} -->
 
 **Punktewert, Inkrafttreten**
-§ 5. (1) Ein Punkt des in dieser Verordnung festgesetzten Beitrages entspricht einem Betrag von S 11,20.
+§ 5. (1) Ein Punkt des in dieser Verordnung festgesetzten Beitrages entspricht einem Betrag von S 11,63.
 (2) Ergeben sich bei der Berechnung durch die Punktewerte Groschenbeträge, so sind Beträge ab 50 Groschen auf einen ganzen Schillingbetrag aufzurunden, darunterliegende Groschenbeträge sind auf einen ganzen Schillingbetrag abzurunden.
 
 ## § 6
-<!-- {"label":"§ 6","id":"NOR12123743","since":"1992-09-01","amended_by":"BGBl. Nr. 496/1992"} -->
+<!-- {"label":"§ 6","id":"NOR12125004","since":"1993-09-01","amended_by":"BGBl. Nr. 571/1993"} -->
 
-§ 6. Diese Verordnung tritt am 1. September 1992 in Kraft. (Anm.: Das Inkrafttretensdatum bezieht sich auf BGBl. Nr. 496/1992)
+§ 6. Die Verordnung BGBl. Nr. 571/1993 tritt am 1. September 1993 in Kraft.
