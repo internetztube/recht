@@ -12,6 +12,14 @@ language_status: "official"
 
 # Pensionskassenvorsorgegesetz
 
+## § 1
+<!-- {"label":"§ 1","id":"NOR40280853","since":"1997-08-01","amended_by":"BGBl. I Nr. 88/2026"} -->
+
+**Abschnitt 1**
+**Geltungsbereich**
+§ 1. (1) Dieses Bundesgesetz regelt die freiwillige Pensionskassenvorsorge der in § 1 des Bundesbezügegesetzes (BBezG), BGBl. I Nr. 64/1997, bezeichneten Personen.
+(2) Die Teilnahme am Pensionskassensystem hat durch Abschluß von Vereinbarungen nach den Vorschriften dieses Bundesgesetzes und des Pensionskassengesetzes (PKG), BGBl. Nr. 281/1990, zu erfolgen.
+
 ## § 2
 <!-- {"label":"§ 2","id":"NOR12089045","since":"1997-08-01"} -->
 
@@ -45,6 +53,20 @@ language_status: "official"
 § 6. (1) Der Pensionskassenbeitrag des Bundes enthält die Verwaltungskosten der Pensionskasse sowohl für die Beiträge gemäß § 4 als auch für allfällige gemäß § 5 geleistete Beiträge.
 (2) Die Versicherungssteuer für den Pensionskassenbeitrag des Bundes trägt der Bund.
 
+## § 7
+<!-- {"label":"§ 7","id":"NOR40280854","since":"1997-08-01","amended_by":"BGBl. I Nr. 88/2026"} -->
+
+**Abschnitt 3**
+**Unverfallbarkeit**
+§ 7. (1) Die aus den geleisteten Beiträgen an eine Pensionskasse erworbene Anwartschaft auf Alters- und Hinterbliebenenversorgung wird sofort unverfallbar. Die Abtretung oder Verpfändung dieser Anwartschaft ist rechtsunwirksam. Für die Pfändung gilt die Exekutionsordnung, RGBl. Nr. 79/1896.
+(2) Für die Errechnung des Unverfallbarkeitsbetrages gilt § 5 Abs. 1a des Betriebspensionsgesetzes (BPG), BGBl. Nr. 282/1990; eine Abfindung ist zulässig, wenn dieser Unverfallbarkeitsbetrag den sich aus § 1 Abs. 2 und 2a PKG ergebenden Betrag nicht übersteigt.
+(3) Nach dem Ende des Anspruches auf einen Bezug nach dem BBezG kann der Anwartschaftsberechtigte
+- 1. die Umwandlung des Unverfallbarkeitsbetrages in eine beitragsfrei gestellte Anwartschaft verlangen; bei Eintritt des Leistungsfalles hat der Leistungsberechtigte gegen die Pensionskasse einen Anspruch aus der beitragsfrei gestellten Anwartschaft; die anteiligen Veranlagungserträge und anteiligen versicherungstechnischen Gewinne oder Verluste bis zum Leistungsfall sind zu berücksichtigen;
+- 2. die Übertragung des Unverfallbarkeitsbetrages in die Pensionskasse eines Arbeitgebers, einer Gebietskörperschaft oder eines Rechtsträgers, der der Kontrolle des Rechnungshofes unterliegt, einer Gruppenrentenversicherung eines Arbeitgebers oder in eine Rentenversicherung ohne Rückkaufsrecht verlangen;
+- 3. die Übertragung des Unverfallbarkeitsbetrages in eine ausländische Altersversorgungseinrichtung verlangen, wenn der Anwartschaftsberechtigte seinen Arbeitsort dauernd ins Ausland verlegt;
+- 4. die Fortsetzung der Pensionskassenvorsorge nur mit eigenen Beiträgen verlangen, wenn auf Grund der Vorsorgevereinbarung mindestens fünf Jahre Beiträge geleistet wurden.
+(4) Gibt der Anwartschaftsberechtigte binnen sechs Monaten keine Erklärung über die Verwendung seines Unverfallbarkeitsbetrages ab, ist dieser in eine beitragsfrei gestellte Anwartschaft (Abs. 3 Z 1) umzuwandeln. Verlangt der Anwartschaftsberechtigte zu einem späteren Zeitpunkt die Übertragung dieser Anwartschaft in die Pensionskasse eines Arbeitgebers, einer Gebietskörperschaft oder eines Rechtsträgers, der der Kontrolle des Rechnungshofes unterliegt, in eine Gruppenrentenversicherung eines Arbeitgebers oder in eine ausländische Altersversorgungseinrichtung (Abs. 3 Z 3), ist die Anwartschaft neuerlich in einen Unverfallbarkeitsbetrag umzuwandeln. Dieser berechnet sich unter Berücksichtigung der anteiligen Veranlagungserträge und anteiligen versicherungstechnischen Gewinne oder Verluste bis zum Zeitpunkt der Übertragung nach denselben Rechenregeln, die bei der erstmaligen Berechnung des Unverfallbarkeitsbetrages (Abs. 3 Z 1) zugrunde zu legen waren.
+
 ## § 8
 <!-- {"label":"§ 8","id":"NOR12089051","since":"1997-08-01"} -->
 
@@ -59,6 +81,28 @@ language_status: "official"
   - b) Waisenpension.
 (2) In der Erklärung hat der Anwartschaftsberechtigte unwiderruflich festzulegen, ob er das finanzmathematische oder versicherungsmathematische Altersvorsorgemodell jeweils mit oder ohne zusätzlichen Risikoschutz wählt. Wählt der Anwartschaftsberechtigte das Altersvorsorgemodell mit zusätzlichem Risikoschutz, hat er festzulegen, ob der zusätzliche Risikoschutz nur mit dem Pensionskassenbeitrag des Bundes (§ 4 Abs. 1) oder auch mit seinen eigenen Beiträgen (§ 5 Abs. 1) finanziert werden soll. Sofern dies im jeweils gültigen Geschäftsplan der Pensionskasse vorgesehen ist, kann im Pensionskassenvertrag die Wahl des zusätzlichen Risikoschutzes oder die Einschränkung des Anspruches auf Berufsunfähigkeitspension bei im Zeitpunkt der Einbeziehung vorhandenen Krankheiten oder Gebrechen vom Ergebnis einer entsprechenden Gesundheitsüberprüfung abhängig gemacht werden.
 (3) Der zusätzliche Risikoschutz ist nur gegeben, solange laufende Beiträge geleistet werden.
+
+## § 9
+<!-- {"label":"§ 9","id":"NOR40280855","since":"1997-08-01","amended_by":"BGBl. I Nr. 88/2026"} -->
+
+**Alterspension/Vorzeitige Alterspension**
+§ 9. (1) Der Leistungsanspruch auf eine Alterspension entsteht, wenn der Anwartschaftsberechtigte das 65. Lebensjahr vollendet hat. Der Leistungsanspruch auf eine vorzeitige Alterspension entsteht ab der Vollendung des 60. Lebensjahres, sofern der Anwartschaftsberechtigte keine Funktion im Sinne des BBezG oder gleichartiger Rechtsvorschriften und auch keine sonstige Erwerbstätigkeit ausübt.
+(2) Die Höhe der Leistung ergibt sich bei einem finanzmathematischen Altersvorsorgemodell – unter Berücksichtigung einer allfälligen Anwartschaft auf Hinterbliebenenpension – aus der Verrentung der zum Zeitpunkt des Pensionsanfalls vorhandenen Deckungsrückstellung entsprechend dem jeweils gültigen Geschäftsplan der Pensionskasse.
+(3) Die Höhe der Leistung ergibt sich bei einem versicherungsmathematischen Altersvorsorgemodell – unter Berücksichtigung einer allfälligen Anwartschaft auf Hinterbliebenenpension – aus der Verrentung der für das Risiko des Alters entsprechend dem jeweils gültigen Geschäftsplan der Pensionskasse vorhandenen Deckungsrückstellung zum Zeitpunkt des Anfalls der Alterspension/vorzeitigen Alterspension.
+(4) Die Leistung gebührt bei Erfüllung der Voraussetzungen (Abs. 1), wenn sie auf einen Monatsersten fällt, ab dem Monatsersten, sonst ab dem darauffolgenden Monatsersten. Die Alterspension/vorzeitige Alterspension gebührt lebenslang.
+
+## § 10
+<!-- {"label":"§ 10","id":"NOR40280856","since":"1997-08-01","amended_by":"BGBl. I Nr. 88/2026"} -->
+
+**Berufsunfähigkeitspension**
+§ 10. (1) Der Leistungsanspruch auf eine Berufsunfähigkeitspension entsteht, wenn der Anwartschaftsberechtigte – vor Vollendung des 60. Lebensjahres – einen mit rechtskräftigem Bescheid eines Pensionsversicherungsträgers zuerkannten Anspruch auf eine Berufsunfähigkeits- oder Invaliditätspension nach dem Allgemeinen Sozialversicherungsgesetz (ASVG), BGBl. Nr. 189/1955, oder gleichartigen Rechtsvorschriften hat und keine Funktion im Sinne des BBezG oder gleichartiger Rechtsvorschriften und auch keine sonstige Erwerbstätigkeit ausübt.
+(2) Die Höhe der Leistung ergibt sich bei einem finanzmathematischen Altersvorsorgemodell unter Berücksichtigung einer allfälligen Anwartschaft auf Hinterbliebenenpension:
+- 1. aus der Verrentung der zum Zeitpunkt des Pensionsanfalls vorhandenen Deckungsrückstellung entsprechend dem jeweils gültigen Geschäftsplan der Pensionskasse; oder
+- 2. aus der Hochrechnung einer Alterspension auf das 55. Lebensjahr, wobei angenommen wird, daß der zuletzt für den Anwartschaftsberechtigten entrichtete Beitrag zwischen dem Eintritt des Leistungsfalles und der Vollendung des 55. Lebensjahres, unter Berücksichtigung einer jährlichen Verzinsung mit dem Rechnungszins, weiter entrichtet worden wäre; bei Eintritt des Leistungsfalles ab der Vollendung des 55. Lebensjahres ergibt sich die Höhe der Leistung aus der Verrentung der zum Zeitpunkt des Pensionsanfalls vorhandenen Deckungsrückstellung entsprechend dem jeweils gültigen Geschäftsplan der Pensionskasse (zusätzlicher Risikoschutz).
+(3) Die Höhe der Leistung ergibt sich bei einem versicherungsmathematischen Vorsorgemodell unter Berücksichtigung einer allfälligen Anwartschaft auf Hinterbliebenenpension:
+- 1. aus der Verrentung der zum Zeitpunkt des Pensionsanfalls vorhandenen Deckungsrückstellung entsprechend dem jeweils gültigen Geschäftsplan der Pensionskasse; oder
+- 2. aus der versicherungsmathematischen Hochrechnung einer Alterspension auf das 55. Lebensjahr, wobei angenommen wird, daß der zuletzt für den Anwartschaftsberechtigten entrichtete Beitrag zwischen dem Eintritt des Leistungsfalles und der Vollendung des 55. Lebensjahres weiter entrichtet worden wäre; bei Eintritt des Leistungsfalles ab der Vollendung des 55. Lebensjahres ergibt sich die Höhe der Leistung aus der Verrentung der zum Zeitpunkt des Pensionsanfalls vorhandenen Deckungsrückstellung entsprechend dem jeweils gültigen Geschäftsplan der Pensionskasse (zusätzlicher Risikoschutz).
+(4) Die Berufsunfähigkeitspension gebührt bei Erfüllung der Voraussetzungen (Abs. 1), wenn sie auf einen Monatsersten fällt, ab dem Monatsersten, sonst ab dem darauffolgenden Monatsersten. Die Berufsunfähigkeitspension gebührt so lange, als eine der im Abs. 1 angeführten Leistungen nach dem ASVG oder gleichartigen Rechtsvorschriften zusteht.
 
 ## § 11
 <!-- {"label":"§ 11","id":"NOR12089054","since":"1997-08-01"} -->
@@ -139,3 +183,8 @@ language_status: "official"
 **Abschnitt 6**
 **Inkrafttreten und Vollziehung**
 § 19. Dieses Bundesgesetz tritt mit 1. August 1997 in Kraft.
+
+## § 20
+<!-- {"label":"§ 20","id":"NOR40280858","since":"1997-08-01","amended_by":"BGBl. I Nr. 88/2026"} -->
+
+§ 20. Mit der Vollziehung ist, soweit sie nicht gemäß § 20 BBezG dem Präsidenten des Nationalrates obliegt, die Bundesregierung betraut.
