@@ -393,7 +393,7 @@ auf den Vertreter sinngemäß anzuwenden, wenn die Vertretungstätigkeit mindest
 (3) Nach dem Ausscheiden aus der Funktion obliegt die Erteilung der Zustimmung dem ehemaligen Ausschuß und falls dieser nicht mehr besteht, dem Zentralausschuß.
 
 ## § 29
-<!-- {"label":"§ 29","id":"NOR12103054","since":"1987-07-17","amended_by":"BGBl. Nr. 310/1987"} -->
+<!-- {"label":"§ 29","id":"NOR12104254","since":"1989-05-01","amended_by":"BGBl. Nr. 244/1989"} -->
 
 Finanzielle Bestimmungen
 § 29. (1) Den Organen der Personalvertretung sind erforderlichenfalls bei den Dienststellen entsprechende Räumlichkeiten samt Einrichtungen zur Verfügung zu stellen. Die Kosten der Instandhaltung dieser Räumlichkeiten und ihrer Einrichtung, die Kosten der Beheizung und Beleuchtung dieser Räumlichkeiten, die Kosten für die Kanzleierfordernisse einschließlich des Aufwandes für Telefon und Zustellung, deren die Organe der Personalvertretung zur ordnungsmäßigen Erfüllung ihrer Aufgaben bedürfen, trägt der Bund. Den Zentralausschüssen, zu denen mehr als 1000 Bedienstete wahlberechtigt sind, sind außerdem zur Bewältigung der anfallenden Kanzleiarbeiten ein Bediensteter und Zentralausschüssen, zu denen mehr als 20.000 Bedienstete wahlberechtigt sind, zwei Bedienstete der Verw.Gr. (Entl.Gr.) D (d) oder erforderlichenfalls C (c) zur Verfügung zu stellen.
@@ -404,6 +404,7 @@ Finanzielle Bestimmungen
 - d) der Mitglieder der Wahlausschüsse, die zur Erfüllung ihrer Aufgaben an ordnungsgemäß einberufenen Sitzungen der Dienststellen-, Fach- oder Zentralwahlausschüsse teilnehmen;
 - e) der sachverständigen Bediensteten, die zu Beratungen der Dienststellen-, Fach- oder Zentralausschüsse herangezogen werden, und
 - f) der Bediensteten zu Dienststellenversammlungen, wenn diese zur Beschlußfassung über die Enthebung des Dienststellenausschusses einberufen werden.
+Als Inlandsreisen im Sinne des ersten Satzes gelten auch Reisen vom Inland zu vorgeschobenen österreichischen Grenzdienststellen im Ausland und Reisen von solchen Grenzdienststellen ins Inland.
 (3) Über die Berechtigung und das Ausmaß von Ansprüchen gemäß Abs. 1 hat der Leiter der Dienststelle, bei der die Personalvertretung eingerichtet ist, unter Anwendung der Vorschriften des AVG 1950 zu entscheiden.
 (4) Auf die Zuerkennung der gemäß Abs. 2 zu vergütenden Reisekosten sind die Bestimmungen der Reisegebührenvorschrift 1955, BGBl. Nr. 133, sinngemäß anzuwenden.
 
