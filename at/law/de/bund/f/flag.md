@@ -605,7 +605,7 @@ Die österreichische Staatsbürgerschaft des Kindes wird durch die österreichis
 § 39b. Der Aufwand für die Förderung der Familienberatungsstellen nach dem Familienberatungsförderungsgesetz, BGBl. Nr. 80/1974, ist aus Mitteln des Ausgleichsfonds für Familienbeihilfen zu tragen.
 
 ## § 39c
-<!-- {"label":"§ 39c","id":"NOR12117659","since":"2000-01-01","amended_by":"BGBl. I Nr. 136/1999"} -->
+<!-- {"label":"§ 39c","id":"NOR40012068","since":"2000-10-14","amended_by":"BGBl. I Nr. 106/2000"} -->
 
 § 39c. (1) Der Bundesminister für Umwelt, Jugend und Familie kann gemeinnützige Einrichtungen, die das Angebot
 - 1. qualitativer Elternbildung,
@@ -614,7 +614,7 @@ gewährleisten, auf Ansuchen fördern.
 (2) Elternbildung, Mediation sowie Eltern- und Kinderbegleitung in Scheidungs- und Trennungssituationen sind unter Beachtung allgemein anerkannter wissenschaftlicher Erkenntnisse durch geeignetes Fachpersonal durchzuführen. Erforderlichenfalls kann der Bund zur entsprechenden Aus- und Weiterbildung des Fachpersonals beitragen. Zur Sicherung der kontinuierlichen Inanspruchnahme von Elternbildungsangeboten kann der Bund notwendige Maßnahmen zur Bewusstseinsbildung durchführen.
 (3) Bei allen Projekten zur Förderung der Elternbildung sowie der Kinderbegleitung ist eine Mitfinanzierung durch die Länder anzustreben.
 (4) Auf die Gewährung von Förderungen besteht kein Rechtsanspruch. Förderungen und Aufwendungen nach Abs. 1 bis Abs. 3 sind aus Mitteln des Ausgleichsfonds für Familienbeihilfen zu tragen.
-(5) Der Bundesminister für Umwelt, Jugend und Familie hat Richtlinien zur Förderung der Elternbildung, von Meditation sowie der Eltern- und Kinderbegleitung in Scheidungs- und Trennungssituationen zu erlassen, in denen das Nähere bestimmt wird. Die Richtlinien sind im Amtsblatt zur Wiener Zeitung zu veröffentlichen.
+(5) Der Bundesminister für Umwelt, Jugend und Familie hat Richtlinien zur Förderung der Elternbildung, von Mediation sowie der Eltern- und Kinderbegleitung in Scheidungs- und Trennungssituationen zu erlassen, in denen das Nähere bestimmt wird. Die Richtlinien sind im Amtsblatt zur Wiener Zeitung zu veröffentlichen.
 
 ## § 39e
 <!-- {"label":"§ 39e","id":"NOR12115383","since":"1998-01-01","amended_by":"BGBl. I Nr. 8/1998"} -->
