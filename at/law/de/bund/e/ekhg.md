@@ -18,6 +18,12 @@ language_status: "official"
 **Anwendungsbereich.**
 § 1. Wird durch einen Unfall beim Betrieb einer Eisenbahn oder beim Betrieb eines Kraftfahrzeugs ein Mensch getötet, an seinem Körper oder an seiner Gesundheit verletzt oder eine Sache beschädigt, so ist der hieraus entstehende Schaden gemäß den Bestimmungen dieses Bundesgesetzes zu ersetzen.
 
+## § 2
+<!-- {"label":"§ 2","id":"NOR12026252","since":"1978-01-01","amended_by":"BGBl. Nr. 676/1977"} -->
+
+§ 2. (1) Der Begriff der Eisenbahn ist im Sinn des Eisenbahngesetzes 1957, BGBl. Nr. 60, auszulegen; für den Anwendungsbereich dieses Bundesgesetzes gelten als Eisenbahnen auch die Schlepplifte (§ 179 der Gewerbeordnung 1973, BGBl. Nr. 50/1974). Soweit sich aus dem vorliegenden Bundesgesetz nichts anderes ergibt, ist dieses auf Materialbahnen und Materialseilbahnen ohne beschränkt-öffentlichen Verkehr, die Bestandteil eines Bergwerks oder eines gewerblichen oder land- oder forstwirtschaftlichen Unternehmens sind oder einer Gemeinschaft solcher Unternehmungen gehören, sowie auf Bahnen, die ohne besondere Herstellung des Unterbaus angelegt werden (Feldbahnen), nicht anzuwenden.
+(2) Der Begriff des Kraftfahrzeugs ist im Sinne des Kraftfahrgesetzes 1967, BGBl. Nr. 267, auszulegen. Soweit sich aus dem vorliegenden Bundesgesetz nichts anderes ergibt, ist dieses auf Kraftfahrzeuge, bei denen nach ihrer Bauart und ihrer Ausrüstung dauernd gewährleistet ist, daß mit ihnen auf gerader, waagrechter Fahrbahn bei Windstille eine Geschwindigkeit von 10 km in der Stunde nicht überschritten werden kann, nicht anzuwenden.
+
 ## § 3
 <!-- {"label":"§ 3","id":"NOR12026253","since":"1959-06-01"} -->
 
@@ -64,6 +70,11 @@ language_status: "official"
 **Haftungsbefreiung.**
 § 9. (1) Die Ersatzpflicht ist ausgeschlossen, wenn der Unfall durch ein unabwendbares Ereignis verursacht wurde, das weder auf einem Fehler in der Beschaffenheit noch auf einem Versagen der Verrichtungen der Eisenbahn oder des Kraftfahrzeugs beruhte.
 (2) Als unabwendbar gilt ein Ereignis insbesondere dann, wenn es auf das Verhalten des Geschädigten, eines nicht beim Betrieb tätigen Dritten oder eines Tieres zurückzuführen ist, sowohl der Betriebsunternehmer oder Halter als auch die mit Willen des Betriebsunternehmers oder Halters beim Betrieb tätigen Personen jede nach den Umständen des Falles gebotene Sorgfalt beachtet haben und der Unfall nicht unmittelbar auf die durch das Verhalten eines nicht beim Betrieb tätigen Dritten oder eines Tieres ausgelöste außergewöhnliche Betriebsgefahr zurückzuführen ist.
+
+## § 9a
+<!-- {"label":"§ 9a","id":"NOR12026260","since":"1978-01-01","amended_by":"BGBl. Nr. 676/1977"} -->
+
+§ 9a. Der Betriebsunternehmer eines Schleppliftes haftet für Schäden, die sich aus dem Zustand der Schleppspur ergeben, nur bei eigenem Verschulden oder Verschulden eines seiner Leute.
 
 ## § 10
 <!-- {"label":"§ 10","id":"NOR12026261","since":"1959-06-01"} -->
@@ -167,11 +178,13 @@ Aufhebung bisheriger Vorschriften.
 - 3. soweit es sich um die Bestimmungen über die Haftungshöchstbeträge für Kraftfahrzeuge handelt, außerdem mit dem Bundesministerium für Finanzen.
 
 ## Art. 2
-<!-- {"label":"Art. 2","id":"NOR12160202","since":"1968-03-01"} -->
+<!-- {"label":"Art. 2","id":"NOR12160204","since":"1978-01-01"} -->
 
 **Artikel II**
-**(Anm.: aus BGBl. Nr. 69/1968, zu den §§ 2, 12, 13, 15, 16, 22 und 24, BGBl. Nr. 48/1959)**
-Dieses Bundesgesetz ist nur auf Unfälle anzuwenden, die sich nach seinem Inkrafttreten ereignen. Für Unfälle, die sich vorher ereignet haben, gelten die bisherigen Vorschriften.
+**(Anm.: aus BGBl. Nr. 676/1977, zu den §§ 2, 9a, 15 und 16, BGBl. Nr. 48/1959)**
+(1) Dieses Bundesgesetz tritt mit 1. Jänner 1978 in Kraft.
+(2) Dieses Bundesgesetz ist nur auf Unfälle anzuwenden, die sich nach seinem Inkrafttreten ereignen. Für Unfälle, die sich vorher ereignet haben, gelten die bisherigen Vorschriften.
+(3) Mit der Vollziehung dieses Bundesgesetzes ist der Bundesminister für Justiz im Einvernehmen mit dem Bundesminister für Verkehr betraut.
 
 ## Art. 35
 <!-- {"label":"Art. 35","id":"NOR12160203","since":"1976-04-01"} -->
