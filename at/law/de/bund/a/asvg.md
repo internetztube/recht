@@ -2017,13 +2017,13 @@ Für jedes Mitglied ist gleichzeitig ein(e) Stellvertreter(in) zu entsenden.
 (10) Die Behörden des Bundes, die gesetzlichen beruflichen Vertretungen der Versicherten und der Dienstgeber, die Träger der Unfall- und der Pensionsversicherung und der Hauptverband sind verpflichtet, der Kommission und dem Büro der Kommission auf Verlangen alle ihnen zur Verfügung stehenden Unterlagen vorzulegen und Daten zu übermitteln, die zur Erfüllung der Aufgaben der Kommission erforderlich sind.
 
 ## § 108f
-<!-- {"label":"§ 108f","id":"NOR40018070","since":"2001-04-18","amended_by":"BGBl. I Nr. 33/2001"} -->
+<!-- {"label":"§ 108f","id":"NOR40027978","since":"2002-01-19","amended_by":"BGBl. I Nr. 31/2002"} -->
 
 **Festsetzung des Anpassungsfaktors**
 § 108f. (1) Der Bundesminister für soziale Sicherheit und Generationen hat für jedes Kalenderjahr den Anpassungsfaktor unter Bedachtnahme auf das Gutachten nach § 108e Abs. 9 Z 2 festzusetzen.
 (2) Der Anpassungsfaktor ist unter Bedachtnahme auf den Anpassungsrichtwert für das Anpassungsjahr (§ 108 Abs. 6) so festzusetzen, dass die Anpassungsfaktormesszahl (Abs. 4) für das Anpassungsjahr gleich ist wie die Anpassungsrichtwertmesszahl (Abs. 5) für das Anpassungsjahr. Der Anpassungsfaktor darf die Zahl 1 nicht unterschreiten.
 (Anm.: Abs. 3 aufgehoben durch BGBl. I Nr. 101/2000)
-(4) Für das Kalenderjahr 1992 beträgt die Anpassungsfaktormeßzahl 100,00. Für jedes weitere Kalenderjahr ist die Anpassungsfaktormeßzahl in der Verordnung nach § 108 Abs. 5 festzusetzen. Die Anpassungsfaktormeßzahl ergibt sich aus der Vervielfachung der letzten Anpassungsfaktormeßzahl mit dem Anpassungsfaktor. Die Anpassungsfaktormeßzahl ist auf zwei Dezimalstellen zu runden.
+(4) Für das Kalenderjahr 1992 beträgt die Anpassungsfaktormeßzahl 100,00. Für jedes weitere Kalenderjahr ist die Anpassungsfaktormeßzahl in der Verordnung nach § 108 Abs. 5 festzusetzen. Die Anpassungsfaktormeßzahl ergibt sich aus der Vervielfachung der letzten Anpassungsfaktormeßzahl mit dem Anpassungsfaktor. Werden in einem Jahr die Pensionen nicht ausschließlich mit dem Anpassungsfaktor erhöht, so ist für die Vervielfachung der Anpassungsfaktormesszahl jener Faktor heranzuziehen, der der durchschnittlichen Pensionsanpassung in diesem Jahr entspricht. Die Anpassungsfaktormeßzahl ist auf zwei Dezimalstellen zu runden.
 (5) Für das Kalenderjahr 1992 beträgt die Anpassungsrichtwertmesszahl 100,00. Für jedes weitere Kalenderjahr ist die Anpassungsrichtwertmesszahl in der Verordnung nach § 108 Abs. 5 festzusetzen. Die Anpassungsrichtwertmesszahl ergibt sich aus der Vervielfachung der Anpassungsrichtwertmesszahl für das Jahr 1992 mit dem Produkt der Anpassungsrichtwerte für das Kalenderjahr 1993 und die folgenden Jahre bis einschließlich des Anpassungsjahres. Wurde in einem Kalenderjahr nach § 108 Abs. 7 der Anpassungsfaktor durch ein Bundesgesetz beschlossen, so ist bei der Berechnung der Anpassungsrichtwertmesszahl das Produkt der Anpassungsrichtwerte zusätzlich mit dem Faktor zu vervielfachen, der sich durch Teilung der Anpassungsfaktormesszahl für dieses Jahr durch die für dieses Jahr zu Grunde gelegte Anpassungsrichtwertmesszahl ergibt. Die Anpassungsrichtwertmesszahl ist auf zwei Dezimalstellen zu runden.
 
 ## § 108g
@@ -2898,7 +2898,7 @@ An die Stelle des in der Z 1 genannten Betrages tritt ab 1. Jänner eines jeden 
 (6) Verbotswidriges Handeln schließt die Annahme eines Arbeitsunfalles nicht aus.
 
 ## § 176
-<!-- {"label":"§ 176","id":"NOR40083040","since":"2002-01-01","amended_by":"BGBl. I Nr. 131/2006"} -->
+<!-- {"label":"§ 176","id":"NOR40083046","since":"2002-01-19","amended_by":"BGBl. I Nr. 131/2006"} -->
 
 **Arbeitsunfällen gleichgestellte Unfälle.**
 § 176. (1) Den Arbeitsunfällen sind Unfälle gleichgestellt, die sich bei nachstehenden Tätigkeiten ereignen:
@@ -4583,7 +4583,7 @@ gleichviel ob und in welcher Höhe die Unterhaltsleistung tatsächlich erbracht 
 (4) Die näheren Bestimmungen zur Durchführung der Abs. 1 bis 3 trifft der Bundesminister für soziale Verwaltung im Einvernehmen mit dem Bundesminister für Finanzen und dem Bundesminister für Inneres.
 
 ## § 299a
-<!-- {"label":"§ 299a","id":"NOR40018096","since":"2001-04-18","amended_by":"BGBl. I Nr. 33/2001"} -->
+<!-- {"label":"§ 299a","id":"NOR40027980","since":"2002-01-19"} -->
 
 **Wertausgleich**
 § 299a. (1) Zur Wertsicherung der Pensionen kann PensionsbezieherInnen ohne Anspruch auf Ausgleichszulage, die ihren gewöhnlichen Aufenthalt im Inland haben, ein Wertausgleich gewährt werden, wenn die Erhöhung der Pensionen auf Grund der Anpassung mit dem Anpassungsfaktor die Erhöhung der Verbraucherpreise nach Abs. 2 nicht erreicht.
@@ -8143,7 +8143,7 @@ Beträgt das Gesamtpensionseinkommen mehr als 10 400 S monatlich, so ist es jede
 (8) Der Vorsitzende und die Vorsitzenden-Stellvertreter des beim Hauptverband errichteten Beirates sind nach § 440a Abs. 3 Z 1 und 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 43/2000 bis längstens 31. Dezember 2000 neu zu bestellen; mit dem Tag der Neubestellung gelten der amtierende Vorsitzende und sein Stellvertreter als ihres Amtes enthoben.
 
 ## § 588
-<!-- {"label":"§ 588","id":"NOR40024485","since":"2002-01-01","amended_by":"BGBl. I Nr. 103/2001"} -->
+<!-- {"label":"§ 588","id":"NOR40027981","since":"2002-01-19","amended_by":"BGBl. I Nr. 31/2002"} -->
 
 **Schlussbestimmungen zu Art. 1 des Sozialrechts-Änderungsgesetzes 2000, BGBl. I Nr. 92**
 § 588. (1) Es treten in Kraft:
@@ -8156,7 +8156,7 @@ Beträgt das Gesamtpensionseinkommen mehr als 10 400 S monatlich, so ist es jede
 - 7. rückwirkend mit 1. Juli 1996 § 227 Abs. 1 Z 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 92/2000.
 (2) Die §§ 108f Abs. 3, 251a Abs. 7 Z 3, 253 Abs. 2 und 276a bis 276c treten mit Ablauf des 30. September 2000 außer Kraft.
 (3) § 108d Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 92/2000 gilt erstmals für die Ermittlung des Anpassungsrichtwertes für das Kalenderjahr 2001.
-(4) Die Anpassungsfaktoren für die Jahre 2001 bis 2003 hat der Bundesminister für soziale Sicherheit und Generationen abweichend von den Bestimmungen des § 108f Abs. 2 in den einzelnen Jahren unter Bedachtnahme auf die Erhöhung der Verbraucherpreise nach § 299a Abs. 2 so festzusetzen, dass in den Jahren 2001 und 2002 der Abstand der Anpassungsfaktormesszahl zur Anpassungsrichtwertmesszahl schrittweise verringert und im Jahr 2003 der Gleichstand von Anpassungsfaktormesszahl und Anpassungsrichtwertmesszahl erreicht wird.
+(4) Die Anpassungsfaktoren für die Jahre 2001 bis 2003 hat der Bundesminister für soziale Sicherheit und Generationen abweichend von den Bestimmungen des § 108f Abs. 2 in den einzelnen Jahren unter Bedachtnahme auf die Erhöhung der Verbraucherpreise nach § 299a Abs. 2 so festzusetzen, dass in den Jahren 2001 und 2002 der Abstand der Anpassungsfaktormesszahl zur Anpassungsrichtwertmesszahl schrittweise verringert und im Jahr 2003 der Gleichstand von Anpassungsfaktormesszahl und Anpassungsrichtwertmesszahl erreicht wird. Zur Vervielfachung der letzten Anpassungsfaktormesszahl nach § 108f Abs. 4 ist für das Jahr 2000 anstelle des Anpassungsfaktors der Faktor 1,011 heranzuziehen.
 (Anm.: Abs. 4a aufgehoben durch VfGH, BGBl. I Nr. 33/2001)
 (5) § 227 Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 92/2000 gilt auch für Fälle, in denen über einen nach dem 30. Juni 1996 gestellten Antrag auf Beitragsentrichtung nach § 227 Abs. 3 bis 5 bereits entschieden worden ist, wenn eine neuerliche Entscheidung über die Beitragsentrichtung beantragt wird. Die Rechtskraft der ergangenen Entscheidung steht dem nicht entgegen.
 (6) Die §§ 253a Abs. 1, 253b Abs. 1, 253c Abs. 1 und 264 Abs. 1 Z 1 und 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 92/2000 sind nur auf Versicherungsfälle anzuwenden, in denen der Stichtag nach dem 30. September 2000 liegt, jedoch tritt jeweils
