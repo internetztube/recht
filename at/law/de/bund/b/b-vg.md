@@ -1673,7 +1673,7 @@ Artikel 150. (1) Der Übergang zu der durch dieses Gesetz eingeführten bundesst
 (2) Gesetze, die erst einer neuen Fassung bundesverfassungsgesetzlicher Bestimmungen entsprechen, dürfen von der Kundmachung des die Änderung bewirkenden Bundesverfassungsgesetzes an erlassen werden. Sie dürfen jedoch nicht vor dem Inkrafttreten der neuen bundesverfassungsgesetzlichen Bestimmungen in Kraft treten, soweit sie nicht lediglich Maßnahmen vorsehen, die für ihre mit dem Inkrafttreten der neuen bundesverfassungsgesetzlichen Bestimmungen beginnende Vollziehung erforderlich sind.
 
 ## Art. 151
-<!-- {"label":"Art. 151","id":"NOR40012550","since":"2000-11-25","amended_by":"BGBl. I Nr. 114/2000"} -->
+<!-- {"label":"Art. 151","id":"NOR40024406","since":"2001-11-17","amended_by":"BGBl. I Nr. 121/2001"} -->
 
 Artikel151. (1) Die Art.78d und 118 Abs.8 in der Fassung des Bundesverfassungsgesetzes BGBl. Nr.565/1991 treten mit 1.Jänner 1992 in Kraft. Am 1.Jänner 1992 vorhandene Wachkörper bleiben in ihrem Bestand unberührt; diese Bestimmung tritt mit 1.Jänner 1992 in Kraft.
 (2) Die Art.10 Abs.1 Z7, 52a, 78a bis 78c, Art.102 Abs.2, die Bezeichnungsänderungen im dritten Hauptstück und in Art.102 in der Fassung des Bundesverfassungsgesetzes BGBl. Nr.565/1991 treten mit 1.Mai 1993 in Kraft.
@@ -1712,7 +1712,13 @@ Artikel151. (1) Die Art.78d und 118 Abs.8 in der Fassung des Bundesverfassungsge
 (22) Die Art.10 Abs.1 Z14, Art.15 Abs.3 und 4, 18 Abs.5, 21, 37 Abs.2, 51b Abs.6, 52b Abs.1, 60 Abs.2, 78d Abs.2, Art.102 Abs.1, die neue Absatzbezeichnung des Art.102 Abs.6 und die Art.118 Abs.8, 118a und 125 Abs.3 in der Fassung des Bundesverfassungsgesetzes BGBl.I Nr.8/1999 treten mit 1.Jänner 1999 in Kraft. Art.102 Abs.5 tritt mit Ablauf des 31.Dezember 1998 außer Kraft.
 (23) Die Art.30 Abs.3 erster Satz, 127c, 129c Abs.4, 147 Abs.2 vierter und fünfter Satz und Art.147 Abs.6 erster Satz in der Fassung des Bundesverfassungsgesetzes BGBl.I Nr.148/1999 treten mit 1.August 1999 in Kraft.
 (24) Art.8 in der Fassung des Bundesverfassungsgesetzes BGBl.I Nr.68/2000 tritt mit 1.August 2000 in Kraft.
-(25) Art.11 Abs.8 in der Fassung des Bundesverfassungsgesetzes BGBl.I Nr.114/2000 tritt mit 1.Dezember 2000 in Kraft. Art.151 Abs.6 Z3 tritt mit Ablauf des 31.November 2000 außer Kraft.
+(25) Art.11 Abs.8 in der Fassung des Bundesverfassungsgesetzes BGBl.I Nr.114/2000 tritt mit 1.Dezember 2000 in Kraft. Art.151 Abs.6 Z3 tritt mit Ablauf des 24.November 2000 außer Kraft.
+(26) In der Fassung des Bundesverfassungsgesetzes BGBl.I Nr.121/2001 treten in Kraft:
+- 1. Art.18 Abs.3 und Art.23e Abs.5 mit 1.Jänner 1997;
+- 2. Art.21 Abs.1 und Abs.6 mit 1.Jänner 1999;
+- 3. Art.147 Abs.2 erster Satz mit 1.August 1999;
+- 4. Art.18 Abs.4, Art.23b Abs.2, Art.39 Abs.2 und Art.91 Abs.2 mit 1.Jänner 2002;
+- 5. Art.23f Abs.1 bis 3 gleichzeitig mit dem Vertrag von Nizza. Der Bundeskanzler hat diesen Zeitpunkt im Bundesgesetzblatt I kundzumachen.
 ---------------------------------------------------------------------
 *1) Die Kundmachung des Vertrages und seines Inkrafttretens wird zu einem späteren Zeitpunkt erfolgen.
 
