@@ -1,0 +1,105 @@
+---
+title: "Universitätsgesetz 2002"
+short: "UG"
+type: "bundesgesetze"
+first_published: "BGBl. I Nr. 120/2002"
+source_id: "20002128"
+country: "at"
+level: "bund"
+language: "de"
+language_status: "official"
+---
+
+# Universitätsgesetz 2002
+
+## § 120
+<!-- {"label":"§ 120","id":"NOR40034014","since":"2002-08-10"} -->
+
+**VIII. Teil**
+**Übergangs- und Schlussbestimmungen**
+**1. Abschnitt**
+**Implementierung der neuen Organisation**
+**Gründungskonvent**
+§ 120. (1) An jeder der in § 6 Z 1 bis 21 vorgesehenen Universitäten ist unverzüglich nach der Kundmachung dieses Bundesgesetzes ein Gründungskonvent einzurichten, der aus zwölf Mitgliedern besteht.
+(2) Dem Gründungskonvent gehören Vertreterinnen und Vertreter der Universitätsprofessorinnen und Universitätsprofessoren, der im § 94 Abs. 2 Z 2 genannten Gruppe, des allgemeinen Universitätspersonals und der Studierenden der gleichnamigen Universität gemäß UOG 1993 oder KUOG an.
+(3) Abweichend von Abs. 2 sind die Angehörigen einer Medizinischen Fakultät nur für den Gründungskonvent jener Medizinischen Universität aktiv und passiv wahlberechtigt oder entsendungsfähig, die gemäß § 136 Abs. 2 die Gesamtrechtsnachfolgerin der betreffenden Medizinischen Fakultät ist.
+(4) Angehörige von Interuniversitären Einrichtungen sind für den Gründungskonvent jener Universität aktiv und passiv wahlberechtigt, welche gemäß § 136 Abs. 4 bis 11 die Nachfolgeeinrichtung der jeweiligen Interuniversitären Einrichtung ist.
+(5) Die im Amt befindlichen Rektorinnen und Rektoren, Vizerektorinnen und Vizerektoren gemäß UOG 1993 und KUOG sind passiv nicht wahlberechtigt.
+(6) Die Bundesministerin oder der Bundesminister hat durch Verordnung eine Wahlordnung für die Gründungskonvente aller Universitäten nach den Grundsätzen des gleichen, unmittelbaren, geheimen und persönlichen Verhältniswahlrechts zu erlassen.
+(7) Die Mitglieder und Ersatzmitglieder des Gründungskonvents sind folgendermaßen zu bestellen:
+- 1. Sieben Vertreterinnen und Vertreter der Universitätsprofessorinnen und Universitätsprofessoren sind von allen Universitätsprofessorinnen und Universitätsprofessoren (§ 97) zu wählen.
+- 2. Zwei Vertreterinnen und Vertreter der im § 94 Abs. 2 Z 2 genannten Gruppe sind von allen Universitätsdozentinnen und Universitätsdozenten (§ 122 Abs. 3) sowie den wissenschaftlichen und künstlerischen Mitarbeiterinnen und Mitarbeitern im Forschungs-, Kunst- und Lehrbetrieb zu wählen. Den Gewählten muss zumindest eine Person mit Lehrbefugnis (venia docendi) angehören.
+- 3. Eine Vertreterin oder ein Vertreter des allgemeinen Universitätspersonals ist von allen Angehörigen des allgemeinen Universitätspersonals zu wählen.
+- 4. Zwei Vertreterinnen und Vertreter der Studierenden sind durch die gesetzliche Vertretung der Studierenden zu entsenden.
+(8) Die oder der Vorsitzende des Dienststellenausschusses der Universitätslehrer sowie die oder der Vorsitzende des Dienststellenausschusses für die Bediensteten mit Ausnahme der Universitätslehrer, die oder der Vorsitzende des Arbeitskreises für Gleichbehandlungsfragen, die Bibliotheksdirektorin oder der Bibliotheksdirektor, die Universitätsdirektorin oder der Universitätsdirektor, die Leiterin oder der Leiter des zentralen Informatikdienstes sowie die oder der Vorsitzende der Hochschülerschaft an der betreffenden Universität gehören dem Gründungskonvent mit beratender Stimme an.
+(9) Der Gründungskonvent ist beschlussfähig, wenn wenigstens die Hälfte der stimmberechtigten Mitglieder persönlich anwesend oder durch ein Ersatzmitglied vertreten ist. Die Beschlüsse werden mit Stimmenmehrheit gefasst, sofern in diesem Bundesgesetz nicht anderes bestimmt ist.
+(10) Die im Zeitpunkt des In-Kraft-Tretens dieses Bundesgesetzes im Amt befindliche Rektorin oder der im Amt befindliche Rektor hat die Wahlen in den Gründungskonvent auszuschreiben, die konstituierende Sitzung bis längstens 30. November 2002 einzuberufen und bis zur Wahl der oder des Vorsitzenden zu leiten. Für den Gründungskonvent einer Medizinischen Universität kommt diese Aufgabe der Dekanin oder dem Dekan der Medizinischen Fakultät zu, deren Nachfolgeeinrichtung die Medizinische Universität ist.
+(11) Der Gründungskonvent hat die im § 121 vorgesehenen Maßnahmen zur Implementierung vorzubereiten und durchzuführen, soweit gesetzlich nicht ausdrücklich anderes bestimmt ist.
+(12) Die Funktion des Gründungskonvents endet mit Ablauf des 31. Dezember 2003.
+
+## § 121
+<!-- {"label":"§ 121","id":"NOR40034015","since":"2002-08-10"} -->
+
+**Implementierungsschritte**
+§ 121. (1) Die Bestimmungen des UOG 1993 und des KUOG sind an den Universitäten und an den Universitäten der Künste bis 31. Dezember 2003 anzuwenden.
+(2) Die zum Zeitpunkt des In-Kraft-Tretens dieses Bundesgesetzes im Amt befindlichen Rektorinnen und Rektoren, Vizerektorinnen und Vizerektoren üben ihr Amt bis zur Funktionsübernahme des Rektorats nach diesem Bundesgesetz aus.
+(3) Der Gründungskonvent hat die Größe des Senats gemäß § 25 Abs. 2 festzulegen, eine provisorische Satzung einschließlich einer Wahlordnung für den Senat zu beschließen und die erforderlichen weiteren Schritte der Überleitung zu veranlassen, soweit hiefür gesetzlich keine anderen Maßnahmen vorgesehen sind. Die Wahlordnung hat den Grundsätzen gemäß § 120 Abs. 6 zu entsprechen.
+(4) Der Gründungskonvent hat die Größe des Universitätsrats mit fünf, sieben oder neun Mitgliedern festzulegen und unverzüglich zwei, drei oder vier Mitglieder des Universitätsrats zu wählen. Kommt der Gründungskonvent einer Universität bis 31. Jänner 2003 dieser Aufgabe nicht nach, bestellt die Bundesministerin oder der Bundesminister auch die Mitglieder, die vom Gründungskonvent zu wählen gewesen wären.
+(5) Die Bundesregierung hat bis 28. Februar 2003 auf Antrag der Bundesministerin oder des Bundesministers nach Maßgabe des Abs. 4 zwei, drei oder vier Mitglieder für jeden Universitätsrat zu bestellen.
+(6) Der Universitätsrat hat sich unverzüglich zu konstituieren und längstens bis 31. März 2003 das weitere Mitglied (§ 21 Abs. 6 Z 3) zu wählen.
+(7) Der Gründungskonvent hat unverzüglich die Wahl der Rektorin oder des Rektors auszuschreiben und einen Vorschlag für die Wahl der Rektorin oder des Rektors zu erstellen. Die Wahl der Rektorin oder des Rektors durch den Universitätsrat hat bis spätestens 30. Juni 2003 zu erfolgen.
+(8) Die gewählten Rektorinnen oder Rektoren haben nach Anhörung des Gründungskonvents unverzüglich die Zahl der Vizerektorinnen und Vizerektoren sowie deren Beschäftigungsausmaß festzulegen und einen Wahlvorschlag vorzulegen. Die Wahl der Vizerektorinnen und Vizerektoren hat spätestens acht Wochen nach der Rektorswahl stattzufinden.
+(9) Die Mitglieder des Rektorats haben am 1. Oktober 2003 ihr Amt anzutreten.
+(10) Das Rektorat hat unverzüglich einen provisorischen Organisationsplan zu erlassen und die provisorischen Leiterinnen und Leiter der einzelnen Organisationseinheiten zu bestellen. Dieser provisorische Organisationsplan ist mit dem Tag des vollen Wirksamwerdens dieses Bundesgesetzes an der Universität in Kraft zu setzen.
+(11) Die Rektorin oder der Rektor hat unverzüglich die Wahlen für den Senat auszuschreiben und die Sitzung bis zur Wahl der oder des Vorsitzenden zu leiten. Die Wahlen zum Senat haben bis 31. Oktober 2003, die konstituierende Sitzung des Senats und die Wahl des Vorsitzenden bis 30. November 2003 stattzufinden.
+(12) Die Geschäftsordnung des Rektorats ist bis 31. Oktober 2003 kundzumachen.
+(13) Bis spätestens 31. Dezember 2003 ist dem Universitätsrat die endgültige Organisationsform der Universität (Organisationsplan) und dem Senat der Vorschlag für die Satzung zur Beschlussfassung vorzulegen.
+(14) Unverzüglich nach der Genehmigung des Organisationsplans sind die Leiterinnen und Leiter der Organisationseinheiten zu bestellen.
+(15) Die gemäß UOG 1993 errichteten Universitätskliniken und Klinischen Institute der Medizinischen Fakultäten bleiben bis zum Wirksamwerden eines neuen Organisationsplans der betreffenden Medizinischen Universität bestehen und die bestellten Leiterinnen und Leiter im Amt. Diese Einrichtungen gelten ab 1. Jänner 2004 als Organisationseinheiten des Klinischen Bereichs dieser Medizinischen Universität.
+(16) Die Universität hat der Bundesministerin oder dem Bundesminister jeweils bis zum 30. April 2005, 2006 und 2007 zusätzlich zum Rechnungsabschluss einen Tätigkeitsbericht vorzulegen, der sich auf das gesamte Leistungsspektrum der Universität zu beziehen hat.
+(17) Die Bundesministerin oder der Bundesminister hat im Einvernehmen mit der Bundesministerin oder dem Bundesminister für Finanzen bis spätestens Ende des Jahres 2005 den für die erste Leistungsvereinbarungsperiode zur Finanzierung der Universitäten zur Verfügung stehenden Gesamtbetrag festzusetzen und darüber das Einvernehmen gemäß § 45 des Bundeshaushaltsgesetzes herzustellen. Die Universität hat der Bundesministerin oder dem Bundesminister bis 30. April 2006 den Entwurf der ersten Leistungsvereinbarung für die Jahre 2007 bis 2009 vorzulegen.
+(18) Jede Universität hat bis zum Zeitpunkt des vollen Wirksamwerdens dieses Bundesgesetzes ein Bestandsverzeichnis zu erstellen. Dieses Verzeichnis hat das bisher der Universität gewidmete bewegliche und unbewegliche Vermögen, Verbindlichkeiten der Universität gegenüber Dritten, insbesondere aus Kreditaufnahmen, sowie alle Bankkonten inklusive der Wertpapierbestände und die Drittmittel der Institute (Kliniken) anzuführen. Diesem Verzeichnis ist auch eine Aufstellung des am Tag vor dem vollen Wirksamwerden dieses Bundesgesetzes an der Universität beschäftigten Personals beizufügen.
+(19) Die Bundesministerin oder der Bundesminister hat bis 30. September 2006 einen Bericht über die Nachwuchsförderung und die Entwicklung der Personalstruktur der Universitäten vorzulegen.
+(20) Der Gründungskonvent jeder Universität hat bis spätestens 31. Dezember 2002 eine Vertreterin oder einen Vertreter in den Dachverband der Universitäten zu entsenden. Die Funktionsperiode dieser Vertreterin oder dieses Vertreters endet mit der Entsendung einer neuen Vertreterin oder eines neuen Vertreters durch das Rektorat der betreffenden Universität (§ 108 Abs. 2).
+(21) Die Rektorin oder der Rektor der Universität Wien hat die konstituierende Sitzung des Dachverbandes der Universitäten (§ 108) einzuberufen und diese Sitzung bis zur Wahl der oder des Vorsitzenden zu leiten.
+(22) Erfolgen die zur Implementierung erforderlichen Schritte nicht rechtzeitig, können die notwendigen Maßnahmen ohne Setzung einer Nachfrist durch die Bundesministerin oder den Bundesminister im Wege der Ersatzvornahme vorgenommen werden.
+(23) Legt eine Universität den Entwurf einer ersten Leistungsvereinbarung der Bundesministerin
+oder dem Bundesminister nicht rechtzeitig vor, beträgt das Budget für das betreffende Jahr 98 vH des Budgets des Vorjahres.
+(24) Die Fakultätsvertretungen gemäß § 15 des Hochschülerschaftsgesetzes 1998 an den Medizinischen Fakultäten der Universitäten Wien, Graz und Innsbruck für die Studienrichtungen Medizin, Humanmedizin, Zahnmedizin und das Doktoratsstudium der medizinischen Wissenschaft üben bezüglich der Vollziehung der Bestimmungen des Universitätsgesetzes 2002 bis 31. Dezember 2003 auch die Funktion der Universitätsvertretungen der Studierenden gemäß § 13 des Hochschülerschaftsgesetzes 1998 an den Medizinischen Universitäten Wien, Graz und Innsbruck aus und gelten ab 1. Jänner 2004 als diese Universitätsvertretungen.
+(25) Die Bestimmungen dieses Bundesgesetzes werden an den Universitäten mit 1. Jänner 2004 voll wirksam.
+
+## § 122
+<!-- {"label":"§ 122","id":"NOR40034016","since":"2002-08-10"} -->
+
+**2. Abschnitt**
+**Organisation**
+**Überleitung der Universitätsangehörigen gemäß UOG 1993 und KUOG**
+§ 122. (1) Alle zum Zeitpunkt des In-Kraft-Tretens dieses Bundesgesetzes in einem Dienstverhältnis, Arbeitsverhältnis oder in einem sonstigen Rechtsverhältnis stehenden oder im Zeitraum zwischen dem In-Kraft-Treten und dem vollen Wirksamwerden dieses Bundesgesetzes neu in ein Dienst-, Arbeits- oder sonstiges Rechtsverhältnis aufgenommenen Universitätsangehörigen haben Rechte und Aufgaben nach Maßgabe dieses Bundesgesetzes.
+(2) Im Übrigen gilt Folgendes:
+- 1. Universitätsprofessorinnen und Universitätsprofessoren gemäß § 21 UOG 1993 oder § 22 KUOG gelten organisationsrechtlich als Universitätsprofessorinnen und Universitätsprofessoren gemäß § 97 dieses Bundesgesetzes;
+- 2. emeritierte Universitätsprofessorinnen und Universitätsprofessoren und Universitätsprofessorinnen oder Universitätsprofessoren im Ruhestand gemäß § 24 UOG 1993 oder § 25 KUOG gelten organisationsrechtlich als emeritierte Universitätsprofessorinnen und Universitätsprofessoren oder Universitätsprofessorinnen und Universitätsprofessoren im Ruhestand gemäß § 104 dieses Bundesgesetzes;
+- 3. Gastprofessorinnen und Gastprofessoren gemäß § 25 UOG 1993 oder § 26 KUOG gelten organisationsrechtlich als Universitätsprofessorinnen und Universitätsprofessoren gemäß § 97 dieses Bundesgesetzes;
+- 4. Universitätsdozentinnen und Universitätsdozenten gemäß § 27 Abs. 3 UOG 1993 oder § 28 Abs. 3 KUOG (Amtstitel: Außerordentliche Universitätsprofessorin oder Außerordentlicher Universitätsprofessor) gelten organisationsrechtlich als Universitätsdozentinnen und Universitätsdozenten gemäß § 94 Abs. 2 Z 2 dieses Bundesgesetzes;
+- 5. Universitätsassistentinnen und Universitätsassistenten gemäß § 29 UOG 1993 oder § 30 KUOG gelten organisationsrechtlich als wissenschaftliche und künstlerische Mitarbeiterinnen und Mitarbeiter im Forschungs-, Kunst- und Lehrbetrieb gemäß § 100 dieses Bundesgesetzes;
+- 6. Wissenschaftliche Mitarbeiterinnen und Mitarbeiter im Forschungs- und Lehrbetrieb gemäß § 32 UOG 1993 und Mitarbeiterinnen und Mitarbeiter im Kunst-, Forschungs- und Lehrbetrieb gemäß § 33 KUOG gelten, soweit sie nicht arbeitsrechtlich zur Gruppe der Wissenschaftlichen und Künstlerischen Mitarbeiterinnen und Mitarbeiter (in Ausbildung) gemäß § 6 des Bundesgesetzes über die Abgeltung von wissenschaftlichen und künstlerischen Tätigkeiten an Universitäten und Universitäten der Künste, BGBl. Nr. 463/1974, gehören, organisationsrechtlich als wissenschaftliche und künstlerische Mitarbeiterinnen und Mitarbeiter im Forschungs-, Kunst- und Lehrbetrieb gemäß § 100 dieses Bundesgesetzes;
+- 7. Studienassistentinnen und Studienassistenten gemäß § 34 UOG 1993 oder § 34 KUOG gelten organisationsrechtlich als wissenschaftliche und künstlerische Mitarbeiterinnen und Mitarbeiter im Forschungs-, Kunst- und Lehrbetrieb gemäß § 100 dieses Bundesgesetzes;
+- 8. Lehrbeauftragte gemäß § 30 UOG 1993 oder § 31 KUOG gelten organisationsrechtlich als wissenschaftliche und künstlerische Mitarbeiterinnen und Mitarbeiter im Forschungs-, Kunst- und Lehrbetrieb gemäß § 100 dieses Bundesgesetzes;
+- 9. die Wissenschaftlichen Mitarbeiterinnen und Mitarbeiter im Forschungs- und Lehrbetrieb gemäß § 19 Abs. 2 Z 2 UOG 1993 sind, soweit sie arbeitsrechtlich zur Gruppe der Wissenschaftlichen und Künstlerischen Mitarbeiterinnen und Mitarbeiter (in Ausbildung) gemäß § 6 des Bundesgesetzes über die Abgeltung von wissenschaftlichen und künstlerischen Tätigkeiten an Universitäten und Universitäten der Künste, BGBl. Nr. 463/1974, gehören, organisationsrechtlich den Forschungsstipendiatinnen und Forschungsstipendiaten gemäß § 96 dieses Bundesgesetzes gleichgestellt;
+- 10. die Mitarbeiterinnen und Mitarbeiter im Kunst-, Forschungs- und Lehrbetrieb gemäß § 20 Abs. 2 Z 2 KUOG sind, soweit sie arbeitsrechtlich zur Gruppe der Wissenschaftlichen und Künstlerischen Mitarbeiter (in Ausbildung) gemäß § 6 des Bundesgesetzes über die Abgeltung von wissenschaftlichen und künstlerischen Tätigkeiten an Universitäten und Universitäten der Künste, BGBl. Nr. 463/1974, gehören, organisationsrechtlich den Forschungsstipendiatinnen und Forschungsstipendiaten gemäß § 96 dieses Bundesgesetzes gleichgestellt;
+- 11. Ärztinnen und Ärzte in Ausbildung zur Fachärztin oder zum Facharzt gemäß § 33 Abs. 1 Z 3 UOG 1993 in Verbindung mit § 19 Abs. 2 Z 3 UOG 1993 oder gemäß § 33 Abs. 1 Z 1 UOG 1993 in Verbindung mit § 19 Abs. 2 Z 1 lit. f UOG 1993 (Universitätsassistenten) gelten organisationsrechtlich als Ärztinnen und Ärzte in Facharztausbildung gemäß § 94 Abs. 1 Z 3 dieses Bundesgesetzes;
+- 12. Ärztinnen und Ärzte gemäß § 33 Abs. 2 UOG 1993 gelten organisationsrechtlich als allgemeines Universitätspersonal gemäß § 101 dieses Bundesgesetzes;
+- 13. Allgemeine Universitätsbedienstete gemäß § 35 UOG 1993 oder gemäß § 35 KUOG gelten organisationsrechtlich als allgemeines Universitätspersonal gemäß § 101 dieses Bundesgesetzes;
+- 14. Universitätsdozentinnen und Universitätsdozenten gemäß § 27 UOG 1993 oder gemäß § 28 KUOG, die als solche in keinem Dienstverhältnis (§ 170 BDG 1979, § 55 Vertragsbedienstetengesetz 1948) stehen, gelten organisationsrechtlich als Privatdozentinnen und Privatdozenten gemäß § 102 dieses Bundesgesetzes;
+- 15. Honorarprofessorinnen und Honorarprofessoren gemäß § 26 UOG 1993 oder § 27 KUOG gelten organisationsrechtlich als Privatdozentinnen und Privatdozenten gemäß § 102 dieses Bundesgesetzes.
+(3) Universitätsdozentinnen und Universitätsdozenten (Amtstitel: Ao. Universitätsprofessorinnen und Universitätsprofessoren) gemäß Abs. 2 Z 4 bleibt das Recht gewahrt, die wissenschaftliche oder künstlerische Lehre in ihrem Fach an der Universität, die ihnen die Lehrbefugnis (venia docendi) verliehen hat, mittels der Einrichtungen der Universität frei auszuüben, die Einrichtungen dieser Universität für wissenschaftliche oder künstlerische Arbeiten zu benützen und wissenschaftliche oder künstlerische Arbeiten (§§ 81 bis 83, § 124) zu betreuen und zu beurteilen. Darüber hinaus haben sie das Recht, auf dem Gebiet ihrer Lehrbefugnis Lehrveranstaltungen auch an anderen Universitäten, zu deren Wirkungsbereich das Fachgebiet ihrer Lehrbefugnis gehört, anzukündigen und nach Maßgabe der räumlichen Möglichkeiten abzuhalten.
+(4) Die im Abs. 3 genannten Universitätsdozentinnen und Universitätsdozenten haben folgende Aufgaben verantwortlich wahrzunehmen:
+- 1. Forschungstätigkeit (Entwicklung und Erschließung der Künste);
+- 2. Durchführung von Lehrveranstaltungen, insbesondere der Pflichtlehrveranstaltungen, in Vertretung ihres Faches, nach Maßgabe des Bedarfs, unter Berücksichtigung der Studienvorschriften;
+- 3. Durchführung von Prüfungen;
+- 4. Betreuung von Studierenden;
+- 5. Heranbildung und Förderung des wissenschaftlichen oder künstlerischen Nachwuchses;
+- 6. Mitwirkung an Organisations-, Verwaltungs- und Managementaufgaben;
+- 7. Mitwirkung bei Evaluierungsmaßnahmen.
+(5) Auf Vorschlag der Mehrheit der Universitätsprofessorinnen und Universitätsprofessoren einer Organisationseinheit mit Forschungs- und Lehraufgaben oder Aufgaben der Entwicklung und Erschließung der Künste und der Lehre der Kunst können die im Abs. 3 genannten Universitätsdozentinnen und Universitätsdozenten vom Rektorat abweichend von § 20 Abs. 5 mit der Leitung dieser Organisationseinheit betraut werden.
+(6) Hinsichtlich der Wahl in Kollegialorgane gehören die in Abs. 3 genannten Universitätsdozentinnen und Universitätsdozenten zu der im § 94 Abs. 2 Z 2 genannten Gruppe.
+(7) Universitätsdozentinnen und Universitätsdozenten gemäß Abs. 2 Z 14 sowie Honorarprofessorinnen und Honorarprofessoren gemäß Abs. 2 Z 15 bleibt das Recht gewahrt, die wissenschaftliche oder künstlerische Lehre in ihrem Fach an der Universität, die ihnen die Lehrbefugnis verliehen hat, mittels der Einrichtungen der Universität frei auszuüben sowie wissenschaftliche oder künstlerische Arbeiten (§§ 81 bis 83, § 124) zu betreuen und zu beurteilen. Darüber hinaus haben sie das Recht, auf dem Gebiet ihrer Lehrbefugnis Lehrveranstaltungen auch an anderen Universitäten, zu deren Wirkungsbereich das Fachgebiet ihrer Lehrbefugnis gehört, anzukündigen und nach Maßgabe der räumlichen Möglichkeiten abzuhalten.
