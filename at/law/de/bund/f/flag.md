@@ -822,12 +822,9 @@ im Ausmaß von 125 v. H. der Beitragsgrundlage zu entrichten. Die Beitragsgrundl
 § 50i. § 8 Abs. 2 und 3, Abschnitt IIb, die §§ 39e, 46 sowie 51 Abs. 2 Z 4 in der Fassung des Bundesgesetzes BGBl. I Nr. 14/1997 treten mit 1. Jänner 1997 in Kraft.
 
 ## § 50j
-<!-- {"label":"§ 50j","id":"NOR12115384","since":"1998-01-09","amended_by":"BGBl. I Nr. 8/1998"} -->
+<!-- {"label":"§ 50j","id":"NOR12115435","since":"1998-01-15","amended_by":"BGBl. I Nr. 30/1998"} -->
 
-§ 50j. (1) § 2 Abs. 1 lit. i und § 6 Abs. 2 lit. h in der Fassung des Bundesgesetzes BGBl. I Nr. 8/1998 treten mit 1. Oktober 1996 in Kraft.
-(2) § 26 Abs. 1 und 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 8/1998 tritt mit 1. Mai 1996 in Kraft.
-(3) Die §§ 31 Abs. 1, 31a Abs. 1 bis 4 und 31d Abs. 2 und 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 8/1998 treten mit 1. Februar 1998 in Kraft.
-(4) § 39e Abs. 10 in der Fassung des Bundesgesetzes BGBl. I Nr. 8/1998 tritt mit 1. Jänner 1998 in Kraft.
+§ 50j. Die §§ 2 Abs. 1 lit. d, e, f sublit. aa und g sowie 6 Abs. 2 lit. b, c, e sublit. aa und f in der Fassung des Bundesgesetzes BGBl. I Nr. 30/1998 treten mit 1. Jänner 1998 in Kraft.
 
 ## § 51
 <!-- {"label":"§ 51","id":"NOR12113206","since":"1997-01-11","amended_by":"BGBl. I Nr. 14/1997"} -->
