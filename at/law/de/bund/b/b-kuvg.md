@@ -35,7 +35,7 @@ language_status: "official"
 - 8. die Mitglieder des Nationalrates, des Bundesrates und die von Österreich entsandten Mitglieder des Europäischen Parlaments;
 - 9. der Bundespräsident, die Mitglieder der Bundesregierung, die Staatssekretäre, der Präsident sowie der Vizepräsident des Rechnungshofes und die Mitglieder der Volksanwaltschaft;
   - 10. a) die Mitglieder der Landtage und der Landesregierungen, die Landesrechnungshofdirektoren und ihre Stellvertreter sowie
-  - b) die Bürgermeister und die übrigen Mitglieder der Gemeindevertretungen sowie die Ortsvorsteher (Ortsvertreter), sofern sie nicht Mitglieder der Gemeindevertretung sind;
+  - b) die Bürgermeister/Bürgermeisterinnen und die übrigen Mitglieder der Gemeindevertretungen sowie die Ortsvorsteher/-vorsteherinnen (Ortsvertreter/-vertreterinnen), sofern sie nicht Mitglieder der Gemeindevertretung sind sowie die Bezirksvorsteher/-vorsteherinnen und die Bezirksräte und Bezirksrätinnen;
 - 11. der Präsident, der Vizepräsident und die übrigen Mitglieder des Verfassungsgerichtshofes;
 - 12. Personen, die auf Grund einer der in Z. 8 bis 11 angeführten Funktionen einen Ruhe(Versorgungs)bezug, eine laufende Zuwendung oder nach landesgesetzlicher Regelung einen außerordentlichen Versorgungsgenuß beziehen, solange sie ihren Wohnsitz im Inland haben;
 - 13. die ehrenamtlich tätigen Bewährungshelfer im Sinne des Bewährungshilfegesetzes, BGBl. Nr. 146/1969, sowie die ehrenamtlich tätigen Sachwalter im Sinne des Vereinssachwalter- und Patientenanwaltsgesetzes, BGBl. Nr. 156/1990;
@@ -49,13 +49,19 @@ language_status: "official"
   - b) Bedienstete der Länder, Gemeindeverbände und Gemeinden,
     - aa) deren Dienstverhältnis auf einer dem Vertragsbedienstetengesetz 1948 gleichartigen landesgesetzlichen Regelung beruht und nach Ablauf des 31. Dezember 2000 begründet wird oder
     - bb) auf deren öffentlich-rechtliches Dienstverhältnis nach einer dem § 136b Abs. 4 BDG 1979 gleichartigen landesgesetzlichen Regelung die für Vertragsbedienstete geltenden besoldungs- und sozialversicherungsrechtlichen Vorschriften anzuwenden sind;
-- 18. Personen, die auf Grund eines Dienstverhältnisses gemäß Z 17 oder auf Grund einer Tätigkeit gemäß Z 19
+- 18. Personen, die auf Grund eines Dienstverhältnisses nach Z 17 oder Z 22, einer Tätigkeit nach Z 19 oder einem Arbeitsverhältnis nach Z 21
   - a) eine Pension nach dem Allgemeinen Sozialversicherungsgesetz (ASVG), BGBl. Nr. 189/1955, beziehen oder
   - b) Übergangsgeld gemäß § 306 ASVG beziehen, wenn die Pension gemäß § 86 Abs. 3 Z 2 letzter Satz ASVG nicht angefallen ist und sie nicht gemäß § 4 Abs. 1 Z 8 ASVG versichert sind,
 solange sie ihren Wohnsitz im Inland haben;
 - 19. Wissenschaftliche (Künstlerische) MitarbeiterInnen (in Ausbildung) nach § 6 des Bundesgesetzes über die Abgeltung von wissenschaftlichen und künstlerischen Tätigkeiten an Universitäten und Universitäten der Künste, BGBl. Nr. 463/1974;
-- 20. BezieherInnen von Kinderbetreuungsgeld nach dem Kinderbetreuungsgeldgesetz (KBGG), BGBl. I Nr. 103/2001, wenn nach § 28 KBGG die Versicherungsanstalt öffentlich Bediensteter zuständig ist.
-(2) Die Unfallversicherung erstreckt sich bei den in Abs. 1 Z 1 bis 5 und 17 genannten Personen auf ihr Dienstverhältnis zu den dort bezeichneten Dienstgebern, bei den in Abs. 1 Z. 6, 8 bis 11, 13, 15 und 19 bezeichneten Personen auf die Tätigkeiten, die sie auf Grund der dort bezeichneten Funktionen ausüben und bei den in Abs. 1 Z. 14 lit. a genannten Personen auf ihre Dienstleistung bei dem dort bezeichneten Betrieb.
+- 20. BezieherInnen von Kinderbetreuungsgeld nach dem Kinderbetreuungsgeldgesetz (KBGG), BGBl. I Nr. 103/2001, wenn nach § 28 KBGG die Versicherungsanstalt öffentlich Bediensteter zuständig ist;
+- 21. ArbeitnehmerInnen der Universitäten nach dem Universitätsgesetz 2002, BGBl. I Nr. 120/2002;
+- 22. Dienstnehmer und Dienstnehmerinnen der Versicherungsanstalt öffentlich Bediensteter, soweit sie nicht schon nach Z 5 versichert sind.
+(2) Die Unfallversicherung erstreckt sich bei Personen
+- 1. nach Abs. 1 Z 1 bis 5, 17 und 22 auf ihr Dienstverhältnis zu den dort bezeichneten Dienstgebern,
+- 2. nach Abs. 1 Z 6, 8 bis 11, 13, 15 und 19 auf die Tätigkeiten, die sie auf Grund der dort bezeichneten Funktionen ausüben,
+- 3. nach Abs. 1 Z 14 lit. a auf ihre Dienstleistung bei dem dort bezeichneten Betrieb und
+- 4. nach Abs. 1 Z 21 auf ihr Arbeitsverhältnis zur Universität.
 (3) Durch das Ruhen der in Abs. 1 Z 7, 14 lit. b und 18 angeführten Pensionsleistungen bzw. durch das Ruhen des Übergangsgeldes gemäß Abs. 1 Z 18 lit. b wird die Versicherung in der Krankenversicherung nicht berührt.
 (4) Der Wohnsitz in Grenzorten der benachbarten Staaten ist dem Wohnsitz im Inland gleichzuhalten. Als Grenzort gilt ein im Ausland gelegener Ort, wenn die Ortsgrenze von der österreichischen Staatsgrenze nicht mehr als zehn Kilometer in der Luftlinie entfernt ist.
 
@@ -67,7 +73,7 @@ solange sie ihren Wohnsitz im Inland haben;
 - 1. Personen, die auf Grund der Vorschriften
   - a) der §§ 472 und 473 des Allgemeinen Sozialversicherungsgesetzes, BGBl. Nr. 189/1955, bei der Versicherungsanstalt der österreichischen Eisenbahnen oder
   - b) der §§ 479a bis 479e des Allgemeinen Sozialversicherungsgesetzes bei der Betriebskrankenkasse der Wiener Verkehrsbetriebe in der Krankenversicherung pflichtversichert sind;
-- 2. Personen, denen im Erkrankungsfall Anspruch auf Leistungen zusteht, die den Leistungen der Krankenversicherung nach diesem Bundesgesetz mindestens gleichwertig sind, sofern dieser Anspruch auf einem der in § 1 bezeichneten Dienstverhältnisse, auf einer der dort bezeichneten Funktionen oder auf einem Anspruch auf eine Pensionsleistung der in § 1 Abs. 1 Z. 7 oder 12 bezeichneten Art beruht. Die Gleichwertigkeit ist als gegeben anzunehmen, wenn die Leistungsansprüche auf einer landesgesetzlichen Regelung über Krankenfürsorge beruhen. Andernfalls entscheidet das Bundesministerium für soziale Verwaltung über die Gleichwertigkeit, wobei die Gesamtansprüche mit Rücksicht auf den besonderen Personenkreis nach Billigkeit zu veranschlagen sind. Die Gleichwertigkeit ist jedenfalls gegeben, wenn die Leistungsansprüche gegenüber einer der im folgenden angeführten Krankenfürsorgeeinrichtungen bestehen:
+- 2. Personen, denen im Erkrankungsfall Anspruch auf Leistungen zusteht, die den Leistungen der Krankenversicherung nach diesem Bundesgesetz mindestens gleichwertig sind, sofern dieser Anspruch auf einem der in § 1 bezeichneten Dienstverhältnisse, auf einer der dort bezeichneten Funktionen oder auf einem Anspruch auf eine Pensionsleistung der in § 1 Abs. 1 Z 7, 12 oder 18 bezeichneten Art beruht. Die Gleichwertigkeit ist als gegeben anzunehmen, wenn die Leistungsansprüche auf einer landesgesetzlichen Regelung über Krankenfürsorge beruhen. Andernfalls entscheidet das Bundesministerium für soziale Verwaltung über die Gleichwertigkeit, wobei die Gesamtansprüche mit Rücksicht auf den besonderen Personenkreis nach Billigkeit zu veranschlagen sind. Die Gleichwertigkeit ist jedenfalls gegeben, wenn die Leistungsansprüche gegenüber einer der im folgenden angeführten Krankenfürsorgeeinrichtungen bestehen:
 Krankenfürsorgeanstalt der Bediensteten der Stadt Wien,
 Krankenfürsorge der Beamten der Stadtgemeinde Baden,
 Krankenfürsorge für die Beamten der Landeshauptstadt Linz,
@@ -115,7 +121,7 @@ Krankenfürsorgeeinrichtung der Beamten der Stadtgemeinde Hallein;
 
 **Beginn der Versicherung**
 § 5. (1) Die Versicherung beginnt, unabhängig von der Erstattung der Anmeldung,
-- 1. bei den in § 1 Abs. 1 Z 1 bis 4 und 17 genannten Versicherten, sofern sich nach Abs. 2 nichts anderes ergibt, mit dem Tag der Aufnahme in das Dienstverhältnis, bei den in § 1 Abs. 1 Z. 14 lit. a genannten Versicherten mit dem Tag der Zuweisung zur Dienstleistung bei dem dort bezeichneten Betrieb;
+- 1. bei den in § 1 Abs. 1 Z 1 bis 4, 17 und 22 genannten Versicherten, sofern sich nach Abs. 2 nichts anderes ergibt, mit dem Tag der Aufnahme in das Dienstverhältnis, bei den in § 1 Abs. 1 Z. 14 lit. a genannten Versicherten mit dem Tag der Zuweisung zur Dienstleistung bei dem dort bezeichneten Betrieb, bei den in § 1 Abs. 1 Z 21 genannten Versicherten mit dem Tag der Begründung des Arbeitsverhältnisses;
 - 2. bei den in § 1 Abs. 1 Z. 5 genannten Versicherten mit dem Tage des Eintrittes der Unkündbarkeit;
 - 3. bei den in § 1 Abs. 1 Z. 7, 12, 14 lit. b und 18 genannten Versicherten mit dem Tag des Entstehens des Anspruches auf die dort bezeichneten Pensionsleistungen bzw. auf Übergangsgeld;
 - 4. bei den in § 1 Abs. 1 Z 6, 8 bis 11, 13, 15, 16 und 19 genannten Versicherten mit dem Tag der Wirksamkeit der Bestellung;
@@ -129,7 +135,7 @@ Krankenfürsorgeeinrichtung der Beamten der Stadtgemeinde Hallein;
 
 **Ende der Versicherung**
 § 6. (1) Die Versicherung endet
-- 1. bei den in § 1 Abs. 1 Z 1 bis 5 und 17 genannten Versicherten mit dem Tag der Beendigung des die Versicherung begründenden Dienstverhältnisses, bei den in § 1 Abs. 1 Z. 14 lit. a genannten Versicherten mit dem Tag der Beendigung der die Versicherung begründenden Dienstleistung;
+- 1. bei den in § 1 Abs. 1 Z 1 bis 5, 17 und 22 genannten Versicherten mit dem Tag der Beendigung des die Versicherung begründenden Dienstverhältnisses, bei den in § 1 Abs. 1 Z. 14 lit. a genannten Versicherten mit dem Tag der Beendigung der die Versicherung begründenden Dienstleistung, bei den in § 1 Abs. 1 Z 21 genannten Versicherten mit dem Tag der Beendigung des die Versicherung begründenden Arbeitsverhältnisses;
 - 2. bei den in § 1 Abs. 1 Z. 7, 12, 14 lit. b und 18 genannten Versicherten mit dem Ablauf des Kalendermonates, für den letztmalig die dort bezeichneten Pensionsleistungen ausgezahlt werden bzw. das Übergangsgeld ausgezahlt wird;
 - 3. bei den in § 1 Abs. 1 Z 6, 8 bis 11, 13, 15, 16 und 19 genannten Versicherten, sofern im Abs. 3 nichts anderes bestimmt wird, mit dem Ende der die Versicherung begründenden Tätigkeit;
 - 4. bei den nach § 4 durch Verordnung einbezogenen Versicherten mit dem Tag der Beendigung des Dienstverhältnisses beziehungsweise mit dem Ablauf des Kalendermonates, für den letztmalig der Ruhe(Versorgungs)bezug ausgezahlt wird;
@@ -204,12 +210,12 @@ zu errichten, zu erwerben und zu betreiben oder sich an solchen Einrichtungen zu
 **Dienstgeber**
 § 13. (1) Als Dienstgeber im Sinne dieses Bundesgesetzes gilt
 - 1. bei den in § 1 Abs. 1 Z 1 und 17 genannten Versicherten die Körperschaft, die den Bediensteten angestellt hat;
-- 2. bei den in § 1 Abs. 1 Z. 2, 4 und 5 genannten Versicherten die Einrichtung, die mit dem Versicherten den Dienstvertrag abgeschlossen hat, bei den in § 1 Abs. 1 Z. 14 lit. a genannten Versicherten die Österreichische Salinen Aktiengesellschaft;
+- 2. bei den in § 1 Abs. 1 Z 2, 4, 5 und 22 genannten Versicherten die Einrichtung, die mit dem Versicherten den Dienstvertrag abgeschlossen hat, bei den in § 1 Abs. 1 Z. 14 lit. a genannten Versicherten die Österreichische Salinen Aktiengesellschaft;
 - 3. bei den in § 1 Abs. 1 Z. 3 genannten Versicherten der Bund;
 - 4. bei den in § 1 Abs. 1 Z. 7, 12 und 14 lit. b genannten Versicherten die Körperschaft beziehungsweise die Einrichtung, die die dort bezeichneten Pensionsleistungen gewährt;
 - 5. bei den nach § 4 durch Verordnung einbezogenen Versicherten die Einrichtung, die mit dem Versicherten den Dienstvertrag abgeschlossen hat, beziehungsweise die Einrichtung, die den Ruhe(Versorgungs)bezug gewährt, soweit es sich jedoch um einen Pensionsbestandteil gemäß § 19 Abs. 2 Z 2 handelt, der Versicherungsträger, der die Pension auszahlt;
 - 6. bei den im § 1 Abs. 1 Z 18 genannten Versicherten der die jeweilige Pension auszahlende Versicherungsträger;
-- 7. bei den in § 1 Abs. 1 Z 19 genannten Versicherten die Universität (Universität der Künste) der der (die) Versicherte angehört.
+- 7. bei den in § 1 Abs. 1 Z 19 und 21 genannten Versicherten die Universität (Universität der Künste) der der (die) Versicherte angehört.
 (2) Die Erfüllung der Pflichten des Dienstgebers obliegt
 - 1. bezüglich der in § 1 Abs. 1 Z 8, 9, 10 lit. a, 11, 15 und 16 genannten Versicherten dem Bund bzw. dem Land, dessen Landtag, Landesregierung oder Landes-(Stadt)Schulrat der Versicherte angehört;
 - 2. bezüglich der in § 1 Abs. 1 Z 10 lit. b genannten Versicherten der Gemeinde, deren Gemeindevertretung der Versicherte angehört bzw. in der er als Ortsvorsteher (Ortsvertreter) tätig ist;
@@ -220,7 +226,7 @@ zu errichten, zu erwerben und zu betreiben oder sich an solchen Einrichtungen zu
 <!-- {"label":"§ 14","id":"NOR40050206","since":"2004-01-01","amended_by":"BGBl. I Nr. 145/2003"} -->
 
 **Meldung über die Bezieher von Pensionsleistungen**
-§ 14. Die Dienstgeber (§ 13) haben die für den Beginn und das Ende der Krankenversicherung gemäß § 1 Abs. 1 Z. 7, 12, 14 lit. b und 18 maßgebenden Umstände sowie jede für diese Versicherung bedeutsame Änderung unverzüglich der Versicherungsanstalt bekanntzugeben.
+§ 14. Die Dienstgeber (§ 13) haben die für den Beginn und das Ende der Krankenversicherung gemäß § 1 Abs. 1 Z. 7, 12, 14 lit. b, 18 und 22 maßgebenden Umstände sowie jede für diese Versicherung bedeutsame Änderung unverzüglich der Versicherungsanstalt bekanntzugeben.
 
 ## § 15
 <!-- {"label":"§ 15","id":"NOR12095477","since":"1967-07-01"} -->
@@ -474,9 +480,9 @@ gemäß BGBl. II Nr. 289/2014 für 2015: 20,50 €)
 <!-- {"label":"§ 30a","id":"NOR40050212","since":"2004-01-01","amended_by":"BGBl. I Nr. 145/2003"} -->
 
 **Abschnitt VI**
-**Sonderbestimmungen über das Versicherungs-, Melde- und Beitragsrecht der Versicherten gemäß § 1 Abs. 1 Z 17 und 18 (Anm.: richtig: Z 17 bis 19)**
+**Sonderbestimmungen über das Versicherungs-, Melde- und Beitragsrecht der Versicherten nach § 1 Abs. 1 Z 17 bis 19, 21 und 22**
 **Anwendung von Bestimmungen der Abschnitte II, IV und V des Ersten Teiles des Allgemeinen Sozialversicherungsgesetzes**
-§ 30a. Unbeschadet der Geltung der Bestimmungen des Ersten Teiles für die gemäß § 1 Abs. 1 Z 17 bis 19 Versicherten sind für diesen Personenkreis folgende Bestimmungen des Allgemeinen Sozialversicherungsgesetzes anzuwenden:
+§ 30a. Unbeschadet der Geltung der Bestimmungen des Ersten Teiles für die gemäß § 1 Abs. 1 Z 17 bis 19, 21 und 22 Versicherten sind für diesen Personenkreis folgende Bestimmungen des Allgemeinen Sozialversicherungsgesetzes anzuwenden:
 Vorläufiger Beginn der Krankenversicherung für Pensionisten gemäß § 10 Abs. 7,
 Verlängerung bzw. Weiterbestand der Pflichtversicherung gemäß § 11 Abs. 2,
 Wirkung der An- und Abmeldung der Pflichtversicherten gemäß § 33 Abs. 1 zweiter Satz,
@@ -510,7 +516,7 @@ Vergütung für die Mitwirkung an fremden Aufgaben gemäß § 82.
 **Anfall der Leistungen**
 § 32. (1) Soweit nichts anderes bestimmt ist, fallen die sich aus den Leistungsansprüchen ergebenden Leistungen mit dem Entstehen des Anspruches (§ 31) an.
 (2) Nach dem Tode des Empfängers einer Versehrtenrente fallen Hinterbliebenenrenten mit dem Tag an, der auf den Tod des Rentenempfängers folgt.
-(3) Leistungen aus der Unfallversicherung fallen, wenn innerhalb von zwei Jahren nach Eintritt des Versicherungsfalles weder der Anspruch von Amts wegen festgestellt, noch ein Antrag auf Feststellung des Anspruches gestellt wurde, mit dem Tag der späteren Antragstellung bzw. mit dem Tag der Einleitung des Verfahrens an, das zur Feststellung des Anspruches führt. Wird eine Unfallsanzeige innerhalb von zwei Jahren nach Eintritt des Versicherungsfalles erstattet, so gilt der Zeitpunkt des Einlangens der Unfallsanzeige bei der Versicherungsanstalt als Tag der Einleitung des Verfahrens, wenn dem Versicherten zum Zeitpunkt der späteren Antragstellung oder Einleitung des Verfahrens noch ein Anspruch auf Rentenleistungen zusteht. Wird für ein doppelt verwaistes Kind ein Antrag auf Waisenrente nach einem Elternteil gestellt, so ist dieser Antrag rechtswirksam für den Anspruch auf Waisenrente bzw. Waisenpension nach beiden Elternteilen und gilt für alle Unfallversicherungsträger bzw. Pensionsversicherungsträger.
+(3) Leistungen aus der Unfallversicherung fallen, wenn innerhalb von zwei Jahren nach Eintritt des Versicherungsfalles weder der Anspruch von Amts wegen festgestellt, noch ein Antrag auf Feststellung des Anspruches gestellt wurde, mit dem Tag der späteren Antragstellung bzw. mit dem Tag der Einleitung des Verfahrens an, das zur Feststellung des Anspruches führt. Wird eine Unfallmeldung innerhalb von zwei Jahren nach Eintritt des Versicherungsfalles erstattet, so gilt der Zeitpunkt des Einlangens der Unfallmeldung bei der Versicherungsanstalt als Tag der Einleitung des Verfahrens, wenn dem Versicherten zum Zeitpunkt der späteren Antragstellung oder Einleitung des Verfahrens noch ein Anspruch auf Rentenleistungen zusteht. Wird für ein doppelt verwaistes Kind ein Antrag auf Waisenrente nach einem Elternteil gestellt, so ist dieser Antrag rechtswirksam für den Anspruch auf Waisenrente bzw. Waisenpension nach beiden Elternteilen und gilt für alle Unfallversicherungsträger bzw. Pensionsversicherungsträger.
 
 ## § 33
 <!-- {"label":"§ 33","id":"NOR12095503","since":"1967-07-01"} -->
@@ -610,7 +616,7 @@ Vergütung für die Mitwirkung an fremden Aufgaben gemäß § 82.
 - 1. vom Anspruchsberechtigten einem Versicherungsträger nach diesem oder einem anderen Bundesgesetz geschuldete fällige Beiträge (einschließlich Verzugszinsen, sonstiger Nebengebühren, Gerichts- und Justizverwaltungsgebühren), soweit das Recht auf Einforderung nicht verjährt ist;
 - 2. von Trägern der gesetzlichen Sozialversicherung zu Unrecht erbrachte, vom Anspruchsberechtigten rückzuerstattende Leistungen, soweit das Recht auf Rückforderung nicht verjährt ist;
 - 3. von Trägern der gesetzlichen Sozialversicherung gewährte Vorschüsse (§ 368 Abs. 2 des Allgemeinen Sozialversicherungsgesetzes).
-(2) Die Aufrechnung nach Abs. 1 Z. 1 ist nur bis zur Hälfte der zu erbringenden Geldleistung zulässig.
+(2) Die Aufrechnung nach Abs. 1 Z 1 ist nur bis zur Hälfte der zu erbringenden Geldleistung zulässig, wobei jedoch der anspruchsberechtigten Person ein Gesamteinkommen in der Höhe von 90% des jeweils in Betracht kommenden Richtsatzes nach § 293 ASVG verbleiben muss. Gesamteinkommen ist die zu erbringende Geldleistung zuzüglich eines aus übrigen Einkünften der leistungsberechtigten Person erwachsenden Nettoeinkommens (§ 292 ASVG) und der nach § 294 ASVG zu berücksichtigenden Beträge.
 (3) Ist im Zeitpunkt des Todes des Anspruchsberechtigten eine fällige Geldleistung noch nicht ausgezahlt, ist die Aufrechnung nach Abs. 1 Z. 1 ohne Begrenzung bis zur vollen Höhe der noch nicht ausgezahlten Geldleistung zulässig.
 
 ## § 45
@@ -872,7 +878,7 @@ Behandlung durch Personen, die gemäß § 7 des Bundesgesetzes über die Regelun
 - 1. die notwendigen Arzneien und
 - 2. die sonstigen Mittel, die zur Beseitigung oder Linderung der Krankheit oder zur Sicherung des Heilerfolges dienen.
 (2) Die Kosten der Heilmittel werden von der Versicherungsanstalt durch Abrechnung mit den Apotheken übernommen.
-(3) Für jedes auf einem Rezept verordnete und auf Rechnung des Versicherungsträgers bezogene Heilmittel ist, soweit im Folgenden nichts anderes bestimmt wird, eine Rezeptgebühr in der Höhe von 4,25 € zu zahlen. An die Stelle dieses Betrages tritt ab 1. Jänner eines jeden Jahres der unter Bedachtnahme auf § 108 Abs. 9 ASVG mit der jeweiligen Aufwertungszahl (§ 108a Abs. 1 ASVG) vervielfachte Betrag. Die Rezeptgebühr ist bei Abgabe des Heilmittels an die abgebende Stelle für Rechnung der Versicherungsanstalt zu zahlen.
+(3) Für jedes auf einem Rezept verordnete und auf Rechnung der Versicherungsanstalt bezogene Heilmittel ist, soweit im Folgenden nicht anderes bestimmt wird, eine Rezeptgebühr in der Höhe von 4,35 € zu zahlen. An die Stelle dieses Betrages tritt ab 1. Jänner eines jeden Jahres der unter Bedachtnahme auf § 108 Abs. 9 ASVG mit der jeweiligen Aufwertungszahl (§ 108a Abs. 1 ASVG) vervielfachte Betrag. Der vervielfachte Betrag ist auf fünf Cent zu runden. Der Hauptverband hat durch Richtlinien (§ 31 Abs. 5 Z 13a ASVG) für bestimmte Gruppen von Heilmitteln einen Abschlag von der Rezeptgebühr festzusetzen. Diese Richtlinien bedürfen der Genehmigung durch die Bundesministerin für Gesundheit und Frauen. Die Rezeptgebühr ist bei Abgabe des Heilmittels an die abgebende Stelle auf Rechnung der Versicherungsanstalt zu zahlen. Die Zahlung ist von dieser Stelle auf dem Rezept zu vermerken.
 (4) Bei anzeigepflichtigen übertragbaren Krankheiten darf eine Rezeptgebühr nicht eingehoben werden.
 (5) Die Versicherungsanstalt hat bei Vorliegen einer besonderen sozialen Schutzbedürftigkeit der Anspruchsberechtigten nach Maßgabe der Richtlinien des Hauptverbandes von der Einhebung der Rezeptgebühr abzusehen oder eine bereits entrichtete Rezeptgebühr rückzuerstatten.
 
@@ -1068,9 +1074,9 @@ notwendig sind und sich nicht aus der Benützung öffentlicher Verkehrsmittel in
 <!-- {"label":"§ 84","id":"NOR40050220","since":"2004-01-01","amended_by":"BGBl. I Nr. 145/2003"} -->
 
 **3. Unterabschnitt**
-**Sonderbestimmungen über das Leistungsrecht der Versicherten gemäß § 1 Abs. 1 Z 17 und 18 (Anm.: richtig: Z 17 bis 19)**
+**Sonderbestimmungen über das Leistungsrecht der Versicherten nach § 1 Abs. 1 Z 17 bis 19, 21 und 22**
 **Anwendung von Bestimmungen des Abschnittes VI des Ersten Teiles und des Zweiten Teiles des Allgemeinen Sozialversicherungsgesetzes**
-§ 84. Unbeschadet der Geltung der Bestimmungen des Zweiten Teiles für die gemäß § 1 Abs. 1 Z 17 bis 19 Versicherten sind für diesen Personenkreis folgende Bestimmungen des Allgemeinen Sozialversicherungsgesetzes anzuwenden:
+§ 84. Unbeschadet der Geltung der Bestimmungen des Zweiten Teiles für die gemäß § 1 Abs. 1 Z 17 bis 19, 21 und 22 Versicherten sind für diesen Personenkreis folgende Bestimmungen des Allgemeinen Sozialversicherungsgesetzes anzuwenden:
 Verwirkung des Leistungsanspruches gemäß § 88,
 Zusammentreffen eines Pensionsanspruches aus eigener Pensionsversicherung mit einem Anspruch auf Krankengeld gemäß § 90,
 Berücksichtigung von Erwerbseinkommen bei Leistungen gemäß § 91,
@@ -1482,7 +1488,7 @@ Die unter lit. c genannte Voraussetzung entfällt, wenn
 <!-- {"label":"§ 121","id":"NOR40050222","since":"2004-01-01","amended_by":"BGBl. I Nr. 145/2003"} -->
 
 **Ersatzanspruch des Trägers der Sozialhilfe**
-§ 121. (1) Unterstützt ein Träger der Sozialhilfe auf Grund einer gesetzlichen Verpflichtung einen Hilfsbedürftigen für eine Zeit, für die er einen Anspruch auf eine Versicherungsleistung nach diesem Bundesgesetz hat, so hat die Versicherungsanstalt dem Träger der Sozialhilfe die von diesem geleisteten Unterstützungen gemäß § 123 zu ersetzen, jedoch bei Geldleistungen nur bis zur Höhe der Versicherungsleistung, auf die der Unterstützte während dieser Zeit Anspruch hat; für Sachleistungen sind dem Träger der Sozialhilfe die erwachsenen Kosten so weit zu ersetzen, als der Versicherungsanstalt selbst Kosten für derartige Sachleistungen erwachsen wären.
+§ 121. (1) Unterstützt ein Träger der Sozialhilfe auf Grund einer gesetzlichen Verpflichtung bzw. eine Dienststelle des Bundes oder eines Landes auf Grund der Vereinbarung gemäß Art. 15a B-VG über die Grundversorgung für hilfs- und schutzbedürftige Fremde einen Hilfsbedürftigen für eine Zeit, für die er einen Anspruch auf eine Versicherungsleistung nach diesem Bundesgesetz hat, so hat die Versicherungsanstalt dem Träger der Sozialhilfe bzw. dem Bund oder Land die von diesem geleisteten Unterstützungen gemäß § 123 zu ersetzen, jedoch bei Geldleistungen nur bis zur Höhe der Versicherungsleistung, auf die der Unterstützte während dieser Zeit Anspruch hat; für Sachleistungen sind dem Träger der Sozialhilfe bzw. dem Bund oder Land die erwachsenen Kosten so weit zu ersetzen, als der Versicherungsanstalt selbst Kosten für derartige Sachleistungen erwachsen wären.
 (2) Der Ersatz nach Abs. 1 gebührt sowohl für Sachleistungen als auch für Geldleistungen, für letztere jedoch nur, wenn sie entweder während des Laufes des Verfahrens zur Feststellung der Versicherungsleistung oder bei nachgewiesener nicht rechtzeitiger Auszahlung einer bereits festgestellten Versicherungsleistung gewährt werden.
 (3) Wird ein Rentenberechtigter auf Kosten eines Trägers der Sozialhilfe in einem Alters(Siechen)heim oder Fürsorgeerziehungsheim, einer Trinkerheilstätte oder einer ähnlichen Einrichtung bzw. außerhalb einer dieser Einrichtungen im Rahmen eines Familienverbandes oder auf einer von einem Träger der öffentlichen Wohlfahrtspflege oder von einer kirchlichen oder anderen karitativen Vereinigung geführten Pflegestelle verpflegt, so geht für die Zeit dieser Pflege der Anspruch auf Rente bis zur Höhe der Verpflegskosten, höchstens jedoch bis zu 80 vH der Rente auf den Träger der Sozialhilfe über; das gleiche gilt in Fällen, in denen ein Rentenberechtigter auf Kosten eines Landes im Rahmen der Behindertenhilfe in einer der genannten Einrichtungen oder auf einer der genannten Pflegestellen untergebracht wird, mit der Maßgabe, daß der vom Anspruchsübergang erfaßte Teil der Rente auf das jeweilige Land übergeht. Hat der Rentenberechtigte auf Grund einer gesetzlichen Verpflichtung für den Unterhalt von Angehörigen zu sorgen, so sind ihm 50 v. H. der Rente für den ersten und je 10 v. H. für jeden weiteren unterhaltsberechtigten Angehörigen zu belassen. Der vom Anspruchsübergang erfaßte Betrag vermindert sich in dem Maß, als der dem unterhaltsberechtigten Angehörigen verbleibende Teil der Rente zuzüglich seines sonstigen Nettoeinkommens (§ 292 Abs. 3 des Allgemeinen Sozialversicherungsgesetzes) den jeweils geltenden Richtsatz gemäß § 293 Abs. 1 lit. a bb des Allgemeinen Sozialversicherungsgesetzes nicht erreicht. Die dem Rentenberechtigten für seine Angehörigen zu belassenden Beträge können von der Versicherungsanstalt unmittelbar an die Angehörigen ausgezahlt werden.
 (4) Abs. 3 ist in den Fällen, in denen ein Rentenberechtigter auf Kosten des Bundes in einer Anstalt für geistig abnorme Rechtsbrecher gemäß § 21 Abs. 1 des Strafgesetzbuches untergebracht ist, mit der Maßgabe sinngemäß anzuwenden, daß der vom Anspruchsübergang erfaßte Betrag dem Bund gebührt.
@@ -1946,7 +1952,7 @@ Für die Beurteilung der Bonität von Kreditinstituten können Mindest-Ratings d
 
 **ABSCHNITT VI**
 **Bedienstete**
-§ 159. Hinsichtlich der dienst-, besoldungs- und pensionsrechtlichen Verhältnisse der Bediensteten der Versicherungsanstalt öffentlich Bediensteter gelten die Bestimmungen des Abschnittes IX des Achten Teiles des ASVG mit der Maßgabe, dass der leitende Angestellte und der leitende Arzt der Versicherungsanstalt erst nach vorher eingeholter Zustimmung der Aufsichtsbehörde bestellt und entlassen werden dürfen.
+§ 159. Hinsichtlich der dienst-, besoldungs- und pensionsrechtlichen Verhältnisse der Bediensteten der Versicherungsanstalt öffentlich Bediensteter gelten die Bestimmungen des Abschnittes IX des Achten Teiles des ASVG mit der Maßgabe, dass § 460 Abs. 3a ASVG auf die Bestellung und dienstrechtliche Stellung des leitenden Angestellten und des leitenden Arztes der Versicherungsanstalt sowie ihrer ständigen Stellvertreter anzuwenden ist, dass der leitende Angestellte und der leitende Arzt der Versicherungsanstalt erst nach vorher eingeholter Zustimmung der Aufsichtsbehörde bestellt und entlassen werden dürfen sowie dass für den leitenden Angestellten und den leitenden Arzt der Versicherungsanstalt jeweils nur ein Stellvertreter bestellt werden darf.
 
 ## § 159a
 <!-- {"label":"§ 159a","id":"NOR40120577","since":"2002-04-20","amended_by":"BGBl. I Nr. 61/2010"} -->
@@ -2374,7 +2380,7 @@ Die Anwartschaft (Pension) darf das im § 132 Abs. 5 und den darauf beruhenden R
 
 **Schlussbestimmungen zum Bundesgesetz BGBl. I Nr. 4/2002 (29. Novelle)**
 § 203. (1) Die §§ 1 Abs. 1 Z 18 bis 20 und Abs. 2, 3 Z 4 und 5, 5 Abs. 1 Z 6, 6 Abs. 1 Z 5, 19 Abs. 1 Z 1 lit. g, 20b Abs. 2, 26 Abs. 1 Z 1 lit. e, 27a, 27b, 30a, 45 Abs. 5, 56 Abs. 2, 58 Abs. 1, 66 Abs. 4, 93 Abs. 1, 3b und 4, 119, 131 Abs. 4, 150 samt Überschrift, 151 Abs. 5, 159a, 159b, 159d Abs. 1 Z 1, 187 Abs. 2a, 193 Abs. 1 Z 2, 194 Abs. 2 und 201 in der Fassung des Bundesgesetzes BGBl. I Nr. 4/2002 treten mit 1. Jänner 2002 in Kraft.
-(2) Die im § 1 Abs. 1 Z 17 bezeichneten Personen sind bis zum Ablauf des 31. Dezember 2004 von der Kranken- und Unfallversicherung nach diesem Bundesgesetz ausgenommen, wenn das ihnen aus einem oder mehreren Dienstverhältnissen (Funktionen) im Kalendermonat gebührende Entgelt den im § 5 Abs. 2 Z 2 ASVG genannten Betrag nicht übersteigt.
+(2) Die im § 1 Abs. 1 Z 17, 21 und 22 bezeichneten Personen sind bis zum Ablauf des 31. Dezember 2004 von der Kranken- und Unfallversicherung nach diesem Bundesgesetz ausgenommen, wenn das ihnen aus einem oder mehreren Dienstverhältnissen (Funktionen) im Kalendermonat gebührende Entgelt den im § 5 Abs. 2 Z 2 ASVG genannten Betrag nicht übersteigt.
 (3) Als ausdrücklich verlangte Barzahlungen im Sinne des § 45 Abs. 5 erster Satz in der Fassung des Bundesgesetzes BGBl. I Nr. 4/2002 gelten auch Barzahlungen von Leistungen, die bereits vor dem 1. Jänner 2002 im Wege der Barzahlung erbracht wurden und nach diesem Zeitpunkt weiter zu erbringen sind.
 (4) Durch die Erstellung eines Psychotherapiekonzeptes nach § 597 Abs. 5 ASVG wird die Gültigkeit bereits bestehender Verträge über die Erbringung psychotherapeutischer Leistungen nicht berührt.
 
