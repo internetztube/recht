@@ -1098,6 +1098,16 @@ an Ersatzzeit als erworben. Ein Rest von weniger als 12 Kalendermonaten der Aus�
 § 319. (1) Ist die Einzelabrechnung der Ersatzansprüche zwischen Versicherungsträgern zugelassen, so sind diese Ersatzansprüche nach Maßgabe der Bestimmungen des Abs. 2 vom ersatzberechtigten Versicherungsträger geltend zu machen.
 (2) Der Ersatzanspruch ist ausgeschlossen, wenn er nicht spätestens sechs Monate nach Beendigung der Leistungen bei dem zum Ersatz Verpflichteten geltend gemacht wird. Hat der Ersatzberechtigte ohne sein Verschulden erst nach Ablauf dieser Zeit davon Kenntnis erhalten, daß die Voraussetzungen für einen Ersatzanspruch zutreffen, so kann er noch innerhalb von zwei Wochen nach dem Tage, an dem er diese Kenntnis erlangt hat, den Anspruch geltend machen.
 
+## § 319a
+<!-- {"label":"§ 319a","id":"NOR12093852","since":"1991-01-01","amended_by":"BGBl. Nr. 702/1991"} -->
+
+**Besonderer Pauschbetrag**
+§ 319a. (1) Die Ersatzansprüche im Verhältnis zwischen den Gebietskrankenkassen, Betriebskrankenkassen – ausgenommen die Betriebskrankenkasse der Wiener Verkehrsbetriebe – sowie der Versicherungsanstalt des österreichischen Bergbaues zu der Allgemeinen Unfallversicherungsanstalt werden durch die Zahlung eines jährlichen Pauschbetrages abgegolten; zwischen diesen Versicherungsträgern sind die Bestimmungen der §§ 315 bis 319 nicht anzuwenden.
+(2) Der Pauschbetrag wird für das Kalenderjahr 1975 mit 255,1 Millionen Schilling festgesetzt. An die Stelle dieses Betrages tritt für jedes folgende Kalenderjahr ein vom Hauptverband festgesetzter Betrag. Bei der Festsetzung des Pauschbetrages sind die Veränderungen der Aufwendungen der im Abs. 1 genannten Krankenversicherungsträger für die Leistungen aus dem Versicherungsfall der Krankheit und aus dem Versicherungsfall der Arbeitsunfähigkeit infolge Krankheit des vorangegangenen Jahres gegenüber dem zweitvorangegangenen Jahr zu berücksichtigen. Dabei sind die Aufwendungen für die Leistungen aus dem Versicherungsfall der Krankheit um die Überweisungen gemäß § 447f zu vermindern. Desgleichen ist auf die Aufwendungen für die Unfallversicherung der Teilversicherten gemäß § 8 Abs. 1 Z 3 lit. h und i sowie auf die Auswirkungen des Entgeltfortzahlungsgesetzes, BGBl. Nr. 399/1974, auf die Aufwendungen für Leistungen aus dem Versicherungsfall der Arbeitsunfähigkeit infolge Krankheit entsprechend Bedacht zu nehmen. Der Pauschbetrag ist in der Fachzeitschrift „Soziale Sicherheit“ zu verlautbaren.
+(Anm.: Abs. 3 und 4 aufgehoben durch BGBl. Nr. 775/1974)
+(5) Der Pauschbetrag ist monatlich im vorhinein mit einem Zwölftel dem Hauptverband zu überweisen; dieser hat die einlangenden Beträge nach einem Schlüssel unter Berücksichtigung der Zahl der Versicherten und der eingetretenen Arbeitsunfälle bei den im Abs. 1 genannten Krankenversicherungsträgern auf diese aufzuteilen.
+(6) Die Bestimmungen der Abs. 1 und 2 sind auf die Versicherungsanstalt der österreichischen Eisenbahnen, soweit diese Anstalt sowohl Träger der Krankenversicherung als auch Träger der Unfallversicherung ist, mit der Maßgabe entsprechend anzuwenden, daß der aus Mitteln der Unfallversicherung zu leistende jährliche Pauschbetrag für das Kalenderjahr 1975 10,7 Millionen Schilling zu betragen hat. Bei der Festsetzung des Pauschbetrages für die folgenden Kalenderjahre sind die Aufwendungen der von der Versicherungsanstalt durchgeführten Krankenversicherung zu berücksichtigen.
+
 ## § 320
 <!-- {"label":"§ 320","id":"NOR12093855","since":"1977-01-01","amended_by":"BGBl. Nr. 704/1976"} -->
 
@@ -2139,15 +2149,11 @@ in allen diesen Fällen jedoch mindestens mit dem 1,1667fachen dieser Rente;
 <!-- {"label":"Art. 3","id":"NOR12161115","since":"1991-01-01"} -->
 
 **Artikel III**
-**Schlußbestimmungen**
-**(Anm.: aus BGBl. Nr. 749/1988, zu BGBl. Nr. 189/1955)**
-(1) Für das Geschäftsjahr 1988 beträgt der Finanzierungsrahmen gemäß § 80 Abs. 2 lit. b des Allgemeinen Sozialversicherungsgesetzes in der Fassung des Art. I Z 3
-- 1. für die Pensionsversicherungsanstalt der Arbeiter und die Pensionsversicherungsanstalt der Angestellten je 12 Millionen Schilling;
-- 2. für die Versicherungsanstalt der österreichischen Eisenbahnen und die Versicherungsanstalt des österreichischen Bergbaues als Träger der Pensionsversicherung je 5 Millionen Schilling.
-(2) Soweit nach sozialversicherungsrechtlichen Vorschriften Einheitswerte land(forst)wirtschaftlicher Betriebe heranzuziehen sind, sind hiebei Änderungen dieser Einheitswerte anläßlich der Hauptfeststellung zum 1. Jänner 1988 für die Zeit vor dem 1. Jänner 1990 nicht zu berücksichtigen.
-(3) Dem Art. VI der 44. Novelle zum Allgemeinen Sozialversicherungsgesetz, BGBl. Nr. 609/1987, wird folgender Abs. 20 angefügt:
-„(20) § 23 Abs. 3 dritter Satz des Bauern-Sozialversicherungsgesetzes in der am 31. Dezember 1987 in Geltung gestandenen Fassung ist zur Bildung des Versicherungswertes im Rahmen der Ermittlung des Nettoeinkommens aus einem land(forst)wirtschaftlichen Betrieb gemäß § 292 Abs. 5 des Allgemeinen Sozialversicherungsgesetzes weiterhin anzuwenden, wenn diese Bestimmung bei Ansprüchen auf Ausgleichszulagen, die am 31. Dezember 1987 bereits festgestellt waren, für die Ermittlung des Nettoeinkommens herangezogen worden ist.“
-(4) Der Reservefonds gemäß § 64 des Arbeitslosenversicherungsgesetzes 1977 (AlVG), BGBl. Nr. 609, zuletzt geändert mit dem Bundesgesetz BGBl. Nr. 615/1987, hat unbeschadet des § 64 Abs. 4 AlVG im Jahre 1989 einmalig 22,7 vH des Aufwandes für Arbeitslosengeld, Notstandshilfe und Sondernotstandshilfe (ausgenommen den Aufwand für Vorschüsse gemäß § 23 AlVG) einschließlich der hierauf entfallenden Krankenversicherungsbeiträge für das Jahr 1989, abzüglich der Überweisung gemäß § 447g Abs. 3 lit. a des Allgemeinen Sozialversicherungsgesetzes an den Ausgleichsfonds der Träger der Pensionsversicherung zu überweisen. Als Vorschuß sind 600 Millionen Schilling am 20. April 1989 und 600 Millionen Schilling am 20. September 1989 an den Ausgleichsfonds zu überweisen. § 447g Abs. 3 lit. a des Allgemeinen Sozialversicherungsgesetzes wird hiedurch nicht berührt.
+**Stützbeträge aus dem Ausgleichsfonds der Krankenversicherungsträger**
+**(Anm.: Zu ASVG, BGBl. Nr. 189/1955)**
+(1) Die Gebietskrankenkassen, die Versicherungsanstalt des österreichischen Bergbaues und die Sozialversicherungsanstalt der gewerblichen Wirtschaft als Träger der Krankenversicherung erhalten aus der gesonderten Rücklage gemäß Abs. 3 für das Geschäftsjahr 1994 Stützbeträge im Ausmaß der Mittel dieser Rücklage zum 31. Dezember 1994.
+(2) Der jedem Träger der Krankenversicherung gemäß Abs. 1 gebührende Anteil an den Stützbeträgen richtet sich nach dem Verhältnis seiner Überweisungen gemäß § 447f des Allgemeinen Sozialversicherungsgesetzes an den Ausgleichsfonds für die Krankenanstaltenfinanzierung zur Gesamtüberweisung aller im Abs. 1 bezeichneten Träger der Krankenversicherung in den Jahren 1991 bis 1994. Der Stützbetrag ist bis Ende Oktober 1994 auf der Basis der Überweisungen in den Jahren 1991 bis 1993 zu bevorschussen, die endgültige Abrechnung ist bis Ende Oktober 1995 vorzunehmen.
+(3) Von der Zuführung der Mittel an die Rücklage gemäß § 447a Abs. 4 des Allgemeinen Sozialversicherungsgesetzes sind in den Geschäftsjahren 1992 bis 1994 jeweils drei Viertel einer gesonderten Rücklage zuzuführen. Diese Rücklage ist ausschließlich für die Stützbeträge gemäß Abs. 1 zu verwenden.
 
 ## Art. 4
 <!-- {"label":"Art. 4","id":"NOR12161083","since":"1988-01-01","amended_by":"BGBl. Nr. 609/1987"} -->
