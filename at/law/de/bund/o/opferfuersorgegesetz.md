@@ -355,6 +355,11 @@ Verfahrensbestimmungen.
 (5) Die bisher auf Grund des Gesetzes vom 17. Juli 1945, St. G. Bl. Nr. 90, erlassenen Bescheide und Amtsbescheinigungen und die auf Grund derselben erworbenen Rechtsansprüche behalten insoweit Wirksamkeit, als nicht das in Abs. (4) angeordnete Überprüfungsverfahren ihre Änderung notwendig macht.
 (6) Mit der Vollziehung dieses Bundesgesetzes ist der Bundesminister für soziale Verwaltung im Einvernehmen mit den beteiligten Bundesministern betraut.
 
+## § 19
+<!-- {"label":"§ 19","id":"NOR12106923","since":"1993-01-13","amended_by":"BGBl. Nr. 17/1993"} -->
+
+§ 19. Der Abs. 5 des § 11 und der Abs. 2 des § 11a in der Fassung des Bundesgesetzes BGBl. Nr. 17/1993 treten mit 1. Jänner 1993 in Kraft.
+
 ## Art. 1
 <!-- {"label":"Art. 1","id":"NOR12161947","since":"1947-09-02"} -->
 
