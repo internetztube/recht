@@ -90,12 +90,12 @@ Der Gemeindearzt antwortet unter Leistung eines Handschlages:
 (4) Vor Bildung, Änderung oder Auflösung von Gemeindeverbänden sind die Gemeinderäte der zu einem Gemeindeverband zusammenzuschließenden bzw. zusammengeschlossenen Gemeinden und, wenn hiebei eine Gemeinde einem Sanitätskreis angehört, die Gemeinderäte sämtlicher diesem Sanitätskreis angehörigen Gemeinden sowie die Ärztekammer für Burgenland zu hören.
 
 ## § 8
-<!-- {"label":"§ 8","id":"LBG12006092","since":"1972-01-01"} -->
+<!-- {"label":"§ 8","id":"LBG40010196","since":"1972-07-08","amended_by":"LGBl. Nr. 25/1972"} -->
 
 **§ 8**
 **Organe des Sanitätskreise**
 (1) Die Organe des Sanitätskreises sind der Sanitätsausschuß und der Obmann (Obmannstellvertreter) des Sanitätsausschusses.
-(2) Der Sanitätsausschuß faßt seine Bechlüsse in Sitzungen, die, soferne dieser nicht anderes bestimmt, in der Sitzgemeinde des Sanitätskreises (§ 7 Abs. 2) abzuhalten sind; er tritt hiezu nach Bedarf, mindestens aber einmal im Jahr zusammen.
+(2) Der Sanitätsausschuß faßt seine Beschlüsse in Sitzungen, die, soferne dieser nicht anderes bestimmt, in der Sitzgemeinde des Sanitätskreises (§ 7 Abs. 2) abzuhalten sind; er tritt hiezu nach Bedarf, mindestens aber einmal im Jahr zusammen.
 (3) Auf die Sitzungen und Beschlüsse des Sanitätsausschusses sind die Bestimmungen der §§ 36 bis 42 und 44 Abs. 1 bis 6 der Burgenländischen Gemeindeordnung, LGBl. Nr. 37/1965, sinngemäß anzuwenden; hiebei tritt an die Stelle des Gemeinderates der Sanitätsausschuß und an die Stelle des Bürgermeisters der Obmann des Sanitätsausschusses.
 
 ## § 9
@@ -483,7 +483,7 @@ jeweils einschließlich allfälliger Teuerungszulagen. Der Bemessung des Todesfa
 (6) Die Städte Eisenstadt und Rust haben ihrer im § 1 festgesetzten Verpflichtung binnen eines Jahres nach Inkrafttreten dieses Gesetzes zu entsprechen.
 
 ## § 46
-<!-- {"label":"§ 46","id":"LBG12001688","since":"1972-01-01"} -->
+<!-- {"label":"§ 46","id":"LBG40010214","since":"1972-07-08","amended_by":"LGBl. Nr. 25/1972"} -->
 
 **§ 46**
 **Außerordentlicher Pensionsbeitrag für Gemeindeärzte des Dienststandes**

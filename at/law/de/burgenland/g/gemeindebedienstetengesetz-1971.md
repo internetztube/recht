@@ -32,7 +32,7 @@ language_status: "official"
 Die Gemeinden und Gemeindeverbände (III. Teil) haben ihre in diesem Gesetz geregelten Aufgaben im eigenen Wirkungsbereich zu besorgen.
 
 ## § 3
-<!-- {"label":"§ 3","id":"LBG12001635","since":"1972-01-01"} -->
+<!-- {"label":"§ 3","id":"LBG40010124","since":"1972-07-08","amended_by":"LGBl. Nr. 25/1980"} -->
 
 **§ 3**
 **Anwendung anderer landesgesetzlicher Vorschriften**
@@ -271,7 +271,7 @@ Die Strafe der Entlassung kann nur dann verhängt werden, wenn sich in der Diszi
 Neben dem nach Maßgabe des § 22 zu ersetzenden Aufwand haben die Gemeinden (Gemeindeverbände) den übrigen zur Erfüllung ihrer Aufgaben erforderlichen Aufwand, soweit gesetzlich nicht anderes bestimmt wird, selbst zu tragen.
 
 ## § 25
-<!-- {"label":"§ 25","id":"LBG12007376","since":"1972-01-01"} -->
+<!-- {"label":"§ 25","id":"LBG40010174","since":"1972-07-08","amended_by":"LGBl. Nr. 25/1972"} -->
 
 **6. Abschnitt**
 **Behörden und deren Wirkungsbereich**
@@ -290,7 +290,7 @@ Neben dem nach Maßgabe des § 22 zu ersetzenden Aufwand haben die Gemeinden (Ge
 - 9. Versetzung in den Ruhestand gemäß §§ 75 Abs. 1, 79 Abs. 1 und 80 Abs. 2 der Dienstpragmatik.
 (3) Hinsichtlich der Gemeindebeamten der Gemeindeverbände übt die dem Bürgermeister zugewiesenen Zuständigkeiten der Obmann des Gemeindeverbandsausschusses und die dem Gemeinderat zugewiesenen Zuständigkeiten der Gemeindeverbandsausschuß aus.
 (4) Der Instanzenzug gegen Bescheide des Obmannes des Gemeindeverbandsausschusses in Angelegenheiten des eigenen Wirkungsbereiches (§ 2) geht an den Gemeindeverbandsausschuß. Der Gemeindeverbandsausschuß übt auch die in den verfahrensrechtlichen Bestimmungen vorgesehenen oberbehördlichen Befugnisse aus.
-(5) Die Erlassung von Teuerungszulagenverordnungen zur Anpassung der Monatsbezüge an geänderte Lebenshaltungskosten auf Grund des Gehaltsgesetzes 1956 (§ 88 Abs. 1) und des Pensionsgesetzes 1965, BGBl. Nr. 340 (§ 41 Abs. 4), die Erlassung von Verordnungen über die Zuerkennung von Dienstzulagen auf Grund des Gehaltsgesetzes 1956 (§ 30) sowie die Erlassung von Veordnungen über die Mindestsätze für die Bemessung der Ergänzungszulage nach dem Pensionsgesetz 1965 (§ 26 Abs. 5) obliegt der Landesregierung.
+(5) Die Erlassung von Teuerungszulagenverordnungen zur Anpassung der Monatsbezüge an geänderte Lebenshaltungskosten auf Grund des Gehaltsgesetzes 1956 (§ 88 Abs. 1) und des Pensionsgesetzes 1965, BGBl. Nr. 340 (§ 41 Abs. 4), die Erlassung von Verordnungen über die Zuerkennung von Dienstzulagen auf Grund des Gehaltsgesetzes 1956 (§ 30) sowie die Erlassung von Verordnungen über die Mindestsätze für die Bemessung der Ergänzungszulage nach dem Pensionsgesetz 1965 (§ 26 Abs. 5) obliegt der Landesregierung.
 
 ## § 26
 <!-- {"label":"§ 26","id":"LBG12006048","since":"1972-01-01"} -->
