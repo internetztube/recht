@@ -648,7 +648,7 @@ Abschnitt VIII
 § 33a. Soweit in diesem Bundesgesetz auf Bestimmungen anderer Bundesgesetze verwiesen wird, sind diese in ihrer jeweils geltenden Fassung anzuwenden.
 
 ## § 34
-<!-- {"label":"§ 34","id":"NOR40029966","since":"2002-04-27","amended_by":"BGBl. I Nr. 68/2002"} -->
+<!-- {"label":"§ 34","id":"NOR40033787","since":"2002-08-14","amended_by":"BGBl. I Nr. 126/2002"} -->
 
 **Wirksamkeitsbeginn**
 § 34. (1) § 32 Abs. 1 tritt mit 1. August 1990, die übrigen Bestimmungen (Anm.: in der Fassung des Bundesgesetzes BGBl. Nr. 450/1990) treten mit 1. Oktober 1990 in Kraft.
@@ -673,6 +673,7 @@ Abschnitt VIII
 (20) Die §§ 4b Abs. 1 Z 9, 11 Abs. 2, 18 Abs. 13 Z 2, 26 Abs. 1 und 4, 28 Abs. 1 Z 2 lit. c und f und 28b in der Fassung des Bundesgesetzes BGBl. I Nr. 120/1999 treten mit 1. Jänner 2000 in Kraft und sind auf Sachverhalte anzuwenden, die sich nach dem 31. Dezember 1999 ereignen.
 (21) § 28 Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 136/2001 tritt mit 1. Jänner 2002 in Kraft.
 (22) Die §§ 3 Abs. 5, 14c, 26 Abs. 1 bis 4a, 27 Abs. 1, 2, 4 und 5 samt Überschrift, 27a, 28 Abs. 1, 28a Abs. 1 bis 4, 28b Abs. 1, 3 und 4, 30 Abs. 1, 30a, 32 Abs. 4 und 5 sowie § 35 in der Fassung des Bundesgesetzes BGBl. I Nr. 68/2002 treten mit 1. Juli 2002 in Kraft.
+(23) Die §§ 1 Abs. 2 lit. a, l und m und Abs. 5, 2 Abs. 5 bis 9, 3 Abs. 1, 2, 4 und 8, 4 Abs. 3 und 5 bis 8, 4b, 5, 7 Abs. 3 und 5, 11 Abs. 1 und 6, 12, 12a Abs. 3, 13, 13a, 13b, 14, 14a Abs. 1 Z 3 und 4, 15, 15a, 17, 18, 19 Abs. 10, 24, 26 Abs. 5, 27a Abs. 3, 28 Abs. 1, 32 Abs. 6 bis 8, 33b, und 35 Z 5 sowie die Abschnittsbezeichnungen IIa, IIb, IIc und IIIa in der Fassung des Bundesgesetzes BGBl. I Nr. 126/2002 treten mit 1. Jänner 2003 in Kraft und sind auf Sachverhalte anzuwenden, die sich nach dem 31. Dezember 2002 ereignen.
 ---------------------------------------------------------------------
 *1) Die Kundmachung des Abkommens und seines Inkrafttretens wird zu einem späteren Zeitpunkt erfolgen.
 
