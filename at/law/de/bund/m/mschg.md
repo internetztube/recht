@@ -36,11 +36,12 @@ language_status: "official"
 (BGBl. Nr. 342/1978, Art. I Z 2)
 
 ## § 2a
-<!-- {"label":"§ 2a","id":"NOR12110924","since":"1995-07-01","amended_by":"BGBl. Nr. 434/1995"} -->
+<!-- {"label":"§ 2a","id":"NOR40022381","since":"2001-08-01","amended_by":"BGBl. I Nr. 98/2001"} -->
 
-**Abschnitt II**
-**Allgemeine Bestimmungen**
-**Ermittlung, Beurteilung und Verhütung von Gefahren, Pflichten des Dienstgebers**
+Abschnitt II
+Allgemeine Bestimmungen
+Ermittlung, Beurteilung und Verhütung von Gefahren, Pflichten des
+Dienstgebers
 § 2a. (1) Der Dienstgeber hat bei der Beschäftigung von Dienstnehmerinnen über die nach dem ArbeitnehmerInnenschutzgesetz - ASchG, BGBl. Nr. 450/1994, vorgesehenen Pflichten hinaus für Arbeitsplätze, an denen Frauen beschäftigt werden, die Gefahren für die Sicherheit und Gesundheit von werdenden und stillenden Müttern und ihre Auswirkungen auf die Schwangerschaft oder das Stillen zu ermitteln und zu beurteilen.
 (2) Bei dieser Ermittlung und Beurteilung sind insbesondere Art, Ausmaß und Dauer der Einwirkung auf und Belastung für werdende bzw. stillende Mütter durch
 - 1. Stöße, Erschütterungen oder Bewegungen;
@@ -50,12 +51,13 @@ language_status: "official"
 - 5. extreme Kälte und Hitze;
 - 6. Bewegungen und Körperhaltungen, geistige und körperliche Ermüdung und sonstige mit der Tätigkeit der Dienstnehmerin verbundene körperliche Belastung;
 - 7. biologische Stoffe im Sinne des § 40 Abs. 4 7 2 bis 4 ASchG, soweit bekannt ist, daß diese Stoffe oder die im Falle einer durch sie hervorgerufenen Schädigung anzuwendenden therapeutischen Maßnahmen die Gesundheit der werdenden Mutter oder des werdenden Kindes gefährden;
-- 8. gesundheitsgefährdende Arbeitsstoffe und
+- 8. gesundheitsgefährdende Arbeitsstoffe;
 - 9. folgende Verfahren:
   - a) Herstellung von Auramin;
   - b) Arbeiten, bei denen die Dienstnehmerin polyzyklischen aromatischen Kohlenwasserstoffen ausgesetzt ist, die im Steinkohlenruß, Steinkohlenteer, Steinkohlenpech, Steinkohlenrauch oder Steinkohlenstaub vorhanden sind;
   - c) Arbeiten, bei denen die Dienstnehmerin Staub, Rauch oder Nebel beim Rösten oder bei der elektrolytischen Raffination von Nickelmatte ausgesetzt ist und
-  - d) Starke-Säure-Verfahren bei der Herstellung von Isopropylalkohol
+  - d) Starke-Säure-Verfahren bei der Herstellung von Isopropylalkohol;
+- 10. Bergbauarbeiten unter Tage
 zu berücksichtigen.
 (3) Die Ermittlung und Beurteilung der Gefahren ist den sich ändernden Gegebenheiten anzupassen. Eine Überprüfung und erforderlichenfalls eine Anpassung hat insbesondere
 - 1. bei Einführung neuer Arbeitsmittel, Arbeitsstoffe oder Arbeitsverfahren,
@@ -86,7 +88,7 @@ Beschäftigungsverbote für werdende Mütter
 (8) Ist die werdende Mutter durch notwendige schwangerschaftsbedingte Vorsorgeuntersuchungen, insbesondere solche nach der Mutter-Kind-Paß-Verordnung, BGBl. II Nr. 24/1997, die außerhalb der Arbeitszeit nicht möglich oder nicht zumutbar sind, an der Dienstleistung verhindert, hat sie Anspruch auf Fortzahlung des Entgelts.
 
 ## § 4
-<!-- {"label":"§ 4","id":"NOR12110927","since":"1995-07-01","amended_by":"BGBl. Nr. 434/1995"} -->
+<!-- {"label":"§ 4","id":"NOR40022382","since":"2001-08-01","amended_by":"BGBl. I Nr. 98/2001"} -->
 
 § 4. (1) Werdende Mütter dürfen keinesfalls mit schweren körperlichen Arbeiten oder mit Arbeiten oder in Arbeitsverfahren beschäftigt werden, die nach der Art des Arbeitsvorganges oder der verwendeten Arbeitsstoffe oder -geräte für ihren Organismus oder für das werdende Kind schädlich sind.
 (2) Als Arbeiten im Sinne des Abs. 1 sind insbesondere anzusehen:
@@ -100,7 +102,8 @@ Beschäftigungsverbote für werdende Mütter
 - 8. das Schälen von Holz mit Handmessern;
 - 9. Akkordarbeiten, akkordähnliche Arbeiten, Fließarbeiten mit vorgeschriebenem Arbeitstempo, leistungsbezogene Prämienarbeiten und sonstige Arbeiten, bei denen durch gesteigertes Arbeitstempo ein höheres Entgelt erzielt werden kann, wie beispielsweise Arbeiten, für die Entgelt gebührt, das auf Arbeits(Persönlichkeits)bewertungsverfahren, statistischen Verfahren, Datenerfassungsverfahren, Kleinstzeitverfahren oder ähnlichen Entgeltfindungsmethoden beruht, wenn die damit verbundene durchschnittliche Arbeitsleistung die Kräfte der werdenden Mutter übersteigt. Nach Ablauf der 20. Schwangerschaftswoche sind Akkordarbeiten, akkordähnliche Arbeiten, leistungsbezogene Prämienarbeiten sowie Fließarbeiten mit vorgeschriebenem Arbeitstempo jedenfalls untersagt; Arbeiten, für die Entgelt gebührt, das auf Arbeits(Persönlichkeits)bewertungsverfahren, statistischen Verfahren, Datenerfassungsverfahren, Kleinstzeitverfahren oder ähnlichen Entgeltfindungsmethoden beruht, können im Einzelfall vom zuständigen Arbeitsinspektorat untersagt werden;
 - 10. Arbeiten, die von werdenden Müttern ständig im Sitzen verrichtet werden müssen, es sei denn, daß ihnen Gelegenheit zu kurzen Unterbrechungen ihrer Arbeit gegeben wird;
-- 11. Arbeiten mit biologischen Stoffen im Sinne des § 40 Abs. 4 Z 2 bis 4 ASchG, soweit bekannt ist, daß diese Stoffe oder die im Falle einer durch sie hervorgerufenen Schädigung anzuwendenden therapeutischen Maßnahmen die Gesundheit der werdenden Mutter oder des werdenden Kindes gefährden.
+- 11. Arbeiten mit biologischen Stoffen im Sinne des § 40 Abs. 4 Z 2 bis 4 ASchG, soweit bekannt ist, daß diese Stoffe oder die im Falle einer durch sie hervorgerufenen Schädigung anzuwendenden therapeutischen Maßnahmen die Gesundheit der werdenden Mutter oder des werdenden Kindes gefährden;
+- 12. Bergbauarbeiten unter Tage.
 (3) Werdende Mütter dürfen nicht mit Arbeiten beschäftigt werden, bei denen sie mit Rücksicht auf ihre Schwangerschaft besonderen Unfallsgefahren ausgesetzt sind.
 (4) Im Zweifelsfall entscheidet das Arbeitsinspektorat, ob eine Arbeit unter ein Verbot gemäß den Abs. 1 bis 3 fällt.
 (5) Werdende Mütter dürfen mit Arbeiten,
@@ -111,21 +114,21 @@ nicht beschäftigt werden, wenn das Arbeitsinspektorat auf Antrag der Dienstnehm
 (6) Werdende Mütter, die selbst nicht rauchen, dürfen, soweit es die Art des Betriebes gestattet, nicht an Arbeitsplätzen beschäftigt werden, bei denen sie der Einwirkung von Tabakrauch ausgesetzt werden. Wenn eine räumliche Trennung nicht möglich ist, hat der Dienstgeber durch geeignete Maßnahmen dafür Sorge zu tragen, daß andere Dienstnehmer, die im selben Raum wie die werdende Mutter beschäftigt sind, diese nicht der Einwirkung von Tabakrauch aussetzen.
 
 ## § 4a
-<!-- {"label":"§ 4a","id":"NOR12110928","since":"1995-07-01","amended_by":"BGBl. Nr. 434/1995"} -->
+<!-- {"label":"§ 4a","id":"NOR40022383","since":"2001-08-01","amended_by":"BGBl. I Nr. 98/2001"} -->
 
 Beschäftigungsverbote für stillende Mütter
 § 4a. (1) Stillende Mütter haben bei Wiederantritt des Dienstes dem Dienstgeber Mitteilung zu machen, daß sie stillen und auf Verlangen des Dienstgebers eine Bestätigung eines Arztes oder einer Mutterberatungsstelle vorzulegen.
-(2) Stillende Mütter dürfen keinesfalls mit Arbeiten oder Arbeitsverfahren gemäß § 4 Abs. 2 Z 1, 3, 4 und 9 beschäftigt werden.
+(2) Stillende Mütter dürfen keinesfalls mit Arbeiten oder Arbeitsverfahren gemäß § 4 Abs. 2 Z 1, 3, 4, 9 und 12 beschäftigt werden.
 (3) Im Zweifelsfall entscheidet das Arbeitsinspektorat, ob eine Arbeit unter ein Verbot gemäß Abs. 2 fällt.
 (4) Die Dienstnehmerin hat dem Dienstgeber mitzuteilen, wenn sie nicht mehr stillt.
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR12110929","since":"1995-07-01","amended_by":"BGBl. Nr. 434/1995"} -->
+<!-- {"label":"§ 5","id":"NOR40022384","since":"2001-08-01","amended_by":"BGBl. I Nr. 98/2001"} -->
 
 Beschäftigungsverbote nach der Entbindung
 § 5. (1) Dienstnehmerinnen dürfen bis zum Ablauf von acht Wochen nach ihrer Entbindung nicht beschäftigt werden. Bei Frühgeburten, Mehrlingsgeburten oder Kaiserschnittentbindungen beträgt diese Frist mindestens zwölf Wochen. Ist eine Verkürzung der Achtwochenfrist (§ 3 Abs. 1) vor der Entbindung eingetreten, so verlängert sich die Schutzfrist nach der Entbindung im Ausmaß dieser Verkürzung, höchstens jedoch auf 16 Wochen.
 (2) Dienstnehmerinnen dürfen nach ihrer Entbindung über die in Abs. 1 festgelegten Fristen hinaus zu Arbeiten nicht zugelassen werden, solange sie arbeitsunfähig sind. Die Dienstnehmerinnen sind verpflichtet, ihre Arbeitsunfähigkeit ohne Verzug dem Dienstgeber anzuzeigen und auf Verlangen des Dienstgebers eine ärztliche Bestätigung über die voraussichtliche Dauer der Arbeitsunfähigkeit vorzulegen. Kommt eine Dienstnehmerin diesen Verpflichtungen nicht nach, so verliert sie für die Dauer der Säumnis den Anspruch auf das Entgelt.
-(3) Dienstnehmerinnen dürfen bis zum Ablauf von zwölf Wochen nach ihrer Entbindung nicht mit den im § 4 Abs. 2 Z 1, 2, 3, 4, 8 und 9 genannten Arbeiten beschäftigt werden.
+(3) Dienstnehmerinnen dürfen bis zum Ablauf von zwölf Wochen nach ihrer Entbindung nicht mit den im § 4 Abs. 2 Z 1, 2, 3, 4, 8, 9 und 12 genannten Arbeiten beschäftigt werden.
 (4) Über die Bestimmungen der Abs. 1 bis 3 hinaus kann die gemäß § 36 zuständige Verwaltungsbehörde für eine Dienstnehmerin, die nach dem Zeugnis eines Arbeitsinspektionsarztes oder eines Amtsarztes in den ersten Monaten nach ihrer Entbindung nicht voll leistungsfähig ist, dem Dienstgeber die zum Schutz der Gesundheit der Dienstnehmerin notwendigen Maßnahmen auftragen.
 (5) (Anm.: aufgehoben durch BGBl. Nr. 434/1995)
 
@@ -488,12 +491,11 @@ Sonderbestimmungen für Heimarbeiterinnen
 (3) Zeugnisse gemäß § 3 Abs. 3, Bestätigungen gemäß den §§ 4a Abs. 1, 15e Abs. 4, 15g Abs. 8 sowie Amtshandlungen gemäß § 3 Abs. 3 und § 31 Abs. 2 letzter Satz sind von Stempelgebühren und Bundesverwaltungsabgaben befreit.
 
 ## § 36
-<!-- {"label":"§ 36","id":"NOR12110944","since":"1995-07-01","amended_by":"BGBl. Nr. 434/1995"} -->
+<!-- {"label":"§ 36","id":"NOR40022385","since":"2001-08-01","amended_by":"BGBl. I Nr. 98/2001"} -->
 
 § 36. Zuständige Verwaltungsbehörde im Sinne des § 5 Abs. 4 und § 9 Abs. 3 und 4 ist
 - 1. für die dem Arbeitsinspektionsgesetz 1993 unterliegenden Betriebe und für Privathaushalte die Bezirksverwaltungsbehörde;
-- 2. für Betriebe, die der bergbehördlichen Aufsicht unterstehen, die Berghauptmannschaft und
-- 3. für Betriebe, die dem Bundesgesetz über die Verkehrs-Arbeitsinspektion unterliegen, die gemäß § 22 des genannten Bundesgesetzes zuständige Behörde.
+- 2. für Betriebe, die dem Bundesgesetz über die Verkehrs-Arbeitsinspektion unterliegen, die gemäß § 22 des genannten Bundesgesetzes zuständige Behörde.
 
 ## § 37
 <!-- {"label":"§ 37","id":"NOR12110945","since":"1995-07-01","amended_by":"BGBl. Nr. 434/1995"} -->
@@ -528,7 +530,7 @@ Sonderbestimmungen für Heimarbeiterinnen
 § 38c. In Arbeitsstätten, die vor Inkrafttreten dieses Bundesgesetzes errichtet wurden und die über keine Ruhemöglichkeiten im Sinne des § 8a verfügen, sind solche Ruhemöglichkeiten bis spätestens 1. Jänner 1996 herzustellen.
 
 ## § 39
-<!-- {"label":"§ 39","id":"NOR12110949","since":"1995-07-01","amended_by":"BGBl. Nr. 434/1995"} -->
+<!-- {"label":"§ 39","id":"NOR40022387","since":"2001-08-01","amended_by":"BGBl. I Nr. 98/2001"} -->
 
 **Inkrafttreten und Vollziehung**
 § 39. (1) Mit der Vollziehung dieses Bundesgesetzes sind betraut:
@@ -537,9 +539,8 @@ Sonderbestimmungen für Heimarbeiterinnen
 - 3. für Dienstverhältnisse der Lehrer und Erzieher für die in Art. 14a Abs. 2 lit. a bis d B-VG genannten Einrichtungen der Bundesminister für Land- und Forstwirtschaft im Einvernehmen mit dem Bundeskanzler; soweit finanzielle Angelegenheiten betroffen sind, ist im Einvernehmen mit dem Bundesminister für Finanzen vorzugehen;
 - 4. für sonstige Dienstverhältnisse:
   - a) soweit es sich um Arbeitnehmer in Betrieben, die in den Wirkungsbereich der Arbeitsinspektion fallen, handelt, der Bundesminister für soziale Verwaltung;
-  - b) soweit es sich um Arbeitnehmer in Betrieben handelt, die der bergbehördlichen Aufsicht unterliegen, der Bundesminister für Handel, Gewerbe und Industrie im Einvernehmen mit dem Bundesminister für soziale Verwaltung;
-  - c) soweit es sich um Arbeitnehmer in Betrieben handelt, die in den Wirkungsbereich der Verkehrs-Arbeitsinspektion fallen, der Bundesminister für Verkehr im Einvernehmen mit dem Bundesminister für soziale Verwaltung;
-  - d) im übrigen der Bundesminister für soziale Verwaltung.
+  - b) soweit es sich um Arbeitnehmer in Betrieben handelt, die in den Wirkungsbereich der Verkehrs-Arbeitsinspektion fallen, der Bundesminister für Verkehr im Einvernehmen mit dem Bundesminister für soziale Verwaltung;
+  - c) im übrigen der Bundesminister für soziale Verwaltung.
 (2) Für Dienstverhältnisse der Lehrer für öffentliche Pflichtschulen (Art. 14 Abs. 2 B-VG) sowie der Lehrer für öffentliche land- und forstwirtschaftliche Berufs- und Fachschulen und der Erzieher für öffentliche Schülerheime, die ausschließlich oder vorwiegend für Schüler der öffentlichen land- und forstwirtschaftlichen Berufs- und Fachschulen bestimmt sind (Art. 14a Abs. 3 B-VG), obliegt die Vollziehung dieses Bundesgesetzes, soweit nicht die Erlassung von Durchführungsverordnungen dem Bund vorbehalten ist, den Ländern.
 (3) Verordnungen auf Grund dieses Bundesgesetzes sind für die Dienstverhältnisse der Lehrer für öffentliche Pflichtschulen (Art. 14 Abs. 2 B-VG) vom Bundesminister für Unterricht und Kunst im Einvernehmen mit dem Bundeskanzler, für die Dienstverhältnisse der Lehrer für öffentliche land- und forstwirtschaftliche Berufs- und Fachschulen und der Erzieher für öffentliche Schülerheime, die ausschließlich oder vorwiegend für Schüler der öffentlichen land- und forstwirtschaftlichen Berufs- und Fachschulen bestimmt sind (Art. 14a Abs. 3 B-VG), vom Bundesminister für Land- und Forstwirtschaft im Einvernehmen mit dem Bundeskanzler zu erlassen; soweit finanzielle Angelegenheiten betroffen sind, ist im Einvernehmen mit dem Bundesminister für Finanzen vorzugehen.
 (4) Mit der Wahrnehmung der dem Bund gemäß Art. 14 Abs. 8 B-VG zustehenden Rechte ist der Bundesminister für Unterricht und Kunst im Einvernehmen mit dem Bundeskanzler betraut. Mit der Wahrnehmung der dem Bund gemäß Art. 14a Abs. 6 B-VG zustehenden Rechte ist für die im Art. 14a Abs. 3 lit. b B-VG genannten Personen der Bundesminister für Land- und Forstwirtschaft betraut.
