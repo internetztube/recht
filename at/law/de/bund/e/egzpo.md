@@ -204,6 +204,12 @@ Die nach dem bürgerlichen Rechte einer Partei, die von der Gewährleistung Gebr
 **Artikel XXXII.**
 Die Bestimmungen der Civilprocessordnung über Rechtsanwälte und deren Stellvertreter sind sinngemäß auch auf die Finanzprocuraturen anzuwenden.
 
+## Art. 33
+<!-- {"label":"Art. 33","id":"NOR12020107","since":"1973-12-01"} -->
+
+**Artikel XXXIII.**
+(Anm.: aufgehoben durch Art. I BGBl. Nr. 569/1973)
+
 ## Art. 35
 <!-- {"label":"Art. 35","id":"NOR12020109","since":"1895-09-23"} -->
 
