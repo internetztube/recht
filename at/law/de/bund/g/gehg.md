@@ -30,6 +30,15 @@ Bezüge
 (2) Der Monatsbezug besteht aus dem Gehalt und allfälligen Zulagen (Dienstalterszulagen, Dienstzulagen, Verwaltungsdienstzulage, Verwendungszulage, Pflegedienstzulage, Pflegedienst-Chargenzulage, Ergänzungszulagen, Exekutivdienstzulage, Heeresdienstzulage, Omnibuslenkerzulage, Erzieherzulage, Wachdienstzulage, Truppendienstzulage, Truppenverwendungszulage, Haushaltszulage, Teuerungszulagen).
 (3) Außer den Monatsbezügen gebührt dem Beamten für jedes Kalendervierteljahr eine Sonderzahlung in der Höhe von 50 vH des Monatsbezuges, der ihm für den Monat der Auszahlung zusteht. Steht ein Beamter während des Kalendervierteljahres, für das die Sonderzahlung gebührt, nicht ununterbrochen im Genuß des vollen Monatsbezuges, so gebührt ihm als Sonderzahlung nur der entsprechende Teil. Als Monat der Auszahlung gilt bei Ausscheiden aus dem Dienststand jedenfalls der Monat des Ausscheidens aus dem Dienststand.
 
+## § 7
+<!-- {"label":"§ 7","id":"NOR12097668","since":"1976-01-01","amended_by":"BGBl. Nr. 396/1975"} -->
+
+Auszahlung
+§ 7. (1) Der Monatsbezug ist am Ersten jedes Monates oder, wenn der Monatserste kein Arbeitstag ist, am vorhergehenden Arbeitstag im vorhinein auszuzahlen; eine vorzeitige Auszahlung ist zulässig, wenn sie aus organisatorischen Gründen, die mit der Durchführung der Auszahlung im Zusammenhang stehen, notwendig ist und überdies das Bundesministerium für Finanzen zugestimmt hat.
+(2) Die für das erste Kalendervierteljahr gebührende Sonderzahlung ist am 1. März, die für das zweite Kalendervierteljahr gebührende Sonderzahlung am 1. Juni, die für das dritte Kalendervierteljahr gebührende Sonderzahlung am 1. September und die für das vierte Kalendervierteljahr gebührende Sonderzahlung am 1. Dezember auszuzahlen. Sind diese Tage keine Arbeitstage, so ist die Sonderzahlung am vorhergehenden Arbeitstag auszuzahlen. Scheidet ein Beamter vor Ablauf eines Kalendervierteljahres aus dem Dienstverhältnis aus, so ist die Sonderzahlung binnen einem Monat nach Beendigung des Dienstverhältnisses auszuzahlen. Wird ein Beamter in den Ruhestand versetzt, so ist eine ihm allenfalls für die Zeit des Dienststandes noch gebührende Sonderzahlung (§ 3 Abs. 3 zweiter Satz) zusammen mit der nächsten ihm als Beamten des Ruhestandes gebührenden Sonderzahlung auszuzahlen.
+(3) Ist der sich nach Durchführung der der auszahlenden Stelle obliegenden Abzüge ergebende Betrag nicht durch 10 g teilbar, so sind Restbeträge bis einschließlich 5 g zu vernachlässigen und Restbeträge von mehr als 5 g als volle 10 g auszuzahlen.
+(4) Der Beamte ist verpflichtet, für die Möglichkeit vorzusorgen, daß die ihm gebührenden Geldleistungen unbar auf ein Konto überwiesen werden können. Die Überweisung hat so zu erfolgen, daß der Monatsbezug und die Sonderzahlungen spätestens an den in den Abs. 1 und 2 angeführten Auszahlungstagen zur Verfügung stehen.
+
 ## § 13a
 <!-- {"label":"§ 13a","id":"NOR12095213","since":"1966-07-13","amended_by":"BGBl. Nr. 109/1966"} -->
 
