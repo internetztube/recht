@@ -13,10 +13,10 @@ language_status: "official"
 # Studienstandortverordnung Technische Universität Graz
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR40018191","since":"2001-06-01"} -->
+<!-- {"label":"§ 1","id":"NOR40019278","since":"2001-09-01","amended_by":"BGBl. II Nr. 260/2001"} -->
 
 §1. An der Technischen Universität Graz werden eingerichtet:
-An der Fakultät für Bauingenieurwesen:
+(1) An der Fakultät für Bauingenieurwesen:
 ____________________________________________________________________
 Studien- Art Studiendauer akademischer
 richtung des Studiums in Semestern Grad
@@ -39,6 +39,52 @@ jeweils “Dipl.-
 Ing.” oder
 “DI”.
 ____________________________________________________________________
+(2) An der Fakultät für Elektrotechnik und Informationstechnik:
+Studienrichtung
+___________________________________________________________________
+Studienrichtung Art des Studiendauer akademischer
+Studiums in Semestern Grad
+____________________________________________________________________
+Telematik Bakkalaureats- 6 “Bakkalaurea der
+(gemeinsam mit studium technischen
+der Technisch- Telematik Wissenschaften”
+Naturwissen- bzw.
+schaftlichen “Bakkalaureus
+Fakultät) der technischen
+Wissenschaften”,
+abgekürzt jeweils
+“Bakk. techn.”
+__________________________________________________
+Magisterstudium 4 “Diplom-Ingenieurin”
+Telematik bzw.
+“Diplom-Ingenieur”
+abgekürzt jeweils
+“Dipl.-Ing.” oder
+“DI”
+____________________________________________________________________
+(3) An der Technisch-Naturwissenschaftlichen Fakultät:
+Studienrichtung
+___________________________________________________________________
+Studienrichtung Art des Studiendauer akademischer
+Studiums in Semestern Grad
+____________________________________________________________________
+Telematik Bakkalaureats- 6 “Bakkalaurea der
+(gemeinsam studium technischen
+mit der Fakultät Telematik Wissenschaften”
+für Elektrotechnik bzw.
+und “Bakkalaureus
+Informationstechnik) der technischen
+Wissenschaften”,
+abgekürzt jeweils
+“Bakk. techn.”
+__________________________________________________
+Magisterstudium 4 “Diplom-Ingenieurin”
+Telematik bzw.
+“Diplom-Ingenieur”
+abgekürzt jeweils
+“Dipl.-Ing.” oder
+“DI”
+___________________________________________________________________
 
 ## § 2
 <!-- {"label":"§ 2","id":"NOR40018192","since":"2001-06-01"} -->
