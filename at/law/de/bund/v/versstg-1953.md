@@ -36,7 +36,7 @@ language_status: "official"
 (2) Wird auf die Prämie ein Gewinnanteil verrechnet und nur der Unterschied zwischen Prämie und Gewinnanteil an den Versicherer gezahlt, so ist dieser Unterschiedsbetrag Versicherungsentgelt. Als Gewinnanteil gilt auch die Rückvergütung eines Teiles der Prämie für schadenfreien Verlauf (Bonus).
 
 ## § 4
-<!-- {"label":"§ 4","id":"NOR12051691","since":"1992-07-31","amended_by":"BGBl. Nr. 449/1992"} -->
+<!-- {"label":"§ 4","id":"NOR12052201","since":"1993-01-13","amended_by":"BGBl. Nr. 13/1993"} -->
 
 **§ 4. Ausnahmen von der Besteuerung.**
 (1) Von der Besteuerung ausgenommen ist die Zahlung des Versicherungsentgeltes
@@ -49,7 +49,8 @@ language_status: "official"
 - 5. für eine Versicherung von Vieh bei einem kleinen Viehversicherungsverein;
 - 6. für Feuerversicherungen durch bäuerliche Brandschadenunterstützungsvereine, die vorwiegend die Gewährung von Sachleistungen zum Gegenstand haben;
 - 7. für eine Rückversicherung;
-- 8. für Versicherungen, die die Kammern der gewerblichen Wirtschaft und sonstige Kammern der selbständig Erwerbstätigen für die gesetzlich oder kollektivvertraglich geregelten Abfertigungsansprüche der Dienstnehmer ihrer Mitglieder eingehen, soweit die Kammern hinsichtlich dieser Abfertigungsansprüche gegenüber ihren Mitgliedern selbst Versicherer sind.
+- 8. für Versicherungen, die die Kammern der gewerblichen Wirtschaft und sonstige Kammern der selbständig Erwerbstätigen für die gesetzlich oder kollektivvertraglich geregelten Abfertigungsansprüche der Dienstnehmer ihrer Mitglieder eingehen, soweit die Kammern hinsichtlich dieser Abfertigungsansprüche gegenüber ihren Mitgliedern selbst Versicherer sind;
+- 9. für eine Versicherung, die das Risiko der ordnungsgemäßen Erfüllung von Rechtsgeschäften durch ausländische Vertragspartner betreffend Verträge über die Lieferung oder die Herstellung von Gütern oder die Erbringung von Leistungen durch Exportunternehmen an ausländische Vertragspartner deckt.
 (2) Von der Besteuerung ausgenommen ist ferner die Zahlung des Versicherungsentgeltes unmittelbar an einen ausländischen Versicherer durch eine in Österreich beglaubigte diplomatische oder konsularische Vertretung oder durch die Mitglieder oder das sonstige Personal dieser Vertretung, sofern diese Personen Angehörige des Entsendestaates sind und entweder der inländischen Gerichtsbarkeit nicht unterliegen oder als Berufsbeamte außerhalb ihres Amtes in Österreich keine Erwerbstätigkeit ausüben. Die Steuer wird jedoch erhoben, wenn das Versicherungsentgelt an einen inländischen Bevollmächtigten des ausländischen Versicherers gezahlt wird.
 (3) Von der Steuer gemäß § 6 Abs. 3 sind ausgenommen:
 - 1. Kraftfahrzeuge, die für eine Gebietskörperschaft zugelassen und zur Verwendung im Bereich des öffentlichen Sicherheitsdienstes bestimmt sind;
@@ -153,11 +154,15 @@ H. des Versicherungsentgeltes,
 Versicherungsscheine, die von inländischen oder von den zum Geschäftsbetrieb im Inlande zugelassenen ausländischen Versicherern ausgestellt werden, unterliegen nicht der im Gebührengesetz in seiner jeweils geltenden Fassung für Versicherungsscheine festgesetzten Gebühr.
 
 ## § 12
-<!-- {"label":"§ 12","id":"NOR12051696","since":"1992-07-31","amended_by":"BGBl. Nr. 449/1992"} -->
+<!-- {"label":"§ 12","id":"NOR12052205","since":"1993-01-13","amended_by":"BGBl. Nr. 13/1993"} -->
 
-§ 12. Vollziehung und Aufhebung bisher geltender Rechtsvorschriften.
+§ 12. Vollziehung und Aufhebung bisher geltender Rechtsvorschriften
 (1) Mit der Vollziehung dieses Bundesgesetzes ist der Bundesminister für Finanzen, im Falle des § 6 Abs. 5 im Einvernehmen mit dem Bundesminister für wirtschaftliche Angelegenheiten betraut.
 (2) Mit dem Inkrafttreten dieses Bundesgesetzes tritt das Versicherungsteuergesetz vom 9. Juli 1937, Deutsches RGBl. I S. 793, in der Fassung der Verordnung zur Änderung des Versicherungsteuergesetzes vom 31. August 1944, Deutsches RGBl. I S. 208, der Verkehrsteuernovelle 1948, BGBl. Nr. 57/1948, und der Versicherungsteuernovelle 1952, BGBl. Nr. 109/1952, außer Kraft.
+(3) § 4 Abs. 1 Z 9 in der Fassung des Bundesgesetzes BGBl. Nr. 13/1993 ist auf alle Zahlungen von Versicherungsentgelten anzuwenden, die nach dem 31. Dezember 1992 fällig werden.
+(4) Die §§ 1, 6 Abs. 4 und 5, 7 Abs. 1 bis 3, 8 Abs. 6 und 12 Abs. 1 in der Fassung des Bundesgesetzes BGBl. Nr. 13/1993 treten gleichzeitig mit dem Inkrafttreten des Abkommens über den Europäischen Wirtschaftsraum *1) in Kraft.
+---------------------------------------------------------------------
+*1) Die Kundmachung des Abkommens und seines Inkrafttretens wird zu einem späteren Zeitpunkt erfolgen.
 
 ## Art. 1
 <!-- {"label":"Art. 1","id":"NOR12160658","since":"1992-07-31"} -->
