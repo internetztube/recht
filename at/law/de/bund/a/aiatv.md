@@ -104,7 +104,8 @@ Wahrnehmung des Arbeitnehmerschutzes nach dem Heimarbeitsgesetz 1960
 - 3. Aufsichtsbezirk vertreten lassen.
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR12106864","since":"1993-04-01"} -->
+<!-- {"label":"§ 5","id":"NOR12109979","since":"1995-10-21","amended_by":"BGBl. Nr. 693/1995"} -->
 
 **Inkrafttreten**
-§ 5. Diese Verordnung tritt mit 1. April 1993 in Kraft.
+§ 5. (1) Diese Verordnung tritt mit 1. April 1993 in Kraft.
+(2) Die Ausführungen in § 1 zum 4. und 5. Aufsichtsbezirk in der Fassung BGBl. Nr. 693/1995 treten mit 1. Jänner 1996 in Kraft.
