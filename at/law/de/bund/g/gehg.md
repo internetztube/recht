@@ -132,3 +132,56 @@ ABSCHNITT X
 <!-- {"label":"§ 96","id":"NOR12094270","since":"1956-02-01"} -->
 
 § 96. Sofern in diesem Bundesgesetz nichts anderes bestimmt ist, ist mit seiner Vollziehung jedes Bundesministerium, und zwar insoweit betraut, als es oberste Dienstbehörde ist.
+
+## Art. 2
+<!-- {"label":"Art. 2","id":"NOR12161226","since":"1969-03-01"} -->
+
+Artikel II
+(Anm.: Zu § 12 des Gehaltsgesetzes 1956, BGBl. Nr. 54)
+(1) Für Beamte des Dienststandes, die vor dem 1. März 1969 in ein Dienstverhältnis zu einer inländischen Gebietskörperschaft aufgenommen wurden, sind bei Anwendung der Bestimmungen des § 12 des Gehaltsgesetzes 1956 zusätzlich zu den im § 12 Abs. 2 des Gehaltsgesetzes 1956 angeführten Zeiten folgende, nach der Vollendung des 18. Lebensjahres liegende Zeiten gemäß § 12 Abs. 1 des Gehaltsgesetzes 1956 zur Gänze für die Stichtagsfestsetzung zu berücksichtigen:
+- 1. die in einem durch Dienstordnung geregelten Dienstverhältnis zu den Österreichischen Bundes(Staats)bahnen in einer Beschäftigung mit mehr als der Hälfte des für Vollbeschäftigte vorgeschriebenen Ausmaßes zurückgelegte Zeit, soweit sich nicht bei Anwendung des § 12 Abs. 6 des Gehaltsgesetzes 1956 in der Fassung des Art. I eine Kürzung ergibt. Das gleiche gilt für die bei einer Landes- oder Privatbahn in einem durch eine gleichartige Dienstordnung geregelten Dienstverhältnis zurückgelegte Zeit, die aus Anlaß der Übernahme in ein durch Dienstordnung geregeltes Dienstverhältnis zu den Österreichischen Bundes(Staats)bahnen für die Vorrückung angerechnet oder berücksichtigt worden ist;
+- 2. die Zeit, in der der Beamte auf Grund des Kriegsopferversorgungsgesetzes 1957, BGBl. Nr. 152, oder des Opferfürsorgegesetzes, BGBl. Nr. 183/1947, Anspruch auf eine Beschädigtenrente oder Opferrente entsprechend einer Minderung der Erwerbsfähigkeit von mindestens 90 vH oder auf Grund des Wehrmachtsfürsorge- oder -versorgungsgesetzes vom 26. August 1938, deutsches RGBl. I S 1077, Anspruch auf Rente für Arbeitsverwendungsunfähige gehabt hat;
+- 3. die Zeit, die den Beamten nach den Bestimmungen des Beamtenüberleitungsgesetzes, StGBl. Nr. 134/1945, für die Vorrückung angerechnet worden ist;
+- 4. die Zeit, während der der Beamte zur Erfüllung der allgemeinen Bundesdienstpflicht auf Grund des Bundesdienstpflichtgesetzes, BGBl. Nr. 102/1936, herangezogen war;
+- 5. die Zeit, während der der Beamte
+  - a) nach dem 13. März 1938 durch militärische Dienstleistung, durch Kriegsgefangenschaft oder einen anderen durch den Krieg gegebenen Grund oder
+  - b) vom 4. März 1933 bis 27. April 1945 aus den im § 4 Abs. 1 erster Satz des Beamten-Überleitungsgesetzes angeführten Gründen
+am Eintritt in den öffentlichen Dienst behindert war, sofern nicht die Voraussetzungen der Z 6 zutreffen; als Behinderung nach lit. a gilt jedenfalls eine militärische Dienstleistung ab 1. September 1939;
+- 6. die Zeit, um die der Beamte das für die Aufnahme auf seinen Dienstposten vorgeschriebene Studium nur aus den in Z 5 lit. a und b genannten Gründen später vollendet hat, als es nach den österreichischen Studienvorschriften frühestens möglich gewesen wäre;
+- 7. die Zeit des erfolgreichen Besuches eines Abiturientenlehrganges an Lehrerbildungsanstalten, wenn für den Beamten die Reifeprüfung für Volksschulen als Anstellungserfordernis vorgeschrieben war; die Bestimmungen des § 12 Abs. 2 Z 6 des Gehaltsgesetzes 1956 in der Fassung der 20. Gehaltsgesetz-Novelle sind bei Berücksichtigung dieser Zeiten sinngemäß anzuwenden.
+(2) Bei Anwendung des Abs. 1 Z 5 und 6 ist für Beamte, denen Behinderungszeiten gemäß § 2 Abs. 4 und 5 der Vordienstzeitenverordnung 1957, BGBl. Nr. 228, oder gemäß § 2 Abs. 4 der Vordienstzeitenverordnung, BGBl. Nr. 73/1948, zur Gänze angerechnet wurden, der angerechnete Zeitraum als gemäß Abs. 1 Z 5 und 6 vorangesetzt anzusehen.
+(3) Auf Südtiroler und Kanaltaler im Sinne des § 1 des Bundesgesetzes BGBl. Nr. 97/1955 und auf Heimatvertriebene sind § 12 Abs. 2 Z 1 des Gehaltsgesetzes 1956 in der Fassung des Art. I und Abs. 1 Z 1 und 4 dieses Artikels auch dann anzuwenden, wenn die betreffenden Dienstzeiten oder Wehrdienstzeiten in ihrem früheren Heimatstaat zurückgelegt wurden.
+
+## Art. 3
+<!-- {"label":"Art. 3","id":"NOR12161227","since":"1969-03-01"} -->
+
+**Artikel III**
+**(Anm.: Zu § 12 des Gehaltsgesetzes 1956, BGBl. Nr. 54)**
+(1) (Anm.: Gegenstandslos)
+(2) Für die am 1. März 1969 im Dienststand befindlichen Beamten gilt der Tag, der sich aus ihrer tatsächlichen Dienstzeit und den ihnen für die Vorrückung angerechneten Vordienstzeiten ergibt (fiktiver Dienstantrittstag), ab 1. März 1969 als Vorrückungsstichtag im Sinne des § 8 Abs. 1 des Gehaltsgesetzes 1956. Der fiktive Dienstantrittstag ist bei Beamten, die vor dem 1. Feber 1956 in einer der Verwendungsgruppen E, D, C, W 3 oder W 2 angestellt wurden und denen nach diesem Zeitpunkt keine Vordienstzeiten oder Vordienstzeiten im Gesamtausmaß von weniger als zwei Jahren angerechnet wurden, in der Weise zu ermitteln, daß die Zeit dem 1. Feber 1956 vorangesetzt wird, die im Wege der Zeitvorrückung für das Erreichen der bezugsrechtlichen Stellung notwendig ist, die sie gemäß § 83 Abs. 1 oder 2 des Gehaltsgesetzes 1956 oder gemäß Art. VII Abs. 1 der Gehaltsüberleitungsgesetz-Novelle 1956, BGBl. Nr. 55, erhalten haben.
+(3) Beamte, die sich am 1. März 1969 im Dienststand befinden und - abgesehen von Maßnahmen gemäß § 7 des Beamten-Überleitungsgesetzes und gemäß § 49 des Wehrgesetzes (Anm.: BGBl. Nr. 181/1955) - nicht unmittelbar in eine höhere Gehaltsstufe, Dienstklasse oder Standesgruppe aufgenommen wurden, können beantragen, daß ihr gemäß Abs. 2 geltender Vorrückungsstichtag neu festgesetzt wird.
+(4) Für Beamte, die einen Antrag gemäß Abs. 3 stellen, ist der Vorrückungsstichtag nach den Bestimmungen des § 12 des Gehaltsgesetzes 1956 in der Fassung des Art. I und nach Art. II neu festzusetzen, wenn dieser Vorrückungsstichtag günstiger ist als der nach Abs. 2. In den Fällen des Abs. 2 zweiter Satz sind hiebei alle vor dem 1. Feber 1956 liegenden Zeiten nach § 12 des Gehaltsgesetzes 1956 in der Fassung des Art. I und des Art. I der 20. Gehaltsgesetz-Novelle und nach Art. II zu behandeln.
+(5) Bei der Ermittlung des Vorrückungsstichtages gemäß Abs. 4 ist eine gemäß § 2 Abs. 6 der Vordienstzeitenverordnung 1957 in der bis zum 28. Feber 1969 geltenden Fassung angerechnete Behinderungszeit sowie eine gemäß § 2 Abs. 2 im Zusammenhang mit § 4 Abs. 2 zweiter Satz der Vordienstzeitenverordnung 1957 oder gemäß § 2 Abs. 2 im Zusammenhang mit § 4 Abs. 2 zweiter Satz der Vordienstzeitenverordnung, BGBl. Nr. 73/1948, zur Gänze angerechnete Zeit zur Gänze zu berücksichtigen.
+(6) Wird der Vorrückungsstichtag nach Abs. 4 festgesetzt, so ist bei Beamten der Verwendungsgruppen A und H 1, die sich am Tag des Wirksamwerdens der Verbesserung des Vorrückungsstichtages (Abs. 8), in den Dienstklassen VII, VIII oder IX befinden, und bei Beamten der Verwendungsgruppen B, W 1 und H 2, die sich an diesem Tag in den Dienstklassen VI, VII oder VIII befinden, zu prüfen, ob sich unter der Annahme, die günstigeren, für die Berechnung des Vorrückungsstichtages maßgebenden Bestimmungen hätten bereits zum Zeitpunkt ihres Eintrittes in das öffentlich-rechtliche Bundesdienstverhältnis gegolten, eine Verbesserung ihrer besoldungsrechtlichen Stellung ergeben hätte. Trifft dies zu, so ist ihre besoldungsrechtliche Stellung in der Dienstklasse dementsprechend neu festzusetzen. ... (Anm.: Der letzte Satz ist gegenstandslos)
+(7) Die besoldungsrechtliche Stellung der übrigen Beamten, deren Vorrückungsstichtag nach Abs. 4 festgesetzt wird, ist um den Zeitraum zu verbessern, um den der gemäß § 8 Abs. 2 des Gehaltsgesetzes 1956 auf den nächstliegenden Vorrückungstermin gerundete verbesserte Vorrückungsstichtag vor dem gemäß § 8 Abs. 2 des Gehaltsgesetzes 1956 auf den nächstliegenden Vorrückungstermin gerundeten Vorrückungsstichtag nach Abs. 2 liegt. ... (Anm.: Der letzte Satz ist gegenstandslos)
+(8) Die Verbesserung des Vorrückungsstichtages gemäß Abs. 4 und die Verbesserung der besoldungsrechtlichen Stellung gemäß Abs. 6 und 7 sind,
+- 1. (Anm.: Gegenstandslos)
+- 2. wenn der Antrag gemäß Abs. 3 nach dem 31. Dezember 1971 gestellt wurde, mit Wirksamkeit von dem auf den Tag der Antragstellung nächstfolgenden Monatsersten
+durchzuführen.
+(9) (Anm.: Gegenstandslos)
+(10) Bei Beamten, auf die Abs. 6 oder 7 angewendet wurde und die innerhalb von drei Jahren ab dem Wirksamwerden dieser Maßnahme in die nächsthöhere Dienstklasse befördert werden, kann aus Anlaß dieser Beförderung und mit deren Wirksamkeit im Einvernehmen mit dem Bundeskanzleramt die besoldungsrechtliche Stellung unter Bedachtnahme auf Abs. 6 günstiger festgesetzt werden, als sie sich aus § 33 des Gehaltsgesetzes 1956 ergibt.
+(11) Eine Anrechnung gemäß § 86 Abs. 1 des Gehaltsgesetzes 1956 wird durch Maßnahmen nach Abs. 6 bis 10 nicht berührt.
+
+## Art. 4
+<!-- {"label":"Art. 4","id":"NOR12161201","since":"1969-03-01"} -->
+
+**Artikel IV**
+**(Anm.: aus BGBl. Nr. 198/1969, zu § 12, BGBl. Nr. 54/1956)**
+Sofern in diesem Bundesgesetz von höheren Lehranstalten gesprochen wird, sind darunter für die Zeit vor dem Wirksamwerden des Schulorganisationsgesetzes, BGBl. Nr. 242/1962, mittlere Lehranstalten bzw. Mittelschulen, wie Gymnasien, Realgymnasien, Realschulen, Frauenoberschulen, Arbeitermittelschulen, Aufbaumittelschulen, Bundeserziehungsanstalten, Lehrer- und Lehrerinnenbildungsanstalten, Bildungsanstalten für Lehrer für den hauswirtschaftlichen oder für den gewerblichen Fachunterricht, Handelsakademien, höhere Abteilungen an den technischen und gewerblichen Lehranstalten, Lehranstalten für Frauenberufe und höhere land- und forstwirtschaftliche Lehranstalten zu verstehen.
+
+## Art. 5
+<!-- {"label":"Art. 5","id":"NOR12161228","since":"1969-03-01"} -->
+
+Artikel V
+(Anm.: Zu § 12 des Gehaltsgesetzes 1956, BGBl. Nr. 54)
+Werden eine Verbesserung der besoldungsrechtlichen Stellung auf Grund des Art. III Abs. 1 bis 9 und 11 der 19. Gehaltsgesetz-Novelle bzw. des Art. X der 20. Gehaltsgesetz-Novelle und eine Beförderung oder Ernennung auf einen anderen Dienstposten mit demselben Tag wirksam, so ist der Beamte so zu behandeln, als ob die angeführte Verbesserung der besoldungsrechtlichen Stellung zuerst wirksam geworden wäre. Art. III Abs. 10 der 19. Gehaltsgesetz-Novelle ist anzuwenden.
