@@ -136,10 +136,10 @@ language_status: "official"
 (2) Wenn zu einem Nachlaß mehrere geschlossene Höfe gehören und mehrere Miterben nach § 15 eintreten, sind diese in der dort festgelegten Reihenfolge zur Übernahme je eines Hofes nach ihrer Wahl berufen. Gleiches gilt, wenn mehr Höfe als Erben vorhanden sind. Die gesetzlichen Erben eines Miterben treten an dessen Stelle. Unter ihnen hat derjenige die Wahl, dem nach der erwähnten Reihenfolge der Vorrang zukommt.
 
 ## § 20
-<!-- {"label":"§ 20","id":"NOR12035057","since":"1990-01-01","amended_by":"BGBl. Nr. 657/1989"} -->
+<!-- {"label":"§ 20","id":"NOR40046942","since":"2005-01-01","amended_by":"BGBl. I Nr. 112/2003"} -->
 
 **Erbteilung**
-§ 20. (1) Die Erbteilung erfolgt durch ein Übereinkommen zwischen dem Übernehmer und den übrigen Miterben, das vom Verlassenschaftsgericht zu genehmigen ist. Können sich die Miterben nicht einigen, so hat das Verlassenschaftsgericht die Erbteilung durchzuführen.
+§ 20. (1) Die Erbteilung erfolgt durch ein Übereinkommen zwischen dem Übernehmer und den übrigen Miterben, das vom Verlassenschaftsgericht zu genehmigen ist. Können sich die Miterben nicht einigen, so hat das Verlassenschaftsgericht nach Durchführung einer mündlichen Verhandlung die Erbteilung vorzunehmen.
 (2) Bei der Erbteilung ist der Hof (der erledigte Anteil) samt Zugehör (Abs. 4) dem Übernehmer zuzuweisen, der bis zur Höhe des Übernahmswertes Schuldner der Verlassenschaft wird. Anstelle des Hofes (des erledigten Anteils) ist dieser Betrag in die Erbteilung als Forderung der Verlassenschaft einzubeziehen; die übrigen Miterben sind in Geld abzufinden. Der Hof (der erledigte Anteil) scheidet mit der Rechtskraft des Zuweisungsbeschlusses aus der Verlassenschaft aus.
 (3) Diejenigen übrigen Miterben, die auf dem geschlossenen Hof mitgearbeitet haben, haben Anspruch auf angemessene Abgeltung ihrer in den letzten drei Jahren vor dem Tod des Erblassers geleisteten Dienste; dabei ist auf Art, Umfang und Dauer der Mitarbeit sowie auf die örtlichen Verhältnisse Bedacht zu nehmen. Können sich die Miterben nicht einigen, so hat das Verlassenschaftsgericht die Mitarbeit bei der Bestimmung der Abfindungsansprüche nach billigem Ermessen zu berücksichtigen.
 (4) Als Zugehör des geschlossenen Hofes im Sinn der §§ 294 bis 297 ABGB gelten alle zur ordentlichen Bewirtschaftung des Hofes erforderlichen beweglichen körperlichen Sachen, die im Eigentum des Erblassers gestanden sind. Können sich die Miterben nicht darüber einigen, welche Sachen zum Hof gehören, so hat das Verlassenschaftsgericht zu entscheiden.
@@ -232,3 +232,17 @@ Wien, am 12. Juni 1900.
 (2) § 25 in der Fassung dieses Bundesgesetzes ist anzuwenden, wenn der Anerbe nach dem Inkrafttreten dieses Bundesgesetzes durch ein oder mehrere Rechtsgeschäfte unter Lebenden das Eigentum an einem geschlossenen Hof oder an dessen Teilen auf einen anderen überträgt, ohne vorher über den gesamten Hof durch Rechtsgeschäft unter Lebenden verfügt zu haben. Dies gilt auch, wenn der Zuschlag des Hofes oder seiner Teile erst nach dem Inkrafttreten dieses Bundesgesetzes erteilt wurde.
 (3) Hat der Anerbe über das Eigentum am gesamten Hof schon vor dem Inkrafttreten dieses Bundesgesetzes durch Rechtsgeschäft unter Lebenden verfügt, so ist § 24 in der bisherigen Fassung anzuwenden.
 - 3. Mit der Vollziehung dieses Bundesgesetzes ist der Bundesminister für Justiz betraut.
+
+## Art. 31
+<!-- {"label":"Art. 31","id":"NOR40046943","since":"2005-01-01"} -->
+
+**Artikel XXXI**
+**Justizverwaltungsmaßnahmen**
+**(Anm.: aus BGBl. I Nr. 112/2003, zu § 20, GVBlTirVbG. Nr. 47/1900)**
+Mit Rücksicht auf dieses Bundesgesetz dürfen bereits von dem seiner Kundmachung folgenden Tag an Verordnungen erlassen sowie sonstige organisatorische und personelle Maßnahmen getroffen werden. Die Verordnungen dürfen frühestens mit dem 1. Jänner 2005 in Wirksamkeit gesetzt werden.
+
+## Art. 32 § 7
+<!-- {"label":"Art. 32 § 7","id":"NOR40047129","since":"2005-01-01"} -->
+
+**(Anm.: aus BGBl. I Nr. 112/2003, zu § 20, GVBlTirVbG. Nr. 47/1900)**
+§ 7. § 20 Tiroler Höfegesetz in der Fassung dieses Bundesgesetzes ist in Verlassenschaftssachen anzuwenden, die nach dem 31. Dezember 2004 erstmals bei Gericht oder beim Gerichtskommissär anhängig gemacht wurden oder werden konnten.
