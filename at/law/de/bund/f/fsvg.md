@@ -43,6 +43,19 @@ language_status: "official"
 § 3. (1) Auf die Kranken- und Pensionsversicherung der nach § 2 in diesen Versicherungen pflichtversicherten Personen sind, soweit im folgenden nichts anderes bestimmt wird, die Vorschriften des Gewerblichen Sozialversicherungsgesetzes, BGBl. Nr. 560/1978, anzuwenden.
 (2) Auf die Unfallversicherung der nach § 2 in diesem Versicherungszweig pflichtversicherten Personen sind die gesetzlichen Bestimmungen entsprechend anzuwenden, die für die Unfallversicherung der gemäß § 8 Abs. 1 Z. 3 lit. a des Allgemeinen Sozialversicherungsgesetzes, BGBl. Nr. 189/1955, teilversicherten Personen gelten.
 
+## § 6
+<!-- {"label":"§ 6","id":"NOR12098442","since":"1992-01-01","amended_by":"BGBl. Nr. 680/1991"} -->
+
+**Beginn und Ende der Pflichtversicherung in der Kranken- und Pensionsversicherung**
+§ 6. (1) Die Pflichtversicherung beginnt
+- 1. mit dem Ersten des Kalendermonates, in dem der für die Versicherung maßgebliche Sachverhalt eingetreten ist;
+- 2. mit dem Tag des Wegfalles des Ausnahmegrundes nach § 5 Z 1;
+- 3. mit dem Tag des Wegfalles des Ausnahmegrundes nach § 5 Z 2, wenn er auf einen Monatsersten fällt, sonst mit dem dem Wegfall des Ausnahmegrundes folgenden Monatsersten.
+(2) Die Pflichtversicherung endet
+- 1. mit dem Letzten des Kalendermonates, in dem der für die Versicherung maßgebliche Sachverhalt weggefallen ist;
+- 2. bei Eintritt des Ausnahmegrundes nach § 5 Z 1 mit dem Letzten des Kalendermonates, in dem der Ausnahmegrund eingetreten ist;
+- 3. bei Eintritt des Ausnahmegrundes nach § 5 Z 2 mit dem Letzten des Kalendermonates, der dem Eintritt des Ausnahmegrundes vorangeht.
+
 ## § 7
 <!-- {"label":"§ 7","id":"NOR12098443","since":"1979-01-01"} -->
 
@@ -60,6 +73,14 @@ language_status: "official"
 
 **Beitrag des Bundes**
 § 9. Von den Bestimmungen des § 34 des Gewerblichen Sozialversicherungsgesetzes sind nur die Abs. 2 und 3 entsprechend anzuwenden, § 34 Abs. 2 jedoch mit der Maßgabe, daß unter den Aufwendungen auch die Aufwendungen nach diesem Bundesgesetz und unter den Erträgen auch die Erträge nach diesem Bundesgesetz zu verstehen sind.
+
+## § 11
+<!-- {"label":"§ 11","id":"NOR12098447","since":"1992-01-01","amended_by":"BGBl. Nr. 680/1991"} -->
+
+**Versicherungszeiten**
+§ 11. Bei Anwendung
+- 1. des § 116 des Gewerblichen Sozialversicherungsgesetzes gelten als Ersatzzeiten in der Pensionsversicherung nach § 2 nur die in dessen Abs. 1 Z 2 bis 6, Abs. 2 und Abs. 7 angeführten Zeiten mit der Maßgabe, daß an die Stelle der selbständigen Erwerbstätigkeit im Sinne des § 116 Abs. 1 Z. 1 des Gewerblichen Sozialversicherungsgesetzes die freiberufliche selbständige Erwerbstätigkeit im Sinne des § 2 zu treten hat;
+- 2. des § 117 des Gewerblichen Sozialversicherungsgesetzes ist der Beitragssatz nach § 8 dieses Bundesgesetzes heranzuziehen.
 
 ## § 14
 <!-- {"label":"§ 14","id":"NOR12098450","since":"1991-04-01"} -->
@@ -115,6 +136,11 @@ sind von der Pflichtversicherung in der Pensionsversicherung nach § 2 auf Antra
 (2) Soweit in der Pensionsversicherung nach dem Allgemeinen Sozialversicherungsgesetz im Kalenderjahr 1979 Beiträge von den Sonderzahlungen gemäß § 54 des Allgemeinen Sozialversicherungsgesetzes entrichtet wurden, ist Abs. 1 entsprechend anzuwenden.
 (3) Werden Beiträge nach den Abs. 1 und 2 nicht erstattet, so hat der zuständige Versicherungsträger nach dem Allgemeinen Sozialversicherungsgesetz diese Beiträge an die Sozialversicherungsanstalt der gewerblichen Wirtschaft bis zum 30. Juni 1982 abzuführen. Die abgeführten Beiträge gelten als Beiträge zur Höherversicherung im Rahmen der Bestimmungen des § 33 Abs. 7 des Gewerblichen Sozialversicherungsgesetzes.
 (4) Mit der Erstattung von Beiträgen nach den Abs. 1 und 2 verlieren die in der Pensionsversicherung nach dem Allgemeinen Sozialversicherungsgesetz zurückgelegten Versicherungszeiten jegliche Wirksamkeit.
+
+## § 20b
+<!-- {"label":"§ 20b","id":"NOR12098458","since":"1992-01-01"} -->
+
+§ 20b. Soweit in diesem Bundesgesetz auf Bestimmungen anderer Bundesgesetze verwiesen wird, sind diese, wenn nicht ausdrücklich anderes bestimmt wird, in ihrer jeweils geltenden Fassung anzuwenden.
 
 ## § 21
 <!-- {"label":"§ 21","id":"NOR12098459","since":"1991-12-28","amended_by":"BGBl. Nr. 680/1991"} -->
