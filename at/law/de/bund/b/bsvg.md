@@ -4488,6 +4488,12 @@ gebührt zu der für Februar 2001 auszuzahlenden Pension eine zusätzliche Ausgl
 (4) § 99a in der Fassung des Bundesgesetzes BGBl. I Nr. 101/2001 ist für Geburten ab dem 1. Juli 2000 bis einschließlich 31. Dezember 2001, mit der Maßgabe anzuwenden, dass der Bezug von Kinderbetreuungsgeld eines Elternteils nach dem KBGG, BGBl. I Nr. 103/2001, ab dem 1. Jänner 2002 das Ruhen der Teilzeitbeihilfe dieses Elternteils zur Folge hat.
 (5) Der Versicherungsträger ist ermächtigt, die aus dem Verkauf von Liegenschaften bis zum 31. Dezember 2007 erzielten Verkaufserlöse zur Gänze der Krankenversicherung zur Abdeckung der nicht gedeckten Allgemeinen Rücklage zuzuordnen.
 
+## § 286
+<!-- {"label":"§ 286","id":"NOR40037373","since":"2002-12-24","amended_by":"BGBl. I Nr. 169/2002"} -->
+
+**Schlussbestimmung zu Art. IX des Bundesgesetzes BGBl. I Nr. 169/2002**
+§ 286. Die §§ 85 Abs. 1 und 181 in der Fassung des Bundesgesetzes BGBl. I Nr. 169/2002 treten mit 1. März 2003, jedoch nicht vor dem vierten der Kundmachung des Bundesgesetzes BGBl. I Nr. 169/2002 folgenden Monatsersten, in Kraft.
+
 ## Art. 1
 <!-- {"label":"Art. 1","id":"NOR40006418","since":"1983-01-01"} -->
 
