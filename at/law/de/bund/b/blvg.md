@@ -314,7 +314,7 @@ Mitverwendung an einer Schule im Ausland
 <!-- {"label":"§ 15","id":"NOR12117545","since":"1999-08-01","amended_by":"BGBl. I Nr. 127/1999"} -->
 
 § 15. (1) Dieses Bundesgesetz tritt mit 1. September 1964 in Kraft.
-(2) Soweit in diesem Bundesgesetz auf andere Bundesgesetze verwiesen wird, sind diese in der jeweils geltenden Fassung anzuwenden. Dies gilt nicht für die im § 13 Abs. 1 enthaltene Zitierung.
+(2) Soweit in diesem Bundesgesetz auf andere Bundesgesetze verwiesen wird, sind diese in der jeweils geltenden Fassung anzuwenden.
 (3) Mit dem Inkrafttreten dieses Bundesgesetzes treten die bisher geltenden Bestimmungen über die Lehrverpflichtung der unter dieses Bundesgesetz fallenden Lehrer außer Kraft.
 (4) Die auf Grund dieses Bundesgesetzes zu erlassenden Verordnungen können mit Wirksamkeit vom Tage des Inkrafttretens dieses Bundesgesetzes erlassen werden.
 (5) Es treten in Kraft:
