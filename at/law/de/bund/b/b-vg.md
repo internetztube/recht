@@ -683,7 +683,7 @@ Artikel 93. Amnestien wegen gerichtlich strafbarer Handlungen werden durch Bunde
 Artikel 94. Die Justiz ist von der Verwaltung in allen Instanzen getrennt.
 
 ## Art. 95
-<!-- {"label":"Art. 95","id":"NOR12002769","since":"1945-12-19","amended_by":"StGBl. Nr. 4/1945"} -->
+<!-- {"label":"Art. 95","id":"NOR12005889","since":"1959-02-21","amended_by":"BGBl. Nr. 37/1959"} -->
 
 Viertes Hauptstück.
 Gesetzgebung und Vollziehung der Länder.
@@ -692,10 +692,9 @@ Artikel 95. (1) Die Gesetzgebung der Länder wird von den Landtagen ausgeübt. D
 (2) Die Landtagswahlordnungen dürfen die Bedingungen des aktiven und passiven Wahlrechtes nicht enger ziehen als die Wahlordnung zum Nationalrat.
 (3) Die Wähler üben ihr Wahlrecht in Wahlkreisen aus, von denen jeder ein geschlossenes Gebiet umfassen muß. Die Zahl der Abgeordneten ist auf die Wahlkreise im Verhältnis der Bürgerzahl zu verteilen. Eine Gliederung der Wählerschaft in andere Wahlkörper ist nicht zulässig.
 (4) Die Zahl der Mitglieder der Landtage ist durch die Landesgesetzgebung nach der Bürgerzahl so zu bemessen, daß sie höchstens beträgt:
-bei Ländern mit einer Bürgerzahl bis zu 250.000: sechsundzwanzig,
 bei Ländern mit einer Bürgerzahl bis zu 500.000: sechsunddreißig,
-bei Ländern mit einer Bürgerzahl bis zu 1,000.000: achtundvierzig
-und
+bei Ländern mit einer Bürgerzahl bis zu 1,000.000:
+achtundvierzig und
 bei Ländern mit einer Bürgerzahl bis zu 1,500.000: sechsundfünfzig.
 (5) Öffentlichen Angestellten, einschließlich der Angehörigen des Bundesheeres, ist, im Falle sie sich um ein Mandat in einem Landtage bewerben oder zu Abgeordneten eines Landtages gewählt werden, die für die Bewerbung um ein Landtagsmandat oder die Ausübung eines solchen erforderliche freie Zeit zu gewähren. Das Nähere bestimmen die Dienstesvorschriften.
 
