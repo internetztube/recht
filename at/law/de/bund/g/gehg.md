@@ -1188,7 +1188,7 @@ Hundertsatz
 § 47. Wird ein Beamter einer anderen Besoldungsgruppe zum Staatsanwalt ernannt, so richten sich seine Gehaltsstufe und sein allfälliger Anspruch auf eine Dienstalterszulage nach der Zeit, die für seine Vorrückung als Staatsanwalt gemäß § 42 Abs. 6 maßgebend gewesen wäre.
 
 ## § 48
-<!-- {"label":"§ 48","id":"NOR12112942","since":"1998-01-01","amended_by":"BGBl. I Nr. 138/1997"} -->
+<!-- {"label":"§ 48","id":"NOR12116722","since":"1998-03-01","amended_by":"BGBl. I Nr. 6/1999"} -->
 
 Abschnitt IV
 Hochschullehrer
@@ -1261,6 +1261,13 @@ in der Gehaltsstufe Schilling
 (3) Bei der Überstellung eines Universitäts(Hochschul)assistenten mit der Lehrbefugnis als Universitäts(Hochschul)dozent zum Universitäts(Hochschul)dozenten gebühren ihm die Gehaltsstufe und der Vorrückungstermin, die sich ergeben würden, wenn er die Zeit, die für das Erreichen seiner bisherigen Gehaltsstufe notwendig war, als Universitäts(Hochschul)dozent zurückgelegt hätte.
 (4) Wird ein Bundeslehrer oder ein Beamter des höheren Dienstes in wissenschaftlicher Verwendung mit der Lehrbefugnis als Universitäts(Hochschul)dozent zum Universitäts(Hochschul)dozenten überstellt, gebühren ihm die Gehaltsstufe und der Vorrückungstermin, die sich ergeben würden, wenn er vor seiner Überstellung zum Universitäts(Hochschul)dozenten zunächst zum Universitäts(Hochschul)assistenten ernannt worden wäre.
 
+## § 49
+<!-- {"label":"§ 49","id":"NOR12113283","since":"1998-03-01","amended_by":"BGBl. I Nr. 109/1997"} -->
+
+Gehalt der Universitäts(Hochschul)assistenten
+§ 49. (1) Auf das Gehalt des Universitäts(Hochschul)assistenten sind die Bestimmungen über das Gehalt der Lehrer der Verwendungsgruppe L 1 anzuwenden.
+(2) Dem Universitäts(Hochschul)assistenten, der eine tatsächliche Verwendungsdauer von mehr als sechs Jahren als Universitäts(Hochschul)assistent aufweist, gebührt eine ruhegenußfähige Dienstzulage im Ausmaß eines Vorrückungsbetrages. In diese Frist sind Zeiten einer tatsächlichen Verwendung als vollbeschäftigter Vertragsassistent zur Gänze und Zeiten als teilbeschäftigter Vertragsassistent zu 75% einzurechnen. Die Dienstzulage erhöht sich auf zweieinhalb Vorrückungsbeträge ab dem der Erlangung der Lehrbefugnis als Universitäts(Hochschul)dozent (an künstlerischen Hochschulen und in jenen Fächern, in denen eine Habilitation nicht möglich ist, ab der Erlangung einer gleichzuwertenden Befähigung) folgenden Monatsersten.
+
 ## § 49a
 <!-- {"label":"§ 49a","id":"NOR12113284","since":"1997-10-01","amended_by":"BGBl. I Nr. 109/1997"} -->
 
@@ -1303,13 +1310,12 @@ Dienstalterszulage
 (4) Die Dienstalterszulage des Universitätsprofessors (§ 21 UOG 1993) und des Ordentlichen Universitäts(Hochschul)professors beträgt 7 445 S.
 
 ## § 50a
-<!-- {"label":"§ 50a","id":"NOR12098319","since":"1978-01-01","amended_by":"BGBl. Nr. 345/1978"} -->
+<!-- {"label":"§ 50a","id":"NOR12113287","since":"1998-03-01","amended_by":"BGBl. I Nr. 109/1997"} -->
 
-Besondere Dienstalterszulage für ordentliche
-Universitäts(Hochschul)professoren
-§ 50a. (1) Einem ordentlichen Universitäts(Hochschul)professor, der eine fünfzehnjährige Dienstzeit als ordentlicher Universitäts(Hochschul)professor an österreichischen Universitäten (Hochschulen) aufweist und vier Jahre im Dienststand im Bezug der Dienstalterszulage gemäß § 50 stand, gebührt ab dem Zusammentreffen beider Voraussetzungen eine ruhegenußfähige besondere Dienstalterszulage in der Höhe der Dienstalterszulage gemäß § 50 Abs. 3.
-(2) § 52 ist auf die besondere Dienstalterszulage nicht anzuwenden.
-(3) Mit Anfall dieser besonderen Dienstalterszulage vermindert sich eine gemäß § 52 Abs. 1 Z 2 zuerkannte Kollegiengeldabgeltung um den siebenfachen Betrag der besonderen Dienstalterszulage, höchstens jedoch auf die gemäß den §§ 51 und 51a gebührende Kollegiengeldabgeltung.
+Besondere Dienstalterszulage
+§ 50a. (1) Einem Universitätsprofessor (§ 21 UOG 1993) und einem Ordentlichen Universitäts(Hochschul)professor, der eine fünfzehnjährige Dienstzeit in dieser Verwendungsgruppe im Dienststand an österreichischen Universitäten (Hochschulen) aufweist und vier Jahre im Dienststand im Bezug der Dienstalterszulage gemäß § 50 Abs. 4 gestanden ist, gebührt ab dem Zusammentreffen beider Voraussetzungen eine ruhegenußfähige besondere Dienstalterszulage in der Höhe der Dienstalterszulage gemäß § 50 Abs. 4.
+(2) § 48 Abs. 3 und 5 ist auf die besondere Dienstalterszulage nicht anzuwenden.
+(3) Mit dem Anfall dieser besonderen Dienstalterszulage vermindert sich eine gemäß § 52 Abs. 1 Z 2 in der bis 28. Februar 1998 geltenden Fassung zuerkannte Kollegiengeldabgeltung um den siebenfachen Betrag der besonderen Dienstalterszulage, höchstens jedoch auf die gemäß den §§ 51 und 51a gebührende Kollegiengeldabgeltung.
 
 ## § 51
 <!-- {"label":"§ 51","id":"NOR12113288","since":"1997-10-01","amended_by":"BGBl. I Nr. 109/1997"} -->
