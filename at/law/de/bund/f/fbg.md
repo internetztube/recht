@@ -21,7 +21,7 @@ language_status: "official"
 (2) Das Firmenbuch dient der Verzeichnung und Offenlegung von Tatsachen, die nach diesem Bundesgesetz oder nach sonstigen gesetzlichen Vorschriften einzutragen sind.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR12037058","since":"1993-09-01","amended_by":"BGBl. Nr. 694/1993"} -->
+<!-- {"label":"§ 2","id":"NOR12038182","since":"1995-10-01","amended_by":"BGBl. Nr. 521/1995"} -->
 
 **Hauptbuch**
 § 2. Das Hauptbuch ist zur Eintragung der folgenden Rechtsträger bestimmt:
@@ -36,7 +36,8 @@ language_status: "official"
 - 9. Versicherungsvereine auf Gegenseitigkeit;
 - 10. Sparkassen;
 - 11. Privatstiftungen;
-- 12. sonstige Rechtsträger, deren Eintragung gesetzlich vorgesehen ist.
+- 12. Europäische wirtschaftliche Interessenvereinigungen;
+- 13. sonstige Rechtsträger, deren Eintragung gesetzlich vorgesehen ist.
 
 ## § 3
 <!-- {"label":"§ 3","id":"NOR12036746","since":"1993-07-01","amended_by":"BGBl. Nr. 458/1993"} -->
