@@ -496,6 +496,16 @@ gelegen ist, zu beantragen.
 - 1. erfolgreiche Ablegung einer oder mehrerer kommissioneller Ergänzungsprüfungen,
 - 2. erfolgreiche Absolvierung eines Praktikums oder mehrerer Praktika an einer Schule für Gesundheits- und Krankenpflege.
 
+## § 32a
+<!-- {"label":"§ 32a","id":"NOR40049964","since":"2004-02-17"} -->
+
+**Drittlanddiplome**
+§ 32a. (1) Bei Staatsangehörigen eines EWR-Vertragsstaates oder der Schweizerischen Eidgenossenschaft, die
+- 1. außerhalb des Europäischen Wirtschaftsraumes oder der Schweizerischen Eidgenossenschaft eine Urkunde über eine Ausbildung in der allgemeinen Gesundheits- und Krankenpflege erworben haben und
+- 2. in einem anderen EWR-Vertragsstaat oder in der Schweizerischen Eidgenossenschaft zur Berufsausübung in der allgemeinen Gesundheits- und Krankenpflege berechtigt sind,
+sind im Rahmen der Nostrifikation gemäß § 32 die im Europäischen Wirtschaftraum oder in der Schweizerischen Eidgenossenschaft erworbene Berufserfahrung und Ausbildung in der Gesundheits- und Krankenpflege zu berücksichtigen.
+(2) Über eine Nostrifikation gemäß Abs. 1 hat der Landeshauptmann innerhalb von drei Monaten nach vollständiger Vorlage der erforderlichen Unterlagen zu entscheiden.
+
 ## § 33
 <!-- {"label":"§ 33","id":"NOR12140604","since":"1997-09-01"} -->
 
@@ -808,7 +818,7 @@ nachzuweisen sind.
 § 55. (1) Vom Rechtsträger der Schule ist eine Kommission einzurichten, die über Aufnahme (Begründung des Ausbildungsvertrages) der angemeldeten Personen entscheidet. Dieser gehören folgende Personen an:
 - 1. der Direktor der Schule für Gesundheits- und Krankenpflege oder dessen Stellvertreter als Vorsitzender,
 - 2. der medizinisch-wissenschaftliche Leiter der Schule für Gesundheits- und Krankenpflege oder dessen Stellvertreter,
-- 3. der leitende Sanitätsbeamte des Landes oder dessen Stellvertreter,
+- 3. der leitende Sanitätsbeamte des Landes oder dessen Stellvertreter oder eine vom leitenden Sanitätsbeamten des Landes beauftragte fachlich geeignete Person,
 - 4. ein Vertreter des Rechtsträgers der Schule für Gesundheits- und Krankenpflege,
 - 5. ein fachkundiger Vertreter der gesetzlichen Interessenvertretung der Dienstnehmer aus dem Bereich der Gesundheits- und Krankenpflege und
 - 6. ein Schülervertreter.
@@ -861,7 +871,7 @@ festzulegen.
 
 **Diplomprüfungskommission**
 § 59. (1) Der Diplomprüfungskommission gehören folgende Personen an:
-- 1. der leitende Sanitätsbeamte des Landes oder dessen Stellvertreter als Vorsitzender,
+- 1. der leitende Sanitätsbeamte des Landes oder dessen Stellvertreter oder eine vom leitenden Sanitätsbeamten des Landes beauftragte fachlich geeignete Person als Vorsitzender,
 - 2. der Direktor der Schule für Gesundheits- und Krankenpflege oder dessen Stellvertreter,
 - 3. der medizinisch-wissenschaftliche Leiter der Schule für Gesundheits- und Krankenpflege oder dessen Stellvertreter,
 - 4. ein Vertreter des Rechtsträgers der Schule für Gesundheits- und Krankenpflege,
@@ -1474,7 +1484,7 @@ Vom Nachweis gemäß Z 4 kann in Einzelfällen abgesehen werden, wenn die Person
 
 **Prüfungskommission**
 § 101. (1) Der Prüfungskommission gemäß § 100 Abs. 3 gehören folgende Personen an:
-- 1. der leitende Sanitätsbeamte des Landes oder dessen Stellvertreter als Vorsitzender,
+- 1. der leitende Sanitätsbeamte des Landes oder dessen Stellvertreter oder eine vom leitenden Sanitätsbeamten des Landes beauftragte fachlich geeignete Person als Vorsitzender,
 - 2. der Direktor des Pflegehilfelehrganges oder dessen Stellvertreter,
 - 3. der medizinisch-wissenschaftliche Leiter des Pflegehilfelehrganges oder dessen Stellvertreter,
 - 4. ein Vertreter des Rechtsträgers, der den Pflegehilfelehrgang veranstaltet,
