@@ -470,8 +470,17 @@ Umkleideräume müssen nur dann vorhanden sein, wenn ein Wechsel der Bekleidung 
 - 3. sie auf den in der Risikoanalyse festgelegten Bereich beschränkt wird und erforderlichenfalls zusätzliche Einschränkungen und Maßnahmen auf Grund der Risikoanalyse getroffen sind.
 (5) Außer Betrieb genommene Arbeitsmittel müssen mit den für sie vorgesehenen Schutz- und Sicherheitsvorrichtungen versehen sein. Andernfalls sind diese Arbeitsmittel zu demontieren, unzugänglich oder durch Abnahme und Entfernung wesentlicher Bauelemente oder durch sonstige geeignete Maßnahmen funktionsunfähig zu machen. Erforderlichenfalls sind zusätzliche Schutzmaßnahmen zu treffen.
 
+## § 36
+<!-- {"label":"§ 36","id":"NOR12117070","since":"2002-11-01"} -->
+
+**Gefährliche Arbeitsmittel**
+§ 36. (1) Gefährliche Arbeitsmittel sind Arbeitsmittel, deren Benutzung mit einer möglichen spezifischen Gefährdung der Bediensteten verbunden ist oder deren Benutzung auf Grund ihres Konzeptes besondere Gefahren mit sich bringt.
+(2) Der Dienstgeber hat geeignete Maßnahmen zu treffen, damit
+- 1. die Benutzung gefährlicher Arbeitsmittel nur durch eigens hiezu beauftragte Bedienstete erfolgt und
+- 2. Instandsetzungs-, Umbau-, Instandhaltungs-, Reinigungs- und Wartungsarbeiten nur von eigens hiezu befugten, speziell unterwiesenen Personen durchgeführt werden.
+
 ## § 37
-<!-- {"label":"§ 37","id":"NOR40035407","since":"1999-06-01"} -->
+<!-- {"label":"§ 37","id":"NOR12117071","since":"2002-11-01"} -->
 
 **Prüfung von Arbeitsmitteln**
 § 37. (1) (Anm.: Tritt mit Inkrafttreten einer Verordnung nach diesem BG über die Prüfung von Arbeitsmitteln in Kraft.)
@@ -884,7 +893,7 @@ zu erbringen.
 (6) Die Bewertung ist bei Änderung der für die Bewertung maßgeblichen Kriterien zu wiederholen. Der Dienstgeber ist verpflichtet, diese Bewertung sowie die Grundlagen für die Bewertung dem Arbeitsinspektorat auf Verlangen zur Verfügung zu stellen.
 
 ## § 71
-<!-- {"label":"§ 71","id":"NOR40035411","since":"1999-06-01"} -->
+<!-- {"label":"§ 71","id":"NOR12117105","since":"2002-11-01"} -->
 
 **Arbeitskleidung**
 § 71. (1) Die Arbeitskleidung muß den Erfordernissen der Tätigkeit entsprechen und so beschaffen sein, daß durch die Kleidung keine Gefährdung der Sicherheit und Gesundheit bewirkt wird.
@@ -1231,7 +1240,7 @@ ADSV.
 - 9. die Verordnung über die Aufstellung und den Betrieb von Dampfkesseln - ABV, BGBl. Nr. 353/1995.
 
 ## § 99
-<!-- {"label":"§ 99","id":"NOR40010821","since":"2000-04-01","amended_by":"BGBl. I Nr. 94/2000"} -->
+<!-- {"label":"§ 99","id":"NOR40036295","since":"2002-11-01","amended_by":"BGBl. II Nr. 393/2002"} -->
 
 **Allgemeine Übergangsbestimmungen betreffend Arbeitsstoffe**
 § 99. (1) § 41 Abs. 2 bis 6 tritt mit 1. Juli 1999 in Kraft. Die Umsetzung der in § 41 Abs. 2 bis 6 festgelegten Verpflichtungen muß spätestens mit 31. Dezember 2000 fertiggestellt sein. § 42 Abs. 6 tritt erst mit Inkrafttreten einer Verordnung nach diesem Bundesgesetz, die die Meldung von biologischen Arbeitsstoffen regelt, in Kraft.
