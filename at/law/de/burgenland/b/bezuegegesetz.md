@@ -249,19 +249,20 @@ Die Bestimmungen der §§ 11, 13, 16 Abs. 1, 20 Abs. , 2, 5 und 6, 21, 23, 27, 2
 Der Ruhebezug beträgt nach Vollendung des siebenten Jahres der Funktionsdauer 50 v.H. des Bezuges nach § 28 Abs. 2 und erhöht sich für jedes weitere Jahr der Funktionsdauer um 5 v.H. dieses Bezuges. Der Ruhebezug darf 80 v.H. des Bezuges nach § 28 Abs. 2 nicht übersteigen.
 
 ## § 31
-<!-- {"label":"§ 31","id":"LBG40012446","since":"1983-01-01","amended_by":"LGBl. Nr. 4/1983"} -->
+<!-- {"label":"§ 31","id":"LBG40012463","since":"1984-03-30","amended_by":"LGBl. Nr. 22/1984"} -->
 
 **§ 31**
 Besteht neben dem Anspruch auf Ruhebezug nach § 28 ein Anspruch auf
 - a) einen Bezug nach § 3 in Verbindung mit § 5 Abs. 1,
 - b) einen Ruhebezug nach § 18,
-- c) Zuwendungen, die für die Tätigkeit als ein im § 1 des Bundesgesetzes BGBl. Nr. 273/1972 in der Fassung des Bundesgesetzes BGBl. Nr. 351/1981 angeführtes Organ, als Mitglied einer anderen Landesregierung, als Bürgermeister oder als Mitglied eines Gemeinderates oder eines Gemeindevorstandes gewährt werden,
-- d) ein Diensteinkommen oder einen Ruhe-(Versorgungs-)bezug (ausgenommen eine Hilflosenzulage) aus einem Dienstverhältnis zu einer Gebietskörperschaft, zu einem Fonds, zu einer Stiftung oder zu einer Anstalt, die von Organen einer Gebietskörperschaft oder von Personen (Personengemeinschaften) verwaltet werden, die hiezu von Organen dieser Körperschaft bestellt sind,
-- e) ein Einkommen oder einen Ruhegenuß aus der Tätigkeit als Mitglied des Vorstandes oder als Geschäftsführer von Unternehmungen, die Gesellschaften, Unternehmungen oder Betriebe zum Gegenstand haben, die vom Verstaatlichungsgesetz, BGBl. Nr. 168/1946, oder vom zweiten Verstaatlichungsgesetz, BGBl. Nr. 81/1947, erfaßt sind, oder von sonstigen Unternehmungen, bei denen oberste Organe der Vollziehung des Bundes einschließlich der Bundesregierung bzw. oberste Organe der Vollziehung des Landes einschließlich der Landesregierung hinsichtlich von Gesellschaftsorganen ein Bestellungs- oder Bestätigungsrecht ausüben oder an denen der Bund oder das Land Burgenland mit wenigstens 50 v.H. beteiligt ist, sowie aus der Tätigkeit als Mitglied des Generalrates der Österreichischen Nationalbank,
-- f) Vergütungen aus der Tätigkeit als Mitglied des Aufsichtsrates von Unternehmungen der in lit. e) genannten Art, wobei jedoch die Mitgliedschaft zu zwei Aufsichtsräten außer Betracht bleibt,
-- g) wiederkehrende Geldleistungen aus der gesetzlichen Pensions- und Unfallversicherung (ausgenommen ein Hilflosenzuschuß und Pensionsleistungen auf Grund einer freiwilligen Weiter- oder Höherversicherung),
-- h) einen außerordentlichen Versorgungsgenuß, der im Hinblick auf die Ausübung einer der im § 28 Abs. 1 und 3 genannten Funktionen gewährt wurde,
-so ist der Ruhegenuß nur in dem Ausmaß auszuzahlen, um das die Summe der in lit. a) bis h) genannten Beträge hinter dem Bezug zurückbleibt, der der Bemessung des Ruhebezuges zugrunde gelegt wurde. Für die erforderliche Vergleichsberechnung sind die Bruttobeträge heranzuziehen.
+- c) eine Entschädigung oder einen Ruhebezug nach dem Verfassungsgerichtshofgesetz 1953, BGBl. Nr. 85,
+- d) Zuwendungen, die für die Tätigkeit als ein im § 1 des Bundesgesetzes BGBl. Nr. 273/1972 in der Fassung des Bundesgesetzes BGBl. Nr. 351/1981 angeführtes Organ, als Mitglied einer anderen Landesregierung, als Mitglied eines anderen Landtages, als Bürgermeister oder als Mitglied eines Gemeinderates oder eines Gemeindevorstandes gewährt werden,
+- e) ein Diensteinkommen oder einen Ruhe-(Versorgungs-)bezug (ausgenommen eine Hilflosenzulage) aus einem Dienstverhältnis zu einer Gebietskörperschaft, zu einem Fonds, zu einer Stiftung oder zu einer Anstalt, die von Organen einer Gebietskörperschaft oder von Personen (Personengemeinschaften) verwaltet werden, die hiezu von Organen dieser Körperschaft bestellt sind,
+- f) ein Einkommen oder einen Ruhegenuß aus der Tätigkeit als Mitglied des Vorstandes oder als Geschäftsführer von Unternehmungen, die Gesellschaften, Unternehmungen oder Betriebe zum Gegenstand haben, die vom Verstaatlichungsgesetz, BGBl. Nr. 168/1946, oder vom zweiten Verstaatlichungsgesetz, BGBl. Nr. 81/1947, erfaßt sind, oder von sonstigen Unternehmungen, bei denen oberste Organe der Vollziehung des Bundes einschließlich der Bundesregierung bzw. oberste Organe der Vollziehung des Landes einschließlich der Landesregierung hinsichtlich von Gesellschaftsorganen ein Bestellungs- oder Bestätigungsrecht ausüben oder an denen der Bund oder das Land Burgenland mit wenigstens 50 v.H. beteiligt ist, sowie aus der Tätigkeit als Mitglied des Generalrates der Österreichischen Nationalbank,
+- g) Vergütungen aus der Tätigkeit als Mitglied des Aufsichtsrates von Unternehmungen der in lit. f genannten Art, wobei jedoch die Mitgliedschaft zu zwei Aufsichtsräten außer Betracht bleibt,
+- h) wiederkehrende Geldleistungen aus der gesetzlichen Pensions- und Unfallversicherung (ausgenommen ein Hilflosenzuschuß und Pensionsleistungen auf Grund einer freiwilligen Weiter- oder Höherversicherung),
+- i) einen außerordentlichen Versorgungsgenuß, der im Hinblick auf die Ausübung einer der im § 28 Abs. 1 und 3 genannten Funktionen gewährt wurde,
+so ist der Ruhegenuß nur in dem Ausmaß auszuzahlen, um das die Summe der in lit. a bis i genannten Beträge hinter dem Bezug zurückbleibt, der der Bemessung des Ruhebezuges zugrunde gelegt wurde. Für die erforderliche Vergleichsberechnung sind die Bruttobeträge heranzuziehen.
 
 ## § 32
 <!-- {"label":"§ 32","id":"LBG40012402","since":"1972-07-01"} -->
