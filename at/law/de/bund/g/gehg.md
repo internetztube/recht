@@ -381,7 +381,7 @@ Fehlgeldentschädigung
 (2) Die Fehlgeldentschädigung ist unter Zugrundelegung von Erfahrungswerten nach Billigkeit zu bemessen. Die Bemessung bedarf der Zustimmung des Bundeskanzlers und des Bundesministers für Finanzen.
 
 ## § 20b
-<!-- {"label":"§ 20b","id":"NOR12100120","since":"1984-01-01","amended_by":"BGBl. Nr. 656/1983"} -->
+<!-- {"label":"§ 20b","id":"NOR12102964","since":"1987-09-01","amended_by":"BGBl. Nr. 237/1987"} -->
 
 Fahrtkostenzuschuß
 § 20b. (1) Dem Beamten gebührt ein Fahrtkostenzuschuß, wenn
@@ -389,7 +389,11 @@ Fahrtkostenzuschuß
 - 2. er diese Wegstrecke an den Arbeitstagen regelmäßig zurücklegt und
 - 3. die notwendigen monatlichen Fahrtauslagen für das billigste öffentliche Beförderungsmittel, das für den Beamten zweckmäßigerweise in Betracht kommt, den Fahrtkostenanteil übersteigen, den der Beamte nach Abs. 3 selbst zu tragen hat.
 (2) Soweit für Wegstrecken zwischen der nächstgelegenen Wohnung und der Dienststelle ein öffentliches Beförderungsmittel nicht in Betracht kommt und diese Wegstrecken in einer Richtung mehr als zwei Kilometer betragen, sind die monatlichen Fahrtauslagen hiefür nach den billigsten für Personenzüge zweiter Klasse in Betracht kommenden Fahrtkosten - gemessen an der kürzesten Wegstrecke - zu ermitteln.
-(3) Der Fahrtkostenanteil, den der Beamte selbst zu tragen hat (Eigenanteil), ist durch Verordnung der Bundesregierung mit dem Betrag festzusetzen, dessen Tragung allen Beamten billigerweise zumutbar ist.
+(3) Der Fahrtkostenanteil, den der Beamte selbst zu tragen hat (Eigenanteil), beträgt
+- 1. ab 1. September 1987 280 S,
+- 2. ab 1. September 1988 350 S,
+- 3. ab 1. September 1989 380 S
+monatlich, jedenfalls aber die Kosten eines vom Beamten zu benützenden innerstädtischen Massenbeförderungsmittels im Dienstort. Müssen vom Beamten im Dienstort mehrere innerstädtische Massenbeförderungsmittel benützt werden, die nicht miteinander in Tarifgemeinschaft stehen, so ist für die Berechnung der Kosten des innerstädtischen Massenbeförderungsmittels jenes Massenbeförderungsmittel heranzuziehen, dessen monatliche Kosten den im ersten Satz angeführten Betrag am weitesten übersteigen.
 (4) Der Fahrtkostenzuschuß gebührt im Ausmaß von elf Zwölfteln des Betrages, um den die notwendigen monatlichen Fahrtauslagen (Abs. 1 Z 3) den Eigenanteil übersteigen. Der Auszahlungsbetrag ist in der Weise auf volle Schillinge zu runden, daß Beträge unter 50 Groschen unberücksichtigt bleiben und Beträge von 50 und mehr Groschen auf den nächsten vollen Schillingbetrag ergänzt werden.
 (5) Kein Bestandteil der monatlichen Fahrtauslagen sind die Kosten für einen Ermäßigungsausweis eines öffentlichen Beförderungsmittels. Diese Kosten sind, sofern der Beamte Anspruch auf Auszahlung eines Fahrtkostenzuschusses hat, gemeinsam mit dem Betrag zu ersetzen, der für den auf die Geltendmachung dieser Kosten folgenden übernächsten Monat gebührt.
 (6) Der Beamte ist vom Anspruch auf Fahrtkostenzuschuß ausgeschlossen, solange er
