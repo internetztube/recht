@@ -645,7 +645,7 @@ Zur Entgegennahme mündlicher Anbringen ist die Abgabenbehörde nur während der
 § 86. Anbringen, die nicht unter § 85 Abs. 1 fallen, können mündlich vorgebracht werden, soweit nicht die Wichtigkeit oder der Umfang des Anbringens Schriftlichkeit erfordert, in welchem Fall § 85 Abs. 3 mit Ausnahme von lit. a und b sinngemäß anzuwenden ist.
 
 ## § 86a
-<!-- {"label":"§ 86a","id":"NOR12050425","since":"1990-01-01","amended_by":"BGBl. Nr. 660/1989"} -->
+<!-- {"label":"§ 86a","id":"NOR12054058","since":"1994-08-27","amended_by":"BGBl. Nr. 681/1994"} -->
 
 §86a. (1) Anbringen, für die Abgabenvorschriften Schriftlichkeit vorsehen oder gestatten, können auch telegraphisch, fernschriftlich oder, soweit es durch Verordnung des Bundesministers für Finanzen zugelassen wird, im Wege automationsunterstützter Datenübertragung eingereicht werden. Die für schriftliche Anbringen geltenden Bestimmungen sind auch in diesen Fällen mit der Maßgabe anzuwenden, daß das Fehlen einer Unterschrift keinen Mangel darstellt. Die Abgabenbehörde kann jedoch, wenn es die Wichtigkeit des Anbringens zweckmäßig erscheinen läßt, dem Einschreiter die unterschriebene Bestätigung des Anbringens mit dem Hinweis auftragen, daß dieses nach fruchtlosem Ablauf einer gleichzeitig zu bestimmenden angemessenen Frist als zurückgenommen gilt.
 (2) Der Bundesminister für Finanzen kann durch Verordnung bestimmen,
@@ -687,6 +687,14 @@ Zur Entgegennahme mündlicher Anbringen ist die Abgabenbehörde nur während der
 §90. (1) Die Abgabenbehörde hat den Parteien die Einsicht und Abschriftnahme der Akten oder Aktenteile zu gestatten, deren Kenntnis zur Geltendmachung oder Verteidigung ihrer abgabenrechtlichen Interessen oder zur Erfüllung abgabenrechtlicher Pflichten erforderlich ist.
 (2) Von der Akteneinsicht ausgenommen sind Beratungsprotokolle, Amtsvorträge, Erledigungsentwürfe und sonstige Schriftstücke (Mitteilungen anderer Behörden Meldungen, Berichte und dergleichen), deren Einsichtnahme eine Schädigung berechtigter Interessen dritter Personen herbeiführen würde.
 (3) Gegen die Verweigerung der Akteneinsicht ist ein abgesondertes Rechtsmittel nicht zulässig.
+
+## § 90a
+<!-- {"label":"§ 90a","id":"NOR12053986","since":"1994-08-27","amended_by":"BGBl. Nr. 680/1994"} -->
+
+§90a. (1) Soweit durch Verordnung zugelassen, kann die Abgabenbehörde Akteneinsicht (§90) auch in automationsunterstützter Form gestatten. Diese Akteneinsicht ist gegen Kostenersatz so zu ermöglichen, daß die Partei sowie der von der Partei bevollmächtigte Notar, Rechtsanwalt oder Wirtschaftstreuhänder auf Antrag der Partei berechtigt werden, Daten dieser Partei im Wege einer automationsunterstützten Datenübertragung mit einem Datenendgerät abzufragen und auszugeben.
+(2) Die Bewilligung zur Abfrage darf nur unter dem Vorbehalt des Widerrufs erteilt werden und kann mit Bedingungen und Auflagen, die der Datensicherheit dienen, verbunden werden. Die Bewilligung ist zu widerrufen, wenn sich die tatsächlichen oder rechtlichen Verhältnisse geändert haben, die für die Erteilung der Bewilligung maßgebend gewesen sind, oder wenn das Vorhandensein dieser Verhältnisse zu Unrecht angenommen worden ist.
+(3) Der technische und organisatorische Ablauf des dabei anzuwendenden Verfahrens sowie die Höhe des Kostenersatzes sind durch Verordnung zu bestimmen. In der Verordnung kann vorgesehen werden, daß sich die Abgabenbehörde einer bestimmten geeigneten öffentlich-rechtlichen oder privatrechtlichen Übermittlungsstelle bedienen kann.
+(4) Der Bund leistet keine Gewähr für die Richtigkeit der abgefragten Daten.
 
 ## § 91
 <!-- {"label":"§ 91","id":"NOR12043864","since":"1980-04-19","amended_by":"BGBl. Nr. 151/1980"} -->
@@ -735,12 +743,13 @@ Zur Entgegennahme mündlicher Anbringen ist die Abgabenbehörde nur während der
 § 96. Alle schriftlichen Ausfertigungen der Abgabenbehörden müssen die Bezeichnung der Behörde enthalten sowie mit Datum und mit der Unterschrift dessen versehen sein, der die Erledigung genehmigt hat. An die Stelle der Unterschrift des Genehmigenden kann, soweit nicht in Abgabenvorschriften die eigenhändige Unterfertigung angeordnet ist, die Beglaubigung treten, daß die Ausfertigung mit der genehmigten Erledigung des betreffenden Geschäftsstückes übereinstimmt und das Geschäftsstück die eigenhändig beigesetzte Genehmigung aufweist. Ausfertigungen, die mittels automationsunterstützter Datenverarbeitung erstellt werden, bedürfen weder einer Unterschrift noch einer Beglaubigung und gelten, wenn sie weder eine Unterschrift noch eine Beglaubigung aufweisen, als durch den Leiter der auf der Ausfertigung bezeichneten Abgabenbehörde genehmigt.
 
 ## § 97
-<!-- {"label":"§ 97","id":"NOR12043870","since":"1983-03-01","amended_by":"BGBl. Nr. 201/1982"} -->
+<!-- {"label":"§ 97","id":"NOR12053987","since":"1994-08-27","amended_by":"BGBl. Nr. 680/1994"} -->
 
 §97. (1) Erledigungen werden dadurch wirksam, daß sie demjenigen bekanntgegeben werden, für den sie ihrem Inhalt nach bestimmt sind. Die Bekanntgabe erfolgt
 - a) bei schriftlichen Erledigungen, wenn nicht in besonderen Vorschriften die öffentliche Bekanntmachung oder die Auflegung von Listen vorgesehen ist, durch Zustellung;
 - b) bei mündlichen Erledigungen durch deren Verkündung.
 (2) Ist in einem Fall, in dem §191 Abs.4 oder §194 Abs.5 Anwendung findet, die Rechtsnachfolge (Nachfolge im Besitz) nach Zustellung des Bescheides an den Rechtsvorgänger (Vorgänger) eingetreten, gilt mit der Zustellung an den Rechtsvorgänger (Vorgänger) auch die Bekanntgabe des Bescheides an den Rechtsnachfolger (Nachfolger) als vollzogen.
+(3) An Stelle der Zustellung der schriftlichen Ausfertigung einer behördlichen Erledigung kann deren Inhalt auch telegraphisch oder fernschriftlich mitgeteilt werden. Darüber hinaus kann durch Verordnung des Bundesministers für Finanzen die Mitteilung des Inhalts von Erledigungen auch im Wege automationsunterstützter Datenübertragung oder in jeder anderen technisch möglichen Weise vorgesehen werden, wobei zugelassen werden kann, daß sich die Behörde einer bestimmten geeigneten öffentlich-rechtlichen oder privatrechtlichen Übermittlungsstelle bedienen darf. In der Verordnung sind technische oder organisatorische Maßnahmen festzulegen, die gewährleisten, daß die Mitteilung in einer dem Stand der Technik entsprechenden sicheren und nachprüfbaren Weise erfolgt und den Erfordernissen des Datenschutzes genügt. Die Mitteilung des Inhalts von Erledigungen in der durch Verordnung vorgesehenen Weise ist überdies nur zulässig, wenn ihr der Empfänger für das Verfahren, in dem die Erledigung ergeht, ausdrücklich und schriftlich zugestimmt hat; sie hat an das vom Empfänger bekanntgegebene Empfangsgerät zu erfolgen. Mit der Zustimmung übernimmt der Empfänger auch die Verantwortung für die Datensicherheit des mitgeteilten Inhalts der Erledigung im Sinne des Datenschutzgesetzes. §96 letzter Satz gilt sinngemäß.
 
 ## § 98
 <!-- {"label":"§ 98","id":"NOR12043871","since":"1983-03-01","amended_by":"BGBl. Nr. 201/1982"} -->
@@ -801,7 +810,7 @@ Zur Entgegennahme mündlicher Anbringen ist die Abgabenbehörde nur während der
 (3) Gegen die Ablehnung eines Antrages auf Verlängerung einer Frist ist ein abgesondertes Rechtsmittel nicht zulässig.
 
 ## § 111
-<!-- {"label":"§ 111","id":"NOR12043884","since":"1980-04-19","amended_by":"BGBl. Nr. 151/1980"} -->
+<!-- {"label":"§ 111","id":"NOR12054059","since":"1994-08-27","amended_by":"BGBl. Nr. 681/1994"} -->
 
 **J. Zwangs- und Ordnungsstrafen.**
 §111. (1) Die Abgabenbehörden sind berechtigt, die Befolgung ihrer auf Grund gesetzlicher Befugnisse getroffenen Anordnungen zur Erbringung von Leistungen, die sich wegen ihrer besonderen Beschaffenheit durch einen Dritten nicht bewerkstelligen lassen, durch Verhängung einer Zwangsstrafe zu erzwingen.
@@ -1140,7 +1149,7 @@ automationsunterstützt geführte Firmenbuch zu nehmen. Diese Berechtigung umfa�
 § 159. § 158 Abs. 1 gilt auch für Ersuchschreiben an Notare, soweit sich das Ersuchen auf die Tätigkeit der Notare im Rahmen ihres gesetzlichen Wirkungskreises als Gerichtskommissäre oder auf Notariatsakte mit Ausnahme der noch nicht kundgemachten letztwilligen Anordnungen bezieht. Die Beantwortung solcher Ersuchschreiben darf nicht mit dem Hinweis auf gesetzliche Verpflichtungen zur Verschwiegenheit abgelehnt werden.
 
 ## § 160
-<!-- {"label":"§ 160","id":"NOR12052922","since":"1993-12-01","amended_by":"BGBl. Nr. 818/1993"} -->
+<!-- {"label":"§ 160","id":"NOR12054078","since":"1994-08-27","amended_by":"BGBl. Nr. 682/1994"} -->
 
 §160. (1) Eintragungen in das Grundbuch, denen Rechtsvorgänge über den Erwerb von Grundstücken zugrunde liegen, mit Ausnahme von Vormerkungen sowie von Eintragungen gemäß §13 und §18 Abs.1 und 3 Liegenschaftsteilungsgesetz, dürfen erst dann vorgenommen werden, wenn eine Bescheinigung des Finanzamtes vorliegt, daß der Eintragung hinsichtlich der Grunderwerbsteuer und der Erbschafts- und Schenkungssteuer Bedenken nicht entgegenstehen.
 (2) Eintragungen von Vorgängen in das Firmenbuch, die Gegenstand der Gesellschaftsteuer sind, dürfen erst dann vorgenommen werden, wenn eine Bescheinigung des Finanzamtes vorgelegt wird, daß der Eintragung hinsichtlich der Gesellschaftsteuer Bedenken nicht entgegenstehen. Eintragungen in das Firmenbuch über geleistete Einzahlungen auf das Gesellschaftskapital einer Kapitalgesellschaft sind hievon ausgenommen.
@@ -1468,7 +1477,7 @@ C. Steuermeßbeträge.
 - c) wenn in einer Mehrheit von gleichgelagerten Fällen der behördliche Verwaltungsaufwand außer Verhältnis zur Höhe der festzusetzenden Abgabe steht.
 
 ## § 207
-<!-- {"label":"§ 207","id":"NOR12052924","since":"1993-12-01","amended_by":"BGBl. Nr. 818/1993"} -->
+<!-- {"label":"§ 207","id":"NOR12054066","since":"1994-08-27","amended_by":"BGBl. Nr. 681/1994"} -->
 
 **E. Verjährung.**
 §207. (1) Das Recht, eine Abgabe festzusetzen, unterliegt nach Maßgabe der nachstehenden Bestimmungen der Verjährung.
@@ -1494,7 +1503,7 @@ C. Steuermeßbeträge.
 (3) Das Recht auf Festsetzung einer Abgabe verjährt spätestens fünfzehn Jahre nach Entstehung des Abgabenanspruches (§4). In den Fällen eines Erwerbes von Todes wegen oder einer Zweckzuwendung von Todes wegen verjährt das Recht auf Festsetzung der Erbschafts- und Schenkungssteuer jedoch spätestens fünfzehn Jahre nach dem Zeitpunkt der Anzeige.
 
 ## § 209a
-<!-- {"label":"§ 209a","id":"NOR12052165","since":"1993-01-13","amended_by":"BGBl. Nr. 12/1993"} -->
+<!-- {"label":"§ 209a","id":"NOR12054067","since":"1994-08-27","amended_by":"BGBl. Nr. 681/1994"} -->
 
 §209a. (1) Einer Abgabenfestsetzung, die in einer Berufungsentscheidung zu erfolgen hat, steht der Eintritt der Verjährung nicht entgegen.
 (2) Hängt eine Abgabenfestsetzung unmittelbar oder mittelbar von der Erledigung einer Berufung oder eines in Abgabenvorschriften vorgesehenen Antrages (§85) ab, so steht der Abgabenfestsetzung der Eintritt der Verjährung nicht entgegen, wenn die Berufung oder der Antrag vor diesem Zeitpunkt oder vor Ablauf der Frist des §304 eingebracht wurde.
@@ -1546,7 +1555,7 @@ Abgabenbetrages eine Nachfrist von zwei Wochen zu setzen.
 (4) Die für Ansuchen um Zahlungserleichterungen geltenden Vorschriften sind auf Berufungen gegen die Abweisung derartiger Ansuchen und auf Anträge auf Entscheidung über solche Berufungen durch die Abgabenbehörde zweiter Instanz (§276) sinngemäß anzuwenden.
 
 ## § 212a
-<!-- {"label":"§ 212a","id":"NOR12052927","since":"1994-01-01","amended_by":"BGBl. Nr. 818/1993"} -->
+<!-- {"label":"§ 212a","id":"NOR12053988","since":"1994-08-27","amended_by":"BGBl. Nr. 680/1994"} -->
 
 §212a. (1) Die Einhebung einer Abgabe, deren Höhe unmittelbar oder mittelbar von der Erledigung einer Berufung abhängt, ist auf Antrag des Abgabepflichtigen insoweit auszusetzen, als eine Nachforderung unmittelbar oder mittelbar auf einen Bescheid, der von einem Anbringen abweicht, oder auf einen Bescheid, dem kein Anbringen zugrunde liegt, zurückzuführen ist, höchstens jedoch im Ausmaß der sich bei einer dem Begehren des Abgabepflichtigen Rechnung tragenden Berufungserledigung ergebenden Herabsetzung der Abgabenschuld. Dies gilt sinngemäß, wenn mit einer Berufung die Inanspruchnahme für eine Abgabe angefochten wird.
 (2) Die Aussetzung der Einhebung ist nicht zu bewilligen,
@@ -1570,7 +1579,7 @@ erfolgte.
 (7) Für die Entrichtung einer Abgabe, deren Einhebung ausgesetzt wurde, steht dem Abgabepflichtigen eine Frist bis zum Ablauf eines Monats ab Bekanntgabe des Bescheides über den Ablauf der Aussetzung (Abs.5) oder eines die Aussetzung betreffenden Bescheides gemäß §294 zu.
 (8) Zur Entrichtung oder Tilgung von Abgabenschuldigkeiten, deren Einhebung ausgesetzt ist, dürfen Zahlungen, sonstige Gutschriften (§213 Abs.1) sowie Guthaben (§215 Abs.4) nur auf Verlangen des Abgabepflichtigen verwendet werden. Hiebei ist §214 Abs.4 sinngemäß anzuwenden, wenn bei Bekanntgabe des Verwendungszweckes auf den Umstand der Aussetzung der Einhebung der zu entrichtenden oder zu tilgenden Abgabenschuldigkeit ausdrücklich hingewiesen wurde.
 (9) Für Abgabenschuldigkeiten sind
-- a) solange auf Grund eines Antrages auf Aussetzung der Einhebung, über den noch nicht entschieden wurde, Einbringungsmaßnahmen weder eingeleitet noch festgesetzt werden (§230 Abs.6) oder
+- a) solange auf Grund eines Antrages auf Aussetzung der Einhebung, über den noch nicht entschieden wurde, Einbringungsmaßnahmen weder eingeleitet noch fortgesetzt werden (§230 Abs.6) oder
 - b) soweit infolge einer Aussetzung der Einhebung ein Zahlungsaufschub eintritt,
 Aussetzungszinsen in Höhe von einem Prozent über dem jeweils geltenden Zinsfuß für Eskontierungen der Oesterreichischen Nationalbank pro Jahr zu entrichten. Im Fall der nachträglichen Herabsetzung einer Abgabenschuld hat die Berechnung der Aussetzungszinsen unter rückwirkender Berücksichtigung des Herabsetzungsbetrages zu erfolgen. Wird einem Antrag auf Aussetzung der Einhebung nicht stattgegeben, so sind Aussetzungszinsen vor der Erlassung des diesen Antrag erledigenden Bescheides nicht festzusetzen. Im Fall der Bewilligung der Aussetzung der Einhebung sind Aussetzungszinsen vor der Verfügung des Ablaufes (Abs.5) oder des Widerrufes der Aussetzung nicht festzusetzen.
 
@@ -1730,7 +1739,7 @@ D. Allgemeine Bestimmungen über die Einbringung und Sicherstellung.
 § 229. Als Grundlage für die Einbringung ist über die vollstreckbar gewordenen Abgabenschuldigkeiten ein Rückstandsausweis auszufertigen. Dieser hat Namen und Anschrift des Abgabepflichtigen, den Betrag der Abgabenschuld, zergliedert nach Abgabenschuldigkeiten, und den Vermerk zu enthalten, daß die Abgabenschuld vollstreckbar geworden ist (Vollstreckbarkeitsklausel). Der Rückstandsausweis ist Exekutionstitel für das finanzbehördliche und gerichtliche Vollstreckungsverfahren.
 
 ## § 230
-<!-- {"label":"§ 230","id":"NOR12043731","since":"1989-01-01","amended_by":"BGBl. Nr. 412/1988"} -->
+<!-- {"label":"§ 230","id":"NOR12054073","since":"1994-08-27","amended_by":"BGBl. Nr. 681/1994"} -->
 
 2. Hemmung der Einbringung.
 §230. (1) Wenn eine vollstreckbar gewordene Abgabenschuldigkeit gemäß §227 eingemahnt werden muß, dürfen Einbringungsmaßnahmen erst nach ungenütztem Ablauf der Mahnfrist, bei Einziehung durch Postauftrag erst zwei Wochen nach Absendung des Postauftrages oder bei früherem Rücklangen des nicht eingelösten Postauftrages eingeleitet werden. Ferner dürfen, wenn die Abgabenbehörde eine Abgabenschuldigkeit einmahnt, ohne daß dies erforderlich gewesen wäre, innerhalb der Mahnfrist Einbringungsmaßnahmen weder eingeleitet noch fortgesetzt werden.
@@ -1847,7 +1856,7 @@ A. Ordentliche Rechtsmittel.
 § 244. Gegen nur das Verfahren betreffende Verfügungen ist ein abgesondertes Rechtsmittel nicht zulässig. Sie können erst in der Berufung gegen den die Angelegenheit abschließenden Bescheid angefochten werden.
 
 ## § 245
-<!-- {"label":"§ 245","id":"NOR12044021","since":"1980-04-19","amended_by":"BGBl. Nr. 151/1980"} -->
+<!-- {"label":"§ 245","id":"NOR12054074","since":"1994-08-27","amended_by":"BGBl. Nr. 681/1994"} -->
 
 **2. Einbringung.**
 §245. (1) Die Berufungsfrist beträgt einen Monat, bei zollamtlichen Bestätigungen (§59 Zollgesetz1955, BGBl. Nr.129), die als Bescheide gelten, zwei Monate. Enthält ein Bescheid die Ankündigung, daß noch eine Begründung zum Bescheid ergehen wird, so wird die Berufungsfrist nicht vor Bekanntgabe der fehlenden Begründung oder der Mitteilung, daß die Ankündigung als gegenstandslos zu betrachten ist, in Lauf gesetzt.
@@ -2252,7 +2261,7 @@ und die Kenntnis dieser Umstände allein oder in Verbindung mit dem sonstigen Er
 (4) Eine Wiederaufnahme des Verfahrens von Amts wegen ist unter den Voraussetzungen des Abs.1 lit.a und c und in allen Fällen zulässig, in denen Tatsachen oder Beweismittel neu hervorkommen, die im Verfahren nicht geltend gemacht worden sind, und die Kenntnis dieser Umstände allein oder in Verbindung mit dem sonstigen Ergebnis des Verfahrens einen im Spruch anders lautenden Bescheid herbeigeführt hätte.
 
 ## § 304
-<!-- {"label":"§ 304","id":"NOR12052167","since":"1993-01-13"} -->
+<!-- {"label":"§ 304","id":"NOR12054075","since":"1994-08-27","amended_by":"BGBl. Nr. 681/1994"} -->
 
 §304. Nach Eintritt der Verjährung ist eine Wiederaufnahme des Verfahrens ausgeschlossen sofern ihr nicht ein vor diesem Zeitpunkt oder vor Ablauf einer Frist von zehn Jahren ab dem Zeitpunkt des Entstehens des Abgabenanspruches (§4) eingebrachter Antrag gemäß §303 Abs.1 zugrunde liegt.
 
@@ -2277,14 +2286,14 @@ und die Kenntnis dieser Umstände allein oder in Verbindung mit dem sonstigen Er
 (3) Durch die Aufhebung des die Wiederaufnahme des Verfahrens bewilligenden oder verfügenden Bescheides tritt das Verfahren in die Lage zurück, in der es sich vor seiner Wiederaufnahme befunden hat.
 
 ## § 308
-<!-- {"label":"§ 308","id":"NOR12043718","since":"1987-07-18","amended_by":"BGBl. Nr. 312/1987"} -->
+<!-- {"label":"§ 308","id":"NOR12053989","since":"1994-08-27","amended_by":"BGBl. Nr. 680/1994"} -->
 
 3. Wiedereinsetzung in den vorigen Stand.
 §308. (1) Gegen die Versäumung einer Frist (§§108 bis 110) ist auf Antrag der Partei, die durch die Versäumung einen Rechtsnachteil erleidet, die Wiedereinsetzung in den vorigen Stand zu bewilligen, wenn die Partei glaubhaft macht, daß sie durch ein unvorhergesehenes oder unabwendbares Ereignis verhindert war, die Frist einzuhalten. Daß der Partei ein Verschulden an der Versäumung zur Last liegt, hindert die Bewilligung der Wiedereinsetzung nicht, wenn es sich nur um einen minderen Grad des Versehens handelt.
 (2) Der Wiedereinsetzungsantrag kann nicht auf Umstände gestützt werden, die die Abgabenbehörde schon früher für unzureichend befunden hat, um die Verlängerung der versäumten Frist zu bewilligen.
 (3) Der Antrag auf Wiedereinsetzung muß binnen Monatsfrist nach Aufhören des Hindernisses bei der Abgabenbehörde eingebracht werden, bei der die Frist wahrzunehmen war. Gleichzeitig mit dem Wiedereinsetzungsantrag hat der Antragsteller die versäumte Handlung nachzuholen.
 (4) Wenn die örtliche Zuständigkeit zur Abgabenerhebung auf eine andere Abgabenbehörde übergegangen ist, kann der Antrag (Abs.2) unter gleichzeitiger Nachholung der versäumten Handlung auch bei der Abgabenbehörde erster Instanz eingebracht werden, die im Zeitpunkt der Antragstellung zur Abgabenerhebung örtlich zuständig ist.
-(5) Die Abs.1 und 3 sind in jenen Fällen, in denen ein Antrag auf Durchführung eines Jahresausgleiches auf Grund einkommensteuerrechtlicher Vorschriften beim Arbeitgeber einzubringen gewesen wäre, sinngemäß mit der Maßgabe anzuwenden, daß der Antrag auf Wiedereinsetzung in den vorigen Stand beim Wohnsitzfinanzamt des Arbeitnehmers einzubringen ist, das auch darüber zu entscheiden hat.
+(5) (Anm.: aufgehoben durch BGBl. Nr.680/1994)
 
 ## § 309
 <!-- {"label":"§ 309","id":"NOR12043719","since":"1987-07-18","amended_by":"BGBl. Nr. 312/1987"} -->
