@@ -158,6 +158,17 @@ erforderliche Zeitraum bereits verstrichen, so sind der Bundestheaterbedienstete
 - 3. bei Tanzsolisten der Höchstbezug einschließlich der Dienstalterszulage eines Mitgliedes des Ballettkorps der Staatsoper,
 - 4. bei Orchestersolisten der Höchstbezug einschließlich der Dienstalterszulage eines Mitgliedes des Orchesters der Staatsoper.
 
+## § 5b
+<!-- {"label":"§ 5b","id":"NOR40069216","since":"2002-01-01","amended_by":"BGBl. I Nr. 80/2005"} -->
+
+**Ruhegenußbemessungsgrundlage**
+§ 5b. (Anm.: Abs. 1 bis 6 treten mit 1.1.2003 in Kraft)
+(7) Bei Vorliegen einer als Ballettmitglied zurückgelegten Dienstzeit von mindestens 396 Monaten darf die Ruhegenussbemessungsgrundlage abweichend von Abs. 6 71% der Ruhegenussberechnungsgrundlage nicht unterschreiten. Dieser Prozentsatz vermindert sich für jeweils zwölf auf 396 fehlende Monate der als Ballettmitglied zurückgelegten Dienstzeit um einen Prozentpunkt, darf jedoch 62 nicht unterschreiten.
+(8) Zur als Ballettmitglied zurückgelegten Dienstzeit im Sinne des Abs. 7 zählen
+- 1. jeder Monat des Dienstverhältnisses, für den das Ballettmitglied einen erhöhten Pensionsbeitrag nach § 10 Abs. 2 Z 1 oder Abs. 3 Z 1 geleistet hat, und
+- 2. Zeiten des Beschäftigungsverbotes nach dem MSchG oder einer Karenz (eines Karenzurlaubes) nach dem MSchG oder dem VKG oder entsprechenden Regelungen.
+(Anm.: Abs. 9 tritt mit 1.1.2003 in Kraft)
+
 ## § 6
 <!-- {"label":"§ 6","id":"NOR40020527","since":"2000-10-01","amended_by":"BGBl. I Nr. 86/2001"} -->
 
@@ -313,7 +324,7 @@ des Ruhegenusses.
     - aa) Ballettmitglied oder Solosänger um 0,233%,
     - bb) sonstiger Bundestheaterbediensteter um 0,167%
 der Ruhegenussbemessungsgrundlage. Das sich daraus ergebende Prozentausmaß ist auf zwei Kommastellen zu runden.
-- 4. § 5 Abs. 7 ist mit der Maßgabe anzuwenden, dass die Ruhegenussbemessungsgrundlage bei Vorliegen einer als Ballettmitglied zurückgelegten Dienstzeit von 280 Monaten 71% der Ruhegenussermittlungsgrundlage nicht unterschreiten darf und sich dieser Prozentsatz für jeweils zehn auf die Zahl 280 fehlende Monate um einen Prozentpunkt vermindert, jedoch 62 nicht unterschreiten darf.
+- 4. § 5b Abs. 7 ist mit der Maßgabe anzuwenden, dass die Ruhegenussbemessungsgrundlage bei Vorliegen einer als Ballettmitglied zurückgelegten Dienstzeit von 336 Monaten 71% der Ruhegenussermittlungsgrundlage nicht unterschreiten darf und sich dieser Prozentsatz für jeweils zwölf auf 336 fehlende Monate um einen Prozentpunkt vermindert, jedoch 62 nicht unterschreiten darf.
 (2) Ist am 1. Jänner 1996 bereits die Hälfte des
 - 1. für die nächste Vorrückung oder
 - 2. für das Erreichen der Dienstalterszulage
