@@ -55,16 +55,6 @@ Für die Regelung der Gleichbehandlung von Frau und Mann im Arbeitsleben in der 
 
 § 17. Die Arbeitgeber und alle Beschäftigten der betroffenen Betriebe sind durch die Landesgesetzgebung zu verpflichten, eine Gleichbehandlungskommission die für die Durchführung ihrer Aufgaben erforderlichen Auskünfte zu erteilen.
 
-## § 19
-<!-- {"label":"§ 19","id":"NOR12099283","since":"1985-07-13"} -->
-
-§ 19. (Anm.: aufgehoben durch Art. I Z 11, BGBl. Nr. 290/1985)
-
-## § 20
-<!-- {"label":"§ 20","id":"NOR12099284","since":"1985-07-13"} -->
-
-§ 20. (Anm.: aufgehoben durch Art. I Z 11, BGBl. Nr. 290/1985)
-
 ## § 22
 <!-- {"label":"§ 22","id":"NOR12099286","since":"1979-07-01"} -->
 
