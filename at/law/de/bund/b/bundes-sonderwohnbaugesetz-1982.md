@@ -30,11 +30,12 @@ language_status: "official"
 - 5. das Land Zuschüsse, die nicht aus Mitteln nach dem Wohnbauförderungsgesetz 1984 gedeckt werden dürfen, in mindestens gleicher Höhe wie der Bund gewährt oder nachweist, daß die Gemeinde die Leistung dieser Zuschüsse, einschließlich ihrer allfälligen Änderungen gemäß Z 6, ganz oder teilweise übernommen hat.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR40255286","since":"1982-04-16"} -->
+<!-- {"label":"§ 3","id":"NOR12149263","since":"1983-12-31","amended_by":"BGBl. Nr. 661/1983"} -->
 
-§ 3. Die Gewährung von Zuschüssen setzt voraus, daß sich der Förderungswerber verpflichtet,
-1. in den ersten zwei Jahren der Tilgung eine Annuität von 3 vH und in der Folge jeweils eine jährlich gegenüber der unmittelbar vorangegangenen Annuität um 5 vH erhöhte Annuität zu leisten;
-2. die Wohnungen nur an Personen zu vergeben, deren jährliches Einkommen im Sinne des § 2 Abs. 1 Z 12 Wohnbauförderungsgesetz 1968 zwei Drittel des Familieneinkommens des im § 8 Abs. 3 Wohnbauförderungsgesetz 1968 festgesetzten Betrages nicht übersteigt. Dieser Grenzwert erhöht sich in dem in § 8 Abs. 3 Wohnbauförderungsgesetz 1968 festgesetzten Ausmaß.
+§ 3. (1) Die Gewährung von Zuschüssen setzt voraus, daß sich der Förderungswerber verpflichtet,
+- 1. in den ersten drei Jahren der Tilgung zur Annuität 3 vH des Darlehensbetrages und in der Folge einen gemäß Abs. 2 erhöhten Beitrag zur Annuität zu leisten;
+- 2. die Wohnungen nur an Personen zu vergeben, deren jährliches Einkommen (Familieneinkommen) im Sinne des § 2 Abs. 1 Z 12 und 13 Wohnbauförderungsgesetz 1968 den in § 8 Abs. 3 Wohnbauförderungsgesetz 1968 festgesetzten Betrag nicht übersteigt. Dieser Grenzwert erhöht sich in dem in § 8 Abs. 3 Wohnbauförderungsgesetz 1968 festgesetzten Ausmaß.
+(2) Der in Abs. 1 Z 1 angeführte Beitrag zur Annuität erhöht sich ab dem vierten Jahr der Tilgung jährlich entsprechend den Änderungen des vom Österreichischen Statistischen Zentralamt verlautbarten Verbraucherpreisindex 1976 oder eines an seine Stelle getretenen Index. Der Bundesminister für Bauten und Technik kann im Einvernehmen mit dem Bundesminister für Finanzen und nach Anhörung der Länder durch Verordnung einen geringeren Erhöhungssatz festlegen; hiebei ist insbesondere auf die Einkommensentwicklung Bedacht zu nehmen.
 
 ## § 4
 <!-- {"label":"§ 4","id":"NOR12149264","since":"1982-04-16"} -->
@@ -80,11 +81,11 @@ language_status: "official"
 § 9. Im Bundesfinanzgesetz 1982 ist in der Anlage I (Bundesvoranschlag) der Ansatz 1/53214/23 „Zuschüsse nach dem Bundes-Sonderwohnbaugesetz 1982“ zu eröffnen. Der Bundesminister für Finanzen ist ermächtigt, im Jahre 1982 die beim Ansatz 1/53214 anfallenden Mehrausgaben bis zu einer Höhe von 90 Millionen Schilling zu tätigen und die dadurch eintretende Jahresausgabenüberschreitung durch gleichhohe Ausgabenrückstellungen beim Ansatz 1/59839 zu bedecken.
 
 ## § 10
-<!-- {"label":"§ 10","id":"NOR40255287","since":"1982-04-16"} -->
+<!-- {"label":"§ 10","id":"NOR12149271","since":"1983-12-31","amended_by":"BGBl. Nr. 661/1983"} -->
 
 **Schlußbestimmungen**
 § 10. Mit der Vollziehung dieses Bundesgesetzes sind betraut:
-- 1. hinsichtlich der §§ 1 und 4 der Bundesminister für Bauten und Technik,
+- 1. hinsichtlich des § 1, des § 3 Abs. 2 zweiter und dritter Satz und des § 4 Abs. 2 der Bundesminister für Bauten und Technik,
 - 2. hinsichtlich des § 8 Abs. 1 und des § 9 der Bundesminister für Finanzen,
 - 3. hinsichtlich des § 6 Abs. 2 erster Satz der Bundesminister für Bauten und Technik im Einvernehmen mit dem Bundesminister für Finanzen,
 - 4. hinsichtlich des § 8 Abs. 2 der Bundesminister für Justiz im Einvernehmen mit dem Bundesminister für Finanzen,
