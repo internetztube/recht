@@ -311,22 +311,25 @@ Widerruf der Berechtigung
 (2) Weitergehende gegenseitige Amts- und Rechtshilfeabkommen werden dadurch nicht berührt.
 
 ## § 27
-<!-- {"label":"§ 27","id":"NOR40000924","since":"2000-01-01"} -->
+<!-- {"label":"§ 27","id":"NOR40043020","since":"2003-08-13","amended_by":"BGBl. I Nr. 62/2003"} -->
 
 Erlöschen der Berechtigung
 § 27. Die Berechtigung erlischt in folgenden Fällen:
 - 1. bei Tod des Inhabers der Berechtigung, sofern der Aufsichtsbehörde kein Fortbetriebsrecht nach § 28 Abs. 1 angezeigt wird; wenn es sich um keine natürliche Person handelt, bei Untergang des Unternehmens;
 - 2. bei Widerruf der Berechtigung (§ 25);
 - 3. bei Ablauf der Konzessionsdauer ohne vorherige zeitgerechte Einbringung eines Antrages auf Konzessionswiedererteilung (§ 29) oder eines Ansuchens um Verlängerung der Konzessionsdauer (§ 30);
-- 4. im Falle der Enthebung von der Betriebspflicht (§ 24 Abs. 2).
+- 4. im Falle der Enthebung von der Betriebspflicht (§ 24 Abs. 2);
+- 5. im Falle der Übertragung der Konzession (§ 28 Abs. 4).
 
 ## § 28
-<!-- {"label":"§ 28","id":"NOR40000925","since":"2000-01-01"} -->
+<!-- {"label":"§ 28","id":"NOR40043021","since":"2003-08-13","amended_by":"BGBl. I Nr. 62/2003"} -->
 
 Rechtsnachfolge
 § 28. (1) Für den Fall des Todes des Inhabers der Berechtigung gelten für die restliche Dauer der Berechtigung sinngemäß die Vorschriften der Gewerbeordnung 1994, BGBl. Nr. 194, über den Fortbetrieb der Verlassenschaft (§ 42 GewO 1994), des überlebenden Ehegatten und der Deszendenten (§ 43 GewO 1994). Das Fortbetriebsrecht ist der Aufsichtsbehörde anzuzeigen. Ebenso kann eine Enthebung von der Betriebspflicht nur bei der Aufsichtsbehörde beantragt werden.
 (2) Vom Nachweis der fachlichen Eignung eines fortbetriebsberechtigten Ehegatten kann abgesehen werden, wenn diese eine praktische Berufserfahrung von mindestens drei Jahren in der laufenden Geschäftsführung dieses Betriebes besitzt. Andernfalls ist ein Betriebsleiter (§ 10 Abs. 5) zu bestellen.
 (3) Im Falle der Geschäftsunfähigkeit des Inhabers der Berechtigung darf der Sachwalter den Betrieb bis zu höchstens einem Jahr weiterführen. Danach muß ein Betriebsleiter bestellt werden.
+(4) Bei Verschmelzungen, Umwandlungen, Einbringungen, Zusammenschlüssen, Realteilungen und Spaltungen kann das ursprüngliche Recht zur Ausübung der Konzession vom bisherigen Konzessionsinhaber auf den Nachfolgeunternehmer übertragen werden, wenn dieser die Voraussetzungen des § 7 Abs. 1 Z 1 und 2 erfüllt.
+(5) Die Übertragung der Konzession nach Abs. 4 ist von der Aufsichtsbehörde (§ 3 Abs. 1) zu genehmigen, und das Erlöschen der Konzession des bisherigen Konzessionsinhabers ist festzustellen (§ 27 Z 5).
 
 ## § 29
 <!-- {"label":"§ 29","id":"NOR40000926","since":"2000-01-01"} -->
