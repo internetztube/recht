@@ -451,6 +451,17 @@ der allgemeinen Beitragsgrundlage.
 (2) Alle für die Beiträge zur Pflichtversicherung in der Pensionsversicherung geltenden Rechtsvorschriften sind, sofern nichts anderes bestimmt wird, auf den Zusatzbeitrag nach Abs. 1 anzuwenden.
 (Anm.: Abs. 3 aufgehoben durch BGBl. Nr. 411/1996)
 
+## § 51b
+<!-- {"label":"§ 51b","id":"NOR12093501","since":"1996-07-01"} -->
+
+**Zusatzbeitrag in der Krankenversicherung**
+§ 51b. (1) Für in der Krankenversicherung versicherte Personen ist ein Zusatzbeitrag in der Krankenversicherung im Ausmaß von 0,5 vH der (allgemeinen) Beitragsgrundlage zu leisten. Von diesem Zusatzbeitrag entfallen
+- 1. auf den Pflichtversicherten 0,25 vH,
+- 2. auf dessen Dienstgeber 0,25 vH
+der allgemeinen Beitragsgrundlage.
+(2) Alle für die Beiträge zur Pflichtversicherung in der Krankenversicherung geltenden Rechtsvorschriften sind, soweit nichts anderes bestimmt wird, auf den Zusatzbeitrag nach Abs. 1 anzuwenden.
+(Anm.: Abs. 3 aufgehoben durch BGBl. Nr. 411/1996)
+
 ## § 53
 <!-- {"label":"§ 53","id":"NOR12093503","since":"1996-07-01","amended_by":"BGBl. Nr. 201/1996"} -->
 
@@ -2596,6 +2607,14 @@ Für die Feststellung des Eintrittes des Versicherungsfalles gilt § 223 Abs. 1 
 (3) War der Versicherte nicht überwiegend in erlernten (angelernten) Berufen im Sinne der Abs. 1 und 2 tätig, gilt er als invalid, wenn er infolge seines körperlichen oder geistigen Zustandes nicht mehr imstande ist, durch eine Tätigkeit, die auf dem Arbeitsmarkt noch bewertet wird und die ihm unter billiger Berücksichtigung der von ihm ausgeübten Tätigkeiten zugemutet werden kann, wenigstens die Hälfte des Entgeltes zu erwerben, das ein körperlich und geistig gesunder Versicherter regelmäßig durch eine solche Tätigkeit zu erzielen pflegt.
 (4) Abweichend von Abs. 1 und 2 ist dem (der) Versicherten jedenfalls eine Tätigkeit zumutbar, für die er (sie) unter Berücksichtigung der Dauer und des Umfanges seiner (ihrer) Ausbildung sowie der von ihm (ihr) bisher ausgeübten Tätigkeit durch Leistungen der beruflichen Rehabilitation mit Erfolg ausgebildet oder umgeschult worden ist.
 (5) Wurden dem Versicherten Maßnahmen der Rehabilitation gewährt, durch die das im § 300 Abs. 3 angestrebte Ziel erreicht worden ist, so gilt er auch als invalid, wenn seine Arbeitsfähigkeit in den Berufen, zu denen ihn die Rehabilitation befähigt hat, infolge seines körperlichen oder geistigen Zustandes auf weniger als die Hälfte derjenigen eines körperlich und geistig gesunden Versicherten von ähnlicher Ausbildung und gleichwertigen Kenntnissen und Fähigkeiten in jedem dieser Berufe herabgesunken ist.
+
+## § 256
+<!-- {"label":"§ 256","id":"NOR12093769","since":"1996-07-01"} -->
+
+**Dauer des Anspruchs auf Invaliditätspension**
+§ 256. (1) Die Invaliditätspension nach § 254 Abs. 1 gebührt längstens für die Dauer von 24 Monaten ab dem Stichtag. Besteht nach Ablauf der Befristung Invalidität weiter, so ist die Pension jeweils für die Dauer von längstens 24 Monaten weiter zuzuerkennen, sofern die Weitergewährung der Pension spätestens innerhalb von drei Monaten nach deren Wegfall beantragt wurde.
+(2) Abweichend von Abs. 1 ist die Pension ohne zeitliche Befristung zuzuerkennen, wenn auf Grund des körperlichen oder geistigen Zustandes dauernde Invalidität (Berufsunfähigkeit, Dienstunfähigkeit) anzunehmen ist.
+(3) Gegen den Ausspruch, daß die Pension zeitlich befristet zuerkannt oder weitergewährt wird, darf eine Klage an das Landesgericht als Arbeits- und Sozialgericht bzw. das Arbeits- und Sozialgericht Wien nicht erhoben werden.
 
 ## § 257
 <!-- {"label":"§ 257","id":"NOR12093770","since":"1985-01-01","amended_by":"BGBl. Nr. 484/1984"} -->
