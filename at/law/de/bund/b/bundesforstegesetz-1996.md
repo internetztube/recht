@@ -187,13 +187,6 @@ Die gemäß Z 2 außer Kraft tretenden Bestimmungen der Bundesforste-Dienstordnu
 **Außerkrafttreten**
 § 17. Das Bundesgesetz über den Wirtschaftskörper „Österreichische Bundesforste“, BGBl. Nr. 610/1977, zuletzt geändert durch das Bundesgesetz BGBl. Nr. 793/1996, tritt mit Ablauf des 31. Dezember 1996 außer Kraft.
 
-## § 17a
-<!-- {"label":"§ 17a","id":"NOR40013622","since":"2000-12-30","amended_by":"BGBl. I Nr. 142/2000"} -->
-
-**Übertragungsermächtigung**
-§ 17a. (1) Der Bundesminister für Finanzen wird ermächtigt, folgende Flächen des öffentlichen Wassergutes (§ 4 des Wasserrechtsgesetzes 1959) an stehenden Gewässern an die Österreichischen Bundesforste AG zu übertragen: Attersee, Wörthersee, Ossiacher See, Millstätter See, Weißensee, Brennsee, Afritzersee, Längsee, Presseggersee, Baßgeigersee und Falkertsee. Jedem Übertragungsvorgang hat eine Prüfung in sinngemäßer Anwendung von § 150 Abs. 3 des Aktiengesetzes 1965 durch zwei Prüfer voranzugehen. Die Prüfer sind vom Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft im Einvernehmen mit dem Bundesminister für Finanzen zu bestellen. Die §§ 2 Abs. 4 und 11 Abs. 2 dieses Bundesgesetzes sind sinngemäß anzuwenden. Ein Entgelt für diese Übertragung oder eine Ausschüttung auf Grund einer Rücklagenauflösung darf höchstens in der Höhe des Wertes des übertragenen Vermögens erfolgen.
-(2) Diese Bestimmung tritt mit Ablauf des 31. Dezember 2003 außer Kraft.
-
 ## § 18
 <!-- {"label":"§ 18","id":"NOR12088393","since":"1996-12-31"} -->
 
