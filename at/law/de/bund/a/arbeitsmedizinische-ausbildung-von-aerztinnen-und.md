@@ -78,9 +78,10 @@ Berufserkrankungen durch chemische Stoffe, berufsbedingte Schäden durch physika
 (3) Das Abschlußkolloquium kann zweimal wiederholt werden. Die zweite Wiederholung ist vor einer Kommission gemäß Abs. 2, der ein fachlich qualifizierter Beamter des Bundesministeriums für Arbeit, Gesundheit und Soziales zuzuziehen ist, abzulegen.
 
 ## § 8
-<!-- {"label":"§ 8","id":"NOR12138263","since":"1995-07-29"} -->
+<!-- {"label":"§ 8","id":"NOR40041391","since":"2003-05-28","amended_by":"BGBl. II Nr. 277/2003"} -->
 
-§ 8. Die Verordnung des Bundesministers für Gesundheit und Umweltschutz vom 9. März 1984, BGBl. Nr. 131, über die arbeitsmedizinische Ausbildung von Ärzten tritt mit Inkrafttreten dieser Verordnung außer Kraft.
+§ 8. (1) Die Verordnung des Bundesministers für Gesundheit und Umweltschutz vom 9. März 1984, BGBl. Nr. 131, über die arbeitsmedizinische Ausbildung von Ärzten tritt mit Inkrafttreten dieser Verordnung außer Kraft.
+(2) § 2 Abs. 1 zweiter Satz, § 3 Z 2, § 4 Abs. 2 bis 4 und § 5 Abs. 2 in der Fassung der Verordnung BGBl. II Nr. 277/2003 treten mit 1. Mai 2003 in Kraft.
 
 ## Anl. 1
 <!-- {"label":"Anl. 1","id":"NOR12138264","since":"1995-07-29"} -->
