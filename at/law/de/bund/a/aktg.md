@@ -470,6 +470,12 @@ Der Vorstand hat dem Aufsichtsrat regelmäßig, längstens vierteljährlich, üb
 § 82. Buchführung
 Der Vorstand hat dafür zu sorgen, daß die erforderlichen Handelsbücher geführt werden.
 
+## § 83
+<!-- {"label":"§ 83","id":"NOR12027328","since":"1983-01-01","amended_by":"BGBl. Nr. 371/1982"} -->
+
+§. 83. Vorstandspflichten bei Verlust
+Ergibt sich bei Aufstellung der Jahresbilanz oder einer Zwischenbilanz oder ist anzunehmen, daß ein Verlust in der Höhe des halben Grundkapitals besteht, so hat der Vorstand unverzüglich die Hauptversammlung einzuberufen und dieser davon Anzeige zu machen.
+
 ## § 84
 <!-- {"label":"§ 84","id":"NOR12027329","since":"1966-01-01"} -->
 
@@ -529,6 +535,14 @@ Ausschüsse
 (3) Die Satzung kann zulassen, daß an den Sitzungen des Aufsichtsrats und seiner Ausschüsse Personen, die dem Aufsichtsrat nicht angehören, an Stelle von Aufsichtsratsmitgliedern teilnehmen können, wenn sie von diesen hiezu schriftlich ermächtigt sind. Sie können auch schriftliche Stimmabgaben der Aufsichtsratsmitglieder überreichen.
 (4) Abweichende gesetzliche Vorschriften bleiben unberührt.
 
+## § 94
+<!-- {"label":"§ 94","id":"NOR12027339","since":"1983-01-01","amended_by":"BGBl. Nr. 371/1982"} -->
+
+§ 94. Einberufung des Aufsichtsrats
+(1) Jedes Aufsichtsratsmitglied oder der Vorstand kann unter Angabe des Zwecks und der Gründe verlangen, daß der Vorsitzende des Aufsichtsrats unverzüglich den Aufsichtsrat einberuft. Die Sitzung muß binnen zwei Wochen nach der Einberufung stattfinden.
+(2) Wird einem von mindestens zwei Aufsichtsratsmitgliedern oder vom Vorstand geäußerten Verlangen nicht entsprochen, so können die Antragsteller unter Mitteilung des Sachverhalts selbst den Aufsichtsrat einberufen.
+(3) Der Aufsichtsrat muß mindestens dreimal im Geschäftsjahr eine Sitzung abhalten.
+
 ## § 97
 <!-- {"label":"§ 97","id":"NOR12027342","since":"1966-01-01"} -->
 
@@ -577,6 +591,14 @@ Für die Sorgfaltspflicht und Verantwortlichkeit der Aufsichtsratsmitglieder gil
 § 103. Allgemeines
 (1) Die Hauptversammlung beschließt in den im Gesetz oder in der Satzung ausdrücklich bestimmten Fällen.
 (2) Über Fragen der Geschäftsführung kann die Hauptversammlung nur entscheiden, wenn der Vorstand oder, sofern es sich um ein gemäß § 95 Abs. 5 seiner Zustimmung vorbehaltenes Geschäft handelt, der Aufsichtsrat es verlangt.
+
+## § 104
+<!-- {"label":"§ 104","id":"NOR12027349","since":"1983-01-01","amended_by":"BGBl. Nr. 371/1982"} -->
+
+§ 104. Entlastung
+(1) Die Hauptversammlung beschließt alljährlich in den ersten acht Monaten des Geschäftsjahrs über die Entlastung der Mitglieder des Vorstands und der Mitglieder des Aufsichtsrats. Diese Frist verlängert sich in demselben Ausmaß, wie der Aufsichtsrat die Frist gemäß § 125 Abs. 1 verlängert. Der Aufsichtsrat kann jedoch im Einzelfall die Frist zur Beschlußfassung durch die Hauptversammlung auf Antrag des Vorstands aus wichtigem Grund um längstens weitere zwei Monate verlängern.
+(2) Die Verhandlung über die Entlastung ist mit der Verhandlung über die Gewinnverteilung (§ 126) zu verbinden. Der Vorstand hat den Jahresabschluß mit dem Bericht des Aufsichtsrats (§ 96) der Hauptversammlung vorzulegen. § 125 Abs. 6 über die Auflegung des Jahresabschlusses gilt sinngemäß.
+(3) (Anm.: Aufgehoben durch Art. I Z 6, BGBl. Nr. 371/1982.)
 
 ## § 106
 <!-- {"label":"§ 106","id":"NOR12027351","since":"1966-01-01"} -->
@@ -693,6 +715,17 @@ In der Hauptversammlung ist ein Verzeichnis der erschienenen oder vertretenen Ak
 
 § 124. Verzicht und Vergleich
 Die Gesellschaft kann auf einen Anspruch, dessen Geltendmachung die Minderheit nach § 122 Abs. 1 verlangt hat, nur verzichten oder sich darüber vergleichen, wenn von den die Minderheit bildenden Aktionären so viele zustimmen, daß die Aktien der übrigen nicht mehr den zehnten Teil und im Fall des § 122 Abs. 1 Satz 3 den zwanzigsten Teil des Grundkapitals erreichen.
+
+## § 126
+<!-- {"label":"§ 126","id":"NOR12027371","since":"1983-01-01","amended_by":"BGBl. Nr. 371/1982"} -->
+
+§ 126. Gewinnverteilung
+(1) Die Hauptversammlung beschließt alljährlich in den ersten acht Monaten des Geschäftsjahrs über die Verteilung des Reingewinns (Gewinnverteilung). Für die Verlängerung der Frist gilt § 104 Abs. 1 sinngemäß.
+(2) Der Vorstand hat einen Vorschlag für die Gewinnverteilung dem Aufsichtsrat und mit dessen Bericht der Hauptversammlung vorzulegen.
+§ 125 Abs. 6 über die Auflegung des Jahresabschlusses gilt sinngemäß.
+(3) An den vom Vorstand mit Billigung des Aufsichtsrats festgestellten Jahresabschluß ist die Hauptversammlung gebunden. Sie kann jedoch den Reingewinn ganz oder teilweise von der Verteilung ausschließen, soweit sie auf Grund der Satzung hiezu ermächtigt ist,
+Die Änderungen des Jahresabschlusses, die hiedurch nötig werden, hat der Vorstand vorzunehmen.
+(4) (Anm.: Aufgehoben durch Art. I Z 12, BGBl. Nr. 371/1982.)
 
 ## § 145
 <!-- {"label":"§ 145","id":"NOR12027390","since":"1966-01-01"} -->
@@ -1023,6 +1056,14 @@ Mit der Eintragung des Beschlusses oder, wenn die Einziehung nachfolgt, mit der 
 § 208. Aufruf der Gläubiger
 Die Abwickler haben unter Hinweis auf die Auflösung der Gesellschaft die Gläubiger der Gesellschaft aufzufordern, ihre Ansprüche anzumelden. Die Aufforderung ist dreimal in den Bekanntmachungsblättern zu veröffentlichen.
 
+## § 209
+<!-- {"label":"§ 209","id":"NOR12027454","since":"1983-01-01","amended_by":"BGBl. Nr. 371/1982"} -->
+
+§ 209. Pflichten der Abwickler
+(1) Die Abwickler haben die laufenden Geschäfte zu beenden, die Forderungen einzuziehen, das übrige Vermögen in Geld umzusetzen und die Gläubiger zu befriedigen; um schwebende Geschäfte zu beenden, können sie auch neue eingehen.
+(2) Im übrigen haben die Abwickler innerhalb ihres Geschäftskreises die Rechte und Pflichten des Vorstands; sie unterliegen wie dieser der Überwachung durch den Aufsichtsrat.
+(3) Das Wettbewerbsverbot des § 79 gilt für sie nicht.
+
 ## § 212
 <!-- {"label":"§ 212","id":"NOR12027457","since":"1966-01-01"} -->
 
@@ -1272,6 +1313,15 @@ vom 5. Mai 1942, DRGBl. I S. 261;
 **VIERTER ABSCHNITT**
 **Vollziehung**
 § 273. Mit der Vollziehung dieses Bundesgesetzes ist, soweit in ihm nichts anderes bestimmt ist, das Bundesminsterium für Justiz betraut.
+
+## Art. 5
+<!-- {"label":"Art. 5","id":"NOR12160207","since":"1983-01-01"} -->
+
+**Artikel V**
+**(Anm.: aus BGBl. Nr. 371/1982, zu § 95, BGBl. Nr. 98/1965)**
+(1) Dieses Bundesgesetz tritt mit dem 1. Jänner 1983 in Kraft.
+(2) Diesen Vorschriften widersprechende Bestimmungen der Satzung einer Aktiengesellschaft oder des Gesellschaftsvertrages einer Gesellschaft mit beschränkter Haftung treten gleichzeitig außer Kraft.
+(3) Sind bis 31. Dezember 1983 in den Fällen des § 95 Abs. 5 Z 1, 2 und 4 bis 6 des Aktiengesetzes 1965 und § 30 j Abs. 5 Z 1, 2 und 4 bis 6 des Gesetzes über Gesellschaften mit beschränkter Haftung keine Betragsgrenzen festgestellt worden, so sind ab diesem Zeitpunkt alle in den vorerwähnten Bestimmungen genannten Geschäfte der Zustimmung des Aufsichtsrats zu unterwerfen.
 
 ## Anl. 1
 <!-- {"label":"Anl. 1","id":"NOR12027519","since":"1966-01-01"} -->

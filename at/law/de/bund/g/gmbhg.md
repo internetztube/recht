@@ -58,6 +58,12 @@ Wenn der Gesellschaftsvertrag bestimmt, daß die Zustimmung der Gesellschaft zur
 § 81.
 Der Erwerb und die Pfandnahme eigener Geschäftsanteile durch die Gesellschaft ist verboten und wirkungslos. Zulässig ist der Erwerb im Exekutionswege zur Hereinbringung eigener Forderungen der Gesellschaft.
 
+## § 85
+<!-- {"label":"§ 85","id":"NOR12023083","since":"1983-01-01"} -->
+
+§ 85.
+(Anm.: Aufgehoben durch Art. II Z 6, BGBl. Nr. 371/1982.)
+
 ## § 96
 <!-- {"label":"§ 96","id":"NOR12023094","since":"1906-06-15"} -->
 
@@ -126,3 +132,19 @@ Mit dem Vollzuge dieses Gesetzes, das drei Monate nach seiner Kundmachung in Wir
 **(Anm.: aus BGBl. Nr. 320/1980, zu RGBl. Nr. 58/1906)**
 § 13. Die Bestimmungen über die Rechnungslegung, den Geschäftsbericht und die Veröffentlichung des Jahresabschlusses sind erstmals für das nach dem 31. Dezember 1980 beginnende Geschäftsjahr anzuwenden. Die Anwendung auf frühere Geschäftsjahre ist zulässig. Wird von dieser Möglichkeit kein Gebrauch gemacht, so gelten die bisherigen Bestimmungen.
 Auf Gesellschaften, deren Aufsichtsrat nicht nach Gesetz zu bestellen ist, sind die Bestimmungen des § 23 Abs. 1 Z 3 erstmals für das nach dem 31. Dezember 1983 beginnende Geschäftsjahr anzuwenden.
+
+## Art. 5
+<!-- {"label":"Art. 5","id":"NOR12160173","since":"1983-01-01"} -->
+
+**Artikel V**
+**(Anm.: aus BGBl. Nr. 371/1982, zu § 30j, RGBl. Nr. 58/1906)**
+(1) Dieses Bundesgesetz tritt mit dem 1. Jänner 1983 in Kraft.
+(2) Diesen Vorschriften widersprechende Bestimmungen der Satzung einer Aktiengesellschaft oder des Gesellschaftsvertrages einer Gesellschaft mit beschränkter Haftung treten gleichzeitig außer Kraft.
+(3) Sind bis 31. Dezember 1983 in den Fällen des § 95 Abs. 5 Z 1, 2 und 4 bis 6 des Aktiengesetzes 1965 und § 30j Abs. 5 Z 1, 2 und 4 bis 6 des Gesetzes über Gesellschaften mit beschränkter Haftung keine Betragsgrenzen festgesetzt worden, so sind ab diesem Zeitpunkt alle in den vorerwähnten Bestimmungen genannten Geschäfte der Zustimmung des Aufsichtsrats zu unterwerfen.
+
+## Art. 6
+<!-- {"label":"Art. 6","id":"NOR12160174","since":"1983-01-01"} -->
+
+**Artikel VI**
+**(Anm.: aus BGBl. Nr. 371/1982, zu RGBl. Nr. 58/1906)**
+Soweit in anderen Bundesgesetzen oder in Verordnungen auf Bestimmungen verwiesen ist, die durch dieses Bundesgesetz geändert oder aufgehoben werden, erhält die Verweisung ihren Inhalt aus den entsprechenden Bestimmungen dieses Bundesgesetzes.
