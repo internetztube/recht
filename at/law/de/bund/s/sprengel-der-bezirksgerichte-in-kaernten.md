@@ -48,16 +48,6 @@ language_status: "official"
 § 13. Der Sprengel des Bezirksgerichts Klagenfurt umfaßt die Stadt mit eigenem Statut Klagenfurt und folgende Gemeinden:
 | Ebental, Grafenstein, Keutschach, Köttmannsdorf, Krumpendorf, Ludmannsdorf, Magdalensberg, Maria Rain, Maria Saal, Maria Wörth, Moosburg, Pörtschach am Wörther See, Poggersdorf, Schiefling am See, Techelsberg am Wörther See. |
 
-## Art. 1 § 16
-<!-- {"label":"Art. 1 § 16","id":"NOR12007451","since":"1979-07-01"} -->
-
-§ 16. (Anm.: Aufgehoben durch Art. II Z 1 lit. c der V, BGBl. Nr. 37/1977)
-
-## Art. 1 § 18
-<!-- {"label":"Art. 1 § 18","id":"NOR12007453","since":"1979-07-01"} -->
-
-§ 18. (Anm.: Aufgehoben durch Art. II Z 1 lit. c der V, BGBl. Nr. 37/1977)
-
 ## Art. 1 § 20
 <!-- {"label":"Art. 1 § 20","id":"NOR12007455","since":"1979-04-28","amended_by":"BGBl. Nr. 168/1979"} -->
 
@@ -81,11 +71,6 @@ language_status: "official"
 
 § 23. Der Sprengel des Bezirksgerichts Völkermarkt umfaßt folgende Gemeinden:
 | Diex, Eberndorf, Griffen, Ruden, Sankt Kanzian am Klopeinersee, Völkermarkt. |
-
-## Art. 1 § 24
-<!-- {"label":"Art. 1 § 24","id":"NOR12007459","since":"1979-07-01"} -->
-
-§ 24. (Anm.: Aufgehoben durch Art. II Z 1 lit. c der V, BGBl. Nr. 37/1977)
 
 ## Art. 1 § 25
 <!-- {"label":"Art. 1 § 25","id":"NOR12007460","since":"1978-07-01","amended_by":"BGBl. Nr. 37/1977"} -->
