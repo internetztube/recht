@@ -240,11 +240,11 @@ Diese Verminderung wird abweichend vom § 6 für den Zeitraum wirksam, für den 
 (11) Dienstzulagen, auf die § 58 Abs. 7, § 59a Abs. 5, § 59b, § 60 Abs. 8 oder § 60a anzuwenden sind, bleiben vom Abs. 10 unberührt. Die Dienstzulage nach § 49a entfällt abweichend vom Abs. 10 erster Satz für die Dauer der Herabsetzung der Wochendienstzeit zur Gänze.
 
 ## § 13a
-<!-- {"label":"§ 13a","id":"NOR12095213","since":"1966-07-13","amended_by":"BGBl. Nr. 109/1966"} -->
+<!-- {"label":"§ 13a","id":"NOR12105711","since":"1991-08-29","amended_by":"BGBl. Nr. 466/1991"} -->
 
 Ersatz zu Unrecht empfangener Leistungen
 § 13a. (1) Zu Unrecht empfangene Leistungen (Übergenüsse) sind, soweit sie nicht im guten Glauben empfangen worden sind, dem Bund zu ersetzen.
-(2) Die rückforderbaren Leistungen sind durch Abzug von den nach diesem Bundesgesetz gebührenden Leistungen hereinzubringen; hiebei können Raten festgesetzt werden. Bei der Festsetzung der Raten ist auf die wirtschaftlichen Verhältnisse des Ersatzpflichtigen Rücksicht zu nehmen. Ist die Hereinbringung durch Abzug nicht möglich, so ist der Ersatzpflichtige zum Ersatz zu verhalten. Leistet der Ersatzpflichtige nicht Ersatz, so sind die rückforderbaren Leistungen nach den Vorschriften des Verwaltungsvollstreckungsgesetzes 1950, BGBl. Nr. 172, hereinzubringen.
+(2) Die rückforderbaren Leistungen sind durch Abzug von den nach diesem Bundesgesetz gebührenden Leistungen hereinzubringen; hiebei können Raten festgesetzt werden. Bei der Festsetzung der Raten ist auf die wirtschaftlichen Verhältnisse des Ersatzpflichtigen Rücksicht zu nehmen. Ist die Hereinbringung durch Abzug nicht möglich, so ist der Ersatzpflichtige zum Ersatz zu verhalten. Leistet der Ersatzpflichtige nicht Ersatz, so sind die rückforderbaren Leistungen nach dem VVG, BGBl. Nr. 53/1991, hereinzubringen.
 (3) Die Verpflichtung zum Ersatz ist auf Verlangen mit Bescheid festzustellen.
 (4) Soweit die Ersatzforderung des Bundes durch Abzug hereinzubringen ist, geht sie den Forderungen anderer Personen vor.
 (5) Aus berücksichtigungswürdigen Gründen kann die Rückzahlung gestundet werden. Von der Hereinbringung rückforderbarer Leistungen kann vom zuständigen Bundesministerium im Einvernehmen mit dem Bundesministerium für Finanzen Abstand genommen werden, wenn die Hereinbringung eine besondere Härte bedeuten würde oder wenn das Verfahren zur Hereinbringung mit Kosten und Weiterungen verbunden wäre, die in keinem Verhältnis zum Rückforderungsbetrag stehen würden.
