@@ -316,7 +316,7 @@ Strafbestimmungen
 (3) Nicht berührt durch dieses Bundesgesetz werden Vorschriften über die Berufs(Fortbildungs)schulpflicht von Personen, die in der Land- oder Forstwirtschaft tätig sind oder in einem land- oder forstwirtschaftlichen Lehr- oder Ausbildungsverhältnis stehen.
 
 ## § 30
-<!-- {"label":"§ 30","id":"NOR12126180","since":"1996-12-31","amended_by":"BGBl. Nr. 768/1996"} -->
+<!-- {"label":"§ 30","id":"NOR12127948","since":"1998-08-19","amended_by":"BGBl. I Nr. 134/1998"} -->
 
 § 30. (1) Dieses Bundesgesetz tritt mit Ausnahme des § 3 mit 1. Jänner 1963 in Kraft.
 (2) § 3 tritt mit 1. September 1966 in Kraft.
@@ -331,6 +331,9 @@ Strafbestimmungen
 - 1. § 23 Abs. 1 (hinsichtlich der Wendung „Unterricht und kulturelle Angelegenheiten'') und 3 sowie § 31 Abs. 1 und 2 mit Ablauf des Tages der Kundmachung im Bundesgesetzblatt,
 - 2. § 5 Abs. 1 Z 3 lit. a, § 8 Abs. 1, § 10 Abs. 1, § 11 Abs. 2, § 12 samt Überschrift, der Entfall des § 14 Abs. 9a, § 18, § 19 Abs. 2, § 23 Abs. 1 letzter Satz sowie § 28 mit 1. September 1997, und
 - 3. § 8 Abs. 3a, § 8a und § 8b mit 1. September 1997 schulstufenweise aufsteigend.
+(6) Die nachstehend genannten Bestimmungen dieses Bundesgesetzes in der Fassung des Bundesgesetzes BGBl. I Nr. 134/1998 treten wie folgt in Kraft:
+- 1. § 23 Abs. 3 tritt mit 1. September 1998 in Kraft,
+- 2. § 5 Abs. 4, § 6 Abs. 2a bis 2d, der Entfall des § 7 Abs. 2, 6 und 7, § 7 Abs. 4, 5, 8 und 11, die Überschrift des Abschnittes D sowie der Entfall des § 14 samt Überschrift treten mit 1. September 1999 in Kraft.
 
 ## § 31
 <!-- {"label":"§ 31","id":"NOR12126181","since":"1996-12-31","amended_by":"BGBl. Nr. 768/1996"} -->
