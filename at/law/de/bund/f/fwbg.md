@@ -50,6 +50,12 @@ language_status: "official"
 (2) Die im Abs. 1 genannten Letztverkäufer haben den Organen der Bezirksverwaltungsbehörden das Betreten und das Besichtigen ihres Betriebes und der Lagerräume während der Betriebszeiten zum Zwecke der Kontrolle der im Abs. 1 festgelegten Verpflichtung zu ermöglichen; sie haben diesen Organen außerdem die notwendigen Auskünfte zu geben, notwendige Unterlagen vorzulegen und erforderlichenfalls Einblick in die Aufzeichnungen über den Lagerbestand sowie über Warenein- und -ausgänge zu gewähren.
 (3) Die Organe der Bezirksverwaltungsbehörden haben bei den Amtshandlungen gemäß Abs. 2 beim Betreten des Betriebes oder der Lagerräume den Betriebsinhaber oder dessen Stellvertreter zu verständigen und darauf Bedacht zu nehmen, daß jede nicht unbedingt erforderliche Störung oder Behinderung des Betriebes vermieden wird. Die bei den Kontrollen erhaltenen Angaben dürfen nur für die Vollziehung des Abs. 1 verwendet werden.
 
+## § 6
+<!-- {"label":"§ 6","id":"NOR12031196","since":"1980-04-01","amended_by":"BGBl. Nr. 121/1980"} -->
+
+**Verfahrensvorschriften**
+§ 6. Zur Untersagung von Verhaltensweisen gemäß §§ 1, 3 und 3a, von ungerechtfertigten Bedingungen gemäß § 2 sowie zur Anordnung, Beschränkung oder Aufhebung einer Lieferpflicht gemäß § 4 ist, sofern der Anspruch ausschließlich auf dieses Bundesgesetz gestützt wird, das Kartellgericht beim Oberlandesgericht Wien zuständig. Die Bestimmungen des Kartellgesetzes über die Gerichtsorganisation sind sinngemäß anzuwenden.
+
 ## § 8
 <!-- {"label":"§ 8","id":"NOR12031198","since":"1977-10-01"} -->
 
