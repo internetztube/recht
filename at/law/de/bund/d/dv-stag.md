@@ -392,15 +392,15 @@ Niederschrift
 § 39. Die §§ 1, 3 und 4 der Verordnung des Bundesministeriums für Justiz vom 9. Mai 1962, BGBl. Nr. 133, über die Beschaffenheit, das Tragen und die Tragdauer des Amtskleides der Richter sind auf das Amtskleid der Staatsanwälte mit der Maßgabe anzuwenden, daß an die Stelle der violetten Farbe die hellrote tritt. Bei Tagsatzungen in bürgerlichen Rechtssachen ist das Amtskleid nicht zu tragen.
 
 ## Art. 1 § 40
-<!-- {"label":"Art. 1 § 40","id":"NOR12011624","since":"1986-07-01"} -->
+<!-- {"label":"Art. 1 § 40","id":"NOR40021832","since":"2001-10-01","amended_by":"BGBl. II Nr. 331/2001"} -->
 
-Ausstattung des Amtskleides
+**Ausstattung des Amtskleides**
 § 40. Das Amtskleid der Staatsanwälte ist nach folgenden Ausstattungen zu tragen, die sich im kragenartigen Besatz des Talars und im Barett unterscheiden:
-- 1. für die Staatsanwälte der Gehaltsgruppe I mit Ausnahme der Leiter der Staatsanwaltschaften: kragenartiger Besatz aus Talarstoff, am unteren Rand mit einem an beiden Rändern mit hellrotem Samt passepoilierten 6 cm breiten schwarzen Samtstreifen; Barettrand aus Talarstoff, am unteren Rand mit einem oben mit hellrotem Samt passepoilierten 3 cm breiten schwarzen Samtstreifen;
-- 2. für die Leiter der Staatsanwaltschaften und die Staatsanwälte der Gehaltsgruppe II mit Ausnahme der Leiter der Oberstaatsanwaltschaften: kragenartiger Besatz aus schwarzem Samt; der am oberen Rand mit hellrotem Samt passepoilierte Barettrand aus schwarzem Samt;
+- 1. für die Staatsanwälte der Gehaltsgruppen I und St 1 mit Ausnahme der Leiter der Staatsanwaltschaften: kragenartiger Besatz aus Talarstoff, am unteren Rand mit einem an beiden Rändern mit hellrotem Samt passepoilierten 6 cm breiten schwarzen Samtstreifen; Barettrand aus Talarstoff, am unteren Rand mit einem oben mit hellrotem Samt passepoilierten 3 cm breiten schwarzen Samtstreifen;
+- 2. für die Leiter der Staatsanwaltschaften und die Staatsanwälte der Gehaltsgruppen II und St 2 mit Ausnahme der Leiter der Oberstaatsanwaltschaften: kragenartiger Besatz aus schwarzem Samt; der am oberen Rand mit hellrotem Samt passepoilierte Barettrand aus schwarzem Samt;
 - 3. für die Leiter der Oberstaatsanwaltschaften: kragenartiger Besatz aus schwarzem Samt, der untere Rand mit hellrotem Samt passepoiliert; der am oberen Rand mit hellrotem Samt passepoilierte Barettrand aus schwarzem Samt;
-- 4. für die Staatsanwälte der Gehaltsgruppe III: kragenartiger Besatz aus hellrotem Samt; Barettrand aus hellrotem Samt;
-- 5. für den Leiter der Generalprokuratur: kragenartiger Besatz aus hellrotem Samt mit einer 6 cm breiten Hermelinverbrämung; Barettrand aus hellrotem Samt.
+- 4. für die Staatsanwälte der Gehaltsgruppe St 3: kragenartiger Besatz aus hellrotem Samt; Barettrand aus hellrotem Samt;
+- 5. für den Leiter der Generalprokuratur: kragenartiger Besatz aus hellrotem Samt mit einer 6 cm breiten Verbrämung aus weißem Kaninpelz mit schwarzen Einsätzen; Barettrand aus hellrotem Samt.
 
 ## Art. 1 § 41
 <!-- {"label":"Art. 1 § 41","id":"NOR12011625","since":"1986-07-01"} -->
