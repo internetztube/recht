@@ -594,15 +594,16 @@ Organe der Bundespolizeibehörden
 §44. Die Bestimmungen der §§41 und 42 finden auf die Wachebeamten der Bundespolizeibehörden sinngemäß Anwendung.
 
 ## § 45
-<!-- {"label":"§ 45","id":"NOR12093298","since":"1956-02-01","amended_by":"BGBl. Nr. 54/1956"} -->
+<!-- {"label":"§ 45","id":"NOR12103190","since":"1988-05-01","amended_by":"BGBl. Nr. 230/1988"} -->
 
-Richter
-§45. Für Richter ohne bestimmten Dienstort, Hilfsrichter und Richteramtsanwärter tritt bei Anwendung des I. Hauptstückes an die Stelle des Dienstortes der ständige Verwendungsort.
+**Richter**
+§45. (1) Als Dienstort eines Richters, der auf eine bei zwei Gerichten systemisierte Planstelle ernannt ist, ist vom Bundesminister für Justiz der Sitz desjenigen Gerichtes zu bestimmen, bei dem der Richter überwiegend tätig ist.
+(2) Als Dienstort eines Richteramtsanwärters gilt der Sitz desjenigen Gerichtshofes erster Instanz, in dessen Sprengel der vom Richteramtsanwärter im Sinn des §61 Abs.1 RDG gewählte Wohnsitz liegt. Liegt der Wohnsitz außerhalb des Oberlandesgerichtssprengels, für den der Richteramtsanwärter ernannt ist, gilt als Dienstort der dem Wohnsitz nächstliegende Gerichtshof erster Instanz innerhalb dieses Oberlandesgerichtssprengels.
 
 ## § 46
-<!-- {"label":"§ 46","id":"NOR12093299","since":"1956-02-01","amended_by":"BGBl. Nr. 54/1956"} -->
+<!-- {"label":"§ 46","id":"NOR12103191","since":"1988-05-01","amended_by":"BGBl. Nr. 230/1988"} -->
 
-§46. Die Übersiedlungsgebühren und die Trennungsgebühr (der Trennungszuschuß) entfallen, wenn ein Richter gemäß §6 lit.a des Gesetzes vom 21.Mai 1868, RGBl. Nr.46 (Richterdisziplinargesetz), versetzt wurde.
+§46. Die Übersiedlungsgebühren und die Trennungsgebühr (der Trennungszuschuß) entfallen, wenn ein Richter in Vollziehung der über ihn verhängten Disziplinarstrafe der Versetzung an einen anderen Dienstort (§104 Abs.1 lit.d RDG) ernannt wurde.
 
 ## § 47
 <!-- {"label":"§ 47","id":"NOR12093300","since":"1956-02-01","amended_by":"BGBl. Nr. 54/1956"} -->
