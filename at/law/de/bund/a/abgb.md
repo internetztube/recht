@@ -3481,11 +3481,6 @@ Gemeinschaftliche Rechte der Theilhaber.
 
 § 886. Ein Vertrag, für den Gesetz oder Parteiwille Schriftlichkeit bestimmt, kommt durch die Unterschrift der Parteien oder, falls sie des Schreibens unkundig oder wegen Gebrechens unfähig sind, durch Beisetzung ihres gerichtlich oder notariell beglaubigten Handzeichens oder Beisetzung des Handzeichens vor zwei Zeugen, deren einer den Namen der Partei unterfertigt, zustande. Der schriftliche Abschluß des Vertrages wird durch gerichtliche oder notarielle Beurkundung ersetzt. Eine Nachbildung der eigenhändigen Unterschrift auf mechanischem Wege ist nur da genügend, wo sie im Geschäftsverkehr üblich ist.
 
-## § 887
-<!-- {"label":"§ 887","id":"NOR12018611","since":"1917-01-01"} -->
-
-§ 887. (Anm.: Aufgehoben durch Art. I, § 95, RGBl. Nr. 69/1916)
-
 ## § 888
 <!-- {"label":"§ 888","id":"NOR12018612","since":"1812-01-01"} -->
 
@@ -3683,11 +3678,6 @@ Gewährleistung.
 
 **Fälle der Gewährleistung.**
 § 923. Wer also der Sache Eigenschaften beylegt, die sie nicht hat, und die ausdrücklich oder vermöge der Natur des Geschäftes stillschweigend bedungen worden sind; wer ungewöhnliche Mängel, oder Lasten derselben verschweigt; wer eine nicht mehr vorhandene, oder eine fremde Sache als die seinige veräußert; wer fälschlich vorgibt, daß die Sache zu einem bestimmten Gebrauche tauglich; oder daß sie auch von den gewöhnlichen Mängeln und Lasten frey sey; der hat, wenn das Widerspiel hervorkommt, dafür zu haften.
-
-## § 924
-<!-- {"label":"§ 924","id":"NOR12018649","since":"1917-01-01"} -->
-
-§ 924. (Anm.: Aufgehoben durch Art. I, § 117, RGBl. Nr. 69/1916.)
 
 ## § 925
 <!-- {"label":"§ 925","id":"NOR12018650","since":"1917-01-01","amended_by":"RGBl. Nr. 69/1916"} -->
@@ -4202,11 +4192,6 @@ Von dem Darleihensvertrage.
 <!-- {"label":"§ 1018","id":"NOR12018747","since":"1812-01-01"} -->
 
 § 1018. Auch in dem Falle, daß der Gewaltgeber einen solchen Gewalthaber, der sich selbst zu verbinden unfähig ist, aufgestellt hat, sind die innerhalb der Gränzen der Vollmacht geschlossenen Geschäfte sowohl für den Gewaltgeber, als für den Dritten verbindlich.
-
-## § 1019
-<!-- {"label":"§ 1019","id":"NOR12018748","since":"1917-01-01"} -->
-
-§1019. (Anm.: Aufgehoben durch Art I, §108, RGBl. Nr.69/1916.)
 
 ## § 1020
 <!-- {"label":"§ 1020","id":"NOR12018749","since":"1812-01-01"} -->
@@ -6713,20 +6698,10 @@ Insonderheit durch Verzögerung der Zahlung.
 **Ersitzungszeit. Ordentliche;**
 § 1466. Das Eigenthumsrecht, dessen Gegenstand eine bewegliche Sache ist, wird durch einen dreyjährigen rechtlichen Besitz ersessen.
 
-## § 1467
-<!-- {"label":"§ 1467","id":"NOR12019213","since":"1917-01-01"} -->
-
-§1467. (Anm.: Aufgehoben durch Art.I §201, RGBl. Nr.69/1916.)
-
 ## § 1468
 <!-- {"label":"§ 1468","id":"NOR12019214","since":"1812-01-01"} -->
 
 § 1468. Wo noch keine ordentlichen öffentlichen Bücher eingeführt sind, und die Erwerbung unbeweglicher Sachen aus den Gerichts-Acten und andern Urkunden zu erweisen ist, oder wenn die Sache auf den Nahmen desjenigen, der die Besitzrechte darüber ausübet, nicht eingetragen ist; wird die Ersitzung erst nach dreyßig Jahren vollendet.
-
-## § 1469
-<!-- {"label":"§ 1469","id":"NOR12019215","since":"1917-01-01"} -->
-
-§1469. (Anm.: Aufgehoben durch Art.I §201, RGBl. Nr.69/1916.)
 
 ## § 1470
 <!-- {"label":"§ 1470","id":"NOR12019216","since":"1812-01-01"} -->
