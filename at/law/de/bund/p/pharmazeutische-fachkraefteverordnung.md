@@ -168,11 +168,6 @@ anzurechnen.
 
 § 18. Als fachliche Tätigkeit im Sinne des § 3 des Gesetzes RGBl. Nr. 5/1907 darf unbeschadet einer im Laufe eines Jahres durch Gesetz oder Kollektivvertrag festgesetzten Urlaubszeit oder einer sechs Monate nicht überschreitenden und durch ärztliches Zeugnis nachgewiesenen Erkrankung nur die fortlaufende Dienstleistung in einer öffentlichen oder Anstaltsapotheke angerechnet werden, wobei Teildienstleistungen verhältnismäßig anzurechnen sind.
 
-## § 19
-<!-- {"label":"§ 19","id":"NOR12129298","since":"1971-07-01"} -->
-
-§ 19. (Anm.: Aufgehoben durch BGBl. Nr. 221/1971.)
-
 ## § 20
 <!-- {"label":"§ 20","id":"NOR12129299","since":"1971-07-01"} -->
 
@@ -209,37 +204,9 @@ vom 9. Dezember 1926, B. G. Bl. Nr. 366.
 **Muster A 2**
 (Anm.: Muster A 2 wird nicht dargestellt, es wird auf das BGBl. Nr. 221/1971 verwiesen.)
 
-## Anl. 3
-<!-- {"label":"Anl. 3","id":"NOR12129302","since":"1971-07-01"} -->
-
-Muster B
-----------
-(Anm.: aufgehoben durch BGBl. Nr. 221/1971)
-
 ## Anl. 4
 <!-- {"label":"Anl. 4","id":"NOR12129303","since":"1937-01-01"} -->
 
 **Muster C**
 | (§ 14, Absatz 3.) |
 (Anm.: Muster C wird nicht dargestellt, es wird auf das BGBl. Nr. 380/1936 verwiesen.)
-
-## Anl. 7
-<!-- {"label":"Anl. 7","id":"NOR12129306","since":"1971-07-01"} -->
-
-Muster F
-----------
-(Anm.: aufgehoben durch BGBl. Nr. 221/1971)
-
-## Anl. 8
-<!-- {"label":"Anl. 8","id":"NOR12129307","since":"1971-07-01"} -->
-
-Muster G
-----------
-(Anm.: aufgehoben durch BGBl. Nr. 221/1971)
-
-## Anl. 9
-<!-- {"label":"Anl. 9","id":"NOR12129308","since":"1971-07-01"} -->
-
-Muster H
-----------
-(Anm.: aufgehoben durch BGBl. Nr. 221/1971)
