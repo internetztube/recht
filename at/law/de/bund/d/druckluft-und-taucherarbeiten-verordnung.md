@@ -194,17 +194,17 @@ Umkleide- und Aufenthaltsräume
 (4) In der Nähe des Aufenthaltsraumes muß sich eine den hygienischen Anforderungen entsprechende Abortanlage befinden.
 
 ## § 23
-<!-- {"label":"§ 23","id":"NOR12096652","since":"1995-01-01","amended_by":"BGBl. Nr. 450/1994"} -->
+<!-- {"label":"§ 23","id":"NOR40056401","since":"2004-10-01","amended_by":"BGBl. II Nr. 358/2004"} -->
 
-3. ABSCHNITT
-Durchführung von Arbeiten in Druckluft
-Arbeiten in Arbeitskammern, Fördern
+**3. ABSCHNITT**
+**Durchführung von Arbeiten in Druckluft**
+**Arbeiten in Arbeitskammern, Fördern**
 § 23. (1) Arbeiten in Arbeitskammern sind unter Bedachtnahme auf einen möglichst wirksamen Schutz des Lebens und der Gesundheit der Arbeitnehmer vorzubereiten und durchzuführen. Soweit Arbeiten ausgeführt werden, für die besondere Arbeitnehmerschutzvorschriften gelten, richten sich die notwendigen Schutzmaßnahmen nach diesen.
 (2) In jeder Arbeitskammer muß die nach Umfang und Art der verschiedenen Arbeiten notwendige Zahl von Anordnungsbefugten tätig sein. Zumindest diese Personen müssen mit elektrischen Taschenlampen oder ähnlichen elektrisch betriebenen Leuchten ausgestattet sein.
 (3) In Arbeitskammern dürfen sich nur so viele Personen aufhalten, als in den zugehörigen Schleusen aufgenommen werden können. Eine Person allein darf sich in einer Arbeitskammer nicht aufhalten.
 (4) Plötzliche Schwankungen des Luftdruckes sind zu vermeiden. Wenn der Arbeitsvorgang oder besondere Ereignisse eine Änderung des Überdruckes in der Arbeitskammer innerhalb eines kurzen Zeitraumes um mehr als 0,2 kp/cm2 erfordern, so dürfen solche Druckänderungen erst durchgeführt werden, nachdem alle Personen die betriebsmäßig unter Überdruck stehenden Räume verlassen haben. Ausgenommen sind nur jene Personen, die für die Kontrolle der Änderung des Überdruckes erforderlich sind. Auf den zweiten Satz des Abs. 3 wird verwiesen.
 (5) In Arbeitskammern dürfen nur solche Fahrzeuge, Maschinen und Geräte verwendet werden, die keine Verunreinigung der Luft verursachen; für den Betrieb mit Druckluft gelten § 18 Abs. 1 vorletzter Satz und letzter Satz sowie Abs. 5 entsprechend.
-(6) Bei Sprengarbeiten sind neben der auf Grund des § 33 Abs. 1 lit. a Z 11 des Arbeitnehmerschutzgesetzes als Bundesgesetz weitergeltenden Verordnung über den Schutz des Lebens und der Gesundheit von Dienstnehmern bei der Ausführung von Sprengarbeiten, BGBl. Nr. 77/1954 in der geltenden Fassung, die besonderen Erfordernisse des Druckluftbetriebes zu berücksichtigen und damit im Zusammenhang stehende Weisungen der fachkundigen Aufsicht zu befolgen. Zünd- und Sprengmittel dürfen von einer Person nicht gleichzeitig befördert werden. Die erforderliche Lademenge ist möglichst in Teilladungen abzutun. Ladungen sind so zu bemessen, daß es durch die Erhöhung des Druckes in der Arbeitskammer bei Umsetzung der Sprengstoffe zu keiner Gefährdung der Anlage kommen kann. Vor dem Abtun der Schüsse sind Arbeitskammern im allgemeinen zu räumen. Sie dürfen nach der Sprengung erst wieder betreten werden, nachdem die Sprenggase ausreichend entfernt worden sind. Das Räumen von Arbeitskammern ist in jenen Fällen nicht erforderlich, in denen infolge ihrer Ausdehnung ein ausreichender Schutz vor schädigenden Einwirkungen in den Kammern selbst erreicht wird. Zum Sprengen dürfen nur Sprengmittel verwendet werden, die nach § 6 der genannten Verordnung für Sprengungen unter Tage zugelassen sind. Sprengschüsse dürfen nur elektrisch gezündet werden.
+(Anm.: Abs. 6 aufgehoben durch BGBl. II Nr. 358/2004)
 (7) Bei Schweißarbeiten ist die der Arbeitskammer zugeführte Frischluftmenge so zu bemessen, daß die auftretenden Gase im Atembereich auf eine ungefährliche Konzentration verdünnt und aus der Arbeitskammer weggedrückt werden. Bei umfangreicheren, länger dauernden Schweißarbeiten sind Einrichtungen anzubringen, durch die gesundheitsschädliche Gase und Dämpfe unmittelbar an der Entstehungsstelle erfaßt und abgeführt werden. Die vorstehenden Maßnahmen sind sinngemäß auch bei Schneidearbeiten anzuwenden, wobei als Brenngas nach Möglichkeit Wasserstoff zu verwenden oder elektrisch zu schneiden ist.
 (8) Gasflaschen dürfen sich nur solange in der Arbeitskammer befinden, als sie für Schweißarbeiten benötigt werden. Zum Transport von Gasflaschen durch die Schachtrohre sind hiefür geeignete, besondere Transportbehälter zu verwenden. Bei Schweiß- und Schneidearbeiten muß sich in der Nähe der Gasflaschen eine mit diesen Arbeiten vertraute Person aufhalten, die bei Zwischenfällen die Flaschenventile sofort zu schließen und auch die sonst notwendigen Sicherheitsmaßnahmen zu treffen hat. In der Nähe der Gasflaschen sind Feuerlöschgeräte bereitzuhalten, die auch unter dem höchsten Druck in der Kammer funktionsfähig und auch sonst geeignet sind.
 (9) Zu Anstrich- oder Isolierarbeiten dürfen nur Stoffe verwendet werden, von denen bekannt ist, ob und welche die Gesundheit der Arbeitnehmer gefährdenden Bestandteile sie enthalten. Kann aus der Zusammensetzung und der Art der Anwendung dieser Stoffe angenommen werden, daß Gefahr für Leben und Gesundheit der Arbeitnehmer besteht, so sind diese Arbeitsstoffe vor deren Anwendung dem Arbeitsinspektorat bekanntzugeben. Soweit es die Art der Arbeiten zuläßt, sind nach Möglichkeit solche Stoffe zu verwenden und solche Arbeitsverfahren anzuwenden, bei denen diese Einwirkungen nicht oder nur in einem geringeren Maße auftreten. Die Gesundheit gefährdende Gase oder Dämpfe sind nach Erfordernis an der Entstehungsstelle zu erfassen und abzuführen. Sofern sich bei Verwendung von Anstrich- und Isoliermitteln auch brennbare Gase oder Dämpfe in gefahrdrohender Menge ansammeln können, sind Maßnahmen zu treffen, damit diese nicht entzündet werden.
@@ -433,17 +433,6 @@ Arbeiten mit Leichten Tauchergeräten
 (3) Der Taucher hat aufzutauchen, wenn ihm vom Signalmann oder durch eine Einrichtung angezeigt wird, daß nur mehr die zum vorschriftsmäßigen Auftauchen notwendige Atemgasmenge einschließlich der Reserve zur Verfügung steht. Ferner muß er auftauchen, wenn es ihm nicht gelingt, in die Maske eingedrungenes Wasser durch das Entleerungsventil auszustoßen.
 (4) Zu Arbeiten mit Leichten Tauchergeräten dürfen nur Arbeitnehmer verwendet werden, die schwimmen können. Bei solchen Arbeiten ist besonders darauf zu achten, daß eine Unterkühlung des Tauchers vermieden wird.
 (5) Autonome Leichte Tauchergeräte dürfen nur zu Arbeiten verwendet werden, bei denen nicht zu erwarten ist, daß sich der Taucher unter Wasser verfängt.
-
-## § 45
-<!-- {"label":"§ 45","id":"NOR12096674","since":"1995-01-01"} -->
-
-5. ABSCHNITT
-Besondere Arbeiten unter Wasser
-Sprengarbeiten unter Wasser
-§ 45. (1) Bei Sprengarbeiten unter Wasser sind neben der auf Grund des § 33 Abs. 1 lit. a Z 11 des Arbeitnehmerschutzgesetzes als Bundesgesetz weiter geltenden Verordnung über den Schutz des Lebens und der Gesundheit von Dienstnehmern bei der Ausführung von Sprengarbeiten, BGBl. Nr. 77/1954 in der geltenden Fassung, die besonderen Erfordernisse solcher Arbeiten zu berücksichtigen. Sprengbefugte müssen die für solche Arbeiten notwendigen Fachkenntnisse und Berufserfahrungen besitzen.
-(2) Die Sprengladung muß gesondert mit einem Boot zum Taucherfahrzeug oder zur Sprengstelle befördert werden; die gleichzeitige Mitnahme der Zündmaschine ist unzulässig. Die Lage der Sprengladung am Sprengort muß an der Wasseroberfläche kenntlich gemacht sein.
-(3) Bei Gefahr von Streuströmen sind hochunempfindliche Zünder oder detonierende Zündschnüre zu verwenden. Die Zündung detonierender Zündschnüre hat in solchen Fällen elektrisch und oberhalb der Wasseroberfläche zu erfolgen.
-(4) Bei Festlegung des Streubereiches ist auch auf die durch die Sprengung unter Wasser bedingte besondere Gefährdung Rücksicht zu nehmen.
 
 ## § 46
 <!-- {"label":"§ 46","id":"NOR12096675","since":"1995-01-01","amended_by":"BGBl. Nr. 450/1994"} -->
