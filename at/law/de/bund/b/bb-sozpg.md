@@ -45,7 +45,7 @@ Der Zustimmung nach Z 1 beigefügte Bedingungen machen die Zustimmung rechtsunwi
 **Ersatzbetrag und Beitrag zur Deckung des Pensionsaufwandes**
 § 4. (1) Besteht eine bundesgesetzliche Verpflichtung der ausgegliederten Einrichtung, dem Bund einen Beitrag zur Deckung des Pensionsaufwandes für die ihr zur Dienstleistung zugewiesenen Beamten zu leisten, so hat die ausgegliederte Einrichtung dem Bund anstelle dieses Beitrages anlässlich jeder Karenzierung nach § 3 einen Ersatzbetrag von 140 734 S (10 227,5 Euro) zu leisten.
 (2) Ändert sich der Gehaltsansatz V/2 eines Beamten der Allgemeinen Verwaltung, so ist der in Abs. 1 genannte Ersatzbetrag jeweils mit demselben Faktor zu vervielfachen. Für die Höhe des einzelnen zu leistenden Ersatzbetrages sind die Verhältnisse zum Zeitpunkt der Zahlung maßgeblich.
-(3) Während einer sonstigen für zeitabhängige Rechte anrechenbaren Dienstfreistellung (Karenzurlaub, Außerdienststellung) ist von der ausgegliederten Einrichtung an den Bund ein bundesgesetzlich vorgesehener Beitrag zur Deckung des Pensionsaufwandes in der jeweils vorgesehenen Höhe weiterhin zu leisten.
+(Anm.: Abs. 3 aufgehoben durch BGBl. I Nr. 130/2003)
 
 ## § 5
 <!-- {"label":"§ 5","id":"NOR40024779","since":"2002-01-01","amended_by":"BGBl. I Nr. 155/2001"} -->
@@ -296,7 +296,7 @@ ab Zustellung der Mitteilung nach § 22c Abs. 2 zustimmt. § 8a Abs. 1 zweiter S
 
 **3. Unterabschnitt**
 **Karenzurlaub**
-§ 22e. Für in der Zeit vom 1. Jänner 2002 bis 31. Dezember 2003 angetretene, mindestens einjährige Karenzurlaube nach § 75 BDG 1979, § 29b VBG oder § 75 RDG gilt:
+§ 22e. Für in der Zeit vom 1. Jänner 2002 bis 31. Dezember 2005 angetretene, mindestens einjährige Karenzurlaube nach § 75 BDG 1979, § 29b VBG oder § 75 RDG gilt:
 - 1. Diese Karenzurlaube sind auf Antrag für einen Zeitraum von bis zu fünf Jahren für zeitabhängige Rechte zu berücksichtigen.
 - 2. Frühere bereits für zeitabhängige Rechte berücksichtigte Karenzurlaube sind auf das Höchstausmaß von fünf Jahren nach Z 1 anzurechnen.
 
