@@ -36,10 +36,9 @@ Die Oberlandesgerichte werden besetzt:
 (Anm.: Ist durch § 2 und § 3 Z 7 GOG 1945, StGBl. Nr. 47/1945, nicht wieder in Kraft gesetzt worden.)
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR12000003","since":"1945-07-10","amended_by":"StGBl. Nr. 47/1945"} -->
+<!-- {"label":"§ 3","id":"NOR12014357","since":"1993-03-01","amended_by":"StGBl. Nr. 47/1945"} -->
 
-§. 3.
-Unter der Leitung und Aufsicht der Oberlandesgerichte bestehen Bezirksgerichte und Gerichtshöfe erster Instanz (Tribunali di prima istanza), welche letztere entweder Landesgerichte oder Kreisgerichte sind.
+§ 3. Unter der Leitung und Aufsicht der Oberlandesgerichte stehen die in ihren Sprengeln eingerichteten Gerichtshöfe erster Instanz und die diesen zugewiesenen Bezirksgerichte.
 
 ## § 4
 <!-- {"label":"§ 4","id":"NOR12000023","since":"1945-07-10","amended_by":"StGBl. Nr. 47/1945"} -->
@@ -48,11 +47,10 @@ Unter der Leitung und Aufsicht der Oberlandesgerichte bestehen Bezirksgerichte u
 Bei Bestellung der Gerichtshöfe soll als Grundsatz gelten, daß in der Regel in jedem politischem Kreise ein Gerichtshof aufgestellt wird. Ausnahmen haben nur in soferne stattzufinden, als nach Verhältnis des Areals und der Bevölkerung, entweder in einem größeren Kreise zwei solche Gerichte aufzustellen, oder einen Gerichtshof seine Wirksamkeit über zwei oder mehrere Kreise ausdehnen zu lassen, für thunlich oder erforderlich erachtet werden sollte.
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR12000004","since":"1945-07-10","amended_by":"StGBl. Nr. 47/1945"} -->
+<!-- {"label":"§ 5","id":"NOR12014358","since":"1993-03-01","amended_by":"StGBl. Nr. 47/1945"} -->
 
-§. 5.
-Die Gerichtshöfe sollen in den Hauptstädten der Kronländer, oder, wo die Geschäfte in einem sehr bedeutenden Umfange und von besonderer Wichtigkeit bestehen, den Namen: "k. k. Landesgerichte", sonst k. k. Kreisgerichte" führen, und mit einem Präsidenten oder Präses, Räthen und dem notwendigen Hilfspersonale im Concepts- und Kanzleisache, dann dem angemessenen Dienerstande besetzt werden.
-Der Wirkungskreis der k. k. Landesgerichte und Kreisgerichte ist im Allgemeinen, mit Ausnahme jener Angelegenheiten, welche nach den Bestimmungen der Strafprozeß-Ordnung und der Jurisdictions-Norm den Landesgerichten vorbehalten werden, unter sich gleich.
+§ 5. Die Gerichtshöfe erster Instanz führen die Bezeichnung „Landesgericht“. Dies gilt nicht für das Handelsgericht Wien, das Arbeits- und Sozialgericht Wien und den Jugendgerichtshof Wien.
+Der Wirkungskreis der Landesgerichte ist im allgemeinen gleich.
 Ein besonderes Gesetz für die Gerichtsstellen bestimmt, in wiefern den Gerichtshöfen erster Instanz ein Aufsichtsrecht über die Bezirksgerichte zusteht.
 
 ## § 6
