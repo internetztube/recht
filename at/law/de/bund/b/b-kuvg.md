@@ -2279,6 +2279,13 @@ Die Anwartschaft (Pension) darf das im § 132 Abs. 5 und den darauf beruhenden R
 **Schlußbestimmung zu Art. III des Bundesgesetzes BGBl. I Nr. 10/1999**
 § 191. Die §§ 1 Abs. 1 Z 16 bis 18 sowie Abs. 2 und Abs. 3, 3 Z 3, 5 Abs. 1 Z 1 und 3, 6 Abs. 1 Z 1 und 2, 7 Abs. 2 Z 2, 13 Abs. 1 Z 1, 5 und 6, 14, 19 Abs. 1 Z 4 und 5, 26 Abs. 1 Z 3 und 4, 30a samt Überschrift, 30b samt Überschrift, 52 Z 3 lit. d, 79 Überschrift, 79 Abs. 1 und 2, 81 samt Überschrift, 84 samt Überschrift, 85 samt Überschrift, 151a samt Überschrift und 189 in der Fassung des Bundesgesetzes BGBl. I Nr. 142/1998, in der Fassung des Bundesgesetzes BGBl. I Nr. 10/1999 treten mit 1. Jänner 1999 in Kraft.
 
+## § 192
+<!-- {"label":"§ 192","id":"NOR12117792","since":"1999-07-15","amended_by":"BGBl. I Nr. 106/1999"} -->
+
+**Schlußbestimmungen zu Art. XXI des Bundesgesetzes BGBl. I Nr. 106/1999**
+§ 192. (1) Die §§ 23 und 44 Abs. 1 Z 1 bis 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 106/1999 treten mit 1. Oktober 1999 in Kraft.
+(2) § 110 Abs. 1 und 2 ASVG in der am 30. September 1999 geltenden Fassung ist dann weiterhin auf zivilgerichtliche Verfahren oder auf Exekutionsverfahren (§ 10 Abs. 3 des Gerichtsgebührengesetzes) anzuwenden, wenn die Klage, der verfahrenseinleitende Antrag, die Rechtsmittelschrift oder der Exekutionsantrag vor dem 1. Oktober 1999 bei Gericht angebracht wurde.
+
 ## Art. 2
 <!-- {"label":"Art. 2","id":"NOR12161195","since":"1990-07-01"} -->
 
