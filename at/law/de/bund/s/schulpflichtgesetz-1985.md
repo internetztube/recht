@@ -146,13 +146,13 @@ Schulbesuch und Fernbleiben vom Unterricht
 (4) Der zureichende Erfolg eines im Abs. 1 oder 2 genannten Unterrichtes ist jährlich vor Schulschluß durch eine Prüfung an einer im § 5 genannten entsprechenden Schule nachzuweisen, soweit auch die Schüler dieser Schulen am Ende des Schuljahres beurteilt werden. Wird ein solcher Nachweis nicht erbracht, so hat der Bezirksschulrat anzuordnen, daß das Kind seine Schulpflicht im Sinne des § 5 zu erfüllen hat. Gegen die Entscheidung des Bezirksschulrates ist kein ordentliches Rechtsmittel zulässig.
 
 ## § 12
-<!-- {"label":"§ 12","id":"NOR12126176","since":"1997-09-01","amended_by":"BGBl. Nr. 768/1996"} -->
+<!-- {"label":"§ 12","id":"NOR40019337","since":"2001-07-13","amended_by":"BGBl. I Nr. 75/2001"} -->
 
-Besuch von Schulen, die keiner gesetzlich geregelten Schulart
-entsprechen
+**Besuch von Schulen, die keiner gesetzlich geregelten Schulart**
+**entsprechen**
 § 12. (1) Die allgemeine Schulpflicht kann durch den Besuch von Schulen, die keiner gesetzlich geregelten Schulart entsprechen, erfüllt werden, wenn
 - 1. dies in zwischenstaatlichen Vereinbarungen vorgesehen ist, oder
-- 2. in dem vom Bundesminister für Unterricht und kulturelle Angelegenheiten erlassenen oder genehmigten Organisationsstatut (§ 14 Abs. 2 lit. b des Privatschulgesetzes, BGBl. Nr. 244/1962, in der jeweils geltenden Fassung) die Schule als zur Erfüllung der Schulpflicht geeignet anerkannt wird und die Schule das Öffentlichkeitsrecht besitzt.
+- 2. in dem vom Bundesminister für Bildung, Wissenschaft und Kultur erlassenen oder genehmigten Organisationsstatut (§ 14 Abs. 2 lit. b des Privatschulgesetzes, BGBl. Nr. 244/1962, in der jeweils geltenden Fassung) die Schule als zur Erfüllung der Schulpflicht geeignet anerkannt wird und die Schule das Öffentlichkeitsrecht besitzt.
 (2) Der Abschluß solcher zwischenstaatlicher Vereinbarungen beziehungsweise eine solche Anerkennung darf nur erfolgen, wenn der Unterricht im wesentlichen jenem an einer der im § 5 genannten Schulen gleichkommt. Soweit es sich um die Erfüllung der Schulpflicht durch Kinder österreichischer Staatsbürgerschaft handelt, ist die Erreichung des Lehrzieles einer entsprechenden österreichischen Schule Voraussetzung.
 
 ## § 13
@@ -305,7 +305,7 @@ Strafbestimmungen
 (3) Nicht berührt durch dieses Bundesgesetz werden Vorschriften über die Berufs(Fortbildungs)schulpflicht von Personen, die in der Land- oder Forstwirtschaft tätig sind oder in einem land- oder forstwirtschaftlichen Lehr- oder Ausbildungsverhältnis stehen.
 
 ## § 30
-<!-- {"label":"§ 30","id":"NOR12127948","since":"1998-08-19","amended_by":"BGBl. I Nr. 134/1998"} -->
+<!-- {"label":"§ 30","id":"NOR40019339","since":"2001-07-13","amended_by":"BGBl. I Nr. 75/2001"} -->
 
 § 30. (1) Dieses Bundesgesetz tritt mit Ausnahme des § 3 mit 1. Jänner 1963 in Kraft.
 (2) § 3 tritt mit 1. September 1966 in Kraft.
@@ -317,15 +317,18 @@ Strafbestimmungen
 - 2. § 8a für Kinder im ersten Jahr der allgemeinen Schulpflicht mit 1. August 1993, im zweiten Jahr der allgemeinen Schulpflicht mit 1. August 1994, im dritten Jahr der allgemeinen Schulpflicht mit 1. August 1995 und in den weiteren Jahren der allgemeinen Schulpflicht mit 1. August 1996, für Kinder, die im Schuljahr 1992/93 im ersten Jahr der allgemeinen Schulpflicht die Vorschulstufe besucht haben, jedoch jeweils ein Jahr früher, frühestens jedoch mit 1. August 1993.
 § 15 Abs. 5 und 6 tritt mit Ablauf des 31. Juli 1993 außer Kraft.
 (5) Die nachstehenden Bestimmungen dieses Bundesgesetzes in der Fassung des Bundesgesetzes BGBl. Nr. 768/1996 treten wie folgt in Kraft:
-- 1. § 23 Abs. 1 (hinsichtlich der Wendung „Unterricht und kulturelle Angelegenheiten'') und 3 sowie § 31 Abs. 1 und 2 mit Ablauf des Tages der Kundmachung im Bundesgesetzblatt,
+- 1. § 23 Abs. 1 (hinsichtlich der Wendung „Unterricht und kulturelle Angelegenheiten”) und 3 sowie § 31 Abs. 1 und 2 mit Ablauf des Tages der Kundmachung im Bundesgesetzblatt,
 - 2. § 5 Abs. 1 Z 3 lit. a, § 8 Abs. 1, § 10 Abs. 1, § 11 Abs. 2, § 12 samt Überschrift, der Entfall des § 14 Abs. 9a, § 18, § 19 Abs. 2, § 23 Abs. 1 letzter Satz sowie § 28 mit 1. September 1997, und
 - 3. § 8 Abs. 3a, § 8a und § 8b mit 1. September 1997 schulstufenweise aufsteigend.
 (6) Die nachstehend genannten Bestimmungen dieses Bundesgesetzes in der Fassung des Bundesgesetzes BGBl. I Nr. 134/1998 treten wie folgt in Kraft:
 - 1. § 23 Abs. 3 tritt mit 1. September 1998 in Kraft,
 - 2. § 5 Abs. 4, § 6 Abs. 2a bis 2d, der Entfall des § 7 Abs. 2, 6 und 7, § 7 Abs. 4, 5, 8 und 11, die Überschrift des Abschnittes D sowie der Entfall des § 14 samt Überschrift treten mit 1. September 1999 in Kraft.
+(7) Die nachstehend genannten Bestimmungen dieses Bundesgesetzes in der Fassung des Bundesgesetzes BGBl. I Nr. 75/2001 treten wie folgt in Kraft:
+- 1. § 12 Abs. 1 Z 2 sowie § 31 Abs. 1 und 2 treten mit Ablauf des Tages der Kundmachung im Bundesgesetzblatt in Kraft,
+- 2. § 24 Abs. 4 tritt mit 1. Jänner 2002 in Kraft.
 
 ## § 31
-<!-- {"label":"§ 31","id":"NOR12126181","since":"1996-12-31","amended_by":"BGBl. Nr. 768/1996"} -->
+<!-- {"label":"§ 31","id":"NOR40019340","since":"2001-07-13","amended_by":"BGBl. I Nr. 75/2001"} -->
 
-§ 31. (1) Soweit Verordnungen auf Grund dieses Bundesgesetzes vom Bundesminister für Unterricht und kulturelle Angelegenheiten erlassen werden, hat er vorher die Landesschulräte anzuhören. Bei der Erlassung von Verordnungen betreffend die Berufsschulpflicht und den Besuch der Berufsschule hat er im Einvernehmen mit dem Bundesminister für wirtschaftliche Angelegenheiten vorzugehen.
-(2) Mit der Vollziehung dieses Bundesgesetzes ist der Bundesminister für Unterricht und kulturelle angelegenheiten, hinsichtlich des Abs. 1 zweiter Satz jedoch im Einvernehmen mit dem Bundesminister für wirtschaftliche Angelegenheiten betraut; mit der Vollziehung des § 24a ist jedoch der Bundesminister für Finanzen betraut.
+§ 31. (1) Soweit Verordnungen auf Grund dieses Bundesgesetzes vom Bundesminister für Bildung, Wissenschaft und Kultur erlassen werden, hat er vorher die Landesschulräte anzuhören. Bei der Erlassung von Verordnungen betreffend die Berufsschulpflicht und den Besuch der Berufsschule hat er im Einvernehmen mit dem Bundesminister für Wirtschaft und Arbeit vorzugehen.
+(2) Mit der Vollziehung dieses Bundesgesetzes ist der Bundesminister für Bildung, Wissenschaft und Kultur, hinsichtlich des Abs. 1 zweiter Satz jedoch im Einvernehmen mit dem Bundesminister für Wirtschaft und Arbeit betraut; mit der Vollziehung des § 24a ist jedoch der Bundesminister für Finanzen betraut.
