@@ -159,12 +159,20 @@ Ruhegenußberechnungsgrundlage
 <!-- {"label":"§ 5b","id":"NOR40069217","since":"2003-01-01","amended_by":"BGBl. I Nr. 80/2005"} -->
 
 **Ruhegenußbemessungsgrundlage**
-§ 5b. (Anm.: Abs. 1 bis 6 treten mit 1.1.2003 in Kraft)
+§ 5b. (1) Die volle Ruhegenußbemessungsgrundlage beträgt 80% der Ruhegenußberechnungsgrundlage.
+(2) Für jeden Monat, der zwischen dem Zeitpunkt der Wirksamkeit der Versetzung in den zeitlichen Ruhestand und dem Ablauf des Tages liegt, zu dem der Bundestheaterbedienstete frühestens seine Ruhestandsversetzung auf Antrag nach § 2b Abs. 1, allenfalls in Verbindung mit § 18h Abs. 1, nicht jedoch in Verbindung mit § 18g, bewirken können hätte, oder gemäß § 2b in der ab 1. November 2017 geltenden Fassung in den Ruhestand versetzt worden oder übergetreten wäre, ist die Ruhegenussbemessungsgrundlage von 80% um 0,28 Prozentpunkte zu kürzen. Das sich aus dieser Kürzung ergebende Prozentausmaß der Ruhegenußbemessungsgrundlage ist auf zwei Kommastellen zu runden.
+(Anm.: Abs. 2a tritt mit 1.1.2005 in Kraft)
+(2b) Abs. 2 ist im Falle einer Versetzung in den Ruhestand nach § 2b Abs. 1 in Verbindung mit § 18g nicht anzuwenden, wenn die Voraussetzungen für die Versetzung in den Ruhestand nach diesen Bestimmungen vor dem 1. Jänner 2008 erfüllt werden.
+(3) Eine Kürzung nach Abs. 2 findet nicht statt, wenn
+- 1. der Bundestheaterbedienstete im Dienststand verstorben ist oder
+- 2. wenn die Ruhestandsversetzung wegen Dienstunfähigkeit überwiegend auf einen Dienstunfall oder mehrere Dienstunfälle [§§ 90 und 91 des Beamten-Kranken- und Unfallversicherungsgesetzes (B-KUVG), BGBl. Nr. 200/1967] oder eine Berufskrankheit zurückzuführen ist und dem Bundestheaterbediensteten auf Grund dieses Dienstunfalls oder dieser Dienstunfälle oder dieser Berufskrankheit vom zuständigen Unfallversicherungsträger rechtskräftig eine Versehrtenrente oder die Anhebung einer bereits bestehenden Versehrtenrente nach dem B-KUVG zugesprochen wurde. Der rechtskräftig festgestellte Anspruch auf Versehrtenrente muss - allenfalls auch auf Grund rückwirkender Zuerkennung - zum Zeitpunkt des Anfalls des Ruhegenusses bestehen. Fällt der Anspruch auf Versehrtenrente (Anhebung der Versehrtenrente) spätestens mit Wirkung vom Zeitpunkt des Anfalls des Ruhebezuges rückwirkend weg, so ist die Kürzung nach Abs. 2 rückwirkend vorzunehmen und die sich daraus unter Bedachtnahme auf § 40 des Pensionsgesetzes 1965 ergebende Bundesforderung gegen künftige wiederkehrende Leistungen aufzurechnen. Gebührt dem Bundestheaterbediensteten deswegen keine (erhöhte) Versehrtenrente auf Grund des die Dienstunfähigkeit verursachenden Dienstunfalls (Dienstunfälle) oder der die Dienstunfähigkeit verursachenden Berufskrankheit, weil er bereits Anspruch auf Vollrente hat, so findet dennoch keine Kürzung nach Abs. 2 statt, wenn die Versicherungsanstalt öffentlich Bediensteter bescheinigt, dass dieser Dienstunfall (Dienstunfälle) oder diese Berufskrankheit für sich allein eine Minderung der Erwerbsfähigkeit im Ausmaß von mindestens 10% bewirkt hat. In einem sonstigen Dienstverhältnis zu einer Gebietskörperschaft oder zu den Österreichischen Bundestheatern oder deren Rechtsnachfolgern erlittene Arbeitsunfälle gelten als Dienstunfälle nach den §§ 90 und 91 B-KUVG und auf Grund solcher Arbeitsunfälle gebührende Unfallrenten als Versehrtenrenten nach dem B-KUVG.
+(Anm.: Abs. 4 und 5 aufgehoben durch BGBl. I Nr. 86/2001)
+(6) Die Ruhegenußbemessungsgrundlage darf 62% der Ruhegenußberechnungsgrundlage nicht unterschreiten.
 (7) Bei Vorliegen einer als Ballettmitglied zurückgelegten Dienstzeit von mindestens 396 Monaten darf die Ruhegenussbemessungsgrundlage abweichend von Abs. 6 71% der Ruhegenussberechnungsgrundlage nicht unterschreiten. Dieser Prozentsatz vermindert sich für jeweils zwölf auf 396 fehlende Monate der als Ballettmitglied zurückgelegten Dienstzeit um einen Prozentpunkt, darf jedoch 62 nicht unterschreiten.
 (8) Zur als Ballettmitglied zurückgelegten Dienstzeit im Sinne des Abs. 7 zählen
 - 1. jeder Monat des Dienstverhältnisses, für den das Ballettmitglied einen erhöhten Pensionsbeitrag nach § 10 Abs. 2 Z 1 oder Abs. 3 Z 1 geleistet hat, und
 - 2. Zeiten des Beschäftigungsverbotes nach dem MSchG oder einer Karenz (eines Karenzurlaubes) nach dem MSchG oder dem VKG oder entsprechenden Regelungen.
-(Anm.: Abs. 9 tritt mit 1.1.2003 in Kraft)
+(9) Abs. 7 ist nur auf Ballettmitglieder anzuwenden, die vor dem 1. Mai 1996 dem Anwendungsbereich dieses Bundesgesetzes unterstellt worden sind. Nach diesem Datum angefallene Ruhegenüsse oder von solchen abgeleitete Versorgungsgenüsse sind erforderlichenfalls nach den Abs. 7 und 8 neu zu bemessen.
 
 ## § 6
 <!-- {"label":"§ 6","id":"NOR40020834","since":"2003-01-01","amended_by":"BGBl. I Nr. 86/2001"} -->
@@ -180,8 +188,8 @@ Berechnung des Ruhegenusses
 der Ruhegenussbemessungsgrundlage. Das sich daraus ergebende Prozentausmaß ist auf zwei Kommastellen zu runden.
 (2) Angerechnete Ruhegenußvordienstzeiten und zugerechnete Zeiten (§ 7 Abs. 1 Z 4) gelten immer als Zeiten gemäß Abs. 1 Z 1 lit. b oder Z 2 lit. b.
 (3) Der Ruhegenuß darf
-- 1. die Ruhegenußbemessungsgrundlage nach § 5 Abs. 1 und 2 und den letzten vollen Dienstbezug, verringert um den Pensionsbeitrag, nicht übersteigen und
-- 2. 40% der Ruhegenußermittlungsgrundlage nicht unterschreiten.
+- 1. die Ruhegenußbemessungsgrundlage nach § 5b nicht übersteigen und
+- 2. 40% der Ruhegenußberechnungsgrundlage nach § 5a nicht unterschreiten.
 
 ## § 6a
 <!-- {"label":"§ 6a","id":"NOR40021162","since":"2003-01-01","amended_by":"BGBl. I Nr. 87/2001"} -->
@@ -189,8 +197,8 @@ der Ruhegenussbemessungsgrundlage. Das sich daraus ergebende Prozentausmaß ist 
 **Nebengebührenzulage**
 § 6a. (1) Einem Bundestheaterbediensteten, der Anspruch auf Ruhegenuß hat, gebührt eine Nebengebührenzulage. Bundestheaterbediensteten, die gegen Auftrittshonorar verpflichtet oder bei denen Nebengebühren vertraglich ausgeschlossen waren, gebührt keine Nebengebührenzulage zum Ruhegenuß. Ihren Hinterbliebenen und Angehörigen gebührt keine Nebengebührenzulage zum Versorgungsgenuß.
 (2) Anspruchsbegründende Nebengebühren sind die den Bundestheaterbediensteten zukommenden Nebengebühren für Mehrdienstleistungen (in zeitlicher oder mengenmäßiger Hinsicht), für Erschwernisse oder für Gefährdungen.
-(3) Die im Durchschnitt gebührenden anspruchsbegründenden Nebengebühren sind in einem Nebengebührendurchschnittssatz zusammengefaßt, der 8,3 v. H. des ruhegenußfähigen Monatsbezuges, höchstens jedoch 151,4 Euro beträgt.
-(4) Die Bemessungsgrundlage für die Nebengebührenzulage zum Ruhegenuß beträgt 80 v. H. des dem ruhegenußfähigen Monatsbezug entsprechenden Nebengebührendurchschnittssatzes. Im Falle einer Kürzung der Ruhegenußbemessungsgrundlage nach § 5 Abs. 2 ist die Bemessungsgrundlage für die Nebengebührenzulage entsprechend zu kürzen.
+(3) Die im Durchschnitt gebührenden anspruchsbegründenden Nebengebühren sind in einem Nebengebührendurchschnittssatz zusammengefaßt, der 8,3 v. H. der Ruhegenußberechnungsgrundlage, höchstens jedoch 151,4 Euro beträgt.
+(4) Die Bemessungsgrundlage für die Nebengebührenzulage zum Ruhegenuß beträgt 80 v. H. des der Ruhegenußberechnungsgrundlage entsprechenden Nebengebührendurchschnittssatzes. Im Falle einer Kürzung der Ruhegenußbemessungsgrundlage nach § 5 Abs. 2 ist die Bemessungsgrundlage für die Nebengebührenzulage entsprechend zu kürzen.
 (5) Die Höhe der Nebengebührenzulage zum Ruhegenuß ergibt sich aus der Multiplikation der Bemessungsgrundlage nach Abs. 4 mit dem der Ruhegenußbemessung zugrunde liegenden Hundertsatz.
 (6) Die Nebengebührenzulage zum Versorgungsgenuß beträgt:
 - 1. für den überlebenden Ehegatten den gemäß § 17a dieses Bundesgesetzes in Verbindung mit § 15a Abs. 2, § 15b Abs. 1 und § 15c Abs. 1 des Pensionsgesetzes 1965 ermittelten Hundertsatz,
@@ -219,8 +227,8 @@ der Nebengebührenzulage zum Ruhegenuß.
 ## § 8
 <!-- {"label":"§ 8","id":"NOR12114767","since":"2003-01-01","amended_by":"BGBl. I Nr. 123/1998"} -->
 
-**Ruhegenußvordienstzeiten**
-§ 8. (1) Für die Anrechnung von Ruhegenußvordienstzeiten der Bundestheaterbediensteten sind die jeweils für Bundesbeamte geltenden bundesgesetzlichen Vorschriften sinngemäß anzuwenden. Hiebei gilt die Zeit eines abgeschlossenen einschlägigen Studiums an einer Kunsthochschule oder staatlichen Kunstakademie als Studienzeit im Sinne des § 53 Abs. 2 lit. i des Pensionsgesetzes 1965, BGBl. Nr. 340. Der Berechnung des besonderen Pensionsbeitrages ist der Dienstbezug zugrunde zu legen, der im Zeitpunkt der erstmaligen Auszahlung von Bezügen nach Eintritt in ein Dienstverhältnis, auf das dieses Bundesgesetz oder die Bundestheaterpensionsverordnung, BGBl. Nr. 440/1922, in der Fassung der Verordnung BGBl. Nr. 84/1926 Anwendung findet oder fand, vereinbart war, höchstens jedoch der sich aus § 5 Abs. 10 ergebende Betrag.
+Ruhegenußvordienstzeiten
+§ 8. (1) Für die Anrechnung von Ruhegenußvordienstzeiten der Bundestheaterbediensteten sind die jeweils für Bundesbeamte geltenden bundesgesetzlichen Vorschriften sinngemäß anzuwenden. Hiebei gilt die Zeit eines abgeschlossenen einschlägigen Studiums an einer Kunsthochschule oder staatlichen Kunstakademie als Studienzeit im Sinne des § 53 Abs. 2 lit. i des Pensionsgesetzes 1965, BGBl. Nr. 340. Der Berechnung des besonderen Pensionsbeitrages ist der Dienstbezug zugrunde zu legen, der im Zeitpunkt der erstmaligen Auszahlung von Bezügen nach Eintritt in ein Dienstverhältnis, auf das dieses Bundesgesetz oder die Bundestheaterpensionsverordnung, BGBl. Nr. 440/1922, in der Fassung der Verordnung BGBl. Nr. 84/1926 Anwendung findet oder fand, vereinbart war, höchstens jedoch der im § 10 Abs. 2 genannte Betrag.
 (2) In besonderen Fällen können in Angelegenheiten der Anrechnung von Ruhegenußvordienstzeiten mit Zustimmung des Bundesministers für Finanzen vertraglich weitere Begünstigungen zugebilligt werden, wenn dies im Interesse der Bundestheater gelegen ist.
 
 ## § 9
