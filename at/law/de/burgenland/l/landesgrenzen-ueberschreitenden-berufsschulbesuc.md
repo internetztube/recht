@@ -29,11 +29,11 @@ language_status: "official"
 Die Vertragsparteien verpflichten sich, das für die Festsetzung eines Landesgrenzen überschreitenden Berufsschulsprengels erforderliche Einvernehmen zwischen den beteiligten Landesregierungen in schriftlicher Form herzustellen.
 
 ## Art. 3
-<!-- {"label":"Art. 3","id":"LBG12002668","since":"1981-02-20"} -->
+<!-- {"label":"Art. 3","id":"LBG40009533","since":"1993-02-10","amended_by":"LGBl. Nr. 22/1993"} -->
 
 **Artikel 3**
 **Einschränkung und Aufhebung von Landesgrenzen überschreitenden Berufsschulsprengel**
-(1) Die Vertragsparteien verpflichten sich, eine Einschränkung oder eine Aufhebung eines Landesgrenzen überschreitenden Berufsschulsprengels hinsichtlich jenes von der beabsichtigten Maßnahme berührten Landes, welches innerhalb eines Monats ab der schriftlichen Verständigung von diesem Vorhaben dagegen Widerspruch erhebt, frühestens mit dem Ende des auf das Einlangen des Widerspruchs folgenden Schuljahres wirksam werden zu lassen, sofern im Einzelfall kein anderes Einvernehmen hergestellt wird.
+(1) Die Vertragsparteien verpflichten sich, eine Einschränkung oder eine Aufhebung eines Landesgrenzen überschreitenden Berufsschulsprengels hinsichtlich jenes von der beabsichtigten Maßnahme berührten Landes, welches innerhalb eines Monats ab der schriftlichen Verständigung von diesem Vorhaben dagegen Widerspruch erhebt, frühestens mit dem Ende des auf das Einlangen des Widerspruchs folgenden fünften Schuljahres wirksam werden zu lassen, sofern im Einzelfall kein anderes Einvernehmen hergestellt wird.
 (2) Die Vertragsparteien verpflichten sich, Landesgrenzen überschreitende Berufsschulsprengel nur schulstufen- bzw. klassenweise auslaufend einzuschränken bzw. aufzuheben, sofern im Einzelfall kein anderes Einvernehmen hergestellt wird.
 
 ## Art. 4
