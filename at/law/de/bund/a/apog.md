@@ -121,19 +121,19 @@ Der Betrieb einer öffentlichen Apotheke, welche nicht auf einem Realrechte beru
 In der Konzessionsurkunde ist als Standort der Apotheke eine Gemeinde, eine Ortschaft, ein Stadtbezirk oder ein Teil eines solchen Gebietes zu bestimmen. Bei Apotheken, welche schon früher betrieben worden sind, ist der bisherige Standort aufrecht zu erhalten. Die Konzession hat nur für den Standort Geltung.
 
 ## § 10
-<!-- {"label":"§ 10","id":"NOR12128918","since":"1990-06-30","amended_by":"BGBl. Nr. 362/1990"} -->
+<!-- {"label":"§ 10","id":"NOR12142326","since":"1998-04-01","amended_by":"BGBl. I Nr. 53/1998"} -->
 
 **Sachliche Voraussetzungen der Konzessionserteilung**
 § 10. (1) Die Konzession für eine neu zu errichtende öffentliche Apotheke ist zu erteilen, wenn
 - 1. in der Gemeinde des Standortes der öffentlichen Apotheke ein Arzt seinen ständigen Berufssitz hat und
 - 2. ein Bedarf an einer neu zu errichtenden öffentlichen Apotheke besteht.
 (2) Ein Bedarf besteht nicht, wenn
-- 1. die Zahl der von der künftigen Betriebsstätte der neu zu errichtenden öffentlichen Apotheke aus zu versorgenden Personen weniger als 5 500 beträgt oder
+- 1. (Anm.: aufgehoben durch VfGH, BGBl. I Nr. 53/1998)
 - 2. die Entfernung zwischen der künftigen Betriebsstätte der neu zu errichtenden öffentlichen Apotheke und der Betriebsstätte der nächstgelegenen bestehenden öffentlichen Apotheke weniger als 500 m beträgt oder
 - 3. die Zahl der von der Betriebsstätte einer der umliegenden bestehenden öffentlichen Apotheken aus weiterhin zu versorgenden Personen sich infolge der Neuerrichtung verringert und weniger als 5 500 betragen wird.
-(3) Zu versorgende Personen gemäß Abs. 2 Z 1 sind die ständigen Einwohner aus einem Umkreis von vier Straßenkilometern von der künftigen Betriebsstätte der neu zu errichtenden öffentlichen Apotheke, die auf Grund der örtlichen Verhältnisse aus der neu zu errichtenden öffentlichen Apotheke zu versorgen sein werden.
+(3) (Anm.: aufgehoben durch VfGH, BGBl. I Nr. 53/1998)
 (4) Zu versorgende Personen gemäß Abs. 2 Z 3 sind die ständigen Einwohner aus einem Umkreis von vier Straßenkilometern von der Betriebsstätte der bestehenden öffentlichen Apotheke, die auf Grund der örtlichen Verhältnisse aus dieser bestehenden öffentlichen Apotheke weiterhin zu versorgen sein werden.
-(5) Beträgt die Zahl der ständigen Einwohner im Sinne der Abs. 3 oder 4 weniger als 5 500, so sind die auf Grund der Beschäftigung, der Inanspruchnahme von Einrichtungen und des Verkehrs in diesem Gebiet zu versorgenden Personen bei der Bedarfsfeststellung zu berücksichtigen.
+(5) Beträgt die Zahl der ständigen Einwohner im Sinne der Abs. 4 weniger als 5 500, so sind die auf Grund der Beschäftigung, der Inanspruchnahme von Einrichtungen und des Verkehrs in diesem Gebiet zu versorgenden Personen bei der Bedarfsfeststellung zu berücksichtigen.
 (6) Die Entfernung gemäß Abs. 2 Z 2 darf ausnahmsweise unterschritten werden, wenn es besondere örtliche Verhältnisse im Interesse einer ordnungsgemäßen Arzneimittelversorgung der Bevölkerung dringend gebieten.
 (7) Zur Frage des Bedarfes an einer neu zu errichtenden öffentlichen Apotheke ist ein Gutachten der Österreichischen Apothekerkammer einzuholen. Soweit gemäß § 29 Abs. 4 und 5 Ärzte betroffen sind, ist auch ein Gutachten der Österreichischen Ärztekammer einzuholen.
 
