@@ -991,7 +991,7 @@ der allgemeinen Beitragsgrundlage;
   - 3. a) in der Pensionsversicherung der Arbeiter und Angestellten 18,5 vH,
   - b) in der knappschaftlichen Pensionsversicherung 24,0 vH
 der allgemeinen Beitragsgrundlage.
-(2) Für die Lehrlinge verringert sich für die Dauer des ersten Lehrjahres der allgemeine Beitrag gemäß Abs. 1 Z 1 um 1,5 vH der allgemeinen Beitragsgrundlage.
+(Anm.: Abs. 2 aufgehoben durch BGBl. I Nr. 79/1997)
 (3) Von den nach Abs. 1 festgesetzten Beiträgen entfallen, unbeschadet der Sondervorschrift des § 53:
 - 1. in der Krankenversicherung je die Hälfte auf den Versicherten und seinen Dienstgeber;
 - 2. in der Unfallversicherung der gesamte Beitrag auf den Dienstgeber;
@@ -2769,7 +2769,7 @@ so bleiben diese Zeiten bei der Ermittlung des durchschnittlichen Arbeitsverdien
 - 6. bei einer betrieblichen Tätigkeit, wie sie sonst ein nach § 4 Versicherter ausübt, auch wenn dies nur vorübergehend geschieht;
   - 7. a) in Ausübung der den Mitgliedern von freiwilligen Feuerwehren (Feuerwehrverbänden), freiwilligen Wasserwehren, des Österreichischen Roten Kreuzes, der freiwilligen Rettungsgesellschaften, der Rettungsflugwacht, des Österreichischen Bergrettungsdienstes, der Österreichischen Wasser-Rettung, der Lawinenwarnkommissionen, der Österreichischen Rettungshunde-Brigade und der Strahlenspür- und -meßtrupps im Rahmen der Ausbildung, der Übungen und des Einsatzfalles obliegenden Pflichten sowie bei Tätigkeiten von freiwilligen Helfern dieser Organisationen und der Pflichtfeuerwehren im Einsatzfall; des weiteren bei Tätigkeiten im Rahmen organisierter Rettungsdienste im Einsatzfall, sofern diese Organisationen nach ihrer Zweckbestimmung auf Einsätze zur Leistung erster ärztlicher Hilfe in Notfällen im Inland ausgerichtet sind und sie die Erzielung eines Gewinnes nicht bezwecken;
   - b) bei Tätigkeiten, die die Mitglieder der in lit. a genannten Organisationen darüber hinaus in Vollziehung von gesetzlich übertragenen Aufgaben ausüben, wenn die Mitglieder in die Zusatzversicherung gemäß § 22a einbezogen sind und aus dieser Tätigkeit keine Bezüge erhalten.
-- 8. bei der Inanspruchnahme von Leistungen nach dem Arbeitslosenversicherungsgesetz 1977, BGBl. Nr. 609, dem Arbeitsmarktförderungsgesetz, BGBl. Nr. 31/1969, oder dem Arbeitsmarktservicegesetz, BGBl. Nr. 313/1994, sowie in den Fällen, in denen Personen auf Veranlassung des Arbeitsmarktservice eine Arbeits- oder Ausbildungsstelle aufsuchen oder sich einer Eignungsuntersuchung oder Eignungsprüfung unterziehen;
+- 8. bei der Inanspruchnahme von Leistungen nach dem Arbeitslosenversicherungsgesetz 1977, BGBl. Nr. 609, dem Karenzgeldgesetz, BGBl. I Nr. 47/1997, dem Arbeitsmarktförderungsgesetz, BGBl. Nr. 31/1969, oder dem Arbeitsmarktservicegesetz, BGBl. Nr. 313/1994, sowie in den Fällen, in denen Personen auf Veranlassung des Arbeitsmarktservice eine Arbeits- oder Ausbildungsstelle aufsuchen oder sich einer Eignungsuntersuchung oder Eignungsprüfung unterziehen;
 - 9. bei der Ausübung des Wahlrechtes zu einer gesetzlichen beruflichen Vertretung bzw. Betriebsvertretung;
 - 10. in Ausübung der den mit der Sicherung des Schulweges betrauten Personen im Sinne des § 97a der Straßenverkehrsordnung 1960 obliegenden Pflichten;
 - 11. bei Tätigkeiten im Rahmen der Schülermitverwaltung bzw. der Schulgemeinschaftsausschüsse im Sinne der §§ 58, 59, 64 und 65 des Schulunterrichtsgesetzes, BGBl. Nr. 472/1986, sowie im Rahmen der überschulischen Schülervertretung im Sinne des Schülervertretungengesetzes, BGBl. Nr. 284/1990;
