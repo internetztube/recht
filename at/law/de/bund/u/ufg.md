@@ -51,14 +51,14 @@ language_status: "official"
 § 5. Zur Durchführung von Maßnahmen nach diesem Bundesgesetz können entweder Annuitäten und Zinsenzuschüsse oder Investitionszuschüsse gewährt werden.
 
 ## § 6
-<!-- {"label":"§ 6","id":"NOR12136991","since":"1994-01-12","amended_by":"BGBl. Nr. 30/1994"} -->
+<!-- {"label":"§ 6","id":"NOR12139055","since":"1995-12-23","amended_by":"BGBl. Nr. 853/1995"} -->
 
 **Mittelaufbringung**
 § 6. (1) Die Mittel für Förderungen nach diesem Bundesgesetz werden aufgebracht
 - 1. für Zwecke der Siedlungswasserwirtschaft (§ 16 ff) durch Vorwegabzüge und Kostenbeiträge nach Maßgabe des jeweiligen Finanzausgleichsgesetzes;
 - 2. für Zwecke der betrieblichen Umweltförderung und der Umweltförderung im Ausland (§ 23 ff) aus Bundesmitteln nach Maßgabe der für diese Zwecke im Rahmen des jeweiligen Bundesfinanzgesetzes verfügbaren Förderungsmittel;
 - 3. für Zwecke der Altlastensanierung (§ 29 ff) durch Altlastenbeiträge (§ 12 des Altlastensanierungsgesetzes, BGBl. Nr. 299/1989 in der jeweils geltenden Fassung).
-(2) Der Bundesminister für Umwelt, Jugend und Familie darf in den Jahren 1993 bis 1995 jeweils Förderungen für Zwecke der Siedlungswasserwirtschaft (§ 16) höchstens in dem Ausmaß zusagen, das dem Barwert von jährlich 3 900 Millionen Schilling entspricht.
+(2) Der Bundesminister für Umwelt darf in den Jahren 1993 bis 1996 jeweils Förderungen für Zwecke der Siedlungswasserwirtschaft (§ 16) höchstens in dem Ausmaß zusagen, das dem Barwert von jährlich 3 900 Millionen Schilling entspricht.
 (2a) Der Bundesminister für Umwelt, Jugend und Familie darf in den Jahren 1993 bis 1995 zusätzlich zu den Förderungen nach Abs. 2 im Rahmen einer Sondertranche für Zwecke der Siedlungswasserwirtschaft (§ 16) zusätzliche Förderungen höchstens in einem Ausmaß zusagen, das insgesamt dem Barwert von 2,3 Milliarden Schilling entspricht.
 (3) Der Aufwand für Maßnahmen nach § 17 Abs. 1 Z 6, § 21, § 24 Z 5 und 6 sowie § 30 Z 3 und 4 ist ganz oder teilweise aus Mitteln gemäß Abs. 1 zu tragen.
 
