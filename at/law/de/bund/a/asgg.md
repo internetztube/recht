@@ -325,10 +325,10 @@ oder
 - 5. den Verlust ihres passiven Wahlrechts nach § 24 Z 2 bis 4 beziehungsweise der diesbezüglichen Entsendungsvoraussetzungen (§ 25 Abs. 2).
 
 ## § 32
-<!-- {"label":"§ 32","id":"NOR12011292","since":"1987-01-01"} -->
+<!-- {"label":"§ 32","id":"NOR12012953","since":"1989-08-01","amended_by":"BGBl. Nr. 343/1989"} -->
 
 Entschädigung
-§ 32. Fachkundige Laienrichter haben Anspruch auf Ersatz der Reise- und Aufenthaltskosten sowie auf Entschädigung für Zeitversäumnis entsprechend den für Zeugen geltenden Bestimmungen des GebAG 1975, BGBl. Nr. 136, wobei sich der in dessen § 18 Abs. 2 jeweils genannte Betrag um die Hälfte erhöht.
+§ 32. Fachkundige Laienrichter haben Anspruch auf Ersatz der Reise- und Aufenthaltskosten sowie auf Entschädigung für Zeitversäumnis entsprechend den für Zeugen geltenden Bestimmungen des GebAG 1975, BGBl. Nr. 136, wobei sich der in dessen § 18 Abs. 1 Z 1 jeweils genannte Betrag um die Hälfte erhöht.
 
 ## § 33
 <!-- {"label":"§ 33","id":"NOR12011293","since":"1987-01-01"} -->
@@ -427,11 +427,11 @@ Vertretung
 § 41. Läßt sich eine Partei durch eine ausgeschlossene (nicht zugelassene) Person vertreten, ohne selbst zur Verhandlung zu kommen, so hat der Vorsitzende die Verhandlung auf tunlichst kurze Zeit zu erstrecken und die Partei anzuweisen, zu der neuen Tagsatzung entweder persönlich zu kommen oder für sie einen geeigneten Vertreter zu bestellen. Eine wiederholte Erstreckung der Tagsatzung kann aus diesem Grunde nicht stattfinden.
 
 ## § 42
-<!-- {"label":"§ 42","id":"NOR12011302","since":"1987-01-01"} -->
+<!-- {"label":"§ 42","id":"NOR12012954","since":"1989-08-01","amended_by":"BGBl. Nr. 343/1989"} -->
 
 Sachverständigengebühren
 § 42. (1) Einem Sachverständigen steht auch dann eine höhere als die im GebAG 1975 vorgesehene Gebühr zu, wenn der Bestimmung in dieser Höhe zugestimmt haben
-- 1. in Arbeitsrechtssachen die Parteien, sofern keine Partei Verfahrenshilfe genießt und die Gebühr den im § 49 Abs. 1 Z 1 JN genannten Betrag nicht übersteigt;
+- 1. in Arbeitsrechtssachen die Parteien, sofern keine Partei Verfahrenshilfe genießt und die Gebühr den Betrag von 30 000 S nicht übersteigt;
 - 2. in Sozialrechtssachen nach § 65 Abs. 1 Z 3 die Parteien, in sonstigen Sozialrechtssachen der Versicherungsträger.
 (2) Der Beschluß, mit dem die Sachverständigengebühr bestimmt worden ist, ist dem Revisor
 - 1. in Arbeitsrechtssachen auch dann nicht zuzustellen, wenn die Gebühr nach Abs. 1 Z 1 bestimmt worden ist;
@@ -452,26 +452,30 @@ Berufung und Rekurs
 § 44. Die §§ 500 Abs. 2, 501 und 517 ZPO sind nicht anzuwenden.
 
 ## § 45
-<!-- {"label":"§ 45","id":"NOR12011305","since":"1987-01-01"} -->
+<!-- {"label":"§ 45","id":"NOR12012955","since":"1989-08-01","amended_by":"BGBl. Nr. 343/1989"} -->
 
 § 45. (1) Das Berufungsgericht hat in seinem Urteil auszusprechen,
-- 1. wenn der Wert des Streitgegenstandes, über den es entscheidet, nicht ausschließlich in einem Geldbetrag besteht, ob er 30 000 S übersteigt;
-- 2. wenn der Wert des Streitgegenstandes, über den es entscheidet, 30 000 S nicht übersteigt, ob die Revision nach § 46 Abs. 2 Z 1 zulässig ist.
-(2) Auf die Berechnung des Wertes des Streitgegenstandes sind die §§ 54 bis 60 JN sinngemäß anzuwenden, jedoch ist das Gericht nicht an die Geldsumme gebunden, zu deren Annahme an Stelle der angesprochenen Sache sich der Kläger erboten oder die er als Wert des Streitgegenstandes angegeben hat. Erforderlichenfalls sind die Parteien in der Berufungsverhandlung über den Wert des Streitgegenstandes zu vernehmen. Die im § 49 Abs. 1 Z 5 JN genannten Streitigkeiten sind jedenfalls mit einem 30 000 S übersteigenden Betrag zu bewerten.
-(3) Das Rekursgericht hat die Abs. 1 und 2 sinngemäß anzuwenden; der § 527 Abs. 1 zweiter Satz ZPO gilt nicht.
-(4) Das Gericht zweiter Instanz darf einen Rechtskraftvorbehalt nach § 519 Abs. 1 Z 3 ZPO oder nach § 527 Abs. 2 erster Satz ZPO nur aussprechen, wenn der Rekurs nicht schon nach § 528 Abs. 1 Z 2 bis 4 oder 6 ZPO unstatthaft ist und es erachtet, daß die Voraussetzungen nach § 46 Abs. 2 Z 1 gegeben sind, oder wenn der Wert des Streitgegenstandes, über den es entscheidet, an Geld oder Geldeswert 30 000 S übersteigt.
-(5) In besonderen Feststellungsverfahren nach § 54 Abs. 1 sowie in Verfahren über wiederkehrende Leistungen in Sozialrechtssachen und über vertragliche Ruhegenüsse hat ein Ausspruch nach Abs. 1 bis 3 zu unterbleiben, ein Rechtskraftvorbehalt ist auch ohne die Voraussetzungen des § 46 Abs. 2 zulässig.
+- 1. wenn der Entscheidungsgegenstand nicht ausschließlich in einem Geldbetrag besteht, ob der Wert des Entscheidungsgegenstandes insgesamt 50 000 S übersteigt;
+- 2. wenn der Wert des Entscheidungsgegenstandes insgesamt 50 000 S nicht übersteigt, ob die Revision nach § 46 Abs. 1 Z 1 zulässig ist.
+(2) Der § 500 Abs. 3 erster Satz und Abs. 4 zweiter Satz ZPO ist sinngemäß anzuwenden. Ein Ausspruch nach Abs. 1 Z 2 ist kurz zu begründen. Die im § 49 Abs. 2 Z 5 JN genannten Streitigkeiten sind jedenfalls mit einem 50 000 S übersteigenden Betrag zu bewerten.
+(3) Das Rekursgericht hat die Abs. 1 und 2 sinngemäß anzuwenden; es darf die Zulässigkeit eines Rekurses nach § 527 Abs. 2 erster Satz ZPO nur aussprechen, wenn der Rekurs nicht schon nach § 528 Abs. 2 Z 3 bis 6 ZPO unzulässig ist und es die Voraussetzungen des § 46 Abs. 1 für gegeben erachtet.
+(4) In besonderen Feststellungsverfahren nach § 54 Abs. 1 sowie in Verfahren über wiederkehrende Leistungen in Sozialrechtssachen und über vertragliche Ruhegenüsse hat ein Ausspruch nach Abs. 1, 2 oder 4 zu unterbleiben; ein Ausspruch über die Zulässigkeit des Rekurses nach § 519 Abs. 1 Z 2 ZPO oder nach § 527 Abs. 2 erster Satz ZPO ist auch bei Fehlen der Voraussetzungen des § 46 Abs. 1 zulässig.
 
 ## § 46
-<!-- {"label":"§ 46","id":"NOR12011306","since":"1987-01-01"} -->
+<!-- {"label":"§ 46","id":"NOR12012956","since":"1989-08-01","amended_by":"BGBl. Nr. 343/1989"} -->
 
 Revision und Rekurs an den Obersten Gerichtshof
-§ 46. (1) Die Revisionsbeschränkungen des § 502 Abs. 2 und 3 ZPO gelten nicht.
-(2) Anstelle des § 502 Abs. 4 ZPO gilt, daß die Revision nur zulässig ist, wenn
+§ 46. (1) Anstelle des § 502 ZPO gilt, daß die Revision nur zulässig ist, wenn
 - 1. die Entscheidung von der Lösung einer Rechtsfrage des materiellen Rechts oder des Verfahrensrechts abhängt, der zur Wahrung der Rechtseinheit, Rechtssicherheit oder Rechtsentwicklung erhebliche Bedeutung zukommt, etwa weil das Berufungsgericht von der Rechtsprechung des Obersten Gerichtshofs abweicht oder eine solche Rechtsprechung fehlt oder uneinheitlich ist, oder
-- 2. der Streitgegenstand, über den das Berufungsgericht entschieden hat, an Geld oder Geldeswert 30 000 S übersteigt.
-(3) Der Abs. 2 tritt, soweit in gesetzlichen Bestimmungen auf den § 502 Abs. 4 ZPO hingewiesen wird, an dessen Stelle.
-(4) In besonderen Feststellungsverfahren nach § 54 Abs. 1 sowie in Verfahren über wiederkehrende Leistungen in Sozialrechtssachen und über vertragliche Ruhegenüsse ist die Revision ohne die Beschränkungen des Abs. 2 zulässig.
+- 2. der Streitgegenstand, über den das Berufungsgericht entschieden hat, an Geld oder Geldeswert insgesamt 50 000 S übersteigt.
+(2) Der Abs. 1 tritt, soweit in gesetzlichen Bestimmungen auf den § 502 ZPO hingewiesen wird, an dessen Stelle.
+(3) In besonderen Feststellungsverfahren nach § 54 Abs. 1 sowie in Verfahren über wiederkehrende Leistungen in Sozialrechtssachen und über vertragliche Ruhegenüsse ist die Revision auch bei Fehlen der Voraussetzungen des Abs. 1 zulässig.
+
+## § 47
+<!-- {"label":"§ 47","id":"NOR12012957","since":"1989-08-01","amended_by":"BGBl. Nr. 343/1989"} -->
+
+§ 47. (1) Die Rekursbeschränkungen des § 528 Abs. 1 und 2 Z 1 und 2 ZPO sind nicht anzuwenden; an deren Stelle gelten die Voraussetzungen des § 46 Abs. 1 sinngemäß.
+(2) In besonderen Feststellungsverfahren nach § 54 Abs. 1 sowie in Verfahren über wiederkehrende Leistungen in Sozialrechtssachen und über vertragliche Ruhegenüsse ist ein Rekurs an den Obersten Gerichtshof auch bei Fehlen der Voraussetzungen des § 46 Abs. 1 zulässig.
 
 ## § 48
 <!-- {"label":"§ 48","id":"NOR12011308","since":"1987-01-01"} -->
@@ -707,10 +711,10 @@ Vorfrage
 (2) Im Fall einer Unterbrechung nach Abs. 1 hat das Gericht auf Antrag des Klägers dem Beklagten eine vorläufige Leistung bis zur rechtskräftigen Beendigung des gerichtlichen Verfahrens durch Beschluß aufzuerlegen, soweit der Kläger seinen Anspruch dem Grunde und der Höhe nach glaubhaft macht. Dem Rekurs gegen den dem Antrag des Klägers zur Gänze oder teilweise stattgebenden Beschluß kann aufschiebende Wirkung nicht zuerkannt werden. Im übrigen sind die für einstweilige Verfügungen geltenden Bestimmungen sinngemäß anzuwenden, ausgenommen jene über die Gefährdungsbescheinigung und die Sicherheitsleistung. Wird in der Folge die Klage rechtskräftig abgewiesen oder die dem Kläger zustehende Leistung rechtskräftig in einer geringeren Höhe festgesetzt, so gilt für seine Rückzahlungspflicht der § 91 Abs. 2 bis 5 sinngemäß.
 
 ## § 75
-<!-- {"label":"§ 75","id":"NOR12011335","since":"1987-01-01"} -->
+<!-- {"label":"§ 75","id":"NOR12012958","since":"1989-08-01","amended_by":"BGBl. Nr. 343/1989"} -->
 
 Weitere Verfahrensbesonderheiten
-§ 75. (1) Die Bestimmungen über das Ruhen des Verfahrens infolge Nichterscheinens der Parteien (§ 170 ZPO) und über das Urteil in Versäumnisfällen (§§ 396 bis 403 ZPO) sind, ausgenommen in Rechtsstreitigkeiten nach § 65 Abs. 1 Z 3, nicht anzuwenden.
+§ 75. (1) Die Bestimmungen über das Ruhen des Verfahrens infolge Nichterscheinens der Parteien (§ 170 ZPO), über das Urteil in Versäumnisfällen (§§ 396 bis 403 ZPO) sowie über die gekürzte Urteilsausfertigung, den Protokollsvermerk und die Notwendigkeit der Anmeldung einer Berufung (§§ 417 a, 459 letzter Satz, 461 Abs. 2 und § 518 Abs. 1 letzter Satz ZPO) sind, ausgenommen in Rechtsstreitigkeiten nach § 65 Abs. 1 Z 3, nicht anzuwenden.
 (2) Auch im Falle einer schriftlichen Begutachtung ist der Sachverständige von Amts wegen zur Erörterung des Gutachtens (§ 357 ZPO) zur mündlichen Streitverhandlung zu laden, es sei denn, daß es offenkundig der Erörterung nicht bedarf.
 (3) Rechtsstreitigkeiten können im Umfang des Klagebegehrens durch gerichtlichen Vergleich ganz oder teilweise beigelegt werden.
 
@@ -723,7 +727,7 @@ Prozeßnachfolge
 (3) Handelt es sich um Ansprüche nach dem BSVG, so gelten die Abs. 1 und 2 mit der Maßgabe, daß nach den Stiefkindern und vor den Eltern des verstorbenen Klägers dessen Schwiegerkinder zur Aufnahme des unterbrochenen Verfahrens berechtigt sind, wenn sie mit ihm zur Zeit seines Todes in häuslicher Gemeinschaft gelebt haben.
 
 ## § 77
-<!-- {"label":"§ 77","id":"NOR12011337","since":"1987-01-01"} -->
+<!-- {"label":"§ 77","id":"NOR12012959","since":"1989-08-01","amended_by":"BGBl. Nr. 343/1989"} -->
 
 Kostenersatzansprüche
 § 77. (1) Vorbehaltlich des Abs. 3 und des § 79 hat in einer Rechtsstreitigkeit zwischen einem Versicherungsträger und einem Versicherten
@@ -731,7 +735,7 @@ Kostenersatzansprüche
 - 2. der Versicherte gegenüber dem Versicherungsträger Anspruch auf Ersatz aller seiner sonstigen durch die Prozeßführung verursachten, zur zweckentsprechenden Rechtsverfolgung oder Rechtsverteidigung notwendigen Verfahrenskosten
   - a) - vorbehaltlich des Abs. 2 - nach dem Wert des Ersiegten;
   - b) dem Grunde und der Höhe nach nur nach Billigkeit, wenn er zur Gänze unterliegt; dabei ist besonders auf die tatsächlichen oder rechtlichen Schwierigkeiten des Verfahrens sowie auf die Einkommens- und Vermögensverhältnisse des Versicherten Bedacht zu nehmen.
-(2) Hat die Rechtsstreitigkeit eine Feststellung oder einen Anspruch des Versicherten auf eine wiederkehrende Leistung zum Gegenstand, so ist - auch wenn er nur teilweise obsiegt - bei der Festsetzung seines Kostenersatzanspruchs von dem im § 49 Abs. 1 Z 1 JN genannten Betrag auszugehen.
+(2) Hat die Rechtsstreitigkeit eine Feststellung oder einen Anspruch des Versicherten auf eine wiederkehrende Leistung zum Gegenstand, so ist - auch wenn er nur teilweise obsiegt - bei der Festsetzung seines Kostenersatzanspruchs von einem Betrag von 50 000 S auszugehen.
 (3) Hat der Versicherte dem Versicherungsträger durch Mutwillen, Verschleppung oder Irreführung Verfahrenskosten verursacht, so hat er diese Kosten dem Versicherungsträger nach Billigkeit zu ersetzen.
 
 ## § 78
@@ -859,11 +863,12 @@ barungen
 (3) In Angelegenheiten nach Abs. 1 sind die Schriften und Amtshandlungen von den Gerichts-, Justizverwaltungs- und Stempelgebühren befreit.
 
 ## § 93
-<!-- {"label":"§ 93","id":"NOR12011808","since":"1987-12-24","amended_by":"BGBl. Nr. 617/1987"} -->
+<!-- {"label":"§ 93","id":"NOR12012960","since":"1989-08-01","amended_by":"BGBl. Nr. 343/1989"} -->
 
 Ersatz des Aufwandes für Verfahren in Sozialrechtssachen
-§ 93. (1) Alle bei den ordentlichen Gerichten im Rahmen ihrer Tätigkeit in Verfahren in Sozialrechtssachen erwachsenden Kosten, in denen ein Träger der Sozialversicherung Partei ist, sind von den Trägern der Sozialversicherung zu tragen; dazu gehören besonders auch die den Zeugen, Sachverständigen und Parteien sowie den fachkundigen Laienrichtern zu leistenden Gebühren beziehungsweise Entschädigungen (§ 32). Der Betrag dieser Kosten ist vom Bundesminister für Justiz dem Hauptverband der österreichischen Sozialversicherungsträger jährlich bekanntzugeben, nachdem er diesem die Einsicht in die Abrechnungen und Gelegenheit zu einer Stellungnahme gegeben hat. Diese Kosten können auch mit einem Pauschalbetrag angegeben werden. Sie sind dem Bund durch Zahlung an den Bundesminister für Justiz zu ersetzen. Das Gerichtliche Einbringungsgesetz 1962, BGBl. Nr. 288, ist nicht anzuwenden.
-(2) Der Hauptverband der österreichischen Sozialversicherungsträger ist verpflichtet, beginnend mit 1987 im jeweils laufenden Jahr auf Grund des Abs. 1 einen Betrag von 100 Millionen Schilling, fällig am 1. April und 1. Oktober mit jeweils 50 Millionen Schilling, als Vorausleistung auf die Zahlungspflicht für das jeweilige Jahr an den Bundesminister für Justiz zu zahlen.
+§ 93. (1) Die bei den ordentlichen Gerichten im Rahmen ihrer Tätigkeit in Verfahren in Sozialrechtssachen erwachsenden Kosten, in denen ein Träger der Sozialversicherung Partei ist, sind von den Trägern der Sozialversicherung zu tragen; diese Kosten umfassen die den Zeugen, Sachverständigen und Parteien sowie den fachkundigen Laienrichtern zu leistenden Gebühren beziehungsweise Entschädigungen (§ 32).
+(2) Diese Kosten sind dem Bund durch Zahlung an den Bundesminister für Justiz zu ersetzen. Zur Begleichung dieser Zahlungspflicht hat der Hauptverband der österreichischen Sozialversicherungsträger an den Bundesminister für Justiz einen jährlichen Pauschalbetrag von insgesamt 140 Millionen Schilling zu zahlen; dieser Pauschalbetrag ist für das jeweilige laufende Jahr durch Zahlungen von je 70 Millionen Schilling am 1. April und 1. Oktober dieses Jahres zu entrichten. Das Gerichtliche Einbringungsgesetz 1962, BGBl. Nr. 288, ist nicht anzuwenden.
+(3) Die oben genannten Beträge sind im Verhältnis der im jeweiligen Vorjahr insgesamt angefallenen Verfahren (§ 65 Abs. 1 Z 1 bis 5 ASGG) zur Zahl der hinsichtlich des jeweiligen einzelnen Versicherungsträgers angefallenen Verfahren vom Hauptverband auf die einzelnen Träger der Sozialversicherung aufzuteilen. Im Einvernehmen mit allen Trägern der Sozialversicherung kann vom Hauptverband auch ein anderer Aufteilungsschlüssel angewandt werden.
 
 ## § 94
 <!-- {"label":"§ 94","id":"NOR12011360","since":"1987-01-01"} -->
@@ -962,6 +967,48 @@ Inkrafttreten
 - 7. hinsichtlich des § 99 Z 2 lit. e der Bundesminister für Gesundheit und Umweltschutz im Einvernehmen mit dem Bundesminister für Justiz;
 - 8. hinsichtlich des § 99 Z 2 lit. f der Bundesminister für Handel, Gewerbe und Industrie im Einvernehmen mit dem Bundesminister für Justiz;
 - 9. hinsichtlich aller übrigen Bestimmungen der Bundesminister für Justiz.
+
+## Art. 40
+<!-- {"label":"Art. 40","id":"NOR12160053","since":"1989-08-01"} -->
+
+**Artikel XL**
+**Justizverwaltungsmaßnahmen**
+**(Anm.: aus BGBl. Nr. 343/1989, zu §§ 32, 42, 45, 46, 47, 75, 77 und 93, BGBl. Nr. 104/1985)**
+Mit Rücksicht auf dieses Bundesgesetz dürfen bereits von dem seiner Kundmachung folgenden Tag an Verordnungen erlassen sowie sonstige organisatorische und personelle Maßnahmen getroffen werden. Die Verordnungen dürfen frühestens mit dem 1. August 1989 in Wirksamkeit gesetzt werden.
+
+## Art. 41
+<!-- {"label":"Art. 41","id":"NOR12160050","since":"1989-08-01"} -->
+
+**Artikel XLI**
+**Inkrafttreten, Übergangsbestimmungen**
+**(Anm.: aus BGBl. Nr. 343/1989, zu §§ 32, 42, 45, 46, 47, 77 und 93, BGBl. Nr. 104/1985)**
+- 1. Dieses Bundesgesetz tritt mit dem 1. August 1989 in Kraft; dies soweit im folgenden nichts anderes bestimmt wird.
+- 2. Der Art. I Z 1 bis 3 (§§ 389, 390 und 391 ABGB) gilt für Sachen, die nach dem 31. Juli 1989 gefunden worden sind.
+- 3. Die Art. I Z 4 (§ 970 a ABGB), IV (ReichshaftpflichtG), XVII (Gastwirtehaftung), XIX (LuftverkehrsG), XXVI (EKHG) und XXXIII (RohrleitungsG) sind auf Schadensereignisse anzuwenden, die sich nach dem 31. Juli 1989 ereignet haben.
+- 4. Der Art. II Z 1 (§§ 13 bis 16 AußStrG) gilt in Verfahren außer Streitsachen, die nicht im Außerstreitgesetz geregelt sind, nur, wenn in diesen Gesetzen das Außerstreitgesetz für anwendbar erklärt wird und diese Gesetze keine von diesem abweichenden oder dieses ergänzenden Regeln für die Anrufung des Obersten Gerichtshofs enthalten. Gelten für solche Verfahren abweichende oder ergänzende Regeln für die Anrufung des Obersten Gerichtshofs, so sind, soweit durch dieses Bundesgesetz geänderte Gesetze hilfsweise heranzuziehen sind, diese in der bisherigen Fassung anzuwenden.
+- 5. Die Art. II Z 1 (§§ 13 bis 16 AußStrG) und 6 (§§ 227 und 232 AußStrG), X Z 20 bis 24 (§§ 488, 500, 500a, 501 und 502 ZPO), 26 bis 30 (§§ 505 bis 508a ZPO), 31 lit. a und c (§ 510 ZPO), 33 (§ 519 ZPO) und 35 bis 39 (§§ 521 a, 523, 526 bis 528 ZPO), XI Z 2 (§ 83 EO) und 3 (§ 239 EO), XXIV Z 2 bis 6 (§§ 125 bis 129 GBG), XXXVI Z 4 (§ 25 GGG) sowie XXXVII Z 3 bis 5 (§§ 45 bis 47 ASGG) sind anzuwenden, wenn das Datum der Entscheidung der zweiten Instanz nach dem 31. Dezember 1989 liegt.
+- 6. Die Art. III (WinkelschreibereiV), VI Z 1 (§ 29 GenG) und 2 (§ 87 GenG), VII (GenossenschaftsregisterV), VIII Z 1 (§ 53 EisenbahnbuchanlegungsG), X Z 4 bis 6 (§§ 199, 200 und 220 ZPO), XI Z 5 (§ 359 EO), XIII Z 1 (Art. X Tiroler GrundbuchsanlegungsG), soweit er sich auf den § 11 bezieht, XIV Z 1 (Art. IV Vorarlberger GrundbuchsanlegungsG), soweit er sich auf den § 11 bezieht, XV (§ 11 RevisionsG), XVIII Z 3 (§ 28 LiegenschaftsteilungsG), XX (Art. 6 Nr. 4 der 4. EV zHGB), XXIII (§ 5 UmwandlungsG), XXV (Art. 67 ScheckG) und XXXV (§ 20 MRG) sind auf Verhalten anzuwenden, die nach dem 31. Juli 1989 gesetzt worden sind.
+- 7. Anzuwenden sind auf Verfahren, in denen die Klagen bei Gericht angebracht werden
+  - a) nach dem 31. Juli 1989 die Art. V Z 1 (§ 5 NotO), IX Z 1 lit. b (§ 49 JN), 3 (§ 55 JN) und 6 (§ 104 JN), X Z 1 (§ 27 ZPO), 2 (§ 29 ZPO), 14 (§ 451 ZPO), 18 (§ 465 ZPO) und 34 (§ 520 ZPO), XI Z 1 (§ 74 EO), XXII Z 4 (§ 9 AHG), XXX Z 2 (§ 8 StEG) sowie XXXVI Z 5 (§ 31 GGG) und 7 (Anmerkungen zu den TP 1, 2, 3 und 4 GGG);
+  - b) in der Zeit nach dem 31. Juli 1989 und vor dem 1. Juli 1991 die Art. IX Z 2 lit. a (§§ 49, 51 und 52 JN) und X Z 13 lit. a (§ 448 ZPO);
+  - c) nach dem 30. Juni 1991 die Art. XXIX Z 2 (§ 23 RATG) und XXXVI Z 6 (Anm. 2a zur TP 1 GGG);
+  - d) in der Zeit nach dem 30. Juni 1991 und vor dem 1. Juli 1993 die Art. IX Z 2 lit. b (§§ 49, 51 und 52 JN) und X Z 13 lit. b (§ 448 ZPO);
+  - e) nach dem 30. Juni 1993 die Art. IX Z 2 lit. c (§§ 49, 51 und 52 JN) und X Z 13 lit. c (§ 448 ZPO).
+- 8. Die Art. X Z 7 (§ 332 ZPO), XVI Z 1 (§ 116 KO), XXII Z 3 (hinsichtlich des § 8 Abs. 1 zweiter Satz AHG) und Art. XXVII Z 1 (§ 2 GEG 1962) sind anzuwenden, wenn das Datum des Beschlusses, der Art. X Z 3 (§ 54 a ZPO), wenn das Datum der Kostenentscheidung nach dem 31. Juli 1989 liegt.
+- 9. Liegt das Datum der Entscheidung der zweiten Instanz nach dem 31. Dezember 1989, aber vor dem 1. Juli 1994, so fällt, wenn der Oberste Gerichtshof über die Bemessung des gesetzlichen Unterhalts zu entscheiden hätte, bei der Beurteilung, ob die Entscheidung von der Lösung einer Rechtsfrage abhängt, der zur Wahrung der Rechtseinheit, Rechtssicherheit oder Rechtsentwicklung erhebliche Bedeutung zukommt, (§ 14 Abs. 1 Außerstreitgesetz, § 502 Abs. 1 ZPO in der Fassung des Art. II Z 1 und des Art. X Z 24) nicht ins Gewicht, daß eine Rechtsprechung des Obersten Gerichtshofs fehlt, wohl aber, ob das Gericht zweiter Instanz von einer nicht mehr als drei Jahre zurückliegenden Rechtsprechung eines Gerichtes zweiter Instanz abweicht, die veröffentlicht oder vom Gericht zweiter Instanz oder vom Rechtsmittelwerber angeführt worden ist.
+- 10. Die Art. X Z 10 (§ 415 ZPO) und 11 (§ 417 ZPO), XXII Z 1 (§ 1 AHG), 2 (§ 6 AHG), 3 (hinsichtlich des § 8 Abs. 1 erster Satz und Abs. 2 AHG) und 5 (§ 10 AHG) sowie XXXVIII (§ 7 Polizeibefugnis-EntschädigungsG) sind anzuwenden, wenn die mündliche Streitverhandlung erster Instanz nach dem 31. Juli 1989 geschlossen worden ist.
+- 11. Die Art. X Z 9 (§ 414 ZPO), 12 (§ 417 a ZPO), 16 (§ 459 ZPO), 17 (§ 461 ZPO), 19 (§ 468 ZPO) und 32 (§ 518 ZPO) sowie XXIX Z 3 (TP 1 RATG) sind anzuwenden, wenn die Entscheidung nach dem 31. Juli 1989 verkündet worden ist.
+- 12. Der Art. X Z 25 (§ 503 ZPO), 31 lit. b (§ 510 ZPO) und 40 (§ 528 a ZPO) ist anzuwenden, wenn das Datum der Entscheidung des Obersten Gerichtshofs nach dem 31. Juli 1989 liegt.
+- 13. Der Art. XI Z 4 (§ 251 EO) ist auf Sachen anzuwenden, die nach dem 31. Juli 1989 gepfändet worden sind.
+- 14. Der Art. XVI Z 2 (§ 169 KO) ist auf Konkurs- und Anschlußkonkursverfahren anzuwenden, die nach dem 31. Juli 1989 eröffnet worden sind; im Fall der Wiederaufnahme eines Konkurses (§ 158 Abs. 2 KO) ist der Tag des Wiederaufnahmebeschlusses maßgebend.
+- 15. Es sind auf Vertretungsleistungen anzuwenden, die
+  - a) in der Zeit nach dem 31. Juli 1989 und vor dem 1. Juli 1991 erbracht worden sind, der Art. XXIX Z 1 lit. a (§ 23 RATG);
+  - b) in der Zeit nach dem 30. Juni 1991 und vor dem 1. Juli 1993 erbracht worden sind, der Art. XXIX Z 1 lit. b (§ 23 RATG);
+  - c) nach dem 30. Juni 1993 erbracht worden sind, der Art. XXIX Z 1 lit. c (§ 23 RATG).
+- 16. Die Art. XXXI (GebAG 1975) und XXXVII Z 1 (§ 32 ASGG) und 2 (§ 42 ASGG) sind auf alle Gebühren für eine Tätigkeit anzuwenden, die nach dem 31. Juli 1989 beendet worden ist.
+- 17. Der Art. XXXII (Vollzugs- und WegegebührenG) ist auf Amtshandlungen anzuwenden, die nach dem 31. Juli 1989 vorgenommen worden sind.
+- 18. Der Art. XXXVII Z 7 (§ 77 ASGG) ist auf Vertretungshandlungen anzuwenden, die nach dem 31. Juli 1989 vorgenommen worden sind.
+- 19. Auf Grund des bisherigen § 93 ASGG hat der Hauptverband der österreichischen Sozialversicherungsträger an den Bundesminister für Justiz für das Jahr 1987 keinen Restbetrag, hingegen für das Jahr 1988 einen pauschalierten Restbetrag von 20 Millionen Schilling und die für das Jahr 1989 offene erste Jahresrate von 70 Millionen Schilling zu leisten; diese Beträge sind am 1. August 1989 zur Zahlung fällig; hievon betroffene Verwaltungsverfahren sind wiederaufzunehmen.
 
 ## Anl. 1
 <!-- {"label":"Anl. 1","id":"NOR12011363","since":"1987-01-01"} -->
