@@ -35,6 +35,12 @@ Der Sitz der Gemeindeverbände und der Berufssitz der Kreisärzte richtet sich n
 (2) Mit Inkrafttreten dieser Verordnung tritt die Verordnung der Burgenländischen Landesregierung vom 12. Juli 1973, mit der Gemeindeverbände (Sanitätskreise) zur gemeinsamen Anstellung von Kreisärzten gebildet werden, LGBl. Nr. 36, in der Fassung der Verordnungen LGBl. Nr. 43/1976, 17/1979, 66/1979, 16/1980, 8/1987, 14/1988, 31/1988, 13/1989, 18/1990, 76/1990, 39/1991, 27/1992, 43/1993 und 15/1995, außer Kraft.
 
 ## Anl. 1
-<!-- {"label":"Anl. 1","id":"LBG40000078","since":"1996-01-01"} -->
+<!-- {"label":"Anl. 1","id":"LBG40003460","since":"2003-02-04","amended_by":"LGBl. Nr. 10/2003"} -->
 
 **Anlage**
+
+## Anl. 2
+<!-- {"label":"Anl. 2","id":"LBG40003461","since":"2003-02-04","amended_by":"LGBl. Nr. 10/2003"} -->
+
+**Anlage 2**
+nicht darstellbar.
