@@ -63,6 +63,12 @@ Den obersten Organen im Sinne des § 1 gebührt neben ihren Bezügen ein monatli
 (4) Die Bestimmungen der Abs. 1 bis 3 sowie des § 4 gelten sinngemäß auch für die im Art. 58 des Landes-Verfassungsgesetzes vom 14. September 1981, LGBl. Nr. 42, über die Verfassung des Burgenlandes (L-VG) genannten Personen.
 (5) Auf einen Bediensteten einer öffentlich-rechtlichen Körperschaft, einer solchen Stiftung, Anstalt oder eines solchen Fonds, dessen Dienstrecht hinsichtlich Gesetzgebung in die Kompetenz des Landes fällt, sind die Bestimmungen des Abs. 1 auch dann anzuwenden, wenn er Bundespräsident, Landeshauptmann, Mitglied der Bundesregierung, Staatssekretär, Mitglied der Volksanwaltschaft, Präsident oder Vizepräsident des Rechnungshofes oder Mitglied einer anderen Landesregierung ist.
 
+## § 7a
+<!-- {"label":"§ 7a","id":"LBG40012473","since":"1989-09-07","amended_by":"LGBl. Nr. 47/1989"} -->
+
+**§ 7a**
+Bei obersten Organen im Sinne des § 1, die eine durch Wahl erworbene Funktion in einer öffentlich-rechtlichen Körperschaft, einer solchen Stiftung, Anstalt oder einem solchen Fonds ausüben, verringert sich der in den §§ 3 bis 5 genannte Bezug um jene Vergütungen (Nettobezug, Nettoaufwandsentschädigung), die sie aus dieser Funktion beziehen.
+
 ## § 8
 <!-- {"label":"§ 8","id":"LBG40012387","since":"1972-07-01"} -->
 
@@ -70,18 +76,17 @@ Den obersten Organen im Sinne des § 1 gebührt neben ihren Bezügen ein monatli
 Für die Ermittlung der Höhe der Sonderzahlung gilt § 3 Abs. 3 des Gehaltsgesetzes 1956, BGBl. Nr. 54, in der für die landesbeamten jeweils geltenden Fassung sinngemäß.
 
 ## § 9
-<!-- {"label":"§ 9","id":"LBG40012458","since":"1984-04-01","amended_by":"LGBl. Nr. 22/1984"} -->
+<!-- {"label":"§ 9","id":"LBG40012469","since":"1989-09-07","amended_by":"LGBl. Nr. 47/1989"} -->
 
 **§ 9**
 (1) Die Mitglieder des Landtages, der Landeshauptmannstellvertreter und die Landesräte haben einen monatlichen Pensionsbeitrag sowie einen Pensionsbeitrag von jeder Sonderzahlung zu entrichten.
-(2) Der monatliche Pensionsbeitrag beträgt für Mitglieder des Landtages 13 v.H., für den Landeshauptmann-Stellvertreter und die Landesräte 16 v.H. des Bezuges und der Sonderzahlungen.
+(2) Der monatliche Pensionsbeitrag beträgt für Mitglieder des Landtages 13 v.H., für den Landeshauptmann-Stellvertreter und die Landesräte 16 v.H. des Bezuges bzw. des gemä§ § 7 Abs. 2 oder § 7a verringerten Bezuges und der Sonderzahlungen.
 (3) Werden als Mitglied des Nationalrates oder Bundesrates oder eines anderen Landtages verbrachte Zeiten gemäß § 19 Abs. 2 lit. b eingerechnet, so ist nachträglich ein Beitrag zu leisten. Dieser beträgt
 - a) für Zeiten vom 1. Jänner 1961 bis 31. Dezember 1977 5 v.H.
 - b) für Zeiten vom 1. Jänner 1978 bis 31. Dezember 1978 5,5 v.H.
 - c) für Zeiten vom 1. Jänner 1979 bis 31. Dezember 1979 6 v.H.
 - d) für Zeiten vom 1. Jänner 1980 bis 31. Dezember 1980 6,5 v.H.
-- e) für Zeiten vom 1. Jänner 1981 bis 31. Jänner 1983 7 v.H.
-- f) für Zeiten vom 1. Feber 1983 an 13 v.H.
+- e) für Zeiten vom 1. Jänner 1981 an 7 v.H.
 der während dieser Zeiten als Mitglied des Nationalrates oder Bundesrates oder eines anderen Landtages erhaltenen Entschädigung samt Sonderzahlungen.
 
 ## § 10
@@ -113,10 +118,10 @@ Für die in diesem Gesetz geregelten Bezüge gilt - unbeschadet der Bestimmung d
 Dem Landeshauptmannstellvertreter und den Landesräten gebührt ein Dienstwagen. Wird ihnen ein Dienstwagen nicht zur Verfügung gestellt, so ist ihnen eine Entschädigung zu gewähren. Diese Entschädigung richtet sich nach den mit der Beistellung verbundenen Betriebskosten. Die Entschädigung gebührt zwölfmal jährlich.
 
 ## § 14
-<!-- {"label":"§ 14","id":"LBG40012461","since":"1984-04-01","amended_by":"LGBl. Nr. 22/1984"} -->
+<!-- {"label":"§ 14","id":"LBG40012470","since":"1989-09-07","amended_by":"LGBl. Nr. 47/1989"} -->
 
 **§ 14**
-(1) Den Mitgliedern des Landtages gebührt als Ersatz der Reiseauslagen, die ihnen bei Ausübung ihres Mandates innerhalb des Landes Burgenland erwachsen, eine für die Bemessung des Ruhebezuges nicht anrechenbare Reisezulage. Diese beträgt bei einem Wohnsitz in den Freistädten Eisenstadt und Rust und in den politischen Bezirken Eisenstadt-Umgebung und Mattersburg 15 v.H., in den politischen Bezirken Neusiedl am See und Oberpullendorf 17,5 v.H., und in den politischen Bezirken Oberwart, Güssing und Jennersdorf 20 v.H. des Gehaltes eines Landesbeamten der Dienstklasse IX, Gehaltsstufe 6, zuzüglich allfälliger Teuerungszulagen. Die Reisezulage gebührt zwölfmal jährlich.
+(1) Den Mitgliedern des Landtages gebührt für den ihnen anläßlich einer Sitzung des Landtages, seiner Ausschüsse und er Präsidialkonferenz entstehenden Aufwand am Sitz des Landtages eine für die Bemessung des Ruhebezuges nicht anrechenbare Reisezulage. Diese beträgt bei einem Wohnsitz in den Freistädten Eisenstadt und Rust und in den politischen Bezirken Eisenstadt-Umgebung und Mattersburg 15 v.H., in den politischen Bezirken Neusiedl am See und Oberpullendorf 17,5 v.H., und in den politischen Bezirken Oberwart, Güssing und Jennersdorf 20 v.H. des Gehaltes eines Landesbeamten der Dienstklasse IX, Gehaltsstufe 6, zuzüglich allfälliger Teuerungszulagen. Die Reisezulage gebührt zwölfmal jährlich.
 (2) Für Dienstreisen außerhalb des Landes Burgenland gebühren den Mitgliedern des Landtages als Reisekostenentschädigung die gleichen Vergütungen, wie sie einem Landesbeamten der Dienstklasse IX zustehen. Diese Dienstreisen bedürfen der Anordnung des Präsidenten des Landtages; diese ist im Einvernehmen mit dem Zeiten und dritten Präsidenten zu treffen.
 
 ## § 15
@@ -191,10 +196,10 @@ Eine mehrfache Berücksichtigung ein und denselben Zeitraumes ist unzulässig.
 (3) Der Versorgungsbezug eines Hinterbliebenen gebührt von dem dem Ableben des Mitgliedes des Landtages folgenden Monatsersten an. Wird der Antrag nicht binnen drei Monaten nach diesem Tag gestellt, gebührt der Versorgungsbezug von dem der Einbringung des Antrages folgenden Monatsersten an.
 
 ## § 23
-<!-- {"label":"§ 23","id":"LBG40012421","since":"1972-07-01"} -->
+<!-- {"label":"§ 23","id":"LBG40012471","since":"1989-09-07","amended_by":"LGBl. Nr. 47/1989"} -->
 
 **§ 23**
-(1) Der Witwenversorgungsbezug beträgt 60 v.H. des Ruhebezuges, der der ruhebezugsfähigen Gesamtzeit des Mitgliedes des Landtages und dem Bezug nach § 19 Abs. 1 entspricht, mindestens aber 42 v.H. des vollen Ruhebezuges nach § 20 Abs. 2.
+(1) Der Witwen- und Witwerversorgungsbezug beträgt 60 v.H. des Ruhebezuges, der der ruhebezugsfähigen Gesamtzeit des Mitgliedes des Landtages und dem Bezug nach § 19 Abs. 1 entspricht, mindestens aber 42 v.H. des vollen Ruhebezuges nach § 20 Abs. 2.
 (2) Der Waisenversorgungsbezug beträgt
 - a) für jede Halbwaise 12 v.H. des Ruhebezuges, der der ruhebezugsfähigen Gesamtheit des Mitgliedes des Landtages und dem Bezug nach § 19 Abs. 1 entspricht, mindesten aber 8,4 v.H. des vollen Ruhebezuges nach § 20 Abs. 2,
 - b) für jede Vollwaise 30 v.H. des Ruhebezuges, der der ruhebezugsfähigen Gesamtzeit des Mitgliedes des Landtages und dem Bezug nach § 19 Abs. 1 entspricht, mindestens aber 21 v.H. des vollen Ruhebezuges nach § 20 Abs. 2.
@@ -302,11 +307,11 @@ Zeiten, während welcher eine im Artikel 58 L-VG genannte Person mit der Fortfü
 (2) Die Bestimmungen des § 22 Abs. 2 und 3 gelten entsprechend.
 
 ## § 36
-<!-- {"label":"§ 36","id":"LBG40012406","since":"1972-07-01"} -->
+<!-- {"label":"§ 36","id":"LBG40012472","since":"1989-09-07","amended_by":"LGBl. Nr. 47/1989"} -->
 
 **§ 36**
-(1) Der Witwenversorgungsbezug beträgt 60 v.H., der Waisenversorgungsbezug für Halbwaise 12 v.H. und der Waisenversorgungsbezug für eine Vollwaise 30 v.H. des Ruhebezuges des Mitgliedes der Landesregierung.
-(2) Auf die Versorgungsbezüge der Witwe und der Waisen sind die Bestimmungen des § 31 sinngemäß mit der Maßgabe anzuwenden, daß der im § 31 vorgesehenen Vergleichsberechnung bei der Witwe 60 v.H., bei einer Vollwaise 30 v.H. und bei einer Halbwaise 12 v.H. des Bezuges nach § 28 Abs. 2 zugrunde zu legen sind.
+(1) Der Witwen- und Witwerversorgungsbezug beträgt 60 v.H., der Waisenversorgungsbezug für Halbwaise 12 v.H. und der Waisenversorgungsbezug für eine Vollwaise 30 v.H. des Ruhebezuges des Mitgliedes der Landesregierung.
+(2) Auf die Versorgungsbezüge der Witwe, des Witwers und der Waisen sind die Bestimmungen des § 31 sinngemäß mit der Maßgabe anzuwenden, daß der im § 31 vorgesehenen Vergleichsberechnung bei der Witwe und dem Witwer 60 v.H., bei einer Vollwaise 30 v.H. und bei einer Halbwaise 12 v.H. des Bezuges nach § 28 Abs. 2 zugrunde zu legen sind.
 
 ## § 37
 <!-- {"label":"§ 37","id":"LBG40012416","since":"1977-04-01","amended_by":"LGBl. Nr. 21/1979"} -->
