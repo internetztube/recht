@@ -1234,7 +1234,7 @@ Dies gilt nicht, wenn der Ambulanzbesuch durch schuldhafte Beteiligung an einem 
 <!-- {"label":"§ 92","id":"NOR40015909","since":"2001-01-01","amended_by":"BGBl. I Nr. 5/2001"} -->
 
 **Beziehungen zu anderen als in § 91 genannten Krankenanstalten**
-§ 92. (1) Der Erkrankte kann auch in eine eigene Krankenanstalt des Versicherungsträgers oder in eine andere als in § 91 genannte Krankenanstalt eingewiesen werden, mit der der Versicherungsträger in einem Vertragsverhältnis steht, wenn im Sprengel der für den Erkrankten zuständigen Landesstelle keine Krankenanstalt im Sinne des § 91 besteht oder der Erkrankte zustimmt. In diesem Fall ist die Pflege in einer solchen Krankenanstalt der Pflege in einer Krankenanstalt im Sinne des § 91 bei der Anwendung der Bestimmungen des § 90 Abs. 2 gleichzuhalten. § 89 Abs. 3 bis 5 dieses Bundesgesetzes sowie § 149 Abs. 3 bis 5 des Allgemeinen Sozialversicherungsgesetzes sind anzuwenden.
+§ 92. (1) Der Erkrankte kann auch in eine eigene Krankenanstalt des Versicherungsträgers oder in eine andere als in § 91 genannte Krankenanstalt eingewiesen werden, mit der der Versicherungsträger in einem Vertragsverhältnis steht, wenn im Sprengel der für den Erkrankten zuständigen Landesstelle keine Krankenanstalt im Sinne des § 91 besteht oder der Erkrankte zustimmt. In diesem Fall ist die Pflege in einer solchen Krankenanstalt der Pflege in einer Krankenanstalt im Sinne des § 91 bei der Anwendung der Bestimmungen des § 90 Abs. 2 gleichzuhalten. § 89 Abs. 3 bis 5 dieses Bundesgesetzes sowie § 149 Abs. 3 bis 6 ASVG sind anzuwenden.
 (2) (Grundsatzbestimmung) Die Verträge mit den in Abs. 1 genannten Krankenanstalten bedürfen zu ihrer Rechtsgültigkeit der schriftlichen Form und haben insbesondere nähere Bestimmungen über die Einweisung, die Einsichtnahme in alle Unterlagen für die Beurteilung des Krankheitsfalles wie zB in die Krankengeschichte, Röntgenaufnahmen, Laboratoriumsbefunde, ferner über die ärztliche Untersuchung durch einen vom Versicherungsträger beauftragten Facharzt in der Anstalt im Einvernehmen mit dieser zu enthalten.
 
 ## § 93
@@ -2993,7 +2993,7 @@ für die Begründung des Anspruches auf einen Ruhe(Versorgungs)genuß bedingt od
 <!-- {"label":"§ 170a","id":"NOR40015912","since":"2001-01-01","amended_by":"BGBl. I Nr. 5/2001"} -->
 
 **Belastungsausgleich für den Aufwand für Anstalts(Entbindungsheim)pflege**
-§ 170a. Für den Ausgleich der sich aus der Durchführung der Bestimmungen des § 28 des Krankenanstaltengesetzes ergebenden unterschiedlichen Belastungen der Krankenversicherungsträger ist § 322a des Allgemeinen Sozialversicherungsgesetzes entsprechend anzuwenden.
+§ 170a. Für den Ausgleich der sich aus der Durchführung der Vereinbarung gemäß Art. 15a B-VG über die Neustrukturierung des Gesundheitswesens und der Krankenanstaltenfinanzierung ergebenden unterschiedlichen Belastungen der Krankenversicherungsträger ist § 322a des Allgemeinen Sozialversicherungsgesetzes entsprechend anzuwenden.
 
 ## § 171
 <!-- {"label":"§ 171","id":"NOR40006273","since":"1996-08-01","amended_by":"BGBl. Nr. 413/1996"} -->
