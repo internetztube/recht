@@ -80,6 +80,13 @@ Sofern eine Klage vom Gerichte dem Vermittlungsamte zur Vornahme des Sühneversu
 Wenn eine der Parteien weder zur Sühneverhandlung erscheint noch spätestens am Tage vor der anberaumten Sühneverhandlung ihr Ausbleiben bei dem Vermittlungsamte anzeigt, so kann gegen sie unter denselben Voraussetzungen und im selben Umfange, als es gemäß Artikel I, § 2, im Verfahren zum Abschluß von Vergleichen zulässig ist, Geldstrafe verhängt werden.
 Die Bestimmung des Artikels I, § 2, findet auch bei der Ladung zur Sühneverhandlung Anwendung.
 
+## Art. 2 § 4
+<!-- {"label":"Art. 2 § 4","id":"NOR40027090","since":"1975-01-01","amended_by":"BGBl. Nr. 423/1974"} -->
+
+**§ 4.**
+Die Tage vom Anbringen des Begehrens um Einleitung der Sühneverhandlung bei dem Vermittlungsamte bis zu dem Tage, an welchem die Sühneverhandlung tatsächlich vorgenommen wurde oder für welchen sie fruchtlos anberaumt war, werden in die sechswöchentliche Klagefrist (§ 46 StPO) nicht eingerechnet.
+Die Zeit, während welcher ein Verfahren in Ehrenbeleidigungssachen infolge Anbringens des Begehrens um Einleitung der Sühneverhandlung oder infolge Einlangens der an das Vermittlungsamt abgetretenen Ehrenbeleidigungsklage bei diesem anhängig ist, wird in die Verjährungsfrist nicht eingerechnet.
+
 ## Art. 2 § 5
 <!-- {"label":"Art. 2 § 5","id":"NOR40027091","since":"1907-06-05"} -->
 
