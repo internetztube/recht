@@ -88,7 +88,7 @@ language_status: "official"
 § 43. Wer zur berufsmäßigen Ausübung des medizinisch-technischen Fachdienstes berechtigt ist, hat im Zusammenhang mit der Ausübung seines Berufes die Berufsbezeichnung „Diplomierte medizinischtechnische Fachkraft“ (§ 37) zu führen.
 
 ## § 44
-<!-- {"label":"§ 44","id":"NOR40027509","since":"2002-07-01","amended_by":"BGBl. I Nr. 30/2002"} -->
+<!-- {"label":"§ 44","id":"NOR40037534","since":"2003-04-01","amended_by":"BGBl. I Nr. 169/2002"} -->
 
 **IV. TEIL.**
 **Sanitätshilfsdienste.**
@@ -103,12 +103,12 @@ language_status: "official"
 - e) Hilfsdienste bei der Durchführung von Leichenöffnungen;
 - f) einfache Hilfsdienste bei ärztlichen Verrichtungen im Rahmen ärztlicher Ordinationen, jedoch mit Ausnahme der Ordinationen von Fachärzten für Zahnheilkunde sowie von Dentisten;
 - g) einfache Hilfsdienste bei der Anwendung der Hydro- und Balneotherapie;
-- h) Tätigkeiten, welche sich auf die Anwendung der Thermo-, Hydro- und Balneotherapie sowie der Heilmassage im beschränkten Umfange erstrecken;
+- h) (Anm.: aufgehoben durch BGBl. I Nr. 169/2002)
 - i) einfache Hilfsdienste bei der Behandlung von Menschen durch den Gebrauch von Handfertigkeiten und handwerklichen Tätigkeiten zu Zwecken der Heilung und Rehabilitation;
 - k) die Vornahme von Entseuchungen, sofern diese Tätigkeiten von Organen der Gebietskörperschaften als sanitätspolizeiliche Maßnahmen im Sinne der §§ 8 und 43 des Epidemiegesetzes 1950, BGBl. Nr. 186, oder des § 33 Abs. 1 des Tuberkulosegesetzes, BGBl. Nr. 127/1968, durchgeführt werden.
 
 ## § 45
-<!-- {"label":"§ 45","id":"NOR40037535","since":"2002-12-24","amended_by":"BGBl. I Nr. 169/2002"} -->
+<!-- {"label":"§ 45","id":"NOR40037536","since":"2003-04-01","amended_by":"BGBl. I Nr. 169/2002"} -->
 
 § 45. (1) Die Ausbildung in den Sanitätshilfsdiensten gemäß § 44 hat in Kursen zu erfolgen.
 (2) Kurse für die Ausbildung in den im § 44 lit. c bis i angeführten Hilfsdiensten dürfen nur in Verbindung mit einer Krankenanstalt eingerichtet werden.
@@ -127,13 +127,13 @@ language_status: "official"
 (2) Den in Ausbildung stehenden Personen, die eine der im § 44 angeführten Tätigkeiten bereits berufsmäßig ausüben (§ 52 Abs. 2) ist von ihrem Dienstgeber die zum Besuch des einschlägigen Kurses erforderliche Zeit zu gewähren. Für die Zeit des Kursbesuches ist der Lohn weiterzuzahlen.
 
 ## § 47
-<!-- {"label":"§ 47","id":"NOR40027511","since":"2002-07-01","amended_by":"BGBl. I Nr. 30/2002"} -->
+<!-- {"label":"§ 47","id":"NOR40037537","since":"2003-04-01"} -->
 
-§ 47 (1) Die Ausbildung in den im § 44 angeführten Hilfsdiensten hat mit Ausnahme des im § 44 lit. g genannten Hilfsdienstes mindestens 130 und höchstens 210 Unterrichtsstunden zu umfassen. Die Ausbildung in dem im § 44 lit. g angeführten Hilfsdienst hat mindestens 70 Stunden zu umfassen.
+§ 47. (1) Die Ausbildung in den im § 44 angeführten Hilfsdiensten hat mit Ausnahme des im § 44 lit. g genannten Hilfsdienstes mindestens 130 und höchstens 210 Unterrichtsstunden zu umfassen. Die Ausbildung in dem im § 44 lit. g angeführten Hilfsdienst hat mindestens 70 Stunden zu umfassen.
 (2) Die Ausbildung in den im § 44 lit. c, e und f genannten Sanitätshilfsdiensten umfasst einen theoretischen und praktischen Unterricht, insbesondere in den im § 10 Abs. 1 angeführten Fächern, deren Beherrschung für die jeweils auszuübende Tätigkeit von besonderer Bedeutung ist.
 (3) Die Ausbildung in dem im § 44 lit. d angeführten Sanitätshilfsdienst umfaßt die im § 31 Abs. 1 lit. d, f bis h sowie n und o genannten Unterrichtsgegenstände in ihren Grundzügen.
-(4) Die Ausbildung in dem im § 44 lit g. angeführten Sanitätshilfsdienst umfaßt als Unterrichtsgegenstände die im § 30 lit. g, h, l und m angeführten Fächer in ihren Grundzügen.
-(5) Die Ausbildung in dem im § 44 lit. h angeführten Sanitätshilfsdienst umfaßt als Unterrichtsgegenstände insbesondere die Thermo-, Hydro- und Balneotherapie, die Heilmassage sowie die im § 33 lit. b, c, h, l und m angeführten Fächer in ihren Grundzügen. Blinde werden bei gleicher Dauer der Ausbildung nur in der Heilmassage sowie in den im § 30 lit. b, c, h, l und m angeführten Fächern in ihren Grundzügen ausgebildet.
+(4) Die Ausbildung in dem im § 44 lit. g. angeführten Sanitätshilfsdienst umfaßt als Unterrichtsgegenstände die im § 30 lit. g, h, l und m angeführten Fächer in ihren Grundzügen.
+(5) (Anm.: aufgehoben durch BGBl. I Nr. 169/2002)
 (6) Die Ausbildung in dem im § 44 lit. l angeführten Sanitätshilfsdienst umfaßt insbesondere eine Einführung in die Grundlagen der Anatomie, die Leistung Erster Hilfe, eine Einführung in die Grundzüge der Arbeitsphysiologie und der Rehabilitation, die praktische Anwendung der Methoden der Arbeitstherapie und die Grundzüge des Sanitäts-, Arbeits- und Sozialversicherungsrechtes.
 (7) Die Ausbildung in dem im § 44 lit. k angeführten Sanitätshilfsdienst umfaßt insbesondere eine eingehende Unterweisung über die Beurteilung, Anwendung und Wirkung der bei Entseuchungen (Desinfektionen) erforderlichen Gifte und sonstigen Stoffe, die Handhabung der bei solchen Tätigkeiten anzuwendenden Geräte sowie die für die Ausübung dieser Tätigkeit geltenden Sicherheitsvorschriften.
 
@@ -146,10 +146,10 @@ language_status: "official"
 (4) Die Zulassung zu einer Kursabschlußprüfung in dem im § 44 lit. b angeführten Sanitätshilfsdienst darf nur erfolgen, wenn der Prüfungswerber eine mindestens sechsmonatige Tätigkeit in diesem Sanitätshilfsdienst nachweist.
 
 ## § 49
-<!-- {"label":"§ 49","id":"NOR40027512","since":"2002-07-01","amended_by":"BGBl. Nr. 872/1992"} -->
+<!-- {"label":"§ 49","id":"NOR40037538","since":"2003-04-01"} -->
 
-§ 49. (1) Kursteilnehmer(innen), die eine Kursabschlußprüfung mit Erfolg abgelegt haben, erhalten ein Kursabschlußzeugnis, in dem der Prüfungserfolg, die Tätigkeit, für die es gilt, und die Berufsbezeichnung anzuführen sind. Blinde erhalten, wenn sie einen Ausbildungskurs in dem im § 44 lit. h angeführten Sanitätshilfsdienst absolviert haben, ein Kursabschlußzeugnis, das nur zur Ausübung der Heilmassage berechtigt. Der Nachweis über eine mit Erfolg abgeschlossene Sanitätsgrundausbildung oder eine weitere Sanitätsausbildung im Bundesheer ist vom Landeshauptmann als dem Zeugnis über eine erfolgreich abgeschlossene Ausbildung in den im § 44 lit. a bis d, f und k umschriebenen Tätigkeiten gleichwertig anzuerkennen, wenn die Ausbildung im Bundesheer die für die Ausübung dieser Tätigkeiten erforderlichen Kenntnisse und Fähigkeiten vermittelt hat. (Anm.: richtig: Der Nachweis über eine mit Erfolg abgeschlossene Sanitätsgrundausbildung oder eine weitere Sanitätsausbildung im Bundesheer ist vom Landeshauptmann als dem Zeugnis über eine erfolgreich abgeschlossene Ausbildung in den im § 44 lit. c bis d umschriebenen Tätigkeiten gleichwertig anzuerkennen, wenn die Ausbildung im Bundesheer die für die Ausübung dieser Tätigkeiten erforderlichen Kenntnisse und Fähigkeiten vermittelt hat.)
-(2) Die ausbildenden Stellen haben dem Landeshauptmann über ihre Tätigkeit und den Ausbildungserfolg zu berichten.
+§ 49. (1) Kursteilnehmern und Kursteilnehmerinnen, die eine Kursabschlussprüfung mit Erfolg abgelegt haben, ist ein Kursabschlusszeugnis, in dem der Prüfungserfolg, die Tätigkeit, für die es gilt, und die Berufsbezeichnung anzuführen sind, auszustellen. Der Nachweis über eine mit Erfolg abgeschlossene Sanitätsgrundausbildung oder eine weitere Sanitätsausbildung im Bundesheer ist vom Landeshauptmann als dem Zeugnis über eine erfolgreich abgeschlossene Ausbildung einer der in § 44 lit. c, d, f oder k umschriebenen Tätigkeiten gleichwertig anzuerkennen, wenn die Ausbildung im Bundesheer die für die Ausübung dieser Tätigkeiten erforderlichen Kenntnisse und Fähigkeiten vermittelt hat.
+(2) Die ausbildenden Stellen haben dem Landeshauptmann über ihre Tätigkeiten und den Ausbildungserfolg zu berichten.
 
 ## § 50
 <!-- {"label":"§ 50","id":"NOR12130879","since":"1961-09-01"} -->
@@ -157,7 +157,7 @@ language_status: "official"
 § 50. Nähere Vorschriften über die fachliche Eignung der zur Ausbildung erforderlichen Lehr- und Hilfskräfte, über die Lehrpläne der Kurse, die Durchführung der Kursabschlußprüfungen, die Wiederholung dieser Prüfungen, ferner über die Zusammensetzung der Prüfungskommission und schließlich über Form und Inhalt der Kursabschlußzeugnisse sind nach Maßgabe der Erfordernisse des jeweiligen Sanitätshilfsdienstes vom Bundesministerium für soziale Verwaltung im Einvernehmen mit dem Bundesministerium für Unterricht durch Verordnung zu erlassen.
 
 ## § 51
-<!-- {"label":"§ 51","id":"NOR40027513","since":"2002-07-01","amended_by":"BGBl. I Nr. 30/2002"} -->
+<!-- {"label":"§ 51","id":"NOR40037539","since":"2003-04-01","amended_by":"BGBl. I Nr. 169/2002"} -->
 
 § 51. Im Sinne der Bestimmungen des § 49 sind als Berufsbezeichnungen zu führen:
 - a) (Anm.: aufgehoben durch BGBl. I Nr. 30/2002)
@@ -167,16 +167,15 @@ language_status: "official"
 - e) "Prosekturgehilfe" - "Prosekturgehilfin" (§ 44 lit. e);
 - f) "Ordinationsgehilfe" - "Ordinationsgehilfin" (§ 44 lit. f);
 - g) "Heilbadgehilfe" - Heilbadgehilfin" (§ 44 lit. g);
-- h) "Heilbademeister und Heilmasseur" - "Heilbademeisterin und Heilmasseurin" (§ 44 lit. h);
-von Blinden: "Heilmasseur" - "Heilmasseurin";
+- h) (Anm.: aufgehoben durch BGBl. I Nr. 169/2002)
 - i) "Ergotherapiegehilfe" - "Ergotherapiegehilfin" (§ 44 lit. i),
 - k) "Desinfektionsgehilfe" - "Desinfektionsgehilfin" (§ 44 lit. k).
 
 ## § 52
-<!-- {"label":"§ 52","id":"NOR40027515","since":"2002-07-01","amended_by":"BGBl. I Nr. 30/2002"} -->
+<!-- {"label":"§ 52","id":"NOR40037540","since":"2003-04-01","amended_by":"BGBl. I Nr. 169/2002"} -->
 
 **V. Teil.**
-**Gemeinsame Bestimmungen.**
+Gemeinsame Bestimmungen.
 **1. Hauptstück**
 **Berufsmäßige Ausübung des Krankenpflegefachdienstes, des medizinisch-technischen Fachdienstes und der Sanitätshilfsdienste**
 § 52. (1) Zur Ausübung eines in diesem Bundesgesetz geregelten Berufes sind berechtigt:
@@ -195,8 +194,8 @@ erfolgen.
 (4) Freiberuflich darf nur der Krankenpflegefachdienst (§ 5) mit Bewilligung des auf Grund des Berufssitzes des (der) Bewerbers(in) zuständigen Landeshauptmannes ausgeübt werden. Die Bewilligung ist zu erteilen, wenn der (die) Bewerber(in) innerhalb der letzten zehn Jahre diesen Beruf befugtermaßen durch zwei Jahre vollbeschäftigt oder entsprechend länger bei Teilzeitbeschäftigung in einem Dienstverhältnis gemäß Abs. 3 ausgeübt hat. Die Berechtigung zur freiberuflichen Berufsausübung ist zu entziehen, wenn die Berechtigung zur Berufsausübung gemäß § 56 zurückgenommen wird. Für die freiberufliche Ausübung des Krankenpflegefachdienstes ist ein Berufssitz in Österreich erforderlich. Berufssitz ist der Ort, an dem oder von dem aus die freiberufliche Tätigkeit regelmäßig ausgeübt wird. Jede Änderung des Berufssitzes ist dem Landeshauptmann anzuzeigen.
 (5) Die Ausübung des Berufes als Pflegehelfer(in) darf weiters im Rahmen von Institutionen, die Hauskrankenpflege anbieten, jeweils unter der Führung diplomierter Krankenpflegepersonen erfolgen. Die Berechtigung zur Ausübung des Berufes als Stationsgehilfe (Stationsgehilfin) erlischt mit Ablauf des 31. Dezember 1995.
 (6) Im Zusammenhang mit der freiberuflichen Tätigkeit ist eine dem beruflichen Ansehen abträgliche, insbesondere jede vergleichende, diskriminierende, unsachliche oder marktschreierische Anpreisung oder Werbung verboten.
-(7) Eine der im § 44 angeführten Tätigkeiten in den Sanitätshilfsdiensten - die in lit. h des § 44 genannten Tätigkeiten ausgenommen - darf berufsmäßig bereits vor Ablegung der in den §§ 45 bis 50 vorgesehenen kursmäßigen Ausbildung ausgeübt werden. Die erfolgreiche Absolvierung dieser Ausbildung ist innerhalb von zwei Jahren ab Berufsantritt nachzuweisen. Kann nach Ablauf der zweijährigen Frist die erfolgreiche Absolvierung der Ausbildung nicht nachgewiesen werden, erlischt die Berechtigung zur weiteren berufsmäßigen Ausübung der Tätigkeit im Sanitätshilfsdienst. Die Unterbrechung einer Tätigkeit in den Sanitätshilfsdiensten infolge Präsenzdienstleistung nach dem Wehrgesetz 1990, BGBl. Nr. 305, in der jeweils geltenden Fassung, infolge Ableistung des Zivildienstes gemäß Zivildienstgesetz 1986, BGBl. Nr. 679, in der jeweils geltenden Fassung, infolge Karenzurlaubes nach dem Mutterschutzgesetz 1979, BGBl. Nr. 221, in der jeweils geltenden Fassung, oder infolge einer länger als drei Monate dauernden Erkrankung hemmt den Lauf der zweijährigen Frist.
-(8) Ein über den erfolgreichen Abschluß des zweiten Ausbildungsjahres in der allgemeinen Krankenpflege oder in der Kinderkranken- und Säuglingspflege oder des ersten Ausbildungsjahres in der psychiatrischen Krankenpflege ausgestelltes Zeugnis berechtigt zur berufsmäßigen Ausübung der im § 44 lit. a, b, f und g genannten Tätigkeiten ohne Ablegung der in den §§ 45 bis 50 vorgesehenen kursmäßigen Ausbildung.
+(7) Eine der im § 44 angeführten Tätigkeiten in den Sanitätshilfsdiensten darf berufsmäßig bereits vor Ablegung der in den §§ 45 bis 50 vorgesehenen kursmäßigen Ausbildung ausgeübt werden. Die erfolgreiche Absolvierung dieser Ausbildung ist innerhalb von zwei Jahren ab Berufsantritt nachzuweisen. Kann nach Ablauf der zweijährigen Frist die erfolgreiche Absolvierung der Ausbildung nicht nachgewiesen werden, erlischt die Berechtigung zur weiteren berufsmäßigen Ausübung der Tätigkeit im Sanitätshilfsdienst. Die Unterbrechung einer Tätigkeit in den Sanitätshilfsdiensten infolge Präsenzdienstleistung nach dem Wehrgesetz 1990, BGBl. Nr. 305, in der jeweils geltenden Fassung, infolge Ableistung des Zivildienstes gemäß Zivildienstgesetz 1986, BGBl. Nr. 679, in der jeweils geltenden Fassung, infolge Karenzurlaubes nach dem Mutterschutzgesetz 1979, BGBl. Nr. 221, in der jeweils geltenden Fassung, oder infolge einer länger als drei Monate dauernden Erkrankung hemmt den Lauf der zweijährigen Frist.
+(8) Ein bis zum Ablauf des 31. Dezember 2003 ausgestelltes Zeugnis über den erfolgreichen Abschluss des ersten Ausbildungsjahres im gehobenen Dienst für Gesundheits- und Krankenpflege berechtigt zur berufsmäßigen Ausübung der im § 44 lit. g genannten Tätigkeit. Ein ausgestelltes Zeugnis über den erfolgreichen Abschluss des ersten Ausbildungsjahres im gehobenen Dienst für Gesundheits- und Krankenpflege berechtigt zur berufsmäßigen Ausübung der im § 44 lit. f genannten Tätigkeit.
 (9) Personen, die zur freiberuflichen Ausübung gemäß Abs. 4 berechtigt sind, sowie Personen, die im Rahmen von Institutionen, die Hauskrankenpflege anbieten, gemäß Abs. 5 tätig sind, ist auf Antrag von der nach dem Wohnsitz des (der) Antragstellers (Antragstellerin) zuständigen Bezirksverwaltungsbehörde ein mit Lichtbild versehener Berufsausweis, der die betreffende Berufsbezeichnung (§§ 23, 43 i Abs. 2) enthält, auszustellen. Der Bundesminister für Gesundheit, Sport und Konsumentenschutz hat nähere Bestimmungen über Form und Inhalt der Berufsausweise durch Verordnung festzulegen.
 (10) (Anm.: Tritt mit 1. Juli 2002 außer Kraft)
 
