@@ -18,7 +18,7 @@ language_status: "official"
 § 1. Zur Herbeiführung eines Lastenausgleiches im Interesse der Familie werden die nach diesem Bundesgesetz vorgesehenen Leistungen gewährt.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR12116963","since":"1996-10-01","amended_by":"BGBl. I Nr. 23/1999"} -->
+<!-- {"label":"§ 2","id":"NOR12116964","since":"1998-01-01","amended_by":"BGBl. I Nr. 23/1999"} -->
 
 **ABSCHNITT I**
 **Familienbeihilfe**
@@ -89,7 +89,7 @@ Ein Kind gilt bei beiden Elternteilen als haushaltszugehörig, wenn diese einen 
 (5) Kein Anspruch auf Familienbeihilfe besteht für Kinder, für die Anspruch auf eine gleichartige ausländische Beihilfe besteht. Die Gewährung einer Ausgleichszahlung (§ 4 Abs. 2) wird dadurch nicht ausgeschlossen.
 
 ## § 6
-<!-- {"label":"§ 6","id":"NOR12116966","since":"1996-10-01","amended_by":"BGBl. I Nr. 23/1999"} -->
+<!-- {"label":"§ 6","id":"NOR12116967","since":"1998-01-01","amended_by":"BGBl. I Nr. 23/1999"} -->
 
 § 6. (1) Anspruch auf Familienbeihilfe haben auch minderjährige Vollwaisen, wenn
 - a) sie im Inland einen Wohnsitz oder ihren gewöhnlichen Aufenthalt haben,
@@ -577,13 +577,8 @@ Die österreichische Staatsbürgerschaft des Kindes wird durch die österreichis
 
 § 39b. Der Aufwand für die Förderung der Familienberatungsstellen nach dem Familienberatungsförderungsgesetz, BGBl. Nr. 80/1974, ist aus Mitteln des Ausgleichsfonds für Familienbeihilfen zu tragen.
 
-## § 39c
-<!-- {"label":"§ 39c","id":"NOR12095436","since":"1990-01-01"} -->
-
-§ 39c. Aus Mitteln des Ausgleichsfonds für Familienbeihilfen ist den Unternehmen, die Haupt- und Nebenbahnen (§ 4 des Eisenbahngesetzes 1957, BGBl. Nr. 60) betreiben, der Einnahmenausfall aus der Durchführung der Schülerfreifahrten mit solchen Bahnen in Höhe des Differenzbetrages zwischen dem Fahrpreisersatz gemäß § 30f Abs. 1 und 50 vH des gewöhnlichen Fahrpreises (Regeltarif) zu vergüten. § 30f Abs. 1 letzter Satz gilt sinngemäß. Der Betrag ist unter Annahme von monatlich 60 Fahrten pro Schüler zu pauschalieren.
-
 ## § 39e
-<!-- {"label":"§ 39e","id":"NOR12113203","since":"1997-01-01","amended_by":"BGBl. I Nr. 14/1997"} -->
+<!-- {"label":"§ 39e","id":"NOR12115383","since":"1998-01-01","amended_by":"BGBl. I Nr. 8/1998"} -->
 
 § 39e. (1) Im Zusammenhang mit der Geburt eines Kindes sowie der Gewährung des Mutter-Kind-Paß-Bonusses hat der Bundesminister für Gesundheit und Konsumentenschutz im Einvernehmen mit dem Bundesminister für Umwelt, Jugend und Familie ein Mutter-Kind-Paß-Untersuchungsprogramm für die Schwangere und das Kind mittels Verordnung festzulegen und einen Mutter-Kind-Paß aufzulegen. Die Verordnung hat den Umfang, die Art und den Zeitpunkt der ärztlichen Untersuchungen zu bestimmen, wobei auf den jeweiligen Stand der medizinischen Erkenntnisse zur Sicherung der Gesundheit der Schwangeren und des Kindes Bedacht zu nehmen ist. Für die Gewährung des Mutter-Kind-Paß-Bonusses sind fünf Untersuchungen während der Schwangerschaft und fünf Untersuchungen des Kindes vorzusehen. In der Verordnung sind weitere Untersuchungen der Schwangeren (zB Ultraschalluntersuchungen) und des Kindes bis zur Vollendung des 50. Lebensmonats vorzusehen, deren Durchführung jedoch keine Voraussetzung für die Erlangung des Mutter-Kind-Paß-Bonusses ist. Für den Nachweis der ärztlichen Untersuchungen hat der Mutter-Kind-Paß einen entsprechenden Vordruck zu enthalten.
 (2) Der Bundesminister für Gesundheit und Konsumentenschutz im Einvernehmen mit dem Bundesminister für Umwelt, Jugend und Familie oder von diesen beauftragte Experten sind im Sinne des Datenschutzgesetzes, BGBl. Nr. 565/1978, in der jeweils geltenden Fassung, zur Ermittlung und Verarbeitung von persönlichen gesundheitsbezogenen Daten von Müttern und Kindern im Zusammenhang mit dem Mutter-Kind-Paß-Untersuchungsprogramm ermächtigt. Dabei können zum ausschließlichen Zweck der Evaluierung Auskünfte über die Mutter-Kind-Paß-Untersuchungen einschließlich der Vorlage des Mutter-Kind-Passes verlangt werden. Eine Weitergabe personenbezogener Daten ist untersagt.
