@@ -3259,10 +3259,10 @@ In den Fällen der Z 1 bis 4 sowie im Zusammenhang mit der körpergerechten Anpa
 (2) Ist zu erwarten, daß nur eine vorläufige Versehrtenrente zu gewähren ist, so kann der Träger der Unfallversicherung den Versehrten durch eine Gesamtvergütung in der Höhe des voraussichtlichen Rentenaufwandes abfinden. Nach Ablauf des dieser Vergütung zugrunde gelegten Zeitraumes ist auf Antrag unter den Voraussetzungen des § 203 die entsprechende Versehrtenrente zu gewähren, und zwar ab dem auf den Ablauf dieses Zeitraumes folgenden Tag, wenn der Antrag innerhalb von zwei Jahren gestellt wird, ansonsten ab dem Tag der Antragstellung.
 
 ## § 210
-<!-- {"label":"§ 210","id":"NOR12115887","since":"1999-01-01","amended_by":"BGBl. I Nr. 138/1998"} -->
+<!-- {"label":"§ 210","id":"NOR40012528","since":"2000-11-17","amended_by":"BGBl. I Nr. 113/2000"} -->
 
 **Entschädigung aus mehreren Versicherungsfällen.**
-§ 210. (1) Wird ein Versehrter neuerlich durch einen Arbeitsunfall oder eine Berufskrankheit geschädigt und beträgt die durch diese neuerliche Schädigung allein verursachte Minderung der Erwerbsfähigkeit mindestens 10 vH, so ist die Entschädigung aus diesen mehreren Versicherungsfällen nach Maßgabe der Abs. 2 bis 4 festzustellen, sofern die Gesamtminderung der Erwerbsfähigkeit 20 vH (bei den nach § 8 Abs. 1 Z 3 lit. h und i teilversicherten Schülern und Studenten, ferner bei Mitberücksichtigung einer Berufskrankheit im Sinne des § 177 Abs. 2 50 vH) erreicht. Bei der Feststellung der Gesamtminderung der Erwerbsfähigkeit sind auch zu berücksichtigen:
+§ 210. (1) Wird ein Versehrter neuerlich durch einen Arbeitsunfall oder eine Berufskrankheit geschädigt, so ist die Entschädigung aus diesen mehreren Versicherungsfällen nach Maßgabe der Abs. 2 bis 4 festzustellen, sofern die Gesamtminderung der Erwerbsfähigkeit 20 vH (bei den nach § 8 Abs. 1 Z 3 lit. h und i teilversicherten Schülern und Studenten, ferner bei Mitberücksichtigung einer Berufskrankheit im Sinne des § 177 Abs. 2 50 vH) erreicht. Bei der Feststellung der Gesamtminderung der Erwerbsfähigkeit sind auch zu berücksichtigen:
 - a) ein Dienstunfall oder eine Berufskrankheit nach den §§ 90 bis 92 des Beamten-Kranken- und Unfallversicherungsgesetzes, BGBl. Nr. 200/1967,
 - b) eine anerkannte Schädigung nach dem Kriegsopferversorgungsgesetz 1957, BGBl. Nr. 152, dem Heeresversorgungsgesetz, BGBl. Nr. 27/1964 bzw. dem Opferfürsorgegesetz, BGBl. Nr. 183/1947,
 - c) eine anerkannte Schädigung nach dem Bundesgesetz über die Gewährung von Hilfeleistungen an Opfer von Verbrechen, BGBl. Nr. 288/1972,
