@@ -145,16 +145,6 @@ Die Bezugsberechtigten dürfen auf die ihnen nach Abschnitt I dieses Gesetzes zu
 (1) § 6 Abs. 3 und § 7 des Gehaltsgesetzes 1956, BGBl. Nr. 54, in der für die Landesbeamten jeweils geltenden Fassung finden sinngemäß Anwendung.
 (2) Im Falle von Ansprüchen auf Bezüge nach Abschnitt I dieses Gesetzes, auf Bezüge nach Abschnitt I des Bezügegesetzes, BGBl. Nr. 273/1972, sowie auf Bezüge als Mitglied einer anderen Landesregierung, als Mitglied eines anderen Landtages, als Bürgermeister oder Mitglied des Stadtsenates von Städten mit eigenem Statut ist § 40a des Pensionsgesetzes 1965 in der für die Landes- und Gemeindebeamten jeweils geltenden Fassung anzuwenden.
 
-## § 17a
-<!-- {"label":"§ 17a","id":"LBG40012532","since":"1990-08-17","amended_by":"LGBl. Nr. 54/1990"} -->
-
-**§ 17a**
-(1) Die Bezüge, die den im § 1 genannten obersten Organen gebühren, sind für die Zeit ab 1. April 1990 auf der Bemessungsgrundlage des Gehaltes eines Landesbeamten des Dienststandes der Dienstklasse IX, Gehaltsstufe 6, in der im März 1990 geltenden Höhe zu ermitteln. Das ermittelte Ergebnis ist
-- 1. bei den Mitgliedern des Landtages um den Betrag von 175 S und
-- 2. bei den übrigen im § 1 genannten obersten Organen um den Betrag von 35 S
-zu erhöhen.
-(2) Auf die Bemessung der nach § 5 gebührenden Amtszulage, des nach § 6 gebührenden Auslagenersatzes, der nach § 14 gebührenden Reisezulage und der nach § 15 gebührenden Reisekostenentschädigung ist Abs. 1 mit Ausnahme des letzten Satzes anzuwenden.
-
 ## § 18
 <!-- {"label":"§ 18","id":"LBG40012397","since":"1972-07-01"} -->
 
@@ -368,12 +358,6 @@ Die Ruhebezüge gebühren auch vor Vollendung des 55. Lebensjahres. Der für die
 
 **§ 42**
 Personen, denen auf Grund dieses Gesetzes keine Ruhe-(Versorgungs-)bezüge gebühren, weil sie einen Anspruch auf Ruhe-(Versorgungs-)bezüge nach dem Bundesgesetz vom 9. Juli 1972, BGBl. Nr. 273, erworben haben, haben die seit 1. Juli 1972 auf Grund des Gesetzes vom 23. Juli 1965, LGBl. Nr. 30, ihnen ausbezahlten Ruhe-(Versorgungs-)bezüge dem Land zurückzuzahlen. Die Zurückzahlungsverpflichtung entfällt, wenn die Person vor dem Zeitpunkt der Beschlußfassung dieses Gesetzes verstorben ist.
-
-## § 42a
-<!-- {"label":"§ 42a","id":"LBG40012533","since":"1990-08-17","amended_by":"LGBl. Nr. 54/1990"} -->
-
-**§ 42a**
-Bei der Ermittlung der Ruhe- und Versorgungsbezüge, die gemäß den Abschnitten II oder III gebühren, ist von der nach § 17a ermittelten Bezugshöhe auszugehen.
 
 ## Art. 2
 <!-- {"label":"Art. 2","id":"LBG40012498","since":"1988-07-01","amended_by":"LGBl. Nr. 52/1988"} -->
