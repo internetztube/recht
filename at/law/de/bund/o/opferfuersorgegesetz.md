@@ -77,6 +77,17 @@ Als Hinterbliebene nach Opfern gelten ferner die in lit. a und b angeführten Pe
 (2) Über Anträge nach Abs. 1 entscheidet der Landeshauptmann.
 (3) Zugleich mit dem Antrag auf Ausstellung einer Amtsbescheinigung oder eines Opferausweises können auch andere Ansprüche nach diesem Bundesgesetz geltend gemacht werden, soweit die Entscheidung über diese Ansprüche dem Landeshauptmann zusteht.
 
+## § 4
+<!-- {"label":"§ 4","id":"NOR12092769","since":"1988-05-01","amended_by":"BGBl. Nr. 197/1988"} -->
+
+**Amtsbescheinigung und Opferausweis.**
+§ 4. (1) Wird dem Antrag (§ 3) auf Anerkennung der Anspruchsberechtigung nach § 1 Abs. 1, Abs. 2 lit. c oder Abs. 3 lit. a oder b stattgegeben, so hat der Landeshauptmann eine „Amtsbescheinigung“ auszustellen; in der Amtsbescheinigung sind die Gesetzesstellen, auf die sich die Anspruchsberechtigung (§ 1) gründet, zu vermerken.
+(2) Diese Amtsbescheinigung verpflichtet alle öffentlichen Ämter und Stellen, den sie vorweisenden Inhaber bevorzugt vor allen anderen Parteien vorzulassen, sein jeweils gestelltes Ansuchen im Sinne der Bestimmungen dieses Bundesgesetzes in jeder Weise im Rahmen der bezüglichen Vorschriften weitestgehend zu fördern und begünstigt und beschleunigt zu behandeln.
+(3) Wird dem Antrag (§ 3) auf Anerkennung der Anspruchsberechtigung nach § 1 Abs. 2 oder Abs. 3 lit. c oder d stattgegeben, so hat der Landeshauptmann einen „Opferausweis“ auszustellen; in dem Opferausweis sind die Gesetzesstellen, auf die sich die Anspruchsberechtigung gründet, zu vermerken.
+(4) Dieser Opferausweis empfiehlt den Inhaber den öffentlichen Ämtern und Stellen einer weitgehenden bevorzugten Behandlung seiner Ansuchen.
+(5) Opfern der politischen Verfolgung, die den Voraussetzungen des § 1 Abs. 2 entsprechen, ist an Stelle eines Opferausweises eine Amtsbescheinigung nach § 1 Abs. 1 lit. d beziehungsweise e auszustellen, wenn im Zuge der Verfolgung eine Schädigung im Ausmaße der Bestimmungen des § 1 Abs. 1 lit. d beziehungsweise e erfolgte.
+(6) Opfern der politischen Verfolgung im Sinne des § 1 Abs. 2 lit. i, die eine Freiheitsbeschränkung in der Dauer von mindestens einem Jahr erlitten haben, ist an Stelle eines Opferausweises eine Amtsbescheinigung auszustellen.
+
 ## § 5
 <!-- {"label":"§ 5","id":"NOR12092770","since":"1947-09-02"} -->
 
@@ -321,11 +332,12 @@ Zur Hinterbliebenenrente wird über Antrag Unterhaltsrente nach Maßgabe der Bes
 (2) Die Bestimmungen des Abs. 1 treten rückwirkend mit dem 2. September 1947 in Kraft.
 
 ## Art. 2
-<!-- {"label":"Art. 2","id":"NOR12160964","since":"1982-01-01"} -->
+<!-- {"label":"Art. 2","id":"NOR12160968","since":"1988-05-01"} -->
 
+**Abschnitt V**
 **Artikel II**
-**(Anm.: aus BGBl. Nr. 595/1981, zu §§ 1, 6, 11, 11a, 11b und 15, BGBl. Nr. 183/1947)**
-Wurde eine Hinterbliebenenrente auf Grund der bis zum 31. Dezember 1981 geltenden Fassung des § 38 Abs. 1 KOVG 1957 abgefertigt, so lebt der Anspruch auf Hinterbliebenenversorgung frühestens nach Ablauf des der Berechnung des Abfertigungsbetrages zugrunde liegenden Zeitraumes wieder auf.
+**(Anm.: zu § 4 Abs. 6, BGBl. Nr. 183/1947)**
+Werden Anträge auf Anerkennung als Opfer der politischen Verfolgung und Ausstellung einer Amtsbescheinigung auf Grund des Artikels I bis 31. Dezember 1988 eingebracht, so ist von Amts wegen auch über den Anspruch auf Unterhaltsrente abzusprechen. Eine gebührende Unterhaltsrente ist sodann vom Zeitpunkt des Zutreffens der Voraussetzungen, frühestens jedoch vom 1. Mai 1988 an zuzuerkennen.
 
 ## Art. 3
 <!-- {"label":"Art. 3","id":"NOR12160965","since":"1984-06-01"} -->
