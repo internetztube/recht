@@ -276,14 +276,14 @@ language_status: "official"
 § 34. Als das in diesem Bundesgesetz genannte Oberlandesgericht ist dasjenige zuständig, in dessen Sprengel das Vormundschafts- oder Pflegschaftsgericht liegt.
 
 ## § 34a
-<!-- {"label":"§ 34a","id":"NOR12033680","since":"1989-07-01","amended_by":"BGBl. Nr. 162/1989"} -->
+<!-- {"label":"§ 34a","id":"NOR12038988","since":"1997-01-01","amended_by":"BGBl. Nr. 757/1996"} -->
 
 **Automationsunterstützter Datenverkehr**
 § 34a. (1) Zum Zweck der Aus- und Rückzahlung der Unterhaltsvorschüsse dürfen folgende Daten zwischen den Präsidenten der Oberlandesgerichte und den Jugendwohlfahrtsträgern mittels maschinell lesbarer Datenträger oder im Weg der Datenfernverarbeitung übermittelt werden:
 - 1. die Bezeichnung des Falles,
 - 2. Name, Geburtsdatum, Geburtsort, Beruf und Anschrift des Kindes, des Zahlungsempfängers, des gesetzlichen Vertreters, der Pflegeperson und des Unterhaltsschuldners sowie dessen Sozialversicherungsnummer,
 - 3. die Bezeichnung des Vorganges, die Höhe des Betrages und der jeweils aushaftende Vorschußbetrag.
-(2) Zur Übermittlung nach dem Abs. 1 kann das Bundesrechenamt herangezogen werden.
+(2) Zur Übermittlung nach dem Abs. 1 kann die Bundesrechenzentrum GmbH herangezogen werden.
 
 ## § 35
 <!-- {"label":"§ 35","id":"NOR12033681","since":"1985-11-07"} -->
