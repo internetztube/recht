@@ -38,7 +38,7 @@ language_status: "official"
 - 11. sonstige Rechtsträger, deren Eintragung gesetzlich vorgesehen ist.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR12035629","since":"1991-01-01"} -->
+<!-- {"label":"§ 3","id":"NOR12036746","since":"1993-07-01","amended_by":"BGBl. Nr. 458/1993"} -->
 
 **Allgemeine Eintragungen**
 § 3. Bei allen Rechtsträgern sind einzutragen:
@@ -60,7 +60,7 @@ language_status: "official"
 - 16. sonstige Eintragungen, die gesetzlich vorgesehen sind.
 
 ## § 4
-<!-- {"label":"§ 4","id":"NOR12035630","since":"1991-01-01"} -->
+<!-- {"label":"§ 4","id":"NOR12036747","since":"1993-07-01","amended_by":"BGBl. Nr. 458/1993"} -->
 
 **Besondere Eintragungen**
 § 4. Bei Einzelkaufleuten, Personengesellschaften des Handelsrechts und Erwerbsgesellschaften sind ferner einzutragen:
@@ -75,7 +75,7 @@ bei Personengesellschaften des Handelsrechts und Erwerbsgesellschaften außerdem
 - 7. Name und Geburtsdatum der Kommanditisten, gegebenenfalls ihre Firmenbuchnummer sowie die Höhe ihrer Vermögenseinlagen.
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR12035631","since":"1991-01-01"} -->
+<!-- {"label":"§ 5","id":"NOR12036748","since":"1993-07-01","amended_by":"BGBl. Nr. 458/1993"} -->
 
 § 5. Bei Aktiengesellschaften und Gesellschaften mit beschränkter Haftung sind ferner einzutragen:
 - 1. Name und Geburtsdatum des Vorsitzenden seiner Stellvertreter und der übrigen Mitglieder des Aufsichtsrats;
@@ -87,7 +87,7 @@ bei Gesellschaften mit beschränkter Haftung außerdem:
 - 6. Name und Geburtsdatum der Gesellschafter, gegebenenfalls ihre Firmenbuchnummer sowie ihre Stammeinlagen und die darauf geleisteten Einzahlungen.
 
 ## § 6
-<!-- {"label":"§ 6","id":"NOR12035632","since":"1991-01-01"} -->
+<!-- {"label":"§ 6","id":"NOR12036749","since":"1993-07-01","amended_by":"BGBl. Nr. 458/1993"} -->
 
 § 6. Bei Erwerbs- und Wirtschaftsgenossenschaften sind ferner einzutragen:
 - 1. das Datum des Genossenschaftsvertrags;
@@ -282,7 +282,7 @@ bleiben unberührt.
 (4) Gelöschte Eintragungen werden nur auf besonderen Antrag in den Auszug aufgenommen.
 
 ## § 34
-<!-- {"label":"§ 34","id":"NOR12035660","since":"1991-01-01"} -->
+<!-- {"label":"§ 34","id":"NOR12036750","since":"1993-07-01","amended_by":"BGBl. Nr. 458/1993"} -->
 
 **Firmenbuchabfrage**
 § 34. Nach Maßgabe der technischen und personellen Möglichkeiten ist jedermann zur Einzelabfrage aus dem Firmenbuch mittels automationsunterstützter Datenübermittlung befugt.
