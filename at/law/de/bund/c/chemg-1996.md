@@ -945,7 +945,7 @@ begeht, wenn die Tat nicht mit gerichtlicher Strafe bedroht ist, eine Verwaltung
 (4) Die in diesem Bundesgesetz enthaltenen Verweise auf andere Bundesgesetze gelten als Verweis auf die jeweils geltende Fassung, sofern in den einzelnen Verweisen nicht auf eine bestimmte Fassung verwiesen wird.
 
 ## § 77
-<!-- {"label":"§ 77","id":"NOR12141744","since":"1997-03-01"} -->
+<!-- {"label":"§ 77","id":"NOR40011839","since":"2000-09-30","amended_by":"BGBl. I Nr. 105/2000"} -->
 
 **Inkrafttreten**
 § 77. (1) Dieses Bundesgesetz tritt mit 1. März 1997 in Kraft. Gleichzeitig treten das Chemikaliengesetz, BGBl. Nr. 326/1987, und das Waschmittelgesetz, BGBl. Nr. 300/1984, außer Kraft. Stoffe und Zubereitungen, die hinsichtlich ihrer Einstufung, Verpackung und Kennzeichnung den Vorschriften des Chemikaliengesetzes, BGBl. Nr. 326/1987, und den dazu ergangenen Verordnungen entsprechen, dürfen noch bis zu einem Jahr nach Inkrafttreten dieses Bundesgesetzes in unveränderter Aufmachung in Verkehr gesetzt werden. Dies gilt auch für die in den Geltungsbereich dieses Bundesgesetzes fallenden Stoffe und Zubereitungen, auf die die chemikalienrechtlichen Vorschriften bisher nicht anzuwenden waren.
@@ -961,6 +961,7 @@ S 360/1936, in der Fassung der Verordnung dRGBl. 633/1936, zuletzt geändert dur
 - 4. die Verordnung vom 2. Februar 1941 über den Gebrauch von Tritox (Trichloracetonitril) zur Schädlingsbekämpfung, dRGBl. I
 S 72/1941, zuletzt geändert durch die Bundesgesetze BGBl. Nr. 234/1972 und BGBl. Nr. 450/1994;
 - 5. die Verordnung vom 28. August 1941 über die Abgabe von thalliumhaltigen Ungeziefermitteln (Schädlingsbekämpfungsmitteln) in den Reichsgauen der Ostmark, dRGBl. I S 551/1941.
+(3) §§ 4, 58, 68 und 69 in der Fassung des Bundesgesetzes BGBl. I Nr. 105/2000 treten mit dem der Kundmachung dieses Bundesgesetzes folgenden Monatsersten in Kraft.
 
 ## § 78
 <!-- {"label":"§ 78","id":"NOR12141745","since":"1997-03-01"} -->
