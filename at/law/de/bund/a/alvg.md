@@ -1183,6 +1183,14 @@ der Sonderzahlungen zu entrichten. Hiebei sind die in einem Kalenderjahr fällig
 § 78. (1) Mit der Vollziehung dieses Bundesgesetzes ist der Bundesminister für soziale Verwaltung betraut.
 (2) Mit der Vollziehung des § 60 Abs. 2 lit. b ist der Bundesminister für Familie, Jugend und Konsumentenschutz betraut.
 
+## Art. 7 § 79
+<!-- {"label":"Art. 7 § 79","id":"NOR12098248","since":"1993-04-21","amended_by":"BGBl. Nr. 257/1993"} -->
+
+**Inkrafttreten**
+§ 79. (1) § 14 Abs. 7, § 18 Abs. 8, § 31a Abs. 10 bis 12, § 40a erster Satz und § 60 Abs. 2 lit. b in der Fassung des Bundesgesetzes BGBl. Nr. 833/1992 treten mit 1. Jänner 1993 in Kraft.
+(2) § 35 in der Fassung des Bundesgesetzes BGBl. Nr. 18/1993 tritt mit 1. Jänner 1993 in Kraft.
+(3) § 48 Abs. 1 in der Fassung des Bundesgesetzes BGBl. Nr. 257/1993 tritt mit 1. Juli 1993 in Kraft. Auf zu diesem Zeitpunkt anhängige Verfahren ist er jedoch noch nicht anzuwenden.
+
 ## Art. 21
 <!-- {"label":"Art. 21","id":"NOR12161536","since":"1990-07-01"} -->
 
