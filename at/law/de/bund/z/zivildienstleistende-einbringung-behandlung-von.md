@@ -61,10 +61,10 @@ language_status: "official"
 nach den Bestimmungen des § 4 zu erledigen.
 
 ## § 6
-<!-- {"label":"§ 6","id":"NOR12060584","since":"1982-01-01"} -->
+<!-- {"label":"§ 6","id":"NOR40026876","since":"2002-01-01","amended_by":"BGBl. II Nr. 3/2002"} -->
 
-Strafbestimmungen
-§ 6. (1) Wer einen ihm unterstehenden Zivildienstleistenden durch Weisungen, Zuwendung oder Versprechen von Geschenken oder anderen Vorteilen oder durch Drohungen zu bewegen sucht, eine Beschwerde zu unterlassen oder zurückzuziehen, ist, wenn die Tat nicht nach anderen Bestimmungen mit strengerer Strafe bedroht ist, von der Bezirksverwaltungsbehörde mit einer Geldstrafe bis zu 3 000 S zu bestrafen.
+**Strafbestimmungen**
+§ 6. (1) Wer einen ihm unterstehenden Zivildienstleistenden durch Weisungen, Zuwendung oder Versprechen von Geschenken oder anderen Vorteilen oder durch Drohungen zu bewegen sucht, eine Beschwerde zu unterlassen oder zurückzuziehen, ist, wenn die Tat nicht nach anderen Bestimmungen mit strengerer Strafe bedroht ist, von der Bezirksverwaltungsbehörde mit einer Geldstrafe bis zu 218 € zu bestrafen.
 (2) Ebenso ist zu bestrafen, wer eine Beschwerde eines ihm unterstehenden Zivildienstleistenden, die er weiterzuleiten oder selbst zu erledigen hätte, unterdrückt.
 
 ## § 7
