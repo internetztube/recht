@@ -407,6 +407,13 @@ der Sonderzahlungen zu entrichten. Hiebei sind die in einem Kalenderjahr fällig
 § 67. Hat ein Sozialhilfeträger einen Arbeitslosen für einen Zeitraum unterstützt und wird dem Arbeitslosen das Arbeitslosengeld (die Notstandshilfe) später für diese Zeit bewilligt, so hat das Arbeitsamt dem Sozialhilfeträger die Sozialhilfeleistung zu erstatten, jedoch nicht über den Betrag des Arbeitslosengeldes (der Notstandshilfe) hinaus. Das Arbeitsamt kann dafür dem Arbeitslosen die Beträge, zu deren Erstattung es verpflichtet ist, auf das Arbeitslosengeld (die Notstandshilfe) anrechnen. Das Arbeitsamt kann die Erstattung dem Sozialhilfeträger insoweit verweigern, als es das Arbeitslosengeld (die Notstandshilfe) bereits ausgezahlt hat, ohne die Vorleistung des Sozialhilfeträgers gekannt zu haben.
 (BGBl. Nr. 289/1976, Art. I Z. 30)
 
+## Art. 6 § 68
+<!-- {"label":"Art. 6 § 68","id":"NOR12098236","since":"1992-03-01","amended_by":"BGBl. Nr. 628/1991"} -->
+
+**Exekutions- und Verfügungsbeschränkungen**
+§ 68. (1) Die pfändbaren Ansprüche auf Leistungen nach diesem Bundesgesetz können nur zur Deckung gesetzlicher Unterhaltsansprüche gegen den Anspruchsberechtigten mit der Maßgabe, daß § 291b der Exekutionsordnung, RGBl. Nr. 79/1896, sinngemäß anzuwenden ist, rechtswirksam übertragen und verpfändet werden.
+(2) Die Exekutionsordnung regelt, inwieweit Ansprüche auf Leistungen nach diesem Bundesgesetz pfändbar sind.
+
 ## Art. 6 § 69
 <!-- {"label":"Art. 6 § 69","id":"NOR12098237","since":"1989-08-01","amended_by":"BGBl. Nr. 364/1989"} -->
 
