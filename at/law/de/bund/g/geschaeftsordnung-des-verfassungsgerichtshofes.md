@@ -138,10 +138,10 @@ language_status: "official"
 (2) Zu den nach § 7, Abs. (2), lit. c, des Verf. G. G. 1930 in nichtöffentlicher Sitzung zu erledigenden Angelegenheiten gehören insbesondere die in den §§ 12, Abs. (6), 19, Abs. (3) und (4), 33, 34, 74, Abs. (5) des Verf. G. G. 1930 angeführten Fälle.
 
 ## § 20
-<!-- {"label":"§ 20","id":"NOR12003526","since":"1946-12-04"} -->
+<!-- {"label":"§ 20","id":"NOR40020337","since":"1996-01-01","amended_by":"BGBl. Nr. 504/1994"} -->
 
-VII. Urlaube.
-§ 20. Gemäß § 9 des Verf. G. G. 1930 haben die Mitglieder und Ersatzmitglieder für die Zeit der Abwesenheit während einer Sitzungsperiode um Urlaub anzusuchen; die Abwesenheit außerhalb der Sitzungsperioden ist, wenn die voraussichtliche Dauer der Abwesenheit vom ordentlichen Wohnsitz über vier Wochen beträgt, dem Präsidenten anzuzeigen.
+**VII. Urlaube.**
+§ 20. Gemäß § 9 des Verf. G. G. 1930 haben die Mitglieder und Ersatzmitglieder für die Zeit der Abwesenheit während einer Sitzungsperiode um Urlaub anzusuchen; die Abwesenheit außerhalb der Sitzungsperioden ist, wenn die voraussichtliche Dauer der Abwesenheit vom Hauptwohnsitz über vier Wochen beträgt, dem Präsidenten anzuzeigen.
 
 ## § 21
 <!-- {"label":"§ 21","id":"NOR12003527","since":"1946-12-04"} -->
