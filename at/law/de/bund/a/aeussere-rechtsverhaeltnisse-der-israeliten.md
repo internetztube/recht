@@ -1,0 +1,270 @@
+---
+title: "Äußere Rechtsverhältnisse der Israeliten"
+short: "Äußere Rechtsverhältnisse der Israeliten"
+type: "bundesgesetze"
+first_published: "RGBl. Nr. 57/1890"
+source_id: "10009176"
+country: "at"
+level: "bund"
+language: "de"
+language_status: "official"
+---
+
+# Äußere Rechtsverhältnisse der Israeliten
+
+## § 1
+<!-- {"label":"§ 1","id":"NOR40007065","since":"1890-04-15"} -->
+
+§. 1.
+Der Regelung der äußeren Rechtsverhältnisse der israelitischen Religionsgesellschaft hat die Cultusgemeinde zur Grundlage zu dienen.
+Aufgabe der Cultusgemeinde ist, innerhalb der durch die Staatsgesetze gezogenen Grenzen für die Befriedigung der religiösen Bedürfnisse ihrer Mitglieder zu sorgen und die durch diesen Zweck gebotenen Anstalten zu erhalten und zu fördern.
+
+## § 3
+<!-- {"label":"§ 3","id":"NOR40007067","since":"1890-04-15"} -->
+
+§. 3.
+Die Feststellung der Cultusgemeindesprengel ist binnen längstens drei Jahren nach Kundmachung dieses Gesetzes in folgender Weise durchzuführen:
+- 1. Die Grundlage dieser Feststellung bilden die Gebiete der zur Zeit der Kundmachung dieses Gesetzes bestehenden Cultusgemeinden, sowie jener staatlich zugelassenen Verbände, die in Gemäßheit ihres Zweckes thatsächlich einer Cultusgemeinde gleichstehen.
+- 2. Die Vertretungen der genannten Körperschaften haben innerhalb einer im Verordnungswege zu bestimmenden Frist die Grenzen ihres Gebietsumfanges der Staatsbehörde anzugeben und gleichzeitig Anträge rücksichtlich der künftigen Gestaltung des betreffenden Gemeindesprengels zu stellen.
+- 3. Innerhalb derselben Frist sind in jenen Ortschaften, welche bisher keiner der unter 1. bezeichneten Cultusvereinigungen angehören, in welchen jedoch eine größere Anzahl Israeliten ansässig ist, letztere mittels öffentlicher Kundmachung zu einer Erklärung aufzufordern, ob sie sich zu einer selbständigen Cultusgemeinde constituieren, oder einer bereits bestehenden einverleibt werden wollen.
+- 4. Bei der vorzunehmenden Feststellung der Cultusgemeindesprengel ist unter thunlichster Berücksichtigung bestehender Verhältnisse an dem Grundsatze festzuhalten, dass einerseits Cultusgemeinden nur dann geschaffen werden sollen, wenn hinreichende Mittel zu Gebote stehen, den Bestand der nöthigen gottesdienstlichen Anstalten und Einrichtungen, die Erhaltung der Religionsdiener und die Ertheilung eines geregelten Religionsunterrichtes zu sichern, und dass anderseits, insofern diese Voraussetzungen zutreffen, die Sprengel der Cultusgemeinden nicht allzusehr auszudehnen sind.
+Die Feststellung der Sprengel der einzelnen Cultusgemeinden erfolgt im Verordnungswege.
+
+## § 4
+<!-- {"label":"§ 4","id":"NOR40007068","since":"1890-04-15"} -->
+
+§. 4.
+Die Feststellung und Abgrenzung der Cultusgemeindesprengel wird in dem betreffenden Landesgesetzblatte unter Angabe des Zeitpunktes verlautbart, mit welchem dieselbe in Wirksamkeit zu treten hat. Von diesem Zeitpunkte an sind die neuen Cultusgemeinden als constituiert anzusehen. Bis dahin bleibt der Bestand der bisherigen Cultusverbände aufrecht. (§. 3. Z 1.)
+
+## § 5
+<!-- {"label":"§ 5","id":"NOR40007069","since":"1890-04-15"} -->
+
+§. 5.
+Wenn auf Grund der vorstehenden Bestimmungen eine Cultusgemeinde oder ein Cultusverband (§. 3, Z 1) in dem bisherigen Bestande aufgelöst wird, oder hinsichtlich des Gebietsumfanges eine Umgestaltung erfährt, ist im Verwaltungswege eine Entscheidung über das Vermögen (Activen und Passiven) derselben zu treffen.
+In der Regel hat dieses Vermögen auf jene neuconstituierte Cultusgemeinde überzugehen, in deren Sprengel der Sitz der früheren gelegen ist. Doch kann im Verwaltungswege, wenn das Gebiet der bestandenen Cultusvereinigung nunmehr in zwei oder mehrere Sprengel vertheilt ist, eine den Verhältnissen rechnungtragende Theilung des Vermögens getroffen werden. Hiebei ist an dem Grundsatze festzuhalten, dass bestehende gottesdienstliche Anstalten ihrer Widmung nicht entzogen werden.
+In keinem Falle darf jedoch durch obige Verfügungen stiftungsmäßigen oder auf besonderen Rechtstiteln beruhenden Bestimmungen Abbruch geschehen.
+
+## § 6
+<!-- {"label":"§ 6","id":"NOR40007070","since":"1890-04-15"} -->
+
+§. 6.
+Rücksichtlich aller jener Gebiete, welche in die Cultusgemeindeeintheilung im Sinne des §. 3 nicht einbezogen werden, ist im Verordnungswege festzusetzen und zu verlautbaren (§. 4), welchen Cultusgemeinden die daselbst jeweils wohnenden Israeliten zugewiesen werden.
+Die Zuweisung ist länder-, bezirks-, gemeinde- oder ortschaftsweise vorzunehmen mit thunlichster Berücksichtigung der Entfernungen, der Verkehrs- und aller sonst maßgebenden Verhältnisse.
+Die Zugewiesenen sind den Gemeindeangehörigen mit den aus den besonderen Verhältnissen sich ergebenden, in den Statuten festzusetzenden Beschränkungen ihrer Rechte und Pflichten gleichzuhalten.
+
+## § 7
+<!-- {"label":"§ 7","id":"NOR40007071","since":"1890-04-15"} -->
+
+§. 7.
+Jede Änderung in der nach Maßgabe der obigen Bestimmungen durchgeführten Abgrenzung der Gemeindesprengel, sowie die Errichtung einer neuen Cultusgemeinde unterliegt der staatlichen Genehmigung.
+Dahin zielende Anträge sind nur in Verhandlung zu nehmen, wenn sie von der Vertretung einer Cultusgemeinde oder von wenigstens dreißig Familienhäuptern israelitischer Confession ausgehen.
+Die Errichtung einer neuen Cultusgemeinde kann nur unter den in §. 3, Z 4 genannten Voraussetzungen gestattet werden.
+
+## § 8
+<!-- {"label":"§ 8","id":"NOR40007072","since":"1890-04-15"} -->
+
+§. 8.
+Wenn die materiellen Mittel einer Cultusgemeinde nicht mehr ausreichen, um die gesetzlichen Bedingungen ihres Bestandes zu erfüllen, so kann derselben die staatliche Anerkennung entzogen werden. Das Gebiet derselben ist nach Einvernehmen der betheiligten Vertretungen einer oder mehreren der benachbarten Cultusgemeinden einzuverleiben; hiebei ist hinsichtlich des Vermögens nach §. 5 abzusprechen.
+
+## § 9
+<!-- {"label":"§ 9","id":"NOR40007073","since":"1890-04-15"} -->
+
+§. 9.
+Zur Verwaltung der Angelegenheiten einer Gemeinde ist ein Vorstand zu bestellen, welcher dieselbe nach außen vertritt.
+Im übrigen wird die Organisation der Gemeinde (Cultusrath, Ausschuss u. d. gl.) durch das Statut geregelt.
+Die Mitglieder des Vorstandes, Cultusrathes, Ausschusses u. d. gl. werden durch Wahl berufen. Die Ausschließungsgründe für die Wahl zur Ortsgemeindevertretung haben auch für die Wahlen in der Cultusgemeinde zu gelten.
+In den Vorstand können nur Angehörige der Cultusgemeinde berufen werden, welche österreichische Staatsbürger sind und im Vollgenusse der bürgerlichen Rechte stehen.
+Die Mitglieder des Vorstandes sind der Staatsbehörde anzuzeigen.
+
+## § 10
+<!-- {"label":"§ 10","id":"NOR40007074","since":"1890-04-15"} -->
+
+§. 10.
+Als Religionsdiener können nur österreichische Staatsbürger angestellt werden, deren Verhalten in sittlicher und staatsbürgerlicher Hinsicht vorwurfsfrei ist.
+
+## § 11
+<!-- {"label":"§ 11","id":"NOR40007075","since":"1890-04-15"} -->
+
+§. 11.
+Für jede Cultusgemeinde ist wenigstens ein Rabbiner zu bestellen; derselbe muss seinen Wohnsitz innerhalb des Gemeindegebietes haben.
+Ausnahmsweise kann mit Genehmigung des Cultusministers ein gemeinsamer Rabbiner für zwei oder mehrere Gemeinden mit Festsetzung seines Wohnsitzes bestellt werden.
+Für das Amt des Rabbiners ist außer den im §. 10 genannten Eigenschaften der Nachweis allgemeiner Bildung erforderlich.
+Das Maß derselben wird mit Rücksicht auf die in den einzelnen Ländern bestehenden Verhältnisse im Verordnungswege bestimmt. Auch bleibt es dem Cultusminister während eines Zeitraumes von zehn Jahren von der Kundmachung dieses Gesetzes an vorbehalten, in rücksichtswürdigen Fällen diese Nachweisung zu erlassen.
+Bestimmungen über theologische Heranbildung der Candidaten des Rabbinates und über den Nachweis derselben bleiben einer besonderen Regelung vorbehalten.
+
+## § 12
+<!-- {"label":"§ 12","id":"NOR40007076","since":"1890-04-15"} -->
+
+§. 12.
+Dem Vorstande liegt es ob, die für das Amt des Rabbiners in Aussicht genommene Person der Staatsbehörde anzuzeigen.
+Dieser steht zu, binnen 30 Tagen nach erhaltener Anzeige gegen die Bestellung unter Angabe der Gründe (§. 11) Einsprache zu erheben.
+Die der Einsprache entgegen, oder vor Ablauf der bezeichneten Frist ohne Zustimmung der Staatsbehörde vorgenommene Bestellung ist ungiltig und an den Schuldtragenden zu ahnden (§. 30).
+
+## § 13
+<!-- {"label":"§ 13","id":"NOR40007077","since":"1890-04-15"} -->
+
+§. 13.
+Im Falle der Erledigung des Rabbinates ist der Staatsbehörde hievon sofort Anzeige zu erstatten und zugleich jene Person zu bezeichnen, welcher die Versehung der Rabbinatsfunctionen für die Dauer der Erledigung übertragen werden soll.
+Ergiebt sich gegen die in Aussicht genommene Person ein im §. 10 gegründetes Bedenken, so hat die Staatsbehörde die Stellvertretung zu untersagen.
+Die Wiederbesetzung des Rabbinates muss binnen längstens sechs Monaten vom Zeitpunkte der Erledigung erfolgen.
+
+## § 14
+<!-- {"label":"§ 14","id":"NOR40007078","since":"1890-04-15"} -->
+
+§. 14.
+Die voranstehenden Bestimmungen über die Stellvertretung finden auch dann Anwendung, wenn ein Stellvertreter für einen in der Ausübung seines Amtes verhinderten Rabbiner bestellt werden soll.
+Dauert die Verhinderung länger als sechs Monate, so hat der Stellvertreter den für das Rabbinatsamt nach §. 11 vorgeschriebenen Grad der allgemeinen Bildung nachzuweisen.
+
+## § 15
+<!-- {"label":"§ 15","id":"NOR40007079","since":"1890-04-15"} -->
+
+§. 15.
+Die Bestellung eines Rabbiners, sowie eines Stellvertreters desselben ist jederzeit vom Vorstande in der Cultusgemeinde zu verlautbaren.
+
+## § 16
+<!-- {"label":"§ 16","id":"NOR40007080","since":"1890-04-15"} -->
+
+§. 16.
+Das Dienstverhältnis der Gemeindefunctionäre ist in den Statuten mit der Maßgabe zu regeln, dass Rabbiner auf längere Zeit anzustellen sind und gegen ungerechtfertigte Entlassung derselben Vorsorge zu treffen ist.
+
+## § 17
+<!-- {"label":"§ 17","id":"NOR40007081","since":"1890-04-15"} -->
+
+§. 17.
+Die nach den Bestimmungen des allgemeinen bürgerlichen Gesetzbuches hinsichtlich der Verkündigung der Ehen, der Trauung, der Scheidung von Tisch und Bett und der Trennung (§§. 126-133) den Rabbinern oder Religionslehrern (Religionsweisern) übertragenen Functionen können nur von einem in Gemäßheit des §. 12 dieses Gesetzes angestellten Rabbiner oder während der Erledigung des Rabbinates oder Verhinderung des Rabbiners vom Stellvertreter (§§. 13 und 14) vorgenommen werden.
+Von mehreren für dieselbe Cultusgemeinde angestellten Rabbinern kann jeder die genannten Functionen rechtswirksam vornehmen. Die von der Cultusgemeinde in dieser Beziehung getroffenen Einschränkungen sind für den staatlichen Bereich wirkungslos.
+Bis zu dem Zeitpunkte, mit welchem die Feststellung der Cultusgemeindesprengel in Wirksamkeit tritt (§. 4), ist die Berechtigung zur Vornahme der im Absatze 1 dieses Paragraphen bezeichneten Functionen nach den bisher geltenden Bestimmungen zu beurtheilen.
+
+## § 18
+<!-- {"label":"§ 18","id":"NOR40007082","since":"1890-04-15"} -->
+
+§. 18.
+Von der den Religionsdienern und anderen Organen der Cultusgemeinde zustehenden Amtsgewalt darf nur gegen Angehörige der israelitischen Religionsgesellschaft und niemals zu dem Zwecke Gebrauch gemacht werden, um die Befolgung der Gesetze und behördlichen Anordnungen oder die freie Ausübung staatsbürgerlicher Rechte zu hindern.
+Ein äußerer Zwang darf bei Ausübung dieser Amtsgewalt überhaupt nicht angewendet werden.
+
+## § 19
+<!-- {"label":"§ 19","id":"NOR40007083","since":"1890-04-15"} -->
+
+§. 19.
+Leistungen für israelitische Cultuszwecke, insbesondere Abgaben und Gebüren, können nur in der in den Statuten festgesetzten Weise und nicht über das daselbst bestimmte Maximalausmaß auferlegt werden.
+Bei Genehmigung der diesfälligen Statutenbestimmung (§. 28, Z 7) hat die Staatsbehörde den öffentlichen Interessen und insbesondere den Anforderungen der staatlichen Finanzverwaltung gebürende Rechnung zu tragen.
+Übrigens bleibt es der Staatsbehörde unbenommen, die Genehmigung der diesfälligen Statutenbestimmung, sobald sie den Fortbestand der Leistungen, als dem Staatsinteresse abträglich, anerkennt, zurückzuziehen und ist in diesem Falle die Cultusgemeinde aufzufordern, eine Änderung der Statuten in Antrag zu bringen.
+Die letzterwähnte Verfügung tritt mit dem Ende des Verwaltungsjahres in Kraft, falls nicht ein späterer Termin festgesetzt wird.
+
+## § 20
+<!-- {"label":"§ 20","id":"NOR40007084","since":"1890-04-15"} -->
+
+§. 20.
+Insofern in einzelnen Fällen nachgewiesen werden sollte, dass zur Bedeckung eines unabweisbaren außerordentlichen Aufwandes die im §. 19 bezeichneten Leistungen und sonstige zu Gebote stehende Mittel nicht hinreichen, kann von der Staatsbehörde für die Dauer des außerordentlichen Bedürfnisses ein die statutenmäßige Maximalhöhe übersteigendes Ausmaß der Leistungen bewilligt werden.
+
+## § 21
+<!-- {"label":"§ 21","id":"NOR40007085","since":"1890-04-15"} -->
+
+§. 21.
+Gesetz- oder statutenwidriges Vorgehen bei Ausschreibung oder Einhebung von Cultusleistungen haben die Staatsbehörden zu ahnden (§. 30); in dem Straferkenntnisse ist auch die den Schuldigen treffende Ersatzleistung anzusprechen.
+
+## § 22
+<!-- {"label":"§ 22","id":"NOR40007086","since":"1890-04-15"} -->
+
+§. 22.
+Zur Einbringung der statutenmäßig auferlegten Leistungen wird die politische Execution gewährt.
+
+## § 24
+<!-- {"label":"§ 24","id":"NOR40007088","since":"1890-04-15"} -->
+
+§. 24.
+Die für israelitische Cultuszwecke bestimmten nicht von der Cultusgemeinde selbst erhaltenen Anstalten sowie Stiftungen rein confessioneller Natur stehen - unbeschadet der in den Gesetzen begründeten staatlichen Einflussnahme - unter Aufsicht der Cultusgemeinde.
+Dieselbe übt diese Aufsicht durch die statutenmäßig berufenen Organe.
+
+## § 25
+<!-- {"label":"§ 25","id":"NOR40007089","since":"1890-04-15"} -->
+
+§. 25.
+Die freie Bethätigung der religiösen Überzeugung, insbesondere auch in ritueller Beziehung, darf nicht behindert werden.
+Jede Gemeinde ist im Sinne des §. 1 verpflichtet, ein Bethaus, oder je nach der Größe der Gemeinde deren mehrere, zu erhalten. Bei der Errichtung und Erhaltung derselben ist den verschiedenen in der Gemeinde üblichen Ritualformen thunlichste Rücksicht zu tragen.
+Die Errichtung und der Bestand von Privatbethäusern, sowie die Veranstaltung von Zusammenkünften zu gottesdienstlichen oder rituellen Übungen ist von der Zustimmung der Cultusgemeinde abhängig, deren Aufsicht sie auch unterstehen.
+Die Statuten haben genaue Bestimmungen darüber zu enthalten, unter welchen Voraussetzungen die Zustimmung zur Errichtung von Privatbethäusern, sowie zur Veranstaltung von Zusammenkünften zu gottesdienstlichen oder rituellen Übungen zu ertheilen, in welchen Fällen und nach welchem Ausmaße den Privatbethäusern Subventionen von der Cultusgemeinde gewährt werden und in welcher Weise das der Cultusgemeinde zustehende Aufsichtsrecht auszuüben ist.
+Häusliche Religionsübungen werden durch diese Bestimmungen nicht berührt.
+
+## § 26
+<!-- {"label":"§ 26","id":"NOR40007090","since":"1890-04-15"} -->
+
+§. 26.
+Das nach den §§. 24 und 25 der Cultusgemeinde zustehende Aufsichtsrecht hat auch Vereinen gegenüber zur Anwendung zu kommen, welche ihre Thätigkeit den dort genannten Zwecken zuwenden.
+
+## § 27
+<!-- {"label":"§ 27","id":"NOR40007091","since":"1890-04-15"} -->
+
+§. 27.
+Der Staatsbehörde bleibt es unbenommen, Versammlungen zu Cultuszwecken, denen öffentliche Rücksichten entgegenstehen, zu untersagen.
+
+## § 28
+<!-- {"label":"§ 28","id":"NOR40007092","since":"1890-04-15"} -->
+
+§. 28.
+Innerhalb der durch dieses Gesetz gezogenen Grenzen ist die Einrichtung und der Wirkungskreis der Cultusgemeinde durch ein Statut zu regeln.
+Das Statut hat jedenfalls nachstehende Punkte zu umfassen:
+- 1. Die Bezeichnung der örtlichen Grenzen des Gemeindegebietes und die Angabe des Sitzes des Gemeindevorstandes;
+- 2. die Zusammensetzung, Art der Bestellung und Functionsdauer des Vorstandes, sowie die übrige Organisation der Cultusgemeinde (§. 9), dann die Bestimmung des Wirkungskreises der betreffenden Organe, insbesondere auch rücksichtlich der Befugnis zur Beurkundung von Rechtsgeschäften für die Cultusgemeinde;
+- 3. die Art der Bestellung des Rabbiners, die Bestimmung seiner Rechte und Pflichten und insofern mehrere Rabbiner in der Cultusgemeinde angestellt werden, die Abgrenzung ihrer Competenzkreise: desgleichen die Art der Bestellung der übrigen Functionäre, ihre Rechte und Pflichten (§. 16);
+- 4. die Rechte und Pflichten der Gemeindeangehörigen und der Zugewiesenen (§. 6), insbesondere die Bestimmungen über Wahlrechte;
+- 5. die Art der Besorgung, Leitung und unmittelbaren Beaufsichtigung des Religionsunterrichtes;
+- 6. Bestimmungen über Privatbethäuser und gemeinschaftliche Andachtsübungen (§§. 25, 26);
+- 7. die Art der Aufbringung der für die ökonomischen Bedürfnisse der Cultusgemeinde erforderlichen Mittel, mit genauer Bezeichnung der aufzuerlegenden Leistungen und mit Bestimmung der Maximalgrenze ihrer Höhe (§. 19), sowie der Art der Veranlagung;
+- 8. Bestimmungen über die Austragung der aus dem Gemeindeverbande entstehenden Streitigkeiten;
+- 9. das Verfahren bei Änderung des Statutes.
+
+## § 29
+<!-- {"label":"§ 29","id":"NOR40007093","since":"1890-04-15"} -->
+
+§. 29.
+Zur Giltigkeit des Statutes, sowie jeder Änderung desselben ist die staatliche Genehmigung erforderlich.
+Für jene Gemeinden, welche gemäß §. 3 dieses Gesetzes neu begründet oder in ihrem Gebietsumfange umgestaltet werden, sind über die Bestellung des Cultusvorstandes und die Besorgung der Gemeindeangelegenheiten im Verordnungswege provisorische Anordnungen, beziehungsweise die durch die Gebietsänderung bedingten einstweiligen Verfügungen zu treffen; zugleich ist eine Frist zu bestimmen, binnen welcher der Vorstand den Entwurf eines Statutes der Staatsbehörde zur Genehmigung vorzulegen hat.
+Ebenso haben die übrigen Cultusgemeinden binnen einer im Verordnungswege zu bestimmenden Frist Statuten für sich zu verfassen, oder ihre bisherigen Statuten den Anordnungen dieses Gesetzes anzupassen und die staatliche Genehmigung einzuholen.
+In der Folge ist gleichzeitig mit dem Antrage auf Errichtung einer Cultusgemeinde (§. 7) auch der Statutenentwurf vorzulegen.
+
+## § 30
+<!-- {"label":"§ 30","id":"NOR40007094","since":"1890-04-15"} -->
+
+§. 30.
+Die Staatsbehörde hat darüber zu wachen, dass die Organe der Cultusgemeinden ihren Wirkungskreis nicht überschreiten und den Bestimmungen der Gesetze, sowie den auf gesetzlicher Grundlage erlassenen Anordnungen der staatlichen Behörden nachkommen.
+Zu diesem Ende können die Behörden gesetz- oder statutenwidrige Beschlüsse oder Verfügungen der Cultusgemeindeorgane beheben, die betreffenden Vertretungskörper auflösen, ferner Geldbußen in einer den Vermögensverhältnissen angemessenen Höhe, sowie sonst gesetzlich zulässige Zwangsmittel in Anwendung bringen.
+
+## § 31
+<!-- {"label":"§ 31","id":"NOR40007095","since":"1890-04-15"} -->
+
+§. 31.
+Der Staatsbehörde bleibt es ferner vorbehalten, Mitglieder des Gemeindevorstandes, sowie Religionsdiener, deren Amtsführung die öffentliche Ordnung gefährdet, des Amtes zu entsetzen.
+Die Amtsentsetzung ist jedenfalls zu verfügen, wenn einer der bezeichneten Functionäre die österreichische Staatsbürgerschaft verliert, verbrecherischer oder solcher strafbarer Handlungen schuldig erkannt wird, die aus Gewinnsucht entstehen, gegen die Sittlichkeit verstoßen, oder zu öffentlichen Ärgernissen gereichen.
+Die in Gemäßheit der obigen Bestimmungen verfügte Amtsentsetzung bewirkt das Erlöschen des Anstellungsvertrages; der betreffende Functionär wird, unbeschadet der gesetzlichen Folgen einer strafgerichtlichen Verurtheilung, für die Dauer von drei Jahren unfähig, ein Amt in der Cultusgemeinde zu bekleiden.
+
+## § 32
+<!-- {"label":"§ 32","id":"NOR40007096","since":"1890-04-15"} -->
+
+§. 32.
+Die infolge der im §. 30 und 31 bezeichneten Verfügungen nothwendig gewordenen Neuwahlen hat die Behörde sofort zu veranlassen und, insoferne es sich um die Neubildung des Vorstandes handelt, wegen einstweiliger Besorgung der gewöhnlichen Verwaltungsgeschäfte geeignete Vorkehrungen zu treffen.
+
+## § 33
+<!-- {"label":"§ 33","id":"NOR40007097","since":"1890-04-15"} -->
+
+§. 33.
+Im Verordnungswege wird bestimmt werden, durch welche Behörden die nach dem gegenwärtigen Gesetze der Staatsverwaltung zukommenden Befugnisse wahrzunehmen sind.
+
+## § 34
+<!-- {"label":"§ 34","id":"NOR40007098","since":"1890-04-15"} -->
+
+§. 34.
+Die Verwendung und Verwaltung der in einzelnen Ländern für die Israeliten bestehenden gemeinsamen Fonde und Anstalten bleibt durch dieses Gesetz unberührt.
+
+## § 35
+<!-- {"label":"§ 35","id":"NOR40007099","since":"1890-04-15"} -->
+
+§. 35.
+Dieses Gesetz tritt mit dem Tage seiner Kundmachung in Wirksamkeit. Mit diesem Zeitpunkte treten alle mit den Bestimmungen desselben in Widerspruch stehenden Gesetze und Verordnungen außer Kraft.
+Die Bestimmungen über die Führung der Geburts-, Ehe- und Sterberegister werden durch dieses Gesetz nicht berührt.
+
+## § 36
+<!-- {"label":"§ 36","id":"NOR40007100","since":"1890-04-15"} -->
+
+§. 36.
+Mit dem Vollzuge dieses Gesetzes sind Mein Minister für Cultus und Unterricht und Meine Minister des Innern und der Justiz beauftragt.
