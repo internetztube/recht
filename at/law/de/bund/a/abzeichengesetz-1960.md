@@ -13,16 +13,17 @@ language_status: "official"
 # Abzeichengesetz 1960
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR40253579","since":"1960-04-16"} -->
+<!-- {"label":"§ 1","id":"NOR12058750","since":"1980-03-26","amended_by":"BGBl. Nr. 117/1980"} -->
 
-§ 1. (1) Abzeichen einer in Österreich verbotenen Organisation dürfen öffentlich weder getragen noch zur Schau gestellt, dargestellt oder verbreitet werden. Als Abzeichen sind auch Embleme, Symbole und Kennzeichen anzusehen.
-(2) Das Verbot des Abs. 1 erstreckt sich auch auf Abzeichen, die auf Grund ihrer Ähnlichkeit oder ihrer offenkundigen Zweckbestimmung als Ersatz eines der im Abs. 1 erwähnten Abzeichen gebraucht werden.
+§ 1. (1) Abzeichen, Uniformen oder Uniformteile einer in Österreich verbotenen Organisation dürfen öffentlich weder getragen noch zur Schau gestellt, dargestellt oder verbreitet werden. Als Abzeichen sind auch Embleme, Symbole und Kennzeichen anzusehen.
+(2) Das Verbot des Abs. 1 erstreckt sich auch auf Abzeichen, Uniformen und Uniformteile, die auf Grund ihrer Ähnlichkeit oder ihrer offenkundigen Zweckbestimmung als Ersatz eines der in Abs. 1 erwähnten Abzeichen, Uniformen oder Uniformteile gebraucht werden.
 (3) Orden und Ehrenzeichen, die eines der im Abs. 1 oder Abs. 2 erwähnten Embleme aufweisen, dürfen öffentlich weder getragen noch zur Schau gestellt werden.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR40253580","since":"1960-04-16"} -->
+<!-- {"label":"§ 2","id":"NOR12058751","since":"1980-03-26","amended_by":"BGBl. Nr. 117/1980"} -->
 
-§ 2. Die Verbote des § 1 finden keine Anwendung auf Ausstellungen in öffentlichen Museen, auf Druckwerke und Aufführungen von Bühnen und Filmwerken, sofern in diesen nicht das Ideen gut einer verbotenen Organisation gutgeheißen oder propagiert wird.
+§ 2. (1) Die Verbote des § 1 finden, wenn nicht das Ideengut einer verbotenen Organisation gutgeheißen oder propagiert wird, keine Anwendung auf Druckwerke, bildliche Darstellungen, Aufführungen von Bühnen- und Filmwerken sowie Ausstellungen, bei denen Ausstellungsstücke, die unter § 1 fallen, keinen wesentlichen Bestandteil der Ausstellung darstellen.
+(2) Auf sonstige Ausstellungen finden die Verbote des § 1 dann keine Anwendung, wenn sich die Ausstellung und deren Zweckbestimmung eindeutig gegen das Ideengut der betreffenden verbotenen Organisation richten.
 
 ## § 3
 <!-- {"label":"§ 3","id":"NOR12058752","since":"1960-04-16"} -->
