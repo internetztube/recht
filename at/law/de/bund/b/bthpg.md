@@ -233,18 +233,18 @@ der Nebengebührenzulage zum Ruhegenuß.
 <!-- {"label":"§ 10","id":"NOR40031416","since":"2003-01-01","amended_by":"BGBl. I Nr. 87/2002"} -->
 
 **Pensionsbeitrag**
-§ 10. (1) Bundestheaterbedienstete des Dienststandes, auf die dieses Bundesgesetz anzuwenden ist, haben von ihren Dienstbezügen (§ 5 Abs. 10), von den Sonderzahlungen und vom Nebengebührendurchschnittssatz Pensionsbeiträge im Ausmaß der nachstehenden Prozentsätze zu entrichten.
+§ 10. (1) Bundestheaterbedienstete des Dienststandes, auf die dieses Bundesgesetz anzuwenden ist, haben von ihren Dienstbezügen, von den Sonderzahlungen und vom Nebengebührendurchschnittssatz Pensionsbeiträge im Ausmaß der nachstehenden Prozentsätze zu entrichten.
 (2) Der Pensionsbeitrag beträgt für
 - 1. Ballettmitglieder und Solosänger 15,69%,
 - 2. die sonstigen Bundestheaterbediensteten 12,55%
-des Dienstbezuges, der Sonderzahlungen und – sofern § 6a anzuwenden ist – des Nebengebührendurchschnittssatzes.
+des Dienstbezuges, der Sonderzahlungen und – sofern § 6a anzuwenden ist – des Nebengebührendurchschnittssatzes. Der der Bemessung des Pensionsbeitrages zugrunde zu legende Dienstbezug darf 5 096,3 € nicht berschreiten. Der Betrag von 5 096,3 € ändert sich erstmals zum 1. Jänner 2003 jeweils um den gleichen Hundertsatz, um den das Gehalt eines Beamten der Allgemeinen Verwaltung der Dienstklasse VIII, Gehaltsstufe 7, zuzüglich allfälliger Teuerungszulagen geändert wird.
 (3) Der Pensionsbeitrag beträgt für Bundestheaterbedienstete mit Auftrittshonorar
 - 1. in den Fällen des Abs. 2 Z 1 3,49%,
 - 2. in den Fällen des Abs. 2 Z 2 2,79%
-des sich nach § 5 Abs. 14 und 15 ergebenden Betrages für je 5,7 Tage der gemäß § 7 Abs. 4 bis 6 in einem Spieljahr für die Bemessung des Ruhegenusses angerechneten Dienstzeit.
+des sich nach § 5 Abs. 14 und 15 ergebenden Betrages für je 5,7 Tage der gemäß § 7 Abs. 4 bis 6 in einem Spieljahr für die Bemessung des Ruhegenusses angerechneten Dienstzeit. Auf die im ersten Satz angeführte Bemessungsbasis ist Abs. 2 zweiter und dritter Satz anzuwenden.
 (4) Die Pensionsbeiträge sind monatlich fällig, bei gegen Auftrittshonorar verpflichteten Bundestheaterbediensteten bei Auszahlung ihres Auftrittshonorars. Die Pensionsbeiträge sind, sofern nicht Abs. 5 Anwendung findet, von den Dienstbezügen und Sonderzahlungen einzubehalten. Stand ein Bundestheaterbediensteter des künstlerischen Personals in einem Spieljahr den Bundestheatern auf Grund einer vertraglichen Verpflichtung nicht mindestens acht Monate oder bei Verpflichtung gegen Auftrittshonorar nicht mindestens für 42 Auftritte zur Dienstleistung zur Verfügung, so hat er Pensionsbeiträge nur für jene Monate oder Auftritte zu entrichten, die für die Ruhegenußbemessung anrechenbar sind.
 (5) Pensionsbeiträge, die gemäß § 7 Abs. 3 auf Zeiträume entfallen, in denen der Bundestheaterbedienstete den Bundestheatern zur Dienstleistung nicht zur Verfügung stand, sind spätestens bis zum Ende des folgenden Spieljahres zu entrichten. Wenn die Pensionsbeiträge nicht bis zu diesem Zeitpunkt entrichtet werden, so unterbleibt die Anwendung der Bestimmung des § 7 Abs. 3.
-(6) Der nach § 29h des Vertragsbedienstetengesetzes 1948 in Verbindung mit § 17 Abs. 3 oder § 19 BDG 1979 außer Dienst gestellte Bundestheaterbedienstete hat Pensionsbeiträge auch von den durch die Außerdienststellung entfallenden Bezügen zu entrichten.
+(6) Der nach § 29f des Vertragsbedienstetengesetzes 1948 in Verbindung mit § 17 Abs. 3 oder § 19 BDG 1979 außer Dienst gestellte Bundestheaterbedienstete hat Pensionsbeiträge auch von den durch die Außerdienststellung entfallenden Bezügen zu entrichten.
 
 ## § 10a
 <!-- {"label":"§ 10a","id":"NOR40035031","since":"2003-01-01","amended_by":"BGBl. I Nr. 119/2002"} -->
@@ -336,12 +336,51 @@ erforderlichen Zeitraums verstrichen und scheidet der Bundestheaterbedienstete l
 ## § 18c
 <!-- {"label":"§ 18c","id":"NOR40031417","since":"2003-01-01","amended_by":"BGBl. I Nr. 87/2002"} -->
 
-**Übergangsbestimmungen zur Novelle BGBl. I Nr. 138/1997**
-§ 18c. (Anm.: Abs. 1 bis 3 treten mit 1.1.2003 in Kraft)
+Übergangsbestimmungen zur Novelle BGBl. I Nr. 138/1997
+§ 18c. (1) Auf Bundestheaterbedienstete und deren Hinterbliebene, die am 31. Dezember 2002 Anspruch auf einen Ruhe- oder Versorgungsgenuß haben, sowie bei der Bemessung von Versorgungsgenüssen nach solchen Ruhegenüssen sind die §§ 5, 6, 6a und 8 in der am 31. Dezember 2002 geltenden Fassung weiterhin anzuwenden.
+(2) Gebührt ein Ruhegenuss oder ein Versorgungsbezug nach einem im Dienststand verstorbenen Bundestheaterbediensteten erstmals in einem in der folgenden Tabelle bezeichneten Jahr, so sind die Zahlen „216” in § 5a Abs. 1 Z 3 erster Satz jeweils durch folgende Zahlen zu ersetzen:
+Jahr Zahl
+---------------------------
+2003 12
+2004 24
+2005 36
+2006 48
+2007 60
+2008 72
+2009 84
+2010 96
+2011 108
+2012 120
+2013 132
+2014 144
+2015 156
+2016 168
+2017 180
+2018 192
+2019 204
+(3) Gebührt ein Ruhegenuss oder ein Versorgungsbezug nach einem im Dienststand verstorbenen Bundestheaterbediensteten erstmals in einem in der folgenden Tabelle bezeichneten Jahr, so sind die jeweils letzten Zahlen in § 5a Abs. 1 Z 3 lit. a bis e jeweils durch folgende Zahlen zu ersetzen:
+Jahr lit. a lit. b lit. c lit. d lit. e
+----------------------------------------------------------
+2003 11 11 10 10 10
+2004 23 22 21 20 20
+2005 35 33 32 31 30
+2006 46 44 43 42 40
+2007 58 55 54 52 50
+2008 70 67 65 63 60
+2009 81 78 75 73 70
+2010 93 89 86 84 80
+2011 105 101 97 94 90
+2012 116 112 108 105 100
+2013 128 124 119 115 110
+2014 140 135 130 125 120
+2015 152 146 140 136 130
+2016 163 157 151 146 140
+2017 174 169 162 157 150
+2018 186 180 173 168 160
+2019 197 191 184 178 170
 (4) Der Prozentsatz des Pensionsbeitrages gemäß § 10 Abs. 2 und des besonderen Pensionsbeitrages gemäß § 8 in Verbindung mit § 56 Abs. 3a des Pensionsgesetzes 1965 vermindert sich für Ballettmitglieder und Solosänger, die zur Erlangung eines Ruhegenusses im Ausmaß der vollen Ruhegenußbemessungsgrundlage 32 Jahre und 11 Monate anrechenbare Gesamtdienstzeit benötigen, um 1,87 Prozentpunkte.
 (5) Der Prozentsatz des Pensionsbeitrages gemäß § 10 Abs. 2 und des besonderen Pensionsbeitrages gemäß § 8 in Verbindung mit § 56 Abs. 3a des Pensionsgesetzes 1965 vermindert sich für die sonstigen Bundestheaterbediensteten, die zur Erlangung eines Ruhegenusses im Ausmaß der vollen Ruhegenußbemessungsgrundlage 40 Jahre anrechenbare Gesamtdienstzeit benötigen, um 1,5 Prozentpunkte.
-(6) Der Prozentsatz des Pensionsbeitrages gemäß § 10 Abs. 2 und des besonderen Pensionsbeitrages gemäß § 56 Abs. 3a des Pensionsgesetzes 1965 vermindert sich für Ballettmitglieder und Solosänger, die ihr
-60. Lebensjahr nach dem 30. November 2019 vollenden werden, um 1,87 Prozentpunkte.
+(6) Der Prozentsatz des Pensionsbeitrages gemäß § 10 Abs. 2 und des besonderen Pensionsbeitrages gemäß § 56 Abs. 3a des Pensionsgesetzes 1965 vermindert sich für Ballettmitglieder und Solosänger, die ihr 60. Lebensjahr nach dem 30. November 2019 vollenden werden, um 1,87 Prozentpunkte.
 (7) Der Prozentsatz des Pensionsbeitrages gemäß § 10 Abs. 2 und des besonderen Pensionsbeitrages gemäß § 56 Abs. 3a des Pensionsgesetzes 1965 vermindert sich für Bundestheaterbedienstete, die ihr 60. Lebensjahr nach dem 30. November 2019 vollenden werden, um 1,5 Prozentpunkte.
 
 ## § 18d
@@ -369,6 +408,22 @@ erforderliche Zeitraum bereits verstrichen, so sind der Bundestheaterbedienstete
 (7) Der Vergleichsruhegenuß darf
 - 1. die Ruhegenußbemessungsgrundlage nach Abs. 2 und § 5b Abs. 2 sowie den letzten vollen Dienstbezug, verringert um den Pensionsbeitrag, nicht übersteigen und
 - 2. 40% der Ruhegenußermittlungsgrundlage nach Abs. 3 nicht unterschreiten.
+
+## § 18f
+<!-- {"label":"§ 18f","id":"NOR40031418","since":"2003-01-01","amended_by":"BGBl. I Nr. 87/2002"} -->
+
+§ 18f. (1) Ist der Ruhegenuß höher als der Vergleichsruhegenuß, gebührt keine Erhöhung des Ruhegenusses nach den Abs. 3 oder 4.
+(2) Ist der Vergleichsruhegenuß höher als der Ruhegenuß, ist die in den Abs. 3 oder 4 vorgesehene Vergleichsberechnung durchzuführen. Ergibt diese Vergleichsberechnung einen Erhöhungsbetrag, ist der Ruhegenuß um diesen Erhöhungsbetrag zu erhöhen.
+(3) Übersteigt der Vergleichsruhegenuß den Betrag von 2 034,8 Euro, so ist der Ruhegenuß wie folgt zu berechnen:
+- 1. Zunächst ist der Ruhegenuß vom Vergleichsruhegenuß abzuziehen. Der sich daraus ergebende Betrag ist in einem auf drei Kommastellen gerundeten Prozentsatz des Vergleichsruhegenusses auszudrücken.
+- 2. Derjenige Teil des Vergleichsruhegenusses, der über dem Betrag von 2 034,8 Euro liegt, ist mit dem sich aus Z 1 ergebenden Prozentsatz zu multiplizieren.
+- 3. Zu dem sich aus Z 2 ergebenden Betrag ist ein Betrag zu addieren, der 7% von 28 000 (Anm.: richtig: 2 034,8) entspricht.
+- 4. Ist der sich aus Z 1 ergebende Betrag höher als der sich aus Z 3 ergebende Betrag, so entspricht der Erhöhungsbetrag der Differenz zwischen den sich aus Z 1 und aus Z 3 ergebenden Beträgen. Andernfalls gebührt kein Erhöhungsbetrag.
+(4) Übersteigt der Vergleichsruhegenuß den Betrag von 2 034,8 Euro nicht, so ist der Ruhegenuß wie folgt zu berechnen:
+- 1. Vom Vergleichsruhegenuß ist zunächst der Betrag von 508,7 Euro abzuziehen und das Resultat durch die Zahl 21 802 zu dividieren.
+- 2. Das Ergebnis dieser Division ist auf drei Stellen zu runden und von der Zahl 1 abzuziehen.
+- 3. Ist der Ruhegenuß niedriger als das Produkt des Vergleichsruhegenusses mit der sich aus Z 2 ergebenden Zahl, so entspricht der Erhöhungsbetrag dieser Differenz. Andernfalls gebührt kein Erhöhungsbetrag.
+(5) Die Bundesregierung hat zur Vermeidung unverhältnismäßiger Härten jedes Jahr für das folgende Kalenderjahr einen Anpassungsfaktor zu ermitteln und kundzumachen, um den die Beträge für die Grenzen gemäß Abs. 3 und 4 und der Divisor in Abs. 4 Z 1 anzupassen sind. Die Höhe des Anpassungsfaktors hat sich am Anpassungsfaktor gemäß § 108f ASVG zu orientieren. Der Bundesminister für öffentliche Leistung und Sport hat den Vorschlag für die Anpassung jedes Jahr bis spätestens 15. November in der Bundesregierung einzubringen. Die Verordnung über die Anpassung ist erstmals im Jahr 2003 zu erlassen.
 
 ## § 18g
 <!-- {"label":"§ 18g","id":"NOR40035034","since":"2002-08-10","amended_by":"BGBl. I Nr. 119/2002"} -->
