@@ -43,7 +43,7 @@ hat oder haben kann, wobei Wechselwirkungen mehrerer Auswirkungen untereinander 
 (5) Kapazität ist die genehmigte oder beantragte Größe oder Leistung eines Vorhabens, die bei Angabe eines Schwellenwertes im Anhang 1 in der dort angegebenen Einheit gemessen wird. Anlage ist in diesem Zusammenhang eine örtlich gebundene Einrichtung oder eine in engem räumlichen und sachlichen Zusammenhang stehende Gesamtheit solcher Einrichtungen, die einem im Anhang 1 angeführten Zweck dient.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR40058720","since":"2005-01-01","amended_by":"BGBl. I Nr. 153/2004"} -->
+<!-- {"label":"§ 3","id":"NOR40062827","since":"2005-04-01","amended_by":"BGBl. I Nr. 14/2005"} -->
 
 **Gegenstand der Umweltverträglichkeitsprüfung**
 § 3. (1) Vorhaben, die in Anhang 1 angeführt sind, sowie Änderungen dieser Vorhaben sind nach Maßgabe der folgenden Bestimmungen einer Umweltverträglichkeitsprüfung zu unterziehen. Für Vorhaben, die in Spalte 2 und 3 des Anhanges 1 angeführt sind, ist das vereinfachte Verfahren durchzuführen. Im vereinfachten Verfahren sind § 3a Abs. 2, § 6 Abs. 1 Z 1 lit. d bis f, § 7 Abs. 2, § 12, § 13 Abs. 2, § 16 Abs. 2, § 20 Abs. 5 und § 21 nicht anzuwenden, stattdessen sind die Bestimmungen des § 3a Abs. 3, § 7 Abs. 3, § 12a und § 19 Abs. 2 anzuwenden.
@@ -53,6 +53,7 @@ hat oder haben kann, wobei Wechselwirkungen mehrerer Auswirkungen untereinander 
 - 1. Merkmale des Vorhabens (Größe des Vorhabens, Kumulierung mit anderen Vorhaben, Nutzung der natürlichen Ressourcen, Abfallerzeugung, Umweltverschmutzung und Belästigungen, Unfallrisiko),
 - 2. Standort des Vorhabens (ökologische Empfindlichkeit unter Berücksichtigung bestehender Landnutzung, Reichtum, Qualität und Regenerationsfähigkeit der natürlichen Ressourcen des Gebietes, Belastbarkeit der Natur),
 - 3. Merkmale der potentiellen Auswirkungen des Vorhabens auf die Umwelt (Ausmaß der Auswirkungen, grenzüberschreitender Charakter der Auswirkungen, Schwere und Komplexität der Auswirkungen, Wahrscheinlichkeit von Auswirkungen, Dauer, Häufigkeit und Reversibilität der Auswirkungen) sowie Veränderung der Auswirkungen auf die Umwelt bei Verwirklichung des Vorhabens im Vergleich zu der Situation ohne Verwirklichung des Vorhabens. Bei Vorhaben der Spalte 3 des Anhanges 1 ist die Veränderung der Auswirkungen im Hinblick auf das schutzwürdige Gebiet maßgeblich.
+(4a) Bei Vorhaben, für die in Spalte 3 des Anhanges 1 andere als in Abs. 4 genannte besondere Voraussetzungen festgelegt sind, hat die Behörde bei Zutreffen dieser Voraussetzungen unter Anwendung des Abs. 7 im Einzelfall festzustellen, ob durch das Vorhaben mit erheblichen schädlichen oder belastenden Auswirkungen auf die Umwelt im Sinn des § 1 Abs. 1 Z 1 zu rechnen ist. Stellt sie solche fest, ist eine Umweltverträglichkeitsprüfung nach dem vereinfachten Verfahren durchzuführen.
 (5) Der Bundesminister/die Bundesministerin für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft kann mit Verordnung nähere Einzelheiten über die Durchführung der Einzelfallprüfung gemäß Abs. 4 und gemäß § 3a Abs. 1 Z 2 sowie Abs. 2 und 3 regeln.
 (6) Vor Abschluss der Umweltverträglichkeitsprüfung oder der Einzelfallprüfung dürfen für Vorhaben, die einer Prüfung gemäß Abs. 1, 2 oder 4 unterliegen, Genehmigungen nicht erteilt werden und kommt nach Verwaltungsvorschriften getroffenen Anzeigen vor Abschluss der Umweltverträglichkeitsprüfung keine rechtliche Wirkung zu. Entgegen dieser Bestimmung erteilte Genehmigungen können von der gemäß § 40 Abs. 3 zuständigen Behörde innerhalb einer Frist von drei Jahren als nichtig erklärt werden.
 (7) Die Behörde hat auf Antrag des Projektwerbers/der Projektwerberin, einer mitwirkenden Behörde oder des Umweltanwaltes festzustellen, ob für ein Vorhaben eine Umweltverträglichkeitsprüfung nach diesem Bundesgesetz durchzuführen ist und welcher Tatbestand des Anhanges 1 oder des § 3a Abs. 1 bis 3 durch das Vorhaben verwirklicht wird. Diese Feststellung kann auch von Amts wegen erfolgen. Die Entscheidung ist in erster und zweiter Instanz jeweils innerhalb von sechs Wochen mit Bescheid zu treffen. Parteistellung haben der Projektwerber/die Projektwerberin, die mitwirkenden Behörden, der Umweltanwalt und die Standortgemeinde. Vor der Entscheidung ist das wasserwirtschaftliche Planungsorgan zu hören. Der wesentliche Inhalt der Entscheidungen einschließlich der wesentlichen Entscheidungsgründe sind von der Behörde in geeigneter Form kundzumachen oder zur öffentlichen Einsichtnahme aufzulegen. Die Standortgemeinde kann gegen die Entscheidung Beschwerde an den Verwaltungsgerichtshof erheben. Der Umweltanwalt und die mitwirkenden Behörden sind von der Verpflichtung zum Ersatz von Barauslagen befreit.
@@ -127,13 +128,14 @@ sowie Angaben über die zur Abschätzung der Umweltauswirkungen angewandten Meth
 (3) Der/die Bundesminister/in für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft kann durch Verordnung für einzelne Arten von Vorhaben nähere Bestimmungen über die gemäß Abs. 1 vorzulegenden Angaben erlassen.
 
 ## § 7
-<!-- {"label":"§ 7","id":"NOR40058723","since":"2005-01-01","amended_by":"BGBl. I Nr. 153/2004"} -->
+<!-- {"label":"§ 7","id":"NOR40062828","since":"2005-04-01","amended_by":"BGBl. I Nr. 14/2005"} -->
 
 **Zeitplan**
 § 7. (1) Die Behörde hat einen Zeitplan für den Ablauf des Verfahrens zu erstellen, in dem für die einzelnen Verfahrensschritte unter Berücksichtigung der durch Art, Größe und Standort des Vorhabens notwendigen Erhebungen und Untersuchungen Fristen festgelegt werden. Der Zeitplan ist im Internet zu veröffentlichen. Erhebliche Überschreitungen des Zeitplans sind im Genehmigungsbescheid zu begründen.
 (2) Bei Vorhaben, die in Spalte 1 des Anhanges 1 angeführt sind, hat die Behörde erster Instanz die Entscheidung (§ 73 AVG) über den Antrag gemäß § 5 ohne unnötigen Aufschub, spätestens neun Monate nach Antragstellung zu treffen.
 (3) Bei Vorhaben, die in Spalte 2 oder 3 des Anhanges 1 angeführt sind, hat die Behörde die Entscheidung (§ 73 AVG) über den Antrag gemäß § 5 ohne unnötigen Aufschub, spätestens sechs Monate nach Antragstellung zu treffen.
 (4) Hat die Behörde aus anderen Verfahren wesentliche Kenntnisse über Inhalte eines Vorhabens erlangt, so ist auf solche aktuellen Kenntnisse zurückzugreifen und die Entscheidungsfristen gemäß Abs. 2 und 3 sind um jeweils drei Monate zu verkürzen, sofern der Antrag gemäß § 5 in zeitlich engem Zusammenhang mit diesen steht.
+(5) Sind auf Grund von Vereinbarungen mit internationalen Organisationen für Großveranstaltungen Fristen für die Verwirklichung eines besonderen Voraussetzungen gemäß § 3 Abs. 4a unterliegenden Vorhabens gegeben, so ist anzustreben, die Entscheidung innerhalb von vier Monaten zu treffen.
 
 ## § 9
 <!-- {"label":"§ 9","id":"NOR40058724","since":"2005-01-01","amended_by":"BGBl. I Nr. 153/2004"} -->
@@ -591,7 +593,7 @@ Bei der Entscheidung im Einzelfall ist § 24 Abs. 5 anzuwenden.
   - c) entgegen § 23 Abs. 1 und 2 Erhebungen, Kontrollen oder Probenahmen nicht ermöglicht oder behindert oder Auskünfte nicht erteilt oder verlangte Unterlagen nicht zur Verfügung stellt.
 
 ## § 46
-<!-- {"label":"§ 46","id":"NOR40058762","since":"2004-12-31","amended_by":"BGBl. I Nr. 153/2004"} -->
+<!-- {"label":"§ 46","id":"NOR40062829","since":"2005-04-01","amended_by":"BGBl. I Nr. 14/2005"} -->
 
 **Inkrafttreten, Außerkraftreten, Übergangsbestimmungen**
 § 46. (1) Dieses Bundesgesetz tritt, sofern im folgenden nichts anderes bestimmt wird, am 1. Juli 1994 in Kraft.
@@ -620,7 +622,7 @@ Bei der Entscheidung im Einzelfall ist § 24 Abs. 5 anzuwenden.
 - 5. Der dritte Abschnitt in der Fassung des Bundesgesetzes BGBl. I Nr. 153/2004 ist auf folgende Vorhaben nicht anzuwenden:
   - a) Bundesstraßen und Hochleistungsstrecken, für die bis zum 31. Dezember 2004 die Kundmachung gemäß § 9 Abs. 3 durchgeführt wird;
   - b) Bundesstraßen und Hochleistungsstrecken, die erstmals unter den Anwendungsbereich dieses Bundesgesetzes fallen und für die bis zum 31. Dezember 2004 das nach dem Bundesstraßengesetz 1971 oder dem Hochleistungsstreckengesetz vorgesehene Anhörungsverfahren oder ein nach den Verwaltungsvorschriften erforderliches Genehmigungsverfahren eingeleitet wird, sofern nicht der Projektwerber/die Projektwerberin die Durchführung der Umweltverträglichkeitsprüfung bzw. einer Einzelfallprüfung beantragt;
-  - c) Bundesstraßen, für die bis zum 31. Dezember 2004 das Vorverfahren gemäß § 4 eingeleitet und bis zum 31. Mai 2004 die Kundmachung gemäß § 9 Abs. 3 durchgeführt wird, sofern nicht der Projektwerber/die Projektwerberin die Anwendung des dritten Abschnittes in der Fassung des Bundesgesetzes BGBl. I Nr. 153/2004 beantragt.
+  - c) Bundesstraßen, für die bis zum 31. Dezember 2004 das Vorverfahren gemäß § 4 eingeleitet und bis zum 31. Mai 2005 die Kundmachung gemäß § 9 Abs. 3 durchgeführt wird, sofern nicht der Projektwerber/die Projektwerberin die Anwendung des dritten Abschnittes in der Fassung des Bundesgesetzes BGBl. I Nr. 153/2004 beantragt.
 (19) (Verfassungsbestimmung) Für das In-Kraft-Treten durch das Bundesgesetz BGBl. I Nr. 153/2004 neu gefasster oder eingefügter Verfassungsbestimmungen, für das Außer-Kraft-Treten durch dasselbe Bundesgesetz aufgehobener Verfassungsbestimmungen sowie für den Übergang zur neuen Rechtslage gilt Folgendes:
 - 1. § 19 Abs. 7 in der Fassung des Bundesgesetzes BGBl. I Nr. 153/2004 tritt am 1. Jänner 2005 in Kraft.
 - 2. § 24 Abs. 11 und § 47 Abs. 3 dieses Bundesgesetzes in der Fassung BGBl. Nr. 773/1996 treten am 1. Jänner 2005 außer Kraft, sind jedoch nach Maßgabe der Z 3 und des Abs. 18 Z 5 in Bezug auf die dort genannten Vorhaben weiter anzuwenden.
@@ -639,7 +641,7 @@ Bei der Entscheidung im Einzelfall ist § 24 Abs. 5 anzuwenden.
 (4) Für die Vollziehung des § 19 Abs. 7 und die Erlassung eines Bescheides gemäß Abs. 9 ist der Bundesminister/die Bundesministerin für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft im Einvernehmen mit dem Bundesminister/der Bundesministerin für Wirtschaft und Arbeit zuständig.
 
 ## Anl. 1
-<!-- {"label":"Anl. 1","id":"NOR40058768","since":"2005-01-01","amended_by":"BGBl. I Nr. 153/2004"} -->
+<!-- {"label":"Anl. 1","id":"NOR40062830","since":"2005-04-01","amended_by":"BGBl. I Nr. 14/2005"} -->
 
 **Anhang 1**
 Der Anhang enthält die gemäß § 3 UVP-pflichtigen Vorhaben.
@@ -1210,16 +1212,16 @@ erweitert wird; erwarten ist.
 d) Änderungen von
 Flugplätzen, Von lit. b bis g
 wenn dadurch ausgenommen ist die
-eine Erhöhung Errichtung von Pisten
-der Anzahl der für Zwecke der
-Flugbewegungen Militärluftfahrt aus
-(mit Motorflug- Anlass eines Einsatzes
-zeugen, des Bundesheeres gemäß
-Motorseglern im § 2 Abs. 1 des
-Motorflug oder Wehrgesetzes 2001
-Hubschraubern) (WG 2001), BGBl. I
-um mindestens Nr. 146.
-15.000 in einem
+eine Erhöhung Errichtung und
+der Verlängerung von
+Flugbewegungen Pisten sowie sonstige
+(mit Motorflug- Änderungen von
+zeugen, Flugplätzen, die im
+Motorseglern im überwiegenden Ausmaß
+Motorflug oder für Zwecke der
+Hubschraubern) Militärluftfahrt
+um mindestens genützt werden.
+20.000 in einem
 Prognosezeit- Von lit. c und f
 raum von ausgenommen sind
 5 Jahren zu weiters Vorhaben, die
@@ -1292,6 +1294,32 @@ dass die beantragte
 tätsausweitung von 25%
 des Schwellenwertes
 nicht erreichen muss.
+c) Vorhaben nach lit.
+a und b und damit
+in Zusammenhang
+stehende Anlagen,
+die auf Grund von
+Vereinbarungen mit
+internationalen
+Organisationen für
+Großveranstaltungen
+(zB Olympische
+Spiele, Welt- oder
+Europa-
+meisterschaften,
+Formel 1-Rennen)
+errichtet,
+verändert oder
+erweitert werden,
+nach Durchführung
+einer
+Einzelfallprüfung
+gemäß § 3 Abs. 4a;
+Lit. a und b sind
+nicht anzuwenden, wenn
+die besonderen
+Voraussetzungen der
+lit. c vorliegen.
 ____________________________________________________________________
 Z 18 a) Industrie- oder c) Industrie- oder
 Gewerbeparks Gewerbeparks *3) in
@@ -1385,6 +1413,46 @@ Teststrecken Kraftfahrzeuge in
 für schutzwürdigen
 Kraftfahrzeuge Gebieten der
 ab 2 km Länge; Kategorie A.
+c) die
+Wiedererrichtung,
+Erweiterung oder
+Adaption von
+Rennstrecken nach
+lit. a und b, die
+mindestens 20 Jahre
+bestehen oder
+Bestand gehabt
+haben, sowie
+Strecken nach lit. a
+und b zum Zweck der
+Fahr- und
+Sicherheits-
+qualitätschecks von
+Fahrzeug-
+herstellern, bei
+denen gesetzlich
+zwingend
+vorgeschriebene
+Sicherheits-
+überprüfungen
+(Funktions-
+tüchtigkeit, etwa
+von Lenkung,
+Bremsen), die einen
+integrierten
+Bestandteil des
+Produktionszyklus
+darstellen,
+durchgeführt
+werden, nach
+Durchführung einer
+Einzelfallprüfung
+gemäß § 3 Abs. 4a;
+Lit. a und b sind
+nicht anzuwenden, wenn
+die besonderen
+Voraussetzungen der
+lit. c vorliegen.
 ____________________________________________________________________
 Bergbau
 ____________________________________________________________________
