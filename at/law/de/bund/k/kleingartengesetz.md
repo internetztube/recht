@@ -228,3 +228,10 @@ language_status: "official"
 
 **Vollziehung.**
 § 23. Soweit in diesem Bundesgesetz nichts anderes bestimmt ist, sind mit seiner Vollziehung das Bundesministerium für soziale Verwaltung und das Bundesministerium für Justiz betraut.
+
+## Art. 2
+<!-- {"label":"Art. 2","id":"NOR12161731","since":"1959-01-10"} -->
+
+**Artikel II**
+**(Anm.: aus BGBl. Nr. 158/1990, zu den §§ 5, 6, 7, 11, 12, 18, 20, 23, BGBl. Nr. 6/1959)**
+Dieses Bundesgesetz ist auch für anhängige Verfahren, die im Zeitpunkt seines Inkrafttretens nicht rechtskräftig abgeschlossen sind, anzuwenden.
