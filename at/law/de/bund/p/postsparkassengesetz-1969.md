@@ -74,11 +74,6 @@ Allgemeine Bestimmungen
 (3) Die Österreichische Postsparkasse ist berechtigt, Einlagen bei Kreditinstituten im Sinne des § 2 Z 23 BWG zu tätigen.
 (4) Soweit die Österreichische Postsparkasse im Rahmen ihres Geschäftsgegenstandes auf Grund dieses Bundesgesetzes Bankgeschäfte betreibt, bedarf sie hiezu keiner behördlichen Bewilligung nach § 4 BWG.
 
-## § 6
-<!-- {"label":"§ 6","id":"NOR12069412","since":"1994-01-01"} -->
-
-§ 6. (Anm.: Aufgehoben durch Art. X Z 3, BGBl. Nr. 532/1993.)
-
 ## § 7
 <!-- {"label":"§ 7","id":"NOR12069413","since":"1970-01-01"} -->
 
@@ -252,11 +247,6 @@ ABSCHNITT V
 (2) Den Dienststellen des Bundes, die bei Inkrafttreten dieses Bundesgesetzes Liegenschaften und Gebäude benützen, welche gemäß Abs. 1 auf die Österreichische Postsparkasse übertragen werden, steht dieses Recht der Benützung im bisherigen Ausmaß weiterhin zu.
 (3) Die Österreichische Postsparkasse übernimmt alle im Zeitpunkt des Inkrafttretens dieses Bundesgesetzes aufrechten, von der Republik Österreich, Österreichisches Postsparkassenamt, nach dem 26. April 1945 erworbenen Forderungen und nach diesem Zeitpunkt eingegangene Verpflichtungen.
 (4) Die Vermögensübertragungen gemäß Abs. 1 und 3 sind von allen bundesgesetzlich geregelten Abgaben befreit.
-
-## § 25
-<!-- {"label":"§ 25","id":"NOR12069431","since":"1994-01-01"} -->
-
-§ 25. (Anm.: Aufgehoben durch Art. I Z 17, BGBl. Nr. 532/1993.)
 
 ## § 26
 <!-- {"label":"§ 26","id":"NOR12069432","since":"1970-01-01"} -->
