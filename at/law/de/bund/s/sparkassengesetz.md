@@ -229,11 +229,6 @@ Geltendmachung der Haftung
 - 1. des Sparkassenrats und
 - 2. des Vorstands, wenn dies der Sparkassenrat unterläßt, geltend machen; der Landeshauptmann kann sich dabei von der Finanzprokuratur vertreten lassen. Die Rechte des Masseverwalters zur Geltendmachung von Ersatzansprüchen der Gläubiger gegen Organe der Sparkasse bleiben unberührt.
 
-## § 21
-<!-- {"label":"§ 21","id":"NOR12047014","since":"1994-01-01"} -->
-
-§ 21. (Anm.: Aufgehoben durch Art. V Abschn. I Z 8, BGBl. Nr. 532/1993.)
-
 ## § 22
 <!-- {"label":"§ 22","id":"NOR12047015","since":"1994-01-01","amended_by":"BGBl. Nr. 532/1993"} -->
 
@@ -332,36 +327,6 @@ Firmenbucheintragungen
 § 31. (1) Erfüllt eine Sparkasse eine in diesem Bundesgesetz begründete Verpflichtung innerhalb einer angemessenen Frist nicht, so ist sie mit Bescheid aufzufordern, ihrer Verpflichtung nachzukommen. Dieser Bescheid ist vom Landeshauptmann, in den dem Bundesminister für Finanzen zur Entscheidung vorbehaltenen Fällen von diesem zu erlassen.
 (2) Für die Vollstreckung eines Bescheides nach Abs. 1 tritt an die Stelle des im § 5 Abs. 3 des Verwaltungsvollstreckungsgesetzes 1950, BGBl. Nr. 172, vorgesehenen Betrags der Betrag von 150 000 S.
 
-## § 32
-<!-- {"label":"§ 32","id":"NOR12047025","since":"1994-01-01"} -->
-
-§ 32. (Anm.: Aufgehoben durch Art. V Abschn. I Z 20, BGBl. Nr. 532/1993.)
-
-## § 33
-<!-- {"label":"§ 33","id":"NOR12047026","since":"1994-01-01"} -->
-
-§ 33. (Anm.: Aufgehoben durch Art. V Abschn. I Z 20, BGBl. Nr. 532/1993.)
-
-## § 34
-<!-- {"label":"§ 34","id":"NOR12047027","since":"1994-01-01"} -->
-
-§ 34. (Anm.: Aufgehoben durch Art. V Abschn. I Z 20, BGBl. Nr. 532/1993.)
-
-## § 35
-<!-- {"label":"§ 35","id":"NOR12047028","since":"1994-01-01"} -->
-
-§ 35. (Anm.: Aufgehoben durch Art. V Abschn. I Z 20, BGBl. Nr. 532/1993.)
-
-## § 36
-<!-- {"label":"§ 36","id":"NOR12047029","since":"1994-01-01"} -->
-
-§ 36. (Anm.: Aufgehoben durch Art. V Abschn. I Z 20, BGBl. Nr. 532/1993.)
-
-## § 37
-<!-- {"label":"§ 37","id":"NOR12047030","since":"1994-01-01"} -->
-
-§ 37. (Anm.: Aufgehoben durch Art. V Abschn. I Z 20, BGBl. Nr. 532/1993.)
-
 ## § 38
 <!-- {"label":"§ 38","id":"NOR12047031","since":"1979-03-01"} -->
 
@@ -387,11 +352,6 @@ Kreditvereine
 
 **Weitergeltung von Rechtsvorschriften**
 § 40. (1) Wird in den Rechtsvorschriften des Bundes auf Bestimmungen hingewiesen, an deren Stelle mit dem Inkrafttreten dieses Gesetzes neue Bestimmungen wirksam werden, so sind diese Hinweise auf die entsprechenden Bestimmungen dieses Gesetzes zu beziehen.
-
-## § 41
-<!-- {"label":"§ 41","id":"NOR12047034","since":"1994-01-01"} -->
-
-§ 41. (Anm.: Aufgehoben durch Art. V Abschn. I Z 22, BGBl. Nr. 532/1993.)
 
 ## § 43
 <!-- {"label":"§ 43","id":"NOR12047036","since":"1994-01-01","amended_by":"BGBl. Nr. 532/1993"} -->
