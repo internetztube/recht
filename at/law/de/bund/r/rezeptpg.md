@@ -87,9 +87,9 @@ begeht, sofern die Tat nicht den Tatbestand einer in die Zuständigkeit der Geri
 mitzuwirken.
 
 ## § 7
-<!-- {"label":"§ 7","id":"NOR12131603","since":"1972-11-24"} -->
+<!-- {"label":"§ 7","id":"NOR12141066","since":"1998-01-01","amended_by":"BGBl. I Nr. 112/1997"} -->
 
-§ 7. Dieses Bundesgesetz findet auf Arzneimittel, die den Bestimmungen des Suchtgiftgesetzes 1951, BGBl. Nr. 234, in der jeweils geltenden Fassung, unterliegen, keine Anwendung.
+§ 7. Dieses Bundesgesetz findet auf Arzneimittel, die ein Suchtgift im Sinne des Suchtmittelgesetzes, BGBl. I Nr. 112/1997, in der jeweils geltenden Fassung enthalten, keine Anwendung.
 
 ## § 8
 <!-- {"label":"§ 8","id":"NOR12131604","since":"1972-11-24"} -->
