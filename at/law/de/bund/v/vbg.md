@@ -1466,24 +1466,24 @@ im Sinne des § 2 Abs. 1 Satz 1 BLVG an Dienstleistung entfallen.
 - 6. § 29f Abs. 6 Satz 2 und Abs. 7 sind nicht anzuwenden.
 
 ## § 47a
-<!-- {"label":"§ 47a","id":"NOR12114662","since":"1998-01-01","amended_by":"BGBl. I Nr. 123/1998"} -->
+<!-- {"label":"§ 47a","id":"NOR40042900","since":"2003-09-01","amended_by":"BGBl. I Nr. 71/2003"} -->
 
 Herabsetzung der Lehrverpflichtung mit geblockter Dienstleistung
-§ 47a. (1) Dem Vertragslehrer des Entlohnungsschemas I L, der zumindest zehn Jahre ununterbrochen im Dienst einer inländischen Gebietskörperschaft gestanden ist, kann auf Antrag eine Herabsetzung der Lehrverpflichtung mit Freistellung gewährt werden, wenn
-- 1. wegen der Arbeitsmarktsituation ein öffentliches Interesse gegeben ist, verstärkt Bewerber im Schuldienst zu beschäftigen, und
-- 2. kein wichtiger dienstlicher Grund entgegensteht.
+§ 47a. (1) Dem Vertragslehrer des Entlohnungsschemas I L, der zumindest zehn Jahre ununterbrochen im Dienst einer inländischen Gebietskörperschaft gestanden ist, kann auf Antrag eine Herabsetzung der Lehrverpflichtung mit Freistellung gewährt werden, wenn kein wichtiger dienstlicher Grund entgegensteht.
 (2) Die Freistellung nach Abs. 1 kann in einer Rahmenzeit von zwei, drei, vier oder fünf Schuljahren in der Dauer eines Schuljahres gewährt werden. Während der übrigen Rahmenzeit (Dienstleistungszeit) hat der Vertragslehrer den regelmäßigen Dienst zu leisten. Die Freistellung darf im Fall der zwei-, drei- oder vierjährigen Rahmenzeit erst nach Zurücklegung einer einjährigen und im Fall der fünfjährigen Rahmenzeit erst nach Zurücklegung einer zweijährigen Dienstleistungszeit angetreten werden.
 
 ## § 47b
-<!-- {"label":"§ 47b","id":"NOR40031233","since":"2002-05-29","amended_by":"BGBl. I Nr. 87/2002"} -->
+<!-- {"label":"§ 47b","id":"NOR40042902","since":"2003-09-01","amended_by":"BGBl. I Nr. 71/2003"} -->
 
-§ 47b. (1) Dem Vertragslehrer des Entlohnungsschemas I L, der das 50. Lebensjahr vollendet hat, kann auf Antrag eine Herabsetzung der Lehrverpflichtung mit Freistellung gewährt werden, wenn
-- 1. wegen der Arbeitsmarktsituation ein öffentliches Interesse gegeben ist, verstärkt Bewerber im Schuldienst zu beschäftigen, und
-- 2. kein wichtiger dienstlicher Grund entgegensteht.
-(2) Die Freistellung nach Abs. 1 kann in einer Rahmenzeit von höchstens zehn Schuljahren in der Dauer von höchstens fünf Schuljahren gewährt werden, wobei die Dienstleistungszeit mindestens die Hälfte der Rahmenzeit betragen muß. Die Freistellung ist nur für die Dauer eines oder mehrerer Schuljahre zulässig. Während der Dienstleistungszeit hat der Vertragslehrer den regelmäßigen Dienst zu leisten. Die Freistellung darf erst nach Zurücklegung der Dienstleistungszeit angetreten werden und endet mit Ablauf des Schuljahres, in dem der Vertragslehrer die gesetzlichen Voraussetzungen des Anspruchs auf eine vorzeitige Alterspension wegen langer Versicherungsdauer nach § 253b ASVG erstmals erfüllt. Das Dienstverhältnis des Vertragslehrers gilt als mit Ablauf des Monats, in dem die Freistellung endet, gemäß § 35 Abs. 3b Z 1 lit. b gekündigt.
+§ 47b. (1) Dem Vertragslehrer des Entlohnungsschemas I L kann auf Antrag eine Herabsetzung der Lehrverpflichtung mit Freistellung gewährt werden, wenn kein wichtiger dienstlicher Grund entgegensteht.
+(2) Die Freistellung nach Abs. 1 kann in einer Rahmenzeit von bis zu zehn Schuljahren in der Dauer von bis zu fünf Schuljahren gewährt werden, wobei die Dienstleistungszeit mindestens die Hälfte der Rahmenzeit betragen muss. Sowohl die Dienstleistungszeit als auch die Zeit der Freistellung haben grundsätzlich volle Schuljahre zu umfassen. Endet die Freistellung gemäß Abs. 3 Z 2 während eines Schuljahres, so kann die höchstzulässige Rahmenzeit um den Zeitraum von Beginn des Schuljahres bis zum Ende der Freistellung überschritten werden und die Dienstleistungszeit entsprechend weniger als die Rahmenzeit betragen. Sofern das Dienstverhältnis des Vertragslehrers durch Kündigung wegen der Inanspruchnahme einer vorzeitigen Alterspension während eines Schuljahres endet, muss die Freistellungsphase im letzten Schuljahr nicht das ganze Schuljahr umfassen.
+(3) Die Freistellung darf erst nach Zurücklegung der Dienstleistungszeit angetreten werden und endet spätestens
+- 1. mit Ablauf des Schuljahres, in dem der Vertragslehrer die gesetzlichen Voraussetzungen des Anspruchs auf eine vorzeitige Alterspension wegen langer Versicherungsdauer nach § 253b ASVG erstmals erfüllt oder
+- 2. mit Ablauf des Monats, in dem der Vertragslehrer das Anfallsalter für eine Alterspension nach § 253 ASVG erreicht, wenn für ihn keine vorzeitige Alterspension wegen langer Versicherungsdauer nach § 253b ASVG mehr in Betracht kommt.
+Das Dienstverhältnis des Vertragslehrers gilt als mit Ablauf des Monats, in dem die Freistellung endet, gemäß § 84 Abs. 3b Z 1 lit. b gekündigt.
 
 ## § 47c
-<!-- {"label":"§ 47c","id":"NOR40031237","since":"2002-05-29","amended_by":"BGBl. I Nr. 87/2002"} -->
+<!-- {"label":"§ 47c","id":"NOR40042903","since":"2003-09-01","amended_by":"BGBl. I Nr. 71/2003"} -->
 
 § 47c. (1) Der Antrag auf Gewährung einer Freistellung nach § 47a oder § 47b hat Angaben über Beginn und Dauer der Rahmenzeit sowie über Beginn und Dauer der Freistellung zu enthalten.
 (2) Die Freistellung ist ungeteilt zu verbrauchen. Der Vertragslehrer darf während ihrer Dauer nicht zur Dienstleistung herangezogen werden.
@@ -1508,7 +1508,7 @@ wenn die Abwesenheit vom Dienst nach Z 1 bis 4 die Dauer eines Monats überschre
 (10) Abs. 9 ist nicht anzuwenden, wenn der Vertragslehrer unmittelbar nach Beendigung des vertraglichen Dienstverhältnisses in ein öffentlich-rechtliches Dienstverhältnis aufgenommen wird. In diesem Fall ist die Herabsetzung der Lehrverpflichtung mit geblockter Dienstleistung nach den für Beamte geltenden Bestimmungen weiterzuführen.
 (11) Endet die vereinbarte Rahmenzeit einer Herabsetzung der Lehrverpflichtung mit geblockter Dienstzeit nach § 47b in der bis zum Tag der Kundmachung des Bundesgesetzes BGBl. I Nr. 87/2002 geltenden Fassung zu einem Zeitpunkt, zu dem der Vertragslehrer die gesetzlichen Voraussetzungen des Anspruchs auf eine vorzeitige Alterspension wegen langer Versicherungsdauer nach § 253b ASVG noch nicht erfüllt, so hat er wahlweise Anspruch auf
 - 1. vorzeitige Beendigung der Herabsetzung der Lehrverpflichtung mit geblockter Dienstzeit oder
-- 2. Verlängerung der Rahmenzeit um ein oder zwei Schuljahre, sodass mit Ablauf der Freistellung ein Anspruch auf eine vorzeitige Alterspension wegen langer Versicherungsdauer mit Erfolg geltend gemacht werden kann.
+- 2. Verlängerung der Rahmenzeit um so viele Schuljahre, dass mit Ablauf der Freistellung ein Anspruch auf eine vorzeitige Alterspension wegen langer Versicherungsdauer mit Erfolg geltend gemacht werden kann oder - wenn eine solche nicht mehr in Betracht kommt - Anspruch auf eine Alterspension besteht.
 Der Anspruch nach Z 2 ist bei sonstigem Anspruchsverlust spätestens vor Ablauf des letzten Unterrichtsjahres der Dienstleistungszeit geltend zu machen, es sei denn, der Vertragslehrer befindet sich am Tag der Kundmachung des Bundesgesetzes BGBl. I Nr. 87/2002 bereits in der Freistellungsphase. Im Fall der Verlängerung kann die Dienstleistungszeit auch weniger als die Hälfte der Rahmenzeit betragen. § 47c Abs. 8 und 9 ist sinngemäß anzuwenden.
 (12) § 47b Abs. 2 in der bis zum Tag der Kundmachung des Bundesgesetzes BGBl. I Nr. 87/2002 geltenden Fassung ist auf vor dem Schuljahr 2002/2003 begonnene Zeiten der Herabsetzungen der Lehrverpflichtung mit geblockter Dienstzeit weiterhin anzuwenden.
 
