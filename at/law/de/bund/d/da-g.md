@@ -168,10 +168,10 @@ Die Zusammenarbeit erfolgt insbesondere durch:
 der oder die die Interessen des wissenschaftlichen Personals gegenüber der Direktion und dem Kuratorium wahrzunehmen hat.
 
 ## § 17
-<!-- {"label":"§ 17","id":"NOR12111430","since":"1997-01-01"} -->
+<!-- {"label":"§ 17","id":"NOR12114013","since":"1997-07-01","amended_by":"BGBl. I Nr. 61/1997"} -->
 
 § 17. (1) Die Dienst- und Werkverträge mit dem Personal sind unter Beachtung der Richtlinien gemäß § 10 Abs. 1 Z 5 zu schließen. Auf Dienstverhältnisse sind die jeweils geltenden arbeitsrechtlichen Rechtsvorschriften anzuwenden.
-(2) Gehen öffentlich-rechtlich Bedienstete des Bundes als Direktor oder stellvertretender Direktor ein Dienstverhältnis befristeter Dauer mit der Diplomatischen Akademie ein, so sind sie für die Dauer dieses Dienstverhältnisses und gegen Entfall der Bezüge zu beurlauben. Die Dauer dieser Dienstverhältnisse mit der Diplomatischen Akademie ist für die Rechte aus dem öffentlich-rechtlichen Bundesdienstverhältnis, die von dessen jeweiliger Dauer abhängig sind, zu berücksichtigen.
+(2) Gehen öffentlich-rechtliche Bedienstete des Bundes als Direktor oder stellvertretender Direktor ein Dienstverhältnis mit der Diplomatischen Akademie ein, so sind sie für die Dauer dieses Dienstverhältnisses gegen Entfall der Bezüge beurlaubt.
 
 ## § 18
 <!-- {"label":"§ 18","id":"NOR12111431","since":"1997-01-01"} -->
@@ -245,11 +245,14 @@ der oder die die Interessen des wissenschaftlichen Personals gegenüber der Dire
 - 3. wegen der finanziellen Auswirkungen nicht durchführbar sind.
 
 ## § 27
-<!-- {"label":"§ 27","id":"NOR12111440","since":"1996-07-01"} -->
+<!-- {"label":"§ 27","id":"NOR12114014","since":"1997-07-01","amended_by":"BGBl. I Nr. 61/1997"} -->
 
 **Übergangsbestimmungen und Vollziehung**
 § 27. (1) Die §§ 1, 7, 8, 9, 10, 11, 12, 13, 14, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30, 31, 32, 33 und 34 dieses Bundesgesetzes treten am 1. Juli 1996 in Kraft.
 (2) Die §§ 2, 3, 4, 5, 6, 15, 16, 17, 18, 19 und 20 treten am 1. Jänner 1997 in Kraft.
+(3) In der Fassung des Bundesgesetzes BGBl. I Nr. 61/1997 treten in Kraft:
+- 1. § 34 mit 15. Februar 1997,
+- 2. § 17 Abs. 2 mit 1. Juli 1997.
 
 ## § 28
 <!-- {"label":"§ 28","id":"NOR12111441","since":"1996-07-01"} -->
