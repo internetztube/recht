@@ -17,9 +17,9 @@ language_status: "official"
 
 **Personenkreis**
 § 1. Österreichische Staatsbürger, die
-- 1. im Verlauf des Zweiten Weltkrieges in Kriegsgefangenschaft mittelost- oder osteuropäischer Staaten (wie Albaniens, Bulgariens, Polens, der ehemaligen Sowjetunion, Rumäniens, der ehemaligen Tschechoslowakei, des ehemaligen Jugoslawiens) gerieten, oder
-- 2. während der Besetzung Österreichs durch die Alliierten Mächte von einer ausländischen Macht aus politischen oder militärischen Gründen in Österreich festgenommen und durch mittelost- oder osteuropäische Staaten angehalten wurden, oder
-- 3. sich auf Grund politischer Verfolgung oder drohender politischer Verfolgung im Sinne des Opferfürsorgegesetzes, BGBl. Nr. 183/1947, außerhalb des Gebietes der Republik Österreich befanden und aus den in Z 2 angeführten Gründen von einer ausländischen Macht festgenommen und nach Beginn des Zweiten Weltkrieges durch mittelost- oder osteuropäische Staaten angehalten wurden,
+- 1. im Verlauf des Ersten oder Zweiten Weltkrieges in Kriegsgefangenschaft gerieten, oder
+- 2. im Verlauf des Zweiten Weltkrieges oder während der Zeit der Besetzung Österreichs durch die Alliierten Mächte von einer ausländischen Macht aus politischen oder militärischen Gründen festgenommen und angehalten wurden, oder
+- 3. sich auf Grund politischer Verfolgung oder drohender politischer Verfolgung im Sinne des Opferfürsorgegesetzes, BGBl. Nr. 183/1947, außerhalb des Gebietes der Republik Österreich befanden und aus den in Z 2 angeführten Gründen von einer ausländischen Macht festgenommen und nach Beginn des Zweiten Weltkrieges angehalten wurden,
 haben Anspruch auf eine Leistung nach Maßgabe der Bestimmungen dieses Bundesgesetzes.
 
 ## § 2
@@ -27,12 +27,6 @@ haben Anspruch auf eine Leistung nach Maßgabe der Bestimmungen dieses Bundesges
 
 **Ausschlussbestimmung**
 § 2. Von der in diesem Bundesgesetz vorgesehenen Geldleistung sind Personen ausgeschlossen, deren Verhalten in Wort oder Tat mit den Gedanken und Zielen eines freien, demokratischen Österreich unvereinbar war.
-
-## § 3
-<!-- {"label":"§ 3","id":"NOR40013644","since":"2001-01-01"} -->
-
-**Anspruchsvoraussetzungen**
-§ 3. Die im § 1 genannten Personen haben Anspruch auf eine Leistung nach diesem Bundesgesetz, wenn sie ihren gewöhnlichen Aufenthalt im Inland haben.
 
 ## § 4
 <!-- {"label":"§ 4","id":"NOR40020019","since":"2002-01-01","amended_by":"BGBl. I Nr. 70/2001"} -->
@@ -164,13 +158,13 @@ Bei gleichrangigen Ansprüchen ist der Träger zuständig, gegenüber dem der h�
 <!-- {"label":"§ 17","id":"NOR40028680","since":"2002-01-01","amended_by":"BGBl. I Nr. 40/2002"} -->
 
 **Ermittlung und Verarbeitung von Daten**
-§ 17. Die Entscheidungsträger und Gerichte sind ermächtigt, die auf Grund der im § 11 genannten Normen verarbeiteten Daten von Anspruchsberechtigten oder Anspruchswerbern nach diesem Bundesgesetz betreffend Generalien, Versicherungsnummer und Zugehörigkeit zum anspruchsberechtigten Personenkreis (§§ 1 bis 3) zur Feststellung der Gebührlichkeit der Leistung insoweit zu ermitteln und zu verarbeiten, als dies zur Erfüllung der ihnen gesetzlich übertragenen Aufgaben eine wesentliche Voraussetzung ist.
+§ 17. Die Entscheidungsträger und Gerichte sind ermächtigt, die auf Grund der im § 11 genannten Normen verarbeiteten Daten von Anspruchsberechtigten oder Anspruchswerbern nach diesem Bundesgesetz betreffend Generalien, Versicherungsnummer und Zugehörigkeit zum anspruchsberechtigten Personenkreis (§§ 1 und 2) zur Feststellung der Gebührlichkeit der Leistung insoweit zu ermitteln und zu verarbeiten, als dies zur Erfüllung der ihnen gesetzlich übertragenen Aufgaben eine wesentliche Voraussetzung ist.
 
 ## § 18
 <!-- {"label":"§ 18","id":"NOR40028681","since":"2002-01-01","amended_by":"BGBl. I Nr. 40/2002"} -->
 
 **Mitwirkung**
-§ 18. (1) Die Entscheidungsträger und die übrigen Träger der Sozialversicherung, die Bezirksverwaltungsbehörden und Ämter der Landesregierungen sowie öffentliche Stellen, die über für die Vollziehung dieses Bundesgesetzes relevante Daten verfügen, sind verpflichtet, auf Verlangen einander sowie den Gerichten die zur Feststellung der Gebührlichkeit der Leistung erforderlichen Daten im Sinne des Datenschutzgesetzes betreffend Generalien der Anspruchsberechtigten oder Anspruchswerber, Versicherungsnummer, Zugehörigkeit zum anspruchsberechtigten Personenkreis (§§ 1 bis 3) zu übermitteln.
+§ 18. (1) Die Entscheidungsträger und die übrigen Träger der Sozialversicherung, die Bezirksverwaltungsbehörden und Ämter der Landesregierungen sowie öffentliche Stellen, die über für die Vollziehung dieses Bundesgesetzes relevante Daten verfügen, sind verpflichtet, auf Verlangen einander sowie den Gerichten die zur Feststellung der Gebührlichkeit der Leistung erforderlichen Daten im Sinne des Datenschutzgesetzes betreffend Generalien der Anspruchsberechtigten oder Anspruchswerber, Versicherungsnummer, Zugehörigkeit zum anspruchsberechtigten Personenkreis (§§ 1 und 2) zu übermitteln.
 (2) Die Gemeinden sind verpflichtet, auf begründetes Ersuchen der Entscheidungsträger oder der Gerichte im Ermittlungsverfahren zur Durchführung dieses Bundesgesetzes mitzuwirken, wenn dies im Interesse der Einfachheit, Zweckmäßigkeit und Kostenersparnis gelegen ist. Die Mitwirkungspflicht umfasst auch die Übermittlung von Daten im Sinne des Abs. 1.
 (3) Sind in Angelegenheiten nach diesem Bundesgesetz die im § 11 Abs. 1 Z 2, 4, 6, 7 und 8 genannten Entscheidungsträger zuständig, so obliegen die Mitwirkung an der Berechnung und Zahlbarstellung der Leistung sowie die Mitwirkung an der Durchführung von Verfahren nach diesem Bundesgesetz der Bundesrechenzentrum GmbH.
 
@@ -190,6 +184,11 @@ Bei gleichrangigen Ansprüchen ist der Träger zuständig, gegenüber dem der h�
 <!-- {"label":"§ 21","id":"NOR40013662","since":"2001-01-01"} -->
 
 § 21. Bringen die im § 1 genannten Personen bis zum 30. Juni 2001 einen Antrag auf Zuerkennung der Leistung nach diesem Bundesgesetz ein, ist diese bei Vorliegen der Voraussetzungen, frühestens ab Inkrafttreten dieses Bundesgesetzes, zu erbringen.
+
+## § 21a
+<!-- {"label":"§ 21a","id":"NOR40028682","since":"2002-01-01","amended_by":"BGBl. I Nr. 40/2002"} -->
+
+§ 21a. Bringen die durch das BGBl. I Nr. 40/2002 begünstigten Personen bis zum 31. Dezember 2002 einen Antrag auf Zuerkennung der Leistung nach diesem Bundesgesetz ein, ist diese bei Vorliegen der Voraussetzungen, frühestens ab 1. Jänner 2002, zu erbringen. Dies gilt auch für Anträge, die vor dem 1. Jänner 2002 eingebracht wurden, unabhängig davon, ob über sie bereits rechtskräftig entschieden wurde oder nicht.
 
 ## § 22
 <!-- {"label":"§ 22","id":"NOR40013663","since":"2001-01-01"} -->
