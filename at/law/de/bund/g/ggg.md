@@ -357,7 +357,7 @@ VIII. Abschriftgebühr im Strafverfahren
 § 29a. Die Tarifpost 15 ist auch auf die Strafverfahren anzuwenden, die von Amts wegen zu verfolgende Straftaten zum Gegenstand haben; § 45 Abs. 2 und § 45a StPO bleiben unberührt.
 
 ## Art. 1 § 30
-<!-- {"label":"Art. 1 § 30","id":"NOR12037800","since":"1994-08-27","amended_by":"BGBl. Nr. 682/1994"} -->
+<!-- {"label":"Art. 1 § 30","id":"NOR12040022","since":"1997-07-12","amended_by":"BGBl. I Nr. 70/1997"} -->
 
 D. ÄNDERUNG DER GEBÜHRENPFLICHT. RÜCKZAHLUNG VON GEBÜHREN
 § 30. (1) Ist in diesem Bundesgesetz nichts anderes bestimmt, erlischt die Gebührenpflicht, wenn sie durch eine nachfolgende Entscheidung berührt wird.
@@ -366,6 +366,7 @@ D. ÄNDERUNG DER GEBÜHRENPFLICHT. RÜCKZAHLUNG VON GEBÜHREN
 - 2. wenn die Gebühr vor Vornahme der Amtshandlung zu entrichten war, ihre Vornahme jedoch unterbleibt.
 (2a) Wird der Anspruch des Bundes auf eine Eintragungsgebühr zu dem für die Fälligkeit der Grunderwerbsteuer maßgebenden Zeitpunkt begründet (§ 2 Z 4 zweiter Halbsatz), so ist die entrichtete Gebühr auf Antrag der Partei, die die Gebühr beigebracht hat, zurückzuzahlen, wenn die Grundbuchseintragung nicht vorgenommen wurde und wenn der Rückzahlungswerber eine Bescheinigung des für die Erhebung der Grunderwerbsteuer zuständigen Finanzamts vorlegt, daß die Eintragungsgebühr beim Finanzamt entrichtet worden ist. Wird nach Rückzahlung der Gebühr die Eintragung bewirkt, so wird die Gebühr zu dem im § 2 Z 4 zweiter Halbsatz angeführten Zeitpunkt fällig; in diesem Fall ist die Gebühr nach den Bestimmungen des Gerichtlichen Einbringungsgesetzes 1962 einzubringen.
 (3) Die Rückzahlung hat der Kostenbeamte von Amts wegen oder auf Antrag der Partei, die die Gebühr entrichtet hat, zu verfügen. Hält der Kostenbeamte den Rückzahlungsanspruch nicht für begründet, dann entscheidet über den Rückzahlungsantrag der Präsident des Gerichtshofes erster Instanz mit Bescheid. Gegen diesen Bescheid ist ein ordentliches Rechtsmittel nicht zulässig.
+(3a) Die Entscheidung über einen Rückzahlungsantrag kann ausgesetzt werden, wenn wegen einer gleichen oder ähnlichen Rechtsfrage vor einem Gericht ein Verfahren anhängig ist, dessen Ausgang von wesentlicher Bedeutung für die Entscheidung über den Antrag ist, und der Aussetzung nicht überwiegende Interessen der Partei entgegenstehen. Die Aussetzung hat der Präsident des Gerichtshofs erster Instanz auszusprechen. Nach rechtskräftiger Beendigung des Gerichtsverfahrens, das Anlaß zur Aussetzung gegeben hat, ist das Verfahren von Amts wegen fortzusetzen.
 (4) Der Anspruch auf Rückzahlung erlischt fünf Jahre nach Ablauf des Kalenderjahrs, in dem die Gebühr entrichtet wurde.
 
 ## Art. 1 § 31
