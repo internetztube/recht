@@ -2048,6 +2048,11 @@ Ursachen der Unfähigkeit zu testiren:
 2) der außergerichtlichen mündlichen;
 § 585. Wer mündlich testiret, muß vor drey fähigen Zeugen, welche zugleich gegenwärtig, und zu bestätigen fähig sind, daß in der Person des Erblassers kein Betrug oder Irrthum unterlaufen sey, ernstlich seinen letzten Willen erklären. Es ist zwar nicht nothwendig, aber vorsichtig, daß die Zeugen entweder alle gemeinschaftlich, oder ein jeder für sich zur Erleichterung des Gedächtnisses, die Erklärung des Erblassers entweder selbst aufzeichnen, oder, so bald als möglich, aufzeichnen lassen.
 
+## § 586
+<!-- {"label":"§ 586","id":"NOR12018312","since":"1914-11-27"} -->
+
+§ 586. Eine mündliche letzte Anordnung muß auf Verlangen eines jeden, dem daran gelegen ist, durch die übereinstimmende eidliche Aussage der drei Zeugen oder, wofern einer aus ihnen nicht eidlich vernommen werden kann, wenigstens der zwei übrigen bestätigt werden, widrigens diese Erklärung des letzten Willens unwirksam ist. (§ 601).
+
 ## § 587
 <!-- {"label":"§ 587","id":"NOR12018313","since":"1812-01-01"} -->
 
@@ -2069,6 +2074,17 @@ Ursachen der Unfähigkeit zu testiren:
 
 § 590. Im Nothfalle können die erst bestimmten Personen sich in die Wohnung des Erblassers begeben, seinen letzten Willen schriftlich oder mündlich aufnehmen, und dann das Geschäft mit Beysetzung des Tages, Jahres und Ortes zu Protokoll bringen.
 
+## § 591
+<!-- {"label":"§ 591","id":"NOR12018317","since":"1914-11-27","amended_by":"RGBl. Nr. 276/1914"} -->
+
+Unfähige Zeugen der letzten Anordnungen.
+§ 591. Personen unter achtzehn Jahren, Sinnlose, Blinde, Taube oder Stumme, dann diejenigen, welche die Sprache des Erblassers nicht verstehen, können bei letzen Anordnungen nicht Zeugen sein.
+
+## § 592
+<!-- {"label":"§ 592","id":"NOR12018318","since":"1914-11-27"} -->
+
+§ 592. (Anm.: Aufgehoben durch RGBl. Nr. 276/1914.)
+
 ## § 594
 <!-- {"label":"§ 594","id":"NOR12018320","since":"1812-01-01"} -->
 
@@ -2083,6 +2099,12 @@ Ursachen der Unfähigkeit zu testiren:
 <!-- {"label":"§ 596","id":"NOR12018322","since":"1812-01-01"} -->
 
 § 596. Was von der Unbefangenheit und Fähigkeit des Zeugen, die Person des Erblassers außer Zweifel zu setzen, verordnet wird, ist auch auf die gerichtlichen Personen, die einen letzten Willen aufnehmen, anzuwenden.
+
+## § 597
+<!-- {"label":"§ 597","id":"NOR12018323","since":"1914-11-27","amended_by":"RGBl. Nr. 276/1914"} -->
+
+Von den begünstigten letzten Anordnungen.
+§ 597. Bei letzten Anordnungen, welche auf Schiffahrten und in Orten, wo die Pest oder ähnliche ansteckende Seuchen herrschen, errichtet werden, sind auch Personen, die das vierzehnte Jahr zurückgelegt haben, gültige Zeugen.
 
 ## § 598
 <!-- {"label":"§ 598","id":"NOR12018324","since":"1812-01-01"} -->
@@ -2680,10 +2702,65 @@ Ursachen der Unfähigkeit zu testiren:
 
 § 740. Sind von der väterlichen oder von der mütterlichen Seite beyde Großältern verstorben, und weder von dem Großvater, noch von der Großmutter dieser Seite Nachkömmlinge vorhanden; dann fällt den von der andern Seite noch lebenden Großältern; oder, nach derselben Tode, ihren hinterlassenen Kindern und Nachkömmlingen die ganze Erbschaft zu.
 
+## § 741
+<!-- {"label":"§ 741","id":"NOR12018466","since":"1914-11-27","amended_by":"RGBl. Nr. 276/1914"} -->
+
+**Vierte Linie: Die Urgroßeltern.**
+§ 741. (1) Nach gänzlicher Erlöschung der dritten Linie sind die Urgroßeltern des Erblassers zur gesetzlichen Erbfolge berufen. Auf die Großeltern des Vaters des Erblassers entfällt die eine Hälfte der Erbschaft, auf die Großeltern der Mutter die andere Hälfte. In jede Hälfte der Erbschaft teilen sich die beiden Großelternpaare zu gleichen Teilen. Ist ein Teil eines Großelternpaares nicht vorhanden, so fällt das auf diesen Teil entfallende Achtel der Erbschaft an den überlebenden Teil dieses Großelternpaares. Fehlt ein Großelternpaar, so ist zu seinem Viertel das andere Großelternpaar desselben Elternteiles des Erblassers berufen.
+(2) Fehlen die Großelternpaare des einen Elternteiles des Erblassers, so sind zu der auf sie entfallenden Nachlaßhälfte die Großelternpaare des anderen Elternteiles in demselben Ausmaß wie zu der ihnen unmittelbar zufallenden Nachlaßhälfte berufen.
+
+## § 742
+<!-- {"label":"§ 742","id":"NOR12018467","since":"1914-11-27"} -->
+
+§ 742. (Anm.: Aufgehoben durch Art. I § 62, RGBl. Nr. 276/1914)
+
+## § 743
+<!-- {"label":"§ 743","id":"NOR12018468","since":"1914-11-27"} -->
+
+§ 743. (Anm.: Aufgehoben durch Art. I § 62, RGBl. Nr. 276/1914)
+
+## § 744
+<!-- {"label":"§ 744","id":"NOR12018469","since":"1914-11-27"} -->
+
+5. Linie: Die zweyten Urgroßältern und ihre Nachkömmlinge.
+§ 744. (Anm.: Aufgehoben durch Art. I § 62, RGBl. Nr. 276/1914)
+
+## § 745
+<!-- {"label":"§ 745","id":"NOR12018470","since":"1914-11-27"} -->
+
+§ 745. (Anm.: Aufgehoben durch Art. I § 62, RGBl. Nr. 276/1914)
+
+## § 746
+<!-- {"label":"§ 746","id":"NOR12018471","since":"1914-11-27"} -->
+
+§ 746. (Anm.: Aufgehoben durch Art. I § 62, RGBl. Nr. 276/1914)
+
+## § 747
+<!-- {"label":"§ 747","id":"NOR12018472","since":"1914-11-27"} -->
+
+§ 747. (Anm.: Aufgehoben durch Art. I § 62, RGBl. Nr. 276/1914)
+
+## § 748
+<!-- {"label":"§ 748","id":"NOR12018473","since":"1914-11-27"} -->
+
+6. Linie: Die dritten Urgroßältern und ihre Nachkömmlinge.
+§ 748. (Anm.: Aufgehoben durch Art. I § 62, RGBl. Nr. 276/1914)
+
+## § 749
+<!-- {"label":"§ 749","id":"NOR12018474","since":"1914-11-27"} -->
+
+§ 749. (Anm.: Aufgehoben durch Art. I § 62, RGBl. Nr. 276/1914)
+
 ## § 750
 <!-- {"label":"§ 750","id":"NOR12018475","since":"1812-01-01"} -->
 
 § 750. Wenn jemand mit dem Erblasser von mehr als einer Seite verwandt ist; so genießt er von jeder Seite dasjenige Erbrecht, welches ihm, als einem Verwandten von dieser Seite ins besondere betrachtet, gebührt (§. 736).
+
+## § 760
+<!-- {"label":"§ 760","id":"NOR12018486","since":"1914-11-27","amended_by":"RGBl. Nr. 276/1914"} -->
+
+**Erblose Verlassenschaft.**
+§ 760. Wenn kein zur Erbfolge Berechtigter vorhanden ist oder wenn niemand die Erbschaft erwirbt, fällt die Verlassenschaft als ein erbloses Gut dem Staate anheim.
 
 ## § 761
 <!-- {"label":"§ 761","id":"NOR12018487","since":"1812-01-01"} -->
