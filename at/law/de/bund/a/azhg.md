@@ -211,6 +211,14 @@ der für sie jeweils nach Abs. 3 in Betracht kommenden Entlohnungsgruppe.
 (5) Neben dem Monatsentgelt gebührt ihnen die Auslandszulage.
 (6) Auf Personen, die nach diesem Abschnitt entsandt werden, ist das Arbeitsplatz-Sicherungsgesetz 1991, BGBl. Nr. 683, anzuwenden.
 
+## § 15a
+<!-- {"label":"§ 15a","id":"NOR40048824","since":"2003-12-01","amended_by":"BGBl. I Nr. 130/2003"} -->
+
+**3. Abschnitt**
+**Allgemeines**
+**Zuständigkeit**
+§ 15a. Die Vollziehung dieses Teiles obliegt, soweit der Zuständigkeitsbereich des Bundesministers für Landesverteidigung betroffen ist, dem Heerespersonalamt. Die Entscheidung über Berufungen obliegt dem Bundesminister für Landesverteidigung.
+
 ## § 16
 <!-- {"label":"§ 16","id":"NOR40031470","since":"2002-07-01","amended_by":"BGBl. I Nr. 87/2002"} -->
 
@@ -283,18 +291,90 @@ zu Tode kommt.
 § 24. Der aus dem 2. Teil dieses Bundesgesetzes erwachsende Aufwand einschließlich des Verwaltungsaufwandes ist aus Bundesmitteln zu bestreiten.
 
 ## § 25
-<!-- {"label":"§ 25","id":"NOR40031479","since":"2002-07-01","amended_by":"BGBl. I Nr. 87/2002"} -->
+<!-- {"label":"§ 25","id":"NOR40048827","since":"2003-12-01","amended_by":"BGBl. I Nr. 130/2003"} -->
 
-3. TEIL
-ÜBERGANGS- UND SCHLUSSBESTIMMUNGEN
-Verweisung auf andere Bundesgesetze
-§ 25. Soweit in diesem Bundesgesetz auf andere Bundesgesetze verwiesen wird, sind diese in der jeweils geltenden Fassung anzuwenden.
+**3. Teil**
+**AUSLANDSEINSATZBEREITSCHAFT**
+**1. Abschnitt**
+**Freiwillige Meldung zu Auslandseinsätzen**
+**Verpflichtungszeitraum**
+§ 25. (1) Personen, die für eine Entsendung zu einem Einsatz gemäß § 1 Z 1 lit. a bis c KSE-BVG als Soldaten in Organisationseinheiten des Bundesheeres mit hohem Bereitschaftsgrad für die Entsendung zu Auslandseinsätzen (§ 101a GehG) in Betracht kommen, können durch eine freiwillige schriftliche Meldung ihre Bereitschaft erklären, innerhalb eines Zeitraumes von drei Jahren an Auslandseinsätzen in der Dauer von insgesamt mindestens sechs Monaten teilzunehmen (Auslandseinsatzbereitschaft).
+(2) Die freiwillige Meldung darf nicht an Bedingungen und Vorbehalte gebunden werden. Sie bedarf der Annahme. Dabei sind auch die Eignung der Person zur Teilnahme an Auslandseinsätzen und der militärische Bedarf zu prüfen.
+(3) Die Auslandseinsatzbereitschaft kann durch freiwillige schriftliche Meldung auf ein weiteres Jahr oder das Vielfache eines Jahres verlängert werden. Abs. 2 ist anzuwenden. Die Meldung der Weiterverpflichtung gilt als angenommen, wenn sie nicht binnen vier Wochen abgelehnt wird.
+(4) Die Auslandseinsatzbereitschaft endet vorzeitig, wenn
+- 1. die Teilnahme an einem Auslandseinsatz von der zu entsendenden Person abgelehnt wird oder
+- 2. die mangelnde Eignung zur Teilnahme an Auslandseinsätzen festgestellt wird oder
+- 3. kein militärischer Bedarf an der Aufrechterhaltung der Auslandseinsatzbereitschaft vorliegt.
+(5) Das vorzeitige Enden der Auslandseinsatzbereitschaft ist mit Bescheid festzustellen.
+(6) Kein militärischer Bedarf gemäß Abs. 4 liegt vor, wenn
+- 1. Organisationseinheiten oder Teile dieser nicht mehr Organisationseinheiten gemäß § 101a Abs. 1 GehG sind, oder
+- 2. innerhalb der Organisationseinheit an bestimmte Funktionen oder Verwendungen kein Bedarf mehr besteht.
 
 ## § 26
-<!-- {"label":"§ 26","id":"NOR40031480","since":"2002-07-01","amended_by":"BGBl. I Nr. 87/2002"} -->
+<!-- {"label":"§ 26","id":"NOR40048828","since":"2003-12-01","amended_by":"BGBl. I Nr. 130/2003"} -->
+
+**Pflichten während der Auslandseinsatzbereitschaft**
+§ 26. Personen in der Auslandseinsatzbereitschaft haben
+- 1. über Aufforderung der Behörde einen Nachweis ihrer Eignung zur Teilnahme an Auslandseinsätzen zu erbringen sowie sich den erforderlichen Untersuchungen und Vorsorgemaßnahmen zu unterziehen und
+- 2. die für die Evidenthaltung erforderlichen Meldepflichten zu erfüllen, die vom Bundesminister für Landesverteidigung durch Verordnung festzulegen sind.
+
+## § 27
+<!-- {"label":"§ 27","id":"NOR40048829","since":"2003-12-01","amended_by":"BGBl. I Nr. 130/2003"} -->
+
+**2. Abschnitt**
+**Bereitstellungsprämie**
+**Höhe der Prämie**
+§ 27. (1) Personen in der Auslandseinsatzbereitschaft gebührt eine Bereitstellungsprämie in Höhe von vier Werteinheiten pro Kalendermonat.
+(2) Die Bereitstellungsprämie ist monatlich im Nachhinein auszuzahlen.
+(3) Die Pfändbarkeit richtet sich nach der Exekutionsordnung, RGBl. Nr. 79/1896.
+(4) (Anm.: Tritt mit 1. 1. 2005 in Kraft.)
+(5) Ist der Betrag der auszuzahlenden Geldleistung nicht durch 10 Cent teilbar, sind Restbeträge von weniger als 5 Cent zu vernachlässigen und Restbeträge von 5 Cent und mehr als volle 10 Cent auszuzahlen (“kaufmännische Rundung”).
+
+## § 28
+<!-- {"label":"§ 28","id":"NOR40048831","since":"2003-12-01","amended_by":"BGBl. I Nr. 130/2003"} -->
+
+**Dauer des Anspruches**
+§ 28. (1) Der Anspruch auf die Bereitstellungsprämie beginnt
+- 1. mit dem der Annahme der schriftlichen Meldung nachfolgenden Tag oder
+- 2. im Fall der unmittelbaren Weiterverpflichtung mit Beginn des Weiterverpflichtungszeitraumes.
+(2) Die Bereitstellungsprämie ist einzustellen für die Dauer
+- 1. des Bezuges der Auslandszulage oder
+- 2. einer mehr als einmonatigen krankheitsbedingten Abwesenheit (ausgenommen Dienstunfall).
+(3) (Anm.: Tritt mit 1. 1. 2005 in Kraft.)
+(4) Besteht der Anspruch auf Bereitstellungsprämie nicht für einen vollen Kalendermonat, so gebührt für jeden Kalendertag, für den ein Anspruch besteht, ein Dreißigstel der entsprechenden Bereitstellungsprämie.
+
+## § 29
+<!-- {"label":"§ 29","id":"NOR40048833","since":"2003-12-01","amended_by":"BGBl. I Nr. 130/2003"} -->
+
+**Rückerstattung und Ersatz zu Unrecht empfangener Leistungen**
+§ 29. (1) Personen, deren Auslandseinsatzbereitschaft aus Gründen des § 25 Abs. 4 Z 1 und 2 vorzeitig endet, haben, sofern während ihrer Auslandseinsatzbereitschaft
+- 1. kein Auslandseinsatz geleistet wurde, die seit Beginn ihres jeweiligen Verpflichtungszeitraumes, oder
+- 2. keine Auslandseinsätze in der Dauer von insgesamt mindestens sechs Monaten geleistet wurden, die seit Beendigung des letzten Auslandseinsatzes
+bezogenen Bereitstellungsprämien rückzuerstatten.
+(2) Zu Unrecht empfangene Beträge nach diesem Teil (Übergenüsse) sind, soweit sie nicht im guten Glauben empfangen wurden, dem Bund zu ersetzen.
+(3) Bei der Hereinbringung der rückzuerstattenden Bereitstellungsprämien sowie von Übergenüssen ist § 55 des Heeresgebührengesetzes 2001, BGBl. I Nr. 31, anzuwenden.
+
+## § 30
+<!-- {"label":"§ 30","id":"NOR40048834","since":"2003-12-01","amended_by":"BGBl. I Nr. 130/2003"} -->
+
+**3. Abschnitt**
+**Allgemeines**
+**Behördenzuständigkeit**
+§ 30. Die Vollziehung dieses Teils obliegt, sofern nicht ausdrücklich anderes bestimmt ist, dem Heerespersonalamt. Die Entscheidung über Berufungen obliegt dem Bundesminister für Landesverteidigung.
+
+## § 31
+<!-- {"label":"§ 31","id":"NOR40048835","since":"2003-12-01","amended_by":"BGBl. I Nr. 130/2003"} -->
+
+**4. TEIL**
+**ÜBERGANGS- UND SCHLUSSBESTIMMUNGEN**
+**Verweisung auf andere Bundesgesetze**
+§ 31. Soweit in diesem Bundesgesetz auf andere Bundesgesetze verwiesen wird, sind diese in der jeweils geltenden Fassung anzuwenden.
+
+## § 32
+<!-- {"label":"§ 32","id":"NOR40048836","since":"2003-12-01","amended_by":"BGBl. I Nr. 130/2003"} -->
 
 **Inkrafttreten**
-§ 26. (1) Dieses Bundesgesetz tritt mit Ausnahme von § 12 Abs. 4 mit 1. April 1999 in Kraft.
+§ 32. (1) Dieses Bundesgesetz tritt mit Ausnahme von § 12 Abs. 4 mit 1. April 1999 in Kraft.
 (2) § 12 Abs. 4 tritt mit 1. Jänner 2002 in Kraft.
 (3) § 11 in der Fassung des Bundesgesetzes BGBl. I Nr. 94/2000 tritt mit 1. April 2000 in Kraft.
 (4) § 1 Abs. 2 Z 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 142/2000 tritt mit 1. Jänner 2002 in Kraft.
@@ -302,23 +382,23 @@ Verweisung auf andere Bundesgesetze
 und § 15 in der Fassung des Bundesgesetzes BGBl. I Nr. 30/2001 treten mit 1. April 2001 in Kraft.
 (6) Der Titel, die Überschriften vor § 1, die §§ 16 bis 24 samt Überschriften, die §§ 25 bis 29 sowie die Überschrift des 3. Teiles in der Fassung des Bundesgesetzes BGBl. I Nr. 87/2002 treten mit 1. Juli 2002 in Kraft.
 
-## § 27
-<!-- {"label":"§ 27","id":"NOR40031481","since":"2002-07-01","amended_by":"BGBl. I Nr. 87/2002"} -->
+## § 33
+<!-- {"label":"§ 33","id":"NOR40048837","since":"2003-12-01","amended_by":"BGBl. I Nr. 130/2003"} -->
 
 **Außerkrafttreten von Rechtsvorschriften**
-§ 27. (1) Mit Inkrafttreten dieses Bundesgesetzes tritt das Bundesgesetz über Auslandseinsatzzulagen für Angehörige österreichischer Einheiten, die auf Ersuchen internationaler Organisationen zur Hilfeleistung in das Ausland entsandt werden, BGBl. Nr. 365/1991, in der Fassung des Bundesgesetzes BGBl. Nr. 43/1995, außer Kraft.
+§ 33. (1) Mit Inkrafttreten dieses Bundesgesetzes tritt das Bundesgesetz über Auslandseinsatzzulagen für Angehörige österreichischer Einheiten, die auf Ersuchen internationaler Organisationen zur Hilfeleistung in das Ausland entsandt werden, BGBl. Nr. 365/1991, in der Fassung des Bundesgesetzes BGBl. Nr. 43/1995, außer Kraft.
 (2) Mit Ablauf des 31. Dezember 2001 tritt § 12 Abs. 5 in der zu diesem Zeitpunkt geltenden Fassung außer Kraft.
 
-## § 28
-<!-- {"label":"§ 28","id":"NOR40031482","since":"2002-07-01","amended_by":"BGBl. I Nr. 87/2002"} -->
+## § 34
+<!-- {"label":"§ 34","id":"NOR40048838","since":"2003-12-01","amended_by":"BGBl. I Nr. 130/2003"} -->
 
 **Übergangsbestimmung**
-§ 28. (1) Auf Personen, die vor dem 1. April 1999 in das Ausland entsandt worden sind, sind bis zum Ablauf ihrer Entsendung die bisherigen Bestimmungen weiter anzuwenden.
+§ 34. (1) Auf Personen, die vor dem 1. April 1999 in das Ausland entsandt worden sind, sind bis zum Ablauf ihrer Entsendung die bisherigen Bestimmungen weiter anzuwenden.
 (2) Für die Anwendbarkeit dieses Bundesgesetzes werden Entsendungen, die nach dem 1. April 1999 verlängert werden, mit dem Tag als abgelaufen gewertet, an dem die Entsendung ohne diese Verlängerung abgelaufen wäre.
 (3) Der 2. Teil dieses Bundesgesetzes ist nur auf Todesfälle von Personen anzuwenden, deren Entsendung nach dem 30. Juni 2002 erfolgte oder nach diesem Zeitpunkt verlängert wurde.
 
-## § 29
-<!-- {"label":"§ 29","id":"NOR40031483","since":"2002-07-01","amended_by":"BGBl. I Nr. 87/2002"} -->
+## § 35
+<!-- {"label":"§ 35","id":"NOR40048839","since":"2003-12-01","amended_by":"BGBl. I Nr. 130/2003"} -->
 
 **Vollziehung**
-§ 29. Mit der Vollziehung dieses Bundesgesetzes ist die Bundesregierung, in Angelegenheiten, die nur den Wirkungsbereich eines Bundesministers betreffen, dieser Bundesminister, in Angelegenheiten des § 23 jedoch der Bundesminister für Finanzen betraut.
+§ 35. Mit der Vollziehung dieses Bundesgesetzes ist die Bundesregierung, in Angelegenheiten, die nur den Wirkungsbereich eines Bundesministers betreffen, dieser Bundesminister, in Angelegenheiten des § 23 jedoch der Bundesminister für Finanzen betraut.
