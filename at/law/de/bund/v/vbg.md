@@ -67,8 +67,8 @@ Eignungsausbildung
 
 § 2c. (1) Durch die Teilnahme an der Eignungsausbildung wird kein Dienstverhältnis begründet.
 (2) Dem Teilnehmer an der Eignungsausbildung gebührt für die Dauer der ordnungsgemäßen Teilnahme ein Ausbildungsbeitrag. Dieser Ausbildungsbeitrag beträgt monatlich in der Ausbildung
-- 1. für den Mittleren Dienst 5 214 S,
-- 2. für den Gehobenen Dienst 6 272 S.
+- 1. für den Mittleren Dienst 5 564 S,
+- 2. für den Gehobenen Dienst 6 622 S.
 (3) Außer dem monatlichen Ausbildungsbeitrag gebührt für jedes Kalendervierteljahr eine Sonderzahlung in der Höhe von 50 vH des für den Monat der Auszahlung zustehenden Ausbildungsbeitrages. Steht der Teilnehmer während des Kalendervierteljahres, für das die Sonderzahlung gebührt, nicht ununterbrochen im Genuß des vollen Ausbildungsbeitrages, so gebührt ihm als Sonderzahlung nur der entsprechende Teil.
 (4) Auf die Auszahlung
 - 1. des Ausbildungsbeitrages ist § 18 Abs. 1,
@@ -255,46 +255,46 @@ der Verwendungsgruppe P 5 die Entlohnungsgruppe p 5.
 
 Monatsentgelt des Entlohnungsschemas II
 § 14. (1) Das Monatsentgelt des vollbeschäftigten Vertragsbediensteten des Entlohnungsschemas II beträgt:
-----------+----------------------------------------------------------
-I in der Entlohnungsgruppe
-in der I----------------------------------------------------------
-Ent- I p 1 p 2 p 3 p 4 p 5
-lohnungs- I----------------------------------------------------------
-stufe I Schilling
-----------+----------------------------------------------------------
-1 10 819 10 545 10 273 9 998 9 725
-2 11 132 10 815 10 515 10 187 9 863
-3 11 445 11 083 10 756 10 377 9 999
-4 11 757 11 352 10 998 10 567 10 139
-5 12 071 11 618 11 241 10 756 10 275
-6 12 381 11 887 11 484 10 945 10 411
-7 12 696 12 155 11 723 11 136 10 548
-8 13 008 12 421 11 966 11 325 10 687
-9 13 320 12 690 12 208 11 513 10 823
-10 13 632 12 960 12 451 11 705 10 960
-11 13 955 13 228 12 693 11 895 11 098
-12 14 281 13 496 12 934 12 084 11 237
-13 14 622 13 766 13 175 12 273 11 373
-14 14 965 14 048 13 419 12 462 11 509
-15 15 304 14 327 13 660 12 654 11 649
-16 15 648 14 619 13 908 12 843 11 784
-17 15 987 14 913 14 162 13 033 11 923
-18 16 327 15 203 14 420 13 222 12 059
-19 16 670 15 497 14 686 13 412 12 197
-20 17 011 15 790 14 948 13 601 12 334
-21 17 352 16 084 15 213 13 795 12 473
+--------------------------------------------------------------------
+in der in der Entlohnungsgruppe
+Ent- -----------------------------------------------------
+lohnungs- p 1 p 2 p 3 p 4 p 5
+stufe -----------------------------------------------------
+Schilling
+--------------------------------------------------------------------
+1 11 169 10 895 10 623 10 348 10 075
+2 11 482 11 165 10 865 10 537 10 213
+3 11 795 11 433 11 106 10 727 10 349
+4 12 107 11 702 11 348 10 917 10 489
+5 12 421 11 968 11 591 11 106 10 625
+6 12 731 12 237 11 834 11 295 10 761
+7 13 046 12 505 12 073 11 486 10 898
+8 13 358 12 771 12 316 11 675 11 037
+9 13 670 13 040 12 558 11 863 11 173
+10 13 982 13 310 12 801 12 055 11 310
+11 14 305 13 578 13 043 12 245 11 448
+12 14 631 13 846 13 284 12 434 11 587
+13 14 972 14 116 13 525 12 623 11 723
+14 15 315 14 398 13 769 12 812 11 859
+15 15 654 14 677 14 010 13 004 11 999
+16 15 998 14 969 14 258 13 193 12 134
+17 16 337 15 263 14 512 13 383 12 273
+18 16 677 15 553 14 770 13 572 12 409
+19 17 020 15 847 15 036 13 762 12 547
+20 17 361 16 140 15 298 13 951 12 684
+21 17 702 16 434 15 563 14 145 12 823
 (2) Das Monatsentgelt beginnt mit der Entlohnungsstufe 1.
 (3) Dem vollbeschäftigten Vertragsbediensteten des Entlohnungsschemas II gebührt bis zur Vollendung des 18. Lebensjahres anstelle des Monatsentgeltes nach den Abs. 1 und 2 und der Verwaltungsdienstzulage nach § 22 Abs. 2 ein Monatsentgelt in nachstehender Höhe:
-----------------------------+----------------------------------------
-vom bis zum I in der Entlohnungsgruppe
-----------------------------+----------------------------------------
-I p 4 p 5
-vollendeten I----------------------------------------
-Lebensjahr I Schilling
-----------------------------+----------------------------------------
-- 16 4 936 4 813
-16 17 7 117 6 929
-17 18 9 297 9 048
+--------------------------------------------------------------------
+vom bis zum in der Entlohnungsgruppe
+--------------------------------------------------------------------
+p 4 p 5
+vollendeten Lebensjahr -----------------------------------------
+Schilling
+--------------------------------------------------------------------
+-- 16 5 286 5 163
+16 17 7 467 7 279
+17 18 9 647 9 398
 (4) Abweichend von den Abs. 1 bis 3 ist das Monatsentgelt der sonstigen vollbeschäftigten Vertragsbediensteten des Entlohnungsschemas II bis zur Vollendung des 18. Lebensjahres nach dem Monatsentgelt der Entlohnungsstufe 1 abzüglich des Unterschiedsbetrages zwischen dem Monatsentgelt der Entlohnungsstufen 2 und 1 zu bemessen.
 (5) Ergibt sich die Notwendigkeit, einen Vertragsbediensteten des Entlohnungsschemas II vorübergehend zu Arbeiten heranzuziehen, die von Vertragsbediensteten einer höheren Entlohnungsgruppe des Entlohnungsschemas II versehen werden, so gebührt ihm für die Dauer dieser Verwendung eine Ergänzungszulage auf das Monatsentgelt, auf das er in der höheren Entlohnungsgruppe Anspruch hätte, jedoch nur dann, wenn die vorübergehende Verwendung ununterbrochen länger als einen Monat dauert. Die Dauer dieser Verwendung darf sechs Monate nicht überschreiten.
 
@@ -837,32 +837,32 @@ der Verwendungsgruppe L 3 die Entlohnungsgruppe l 3.
 Monatsentgelt, Dienstzulagen, Erzieherzulage und Vergütungen für
 Schul- und Unterrichtspraktika im Entlohnungsschema I L
 § 41. (1) Das Monatsentgelt der Vertragslehrer des Entlohnungsschemas I L beträgt:
----------------------------------------------------------------------
-in der Entlohnungsgruppe
-in der -------------------------------------------------------------
-Entloh- l pa l 1 l 2a 2 l 2a 1 l 2b 3 l 2b 2 l 2b 1 l 3
+--------------------------------------------------------------------
+in der in der Entlohnungsgruppe
+Ent- -------------------------------------------------------------
+loh- l pa l 1 l 2a 2 l 2a 1 l 2b 3 l 2b 2 l 2b 1 l 3
 nungs- -------------------------------------------------------------
 stufe Schilling
----------------------------------------------------------------------
-1 19 915 17 881 15 968 14 846 15 004 14 448 13 429 11 974
-2 19 915 18 501 16 484 15 328 15 245 14 687 13 708 12 218
-3 19 915 19 123 16 999 15 807 15 485 14 928 13 999 12 461
-4 21 705 19 820 17 515 16 288 15 725 15 167 14 290 12 706
-5 23 501 21 323 18 031 16 768 15 966 15 410 14 595 12 949
-6 25 294 22 902 19 088 17 749 16 926 16 374 15 381 13 326
-7 27 085 24 483 20 359 18 762 17 889 17 337 16 173 13 897
-8 28 875 26 008 21 624 19 776 18 853 18 298 16 963 14 496
-9 30 676 27 587 23 083 20 938 19 815 19 261 17 744 15 107
-10 32 481 29 207 24 544 22 107 20 778 20 223 18 534 15 724
-11 34 288 30 644 26 022 23 290 21 738 21 185 19 318 16 343
-12 36 103 32 212 27 497 24 464 22 890 22 337 20 405 16 950
-13 37 910 33 781 28 969 25 648 24 038 23 486 21 492 17 570
-14 39 717 35 351 30 444 26 830 25 195 24 638 22 576 18 193
-15 41 531 36 918 31 918 28 009 26 342 25 789 23 663 19 040
-16 44 050 38 440 33 399 29 189 27 496 26 941 24 748 19 891
-17 46 450 40 423 34 880 30 372 28 645 28 089 25 830 20 738
-18 48 850 40 423 36 364 31 553 29 796 29 242 26 913 21 586
-19 51 242 43 395 37 849 32 737 30 947 30 393 27 999 22 432
+--------------------------------------------------------------------
+1 20 265 18 231 16 318 15 196 15 354 14 798 13 779 12 324
+2 20 265 18 851 16 834 15 678 15 595 15 037 14 058 12 568
+3 20 265 19 473 17 349 16 157 15 835 15 278 14 349 12 811
+4 22 055 20 170 17 865 16 638 16 075 15 517 14 640 13 056
+5 23 851 21 673 18 381 17 118 16 316 15 760 14 945 13 299
+6 25 644 23 252 19 438 18 099 17 276 16 724 15 731 13 676
+7 27 435 24 833 20 709 19 112 18 239 17 687 16 523 14 247
+8 29 225 26 358 21 974 20 126 19 203 18 648 17 313 14 846
+9 31 026 27 937 23 433 21 288 20 165 19 611 18 094 15 457
+10 32 831 29 557 24 894 22 457 21 128 20 573 18 884 16 074
+11 34 638 30 994 26 372 23 640 22 088 21 535 19 668 16 693
+12 36 453 32 562 27 847 24 814 23 240 22 687 20 755 17 300
+13 38 260 34 131 29 319 25 998 24 388 23 836 21 842 17 920
+14 40 067 35 701 30 794 27 180 25 545 24 988 22 926 18 543
+15 41 881 37 268 32 268 28 359 26 692 26 139 24 013 19 390
+16 44 400 38 790 33 749 29 539 27 846 27 291 25 098 20 241
+17 46 800 40 773 35 230 30 722 28 995 28 439 26 180 21 088
+18 49 200 40 773 36 714 31 903 30 146 29 592 27 263 21 936
+19 51 592 43 745 38 199 33 087 31 297 30 743 28 349 22 782
 (2) Den Vertragslehrern des Entlohnungsschemas I L gebühren Dienstzulagen und die Erzieherzulage im Ausmaß der um 5 vH erhöhten Dienstzulagen bzw. Erzieherzulage, auf die die vergleichbaren Lehrer, die im öffentlich-rechtlichen Dienstverhältnis stehen, nach den §§ 57 bis 60a des Gehaltsgesetzes 1956, BGBl. Nr. 54, Anspruch haben. Hiebei ist § 60a Abs. 1 Z 2 und Abs. 5 des Gehaltsgesetzes 1956 mit der Maßgabe anzuwenden, daß die dort angeführte Erziehertätigkeit nicht neben einer unterrichtlichen Verwendung ausgeübt werden muß.
 § 17 bleibt unberührt. Die Dienstzulagen, auf die § 58 Abs. 7, § 59a Abs. 5 Z 2, § 59b oder § 60 Abs. 8 des Gehaltsgesetzes 1956 anzuwenden sind, und die Erzieherzulage bleiben vom § 21 unberührt.
 (3) Vertragslehrer des Entlohnungsschemas I L, die an land- und forstwirtschaftlichen Lehranstalten zwar für eine dauernde Beschäftigung aufgenommen werden, aber nur während eines Teiles des Schuljahres zur Unterrichtserteilung herangezogen werden oder deren Beschäftigungsausmaß sich während des Schuljahres ändert, gebührt während der Zeit der Unterrichtserteilung das Monatsentgelt nach dem tatsächlichen Beschäftigungsausmaß. In den Monaten Juli und August gebührt ein Monatsentgelt in der Höhe von je einem Zehntel der Summe der während der Unterrichtserteilung im betreffenden Schuljahr bezogenen Monatsentgelte und der Haushaltszulage.
@@ -887,28 +887,28 @@ Entlohnungsgruppen des Entlohnungsschemas II L
 
 Jahresentlohnung des Entlohnungsschemas II L
 § 44. Die Jahresentlohnung der Vertragslehrer des Entlohnungsschemas II L beträgt:
---------------+----------------------+-------------------------------
-in der I für Unterrichts- I
-Entlohnungs- I gegenstände der I für jede Jahreswochenstunde
-gruppe I Lehrverpflich- I Schilling
-I tungsgruppe I
---------------+----------------------+-------------------------------
-l pa I 18 228
---------------+----------------------+-------------------------------
-I I I 13 872
-I II I 13 140
-I III I 12 480
-l 1 I IV I 10 860
-I IV a I 11 364
-I IV b I 11 616
-I V I 10 404
---------------+----------------------+-------------------------------
-l 2a 2 I 9 012
-l 2a 1 I 8 388
-l 2b 3 I 7 980
-l 2b 2 I 7 704
-l 2b 1 I 7 296
-l 3 I 6 948
+--------------------------------------------------------------------
+in der für Unterrichts- für jede Jahreswochenstunde
+Entlohungs- gegenstände der Schilling
+gruppe Lehrverpflichtungs-
+gruppe
+--------------------------------------------------------------------
+l pa 18 516
+--------------------------------------------------------------------
+I 14 124
+II 13 368
+III 12 708
+l 1 IV 11 052
+IV a 11 556
+IV b 11 820
+V 10 584
+--------------------------------------------------------------------
+l 2a 2 9 192
+l 2a 1 8 556
+l 2b 3 8 160
+l 2b 2 7 884
+l 2b 1 7 476
+l 3 7 128
 
 ## § 44a
 <!-- {"label":"§ 44a","id":"NOR12104074","since":"1990-01-01","amended_by":"BGBl. Nr. 345/1989"} -->
@@ -1075,17 +1075,17 @@ Anwendung von Bestimmungen des BDG 1979
 
 Monatsentgelt
 § 54. (1) Das Monatsentgelt des vollbeschäftigten Vertragsassistenten beträgt:
----------------------------------+-----------------------------------
-in der Entlohnungsstufe I Schilling
----------------------------------+-----------------------------------
-1 17 881
-2 18 501
-3 19 123
-4 19 820
-5 21 323
-6 22 902
-7 24 483
-8 26 008
+--------------------------------------------------------------------
+in der Entlohnungsstufe Schilling
+--------------------------------------------------------------------
+1 18 231
+2 18 851
+3 19 473
+4 20 170
+5 21 673
+6 23 252
+7 24 833
+8 26 358
 (2) Vertragsassistenten, die zu einer verantwortlichen Mitarbeit bei Pflichtlehrveranstaltungen herangezogen werden, gebührt eine Kollegiengeldabgeltung unter sinngemäßer Anwendung des § 51 Abs. 8 bzw. des § 51a Abs. 2 Z 2 des Gehaltsgesetzes 1956.
 
 ## § 54a
@@ -1173,7 +1173,11 @@ ABSCHNITT V
 ## § 63
 <!-- {"label":"§ 63","id":"NOR12104438","since":"1990-04-01","amended_by":"BGBl. Nr. 180/1990"} -->
 
-§ 63. (1) bis (3) (Anm.: Gegenstandslos)
+§ 63. (1) Das monatliche Sonderentgelt (mit Ausnahme allfälliger Zulagen) jener vollbeschäftigten Vertragsbediensteten, mit denen vor dem 1. April 1990 gemäß § 36 ein Sondervertrag abgeschlossen worden ist, wird ab 1. April 1990 um 350 S erhöht. Das monatliche Sonderentgelt (mit Ausnahme allfälliger Zulagen) jener teilbeschäftigten Vertragsbediensteten, mit denen vor dem 1. April 1990 gemäß § 36 ein Sondervertrag abgeschlossen worden ist, wird ab 1. April 1990 um jenen Hundertsatz des Betrages von 350 S erhöht, der ihrem Beschäftigungsausmaß entspricht.
+(2) Ergeben sich bei Anwendung des Abs. 1 im Endergebnis Restbeträge von 50 g und mehr, so sind diese auf volle Schillingbeträge aufzurunden. Ergeben sich jedoch Restbeträge von weniger als 50 g, so sind diese zu vernachlässigen. Die nach den Abs. 1 erforderlichen Maßnahmen bedürfen nicht der im § 36 vorgesehenen Genehmigung des Bundeskanzlers und des Bundesministers für Finanzen.
+(3) Eine Erhöhung nach Abs. 1 ist jedoch nur dann vorzunehmen, wenn
+- 1. sich diese Erhöhung nicht bereits aus dem Sondervertrag ergibt oder
+- 2. im Sondervertrag die Erhöhung des Sonderentgeltes nicht an andere Anlaßfälle als Bezugserhöhungen oder Teuerungsabgeltungen im öffentlichen Dienst geknüpft ist.
 (4) Sofern es zur Anpassung des Monatsentgeltes und der im § 8a Abs. 1 angeführten Zulagen an geänderte Lebenshaltungskosten notwendig ist, können durch Verordnung der Bundesregierung im Einvernehmen mit dem Hauptausschuß des Nationalrates Teuerungszulagen gewährt werden. Diese Teuerungszulagen sind in Hundertsätzen festzulegen. Sie können für das Monatsentgelt und die einzelnen im § 8a Abs. 1 angeführten Zulagen auch verschieden hoch festgesetzt werden.
 (5) Die Teuerungszulagen teilen das rechtliche Schicksal des Teiles der Bezüge, zu dem sie gewährt werden.
 
