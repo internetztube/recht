@@ -18,7 +18,7 @@ language_status: "official"
 § 1. Zur Herbeiführung eines Lastenausgleiches im Interesse der Familie werden die nach diesem Bundesgesetz vorgesehenen Leistungen gewährt.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR12111634","since":"1996-05-01","amended_by":"BGBl. Nr. 201/1996"} -->
+<!-- {"label":"§ 2","id":"NOR12111635","since":"1996-09-01","amended_by":"BGBl. Nr. 201/1996"} -->
 
 **ABSCHNITT I**
 **Familienbeihilfe**
@@ -89,7 +89,7 @@ Ein Kind gilt bei beiden Elternteilen als haushaltszugehörig, wenn diese einen 
 (5) Kein Anspruch auf Familienbeihilfe besteht für Kinder, für die Anspruch auf eine gleichartige ausländische Beihilfe besteht. Die Gewährung einer Ausgleichszahlung (§ 4 Abs. 2) wird dadurch nicht ausgeschlossen.
 
 ## § 6
-<!-- {"label":"§ 6","id":"NOR12109672","since":"1994-07-01","amended_by":"BGBl. Nr. 314/1994"} -->
+<!-- {"label":"§ 6","id":"NOR12111640","since":"1996-09-01","amended_by":"BGBl. Nr. 201/1996"} -->
 
 § 6. (1) Anspruch auf Familienbeihilfe haben auch minderjährige Vollwaisen, wenn
 - a) sie im Inland einen Wohnsitz oder ihren gewöhnlichen Aufenthalt haben,
@@ -102,8 +102,9 @@ Ein Kind gilt bei beiden Elternteilen als haushaltszugehörig, wenn diese einen 
 - d) wegen einer vor Vollendung des 21. Lebensjahres oder während einer späteren Berufsausbildung, jedoch spätestens vor Vollendung des 27. Lebensjahres, eingetretenen körperlichen oder geistigen Behinderung voraussichtlich dauernd außerstande sind, sich selbst den Unterhalt zu verschaffen, und sich in keiner Anstaltspflege befinden, oder
 - e) das 21. Lebensjahr noch nicht vollendet haben und
   - aa) weder den Präsenzdienst noch den Zivildienst leisten und
-  - bb) bei der regionalen Geschäftsstelle des Arbeitsmarktservice als Arbeitsuchende vorgemerkt sind und weder einen Anspruch auf eine Leistung nach dem Arbeitslosenversicherungsgesetz 1977, BGBl. Nr. 609, haben noch eine Beihilfe zur Deckung des Lebensunterhaltes durch das Arbeitsmarktservice erhalten; das Vorliegen dieser Voraussetzungen ist durch eine Bestätigung des Arbeitsmarktservice nachzuweisen.
-(Anm.: lit. f aufgehoben durch BGBl. Nr. 311/1992)
+  - bb) bei der regionalen Geschäftsstelle des Arbeitsmarktservice als Arbeitsuchende vorgemerkt sind und weder einen Anspruch auf eine Leistung nach dem Arbeitslosenversicherungsgesetz 1977, BGBl. Nr. 609, haben noch eine Beihilfe zur Deckung des Lebensunterhaltes durch das Arbeitsmarktservice erhalten; das Vorliegen dieser Voraussetzungen ist durch eine Bestätigung des Arbeitsmarktservice nachzuweisen,
+(Anm.: lit. f tritt mit 1.10.1996 in Kraft)
+- g) erheblich behindert sind (§ 8 Abs. 5), das 27. Lebensjahr noch nicht vollendet haben und für einen Beruf ausgebildet oder in einem erlernten Beruf in einer Fachschule fortgebildet werden, wenn ihnen durch den Schulbesuch die Ausübung ihres Berufes nicht möglich ist; lit. b, aa und lit. b, bb sind nicht anzuwenden.
 (3) Keinen Anspruch auf Familienbeihilfe nach Abs. 1 oder 2 haben Vollwaisen, die das 18. Lebensjahr vollendet haben und Einkünfte gemäß § 2 Abs. 3 des Einkommensteuergesetzes 1988 in einem 3 500 S monatlich übersteigenden Betrag beziehen. Bei erheblich behinderten Vollwaisen (§ 8 Abs. 5 bis 7) erhöht sich dieser Betrag auf die Höhe des Richtsatzes gemäß § 293 Abs. 1 lit. a, bb im Zusammenhang mit Abs. 2 des Allgemeinen Sozialversicherungsgesetzes, BGBl. Nr. 189/1955. Bei der Ermittlung der Einkünfte der Vollwaise bleiben außer Betracht:
 - a) die durch Gesetz als einkommensteuerfrei erklärten Bezüge,
 - b) Entschädigungen aus einem gesetzlich anerkannten Lehrverhältnis,
@@ -202,24 +203,22 @@ sofern die Tat nicht nach anderen Vorschriften strenger zu ahnden ist. Bei beson
 (2) Die Verjährungsfrist (§ 31 Verwaltungsstrafgesetz 1950) beträgt bei den im Abs. 1 angeführten Verwaltungsübertretungen drei Jahre.
 
 ## § 30a
-<!-- {"label":"§ 30a","id":"NOR12109676","since":"1994-01-01","amended_by":"BGBl. Nr. 511/1994"} -->
+<!-- {"label":"§ 30a","id":"NOR12111648","since":"1996-09-01","amended_by":"BGBl. Nr. 201/1996"} -->
 
 **ABSCHNITT Ia**
 **Schulfahrtbeihilfe und Schülerfreifahrten**
 § 30a. (1) Anspruch auf Schulfahrtbeihilfe haben Personen für Kinder, für die ihnen Familienbeihilfe gewährt oder ausgezahlt (§ 12) wird oder für die sie nur deswegen keinen Anspruch auf Familienbeihilfe haben, weil sie Anspruch auf eine gleichartige ausländische Beihilfe haben (§ 4 Abs. 1), wenn das Kind
 - a) eine öffentliche oder mit dem Öffentlichkeitsrecht ausgestattete Schule im Inland als ordentlicher Schüler besucht oder
 - b) eine gleichartige Schule im grenznahen Gebiet im Ausland als ordentlicher Schüler besucht, die für das Kind günstiger zu erreichen ist als eine inländische Schule, wenn bei Pflichtschulen hiefür die schulbehördliche Bewilligung vorliegt, oder
-- c) eine im Bundesgesetz vom 22. März 1961, BGBl. Nr. 102, betreffend die Regelung des Krankenpflegefachdienstes, der medizinisch-technischen Dienste und der Sanitätshilfsdienste geregelte Schule oder eine Bundeshebammenlehranstalt (Hebammengesetz 1963, BGBl. Nr. 3/1964) besucht und
+- c) eine im Bundesgesetz betreffend die Regelung des Krankenpflegefachdienstes, des medizinisch-technischen Fachdienstes und der Sanitätshilfsdienste, BGBl. Nr. 102/1961, geregelte Schule besucht und
 der kürzeste Weg zwischen der Wohnung im Inland und der Schule in einer Richtung (Schulweg) mindestens 2 km lang ist. Für ein behindertes Kind besteht Anspruch auf Schulfahrtbeihilfe auch dann, wenn der Schulweg weniger als 2 km lang ist und dem Kind die Zurücklegung dieses Weges ohne Benutzung eines Verkehrsmittels nicht zumutbar ist.
 (2) Anspruch auf Schulfahrtbeihilfe haben auch Vollwaisen, denen Familienbeihilfe gewährt wird (§ 6) oder die nur deswegen keinen Anspruch auf Familienbeihilfe haben, weil sie Anspruch auf eine gleichartige ausländische Beihilfe haben (§ 4 Abs. 1), wenn die Vollwaise
 - a) eine öffentliche oder mit dem Öffentlichkeitsrecht ausgestattete Schule im Inland als ordentlicher Schüler besucht oder
 - b) eine gleichartige Schule im grenznahen Gebiet im Ausland als ordentlicher Schüler besucht, die günstiger zu erreichen ist als eine inländische Schule, wenn bei Pflichtschulen hiefür die schulbehördliche Bewilligung vorliegt, oder
-- c) eine im Bundesgesetz vom 22. März 1961, BGBl. Nr. 102, betreffend die Regelung des Krankenpflegefachdienstes, der medizinisch-technischen Dienste und der Sanitätshilfsdienste geregelte Schule oder eine Bundeshebammenlehranstalt (Hebammengesetz 1963, BGBl. Nr. 3/1964) besucht
+- c) eine im Bundesgesetz betreffend die Regelung des Krankenpflegefachdienstes, des medizinisch-technischen Fachdienstes und der Sanitätshilfsdienste, BGBl. Nr. 102/1961, geregelte Schule besucht und
 und der Schulweg mindestens 2 km lang ist. Behinderte Vollwaisen haben auch dann Anspruch auf Schulfahrtbeihilfe, wenn der Schulweg weniger als 2 km lang ist und der behinderten Vollwaise die Zurücklegung dieses Weges ohne Benutzung eines Verkehrsmittels nicht zumutbar ist.
-(3) Unter Schulen im Sinne dieses Abschnittes sind auch Hochschulen und unter Schülern auch Hörer zu verstehen.
-(4) Als eine Schule im Sinne des Abs. 1 lit. a und Abs. 2 lit. a gilt auch eine Schule, die gemäß § 12 des Schulpflichtgesetzes 1985, BGBl. Nr. 76, als zur Erfüllung der Schulpflicht geeignet anerkannt wurde, sowie eine Privatschule, der die Führung einer gesetzlich geregelten Schulartbezeichnung bewilligt wurde (§ 11 des Privatschulgesetzes, BGBl. Nr. 244/1962).
-(5) Als ordentliche Schüler im Sinne dieses Abschnittes gelten auch Schüler, die wegen mangelnder Kenntnis der Unterrichtssprache oder wegen der Zulassung zur Ablegung einer Einstufungsprüfung (§ 3 Abs. 6 des Schulunterrichtsgesetzes 1986, BGBl. Nr. 472) oder wegen der Zulassung zur Ablegung einer Aufnahmsprüfung (§ 29 Abs. 5 des Schulunterrichtsgesetzes) als außerordentliche Schüler geführt werden.
-(6) Für Studierende an öffentlichen oder mit Öffentlichkeitsrecht ausgestatteten Akademien für Sozialarbeit im Inland gilt während der Absolvierung des Langzeitpraktikums als Schulweg der Weg zu jener Einrichtung, an der das Langzeitpraktikum stattfindet.
+(3) Als eine Schule im Sinne des Abs. 1 lit. a und Abs. 2 lit. a gilt auch eine Schule, die gemäß § 12 des Schulpflichtgesetzes 1985, BGBl. Nr. 76, als zur Erfüllung der Schulpflicht geeignet anerkannt wurde, sowie eine Privatschule, der die Führung einer gesetzlich geregelten Schulartbezeichnung bewilligt wurde (§ 11 des Privatschulgesetzes, BGBl. Nr. 244/1962).
+(4) Als ordentliche Schüler im Sinne dieses Abschnittes gelten auch Schüler, die wegen mangelnder Kenntnis der Unterrichtssprache oder wegen der Zulassung zur Ablegung einer Einstufungsprüfung (§ 3 Abs. 6 des Schulunterrichtsgesetzes 1986, BGBl. Nr. 472) oder wegen der Zulassung zur Ablegung einer Aufnahmsprüfung (§ 29 Abs. 5 des Schulunterrichtsgesetzes) als außerordentliche Schüler geführt werden.
 
 ## § 30b
 <!-- {"label":"§ 30b","id":"NOR12110412","since":"1995-09-01","amended_by":"BGBl. Nr. 297/1995"} -->
@@ -228,7 +227,7 @@ und der Schulweg mindestens 2 km lang ist. Behinderte Vollwaisen haben auch dann
 (2) Kein Anspruch auf Schulfahrtbeihilfe besteht für den Besuch von Lehrveranstaltungen, die nur fallweise stattfinden.
 
 ## § 30c
-<!-- {"label":"§ 30c","id":"NOR12110413","since":"1995-09-01","amended_by":"BGBl. Nr. 297/1995"} -->
+<!-- {"label":"§ 30c","id":"NOR12111649","since":"1996-09-01","amended_by":"BGBl. Nr. 201/1996"} -->
 
 § 30c. (1) Die Schulfahrtbeihilfe beträgt, wenn der Schulweg nicht länger als 10 km ist und
 - a) an einem Schultag oder an zwei Schultagen in der Woche zurückgelegt wird, monatlich 60 S,
@@ -238,46 +237,47 @@ und der Schulweg mindestens 2 km lang ist. Behinderte Vollwaisen haben auch dann
 - a) an einem Schultag oder an zwei Schultagen in der Woche zurückgelegt wird, monatlich 90 S,
 - b) an drei oder vier Schultagen in der Woche zurückgelegt wird, monatlich 180 S,
 - c) an mehr als vier Schultagen in der Woche zurückgelegt wird, monatlich 270 S.
-(3) Werden für die Benutzung eines öffentlichen Verkehrsmittels durch den Schüler höhere Kosten als die in den Abs. 1 und 2 vorgesehenen Pauschbeträge nachgewiesen, so richtet sich die monatliche Schulfahrtbeihilfe nach der Höhe der in einem Kalendermonat aufgelaufenen, notwendigen tarifmäßigen Kosten abzüglich eines Selbstbehaltes von 10 vH, maximal 300 S dieser Kosten für jedes Schuljahr. Geleistete Eigenanteile des Schülers für das jeweilige Schuljahr sind auf den Maximalbetrag anzurechnen. Steht ein geeignetes öffentliches Verkehrsmittel nicht zur Verfügung, erhöhen sich die in den Abs. 1 und 2 vorgesehenen Pauschbeträge um 100 vH.
+(3) Werden für die Benutzung eines öffentlichen Verkehrsmittels durch den Schüler höhere Kosten als die in den Abs. 1 und 2 vorgesehenen Pauschbeträge nachgewiesen, so richtet sich die monatliche Schulfahrtbeihilfe nach der Höhe der in einem Kalendermonat aufgelaufenen, notwendigen tarifmäßigen Kosten abzüglich eines Selbstbehaltes von 270 S für jedes Schuljahr, wobei geleistete Eigenanteile des Schülers für das jeweilige Schuljahr auf diesen Selbstbehalt anzurechnen sind. Steht ein geeignetes öffentliches Verkehrsmittel nicht zur Verfügung, erhöhen sich die in den Abs. 1 und 2 vorgesehenen Pauschbeträge um 100 vH.
 (Anm.: Abs. 4 aufgehoben durch BGBl. Nr. 297/1995)
 
 ## § 30d
-<!-- {"label":"§ 30d","id":"NOR12110414","since":"1995-09-01","amended_by":"BGBl. Nr. 297/1995"} -->
+<!-- {"label":"§ 30d","id":"NOR12111650","since":"1996-09-01","amended_by":"BGBl. Nr. 201/1996"} -->
 
 § 30d. (1) Die Schulfahrtbeihilfe wird für ein Kind nur einmal gewährt. Wird die Familienbeihilfe für ein Kind gemäß § 12 einer anderen Person als dem Anspruchsberechtigten ausgezahlt, so ist die Schulfahrtbeihilfe für das Kind der Person zu gewähren, der die Familienbeihilfe ausgezahlt wird.
-(2) Die Schulfahrtbeihilfe wird für jeden Monat gewährt, in dem der Schüler die Schule besucht, in einem Schuljahr (Studienjahr) jedoch höchstens für zehn Monate. Liegen in einem Monat die Voraussetzungen für die Gewährung verschieden hoher Pauschbeträge vor, so ist die Schulfahrtbeihilfe in Höhe des höheren Pauschbetrages zu gewähren.
+(2) Die Schulfahrtbeihilfe wird für jeden Monat gewährt, in dem der Schüler die Schule besucht, in einem Schuljahr jedoch höchstens für zehn Monate. Liegen in einem Monat die Voraussetzungen für die Gewährung verschieden hoher Pauschbeträge vor, so ist die Schulfahrtbeihilfe in Höhe des höheren Pauschbetrages zu gewähren.
 
 ## § 30e
-<!-- {"label":"§ 30e","id":"NOR12110415","since":"1995-09-01","amended_by":"BGBl. Nr. 297/1995"} -->
+<!-- {"label":"§ 30e","id":"NOR12111651","since":"1996-09-01","amended_by":"BGBl. Nr. 201/1996"} -->
 
-§ 30e. (1) Die Schulfahrtbeihilfe ist nur auf Antrag zu gewähren. Der Antrag ist bei dem nach Abs. 2 zuständigen Finanzamt bis 30. Juni des Kalenderjahres einzubringen, das dem Kalenderjahr folgt, in dem das Schuljahr (Studienjahr) endet, für welches die Schulfahrtbeihilfe begehrt wird. § 10 Abs. 5 ist sinngemäß anzuwenden.
+§ 30e. (1) Die Schulfahrtbeihilfe ist nur auf Antrag zu gewähren. Der Antrag ist bei dem nach Abs. 2 zuständigen Finanzamt bis 30. Juni des Kalenderjahres einzubringen, das dem Kalenderjahr folgt, in dem das Schuljahr endet, für welches die Schulfahrtbeihilfe begehrt wird. Auf gesonderten Antrag kann die Schulfahrtbeihilfe nach § 30c Abs. 3 erster Satz für jeweils zwei Monate innerhalb des ersten Monats, frühestens beginnend mit Beginn des Schuljahres, für das die Schulfahrtbeihilfe begehrt wird, ausgezahlt werden. § 10 Abs. 5 ist sinngemäß anzuwenden.
 (2) Zur Entscheidung über einen Antrag auf Gewährung der Schulfahrtbeihilfe ist das Finanzamt zuständig, das für die Gewährung der Familienbeihilfe zuständig ist (§ 13). Insoweit einem Antrag nicht vollinhaltlich stattzugeben ist, ist ein Bescheid zu erlassen.
 (3) Die Schulfahrtbeihilfe ist nur zu gewähren, wenn der Antragsteller eine Bestätigung der Schule vorlegt, aus der die Staatsbürgerschaft des Schülers, der Schulbesuch und der Wohnort des Schülers, von dem aus die Schule besucht wird, hervorgehen.
-(4) Die Schulfahrtbeihilfe wird für ein Schuljahr (Studienjahr) nur einmal, nach Ablauf des Unterrichtsjahres (Sommersemesters) gewährt.
+(4) Die Schulfahrtbeihilfe wird für ein Schuljahr nur einmal, nach Ablauf des Unterrichtsjahres gewährt.
 
 ## § 30f
-<!-- {"label":"§ 30f","id":"NOR12110416","since":"1995-09-01","amended_by":"BGBl. Nr. 297/1995"} -->
+<!-- {"label":"§ 30f","id":"NOR12111652","since":"1996-09-01","amended_by":"BGBl. Nr. 201/1996"} -->
 
-§ 30f. (1) Der Bundesminister für Jugend und Familie ist ermächtigt, mit Verkehrsunternehmen des öffentlichen Verkehrs Verträge abzuschließen, wonach der Bund den Verkehrsunternehmen die im Tarif jeweils vorgesehenen Fahrpreise für die Beförderung der Schüler zur und von der Schule ersetzt, wenn sich die Verkehrsunternehmen verpflichten, einen Fahrausweis zur freien Beförderung der Schüler gegen Nachweis eines geleisteten Eigenanteiles des Schülers am Fahrpreis in Höhe von 10 vH für jedes Schuljahr, maximal 300 S, an den Schüler auszugeben, wobei die nach Abs. 3 vom Schüler geleisteten Eigenanteile für dieses Schuljahr anzurechnen sind. Der vom Bund zu ersetzende Fahrpreis ist nach den weitestgehenden Ermäßigungen zu ermitteln; eine Pauschalierung des Fahrpreisersatzes ist zulässig. Soweit der Fahrpreisersatz nicht der Umsatzsteuer nach dem Umsatzsteuergesetz unterliegt, vermindert er sich um den entsprechenden Betrag.
+§ 30f. (1) Der Bundesminister für Jugend und Familie ist ermächtigt, mit Verkehrsunternehmen des öffentlichen Verkehrs Verträge abzuschließen, wonach der Bund den Verkehrsunternehmen die im Tarif jeweils vorgesehenen Fahrpreise für die Beförderung der Schüler zur und von der Schule ersetzt, wenn sich die Verkehrsunternehmen verpflichten, einen Fahrausweis zur freien Beförderung der Schüler gegen Nachweis eines geleisteten Eigenanteiles des Schülers am Fahrpreis in Höhe von 270 S für jedes Schuljahr an den Schüler auszugeben, wobei der nach Abs. 3 vom Schüler geleistete Eigenanteil für dieses Schuljahr anzurechnen ist. Der vom Bund zu ersetzende Fahrpreis ist nach den weitestgehenden Ermäßigungen zu ermitteln; eine Pauschalierung des Fahrpreisersatzes ist zulässig. Soweit der Fahrpreisersatz nicht der Umsatzsteuer nach dem Umsatzsteuergesetz unterliegt, vermindert er sich um den entsprechenden Betrag.
 (2) Der Fahrpreisersatz darf nur für Fahrten zwischen der Wohnung im Inland und der Schule sowie nur für Schüler geleistet werden, für die eine Schulbestätigung im Sinne des § 30e Abs. 3 beigebracht wird, und für die, sofern sie volljährig sind, Familienbeihilfe bezogen wird. Die Leistung des Fahrpreisersatzes ist bei Schülern, die nicht die österreichische Staatsbürgerschaft besitzen, überdies davon abhängig zu machen, daß eine Bestätigung des Finanzamtes beigebracht wird, wonach für den Schüler Familienbeihilfe bezogen wird. Für die Erlangung der Schülerfreifahrt ist überdies ein Antrag des Erziehungsberechtigten erforderlich, wenn der Schüler minderjährig ist.
 (3) Der Bundesminister für Jugend und Familie ist weiters ermächtigt,
-- a) mit Verkehrsunternehmen, die Schüler im Gelegenheitsverkehr zur und von der Schule befördern, Verträge abzuschließen, wonach der Bund die Kosten für die Schülerbeförderung unter Beachtung des Umsatzsteuergesetzes übernimmt, wenn für die Schülerbeförderung kein geeignetes öffentliches Verkehrsmittel zur Verfügung steht und sich der Erziehungsberechtigte des zu befördernden Schülers dazu verpflichtet, für diese Beförderung einen Pauschalbetrag von 300 S als Eigenanteil für jedes Schuljahr an das jeweilige Verkehrsunternehmen zu leisten, wodurch sich die vom Bund zu leistende Gesamtvergütung entsprechend verringert,
+- a) mit Verkehrsunternehmen, die Schüler im Gelegenheitsverkehr zur und von der Schule befördern, Verträge abzuschließen, wonach der Bund die Kosten für die Schülerbeförderung unter Beachtung des Umsatzsteuergesetzes übernimmt, wenn für die Schülerbeförderung kein geeignetes öffentliches Verkehrsmittel zur Verfügung steht und sich der Erziehungsberechtigte des zu befördernden Schülers dazu verpflichtet, für diese Beförderung einen Pauschalbetrag von 270 S als Eigenanteil für jedes Schuljahr an das jeweilige Verkehrsunternehmen zu leisten, wodurch sich die vom Bund zu leistende Gesamtvergütung entsprechend verringert,
 - b) den Gemeinden oder Schulerhaltern die Kosten, die ihnen für die Schülerbeförderung entstehen, zu ersetzen. Der Kostenersatz darf die Höhe der Kosten nicht übersteigen, die bei Abschluß eines Vertrages gemäß lit. a nach Abzug des vom Erziehungsberechtigten an das Verkehrsunternehmen zu leistenden Eigenanteiles für den Bund entstehen würden.
 (4) Eine Teilnahme des Schülers an einer Schülerfreifahrt nach Abs. 1 und Abs. 3 ist nur auf jenen Strecken zulässig, auf denen der Schüler keine andere Beförderung unentgeltlich in Anspruch nehmen kann. In Verträgen nach den Abs. 1 und 3 lit. a dürfen nur Schüler begünstigt werden, die Schulen im Sinne des § 30a Abs. 1 lit. a bis c besuchen; desgleichen darf ein Kostenersatz nach Abs. 3 lit. b nur für Schüler geleistet werden, die Schulen im Sinne des § 30a Abs. 1 lit. a bis c besuchen. Eine Kostenübernahme nach Abs. 3 ist nur für Fahrten der Schüler zwischen der Wohnung im Inland und der Schule zulässig; für Schüler, die nicht die österreichische Staatsbürgerschaft besitzen, ist eine Kostenübernahme nach Abs. 3 überdies nur zulässig, wenn für den Schüler Familienbeihilfe bezogen wird.
 (5) In Verträgen nach den Abs. 1 und 3 hat sich der Bundesminister für Familie, Jugend und Konsumentenschutz auszubedingen, daß sich die Verkehrsunternehmen zur Rechnungslegung und Auskunfterteilung verpflichten und den Organen des Bundes die Überprüfung der Unterlagen gestatten, auf die sich der Fahrpreis oder Fahrpreisersatz gründet. Der Abschluß eines Vertrages nach Abs. 3 lit. a kann überdies davon abhängig gemacht werden, daß der Schulerhalter die Notwendigkeit der Schülerbeförderung bestätigt und die Namen, die Staatsbürgerschaft und die Anschriften der zu befördernden Schüler sowie das in Frage kommende Verkehrsunternehmen bekannt gibt.
 (6) Der Bundesminister für Familie, Jugend und Konsumentenschutz kann mit der Besorgung der ihm nach den vorstehenden Absätzen obliegenden Geschäfte die Finanzlandesdirektionen beauftragen.
 
 ## § 30g
-<!-- {"label":"§ 30g","id":"NOR12110417","since":"1995-09-01","amended_by":"BGBl. Nr. 297/1995"} -->
+<!-- {"label":"§ 30g","id":"NOR12111653","since":"1996-09-01","amended_by":"BGBl. Nr. 201/1996"} -->
 
-§ 30g. (1) Die im § 30a Abs. 1 lit. a und c genannten Schulen haben die Bestätigungen gemäß § 30e Abs. 3 auszustellen. Sofern diese Bestätigungen zur Erlangung einer Schülerfreifahrt (§ 30f) erforderlich sind, sind hiefür amtlich aufgelegte oder amtlich genehmigte Vordrucke zu verwenden. Diese Bestätigungen dürfen nur für ordentliche Schüler, die zu Beginn des Schuljahres (Studienjahres) das 27. Lebensjahr noch nicht vollendet haben, und für einen Schüler nur in der für die Erlangung der notwendigen Freifahrausweise erforderlichen Anzahl ausgestellt werden. Im Falle eines Langzeitpraktikums (§ 30a Abs. 6) hat die Bestätigung gemäß § 30e Abs. 3 die Akademie für Sozialarbeit auszustellen.
+§ 30g. (1) Die im § 30a Abs. 1 lit. a und c genannten Schulen haben die Bestätigungen gemäß § 30e Abs. 3 auszustellen. Sofern diese Bestätigungen zur Erlangung einer Schülerfreifahrt (§ 30f) erforderlich sind, sind hiefür amtlich aufgelegte oder amtlich genehmigte Vordrucke zu verwenden. Diese Bestätigungen dürfen nur für ordentliche Schüler, die zu Beginn des Schuljahres das 26. Lebensjahr noch nicht vollendet haben, und für einen Schüler nur in der für die Erlangung der notwendigen Freifahrausweise erforderlichen Anzahl ausgestellt werden.
 (2) Die amtlich aufgelegten Vordrucke für die Bestätigungen (Abs. 1) sind zu Lasten des Ausgleichsfonds für Familienbeihilfen, Sektion B, (§ 39) vom Bundesministerium für Jugend und Familie aufzulegen und den Schulen zur Verfügung zu stellen.
+(3) Insoweit dem Bund für die Anschaffung der Erlagscheine für den Selbstbehalt sowie für Vordrucke und Geldverkehrsspesen Kosten entstehen, sind diese aus Mitteln des Ausgleichsfonds für Familienbeihilfen, Sektion B, zu tragen.
 
 ## § 30h
-<!-- {"label":"§ 30h","id":"NOR12109680","since":"1994-01-01","amended_by":"BGBl. Nr. 511/1994"} -->
+<!-- {"label":"§ 30h","id":"NOR12111654","since":"1996-09-01","amended_by":"BGBl. Nr. 201/1996"} -->
 
 § 30h. (1) Zu Unrecht bezogene Schulfahrtbeihilfe ist zurückzuzahlen.
-(2) Der Schüler hat den von der Republik Österreich für eine Schülerfreifahrt geleisteten Fahrpreis (§ 30f Abs. 1 und 2) zu ersetzen, wenn er die Schülerfreifahrt durch unwahre Angaben erlangt hat oder weiter in Anspruch genommen hat, obwohl die Voraussetzungen weggefallen sind. Für diese Ersatzpflicht des Schülers haftet der Erziehungsberechtigte, wenn der Schüler noch minderjährig ist. Über die Verpflichtung zum Ersatz entscheidet die nach dem Wohnsitz oder gewöhnlichen Aufenthalt des Schülers zuständige Finanzlandesdirektion, gegen deren Entscheidung die Berufung an das Bundesministerium für Familie, Jugend und Konsumentenschutz zulässig ist. Die Bestimmungen der Bundesabgabenordnung sind sinngemäß anzuwenden.
+(2) Der Schüler hat den von der Republik Österreich für eine Schülerfreifahrt geleisteten Fahrpreis (§ 30f Abs. 1 und 2) zu ersetzen, wenn er die Schülerfreifahrt durch unwahre Angaben erlangt hat oder weiter in Anspruch genommen hat, obwohl die Voraussetzungen weggefallen sind. Für diese Ersatzpflicht des Schülers haftet der Erziehungsberechtigte, wenn der Schüler noch minderjährig ist. Über die Verpflichtung zum Ersatz entscheidet die nach dem Wohnsitz oder gewöhnlichen Aufenthalt des Schülers zuständige Finanzlandesdirektion, wobei von der Festsetzung eines Ersatzes ganz oder teilweise Abstand genommen werden kann, wenn der Ersatz im Einzelfall den Betrag von 1 000 S nicht übersteigt. Gegen die Entscheidung der Finanzlandesdirektion ist die Berufung an das Bundesministerium für Jugend und Familie zulässig. Die Bestimmungen der Bundesabgabenordnung sind sinngemäß anzuwenden.
 (3) Die Oberbehörden sind ermächtigt, in Ausübung des Aufsichtsrechtes die nachgeordneten Abgabenbehörden anzuweisen, von der Rückforderung der zu Unrecht bezogenen Schulfahrtbeihilfe (Abs. 1) sowie vom Ersatz des für eine Schülerfreifahrt geleisteten Fahrpreises (Abs. 2) abzusehen, wenn die Rückforderung bzw. die Geltendmachung des Ersatzanspruches unbillig wäre.
 (4) Wer vorsätzlich oder grob fahrlässig Schulfahrtbeihilfe zu Unrecht bezieht oder durch unwahre Angaben einen Schülerfreifahrausweis zu Unrecht erlangt, begeht, sofern die Tat nicht nach anderen Rechtsvorschriften strenger zu ahnden ist, eine Verwaltungsübertretung und ist hiefür mit einer Geldstrafe bis zu 5000 S zu bestrafen. Der Versuch ist strafbar. Die Verjährungsfrist (§ 31 des Verwaltungsstrafgesetzes 1950) beträgt zwei Jahre.
 
@@ -288,21 +288,22 @@ und der Schulweg mindestens 2 km lang ist. Behinderte Vollwaisen haben auch dann
 (2) Die zur Durchführung von Verfahren nach den Bestimmungen dieses Abschnittes erforderlichen Schriften sowie die Schulbestätigungen gemäß § 30e Abs. 3 sind von den Stempelgebühren befreit.
 
 ## § 30j
-<!-- {"label":"§ 30j","id":"NOR12110418","since":"1995-09-01","amended_by":"BGBl. Nr. 297/1995"} -->
+<!-- {"label":"§ 30j","id":"NOR12111655","since":"1996-09-01","amended_by":"BGBl. Nr. 201/1996"} -->
 
 **Abschnitt Ib**
 **Freifahrten und Fahrtenbeihilfe für Lehrlinge**
 § 30j. (1) Der Bundesminister für Jugend und Familie ist ermächtigt, mit Verkehrsunternehmen des öffentlichen Verkehrs Verträge abzuschließen, wonach der Bund den Verkehrsunternehmen die im Tarif jeweils vorgesehenen Fahrpreise für die Beförderung der Lehrlinge zwischen der Wohnung und der betrieblichen Ausbildungsstätte ersetzt, wenn sich die Verkehrsunternehmen zur freien Beförderung der Lehrlinge unter der Voraussetzung verpflichten, daß
 - a) die am 1. Mai 1992 geltenden Lehrlingstarife prozentuell nur in dem Verhältnis geändert werden, wie der Preis für den Einzelfahrschein geändert wird, höchstens jedoch im Ausmaß der prozentuellen Fahrpreisänderung für die Schülerzeitkarte, und
-- b) ein Fahrausweis zur freien Beförderung des Lehrlings gegen Nachweis eines geleisteten Eigenanteiles des Lehrlings am Fahrpreis in Höhe von 10 vH für jedes Lehrjahr, maximal 300 S, an den Lehrling ausgegeben wird.
+- b) ein Fahrausweis zur freien Beförderung des Lehrlings gegen Nachweis eines geleisteten Eigenanteiles des Lehrlings am Fahrpreis in Höhe von 270 S für jedes Lehrjahr an den Lehrling ausgegeben wird.
 Der vom Bund zu ersetzende Fahrpreis ist nach den weitestgehenden Ermäßigungen zu ermitteln; eine Pauschalierung des Fahrpreisersatzes ist zulässig. Soweit der Fahrpreisersatz nicht der Umsatzsteuer nach dem Umsatzsteuergesetz unterliegt, vermindert er sich um den entsprechenden Betrag.
 (2) Der Fahrpreisersatz darf nur für Lehrlinge in einem gesetzlich anerkannten Lehrverhältnis geleistet werden, die eine betriebliche Ausbildungsstätte im Bundesgebiet oder im grenznahen Gebiet im Ausland besuchen und für die Familienbeihilfe bezogen wird. Die Leistung des Fahrpreisersatzes ist bei Lehrlingen, die nicht die österreichische Staatsbürgerschaft besitzen, überdies davon abhängig zu machen, daß eine Bestätigung des Finanzamtes beigebracht wird, wonach für den Lehrling Familienbeihilfe bezogen wird.
 
 ## § 30k
-<!-- {"label":"§ 30k","id":"NOR12110419","since":"1995-09-01","amended_by":"BGBl. Nr. 297/1995"} -->
+<!-- {"label":"§ 30k","id":"NOR12111656","since":"1996-09-01","amended_by":"BGBl. Nr. 201/1996"} -->
 
-§ 30k. (1) Zur Erlangung der Freifahrt des Lehrlings zwischen der Wohnung und der betrieblichen Ausbildungsstätte ist der hiefür aufgelegte amtliche Vordruck zu verwenden. Darin ist das Lehrverhältnis, der Besuch der Ausbildungsstätte und die Zeitdauer vom Arbeitgeber zu bestätigen. Diese Bestätigung darf nur in der für die Erlangung der notwendigen Fahrausweise erforderlichen Anzahl ausgestellt werden. Die Inanspruchnahme der Lehrlingsfreifahrt ist nur für den Weg zwischen der Wohnung im Inland und der betrieblichen Ausbildungsstätte und darüber hinaus nur für jene Zeiträume zulässig, in denen für den Lehrling ein Anspruch auf Familienbeihilfe besteht, längstens jedoch bis zum Ablauf des Monats, in dem der Lehrling das 27. Lebensjahr vollendet hat.
+§ 30k. (1) Zur Erlangung der Freifahrt des Lehrlings zwischen der Wohnung und der betrieblichen Ausbildungsstätte ist der hiefür aufgelegte amtliche Vordruck zu verwenden. Darin ist das Lehrverhältnis, der Besuch der Ausbildungsstätte und die Zeitdauer vom Arbeitgeber zu bestätigen. Diese Bestätigung darf nur in der für die Erlangung der notwendigen Fahrausweise erforderlichen Anzahl ausgestellt werden. Die Inanspruchnahme der Lehrlingsfreifahrt ist nur für den Weg zwischen der Wohnung im Inland und der betrieblichen Ausbildungsstätte und darüber hinaus nur für jene Zeiträume zulässig, in denen für den Lehrling ein Anspruch auf Familienbeihilfe besteht, längstens jedoch bis zum Ablauf des Monats, in dem der Lehrling das 26. Lebensjahr vollendet hat.
 (2) Die Vordrucke für die Bestätigungen (Abs. 1) sind zu Lasten des Ausgleichsfonds für Familienbeihilfen, Sektion B (§ 39), vom Bundesministerium für Umwelt, Jugend und Familie aufzulegen und den Arbeitgebern nach Bedarf zur Verfügung zu stellen.
+(3) Insoweit dem Bund für die Anschaffung der Erlagscheine für den Selbstbehalt sowie für Vordrucke und Geldverkehrsspesen Kosten entstehen, sind diese aus Mitteln des Ausgleichsfonds für Familienbeihilfen, Sektion B, zu tragen.
 
 ## § 30l
 <!-- {"label":"§ 30l","id":"NOR12095407","since":"1992-09-01","amended_by":"BGBl. Nr. 311/1992"} -->
@@ -527,11 +528,6 @@ bezieht.
 <!-- {"label":"§ 39c","id":"NOR12095436","since":"1990-01-01"} -->
 
 § 39c. Aus Mitteln des Ausgleichsfonds für Familienbeihilfen ist den Unternehmen, die Haupt- und Nebenbahnen (§ 4 des Eisenbahngesetzes 1957, BGBl. Nr. 60) betreiben, der Einnahmenausfall aus der Durchführung der Schülerfreifahrten mit solchen Bahnen in Höhe des Differenzbetrages zwischen dem Fahrpreisersatz gemäß § 30f Abs. 1 und 50 vH des gewöhnlichen Fahrpreises (Regeltarif) zu vergüten. § 30f Abs. 1 letzter Satz gilt sinngemäß. Der Betrag ist unter Annahme von monatlich 60 Fahrten pro Schüler zu pauschalieren.
-
-## § 39d
-<!-- {"label":"§ 39d","id":"NOR12095437","since":"1990-07-14"} -->
-
-§ 39d. Aus Mitteln des Ausgleichsfonds für Familienbeihilfen wird für Kinder von Asylwerbern, die sich in Bundesbetreuung befinden und ein Ansuchen um Anerkennung als Flüchtling im Sinne der Genfer Flüchtlingskonvention gestellt haben, der notwendige Aufwand für die Beförderung dieser Schüler zu und von einer Schule im Sinne des § 30a getragen.
 
 ## § 39e
 <!-- {"label":"§ 39e","id":"NOR12095438","since":"1991-07-11","amended_by":"BGBl. Nr. 367/1991"} -->
@@ -761,7 +757,7 @@ im Ausmaß von 125 v. H. der Beitragsgrundlage zu entrichten. Die Beitragsgrundl
 (6) § 39c tritt mit 31. Dezember 1997 mit der Maßgabe außer Kraft, daß Ansprüche auf Vergütung von Einnahmenausfällen, die bis 31. Dezember 1997 entstanden sind, bis 30. April 1998 geltend gemacht werden können. Die Unterlagen, die zur Errechnung des Einnahmenausfalles erforderlich sind, sind bis zur Entlastung durch die Republik Österreich, längstens jedoch bis 31. Dezember 2003 aufzubewahren.
 
 ## § 51
-<!-- {"label":"§ 51","id":"NOR12112145","since":"1996-08-21","amended_by":"BGBl. Nr. 433/1996"} -->
+<!-- {"label":"§ 51","id":"NOR12112146","since":"1996-09-01","amended_by":"BGBl. Nr. 433/1996"} -->
 
 § 51. (1) Der Bundesminister für Familie, Jugend und Konsumentenschutz ist in Angelegenheiten des Familienlastenausgleiches auch Abgabenbehörde im Sinne des § 49 Abs. 1 der Bundesabgabenordnung, BGBl. Nr. 194/1961. Bei der sich hieraus ergebenden Anwendung der Bundesabgabenordnung stehen dem Bundesminister für Familie, Jugend und Konsumentenschutz die dem Bundesminister für Finanzen nach der Bundesabgabenordnung obliegenden Befugnisse zu.
 (2) Mit der Vollziehung dieses Bundesgesetzes sind betraut:
