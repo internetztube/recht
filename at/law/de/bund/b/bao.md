@@ -203,12 +203,12 @@ angegebene Zeitpunkt.
 - 4. die Wahl(Pflege)eltern und die Wahl(Pflege)kinder.
 
 ## § 26
-<!-- {"label":"§ 26","id":"NOR12043797","since":"1962-01-01"} -->
+<!-- {"label":"§ 26","id":"NOR12043723","since":"1988-07-30","amended_by":"BGBl. Nr. 412/1988"} -->
 
-6. Wohnsitz, Aufenthalt, Sitz.
-§26. (1) Einen Wohnsitz im Sinn der Abgabenvorschriften hat jemand dort, wo er eine Wohnung innehat unter Umständen, die darauf schließen lassen, daß er die Wohnung beibehalten und benutzen wird.
+**6. Wohnsitz, Aufenthalt, Sitz.**
+§ 26. (1) Einen Wohnsitz im Sinn der Abgabenvorschriften hat jemand dort, wo er eine Wohnung innehat unter Umständen, die darauf schließen lassen, daß er die Wohnung beibehalten und benutzen wird.
 (2) Den gewöhnlichen Aufenthalt im Sinn der Abgabenvorschriften hat jemand dort, wo er sich unter Umständen aufhält, die erkennen lassen, daß er an diesem Ort oder in diesem Land nicht nur vorübergehend verweilt. Wenn Abgabenvorschriften die unbeschränkte Abgabepflicht an den gewöhnlichen Aufenthalt knüpfen, tritt diese jedoch stets dann ein, wenn der Aufenthalt im Inland länger als sechs Monate dauert. In diesem Fall erstreckt sich die Abgabepflicht auch auf die ersten sechs Monate. Das Bundesministerium für Finanzen ist ermächtigt, von der Anwendung dieser Bestimmung bei Personen abzusehen, deren Aufenthalt im Inland nicht mehr als ein Jahr beträgt, wenn diese im Inland weder ein Gewerbe betreiben noch einen anderen Beruf ausüben.
-(3) In einem Dienstverhältnis zu einer Gebietskörperschaft stehende österreichische Staatsbürger, die ihren Dienstort im Ausland haben (Auslandsbeamte), werden wie Personen behandelt, die ihren gewöhnlichen Aufenthalt am Ort der die Dienstbezüge anweisenden Stelle haben. Das gleiche gilt für deren Ehegatten, sofern die Eheleute in dauernder Haushaltsgemeinschaft leben, und für deren minderjährige Kinder, die zu ihrem Haushalt gehören.
+(3) In einem Dienstverhältnis zu einer Körperschaft des öffentlichen Rechtes stehende österreichische Staatsbürger, die ihren Dienstort im Ausland haben (Auslandsbeamte), werden wie Personen behandelt, die ihren gewöhnlichen Aufenthalt am Ort der die Dienstbezüge anweisenden Stelle haben. Das gleiche gilt für deren Ehegatten, sofern die Eheleute in dauernder Haushaltsgemeinschaft leben, und für deren minderjährige Kinder, die zu ihrem Haushalt gehören.
 
 ## § 27
 <!-- {"label":"§ 27","id":"NOR12043798","since":"1962-01-01"} -->
@@ -422,16 +422,13 @@ A. Abgabenbehörden.
 (2) Für die einheitlichen und gesonderten Feststellungen der Einkünfte aus Vermietung und Verpachtung unbeweglichen Vermögens (§188 Abs.1 lit.d) ist das Lagefinanzamt (§53 Abs.1 lit.a) örtlich zuständig.
 
 ## § 55
-<!-- {"label":"§ 55","id":"NOR12043828","since":"1980-04-19","amended_by":"BGBl. Nr. 151/1980"} -->
+<!-- {"label":"§ 55","id":"NOR12043724","since":"1988-07-30","amended_by":"BGBl. Nr. 412/1988"} -->
 
 §55. (1) Für die Erhebung der Abgaben vom Einkommen und Vermögen natürlicher Personen, die im Inland einen Wohnsitz oder ihren gewöhnlichen Aufenthalt haben (unbeschränkt Steuerpflichtige), ist unbeschadet der Bestimmungen der §§57 und 59 das Wohnsitzfinanzamt (Abs.2) örtlich zuständig, soweit nicht nach Abs.3, 4, 5 oder 6 ein anderes Finanzamt zuständig ist.
 (2) Wohnsitzfinanzamt ist jenes Finanzamt, in dessen Bereich der Abgabepflichtige einen Wohnsitz oder in Ermangelung eines Wohnsitzes seinen gewöhnlichen Aufenthalt (§26) hat. Bei mehrfachem Wohnsitz im Bereich verschiedener Finanzämter gilt als Wohnsitzfinanzamt jenes, in dessen Bereich sich der Abgabepflichtige vorwiegend aufhält.
-(3) Hat eine natürliche Person in einer Gemeinde, die sich über die Amtsbereiche mehrerer Finanzämter erstreckt, einen Wohnsitz oder ihren gewöhnlichen Aufenthalt und unterhält sie in dieser Gemeinde, jedoch außerhalb des Bereiches des Wohnsitzfinanzamtes als Einzelunternehmer lediglich einen einzigen Betrieb (Land- und Forstwirtschaft oder Gewerbebetrieb oder selbständige Arbeit), so ist für die Erhebung der Abgaben vom Einkommen und Vermögen örtlich zuständig:
-- a) bei Einkünften aus Land- und Forstwirtschaft das Lagefinanzamt (§53 Abs.1 lit.a);
-- b) bei Einkünften aus Gewerbebetrieb das Betriebsfinanzamt (§53 Abs.1 lit.b);
-- c) bei Einkünften aus selbständiger Arbeit das Finanzamt, von dessen Bereich aus die Berufstätigkeit vorwiegend ausgeübt wird.
-Dies gilt auch dann, wenn der Abgabepflichtige zugleich noch als Mitunternehmer an einer oder an mehreren Personenvereinigungen ohne eigene Rechtspersönlichkeit beteiligt ist.
-(4) Hat eine natürliche Person in einer Gemeinde, die sich über die Amtsbereiche mehrerer Finanzämter erstreckt, einen Wohnsitz oder ihren gewöhnlichen Aufenthalt und ist sie als Mitunternehmer nur an einer einzigen Personenvereinigung ohne eigene Rechtspersönlichkeit beteiligt, die in der Wohnsitzgemeinde, jedoch außerhalb des Bereiches des Wohnsitzfinanzamtes ihre Geschäftsleitung hat, so ist das für die Feststellung der gemeinschaftlichen Einkünfte der Personenvereinigung zuständige Finanzamt (§54 Abs.1) auch für die Erhebung der Abgaben vom Einkommen und Vermögen der natürlichen Person zuständig.
+(3) Unterhält eine natürliche Person in einer Gemeinde, die sich über die Amtsbereiche mehrerer Finanzämter, darunter auch den des Wohnsitzfinanzamtes der natürlichen Person, erstreckt, außerhalb des Bereiches des Wohnsitzfinanzamtes als Einzelunternehmer nur einen Betrieb (Land- und Forstwirtschaft oder Gewerbebetrieb oder selbständige Arbeit), so ist, falls ansonsten eine gesonderte Feststellung gemäß §187 vorzunehmen wäre, für die Erhebung der Abgaben vom Einkommen und Vermögen der natürlichen Person jenes Finanzamt örtlich zuständig, das nach §54 Abs.1 eine solche gesonderte Feststellung vorzunehmen hätte.
+Dies gilt auch dann, wenn der Abgabepflichtige zugleich als Mitunternehmer an einer oder mehreren Personenvereinigungen ohne eigene Rechtspersönlichkeit beteiligt ist.
+(4) Ist eine natürliche Person als Mitunternehmer nur an einer Personenvereinigung ohne eigene Rechtspersönlichkeit beteiligt und hat diese ihre Geschäftsleitung in einer Gemeinde, die sich über die Amtsbereiche mehrerer Finanzämter, darunter auch den des Wohnsitzfinanzamtes der natürlichen Person, erstreckt, so ist das für die Feststellung der gemeinschaftlichen Einkünfte der Personenvereinigung zuständige Finanzamt (§54 Abs.1) auch für die Erhebung der Abgaben vom Einkommen und Vermögen der natürlichen Person zuständig.
 (5) Die Zuständigkeitsbestimmungen der Abs.3 und 4 gelten für die Erhebung der Vermögensteuer von zusammen zu veranlagenden Personen auch dann, wenn nur eine dieser Personen einen Betrieb unterhält oder wenn nur eine der zusammen zu veranlagenden Personen als Mitunternehmer an einer Personenvereinigung ohne eigene Rechtspersönlichkeit beteiligt ist, ohne daß eine andere der zusammen zu veranlagenden Personen einen Betrieb unterhält.
 (6) Wäre auf Grund der vorstehenden Bestimmungen für die Erhebung der Vermögensteuer von zusammen zu veranlagenden Personen nicht bloß ein Finanzamt örtlich zuständig, so ist von diesen mehreren Finanzämtern jenes zuständig, das erstmals vom Vorhandensein steuerpflichtigen Vermögens Kenntnis erlangt hat.
 
@@ -441,13 +438,12 @@ Dies gilt auch dann, wenn der Abgabepflichtige zugleich noch als Mitunternehmer 
 §56. Für die Erhebung der Abgaben vom Einkommen und Vermögen natürlicher Personen, die im Inland weder einen Wohnsitz noch ihren gewöhnlichen Aufenthalt (§26) haben (beschränkt Steuerpflichtige), ist das Finanzamt örtlich zuständig, in dessen Bereich sich Vermögen des Abgabepflichtigen befindet; trifft dies für mehrere Finanzämter zu, so ist das Finanzamt zuständig, in dessen Bereich sich der wertvollste Teil des Vermögens befindet. Hat der Abgabepflichtige im Inland kein Vermögen, so ist das Finanzamt örtlich zuständig, in dessen Bereich die gewerbliche oder berufliche Tätigkeit im Inland vorwiegend ausgeübt oder verwertet wird oder worden ist. Für den Steuerabzug gelten die Zuständigkeitsbestimmungen der §§57 und 59.
 
 ## § 57
-<!-- {"label":"§ 57","id":"NOR12043830","since":"1980-04-19","amended_by":"BGBl. Nr. 151/1980"} -->
+<!-- {"label":"§ 57","id":"NOR12043725","since":"1988-07-30","amended_by":"BGBl. Nr. 412/1988"} -->
 
-§57. (1) In Angelegenheiten des Steuerabzuges vom Arbeitslohn ist das Wohnsitzfinanzamt des Arbeitnehmers für die nicht den Gemeindebehörden obliegenden Eintragungen in die Lohnsteuerkarten und für die Durchführung des Jahresausgleiches zuständig, soweit diese nicht dem Arbeitgeber übertragen ist. Für alle übrigen den Steuerabzug vom Arbeitslohn betreffenden abgabenbehördlichen Amtshandlungen ist das Finanzamt der Betriebsstätte im Sinn der Vorschriften über den Steuerabzug vom Arbeitslohn örtlich zuständig. Die Bestimmungen des Einkommensteuerrechtes, die den Gemeinden bestimmte, mit dem Steuerabzug vom Arbeitslohn zusammenhängende Aufgaben übertragen, bleiben unberührt.
+§57. (1) In Angelegenheiten des Steuerabzuges vom Arbeitslohn ist das Wohnsitzfinanzamt des Arbeitnehmers für die nicht den Gemeinden obliegenden Eintragungen in die Lohnsteuerkarten und für die Durchführung des Jahresausgleiches örtlich zuständig, soweit diese nicht dem Arbeitgeber übertragen ist. Die Zuständigkeit für die Erlassung von Freibetragsbescheiden und damit zusammenhängender Mitteilungen zur Vorlage beim Arbeitgeber richtet sich nach §55 Abs.1 bis 4. Für alle übrigen den Steuerabzug vom Arbeitslohn betreffenden abgabenbehördlichen Amtshandlungen ist das Finanzamt der Betriebsstätte im Sinne der Vorschriften über den Steuerabzug vom Arbeitslohn örtlich zuständig.
 (2) In Angelegenheiten der Beiträge der Dienstgeber zu dem nach den Vorschriften über den Familienlastenausgleich bestehenden Ausgleichsfonds ist das Finanzamt der Betriebsstätte (Abs.1) örtlich zuständig.
 (3) Hinsichtlich der im §26 Abs.3 genannten Personen, die im Inland keinen Wohnsitz haben, ist das für den Auslandsbeamten zuständige Finanzamt der Betriebsstätte (Abs.1) für die Amtshandlungen örtlich zuständig, die ansonsten nach Abs.1 dem Wohnsitzfinanzamt obliegen würden.
-(4) Ist in Angelegenheiten, für die nach Abs.1 das Wohnsitzfinanzamt zuständig ist, die örtliche Zuständigkeit übergegangen (§73 erster Satz), so können Anbringen auf Einleitung eines Verfahrens außer beim örtlich zuständigen Finanzamt auch noch bei jenem Finanzamt, das selbst oder als dessen Hilfsstelle eine Gemeinde die Lohnsteuerkarte für den Zeitraum, auf den sich das Anbringen bezieht, ausgeschrieben hat, eingebracht werden; dies gilt sinngemäß für die Einbringung von Anträgen an Gemeinden als Hilfsstellen des Finanzamtes im Lohnsteuerverfahren. Die Bestimmungen über die Einbringung von Berufungen (§249 Abs.1), Anträgen auf Wiederaufnahme des Verfahrens (§303 Abs.2 und 3) oder Anträgen auf Wiedereinsetzung in den vorigen Stand (§308 Abs.3 und 4) bleiben unberührt.
-(5) Bei mehrfachem Wohnsitz im Bereich verschiedener Finanzämter können Anbringen der im Abs.4 erster Satz genannten Art bei jedem Finanzamt, in dessen Bereich sich ein Wohnsitz befindet, eingebracht werden.
+(4) In Angelegenheiten des Abs.1 erster und zweiter Satz können Anbringen auf Einleitung eines Verfahrens auch bei jenem Finanzamt, das selbst oder als dessen Hilfsstelle eine Gemeinde die Lohnsteuerkarte für den Zeitraum, auf den sich das Anbringen bezieht, ausgeschrieben hat, sowie bei jedem Finanzamt, in dessen Bereich sich ein Wohnsitz des Abgabepflichtigen befindet, eingebracht werden.
 
 ## § 58
 <!-- {"label":"§ 58","id":"NOR12043831","since":"1962-01-01"} -->
@@ -1373,12 +1369,12 @@ Die Anfertigung und Aufbewahrung einer Durchschrift (Zweitschrift) kann bei fort
 (3) Mit der Feststellung des Einheitswertes sind Feststellungen über die Art des Gegenstandes der Feststellung und darüber zu verbinden, wem dieser zuzurechnen ist (§24). Sind an dem Gegenstand mehrere Personen beteiligt, so ist auch eine Feststellung darüber zu treffen, wie der festgestellte Betrag sich auf die einzelnen Beteiligten verteilt.
 
 ## § 187
-<!-- {"label":"§ 187","id":"NOR12043961","since":"1962-01-01"} -->
+<!-- {"label":"§ 187","id":"NOR12043726","since":"1988-07-30"} -->
 
-§187. Gesondert festgestellt werden die Einkünfte
-- 1. aus Land- und Forstwirtschaft, wenn das Lagefinanzamt (§53 Abs.1 lit.a),
-- 2. aus Gewerbebetrieb, wenn das Betriebsfinanzamt (§53 Abs.1 lit.b),
-- 3. aus selbständiger Arbeit, wenn das Finanzamt, in dessen Bereich die Berufstätigkeit vorwiegend ausgeübt wird,
+§ 187. Gesondert festgestellt werden die Einkünfte
+- 1. aus Land- und Forstwirtschaft, wenn das Lagefinanzamt (§ 53 Abs. 1 lit. a),
+- 2. aus Gewerbebetrieb, wenn das Betriebsfinanzamt (§ 53 Abs. 1 lit. b),
+- 3. aus selbständiger Arbeit, wenn das Finanzamt, in dessen Bereich der Unternehmer eine feste örtliche Anlage innehat, von der aus er die Berufstätigkeit vorwiegend ausübt,
 nicht auch für die Erhebung der Abgaben vom Einkommen und Vermögen des Unternehmers zuständig ist.
 
 ## § 188
@@ -1512,12 +1508,12 @@ C. Steuermeßbeträge.
 (3) Obliegt einem abgabenrechtlich Haftungspflichtigen die Selbstberechnung und Abfuhr einbehaltener Steuerabzugsbeträge (§202), gilt Abs.1 sinngemäß für die Endsumme des abzuführenden Betrages.
 
 ## § 206
-<!-- {"label":"§ 206","id":"NOR12043980","since":"1980-04-19","amended_by":"BGBl. Nr. 151/1980"} -->
+<!-- {"label":"§ 206","id":"NOR12043727","since":"1988-07-30","amended_by":"BGBl. Nr. 412/1988"} -->
 
 §206. Die Oberbehörden sind ermächtigt, in Ausübung des Aufsichtsrechtes die nachgeordneten Abgabenbehörden anzuweisen, von der Festsetzung bestimmter Abgaben ganz oder teilweise Abstand zu nehmen,
 - a) soweit Abgabepflichtige von den Folgen eines durch höhere Gewalt ausgelösten Notstandes betroffen wurden;
 - b) wenn im Einzelfall auf Grund der der Abgabenbehörde zur Verfügung stehenden Unterlagen und der durchgeführten Erhebungen mit Bestimmtheit anzunehmen ist, daß der Abgabenanspruch nicht durchsetzbar sein wird;
-- c) wenn in einer Mehrheit von gleichgelagerten Fällen der behördliche Verwaltungsaufwand außer Verhältnis zur Höhe der festzusetzenden Abgabe steht und die Abgabe im Einzelfall den Betrag von 50S nicht übersteigt.
+- c) wenn in einer Mehrheit von gleichgelagerten Fällen der behördliche Verwaltungsaufwand außer Verhältnis zur Höhe der festzusetzenden Abgabe steht und die Abgabe im Einzelfall den Betrag von 100S nicht übersteigt.
 
 ## § 207
 <!-- {"label":"§ 207","id":"NOR12043981","since":"1980-04-19","amended_by":"BGBl. Nr. 151/1980"} -->
@@ -1585,11 +1581,12 @@ A. Fälligkeit, Entrichtung und Nebengebühren im Einhebungsverfahren.
 (4) Die Entrichtung von Abgaben durch Hingabe von Wechseln ist unzulässig.
 
 ## § 212
-<!-- {"label":"§ 212","id":"NOR12043706","since":"1987-07-18","amended_by":"BGBl. Nr. 312/1987"} -->
+<!-- {"label":"§ 212","id":"NOR12043728","since":"1988-07-30","amended_by":"BGBl. Nr. 412/1988"} -->
 
 §212. (1) Auf Ansuchen des Abgabepflichtigen kann die Abgabenbehörde für Abgaben, hinsichtlich derer ihm gegenüber auf Grund eines Rückstandsausweises (§229) Einbringungsmaßnahmen für den Fall des bereits erfolgten oder späteren Eintrittes aller Voraussetzungen hiezu in Betracht kommen, den Zeitpunkt der Entrichtung der Abgaben hinausschieben (Stundung) oder die Entrichtung in Raten bewilligen, wenn die sofortige oder die sofortige volle Entrichtung der Abgaben für den Abgabepflichtigen mit erheblichen Härten verbunden wäre und die Einbringlichkeit der Abgaben durch den Aufschub nicht gefährdet wird. Eine vom Ansuchen abweichende Bewilligung von Zahlungserleichterungen kann sich auch auf Abgaben, deren Gebarung mit jener der den Gegenstand des Ansuchens bildenden Abgaben zusammengefaßt verbucht wird (§213), erstrecken.
-(2) Soweit Abgabenschuldigkeiten, für die infolge einer gemäß Abs.1 erteilten Bewilligung von Zahlungserleichterungen ein Zahlungsaufschub eintritt, den Betrag von insgesamt 50.000S übersteigen, sind Stundungszinsen in Höhe von 4% über dem im Zeitraum des Zahlungsaufschubes jeweils geltenden Zinsfuß für Eskontierungen der Oesterreichischen Nationalbank pro Jahr zu entrichten. Im Fall eines Terminverlustes gilt der Zahlungsaufschub im Sinn dieser Bestimmung erst im Zeitpunkt der Ausstellung des Rückstandsausweises (§229) als beendet. Im Fall der nachträglichen Herabsetzung einer Abgabenschuld hat die Berechnung der Stundungszinsen unter rückwirkender Berücksichtigung des Herabsetzungsbetrages zu erfolgen.
-(3) Wird die Bewilligung einer Zahlungserleichterung durch Abänderung oder Zurücknahme des Bescheides widerrufen (§294), so ist für die Entrichtung des noch aushaftenden Abgabenbetrages eine Nachfrist von zwei Wochen zu setzen.
+(2) Übersteigen Abgabenschuldigkeiten, für die infolge einer gemäß Abs.1 erteilten Bewilligung von Zahlungserleichterungen ein Zahlungsaufschub eintritt, den Betrag von insgesamt 10000S, so sind Stundungszinsen in Höhe von 6 Prozent über dem im Zeitpunkt des Zahlungsaufschubes jeweils geltenden Zinsfuß für Eskontierungen der Oesterreichischen Nationalbank pro Jahr zu entrichten. Im Fall eines Terminverlustes gilt der Zahlungsaufschub im Sinn dieser Bestimmung erst im Zeitpunkt der Ausstellung des Rückstandsausweises (§229) als beendet. Im Fall der nachträglichen Herabsetzung einer Abgabenschuld hat die Berechnung der Stundungszinsen unter rückwirkender Berücksichtigung des Herabsetzungsbetrages zu erfolgen.
+(3) Wird die Bewilligung einer Zahlungserleichterung durch Abänderung oder Zurücknahme des Bescheides widerrufen (§294), so ist für die Entrichtung des noch aushaftenden
+Abgabenbetrages eine Nachfrist von zwei Wochen zu setzen.
 (4) Die für Ansuchen um Zahlungserleichterungen geltenden Vorschriften sind auf Berufungen gegen die Abweisung derartiger Ansuchen und auf Anträge auf Entscheidung über solche Berufungen durch die Abgabenbehörde zweiter Instanz (§276) sinngemäß anzuwenden.
 
 ## § 212a
@@ -1858,13 +1855,14 @@ D. Allgemeine Bestimmungen über die Einbringung und Sicherstellung.
 (2) Die Abgabenbehörde kann den Rückzahlungsbetrag auf jenen Teil des Guthabens beschränken, der die der Höhe nach festgesetzten Abgabenschuldigkeiten übersteigt, die der Abgabepflichtige nicht später als drei Monate nach der Stellung des Rückzahlungsantrages zu entrichten haben wird.
 
 ## § 240
-<!-- {"label":"§ 240","id":"NOR12044016","since":"1980-04-19","amended_by":"BGBl. Nr. 151/1980"} -->
+<!-- {"label":"§ 240","id":"NOR12043732","since":"1988-07-30","amended_by":"BGBl. Nr. 412/1988"} -->
 
 §240. (1) Bei Abgaben, die für Rechnung eines Abgabepflichtigen ohne dessen Mitwirkung einzubehalten und abzuführen sind, ist der Abfuhrpflichtige berechtigt, während eines Kalenderjahres zu Unrecht einbehaltene Beträge bis zum Ablauf dieses Kalenderjahres auszugleichen oder auf Verlangen des Abgabepflichtigen zurückzuzahlen.
 (2) Die Fristbestimmung des Abs.1 gilt nicht für den Ausgleich oder die Rückzahlung von Lohnsteuerbeträgen auf Grund eines vom Arbeitgeber durchgeführten Jahresausgleiches.
 (3) Der Abgabepflichtige (Abs.1) kann bis zum Ablauf des fünften Kalenderjahres, das auf das Jahr der Einbehaltung folgt, die Rückzahlung des zu Unrecht einbehaltenen Betrages beantragen, soweit nicht eine Rückzahlung oder ein Ausgleich gemäß Abs.1, im Wege des Jahresausgleiches oder im Wege der Veranlagung zu erfolgen hat oder bereits erfolgt ist. Der Antrag ist bei der Abgabenbehörde zu stellen, die für die Heranziehung des Abgabepflichtigen zu jener Abgabe zuständig ist, um deren Rückzahlung es sich handelt.
 (4) Wurde eine Eintragung auf der Lohnsteuerkarte erst nach Einbehaltung der Lohnsteuer für den letzten Lohnzahlungszeitraum eines Kalenderjahres bewirkt, so gilt die Lohnsteuer auch insoweit als im Sinn des Abs.3 zu Unrecht einbehalten, als sie jenen Betrag übersteigt, der nach dem letztgültigen Stand der Eintragungen auf der Lohnsteuerkarte einzubehalten gewesen wäre.
 (5) Abs.4 ist sinngemäß anzuwenden, wenn ein Jahresausgleich vom Arbeitgeber bereits durchgeführt worden ist.
+(6) Nimmt auf Grund einkommensteuerrechtlicher Vorschriften ein Sozialversicherungsträger oder ein früherer Arbeitgeber des Abgabepflichtigen auf dessen Veranlassung den gemeinsamen Lohnsteuerabzug von der Summe zweier oder mehrerer Bezüge, Vorteile und Pensionen vor, so gilt die Lohnsteuer auch insoweit als im Sinn des Abs.3 zu Unrecht einbehalten, als sie die Summe jener Beträge, die bei getrennter Lohnsteuerberechnung von den einzelnen Bezügen, Vorteilen und Pensionen einzubehalten gewesen wären, zuzüglich des Betrages, der sich auf Grund eines allfälligen Jahresausgleiches von Amts wegen ergeben hätte, übersteigt.
 
 ## § 241
 <!-- {"label":"§ 241","id":"NOR12044017","since":"1962-01-01"} -->
@@ -1874,10 +1872,10 @@ D. Allgemeine Bestimmungen über die Einbringung und Sicherstellung.
 (3) Anträge nach Abs. 1 und 2 können bis zum Ablauf des dritten Kalenderjahres gestellt werden, das auf das Jahr folgt, in dem der Betrag zu Unrecht entrichtet wurde.
 
 ## § 242
-<!-- {"label":"§ 242","id":"NOR12044018","since":"1980-04-19","amended_by":"BGBl. Nr. 151/1980"} -->
+<!-- {"label":"§ 242","id":"NOR12043733","since":"1988-07-30","amended_by":"BGBl. Nr. 412/1988"} -->
 
 **H. Behandlung von Kleinbeträgen.**
-§242. Abgabenbeträge unter 50S sind nicht zu vollstrecken; Guthaben (§215) unter 50S sind nicht zurückzuzahlen. Dies gilt nicht für Abgaben, die in Wertzeichen (Stempelmarken) zu entrichten sind, und für die zu diesen zu erhebenden Nebenansprüche.
+§242. Abgabenbeträge unter 100S sind nicht zu vollstrecken; Guthaben (§215) unter 100S sind nicht zurückzuzahlen. Dies gilt nicht für Abgaben, die in Wertzeichen (Stempelmarken) zu entrichten sind, und für die zu diesen zu erhebenden Nebenansprüche.
 
 ## § 243
 <!-- {"label":"§ 243","id":"NOR12044019","since":"1962-01-01"} -->
@@ -2454,14 +2452,15 @@ S. 489;
 (2) Mit der Vollziehung dieses Bundesgesetzes ist das Bundesministerium für Finanzen, und zwar hinsichtlich der §§117 und 118 im Einvernehmen mit dem Bundesministerium für Inneres und hinsichtlich der §§82, 158 Abs.3, 160, 229, 233 und 234 im Einvernehmen mit dem Bundesministerium für Justiz betraut.
 
 ## Art. 2
-<!-- {"label":"Art. 2","id":"NOR12160473","since":"1987-07-18"} -->
+<!-- {"label":"Art. 2","id":"NOR12160474","since":"1988-07-30"} -->
 
 **Artikel II**
-**(Anm.: aus BGBl. Nr. 312/1987, zu den §§ 3, 96, 212a, 214, 215, 218, 221a, 227, 230, 238 und 254, BGBl. Nr. 194/1961)**
-- 1. Art. I Z 1, 11, 12, 13, 14, 15, 17, 18, 19, 20, 21 und 23 treten mit 1. Dezember 1987 in Kraft.
-- 2. Art. I Z 4 gilt auch für vor seinem Inkrafttreten hergestellte Ausfertigungen.
-- 3. § 212a Abs. 6 BAO in der Fassung des Art. I Z 11 ist auf vor dem 1. Dezember 1987 erfolgte Tilgungen nicht anzuwenden.
-- 4. § 221a Abs. 3 BAO in der Fassung des Art. I Z 16 ist auf Säumniszuschläge, für die die Verpflichtung zur Entrichtung nach dem 30. Juni 1987 entstanden ist, anzuwenden.
+**(Anm.: aus BGBl. Nr. 412/1988, zu den §§ 26, 55, 57, 187, 206, 212, 214, 218, 230, 240 und 242, BGBl. Nr. 194/1961)**
+- 1. Art. I Z 1 ist auf Fälle anzuwenden, in denen der Abgabenanspruch nach dem 31. Dezember 1988 entsteht.
+- 2. Art. I Z 8 ist auf Zahlungserleichterungen gemäß § 212 Abs. 1 BAO insoweit anzuwenden, als der Zahlungsaufschub Zeiträume nach Ablauf des 31. Dezember 1988 betrifft.
+- 3. Art. I Z 9, 10, 11 und 12 tritt mit 1. Jänner 1989 in Kraft.
+- 4. § 240 Abs. 6 BAO in der Fassung des Art. I Z 13 ist erstmals auf das Jahr 1989 betreffende Anträge anzuwenden.
+- 5. Werden Anträge auf Rückzahlungen von Guthaben (§ 239 Abs. 1 BAO) noch vor dem Inkrafttreten des Art. I Z 14 gestellt, so ist bei Erledigung dieser Anträge § 242 BAO in der Fassung vor diesem Bundesgesetz weiterhin anzuwenden.
 
 ## Art. 3
 <!-- {"label":"Art. 3","id":"NOR12160477","since":"1976-12-17"} -->
