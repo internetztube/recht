@@ -156,10 +156,10 @@ Wurde über einen Bereich ein Platzverbot verhängt, so dürfen militärische Or
 (2) Darüber hinaus dürfen militärische Organe im Wachdienst, sofern nicht Abs. 1 anzuwenden ist, Personen, die sich in einem militärischen Bereich oder im unmittelbaren Nahbereich eines Standortes von Heeresgut ohne ausreichende Begründung aufhalten, nach Maßgabe wichtiger militärischer Erfordernisse aus diesem Bereich wegweisen.
 
 ## § 11
-<!-- {"label":"§ 11","id":"NOR40033165","since":"2002-12-01","amended_by":"BGBl. I Nr. 103/2002"} -->
+<!-- {"label":"§ 11","id":"NOR40058764","since":"2005-01-01","amended_by":"BGBl. I Nr. 133/2004"} -->
 
 **Vorläufige Festnahme**
-§ 11. (1) Militärische Organe im Wachdienst dürfen Personen vorläufig festnehmen, wenn hinreichende Gründe für die Annahme vorliegen, dass diese Personen einen Angriff gegen militärische Rechtsgüter ausführen oder unmittelbar vorher ausgeführt haben oder dass nach ihnen wegen eines solchen Angriffes gefahndet wird.
+§ 11. (1) Militärische Organe im Wachdienst dürfen Personen vorläufig festnehmen, wenn hinreichende Gründe für die Annahme vorliegen, dass diese Personen einen Angriff gegen militärische Rechtsgüter ausführen oder unmittelbar vorher ausgeführt haben, der den Verdacht einer mit gerichtlicher Strafe bedrohten Handlung begründet, für deren Verfolgung der Gerichtshof erster Instanz zuständig ist.
 (2) Militärische Organe im Wachdienst dürfen Personen zum Zweck ihrer Vorführung vor die für das Verwaltungsstrafverfahren in erster Instanz zuständige Behörde vorläufig festnehmen, sofern diese Personen auf frischer Tat betreten werden
 - 1. bei einer als Verwaltungsübertretung erklärten Nichtbefolgung eines Verbotes betreffend ein Platzverbot nach § 9 oder
 - 2. bei einer Verwaltungsübertretung nach § 5 des Sperrgebietsgesetzes 2002 (SperrGG 2002), BGBl. I Nr. 38.
@@ -168,8 +168,11 @@ Wurde über einen Bereich ein Platzverbot verhängt, so dürfen militärische Or
 - 2. begründeter Verdacht besteht, dass er sich der Strafverfolgung zu entziehen suchen werde, oder
   - 3. a) der Betretene trotz Abmahnung in der Fortsetzung der strafbaren Handlung verharrt oder sie zu wiederholen sucht und
   - b) eine Wegweisung aus dem betreffenden Bereich zur Verhinderung der Fortsetzung oder Wiederholung der strafbaren Handlung nicht ausreicht.
-(4) Der Festgenommene ist unter Achtung seines Ehrgefühles und seiner Menschenwürde sowie mit möglichster Schonung seiner Person zu behandeln.
-(5) Der Festgenommene ist unverzüglich dem nächsten Organ des öffentlichen Sicherheitsdienstes zu überstellen oder, wenn der Grund der Festnahme schon vorher wegfällt, freizulassen. Er darf durch militärische Organe in keinem Fall länger als 24 Stunden festgehalten werden.
+(4) Der Festgenommene ist unter Achtung seines Ehrgefühles und seiner Menschenwürde sowie mit möglichster Schonung seiner Person zu behandeln. Bei einer Festnahme ist besonders darauf zu achten, dass Eingriffe in die Rechtssphäre des Betroffenen die Verhältnismäßigkeit wahren.
+(5) Der Festgenommene ist unverzüglich zu überstellen
+- 1. im Fall des Abs. 1 dem zur Verfolgung der gerichtlich strafbaren Handlung zuständigen Gerichtshof erster Instanz oder
+- 2. im Fall des Abs. 2 der für das Verwaltungsstrafverfahren in erster Instanz zuständigen Behörde.
+Im Falle des Abs. 1 ist vor einer solchen Überstellung unverzüglich der Staatsanwalt zu verständigen. Erklärt dieser, dass er keinen Antrag auf Verhängung der Untersuchungshaft stellen werde, so ist der Festgenommene sogleich freizulassen. In allen Fällen ist der Festgenommene unverzüglich freizulassen, wenn der Grund der Festnahme schon vor der Überstellung wegfällt. Er darf durch militärische Organe in keinem Fall länger als 24 Stunden festgehalten werden.
 (6) Der Festgenommene ist ehestens, wenn möglich bereits bei seiner Festnahme, über die diesbezüglich relevanten Gründe und die gegen ihn erhobenen Anschuldigungen zu unterrichten. Er hat das Recht, dass auf sein Verlangen ohne unnötigen Aufschub und nach seiner Wahl von der Festnahme verständigt werden
 - 1. ein Angehöriger oder eine sonstige Person seines Vertrauens und
 - 2. ein Rechtsbeistand.
@@ -295,7 +298,7 @@ Wird eine Sache sichergestellt, so ist dem Betroffenen hierüber ehestmöglich e
 § 21. Militärische Organe und Dienststellen, die mit Aufgaben der nachrichtendienstlichen Aufklärung oder Abwehr betraut sind, dürfen von jenen Personen Auskünfte einholen, von denen anzunehmen ist, sie könnten sachdienliche Hinweise für die Wahrnehmung der nachrichtendienstlichen Aufklärung oder Abwehr geben. Bei der Einholung von Auskünften ist auf die Freiwilligkeit der Mitwirkung hinzuweisen. Sollen durch die Einholung von Auskünften Daten ermittelt werden, so ist auch auf den amtlichen Charakter hinzuweisen. Besteht wegen wiederholter Kontakte über diese Umstände kein Zweifel, so können diese Hinweise entfallen.
 
 ## § 22
-<!-- {"label":"§ 22","id":"NOR40033168","since":"2002-10-01","amended_by":"BGBl. I Nr. 103/2002"} -->
+<!-- {"label":"§ 22","id":"NOR40058765","since":"2005-01-01","amended_by":"BGBl. I Nr. 133/2004"} -->
 
 **Verarbeitung von Daten**
 § 22. (1) Militärische Organe und Dienststellen, die mit Aufgaben der nachrichtendienstlichen Aufklärung oder Abwehr betraut sind, dürfen zur Wahrnehmung der damit verbundenen Aufgaben Daten verarbeiten.
@@ -304,22 +307,22 @@ Wird eine Sache sichergestellt, so ist dem Betroffenen hierüber ehestmöglich e
 (3) Die Datenermittlung durch Beobachten (Observation) ist zulässig
 - 1. zur Abwehr gegenwärtiger vorsätzlicher Angriffe gegen militärische Rechtsgüter unter Bedachtnahme auf die militärische Zuständigkeit nach § 2 Abs. 2,
 - 2. zum vorbeugenden Schutz militärischer Rechtsgüter, sofern auf Grund bestimmter Tatsachen mit Angriffen gegen militärische Rechtsgüter zu rechnen ist, und
-- 3. für Zwecke der nachrichtendienstlichen Aufklärung.
+- 3. für Zwecke der nachrichtendienstlichen Aufklärung, wenn sonst die Aufgabenerfüllung der Aufklärung verhindert oder erheblich behindert wäre.
 (4) Die Datenermittlung durch Einholen von Auskünften ohne Hinweise nach § 21 (verdeckte Ermittlung) ist zulässig,
 - 1. zur Abwehr gegenwärtiger vorsätzlicher Angriffe gegen militärische Rechtsgüter unter Bedachtnahme auf die militärische Zuständigkeit nach § 2 Abs. 2,
 - 2. zum vorbeugenden Schutz militärischer Rechtsgüter, sofern auf Grund bestimmter Tatsachen mit Angriffen gegen militärische Rechtsgüter mit schwerer Gefahr für die militärische Sicherheit zu rechnen ist und der Zweck der Ermittlung auf andere Weise nicht erreicht werden kann, und
-- 3. für Zwecke der nachrichtendienstlichen Aufklärung, sofern der Zweck der Ermittlung auf andere Weise nicht erreicht werden kann.
+- 3. für Zwecke der nachrichtendienstlichen Aufklärung, wenn dies im Interesse der nationalen Sicherheit, insbesondere der Gewährleistung der Einsatzbereitschaft des Bundesheeres, dringend erforderlich ist und sonst die Aufgabenerfüllung der Aufklärung verhindert oder erheblich behindert wäre.
 (5) Die Datenermittlung mit Bild- und Tonaufzeichnungsgeräten ist zulässig
 - 1. zur Abwehr gegenwärtiger vorsätzlicher Angriffe gegen militärische Rechtsgüter unter Bedachtnahme auf die militärische Zuständigkeit nach § 2 Abs. 2,
 - 2. zum vorbeugenden Schutz militärischer Rechtsgüter, sofern auf Grund bestimmter Tatsachen eine drohende oder gegenwärtige Gefahr von Angriffen gegen militärische Rechtsgüter als wahrscheinlich anzunehmen ist, und
-- 3. für Zwecke der nachrichtendienstlichen Aufklärung, sofern der Zweck der Ermittlung auf andere Weise nicht erreicht werden kann.
+- 3. für Zwecke der nachrichtendienstlichen Aufklärung, wenn dies im Interesse der nationalen Sicherheit, insbesondere der Gewährleistung der Einsatzbereitschaft des Bundesheeres, unerlässlich ist und sonst in größerem Umfang die Aufgabenerfüllung der Aufklärung verhindert oder erheblich behindert wäre.
 Eine solche Ermittlung darf unter den Voraussetzungen des Abs. 4 auch verdeckt erfolgen. Das Fernmeldegeheimnis bleibt unberührt.
 (6) Eine Ermittlung aus dem Inland stammender Daten nach Abs. 5 ist unzulässig
 - 1. mit Tonaufzeichnungsgeräten, um nicht öffentliche und nicht im Wahrnehmungsbereich eines ermittelnden Organes erfolgende Äußerungen aufzuzeichnen und
 - 2. mit Bildaufzeichnungsgeräten, um nicht öffentliches und nicht im Wahrnehmungsbereich eines ermittelnden Organes erfolgendes Verhalten aufzuzeichnen.
 (7) Darüber hinaus ist die Datenermittlung mit Bild- und Tonaufzeichnungsgeräten unter Bedachtnahme auf die militärische Zuständigkeit nach § 2 Abs. 2 bei einer Zusammenkunft mehrerer Personen zulässig, wenn anzunehmen ist, dass es bei dieser Zusammenkunft zu einem Angriff gegen militärische Rechtsgüter kommen werde. Eine derartige Maßnahme ist zuvor auf solche Weise anzukündigen, dass sie einem möglichst weiten Kreis von möglichen Betroffenen bekannt wird. Die auf diese Weise ermittelten Daten dürfen auch zur Abwehr der sich bei diesen Zusammenkünften tatsächlich ereignenden Angriffe verarbeitet werden.
-(8) Vor einer Datenermittlung nach den Abs. 4 bis 7 zum vorbeugenden Schutz militärischer Rechtsgüter haben militärische Organe und Dienststellen nach Abs. 1 unverzüglich den Bundesminister für Landesverteidigung zu verständigen. Dieser hat dem Rechtsschutzbeauftragten Gelegenheit zur Äußerung zu geben, sofern der Rechtsschutzbeauftragte für diese Ermittlung ein entsprechendes Verlangen gestellt hat. Wurde ein solches Verlangen vor Beginn der Ermittlung gestellt, so darf eine solche Ermittlung erst nach Vorliegen einer entsprechenden Äußerung, spätestens aber drei Tage nach Information des Rechtsschutzbeauftragten begonnen werden. Ist jedoch mit Angriffen gegen militärische Rechtsgüter mit schwerer Gefahr für die militärische Sicherheit zu rechnen und liegt Gefahr im Verzug vor, so darf die Ermittlung bereits vor Abgabe dieser Äußerung begonnen werden.
-(9) (Anm.: aufgehoben durch BGBl. I Nr. 103/2002)
+(8) Vor einer Datenermittlung nach den Abs. 3 bis 7 haben militärische Organe und Dienststellen nach Abs. 1 unverzüglich den Bundesminister für Landesverteidigung und den Rechtsschutzbeauftragten zu verständigen. Eine solche Ermittlung darf erst nach Vorliegen einer entsprechenden Äußerung des Rechtsschutzbeauftragten gegenüber den militärischen Organen und Dienststellen nach Abs. 1 oder nach Ablauf von drei Tagen nach Verständigung des Rechtsschutzbeauftragten begonnen werden. Der Rechtsschutzbeauftragte hat dem Bundesminister für Landesverteidigung unverzüglich über eine allfällige Äußerung zu verständigen. Die Ermittlung darf jedoch sofort nach Verständigung des Rechtsschutzbeauftragten begonnen werden, wenn bei weiterem Zuwarten ein nicht wieder gutzumachender, schwerer Schaden für die nationale Sicherheit, insbesondere die Einsatzbereitschaft des Bundesheeres, oder die Sicherheit von Menschen eintreten würde.
+(Anm.: Abs. 9 aufgehoben durch BGBl. I Nr. 103/2002)
 
 ## § 22a
 <!-- {"label":"§ 22a","id":"NOR40033169","since":"2002-10-01","amended_by":"BGBl. I Nr. 103/2002"} -->
@@ -809,16 +812,16 @@ Davon ausgenommen ist die Beurteilung der Rechtmäßigkeit der Datenermittlung d
 Diese Beschwerdemöglichkeit kann sowohl zugunsten als auch zum Nachteil des Betroffenen ausgeübt werden. Die Beschwerdefrist beginnt mit der Zustellung der anzufechtenden Entscheidung.
 
 ## § 57
-<!-- {"label":"§ 57","id":"NOR40047417","since":"2004-01-01","amended_by":"BGBl. I Nr. 137/2003"} -->
+<!-- {"label":"§ 57","id":"NOR40058766","since":"2005-01-01","amended_by":"BGBl. I Nr. 133/2004"} -->
 
 **3. Hauptstück**
 **Rechtsschutz im Bereich der Nachrichtendienste**
 **Rechtsschutzbeauftragter**
 § 57. (1) Der Bundesminister für Landesverteidigung hat nach Anhörung der Präsidenten des Nationalrates sowie des Verfassungs- und Verwaltungsgerichtshofes einen Rechtsschutzbeauftragten zur Prüfung der Rechtmäßigkeit von Maßnahmen der nachrichtendienstlichen Aufklärung oder Abwehr sowie zwei Stellvertreter für die Dauer von drei Jahren zu bestellen. Wiederbestellungen sind zulässig.
 (2) Der Rechtsschutzbeauftragte und seine Stellvertreter müssen besondere Kenntnisse und Erfahrungen auf den Gebieten der Grund- und Freiheitsrechte sowie der militärischen Landesverteidigung aufweisen. Sie müssen mindestens fünf Jahre in einem Beruf tätig gewesen sein, in dem der Abschluss des Studiums der Rechtswissenschaften Berufsvoraussetzung ist. Nicht bestellt werden dürfen Soldaten sowie alle im Zuständigkeitsbereich des Bundesministers für Landesverteidigung Dienst versehende Bundesbedienstete außerhalb des Präsenzstandes. Die Bestellung erlischt bei Verzicht oder im Todesfall oder mit Wirksamkeit der Neu- oder Wiederbestellung. Besteht ein Grund die volle Unbefangenheit des Rechtsschutzbeauftragten in Zweifel zu ziehen, so hat sich dieser des Einschreitens in der Sache zu enthalten.
-(3) Der Rechtsschutzbeauftragte ist in Ausübung seines Amtes unabhängig und an keine Weisungen gebunden. Er unterliegt der Amtsverschwiegenheit. Seine Stellvertreter haben gleiche Rechte und Pflichten. Der Bundesminister für Landesverteidigung hat dem Rechtsschutzbeauftragten das zur Bewältigung seiner administrativen Tätigkeit notwendige Personal zur Verfügung zu stellen und für seine Sacherfordernisse aufzukommen. Dem Rechtsschutzbeauftragten gebührt für die Erfüllung seiner Aufgaben eine Entschädigung. Der Bundesminister für Landesverteidigung hat mit Verordnung Pauschalsätze für die Bemessung dieser Entschädigung festzusetzen.
+(3) Der Rechtsschutzbeauftragte unterliegt der Amtsverschwiegenheit. Seine Stellvertreter haben gleiche Rechte und Pflichten. Der Bundesminister für Landesverteidigung hat dem Rechtsschutzbeauftragten das zur Bewältigung seiner administrativen Tätigkeit notwendige Personal zur Verfügung zu stellen und für seine Sacherfordernisse aufzukommen. Dem Rechtsschutzbeauftragten gebührt für die Erfüllung seiner Aufgaben eine Entschädigung. Der Bundesminister für Landesverteidigung hat mit Verordnung Pauschalsätze für die Bemessung dieser Entschädigung festzusetzen.
 (4) Der Rechtsschutzbeauftragte ist zur rechtlichen Kontrolle von Maßnahmen der nachrichtendienstlichen Aufklärung oder Abwehr befugt. Hiefür sind ihm Einsicht in alle erforderlichen Unterlagen zu gewähren und die erforderlichen Auskünfte zu erteilen. Dies gilt jedoch nicht für Auskünfte und Unterlagen, insbesondere über Quellen, deren Bekanntwerden die nationale Sicherheit oder die Sicherheit von Menschen gefährden würde. Amtsverschwiegenheit kann ihm gegenüber nicht geltend gemacht werden.
-(5) Der Rechtsschutzbeauftragte hat dem Bundesminister für Landesverteidigung jährlich einen Bericht über die Tätigkeit der militärischen Nachrichtendienste zu erstatten. Diesen Bericht hat der Bundesminister für Landesverteidigung dem ständigen Unterausschuss des Nationalrates zur Prüfung von nachrichtendienstlichen Maßnahmen zur Sicherung der militärischen Landesverteidigung auf dessen Verlangen im Rahmen des Auskunfts- und Einsichtsrechtes nach Art. 52a Abs. 2 B-VG zugänglich zu machen.
+(5) Der Rechtsschutzbeauftragte hat dem Bundesminister für Landesverteidigung jährlich einen Bericht über seine Tätigkeit zu erstatten. Diesen Bericht hat der Bundesminister für Landesverteidigung dem ständigen Unterausschuss des Nationalrates zur Prüfung von nachrichtendienstlichen Maßnahmen zur Sicherung der militärischen Landesverteidigung auf dessen Verlangen im Rahmen des Auskunfts- und Einsichtsrechtes nach Art. 52a Abs. 2 B-VG zugänglich zu machen.
 (6) Nimmt der Rechtsschutzbeauftragte wahr, dass durch das Verwenden von Daten Rechte eines Betroffenen verletzt worden sind, der von dieser Datenverwendung keine Kenntnis hat, so ist er befugt,
 - 1. den Betroffenen zu informieren oder
 - 2. eine Beschwerde nach § 55 an die Datenschutzkommission zu erheben.
