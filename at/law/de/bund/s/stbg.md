@@ -34,14 +34,14 @@ language_status: "official"
 § 3. Von den im § 8 geregelten Fällen abgesehen, ist eine Person, deren Staatsangehörigkeit nicht geklärt werden kann, wie ein Staatenloser zu behandeln.
 
 ## § 4
-<!-- {"label":"§ 4","id":"NOR12061351","since":"1985-07-31"} -->
+<!-- {"label":"§ 4","id":"NOR12066927","since":"1999-01-01","amended_by":"BGBl. I Nr. 124/1998"} -->
 
-§4. Soweit dieses Bundesgesetz nicht ausdrücklich etwas anderes bestimmt, kommt für seinen Bereich dem Geschlecht und dem Familienstand keine rechtliche Bedeutung zu.
+§ 4. Soweit dieses Bundesgesetz nicht ausdrücklich etwas anderes bestimmt, kommt für seinen Bereich dem Geschlecht und dem Familienstand keine rechtliche Bedeutung zu. Fremde, die einen Antrag auf Verleihung der Staatsbürgerschaft eingebracht haben, sind jedoch verpflichtet, in diesen Verfahren ihre familiären Verhältnisse, die Mittelpunkte ihrer Lebensinteressen sowie ihre persönlichen Lebensumstände darzulegen.
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR12064727","since":"1995-01-01","amended_by":"BGBl. Nr. 505/1994"} -->
+<!-- {"label":"§ 5","id":"NOR12066928","since":"1999-01-01"} -->
 
-§5. Für den Ehegatten eines Staatsbürgers, der in einem Dienstverhältnis zu einer inländischen Gebietskörperschaft steht und seinen Dienstort im Ausland hat (Auslandsbeamter), gilt unbeschadet der §§22 Abs.2 und 3, 37 Abs.2 und 41 Abs.2 für Belange dieses Bundesgesetzes Wien als Hauptwohnsitz, sofern er Fremder ist, mit dem Auslandsbeamten in dauernder Haushaltsgemeinschaft lebt und keinen Hauptwohnsitz im Inland hat. Das gleiche gilt sinngemäß für den Ehegatten eines Staatsbürgers, der in einem Dienstverhältnis zur Bundeskammer der gewerblichen Wirtschaft steht und seinen Dienstort im Ausland hat.
+§5. Für den Ehegatten eines Staatsbürgers, der in einem Dienstverhältnis zu einer inländischen Gebietskörperschaft steht und seinen Dienstort im Ausland hat (Auslandsbeamter), gilt unbeschadet der §§22 Abs.2 und 3, 37 Abs.2 und 41 Abs.2 für Belange dieses Bundesgesetzes Wien als Hauptwohnsitz, sofern er Fremder ist, mit dem Auslandsbeamten in dauernder Haushaltsgemeinschaft lebt und keinen Hauptwohnsitz im Inland hat. Das gleiche gilt sinngemäß für den Ehegatten eines Staatsbürgers, der in einem Dienstverhältnis zur Wirtschaftskammer Österreich steht und seinen Dienstort im Ausland hat.
 
 ## § 6
 <!-- {"label":"§ 6","id":"NOR12066730","since":"1998-08-15","amended_by":"BGBl. I Nr. 123/1998"} -->
@@ -89,66 +89,80 @@ language_status: "official"
 (3) Abs. 1 gilt auch für Personen, die vor dem 1. September 1983 im Gebiet der Republik aufgefunden worden sind, Abs. 2 auch für Personen, die vor diesem Tag geboren worden sind, wenn ihr ehelicher Vater oder ihre uneheliche Mutter im Gebiet der Republik geboren worden ist. (BGBl. Nr. 170/1983, Art. I Z 6)
 
 ## § 10
-<!-- {"label":"§ 10","id":"NOR12064728","since":"1995-01-01","amended_by":"BGBl. Nr. 505/1994"} -->
+<!-- {"label":"§ 10","id":"NOR12066929","since":"1999-01-01","amended_by":"BGBl. I Nr. 124/1998"} -->
 
 **Verleihung**
 § 10. (1) Die Staatsbürgerschaft kann einem Fremden verliehen werden, wenn
-- 1. er seit mindestens zehn Jahren ununterbrochen seinen Hauptwohnsitz im Gebiet der Republik hat;
-- 2. er durch ein inländisches Gericht
-  - a) weder wegen einer oder mehrerer mit Vorsatz begangener strafbarer Handlungen zu einer Freiheitsstrafe von mehr als sechs Monaten
-  - b) noch wegen eines Finanzvergehens zu einer Freiheitsstrafe rechtskräftig verurteilt worden ist;
-hiebei stehen der Verleihung der Staatsbürgerschaft auch Verurteilungen wegen einer strafbaren Handlung entgegen, die der Fremde vor der Vollendung des 18. Lebensjahres begangen hat;
-- 3. gegen ihn nicht
-  - a) wegen des Verdachtes einer oder mehrerer mit Vorsatz begangener strafbarer Handlungen, die mit einer Freiheitsstrafe von mehr als sechs Monaten bedroht sind, noch
-  - b) wegen des Verdachtes eines mit Freiheitsstrafe bedrohten Finanzvergehens
-bei einem inländischen Gericht ein Strafverfahren anhängig ist;
-- 4. er nicht von einem ausländischen Gericht wegen einer oder mehrerer mit Vorsatz begangener strafbarer Handlungen zu einer Freiheitsstrafe von mehr als sechs Monaten rechtskräftig verurteilt worden ist, die strafbaren Handlungen auch nach inländischem Recht gerichtlich strafbar sind und die Verurteilung in einem den Grundsätzen des Art. 6 der Europäischen Konvention zum Schutze der Menschenrechte und Grundfreiheiten, BGBl. Nr. 210/1958, entsprechenden Verfahren ergangen ist;
-- 5. gegen ihn kein Aufenthaltsverbot besteht;
-- 6. er nach seinem bisherigen Verhalten Gewähr dafür bietet, daß er zur Republik Österreich bejahend eingestellt ist und keine Gefahr für die öffentliche Ruhe, Ordnung oder Sicherheit bildet;
-- 7. sein Lebensunterhalt hinreichend gesichert ist oder er sich ohne sein Verschulden in einer finanziellen Notlage befindet und
-- 8. er nicht mit fremden Staaten in solchen Beziehungen steht, daß die Verleihung der Staatsbürgerschaft die Interessen oder das Ansehen der Republik schädigen würde.
-(2) Einem Fremden, der eine fremde Staatsangehörigkeit besitzt, darf die Staatsbürgerschaft nicht verliehen werden, wenn er
-- a) die für das Ausscheiden aus seinem bisherigen Staatsverband erforderlichen Handlungen unterläßt, obwohl sie ihm möglich und zumutbar sind und er kein Flüchtling im Sinne der Konvention vom 28. Juli 1951, BGBl. Nr. 55/1955, oder des Protokolls, BGBl. Nr. 78/1974, über die Rechtsstellung der Flüchtlinge ist, oder
-- b) auf Grund seines Antrages oder auf andere Weise absichtlich die Beibehaltung seiner bisherigen Staatsangehörigkeit erwirkt.
-(3) Von der Voraussetzung des Abs. 1 Z 1 kann abgesehen werden, wenn es sich um einen Minderjährigen handelt oder wenn der Fremde seit mindestens vier Jahren ununterbrochen seinen Hauptwohnsitz im Gebiet der Republik hat und ein besonders berücksichtigungswürdiger Grund für die Verleihung der Staatsbürgerschaft vorliegt.
-(4) (Verfassungsbestimmung) Die Voraussetzungen des Abs. 1 Z 1 und 7 sowie des Abs. 2 entfallen, wenn die Bundesregierung bestätigt, daß die Verleihung der Staatsbürgerschaft wegen der vom Fremden bereits erbrachten oder von ihm noch zu erwartenden außerordentlichen Leistungen, insbesondere auf wissenschaftlichen, wirtschaftlichen, künstlerischen oder sportlichen Gebieten, im Interesse der Republik liegt.
+- 1. er seit mindestens zehn Jahren seinen Hauptwohnsitz ununterbrochen im Bundesgebiet hat;
+- 2. er nicht durch ein inländisches oder ausländisches Gericht wegen einer oder mehrerer Vorsatztaten rechtskräftig zu einer Freiheitsstrafe von mehr als drei Monaten verurteilt worden ist, die der Verurteilung durch das ausländische Gericht zugrundeliegenden strafbaren Handlungen auch nach dem inländischen Recht gerichtlich strafbar sind und die Verurteilung in einem den Grundsätzen des Art. 6 der Europäischen Konvention zum Schutze der Menschenrechte und Grundfreiheiten (EMRK), BGBl. Nr. 210/1958, entsprechendem Verfahren ergangen ist;
+- 3. er nicht durch ein inländisches Gericht wegen eines Finanzvergehens rechtskräftig zu einer Freiheitsstrafe von mehr als drei Monaten verurteilt worden ist;
+- 4. gegen ihn nicht wegen des Verdachtes einer mit Freiheitsstrafe bedrohten Vorsatztat oder eines mit Freiheitsstrafe bedrohten Finanzvergehens bei einem inländischen Gericht ein Strafverfahren anhängig ist;
+- 5. gegen ihn kein Aufenthaltsverbot besteht und auch kein Verfahren zur Aufenthaltsbeendigung anhängig ist;
+- 6. er nach seinem bisherigen Verhalten Gewähr dafür bietet, daß er zur Republik bejahend eingestellt ist und weder eine Gefahr für die öffentliche Ruhe, Ordnung und Sicherheit darstellt noch andere in Art. 8 Abs. 2 EMRK genannte öffentliche Interessen gefährdet;
+- 7. sein Lebensunterhalt hinreichend gesichert ist oder ihn an seiner finanziellen Notlage kein Verschulden trifft und
+- 8. er nicht mit fremden Staaten in solchen Beziehungen steht, daß die Verleihung der Staatsbürgerschaft die Interessen der Republik schädigen würde.
+(2) Eine gemäß Abs. 1 Z 2 oder 3 maßgebliche Verurteilung liegt nicht vor, wenn sie in Strafregisterauskünfte an die Behörde nicht aufgenommen werden darf. Eine gemäß Abs. 1 Z 2 oder 3 maßgebliche Verurteilung liegt vor, wenn sie wegen einer Jugendstraftat erfolgt.
+(3) Einem Fremden, der eine fremde Staatsangehörigkeit besitzt, darf die Staatsbürgerschaft nicht verliehen werden, wenn er
+- 1. die für das Ausscheiden aus seinem bisherigen Staatsverband erforderlichen Handlungen unterläßt, obwohl ihm diese möglich und zumutbar sind oder
+- 2. auf Grund seines Antrages oder auf andere Weise absichtlich die Beibehaltung seiner bisherigen Staatsangehörigkeit erwirkt.
+(4) Von der Voraussetzung des Abs. 1 Z 1 kann abgesehen werden
+- 1. aus besonders berücksichtigungswürdigem Grund, sofern es sich um einen Minderjährigen, der seit mindestens vier Jahren, oder um einen Fremden handelt, der seit mindestens sechs Jahren seinen Hauptwohnsitz ununterbrochen im Bundesgebiet hat, es sei denn, es wäre in Abs. 5 hinsichtlich dieser Wohnsitzdauer anderes vorgesehen;
+- 2. bei einem Fremden, der vor dem 9. Mai 1945 die Staatsangehörigkeit eines der Nachfolgestaaten der ehemaligen österreichisch-ungarischen Monarchie hatte oder staatenlos war, seinen Hauptwohnsitz im Bundesgebiet hatte und sich damals deshalb in das Ausland begeben hat, weil er Verfolgung durch Organe der NSDAP oder der Behörden des Dritten Reiches mit Grund zu befürchten hatte oder erlitten hat oder weil er wegen seines Einsatzes für die demokratische Republik Österreich Verfolgungen ausgesetzt war oder solche mit Grund zu befürchten hatte.
+(5) Als besonders berücksichtigungswürdiger Grund (Abs. 4 Z 1) gilt insbesondere
+- 1. der Verlust der Staatsbürgerschaft anders als durch Entziehung (§§ 33 und 34) oder
+- 2. bereits erbrachte und zu erwartende besondere Leistungen auf wissenschaftlichem, wirtschaftlichem, künstlerischem oder sportlichem Gebiet oder
+- 3. der Nachweis nachhaltiger persönlicher und beruflicher Integration oder
+- 4. die Gewährung von Asyl nach dem Asylgesetz 1997, BGBl. I Nr. 76, einschließlich der Asylberechtigung (§ 44 Abs. 6 AsylG) nach einer Wohnsitzdauer von vier Jahren oder
+- 5. der Besitz der Staatsangehörigkeit einer Vertragspartei des Abkommens über den Europäischen Wirtschaftsraum (EWR-Abkommen), BGBl. Nr. 909/1993, nach einer Wohnsitzdauer von vier Jahren oder
+- 6. die Geburt im Bundesgebiet.
+(6) (Verfassungsbestimmung) Die Voraussetzungen des Abs. 1 Z 1 und 7 sowie des Abs. 3 entfallen, wenn die Bundesregierung bestätigt, daß die Verleihung der Staatsbürgerschaft wegen der vom Fremden bereits erbrachten und von ihm noch zu erwartenden außerordentlichen Leistungen im besonderen Interesse der Republik liegt.
+
+## § 10a
+<!-- {"label":"§ 10a","id":"NOR12066930","since":"1999-01-01","amended_by":"BGBl. I Nr. 124/1998"} -->
+
+§10a. Voraussetzungen jeglicher Verleihung sind unter Bedachtnahme auf die Lebensumstände des Fremden jedenfalls entsprechende Kenntnisse der deutschen Sprache.
 
 ## § 11
-<!-- {"label":"§ 11","id":"NOR12061359","since":"1985-07-31"} -->
+<!-- {"label":"§ 11","id":"NOR12066931","since":"1999-01-01","amended_by":"BGBl. I Nr. 124/1998"} -->
 
-§11. Die Behörde hat sich bei der Ausübung des ihr im §10 eingeräumten freien Ermessens von Rücksichten auf das allgemeine Wohl, die öffentlichen Interessen und das Gesamtverhalten der Partei leiten zu lassen. Bei der Verleihung der Staatsbürgerschaft ist gegebenenfalls besonders auf den Umstand Bedacht zu nehmen, daß der Fremde Flüchtling im Sinne der Konvention vom 28.Juli 1951, BGBl. Nr.55/1955, oder des Protokolls, BGBl. Nr.78/1974, über die Rechtsstellung der Flüchtlinge ist. (BGBl. Nr.170/1983, Art.I Z9)
+§11. Die Behörde hat sich unter Bedachtnahme auf das Gesamtverhalten des Fremden bei der Ausübung des ihr in §10 eingeräumten freien Ermessens von Rücksichten auf das allgemeine Wohl, die öffentlichen Interessen und das Ausmaß der Integration des Fremden leiten zu lassen.
 
 ## § 11a
-<!-- {"label":"§ 11a","id":"NOR12064729","since":"1995-01-01","amended_by":"BGBl. Nr. 505/1994"} -->
+<!-- {"label":"§ 11a","id":"NOR12066932","since":"1999-01-01","amended_by":"BGBl. I Nr. 124/1998"} -->
 
-§11a. Einem Fremden ist unter den Voraussetzungen des §10 Abs.1 Z2 bis 8 und Abs.2 die Staatsbürgerschaft zu verleihen, wenn
-- 1. sein Ehegatte Staatsbürger ist,
+§11a. (1) Einem Fremden ist unter den Voraussetzungen des §10 Abs.1 Z2 bis 8 und Abs.3 die Staatsbürgerschaft zu verleihen, wenn
+- 1. sein Ehegatte Staatsbürger ist und im gemeinsamen Haushalt mit ihm lebt,
 - 2. die Ehe weder von Tisch und Bett noch sonst ohne Auflösung des Ehebandes gerichtlich geschieden ist,
 - 3. er nicht infolge der Entziehung der Staatsbürgerschaft nach §33 Fremder ist und
   - 4. a) die Ehe seit mindestens einem Jahr aufrecht ist und er seinen Hauptwohnsitz seit mindestens vier Jahren ununterbrochen im Gebiet der Republik hat oder bei einer Ehedauer von mindestens zwei Jahren ein solcher Wohnsitz seit mindestens drei Jahren besteht oder
-  - b) die Ehe seit mindestens fünf Jahren aufrecht und sein Ehegatte seit mindestens zehn Jahren ununterbrochen Staatsbürger ist.
+  - b) die Ehe seit mindestens fünf Jahren aufrecht und sein Ehegatte seit mindestens zehn Jahren ununterbrochen österreichischer Staatsbürger ist oder
+  - c) der Ehegatte die Staatsbürgerschaft durch Verleihung gemäß §10 Abs.4 Z2 oder durch Erklärung gemäß §58c erworben hat und der Fremde seinen Hauptwohnsitz vor dem 9.Mai 1945 im Bundesgebiet hatte und sich damals gemeinsam mit seinem späteren Ehegatten ins Ausland begeben hat.
+(2) Einem Fremden darf die Staatsbürgerschaft gemäß Abs.1 nicht verliehen werden, wenn er
+- 1. mit dem Ehegatten das zweite Mal verheiratet ist und
+- 2. diesem Ehegatten die Staatsbürgerschaft nach Scheidung der ersten gemeinsamen Ehe auf Grund der Heirat mit einem Staatsbürger verliehen wurde.
 
 ## § 12
-<!-- {"label":"§ 12","id":"NOR12064730","since":"1995-01-01","amended_by":"BGBl. Nr. 505/1994"} -->
+<!-- {"label":"§ 12","id":"NOR12066933","since":"1999-01-01","amended_by":"BGBl. I Nr. 124/1998"} -->
 
-§12. Einem Fremden ist unter den Voraussetzungen des §10 Abs.1 Z2 bis 8 und Abs.2 die Staatsbürgerschaft zu verleihen, wenn er
-- a) seit mindestens 30 Jahren ununterbrochen seinen Hauptwohnsitz im Gebiet der Republik hat und nicht infolge der Entziehung der Staatsbürgerschaft (§§33 oder 34) oder des Verzichtes auf die Staatsbürgerschaft (§37) Fremder ist oder
-- b) durch mindestens zehn Jahre ununterbrochen die Staatsbürgerschaft besessen, diese auf andere Weise als durch Entziehung (§§33 oder 34) oder Verzicht (§37) verloren hat, seither Fremder ist und mindestens ein Jahr ununterbrochen seinen Hauptwohnsitz im Gebiet der Republik hat oder
-- c) die Staatsbürgerschaft zu einer Zeit, da er nicht eigenberechtigt war, auf andere Weise als durch Entziehung nach §33 verloren hat, seither Fremder ist und die Verleihung der Staatsbürgerschaft binnen zwei Jahren nach Erlangung der Eigenberechtigung beantragt oder
-- d) die Staatsbürgerschaft nach §17 durch Erstreckung der Verleihung nur deshalb nicht erwerben kann, weil der hiefür maßgebende Elternteil (Wahlelternteil) bereits Staatsbürger ist.
+§12. Einem Fremden ist unter den Voraussetzungen des §10 Abs.1 Z2 bis 8 und Abs.3 die Staatsbürgerschaft zu verleihen, wenn er
+- 1. nicht infolge der Entziehung der Staatsbürgerschaft (§§33 oder 34) oder des Verzichtes auf die Staatsbürgerschaft (§37) Fremder ist und entweder
+  - a) seit mindestens 30 Jahren ununterbrochen seinen Hauptwohnsitz im Bundesgebiet hat oder
+  - b) seit mindestens 15 Jahren ununterbrochen seinen Hauptwohnsitz im Bundesgebiet hat und seine nachhaltige persönliche und berufliche Integration nachweist oder
+- 2. durch mindestens zehn Jahre die Staatsbürgerschaft ununterbrochen besessen, diese auf andere Weise als durch Entziehung (§§33 oder 34) oder Verzicht (§37) verloren hat, seither Fremder ist und mindestens ein Jahr ununterbrochen seinen Hauptwohnsitz im Gebiet der Republik hat oder
+- 3. die Staatsbürgerschaft zu einer Zeit, da er nicht eigenberechtigt war, auf andere Weise als durch Entziehung nach §33 verloren hat, seither Fremder ist und die Verleihung der Staatsbürgerschaft binnen zwei Jahren nach Erlangung der Eigenberechtigung beantragt oder
+- 4. die Staatsbürgerschaft nach §17 durch Erstreckung der Verleihung nur deshalb nicht erwerben kann, weil der hiefür maßgebende Elternteil (Wahlelternteil) bereits Staatsbürger ist.
 
 ## § 13
-<!-- {"label":"§ 13","id":"NOR12061362","since":"1985-07-31"} -->
+<!-- {"label":"§ 13","id":"NOR12066935","since":"1999-01-01","amended_by":"BGBl. I Nr. 124/1998"} -->
 
-§13. Einer Frau ist unter den Voraussetzungen des §10 Abs.1 Z2 bis 8 und Abs.2 die Staatsbürgerschaft zu verleihen, wenn
-- 1. sie vor dem 1.September 1983 die Staatsbürgerschaft dadurch verloren hat, daß sie
+§13. Einem Fremden ist unter den Voraussetzungen des §10 Abs.1 Z2 bis 8 und Abs.3 die Staatsbürgerschaft zu verleihen, wenn
+- 1. er die Staatsbürgerschaft dadurch verloren hat, daß er
   - a) einen Fremden geheiratet,
-  - b) gleichzeitig mit ihrem Ehegatten dieselbe fremde Staatsangehörigkeit erworben oder
-  - c) während ihrer Ehe mit einem Fremden dessen Staatsangehörigkeit erworben hat;
-- 2. sie seither Fremder ist;
+  - b) gleichzeitig mit dem Ehegatten dieselbe fremde Staatsangehörigkeit erworben oder
+  - c) während der Ehe mit einem Fremden dessen Staatsangehörigkeit erworben hat;
+- 2. er seither Fremder ist;
 - 3. die Ehe durch den Tod des Ehegatten oder sonst dem Bande nach aufgelöst ist und
-- 4. sie die Verleihung der Staatsbürgerschaft binnen zwei Jahren nach der Auflösung der Ehe beantragt.
-(BGBl. Nr.170/1983, Art.I Z12)
+- 4. er die Verleihung der Staatsbürgerschaft binnen fünf Jahren nach Auflösung der Ehe beantragt.
 
 ## § 14
 <!-- {"label":"§ 14","id":"NOR12064731","since":"1995-01-01","amended_by":"BGBl. Nr. 505/1994"} -->
@@ -166,9 +180,9 @@ bei einem inländischen Gericht ein Strafverfahren anhängig ist;
 (2) Eine Person, die an Bord eines die Seeflagge der Republik führenden Schiffes oder eines Luftfahrzeuges mit österreichischer Staatszugehörigkeit geboren wurde, gilt bei der Anwendung des Abs. 1 Z 1 als im Gebiet der Republik geboren.
 
 ## § 15
-<!-- {"label":"§ 15","id":"NOR12061364","since":"1985-07-31"} -->
+<!-- {"label":"§ 15","id":"NOR12066937","since":"1999-01-01","amended_by":"BGBl. I Nr. 124/1998"} -->
 
-§ 15. (1) Der Lauf der Wohnsitzfristen nach § 10 Abs. 1 Z 1 und Abs. 3, § 11a Z 4 lit. a, § 12 lit. a und b sowie § 16 Abs. 1 Z 3 lit. a wird unterbrochen durch (BGBl. Nr. 170/1983, Art. I Z 14)
+§ 15. (1) Der Lauf der Wohnsitzfristen nach § 10 Abs. 1 Z 1 und Abs. 4, § 11a Z 4 lit. a, § 12 Z 1 und 2 sowie § 16 Abs. 1 Z 3 lit. a wird unterbrochen durch (BGBl. Nr. 170/1983, Art. I Z 14)
 - a) ein rechtskräftiges Aufenthaltsverbot;
 - b) einen mehr als sechsmonatigen Aufenthalt in einer Anstalt zum Vollzug von Freiheitsstrafen, in einer Anstalt für geistig abnorme Rechtsbrecher, einer Anstalt für entwöhnungsbedürftige Rechtsbrecher oder einer Anstalt für gefährliche Rückfallstäter des Inlandes oder diesen gleichzuwertenden Anstalten des Auslandes infolge Verurteilung wegen einer nach österreichischem Recht gerichtlich strafbaren Handlung; hiebei sind der Aufenthalt in einer Anstalt zum Vollzug von Freiheitsstrafen und die Zeit des Vollzuges einer mit Freiheitsentziehung verbundenen vorbeugenden Maßnahme zusammenzurechnen. (BGBl. Nr. 202/1985, Art. I Z 8)
 (BGBl. Nr. 170/1983, Art. I Z 14)
@@ -176,27 +190,27 @@ bei einem inländischen Gericht ein Strafverfahren anhängig ist;
 (BGBl. Nr. 703/1974, Art. I Z 3)
 
 ## § 16
-<!-- {"label":"§ 16","id":"NOR12064732","since":"1995-01-01","amended_by":"BGBl. Nr. 505/1994"} -->
+<!-- {"label":"§ 16","id":"NOR12066939","since":"1999-01-01","amended_by":"BGBl. I Nr. 124/1998"} -->
 
-§16. (1) Die Verleihung der Staatsbürgerschaft an einen Fremden ist unter den Voraussetzungen des §10 Abs.1 Z2 bis 8 und Abs.2 auf seinen Ehegatten zu erstrecken, wenn
+§16. (1) Die Verleihung der Staatsbürgerschaft an einen Fremden ist unter den Voraussetzungen des §10 Abs.1 Z2 bis 8 und Abs.3 auf seinen mit ihm im gemeinsamen Haushalt lebenden Ehegatten zu erstrecken, wenn
 - 1. die Ehe weder von Tisch und Bett noch sonst ohne Auflösung des Ehebandes gerichtlich geschieden ist;
 - 2. er nicht infolge der Entziehung der Staatsbürgerschaft nach §33 Fremder ist und
   - 3. a) die Ehe seit mindestens einem Jahr aufrecht ist und er seinen Hauptwohnsitz seit mindestens vier Jahren ununterbrochen im Gebiet der Republik hat oder bei einer Ehedauer von mindestens zwei Jahren ein solcher Wohnsitz seit mindestens drei Jahren besteht oder
   - b) die Ehe seit mindestens fünf Jahren aufrecht ist.
-(2) Das Fehlen der Voraussetzungen nach Abs.1 Z3 und §10 Abs.2 steht der Erstreckung nicht entgegen, wenn die Staatsbürgerschaft nach §10 Abs.4 verliehen wird.
+(2) Das Fehlen der Voraussetzungen nach Abs.1 Z3 und §10 Abs.3 steht der Erstreckung nicht entgegen, wenn die Staatsbürgerschaft nach §10 Abs.6 verliehen wird.
 
 ## § 17
-<!-- {"label":"§ 17","id":"NOR12061366","since":"1985-07-31"} -->
+<!-- {"label":"§ 17","id":"NOR12066941","since":"1999-01-01","amended_by":"BGBl. I Nr. 124/1998"} -->
 
-§17. (1) Die Verleihung der Staatsbürgerschaft ist unter den Voraussetzungen des §10 Abs.1 Z2 bis 8 und Abs.2 zu erstrecken auf
+§17. (1) Die Verleihung der Staatsbürgerschaft ist unter den Voraussetzungen des §10 Abs.1 Z2 bis 8 und Abs.3 zu erstrecken auf
 - 1. die ehelichen Kinder des Fremden,
 - 2. die unehelichen Kinder der Frau,
 - 3. die unehelichen Kinder des Mannes, wenn seine Vaterschaft festgestellt oder anerkannt ist und ihm die Pflege und Erziehung der Kinder zustehen,
 - 4. die Wahlkinder des Fremden,
 sofern die Kinder minderjährig, ledig und nicht infolge der Entziehung der Staatsbürgerschaft nach §33 Fremde sind.
-(2) Die Verleihung der Staatsbürgerschaft ist unter den Voraussetzungen des §10 Abs.2 weiters auf die unehelichen Kinder der im Abs.1 genannten Nachkommen zu erstrecken, soweit letztere weiblichen Geschlechtes sind und die Verleihung der Staatsbürgerschaft auf sie erstreckt wird.
+(2) Die Verleihung der Staatsbürgerschaft ist unter den Voraussetzungen des §10 Abs.3 weiters auf die unehelichen Kinder der im Abs.1 genannten Nachkommen zu erstrecken, soweit letztere weiblichen Geschlechtes sind und die Verleihung der Staatsbürgerschaft auf sie erstreckt wird.
 (3) Die Voraussetzung der Minderjährigkeit entfällt bei einem behinderten Kind, wenn die Behinderung erheblich ist und das Kind mit dem für die Erstreckung der Verleihung maßgebenden Elternteil im gemeinsamen Haushalt lebt oder diesem die Sorgepflicht für das Kind obliegt und er seiner Unterhaltspflicht nachkommt. Als erheblich behindert im Sinne dieser Bestimmung gelten Personen, die infolge eines Leidens oder Gebrechens in ihrer körperlichen oder geistigen Fähigkeit so wesentlich beeinträchtigt sind, daß sie einer besonderen Pflege oder eines besonderen Unterhaltsaufwandes bedürfen und voraussichtlich dauernd nicht fähig sind, sich selbst den Unterhalt zu verschaffen. Die erhebliche Behinderung ist durch ein Zeugnis eines inländischen Amtsarztes nachzuweisen.
-(4) Das Fehlen der Voraussetzung nach §10 Abs.2 steht der Erstreckung nicht entgegen, wenn die Staatsbürgerschaft nach §10 Abs.4 verliehen wird.
+(4) Das Fehlen der Voraussetzung nach §10 Abs.3 steht der Erstreckung nicht entgegen, wenn die Staatsbürgerschaft nach §10 Abs.6 verliehen wird.
 (BGBl. Nr.170/1983, Art.I Z17)
 
 ## § 18
@@ -205,21 +219,27 @@ sofern die Kinder minderjährig, ledig und nicht infolge der Entziehung der Staa
 § 18. Die Erstreckung der Verleihung darf nur gleichzeitig mit der Verleihung der Staatsbürgerschaft und nur mit demselben Erwerbszeitpunkt verfügt werden.
 
 ## § 19
-<!-- {"label":"§ 19","id":"NOR12061368","since":"1985-07-31"} -->
+<!-- {"label":"§ 19","id":"NOR12066943","since":"1999-01-01","amended_by":"BGBl. I Nr. 124/1998"} -->
 
-§19. (1) Die Verleihung der Staatsbürgerschaft (Erstreckung der Verleihung) darf nur auf schriftlichen Antrag verfügt werden.
-(2) Der Antrag ist vom eigenberechtigten Fremden persönlich zu unterfertigen. Ist der Fremde nicht eigenberechtigt, so ist der Antrag für ihn entweder von seinem gesetzlichen Vertreter persönlich oder mit dessen schriftlicher Zustimmung von ihm selbst oder einer dritten Person zu unterfertigen. Der vom gesetzlichen Vertreter oder mit dessen schriftlicher Zustimmung von einer dritten Person gestellte Antrag bedarf der schriftlichen Zustimmung des minderjährigen Fremden, sofern dieser das 14. Lebensjahr vollendet hat. (BGBl. Nr.202/1985, Art.I Z9)
-(3) Verweigert der gesetzliche Vertreter oder der Minderjährige, der das 14. Lebensjahr vollendet hat, seine Zustimmung, so kann sie durch das Gericht ersetzt werden, wenn die Verleihung der Staatsbürgerschaft (Erstreckung der Verleihung) aus erzieherischen, beruflichen oder anderen wichtigen Gründen dem Wohl des Fremden dient. Gleiches gilt, wenn der Fremde keinen gesetzlichen Vertreter hat oder sein gesetzlicher Vertreter nicht erreichbar ist und die Bestellung eines gesetzlichen Vertreters auf unüberwindliche Hindernisse stößt; Gleiches gilt ferner, wenn der Minderjährige unbekannten Aufenthaltes oder sonst nicht erreichbar ist. Zuständig ist jenes inländische Gericht, das als Vormundschafts- oder Pflegschaftsgericht einzuschreiten hätte, wenn der Fremde die Staatsbürgerschaft besäße. (BGBl. Nr.202/1985, Art.I Z9)
+§19. (1) Die Verleihung der Staatsbürgerschaft sowie die Erstreckung der Verleihung bedarf eines schriftlichen Antrages.
+(2) Minderjährige Fremde, die das 14. Lebensjahr vollendet haben, können einen Antrag gemäß Abs.1 nur selbst stellen; er bedarf der Einwilligung des gesetzlichen Vertreters.
+(3) Anträge anderer nicht eigenberechtigter Fremder bedürfen deren schriftlicher Zustimmung.
+(4) Erteilt der gesetzliche Vertreter in den Fällen des Abs.2 die Einwilligung nicht, so ist diese auf Antrag des Minderjährigen oder von Amts wegen vom Pflegschaftsgericht zu ersetzen, wenn die Verleihung oder Erstreckung der Verleihung dem Wohl des Minderjährigen entspricht. Dies gilt auch, wenn der Antragsteller keinen gesetzlichen Vertreter hat oder sein gesetzlicher Vertreter nicht erreichbar ist und die Bestellung eines gesetzlichen Vertreters auf unüberwindliche Hindernisse stößt.
+(5) Erteilt der nicht eigenberechtigte Fremde in den Fällen des Abs.3 die Zustimmung nicht oder ist er hiezu nicht in der Lage, so ist diese auf Antrag des gesetzlichen Vertreters oder von Amts wegen vom Pflegschaftsgericht zu ersetzen, wenn die Verleihung oder Erstreckung der Verleihung dem Wohl des Fremden entspricht.
 
 ## § 20
-<!-- {"label":"§ 20","id":"NOR12061369","since":"1985-07-31"} -->
+<!-- {"label":"§ 20","id":"NOR12066945","since":"1999-01-01","amended_by":"BGBl. I Nr. 124/1998"} -->
 
-§20. (1) Einem Fremden ist die Verleihung der Staatsbürgerschaft (Erstreckung der Verleihung) zunächst für den Fall zuzusichern, daß er binnen zwei Jahren das Ausscheiden aus dem Verband seines bisherigen Heimatstaates nachweist, wenn
-- 1. er weder staatenlos noch Flüchtling im Sinne der Konvention vom 28.Juli 1951, BGBl. Nr.55/1955, oder des Protokolls, BGBl. Nr.78/1974, über die Rechtsstellung der Flüchtlinge ist,
-- 2. weder §10 Abs.4 noch die §§16 Abs.2 oder 17 Abs.4 Anwendung finden und
+§ 20. (1) Die Verleihung der Staatsbürgerschaft ist einem Fremden zunächst für den Fall zuzusichern, daß er binnen zwei Jahren das Ausscheiden aus dem Verband seines bisherigen Heimatstaates nachweist, wenn
+- 1. er nicht staatenlos ist;
+- 2. weder § 10 Abs. 6 noch die §§ 16 Abs. 2 oder 17 Abs. 4 Anwendung finden und
 - 3. ihm durch die Zusicherung das Ausscheiden aus dem Verband seines bisherigen Heimatstaates ermöglicht wird oder erleichtert werden könnte.
-(BGBl. Nr.170/1983, Art.I Z19)
-(2) Die Zusicherung ist zu widerrufen, wenn der Fremde auch nur eine der für die Verleihung der Staatsbürgerschaft (Erstreckung der Verleihung) erforderlichen Voraussetzungen nicht mehr erfüllt.
+(2) Die Zusicherung ist zu widerrufen, wenn der Fremde auch nur eine der für die Verleihung der Staatsbürgerschaft erforderlichen Voraussetzungen nicht mehr erfüllt.
+(3) Die Staatsbürgerschaft, deren Verleihung zugesichert wurde, ist zu verleihen, sobald der Fremde
+- 1. aus dem Verband seines bisherigen Heimatstaates ausgeschieden ist oder
+- 2. nachweist, daß ihm die für das Ausscheiden aus seinem bisherigen Staatsverband erforderlichen Handlungen nicht möglich oder nicht zumutbar waren.
+(4) Die Staatsbürgerschaft, deren Verleihung zugesichert wurde, kann verliehen werden, sobald der Fremde glaubhaft macht, daß er für das Ausscheiden aus seinem bisherigen Staatsverband Zahlungen zu entrichten gehabt hätte, die für sich allein oder im Hinblick auf den für die gesamte Familie erforderlichen Aufwand zum Anlaß außer Verhältnis gestanden wären.
+(5) Die Bestimmungen der Abs. 1 bis 4 gelten auch für die Erstreckung der Verleihung.
 
 ## § 21
 <!-- {"label":"§ 21","id":"NOR12061370","since":"1985-07-31"} -->
@@ -243,9 +263,9 @@ sofern die Kinder minderjährig, ledig und nicht infolge der Entziehung der Staa
 (3) Hat der Fremde, dem die Staatsbürgerschaft verliehen werden soll, das Gelöbnis mündlich abgelegt, so ist ihm der Bescheid im Anschluß daran auszuhändigen. Sonst ist der Bescheid derjenigen Person zuzustellen, die den Antrag auf Verleihung der Staatsbürgerschaft gestellt hat.
 
 ## § 24
-<!-- {"label":"§ 24","id":"NOR12061372","since":"1985-07-31"} -->
+<!-- {"label":"§ 24","id":"NOR12066947","since":"1999-01-01","amended_by":"BGBl. I Nr. 124/1998"} -->
 
-§24. Die Wiederaufnahme eines Verleihungsverfahrens darf aus den im §69 Abs.1 lit.b und c AVG1950, BGBl. Nr.172, genannten Gründen nur bewilligt oder verfügt werden, wenn der Betroffene hiedurch nicht staatenlos wird.
+§ 24. Die Wiederaufnahme eines Verleihungsverfahrens darf aus den im § 69 Abs. 1 Z 2 und 3 AVG, BGBl. Nr. 51/1991, genannten Gründen nur bewilligt oder verfügt werden, wenn der Betroffene hiedurch nicht staatenlos wird.
 
 ## § 25
 <!-- {"label":"§ 25","id":"NOR12066731","since":"1998-08-15","amended_by":"BGBl. I Nr. 123/1998"} -->
@@ -277,15 +297,16 @@ sofern die Kinder minderjährig, ledig und nicht infolge der Entziehung der Staa
 (3) Ein minderjähriger Staatsbürger, der das 14. Lebensjahr vollendet hat, verliert die Staatsbürgerschaft außerdem nur, wenn er der auf den Erwerb der fremden Staatsangehörigkeit gerichteten Willenserklärung (Abs. 1) seines gesetzlichen Vertreters oder der dritten Person (Abs. 2) vor dem Erwerb der fremden Staatsangehörigkeit ausdrücklich zugestimmt hat. (BGBl. Nr. 202/1985, Art. I Z 13)
 
 ## § 28
-<!-- {"label":"§ 28","id":"NOR12061376","since":"1985-07-31"} -->
+<!-- {"label":"§ 28","id":"NOR12066951","since":"1999-01-01","amended_by":"BGBl. I Nr. 124/1998"} -->
 
 §28. (1) Einem Staatsbürger ist für den Fall des Erwerbes einer fremden Staatsangehörigkeit (§27) die Beibehaltung der Staatsbürgerschaft zu bewilligen, wenn
-- 1. sie wegen der von ihm bereits erbrachten oder von ihm noch zu erwartenden Leistungen oder aus einem besonders berücksichtigungswürdigen Grunde im Interesse der Republik liegt; (BGBl. Nr.394/1973, Art.I Z10)
-- 2. der fremde Staat, dessen Staatsangehörigkeit er anstrebt, der Beibehaltung zustimmt, sofern eine solche Zustimmung in zwischenstaatlichen Verträgen vorgesehen ist, und
+- 1. sie wegen der von ihm bereits erbrachten und von ihm noch zu erwartenden Leistungen oder aus einem besonders berücksichtigungswürdigen Grunde im Interesse der Republik liegt und
+- 2. der fremde Staat, dessen Staatsangehörigkeit er anstrebt, der Beibehaltung zustimmt und
 - 3. die Voraussetzungen des §10 Abs.1 Z2 bis 4 sowie 6 und 8 sinngemäß erfüllt sind.
-(2) Die Beibehaltung der Staatsbürgerschaft darf nur auf schriftlichen Antrag und unter der Bedingung bewilligt werden, daß die fremde Staatsangehörigkeit binnen zwei Jahren erworben wird.
-(3) Der Antrag ist vom eigenberechtigten Staatsbürger persönlich zu unterfertigen. Ist der Staatsbürger nicht eigenberechtigt, so ist der Antrag für ihn entweder von seinem gesetzlichen Vertreter persönlich oder mit dessen schriftlicher Zustimmung von ihm selbst oder einer dritten Person zu unterfertigen. Der vom gesetzlichen Vertreter oder mit dessen schriftlicher Zustimmung von einer dritten Person gestellte Antrag bedarf der schriftlichen Zustimmung des minderjährigen Staatsbürgers, sofern dieser das 14. Lebensjahr vollendet hat. Ist jemand anderer als die Eltern oder die Wahleltern gesetzlicher Vertreter, so bedarf der Antrag oder die Zustimmung des gesetzlichen Vertreters ferner der Genehmigung des Vormundschafts- oder Pflegschaftsgerichts. (BGBl. Nr.202/1985, Art.I Z14)
-(4) Der Bescheid, mit dem die Beibehaltung der Staatsbürgerschaft bewilligt wird, ist schriftlich zu erlassen.
+(2) Dasselbe gilt für Staatsbürger, die die Voraussetzungen des Abs.1 Z2 und 3 erfüllen, wenn sie die Staatsbürgerschaft durch Abstammung erworben haben und in ihrem Privat- und Familienleben ein für die Beibehaltung besonders berücksichtigungswürdiger Grund vorliegt.
+(3) Die Beibehaltung der Staatsbürgerschaft darf nur auf schriftlichen Antrag und unter der Bedingung bewilligt werden, daß die fremde Staatsangehörigkeit binnen zwei Jahren erworben wird.
+(4) Der Antrag ist vom eigenberechtigten Staatsbürger persönlich zu unterfertigen. Ist der Staatsbürger nicht eigenberechtigt, so ist der Antrag für ihn entweder von seinem gesetzlichen Vertreter persönlich oder mit dessen schriftlicher Zustimmung von ihm selbst oder einer dritten Person zu unterfertigen. Der vom gesetzlichen Vertreter oder mit dessen schriftlicher Zustimmung von einer dritten Person gestellte Antrag bedarf der schriftlichen Zustimmung des minderjährigen Staatsbürgers, sofern dieser das 14. Lebensjahr vollendet hat. Ist jemand anderer als die Eltern oder die Wahleltern gesetzlicher Vertreter, so bedarf der Antrag oder die Zustimmung des gesetzlichen Vertreters ferner der Genehmigung des Vormundschafts- oder Pflegschaftsgerichts. (BGBl. Nr.202/1985, Art.I Z14)
+(5) Der Bescheid, mit dem die Beibehaltung der Staatsbürgerschaft bewilligt wird, ist schriftlich zu erlassen.
 
 ## § 29
 <!-- {"label":"§ 29","id":"NOR12061377","since":"1985-07-31"} -->
@@ -316,16 +337,15 @@ sofern sie minderjährig und ledig sind und ihm von Rechts wegen in die fremde S
 § 33. Einem Staatsbürger, der im Dienst eines fremden Staates steht, ist, sofern nicht schon § 32 anzuwenden ist, die Staatsbürgerschaft zu entziehen, wenn er durch sein Verhalten die Interessen oder das Ansehen der Republik erheblich schädigt.
 
 ## § 34
-<!-- {"label":"§ 34","id":"NOR12061382","since":"1985-07-31"} -->
+<!-- {"label":"§ 34","id":"NOR12066957","since":"1999-01-01","amended_by":"BGBl. I Nr. 124/1998"} -->
 
-§34. (1) Einem Staatsbürger ist die Staatsbürgerschaft ferner zu entziehen, wenn
+§ 34. (1) Einem Staatsbürger ist die Staatsbürgerschaft ferner zu entziehen, wenn
 - 1. er sie vor mehr als zwei Jahren durch Verleihung oder durch die Erstreckung der Verleihung nach diesem Bundesgesetz erworben hat,
-- 2. hiebei weder §10 Abs.4 noch die §§16 Abs.2 oder 17 Abs.4 angewendet worden sind,
-- 3. er am Tag der Verleihung (Erstreckung der Verleihung) kein Flüchtling im Sinne der Konvention vom 28.Juli 1951, BGBl. Nr.55/1955, oder des Protokolls, BGBl. Nr.78/1974, über die Rechtsstellung der Flüchtlinge gewesen ist und
-- 4. er trotz des Erwerbes der Staatsbürgerschaft seither aus Gründen, die er zu vertreten hat, eine fremde Staatsangehörigkeit beibehalten hat.
-(BGBl. Nr.170/1983, Art.I Z25)
-(2) Der betroffene Staatsbürger ist mindestens sechs Monate vor der beabsichtigten Entziehung der Staatsbürgerschaft über die Bestimmung des Abs.1 zu belehren.
-(3) Die Entziehung ist nach Ablauf der im Abs.1 Z1 genannten Frist ohne unnötigen Aufschub schriftlich zu verfügen. Nach Ablauf von sechs Jahren nach der Verleihung (Erstreckung der Verleihung) ist die Entziehung nicht mehr zulässig.
+- 2. hiebei weder § 10 Abs. 6 noch die §§ 16 Abs. 2 oder 17 Abs. 4 angewendet worden sind,
+- 3. er trotz des Erwerbes der Staatsbürgerschaft seither aus Gründen, die er zu vertreten hat, eine fremde Staatsangehörigkeit beibehalten hat.
+(BGBl. Nr. 170/1983, Art. I Z 25)
+(2) Der betroffene Staatsbürger ist mindestens sechs Monate vor der beabsichtigten Entziehung der Staatsbürgerschaft über die Bestimmung des Abs. 1 zu belehren.
+(3) Die Entziehung ist nach Ablauf der im Abs. 1 Z 1 genannten Frist ohne unnötigen Aufschub schriftlich zu verfügen. Nach Ablauf von sechs Jahren nach der Verleihung (Erstreckung der Verleihung) ist die Entziehung nicht mehr zulässig.
 
 ## § 35
 <!-- {"label":"§ 35","id":"NOR12061383","since":"1985-07-31"} -->
@@ -334,9 +354,9 @@ sofern sie minderjährig und ledig sind und ihm von Rechts wegen in die fremde S
 (BGBl. Nr.170/1983, Art.I Z26)
 
 ## § 36
-<!-- {"label":"§ 36","id":"NOR12061384","since":"1985-07-31"} -->
+<!-- {"label":"§ 36","id":"NOR12066949","since":"1999-01-01","amended_by":"BGBl. I Nr. 124/1998"} -->
 
-§36. Hält sich derjenige, dem die Staatsbürgerschaft entzogen werden soll, im Ausland auf und wurde eine Zustellung an ihn bereits erfolglos versucht, so ist §11 AVG1950, BGBl. Nr.172, auch dann anzuwenden, wenn sein Aufenthalt bekannt ist.
+§ 36. Hält sich derjenige, dem die Staatsbürgerschaft entzogen werden soll, im Ausland auf und wurde eine Zustellung an ihn bereits erfolglos versucht, so ist § 11 AVG, BGBl. Nr. 51/1991, auch dann anzuwenden, wenn sein Aufenthalt bekannt ist.
 
 ## § 37
 <!-- {"label":"§ 37","id":"NOR12067047","since":"1998-01-01","amended_by":"BGBl. I Nr. 30/1998"} -->
@@ -354,10 +374,10 @@ sofern sie minderjährig und ledig sind und ihm von Rechts wegen in die fremde S
 (2) Die Voraussetzungen des Abs. 1 Z 2 und 3 entfallen, wenn der Verzichtende seit mindestens fünf Jahren ununterbrochen seinen Hauptwohnsitz außerhalb des Gebietes der Republik hat.
 
 ## § 38
-<!-- {"label":"§ 38","id":"NOR12061386","since":"1985-07-31"} -->
+<!-- {"label":"§ 38","id":"NOR12066953","since":"1999-01-01","amended_by":"BGBl. I Nr. 124/1998"} -->
 
-§38. (1) Die Verzichtserklärung ist in schriftlicher Form bei der nach §39 zuständigen Behörde abzugeben. §28 Abs.3 ist sinngemäß mit der Maßgabe anzuwenden, daß die Zustimmung des gesetzlichen Vertreters und des Minderjährigen, der das 14. Lebensjahr vollendet hat, oder die Genehmigung des Gerichtes auch nach der Abgabe der Verzichtserklärung erteilt werden kann. (BGBl. Nr.202/1985, Art.I Z18)
-(2) Die Behörde (§39) hat festzustellen, ob die für den Verzicht vorgesehenen Voraussetzungen erfüllt sind. Bejahendenfalls hat sie auszusprechen, daß der Verzichtende die Staatsbürgerschaft in dem Zeitpunkt, in dem der Verzicht bei ihr eingelangt ist, verloren hat.
+§ 38. (1) Die Verzichtserklärung ist in schriftlicher Form bei der nach § 39 zuständigen Behörde abzugeben. § 28 Abs. 4 ist sinngemäß mit der Maßgabe anzuwenden, daß die Zustimmung des gesetzlichen Vertreters und des Minderjährigen, der das 14. Lebensjahr vollendet hat, oder die Genehmigung des Gerichtes auch nach der Abgabe der Verzichtserklärung erteilt werden kann. (BGBl. Nr. 202/1985, Art. I Z 18)
+(2) Die Behörde (§ 39) hat festzustellen, ob die für den Verzicht vorgesehenen Voraussetzungen erfüllt sind. Bejahendenfalls hat sie auszusprechen, daß der Verzichtende die Staatsbürgerschaft in dem Zeitpunkt, in dem der Verzicht bei ihr eingelangt ist, verloren hat.
 (3) Der Bescheid, mit dem der Verlust der Staatsbürgerschaft infolge Verzichtes festgestellt wird, ist schriftlich zu erlassen.
 
 ## § 39
@@ -368,13 +388,18 @@ sofern sie minderjährig und ledig sind und ihm von Rechts wegen in die fremde S
 § 39. (1) Zur Erlassung von Bescheiden in Angelegenheiten der Staatsbürgerschaft ist unbeschadet des § 41 die Landesregierung zuständig.
 (2) Örtlich zuständig ist jene Landesregierung, in deren Bereich die Person, auf die sich der Bescheid bezieht, ihren Hauptwohnsitz hat, sonst die Landesregierung, in deren Bereich die Evidenzstelle (§ 49 Abs. 2) liegt. Die Zuständigkeit zur Erstreckung der Verleihung richtet sich nach der Zuständigkeit zur Verleihung der Staatsbürgerschaft.
 
+## § 40
+<!-- {"label":"§ 40","id":"NOR12066959","since":"1999-01-01","amended_by":"BGBl. I Nr. 124/1998"} -->
+
+§ 40. (Verfassungsbestimmung) Der Antrag gemäß § 28 kann auch bei der gemäß § 41 Abs. 2 zuständigen Vertretungsbehörde eingebracht werden, die sie an die Behörde weiterzuleiten hat.
+
 ## § 41
-<!-- {"label":"§ 41","id":"NOR12064737","since":"1995-01-01","amended_by":"BGBl. Nr. 505/1994"} -->
+<!-- {"label":"§ 41","id":"NOR12066961","since":"1999-01-01","amended_by":"BGBl. I Nr. 124/1998"} -->
 
 § 41. (1) Zur Ausstellung von Bestätigungen in Angelegenheiten der Staatsbürgerschaft und zur Entscheidung über derartige Anträge ist jene Gemeinde (Gemeindeverband) zuständig, in deren Bereich die Person, auf die sich die Bestätigung bezieht, ihren Hauptwohnsitz hat. Zur Ausstellung von Bestätigungen für eine verstorbene Person ist die Gemeinde (Gemeindeverband) zuständig, in der diese Person im Zeitpunkt ihres Todes den Hauptwohnsitz hatte.
-(2) (Verfassungsbestimmung) Liegt der Hauptwohnsitz dieser Person nicht im Gebiet der Republik, so ist das österreichische Berufskonsulat, wo jedoch ein solches nicht besteht, die österreichische diplomatische Vertretungsbehörde zuständig, in deren Bereich der Hauptwohnsitz liegt. Die Vertretungsbehörden haben hiebei das AVG 1950, BGBl. Nr. 172, anzuwenden; über die Berufung gegen einen Bescheid, womit der Antrag auf Ausstellung einer Bestätigung abgewiesen wird, entscheidet die Landesregierung.
+(2) (Verfassungsbestimmung) Liegt der Hauptwohnsitz dieser Person nicht im Gebiet der Republik, so ist das österreichische Berufskonsulat, wo jedoch ein solches nicht besteht, die österreichische diplomatische Vertretungsbehörde zuständig, in deren Bereich der Hauptwohnsitz liegt. Die Vertretungsbehörden haben hiebei das AVG, BGBl. Nr. 51/1991, anzuwenden; über die Berufung gegen einen Bescheid, womit der Antrag auf Ausstellung einer Bestätigung abgewiesen wird, entscheidet die Landesregierung.
 (3) Ergibt sich auch aus Abs. 2 erster Satz keine örtliche Zuständigkeit, so ist die Evidenzstelle (§ 49 Abs. 2) zuständig.
-(Anm.: Abs. 4 entfällt; BGBl. Nr. 170/1983, Art. I Z 32)
+(4) Erwirbt ein im Bundesgebiet niedergelassener Fremder die Staatsbürgerschaft anders als durch Abstammung, so hat die Behörde (§ 39) hievon jene Fremdenpolizeibehörde erster Instanz in Kenntnis zu setzen, in deren Sprengel der Hauptwohnsitz des Betroffenen liegt; handelt es sich dabei um eine Bundespolizeidirektion, so ist auch die Einwanderungsbehörde erster Instanz (§ 89 Abs. 1 FrG) entsprechend zu informieren. Die Behörde hat hiebei den Namen, Geschlecht, Geburtsdatum, Geburtsort, Adresse und bisherige Staatsangehörigkeit des Betroffenen anzuführen und das Datum des Erwerbs der Staatsbürgerschaft mitzuteilen.
 
 ## § 42
 <!-- {"label":"§ 42","id":"NOR12061390","since":"1985-07-31"} -->
@@ -403,9 +428,9 @@ sofern sie minderjährig und ledig sind und ihm von Rechts wegen in die fremde S
 (BGBl. Nr. 394/1973, Art. I Z 13)
 
 ## § 46
-<!-- {"label":"§ 46","id":"NOR12061394","since":"1985-07-31"} -->
+<!-- {"label":"§ 46","id":"NOR12066955","since":"1999-01-01","amended_by":"BGBl. I Nr. 124/1998"} -->
 
-§46. (1) Die Form der gemäß §23 Abs.1, §25 Abs.3, §28 Abs.4, §30 Abs.1, §38 Abs.3, §44 und §58c Abs.2 auszufertigenden Urkunden wird durch Verordnung des Bundesministers für Inneres bestimmt. Hiebei ist darauf Bedacht zu nehmen, daß diese Urkunden ein zweckentsprechendes Ausmaß und ein ihrer Bedeutung angemessenes Aussehen erhalten und daß ihre Nachmachung oder Verfälschung nach Möglichkeit verhindert wird. (BGBl. Nr.170/1983, Art.I Z37)
+§46. (1) Die Form der gemäß §23 Abs.1, §25 Abs.3, §28 Abs.5, §30 Abs.1, §38 Abs.3, §44 und §58c Abs.2 auszufertigenden Urkunden wird durch Verordnung des Bundesministers für Inneres bestimmt. Hiebei ist darauf Bedacht zu nehmen, daß diese Urkunden ein zweckentsprechendes Ausmaß und ein ihrer Bedeutung angemessenes Aussehen erhalten und daß ihre Nachmachung oder Verfälschung nach Möglichkeit verhindert wird. (BGBl. Nr.170/1983, Art.I Z37)
 (2) Der Bundesminister für Inneres kann im Interesse der einheitlichen Ausgestaltung der im Abs.1 genannten Urkunden und zur Verhinderung ihrer Nachmachung oder Verfälschung anordnen, daß für die Ausfertigung dieser Urkunden nur solche Vordrucke verwendet werden dürfen, die in den vom Bundesminister für Inneres bestimmten Druckereien hergestellt worden sind. (BGBl. Nr.170/1983, Art.I Z38)
 
 ## § 47
@@ -545,13 +570,13 @@ der Dienstantritt eines Fremden als Ordentlicher Universitätsprofessor oder als
 (3) (Verfassungsbestimmung) Die §§ 10 Abs. 6 und 40 in der Fassung des Bundesgesetzes BGBl. I Nr. 124/1998 treten mit 1. Jänner 1999 in Kraft.
 
 ## § 66
-<!-- {"label":"§ 66","id":"NOR12064227","since":"1993-07-31","amended_by":"BGBl. Nr. 521/1993"} -->
+<!-- {"label":"§ 66","id":"NOR12066963","since":"1999-01-01","amended_by":"BGBl. I Nr. 124/1998"} -->
 
 **Vollziehung**
 §66. Mit der Vollziehung dieses Bundesgesetzes sind betraut:
 - 1. soweit sie dem Bund zukommt, hinsichtlich
-  - a) des §10 Abs.4 die Bundesregierung;
-  - b) des §7a Abs.5, §19 Abs.3, §27 Abs.2 letzter Satz, §28 Abs.3 letzter Satz, §29 Abs.2 letzter Satz sowie §53 Z2 und 3 der Bundesminister für Justiz im Einvernehmen mit dem Bundesminister für Inneres;
+  - a) des §10 Abs.6 die Bundesregierung;
+  - b) des §7a Abs.5, §19 Abs.3, §27 Abs.2 letzter Satz, §28 Abs.4 letzter Satz, §29 Abs.2 letzter Satz sowie §53 Z2 und 3 der Bundesminister für Justiz im Einvernehmen mit dem Bundesminister für Inneres;
   - c) des §41 Abs.2, §53 Z4 sowie §58c Abs.3 der Bundesminister für auswärtige Angelegenheiten im Einvernehmen mit dem Bundesminister für Inneres;
   - d) des §53 Z6 der Bundesminister für Wissenschaft und Forschung im Einvernehmen mit dem Bundesminister für Inneres;
   - e) des §58c Abs.4 der Bundesminister für Finanzen;
