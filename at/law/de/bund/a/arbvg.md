@@ -195,7 +195,7 @@ Kollektivvertragsangehörigkeit
 <!-- {"label":"§ 21","id":"NOR12109778","since":"1995-01-01","amended_by":"BGBl. Nr. 624/1994"} -->
 
 Kundmachung und Veröffentlichung der Satzung
-§ 21. (1) Die Erklärung eines Kollektivvertrages zur Satzung ist durch Verlautbarung im „Amtsblatt zur Wiener Zeitung'', der volle Wortlaut der Satzung in den amtlichen Nachrichten des Bundesministeriums für soziale Verwaltung kundzumachen. In der Kundmachung der Satzungserklärung ist auf die Veröffentlichung des Wortlautes der Satzung in den amtlichen Nachrichten des Bundesministeriums für soziale Verwaltung hinzuweisen. Die Kosten der Kundmachung der Erklärung eines Kollektivvertrages zur Satzung und der Veröffentlichung ihres Inhaltes trägt der Bund. Die Satzung ist einem Kataster einzuverleiben.
+§ 21. (1) Die Erklärung eines Kollektivvertrages zur Satzung und der volle Wortlaut der Satzung sind im „Amtsblatt zur Wiener Zeitung'' kundzumachen. Die Kundmachungskosten hat der Bund zu tragen. Die Satzung ist einem Kataster einzuverleiben.
 (2) Das Bundeseinigungsamt hat dem Bundesministerium für soziale Verwaltung und jedem für Arbeits- und Sozialrechtssachen zuständigen Gerichtshof eine Ausfertigung der Satzung (Satzungserklärung und Wortlaut der Satzung) mit Angabe des Datums der Kundmachung im „Amtsblatt zur Wiener Zeitung'' und der Katasterzahl zu übermitteln sowie das Erlöschen einer Satzung bekanntzugeben.
 
 ## § 22
@@ -582,9 +582,10 @@ Durchführung der Wahl
 ## § 61
 <!-- {"label":"§ 61","id":"NOR12109779","since":"1995-01-01","amended_by":"BGBl. Nr. 624/1994"} -->
 
-Tätigkeitsdauer des Betriebsrates
+**Tätigkeitsdauer des Betriebsrates**
 § 61. (1) Die Tätigkeitsdauer des Betriebsrates beträgt vier Jahre. Sie beginnt mit dem Tage der Konstituierung oder mit Ablauf der Tätigkeitsdauer des früheren Betriebsrates, wenn die Konstituierung vor diesem Zeitpunkt erfolgte.
-(2) Erklärt das Gericht die Wahl eines Betriebsrates auf Grund einer Anfechtung nach § 59 Abs. 1 oder 2 für ungültig, so führt der frühere Betriebsrat die laufenden Geschäfte bis zur Konstituierung des neu gewählten Betriebsrates, höchstens jedoch bis zum Ablauf von drei Monaten, ab dem Tag der Ungültigkeitserklärung gerechnet, weiter. Dies gilt nicht, wenn die Tätigkeitsdauer des früheren Betriebsrates gemäß § 62 vorzeitig geendet hat.
+(2) Erklärt das Gericht die Wahl eines Betriebsrates auf Grund einer Anfechtung nach § 59 Abs. 1 oder 2 für ungültig, so führt – vorbehaltlich des Abs. 2a – der frühere Betriebsrat die laufenden Geschäfte bis zur Konstituierung des neu gewählten Betriebsrates, höchstens jedoch bis zum Ablauf von drei Monaten, ab dem Tag der Ungültigkeitserklärung gerechnet, weiter. Dies gilt nicht, wenn die Tätigkeitsdauer des früheren Betriebsrates gemäß § 62 vorzeitig geendet hat.
+(2a) Erklärt ein erstes Urteil eines Gerichts erster Instanz die Wahl eines Betriebsrates auf Grund einer Anfechtung nach § 59 Abs. 1 für ungültig, so hat der Betriebsrat seine Tätigkeit bis zur rechtskräftigen Entscheidung über die Anfechtungsklage, längstens aber bis zum Ablauf der vierjährigen Tätigkeitsdauer (Abs. 1) fortzusetzen, es sei denn, es wird ein neuer Betriebsrat gewählt. Für die Einberufung der Betriebs(Gruppen-, Betriebshaupt)versammlung zur Wahl des Wahlvorstandes gelten die Bestimmungen des § 45 Abs. 2. Wird ein neuer Betriebsrat gewählt, so endet die Fortsetzungsbefugnis des Betriebsrates, dessen Wahl angefochten worden ist, mit der Konstituierung des neu gewählten Betriebsrates.
 (3) Die nach Beginn der Tätigkeitsdauer (Abs. 1) gesetzten Rechtshandlungen eines Betriebsrates werden in ihrer Gültigkeit durch die zufolge einer Wahlanfechtung nachträglich erfolgte Aufhebung der Betriebsratswahl nicht berührt.
 
 ## § 62

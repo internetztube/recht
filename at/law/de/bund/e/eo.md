@@ -13,7 +13,7 @@ language_status: "official"
 # Exekutionsordnung
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR12020922","since":"1983-05-01","amended_by":"BGBl. Nr. 135/1983"} -->
+<!-- {"label":"§ 1","id":"NOR12037736","since":"1995-01-01","amended_by":"BGBl. Nr. 624/1994"} -->
 
 Erster Theil.
 Execution.
@@ -34,7 +34,7 @@ Executionstitel im Sinne des gegenwärtigen Gesetzes sind die nachfolgenden im G
 - 8. rechtskräftige Erkenntnisse der Strafgerichte, welche über die Kosten des Strafverfahrens oder über die privatrechtlichen Ansprüche ergehen oder eine bestellte Sicherheit für verfallen erklären;
 - 9. rechtskräftige Beschlüsse und Entscheidungen der Civil- und Strafgerichte, wodurch gegen Parteien oder deren Vertreter Geldstrafen oder Geldbußen verhängt werden;
 - 10. Entscheidungen über privatrechtliche Ansprüche, welche von Verwaltungsbehörden oder anderen hiezu berufenen öffentlichen Organen gefällt wurden und einem die Execution hemmenden Rechtszuge nicht mehr unterworfen sind, sofern die Execution durch gesetzliche Bestimmungen den Gerichten überwiesen ist;
-- 11. rechtskräftige Urteile, Zahlungsbefehle und Beschlüsse der Arbeitsgerichte und die vor ihnen geschlossenen Vergleiche;
+- 11. Bescheide der Versicherungsträger (§ 66 ASGG), mit denen Leistungen zuerkannt oder zurückgefordert werden;
 - 12. in Angelegenheiten des öffentlichen Rechtes ergangene rechtskräftige Erkenntnisse des Reichsgerichtes, der Verwaltungsbehörden oder anderer hiezu berufener öffentlicher Organe, sofern die Execution durch gesetzliche Bestimmungen den Gerichten überwiesen ist;
 - 13. die über directe Steuern und Gebüren sowie über Landes-, Bezirks- und Gemeindezuschläge ausgefertigten, nach den darüber bestehenden Vorschriften vollstreckbaren Zahlungsaufträge und Rückstandsausweise;
 - 14. rechtskräftige Entscheidungen der in Z. 10 und 12 genannten Behörden und öffentlichen Organe, durch welche Geldstrafen oder Geldbußen verhängt werden oder der Ersatz der Kosten eines Verfahrens auferlegt wird, soferne die Execution durch gesetzliche Bestimmungen den Gerichten überwiesen ist;
@@ -83,14 +83,14 @@ Soll aus einem der im § 1 Z. 8 und 10 bis 17, bezeichneten Exekutionstitel, aus
 Wenn zur Exekutionsbewilligung das Exekutionsgericht berufen ist und im Falle des § 18 Z. 3, derjenige, wider den die Exekution geführt werden soll (Verpflichteter), bei mehreren inländischen Bezirksgerichten seinen allgemeinen Gerichtsstand in Streitsachen hat oder wenn wegen der Lage des Vermögens, auf das Exekution geführt werden soll, oder wegen des gleichzeitigen Ansuchens mehrerer Exekutionsarten in verschiedenen Gerichtssprengeln einleitende Exekutionshandlungen vorzunehmen sein würden, so hat der Gläubiger die Wahl, bei welchem der zum Einschreiten als Exekutionsgericht zuständigen Gerichte er um Bewilligung der Exekution ansuchen wolle.
 
 ## § 7
-<!-- {"label":"§ 7","id":"NOR12020928","since":"1929-07-31","amended_by":"BGBl. Nr. 222/1929"} -->
+<!-- {"label":"§ 7","id":"NOR12037737","since":"1995-01-01","amended_by":"BGBl. Nr. 624/1994"} -->
 
-§. 7.
-(1) Die Execution darf nur bewilligt werden, wenn aus dem Executionstitel nebst der Person des Berechtigten und Verpflichteten auch Gegenstand, Art, Umfang und Zeit der geschuldeten Leistung oder Unterlassung zu entnehmen sind.
+**§. 7.**
+(1) Die Execution darf nur bewilligt werden, wenn aus dem Executionstitel – im Fall des § 308a Abs. 5 im Zusammenhalt mit einer Entscheidung nach § 292k – nebst der Person des Berechtigten und Verpflichteten auch Gegenstand, Art, Umfang und Zeit der geschuldeten Leistung oder Unterlassung zu entnehmen sind.
 (2) Vor Eintritt der Fälligkeit einer Forderung und vor Ablauf der in einem Urtheile oder in einem anderen Executionstitel für die Leistung bestimmten Frist kann die Execution nicht bewilligt werden. Ist der Fälligkeitstag oder das Ende der Leistungsfrist im Executionstitel weder durch Angabe eines Kalendertages, noch durch Angabe eines kalendermäßig feststehenden Anfangspunktes der Frist bestimmt, oder ist im Executionstitel die Vollstreckbarkeit des Anspruches von dem seitens des Berechtigten zu beweisenden Eintritte einer Thatsache, namentlich von einer vorangegangenen Leistung des Berechtigten abhängig gemacht, so muss der Eintritt der hienach für die Fälligkeit oder Vollstreckbarkeit maßgebenden Thatsachen mittels öffentlicher oder öffentlich beglaubigter Urkunden bewiesen werden.
 (3) Die gesetzwidrig oder irrtümlich erteilte Bestätigung der Vollstreckbarkeit ist von dem Gerichte, das sie erteilt hat, von Amts wegen oder auf Antrag eines Beteiligten durch Beschluß aufzuheben. Der Beschluß ist allen Beteiligten zuzustellen.
-(4) Ist die Bestätigung der Vollstreckbarkeit für einen der im § 1 Z. 13, oder im § 3 Absatz 2, des Gesetzes vom 21. Juli 1925, B. G. Bl. Nr. 276, angeführten Exekutionstitel gesetzwidrig oder irrtümlich erteilt worden, so sind Anträge auf Aufhebung der Bestätigung bei jener Stelle anzubringen, von der der Exekutionstitel ausgegangen ist.
-(5) Mit dem Antrage auf Aufhebung der Bestätigung kann der Antrag auf Einstellung (§ 39 Z. 9) oder auf Aufschiebung (§ 42 Absatz 2) verbunden werden; diese Anträge sind, wenn sie nicht beim Exekutionsgericht gestellt werden, an dieses zur Erledigung zu leiten.
+(4) Ist die Bestätigung der Vollstreckbarkeit für einen der im § 1 Z 13, oder im § 3 Absatz 2, des Gesetzes vom 21. Juli 1925, B. G. Bl. Nr. 276, angeführten Exekutionstitel gesetzwidrig oder irrtümlich erteilt worden, so sind Anträge auf Aufhebung der Bestätigung bei jener Stelle anzubringen, von der der Exekutionstitel ausgegangen ist.
+(5) Mit dem Antrage auf Aufhebung der Bestätigung kann der Antrag auf Einstellung (§ 39 Z 9) oder auf Aufschiebung (§ 42 Absatz 2) verbunden werden; diese Anträge sind, wenn sie nicht beim Exekutionsgericht gestellt werden, an dieses zur Erledigung zu leiten.
 (6) Das Recht, die Exekutionsbewilligung auf Grund eines ausländischen Exekutionstitels oder auf Grund von Schiedssprüchen durch Rekurs oder durch die Klage nach § 36 anzufechten, bleibt unberührt.
 
 ## § 8
@@ -287,26 +287,26 @@ Der Vollzug der Execution ist als begonnen anzusehen, sobald das Ersuchen um den
 (2) Eine bei Lebzeiten des Verpflichteten begonnene Execution auf Liegenschaften kann ohne vorherige Bestellung eines einstweiligen Nachlassvertreters fortgeführt werden, wenn die zur Einleitung der Zwangsverwaltung oder Zwangsversteigerung nothwendige bücherliche Anmerkung noch vor dem Tode des Verpflichteten erfolgt ist.
 
 ## § 35
-<!-- {"label":"§ 35","id":"NOR12020957","since":"1989-08-01","amended_by":"BGBl. Nr. 343/1989"} -->
+<!-- {"label":"§ 35","id":"NOR12037738","since":"1995-01-01","amended_by":"BGBl. Nr. 624/1994"} -->
 
-Einwendungen gegen den Anspruch.
-§. 35.
+**Einwendungen gegen den Anspruch.**
+**§. 35.**
 (1) Gegen den Anspruch, zu dessen Gunsten Execution bewilligt wurde, können im Zuge des Executionsverfahrens nur insofern Einwendungen erhoben werden, als diese auf den Anspruch aufhebenden oder hemmenden Thatsachen beruhen, die erst nach Entstehung des diesem Verfahren zugrunde liegenden Executionstitels eingetreten sind. Falls jedoch dieser Executionstitel in einer gerichtlichen Entscheidung besteht, ist der Zeitpunkt maßgebend, bis zu welchem der Verpflichtete von den bezüglichen Thatsachen im vorausgegangenen gerichtlichen Verfahren wirksam Gebrauch machen konnte.
-(2) Diese Einwendungen sind, unbeschadet eines allfälligen Recurses gegen die Executionsbewilligung, im Wege der Klage bei dem Gerichte geltend zu machen, bei dem die Bewilligung der Execution in erster Instanz beantragt wurde. Einwendungen gegen einen Anspruch, der sich auf einen der im §. 1 Z 10 und 12 bis 14 angeführten Executionstitel stützt, sind bei jener Behörde anzubringen, von welcher der Executionstitel ausgegangen ist.
+(2) Diese Einwendungen sind, unbeschadet eines allfälligen Recurses gegen die Executionsbewilligung, im Wege der Klage bei dem Gerichte geltend zu machen, bei dem die Bewilligung der Execution in erster Instanz beantragt wurde. Ist der Exekutionstitel in einer Arbeitsrechtssache nach § 50 ASGG ergangen, so sind die Einwendungen bei dem Gericht geltend zu machen, bei dem der Prozeß in erster Instanz anhängig war. Einwendungen gegen einen Anspruch, der sich auf einen der im §. 1 Z 10 und 12 bis 14 angeführten Executionstitel stützt, sind bei jener Behörde anzubringen, von welcher der Executionstitel ausgegangen ist.
 (3) Alle Einwendungen, die der Verpflichtete zur Zeit der Erhebung der Klage oder zur Zeit des Einschreitens bei einer der im vorigen Absatze bezeichneten Behörden vorzubringen imstande war, müssen bei sonstigem Ausschlusse gleichzeitig geltend gemacht werden.
 (4) Wenn den Einwendungen rechtskräftig stattgegeben wird, ist die Execution einzustellen.
 
 ## § 36
-<!-- {"label":"§ 36","id":"NOR12020958","since":"1992-03-01","amended_by":"BGBl. Nr. 628/1991"} -->
+<!-- {"label":"§ 36","id":"NOR12037739","since":"1995-01-01","amended_by":"BGBl. Nr. 624/1994"} -->
 
-Einwendungen gegen die Executionsbewilligung.
-§. 36.
+**Einwendungen gegen die Executionsbewilligung.**
+**§. 36.**
 (1) Wenn der Verpflichtete bestreitet:
 - 1. dass die für die Fälligkeit oder Vollstreckbarkeit des Anspruches maßgebenden Thatsachen (§. 7 Absatz 2) oder die angenommene Rechtsnachfolge (§. 9) eingetreten seien;
 - 2. daß sich der Anspruch, zu dessen Hereinbringung die Exekution bewilligt wurde, auf Grund einer Wertsicherungsklausel ergibt;
 - 3. wenn er behauptet, dass der betreibende Gläubiger auf die Einleitung der Execution überhaupt oder für eine einstweilen noch nicht abgelaufene Frist verzichtet hat,
 so hat er seine bezüglichen Einwendungen, falls sie nicht mittels Recurs gegen die Executionsbewilligung angebracht werden können, im Wege der Klage geltend zu machen.
-(2) Die Klage ist bei dem Gerichte anzubringen, bei dem die Bewilligung der Execution in erster Instanz beantragt wurde. Auf diese Klage finden die Bestimmungen des §. 35, vorletzter Absatz, über die Verbindung aller Einwendungen, die der Verpflichtete zur Zeit der Erhebung der Klage vorzubringen imstande war, sinngemäße Anwendung.
+(2) Die Klage ist bei dem Gericht anzubringen, bei dem die Bewilligung der Exekution in erster Instanz beantragt wurde. Ist der Exekutionstitel in einer Arbeitsrechtssache nach § 50 ASGG ergangen, so ist die Klage bei dem Gericht anzubringen, bei dem der Prozeß in erster Instanz anhängig war. Die Bestimmungen des § 35 vorletzter Absatz über die Verbindung aller Einwendungen, die der Verpflichtete zur Zeit der Erhebung der Klage vorzubringen imstande war, sind sinngemäß anzuwenden.
 (3) Wenn der Klage rechtskräftig stattgegeben wird, ist die Execution einzustellen.
 
 ## § 37
@@ -468,7 +468,7 @@ Im Executionsverfahren können die Parteien und sonstigen Betheiligten sowohl in
 (3) Eine Abschrift des Protokolles über einen mündlich vorgebrachten Antrag ist dem Gegner bei der Mittheilung des Beschlusses nur dann zuzustellen, wenn das Protokoll für die Beurtheilung der Gesetzmäßigkeit des gefaßten Beschlusses wesentliche aus dem Beschlusse selbst nicht ersichtliche Angaben enthält.
 
 ## § 54
-<!-- {"label":"§ 54","id":"NOR12020976","since":"1992-03-01","amended_by":"BGBl. Nr. 628/1991"} -->
+<!-- {"label":"§ 54","id":"NOR12037740","since":"1995-01-01","amended_by":"BGBl. Nr. 624/1994"} -->
 
 §. 54.
 (1) Der Antrag auf Executionsbewilligung muss neben den sonst vorgeschriebenen besonderen Angaben und Belegen enthalten:
@@ -480,7 +480,7 @@ Im Executionsverfahren können die Parteien und sonstigen Betheiligten sowohl in
 anzugeben;
 - 3. die Bezeichnung der anzuwendenden Executionsmittel und bei
 Execution auf das Vermögen, die Bezeichnung der Vermögenstheile, auf welche Execution geführt werden soll, sowie des Ortes, wo sich dieselben befinden, und endlich alle jene Angaben, welche nach Beschaffenheit des Falles für die vom bewilligenden Gerichte oder vom Executionsgerichte im Interesse der Executionsführung zu erlassenden Verfügungen von Wichtigkeit sind.
-(2) Stützt sich der Antrag auf einen der im §. 1 Z. 8, 10 bis 12 und 14 angeführten Executionstitel oder auf den von einem Strafgerichte erlassenen Strafbeschluss (§. 1 Z. 9), so muss vom betreibenden Gläubiger eine Bestätigung der erkennenden oder verfügenden Behörde darüber beigebracht werden, dass die Entscheidung oder Verfügung einem die Vollstreckbarkeit hemmenden Rechtszuge nicht unterliegt. Bei Schiedssprüchen (§ 1 Z 16) ist eine Bestätigung der Rechtskraft und der Vollstreckbarkeit im Sinn des § 594 Abs. 2 ZPO beizubringen.
+(2) Stützt sich der Antrag auf einen der im § 1 Z 8, 10, 12 und 14 angeführten Executionstitel oder auf den von einem Strafgerichte erlassenen Strafbeschluss (§. 1 Z. 9), so muss vom betreibenden Gläubiger eine Bestätigung der erkennenden oder verfügenden Behörde darüber beigebracht werden, dass die Entscheidung oder Verfügung einem die Vollstreckbarkeit hemmenden Rechtszuge nicht unterliegt. Bei Schiedssprüchen (§ 1 Z 16) ist eine Bestätigung der Rechtskraft und der Vollstreckbarkeit im Sinn des § 594 Abs. 2 ZPO beizubringen.
 
 ## § 54a
 <!-- {"label":"§ 54a","id":"NOR12020977","since":"1992-03-01","amended_by":"BGBl. Nr. 628/1991"} -->
@@ -2458,25 +2458,25 @@ Recurs.
 Gegen Beschlüsse, durch welche die Verwahrung gepfändeter Gegenstände, deren Schätzung vor dem Versteigerungstermine, die Übersendung an einen anderen Ort zum Zwecke des Verkaufes oder die Einbeziehung der gepfändeten Gegenstände in die in Ansehung anderer Pfandstücke bewilligte Versteigerung angeordnet oder ein Verwahrer ernannt wird, ferner gegen den Beschluss, welcher den Versteigerungstermin bestimmt, findet ein Recurs nicht statt.
 
 ## § 290
-<!-- {"label":"§ 290","id":"NOR12037588","since":"1994-07-01","amended_by":"BGBl. Nr. 314/1994"} -->
+<!-- {"label":"§ 290","id":"NOR12037741","since":"1995-01-01","amended_by":"BGBl. Nr. 624/1994"} -->
 
 Zweite Abtheilung.
 Exekution auf Geldforderungen.
 Unpfändbare Forderungen.
 § 290. (1) Unpfändbar sind Forderungen auf folgende Leistungen:
 - 1. Aufwandsentschädigungen, soweit sie den in Ausübung der Berufstätigkeit tatsächlich erwachsenden Mehraufwand abgelten, insbesondere für auswärtige Arbeiten, für Arbeitsmaterial und Arbeitsgerät, das vom Arbeitnehmer selbst beigestellt wird, sowie für Kauf und Reinigen typischer Arbeitskleidung;
-- 2. gesetzliche Beihilfen und Zulagen, die zur Abdeckung des Mehraufwands wegen körperlicher oder geistiger Behinderung, Hilflosigkeit oder Pflegebedürftigkeit zu gewähren sind, wie zB der Hilflosenzuschuß und die Hilflosenzulage;
+- 2. gesetzliche Beihilfen und Zulagen, die zur Abdeckung des Mehraufwands wegen körperlicher oder geistiger Behinderung, Hilflosigkeit oder Pflegebedürftigkeit zu gewähren sind, wie zB das Pflegegeld;
 - 3. Beihilfen des Arbeitsmarktservice, soweit sie nicht unter § 290a Abs. 1 Z 8 fallen, sowie einem Versehrten gewährte berufliche Maßnahmen der Rehabilitation, die die Fortsetzung der Erwerbstätigkeit ermöglichen;
 - 4. Ersatz der Kosten, die der Arbeitnehmer für seine Vertretung aufwenden muß;
 - 5. Beiträge für Bestattungskosten;
 - 6. Rückersätze und Kostenvergütungen für Sachleistungsansprüche sowie Kostenersätze aus der gesetzlichen Sozialversicherung und Entschädigungen für aufgewendete Heilungskosten;
 - 7. Leistungen aus dem Unterstützungsfonds und besondere Unterstützungen nach den Sozialversicherungsgesetzen;
 - 8. gesetzliche Beihilfen zur Zahlung des Mietzinses oder zur Deckung des sonstigen Wohnungsaufwands;
-- 9. gesetzliche Familienbeihilfe einschließlich Familienzuschlag und Schulfahrtbeihilfe;
-- 10. gesetzliche Leistungen, die aus Anlaß der Geburt eines Kindes zu gewähren sind, soweit sie nicht unter § 290a Abs. 1 Z 6 fallen, insbesondere das Karenzurlaubsgeld, die Karenzurlaubshilfe, die Teilzeitbeihilfe, die Sondernotstandshilfe für alleinstehende Mütter und das Sonderkarenzurlaubsgeld sowie die Geburtenbeihilfe und die Sonderzahlung zur Geburtenbeihilfe;
+- 9. gesetzliche Familienbeihilfe einschließlich Familienzuschlag und Schulfahrtbeihilfe sowie der Unterhaltsabsetzbetrag;
+- 10. gesetzliche Leistungen, die aus Anlaß der Geburt eines Kindes zu gewähren sind, soweit sie nicht unter § 290a Abs. 1 Z 6 fallen, insbesondere das Karenzurlaubsgeld, die Karenzurlaubshilfe, die Teilzeitbeihilfe, die Sondernotstandshilfe und das Sonderkarenzurlaubsgeld sowie die Geburtenbeihilfe und die Sonderzahlung zur Geburtenbeihilfe;
 - 11. Beihilfen und Stipendien, die Schülern und Studenten gewährt werden;
-- 12. Nachzahlungen der Differenz zwischen den nicht vom Pensionsversicherungsträger gewährten gesetzlichen Pensionsvorschüssen einerseits sowie den Pensionen und den Leistungen, die für die Dauer der Arbeitslosigkeit zu gewähren sind, andererseits, sofern sie 5 000 S nicht übersteigen;
-- 13. Nachzahlungen der Differenz bei Leistungen, die für die Dauer der Arbeitslosigkeit zu gewähren sind, Beihilfen der Arbeitsmarktverwaltung, die zur Deckung des Lebensunterhalts gewährt werden, und nicht vom Pensionsversicherungsträger gewährten gesetzlichen Pensionsvorschüssen, sofern sie 5 000 S nicht übersteigen;
+- 12. (Anm.: aufgehoben durch BGBl. Nr. 624/1994)
+- 13. (Anm.: aufgehoben durch BGBl. Nr. 624/1994)
 - 14. Leistungen nach dem Kriegsopferversorgungsgesetz und dem Opferfürsorgegesetz;
 - 15. Leistungen der Tuberkulosehilfe, soweit es sich nicht um regelmäßige Geldbeihilfen handelt;
 - 16. Ansprüche auf die Arbeitsvergütung nach dem Strafvollzugsgesetz und daraus herrührende Beträge während der Haft, soweit sie nicht unter § 291d fallen.
@@ -2943,6 +2943,20 @@ Kosten des Drittschuldners für seine Erklärung
 (1) Die Überweisung zur Einziehung ermächtigt den betreibenden Gläubiger, namens des Verpflichteten vom Drittschuldner die Entrichtung des im Überweisungsbeschlusse bezeichneten Betrages nach Maßgabe des Rechtsbestandes der gepfändeten Forderung und des Eintrittes ihrer Fälligkeit zu begehren, den Eintritt der Fälligkeit durch Einmahnung oder Kündigung herbeizuführen, alle zur Erhaltung und Ausübung des Forderungsrechtes nothwendigen Präsentationen, Protesterhebungen, Notificationen und sonstigen Handlungen vorzunehmen, Zahlung zur Befriedigung seines Anspruches und in Anrechnung auf denselben in Empfang zu nehmen, die nicht rechtzeitig und ordnungsmäßig bezahlte Forderung gegen den Drittschuldner in Vertretung des Verpflichteten einzuklagen und das für die überwiesene Forderung begründete Pfandrecht geltend zu machen. Der Überweisungsbeschluss ermächtigt jedoch den betreibenden Gläubiger nicht, auf Rechnung des Verpflichteten über die zur Einziehung überwiesene Forderung Vergleiche zu schließen, dem Drittschuldner seine Schuld zu erlassen oder die Entscheidung über den Rechtsbestand der Forderung Schiedsrichtern zu übertragen.
 (2) Einwendungen, welche aus den zwischen dem betreibenden Gläubiger und dem Drittschuldner bestehenden rechtlichen Beziehungen entspringen, können der vom Gläubiger infolge der Überweisung angestrengten Klage nicht entgegengestellt werden.
 (3) Eine vom Verpflichteten vorgenommene Abtretung der überwiesenen Forderung ist auf die durch die Überweisung begründeten Befugnisse des Gläubigers und insbesondere auf dessen Recht, die Leistung des Forderungsgegenstandes zu begehren, ohne Einfluss.
+
+## § 308a
+<!-- {"label":"§ 308a","id":"NOR12037743","since":"1995-01-01","amended_by":"BGBl. Nr. 624/1994"} -->
+
+**Klagerecht des Verpflichteten**
+§ 308a. (1) Wurde eine beschränkt pfändbare Forderung gepfändet und überwiesen und hat der betreibende Gläubiger diese nicht bereits gerichtlich geltend gemacht, so kann auch der Verpflichtete den pfändbaren Teil zugunsten des betreibenden Gläubigers gerichtlich geltend machen,
+- 1. insoweit nicht der betreibende Gläubiger binnen 14 Tagen nach der Zustellung der Streitverkündung (Abs. 2) mit Schriftsatz oder durch Erklärung in der Tagsatzung zur mündlichen Streitverhandlung in den Rechtsstreit eintritt oder
+- 2. wenn drei Monate seit der Überweisung und dem Eintritt der Fälligkeit der Forderung abgelaufen sind.
+Ein Zahlungsbefehl darf bereits davor erlassen werden. Nach der Zustellung der Streitverkündung nach Z 1 oder dem Ablauf der Frist nach Z 2 erstreckt sich die Streitanhängigkeit auch auf den betreibenden Gläubiger.
+(2) Die Streitverkündung (Abs. 1 Z 1) ist längstens binnen einer vom Gericht festzusetzenden, angemessenen, vier Wochen nicht überschreitenden Frist vorzunehmen und dem betreibenden Gläubiger nach den Vorschriften über die Zustellung von Klagen zuzustellen. Tritt der betreibende Gläubiger nach Abs. 1 Z 1 ein, so ist der Verpflichtete in diesem Umfang durch Beschluß des Prozeßgerichts vom Rechtsstreit zu entbinden. In das vom betreibenden Gläubiger vorgelegte Kostenverzeichnis können auch die dem Verpflichteten vor seiner Entbindung vom Rechtsstreit verursachten Kosten aufgenommen werden. Soweit Kosten des Verpflichteten vom Beklagten zu ersetzen sind, sind sie dem Verpflichteten zuzusprechen.
+(3) Eine Änderung des Klagebegehrens auf Leistung einer gepfändeten und überwiesenen beschränkt pfändbaren Forderung an den betreibenden Gläubiger ist ohne Zustimmung des Beklagten möglich.
+(4) Ein Vergleich oder ein Verzicht über den vom Verpflichteten nach Abs. 1 geltend gemachten pfändbaren Teil der Forderung auf Rechnung des betreibenden Gläubigers bedarf dessen Zustimmung. Dies gilt nicht, wenn dem betreibenden Gläubiger die Klage oder die Streitverkündung zugestellt wurde, dieser nicht als Nebenintervenient beigetreten ist und er auf den Eintritt dieser Rechtsfolge hingewiesen wurde.
+(5) Im Klagebegehren und in der Entscheidung über eine vom Verpflichteten geltend gemachte beschränkt pfändbare Forderung kann die Berechnung des unpfändbaren und pfändbaren Teils der Forderung dem Drittschuldner überlassen werden.
+(6) Jede Entscheidung über die gepfändete und überwiesene Forderung ist auch dem betreibenden Gläubiger und im Fall des Eintritts des betreibenden Gläubigers (Abs. 1 Z 1) dem Verpflichteten zuzustellen. Bei Geltendmachung des pfändbaren Teils durch den Verpflichteten nach Abs. 1 Z 2 ist auch die Klage sowie eine allfällige Änderung des Klagebegehrens (Abs. 3) dem betreibenden Gläubiger zuzustellen.
 
 ## § 309
 <!-- {"label":"§ 309","id":"NOR12021258","since":"1992-03-01","amended_by":"BGBl. Nr. 628/1991"} -->
@@ -3776,6 +3790,23 @@ Soweit noch bestehende Vorschriften gewisse Forderungen der Exekution wegen Geld
 - c) hinsichtlich seines Artikels III auf zum Zeitpunkt des Inkrafttretens dieses Bundesgesetzes anhängige Exekutionsverfahren, die Z 2, 4 und 5 jedoch nur dann, wenn die Schätzung der zu versteigernden Liegenschaft nach dem 30. Juni 1992 angeordnet wurde.
 (Anm.: Abs. 3 Außerkrafttretensregelungen)
 (Anm.: Abs. 4 Vollziehungsklausel)
+
+## Art. 10 § 2
+<!-- {"label":"Art. 10 § 2","id":"NOR12160303","since":"1995-01-01"} -->
+
+**(Anm.: Zu den §§ 1, 35, 36 und 299, RGBl. Nr. 79/1896)**
+§ 2. Es sind anzuwenden
+- 1. die Art. I Z 1 (§ 5a ASGG), 2 (§ 7 ASGG), 16 lit. a (§ 39 Abs. 5 ASGG), 17 lit. a (§ 40 Abs. 2 ASGG), 18 (hinsichtlich des § 44 Abs. 2 ASGG), 26 (§ 72 ASGG) und 28 lit. a (§ 75 Abs. 1 ASGG), III Z 3 (§ 35 EO) und 4 (§ 36 EO), IV Z 1 (§ 111 KO), 3 (§ 178 KO) und 4 (§ 179 KO) und IX (GGG) auf Verfahren, in denen die Klage nach dem 31. Dezember 1994 bei Gericht eingelangt ist;
+(Anm.: Z 2 bis 17 betreffen andere Rechtsvorschriften)
+- 18. der Art. III Z 1 (§ 1 Z 11 EO) auch auf Bescheide der Versicherungsträger, die vor dem 1. Jänner 1995 erlassen worden sind;
+- 19. der Art. III Z 7 (§ 299 EO), wenn der Unterbrechungsgrund nach dem 30. September 1994 eingetreten ist;
+(Anm.: Z 20 und 21 betreffen andere Rechtsvorschriften)
+
+## Art. 10 § 3
+<!-- {"label":"Art. 10 § 3","id":"NOR12160306","since":"1995-01-01"} -->
+
+**(Anm.: Zu § 308a, RGBl. Nr. 79/1896)**
+§ 3. Die im § 308a Abs. 1 EO (Art. III Z 8) festgelegte Frist von drei Monaten beginnt für Forderungen, die vor dem 1. Jänner 1995 gepfändet, überwiesen und fällig wurden, am 1. Jänner 1995 zu laufen.
 
 ## Art. 17 § 2
 <!-- {"label":"Art. 17 § 2","id":"NOR12160155","since":"1983-05-01"} -->

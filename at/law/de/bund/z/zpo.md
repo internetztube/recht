@@ -2214,7 +2214,7 @@ Als Zeugen dürfen nicht vernommen werden:
 - 3. Staatsbeamte, wenn sie durch ihre Aussage das ihnen obliegende Amtsgeheimnis verletzen würden, insofern sie der Pflicht zur Geheimhaltung nicht durch ihre Vorgesetzten entbunden sind.
 
 ## § 321
-<!-- {"label":"§ 321","id":"NOR12020457","since":"1983-05-01","amended_by":"BGBl. Nr. 135/1983"} -->
+<!-- {"label":"§ 321","id":"NOR12037731","since":"1995-01-01","amended_by":"BGBl. Nr. 624/1994"} -->
 
 §. 321.
 (1) Die Aussage darf von einem Zeugen verweigert werden:
@@ -2222,6 +2222,7 @@ Als Zeugen dürfen nicht vernommen werden:
 - 2. über Fragen, deren Beantwortung dem Zeugen oder einer der in Z. 1 bezeichneten Personen einen unmittelbaren vermögensrechtlichen Nachtheil zuziehen würde;
 - 3. in Bezug auf Thatsachen, über welche der Zeuge nicht würde aussagen können, ohne eine ihm obliegende staatlich anerkannte Pflicht zur Verschwiegenheit zu verletzen, insoferne er hievon nicht giltig entbunden wurde;
 - 4. in Ansehung desjenigen, was dem Zeugen in seiner Eigenschaft als Rechtsanwalt von seiner Partei anvertraut wurde;
+- 4a. in Ansehung dessen, was dem Zeugen in seiner Eigenschaft als Funktionär oder Arbeitnehmer einer gesetzlichen Interessenvertretung oder freiwilligen kollektivvertragsfähigen Berufsvereinigung von seiner Partei in einer Arbeits- oder Sozialrechtssache anvertraut wurde;
 - 5. über Fragen, welche der Zeuge nicht würde beantworten können, ohne ein Kunst- oder Geschäftsgeheimnis zu offenbaren;
 - 6. über die Frage, wie der Zeuge sein Wahlrecht oder Stimmrecht ausgeübt hat, wenn dessen Ausübung gesetzlich für geheim erklärt ist.
 (2) Die Aussage kann in den unter Z. 1 und 2 angegebenen Fällen mit Rücksicht auf die daselbst bezeichneten Angehörigen auch dann verweigert werden, wenn das eheliche Verhältnis, welches die Angehörigkeit begründet, nicht mehr besteht.
@@ -4404,6 +4405,15 @@ Aufhebung des Schiedsspruches
 **Artikel VIII**
 **(Anm.: aus BGBl. I Nr. 569/1973, zu § 66, RGBl. Nr. 113/1895)**
 § 4. Hat eine Partei vor Inkrafttreten dieses Bundesgesetzes die Bewilligung des Armenrechts beantragt, ist aber in diesem Zeitpunkt darüber noch nicht rechtkräftig entschieden, so ist das von ihr vorgelegte Armenrechtszeugnis als Vermögensbekenntnis nach § 66 ZPO in der Fassung des Art. II dieses Bundesgesetzes anzusehen.
+
+## Art. 10 § 2
+<!-- {"label":"Art. 10 § 2","id":"NOR12160302","since":"1995-01-01"} -->
+
+**(Anm.: aus BGBl. Nr. 624/1994, zu § 321, RGBl. Nr. 113/1895)**
+§ 2. Es sind anzuwenden
+(Anm.: Z 1 bis Z 16 betreffen andere Rechtsvorschriften)
+17. der Art. II (§ 321 ZPO), wenn die Vernehmung nach dem 31. Dezember 1994 stattfindet;
+(Anm.: Z 18 bis Z 21 betreffen andere Rechtsvorschriften)
 
 ## Art. 17 § 2
 <!-- {"label":"Art. 17 § 2","id":"NOR12160147","since":"1983-05-01"} -->
