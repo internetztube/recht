@@ -262,13 +262,13 @@ language_status: "official"
 (7) Bei Veranlagungs- und Risikogemeinschaften mit Nachschußpflicht gelten die Bestimmungen des Abs. 6 nur so lange, bis die Schwankungsrückstellung erstmalig 5 vH des der Veranlagungs- und Risikogemeinschaft zugeordneten Vermögens (Formblatt A, Aktiva, ausgenommen die Pos. XIV, XV, XVI und XVII) erreicht hat.
 
 ## § 25
-<!-- {"label":"§ 25","id":"NOR12076928","since":"1990-07-01"} -->
+<!-- {"label":"§ 25","id":"NOR12081933","since":"1994-01-01","amended_by":"BGBl. Nr. 532/1993"} -->
 
 **Veranlagungsvorschriften**
 § 25. (1) Die Pensionskasse hat das einer Veranlagungs- und Risikogemeinschaft zugeordnete Vermögen wie folgt zu veranlagen:
-- 1. zu mindestens 50 vH in auf den Inhaber lautende Schuldverschreibungen, in denen die Zahlung einer bestimmten Geldsumme versprochen wird, einschließlich Teilschuldverschreibungen, Pfandbriefen, Kommunalschuldverschreibungen und fundierten Bankschuldverschreibungen, Darlehen an den Bund oder an die Länder, Darlehen, für die der Bund oder ein Land haftet, Hypothekarkrediten, Bankguthaben bei inländischen Banken und Barreserve;
+- 1. zu mindestens 50 vH in auf den Inhaber lautende Schuldverschreibungen, in denen die Zahlung einer bestimmten Geldsumme versprochen wird, einschließlich Teilschuldverschreibungen, Pfandbriefen, Kommunalschuldverschreibungen und fundierten Bankschuldverschreibungen, Darlehen an den Bund oder an die Länder, Darlehen, für die der Bund oder ein Land haftet, Hypothekarkrediten, Bankguthaben bei inländischen Kreditinstituten und Barreserve;
 - 2. zu höchstens 30 vH in Aktien sowie in Wertpapieren über Partizipationskapital, Ergänzungskapital, Genußrechte und Optionsrechte, Wandelschuldverschreibungen und Genußscheinen gemäß § 6 Beteiligungsfondsgesetz;
-- 3. zu höchstens 20 vH in auf ausländische Währungen und auf den Inhaber lautende Schuldverschreibung, in denen die Zahlung einer bestimmten Geldsumme versprochen wird, einschließlich Teilschuldverschreibungen sowie auf ausländische Währungen lautende Bankguthaben bei inländischen Banken und Barreserve in ausländischen Währungen;
+- 3. zu höchstens 20 vH in auf ausländische Währungen und auf den Inhaber lautende Schuldverschreibung, in denen die Zahlung einer bestimmten Geldsumme versprochen wird, einschließlich Teilschuldverschreibungen sowie auf ausländische Währungen lautende Bankguthaben bei inländischen Kreditinstituten und Barreserve in ausländischen Währungen;
 - 4. zu höchstens 20 vH in ertragbringenden Grundstücken und Gebäuden;
 - 5. zu höchstens 10 vH in Forderungen aus marktkonform verzinsten Darlehen an Arbeitgeber, die Beiträge an die Pensionskasse entrichten; die Darlehen müssen ausreichend besichert sein, wobei auf die Werthaltigkeit und Durchsetzbarkeit der Sicherheiten Bedacht zu nehmen ist.
 (2) Der Erwerb der Veranlagungen gemäß Abs. 1 unterliegt folgenden Beschränkungen:
@@ -289,10 +289,10 @@ Veranlagungen in Investmentzertifikaten von Investmentfonds, die nach den Fondsb
 (4) Veranlagungen in Aktien oder Geschäftsanteilen (§§ 75 ff. des Gesetzes über Gesellschaften mit beschränkter Haftung) von Kapitalgesellschaften, die in einem OECD-Mitgliedstaat ihren Sitz haben und deren ausschließlicher Unternehmenszweck in dem Erwerb und der Verwaltung von ertragbringenden Grundstücken und Gebäuden liegt, gelten als Veranlagungen nach Abs. 1 Z 4.
 
 ## § 26
-<!-- {"label":"§ 26","id":"NOR12076929","since":"1990-07-01"} -->
+<!-- {"label":"§ 26","id":"NOR12081934","since":"1994-01-01","amended_by":"BGBl. Nr. 532/1993"} -->
 
 **Depotbank**
-§ 26. (1) Mit der Verwahrung der zu einer Veranlagungs- und Risikogemeinschaft gehörigen Wertpapiere hat die Pensionskasse eine inländische Bank, die zum Betrieb des Effekten- und Depotgeschäftes (§ 1 Abs. 2 Z 5 KWG) berechtigt ist, zu beauftragen (Depotbank).
+§ 26. (1) Mit der Verwahrung der zu einer Veranlagungs- und Risikogemeinschaft gehörigen Wertpapiere hat die Pensionskasse ein inländisches Kreditinstitut, die zum Betrieb des Effekten- und Depotgeschäftes (§ 1 Abs. 2 Z 5 KWG) berechtigt ist, zu beauftragen (Depotbank).
 (2) Die Depotbank ist berechtigt und verpflichtet, im eigenen Namen gemäß § 37 der Exekutionsordnung durch Klage Widerspruch zu erheben, wenn auf einen zu einer Veranlagungs- und Risikogemeinschaft gehörigen Vermögenswert Exekution geführt wird, sofern es sich nicht um eine gemäß § 13 begründete Forderung gegen die Veranlagungs- und Risikogemeinschaft handelt.
 
 ## § 27

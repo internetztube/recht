@@ -212,7 +212,7 @@ Konzessionsabgabe ............................ 4 vH.
 (2) Treten Umstände auf, die darauf schließen lassen, daß die in §14 Abs.2 Z2 verlangte Zuverlässigkeit dieser Personen nicht mehr gegeben ist, so kann der Bundesminister für Finanzen die Ausübung des Stimmrechtes im Zusammenhang mit Aktien oder Anteilen, die von einer dieser Personen gehalten werden, durch Bescheid aussetzen.
 
 ## § 19
-<!-- {"label":"§ 19","id":"NOR12051257","since":"1991-04-01","amended_by":"BGBl. Nr. 344/1991"} -->
+<!-- {"label":"§ 19","id":"NOR12052643","since":"1994-01-01","amended_by":"BGBl. Nr. 695/1993"} -->
 
 Aufsicht
 § 19. (1) Der Bundesminister für Finanzen hat den Konzessionär auf die Einhaltung der Bestimmungen dieses Bundesgesetzes, des Konzessionsbescheides sowie sonstiger, auf Grund dieses Bundesgesetzes erlassener Bescheide des Bundesministers für Finanzen zu überwachen. Zu diesem Zweck kann der Bundesminister für Finanzen in die Bücher und Schriften des Konzessionärs Einsicht nehmen; er kann Überprüfungen an Ort und Stelle vornehmen oder durch Abschlußprüfer oder sonstige sachverständige Personen vornehmen lassen und vom Konzessionär Auskünfte über Geschäftsvorfälle, die Vorlage von Zwischenabschlüssen und von Ausweisen in bestimmter Form und Gliederung verlangen; solchen Verlangen hat der Konzessionär unverzüglich nachzukommen. Organe und Personen, deren sich der Bundesminister für Finanzen zur Ausübung seines Aufsichtsrechtes bedient, dürfen die Geschäftsräume des Konzessionärs betreten und haben sich zu Beginn der Amtshandlung unaufgefordert durch Vorlage eines schriftlichen Prüfungsauftrages auszuweisen. Die Kosten der Überwachung trägt der Konzessionär; sie sind vom Bundesminister für Finanzen mit Bescheid zu bemessen.
@@ -299,7 +299,7 @@ Spielbankbesucher
 (2) Die Besuchs- und Spielordnung bedarf der Bewilligung des Bundesministers für Finanzen. Die Bewilligung ist zu versagen, wenn die Besuchs- und Spielordnung die Vorschriften dieses Bundesgesetzes verletzt oder durch sie eine dem Konzessionsbescheid entsprechende ordnungsgemäße Führung der Spielbank nicht zu erwarten ist.
 
 ## § 27
-<!-- {"label":"§ 27","id":"NOR12050490","since":"1990-01-01"} -->
+<!-- {"label":"§ 27","id":"NOR12052648","since":"1994-01-01","amended_by":"BGBl. Nr. 695/1993"} -->
 
 Arbeitnehmer des Konzessionärs
 § 27. (1) Die Arbeitnehmer des Konzessionärs müssen österreichische Staatsbürger sein.
@@ -342,7 +342,7 @@ für alle weiteren Beträge .......... 80 vH.
 (2) Treten Umstände auf, die darauf schließen lassen, daß die in §21 Abs.2 Z2 verlangte Zuverlässigkeit dieser Personen nicht gegeben ist, so kann der Bundesminister für Finanzen die Ausübung des Stimmrechts im Zusammenhang mit Aktien, die von dieser Person gehalten werden, durch Bescheid aussetzen.
 
 ## § 31
-<!-- {"label":"§ 31","id":"NOR12051260","since":"1991-04-01","amended_by":"BGBl. Nr. 344/1991"} -->
+<!-- {"label":"§ 31","id":"NOR12052649","since":"1994-01-01","amended_by":"BGBl. Nr. 695/1993"} -->
 
 Aufsicht
 § 31. (1) Der Bundesminister für Finanzen hat den Konzessionär auf die Einhaltung der Bestimmungen dieses Bundesgesetzes, des Konzessionsbescheides sowie sonstiger, auf Grund dieses Bundesgesetzes erlassener Bescheide des Bundesministers für Finanzen zu überwachen. Zu diesem Zweck kann der Bundesminister für Finanzen auch in die Bücher und Schriften des Konzessionärs Einschau nehmen; er kann Überprüfungen an Ort und Stelle vornehmen oder durch Abschlußprüfer oder sonstige sachverständige Personen vornehmen lassen und vom Konzessionär Auskünfte über Geschäftsvorfälle, die Vorlage von Zwischenabschlüssen und von Ausweisen in bestimmter Form und Gliederung verlangen; solchen Verlangen hat der Konzessionär unverzüglich zu entsprechen. Organe und Personen, deren sich der Bundesminister für Finanzen zur Ausübung seines Aufsichtsrechtes bedient, dürfen die Geschäftsräume des Konzessionärs betreten und haben sich zu Beginn der Amtshandlung unaufgefordert durch Vorlage eines schriftlichen Prüfungsauftrages auszuweisen. Die Kosten der Überwachung trägt der Konzessionär; sie sind vom Bundesminister für Finanzen zu bemessen.
@@ -435,17 +435,17 @@ Aufsicht
 - 2. die Bewilligung für die Ausspielung vorliegt.
 
 ## § 41
-<!-- {"label":"§ 41","id":"NOR12050504","since":"1990-01-01"} -->
+<!-- {"label":"§ 41","id":"NOR12053056","since":"1994-01-01","amended_by":"BGBl. Nr. 532/1993"} -->
 
 § 41. (1) Für Spielanteile von sonstigen Nummernlotterien ist der Bereich und die Dauer des Vertriebes im Bewilligungsbescheid festzulegen. Tombolakarten dürfen nur im Wirkungsbereich der Bewilligungsbehörde und nur innerhalb eines Monats vor der Ziehung verkauft werden. Bei Glückshäfen und Juxausspielungen ist der Verkauf von Loszetteln nur während der Dauer der Veranstaltung zulässig, zu der die Ausspielung gehört, insgesamt jedoch höchstens für die Dauer eines Monats.
-(2) Zum Vertrieb der Spielanteile von sonstigen Nummernlotterien und Tombolaspielen sind der Konzessionär nach § 14 und dessen Vertragspartner, Tabaktrafiken und Banken berechtigt. Auf Antrag des Veranstalters kann ein zusätzlicher anderweitiger Vertrieb der Spielanteile im Bewilligungsbescheid unter Berücksichtigung des Umfanges und Zweckes der Veranstaltung festgelegt werden.
+(2) Zum Vertrieb der Spielanteile von sonstigen Nummernlotterien und Tombolaspielen sind der Konzessionär nach § 14 und dessen Vertragspartner, Tabaktrafiken und Kreditinstitute berechtigt. Auf Antrag des Veranstalters kann ein zusätzlicher anderweitiger Vertrieb der Spielanteile im Bewilligungsbescheid unter Berücksichtigung des Umfanges und Zweckes der Veranstaltung festgelegt werden.
 
 ## § 42
-<!-- {"label":"§ 42","id":"NOR12051264","since":"1991-04-01","amended_by":"BGBl. Nr. 344/1991"} -->
+<!-- {"label":"§ 42","id":"NOR12053057","since":"1994-01-01","amended_by":"BGBl. Nr. 532/1993"} -->
 
-§ 42. (1) Bei sonstigen Nummernlotterien, Tombolaspielen und Glückshäfen hat die Anzahl der Treffer mindestens 1 vH der aufgelegten Spielanteile zu betragen. Der Gesamtwert der Treffer hat bei sonstigen Ausspielungen mindestens 25 vH des Spielkapitals zu betragen.
+§42. (1) Bei sonstigen Nummernlotterien, Tombolaspielen und Glückshäfen hat die Anzahl der Treffer mindestens 1vH der aufgelegten Spielanteile zu betragen. Der Gesamtwert der Treffer hat bei sonstigen Ausspielungen mindestens 25vH des Spielkapitals zu betragen.
 (2) Als Treffer dürfen Wertpapiere und unverarbeitetes Edelmetall nicht ausgespielt werden. Die Ablösbarkeit von Warenhaupttreffern in Geld kann bei Nummernlotterien auf Antrag des Veranstalters bewilligt werden.
-(3) Bei sonstigen Nummernlotterien und Tombolaspielen ist für den Gesamttrefferwert, bei Glückshäfen und Juxausspielungen für den Wert der nicht gespendeten Treffer Sicherheit zu leisten. Die Sicherheitsleistung hat der Veranstalter der Bewilligungsbehörde bereits vor Erteilung der Bewilligung (§ 36) nachzuweisen. Sie kann insbesondere durch Hinterlegung nicht gesperrter Spareinlagebücher inländischer Banken oder durch Haftungserklärung als Bürge und Zahler oder Garantieerklärung einer Bank oder eines Unternehmens der Vertragsversicherung mit dem Sitz im Inland erfolgen.
+(3) Bei sonstigen Nummernlotterien und Tombolaspielen ist für den Gesamttrefferwert, bei Glückshäfen und Juxausspielungen für den Wert der nicht gespendeten Treffer Sicherheit zu leisten. Die Sicherheitsleistung hat der Veranstalter der Bewilligungsbehörde bereits vor Erteilung der Bewilligung (§36) nachzuweisen. Sie kann insbesondere durch Hinterlegung nicht gesperrter Spareinlagebücher inländischer Kreditinstitute oder durch Haftungserklärung als Bürge und Zahler oder Garantieerklärung eines Kreditinstitutes oder eines Unternehmens der Vertragsversicherung mit dem Sitz im Inland erfolgen.
 
 ## § 43
 <!-- {"label":"§ 43","id":"NOR12050506","since":"1990-01-01"} -->
