@@ -386,6 +386,11 @@ so zu behandeln, als ob das Öffentlichkeitsrecht bereits verliehen wäre.
 
 § 39c. Aus Mitteln des Ausgleichsfonds für Familienbeihilfen ist den Unternehmen, die Haupt- und Nebenbahnen (§ 4 des Eisenbahngesetzes 1957, BGBl. Nr. 60) betreiben, der Einnahmenausfall aus der Durchführung der Schülerfreifahrten mit solchen Bahnen in Höhe des Differenzbetrages zwischen dem Fahrpreisersatz gemäß § 30f Abs. 1 und 50 vH des gewöhnlichen Fahrpreises (Regeltarif) zu vergüten. § 30f Abs. 1 letzter Satz gilt sinngemäß. Der Betrag ist unter Annahme von monatlich 60 Fahrten pro Schüler zu pauschalieren.
 
+## § 39d
+<!-- {"label":"§ 39d","id":"NOR12095437","since":"1990-07-14"} -->
+
+§ 39d. Aus Mitteln des Ausgleichsfonds für Familienbeihilfen wird für Kinder von Asylwerbern, die sich in Bundesbetreuung befinden und ein Ansuchen um Anerkennung als Flüchtling im Sinne der Genfer Flüchtlingskonvention gestellt haben, der notwendige Aufwand für die Beförderung dieser Schüler zu und von einer Schule im Sinne des § 30a getragen.
+
 ## § 40
 <!-- {"label":"§ 40","id":"NOR12095439","since":"1985-11-27","amended_by":"BGBl. Nr. 479/1985"} -->
 
