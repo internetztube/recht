@@ -60,6 +60,16 @@ language_status: "official"
 (2) Für Überstunden gebührt den Jugendlichen ein Zuschlag. Er beträgt 50 vH des auf die Zeit der Überstundenleistung entfallenden Normallohnes (Lehrlingsentschädigung).
 (BGBl. Nr. 229/1982, Art. I Z 6)
 
+## § 18
+<!-- {"label":"§ 18","id":"NOR12103108","since":"1992-05-01","amended_by":"BGBl. Nr. 175/1992"} -->
+
+**Sonn- und Feiertagsruhe**
+§ 18. (1) An Sonntagen und an den gesetzlichen Feiertagen (§ 1 des Feiertagsruhegesetzes 1957, BGBl. Nr. 153, in der jeweils geltenden Fassung) dürfen Jugendliche nicht beschäftigt werden.
+(2) Das Verbot des Abs. 1 gilt nicht im Gastgewerbe, in Krankenpflegeanstalten und Pflegeheimen, bei Musikaufführungen, Theatervorstellungen, sonstigen Aufführungen und für Arbeiten auf Sport- und Spielplätzen.
+(3) In den Fällen des Abs. 2 muß jeder zweite Sonntag arbeitsfrei bleiben.
+(3a) Durch Kollektivvertrag kann für das Gastgewerbe abweichend von Abs. 3 die Beschäftigung Jugendlicher an aufeinanderfolgenden Sonntagen innerhalb eines vom Kollektivvertrag festzulegenden Zeitraumes von höchstens 23 Wochen pro Kalenderjahr zugelassen werden. Innerhalb eines Kalenderjahres dürfen die Jugendlichen jedoch höchstens an 23 Sonntagen beschäftigt werden. In diese Zahl ist die Hälfte der Sonntage einzurechnen, die in die Zeit des Besuchs einer lehrgangs- oder saisonmäßigen Berufsschule fallen.
+(4) In Betrieben, auf die das Feiertagsruhegesetz Anwendung findet, gilt für die Bezahlung der Feiertage und der an Feiertagen geleisteten Arbeit, soweit sie nach diesem Bundesgesetz oder den hiezu erlassenen Durchführungsvorschriften zugelassen ist, das Feiertagsruhegesetz.
+
 ## § 21
 <!-- {"label":"§ 21","id":"NOR12103111","since":"1987-12-19"} -->
 
@@ -109,6 +119,17 @@ Arbeits(Persönlichkeits)bewertungsverfahren, statistischen Verfahren, Datenerfa
 (2) Während der Fahrten ist das Wochenberichtsblatt mitzuführen und den Kontrollorganen auf Verlangen vorzuweisen.
 (3) Nähere Bestimmungen über die Form, den Inhalt und die Vorschriften über die Führung des Wochenberichtsblattes sind durch Verordnung zu treffen.
 (BGBl. Nr. 338/1987, Art. I Z 3)
+
+## § 27a
+<!-- {"label":"§ 27a","id":"NOR12103120","since":"1992-05-01","amended_by":"BGBl. Nr. 175/1992"} -->
+
+**Anzeigepflicht**
+§27a. (1) Der Dienstgeber hat die Beschäftigung von Jugendlichen an aufeinanderfolgenden Sonntagen gemäß §18 Abs.3a dem Arbeitsinspektorat anzuzeigen. Diese Anzeige hat zu enthalten:
+- 1. Den Zeitraum, für den die Beschäftigung an aufeinanderfolgenden Sonntagen vorgesehen ist sowie jenen Zeitraum, in dem die Jugendlichen an Sonntagen und an betrieblichen Sperrtagen im Sinne des §19 Abs.3 nicht beschäftigt werden,
+- 2. Zeiten des Besuches einer lehrgangs- oder saisonmäßigen Berufsschule, soweit diese in den Zeitraum gemäß §18 Abs.3a fallen,
+- 3. Familien- und Vornamen der Jugendlichen sowie das Geburtsdatum.
+(2) Die Anzeige gemäß Abs.1 hat spätestens zwei Wochen vor Beginn der Beschäftigung Jugendlicher gemäß §18 Abs.3a zu erfolgen.
+(3) Das Arbeitsinspektorat hat Anzeigen gemäß Abs.1 auf Verlangen den gesetzlichen Interessenvertretungen der Arbeitgeber und Arbeitnehmer zugänglich zu machen.
 
 ## § 28
 <!-- {"label":"§ 28","id":"NOR12103121","since":"1987-12-19"} -->
@@ -282,6 +303,14 @@ sofern es sich hiebei um leichte und vereinzelte Arbeiten handelt und die unter 
 - 5. nach dem Nachtdienst ist eine Ruhezeit von mindestens zwölf Stunden zu gewähren.
 (BGBl. Nr.229/1982, Art.I Z8)
 (7) Abs.6 gilt für die Ausbildung im Rahmen des Hebammengesetzes1963, BGBl. Nr.3/1964, sinngemäß. (BGBl. Nr.229/1982, Art.I Z8)
+
+## Art. 1 § 19
+<!-- {"label":"Art. 1 § 19","id":"NOR12103109","since":"1992-05-01","amended_by":"BGBl. Nr. 175/1992"} -->
+
+**Wochenfreizeit**
+§19. (1) Den Jugendlichen ist wöchentlich eine ununterbrochene Freizeit von 43 Stunden zu gewähren, in die der Sonntag zu fallen hat; diese Wochenfreizeit soll nach Möglichkeit spätestens um 14 Uhr am Samstag beginnen.
+(2) Jugendliche, die gemäß §18 Abs.2 an Sonntagen beschäftigt werden, haben Anspruch auf eine ununterbrochene 43stündige Freizeit in der der Sonntagsarbeit folgenden Arbeitswoche.
+(3) Jugendliche im Gastgewerbe haben Anspruch auf eine ununterbrochene wöchentliche Freizeit von zwei zusammenhängenden Kalendertagen. Dies gilt nicht, wenn eine Wochenfreizeit gemäß Abs.1 eingehalten wird und in die folgende Arbeitswoche ein betrieblicher Sperrtag fällt, an dem der Jugendliche nicht beschäftigt wird.
 
 ## Art. 1 § 20
 <!-- {"label":"Art. 1 § 20","id":"NOR12103110","since":"1987-12-19"} -->
