@@ -2208,9 +2208,10 @@ ARTIKEL III.
 - 6. § 34 Abs. 3 des Gebührengesetzes 1957, BGBl. Nr. 267.
 
 ## Art. 4 § 265
-<!-- {"label":"Art. 4 § 265","id":"NOR12043298","since":"1976-01-01","amended_by":"BGBl. Nr. 335/1975"} -->
+<!-- {"label":"Art. 4 § 265","id":"NOR12056907","since":"1998-01-15","amended_by":"BGBl. I Nr. 30/1998"} -->
 
 § 265. (1) Dieses Bundesgesetz tritt am 1. Jänner 1959, die Regelung der Abs. 3 und 6 jedoch am 30. Juni 1958 in Kraft.
+(1a) § 176 Abs. 4 lit. a in der Fassung des Bundesgesetzes BGBl. I Nr. 30/1998 tritt mit 1. Jänner 1998 in Kraft.
 (2) Das Bundesministerium für Finanzen kann die zur Vollziehung diese Bundesgesetzes erforderlichen Verordnungen schon vor den im Abs. 1 genannten Zeitpunkten erlassen. Solche Verordnungen treten jedoch frühestens mit dem gemäß Abs. 1 in Betracht kommenden Wirksamkeitsbeginn ihrer gesetzlichen Grundlage in Kraft.
 (3) Im Art. I des Bundesgesetzes vom 17. Dezember 1957, BGBl. Nr. 286, betreffend die Verlängerung der Geltungsdauer des Bundesgesetzes, womit der Dritte Teil der Abgabenordnung abgeändert und das gerichtliche Steuerstrafverfahren geregelt wird, treten an die Stelle der Worte „30. Juni 1958“ die Worte „31. Dezember 1958“.
 (4) (Verfassungsbestimmung). Soweit die Regelung der Abs. 1 und 3 den § 429 Abs. 1 der Abgabenordnung vom 22. Mai 1931, Deutsches RGBl. I S. 161 (in Österreich eingeführt durch die Verordnung vom 14. April 1938, Deutsches RGBl. I S. 389), in der Fassung des Bundesgesetzes vom 17. Dezember 1956, BGBl. Nr. 248, womit der Dritte Teil der Abgabenordnung abgeändert und das gerichtliche Steuerstrafverfahren geändert wird, betrifft, gilt sie als Verfassungsbestimmung.
