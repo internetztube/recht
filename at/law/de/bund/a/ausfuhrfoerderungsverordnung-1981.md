@@ -22,6 +22,35 @@ language_status: "official"
 (2) Die Übernahme einer Haftung kann in Aussicht gestellt werden (Promesse). Wird eine Promesse erteilt, ist der Bund verpflichtet, diese in eine Haftung gemäß Abs. 1 umzuwandeln, wenn die im Antrag auf Promessenerteilung genannten Vertragsbedingungen im endgültigen Vertrag nicht ungünstiger sind und während der Laufzeit keine wesentliche Änderung der für die Übernahme der Haftung maßgebenden Umstände eingetreten oder bekanntgeworden ist (§ 936 ABGB).
 (3) Den Garantien, die gemäß § 2 Abs. 1 Z 1 bis 7 und 9 übernommen werden, sind Allgemeine Geschäftsbedingungen zugrunde zu legen, die zusammen mit dem Inhalt der bezüglichen Garantien deren Vertragsinhalt bilden.
 
+## § 2
+<!-- {"label":"§ 2","id":"NOR12073187","since":"1995-12-15","amended_by":"BGBl. Nr. 816/1995"} -->
+
+Haftungsarten
+§ 2. (1)
+- 1. Garantien zur Deckung von Risken aus
+  - a) Verträgen über die Lieferung und die Herstellung von Gütern und die Erbringung von Leistungen durch Exportunternehmen an ausländische Vertragspartner (Garantien für direkte Lieferungen und Leistungen);
+  - b) Lizenz- und Patentverwertungsverträgen, Verträgen über die Hingabe von Erfahrungswissen auf gewerblichem Gebiet, Werknutzungsrechten, Werknutzungsbewilligungen und Verlagsverträgen von Exportunternehmen sowie Verträgen betreffend die Erbringung sonstiger Leistungen mit ausländischen Vertragspartnern;
+  - c) Miet-, Pacht- oder Kaufmietverträgen über Güter von Exportunternehmen, die sich im Ausland im Besitz ausländischer Vertragspartner befinden und der Herstellung anderer Güter dienen;
+  - d) Verträgen über die Lieferung und die Herstellung von Gütern und die Erbringung von Leistungen von Unternehmen mit Sitz im Ausland, soweit der Erlös direkt oder indirekt der Bezahlung von Rechtsgeschäften von Exportunternehmen dient.
+- 2. Garantien zur Deckung von Risken aus Verträgen über die Lieferung und die Herstellung von Gütern und die Erbringung von Leistungen von Unternehmen mit Sitz im Ausland in dem Ausmaß, als Exportunternehmen an der Erfüllung des betreffenden Rechtsgeschäftes mitwirken (Garantien für indirekte Lieferungen und Leistungen).
+- 3. Garantien zur Deckung von Risken aus folgenden Verträgen oder Verpflichtungen von Kreditunternehmungen mit Sitz im In- oder Ausland:
+  - a) Darlehens- oder Kreditverträgen, welche mit Unternehmen mit Sitz im Ausland geschlossen werden und der Bezahlung von Rechtsgeschäften dienen (Garantien für gebundene Finanzkredite);
+  - b) Kreditoperationen (Anleihen, Verpflichtungen aus Wechseln und Schuldverschreibungen oder sonstigen Verpflichtungen), deren Erlös zur Bezahlung von Rechtsgeschäften verwendet wird;
+  - c) Kreditverträgen, welche zwischen einer Kreditunternehmung mit Sitz im Inland und einem ausländischen Vertragspartner geschlossen werden, sofern für die zugrundeliegenden Rechtsgeschäfte bereits Haftungen übernommen wurden (Umschuldungskreditverträge).
+- 4. Garantien zur Deckung von Risken aus Beteiligungen oder beteiligungsähnlichen Rechtsgeschäften von Exportunternehmen an Unternehmen mit Sitz im Ausland (Beteiligungsgarantien).
+- 5. Garantien zur Deckung von Risken aus einen Saldorahmen für Verträge über die Lieferung und die Herstellung von Gütern und die Erbringung von Leistungen durch Exportunternehmen an ein bestimmtes Unternehmen mit Sitz im Ausland (Rahmengarantien).
+- 6. Garantien zur Deckung von Risken aus Saldorahmen für sämtliche Verträge von Exportunternehmen über die Lieferung und die Herstellung von Gütern und die Erbringung von Leistungen an Unternehmen mit Sitz im Ausland, und zwar entweder in einem oder in mehreren Abnehmerländern (Länderrahmen- oder Pauschalgarantien).
+- 7. Garantien zur Deckung politischer Risken aus
+  - a) der Errichtung von Warenlagern durch Exportunternehmen im Ausland, und zwar für die Unversehrtheit der sich in diesen Warenlagern befindlichen Güter (Konsignationslagergarantien);
+  - b) der Verwendung von Maschinen und Anlagen durch Exportunternehmen zur Erfüllung von Rechtsgeschäften im Ausland, und zwar für die Unversehrtheit solcher Maschinen und Anlagen (Maschineneinsatzgarantien);
+  - c) Vorleistungen von Exportunternehmen (Bietgarantien und Bardepots), die im Ausland im Zusammenhang mit Rechtsgeschäften erbracht werden (Vorleistungsgarantien).
+- 8. Garantien zur Deckung von Risken aus Garantie- oder Versicherungsverträgen, die Exportkredit- oder Exportkreditversicherungsinstitutionen abschließen (Rückgarantien).
+- 9. Garantien zur Deckung von Risken aus Forderungsankäufen:
+  - a) Garantien zur Deckung von Risken aus Verträgen von Kreditunternehmungen mit Sitz im In- oder Ausland, welche den Erwerb von Forderungen aus Rechtsgeschäften zum Gegenstand haben.
+  - b) Garantien zur Deckung von Risken aus von der Oesterreichischen Kontrollbank Aktiengesellschaft erworbenen Forderungen, sofern für diese Forderungen bereits Haftungen übernommen wurden.
+- 10. Garantien zur Deckung des Bestandes eines bestimmten Austauschverhältnisses zwischen Schilling und der vertraglich vereinbarten frei konvertierbaren, nicht frei konvertierbaren Währung oder Verrechnungswährung (Kursrisikogarantien).
+(2) Wechselbürgschaften: Bürgschaften für den Aussteller oder für den Akzeptanten auf Wechseln, die von Kreditunternehmungen oder von Exportunternehmen zur Finanzierung von Rechtsgeschäften ausgestellt werden.
+
 ## § 3
 <!-- {"label":"§ 3","id":"NOR12073188","since":"1994-02-23","amended_by":"BGBl. Nr. 130/1994"} -->
 
@@ -32,6 +61,14 @@ language_status: "official"
 (4) Die Garantien oder Wechselbürgschaftszusagen können für das gesamte zugrunde liegende Rechtsgeschäft oder Recht oder für einen Teil desselben erteilt werden (Teildeckung).
 (5) Bei Garantien gemäß § 2 Abs. 1 Z 6 und 9 kann dem Garantienehmer für jeden Abnehmer eine Selbstentscheidungsgrenze und/oder eine Freigrenze eingeräumt werden, soweit nicht eine Einzelgenehmigung erteilt wird. Bei Verträgen im Rahmen der Selbstentscheidungsgrenze kann die Haftung des Bundes davon abhängig gemacht werden, daß der Garantienehmer sich der Bonität des ausländischen Vertragspartners vergewissert hat.
 (6) Garantien gemäß § 2 Abs. 1 Z 8 können unbedingt übernommen werden.
+
+## § 4
+<!-- {"label":"§ 4","id":"NOR12073189","since":"1995-12-15","amended_by":"BGBl. Nr. 816/1995"} -->
+
+Selbstbehalt
+§ 4. (1) Bei Erteilung von Garantien gemäß § 2 Abs. 1 Z 1 bis 9 kann ein Selbstbehalt des Garantienehmers für den Eintritt eines wirtschaftlichen und/oder politischen Tatbestandes festgesetzt werden.
+(2) Bei Erteilung von Garantien gemäß § 2 Abs. 1 Z 10 kann ein Selbstbehalt des Garantienehmers festgesetzt werden.
+(3) Wird ein Selbstbehalt festgesetzt, hat dieser mindestens 5%, höchstens 50% von dem in der Garantieerklärung festgesetzten Höchstbetrag zu betragen.
 
 ## § 5
 <!-- {"label":"§ 5","id":"NOR12072855","since":"1994-02-23","amended_by":"BGBl. Nr. 130/1994"} -->
@@ -52,6 +89,31 @@ Ferner ist vorzusehen, daß bei Garantien gemäß § 2 Abs. 1 Z 5 und 6 der Bund
 - 9. Kosten oder Verluste, welche im Zusammenhang mit Maßnahmen gemäß Z 4, 5 und 7 entstehen, dem Garantienehmer anteilig ersetzt werden.
 (2) Der Garantienehmer ist zu verpflichten, alles vorzukehren, um den Bund vor Schaden zu bewahren. Der Garantienehmer hat alle ihm zur Kenntnis gelangten Umstände, die die ordnungsgemäße Erfüllung des zugrunde liegenden Rechtsgeschäftes gefährden, unverzüglich, längstens jedoch innerhalb von 14 Tagen ab Kenntnis, zu berichten.
 (3) Es ist vorzusehen, daß der Begünstigte aus einer Wechselbürgschaftszusage (Aussteller oder Akzeptant) seinen Finanzierungsbedarf bei Antragstellung auf Erteilung der Wechselbürgschaftszusage und in der Folge jeweils zu Beginn eines jeden Kalenderquartals für dieses Quartal dem Bund schriftlich bekannt gibt. Eine Erhöhung des bekanntgegebenen Finanzierungsbedarfes während des Kalenderquartals ist möglich. Der gemeldete Finanzierungsbedarf ist mit dem in der Wechselbürgschaftszusage genannten Höchstbetrag begrenzt. Wird kein Finanzierungsbedarf bekanntgegeben, gilt der in der Wechselbürgschaftszusage genannte Höchstbetrag als Finanzierungsbedarf.
+
+## § 6
+<!-- {"label":"§ 6","id":"NOR12073191","since":"1995-12-15","amended_by":"BGBl. Nr. 816/1995"} -->
+
+Haftungsfälle
+§ 6. (1) Als Voraussetzung für den Eintritt des Haftungsfalles aus Garantien gemäß § 2 Abs. 1 Z 1 bis 3, 5, 6 und 9 ist vorzusehen, daß
+- 1. der Garantienehmer seine vertraglichen Verpflichtungen erfüllt hat oder bereit ist, diese zu erfüllen,
+- 2. der ausländische Vertragspartner seine vertraglichen Verpflichtungen nicht erfüllt oder nicht erfüllen kann und
+- 3. ein wirtschaftlicher oder politischer Tatbestand gemäß Abs. 2 oder 3 nachgewiesen oder eingetreten ist.
+(2) Wirtschaftliche Tatbestände sind:
+- 1. schriftliche Mahnung des Garantienehmers an seinen ausländischen Vertragspartner, den Vertrag zu erfüllen; dem steht die Vorlage von Wertpapieren zur Zahlung gleich;
+- 2. Zahlungsunfähigkeit des ausländischen Vertragspartners, sofern diese durch Einleitung eines Insolvenzverfahrens nachgewiesen ist;
+- 3. Unmöglichkeit der Erfüllung durch den Garantienehmer oder seine Erfüllungsgehilfen aus Umständen, die von ihnen nicht zu vertreten und die im Ausland eingetreten sind.
+(3) Politische Tatbestände sind:
+- 1. Krieg oder kriegerische Ereignisse;
+- 2. Aufruhr oder Revolution;
+- 3. behördliche Maßnahmen, durch welche länger als drei Monate der Transfer oder die freie Verfügung über die dem Garantienehmer zustehende Gegenleistung beschränkt oder gehindert wird; dem gleichzuhalten ist ein länger als drei Monate anhaltender Zahlungsverzug, sofern der Zahlungsverpflichtete oder dessen Garant die Staatsgewalt verkörpert und weder auf gerichtlichem noch auf administrativem Wege in Konkurs gehen kann. Bei Garantien gemäß § 2 Abs. 1 Z 3 lit. b und c und Z 9 lit. b liegt dieser Tatbestand bereits vor, wenn am Fälligkeitstag keine Zahlung geleistet wird;
+- 4. Unmöglichkeit der Erfüllung aus sonstigen politischen Ereignissen.
+(4) Als Voraussetzung für den Eintritt des Haftungsfalles aus Garantien gemäß § 2 Abs. 1 Z 4 ist vorzusehen, daß ein wirtschaftlicher oder politischer Tatbestand gemäß Z 1 oder 2 nachgewiesen oder eingetreten ist:
+- 1. Ein wirtschaftlicher Tatbestand liegt vor, wenn über das Unternehmen, an welchem Beteiligungsrechte oder Rechte aus beteiligungsähnlichen Rechtsgeschäften erworben wurden, das Ausgleichs- oder Konkursverfahren oder ein diesen gleichzuhaltendes Verfahren eröffnet wird.
+- 2. Ein politischer Tatbestand liegt vor, wenn
+  - a) Beteiligungsrechte oder Rechte aus beteiligungsähnlichen Rechtsgeschäften direkt oder indirekt, ganz oder teilweise entzogen werden,
+  - b) Vermögenswerte des ausländischen Unternehmens zerstört oder entzogen werden; einer solchen Zerstörung oder Entziehung ist gleichzusetzen, wenn ein so wesentlicher Teil der Vermögenswerte zerstört oder entzogen wird, daß das Unternehmen ohne Verlust nicht mehr weitergeführt werden kann, oder
+  - c) der Transfer des Erlöses aus dem Verkauf oder der Abwicklung von Beteiligungsrechten, der Kapitalrückzahlungen und Zinsenzahlungen aus beteiligungsähnlichen Rechtsgeschäften, der Transfer einer Entschädigung oder die freie Verfügung über solche Vermögenswerte beschränkt oder gehindert wird.
+(5) Als Voraussetzung für den Eintritt des Haftungsfalles aus Garantien gemäß § 2 Abs. 1 Z 7 ist vorzusehen, daß die in einem Konsignationslager im Ausland gehaltenen Güter oder die im Ausland befindlichen Maschinen und Anlagen oder die im Hinblick auf Rechtsgeschäfte von Exportunternehmen im Ausland erbrachten Vorleistungen des Garantienehmers aus direktem oder indirektem politischen Anlaß zerstört oder entzogen werden.
 
 ## § 7
 <!-- {"label":"§ 7","id":"NOR12073192","since":"1981-05-30"} -->
@@ -143,3 +205,8 @@ Werden sowohl wirtschaftliche als auch politische Risken gedeckt und ist es durc
 
 **Schlußbestimmung**
 § 16. Die Ausfuhrförderungsverordnung 1977, BGBl. Nr. 282, tritt außer Kraft.
+
+## § 17
+<!-- {"label":"§ 17","id":"NOR12073202","since":"1995-12-15","amended_by":"BGBl. Nr. 816/1995"} -->
+
+§ 17. Diese Änderungen der Verordnung (Anm.: BGBl. Nr. 816/1995) treten mit Ausnahme der in den Paragraphen 5 und 14 vorgesehenen Änderungen mit Kundmachung in Kraft. Die Paragraphen 5 und 14 treten mit 1. Juli 1996 in Kraft.
