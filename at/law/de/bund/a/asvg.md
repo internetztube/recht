@@ -8183,6 +8183,12 @@ Leistungsteile für Beitragsgrundlagen über der jeweils geltenden Höchstbeitra
 (2) § 110 Abs. 2 tritt mit Ablauf des 30. September 1999 außer Kraft.
 (3) § 110 Abs. 1 und 2 in der am 30. September 1999 geltenden Fassung ist dann weiterhin auf zivilgerichtliche Verfahren oder auf Exekutionsverfahren (§ 10 Abs. 3 des Gerichtsgebührengesetzes) anzuwenden, wenn die Klage, der verfahrenseinleitende Antrag, die Rechtsmittelschrift oder der Exekutionsantrag vor dem 1. Oktober 1999 bei Gericht angebracht wurde.
 
+## § 584
+<!-- {"label":"§ 584","id":"NOR12117689","since":"1999-08-20","amended_by":"BGBl. I Nr. 179/1999"} -->
+
+**Schlußbestimmung zu Art. 6 des Bundesgesetzes BGBl. I Nr. 179/1999**
+§ 584. Die §§ 44 Abs. 1, 227 Abs. 1 Z 5, 253c Abs. 2 Z 4, Abs. 7 und Abs. 9 bis 12, 261b Abs. 1, 276c Abs. 2 Z 4, Abs. 7 und Abs. 9 bis 12, 284b Abs. 1 und 447g Abs. 3 Z 1 lit. a in der Fassung des Bundesgesetzes BGBl. I Nr. 179/1999 treten mit 1. Jänner 2000 in Kraft.
+
 ## Art. 2
 <!-- {"label":"Art. 2","id":"NOR12161101","since":"1989-01-01"} -->
 
