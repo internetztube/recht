@@ -116,17 +116,16 @@ bis längstens zum Beginn der Schulpflicht des betreffenden Kindes gewährt word
   - d) § 65c des Land- und forstwirtschaftlichen Landeslehrer-Dienstrechtsgesetzes 1985, BGBl. Nr. 296.
 
 ## § 12
-<!-- {"label":"§ 12","id":"NOR40020201","since":"1998-01-01","amended_by":"BGBl. I Nr. 87/2001"} -->
+<!-- {"label":"§ 12","id":"NOR40020709","since":"1998-06-17","amended_by":"BGBl. I Nr. 87/2001"} -->
 
 **Vorrückungsstichtag**
 § 12. (1) Der Vorrückungsstichtag ist dadurch zu ermitteln, daß - unter Ausschluß der vor der Vollendung des 18. Lebensjahres liegenden Zeiten und unter Beachtung der einschränkenden Bestimmungen der Abs. 4 bis 8 - dem Tag der Anstellung vorangesetzt werden:
 - 1. die im Abs. 2 angeführten Zeiten zur Gänze,
-- 2. die im Abs. 2 Z 1 lit. a und b und Z 4 lit. e und f angeführten Zeiten, wenn sie mit weniger als der Hälfte des für Vollbeschäftigte vorgeschriebenen Ausmaßes zurückgelegt worden sind, zur Hälfte,
-- 3. sonstige Zeiten,
+- 2. sonstige Zeiten,
   - a) die die Erfordernisse des Abs. 3 erfüllen, zur Gänze,
   - b) die die Erfordernisse des Abs. 3 nicht erfüllen, soweit sie insgesamt drei Jahre nicht übersteigen, zur Hälfte.
 (2) Gemäß Abs. 1 Z 1 sind voranzusetzen:
-- 1. die Zeit, die in einer Beschäftigung mit mindestens der Hälfte des für Vollbeschäftigte vorgeschriebenen Ausmaßes
+- 1. die Zeit, die
   - a) in einem Dienstverhältnis zu einer inländischen Gebietskörperschaft oder
   - b) im Lehrberuf
     - aa) an einer inländischen öffentlichen Schule, Universität oder Hochschule oder
@@ -139,9 +138,9 @@ zurückgelegt worden ist;
   - a) des Unterrichtspraktikums im Sinne des Unterrichtspraktikumsgesetzes, BGBl. Nr. 145/1988, oder der Einführung in das praktische Lehramt,
   - b) der Gerichtspraxis (Rechtspraktikantenzeit),
   - c) der nach dem Ärztegesetz 1984, BGBl. Nr. 373, zur ärztlichen Berufsausübung vorgeschriebenen praktischen Tätigkeit an einer zugelassenen Ausbildungsstätte,
-  - d) der Eignungsausbildung nach den §§ 2b bis 2d des Vertragsbedienstetengesetzes 1948, BGBl. Nr. 86, soweit sie in einer Beschäftigung mit mindestens der Hälfte des für vollbeschäftigte Dienstnehmer vorgeschriebenen Ausmaßes zurückgelegt wurde,
-  - e) einer Tätigkeit oder Ausbildung bei einer inländischen Gebietskörperschaft, soweit auf sie die arbeitsmarktpolitischen Förderungsmaßnahmen des Arbeitsmarktförderungsgesetzes, BGBl. Nr. 31/1969, anzuwenden waren und diese Zeit in einer Beschäftigung mit mindestens der Hälfte des für vollbeschäftigte Dienstnehmer vorgeschriebenen Ausmaßes zurückgelegt wurde,
-  - f) in einer Beschäftigung mit mindestens der Hälfte des für Vollbeschäftigte vorgeschriebenen Ausmaßes in einem Dienstverhältnis, das im Rahmen der Rechtsfähigkeit einer inländischen Universität oder Hochschule, der Akademie der bildenden Künste, der Akademie der Wissenschaften, der Österreichischen Nationalbibliothek oder einer sonstigen wissenschaftlichen Einrichtung gemäß Forschungsorganisationsgesetz, BGBl. Nr. 341/1981, oder eines Bundesmuseums eingegangen worden ist;
+  - d) der Eignungsausbildung nach den §§ 2b bis 2d des Vertragsbedienstetengesetzes 1948, BGBl. Nr. 86,
+  - e) einer Tätigkeit oder Ausbildung bei einer inländischen Gebietskörperschaft, soweit auf sie die arbeitsmarktpolitischen Förderungsmaßnahmen des Arbeitsmarktförderungsgesetzes, BGBl. Nr. 31/1969, anzuwenden waren,
+  - f) in einem Dienstverhältnis, das im Rahmen der Rechtsfähigkeit einer inländischen Universität oder Hochschule, der Akademie der bildenden Künste, der Akademie der Wissenschaften, der Österreichischen Nationalbibliothek oder einer sonstigen wissenschaftlichen Einrichtung gemäß Forschungsorganisationsgesetz, BGBl. Nr. 341/1981, oder eines Bundesmuseums oder des Österreichischen Patentamtes eingegangen worden ist;
 - 5. die Zeit einer Verwendung oder Ausbildung, wenn sie in der Anlage 1 des BDG 1979 oder in einer Verordnung zum BDG 1979 für die Verwendung des Beamten
   - a) in einer der Verwendungsgruppen A 1, M BO 1, M ZO 1 oder PT 1 oder in einer der im § 12a Abs. 2 Z 3 angeführten Besoldungs- oder Verwendungsgruppen über das Erfordernis der abgeschlossenen Hochschulbildung hinaus vorgeschrieben ist oder
   - b) in einer der Verwendungsgruppen A 2, B, L 2b, E 1, W 1,
@@ -171,19 +170,20 @@ für die Ermittlung des Vorrückungsstichtages zu berücksichtigen.
 (2f) Soweit Abs. 2 die Berücksichtigung von Dienstzeiten oder Zeiten im Lehrberuf von der Zurücklegung bei einer inländischen Gebietskörperschaft, einer inländischen Schule oder sonst genannten inländischen Einrichtung abhängig macht, sind diese Zeiten auch dann zur Gänze für den Vorrückungsstichtag zu berücksichtigen, wenn sie
 - 1. nach dem 7. November 1968 bei einer vergleichbaren Einrichtung eines Staates zurückgelegt worden sind, der oder dessen Rechtsnachfolger nunmehr Mitgliedstaat des Europäischen Wirtschaftsraumes ist, oder
 - 2. nach dem 31. Dezember 1979 bei einer vergleichbaren Einrichtung des Staates zurückgelegt worden sind, mit dem das Assoziierungsabkommen vom 29. 12. 1964, 1229/1964, geschlossen worden ist.
-(3) Zeiten gemäß Abs. 1 Z 3, in denen der Beamte eine Tätigkeit ausgeübt oder ein Studium betrieben hat, können mit Zustimmung des Bundesministers für Finanzen im öffentlichen Interesse insoweit zur Gänze berücksichtigt werden, als die Tätigkeit oder das Studium für die erfolgreiche Verwendung des Beamten von besonderer Bedeutung ist. Solche Zeiten sind jedoch ohne Zustimmung des Bundesministers für Finanzen zur Gänze zu berücksichtigen,
+(3) Zeiten gemäß Abs. 1 Z 2, in denen der Beamte eine Tätigkeit ausgeübt oder ein Studium betrieben hat, können mit Zustimmung des Bundesministers für Finanzen im öffentlichen Interesse insoweit zur Gänze berücksichtigt werden, als die Tätigkeit oder das Studium für die erfolgreiche Verwendung des Beamten von besonderer Bedeutung ist. Solche Zeiten sind jedoch ohne Zustimmung des Bundesministers für Finanzen zur Gänze zu berücksichtigen,
 - 1. soweit sie bereits im unmittelbar vorangegangenen Bundesdienstverhältnis nach dem ersten Satz, nach § 26 Abs. 3 des Vertragsbedienstetengesetzes 1948 oder nach einer gleichartigen Bestimmung einer anderen Rechtsvorschrift zur Gänze berücksichtigt worden sind und
 - 2. der Beamte bei Beginn des öffentlich-rechtlichen Dienstverhältnisses nach wie vor die hiefür maßgebende Verwendung ausübt.
 (4) Zeiträume, in die die nachstehend angeführten Zeiten fallen, sind von einer Voransetzung nach Abs. 1 ausgeschlossen:
 - 1. die Zeit, die nach Abs. 2 Z 1 oder Z 4 lit. e oder f oder nach Abs. 2f zu berücksichtigen wäre, wenn der Beamte auf Grund einer solchen Beschäftigung einen Anspruch auf laufende Pensionsleistungen erworben und diese nicht dem Bund abgetreten hat,
-- 2. die Dienstzeit in einem öffentlichen Dienstverhältnis, soweit sie nach den Vorschriften, die für dieses Dienstverhältnis gegolten haben, - mit Ausnahme des im Abs. 1 Z 2 angeführten Grundes des geringeren Beschäftigungsausmaßes -, für die Vorrückung in höhere Bezüge nicht wirksam gewesen ist,
+- 2. die Dienstzeit in einem öffentlichen Dienstverhältnis, soweit sie nach den Vorschriften, die für dieses Dienstverhältnis gegolten haben, für die Vorrückung in höhere Bezüge nicht wirksam gewesen ist,
 - 3. die Zeit, die im Zustand der Ämterunfähigkeit zurückgelegt worden ist.
+Die Einschränkung der Z 2 gilt nicht für Zeiten, die nur deshalb nicht voll für die Vorrückung in höhere Bezüge wirksam waren, weil sie in einem Beschäftigungsausmaß zurückgelegt wurden, das unter der Hälfte des für eine Vollbeschäftigung vorgeschriebenen Beschäftigungsausmaßes lag. Waren solche Zeiten aus anderen Gründen für die Vorrückung nicht oder nicht voll wirksam (zB wegen eines Karenzurlaubes), ist die Z 2 hingegen anzuwenden.
 (5) Aus berücksichtigungswürdigen Gründen kann der zuständige Bundesminister im Einvernehmen mit dem Bundesminister für Finanzen Nachsicht von den Ausschlußbestimmungen des Abs. 4 Z 2 und 3 gewähren.
-(6) Die im Abs. 1 Z 2 und Abs. 2 Z 1 und 4 lit. d bis f angeführten Zeiten sind in dem Ausmaß voranzusetzen, in dem sie im Falle einer Überstellung aus der entsprechenden niedrigeren Verwendungsgruppe in die höhere Besoldungs- oder Verwendungsgruppe gemäß § 12a für die Vorrückung anrechenbar wären, wenn sie
+(6) Die im Abs. 2 Z 1 und 4 lit. d bis f angeführten Zeiten sind in dem Ausmaß voranzusetzen, in dem sie im Falle einer Überstellung aus der entsprechenden niedrigeren Verwendungsgruppe in die höhere Besoldungs- oder Verwendungsgruppe gemäß § 12a für die Vorrückung anrechenbar wären, wenn sie
 - 1. in den Fällen, in denen das gegenwärtige Dienstverhältnis in einer der Verwendungsgruppen L 2a begonnen hat, vor der Erfüllung des Ernennungserfordernisses der erfolgreichen Absolvierung einer Akademie oder einer den Akademien verwandten Lehranstalt oder eines Ernennungserfordernisses liegen, das dieses Erfordernis ersetzt oder an seine Stelle tritt;
 - 2. in den Fällen, in denen das gegenwärtige Dienstverhältnis in einer der im § 12a Abs. 2 Z 3 angeführten Besoldungs- oder Verwendungsgruppen begonnen hat, vor der Erfüllung des Ernennungserfordernisses der abgeschlossenen Hochschulbildung oder der Erfüllung eines Ernennungserfordernisses liegen, das das erstgenannte Erfordernis ersetzt oder an seine Stelle tritt;
 - 3. in den Fällen der Z 1 und 2 zwar nach der Erfüllung der angeführten Erfordernisse liegen, aber in einer Einstufung zurückgelegt worden sind, die der Besoldungs- oder Verwendungsgruppe, in der das gegenwärtige Dienstverhältnis begonnen hat, nicht mindestens gleichwertig ist.
-(7) Die gemäß Abs. 1 Z 3 lit. b, Abs. 2 Z 7 und 8 und Abs. 3 berücksichtigten Zeiträume sind in dem Ausmaß voranzusetzen, in dem sie im Falle einer Überstellung aus der entsprechenden niedrigeren Verwendungsgruppe in die höhere Besoldungs- oder Verwendungsgruppe gemäß § 12a für die Vorrückung anrechenbar wären, wenn auf sie die Voraussetzungen des Abs. 6 Z 1 oder 2 zutreffen.
+(7) Die gemäß Abs. 1 Z 2 lit. b, Abs. 2 Z 7 und 8 und Abs. 3 berücksichtigten Zeiträume sind in dem Ausmaß voranzusetzen, in dem sie im Falle einer Überstellung aus der entsprechenden niedrigeren Verwendungsgruppe in die höhere Besoldungs- oder Verwendungsgruppe gemäß § 12a für die Vorrückung anrechenbar wären, wenn auf sie die Voraussetzungen des Abs. 6 Z 1 oder 2 zutreffen.
 (8) Die mehrfache Berücksichtigung ein und desselben Zeitraumes ist - abgesehen von den Fällen des § 114 Abs. 1 - unzulässig. Nicht voranzusetzen sind ferner die in Abs. 2 Z 2 und 3 angeführten Zeiten, soweit sie in einen gemäß Abs. 2 Z 7 oder 8 zu berücksichtigenden Zeitraum fallen.
 (9) Der Vorrückungsstichtag ist mit Bescheid festzustellen. Die Feststellung soll möglichst gleichzeitig mit der Ernennung des Beamten vorgenommen werden.
 (10) Wird ein Beamter in eine der im Abs. 2 Z 6 angeführten Verwendungsgruppen oder in die Verwendungsgruppe E 1 oder W 1 überstellt, so ist sein Vorrückungsstichtag mit Wirkung vom Tag der Überstellung insoweit zu verbessern, als sich aus der Anwendung des Abs. 2 Z 5 bis 8 eine Verbesserung für seine neue Verwendungsgruppe ergibt. Soweit sie in Betracht kommen, sind hiebei die Abs. 4, 5, 7 und 8 anzuwenden.
@@ -3172,7 +3172,7 @@ bestimmt.
 - 3. Für einen Beamten, dessen Monatsbezug mehr als 90 vH des Gehaltes (einschließlich allfälliger Teuerungszulagen) der Gehaltsstufe 2 der Dienstklasse V der Beamten der Allgemeinen Verwaltung, aber höchstens 100 vH dieses Gehaltes ausmacht, darf die Grundvergütung für die Dienst- oder Naturalwohnung 25 vH des Gehaltes (einschließlich allfälliger Teuerungszulagen) der Gehaltsstufe 2 der Dienstklasse V der Beamten der Allgemeinen Verwaltung nicht übersteigen.
 
 ## § 113
-<!-- {"label":"§ 113","id":"NOR40031185","since":"1995-05-01","amended_by":"BGBl. I Nr. 87/2002"} -->
+<!-- {"label":"§ 113","id":"NOR40031186","since":"1998-06-17","amended_by":"BGBl. I Nr. 87/2002"} -->
 
 § 113. (1) Wurde ein früheres Bundesdienstverhältnis des Beamten wegen Ausgliederung der Einrichtung, an der er tätig war, aus dem Bund beendet und hat der Beamte im Rahmen eines Dienstverhältnisses weiterhin an derselben Einrichtung Dienst versehen, so ist die Zeit dieses späteren Dienstverhältnisses bei der Festsetzung des Vorrückungsstichtages wie eine Dienstzeit zu einer inländischen Gebietskörperschaft zu behandeln.
 (2) Eine Berücksichtigung nach Abs. 1 ist ausgeschlossen, wenn
