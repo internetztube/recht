@@ -18,7 +18,7 @@ language_status: "official"
 § 1. Den Beamten und Vertragsbediensteten, die im Bereich der Justizanstalten außerhalb der im Dienstplan vorgeschriebenen Dienststunden zu einem Journaldienst herangezogen werden, gebührt für die im Journaldienst enthaltene Dienstleistung und für Bereitschaftszeiten, soweit Zeiten einer Dienstleistung nicht durch Freizeit ausgeglichen werden, eine Journaldienstzulage.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR12103034","since":"1987-07-01"} -->
+<!-- {"label":"§ 2","id":"NOR12107244","since":"1993-03-01","amended_by":"BGBl. Nr. 360/1993"} -->
 
 § 2. Die Journaldienstzulage beträgt für eine Stunde zwischen
 22.00 Uhr und 6.00 Uhr an einem Werktag sowie an einem Sonn- oder
@@ -40,6 +40,13 @@ gleichwertiger Entlohnungsgruppen) ................. 0,96 vH
 8. für Beamte der Verwendungsgruppe W 3
 (Vertragsbedienstete des Justizwachdienstes der
 Entlohnungsgruppe d) ............................... 0,53 vH
+9. für Beamte der Verwendungsgruppen K2 und K3
+(Vertragsbedienstete der Entlohnungsgruppen k2
+und k3) ............................................ 0,87 vH
+10. für Beamte der Verwendungsgruppe K4
+(Vertragsbedienstete der Entlohnungsgruppe k4) ..... 0,74 vH
+11. für Beamte der Verwendungsgruppe K6
+(Vertragsbedienstete der Entlohnungsgruppe k6) ..... 0,62 vH
 des Gehaltes (einschließlich allfälliger Teuerungszulagen) der Gehaltsstufe 2 der Dienstklasse V der Beamten der Allgemeinen Verwaltung. Von diesen Hundertsätzen gelten 50 vH als Überstundenzuschlag.
 
 ## § 3
