@@ -56,14 +56,14 @@ die den im § 2 bezeichneten Organen zur Erfüllung ihrer Aufgaben von ihrer vor
 (2) Jede Waffe ist mit möglichster Schonung von Menschen und Sachen zu gebrauchen. Gegen Menschen dürfen Waffen nur angewendet werden, wenn der Zweck ihrer Anwendung nicht durch Waffenwirkung gegen Sachen erreicht werden kann.
 
 ## § 7
-<!-- {"label":"§ 7","id":"NOR40260928","since":"1969-09-01"} -->
+<!-- {"label":"§ 7","id":"NOR12059395","since":"1975-01-01","amended_by":"BGBl. Nr. 422/1974"} -->
 
 **ABSCHNITT II**
 **Lebensgefährdender Waffengebrauch**
 § 7. Der mit Lebensgefährdung verbundene Gebrauch einer Waffe gegen Menschen ist nur zulässig:
 - 1. im Falle gerechter Notwehr zur Verteidigung eines Menschen;
 - 2. zur Unterdrückung eines Aufstandes oder Aufruhrs;
-- 3. zur Erzwingung der Festnahme oder Verhinderung des Entkommens einer Person, die eines Verbrechens überwiesen oder dringend verdächtig ist, das für sich allein oder in Verbindung mit ihrem Verhalten bei der Festnahme oder Entweichung sie als einen für die Sicherheit des Staates, der Person oder des Eigentums allgemein gefährlichen Menschen kennzeichnet;
+- 3. zur Erzwingung der Festnahme oder Verhinderung des Entkommens einer Person, die einer gerichtlich strafbaren Handlung, die nur vorsätzlich begangen werden kann und mit mehr als einjähriger Freiheitsstrafe bedroht ist, überwiesen oder dringend verdächtig ist, das für sich allein oder in Verbindung mit ihrem Verhalten bei der Festnahme oder Entweichung sie als einen für die Sicherheit des Staates, der Person oder des Eigentums allgemein gefährlichen Menschen kennzeichnet;
 - 4. zur Erzwingung der Festnahme oder Verhinderung des Entkommens eines Geisteskranken, der für die Sicherheit der Person oder des Eigentums allgemein gefährlich ist.
 
 ## § 8
@@ -80,13 +80,13 @@ die den im § 2 bezeichneten Organen zur Erfüllung ihrer Aufgaben von ihrer vor
 § 9. Steht eine geeignet scheinende Dienstwaffe nicht zur Verfügung, dürfen unter sinngemäßer Anwendung der Bestimmungen dieses Bundesgesetzes auch andere Waffen gebraucht oder Mittel angewendet werden, deren Wirkung der einer Waffe gleichkommt.
 
 ## § 10
-<!-- {"label":"§ 10","id":"NOR40260929","since":"1969-09-01"} -->
+<!-- {"label":"§ 10","id":"NOR12059398","since":"1975-01-01","amended_by":"BGBl. Nr. 422/1974"} -->
 
 **Diensthunde**
-§ 10. Der scharfe Einsatz eines Diensthundes gegen Menschen ist unter sinngemäßer Anwendung der Bestimmungen des Abschnittes I zulässig:
+§ 10. Der scharfe Einsatz eines Diensthundes gegen Menschen ist unter sinngemäßer Anwendung der Bestimmungen des Abschnittes 1 zulässig:
 - 1. im Falle gerechter Notwehr;
 - 2. zur Überwindung eines aktiven gewaltsamen Widerstandes gegen die Staatsgewalt;
-- 3. zur Erzwingung der rechtmäßigen Festnahme oder zur Verhinderung des Entkommens einer rechtmäßig festgehaltenen Person, die eines Verbrechens überwiesen oder dringend verdächtig ist oder eines Geisteskranken, der für die Sicherheit der Person oder des Eigentums als allgemein gefährlich anzusehen ist.
+- 3. zur Erzwingung der rechtmäßigen Festnahme oder zur Verhinderung des Entkommens einer rechtmäßig festgehaltenen Person, die gerichtlich strafbare Handlungen, die nur vorsätzlich begangen werden können und mit mehr als einjähriger Freiheitsstrafe bedroht sind überwiesen oder dringend verdächtig ist oder eines Geisteskranken, der für die Sicherheit der Person oder des Eigentums als allgemein gefährlich anzusehen ist.
 
 ## § 11
 <!-- {"label":"§ 11","id":"NOR12059399","since":"1969-09-01"} -->
