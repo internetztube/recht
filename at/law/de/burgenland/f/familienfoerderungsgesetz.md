@@ -89,13 +89,13 @@ sofern sie für das Kind Anspruch auf Familienbeihilfe nach dem Familienlastenau
 (2) Angehörige von Vertragsparteien des Abkommens über den Europäischen Wirtschaftsraum sind österreichischen Staatsbürgern gleichgestellt.
 
 ## § 8
-<!-- {"label":"§ 8","id":"LBG40002755","since":"2002-06-18","amended_by":"LGBl. Nr. 62/2002"} -->
+<!-- {"label":"§ 8","id":"LBG40003822","since":"2003-06-28","amended_by":"LGBl. Nr. 40/2003"} -->
 
 **§ 8**
 **Familienbonus**
 (1) Der Familienbonus besteht in einer monatlichen finanziellen Zuwendung und wird ab Antragstellung für Kinder vom vollendeten zweiten bis zum vollendeten siebenten Lebensjahr, längstens bis zur Vollendung der ersten Schulstufe, auf die Dauer von höchstens zwölf aufeinanderfolgenden Monaten gewährt. Er kann ab Antragstellung auch rückwirkend für drei Lebensmonate des Kindes gewährt werden, sofern die Förderungsvoraussetzungen für den gesamten Förderungszeitraum vorliegen.
-(2) Die Höhe des Familienbonus richtet sich nach dem gewichteten Pro-Kopf-Einkommen der Familie und wird nur gewährt, wenn dieses den Betrag von 625 Euro nicht übersteigt. Die Landesregierung wird ermächtigt, durch Verordnung eine Anpassung dieses Betrages vorzunehmen, der sich nach dem in der jeweils geltenden Fassung der auf Grund der §§ 292g und 292f Exekutionsordnung, RGBl. Nr. 79/1896, in der Fassung des Gesetzes BGBl. I Nr. 30/1998, erlassenen Verordnung enthaltenen niedrigsten monatlichen Nettolohn zu orientieren hat.
-(3) Der Familienbonus beträgt mindestens 62 Euro und höchstens 206 Euro. Die Höhe ist aus der Anlage zu diesem Gesetz zu entnehmen. Die Landesregierung hat diese Beträge im Falle einer Anpassung des Betrages nach Abs. 2 im Verordnungswege möglichst verhältnismäßig anzugleichen.
+(2) Die Höhe des Familienbonus richtet sich nach dem gewichteten Pro-Kopf-Einkommen der Familie und wird nur gewährt, wenn dieses den Betrag von 660 Euro nicht übersteigt. Die Landesregierung wird ermächtigt, durch Verordnung eine Anpassung dieses Betrages vorzunehmen, der sich nach dem in der jeweils geltenden Fassung der auf Grund der §§ 292g und 292f Exekutionsordnung, RGBl. Nr. 79/1896, in der Fassung des Gesetzes BGBl. I Nr. 30/1998, erlassenen Verordnung enthaltenen niedrigsten monatlichen Nettolohn zu orientieren hat.
+(3) Der Familienbonus beträgt mindestens 66 Euro und höchstens 217 Euro. Die Höhe ist aus der Anlage zu diesem Gesetz zu entnehmen. Die Landesregierung hat diese Beträge im Falle einer Anpassung des Betrages nach Abs. 2 im Verordnungswege möglichst verhältnismäßig anzugleichen.
 (4) Das gewichtete Pro-Kopf-Einkommen der Familie ergibt sich aus dem anrechenbaren Familieneinkommen, geteilt durch den Gewichtungsfaktor.
 (5) Die Landesregierung wird ermächtigt im Verordnungswege eine Anpassung der Beträge nach Abs. 2 und 3 im Hinblick auf die wirtschaftliche Entwicklung und die zur Verfügung stehenden Mittel vorzunehmen.
 
@@ -226,14 +226,14 @@ Die näheren Bestimmungen über die Geschäftsordnung des Familienbeirates, insb
 (2) Verordnungen auf Grund dieses Gesetzes können bereits ab dem auf seine Kundmachung folgenden Tag erlassen werden. Sie dürfen frühestens gleichzeitig mit diesem Gesetz in Kraft gesetzt werden.
 
 ## Anl. 1
-<!-- {"label":"Anl. 1","id":"LBG40002759","since":"2002-06-18","amended_by":"LGBl. Nr. 62/2002"} -->
+<!-- {"label":"Anl. 1","id":"LBG40012086","since":"2003-06-28","amended_by":"LGBl. Nr. 40/2003"} -->
 
 **Anlage zu § 8**
 **Familienbonus nach gewichtetem Pro-Kopf-Einkommen in Euro**
 | monatlicher Bonus | gewichtetes Pro-Kopf-Einkommen |
-| 206 | 538 |
-| 177 | 556 |
-| 148 | 573 |
-| 119 | 591 |
-| 91 | 608 |
-| 62 | 625. |
+| 217 | 568 |
+| 187 | 588 |
+| 156 | 607 |
+| 126 | 621 |
+| 96 | 640 |
+| 66 | 660 |
