@@ -417,6 +417,17 @@ Zur Inanspruchnahme der Leistungen aus den Versicherungsfällen der Krankheit un
 **Erweiterte Heilbehandlung**
 § 70. Die Versicherungsanstalt kann unter Bedachtnahme auf ihre finanzielle Leistungsfähigkeit und die ihr im Rahmen der erweiterten Heilbehandlung zur Verfügung stehenden Mittel gemäß den §§ 70a und 70b Maßnahmen zur Festigung der Gesundheit und Maßnahmen der erweiterten Rehabilitation gewähren.
 
+## § 71
+<!-- {"label":"§ 71","id":"NOR12095551","since":"1993-07-01","amended_by":"BGBl. Nr. 335/1993"} -->
+
+**Medizinische Hauskrankenpflege**
+§ 71. (1) Wenn und solange es die Art der Krankheit erfordert, ist medizinische Hauskrankenpflege zu gewähren.
+(2) Die medizinische Hauskrankenpflege wird erbracht durch diplomierte Krankenschwestern bzw. diplomierte Krankenpfleger (§ 23 des Krankenpflegegesetzes, BGBl. Nr. 102/1961), die von der Versicherungsanstalt beigestellt werden oder die mit der Versicherungsanstalt in einem Vertragsverhältnis im Sinne des Sechsten Teiles des Allgemeinen Sozialversicherungsgesetzes stehen oder die im Rahmen von Vertragseinrichtungen tätig sind, die medizinische Hauskrankenpflege betreiben.
+(3) Die Tätigkeit der diplomierten Krankenschwester bzw. des diplomierten Krankenpflegers kann nur auf ärztliche Anordnung erfolgen. Die Tätigkeit umfaßt medizinische Leistungen und qualifizierte Pflegeleistungen, wie die Verabreichung von Injektionen, Sondenernährung, Dekubitusversorgung. Zur medizinischen Hauskrankenpflege gehören nicht die Grundpflege und die hauswirtschaftliche Versorgung des Kranken.
+(4) Hat der (die) Anspruchsberechtigte nicht die Vertragspartner (§ 128) oder die eigenen Einrichtungen (Vertragseinrichtungen) der Versicherungsanstalt in Anspruch genommen, so gebührt ihm (ihr) Kostenersatz gemäß § 59.
+(5) Die medizinische Hauskrankenpflege wird für ein und denselben Versicherungsfall für die Dauer von längstens vier Wochen gewährt. Darüber hinaus wird sie nach Vorliegen einer chef- oder kontrollärztlichen Bewilligung weitergewährt.
+(6) Medizinische Hauskrankenpflege wird nicht gewährt, wenn der (die) Anspruchsberechtigte in einer der im § 66 Abs. 4 bezeichneten Einrichtungen oder in einer Sonderkrankenanstalt, die vorwiegend der Rehabilitation dient, untergebracht ist.
+
 ## § 72
 <!-- {"label":"§ 72","id":"NOR12095552","since":"1992-01-01","amended_by":"BGBl. Nr. 679/1991"} -->
 
