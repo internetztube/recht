@@ -23,7 +23,7 @@ language_status: "official"
 (4) Der Sitz der Gesellschaft ist Wien. Das Geschäftsjahr ist das Kalenderjahr. Die Gesellschaft ist berechtigt, ihrer Firma das Bundeswappen beizusetzen.
 
 ## Art. 1 § 2
-<!-- {"label":"Art. 1 § 2","id":"NOR12016678","since":"1998-06-19","amended_by":"BGBl. I Nr. 79/1998"} -->
+<!-- {"label":"Art. 1 § 2","id":"NOR40043965","since":"2003-07-01","amended_by":"BGBl. I Nr. 71/2003"} -->
 
 **Gegenstand und Befugnisse**
 § 2. (1) Unternehmensgegenstand der Gesellschaft ist die Wahrnehmung von gesetzlich oder durch Verordnung übertragenen und von vertraglich übernommenen Aufgaben der Informations- und Kommunikationstechnologie (IT).
@@ -37,25 +37,21 @@ language_status: "official"
 § 25 Abs. 2 und 4 und § 70 Abs. 1 bis 4 des Arbeitsmarktservicegesetzes, BGBl. Nr. 313/1994;
 § 5 Abs. 2 Z 2 des Bundesgesetzes über die Austro Control Gesellschaft mit beschränkter Haftung, BGBl. Nr. 898/1993;
 § 37 Abs. 2 des Bankwesengesetzes, BGBl. Nr. 532/1993;
-§ 22 Abs. 3 des Behinderteneinstellungsgesetzes, BGBl. Nr.
-22/1970;
+§ 22 Abs. 3 des Behinderteneinstellungsgesetzes, BGBl. Nr. 22/1970;
 § 52 Abs. 1 des Bundesbehindertengesetzes, BGBl. Nr. 283/1990;
 § 33 Abs. 4 des Bundespflegegeldgesetzes, BGBl. Nr. 110/1993;
-§ 14 Abs. 1 des Ehrengaben- und Hilfsfondsgesetzes, BGBl. Nr.
-197/1988;
+§ 14 Abs. 1 des Ehrengaben- und Hilfsfondsgesetzes, BGBl. Nr. 197/1988;
 § 194e Abs. 2 des Finanzstrafgesetzes, BGBl. Nr. 129/1958;
-§§ 89d Abs. 1, 89e Abs. 2 Z 1 und 89f Abs. 1 des
-Gerichtsorganisationsgesetzes, RGBl. Nr. 217/1896;
+§§ 89d Abs. 1, 89e Abs. 2 Z 1 und 89f Abs. 1 des Gerichtsorganisationsgesetzes, RGBl. Nr. 217/1896;
 § 31 Z 2 des Grundbuchumstellungsgesetzes, BGBl. Nr. 550/1980;
 § 49 Abs. 6 des Heeresgebührengesetzes 1992, BGBl. Nr. 422/1992;
 § 8a Abs. 3 des Kriegsopferfondsgesetzes, BGBl. Nr. 217/1960;
 § 8 des Militärberufsförderungsgesetzes, BGBl. Nr. 524/1994;
-§ 34a Abs. 2 des Unterhaltsvorschußgesetzes 1985, BGBl. Nr.
-451/1985;
+§ 34a Abs. 2 des Unterhaltsvorschußgesetzes 1985, BGBl. Nr. 451/1985;
 § 115 Abs. 2 des Versicherungsaufsichtsgesetzes, BGBl. Nr. 532/1993;
 § 55 Abs. 3 des Zollrechts-Durchführungsgesetzes, BGBl. Nr. 659/1994.
 - 3. Alle bis zum 31. Dezember 1996 dem Bundesrechenamt zukommenden Mitwirkungsverpflichtungen nach sonstigen Verordnungen und Verwaltungsübereinkommen. Sonstige Verordnungen, die eine Mitwirkungspflicht des Bundesrechenamtes festlegen, sind insbesondere:
-§§ 6, 7 Abs. 6, 20 Abs. 3; 29 Abs. 5, 30 Abs. 7 und 33 Abs. 2 der Rechnungslegungsverordnung - RLV, BGBl. Nr. 150/1990;
+§§ 6, 7 Abs. 6, 20 Abs. 3; 29 Abs. 5, 30 Abs. 7 und 33 Abs. 2 der Rechnungslegungsverordnung RLV, BGBl. Nr. 150/1990;
 § 2 Abs. 2 der Datenschutzverordnung des Bundesministers für Finanzen, BGBl. Nr. 430/1987;
 Standardverordnung, BGBl. Nr. 261/1987 idF BGBl. Nr. 400/1996, Anlage 2/Standardverarbeitung 9206 (Haushaltsführung der Gebietskörperschaften und Körperschaften öffentlichen Rechts) und 9214 (Personalverwaltung des Bundes);
 § 6 Abs. 1 der Datenschutzverordnung des Bundesministers für Arbeit und Soziales, BGBl. Nr. 124/1988 (betreffend die Programmfreigabe);
@@ -74,13 +70,11 @@ Standardverordnung, BGBl. Nr. 261/1987 idF BGBl. Nr. 400/1996, Anlage 2/Standard
 § 1 Abs. 1 und § 3 Abs. 2 der Verordnung des Bundesministers für Wissenschaft, Forschung und Kunst über die Durchführung des automationsunterstützten Datenverkehrs in Verfahren vor der Studienbeihilfenbehörde, BGBl. Nr. 699/1995.
 - 4. Ab 1. Jänner 1999 IT-Aufgaben, die das Bundesministerium für Unterricht und kulturelle Angelegenheiten (Zentralleitung) bis zum 31. Dezember 1998 wahrgenommen hat, wobei diese IT-Aufgaben in der gemäß § 6 zwischen der Bundesministerin für Unterricht und kulturelle Angelegenheiten und der Gesellschaft abzuschließenden Rahmenvereinbarung zu beschreiben sind.
 (4) Die im Abs. 3 angeführten Aufgaben sind der Gesellschaft jedenfalls auf die Dauer von fünf Jahren übertragen.
-(5) Bei der gesetzlichen Übertragung weiterer Aufgaben an die Gesellschaft besteht für die Gesellschaft Betriebspflicht, die unter dem Grundsatz der Gleichmäßigkeit der übertragenen Aufgabenabwicklung gegenüber allen Auftraggebern zu erfüllen ist.
+(5) Bei der gesetzlichen Übertragung weiterer Aufgaben an die Gesellschaft besteht für die Gesellschaft Betriebspflicht gegen Entgelt (§ 5), die unter dem Grundsatz der Gleichmäßigkeit der übertragenen Aufgabenabwicklung gegenüber allen Auftraggebern zu erfüllen ist.
 (6) Unbeschadet der Bestimmung des Abs. 3 kann der sachlich zuständige Bundesminister im Einvernehmen mit dem Bundesminister für Finanzen, wenn dies zur Erfüllung von Aufgaben im hoheitlichen Bereich erforderlich oder sonst im öffentlichen Interesse gelegen ist, die Gesellschaft durch Verordnung mit IT-Aufgaben betrauen. In diesem Fall gilt Betriebspflicht.
 (7) Die Gesellschaft ist zu allen Geschäften und Maßnahmen berechtigt, die zur Erreichung des Gesellschaftszweckes (Abs. 1) und zu einer innovativen Weiterentwicklung von Produkten und Dienstleistungen unter Berücksichtigung der Fortentwicklung der IT notwendig und nützlich erscheinen. Die Gesellschaft ist weiters berechtigt, IT-Leistungen im öffentlichen Wettbewerb national und international zu erbringen. Die Erfüllung der gemäß den Abs. 3 bis 6 übertragenen IT-Aufgaben darf dadurch nicht beeinträchtigt werden.
-(8) Die Gesellschaft hat bei der Vergabe von Aufträgen insbesondere die Bestimmungen des Übereinkommens über das öffentliche Beschaffungswesen, BGBl. Nr. 452/1981, des Bundesvergabegesetzes, BGBl. Nr. 462/1993, samt den hiezu ergangenen Verordnungen und der Richtlinie 92/50/EWG des Rates vom 18. Juni 1992 über die Koordinierung der Verfahren zur Vergabe öffentlicher Dienstleistungsaufträge anzuwenden.
-(9) Die Tätigkeit der Gesellschaft ist dem öffentlichen Bereich im Sinne des § 4 des Datenschutzgesetzes, BGBl. Nr. 565/1978, zuzurechnen. Die Gesellschaft ist Dienstleister im Sinne des § 3 Z 4
-DSG.
-(10) Die Verwendung von Daten durch die Gesellschaft als Dienstleister ist an die Weisungen des jeweiligen Auftraggebers gebunden.
+(8) Die Tätigkeit der Gesellschaft ist dem öffentlichen Bereich im Sinne des § 4 des Datenschutzgesetzes, BGBl. Nr. 565/1978, zuzurechnen. Die Gesellschaft ist Dienstleister im Sinne des § 3 Z 4 DSG.
+(9) Die Verwendung von Daten durch die Gesellschaft als Dienstleister ist an die Weisungen des jeweiligen Auftraggebers gebunden.
 
 ## Art. 1 § 3
 <!-- {"label":"Art. 1 § 3","id":"NOR12016679","since":"1998-06-19","amended_by":"BGBl. I Nr. 79/1998"} -->
@@ -107,10 +101,10 @@ DSG.
 (3) Die Akteneinsicht in automationsunterstützter Form (§ 90a BAO) ist nur gegen Kostenersatz zu ermöglichen. Die Höhe dieses Kostenersatzes wird durch Verordnung des Bundesministers für Finanzen festgesetzt.
 
 ## Art. 1 § 6
-<!-- {"label":"Art. 1 § 6","id":"NOR12016681","since":"1998-06-19","amended_by":"BGBl. I Nr. 79/1998"} -->
+<!-- {"label":"Art. 1 § 6","id":"NOR40043966","since":"2003-07-01","amended_by":"BGBl. I Nr. 71/2003"} -->
 
 **Rahmenvereinbarung**
-§ 6. Der Bundesminister für Finanzen hat mit der Gesellschaft eine Rahmenvereinbarung über den Umfang der zu erfüllenden IT-Aufgaben, die Auftragsbedingungen, die zu erbringenden Leistungen und das dafür zu leistende Entgelt abzuschließen. Eine ebensolche Rahmenvereinbarung hat die Bundesministerin für Unterricht und kulturelle Angelegenheiten mit der Gesellschaft zu schließen.
+§ 6. Der Bundesminister für Finanzen hat mit der Gesellschaft eine Rahmenvereinbarung über den Umfang der zu erfüllenden IT-Aufgaben, die Auftragsbedingungen, die zu erbringenden Leistungen und das dafür zu leistende Entgelt abzuschließen. Eine ebensolche Rahmenvereinbarung hat die Bundesministerin für Unterricht und kulturelle Angelegenheiten mit der Gesellschaft zu schließen. Auch in allen übrigen Fällen, in denen der Gesellschaft Aufgaben durch Gesetz oder durch Verordnung übertragen werden, ist die Leistungserbringung durch die Gesellschaft auf schriftlicher vertraglicher Basis zu fixieren.
 
 ## Art. 1 § 7
 <!-- {"label":"Art. 1 § 7","id":"NOR12016043","since":"1997-01-01"} -->
@@ -146,10 +140,10 @@ können durch Dienstgebererklärung bis längstens 31. Dezember 1997 der Gesells
 § 7a. Die Vertragsbediensteten des Bundesministeriums für Unterricht und kulturelle Angelegenheiten, die am 31. Dezember 1998 mit der Besorgung der Aufgaben gemäß § 2 Abs. 3 Z 4 betraut sind, werden mit 1. Jänner 1999 Arbeitnehmer der Gesellschaft. Welche Bediensteten dies sind, stellt die Bundesministerin für Unterricht und kulturelle Angelegenheiten mit Dienstgebererklärung fest. Im übrigen gelten die Bestimmungen des § 7 Abs. 4 und Abs. 7 bis 14 sinngemäß. Anstelle des 31. Dezember 1996 gilt für sie der 31. Dezember 1998.
 
 ## Art. 1 § 8
-<!-- {"label":"Art. 1 § 8","id":"NOR12016044","since":"1997-01-01"} -->
+<!-- {"label":"Art. 1 § 8","id":"NOR40043967","since":"2003-07-01","amended_by":"BGBl. I Nr. 71/2003"} -->
 
 **Kollektivvertragsfähigkeit**
-§ 8. Die Gesellschaft ist als Arbeitgeber für ihre Arbeitnehmer kollektivvertragsfähig.
+§ 8. Die Gesellschaft sowie Unternehmen, die im Alleineigentum der Gesellschaft stehen, sind als Arbeitgeber für ihre Arbeitnehmer kollektivvertragsfähig.
 
 ## Art. 1 § 9
 <!-- {"label":"Art. 1 § 9","id":"NOR12016045","since":"1997-01-01"} -->
@@ -165,10 +159,10 @@ können durch Dienstgebererklärung bis längstens 31. Dezember 1997 der Gesells
 (2) Die Gründererklärung ist vom Bundesminister für Finanzen abzugeben. Die Gesellschaft ist von den ersten Geschäftsführern rückwirkend auf den Stichtag des Inkrafttretens dieses Gesetzes zur Eintragung im Firmenbuch anzumelden.
 
 ## Art. 1 § 11
-<!-- {"label":"Art. 1 § 11","id":"NOR40018122","since":"2001-01-01","amended_by":"BGBl. I Nr. 47/2001"} -->
+<!-- {"label":"Art. 1 § 11","id":"NOR40043968","since":"2003-07-01","amended_by":"BGBl. I Nr. 71/2003"} -->
 
 **Aufsichtsrat**
-§ 11. Die Gesellschaft hat einen Aufsichtsrat, der aus sechs Mitgliedern besteht. Vier Mitglieder werden vom Bundesminister für Finanzen bestellt, zwei Mitglieder entsendet die betriebliche Arbeitnehmervertretung der Gesellschaft.
+§ 11. Die Gesellschaft hat einen Aufsichtsrat. Sechs Mitglieder des Aufsichtsrates werden vom Bundesminister für Finanzen bestellt. Die Entsendung von Mitgliedern der betrieblichen Arbeitnehmervertretung richtet sich nach § 110 Arbeitsverfassungsgesetz, BGBl. Nr. 22/1974.
 
 ## Art. 1 § 12
 <!-- {"label":"Art. 1 § 12","id":"NOR12016048","since":"1997-01-01"} -->
