@@ -242,7 +242,7 @@ Eignungserklärung von Unterrichtsmitteln
 (3) Darüber hinaus kann die Schulbehörde erster Instanz auf Antrag des Schulleiters, bei Privatschulen auf Antrag des Schulerhalters, die Verwendung einer lebenden Fremdsprache als Unterrichtssprache (Arbeitssprache) anordnen, wenn dies wegen der Zahl von fremdsprachigen Personen, die sich in Österreich aufhalten, oder zur besseren Ausbildung in Fremdsprachen zweckmäßig erscheint und dadurch die allgemeine Zugänglichkeit der einzelnen Formen und Fachrichtungen der Schularten nicht beeinträchtigt wird. Diese Anordnung kann sich auch auf einzelne Klassen oder einzelne Unterrichtsgegenstände beziehen. Zwischenstaatliche Vereinbarungen bleiben davon unberührt.
 
 ## § 17
-<!-- {"label":"§ 17","id":"NOR12126564","since":"1997-02-01","amended_by":"BGBl. Nr. 767/1996"} -->
+<!-- {"label":"§ 17","id":"NOR12127412","since":"1999-09-01","amended_by":"BGBl. I Nr. 133/1998"} -->
 
 5. ABSCHNITT
 UNTERRICHTSARBEIT UND SCHÜLERBEURTEILUNG
@@ -254,6 +254,7 @@ Unterrichtsarbeit
 - a) der Bezirksschulrat zu entscheiden, ob und in welchem Ausmaß der Schüler nach dem Lehrplan einer anderen Schulart zu unterrichten ist,
 - b) die Schulkonferenz zu entscheiden, ob und in welchen Unterrichtsgegenständen der Schüler nach dem Lehrplan einer anderen Schulstufe, als der seinem Alter entsprechenden, zu unterrichten ist.
 Bei der Entscheidung gemäß lit. a und b ist anzustreben, daß der Schüler die für ihn bestmögliche Förderung erhält. Gegen eine Entscheidung gemäß lit. a ist eine Berufung an die Schulbehörde zweiter Instanz zulässig; gegen die Entscheidung der Schulbehörde zweiter Instanz ist ein ordentliches Rechtsmittel nicht zulässig.
+(5) Innerhalb der Grundstufe I der Volksschule und der nach dem Lehrplan der Volksschule geführten Sonderschule sowie weiters innerhalb der ersten drei Schulstufen der Allgemeinen Sonderschule sind die Schüler berechtigt, während des Unterrichtsjahres in die nächsthöhere oder nächstniedrigere Schulstufe zu wechseln, wenn dadurch der Lernsituation des Schülers eher entsprochen wird und eine Unter- oder Überforderung in körperlicher oder geistiger Hinsicht nicht zu befürchten ist. Über den Wechsel von Schulstufen während des Unterrichtsjahres hat die Schulkonferenz auf Antrag der Erziehungsberechtigten oder des Klassenlehrers zu entscheiden. Diese Entscheidung ist den Erziehungsberechtigten unverzüglich unter Angabe der Gründe und der Rechtsmittelbelehrung bekanntzugeben.
 
 ## § 18
 <!-- {"label":"§ 18","id":"NOR12127413","since":"1998-09-01","amended_by":"BGBl. I Nr. 133/1998"} -->
@@ -351,7 +352,7 @@ an Berufsschulen ist ein „Befriedigend'' in einem Pflichtgegenstand mit erweit
 (11) Schulpflichtigen außerordentlichen Schülern ist im Zeitpunkt ihres Ausscheidens bzw. am Ende eines jeden Unterrichtsjahres eine Schulbesuchsbestätigung über die Dauer ihres Schulbesuches bzw. über das Unterrichtsjahr auszustellen, die die Beurteilung ihrer Leistungen in den einzelnen Pflichtgegenständen enthält. Hiebei ist eine Leistungsbeurteilung in den Fällen des § 4 Abs. 2 lit. a insoweit nicht aufzunehmen, als der Schüler wegen mangelnder Kenntnis der Unterrichtssprache im Sinne des § 3 Abs. 1 lit. b die erforderlichen Leistungen nicht erbringt.
 
 ## § 23
-<!-- {"label":"§ 23","id":"NOR12127794","since":"1998-09-01","amended_by":"BGBl. I Nr. 22/1998"} -->
+<!-- {"label":"§ 23","id":"NOR12128667","since":"1999-09-01","amended_by":"BGBl. I Nr. 98/1999"} -->
 
 Wiederholungsprüfung
 § 23. (1) Ein Schüler darf - ausgenommen in der Grundschule sowie in Sonderschulen mit Klassenlehrersystem - zu Beginn des folgenden Schuljahres in einem oder zwei Pflichtgegenständen eine Wiederholungsprüfung ablegen, wenn im Jahreszeugnis
@@ -402,7 +403,7 @@ Aufsteigen
 (4) Stellt sich nach der Aufnahme in die übernächste Schulstufe (Abs. 1) heraus, daß die Voraussetzungen für den Besuch der betreffenden Schulstufe doch nicht gegeben sind, so hat der Schulleiter mit Zustimmung des Schülers dessen Aufnahme in die übernächste Schulstufe zu widerrufen und gleichzeitig seine Aufnahme in die nächste Schulstufe auszusprechen. Der Widerruf bzw. die Aufnahme in die nächste Schulstufe ist jedoch nur bis zum Ende des Kalenderjahres der Aufnahme in die übernächste Schulstufe zulässig.
 
 ## § 27
-<!-- {"label":"§ 27","id":"NOR12126580","since":"1997-02-01","amended_by":"BGBl. Nr. 767/1996"} -->
+<!-- {"label":"§ 27","id":"NOR12128669","since":"1999-09-01","amended_by":"BGBl. I Nr. 98/1999"} -->
 
 Wiederholen von Schulstufen
 § 27. (1) Wenn ein Schüler zum Aufsteigen in die nächsthöhere Schulstufe (§ 25) nicht berechtigt ist oder gemäß § 25 Abs. 9 zum Aufsteigen berechtigt ist, darf er die betreffende Schulstufe wiederholen, soweit im Abs. 3 nicht anderes bestimmt ist. Das gleiche gilt, wenn der Schüler die lehrplanmäßig letzte Schulstufe einer Schulart nicht erfolgreich abgeschlossen hat.
@@ -858,7 +859,7 @@ Die in Z 1 lit. d und Z 2 genannten Rechte stehen erst ab der 9. Schulstufe zu.
 (4) Veranstaltungen der Schülermitverwaltung (Abs. 3) unterliegen nicht der Aufsichtspflicht des Lehrers (des Schulleiters). Die Befugnis der Lehrer (des Schulleiters), an diesen Veranstaltungen teilzunehmen, wird davon nicht berührt.
 
 ## § 59
-<!-- {"label":"§ 59","id":"NOR12126606","since":"1997-09-01","amended_by":"BGBl. Nr. 767/1996"} -->
+<!-- {"label":"§ 59","id":"NOR12128682","since":"1999-09-01","amended_by":"BGBl. I Nr. 98/1999"} -->
 
 Schülervertreter; Versammlung der
 Schülervertreter
