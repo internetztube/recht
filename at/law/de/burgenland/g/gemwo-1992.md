@@ -194,6 +194,15 @@ Der ordentliche Wohnsitz einer Person an dem Orte begründet, an dem sie sich in
 **Ausschluß vom Wahlrecht**
 Vom Wahlrecht zum Gemeinderat und zum Bürgermeister ist ausgeschlossen, wer vom Wahlrecht in den Burgenländischen Landtag ausgeschlossen ist.
 
+## § 19
+<!-- {"label":"§ 19","id":"LBG12005919","since":"1992-07-01","amended_by":"LGBl. Nr. 9/1996"} -->
+
+**§ 19**
+**Wählbarkeit**
+(1) In den Gemeinderat wählbar sind alle gemäß § 16 wahlberechtigten Männer und Frauen, die am Stichtag (§ 3) oder zwischen Stichtag und dem 1. Jänner des Jahres der Wahl das 19. Lebensjahr vollendet haben.
+(2) Bewerber für die Wahl zum Gemeinderat, die die österreichische Staatsbürgerschaft nicht besitzen und Angehörige eines anderen Mitgliedsstaates der Europäischen Union sind, haben im Zuge der Einbringung der Wahlvorschläge (§ 31) schriftlich zu erklären, daß sie in ihrem Herkunftsmitgliedsstaat ihre Wählbarkeit bei Kommunalwahlen nicht verloren haben. Hegt die Gemeindewahlbehörde Zweifel am Inhalt einer solchen Erklärung, so kann sie den betreffenden Bewerber auffordern, eine Bescheinigung der zuständigen Verwaltungsbehörde seines Herkunftsmitgliedsstaates vorzulegen, in der bestätigt wird, daß er in diesem Mitgliedsstaat seine Wählbarkeit bei Kommunalwahlen nicht verloren hat oder daß dieser Behörde ein solcher Verlust nicht bekannt ist.
+(3) Zum Bürgermeister wählbar sind alle nach Abs. 1 wählbaren Männer und Frauen, die die österreichische Staatsbürgerschaft besitzen.
+
 ## § 20
 <!-- {"label":"§ 20","id":"LBG40012277","since":"1992-07-01"} -->
 
@@ -282,6 +291,21 @@ An der Wahl des Gemeinderates und des Bürgermeisters dürfen nur Wahlberechtigt
 **Gleiches Wahlrecht**
 (1) Jeder Wahlberechtigte hat für die Wahl des Gemeinderates und für die Wahl des Bürgermeisters je eine Stimme.
 (2) Bei der Wahl des Gemeinderates kann der Wahlberechtigte Wahlwerbern jener Partei, die er wählt, bis zu drei Vorzugsstimmen geben.
+
+## § 30
+<!-- {"label":"§ 30","id":"LBG12005922","since":"1992-07-01","amended_by":"LGBl. Nr. 9/1996"} -->
+
+**§ 30**
+**Ausübung des Wahlrechtes**
+(1) Die Stimmabgabe findet vor der Gemeindewahlbehörde, vor den Sonderwahlbehörden und im Falle der Errichtung von Wahlsprengeln vor den einzelnen Sprengelwahlbehörden statt.
+(2) Falls eine Gemeinde in mehrere Wahlsprengel eingeteilt ist, übt jeder Wahlberechtigte sein Wahlrecht grundsätzlich in dem Wahlsprengel aus, in dessen Wählerverzeichnis er eingetragen ist.
+(3) Wahlberechtigte, die infolge Bettlägerigkeit aus Alters-, Krankheits- oder sonstigen Gründen unfähig sind, ihr Wahlrecht in einem Wahllokal auszuüben, können mit Bewilligung der Gemeinde ihr Wahlrecht vor einer Sonderwahlbehörde jener Gemeinde, von der der Wahlberechtigte nach seinem Wohnsitz (§ 17) in das Wählerverzeichnis eingetragen wurde, ausüben. Die Erteilung der Bewilligung ist spätestens am dritten Tag vor dem Wahltag mündlich oder schriftlich bei jener Gemeinde zu beantragen, von der der Wahlberechtigte nach seinem Wohnsitz in das Wählerverzeichnis eingetragen wurde. Beim mündlichen Antrag ist die Identität durch ein Dokument nachzuweisen, beim schriftlichen Antrag kann die Identität auch auf andere Art glaubhaft gemacht werden.
+Der Antrag hat zu enthalten:
+- 1. die glaubhafte Angabe, aus welchen Gründen das Wahlrecht nicht in einem Wahllokal ausgeübt werden kann,
+- 2. die genaue Angabe des Aufenthaltes des Antragstellers am Wahltag, unter genauer Bezeichnung der Aufenthaltsräumlichkeiten.
+(4) Die Gemeinde hat bei Vorliegen der im Abs. 3 genannten Voraussetzungen die Bewilligung zur Ausübung des Wahlrechtes vor der Sonderwahlbehörde zu erteilen.
+(5) Die Erteilung der Bewilligung ist im Wählerverzeichnis in der Rubrik „Anmerkung“ bei dem betreffenden Wahlberechtigten mit den Worten „Bewilligung gemäß § 30 Abs. 4“ in auffälliger Weise (z. B. mittels Buntstiftes) zu vermerken.
+(6) Die Gemeinde hat spätestens zwei Tage vor dem Wahltag sämtliche gemäß Abs. 4 erteilten Bewilligungen in ein besonderes Verzeichnis (Muster Anlage 2) unter genauer Angabe des Aufenthaltsortes und der Aufenthaltsräumlichkeiten des Wahlberechtigten einzutragen und der Sonderwahlbehörde zu übermitteln.
 
 ## § 31
 <!-- {"label":"§ 31","id":"LBG12004407","since":"1992-07-01"} -->
@@ -999,6 +1023,14 @@ Die Wahl zum Mitglied des Gemeinderates gilt als angenommen, sofern der Gewählt
 - 3. den Hinweis, daß die Wahlberechtigten der Gemeinde entscheiden werden, ob der Bürgermeister abgesetzt werden soll.
 (3) Die Verordnung ist durch Anschlag an der Amtstafel kundzumachen sowie ortsüblich bekanntzumachen, wenn dies notwendig oder zweckmäßig ist.
 (4) Die Verordnung ist in den letzten vier Wochen vor dem Tag der Abstimmung im Gemeindeamt (Magistrat) während der Amtsstunden zur öffentlichen Einsichtnahme aufzulegen. Überdies muß die Verordnung am Tag der Volksabstimmung in jedem Abstimmungslokal aufliegen.
+
+## § 94
+<!-- {"label":"§ 94","id":"LBG12005923","since":"1992-07-01","amended_by":"LGBl. Nr. 9/1996"} -->
+
+**§ 94**
+**Stimmberechtigung**
+(1) Stimmberechtigt sind alle österreichischen Staatsbürger, die am Stichtag (§ 93 Abs. 2 Z 2) das Wahlrecht zum Gemeinderat besitzen.
+(2) Jeder Stimmberechtigte hat eine Stimme.
 
 ## § 95
 <!-- {"label":"§ 95","id":"LBG12004462","since":"1992-07-01"} -->
