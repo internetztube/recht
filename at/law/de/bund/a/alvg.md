@@ -328,6 +328,38 @@ der Sonderzahlungen zu entrichten. Hiebei sind die in einem Kalenderjahr fällig
 (2) Soweit die Träger der Krankenversicherung, ausgenommen die Betriebskrankenkassen, an der Durchführung der Arbeitslosenversicherung nach diesem oder einem anderen Bundesgesetz mitwirken, erhalten sie zur Abgeltung der ihnen daraus erwachsenden Kosten eine Vergütung aus den Beiträgen zur Arbeitslosenversicherung in der Höhe eines Hundertsatzes der abgeführten Beiträge. Das Nähere wird in der Verordnung des Bundesministers für Arbeit und Soziales zu § 82 Abs. 1 des Allgemeinen Sozialversicherungsgesetzes geregelt. Dabei ist die Höhe des Hundertsatzes unter Zugrundelegung der Kostenrechnung festzusetzen.
 (3) Der Bundesminister für soziale Verwaltung kann durch Beauftragte bei den Trägern der Krankenversicherung in alle Aufzeichnungen Einsicht nehmen, die sich auf die Standesführung der Arbeitslosenversicherten und die Gebarung mit den Arbeitslosenversicherungsbeiträgen beziehen.
 
+## Art. 4 § 64
+<!-- {"label":"Art. 4 § 64","id":"NOR12098232","since":"1992-01-01","amended_by":"BGBl. Nr. 681/1991"} -->
+
+**Fonds der Arbeitsmarktverwaltung**
+§ 64. (1) Beim Bundesministerium für Arbeit und Soziales wird ein „Fonds der Arbeitsmarktverwaltung“ (im folgenden „Fonds“ genannt) eingerichtet. Dieser Fonds besitzt Rechtspersönlichkeit und hat seinen Sitz in Wien. Der Fonds wird nach außen vom Bundesminister für Arbeit und Soziales, in dessen Vertretung vom Leiter der Sektion Arbeitsmarktpolitik des Bundesministeriums für Arbeit und Soziales, vertreten. Die Verwaltung des Fonds obliegt dem Bundesministerium für Arbeit und Soziales. Dabei ist nach sinngemäßer Maßgabe der Vorschriften des Bundeshaushaltsgesetzes, BGBl. Nr. 213/1986 in der jeweils geltenden Fassung, und der übrigen haushaltsrechtlichen Bestimmungen das Einvernehmen mit dem Bundesministerium für Finanzen herzustellen, soweit sich aus diesem Bundesgesetz nichts anderes ergibt. Dem Fonds kommt hinsichtlich seiner Bediensteten Kollektivvertragsfähigkeit zu.
+(2) Dem Fonds obliegen:
+- 1. Die Wahrnehmung der Dienstgeberfunktion gegenüber den bei den Landesarbeitsämtern und Arbeitsämtern beschäftigten Bediensteten mit Ausnahme der Beamten. Diese Bediensteten bleiben unbeschadet dessen weisungsgebunden gegenüber den leitenden Bediensteten der Landesarbeitsämter und Arbeitsämter.
+- 2. Die Erlassung einer Dienst-, Besoldungs- und Pensionsordnung für seine Bediensteten.
+- 3. Die zusätzliche technische Ausstattung der Dienststellen der Arbeitsmarktverwaltung, soweit diese für die Durchführung ihrer Aufgaben erforderlich ist. Gleiches gilt für die Ausbildung des Personals.
+- 4. Die Bildung einer Rücklage gemäß § 65.
+- 5. Die Erstellung eines vorläufigen Voranschlages, eines Voranschlages und eines Rechnungsabschlusses für jedes Geschäftsjahr (Kalenderjahr) sowie die Verfassung eines Geschäftsberichtes. Der vorläufige Voranschlag muß jeweils bis zum 30. Juni und der Voranschlag bis zum 30. September des dem Geschäftsjahr vorangehenden Kalenderjahres, der Rechnungsabschluß und der Geschäftsbericht bis 30. April des dem Geschäftsjahr folgenden Kalenderjahres vorliegen. Der Rechnungsabschluß ist in den Amtlichen Nachrichten Arbeit – Gesundheit – Soziales zu veröffentlichen.
+(3) Die Leistungen des Fonds und seiner Bediensteten für die Zwecke der Arbeitsmarktverwaltung sind für den Bund unentgeltlich. Jedoch hat der Bund für die nach Artikel III Abs. 3 des Bundesgesetzes BGBl. Nr. 681/1991 vom Fonds übernommenen sowie für die im Einvernehmen mit dem Bundesministerium für Finanzen zusätzlich eingestellten Bediensteten des Fonds diesem monatlich bis zum 5. jeden Monats die voraussichtlichen Personalaufwendungen vorzuschießen. Diese Vorschüsse sind dem Verwaltungsaufwand der Arbeitsmarktverwaltung zuzurechnen. Der Fonds ist ermächtigt, zur Überbrückung kurzfristiger finanzieller Bedeckungsschwierigkeiten beim Personalaufwand Kredite aufzunehmen.
+(4) Der Fonds ist von den Stempel- und Rechtsgebühren sowie von allen bundesgesetzlich geregelten Abgaben befreit.
+(5) Die Gebarung des Fonds unterliegt der Prüfung durch den Rechnungshof.
+(6) Dem Bundesrechenamt obliegt die Mitwirkung bei der Verrechnung des Fonds und bei der Besoldung seiner Bediensteten.
+
+## Art. 4 § 65
+<!-- {"label":"Art. 4 § 65","id":"NOR12098233","since":"1992-01-01","amended_by":"BGBl. Nr. 681/1991"} -->
+
+**Bildung der Rücklage durch den Fonds**
+§ 65. (1) Aus den Überschüssen aus der zweckgebundenen Gebarung im Sinne des § 60 (im folgenden „Gebarung der Arbeitsmarktverwaltung“ bezeichnet) ist eine Rücklage zu bilden.
+(2) Innerhalb der Rücklage ist eine zweckgebundene Rücklage für Haftungsübernahmen gemäß §§ 28 Abs. 5 und 36 Abs. 5 des Arbeitsmarktförderungsgesetzes zu bilden. Sie bleibt bei der Abrechnung der Gebarung der Arbeitsmarktverwaltung im Sinne der Abs. 6 und 7 außer Betracht.
+(3) Die Haftungsrücklage gemäß Abs. 2 beträgt 3 vH der durchschnittlichen jährlichen Ausgaben der Arbeitsmarktverwaltung in den letzten fünf Jahren (Berechnungsgrundlage). Diese Haftungsrücklage darf jedoch die jederzeit verfügbaren Mittel der Rücklage nicht übersteigen. Sie ist jährlich auf Grund des Bundesrechnungsabschlusses der zweckgebundenen Gebarung der Arbeitsmarktverwaltung (§ 60) des Vorjahres festzulegen. Vermindert sich auf Grund dieser Berechnung die Haftungsrücklage gegenüber der des Vorjahres, so ist die Zweckbindung nur insoweit aufzuheben, als sie nicht bereits durch Haftungsübernahmen in den Vorjahren in Anspruch genommen ist.
+(4) Die Rücklage ist für allfällige Abgänge aus der Gebarung der Arbeitsmarktverwaltung in einem Kalenderjahr und für Haftungsübernahmen gemäß Abs. 2 bestimmt.
+(5) Ergibt sich in einem Kalenderjahr aus der Gebarung der Arbeitsmarktverwaltung ein Überschuß, so ist dieser vom Bund an den Fonds zu überweisen. Die endgültige Abrechnung des Überschusses hat auf Grund des Bundesrechnungsabschlusses zu erfolgen.
+(6) Ergibt sich in einem Kalenderjahr aus der Gebarung der Arbeitsmarktverwaltung ein Abgang, so ist der entsprechende Betrag vom Fonds dem Bund zu überweisen. Die endgültige Abrechnung des Abganges hat auf Grund des Bundesrechnungsabschlusses zu erfolgen.
+(7) Sind die Mittel des Fonds erschöpft, so hat der Bund die Abgänge aus der Gebarung der Arbeitsmarktverwaltung vorläufig aus Bundesmitteln zu decken. Die vom Bund vorschußweise getragenen Abgänge sind diesem durch Überweisung der in den nachfolgenden Kalenderjahren dem Fonds zugeführten Überschüsse aus der Gebarung der Arbeitsmarktverwaltung zu refundieren.
+(8) Die Rücklage ist gewinnbringend so anzulegen, daß die im § 64 Abs. 2 genannten Aufgaben des Fonds bestritten werden können.
+(9) Der Fonds hat einen Haftungsrahmen für Haftungsübernahmen gemäß § 39b Abs. 4 des Arbeitsmarktförderungsgesetzes, BGBl. Nr. 31/1969, in der Fassung des Bundesgesetzes BGBl. Nr. 638/1982 zu bilden. Der Haftungsrahmen beträgt 600 Millionen Schilling. Der Fonds kann Haftungen zu Lasten dieses Haftungsrahmens nur dann eingehen, wenn der Bundesminister für Finanzen der Beihilfengewährung gemäß § 39b Abs. 3 des Arbeitsmarktförderungsgesetzes zugestimmt hat.
+(10) Für den Fall der Heranziehung des Fonds für gemäß Abs. 9 eingegangenen Haftungen hat der Bund dem Fonds die erforderlichen Mittel für die termingemäße Berichtigung der ihm hieraus erwachsenen Verpflichtungen zu überweisen.
+(11) Wird der Fonds zu einer Haftung gemäß Abs. 9 herangezogen und hat der Bund gemäß Abs. 10 die erforderlichen Mittel bereitgestellt, so sind die dem Fonds gemäß § 1358 ABGB zufließenden Mittel dem Bund umgehend zu überweisen.
+
 ## Art. 5 § 66
 <!-- {"label":"Art. 5 § 66","id":"NOR12098234","since":"1977-12-22"} -->
 
@@ -372,6 +404,11 @@ der Sonderzahlungen zu entrichten. Hiebei sind die in einem Kalenderjahr fällig
 
 § 72. (1) Gegen Bezieher von Leistungen der Arbeitslosenversicherung, die eine ihnen nach diesem Bundesgesetz obliegende Anzeige unterlassen oder unwahre Angaben machen, kann das Arbeitsamt, unbeschadet der Bestimmungen des § 71 Abs. 2, eine Geldstrafe bis zu 200 S verhängen. (BGBl. Nr. 261/1967, Art. I Z. 14)
 (2) Gemäß Abs. 1 verhängte Geldstrafen können auch durch Abzüge vom Arbeitslosengeld und von der Notstandshilfe eingebracht werden. (BGBl. Nr. 92/1959, Art. 6 lit. f)
+
+## Art. 6 § 73
+<!-- {"label":"Art. 6 § 73","id":"NOR12098241","since":"1992-01-01","amended_by":"BGBl. Nr. 681/1991"} -->
+
+§ 73. Die Eingänge aus den gemäß den §§ 71 und 72 verhängten Geldstrafen fließen dem Fonds der Arbeitsmarktverwaltung (§ 64) zu.
 
 ## Art. 7
 <!-- {"label":"Art. 7","id":"NOR12161261","since":"1990-01-01"} -->
