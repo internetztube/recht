@@ -158,3 +158,10 @@ Wenn eine Genossenschaft Unternehmungen betreiben will, zu welchen eine staatlic
 
 **§. 94.**
 Früher errichtete Vereine, welche eine Concession zu den im §. 93 bezeichneten Geschäften besitzen, haben im Falle der Aenderung ihrer gegenwärtigen Statuten (§. 91, Absatz 2) die Ausstellung einer abgesonderten Urkunde über die Bedingungen für den Betrieb der concessionirten Unternehmung (Concessionsurkunde) bei sonstigem Erlöschen der Concession zu erwirken.
+
+## Art. 2
+<!-- {"label":"Art. 2","id":"NOR12160136","since":"1920-07-15"} -->
+
+**ArtikelII.**
+**(Anm.: Zu GenG. RGBl. Nr.70/1873)**
+Übertragungen von Liegenschaften eines Konsumvereines an einen anderen Konsumverein zum Zwecke der Vereinigung mehrerer Konsumvereine zu einem solchen Vereine sind von der Vermögensübertragungsgebühr befreit, wenn der Geschäftsbetrieb des übernehmenden Konsumvereines statutenmäßig auf seine Mitglieder beschränkt ist.
