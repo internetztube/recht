@@ -175,6 +175,19 @@ Voraussetzungen der Beschäftigungsaufnahme mit Arbeitserlaubnis
 - 2. nur zu den geltenden Lohn- und Arbeitsbedingungen einschließlich der sozialversicherungsrechtlichen Vorschriften beschäftigen und
 - 3. nicht zu schlechteren Lohn- und Arbeitsbedingungen beschäftigen, als sie für die Mehrzahl der bezüglich der Leistung und Qualifikation vergleichbaren inländischen Arbeitnehmer des Betriebes gelten.
 
+## § 14d
+<!-- {"label":"§ 14d","id":"NOR12097751","since":"1993-01-01","amended_by":"BGBl. Nr. 19/1993"} -->
+
+Beschäftigungsmeldung bei Arbeitserlaubnis
+§ 14d. (1) Der Arbeitgeber ist verpflichtet, dem örtlichen zuständigen Arbeitsamt
+- 1. innerhalb von drei Tagen den Beginn der Beschäftigung anzuzeigen,
+- 2. die wesentlichen Lohn- und Arbeitsbedingungen mit Gegenzeichnung des Ausländers mitzuteilen und
+- 3. innerhalb von drei Tagen die Beendigung der Beschäftigung zu melden.
+(2) Das Arbeitsamt hat dem Vermittlungsausschuß laufend die Beschäftigungsaufnahme von Ausländern mit Arbeitserlaubnis zur Kenntnis zu bringen. Folgende Datenarten sind in diesem Zusammenhang den Ausschußmitgliedern zu übermitteln:
+- 1. Name, Adresse und Art des Betriebes;
+- 2. Name, Geburtsdatum und berufliche Tätigkeit des Ausländers;
+- 3. das Datum der Beschäftigungsaufnahme.
+
 ## § 14e
 <!-- {"label":"§ 14e","id":"NOR12097752","since":"1990-10-01","amended_by":"BGBl. Nr. 450/1990"} -->
 
@@ -305,6 +318,47 @@ Durchführung der ärztlichen Untersuchung
 
 Verhältnis zur Aufenthaltsberechtigung
 § 25. Die Sicherungsbescheinigung, die Beschäftigungsbewilligung, die Arbeitserlaubnis bzw. der Befreiungsschein enthebt den Ausländer nicht der Verpflichtung, den jeweils geltenden Vorschriften über die Einreise und den Aufenthalt von Ausländern nachzukommen.
+
+## § 26
+<!-- {"label":"§ 26","id":"NOR12097769","since":"1993-01-01","amended_by":"BGBl. Nr. 19/1993"} -->
+
+Überwachung, Auskunfts- und Meldepflicht
+§ 26. (1) Die Arbeitgeber sind verpflichtet, den Landesarbeitsämtern und Arbeitsämtern sowie den Trägern der Krankenversicherung auf deren Verlangen Anzahl und Namen der im Betrieb beschäftigten Ausländer bekanntzugeben. Die Arbeitgeber und die Ausländer sind auf Verlangen verpflichtet, den vorerwähnten Behörden und den Trägern der Krankenversicherung die zur Durchführung dieses Bundesgesetzes notwendigen Auskünfte zu erteilen und in die erforderlichen Unterlagen Einsicht zu gewähren.
+(2) Die im Abs. 1 genannten Behörden und die Träger der Krankenversicherung sind zur Durchführung ihrer Aufgaben berechtigt, die Betriebsstätten, Betriebsräume und auswärtigen Arbeitsstellen, die Aufenthaltsräume der Arbeitnehmer sowie bei begründetem Verdacht nicht ortsüblicher Unterbringung auch die vom Arbeitgeber den Arbeitnehmern beigestellten Wohnräume und Unterkünfte zu betreten.
+(3) Die im Abs. 1 genannten Behörden und die Träger der Krankenversicherung haben bei Betreten des Betriebes den Arbeitgeber, in jenen Fällen, in denen der Arbeitgeber Arbeitsleistungen bei einem Auftraggeber erbringen läßt, auch diesen, oder deren Bevollmächtigte und den Betriebsrat von ihrer Anwesenheit zu verständigen; hiedurch darf der Beginn der Betriebskontrolle nicht unnötig verzögert werden. Vor Beginn der Betriebskontrolle ist in Betrieben, die der Aufsicht der Bergbehörden unterliegen, jedenfalls der Bergbauberechtigte oder ein von ihm namhaft gemachter Vertreter zu verständigen. Auf Verlangen haben sich die einschreitenden Organe durch einen Dienstausweis auszuweisen. Dem Arbeitgeber, dessen Auftraggeber oder deren Bevollmächtigen sowie dem Betriebsrat steht es frei, die einschreitenden Organe bei der Amtshandlung im Betrieb zu begleiten; auf Verlangen der einschreitenden Organe sind der Arbeitgeber, dessen Auftraggeber oder deren Bevollmächtigte hiezu verpflichtet. Die Betriebskontrolle hat tunlichst ohne Störung des Betriebsablaufes zu erfolgen.
+(4) Der Arbeitgeber, dessen Auftraggeber oder deren Bevollmächtigter ist verpflichtet, über die Identität von Personen, die sich an einem in Abs. 2 genannten Ort oder in einem dem Arbeitgeber zurechenbaren Fahrzeug aufhalten, Auskunft zu geben, wenn Grund zur Annahme besteht, daß es sich bei den in Frage kommenden Personen offensichtlich um ausländische Arbeitskräfte handelt, die beschäftigt werden oder zu Arbeitsleistungen herangezogen werden sollen. Die einschreitenden Organe der in Abs. 1 genannten Behörden und die Träger der Krankenversicherung sind berechtigt, die Identität dieser Personen zu überprüfen.
+(5) Der Arbeitgeber ist verpflichtet,
+- 1. den Beginn der Beschäftigung eines Ausländers, für den eine Beschäftigungsbewilligung erteilt oder ein Befreiungsschein ausgestellt wurde, und
+- 2. die Beendigung der Beschäftigung eines Ausländers, für den eine Beschäftigungsbewilligung erteilt oder ein Befreiungsschein ausgestellt wurde,
+innerhalb von drei Tagen dem zuständigen Arbeitsamt zu melden.
+
+## § 28
+<!-- {"label":"§ 28","id":"NOR12097771","since":"1993-01-01","amended_by":"BGBl. Nr. 19/1993"} -->
+
+**Strafbestimmungen**
+§ 28. (1) Sofern die Tat nicht den Tatbestand einer in die Zuständigkeit der Gerichte fallenden strafbaren Handlung bildet, begeht eine Verwaltungsübertretung und ist von der Bezirksverwaltungsbehörde zu bestrafen,
+- 1. wer
+  - a) entgegen dem § 3 einen Ausländer beschäftigt, für den weder eine Beschäftigungsbewilligung (§ 4) erteilt noch eine Arbeitserlaubnis (§ 14a) oder ein Befreiungsschein (§ 15) ausgestellt wurde, oder
+  - b) entgegen dem § 18 die Arbeitsleistungen eines Ausländers, der von einem ausländischen Arbeitgeber ohne einen im Bundesgebiet vorhandenen Betriebssitz im Inland beschäftigt wird, in Anspruch nimmt, ohne daß für den Ausländer eine Beschäftigungsbewilligung (§ 18 Abs. 1, 4 und 7) erteilt wurde, oder
+  - c) entgegen der Untersagung der Beschäftigung eines Inhabers einer Arbeitserlaubnis (§ 14g) diesen beschäftigt,
+bei unberechtigter Beschäftigung von höchstens drei Ausländern für jeden unberechtigt beschäftigten Ausländer mit Geldstrafen von 5 000 S bis zu 60 000 S, im Falle der erstmaligen und weiteren Wiederholung von 10 000 S bis zu 120 000 S, bei unberechtigter Beschäftigung von mehr als drei Ausländern für jeden unberechtigt beschäftigten Ausländer mit Geldstrafe von 10 000 S bis zu 120 000 S, im Falle der erstmaligen und weiteren Wiederholung von 20 000 S bis zu 240 000 S;
+- 2. wer
+  - a) entgegen dem § 3 Abs. 3, 4 und 5 einen Ausländer beschäftigt, ohne die Beschäftigung dem zuständigen Arbeitsamt rechtzeitig anzuzeigen,
+  - b) entgegen dem § 18 Abs. 3, 5 und 6 die Arbeitsleistungen eines Ausländers, der von einem ausländischen Arbeitgeber ohne einen im Bundesgebiet vorhandenen Betriebssitz im Inland beschäftigt wird, in Anspruch nimmt, ohne die Beschäftigung dem zuständigen Arbeitsamt rechtzeitig anzuzeigen,
+  - c) entgegen dem § 26 Abs. 1 den Landesarbeitsämtern und Arbeitsämtern sowie den Trägern der Krankenversicherung auf deren Verlangen Anzahl und Namen der im Betrieb beschäftigten Ausländer nicht bekanntgibt (Anm.: richtig: bekannt gibt), die zur Durchführung dieses Bundesgesetzes notwendigen Auskünfte nicht erteilt oder in die erforderlichen Unterlagen nicht Einsicht gewährt,
+  - d) entgegen dem § 26 Abs. 2 den Landesarbeitsämtern und Arbeitsämtern sowie den Trägern der Krankenversicherung den Zutritt zu den Betriebsstätten, Betriebsräumen, auswärtigen Arbeitsstellen, Aufenthaltsräumen der Arbeitnehmer, den vom Arbeitgeber den Arbeitnehmern beigestellten Wohnräumen oder Unterkünften nicht gewährt,
+  - e) entgegen dem § 26 Abs. 3 die Durchführung der Amtshandlung beeinträchtigt, oder
+  - f) entgegen dem § 26 Abs. 4 den Landesarbeitsämtern und Arbeitsämtern sowie den Trägern der Krankenversicherung die Nachweisung oder die Überprüfung der Identität einer Person, die sich an einem im § 26 Abs. 2 genannten Ort oder in einem dem Arbeitgeber zurechenbaren Fahrzeug aufgehalten hat, verweigert,
+mit Geldstrafe von 2 000 S bis zu 30 000 S;
+- 3. wer die im § 14d Abs. 1 vorgesehenen Meldungen nicht erstattet mit einer Geldstrafe von 5 000 S bis 30 000 S;
+- 4. wer
+  - a) entgegen dem § 3 Abs. 6 einen Ausländer beschäftigt, ohne den Bescheid über die für seine Beschäftigung erteilte Beschäftigungsbewilligung am Arbeitsplatz zur Einsichtnahme bereitzuhalten, oder
+  - b) entgegen dem § 14f Abs. 3 eine Arbeitserlaubnis oder entgegen dem § 16 Abs. 3 einen Befreiungsschein (§ 15) nicht zurückstellt, oder
+  - c) die im § 26 Abs. 5 vorgesehenen Meldungen nicht erstattet,
+mit Geldstrafe bis zu 10 000 S.
+(2) Die Verjährungsfrist (§ 31 Abs. 2 des Verwaltungsstrafgesetzes - VStG 1950, BGBl. Nr. 172) für Verwaltungsübertretungen gemäß Abs. 1 beträgt ein Jahr.
+(3) Die Eingänge aus den gemäß Abs. 1 verhängten Geldstrafen fließen dem Reservefonds gemäß § 64 des Arbeitslosenversicherungsgesetzes 1977 zu.
+(4) Abs. 1 ist nicht anzuwenden, wenn die Zuwiderhandlung vom Organ einer Gebietskörperschaft begangen worden ist. Besteht bei einer Bezirksverwaltungsbehörde der Verdacht einer Zuwiderhandlung durch ein solches Organ, so hat sie, wenn es sich um ein Organ des Bundes oder eines Landes handelt, eine Anzeige an das oberste Organ, dem das der Zuwiderhandlung verdächtige Organ untersteht (Art. 20 Abs. 1 erster Satz B-VG), zu erstatten, in allen anderen Fällen aber an die Aufsichtsbehörde.
 
 ## § 28a
 <!-- {"label":"§ 28a","id":"NOR12097772","since":"1990-10-01","amended_by":"BGBl. Nr. 450/1990"} -->
