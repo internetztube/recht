@@ -137,6 +137,19 @@ Artikel 13. Die Zuständigkeiten des Bundes und der Länder auf dem Gebiete des 
 
 Artikel 14. Auf dem Gebiet des Schul-, Erziehungs- und Volksbildungswesens wird der Wirkungsbereich des Bundes und der Länder durch ein besonderes Bundesverfassungsgesetz geregelt.
 
+## Art. 15
+<!-- {"label":"Art. 15","id":"NOR12002689","since":"1945-12-19","amended_by":"StGBl. Nr. 232/1945"} -->
+
+Artikel 15. (1) Soweit eine Angelegenheit nicht ausdrücklich durch die Bundesverfassung der Gesetzgebung oder auch der Vollziehung des Bundes übertragen ist, verbleibt sie im selbständigen Wirkungsbereich der Länder.
+(2) In den Angelegenheiten der örtlichen Sicherheitspolizei, das ist des Teiles der Sicherheitspolizei, der das Interesse der Gemeinde zunächst berührt und innerhalb ihrer Grenzen durch ihre eigenen Kräfte besorgt werden kann, steht dem Bund die Befugnis zu, die Führung dieser Angelegenheiten durch die Gemeinde zu beaufsichtigen und wahrgenommene Mängel durch Weisungen an den Landeshauptmann (Artikel 103) abzustellen. Zu diesem Zweck können auch Inspektionsorgane des Bundes in die Gemeinden entsendet werden; hievon ist in jedem einzelnen Fall der Landeshauptmann zu verständigen.
+(3) Die landesgesetzlichen Bestimmungen in den Angelegenheiten des Theater- und Kinowesens sowie der öffentlichen Schaustellungen, Darbietungen und Belustigungen haben für den örtlichen Wirkungsbereich von Bundespolizeibehörden diesen Behörden wenigstens die Überwachung der Veranstaltungen, soweit sie sich nicht auf betriebstechnische, bau- und feuerpolizeiliche Rücksichten erstreckt, und die Mitwirkung in erster Instanz bei Verleihung von Berechtigungen, die in solchen Gesetzen vorgesehen werden, zu übertragen.
+(4) Inwieweit im örtlichen Wirkungsbereich von Bundespolizeibehörden diesen Behörden auf dem Gebiet der Straßenpolizei auf anderen als Bundesstraßen die Vollziehung übertragen wird, wird durch übereinstimmende Gesetze des Bundes und des betreffenden Landes geregelt.
+(5) Soweit Akte der Vollziehung in Bausachen bundeseigene Gebäude betreffen, die öffentlichen Zwecken, wie der Unterbringung von Behörden und Ämtern des Bundes oder von öffentlichen Anstalten - darunter auch Schulen und Spitälern - oder der kasernmäßigen Unterbringung von Heeresangehörigen oder sonstigen Bundesangestellten dienen, fallen diese Akte der Vollziehung in die mittelbare Bundesverwaltung; der Instanzenzug geht bis zum zuständigen Bundesminister. Die Bestimmung der Baulinie und des Niveaus fällt jedoch auch in diesen Fällen in die Vollziehung des Landes.
+(6) Soweit dem Bund bloß die Gesetzgebung über die Grundsätze vorbehalten ist, liegt innerhalb des bundesgesetzlich festgelegten Rahmens die nähere Ausführung der Landesgesetzgebung ob. Das Bundesgesetz kann für die Erlassung der Ausführungsgesetze eine Frist bestimmen, die ohne Zustimmung des Bundesrates nicht kürzer als sechs Monate und nicht länger als ein Jahr sein darf. Wird diese Frist von einem Land nicht eingehalten, so geht die Zuständigkeit zur Erlassung des Ausführungsgesetzes für dieses Land auf den Bund über. Sobald das Land das Ausführungsgesetz erlassen hat, tritt das Ausführungsgesetz des Bundes außer Kraft.
+(7) Wenn ein Akt der Vollziehung eines Landes in den Angelegenheiten der Artikel 11 und 12 für mehrere Länder wirksam werden soll, so haben die beteiligten Länder zunächst einvernehmlich vorzugehen. Wird ein einvernehmlicher Bescheid nicht innerhalb von sechs Monaten seit dem Anfall der Rechtssache getroffen, geht die Zuständigkeit zu einem solchen Akt auf Antrag eines Landes oder einer an der Sache beteiligten Partei an das zuständige Bundesministerium über. Das Nähere können die nach den Artikeln 11 und 12 ergehenden Bundesgesetze regeln.
+(8) In Angelegenheiten, die nach Artikel 11 und 12 der Bundesgesetzgebung vorbehalten sind, steht dem Bund das Recht zu, die Einhaltung der von ihm erlassenen Vorschriften wahrzunehmen.
+(9) Die Länder sind im Bereich ihrer Gesetzgebung befugt, die zur Regelung des Gegenstandes erforderlichen Bestimmungen auch auf dem Gebiet des Straf- und Zivilrechtes zu treffen.
+
 ## Art. 16
 <!-- {"label":"Art. 16","id":"NOR12002690","since":"1945-12-19","amended_by":"StGBl. Nr. 4/1945"} -->
 
@@ -192,6 +205,14 @@ Artikel 23. (1) Der Bund, die Länder, die Bezirke oder die Gemeinden haften, so
 (3) Personen, die als Organe einer im Absatz 1 bezeichneten Gebietskörperschaften handeln, sind ihr nach bundesgesetzlicher Regelung für den Schaden haftbar, den sie in Ausübung ihrer Tätigkeit der Gebietskörperschaft unmittelbar zugefügt haben oder für den die Gebietskörperschaft dritten Personen Ersatz geleistet hat.
 (4) Inwieweit auf dem Gebiet des Post-, Telegraphen- und Fernsprechwesens von den in den Absätzen 1 bis 3 festgelegten Grundsätzen abweichende Sonderbestimmungen gelten, regeln die nach den Absätzen 1 und 3 ergehenden bundesgesetzlichen Vorschriften.
 
+## Art. 24
+<!-- {"label":"Art. 24","id":"NOR12002698","since":"1945-12-19","amended_by":"StGBl. Nr. 232/1945"} -->
+
+**Zweites Hauptstück.**
+Gesetzgebung des Bundes.
+**A. Nationalrat.**
+Artikel 24. Die Gesetzgebung des Bundes übt der Nationalrat gemeinsam mit dem Bundesrat aus.
+
 ## Art. 25
 <!-- {"label":"Art. 25","id":"NOR12002699","since":"1945-12-19","amended_by":"StGBl. Nr. 4/1945"} -->
 
@@ -214,6 +235,15 @@ Artikel 26. (1) Der Nationalrat wird vom Bundesvolk auf Grund des gleichen, unmi
 
 Artikel 27. (1) Die Gesetzgebungsperiode des Nationalrates dauert vier Jahre, vom Tag seines ersten Zusammentrittes an gerechnet, jedenfalls aber bis zu dem Tag, an dem der neue Nationalrat zusammentritt.
 (2) Der neugewählte Nationalrat ist vom Bundespräsidenten längstens innerhalb dreißig Tagen nach der Wahl einzuberufen. Diese ist von der Bundesregierung so anzuordnen, daß der neugewählte Nationalrat am Tag nach dem Ablauf des vierten Jahres der Gesetzgebungsperiode zusammentreten kann.
+
+## Art. 28
+<!-- {"label":"Art. 28","id":"NOR12002702","since":"1945-12-19","amended_by":"StGBl. Nr. 232/1945"} -->
+
+Artikel 28. (1) Der Bundespräsident beruft den Nationalrat in jedem Jahr zu zwei ordentlichen Tagungen ein, und zwar zu einer Frühjahrstagung und zu einer Herbsttagung. Die Frühjahrstagung, deren Dauer mindestens zwei Monate beträgt, soll nicht länger als bis zum 15. Juni währen, die Herbsttagung, deren Dauer mindestens vier Monate beträgt, nicht vor dem 15. Oktober beginnen.
+(2) Der Bundespräsident kann den Nationalrat auch zu außerordentlichen Tagungen einberufen. Wenn es die Bundesregierung oder mindestens ein Drittel der Mitglieder des Nationalrates oder der Bundesrat verlangt, ist der Bundespräsident verpflichtet, den Nationalrat binnen zwei Wochen zu einer außerordentlichen Tagung einzuberufen.
+(3) Der Bundespräsident erklärt die Tagungen des Nationalrates auf Grund Beschlusses des Nationalrates für beendet.
+(4) Bei Eröffnung einer neuen Tagung des Nationalrates innerhalb der gleichen Gesetzgebungsperiode werden die Arbeiten nach dem Stand fortgesetzt, in dem sie sich bei der Beendigung der letzten Tagung befunden haben. Bei Beendigung einer Tagung können einzelne Ausschüsse vom Nationalrat beauftragt werden, ihre Arbeiten fortzusetzen.
+(5) Innerhalb einer Tagung beruft und schließt die einzelnen Sitzungen des Nationalrates sein Präsident. Dieser ist verpflichtet, innerhalb einer Tagung eine Sitzung spätestens binnen fünf Tagen einzuberufen, wenn dies wenigstens ein Viertel der Mitglieder des Nationalrates oder die Bundesregierung verlangt.
 
 ## Art. 29
 <!-- {"label":"Art. 29","id":"NOR12002703","since":"1945-12-19","amended_by":"StGBl. Nr. 4/1945"} -->
@@ -245,16 +275,81 @@ Artikel 32. (1) Die Sitzungen des Nationalrates sind öffentlich.
 
 Artikel 33. Wahrheitsgetreue Berichte über die Verhandlungen in den öffentlichen Sitzungen des Nationalrates und seiner Ausschüsse bleiben von jeder Verantwortung frei.
 
+## Art. 34
+<!-- {"label":"Art. 34","id":"NOR12002708","since":"1945-12-19","amended_by":"StGBl. Nr. 232/1945"} -->
+
+**B. Bundesrat.**
+Artikel 34. (1) Im Bundesrat sind die Länder im Verhältnis zur Bürgerzahl im Land gemäß den folgenden Bestimmungen vertreten.
+(2) Das Land mit der größten Bürgerzahl entsendet zwölf, jedes andere Land so viele Mitglieder, als dem Verhältnis seiner Bürgerzahl zur erstangeführten Bürgerzahl entspricht, wobei Reste über die Hälfte der Verhältniszahl als voll gelten. Jedem Land gebührt jedoch eine Vertretung von wenigstens drei Mitgliedern. Für jedes Mitglied wird ein Ersatzmann bestellt.
+(3) Die Zahl der demnach von jedem Land zu entsendenden Mitglieder wird vom Bundespräsidenten nach jeder allgemeinen Volkszählung festgesetzt.
+
+## Art. 35
+<!-- {"label":"Art. 35","id":"NOR12002709","since":"1945-12-19","amended_by":"StGBl. Nr. 232/1945"} -->
+
+Artikel 35. (1) Die Mitglieder des Bundesrates und ihre Ersatzmänner werden von den Landtagen für die Dauer ihrer Gesetzgebungsperiode nach dem Grundsatz der Verhältniswahl gewählt, jedoch muß wenigstens ein Mandat der Partei zufallen, die die zweithöchste Anzahl von Sitzen im Landtag oder, wenn mehrere Parteien die gleiche Anzahl von Sitzen haben, die zweithöchste Zahl von Wählerstimmen bei der letzten Landtagswahl aufweist. Bei gleichen Ansprüchen mehrerer Parteien entscheidet das Los.
+(2) Die Mitglieder des Bundesrates müssen nicht dem Landtag angehören, der sie entsendet; sie müssen jedoch zu diesem Landtag wählbar sein.
+(3) Nach Ablauf der Gesetzgebungsperiode eines Landtages oder nach seiner Auflösung bleiben die von ihm entsendeten Mitglieder des Bundesrates so lange in Funktion, bis der neue Landtag die Wahl in den Bundesrat vorgenommen hat.
+(4) Die Bestimmungen der Artikel 34 und 35 können nur abgeändert werden, wenn im Bundesrat - abgesehen von der für seine Beschlußfassung überhaupt erforderlichen Stimmenmehrheit - die Mehrheit der Vertreter von wenigstens vier Ländern die Änderung angenommen hat.
+
+## Art. 36
+<!-- {"label":"Art. 36","id":"NOR12002710","since":"1945-12-19","amended_by":"StGBl. Nr. 232/1945"} -->
+
+Artikel 36. (1) Im Vorsitz des Bundesrates wechseln die Länder halbjährlich in alphabetischer Reihenfolge.
+(2) Als Vorsitzender fungiert der an erster Stelle entsendete Vertreter des zum Vorsitz berufenen Landes; die Bestellung der Stellvertreter regelt die Geschäftsordnung des Bundesrates.
+(3) Der Bundesrat wird von seinem Vorsitzenden an den Sitz des Nationalrates einberufen. Der Vorsitzende ist verpflichtet, den Bundesrat sofort einzuberufen, wenn wenigstens ein Viertel seiner Mitglieder oder die Bundesregierung es verlangt.
+
+## Art. 37
+<!-- {"label":"Art. 37","id":"NOR12002711","since":"1945-12-19","amended_by":"StGBl. Nr. 232/1945"} -->
+
+Artikel 37. (1) Zu einem Beschluß des Bundesrates ist, soweit in diesem Gesetz nicht anderes bestimmt ist, die Anwesenheit von mindestens einem Drittel der Mitglieder und die unbedingte Mehrheit der abgegebenen Stimmen erforderlich.
+(2) Der Bundesrat gibt sich seine Geschäftsordnung durch Beschluß. Dieser Beschluß kann nur bei Anwesenheit der Hälfte der Mitglieder mit einer Mehrheit von zwei Dritteln der abgegebenen Stimmen gefaßt werden.
+(3) Die Sitzungen des Bundesrates sind öffentlich. Die Öffentlichkeit kann jedoch gemäß den Bestimmungen der Geschäftsordnung durch Beschluß aufgehoben werden. Die Bestimmungen des Artikels 33 gelten auch für öffentliche Sitzungen des Bundesrates und seiner Ausschüsse.
+
+## Art. 38
+<!-- {"label":"Art. 38","id":"NOR12002712","since":"1945-12-19","amended_by":"StGBl. Nr. 232/1945"} -->
+
+**C. Bundesversammlung.**
+Artikel 38. Der Nationalrat und der Bundesrat treten als Bundesversammlung in gemeinsamer öffentlicher Sitzung zur Angelobung des Bundespräsidenten, ferner zur Beschlußfassung über eine Kriegserklärung am Sitz des Nationalrates zusammen.
+
+## Art. 39
+<!-- {"label":"Art. 39","id":"NOR12002713","since":"1945-12-19","amended_by":"StGBl. Nr. 232/1945"} -->
+
+Artikel 39. (1) Die Bundesversammlung wird - abgesehen von den Fällen des Artikels 60, Absatz 6, des Artikels 63, Absatz 2, des Artikels 64, Absatz 2 und des Artikels 68, Absatz 2 - vom Bundespräsidenten einberufen. Der Vorsitz wird abwechselnd vom Präsidenten des Nationalrates und vom Vorsitzenden des Bundesrates, das erstemal von jenem, geführt.
+(2) In der Bundesversammlung wird die Geschäftsordnung des Nationalrates sinngemäß angewendet.
+(3) Die Bestimmungen des Artikels 33 gelten auch für die Sitzungen der Bundesversammlung.
+
 ## Art. 40
 <!-- {"label":"Art. 40","id":"NOR12002714","since":"1945-12-19","amended_by":"StGBl. Nr. 4/1945"} -->
 
 Artikel 40. (1) Die Beschlüsse der Bundesversammlung werden von ihrem Vorsitzenden beurkundet und vom Bundeskanzler gegengezeichnet.
 (2) Die Beschlüsse der Bundesversammlung über eine Kriegserklärung sind vom Bundeskanzler amtlich kundzumachen.
 
+## Art. 41
+<!-- {"label":"Art. 41","id":"NOR12002715","since":"1945-12-19","amended_by":"StGBl. Nr. 232/1945"} -->
+
+**D. Der Weg der Bundesgesetzgebung.**
+Artikel 41. (1) Gesetzesvorschläge gelangen an den Nationalrat entweder als Anträge seiner Mitglieder oder als Vorlagen der Bundesregierung. Der Bundesrat kann (Anm.: vgl. Art. III Abs. 3 BVG, StGBl. Nr. 232/1945) durch Vermittlung der Bundesregierung Gesetzesanträge im Nationalrat stellen.
+(2) Jeder von 200.000 Stimmberechtigten oder von je der Hälfte der Stimmberechtigten dreier Länder gestellte Antrag (Volksbegehren) ist von der Bundesregierung dem Nationalrat zur geschäftsordnungsmäßigen Behandlung vorzulegen. Das Volksbegehren muß in Form eines Gesetzentwurfes gestellt werden.
+
+## Art. 42
+<!-- {"label":"Art. 42","id":"NOR12002716","since":"1945-12-19","amended_by":"StGBl. Nr. 232/1945"} -->
+
+Artikel 42. (1) Jeder Gesetzesbeschluß des Nationalrates ist unverzüglich durch dessen Präsidenten dem Bundeskanzler zu übermitteln, der ihn sofort dem Bundesrat bekanntzugeben hat.
+(2) Ein Gesetzesbeschluß kann, soweit nicht verfassungsgesetzlich anderes bestimmt ist, nur dann beurkundet und kundgemacht werden, wenn der Bundesrat gegen diesen Beschluß keinen mit Gründen versehenen Einspruch erhoben hat.
+(3) Dieser Einspruch muß durch Vermittlung des Bundeskanzlers dem Nationalrat innerhalb acht Wochen nach Einlangen des Gesetzesbeschlusses beim Bundesrat schriftlich mitgeteilt werden.
+(4) Wiederholt der Nationalrat seinen ursprünglichen Beschluß bei Anwesenheit von mindestens der Hälfte der Mitglieder, so ist dieser zu beurkunden und kundzumachen. Beschließt der Bundesrat, keinen Einspruch zu erheben oder wird innerhalb der im Absatz 3 festgesetzten Frist kein mit Begründung versehener Einspruch erhoben, so ist der Gesetzesbeschluß zu beurkunden und kundzumachen.
+(5) Gegen Beschlüsse des Nationalrates, die ein nach Artikel 64, Absatz 1, ergehendes Bundesgesetz über die Vertretung des Bundespräsidenten, ein Gesetz über die Geschäftsordnung des Nationalrates, die Auflösung des Nationalrates, die Bewilligung des Bundesvoranschlages, die Genehmigung des Rechnungsabschlusses, die Aufnahme oder Konvertierung von Bundesanleihen oder die Verfügung über Bundesvermögen betreffen, kann der Bundesrat keinen Einspruch erheben. Diese Gesetzesbeschlüsse des Nationalrates sind ohne weiteres zu beurkunden und kundzumachen.
+
 ## Art. 43
 <!-- {"label":"Art. 43","id":"NOR12002717","since":"1945-12-19","amended_by":"StGBl. Nr. 4/1945"} -->
 
 Artikel 43. Einer Volksabstimmung ist jeder Gesetzesbeschluß des Nationalrates nach Beendigung des Verfahrens gemäß Artikel 42, jedoch vor seiner Beurkundung durch den Bundespräsidenten, zu unterziehen, wenn der Nationalrat es beschließt oder die Mehrheit der Mitglieder des Nationalrates es verlangt.
+
+## Art. 44
+<!-- {"label":"Art. 44","id":"NOR12002718","since":"1945-12-19","amended_by":"StGBl. Nr. 232/1945"} -->
+
+Artikel 44. (1) Verfassungsgesetze oder in einfachen Gesetzen enthaltene Verfassungsbestimmungen können vom Nationalrat nur in Anwesenheit von mindestens der Hälfte der Mitglieder und mit einer Mehrheit von zwei Dritteln der abgegebenen Stimmen beschlossen werden; sie sind als solche (“Verfassungsgesetz”, “Verfassungsbestimmung”) ausdrücklich zu bezeichnen.
+(2) Jede Gesamtänderung der Bundesverfassung, eine Teiländerung aber nur, wenn dies von einem Drittel der Mitglieder des Nationalrates oder des Bundesrates verlangt wird, ist nach Beendigung des Verfahrens gemäß Artikel 42, jedoch vor der Beurkundung durch den Bundespräsidenten, einer Abstimmung des gesamten Bundesvolkes zu unterziehen.
 
 ## Art. 45
 <!-- {"label":"Art. 45","id":"NOR12002719","since":"1945-12-19","amended_by":"StGBl. Nr. 4/1945"} -->
@@ -301,6 +396,11 @@ Artikel 51. (1) Dem Nationalrat ist spätestens zehn Wochen vor Ablauf des Finan
 (2) Bundesausgaben, die im Bundesfinanzgesetz oder in einem Sondergesetz nicht vorgesehen sind, bedürfen vor ihrer Vollziehung der verfassungsmäßigen Genehmigung des Nationalrates, die vom Bundesminister für Finanzen einzuholen ist. Bei Gefahr im Verzug darf eine solche Bundesausgabe, sofern sie 1,000.000 S nicht übersteigt, mit Zustimmung des Hauptausschusses des Nationalrates vollzogen werden; die Genehmigung des Nationalrates ist nachträglich anzusprechen.
 (3) Wird der von der Bundesregierung zeitgerecht (Absatz 1) dem Nationalrat vorgelegte Bundesvoranschlagsentwurf vom Nationalrat nicht vor Ablauf des Finanzjahres verfassungsmäßig genehmigt und bis dahin auch keine vorläufige Vorsorge durch Bundesgesetz getroffen, so sind in den ersten zwei Monaten des folgenden Finanzjahres die Steuern, Abgaben und Gefälle nach den bestehenden Vorschriften einzuheben und die Bundesausgaben auf Rechnung der gesetzlich festzustellenden Kredite mit Ausnahme von Ausgaben, die im letzten Bundesfinanzgesetz ihrer Art nach nicht besonders vorgesehen waren, zu bestreiten. Die Höchstgrenze der zulässigen Bundesausgaben bilden die in dem dem Nationalrat vorgelegten Bundesvoranschlagsentwurf enthaltenen Ausgabenkredite, wobei für jeden Monat ein Zwölftel dieser Kredite als Grundlage zu dienen hat. Die zur Erfüllung rechtsverbindlicher Verpflichtungen erforderlichen Ausgaben sind nach Maßgabe ihrer Fälligkeit zu bestreiten. Die Besetzung von Dienstposten erfolgt gleichfalls auf Grund des dem Nationalrat vorgelegten Entwurfes des Bundesfinanzgesetzes. Im übrigen bleiben die Bestimmungen des letzten Bundesfinanzgesetzes, soweit sie nicht Gebarungsziffern betreffen, sinngemäß auch für die erwähnten zwei Monate in Kraft.
 
+## Art. 52
+<!-- {"label":"Art. 52","id":"NOR12002726","since":"1945-12-19","amended_by":"StGBl. Nr. 232/1945"} -->
+
+Artikel 52. Der Nationalrat und der Bundesrat sind befugt, die Geschäftsführung der Bundesregierung zu überprüfen, deren Mitglieder über alle Gegenstände der Vollziehung zu befragen und alle einschlägigen Auskünfte zu verlangen sowie ihren Wünschen über die Ausübung der Vollziehung in Entschließungen Ausdruck zu geben.
+
 ## Art. 53
 <!-- {"label":"Art. 53","id":"NOR12002727","since":"1945-12-19","amended_by":"StGBl. Nr. 4/1945"} -->
 
@@ -319,6 +419,12 @@ Artikel 54. Der Nationalrat wirkt an der Festsetzung von Eisenbahntarifen, Post-
 Artikel 55. (1) Der Nationalrat wählt aus seiner Mitte nach dem Grundsatz der Verhältniswahl den Hauptausschuß; durch Bundesgesetz kann festgesetzt werden, daß bestimmte Verordnungen der Bundesregierung oder eines Bundesministers des Einvernehmens mit dem Hauptausschuß bedürfen. Der Hauptausschuß ist auch außerhalb der Tagungen des Nationalrates (Artikel 28) einzuberufen, wenn sich die Notwendigkeit hiezu ergibt.
 (2) Der Hauptausschuß wählt aus seiner Mitte einen ständigen Unterausschuß, dem die in diesem Gesetz vorgesehenen Befugnisse obliegen. Die Wahl erfolgt nach dem Grundsatz der Verhältniswahl; bei Bedachtnahme auf diesen Grundsatz muß jedoch dem Unterausschuß mindestens ein Mitglied jeder im Hauptausschuß vertretenen Partei angehören. Die Mitglieder und Ersatzmitglieder des ständigen Unterausschusses müssen ihren Wohnsitz am Sitz des Nationalrates haben. Die Geschäftsordnung hat Vorsorge zu treffen, daß der ständige Unterausschuß jederzeit einberufen werden und zusammentreten kann. Wird der Nationalrat nach Artikel 29, Absatz 1, vom Bundespräsidenten aufgelöst, so obliegt dem ständigen Unterausschuß die Mitwirkung an der Vollziehung, die nach diesem Gesetz sonst dem Nationalrat (Hauptausschuß) zusteht.
 
+## Art. 56
+<!-- {"label":"Art. 56","id":"NOR12002730","since":"1945-12-19","amended_by":"StGBl. Nr. 232/1945"} -->
+
+**F. Stellung der Mitglieder des Nationalrates und des Bundesrates.**
+Artikel 56. Die Mitglieder des Nationalrates und die Mitglieder des Bundesrates sind bei der Ausübung dieses Berufes an keinen Auftrag gebunden.
+
 ## Art. 57
 <!-- {"label":"Art. 57","id":"NOR12002731","since":"1945-12-19","amended_by":"StGBl. Nr. 4/1945"} -->
 
@@ -327,6 +433,17 @@ Artikel 57. (1) Die Mitglieder des Nationalrates können wegen der in Ausübung 
 (3) Im Fall der Ergreifung auf frischer Tat bei Verübung eines Verbrechens hat die Behörde dem Präsidenten des Nationalrates sogleich die geschehene Verhaftung bekanntzugeben. Wenn es der Nationalrat oder in der tagungsfreien Zeit der mit diesen Angelegenheiten betraute ständige Ausschuß verlangt, muß die Haft aufgehoben oder die Verfolgung überhaupt auf die Dauer der Gesetzgebungsperiode aufgeschoben werden.
 (4) Zum Zweck der rechtzeitigen Beschlußfassung des Nationalrates hat der Präsident das Auslieferungsbegehren spätestens am vorletzten Tag der sechswöchigen Frist zur Abstimmung zu stellen; die näheren Bestimmungen trifft die Geschäftsordnung.
 (5) Die Immunität der Mitglieder des Nationalrates (Absätze 1 bis 3) endigt mit dem Tag des Zusammentrittes des neugewählten Nationalrates, bei Organen des Nationalrates, deren Funktion über diesen Zeitpunkt hinausgeht, mit dem Erlöschen dieser Funktion.
+
+## Art. 58
+<!-- {"label":"Art. 58","id":"NOR12002732","since":"1945-12-19","amended_by":"StGBl. Nr. 232/1945"} -->
+
+Artikel 58. Die Mitglieder des Bundesrates genießen während der ganzen Dauer ihrer Funktion die Immunität von Mitgliedern des Landtages, der sie entsendet hat.
+
+## Art. 59
+<!-- {"label":"Art. 59","id":"NOR12002733","since":"1945-12-19","amended_by":"StGBl. Nr. 232/1945"} -->
+
+Artikel 59. (1) Niemand kann gleichzeitig dem Nationalrat und dem Bundesrat angehören.
+(2) Öffentliche Angestellte, einschließlich der Angehörigen des Bundesheeres, bedürfen zur Ausübung eines Mandates im Nationalrat oder im Bundesrat keines Urlaubes. Bewerben sie sich um Mandate im Nationalrat, ist ihnen die dazu erforderliche freie Zeit zu gewähren. Das Nähere bestimmen die Dienstesvorschriften.
 
 ## Art. 60
 <!-- {"label":"Art. 60","id":"NOR12002734","since":"1945-12-19","amended_by":"StGBl. Nr. 4/1945"} -->
@@ -390,6 +507,13 @@ Artikel 66. (1) Der Bundespräsident kann das ihm zustehende Recht der Ernennung
 Artikel 67. (1) Alle Akte des Bundespräsidenten erfolgen, soweit nicht verfassungsmäßig anderes bestimmt ist, auf Vorschlag der Bundesregierung oder des von ihr ermächtigten Bundesministers. Inwieweit die Bundesregierung oder der zuständige Bundesminister hiebei selbst an Vorschläge anderer Stellen gebunden ist, bestimmt das Gesetz.
 (2) Alle Akte des Bundespräsidenten bedürfen, soweit nicht verfassungsgesetzlich anderes bestimmt ist, zu ihrer Gültigkeit der Gegenzeichnung des Bundeskanzlers oder der zuständigen Bundesminister.
 
+## Art. 68
+<!-- {"label":"Art. 68","id":"NOR12002742","since":"1945-12-19","amended_by":"StGBl. Nr. 232/1945"} -->
+
+Artikel 68. (1) Der Bundespräsident ist für die Ausübung seiner Funktionen der Bundesversammlung gemäß Artikel 142 verantwortlich.
+(2) Zur Geltendmachung dieser Verantwortung ist die Bundesversammlung auf Beschluß des Nationalrates oder des Bundesrates vom Bundeskanzler einzuberufen.
+(3) Zu einem Beschluß, mit dem eine Anklage im Sinne des Artikels 142 erhoben wird, bedarf es der Anwesenheit von mehr als der Hälfte der Mitglieder jedes der beiden Vertretungskörper und einer Mehrheit von zwei Dritteln der abgegebenen Stimmen.
+
 ## Art. 69
 <!-- {"label":"Art. 69","id":"NOR12002743","since":"1945-12-19","amended_by":"StGBl. Nr. 4/1945"} -->
 
@@ -427,6 +551,11 @@ Artikel 73. Im Falle der zeitweiligen Verhinderung eines Bundesministers betraut
 Artikel 74. (1) Versagt der Nationalrat der Bundesregierung oder einzelnen ihrer Mitglieder durch ausdrückliche Entschließung das Vertrauen, so ist die Bundesregierung oder der betreffende Bundesminister des Amtes zu entheben.
 (2) Zu einem Beschluß des Nationalrates, mit dem das Vertrauen versagt wird, ist die Anwesenheit der Hälfte der Mitglieder des Nationalrates erforderlich. Doch ist, wenn es ein Fünftel der anwesenden Mitglieder verlangt, die Abstimmung auf den zweitnächsten Werktag zu vertagen. Eine neuerliche Vertagung der Abstimmung kann nur durch Beschluß des Nationalrates erfolgen.
 (3) Unbeschadet der dem Bundespräsidenten nach Artikel 70, Absatz 1, sonst zustehenden Befugnis sind die Bundesregierung oder ihre einzelnen Mitglieder vom Bundespräsidenten in den gesetzlich bestimmten Fällen oder auf ihren Wunsch des Amtes zu entheben.
+
+## Art. 75
+<!-- {"label":"Art. 75","id":"NOR12002749","since":"1945-12-19","amended_by":"StGBl. Nr. 232/1945"} -->
+
+Artikel 75. Die Mitglieder der Bundesregierung sowie die von ihnen entsendeten Vertreter sind berechtigt, an allen Beratungen des Nationalrates, des Bundesrates und der Bundesversammlung sowie der Ausschüsse dieser Vertretungskörper teilzunehmen, jedoch an solchen Beratungen des Hauptausschusses des Nationalrates, die nach den Bestimmungen des Bundesgesetzes über die Geschäftsordnung des Nationalrates grundsätzlich nichtöffentlich sind, nur auf besondere Einladung. Sie müssen auf ihr Verlangen jedesmal gehört werden. Der Nationalrat, der Bundesrat und die Bundesversammlung sowie deren Ausschüsse können die Anwesenheit der Mitglieder der Bundesregierung verlangen.
 
 ## Art. 76
 <!-- {"label":"Art. 76","id":"NOR12002750","since":"1945-12-19","amended_by":"StGBl. Nr. 4/1945"} -->
@@ -593,6 +722,12 @@ Artikel 98. (1) Alle Gesetzesbeschlüsse der Landtage sind unmittelbar nach der 
 
 Artikel 99. (1) Die durch Landesverfassungsgesetz zu erlassende Landesverfassung kann, insoweit dadurch die Bundesverfassung nicht berührt wird, durch Landesverfassungsgesetz abgeändert werden.
 (2) Ein Landesverfassungsgesetz kann nur bei Anwesenheit der Hälfte der Mitglieder des Landtages und mit einer Mehrheit von zwei Dritteln der abgegebenen Stimmen beschlossen werden.
+
+## Art. 100
+<!-- {"label":"Art. 100","id":"NOR12002774","since":"1945-12-19","amended_by":"StGBl. Nr. 232/1945"} -->
+
+Artikel 100. (1) Jeder Landtag kann auf Antrag der Bundesregierung mit Zustimmung des Bundesrates vom Bundespräsidenten aufgelöst werden. Die Zustimmung des Bundesrates muß bei Anwesenheit der Hälfte der Mitglieder und mit einer Mehrheit von zwei Dritteln der abgegebenen Stimmen beschlossen werden. An der Abstimmung dürfen die Vertreter des Landes, dessen Landtag aufgelöst werden soll, nicht teilnehmen.
+(2) Im Falle der Auflösung sind nach den Bestimmungen der Landesverfassung binnen drei Wochen Neuwahlen auszuschreiben; die Einberufung des neugewählten Landtages hat binnen vier Wochen nach der Wahl zu erfolgen.
 
 ## Art. 101
 <!-- {"label":"Art. 101","id":"NOR12002775","since":"1945-12-19","amended_by":"StGBl. Nr. 4/1945"} -->
@@ -968,6 +1103,18 @@ Artikel 145. Der Verfassungsgerichtshof erkennt über Verletzungen des Völkerre
 
 Artikel 146. (1) Die Exekution der Erkenntnisse des Verfassungsgerichtshofes über Ansprüche nach Artikel 137 wird von den ordentlichen Gerichten durchgeführt.
 (2) Die Exekution der übrigen Erkenntnisse des Verfassungsgerichtshofes liegt dem Bundespräsidenten ob. Sie ist nach dessen Weisungen durch die nach seinem Ermessen hiezu beauftragten Organe des Bundes oder der Länder einschließlich des Bundesheeres durchzuführen. Der Antrag auf Exekution solcher Erkenntnisse ist vom Verfassungsgerichtshof beim Bundespräsidenten zu stellen. Die erwähnten Weisungen des Bundespräsidenten bedürfen, wenn es sich um Exekutionen gegen den Bund oder gegen Bundesorgane handelt, keiner Gegenzeichnung nach Artikel 67.
+
+## Art. 147
+<!-- {"label":"Art. 147","id":"NOR12002826","since":"1945-12-19","amended_by":"StGBl. Nr. 232/1945"} -->
+
+Artikel 147. (1) Der Verfassungsgerichtshof besteht aus einem Präsidenten, einem Vizepräsidenten, zwölf weiteren Mitgliedern und sechs Ersatzmitgliedern.
+(2) Den Präsidenten, den Vizepräsidenten, sechs weitere Mitglieder und drei Ersatzmitglieder ernennt der Bundespräsident auf Vorschlag der Bundesregierung; diese Mitglieder sind aus dem Kreis der Richter, Verwaltungsbeamten und Professoren an den rechts- und staatswissenschaftlichen Fakultäten der Universitäten zu entnehmen. Die übrigen sechs Mitglieder und drei Ersatzmitglieder ernennt der Bundespräsident auf Grund von Dreiervorschlägen, die für drei Mitglieder und zwei Ersatzmitglieder der Nationalrat und für drei Mitglieder und ein Ersatzmitglied der Bundesrat erstatten. Drei Mitglieder und zwei Ersatzmitglieder müssen ihren ständigen Wohnsitz außerhalb der Bundeshauptstadt Wien haben. Verwaltungsbeamte, die zu Mitgliedern des Verfassungsgerichtshofes ernannt werden, sind, soweit und solange sie nicht im Ruhestandsverhältnis sind, außer Dienst zu stellen.
+(3) Der Präsident, der Vizepräsident sowie die übrigen Mitglieder und die Ersatzmitglieder müssen die rechts- und staatswissenschaftlichen Studien vollendet und bereits durch mindestens zehn Jahre eine Berufsstellung bekleidet haben, für die die Vollendung dieser Studien vorgeschrieben ist.
+(4) Dem Verfassungsgerichtshof können nicht angehören: Mitglieder der Bundesregierung oder einer Landesregierung, ferner Mitglieder des Nationalrates, des Bundesrates oder sonst eines allgemeinen Vertretungskörpers; für Mitglieder dieser Vertretungskörper, die auf eine bestimmte Gesetzgebungs- oder Funktionsperiode gewählt wurden, dauert die Unvereinbarkeit auch bei vorzeitigem Verzicht auf das Mandat bis zum Ablauf der Gesetzgebungs- oder Funktionsperiode fort. Endlich können dem Verfassungsgerichtshof Personen nicht angehören, die Angestellte oder sonstige Funktionäre einer politischen Partei sind.
+(5) Zum Präsidenten oder Vizepräsidenten des Verfassungsgerichtshofes kann nicht bestellt werden, wer eine der im Absatz 4 bezeichneten Funktionen in den letzten vier Jahren bekleidet hat.
+(6) Auf die Mitglieder des Verfassungsgerichtshofes finden
+Artikel 87, Absätze 1 und 2, und Artikel 88, Absatz 2, Anwendung; die näheren Bestimmungen werden in dem gemäß Artikel 148 ergehenden Bundesgesetz geregelt. Als Altersgrenze, nach deren Erreichung ihr Amt endet, wird der 31. Dezember des Jahres bestimmt, in dem der Richter das siebzigste Lebensjahr vollendet hat.
+(7) Wenn ein Mitglied oder Ersatzmitglied drei aufeinanderfolgenden Einladungen zu einer Verhandlung des Verfassungsgerichtshofes ohne genügende Entschuldigung keine Folge geleistet hat, so hat dies nach seiner Anhörung der Verfassungsgerichtshof festzustellen. Diese Feststellung hat den Verlust der Mitgliedschaft oder der Eigenschaft als Ersatzmitglied zur Folge.
 
 ## Art. 148
 <!-- {"label":"Art. 148","id":"NOR12002827","since":"1945-12-19","amended_by":"StGBl. Nr. 4/1945"} -->
