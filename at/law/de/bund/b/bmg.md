@@ -47,14 +47,13 @@ Zahl der Bundesministerien
 (3) Geschäfte der obersten Bundesverwaltung im Sinne des Abs. 2 sind Regierungsakte, Angelegenheiten der behördlichen Verwaltung oder der Verwaltung des Bundes als Träger von Privatrechten.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR12011673","since":"1986-02-21"} -->
+<!-- {"label":"§ 3","id":"NOR12011874","since":"1988-01-01","amended_by":"BGBl. Nr. 287/1987"} -->
 
 § 3. Die Bundesministerien haben im Rahmen ihres Wirkungsbereiches (§ 2)
 - 1. an der Besorgung der Geschäfte anderer Organe des Bundes und der Länder mitzuwirken, soweit dies gesetzlich vorgesehen ist;
 - 2. die Bundesregierung bei der Besorgung ihrer Aufgaben zu unterstützen; sie haben insbesondere Vorlagen der Bundesregierung an den Nationalrat, Verordnungen und Kundmachungen der Bundesregierung sowie sonstige Beschlüsse der Bundesregierung, die Angelegenheiten des Wirkungsbereiches des betreffenden Bundesministeriums zum Gegenstand haben, vorzubereiten und die Beschlüsse der Bundesregierung innerhalb ihres Wirkungsbereiches durchzuführen;
 - 3. alle Fragen wahrzunehmen und zusammenfassend zu prüfen, denen vom Standpunkt der Koordinierung der vorausschauenden Planung der ihnen übertragenen Sachgebiete oder vom Standpunkt der wirtschaftlichen und zweckmäßigen Einrichtung und Arbeitsweise der Vollziehung im Bereich des Bundes grundsätzlich Bedeutung zukommt; sie haben hiebei auf alle Gesichtspunkte Bedacht zu nehmen, die seitens des Bundes für den Bereich der ihnen zugewiesenen Sachgebiete vom rechts-, verwaltungs- und wirtschaftspolitischen Standpunkt von Bedeutung sind; sie haben die Ergebnisse dieser Prüfung für die Bundesregierung und für die Bundesminister bereitzustellen und bei Besorgung der ihnen obliegenden Geschäfte der obersten Bundesverwaltung entsprechend zu verwerten;
 - 4. alle Interessen wahrzunehmen, die im Zusammenhang mit den von ihnen zu besorgenden Geschäften der obersten Bundesverwaltung hinsichtlich der Besorgung der den Ländern verfassungsmäßig übertragenen Sachgebiete von Bedeutung sind, sowie auf die wechselseitige Koordinierung der Vollziehung des Bundes und der Länder Bedacht zu nehmen;
-- 5. Auskünfte zu erteilen, soweit eine Verpflichtung zur Amtsverschwiegenheit dem nicht entgegensteht.
 
 ## § 4
 <!-- {"label":"§ 4","id":"NOR12011674","since":"1986-02-21"} -->
