@@ -2695,6 +2695,15 @@ Bestandverträge, welche durch den Ablauf der Zeit erlöschen, ohne dass es behu
 **§. 570.**
 Die in den §§. 560 bis 569 festgesetzten Fristen können nicht verlängert werden.
 
+## § 571
+<!-- {"label":"§ 571","id":"NOR12020717","since":"1940-12-01","amended_by":"dRGBl. I S 1340/1940"} -->
+
+Verfahren.
+§. 571.
+(1) Über rechtzeitig angebrachte Einwendungen ist eine Tagsatzung zur mündlichen Verhandlung anzuordnen. Bei der Anberaumung der ersten und der etwa folgenden Tagsatzungen, sowie bei der Bestimmung von Fristen ist auf die Dringlichkeit der Bestandsachen besonders Bedacht zu nehmen.
+(2) Die Partei, von welcher die Kündigung oder die Aufforderung zur Zurückstellung oder zur Zurücknahme des Bestandgegenstandes ausging, ist als Kläger anzusehen.
+(3) Verspätet angebrachte Einwendungen wider die Aufkündigung eines Bestandvertrages oder gegen den gerichtlichen Auftrag zur Übergabe oder Übernahme eines Bestandgegenstandes sind von amtswegen ohne Verhandlung zurückzuweisen.
+
 ## § 572
 <!-- {"label":"§ 572","id":"NOR12020718","since":"1898-01-01"} -->
 
