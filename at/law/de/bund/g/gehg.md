@@ -1948,7 +1948,7 @@ Besondere Dienstzulage
 § 73a. Den Wachebeamten gebührt eine ruhegenußfähige besondere Dienstzulage. Sie beträgt in der Verwendungsgruppe W 3 1 004 S, in der Verwendungsgruppe W 2 1 059 S und in der Verwendungsgruppe W 1 1 257 S.
 
 ## § 73b
-<!-- {"label":"§ 73b","id":"NOR12106714","since":"1993-01-01","amended_by":"BGBl. Nr. 873/1992"} -->
+<!-- {"label":"§ 73b","id":"NOR12107126","since":"1993-03-01","amended_by":"BGBl. Nr. 91/1993"} -->
 
 Dienstzulage
 § 73b. (1) Dem exekutivdiensttauglichen Wachebeamten der Verwendungsgruppe W 2, der eine in der Anlage 1 Z 12.3 zum BDG 1979 angeführte Grundausbildung erfolgreich absolviert hat und ständig mit der Wahrnehmung der Aufgaben einer im Abs. 2 angeführten Richtverwendung oder einer gemäß Abs. 3 gleichzuhaltenden Verwendung betraut ist, ist für die Dauer der Betrauung mit dieser Verwendung eine ruhegenußfähige Dienstzulage von 595 S zuzuerkennen. Diese Dienstzulage ist auch dem exekutivdiensttauglichen Wachebeamten der Verwendungsgruppe W 1 zuzuerkennen. Die Zuerkennung bedarf der Zustimmung des Bundeskanzlers und des Bundesministers für Finanzen.
@@ -1972,7 +1972,7 @@ Justizwachkommandant,
 Stellvertreter des Justizwachkommandanten bei der Außenstelle Asten oder Lankowitz,
 zweiter Stellvertreter des Justizwachkommandanten beim landesgerichtlichen Gefangenenhaus Innsbruck,
 zweiter Stellvertreter des Justizwachkommandanten und Lehrer an der Justizwachschule,
-Abteilungskommandant der Abteilung Strafvollzug im kreisgerichtlichen Gefangenenhaus Korneuburg oder Steyr, Sachbearbeiter im Strafvollzug beim landesgerichtlichen Gefangenenhaus Salzburg oder Klagenfurt,
+Abteilungskommandant der Abteilung Strafvollzug im landesgerichtlichen Gefangenenhaus Korneuburg oder Steyr, Sachbearbeiter im Strafvollzug beim landesgerichtlichen Gefangenenhaus Salzburg oder Klagenfurt,
 Sachbearbeiter für Bauaufsicht beim landesgerichtlichen Gefangenenhaus Graz oder bei der Justizanstalt Sonnberg, Leiter des Bäckereibetriebes oder der Schuhmacherwerkstätte bei der Strafvollzugsanstalt Stein,
 Leiter des Buchbindereibetriebes beim landesgerichtlichen Gefangenenhaus I Wien,
 - 5. im Zollwachdienst
