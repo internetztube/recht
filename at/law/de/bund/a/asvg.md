@@ -825,6 +825,18 @@ für 1997: 49 S)
 - 2. Beginnt oder endet das Dienstverhältnis eines Versicherten während eines Kalendermonates, ist das 30fache der in diesem Kalendermonat geltenden Höchstbeitragsgrundlage auf die Zahl der Kalendertage in diesem Kalendermonat, in denen Versicherungspflicht bestanden hat, umzulegen; das gleiche gilt, wenn infolge einer durch Krankheit hervorgerufenen gemeldeten Arbeitsunfähigkeit der Entgeltanspruch geendet hat.
 - 3. Der Jahresausgleich ist nach dem Ende des Kalenderjahres bzw. nach Beendigung des Dienstverhältnisses in der Weise durchzuführen, daß der auf Grund des tatsächlich erzielten Entgeltes einschließlich der fällig gewordenen Sonderzahlungen errechnete Durchschnittsbetrag als Beitragsgrundlage gilt. Hiebei ist der Monat mit 30 Kalendertagen anzusetzen. Falls der auf den Kalendertag entfallende Durchschnittsbetrag niedriger ist als die jeweils in Betracht kommende Höchstbeitragsgrundlage, so hat der für die Beitragseinhebung zuständige Versicherungsträger die auf den Differenzbetrag entfallenden Beiträge dem Dienstgeber rückzuerstatten. Der Dienstgeber ist verpflichtet, den hievon auf den Versicherten entfallenden Beitragsteil spätestens bei der auf die Rückerstattung des Beitrages nächstfolgenden Entgeltzahlung in barem auszufolgen.
 
+## § 59
+<!-- {"label":"§ 59","id":"NOR12093511","since":"1996-08-01","amended_by":"BGBl. Nr. 600/1996"} -->
+
+**Verzugszinsen.**
+§ 59. (1) Werden Beiträge nicht innerhalb von 15 Tagen
+- 1. nach der Fälligkeit,
+- 2. in den Fällen des § 4 Abs. 4 und 5 nach dem Ende des Monats, in dem der Auftraggeber (Dienstgeber) Entgelt leistet,
+eingezahlt, so sind von diesen rückständigen Beiträgen, wenn nicht gemäß § 113 Abs. 1 ein Beitragszuschlag vorgeschrieben wird, Verzugszinsen in einem Hundertsatz der rückständigen Beiträge zu entrichten. Der Hundertsatz berechnet sich jeweils für ein Kalenderjahr aus dem jeweiligen Nominalzinssatz für Bundesanleihen im Oktober des dem Kalenderjahr vorangegangenen Jahres zuzüglich drei Prozentpunkten. Für rückständige Beiträge aus Beitragszeiträumen, die vor dem Zeitpunkt einer Änderung dieses Hundertsatzes liegen, sind die Verzugszinsen, soweit sie zu diesem Zeitpunkt nicht bereits vorgeschrieben sind, mit dem jeweils geänderten Hundertsatz zu berechnen. § 108 Abs. 3 der Bundesabgabenordnung, BGBl. Nr. 194/1961, gilt entsprechend. Für die Berechnung der Verzugszinsen können die rückständigen Beiträge auf volle 10 S abgerundet werden.
+(2) Der zur Entgegennahme der Zahlung berufene Versicherungsträger kann die Verzugszinsen herabsetzen oder nachsehen, wenn durch ihre Einhebung in voller Höhe die wirtschaftlichen Verhältnisse des Beitragsschuldners gefährdet wären. Die Verzugszinsen können überdies nachgesehen werden, wenn es sich um einen kurzfristigen Zahlungsverzug handelt und der Beitragsschuldner ansonsten regelmäßig seine Beitragspflicht erfüllt hat.
+(3) Der im Abs. 1 vorgesehene Zeitraum von 15 Tagen beginnt in den Fällen, in denen die Beiträge vom Träger der Krankenversicherung gemäß § 58 Abs. 4 dem Beitragsschuldner vorgeschrieben werden, erst mit Ablauf des zweiten Werktages nach Aufgabe der Beitragsvorschreibung (sie gilt als Zahlungsaufforderung) zur Post; wird die Beitragsvorschreibung durch Organe des Trägers der Krankenversicherung zugestellt, so beginnt die Frist mit dem Zeitpunkt der Zustellung.
+(4) Die vom Träger der Krankenversicherung eingehobenen Verzugszinsen sind auf die beteiligten Versicherungsträger und sonstigen Stellen schlüsselmäßig nach Maßgabe des auf den einzelnen Versicherungsträger entfallenden Gesamtbeitragsrückstandes am Ende des Vormonates aufzuteilen.
+
 ## § 60
 <!-- {"label":"§ 60","id":"NOR12093512","since":"1973-01-01","amended_by":"BGBl. Nr. 31/1973"} -->
 
