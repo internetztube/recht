@@ -119,7 +119,7 @@ Alle übrigen Erwerber und die Zweckzuwendungen.
 (2) Im Falle des § 3 Abs. 1 Z. 8 gilt als Geschenkgeber der zuletzt Berechtigte; in den Fällen des § 2 Abs. 2 Z. 1 und § 3 Abs. 1 Z. 7 ist der Besteuerung das Verwandtschaftsverhältnis des nach der Stiftungsurkunde entferntest Berechtigten zu dem Erblasser oder Geschenkgeber zugrunde zu legen, sofern die Stiftung wesentlich im Interesse einer Familie oder bestimmter Familien gemacht ist.
 
 ## § 8
-<!-- {"label":"§ 8","id":"NOR12044898","since":"1968-01-13","amended_by":"BGBl. Nr. 15/1968"} -->
+<!-- {"label":"§ 8","id":"NOR12052628","since":"1993-09-01","amended_by":"BGBl. Nr. 694/1993"} -->
 
 **3. Berechnung der Steuer.**
 § 8. (1) Die Steuer beträgt bei Erwerben
@@ -143,7 +143,9 @@ Alle übrigen Erwerber und die Zweckzuwendungen.
 | und darüber | 15 | 25 | 40 | 50 | 60 |
 | v. H. des Erwerbes. |
 (2) Die Steuer nach Abs. 1 ist in der Weise zu berechnen, daß von dem Wertbetrag des Erwerbes nach Abzug der Steuer nicht weniger erübrigt wird, als von dem höchsten Wertbetrage der nächstniedrigeren Stufe des Tarifes nach Abzug der nach dieser entfallenden Steuer.
-(3) Von Zuwendungen an solche inländische juristische Personen, die ausschließlich gemeinnützige, mildtätige oder kirchliche Zwecke verfolgen, sowie an gesetzlich anerkannte Kirchen und Religionsgesellschaften selbst beträgt die Steuer ohne Rücksicht auf die Höhe der Zuwendung 5 v. H.
+(3) Die Steuer beträgt ohne Rücksicht auf die Höhe der Zuwendungen 2,5 vH:
+- a) von Zuwendungen an solche inländische juristische Personen, die ausschließlich gemeinnützige, mildtätige oder kirchliche Zwecke verfolgen, sowie an gesetzlich anerkannte Kirchen und Religionsgesellschaften selbst, und
+- b) von Zuwendungen an Privatstiftungen durch den Stifter selbst. Werden zugewendetes Vermögen oder an dessen Stelle getretene Vermögenswerte innerhalb von zehn Jahren, ausgenommen zurück an den Stifter oder zur satzungsgemäßen Erfüllung von angemessenen Unterhaltsleistungen, unentgeltlich veräußert, so ist die Differenz auf die Steuer nach Abs. 1 nachzuerheben.
 (4) Die sich nach den Abs. 1 und 2 oder nach dem Abs. 3 ergebende Steuer erhöht sich bei Zuwendungen
 - a) an den Ehegatten, einen Elternteil, ein Kind, ein Enkelkind, ein Stiefkind, ein Wahlkind oder ein Schwiegerkind des Zuwendenden oder an ein vom Zuwendenden in Erziehung genommenes Kind um 1 v. H.
 - b) an andere Personen um 2 v. H.
@@ -210,7 +212,7 @@ mit dem Zeitpunkt des Eintrittes der Verpflichtung des Beschwerten.
 (3) Bei Schenkungen unter Lebenden zwischen Ehegatten bleiben neben dem Freibetrag nach Abs. 1 Z 1 100 000 S steuerfrei.
 
 ## § 15
-<!-- {"label":"§ 15","id":"NOR12052196","since":"1993-01-13","amended_by":"BGBl. Nr. 12/1993"} -->
+<!-- {"label":"§ 15","id":"NOR12052629","since":"1993-09-01","amended_by":"BGBl. Nr. 694/1993"} -->
 
 § 15. (1) Steuerfrei bleiben außerdem
   - 1. a) Hausrat (einschließlich Wäsche und Kleidungsstücke) beim Erwerb durch Personen der Steuerklasse I oder II ohne Rücksicht auf den Wert,
@@ -234,7 +236,8 @@ Die Befreiung gilt nicht für Gegenstände, die zum land- und forstwirtschaftlic
 - 14. Zuwendungen unter Lebenden von körperlichen beweglichen Sachen und Geldforderungen an inländische juristische Personen, die ausschließlich gemeinnützige, mildtätige oder kirchliche Zwecke verfolgen, an gesetzlich anerkannte Kirchen und Religionsgesellschaften selbst sowie an politische Parteien;
 - 15. Zuwendungen öffentlich-rechtlicher Körperschaften;
 - 16. Ruhegehälter und ähnliche Zuwendungen, die Ehegatten oder Kinder auf Grund eines vom Erblasser mit seinem Dienstgeber geschlossenen Pensionsvertrages oder auf Grund eines für die Pensionsansprüche geltenden Kollektivvertrages oder auf Grund einer Pensionszusage des Dienstgebers oder von einer Pensionskasse des Betriebes des Dienstgebers beziehen;
-- 17. Erwerbe von Todes wegen von Kapitalvermögen, soweit dessen Erträge im Zeitpunkt des Todes des Erblassers der Steuerabgeltung gemäß § 97 des Einkommensteuergesetzes 1988 unterliegen.
+- 17. Erwerbe von Todes wegen von Kapitalvermögen, soweit dessen Erträge im Zeitpunkt des Todes des Erblassers der Steuerabgeltung gemäß § 97 des Einkommensteuergesetzes 1988 unterliegen;
+- 18. was bei Herausgabe von Vermögen einer Privatstiftung oder deren Aufhebung erworben wird.
 (2) Angemessen im Sinne des Abs. 1 Z. 9 ist eine den Vermögensverhältnissen und der Lebensstellung des Bedachten entsprechende Zuwendung. Eine dieses Maß übersteigende Zuwendung ist in vollem Umfang steuerpflichtig.
 (3) Jede Befreiungsbestimmung ist für sich anzuwenden.
 
