@@ -608,6 +608,11 @@ Früher errichtete Vereine, welche eine Concession zu den im §. 93 bezeichneten
 
 § 94a. § 93 tritt am 31. Dezember 1991 außer Kraft.
 
+## § 94b
+<!-- {"label":"§ 94b","id":"NOR40014548","since":"2000-12-30","amended_by":"BGBl. I Nr. 136/2000"} -->
+
+§ 94b. § 2 Abs. 3, § 29 Abs. 3 und § 87 in der Fassung des Bundesgesetzes BGBl. I Nr. 136/2000 treten mit 1. Jänner 2002 in Kraft.
+
 ## § 95
 <!-- {"label":"§ 95","id":"NOR12019958","since":"1989-08-01","amended_by":"BGBl. Nr. 343/1989"} -->
 
