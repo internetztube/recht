@@ -314,7 +314,7 @@ Mitverwendung an einer Schule im Ausland
 (3) Zeiten einer Ermäßigung der Lehrverpflichtung nach § 8 Abs. 8 in der bis zum 30. Juni 1997 geltenden Fassung sind auf die Höchstdauer der Herabsetzung der Wochendienstzeit nach § 50a Abs. 3 BDG 1979 nicht anzurechnen.
 
 ## § 15
-<!-- {"label":"§ 15","id":"NOR40014030","since":"2000-12-30","amended_by":"BGBl. I Nr. 142/2000"} -->
+<!-- {"label":"§ 15","id":"NOR40019890","since":"2001-08-01","amended_by":"BGBl. I Nr. 87/2001"} -->
 
 § 15. (1) Dieses Bundesgesetz tritt mit 1. September 1964 in Kraft.
 (2) Soweit in diesem Bundesgesetz auf andere Bundesgesetze verwiesen wird, sind diese in der jeweils geltenden Fassung anzuwenden.
@@ -358,7 +358,10 @@ mit 1. September 1996.
 (16) In der Fassung des Bundesgesetzes BGBl. I Nr. 94/2000 treten in Kraft:
 - 1. § 6, § 8 Abs. 6, § 9 Abs. 3, § 10 Abs. 10 und § 11 Abs. 5 Z 1 mit 1. April 2000,
 - 2. § 1, § 7 Abs. 3, § 9 Abs. 2b und § 13 Abs. 1 mit 1. September 2000.
-(17) § 9 Abs. 1, 2, 2a, 2b, 2c, 2e, 3 und 3a und § 12 Abs. 4 Z 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 142/2000, die Aufhebung des § 9 Abs. 2g und 5 durch das angeführte Bundesgesetz und der Entfall der bisherigen Anlagen 7 bis 9 auf Grund des Art. 2 (Anm.: richtig: Art. 47) des angeführten Bundesgesetzes treten mit 1. September 2001 in Kraft.
+(17) § 9 Abs. 1, 2, 2a, 2b, 2c, 2e, 3 und 3a und § 12 Abs. 4 Z 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 142/2000, die Aufhebung des § 9 Abs. 2g und 5 durch das angeführte Bundesgesetz und der Entfall der bisherigen Anlagen 7 bis 9 auf Grund des Art. 47 des angeführten Bundesgesetzes treten mit 1. September 2001 in Kraft.
+(18) In der Fassung des Bundesgesetzes BGBl. I Nr. 87/2001 treten in Kraft:
+- 1. § 11 Abs. 5 Z 1 mit 1. April 2000,
+- 2. § 9 Abs. 3b und § 13 Abs. 1 mit 1. September 2001.
 
 ## § 16
 <!-- {"label":"§ 16","id":"NOR12108344","since":"1994-01-01","amended_by":"BGBl. Nr. 16/1994"} -->
