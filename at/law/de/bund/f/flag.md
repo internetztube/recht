@@ -561,6 +561,19 @@ Die österreichische Staatsbürgerschaft des Kindes wird durch die österreichis
 § 38i. (1) Wer einen Mutter-Kind-Paß-Bonus vorsätzlich oder grob fahrlässig zu Unrecht bezieht, begeht, sofern die Tat nicht nach anderen Rechtsvorschriften strenger zu ahnden ist, eine Verwaltungsübertretung und ist hiefür von der Bezirksverwaltungsbehörde mit einer Geldstrafe bis 150 € zu bestrafen. Der Versuch ist strafbar.
 (2) Die Verjährungsfrist (§ 31 des Verwaltungsstrafgesetzes 1991) beträgt zwei Jahre.
 
+## § 38j
+<!-- {"label":"§ 38j","id":"NOR40032734","since":"2002-07-01","amended_by":"BGBl. I Nr. 105/2002"} -->
+
+**Abschnitt IIc**
+**Familienhospizkarenz – Härteausgleich**
+§ 38j. (1) Der Bundesminister für soziale Sicherheit und Generationen kann Personen, die zum Zwecke der Sterbebegleitung eines nahen Angehörigen oder der Begleitung von im gemeinsamen Haushalt lebenden, schwerst erkrankten Kindern (Wahl- oder Pflegekindern) eine Familienhospizkarenz
+- 1. gemäß §§ 14a oder 14b des Arbeitsvertragsrechts-Anpassungsgesetzes (AVRAG), BGBl. Nr. 459/1993, gegen gänzlichen Entfall des Arbeitsentgelts oder
+- 2. gemäß § 32 des Arbeitslosenversicherungsgesetzes 1977, BGBl. Nr. 609, oder
+- 3. nach gleichartigen bundes- oder landesgesetzlichen Regelungen gegen gänzlichen Entfall der Bezüge
+in Anspruch nehmen, in besonderen Härtefällen eine Geldzuwendung gewähren.
+(2) Auf die Gewährung von Geldzuwendungen nach Abs. 1 besteht kein Rechtsanspruch.
+(3) Der Bundesminister für soziale Sicherheit und Generationen hat Richtlinien zu erlassen, in denen das Nähere bestimmt wird. Die Richtlinien sind im Amtsblatt zur Wiener Zeitung zu veröffentlichen.
+
 ## § 39
 <!-- {"label":"§ 39","id":"NOR40022122","since":"2002-01-01","amended_by":"BGBl. I Nr. 103/2001"} -->
 
