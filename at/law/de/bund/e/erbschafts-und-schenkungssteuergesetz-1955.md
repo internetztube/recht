@@ -91,17 +91,15 @@ soweit die Bereicherung des Erwerbers durch die Anordnung gemindert wird;
 (4) Ist im Falle des Abs. 1 Z. 1 ein Teil des Vermögens der inländischen Besteuerung auf Grund von Staatsverträgen entzogen, so ist die Steuer nach dem Steuersatze zu erheben, der dem ganzen Erwerb entspricht.
 
 ## § 7
-<!-- {"label":"§ 7","id":"NOR12042598","since":"1955-07-15"} -->
+<!-- {"label":"§ 7","id":"NOR12050549","since":"1991-01-01","amended_by":"BGBl. Nr. 656/1989"} -->
 
 § 7. (1) Nach dem persönlichen Verhältnis des Erwerbers zum Erblasser werden die folgenden fünf Steuerklassen unterschieden:
 **I.**
 **Steuerklasse I.**
 - 1. Der Ehegatte,
-- 2. die Kinder. Als solche gelten
-  - a) die ehelichen Kinder,
-  - b) die an Kindes Statt angenommenen Personen und sonstige Personen, denen die rechtliche Stellung ehelicher Kinder zukommt,
-  - c) die unehelichen Kinder beim Erwerb von der Mutter, beim Erwerb vom Vater nur, wenn er die Vaterschaft anerkannt hat,
-  - d) die Stiefkinder.
+- 2. die Kinder; als solche gelten auch
+  - a) die an Kindes Statt angenommenen Personen,
+  - b) die Stiefkinder.
 **II.**
 **Steuerklasse II.**
 Die Abkömmlinge der in der Steuerklasse I Z. 2 Genannten, die Abkömmlinge der an Kindes Statt angenommenen Personen jedoch nur dann, wenn sich die Wirkungen der Annahme an Kindes Statt auch auf die Abkömmlinge erstrecken.
@@ -375,3 +373,13 @@ Die Befreiung gilt nicht für Gegenstände, die zum land- und forstwirtschaftlic
 **Artikel II**
 **(Anm.: aus BGBl. Nr. 557/1985, zu §§ 14 und 15, BGBl. Nr. 141/1955)**
 Art. I ist auf alle Sachverhalte anzuwenden, die nach dem 31. Dezember 1985 verwirklicht werden.
+
+## Art. 3
+<!-- {"label":"Art. 3","id":"NOR12160609","since":"1991-01-01"} -->
+
+**Artikel III**
+**Schluß- und Übergangsbestimmungen**
+**(Anm.: aus BGBl. Nr. 656/1989, zu § 7 Abs. 1, BGBl. Nr. 141/1955)**
+1. Dieses Bundesgesetz tritt mit dem 1. Jänner 1991 in Kraft. Es ist anzuwenden, wenn der Erblasser nach dem Inkrafttreten dieses Bundesgesetzes gestorben ist.
+2. § 45 des Generalsanitätsnormativums vom 2. Jänner 1770, Slg. 1152 Bd. 6, 87, und § 71 des Hofdekrets vom 30. Juni 1837, PGS 65 (Pestpolizeiordnung), werden aufgehoben.
+3. Mit der Vollziehung des Art. I ist der Bundesminister für Justiz, mit der Vollziehung des Art. II der Bundesminister für Finanzen betraut.
