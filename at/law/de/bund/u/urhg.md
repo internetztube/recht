@@ -32,6 +32,13 @@ Werke der Literatur.
 - 2. Bühnenwerke, deren Ausdrucksmittel Gebärden und andere Körperbewegungen sind (choreographische und pantomimische Werke);
 - 3. Werke wissenschaftlicher oder belehrender Art, die in bildlichen Darstellungen in der Fläche oder im Raume bestehen, sofern sie nicht zu den Werken der bildenden Künste zählen.
 
+## § 3
+<!-- {"label":"§ 3","id":"NOR12024404","since":"1953-10-14","amended_by":"BGBl. Nr. 106/1953"} -->
+
+Werke der bildenden Künste.
+§ 3. (1) Zu den Werken der bildenden Künste im Sinne dieses Gesetzes gehören auch die Werke der Lichtbildkunst (Lichtbildwerke), der Baukunst und des Kunstgewerbes.
+(2) Werke der Lichtbildkunst (Lichtbildwerke) sind durch ein photographisches oder durch ein der Photographie ähnliches Verfahren hergestellte Werke.
+
 ## § 4
 <!-- {"label":"§ 4","id":"NOR12024405","since":"1936-07-01"} -->
 
@@ -45,11 +52,31 @@ Werke der Literatur.
 § 5. (1) Übersetzungen und andere Bearbeitungen werden, soweit sie eine eigentümliche geistige Schöpfung des Bearbeiters sind, unbeschadet des am bearbeiteten Werke bestehenden Urheberrechtes, wie Originalwerke geschützt.
 (2) Die Benutzung eines Werkes bei der Schaffung eines anderen macht dieses nicht zur Bearbeitung, wenn es im Vergleich zu dem benutzten Werke ein selbständiges neues Werk darstellt.
 
+## § 6
+<!-- {"label":"§ 6","id":"NOR12024407","since":"1953-10-14","amended_by":"BGBl. Nr. 106/1953"} -->
+
+**Sammelwerke.**
+§ 6. Sammlungen, die infolge der Zusammenstellung einzelner Beiträge zu einem einheitlichen Ganzen eine eigentümliche geistige Schöpfung darstellen, werden als Sammelwerke urheberrechtlich geschützt; die an den aufgenommenen Beiträgen etwa bestehenden Urheberrechte bleiben unberührt.
+
+## § 7
+<!-- {"label":"§ 7","id":"NOR12024408","since":"1953-10-14","amended_by":"BGBl. Nr. 106/1953"} -->
+
+**Freie Werke.**
+§ 7. (1) Gesetze, Verordnungen, amtliche Erlässe, Bekanntmachungen und Entscheidungen sowie ausschließlich oder vorwiegend zum amtlichen Gebrauch hergestellte amtliche Werke der im § 2 Z 1 oder 3 bezeichneten Art genießen keinen urheberrechtlichen Schutz.
+(2) Vom Bundesamt für Eich- und Vermessungswesen hergestellte oder bearbeitete (§ 5 Abs. 1) und zur Verbreitung (§ 16) bestimmte Landkartenwerke sind keine freien Werke.
+
 ## § 8
 <!-- {"label":"§ 8","id":"NOR12024409","since":"1936-07-01"} -->
 
 **Veröffentlichte Werke.**
 § 8. Ein Werk ist veröffentlicht, sobald es mit Einwilligung des Berechtigten der Öffentlichkeit zugänglich gemacht worden ist.
+
+## § 9
+<!-- {"label":"§ 9","id":"NOR12024410","since":"1953-10-14","amended_by":"BGBl. Nr. 106/1953"} -->
+
+**Erschienene Werke.**
+§ 9. (1) Ein Werk ist erschienen, sobald es mit Einwilligung der Berechtigten der Öffentlichkeit dadurch zugänglich gemacht worden ist, daß Werkstücke in genügender Anzahl feilgehalten oder in Verkehr gebracht worden sind.
+(2) Ein Werk, das innerhalb eines Zeitraumes von 30 Tagen im Inland und im Ausland erschienen ist, zählt zu dem im Inland erschienenen Werken.
 
 ## § 10
 <!-- {"label":"§ 10","id":"NOR12024411","since":"1936-07-01"} -->
@@ -167,6 +194,14 @@ Vortrags-, Aufführungs- und Vorführungsrecht.
 (4) Vom Veräußerer mit dem Erwerber ohne Einwilligung des Urhebers getroffene Vereinbarungen, die dem Absatz 3 zum Nachteil des Urhebers widersprechen, sind diesem gegenüber unwirksam.
 (5) Die Haftung des Erwerbers für einen schon vor der Übernahme gegen den Veräußerer entstandenen Schadenersatzanspruch des Urhebers richtet sich nach den allgemeinen Vorschriften.
 
+## § 28
+<!-- {"label":"§ 28","id":"NOR12024429","since":"1953-10-14","amended_by":"BGBl. Nr. 106/1953"} -->
+
+§ 28. (1) Ist nichts anderes vereinbart, so kann ein Werknutzungsrecht mit dem Unternehmen, zu dem es gehört, oder mit einem solchen Zweige des Unternehmens auf einen anderen übertragen werden, ohne daß es der Einwilligung des Urhebers bedarf.
+(2) Ferner können, wenn der Werknutzungsberechtigte zur Ausübung seines Rechtes nicht verpflichtet ist und mit dem Urheber nichts anderes vereinbart hat, ohne dessen Einwilligung übertragen werden:
+- 1. Werknutzungsrechte an Sprachwerken und Werken der im § 2, Z 3, bezeichneten Art, die entweder auf Bestellung des Werknutzungsberechtigten nach seinem den Inhalt und die Art der Behandlung bezeichnenden Plane oder bloß als Hilfs- oder Nebenarbeit für ein fremdes Werk geschaffen werden;
+- 2. Werknutzungsrechte an Werken der Lichtbildkunst (Lichtbildwerken) und des Kunstgewerbes, die auf Bestellung oder im Dienst eines gewerblichen Unternehmens für dieses geschaffen werden.
+
 ## § 29
 <!-- {"label":"§ 29","id":"NOR12024430","since":"1936-07-01"} -->
 
@@ -196,6 +231,15 @@ Vortrags-, Aufführungs- und Vorführungsrecht.
 **Konkurs und Ausgleich.**
 §32. (1) Hat der Urheber einem anderen das ausschließliche Recht eingeräumt, ein Werk zu vervielfältigen und zu verbreiten, und wird gegen den Werknutzungsberechtigten das Ausgleichsverfahren oder über sein Vermögen der Konkurs eröffnet, so wird die Anwendung der Vorschriften der Ausgleichsordnung und der Konkursordnung über noch nicht erfüllte zweiseitige Verträge dadurch nicht ausgeschlossen, daß der Urheber dem Werknutzungsberechtigten das zu vervielfältigende Werkstück schon vor der Eröffnung des Ausgleichverfahrens oder des Konkurses übergeben hat.
 (2) Ist zur Zeit der Eröffnung des Ausgleichsverfahrens oder des Konkurses mit der Vervielfältigung des Werkes noch nicht begonnen worden, so kann der Urheber vom Vertrag zurücktreten. Auf Antrag des Schuldners oder Masseverwalters hat der Ausgleichs- oder Konkurskommissär eine Frist zu bestimmen, nach deren Ablauf der Urheber den Rücktritt nicht mehr erklären kann.
+
+## § 33
+<!-- {"label":"§ 33","id":"NOR12024434","since":"1953-10-14","amended_by":"BGBl. Nr. 106/1953"} -->
+
+**V. Abschnitt.**
+**Vorbehalte zugunsten des Urhebers.**
+**Auslegungsregeln.**
+§ 33. (1) Wenn nicht das Gegenteil vereinbart worden ist, erstreckt sich die Gewährung des Rechtes, ein Werk zu benutzen, nicht auf Übersetzungen und andere Bearbeitungen, die Gewährung des Rechtes, ein Werk der Literatur oder Tonkunst zu vervielfältigen, nicht auf die Vervielfältigung des Werkes auf Bild- oder Schallträgern und die Gewährung des Rechtes, ein Werk zu senden (§ 17), nicht auf das Recht, das Werk während der Sendung oder zum Zwecke der Sendung auf Bild- oder Schallträgern festzuhalten.
+(2) In der Übertragung des Eigentums an einem Werkstück ist im Zweifel die Einräumung eines Werknutzungsrechtes oder die Erteilung einer Werknutzungsbewilligung nicht enthalten.
 
 ## § 34
 <!-- {"label":"§ 34","id":"NOR12024435","since":"1936-07-01"} -->
@@ -304,6 +348,17 @@ Freie Werknutzungen an Werken der Literatur.
 Freie Werknutzungen an Werken der Tonkunst.
 § 51. Einzelne erschienene Lieder dürfen in einer Sammlung von Singstimmen vervielfältigt und verbreitet werden, die Werke mehrerer Urheber vereinigt und ihrer Beschaffenheit und Bezeichnung nach zum Gesangsunterricht in Schulen bestimmt ist.
 
+## § 53
+<!-- {"label":"§ 53","id":"NOR12024455","since":"1953-10-14","amended_by":"BGBl. Nr. 106/1953"} -->
+
+§ 53. (1) Zulässig ist die öffentliche Aufführung eines erschienenen Werkes der Tonkunst:
+- 1. wenn die Aufführung mit Drehorgeln, Spieldosen oder anderen Schallträgern der im § 15, Absatz 3, bezeichneten Art vorgenommen wird, die nicht auf eine Weise beeinflußt werden können, daß das Werk damit nach Art einer persönlichen Aufführung wiedergegeben werden kann;
+- 2. wenn das Werk bei einer kirchlichen oder bürgerlichen Feierlichkeit oder aus einem militärdienstlichen Anlaß aufgeführt wird und die Zuhörer ohne Entgelt zugelassen werden;
+- 3. wenn die Zuhörer weder ein Eintrittsgeld noch sonst ein Entgelt entrichten und die Aufführung keinerlei Erwerbszwecken dient oder wenn ihr Ertrag ausschließlich für wohltätige Zwecke bestimmt ist;
+- 4. wenn die Aufführung von einer nicht aus Berufsmusikern bestehenden Musikkapelle veranstaltet wird, deren Bestand nach einem von der zuständigen Landesregierung ausgestellten Zeugnis der Pflege volkstümlichen Brauchtums dient und deren Mitglieder nicht um des Erwerbes willen mitwirken, und wenn bei dieser Aufführung - zumindest weitaus überwiegend - volkstümliche Brauchtumsmusik oder infolge Ablaufs der Schutzfrist freigewordene Musik oder Bearbeitungen von infolge Ablaufs der Schutzfrist freigewordener Musik gepflegt werden; doch darf die Aufführung in Gemeinden mit mehr als 2500 Einwohnern nicht im Betriebe eines Erwerbsunternehmens, in Gemeinden bis zu 2500 Einwohnern nur dann im Betriebe eines Erwerbsunternehmens stattfinden, wenn andere passende Räume nicht zur Verfügung stehen und der Reingewinn nicht dem Erwerbsunternehmen zufließt.
+(2) Die Vorschriften des Abs. 1 Z. 1 bis 3 gelten nicht, wenn die Aufführung mit Hilfe eines Schallträgers vorgenommen wird, der mit Verletzung eines ausschließlichen Rechtes, das darauf festgehaltene Werk zu vervielfältigen oder zu verbreiten, hergestellt oder verbreitet worden ist; die Vorschriften des Abs. 1 Z. 3 gelten ferner nicht, wenn die Mitwirkenden ein Entgelt erhalten.
+(3) Die Vorschriften des Absatzes 1 gelten weder für bühnenmäßige Aufführungen einer Oper oder eines anderen mit einem Werke der Literatur verbundenen Werkes der Tonkunst noch für die Aufführung eines Werkes der Tonkunst in Verbindung mit einem Filmwerk oder einem anderen kinematographischen Erzeugnisse.
+
 ## § 54
 <!-- {"label":"§ 54","id":"NOR12024456","since":"1936-07-01"} -->
 
@@ -314,6 +369,13 @@ Freie Werknutzungen an Werken der bildenden Künste.
 - 3. einzelne erschienene Werke der bildenden Künste in einem die Hauptsache bildenden wissenschaftlichen oder seiner Beschaffenheit und Bezeichnung nach zum Schul- oder Unterrichtsgebrauch bestimmten Sprachwerke bloß zur Erläuterung des Inhaltes oder in einem solchen Schulbuche zum Zwecke der Kunsterziehung der Jugend zu vervielfältigen und zu verbreiten;
 - 4. veröffentlichte Werke der bildenden Künste bei einem die Hauptsache bildenden wissenschaftlichen oder belehrenden Vortrag bloß zur Erläuterung des Inhaltes durch optische Einrichtungen öffentlich vorzuführen und die dazu notwendigen Vervielfältigungsstücke herzustellen;
 - 5. Werke der Baukunst nach einem ausgeführten Bau oder andere Werke der bildenden Künste nach Werkstücken, die sich an einem dem öffentlichen Verkehr dienenden Orte bleibend befinden, zu vervielfältigen, zu verbreiten, durch optische Einrichtungen öffentlich vorzuführen und durch Rundfunk zu senden; ausgenommen sind das Nachbauen von Werken der Baukunst, die Vervielfältigung eines Werkes der Malkunst oder der graphischen Künste zur bleibenden Anbringung an einem Orte der genannten Art sowie die Vervielfältigung von Werken der Plastik durch die Plastik.
+
+## § 55
+<!-- {"label":"§ 55","id":"NOR12024457","since":"1953-10-14","amended_by":"BGBl. Nr. 106/1953"} -->
+
+§ 55. (1) Von einem auf Bestellung geschaffenen Bildnis einer Person dürfen, wenn nichts anderes vereinbart ist, der Besteller und seine Erben sowie der Abgebildete und nach seinem Tode die mit ihm in gerader Linie Verwandten und sein überlebender Ehegatte einzelne Lichtbilder herstellen oder durch einen anderen, auch gegen Entgelt, herstellen lassen.
+(2) Abs. 1 gilt jedoch für Bildnisse, die in einem Druckverfahren, in einem photographischen oder in einem der Photographie ähnlichen Verfahren hergestellt sind, nur, wenn sich die im Abs. 1 angeführten Personen weitere in diesen Verfahren hergestellte Werkstücke von dem Berechtigten überhaupt nicht oder nur mit unverhältnismäßig großen Schwierigkeiten beschaffen können.
+(3) Vervielfältigungsstücke, deren Herstellung nach den Absätzen 1 und 2 zulässig ist, dürfen unentgeltlich verbreitet werden.
 
 ## § 59
 <!-- {"label":"§ 59","id":"NOR12024461","since":"1936-07-01"} -->
@@ -433,6 +495,22 @@ Beschlagnahme.
 (5) Erkennt das Gericht nicht auf Vernichtung oder Unbrauchbarmachung der beschlagnahmten Gegenstände, so hat der Antragsteller dem von der Beschlagnahme Betroffenen alle hiedurch verursachten vermögensrechtlichen Nachteile zu ersetzen. Kommt es infolge einer von den Parteien getroffenen Vereinbarung zu keiner Entscheidung über den Antrag auf Vernichtung oder Unbrauchbarmachung, so kann der Betroffene den Anspruch auf Ersatz nur erheben, wenn er sich ihn in der Vereinbarung vorbehalten hat.
 (6) Der Anspruch auf den nach Absatz 5 gebührenden Ersatz ist im ordentlichen Rechtswege geltend zu machen.
 
+## § 94
+<!-- {"label":"§ 94","id":"NOR12024502","since":"1953-10-14","amended_by":"BGBl. Nr. 106/1953"} -->
+
+**IV. Hauptstück.**
+**Anwendungsbereich des Gesetzes.**
+**1. Werke der Literatur und der Kunst.**
+**Werke der Staatsbürger.**
+§ 94. Ein Werk genießt ohne Rücksicht darauf, ob und wo es erschienen ist, den urheberrechtlichen Schutz dieses Gesetzes, wenn der Urheber (§ 10, Absatz 1) oder ein Miturheber österreichischer Staatsbürger ist.
+
+## § 98
+<!-- {"label":"§ 98","id":"NOR12024506","since":"1953-10-14","amended_by":"BGBl. Nr. 106/1953"} -->
+
+**3. Lichtbilder.**
+§ 98. (1) Für die Anwendbarkeit der Vorschriften zum Schutze von Lichtbildern (§§ 73 bis 74) gelten die Vorschriften der §§ 94 bis 96 entsprechend.
+(2) Ist der Hersteller eine juristische Person, so ist dem Erfordernis der österreichischen Staatsbürgerschaft genügt, wenn die juristische Person ihren Sitz im Inland hat.
+
 ## § 101
 <!-- {"label":"§ 101","id":"NOR12024510","since":"1936-07-01"} -->
 
@@ -502,3 +580,14 @@ Beschlagnahme.
 (Anm.: Abs. 2 Änderung des ABGB, JGS. Nr. 946/1811.)
 (Anm.: Abs. 3 Änderung des Bundesgesetzes gegen den unlauteren Wettbewerb, BGBl. Nr. 531/1923.)
 (4) § 57, Absatz 4, des Patentgesetzes, B. G. Bl. Nr. 366/1925, bleibt unberührt.
+
+## Art. 2
+<!-- {"label":"Art. 2","id":"NOR12160191","since":"1953-10-14"} -->
+
+**Artikel II.**
+**(Anm.: aus BGBl. Nr. 106/1953, zu den §§ 3, 7 Abs. 2, 9 Abs. 2, 33, 60, 61, 74 Abs. 6, 95, BGBl. Nr. 111/1936)**
+(1) Werke, die zur Zeit des Inkrafttretens dieses Bundesgesetzes keinen urheberrechtlichen Schutz genießen, weil sie nach den bisher geltenden Vorschriften nicht als im Inland erschienen anzusehen sind, erlangen durch die Änderung des § 9 Abs. 2 Urheberrechtsgesetz keinen urheberrechtlichen Schutz.
+(2) Ist die Ausübung des Urheberrechtes vor dem Inkrafttreten dieses Bundesgesetzes einem anderen beschränkt oder unbeschränkt überlassen worden, so erstreckt sich diese Verfügung im Zweifel nicht auf Befugnisse, die dem Urheber durch dieses Bundesgesetz neu eingeräumt werden.
+(3) Lichtbilder, deren Schutzfrist nach den bisher geltenden Vorschriften am Tage des Inkrafttretens dieses Bundesgesetzes abgelaufen ist, erlangen dadurch, daß sie als Lichtbildwerke im Sinne des Art. I Z 1 anzusehen sind, nicht von neuem Schutz; im übrigen gelten die Vorschriften dieses Bundesgesetzes für Lichtbildwerke, die vor dem Inkrafttreten dieses Bundesgesetzes aufgenommen worden sind, entsprechend.
+(4) Die Bestimmungen des Art. 1 Z 11 und 12 gelten auch für Werke, bei denen am Tage des Inkrafttretens dieses Bundesgesetzes die Schutzfrist nach den bisher geltenden Vorschriften schon abgelaufen war, doch dürfen am Tage der Kundmachung dieses Bundesgesetzes bereits begonnene Vervielfältigungen solcher Werke vollendet und diese Vervielfältigungen sowie am Tage der Kundmachung dieses Bundesgesetzes bereits vorhandene Vervielfältigungen verbreitet werden.
+(5) Werke der im § 2 Z 3 Urheberrechtsgesetz genannte Art, die zur Zeit des Inkrafttretens dieses Bundesgesetzes bereits erschienen sind und nach der bisherigen Fassung des § 7 Urheberrechtsgesetz keinen urheberrechtlichen Schutz genießen, erlangen durch die Änderung des § 7 Urheberrechtsgesetz keinen urheberrechtlichen Schutz.
