@@ -1397,11 +1397,11 @@ in der Entlohnungsstufe Schilling
 (2) Vertragsassistenten, die zu einer verantwortlichen Mitarbeit bei Pflichtlehrveranstaltungen herangezogen werden, gebührt eine Kollegiengeldabgeltung unter sinngemäßer Anwendung des § 51 Abs. 8 bzw. des § 51a Abs. 2 Z 2 des Gehaltsgesetzes 1956.
 
 ## § 54a
-<!-- {"label":"§ 54a","id":"NOR12103381","since":"1988-10-01","amended_by":"BGBl. Nr. 602/1988"} -->
+<!-- {"label":"§ 54a","id":"NOR12111452","since":"1996-06-01","amended_by":"BGBl. Nr. 201/1996"} -->
 
 Dienstzulage (Forschungszulage)
-§ 54a. (1) Dem Vertragsassistenten gebührt eine Dienstzulage (Forschungszulage) nur dann, wenn er vollbeschäftigt ist und die gleiche Tätigkeit ausübt wie ein Universitäts(Hochschul)assistent. Durch die Dienstzulage (Forschungszulage) gelten alle zeitlichen und mengenmäßigen Mehrleistungen als abgegolten; ausgenommen hievon sind ärztliche (tierärztliche) Journaldienste und ärztliche (tierärztliche) Bereitschaftsdienste sowie Dienstleistungen in deren Rahmen. 75 vH der Dienstzulage (Forschungszulage) gelten als Abgeltung für zeitliche Mehrleistungen.
-(2) Die Dienstzulage (Forschungszulage) gemäß Abs. 1 beträgt 12,5 vH des Gehaltes der Gehaltsstufe 2 der Dienstklasse V der Beamten der Allgemeinen Verwaltung.
+§ 54a. (1) Dem Vertragsassistenten gebührt eine Dienstzulage (Forschungszulage) nur dann, wenn er vollbeschäftigt ist und die gleiche Tätigkeit ausübt wie ein Universitäts(Hochschul)assistent. Durch die Dienstzulage (Forschungszulage) gelten alle zeitlichen und mengenmäßigen Mehrleistungen als abgegolten; ausgenommen hievon sind ärztliche (tierärztliche) Journaldienste und ärztliche (tierärztliche) Bereitschaftsdienste sowie Dienstleistungen in deren Rahmen. 71,95% der Dienstzulage (Forschungszulage) gelten als Abgeltung für zeitliche Mehrleistungen.
+(2) Die Dienstzulage (Forschungszulage) gemäß Abs. 1 beträgt 11,14% des Gehaltes der Gehaltsstufe 2 der Dienstklasse V der Beamten der Allgemeinen Verwaltung.
 
 ## § 54b
 <!-- {"label":"§ 54b","id":"NOR12103383","since":"1988-10-01","amended_by":"BGBl. Nr. 602/1988"} -->
