@@ -783,10 +783,12 @@ Einem Antrag auf Vollstreckbarerklärung, der sich auf ein Erkenntnis eines ausl
 - 3. wenn durch die Vollstreckbarerklärung ein Rechtsverhältnis zur Anerkennung oder ein Anspruch zur Verwirklichung gelangen soll, dem durch das inländische Gesetz im Inland aus Rücksichten der öffentlichen Ordnung oder der Sittlichkeit die Gültigkeit oder Klagbarkeit versagt ist.
 
 ## § 82
-<!-- {"label":"§ 82","id":"NOR12038103","since":"1995-10-01","amended_by":"BGBl. Nr. 519/1995"} -->
+<!-- {"label":"§ 82","id":"NOR40009499","since":"2002-03-01","amended_by":"BGBl. I Nr. 59/2000"} -->
 
-Zuständigkeit
-§ 82. Zur Vollstreckbarerklärung ist das Bezirksgericht zuständig, bei dem der Verpflichtete seinen Wohnsitz oder Sitz hat. Ist ein solcher im Inland nicht begründet, so ist um Vollstreckbarerklärung bei dem nach §§ 18 und 19 bezeichneten Bezirksgericht anzusuchen, in Wien bei dem Bezirksgericht, das für Exekutionssachen nach dem Bezirksgerichts-Organisationsgesetz für Wien zuständig ist.
+**Zuständigkeit**
+§ 82. Für die Vollstreckbarerklärung ist zuständig:
+- 1. das Bezirksgericht, bei dem der Verpflichtete seinen Wohnsitz oder Sitz hat, oder
+- 2. das nach §§ 18 und 19 bezeichnete Bezirksgericht, in Wien das nach dem Bezirksgerichts-Organisationsgesetz für Wien in Exekutionssachen zuständige Gericht.
 
 ## § 83
 <!-- {"label":"§ 83","id":"NOR12038104","since":"1995-10-01","amended_by":"BGBl. Nr. 519/1995"} -->
