@@ -37,6 +37,12 @@ Der Genossenschaftsvertrag muß enthalten:
 **§. 11.**
 Das Rechtsverhältniß der Genossenschafter unter einander richtet sich zunächst nach dem Genossenschaftsvertrage. Letzterer darf von den Bestimmungen dieses Gesetzes nur in denjenigen Puncten abweichen, bei welchen dieß ausdrücklich für zulässig erklärt ist.
 
+## § 13
+<!-- {"label":"§ 13","id":"NOR12019873","since":"1928-04-01"} -->
+
+§. 13.
+Für Genossenschaften, deren Unternehmen den Betrieb eines Handelsgewerbes (Artikel 4, Absatz 2 und 3, HGB.) zum Gegenstande hat, gelten, insoweit dieses Gesetz keine abweichenden Vorschriften enthält, die in betreff der Kaufleute gegebenen Bestimmungen des Handelsgesetzbuches.
+
 ## § 19
 <!-- {"label":"§ 19","id":"NOR12019879","since":"1873-07-01"} -->
 
