@@ -234,24 +234,22 @@ Die Berichte sind schriftlich zu erstatten, sofern das Gericht nicht anderes bes
 § 25. Private Vereinigungen, denen die Besorgung von Aufgaben nach diesem Bundesgesetz übertragen wurde oder die Einrichtungen für Entlassenenhilfe nach Artikel II des Bundesgesetzes vom 15. Dezember 1980, BGBl. Nr. 578, betreiben, sind zum Zweck der Erfüllung dieser Aufgaben ermächtigt, Daten über Straftaten, strafgerichtliche Verurteilungen und vorbeugende Maßnahmen zu verwenden.
 
 ## § 26
-<!-- {"label":"§ 26","id":"NOR12040833","since":"1999-04-10","amended_by":"BGBl. I Nr. 55/1999"} -->
+<!-- {"label":"§ 26","id":"NOR40059108","since":"2005-01-01","amended_by":"BGBl. I Nr. 164/2004"} -->
 
 **Verwendung von Beamten bei einer privaten Vereinigung**
 § 26. (1) Soweit die Führung der Bewährungshilfe einer privaten Vereinigung übertragen ist, gilt für die Verwendung der dieser Vereinigung zur Verfügung gestellten Bundesbeamten folgendes:
 - 1. Der Arbeitsplatz des Beamten bei der Vereinigung muß die Erfordernisse des § 36 des Beamten-Dienstrechtsgesetzes 1979, BGBl. Nr. 333, erfüllen.
 - 2. Der Beamte darf für die Dauer der Verwendung bei der Vereinigung nur auf einem Arbeitsplatz verwendet werden, der bis 31. Dezember 1998 gemäß § 137 Abs. 1 BDG 1979 in der Fassung des Besoldungsreform-Gesetzes 1994, BGBl. Nr. 550, bewertet und zugeordnet worden ist.
-- 3. Die Dienstaufsicht des Bundesministeriums für Justiz und der Bundespersonalstelle für Bewährungshilfe (§ 26a) über einen der Vereinigung zur Verfügung gestellten Beamten erstreckt sich auch auf seine dort ausgeübte Tätigkeit. Der Beamte hat unbeschadet der dem Bundesministerium für Justiz und der Bundespersonalstelle vorbehaltenen Rechte den Anordnungen Folge zu leisten, die die von der Vereinigung hiezu bestellten Organe zur Erfüllung der nach § 24 Abs. 3 der Vereinigung obliegenden Pflichten treffen.
+- 3. Die Dienstaufsicht des Bundesministeriums für Justiz und des Präsidenten des Oberlandesgerichtes Wien (§ 26a) über einen der Vereinigung zur Verfügung gestellten Beamten erstreckt sich auch auf seine dort ausgeübte Tätigkeit. Der Beamte hat unbeschadet der dem Bundesministerium für Justiz und dem Präsidenten des Oberlandesgerichtes Wien vorbehaltenen Rechte den Anordnungen Folge zu leisten, die die von der Vereinigung hiezu bestellten Organe zur Erfüllung der nach § 24 Abs. 3 der Vereinigung obliegenden Pflichten treffen.
 (2) Ab 1. März 1999 dürfen einer mit der Führung der Bewährungshilfe betrauten privaten Vereinigung keine Beamten neu zur Verfügung gestellt werden.
 
 ## § 26a
-<!-- {"label":"§ 26a","id":"NOR12039020","since":"1997-07-01","amended_by":"BGBl. Nr. 762/1996"} -->
+<!-- {"label":"§ 26a","id":"NOR40059109","since":"2005-01-01","amended_by":"BGBl. I Nr. 164/2004"} -->
 
 **Dienstrechtliche Sonderbestimmungen**
-§ 26a. (1) Zur Wahrnehmung der Dienstaufsicht und der anderen dienstrechtlichen Zuständigkeiten gegenüber Beamten, die gemäß § 26 einer privaten Vereinigung zur Verfügung gestellt sind, wird mit Wirksamkeit vom 1. Juli 1997 eine Bundespersonalstelle für Bewährungshilfe errichtet. Die Bundespersonalstelle ist eine nachgeordnete Dienstbehörde im Wirkungsbereich des Bundesministers für Justiz im Sinne des § 2 Abs. 2 des Dienstrechtsverfahrensgesetzes 1984, BGBl. Nr. 29.
-(2) Der Bundespersonalstelle für Bewährungshilfe kommen auch die Wahrnehmung der dienstrechtlichen Zuständigkeiten nach § 2 Abs. 4 DVG und die Erteilung von Dienstaufträgen zu Dienstreisen zu. Diese Zuständigkeiten können vom Bundesminister für Justiz nach Einholung eines Vorschlages des Leiters der Bundespersonalstelle an den Leiter einer Organisationseinheit der privaten Vereinigung übertragen werden.
-(3) Der Leiter der Bundespersonalstelle für Bewährungshilfe ist vom Bundesminister für Justiz nach Durchführung eines Ausschreibungsverfahrens nach den §§ 5 ff. des Ausschreibungsgesetzes 1989 für die Dauer von fünf Jahren, längstens jedoch für die Dauer des Bestehens der Bundespersonalstelle für Bewährungshilfe, zu bestellen. Eine Wiederbestellung ist zulässig. Bei gleicher Eignung mehrerer Bewerber ist einem Bewerber der Vorzug zu geben, der bei einer im § 24 genannten Vereinigung tätig war oder ist.
-(4) Der Leiter der Bundespersonalstelle für Bewährungshilfe wird von einem vom Bundesminister für Justiz bestellten Stellvertreter vertreten. Vor der Bestellung des Stellvertreters hat der Bundesminister für Justiz einen Vorschlag des Leiters der Bundespersonalstelle einzuholen.
-(5) Soweit Organen der gesetzlichen Personalvertretung Mitwirkungsrechte gegenüber der Bundespersonalstelle für Bewährungshilfe zukommen, sind sie von dem gemäß § 11 Abs. 1 Z 4 lit. b des Bundes-Personalvertretungsgesetzes, BGBl. Nr. 133/1967, eingerichteten Fachausschuß wahrzunehmen.
+§ 26a. (1) Dem Präsidenten des Oberlandesgerichtes Wien obliegt bundesweit die Wahrnehmung der Dienstaufsicht und der anderen erstinstanzlichen dienstrechtlichen Zuständigkeiten gegenüber Beamten, die gemäß § 26 einer privaten Vereinigung zur Verfügung gestellt sind.
+(2) Dem Präsidenten des Oberlandesgerichtes Wien obliegen auch die Wahrnehmung der dienstrechtlichen Zuständigkeiten nach § 2 Abs. 4 des Dienstrechtsverfahrensgesetzes 1984 (DVG), BGBl. Nr. 29, und die Erteilung von Dienstaufträgen zu Dienstreisen. Diese Zuständigkeiten können vom Bundesminister für Justiz nach Einholung eines Vorschlages des Präsidenten des Oberlandesgerichtes Wien an den Leiter einer Organisationseinheit der privaten Vereinigung übertragen werden.
+(3) Das Oberlandesgericht Wien mit dem Präsidenten des Oberlandesgerichtes Wien als Dienststellenleiter ist Dienststelle für die im § 26 erwähnten Beamten im Sinne des § 4 des Bundes-Personalvertretungsgesetzes (PVG), BGBl. Nr. 133/1967.
 
 ## § 26b
 <!-- {"label":"§ 26b","id":"NOR12040834","since":"1999-04-10","amended_by":"BGBl. I Nr. 55/1999"} -->
@@ -267,11 +265,6 @@ Die Berichte sind schriftlich zu erstatten, sofern das Gericht nicht anderes bes
 <!-- {"label":"§ 26d","id":"NOR12039023","since":"1997-07-01","amended_by":"BGBl. Nr. 762/1996"} -->
 
 § 26d. Dienstort im Sinne des § 2 Abs. 5 der Reisegebührenvorschrift 1955, BGBl. Nr. 133, ist diejenige Ortsgemeinde, in der die Organisationseinheit liegt, der der zur Verfügung gestellte Beamte dauernd zur Dienstleistung zugewiesen ist.
-
-## § 26e
-<!-- {"label":"§ 26e","id":"NOR12039024","since":"1997-07-01"} -->
-
-§ 26e. Die Bundespersonalstelle für Bewährungshilfe ist mit Ablauf des Kalenderjahres aufgelöst, in dem die Zahl der in § 26 genannten Beamten unter 40 sinkt.
 
 ## § 26f
 <!-- {"label":"§ 26f","id":"NOR12040836","since":"1999-04-10","amended_by":"BGBl. I Nr. 55/1999"} -->
