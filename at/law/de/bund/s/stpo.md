@@ -185,10 +185,11 @@ sonst dem Einzelrichter.
 § 22. Bei der Entscheidung der Hauptsache ist die Frage, ob der Angeklagte der ihm zur Last gelegten Handlung schuldig sei, immer von der Frage über die Strafe zu sondern und vor dieser Frage zur Abstimmung zu bringen. Liegen dem Angeklagten mehrere strafbare Handlungen zur Last, so muß wegen jeder einzelnen Tat ein eigener Beschluß über die Schuld oder Nichtschuld des Angeklagten gefaßt werden. Die Beratung über die Strafe hat sich auf die strafbaren Handlungen zu beschränken, deren der Angeklagte schuldig erklärt worden ist. Hiebei steht es den Richtern, die den Angeklagten wegen einer ihm zur Last gelegten strafbaren Handlung nicht schuldig gefunden haben, frei, auf Grund des über die Schuldfrage gefaßten Beschlusses ihre Stimme über die Strafe abzugeben oder sich der Abstimmung zu enthalten. Im letzten Falle sind ihre Stimmen so zu zählen, als ob sie der für den Angeklagten günstigsten unter den von den übrigen Stimmführern ausgesprochenen Meinungen beigetreten wären.
 
 ## § 23
-<!-- {"label":"§ 23","id":"NOR12030317","since":"1975-12-31"} -->
+<!-- {"label":"§ 23","id":"NOR40059253","since":"2005-03-01","amended_by":"BGBl. I Nr. 164/2004"} -->
 
 **VII. Nebenpersonen bei den Gerichten**
-§ 23. Jeder Gerichtssitzung muß ein Schriftführer beiwohnen und das Protokoll darüber aufnehmen. Sowohl diese Schriftführer als auch die zur Führung der Protokolle bei Vorerhebungen und Voruntersuchungen wegen Verbrechen und Vergehen zu verwendenden Personen müssen zur Führung der Protokolle beeidigt sein.
+§ 23. (1) Jeder Gerichtssitzung muß ein Schriftführer beiwohnen und das Protokoll darüber aufnehmen. Sowohl diese Schriftführer als auch die zur Führung der Protokolle bei Vorerhebungen und Voruntersuchungen wegen Verbrechen und Vergehen zu verwendenden Personen müssen zur Führung der Protokolle beeidigt sein.
+(2) Untersuchungsrichter oder Vorsitzender können von der Beiziehung eines Schriftführers absehen und die diesem zugewiesenen Aufgaben selbst besorgen oder einem Mitglied des Senats übertragen.
 
 ## § 24
 <!-- {"label":"§ 24","id":"NOR12030318","since":"1975-12-31"} -->
@@ -470,9 +471,9 @@ Nimmt der Staatsanwalt später die vorbehaltene Verfolgung wieder auf, so ist ei
 (4) Handelt es sich um strafbare Handlungen, die nicht nur auf Verlangen des Verletzten oder eines anderen Beteiligten verfolgt werden, so ist jedenfalls auch dem Staatsanwalt eine Erklärung abzufordern. (BGBl. Nr. 423/1974, Art. I Z. 18)
 
 ## § 58
-<!-- {"label":"§ 58","id":"NOR12030356","since":"1975-12-31"} -->
+<!-- {"label":"§ 58","id":"NOR40059254","since":"2005-03-01","amended_by":"BGBl. I Nr. 164/2004"} -->
 
-§ 58. Ist die Verfügung getroffen, daß eine der zusammengehörigen Strafsachen abgesondert zur Hauptverhandlung gebracht oder daß gegen einen der Beschuldigten die Voruntersuchung abgesondert geführt werde, so kann die ausgeschiedene Strafsache an das Gericht abgegeben werden, das für sie, abgesehen vom Zusammentreffen mit anderen Strafsachen, zuständig wäre.
+§ 58. Das Gericht, das eine Verfügung nach § 57 getroffen hat, bleibt auch für die ausgeschiedene Strafsache zuständig, es sei denn, dass für sie, abgesehen vom Zusammentreffen mit anderen Strafsachen, ein Gericht niedrigerer Ordnung oder ein Gericht gleicher Ordnung, das einem anderen Gerichtshof zweiter Instanz untersteht, zuständig wäre.
 
 ## § 59
 <!-- {"label":"§ 59","id":"NOR12039096","since":"1997-03-01","amended_by":"BGBl. Nr. 762/1996"} -->
@@ -870,9 +871,9 @@ nicht geboten erscheint, um den Verdächtigen von strafbaren Handlungen abzuhalt
 § 100. Schriften, die in einer nicht gerichtsüblichen Sprache geschrieben und für die Untersuchung erheblich sind, hat der Untersuchungsrichter durch einen beeidigten Dolmetsch übersetzen zu lassen und samt der Übersetzung zu den Akten zu bringen.
 
 ## § 101
-<!-- {"label":"§ 101","id":"NOR12030400","since":"1975-12-31"} -->
+<!-- {"label":"§ 101","id":"NOR40059258","since":"2005-03-01","amended_by":"BGBl. I Nr. 164/2004"} -->
 
-§ 101. Über alle gerichtlichen, zur Untersuchung gehörenden Handlungen sind Protokolle aufzunehmen; es muß außer dem Beamten, der die Handlung vornimmt oder leitet, stets ein beeidigter Protokollführer gegenwärtig sein.
+§ 101. Über alle gerichtlichen, zur Untersuchung gehörenden Handlungen sind Protokolle aufzunehmen; es muß außer dem Beamten, der die Handlung vornimmt oder leitet, stets ein beeidigter Protokollführer gegenwärtig sein, soweit nicht nach § 23 Abs. 2 vorgegangen wird. In diesem Fall kann die Protokollaufnahme durch Verwendung eines technischen Hilfsmittels zur Bild- oder Tonaufnahme unterstützt werden. Die Aufnahme ist ohne unnötigen Aufschub in Bild- oder Schriftform zu übertragen.
 
 ## § 102
 <!-- {"label":"§ 102","id":"NOR12030401","since":"1975-12-31"} -->
@@ -898,9 +899,10 @@ nicht geboten erscheint, um den Verdächtigen von strafbaren Handlungen abzuhalt
 (4) Der Richter hat das Protokoll laut zu diktieren, sodaß es die Anwesenden hören. Doch steht dem Vernommenen frei, seine Antworten dem Protokollführer zu diktieren. Mißbraucht der Vernommene dieses Recht, so kann es ihm vom Richter entzogen werden.
 
 ## § 105
-<!-- {"label":"§ 105","id":"NOR12030404","since":"1975-12-31"} -->
+<!-- {"label":"§ 105","id":"NOR40059259","since":"2005-03-01","amended_by":"BGBl. I Nr. 164/2004"} -->
 
-§ 105. Jedes Protokoll ist den vernommenen oder sonst beigezogenen Personen vorzulesen, auch auf Verlangen zum Durchlesen vorzulegen; die geschehene Vorlesung oder Vorlegung sowie die Genehmigung sind im Protokoll zu vermerken. Es ist sodann von den vernommenen Personen durch Beisetzung der Unterschrift oder des Handzeichens auf jedem Bogen, und am Schlusse von den anwesenden Beamten, dem Protokollführer und den beigezogenen Gerichtszeugen zu unterschreiben. Verweigert der Vernommene die Unterschrift, so ist dies nebst dem Grunde der Weigerung im Protokoll zu vermerken.
+§ 105. (1) Jedes Protokoll ist den vernommenen oder sonst beigezogenen Personen vorzulesen, auch auf Verlangen zum Durchlesen vorzulegen; die geschehene Vorlesung oder Vorlegung sowie die Genehmigung sind im Protokoll zu vermerken. Es ist sodann von den vernommenen Personen durch Beisetzung der Unterschrift oder des Handzeichens auf jedem Bogen, und am Schlusse von den anwesenden Beamten, dem Protokollführer und den beigezogenen Gerichtszeugen zu unterschreiben. Verweigert der Vernommene die Unterschrift, so ist dies nebst dem Grunde der Weigerung im Protokoll zu vermerken.
+(2) Wird nach den §§ 23 Abs. 2 und 101 zweiter Satz vorgegangen, so sind die Angaben nach § 104 Abs. 2 in Vollschrift aufzunehmen. Im Übrigen ist zu vermerken, dass das Diktat mit einem technischen Hilfsmittel aufgenommen werde. Dies ist auf die im Abs. 1 beschriebene Art zu beurkunden. Die vernommene Person und die Parteien haben das Recht, die Wiedergabe der Aufnahme zu verlangen.
 
 ## § 106
 <!-- {"label":"§ 106","id":"NOR12030405","since":"1975-12-31"} -->
@@ -955,10 +957,10 @@ nicht geboten erscheint, um den Verdächtigen von strafbaren Handlungen abzuhalt
 (4) Soweit das Gesetz nicht ausdrücklich etwas anderes bestimmt, ist ein weiterer Rechtszug an den Gerichtshof zweiter Instanz nicht zulässig.
 
 ## § 114
-<!-- {"label":"§ 114","id":"NOR12040857","since":"2000-01-01","amended_by":"BGBl. I Nr. 55/1999"} -->
+<!-- {"label":"§ 114","id":"NOR40059261","since":"2005-03-01","amended_by":"BGBl. I Nr. 164/2004"} -->
 
 § 114. (1) Sieht das Gesetz eine Beschwerde an den Gerichtshof zweiter Instanz vor, so hat diese, wenn nichts anderes bestimmt ist (§§ 90l Abs. 3 und 4, 109 Abs. 2, 193 Abs. 6), keine aufschiebende Wirkung.
-(2) Der Gerichtshof zweiter Instanz hat über Beschwerden ohne Verzug in nichtöffentlicher Sitzung zu entscheiden. Dabei hat er gegebenenfalls auch auf Umstände Rücksicht zu nehmen, die nach dem angefochtenen Beschluß eingetreten oder bekanntgeworden sind; er kann auch vom Untersuchungsrichter Aufklärungen verlangen oder rasch durchführbare ergänzende Erhebungen anordnen.
+(2) Der Gerichtshof zweiter Instanz hat über Beschwerden ohne Verzug in nichtöffentlicher Sitzung zu entscheiden. Dabei hat er gegebenenfalls auch auf Umstände Rücksicht zu nehmen, die nach dem angefochtenen Beschluß eingetreten oder bekanntgeworden sind; er kann auch vom Untersuchungsrichter Aufklärungen verlangen oder rasch durchführbare ergänzende Erhebungen anordnen. Vor seiner Entscheidung hat der Gerichtshof dem Gegner der Beschwerde Gelegenheit zur Stellungnahme binnen angemessen festzusetzender Frist einzuräumen. Dies gilt nicht, soweit der Gegenstand der Beschwerde auf Anordnungen gerichtet ist, deren Erfolg voraussetzt, dass sie dem Gegner der Beschwerde vor ihrer Durchführung nicht bekannt werden.
 (3) Entscheidet der Gerichtshof zweiter Instanz, daß die Untersuchungshaft aufzuheben sei, und treffen die dafür maßgebenden Umstände auch bei einem Mitbeschuldigten zu, der keine Beschwerde erhoben hat, so hat der Gerichtshof zweiter Instanz so vorzugehen, als ob eine solche Beschwerde vorläge.
 (4) Im übrigen kann der Gerichtshof zweiter Instanz bei der Entscheidung über Beschwerden niemals zum Nachteil des Beschuldigten Verfügungen und Beschlüsse ändern, gegen die nicht Beschwerde geführt wird; er hat aber die Beseitigung wahrgenommener Gebrechen des Verfahrens auch dann anzuordnen, wenn eine Beschwerde gegen diese nicht ergriffen werden konnte oder nicht ergriffen worden ist. § 113 Abs. 2 gilt entsprechend.
 
@@ -994,9 +996,9 @@ nicht geboten erscheint, um den Verdächtigen von strafbaren Handlungen abzuhalt
 (3) Nach Abs. 1 und 2 darf nur vorgegangen werden, soweit dadurch nicht die Grundsätze eines die Verteidigung sichernden, fairen Strafverfahrens beeinträchtigt werden.
 
 ## § 119
-<!-- {"label":"§ 119","id":"NOR40059262","since":"2005-01-01","amended_by":"BGBl. I Nr. 136/2004"} -->
+<!-- {"label":"§ 119","id":"NOR40059263","since":"2005-03-01","amended_by":"BGBl. I Nr. 164/2004"} -->
 
-§ 119. (1) Die Wahl der Sachverständigen steht dem Untersuchungsrichter zu. Sind solche für ein bestimmtes Fach beim Gerichte bleibend angestellt, so soll er andere nur dann zuziehen, wenn Gefahr im Verzug ist oder wenn jene durch besondere Verhältnisse abgehalten sind oder im einzelnen Fall als bedenklich erscheinen.
+§ 119. (1) Die Wahl der Sachverständigen steht dem Untersuchungsrichter zu. Sind solche für ein bestimmtes Fach beim Gerichte bleibend angestellt, so soll er andere nur dann zuziehen, wenn Gefahr im Verzug ist oder wenn jene durch besondere Verhältnisse abgehalten sind oder im einzelnen Fall als bedenklich erscheinen. Werden Angehörige des wissenschaftlichen Personals einer Universitätseinheit als Sachverständige bestellt, so ist eine Ausfertigung des Auftrags auch dem Leiter der Einheit zuzustellen.
 (2) Wenn ein Sachverständiger der an ihn ergangenen Vorladung nicht Folge leistet oder seine Mitwirkung bei der Vornahme des Augenscheines verweigert, kann der Untersuchungsrichter eine Geldstrafe bis 1 000 Euro über ihn verhängen.
 
 ## § 120
@@ -1054,9 +1056,9 @@ nicht geboten erscheint, um den Verdächtigen von strafbaren Handlungen abzuhalt
 (4) Bei der Leichenbeschau hat der Untersuchungsrichter darauf zu sehen, daß die Lage und Beschaffenheit des Leichnams, der Ort, wo, und die Kleidung, worin er gefunden wurde, genau vermerkt sowie alles, was nach den Umständen für die Untersuchung von Bedeutung sein könnte, sorgfältig beachtet werde. Insbesondere sind Wunden und andere äußere Spuren erlittener Gewalttätigkeit nach ihrer Zahl und Beschaffenheit genau zu verzeichnen, die Mittel und Werkzeuge anzugeben, durch die sie wahrscheinlich verursacht wurden, und die etwa vorgefundenen, möglicherweise gebrauchten Werkzeuge mit den vorhandenen Verletzungen zu vergleichen.
 
 ## § 128
-<!-- {"label":"§ 128","id":"NOR12030427","since":"1975-12-31"} -->
+<!-- {"label":"§ 128","id":"NOR40059264","since":"2005-03-01","amended_by":"BGBl. I Nr. 164/2004"} -->
 
-§ 128. (1) Die Leichenbeschau und Leichenöffnung ist durch einen oder nötigenfalls zwei Ärzte (§ 118 Abs. 2) nach den dafür bestehenden besonderen Vorschriften vorzunehmen.
+§ 128. (1) Die Leichenbeschau und Leichenöffnung ist durch einen oder nötigenfalls zwei Ärzte aus dem Fachgebiet der gerichtlichen Medizin (§§ 118 Abs. 2, 118a) nach den dafür bestehenden besonderen Vorschriften vorzunehmen. Sind diese Ärzte Angehörige des wissenschaftlichen Personals einer Universitätseinheit, so ist ihnen der Auftrag im Wege des Leiters der Einheit zuzustellen. § 353 Abs. 3 ZPO gilt für diese Sachverständigen und den Leiter einer Universitätseinheit sinngemäß.
 (2) Der Arzt, der den Verstorbenen in der dessen Tod allenfalls vorhergegangenen Krankheit behandelt hat, ist, wenn es zur Aufklärung des Sachverhaltes beitragen und ohne Verzögerung geschehen kann, zur Gegenwart bei der Leichenbeschau aufzufordern.
 
 ## § 129
@@ -1241,15 +1243,15 @@ nicht geboten erscheint, um den Verdächtigen von strafbaren Handlungen abzuhalt
 § 149. In Beschlag genommene Sendungen, deren Öffnung nicht für nötig erachtet wurde, sind ohne Verzug denen auszufolgen, an die sie gerichtet sind, oder der Beförderungsanstalt zurückzugeben.
 
 ## § 149a
-<!-- {"label":"§ 149a","id":"NOR40033846","since":"2002-10-01","amended_by":"BGBl. I Nr. 134/2002"} -->
+<!-- {"label":"§ 149a","id":"NOR40059278","since":"2005-03-01"} -->
 
 **V. Überwachung einer Telekommunikation**
 § 149a. (1) Im Sinne dieses Bundesgesetzes ist
-- 1. „Überwachung einer Telekommunikation“ (§ 3 Z 13 TKG)
+- 1. „Überwachung einer Telekommunikation“
   - a) die Feststellung des räumlichen Bereiches, in dem sich ein durch einen bestimmten Teilnehmeranschluss gekennzeichnetes Endgerät befindet oder befunden hat,
   - b) die Feststellung, welche Teilnehmeranschlüsse Ursprung oder Ziel einer Telekommunikation sind oder waren, und
   - c) das Mithören, Abhören, Aufzeichnen, Abfangen oder sonstige Überwachen des Inhalts von Nachrichten, die durch Telekommunikation übermittelt oder empfangen werden,
-- 2. „Ergebnis der Überwachung einer Telekommunikation“ jedes durch sie gewonnene Stamm-, Vermittlungs- oder Inhaltsdatum,
+- 2. „Ergebnis der Überwachung einer Telekommunikation“ jedes durch sie gewonnene Stamm-, Verkehrs-, Standort- oder Inhaltsdatum,
 - 3. „Teilnehmeranschluss“ die Adresse, welche die technische Einrichtung, die Ursprung oder Ziel einer Telekommunikation ist, kennzeichnet.
 (2) Die Überwachung einer Telekommunikation ist zulässig,
 - 1. wenn zu erwarten ist, dass dadurch die Aufklärung einer vorsätzlich begangenen, mit mehr als sechsmonatiger Freiheitsstrafe bedrohten strafbaren Handlung gefördert werden kann und der Inhaber des Teilnehmeranschlusses der Überwachung ausdrücklich zustimmt,
@@ -1278,9 +1280,9 @@ nicht geboten erscheint, um den Verdächtigen von strafbaren Handlungen abzuhalt
 (6) Gegen einen Beschluß, mit dem ein Antrag auf Überwachung einer Telekommunikation abgewiesen wird, steht dem Staatsanwalt die binnen vierzehn Tagen einzubringende Beschwerde an den Gerichtshof zweiter Instanz zu (§ 114).
 
 ## § 149c
-<!-- {"label":"§ 149c","id":"NOR40033849","since":"2002-10-01","amended_by":"BGBl. I Nr. 134/2002"} -->
+<!-- {"label":"§ 149c","id":"NOR40059279","since":"2005-03-01"} -->
 
-§ 149c. (1) Der Untersuchungsrichter oder die von ihm beauftragte Sicherheitsbehörde hat die Überwachung der Telekommunikation durchzuführen, ihre Ergebnisse zu prüfen und diejenigen Teile in Bild- oder Schriftform zu übertragen, die für die Untersuchung von Bedeutung sind und als Beweismittel verwendet werden dürfen (Abs. 3). Soweit ein Betreiber (§ 87 Abs. 3 Z 1 TKG) zur Mitwirkung verpflichtet ist (§ 89 Abs. 2 TKG), ist ihm deren Umfang (§ 149b Abs. 2 Z 2 bis 4) sowie die allfällige Verpflichtung, mit den gerichtlichen Anordnungen verbundene Tatsachen und Vorgänge gegenüber Kunden und Dritten geheim zu halten, mit Beschluss aufzutragen.
+§ 149c. (1) Der Untersuchungsrichter oder die von ihm beauftragte Sicherheitsbehörde hat die Überwachung der Telekommunikation durchzuführen, ihre Ergebnisse zu prüfen und diejenigen Teile in Bild- oder Schriftform zu übertragen, die für die Untersuchung von Bedeutung sind und als Beweismittel verwendet werden dürfen (Abs. 3). Soweit ein Betreiber (§ 92 Abs. 3 Z 1 TKG) zur Mitwirkung verpflichtet ist (§ 94 Abs. 2 TKG), ist ihm deren Umfang (§ 149b Abs. 2 Z 2 und 3) sowie die allfällige Verpflichtung, mit den gerichtlichen Anordnungen verbundene Tatsachen und Vorgänge gegenüber Kunden und Dritten geheim zu halten, mit Beschluss aufzutragen. Will der Betreiber entgegen § 94 Abs. 2 TKG nicht an der Überwachung einer Telekommunikation mitwirken, so ist im Sinne der §§ 143 Abs. 2 und 145 Abs. 2 vorzugehen.
 (2) Ergeben sich bei Prüfung der Ergebnisse der Überwachung Hinweise auf eine strafbare Handlung einer anderen Person als derjenigen, die Anlaß zur Überwachung gegeben hat, so ist dieser Teil der Ergebnisse gesondert zu übertragen, soweit die Verwendung als Beweismittel zulässig ist (Abs. 3).
 (3) Als Beweismittel dürfen Überwachungsergebnisse bei sonstiger Nichtigkeit nur verwendet werden, so weit die Überwachung rechtmäßig angeordnet (§ 149b) und durch sie kein gesetzlich geschütztes Umgehungsverbot (§§ 151 Abs. 2, 152 Abs. 3, § 31 Abs. 2 des Mediengesetzes) verletzt wurde. Ergeben sich aus einer solchen Überwachung Hinweise auf andere strafbare Handlungen als jene, die Anlass der Überwachung waren, so dürfen sie bei sonstiger Nichtigkeit nur zum Nachweis einer vorsätzlich begangenen strafbaren Handlung verwendet werden, deretwegen die Überwachung rechtmäßig hätte angeordnet werden können. In anderen gerichtlichen und in verwaltungsbehördlichen Verfahren dürfen Überwachungsergebnisse nur insoweit als Beweismittel verwendet werden, als ihre Verwendung in einem Strafverfahren zulässig war oder wäre.
 (4) Dem Staatsanwalt und dem Beschuldigten ist zu ermöglichen, die gesamten Ergebnisse der Überwachung einzusehen und anzuhören. Soweit berechtigte Interessen Dritter dies erfordern, hat das Gericht jedoch jene Ergebnisse der Überwachung, die für das Verfahren nicht von Bedeutung sind, von der Kenntnisnahme durch den Beschuldigten auszunehmen. Dies gilt nicht, soweit während der Hauptverhandlung von diesen Ergebnissen der Überwachung Gebrauch gemacht wird.
@@ -1479,9 +1481,10 @@ nicht geboten erscheint, um den Verdächtigen von strafbaren Handlungen abzuhalt
 § 155. (Aufgehoben)
 
 ## § 156
-<!-- {"label":"§ 156","id":"NOR12030458","since":"1975-12-31"} -->
+<!-- {"label":"§ 156","id":"NOR40059280","since":"2005-03-01","amended_by":"BGBl. I Nr. 164/2004"} -->
 
-§ 156. Ist der Aufenthaltsort eines Zeugen außerhalb des Sprengels des am Sitze des Untersuchungsrichters befindlichen Bezirksgerichtes gelegen, so ist die Vernehmung in der Regel durch das Bezirksgericht zu veranlassen, in dessen Bezirk sich der Zeuge befindet. Hält jedoch der Untersuchungsrichter es zur Erlangung einer erschöpfenden Aussage oder zur Beschleunigung der Sache für notwendig, den Zeugen selbst zu vernehmen, so kann er ihn unmittelbar oder durch das Bezirksgericht, dem der Zeuge untersteht, zum persönlichen Erscheinen vorladen. Ist die Stellung des Zeugen vor den Untersuchungsrichter mit zu großen Schwierigkeiten oder mit zu großen Kosten verbunden, so kann er ihn an dessen Aufenthaltsort auch selbst vernehmen, hat jedoch, wenn dieser nicht im Sprengel des Gerichtshofes liegt, dem er angehört, den zuständigen Gerichtshof davon gleichzeitig zu benachrichtigen.
+§ 156. (1) Ist der Aufenthaltsort eines Zeugen außerhalb des Sprengels des am Sitze des Untersuchungsrichters befindlichen Bezirksgerichtes gelegen, so ist die Vernehmung in der Regel durch das Bezirksgericht zu veranlassen, in dessen Bezirk sich der Zeuge befindet. Hält jedoch der Untersuchungsrichter es zur Erlangung einer erschöpfenden Aussage oder zur Beschleunigung der Sache für notwendig, den Zeugen selbst zu vernehmen, so kann er ihn unmittelbar oder durch das Bezirksgericht, dem der Zeuge untersteht, zum persönlichen Erscheinen vorladen. Ist die Stellung des Zeugen vor den Untersuchungsrichter mit zu großen Schwierigkeiten oder mit zu großen Kosten verbunden, so kann er ihn an dessen Aufenthaltsort auch selbst vernehmen, hat jedoch, wenn dieser nicht im Sprengel des Gerichtshofes liegt, dem er angehört, den zuständigen Gerichtshof davon gleichzeitig zu benachrichtigen.
+(2) Ist der Aufenthaltsort eines Zeugen außerhalb des Sprengels des zuständigen Gerichtshofes gelegen, so ist es zulässig, dass der Untersuchungsrichter die Ladung des Zeugen durch das Bezirksgericht am Sitz jenes Gerichtshofes veranlasst, in dessen Sprengel sich der Zeuge befindet, in Wien durch das Bezirksgericht Innere Stadt Wien, und den Zeugen unter Verwendung technischer Einrichtungen zur Wort- und Bildübertragung vernimmt. § 179a Abs. 2 gilt sinngemäß.
 
 ## § 158
 <!-- {"label":"§ 158","id":"NOR12030460","since":"1975-12-31"} -->
@@ -1512,9 +1515,9 @@ nicht geboten erscheint, um den Verdächtigen von strafbaren Handlungen abzuhalt
 (3) Der Vernehmung eines noch nicht Vierzehnjährigen, eines psychisch Kranken oder geistig Behinderten ist, soweit es in dessen Interesse zweckmäßig ist, jedenfalls eine Person seines Vertrauens beizuziehen.
 
 ## § 162a
-<!-- {"label":"§ 162a","id":"NOR12040633","since":"1998-10-01","amended_by":"BGBl. I Nr. 153/1998"} -->
+<!-- {"label":"§ 162a","id":"NOR40059283","since":"2005-03-01"} -->
 
-§ 162a. (1) Ist zu besorgen, daß die Vernehmung eines Zeugen in der Hauptverhandlung aus tatsächlichen oder rechtlichen Gründen nicht möglich sein werde, so hat der Untersuchungsrichter dem Ankläger, dem Privatbeteiligten und dem Beschuldigten sowie deren Vertretern Gelegenheit zu geben, sich an der Vernehmung zu beteiligen und Fragen an den Zeugen zu stellen. Die §§ 249 und 250 Abs. 1 und 2 sind sinngemäß anzuwenden. Der Untersuchungsrichter kann die Ton- oder Bildaufnahme der Vernehmung veranlassen.
+§ 162a. (1) Ist zu besorgen, daß die Vernehmung eines Zeugen in der Hauptverhandlung aus tatsächlichen oder rechtlichen Gründen nicht möglich sein werde, so hat der Untersuchungsrichter dem Ankläger, dem Privatbeteiligten und dem Beschuldigten sowie deren Vertretern Gelegenheit zu geben, sich an der Vernehmung zu beteiligen und Fragen an den Zeugen zu stellen. Die §§ 249, 250 Abs. 1 und 2, 105 Abs. 2, 271 sowie 271a sind sinngemäß anzuwenden. Der Untersuchungsrichter kann die Ton- oder Bildaufnahme der Vernehmung veranlassen.
 (2) Im Interesse des Zeugen, besonders mit Rücksicht auf sein geringes Alter oder seinen seelischen oder gesundheitlichen Zustand, oder im Interesse der Wahrheitsfindung kann der Untersuchungsrichter die Gelegenheit zur Beteiligung derart beschränken, daß die Parteien und ihre Vertreter die Vernehmung des Zeugen, erforderlichenfalls unter Verwendung technischer Einrichtungen zur Wort- und Bildübertragung, mitverfolgen und ihr Fragerecht ausüben können, ohne bei der Befragung anwesend zu sein. Mit einer solchen Befragung kann der Untersuchungsrichter einen Sachverständigen beauftragen, insbesondere wenn der Zeuge das vierzehnte Lebensjahr noch nicht vollendet hat.
 (3) Die im § 152 Abs. 1 Z 3 erwähnten Personen hat der Untersuchungsrichter auf die im Abs. 1 beschriebene Weise und unter beschränkter Beteiligung der Parteien (Abs. 2) zu vernehmen, wenn sie durch die dem Beschuldigten zur Last gelegte strafbare Handlung in ihrer Geschlechtssphäre verletzt worden sein könnten. Im übrigen hat der Untersuchungsrichter die im § 152 Abs. 1 Z 2, 2a und 3 erwähnten Personen auf solche Weise (Abs. 1 und 2) zu vernehmen, wenn sie dies verlangen.
 (4) Vor der Vernehmung hat der Untersuchungsrichter den Zeugen über seine Rechte nach Abs. 3 und darüber zu belehren, daß in der Hauptverhandlung das Protokoll verlesen und Ton- oder Bildaufnahmen der Vernehmung vorgeführt werden können, auch wenn er sich im weiteren Verfahren der Aussage entschlagen sollte. Diese Belehrungen und darüber abgegebene Erklärungen sind in das Protokoll aufzunehmen; sie können auch vom Sachverständigen (Abs. 2) durchgeführt werden. Auf das Alter und den Zustand des Zeugen ist bei jeder Belehrung Rücksicht zu nehmen.
@@ -1750,12 +1753,6 @@ nicht geboten erscheint, um den Verdächtigen von strafbaren Handlungen abzuhalt
 (2) Die Entscheidungen nach § 16 Abs. 2 Z. 2, 4 und 5 des Strafvollzugsgesetzes stehen dem Untersuchungsrichter zu.
 (3) Im übrigen stehen alle Anordnungen und Entscheidungen hinsichtlich der Anhaltung in Untersuchungshaft dem Anstaltsleiter oder den von diesem dazu bestellten Vollzugsbediensteten zu. Vor jeder Entscheidung nach § 186 Abs. 3 erster Satz, Abs. 4 und Abs. 5 erster Satz, ist eine Äußerung des Untersuchungsrichters einzuholen. Die von den Untersuchungshäftlingen begangenen Ordnungswidrigkeiten sind dem Untersuchungsrichter mitzuteilen. Das gleiche gilt von Vorfällen, von denen eine Beeinträchtigung der Haftzwecke zu befürchten ist.
 
-## § 189
-<!-- {"label":"§ 189","id":"NOR12030491","since":"1975-12-31"} -->
-
-§ 189. Der Präsident des Gerichtshofes erster Instanz oder der von ihm dazu bestellte Richter hat in dem bei dem Gerichtshof eingerichteten Gefangenenhaus wenigstens einmal in jeder Woche unvermutet in Abwesenheit des unmittelbar aufsichtführenden Vollzugsbediensteten Nachschau zu halten und die Abstellung der auf Grund der Befragung der Untersuchungshäftlinge festgestellten Mängel zu veranlassen.
-(BGBl. Nr. 423/1974, Art. I Z. 58)
-
 ## § 190
 <!-- {"label":"§ 190","id":"NOR12039105","since":"1997-03-01","amended_by":"BGBl. Nr. 762/1996"} -->
 
@@ -1805,13 +1802,14 @@ nicht geboten erscheint, um den Verdächtigen von strafbaren Handlungen abzuhalt
 (3) Die vorläufige Bewährungshilfe endet spätestens mit der rechtskräftigen Beendigung des Strafverfahrens. Im übrigen gelten die Bestimmungen über die Bewährungshilfe dem Sinne nach.
 
 ## § 198
-<!-- {"label":"§ 198","id":"NOR12041165","since":"1999-08-18","amended_by":"BGBl. I Nr. 164/1999"} -->
+<!-- {"label":"§ 198","id":"NOR40059284","since":"2005-03-01","amended_by":"BGBl. I Nr. 164/2004"} -->
 
 **XV. Hauptstück**
 **Von der Vernehmung des Beschuldigten**
 § 198. (1) Der Beschuldigte ist in der Voruntersuchung ohne Beisein des Anklägers oder anderer hiezu gesetzlich nicht berufener Personen vom Untersuchungsrichter zu vernehmen. Diese Vernehmung muß mit Anstand und Gelassenheit vorgenommen werden. Sie findet in der Regel mündlich statt, doch kann der Untersuchungsrichter bei verwickelten Punkten auch eine schriftliche Beantwortung gestatten. Gerichtszeugen sind der Vernehmung des Beschuldigten nur dann beizuziehen, wenn es der Untersuchungsrichter für nötig erachtet oder der Beschuldigte verlangt.
 (2) Ist ein Verhafteter mit Fesseln belegt worden, so müssen ihm diese vor seiner Vernehmung abgenommen werden, sofern dies ohne Gefahr geschehen kann. Auch ist jedem Beschuldigten während seiner Vernehmung ein Sitz zu gestatten.
 (3) Ist der Beschuldigte der Gerichtssprache nicht kundig oder ist er gehörlos oder stumm, so sind die Vorschriften der §§ 163 und 164 zu beobachten.
+(4) Hält sich der Beschuldigte außerhalb des Sprengels des zuständigen Gerichtshofes auf und ist sein persönliches Erscheinen nicht erforderlich, so ist § 156 Abs. 2 sinngemäß anzuwenden.
 
 ## § 199
 <!-- {"label":"§ 199","id":"NOR12030502","since":"1975-12-31"} -->
@@ -2093,10 +2091,10 @@ so entscheidet der Gerichtshof zweiter Instanz: es werde der Anklage keine Folge
 (2) Die Entscheidungsgründe müssen jederzeit verkündet und im Protokoll ersichtlich gemacht werden.
 
 ## § 239
-<!-- {"label":"§ 239","id":"NOR12030545","since":"1975-12-31"} -->
+<!-- {"label":"§ 239","id":"NOR40059288","since":"2005-03-01","amended_by":"BGBl. I Nr. 164/2004"} -->
 
 **3. Beginn der Hauptverhandlung**
-§ 239. Die Hauptverhandlung beginnt mit dem Aufruf der Sache durch den Schriftführer. Der Angeklagte erscheint ungefesselt, jedoch, wenn er in Untersuchungshaft ist, in Begleitung einer Wache. Die zur Beweisführung etwa erforderlichen Gegenstände, die dem Angeklagten oder den Zeugen zur Anerkennung vorzulegen sind, müssen vor dem Beginn der Verhandlung in den Gerichtssaal gebracht werden.
+§ 239. Die Hauptverhandlung beginnt mit dem Aufruf der Sache. Der Angeklagte erscheint ungefesselt, jedoch, wenn er in Untersuchungshaft ist, in Begleitung einer Wache. Die zur Beweisführung etwa erforderlichen Gegenstände, die dem Angeklagten oder den Zeugen zur Anerkennung vorzulegen sind, müssen vor dem Beginn der Verhandlung in den Gerichtssaal gebracht werden.
 
 ## § 240
 <!-- {"label":"§ 240","id":"NOR12030546","since":"1988-03-01","amended_by":"BGBl. Nr. 605/1987"} -->
@@ -2195,7 +2193,7 @@ so entscheidet der Gerichtshof zweiter Instanz: es werde der Anklage keine Folge
 § 251. Sowohl der Angeklagte als auch der Ankläger können verlangen, daß sich Zeugen nach ihrer Abhörung aus dem Gerichtssaal entfernen und später wieder hereingerufen und entweder allein oder in Gegenwart anderer Zeugen nochmals vernommen werden. Der Vorsitzende kann dies auch von Amts wegen anordnen.
 
 ## § 252
-<!-- {"label":"§ 252","id":"NOR40033867","since":"2002-10-01","amended_by":"BGBl. I Nr. 134/2002"} -->
+<!-- {"label":"§ 252","id":"NOR40059290","since":"2005-03-01","amended_by":"BGBl. I Nr. 164/2004"} -->
 
 § 252. (1) Gerichtliche und sonstige amtliche Protokolle über die Vernehmung von Mitbeschuldigten und Zeugen, andere amtliche Schriftstücke, in denen Aussagen von Zeugen oder Mitbeschuldigten festgehalten worden sind, Gutachten von Sachverständigen sowie technische Aufnahmen über die Vernehmung von Mitbeschuldigten (§ 179a Abs. 2) oder Zeugen (§ 162a) dürfen bei sonstiger Nichtigkeit nur in folgenden Fällen verlesen oder vorgeführt werden:
 - 1. wenn die Vernommenen in der Zwischenzeit gestorben sind; wenn ihr Aufenthalt unbekannt oder ihr persönliches Erscheinen wegen ihres Alters, wegen Krankheit oder Gebrechlichkeit oder wegen entfernten Aufenthaltes oder aus anderen erheblichen Gründen füglich nicht bewerkstelligt werden konnte;
@@ -2203,8 +2201,9 @@ so entscheidet der Gerichtshof zweiter Instanz: es werde der Anklage keine Folge
 - 2a. wenn Zeugen die Aussage berechtigt verweigern (§ 152) und die Parteien Gelegenheit hatten, sich an einer gerichtlichen Vernehmung zu beteiligen (§§ 162a, 247);
 - 3. wenn Zeugen, ohne dazu berechtigt zu sein, oder wenn Mitschuldige die Aussage verweigern; endlich
 - 4. wenn über die Vorlesung Ankläger und Angeklagter einverstanden sind.
-(2) Augenscheins- und Befundaufnahmen, gegen den Angeklagten früher ergangene Straferkenntnisse sowie Urkunden und Schriftstücke anderer Art, die für die Sache von Bedeutung sind, müssen vorgelesen werden, wenn nicht beide Teile darauf verzichten.
-(3) Nach jeder Vorlesung ist der Angeklagte zu befragen, ob er darüber etwas zu bemerken habe.
+(2) Augenscheins- und Befundaufnahmen, gegen den Angeklagten früher ergangene Straferkenntnisse sowie Urkunden und Schriftstücke anderer Art, die für die Sache von Bedeutung sind, müssen vorgelesen werden.
+(2a) Anstelle der Vorlesung oder Vorführung (Abs. 1 und 2) kann der Vorsitzende den erheblichen Inhalt der Aktenstücke vortragen, soweit Ankläger und Angeklagter zustimmen und die Aktenstücke sowohl allen Mitgliedern des Gerichtshofs als auch den Parteien zugänglich sind.
+(3) Nach jeder Vorlesung und jedem Vortrag (Abs. 2a) ist der Angeklagte zu befragen, ob er darüber etwas zu bemerken habe. Er kann dabei auch auf andere Teile der vorgetragenen Aktenstücke eingehen und die Vorlesung dieser oder anderer Aktenstücke verlangen, die für die Sache von Bedeutung sind.
 (4) Die Bestimmungen des Abs. 1 dürfen bei sonstiger Nichtigkeit nicht umgangen werden.
 
 ## § 253
@@ -2240,9 +2239,9 @@ so entscheidet der Gerichtshof zweiter Instanz: es werde der Anklage keine Folge
 § 257. Nachdem der Vorsitzende die Verhandlung für geschlossen erklärt hat, zieht sich der Gerichtshof zur Urteilsfällung in das Beratungszimmer zurück. Der Angeklagte wird, wenn er verhaftet ist, einstweilen aus dem Sitzungssaal abgeführt.
 
 ## § 258
-<!-- {"label":"§ 258","id":"NOR12036893","since":"1994-01-01","amended_by":"BGBl. Nr. 526/1993"} -->
+<!-- {"label":"§ 258","id":"NOR40059291","since":"2005-03-01","amended_by":"BGBl. I Nr. 164/2004"} -->
 
-§ 258. (1) Das Gericht hat bei der Urteilsfällung nur auf das Rücksicht zu nehmen, was in der Hauptverhandlung vorgekommen ist. Aktenstücke können nur insoweit als Beweismittel dienen, als sie bei der Hauptverhandlung vorgelesen worden sind.
+§ 258. (1) Das Gericht hat bei der Urteilsfällung nur auf das Rücksicht zu nehmen, was in der Hauptverhandlung vorgekommen ist. Aktenstücke können nur insoweit als Beweismittel dienen, als sie bei der Hauptverhandlung vorgelesen oder vom Vorsitzenden vorgetragen (§ 252 Abs. 2a) worden sind.
 (2) Das Gericht hat die Beweismittel auf ihre Glaubwürdigkeit und Beweiskraft sowohl einzeln als auch in ihrem inneren Zusammenhange sorgfältig und gewissenhaft zu prüfen. Über die Frage, ob eine Tatsache als erwiesen anzunehmen sei, entscheiden die Richter nicht nach gesetzlichen Beweisregeln, sondern nur nach ihrer freien, aus der gewissenhaften Prüfung aller für und wider vorgebrachten Beweismittel gewonnenen Überzeugung.
 (3) Bei der Beurteilung der Aussage eines Zeugen, dem nach § 166a gestattet worden ist, bestimmte Fragen nicht zu beantworten, ist insbesondere zu prüfen, ob dem Gericht und den Parteien ausreichend Gelegenheit geboten war, sich mit der Glaubwürdigkeit des Zeugen und der Beweiskraft seiner Aussage auseinanderzusetzen.
 
@@ -2337,9 +2336,9 @@ und zwar diese drei Punkte bei sonstiger Nichtigkeit; außerdem ist noch beizuf�
 § 269. Hat sich der Angeklagte zur Urteilsverkündung nicht eingefunden, so kann der Vorsitzende ihn zu diesem Zwecke vorführen lassen oder anordnen, daß ihm das Urteil entweder durch einen hiezu abgeordneten Richter mündlich eröffnet oder in Abschrift zugestellt werde.
 
 ## § 270
-<!-- {"label":"§ 270","id":"NOR12036895","since":"1994-01-01","amended_by":"BGBl. Nr. 526/1993"} -->
+<!-- {"label":"§ 270","id":"NOR40059292","since":"2005-03-01","amended_by":"BGBl. I Nr. 164/2004"} -->
 
-§ 270. (1) Jedes Urteil muß binnen vier Wochen vom Tage der Verkündung schriftlich ausgefertigt und vom Vorsitzenden sowie vom Schriftführer unterschrieben werden.
+§ 270. (1) Jedes Urteil muß binnen vier Wochen vom Tage der Verkündung schriftlich ausgefertigt und vom Vorsitzenden unterschrieben werden.
 (2) Die Urteilsausfertigung muß enthalten:
 - 1. die Bezeichnung des Gerichtes und die Namen der anwesenden Mitglieder des Gerichtshofes sowie den des Staatsanwaltes (Privatanklägers) und des Privatbeteiligten;
 - 2. den Vor- und den Familiennamen sowie alle früher geführten Namen, Tag und Ort der Geburt, die Staatsangehörigkeit und den Beruf des Angeklagten sowie den Namen des Verteidigers;
@@ -2349,15 +2348,31 @@ und zwar diese drei Punkte bei sonstiger Nichtigkeit; außerdem ist noch beizuf�
 (3) Schreib- und Rechenfehler, ferner solche Formgebrechen und Auslassungen, die nicht die im § 260 Abs. 1 Z. 1 bis 3 und Abs. 2 erwähnten Punkte betreffen, hat der Vorsitzende jederzeit, allenfalls nach Anhörung der Parteien, zu berichtigen. Die Zurückweisung eines auf eine solche Berichtigung abzielenden Antrages sowie die vorgenommene Berichtigung können von jedem zur Ergreifung der Nichtigkeitsbeschwerde Berechtigten oder sonst Beteiligten mit der binnen vierzehn Tagen einzubringenden Beschwerde an den Gerichtshof zweiter Instanz angefochten werden. Ist außer über die Beschwerde noch über eine von wem immer ergriffene Nichtigkeitsbeschwerde zu entscheiden, so entscheidet der Oberste Gerichtshof auch über die Beschwerde. Die beschlossene Verbesserung ist am Rande des Urteils beizusetzen und muß allen Ausfertigungen beigefügt werden.
 
 ## § 271
-<!-- {"label":"§ 271","id":"NOR12039424","since":"1998-01-01","amended_by":"BGBl. I Nr. 105/1997"} -->
+<!-- {"label":"§ 271","id":"NOR40059293","since":"2005-03-01","amended_by":"BGBl. I Nr. 164/2004"} -->
 
 **9. Protokollführung**
-§ 271. (1) Über die Hauptverhandlung ist bei sonstiger Nichtigkeit ein vom Vorsitzenden und vom Schriftführer zu unterschreibendes Protokoll aufzunehmen. Es soll die Namen der anwesenden Mitglieder des Gerichtshofes, der Parteien und ihrer Vertreter enthalten, alle wesentlichen Förmlichkeiten des Verfahrens beurkunden, insbesondere anführen, welche Zeugen und Sachverständigen vernommen und welche Aktenstücke vorgelesen wurden, ob die Zeugen und Sachverständigen beeidigt wurden und aus welchen Gründen die Beeidigung erfolgte, endlich alle Anträge der Parteien und die vom Vorsitzenden oder vom Gerichte darüber getroffenen Entscheidungen vermerken. Den Parteien steht es frei, die Feststellung einzelner Punkte im Protokoll zur Wahrung ihrer Rechte zu verlangen.
-(2) Der Vorsitzende hat, wo es auf Feststellung der wörtlichen Fassung ankommt, auf Verlangen einer Partei sofort die Verlesung einzelner Stellen anzuordnen.
-(3) Der Antworten des Angeklagten und der Aussagen der Zeugen oder Sachverständigen geschieht nur dann eine Erwähnung, wenn sie Abweichungen, Veränderungen oder Zusätze der in den Akten niedergelegten Angaben enthalten oder wenn die Zeugen oder Sachverständigen in der öffentlichen Sitzung das erstemal vernommen werden.
-(4) Wenn der Vorsitzende oder der Gerichtshof es angemessen findet, kann er die stenographische Aufzeichnung aller Aussagen und Vorträge anordnen; auf rechtzeitiges Verlangen einer Partei und gegen vorläufigen Erlag der Kosten ist sie stets zu verfügen. Die stenographischen Aufzeichnungen sind jedoch binnen achtundvierzig Stunden in gewöhnliche Schrift zu übertragen, dem Vorsitzenden oder einem von ihm hiemit betrauten Richter zur Prüfung vorzulegen und dem Protokoll beizuschließen.
-(5) Wenn der Vorsitzende es für zweckmäßig erachtet, kann die Protokollführung nach Maßgabe der den Gerichten zur Verfügung stehenden technischen Einrichtungen auch durch die Verwendung eines Tonaufnahmegerätes unterstützt werden. In diesem Fall ist möglichst der gesamte Verlauf der Hauptverhandlung mit dem Gerät unmittelbar aufzunehmen. Dies ist allen Beteiligten vorher bekanntzumachen.
-(6) Die Parteien und, sofern sie ein besonderes rechtliches Interesse daran glaubhaft machen, andere Beteiligte sind berechtigt, in das abgeschlossene Protokoll und dessen Beilagen Einsicht zu nehmen und hievon Abschriften oder Ablichtungen herzustellen. Ist der Verlauf der Hauptverhandlung mit einem Tonaufnahmegerät aufgenommen worden, so steht ihnen das Recht zu, die Wiedergabe der Aufnahme zu verlangen. Zu übertragen ist eine solche Aufnahme nur, soweit der Vorsitzende es für zweckmäßig erachtet oder soweit eine Partei oder ein sonstiger Beteiligter ein besonderes rechtliches Interesse daran glaubhaft macht. Die Tonaufnahme einer Hauptverhandlung kann, wenn der Vorsitzende nicht aus besonderen Gründen etwas anderes verfügt, nach Ablauf von zwei Monaten ab Rechtskraft der Entscheidung gelöscht werden.
+§ 271. (1) Über die Hauptverhandlung ist bei sonstiger Nichtigkeit ein Protokoll aufzunehmen, das vom Vorsitzenden und – soweit nicht nach § 23 Abs. 2 vorgegangen wird – vom Schriftführer zu unterschreiben ist und insbesondere zu enthalten hat:
+- 1. die Bezeichnung des Gerichts sowie Ort, Beginn und Ende der Hauptverhandlung,
+- 2. die Namen der Mitglieder des Gerichtshofs, der Parteien und ihrer Vertreter und, wenn ein Schriftführer beigezogen wurde, dessen Namen,
+- 3. die Namen der beigezogenen Dolmetscher, der vernommenen Zeugen und Sachverständigen samt Angabe, ob und aus welchen Gründen sie beeidigt wurden,
+- 4. alle wesentlichen Förmlichkeiten des Verfahrens,
+- 5. die Bezeichnung der verlesenen und vorgetragenen Schriftstücke (§ 252 Abs. 2a und 3),
+- 6. alle Anträge der Parteien und die darüber getroffenen Entscheidungen,
+- 7. den Spruch des Urteils mit den in § 260 Abs. 1 Z 1 bis 3 bezeichneten Angaben.
+Den Parteien steht es frei, die Feststellung einzelner Punkte im Protokoll zur Wahrung ihrer Rechte zu verlangen.
+(2) Dem Schriftführer kann bei entsprechender Eignung die selbstständige Abfassung der Verhandlungsmitschrift und deren Übertragung überlassen werden, ansonsten nach Abs. 4 zweiter Satz vorzugehen ist. Der Schriftführer darf sich zur Unterstützung eines technischen Hilfsmittels bedienen.
+(3) Die Antworten des Angeklagten (§ 245) und die Aussagen von Zeugen und Sachverständigen sind ihrem wesentlichen Inhalt nach zusammengefasst in das Protokoll aufzunehmen, soweit nicht deren wörtliche Wiedergabe für die Urteilsfällung erforderlich erscheint. Werden Zeugen oder Sachverständige in der Hauptverhandlung nicht das erste Mal vernommen, so sind nur Abweichungen, Veränderungen oder Zusätze der bereits in den Akten enthaltenen Angaben in das Protokoll aufzunehmen.
+(4) Hat der Vorsitzende von der Beiziehung eines Schriftführers abgesehen (§ 23 Abs. 2), so sind die Angaben nach Abs. 1 Z 1 bis 3 in Vollschrift festzuhalten. Im Übrigen sind die Angaben über Verlauf und Inhalt der Hauptverhandlung nach Abs. 1 Z 4 bis 7 und Abs. 3 vom Vorsitzenden oder einem von ihm beauftragten richterlichen Mitglied des Gerichtshofs für die Anwesenden hörbar zu diktieren. Das Diktat ist unter Verwendung eines technischen Hilfsmittels aufzunehmen oder sofort zu übertragen.
+(5) Sachverständige haben auf Anordnung des Vorsitzenden Befund und Gutachten sowie deren Ergänzungen selbst auf die im Abs. 4 beschriebene Art zu diktieren.
+(6) Der Inhalt der Aufnahme oder der Mitschrift ist auf Verlangen einer Partei wiederzugeben. Tonaufnahme und Verhandlungsmitschrift sind unverzüglich in Vollschrift zu übertragen. Diese Übertragung sowie die bereits in Vollschrift aufgenommenen Angaben bilden das Verhandlungsprotokoll, das vom Vorsitzenden sowie, soweit ein solcher beigezogen wurde, vom Schriftführer zu unterschreiben ist. Eine Ausfertigung des Protokolls ist den Parteien, soweit sie nicht darauf verzichtet haben, ehestmöglich, spätestens aber zugleich mit der Urteilsausfertigung zuzustellen.
+(7) Für die Berichtigung von Schreib- und Rechenfehlern im Verhandlungsprotokoll gilt § 270 Abs. 3 erster Satz sinngemäß. Im Übrigen hat der Vorsitzende das Protokoll von Amts wegen oder auf Antrag einer zur Ergreifung von Berufung oder Nichtigkeitsbeschwerde berechtigten Partei nach Vornahme der erforderlichen Erhebungen durch Beschluss zu ergänzen oder zu berichtigen, soweit erhebliche Umstände oder Vorgänge im Protokoll der Hauptverhandlung zu Unrecht nicht erwähnt oder unrichtig wiedergegeben wurden. Der Antrag ist spätestens mit Ablauf der für die Ausführung einer gegen das Urteil angemeldeten Nichtigkeitsbeschwerde oder Berufung offen stehenden Frist einzubringen, ansonsten als unzulässig zurückzuweisen. Den Parteien ist Gelegenheit zur Stellungnahme zur in Aussicht genommenen oder begehrten Berichtigung oder Ergänzung und zu den Ergebnissen der gepflogenen Erhebungen binnen festzusetzender angemessener Frist einzuräumen. § 270 Abs. 3 zweiter bis vierter Satz gilt sinngemäß. Wird eine Ergänzung oder Berichtigung des Verhandlungsprotokolls nach Zustellung der Abschrift des Urteils an den Beschwerdeführer vorgenommen, so löst erst die neuerliche Zustellung die Fristen zur Ausführung angemeldeter Rechtsmittel (§§ 285 und 294) aus.
+
+## § 271a
+<!-- {"label":"§ 271a","id":"NOR40059294","since":"2005-03-01","amended_by":"BGBl. I Nr. 164/2004"} -->
+
+§ 271a. (1) Wenn der Vorsitzende es für zweckmäßig erachtet, kann die Protokollführung nach Maßgabe der den Gerichten zur Verfügung stehenden Ausstattung durch die Verwendung technischer Einrichtungen zur Wort- oder Bildaufnahme unterstützt werden. In diesem Fall ist der gesamte Verlauf der Hauptverhandlung unmittelbar aufzunehmen und dies allen Beteiligten zuvor bekannt zu machen. Abgesehen von den in § 271 Abs. 1 Z 1 bis 3 erwähnten Angaben kann der Vorsitzende Verhandlungsmitschrift oder Diktat auf die Anordnung beschränken, welche Teile der Aufnahme in Schriftform zu übertragen sind.
+(2) Den Parteien steht das Recht zu, die Wiedergabe der Aufnahme oder ihre Übersendung auf einem elektronischen Datenträger in einem allgemein gebräuchlichen Dateiformat zu verlangen. Zu übertragen ist eine solche Aufnahme nur, wenn es der Vorsitzende für zweckmäßig erachtet oder eine Partei oder ein sonstiger Beteiligter ein besonderes rechtliches Interesse daran glaubhaft macht und die vom Vorsitzenden zu bestimmenden Kosten der Übertragung übernimmt. Die Aufnahme ist als Beilage zum Akt zu nehmen.
+(3) Wurde der gesamte Verlauf der Hauptverhandlung nach Abs. 1 aufgenommen und verzichten die Parteien auf ein Rechtsmittel oder melden sie innerhalb der hiefür offen stehenden Frist kein Rechtsmittel an, so kann das Verhandlungsprotokoll durch einen vom Vorsitzenden zu unterschreibenden Vermerk ersetzt werden, der lediglich die in § 271 Abs. 1 Z 1 bis 3 angeführten Angaben enthält. Sofern sie ein rechtliches Interesse glaubhaft machen, können die Parteien binnen vierzehn Tagen nach Verkündung des Urteils die Herstellung des Protokolls und die Zustellung einer Ausfertigung verlangen.
 
 ## § 272
 <!-- {"label":"§ 272","id":"NOR12030582","since":"1975-12-31"} -->
@@ -2386,9 +2401,9 @@ und zwar diese drei Punkte bei sonstiger Nichtigkeit; außerdem ist noch beizuf�
 § 276. Eine Vertagung der Hauptverhandlung kann nach Ermessen des Gerichtes auch dann beschlossen werden, wenn der Gerichtshof aus irgendeinem Anlasse vorläufig noch neue Erhebungen oder Untersuchungshandlungen oder die Herbeischaffung neuer Beweismittel anzuordnen findet oder wenn sich wegen äußerer Hindernisse eine zeitweilige Aufschiebung der Verhandlung als notwendig oder zweckmäßig darstellt.
 
 ## § 276a
-<!-- {"label":"§ 276a","id":"NOR12036896","since":"1994-01-01","amended_by":"BGBl. Nr. 526/1993"} -->
+<!-- {"label":"§ 276a","id":"NOR40059295","since":"2005-03-01","amended_by":"BGBl. I Nr. 164/2004"} -->
 
-§ 276a. Ist die Verhandlung, nachdem sie begonnen hatte, vertagt worden (§§ 274 bis 276), so kann der Vorsitzende in der späteren Verhandlung die wesentlichen Ergebnisse der früheren nach dem Protokoll und den sonst zu berücksichtigenden Akten mündlich vortragen und die Fortsetzung der Verhandlung daran anknüpfen. Die Verhandlung ist jedoch zu wiederholen, wenn sich die Zusammensetzung des Gerichtes geändert hat oder seit der Vertagung mehr als zwei Monate verstrichen sind oder wenn es eine der Parteien nach dem Vortrage des Vorsitzenden und vor der Fortsetzung der Verhandlung begehrt, es sei denn, daß das Begehren offenbar mutwillig oder nur zur Verzögerung der Sache gestellt wird.
+§ 276a. Ist die Verhandlung, nachdem sie begonnen hatte, vertagt worden (§§ 274 bis 276), so kann der Vorsitzende in der späteren Verhandlung die wesentlichen Ergebnisse der früheren nach dem Protokoll und den sonst zu berücksichtigenden Akten mündlich vortragen und die Fortsetzung der Verhandlung daran anknüpfen. Die Verhandlung ist jedoch zu wiederholen, wenn sich die Zusammensetzung des Gerichtes geändert hat oder seit der Vertagung mehr als zwei Monate verstrichen sind, es sei denn, dass beide Teile auf die Wiederholung wegen Überschreitung der Frist von zwei Monaten verzichten.
 
 ## § 277
 <!-- {"label":"§ 277","id":"NOR12030588","since":"1975-12-31"} -->
@@ -2917,15 +2932,15 @@ Die Geschworenen haben sich bei ihrer Abstimmung ständig ihre beschworene Pflic
 (2) Anschließend belehrt der Vorsitzende den Angeklagten über die ihm zustehenden Rechtsmittel.
 
 ## § 342
-<!-- {"label":"§ 342","id":"NOR12036976","since":"1994-01-01","amended_by":"BGBl. Nr. 526/1993"} -->
+<!-- {"label":"§ 342","id":"NOR40059297","since":"2005-03-01","amended_by":"BGBl. I Nr. 164/2004"} -->
 
 **12. Ausfertigung des Urteiles, Protokollführung**
-§ 342. Das Urteil ist in der im § 270 vorgeschriebenen Weise auszufertigen. In der Ausfertigung sind auch die Namen der Geschworenen anzuführen, die der Ersatzgeschworenen jedoch nur dann, wenn diese vor Schluß der Verhandlung an die Stelle eines verhinderten Geschworenen getreten sind. Die Ausfertigung muß auch die an die Geschworenen gestellten Fragen und ihre Beantwortung enthalten. Auf die im § 331 Abs. 3 bezeichnete Niederschrift darf im Urteile kein Bezug genommen werden.
+§ 342. Das Urteil ist in der im § 270 Abs. 1 bis 3 vorgeschriebenen Weise auszufertigen. In der Ausfertigung sind auch die Namen der Geschworenen anzuführen, die der Ersatzgeschworenen jedoch nur dann, wenn diese vor Schluß der Verhandlung an die Stelle eines verhinderten Geschworenen getreten sind. Die Ausfertigung muß auch die an die Geschworenen gestellten Fragen und ihre Beantwortung enthalten. Auf die im § 331 Abs. 3 bezeichnete Niederschrift darf im Urteile kein Bezug genommen werden.
 
 ## § 343
-<!-- {"label":"§ 343","id":"NOR12036977","since":"1994-01-01","amended_by":"BGBl. Nr. 526/1993"} -->
+<!-- {"label":"§ 343","id":"NOR40059298","since":"2005-03-01","amended_by":"BGBl. I Nr. 164/2004"} -->
 
-§ 343. (1) Für die Führung des Protokolls über die Hauptverhandlung sowie über die Beratungen und Abstimmungen des Gerichtshofes oder des Geschworenengerichtes während und am Schlusse der Hauptverhandlung gelten die Vorschriften der §§ 271, 272 und 305 Abs. 3.
+§ 343. (1) Für die Führung des Protokolls über die Hauptverhandlung sowie über die Beratungen und Abstimmungen des Gerichtshofes oder des Geschworenengerichtes während und am Schlusse der Hauptverhandlung gelten die Vorschriften der §§ 271, 271a, 272 und 305 Abs. 3 mit der Maßgabe, dass stets ein Schriftführer beizuziehen ist.
 (2) Das Hauptverhandlungsprotokoll muß auch die Namen der Geschworenen einschließlich der Ersatzgeschworenen enthalten. Ist infolge Verhinderung eines Geschworenen ein Ersatzgeschworener an dessen Stelle getreten, so ist das im Hauptverhandlungsprotokoll zu beurkunden.
 
 ## § 344
@@ -3461,10 +3476,10 @@ ein Gesetz verletzt oder unrichtig angewendet worden ist;
 (BGBl. Nr. 423/1974, Art. I Z. 114)
 
 ## § 408
-<!-- {"label":"§ 408","id":"NOR40059304","since":"2005-01-01","amended_by":"BGBl. I Nr. 136/2004"} -->
+<!-- {"label":"§ 408","id":"NOR40059305","since":"2005-03-01","amended_by":"BGBl. I Nr. 164/2004"} -->
 
 § 408. (1) Ist der Verfall oder die Einziehung von Vermögenswerten oder Gegenständen ausgesprochen und befinden sich diese nicht bereits in gerichtlicher Verwahrung, so ist der Verurteilte oder sonst Betroffene (§ 444) vom Strafgericht schriftlich aufzufordern, sie binnen vierzehn Tagen zu erlegen oder dem Gericht die Verfügungsmacht zu übertragen, widrigenfalls zwangsweise vorgegangen werden würde. Kommt der Verfügungsberechtigte dieser Aufforderung nicht nach, so ist die Einbringungsstelle um die Einleitung der Exekution zu ersuchen.
-(2) Ein verfallener oder eingezogener Gegenstand, dessen Wert 3 000 Euro übersteigt, ist der Finanzlandesdirektion zur Verfügung zu stellen, in deren Sprengel das Gericht seinen Sitz hat. Im übrigen sind verfallene oder eingezogene Gegenstände, die in wissenschaftlicher oder geschichtlicher Beziehung oder für eine Lehr-, Versuchs-, Forschungs- oder sonstige Fachtätigkeit von Interesse sind, den hiefür in Österreich bestehenden staatlichen Einrichtungen und Sammlungen zur Verfügung zu stellen, Gegenstände, die zur Deckung des Sachaufwandes der Justiz unmittelbar herangezogen werden können, hiezu zu verwenden, andere Gegenstände aber auf die im § 377 angeordnete Weise zu veräußern. Gegenstände, die danach weder verwendet noch verwertet werden können, sind zu vernichten.
+(2) Ein verfallener oder eingezogener Gegenstand, der in wissenschaftlicher oder geschichtlicher Beziehung oder für eine Lehr-, Versuchs-, Forschungs- oder sonstige Fachtätigkeit von Interesse ist, ist den hiefür in Österreich bestehenden staatlichen Einrichtungen und Sammlungen zur Verfügung zu stellen. Im Übrigen sind Gegenstände, die zur Deckung des Sachaufwandes der Justiz unmittelbar herangezogen werden können, hiezu zu verwenden, andere Gegenstände aber auf die im § 377 angeordnete Weise zu veräußern. Gegenstände, die danach weder verwendet noch verwertet werden können, sind zu vernichten.
 
 ## § 409
 <!-- {"label":"§ 409","id":"NOR12039125","since":"1997-03-01","amended_by":"BGBl. Nr. 762/1996"} -->
@@ -3772,10 +3787,10 @@ ein Gesetz verletzt oder unrichtig angewendet worden ist;
 § 457. Die Verhandlung beginnt mit dem Vortrag der Anklage und der allfälligen Gegenäußerung des Verteidigers oder, wenn der Beschuldigte keinen Verteidiger hat, des Beschuldigten (§ 244). Hierauf wird der Beschuldigte oder sein Machthaber darüber vernommen, und die Beweise werden vorgeführt. Sodann werden der Ankläger und der Privatbeteiligte mit ihren Anträgen und der Beschuldigte und sein Verteidiger mit ihrer Antwort gehört. Der Ankläger kann sich darauf beschränken, im allgemeinen den Antrag auf Anwendung des Gesetzes zu stellen.
 
 ## § 458
-<!-- {"label":"§ 458","id":"NOR12036918","since":"1994-01-01","amended_by":"BGBl. Nr. 526/1993"} -->
+<!-- {"label":"§ 458","id":"NOR40059307","since":"2005-03-01","amended_by":"BGBl. I Nr. 164/2004"} -->
 
 § 458. (1) Nach Schluß der Verhandlung wird das Urteil gefällt, samt den wesentlichen Gründen vom Richter verkündet und bei sonstiger Nichtigkeit dem Protokoll einverleibt oder beigelegt.
-(2) Wird jedoch der Beschuldigte freigesprochen oder nach einem umfassenden und durch die übrigen Ergebnisse der Verhandlung unterstützten Geständnis verurteilt oder wird die aus mehreren Punkten bestehende Anklage teils auf die eine, teils auf die andere Art erledigt und verzichten in allen diesen Fällen die Parteien auf alle Rechtsmittel oder melden sie innerhalb der hiefür offenstehenden Frist kein Rechtsmittel an, so kann das Protokoll über die Hauptverhandlung (§ 271) durch einen vom Richter und vom Schriftführer zu unterschreibenden Vermerk ersetzt werden, der lediglich die Namen der Parteien, ihrer Vertreter und der vernommenen Zeugen und Sachverständigen enthält. Der öffentliche Ankläger und, sofern sie ein rechtliches Interesse glaubhaft machen, der Privatankläger, der Privatbeteiligte und der Beschuldigte können binnen vierzehn Tagen nach Verkündung des Urteils die Herstellung des Protokolls und die Zustellung einer Abschrift verlangen.
+(2) Verzichten die Parteien auf ein Rechtsmittel oder melden sie innerhalb der hiefür offen stehenden Frist kein Rechtsmittel an, so kann das Verhandlungsprotokoll durch einen vom Vorsitzenden zu unterschreibenden Vermerk ersetzt werden, der lediglich die in § 271 Abs. 1 Z 1 bis 3 angeführten Angaben enthält. § 271a Abs. 3 letzter Satz ist anzuwenden.
 (3) Unter den im Abs. 2 erster Satz bezeichneten Voraussetzungen kann das Urteil in gekürzter Form ausgefertigt werden, es sei denn, daß die Unterbringung in einer Anstalt für entwöhnungsbedürftige Rechtsbrecher angeordnet wird. Die gekürzte Urteilsausfertigung hat zu enthalten:
 - 1. die im § 270 Abs. 2 erwähnten Angaben mit Ausnahme der Entscheidungsgründe;
 - 2. im Falle einer Verurteilung die für die Strafbemessung maßgebenden Umstände in Schlagworten;
