@@ -12,6 +12,21 @@ language_status: "official"
 
 # Kinder- und Jugendlichen-Beschäftigungsgesetz 1987
 
+## § 2
+<!-- {"label":"§ 2","id":"NOR40044558","since":"2003-07-01","amended_by":"BGBl. I Nr. 79/2003"} -->
+
+**Begriffsbestimmungen**
+§ 2. (1) Kinder im Sinne dieses Bundesgesetzes sind Minderjährige
+- 1. bis zur Vollendung des 15. Lebensjahres oder
+- 2. bis zur späteren Beendigung der Schulpflicht.
+(1a) Für Minderjährige (Abs. 1 Z 1), die die Schulpflicht vollendet haben und
+- 1. in einem Lehrverhältnis oder
+- 2. im Rahmen eines Ferialpraktikums (§ 20 Abs. 4 des Schulunterrichtsgesetzes, BGBl. Nr. 472/1986) oder
+- 3. im Rahmen eines Pflichtpraktikums nach dem Schulorganisationsgesetz, BGBl. Nr. 242/1962 oder
+- 4. im Rahmen eines Ausbildungsverhältnisses gemäß § 8b Abs. 2 Berufsausbildungsgesetz, BGBl. Nr. 142/1969,
+beschäftigt werden, gelten die Bestimmungen der Abschnitte 3 bis 5 für Jugendliche.
+(2) Als eigene Kinder im Sinne dieses Bundesgesetzes gelten Kinder (Abs. 1), die mit jenem, der sie beschäftigt, im gemeinsamen Haushalt leben und mit ihm bis zum dritten Grad verwandt oder verschwägert sind oder zu ihm im Verhältnis von Stiefkindern oder Wahlkindern stehen. Alle übrigen Kinder gelten als fremde Kinder.
+
 ## § 3
 <!-- {"label":"§ 3","id":"NOR12113234","since":"1997-07-01","amended_by":"BGBl. I Nr. 79/1997"} -->
 
@@ -176,6 +191,24 @@ Die Verwendung von Kindern in Varietes, Kabaretts, Bars, Sexshops, Tanzlokalen, 
 - 2. den Jugendlichen eine ununterbrochene Ruhezeit von mindestens zwölf Stunden zu gewähren.
 (2) Diese Ruhezeit ist innerhalb von 24 Stunden nach Arbeitsbeginn zu gewähren. Für die Beschäftigung von Jugendlichen (Abs. 1 Z 2) im Gastgewerbe ist Satz 1 nicht anzuwenden.
 
+## § 17
+<!-- {"label":"§ 17","id":"NOR40044560","since":"2003-07-01","amended_by":"BGBl. I Nr. 79/2003"} -->
+
+**Nachtruhe**
+§ 17. (1) Jugendliche dürfen in der Nachtzeit von 20 bis sechs Uhr nicht beschäftigt werden.
+(2) Im Gastgewerbe dürfen Jugendliche über 16 Jahre bis 23 Uhr beschäftigt werden.
+(3) In mehrschichtigen Betrieben dürfen Jugendliche über 16 Jahre im wöchentlichen Wechsel bis 22 Uhr beschäftigt werden.
+(3a) In mehrschichtigen Betrieben dürfen Jugendliche ab 5 Uhr beschäftigt werden, wenn bei einem späteren Arbeitsbeginn keine zumutbare Möglichkeit zur Erreichung des Betriebes gegeben ist. Dies gilt nicht für Personen unter 15 Jahren (§ 2 Abs. 1a).
+(4) Bei Musikaufführungen, Theatervorstellungen, sonstigen Aufführungen und bei Foto-, Film-, Fernseh- und Tonaufnahmen dürfen Jugendliche bis 23 Uhr beschäftigt werden.
+(5) In Backwaren-Erzeugungsbetrieben, die nicht unter das Bäckereiarbeiter/innengesetz 1996 fallen, dürfen Lehrlinge im Lehrberuf „Bäcker“, die das 15. Lebensjahr vollendet haben, ab 4 Uhr mit Arbeiten, die der Berufsausbildung dienen, beschäftigt werden.
+(6) Jugendliche, die im gehobenen Dienst für Gesundheits- und Krankenpflege nach dem Gesundheits- und Krankenpflegegesetz, BGBl. I Nr. 108/1997, ausgebildet werden, dürfen im letzten Jahr ihrer Ausbildung, soweit dies für die Erreichung des Ausbildungszweckes erforderlich ist, unter folgenden Voraussetzungen während der Nachtzeit beschäftigt werden (Nachtdienst):
+- 1. die Höchstzahl der Nachtdienste darf im Ausbildungsjahr nicht mehr als 30 betragen;
+- 2. die Höchstzahl der Nachtdienste darf pro Monat nicht mehr als fünf betragen;
+- 3. die Leistung aufeinanderfolgender Nachtdienste ist nicht zulässig;
+- 4. Nachtdienst darf nur unter Aufsicht einer diplomierten Gesundheits- und Krankenschwester oder eines diplomierten Gesundheits- und Krankenpflegers geleistet werden;
+- 5. nach dem Nachtdienst ist eine Ruhezeit von mindestens zwölf Stunden zu gewähren.
+(7) Soweit die Abs. 2 und 3a bis 6 eine Beschäftigung zwischen 22 und 6 Uhr zulassen, dürfen Jugendliche in dieser Zeit regelmäßig nur beschäftigt werden, wenn vor Aufnahme dieser Arbeiten und danach in jährlichen Abständen eine Jugendlichenuntersuchung gemäß § 132a ASVG oder eine dieser Untersuchung vergleichbare ärztliche Untersuchung, vorzugsweise durch Ärzte mit arbeitsmedizinischer Ausbildung, durchgeführt wurde.
+
 ## § 18
 <!-- {"label":"§ 18","id":"NOR12103108","since":"1992-05-01","amended_by":"BGBl. Nr. 175/1992"} -->
 
@@ -191,6 +224,22 @@ Die Verwendung von Kindern in Varietes, Kabaretts, Bars, Sexshops, Tanzlokalen, 
 
 **Sonderregelung für den 8.Dezember**
 §18a. Die Beschäftigung von Jugendlichen am 8.Dezember in Verkaufsstellen gemäß §1 Abs.1 und 3 des Öffnungszeitengesetzes, BGBl. Nr.50/1992, kann durch Kollektivvertrag zugelassen werden, wenn der 8.Dezember auf einen Werktag fällt. Der Jugendliche hat das Recht, die Beschäftigung am 8.Dezember auch ohne Angabe von Gründen abzulehnen. Kein Jugendlicher darf wegen der Weigerung, am 8.Dezember der Beschäftigung nachzugehen, benachteiligt werden.
+
+## § 19
+<!-- {"label":"§ 19","id":"NOR40044561","since":"2003-07-01","amended_by":"BGBl. I Nr. 79/2003"} -->
+
+**Wochenfreizeit**
+§ 19. (1) Den Jugendlichen ist wöchentlich eine ununterbrochene Freizeit von zwei Kalendertagen zu gewähren. Diese Wochenfreizeit hat den Sonntag zu umfassen, soweit an diesem Sonntag nicht die Beschäftigung gemäß § 18 zulässig ist, und – mit Ausnahme von Tätigkeiten gemäß § 18 Abs. 2 – spätestens um 13 Uhr am Samstag, für Jugendliche, die mit unbedingt notwendigen Abschlußarbeiten gemäß § 12 Abs. 2 beschäftigt sind, spätestens um 15 Uhr am Samstag zu beginnen.
+(1a) Wenn dies aus organisatorischen Gründen notwendig oder im Interesse der Jugendlichen gelegen ist, müssen die beiden Kalendertage der Wochenfreizeit nicht aufeinanderfolgen. Soweit der Kollektivvertrag nicht anderes bestimmt, muß jener Teil der Wochenfreizeit, in den der Sonntag fällt, mindestens 43 Stunden betragen. Die Teilung von Wochenfreizeiten gemäß Abs. 3 ist unzulässig.
+(2) Werden Jugendliche – abgesehen von den Fällen des Abs. 1a – am Samstag beschäftigt, so dürfen diese Jugendlichen am Montag in der darauffolgenden Kalenderwoche nicht beschäftigt werden. Ist der Montag Berufsschultag, dürfen Jugendliche an einem anderen Arbeitstag (Dienstag bis Freitag) der auf die Samstagsarbeit folgenden Kalenderwoche nicht beschäftigt werden. Jugendliche, die in der auf die Samstagsarbeit folgenden Woche zur Gänze die Berufsschule besuchen, dürfen in der Kalenderwoche vor oder nach dem Ende des Berufsschulbesuchs an einem anderen Arbeitstag (Montag bis Freitag) dieser Kalenderwoche nicht beschäftigt werden.
+(3) Jugendliche, die am Samstag und gemäß § 18 Abs. 2 unmittelbar darauf auch am Sonntag beschäftigt werden, haben Anspruch auf eine ununterbrochene Freizeit in der der Sonntagsarbeit folgenden Woche von zwei zusammenhängenden Kalendertagen. Jugendliche, die gemäß § 18 Abs. 2 nur am Sonntag beschäftigt werden, haben Anspruch auf eine ununterbrochene Freizeit in der der Sonntagsarbeit folgenden Woche von 43 Stunden.
+(4) Jugendliche im Gastgewerbe haben Anspruch auf eine ununterbrochene wöchentliche Freizeit von zwei zusammenhängenden Kalendertagen. Dies gilt nicht, wenn eine Wochenfreizeit von mindestens 43 Stunden, in die der Sonntag fällt, eingehalten wird und in die folgende Arbeitswoche ein betrieblicher Sperrtag fällt, an dem der Jugendliche nicht beschäftigt wird.
+(5) Für Jugendliche, die in den Lehrberufen Bäcker, Konditor, Fleischer oder Molkereifachmann ausgebildet und überwiegend mit der Be- oder Verarbeitung von frischen Lebensmitteln beschäftigt werden, kann der Kollektivvertrag eine Verkürzung der Wochenfreizeit gemäß Abs. 1 und 2 zulassen, wenn durch andere Maßnahmen die Erholungsbedürfnisse der Jugendlichen sichergestellt sind. Dabei darf in den einzelnen Wochen die zusammenhängende Ruhezeit 43 Stunden nicht unterschreiten. Abs. 1 zweiter Satz ist anzuwenden.
+(6) Kommt ein Kollektivvertrag gemäß Abs. 5 für Jugendliche zur Anwendung, die in Betrieben ausgebildet werden, in denen auch Tätigkeiten des Gastgewerbes im Sinne des § 94 Z 27 der Gewerbeordnung 1994, BGBl. Nr. 194, ausgeübt werden, ist zu vereinbaren, ob für den jeweiligen Jugendlichen entweder
+- 1. die Sonderregelung des Kollektivvertrags nach Abs. 5 oder
+- 2. die Sonderregelungen für das Gastgewerbe des § 18 Abs. 2 und 3a sowie § 19 Abs. 4
+zur Anwendung kommt. Die Vereinbarung ist im Verzeichnis der Jugendlichen (§ 26) festzuhalten.
+(7) Für Jugendliche, die nicht unter Abs. 4 oder 5 fallen, kann der Kollektivvertrag abweichend von Abs. 1 bis 2 zulassen, daß bei Vorliegen organisatorischer Gründe oder im Interesse der Jugendlichen das Ausmaß der Wochenfreizeit in einzelnen Wochen auf 43 zusammenhängende Stunden verkürzt werden kann, wenn die durchschnittliche Wochenfreizeit in einem durch Kollektivvertrag festzulegenden Durchrechnungszeitraum mindestens 48 Stunden beträgt. Abs. 1 zweiter Satz ist anzuwenden.
 
 ## § 19a
 <!-- {"label":"§ 19a","id":"NOR12113246","since":"1997-07-01","amended_by":"BGBl. I Nr. 79/1997"} -->
@@ -238,12 +287,36 @@ Arbeits(Persönlichkeits)bewertungsverfahren, statistischen Verfahren, Datenerfa
 (2) Disziplinarmaßnahmen dürfen über Jugendliche nur verhängt werden, wenn dies in einem Kollektivvertrag oder in einer Betriebsvereinbarung im Sinne des § 97 Abs. 1 Z 24 des Arbeitsverfassungsgesetzes, BGBl. Nr. 22/1974, vorgesehen ist. Geldstrafen dürfen als Disziplinarmaßnahmen nicht verhängt werden.
 (BGBl. Nr. 229/1982, Art. I Z 13)
 
+## § 23
+<!-- {"label":"§ 23","id":"NOR40044562","since":"2003-07-01","amended_by":"BGBl. I Nr. 79/2003"} -->
+
+**Gesundheits- und Sittlichkeitsschutz**
+§ 23. (1) Der Dienstgeber hat vor Beginn der Beschäftigung und bei jeder bedeutenden Änderung der Arbeitsbedingungen die für die Sicherheit und Gesundheit des Jugendlichen sowie für die Sittlichkeit bestehenden Gefahren zu ermitteln. Dabei sind insbesondere zu berücksichtigen:
+- 1. Die Einrichtung und Gestaltung der Arbeitsstätte und des Arbeitsplatzes;
+- 2. die Gestaltung, die Auswahl und der Einsatz von Arbeitsmitteln;
+- 3. die Verwendung von Arbeitsstoffen;
+- 4. die Gestaltung der Arbeitsverfahren und der Arbeitsvorgänge und deren Zusammenwirken und
+- 5. Körperkraft, Alter und Stand der Ausbildung und der Unterweisung der Jugendlichen.
+(1a) Der Dienstgeber hat alle erforderlichen Maßnahmen zum Schutz der Sicherheit, der Gesundheit und der Sittlichkeit zu treffen.
+(1b) Der Dienstgeber hat die Präventivdienste (7. Abschnitt ASchG oder vergleichbare österreichische Rechtsvorschriften) bei der Ermittlung der Gefährdung und der Festsetzung von Schutzmaßnahmen heranzuziehen.
+(2) Durch Verordnung kann die Beschäftigung von Jugendlichen in bestimmten Betrieben, mit bestimmten Arbeiten oder unter bestimmten Einwirkungen, die mit besonderen Gefahren für die Sicherheit, Gesundheit oder Sittlichkeit verbunden sind, untersagt oder von Bedingungen abhängig gemacht werden.
+(3) Unabhängig von Abs. 2 kann das Arbeitsinspektorat in einzelnen Fällen die Beschäftigung Jugendlicher mit gefährlichen Arbeiten untersagen oder von Bedingungen abhängig machen.
+(Anm.: Abs. 4 aufgehoben durch BGBl. I Nr. 79/2003)
+
 ## § 24
 <!-- {"label":"§ 24","id":"NOR12113249","since":"1997-07-01","amended_by":"BGBl. I Nr. 79/1997"} -->
 
 § 24. (1) Jugendliche sind vor der Arbeitsaufnahme unter Verantwortung des Dienstgebers über die im Betrieb bestehenden Gefahren und über die zur Abwendung dieser Gefahren getroffenen Maßnahmen sowie Einrichtungen und deren Benützung zu unterweisen. Bei Personen unter 15 Jahren (§ 2 Abs. 1a) sind auch die gesetzlichen Vertreter zu unterrichten.
 (2) Jugendliche sind unter Verantwortung des Dienstgebers vor der erstmaligen Verwendung an Maschinen, zu Arbeiten mit Gasen, Chemikalien oder mit sonstigen gesundheitsschädlichen Arbeitsstoffen oder zu Arbeiten an gefährlichen Arbeitsstellen über das bei Verrichtung solcher Arbeiten notwendige Verhalten sowie über die bestehenden Schutzvorkehrungen und deren Handhabung zu unterweisen.
 (3) Die Unterweisungen nach Abs. 1 und 2, denen ein Mitglied des Betriebsrates (Jugendvertrauensrates) beizuziehen ist, sind in nach den Verhältnissen des Betriebes entsprechend angemessenen Zeiträumen, mindestens jedoch in jährlichen Abständen zu wiederholen.
+
+## § 25
+<!-- {"label":"§ 25","id":"NOR40044563","since":"2003-07-01","amended_by":"BGBl. I Nr. 79/2003"} -->
+
+§ 25. (1) Der Dienstgeber hat die Jugendlichen über die Durchführung von Jugendlichenuntersuchungen gemäß § 132a ASVG rechtzeitig zu informieren, sie über den Sinn dieser Untersuchungen zu belehren und sie zur Teilnahme anzuhalten. Den Jugendlichen ist die für die Durchführung der Jugendlichenuntersuchungen erforderliche Freizeit unter Fortzahlung des Entgelts zu gewähren.
+(1a) Ergibt die Beurteilung gemäß § 23 Abs. 1 eine Gefahr für die Sicherheit oder Gesundheit des Jugendlichen, so hat der Dienstgeber dafür Sorge zu tragen, daß in jährlichen Abständen eine Untersuchung gemäß § 132a ASVG stattfindet.
+(2) Die Jugendlichenuntersuchungen gemäß § 132a ASVG sind bei Jugendlichen, die erstmalig eine Beschäftigung angetreten haben, tunlichst binnen zwei Monaten durchzuführen. Wenn dies der Wahrnehmung der Belange des Arbeitnehmerschutzes dient, kann durch Verordnung bestimmt werden, daß die Ergebnisse dieser erstmaligen Jugendlichenuntersuchungen noch vor ihrer Auswertung im Sinne des § 132a Abs. 6 ASVG der für die Durchführung des Arbeitnehmerschutzes jeweils zuständigen Behörde zuzuleiten sind.
+(3) Durch Verordnung können für Jugendliche, die in Betrieben beschäftigt sind, für die das ArbeitnehmerInnenschutzgesetz, BGBl. Nr. 450/1994, nicht gilt, unter sinngemäßer Anwendung des 5. Abschnittes des ArbeitnehmerInnenschutzgesetzes Vorschriften über gesundheitsgefährdende Tätigkeiten, Eignungsuntersuchungen und die Überwachung des Gesundheitszustandes erlassen werden.
 
 ## § 26
 <!-- {"label":"§ 26","id":"NOR12103117","since":"1987-12-19"} -->
@@ -270,6 +343,14 @@ Arbeits(Persönlichkeits)bewertungsverfahren, statistischen Verfahren, Datenerfa
 (2) Während der Fahrten ist das Wochenberichtsblatt mitzuführen und den Kontrollorganen auf Verlangen vorzuweisen.
 (3) Nähere Bestimmungen über die Form, den Inhalt und die Vorschriften über die Führung des Wochenberichtsblattes sind durch Verordnung zu treffen.
 (BGBl. Nr. 338/1987, Art. I Z 3)
+
+## § 27
+<!-- {"label":"§ 27","id":"NOR40044565","since":"2003-07-01","amended_by":"BGBl. I Nr. 79/2003"} -->
+
+**Aushänge**
+§ 27. (1) Dienstgeber, die Jugendliche beschäftigen, haben einen Abdruck dieses Bundesgesetzes an geeigneter, für die Dienstnehmer zugänglicher Stelle aufzulegen.
+(2) In Betrieben, in denen keine Betriebsvereinbarungen im Sinne des § 97 Abs. 1 Z 2 des Arbeitsverfassungsgesetzes bestehen, muß vom Dienstgeber an einer für die Arbeitnehmer des Betriebes leicht zugänglichen Stelle ein Aushang über den Beginn und das Ende der Normalarbeitszeit und der Ruhepausen sowie über die Dauer der Wochenruhezeit der Jugendlichen gut sichtbar angebracht werden.
+(3) Die Auflagepflicht und die Aushangpflicht nach den Abs. 1 und 2 werden auch dann erfüllt, wenn dieses Bundesgesetz und die Arbeitszeiteinteilung den Jugendlichen mittels eines sonstigen Datenträgers samt Ablesevorrichtung, durch geeignete elektronische Datenverarbeitung oder durch geeignete Telekommunikationsmittel zugänglich gemacht werden.
 
 ## § 27a
 <!-- {"label":"§ 27a","id":"NOR12103120","since":"1992-05-01","amended_by":"BGBl. Nr. 175/1992"} -->
@@ -334,86 +415,6 @@ Arbeits(Persönlichkeits)bewertungsverfahren, statistischen Verfahren, Datenerfa
 - 1. Kindern und Jugendlichen, für die das Landarbeitsgesetz1984, BGBl. Nr.287, gilt;
 - 2. Jugendlichen in privaten Haushalten.
 (4) Auf die Beschäftigung von Jugendlichen, für die das Bäckereiarbeiter/innengesetz1996 (BäckAG1996), BGBl. Nr.410/1996, gilt, sind die §§11 Abs.1 bis 3, 15, 17 Abs.2 und 27 Abs.2 nicht anzuwenden.
-
-## Art. 1 § 2
-<!-- {"label":"Art. 1 § 2","id":"NOR12113233","since":"1997-07-01","amended_by":"BGBl. I Nr. 79/1997"} -->
-
-**Begriffsbestimmungen**
-§2. (1) Kinder im Sinne dieses Bundesgesetzes sind Minderjährige
-- 1. bis zur Vollendung des 15. Lebensjahres oder
-- 2. bis zur späteren Beendigung der Schulpflicht.
-(1a) Für Minderjährige (Abs.1 Z1), die die Schulpflicht vollendet haben und
-- 1. in einem Lehrverhältnis oder
-- 2. im Rahmen eines Ferialpraktikums (§20 Abs.4 des Schulunterrichtsgesetzes, BGBl. Nr.472/1986) oder
-- 3. im Rahmen eines Pflichtpraktikums nach dem Schulorganisationsgesetz, BGBl. Nr.242/1962,
-beschäftigt werden, gelten die Bestimmungen der Abschnitte 3 bis 5 für Jugendliche.
-(2) Als eigene Kinder im Sinne dieses Bundesgesetzes gelten Kinder (Abs.1), die mit jenem, der sie beschäftigt, im gemeinsamen Haushalt leben und mit ihm bis zum dritten Grad verwandt oder verschwägert sind oder zu ihm im Verhältnis von Stiefkindern oder Wahlkindern stehen. Alle übrigen Kinder gelten als fremde Kinder.
-
-## Art. 1 § 17
-<!-- {"label":"Art. 1 § 17","id":"NOR40011154","since":"2000-08-09","amended_by":"BGBl. I Nr. 83/2000"} -->
-
-**Nachtruhe**
-§17. (1) Jugendliche dürfen in der Nachtzeit von 20 bis sechs Uhr nicht beschäftigt werden.
-(2) Im Gastgewerbe dürfen Jugendliche über 16 Jahre bis 23 Uhr beschäftigt werden.
-(3) In mehrschichtigen Betrieben dürfen Jugendliche über 16 Jahre im wöchentlichen Wechsel bis 22 Uhr beschäftigt werden.
-(3a) In mehrschichtigen Betrieben dürfen Jugendliche ab 5 Uhr beschäftigt werden, wenn bei einem späteren Arbeitsbeginn keine zumutbare Möglichkeit zur Erreichung des Betriebes gegeben ist. Dies gilt nicht für Jugendliche unter 15 Jahren (§2 Abs.1a).
-(4) Bei Musikaufführungen, Theatervorstellungen, sonstigen Aufführungen und bei Foto-, Film-, Fernseh- und Tonaufnahmen dürfen Jugendliche bis 23 Uhr beschäftigt werden.
-(5) In Backwaren-Erzeugungsbetrieben, die nicht unter das Bäckereiarbeiter/innengesetz1996 fallen, dürfen Lehrlinge im Lehrberuf „Bäcker”, die das 15. Lebensjahr vollendet haben, ab 4 Uhr mit Arbeiten, die der Berufsausbildung dienen, beschäftigt werden.
-(6) Jugendliche, die im gehobenen Dienst für Gesundheits- und Krankenpflege nach dem Gesundheits- und Krankenpflegegesetz, BGBl.I Nr.108/1997, ausgebildet werden, dürfen im letzten Jahr ihrer Ausbildung, soweit dies für die Erreichung des Ausbildungszweckes erforderlich ist, unter folgenden Voraussetzungen während der Nachtzeit beschäftigt werden (Nachtdienst):
-- 1. die Höchstzahl der Nachtdienste darf im Ausbildungsjahr nicht mehr als 30 betragen;
-- 2. die Höchstzahl der Nachtdienste darf pro Monat nicht mehr als fünf betragen;
-- 3. die Leistung aufeinanderfolgender Nachtdienste ist nicht zulässig;
-- 4. Nachtdienst darf nur unter Aufsicht einer diplomierten Gesundheits- und Krankenschwester oder eines diplomierten Gesundheits- und Krankenpflegers geleistet werden;
-- 5. nach dem Nachtdienst ist eine Ruhezeit von mindestens zwölf Stunden zu gewähren.
-(7) Soweit die Abs.2 und 3a bis 6 eine Beschäftigung zwischen 22 und 6 Uhr zulassen, dürfen Jugendliche in dieser Zeit nur regelmäßig beschäftigt werden, wenn vor Aufnahme dieser Arbeiten und danach in jährlichen Abständen eine Untersuchung gemäß §51 des ArbeitnehmerInnenschutzgesetzes (ASchG), BGBl. Nr.450/1994, oder vergleichbarer österreichischer Rechtsvorschriften durchgeführt wurde.
-
-## Art. 1 § 19
-<!-- {"label":"Art. 1 § 19","id":"NOR12112842","since":"1997-10-01","amended_by":"BGBl. I Nr. 126/1997"} -->
-
-**Wochenfreizeit**
-§19. (1) Den Jugendlichen ist wöchentlich eine ununterbrochene Freizeit von zwei Kalendertagen zu gewähren. Diese Wochenfreizeit hat den Sonntag zu umfassen, soweit an diesem Sonntag nicht die Beschäftigung gemäß §18 zulässig ist, und - mit Ausnahme von Tätigkeiten gemäß §18 Abs.2 - spätestens um 13 Uhr am Samstag, für Jugendliche, die mit unbedingt notwendigen Abschlußarbeiten gemäß §12 Abs.2 beschäftigt sind, spätestens um 15 Uhr am Samstag zu beginnen.
-(1a) Wenn dies aus organisatorischen Gründen notwendig oder im Interesse der Jugendlichen gelegen ist, müssen die beiden Kalendertage der Wochenfreizeit nicht aufeinanderfolgen. Soweit der Kollektivvertrag nicht anderes bestimmt, muß jener Teil der Wochenfreizeit, in den der Sonntag fällt, mindestens 43 Stunden betragen. Die Teilung von Wochenfreizeiten gemäß Abs.3 ist unzulässig.
-(2) Werden Jugendliche - abgesehen von den Fällen des Abs.1a - am Samstag beschäftigt, so dürfen diese Jugendlichen am Montag in der darauffolgenden Kalenderwoche nicht beschäftigt werden. Ist der Montag Berufsschultag, dürfen Jugendliche an einem anderen Arbeitstag (Dienstag bis Freitag) der auf die Samstagsarbeit folgenden Kalenderwoche nicht beschäftigt werden. Jugendliche, die in der auf die Samstagsarbeit folgenden Woche zur Gänze die Berufsschule besuchen, dürfen in der Kalenderwoche vor oder nach dem Ende des Berufsschulbesuchs an einem anderen Arbeitstag (Montag bis Freitag) dieser Kalenderwoche nicht beschäftigt werden.
-(3) Jugendliche, die am Samstag und gemäß §18 Abs.2 unmittelbar darauf auch am Sonntag beschäftigt werden, haben Anspruch auf eine ununterbrochene Freizeit in der der Sonntagsarbeit folgenden Woche von zwei zusammenhängenden Kalendertagen. Jugendliche, die gemäß §18 Abs.2 nur am Sonntag beschäftigt werden, haben Anspruch auf eine ununterbrochene Freizeit in der der Sonntagsarbeit folgenden Woche von 43 Stunden.
-(4) Jugendliche im Gastgewerbe haben Anspruch auf eine ununterbrochene wöchentliche Freizeit von zwei zusammenhängenden Kalendertagen. Dies gilt nicht, wenn eine Wochenfreizeit von mindestens 43 Stunden, in die der Sonntag fällt, eingehalten wird und in die folgende Arbeitswoche ein betrieblicher Sperrtag fällt, an dem der Jugendliche nicht beschäftigt wird.
-(5) Für Jugendliche, die in den Lehrberufen Bäcker, Konditor, Fleischer oder Molkereifachmann ausgebildet und überwiegend mit der Be- oder Verarbeitung von frischen Lebensmitteln beschäftigt werden, kann der Kollektivvertrag eine Verkürzung der Wochenfreizeit gemäß Abs.1 und 2 zulassen, wenn durch andere Maßnahmen die Erholungsbedürfnisse der Jugendlichen sichergestellt sind. Dabei darf in den einzelnen Wochen die zusammenhängende Ruhezeit 43 Stunden nicht unterschreiten. Abs.1 zweiter Satz ist anzuwenden.
-(6) Kommt ein Kollektivvertrag gemäß Abs.5 für Jugendliche zur Anwendung, die in Betrieben ausgebildet werden, in denen auch Tätigkeiten des Gastgewerbes im Sinne des §142 der Gewerbeordnung1994, BGBl. Nr.194, ausgeübt werden, ist zu vereinbaren, ob für den jeweiligen Jugendlichen entweder
-- 1. die Sonderregelung des Kollektivvertrags nach Abs.5 oder
-- 2. die Sonderregelungen für das Gastgewerbe des §18 Abs.2 und 3a sowie §19 Abs.4
-zur Anwendung kommt. Die Vereinbarung ist im Verzeichnis der Jugendlichen (§26) festzuhalten.
-(7) Für Jugendliche, die nicht unter Abs.4 oder 5 fallen, kann der Kollektivvertrag abweichend von Abs.1 bis 2 zulassen, daß bei Vorliegen organisatorischer Gründe oder im Interesse der Jugendlichen das Ausmaß der Wochenfreizeit in einzelnen Wochen auf 43 zusammenhängende Stunden verkürzt werden kann, wenn die durchschnittliche Wochenfreizeit in einem durch Kollektivvertrag festzulegenden Durchrechnungszeitraum mindestens 48 Stunden beträgt. Abs.1 zweiter Satz ist anzuwenden.
-
-## Art. 1 § 23
-<!-- {"label":"Art. 1 § 23","id":"NOR12113248","since":"1997-07-01","amended_by":"BGBl. I Nr. 79/1997"} -->
-
-**Gesundheits- und Sittlichkeitsschutz**
-§23. (1) Der Dienstgeber hat vor Beginn der Beschäftigung und bei jeder bedeutenden Änderung der Arbeitsbedingungen die für die Sicherheit und Gesundheit des Jugendlichen sowie für die Sittlichkeit bestehenden Gefahren zu ermitteln. Dabei sind insbesondere zu berücksichtigen:
-- 1. Die Einrichtung und Gestaltung der Arbeitsstätte und des Arbeitsplatzes;
-- 2. die Gestaltung, die Auswahl und der Einsatz von Arbeitsmitteln;
-- 3. die Verwendung von Arbeitsstoffen;
-- 4. die Gestaltung der Arbeitsverfahren und der Arbeitsvorgänge und deren Zusammenwirken und
-- 5. Körperkraft, Alter und Stand der Ausbildung und der Unterweisung der Jugendlichen.
-(1a) Der Dienstgeber hat alle erforderlichen Maßnahmen zum Schutz der Sicherheit, der Gesundheit und der Sittlichkeit zu treffen.
-(1b) Der Dienstgeber hat die Präventivdienste (7. Abschnitt ASchG oder vergleichbare österreichische Rechtsvorschriften) bei der Ermittlung der Gefährdung und der Festsetzung von Schutzmaßnahmen heranzuziehen.
-(2) Durch Verordnung kann die Beschäftigung von Jugendlichen in bestimmten Betrieben, mit bestimmten Arbeiten oder unter bestimmten Einwirkungen, die mit besonderen Gefahren für die Sicherheit, Gesundheit oder Sittlichkeit verbunden sind, untersagt oder von Bedingungen abhängig gemacht werden.
-(3) Unabhängig von Abs.2 kann das Arbeitsinspektorat in einzelnen Fällen die Beschäftigung Jugendlicher mit gefährlichen Arbeiten untersagen oder von Bedingungen abhängig machen.
-(4) Vorschriften über das Verbot oder die Beschränkung der Verwendung von Jugendlichen in am 19.September 1948 geltenden Verordnungen, die auf Grund der Gewerbeordnung erlassen wurden, werden durch die Vorschriften dieses Bundesgesetzes nicht berührt.
-
-## Art. 1 § 25
-<!-- {"label":"Art. 1 § 25","id":"NOR12113250","since":"1997-07-01","amended_by":"BGBl. I Nr. 79/1997"} -->
-
-§25. (1) Der Dienstgeber hat die Jugendlichen über die Durchführung von Jugendlichenuntersuchungen gemäß §132a ASVG rechtzeitig zu informieren, sie über den Sinn dieser Untersuchungen zu belehren und sie zur Teilnahme anzuhalten. Den Jugendlichen ist die für die Durchführung der Jugendlichenuntersuchungen erforderliche Freizeit unter Fortzahlung des Entgelts zu gewähren.
-(1a) Ergibt die Beurteilung gemäß §23 Abs.1 eine Gefahr für die Sicherheit oder Gesundheit des Jugendlichen, so hat der Dienstgeber dafür Sorge zu tragen, daß in jährlichen Abständen eine Untersuchung gemäß §132a ASVG stattfindet.
-(2) Die Jugendlichenuntersuchungen gemäß §132a ASVG sind bei Jugendlichen, die erstmalig eine Beschäftigung angetreten haben, tunlichst binnen zwei Monaten durchzuführen. Wenn dies der Wahrnehmung der Belange des Arbeitnehmerschutzes dient, kann durch Verordnung bestimmt werden, daß die Ergebnisse dieser erstmaligen Jugendlichenuntersuchungen noch vor ihrer Auswertung im Sinne des §132a Abs.6 ASVG der für die Durchführung des Arbeitnehmerschutzes jeweils zuständigen Behörde zuzuleiten sind.
-(3) Durch Verordnung können für Jugendliche, die in Betrieben beschäftigt sind, für die das Arbeitnehmerschutzgesetz, BGBl. Nr.234/1972, nicht gilt, unter sinngemäßer Anwendung des §8 des Arbeitnehmerschutzgesetzes Vorschriften über gesundheitsgefährdende Tätigkeiten, Eignungsuntersuchungen und die Überwachung des Gesundheitszustandes erlassen werden.
-
-## Art. 1 § 27
-<!-- {"label":"Art. 1 § 27","id":"NOR12103119","since":"1987-12-19"} -->
-
-**Aushänge**
-§27. (1) Dienstgeber, die Jugendliche beschäftigen, haben einen Abdruck dieses Bundesgesetzes an geeigneter, für die Dienstnehmer zugänglicher Stelle aufzulegen.
-(2) In Betrieben, in denen keine Betriebsvereinbarungen im Sinne des §97 Abs.1 Z2 des Arbeitsverfassungsgesetzes bestehen, muß vom Dienstgeber an einer für die Arbeitnehmer des Betriebes leicht zugänglichen Stelle ein Aushang über den Beginn und das Ende der Normalarbeitszeit und der Ruhepausen sowie über die Dauer der Wochenruhezeit der Jugendlichen gut sichtbar angebracht werden.
-(BGBl. Nr.229/1982, Art.I Z18)
 
 ## Art. 1 § 30
 <!-- {"label":"Art. 1 § 30","id":"NOR40022529","since":"2002-01-01","amended_by":"BGBl. I Nr. 98/2001"} -->
