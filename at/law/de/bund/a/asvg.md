@@ -251,6 +251,12 @@ language_status: "official"
 - 1. daß in dieser Ehe ein Kind geboren oder durch die Ehe legitimiert wurde oder
 - 2. daß die Witwe sich im Zeitpunkt des Todes des Versicherten erwiesenermaßen im Zustand der Schwangerschaft befunden hat.
 
+## § 220a
+<!-- {"label":"§ 220a","id":"NOR12093717","since":"1965-07-30"} -->
+
+**Ersatzleistung des Bundes**
+§ 220a. Der Bund ersetzt der Allgemeinen Unfallversicherungsanstalt die Aufwendungen für Leistungen, die auf Grund von Arbeitsunfällen im Sinne des § 176 Abs. 2 und von Berufskrankheiten im Sinne des § 177 Abs. 2 gewährt werden.
+
 ## § 224
 <!-- {"label":"§ 224","id":"NOR12093721","since":"1956-01-01"} -->
 
@@ -1055,28 +1061,15 @@ in allen diesen Fällen jedoch mindestens mit dem 1,1667fachen dieser Rente;
 (2) Die auf Grund der Bestimmungen des Art. I gebührende Ausgleichszulage ist von Amts wegen festzustellen.
 
 ## Art. 3
-<!-- {"label":"Art. 3","id":"NOR12161007","since":"1965-01-01"} -->
+<!-- {"label":"Art. 3","id":"NOR12161015","since":"1965-07-30"} -->
 
-**ARTIKEL III.**
-**Neubemessung der Pensionen aus der Pensionsversicherung.**
-**(Anm.: aus BGBl. Nr. 301/1964, zu BGBl. Nr. 189/1955)**
-(1) Ab 1. Jänner 1965 sind die Pensionen aus der Pensionsversicherung mit Ausnahme des Knappschaftssoldes unter Anwendung des Vervielfältigungsfaktors nach Abs. 2 entsprechend dem Jahr, in dem der Stichtag liegt, beziehungsweise der Versicherungsfall eingetreten ist, neu zu bemessen.
-(2) Der Vervielfältigungsfaktor beträgt, wenn der Stichtag liegt beziehungsweise der Versicherungsfall eingetreten ist
-| im Jahr | Faktor |
-| 1959 und früher | 1,090 |
-| 1960 | 1,087 |
-| 1961 | 1,086 |
-| 1962 | 1,078 |
-| 1963 | 1,053 |
-| 1964 | 1,019. |
-Für die Neubemessung von Hinterbliebenenpensionen nach Pensionsempfängern ist hiebei der Faktor maßgebend, der dem Zeitraum entspricht, in den der für die Pension des verstorbenen Pensionsempfängers maßgebende Stichtag fällt.
-(3) Für die Neubemessung nach Abs. 1 kommt die Pension in Betracht, auf die nach den am 31. Dezember 1964 in Geltung gestandenen Vorschriften Anspruch besteht, und zwar mit Ausnahme des Kinderzuschusses, des Hilfslosenzuschusses und der Ausgleichszulage und vor Anwendung von Ruhensbestimmungen. Die Neubemessung erfaßt im gleichen Ausmaß alle Pensionsbestandteile.
-(4) Die Bestimmungen des § 264 Abs. 2 des Allgemeinen Sozialversicherungsgesetzes in der Fassung des Art. I Z. 23 dieses Bundesgesetzes gelten ab 1. Jänner 1965 auch für die im Abs. 1 erfaßten Witwenpensionen nach § 258 Abs. 4 des Allgemeinen Sozialversicherungsgesetzes.
-(5) Zu den neu bemessenen Pensionen treten ab 1. Jänner 1965 in vollem Ausmaß allfällige Kinderzuschüsse nach den hiefür geltenden Vorschriften mit der Maßgabe hinzu, daß der Kinderzuschuß mindestens 58 S zu betragen hat.
-(6) Die Höhe des Hilfslosenzuschusses bestimmt sich nach § 105a des Allgemeinen Sozialversicherungsgesetzes, unter Bedachtnahme auf die im Art. I Z. 13 lit. a dieses Bundesgesetzes verfügte Änderung.
-(7) Hinterbliebenenpensionen nach Pensionsberechtigten, deren Pension neu zu bemessen ist, sind, wenn der Tod des Pensionsberechtigten in der Zeit vom 2. Dezember 1964 bis 30. Juni 1965 eintritt, von der Pension zu berechnen, die dem Verstorbenen am 1. Juli 1965 gebührt hätte.
-(8) Leistungen nach § 529 Abs. 7, 8 oder 9 des Allgemeinen Sozialversicherungsgesetzes sind ab 1. Jänner 1965 mit dem 1,09fachen der für den Monat Dezember 1964 gebührenden Leistungsansprüche zu bemessen. Die Hälfte der neu bemessenen Leistung gilt als Grundbetrag.
-(9) Der sich aus der Anwendung der Abs. 1, 4, 6 und 8 ergebende Mehrbetrag gebührt ab 1. Jänner 1965 zur Hälfte und ab 1. Juli 1965 in voller Höhe.
+**Artikel III**
+**(Anm.: aus BGBl. Nr. 220/1965, zu BGBl. Nr. 189/1955)**
+(1) Dieses Bundesgesetz tritt, soweit im folgenden nichts anderes bestimmt wird, mit dem der Kundmachung folgenden Tag in Kraft.
+(2) Es treten in Kraft
+- a) mit 1. September 1965 die Bestimmungen des Art. I Z. 13 und des Art. II;
+- b) mit 1. April 1966 die Bestimmungen des Art. I Z. 2, 3, 9, 10 und 14.
+(3) Die Bestimmungen des Art. I Z. 15 lit. b bis e treten mit der Maßgabe in Kraft, daß die Hauptversammlung und der Präsidialausschuß des Hauptverbandes der österreichischen Sozialversicherungsträger die ihnen obliegenden Geschäfte bis längstens 30. Juni 1966 in der Zusammensetzung fortzuführen haben, die sich aus den am Tage der Kundmachung dieses Bundesgesetzes in Geltung gestandenen Rechtsvorschriften ergeben hat.
 
 ## Art. 4
 <!-- {"label":"Art. 4","id":"NOR12161011","since":"1965-05-01"} -->
