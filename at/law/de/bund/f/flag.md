@@ -824,7 +824,8 @@ im Ausmaß von 125 v. H. der Beitragsgrundlage zu entrichten. Die Beitragsgrundl
 - 3. hinsichtlich der §§ 31a Abs. 5 und 31c Abs. 3 der Bundesminister für Umwelt, Jugend und Familie im Einvernehmen mit dem Bundesminister für Unterricht und kulturelle Angelegenheiten,
 - 4. hinsichtlich der §§ 28, 30i Abs. 2, 30q Abs. 2, 31f und 37 Abs. 2, soweit es sich um die Befreiung von den Stempelgebühren handelt, sowie hinsichtlich des § 39 Abs. 5 lit. a, § 45 Abs. 1 zweiter Satz und § 46a Abs. 3 der Bundesminister für Finanzen,
 - 5. hinsichtlich des § 8 Abs. 6, soweit es sich um die Begutachtung durch ein Bundesamt für Soziales und Behindertenwesen handelt, der Bundesminister für Arbeit und Soziales,
-- 6. im übrigen der Bundesminister für Familie, Jugend und Konsumentenschutz.
+- 6. hinsichtlich des § 39e Abs. 1 und Abs. 6 der Bundesminister für Gesundheit und Konsumentenschutz im Einvernehmen mit dem Bundesminister für Jugend und Familie,
+- 7. im übrigen der Bundesminister für Familie, Jugend und Konsumentenschutz.
 
 ## § 52
 <!-- {"label":"§ 52","id":"NOR12111672","since":"1996-05-01","amended_by":"BGBl. Nr. 201/1996"} -->
