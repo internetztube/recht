@@ -1,0 +1,190 @@
+---
+title: "Hausbesorgergesetz"
+short: "Hausbesorgergesetz"
+type: "bundesgesetze"
+first_published: "BGBl. Nr. 16/1970"
+source_id: "10008251"
+country: "at"
+level: "bund"
+language: "de"
+language_status: "official"
+---
+
+# Hausbesorgergesetz
+
+## § 2
+<!-- {"label":"§ 2","id":"NOR12096138","since":"1970-07-01"} -->
+
+**Begriffsbestimmungen**
+§ 2. Im Sinne dieses Bundesgesetzes sind:
+- 1. Hausbesorger Personen, die sowohl die Reinhaltung als auch die Wartung und Beaufsichtigung eines Hauses im Auftrag des Hauseigentümers gegen Entgelt zu verrichten haben,
+- 2. Hausbewohner Personen, die im Hause wohnen oder zu wohnen berechtigt sind; als Hausbewohner gelten auch Personen, die eine Wohnung oder andere Räumlichkeiten des Hauses, wie Geschäftslokale, Büroräume, Werkstätten, Magazine und Garagen, zur Ausübung ihres Berufes oder zu sonstigen Zwecken ständig benützen oder ständig zu benützen berechtigt sind.
+
+## § 3
+<!-- {"label":"§ 3","id":"NOR12096139","since":"1970-07-01"} -->
+
+**Allgemeine Pflichten des Hausbesorgers**
+**(Beaufsichtigung)**
+§ 3. Der Hausbesorger hat die Pflicht, das Interesse des Hauseigentümers bezüglich der ihm obliegenden Arbeiten mit Umsicht, Sorgfalt und Redlichkeit wahrzunehmen, alle wahrgenommenen oder ihm sonst zur Kenntnis gebrachten Gebrechen an dem Hause oder Beschädigungen der Haus- und Wohnungsbestandteile, aus denen dem Hauseigentümer oder dritten Personen Schaden an Gesundheit oder Vermögen entstehen könnte, dem Hauseigentümer ehestens zur Anzeige zu bringen und auf die Einhaltung der Hausordnung durch die Hausbewohner zu achten.
+
+## § 4
+<!-- {"label":"§ 4","id":"NOR12096140","since":"1970-07-01"} -->
+
+**Reinhaltung und Wartung des Hauses**
+§ 4. (1) Dem Hausbesorger obliegt:
+- 1. die Sorge für die regelmäßige Reinigung der im folgenden angeführten, zum Haus gehörigen, der Benutzung durch alle oder wenigstens durch mehrere Hausbewohner zugänglichen Räume, soweit sich deren Verschmutzung aus der regelmäßigen und üblichen Benützung ergibt. Die Reinigung umfaßt:
+  - a) das Reinigen der Stiegen, Gänge und Wasserleitungsmuscheln und der auf Stiegen, Gängen und Wasserleitungsmuscheln befindlichen, aus Metall und aus sonstigem Material gefertigten Bestandteile sowie das Kehren der Höfe, soweit Stiegen, Gänge, Wasserleitungsmuscheln und Höfe allen Hausbewohnern zugänglich sind, wobei Stiegen und Gänge einmal wöchentlich zu kehren und einmal wöchentlich nach vorherigem Kehren zu waschen, Höfe einmal wöchentlich zu kehren und Wasserleitungsmuscheln einmal wöchentlich zu reinigen sind,
+  - b) das Reinigen der Waschküche und des zum Wäschetrocknen bestimmten Raumes einmal monatlich,
+  - c) das Kehren des Kellers, ausgenommen der zu den einzelnen Wohnungen oder anderen Räumlichkeiten gehörigen Kellerabteile, einmal monatlich,
+  - d) das Putzen der Stiegenhaus- und Gangfenster, ausgenommen Gangfenster, die zu Wohnungen oder anderen Räumlichkeiten gehören, dreimal jährlich in angemessenen Zeitabständen, wenn die Stöcke und Rahmen der Stiegenhaus- und Gangfenster und deren Verankerung in gutem Zustand, die Glasscheiben gut verkittet, Sicherheitshaken angebracht sind, Sicherheitsgürtel zur Verfügung gestellt werden und außerdem solche Reinigungsarbeiten ohne besondere Gefahr von jedermann verrichtet werden können,
+  - e) das Reinigen der Gehsteige und deren Betreuung bei Glatteis, soweit dies in Erfüllung der dem Hauseigentümer nach den bestehenden Vorschriften obliegenden Verpflichtungen erforderlich ist;
+- 2. die Sorge für die Beleuchtung des Hauses, soweit dies ohne besondere fachliche Kenntnisse und ohne besondere Gefahr möglich ist, die Wartung der Wasserleitung, das Zusperren und Öffnen des Haustores bei Eintritt und Ablauf der vorgeschriebenen Sperrzeit, sowie auf Verlangen das Öffnen des Haustores während dieser Zeit und die Verrichtung der für das Haus notwendigen Dienstgänge.
+(2) Die Pflicht zum Öffnen des Haustores während der vorgeschriebenen Sperrzeit entfällt, wenn durch entsprechende technische Vorkehrungen am Haus (Rufanlage und Toröffnungsanlage) oder durch andere geeignete Maßnahmen dafür Sorge getragen ist, daß das Haustor auf Verlangen der Hausbewohner oder solcher Personen, die am Eintritt ein berechtigtes Interesse haben, wie insbesondere auf Verlangen von behördlichen Organen in Ausübung ihres Dienstes, geöffnet wird.
+(3) Andere Dienstleistungen, die mit dem Hausbetrieb im Zusammenhang stehen, müssen ausdrücklich vereinbart werden und sind besonders zu entlohnen.
+(4) Der Hausbesorger ist zur Anwesenheit im Hause nur insoweit verpflichtet, als dies die ordentliche Besorgung der ihm nach Abs. 1 und 3 obliegenden Verpflichtungen erfordert.
+(5) Zur Hintanhaltung einer übermäßigen Beanspruchung des Hausbesorgers darf das Arbeitsausmaß aus den sich nach Abs. 1 und 3 ergebenden Verpflichtungen nur so groß sein, daß dieses durch eine vollwertige Arbeitskraft unter Einhaltung jener wöchentlichen Normalarbeitszeit regelmäßig bewältigt werden kann, die für die überwiegende Zahl der Dienstnehmer auf Grund kollektivvertraglicher Regelungen, in Ermangelung solcher kraft gesetzlicher Vorschriften gilt.
+
+## § 5
+<!-- {"label":"§ 5","id":"NOR12096141","since":"1970-07-01"} -->
+
+**Haustor- und andere Schlüssel**
+§ 5. (1) Für die Zeit, in der der Hausbesorger zur Anwesenheit im Hause nicht verpflichtet ist (§ 4 Abs. 4) hat er, soweit ihm die Verwahrung der Schlüssel für den Hof, Keller oder andere Hausteile obliegt, Vorsorge zu treffen, daß den zur Benützung des Kellers, des Hofes oder der anderen Hausteile berechtigten Hausbewohnern diese Schlüssel zugänglich sind.
+(2) Kommt darüber, in welcher Weise Vorsorge zu treffen ist, zwischen Hausbesorger und Hauseigentümer keine Einigung zustande, so ist vom Hauseigentümer je Wohnung oder andere Räumlichkeit auf Verlangen des Berechtigten für die Dauer der Berechtigung der betreffende Schlüssel gegen eine Sicherstellung in der Höhe der Anschaffungskosten zur Verfügung zu stellen.
+(3) Der Hauseigentümer ist verpflichtet, je Wohnung oder andere Räumlichkeit auf Verlangen des Berechtigten für ihn und die mit ihm im gemeinsamen Haushalt wohnenden Personen für die Dauer der Berechtigung Haustorschlüssel in der erforderlichen Zahl gegen eine Sicherstellung in der Höhe der Anschaffungskosten zur Verfügung zu stellen.
+(4) Nach Erlöschen der Berechtigung sind die Schlüssel, die gemäß Abs. 2 oder 3 zur Verfügung gestellt worden sind, gegen Rückstellung der Sicherstellung dem Hauseigentümer zu übergeben.
+
+## § 6
+<!-- {"label":"§ 6","id":"NOR12096142","since":"1970-07-01"} -->
+
+**Verschwiegenheitspflicht**
+§ 6. Der Hausbesorger ist zur Verschwiegenheit über die Privat- und Familienverhältnisse der Hausbewohner verpflichtet und darf hierüber nur behördlichen Organen, die sich als solche ausweisen, und in den Fällen des § 3 auch dem Hauseigentümer Auskunft geben.
+
+## § 8
+<!-- {"label":"§ 8","id":"NOR12096144","since":"1970-07-01"} -->
+
+**Materialkostenersatz**
+§8. Als Ersatz für die Kosten der Beschaffung der zu den Reinigungsarbeiten gemäß §4 Abs.1 Z1 lit.a bis d erforderlichen Materialien hat der Landeshauptmann durch Verordnung eine angemessene Vergütung (Materialkostenersatz) in Form eines monatlichen Zuschlages zu dem Entgelt gemäß §7 Abs.5 lit.a und b festzusetzen, den der Hauseigentümer an den Hausbesorger monatlich im nachhinein zu leisten hat. Dieser Zuschlag ist kein Bestandteil des Entgeltes.
+
+## § 10
+<!-- {"label":"§ 10","id":"NOR12096146","since":"1970-07-01"} -->
+
+**Sperrgeld**
+§10. (1) Wer in der vorgeschriebenen Sperrzeit die Dienste des Hausbesorgers oder des bestellten Vertreters zum Öffnen des Tores in Anspruch nimmt, hat hiefür an den Hausbesorger bzw. dessen Vertreter ein Sperrgeld zu entrichten.
+(2) Das Ausmaß des Sperrgeldes ist in angemessener Höhe durch Verordnung des Landeshauptmannes unter Bedachtnahme darauf festzusetzen, ob die Inanspruchnahme der Dienste des Hausbesorgers vor oder nach Mitternacht erfolgt.
+
+## § 11
+<!-- {"label":"§ 11","id":"NOR12096147","since":"1970-07-01"} -->
+
+**Mitwirkung der Interessenvertretungen**
+§11. Vor Erlassung von Verordnungen gemäß den §§7 Abs.4, 8 und 10 sind die Interessenvertretungen der Hausbesorger, die Organisationen der Hauseigentümer und der auf Grund eines Vertrages mit diesen zur ständigen Nutzung von Teilen des Hauses berechtigten Personen (Mieter u.dgl.), sofern diesen Organisationen vermöge der Zahl ihrer Mitglieder und des Umfanges ihrer Tätigkeit eine maßgebende Bedeutung zukommt, zu hören. Der Landeshauptmann hat Vorschläge der gesetzlichen Interessenvertretung der Hausbesorger über die gemäß §§7 Abs.4, 8 sowie 10 festzusetzenden Entgelte und Zuschläge entgegenzunehmen und hiezu die Stellungnahme der vorstehend genannten in Betracht kommenden Interessenvertretungen und Organisationen einzuholen.
+
+## § 12
+<!-- {"label":"§ 12","id":"NOR12096148","since":"1970-07-01"} -->
+
+**Anderweitiges Entgelt**
+§12. (1) Das Ausmaß der Entlohnung für andere Dienstleistungen (§4 Abs.3) bleibt einer besonderen Vereinbarung überlassen. Die Bestimmungen des ArbVG betreffend die Erlassung von Mindestlohntarifen, bleiben unberührt.
+(2) In Ermangelung einer Vereinbarung oder Festsetzung durch Mindestlohntarif ist für das Ausmaß der Entlohnung der Ortsgebrauch maßgebend.
+
+## § 16
+<!-- {"label":"§ 16","id":"NOR12096154","since":"1970-07-01"} -->
+
+**Anderweitige Beschäftigung**
+§ 16. Dem Hausbesorger ist es gestattet, wenn nichts anderes schriftlich vereinbart worden ist, einen anderen Beruf auszuüben.
+
+## § 18
+<!-- {"label":"§ 18","id":"NOR12096156","since":"1970-07-01"} -->
+
+**Endigung des Dienstverhältnisses durch Ablauf der Zeit und Kündigung**
+§ 18. (1) Die Befristung eines Dienstverhältnisses kann rechtswirksam nur schriftlich vereinbart werden. Ein befristetes Dienstverhältnis endet mit dem Ablauf der Zeit, für die es eingegangen worden ist.
+(2) Ein Dienstverhältnis auf Probe kann rechtswirksam nur schriftlich und für die Höchstdauer von zwei Monaten vereinbart werden, in dieser Zeit kann es von beiden Teilen jederzeit ohne Angabe von Gründen gelöst werden. Soweit die Vereinbarung die Höchstdauer von zwei Monaten überschreitet, gilt sie hinsichtlich dieses Teiles als nicht gesetzt.
+(3) Ist das Dienstverhältnis ohne Zeitbestimmung eingegangen oder fortgesetzt worden, so kann es von jedem Teil zum Ende eines Kalendermonats durch Kündigung gelöst werden.
+(4) Die Kündigungsfrist beträgt
+- a) für den Hauseigentümer sechs Wochen und erhöht sich nach zehnjähriger Dauer des Dienstverhältnisses auf drei Monate,
+- b) für den Hausbesorger einen Monat.
+(5) Die Kündigungsfristen nach Abs. 4 können durch Vereinbarung bis zu einem halben Jahr ausgedehnt werden, doch darf die vom Hauseigentümer einzuhaltende Frist nicht kürzer sein als die mit dem Hausbesorger vereinbarte Kündigungsfrist.
+(6) Steht dem Hausbesorger eine Dienstwohnung (§ 13) zu, so kann der Hauseigentümer nur aus erheblichen Gründen kündigen. Solche liegen insbesondere vor,
+- a) wenn durch ein grobes Verschulden des Hausbesorgers ein Schaden für das Haus, für den Hauseigentümer oder die Hausbewohner herbeigeführt wird,
+- b) wenn sich der Hausbesorger dem Hauseigentümer, dessen Stellvertreter oder den Hausbewohnern gegenüber trotz vorheriger schriftlicher Verwarnung durch den Hauseigentümer fortgesetzt ungebührlich benimmt,
+- c) wenn der Hausbesorger im Dienste untreu ist, sich in seiner Tätigkeit ohne Wissen oder Willen des Hauseigentümers von dritten Personen unberechtigte Vorteile zuwenden läßt, oder wenn er sich einer Handlung schuldig macht, die ihn des Vertrauens des Hauseigentümers unwürdig erscheinen läßt,
+- d) wenn der Hausbesorgerposten überhaupt aufgelassen wird.
+(7) Die Kündigung ist auch dann zulässig, wenn dem Hausbesorger gleichzeitig vom Hauseigentümer eine andere entsprechende Wohnung zur Verfügung gestellt wird, die den gesundheits-, bau- und feuerpolizeilichen Vorschriften entspricht und zur Befriedigung des Wohnbedürfnisses des Hausbesorgers und der mit ihm im gemeinsamen Haushalt wohnenden Personen ausreicht. Das Anbieten einer mit einem anderen Hausbesorgerposten verbundenen Dienstwohnung ist nicht als geeigneter Ersatz anzusehen.
+
+## § 19
+<!-- {"label":"§ 19","id":"NOR12096157","since":"1970-07-01"} -->
+
+**Vorzeitige Auflösung des Dienstverhältnisses**
+§ 19. (1) Das Dienstverhältnis kann, wenn es für bestimmte Zeit eingegangen wurde, vor Ablauf dieser Zeit, sonst aber ohne Einhaltung einer Kündigungsfrist von jedem Teile aus wichtigen Gründen gelöst werden.
+(2) In einem solchen Fall hat der Hausbesorger die Dienstwohnung binnen 14 Tagen zu räumen.
+
+## § 21
+<!-- {"label":"§ 21","id":"NOR12096159","since":"1970-07-01"} -->
+
+**Austrittsgründe**
+§ 21. Als ein wichtiger Grund (§ 19), der den Hausbesorger zum Austritt berechtigt, ist es insbesondere anzusehen:
+- 1. wenn sich der Hauseigentümer strafbarer Handlungen gegen die Sicherheit der Ehre, die körperliche Sicherheit oder Verletzungen der Sittlichkeit gegen den Hausbesorger oder dessen Angehörige zuschulden kommen läßt oder es verweigert, den Hausbesorger gegen solche Handlungen des Stellvertreters oder eines Angehörigen des Hauseigentümers oder eines Hausbewohners zu schützen, sofern es sich nicht um Fälle handelt, die nach den Umständen als geringfügig anzusehen sind;
+- 2. wenn der Hauseigentümer das dem Hausbesorger zukommende Entgelt ungebührlich verkürzt oder vorenthält, insbesondere wenn er fällige Forderungen trotz Aufforderung nicht spätestens acht Tage nach der Aufforderung bezahlt, dem Hausbesorger die eingeräumte Wohnung schmälert oder andere wesentliche Vertragsbestimmungen verletzt.
+
+## § 22
+<!-- {"label":"§ 22","id":"NOR12096160","since":"1970-07-01"} -->
+
+**Verfahren bei Auflösung des Dienstverhältnisses**
+§ 22. (1) Ist dem Hausbesorger eine Dienstwohnung gemäß § 13 Abs. 1 eingeräumt, so hat die Kündigung (§ 18) des Dienstverhältnisses durch den Hauseigentümer gerichtlich zu erfolgen. Hiebei sind die Bestimmungen der §§ 562 bis 564 und 567 bis 575 ZPO über das Verfahren bei Streitigkeiten aus Bestandverträgen sinngemäß anzuwenden. Der die Kündigung erklärende Hauseigentümer hat in dieser Erklärung die Gründe hiefür kurz anzuführen; andere Gründe kann er später nicht geltend machen.
+(2) Die Frist zur Erhebung von Einwendungen beträgt 14 Tage von der Zustellung an gerechnet.
+(3) Die gemäß Abs. 1 ergehenden gerichtlichen Aufträge bilden unter den Voraussetzungen des § 1 Z 4 EO einen Exekutionstitel.
+
+## § 23
+<!-- {"label":"§ 23","id":"NOR12096161","since":"1970-07-01"} -->
+
+**Verlängerung der Räumungsfrist**
+§ 23. (1) Kann ein Hausbesorger in den Fällen der §§ 18 bis 21 für die von ihm zu räumende Dienstwohnung keinen oder nur einen offenbar unzulänglichen Ersatz finden, so hat ihm das Bezirksgericht, in dessen Sprengel das Haus liegt, auf Antrag eine Verlängerung der Räumungsfrist zu bewilligen, wenn die besonderen Umstände des Falles eine solche Verzögerung der Räumung ohne unverhältnismäßige Nachteile für das Haus, den Hauseigentümer oder die Hausbewohner zulassen.
+(2) Der Antrag ist in den Fällen des § 18 spätestens 14 Tage, in den Fällen der §§ 20 und 21 spätestens vier Tage vor Ablauf der Räumungsfrist zu stellen. Das Gericht hat darüber den Hauseigentümer einzuvernehmen und nach den Bestimmungen der Exekutionsordnung zu entscheiden. Das Verfahren ist tunlichst zu beschleunigen.
+(3) Die Verlängerung der Räumungsfrist ist bis zu einem kalendermäßig bestimmten Termin, und zwar in den Fällen der §§ 18 und 21 um höchstens fünf Monate, in den Fällen des § 20 um höchstens vier Wochen zu bewilligen.
+(4) Die Verlängerung ist auf Antrag des Hauseigentümers auf einen Teil der Wohnung zu beschränken, wenn es zur Unterbringung des nachfolgenden Hausbesorgers und seiner Einrichtung notwendig ist.
+(5) Während der Dauer der Verlängerung der Räumungsfrist steht es dem Hauseigentümer frei, die Weiterleistung der Hausbesorgerdienste gegen Fortleistung des Entgeltes vom Hausbesorger zu verlangen. In diesem Falle ist Abs. 4 nicht anzuwenden. Verweigert der Hausbesorger während der Dauer der Verlängerung die Dienste oder tritt ein Grund ein, der den Hauseigentümer gemäß § 20 zur Entlassung berechtigt, so ist auf dessen Antrag nach Einvernehmung des Hausbesorgers (§ 56 EO) die Verlängerung zu widerrufen und, wenn die ursprüngliche Räumungsfrist bereits abgelaufen ist, eine neue Räumungsfrist zu bestimmen, die auf das zur freiwilligen Räumung unbedingt erforderliche Ausmaß zu beschränken ist.
+(6) Die Rechtsmittelfrist gegen Beschlüsse nach Abs. 1 bis 5 beträgt 14 Tage.
+(7) Gegen die Entscheidung des Gerichtes zweiter Instanz über einen Antrag auf Verlängerung der Räumungsfrist oder auf Widerruf der Verlängerung findet kein Rechtsmittel statt.
+(8) In diesem Verfahren findet kein Kostenersatz zwischen den Parteien statt.
+(9) Die Frist, mit deren Ablauf gemäß § 575 letzter Absatz ZPO Exekutionstitel auf Räumung außer Kraft treten, beträgt für die Dienstwohnung des Hausbesorgers sechs Monate.
+
+## § 24
+<!-- {"label":"§ 24","id":"NOR12096162","since":"1970-07-01"} -->
+
+**Räumungsfrist nach dem Tod des Hausbesorgers**
+§ 24. (1) Stirbt der Hausbesorger, so ist die Dienstwohnung von den Hinterbliebenen zu räumen.
+(2) Die Räumungsfrist beträgt einen Monat, wenn das Dienstverhältnis des verstorbenen Hausbesorgers ohne Unterbrechung weniger als fünf Jahre gedauert hat. Sie erhöht sich auf zwei Monate, wenn das Dienstverhältnis ohne Unterbrechung fünf Jahre, auf drei Monate, wenn es zehn Jahre gedauert hat.
+(3) Die Räumungsfrist beträgt unter der Voraussetzung, daß die Hinterbliebenen die Hausbesorgerdienste weiter verrichten, drei Monate. Sie erhöht sich auf fünf Monate, wenn das Dienstverhältnis des verstorbenen Hausbesorgers zwei Jahre gedauert hat.
+(4) Der Lauf der Räumungsfrist gemäß Abs. 2 und 3 beginnt mit dem Tag des Todes des Hausbesorgers. Die Räumungsfrist kann gerichtlich verlängert werden. Hiebei finden die Bestimmungen, die im § 23 für die Verlängerung der Räumungsfrist im Falle der Kündigung (§ 18) vorgesehen sind, sinngemäß Anwendung.
+(5) Der Hauseigentümer kann die sofortige Räumung eines Teiles der Wohnung verlangen, soweit es zur Unterbringung des nachfolgenden Hausbesorgers und seiner Einrichtung erforderlich ist. Dieses Recht steht jedoch dem Hauseigentümer so lange nicht zu, als die Hinterbliebenen die Hausbesorgerdienste gegen Fortleistung des Entgeltes verrichten.
+
+## § 25
+<!-- {"label":"§ 25","id":"NOR12096163","since":"1970-07-01"} -->
+
+**Zeugnis**
+§ 25. Der Hauseigentümer ist verpflichtet, dem Hausbesorger bei Beendigung des Dienstverhältnisses ein schriftliches Zeugnis über die Dauer und Art der Dienstleistung auszustellen. Andere Angaben darf das Zeugnis nicht enthalten.
+
+## § 26
+<!-- {"label":"§ 26","id":"NOR12096164","since":"1970-07-01"} -->
+
+**Sicherstellung**
+§ 26. (1) Dem Hauseigentümer ist es verboten, Sicherstellungen vom Hausbesorger zu verlangen oder entgegenzunehmen, es sei denn, daß der Hausbesorger vom Hauseigentümer auf Grund einer Vereinbarung mit der Einhebung des Mietzinses betraut ist. In diesem Falle kann der Hauseigentümer zur Sicherstellung des Mietzinses eine dem anvertrauten Betrage entsprechende Sicherstellung in Form vinkulierter Wertpapiere oder solcher Einlagebücher verlangen.
+(2) Sicherstellungen, die entgegen den Vorschriften dieses Bundesgesetzes geleistet wurden, können vom Hausbesorger jederzeit zurückgefordert werden.
+
+## § 27
+<!-- {"label":"§ 27","id":"NOR12096165","since":"1970-07-01"} -->
+
+**Rechtsunwirksame Vereinbarungen**
+§ 27. Vereinbarungen, wonach jemand für die Überlassung eines Hausbesorgerpostens dem Hauseigentümer, dem allfälligen früheren Hausbesorger oder sonst jemandem etwas zu leisten hat, sind rechtsunwirksam.
+
+## § 28
+<!-- {"label":"§ 28","id":"NOR12096166","since":"1970-07-01"} -->
+
+**Zwingende Vorschriften**
+§ 28. Die Rechte, die dem Hausbesorger auf Grund der Bestimmungen des § 4 Abs. 3, der §§ 7, 8 und 10, des § 13 – sofern nicht gemäß dessen Abs. 5 auf den Anspruch auf Dienstwohnung schriftlich verzichtet wurde –, der §§ 14, 15, 17 Abs. 2, 18, 19, 21 und 23 bis 26 zustehen, können durch Vereinbarung weder aufgehoben noch beschränkt werden.
+
+## § 30
+<!-- {"label":"§ 30","id":"NOR12096168","since":"1970-07-01"} -->
+
+**Übergangsbestimmungen**
+§ 30. (1) Dieses Bundesgesetz ist, mit Ausnahme der Bestimmung über die Mindestzahl der Räume (§ 13 Abs. 1), aus denen die Dienstwohnung des Hausbesorgers zu bestehen hat, auch auf Dienstverträge anzuwenden, die am Tage seines Inkrafttretens schon bestehen.
+(2) Die Bestimmung über die Mindestgröße und Mindestausstattung der Dienstwohnung (§ 13 Abs. 1) findet Anwendung auf Gebäude, für die die Baubewilligung nach Inkrafttreten dieses Bundesgesetzes erteilt wird.
+(3) Dienstwohnungen in Gebäuden, für die die Baubewilligung nach dem Inkrafttreten des Bundesgesetzes vom 23. Jänner 1957, BGBl. Nr. 27, das ist der 1. April 1957, erteilt wurden, oder Dienstwohnungen in Gebäuden, in denen nach diesem Zeitpunkt ein Hausbesorgerposten neu geschaffen wurde, haben aus mindestens einem Wohn- und einem Kochraum zu bestehen.
