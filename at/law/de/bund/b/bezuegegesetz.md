@@ -665,7 +665,7 @@ Artikel VIb
 - 2. Der für Ansprüche nach Z 1 zu leistende Beitrag erhöht sich für die Zeit vom 1. Jänner 1996 bis zum 31. Dezember 1996 um 3,99% der Bemessungsgrundlage.
 
 ## Art. 7 § 45
-<!-- {"label":"Art. 7 § 45","id":"NOR12015863","since":"1996-05-01","amended_by":"BGBl. Nr. 201/1996"} -->
+<!-- {"label":"Art. 7 § 45","id":"NOR12015579","since":"1996-08-01","amended_by":"BGBl. Nr. 392/1996"} -->
 
 ABSCHNITT III
 **Artikel VII**
@@ -699,6 +699,9 @@ ABSCHNITT III
 (11) In der Fassung des Bundesgesetzes BGBl. Nr. 201/1996 treten in Kraft:
 - 1. § 26 Abs. 1 und 3, § 37, § 44c Abs. 1 und 3 und § 49 mit 1. Mai 1996,
 - 2. § 44m mit 1. Juni 1996.
+(12) Die §§ 29a Abs. 2, 29b, 36 Abs. 2, 44g Abs. 2 und 44h in der Fassung des Bundesgesetzes BGBl. Nr. 375/1996 treten mit 1. Mai 1996 in Kraft.
+(13) (Verfassungsbestimmung) § 16a Abs. 1 Z 3 und § 36 Abs. 3 in der Fassung des Bundesgesetzes BGBl. Nr. 392/1996 treten mit 1. Jänner 1997 in Kraft.
+(14) § 2 Abs. 5, § 10 Abs. 1, § 12 Abs. 1, § 18, § 23g Abs. 1, Art. IIIb (§ 23j) samt Überschrift, § 31, § 34, § 44 Abs. 1, § 44j und § 49c in der Fassung des Bundesgesetzes BGBl. Nr. 392/1996 und die Aufhebung des § 23c Abs. 5, des § 23h Abs. 2 und 3 und des § 23i durch das Bundesgesetz BGBl. Nr. 392/1996 treten mit 1. Jänner 1997 in Kraft.
 
 ## Art. 7 § 45a
 <!-- {"label":"Art. 7 § 45a","id":"NOR12015427","since":"1995-05-01","amended_by":"BGBl. Nr. 297/1995"} -->
