@@ -30,6 +30,16 @@ Bezüge
 (2) Der Monatsbezug besteht aus dem Gehalt und allfälligen Zulagen (Dienstalterszulagen, Dienstzulagen, Verwaltungsdienstzulage, Verwendungszulage, Pflegedienstzulage, Pflegedienst-Chargenzulage, Ergänzungszulagen, Exekutivdienstzulage, Heeresdienstzulage, Omnibuslenkerzulage, Erzieherzulage, Wachdienstzulage, Truppendienstzulage, Truppenverwendungszulage, Haushaltszulage, Teuerungszulagen).
 (3) Außer den Monatsbezügen gebührt dem Beamten für jedes Kalendervierteljahr eine Sonderzahlung in der Höhe von 50 vH des Monatsbezuges, der ihm für den Monat der Auszahlung zusteht. Steht ein Beamter während des Kalendervierteljahres, für das die Sonderzahlung gebührt, nicht ununterbrochen im Genuß des vollen Monatsbezuges, so gebührt ihm als Sonderzahlung nur der entsprechende Teil. Als Monat der Auszahlung gilt bei Ausscheiden aus dem Dienststand jedenfalls der Monat des Ausscheidens aus dem Dienststand.
 
+## § 6
+<!-- {"label":"§ 6","id":"NOR12098110","since":"1978-01-01","amended_by":"BGBl. Nr. 662/1977"} -->
+
+Anfall und Einstellung des Monatsbezuges
+§ 6. (1) Der Anspruch auf den Monatsbezug beginnt mit dem auf den Tag des Dienstantrittes nächstfolgenden Monatsersten oder, wenn der Dienst an einem Monatsersten angetreten wird, mit diesem Tage. Der Anspruch auf Monatsbezug beginnt auch dann mit einem Monatsersten, wenn der Dienst zwar nicht am Ersten des Monats, wohl aber am ersten Arbeitstag des betreffenden Monats angetreten wird.
+(2) Der Anspruch auf den Monatsbezug endet mit Ablauf des Monates, in dem der Beamte aus dem Dienststand ausscheidet.
+(3) Änderungen des Monatsbezuges werden mit dem auf den maßgebenden Tag folgenden Monatsersten oder, wenn der maßgebende Tag der Monatserste ist, mit diesem Tag wirksam. Maßgebend ist, unbeschadet der Bestimmungen der Abs. 4 und 5, wenn die Änderungen keiner bescheidmäßigen Verfügung bedürfen, der Tag des die Änderung bewirkenden Ereignisses, wenn sie durch Bescheid verfügt werden, der im Bescheid festgesetzte Tag oder, wenn ein solcher nicht festgesetzt ist, der Tag des Eintrittes der Rechtskraft des Bescheides.
+(4) Hat der Beamte die Meldung nach § 5 Abs. 6 rechtzeitig erstattet, so gebührt die Haushaltszulage oder die Erhöhung der Haushaltszulage schon ab dem Monat, in dem die Voraussetzungen für den Anspruch eintreten.
+(5) Hat der Beamte die Meldung nach § 5 Abs. 6 nicht rechtzeitig erstattet, so gebührt die Haushaltszulage oder die Erhöhung der Haushaltszulage erst von dem der Meldung nächstfolgenden Monatsersten oder, wenn die Meldung an einem Monatsersten erstattet wurde, von diesem Tag an.
+
 ## § 7
 <!-- {"label":"§ 7","id":"NOR12097668","since":"1976-01-01","amended_by":"BGBl. Nr. 396/1975"} -->
 
@@ -203,6 +213,45 @@ für den Dekan 70 000 60 000 45 000 30 000
 (8) Die Amtszulage erhöht sich jeweils zum 1. Oktober eines Jahres um den Hundertsatz, um den der Gehalt eines Beamten der Allgemeinen Verwaltung der Gehaltsstufe 2 der Dienstklasse V einschließlich einer allfälligen Teuerungszulage in dem dem jeweiligen 1. Oktober vorangegangen Jahr ansteigt.
 (9) Die Amtszulage ist jeweils zur Hälfte am 31. Jänner und am 30. Juni auszuzahlen.
 
+## § 52
+<!-- {"label":"§ 52","id":"NOR12098114","since":"1978-01-01","amended_by":"BGBl. Nr. 662/1977"} -->
+
+Besoldungsrechtliche Begünstigungen für ordentliche
+Universitätsprofessoren und für ordentliche und
+außerordentliche Hochschulprofessoren
+§ 52. (1) Soweit es zur Gewinnung eines Wissenschaftlers oder Künstlers aus dem In- oder Ausland notwendig ist, kann der Bundespräsident bei der Ernennung zum ordentlichen Universitätsprofessor oder zum ordentlichen oder außerordentlichen Hochschulprofessor folgende besoldungsrechtliche Begünstigungen gewähren:
+- 1. einen höheren als den nach § 48 gebührenden Gehalt;
+- 2. eine höhere als die nach den §§ 51 und 51a gebührende Kollegiengeldabgeltung;
+- 3. den Ersatz der Reise- und Frachtkosten, die durch die Wohnsitzverlegung aus Anlaß der Ernennung entstehen, und einen Haushaltszuschuß bis zur Höhe der Trennungsgebühr für die Zeit, in der der Universitäts(Hochschul)professor gezwungen ist, einen doppelten Haushalt zu führen.
+(2) Die Begünstigungen nach Abs. 1 Z 1 und 2 kann der Bundespräsident auch gewähren, um die Berufung eines ordentlichen Universitätsprofessors oder eines ordentlichen oder außerordentlichen Hochschulprofessors in das Ausland oder die Annahme einer Stellung außerhalb des Hochschulwesens im In- oder Ausland abzuwehren.
+(3) Eine Begünstigung nach Abs. 1 darf nur gewährt werden, wenn der Wissenschaftler oder Künstler sich vor seiner Ernennung zum Universitäts(Hochschul)professor schriftlich verpflichtet, innerhalb von drei Jahren nach seinem Dienstantritt seinen Arbeitsplatz nicht aufzugeben.
+(4) Tritt ein Universitäts(Hochschul)professor, dem eine Begünstigung nach Abs. 1 gewährt worden ist, innerhalb der im Abs. 3 genannten Frist aus dem Bundesdienst aus, so sind die Leistungen aus einer nach Abs. 1 Z 3 gewährten Begünstigung dem Bund zu ersetzen.
+
+## § 54
+<!-- {"label":"§ 54","id":"NOR12098115","since":"1978-01-01","amended_by":"BGBl. Nr. 662/1977"} -->
+
+Abfertigung
+§ 54. (1) Universitäts(Hochschul)assistenten, deren Dienstverhältnis durch Ablauf der Bestellungsdauer endet, gebührt eine Abfertigung. Die Abfertigung gebührt jedoch Universitäts(Hochschul)assistenten, die keinen Antrag auf Weiterbestellung gestellt haben, nur dann, wenn der unmittelbare Vorgesetzte (§ 4 Abs. 3 des Hochschulassistentengesetzes) schriftlich bestätigt, daß eine Weiterbestellung nicht befürwortet wird.
+(2) Die Abfertigung beträgt, soweit nicht die Abs. 3 oder 4
+anzuwenden sind, nach einer Verwendungsdauer als
+Universitäts(Hochschul)assistent
+von mehr als 2 Jahren ..................... 5 Monatsbezüge,
+von 6 Jahren .............................. 8 Monatsbezüge,
+und von 10 Jahren ......................... 10 Monatsbezüge.
+(3) Die Abfertigung für Universitäts(Hochschul)assistenten,
+die nach § 6 Abs. 6 des Hochschulassistentengesetzes 1962, BGBl.
+Nr. 216, weiter bestellt wurden und die die Lehrbefugnis als
+Universitätsdozent oder eine gleichzuhaltende künstlerische oder
+praktische Eignung besitzen, beträgt, soweit nicht Abs. 4
+anzuwenden ist, nach einer Verwendungsdauer
+von 10 Jahren ............................ 12 Monatsbezüge,
+von 12 Jahren ............................ 14 Monatsbezüge,
+von 14 Jahren ............................ 16 Monatsbezüge,
+von 16 Jahren ............................ 18 Monatsbezüge,
+von 18 Jahren ............................ 20 Monatsbezüge.
+(4) Die Abfertigung eines Universitäts(Hochschul)assistenten, dessen Dienstverhältnis gemäß Abs. 1 geendet hat und der eine ihm angetragene Planstelle im Bundesdienst, für die volle Hochschulbildung vorgeschrieben ist, nicht angenommen hat, darf jedoch im Falle des Abs. 2 fünf Monatsbezüge und im Falle des Abs. 3 zwölf Monatsbezüge nicht übersteigen.
+(5) Wird ein ehemaliger Universitäts(Hochschul)assistent, der eine Abfertigung erhalten hat, innerhalb von vier Jahren wieder in den Bundesdienst aufgenommen, so ist er verpflichtet, die Abfertigung nach Abs. 2 bis 4 soweit zu erstatten, als die ihrer Berechnung zugrunde gelegte Zahl der Monatsbezüge höher ist als die Zahl der Monatsentgelte einschließlich allfälliger Haushaltszulagen, die einem Vertragsbediensteten des Bundes mit gleicher für die Bemessung der Abfertigung anrechenbarer Dienstzeit zusteht. Der Erstattungsbetrag ist unter sinngemäßer Anwendung des § 13a Abs. 2 bis 4 hereinzubringen.
+
 ## § 62
 <!-- {"label":"§ 62","id":"NOR12098085","since":"1977-06-01","amended_by":"BGBl. Nr. 318/1977"} -->
 
@@ -218,6 +267,12 @@ für den Dekan 70 000 60 000 45 000 30 000
 <!-- {"label":"§ 64","id":"NOR12098087","since":"1977-06-01","amended_by":"BGBl. Nr. 318/1977"} -->
 
 § 64. (Anm.: Aufgehoben durch das Bundesgesetz BGBl. Nr.318/1977)
+
+## § 66
+<!-- {"label":"§ 66","id":"NOR12098116","since":"1978-01-01","amended_by":"BGBl. Nr. 662/1977"} -->
+
+Dienstalterszulage
+§ 66. Dem Beamten des Schulaufsichtsdienstes, der vier Jahre in der höchsten Gehaltsstufe verbracht hat, gebührt eine ruhegenußfähige Dienstalterszulage in der Höhe von eineinhalb Vorrückungsbeträgen. Die Bestimmungen der §§ 8 und 10 sind sinngemäß anzuwenden.
 
 ## § 67
 <!-- {"label":"§ 67","id":"NOR12094258","since":"1956-02-01"} -->
@@ -364,7 +419,7 @@ Artikel II
 Art. III der 28. Gehaltsgesetz-Novelle, BGBl. Nr. 396/1975, ist ab 1. September 1976 auch auf die Schulversuche gemäß Art. II und III der 5. Schulorganisationsgesetz-Novelle, BGBl. Nr. 323/1975, anzuwenden.
 
 ## Art. 3
-<!-- {"label":"Art. 3","id":"NOR12161251","since":"1973-09-01"} -->
+<!-- {"label":"Art. 3","id":"NOR12161266","since":"1978-01-01"} -->
 
 Artikel III
 (Anm.: Zu § 55 des Gehaltsgesetzes 1956, BGBl. Nr. 54)
@@ -415,14 +470,13 @@ Artikel V
 Werden eine Verbesserung der besoldungsrechtlichen Stellung auf Grund des Art. III Abs. 1 bis 9 und 11 der 19. Gehaltsgesetz-Novelle bzw. des Art. X der 20. Gehaltsgesetz-Novelle und eine Beförderung oder Ernennung auf einen anderen Dienstposten mit demselben Tag wirksam, so ist der Beamte so zu behandeln, als ob die angeführte Verbesserung der besoldungsrechtlichen Stellung zuerst wirksam geworden wäre. Art. III Abs. 10 der 19. Gehaltsgesetz-Novelle ist anzuwenden.
 
 ## Art. 6
-<!-- {"label":"Art. 6","id":"NOR12161233","since":"1972-12-01"} -->
+<!-- {"label":"Art. 6","id":"NOR12161257","since":"1978-01-01"} -->
 
-Artikel VI
-(Anm.: Zu den §§ 15 bis 20a des Gehaltsgesetzes 1956, BGBl. Nr. 54)
-(1) Die nach den Bestimmungen des Gehaltsgesetzes 1956 in der vor dem Inkrafttreten des Art. I (Anm.: d.h. vor dem 1. Dezember 1972) geltenden Fassung gewährten laufenden Nebengebühren sind so lange weiter auszuzahlen, bis nach den Bestimmungen der §§ 15 bis 20a des Gehaltsgesetzes 1956 in der Fassung des Art. I Z 3 über den Anspruch oder die Gewährung von Nebengebühren entschieden wurde.
-(2) Die gemäß Abs. 1 weiter ausgezahlten Nebengebühren sind auf die nach den §§ 15 bis 20a des Gehaltsgesetzes 1956 in der Fassung des Art. I Z 3 für die gleiche Zeit gebührenden oder gewährten Nebengebühren anzurechnen.
-(3) Die nach § 18 des Gehaltsgesetzes 1956 in der vor dem Inkrafttreten des Art. I Z 3 (Anm.: d.h. vor dem 1. Dezember 1972) geltenden Fassung im Ausmaß von Vorrückungsbeträgen gewährten Nebengebühren für eine der im § 30a Abs. 1 umschriebenen Leistungen gelten ab dem Inkrafttreten des Art. I Z 5 (Anm.: d.h. ab dem 1. Dezember 1972) als Verwendungszulage im Sinne des § 30a des Gehaltsgesetzes 1956 in der Fassung des Art. I Z 5. Wurden solche Zulagen jedoch nicht aus einem der im § 30a Abs. 1 angeführten Gründe gewährt, so gelten sie als pauschalierte Vergütung von Überstunden.
-(4) Die nach den bisherigen Bestimmungen den Bediensteten der Post- und Telegraphenverwaltung gewährte Belastungszulage ist mit dem Inkrafttreten des § 30 des Gehaltsgesetzes 1956 in der Fassung des Art. I Z 5 einzustellen.
+**Artikel VI**
+**(Anm.: aus BGBl. Nr. 662/1977, zu den §§ 57 bis 59, BGBl. Nr. 54/1956)**
+(1) Die §§ 57 bis 59 des Gehaltsgesetzes 1956 in der Fassung des Art. I sind auf das Bundesinstitut für Erwachsenenbildung St. Wolfgang sinngemäß mit der Maßgabe anzuwenden, daß dieses Bundesinstitut der Dienstzulagengruppe III zuzuzählen ist.
+(2) Leitern von Schulen der Dienstzulagengruppe I, denen auf Grund einer Verordnung gemäß § 57 Abs. 6 des Gehaltsgesetzes 1956 für die Leitung ihrer Schule eine um 15 vH erhöhte Dienstzulage zusteht und die zusätzlich eine Abendschule leiten, gebührt an Stelle der Erhöhung der Dienstzulage um 15 vH eine Erhöhung der Dienstzulage um 25 vH.
+(3) Nebengebühren, die bisher für die Ausübung der im Abs. 1 und 2 angeführten Funktionen gebührten, sind mit Wirkung vom 1. Jänner 1978 einzustellen. Solche Nebengebühren sind soweit sie für Zeiträume nach dem 31. Dezember 1977 ausbezahlt wurden auf die nach den Abs. 1 und 2 gebührenden Dienstzulagen anzurechnen.
 
 ## Art. 7
 <!-- {"label":"Art. 7","id":"NOR12161234","since":"1972-12-01"} -->
@@ -440,3 +494,17 @@ Artikel XII
 (1) Hat ein Beamter aus dem Anlaß der Anrechnung von Vordienstzeiten für die Vorrückung oder für die Bemessung des Ruhegenusses dem Bund eine Abfertigung erstattet, die er seinerzeit aus öffentlichen Mitteln erhalten hat, so ist ihm der Erstattungsbetrag auf Antrag zurückzugeben.
 (2) In den Fällen, in denen Zeiträume, die der seinerzeitigen Abfertigung zugrunde gelegt wurden, nach dem 27. April 1945 zur Berechnung einer nicht erstatteten Abfertigung herangezogen wurden, ist nur der Unterschied zwischen dem Betrag zurückzugeben, den der Beamte auf Grund der Auflösung des seinerzeitigen Dienstverhältnisses als Abfertigung erhalten hat, und dem Betrag, den der Beamte aus Anlaß der Anrechnung von Vordienstzeiten dem Bunde tatsächlich erstattet hat.
 (3) Dem Beamten sind ferner auf Antrag jene Abfertigungsbeträge auszuzahlen, auf die er nach dem 27. April 1945 anläßlich der Beendigung eines Bundesdienstverhältnisses verzichtet hat, wenn er binnen drei Monaten nach Beendigung dieses Dienstverhältnisses ein anderes Bundesdienstverhältnis eingegangen ist und die erstgenannte Bundesdienstzeit nicht der Bemessung einer später ausgezahlten Abfertigung zugrundegelegt wurde.
+
+## Anl. 1
+<!-- {"label":"Anl. 1","id":"NOR12098113","since":"1978-01-01","amended_by":"BGBl. Nr. 662/1977"} -->
+
+Anlage
+-------------------
+zu § 12 Abs. 2 Z 8
+des Gehaltsgesetzes 1956
+Das Höchstausmaß für die Berücksichtigung der Zeit des Hochschulstudiums nach § 12 Abs. 2 Z 8 des Gehaltsgesetzes 1956 beträgt:
+- a) sieben Jahre für die Studienrichtungen Chemie, Nachrichtentechnik und Elektrotechnik;
+- b) sechs Jahre für die Studienrichtungen Bauingenieurwesen, Medizin, Schiffstechnik und Technische Chemie;
+- c) fünfeinhalb Jahre für die Studienrichtungen Physik, Architektur, Maschinenbau, Technische Physik, Wirtschaftsingenieurwesen, Kulturtechnik, Bergwesen, Hüttenwesen, Erdölwesen und Markscheidewesen;
+- d) fünf Jahre für die Studienrichtungen Theologie, Psychologie, Tierheilkunde, Feuerungs- und Gastechnik, Papier- und Zellstofftechnik, Vermessungswesen und Forstwirtschaft;
+- e) viereinhalb Jahre für alle übrigen Studienrichtungen.
