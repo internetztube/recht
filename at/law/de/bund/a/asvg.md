@@ -1262,10 +1262,7 @@ monatlich für jeden Familienangehörigen gemäß § 123 des im Präsenz- oder A
 <!-- {"label":"§ 57a","id":"NOR40036077","since":"2002-10-01","amended_by":"BGBl. I Nr. 155/2002"} -->
 
 **Beiträge in der Krankenversicherung der Lehrlinge**
-§ 57a. Für Lehrlinge ist jener Teil des allgemeinen Beitrages gemäß § 51 Abs. 1 Z 1 und des Zusatzbeitrages gemäß § 51b Abs. 1, der
-- 1. für die Dauer der ersten zwei Jahre der Lehrzeit auf den Versicherten und
-- 2. für die Dauer der ersten drei Jahre der Lehrzeit auf den Dienstgeber
-entfällt, aus Mitteln der Krankenversicherung zu zahlen.
+§ 57a. Für Lehrlinge, die sich in einem aufrechten Lehrverhältnis befinden, ist jener Teil des allgemeinen Beitrages nach § 51 Abs. 1 Z 1 und des Zusatzbeitrages nach § 51b Abs. 1, der für die Dauer der ersten zwei Jahre der Lehrzeit auf den Versicherten und auf den Dienstgeber entfällt, aus Mitteln der Krankenversicherung zu zahlen.
 
 ## § 58
 <!-- {"label":"§ 58","id":"NOR40023515","since":"2002-01-01","amended_by":"BGBl. I Nr. 99/2001"} -->
@@ -8150,7 +8147,7 @@ für jeden Versicherungsmonat für Zeiten der Kindererziehung erhöht. Abs. 12 z
 (4) Die §§ 14 Abs. 1 Z 2a und 51 Abs. 1 Z 1 lit. a in der Fassung des Bundesgesetzes BGBl. I Nr. 138/1998 treten zu dem Zeitpunkt in Kraft, zu dem der Bundesminister für Arbeit, Gesundheit und Soziales durch Verordnung feststellt, daß die nach den dienstrechtlichen Bestimmungen eines Landes als Landes- oder Gemeindeangestellte geltenden Personen – soweit sie in handwerklicher Verwendung stehen – den übrigen Vertragsbediensteten gleichgestellt sind.
 (5) Vor dem 1. August 1998 in der Pensionsversicherung der Angestellten zurückgelegte Zeiten einer Beschäftigung bei einem Unternehmen im Sinne des Eisenbahngesetzes 1957, BGBl. Nr. 60, oder bei der Versicherungsanstalt der österreichischen Eisenbahnen sind hinsichtlich der Leistungszugehörigkeit und der Leistungszuständigkeit gemäß den §§ 245 und 246 so zu behandeln, wie wenn die §§ 14 Abs. 1 Z 10 und 11, 25 Abs. 1 Z 2 sowie 29 Abs. 2 Z 1 bis 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 138/1998 bereits seit dem 1. Jänner 1956 in Kraft stünden. Dies gilt auch für bereits zuerkannte und bestehende Pensionsleistungen.
 (6) Für Personengruppen gemäß § 22a Abs. 1, die bereits am 31. Juli 1998 in die Zusatzversicherung in der Unfallversicherung einbezogen sind und für die im Kalenderjahr 1998 gemäß § 74a Abs. 1 ein Beitrag von 24 S zu entrichten ist, können die antragsberechtigten Körperschaften bis zum 31. Dezember 1998 erklären, mit Wirksamkeit ab 1. August 1998 auf den erweiterten Unfallversicherungsschutz gemäß § 176 Abs. 1 Z 7 lit. b zu verzichten.
-(7) Abweichend von § 51 Abs. 3 Z 2 ist für Personen, die nach dem 30. Juni 1998 und vor dem 1. Jänner 2004 in ein Lehrverhältnis (§ 4 Abs. 1 Z 2) eintreten, für die Dauer des ersten Lehrjahres der allgemeine Beitrag zur Unfallversicherung aus Mitteln der Unfallversicherung zu zahlen.
+(7) Abweichend von § 51 Abs. 3 Einleitung ist für Lehrlinge für die Dauer des gesamten Lehrverhältnisses der allgemeine Beitrag zur Unfallversicherung aus Mitteln der Unfallversicherung zu zahlen.
 (8) Die §§ 70 Abs. 2 und 70a Abs. 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 138/1998 sind erstmals für das Beitragsjahr 1998 anzuwenden.
 (9) § 70a Abs. 1 in der bis zum Ablauf des 31. Dezember 1999 geltenden Fassung ist in den Kalenderjahren 1997, 1998 und 1999 mit der Maßgabe anzuwenden, daß eine Pflichtversicherung auf Grund eines Pensionsbezuges einer Krankenversicherung auf Grund einer Erwerbstätigkeit gleichzuhalten ist.
 (10) § 90 in der Fassung des Bundesgesetzes BGBl. I Nr. 139/1997 ist auf Alterspensionen gemäß den §§ 253 bzw. 276 mit Stichtag vor dem 1. Juli 1993 nicht anzuwenden. Hat irgendwann in der Zeit zwischen dem 1. Juli 1993 und dem 31. Juli 1998 eine solche Pension auf Grund gleichzeitigen Bezuges von Krankengeld geruht, so kann der (die) Pensionsbezieher(in) beantragen, daß die ruhendgestellten Beträge erstattet werden; ein solcher Antrag ist bis zum 31. Dezember 1998 beim zuständigen Pensionsversicherungsträger zu stellen.
