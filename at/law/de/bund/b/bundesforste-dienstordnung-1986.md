@@ -203,7 +203,7 @@ Bezüge
 (4) Außer den Monatsbezügen gebührt dem Bediensteten für jedes Kalendervierteljahr eine Sonderzahlung in der Höhe von 50 vH des Monatsbezuges, der ihm für den Monat der Auszahlung zusteht. Steht ein Bediensteter während des Kalendervierteljahres, für das die Sonderzahlung gebührt, nicht ununterbrochen im Genuß des vollen Monatsbezuges, so gebührt ihm als Sonderzahlung nur der entsprechende Teil. Als Monat der Auszahlung gilt bei Ausscheiden aus dem Dienstverhältnis jedenfalls der Monat des Ausscheidens.
 
 ## § 21
-<!-- {"label":"§ 21","id":"NOR12103766","since":"1989-01-01","amended_by":"BGBl. Nr. 738/1988"} -->
+<!-- {"label":"§ 21","id":"NOR12103772","since":"1990-01-01","amended_by":"BGBl. Nr. 738/1988"} -->
 
 Gehalt
 § 21. (1) Das Gehalt des Bediensteten wird durch die Verwendungsgruppe und in ihr durch die Gehaltsstufe bestimmt.
@@ -267,14 +267,14 @@ vollendeten Lebensjahr I Schilling
 (BGBl. Nr. 384/1977, Art. I Z 2)
 
 ## § 24
-<!-- {"label":"§ 24","id":"NOR12103767","since":"1989-01-01","amended_by":"BGBl. Nr. 738/1988"} -->
+<!-- {"label":"§ 24","id":"NOR12103773","since":"1990-01-01","amended_by":"BGBl. Nr. 738/1988"} -->
 
 Dienstalterszulage
 § 24. (1) Den Bediensteten gebührt nach zwei in der höchsten Gehaltsstufe ihrer Verwendungsgruppe verbrachten Jahren eine Dienstalterszulage.
 (2) Die Dienstalterszulage beträgt in der Verwendungsgruppe A 1 553 S, in der Verwendungsgruppe B 1 341 S, in der Verwendungsgruppe C 917 S und in der Verwendungsgruppe D 775 S. Sie erhöht sich nach vier in der höchsten Gehaltsstufe verbrachten Jahren auf das doppelte Ausmaß der vorgenannten Beträge.
 
 ## § 25
-<!-- {"label":"§ 25","id":"NOR12103768","since":"1989-01-01","amended_by":"BGBl. Nr. 738/1988"} -->
+<!-- {"label":"§ 25","id":"NOR12103774","since":"1990-01-01","amended_by":"BGBl. Nr. 738/1988"} -->
 
 Verwendungszulagen
 § 25. (1) Bediensteten, die durch schriftliche Verfügung der Generaldirektion mit einem der im Abs. 3 genannten Arbeitsplätze definitiv betraut werden, gebührt für die Dauer der Betrauung mit dem Arbeitsplatz eine Verwendungszulage.
@@ -354,7 +354,7 @@ erhöht sich um 50 vH.
 (7) Die für die Vertragsbediensteten des Bundes geltenden gesetzlichen Bestimmungen über den Zeitpunkt der Vorrückung sind auf die Vorrückung in höhere Zulagenstufen sinngemäß anzuwenden.
 
 ## § 28
-<!-- {"label":"§ 28","id":"NOR12104258","since":"1989-08-01","amended_by":"BGBl. Nr. 500/1989"} -->
+<!-- {"label":"§ 28","id":"NOR12104270","since":"1990-01-01","amended_by":"BGBl. Nr. 500/1989"} -->
 
 **Zuschläge zu den Verwendungszulagen**
 § 28. (1) Den Bediensteten, auf die § 14 Abs. 1 anzuwenden ist, gebührt nach Maßgabe der folgenden Bestimmungen ein Zuschlag zur Verwendungszulage. Die Höhe dieses Zuschlages richtet sich nach dem Grad der Arbeitsbelastung.
@@ -412,7 +412,7 @@ für jeden vollen Punkt;
 (15) Übt ein Bediensteter eine Tätigkeit auf einem anderen Arbeitsplatz vorübergehend, jedoch nicht vertretungsweise, aber zur Unterstützung des Bediensteten, der mit der Wahrnehmung der Aufgaben dieses Arbeitsplatzes betraut ist, aus, so tritt aus diesem Anlaß in den Zuschlägen zur Verwendungszulage beider Bediensteter keine Änderung ein.
 
 ## § 29
-<!-- {"label":"§ 29","id":"NOR12104259","since":"1989-08-01","amended_by":"BGBl. Nr. 500/1989"} -->
+<!-- {"label":"§ 29","id":"NOR12104261","since":"1990-01-01","amended_by":"BGBl. Nr. 500/1989"} -->
 
 Dienstzulage
 § 29. (1) Den Bediensteten des gehobenen Forstdienstes, die mit der hauptverantwortlichen Leitung der Kanzlei einer Dienststelle betraut sind und die hiefür erforderlichen Kenntnisse durch Absolvierung eines Ausbildungslehrganges erworben haben, gebührt eine Dienstzulage.
@@ -696,7 +696,7 @@ Entschädigung für den Erholungsurlaub
 (BGBl. Nr. 384/1977, Art. I Z 3)
 
 ## § 56
-<!-- {"label":"§ 56","id":"NOR12102126","since":"1986-06-12"} -->
+<!-- {"label":"§ 56","id":"NOR12104271","since":"1990-01-01","amended_by":"BGBl. Nr. 651/1989"} -->
 
 Karenzurlaub
 § 56. (1) Dem Bediensteten kann auf sein Ansuchen ein Urlaub unter Entfall der Bezüge (Karenzurlaub) gewährt werden, sofern nicht zwingende dienstliche Gründe entgegenstehen.
@@ -820,7 +820,7 @@ Vorzeitige Auflösung des Dienstverhältnisses
 (5) Ein wichtiger Grund, der den Bediensteten zur vorzeitigen Auflösung des Dienstverhältnisses (Austritt) berechtigt, liegt insbesondere vor, wenn der Bedienstete zur Dienstleistung unfähig wird oder die Dienstleistung ohne Schaden für seine Gesundheit nicht mehr fortsetzen kann.
 
 ## § 67
-<!-- {"label":"§ 67","id":"NOR12103560","since":"1988-07-01","amended_by":"BGBl. Nr. 289/1988"} -->
+<!-- {"label":"§ 67","id":"NOR12104272","since":"1990-01-01","amended_by":"BGBl. Nr. 651/1989"} -->
 
 Abfertigung
 § 67. (1) Dem Bediensteten gebührt beim Enden des Dienstverhältnisses nach Maßgabe der folgenden Bestimmungen eine Abfertigung.
@@ -932,7 +932,7 @@ Anwartschaft
 (4) Dem früheren Ehegatten eines Bediensteten, dessen Anwartschaft auf Leistungen nach diesem Abschnitt nicht erloschen ist, gebührt ein Zuschuß, wenn er im Sinne der für Bundesbeamte geltenden pensionsrechtlichen Vorschriften versorgungsberechtigt ist.
 
 ## § 75
-<!-- {"label":"§ 75","id":"NOR12104266","since":"1989-10-21","amended_by":"BGBl. Nr. 500/1989"} -->
+<!-- {"label":"§ 75","id":"NOR12110700","since":"1990-01-01","amended_by":"BGBl. Nr. 522/1995"} -->
 
 Ausmaß der Zuschüsse
 § 75. (1) Der Zuschuß für den Bediensteten gebührt in der Höhe jenes Betrages, um den die Pension aus der gesetzlichen Pensionsversicherung abzüglich eines allfälligen Ruhensbetrages und zuzüglich allfälliger Kinderzuschüsse hinter dem nach § 76 ermittelten Vergleichsruhegenuß zuzüglich einer allfälligen Haushaltszulage, einer allfälligen nach § 77 ermittelten Nebengebührenzulage zum Vergleichsruhegenuß und einer allfälligen Teuerungszulage zurückbleibt.
@@ -941,7 +941,7 @@ Ausmaß der Zuschüsse
 (4) Pensionsleistungen aus der gesetzlichen Pensionsversicherung auf Grund einer freiwilligen Höherversicherung bleiben bei der Berechnung der Zuschüsse nach Abs. 1 bis 3 außer Betracht.
 
 ## § 76
-<!-- {"label":"§ 76","id":"NOR12104267","since":"1989-10-21","amended_by":"BGBl. Nr. 500/1989"} -->
+<!-- {"label":"§ 76","id":"NOR12110702","since":"1990-01-01","amended_by":"BGBl. Nr. 522/1995"} -->
 
 Vergleichsruhe(Versorgungs)genuß
 § 76. (1) Der Vergleichsruhegenuß (Vergleichsversorgungsgenuß) ist nach Maßgabe der Abs. 2 bis 6 nach den für die Bundesbeamten jeweils geltenden gesetzlichen Bestimmungen zu ermitteln. Für die Ermittlung der Haushaltszulage, der Zulage für die Waise und der Teuerungszulage gelten gleichfalls die für die Bundesbeamten des Ruhestandes und ihre Hinterbliebenen jeweils geltenden gesetzlichen Bestimmungen.
@@ -984,7 +984,7 @@ Todesfallbeitrag, Bestattungskostenbeitrag und Pflegekostenbeitrag
 (BGBl. Nr. 426/1985, Art. IV Z 6)
 
 ## § 81
-<!-- {"label":"§ 81","id":"NOR12103771","since":"1989-01-01","amended_by":"BGBl. Nr. 738/1988"} -->
+<!-- {"label":"§ 81","id":"NOR12104274","since":"1990-01-01","amended_by":"BGBl. Nr. 651/1989"} -->
 
 Beitrag
 § 81. (1) Der Bedienstete hat vom Tage des Dienstantrittes, frühestens jedoch vom Tage der Vollendung des 18. Lebensjahres an, neben seinem Beitrag zur gesetzlichen Pensionsversicherung einen zusätzlichen Beitrag sowie einen Beitrag von jeder Sonderzahlung zu entrichten. Hat der Bedienstete auf Grund eines Verzichtes keine Anwartschaft auf Leistungen nach diesem Abschnitt, so hat er keine Beiträge zu leisten.
@@ -1257,14 +1257,23 @@ Die für die Zeiträume nach Ablauf des Jahres 1986
 sind auf die nach diesem Bundesgesetz für dieselben Zeiträume gebührenden Bezüge (Monatsbezüge) und Nebengebühren anzurechnen. Diese Regelung gilt sinngemäß auch für pensionsrechtliche Geldansprüche nach Abschnitt VII der Bundesforste-Dienstordnung 1986.
 
 ## Art. 5
-<!-- {"label":"Art. 5","id":"NOR12161426","since":"1987-01-01"} -->
+<!-- {"label":"Art. 5","id":"NOR12161499","since":"1990-01-01"} -->
 
-Artikel V
-(1) Den vollbeschäftigten Vertragsbediensteten der Entlohnungsgruppen e, d, p 5 und p 4, deren gegenwärtiges Dienstverhältnis vor dem 1. Jänner 1984 begonnen hat und die das 18. Lebensjahr noch nicht vollendet haben, gebühren bis zur Vollendung des 18. Lebensjahres an Stelle des im § 11 Abs. 3 bzw. § 14 Abs. 3 des Vertragsbedienstetengesetzes 1948 vorgesehenen Monatsentgeltes
-- 1. ein Monatsentgelt in der Höhe des Monatsentgeltes der Entlohnungsstufe 1 abzüglich des Unterschiedsbetrages zwischen dem Monatsentgelt der Entlohnungsstufen 1 und 2 und
-- 2. die Verwaltungsdienstzulage nach § 22 Abs. 2 des Vertragsbedienstetengesetzes 1948.
-(2) Abs. 1 ist auf teilbeschäftigte Vertragsbedienstete gemeinsam mit § 21 des Vertragsbedienstetengesetzes 1948 sinngemäß anzuwenden.
-(3) Bediensteten der Österreichischen Bundesforste der Verwendungsgruppe D, deren gegenwärtiges Dienstverhältnis vor dem 1. Jänner 1984 begonnen hat und die das 18. Lebensjahr noch nicht vollendet haben, gebührt bis zur Vollendung des 18. Lebensjahres anstelle des im § 21 Abs. 4 der Bundesforste-Dienstordnung 1986 vorgesehenen Gehaltes das Gehalt der Gehaltsstufe 1 abzüglich des Unterschiedsbetrages zwischen dem Gehalt der Gehaltsstufen 1 und 2. § 20 Abs. 3 der Bundesforste-Dienstordnung 1986 ist anzuwenden.
+**Artikel V**
+**(Anm.: zu §§ 21, 24, 25, 28, 29, 81, BGBl. Nr. 298/1986)**
+(1) Das monatliche Sonderentgelt (mit Ausnahme der Haushaltszulage)
+- 1. jener Vertragsbediensteten des Bundes, mit denen vor dem 1. Jänner 1989 gemäß § 36 des Vertragsbedienstetengesetzes 1948 ein Sondervertrag abgeschlossen worden ist, und
+- 2. jener Bediensteten der Österreichischen Bundesforste, mit denen vor dem 1. Jänner 1989 gemäß § 70 der Bundesforste-Dienstordnung 1986 ein Sondervertrag abgeschlossen worden ist,
+wird ab 1. Jänner 1989 um 2,9 vH erhöht.
+(2) Das monatliche Sonderentgelt (mit Ausnahme der Haushaltszulage)
+- 1. jener Vertragsbediensteten des Bundes, mit denen vor dem 1. Jänner 1990 gemäß § 36 des Vertragsbedienstetengesetzes 1948 ein Sondervertrag abgeschlossen worden ist, und
+- 2. jener Bediensteten der Österreichischen Bundesforste, mit denen vor dem 1. Jänner 1990 gemäß § 70 der Bundesforste-Dienstordnung 1986 ein Sondervertrag abgeschlossen worden ist,
+wird ab 1. Jänner 1990 um 2,9 vH erhöht.
+(3) Ergeben sich bei der Anwendung der Abs. 1 und 2 im Endergebnis Restbeträge von 50 g und mehr, so sind diese auf volle Schillingbeträge aufzurunden. Ergeben sich jedoch im Endergebnis Restbeträge von weniger als 50 g, so sind diese zu vernachlässigen.
+(4) Eine Erhöhung nach den Abs. 1 bis 3 ist jedoch nur dann vorzunehmen, wenn
+- 1. sich diese Erhöhung nicht bereits aus dem Sondervertrag ergibt oder
+- 2. im Sondervertrag die Erhöhung des Sonderentgeltes nicht an andere Anlaßfälle als Bezugserhöhungen oder Teuerungsabgeltungen im öffentlichen Dienst geknüpft ist.
+(5) Die nach den Abs. 1 bis 4 erforderlichen Maßnahmen bedürfen nicht der im § 36 des Vertragsbedienstetengesetzes 1948 beziehungsweise im § 70 der Bundesforste-Dienstordnung 1986 vorgesehenen Genehmigung des Bundeskanzlers und des Bundesministers für Finanzen.
 
 ## Art. 7
 <!-- {"label":"Art. 7","id":"NOR12161437","since":"1987-06-20"} -->
