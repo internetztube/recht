@@ -1368,19 +1368,6 @@ Abgeltung der Lehrtätigkeit der Universitäts(Hochschul)assistenten
 (6) Bei ungleicher Verteilung der Lehrtätigkeit auf die beiden Semester eines Studienjahres ist für die Berechnung der Abgeltungen gemäß Abs. 1 bis 4 vom Durchschnitt der anrechenbaren Semesterstunden im Studienjahr auszugehen.
 (7) Werden einem Universitäts(Hochschul)assistenten von einer anderen Fakultät, Universität oder Hochschule künstlerischer Richtung Lehraufträge erteilt, sind diese Lehrauftragsstunden in die Berechnung der Abgeltung der Lehrtätigkeit des Universitäts(Hochschul)assistenten gemäß Abs. 3, 5 und 6 einzubeziehen. In die Berechnung der Abgeltung gemäß Abs. 1 sind solche Lehrauftragsstunden nur im Falle einer Lehrtätigkeit an einer Universität (Hochschule künstlerischer Richtung) des Dienstortes zu berücksichtigen. Eine Lehrveranstaltungs-Abgeltung gemäß § 1 oder eine Remuneration gemäß § 2 des Bundesgesetzes über die Abgeltung von Lehr- und Prüfungstätigkeiten an Hochschulen gebührt nicht.
 
-## § 52a
-<!-- {"label":"§ 52a","id":"NOR12113292","since":"1997-10-01","amended_by":"BGBl. I Nr. 109/1997"} -->
-
-Besoldungsrechtliche Begünstigungen für ordentliche
-Universitäts(Hochschul)professoren
-§ 52a. (1) Soweit es zur Gewinnung eines Wissenschaftlers oder Künstlers aus dem In- oder Ausland notwendig ist, kann der Bundespräsident bei der Ernennung zum ordentlichen Universitäts(Hochschul)professor folgende besoldungsrechtliche Begünstigungen gewähren:
-- 1. ein höheres als das nach § 48 gebührende Gehalt;
-- 2. eine höhere als die nach den §§ 51 und 51a gebührende Kollegiengeldabgeltung;
-- 3. den Ersatz der Reise- und Frachtkosten, die durch die Wohnsitzverlegung aus Anlaß der Ernennung entstehen, und einen Haushaltszuschuß bis zur Höhe der Trennungsgebühr für die Zeit, in der der Universitäts(Hochschul)professor gezwungen ist, einen doppelten Haushalt zu führen.
-(2) Die Begünstigungen nach Abs. 1 Z 1 und 2 kann der Bundespräsident auch gewähren, um die Berufung eines ordentlichen Universitäts(Hochschul)professors in das Ausland oder die Annahme einer Stellung außerhalb des Hochschulwesens im In- oder Ausland abzuwehren.
-(3) Eine Begünstigung nach Abs. 1 darf nur gewährt werden, wenn der Wissenschaftler oder Künstler sich vor seiner Ernennung zum Universitäts(Hochschul)professor schriftlich verpflichtet, innerhalb von drei Jahren nach seinem Dienstantritt seinen Arbeitsplatz nicht aufzugeben.
-(4) Tritt ein Universitäts(Hochschul)professor, dem eine Begünstigung nach Abs. 1 gewährt worden ist, innerhalb der im Abs. 3 genannten Frist aus dem Bundesdienst aus, so sind die Leistungen aus einer nach Abs. 1 Z 3 gewährten Begünstigung dem Bund zu ersetzen.
-
 ## § 53
 <!-- {"label":"§ 53","id":"NOR12113290","since":"1997-10-01","amended_by":"BGBl. I Nr. 109/1997"} -->
 
