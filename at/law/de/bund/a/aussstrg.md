@@ -74,6 +74,13 @@ language_status: "official"
 (3) Schreiten die Präsidenten der Oberlandesgerichte, die Jugendwohlfahrtsträger, Staatsanwälte oder die Finanzprokuratur als Partei oder Parteienvertreter ein, so besteht für sie keine Vertretungspflicht. Sie sind den durch einen Rechtsanwalt vertretenen Parteien gleichzuhalten.
 (4) Soweit im Übrigen nichts anderes angeordnet ist, sind die Bestimmungen der Zivilprozessordnung über Bevollmächtigte sinngemäß anzuwenden.
 
+## § 7
+<!-- {"label":"§ 7","id":"NOR40057976","since":"2005-01-01","amended_by":"BGBl. I Nr. 128/2004"} -->
+
+Verfahrenshilfe
+§ 7. (1) Die Bestimmungen der Zivilprozessordnung über die Verfahrenshilfe sind sinngemäß anzuwenden. Der Beschluss über die Bewilligung der Verfahrenshilfe ist nur jener Partei, die sie beantragt hat sowie dem Revisor zuzustellen. Nur diesen steht ein Rekurs oder eine Rekursbeantwortung zu.
+(2) Beantragt eine Partei innerhalb einer verfahrensrechtlichen Notfrist oder einer für eine solche eingeräumten Verbesserungsfrist die Beigebung eines Rechtsanwalts im Wege der Verfahrenshilfe, so beginnt für sie die Frist mit der Zustellung des Bescheides über die Bestellung des Rechtsanwalts und, wenn ein Schriftstück fristauslösend war, mit Zustellung auch dieses an den bestellten Rechtsanwalt neu zu laufen; der Bescheid ist durch das Gericht zuzustellen. Wird der rechtzeitig gestellte Antrag auf Beigebung eines Rechtsanwalts abgewiesen, so beginnt die Frist mit dem Eintritt der Rechtskraft des abweisenden Beschlusses.
+
 ## § 8
 <!-- {"label":"§ 8","id":"NOR40046636","since":"2005-01-01"} -->
 
