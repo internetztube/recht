@@ -182,6 +182,20 @@ ASVG;
 (2) Als Teilzeitbeschäftigung im Sinne der nachstehenden Bestimmungen gelten eine Teilzeitbeschäftigung gemäß § 15c MSchG oder § 8 EKUG oder gleichartigen österreichischen Rechtsvorschriften sowie eine Teilzeitbeschäftigung (mehrere Teilzeitbeschäftigungen), deren Arbeitszeit insgesamt drei Fünftel der für die Beschäftigung maßgeblichen gesetzlichen oder in einem Kollektivvertrag festgesetzten wöchentlichen Normalarbeitszeit nicht übersteigt, wenn das Entgelt aus der Teilzeitbeschäftigung (den Teilzeitbeschäftigungen) die Geringfügigkeitsgrenzen (§ 5 Abs. 2 lit. a bis c ASVG) übersteigt. § 2 Abs. 2 Z 1 ist auf diese Teilzeitbeschäftigungen nicht anzuwenden.
 (3) Das Karenzgeld gemäß § 7 vermindert sich, gegebenenfalls für jeden Elternteil, um den Prozentsatz seiner Teilzeitbeschäftigung (der Summe seiner Teilzeitbeschäftigungen), gemessen an der gesetzlichen oder in einem Kollektivvertrag festgesetzten wöchentlichen Normalarbeitszeit. Jedem Elternteil gebühren höchstens 50 vH des Karenzgeldes gemäß § 7.
 
+## § 13
+<!-- {"label":"§ 13","id":"NOR12113736","since":"1997-07-01"} -->
+
+**Dauer des Karenzgeldanspruches bei Teilzeitbeschäftigung**
+§ 13. (1) Nimmt nur ein Elternteil im Anschluß an die Frist gemäß § 5 Abs. 1 MSchG eine Teilzeitbeschäftigung auf, so gebührt diesem das Karenzgeld für die Dauer der Teilzeitbeschäftigung, längstens jedoch bis zur Vollendung des dritten Lebensjahres des Kindes.
+(2) Nimmt nur ein Elternteil nach dem Ablauf des ersten Lebensjahres des Kindes eine Teilzeitbeschäftigung auf, so gebührt diesem das Karenzgeld für die Dauer der Teilzeitbeschäftigung, längstens jedoch bis zur Vollendung des zweiten Lebensjahres des Kindes.
+(3) Die Anspruchsdauer verlängert sich gemäß Abs. 1 längstens bis zur Vollendung des vierten und gemäß Abs. 2 längstens bis zur Vollendung des dritten Lebensjahres des Kindes, wenn der zweite Elternteil
+- 1. mindestens drei Monate lang das Karenzgeld in Anspruch nimmt oder genommen hat, um die Dauer dieses Bezuges;
+- 2. durch Anstaltspflege, schwere Erkrankung oder Tod verhindert ist, das Kind zu betreuen;
+- 3. auf Grund einer schweren körperlichen, geistigen, psychischen oder Sinnesbehinderung außerstande ist, das Kind ohne fremde Hilfe zu betreuen.
+(4) Nimmt nur ein Elternteil oder nehmen beide Elternteile nacheinander zu einem späteren Zeitpunkt im Laufe des ersten Lebensjahres (Abs. 1) oder des zweiten Lebensjahres (Abs. 2) des Kindes eine Teilzeitbeschäftigung auf, so vermindert sich das Höchstausmaß gemäß den Abs. 1 bis 3 um die Tage, an denen das volle Karenzgeld im ersten Lebensjahr (Abs. 1) bzw. im zweiten Lebensjahr (Abs. 2) gemäß § 7 bezogen wurde oder der Anspruch darauf gemäß § 9 geruht hat.
+(5) Nehmen beide Elternteile nebeneinander eine Teilzeitbeschäftigung auf, so gebührt beiden Elternteilen das Karenzgeld für die Dauer der Teilzeitbeschäftigung, längstens jedoch bis zur Vollendung des zweiten Lebensjahres des Kindes.
+(6) Hat ein Elternteil ein vermindertes Karenzgeld wegen Teilzeitbeschäftigung erhalten, ist aber die Teilzeitbeschäftigung ohne sein Verschulden beendet worden und hat er anschließend das volle Karenzgeld gemäß § 7 bezogen, so gebühren ihm danach, sofern kein Anspruch auf Arbeitslosengeld besteht, 50 vH des Karenzgeldes gemäß § 7 für die Dauer, die dem Bezugszeitraum des verminderten Karenzgeldes entspricht.
+
 ## § 14
 <!-- {"label":"§ 14","id":"NOR12113737","since":"1997-07-01"} -->
 
