@@ -1220,7 +1220,7 @@ Wertansätze für Gegenstände des Anlagevermögens;
 (8) Gliederung und Bezeichnung der mit arabischen Zahlen versehenen Posten der Bilanz und der Gewinn- und Verlustrechnung sind zu ändern, wenn dies wegen Besonderheiten der Kapitalgesellschaft zur Aufstellung eines klaren und übersichtlichen Jahresabschlusses erforderlich ist. Der Bundesminister für Justiz kann im Einvernehmen mit dem in seinem Wirkungsbereich berührten Bundesminister verbindliche Formblätter durch Verordnung festlegen.
 
 ## § 224
-<!-- {"label":"§ 224","id":"NOR12021944","since":"1990-08-01","amended_by":"BGBl. Nr. 475/1990"} -->
+<!-- {"label":"§ 224","id":"NOR12036412","since":"1994-01-01","amended_by":"BGBl. Nr. 532/1993"} -->
 
 **DRITTER TITEL**
 **Bilanz**
@@ -1556,6 +1556,257 @@ Die Angabe des Eigenkapitals und des Jahresergebnisses kann unterbleiben, wenn d
 - 1. Vorgänge von besonderer Bedeutung, die nach dem Schluß des Geschäftsjahrs eingetreten sind;
 - 2. die voraussichtliche Entwicklung des Unternehmens;
 - 3. den Bereich Forschung und Entwicklung.
+
+## § 244
+<!-- {"label":"§ 244","id":"NOR12021964","since":"1994-01-01","amended_by":"BGBl. Nr. 475/1990"} -->
+
+**DRITTER ABSCHNITT**
+**Konzernabschluß und Konzernlagebericht**
+**ERSTER TITEL**
+**Anwendungsbereich**
+**Pflicht zur Aufstellung**
+§ 244. (1) Stehen Unternehmen unter der einheitlichen Leitung einer Kapitalgesellschaft (Mutterunternehmen) mit Sitz im Inland und gehört dem Mutterunternehmen eine Beteiligung gemäß § 228 an dem oder den anderen unter der einheitlichen Leitung stehenden Unternehmen (Tochterunternehmen), so haben die gesetzlichen Vertreter des Mutterunternehmens einen Konzernabschluß und einen Konzernlagebericht aufzustellen sowie dem Aufsichtsrat und der Hauptversammlung (Generalversammlung) des Mutterunternehmens innerhalb der für die Vorlage des Jahresabschlusses geltenden Fristen vorzulegen. Der Konzernabschluß und der Konzernlagebericht sind der Hauptversammlung zusammen mit dem Jahresabschluß des Mutterunternehmens vorzulegen.
+(2) Ein Konzernabschluß und ein Konzernlagebericht sind auch aufzustellen, wenn das Mutterunternehmen an einem oder mehreren anderen Unternehmen beteiligt ist (§ 228) und ihm bei diesem Unternehmen (Tochterunternehmen)
+- 1. die Mehrheit der Stimmrechte der Gesellschafter zusteht,
+- 2. das Recht zusteht, die Mehrheit der Mitglieder des Verwaltungs-, Leitungs- oder Aufsichtsorgans zu bestellen oder abzuberufen,
+- 3. das Recht zusteht, einen beherrschenden Einfluß auszuüben oder
+- 4. auf Grund eines Vertrages mit einem oder mehreren Gesellschaftern des Tochterunternehmens das Recht zur Entscheidung zusteht, wie Stimmrechte der Gesellschafter, soweit sie mit ihren eigenen Stimmrechten zur Erreichung der Mehrheit aller Stimmen erforderlich sind, bei Bestellung oder Abberufung der Mehrheit der Mitglieder des Leitungs- oder eines Aufsichtsorgans auszuüben sind.
+(3) Ist persönlich haftender Gesellschafter einer Personengesellschaft des Handelsrechts eine Kapitalgesellschaft und keine natürliche Person persönlich haftender Gesellschafter mit Vertretungsbefugnis, so ist die Personengesellschaft hinsichtlich der in den §§ 244 bis 267 geregelten Tatbestände einer Kapitalgesellschaft gleichgestellt.
+(4) Als Rechte, die einem Mutterunternehmen zustehen, gelten auch die einem Tochterunternehmen zustehenden Rechte und die für Rechnung des Mutterunternehmens oder der Tochterunternehmen anderer Personen zustehenden Rechte. Abzuziehen sind die Rechte, die
+- 1. mit Anteilen verbunden sind, die von dem Mutterunternehmen oder vom Tochterunternehmen für Rechnung einer anderen Person gehalten werden, oder
+- 2. mit Anteilen verbunden sind, die als Sicherheit gehalten werden, sofern diese Rechte nach Weisung des Sicherungsgebers oder in dessen Interesse auszuüben sind.
+(5) Bei Ermittlung der Mehrheit der Stimmrechte sind von der Zahl aller Stimmrechte die Stimmrechte aus eigenen Anteilen abzuziehen, die dem Tochterunternehmen selbst, einem seiner Tochterunternehmen oder einer anderen Person für Rechnung dieser Unternehmen gehören.
+(6) Beteiligungen im Sinne der Abs. 1 und 2 müssen bei Kapitalgesellschaften und Genossenschaften den vierten Teil des Nennkapitals erreichen.
+(7) Bei Meinungsverschiedenheiten über das Vorliegen einer Verpflichtung zur Aufstellung des Konzernabschlusses und des Konzernlageberichts entscheidet der für den Sitz des Unternehmens zuständige, zur Ausübung der Gerichtsbarkeit in Handelssachen berufene Gerichtshof erster Instanz im Verfahren außer Streitsachen.
+Vom Mutter- als auch vom Tochterunternehmen sind antragsberechtigt:
+jedes Vorstands- und Aufsichtsratsmitglied, der Abschlußprüfer und eine Minderheit, deren Anteile den zwanzigsten Teil des Nennkapitals oder den Nennbetrag von zehn Millionen Schilling erreichen. Diese Regelung gilt sinngemäß für Personengesellschaften des Handelsrechts.
+
+## § 245
+<!-- {"label":"§ 245","id":"NOR12021965","since":"1994-01-01","amended_by":"BGBl. Nr. 475/1990"} -->
+
+**Befreiende Konzernabschlüsse und Konzernlageberichte**
+§ 245. (1) Tochterunternehmen, die in Österreich ihren Sitz haben und in einen Konzernabschluß samt Konzernlagebericht einbezogen sind, der nach österreichischen oder diesen gleichwertigen ausländischen Vorschriften aufgestellt und geprüft worden ist, haben nur dann einen Teilkonzernabschluß aufzustellen, wenn dies spätestens sechs Monate vor Ablauf des Konzerngeschäftsjahres vom Aufsichtsrat oder von einer Minderheit, deren Anteile den zehnten Teil des Nennkapitals oder den Nennbetrag von 20 Millionen Schilling erreichen, verlangt wird; ist eine inländische Tochtergesellschaft nur in einen ausländischen Konzernabschluß einbezogen, so können Anteilsberechtigte, die über den zwanzigsten Teil des Nennkapitals oder den Nennbetrag von zehn Millionen Schilling verfügen, das Verlangen stellen.
+(2) Ist nach ausländischem Recht ein Zwischenabschluß im Sinne des § 252 Abs. 2 nicht aufzustellen, so ist dennoch der ausländische Konzernabschluß gleichwertig, wenn der Abschlußstichtag um höchstens drei Monate vor dem Stichtag des Konzernabschlusses liegt.
+(3) Bei Wegfall der Befreiung gemäß Abs. 1 gilt § 246 Abs. 2 sinngemäß.
+(4) Der Bundesminister für Justiz wird ermächtigt, durch Verordnung festzustellen, ob die in einem anderen Staat geltenden Vorschriften für die Konzernabschlüsse und Konzernlageberichte gleichwertig sind, welche Voraussetzungen im Ausland aufgestellte Konzernabschlüsse und Konzernlageberichte erfüllen müssen und wie die Befähigung von Abschlußprüfern beschaffen sein muß, damit der Konzernabschluß nach Abs. 1 gleichwertig ist. Erforderlichenfalls sind zusätzliche Angaben und Erläuterungen zum Konzernabschluß vorzuschreiben, um die Gleichwertigkeit dieser Konzernabschlüsse und Konzernlageberichte mit solchen nach diesem Gesetz herzustellen.
+
+## § 246
+<!-- {"label":"§ 246","id":"NOR12021966","since":"1994-01-01","amended_by":"BGBl. Nr. 475/1990"} -->
+
+**Größenabhängige Befreiungen**
+§ 246. (1) Ein Mutterunternehmen ist von der Pflicht, einen Konzernabschluß und einen Konzernlagebericht aufzustellen, befreit, wenn
+- 1. am Abschlußstichtag seines Jahresabschlusses und am vorhergehenden Abschlußstichtag
+mindestens zwei der drei nachstehenden Merkmale zutreffen:
+  - a) Die Bilanzsummen in den Bilanzen des Mutterunternehmens und der Tochterunternehmen, die in den Konzernabschluß einzubeziehen wären, übersteigen insgesamt nicht 300 Millionen Schilling.
+  - b) Die Umsatzerlöse des Mutterunternehmens und der Tochterunternehmen, die in den Konzernabschluß einzubeziehen wären, übersteigen in den zwölf Monaten vor dem Abschlußstichtag insgesamt nicht 500 Millionen Schilling.
+  - c) Das Mutterunternehmen und die Tochterunternehmen, die in den Konzernabschluß einzubeziehen wären, haben in den zwölf Monaten vor dem Abschlußstichtag im Jahresdurchschnitt nicht mehr als 500 Arbeitnehmer beschäftigt; oder
+- 2. am Abschlußstichtag eines von ihm aufzustellenden Konzernabschlusses und am vorhergehenden Abschlußstichtag mindestens zwei der drei nachstehenden Merkmale zutreffen:
+  - a) Die Bilanzsumme übersteigt nicht 210 Millionen Schilling.
+  - b) Die Umsatzerlöse in den zwölf Monaten vor dem Abschlußstichtag übersteigen nicht 420 Millionen Schilling.
+  - c) Das Mutterunternehmen und die in den Konzernabschluß einbezogenen Tochterunternehmen haben in den zwölf Monaten vor dem Abschlußstichtag im Jahresdurchschnitt nicht mehr als 500 Arbeitnehmer beschäftigt.
+(2) Die Rechtsfolgen der Merkmale gemäß Abs. 1 Z 1 und 2 treten, wenn diese Merkmale an den Abschlußstichtagen von zwei aufeinanderfolgenden Geschäftsjahren zutreffen, ab dem folgenden Geschäftsjahr ein.
+(3) Abs. 1 ist nicht anzuwenden, wenn am Abschlußstichtag Aktien oder andere von dem Mutterunternehmen oder einem in den Konzernabschluß des Mutterunternehmens einbezogenen Tochterunternehmen ausgegebene Wertpapiere an einer österreichischen Börse zum amtlichen Handel zugelassen oder in den geregelten Freiverkehr einbezogen sind.
+(4) § 221 Abs. 5 gilt sinngemäß für die im Abs. 1 genannten Beträge.
+
+## § 247
+<!-- {"label":"§ 247","id":"NOR12021967","since":"1994-01-01","amended_by":"BGBl. Nr. 475/1990"} -->
+
+**ZWEITER TITEL**
+**Umfang der einzubeziehenden Unternehmen**
+**(Konsolidierungskreis)**
+**Einzubeziehende Unternehmen, Vorlage- und Auskunftspflichten**
+§ 247. (1) In den Konzernabschluß sind das Mutterunternehmen und alle Tochterunternehmen ohne Rücksicht auf den Sitz der Tochterunternehmen einzubeziehen, sofern die Einbeziehung nicht gemäß den §§ 248 ff. unterbleibt.
+(2) Hat sich die Zusammensetzung der in den Konzernabschluß einbezogenen Unternehmen im Laufe des Geschäftsjahrs wesentlich geändert, so sind in den Konzernabschluß Angaben aufzunehmen, die es ermöglichen, die aufeinanderfolgenden Konzernabschlüsse sinnvoll zu vergleichen. Dieser Verpflichtung kann auch dadurch entsprochen werden, daß die entsprechenden Beträge des vorhergehenden Konzernabschlusses an die Änderung angepaßt werden.
+(3) Die Tochterunternehmen haben dem Mutterunternehmen ihre Jahresabschlüsse, Lageberichte, Konzernabschlüsse, Konzernlageberichte und, wenn eine Prüfung des Jahresabschlusses oder des Konzernabschlusses stattgefunden hat, die Prüfungsberichte sowie, wenn ein Zwischenabschluß aufzustellen ist, einen auf den Stichtag des Konzernabschlusses aufgestellten Abschluß unverzüglich einzureichen. Das Mutterunternehmen kann von jedem Tochterunternehmen alle Aufklärungen und Nachweise verlangen, welche die Aufstellung des Konzernabschlusses und des Konzernlageberichts erfordert.
+
+## § 249
+<!-- {"label":"§ 249","id":"NOR12021969","since":"1994-01-01","amended_by":"BGBl. Nr. 475/1990"} -->
+
+**Verzicht auf die Einbeziehung**
+§249. (1) Ein Tochterunternehmen braucht in den Konzernabschluß nicht einbezogen zu werden, wenn
+- 1. erhebliche und andauernde Beschränkungen die Ausübung der Rechte des Mutterunternehmens in bezug auf das Vermögen oder die Geschäftsführung dieses Unternehmens nachhaltig beeinträchtigen oder
+- 2. die für die Aufstellung des Konzernabschlusses erforderlichen Angaben nicht ohne unverhältnismäßige Verzögerungen oder ohne unverhältnismäßig hohe Kosten zu erhalten sind, wobei auf die Größe des Unternehmens Bedacht zu nehmen ist.
+(2) Ein Tochterunternehmen braucht in den Konzernabschluß nicht einbezogen zu werden, wenn es für die Verpflichtung, ein möglichst getreues Bild der Vermögens-, Finanz- und Ertragslage des Konzerns zu vermitteln, von untergeordneter Bedeutung ist. Entsprechen mehrere Tochterunternehmen diesen Voraussetzungen, so sind diese Unternehmen in den Konzernabschluß einzubeziehen, wenn sie zusammen nicht von untergeordneter Bedeutung sind.
+(3) Die Anwendung der Abs.1 und 2 ist im Konzernanhang, falls kein Konzernanhang aufzustellen ist, im Anhang des Jahresabschlusses der Muttergesellschaft anzugeben und zu begründen.
+
+## § 250
+<!-- {"label":"§ 250","id":"NOR12021970","since":"1994-01-01","amended_by":"BGBl. Nr. 475/1990"} -->
+
+**DRITTER TITEL**
+**Inhalt und Form des Konzernabschlusses**
+**Inhalt**
+§ 250. (1) Der Konzernabschluß besteht aus der Konzernbilanz, der Konzern-Gewinn- und Verlustrechnung und dem Konzernanhang.
+(2) Der Konzernabschluß hat den Grundsätzen ordnungsmäßiger Buchführung zu entsprechen. Er ist klar und übersichtlich aufzustellen. Er hat ein möglichst getreues Bild der Vermögens-, Finanz- und Ertragslage des Konzerns zu vermitteln. Wenn dies aus besonderen Umständen nicht gelingt, sind im Konzernanhang die erforderlichen zusätzlichen Angaben zu machen.
+(3) Im Konzernabschluß ist die Vermögens-, Finanz- und Ertragslage der einbezogenen Unternehmen so darzustellen, als ob diese Unternehmen insgesamt ein einziges Unternehmen wären. Die auf den vorhergehenden Konzernabschluß angewandten Zusammenfassungs(Konsolidierungs)methoden sind beizubehalten. Ein Abweichen von diesem Grundsatz ist nur bei Vorliegen besonderer Umstände zulässig; der Grund und die Auswirkungen auf die Vermögens-, Finanz- und Ertragslage sind im Konzernanhang darzustellen.
+
+## § 251
+<!-- {"label":"§ 251","id":"NOR12021971","since":"1994-01-01","amended_by":"BGBl. Nr. 475/1990"} -->
+
+**Anzuwendende Vorschriften; Erleichterungen**
+§ 251. (1) Auf den Konzernabschluß sind, soweit seine Eigenart keine Abweichung bedingt oder in den folgenden Vorschriften nichts anderes bestimmt ist, § 193 Abs. 3, §§ 194 bis 211,223 bis 235 über den Jahresabschluß und die für die Rechtsform und den Geschäftszweig der in den Konzernabschluß einbezogenen Unternehmen mit dem Sitz im Geltungsbereich dieses Gesetzes geltenden Vorschriften entsprechend anzuwenden.
+(2) In der Gliederung der Konzernbilanz dürfen die Vorräte in einem Posten zusammengefaßt werden, wenn deren Aufgliederung wegen besonderer Umstände mit einem unverhältnismäßigen Aufwand verbunden wäre.
+(3) Der Konzernanhang und der Anhang des Jahresabschlusses des Mutterunternehmens dürfen zusammengefaßt werden. In diesem Falle müssen der Konzernabschluß und der Jahresabschluß des Mutterunternehmens gemeinsam offengelegt und dürfen auch die Prüfungsberichte und die Bestätigungsvermerke zusammengefaßt werden.
+
+## § 252
+<!-- {"label":"§ 252","id":"NOR12021972","since":"1994-01-01","amended_by":"BGBl. Nr. 475/1990"} -->
+
+**Stichtag für die Aufstellung**
+§ 252. (1) Der Konzernabschluß ist auf den Stichtag des Jahresabschlusses des Mutterunternehmens oder auf den hievon abweichenden Stichtag der Jahresabschlüsse der bedeutendsten oder der Mehrzahl der in den Konzernabschluß einbezogenen Unternehmen aufzustellen; die Abweichung vom Abschlußstichtag des Mutterunternehmens ist im Konzernanhang anzugeben und zu begründen.
+(2) Die Jahresabschlüsse der in den Konzernabschluß einbezogenen Unternehmen müssen auf den Stichtag des Konzernabschlusses aufgestellt werden. Weicht der Abschlußstichtag eines Unternehmens vom Stichtag des Konzernabschlusses ab, so ist dieses Unternehmen auf Grund eines auf den Stichtag und den Zeitraum des Konzernabschlusses aufgestellten Zwischenabschlusses in den Konzernabschluß einzubeziehen.
+
+## § 253
+<!-- {"label":"§ 253","id":"NOR12021973","since":"1994-01-01","amended_by":"BGBl. Nr. 475/1990"} -->
+
+**VIERTER TITEL**
+**Vollständige Zusammenfassung der Jahresabschlüsse verbundener Unternehmen (Vollkonsolidierung)**
+**Grundsätze, Vollständigkeitsgebot**
+§ 253. (1) In dem Konzernabschluß ist der Jahresabschluß des Mutterunternehmens mit den Jahresabschlüssen der Tochterunternehmen zusammenzufassen. An die Stelle der dem Mutterunternehmen gehörenden Anteile an den einbezogenen Tochterunternehmen treten die Vermögensgegenstände, unversteuerten Rücklagen, Rückstellungen, Verbindlichkeiten und Rechnungsabgrenzungsposten der Tochterunternehmen, soweit sie nach dem Recht des Mutterunternehmens bilanzierbar sind und die Eigenart des Konzernabschlusses keine Abweichungen bedingt oder in den folgenden Vorschriften nichts anderes bestimmt ist.
+(2) Die Vermögensgegenstände, unversteuerten Rücklagen, Rückstellungen, Verbindlichkeiten und Rechnungsabgrenzungsposten sowie die Erträge und Aufwendungen der in den Konzernabschluß einbezogenen Unternehmen sind unabhängig von ihrer Berücksichtigung in den Jahresabschlüssen dieser Unternehmen vollständig aufzunehmen, soweit nach dem Recht des Mutterunternehmens nicht ein Bilanzierungsverbot oder ein Bilanzierungswahlrecht besteht. Nach dem Recht des Mutterunternehmens zulässige Bilanzierungswahlrechte dürfen im Konzernabschluß unabhängig von ihrer Ausübung in den Jahresabschlüssen der in den Konzernabschluß einbezogenen Unternehmen ausgeübt werden.
+(3) Die unversteuerten Rücklagen gemäß § 205 dürfen nach Abzug der Steuerabgrenzung als Gewinnrücklagen ausgewiesen werden.
+
+## § 254
+<!-- {"label":"§ 254","id":"NOR12021974","since":"1994-01-01","amended_by":"BGBl. Nr. 475/1990"} -->
+
+**Zusammenfassung von Eigenkapital und Beteiligungen**
+**(Kapitalkonsolidierung)**
+§ 254. (1) Der Wertansatz der dem Mutterunternehmen gehörenden Anteile an einem in den Konzernabschluß einbezogenen Tochterunternehmen wird mit dem auf diese Anteile entfallenden Betrag des Eigenkapitals des Tochterunternehmens verrechnet. Das Eigenkapital ist anzusetzen
+- 1. entweder mit dem Betrag, der dem Buchwert der in den Konzernabschluß aufzunehmen den Vermögensgegenstände, unversteuerten Rücklagen, Rückstellungen, Verbindlichkeiten und Rechnungsabgrenzungsposten, gegebenenfalls nach Anpassung der Wertansätze gemäß § 260 Abs. 2, entspricht oder
+- 2. mit dem Betrag, der dem Wert der in den Konzernabschluß aufzunehmenden Vermögensgegenstände, unversteuerten Rücklagen, Rückstellungen, Verbindlichkeiten und Rechnungsabgrenzungsposten entspricht, der diesen an dem für die Verrechnung gemäß Abs. 2 gewählten Zeitpunkt beizulegen ist.
+Bei Ansatz mit dem Buchwert gemäß Z 1 ist ein sich ergebender Unterschiedsbetrag den Wertansätzen von in der Konzernbilanz anzusetzenden Vermögensgegenständen und Schulden des jeweiligen Tochterunternehmens insoweit zuzuschreiben oder mit diesen zu verrechnen, als deren Wert höher oder niedriger ist als der bisherige Wertansatz. Bei Ansatz mit den Werten gemäß Z 2 darf das anteilige Eigenkapital nicht mit einem Betrag angesetzt werden, der die Anschaffungskosten des Mutterunternehmens für die Anteile an dem einbezogenen Tochterunternehmen überschreitet. Die angewandte Methode ist im Konzernanhang anzugeben.
+(2) Die Verrechnung gemäß Abs. 1 wird auf der Grundlage der Wertansätze zum Zeitpunkt des Erwerbs der Anteile oder der erstmaligen Einbeziehung des Tochterunternehmens in den Konzernabschluß oder, beim Erwerb der Anteile zu verschiedenen Zeitpunkten, zu dem Zeitpunkt, zu dem das Unternehmen Tochterunternehmen geworden ist, durchgeführt. Der gewählte Zeitpunkt ist im Konzernanhang anzugeben.
+(3) Ein bei der Verrechnung gemäß Abs. 1 Z 2 entstehender oder ein nach Zuschreibung oder Verrechnung gemäß Abs. 1 dritter Satz verbleibender Unterschiedsbetrag ist in der Konzernbilanz, wenn er auf der Aktivseite entsteht, als Geschäfts(Firmen)wert und, wenn er auf der Passivseite steht, als Unterschiedsbetrag aus der Zusammenfassung von Eigenkapital und Beteiligungen (Kapitalkonsolidierung) auszuweisen. Dieser Posten und wesentliche Änderungen gegenüber dem Vorjahr sind im Anhang zu erläutern. Werden Unterschiedsbeträge der Aktivseite mit solchen der Passivseite verrechnet, so sind die verrechneten Beträge im Anhang anzugeben.
+(4) Anteile an dem Mutterunternehmen, die diesem oder einem in den Konzernabschluß einbezogenen Tochterunternehmen gehören, sind in der Konzernbilanz als eigene Anteile im Umlaufvermögen gesondert auszuweisen.
+
+## § 255
+<!-- {"label":"§ 255","id":"NOR12021975","since":"1994-01-01","amended_by":"BGBl. Nr. 475/1990"} -->
+
+**Zusammenfassung von Forderungen und Schulden verbundener Unternehmen**
+**(Schuldenkonsolidierung)**
+§ 255. (1) Ausleihungen und andere Forderungen, Rückstellungen und Verbindlichkeiten aus Beziehungen zwischen den in den Konzernabschluß einbezogenen Unternehmen sowie entsprechende Rechnungsabgrenzungsposten sind wegzulassen.
+(2) Abs. 1 braucht nicht angewendet zu werden, wenn die wegzulassenden Beträge für die Vermittlung eines möglichst getreuen Bildes der Vermögens-, Finanz- und Ertragslage des Konzerns von nur untergeordneter Bedeutung sind.
+
+## § 256
+<!-- {"label":"§ 256","id":"NOR12021976","since":"1994-01-01","amended_by":"BGBl. Nr. 475/1990"} -->
+
+**Behandlung der Zwischenergebnisse**
+§ 256. (1) In den Konzernabschluß zu übernehmende Vermögensgegenstände, die ganz oder teilweise auf Lieferungen oder Leistungen zwischen in den Konzernabschluß einbezogenen Unternehmen beruhen, sind in der Konzernbilanz mit dem Betrag anzusetzen, zu dem sie in der auf den Stichtag des Konzernabschlusses aufgestellten Bilanz dieses Unternehmens anzusetzen wären, wenn die in den Konzernabschluß einbezogenen Unternehmen auch rechtlich ein einziges Unternehmen bildeten.
+(2) Abs. 1 braucht nicht angewendet zu werden,
+- 1. wenn die Lieferung oder Leistung zu üblichen Marktbedingungen vorgenommen worden ist und die Ermittlung des gemäß Abs. 1 vorgeschriebenen Wertansatzes einen unverhältnismäßig hohen Aufwand erfordert, oder
+- 2. wenn die Behandlung der Zwischenergebnisse gemäß Abs. 1 für die Vermittlung eines möglichst getreuen Bildes der Vermögens-, Finanz- und Ertragslage des Konzerns von nur untergeordneter Bedeutung ist.
+Die Anwendung der Z 1 ist im Konzernanhang anzugeben und, wenn der Einfluß auf die Vermögens-, Finanz- und Ertragslage des Konzerns wesentlich ist, zu erläutern.
+
+## § 257
+<!-- {"label":"§ 257","id":"NOR12021977","since":"1994-01-01","amended_by":"BGBl. Nr. 475/1990"} -->
+
+**Zusammenfassung von Aufwendungen und Erträgen verbundener**
+**Unternehmen (Aufwands- und Ertragskonsolidierung)**
+§ 257. (1) In der Konzern-Gewinn- und Verlustrechnung sind
+- 1. bei den Umsatzerlösen die Erlöse aus Lieferungen und Leistungen zwischen den in den Konzernabschluß einbezogenen Unternehmen mit den auf sie entfallenden Aufwendungen zu verrechnen, soweit sie nicht als Erhöhung des Bestands an fertigen und unfertigen Erzeugnissen oder als andere das Anlagevermögen betreffende Eigenleistungen auszuweisen sind,
+- 2. andere Erträge aus Lieferungen und Leistungen zwischen den in den Konzernabschluß einbezogenen Unternehmen mit den auf sie entfallenden Aufwendungen zu verrechnen, soweit sie nicht als andere das Anlagevermögen betreffende Eigenleistungen auszuweisen sind.
+(2) Aufwendungen und Erträge brauchen gemäß Abs. 1 nicht weggelassen zu werden, wenn die wegzulassenden Beträge für die Vermittlung eines möglichst getreuen Bildes der Vermögens-, Finanz- und Ertragslage des Konzerns von nur untergeordneter Bedeutung sind.
+
+## § 258
+<!-- {"label":"§ 258","id":"NOR12021978","since":"1994-01-01","amended_by":"BGBl. Nr. 475/1990"} -->
+
+**Steuerabgrenzung**
+§ 258. Ist das im Konzernabschluß ausgewiesene Jahresergebnis auf Grund von Maßnahmen, die nach den Vorschriften dieses Titels durchgeführt worden sind, niedriger oder höher als die Summe der Einzelergebnisse der in den Konzernabschluß einbezogenen Unternehmen, so ist der sich für das Geschäftsjahr und frühere Geschäftsjahre ergebende Steueraufwand, wenn er im Verhältnis zum Jahresergebnis zu hoch ist, durch Bildung eines Abgrenzungspostens auf der Aktivseite oder, wenn er im Verhältnis zum Jahresergebnis zu niedrig ist, durch Bildung einer Rückstellung anzupassen, soweit sich der zu hohe oder der zu niedrige Steueraufwand in späteren Geschäftsjahren voraussichtlich ausgleicht. Der Posten ist in der Konzernbilanz oder im Konzernanhang gesondert anzugeben. Die Steuerabgrenzung braucht nicht vorgenommen zu werden, wenn sie für die Vermittlung eines möglichst getreuen Bildes der Vermögens-, Finanz- und Ertragslage des Konzerns von nur untergeordneter Bedeutung ist.
+
+## § 259
+<!-- {"label":"§ 259","id":"NOR12021979","since":"1994-01-01","amended_by":"BGBl. Nr. 475/1990"} -->
+
+**Anteile anderer Gesellschafter**
+§ 259. (1) In der Konzernbilanz ist für die nicht dem Mutterunternehmen oder einem einbezogenen Tochterunternehmen gehörenden Anteile an den in den Konzernabschluß einbezogenen Tochterunternehmen ein Ausgleichsposten für die Anteile der anderen Gesellschafter in Höhe ihres Anteils am Eigenkapital unter entsprechender Bezeichnung innerhalb des Eigenkapitals gesondert auszuweisen. In den Ausgleichsposten sind auch die Beträge einzubeziehen, die bei Anwendung der bei der Zusammenfassung von Eigenkapital und Beteiligungen (Kapitalkonsolidierung) angewandten Methoden gemäß § 254 Abs. 1 Z 2 dem Anteil der anderen Gesellschafter am Eigenkapital entsprechen.
+(2) In der Konzern-Gewinn- und Verlustrechnung ist der im Jahresergebnis enthaltene, anderen Gesellschaftern zustehende Gewinn und der auf sie entfallende Verlust nach dem Posten „Jahresüberschuß/Jahresfehlbetrag“ unter entsprechender Bezeichnung gesondert auszuweisen.
+
+## § 261
+<!-- {"label":"§ 261","id":"NOR12021981","since":"1994-01-01","amended_by":"BGBl. Nr. 475/1990"} -->
+
+**Behandlung des Unterschiedsbetrags**
+§261. (1) Ein gemäß §254 Abs.3 auszuweisender Unterschiedsbetrag ist in jedem Geschäftsjahr zu mindestens einem Fünftel durch Abschreibungen zu tilgen. Der Unterschiedsbetrag darf auch offen mit jeder Kapital- oder Gewinnrücklage verrechnet werden. Die Abschreibung des Unterschiedsbetrags kann auch - soweit er einem erworbenen Geschäfts(Firmen)wert im Sinne des §203 entspricht - planmäßig auf die Geschäftsjahre, in denen er voraussichtlich genutzt wird, verteilt werden.
+(2) Ein gemäß §254 Abs.3 auf der Passivseite auszuweisender Unterschiedsbetrag darf ergebniswirksam aufgelöst werden, soweit
+- 1. eine zum Zeitpunkt des Erwerbs der Anteile oder der erstmaligen Zusammenfassung der Jahresabschlüsse verbundener Unternehmen (Konsolidierung) erwartete ungünstige Entwicklung der künftigen Ertragslage des Unternehmens eingetreten ist oder zu diesem Zeitpunkt erwartete Aufwendungen zu berücksichtigen sind oder
+- 2. am Abschlußstichtag feststeht, daß er einem verwirklichten Gewinn entspricht; in diesem Fall darf der Unterschiedsbetrag auch in die Rücklagen eingestellt werden.
+
+## § 262
+<!-- {"label":"§ 262","id":"NOR12021982","since":"1994-01-01","amended_by":"BGBl. Nr. 475/1990"} -->
+
+**SECHSTER TITEL**
+**Anteilmäßige Zusammenfassung der Jahresabschlüsse verbundener Unternehmen**
+**(anteilmäßige Konsolidierung)**
+**Begriff**
+§ 262. (1) Führt ein in einen Konzernabschluß einbezogenes Mutter- oder Tochterunternehmen ein anderes Unternehmen gemeinsam mit einem oder mehreren nicht in den Konzernabschluß einbezogenen Unternehmen, so darf das andere Unternehmen in den Konzernabschluß entsprechend den Anteilen am Kapital einbezogen werden, die dem Mutter- oder dem Tochterunternehmen gehören.
+(2) Auf die anteilmäßige Zusammenfassung der Jahresabschlüsse verbundener Unternehmen (anteilmäßige Konsolidierung) sind die §§ 250 bis 258, 260 und 261 entsprechend anzuwenden.
+
+## § 263
+<!-- {"label":"§ 263","id":"NOR12021983","since":"1994-01-01","amended_by":"BGBl. Nr. 475/1990"} -->
+
+**SIEBENTER TITEL**
+**Angeschlossene (assoziierte) Unternehmen**
+**Begriff, Befreiung**
+§ 263. (1) Wird von einem in den Konzernabschluß einbezogenen Unternehmen ein maßgeblicher Einfluß auf die Geschäfts- und Finanzpolitik eines nicht einbezogenen Unternehmens, an dem das Unternehmen entsprechend § 244 Abs. 6 beteiligt ist, ausgeübt (angeschlossenes oder assoziiertes Unternehmen), so ist diese Beteiligung in der Konzernbilanz unter einem besonderen Posten mit entsprechender Bezeichnung auszuweisen.
+(2) Auf eine Beteiligung an einem angeschlossenen (assoziierten) Unternehmen brauchen Abs. 1 und § 264 nicht angewendet zu werden, wenn die Beteiligung für die Vermittlung eines möglichst getreuen Bildes der Vermögens-, Finanz- und Ertragslage des Konzerns von nur untergeordneter Bedeutung ist.
+
+## § 264
+<!-- {"label":"§ 264","id":"NOR12021984","since":"1994-01-01","amended_by":"BGBl. Nr. 475/1990"} -->
+
+**Wertansatz der Beteiligung und Behandlung des Unterschiedsbetrags**
+§ 264. (1) Eine Beteiligung an einem angeschlossenen (assoziierten) Unternehmen ist in der Konzernbilanz
+- 1. entweder mit dem Buchwert oder
+- 2. mit dem Betrag, der dem anteiligen Eigenkapital des angeschlossenen (assoziierten) Unternehmens entspricht, anzusetzen. Bei Ansatz mit dem Buchwert gemäß Z 1 ist der Unterschiedsbetrag zwischen diesem Wert und dem anteiligen Eigenkapital des angeschlossenen (assoziierten) Unternehmens bei erstmaliger Anwendung in der Konzernbilanz zu vermerken oder im Konzernanhang anzugeben. Bei Ansatz mit dem anteiligen Eigenkapital gemäß Z 2 ist das Eigenkapital mit dem Betrag anzusetzen, der sich ergibt, wenn die Vermögensgegenstände, unversteuerten Rücklagen, Rückstellungen, Verbindlichkeiten und Rechnungsabgrenzungsposten des angeschlossenen (assoziierten) Unternehmens mit dem Wert angesetzt werden, der ihnen an dem gemäß Abs. 3 gewählten Zeitpunkt beizulegen ist, jedoch darf dieser Betrag die Anschaffungskosten für die Anteile an dem angeschlossenen (assoziierten) Unternehmen nicht überschreiten; der Unterschiedsbetrag zwischen diesem Wertansatz und dem Buchwert der Beteiligung ist bei erstmaliger Anwendung in der Konzernbilanz gesondert auszuweisen oder im Konzernanhang anzugeben. Die angewandte Methode ist im Konzernanhang anzugeben.
+(2) Der Unterschiedsbetrag gemäß Abs. 1 zweiter Satz ist den Wertansätzen von Vermögensgegenständen und Schulden des angeschlossenen (assoziierten) Unternehmens insoweit zuzuordnen, als deren Wert höher oder niedriger ist als der bisherige Wertansatz. Der nach dem ersten Satz zugeordnete oder der sich gemäß Abs. 1 Z 2 ergebende Betrag ist entsprechend der Behandlung der Wertansätze dieser Vermögensgegenstände und Schulden im Jahresabschluß des angeschlossenen (assoziierten) Unternehmens im Konzernabschluß fortzuführen, abzuschreiben oder aufzulösen. Auf einen nach Zuordnung nach dem ersten Satz verbleibenden Unterschiedsbetrag und einen Unterschiedsbetrag gemäß Abs. 1 dritter Satz zweiter Halbsatz ist § 261 entsprechend anzuwenden.
+(3) Der Wertansatz der Beteiligung und die Unterschiedsbeträge werden auf der Grundlage der Wertansätze zum Zeitpunkt des Erwerbs der Anteile oder der erstmaligen Einbeziehung des angeschlossenen (assoziierten) Unternehmens in den Konzernabschluß oder beim Erwerb der Anteile zu verschiedenen Zeitpunkten zu dem Zeitpunkt, zu dem das Unternehmen angeschlossenes (assoziiertes) Unternehmen geworden ist, ermittelt. Der gewählte Zeitpunkt ist im Konzernanhang anzugeben.
+(4) Der gemäß Abs. 1 ermittelte Wertansatz einer Beteiligung ist in den Folgejahren um den Betrag der Eigenkapitalveränderungen, die den dem Mutterunternehmen gehörenden Anteilen am Kapital des angeschlossenen (assoziierten) Unternehmens entsprechen, zu erhöhen oder zu vermindern; auf die Beteiligung entfallende Gewinnausschüttungen sind abzusetzen. In der Konzern-Gewinn- und Verlustrechnung ist das auf angeschlossene (assoziierte) Beteiligungen entfallende Ergebnis unter einem gesonderten Posten auszuweisen.
+(5) Wendet das angeschlossene (assoziierte) Unternehmen in seinem Jahresabschluß vom Konzernabschluß abweichende Bewertungsmethoden an, so können abweichend bewertete Vermögensgegenstände oder Schulden für die Zwecke der Abs. 1 bis 4 nach den auf den Konzernabschluß angewandten Bewertungsmethoden bewertet werden. Wird die Bewertung nicht angepaßt, so ist dies im Konzernanhang anzugeben. § 256 über die Behandlung der Zwischenergebnisse ist entsprechend anzuwenden, soweit die für die Beurteilung maßgeblichen Sachverhalte bekannt oder zugänglich sind. Die Zwischenergebnisse dürfen auch anteilig entsprechend den dem Mutterunternehmen gehörenden Anteilen am Kapital des angeschlossenen (assoziierten) Unternehmens weggelassen werden.
+(6) Es ist jeweils der letzte Jahresabschluß des angeschlossenen (assoziierten) Unternehmens zu Grunde zu legen. Stellt das angeschlossene (assoziierte) Unternehmen einen Konzernabschluß auf, so ist von diesem und nicht vom Jahresabschluß des angeschlossenen (assoziierten) Unternehmens auszugehen.
+
+## § 265
+<!-- {"label":"§ 265","id":"NOR12021985","since":"1994-01-01","amended_by":"BGBl. Nr. 475/1990"} -->
+
+**ACHTER TITEL**
+**Konzernanhang**
+**Erläuterung der Konzernbilanz und der Konzern-Gewinn-**
+**und Verlustrechnung, Angaben zum Beteiligungsbesitz**
+§ 265. (1) Im Konzernanhang sind die Konzernbilanz und die Konzern-Gewinn- und Verlustrechnung sowie die darauf angewandten Bilanzierungs- und Bewertungsmethoden so zu erläutern, daß ein möglichst getreues Bild der Vermögens-, Finanz- und Ertragslage des Konzerns vermittelt wird. Insbesondere sind anzugeben:
+- 1. die auf die Posten der Konzernbilanz und der Konzern-Gewinn- und Verlustrechnung angewandten Bilanzierungs- und Bewertungsmethoden;
+- 2. die Grundlagen für die Umrechnung in Schilling, sofern der Konzernabschluß Posten enthält, denen Beträge zugrunde liegen, die auf fremde Währung lauten oder ursprünglich auf fremde Währung lauteten;
+- 3. Änderungen der Bilanzierungs-, Bewertungs- und Zusammenfassungs(Konsolidierungs)methoden; diese sind zu begründen und ihr Einfluß auf die Vermögens-, Finanz- und Ertragslage des Konzerns ist gesondert darzustellen.
+(2) Im Konzernanhang sind ferner anzugeben:
+- 1. Name und Sitz der in den Konzernabschluß einbezogenen Unternehmen, der Anteil am Kapital der Tochterunternehmen, der dem Mutterunternehmen und den in den Konzernabschluß einbezogenen Tochterunternehmen gehört oder für Rechnung dieser Unternehmen von einer anderen Person gehalten wird, sowie der zur Einbeziehung in den Konzernabschluß verpflichtende Sachverhalt, sofern die Einbeziehung nicht auf einer der Kapitalbeteiligung entsprechenden Mehrheit der Stimmrechte beruht. Diese Angaben sind auch für Tochterunternehmen zu machen, die gemäß den §§ 248 ff. nicht einbezogen worden sind;
+- 2. Name und Sitz der angeschlossenen (assoziierten) Unternehmen, der Anteil am Kapital der angeschlossenen (assoziierten) Unternehmen, der dem Mutterunternehmen und den in den Konzernabschluß einbezogenen Tochter unternehmen gehört oder für Rechnung dieser Unternehmen von einer anderen Person gehalten wird. Die Anwendung des § 263 Abs. 2 ist jeweils anzugeben und zu begründen;
+- 3. Name und Sitz der Unternehmen, die gemäß § 262 nur anteilmäßig in den Konzernabschluß einbezogen worden sind, der Tatbestand, aus dem sich die Anwendung dieser Vorschrift ergibt, sowie der Anteil am Kapital dieser Unternehmen, der dem Mutterunternehmen und den in den Konzernabschluß einbezogenen Tochterunternehmen gehört oder für Rechnung dieser Unternehmen von einer anderen Person gehalten wird;
+- 4. Name und Sitz anderer als der unter den Z 1 bis 3 bezeichneten Unternehmen, bei denen das Mutterunternehmen, ein Tochterunternehmen oder für Rechnung eines dieser Unternehmen eine andere Person mindestens den vierten Teil der Anteile besitzt, unter Angabe des Anteils am Kapital sowie der Höhe des Eigenkapitals und des Ergebnisses des letzten Geschäftsjahrs, für das ein Abschluß aufgestellt worden ist. Diese Angaben brauchen nicht gemacht zu werden, wenn sie für die Vermittlung eines möglichst getreuen Bildes der Vermögens-, Finanz- und Ertragslage des Konzerns von untergeordneter Bedeutung sind. Das Eigenkapital und das Ergebnis brauchen nicht angegeben zu werden, wenn das in Anteilsbesitz stehende Unternehmen seinen Jahresabschluß nicht offenzulegen hat und das Mutterunternehmen, das Tochterunternehmen oder die andere Person weniger als die Hälfte der Anteile an diesem Unternehmen besitzt.
+(3) Die in Abs. 2 verlangten Angaben können insoweit unterlassen werden, soweit die Angaben nach vernünftiger kaufmännischer Beurteilung geeignet sind, dem Mutterunternehmen, einem Tochterunternehmen oder einem anderen in Abs. 2 bezeichneten Unternehmen einen erheblichen Nachteil zuzufügen. Die Anwendung der Ausnahmeregelung ist im Konzernanhang anzugeben.
+(4) Die Angaben gemäß Abs. 2 dürfen statt im Anhang auch in einer Aufstellung des Anteilsbesitzes gesondert gemacht werden. Die Aufstellung ist Bestandteil des Anhangs. Auf die besondere Aufstellung des Anteilsbesitzes und den Ort ihrer Hinterlegung ist im Anhang hinzuweisen.
+
+## § 266
+<!-- {"label":"§ 266","id":"NOR12021986","since":"1994-01-01","amended_by":"BGBl. Nr. 475/1990"} -->
+
+**Weitere Angaben**
+§ 266. Im Konzernanhang sind ferner anzugeben:
+- 1. der Gesamtbetrag der in der Konzernbilanz ausgewiesenen Verbindlichkeiten mit einer Restlaufzeit von mehr als fünf Jahren sowie der Gesamtbetrag der in der Konzernbilanz ausgewiesenen Verbindlichkeiten mit einer Restlaufzeit von mehr als einem Jahr, für die von in den Konzernabschluß einbezogenen Unternehmen dingliche Sicherheiten bestellt sind, unter Angabe ihrer Art;
+- 2. Verpflichtungen aus der Nutzung von in der Konzernbilanz nicht ausgewiesenen Sachanlagen; anzugeben ist der Betrag der Verpflichtungen des folgenden Geschäftsjahrs und der Gesamtbetrag der folgenden fünf Jahre;
+- 3. die Inlands- und Auslandsumsätze sowie die Aufgliederung der Umsatzerlöse nach Tätigkeitsbereichen, soweit diese sich untereinander erheblich unterscheiden, wobei die Organisation des Verkaufs der Erzeugnisse und der Dienstleistungen zu berücksichtigen ist. Die Umsatzerlöse brauchen jedoch nicht aufgegliedert zu werden, soweit die Aufgliederung nicht durchführbar oder nach vernünftiger kaufmännischer Beurteilung geeignet ist, dem Unternehmen oder einem Unternehmen, von dem das Unternehmen mindestens den vierten Teil der Anteile besitzt, oder einem verbundenen Unternehmen (§ 228 Abs. 3) einen erheblichen Nachteil zuzufügen. Die Anwendung der Ausnahme ist im Konzernanhang anzugeben;
+- 4. die durchschnittliche Zahl der Arbeitnehmer der in den Konzernabschluß einbezogenen Unternehmen während des Geschäftsjahrs, getrennt nach Arbeitern und Angestellten, sowie der in dem Geschäftsjahr verursachte Personalaufwand, sofern er nicht gesondert in der Konzern-Gewinn- und Verlustrechnung ausgewiesen ist; die durchschnittliche Zahl der Arbeitnehmer von gemäß § 262 nur anteilmäßig einbezogenen Unternehmen ist gesondert anzugeben;
+- 5. die Beträge der den Mitgliedern des Vorstands, des Aufsichtsrats oder ähnlicher Einrichtungen gesondert für jede Personengruppe vom Mutterunternehmen und den Tochterunternehmen gewährten Vorschüsse und Kredite unter Angabe der Zinsen, der wesentlichen Bedingungen und der gegebenenfalls im Geschäftsjahr zurückgezahlten Beträge sowie die zugunsten dieser Personen eingegangenen Haftungsverhältnisse;
+- 6. die Aufwendungen für Abfertigungen und Pensionen an die Beschäftigten des Mutterunternehmens und der Tochterunternehmen getrennt nach solchen für Vorstandsmitglieder und leitende Angestellte gemäß § 80 Abs. 1 AktG 1965 und für andere Arbeitnehmer;
+- 7. die Bezüge für die Mitglieder des Vorstands, des Aufsichtsrats oder ähnlicher Einrichtungen gesondert für jede Personengruppe, und zwar:
+  - a) die für die Wahrnehmung ihrer Aufgaben im Mutterunternehmen und den Tochter unternehmen im Geschäftsjahr gewährten Gesamtbezüge (Gehälter, Gewinnbeteiligungen, Aufwandsentschädigungen, Versicherungsentgelte, Provisionen und Nebenleistungen jeder Art). In die Gesamtbezüge sind auch Bezüge einzurechnen, die nicht ausgezahlt,sondern in Ansprüche anderer Art umgewandelt oder zur Erhöhung anderer Ansprüche verwendet werden. Außer den Bezügen für das Geschäftsjahr sind die weiteren Bezüge anzugeben, die im Geschäftsjahr gewährt, bisher aber in keinem Konzernabschluß angegeben worden sind;
+  - b) die für die Wahrnehmung ihrer Aufgaben im Mutterunternehmen und den Tochterunternehmen im Geschäftsjahr gewährten Gesamtbezüge (Abfindungen, Ruhegehälter, Hinterbliebenenbezüge und Leistungen verwandter Art) der früheren Mitglieder der bezeichneten Organe und ihrer Hinterbliebenen; lit. a ist entsprechend anzuwenden.
+Betrifft diese Aufschlüsselung weniger als drei Personen, so kann sie unterbleiben.
+- 8. der Bestand an Anteilen an dem Mutterunternehmen, die das Mutterunternehmen oder ein Tochterunternehmen oder ein anderer für Rechnung eines in den Konzernabschluß einbezogenen Unternehmens erworben oder als Pfand genommen hat; dabei sind die Zahl und der Nennbetrag dieser Anteile sowie deren Anteil am Kapital anzugeben.
+
+## § 267
+<!-- {"label":"§ 267","id":"NOR12021987","since":"1994-01-01","amended_by":"BGBl. Nr. 475/1990"} -->
+
+**NEUNTER TITEL**
+**Konzernlagebericht**
+**Begriff**
+§ 267. (1) Im Konzernlagebericht sind der Geschäftsverlauf und die Lage des Konzerns so darzustellen, daß ein möglichst getreues Bild der Vermögens-, Finanz- und Ertragslage vermittelt wird.
+(2) Der Konzernlagebericht hat auch einzugehen auf:
+- 1. Vorgänge von besonderer Bedeutung, die nach dem Schluß des Konzerngeschäftsjahrs eingetreten sind;
+- 2. die voraussichtliche Entwicklung des Konzerns;
+- 3. den Bereich Forschung und Entwicklung des Konzerns.
+(3) § 251 Abs. 3 über die Zusammenfassung von Konzernanhang und Anhang ist entsprechend anzuwenden.
 
 ## § 268
 <!-- {"label":"§ 268","id":"NOR12021988","since":"1990-08-01","amended_by":"BGBl. Nr. 475/1990"} -->
