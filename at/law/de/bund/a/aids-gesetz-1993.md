@@ -58,10 +58,10 @@ vorliegen.
 (Anm.: Abs. 3 aufgehoben durch BGBl. I Nr. 112/1997)
 
 ## § 6
-<!-- {"label":"§ 6","id":"NOR12136728","since":"1993-10-21"} -->
+<!-- {"label":"§ 6","id":"NOR12141882","since":"1998-06-19","amended_by":"BGBl. I Nr. 78/1998"} -->
 
 § 6. (1) Untersuchungen zum Nachweis einer HIV-Infektion dürfen nur nach den dem jeweiligen Stand der Wissenschaft entsprechenden Methoden und nur unter Einhaltung der hiefür maßgeblichen Kriterien zur Qualitätssicherung durchgeführt werden.
-(2) In der HIV-Diagnostik dürfen nur solche Diagnostika verwendet werden, deren Qualität vom Bundesstaatlichen Serumprüfungsinstitut festgestellt wurde. Ist die Qualität zur Prüfung eingereichter Diagnostika nicht gegeben, ist dies auf Antrag des Einschreiters vom Bundesminister für Gesundheit, Sport und Konsumentenschutz mit Bescheid festzustellen.
+(2) In der HIV-Diagnostik dürfen nur solche Diagnostika verwendet werden, deren Qualität vom Bundesinstitut für Arzneimittel festgestellt wurde. Ist die Qualität zur Prüfung eingereichter Diagnostika nicht gegeben, ist dies auf Antrag des Einschreiters vom Bundesminister für Gesundheit, Sport und Konsumentenschutz mit Bescheid festzustellen.
 (3) Der Bundesminister für Gesundheit, Sport und Konsumentenschutz kann durch Verordnung nach dem jeweiligen Stand der Wissenschaft nähere Bestimmungen über Qualitätskontrolle und -sicherung sowie die bei der Vornahme von HIV-Tests einzuhaltende Vorgangsweise einschließlich der Durchführung von Bestätigungs- und Wiederholungstests erlassen. Dabei sind insbesondere Regelungen über die Produktkontrolle und Qualitätskontrolle der Labors zu treffen.
 
 ## § 7
@@ -96,3 +96,11 @@ vorliegen.
 <!-- {"label":"§ 11","id":"NOR12136733","since":"1993-10-21"} -->
 
 § 11. Mit der Vollziehung dieses Bundesgesetzes ist der Bundesminister für Gesundheit, Sport und Konsumentenschutz betraut.
+
+## Art. 6
+<!-- {"label":"Art. 6","id":"NOR12161719","since":"1998-06-19"} -->
+
+**Artikel 6**
+**Schlußbestimmung**
+**(Anm.: aus BGBl. I Nr. 78/1998, zu § 6, BGBl. Nr. 728/1993)**
+Eine allfällige Änderung der Rechtsform des Bundesinstitutes für Arzneimittel bleibt einem eigenen Bundesgesetz vorbehalten.
