@@ -3655,6 +3655,15 @@ Dies gilt nicht, wenn zu diesem Zeitpunkt bereits ein bescheidmäßig zuerkannte
 (5) In den Fällen des Abs. 3 Z 2 beträgt der Prozentsatz der Verminderung für jeden Monat der früheren Inanspruchnahme vor dem Monatsersten nach Vollendung des 61. Lebensjahres bei Männern bzw. des 56. Lebensjahres bei Frauen für jeden auf 480 Versicherungsmonate fehlenden Versicherungsmonat 0,007190. Dabei sind höchstens zwölf Monate des früheren Pensionsantrittes zu berücksichtigen. Der Steigerungsbetrag gebührt jedoch mindestens in der nach Abs. 1 und 2 ermittelten Höhe begrenzt mit 60 vH der Gesamtbemessungsgrundlage.
 (6) Der Steigerungsbetrag gemäß Abs. 1 darf 80 vH der höchsten zur Anwendung kommenden Bemessungsgrundlage (§§ 238 Abs. 1, 239 Abs. 1, 241) nicht übersteigen.
 
+## § 261a
+<!-- {"label":"§ 261a","id":"NOR12093775","since":"1996-09-01"} -->
+
+**Zurechnungszuschlag zur Invaliditätspension**
+§ 261a. (1) Zur Invaliditätspension gebührt zum Steigerungsbetrag gemäß § 261 Abs. 1 ein Zurechnungszuschlag, wenn der Stichtag (§ 223 Abs. 2) vor der Vollendung des 56. Lebensjahres liegt.
+(2) Der Zurechnungszuschlag gemäß Abs. 1 gebührt für je zwölf Kalendermonate ab dem Stichtag bis zum Monatsersten nach Vollendung des 56. Lebensjahres mit 1,83 vH der Bemessungsgrundlage (§§ 238 Abs. 1 oder 241) mit der Maßgabe, daß er zusammen mit dem Steigerungsbetrag gemäß § 261 Abs. 1 60 vH der höchsten zur Anwendung kommenden Bemessungsgrundlage (§§ 238 Abs. 1, 239 Abs. 1, 241) nicht übersteigen darf. § 261 Abs. 2 letzter Satz ist anzuwenden.
+(3) Der Zurechnungszuschlag gemäß Abs. 1 gebührt höchstens mit dem Betrag, um den die Summe aus einem Erwerbseinkommen und dem Steigerungsbetrag gemäß § 261 Abs. 1 die Bemessungsgrundlage (§§ 238 Abs. 1 oder 241) unterschreitet.
+(4) Die Höhe des Zurechnungszuschlags ist unter Berücksichtigung eines allfälligen Erwerbseinkommens am Stichtag festzustellen. Der Zurechnungszuschlag ist ab Beginn des Monates nach der Änderung des Erwerbseinkommens neu festzusetzen.
+
 ## § 261b
 <!-- {"label":"§ 261b","id":"NOR12093776","since":"1996-09-01","amended_by":"BGBl. Nr. 201/1996"} -->
 
@@ -3966,6 +3975,15 @@ Dies gilt nicht, wenn zu diesem Zeitpunkt bereits ein bescheidmäßig zuerkannte
 (5) In den Fällen des Abs. 3 Z 2 beträgt der Prozentsatz der Verminderung für jeden Monat der früheren Inanspruchnahme vor dem Monatsersten nach Vollendung des 61. Lebensjahres bei Männern bzw. des 56. Lebensjahres bei Frauen für jeden auf 480 Versicherungsmonate fehlenden Versicherungsmonat 0,007190. Dabei sind höchstens zwölf Monate des früheren Pensionsantrittes zu berücksichtigen. Der Steigerungsbetrag gebührt jedoch mindestens in der nach Abs. 1 und 2 ermittelten Höhe begrenzt mit 66 vH der Gesamtbemessungsgrundlage.
 (6) Der Steigerungsbetrag gemäß Abs. 1 darf 87 vH der höchsten zur Anwendung kommenden Bemessungsgrundlage (§§ 238 Abs. 1, 239 Abs. 1, 241) nicht übersteigen.
 (7) Als monatlicher Leistungszuschlag gebühren für je zwölf Monate wesentlich bergmännischer Tätigkeit oder ihr gleichgestellter Tätigkeit (§ 236 Abs. 3) 3 vT der Bemessungsgrundlage. Volle Monate, während derer Anspruch auf Knappschaftspension, Knappschaftsvollpension oder eine Leistung aus einem Versicherungsfall des Alters mit Ausnahme des Knappschaftssoldes bestand, sind hiebei nicht zu zählen.
+
+## § 284a
+<!-- {"label":"§ 284a","id":"NOR12093807","since":"1996-09-01"} -->
+
+**Zurechnungszuschlag zur Knappschaftsvollpension**
+§ 284a. (1) Zur Knappschaftsvollpension gebührt zum Steigerungsbetrag gemäß § 284 Abs. 1 ein Zurechnungszuschlag, wenn der Stichtag (§ 223 Abs. 2) vor der Vollendung des 56. Lebensjahres liegt.
+(2) Der Zurechnungszuschlag gemäß Abs. 1 gebührt für je zwölf Kalendermonate ab dem Stichtag bis zum Monatsersten nach Vollendung des 56. Lebensjahres mit 2,0 vH der Bemessungsgrundlage (§§ 238 Abs. 1 oder 241) mit der Maßgabe, daß er zusammen mit dem Steigerungsbetrag gemäß § 284 Abs. 1 66 vH der höchsten zur Anwendung kommenden Bemessungsgrundlage (§§ 238 Abs. 1, 239 Abs. 1, 241) nicht übersteigen darf. § 284 Abs. 2 letzter Satz ist anzuwenden.
+(3) Der Zurechnungszuschlag gemäß Abs. 1 gebührt höchstens mit dem Betrag, um den die Summe aus einem Erwerbseinkommen und dem Steigerungsbetrag gemäß § 284 Abs. 1 die Bemessungsgrundlage (§§ 238 Abs. 1 oder 241) unterschreitet.
+(4) Die Höhe des Zurechnungszuschlags ist unter Berücksichtigung eines allfälligen Erwerbseinkommens am Stichtag festzustellen. Der Zurechnungszuschlag ist ab Beginn des Monates nach der Änderung des Erwerbseinkommens neu festzusetzen.
 
 ## § 284b
 <!-- {"label":"§ 284b","id":"NOR12093808","since":"1996-09-01","amended_by":"BGBl. Nr. 201/1996"} -->
