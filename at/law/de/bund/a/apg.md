@@ -12,6 +12,26 @@ language_status: "official"
 
 # Allgemeines Pensionsgesetz
 
+## § 1
+<!-- {"label":"§ 1","id":"NOR40071304","since":"2005-01-01","amended_by":"BGBl. I Nr. 132/2005"} -->
+
+**ABSCHNITT 1**
+**Allgemeine Bestimmungen**
+**Geltungsbereich**
+§ 1. (1) Dieses Bundesgesetz regelt
+- 1. das Pensionskonto,
+- 2. den Anspruch auf Alterspension und das Ausmaß der Alterspension,
+- 3. das Ausmaß der Invaliditäts-, Berufsunfähigkeits- und Erwerbsunfähigkeitspension und
+- 4. das Ausmaß der Hinterbliebenenpensionen (Abfindung)
+für alle in der Pensionsversicherung nach dem
+- – Allgemeinen Sozialversicherungsgesetz (ASVG), BGBl. Nr. 189/1955,
+- – Gewerblichen Sozialversicherungsgesetz (GSVG), BGBl. Nr. 560/1978,
+- – Bundesgesetz über die Sozialversicherung freiberuflich selbständig Erwerbstätiger (FSVG), BGBl. Nr. 624/1978,
+- – BauernSozialversicherungsgesetz (BSVG), BGBl. Nr. 559/1978,
+versicherten Personen.
+(2) Soweit in diesem Bundesgesetz nichts anderes bestimmt wird, sind auf den von Abs. 1 erfassten Personenkreis die Bestimmungen des ASVG, GSVG, FSVG und BSVG anzuwenden.
+(3) Auf Personen, die vor dem 1. Jänner 1955 geboren sind, ist dieses Bundesgesetz – mit Ausnahme des § 4 Abs. 2 und 3, des § 7 Z 3 und des § 9 – nicht anzuwenden.
+
 ## § 2
 <!-- {"label":"§ 2","id":"NOR40060226","since":"2005-01-01"} -->
 
@@ -51,6 +71,16 @@ nicht übersteigt;
 - 3. eine Pflichtversicherung in der Pensionsversicherung nach § 471g ASVG trotz Nichtüberschreitung der Geringfügigkeitsgrenze (§ 5 Abs. 2 ASVG);
 - 4. eine Pflichtversicherung in der Pensionsversicherung nach § 2 Abs. 1 Z 4 GSVG trotz Nichtüberschreitung des zwölffachen Betrages nach § 5 Abs. 2 Z 2 ASVG bei Einkünften nach § 25 Abs. 1 GSVG aus dieser Erwerbstätigkeit, und zwar unter der Voraussetzung, dass sowohl die Aufnahme der Ausübung der Erwerbstätigkeit als auch deren Unterbrechung oder Beendigung rechtzeitig (§ 18 GSVG) gemeldet wird;
 - 5. eine Pflichtversicherung für die Zeit des Bezuges einer Ersatzleistung für Urlaubsentgelt nach § 11 Abs. 2 zweiter Satz ASVG.
+
+## § 5
+<!-- {"label":"§ 5","id":"NOR40071307","since":"2005-01-01","amended_by":"BGBl. I Nr. 132/2005"} -->
+
+**Alterspension, Ausmaß**
+§ 5. (1) Das Ausmaß der monatlichen Bruttoleistung ergibt sich – unbeschadet eines besonderen Steigerungsbetrages nach den §§ 248 Abs. 1 ASVG, 141 Abs. 1 GSVG und 132 Abs. 1 BSVG – aus der bis zum Stichtag (§ 223 Abs. 2 ASVG) ermittelten Gesamtgutschrift (§ 11 Z 5) geteilt durch 14.
+(2) Bei einem Pensionsantritt vor dem Monatsersten nach der Erreichung des Regelpensionsalters (§§ 4 Abs. 1 und 16 Abs. 6) vermindert sich der nach Abs. 1 ermittelte Wert um 0,35% für jeden Monat des früheren Pensionsantrittes. Handelt es sich jedoch um eine Schwerarbeitspension (§ 4 Abs. 3), so beträgt die Verminderung 0,175% für jeden Monat des früheren Pensionsantrittes, wobei sich dieser Wert für je zwölf Schwerarbeitsmonate, die über 180 Schwerarbeitsmonate hinausgehen, entsprechend der Anlage 1 zu diesem Bundesgesetz um den zwölften Teil von 0,05 Prozentpunkten vermindert, und zwar bis zur Erreichung von
+480 Schwerarbeitsmonaten. Fällt der Zeitpunkt der Erreichung des Regelpensionsalters selbst auf einen Monatsersten, so gilt dieser Tag als Monatserster im Sinne des ersten Satzes.
+(3) Die Verminderung der Leistung bei einem Pensionsantritt vor dem Regelpensionsalter darf 15% dieser Leistung nicht überschreiten. Besteht bei Eintritt des Versicherungsfalles ein bescheidmäßig zuerkannter Anspruch auf eine Pensionsleistung aus eigener Pensionsversicherung, so gilt die Verminderung nach Abs. 2 für diese Pensionsleistung auch für die hinzutretende Leistung.
+(4) Bei einem Pensionsantritt nach dem Monatsersten nach der Erreichung des Regelpensionsalters (§§ 4 Abs. 1 und 16 Abs. 6) erhöht sich der nach Abs. 1 ermittelte Wert um 0,35% für jeden Monat des späteren Pensionsantrittes, höchstens jedoch um 12,6% der Leistung. Abs. 2 letzter Satz ist anzuwenden.
 
 ## § 6
 <!-- {"label":"§ 6","id":"NOR40060230","since":"2005-01-01"} -->
@@ -95,6 +125,19 @@ Das Ausmaß der Leistung ergibt sich aus der Leistung nach Z 1, wenn die Zahl de
 § 10. (1) Der Hauptverband der österreichischen Sozialversicherungsträger (§ 31 ASVG) hat für jede Person, die in den Geltungsbereich dieses Bundesgesetzes fällt, ein Pensionskonto einzurichten.
 (2) Die Kontoführung beginnt mit jenem Kalenderjahr, in dem erstmals ein Versicherungsverhältnis in der Pensionsversicherung begründet wird, und endet mit Ablauf jenes Kalenderjahres, in das der Stichtag für die (vorzeitige) Alterspension oder der Tod der versicherten Person fällt. Im letzten Jahr der Kontoführung sind nur Versicherungsdaten bis zum Stichtag oder Todeszeitpunkt zu berücksichtigen. Das Pensionskonto ist jährlich nach den §§ 11 und 12 zu aktualisieren.
 
+## § 11
+<!-- {"label":"§ 11","id":"NOR40071308","since":"2005-01-01","amended_by":"BGBl. I Nr. 132/2005"} -->
+
+**Inhalt des Kontos**
+§ 11. Für jedes Kalenderjahr der Kontoführung sind folgende Daten kontenmäßig zu erfassen:
+- 1. die jeweilige Beitragsgrundlagensumme für Beitragszeiten einer Pflichtversicherung auf Grund einer Erwerbstätigkeit, getrennt nach ASVG, GSVG, FSVG und BSVG;
+- 2. die jeweilige Beitragsgrundlagensumme für Zeiten einer Pflichtversicherung nach § 3 Abs. 1 Z 2;
+- 3. die Beitragsgrundlagensumme für Beitragszeiten einer freiwilligen Versicherung;
+- 4. die von der versicherten Person im betreffenden Kalenderjahr erworbene Gutschrift (Teilgutschrift nach § 12 Abs. 1);
+- 5. die von der versicherten Person vom erstmaligen Eintritt in die Versicherung bis zum Ende des betreffenden Kalenderjahres erworbene Gutschrift (Gesamtgutschrift nach § 12 Abs. 3);
+- 6. die für die versicherte Person für das betreffende Kalenderjahr zu berücksichtigenden Beiträge auf Grund der in den Z 1 bis 3 genannten Versicherungen (Teilbeiträge);
+- 7. die ab 1. Jänner 2005 bis zum Ende des betreffenden Kalenderjahres für die versicherte Person zu berücksichtigenden Beiträge auf Grund der in den Z 1 bis 3 genannten Versicherungen (Gesamtbeiträge), für deren Ermittlung § 12 Abs. 3 sinngemäß gilt.
+
 ## § 12
 <!-- {"label":"§ 12","id":"NOR40060236","since":"2005-01-01"} -->
 
@@ -124,6 +167,23 @@ Das Ausmaß der Leistung ergibt sich aus der Leistung nach Z 1, wenn die Zahl de
 § 14. (1) Der nicht nach § 8 Abs. 1 Z 2 lit. g ASVG oder nach § 3 Abs. 3 Z 4 GSVG oder nach § 4a Z 4 BSVG versicherte Elternteil kann auf Antrag bis zu 50% seiner Teilgutschrift nach § 11 Z 4, soweit sich diese auf eine Erwerbstätigkeit gründet, auf das Pensionskonto des nach § 8 Abs. 1 Z 2 lit. g ASVG oder nach § 3 Abs. 3 Z 4 GSVG oder nach § 4a Z 4 BSVG versicherten Elternteiles übertragen lassen. Die Übertragung ist nur dann zulässig, wenn noch keiner der Elternteile Anspruch auf eine Pension aus eigener Pensionsversicherung hat.
 (2) Es können nur Teilgutschriften für jene Kalenderjahre übertragen werden, in denen eine Pflichtversicherung nach § 8 Abs. 1 Z 2 lit. g ASVG oder nach § 3 Abs. 3 Z 4 GSVG oder nach § 4a Z 4 BSVG bestanden hat. Die Jahreshöchstbeitragsgrundlage darf dabei nicht überschritten werden.
 (3) Die Übertragung der Teilgutschrift ist längstens bis zur Vollendung des 7. Lebensjahres des Kindes bei jenem Pensionsversicherungsträger zu beantragen, dem die antragstellende Person leistungszugehörig ist. Dem Antrag muss eine Vereinbarung der Eltern (Stiefeltern, Wahleltern, Pflegeeltern) über die Übertragung zugrunde liegen. Ein Widerruf der Übertragung ist unzulässig.
+
+## § 16
+<!-- {"label":"§ 16","id":"NOR40071311","since":"2005-01-01","amended_by":"BGBl. I Nr. 132/2005"} -->
+
+**ABSCHNITT 5**
+**In-Kraft-Treten und Übergangsbestimmungen**
+§ 16. (1) Dieses Bundesgesetz tritt, so weit im Folgenden nichts anderes bestimmt wird, mit 1. Jänner 2005 in Kraft.
+(2) § 4 Abs. 3 tritt mit 1. Jänner 2007 in Kraft.
+(3) Für Personen, die nach dem 31. Dezember 1954 geboren sind und bis zum Ablauf des 31. Dezember 2004 mindestens einen Versicherungsmonat nach dem ASVG, GSVG, FSVG oder BSVG erworben haben, gelten für die Ermittlung der Voraussetzungen für den Anspruch auf eine Leistung aus dem Versicherungsfall des Alters auch die Bestimmungen des ASVG, GSVG, FSVG und BSVG, sofern dies für die versicherte Person günstiger ist.
+(3a) Für die Erfüllung der Mindestversicherungszeit nach § 4 Abs. 1 gelten als Versicherungsmonate auch Ersatzzeiten der Kindererziehung nach den §§ 227a ASVG, 116a GSVG und 107a BSVG, die vor dem 1. Jänner 2005 erworben wurden.
+(3b) Für die Erfüllung der Mindestversicherungszeit nach § 4 Abs. 1 gelten als Versicherungsmonate einer Erwerbstätigkeit auch die im § 4 Abs. 5 genannten Zeiten einer Selbstversicherung, einer Weiterversicherung und einer Familienhospizkarenz, die vor dem 1. Jänner 2005 erworben wurden.
+(4) Für Personen, die vor dem 1. Jänner 1955 geboren sind und eine Korridorpension (§ 4 Abs. 2) beanspruchen, ist die Verminderung der Leistung nach § 15 Abs. 4 Z 1 und 2 durchzuführen, wenn sie eine vorzeitige Alterspension nach § 607 Abs. 10 ASVG (§ 298 Abs. 10 GSVG, § 287 Abs. 10 BSVG) erst nach Vollendung des 62. Lebensjahres in Anspruch nehmen könnten. Im Übrigen hat die Berechnung der Leistung nach den Bestimmungen für die Alterspension nach dem ASVG oder GSVG oder BSVG zu erfolgen; Abs. 5 letzter Satz ist anzuwenden.
+(5) Für Personen, die vor dem 1. Jänner 1955 geboren sind und eine Schwerarbeitspension (§ 4 Abs. 3) beanspruchen, hat die Berechnung der Leistung nach den Bestimmungen für die Invaliditäts- oder Berufsunfähigkeits- oder Erwerbsunfähigkeitspension nach dem ASVG oder GSVG oder BSVG zu erfolgen. Für den Wegfall der so ermittelten Leistung sowie für eine Erhöhung der Leistung nach Erreichung des Regelpensionsalters gilt § 9 dieses Bundesgesetzes.
+(6) Abweichend von § 4 Abs. 1 bestimmt sich das Anfallsalter für weibliche Versicherte, die das 60. Lebensjahr vor dem 1. Jänner 2024 vollenden, nach § 253 Abs. 1 ASVG (§ 130 Abs. 1 GSVG, § 121 Abs. 1 BSVG); für weibliche Versicherte, die das 60. Lebensjahr am oder nach dem 1. Jänner 2024 vollenden, bestimmt sich das Anfallsalter nach § 3 des Bundesverfassungsgesetzes über unterschiedliche Altersgrenzen von männlichen und weiblichen Sozialversicherten, BGBl. Nr. 832/1992.
+(7) Der in § 6 Abs. 2 letzter Satz genannte Wert von 476 Monaten verringert sich laut Anlage 5 zu diesem Bundesgesetz, wenn die Verminderung der Leistung auf Grund des Pensionsantrittes vor dem Regelpensionsalter geringer als 15% ist, sodass der Wert im Fall einer Verminderung von 0% 404 Monate beträgt; der so ermittelte Wert ist ganzzahlig zu runden.
+(8) Die erstmalige Kontomitteilung nach § 13 an eine versicherte Person hat unter Berücksichtigung des § 10 Abs. 2 alle bis zum Zeitpunkt dieser Mitteilung erworbenen Teilgutschriften sowie die bis dahin erworbene Gesamtgutschrift zu enthalten.
+(9) Auf Personen, die nach dem 31. Dezember 1954 geboren und am Stichtag (§ 223 Abs. 2 ASVG) der knappschaftlichen Pensionsversicherung leistungszugehörig sind, sind, wenn dies nach Durchführung der Parallelrechnung nach § 15 für die versicherte Person günstiger ist, bis zum Ablauf des 31. Dezember 2025 ausschließlich die Bestimmungen des Vierten und Zehnten Teiles des ASVG in der am 31. Dezember 2004 geltenden Fassung anzuwenden.
 
 ## Anl. 2
 <!-- {"label":"Anl. 2","id":"NOR40060242","since":"2005-01-01"} -->
@@ -293,3 +353,36 @@ monatlich täglich zeiten zeiten
 | 12,25 | 461 |
 | 12,60 | 463 |
 | 12,95 | 465 |
+
+## Anl. 6
+<!-- {"label":"Anl. 6","id":"NOR40072637","since":"2005-01-01","amended_by":"BGBl. I Nr. 132/2005"} -->
+
+**Anlage 6**
+**Monatliche Beitragsgrundlagen für 2004 (ohne Sonderzahlung)**
+| Alter | Beitragsgrundlage | Alter | Beitragsgrundlage |
+| bis 15 | 457 € | 41 | 1 962 € |
+| 16 | 482 € | 42 | 1 978 € |
+| 17 | 567 € | 43 | 1 981 € |
+| 18 | 746 € | 44 | 1 992 € |
+| 19 | 993 € | 45 | 2 002 € |
+| 20 | 1 222 € | 46 | 2 011 € |
+| 21 | 1 372 € | 47 | 2 022 € |
+| 22 | 1 479 € | 48 | 2 017 € |
+| 23 | 1 551 € | 49 | 2 020 € |
+| 24 | 1 623 € | 50 | 2 015 € |
+| 25 | 1 684 € | 51 | 2 027 € |
+| 26 | 1 742 € | 52 | 2 027 € |
+| 27 | 1 797 € | 53 | 2 038 € |
+| 28 | 1 844 € | 54 | 2 040 € |
+| 29 | 1 877 € | 55 | 2 063 € |
+| 30 | 1 904 € | 56 | 2 108 € |
+| 31 | 1 913 € | 57 | 2 193 € |
+| 32 | 1 923 € | 58 | 2 239 € |
+| 33 | 1 936 € | 59 | 2 318 € |
+| 34 | 1 938 € | 60 | 2 380 € |
+| 35 | 1 940 € | 61 | 2 408 € |
+| 36 | 1 950 € | 62 | 2 286 € |
+| 37 | 1 957 € | 63 | 2 214 € |
+| 38 | 1 948 € | 64 | 2 066 € |
+| 39 | 1 959 € | ab 65 | 1 947 € |
+| 40 | 1 955 € |
