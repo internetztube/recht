@@ -43,6 +43,11 @@ jeweils in der geltenden Fassung, geregelt sind, obliegt ausschließlich den nac
 
 § 2b. § 1 in der Fassung BGBl. I Nr. 96/1998 tritt, ausgenommen Z 1, mit 1. Jänner 1999 in Kraft. § 1 Z 1 tritt mit Inkrafttreten des Ärztegesetzes 1998, BGBl. I Nr. 169/1998, in Kraft.
 
+## § 2c
+<!-- {"label":"§ 2c","id":"NOR40027518","since":"2002-01-19","amended_by":"BGBl. I Nr. 30/2002"} -->
+
+§ 2c. § 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 30/2002 tritt mit 1. Juli 2002 in Kraft.
+
 ## § 3
 <!-- {"label":"§ 3","id":"NOR12139626","since":"1996-08-01"} -->
 
