@@ -1964,6 +1964,7 @@ Abs. 3 vorletzter und letzter Satz sind anzuwenden.
 - 10. auf Grund von Dienst(Pensions)ordnungen für Dienstnehmer und ehemalige Dienstnehmer von
   - a) öffentlich-rechtlichen Körperschaften, Fonds, Stifungen, Anstalten und Betrieben, die von den Organen einer Gebietskörperschaft verwaltet werden, und
   - b) sonstigen öffentlich-rechtlichen Körperschaften,
+- 10a. auf Grund des Abschnittes VII der Bundesforste-Dienstordnung 1986, BGBl. Nr. 298, oder des Kollektivvertrages nach § 13 Abs. 6 des Bundesforstegesetzes 1996, BGBl. Nr. 793,
 - 11. auf Grund sonstiger gemäß § 5 Abs. 1 Z 3 des Allgemeinen Sozialversicherungsgesetzes pensionsversicherungsfreier Dienstverhältnisse,
 - 12. auf Grund vertraglicher Pensionszusagen einer Gebietskörperschaft
 sowie der unbefristete Bezug eines außerordentlichen Versorgungsgenusses gleichzuhalten. Als Berechnungsgrundlage im Sinne der Abs. 3 und 4 für Bezüge gemäß Z 1 gilt die Berechnungsgrundlage gemäß § 15 Abs. 3, 4, 5 oder 6 des Pensionsgesetzes 1965; für Bezüge gemäß den Z 2 bis 12 und den unbefristeten Bezug eines außerordentlichen Versorgungsgenusses sind vergleichbare Berechnungsgrundlagen nach anderen Regelungen heranzuziehen. Kann eine vergleichbare Berechnungsgrundlage nicht ermittelt werden, so ist § 15a Abs. 6 des Pensionsgesetzes 1965 anzuwenden.
@@ -1986,7 +1987,7 @@ sowie der unbefristete Bezug eines außerordentlichen Versorgungsgenusses gleich
   - a) die Frau (der Mann) seit dem Zeitpunkt des Eintrittes der Rechtskraft des Scheidungsurteiles erwerbsunfähig ist oder
   - b) nach dem Tod des Mannes (der Frau) eine Waisenpension für ein Kind im Sinne des § 128 Abs. 1 Z 1 und Abs. 2 anfällt, sofern dieses Kind aus der geschiedenen Ehe stammt oder von den Ehegatten gemeinsam an Kindes Statt angenommen worden ist und das Kind in allen diesen Fällen im Zeitpunkt des Todes des in Betracht kommenden Elternteiles ständig in Hausgemeinschaft (§ 128 Abs. 1 letzter Satz) mit dem anderen Eheteil lebt. Das Erfordernis der ständigen Hausgemeinschaft entfällt bei nachgeborenen Kindern.
 (_________________
-Anm. 1: gemäß BGBl. Nr. 808/1995 für 1996: 16 368 S)
+Anm. 1: gemäß BGBl. Nr. 732/1996 für 1997: 16 368 S)
 
 ## § 146
 <!-- {"label":"§ 146","id":"NOR12098642","since":"1996-08-01","amended_by":"BGBl. Nr. 412/1996"} -->
