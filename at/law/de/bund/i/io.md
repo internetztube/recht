@@ -1897,6 +1897,12 @@ Geringfügigkeit der Konkurse.
 (5) Das Gericht hat alle für seine Beurteilung erheblichen Tatsachen von Amts wegen zu erheben und festzustellen; es hat hiezu alle geeigneten Erhebungen, insbesondere durch Vernehmung von Auskunftspersonen, zu pflegen und Beweise aufzunehmen. Auskunftsperson kann auch jedes im Unternehmen errichtete Organ der Belegschaft sein; die Bestimmungen über die Vertretung solcher Organe in gerichtlichen Verfahren sind anzuwenden.
 (6) Gerichtliche Verfügungen sind vollstreckbar.
 
+## § 173a
+<!-- {"label":"§ 173a","id":"NOR12039526","since":"2000-01-01"} -->
+
+**Öffentliche Bekanntmachung**
+§173a. Die öffentliche Bekanntmachung von Schriftstücken und Beschlüssen erfolgt durch Aufnahme in die Insolvenzdatei (§14 IEG).
+
 ## § 174
 <!-- {"label":"§ 174","id":"NOR12039527","since":"1997-10-01","amended_by":"BGBl. I Nr. 114/1997"} -->
 
