@@ -27,16 +27,14 @@ language_status: "official"
 - 2. Dienstverhältnisse zu einem Land, einem Gemeindeverband oder einer Gemeinde, soweit sie nicht gesetzlich vom Bund zu regeln sind.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR40052584","since":"2004-06-23","amended_by":"BGBl. I Nr. 64/2004"} -->
+<!-- {"label":"§ 2","id":"NOR40057691","since":"2004-11-16","amended_by":"BGBl. I Nr. 124/2004"} -->
 
 **Abschnitt 2**
 **Karenz**
 **Anspruch auf Karenz**
-§ 2. (1) Dem Arbeitnehmer ist auf sein Verlangen Karenz gegen Entfall des Arbeitsentgelts bis zum Ablauf des zweiten Lebensjahres seines Kindes, sofern im Folgenden nicht anderes bestimmt ist, zu gewähren, wenn er mit dem Kind im gemeinsamen Haushalt lebt, und
-- 1. die Mutter nicht gleichzeitig Karenz in Anspruch nimmt, ausgenommen im Falle des § 3 Abs. 2, oder
-- 2. die Mutter keinen Anspruch auf Karenz hat.
-(2) In den Fällen des Abs. 1 Z 1 beginnt die Karenz frühestens mit dem Ablauf eines Beschäftigungsverbotes der Mutter nach Geburt eines Kindes (§ 5 Abs. 1 des Mutterschutzgesetzes 1979, BGBl. Nr. 221, oder gleichartige österreichische Rechtsvorschriften, gleichartige Rechtsvorschriften der Mitgliedstaaten des Europäischen Wirtschaftsraumes).
-(3) In den Fällen des Abs. 1 Z 2 beginnt die Karenz frühestens mit dem Ablauf von acht bzw. bei Früh-, Mehrlings- oder Kaiserschnittgeburten zwölf Wochen nach der Geburt. Bezieht die Mutter Betriebshilfe (Wochengeld) nach § 102a Gewerbliches Sozialversicherungsgesetz (GSVG), BGBl. Nr. 560/1978, oder nach § 98 Bauern-Sozialversicherungsgesetz (BSVG), BGBl. Nr. 559/1978, und verkürzt sich die Achtwochenfrist vor der Entbindung, so beginnt die Karenz frühestens mit dem in den §§ 102a Abs. 1 Satz 4 GSVG und 98 Abs. 1 Satz 4 BSVG genannten Zeitpunkt.
+§ 2. (1) Dem Arbeitnehmer ist auf sein Verlangen Karenz gegen Entfall des Arbeitsentgelts bis zum Ablauf des zweiten Lebensjahres seines Kindes, sofern im Folgenden nicht anderes bestimmt ist, zu gewähren, wenn er mit dem Kind im gemeinsamen Haushalt lebt; eine gleichzeitige Inanspruchnahme von Karenz durch beide Elternteile ist ausgenommen im Falle des § 3 Abs. 2 nicht zulässig.
+(2) Hat die Mutter einen Anspruch auf Karenz, beginnt die Karenz des Arbeitnehmers frühestens mit dem Ablauf eines Beschäftigungsverbotes der Mutter nach Geburt eines Kindes (§ 5 Abs. 1 des Mutterschutzgesetzes 1979, BGBl. Nr. 221, gleichartige österreichische Rechtsvorschriften oder gleichartige Rechtsvorschriften der Mitgliedstaaten des Europäischen Wirtschaftsraumes).
+(3) Hat die Mutter keinen Anspruch auf Karenz, beginnt die Karenz des Arbeitnehmers frühestens mit dem Ablauf von acht bzw. bei Früh-, Mehrlings- oder Kaiserschnittgeburten zwölf Wochen nach der Geburt. Bezieht die Mutter Betriebshilfe (Wochengeld) nach § 102a Gewerbliches Sozialversicherungsgesetz (GSVG), BGBl. Nr. 560/1978, oder nach § 98 Bauern-Sozialversicherungsgesetz (BSVG), BGBl. Nr. 559/1978, und verkürzt sich die Achtwochenfrist vor der Entbindung, so beginnt die Karenz frühestens mit dem in den §§ 102a Abs. 1 Satz 4 GSVG und 98 Abs. 1 Satz 4 BSVG genannten Zeitpunkt.
 (4) Die Karenz muss mindestens drei Monate betragen.
 (5) Nimmt der Arbeitnehmer Karenz zum frühest möglichen Zeitpunkt (Abs. 2 oder 3) in Anspruch, hat er seinem Arbeitgeber spätestens acht Wochen nach der Geburt Beginn und Dauer der Karenz bekannt zu geben. Der Arbeitnehmer kann seinem Arbeitgeber spätestens drei Monate vor dem Ende dieser Karenz bekannt geben, dass er die Karenz verlängert und bis wann. Unbeschadet des Ablaufs dieser Fristen kann Karenz nach Abs. 1 vereinbart werden.
 (6) Der Arbeitgeber ist verpflichtet, seinem Arbeitnehmer auf dessen Verlangen jeweils eine Bestätigung über Beginn und Dauer der Karenz auszustellen. Die Bestätigung ist vom Arbeitnehmer mit zu unterfertigen. Derartige Bestätigungen sind von Stempelgebühren und Bundesverwaltungsabgaben befreit.
@@ -65,7 +63,7 @@ language_status: "official"
 (7) Im Übrigen gilt § 2 Abs. 6 bis 8.
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR40022227","since":"2002-01-01","amended_by":"BGBl. I Nr. 103/2001"} -->
+<!-- {"label":"§ 5","id":"NOR40057692","since":"2004-11-16","amended_by":"BGBl. I Nr. 124/2004"} -->
 
 **Karenz des Adoptiv- oder Pflegevaters**
 § 5. (1) Anspruch auf Karenz unter den in §§ 2, 3 und 4 genannten Voraussetzungen und Bedingungen hat, sofern im Folgenden nicht anderes bestimmt ist, auch ein Arbeitnehmer, der ein Kind, welches das zweite Lebensjahr noch nicht vollendet hat,
@@ -73,8 +71,8 @@ language_status: "official"
 - 2. in der Absicht, es an Kindes Statt anzunehmen, in unentgeltliche Pflege genommen hat (Pflegevater).
 (2) Bei Annahme an Kindes Statt oder der Übernahme in unentgeltliche Pflege beginnt die Karenz mit dem Tag der Annahme, der Übernahme oder im Anschluss an eine Karenz der Mutter, Adoptiv- oder Pflegemutter.
 (3) Nimmt der Arbeitnehmer Karenz zum frühest möglichen Zeitpunkt in Anspruch, hat er seinem Arbeitgeber unverzüglich Beginn und Dauer der Karenz nach §§ 2 oder 3 bekannt zu geben. Unbeschadet des Ablaufs dieser Frist kann Karenz nach den §§ 2 oder 3 vereinbart werden.
-(4) Nimmt ein Arbeitnehmer ein Kind nach Ablauf des 18. Lebensmonates, jedoch vor Vollendung des zweiten Lebensjahres an Kindes Statt an oder nimmt er es in unentgeltliche Pflege in der Absicht, es an Kindes Statt anzunehmen, kann er Karenz im Ausmaß bis zu sechs Monaten auch über das zweite Lebensjahr des Kindes in Anspruch nehmen, sofern nicht die Mutter, Adoptiv- oder Pflegemutter Karenz in Anspruch nimmt.
-(5) Nimmt ein Arbeitnehmer ein Kind nach Ablauf des zweiten Lebensjahres, jedoch vor Vollendung des siebenten Lebensjahres des Kindes an Kindes Statt an oder nimmt er es in der Absicht, es an Kindes Statt anzunehmen, in unentgeltliche Pflege, hat er aus Anlass der Adoption oder Übernahme in unentgeltliche Pflege Anspruch auf Karenz im Ausmaß von sechs Monaten, sofern nicht die Mutter, Adoptiv- oder Pflegemutter Karenz in Anspruch nimmt. Im Übrigen gelten die §§ 2 und 3.
+(4) Nimmt ein Arbeitnehmer ein Kind nach Ablauf des 18. Lebensmonates, jedoch vor Vollendung des zweiten Lebensjahres an Kindes Statt an oder nimmt er es in unentgeltliche Pflege in der Absicht, es an Kindes Statt anzunehmen, kann er Karenz im Ausmaß bis zu sechs Monaten auch über das zweite Lebensjahr des Kindes in Anspruch nehmen.
+(5) Nimmt ein Arbeitnehmer ein Kind nach Ablauf des zweiten Lebensjahres, jedoch vor Vollendung des siebenten Lebensjahres des Kindes an Kindes Statt an oder nimmt er es in der Absicht, es an Kindes Statt anzunehmen, in unentgeltliche Pflege, hat er aus Anlass der Adoption oder Übernahme in unentgeltliche Pflege Anspruch auf Karenz im Ausmaß von sechs Monaten. Im Übrigen gelten die §§ 2 und 3.
 
 ## § 6
 <!-- {"label":"§ 6","id":"NOR40022228","since":"2002-01-01","amended_by":"BGBl. I Nr. 103/2001"} -->
