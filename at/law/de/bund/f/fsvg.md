@@ -242,6 +242,12 @@ Der Antrag muß bis längstens 1. August 1997 bei der Sozialversicherungsanstalt
 - 1. mit 1. Jänner 2002 § 2 Abs. 2 in der Fassung der Z 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 5/2002;
 - 2. rückwirkend mit 11. November 1998 (Anm.: richtig: mit 1. Jänner 2000) § 2 Abs. 2 in der Fassung der Z 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 5/2002.
 
+## § 21h
+<!-- {"label":"§ 21h","id":"NOR40060192","since":"2004-12-16","amended_by":"BGBl. I Nr. 142/2004"} -->
+
+**Schlussbestimmung zu Art. 4 des Bundesgesetzes BGBl. I Nr. 142/2004**
+§ 21h. Die §§ 8 und 9 in der Fassung des Bundesgesetzes BGBl. I Nr. 142/2004 treten mit 1. Jänner 2005 in Kraft.
+
 ## § 22
 <!-- {"label":"§ 22","id":"NOR12098463","since":"1979-01-01"} -->
 
