@@ -45,9 +45,10 @@ language_status: "official"
 - 3. bei einer Sicherheitserklärung für den Zugang zu streng geheimer Information (§ 55 Abs. 3 Z 3 SPG) 741,26 €.
 
 ## § 6
-<!-- {"label":"§ 6","id":"NOR40024985","since":"2001-11-22","amended_by":"BGBl. II Nr. 399/2001"} -->
+<!-- {"label":"§ 6","id":"NOR40035847","since":"2002-09-28","amended_by":"BGBl. II Nr. 358/2002"} -->
 
 § 6. (1) Diese Verordnung tritt mit 1. August 1996 in Kraft. Gleichzeitig tritt die Verordnung des Bundesministers für Inneres über die Festsetzung von Pauschalbeträgen als Kostenersatz bei Fehlalarmen (Fehlalarmkostenersatz-Verordnung), BGBl. Nr. 295/1996, außer Kraft.
 (2) § 2 in der Fassung der Verordnung BGBl. II Nr. 230/1998 tritt mit 20. Juli 1998 in Kraft.
 (3) Der Titel der Verordnung und § 5 in der Fassung der Verordnung BGBl. II Nr. 114/2000, treten mit 1. Mai 2000 in Kraft.
 (4) Die §§ 1 Abs. 1 und 2, 2 Abs. 1 und 2, 4 Abs. 1 und 2, sowie § 5 in der Fassung der Verordnung BGBl. II Nr. 399/2001 treten mit 1. Jänner 2002 in Kraft.
+(5) Der Titel der Verordnung und die §§ 6 und 7 in der Fassung der Verordnung, BGBl. II Nr. 358/2002, treten mit 1. Oktober 2002 in Kraft.
