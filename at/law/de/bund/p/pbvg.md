@@ -287,12 +287,13 @@ beschäftigt sind.
 (5) Kommt ein Wahlausschuß den in Abs. 1 und 2 genannten Verpflichtungen nicht oder nur unzureichend nach, so kann er vom für die Bestellung zuständigen Personalvertretungsorgan enthoben werden. In diesem Fall ist gleichzeitig ein neuer Wahlausschuß zu bestellen.
 
 ## § 29
-<!-- {"label":"§ 29","id":"NOR12115431","since":"1998-01-01","amended_by":"BGBl. I Nr. 30/1998"} -->
+<!-- {"label":"§ 29","id":"NOR12116428","since":"1999-09-01","amended_by":"BGBl. I Nr. 161/1999"} -->
 
 **Durchführung der Wahl**
 § 29. (1) Der Wahlausschuß hat die Wahlhandlung zu leiten und das Wahlergebnis festzustellen.
 (2) Jeder Wahlberechtigte hat eine Stimme für die Wahl aller Personalvertretungsorgane. Die Wahl aller Personalvertretungsorgane hat mittels eines einzigen vom Zentralwahlausschuß aufzulegenden einheitlichen Stimmzettels zu erfolgen. Das Wahlrecht ist unbeschadet der Bestimmungen des Abs. 3 persönlich auszuüben.
 (3) Wahlberechtigte, die wegen Urlaubs, Karenzurlaubs, Leistung des Präsenz- oder Ausbildungs- oder Zivildienstes oder Krankheit am Wahltag (an den Wahltagen) an der Leistung der Dienste oder infolge Ausübung ihres Berufes oder aus anderen wichtigen, ihre Person betreffenden Gründen an der persönlichen Stimmabgabe verhindert sind, haben das Recht auf briefliche Stimmabgabe; diese hat im Postweg zu erfolgen.
+(4) Umfaßt ein Unternehmen nur einen Betrieb und sind in diesem Betrieb bis zu zwei Vertrauenspersonenausschußmitglieder zu wählen, so ist die Wahl des Vertrauenspersonenausschusses in einem vereinfachten Wahlverfahren durchzuführen. Für dieses vereinfachte Wahlverfahren gilt § 58 Arbeitsverfassungsgesetz sinngemäß.
 
 ## § 30
 <!-- {"label":"§ 30","id":"NOR12111794","since":"1996-07-01"} -->
