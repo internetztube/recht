@@ -47,7 +47,7 @@ soweit sie in der Krankenversicherung auf Grund gesetzlicher Vorschriften pflich
 § 2. Für die Versicherung der in Heimarbeit beschäftigten Personen gilt § 1 Abs. 1 nur insoweit, als nicht durch Verordnung abweichende, die Eigenart dieser Beschäftigungsverhältnisse berücksichtigende Bestimmungen getroffen werden. Diese können sich auf die Meldungen, den Beginn und das Ende der Versicherungspflicht, die Berechnung, Einhebung und Einzahlung der Versicherungsbeiträge sowie auf die Voraussetzungen des Anspruches auf die Versicherungsleistungen beziehen. (BGBl. Nr. 17/1962, Art. I Z. 7; BGBl. Nr. 289/1976, Art. I Z. 2)
 
 ## Art. 1 § 3
-<!-- {"label":"Art. 1 § 3","id":"NOR12110568","since":"1995-05-01","amended_by":"BGBl. Nr. 297/1995"} -->
+<!-- {"label":"Art. 1 § 3","id":"NOR40059650","since":"2005-01-01","amended_by":"BGBl. I Nr. 136/2004"} -->
 
 § 3. (1) Personen, die in einer Grenzzone Österreichs ihren ständigen Wohnsitz oder gewöhnlichen Aufenthalt haben und zur Ausübung einer Beschäftigung als Dienstnehmer im Gebiet eines Nachbarstaates mindestens einmal wöchentlich die Grenze hin und zurück überschreiten (Grenzgänger), können durch Verordnung des Bundesministers für soziale Verwaltung in die Arbeitslosenversicherung einbezogen werden, wenn die von ihnen ausgeübte Beschäftigung ihrer Art nach im Inland arbeitslosenversicherungspflichtig wäre und die Einbeziehung in die Arbeitslosenversicherung im Interesse des sozialpolitischen Schutzes der Dienstnehmer geboten erscheint.
 (2) Für die Arbeitslosenversicherung der Grenzgänger gilt dieses Bundesgesetz nach Maßgabe der folgenden Bestimmungen:
@@ -86,7 +86,7 @@ soweit sie in der Krankenversicherung auf Grund gesetzlicher Vorschriften pflich
 (3) Mit der Vollziehung dieses Bundesgesetzes ist der Bundesminister für Arbeit und Soziales betraut.
 
 ## Art. 2 § 6
-<!-- {"label":"Art. 2 § 6","id":"NOR40044048","since":"2004-01-01","amended_by":"BGBl. I Nr. 71/2003"} -->
+<!-- {"label":"Art. 2 § 6","id":"NOR40059651","since":"2005-01-01","amended_by":"BGBl. I Nr. 142/2004"} -->
 
 ARTIKEL II
 Leistungen
@@ -128,38 +128,32 @@ Voraussetzungen des Anspruches
 (3) Die ärztlichen Gutachten der regionalen Geschäftsstellen einerseits und der Sozialversicherungsträger anderseits sind, soweit es sich um die Beurteilung der Arbeitsfähigkeit handelt, gegenseitig anzuerkennen. Die erforderlichen Maßnahmen trifft der Bundesminister für soziale Verwaltung nach Anhörung des Hauptverbandes der österreichischen Sozialversicherungsträger.
 
 ## Art. 2 § 9
-<!-- {"label":"Art. 2 § 9","id":"NOR40022437","since":"2002-01-01","amended_by":"BGBl. I Nr. 103/2001"} -->
+<!-- {"label":"Art. 2 § 9","id":"NOR40053729","since":"2005-01-01","amended_by":"BGBl. I Nr. 77/2004"} -->
 
 **Arbeitswilligkeit**
-§ 9. (1) Arbeitswillig ist, wer bereit ist,
-- – eine durch die regionale Geschäftsstelle vermittelte zumutbare Beschäftigung anzunehmen oder
-- – sich zum Zwecke beruflicher Ausbildung nach- und umschulen zu lassen oder
-- – an einer Maßnahme zur Wiedereingliederung in den Arbeitsmarkt teilzunehmen oder
-- – von einer sonst sich bietenden Arbeitsmöglichkeit Gebrauch zu machen und
-- – auch sonst alle gebotenen Anstrengungen von sich aus unternimmt, eine Beschäftigung zu erlangen, soweit ihm dies nach seinen persönlichen Fähigkeiten zumutbar ist.
-(2) Zumutbar ist eine Beschäftigung, die den körperlichen Fähigkeiten des Arbeitslosen angemessen ist, seine Gesundheit und Sittlichkeit nicht gefährdet, angemessen entlohnt ist und dem Arbeitslosen eine künftige Verwendung in seinem Beruf nicht wesentlich erschwert. Die letzte Voraussetzung bleibt bei der Beurteilung, ob die Beschäftigung zumutbar ist, außer Betracht, wenn der Anspruch auf den Bezug des Arbeitslosengeldes erschöpft ist und keine Aussicht besteht, daß der Arbeitslose in absehbarer Zeit in seinem Beruf eine Beschäftigung findet.
-(3) Eine Beschäftigung außerhalb des Wohn- oder Aufenthaltsortes des Arbeitslosen ist zumutbar, wenn hiedurch die Versorgung seiner Familienangehörigen, zu deren Unterhalt er verpflichtet ist, nicht gefährdet wird und am Orte der Beschäftigung, wenn eine tägliche Rückkehr an den Wohnort nicht möglich ist, entsprechende Unterkunftsmöglichkeiten bestehen.
-(4) Als zumutbar gilt nicht die Beschäftigung in einem von Streik oder Aussperrung betroffenen Betrieb.
-(5) Zumutbar ist eine von der regionalen Geschäftsstelle vermittelte Beschäftigung auch dann, wenn dem Arbeitslosen eine Wiedereinstellungszusage von einem früheren Arbeitgeber erteilt wurde oder sich der Arbeitslose schon zur Aufnahme einer Beschäftigung in Zukunft verpflichtet hat (Einstellungsvereinbarung).
-(6) Der Arbeitslose ist zum Ersatz eines allfälligen Schadens der aus der Nichterfüllung der Einstellungsvereinbarung wegen Antritt einer anderen Beschäftigung entstanden ist, nicht verpflichtet. Er soll dem früheren Arbeitgeber sein Abstandnehmen vom Wiederantritt der Beschäftigung vor dem Wiederantrittstermin bekanntgeben. Ansprüche aus einem früheren Arbeitsverhältnis, auf die der Arbeitslose anläßlich der Beendigung nur wegen der erteilten Wiedereinstellungszusage oder nur wegen der geschlossenen Wiedereinstellungsvereinbarung verzichtet hat, leben wieder auf, wenn der Arbeitslose dem früheren Arbeitgeber sein Abstandnehmen vom Wiederantritt der Beschäftigung vor dem Wiederantrittstermin bekanntgibt.
-(7) Wenn infolge eines Wiedereinstellungsvertrages oder einer Wiedereinstellungszusage Ansprüche aus dem beendeten Arbeitsverhältnis nicht oder nicht zur Gänze erfüllt worden sind, so werden diese spätestens zu jenem Zeitpunkt fällig, zu dem der Arbeitnehmer seine Beschäftigung gemäß dem Wiedereinstellungsvertrag (Wiedereinstellungszusage) hätte aufnehmen müssen, sofern durch Gesetz nicht anderes bestimmt ist. Verjährungs- und Verfallsfristen verlängern sich um den Zeitraum zwischen Beendigung des Arbeitsverhältnisses und dem vereinbarten Zeitpunkt der Wiederaufnahme der Beschäftigung.
-(8) Die regionale Geschäftsstelle hat dafür zu sorgen, dass Personen, deren Eingliederung in den Arbeitsmarkt erschwert ist, binnen vier Wochen eine zumutbare Beschäftigung angeboten oder, falls dies nicht möglich ist, die Teilnahme an einer Ausbildungs- oder Wiedereingliederungsmaßnahme ermöglicht wird. Dies gilt insbesondere für Personen, die während des Bezuges von Kinderbetreuungsgeld oder nach einer Zeit der Kinderbetreuung eine Beschäftigung anstreben.
+§ 9. (1) Arbeitswillig ist, wer bereit ist, eine durch die regionale Geschäftsstelle vermittelte zumutbare Beschäftigung anzunehmen, sich zum Zwecke beruflicher Ausbildung nach- oder umschulen zu lassen, an einer Maßnahme zur Wiedereingliederung in den Arbeitsmarkt teilzunehmen, von einer sonst sich bietenden Arbeitsmöglichkeit Gebrauch zu machen und von sich aus alle gebotenen Anstrengungen zur Erlangung einer Beschäftigung zu unternehmen, soweit dies entsprechend den persönlichen Fähigkeiten zumutbar ist.
+(2) Eine Beschäftigung ist zumutbar, wenn sie den körperlichen Fähigkeiten der arbeitslosen Person angemessen ist, ihre Gesundheit und Sittlichkeit nicht gefährdet, angemessen entlohnt ist, in einem nicht von Streik oder Aussperrung betroffenen Betrieb erfolgen soll, in angemessener Zeit erreichbar ist oder eine entsprechende Unterkunft am Arbeitsort zur Verfügung steht sowie gesetzliche Betreuungsverpflichtungen eingehalten werden können. Als angemessene Entlohnung gilt grundsätzlich eine zumindest den jeweils anzuwendenden Normen der kollektiven Rechtsgestaltung entsprechende Entlohnung. Die zumutbare Wegzeit für Hin- und Rückweg soll tunlich nicht mehr als ein Viertel der durchschnittlichen täglichen Normalarbeitszeit betragen. Wesentlich darüber liegende Wegzeiten sind nur unter besonderen Umständen, wie zB wenn am Wohnort lebende Personen üblicher Weise eine längere Wegzeit zum Arbeitsplatz zurückzulegen haben oder besonders günstige Arbeitsbedingungen geboten werden, zumutbar. Bei einer Vollzeitbeschäftigung ist aber jedenfalls eine tägliche Wegzeit von zwei Stunden und bei einer Teilzeitbeschäftigung mit einer Wochenarbeitszeit von mindestens 20 Stunden eine tägliche Wegzeit von eineinhalb Stunden zumutbar.
+(3) In den ersten 100 Tagen des Bezuges von Arbeitslosengeld auf Grund einer neu erworbenen Anwartschaft ist eine Vermittlung in eine nicht dem bisherigen Tätigkeitsbereich entsprechende Tätigkeit nicht zumutbar, wenn dadurch eine künftige Beschäftigung im bisherigen Beruf wesentlich erschwert wird. In den ersten 120 Tagen des Bezuges von Arbeitslosengeld auf Grund einer neu erworbenen Anwartschaft ist eine Beschäftigung in einem anderen Beruf oder eine Teilzeitbeschäftigung nur zumutbar, wenn das sozialversicherungspflichtige Entgelt mindestens 80 vH des der letzten Bemessungsgrundlage für das Arbeitslosengeld entsprechenden Entgelts beträgt. In der restlichen Zeit des Bezuges von Arbeitslosengeld ist eine Beschäftigung in einem anderen Beruf oder eine Teilzeitbeschäftigung nur zumutbar, wenn das sozialversicherungspflichtige Entgelt mindestens 75 vH des der letzten Bemessungsgrundlage für das Arbeitslosengeld entsprechenden Entgelts beträgt. Entfällt im maßgeblichen Bemessungszeitraum mindestens die Hälfte der Beschäftigungszeiten auf Teilzeitbeschäftigungen mit weniger als 75 vH der Normalarbeitszeit, so ist während des Bezuges von Arbeitslosengeld eine Beschäftigung in einem anderen Beruf oder eine Teilzeitbeschäftigung nur zumutbar, wenn das sozialversicherungspflichtige Entgelt mindestens die Höhe des der letzten Bemessungsgrundlage für das Arbeitslosengeld entsprechenden Entgelts erreicht. Der besondere Entgeltschutz nach Teilzeitbeschäftigungen gilt jedoch nur, wenn die arbeitslose Person dem Arbeitsmarktservice Umfang und Ausmaß der Teilzeitbeschäftigungen durch Vorlage von Bestätigungen ehemaliger Arbeitgeber nachgewiesen hat. Ist die Erbringung eines solchen Nachweises mit zumutbaren Bemühungen nicht möglich, so genügt die Glaubhaftmachung.
+(4) Zumutbar ist eine von der regionalen Geschäftsstelle vermittelte Beschäftigung auch dann, wenn eine Wiedereinstellungszusage von einem früheren Arbeitgeber erteilt wurde oder sich die arbeitslose Person schon zur Aufnahme einer Beschäftigung in Zukunft verpflichtet hat (Einstellungsvereinbarung).
+(5) Die arbeitslose Person ist zum Ersatz eines allfälligen Schadens, der aus der Nichterfüllung der Einstellungsvereinbarung wegen Antritt einer anderen Beschäftigung entstanden ist, nicht verpflichtet. Sie soll jedoch dem früheren Arbeitgeber ihr Abstandnehmen vom Wiederantritt der Beschäftigung vor dem Wiederantrittstermin bekannt geben. Ansprüche aus einem früheren Arbeitsverhältnis, auf die die arbeitslose Person anlässlich der Beendigung nur wegen der erteilten Wiedereinstellungszusage oder nur wegen der geschlossenen Wiedereinstellungsvereinbarung verzichtet hat, leben wieder auf, wenn sie dem früheren Arbeitgeber ihr Abstandnehmen vom Wiederantritt der Beschäftigung vor dem Wiederantrittstermin bekannt gibt.
+(6) Wenn in Folge eines Wiedereinstellungsvertrages oder einer Wiedereinstellungszusage Ansprüche aus dem beendeten Arbeitsverhältnis nicht oder nicht zur Gänze erfüllt worden sind, so werden diese spätestens zu jenem Zeitpunkt fällig, zu dem die arbeitslose Person ihre Beschäftigung gemäß dem Wiedereinstellungsvertrag (der Wiedereinstellungszusage) hätte aufnehmen müssen, sofern durch Gesetz nicht anderes bestimmt ist. Verjährungs- und Verfallfristen verlängern sich um den Zeitraum zwischen Beendigung des Arbeitsverhältnisses und dem vereinbarten Zeitpunkt der Wiederaufnahme der Beschäftigung.
 
 ## Art. 2 § 10
-<!-- {"label":"Art. 2 § 10","id":"NOR12111681","since":"1996-05-01","amended_by":"BGBl. Nr. 201/1996"} -->
+<!-- {"label":"Art. 2 § 10","id":"NOR40053730","since":"2005-01-01","amended_by":"BGBl. I Nr. 77/2004"} -->
 
-§ 10. (1) Wenn der Arbeitslose
-- – sich weigert, eine ihm von der regionalen Geschäftsstelle zugewiesene zumutbare Beschäftigung anzunehmen oder die Annahme einer solchen Beschäftigung vereitelt, oder
-- – sich ohne wichtigen Grund weigert, einem Auftrag zur Nach(Um)schulung zu entsprechen oder durch sein Verschulden den Erfolg der Nach(Um)schulung vereitelt, oder
-- – ohne wichtigen Grund die Teilnahme an einer Maßnahme zur Wiedereingliederung in den Arbeitsmarkt verweigert oder den Erfolg der Maßnahme vereitelt, oder
-- – auf Aufforderung durch die regionale Geschäftsstelle nicht bereit oder in der Lage ist, ausreichende Anstrengungen zur Erlangung einer Beschäftigung glaubhaft zu machen,
-verliert er für die Dauer der Weigerung, jedenfalls aber für die Dauer der auf die Weigerung folgenden sechs Wochen, den Anspruch auf Arbeitslosengeld. Liegt im Zeitraum eines Jahres vor dem Beginn eines Anspruchsverlustes bereits ein früherer Anspruchsverlust, so beträgt der im ersten Satz genannte Zeitraum acht Wochen. Die Zeiten des Anspruchsverlustes verlängern sich um die in ihnen liegenden Zeiträume, während derer Krankengeld bezogen wurde.
-(2) Der Ausschluß vom Bezug des Arbeitslosengeldes ist in berücksichtigungswürdigen Fällen, wie zB Aufnahme einer anderen Beschäftigung, ganz oder teilweise nachzusehen. Vor dieser Nachsicht sowie vor Erlassung einer Entscheidung gemäß Abs. 1 ist der Regionalbeirat anzuhören.
+§ 10. (1) Wenn die arbeitslose Person
+- 1. sich weigert, eine ihr von der regionalen Geschäftsstelle zugewiesene zumutbare Beschäftigung anzunehmen oder die Annahme einer solchen Beschäftigung vereitelt, oder
+- 2. sich ohne wichtigen Grund weigert, einem Auftrag zur Nach(Um)schulung zu entsprechen oder durch ihr Verschulden den Erfolg der Nach(Um)schulung vereitelt, oder
+- 3. ohne wichtigen Grund die Teilnahme an einer Maßnahme zur Wiedereingliederung in den Arbeitsmarkt verweigert oder den Erfolg der Maßnahme vereitelt, oder
+- 4. auf Aufforderung durch die regionale Geschäftsstelle nicht bereit oder in der Lage ist, ausreichende Anstrengungen zur Erlangung einer Beschäftigung nachzuweisen,
+so verliert sie für die Dauer der Weigerung, mindestens jedoch für die Dauer der auf die Pflichtverletzung gemäß Z 1 bis 4 folgenden sechs Wochen, den Anspruch auf Arbeitslosengeld. Die Mindestdauer des Anspruchsverlustes erhöht sich mit jeder weiteren Pflichtverletzung gemäß Z 1 bis 4 um weitere zwei Wochen auf acht Wochen. Die Erhöhung der Mindestdauer des Anspruchsverlustes gilt jeweils bis zum Erwerb einer neuen Anwartschaft. Die Zeiten des Anspruchsverlustes verlängern sich um die in ihnen liegenden Zeiträume, während derer Krankengeld bezogen wurde.
+(2) Hat sich die arbeitslose Person auf einen durch unwahre Angaben über Umfang und Ausmaß von Teilzeitbeschäftigungen begründeten besonderen Entgeltschutz nach Teilzeitbeschäftigungen berufen, so erhöht sich die Mindestdauer des Anspruchsverlustes nach Abs. 1 um weitere zwei Wochen.
+(3) Der Verlust des Anspruches gemäß Abs. 1 ist in berücksichtigungswürdigen Fällen wie zB bei Aufnahme einer anderen Beschäftigung nach Anhörung des Regionalbeirates ganz oder teilweise nachzusehen.
 
 ## Art. 2 § 11
-<!-- {"label":"Art. 2 § 11","id":"NOR40013491","since":"2001-01-01","amended_by":"BGBl. I Nr. 142/2000"} -->
+<!-- {"label":"Art. 2 § 11","id":"NOR40053731","since":"2005-01-01","amended_by":"BGBl. I Nr. 77/2004"} -->
 
-§ 11. Arbeitslose, deren Dienstverhältnis infolge eigenen Verschuldens beendet worden ist oder die ihr Dienstverhältnis freiwillig gelöst haben, erhalten für die Dauer von vier Wochen, gerechnet vom Tage der Beendigung des Dienstverhältnisses an, kein Arbeitslosengeld. § 10 Abs. 2 gilt sinngemäß.
+§ 11. Arbeitslose, deren Dienstverhältnis infolge eigenen Verschuldens beendet worden ist oder die ihr Dienstverhältnis freiwillig gelöst haben, erhalten für die Dauer von vier Wochen, gerechnet vom Tage der Beendigung des Dienstverhältnisses an, kein Arbeitslosengeld. Der Ausschluss vom Bezug des Arbeitslosengeldes ist in berücksichtigungswürdigen Fällen, wie zB bei freiwilliger Beendigung eines Dienstverhältnisses aus gesundheitlichen Gründen oder wegen Aufnahme einer anderen Beschäftigung, nach Anhörung des Regionalbeirates ganz oder teilweise nachzusehen.
 
 ## Art. 2 § 12
 <!-- {"label":"Art. 2 § 12","id":"NOR40053732","since":"2004-08-01","amended_by":"BGBl. I Nr. 77/2004"} -->
@@ -199,7 +193,7 @@ verliert er für die Dauer der Weigerung, jedenfalls aber für die Dauer der auf
 § 13. Wenn die Arbeitslosigkeit die unmittelbare Folge eines durch Streik verursachten Betriebsstillstandes ist, gebührt während dessen Dauer kein Arbeitslosengeld; das gleiche gilt für den Fall einer Aussperrung in einem Betrieb, sofern sie als Abwehrmaßnahme gegen einen Teilstreik, eine passive Resistenz oder eine sonstige die Fortführung der Arbeiten in diesem Betrieb vereitelnde Kampfmaßnahmen erfolgt.
 
 ## Art. 2 § 14
-<!-- {"label":"Art. 2 § 14","id":"NOR40044052","since":"2003-07-01","amended_by":"BGBl. I Nr. 71/2003"} -->
+<!-- {"label":"Art. 2 § 14","id":"NOR40053733","since":"2005-01-01","amended_by":"BGBl. I Nr. 77/2004"} -->
 
 Anwartschaft
 § 14. (1) Bei der erstmaligen Inanspruchnahme des Arbeitslosengeldes ist die Anwartschaft erfüllt, wenn der Arbeitslose in den letzten 24 Monaten vor Geltendmachung des Anspruches (Rahmenfrist) insgesamt 52 Wochen im Inland arbeitslosenversicherungspflichtig beschäftigt war. Handelt es sich jedoch um einen Arbeitslosen, der das Arbeitslosengeld vor Vollendung des 25. Lebensjahres beantragt, ist die Anwartschaft erfüllt, wenn
@@ -211,10 +205,9 @@ Anwartschaft
 - a) Zeiten, die der Arbeitslosenversicherungspflicht unterlagen, sowie Zeiten der Selbstversicherung in der Arbeitslosenversicherung;
 - b) die Zeit des Präsenz- oder Ausbildungs- oder Zivildienstes, wenn innerhalb der Rahmenfrist mindestens 13 Wochen sonstige Anwartschaftszeiten liegen;
 - c) Zeiten des Bezuges von Wochengeld oder Krankengeld aus einer Krankenversicherung auf Grund eines arbeitslosenversicherungspflichtigen Beschäftigungsverhältnisses;
-- d) bei Dienstverhältnissen von Arbeitern, die mindestens eine volle Woche gedauert haben und an einem Freitag oder Samstag enden, der darauffolgende Samstag und Sonntag oder darauffolgende Sonntag;
-- e) Zeiten einer krankenversicherungspflichtigen Beschäftigung als Lehrling;
-- f) Zeiten, für die ein Sicherungsbeitrag gemäß § 5d AMPFG in der Fassung des Bundesgesetzes BGBl. I Nr. 148/1998 entrichtet wurde;
-- g) Zeiten einer gemäß § 1 Abs. 2 lit. e von der Arbeitslosenversicherungspflicht ausgenommenen krankenversicherungspflichtigen Erwerbstätigkeit.
+- d) Zeiten einer krankenversicherungspflichtigen Beschäftigung als Lehrling;
+- e) Zeiten, für die ein Sicherungsbeitrag gemäß § 5d AMPFG in der Fassung des Bundesgesetzes BGBl. I Nr. 148/1998 entrichtet wurde;
+- f) Zeiten einer gemäß § 1 Abs. 2 lit. e von der Arbeitslosenversicherungspflicht ausgenommenen krankenversicherungspflichtigen Erwerbstätigkeit.
 (5) Ausländische Beschäftigungs- oder Versicherungszeiten sind auf die Anwartschaft anzurechnen, soweit dies durch zwischenstaatliche Abkommen oder internationale Verträge geregelt ist.
 (6) Die in den Abs. 4 und 5 angeführten Zeiten dürfen bei der Ermittlung der Anwartschaft nur einmal berücksichtigt werden.
 (7) Wird nach einem Bezug von Weiterbildungsgeld Arbeitslosengeld in Anspruch genommen, so gilt dies als weitere Inanspruchnahme im Sinne des Abs. 2.
@@ -249,7 +242,7 @@ Anwartschaft
 (Anm.: Abs. 8 aufgehoben durch BGBl. I Nr. 71/2003)
 
 ## Art. 2 § 16
-<!-- {"label":"Art. 2 § 16","id":"NOR40047343","since":"2004-01-01","amended_by":"BGBl. I Nr. 128/2003"} -->
+<!-- {"label":"Art. 2 § 16","id":"NOR40059652","since":"2005-01-01","amended_by":"BGBl. I Nr. 142/2004"} -->
 
 **Ruhen des Arbeitslosengeldes**
 § 16. (1) Der Anspruch auf Arbeitslosengeld ruht während
@@ -273,11 +266,11 @@ Anwartschaft
 (5) Der Bundesminister für Wirtschaft und Arbeit kann durch Verordnung für bestimmte Wirtschaftszweige festlegen, dass das Arbeitslosengeld im Anschluss an die Beendigung des Dienstverhältnisses für längstens 14 Tage ruht, wenn beschäftigungsverlängernde Maßnahmen zum Ausgleich von Saisonschwankungen durch den Verbrauch eines Teiles der im laufenden Urlaubsjahr erworbenen Urlaubsanspruches und den Ausgleich eines Teiles der geleisteten Überstunden jeweils am Ende des Dienstverhältnisses möglich sind und eine Aufwands-/Ertragsrechnung im Periodenvergleich keine oder nur eine unzureichende Erhöhung des Deckungsgrades zwischen Auszahlungen und Beitragseinnahmen in der Gebarung Arbeitsmarktpolitik ergibt. In der Verordnung ist weiters festzulegen, dass sich der Ruhenszeitraum um zur Verlängerung des Dienstverhältnisses herangezogene Urlaubs- und Zeitausgleichstage und um einen allfälligen Ruhenszeitraum gemäß Abs. 1 lit. l verringert. Bei der Umrechnung von Überstunden in Tage ist davon auszugehen, dass acht Überstunden einem Tag entsprechen und Teile von Tagen außer Betracht bleiben. Der Ruhenszeitraum hat mit dem Ende des Dienstverhältnisses, bei Vorliegen anderer Ruhensgründe nach dem Ende der anderen Ruhenszeiträume, zu beginnen.
 
 ## Art. 2 § 17
-<!-- {"label":"Art. 2 § 17","id":"NOR12110573","since":"1995-05-01","amended_by":"BGBl. Nr. 297/1995"} -->
+<!-- {"label":"Art. 2 § 17","id":"NOR40053736","since":"2005-01-01","amended_by":"BGBl. I Nr. 77/2004"} -->
 
 Beginn des Bezuges
-§ 17. (1) Sofern sämtliche Voraussetzungen für den Anspruch auf Arbeitslosengeld erfüllt sind und der Anspruch auf Arbeitslosengeld nicht gemäß § 16 ruht, gebührt das Arbeitslosengeld ab dem Tag der Geltendmachung. Ruht der Anspruch oder ist der Bezug des Arbeitslosengeldes unterbrochen, gebührt das Arbeitslosengeld ab dem Tag der persönlichen Wiedermeldung oder neuerlichen persönlichen Geltendmachung nach Maßgabe des § 46 Abs. 5.
-(2) Waren jedoch die Voraussetzungen für den Anspruch auf Arbeitslosengeld bereits ab einem Samstag, Sonntag oder gesetzlichen Feiertag erfüllt und hat der Anspruch während dieses Samstages, Sonntages oder gesetzlichen Feiertages gemäß § 16 nicht geruht, so gebührt das Arbeitslosengeld rückwirkend ab dem betreffenden Samstag, Sonntag bzw. gesetzlichen Feiertag, sofern der Arbeitslose seinen Anspruch am darauffolgenden Werktag geltend gemacht hat.
+§ 17. (1) Das Arbeitslosengeld gebührt ab dem Eintritt der Arbeitslosigkeit, wenn die Arbeitslosmeldung bei der zuständigen regionalen Geschäftsstelle des Arbeitsmarktservice unverzüglich nach der Kenntnis der Kündigung oder sonstigen Auflösung oder Nichtverlängerung des Arbeitsverhältnisses oder von der Beendigung der Beschäftigung und die Geltendmachung des Anspruches auf Arbeitslosengeld binnen einer Woche nach dem Eintritt der Arbeitslosigkeit erfolgt, sämtliche Voraussetzungen für den Anspruch auf Arbeitslosengeld erfüllt sind und der Anspruch auf Arbeitslosengeld nicht gemäß § 16 ruht. Die Frist zur Geltendmachung verlängert sich um Zeiträume, während denen der Anspruch auf Arbeitslosengeld gemäß § 16 Abs. 1 ruht, ausgenommen bei Auslandsaufenthalt gemäß lit. g. Bei späterer Meldung gebührt das Arbeitslosengeld frühestens ab dem Tag der Geltendmachung. Bei Vorliegen der Voraussetzungen für den Anspruch auf Arbeitslosengeld bereits ab einem Samstag, Sonntag oder gesetzlichen Feiertag, während dem der Anspruch nicht geruht hat, und Geltendmachung am darauf folgenden Werktag, gebührt das Arbeitslosengeld rückwirkend ab diesem Tag. Ruht der Anspruch oder ist der Bezug des Arbeitslosengeldes unterbrochen, so gebührt das Arbeitslosengeld ab dem Tag der Wiedermeldung oder neuerlichen Geltendmachung nach Maßgabe des § 46 Abs. 5.
+(2) Die Arbeitslosmeldung hat zumindest den Namen, die Sozialversicherungsnummer, die Anschrift, den erlernten Beruf, die zuletzt ausgeübte Beschäftigung und den Zeitpunkt der Auflösung des Arbeitsverhältnisses sowie die Angabe, auf welchem Weg eine rasche Kontaktaufnahme durch das Arbeitsmarktservice möglich ist (e-mail-Adresse, Faxnummer, Telefonnummer) zu enthalten. Für die Arbeitslosmeldung ist das bundeseinheitliche Meldeformular zu verwenden. Das Arbeitsmarktservice hat neben einem schriftlichen auch ein elektronisches Meldeformular zur Verfügung zu stellen. Die Meldung gilt erst dann als erstattet, wenn das ausgefüllte Meldeformular bei der regionalen Geschäftsstelle eingelangt ist. Ist die Meldung aus Gründen, die nicht in der Verantwortung der Meldung erstattenden Person liegen, unvollständig, verspätet oder gar nicht eingelangt, so gilt die Meldung mit dem Zeitpunkt der nachweislichen Abgabe (Absendung) der Meldung als erstattet. Das Einlangen der Meldung ist zu bestätigen.
 
 ## Art. 2 § 18
 <!-- {"label":"Art. 2 § 18","id":"NOR40044057","since":"2004-01-01","amended_by":"BGBl. I Nr. 71/2003"} -->
@@ -357,7 +350,7 @@ Der Familienzuschlag gebührt nicht, wenn den zuschlagsberechtigten Personen zug
 (3) Bei der Anwendung des Abs. 1 ist der tägliche Anrechnungsbetrag in der Weise zu ermitteln, dass das Nettoeinkommen um den der Geringfügigkeitsgrenze für den Kalendermonat gemäß § 5 Abs. 2 ASVG entsprechenden Betrag zu vermindern und 90 vH des verbleibenden Betrages durch die Zahl der Tage im Kalendermonat zu teilen ist.
 
 ## Art. 2 § 22
-<!-- {"label":"Art. 2 § 22","id":"NOR40053738","since":"2004-08-01","amended_by":"BGBl. I Nr. 77/2004"} -->
+<!-- {"label":"Art. 2 § 22","id":"NOR40059653","since":"2005-01-01","amended_by":"BGBl. I Nr. 142/2004"} -->
 
 Ausschluss bei Anspruch auf Alterspension
 § 22. (1) Arbeitslose, die eine Leistung aus einem der Versicherungsfälle des Alters aus der Pensionsversicherung nach dem Allgemeinen Sozialversicherungsgesetz, dem Gewerblichen Sozialversicherungsgesetz, BGBl. Nr. 560/1978, dem Bauern-Sozialversicherungsgesetz oder dem Bundesgesetz über die Sozialversicherung freiberuflich selbständig Erwerbstätiger, BGBl. Nr. 624/1978, ein Sonderruhegeld nach dem Nachtschicht-Schwerarbeitsgesetz, BGBl. Nr. 354/1981, oder einen Ruhegenuss aus einem Dienstverhältnis zu einer öffentlich-rechtlichen Körperschaft beziehen oder die Anspruchsvoraussetzungen für eine Pension aus einem der Versicherungsfälle des Alters erfüllen, haben keinen Anspruch auf Arbeitslosengeld.
@@ -365,7 +358,7 @@ Ausschluss bei Anspruch auf Alterspension
 (3) Der Ausschluss des Anspruches gemäß Abs. 1 gilt auch bei Bezug vergleichbarer ausländischer Leistungen, wenn diese hinsichtlich der Zuerkennung einer Ausgleichszulage inländischen Leistungen gleich gestellt sind oder diese (insgesamt) monatlich mindestens die Höhe des Ausgleichszulagenrichtsatzes gemäß § 293 Abs. 1 lit. a ASVG erreichen.
 
 ## Art. 2 § 23
-<!-- {"label":"Art. 2 § 23","id":"NOR40053739","since":"2004-08-01","amended_by":"BGBl. I Nr. 77/2004"} -->
+<!-- {"label":"Art. 2 § 23","id":"NOR40095443","since":"2005-01-01","amended_by":"BGBl. I Nr. 104/2007"} -->
 
 **Bevorschussung von Leistungen aus der Pensionsversicherung**
 § 23. (1) Arbeitslosen, die die Zuerkennung
@@ -402,7 +395,7 @@ Einstellung und Berichtigung des Arbeitslosengeldes
 (Anm.: Abs. 8 aufgehoben durch BGBl. I Nr. 77/2004)
 
 ## Art. 2 § 26
-<!-- {"label":"Art. 2 § 26","id":"NOR40030001","since":"2002-07-01","amended_by":"BGBl. I Nr. 68/2002"} -->
+<!-- {"label":"Art. 2 § 26","id":"NOR40059655","since":"2005-01-01","amended_by":"BGBl. I Nr. 142/2004"} -->
 
 Abschnitt 2
 Leistungen zur Beschäftigungsförderung
@@ -424,7 +417,7 @@ Weiterbildungsgeld
 § 26a. Personen, die das 45. Lebensjahr vollendet haben, gebührt ein Weiterbildungsgeld gemäß § 26 in der Höhe des Arbeitslosengeldes, mindestens jedoch in der gemäß § 26 Abs. 1 gebührenden Höhe.
 
 ## Art. 2 § 27
-<!-- {"label":"Art. 2 § 27","id":"NOR40047344","since":"2004-01-01","amended_by":"BGBl. I Nr. 128/2003"} -->
+<!-- {"label":"Art. 2 § 27","id":"NOR40059656","since":"2005-01-01","amended_by":"BGBl. I Nr. 142/2004"} -->
 
 **Altersteilzeitgeld**
 § 27. (1) Ein Arbeitgeber, der ältere ArbeitnehmerInnen beschäftigt, die ihre Arbeitszeit verringern, und diesen einen Lohnausgleich gewährt, hat Anspruch auf Altersteilzeitgeld.
@@ -452,7 +445,7 @@ Weiterbildungsgeld
 § 28. Leistet der Arbeitnehmer über die Altersteilzeitarbeit hinaus Mehrarbeit, die üblicherweise zu einem Einkommen führt, welches die Geringfügigkeitsgrenze für den Kalendermonat gemäß § 5 Abs. 2 ASVG überschreitet, so gebührt für diesen Zeitraum kein Altersteilzeitgeld.
 
 ## Art. 2 § 29
-<!-- {"label":"Art. 2 § 29","id":"NOR40031568","since":"2002-07-01","amended_by":"BGBl. I Nr. 89/2002"} -->
+<!-- {"label":"Art. 2 § 29","id":"NOR40059657","since":"2005-01-01","amended_by":"BGBl. I Nr. 142/2004"} -->
 
 **Abschnitt 2a**
 **Kranken- und Pensionsversicherung bei Sterbebegleitung und bei Begleitung von schwersterkrankten Kindern**
@@ -479,7 +472,7 @@ Weiterbildungsgeld
 (2) Der Beitragssatz gemäß Abs. 1 entspricht dem Prozentsatz des jeweils gesetzlich vorgesehenen Beitrages zur Deckung des Aufwandes für die Leistungen der Krankenfürsorge oder eines gleichartigen Beitrages.
 
 ## Art. 2 § 32
-<!-- {"label":"Art. 2 § 32","id":"NOR40031571","since":"2002-07-01","amended_by":"BGBl. I Nr. 89/2002"} -->
+<!-- {"label":"Art. 2 § 32","id":"NOR40059659","since":"2005-01-01","amended_by":"BGBl. I Nr. 156/2004"} -->
 
 Kranken- und Pensionsversicherung für Arbeitslose
 § 32. (1) Arbeitslose, die der zuständigen regionalen Geschäftsstelle schriftlich bekannt geben, dass sie sich vom Bezug von Arbeitslosengeld oder Notstandshilfe abmelden, um sich der Sterbebegleitung eines nahen Verwandten im Sinne des § 14a Abs. 1 AVRAG oder der Begleitung eines schwersterkrankten Kindes im Sinne des § 14b AVRAG zu widmen, sind für längstens sechs Monate kranken- und pensionsversichert, wenn und so lange kein Leistungsbezug nach diesem Bundesgesetz erfolgt und keine anderweitige Pflichtversicherung in der Kranken- und Pensionsversicherung vorliegt. Der Beitrag zur Krankenversicherung beträgt 6,8%, der Beitrag zur Pensionsversicherung 22,8% des Richtsatzes gemäß § 293 Abs. 1 lit. a sublit. bb ASVG; wenn jedoch die letzte Beitragsgrundlage auf Grund des Leistungsbezuges niedriger war, so gilt diese. In der Krankenversicherung besteht nur Anspruch auf Sachleistungen, in der Pensionsversicherung werden Beitragszeiten der Pflichtversicherung erworben.
@@ -501,7 +494,7 @@ Kranken- und Pensionsversicherung für Arbeitslose
 (Anm.: Abs. 5 aufgehoben durch BGBl. I Nr. 103/2001)
 
 ## Art. 2 § 34
-<!-- {"label":"Art. 2 § 34","id":"NOR40022447","since":"2001-08-08","amended_by":"BGBl. I Nr. 103/2001"} -->
+<!-- {"label":"Art. 2 § 34","id":"NOR40059660","since":"2005-01-01","amended_by":"BGBl. I Nr. 142/2004"} -->
 
 Sicherung der Ersatzzeiten in der Pensionsversicherung
 § 34. (1) Wer wegen der Berücksichtigung des Einkommens des Ehepartners (des Lebensgefährten bzw. der Lebensgefährtin) mangels Notlage keinen Anspruch auf Notstandshilfe hat und als Arbeitsloser im Jahr 2000 dem Jahrgang 1940, im Jahr 2001 dem Jahrgang 1940 oder 1941 und im Jahr 2002 dem Jahrgang 1940, 1941 oder 1942 angehört und als Arbeitslose im Jahr 2000 dem Jahrgang 1945, im Jahr 2001 dem Jahrgang 1945 oder 1946 und im Jahr 2002 dem Jahrgang 1945, 1946 oder 1947 angehört, erwirbt für die Dauer der Erfüllung der übrigen Voraussetzungen für die Notstandshilfe eine Ersatzzeit und eine Anspruchsvoraussetzung für die vorzeitige Alterspension bei Arbeitslosigkeit in der Pensionsversicherung aus dem Titel einer Geldleistung aus der Arbeitslosenversicherung.
@@ -515,7 +508,7 @@ Sicherung der Ersatzzeiten in der Pensionsversicherung
 (2) Wurde die Notstandshilfe im Jahre 1992 für die Dauer von 39 Wochen zuerkannt und liegt das Höchstausmaß im Jahre 1993, so verlängert sich die Dauer ohne Antrag auf 52 Wochen.
 
 ## Art. 2 § 36
-<!-- {"label":"Art. 2 § 36","id":"NOR40044061","since":"2003-07-01","amended_by":"BGBl. I Nr. 71/2003"} -->
+<!-- {"label":"Art. 2 § 36","id":"NOR40059661","since":"2005-01-01","amended_by":"BGBl. I Nr. 142/2004"} -->
 
 § 36. (1) Der Bundesminister für Wirtschaft und Arbeit erlässt nach Anhörung der gesetzlichen Interessenvertretungen der Dienstgeber und der Dienstnehmer Richtlinien über das Ausmaß der Notstandshilfe. In diesen Richtlinien kann das Ausmaß insbesondere nach Familienstand, Sorgepflichten, Alter des Arbeitslosen und Dauer der Arbeitslosigkeit abgestuft werden. Die Notstandshilfe darf jedoch mit keinem höheren Betrag als dem des Arbeitslosengeldes festgesetzt werden und unbeschadet der Bestimmungen des Abs. 2 nicht unter 75 vH des Arbeitslosengeldes sinken.
 (2) In den nach Abs. 1 zu erlassenden Richtlinien sind auch die näheren Voraussetzungen im Sinne des § 33 Abs. 4 festzulegen, unter denen Notlage als gegeben anzusehen ist. Bei der Beurteilung der Notlage sind die gesamten wirtschaftlichen Verhältnisse des (der) Arbeitslosen selbst sowie des mit dem Arbeitslosen (der Arbeitslosen) im gemeinsamen Haushalt lebenden Ehepartners (des Lebensgefährten bzw. der Lebensgefährtin) zu berücksichtigen. Durch eine vorübergehende Abwesenheit (Kur-, Krankenhausaufenthalt, Arbeitsverrichtung an einem anderen Ort u. a.) wird der gemeinsame Haushalt nicht aufgelöst. Weiters sind unter Beachtung der vorstehenden Grundsätze Bestimmungen darüber zu treffen, inwieweit für den Fall, daß das der Beurteilung zugrundeliegende Einkommen nicht ausreicht, um die Befriedigung der notwendigen Lebensbedürfnisse des Arbeitslosen sicherzustellen, Notstandshilfe unter Anrechnung des Einkommens mit einem Teilbetrag gewährt werden kann. Bei der Anrechnung von Notstandshilfe auf Notstandshilfe ist sicherzustellen, daß die Anrechnung nicht wechselseitig erfolgt.
@@ -608,7 +601,7 @@ Fortbezug der Notstandshilfe
 (7) Der Bundesminister für Wirtschaft und Arbeit kann durch Verordnung auch Personen den Zugang zum Übergangsgeld ermöglichen, die das gemäß Abs. 1 maßgebliche Anfallsalter erst nach Ablauf des Jahres 2006, jedoch vor Ablauf des Jahres 2009 erreichen. Voraussetzung dafür ist, dass auf Grund der Lage und Entwicklung des Arbeitsmarktes im betreffenden Jahr oder in den betreffenden Jahren noch ungünstige Beschäftigungsaussichten bestehen.
 
 ## Art. 2 § 40
-<!-- {"label":"Art. 2 § 40","id":"NOR40044064","since":"2004-01-01","amended_by":"BGBl. I Nr. 71/2003"} -->
+<!-- {"label":"Art. 2 § 40","id":"NOR40059662","since":"2005-01-01","amended_by":"BGBl. I Nr. 136/2004"} -->
 
 Abschnitt 4
 Krankenversicherung der Leistungsbezieher
@@ -636,7 +629,7 @@ Krankenversicherung der Leistungsbezieher
 Die Entscheidung darüber trifft die zuständige Landesgeschäftsstelle. Antragsberechtigt ist der Arbeitslose oder der Krankenversicherungsträger. Die Zahlung erfolgt an die Stelle, welche den Kostenersatz begehrt.
 
 ## Art. 2 § 42
-<!-- {"label":"Art. 2 § 42","id":"NOR40044065","since":"2003-08-21","amended_by":"BGBl. I Nr. 71/2003"} -->
+<!-- {"label":"Art. 2 § 42","id":"NOR40059664","since":"2005-01-01","amended_by":"BGBl. I Nr. 156/2004"} -->
 
 § 42. (1) Zur Abgeltung der Aufwendungen der Träger der Krankenversicherung für Leistungsbezieher nach diesem Bundesgesetz ist in den Jahren 2002 bis 2004 jeweils ein Pauschalbetrag in der Höhe der Summe der im Jahr 2001 für Bezieher von Arbeitslosengeld, Notstandshilfe und Weiterbildungsgeld entrichteten Krankenversicherungsbeiträge einschließlich der für das Jahr 2001 zu entrichtenden Beträge gemäß § 43a Abs. 1 und 2 zu leisten. § 43a ist für diesen Zeitraum nicht anzuwenden.
 (2) Die Aufwendungen der Träger der Krankenversicherung für Leistungsbezieher nach diesem Bundesgesetz sind ab dem Jahr 2005 durch einen Krankenversicherungsbeitrag in der Höhe von 7,3 vH der bezogenen Leistung abzugelten.
@@ -649,7 +642,7 @@ Die Entscheidung darüber trifft die zuständige Landesgeschäftsstelle. Antrags
 § 43. Die Bestimmungen über die Krankenversicherung beim Ausscheiden aus einer durch eine Beschäftigung begründeten Pflichtversicherung und anschließender Erwerbslosigkeit sind auf Leistungsbezieher, die aus dem Bezug von Leistungen nach diesem Bundesgesetz ausscheiden, anzuwenden.
 
 ## Art. 2 § 43a
-<!-- {"label":"Art. 2 § 43a","id":"NOR40009815","since":"2001-01-01","amended_by":"BGBl. I Nr. 44/2000"} -->
+<!-- {"label":"Art. 2 § 43a","id":"NOR40059665","since":"2005-01-01","amended_by":"BGBl. I Nr. 136/2004"} -->
 
 § 43a. (1) Zur Abgeltung des Aufwandes der Träger der Krankenversicherung auf Grund des § 122 Abs. 2 Z 2 lit. b des Allgemeinen Sozialversicherungsgesetzes ist aus Mitteln der Arbeitslosenversicherung für jeweils ein Kalenderjahr bis spätestens Ende Feber des darauffolgenden Jahres an den jeweils zuständigen Träger der Krankenversicherung ein Betrag zu entrichten, der vom Bundesministerium für Arbeit und Soziales unter Heranziehung folgender Kriterien zu berechnen ist:
 - 1. Zahl der Tage gemäß § 122 Abs. 2 Z 2 lit. b ASVG auf der Grundlage der Bescheide nach §§ 10, 11 und 25 Abs. 2,
@@ -682,22 +675,26 @@ Die Entscheidung darüber trifft die zuständige Landesgeschäftsstelle. Antrags
 (2) Ist auf Grund internationaler Verträge bei einem Wohnsitz im Ausland der Bezug von Arbeitslosengeld oder Notstandshilfe im Inland zulässig, so ist die regionale Geschäftsstelle zuständig, in deren Bezirk der Arbeitslose zuletzt beschäftigt war. Dies gilt auch für die Geltendmachung des Anspruches (§ 46), die Einhaltung der Kontrollmeldungen (§ 49) und die Erfüllung der Meldepflicht (§ 50). Das gleiche gilt für den Bezug eines Pensionsvorschusses gemäß § 23. Für die Krankenversicherung des Leistungsbeziehers (§ 40 Abs. 1) ist die nach dem Sitz der regionalen Geschäftsstelle örtlich zuständige Gebietskrankenkasse zuständig.
 
 ## Art. 3 § 45
-<!-- {"label":"Art. 3 § 45","id":"NOR12109084","since":"1994-07-01","amended_by":"BGBl. Nr. 314/1994"} -->
+<!-- {"label":"Art. 3 § 45","id":"NOR40053747","since":"2005-01-01","amended_by":"BGBl. I Nr. 77/2004"} -->
 
-§ 45. Streitigkeiten über die Arbeitslosenversicherungspflicht oder über Beiträge zur Arbeitslosenversicherung sind in dem für die gesetzliche Krankenversicherung geltenden Verfahren zu entscheiden. In diesem Verfahren kommt den Landesgeschäftsstellen Parteistellung zu.
+§ 45. (1) Streitigkeiten über die Arbeitslosenversicherungspflicht oder über Beiträge zur Arbeitslosenversicherung sind in dem für die gesetzliche Krankenversicherung geltenden Verfahren zu entscheiden. In diesem Verfahren kommt den Landesgeschäftsstellen Parteistellung zu.
+(2) Bei Überschreiten der Höchstbeitragsgrundlage im Fall der Mehrfachversicherung sind die jeweiligen krankenversicherungsrechtlichen Vorschriften mit der Maßgabe anzuwenden, dass an die Stelle der Krankenversicherung die Arbeitslosenversicherung tritt. § 70a ASVG ist überdies mit der Maßgabe anzuwenden, dass an die Stelle des dort genannten Prozentsatzes des Erstattungsbetrages der für den von der (dem) Versicherten zu tragenden Anteil am Arbeitslosenversicherungsbeitrag geltende Prozentsatz tritt.
 
 ## Art. 3 § 46
-<!-- {"label":"Art. 3 § 46","id":"NOR12113427","since":"1998-01-01","amended_by":"BGBl. I Nr. 139/1997"} -->
+<!-- {"label":"Art. 3 § 46","id":"NOR40053748","since":"2005-01-01","amended_by":"BGBl. I Nr. 77/2004"} -->
 
 **Geltendmachung des Anspruches auf Arbeitslosengeld**
-§ 46. (1) Der Anspruch auf Arbeitslosengeld ist vom Arbeitslosen persönlich bei der zuständigen regionalen Geschäftsstelle geltend zu machen. Für die Geltendmachung des Anspruches ist das hiefür bundeseinheitlich aufgelegte Antragsformular zu verwenden. Der Anspruch gilt erst dann als geltend gemacht, wenn das Antragsformular innerhalb der von der regionalen Geschäftsstelle festgesetzten Frist bei der regionalen Geschäftsstelle persönlich abgegeben wurde. Hat der Arbeitslose die von der regionalen Geschäftsstelle festgesetzte Frist zur Abgabe des Antrages ohne triftigen Grund versäumt, so ist der Anspruch erst ab dem Tag zu beurteilen, an dem der Antrag bei der regionalen Geschäftsstelle abgegeben wurde. Über die Abgabe des Antrages ist dem Antragsteller eine Bestätigung auszustellen. Die Abgabe des Antrages kann auch durch einen Vertreter erfolgen, wenn der Arbeitslose aus zwingenden Gründen, wie Arbeitsaufnahme oder Krankheit, verhindert ist, den Antrag persönlich abzugeben. Die Solidaritätsprämie kann jedenfalls durch einen Vertreter beantragt werden.
+§ 46. (1) Der Anspruch auf Arbeitslosengeld ist bei der zuständigen regionalen Geschäftsstelle persönlich geltend zu machen. Für die Geltendmachung des Anspruches ist das bundeseinheitliche Antragsformular zu verwenden. Das Arbeitsmarktservice hat neben einem schriftlichen auch ein elektronisches Antragsformular zur Verfügung zu stellen. Der Anspruch gilt erst dann als geltend gemacht, wenn die arbeitslose Person bei der regionalen Geschäftsstelle persönlich vorgesprochen und das ausgefüllte Antragsformular abgegeben hat. Hat die arbeitslose Person zum Zweck der Geltendmachung des Anspruches bereits persönlich vorgesprochen und können die Anspruchsvoraussetzungen auf Grund des eingelangten Antrages ohne weitere persönliche Vorsprache beurteilt werden, so kann die regionale Geschäftsstelle vom Erfordernis der persönlichen Abgabe des Antrages absehen. Eine persönliche Abgabe des Antrages ist insbesondere nicht erforderlich, wenn die arbeitslose Person aus zwingenden Gründen, wie Arbeitsaufnahme oder Krankheit, verhindert ist, den Antrag persönlich abzugeben. Die Abgabe (das Einlangen) des Antrages ist der arbeitslosen Person zu bestätigen. Hat die regionale Geschäftsstelle zur Beibringung des ausgefüllten Antragsformulars oder von sonstigen Unterlagen eine Frist bis zu einem bestimmten Zeitpunkt gesetzt und wurde diese ohne triftigen Grund versäumt, so gilt der Anspruch erst ab dem Tag als geltend gemacht, ab dem die beizubringenden Unterlagen bei der regionalen Geschäftsstelle eingelangt sind.
 (2) Die Landesgeschäftsstelle kann auch andere Stellen bezeichnen, bei denen der Arbeitslose den Anspruch geltend machen kann.
 (3) Abweichend von Abs. 1 gilt:
 - 1. Hat der Arbeitslose zwecks Geltendmachung von Arbeitslosengeld bei einer regionalen Geschäftsstelle vorgesprochen und stellt sich später heraus, daß hiefür nicht diese, sondern eine andere regionale Geschäftsstelle zuständig ist, so gilt als Tag der Geltendmachung der Tag der Vorsprache bei der erstgenannten regionalen Geschäftsstelle, sofern der Arbeitslose seinen Antrag binnen angemessener Frist bei der an sich zuständigen regionalen Geschäftsstelle einbringt.
 - 2. Hat der Arbeitslose zwecks Geltendmachung von Arbeitslosengeld bei einem Amtstag der regionalen Geschäftsstelle vorgesprochen, so gebührt das Arbeitslosengeld bei Erfüllung der sonstigen Voraussetzungen ab dem ersten Tag der Arbeitslosigkeit, sofern die Vorsprache an dem auf den Eintritt der Arbeitslosigkeit nächstfolgenden Amtstag erfolgt ist.
 - 3. Hat der Arbeitslose seinen Wohnsitz (Aufenthaltsort) nach Eintritt der Arbeitslosigkeit in den Zuständigkeitsbereich einer anderen regionalen Geschäftsstelle verlegt, so gebührt das Arbeitslosengeld bei Erfüllung der sonstigen Voraussetzungen ab dem ersten Tag der Arbeitslosigkeit, sofern der Arbeitslose binnen angemessener Frist bei der nunmehr zuständigen regionalen Geschäftsstelle zwecks Geltendmachung des Arbeitslosengeldes vorspricht.
 (4) Der Arbeitslose hat seinen Anspruch bei der regionalen Geschäftsstelle nachzuweisen. Er hat eine Bestätigung des Dienstgebers über die Dauer und Art des Dienstverhältnisses, die Art der Lösung des Dienstverhältnisses und erforderlichenfalls über die Höhe des Entgeltes beizubringen. Die Bestätigung über die Höhe des Entgeltes ist über Aufforderung durch die regionale Geschäftsstelle beizubringen, wenn keine Jahresbemessungsgrundlage (§ 21 Abs. 1) vorliegt. Der Dienstgeber ist zur Ausstellung dieser Bestätigung verpflichtet. Die näheren Bestimmungen hierüber erläßt der Bundesminister für soziale Verwaltung durch Verordnung. Wenn die regionale Geschäftsstelle dem Arbeitslosen keine zumutbare Arbeit vermitteln kann, hat sie über den Anspruch zu entscheiden.
-(5) Wird der Bezug von Arbeitslosengeld unterbrochen oder ruht der Anspruch (§ 16), wobei der regionalen Geschäftsstelle das Ende des Unterbrechungs- bzw. Ruhenszeitraumes im vorhinein nicht bekannt ist, so ist der Anspruch auf das Arbeitslosengeld bzw. auf den Fortbezug neuerlich persönlich geltend zu machen. Wenn der Unterbrechungs- bzw. Ruhenszeitraum 62 Tage nicht übersteigt, so genügt für die Geltendmachung die persönliche Wiedermeldung bei der regionalen Geschäftsstelle. Ist aber der regionalen Geschäftsstelle das Ende des Unterbrechungs- bzw. Ruhenszeitraumes im vorhinein bekannt und überschreitet die Unterbrechung bzw. das Ruhen den Zeitraum von 62 Tagen nicht, so ist von der regionalen Geschäftsstelle ohne gesonderte Geltendmachung und ohne persönliche Wiedermeldung über den Anspruch zu entscheiden. Der Arbeitslose ist in diesem Fall im Sinne des § 50 Abs. 1 verpflichtet, den Eintritt in ein Arbeitsverhältnis oder sonstige maßgebende Änderungen, die im Unterbrechungs- bzw. Ruhenszeitraum eintreten, der regionalen Geschäftsstelle zu melden. In allen übrigen Fällen ist der Anspruch neuerlich persönlich geltend zu machen.
+(5) Wird der Bezug von Arbeitslosengeld unterbrochen oder ruht der Anspruch (§ 16), wobei der regionalen Geschäftsstelle das Ende des Unterbrechungs- oder Ruhenszeitraumes im Vorhinein nicht bekannt ist, so ist der Anspruch auf das Arbeitslosengeld oder auf den Fortbezug neuerlich persönlich geltend zu machen. Wenn der Unterbrechungs- oder Ruhenszeitraum 62 Tage nicht übersteigt, so genügt für die Geltendmachung die persönliche Wiedermeldung bei der regionalen Geschäftsstelle. Die regionale Geschäftsstelle kann die arbeitslose Person vom Erfordernis der persönlichen Vorsprache entbinden, wenn kein Zweifel an der Verfügbarkeit zur Arbeitsvermittlung besteht und keine persönliche Abklärung zur Wahrung oder Verbesserung der Vermittlungschancen erforderlich ist. Erfolgt die Wiedermeldung nicht binnen einer Woche nach Ende des Unterbrechungs- oder Ruhenszeitraumes, so gebührt das Arbeitslosengeld erst wieder ab dem Tag der Wiedermeldung.
+(6) Hat die arbeitslose Person den Eintritt eines Unterbrechungs- oder Ruhenstatbestandes wie zB die bevorstehende Aufnahme eines Dienstverhältnisses ab einem bestimmten Tag mitgeteilt, so wird der Bezug von Arbeitslosengeld ab diesem Tag unterbrochen. Tritt der Unterbrechungs- oder Ruhenstatbestand nicht ein, so genügt für die Geltendmachung die persönliche Wiedermeldung bei der regionalen Geschäftsstelle. Die regionale Geschäftsstelle kann die arbeitslose Person vom Erfordernis der persönlichen Vorsprache entbinden, wenn kein Zweifel an der Verfügbarkeit zur Arbeitsvermittlung besteht und keine persönliche Abklärung zur Wahrung oder Verbesserung der Vermittlungschancen erforderlich ist. Erfolgt die Wiedermeldung nicht binnen einer Woche nach der Unterbrechung, so gebührt das Arbeitslosengeld erst wieder ab dem Tag der Wiedermeldung.
+(7) Ist der regionalen Geschäftsstelle das Ende des Unterbrechungs- oder Ruhenszeitraumes im Vorhinein bekannt und überschreitet die Unterbrechung oder das Ruhen den Zeitraum von
+62 Tagen nicht, so ist von der regionalen Geschäftsstelle ohne gesonderte Geltendmachung und ohne Wiedermeldung über den Anspruch zu entscheiden. Die arbeitslose Person ist in diesem Fall im Sinne des § 50 Abs. 1 verpflichtet, den Eintritt in ein Arbeitsverhältnis oder sonstige maßgebende Änderungen, die im Unterbrechungs- oder Ruhenszeitraum eintreten, der regionalen Geschäftsstelle zu melden. In allen übrigen Fällen ist der Anspruch neuerlich persönlich geltend zu machen.
 
 ## Art. 3 § 47
 <!-- {"label":"Art. 3 § 47","id":"NOR12113799","since":"1997-07-01","amended_by":"BGBl. I Nr. 47/1997"} -->
@@ -835,11 +832,12 @@ Die Entscheidung darüber trifft die zuständige Landesgeschäftsstelle. Antrags
 (BGBl. Nr. 92/1959, Art. 6 lit. d)
 
 ## Art. 6 § 71
-<!-- {"label":"Art. 6 § 71","id":"NOR40013504","since":"2001-01-01","amended_by":"BGBl. I Nr. 142/2000"} -->
+<!-- {"label":"Art. 6 § 71","id":"NOR40053750","since":"2005-01-01","amended_by":"BGBl. I Nr. 77/2004"} -->
 
-Strafbestimmungen
+**Strafbestimmungen**
 § 71. (1) Sofern die Tat weder den Tatbestand einer in die Zuständigkeit der Gerichte fallenden strafbaren Handlung bildet, noch nach anderen Verwaltungsstrafbestimmungen mit strengerer Strafe bedroht ist, begeht eine Verwaltungsübertretung und ist von der Bezirksverwaltungsbehörde mit Geldstrafe von 200 Euro bis zu 2 000 Euro, im Wiederholungsfall von 400 Euro bis zu 4 000 Euro zu bestrafen, wer als Dienstgeber oder dessen Beauftragter die Ausstellung der im § 46 Abs. 4 vorgesehenen Bestätigungen grundlos verweigert, in diesen Bestätigungen wissentlich unwahre Angaben macht oder der ihm nach § 69 Abs. 2 obliegenden Auskunftspflicht nicht nachkommt.
 (2) Sofern die Tat weder den Tatbestand einer in die Zuständigkeit der Gerichte fallenden strafbaren Handlung bildet, noch nach anderen Verwaltungsstrafbestimmungen mit strengerer Strafe bedroht ist, begeht eine Verwaltungsübertretung und ist von der Bezirksverwaltungsbehörde mit Geldstrafe von 200 Euro bis zu 2 000 Euro, im Wiederholungsfall von 400 Euro bis zu 4 000 Euro zu bestrafen, wer vorsätzlich Leistungen der Arbeitslosenversicherung in Anspruch nimmt oder genießt, ohne dazu berechtigt zu sein, oder zu solchen Missbräuchen anstiftet oder Hilfe leistet.
+(3) Sofern die Tat weder den Tatbestand einer in die Zuständigkeit der Gerichte fallenden strafbaren Handlung bildet, noch nach anderen Verwaltungsstrafbestimmungen mit strengerer Strafe bedroht ist, begeht eine Verwaltungsübertretung und ist von der Bezirksverwaltungsbehörde mit Geldstrafe von 200 Euro bis zu 2 000 Euro, im Wiederholungsfall von 400 Euro bis zu 4 000 Euro zu bestrafen, wer vorsätzlich unwahre Angaben zur Erreichung eines besonderen Entgeltschutzes nach Teilzeitbeschäftigungen macht. Dies gilt jedoch nicht, wenn die unwahren Angaben im Rahmen eines Anspruchsverlustes gemäß § 10 Abs. 2 berücksichtigt wurden.
 
 ## Art. 6 § 72
 <!-- {"label":"Art. 6 § 72","id":"NOR40013505","since":"2001-01-01","amended_by":"BGBl. I Nr. 142/2000"} -->
@@ -1031,7 +1029,7 @@ Strafbestimmungen
 nach dem 31. Dezember 2001, ist der gemäß § 21 Abs. 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 142/2000 im Jahr 2001 festgesetzte Grundbetrag des Arbeitslosengeldes neu festzusetzen. Dabei ist von dem im Jahr 2001 herangezogenen monatlichen Bruttoeinkommen und den zum Zeitpunkt der Geltendmachung nach dem 31. Dezember 2001 maßgeblichen steuer- und abgabenrechtlichen Bestimmungen auszugehen.
 
 ## Art. 7 § 82
-<!-- {"label":"Art. 7 § 82","id":"NOR40047348","since":"2003-12-31","amended_by":"BGBl. I Nr. 128/2003"} -->
+<!-- {"label":"Art. 7 § 82","id":"NOR40059671","since":"2005-01-01","amended_by":"BGBl. I Nr. 142/2004"} -->
 
 Übergangsregelungen für Altersteilzeitvereinbarungen
 § 82. (1) Einem Arbeitgeber, der auf Grund einer Altersteilzeitvereinbarung, die nach dem 31. März 2003 und vor dem 1. Jänner 2004 wirksam geworden ist, Anspruch auf Altersteilzeitgeld gemäß § 27 in der Fassung des Bundesgesetzes BGBl. I Nr. 92/2000 hat, gebührt Altersteilzeitgeld für Personen, die auf Grund der Erhöhung des für einen Anspruch auf Alterspension erforderlichen Mindestalters nicht mit dem Ende der ursprünglichen Altersteilzeitvereinbarung in Pension gehen können, bei Verlängerung der Altersteilzeitvereinbarung und Erfüllung der übrigen Voraussetzungen nach der bisherigen Rechtslage längstens bis zum Ablauf des Kalendermonates nach Erreichung des frühestmöglichen Pensionsanfallsalters.
