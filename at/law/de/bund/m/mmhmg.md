@@ -1223,10 +1223,10 @@ festzulegen.
 § 88. Mit der Vollziehung dieses Bundesgesetzes ist der Bundesminister für soziale Sicherheit und Generationen betraut.
 
 ## § 89
-<!-- {"label":"§ 89","id":"NOR40043039","since":"2003-08-15","amended_by":"BGBl. I Nr. 66/2003"} -->
+<!-- {"label":"§ 89","id":"NOR40056559","since":"2004-10-07","amended_by":"BGBl. I Nr. 119/2004"} -->
 
 **In-Kraft-Treten**
 § 89. (1) Dieses Bundesgesetz, mit Ausnahme der §§ 11 Abs. 2, 41 Abs. 2 und 64 Abs. 3, tritt mit 1. März 2003, jedoch nicht vor dem vierten der Kundmachung folgenden Monatsersten, in Kraft.
 (2) §§ 11 Abs. 2, 41 Abs. 2 und 64 Abs. 3 treten mit In-Kraft-Treten des Abkommens zwischen der Europäischen Gemeinschaft einerseits und der Schweizerischen Eidgenossenschaft andererseits über die Freizügigkeit, frühestens jedoch mit In-Kraft-Treten dieses Bundesgesetzes in Kraft.
 (3) Verordnungen auf Grund dieses Bundesgesetzes können bereits ab dem seiner Kundmachung folgenden Tag erlassen werden. Sie treten frühestens mit In-Kraft-Treten dieses Bundesgesetzes in Kraft.
-(4) § 82a in der Fassung des Bundesgesetzes BGBl. I Nr. XXX/2003 (Anm.: richtig: BGBl. I Nr. 66/2003) tritt mit 1. April 2003 in Kraft.
+(4) § 82a in der Fassung des Bundesgesetzes BGBl. I Nr. 66/2003 tritt mit 1. April 2003 in Kraft.
