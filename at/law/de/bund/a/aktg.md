@@ -674,10 +674,11 @@ Beteiligung am Gewinn gewährt werden, die in einem Anteil am Jahresüberschuß 
 (4) Wird entgegen Abs. 1 bis 3 Kredit gewährt, so ist der Kredit ohne Rücksicht auf entgegenstehende Vereinbarungen sofort zurückzuzahlen, wenn nicht der Aufsichtsrat nachträglich zustimmt.
 
 ## § 81
-<!-- {"label":"§ 81","id":"NOR12027521","since":"1966-01-01"} -->
+<!-- {"label":"§ 81","id":"NOR12039575","since":"1997-10-01","amended_by":"BGBl. I Nr. 114/1997"} -->
 
-§ 81. Bericht an den Aufsichtsrat
-Der Vorstand hat dem Aufsichtsrat regelmäßig, längstens vierteljährlich, über den Gang der Geschäfte und die Lage des Unternehmens sowie dem Vorsitzenden des Aufsichtsrats oder seinem Stellvertreter bei wichtigem Anlaß mündlich oder schriftlich zu berichten. Der Bericht hat den Grundsätzen einer gewissenhaften und getreuen Rechenschaft zu entsprechen.
+**Bericht an den Aufsichtsrat**
+§ 81. (1) Der Vorstand hat dem Aufsichtsrat mindestens einmal jährlich über grundsätzliche Fragen der künftigen Geschäftspolitik des Unternehmens zu berichten sowie die künftige Entwicklung der Vermögens-, Finanz- und Ertragslage anhand einer Vorschaurechnung darzustellen (Jahresbericht). Der Vorstand hat weiters dem Aufsichtsrat regelmäßig, mindestens vierteljährlich, über den Gang der Geschäfte und die Lage des Unternehmens im Vergleich zur Vorschaurechnung unter Berücksichtigung der künftigen Entwicklung zu berichten (Quartalsbericht). Bei wichtigem Anlaß ist dem Vorsitzenden des Aufsichtsrats unverzüglich zu berichten; ferner ist über Umstände, die für die Rentabilität oder Liquidität der Gesellschaft von erheblicher Bedeutung sind, dem Aufsichtsrat unverzüglich zu berichten (Sonderbericht).
+(2) Der Jahresbericht und die Quartalsberichte sind schriftlich zu erstatten und auf Verlangen des Aufsichtsrats mündlich zu erläutern; sie sind jedem Aufsichtsratsmitglied auszuhändigen. Die Sonderberichte sind schriftlich oder mündlich zu erstatten. '
 
 ## § 82
 <!-- {"label":"§ 82","id":"NOR12027327","since":"1966-01-01"} -->
@@ -769,39 +770,39 @@ von mehr als 50,000.000 S zwanzig.
 § 91. Der Vorstand hat jeden Wechsel der Aufsichtsratsmitglieder unverzüglich zur Eintragung in das Firmenbuch anzumelden.
 
 ## § 92
-<!-- {"label":"§ 92","id":"NOR12027337","since":"1991-01-01","amended_by":"BGBl. Nr. 10/1991"} -->
+<!-- {"label":"§ 92","id":"NOR12039578","since":"1997-10-01","amended_by":"BGBl. I Nr. 114/1997"} -->
 
 § 92. Innere Ordnung des Aufsichtsrats
 (1) Der Aufsichtsrat hat nach näherer Bestimmung der Satzung aus seiner Mitte einen Vorsitzenden und mindestens einen Stellvertreter zu wählen. Der Vorstand hat zum Firmenbuch anzumelden, wer gewählt ist.
 (2) Über die Verhandlungen und Beschlüsse des Aufsichtsrats ist eine Niederschrift anzufertigen, die der Vorsitzende oder sein Stellvertreter zu unterzeichnen hat.
 (3) Beschlußfassungen durch schriftliche Stimmabgabe sind nur zulässig, wenn kein Mitglied diesem Verfahren widerspricht.
-(4) Der Aufsichtsrat kann aus seiner Mitte einen oder mehrere Ausschüsse bestellen, namentlich zu dem Zweck, seine Verhandlungen und Beschlüsse vorzubereiten oder die Ausführung seiner Beschlüsse zu überwachen. Die gemäß § 14 Abs. 2 Z 4 des Betriebsrätegesetzes, BGBl. Nr. 97/1947, in den Aufsichtsrat gewählten Mitglieder des Betriebsrats haben Anspruch darauf, daß in jedem Ausschuß des Aufsichtsrats mindestens ein von ihnen namhaft gemachtes Mitglied Sitz und Stimme hat; dies gilt nicht für Sitzungen und Abstimmungen, die die Beziehungen zwischen der Gesellschaft und Mitgliedern des Vorstands betreffen, ausgenommen Beschlüsse auf Bestellung oder Widerruf der Bestellung eines Vorstandsmitglieds.
+(4) Der Aufsichtsrat kann aus seiner Mitte einen oder mehrere Ausschüsse bestellen, namentlich zu dem Zweck, seine Verhandlungen und Beschlüsse vorzubereiten oder die Ausführung seiner Beschlüsse zu überwachen. Besteht der Aufsichtsrat aus mehr als fünf Mitgliedern, so ist zur Prüfung und Vorbereitung der Feststellung des Jahresabschlusses jedenfalls ein Ausschuß zu bestellen. Die gemäß § 110 ArbVG, BGBl. Nr. 22/1974, in der jeweils geltenden Fassung, in den Aufsichtsrat entsandten Mitglieder des Betriebsrats haben Anspruch darauf, daß in jedem Ausschuß des Aufsichtsrats mindestens ein von ihnen namhaft gemachtes Mitglied Sitz und Stimme hat; dies gilt nicht für Sitzungen und Abstimmungen, die die Beziehungen zwischen der Gesellschaft und Mitgliedern des Vorstands betreffen, ausgenommen Beschlüsse auf Bestellung oder Widerruf der Bestellung eines Vorstandsmitglieds.
 (5) Der Aufsichtsrat oder sein Ausschuß ist nur dann beschlußfähig, wenn an der Sitzung mindestens drei Mitglieder teilnehmen (§ 95 Abs. 6 Satz 2 zweiter Halbsatz). Die Satzung kann eine höhere Zahl festsetzen. Die Beschlußfähigkeit eines Ausschusses, dem weniger als drei Aufsichtsratsmitglieder angehören, ist bei Anwesenheit seiner sämtlichen Mitglieder gegeben.
 
 ## § 93
-<!-- {"label":"§ 93","id":"NOR12027338","since":"1966-01-01"} -->
+<!-- {"label":"§ 93","id":"NOR12039579","since":"1997-10-01","amended_by":"BGBl. I Nr. 114/1997"} -->
 
 § 93. Teilnahme an Sitzungen des Aufsichtsrats und seiner
 Ausschüsse
-(1) An den Sitzungen des Aufsichtsrats und seiner Ausschüsse dürfen Personen, die weder dem Aufsichtsrat noch dem Vorstand angehören, nicht teilnehmen. Sachverständige und Auskunftspersonen können zur Beratung über einzelne Gegenstände zugezogen werden.
+(1) An den Sitzungen des Aufsichtsrats und seiner Ausschüsse dürfen Personen, die weder dem Aufsichtsrat noch dem Vorstand angehören, nicht teilnehmen. Sachverständige und Auskunftspersonen können zur Beratung über einzelne Gegenstände zugezogen werden. Den Sitzungen, die sich mit der Feststellung des Jahresabschlusses und deren Vorbereitung sowie mit der Prüfung des Jahresabschlusses beschäftigen, ist jedenfalls der Abschlußprüfer zuzuziehen.
 (2) Aufsichtsratsmitglieder, die dem Ausschuß nicht angehören, können an den Ausschußsitzungen teilnehmen, wenn die Satzung oder der Vorsitzende des Aufsichtsrats nichts anderes bestimmt.
 (3) Die Satzung kann zulassen, daß an den Sitzungen des Aufsichtsrats und seiner Ausschüsse Personen, die dem Aufsichtsrat nicht angehören, an Stelle von Aufsichtsratsmitgliedern teilnehmen können, wenn sie von diesen hiezu schriftlich ermächtigt sind. Sie können auch schriftliche Stimmabgaben der Aufsichtsratsmitglieder überreichen.
 (4) Abweichende gesetzliche Vorschriften bleiben unberührt.
 
 ## § 94
-<!-- {"label":"§ 94","id":"NOR12027339","since":"1983-01-01","amended_by":"BGBl. Nr. 371/1982"} -->
+<!-- {"label":"§ 94","id":"NOR12039580","since":"1997-10-01","amended_by":"BGBl. I Nr. 114/1997"} -->
 
 § 94. Einberufung des Aufsichtsrats
 (1) Jedes Aufsichtsratsmitglied oder der Vorstand kann unter Angabe des Zwecks und der Gründe verlangen, daß der Vorsitzende des Aufsichtsrats unverzüglich den Aufsichtsrat einberuft. Die Sitzung muß binnen zwei Wochen nach der Einberufung stattfinden.
 (2) Wird einem von mindestens zwei Aufsichtsratsmitgliedern oder vom Vorstand geäußerten Verlangen nicht entsprochen, so können die Antragsteller unter Mitteilung des Sachverhalts selbst den Aufsichtsrat einberufen.
-(3) Der Aufsichtsrat muß mindestens dreimal im Geschäftsjahr eine Sitzung abhalten.
+(3) Der Aufsichtsrat muß mindestens viermal im Geschäftsjahr eine Sitzung abhalten. Die Sitzungen haben vierteljährlich stattzufinden.
 
 ## § 95
-<!-- {"label":"§ 95","id":"NOR12027340","since":"1990-08-01","amended_by":"BGBl. Nr. 475/1990"} -->
+<!-- {"label":"§ 95","id":"NOR12039581","since":"1997-10-01","amended_by":"BGBl. I Nr. 114/1997"} -->
 
 § 95. Aufgaben und Rechte des Aufsichtsrats
 (1) Der Aufsichtsrat hat die Geschäftsführung zu überwachen.
-(2) Der Aufsichtsrat kann vom Vorstand jederzeit einen Bericht über die Angelegenheiten der Gesellschaft einschließlich ihrer Beziehungen zu einem Konzernunternehmen verlangen. Auch ein einzelnes Mitglied kann einen Bericht, jedoch nur an den Aufsichtsrat als solchen, verlangen; lehnt der Vorstand die Berichterstattung ab, so kann der Bericht nur dann verlangt werden, wenn der Vorsitzende des Aufsichtsrats oder zwei andere Aufsichtsratsmitglieder das Verlangen unterstützen.
+(2) Der Aufsichtsrat kann vom Vorstand jederzeit einen Bericht über die Angelegenheiten der Gesellschaft einschließlich ihrer Beziehungen zu einem Konzernunternehmen verlangen. Auch ein einzelnes Mitglied kann einen Bericht, jedoch nur an den Aufsichtsrat als solchen, verlangen; lehnt der Vorstand die Berichterstattung ab, so kann der Bericht nur dann verlangt werden, wenn ein anderes Aufsichtsratsmitglied das Verlangen unterstützt. Der Vorsitzende des Aufsichtsrats kann einen Bericht auch ohne Unterstützung eines anderen Aufsichtsratsmitglieds verlangen.
 (3) Der Aufsichtsrat kann die Bücher und Schriften der Gesellschaft sowie die Vermögensgegenstände, namentlich die Gesellschaftskasse und die Bestände an Wertpapieren und Waren, einsehen und prüfen, er kann damit auch einzelne Mitglieder oder für bestimmte Aufgaben besondere Sachverständige beauftragen.
 (4) Der Aufsichtsrat hat eine Hauptversammlung einzuberufen, wenn das Wohl der Gesellschaft es erfordert.
 (5) Maßnahmen der Geschäftsführung können dem Aufsichtsrat nicht übertragen werden. Folgende Geschäfte sollen jedoch nur mit Zustimmung des Aufsichtsrats vorgenommen werden:
@@ -1040,12 +1041,12 @@ In der Hauptversammlung ist ein Verzeichnis der erschienenen oder vertretenen Ak
 (4) Im Fall des § 118 Abs. 2 beschließt die Hauptversammlung, ob die Kosten von der Gesellschaft zu tragen sind. Gibt das Gericht dem Antrag auf Bestellung von Prüfern nicht statt oder war der Antrag nach dem Ergebnis der Prüfung unbegründet, so sind die Aktionäre, denen Vorsatz oder grobe Fahrlässigkeit zur Last fällt, für den der Gesellschaft durch den Antrag entstehenden Schaden als Gesamtschuldner verantwortlich.
 
 ## § 122
-<!-- {"label":"§ 122","id":"NOR12038697","since":"1996-07-01","amended_by":"BGBl. Nr. 304/1996"} -->
+<!-- {"label":"§ 122","id":"NOR12039582","since":"1997-10-01","amended_by":"BGBl. I Nr. 114/1997"} -->
 
 **Siebenter Unterabschnitt**
 **Geltendmachung von Ersatzansprüchen**
 § 122. Verpflichtung zur Geltendmachung
-(1) Die Ansprüche der Gesellschaft aus der Gründung gegen die nach den §§ 39 bis 41, § 47 verpflichteten Personen oder aus der Geschäftsführung gegen die Mitglieder des Vorstands oder des Aufsichtsrats müssen geltend gemacht werden, wenn es die Hauptversammlung mit einfacher Stimmenmehrheit beschließt. Das gleiche gilt, wenn es eine Minderheit verlangt, deren Anteile zusammen den zehnten Teil des Grundkapitals erreichen, und wenn die von der Minderheit behaupteten Ansprüche nicht offenkundig unbegründet sind. Sind im Prüfungsbericht (§ 26 Abs. 2, § 45 Abs. 2, § 121 Abs. 3, § 273 HGB) Tatsachen festgestellt worden, aus denen sich Ersatzansprüche gegen die nach den §§ 39, 40 Abs. 1 Z 1 und 2, § 47 verpflichteten Personen oder gegen Mitglieder des Vorstands oder des Aufsichtsrats ergeben, so genügt eine Minderheit, deren Anteile zusammen den zwanzigsten Teil des Grundkapitals erreichen.
+(1) Die Ansprüche der Gesellschaft gegen Aktionäre, gegen die nach den §§ 39 bis 41, § 47 verpflichteten Personen aus der Gründung oder gegen die Mitglieder des Vorstands oder des Aufsichtsrats aus der Geschäftsführung müssen geltend gemacht werden, wenn es die Hauptversammlung mit einfacher Stimmenmehrheit beschließt. Das gleiche gilt, wenn es eine Minderheit verlangt, deren Anteile zusammen den zehnten Teil des Grundkapitals erreichen, und wenn die von der Minderheit behaupteten Ansprüche nicht offenkundig unbegründet sind. Sind im Prüfungsbericht (§ 26 Abs. 2, § 45 Abs. 2, § 121 Abs. 3; § 273 HGB) Tatsachen festgestellt worden, aus denen sich Ersatzansprüche gegen Aktionäre, gegen die nach den §§ 39, 40 Abs. 1 Z 1 und 2, § 47 verpflichteten Personen oder gegen Mitglieder des Vorstands oder des Aufsichtsrats ergeben, so genügt eine Minderheit, deren Anteile zusammen den zwanzigsten Teil des Grundkapitals erreichen.
 (2) Zur Führung des Rechtsstreits kann die Hauptversammlung besondere Vertreter bestellen. Verlangt die Minderheit die Geltendmachung des Anspruchs und ist der von ihr behauptete Anspruch nicht offenkundig unbegründet, so hat das Gericht die von ihr bezeichneten Personen, wenn deren Bestellung kein wichtiger Grund entgegensteht, als Vertreter der Gesellschaft zur Führung des Rechtsstreits zu bestellen. Im übrigen richtet sich die Vertretung der Gesellschaft nach § 97, und zwar auch dann, wenn die Minderheit die Geltendmachung des Anspruchs verlangt hat.
 
 ## § 123
@@ -1065,7 +1066,7 @@ In der Hauptversammlung ist ein Verzeichnis der erschienenen oder vertretenen Ak
 Die Gesellschaft kann auf einen Anspruch, dessen Geltendmachung die Minderheit nach § 122 Abs. 1 verlangt hat, nur verzichten oder sich darüber vergleichen, wenn von den die Minderheit bildenden Aktionären so viele zustimmen, daß die Aktien der übrigen nicht mehr den zehnten Teil und im Fall des § 122 Abs. 1 Satz 3 den zwanzigsten Teil des Grundkapitals erreichen.
 
 ## § 125
-<!-- {"label":"§ 125","id":"NOR12038698","since":"1996-07-01","amended_by":"BGBl. Nr. 304/1996"} -->
+<!-- {"label":"§ 125","id":"NOR12039583","since":"1997-10-01","amended_by":"BGBl. I Nr. 114/1997"} -->
 
 **FÜNFTER TEIL**
 **Rechnungslegung**
@@ -1077,7 +1078,7 @@ Die Gesellschaft kann auf einen Anspruch, dessen Geltendmachung die Minderheit n
 (3) Entscheiden sie sich für die Feststellung durch die Hauptversammlung oder billigt der Aufsichtsrat den Jahresabschluß nicht, so hat der Vorstand unverzüglich die Hauptversammlung zur Feststellung des Jahresabschlusses einzuberufen.
 (4) Die Hauptversammlung zur Feststellung des Jahresabschlusses hat in den ersten acht Monaten des Geschäftsjahres stattzufinden.
 (5) Der Jahresabschluß und der Konzernabschluß nebst dem Bericht des Aufsichtsrats sind mindestens während der letzten 14 Tage vor dem Tag der Hauptversammlung in dem Geschäftsraum der Gesellschaft zur Einsicht der Aktionäre aufzulegen. Auf Verlangen ist jedem Aktionär spätestens 14 Tage vor dem Tag der Versammlung eine Abschrift der Vorlagen zu erteilen. An die Stelle des Tages der Versammlung tritt, wenn die Teilnahme an der Versammlung von der Hinterlegung der Aktien abhängig ist, der Tag, bis zu dessen Ablauf die Aktien zu hinterlegen sind.
-(6) Die Verhandlung über den Jahresabschluß und den Konzernabschluß ist mit den Verhandlungen über die Gewinnverteilung (§ 126) und die Entlastung (§ 104) zu verbinden. Die Verhandlung ist zu vertagen, wenn es die Hauptversammlung mit einfacher Stimmenmehrheit beschließt oder eine Minderheit es verlangt, deren Anteile zusammen den zehnten Teil des Grundkapitals erreichen. Das Verlangen der Minderheit ist nur zu berücksichtigen, wenn sie bestimmte Posten des Jahresabschlusses bemängelt. Ist die Verhandlung vertagt, so kann keine neue Vertagung verlangt werden.
+(6) Die Verhandlung über den Jahresabschluß und den Konzernabschluß ist mit den Verhandlungen über die Gewinnverteilung (§ 126) und die Entlastung (§ 104) zu verbinden. Der Abschlußprüfer ist den Verhandlungen zuzuziehen. Die Verhandlung ist zu vertagen, wenn es die Hauptversammlung mit einfacher Stimmenmehrheit beschließt oder eine Minderheit es verlangt, deren Anteile zusammen den zehnten Teil des Grundkapitals erreichen. Das Verlangen der Minderheit ist nur zu berücksichtigen, wenn sie bestimmte Posten des Jahresabschlusses bemängelt. Ist die Verhandlung vertagt, so kann keine neue Vertagung verlangt werden.
 
 ## § 126
 <!-- {"label":"§ 126","id":"NOR12038699","since":"1996-07-01","amended_by":"BGBl. Nr. 304/1996"} -->
@@ -1424,32 +1425,31 @@ Mit der Eintragung des Beschlusses über die Herabsetzung des Grundkapitals ist 
 (2) Die Beschlüsse sind nichtig, wenn sie und die Durchführung der Erhöhung nicht binnen sechs Monaten nach der Beschlußfassung in das Firmenbuch eingetragen worden sind; der Lauf der Frist ist gehemmt, solange eine Anfechtungs- oder Nichtigkeitsklage anhängig ist oder eine zur Kapitalherabsetzung oder Kapitalerhöhung beantragte behördliche Genehmigung noch nicht erteilt ist. Die Beschlüsse und die Durchführung der Erhöhung des Grundkapitals sind gemeinsam in das Firmenbuch einzutragen.
 
 ## § 182
-<!-- {"label":"§ 182","id":"NOR12027427","since":"1990-08-01","amended_by":"BGBl. Nr. 475/1990"} -->
+<!-- {"label":"§ 182","id":"NOR12039584","since":"1997-10-01","amended_by":"BGBl. I Nr. 114/1997"} -->
 
 **Zweiter Unterabschnitt**
 **Vereinfachte Kapitalherabsetzung**
 § 182. Voraussetzungen
-(1) Eine Herabsetzung des Grundkapitals, die dazu dienen soll, Wertminderungen auszugleichen, sonstige Verluste zu decken oder Beträge in die gebundenen Rücklagen einzustellen, kann in vereinfachter Form vorgenommen werden. Im Beschluß ist festzusetzen, daß die Herabsetzung zu diesen Zwecken stattfindet.
+(1) Eine Herabsetzung des Grundkapitals, die dazu dienen soll, einen sonst auszuweisenden Bilanzverlust zu decken und allenfalls Beträge in die gebundene Kapitalrücklage einzustellen, kann in vereinfachter Form vorgenommen werden. Im Beschluß ist festzusetzen, daß die Herabsetzung zu diesen Zwecken stattfindet.
 (2) § 175 Abs. 1, 2 und 4, §§ 176, 177, 179 bis 181 über die ordentliche Kapitalherabsetzung gelten sinngemäß. Daneben gelten die Vorschriften dieses Unterabschnitts.
 
 ## § 183
-<!-- {"label":"§ 183","id":"NOR12027428","since":"1990-08-01","amended_by":"BGBl. Nr. 475/1990"} -->
+<!-- {"label":"§ 183","id":"NOR12039585","since":"1997-10-01","amended_by":"BGBl. I Nr. 114/1997"} -->
 
 **Auflösung von Rücklagen**
-§ 183. Die vereinfachte Kapitalherabsetzung ist nur zulässig, nachdem der zehn vom Hundert des nach der Herabsetzung verbleibenden Grundkapitals übersteigende Teil der gebundenen Rücklagen und die zum Ausgleich von Wertminderungen und zur Deckung von sonstigen Verlusten bestimmten freien Rücklagen vorweg aufgelöst sind.
+§ 183. Die vereinfachte Kapitalherabsetzung ist nur zulässig, nachdem der zehn vom Hundert des nach der Herabsetzung verbleibenden Grundkapitals übersteigende Teil der gebundenen Rücklagen (§ 130) und alle nicht gebundenen Kapitalrücklagen sowie alle satzungsmäßigen und andere Gewinnrücklagen vorweg aufgelöst sind.
 
 ## § 184
-<!-- {"label":"§ 184","id":"NOR12027429","since":"1990-08-01","amended_by":"BGBl. Nr. 475/1990"} -->
+<!-- {"label":"§ 184","id":"NOR12039586","since":"1997-10-01","amended_by":"BGBl. I Nr. 114/1997"} -->
 
 § 184. Verbot von Zahlungen an die Aktionäre
-Die Beträge, die aus der Auflösung der Rücklagen und aus der Kapitalherabsetzung gewonnen werden, dürfen nicht zu Zahlungen an die Aktionäre und nicht dazu verwendet werden, die Aktionäre von der Verpflichtung zur Leistung von Einlagen zu befreien. Sie dürfen nur zum Ausgleich von Wertminderungen, zur Deckung von sonstigen Verlusten und zur Einstellung von Beträgen in die gebundenen Rücklagen verwendet werden; auch eine Verwendung zu einem dieser Zwecke ist nur zulässig, soweit sie im Beschluß als Zweck der Herabsetzung angegeben ist.
+Die Beträge, die aus der Auflösung der Rücklagen und aus der Kapitalherabsetzung gewonnen werden, dürfen nicht zu Zahlungen an die Aktionäre und nicht dazu verwendet werden, die Aktionäre von der Verpflichtung zur Leistung von Einlagen zu befreien. Diese Beträge dürfen nur zur Abdeckung eines sonst auszuweisenden Bilanzverlustes und allenfalls zur Einstellung von Beträgen in die gebundene Kapitalrücklage verwendet werden; dies ist nur zulässig, soweit die Einstellung im Beschluß als Zweck der Herabsetzung angegeben ist.
 
 ## § 185
-<!-- {"label":"§ 185","id":"NOR12027430","since":"1990-08-01","amended_by":"BGBl. Nr. 475/1990"} -->
+<!-- {"label":"§ 185","id":"NOR12039587","since":"1997-10-01","amended_by":"BGBl. I Nr. 114/1997"} -->
 
-**Einstellung von Beträgen in die gebundene Kapitalrücklage bei zu**
-**hoch angenommenen Verlusten**
-§ 185. Ergibt sich bei Aufstellung der Jahresbilanz für ein Geschäftsjahr, das in den ersten zwei Jahren nach der Beschlußfassung über die Kapitalherabsetzung beginnt, daß Wertminderungen und sonstige Verluste in der bei der Beschlußfassung angenommenen Höhe tatsächlich nicht eingetreten oder ausgeglichen waren, so ist der Unterschiedsbetrag in die gebundene Kapitalrücklage einzustellen.
+**Einstellung von Beträgen in die gebundene Kapitalrücklage bei zu hoch angenommenen Verlusten**
+§ 185. Ergibt sich bei Aufstellung des Jahresabschlusses für das Geschäftsjahr, in dem der Beschluß über die Kapitalherabsetzung gefaßt wurde, oder für eines der beiden folgenden Geschäftsjahre, daß die Verluste in der bei der Beschlußfassung angenommenen Höhe tatsächlich nicht eingetreten oder ausgeglichen waren, so ist der Unterschiedsbetrag in die gebundene Kapitalrücklage einzustellen.
 
 ## § 186
 <!-- {"label":"§ 186","id":"NOR12027431","since":"1990-08-01","amended_by":"BGBl. Nr. 475/1990"} -->
@@ -1458,11 +1458,11 @@ Die Beträge, die aus der Auflösung der Rücklagen und aus der Kapitalherabsetz
 § 186. Die Beträge, die aus der Auflösung der Rücklagen und aus der Kapitalherabsetzung gewonnen werden, dürfen in die gebundenen Rücklagen nur eingestellt werden, soweit diese zehn vom Hundert des Grundkapitals nicht übersteigen; als Grundkapital gilt dabei der Nennbetrag, der sich durch die Herabsetzung ergibt, mindestens aber der nach § 7 zulässige Mindestnennbetrag. Bei der Bemessung der zulässigen Höhe bleiben Beträge, die nach der Beschlußfassung über die Kapitalherabsetzung nach § 229 Abs. 2 Z 2 bis 4 HGB in die gebundenen Rücklagen einzustellen sind, auch dann außer Betracht, wenn ihre Zahlung auf einem Beschluß beruht, der zugleich mit dem Beschluß über die Kapitalherabsetzung gefaßt wird.
 
 ## § 187
-<!-- {"label":"§ 187","id":"NOR12027432","since":"1990-08-01","amended_by":"BGBl. Nr. 475/1990"} -->
+<!-- {"label":"§ 187","id":"NOR12039588","since":"1997-10-01","amended_by":"BGBl. I Nr. 114/1997"} -->
 
 § 187. Gewinnausschüttung. Gläubigerschutz
 (1) Gewinn darf nicht ausgeschüttet werden, bevor die gebundenen Rücklagen zehn vom Hundert des Grundkapitals erreicht haben; als Grundkapital gilt dabei der Nennbetrag, der sich durch die Herabsetzung ergibt, mindestens aber der nach § 7 zulässige Mindestnennbetrag.
-(2) Die Zahlung eines Gewinnanteils von mehr als vier vom Hundert des Grundkapitals ist erst für ein Geschäftsjahr zulässig, das später als zwei Jahre nach der Beschlußfassung über die Kapitalherabsetzung beginnt. Dies gilt nicht, wenn die Gläubiger, deren Forderungen vor der Veröffentlichung der Eintragung des Beschlusses begründet worden waren, befriedigt oder sichergestellt sind, soweit sie sich binnen sechs Monaten nach der Veröffentlichung des Jahresabschlusses, auf Grund dessen die Gewinnverteilung beschlossen ist, zu diesem Zweck gemeldet haben; einer Sicherstellung von Gläubigern bedarf es nicht, denen im Fall des Konkurses ein Recht auf vorzugsweise Befriedigung aus einer nach gesetzlicher Vorschrift zu ihrem Schutz errichteten und staatlich überwachten Deckungsmasse zusteht. Die Gläubiger sind in der Veröffentlichung des Jahresabschlusses auf Befriedigung oder Sicherstellung hinzuweisen.
+(2) Die Zahlung eines Gewinnanteils von mehr als vier vom Hundert des Grundkapitals ist erst für ein Geschäftsjahr zulässig, das später als zwei Jahre nach der Beschlußfassung über die Kapitalherabsetzung beginnt. Dies gilt nicht, wenn die Gläubiger, deren Forderungen vor der Veröffentlichung der Eintragung des Beschlusses begründet worden waren, befriedigt oder sichergestellt sind, soweit sie sich binnen sechs Monaten nach der Veröffentlichung des Jahresabschlusses, auf Grund dessen die Gewinnverteilung beschlossen ist, zu diesem Zweck gemeldet haben; einer Sicherstellung von Gläubigern bedarf es nicht, denen im Fall des Konkurses ein Recht auf vorzugsweise Befriedigung aus einer nach gesetzlicher Vorschrift zu ihrem Schutz errichteten und staatlich überwachten Deckungsmasse zusteht. Die Gläubiger sind in der Veröffentlichung des Jahresabschlusses oder in einer gesonderten Bekanntmachung in den Bekanntmachungsblättern auf das Recht, Befriedigung oder Sicherstellung zu verlangen, hinzuweisen.
 (3) Die Beträge, die aus der Auflösung von Rücklagen und aus der Kapitalherabsetzung gewonnen sind, dürfen auch nach diesen Vorschriften nicht als Gewinn ausgeschüttet werden.
 
 ## § 188
@@ -1474,20 +1474,17 @@ Die Beträge, die aus der Auflösung der Rücklagen und aus der Kapitalherabsetz
 (3) Die Beschlüsse sind nichtig, wenn der Beschluß über die Kapitalherabsetzung nicht binnen drei Monaten nach der Beschlußfassung in das Firmenbuch eingetragen worden ist; der Lauf der Frist ist gehemmt, solange eine Anfechtungs- oder Nichtigkeitsklage anhängig ist oder eine zur Kapitalherabsetzung beantragte behördliche Genehmigung noch nicht erteilt ist.
 
 ## § 189
-<!-- {"label":"§ 189","id":"NOR12027434","since":"1991-01-01","amended_by":"BGBl. Nr. 10/1991"} -->
+<!-- {"label":"§ 189","id":"NOR12039589","since":"1997-10-01","amended_by":"BGBl. I Nr. 114/1997"} -->
 
 § 189. Rückwirkung der Kapitalherabsetzung bei gleichzeitiger Kapitalerhöhung
-(1) Wird im Fall des § 188 zugleich mit der Kapitalherabsetzung eine Erhöhung des Grundkapitals beschlossen, so kann auch die Kapitalerhöhung in dem Jahresabschluß als vollzogen berücksichtigt werden. Die Beschlußfassung ist nur zulässig, wenn die neuen Aktien gezeichnet, keine Sacheinlagen bedungen sind und wenn auf jede Aktie die Einzahlung geleistet ist, die nach § 155 Abs. 2 zur Zeit der Anmeldung der Durchführung der Kapitalerhöhung bewirkt sein muß. Der Nachweis der Zeichnung und der Einzahlung ist dem Notar zu erbringen, der den Beschluß über die Erhöhung des Grundkapitals beurkundet.
+(1) Wird im Fall des § 188 zugleich mit der Kapitalherabsetzung eine Erhöhung des Grundkapitals beschlossen, so kann auch die Kapitalerhöhung in dem Jahresabschluß als vollzogen berücksichtigt werden. Die Beschlußfassung ist nur zulässig, wenn die neuen Aktien gezeichnet, keine Sacheinlagen bedungen sind und wenn auf jede Aktie die Einzahlung geleistet ist, die nach § 155 Abs. 2 zur Zeit der Anmeldung der Durchführung der Kapitalerhöhung bewirkt sein muß. Die Zahlung kann auch auf ein Bankkonto des Zeichners geleistet werden, wenn sich die Bank für die Dauer der Verbindlichkeit der Zeichnung (§ 152 Abs. 1 Z 4) unwiderruflich verpflichtet, den eingezahlten Betrag (samt Zinsen) bei Nachweis der Eintragung der Kapitalerhöhung zur freien Verfügung der Gesellschaft zu stellen; über dieses Guthaben kann der Zeichner vor Ablauf der Frist des Abs. 2 nicht verfügen. Davon ausgenommen sind Verfügungen des Zeichners zur Deckung von Abgaben, Gebühren und Kosten der Kapitalerhöhung. Das Guthaben ist nicht pfändbar. Der Nachweis der Zeichnung und der Einzahlung ist dem Notar zu erbringen, der den Beschluß über die Erhöhung des Grundkapitals beurkundet. Der Zeitpunkt, mit dem der Zeichnungsschein unverbindlich wird (§ 152 Abs. 1 Z 4), darf frühestens für den sechzigsten Tag nach der Zeichnung festgesetzt werden.
 (2) Sämtliche Beschlüsse sind nichtig, wenn die Beschlüsse über die Kapitalherabsetzung und die Kapitalerhöhung und die Durchführung der Erhöhung nicht binnen drei Monaten nach der Beschlußfassung in das Firmenbuch eingetragen worden sind; der Lauf der Frist ist gehemmt, solange eine Anfechtungs- oder Nichtigkeitsklage anhängig ist oder eine zur Kapitalherabsetzung oder Kapitalerhöhung beantragte behördliche Genehmigung noch nicht erteilt ist. Die Beschlüsse und die Durchführung der Erhöhung des Grundkapitals sind gemeinsam in das Firmenbuch einzutragen.
 
 ## § 190
-<!-- {"label":"§ 190","id":"NOR12027435","since":"1966-01-01"} -->
+<!-- {"label":"§ 190","id":"NOR12039590","since":"1997-10-01","amended_by":"BGBl. I Nr. 114/1997"} -->
 
-§ 190. Gewinn- und Verlustrechnung
-In den Fällen der §§ 188, 189 sind in der Gewinn- und Verlustrechnung auf der Seite der Erträge die aus der Auflösung der Rücklagen und aus der Kapitalherabsetzung gewonnenen Beträge gesondert auszuweisen. Ferner ist auf der Seite der Aufwendungen gesondert anzugeben, ob und in welcher Höhe diese Beträge
-- a) zum Ausgleich von Wertminderungen,
-- b) zur Deckung von sonstigen Verlusten oder
-- c) zur Einstellung in die gesetzliche Rücklage verwendet werden.
+**Gewinn- und Verlustrechnung**
+§ 190. In den Fällen der §§ 188, 189 sind in der Gewinn- und Verlustrechnung die aus der Kapitalherabsetzung gewonnenen Beträge und allfällige Zuweisungen zu gebundenen Kapitalrücklagen gesondert auszuweisen.
 
 ## § 191
 <!-- {"label":"§ 191","id":"NOR12038715","since":"1996-07-01","amended_by":"BGBl. Nr. 304/1996"} -->

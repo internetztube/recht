@@ -153,19 +153,27 @@ Sparkasse, Landesbank, Landesanstalt u. dgl. m.
 (2) Dies gilt auch, wenn kein Geschäftsführer seinen gewöhnlichen Aufenthalt im Inland hat.
 
 ## § 16
-<!-- {"label":"§ 16","id":"NOR12023003","since":"1991-01-01","amended_by":"BGBl. Nr. 10/1991"} -->
+<!-- {"label":"§ 16","id":"NOR12039462","since":"1997-10-01","amended_by":"BGBl. I Nr. 114/1997"} -->
 
 § 16. (1) Die Bestellung zum Geschäftsführer kann unbeschadet der Entschädigungsansprüche aus bestehenden Verträgen durch Beschluß der Gesellschafter jederzeit widerrufen werden.
-(2) Ein Geschäftsführer, der Gesellschafter ist, kann aus einem wichtigen Grund durch gerichtliche Entscheidung abberufen werden. Dabei sind die §§ 117 und 127 des Handelsgesetzbuches sinngemäß anzuwenden.
+(2) Ein Geschäftsführer kann aus einem wichtigen Grund durch gerichtliche Entscheidung abberufen werden. Ist er zugleich Gesellschafter, so sind die §§ 117 und 127 HGB sinngemäß anzuwenden. Sonst können jene Gesellschafter, die nicht für die Abberufung des Geschäftsführers gestimmt haben, auf Zustimmung geklagt werden. Dem Geschäftsführer ist gerichtlich der Streit zu verkünden. Das Gericht kann zur Sicherung des Anspruchs auf Abberufung aus wichtigem Grund dem Geschäftsführer die weitere Geschäftsführung und Vertretung der Gesellschaft durch einstweilige Verfügung untersagen, wenn ein der Gesellschaft drohender unwiederbringlicher Nachteil glaubhaft gemacht wird.
 (3) Wenn die Bestellung der Geschäftsführer im Gesellschaftsvertrag erfolgt ist, kann die Zulässigkeit des Widerrufes auf wichtige Gründe beschränkt werden. In diesem Fall ist der Widerruf der Bestellung wirksam, solange nicht über seine Unwirksamkeit, insbesondere auch über das Vorliegen eines wichtigen Grundes rechtskräftig entschieden ist (§§ 41, 42 und 44).
 (4) Die Bestimmungen der vorhergehenden Absätze finden keine Anwendung auf Geschäftsführer, die gemäß einer Festsetzung des Gesellschaftsvertrages vom Bund, einem Land oder einer anderen öffentlichrechtlichen Körperschaft bestellt worden sind.
 
-## § 17
-<!-- {"label":"§ 17","id":"NOR12023004","since":"1991-01-01","amended_by":"BGBl. Nr. 10/1991"} -->
+## § 16a
+<!-- {"label":"§ 16a","id":"NOR12160325","since":"1997-10-01","amended_by":"BGBl. I Nr. 114/1997"} -->
 
-§ 17.
+**Rücktritt der Geschäftsführer**
+§ 16a. (1) Geschäftsführer können unbeschadet der Entschädigungsansprüche der Gesellschaft ihnen gegenüber aus bestehenden Verträgen ihren Rücktritt erklären; liegt ein wichtiger Grund hiefür vor, kann der Rücktritt mit sofortiger Wirkung erklärt werden, sonst wird der Rücktritt erst nach Ablauf von 14 Tagen wirksam.
+(2) Der Rücktritt ist gegenüber der Generalversammlung, wenn dies in der Tagesordnung angekündigt wurde, oder gegenüber allen Gesellschaftern zu erklären. Hievon sind allfällige Mitgeschäftsführer und, wenn ein Aufsichtsrat besteht, dessen Vorsitzender zu verständigen.
+
+## § 17
+<!-- {"label":"§ 17","id":"NOR12039463","since":"1997-10-01","amended_by":"BGBl. I Nr. 114/1997"} -->
+
+**§ 17.**
 (1) Die jeweiligen Geschäftsführer und das Erlöschen oder eine Änderung ihrer Vertretungsbefugnis sind ohne Verzug zum Firmenbuch anzumelden. Der Anmeldung ist der Nachweis der Bestellung oder der Änderung in beglaubigter Form beizufügen. Zugleich haben neue Geschäftsführer ihre Unterschrift vor dem Gerichte zu zeichnen oder die Zeichnung in beglaubigter Form vorzulegen.
-(2) Ist eine Person als Geschäftsführer eingetragen oder bekanntgemacht, so kann ein Mangel ihrer Bestellung einem Dritten nur entgegengehalten werden, wenn der Mangel diesem bekannt war.
+(2) Das Erlöschen der Vertretungsbefugnis kann auch vom abberufenen oder zurückgetretenen Geschäftsführer unter Bescheinigung der Abberufung oder des Zugangs der Rücktrittserklärung zur Eintragung in das Firmenbuch angemeldet werden.
+(3) Ist eine Person als Geschäftsführer eingetragen oder bekanntgemacht, so kann ein Mangel ihrer Bestellung einem Dritten nur entgegengehalten werden, wenn der Mangel diesem bekannt war.
 
 ## § 18
 <!-- {"label":"§ 18","id":"NOR12038607","since":"1996-07-01","amended_by":"BGBl. Nr. 304/1996"} -->
@@ -219,6 +227,12 @@ Die Gesellschaft wird durch die von den Geschäftsführern in ihrem Namen geschl
 (3) Die Bestellung von Geschäftsführern, die das im ersten Absatze ausgesprochene Verbot übertreten, kann ohne Verpflichtung zur Leistung einer Entschädigung widerrufen werden. Die Gesellschaft kann überdies Schadenersatz fordern oder statt dessen verlangen, daß die für Rechnung des Geschäftsführers gemachten Geschäfte als für ihre Rechnung geschlossen angesehen werden. Bezüglich der für fremde Rechnung geschlossenen Geschäfte kann sie die Herausgabe der hiefür bezogenen Vergütung oder Abtretung des Anspruches auf die Vergütung begehren.
 (4) Die vorstehend bezeichneten Rechte der Gesellschaft erlöschen in drei Monaten von dem Tage, an dem sämtliche Mitglieder des Aufsichtsrates oder, wenn kein Aufsichtsrat besteht, die übrigen Geschäftsführer von der sie begründenden Tatsache Kenntnis erlangt haben, jedenfalls aber in fünf Jahren von ihrem Entstehen an.
 
+## § 24a
+<!-- {"label":"§ 24a","id":"NOR12160326","since":"1997-10-01","amended_by":"BGBl. I Nr. 114/1997"} -->
+
+**Auskunftspflicht der Geschäftsführer**
+§ 24a. Geschäftsführer sind der Gesellschaft gegenüber für die Dauer von fünf Jahren nach Beendigung ihrer Organstellung verpflichtet, im Rahmen des Zumutbaren Auskunft über die Geschäfte und Vermögenswerte der Gesellschaft aller Art zu geben.
+
 ## § 25
 <!-- {"label":"§ 25","id":"NOR12023012","since":"1991-01-01","amended_by":"BGBl. Nr. 10/1991"} -->
 
@@ -251,6 +265,13 @@ Die für die Geschäftsführer gegebenen Vorschriften gelten auch für die Stell
 **§ 28.**
 (1) Der Betrieb von Geschäften der Gesellschaft sowie die Vertretung der Gesellschaft in diesem Geschäftsbetriebe kann auch einzelnen Geschäftsführern und sonstigen Bevollmächtigten oder Beamten der Gesellschaft zugewiesen werden. In diesem Falle bestimmt sich ihre Befugnis nach der ihnen erteilten Vollmacht; sie erstreckt sich im Zweifel auf alle Rechtshandlungen, welche die Ausführung derartiger Geschäfte gewöhnlich mit sich bringt.
 (2) Wenn der Gesellschaftsvertrag nichts anderes bestimmt, kann die Bestellung eines Prokuristen nur durch sämtliche Geschäftsführer, der Widerruf der Prokura durch jeden Geschäftsführer erfolgen.
+
+## § 28a
+<!-- {"label":"§ 28a","id":"NOR12160327","since":"1997-10-01","amended_by":"BGBl. I Nr. 114/1997"} -->
+
+**Bericht an den Aufsichtsrat**
+§ 28a. (1) Die Geschäftsführer haben dem Aufsichtsrat mindestens einmal jährlich über grundsätzliche Fragen der künftigen Geschäftspolitik des Unternehmens zu berichten sowie die künftige Entwicklung der Vermögens-, Finanz- und Ertragslage anhand einer Vorschaurechnung darzustellen (Jahresbericht). Die Geschäftsführer haben weiters dem Aufsichtsrat regelmäßig, mindestens vierteljährlich, über den Gang der Geschäfte und die Lage des Unternehmens im Vergleich zur Vorschaurechnung unter Berücksichtigung der künftigen Entwicklung zu berichten (Quartalsbericht). Bei wichtigem Anlaß ist dem Vorsitzenden des Aufsichtsrats unverzüglich zu berichten; ferner ist über Umstände, die für die Rentabilität oder Liquidität der Gesellschaft von erheblicher Bedeutung sind, dem Aufsichtsrat unverzüglich zu berichten (Sonderbericht).
+(2) Der Jahresbericht und die Quartalsberichte sind schriftlich zu erstatten und auf Verlangen des Aufsichtsrats mündlich zu erläutern; sie sind jedem Aufsichtsratsmitglied auszuhändigen. Die Sonderberichte sind schriftlich oder mündlich zu erstatten.
 
 ## § 29
 <!-- {"label":"§ 29","id":"NOR12023016","since":"1991-01-01","amended_by":"BGBl. Nr. 10/1991"} -->
@@ -285,21 +306,21 @@ Die für die Geschäftsführer gegebenen Vorschriften gelten auch für die Stell
 (5) Hat eine Person bereits so viel oder mehr Sitze in Aufsichtsräten inne, als gesetzlich zulässig ist, so kann sie in den Aufsichtsrat einer Gesellschaft erst berufen werden, sobald hiedurch die gesetzliche Höchstzahl nicht mehr überschritten wird.
 
 ## § 30b
-<!-- {"label":"§ 30b","id":"NOR12023019","since":"1991-01-01","amended_by":"BGBl. Nr. 10/1991"} -->
+<!-- {"label":"§ 30b","id":"NOR12039466","since":"1997-10-01","amended_by":"BGBl. I Nr. 114/1997"} -->
 
 § 30b. (1) Die Aufsichtsratsmitglieder werden durch Gesellschafterbeschluß gewählt. Falls wenigstens drei Aufsichtsratsmitglieder von derselben Generalversammlung zu wählen sind, kann von einem Drittel des in der Generalversammlung vertretenen Stammkapitals verlangt werden, daß die Wahl für jedes zu bestellende Mitglied des Aufsichtsrats abgesondert erfolge. Ergibt sich vor der Wahl des letzten zu bestellenden Mitglieds, daß wenigstens der dritte Teil aller abgegebenen Stimmen bei allen vorangegangenen Wahlen zugunsten derselben Person, aber ohne Erfolg abgegeben worden ist, so muß diese Person ohne weitere Abstimmung als für die letzte Stelle gewählt erklärt werden. Diese Vorschrift findet auf Wahlen von Mitgliedern des Aufsichtsrats solange keine Anwendung, als sich im Aufsichtsrat ein Mitglied befindet, welches auf die vorbezeichnete Art durch die Minderheit gewählt wurde.
 (2) Kein Aufsichtsratsmitglied kann für längere Zeit als bis zum Gesellschafterbeschluß gewählt werden, der über die Entlastung für das vierte Geschäftsjahr nach der Wahl beschließt; hiebei wird das Geschäftsjahr, in dem das Aufsichtsratsmitglied gewählt wurde, nicht mitgerechnet.
 (3) Die Bestellung zum Aufsichtsratsmitglied kann vor Ablauf der Funktionsperiode durch Gesellschafterbeschluß widerrufen werden. Der Beschluß bedarf einer Mehrheit, die mindestens drei Viertel der abgegebenen Stimmen umfaßt. Der Gesellschaftsvertrag kann diese Mehrheit durch eine andere ersetzen und noch andere Erfordernisse aufstellen.
 (4) Die Bestellung des ersten Aufsichtsrats bei Errichtung der Gesellschaft gilt bis zum Gesellschafterbeschluß, der nach Ablauf eines Jahres seit der Eintragung der Gesellschaft in das Firmenbuch zur Beschlußfassung über die Entlastung stattfindet. Sie kann vorher durch Gesellschafterbeschluß mit einfacher Stimmenmehrheit widerrufen werden.
+(5) Das Gericht hat auf Antrag einer Minderheit, deren Anteile zusammen den zehnten Teil des Stammkapitals erreichen, ein Aufsichtsratsmitglied abzuberufen, wenn hiefür ein wichtiger Grund vorliegt.
 
 ## § 30c
-<!-- {"label":"§ 30c","id":"NOR12023020","since":"1991-01-01","amended_by":"BGBl. Nr. 10/1991"} -->
+<!-- {"label":"§ 30c","id":"NOR12039467","since":"1997-10-01","amended_by":"BGBl. I Nr. 114/1997"} -->
 
 § 30c. (1) Der Gesellschaftsvertrag kann bestimmten Gesellschaftern oder den jeweiligen Inhabern bestimmter Geschäftsanteile das Recht einräumen, Mitglieder in den Aufsichtsrat zu entsenden.
 (2) Das Entsendungsrecht kann nur den Inhabern solcher Geschäftsanteile eingeräumt werden, deren Übertragung an die Zustimmung der Gesellschaft gebunden ist.
 (3) Die entsandten Aufsichtsratsmitglieder können von den Entsendungsberechtigten jederzeit abberufen und durch andere ersetzt werden.
-(4) Liegt in der Person eines entsandten Mitglieds ein wichtiger Grund vor, so hat das Gericht auf Antrag einer Minderheit, deren Anteile zusammen den zehnten Teil des Stammkapitals erreichen, das Mitglied abzuberufen. Dies gilt auch für das gemäß § 30 b Abs. 1 gewählte Aufsichtsratsmitglied.
-(5) Sind die im Gesellschaftsvertrag bestimmten Voraussetzungen des Entsendungsrechts weggefallen, so kann durch Gesellschafterbeschluß das entsandte Mitglied mit einfacher Stimmenmehrheit abberufen werden.
+(4) Sind die im Gesellschaftsvertrag bestimmten Voraussetzungen des Entsendungsrechts weggefallen, so kann durch Gesellschafterbeschluß das entsandte Mitglied mit einfacher Stimmenmehrheit abberufen werden.
 
 ## § 30d
 <!-- {"label":"§ 30d","id":"NOR12023021","since":"1991-01-01","amended_by":"BGBl. Nr. 10/1991"} -->
@@ -321,33 +342,33 @@ Die für die Geschäftsführer gegebenen Vorschriften gelten auch für die Stell
 (2) § 26 Abs. 2 gilt sinngemäß.
 
 ## § 30g
-<!-- {"label":"§ 30g","id":"NOR12023024","since":"1991-01-01","amended_by":"BGBl. Nr. 10/1991"} -->
+<!-- {"label":"§ 30g","id":"NOR12039468","since":"1997-10-01","amended_by":"BGBl. I Nr. 114/1997"} -->
 
 § 30g. (1) Aus der Mitte des Aufsichtsrats sind ein Vorsitzender und mindestens ein Stellvertreter zu bestellen. Die Geschäftsführer haben zum Firmenbuch anzumelden, wer gewählt ist.
 (2) Über die Verhandlungen und Beschlüsse des Aufsichtsrats ist eine Niederschrift anzufertigen, die der Vorsitzende oder sein Stellvertreter zu unterzeichnen hat.
 (3) Beschlußfassungen durch schriftliche Stimmabgabe sind nur zulässig, wenn kein Mitglied diesem Verfahren widerspricht.
-(4) Der Aufsichtsrat kann aus seiner Mitte einen oder mehrere Ausschüsse bestellen, namentlich zu dem Zweck, seine Verhandlungen und Beschlüsse vorzubereiten oder die Ausführung seiner Beschlüsse zu überwachen. Die gemäß § 110 Abs. 4 des Arbeitsverfassungsgesetzes, BGBl. Nr. 22/1974, in den Aufsichtsrat entsandten Mitglieder des Betriebsrats haben Anspruch darauf, daß in jedem Ausschuß des Aufsichtsrats mindestens ein von ihnen namhaft gemachtes Mitglied Sitz und Stimme hat; dies gilt nicht für Sitzungen und Abstimmungen, die die Beziehungen zwischen der Gesellschaft und den Geschäftsführern betreffen.
+(4) Der Aufsichtsrat kann aus seiner Mitte einen oder mehrere Ausschüsse bestellen, namentlich zu dem Zweck, seine Verhandlungen und Beschlüsse vorzubereiten oder die Ausführung seiner Beschlüsse zu überwachen. Besteht der Aufsichtsrat aus mehr als fünf Mitgliedern, so ist zur Prüfung des Jahresabschlusses, des Vorschlags für die Gewinnverteilung und des Lageberichts jedenfalls ein Ausschuß zu bestellen. Die gemäß § 110 Abs. 4 des Arbeitsverfassungsgesetzes, BGBl. Nr. 22/1974, in den Aufsichtsrat entsandten Mitglieder des Betriebsrats haben Anspruch darauf, daß in jedem Ausschuß des Aufsichtsrats mindestens ein von ihnen namhaft gemachtes Mitglied Sitz und Stimme hat; dies gilt nicht für Sitzungen und Abstimmungen, die die Beziehungen zwischen der Gesellschaft und den Geschäftsführern betreffen.
 (5) Der Aufsichtsrat oder sein Ausschuß ist nur dann beschlußfähig, wenn an der Sitzung mindestens drei Mitglieder teilnehmen. Der Gesellschaftsvertrag kann eine höhere Zahl festsetzen. Die Beschlußfähigkeit eines Ausschusses, dem weniger als drei Aufsichtsratsmitglieder angehören, ist bei Anwesenheit seiner sämtlichen Mitglieder gegeben.
 
 ## § 30h
-<!-- {"label":"§ 30h","id":"NOR12023025","since":"1991-01-01","amended_by":"BGBl. Nr. 10/1991"} -->
+<!-- {"label":"§ 30h","id":"NOR12039469","since":"1997-10-01","amended_by":"BGBl. I Nr. 114/1997"} -->
 
-§ 30h. (1) An den Sitzungen des Aufsichtsrats und seiner Ausschüsse dürfen Personen, die weder dem Aufsichtsrat angehören noch Geschäftsführer sind, nicht teilnehmen. Sachverständige und Auskunftspersonen können zur Beratung über einzelne Gegenstände zugezogen werden.
+§ 30h. (1) An den Sitzungen des Aufsichtsrats und seiner Ausschüsse dürfen Personen, die weder dem Aufsichtsrat angehören noch Geschäftsführer sind, nicht teilnehmen. Sachverständige und Auskunftspersonen können zur Beratung über einzelne Gegenstände zugezogen werden. Den Sitzungen, die sich mit der Prüfung des Jahresabschlusses, des Vorschlags für die Gewinnverteilung und des Lageberichts beschäftigen, ist jedenfalls der Abschlußprüfer zuzuziehen.
 (2) Aufsichtsratsmitglieder, die dem Ausschuß nicht angehören, können an den Ausschußsitzungen teilnehmen, wenn der Gesellschaftsvertrag oder der Vorsitzende des Aufsichtsrats nichts anderes bestimmt.
 (3) Der Gesellschaftsvertrag kann zulassen, daß an den Sitzungen des Aufsichtsrats und seiner Ausschüsse Personen, die dem Aufsichtsrat nicht angehören, an Stelle von Aufsichtsratsmitgliedern teilnehmen können, wenn sie von diesen hiezu schriftlich ermächtigt sind. Sie können auch schriftliche Stimmabgaben der Aufsichtsratsmitglieder überreichen.
 
 ## § 30i
-<!-- {"label":"§ 30i","id":"NOR12023026","since":"1991-01-01","amended_by":"BGBl. Nr. 10/1991"} -->
+<!-- {"label":"§ 30i","id":"NOR12039470","since":"1997-10-01","amended_by":"BGBl. I Nr. 114/1997"} -->
 
 § 30i. (1) Jedes Aufsichtsratsmitglied oder die Geschäftsführer können unter Angabe des Zwecks und der Gründe verlangen, daß der Vorsitzende des Aufsichtsrats unverzüglich den Aufsichtsrat einberuft. Die Sitzung muß binnen zwei Wochen nach der Einberufung stattfinden.
 (2) Wird einem von mindestens zwei Aufsichtsratsmitgliedern oder von den Geschäftsführern geäußerten Verlangen nicht entsprochen, so können die Antragsteller unter Mitteilung des Sachverhalts selbst den Aufsichtsrat einberufen.
-(3) Der Aufsichtsrat muß mindestens dreimal im Geschäftsjahr eine Sitzung abhalten.
+(3) Der Aufsichtsrat muß mindestens viermal im Geschäftsjahr eine Sitzung abhalten. Die Sitzungen haben vierteljährlich stattzufinden.
 
 ## § 30j
-<!-- {"label":"§ 30j","id":"NOR12023027","since":"1991-01-01","amended_by":"BGBl. Nr. 10/1991"} -->
+<!-- {"label":"§ 30j","id":"NOR12039471","since":"1997-10-01","amended_by":"BGBl. I Nr. 114/1997"} -->
 
 § 30j. (1) Der Aufsichtsrat hat die Geschäftsführung zu überwachen.
-(2) Der Aufsichtsrat kann von den Geschäftsführern jederzeit einen Bericht über die Angelegenheiten der Gesellschaft einschließlich ihrer Beziehungen zu einem Konzernunternehmen verlangen. Auch ein einzelnes Mitglied kann einen Bericht, jedoch nur an den Aufsichtsrat als solchen, verlangen; lehnen die Geschäftsführer die Berichterstattung ab, so kann der Bericht nur dann verlangt werden, wenn der Vorsitzende des Aufsichtsrats oder zwei andere Aufsichtsratsmitglieder das Verlangen unterstützen.
+(2) Der Aufsichtsrat kann von den Geschäftsführern jederzeit einen Bericht über die Angelegenheiten der Gesellschaft einschließlich ihrer Beziehungen zu einem Konzernunternehmen verlangen. Auch ein einzelnes Mitglied kann einen Bericht, jedoch nur an den Aufsichtsrat als solchen, verlangen; lehnen die Geschäftsführer die Berichterstattung ab, so kann der Bericht nur dann verlangt werden, wenn ein anderes Aufsichtsratsmitglied das Verlangen unterstützt. Der Vorsitzende des Aufsichtsrats kann einen Bericht auch ohne Unterstützung eines anderen Aufsichtsratsmitglieds verlangen.
 (3) Der Aufsichtsrat kann die Bücher und Schriften der Gesellschaft sowie die Vermögensgegenstände, namentlich die Gesellschaftskasse und die Bestände an Wertpapieren und Waren, einsehen und prüfen, er kann damit auch einzelne Mitglieder oder für bestimmte Aufgaben besondere Sachverständige beauftragen.
 (4) Der Aufsichtsrat hat eine Generalversammlung einzuberufen, wenn das Wohl der Gesellschaft es erfordert.
 (5) Folgende Geschäfte sollen jedoch nur mit Zustimmung des Aufsichtrats vorgenommen werden:
@@ -522,12 +543,12 @@ Minderheitsrechte.
 (5) Erweist sich der Antrag auf Revision nach dem Ergebnisse der Revision als unbegründet, so sind die Antragsteller, denen eine böse Absicht oder grobe Fahrlässigkeit zur Last fällt, für den der Gesellschaft durch den Antrag entstandenen Schaden persönlich zur ungeteilten Hand verhaftet.
 
 ## § 48
-<!-- {"label":"§ 48","id":"NOR12023047","since":"1991-01-01","amended_by":"BGBl. Nr. 10/1991"} -->
+<!-- {"label":"§ 48","id":"NOR12039472","since":"1997-10-01","amended_by":"BGBl. I Nr. 114/1997"} -->
 
 48.
 (Anm.: Richtig: § 48.)
-(1) Die der Gesellschaft auf Grund der §§ 10, 25, 27, 33 gegen die Geschäftsführer und gegen die Mitglieder des Aufsichtsrates zustehenden Ersatzansprüche können auch von jedem Gesellschafter, wenn dessen Stammeinlagen den zehnten Teil des Stammkapitals oder den Nennbetrag von zehn Millionen Schilling erreichen, geltend gemacht werden, wenn die Verfolgung dieser Ansprüche für die Gesellschaft durch Beschluß der Gesellschafter abgelehnt oder wenn ein darauf abzielender Antrag, obwohl er rechtzeitig (§ 38 Abs. 3) bei den Geschäftsführern angemeldet war, nicht zur Beschlußfassung gebracht worden ist.
-(2) Die Klage muß binnen drei Monaten von dem Tage der erfolgten oder verteilten Beschlußfassung erhoben werden.
+(1) Die der Gesellschaft gegen die Gesellschafter, Geschäftsführer und Mitglieder des Aufsichtsrats zustehenden Ansprüche können auch von Gesellschaftern, deren Stammeinlagen den zehnten Teil des Stammkapitals oder den Nennbetrag von zehn Millionen Schilling oder den im Gesellschaftsvertrag festgesetzten geringeren Betrag erreichen, geltend gemacht werden, wenn die Verfolgung dieser Ansprüche für die Gesellschaft durch Beschluß der Gesellschafter abgelehnt oder wenn ein darauf abzielender Antrag, obwohl er rechtzeitig (§ 38 Abs. 3) bei den Geschäftsführern angemeldet war, nicht zur Beschlußfassung gebracht worden ist.
+(2) Die Klage muß binnen eines Jahres von dem Tag der erfolgten oder vereitelten Beschlußfassung erhoben werden.
 (3) Während der Dauer des Rechtsstreites ist eine Veräußerung der den Klägern gehörigen Geschäftsanteile ohne Zustimmung der Gesellschaft unstatthaft.
 (4) Dem Beklagten ist auf Antrag wegen der ihm drohenden Nachteile von den Klägern eine nach freiem Ermessen des Gerichtes zu bestimmende Sicherheit zu leisten (§ 42, Absatz 3).
 (5) Erweist sich die Klage als unbegründet und fällt dem Kläger bei Anstellung der Klage eine böse Absicht oder grobe Fahrlässigkeit zur Last, so hat er dem Beklagten den Schaden zu ersetzen. Mehrere Kläger haften zur ungeteilten Hand.
@@ -562,7 +583,7 @@ Minderheitsrechte.
 (3) Die Veröffentlichung von Beschlüssen, die eine Änderung der in früheren Bekanntmachungen verlautbarten Bestimmungen nicht enthalten, hat zu entfallen.
 
 ## § 52
-<!-- {"label":"§ 52","id":"NOR12023051","since":"1991-01-01","amended_by":"BGBl. Nr. 10/1991"} -->
+<!-- {"label":"§ 52","id":"NOR12039473","since":"1997-10-01","amended_by":"BGBl. I Nr. 114/1997"} -->
 
 2. Titel.
 Erhöhung des Stammkapitals.
@@ -572,7 +593,7 @@ Erhöhung des Stammkapitals.
 (3) Mangels einer anderweitigen Festsetzung im Gesellschaftsvertrage oder Erhöhungsbeschlusse steht den bisherigen Gesellschaftern binnen vier Wochen vom Tage der Beschlußfassung an ein Vorrecht zur Übernahme der neuen Stammeinlagen nach Verhältnis der bisherigen zu.
 (4) Die Übernahmserklärung bedarf der Beurkundung durch einen Notariatsakt.
 (5) In der Übernahmserklärung dritter Personen muß der Beitritt zur Gesellschaft nach Maßgabe des Gesellschaftsvertrages beurkundet werden. Ferner sind in der Erklärung außer dem Betrage der Stammeinlage auch die sonstigen Leistungen, zu denen der Übernehmer nach dem Gesellschaftsvertrage verpflichtet sein soll, anzugeben.
-(6) Die §§ 6, 6a und 10 sind auf die Erhöhung des Stammkapitals sinngemäß anzuwenden; bei Kapitalerhöhungen mit Sacheinlagen kann der Beschluß nur gefaßt werden, wenn die Einbringung von Sacheinlagen ausdrücklich und fristgemäß angekündigt worden ist.
+(6) Die §§ 6, 6a, 10 und 10a sind auf die Erhöhung des Stammkapitals sinngemäß anzuwenden; bei Kapitalerhöhungen mit Sacheinlagen kann der Beschluß nur gefaßt werden, wenn die Einbringung von Sacheinlagen ausdrücklich und fristgemäß angekündigt worden ist.
 
 ## § 53
 <!-- {"label":"§ 53","id":"NOR12023052","since":"1991-01-01","amended_by":"BGBl. Nr. 10/1991"} -->
@@ -584,7 +605,7 @@ Erhöhung des Stammkapitals.
 - 2. eine von den Anmeldenden unterschriebene Liste der Übernehmer der neuen Stammeinlagen, worin der Betrag der von jedem übernommenen Stammeinlage und der darauf geleisteten Einzahlung, ferner bei Übernahme einer neuen Stammeinlage durch einen bisherigen Gesellschafter überdies der gegenwärtige Gesamtbetrag der von demselben übernommenen Stammeinlage anzugeben ist.
 
 ## § 54
-<!-- {"label":"§ 54","id":"NOR12023053","since":"1991-01-01","amended_by":"BGBl. Nr. 10/1991"} -->
+<!-- {"label":"§ 54","id":"NOR12039474","since":"1997-10-01","amended_by":"BGBl. I Nr. 114/1997"} -->
 
 3. Titel.
 Herabsetzung des Stammkapitals.
@@ -592,6 +613,7 @@ Herabsetzung des Stammkapitals.
 (1) Die Herabsetzung des Stammkapitals kann nur auf Grund eines Beschlusses auf Abänderung des Gesellschaftsvertrages und nach Durchführung des in diesem Gesetze bestimmten Aufgebotsverfahrens erfolgen. Der Beschluß muß den Umfang und den Zweck der Herabsetzung des Stammkapitals bestimmt bezeichnen und die Art der Durchführung festsetzen.
 (2) Als Herabsetzung des Stammkapitals gilt jede Verminderung der im Gesellschaftsvertrage bestimmten Höhe des Stammkapitals, mag diese durch eine Rückzahlung von Stammeinlagen an die Gesellschafter, durch eine Herabsetzung des Nennbetrages der Stammeinlagen oder durch die gänzliche oder teilweise Befreiung der Gesellschafter und ihrer haftungspflichtigen Vormänner von der Verpflichtung zur Volleinzahlung der Stammeinlagen erfolgen.
 (3) Eine Herabsetzung des Stammkapitals unter 500 000 S ist unzulässig. Erfolgt die Herabsetzung durch Zurückzahlung von Stammeinlagen oder durch Befreiung von der Volleinzahlung, so darf der verbleibende Betrag jeder Stammeinlage nicht unter 1 000 S herabgesetzt werden.
+(4) Das Stammkapital kann jedoch unter den nach § 6 Abs. 1 zulässigen Mindestnennbetrag herabgesetzt werden, wenn dieser durch eine zugleich mit der Herabsetzung des Stammkapitals beschlossene Erhöhung des Stammkapitals, bei der Sacheinlagen nicht bedungen sind, wieder erreicht wird. § 181 Abs. 2 AktG gilt sinngemäß.
 
 ## § 55
 <!-- {"label":"§ 55","id":"NOR12023054","since":"1991-01-01","amended_by":"BGBl. Nr. 10/1991"} -->
@@ -625,6 +647,19 @@ Herabsetzung des Stammkapitals.
 
 § 58.
 Bei Gesellschaften, bei denen die Vermögenssubstanz durch den Geschäftsbetrieb naturgemäß ganz oder größtenteils aufgezehrt werden muß, oder bei denen das Vermögen aus zeitlich beschränkten Rechten besteht, kann die Zurückzahlung von Stammeinlagen im ganzen oder in Teilbeträgen ohne Durchführung des Aufgebotsverfahrens und ohne Rücksicht auf die Höhe des übrig bleibenden Stammkapitals im Gesellschaftsvertrage vorbehalten werden, wenn diese Zurückzahlung nach vollständiger Einzahlung der Stammeinlage und nur aus dem im jeweiligen Bilanzjahre erzielten oder den in den Vorjahren reservierten Reinerträgnissen erfolgt. Ein den zurückgezahlten Stammeinlagen gleichkommender Betrag muß in der Bilanz als Passivpost aufgeführt werden. Art und Voraussetzungen der Zurückzahlung müssen im Gesellschaftsvertrage genau bestimmt werden. Im Fall einer teilweisen Zurückzahlung darf eine Stammeinlage nicht unter 1 000 S herabgesetzt werden.
+
+## § 59
+<!-- {"label":"§ 59","id":"NOR12160328","since":"1997-10-01","amended_by":"BGBl. I Nr. 114/1997"} -->
+
+§ 59. (1) Eine Herabsetzung des Stammkapitals, die dazu dienen soll, einen sonst auszuweisenden Bilanzverlust zu decken und allenfalls Beträge in die gebundene Kapitalrücklage einzustellen, kann in vereinfachter Form vorgenommen werden. Im Beschluß ist festzusetzen, daß die Herabsetzung zu diesen Zwecken stattfindet. Dieser Beschluß kann nur auf Grund eines Beschlusses auf Abänderung des Gesellschaftsvertrags erfolgen. Die Herabsetzung des Stammkapitals ist von sämtlichen Geschäftsführern zum Firmenbuch anzumelden. Das Gericht hat unter sinngemäßer Anwendung des § 11 über die Eintragung zu beschließen. Die §§ 183 und 185 bis 188 AktG gelten sinngemäß. Bei Anwendung des § 187 Abs. 2 AktG ist jedoch den bekannten Gläubigern eine unmittelbare Mitteilung zu machen.
+(2) Die Beträge, die aus der Auflösung der Rücklagen und aus der Kapitalherabsetzung gewonnen werden, dürfen nicht zu Zahlungen an die Gesellschafter und nicht dazu verwendet werden, die Gesellschafter von der Verpflichtung zur Leistung von Einlagen zu befreien. Diese Beträge dürfen nur zur Abdeckung eines sonst auszuweisenden Bilanzverlustes und allenfalls zur Einstellung von Beträgen in die gebundene Kapitalrücklage verwendet werden; dies ist nur zulässig, soweit die Einstellung im Beschluß als Zweck der Herabsetzung angegeben ist.
+
+## § 60
+<!-- {"label":"§ 60","id":"NOR12160329","since":"1997-10-01","amended_by":"BGBl. I Nr. 114/1997"} -->
+
+§ 60. (1) Wird die vereinfachte Kapitalherabsetzung gemäß § 59 in sinngemäßer Anwendung des § 188 AktG und zugleich mit der Herabsetzung des Stammkapitals eine Erhöhung des Stammkapitals beschlossen, so kann auch die Kapitalerhöhung in dem Jahresabschluß als vollzogen berücksichtigt werden. Die Beschlußfassung ist nur zulässig, wenn die neuen Stammeinlagen übernommen, keine Sacheinlagen bedungen sind und wenn auf jede erhöhte Stammeinlage die Mindestzahlung gemäß § 10 Abs. 1 geleistet ist. Die Zahlung kann auch auf ein Bankkonto des Übernehmers geleistet werden, wenn sich die Bank für die Dauer der Verbindlichkeit der Übernahmserklärung unwiderruflich verpflichtet, den eingezahlten Betrag (samt Zinsen) bei Nachweis der Eintragung der Kapitalerhöhung zur freien Verfügung der Gesellschaft zu stellen; über dieses Guthaben kann der Übernehmer vor Ablauf der Frist des Abs. 2 nicht verfügen. Davon ausgenommen sind Verfügungen des Übernehmers zur Deckung von Abgaben, Gebühren und Kosten der Kapitalerhöhung. Das Guthaben ist nicht pfändbar. Der Nachweis der Übernahme der erhöhten Stammeinlagen und der Einzahlung ist dem Notar zu erbringen, der den Beschluß über die Erhöhung des Stammkapitals beurkundet. Hat der Übernehmer erklärt, daß die Übernahmserklärung unverbindlich wird, wenn die Erhöhung des Stammkapitals nicht bis zu einem bestimmten Zeitpunkt eingetragen worden ist, so kann dieser Zeitpunkt frühestens für den sechzigsten Tag nach der Übernahmserklärung festgesetzt werden.
+(2) Sämtliche Beschlüsse sind unwirksam, wenn die Beschlüsse über die Herabsetzung des Stammkapitals und über die Erhöhung des Stammkapitals nicht binnen drei Monaten nach der Beschlußfassung in das Firmenbuch eingetragen worden sind; der Lauf der Frist ist gehemmt, solange eine Klage gemäß § 41 anhängig ist oder eine zur Herabsetzung des Stammkapitals oder dessen Erhöhung beantragte behördliche oder gerichtliche Genehmigung noch nicht erteilt ist. Die Beschlüsse über die Herabsetzung und Erhöhung des Stammkapitals sind gemeinsam in das Firmenbuch einzutragen.
+(3) Die §§ 190 und 191 AktG sind sinngemäß anzuwenden.
 
 ## § 61
 <!-- {"label":"§ 61","id":"NOR12023060","since":"1991-01-01","amended_by":"BGBl. Nr. 10/1991"} -->
