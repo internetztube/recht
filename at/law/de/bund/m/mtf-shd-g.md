@@ -230,12 +230,15 @@ zu beschränken.
 (6) Eine Bewilligung gemäß Abs. 1 ist für Staatsangehörige des Europäischen Wirtschaftsraumes, die gemäß § 52 Abs. 1 zur berufsmäßigen Ausübung der allgemeinen Krankenpflege berechtigt sind, nicht erforderlich.
 
 ## § 52b
-<!-- {"label":"§ 52b","id":"NOR12130883","since":"1994-01-01","amended_by":"BGBl. Nr. 872/1992"} -->
+<!-- {"label":"§ 52b","id":"NOR40049878","since":"2002-06-01","amended_by":"BGBl. I Nr. 6/2004"} -->
 
 Nostrifikation ausländischer Urkunden
 § 52b. (1) Außerhalb Österreichs erworbene Urkunden über eine mit Erfolg abgeschlossene Ausbildung, die einer durch dieses Bundesgesetz geregelten Ausbildung entsprechen, ausgenommen Sonderausbildungen, sind vom Landeshauptmann als österreichischen Zeugnissen oder Diplomen gleichwertig anzuerkennen, wenn nachgewiesen wird, daß die im Ausland absolvierte Ausbildung die für die Ausübung des entsprechenden Berufes in Österreich notwendigen Kenntnisse und Fähigkeiten vermittelt hat. Für den Nachweis der Gleichwertigkeit kann ein Sachverständigengutachten eines (einer) Direktors (Direktorin) einer Krankenpflegeschule oder einer medizinischtechnischen Akademie eingeholt werden.
 (2) Die Anerkennung kann an die Bedingungen geknüpft werden, daß die im Ausland zurückgelegte Ausbildung durch eine theoretische und/oder praktische Ausbildung an einer gemäß diesem Bundesgesetz bewilligten Ausbildungseinrichtung ergänzt wird und/oder kommissionelle Ergänzungsprüfungen mit Erfolg abgelegt bzw. Nachweise über erfolgreich absolvierte Praktika erbracht werden.
-(3) Eine Nostrifikation gemäß Abs. 1 und 2 ist für Staatsangehörige des Europäischen Wirtschaftsraumes, die gemäß § 52 Abs. 1 zur berufsmäßigen Ausübung der allgemeinen Krankenpflege berechtigt sind, nicht erforderlich.
+(3) Eine Nostrifikation gemäß Abs. 1 und 2 ist für Staatsangehörige des Europäischen Wirtschaftsraumes, die gemäß § 52 Abs. 1 zur berufsmäßigen Ausübung der allgemeinen Krankenpflege berechtigt sind, nicht erforderlich (Anm.: vgl. § 68 Abs. 9 idF BGBl. I Nr. 108/1997).
+(3) Abweichend von Abs. 1 und 2 gilt § 52e für
+- 1. Staatsangehörige der Schweizerischen Eidgenossenschaft, denen von der Schweizerischen Eidgenossenschaft oder einem Vertragsstaat des EWR-Abkommens ein Diplom, Prüfungszeugnis oder sonstiger Befähigungsnachweis über eine Ausbildung in einem durch dieses Bundesgesetz geregelten Beruf ausgestellt wurde, und
+- 2. Staatsangehörige einer Vertragspartei des EWR-Abkommens, denen von der Schweizerischen Eidgenossenschaft ein Diplom, Prüfungszeugnis oder sonstiger Befähigungsnachweis über eine Ausbildung in einem durch dieses Bundesgesetz geregelten Beruf ausgestellt wurde.
 
 ## § 52c
 <!-- {"label":"§ 52c","id":"NOR12130884","since":"1993-01-01"} -->
