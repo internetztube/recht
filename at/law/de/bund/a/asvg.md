@@ -596,7 +596,7 @@ zu errichten, zu erwerben und zu betreiben oder sich an solchen Einrichtungen zu
 (5) Die für das Land Wien bestehende Gebietskrankenkasse ist ausschließliche Trägerin der Krankenversicherung aller im § 3 Abs. 2 lit. f genannten Personen.
 
 ## § 31
-<!-- {"label":"§ 31","id":"NOR12113442","since":"1998-01-01","amended_by":"BGBl. I Nr. 139/1997"} -->
+<!-- {"label":"§ 31","id":"NOR12113526","since":"1998-07-01","amended_by":"BGBl. I Nr. 139/1997"} -->
 
 **3. UNTERABSCHNITT.**
 **Hauptverband der österreichischen Sozialversicherungsträger**
@@ -5267,10 +5267,10 @@ In den Fällen der lit. b kann der Versicherungsträger den Schadenersatzanspruc
 (2) Die Vergütung der vertragsärztlichen Tätigkeit ist grundsätzlich nach Einzelleistungen zu vereinbaren. Die Vereinbarungen über die Vergütung der ärztlichen Leistungen sind in Honorarordnungen zusammenzufassen; diese bilden einen Bestandteil der Gesamtverträge. Die Gesamtverträge sollen eine Begrenzung der Ausgaben der Träger der Krankenversicherung für die vertragsärztliche Tätigkeit (einschließlich der Rückvergütungen bei Inanspruchnahme der wahlärztlichen Hilfe [§ 131]) enthalten.
 
 ## § 343
-<!-- {"label":"§ 343","id":"NOR12093881","since":"1996-08-01","amended_by":"BGBl. Nr. 411/1996"} -->
+<!-- {"label":"§ 343","id":"NOR12113508","since":"1998-07-01","amended_by":"BGBl. I Nr. 139/1997"} -->
 
 **Aufnahme der Ärzte in den Vertrag und Auflösung des Vertragsverhältnisses.**
-§ 343. (1) Die Auswahl der Vertragsärzte und der Abschluß der Einzelverträge zwischen dem zuständigen Träger der Krankenversicherung und dem Arzt erfolgt nach den Bestimmungen des Gesamtvertrages und im Einvernehmen mit der zuständigen Ärztekammer. Diese Einzelverträge sind sodann für alle Gebiets- und Betriebskrankenkassen sowie für die Versicherungsanstalt des österreichischen Bergbaues wirksam. Einzelverträge, die nicht im Rahmen der jeweils nach § 342 Abs. 1 Z. 1 vereinbarten Zahl und örtlichen Verteilung abgeschlossen werden, bedürfen zu ihrer Wirksamkeit der Zustimmung des Hauptverbandes und der zuständigen Ärztekammer, bei Nichteinigung der Zustimmung des Hauptverbandes und der Österreichischen Ärztekammer. Mit approbierten Ärzten (§ 3c des Ärztegesetzes 1984) kann kein Einzelvertrag abgeschlossen werden, es sei denn, der Arzt hat gemäß Artikel 36 Abs. 2 der Richtlinie 93/16/EWG das Recht erworben, den ärztlichen Beruf als praktischer Arzt im Rahmen eines Sozialversicherungssystems auszuüben.
+§ 343. (1) Die Auswahl der Vertragsärzte und der Abschluß der Einzelverträge zwischen dem zuständigen Träger der Krankenversicherung und dem Arzt erfolgt nach den Bestimmungen des Gesamtvertrages und im Einvernehmen mit der zuständigen Ärztekammer. Diese Einzelverträge sind sodann für alle Gebiets- und Betriebskrankenkassen sowie für die Versicherungsanstalt des österreichischen Bergbaues und für die Sozialversicherungsanstalt der Bauern wirksam. Einzelverträge, die nicht im Rahmen der jeweils nach § 342 Abs. 1 Z. 1 vereinbarten Zahl und örtlichen Verteilung abgeschlossen werden, bedürfen zu ihrer Wirksamkeit der Zustimmung des Hauptverbandes und der zuständigen Ärztekammer, bei Nichteinigung der Zustimmung des Hauptverbandes und der Österreichischen Ärztekammer. Mit approbierten Ärzten (§ 3c des Ärztegesetzes 1984) kann kein Einzelvertrag abgeschlossen werden, es sei denn, der Arzt hat gemäß Artikel 36 Abs. 2 der Richtlinie 93/16/EWG das Recht erworben, den ärztlichen Beruf als praktischer Arzt im Rahmen eines Sozialversicherungssystems auszuüben.
 (2) Das Vertragsverhältnis zwischen dem Vertragsarzt und dem Träger der Krankenversicherung erlischt ohne Kündigung im Falle:
 - 1. der Auflösung des Trägers der Krankenversicherung;
 - 2. des Wirksamwerdens gesetzlicher Vorschriften, durch die die Tätigkeit des Trägers der Krankenversicherung entweder eine örtliche oder eine sachliche Einschränkung erfährt, in deren Folge die Tätigkeit als Vertragsarzt nicht mehr in Frage kommt;
