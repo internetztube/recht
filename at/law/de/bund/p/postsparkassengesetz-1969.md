@@ -151,6 +151,13 @@ ABSCHNITT V
 
 § 26. Alle dem Österreichischen Postsparkassenamt in Bundesgesetzen bisher eingeräumten Abgabenbefreiungen gelten in gleicher Weise für das Österreichische Postsparkassenamt und die Österreichische Postsparkasse.
 
+## § 27
+<!-- {"label":"§ 27","id":"NOR12069433","since":"1991-01-01","amended_by":"BGBl. Nr. 10/1991"} -->
+
+§ 27. (1) Die Österreichische Postsparkasse ist nicht verpflichtet, ihre Firma oder ihre geschäftsführenden Organe im Firmenbuch eintragen zu lassen.
+(2) Die Österreichische Postsparkasse ist berechtigt, ihrer Firma auf den Firmenschildern, Schriftstücken und Ausfertigungen das Bundeswappen beizusetzen. Dieses kann mit einem die Österreichische Postsparkasse charakterisierenden Emblem ergänzt oder abgeändert werden.
+(3) Die Österreichische Postsparkasse ist ein Rechtsträger im Sinne des § 2 Abs. 1 Z 2 des Prokuraturgesetzes, StGBl. Nr. 172/1945, der von der Finanzprokuratur zu vertreten und zu beraten ist.
+
 ## § 28
 <!-- {"label":"§ 28","id":"NOR12069434","since":"1970-01-01"} -->
 

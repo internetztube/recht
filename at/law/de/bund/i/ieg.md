@@ -76,6 +76,17 @@ Artikel VI.
 Artikel VII.
 (Anm.: betrifft d. Gesetz vom 5. Dezember 1877, RGBl. Nr. 111/1877).
 
+## Art. 8
+<!-- {"label":"Art. 8","id":"NOR12023234","since":"1991-01-01","amended_by":"BGBl. Nr. 10/1991"} -->
+
+Übergangsbestimmungen.
+Artikel VIII.
+(1) Die vor dem Tage der Wirksamkeit der Konkursordnung eröffneten Konkurse sind nach den bisherigen Vorschriften zu Ende zu führen.
+(2) Doch ist in nachstehenden Fällen die Konkursordnung auf anhängige Konkurse anzuwenden:
+- 1. Konkurse auch von anderen als Kaufleuten, deren Firma im Firmenbuch eingetragen ist, können durch Zwangsausgleich nach den Bestimmungen der §§ 140 bis 165 K. O. beendigt werden;
+- 2. über Anträge auf Abschluß eines Zwangsausgleiches, die nach Inkrafttreten der Konkursordnung gestellt werden, ist nach den Bestimmungen der Konkursordnung zu verfahren;
+- 3. die Bestimmungen der §§ 169 bis 171 K. O. über geringfügige Konkurse sind anzuwenden.
+
 ## Art. 9
 <!-- {"label":"Art. 9","id":"NOR12023235","since":"1915-01-01"} -->
 
