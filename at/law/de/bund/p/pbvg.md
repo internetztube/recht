@@ -13,7 +13,7 @@ language_status: "official"
 # Post-Betriebsverfassungsgesetz
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR12114999","since":"1998-08-01","amended_by":"BGBl. I Nr. 114/1998"} -->
+<!-- {"label":"§ 1","id":"NOR12116978","since":"1999-01-13","amended_by":"BGBl. I Nr. 31/1999"} -->
 
 **I. TEIL**
 **KOLLEKTIVE RECHTSGESTALTUNG**
@@ -21,7 +21,7 @@ language_status: "official"
 § 1. (1) Die Bestimmungen des I. Teiles des Arbeitsverfassungsgesetzes (ArbVG), BGBl. Nr. 22/1974, gelten auch für Arbeitsverhältnisse aller Art, sofern die Arbeitnehmer
 - 1. bei der Post und Telekombeteiligungsverwaltungsgesellschaft,
 - 2. bei der Post und Telekom Austria Aktiengesellschaft oder
-- 3. bei juristischen Personen, an denen die in Z 1 und 2 genannten Gesellschaften mittelbar oder unmittelbar mit mindestens 50% des Stamm-, Grund- oder Eigenkapitals beteiligt sind,
+- 3. bei Unternehmen, die durch Maßnahmen der Umgründung im Rahmen des bestehenden Gesellschaftsrechts aus der Post und Telekom Austria Aktiengesellschaft hervorgegangen sind und an denen die in Z 1 und 2 genannten Gesellschaften direkt oder indirekt eine Beteiligung von mehr als 25% halten,
 beschäftigt sind.
 (2) Die Bestimmungen des 5. Hauptstückes des I. Teiles des Arbeitsverfassungsgesetzes (ArbVG), BGBl. Nr. 22/1974, gelten für alle Betriebe und Unternehmen, die den Bestimmungen des II. Teiles dieses Bundesgesetzes unterliegen.
 
@@ -36,13 +36,13 @@ beschäftigt sind.
 § 2. Soweit im folgenden personenbezogene Bezeichnungen nur in männlicher Form angeführt sind, beziehen sie sich auf Frauen und Männer in gleicher Weise. Bei der Anwendung auf bestimmte Personen ist die jeweils geschlechtsspezifische Form zu verwenden.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR12115000","since":"1998-08-01","amended_by":"BGBl. I Nr. 114/1998"} -->
+<!-- {"label":"§ 3","id":"NOR12116979","since":"1999-01-13","amended_by":"BGBl. I Nr. 31/1999"} -->
 
 **Geltungsbereich**
 § 3. Die Bestimmungen des II. Teiles gelten für
 - 1. die Post und Telekombeteiligungsverwaltungsgesellschaft,
 - 2. die Post und Telekom Austria Aktiengesellschaft,
-- 3. für die Unternehmen, an denen die in Z 1 und 2 genannten Gesellschaften mittelbar oder unmittelbar mit mindestens 50% des Stamm-, Grund- oder Eigenkapitals beteiligt sind, sowie
+- 3. bei Unternehmen, die durch Maßnahmen der Umgründung im Rahmen des bestehenden Gesellschaftsrechts aus der Post und Telekom Austria Aktiengesellschaft hervorgegangen sind und an denen die in Z 1 und 2 genannten Gesellschaften direkt oder indirekt eine Beteiligung von mehr als 25% halten, sowie
 - 4. für jene Dienststellen des Bundes, die gemäß § 1 Abs. 2 des Bundes-Personalvertretungsgesetzes, BGBl. Nr. 133/1967, von dessen Geltungsbereich ausgenommen sind.
 
 ## § 4
