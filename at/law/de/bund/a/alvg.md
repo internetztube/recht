@@ -1,0 +1,195 @@
+---
+title: "Arbeitslosenversicherungsgesetz 1977"
+short: "AlVG"
+type: "bundesgesetze"
+first_published: "BGBl. Nr. 609/1977"
+source_id: "10008407"
+country: "at"
+level: "bund"
+language: "de"
+language_status: "official"
+---
+
+# Arbeitslosenversicherungsgesetz 1977
+
+## Art. 1 § 2
+<!-- {"label":"Art. 1 § 2","id":"NOR12098164","since":"1977-12-22"} -->
+
+§ 2. Für die Versicherung der in Heimarbeit beschäftigten Personen gilt § 1 Abs. 1 nur insoweit, als nicht durch Verordnung abweichende, die Eigenart dieser Beschäftigungsverhältnisse berücksichtigende Bestimmungen getroffen werden. Diese können sich auf die Meldungen, den Beginn und das Ende der Versicherungspflicht, die Berechnung, Einhebung und Einzahlung der Versicherungsbeiträge sowie auf die Voraussetzungen des Anspruches auf die Versicherungsleistungen beziehen. (BGBl. Nr. 17/1962, Art. I Z. 7; BGBl. Nr. 289/1976, Art. I Z. 2)
+
+## Art. 1 § 4
+<!-- {"label":"Art. 1 § 4","id":"NOR12098166","since":"1977-12-22"} -->
+
+§ 4. (1) Dienstgeber und selbständige Pecher sind verpflichtet, dem Träger der Krankenversicherung alle für die Durchführung der Arbeitslosenversicherung maßgebenden Daten mitzuteilen.
+(2) Der Versicherte hat die gemäß Abs. 1 vorgeschriebenen Meldungen selbst zu erstatten,
+- a) wenn der Dienstgeber die Vorrechte der Exterritorialität genießt oder wenn dem Dienstgeber im Zusammenhang mit einem zwischenstaatlichen Vertrag oder der Mitgliedschaft Österreichs bei einer internationalen Organisation besondere Privilegien oder Immunitäten eingeräumt sind,
+- b) wenn der Dienstgeber im Inland keine Betriebsstätte (Niederlassung, Geschäftsstelle, Niederlage) hat oder
+- c) wenn er nach den Vorschriften des Allgemeinen Sozialversicherungsgesetzes selbstversichert ist.
+(3) Die An- und Abmeldungen arbeitslosenversicherungspflichtiger Personen zur gesetzlichen Krankenversicherung sowie die An- und Abmeldungen zur Selbstversicherung in der Krankenversicherung nach dem Allgemeinen Sozialversicherungsgesetz (§ 19a ASVG) gelten auch als Meldungen zur Arbeitslosenversicherung.
+(BGBl. Nr. 17/1962, Art. I Z. 8)
+
+## Art. 1 § 5
+<!-- {"label":"Art. 1 § 5","id":"NOR12098167","since":"1977-12-22"} -->
+
+§ 5. (1) Unter Dienstgebern im Sinne dieses Bundesgesetzes sind auch Auftraggeber im Sinne des Heimarbeitsgesetzes 1960, BGBl. Nr. 105/1961, Träger von Ausbildungseinrichtungen und Besitzer von Wäldern, in denen von selbständigen Pechern Harzprodukte gewonnen werden, zu verstehen.
+(2) Unter Dienstverhältnis im Sinne dieses Bundesgesetzes ist auch die Erwerbstätigkeit als selbständiger Pecher zu verstehen.
+(3) Unter Entgelt im Sinne dieses Bundesgesetzes ist auch das Erwerbseinkommen als selbständiger Pecher zu verstehen.
+(BGBl. Nr. 17/1962, Art. I Z. 9)
+
+## Art. 2 § 8
+<!-- {"label":"Art. 2 § 8","id":"NOR12098170","since":"1977-12-22"} -->
+
+**Arbeitsfähigkeit**
+§ 8. (1) Arbeitsfähig ist, wer nicht invalid beziehungsweise nicht berufsunfähig im Sinne der für ihn in Betracht kommenden Vorschriften der §§ 255, 273 beziehungsweise 280 des Allgemeinen Sozialversicherungsgesetzes ist. (BGBl. Nr. 17/1962, Art. I Z. 10)
+(2) Der Arbeitslose ist, wenn sich Zweifel über die Arbeitsfähigkeit ergeben, verpflichtet, sich auf Anordnung des Arbeitsamtes ärztlich untersuchen zu lassen. Weigert er sich, dieser Anordnung Folge zu leisten, so erhält er für die Dauer der Weigerung kein Arbeitslosengeld. (BGBl. Nr. 17/1962, Art. I Z. 11)
+(3) Die ärztlichen Gutachten der Arbeitsämter einerseits und der Sozialversicherungsträger anderseits sind, soweit es sich um die Beurteilung der Arbeitsfähigkeit handelt, gegenseitig anzuerkennen. Die erforderlichen Maßnahmen trifft der Bundesminister für soziale Verwaltung nach Anhörung des Hauptverbandes der österreichischen Sozialversicherungsträger. (BGBl. Nr. 17/1962, Art. I Z. 11)
+
+## Art. 2 § 11
+<!-- {"label":"Art. 2 § 11","id":"NOR12098173","since":"1977-12-22"} -->
+
+§ 11. Arbeitslose, deren Dienstverhältnis infolge eigenen Verschuldens beendet worden ist oder die ihr Dienstverhältnis freiwillig ohne triftigen Grund gelöst haben, erhalten für die Dauer von vier Wochen, gerechnet vom Tage der Beendigung des Dienstverhältnisses an, kein Arbeitslosengeld. § 10 Abs. 2 gilt sinngemäß.
+
+## Art. 2 § 13
+<!-- {"label":"Art. 2 § 13","id":"NOR12098175","since":"1977-12-22"} -->
+
+§ 13. Wenn die Arbeitslosigkeit die unmittelbare Folge eines durch Streik verursachten Betriebsstillstandes ist, gebührt während dessen Dauer kein Arbeitslosengeld; das gleiche gilt für den Fall einer Aussperrung in einem Betrieb, sofern sie als Abwehrmaßnahme gegen einen Teilstreik, eine passive Resistenz oder eine sonstige die Fortführung der Arbeiten in diesem Betrieb vereitelnde Kampfmaßnahmen erfolgt.
+
+## Art. 2 § 17
+<!-- {"label":"Art. 2 § 17","id":"NOR12098179","since":"1977-12-22"} -->
+
+**Beginn des Bezuges**
+§ 17. (1) Sofern sämtliche Voraussetzungen für den Anspruch auf Arbeitslosengeld erfüllt sind und der Anspruch auf Arbeitslosengeld nicht gemäß § 16 ruht, gebührt das Arbeitslosengeld ab dem Tag der Geltendmachung.
+(2) Waren jedoch die Voraussetzungen für den Anspruch auf Arbeitslosengeld bereits ab einem Samstag, Sonntag oder gesetzlichen Feiertag erfüllt und hat der Anspruch während dieses Samstages, Sonntages oder gesetzlichen Feiertages gemäß § 16 nicht geruht, so gebührt das Arbeitslosengeld rückwirkend ab dem betreffenden Samstag, Sonntag bzw. gesetzlichen Feiertag, sofern der Arbeitslose seinen Anspruch am darauffolgenden Werktag geltend gemacht hat.
+(BGBl. Nr. 289/1976, Art. I Z. 9)
+
+## Art. 2 § 24
+<!-- {"label":"Art. 2 § 24","id":"NOR12098186","since":"1977-12-22"} -->
+
+**Einstellung und Berichtigung des Arbeitslosengeldes**
+§ 24. (1) Wenn eine der Voraussetzungen für den Anspruch auf Arbeitslosengeld wegfällt, ist es einzustellen; wenn sich eine für das Ausmaß des Arbeitslosengeldes maßgebende Voraussetzung ändert, ist es neu zu bemessen.
+(2) Wenn sich die Zuerkennung oder die Bemessung des Arbeitslosengeldes nachträglich als gesetzlich nicht begründet herausstellt, ist die Zuerkennung zu widerrufen oder die Bemessung rückwirkend zu berichtigen.
+
+## Art. 2 § 28
+<!-- {"label":"Art. 2 § 28","id":"NOR12098191","since":"1977-12-22"} -->
+
+§ 28. Zum Karenzurlaubsgeld gebühren Familienzuschläge für die im § 20 Abs. 2 angeführten zuschlagsberechtigten Personen, ausgenommen für das neugeborene Kind, sofern die Mutter zum Unterhalt dieser Personen tatsächlich wesentlich beiträgt. Im übrigen ist § 20 Abs. 2 bis 4 sinngemäß anzuwenden. Bei Mehrlingsgeburten gebührt für das zweite und jedes weitere Kind je ein Familienzuschlag.
+(BGBl. Nr. 289/1976, Art. I Z. 15)
+
+## Art. 2 § 30
+<!-- {"label":"Art. 2 § 30","id":"NOR12098193","since":"1977-12-22"} -->
+
+§ 30. Das Karenzurlaubsgeld wird auf vorherigen Antrag der Mutter mit Beginn des Karenzurlaubes, im Fall einer Auflösung des Dienstverhältnisses gemäß § 26 Abs. 1 Z. 1 lit. b mit dem der Auflösung folgenden Tag, frühestens jedoch im unmittelbaren Anschluß an den Wochengeldbezug, in den Fällen des § 26 Abs. 1 Z. 2 lit. a und b im unmittelbaren Anschluß an den Wochengeldbezug, im Falle des § 26 Abs. 1 Z. 2 lit. c frühestens im Anschluß an die Anstaltspflege, im Falle des § 26 Abs. 1 Z. 3 frühestens ab dem Tag, an dem das Kind in unentgeltliche Pflege genommen wird, gewährt. Wird der Antrag erst später gestellt, so gebührt das Karenzurlaubsgeld rückwirkend bis zu einem Höchstausmaß von einem Monat.
+(BGBl. Nr. 289/1976, Art. I Z. 15)
+
+## Art. 2 § 38
+<!-- {"label":"Art. 2 § 38","id":"NOR12098204","since":"1977-12-22"} -->
+
+**Allgemeine Bestimmungen**
+§ 38. Soweit in diesem Abschnitt nichts anderes bestimmt ist, sind auf die Notstandshilfe die Bestimmungen des Abschnittes 1 sinngemäß anzuwenden.
+
+## Art. 2 § 42
+<!-- {"label":"Art. 2 § 42","id":"NOR12098209","since":"1977-12-22"} -->
+
+§ 42. (1) Der Beitrag zur Krankenversicherung ist mit dem gleichen Hundertsatz der Beitragsgrundlage zu bemessen, wie er bei dem in Betracht kommenden Träger der Krankenversicherung für Dienstnehmer festgesetzt ist, die der Pensionsversicherung der Arbeiter zugehören.
+(2) Als Beitragsgrundlage gilt der doppelte Betrag der bezogenen Leistung nach diesem Bundesgesetz.
+(3) Die Beiträge zur Krankenversicherung werden aus den Mitteln der Arbeitslosenversicherung bestritten.
+(4) Meldungen, die nach den Vorschriften der gesetzlichen Krankenversicherung dem Dienstgeber obliegen, hat das Arbeitsamt zu erstatten. Der Bundesminister für soziale Verwaltung kann durch Verordnung Bestimmungen über die Vereinfachung des Meldewesens und über die Art der Entrichtung der Beiträge erlassen.
+(BGBl. Nr. 289/1976, Art. I Z. 18)
+
+## Art. 3 § 45
+<!-- {"label":"Art. 3 § 45","id":"NOR12098213","since":"1977-12-22"} -->
+
+§ 45. Streitigkeiten über die Arbeitslosenversicherungspflicht oder über Beiträge zur Arbeitslosenversicherung sind in dem für die gesetzliche Krankenversicherung geltenden Verfahren zu entscheiden. In diesem Verfahren kommt den Landesarbeitsämtern Parteistellung zu.
+
+## Art. 3 § 52
+<!-- {"label":"Art. 3 § 52","id":"NOR12098220","since":"1977-12-22"} -->
+
+§ 52. Alle Zahlungen sind auf volle Schillingbeträge zu runden. Hiebei sind Beträge unter 50 Groschen zu vernachlässigen und Beträge von 50 Groschen und mehr auf einen vollen Schilling zu ergänzen.
+(BGBl. Nr. 124/1973, Art. I Z. 20)
+
+## Art. 3 § 53
+<!-- {"label":"Art. 3 § 53","id":"NOR12098221","since":"1977-12-22"} -->
+
+§ 53. (1) Solange ein zuschlagsberechtigter Angehöriger nicht in die häusliche Gemeinschaft des Arbeitslosen aufgenommen wird oder wenn ein Arbeitsloser seiner gesetzlichen Unterhaltspflicht gegenüber einem zuschlagsberechtigten Angehörigen nicht nachkommt, kann das Arbeitsamt anordnen, daß ein angemessener Teil des Arbeitslosengeldes dem Angehörigen oder der Person, Anstalt oder Behörde ausgezahlt wird, in deren Obhut er sich befindet.
+(2) Ist der Bezugsberechtigte handlungsunfähig, so ist die Leistung dessen gesetzlichem Vertreter oder dessen Bevollmächtigtem zur Verwendung für den Bezugsberechtigten auszuzahlen.
+(3) Ist der Bezugsberechtigte trunksüchtig oder rauschgiftsüchtig, so kann die Leistung verläßlichen Familienangehörigen oder der Aufenthaltsgemeinde zur Verwendung für den Bezugsberechtigten ausgezahlt werden.
+
+## Art. 3 § 55
+<!-- {"label":"Art. 3 § 55","id":"NOR12098223","since":"1977-12-22"} -->
+
+**Mitwirkung der Gemeinden**
+§ 55. (1) Die Gemeinden sind auf Verlangen des Landesarbeitsamtes verpflichtet, bei der Geltendmachung des Anpruches, bei der Kontrollmeldung und bei der Auszahlung des Arbeitslosengeldes mitzuwirken.
+(2) Den Gemeinden kann der ihnen aus der Mitwirkung nach Abs. 1 erwachsende Verwaltungsmehraufwand vergütet werden. Das gleiche gilt, wenn Gemeinden zu Zahlstellen im Sinne des § 51 Abs. 1 bestellt werden. Das Ausmaß der Vergütung bestimmt der Bundesminister für soziale Verwaltung im Einvernehmen mit dem Bundesminister für Finanzen.
+
+## Art. 3 § 57
+<!-- {"label":"Art. 3 § 57","id":"NOR12098225","since":"1977-12-22"} -->
+
+§ 57. Bescheide der Arbeitsämter und der Landesarbeitsämter, die zu diesem Bundesgesetz oder zu einer auf Grund dieses Bundesgesetzes erlassenen Verordnung im Widerspruch stehen oder mit denen ein dem Sinne dieses Bundesgesetzes widersprechender Ermessensakt gesetzt wurde, leiden an einem mit Nichtigkeit bedrohten Fehler (§ 68 Abs. 4 lit. d des AVG 1950).
+(BGBl. Nr. 92/1959, Art. 6 lit b)
+
+## Art. 3 § 59
+<!-- {"label":"Art. 3 § 59","id":"NOR12098227","since":"1977-12-22"} -->
+
+§ 59. Auf das Verfahren in Angelegenheiten der Notstandshilfe und der Sondernotstandshilfe ist dieser Artikel sinngemäß anzuwenden.
+(BGBl. Nr. 289/1976, Art. I Z. 24 lit. c)
+
+## Art. 4 § 62
+<!-- {"label":"Art. 4 § 62","id":"NOR12098230","since":"1977-12-22"} -->
+
+§ 62. (1) Die Beiträge zur Arbeitslosenversicherung und die Sonderbeiträge sind durch die Träger der gesetzlichen Krankenversicherung gemeinsam mit dem Beitrag zur Krankenversicherung einzuheben.
+(2) Für den Arbeitslosenversicherungsbeitrag und für den Sonderbeitrag gelten die Vorschriften der gesetzlichen Krankenversicherung über die Berechnung, Fälligkeit, Einzahlung, Eintreibung, Beitragszuschläge, Sicherung, Verjährung und Rückforderung der Pflichtbeiträge entsprechend, soweit sich aus diesem Bundesgesetz nichts Abweichendes ergibt.
+
+## Art. 5 § 66
+<!-- {"label":"Art. 5 § 66","id":"NOR12098234","since":"1977-12-22"} -->
+
+**ARTIKEL V**
+**Sonderbestimmungen für Zollausschlußgebiete**
+§ 66. Für den Bereich von Zollausschlußgebieten können durch Verordnung an Stelle der Schillingbeträge, die in diesem Bundesgesetz oder in auf Grund dieses Bundesgesetzes erlassenen Verordnungen enthalten sind, Beträge in der jeweils im Zollausschlußgebiet geltenden Fremdwährung festgesetzt werden, wobei auf das Kursverhältnis und das Verhältnis der Kaufkraft der Fremdwährung zur inländischen Währung Bedacht zu nehmen ist.
+
+## Art. 6 § 67
+<!-- {"label":"Art. 6 § 67","id":"NOR12098235","since":"1977-12-22"} -->
+
+**ARTIKEL VI**
+**Allgemeine Bestimmungen**
+**Übergang von Ansprüchen**
+§ 67. Hat ein Sozialhilfeträger einen Arbeitslosen für einen Zeitraum unterstützt und wird dem Arbeitslosen das Arbeitslosengeld (die Notstandshilfe) später für diese Zeit bewilligt, so hat das Arbeitsamt dem Sozialhilfeträger die Sozialhilfeleistung zu erstatten, jedoch nicht über den Betrag des Arbeitslosengeldes (der Notstandshilfe) hinaus. Das Arbeitsamt kann dafür dem Arbeitslosen die Beträge, zu deren Erstattung es verpflichtet ist, auf das Arbeitslosengeld (die Notstandshilfe) anrechnen. Das Arbeitsamt kann die Erstattung dem Sozialhilfeträger insoweit verweigern, als es das Arbeitslosengeld (die Notstandshilfe) bereits ausgezahlt hat, ohne die Vorleistung des Sozialhilfeträgers gekannt zu haben.
+(BGBl. Nr. 289/1976, Art. I Z. 30)
+
+## Art. 6 § 70
+<!-- {"label":"Art. 6 § 70","id":"NOR12098238","since":"1977-12-22"} -->
+
+**Stempel- und Gebührenfreiheit**
+§ 70. (1) Die im Verfahren nach diesem Bundesgesetz erforderlichen Eingaben und deren Beilagen, Ausfertigungen, Niederschriften, Entscheidungen, Vollmachten und Zeugnisse sind von den Stempel- und Rechtsgebühren befreit.
+(BGBl. Nr. 261/1967, Art. I Z. 13)
+(2) Die §§ 76 bis 78 des AVG 1950 und die auf Grund dieser Bestimmungen erlassenen Verordnungen sind im Verfahren nach diesem Bundesgesetz nicht anzuwenden.
+(BGBl. Nr. 92/1959, Art. 6 lit. d)
+
+## Art. 6 § 72
+<!-- {"label":"Art. 6 § 72","id":"NOR12098240","since":"1977-12-22"} -->
+
+§ 72. (1) Gegen Bezieher von Leistungen der Arbeitslosenversicherung, die eine ihnen nach diesem Bundesgesetz obliegende Anzeige unterlassen oder unwahre Angaben machen, kann das Arbeitsamt, unbeschadet der Bestimmungen des § 71 Abs. 2, eine Geldstrafe bis zu 200 S verhängen. (BGBl. Nr. 261/1967, Art. I Z. 14)
+(2) Gemäß Abs. 1 verhängte Geldstrafen können auch durch Abzüge vom Arbeitslosengeld und von der Notstandshilfe eingebracht werden. (BGBl. Nr. 92/1959, Art. 6 lit. f)
+
+## Art. 7 § 74
+<!-- {"label":"Art. 7 § 74","id":"NOR12098242","since":"1977-12-22"} -->
+
+**ARTIKEL VII**
+**Übergangs- und Schlußbestimmungen**
+**Übergangsbestimmungen bei Erhöhung der Geringfügigkeitsgrenzen**
+§ 74. Personen, die am Tag vor dem Inkrafttreten des jeweiligen Bundesgesetzes, mit dem die Beträge im § 5 Abs. 2 lit. a bis c des Allgemeinen Sozialversicherungsgesetzes (Geringfügigkeitsgrenzen) erhöht werden, nach den in diesem Zeitpunkt geltenden Vorschriften in der Arbeitslosenversicherung pflichtversichert waren, nach dem jeweiligen Bundesgesetz, mit dem die Geringfügigkeitsgrenzen erhöht werden, aber nicht mehr pflichtversichert wären, bleiben pflichtversichert, solange sie auf Grund der Beschäftigung, welche die Pflichtversicherung nach den bisherigen Vorschriften begründet hat, in der Krankenversicherung pflichtversichert bleiben.
+(BGBl. Nr. 289/1976, Art. I Z. 31)
+
+## Art. 7 § 75
+<!-- {"label":"Art. 7 § 75","id":"NOR12098243","since":"1977-12-22"} -->
+
+§ 75. Sofern die im § 74 genannten Personen Hausbesorger im Sinne des Hausbesorgergesetzes, BGBl. Nr. 16/1970, sind, können sie bis zum 30. Juni des Jahres, in dem die Geringfügigkeitsgrenzen erhöht werden, bei dem für die Einhebung der Beiträge in Betracht kommenden Krankenversicherungsträger den Antrag stellen, aus der Arbeitslosenversicherung ausgeschieden zu werden. Einem solchen Antrag hat der Versicherungsträger mit Wirkung von dem auf den Antrag folgenden Monatsersten stattzugeben.
+(BGBl. Nr. 289/1976, Art. I Z. 32)
+
+## Art. 7 § 77
+<!-- {"label":"Art. 7 § 77","id":"NOR12098246","since":"1977-12-22"} -->
+
+**Aufhebung von Vorschriften**
+§ 77. (1) Mit dem Inkrafttreten dieses Bundesgesetzes treten außer Kraft:
+- 1. das Bundesgesetz vom 15. Mai 1946, BGBl. Nr. 97, über vorläufige Maßnahmen auf dem Gebiete der Arbeitslosenfürsorge (Arbeitslosenfürsorgegesetz) sowie alle reichsrechtlichen Vorschriften, soweit sie sich auf Materien erstrecken, die in diesem Bundesgesetz geregelt sind;
+- 2. das Bundesgesetz vom 15. Oktober 1948, BGBl. Nr. 221, betreffend die Herabsetzung der Arbeitslosenversicherungsbeiträge und Verwendung eines Teiles des Arbeitslosenversicherungsbeitrages der Arbeiter zugunsten der Invalidenversicherung.
+(2) Die gemäß Abs. 1 Z. 1 außer Kraft getretenen reichsrechtlichen Vorschriften werden durch Kundmachung des Bundesministers für soziale Verwaltung verlautbart.
