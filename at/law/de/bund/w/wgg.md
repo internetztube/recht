@@ -244,6 +244,12 @@ language_status: "official"
 (2) Die gerichtlichen Eingaben und die Eintragungen zum Erwerb des Eigentumsrechtes an einer Liegenschaft (Liegenschaftsanteil) durch eine als gemeinnützig anerkannte Bauvereinigung sind von den Gerichtsgebühren befreit.
 (3) Die gerichtlichen Eingaben und die Eintragungen zum Erwerb des Eigentumsrechtes an einer Liegenschaft (Liegenschaftsanteil), die österreichische Staatsbürger oder diesen gemäß § 19 Abs. 3 Wohnbauförderungsgesetz 1984 Gleichgestellte von einer als gemeinnützig anerkannten Bauvereinigung als Ersterwerber zur Befriedigung ihres dringenden Wohnbedürfnisses oder des dringenden Wohnbedürfnisses von ihnen nahestehenden Personen im Sinne des § 2 Z 9 Wohnbauförderungsgesetz 1984 erworben haben, sind von den Gerichtsgebühren befreit.
 
+## Art. 1 § 31
+<!-- {"label":"Art. 1 § 31","id":"NOR12148601","since":"1991-01-01","amended_by":"BGBl. Nr. 10/1991"} -->
+
+**Antrag auf Anerkennung**
+§ 31. Der Antrag auf Anerkennung einer Bauvereinigung als gemeinnützig ist beim Amt der Landesregierung einzubringen. Dem Antrag sind die zur Beurteilung des Antrages erforderlichen Unterlagen, wie insbesondere der Auszug aus dem Firmenbuch, die beglaubigte Abschrift des Genossenschaftsvertrages (Gesellschaftsvertrag, Satzung) sowie die zur Beurteilung der wirtschaftlichen Verhältnisse erforderlichen Unterlagen anzuschließen.
+
 ## Art. 1 § 32
 <!-- {"label":"Art. 1 § 32","id":"NOR12148602","since":"1979-03-31"} -->
 
@@ -277,6 +283,14 @@ language_status: "official"
 - 4. die Bauvereinigung den ihr gemäß § 27 obliegenden Verpflichtungen nicht nachkommt.
 (3) Die Landesregierung kann von der Entziehung der Anerkennung der Gemeinnützigkeit absehen, wenn die Mitglieder des Vorstandes oder des Aufsichtsrates oder die Geschäftsführer, welche den Entziehungsgrund vorsätzlich oder grob fahrlässig herbeigeführt haben, nach Aufforderung durch die Landesregierung binnen angemessener Frist ihrer Funktion enthoben worden sind.
 (4) Die Landesregierung hat den Spruch des Bescheides, mit dem die Anerkennung entzogen wurde, auf Kosten der Bauvereinigung im Amtsblatt zu veröffentlichen.
+
+## Art. 1 § 37
+<!-- {"label":"Art. 1 § 37","id":"NOR12148608","since":"1991-01-01","amended_by":"BGBl. Nr. 10/1991"} -->
+
+**Firma und Register**
+§ 37. (1) Eine Bauvereinigung, die nicht auf Grund der Bestimmungen dieses Bundesgesetzes als gemeinnützig anerkannt ist, darf sich öffentlich oder im Geschäftsverkehr nicht als gemeinnützige Bauvereinigung bezeichnen. Ihre Firma darf nicht die Bezeichnung „gemeinnützig“ enthalten.
+(2) Die Gerichte haben den Landesregierungen die Eintragungen in das Firmenbuch mitzuteilen, die eine Änderung des Vorstandes, des Genossenschaftsvertrages, des Gesellschaftsvertrages oder der Satzung, die Auflösung oder die Löschung einer als gemeinnützig anerkannten Bauvereinigung betreffen.
+(3) Die Landesregierung hat den Gerichten, die das Firmenbuch führen, sowie der Finanzlandesdirektion und dem Revisionsverband die auf Grund dieses Bundesgesetzes ergangenen Entscheidungen betreffend die Anerkennung, der Finanzlandesdirektion und dem Revisionsverband überdies die Änderungen gemäß Abs. 2 mitzuteilen.
 
 ## Art. 1 § 38
 <!-- {"label":"Art. 1 § 38","id":"NOR12148609","since":"1979-03-31"} -->
