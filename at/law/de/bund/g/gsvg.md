@@ -4406,6 +4406,14 @@ Die Rechtskraft bereits ergangener Entscheidungen steht dem nicht entgegen. Pers
   - – 1. Jänner 1958 bis 31. Dezember 1958 58. Lebensjahr;
   - – 1. Jänner 1959 bis 31. Dezember 1959 59. Lebensjahr.
 
+## § 307
+<!-- {"label":"§ 307","id":"NOR40061377","since":"2004-12-31","amended_by":"BGBl. I Nr. 171/2004"} -->
+
+**Schlussbestimmungen zu Art. 2 des Bundesgesetzes BGBl. I Nr. 171/2004 (30. Novelle)**
+§ 307. Es treten in Kraft:
+- 1. mit 1. Jänner 2005 die §§ 87 samt Überschrift, 109 samt Überschrift, 218a und 220 Abs. 1a in der Fassung des Bundesgesetzes BGBl. I Nr. 171/2004;
+- 2. mit 1. Jänner 2008 § 85 Abs. 4a in der Fassung des Bundesgesetzes BGBl. I Nr. 171/2004.
+
 ## § 308
 <!-- {"label":"§ 308","id":"NOR40061371","since":"2004-12-31","amended_by":"BGBl. I Nr. 156/2004"} -->
 
