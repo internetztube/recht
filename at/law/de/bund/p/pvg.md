@@ -173,7 +173,7 @@ Akteneinsicht
 (3) Die Einsichtnahme in einen Personalakt und in automationsunterstützt aufgezeichnete Dienstnehmerdaten, die über die im Personalverzeichnis enthaltenen Daten hinausgehen, ist nur mit Zustimmung des betroffenen Bediensteten zulässig.
 
 ## § 11
-<!-- {"label":"§ 11","id":"NOR12108769","since":"1994-07-01","amended_by":"BGBl. Nr. 314/1994"} -->
+<!-- {"label":"§ 11","id":"NOR12109772","since":"1995-01-01","amended_by":"BGBl. Nr. 1105/1994"} -->
 
 Fachausschüsse
 § 11. (1) Am Sitz folgender Dienststellen sind Fachausschüsse einzurichten:
@@ -221,7 +221,7 @@ Fachausschüsse
 (2) Im Falle des Abs. 1 lit. a finden die Bestimmungen des § 10 sinngemäße Anwendung.
 
 ## § 13
-<!-- {"label":"§ 13","id":"NOR12108770","since":"1994-07-01","amended_by":"BGBl. Nr. 314/1994"} -->
+<!-- {"label":"§ 13","id":"NOR12109312","since":"1995-01-01","amended_by":"BGBl. Nr. 550/1994"} -->
 
 Zentralausschüsse
 § 13. (1) Am Sitz der Zentralstellen sind folgende Zentralausschüsse einzurichten:
@@ -232,7 +232,7 @@ Zentralausschüsse
   - d) die Bediensteten der Sicherheitsverwaltung,
 - 2. beim Bundesministerium für Justiz drei, und zwar je einer für
   - a) die Staatsanwälte,
-  - b) die Beamten der Allgemeinen Verwaltung und in handwerklicher Verwendung und die Vertragsbediensteten der Planstellenbereiche Justizbehörden in den Ländern und Zentralleitung,
+  - b) die Beamten des Allgemeinen Verwaltungsdienstes und die Vertragsbediensteten der Planstellenbereiche Justizbehörden in den Ländern und Zentralleitung,
   - c) die Bediensteten der Justizwache und die anderen Bediensteten des Planstellenbereiches Justizanstalten sowie für die Bediensteten des Planstellenbereiches Bewährungshilfe,
 - 3. beim Bundesministerium für Unterricht und Kunst drei, und zwar je einer für
   - a) die Bundeslehrer an allgemeinbildenden Schulen, Pädagogischen Akademien und Pädagogischen Instituten sowie die Bundeserzieher an Schülerheimen, die ausschließlich oder vorwiegend für Schüler dieser Schulen bestimmt sind,
@@ -254,7 +254,7 @@ Zentralausschüsse
 (5) Auf die Berufung der Mitglieder des Zentralausschusses sind die Bestimmungen des § 15 mit der Maßgabe sinngemäß anzuwenden, daß ein Bediensteter, der zu mehreren Dienststellenausschüssen wahlberechtigt ist, bei der Wahl des Zentralausschusses nur ein Stimmrecht besitzt; auf die Geschäftsführung des Zentralausschusses sind die Bestimmungen des § 22 sinngemäß anzuwenden.
 
 ## § 14
-<!-- {"label":"§ 14","id":"NOR12106107","since":"1991-09-01","amended_by":"BGBl. Nr. 179/1992"} -->
+<!-- {"label":"§ 14","id":"NOR12109313","since":"1995-01-01","amended_by":"BGBl. Nr. 550/1994"} -->
 
 § 14. (1) Aufgabe des Zentralausschusses ist es,
 - a) in Angelegenheiten im Sinne des § 9, die die Bediensteten des Ressorts betreffen, für die der Zentralausschuß errichtet ist, und die über den Wirkungsbereich der nachgeordneten Dienststellen- und Fachausschüsse hinausgehen, mitzuwirken;
@@ -262,8 +262,9 @@ Zentralausschüsse
 - c) in den in § 10 Abs. 7 genannten Fällen tätig zu werden;
 - d) den Zentralwahlausschuß zu bestellen (§ 18 Abs. 2);
 - e) den Leiter der Zentralstelle im Falle des § 27 Abs. 4 zu beraten und ihm zwischen dem sechsten und vierten Monat vor Ablauf einer befristeten Bestellungsdauer (§ 9 des Bundesministeriengesetzes 1986, BGBl. Nr. 76) eine Stellungnahme darüber abzugeben, ob eine Weiterbestellung erfolgen soll;
-- f) in den Fällen der §§ 27 und 28 mitzuwirken.
-(2) Im Falle des Abs. 1 lit. a finden die Bestimmungen des § 10 sinngemäße Anwendung.
+- f) in den Fällen der §§ 27 und 28 mitzuwirken;
+- g) bei der Erstellung von Vorschlägen für die Zuordnung von Arbeitsplätzen zu den Grundlaufbahnen und Funktionsgruppen der einzelnen Verwendungsgruppen jener Bediensteten des Ressorts, für die der Zentralausschuß errichtet ist, im Sinne des § 9 Abs. 1 mitzuwirken.
+(2) Im Falle des Abs. 1 lit. a und g ist § 10 anzuwenden.
 
 ## § 15
 <!-- {"label":"§ 15","id":"NOR12108835","since":"1994-01-01","amended_by":"BGBl. Nr. 389/1994"} -->
@@ -423,10 +424,10 @@ Rechte und Pflichten der Personalvertreter
 (5) Die Vorschriften des Abs. 4 finden auf die Mitglieder der Wahlausschüsse mit der Maßgabe sinngemäße Anwendung, daß dem Mitgliede des Zentralwahlausschusses, das beschuldigt ist, die ihm obliegende Verschwiegenheitspflicht verletzt zu haben, bei der Abstimmung dieses Ausschusses kein Stimmrecht zukommt.
 
 ## § 27
-<!-- {"label":"§ 27","id":"NOR12106033","since":"1992-06-27","amended_by":"BGBl. Nr. 314/1992"} -->
+<!-- {"label":"§ 27","id":"NOR12109314","since":"1995-01-01","amended_by":"BGBl. Nr. 550/1994"} -->
 
 § 27. (1) Ein Personalvertreter und ein Mitglied eines Wahlausschusses dürfen während der Dauer ihrer Funktion nur mit ihrem Willen zu einer anderen Dienststelle versetzt oder einer anderen Dienststelle zugeteilt werden. Gesetzliche Vorschriften über die Versetzung auf Grund eines Disziplinarverfahrens bleiben unberührt.
-(2) Ein Personalvertreter (Mitglied eines Wahlausschusses), der (das) in einem provisorischen öffentlich-rechtlichen oder in einem vertraglichen Dienstverhältnis steht oder zeitverpflichteter Soldat ist, darf ferner nur mit Zustimmung des Ausschusses, dem er (es) angehört, gekündigt oder entlassen werden, es sei denn, auf den Vertragsbediensteten trifft der Kündigungsgrund des § 32 Abs. 2 lit. i des Vertragsbedienstetengesetzes 1948 zu.
+(2) Ein Personalvertreter (Mitglied eines Wahlausschusses), der (das) in einem provisorischen öffentlich-rechtlichen oder in einem vertraglichen Dienstverhältnis steht oder Militärperson auf Zeit ist, darf ferner nur mit Zustimmung des Ausschusses, dem er (es) angehört, gekündigt oder entlassen werden, es sei denn, auf den Vertragsbediensteten trifft der Kündigungsgrund des § 32 Abs. 2 lit. i des Vertragsbedienstetengesetzes 1948 zu.
 (3) Die Abs. 1 und 2 sind
 - 1. für die Dauer der Vertretung eines Mitgliedes des Personalvertretungsorganes und
 - 2. bis zum Ablauf von drei Monaten nach Beendigung dieser Tätigkeit
@@ -443,10 +444,10 @@ auf den Vertreter sinngemäß anzuwenden, wenn die Vertretungstätigkeit mindest
 (3) Nach dem Ausscheiden aus der Funktion obliegt die Erteilung der Zustimmung dem ehemaligen Ausschuß und falls dieser nicht mehr besteht, dem Zentralausschuß.
 
 ## § 29
-<!-- {"label":"§ 29","id":"NOR12106111","since":"1992-01-01","amended_by":"BGBl. Nr. 179/1992"} -->
+<!-- {"label":"§ 29","id":"NOR12109315","since":"1995-01-01","amended_by":"BGBl. Nr. 550/1994"} -->
 
 Finanzielle Bestimmungen
-§ 29. (1) Den Organen der Personalvertretung sind erforderlichenfalls bei den Dienststellen entsprechende Räumlichkeiten samt Einrichtungen zur Verfügung zu stellen. Die Kosten der Instandhaltung dieser Räumlichkeiten und ihrer Einrichtung, die Kosten der Beheizung und Beleuchtung dieser Räumlichkeiten, die Kosten für die Kanzleierfordernisse einschließlich des Aufwandes für Telefon und Zustellung, deren die Organe der Personalvertretung zur ordnungsmäßigen Erfüllung ihrer Aufgaben bedürfen, trägt der Bund. Den Zentralausschüssen, zu denen mehr als 1000 Bedienstete wahlberechtigt sind, sind außerdem zur Bewältigung der anfallenden Kanzleiarbeiten ein Bediensteter und Zentralausschüssen, zu denen mehr als 20.000 Bedienstete wahlberechtigt sind, zwei Bedienstete der Verw.Gr. (Entl.Gr.) D (d) oder erforderlichenfalls C (c) zur Verfügung zu stellen.
+§ 29. (1) Den Organen der Personalvertretung sind erforderlichenfalls bei den Dienststellen entsprechende Räumlichkeiten samt Einrichtungen zur Verfügung zu stellen. Die Kosten der Instandhaltung dieser Räumlichkeiten und ihrer Einrichtung, die Kosten der Beheizung und Beleuchtung dieser Räumlichkeiten, die Kosten für die Kanzleierfordernisse einschließlich des Aufwandes für Telefon und Zustellung, deren die Organe der Personalvertretung zur ordnungsmäßigen Erfüllung ihrer Aufgaben bedürfen, trägt der Bund. Den Zentralausschüssen, zu denen mehr als 1 000 Bedienstete wahlberechtigt sind, sind außerdem zur Bewältigung der anfallenden Kanzleiarbeiten ein Bediensteter und Zentralausschüssen, zu denen mehr als 20 000 Bedienstete wahlberechtigt sind, zwei Bedienstete der Verwendungsgruppen A 5, A 4 oder D (oder der Entlohnungsgruppe d) oder erforderlichenfalls der Verwendungsgruppen A 3 oder C (oder der Entlohnungsgruppe c) zur Verfügung zu stellen.
 (2) Der Bund trägt die Kosten der Inlandsreisen
 - a) der vom Dienst freigestellten Personalvertreter sowie der nicht vom Dienst freigestellten Vorsitzenden der Fach- und Zentralausschüsse und der nicht vom Dienst freigestellten Vertreter der Vorsitzenden der Zentralausschüsse, soweit diese Reisen für die Erfüllung ihrer Personalvertretungsaufgaben unbedingt erforderlich sind;
 - b) der nicht vom Dienst freigestellten Personalvertreter, die zur Erfüllung ihrer Personalvertretungsaufgaben an ordnungsgemäß einberufenen Sitzungen der Dienststellen-, Fach- oder Zentralausschüsse teilnehmen;
@@ -522,7 +523,7 @@ Hochschulen künstlerischer Richtung
 (2) Wahlberechtigte Bedienstete bei österreichischen Dienststellen im Ausland dürfen ihre Stimme entweder auf dem Weg durch die Post nach § 20 Abs. 7 oder unter Benützung der Dienst- oder Kurierpost abgeben.
 
 ## § 37a
-<!-- {"label":"§ 37a","id":"NOR12105645","since":"1991-07-01","amended_by":"BGBl. Nr. 362/1991"} -->
+<!-- {"label":"§ 37a","id":"NOR12110044","since":"1995-01-01","amended_by":"BGBl. Nr. 43/1995"} -->
 
 § 37a. (1) Bedienstete mit österreichischer Staatsbürgerschaft, die am Tage der Ausschreibung der Wahl
 - 1. gemäß § 39a BDG 1979 oder gemäß § 6a des Vertragsbedienstetengesetzes 1948 zu einer im Rahmen der europäischen Integration oder der OECD bestehenden Einrichtung entsandt sind oder
