@@ -230,7 +230,7 @@ BESONDERE HILFELEISTUNGEN AN HINTERBLIEBENE
 **Auslobung**
 § 16. (1) Der zuständige Bundesminister hat den Bund durch Auslobung (§ 860 ABGB) zu verpflichten, nach diesem Bundesgesetz Hinterbliebenen nach entsendeten Personen eine besondere Hilfeleistung zu erbringen. Diese Auslobung ist durch Kundmachung im Bundesgesetzblatt II zu verlautbaren.
 (2) Zuständiger Bundesminister nach Abs. 1 ist der zur Durchführung einer Entsendung nach § 3 KSE-BVG zuständige Bundesminister.
-(3) Entsendete Personen im Sinne des 2. Teiles dieses Bundesgesetzes sind Personen, die zur Teilnahme an Maßnahmen gemäß § 1 lit. a bis d KSE-BVG in das Ausland entsendet sind.
+(3) Entsendete Personen im Sinne des 2. Teiles dieses Bundesgesetzes sind Personen, die zur Teilnahme an Maßnahmen gemäß § 1 Z 1 lit. a bis d KSE-BVG in das Ausland entsendet sind.
 (4) Hinterbliebene im Sinne dieses Bundesgesetzes sind Ehegatten und Kinder, für die die entsendete Person zu sorgen hatte, wenn ihnen durch deren Tod der Unterhalt entgangen ist.
 
 ## § 17
@@ -326,10 +326,10 @@ zu Tode kommt.
 **Bereitstellungsprämie**
 **Höhe der Prämie**
 § 27. (1) Personen in der Auslandseinsatzbereitschaft gebührt eine Bereitstellungsprämie in Höhe von vier Werteinheiten pro Kalendermonat.
-(2) Die Bereitstellungsprämie ist monatlich im Nachhinein auszuzahlen.
+(2) Die Bereitstellungsprämie ist monatlich auszuzahlen.
 (3) Die Pfändbarkeit richtet sich nach der Exekutionsordnung, RGBl. Nr. 79/1896.
-(4) (Anm.: Tritt mit 1. 1. 2005 in Kraft.)
-(5) Ist der Betrag der auszuzahlenden Geldleistung nicht durch 10 Cent teilbar, sind Restbeträge von weniger als 5 Cent zu vernachlässigen und Restbeträge von 5 Cent und mehr als volle 10 Cent auszuzahlen (“kaufmännische Rundung”).
+(4) Auszahlungsbeträge oder einzelne Bestandteile sind nötigenfalls auf ganze Cent kaufmännisch zu runden.
+(Anm.: Abs. 5 tritt mit Ablauf des 31. 12. 2004 außer Kraft)
 
 ## § 28
 <!-- {"label":"§ 28","id":"NOR40048832","since":"2005-01-01","amended_by":"BGBl. I Nr. 130/2003"} -->
