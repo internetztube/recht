@@ -196,13 +196,14 @@ und ihnen dadurch Heilungskosten erwachsen sind oder ihre Erwerbsfähigkeit gemi
 (2) Wurde die Handlung im Sinne des § 1 Abs. 2 vor dem Inkrafttreten des Bundesgesetzes BGBl. I Nr. 11/1999 gesetzt, gilt § 10 Abs. 1 für Ansuchen auf Kostenersatz nach § 4 Abs. 5 mit der Maßgabe, daß die Zweijahresfrist für das Ansuchen mit 1. Jänner 1999 beginnt.
 
 ## § 16
-<!-- {"label":"§ 16","id":"NOR12112671","since":"1997-12-30","amended_by":"BGBl. I Nr. 139/1997"} -->
+<!-- {"label":"§ 16","id":"NOR12116689","since":"1999-01-13","amended_by":"BGBl. I Nr. 11/1999"} -->
 
 **Inkrafttreten**
 § 16. Dieses Bundesgesetz tritt am 1. September 1972 in Kraft.
 (2) Dieses Bundesgesetz ist mit Ausnahme des § 1 Abs. 7 anzuwenden, wenn die Handlung im Sinne des § 1 Abs. 2 vor dem Inkrafttreten dieses Bundesgesetzes, aber nach dem 25. Oktober 1955 gesetzt worden ist.
 (3) § 1 Abs. 7 ist anzuwenden, wenn die Handlung im Sinne des § 1 Abs. 2 nach dem Inkrafttreten des Abkommens über den Europäischen Wirtschaftsraum *) gesetzt worden ist.
 (4) § 1 Abs. 6 Z 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 139/1997 tritt mit 1. September 1996 in Kraft, § 3 Abs. 2, die Überschrift zu § 10, § 10 Abs. 1 letzter Satz, § 10 Abs. 5 und § 15b samt Überschrift in der Fassung des Bundesgesetzes BGBl. I Nr. 139/1997 treten mit 1. Jänner 1998 in Kraft.
+(5) § 4 Abs. 5 und § 15b in der Fassung des Bundesgesetzes BGBl. I Nr. 11/1999 treten mit 1. Jänner 1999 in Kraft. § 4 Abs. 5 ist nach Maßgabe der Abs. 2 und 3 anzuwenden.
 _________________________
 *) Die Kundmachung des Abkommens und seines Inkrafttretens wird zu einem späteren Zeitpunkt erfolgen.
 
