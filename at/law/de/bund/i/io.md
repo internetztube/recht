@@ -2094,10 +2094,11 @@ nicht berührt.
 §218. Soweit in diesem Bundesgesetz auf Bestimmungen anderer Bundesgesetze verwiesen wird, sind diese in ihrer jeweils geltenden Fassung anzuwenden.
 
 ## § 219
-<!-- {"label":"§ 219","id":"NOR12037595","since":"1994-04-29","amended_by":"BGBl. Nr. 314/1994"} -->
+<!-- {"label":"§ 219","id":"NOR12038957","since":"1996-12-31","amended_by":"BGBl. Nr. 753/1996"} -->
 
 **Inkrafttreten**
-§219. Die §§72 Abs.3, 75 Abs.3 Z6 und 7, 76 und 104 Abs.1 in der Fassung des Bundesgesetzes BGBl. Nr.314/1994 treten mit 1.Juli 1994 in Kraft. Bis zum Inkrafttreten des §5 Z2 lit.d des Bundessozialämtergesetzes (Art.33 des Arbeitsmarktservice-Begleitgesetzes, BGBl. Nr.314/1994) obliegen die Aufgaben und Befugnisse der Bundesämter für Soziales und Behindertenwesen den regionalen Geschäftsstellen des Arbeitsmarktservice am Sitz des Konkursgerichtes.
+§219. (1) Die §§72 Abs.3, 75 Abs.3 Z6 und 7, 76 und 104 Abs.1 in der Fassung des Bundesgesetzes BGBl. Nr.314/1994 treten mit 1.Juli 1994 in Kraft. Bis zum Inkrafttreten des §5 Z2 lit.d des Bundessozialämtergesetzes (Art.33 des Arbeitsmarktservice-Begleitgesetzes, BGBl. Nr.314/1994) obliegen die Aufgaben und Befugnisse der Bundesämter für Soziales und Behindertenwesen den regionalen Geschäftsstellen des Arbeitsmarktservice am Sitz des Konkursgerichtes.
+(2) §20 Abs.4 in der Fassung des Bundesgesetzes BGBl. Nr.753/1996 tritt mit 1.Jänner 1997 in Kraft.
 
 ## Art. 4
 <!-- {"label":"Art. 4","id":"NOR12160292","since":"1993-12-31"} -->
