@@ -297,13 +297,13 @@ Des weiteren können auch solche Auflagen vorgeschrieben werden, die gewährleis
 sind von der Inanspruchnahme durch die Enteignung ausgenommen, sofern hiedurch ihre zweckmäßige Verwendung wesentlich beeinträchtigt würde.
 
 ## § 28
-<!-- {"label":"§ 28","id":"NOR12071009","since":"1976-01-01"} -->
+<!-- {"label":"§ 28","id":"NOR40048290","since":"2005-01-01","amended_by":"BGBl. I Nr. 112/2003"} -->
 
 **Durchführung von Enteignungen**
 § 28. Auf das Enteignungsverfahren und die behördliche Ermittlung der Entschädigung sind die Bestimmungen des Eisenbahnenteignungsgesetzes 1954, BGBl. Nr. 71, sinngemäß mit nachstehenden Abweichungen anzuwenden:
 - 1. Über den Inhalt, den Gegenstand und den Umfang entscheidet der Landeshauptmann des Bundeslandes, in dem die Sache liegt, deren Enteignung durchgeführt werden soll.
 - 2. Die Höhe der Entschädigung ist auf Grund der Schätzung wenigstens eines beeidigten Sachverständigen im Enteignungsbescheid oder in einem gesonderten Bescheid zu bestimmen; im letzteren Fall ist ohne weitere Erhebung im Enteignungsbescheid ein vorläufiger Sicherstellungsbetrag festzulegen.
-- 3. Jede der beiden Parteien kann binnen drei Monaten ab Erlassung des die Entschädigung bestimmenden Bescheides (Z. 2) die Feststellung des Entschädigungsbetrages bei jenem Bezirksgericht begehren, in dessen Sprengel sich der Gegenstand der Enteignung befindet. Der Bescheid des Landeshauptmannes tritt hinsichtlich des Anspruches über die Entschädigung mit Anrufung des Gerichtes außer Kraft. Der Antrag an das Gericht auf Feststellung der Entschädigung kann nur mit Zustimmung des Antraggegners zurückgezogen werden.
+- 3. Jede der beiden Parteien kann binnen drei Monaten ab Erlassung des die Entschädigung bestimmenden Bescheides (Z. 2) die Feststellung des Entschädigungsbetrages bei jenem Landesgericht begehren, in dessen Sprengel sich der Gegenstand der Enteignung befindet. Der Bescheid des Landeshauptmannes tritt hinsichtlich des Anspruches über die Entschädigung mit Anrufung des Gerichtes außer Kraft. Der Antrag an das Gericht auf Feststellung der Entschädigung kann nur mit Zustimmung des Antraggegners zurückgezogen werden.
 - 4. Ein erlassener Enteignungsbescheid ist erst vollstreckbar, sobald der im Enteignungsbescheid oder einem gesonderten Bescheid bestimmte Entschädigungsbetrag oder der im Enteignungsbescheid festgelegte vorläufige Sicherstellungsbetrag (Z. 2) gerichtlich hinterlegt oder an den Enteigneten ausbezahlt ist.
 - 5. Auf Antrag des Enteigneten kann an die Stelle einer Geldentschädigung eine Entschädigung in Form einer gleichartigen und gleichwertigen Naturalleistung treten, wenn diese dem Enteignungswerber unter Abwägung des Einzelfalles wirtschaftlich zugemutet werden kann. Hierüber entscheidet der Landeshauptmann in einem gesonderten Bescheid gemäß Z. 2.
 - 6. Die Einleitung eines Enteignungsverfahrens, das sich auf verbücherte Liegenschaften oder verbücherte Rechte bezieht, ist vom Landeshauptmann dem zuständigen Grundbuchsgericht bekanntzugeben. Das Grundbuchsgericht hat die Einleitung des Enteignungsverfahrens anzumerken. Die Anmerkung hat zur Folge, daß der Enteignungsbescheid gegen jedermann rechtswirksam wird, zu dessen Gunsten im Range nach der Anmerkung ein bücherliches Recht eingetragen wird. Auf Grund eines rechtskräftigen Bescheides, mit dem das Enteignungsverfahren ganz oder hinsichtlich der in Anspruch genommenen Liegenschaft oder hinsichtlich des verbücherten Rechtes eingestellt wurde, ist die Anmerkung jedoch zu löschen. Der Landeshauptmann hat das Grundbuchsgericht von der Einstellung des Enteignungsverfahrens zu verständigen.
@@ -463,6 +463,14 @@ sind von der Inanspruchnahme durch die Enteignung ausgenommen, sofern hiedurch i
 _______________________
 *) Die Kundmachung des Abkommens und seines Inkrafttretens wird zu einem späteren Zeitpunkt erfolgen.
 
+## Art. 31
+<!-- {"label":"Art. 31","id":"NOR40048291","since":"2005-01-01"} -->
+
+**Artikel XXXI**
+**Justizverwaltungsmaßnahmen**
+**(Anm.: aus BGBl. I Nr. 112/2003, zu § 28, BGBl. Nr. 411/1975)**
+Mit Rücksicht auf dieses Bundesgesetz dürfen bereits von dem seiner Kundmachung folgenden Tag an Verordnungen erlassen sowie sonstige organisatorische und personelle Maßnahmen getroffen werden. Die Verordnungen dürfen frühestens mit dem 1. Jänner 2005 in Wirksamkeit gesetzt werden.
+
 ## Art. 32
 <!-- {"label":"Art. 32","id":"NOR12160916","since":"1998-01-01"} -->
 
@@ -472,6 +480,15 @@ _______________________
 (Anm.: Z 1 bis 4 betreffen andere Rechtsvorschriften)
 - 5. Die Art. I Z 4 (§ 970a ABGB), IV (Reichshaftpflichtgesetz), X (Bundesgesetz über die Haftung der Gastwirte und anderer Unternehmer), XIV (EKHG), XVI (Atomhaftpflichtgesetz) und XX (Rohrleitungsgesetz) sind auf Schadensereignisse anzuwenden, die sich nach dem 30. Juni 1998 ereignet haben.
 (Anm.: Z 6 bis 20 betreffen andere Rechtsvorschriften)
+
+## Art. 32 § 15
+<!-- {"label":"Art. 32 § 15","id":"NOR40055934","since":"2005-01-01"} -->
+
+**Artikel XXXII**
+**In-Kraft-Treten, Aufhebung von Gesetzen**
+**Übergangsbestimmungen**
+**(Anm.: aus BGBl. I Nr. 112/2003, zu § 28, BGBl. Nr. 411/1975)**
+§ 15. Soweit in Bundesgesetzen zur Entscheidung über die Entschädigung wegen einer Enteignung das Bezirksgericht berufen wird, tritt mit dem In-Kraft-Treten dieses Bundesgesetzes an dessen Stelle das mit der Ausübung der Gerichtsbarkeit in bürgerlichen Rechtssachen betraute Landesgericht, in dessen Sprengel der Gegenstand der Enteignung liegt. Diese Änderung ist nur auf Verfahren anzuwenden, bei denen der Antrag auf Enteignung nach dem 31. Dezember 2004 bei der Behörde einlangt. Verfahren, bei denen der Antrag auf Enteignung vor diesem Zeitpunkt eingelangt ist, sind nach den bis dahin geltenden Zuständigkeitsvorschriften zu Ende zu führen.
 
 ## Art. 96
 <!-- {"label":"Art. 96","id":"NOR40022141","since":"2002-01-01"} -->

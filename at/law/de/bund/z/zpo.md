@@ -32,7 +32,7 @@ Eine Person ist insoweit fähig, selbständig vor Gericht als Partei zu handeln 
 ## § 2a
 <!-- {"label":"§ 2a","id":"NOR40046898","since":"2005-01-01","amended_by":"BGBl. I Nr. 112/2003"} -->
 
-§ 2a. In Ehesachen (§ 49 Abs. 2 Z 2b JN) sind Personen, die sonst wegen ihrer Minderjährigkeit nur beschränkt geschäftsfähig sind, fähig, selbständig vor Gericht als Partei zu handeln. Der § 35 Abs. 1 zweiter Satz EheG bleibt unberührt.
+§ 2a. In Ehesachen (§ 49 Abs. 2 Z 2a JN) sind Personen, die sonst wegen ihrer Minderjährigkeit nur beschränkt geschäftsfähig sind, fähig, selbständig vor Gericht als Partei zu handeln. Der § 35 Abs. 1 zweiter Satz EheG bleibt unberührt.
 
 ## § 3
 <!-- {"label":"§ 3","id":"NOR12020133","since":"1898-01-01"} -->
@@ -231,7 +231,7 @@ Die Zustellung der in den §§. 18, 21 und 22 bezeichneten Schriftsätze wird vo
 ## § 29
 <!-- {"label":"§ 29","id":"NOR40046899","since":"2005-01-01","amended_by":"BGBl. I Nr. 112/2003"} -->
 
-§ 29. (1) Soweit eine Vertretung durch Rechtsanwälte nicht geboten ist, kann jede eigenberechtigte Person zum Bevollmächtigten bestellt werden, jedoch sind in Ehesachen (§ 49 Abs. 2 Z 2b JN) und in Sachen, deren Streitwert an Geld oder Geldeswert 4 000 Euro übersteigt, an Orten, an denen wenigstens zwei Rechtsanwälte ihren Sitz haben, nur Rechtsanwälte als Bevollmächtigte zuzulassen (relative Anwaltspflicht).
+§ 29. (1) Soweit eine Vertretung durch Rechtsanwälte nicht geboten ist, kann jede eigenberechtigte Person zum Bevollmächtigten bestellt werden, jedoch sind in Ehesachen (§ 49 Abs. 2 Z 2a JN) und in Sachen, deren Streitwert an Geld oder Geldeswert 4 000 Euro übersteigt, an Orten, an denen wenigstens zwei Rechtsanwälte ihren Sitz haben, nur Rechtsanwälte als Bevollmächtigte zuzulassen (relative Anwaltspflicht).
 (2) Der § 27 Abs. 3 gilt sinngemäß.
 (3) Personen, welche dem Richter als Winkelschreiber bekannt sind, dürfen weder zur Verhandlung, noch zu anderen Processhandlungen als Bevollmächtigte zugelassen werden. Gegen diese Verweigerung der Zulassung ist ein abgesondertes Rechtsmittel nicht statthaft.
 
@@ -772,8 +772,8 @@ Zustellung von Klagen
 ## § 115
 <!-- {"label":"§ 115","id":"NOR40046900","since":"2005-01-01","amended_by":"BGBl. I Nr. 112/2003"} -->
 
-Zustellung durch öffentliche Bekanntmachung.
-§ 115. Durch öffentliche Bekanntmachung (§ 25 des Zustellgesetzes) ist zuzustellen, wenn das Vorliegen der dafür erforderlichen Voraussetzungen glaubhaft gemacht wird.
+**Zustellung durch öffentliche Bekanntmachung.**
+§ 115. Durch öffentliche Bekanntmachung (§ 25 des Zustellgesetzes) ist zuzustellen, wenn das Vorliegen der dafür erforderlichen Voraussetzungen glaubhaft gemacht wird. Die öffentliche Bekanntmachung erfolgt durch Aufnahme einer Mitteilung in die Ediktsdatei, dass ein zuzustellendes Schriftstück bei Gericht liegt. Die Mitteilung hat auch eine kurze Angabe des Inhalts des zuzustellenden Schriftstücks, die Bezeichnung des Prozessgerichts und der Streitsache sowie die Möglichkeiten zur Abholung des Schriftstücks und einen Hinweis auf die Rechtsfolgen dieser Bekanntmachung zu enthalten. Mit der Aufnahme in die Ediktsdatei gilt die Zustellung als vollzogen.
 
 ## § 116
 <!-- {"label":"§ 116","id":"NOR12020249","since":"1898-01-01"} -->
@@ -785,17 +785,24 @@ Für Personen, an welche die Zustellung wegen Unbekanntheit des Aufenthaltes nur
 ## § 117
 <!-- {"label":"§ 117","id":"NOR40046901","since":"2005-01-01","amended_by":"BGBl. I Nr. 112/2003"} -->
 
-§. 117.
+**§. 117.**
 (1) Die Bestellung des Curators, dessen Name und Wohnort und eine kurze Angabe des Inhaltes des zuzustellenden Schriftstückes sind nebst der Bezeichnung des Processgerichtes und der Streitsache durch Edict bekannt zu machen. Das Edict hat die Bemerkung zu enthalten, dass die Person, für welche der Curator bestellt wurde, bis zu ihrem eigenen Auftreten oder der Namhaftmachung eines Bevollmächtigten auf ihre Gefahr und Kosten durch den Curator vertreten werde.
-(2) Das Edict ist an der Gerichtstafel des Processgerichtes anzuschlagen und in die zur Veröffentlichung der amtlichen Bekanntmachungen dieses Gerichtes bestimmte Zeitung einmal einzuschalten. Wenn dies im einzelnen Falle zweckmäßig erscheint und nicht mit einem im Vergleiche zum Streitgegenstande zu großen Kostenaufwand verbunden ist, kann auf Antrag oder von amtswegen angeordnet werden, dass das Edict auch in anderen Zeitungen oder dass es mehreremale eingeschaltet werde. Gegen diese Anordnung ist ein Rechtsmittel nicht zulässig. Im Verfahren vor Gerichtshöfen steht diese Anordnung dem Vorsitzenden des Senates zu, dem die Rechtssache zugewiesen ist. Anschlag und Einschaltung des Edictes sind von amtswegen zu bewirken.
-(3) (Anm.: Aufgehoben durch BGBl. Nr. 135/1983)
+(2) Der Inhalt des Edikts ist in die Ediktsdatei aufzunehmen. Wenn dies im einzelnen Fall zweckmäßig erscheint und nicht mit einem im Vergleich zum Streitgegenstand zu großen Kostenaufwand verbunden ist, kann auf Antrag oder von Amts wegen angeordnet werden, dass das Edikt auch in Zeitungen eingeschaltet wird. Gegen diese Anordnung ist ein Rechtsmittel nicht zulässig. Im Verfahren vor Gerichtshöfen steht diese Anordnung dem Vorsitzenden des Senates zu, dem die Rechtssache zugewiesen ist. Die Bekanntmachung des Edikts ist von Amts wegen zu bewirken.
+(Anm.: Abs. 3 aufgehoben durch BGBl. Nr. 135/1983)
 
 ## § 118
 <!-- {"label":"§ 118","id":"NOR40046902","since":"2005-01-01","amended_by":"BGBl. I Nr. 112/2003"} -->
 
-§. 118.
-(1) Die Zustellung gilt mit Vornahme des Anschlages und der ihr nachfolgenden Einhändigung des zuzustellenden Schriftstückes an den Curator als vollzogen.
+**§. 118.**
+(1) Die Zustellung gilt mit Aufnahme des Inhalts des Ediktes in die Ediktsdatei und der nachfolgenden Übergabe des zuzustellenden Schriftstücks an den Kurator als vollzogen.
 (2) Die Kosten der Bekanntmachung und der Curatorsbestellung sind unbeschadet eines Anspruches auf Ersatz von der Partei zu bestreiten, durch deren Processhandlung beides veranlasst wurde.
+
+## § 119
+<!-- {"label":"§ 119","id":"NOR40046903","since":"2005-01-01","amended_by":"BGBl. I Nr. 112/2003"} -->
+
+**Löschen der Daten in der Ediktsdatei**
+§ 119. (1) Das Edikt über die Bestellung eines Kurators ist zu löschen, sobald der Kurator rechtskräftig seines Amtes enthoben wurde oder die Kuratel sonst erloschen ist.
+(2) Die Mitteilung nach § 115 ist zu löschen, wenn seit ihrer Aufnahme ein Monat vergangen ist und das Gericht keine längere Bekanntmachungsdauer bestimmt hat.
 
 ## § 121
 <!-- {"label":"§ 121","id":"NOR12020254","since":"1983-03-01","amended_by":"BGBl. Nr. 201/1982"} -->
@@ -1308,10 +1315,10 @@ Der Senat kann anordnen, dass über mehrere in derselben Klage erhobene Ansprüc
 ## § 190
 <!-- {"label":"§ 190","id":"NOR40046904","since":"2005-01-01","amended_by":"BGBl. I Nr. 112/2003"} -->
 
-§. 190.
-(1) Wenn die Entscheidung eines Rechtsstreites ganz oder zum Theile von dem Bestehen oder Nichtbestehen eines Rechtsverhältnisses abhängt, welches Gegenstand eines anderen anhängigen Rechtsstreites ist, oder welches in einem anhängigen Verwaltungsverfahren festzustellen ist, so kann der Senat anordnen, dass das Verfahren auf so lange Zeit unterbrochen werde, bis in Ansehung dieses Rechtsverhältnisses eine rechtskräftige Entscheidung vorliegt.
+**§. 190.**
+(1) Wenn die Entscheidung eines Rechtsstreites ganz oder zum Theile von dem Bestehen oder Nichtbestehen eines Rechtsverhältnisses abhängt, welches Gegenstand eines anderen anhängigen gerichtlichen Verfahrens ist, oder welches in einem anhängigen Verwaltungsverfahren festzustellen ist, so kann der Senat anordnen, dass das Verfahren auf so lange Zeit unterbrochen werde, bis in Ansehung dieses Rechtsverhältnisses eine rechtskräftige Entscheidung vorliegt.
 (2) Eine solche Unterbrechung kann der Senat auf Antrag auch im Falle des Streites über die Zulässigkeit einer Nebenintervention, sowie dann anordnen, wenn beide Parteien wegen des von einem Dritten auf den Gegenstand des Rechtsstreites erhobenen Anspruches gemeinschaftlich beklagt werden (§. 16).
-(3) Nach rechtskräftiger Erledigung des bezüglichen Processes oder Verwaltungsverfahrens ist das Verfahren in der Hauptsache auf Antrag oder von amtswegen aufzunehmen.
+(3) Nach rechtskräftiger Erledigung des bezüglichen gerichtlichen Verfahrens oder Verwaltungsverfahrens ist das Verfahren in der Hauptsache auf Antrag oder von amtswegen aufzunehmen.
 
 ## § 191
 <!-- {"label":"§ 191","id":"NOR12020324","since":"1898-01-01"} -->
@@ -3881,7 +3888,7 @@ Insofern im Verfahren über eine Klage wegen Störung des Besitzstandes die wäh
 § 528. (1) Gegen den Beschluß des Rekursgerichts ist der Revisionsrekurs nur zulässig, wenn die Entscheidung von der Lösung einer Rechtsfrage des materiellen Rechts oder des Verfahrensrechts abhängt, der zur Wahrung der Rechtseinheit, Rechtssicherheit oder Rechtsentwicklung erhebliche Bedeutung zukommt, etwa weil das Rekursgericht von der Rechtsprechung des Obersten Gerichtshofs abweicht oder eine solche Rechtsprechung fehlt oder uneinheitlich ist.
 (2) Der Revisionsrekurs ist jedoch jedenfalls unzulässig,
 - 1. wenn der Entscheidungsgegenstand an Geld oder Geldeswert insgesamt 4 000 Euro nicht übersteigt, es sei denn, es handelt sich um Streitigkeiten nach § 502 Abs. 4 oder 5,
-- 1a. - vorbehaltlich des Abs. 2a - in Streitigkeiten, in denen der Entscheidungsgegenstand zwar 4 000 Euro, nicht aber insgesamt 20 000 Euro übersteigt (§ 502 Abs. 3), und in familienrechtlichen Streitigkeiten nach § 49 Abs. 2 Z 1a und 2 JN, in denen der Entscheidungsgegenstand insgesamt 20 000 Euro nicht übersteigt (§ 502 Abs. 4), wenn das Gericht zweiter Instanz ausgesprochen hat, daß der Revisionsrekurs nicht zulässig ist,
+- 1a. - vorbehaltlich des Abs. 2a - in Streitigkeiten, in denen der Entscheidungsgegenstand zwar 4 000 Euro, nicht aber insgesamt 20 000 Euro übersteigt (§ 502 Abs. 3), und in familienrechtlichen Streitigkeiten nach § 49 Abs. 2 Z 1 und 2 JN, in denen der Entscheidungsgegenstand insgesamt 20 000 Euro nicht übersteigt (§ 502 Abs. 4), wenn das Gericht zweiter Instanz ausgesprochen hat, daß der Revisionsrekurs nicht zulässig ist,
 - 2. wenn der angefochtene erstrichterliche Beschluß zur Gänze bestätigt worden ist, es sei denn, daß die Klage ohne Sachentscheidung aus formellen Gründen zurückgewiesen worden ist,
 - 3. über den Kostenpunkt,
 - 4. über die Verfahrenshilfe,
@@ -4512,6 +4519,14 @@ Mit Rücksicht auf dieses Bundesgesetz dürfen bereits von dem seiner Kundmachun
 Aufkündigungen, die am 1. Mai 1983 noch als Exekutionstitel wirksam sind, nicht anzuwenden.
 (6) Im übrigen ist dieses Bundesgesetz auf Verfahren anzuwenden, in denen die Klage beziehungsweise der Antrag auf Einleitung des Verfahrens nach dem 30. April 1983 bei Gerichte eingelangt ist.
 
+## Art. 31
+<!-- {"label":"Art. 31","id":"NOR40046911","since":"2005-01-01"} -->
+
+**Artikel XXXI**
+**Justizverwaltungsmaßnahmen**
+**(Anm.: aus BGBl. I Nr. 112/2003, zu den §§ 2a, 29, 115, 117, 118, 119, 190, 224, 502, und 528, RGBl. Nr. 113/1895)**
+Mit Rücksicht auf dieses Bundesgesetz dürfen bereits von dem seiner Kundmachung folgenden Tag an Verordnungen erlassen sowie sonstige organisatorische und personelle Maßnahmen getroffen werden. Die Verordnungen dürfen frühestens mit dem 1. Jänner 2005 in Wirksamkeit gesetzt werden.
+
 ## Art. 32
 <!-- {"label":"Art. 32","id":"NOR12160347","since":"1998-01-01"} -->
 
@@ -4530,6 +4545,14 @@ Aufkündigungen, die am 1. Mai 1983 noch als Exekutionstitel wirksam sind, nicht
 - 14. Die Art. II Z 1 bis 3 (§§ 13, 14, 14a, 14b und 16 AußStrG), VI Z 9 lit. b und c (§ 49 Abs. 2 Z 1 und 1a JN), VII Z 34 und 36 bis 42 (§§ 500, 502, 505 bis 508a ZPO), 43 lit. b (§ 510 Abs. 3 dritter Satz ZPO) und 46 bis 48 (§§ 521a, 527 und 528 ZPO), VIII Z 5 (§ 371 EO), XII Z 1 bis 4 (§§ 125 bis 127 und 129 GBG 1955), XXI (§ 26 WEG 1975), XXII (§ 22 WGG), XXIV Z 2 (§ 37 MRG), XXVI Z 4 lit. a (§ 44 Abs. 1 ASGG soweit sich dieser auf den § 508 ZPO bezieht), 5 bis 7 (§§ 45, 46 und 47 ASGG), XXVII Z 1 (§ 15 Abs. 3 UVG 1985) und XXIX (§ 25 HeizKG) sind anzuwenden, wenn das Datum der Entscheidung der zweiten Instanz nach dem 31. Dezember 1997 liegt.
 - 15. Die Art. VII Z 43 lit. a (§ 510 Abs. 3 zweiter Satz ZPO) und XXVI Z 8 (§ 48 ASGG) sind anzuwenden, wenn das Datum der Entscheidung des Obersten Gerichtshofs nach dem 31. Dezember 1997 liegt.
 (Anm.: Z 16 bis 20 ÜR zu einem anderen Artikel der Sammelnovelle BGBl. I Nr. 140/1997)
+
+## Art. 32 § 4
+<!-- {"label":"Art. 32 § 4","id":"NOR40047094","since":"2005-01-01"} -->
+
+**(Anm.: aus BGBl. I Nr. 112/2003, zu den §§ 2a, 29, 115, 117, 118, 119, 224, 502 und 528, RGBl. Nr. 113/1895)**
+§ 4. (1) §§ 2a, 29 und 224 ZPO in der Fassung dieses Bundesgesetzes sind anzuwenden, wenn der verfahrenseinleitende Antrag nach dem 31. Dezember 2004 eingebracht wurde.
+(2) Die §§ 115, 117, 118 und 119 ZPO in der Fassung dieses Bundesgesetzes sind anzuwenden, wenn das Datum der bekannt zu machenden Entscheidung nach dem 31. Dezember 2004 liegt.
+(3) §§ 502 und 528 ZPO in der Fassung dieses Bundesgesetzes sind auf Verfahren anzuwenden, auf die § 49 JN in der Fassung dieses Bundesgesetzes anzuwenden ist.
 
 ## Art. 33
 <!-- {"label":"Art. 33","id":"NOR40007726","since":"2000-05-20"} -->

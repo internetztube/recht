@@ -1928,10 +1928,10 @@ Die Verschmelzungsprüfer haben ihren Prüfungsbericht den Vorständen und den M
 § 225d. Die Aktionäre können auf ihren Ausgleichsanspruch verzichten. Ein solcher Verzicht ist nur wirksam, wenn er schriftlich oder zur Niederschrift in der Hauptversammlung erklärt worden ist; er wirkt auch gegen Erwerber dieser Aktien.
 
 ## § 225e
-<!-- {"label":"§ 225e","id":"NOR12038736","since":"1996-07-01","amended_by":"BGBl. Nr. 304/1996"} -->
+<!-- {"label":"§ 225e","id":"NOR40047052","since":"2005-01-01","amended_by":"BGBl. I Nr. 112/2003"} -->
 
 **Verfahren**
-§ 225e. (1) Das Gericht entscheidet nach den Bestimmungen des Gesetzes über das Verfahren außer Streitsachen, soweit nichts anderes bestimmt ist.
+§ 225e. (1) Soweit nichts anderes bestimmt ist, entscheidet das Gericht nach den allgemeinen Bestimmungen des Außerstreitgesetzes, ausgenommen dessen §§ 72 bis 77 über das Abänderungsverfahren.
 (2) Ein Antrag gemäß § 225c Abs. 2 kann binnen eines Monats gestellt werden; die Frist beginnt mit dem Tag zu laufen, an dem die Eintragung der Verschmelzung gemäß § 10 HGB als bekanntgemacht gilt. Das Gericht hat den Antrag in den Bekanntmachungsblättern der beteiligten Gesellschaften bekanntzumachen. Aktionäre, die die Voraussetzungen gemäß § 225c Abs. 3 Z 1 erfüllen, können binnen eines weiteren Monats nach dieser Bekanntmachung eigene Anträge gemäß § 225c Abs. 2 stellen; nach Ablauf dieser Frist sind Anträge weiterer Aktionäre unzulässig; darauf ist in der Bekanntmachung hinzuweisen.
 (3) Anträge gemäß § 225c Abs. 2 sind gegen die übernehmende Gesellschaft zu richten. Diese kann ihrerseits im gerichtlichen Verfahren erster Instanz den Antrag stellen, sie zu ermächtigen, an Stelle von baren Zuzahlungen zusätzliche Aktien zu leisten.
 (4) Gegen eine Entscheidung über einen Antrag gemäß § 225c Abs. 2 steht nur der übernehmenden Gesellschaft, jedem Antragsteller und jedem gemeinsamen Vertreter (§ 225f) der Rekurs zu. Das Rechtsmittel der Vorstellung ist ausgeschlossen. Die Rekursfrist beträgt vier Wochen. Erhobene Rekurse sind den anderen Parteien zuzustellen; sie können binnen vier Wochen nach der Zustellung des Rekurses eine Rekursbeantwortung einbringen.
@@ -2519,6 +2519,14 @@ Mit diesem Bundesgesetz wird die Richtlinie 2000/35/EG zur Bekämpfung von Zahlu
 (Anm.: Abs. 14 ÜR zum Gerichtsgebührengesetz, BGBl. Nr. 501/1984)
 (Anm.: Abs. 15 ÜR zum HGB, RGBl. S 219/1897)
 (Anm.: Abs. 16 ÜR zum FBG, BGBl. Nr. 10/1991)
+
+## Art. 31
+<!-- {"label":"Art. 31","id":"NOR40047053","since":"2005-01-01"} -->
+
+**Artikel XXXI**
+**Justizverwaltungsmaßnahmen**
+**(Anm.: aus BGBl. I Nr. 112/2003, zu § 225e, BGBl. Nr. 98/1965)**
+Mit Rücksicht auf dieses Bundesgesetz dürfen bereits von dem seiner Kundmachung folgenden Tag an Verordnungen erlassen sowie sonstige organisatorische und personelle Maßnahmen getroffen werden. Die Verordnungen dürfen frühestens mit dem 1. Jänner 2005 in Wirksamkeit gesetzt werden.
 
 ## Art. 96
 <!-- {"label":"Art. 96","id":"NOR40021383","since":"2002-01-01"} -->

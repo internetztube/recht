@@ -13,7 +13,7 @@ language_status: "official"
 # Exekutionsordnung
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR12037736","since":"1995-01-01","amended_by":"BGBl. Nr. 624/1994"} -->
+<!-- {"label":"§ 1","id":"NOR40046912","since":"2005-01-01","amended_by":"BGBl. I Nr. 112/2003"} -->
 
 Erster Theil.
 Execution.
@@ -29,7 +29,7 @@ Executionstitel im Sinne des gegenwärtigen Gesetzes sind die nachfolgenden im G
 - 3. die im Mahnverfahren erlassenen Zahlungsbefehle, welche einem Einspruch nicht mehr unterliegen;
 - 4. gerichtliche Aufkündigungen eines Bestandvertrages über Grundstücke, Gebäude und andere unbewegliche oder gesetzlich für unbeweglich erklärte Sachen, über Schiffmühlen und auf Schiffen errichtete Bauwerke, wenn gegen die Aufkündigung nicht rechtzeitig Einwendungen erhoben worden sind, sowie unter der gleichen Voraussetzung die gerichtlichen Aufträge zur Übergabe oder Übernahme des Bestandgegenstandes;
 - 5. Vergleiche, welche über privatrechtliche Ansprüche vor Civil- oder Strafgerichten abgeschlossen wurden;
-- 6. in nichtstreitigen Rechtsangelegenheiten ergangene Verfügungen der Civilgerichte, soweit sie nach den dafür geltenden Vorschriften in Vollzug gesetzt werden können (§. 12 des kais. Patentes vom 9. August 1854, R. G. Bl. Nr. 208);
+- 6. in Verfahren außer Streitsachen ergangene Beschlüsse, soweit sie nach den dafür geltenden Vorschriften vollstreckbar sind;
 - 7. die im Konkurs- oder Ausgleichsverfahren ergangenen rechtskräftigen gerichtlichen Beschlüsse und die amtlichen Eintragungen in das im Konkurs- oder Ausgleichsverfahren angelegte Anmeldungsverzeichnis, soweit sie nach § 61 der Konkursordnung oder § 54 der Ausgleichsordnung vollstreckbar sind;
 - 8. rechtskräftige Erkenntnisse der Strafgerichte, welche über die Kosten des Strafverfahrens oder über die privatrechtlichen Ansprüche ergehen oder eine bestellte Sicherheit für verfallen erklären;
 - 9. rechtskräftige Beschlüsse und Entscheidungen der Civil- und Strafgerichte, wodurch gegen Parteien oder deren Vertreter Geldstrafen oder Geldbußen verhängt werden;
@@ -3872,6 +3872,12 @@ Selbst ohne solche Bescheinigung ist die Vornahme von Executionshandlungen zur S
 (1) Sowohl vor Einleitung eines Rechtsstreites als während desselben und während des Executionsverfahrens kann das Gericht zur Sicherung des Rechtes einer Partei auf Antrag einstweilige Verfügungen treffen.
 (2) Die Zulässigkeit einstweiliger Verfügungen wird dadurch nicht ausgeschlossen, dass der Anspruch der antragstellenden Partei (gefährdete Partei) ein betagter oder bedingter ist.
 
+## § 378a
+<!-- {"label":"§ 378a","id":"NOR40046913","since":"2005-01-01","amended_by":"BGBl. I Nr. 112/2003"} -->
+
+**Einstweilige Verfügungen in Verfahren außer Streitsachen**
+§ 378a. In Verfahren außer Streitsachen, die von Amts wegen eingeleitet werden können, kann das Gericht einstweilige Verfügungen auch von Amts wegen erlassen, einschränken oder aufheben.
+
 ## § 379
 <!-- {"label":"§ 379","id":"NOR40009625","since":"2000-10-01","amended_by":"BGBl. I Nr. 59/2000"} -->
 
@@ -4058,10 +4064,10 @@ Anordnung.
 (2) Unter mehreren im einzelnen Falle gleich anwendbaren Verfügungen ist diejenige zu bewilligen, die zur Hintanhaltung der nach den besonderen Verhältnissen zu besorgenden Gefährdung am geeignetsten ist, bei gleicher Eignung aber die den Gegner der gefährdeten Partei am wenigsten beschwerende Verfügung.
 
 ## § 393
-<!-- {"label":"§ 393","id":"NOR12039000","since":"1997-05-01","amended_by":"BGBl. Nr. 759/1996"} -->
+<!-- {"label":"§ 393","id":"NOR40046915","since":"2005-01-01","amended_by":"BGBl. I Nr. 112/2003"} -->
 
 §. 393.
-(1) Einstweilige Verfügungen werden stets auf Kosten der antragstellenden Partei getroffen, unbeschadet eines ihr zustehenden Anspruches auf Ersatz dieser Kosten. Dies gilt insbesondere auch von den Kosten des Erlages, der Verwahrung oder Verwaltung mit Verbot belegter Sachen (§. 385).
+(1) Einstweilige Verfügungen werden stets auf Kosten der antragstellenden Partei getroffen, unbeschadet eines ihr zustehenden Anspruches auf Ersatz dieser Kosten. Dies gilt insbesondere auch von den Kosten des Erlages, der Verwahrung oder Verwaltung mit Verbot belegter Sachen (§. 385). Ein allfälliger Kostenersatzanspruch des Gegners der gefährdeten Partei richtet sich nach den Kostenersatzbestimmungen des Verfahrens in der Hauptsache.
 (2) Im Verfahren über einstweilige Verfügungen nach § 382b richtet sich die Kostenersatzpflicht nach den Bestimmungen der ZPO.
 (3) Bei Bewilligung einer einstweiligen Verfügung kann, auch außer dem Falle der Anordnung einer Haft, der antragstellenden Partei aufgetragen werden, den zur Vollziehung der erlassenen Verfügung erforderlichen Geldbetrag im vorhinein in der Gerichtskanzlei zu erlegen. Vor Nachweis dieses Erlages darf mit der Vollziehung der Verfügung nicht begonnen werden.
 
@@ -4146,16 +4152,17 @@ Eine zur Deckung der Kosten oder der Schadenersatzansprüche von der gefährdete
 (2) In besonders dringenden Fällen kann eine solche Anordnung ohne vorgängige Vernehmung des Gegners erlassen werden. Dies gilt insbesondere für die Handlungen, die zur Erhaltung oder Ausübung der Rechte aus den im §. 296 bezeichneten Papieren erforderlich sind.
 
 ## § 402
-<!-- {"label":"§ 402","id":"NOR12021357","since":"1993-01-01","amended_by":"BGBl. Nr. 756/1992"} -->
+<!-- {"label":"§ 402","id":"NOR40046916","since":"2005-01-01","amended_by":"BGBl. I Nr. 112/2003"} -->
 
-§. 402.
+**§. 402.**
 (1) Hat das Verfahren einen Rekurs gegen einen Beschluß über einen Antrag auf Erlassung einer einstweiligen Verfügung, über einen Widerspruch nach § 397 oder über einen Antrag auf Einschränkung oder Aufhebung einer einstweiligen Verfügung zum Gegenstand, so ist § 521a ZPO sinngemäß anzuwenden. Ein Revisionsrekurs ist nicht deshalb unzulässig, weil das Gericht zweiter Instanz den angefochtenen Beschluß zur Gänze bestätigt hat.
 (2) Abs. 1 gilt nicht für einen Rekurs der gefährdeten Partei gegen die Abweisung eines Antrags auf Erlassung einer einstweiligen Verfügung, wenn der Gegner der gefährdeten Partei zu dem Antrag noch nicht einvernommen worden ist.
 (3) Die Frist für den Rekurs und dessen Beantwortung beträgt vierzehn Tage.
+(3a) Bei einstweiligen Verfügungen zur Sicherung eines im Verfahren außer Streitsachen geltend zu machenden Anspruchs richtet sich die Vertretungspflicht für das Rechtsmittelverfahren nach den Bestimmungen des Außerstreitgesetzes.
 (4) Im übrigen sind die Bestimmungen über das Exekutionsverfahren sinngemäß anzuwenden, sofern nicht in diesem Teil etwas anderes bestimmt ist.
 
 ## § 403
-<!-- {"label":"§ 403","id":"NOR40041602","since":"2004-01-01","amended_by":"BGBl. I Nr. 31/2003"} -->
+<!-- {"label":"§ 403","id":"NOR40058041","since":"2005-01-01","amended_by":"BGBl. I Nr. 128/2004"} -->
 
 Dritter Teil
 In-Kraft-Treten, Schluss- und Übergangsbestimmungen
@@ -4164,12 +4171,12 @@ Inkrafttreten
 (2) § 382c Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 146/1999 tritt mit 1. Jänner 2000 in Kraft.
 
 ## § 404
-<!-- {"label":"§ 404","id":"NOR12160369","since":"1998-01-15","amended_by":"BGBl. I Nr. 30/1998"} -->
+<!-- {"label":"§ 404","id":"NOR40058042","since":"2005-01-01","amended_by":"BGBl. I Nr. 128/2004"} -->
 
 § 404. § 290a Abs. 1 Z 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 30/1998 tritt mit 1. Jänner 1998 in Kraft.
 
 ## § 405
-<!-- {"label":"§ 405","id":"NOR40041603","since":"2004-01-01","amended_by":"BGBl. I Nr. 31/2003"} -->
+<!-- {"label":"§ 405","id":"NOR40058043","since":"2005-01-01","amended_by":"BGBl. I Nr. 128/2004"} -->
 
 In-Kraft-Treten und Übergangsbestimmungen zur EO-Novelle 2003
 § 405. (1) Die EO-Novelle 2003 tritt, soweit im Folgenden nichts anderes bestimmt ist, mit 1. Jänner 2004 in Kraft. Sie ist auf Exekutionsverfahren anzuwenden, in denen der Exekutionsantrag oder der Antrag auf neuerlichen Vollzug nach dem 31. Dezember 2003 bei Gericht eingebracht wird.
@@ -4260,7 +4267,7 @@ In-Kraft-Treten und Übergangsbestimmungen zur EO-Novelle 2003
 (Anm.: Abs. 8 betrifft eine andere Rechtsvorschrift)
 
 ## Art. 10 § 2
-<!-- {"label":"Art. 10 § 2","id":"NOR12160303","since":"1995-01-01"} -->
+<!-- {"label":"Art. 10 § 2","id":"NOR40048047","since":"2005-01-01"} -->
 
 **(Anm.: Zu den §§ 1, 35, 36 und 299, RGBl. Nr. 79/1896)**
 § 2. Es sind anzuwenden
@@ -4284,6 +4291,14 @@ In-Kraft-Treten und Übergangsbestimmungen zur EO-Novelle 2003
 (5) Art. V Z 1 lit. c, 2 und 3 sind auf außergerichtliche Aufkündigungen, die am 1. Mai 1983 noch als Exekutionstitel wirksam sind, nicht anzuwenden.
 (Anm.: Abs. 6 ÜR zu einer Rechtsvorschrift der Sammelnovelle BGBl. Nr. 135/1983)
 
+## Art. 31
+<!-- {"label":"Art. 31","id":"NOR40046917","since":"2005-01-01"} -->
+
+**Artikel XXXI**
+**Justizverwaltungsmaßnahmen**
+**(Anm.: aus BGBl. I Nr. 112/2003, zu den §§ 1, 378a, 393 und 402, RGBl. Nr. 79/1896)**
+Mit Rücksicht auf dieses Bundesgesetz dürfen bereits von dem seiner Kundmachung folgenden Tag an Verordnungen erlassen sowie sonstige organisatorische und personelle Maßnahmen getroffen werden. Die Verordnungen dürfen frühestens mit dem 1. Jänner 2005 in Wirksamkeit gesetzt werden.
+
 ## Art. 32
 <!-- {"label":"Art. 32","id":"NOR12160348","since":"1998-01-01"} -->
 
@@ -4299,6 +4314,12 @@ In-Kraft-Treten und Übergangsbestimmungen zur EO-Novelle 2003
 (Anm.: Z 15 und 16 ÜR zu anderen Artikeln der Sammelnovelle BGBl. I Nr. 140/1997)
 - 17. Die Art. VIII Z 4 (§ 74 EO) und XVII Z 1, 2 lit. a und 3 (§§ 11, 23 Abs. 3, und TP 3 RATG) sind auf Vertretungsleistungen anzuwenden, die nach dem 31. Dezember 1997 erbracht worden sind.
 (Anm.: Z 18 bis 20 ÜR zu anderen Artikeln der Sammelnovelle BGBl. I Nr. 140/1997)
+
+## Art. 32 § 5
+<!-- {"label":"Art. 32 § 5","id":"NOR40047095","since":"2005-01-01"} -->
+
+**(Anm.: Zu den §§ 393 und 402, RGBl. Nr. 79/1896)**
+§ 5. §§ 393 und 402 EO in der Fassung dieses Bundesgesetzes sind anzuwenden, wenn der Antrag auf Erlassung einer einstweiligen Verfügung nach dem 31. Dezember 2004 eingebracht wurde; wurde die einstweilige Verfügung von Amts wegen erlassen, wenn das Datum der Entscheidung nach dem 31. Dezember 2004 liegt.
 
 ## Art. 34
 <!-- {"label":"Art. 34","id":"NOR40041681","since":"2004-01-01","amended_by":"BGBl. I Nr. 31/2003"} -->

@@ -59,7 +59,7 @@ Gegen die in erster Instanz von den Landesgerichten, sowie von den Handelsgerich
 (2) Soweit die Senate der selbständigen Handelsgerichte und die Senate der Landesgerichte in Handelssachen (Handelssenate) über bürgerliche Rechtsstreitigkeiten in erster Instanz und über Berufungen gegen die in Ausübung der Gerichtsbarkeit in Handelssachen gefällten Urteile der Bezirksgerichte nach den Vorschriften der §§ 480 bis 500 ZPO in zweiter Instanz entscheiden, wird die Stelle eines Mitglieds durch einen fachmännischen Laienrichter aus dem Handelsstand versehen. In allen anderen Fällen sind die Senate der Landes- und Handelsgerichte mit Richtern besetzt.
 
 ## § 7a
-<!-- {"label":"§ 7a","id":"NOR40021749","since":"2002-01-01","amended_by":"BGBl. I Nr. 98/2001"} -->
+<!-- {"label":"§ 7a","id":"NOR40057865","since":"2005-01-01","amended_by":"BGBl. I Nr. 128/2004"} -->
 
 § 7a. (1) In Rechtsstreitigkeiten über vermögensrechtliche Ansprüche, die vor die Gerichtshöfe erster Instanz gehören, entscheidet ein Mitglied des Gerichtes als Einzelrichter nach den Vorschriften für das Verfahren vor den Gerichtshöfen erster Instanz.
 (2) Übersteigt jedoch der Wert des Streitgegenstandes an Geld oder Geldeswert (§§ 54 bis 60) den Betrag von 50 000 Euro, so entscheidet der Senat, wenn dies eine der Parteien beantragt; diesen Antrag hat der Kläger in der Klage, der Beklagte in der Klagebeantwortung zu stellen; wird der Streitwert erst nachträglich über diesen Betrag erweitert, so kann der Antrag nicht mehr gestellt werden. Wird nachträglich der Streitwert vor dem Schluß der mündlichen Streitverhandlung auf oder unter diesen Betrag eingeschränkt oder der Antrag auf Senatsbesetzung mit Zustimmung des Gegners bis zu diesem Zeitpunkt zurückgezogen, so tritt an die Stelle des Senats der Vorsitzende oder das sonst in der Geschäftsverteilung bestimmte Mitglied dieses Senats.
@@ -385,7 +385,7 @@ Wird die Gewährung der Rechtshilfe von dem ersuchten Gerichte verweigert, oder 
 (4) Die Bestimmungen des Absatzes 1 und 3 haben auch Anwendung zu finden, wenn eine Angelegenheit, welche einen Gegenstand der freiwilligen Gerichtsbarkeit nicht bildet, im Verfahren außer Streitsachen bei Gericht anhängig gemacht wurde.
 
 ## § 43
-<!-- {"label":"§ 43","id":"NOR12039778","since":"1998-01-01","amended_by":"BGBl. I Nr. 140/1997"} -->
+<!-- {"label":"§ 43","id":"NOR40057866","since":"2005-01-01","amended_by":"BGBl. I Nr. 128/2004"} -->
 
 §. 43.
 (1) Hält sich das angerufene Gericht aus anderen als den im §. 42 angeführten Gründen für unzuständig (§. 41, Absatz 2), so ist die Klage von amtswegen zurückzuweisen. Sobald jedoch über die Klage die Tagsatzung zur mündlichen Verhandlung bestimmt, die Beantwortung der Klage aufgetragen (§ 243 Abs. 4 ZPO) oder ein bedingter Zahlungsbefehl (§ 448 ZPO) erlassen worden ist, kann sich das Gericht nur dann für unzuständig erklären, wenn
@@ -426,7 +426,7 @@ Wird die Gewährung der Rechtshilfe von dem ersuchten Gerichte verweigert, oder 
 (4) Das zur Entscheidung berufene höhere Gericht kann alle Verfügungen treffen, welche sich in der Zwischenzeit zur Wahrung öffentlicher Interessen oder zur Sicherung der Parteien oder des Zweckes des Verfahrens nöthig erweisen.
 
 ## § 49
-<!-- {"label":"§ 49","id":"NOR40021750","since":"2002-01-01","amended_by":"BGBl. I Nr. 98/2001"} -->
+<!-- {"label":"§ 49","id":"NOR40057867","since":"2005-01-01","amended_by":"BGBl. I Nr. 128/2004"} -->
 
 Zweiter Theil.
 Von der Gerichtsbarkeit in Streitsachen.
@@ -495,7 +495,7 @@ Vor die Gerichtshöfe erster Instanz gehören alle bürgerlichen Rechtsstreitigk
 (2) Zuwachs, Früchte, Zinsen, Schäden und Kosten, die als Nebenforderungen geltend gemacht werden, bleiben bei der Wertberechnung unberücksichtigt.
 
 ## § 55
-<!-- {"label":"§ 55","id":"NOR40021753","since":"2002-01-01","amended_by":"BGBl. I Nr. 98/2001"} -->
+<!-- {"label":"§ 55","id":"NOR40057868","since":"2005-01-01","amended_by":"BGBl. I Nr. 128/2004"} -->
 
 § 55. (1) Mehrere in einer Klage geltend gemachte Ansprüche sind zusammenzurechnen, wenn
 - 1. sie von einer einzelnen Partei gegen eine einzelne Partei erhoben werden und in einem tatsächlichen oder rechtlichen Zusammenhang stehen oder
@@ -639,31 +639,16 @@ Für Personen, die weder im Inland noch anderswo einen Wohnsitz oder einen gewö
 - 3. der Kläger seinen gewöhnlichen Aufenthalt im Inland hat und entweder beide Ehegatten ihren letzten gemeinsamen gewöhnlichen Aufenthalt im Inland gehabt haben oder der Kläger staatenlos ist oder zur Zeit der Eheschließung österreichischer Staatsbürger gewesen ist.
 
 ## § 76a
-<!-- {"label":"§ 76a","id":"NOR12020856","since":"1987-01-01","amended_by":"BGBl. Nr. 70/1985"} -->
+<!-- {"label":"§ 76a","id":"NOR40057869","since":"2005-01-01","amended_by":"BGBl. I Nr. 128/2004"} -->
 
 § 76a. Das Gericht, bei dem eine im § 76 Abs. 1 genannte Streitigkeit anhängig ist oder gleichzeitig anhängig gemacht wird, ist für die aus dem gegenseitigen Verhältnis der Ehegatten entspringenden sonstigen Streitigkeiten einschließlich jener über den gesetzlichen Unterhalt (§ 49 Abs. 2 Z 2 und 2 c sowie Abs. 3) ausschließlich zuständig. Das gilt nicht, wenn die Verhandlung über die Scheidung, die Aufhebung, die Nichtigerklärung oder das Bestehen oder Nichtbestehen der Ehe in erster Instanz bereits geschlossen ist.
 
-## § 76b
-<!-- {"label":"§ 76b","id":"NOR12020857","since":"1987-01-01"} -->
-
-Streitigkeiten über die Vaterschaft
-§ 76b. (1) Für Streitigkeiten über die eheliche Abstammung eines Kindes ist das Gericht ausschließlich zuständig, in dessen Sprengel das Kind seinen gewöhnlichen Aufenthalt hat; mangels eines solchen im Inland ist das Gericht ausschließlich zuständig, in dessen Sprengel der Mann, dessen eheliche Vaterschaft vermutet wird, seinen gewöhnlichen Aufenthalt hat. Fehlt auch ein solcher im Inland, so ist das Gericht ausschließlich zuständig, in dessen Sprengel die Mutter des Kindes ihren gewöhnlichen Aufenthalt hat oder zur Zeit ihres Todes gehabt hat, sonst das Bezirksgericht Innere Stadt Wien.
-(2) Die inländische Gerichtsbarkeit für die im Abs. 1 genannten Streitigkeiten ist gegeben, wenn das Kind, der Mann, dessen eheliche Vaterschaft vermutet wird, oder die Mutter des Kindes österreichischer Staatsbürger ist oder entweder das Kind oder der Mann seinen gewöhnlichen Aufenthalt im Inland hat.
-
-## § 76c
-<!-- {"label":"§ 76c","id":"NOR12020858","since":"1987-01-01"} -->
-
-§ 76c. (1) Für Streitigkeiten über die Feststellung der Vaterschaft zu einem unehelichen Kind und für die damit verbundenen Streitigkeiten über die dem Vater dem Kinde gegenüber gesetzlich obliegenden Pflichten ist das Gericht ausschließlich zuständig, in dessen Sprengel das Kind seinen gewöhnlichen Aufenthalt hat; mangels eines solchen im Inland ist das Gericht ausschließlich zuständig, in dessen Sprengel der in Anspruch genommene Mann seinen gewöhnlichen Aufenthalt hat, sonst das Bezirksgericht Innere Stadt Wien.
-(2) Für Klagen eines unehelichen Kindes auf Feststellung der Vaterschaft gegen mehrere Männer ist, sofern nach Abs. 1 verschiedene Bezirksgerichte zuständig wären, das Bezirksgericht ausschließlich zuständig, bei dem das uneheliche Kind die erste, im Zeitpunkt der Anbringung weiterer Klagen noch nicht rechtskräftig erledigte Klage angebracht hat. Werden die Klagen gleichzeitig angebracht, so hat der Kläger unter den in Betracht kommenden Bezirksgerichten die Wahl; das von ihm gewählte Bezirksgericht ist für alle Klagen ausschließlich zuständig.
-(3) Die inländische Gerichtsbarkeit für die im Abs. 1 genannten Streitigkeiten ist gegeben, wenn das Kind oder der in Anspruch genommene Mann österreichischer Staatsbürger ist oder eine dieser Personen den gewöhnlichen Aufenthalt im Inland hat.
-
 ## § 77
-<!-- {"label":"§ 77","id":"NOR12020859","since":"1898-01-01"} -->
+<!-- {"label":"§ 77","id":"NOR40046890","since":"2005-01-01","amended_by":"BGBl. I Nr. 112/2003"} -->
 
-Verlassenschaftsangelegenheiten.
-§. 77.
-(1) Der Gerichtsstand für Klagen, durch welche Erbrechte oder Ansprüche aus Vermächtnissen oder sonstigen Verfügungen auf den Todesfall geltend gemacht werden, sowie für Klagen der Nachlassgläubiger aus Ansprüchen an den Erblasser oder an den Erben als solchen bestimmt sich, solange die Einantwortung des Nachlasses nicht erfolgt ist, nach dem Sitze des Gerichtes, bei welchem die Nachlassabhandlung anhängig ist.
-(2) Klagen, welche die Theilung der Erbschaft zum Gegenstande haben, gehören vor das Gericht, bei welchem die Nachlassabhandlung anhängig ist. Dieser Gerichtsstand bleibt auch nach rechtskräftiger Einantwortung des Nachlasses bestehen.
+**Verlassenschaftsangelegenheiten.**
+§ 77. (1) Der Gerichtsstand für Klagen, durch die Ansprüche aus Vermächtnissen oder sonstigen Verfügungen auf den Todesfall geltend gemacht werden, sowie für Klagen der Verlassenschaftsgläubiger aus Ansprüchen gegen den Erblasser oder die Erben als solche bestimmt sich, solange die Verlassenschaft nicht rechtskräftig eingeantwortet wurde, nach dem Sitz des Gerichtes, bei dem das Verlassenschaftsverfahren anhängig ist.
+(2) Klagen auf Teilung der Erbschaft gehören vor das Gericht, bei dem die Verlassenschaftsabhandlung anhängig ist; dies gilt auch nach Rechtskraft der Einantwortung der Verlassenschaft.
 
 ## § 78
 <!-- {"label":"§ 78","id":"NOR12020860","since":"1898-01-01"} -->
@@ -900,29 +885,37 @@ Die Vereinbarung muß urkundlich nachgewiesen werden; eine sonstige Voraussetzun
 § 104a. Soweit nicht anderes bestimmt ist, sind in Geschäften außer Streitsachen die Bezirksgerichte sachlich zuständig.
 
 ## § 105
-<!-- {"label":"§ 105","id":"NOR12020896","since":"1920-04-02","amended_by":"StGBl. Nr. 116/1920"} -->
+<!-- {"label":"§ 105","id":"NOR40046891","since":"2005-01-01","amended_by":"BGBl. I Nr. 112/2003"} -->
 
 **Verlassenschaftsabhandlung.**
-**§. 105.**
-Zur Abhandlung von Verlassenschaften ist das Bezirksgericht berufen, bei dem der Verstorbene seinen allgemeinen Gerichtsstand in Streitsachen hatte.
+§ 105. Die Verlassenschaftsverfahren (§§ 143 bis 185 AußStrG) gehören vor das Gericht, in dessen Sprengel der Verstorbene seinen allgemeinen Gerichtsstand in Streitsachen hatte. Lässt sich ein solcher im Inland nicht ermitteln oder ist er bei mehreren Gerichten begründet, so gehören sie vor das Gericht, in dessen Sprengel sich der größte Teil des im Inland gelegenen Vermögens des Verstorbenen befindet, sonst vor das Bezirksgericht Innere Stadt Wien.
 
 ## § 106
-<!-- {"label":"§ 106","id":"NOR12020897","since":"1920-04-02","amended_by":"StGBl. Nr. 116/1920"} -->
+<!-- {"label":"§ 106","id":"NOR40046892","since":"2005-01-01","amended_by":"BGBl. I Nr. 112/2003"} -->
 
-§. 106.
-Ist ein österreichischer Staatsangehöriger im Auslande gestorben, so ist zur Abhandlung seiner Verlassenschaft das Gericht, bei welchem der Verstorbene seinen letzten allgemeinen Gerichtsstand im Inlande hatte, oder wenn sich dieser nicht ausmitteln lässt, das Gericht zuständig, in dessen Sprengel die in die Verlassenschaft gehörigen unbeweglichen Güter ganz oder zum größeren Theile, und wenn er bloß bewegliches Vermögen besessen hat, der größere Theil des im Inlande befindlichen beweglichen Vermögens gelegen ist.
+§ 106. (1) Die inländische Gerichtsbarkeit für die Abhandlung einer Verlassenschaft und für diese ersetzende Verfahren (§§ 153 ff AußStrG) ist gegeben
+- 1. über das im Inland gelegene unbewegliche Vermögen;
+- 2. über das im Inland gelegene bewegliche Vermögen, wenn
+  - a) der Verstorbene zuletzt österreichischer Staatsbürger war oder
+  - b) der Verstorbene seinen letzten gewöhnlichen Aufenthalt im Inland hatte oder
+  - c) die Durchsetzung aus dem Erbrecht, Pflichtteilsrecht oder einer letztwilligen Erklärung abgeleiteter Rechte im Ausland unmöglich ist;
+- 3. über das im Ausland gelegene bewegliche Vermögen, wenn der Verstorbene zuletzt österreichischer Staatsbürger war und
+  - a) seinen letzten gewöhnlichen Aufenthalt im Inland hatte oder
+  - b) die Durchsetzung aus dem Erbrecht, Pflichtteilsrecht oder einer letztwilligen Erklärung abgeleiteter Rechte im Ausland unmöglich ist.
+(2) Die inländische Gerichtsbarkeit nach Abs. 1 erstreckt sich auch auf eine Substitutionsabhandlung.
 
 ## § 107
-<!-- {"label":"§ 107","id":"NOR12020898","since":"1920-04-02","amended_by":"StGBl. Nr. 116/1920"} -->
+<!-- {"label":"§ 107","id":"NOR40046893","since":"2005-01-01","amended_by":"BGBl. I Nr. 112/2003"} -->
 
-§. 107.
-Rücksichtlich der im Geltungsgebiete dieses Gesetzes gelegenen unbeweglichen Güter eines verstorbenen Ausländers kommt die Verlassenschaftsabhandlung dem Bezirksgerichte zu, in dessen Sprengel diese unbeweglichen Güter ganz oder ihrem größeren Teile nach gelegen sind.
+§ 107. Die inländische Gerichtsbarkeit für die Todesfallaufnahme, das Ausfolgungsverfahren und jeweils damit zusammenhängende Sicherungsmaßnahmen ist stets gegeben.
 
 ## § 108
-<!-- {"label":"§ 108","id":"NOR12020899","since":"1898-01-01"} -->
+<!-- {"label":"§ 108","id":"NOR40046894","since":"2005-01-01","amended_by":"BGBl. I Nr. 112/2003"} -->
 
-§. 108.
-Wenn nach den darüber bestehenden gesetzlichen Vorschriften die Abhandlung über den beweglichen Nachlass eines verstorbenen Ausländers von einem im Geltungsgebiete dieses Gesetzes befindlichen Gerichte zu pflegen ist, so ist hiefür das Bezirksgericht zuständig, bei dem der Ausländer seinen allgemeinen Gerichtsstand hatte; wenn sich dieser aber nicht ermitteln lässt, das Bezirksgericht, in dessen Sprengel sich der größere Theil des hinterlassenen beweglichen Vermögens befindet.
+**Abstammung**
+§ 108. (1) Für Abstammungsverfahren nach dem Ersten Abschnitt des II. Hauptstücks des Außerstreitgesetzes einschließlich allfälliger damit verbundener gesetzlicher Ansprüche ist das Gericht zuständig, das zur Führung der Pflegschaft für das minderjährige Kind berufen ist, sonst das Gericht, in dessen Sprengel das Kind seinen gewöhnlichen Aufenthalt hat; mangels eines solchen im Inland das Gericht, in dessen Sprengel die Mutter ihren gewöhnlichen Aufenthalt hat, sonst das Gericht, in dessen Sprengel ein Mann, zu dem die Abstammung oder Nichtabstammung des Kindes festzustellen ist, seinen gewöhnlichen Aufenthalt hat; fehlt auch ein solcher im Inland, das Bezirksgericht Innere Stadt Wien.
+(2) Solange ein Abstammungsverfahren von einem Gericht geführt wird, ist dieses auch für weitere, das gleiche Kind betreffende Abstammungsverfahren zuständig.
+(3) Die inländische Gerichtsbarkeit für die im Abs. 1 genannten Angelegenheiten ist gegeben, wenn das Kind, der festgestellte oder festzustellende Vater oder die Mutter des Kindes österreichischer Staatsbürger ist oder das Kind oder der festgestellte oder festzustellende Vater seinen gewöhnlichen Aufenthalt im Inland hat.
 
 ## § 109
 <!-- {"label":"§ 109","id":"NOR40013439","since":"2001-07-01","amended_by":"BGBl. I Nr. 135/2000"} -->
@@ -984,12 +977,12 @@ Wenn nach den darüber bestehenden gesetzlichen Vorschriften die Abhandlung übe
 (3) Die vorstehenden Bestimmungen gelten für den Widerruf der Bewilligung und die Aufhebung der Wahlkindschaft sinngemäß.
 
 ## § 114
-<!-- {"label":"§ 114","id":"NOR40013446","since":"2001-07-01","amended_by":"BGBl. I Nr. 135/2000"} -->
+<!-- {"label":"§ 114","id":"NOR40046895","since":"2005-01-01","amended_by":"BGBl. I Nr. 112/2003"} -->
 
-Anerkennung der Vaterschaft; vermögensrechtliche
-Ansprüche des unehelichen Kindes
-§ 114. (1) Hat bezüglich der Anerkennung der Vaterschaft zu einem unehelichen Kinde das Gericht mitzuwirken, so ist das Bezirksgericht zuständig, das zur Führung der Pflegschaft über das uneheliche Kind berufen oder vor Erreichung seiner Volljährigkeit berufen gewesen ist. In Ermangelung eines solchen im Inland ist das Bezirksgericht zuständig, in dessen Sprengel der Anerkennende seinen gewöhnlichen Aufenthalt hat. Fehlt auch ein solcher im Inland, ist aber das Kind oder der Anerkennende österreichischer Staatsbürger, so ist das Bezirksgericht Innere Stadt Wien zuständig.
-(2) Das zur Führung der Pflegschaft berufene Bezirksgericht ist auch zur Entscheidung über Unterhaltsansprüche und sonstige dem unehelichen Kinde gesetzlich aus dem Verhältnis zwischen Eltern und Kindern zustehende Ansprüche zuständig, sofern sie im Verfahren außer Streitsachen zu erledigen sind.
+**Unterhalt und sonstige aus dem Verhältnis zwischen Kindern und Eltern entspringende Ansprüche**
+§ 114. (1) Das zur Führung der Pflegschaft für das minderjährige Kind berufene Gericht ist auch zur Entscheidung über gesetzliche Unterhaltsansprüche und sonstige dem minderjährigen Kind aus dem Verhältnis zwischen Kindern und Eltern gesetzlich zustehende Ansprüche zuständig.
+(2) Für gesetzliche Unterhaltsansprüche sonstiger in gerader Linie verwandter Personen ist das Gericht zuständig, in dessen Sprengel der Unterhaltsberechtigte seinen allgemeinen Gerichtsstand in Streitsachen hat, mangels eines solchen im Inland das Gericht, in dessen Sprengel der in Anspruch Genommene seinen allgemeinen Gerichtsstand in Streitsachen hat.
+(3) Zur Entscheidung über sonstige aus dem Verhältnis zwischen Kindern und Eltern entspringende Ansprüche ist das Gericht zuständig, in dessen Sprengel das Kind seinen allgemeinen Gerichtsstand in Streitsachen hat, mangels eines solchen im Inland das Gericht, in dessen Sprengel der in Anspruch Genommene seinen allgemeinen Gerichtsstand in Streitsachen hat.
 
 ## § 114a
 <!-- {"label":"§ 114a","id":"NOR40013447","since":"2001-03-01","amended_by":"BGBl. I Nr. 135/2000"} -->
@@ -1119,6 +1112,14 @@ Die Beglaubigung von Unterschriften, die Vidimirung von Abschriften und die geri
 (2) Art. II Z 51 bis 53 und 54 lit. b sowie Art. IV Z 32 bis 35 sind nach dem 30. April 1983 auch auf Verfahren anzuwenden, die vorher anhängig geworden sind. Verfügungen, mit denen vor dem 1. Mai 1983 Sachen zu Ferialsachen erklärt worden sind, verlieren mit dem 1. Mai 1983 ihre Wirksamkeit.
 (Anm.: Abs. 3 bis Abs. 6 ÜR zu den sonstigen Novellen zu BGBl. Nr. 135/1983.)
 
+## Art. 31
+<!-- {"label":"Art. 31","id":"NOR40046897","since":"2005-01-01"} -->
+
+**Artikel XXXI**
+**Justizverwaltungsmaßnahmen**
+**(Anm.: aus BGBl. I Nr. 112/2003, zu den §§ 49, 77, 105, 106, 107, 108 und 114, RGBl. Nr. 111/1895)**
+Mit Rücksicht auf dieses Bundesgesetz dürfen bereits von dem seiner Kundmachung folgenden Tag an Verordnungen erlassen sowie sonstige organisatorische und personelle Maßnahmen getroffen werden. Die Verordnungen dürfen frühestens mit dem 1. Jänner 2005 in Wirksamkeit gesetzt werden.
+
 ## Art. 32
 <!-- {"label":"Art. 32","id":"NOR12160346","since":"1998-01-01"} -->
 
@@ -1133,6 +1134,13 @@ Die Beglaubigung von Unterschriften, die Vidimirung von Abschriften und die geri
 - 14. Die Art. II Z 1 bis 3 (§§ 13, 14, 14a, 14b und 16 AußStrG), VI
 Z 9 lit. b und c (§ 49 Abs. 2 Z 1 und 1a JN), VII Z 34 und 36 bis 42 (§§ 500, 502, 505 bis 508a ZPO), 43 lit. b (§ 510 Abs. 3 dritter Satz ZPO) und 46 bis 48 (§§ 521a, 527 und 528 ZPO), VIII Z 5 (§ 371 EO), XII Z 1 bis 4 (§§ 125 bis 127 und 129 GBG 1955), XXI (§ 26 WEG 1975), XXII (§ 22 WGG), XXIV Z 2 (§ 37 MRG), XXVI Z 4 lit. a (§ 44 Abs. 1 ASGG – soweit sich dieser auf den § 508 ZPO bezieht), 5 bis 7 (§§ 45, 46 und 47 ASGG), XXVII Z 1 (§ 15 Abs. 3 UVG 1985) und XXIX (§ 25 HeizKG) sind anzuwenden, wenn das Datum der Entscheidung der zweiten Instanz nach dem 31. Dezember 1997 liegt.
 (Anm.: Z 15 bis Z 20 ÜR zu anderen Artikel der Sammelnovelle BGBl. I Nr. 140/1997)
+
+## Art. 32 § 3
+<!-- {"label":"Art. 32 § 3","id":"NOR40047042","since":"2005-01-01"} -->
+
+**(Anm.: aus BGBl. I Nr. 112/2003, zu den §§ 49, 76b, 76c, 77, 105 – 108 und 114, RGBl. Nr. 111/1895)**
+§ 3. (1) §§ 49, 108 und 114 JN in der Fassung dieses Bundesgesetzes sind anzuwenden, wenn der verfahrenseinleitende Antrag nach dem 31. Dezember 2004 eingebracht wurde.
+(2) §§ 76b, 76c, 77, 105 bis 107 JN in der Fassung dieses Bundesgesetzes sind auf Verlassenschaftsverfahren anzuwenden, die nach dem 31. Dezember 2004 erstmals bei Gericht oder beim Gerichtskommissär anhängig gemacht wurden, sofern sie nicht früher hätten eingeleitet werden können.
 
 ## Art. 96
 <!-- {"label":"Art. 96","id":"NOR40021756","since":"2002-01-01"} -->

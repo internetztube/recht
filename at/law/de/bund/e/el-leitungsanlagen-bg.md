@@ -97,13 +97,13 @@ Zur Sicherung des aus zwingenden technischen Gründen oder mit Rücksicht auf di
 (2) Es ist vorzusehen, daß von einer Enteignung gemäß Abs. 1 lit. b nur Gebrauch gemacht werden darf, wenn die übrigen in Abs. 1 angeführten Maßnahmen nicht ausreichen.
 
 ## § 12
-<!-- {"label":"§ 12","id":"NOR12069179","since":"1968-03-01"} -->
+<!-- {"label":"§ 12","id":"NOR40048279","since":"2005-01-01","amended_by":"BGBl. I Nr. 112/2003"} -->
 
-§ 12. Durchführung von Enteignungen
+**§ 12. Durchführung von Enteignungen**
 (1) Für die Durchführung der Enteignung und die behördliche Ermittlung der Entschädigung ist die sinngemäße Anwendung der Bestimmungen des Eisenbahnenteignungsgesetzes 1954, BGBl. Nr. 71, mit nachstehenden Abweichungen vorzusehen:
 - a) Über den Inhalt, den Gegenstand und den Umfang der Enteignung sowie über die Entschädigung entscheidet die Behörde.
 - b) Die Höhe der Entschädigung ist auf Grund der Schätzung wenigstens eines beeideten Sachverständigen im Enteignungsbescheid oder in einem gesonderten Bescheid zu bestimmen; letzterenfalls ist ohne weitere Erhebungen im Enteignungsbescheid ein vorläufiger Sicherstellungsbetrag festzulegen.
-- c) Jede der beiden Parteien kann binnen drei Monaten ab Erlassung des die Entschädigung bestimmenden Bescheides (lit. b) die Feststellung des Entschädigungsbetrages bei jenem Bezirksgericht begehren, in dessen Sprengel sich der Gegenstand der Enteignung befindet. Der Bescheid der Behörde tritt hinsichtlich des Ausspruchs über die Entschädigung mit Anrufung des Gerichts außer Kraft. Der Antrag an das Gericht auf Feststellung der Entschädigung kann nur mit Zustimmung des Antraggegners zurückgezogen werden.
+- c) Jede der beiden Parteien kann binnen drei Monaten ab Erlassung des die Entschädigung bestimmenden Bescheides (lit. b) die Feststellung des Entschädigungsbetrages bei jenem Landesgericht begehren, in dessen Sprengel sich der Gegenstand der Enteignung befindet. Der Bescheid der Behörde tritt hinsichtlich des Ausspruchs über die Entschädigung mit Anrufung des Gerichts außer Kraft. Der Antrag an das Gericht auf Feststellung der Entschädigung kann nur mit Zustimmung des Antraggegners zurückgezogen werden.
 - d) Ein erlassener Enteignungsbescheid ist erst vollstreckbar, sobald der im Enteignungsbescheid oder in einem gesonderten Bescheid bestimmte Entschädigungsbetrag oder der im Enteignungsbescheid festgelegte vorläufige Sicherstellungsbetrag (lit. b) gerichtlich hinterlegt oder an den Enteigneten ausbezahlt ist.
 - e) Auf Antrag des Enteigneten kann an die Stelle einer Geldentschädigung eine Entschädigung in Form einer gleichartigen und gleichwertigen Naturalleistung treten, wenn diese dem Enteignungswerber unter Abwägung des Einzelfalles wirtschaftlich zugemutet werden kann. Hierüber entscheidet die Behörde in einem gesonderten Bescheid gemäß lit. b.
 - f) Vom Erlöschen der elektrizitätsrechtlichen Bewilligung einer elektrischen Leitungsanlage ist der Eigentümer des belasteten Gutes zu verständigen. Er kann die ausdrückliche Aufhebung der für diese Leitungsanlage im Wege der Enteignung eingeräumten Dienstbarkeiten bei der Behörde beantragen. Die Behörde hat über seinen Antrag die für die elektrische Leitungsanlage im Enteignungswege eingeräumten Dienstbarkeiten unter Vorschreibung einer der geleisteten Entschädigung angemessenen Rückvergütung durch Bescheid aufzuheben.
@@ -192,3 +192,17 @@ Soweit § 1a des Reichshaftpflichtgesetzes vom 7. Juli 1871 (deutsches) RGBl. S.
 § 24. Mit der Vollziehung sind betraut:
 - 1. hinsichtlich der §§ 17, 18, 19, 20 und 23 der Bundesminister für Justiz;
 - 2. hinsichtlich des § 22 der Bundesminister für wirtschaftliche Angelegenheiten.
+
+## Art. 31
+<!-- {"label":"Art. 31","id":"NOR40048280","since":"2005-01-01"} -->
+
+**Artikel XXXI**
+**Justizverwaltungsmaßnahmen**
+**(Anm.: aus BGBl. I Nr. 112/2003, zu § 12, BGBl. Nr. 71/1968)**
+Mit Rücksicht auf dieses Bundesgesetz dürfen bereits von dem seiner Kundmachung folgenden Tag an Verordnungen erlassen sowie sonstige organisatorische und personelle Maßnahmen getroffen werden. Die Verordnungen dürfen frühestens mit dem 1. Jänner 2005 in Wirksamkeit gesetzt werden.
+
+## Art. 32 § 15
+<!-- {"label":"Art. 32 § 15","id":"NOR40055930","since":"2005-01-01"} -->
+
+**(Anm.: aus BGBl. I Nr. 112/2003, zu § 12, BGBl. Nr. 71/1968)**
+§ 15. Soweit in Bundesgesetzen zur Entscheidung über die Entschädigung wegen einer Enteignung das Bezirksgericht berufen wird, tritt mit dem In-Kraft-Treten dieses Bundesgesetzes an dessen Stelle das mit der Ausübung der Gerichtsbarkeit in bürgerlichen Rechtssachen betraute Landesgericht, in dessen Sprengel der Gegenstand der Enteignung liegt. Diese Änderung ist nur auf Verfahren anzuwenden, bei denen der Antrag auf Enteignung nach dem 31. Dezember 2004 bei der Behörde einlangt. Verfahren, bei denen der Antrag auf Enteignung vor diesem Zeitpunkt eingelangt ist, sind nach den bis dahin geltenden Zuständigkeitsvorschriften zu Ende zu führen.
