@@ -262,7 +262,9 @@ Zentralausschüsse
   - a) die Bundeslehrer an allgemeinbildenden Schulen und die Bundeserzieher an Schülerheimen, die ausschließlich oder vorwiegend für Schüler dieser Schulen bestimmt sind,
   - b) die Bundeslehrer an berufsbildenden Schulen und Anstalten der Lehrerbildung und der Erzieherbildung mit Ausnahme der lit. c und die Bundeserzieher an Schülerheimen, die ausschließlich oder vorwiegend für Schüler dieser Schulen bestimmt sind,
   - c) die Bundeslehrer an Pädagogischen Akademien, Berufspädagogischen Akademien, Pädagogischen Instituten, land- und forstwirtschaftlichen Berufspädagogischen Akademien und Berufspädagogischen Instituten nach dem Land- und forstwirtschaftlichen Bundesschulgesetz, BGBl. Nr. 175/1966, sowie an Religionspädagogischen Akademien und Religionspädagogischen Instituten im Sinne des § 14 Abs. 2 des Privatschulgesetzes, BGBl. Nr. 244/1962,
-  - d) die beim Bundesministerium für Unterricht und kulturelle Angelegenheiten und den nachgeordneten Dienststellen verwendeten Bundesbediensteten, ausgenommen die an Schulen und Schülerheimen verwendeten Bundeslehrer und Bundeserzieher,
+  - d) die beim Bundesministerium für Bildung, Wissenschaft und Kultur und den nachgeordneten Dienststellen im Bereich Bildung und Kultur verwendeten Bundesbediensteten, ausgenommen die an Schulen und Schülerheimen verwendeten Bundeslehrer und Bundeserzieher, sowie Beamte an den Bundesmuseen und der Nationalbibliothek
+  - e) (Anm.: Tritt mit 26. 11. 2004 in Kraft)
+  - f) Bedienstete der Ämter der Universitäten mit Ausnahme der Universitätslehrerinnen und Universitätslehrer, Bedienstete an den nachgeordneten Dienststellen im Bereich Wissenschaft sowie Bundesbedienstete an den wissenschaftlichen Anstalten (mit Ausnahme der Bundesmuseen und der Österreichischen Nationalbibliothek).
 - 4. (Anm.: aufgehoben durch BGBl. I Nr. 76/2004)
 - 5. beim Bundesministerium für Wissenschaft und Verkehr vier, und zwar einer für
   - a) die Universitätslehrer (Bedienstete gemäß § 154 BDG 1979 und Abschnitte IIa und III Vertragsbedienstetengesetz 1948),
