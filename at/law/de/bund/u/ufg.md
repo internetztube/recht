@@ -166,7 +166,7 @@ entspricht. Bis zu 25 vH des jährlichen Höchstbetrages können im jeweiligen V
 - 1. Gegenstand der Förderung;
 - 2. förderbare Kosten;
 - 3. persönliche und sachliche Voraussetzungen für das Erlangen einer Förderung;
-- 4. - soweit erforderlich - das Verfahren zur Vergabe der Leistungen durch den Förderungsnehmer;
+- 4. – soweit erforderlich – das Verfahren zur Vergabe der Leistungen durch den Förderungsnehmer;
 - 5. Ausmaß und Art der Förderung;
 - 6. Verfahren
   - a) Ansuchen (Art, Inhalt und Ausstattung der Unterlagen)
@@ -180,14 +180,14 @@ entspricht. Bis zu 25 vH des jährlichen Höchstbetrages können im jeweiligen V
 - 3. Durchführung, Kontrolle, Abrechnung und Endüberprüfung;
 - 4. Betriebsmaßnahmen und Instandhaltungsmaßnahmen sowie die Gewährleistung der Wirksamkeit von Anlagen.
 Die technischen Richtlinien sind jedenfalls für Angelegenheiten der Siedlungswasserwirtschaft zu erlassen.
-(4) In den Förderungsrichtlinien zur Umweltförderung im Ausland sind für die Bereitstellung von Förderungsmitteln die Prüfkriterien für Maßnahmen in Österreich sinngemäß aufzunehmen, wobei insbesondere die Effizienz der Maßnahme, ihre Relevanz für Österreich und die mit der Umweltbelastung verbundenen Gefahren zu berücksichtigen sind.
+(4) In die Förderungsrichtlinien zur Umweltförderung im Ausland sind für die Bereitstellung von Förderungsmitteln die Prüfkriterien für Maßnahmen in Österreich sinngemäß aufzunehmen, wobei insbesondere die Effizienz der Maßnahme, ihre Relevanz für Österreich und die mit der Umweltbelastung verbundenen Gefahren zu berücksichtigen sind. Für Maßnahmen gemäß § 24 Z 6 lit. b sind darüber hinaus die Prüfkriterien des österreichischen JI/CDM-Programms (§§ 38 bis 43) sinngemäß anzuwenden.
 (5) Bei der Erlassung der Richtlinien ist das Einvernehmen
-- 1. mit dem Bundesminister für Finanzen hinsichtlich der Richtlinien nach Abs. 2,
+- 1. mit dem Bundesminister für Finanzen hinsichtlich der Richtlinien nach Abs. 2 und 4 und
 - 2. mit dem Bundesminister für Wirtschaft und Arbeit hinsichtlich
   - a) der Richtlinien nach Abs. 2 betreffend die Siedlungswasserwirtschaft, die Umweltförderung im Inland und die Umweltförderung im Ausland sowie
   - b) der Richtlinien nach Abs. 3
 herzustellen.
-(6) Die vom Bundesminister für Umwelt, Jugend und Familie zu erlassenden Richtlinien (Abs. 2 bis 4) sind im „Amtsblatt zur Wiener Zeitung” zu verlautbaren. Diese Verlautbarung kann durch die Bekanntgabe der Erlassung der Richtlinien unter Angabe des Ortes ihres Aufliegens im „Amtsblatt zur Wiener Zeitung” ersetzt werden.
+(6) Die vom Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft zu erlassenden Richtlinien (Abs. 2 bis 4) sind im „Amtsblatt zur Wiener Zeitung“ zu verlautbaren. Diese Verlautbarung kann durch die Bekanntgabe der Erlassung der Richtlinien unter Angabe des Ortes ihres Aufliegens im „Amtsblatt zur Wiener Zeitung“ ersetzt werden.
 
 ## § 14
 <!-- {"label":"§ 14","id":"NOR40043859","since":"2003-08-21","amended_by":"BGBl. I Nr. 71/2003"} -->
@@ -511,6 +511,22 @@ einer Liegenschaft, auf der sich eine Altlast befindet;
 (2) Die Bestimmungen des § 12 Abs. 2 bis 8 sind unbeschadet des Abs. 3 sinngemäß anzuwenden.
 (3) Soweit der Anbieter für das Projekt gleichzeitig ein Ansuchen auf eine staatliche Garantie bei der Austria Wirtschaftsservice GmbH oder im Wege der Oesterreichischen Kontrollbank AG stellt, können die Unterlagen auch bei diesen Stellen eingereicht werden. In diesen Fällen übermittelt die Einreichstelle die Anbote gemäß diesem Programm an die Abwicklungsstelle. Diese bezieht die Prüfergebnisse der Einreichstellen hinsichtlich jener Aspekte des Anbots, die im Rahmen der Bearbeitung des Garantieansuchens von der Einreichstelle geprüft werden, in die Bewertung des Anbots ein.
 
+## § 43
+<!-- {"label":"§ 43","id":"NOR40058538","since":"2003-08-21","amended_by":"BGBl. I Nr. 136/2004"} -->
+
+**Richtlinien**
+§ 43. (1) Der Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft hat Richtlinien zu erlassen über die Anerkennung von Projekten als JI oder CDM-Projekte und über den Ankauf von Emissionsreduktionseinheiten aus solchen Projekten. Die Richtlinien haben insbesondere Bestimmungen zu enthalten über
+- 1. ökologische, ökonomische, soziale und entwicklungspolitische Kriterien für die Auswahl der Projekte;
+- 2. Bedingungen für den Ankauf von Emissionsreduktionseinheiten aus Projekten;
+- 3. Unterstützungsmaßnahmen für die Projektvorbereitung;
+- 4. Verfahren
+  - a) Anbote (Art, Inhalt und Ausstattung der Unterlagen)
+  - b) Berichtslegung (Kontrollrechte)
+  - c) Konsequenzen bei Verletzung der Vertragsvereinbarungen;
+- 5. Gerichtsstand.
+(2) Bei der Erlassung der Richtlinien ist das Einvernehmen mit dem Bundesminister für Finanzen, dem Bundesminister für auswärtige Angelegenheiten und dem Bundesminister für Wirtschaft und Arbeit herzustellen.
+(3) § 13 Abs. 6 ist sinngemäß anzuwenden.
+
 ## § 44
 <!-- {"label":"§ 44","id":"NOR40043875","since":"2003-08-21","amended_by":"BGBl. I Nr. 71/2003"} -->
 
@@ -536,6 +552,14 @@ einer Liegenschaft, auf der sich eine Altlast befindet;
   - e) der Industriellenvereinigung;
 - 4. einem Vertreter der Länder,
 - 5. je einem Vertreter der im Hauptausschuss des Nationalrates vertretenen parlamentarischen Klubs.
+
+## § 46
+<!-- {"label":"§ 46","id":"NOR40058516","since":"2003-08-21","amended_by":"BGBl. I Nr. 136/2004"} -->
+
+**Abwicklungsstelle, Aufgaben**
+§ 46. (1) Mit der Abwicklung des Programms ist ab 1. Jänner 2004 eine geeignete Stelle (Abwicklungsstelle) zu betrauen. Der Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft wird ermächtigt, die Abwicklungsstelle per Verordnung festzulegen und im Einvernehmen mit dem Bundesminister für Finanzen einen Vertrag über die inhaltliche Ausgestaltung der Abwicklung mit der Abwicklungsstelle abzuschließen. Für die Auswahl der Abwicklungsstelle gilt der Grundsatz der Sparsamkeit, Wirtschaftlichkeit und Zweckmäßigkeit.
+(2) Für das Jahr 2003 wird die Kommunalkredit Austria AG als Abwicklungsstelle betraut. Der Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft wird ermächtigt, im Einvernehmen mit dem Bundesminister für Finanzen einen Vertrag über die inhaltliche Ausgestaltung der Abwicklung mit der Kommunalkredit Austria AG abzuschließen.
+(3) Die Bestimmungen des § 11 Abs. 3 bis 10 sind sinngemäß anzuwenden.
 
 ## § 47
 <!-- {"label":"§ 47","id":"NOR40043878","since":"2003-08-21","amended_by":"BGBl. I Nr. 71/2003"} -->
