@@ -114,7 +114,7 @@ zu leisten.
 - 2. als Einsatz gemäß § 8a Abs. 6 zu leisten.
 
 ## § 7
-<!-- {"label":"§ 7","id":"NOR12064604","since":"1994-01-01","amended_by":"BGBl. Nr. 187/1994"} -->
+<!-- {"label":"§ 7","id":"NOR12064605","since":"1994-03-11","amended_by":"BGBl. Nr. 187/1994"} -->
 
 **Abschnitt III**
 **Ordentlicher Zivildienst**
@@ -468,9 +468,9 @@ auf unentgeltliche Verpflegung. Er ist verpflichtet, an dieser Verpflegung teilz
 Die Abs. 5 und 6 sind sinngemäß anzuwenden.
 
 ## § 32
-<!-- {"label":"§ 32","id":"NOR12063581","since":"1992-07-01","amended_by":"BGBl. Nr. 424/1992"} -->
+<!-- {"label":"§ 32","id":"NOR12064620","since":"1994-03-11","amended_by":"BGBl. Nr. 187/1994"} -->
 
-§ 32. (1) Die nach den §§ 26 bis 30 sowie nach § 31 Abs. 1 Z 1 bis 7 und Abs. 8 gebührenden Beträge sind vom Bund zu tragen. Das Bundesministerium für Inneres hat sie zu berechnen, zahlbar zu stellen, auszuzahlen und zu verrechnen. Auf Verlangen des Bundesministeriums für Inneres ist der Rechtsträger der Einrichtung verpflichtet, die Auszahlung durchzuführen.
+§ 32. (1) Die nach den §§ 25a, 27 und 31 Abs. 1 Z 1 bis 7 und Abs. 8 gebührenden Beträge sind vom Bund zu tragen. Das Bundesministerium für Inneres hat sie zu berechnen, zahlbar zu stellen, auszuzahlen und zu verrechnen. Auf Verlangen des Bundesministeriums für Inneres ist der Rechtsträger der Einrichtung verpflichtet, die Auszahlung durchzuführen.
 (2) Die Pauschalvergütung (Grundvergütung und Zuschläge) ist am Dienstantrittstag für den laufenden Monat, für die übrige Zeit jeweils am ersten jeden Monats im voraus auszuzahlen. § 49 Abs. 1 bis 3 HGG 1992 ist anzuwenden.
 (3) Die Reisekostenvergütung für die im § 31 Abs. 1 Z 8 genannten Reisen ist vom Rechtsträger der Einrichtung auf eigene Kosten auszuzahlen.
 (4) Auf Antrag des Zivildienstleistenden hat der Bundesminister für Inneres über die nach den §§ 26 bis 31 gebührenden Geldbeträge mit Bescheid zu erkennen.
@@ -478,11 +478,10 @@ Die Abs. 5 und 6 sind sinngemäß anzuwenden.
 (6) Die während eines Einsatzes im außerordentlichen Zivildienst (§ 21 Abs. 1) gebührenden Beträge, die vom Bundesministerium für Inneres auszuzahlen sind, sind insoweit abweichend von den in diesem Bundesgesetz und den darauf beruhenden Verordnungen festgelegten Auszahlungsfristen und Auszahlungstagen auszuzahlen, als dies die jeweiligen Erfordernisse des Zivildienstes notwendig machen.
 
 ## § 32a
-<!-- {"label":"§ 32a","id":"NOR12061653","since":"1986-12-24"} -->
+<!-- {"label":"§ 32a","id":"NOR12064622","since":"1994-03-11","amended_by":"BGBl. Nr. 187/1994"} -->
 
-§ 32a. (1) Das Bundesministerium für Inneres kann die dem Zivildienstleistenden nach den §§ 26 bis 30 und nach § 31 Abs. 1 Z 1 bis 7 gebührenden Beträge auf ein vom Zivildienstleistenden unmittelbar nach Antritt des Zivildienstes zu eröffnendes Bezugskonto überweisen.
+§ 32a. (1) Das Bundesministerium für Inneres kann die dem Zivildienstleistenden nach den §§ 25a und 27 und nach § 31 Abs. 1 Z 1 bis 7 gebührenden Beträge auf ein vom Zivildienstleistenden unmittelbar nach Antritt des Zivildienstes zu eröffnendes Bezugskonto überweisen.
 (2) Die dem Zivildienstleistenden gebührenden Geldleistungen sind so rechtzeitig zu überweisen, daß ihm diese spätestens an dem im § 32 Abs. 2 angeführten Auszahlungstermin zur Verfügung stehen.
-(BGBl. Nr. 496/1980, Art. II Z 37)
 
 ## § 33
 <!-- {"label":"§ 33","id":"NOR12061654","since":"1986-12-24"} -->
@@ -795,14 +794,14 @@ Name, Geburtsdatum, Geburtsort und Adresse des Zivildienstwerbers und des Zivild
 (2) Ebenso ist zu bestrafen, wer sich durch grobe Täuschung über Tatsachen, insbesondere durch Vortäuschen gänzlicher oder teilweiser Dienstuntauglichkeit, dem Zivildienst für immer oder dem Einsatz bei einem außerordentlichen Notstand zu entziehen sucht.
 
 ## § 60
-<!-- {"label":"§ 60","id":"NOR12062077","since":"1988-12-01","amended_by":"BGBl. Nr. 598/1988"} -->
+<!-- {"label":"§ 60","id":"NOR12064630","since":"1994-03-11","amended_by":"BGBl. Nr. 187/1994"} -->
 
-Verwaltungsübertretungen
-§ 60. Wer vorsätzlich der Zuweisung zu einer Einrichtung im Rahmen des ordentlichen Zivildienstes länger als 30 Tage oder der Zuweisung im Rahmen des außerordentlichen Zivildienstes länger als acht Tage nicht Folge leistet, begeht, sofern nicht der Tatbestand des § 58 Abs. 1 vorliegt, eine Verwaltungsübertretung und ist hiefür von der Bezirksverwaltungsbehörde mit Geldstrafe bis zu 30 000 S, im Falle der Uneinbringlichkeit mit Ersatzfreiheitsstrafe bis zu sechs Wochen, oder mit Freiheitsstrafe bis zu sechs Wochen zu bestrafen. Überwiegen erschwerende Umstände beträchtlich, so kann auch neben einer Freiheitsstrafe eine Geldstrafe verhängt werden.
+§60. Wer der Zuweisung zu einer Einrichtung im Rahmen des ordentlichen Zivildienstes länger als 30 Tage oder der Zuweisung im Rahmen des außerordentlichen Zivildienstes länger als acht Tage nicht Folge leistet, ist, sofern nicht der Tatbestand des §58 Abs.1 vorliegt, mit Freiheitsstrafe bis zu sechs Monaten oder Geldstrafe bis zu 360 Tagsätzen zu bestrafen.
 
 ## § 61
-<!-- {"label":"§ 61","id":"NOR12062078","since":"1988-12-01","amended_by":"BGBl. Nr. 598/1988"} -->
+<!-- {"label":"§ 61","id":"NOR12064631","since":"1994-03-11","amended_by":"BGBl. Nr. 187/1994"} -->
 
+Verwaltungsübertretungen
 § 61. Wer vorsätzlich den ihm zugewiesenen Dienst verläßt oder ihm fernbleibt und sich dadurch wenigstens fahrlässig dem Dienst für länger als 30 Tage entzieht, begeht, sofern nicht der Tatbestand des § 58 Abs. 2 vorliegt, eine Verwaltungsübertretung und ist hiefür von der Bezirksverwaltungsbehörde mit Geldstrafe bis zu 30 000 S, im Falle der Uneinbringlichkeit mit Ersatzfreiheitsstrafe bis zu sechs Wochen, oder mit Freiheitsstrafe bis zu sechs Wochen zu bestrafen. Überwiegen erschwerende Umstände beträchtlich, so kann auch neben einer Freiheitsstrafe eine Geldstrafe verhängt werden.
 
 ## § 62
@@ -856,11 +855,16 @@ Nichtbefolgen einer Weisung
 
 § 69. Ein Dienstgeber, der die Meldung nach § 13 Abs. 5 unterläßt, begeht eine Verwaltungsübertretung und ist hiefür von der Bezirksverwaltungsbehörde mit Geldstrafe bis zu 5 000 S, im Falle der Uneinbringlichkeit mit Ersatzfreiheitsstrafe bis zu zwei Wochen zu bestrafen.
 
-## § 70
-<!-- {"label":"§ 70","id":"NOR12062108","since":"1988-12-01","amended_by":"BGBl. Nr. 598/1988"} -->
+## § 69a
+<!-- {"label":"§ 69a","id":"NOR12064632","since":"1994-03-11","amended_by":"BGBl. Nr. 187/1994"} -->
 
-Subsidiaritätsklausel
-§ 70. Eine Verwaltungsübertretung nach den §§ 60 bis 69 liegt nicht vor, wenn die Tat den Tatbestand einer in die Zuständigkeit der Gerichte fallenden strafbaren Handlung bildet oder nach anderen Verwaltungsstrafbestimmungen mit strengerer Strafe bedroht ist.
+§ 69a. Wer als Meldepflichtiger die Meldung nach § 56 Abs. 1 unterläßt, begeht eine Verwaltungsübertretung und ist hiefür von der Bezirksverwaltungsbehörde mit Geldstrafe bis zu 3 000 S, im Falle der Uneinbringlichkeit mit Ersatzfreiheitsstrafe bis zu zwei Wochen zu bestrafen.
+
+## § 70
+<!-- {"label":"§ 70","id":"NOR12064633","since":"1994-03-11","amended_by":"BGBl. Nr. 187/1994"} -->
+
+**Subsidiaritätsklausel**
+§70. Eine Verwaltungsübertretung nach den §§60 bis 69a liegt nicht vor, wenn die Tat den Tatbestand einer in die Zuständigkeit der Gerichte fallenden strafbaren Handlung bildet oder nach anderen Verwaltungsstrafbestimmungen mit strengerer Strafe bedroht ist.
 
 ## § 71
 <!-- {"label":"§ 71","id":"NOR12061695","since":"1986-12-24"} -->
@@ -909,35 +913,51 @@ Subsidiaritätsklausel
 § 76. Die Mitglieder der Zivildienstoberkommission, die bis zum 31. Dezember 1991 im Amt waren, gelten – ungeachtet des § 44 Abs. 1 zweiter Satz – bis 31. Dezember 1994 als Mitglieder des Zivildienstrates in der bestellten Funktion (Vorsitzender, Berichterstatter, übriges Mitglied).
 
 ## § 76a
-<!-- {"label":"§ 76a","id":"NOR12063928","since":"1992-10-29","amended_by":"BGBl. Nr. 662/1992"} -->
+<!-- {"label":"§ 76a","id":"NOR12064636","since":"1994-03-11","amended_by":"BGBl. Nr. 187/1994"} -->
 
-§ 76a. (1) Mit 1. Jänner 1994 tritt das ZDG 1986, BGBl. Nr. 679/1986, in der vor dem 1. Jänner 1992 geltenden Fassung der Bundesgesetze BGBl. Nr. 336/1987 und BGBl. Nr. 598/1988 wieder in Kraft. Ausgenommen davon sind § 3 Abs. 2 und 3, § 8a Abs. 1, § 25, § 25a, § 26, § 26a, § 27, § 28, § 29, § 30, § 31 Abs. 1 Z 4, 6 und 7, § 32 Abs. 2, § 34 Abs. 1, § 34a, § 37c Abs. 6 letzter Satz, § 39 Abs. 3, § 41 Abs. 2, § 65, § 74 und § 77 Abs. 1 Z 5 und 5a.
-(2) (Verfassungsbestimmung) Mit 1. Jänner 1994 treten § 2 Abs. 1, § 5 Abs. 6 und § 43 Abs. 4 in der vor dem 1. Jänner 1992 geltenden Fassung der Bundesgesetze BGBl. Nr. 336/1987 und BGBl. Nr. 598/1988 wieder in Kraft.
+§ 76a. (Verfassungsbestimmung) (1) Zulässige Anträge auf Befreiung vom Wehrdienst aus Gewissensgründen, die zwischen 1. Jänner 1994 und dem Tag der Kundmachung dieses Bundesgesetzes bei der Stellungskommission oder dem Militärkommando eingebracht wurden, gelten als fristgerecht eingebrachte Zivildiensterklärungen (§ 2).
+(2) Innerhalb eines Monats ab dem der Kundmachung dieses Bundesgesetzes folgenden Tag können
+- 1. taugliche Wehrpflichtige, die weder Angehörige des Präsenzstandes nach § 1 Abs. 3 WG noch seit mehr als zwei Wochen zu einem Präsenzdienst einberufen sind, eine Zivildiensterklärung gemäß §§ 2 und 5 Abs. 2 einbringen;
+- 2. Zivildienstpflichtige, deren Zivildienstpflicht vor dem 31. Dezember 1993 durch Erklärung entstanden ist und denen bis zum Tag der Kundmachung dieses Bundesgesetzes kein Zuweisungsbescheid zugestellt worden ist, einen Antrag gemäß § 7 Abs. 3 stellen.
+(3) Wehrpflichtige, die während des in Abs. 2 genannten Zeitraumes vorübergehend untauglich waren, können innerhalb eines Monates nach Abschluß des Stellungsverfahrens, bei dem sie neuerlich tauglich befunden werden, eine Zivildiensterklärung abgeben.
+(4) Weisen Zivildienstpflichtige bis zur Vollendung des 30. Lebensjahres nach, daß sie einen Dienst von der im § 12b Abs. 1 genannten Art vor dem der Kundmachung dieses Bundesgesetzes folgenden Tag angetreten haben, so erlischt ihre Pflicht, den ordentlichen Zivildienst zu leisten, nach zwölfmonatigem Dienst.
 
 ## § 76b
-<!-- {"label":"§ 76b","id":"NOR12063529","since":"1992-01-01","amended_by":"BGBl. Nr. 675/1991"} -->
+<!-- {"label":"§ 76b","id":"NOR12064637","since":"1994-03-11","amended_by":"BGBl. Nr. 187/1994"} -->
 
-§ 76b. (1) Die vor dem 1. Jänner 1992 nach der bis zu diesem Zeitpunkt geltenden Rechtslage eingebrachten Anträge auf Befreiung von der Wehrpflicht gelten als Erklärung nach § 2 Abs. 1, sofern bis zu diesem Zeitpunkt keine stattgebende Entscheidung getroffen oder der Antrag nicht rechtskräftig ab- oder zurückgewiesen worden ist. Diese sind an den Bundesminister für Inneres zur Entscheidung nach § 5 Abs. 4 weiterzuleiten. Der Zivildienstwerber ist hievon in Kenntnis zu setzen.
-(2) Auf Personen, deren Antrag auf Befreiung von der Wehrpflicht vor dem 1. Jänner 1992 stattgegeben worden ist und die ihren ordentlichen Zivildienst noch nicht oder nicht zur Gänze abgeleistet haben, ist hinsichtlich der Dauer des ordentlichen Zivildienstes - ungeachtet welcher der im § 4a Abs. 1 Z 3 angeführten Einrichtung sie zugewiesen sind - § 7 in der vor dem 1. Juni 1992 geltenden Fassung anzuwenden.
-(3) Personen, deren rechtsgültige Erklärung gemäß § 2 Abs. 1 in Verbindung mit § 5 Abs. 4 nach der durch Art. I des Bundesgesetzes BGBl. Nr. 675/1991 geschaffenen Rechtslage rechtskräftig mit Bescheid festgestellt wurde, gelten auch als zivildienstpflichtig nach den gemäß § 76a mit 1. Jänner 1994 wieder in Kraft tretenden Bestimmungen.
+§ 76b. (1) Der Bundesminister für Inneres hat ohne unnötigen Aufschub, längstens bis zum 15. Dezember 1994 festzustellen (§ 5 Abs. 4) und mit Verordnung kundzumachen, ob zwischen 1. Mai und 31. Oktober 1994 mehr als 3 000 Wehrpflichtige zivildienstpflichtig geworden sind.
+(2) Wird in der Verordnung nach Abs. 1 der Eintritt der Zivildienstpflicht bei mehr als 3 000 Wehrpflichtigen kundgemacht, so treten mit 1. Jänner 1995 folgende Änderungen in Kraft:
+- 1. in § 7 Abs. 2 tritt an die Stelle der Zahl „elf'' die Zahl „zwölf'' und
+- 2. in § 7 Abs. 3 an Stelle der Zahl „zehn'' die Zahl „elf'',
+- 3. in § 23a Abs. 1 Z 2 lit. a an die Stelle der Zahl „elf'' die Zahl „zwölf'' und
+- 4. in § 23a Abs. 1 Z 2 lit. b an die Stelle der Zahl „zehn'' die Zahl „elf''.
 
 ## § 76c
-<!-- {"label":"§ 76c","id":"NOR12063530","since":"1991-12-28","amended_by":"BGBl. Nr. 675/1991"} -->
+<!-- {"label":"§ 76c","id":"NOR12064638","since":"1994-03-11","amended_by":"BGBl. Nr. 187/1994"} -->
 
-§ 76c. Der Landeshauptmann hat bis längstens 1. Februar 1992 die Rechtsträger der vor dem 1. Jänner 1992 anerkannten Einrichtungen bei Setzung einer höchstens mit vier Wochen zu bestimmenden Frist aufzufordern, die für die Entscheidung der Kommission nach § 54a Abs. 2 erforderlichen Angaben zu machen. Diese Angaben sind von ihm mit den Akten des Verwaltungsverfahrens unverzüglich an die Kommission weiterzuleiten.
+§ 76c. (1) (Verfassungsbestimmung) § 1, § 2, § 5 Abs. 5, § 12b Abs. 1 und § 75b in der Fassung des Bundesgesetzes, BGBl. Nr. 187/1994, treten rückwirkend mit 1. Jänner 1994 in Kraft.
+(2) § 3, § 4 Abs. 1, § 4 Abs. 5 und 5a, § 5 Abs. 1 bis 4 und 6, § 5a, § 6 Abs. 1 bis 4, § 7 Abs. 2 bis 5, § 14 Z 3, § 21 Abs. 1, 4 und 5, § 23a Abs. 1 Z 2, § 34b, § 43 Abs. 2 Z 4, § 51 Abs. 1, § 56 Abs. 1, Abschnitt IXa und § 76 in der Fassung des Bundesgesetzes, BGBl. Nr. 187/1994, treten rückwirkend mit 1. Jänner 1994 in Kraft.
+(3) § 16, § 19a Abs. 1 und 3, § 19b, § 23b Abs. 2, § 25a, § 26, § 28 Abs. 2 bis 4 (Z 24 und 25), § 30 (Z 27), § 32 Abs. 4, § 39 Abs. 4 und § 41 Abs. 2 in der Fassung des Bundesgesetzes, BGBl. Nr. 187/1994, treten mit 1. Juni 1994 in Kraft.
+(4) § 8 Abs. 6 in der Fassung des Bundesgesetzes, BGBl. Nr. 187/1994, tritt mit 1. Jänner 1995 in Kraft.
+(5) § 28 Abs. 4 (Z 25), § 29 Abs. 1 zweiter Satz (Z 26) und § 30 Abs. 2 (Z 27) treten mit Ablauf des 31. Mai 1994 außer Kraft.
+
+## § 76d
+<!-- {"label":"§ 76d","id":"NOR12064639","since":"1994-03-11","amended_by":"BGBl. Nr. 187/1994"} -->
+
+§ 76d. Durchführungsverordnungen zu den in § 76c Abs. 3 und 4 genannten Bestimmungen können bereits vor deren Inkrafttreten erlassen werden, treten jedoch frühestens mit den ihre Grundlage bildenden gesetzlichen Bestimmungen in Kraft.
 
 ## § 77
-<!-- {"label":"§ 77","id":"NOR12063532","since":"1992-01-01","amended_by":"BGBl. Nr. 675/1991"} -->
+<!-- {"label":"§ 77","id":"NOR12064640","since":"1994-03-11","amended_by":"BGBl. Nr. 187/1994"} -->
 
 § 77. (1) Mit der Vollziehung dieses Bundesgesetzes ist hinsichtlich
-- 1. der §§ 10 Abs. 2, 37a Abs. 3, 44, 45, 47, 52 Abs. 2, 54 Abs. 1, 54b und 54c die Bundesregierung,
-- 2. der §§ 5 Abs. 2, 3 und 7, 5a Abs. 4 sowie 6 Abs. 5 der Bundesminister für Landesverteidigung,
-- 3. des § 5 Abs. 5 der Bundesminister für Landesverteidigung im Einvernehmen mit dem Bundesminister für Inneres,
+- 1. des § 10 Abs. 2, § 37a Abs. 3, § 44, § 45, § 47, § 52 Abs. 2 sowie § 54 Abs. 1 die Bundesregierung,
+- 2. des § 5 Abs. 1 bis 3, 4 letzter Halbsatz sowie § 6 Abs. 5 der Bundesminister für Landesverteidigung,
+- 3. des § 5a Abs. 3 Z 1 der Bundesminister für Landesverteidigung im Einvernehmen mit dem Bundesminister für Inneres,
 - 4. des § 38 Abs. 4 der Bundesminister für Inneres im Einvernehmen mit dem Bundesminister für Arbeit und Soziales,
 - 5. des § 12a Abs. 1 der Bundesminister für Inneres im Einvernehmen mit dem Bundeskanzler,
 - 5a. des § 12b Abs. 3 der Bundesminister für
 Inneres im Einvernehmen mit dem Bundesminister für auswärtige Angelegenheiten,
-- 6. der §§ 5a Abs. 3, 24, 42, 58, 59 und 71 der Bundesminister für Justiz.
+- 6. der §§ 5a Abs. 2, 24, 42, 58 bis 60 und 71 der Bundesminister für Justiz.
 - 7. der §§ 33 und 35 der Bundesminister für Arbeit und Soziales im Einvernehmen mit dem Bundesminister für Inneres,
 - 8. des § 55 Abs. 2 der Bundesminister für Arbeit und Soziales oder für öffentliche Wirtschaft und Verkehr, je nach Art der Einrichtung,
 - 9. der §§ 51 Abs. 1 letzter Satz und Abs. 2 zweiter Satz und 57 Abs. 1 der Bundesminister für Inneres im Einvernehmen mit dem Bundesminister für Finanzen,
@@ -947,33 +967,25 @@ betraut.
 (2) Mit der Wahrnehmung der dem Bund nach diesem Bundesgesetz als Träger von Privatrechten obliegenden Aufgaben ist der Bundesminister für Inneres betraut.
 
 ## Art. 1
-<!-- {"label":"Art. 1","id":"NOR12160771","since":"1990-07-01"} -->
+<!-- {"label":"Art. 1","id":"NOR12160777","since":"1994-03-11"} -->
 
 **Artikel I**
-**(Verfassungsbestimmung)**
-**(Anm.: aus BGBl. Nr. 453/1990, zu § 26, BGBl. Nr. 679/1986)**
-Die Erlassung und Aufhebung von Vorschriften, wie sie im Artikel II des vorliegenden Bundesgesetzes enthalten sind, sowie die Vollziehung dieser Vorschriften sind auch in den Belangen Bundessache, hinsichtlich derer das Bundes-Verfassungsgesetz in der Fassung von 1929 anderes vorsieht.
+**(Anm.: aus BGBl. Nr. 187/1994, zum BGBl. Nr. 679/1986)**
+- 1. Das Zivildienstgesetz, BGBl. Nr. 679/1986, in der seit 1. Jänner 1994 geltenden Fassung tritt außer Kraft.
+- 2. Das Zivildienstgesetz in der bis 31. Dezember 1993 in Kraft stehenden Fassung tritt mit Ausnahme der §§ 4a und 39a sowie des Abschnittes VIIa wieder in Kraft.
+- 3. (Verfassungsbestimmung) Die §§ 1, 2 Abs. 1, 5 Abs. 6, 12a, 12b, 43 Abs. 4, 75b Abs. 1, 76 Abs. 5 und 76a Abs. 2 ZDG in der seit 1. Jänner 1994 geltenden Fassung treten außer Kraft.
+- 4. (Verfassungsbestimmung) Die §§ 1, 2 Abs. 1, 12a, 12b, 75b Abs. 1 und 76a Abs. 2 ZDG in der bis 31. Dezember 1993 in Kraft stehenden Fassung treten wieder in Kraft.
 
 ## Art. 3
-<!-- {"label":"Art. 3","id":"NOR12160768","since":"1989-06-01","amended_by":"BGBl. Nr. 251/1989"} -->
+<!-- {"label":"Art. 3","id":"NOR12160778","since":"1994-03-11"} -->
 
 **Artikel III**
-**Übergangs- und Schlußbestimmungen**
-**(Anm.: aus BGBl. Nr. 598/1988, zum BGBl. Nr. 679/1986)**
-(1) (Verfassungsbestimmung) Art. I, Art. II Z 1, 4 und 12 dieses Bundesgesetzes treten mit 1. Dezember 1988 in Kraft.
-(2) Im übrigen tritt dieses Bundesgesetz in Kraft:
-- 1. hinsichtlich Art. II Z 9 (§ 8a) mit 1. Feber 1989;
-- 2. hinsichtlich Art. II Z 7 (§ 7 Abs. 2), Z 15 (§ 18a Abs. 1), Z 36 (§ 31 Abs. 8), Z 37 (§ 32 Abs. 1), Z 43 bis 46 (§§ 37b bis 37e) und Z 49 (§ 39 Abs. 1 Z 3) mit 1. Oktober 1989 sowie
-- 3. hinsichtlich aller übrigen Bestimmungen mit 1. Dezember 1988.
-(3) Art. II Z 52 a (§ 43 Abs. 3 Z 6) und Z 55a (§ 53a) treten mit Ablauf des 31. Dezember 1990 außer Kraft.
-(4) Durchführungsverordnungen können bereits vor dem gemäß Abs. 1 und 2 in Betracht kommenden Zeitpunkten erlassen werden, treten jedoch frühestens mit den ihre Grundlage bildenden gesetzlichen Bestimmungen in Kraft.
-(5) Die im Zeitpunkt des Inkrafttretens des § 53a beim Landeshauptmann in den Fällen der §§ 60 bis 69 anhängigen Berufungsverfahren sind von diesem zu entscheiden.
-(6) Zivildienstpflichtigen, die zum Zeitpunkt des Inkrafttretens des § 26a Zivildienst leisten, ist die ihnen bis dahin gemäß § 26 Abs. 3 gebührende Überbrückungshilfe im letzten Monat des Zivildienstes auszuzahlen. § 32 Abs. 2 ist sinngemäß anzuwenden.
-(7) Der Widerruf der Anerkennung einer Einrichtung, die den in § 3 Abs. 2 festgelegten Voraussetzungen nicht mehr entspricht (§ 4 Abs. 4 Z 2), ist vom Landeshauptmann bis spätestens 1. Juli 1989 zu verfügen. Von einem Widerruf kann abgesehen werden, wenn die Einrichtung bereits am 1. Oktober 1988 anerkannt war und sie so eingerichtet ist oder wird, daß der Zivildienstleistende eine dem § 3 entsprechende Dienstleistung erbringen kann.
-(8) Zivildienstleistende, die einer Einrichtung zugewiesen wurden, deren Anerkennung gemäß Abs. 6 rechtskräftig widerrufen wurde, haben ihren ordentlichen Zivildienst bei dieser Einrichtung zur Gänze abzuleisten.
-(9) Mit der Vollziehung dieses Bundesgesetzes ist betraut:
-- 1. hinsichtlich Art. I und III Abs. 1 die Bundesregierung und
-- 2. hinsichtlich Art. III Abs. 2 bis 7 der Bundesminister für Inneres.
+**(Anm.: aus BGBl. Nr. 187/1994, zu BGBl. Nr. 679/1986, insbesondere zu den §§ 2 und 5)**
+- 1. (Verfassungsbestimmung) § 1, § 2, § 5 Abs. 5, § 75b des Zivildienstgesetzes in der Fassung des Bundesgesetzes, BGBl. Nr. 187/1994, treten mit Ablauf des 31. Dezember 1995 außer Kraft.
+- 2. Art. II dieses Bundesgesetzes tritt im übrigen mit Ablauf des 31. Dezember 1995 außer Kraft.
+- 3. (Verfassungsbestimmung) Die in Art. I Z 3 genannten Bestimmungen treten am 1. Jänner 1996 in Kraft.
+- 4. Das Zivildienstgesetz, BGBl. Nr. 679/1986, in der Fassung der in Art. I Z 1 genannten Bestimmungen tritt am 1. Jänner 1996 in Kraft.
+- 5. Männer, deren Zivildienstpflicht gemäß § 2 Abs. 1 in Verbindung mit § 5 Abs. 4 nach der durch Art. I des Bundesgesetzes BGBl. Nr. 675/1991 oder nach der durch Art. II geschaffenen Rechtslage eingetreten ist, gelten auch nach den gemäß Z 3 und 4 mit 1. Jänner 1996 wieder in Kraft tretenden Bestimmungen als zivildienstpflichtig. Sofern diese Zivildienstpflichtigen ihren ordentlichen Zivildienst noch nicht oder nicht vollständig geleistet haben, richtet sich die Dauer des Zivildienstes nach der am 31. Dezember 1995 geltenden Dauer.
 
 ## Art. 34
 <!-- {"label":"Art. 34","id":"NOR12160775","since":"1992-03-01"} -->
