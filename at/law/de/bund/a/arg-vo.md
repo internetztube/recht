@@ -31,9 +31,9 @@ language_status: "official"
 § 3. Diese Verordnung tritt am 1. Juli 1984 in Kraft.
 
 ## Anl. 1
-<!-- {"label":"Anl. 1","id":"NOR12116185","since":"1998-10-23","amended_by":"BGBl. II Nr. 374/1998"} -->
+<!-- {"label":"Anl. 1","id":"NOR12116292","since":"1999-03-13","amended_by":"BGBl. II Nr. 76/1999"} -->
 
-Anlage
+**Anlage**
 Ausnahmen von der Wochenend- und Feiertagsruhe (Ausnahmekatalog)
 I. Urproduktion
 - 1. Bergbau
@@ -127,8 +127,11 @@ Das Schleifen von Preßblechen (Fertigschliff) in kontinuierlicher Fertigung, so
   - a) Eisen- und Stahlgießereien
 Elektro-, Schmelz- und Warmhalteanlagen wie Lichtbogenöfen und Induktionsofenanlagen in Gießereien, die automatische Form- oder Gießanlagen betreiben oder Großgußstücke, deren Auskühlzeit mehr als acht Stunden beträgt, herstellen Beschicken und Anheizen von Schmelzöfen und Schmelzen, Anwärmen der Formen und der Kokillen an Sonn- und Feiertagen ab 18 Uhr, Warmhalten und Nachbehandeln von Großgußstücken mit einer Auskühlzeit von mehr als acht Stunden, Trocknen von Formen, deren Herstellung und Trocknung mehr als fünfeinhalb Tage erfordern, Beaufsichtigen und Warmhalten der Öfen;
   - b) Nichteisenmetallgießereien
-Elektro-, Schmelz- und Warmhalteanlagen wie Induktionsofenanlagen in Nichteisengießereien Beschicken und Anheizen von Schmelzöfen sowie Schmelzen, Anwärmen der Formen und der Kokillen an Sonn- und Feiertagen ab 18 Uhr;
-Warmhalten und Nachbehandeln von Großgußstücken mit einer Auskühlzeit von mehr als acht Stunden, Trocknen von Formen, deren Herstellung und Trocknung mehr als fünfeinhalb Tage erfordern; Beaufsichtigen und Warmhalten der Öfen;
+Elektro-, Schmelz- und Warmhalteanlagen wie Induktionsofenanlagen sowie Fertigungsanlagen wie Induktionserwärmungsanlagen und Druckgießmaschinen im kontinuierlichen, vollautomatisierten Betrieb in Nichteisengießereien;
+Beschicken und Anheizen von Schmelzöfen sowie Schmelzen, Anwärmen der Formen und der Kokillen an Sonn- und Feiertagen ab 18 Uhr;
+Warmhalten und Nachbehandeln von Großgußstücken mit einer Auskühlzeit von mehr als acht Stunden, Trocknen von Formen, deren Herstellung und Trocknung mehr als fünfeinhalb Tage erfordern;
+Beaufsichtigen und Warmhalten der Öfen;
+Beschicken der Induktionserwärmungsanlage mit im Strangguß gerührten feinstkörnigen Aluminium-Bolzenabschnitten, welche nach Vollendung der Erwärmung im Temperaturbereich zwischen Solidus und Liquidus thixotrope Eigenschaften aufweisen und unter stabiler Verarbeitungstemperatur ohne Schwankungsbreiten kontinuierlich und vollautomatisiert in einer Druckgießmaschine oder vergleichbaren Presse verarbeitet werden.
   - c) Umschmelzen von verunreinigten Aluminiumschrotten Vorbereitung der Schrotte auf den Schmelzbetrieb, Beschickung und Betrieb der Schmelz- und Gießöfen, Behandlung der Schmelze, Abgießen zu Massel und Umreifung der Massel.
 - 5. Emaillieren
 Warmhalten oder Fortführen der Glüh- und Brenndauer der eingesetzten Öfen, nicht jedoch das Beschicken und Entleeren.
@@ -259,7 +262,7 @@ Während der Zeit der Zuckerrüben- und Raffinationskampagne
   - e) Abfüllen von Liefergrünsirup und Melasse.
 - 10. Milch und Milchprodukte
   - a) Rohmilch, Rohrahm, Babymilch und molkereimäßig behandelte Milch
-Sammlung, Übernahme, Qualitätskontrolle, molkereimäßige Behandlung, Versand an Be- und Verarbeitungsbetriebe; für Frischmilch „Baby'' zusätzlich noch die Abfüllung;
+Sammlung, Übernahme, Qualitätskontrolle, molkereimäßige Behandlung, Versand an Be- und Verarbeitungsbetriebe; für Frischmilch „Baby“ zusätzlich noch die Abfüllung;
   - b) Milchprodukte
 Belieferung bei Messe-, Sport-, Fest- und marktähnlichen Veranstaltungen sowie an Bäder und Eissalons. Weiters an Sonn- und Feiertagen vor Werktagen ab 18 Uhr Beginn der notwendigen Vorarbeiten und anschließend die Belieferung des Groß- und Kleinhandels sowie sonstiger Großverbraucher mit Milch und Milchprodukten; bei mehreren aneinanderschließenden Sonn- und Feiertagen am letzten Ruhetag auch Abfüllen der Trinkmilch und flüssiger Milchprodukte;
   - c) Butter
