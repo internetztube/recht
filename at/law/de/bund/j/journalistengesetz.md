@@ -31,6 +31,25 @@ language_status: "official"
 **§ 4.**
 Die Kündigungsfrist muß mindestens drei Monate betragen und erhöht sich nach fünfjähriger ununterbrochener Dauer des Arbeitsverhältnisses mit jedem Jahre um einen Monat bis zum Höchstausmaß von einem Jahr.
 
+## § 5
+<!-- {"label":"§ 5","id":"NOR12092357","since":"1927-01-01"} -->
+
+Altersversorgung
+§ 5.
+(Anm.: materiell derogiert durch BGBl. Nr. 388/1926)
+
+## § 6
+<!-- {"label":"§ 6","id":"NOR12092358","since":"1927-01-01"} -->
+
+§ 6.
+(Anm.: materiell derogiert durch BGBl. Nr. 388/1926)
+
+## § 7
+<!-- {"label":"§ 7","id":"NOR12092359","since":"1927-01-01"} -->
+
+§ 7.
+(Anm.: materiell derogiert durch BGBl. Nr. 388/1926)
+
 ## § 8
 <!-- {"label":"§ 8","id":"NOR12092360","since":"1920-02-29"} -->
 
