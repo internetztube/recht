@@ -492,7 +492,7 @@ Auf die in Z 2 angeführte Obergrenze von fünf Jahren zählen auch Zeiten in fr
 ## § 22
 <!-- {"label":"§ 22","id":"NOR40010492","since":"1999-01-01","amended_by":"BGBl. I Nr. 94/2000"} -->
 
-Nebengebühren und Zulagen
+Nebengebühren, Zulagen und Vergütungen
 § 22. (1) Für die Nebengebühren gelten die einschlägigen Bestimmungen für die Bundesbeamten sinngemäß. Die Jubiläumszuwendung für den teilbeschäftigten Vertragsbediensteten ist jedoch nach jenem Teil des seiner Einstufung entsprechenden Monatsentgeltes (und der Kinderzulage) zu bemessen, der seinem durchschnittlichen Beschäftigungsausmaß in seinem bisherigen Dienstverhältnis entspricht.
 (2) Den Vertragsbediensteten des Entlohnungsschemas I und des
 Entlohnungsschemas II gebührt eine Verwaltungsdienstzulage. Sie
@@ -501,12 +501,17 @@ beträgt
 in der Entlohnungsgruppe I Entlohnungsstufe I Schilling
 ---------------------------I----------------------I---------------
 p 1 bis p 5, e, d, c, b I I
----------------------------I----------------------I 1 627
+---------------------------I----------------------I 1 668
 a I 1 bis 8 I
 ---------------------------I----------------------I----------------
-a I ab 9 I 2 068
-(3) Ein Anspruch auf Verwaltungsdienstzulage besteht nicht für Zeiträume, für die ein Anspruch auf die Heeresdienstzulage (§ 68) besteht.
+a I ab 9 I 2 120
+(3) Ein Anspruch auf Verwaltungsdienstzulage besteht nicht für Zeiträume, für die ein Anspruch auf die Heeresdienstzulage nach § 85 besteht.
 (4) Für den Anspruch auf Omnibuslenkerzulage, Pflegedienstzulage und Pflegedienst-Chargenzulage gelten die einschlägigen gesetzlichen Bestimmungen für die Bundesbeamten sinngemäß mit der Maßgabe, daß Vertragsbediensteten des Krankenpflegefachdienstes und Hebammen bis zur Entlohnungsstufe 10 die niedrigere und ab der Entlohnungsstufe 11 die höhere Pflegedienstzulage gebührt.
+(5) § 113a Abs. 6 bis 8 des Gehaltsgesetzes 1956 ist auf Vertragsbedienstete mit der Maßgabe anzuwenden, daß an die Stelle des Monatsbezuges des Beamten das Monatsentgelt des Vertragsbediensteten tritt. Der Bezug einer Leistungsprämie nach dem ersten Satz in Verbindung mit § 113a Abs. 7 des Gehaltsgesetzes 1956 schließt für das betreffende Kalenderjahr den Bezug einer Leistungsprämie nach § 76 aus.
+(6) § 40c Abs. 1 bis 4 und 6 des Gehaltsgesetzes 1956 ist auf entsprechend verwendete Vertragsbedienstete der Entlohnungsgruppe a des Entlohnungsschemas I mit der Maßgabe anzuwenden, dass
+- 1. an die Stelle der im § 40c Abs. 4 des Gehaltsgesetzes 1956 angeführten Arten von Teilbeschäftigungen eine Teilbeschäftigung oder Teilzeitbeschäftigung des Vertragsbediensteten,
+- 2. an die Stelle der im § 40c Abs. 6 des Gehaltsgesetzes 1956 angeführten Zugehörigkeit zum Dienststand das Bestehen des Dienstverhältnisses des Vertragsbediensteten
+tritt.
 
 ## § 22a
 <!-- {"label":"§ 22a","id":"NOR12111994","since":"1996-08-01","amended_by":"BGBl. Nr. 375/1996"} -->
@@ -1701,6 +1706,12 @@ Abgeltung der Lehr- und Prüfungstätigkeit
 Abfertigung des Vertragsassistenten
 § 54e. § 35 Abs. 2 Z 1 ist nicht anzuwenden, wenn die tatsächliche Verwendung als Vertragsassistent ununterbrochen wenigstens vier Jahre gedauert hat. Wurde die tatsächliche Verwendung als Vertragsassistent jedoch deshalb unterbrochen, weil eine dieser Verwendung entsprechende Planstelle vorübergehend nicht zur Verfügung stand, und betragen solche Unterbrechungen nicht mehr als insgesamt drei Monate, so gilt dies nicht als Unterbrechung im Sinne des ersten Satzes. Die Unterbrechungszeiträume sind jedoch in die für den Abfertigungsanspruch und für die Höhe der Abfertigung maßgebende Dauer des Dienstverhältnisses nicht einzurechnen. Bei einer einverständlichen Auflösung des Dienstverhältnisses ist eine Vereinbarung über die Abfertigung nur dann zulässig, wenn das Dienstverhältnis unter den im § 35 Abs. 3 angeführten Voraussetzungen einverständlich aufgelöst wurde und das Dienstverhältnis wenigstens vier Jahre gedauert hat.
 
+## § 54f
+<!-- {"label":"§ 54f","id":"NOR40010557","since":"1999-01-01","amended_by":"BGBl. I Nr. 94/2000"} -->
+
+Abfertigung des Vertragsassistenten
+§ 54f. § 35 Abs. 2 Z 1 ist nicht anzuwenden, wenn die tatsächliche Verwendung als Vertragsassistent ununterbrochen wenigstens vier Jahre gedauert hat. Wurde die tatsächliche Verwendung als Vertragsassistent jedoch deshalb unterbrochen, weil eine dieser Verwendung entsprechende Planstelle vorübergehend nicht zur Verfügung stand, und betragen solche Unterbrechungen nicht mehr als insgesamt drei Monate, so gilt dies nicht als Unterbrechung im Sinne des ersten Satzes. Die Unterbrechungszeiträume sind jedoch in die für den Abfertigungsanspruch und für die Höhe der Abfertigung maßgebende Dauer des Dienstverhältnisses nicht einzurechnen. Bei einer einverständlichen Auflösung des Dienstverhältnisses ist eine Vereinbarung über die Abfertigung nur dann zulässig, wenn das Dienstverhältnis unter den im § 35 Abs. 3 angeführten Voraussetzungen einverständlich aufgelöst wurde und das Dienstverhältnis wenigstens vier Jahre gedauert hat.
+
 ## § 55
 <!-- {"label":"§ 55","id":"NOR12113261","since":"1997-10-01","amended_by":"BGBl. I Nr. 109/1997"} -->
 
@@ -2377,6 +2388,12 @@ Die §§ 47a bis 47c samt Überschrift treten mit Ablauf des 31. August 2003 au�
 - 1. gebühren dem Vertragsbediensteten im Falle des Abs. 1 die der Bezeichnung nach nächstniedrigere Entlohnungsstufe und derselbe Vorrückungstermin,
 - 2. vermindert sich im Falle des Abs. 2 der zu berücksichtigende Zeitraum um zwei Jahre.
 
+## § 78
+<!-- {"label":"§ 78","id":"NOR40010594","since":"1999-01-01","amended_by":"BGBl. I Nr. 94/2000"} -->
+
+Exekutivdienstzulage und Vergütungen
+§ 78. § 40a Abs. 1 und 3 bis 5, § 40b Abs. 1, 2, 4, 4a und 5 und § 40c Abs. 1 bis 4 und 6 des Gehaltsgesetzes 1956 sind auf entsprechend verwendete Vertragsbedienstete der Entlohnungsschemata v und h mit der Maßgabe anzuwenden, dass an die Stelle der im § 40b Abs. 5 und im § 40c Abs. 4 des Gehaltsgesetzes 1956 angeführten Arten von Teilbeschäftigungen eine Teilbeschäftigung oder Teilzeitbeschäftigung des Vertragsbediensteten tritt. § 40c Abs. 6 des Gehaltsgesetzes 1956 ist auf entsprechend verwendete Vertragsbedienstete des Entlohnungsschemas v mit der Maßgabe anzuwenden, dass an die Stelle der Zugehörigkeit zum Dienststand das Bestehen des Dienstverhältnisses des Vertragsbediensteten tritt.
+
 ## § 79
 <!-- {"label":"§ 79","id":"NOR12116844","since":"1999-01-01","amended_by":"BGBl. I Nr. 10/1999"} -->
 
@@ -2424,6 +2441,14 @@ gestellt werden.
 - 1. der Abs. 9 und 9a für Zeiten entstehen, die vor dem 1. August 2003 liegen, ist der Zeitraum vom 17. Juni 1998 bis zum 31. Juli 2003
 - 2. des Abs. 10 für Zeiten entstehen, die vor dem 1. August 2002 liegen, ist der Zeitraum vom 14. Juli 1997 bis zum 31. Juli 2002
 nicht auf die dreijährige Verjährungsfrist des § 18a anzurechnen.
+
+## § 83
+<!-- {"label":"§ 83","id":"NOR40010814","since":"1999-01-01","amended_by":"BGBl. I Nr. 94/2000"} -->
+
+Karenzurlaub
+§ 83. (1) Auf Karenzurlaube, die vor dem 1. Mai 1995 angetreten worden sind, ist § 29b Abs. 6 in der bis zum Ablauf des 30. April 1995 geltenden Fassung weiterhin anzuwenden.
+(2) Auf Karenzurlaube, die gemäß § 29b in der bis zum Ablauf des 30. Juni 1997 geltenden Fassung gewährt worden sind, ist § 29b in dieser Fassung weiterhin anzuwenden.
+(3) § 219 Abs. 5b und 5c BDG 1979 ist auf Vertragslehrer mit der Maßgabe anzuwenden, dass im Fall des Abs. 5c an die Stelle der Bezugnahme auf § 75a Abs. 2 Z 2 BDG 1979 die Bezugnahme auf § 29c Abs. 4 Z 2 tritt.
 
 ## § 84
 <!-- {"label":"§ 84","id":"NOR12116855","since":"1999-01-01","amended_by":"BGBl. I Nr. 10/1999"} -->
