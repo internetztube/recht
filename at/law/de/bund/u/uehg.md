@@ -82,13 +82,3 @@ Artikel I
 
 § 11. (1) Die §§ 1, 2 bis 4, 5 Abs. 1, 6, 9 und 10 in der Fassung des Bundesgesetzes BGBl. I Nr. 47/1997 treten mit 1. Juli 1997 in Kraft. Für Ansprüche auf Karenzurlaubshilfe auf Grund von Geburten vor dem 1. Juli 1997 gilt dieses Bundesgesetz weiterhin in der Fassung der Kundmachung BGBl. Nr. 300/1993.
 (2) § 10 Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 61/1997 tritt mit 1. Juli 1997 in Kraft.
-
-## Art. 4 § 10
-<!-- {"label":"Art. 4 § 10","id":"NOR12094890","since":"1963-07-27"} -->
-
-Artikel IV
-§ 10. (1) Mit der Vollziehung der §§ 1 bis 3 und 6 Z 1 ist das Bundesministerium für soziale Verwaltung im Einvernehmen mit dem Bundeskanzleramt betraut.
-(2) Mit der Vollziehung des § 4 ist das Bundesministerium für soziale Verwaltung betraut.
-(3) Mit der Vollziehung der §§ 5, 7 und 8 ist das Bundesministerium für Finanzen betraut.
-(4) Mit der Vollziehung des § 6 Z 2 ist, soweit die Vollziehung nicht den Ländern obliegt, das Bundesministerium für soziale Verwaltung im Einvernehmen mit dem Bundesministerium für Unterricht, soweit es sich jedoch um Dienstverhältnisse handelt, die eine Tätigkeit an land- und forstwirtschaftlichen Berufs- oder anderen Fachschulen betreffen, im Einvernehmen mit dem Bundesministerium für Land- und Forstwirtschaft betraut.
-(5) Mit der Vollziehung des § 9 ist jedes Bundesministerium und zwar insoweit betraut, als es oberste Dienstbehörde ist.
