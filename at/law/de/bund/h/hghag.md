@@ -243,7 +243,7 @@ Das Entgelt der Dienstnehmer darf aus Anlaß der gemäß den vorstehenden Z 1 od
 (2) Das Bundesgesetz vom 26. Februar 1920, StGBl. Nr. 101, über den Dienstvertrag der Hausgehilfen (Hausgehilfengesetz) in der geltenden Fassung wird außer Kraft gesetzt.
 
 ## § 27
-<!-- {"label":"§ 27","id":"NOR40009481","since":"2000-07-08","amended_by":"BGBl. I Nr. 44/2000"} -->
+<!-- {"label":"§ 27","id":"NOR40022535","since":"2001-08-08","amended_by":"BGBl. I Nr. 98/2001"} -->
 
 **Inkraftsetzung und Vollziehung.**
 § 27. (1) Dieses Bundesgesetz tritt am 1. September 1962 in Kraft.
@@ -255,6 +255,7 @@ Das Entgelt der Dienstnehmer darf aus Anlaß der gemäß den vorstehenden Z 1 od
 (7) § 11a in der Fassung des Bundesgesetzes BGBl. I Nr. 44/2000 tritt mit 1. Juli 2000 in Kraft.
 (8) § 10 Abs. 1 und 6 in der Fassung des Bundesgesetzes BGBl. I Nr. 44/2000 tritt mit 1. Jänner 2001 in Kraft und ist auf Dienstverhinderungen anzuwenden, die in nach dem 31. Dezember 2000 begonnenen Arbeitsjahren eingetreten sind.
 (9) § 16 Abs. 1 und Abs. 3 bis 5 in der Fassung des Bundesgesetzes BGBl. I Nr. 44/2000 tritt mit 1. Jänner 2001 in Kraft.
+(10) § 23 in der Fassung des Bundesgesetzes BGBl. I Nr. 98/2001 tritt mit 1. Jänner 2002 in Kraft.
 ---------------------------------------------------------------------
 *1) Die Kundmachung des Abkommens und seines Inkrafttretens wird zu einem späteren Zeitpunkt erfolgen.
 
