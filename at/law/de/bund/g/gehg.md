@@ -2862,7 +2862,7 @@ Außerordentliche Vorrückung und Dienstalterszulage
 <!-- {"label":"§ 105","id":"NOR12113914","since":"1996-06-01","amended_by":"BGBl. I Nr. 61/1997"} -->
 
 Dienstzulage, Dienstabgeltung
-§ 105. (1) Dem Beamten des Post- und Fernmeldewesens, der dauernd mit der Ausübung einer im Abs. 2 oder in einer Verordnung gemäß Abs. 3 angeführten Funktion des PTA-Bereiches betraut ist, gebührt eine ruhegenußfähige Dienstzulage. Sie beträgt:
+§ 105. (1) Dem Beamten des Post- und Fernmeldewesens im PTA-Bereich, der dauernd mit der Ausübung einer im Abs. 2 oder in einer Verordnung gemäß Abs. 3 angeführten Funktion des PTA-Bereiches betraut ist, gebührt eine ruhegenußfähige Dienstzulage. Sie beträgt:
 ---------------------------------------------------------------------
 in den Gehaltsstufen ab der
 auf Arbeitsplätzen in der ---------------------- Gehalts-
@@ -2893,6 +2893,20 @@ PT 3 2 1 048 2 095 3 142
 PT 4 1 669 973 1 420
 ---------------------------------------------------------------------
 PT 5 1 299 449 601
+(1a) Dem Beamten des Post- und Fernmeldewesens in der Fernmeldehoheitsverwaltung, der dauernd mit der Ausübung einer im Abs. 2 oder in einer Verordnung gemäß Abs. 3 angeführten Funktion der Fernmeldehoheitsverwaltung betraut ist, gebührt eine ruhegenußfähige Dienstzulage. Sie beträgt:
+---------------------------------------------------------------------
+auf Arbeits- in den Gehalts- ab der
+plätzen der in der Dienst- stufen Gehalts-
+Verwendungs- zulagengruppe ------------------------- stufe 15
+gruppen 1 bis 10 11 bis 14
+-------------------------
+Schilling
+---------------------------------------------------------------------
+S 12 905 24 640 39 424
+PT 1 1b 8 524 14 207 25 573
+2 8 524 11 366 22 729
+3 7 813 10 655 14 207
+Für die Beamten der Dienstzulagengruppen 1 bis 3b der Verwendungsgruppe PT 2 und der Dienstzulagengruppen 1 und 2 der Verwendungsgruppe PT 3 der Fernmeldehoheitsverwaltung richten sich die Ansprüche auf Dienstzulage nach Abs. 1.
 (2) Den Dienstzulagengruppen werden folgende Richtfunktionen zugewiesen:
 1. in der Verwendungsgruppe PT 1:
 1.1. in der Dienstzulagengruppe S:
@@ -2955,9 +2969,7 @@ Referent B in der Generaldirektion der PTA und Referent B 1 in einer Direktion d
 Referent B im Fernmeldezentralbüro,
 2.4. in der Dienstzulagengruppe 2:
 2.4.1. im Verwaltungsdienst:
-Leiter einer Service-Abteilung im Rechenzentrum
-2.4.1. im Verwaltungsdienst:
-Stellvertreter des Leiters des Rechenzentrums,
+Leiter einer Service-Abteilung im Rechenzentrum,
 2.4.2. im Postdienst:
 Leiter eines Postamtes I. Klasse, zweiter Stufe,
 2.4.3. im Postautodienst:
@@ -3033,11 +3045,13 @@ Heimaufsicht in einem Lehrlingswohnheim,
 5.1.1. im Postdienst:
 Leiter eines Postamtes III. Klasse.
 (3) Durch Verordnung sind den Dienstzulagengruppen weitere Funktionen zuzuordnen, die den im Abs. 2 angeführten Richtfunktionen hinsichtlich ihrer Bedeutung und der mit ihrer Ausübung verbundenen Verantwortung gleichzuhalten sind. Bei der Zuordnung der Funktionen sind insbesondere Art und Schwierigkeit der Tätigkeit, der Umfang des Aufgabenbereiches, die dem Arbeitsplatzinhaber in seinem Aufgabenbereich eingeräumte Selbständigkeit, die Verfügungsberechtigung, die Eigenverantwortlichkeit der Tätigkeit und die organisatorische Stellung des Arbeitsplatzes zu berücksichtigen. Diese Verordnung ist vom Bundesminister für Finanzen zu erlassen.
-(4) Durch die für die Verwendungsgruppe PT 1 und für die Dienstzulagengruppe S der Verwendungsgruppe PT 2 vorgesehene Dienstzulage gelten alle Mehrleistungen des Beamten in zeitlicher und mengenmäßiger Hinsicht als abgegolten. Jeweils die Hälfte dieser Dienstzulage gilt als Abgeltung für zeitliche Mehrleistungen.
+(4) Durch die für die Verwendungsgruppe PT 1 und für die Dienstzulagengruppe S der Verwendungsgruppe PT 2 vorgesehene Dienstzulage gelten alle Mehrleistungen des Beamten in zeitlicher und mengenmäßiger Hinsicht als abgegolten. Es gelten
+- 1. für die Beamten des PTA-Bereiches 35% und
+- 2. für die Beamten der Fernmeldehoheitsverwaltung 31,52% dieser Dienstzulage als Abgeltung für zeitliche Mehrleistungen.
 (5) Dem Beamten des Post- und Fernmeldewesens, der dauernd mit der Ausübung einer der nachstehend angeführten Verwendungen betraut ist, gebührt eine ruhegenußfähige Dienstzulage. Sie beträgt:
 ---------------------------------------------------------------------
-auf Arbeitsplätzen in der
-der Verwendungs- Dienstzulagen- für die Verwendung Schilling
+auf Arbeitsplätzen in der der Verwendungs- Dienstzulagen-
+für die Verwendung Schilling
 gruppe gruppe als (im)
 ---------------------------------------------------------------------
 A Bautruppführer 897
