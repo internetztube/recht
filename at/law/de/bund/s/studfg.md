@@ -509,13 +509,18 @@ Anträge
 (8) Ein Antrag auf Studienbeihilfe kann bereits einen Monat vor der Antragsfrist gemäß Abs. 2 gestellt werden, wenn der Studierende für denselben Zeitraum auch Beihilfe für ein Auslandsstudium beantragt hat.
 
 ## § 40
-<!-- {"label":"§ 40","id":"NOR12124001","since":"1992-09-01"} -->
+<!-- {"label":"§ 40","id":"NOR12126014","since":"1995-08-05","amended_by":"BGBl. Nr. 513/1995"} -->
 
 Nachweispflichten
 § 40. (1) Personen, deren Einkommen und Vermögen zur Ermittlung der sozialen Bedürftigkeit nachzuweisen ist, haben dem Beihilfenwerber die erforderlichen Nachweise zur Verfügung zu stellen oder auf Verlangen der im Studienbeihilfenverfahren tätigen Behörden die für den Anspruch auf Studienbeihilfe bedeutsamen Umstände bekanntzugeben. Ist dem Studierenden die Beibringung der notwendigen Unterlagen nicht möglich oder nicht zumutbar, sind sie auf seinen Antrag von der Studienbeihilfenbehörde beizuschaffen. Die Träger der Sozialversicherung (deren Hauptverband) haben über Ersuchen der im Studienbeihilfenverfahren tätigen Behörden im Einzelfall die Arbeitgeber von Personen, deren Einkommen und Vermögen zur Ermittlung der sozialen Bedürftigkeit nachzuweisen sind, bekanntzugeben.
 (2) Arbeitgeber, bezugsliquidierende und sonstige Stellen, die Beträge im Sinne der §§ 8 und 9 anweisen, haben alle Angaben, die zur Feststellung der sozialen Bedürftigkeit notwendig sind, binnen vier Wochen mitzuteilen. Diese und die gemäß Abs. 1 bescheidmäßig festgestellten Verpflichtungen können von den Vollstreckungsbehörden nach dem Verwaltungsvollstreckungsgesetz 1991 - VVG, BGBl. Nr. 53, erzwungen werden.
 (3) Die Abgabenbehörden haben für Personen, deren Einkommen und Vermögen zur Beurteilung der sozialen Bedürftigkeit heranzuziehen sind, im Rahmen ihres Wirkungsbereiches im Ermittlungsverfahren festgestellte und für die Abgabenfestsetzung bedeutsame Daten über Anfrage den im Studienbeihilfenverfahren tätigen Behörden bekanntzugeben, wenn der Beihilfenwerber seiner Mitwirkungsverpflichtung im Verfahren vor der Studienbeihilfenbehörde nicht oder nicht ausreichend nachgekommen ist. Die abgabenrechtliche Geheimhaltungspflicht des § 48a BAO gilt sinngemäß. Die Auskunftspflicht der Abgabenbehörden erstreckt sich nicht auf Daten, die aus Abgabenbescheiden ersichtlich sind, wenn diese Bescheide der Studienbeihilfenbehörde vorliegen.
 (4) Offenlegungen, Meldungen und Nachweise nach diesem Bundesgesetz müssen vollständig und wahrheitsgetreu erfolgen.
+(5) (Anm.: tritt mit 1. 9. 1995 in Kraft)
+(6) (Anm.: tritt mit 1. 9. 1995 in Kraft)
+(7) (Anm.: tritt mit 1. 9. 1995 in Kraft)
+(8) Die Beschreibung der Daten, der Beginn und die Durchführung des automationsunterstützten Datenverkehrs gemäß Abs. 6 und 7 sind vom Bundesminister für Wissenschaft, Forschung und Kunst im Einvernehmen mit dem für die jeweilige Einrichtung zuständigen Bundesminister nach Maßgabe der technischen und organisatorischen Möglichkeiten durch Verordnung zu bestimmen.
+(9) Der Studienbeihilfenbehörde sind Verknüpfungen der nach Abs. 5 bis 7 ermittelten Daten gestattet.
 
 ## § 41
 <!-- {"label":"§ 41","id":"NOR12124002","since":"1992-09-01"} -->
@@ -883,11 +888,11 @@ Strafbestimmungen
 (7) Für Schüler, die Ausbildungen in den gehobenen medizinisch-technischen Diensten nach dem Krankenpflegegesetz, BGBl. Nr. 102/1961, absolvieren, gelten hinsichtlich der Zuerkennung von Studienförderungsmaßnahmen die Bestimmungen für Studierende an medizinisch-technischen Akademien.
 
 ## § 75
-<!-- {"label":"§ 75","id":"NOR12125540","since":"1994-09-01","amended_by":"BGBl. Nr. 619/1994"} -->
+<!-- {"label":"§ 75","id":"NOR12126017","since":"1995-08-05","amended_by":"BGBl. Nr. 513/1995"} -->
 
 Übergangsbestimmungen
 § 75. (1) Für die Beurteilung der sozialen Bedürftigkeit auf Grund von Einkommen in den Kalenderjahren vor 1994 gelten die §§ 9, 10 und 11 Abs. 1 in der bis zum 31. August 1994 geltenden Fassung weiterhin.
-(2) Auf Studierende, denen in den Studienjahren 1986/87 und 1987/88 mindestens ein Semester Studienbeihilfe gewährt worden ist, sind die Bestimmungen des § 6 Z 4, § 20 Abs. 2, § 21 Abs. 2 und des § 30 Abs. 3 dieses Bundesgesetzes für das gewählte Studium nicht anzuwenden.
+(2) An Studienbeihilfenbezieher, die am 1. Mai 1995 auf Grund eines rechtskräftigen Bescheides Anspruch auf Studienbeihilfe haben, ist die Studienbeihilfe ab diesem Zeitpunkt unter Berücksichtigung der geänderten Höhe der Familienbeihilfe auszubezahlen, ohne daß es hiezu eines Erhöhungsantrages bedarf.
 (3) Auf Studierende, die vor Inkrafttreten dieses Bundesgesetzes ihr Studium nach Ablegung der ersten Diplomprüfung gewechselt haben, ist anstelle des § 17 dieses Bundesgesetzes der § 2 Abs. 3 lit. a des Studienförderungsgesetzes 1983 in der bis zum Inkrafttreten dieses Bundesgesetzes geltenden Fassung anzuwenden.
 (4) Studierende, die nach den Vorschriften des Studienförderungsgesetzes 1983 die erforderlichen Zeiten des Selbsterhaltes bereits nachgewiesen haben, sind als Selbsterhalter im Sinne dieses Bundesgesetzes anzusehen.
 (5) Ansprüche auf Studienförderungsmaßnahmen, die vor Inkrafttreten dieses Bundesgesetzes geltend gemacht wurden, sind nach den Bestimmungen des Studienförderungsgesetzes 1983 zu beurteilen.
