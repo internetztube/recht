@@ -135,19 +135,20 @@ language_status: "official"
 § 15. An den Volks- und Hauptschulen mit slowenischer Unterrichtssprache ist der Unterricht auf allen Schulstufen in slowenischer Unterrichtssprache zu erteilen, doch ist die deutsche Sprache als Pflichtgegenstand mit sechs Wochenstunden zu führen.
 
 ## Art. 3 § 16
-<!-- {"label":"Art. 3 § 16","id":"NOR12118258","since":"1988-09-01","amended_by":"BGBl. Nr. 326/1988"} -->
+<!-- {"label":"Art. 3 § 16","id":"NOR40019363","since":"2001-09-01","amended_by":"BGBl. I Nr. 76/2001"} -->
 
-§ 16. (1) An den zweisprachigen Volksschulen (Volksschulklassen, Volksschulabteilungen) ist der gesamte Unterricht auf der Vorschulstufe sowie auf den ersten drei Schulstufen in annähernd gleichem Ausmaß in deutscher und slowenischer Sprache zu erteilen; von der vierten Schulstufe an ist der Unterricht - unbeschadet des Abs. 2 - in deutscher Sprache zu erteilen, doch ist die slowenische Sprache mit vier Wochenstunden als Pflichtgegenstand zu führen. In Volksschulklassen mit deutschsprachigen und zweisprachigen Abteilungen ist der deutschsprachige Unterricht soweit wie möglich für alle Schüler der betreffenden Schulstufen gemeinsam zu erteilen.
+§ 16. (1) An den zweisprachigen Volksschulen (Volksschulklassen, Volksschulabteilungen) ist der gesamte Unterricht auf der Vorschulstufe sowie auf den ersten vier Schulstufen in annähernd gleichem Ausmaß in deutscher und slowenischer Sprache zu erteilen; von der 5. Schulstufe an ist der Unterricht – unbeschadet des Abs. 2 – in deutscher Sprache zu erteilen, doch ist die slowenische Sprache mit vier Wochenstunden als Pflichtgegenstand zu führen. In Volksschulklassen mit deutschsprachigen und zweisprachigen Abteilungen ist der deutschsprachige Unterricht soweit wie möglich für alle Schüler der betreffenden Schulstufen gemeinsam zu erteilen.
 (2) Der Religionsunterricht ist auf allen Schulstufen der zweisprachigen Volksschulen (Volksschulklassen, Volksschulabteilungen) für die gemäß § 13 zum zweisprachigen Unterricht angemeldeten Schüler in deutscher und in slowenischer Sprache zu erteilen.
+(2a) Im Jahreszeugnis der 4. Klasse der zweisprachigen Volksschulen ist im Pflichtgegenstand „Deutsch, Slowenisch, Lesen“ im Hinblick auf § 40 Abs. 1 des Schulorganisationsgesetzes, BGBl. Nr. 242/1962, zusätzlich die Beurteilung in „Deutsch, Lesen“ gesondert auszuweisen.
 (3) An den in Hauptschulen mit deutscher Unterrichtssprache eingerichteten Abteilungen für den Unterricht in slowenischer Sprache ist die slowenische Sprache auf allen Schulstufen mit vier Wochenstunden als Pflichtgegenstand zu führen.
 
 ## Art. 3 § 16a
-<!-- {"label":"Art. 3 § 16a","id":"NOR12127962","since":"1999-09-01","amended_by":"BGBl. I Nr. 137/1998"} -->
+<!-- {"label":"Art. 3 § 16a","id":"NOR40019364","since":"2001-09-01","amended_by":"BGBl. I Nr. 76/2001"} -->
 
 § 16a. Für die zweisprachigen Volksschulen (Volksschulklassen, Volksschulabteilungen) gelten im Sinne des § 14 Abs. 1 folgende Sonderbestimmungen:
-- 1. Die Zahl der Schüler in einer Klasse auf der Vorschulstufe und der 1. bis 3. Schulstufe darf sieben Schüler nicht unterschreiten und 20 Schüler nicht übersteigen;
-- 2. sind auf der 1. bis 3 Schulstufe mindestens je neun Kinder zum zweisprachigen Unterricht angemeldet bzw. nicht angemeldet, so sind auf diesen Schulstufen Parallelklassen zu führen;
-- 3. in Klassen der 1. bis 3. Schulstufe, in welchen zum zweisprachigen Unterricht angemeldete Schüler gemeinsam mit nicht angemeldeten Schülern unterrichtet werden, ist ein weiterer Lehrer zur eigenständigen und verantwortlichen Unterrichts- und Erziehungsarbeit in Pflichtgegenständen (ausgenommen Religion) für 14 Wochenstunden zu bestellen (Zweitlehrer); sofern zur Erreichung des vollen Ausmaßes der Lehrverpflichtung der Einsatz des Zweitlehrers in dieser Verwendung in einer weiteren Klasse erforderlich ist, ist das Ausmaß der Verwendung als Zweitlehrer in den einzelnen Klassen mit Zustimmung der Schulbehörde erster Instanz entsprechend zu vermindern, wobei das Ausmaß die Hälfte des für die Pflichtgegenstände (ausgenommen Religion) in den betreffenden Schulstufen vorgesehenen Wochenstundenausmaßes nicht unterschreiten darf;
+- 1. Die Zahl der Schüler in einer Klasse auf der Vorschulstufe und der 1. bis 4. Schulstufe darf sieben Schüler nicht unterschreiten und 20 Schüler nicht übersteigen;
+- 2. sind auf der 1. bis 4. Schulstufe mindestens je neun Kinder zum zweisprachigen Unterricht angemeldet bzw. nicht angemeldet, so sind auf diesen Schulstufen Parallelklassen zu führen;
+- 3. in Klassen der 1. bis 4. Schulstufe, in welchen zum zweisprachigen Unterricht angemeldete Schüler gemeinsam mit nicht angemeldeten Schülern unterrichtet werden, sind weitere Lehrer zur eigenständigen und verantwortlichen Unterrichts- und Erziehungsarbeit in Pflichtgegenständen (ausgenommen Religion) für durchschnittlich 14 Wochenstunden zu bestellen (Teamlehrer); das Ausmaß der Verwendung als Teamlehrer in den einzelnen Klassen darf zehn Wochenstunden nicht unterschreiten; wenn die Teamlehrer die gesamte Unterrichts- und Erziehungsarbeit gemeinsam leisten, haben sie die Aufgaben des klassenführenden Lehrers gemeinsam wahrzunehmen;
 - 4. für gemäß § 13 zum zweisprachigen Unterricht angemeldete Schüler, deren Kenntnis der slowenischen Sprache nicht ausreichend ist, ist ein zusätzlicher Förderunterricht in Slowenisch anzubieten, der ab drei Schülern (erforderlichenfalls schulstufenübergreifend) zu führen ist.
 
 ## Art. 3 § 17
@@ -283,7 +284,7 @@ einzurichten.
 § 35. Die Verordnung der Provisorischen Kärntner Landesregierung vom 3. Oktober 1945 in der Fassung des Beschlusses vom 31. Oktober 1945 zur Neugestaltung der zweisprachigen Volksschulen im südlichen Gebiete Kärntens, Verordnungsblatt für das Schulwesen in Kärnten Nr. 1/1946, und unter Berücksichtigung der Erlässe des Landesschulrates für Kärnten vom 22. September 1958, Z. 4337, vom 27. Oktober 1958, Z. 4964, und vom 11. November 1958, Z. 5468, tritt an dem der Kundmachung dieses Bundesgesetzes folgenden Tag insoweit außer Kraft, als sie zu den an diesem Tage wirksam werdenden Bestimmungen dieses Bundesgesetzes in Widerspruch steht; mit dem Wirksamwerden des Artikels III dieses Bundesgesetzes tritt sie zur Gänze außer Kraft.
 
 ## Art. 7 § 36
-<!-- {"label":"Art. 7 § 36","id":"NOR12127967","since":"1998-08-19","amended_by":"BGBl. I Nr. 137/1998"} -->
+<!-- {"label":"Art. 7 § 36","id":"NOR40019366","since":"2001-09-01","amended_by":"BGBl. I Nr. 76/2001"} -->
 
 § 36. (1) (Verfassungsbestimmung.) Mit der Vollziehung des Artikels I und des § 34 Abs. 1 dieses Bundesgesetzes ist die Bundesregierung betraut.
-(2) Mit der Vollziehung der übrigen Bestimmungen dieses Bundesgesetzes ist der Bundesminister für Unterricht und kulturelle Angelegenheiten betraut.
+(2) Mit der Vollziehung der übrigen Bestimmungen dieses Bundesgesetzes ist der Bundesminister für Bildung, Wissenschaft und Kultur betraut.
