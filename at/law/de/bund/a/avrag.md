@@ -56,6 +56,11 @@ language_status: "official"
 (6) Jede Änderung der Angaben gemäß Abs. 2 und 3 ist dem Arbeitnehmer unverzüglich, spätestens jedoch einen Monat nach ihrem Wirksamkeitsbeginn schriftlich mitzuteilen, es sei denn, die Änderung erfolgte durch Änderung von Gesetzen oder Normen der kollektiven Rechtsgestaltung, auf die gemäß Abs. 5 verwiesen wurde.
 (7) Hat das Arbeitsverhältnis bereits bei Inkrafttreten dieses Bundesgesetzes bestanden, so ist dem Arbeitnehmer auf sein Verlangen binnen zwei Monaten ein Dienstzettel gemäß Abs. 1 bis 3 auszuhändigen. Eine solche Verpflichtung des Arbeitgebers besteht nicht, wenn ein früher ausgestellter Dienstzettel oder ein schriftlicher Arbeitsvertrag alle nach diesem Bundesgesetz erforderlichen Angaben enthält.
 
+## § 2a
+<!-- {"label":"§ 2a","id":"NOR40014851","since":"2001-01-01","amended_by":"BGBl. I Nr. 2/2001"} -->
+
+§ 2a. Vorteile aus Beteiligungen am Unternehmen des Arbeitgebers oder mit diesem verbundenen Konzernunternehmen und Optionen auf den Erwerb von Arbeitgeberaktien sind nicht in die Bemessungsgrundlagen für Entgeltfortzahlungsansprüche und Beendigungsansprüche einzubeziehen.
+
 ## § 3
 <!-- {"label":"§ 3","id":"NOR12107361","since":"1993-07-01"} -->
 
