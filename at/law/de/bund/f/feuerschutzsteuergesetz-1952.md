@@ -61,10 +61,10 @@ Steuerschuldner
 (4) Der Versicherer (§5 Abs.1) oder der Bevollmächtigte (§5 Abs.2) ist verpflichtet, zur Feststellung der Steuer und der Grundlage ihrer Berechnung im Inland Aufzeichnungen zu führen. Diese müssen alle Angaben enthalten, die für die Berechnung der Steuer von Bedeutung sind. Ausländische Versicherer, die im Inland gelegene Risken versichern (§1 Abs.1 und 4), haben auf Anforderung dem Finanzamt für Gebühren und Verkehrsteuern in Wien ein vollständiges Verzeichnis dieser Versicherungsverhältnisse mit allen Angaben, die für die Berechnung der Steuer von Bedeutung sind, zu übermitteln. Diese Verpflichtung besteht auch dann, wenn der Versicherer die Voraussetzungen für die Steuerpflicht oder für die Steuerentrichtung nicht für gegeben hält.
 
 ## § 7
-<!-- {"label":"§ 7","id":"NOR12056039","since":"1997-11-29","amended_by":"BGBl. I Nr. 130/1997"} -->
+<!-- {"label":"§ 7","id":"NOR12057818","since":"1999-07-15","amended_by":"BGBl. I Nr. 106/1999"} -->
 
-Erstattung der Steuer
-§ 7. Wird das Versicherungsentgelt ganz oder zum Teil zurückgewährt, weil die Versicherung vorzeitig aufhört oder das Versicherungsentgelt herabgesetzt worden ist, so wird die Steuer auf Antrag insoweit erstattet, als sie bei Berücksichtigung dieser Umstände nicht zu erheben gewesen wäre.
+**Erstattung der Steuer**
+§ 7. Wird das Versicherungsentgelt ganz oder zum Teil zurückgewährt, weil die Versicherung vorzeitig aufhört oder das Versicherungsentgelt herabgesetzt worden ist, so wird die Steuer auf Antrag insoweit erstattet, als sie bei Berücksichtigung dieser Umstände nicht zu erheben gewesen wäre. Versicherer (§ 5 Abs. 1) und Bevollmächtigte (§ 5 Abs. 2) können den Erstattungsbetrag selbst berechnen und vom Gesamtsteuerbetrag absetzen.
 
 ## § 8
 <!-- {"label":"§ 8","id":"NOR12056040","since":"1997-11-29","amended_by":"BGBl. I Nr. 130/1997"} -->
