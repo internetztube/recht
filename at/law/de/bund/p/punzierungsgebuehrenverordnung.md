@@ -79,10 +79,11 @@ language_status: "official"
 (2) Die Punzierungskontrollgebühr ist zunächst getrennt nach der in § 3 Z 1 bis Z 6 vorgesehenen Gliederung zu berechnen, sodann ist jeweils die Summe der sich gemäß § 3 Z 1 und Z 4, gemäß § 3 Z 2 und Z 5 und gemäß § 3 Z 3 und Z 6 ergebenden Beträge und sodann eine Summe dieser Beträge zu bilden.
 
 ## § 6
-<!-- {"label":"§ 6","id":"NOR40026899","since":"2001-12-29","amended_by":"BGBl. II Nr. 485/2001"} -->
+<!-- {"label":"§ 6","id":"NOR40051853","since":"2004-04-21","amended_by":"BGBl. II Nr. 164/2004"} -->
 
 § 6. (1) Diese Verordnung tritt mit 1. April 2001 in Kraft.
 (2) Die §§ 1, 2, 3 und 5 Abs. 2 in der Fassung BGBl. II Nr. 485/2001 treten mit 1. Jänner 2002 in Kraft. Die Anlage I in der Fassung BGBl. II Nr. 485/2001 tritt mit 1. Jänner 2002 mit der Maßgabe in Kraft, dass Punzierungskontrollgebührenanmeldungen, die das Jahr 2001 betreffen, noch mit dem Formular zur Punzierungskontrollgebührenanmeldung in der bis 1. Jänner 2002 geltenden Fassung vorgenommen werden können.
+(3) § 5 Abs. 3 in der Fassung BGBl. II Nr. 164/2004 tritt mit 1. Mai 2004 in Kraft. Die Anlage I in der Fassung BGBl. II Nr. 164/2004 tritt mit 1. Mai 2004 mit der Maßgabe in Kraft, dass Punzierungskontrollgebührenanmeldungen, die das Jahr 2003 betreffen noch mit dem Formular zur Punzierungskontrollgebührenanmeldung in der bis 30. April 2004 geltenden Fassung vorgenommen werden können.
 
 ## Anl. 1
 <!-- {"label":"Anl. 1","id":"NOR40026900","since":"2002-01-01","amended_by":"BGBl. II Nr. 485/2001"} -->
