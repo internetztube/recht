@@ -26,9 +26,9 @@ language_status: "official"
 (2) Zu den Betrieben des Lebensmitteleinzel- oder Gemischtwarenhandels gehören keinesfalls gastronomische Betriebe.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR12057203","since":"1999-07-15"} -->
+<!-- {"label":"§ 3","id":"NOR40025038","since":"2001-12-01","amended_by":"BGBl. II Nr. 416/2001"} -->
 
-§ 3. (1) Der Gewinn aus dem Betrieb eines Lebensmitteleinzel- oder Gemischtwarenhändlers kann wie folgt ermittelt werden: Der Gewinn ist im Rahmen einer Einnahmen-Ausgaben-Rechnung mit einem Durchschnittssatz von 50 000 S zuzüglich 2% der Betriebseinnahmen (einschließlich Umsatzsteuer) anzusetzen. Von dem mittels dieses Durchschnittssatzes berechneten Gewinn dürfen keine Betriebsausgaben abgezogen werden.
+§ 3. (1) Der Gewinn aus dem Betrieb eines Lebensmitteleinzel- oder Gemischtwarenhändlers kann wie folgt ermittelt werden: Der Gewinn ist im Rahmen einer Einnahmen-Ausgaben-Rechnung mit einem Durchschnittssatz von 3 630 Euro zuzüglich 2% der Betriebseinnahmen (einschließlich Umsatzsteuer) anzusetzen. Von dem mittels dieses Durchschnittssatzes berechneten Gewinn dürfen keine Betriebsausgaben abgezogen werden.
 (2) Das Wareneingangsbuch (§ 127 der Bundesabgabenordnung) kann in der Weise vereinfacht geführt werden, daß
 - - die Belege sämtlicher Wareneingänge jeweils getrennt nach ihrer Bezeichnung (branchenüblichen Sammelbezeichnung) in richtiger zeitlicher Reihenfolge mit einer fortlaufenden Nummer versehen werden,
 - - die Beträge jährlich für das abgelaufene Wirtschaftsjahr jeweils getrennt nach der Bezeichnung (branchenüblichen Sammelbezeichnung) des Wareneingangs zusammengerechnet werden, und die zusammengerechneten Beträge in das Wareneingangsbuch eingetragen werden,
@@ -50,6 +50,7 @@ language_status: "official"
 § 5. Die Anwendung der Pauschalierung ist nur zulässig, wenn aus einer der Abgabenbehörde vorgelegten Beilage hervorgeht, daß der Steuerpflichtige von dieser Pauschalierung Gebrauch macht. Der Steuerpflichtige hat in der Beilage die Berechnungsgrundlagen darzustellen.
 
 ## § 6
-<!-- {"label":"§ 6","id":"NOR12057206","since":"1999-07-15"} -->
+<!-- {"label":"§ 6","id":"NOR40025039","since":"2001-12-01","amended_by":"BGBl. II Nr. 416/2001"} -->
 
-§ 6. Die Verordnung ist erstmals bei der Veranlagung für das Kalenderjahr 2000 anzuwenden.
+§ 6. (1) Die Verordnung ist erstmals bei der Veranlagung für das Kalenderjahr 2000 anzuwenden.
+(2) § 3 Abs. 1 in der Fassung der Verordnung BGBl. II Nr. 416/2001 ist erstmals bei der Veranlagung für das Kalenderjahr 2002 anzuwenden.

@@ -21,9 +21,9 @@ language_status: "official"
 (2) Umsatz im Sinne dieses Abschnittes ist der im Inland erzielte Umsatz aus der freiberuflichen Tätigkeit der im § 3 bezeichneten Berufsgruppen (einschließlich Eigenverbrauch) mit Ausnahme der Einfuhr, der Umsätze nach § 6 Z 8 und 9 lit. a und b des Umsatzsteuergesetzes 1972 sowie der Umsätze aus Hilfsgeschäften einschließlich der Geschäftsveräußerungen.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR12047832","since":"1984-01-01"} -->
+<!-- {"label":"§ 2","id":"NOR40025025","since":"2001-12-01","amended_by":"BGBl. II Nr. 416/2001"} -->
 
-§ 2. Die Durchschnittssätze gelten für Unternehmer, deren Umsatz nach § 1 Abs. 1 Z 1 und 2 des Umsatzsteuergesetzes 1972 im vorangegangenen Kalenderjahr nicht mehr als 3,5 Millionen Schilling betragen hat.
+§ 2. Die Durchschnittssätze gelten für Unternehmer, deren Umsatz nach § 1 Abs. 1 Z 1 und 2 des Umsatzsteuergesetzes 1972 im vorangegangenen Kalenderjahr nicht mehr als 255 000 Euro betragen hat.
 
 ## § 3
 <!-- {"label":"§ 3","id":"NOR12056151","since":"1997-01-11","amended_by":"BGBl. II Nr. 6/1997"} -->
@@ -258,9 +258,10 @@ Umsatzes
 § 10. Wird die abziehbare Vorsteuer nach einem Durchschnittssatz berechnet, so ist der Unternehmer insoweit von der Aufzeichnungspflicht gemäß § 18 Abs. 2 Z 4 und 5 des Umsatzsteuergesetzes 1972 befreit.
 
 ## § 11
-<!-- {"label":"§ 11","id":"NOR12047841","since":"1984-01-01"} -->
+<!-- {"label":"§ 11","id":"NOR40025026","since":"2001-12-01","amended_by":"BGBl. II Nr. 416/2001"} -->
 
-§ 11. Diese Verordnung tritt mit 1. Jänner 1984 in Kraft und ist erstmals auf Vorsteuerbeträge anzuwenden, die gemäß § 20 Abs. 2 des Umsatzsteuergesetzes 1972 in das Kalenderjahr 1984 fallen. Die Verordnung vom 3. Dezember 1980, BGBl. Nr. 576, in der Fassung der Verordnung vom 4. Dezember 1981, BGBl. Nr. 547, ist auf Vorsteuerbeträge, die nach dem 31. Dezember 1983 anfallen, nicht mehr anzuwenden.
+§ 11. (1) Diese Verordnung tritt mit 1. Jänner 1984 in Kraft und ist erstmals auf Vorsteuerbeträge anzuwenden, die gemäß § 20 Abs. 2 des Umsatzsteuergesetzes 1972 in das Kalenderjahr 1984 fallen. Die Verordnung vom 3. Dezember 1980, BGBl. Nr. 576, in der Fassung der Verordnung vom 4. Dezember 1981, BGBl. Nr. 547, ist auf Vorsteuerbeträge, die nach dem 31. Dezember 1983 anfallen, nicht mehr anzuwenden.
+(2) § 2 in der Fassung der Verordnung BGBl. II Nr. 416/2001 ist erstmals bei der Veranlagung für das Kalenderjahr 2002 anzuwenden.
 
 ## Art. 2
 <!-- {"label":"Art. 2","id":"NOR12161830","since":"1997-01-11"} -->
