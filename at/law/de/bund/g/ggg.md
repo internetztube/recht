@@ -382,7 +382,7 @@ Neufestsetzung von Gebühren und Bemessungsgrundlagen
 (2) Die festen Gebührenbeträge in den Tarifposten 1, 2 und 3 für die Gebührenstufe über 5 Millionen Schilling sind bei der Neufestsetzung der Gebühren - zusätzlich zu den Änderungen nach Abs. 1 - jeweils auch um die Beträge zu erhöhen bzw. zu vermindern, um die die in der vorangehenden Gebührenstufe angeführten Beträge geändert werden.
 
 ## Art. 1 § 32
-<!-- {"label":"Art. 1 § 32","id":"NOR12038472","since":"1996-05-01","amended_by":"BGBl. Nr. 201/1996"} -->
+<!-- {"label":"Art. 1 § 32","id":"NOR12038600","since":"1996-07-01","amended_by":"BGBl. Nr. 304/1996"} -->
 
 F. EINBRINGUNG
 § 32. Für die Einbringung der Gerichts- und Justizverwaltungsgebühren gelten die Bestimmungen des Gerichtlichen Einbringungsgesetzes 1962.
@@ -856,8 +856,11 @@ Anmerkungen
 - 1a. Wird ein Antrag auf Eintragung in das Firmenbuch oder das Schiffsregister rechtskräftig abgewiesen, so ist hiefür eine Pauschalgebühr in der Höhe von einem Viertel der Pauschalgebühr zu entrichten, die im Fall der Bewilligung des Antrags zu bezahlen gewesen wäre.
 - 2. Wird in einer Eingabe gleichzeitig die Eintragung im Firmenbuch
 oder im Schiffsregister verschiedener Gerichte begehrt, so ist die Pauschalgebühr nur einmal zu entrichten.
+- 2a. Eintragungen ausländischer Rechtsträger anläßlich der Eintragung einer inländischen Zweigniederlassung (§ 13 HGB) unterliegen nicht der Gebührenpflicht nach Tarifpost 10 I lit. a, sondern der Gebührenpflicht nach Tarifpost 10 I lit. b.
 - 3. Der Gebührenpflicht nach Tarifpost 10 I lit. b unterliegt die Eintragung von Zweigniederlassungen, deren Hauptniederlassung sich im In- oder Ausland befindet.
-- 3a. Die Eintragung der Erhöhung des Stamm(Grund)kapitals einer Zweigniederlassung einer ausländischen Kapitalgesellschaft unterliegt der Gebührenpflicht nach Tarifpost 10 I lit. d Z 3.
+- 3a. Die Eintragung der Erhöhung des Stamm(Grund)kapitals eines
+ausländischen Rechtsträgers mit einer Zweigniederlassung im Inland (§ 13 HGB) unterliegt der Gebührenpflicht nach Tarifpost 10 I lit. d
+Z 3.
 - 3b. Bei Eintragungen, die sich auf Anmeldungen über Änderungen
 beziehen, die nicht der beglaubigten Form bedürfen (§ 11 FBG), ermäßigt sich die in der Tarifpost 10 I lit. d angeführte Gebühr auf die Hälfte.
 - 4. In der Pauschalgebühr für die Eintragung einer Gesellschaft,
