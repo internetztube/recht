@@ -347,10 +347,10 @@ Die Rechtsanwaltskammer und deren Ausschuß.
 (5) Das Ergebnis jeder Wahl ist dem Bundesminister für Justiz, dem Obersten Gerichtshof und dem nach dem Sitz der Rechtsanwaltskammer zuständigen Oberlandesgericht mitzuteilen.
 
 ## § 26
-<!-- {"label":"§ 26","id":"NOR40012465","since":"1999-06-01","amended_by":"BGBl. I Nr. 71/1999"} -->
+<!-- {"label":"§ 26","id":"NOR40058242","since":"2005-01-01","amended_by":"BGBl. I Nr. 128/2004"} -->
 
 §. 26.
-(1) Der Ausschuß besteht in Rechtsanwaltskammern, in deren Liste am 31. Dezember des der Wahl des Ausschusses vorangegangenen Kalenderjahrs nicht mehr als 50 Rechtsanwälte eingetragen sind, aus 5 Mitgliedern, mit 51 bis 100 Rechtsanwälten aus 8 Mitgliedern, mit 101 bis 250 Rechtsanwälten aus 10 Mitgliedern, mit 251 bis 1 000 Rechtsanwälten aus 15 Mitgliedern und mit mehr als 1 000 Rechtsanwälten aus 30 Mitgliedern. Der Präsident und die Präsidenten-Stellvertreter sind Mitglieder des Ausschusses.
+(1) Der Ausschuß besteht in Rechtsanwaltskammern, in deren Liste am 31. Dezember des der Wahl des Ausschusses vorangegangenen Kalenderjahrs nicht mehr als 100 Rechtsanwälte eingetragen sind, aus 5 Mitgliedern, mit 101 bis 250 Rechtsanwälten aus 10 Mitgliedern, mit 251 bis 1 000 Rechtsanwälten aus 15 Mitgliedern und mit mehr als 1 000 Rechtsanwälten aus 30 Mitgliedern. Der Präsident und die Präsidenten-Stellvertreter sind Mitglieder des Ausschusses.
 (2) Besteht der Ausschuß aus mindestens 10 Mitgliedern, so sind die im § 28 Abs. 1 lit. b, d, f, g, h und i aufgezählten Aufgaben, ferner die Aufsicht über Rechtsanwälte und Rechtsanwaltsanwärter, die Bestellung von Rechtsanwälten nach den §§ 45 oder 45a und die Beschlußfassung nach § 16 Abs. 5 sowie die Zuerkennung von Leistungen aus der Versorgungseinrichtung in Abteilungen zu erledigen. Die Abteilungen bestehen aus 5 Ausschußmitgliedern. Der Ausschuß hat die Abteilungen zusammenzusetzen und die Geschäfte unter die Abteilungen zu verteilen.
 (3) Im Ausschuß und in den Abteilungen führen der Präsident, ein Präsidenten-Stellvertreter oder das an Lebensjahren älteste Mitglied den Vorsitz.
 (4) Der Ausschuß und die Abteilungen entscheiden mit einfacher Mehrheit. Der Vorsitzende hat nur bei Stimmengleichheit ein Stimmrecht. Zur Beschlußfassung des Ausschusses und der Abteilungen ist jeweils die Anwesenheit von mindestens der Hälfte ihrer Mitglieder erforderlich. Zur Ausstellung von Beglaubigungsurkunden für Kanzleibeamte (§ 28 Abs. 1 lit. b) sowie, wenn eine sofortige beschlussfassung erforderlich ist, zur Bestellung von Rechtsanwälten nach § 28 Abs. 1 lit. h und nach den §§ 45 oder 45a ist das vom Ausschuß oder der Abteilung dazu bestimmte Mitglied namens des Ausschusses oder der Abteilung berufen. Wird nach der Geschäftsordnung der Kammer bei der Bestellung von Rechtsanwälten nach den §§ 45 oder 45a das in alphabetischer Reihenfolge nächste Kammermitglied herangezogen, so kann der betreffende Beschluß ohne gesonderte Beschlußfassung von der Kammerkanzlei im Namen des Ausschusses oder der Abteilung ausgefertigt werden.
@@ -802,12 +802,18 @@ Durch Art. I (§§ 8a, 8b, 8c, 9 Abs. 4 und 5, 9a, 12 Abs. 3 und 4 sowie 21b Abs
 Mit Rücksicht auf dieses Bundesgesetz dürfen bereits von dem seiner Kundmachung folgenden Tag an Verordnungen erlassen sowie sonstige organisatorische und personelle Maßnahmen getroffen werden. Die Verordnungen dürfen frühestens mit 1. Jänner 2003 in Wirksamkeit gesetzt werden.
 
 ## Art. 16
-<!-- {"label":"Art. 16","id":"NOR40012501","since":"1933-08-10"} -->
+<!-- {"label":"Art. 16","id":"NOR40058244","since":"2005-01-01"} -->
 
-**(Anm.: aus BGBl. Nr. 346/1933, zu § 7, RGBl. Nr. 96/1868)**
-Artikel XVI. (1) Jeder Rechtsanwalt, der vor dem 1. Jänner 1920 in die Rechtsanwaltsliste eingetragen wurde, hat binnen drei Monaten nach Kundmachung dieser Verordnung dem Ausschusse der Rechtsanwaltskammer nachzuweisen, daß er österreichischer Bundesbürger ist.
-(2) Rechtsanwälte, die diesen Nachweis binnen der vorgeschriebenen Frist nicht erbracht haben, sind vom Ausschuß aufzufordern, den Nachweis binnen 14 Tagen nachträglich zu erbringen. Nach fruchtlosem Ablauf dieser Frist ist der Rechtsanwalt aus der Rechtsanwaltsliste zu löschen.
-(3) Aus wichtigen Gründen kann der Ausschuß die in den vorhergehenden Absätzen vorgesehenen Fristen verlängern.
+**Artikel XVI**
+**In-Kraft-Treten und Vollziehung**
+**(Anm.: aus BGBl. I Nr. 128/2004, zu den §§ 1 und 45, RGBl. Nr. 96/1868)**
+(1) Dieses Bundesgesetz tritt, sofern nicht anderes angeordnet ist, mit 1. Jänner 2005 in Kraft.
+(Anm.: Abs. 2 betrifft andere Rechtsvorschrift)
+(3) Art. II Z 3 bis 8 und 11 (§§ 64, 64a, 64b, 68, 70, 71, 72 und 224 ZPO) sowie Art. VI Z 3 (§ 45 RAO) treten mit 1. Dezember 2004 in Kraft. Der Inhalt der gewährten Begünstigungen richtet sich –
+mit Ausnahme des § 64 Abs. 1 Z 5 ZPO – ab diesem Zeitpunkt auch dann nach den Bestimmungen in der Fassung dieses Bundesgesetzes, wenn die Verfahrenshilfe schon vor dem In-Kraft-Treten bewilligt wurde. Die in § 64 Abs. 1 Z 5 ZPO genannte Begünstigung muss in einem solchen Fall ergänzend beantragt werden. § 72 ZPO in der Fassung dieses Bundesgesetzes ist anzuwenden, wenn das Datum der Entscheidung nach dem 30. November 2004 liegt.
+(4) Art. VI Z 1 (§ 1 Abs. 2 lit. f RAO) tritt mit 1. Juli 2005 in Kraft und ist nur auf Rechtsanwälte anzuwenden, die nach dem 30. Juni 2005 erstmals in die Liste der Rechtsanwälte eingetragen werden.
+(Anm.: Abs. 5 betrifft andere Rechtsvorschrift)
+(6) Mit der Vollziehung dieses Bundesgesetzes ist der Bundesminister für Justiz betraut.
 
 ## Art. 96
 <!-- {"label":"Art. 96","id":"NOR40022111","since":"2002-01-01"} -->
