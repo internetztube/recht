@@ -128,11 +128,12 @@ Strafbestimmungen
 (2) Die vor Inkrafttreten dieses Bundesgesetzes auf Grund der bisher geltenden Vorschriften erfolgten Bestellungen von Prüfungskommissären bleiben durch dieses Bundesgesetz unberührt.
 
 ## § 13
-<!-- {"label":"§ 13","id":"NOR12153033","since":"1993-01-01"} -->
+<!-- {"label":"§ 13","id":"NOR40023844","since":"2001-11-28","amended_by":"BGBl. I Nr. 136/2001"} -->
 
-Inkrafttreten
+**Inkrafttreten**
 § 13. (1) Dieses Bundesgesetz tritt mit 1. Jänner 1993 in Kraft.
 (2) Verordnungen auf Grund dieses Bundesgesetzes können bereits vor seinem Inkrafttreten erlassen werden, treten jedoch frühestens gleichzeitig mit diesem Bundesgesetz in Kraft.
+(3) § 11 in der Fassung des Bundesgesetzes BGBl. I Nr. 136/2001 tritt mit 1. Jänner 2002 in Kraft.
 
 ## § 14
 <!-- {"label":"§ 14","id":"NOR12153034","since":"1993-01-01"} -->
