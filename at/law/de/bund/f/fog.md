@@ -384,6 +384,11 @@ Förderungsbeiträge gemäß Abs. 2 gewährt werden.
 § 38. (1) § 30a und § 37 in der Fassung des Bundesgesetzes BGBl. I Nr. 49/1997 treten mit 1. Februar 1997 in Kraft.
 (2) § 1 Abs. 1 Z 7, § 1 Abs. 2 Z 4, die §§ 8, 10, 13, 18 und 18a, § 22 Abs. 1, § 22 Abs. 2 Z 9, § 22 Abs. 6, § 23, § 26 Abs. 2 und § 38 in der Fassung des Bundesgesetzes BGBl. I Nr. 47/2000 treten mit 1. Juli 2000 in Kraft und die §§ 2, 3, § 13 Abs. 4, § 14 und § 21 Abs. 2 mit 1. Juli 2000 außer Kraft.
 
+## § 39
+<!-- {"label":"§ 39","id":"NOR40009355","since":"2000-07-12","amended_by":"BGBl. I Nr. 47/2000"} -->
+
+§ 39. Mit der Vollziehung der §§ 8 Abs. 2, 11 Abs. 2 und 13 Abs. 2 ist die Bundesregierung, hinsichtlich des § 8 Abs. 1 der Bundesminister für Bildung, Wissenschaft und Kultur im Einvernehmen mit dem Bundesminister für Verkehr, Innovation und Technologie und hinsichtlich der übrigen Bestimmungen der Bundesminister für Bildung, Wissenschaft und Kultur betraut.
+
 ## Art. 3
 <!-- {"label":"Art. 3","id":"NOR12120738","since":"1991-08-03"} -->
 
