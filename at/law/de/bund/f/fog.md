@@ -98,6 +98,17 @@ gewährt, ohne daß damit unmittelbar dem Bund gegenüber eine angemessene geldw
 - 2. sowie bei der Gewährung von sonstigen Förderungen des Bundes für Zwecke der wirtschaftlichen und sozialen Entwicklung unter Berücksichtigung der wirtschaftlichen und sozialen Auswirkungen
 Bedacht zu nehmen.
 
+## § 15
+<!-- {"label":"§ 15","id":"NOR12120714","since":"1988-01-01","amended_by":"BGBl. Nr. 655/1987"} -->
+
+**D. FORSCHUNG AN UNIVERSITÄTEN UND KUNSTHOCHSCHULEN**
+**Durchführung wissenschaftlicher Arbeiten im Auftrag Dritter**
+§ 15. (1) Die Universitäten, Fakultäten, Institute und besonderen Universitätseinrichtungen, die Kunsthochschulen und ihre Abteilungen und Institute sowie die Akademie der Bildenden Künste und ihre Institute können nach Maßgabe der folgenden Bestimmungen die Durchführung wissenschaftlicher Arbeiten im Auftrage Dritter oder für andere Bundesdienststellen übernehmen.
+(2) Die Übernahme solcher Arbeiten im Auftrag Dritter ist zulässig, wenn hiedurch der ordnungsgemäße Lehr- und Forschungsbetrieb nicht beeinträchtigt wird. Ein schriftlicher Vertrag ist auszufertigen, der insbesondere den Ersatz der Kosten zu enthalten hat. Die Vereinbarung eines darüber hinausgehenden Entgeltes ist zulässig. Die Verträge sind dem Bundesminister für Wissenschaft und Forschung zur Kenntnis zu bringen. Wenn die zu vereinbarende Tätigkeit voraussichtlich länger als sechs Monate dauern wird, oder das zu vereinbarende Gesamtentgelt eines derartigen Vertrages 5 Millionen Schilling übersteigt, bedarf der Vertragsabschluß der vorherigen Genehmigung des Bundesministers für Wissenschaft und Forschung. Über die Erteilung dieser Genehmigung ist binnen einem Monat zu entscheiden. Erfolgt binnen einem Monat keine diesbezügliche Entscheidung des Bundesministers für Wissenschaft und Forschung, gilt die Genehmigung als erteilt. Wenn es sich voraussichtlich um laufende gleichartige Arbeiten handelt und der Bundesminister für Wissenschaft und Forschung die zuständigen Organe der Universitäten der Kunsthochschulen bzw. der Akademie der bildenden Künste zum Abschluß solcher Verträge generell ermächtigt, entfällt die Vorlage des Vertragsentwurfes im Einzelfall. Über die Erteilung der Ermächtigung ist binnen einem Monat zu entscheiden. Erfolgt binnen einem Monat keine diesbezügliche Entscheidung des Bundesministers für Wissenschaft und Forschung, gilt die Ermächtigung als erteilt.
+(3) Handelt es sich um die Übernahme der Durchführung wissenschaftlicher Arbeiten im Auftrage anderer Bundesdienststellen, ist Abs. 2 sinngemäß nach Maßgabe haushaltsrechtlicher Bestimmungen anzuwenden.
+(4) Den Universitäten, Fakultäten, Instituten, den besonderen Universitätseinrichtungen, den Kunsthochschulen und ihren Abteilungen und Instituten sowie der Akademie der Bildenden Künste und ihren Instituten kann vom obersten Kollegialorgan und vom Bundesminister für Wissenschaft und Forschung die Durchführung von im öffentlichen Interesse liegenden wissenschaftlichen Arbeiten übertragen werden. Der ordnungsgemäße Lehr- und Forschungsbetrieb darf durch solche Arbeiten nicht beeinträchtigt werden. Ein Anspruch auf ein Entgelt für solche Arbeiten besteht nicht. Der Bundesminister für Wissenschaft und Forschung kann diesen Einrichtungen auch Forschungsaufträge und Aufträge zur Durchführung sonstiger wissenschaftlicher Untersuchungen unter sinngemäßer Anwendung des § 12 und des § 13 erteilen.
+(5) Einnahmen aus solchen Arbeiten, soweit sie nicht unter § 2 Abs. 2 lit. b UOG fallen, gemäß Abs. 2 bis 4 sind im Sinne des § 17 Abs. 5 des Bundeshaushaltsgesetzes, BGBl. Nr. 213/1986, für die Zwecke der jeweiligen Einrichtungen (Abs. 1) unter Bedachtnahme auf deren Zielsetzungen und Aufgaben für Personalausgaben sowie Aufwendungen für Geräte und Einrichtung sowie Betriebsmittel und sonstige Ausgaben zu verwenden.
+
 ## § 17
 <!-- {"label":"§ 17","id":"NOR12120716","since":"1981-07-25"} -->
 
@@ -118,6 +129,12 @@ Bedacht zu nehmen.
 **Österreichisches Archäologisches Institut**
 § 24. (1) Das Österreichische Archäologische Institut ist eine Einrichtung des Bundes. Es ist im Sinne des § 2 Abs. 2 des Universitäts-Organisationsgesetzes rechtsfähig. Es untersteht dem Bundesminister für Wissenschaft und Forschung.
 (2) Seine Aufgaben umfassen Forschungen und Dokumentation und Information über deren Ergebnisse auf dem Gebiet der Archäologie.
+
+## § 25
+<!-- {"label":"§ 25","id":"NOR12120724","since":"1988-01-01","amended_by":"BGBl. Nr. 655/1987"} -->
+
+§ 25. (1) Für die Bestellung des Leiters des Österreichischen Archäologischen Instituts gilt das Ausschreibungsgesetz, BGBl. Nr. 700/1974.
+(2) Unbeschadet des Abs. 1 ist für das Österreichische Archäologische Institut eine Institutsordnung unter sinngemäßer Anwendung des § 52 und des § 53 des Universitäts-Organisationsgesetzes zu erstellen. Einnahmen des Österreichischen Archäologischen Instituts, die über den Ersatz von Kosten hinausgehen und nicht unter § 24 Abs. 1 zweiter Satz fallen, sind im Sinne des § 17 Abs. 5 des Bundeshaushaltsgesetzes unter Bedachtnahme auf seine Aufgaben (§ 24 Abs. 2) für Personalausgaben sowie Aufwendungen für Geräte und Einrichtungen sowie Betriebsmittel und sonstige Ausgaben zu verwenden.
 
 ## § 26
 <!-- {"label":"§ 26","id":"NOR12120725","since":"1981-07-25"} -->
