@@ -13,7 +13,7 @@ language_status: "official"
 # Beamten-Kranken- und Unfallversicherungsgesetz
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR40050201","since":"2004-01-01","amended_by":"BGBl. I Nr. 145/2003"} -->
+<!-- {"label":"§ 1","id":"NOR40062241","since":"2005-01-01","amended_by":"BGBl. I Nr. 171/2004"} -->
 
 **ERSTER TEIL**
 **Allgemeine Bestimmungen**
@@ -66,7 +66,7 @@ solange sie ihren Wohnsitz im Inland haben;
 (4) Der Wohnsitz in Grenzorten der benachbarten Staaten ist dem Wohnsitz im Inland gleichzuhalten. Als Grenzort gilt ein im Ausland gelegener Ort, wenn die Ortsgrenze von der österreichischen Staatsgrenze nicht mehr als zehn Kilometer in der Luftlinie entfernt ist.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR40062242","since":"2004-10-01","amended_by":"BGBl. I Nr. 171/2004"} -->
+<!-- {"label":"§ 2","id":"NOR40062243","since":"2005-01-01","amended_by":"BGBl. I Nr. 171/2004"} -->
 
 **Ausnahmen von der Krankenversicherung**
 § 2. (1) Von der Krankenversicherung sind – unbeschadet der Bestimmung des Abs. 2 – ausgenommen:
@@ -257,7 +257,7 @@ zu errichten, zu erwerben und zu betreiben oder sich an solchen Einrichtungen zu
 § 18. Die Mittel zur Bestreitung der Aufwendungen in der Krankenversicherung nach diesem Bundesgesetz werden, soweit sie nicht durch sonstige Einnahmen gedeckt sind, durch Beiträge der Dienstgeber und der Dienstnehmer aufgebracht.
 
 ## § 19
-<!-- {"label":"§ 19","id":"NOR40120563","since":"2004-01-01","amended_by":"BGBl. I Nr. 61/2010"} -->
+<!-- {"label":"§ 19","id":"NOR40120562","since":"2005-01-01","amended_by":"BGBl. I Nr. 61/2010"} -->
 
 **Beitragsgrundlage**
 § 19. (1) Grundlage für die Bemessung der allgemeinen Beiträge ist
@@ -289,10 +289,10 @@ Anm. 1: Ab 1.1.2004 beträgt die monatliche Höchstbeitragsgrundlage 3 450,00 �
 Ab 1.1.2005 beträgt die monatliche Höchstbeitragsgrundlage 3 630,00 € und die monatliche Mindestbeitragsgrundlage 544,50 € (Verordnung des Bundesministers für soziale Sicherheit, Generationen und Konsumentenschutz und der Bundesministerin für Gesundheit und Frauen, BGBl. II Nr. 530/2004).)
 
 ## § 20
-<!-- {"label":"§ 20","id":"NOR40043417","since":"2004-01-01","amended_by":"BGBl. I Nr. 71/2003"} -->
+<!-- {"label":"§ 20","id":"NOR40062234","since":"2005-01-01","amended_by":"BGBl. I Nr. 156/2004"} -->
 
 **Allgemeine Beiträge**
-§ 20. (1) Als allgemeiner Beitrag sind, sofern sich nicht aus Abs. 2 etwas anderes ergibt, 6,6% der Beitragsgrundlage (§ 19) zu leisten.
+§ 20. (1) Als allgemeiner Beitrag sind, sofern sich nicht aus Abs. 2 etwas anderes ergibt, 6,7% der Beitragsgrundlage (§ 19) zu leisten.
 (2) Versicherte gemäß § 1 Abs. 1 Z 7, 12 und 14 lit. b haben zusätzlich 0,8 % der Beitragsgrundlage (Abs. 1) als Beitrag zu leisten.
 
 ## § 20a
@@ -333,10 +333,10 @@ der Beitragsgrundlage.
 (2) Der Zusatzbeitrag nach § 20a ist unter Bedachtnahme auf Abs. 1 auch von den Sonderzahlungen zu leisten.
 
 ## § 22
-<!-- {"label":"§ 22","id":"NOR40043419","since":"2004-01-01","amended_by":"BGBl. I Nr. 71/2003"} -->
+<!-- {"label":"§ 22","id":"NOR40062236","since":"2005-01-01","amended_by":"BGBl. I Nr. 156/2004"} -->
 
 **Aufteilung der Beitragslast**
-§ 22. (1) Von den nach den §§ 20 Abs. 1 und 21 festgesetzten Beiträgen entfallen auf den Versicherten 3,7 vH der Beitragsgrundlage und auf den Dienstgeber 2,9 vH der Beitragsgrundlage. ist die Beitragsgrundlage ein Waisenversorgungsgenuß, so hat der Dienstgeber den Beitrag zur Gänze allein zu tragen.
+§ 22. (1) Von den nach den §§ 20 Abs. 1 und 21 festgesetzten Beiträgen entfallen auf den Versicherten 3,75% der Beitragsgrundlage und auf den Dienstgeber 2,95% der Beitragsgrundlage. ist die Beitragsgrundlage ein Waisenversorgungsgenuß, so hat der Dienstgeber den Beitrag zur Gänze allein zu tragen.
 (2) In den Fällen des § 7 Abs. 2 Z. 1 und 3 sind die Beiträge zur Gänze vom Versicherten, in den Fällen des § 7 Abs. 2 Z. 2 zur Gänze vom Dienstgeber zu tragen.
 (3) Der Dienstgeber hat überdies zur Bestreitung von Ausgaben der erweiterten Heilbehandlung (§ 70) sowie der medizinischen Maßnahmen der Rehabilitation (§ 65a) einen Zuschlag zu diesen Beiträgen in der Höhe von 0,4 vH der Beitragsgrundlage (§ 19) beziehungsweise der beitragspflichtigen Sonderzahlungen zu entrichten.
 (4) Bei Kürzung oder teilweisem oder gänzlichem Entfall der Bezüge – mit Ausnahme einer Verminderung der Bezüge auf Grund einer Herabsetzung der Dienstzeit (Teilzeitbeschäftigung) – hat der Dienstgeber den Beitrag, der auf den Unterschiedsbetrag zwischen dem Bezug des Versicherten und der letzten unmittelbar vor der Herabsetzung der Bezüge bestandenen Beitragsgrundlage (§ 19 Abs. 5) entfällt, zur Gänze allein zu tragen. Dies gilt auch bei teilweisem oder gänzlichem Verzicht auf die Bezüge.
@@ -380,7 +380,7 @@ der Beitragsgrundlage.
 § 25. Die Mittel zur Bestreitung der Aufwendungen in der Unfallversicherung werden, soweit sie nicht durch sonstige Einnahmen gedeckt sind, durch Beiträge der Dienstgeber aufgebracht.
 
 ## § 26
-<!-- {"label":"§ 26","id":"NOR40120567","since":"2004-01-01","amended_by":"BGBl. I Nr. 61/2010"} -->
+<!-- {"label":"§ 26","id":"NOR40120566","since":"2005-01-01","amended_by":"BGBl. I Nr. 61/2010"} -->
 
 **Beitragsgrundlage**
 § 26. (1) Grundlage für die Bemessung der Beiträge ist (sind)
@@ -790,7 +790,7 @@ Die Angehörigeneigenschaft bleibt in den Fällen der Z 2 lit. b längstens für
 - 2. ständig in Hausgemeinschaft leben.
 
 ## § 57
-<!-- {"label":"§ 57","id":"NOR12095529","since":"1988-01-01","amended_by":"BGBl. Nr. 612/1987"} -->
+<!-- {"label":"§ 57","id":"NOR40062246","since":"2005-01-01","amended_by":"BGBl. I Nr. 171/2004"} -->
 
 **Leistungen bei mehrfacher Versicherung**
 § 57. Bei mehrfacher Krankenversicherung nach den Bestimmungen dieses oder eines anderen Bundesgesetzes sind die Sachleistungen (die Erstattung von Kosten anstelle von Sachleistungen) für ein und denselben Versicherungsfall nur einmal zu gewähren, und zwar von dem Versicherungsträger, den der Versicherte zuerst in Anspruch nimmt. Die Barleistungen gebühren aus jeder der in Betracht kommenden Versicherungen.
@@ -861,7 +861,7 @@ Die Angehörigeneigenschaft bleibt in den Fällen der Z 2 lit. b längstens für
 (6) Die Versicherungsanstalt hat die für eine Organtransplantation notwendigen Anmelde- und Registrierungskosten als Leistung der Krankenbehandlung zu übernehmen. Der entsprechende Betrag wird an den gezahlt, der diese Kosten getragen hat. Das Nähere wird unter Bedachtnahme auf die im Einzelfall vorliegenden besonderen Erfordernisse des Anmelde- und Registrierungsverfahrens in der Satzung geregelt; dabei kann die Versicherungsanstalt unter Bedachtnahme auf ihre finanzielle Leistungsfähigkeit auch eine Obergrenze für die Übernahme der Anmelde- und Registrierungskosten vorsehen.
 
 ## § 63
-<!-- {"label":"§ 63","id":"NOR40037335","since":"2003-04-01","amended_by":"BGBl. I Nr. 169/2002"} -->
+<!-- {"label":"§ 63","id":"NOR40062248","since":"2005-01-01","amended_by":"BGBl. I Nr. 179/2004"} -->
 
 **Ärztliche Hilfe**
 § 63. (1) Die ärztliche Hilfe wird durch Vertragsärzte und Vertrags-Gruppenpraxen, durch Wahlärzte und Wahl-Gruppenpraxen (§ 59 Abs. 1) sowie durch Ärzte in eigenen Einrichtungen (oder Vertragseinrichtungen) der Versicherungsanstalt gewährt. Im Rahmen der Krankenbehandlung (§ 62 Abs. 2) ist der ärztlichen Hilfe gleichgestellt:
@@ -878,37 +878,42 @@ Behandlung durch Personen, die gemäß § 7 des Bundesgesetzes über die Regelun
 (4) In den durch die Satzung unter Bedachtnahme auf eine ökonomische Beistellung der ärztlichen Hilfe und auf die finanzielle Leistungsfähigkeit der Versicherungsanstalt festzusetzenden Fällen der Inanspruchnahme der ärztlichen Hilfe hat der Versicherte einen Behandlungsbeitrag in der Höhe von 20 v. H. des jeweiligen Vertragshonorares zu entrichten. § 22 Abs. 6 erster Satz gilt entsprechend. Für jene Leistungen, die durch Zahlungen der Landesfonds abgegolten werden oder die die Versicherungsanstalt mit einem Pauschale abgilt, kann die Höhe des Behandlungsbeitrages in der Satzung bestimmt werden. Diese Behandlungsbeiträge haben sich an jenen Beträgen zu orientieren, die bei Inanspruchnahme eines Vertragspartners mit Einzelleistungshonorierung vorgeschrieben werden. Der Behandlungsbeitrag ist in der Regel nachträglich vorzuschreiben. Er ist längstens innerhalb eines Monates nach erfolgter Vorschreibung einzuzahlen. Erfolgt die Einzahlung nicht innerhalb dieser Zeit, erhöht sich der Behandlungsbeitrag um 10 v. H. Zur Eintreibung des Behandlungsbeitrages wird der Versicherungsanstalt die Einbringung im Verwaltungswege gewährt (§ 3 Abs. 3 des Verwaltungsvollstreckungsgesetzes 1950). Die Versicherungsanstalt kann bei Vorliegen einer besonderen sozialen Schutzbedürftigkeit des Versicherten von der Einhebung des Behandlungsbeitrages absehen oder einen bereits entrichteten Behandlungsbeitrag rückerstatten.
 
 ## § 64
-<!-- {"label":"§ 64","id":"NOR40050216","since":"2004-01-01","amended_by":"BGBl. I Nr. 145/2003"} -->
+<!-- {"label":"§ 64","id":"NOR40062238","since":"2005-01-01","amended_by":"BGBl. I Nr. 156/2004"} -->
 
 **Heilmittel**
 § 64. (1) Die Heilmittel umfassen
 - 1. die notwendigen Arzneien und
 - 2. die sonstigen Mittel, die zur Beseitigung oder Linderung der Krankheit oder zur Sicherung des Heilerfolges dienen.
 (2) Die Kosten der Heilmittel werden von der Versicherungsanstalt durch Abrechnung mit den Apotheken übernommen.
-(3) Für jedes auf einem Rezept verordnete und auf Rechnung der Versicherungsanstalt bezogene Heilmittel ist, soweit im Folgenden nicht anderes bestimmt wird, eine Rezeptgebühr in der Höhe von 4,35 € zu zahlen. An die Stelle dieses Betrages tritt ab 1. Jänner eines jeden Jahres der unter Bedachtnahme auf § 108 Abs. 9 ASVG mit der jeweiligen Aufwertungszahl (§ 108a Abs. 1 ASVG) vervielfachte Betrag. Der vervielfachte Betrag ist auf fünf Cent zu runden. Der Hauptverband hat durch Richtlinien (§ 31 Abs. 5 Z 13a ASVG) für bestimmte Gruppen von Heilmitteln einen Abschlag von der Rezeptgebühr festzusetzen. Diese Richtlinien bedürfen der Genehmigung durch die Bundesministerin für Gesundheit und Frauen. Die Rezeptgebühr ist bei Abgabe des Heilmittels an die abgebende Stelle auf Rechnung der Versicherungsanstalt zu zahlen. Die Zahlung ist von dieser Stelle auf dem Rezept zu vermerken.
+(3) Für jedes auf einem Rezept verordnete und auf Rechnung der Versicherungsanstalt bezogene Heilmittel ist, soweit im Folgenden nicht anderes bestimmt wird, eine Rezeptgebühr in der Höhe von 4,35 € (Anm. 1) zu zahlen. An die Stelle dieses Betrages tritt ab 1. Jänner eines jeden Jahres der unter Bedachtnahme auf § 108 Abs. 9 ASVG mit der jeweiligen Aufwertungszahl (§ 108a Abs. 1 ASVG) vervielfachte Betrag. Der vervielfachte Betrag ist auf fünf Cent zu runden. Die Rezeptgebühr ist bei Abgabe des Heilmittels an die abgebende Stelle auf Rechnung der Versicherungsanstalt zu zahlen. Die Zahlung ist von dieser Stelle auf dem Rezept zu vermerken.
 (4) Bei anzeigepflichtigen übertragbaren Krankheiten darf eine Rezeptgebühr nicht eingehoben werden.
 (5) Die Versicherungsanstalt hat bei Vorliegen einer besonderen sozialen Schutzbedürftigkeit der Anspruchsberechtigten nach Maßgabe der Richtlinien des Hauptverbandes von der Einhebung der Rezeptgebühr abzusehen oder eine bereits entrichtete Rezeptgebühr rückzuerstatten.
+(___________________
+Anm. 1: gemäß BGBl. II Nr. 531/2004 für 2005: 4,45 €
+gemäß BGBl. II Nr. 446/2005 für 2006: 4,60 €
+gemäß BGBl. II Nr. 532/2006 für 2007: 4,70 €)
 
 ## § 65
-<!-- {"label":"§ 65","id":"NOR40021339","since":"2002-01-01","amended_by":"BGBl. I Nr. 67/2001"} -->
+<!-- {"label":"§ 65","id":"NOR40062239","since":"2005-01-01","amended_by":"BGBl. I Nr. 156/2004"} -->
 
 **Heilbehelfe und Hilfsmittel**
 § 65. (1) Notwendige Heilbehelfe und Hilfsmittel sind in einfacher und zweckentsprechender Ausführung zu gewähren. Als Hilfsmittel sind hiebei solche Gegenstände oder Vorrichtungen anzusehen, die geeignet sind,
 - a) die Funktion fehlender oder unzulänglicher Körperteile zu übernehmen oder
 - b) die mit einer Verstümmelung, Verunstaltung oder einem Gebrechen verbundene körperliche oder psychische Beeinträchtigung zu mildern oder zu beseitigen.
 (2) Die Kosten der Heilbehelfe und Hilfsmittel werden von der Versicherungsanstalt nur dann übernommen, wenn sie höher sind als 20% der Höchstbeitragsgrundlage (§ 108 Abs. 3 ASVG). 10% der Kosten, gerundet auf Cent, mindestens jedoch 20% der Höchstbeitragsgrundlage, sind vom Versicherten zu tragen.
+(2a) Die Kosten für Brillen und Kontaktlinsen werden von der Versicherungsanstalt nur dann übernommen, wenn sie höher sind als 60% der Höchstbeitragsgrundlage (§ 108 Abs. 3 ASVG); bei Leistungen für Angehörige nach § 56 Abs. 2 Z 2 bis 6 und Abs. 3 ist Abs. 2 anzuwenden. 10% der Kosten, gerundet auf Cent, mindestens jedoch 60% der Höchstbeitragsgrundlage (20% dieser Höchsbeitragsgrundlage bei Leistungen für Angehörige nach § 56 Abs. 2 Z 2 bis 6 und Abs. 3), sind vom Versicherten/von der Versicherten zu tragen. Die Kosten für Dreistärkengläser (Gleitsicht- und Trifokalgläser) werden nicht übernommen.
 (3) Abs. 2 gilt nicht für ständig benötigte Heilbehelfe und Hilfsmittel, die nur einmal oder nur kurzfristig verwendet werden können und daher in der Regel mindestens einmal im Monat erneuert werden müssen. 10 vH der Kosten für solche Heilbehelfe und Hilfsmittel sind vom Versicherten zu tragen.
-(4) Die Versicherungsanstalt hat auch die sonst vom Versicherten gemäß Abs. 2 erster Satz zu tragenden Kosten bzw. den sonst vom Versicherten gemäß Abs. 2 zweiter Satz oder Abs. 3 zweiter Satz zu tragenden Kostenanteil zu übernehmen:
+(4) Die Versicherungsanstalt hat auch die sonst vom Versicherten gemäß Abs. 2 und 2a jeweils erster Satz zu tragenden Kosten bzw. den sonst vom Versicherten gemäß Abs. 2 und 2a jeweils zweiter Satz oder Abs. 3 zweiter Satz zu tragenden Kostenanteil zu übernehmen:
 - a) bei Anspruchsberechtigten, die das 15. Lebensjahr noch nicht vollendet haben bzw. für die ohne Rücksicht auf das Lebensalter Anspruch auf die erhöhte Familienbeihilfe im Sinne des § 8 Abs. 4 bis 7 des Familienlastenausgleichsgesetzes 1967, BGBl. Nr. 376, besteht und
 - b) bei Vorliegen einer besonderen sozialen Schutzbedürftigkeit des Anspruchsberechtigten im Sinne des § 64 Abs. 5.
 (5) Das Ausmaß der von der Versicherungsanstalt zu übernehmenden Kosten darf einen durch die Satzung festzusetzenden Höchstbetrag nicht übersteigen; die Satzung kann diesen Höchstbetrag einheitlich oder für bestimmte Arten von Heilbehelfen und Hilfsmitteln in unterschiedlicher Höhe festsetzen und zwar bei Hilfsmitteln, die geeignet sind, die Funktion fehlender oder unzulänglicher Körperteile zu übernehmen und bei Krankenfahrstühlen höchstens mit dem 25fachen, ansonsten höchstens mit dem 10fachen der Höchstbeitragsgrundlage (§ 108 Abs. 3 ASVG). In den Fällen des Abs. 3 gilt der Höchstbetrag für den Monatsbedarf.
 (6) Die Versicherungsanstalt hat auch die Kosten der Instandsetzung notwendiger Heilbehelfe und Hilfsmittel zu übernehmen, wenn eine Instandsetzung zweckentsprechend ist. Die Abs. 2, 4 und 5 gelten entsprechend.
 (7) Heilbehelfe und Hilfsmittel, die nur vorübergehend gebraucht werden und die nach ihrer Art ohne gesundheitliche Gefahr von mehreren Personen benützt werden können, können auch leihweise entweder von der Versicherungsanstalt selbst oder durch Vertragspartner für Rechnung der Versicherungsanstalt durch Übernahme der Leihgebühren zur Verfügung gestellt werden. Wird ein solcher Heilbehelf bzw. ein solches Hilfsmittel nicht von der Versicherungsanstalt oder von einem Vertragspartner entliehen, kann für die angefallenen Leihgebühren ein Kostenersatz bis zur Höhe des mit den Vertragspartnern vereinbarten Tarifes geleistet werden. Abs. 2 gilt in diesen Fällen nicht.
 (8) Körperersatzstücke, orthopädische Behelfe und andere Hilfsmittel werden nicht gewährt bzw. die Kosten der Instandsetzung nicht übernommen, wenn auf diese Leistungen Anspruch aus der gesetzlichen Unfallversicherung, eine Leistungsverpflichtung im Rahmen der medizinischen Maßnahmen der Rehabilitation oder ein gleichartiger Anspruch nach den Bestimmungen des Kriegsopferversorgungsgesetzes 1957, BGBl. Nr. 152, des Opferfürsorgegesetzes, BGBl. Nr. 183/1947, des Heeresversorgungsgesetzes, BGBl. Nr. 27/1964, des Strafvollzugsgesetzes, BGBl. Nr. 144/1969, oder aus einer auf landesgesetzlichen Vorschriften beruhenden Unfallfürsorgeeinrichtung besteht.
-(9) Die Satzung kann unter Bedachtnahme auf die Abnutzung bei ordnungsmäßigem Gebrauch eine Gebrauchsdauer für Heilbehelfe und Hilfsmittel festsetzen. § 100 Abs. 3 ist entsprechend anzuwenden.
+(9) Die Satzung kann unter Bedachtnahme auf die Abnutzung bei ordnungsmäßigem Gebrauch eine Gebrauchsdauer für Heilbehelfe und Hilfsmittel festsetzen. § 100 Abs. 3 ist entsprechend anzuwenden. Die Gebrauchsdauer darf für Brillen drei Jahre nicht unterschreiten.
 
 ## § 65a
-<!-- {"label":"§ 65a","id":"NOR40050217","since":"2004-01-01","amended_by":"BGBl. II Nr. 611/2003"} -->
+<!-- {"label":"§ 65a","id":"NOR40061037","since":"2005-01-01","amended_by":"BGBl. II Nr. 531/2004"} -->
 
 **Medizinische Maßnahmen der Rehabilitation in der Krankenversicherung**
 § 65a. (1) Die Versicherungsanstalt gewährt, um den Erfolg der Krankenbehandlung zu sichern oder die Folgen der Krankheit zu erleichtern, im Anschluß an die Krankenbehandlung nach pflichtgemäßem Ermessen und nach Maßgabe des § 62 Abs. 2 medizinische Maßnahmen der Rehabilitation mit dem Ziel, den Gesundheitszustand der Versicherten und ihrer Angehörigen so weit wiederherzustellen, daß sie in der Lage sind, in der Gemeinschaft einen ihnen angemessenen Platz möglichst dauernd und ohne Betreuung und Hilfe einzunehmen.
@@ -949,7 +954,7 @@ Behandlung durch Personen, die gemäß § 7 des Bundesgesetzes über die Regelun
 § 67. Wird der Erkrankte bei der Gewährung der Anstaltspflege gemäß § 66 in einer Krankenanstalt, mit der die Versicherungsanstalt in einem Vertragsverhältnis steht, aufgenommen, so hat die Krankenanstalt die Aufnahme binnen acht Tagen der Versicherungsanstalt anzuzeigen.
 
 ## § 68
-<!-- {"label":"§ 68","id":"NOR40016211","since":"2002-01-01","amended_by":"BGBl. I Nr. 5/2001"} -->
+<!-- {"label":"§ 68","id":"NOR40062259","since":"2005-01-01","amended_by":"BGBl. I Nr. 179/2004"} -->
 
 **Beziehungen zu den Krankenanstalten**
 § 68. (1) (Grundsatzbestimmung) Für die Regelung der Beziehungen der Versicherungsanstalt zu den landesfondsfinanzierten Krankenanstalten sind die Bestimmungen des § 148 des Allgemeinen Sozialversicherungsgesetzes mit der Maßgabe anzuwenden, daß die Krankenanstalten verpflichtet sind, die gemäß § 66 anspruchsberechtigten Erkrankten in die allgemeine Gebührenklasse aufzunehmen und die Versicherungsanstalt abweichend von § 148 Z 10 dritter Satz des Allgemeinen Sozialversicherungsgesetzes berechtigt ist, vertragliche Vereinbarungen über Leistungen im Sinne des § 59 Abs. 1 zweiter Satz zu treffen.
@@ -981,7 +986,7 @@ Behandlung durch Personen, die gemäß § 7 des Bundesgesetzes über die Regelun
 § 70. Die Versicherungsanstalt kann unter Bedachtnahme auf ihre finanzielle Leistungsfähigkeit und die ihr im Rahmen der erweiterten Heilbehandlung zur Verfügung stehenden Mittel gemäß den §§ 70a und 70b Maßnahmen zur Festigung der Gesundheit und Maßnahmen der erweiterten Rehabilitation gewähren.
 
 ## § 70a
-<!-- {"label":"§ 70a","id":"NOR40050219","since":"2004-01-01","amended_by":"BGBl. II Nr. 611/2003"} -->
+<!-- {"label":"§ 70a","id":"NOR40061038","since":"2005-01-01","amended_by":"BGBl. II Nr. 531/2004"} -->
 
 **Maßnahmen zur Festigung der Gesundheit**
 § 70a. (1) Die Versicherungsanstalt kann unter Berücksichtigung des Fortschrittes der medizinischen Wissenschaft sowie nach Maßgabe des § 70 Maßnahmen zur Festigung der Gesundheit gewähren.
@@ -1216,7 +1221,7 @@ Wochengeld gemäß den §§ 162 sowie 165 bis 168.
 § 95a. Die Versicherungsanstalt kann die vorbeugende Betreuung der von Berufskrankheiten bedrohten Versicherten durchführen.
 
 ## § 96
-<!-- {"label":"§ 96","id":"NOR12095577","since":"1997-01-01","amended_by":"BGBl. Nr. 764/1996"} -->
+<!-- {"label":"§ 96","id":"NOR40062263","since":"2005-01-01","amended_by":"BGBl. I Nr. 179/2004"} -->
 
 **Unfallheilbehandlung**
 § 96. (1) Die Unfallheilbehandlung hat mit allen geeigneten Mitteln die durch den Dienstunfall oder die Berufskrankheit hervorgerufene Gesundheitsstörung oder Körperbeschädigung sowie die durch den Dienstunfall oder die Berufskrankheit verursachte Minderung der Erwerbsfähigkeit bzw. der Fähigkeit zur Besorgung der lebenswichtigen persönlichen Angelegenheiten zu beseitigen oder zumindest zu bessern und eine Verschlimmerung der Folgen der Verletzung oder Erkrankung zu verhüten.
@@ -1474,7 +1479,7 @@ Die unter lit. c genannte Voraussetzung entfällt, wenn
 (4) Die Ersatzansprüche sind vom jeweils ersatzberechtigten Versicherungsträger bei sonstigem Verlust des Anspruches binnen sechs Jahren von dem Tag an geltend zu machen, an dem die letzte Leistung, auf die sich der Ersatzanspruch gründet, erbracht wurde.
 
 ## § 118a
-<!-- {"label":"§ 118a","id":"NOR40016213","since":"2001-01-01","amended_by":"BGBl. I Nr. 5/2001"} -->
+<!-- {"label":"§ 118a","id":"NOR40062265","since":"2005-01-01","amended_by":"BGBl. I Nr. 179/2004"} -->
 
 **Belastungsausgleich für den Aufwand für Anstalts(Entbindungsheim)pflege**
 § 118a. Für den Ausgleich der sich aus der Durchführung der Vereinbarung gemäß Art. 15a B-VG über die Neustrukturierung des Gesundheitswesens und der Krankenanstaltenfinanzierung ergebenden unterschiedlichen Belastungen der Krankenversicherungsträger ist § 322a des Allgemeinen Sozialversicherungsgesetzes entsprechend anzuwenden.
@@ -1528,7 +1533,7 @@ Die unter lit. c genannte Voraussetzung entfällt, wenn
 - 2. der Anspruch auf Ersatz innerhalb von zwei Monaten nach dem Tag geltend gemacht wird, an dem der Träger der Sozialhilfe vom Anfall der Geldleistung nach diesem Bundesgesetz durch die Versicherungsanstalt benachrichtigt worden ist.
 
 ## § 125
-<!-- {"label":"§ 125","id":"NOR12095612","since":"1997-01-01","amended_by":"BGBl. Nr. 764/1996"} -->
+<!-- {"label":"§ 125","id":"NOR40062266","since":"2005-01-01","amended_by":"BGBl. I Nr. 179/2004"} -->
 
 **ABSCHNITT II**
 **Schadenersatz und Haftung**
@@ -2303,7 +2308,7 @@ Die Anwartschaft (Pension) darf das im § 132 Abs. 5 und den darauf beruhenden R
 (2) § 75 samt Überschrift tritt mit Ablauf des 31. Juli 1999 außer Kraft.
 
 ## § 194
-<!-- {"label":"§ 194","id":"NOR40027236","since":"2002-01-01","amended_by":"BGBl. I Nr. 4/2002"} -->
+<!-- {"label":"§ 194","id":"NOR40062254","since":"2005-01-01","amended_by":"BGBl. I Nr. 171/2004"} -->
 
 **Schlussbestimmungen zu Art. 4 des Sozialversicherungs-Änderungsgesetzes 1999, BGBl. I Nr. 2/2000**
 § 194. (1) § 19 Abs. 7 und 8 in der Fassung des Bundesgesetzes BGBl. I Nr. 2/2000 tritt mit 1. Jänner 2000 in Kraft.
@@ -2336,7 +2341,7 @@ Die Anwartschaft (Pension) darf das im § 132 Abs. 5 und den darauf beruhenden R
 (2) § 195 Abs. 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 142/2000 tritt rückwirkend mit 1. Juli 2000 in Kraft.
 
 ## § 198
-<!-- {"label":"§ 198","id":"NOR40016219","since":"2001-01-10","amended_by":"BGBl. I Nr. 5/2001"} -->
+<!-- {"label":"§ 198","id":"NOR40062268","since":"2005-01-01","amended_by":"BGBl. I Nr. 179/2004"} -->
 
 **Schlussbestimmungen zu Art. 6 des Bundesgesetzes BGBl. I Nr. 5/2001**
 § 198. (1) Die §§ 68 Abs. 3 in der Fassung der Z 1b und 118a in der Fassung des Bundesgesetzes BGBl. I Nr. 5/2001 treten mit 1. Jänner 2001 in Kraft.
@@ -2388,7 +2393,7 @@ Die Anwartschaft (Pension) darf das im § 132 Abs. 5 und den darauf beruhenden R
 (2) § 110 Abs. 1 ASVG in der Fassung des Bundesgesetzes BGBl. I Nr. 131/2001 in Verbindung mit § 30 dieses Bundesgesetzes ist auf alle Schriften und Amtshandlungen anzuwenden, bezüglich deren der Anspruch auf die Gebühr nach dem 31. Dezember 2001 begründet wird.
 
 ## § 203
-<!-- {"label":"§ 203","id":"NOR40050224","since":"2004-01-01","amended_by":"BGBl. I Nr. 145/2003"} -->
+<!-- {"label":"§ 203","id":"NOR40062257","since":"2005-01-01","amended_by":"BGBl. I Nr. 171/2004"} -->
 
 **Schlussbestimmungen zum Bundesgesetz BGBl. I Nr. 4/2002 (29. Novelle)**
 § 203. (1) Die §§ 1 Abs. 1 Z 18 bis 20 und Abs. 2, 3 Z 4 und 5, 5 Abs. 1 Z 6, 6 Abs. 1 Z 5, 19 Abs. 1 Z 1 lit. g, 20b Abs. 2, 26 Abs. 1 Z 1 lit. e, 27a, 27b, 30a, 45 Abs. 5, 56 Abs. 2, 58 Abs. 1, 66 Abs. 4, 93 Abs. 1, 3b und 4, 119, 131 Abs. 4, 150 samt Überschrift, 151 Abs. 5, 159a, 159b, 159d Abs. 1 Z 1, 187 Abs. 2a, 193 Abs. 1 Z 2, 194 Abs. 2 und 201 in der Fassung des Bundesgesetzes BGBl. I Nr. 4/2002 treten mit 1. Jänner 2002 in Kraft.
