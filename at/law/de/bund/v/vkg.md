@@ -26,100 +26,125 @@ language_status: "official"
 - 2. Dienstverhältnisse zu einem Land, einem Gemeindeverband oder einer Gemeinde, soweit sie nicht gesetzlich vom Bund zu regeln sind.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR12115334","since":"1998-05-16","amended_by":"BGBl. I Nr. 70/1998"} -->
+<!-- {"label":"§ 2","id":"NOR12117718","since":"2000-01-01","amended_by":"BGBl. I Nr. 153/1999"} -->
 
-**Anspruchsberechtigte**
-§ 2. (1) Dem männlichen Arbeitnehmer ist auf sein Verlangen ein Urlaub gegen Entfall des Arbeitsentgelts (Karenzurlaub) bis zum Ablauf des zweiten Lebensjahres seines Kindes zu gewähren, wenn er mit dem Kind im gemeinsamen Haushalt lebt, das Kind überwiegend selbst betreut und
-- 1. die Mutter einen Anspruch auf Karenzurlaub aus Anlaß der Mutterschaft nach österreichischen Rechtsvorschriften hat, oder
-- 2. die Mutter keinen Anspruch auf Karenzurlaub hat, jedoch infolge Erwerbstätigkeit an der Betreuung des Kindes verhindert ist.
-Der Karenzurlaub darf nicht unterbrochen werden Karenzurlaub nach Z 1 gebührt nur für jenen Zeitraum, für den die Mutter keinen Karenzurlaub in Anspruch nimmt.
-(2) Anspruch auf Karenzurlaub unter den im Abs. 1 genannten Voraussetzungen haben auch männliche Arbeitnehmer, die
-- 1. allein oder mit ihrer Ehegattin ein Kind, welches das zweite Lebensjahr noch nicht vollendet hat, an Kindes Statt angenommen haben (Adoptivväter);
-- 2. ein Kind, welches das zweite Lebensjahr noch nicht vollendet hat, in der Absicht, es an Kindes Statt anzunehmen, in unentgeltliche Pflege genommen haben (Pflegeväter).
-(3) Der Vater, Adoptiv- oder Pflegevater kann neben seinem karenzierten Arbeitsverhältnis eine geringfügige Beschäftigung im Sinne des § 5 Abs. 2 des Allgemeinen Sozialversicherungsgesetzes, BGBl. Nr. 189/1955 (ASVG), ausüben. Eine über die Geringfügigkeitsgrenze hinausgehende Erwerbstätigkeit ist nur vorübergehend zulässig. Eine Verletzung der Arbeitspflicht bei solchen Beschäftigungen hat keine Auswirkungen auf das karenzierte Arbeitsverhältnis. Die Arbeitsleistung im Rahmen solcher Beschäftigungen ist zwischen Arbeitnehmer und Arbeitgeber vor jedem Arbeitseinsatz zu vereinbaren.
+**Anspruch auf Karenzurlaub**
+§ 2. (1) Dem männlichen Arbeitnehmer (im folgenden: „Arbeitnehmer“) ist auf sein Verlangen ein Urlaub gegen Entfall des Arbeitsentgelts (Karenzurlaub) bis zum Ablauf des zweiten Lebensjahres seines Kindes, sofern im folgenden nicht anderes bestimmt ist, zu gewähren, wenn er mit dem Kind im gemeinsamen Haushalt lebt, das Kind überwiegend selbst betreut und
+- 1. die Mutter nicht gleichzeitig Karenzurlaub in Anspruch nimmt, ausgenommen im Falle des § 3 Abs. 2, oder
+- 2. die Mutter keinen Anspruch auf Karenzurlaub hat.
+(2) In den Fällen des Abs. 1 Z 1 beginnt der Karenzurlaub frühestens mit dem Ablauf eines Beschäftigungsverbotes der Mutter nach Geburt eines Kindes (§ 5 Abs. 1 des Mutterschutzgesetzes 1979, BGBl. Nr. 221, oder gleichartige österreichische Rechtsvorschriften, gleichartige Rechtsvorschriften der Mitgliedstaaten des Europäischen Wirtschaftsraumes).
+(3) In den Fällen des Abs. 1 Z 2 beginnt der Karenzurlaub frühestens mit dem Ablauf von acht bzw. bei Früh-, Mehrlings- oder Kaiserschnittgeburten zwölf Wochen nach der Geburt. Bezieht die Mutter Betriebshilfe (Wochengeld) nach § 102a Gewerbliches Sozialversicherungsgesetz (GSVG), BGBl. Nr. 560/1978, oder nach § 98 Bauern-Sozialversicherungsgesetz (BSVG), BGBl. Nr. 559/1978, und verkürzt sich die Achtwochenfrist vor der Entbindung, so beginnt der Karenzurlaub frühestens mit dem in den §§ 102a Abs. 1 Satz 4 GSVG und 98 Abs. 1 Satz 4 BSVG genannten Zeitpunkt.
+(4) Der Karenzurlaub muß mindestens drei Monate betragen.
+(5) Nimmt der Arbeitnehmer Karenzurlaub zum frühest möglichen Zeitpunkt (Abs. 2 oder 3) in Anspruch, hat er seinem Arbeitgeber spätestens acht Wochen nach der Geburt Beginn und Dauer des Karenzurlaubes bekanntzugeben. Der Arbeitnehmer kann seinem Arbeitgeber spätestens drei Monate vor dem Ende dieses Karenzurlaubes bekanntgeben, daß er den Karenzurlaub verlängert und bis wann. Unbeschadet des Ablaufs dieser Fristen kann ein Karenzurlaub nach Abs. 1 vereinbart werden.
+(6) Der Arbeitgeber ist verpflichtet, seinem Arbeitnehmer auf dessen Verlangen jeweils eine Bestätigung über Beginn und Dauer des Karenzurlaubes auszustellen. Die Bestätigung ist vom Arbeitnehmer mitzuunterfertigen. Derartige Bestätigungen sind von Stempelgebühren und Bundesverwaltungsabgaben befreit.
+(7) Der Arbeitnehmer hat seinem Arbeitgeber den Wegfall des gemeinsamen Haushaltes mit dem Kind und der überwiegenden Betreuung des Kindes unverzüglich bekanntzugeben und über Verlangen des Arbeitgebers seinen Dienst wieder anzutreten.
+(8) Der Karenzurlaub endet vorzeitig, wenn der gemeinsame Haushalt mit dem Kind aufgehoben oder die überwiegende Betreuung des Kindes beendet wird und der Arbeitgeber den vorzeitigen Antritt des Dienstes begehrt.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR12104507","since":"1990-07-01","amended_by":"BGBl. Nr. 408/1990"} -->
+<!-- {"label":"§ 3","id":"NOR12117719","since":"2000-01-01","amended_by":"BGBl. I Nr. 153/1999"} -->
 
-**Beginn und Dauer**
-§ 3. (1) In den Fällen des § 2 Abs. 1 Z 1 beginnt der Karenzurlaub
-- 1. mit dem Ablauf eines Beschäftigungsverbotes der Mutter nach Geburt eines Kindes (§ 5 Abs. 1 des Mutterschutzgesetzes 1979, BGBl. Nr. 221, oder gleichartige österreichische Rechtsvorschriften) oder
-- 2. mit dem auf den Ablauf des Karenzurlaubes der Mutter folgenden Tag.
-(2) In den Fällen des § 2 Abs. 1 Z 2 beginnt der Karenzurlaub frühestens mit dem Ablauf von acht bzw. bei Früh-, Mehrlings- oder Kaiserschnittgeburten zwölf Wochen nach der Geburt. Gilt für die Mutter das Betriebshilfegesetz, BGBl. Nr. 359/1982, und verkürzt sich die Achtwochenfrist vor der Entbindung, so beginnt der Karenzurlaub frühestens mit dem im § 3 Abs. 1 Satz 4 des Betriebshilfegesetzes genannten Zeitpunkt.
-(3) In den Fällen des § 2 Abs. 2 Z 1 und 2 beginnt der Karenzurlaub mit dem Tag der Annahme an Kindes Statt oder der Übernahme in unentgeltliche Pflege oder im Anschluß an den Karenzurlaub der Mutter, Adoptiv- oder Pflegemutter.
-(4) Der Karenzurlaub muß mindestens drei Monate betragen. In den Fällen des § 2 Abs. 2 Z 1 und 2 kann die Frist unterschritten werden, wenn der Zeitraum zwischen Adoption oder Übernahme in unentgeltliche Pflege und dem Ablauf des zweiten Lebensjahres des Kindes weniger als drei Monate beträgt und der Karenzurlaub für den gesamten Zeitraum in Anspruch genommen wird.
-(5) Der Karenzurlaub endet vorzeitig, wenn der gemeinsame Haushalt mit dem Kind aufgehoben oder die überwiegende Betreuung des Kindes beendet wird und der Arbeitgeber den vorzeitigen Antritt des Dienstes begehrt.
+**Teilung des Karenzurlaubes zwischen Vater und Mutter**
+§ 3. (1) Der Karenzurlaub nach § 2 kann zweimal geteilt und abwechselnd mit der Mutter in Anspruch genommen werden. Ein Karenzurlaubsteil muß mindestens drei Monate betragen und beginnt zu dem in § 2 Abs. 2 oder 3 vorgesehenen Zeitpunkt oder im unmittelbaren Anschluß an einen Karenzurlaub der Mutter.
+(2) Aus Anlaß des erstmaligen Wechsels der Betreuungsperson kann der Arbeitnehmer gleichzeitig mit der Mutter Karenzurlaub in der Dauer von einem Monat in Anspruch nehmen, wobei der Anspruch auf Karenzurlaub ein Monat vor dem im § 2 Abs. 1 oder § 4 Abs. 1 zweiter Satz vorgesehenen Zeitpunkt endet.
+(3) Nimmt der Arbeitnehmer Karenzurlaub im Anschluß an einen Karenzurlaub der Mutter in Anspruch, hat er spätestens drei Monate vor Ende des Karenzurlaubes der Mutter seinem Arbeitgeber Beginn und Dauer seines Karenzurlaubes bekanntzugeben. Unbeschadet des Ablaufs dieser Frist kann ein Karenzurlaub nach Abs. 1 vereinbart werden.
+(4) Im übrigen gilt § 2 Abs. 6 bis 8.
 
 ## § 4
-<!-- {"label":"§ 4","id":"NOR12104508","since":"1990-07-01","amended_by":"BGBl. Nr. 408/1990"} -->
+<!-- {"label":"§ 4","id":"NOR12117720","since":"2000-01-01","amended_by":"BGBl. I Nr. 153/1999"} -->
 
-**Melde- und Nachweispflichten**
-§ 4. (1) Der männliche Arbeitnehmer hat Beginn und Dauer des Karenzurlaubes seinem Arbeitgeber bei sonstigem Verlust des Anspruches
-- 1. spätestens vier Wochen nach der Geburt;
-- 2. bei Annahme an Kindes Statt oder Übernahme in unentgeltliche Pflege (§ 3 Abs. 3) unverzüglich
-bekanntzugeben. Mit der Bekanntgabe sind die anspruchsbegründenden Umstände nachzuweisen.
-(2) Der Arbeitgeber ist verpflichtet, seinem Arbeitnehmer auf dessen Verlangen eine Bestätigung über Beginn und Dauer des Karenzurlaubes auszustellen. Die Bestätigung ist vom männlichen Arbeitnehmer mitzuunterfertigen. Derartige Bestätigungen sind von Stempelgebühren und Bundesverwaltungsabgaben befreit.
-(3) Der männliche Arbeitnehmer hat seinem Arbeitgeber den Wegfall des gemeinsamen Haushaltes mit dem Kind und der überwiegenden Betreuung des Kindes unverzüglich bekanntzugeben und über Verlangen des Arbeitgebers seinen Dienst wieder anzutreten.
+**Aufgeschobener Karenzurlaub**
+§ 4. (1) Der Arbeitnehmer kann mit dem Arbeitgeber vereinbaren, daß er drei Monate seines Karenzurlaubes aufschiebt und bis zum Ablauf des siebenten Lebensjahres des Kindes verbraucht, sofern im folgenden nicht anderes bestimmt ist. Dabei sind die Erfordernisse des Betriebes und des Anlasses der Inanspruchnahme zu berücksichtigen. Aufgeschobener Karenzurlaub kann jedoch nur dann genommen werden, wenn der Karenzurlaub nach den §§ 2 oder 3 spätestens mit Ablauf des 21. Lebensmonates des Kindes, wenn auch die Mutter aufgeschobenen Karenzurlaub in Anspruch nimmt, spätestens mit Ablauf des 18. Lebensmonates des Kindes geendet hat.
+(2) Ist der noch nicht verbrauchte aufgeschobene Karenzurlaub länger als der Zeitraum zwischen dem Schuleintritt und dem Ablauf des siebenten Lebensjahres des Kindes oder erfolgt der Schuleintritt erst nach Ablauf des siebenten Lebensjahres des Kindes, kann aus Anlaß des Schuleintritts der Verbrauch des aufgeschobenen Karenzurlaubes vereinbart werden. Die Geburt eines weiteren Kindes hindert nicht die Vereinbarung über den Verbrauch des aufgeschobenen Karenzurlaubes.
+(3) Die Absicht, aufgeschobenen Karenzurlaub in Anspruch zu nehmen, ist dem Arbeitgeber zu den in §§ 2 Abs. 5 oder 3 Abs. 3 genannten Zeitpunkten bekanntzugeben. Kommt innerhalb von zwei Wochen ab Bekanntgabe keine Einigung zustande, kann der Arbeitgeber binnen weiterer zwei Wochen wegen der Inanspruchnahme des aufgeschobenen Karenzurlaubes Klage beim zuständigen Gericht einbringen, widrigenfalls die Zustimmung als erteilt gilt. Der Arbeitnehmer kann bei Nichteinigung oder im Fall der Klage bekanntgeben, daß er anstelle des aufgeschobenen Karenzurlaubes Karenzurlaub bis zum zweiten Lebensjahr des Kindes in Anspruch nimmt. Gleiches gilt, wenn der Klage des Arbeitgebers stattgegeben wird.
+(4) Der Beginn des aufgeschobenen Teiles des Karenzurlaubes ist dem Arbeitgeber spätestens drei Monate vor dem gewünschten Zeitpunkt bekanntzugeben. Kommt innerhalb von zwei Wochen ab Bekanntgabe keine Einigung zustande, kann der Arbeitnehmer den aufgeschobenen Karenzurlaub zum gewünschten Zeitpunkt antreten, es sei denn, der Arbeitgeber hat binnen weiterer zwei Wochen wegen des Zeitpunktes des Antritts des aufgeschobenen Karenzurlaubes die Klage beim zuständigen Gericht eingebracht.
+(5) In Rechtsstreitigkeiten nach Abs. 3 und 4 steht keiner Partei ein Kostenersatzanspruch an die andere zu, ist gegen ein Urteil des Gerichtes erster Instanz eine Berufung nicht zulässig und sind - unabhängig vom Wert des Streitgegenstandes - Beschlüsse des Gerichtes erster Instanz nur aus den Gründen des § 517 ZPO sowie wegen Nichtzulassung einer Klagsänderung anfechtbar.
+(6) Wird der aufgeschobene Karenzurlaub im Rahmen eines anderen Arbeitsverhältnisses als jenem, das zur Zeit der Geburt des Kindes bestanden hat, in Anspruch genommen, bedarf es vor Antritt des aufgeschobenen Karenzurlaubes jedenfalls einer Vereinbarung mit dem neuen Arbeitgeber.
+(7) Im übrigen gilt § 2 Abs. 1 Z 1, 6 bis 8.
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR12104509","since":"1990-07-01","amended_by":"BGBl. Nr. 408/1990"} -->
+<!-- {"label":"§ 5","id":"NOR12117721","since":"2000-01-01","amended_by":"BGBl. I Nr. 153/1999"} -->
+
+**Karenzurlaub des Adoptiv- oder Pflegevaters**
+§ 5. (1) Anspruch auf Karenzurlaub unter den in §§ 2, 3 und 4 genannten Voraussetzungen und Bedingungen hat, sofern im folgenden nicht anderes bestimmt ist, auch ein Arbeitnehmer, der ein Kind, welches das zweite Lebensjahr noch nicht vollendet hat,
+- 1. allein oder mit seiner Ehegattin an Kindes Statt angenommen hat (Adoptivvater);
+- 2. in der Absicht, es an Kindes Statt anzunehmen, in unentgeltliche Pflege genommen hat (Pflegevater).
+(2) Bei Annahme an Kindes Statt oder der Übernahme in unentgeltliche Pflege beginnt der Karenzurlaub mit dem Tag der Annahme, der Übernahme oder im Anschluß an einen Karenzurlaub der Mutter, Adoptiv- oder Pflegemutter.
+(3) Nimmt der Arbeitnehmer Karenzurlaub zum frühest möglichen Zeitpunkt in Anspruch, hat er seinem Arbeitgeber unverzüglich Beginn und Dauer des Karenzurlaubes nach §§ 2 oder 3 bekanntzugeben. Unbeschadet des Ablaufs dieser Frist kann ein Karenzurlaub nach §§ 2 oder 3 vereinbart werden.
+(4) Nimmt ein Arbeitnehmer ein Kind nach Ablauf des 18. Lebensmonats, jedoch vor Vollendung des zweiten Lebensjahres an Kindes Statt an oder nimmt er es in unentgeltliche Pflege in der Absicht, es an Kindes Statt anzunehmen, kann er Karenzurlaub im Ausmaß bis zu sechs Monaten auch über das zweite Lebensjahr des Kindes hinaus in Anspruch nehmen, sofern nicht die Mutter, Adoptiv- oder Pflegemutter Karenzurlaub in Anspruch nimmt.
+(5) Nimmt ein Arbeitnehmer ein Kind nach Ablauf des zweiten Lebensjahres, jedoch vor Ablauf des siebenten Lebensjahres des Kindes an Kindes Statt an oder nimmt er es in unentgeltliche Pflege in der Absicht, es an Kindes Statt anzunehmen, hat er aus Anlaß der Adoption oder Übernahme in unentgeltliche Pflege Anspruch auf Karenzurlaub im Ausmaß von sechs Monaten, sofern nicht die Mutter, Adoptiv- oder Pflegemutter Karenzurlaub in Anspruch nimmt. Im übrigen gelten §§ 2 und 3.
+
+## § 6
+<!-- {"label":"§ 6","id":"NOR12117722","since":"2000-01-01","amended_by":"BGBl. I Nr. 153/1999"} -->
 
 **Karenzurlaub bei Verhinderung der Mutter**
-§ 5. (1) Ist die Mutter, Adoptiv- oder Pflegemutter durch ein unvorhersehbares und unabwendbares Ereignis für eine nicht bloß verhältnismäßig kurze Zeit verhindert, das Kind selbst zu betreuen, ist dem Arbeitnehmer (Vater, Adoptiv- oder Pflegevater im Sinne des § 2 Abs. 2) auf sein Verlangen für die Dauer der Verhinderung, längstens jedoch bis zum Ablauf des zweiten Lebensjahres des Kindes, jedenfalls ein Karenzurlaub zu gewähren, wenn er mit dem Kind im gemeinsamen Haushalt lebt und das Kind überwiegend selbst betreut.
+§ 6. (1) Ist die Mutter, Adoptiv- oder Pflegemutter durch ein unvorhersehbares und unabwendbares Ereignis für eine nicht bloß verhältnismäßig kurze Zeit verhindert, das Kind selbst zu betreuen, ist dem Arbeitnehmer (Vater, Adoptiv- oder Pflegevater im Sinne des § 5 Abs. 1) auf sein Verlangen für die Dauer der Verhinderung, längstens jedoch bis zum Ablauf des zweiten Lebensjahres des Kindes, jedenfalls ein Karenzurlaub zu gewähren, wenn er mit dem Kind im gemeinsamen Haushalt lebt und das Kind überwiegend selbst betreut. Dasselbe gilt bei Verhinderung einer Mutter, Adoptiv- oder Pflegemutter, die zulässigerweise nach Ablauf des zweiten Lebensjahres des Kindes Karenzurlaub in Anspruch nimmt.
 (2) Ein unvorhersehbares und unabwendbares Ereignis liegt nur vor bei:
 - 1. Tod,
 - 2. Aufenthalt in einer Heil- und Pflegeanstalt,
 - 3. Verbüßung einer Freiheitsstrafe sowie bei einer anderweitigen auf behördlicher Anordnung beruhenden Anhaltung,
-- 4. schwerer Erkrankung.
+- 4. schwerer Erkrankung,
+- 5. Wegfall des gemeinsamen Haushaltes der Mutter, Adoptiv- oder Pflegemutter mit dem Kind oder der überwiegenden Betreuung des Kindes.
 (3) Der Anspruch auf Karenzurlaub steht auch dann zu, wenn der Arbeitnehmer bereits Karenzurlaub verbraucht, eine vereinbarte Teilzeitbeschäftigung angetreten oder beendet oder für einen späteren Zeitpunkt Karenzurlaub oder Teilzeitbeschäftigung angemeldet hat.
-(4) Der männliche Arbeitnehmer hat Beginn und voraussichtliche Dauer des Karenzurlaubes seinem Arbeitgeber unverzüglich bekanntzugeben und die anspruchsbegründenden Umstände nachzuweisen.
-(5) Die §§ 6 und 7 sind anzuwenden.
-
-## § 6
-<!-- {"label":"§ 6","id":"NOR12110608","since":"1995-07-01","amended_by":"BGBl. Nr. 434/1995"} -->
-
-**Kündigungs- und Entlassungsschutz**
-§ 6. (1) Der männliche Arbeitnehmer, der einen Karenzurlaub in Anspruch nimmt, darf weder gekündigt noch entlassen werden, sofern Abs. 4 nicht anderes bestimmt. Der Kündigungs- und Entlassungsschutz beginnt mit der Bekanntgabe eines Karenzurlaubes (§§ 4, 5 Abs. 3, 9), jedoch nicht vor Geburt des Kindes. Der Kündigungs- und Entlassungsschutz endet vier Wochen
-- 1. nach dem Ende eines Karenzurlaubes,
-- 2. nach dem Ende einer Teilzeitbeschäftigung wegen Geburt eines Kindes,
-- 3. nach Ablauf des letzten Karenzurlaubes, wenn der Karenzurlaub während des ersten Lebensjahres des Kindes geteilt wird, spätestens jedoch vier Wochen nach Ablauf des ersten Lebensjahres des Kindes,
-- 4. nach dem Ende eines Karenzurlaubes oder einer vereinbarten Teilzeitbeschäftigung, der oder die infolge der Verhinderung einer in Karenzurlaub oder einer Teilzeitbeschäftigung befindlichen Mutter in Anspruch genommen wird.
-(2) Endet der Karenzurlaub gemäß § 3 Abs. 5 vorzeitig, so endet der Kündigungs- und Entlassungsschutz jedenfalls vier Wochen nach dem Ende des Karenzurlaubes.
-(3) Der Ablauf der Beschäftigungsbewilligung, der Arbeitserlaubnis oder des Befreiungsscheines (§§ 4, 14 a und 15 des Ausländerbeschäftigungsgesetzes, BGBl. Nr. 218/1975, in der jeweils geltenden Fassung) eines Ausländers wird bis zu dem Tag gehemmt, zu dem das Arbeitsverhältnis unter Bedachtnahme auf den Kündigungs- und Entlassungsschutz rechtsgültig beendet werden kann.
-(4) Die §§ 10 Abs. 3 bis 7 und 13 MSchG sowie für Heimarbeiter § 31 Abs. 3 MSchG sind anzuwenden. Eine Entlassung kann nur nach Zustimmung des Gerichts ausgesprochen werden. § 12 Abs. 2 und 4 MSchG ist anzuwenden.
+(4) Der Arbeitnehmer hat Beginn und voraussichtliche Dauer des Karenzurlaubes seinem Arbeitgeber unverzüglich bekanntzugeben und die anspruchsbegründenden Umstände nachzuweisen.
+(5) Die §§ 7 bis 7b sind anzuwenden.
 
 ## § 7
-<!-- {"label":"§ 7","id":"NOR12104217","since":"1990-01-01"} -->
+<!-- {"label":"§ 7","id":"NOR12117723","since":"2000-01-01","amended_by":"BGBl. I Nr. 153/1999"} -->
+
+**Kündigungs- und Entlassungsschutz bei Karenzurlaub**
+§ 7. (1) Der Arbeitnehmer, der einen Karenzurlaub nach den §§ 2, 3 oder 5 in Anspruch nimmt, darf weder gekündigt noch entlassen werden, sofern Abs. 3 nicht anderes bestimmt. Der Kündigungs- und Entlassungsschutz beginnt mit der Bekanntgabe, nicht jedoch vor Geburt des Kindes. Der Kündigungs- und Entlassungsschutz endet vier Wochen
+- 1. nach dem Ende eines Karenzurlaubs(teils),
+- 2. bei zweimaliger Inanspruchnahme eines Karenzurlaubes vor Vollendung des zweiten Lebensjahres des Kindes nach Ende seines zweiten Karenzurlaubsteiles, sofern der Arbeitnehmer die Inanspruchnahme seines zweiten Karenzurlaubsteiles spätestens acht Wochen nach der Geburt bekanntgegeben hat,
+- 3. nach dem Ende eines Karenzurlaubes oder einer vereinbarten Teilzeitbeschäftigung, der oder die infolge der Verhinderung einer in Karenzurlaub oder einer Teilzeitbeschäftigung befindlichen Mutter, Adoptiv- oder Pflegemutter in Anspruch genommen wird.
+(2) Der Ablauf der Beschäftigungsbewilligung, der Arbeitserlaubnis oder des Befreiungsscheines nach dem Ausländerbeschäftigungsgesetz, BGBl. Nr. 218/1975, eines Ausländers wird bis zu dem Tag gehemmt, zu dem das Arbeitsverhältnis unter Bedachtnahme auf den Kündigungs- und Entlassungsschutz rechtsgültig beendet werden kann.
+(3) Die §§ 10 Abs. 3 bis 7 und 13 MSchG, sowie für Heimarbeiter § 31 Abs. 3 MSchG sind anzuwenden. Eine Entlassung kann nur nach Zustimmung des Gerichts ausgesprochen werden. § 12 Abs. 2 und 4 MSchG ist anzuwenden.
+
+## § 7a
+<!-- {"label":"§ 7a","id":"NOR12117724","since":"2000-01-01","amended_by":"BGBl. I Nr. 153/1999"} -->
+
+**Recht auf Information**
+§ 7a. Während eines Karenzurlaubes hat der Arbeitgeber den Arbeitnehmer über wichtige Betriebsgeschehnisse, die die Interessen des karenzierten Arbeitnehmers berühren, insbesondere Konkurs, Ausgleich, betriebliche Umstrukturierungen und Weiterbildungsmaßnahmen zu informieren.
+
+## § 7b
+<!-- {"label":"§ 7b","id":"NOR12117725","since":"2000-01-01","amended_by":"BGBl. I Nr. 153/1999"} -->
 
 **Anwendung sonstiger Bestimmungen des Mutterschutzgesetzes**
-§ 7. Für den Anspruch auf sonstige, insbesondere einmalige Bezüge (§ 67 Abs. 1 des Einkommensteuergesetzes 1988) und für Rechtsansprüche des Arbeitnehmers, die sich nach der Dauer der Dienstzeit richten, gilt § 15 Abs. 2 MSchG, für den Urlaubsanspruch § 15 Abs. 3 MSchG und für den Anspruch auf eine Dienstwohnung gilt während der Dauer seines Kündigungs- und Entlassungsschutzes § 16 MSchG.
+§ 7b. (1) Für den Anspruch auf sonstige, insbesondere einmalige Bezüge (§ 67 Abs. 1 des Einkommensteuergesetzes 1988) und für Rechtsansprüche des Arbeitnehmers, die sich nach der Dauer der Dienstzeit richten, gilt § 15e Abs. 2 MSchG, für den Urlaubsanspruch § 15e Abs. 3 MSchG und für den Anspruch auf eine Dienstwohnung gilt während der Dauer seines Kündigungs- und Entlassungsschutzes § 16 MSchG.
+(2) Der Arbeitnehmer (Vater, Adoptiv- oder Pflegevater) kann neben seinem karenzierten Arbeitsverhältnis eine geringfügige Beschäftigung im Sinne des § 5 Abs. 2 des Allgemeinen Sozialversicherungsgesetzes, BGBl. Nr. 189/1955 (ASVG), ausüben. Eine über die Geringfügigkeitsgrenze hinausgehende Erwerbstätigkeit ist nur vorübergehend zulässig. Eine Verletzung der Arbeitspflicht bei solchen Beschäftigungen hat keine Auswirkungen auf das karenzierte Arbeitsverhältnis. Die Arbeitsleistung im Rahmen solcher Beschäftigungen ist zwischen Arbeitnehmer und Arbeitgeber vor jedem Arbeitseinsatz zu vereinbaren.
 
 ## § 8
-<!-- {"label":"§ 8","id":"NOR12110609","since":"1995-07-01","amended_by":"BGBl. Nr. 434/1995"} -->
+<!-- {"label":"§ 8","id":"NOR12117726","since":"2000-01-01","amended_by":"BGBl. I Nr. 153/1999"} -->
 
 **Teilzeitbeschäftigung**
 § 8. (1) Teilzeitbeschäftigung, ihr Beginn, ihre Dauer, ihr Ausmaß und ihre Lage sind zwischen Arbeitgeber und Arbeitnehmer zu vereinbaren. In Betrieben, in denen ein für den Arbeitnehmer zuständiger Betriebsrat errichtet ist, ist dieser auf Verlangen des Arbeitnehmers den Verhandlungen beizuziehen.
-(2) Der männliche Arbeitnehmer kann die Herabsetzung seiner Arbeitszeit um mindestens zwei Fünftel seiner gesetzlichen oder in einem Kollektivvertrag festgesetzten wöchentlichen Normalarbeitszeit oder der vereinbarten wöchentlichen Arbeitszeit bis zum Ablauf des vierten Lebensjahres des Kindes in Anspruch nehmen, wenn kein Karenzurlaub in Anspruch genommen wird. Nimmt gleichzeitig auch die Mutter eine Teilzeitbeschäftigung in Anspruch, besteht der Anspruch auf Teilzeitbeschäftigung nur bis zum Ablauf des zweiten Lebensjahres des Kindes.
-(3) Wird nur im ersten Lebensjahr des Kindes ein Karenzurlaub nach diesem Bundesgesetz, dem MSchG oder gleichartigen österreichischen Rechtsvorschriften in Anspruch genommen, hat der Arbeitnehmer Anspruch auf Teilzeitbeschäftigung
-- 1. bis zum Ablauf des zweiten Lebensjahres des Kindes, wenn gleichzeitig auch die Mutter eine Teilzeitbeschäftigung in Anspruch nimmt;
-- 2. bis zum Ablauf des dritten Lebensjahres des Kindes, wenn entweder nur der Vater oder beide Elternteile abwechselnd eine Teilzeitbeschäftigung in Anspruch nehmen.
-(4) Die Teilzeitbeschäftigung kann zwischen den Eltern nur einmal geteilt werden. Die Teilzeitbeschäftigung des Arbeitnehmers muß mindestens drei Monate dauern und beginnt
-- 1. mit dem Ablauf eines Beschäftigungsverbotes der Mutter nach Geburt eines Kindes (§ 5 Abs. 1 MSchG oder gleichartige österreichische Rechtsvorschriften) oder
-- 2. mit dem Ablauf von acht bzw. bei Früh-, Mehrlings- oder Kaiserschnittgeburten zwölf Wochen nach der Geburt, wenn die Mutter nicht Arbeitnehmerin ist ( Fälle des § 2 Abs. 1 Z 2); § 3 Abs. 2 zweiter Satz ist anzuwenden, oder
-- 3. im Anschluß an einen Karenzurlaub im ersten Lebensjahr des Kindes nach diesem Bundesgesetz, dem MSchG oder anderen gleichartigen österreichischen Rechtsvorschriften oder
+(2) Der Arbeitnehmer kann die Herabsetzung seiner Arbeitszeit um mindestens zwei Fünftel seiner gesetzlichen oder in einem Kollektivvertrag festgesetzten wöchentlichen Normalarbeitszeit oder der vereinbarten wöchentlichen Arbeitszeit bis zum Ablauf des vierten Lebensjahres des Kindes in Anspruch nehmen, wenn kein Karenzurlaub in Anspruch genommen wird. Nimmt gleichzeitig auch die Mutter eine Teilzeitbeschäftigung in Anspruch, besteht der Anspruch auf Teilzeitbeschäftigung nur bis zum Ablauf des zweiten Lebensjahres des Kindes. Bei gleichzeitiger Inanspruchnahme der Teilzeitbeschäftigung mit der Mutter kann die Teilzeitbeschäftigung des Arbeitnehmers über den Ablauf des zweiten Lebensjahres des Kindes hinaus um die Anzahl der Monate verlängert werden, um die die Mutter ihre Teilzeitbeschäftigung vor Ablauf des zweiten Lebensjahres verkürzt.
+(3) Wird nur im ersten Lebensjahr des Kindes ein Karenzurlaub nach diesem Bundesgesetz, dem MSchG oder gleichartigen österreichischen Rechtsvorschriften, gleichartigen Rechtsvorschriften der Mitgliedstaaten des Europäischen Wirtschaftsraumes in Anspruch genommen, hat der Arbeitnehmer Anspruch auf Teilzeitbeschäftigung
+- 1. bis zum Ablauf des zweiten Lebensjahres des Kindes, wenn gleichzeitig auch die Mutter eine Teilzeitbeschäftigung in Anspruch nimmt; Abs. 2 letzter Satz ist anzuwenden;
+- 2. bis zum Ablauf des dritten Lebensjahres des Kindes, wenn entweder nur der Arbeitnehmer oder beide Elternteile abwechselnd eine Teilzeitbeschäftigung in Anspruch nehmen.
+(4) Wird Teilzeitbeschäftigung abweichend von Abs. 3 vor oder nach Vollendung des ersten Lebensjahres des Kindes anstelle von Karenzurlaub in Anspruch genommen, verlängert oder verkürzt sich die mögliche Dauer der Teilzeitbeschäftigung um die Anzahl der Monate, in denen vor Vollendung des ersten Lebensjahres Karenzurlaub nicht oder über die Vollendung des ersten Lebensjahres hinaus Karenzurlaub in Anspruch genommen wird.
+(5) Die Teilzeitbeschäftigung kann zwischen den Eltern nur einmal geteilt werden. Die Teilzeitbeschäftigung des Arbeitnehmers muß mindestens drei Monate dauern und beginnt
+- 1. mit dem Ablauf eines Beschäftigungsverbotes der Mutter nach Geburt eines Kindes (§ 5 Abs. 1 MSchG oder gleichartige österreichische Rechtsvorschriften, gleichartige Rechtsvorschriften der Mitgliedstaaten des Europäischen Wirtschaftsraumes) oder
+- 2. mit dem Ablauf von acht bzw. bei Früh-, Mehrlings- oder Kaiserschnittgeburten zwölf Wochen nach der Geburt, wenn die Mutter nicht Arbeitnehmerin ist (Fälle des § 2 Abs. 1 Z 2); § 2 Abs. 3 zweiter Satz ist anzuwenden, oder
+- 3. im Anschluß an einen Karenzurlaub nach diesem Bundesgesetz, dem MSchG oder anderen gleichartigen österreichischen Rechtsvorschriften, gleichartigen Rechtsvorschriften der Mitgliedstaaten des Europäischen Wirtschaftsraumes oder
 - 4. im Anschluß an eine Teilzeitbeschäftigung der Mutter.
-(5) Erfolgt die Annahme an Kindes Statt oder die Übernahme in unentgeltliche Pflege (§ 2 Abs. 2) im ersten, zweiten, dritten oder vierten Lebensjahr des Kindes, hat der Arbeitnehmer Anspruch auf Teilzeitbeschäftigung
-- 1. bis zum Ablauf des vierten Lebensjahres des Kindes, wenn kein Karenzurlaub in Anspruch genommen wird oder
-- 2. bis zum Ablauf des dritten Lebensjahres des Kindes, wenn im zweiten Lebensjahr des Kindes weder Karenzurlaub noch von beiden Elternteilen gleichzeitig Teilzeitbeschäftigung in Anspruch genommen wird oder
-- 3. bis zum Ablauf des zweiten Lebensjahres des Kindes, wenn gleichzeitig auch die Mutter eine Teilzeitbeschäftigung in Anspruch nimmt.
-(6) Der Arbeitnehmer hat seinem Arbeitgeber die Absicht, Teilzeitbeschäftigung in Anspruch zu nehmen und deren Dauer, Ausmaß und Lage
-- 1. spätestens vier Wochen nach der Geburt,
-- 2. bei Annahme an Kindes Statt oder Übernahme in unentgeltliche Pflege (§ 2 Abs. 2) unverzüglich
-bekanntzugeben und dem Arbeitgeber nachzuweisen, daß die Mutter keinen Karenzurlaub in Anspruch nimmt. Lehnt der Arbeitgeber die begehrte Teilzeitbeschäftigung innerhalb von zwei Wochen nach der Meldung ab, so hat der Arbeitnehmer bis zum Ende der Schutzfrist der Mutter (gemäß § 5 Abs. 1 MSchG oder gleichartigen österreichischen Rechtsvorschriften), im Fall der Z 2 binnen weiteren zwei Wochen, bekanntzugeben, ob er anstelle der Teilzeitbeschäftigung einen Karenzurlaub in Anspruch nehmen will.
+(6) Beabsichtigt der Arbeitnehmer Teilzeitbeschäftigung zum frühest möglichen Zeitpunkt (Abs. 5 Z 1 oder 2) in Anspruch zu nehmen, hat er seinem Arbeitgeber die Absicht, Teilzeitbeschäftigung in Anspruch zu nehmen und deren Dauer, Ausmaß und Lage spätestens acht Wochen nach der Geburt bekanntzugeben und dem Arbeitgeber nachzuweisen, daß die Mutter keinen Karenzurlaub in Anspruch nimmt. Nimmt der Arbeitnehmer Teilzeitbeschäftigung im Anschluß an einen Karenzurlaub oder im Anschluß an eine Teilzeitbeschäftigung der Mutter in Anspruch, hat er dies spätestens drei Monate vor Ende des Karenzurlaubes oder vor Ende der Teilzeitbeschäftigung der Mutter seinem Arbeitgeber bekanntzugeben. Lehnt der Arbeitgeber die begehrte Teilzeitbeschäftigung innerhalb von zwei Wochen nach der Meldung ab, so hat der Arbeitnehmer binnen weiteren zwei Wochen bekanntzugeben, ob er anstelle der Teilzeitbeschäfigung einen Karenzurlaub in Anspruch nehmen will.
 (7) Kommt keine Einigung zustande, so kann der Arbeitnehmer den Arbeitgeber auf Einwilligung in eine Teilzeitbeschäftigung einschließlich deren Beginn, Dauer, Lage und Ausmaß klagen. Das Gericht hat die Klage insoweit abzuweisen, als der Arbeitgeber aus sachlichen Gründen die Einwilligung in die begehrte Teilzeitbeschäftigung verweigert hat. In solchen Rechtsstreitigkeiten steht keiner Partei ein Kostenersatzanspruch an die andere zu, ist gegen ein Urteil des Gerichtes erster Instanz eine Berufung nicht zulässig und sind - unabhängig vom Wert des Streitgegenstandes - Beschlüsse des Gerichtes erster Instanz nur aus den Gründen des § 517 ZPO sowie wegen Nichtzulassung einer Klagsänderung anfechtbar.
-(8) Der Arbeitgeber ist verpflichtet, seinem Arbeitnehmer auf dessen Verlangen eine Bestätigung über Beginn und Dauer der Teilzeitbeschäftigung oder die Nichtinanspruchnahme der Teilzeitbeschäftigung auszustellen. Diese Bestätigung ist vom männlichen Arbeitnehmer mitzuunterfertigen. Derartige Bestätigungen sind von Stempelgebühren und Bundesverwaltungsabgaben befreit.
+(8) Der Arbeitgeber ist verpflichtet, seinem Arbeitnehmer auf dessen Verlangen eine Bestätigung über Beginn und Dauer der Teilzeitbeschäftigung oder die Nichtinanspruchnahme der Teilzeitbeschäftigung auszustellen. Diese Bestätigung ist vom Arbeitnehmer mitzuunterfertigen. Derartige Bestätigungen sind von Stempelgebühren und Bundesverwaltungsabgaben befreit.
 (9) Fallen in ein Kalenderjahr auch Zeiten einer Teilzeitbeschäftigung, gebühren dem Arbeitnehmer sonstige, insbesondere einmalige Bezüge im Sinne des § 67 Abs. 1 EStG 1988 in dem der Vollzeit- und Teilzeitbeschäftigung entsprechenden Ausmaß im Kalenderjahr.
-(10) Der Kündigungs- und Entlassungsschutz beginnt mit der Erklärung, Teilzeitbeschäftigung in Anspruch nehmen zu wollen, jedoch nicht vor Geburt des Kindes und endet vier Wochen nach Beendigung der Teilzeitbeschäftigung. § 6 Abs. 3 dieses Bundesgesetzes und die §§ 10 Abs. 3 bis 7 und § 13 MSchG sowie für Heimarbeiter § 31 Abs. 3 MSchG sind anzuwenden. Eine Entlassung kann nur nach Zustimmung des Gerichts ausgesprochen werden. § 12 Abs. 2 und 4 MSchG ist anzuwenden. Die Bestimmungen über den Kündigungs- und Entlassungsschutz gelten auch während eines Rechtsstreites nach Abs. 7, wenn der Arbeitnehmer die Klage bei Gericht binnen vier Monaten nach der Geburt des Kindes eingebracht hat.
+(10) Der Kündigungs- und Entlassungsschutz beginnt grundsätzlich mit der Erklärung, Teilzeitbeschäftigung in Anspruch nehmen zu wollen, frühestens jedoch vier Monate vor Antritt der Teilzeitbeschäftigung, nicht jedoch vor Geburt des Kindes und endet vier Wochen nach Beendigung der Teilzeitbeschäftigung. § 7 Abs. 3 dieses Bundesgesetzes und die §§ 10 Abs. 3 bis 7 und 13 MSchG, sowie für Heimarbeiter § 31 Abs. 3 MSchG sind anzuwenden. Eine Entlassung kann nur nach Zustimmung des Gerichts ausgesprochen werden. § 12 Abs. 2 und 4 MSchG ist anzuwenden. Die Bestimmungen über den Kündigungs- und Entlassungsschutz gelten auch während eines Rechtsstreites nach Abs. 7.
+
+## § 8a
+<!-- {"label":"§ 8a","id":"NOR12117727","since":"2000-01-01","amended_by":"BGBl. I Nr. 153/1999"} -->
+
+**Teilzeitbeschäftigung des Adoptiv- oder Pflegevaters**
+§ 8a. (1) Wird anstelle von Karenzurlaub Teilzeitbeschäftigung in Anspruch genommen, beträgt die zulässige Dauer der Teilzeitbeschäftigung die doppelte Anzahl der nicht in Anspruch genommenen Monate eines Karenzurlaubes gemäß § 5.
+(2) Die Teilzeitbeschäftigung kann
+- 1. unmittelbar mit der Annahme oder Übernahme des Kindes, allein oder gleichzeitig mit der Mutter, oder
+- 2. im Anschluß an einen Karenzurlaub oder
+- 3. im Anschluß an eine Teilzeitbeschäftigung der Mutter
+beginnen.
+(3) Im Fall des Abs. 2 Z 1 hat der Arbeitnehmer Beginn und Dauer der Teilzeitbeschäftigung seinem Arbeitgeber unverzüglich bekanntzugeben; in den Fällen des Abs. 2 Z 2 oder 3 spätestens drei Monate vor Ende des Karenzurlaubes oder vor Ende der Teilzeitbeschäftigung der Mutter.
+(4) Im übrigen ist § 8 anzuwenden.
 
 ## § 9
 <!-- {"label":"§ 9","id":"NOR12106563","since":"1993-01-01","amended_by":"BGBl. Nr. 833/1992"} -->
@@ -129,7 +154,7 @@ bekanntzugeben und dem Arbeitgeber nachzuweisen, daß die Mutter keinen Karenzur
 (2) Der Arbeitnehmer hat Beginn und Dauer des Karenzurlaubes unverzüglich nach Ablehnung der Teilzeitbeschäftigung durch den Arbeitgeber der Mutter bekanntzugeben und die anspruchsbegründenden Umstände nachzuweisen.
 
 ## § 10
-<!-- {"label":"§ 10","id":"NOR12114756","since":"1998-07-01","amended_by":"BGBl. I Nr. 123/1998"} -->
+<!-- {"label":"§ 10","id":"NOR40002120","since":"2000-01-01","amended_by":"BGBl. I Nr. 6/2000"} -->
 
 Sonderbestimmungen für Bedienstete des öffentlichen Dienstes
 § 10. (1) Für Bedienstete, die in einem
@@ -178,11 +203,12 @@ RDG.
 § 11a. Die Rechte, die dem Arbeitnehmer auf Grund der §§ 2 bis 11 sowie § 12 Abs. 2 zustehen, dürfen soweit sich aus diesem Bundesgesetz nicht anderes ergibt durch Arbeitsvertrag oder Normen der kollektiven Rechtsgestaltung weder aufgehoben noch beschränkt werden.
 
 ## § 12
-<!-- {"label":"§ 12","id":"NOR12106564","since":"1993-01-01","amended_by":"BGBl. Nr. 833/1992"} -->
+<!-- {"label":"§ 12","id":"NOR12117729","since":"2000-01-01","amended_by":"BGBl. I Nr. 153/1999"} -->
 
 **Übergangsbestimmungen**
 § 12. (1) Ansprüche, die durch das Bundesgesetz BGBl. Nr. 833/1992 neu geschaffen wurden, haben nur Eltern, Adoptiv- oder Pflegeeltern, wenn das Kind nach dem 31. Dezember 1992 geboren wurde. Die Meldefristen für die Inanspruchnahme von Karenzurlauben oder von zu vereinbarenden Teilzeitbeschäftigungen verlängern sich nach Geburten, die zwischen dem 1. Jänner 1993 und der Kundmachung des Bundesgesetzes BGBl. Nr. 833/1992 erfolgen, um vier Wochen nach der Kundmachung dieses Bundesgesetzes. Ansprüche von Eltern, Adoptiv- oder Pflegeeltern, deren Kind vor dem 1. Jänner 1993 geboren wurde, richten sich nach den gesetzlichen Bestimmungen, die unmittelbar vor ihrer Änderung durch dieses Bundesgesetz gegolten haben.
 (2) Bestehende Regelungen in Normen der kollektiven Rechtsgestaltung oder in Einzelvereinbarungen über die Anrechnung von Zeiten eines Karenzurlaubes für Ansprüche, die sich nach der Dauer der Dienstzeit richten, werden auf den Anspruch nach § 7 (§ 15 Abs. 2 letzter Satz MSchG) angerechnet.
+(3) Ansprüche, die durch das Bundesgesetz BGBl. I Nr. 153/1999, neu geschaffen werden, haben nur Arbeitnehmer (Väter, Adoptiv- und Pflegeväter), wenn das Kind nach dem 31. Dezember 1999 geboren wurde. Ansprüche von Arbeitnehmern (Vätern, Adoptiv- und Pflegevätern), deren Kind vor dem 1. Jänner 2000 geboren wurde, richten sich nach den gesetzlichen Bestimmungen, die unmittelbar vor ihrer Änderung durch dieses Bundesgesetz gegolten haben.
 
 ## § 13
 <!-- {"label":"§ 13","id":"NOR12106565","since":"1993-01-01","amended_by":"BGBl. Nr. 833/1992"} -->
