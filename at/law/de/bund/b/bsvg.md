@@ -418,7 +418,7 @@ Die Beitragsgrundlage ist jeweils auf volle Schilling zu runden.
 
 **Zusatzbeitrag für Angehörige**
 § 24b. (1) Für Angehörige (§ 78) ist ein Zusatzbeitrag im Ausmaß von 3,4% der für den Versicherten (die Versicherte) heranzuziehenden Beitragsgrundlage (Pension) zu leisten, für deren Ermittlung § 21 AlVG sinngemäß anzuwenden ist. Der Zusatzbeitrag entfällt zur Gänze auf den (die) Versicherte(n).
-(2) Alle für die Beiträge zur Pflichtversicherung in der Krankenversicherung geltenden Rechtsvorschriften sind, sofern nichts anderes bestimmt wird, auf den Zusatzbeitrag nach Abs. 1 anzuwenden. Der (die) Versicherte schuldet jedoch den Zusatzbeitrag selbst und hat ihn auf seine (ihre) Gefahr und Kosten selbst einzuzahlen.
+(2) Alle für die Beiträge zur Pflichtversicherung in der Krankenversicherung geltenden Rechtsvorschriften sind, sofern nichts anderes bestimmt wird, auf den Zusatzbeitrag nach Abs. 1 anzuwenden. Der (die) Versicherte schuldet jedoch den Zusatzbeitrag selbst und hat ihn auf seine (ihre) Gefahr und Kosten selbst einzuzahlen. Davon abweichend ist bei Pensionsbeziehern auf Antrag der Zusatzbeitrag von der jeweiligen Pension (Pensionssonderzahlung) einzubehalten und an den Versicherungsträger als Krankenversicherungsträger zu überweisen.
 (3) Kein Zusatzbeitrag nach Abs. 1 ist einzuheben
 - 1. für Personen nach § 78 Abs. 2 Z 2 bis 6 und Abs. 4;
 - 2. wenn und solange sich der (die) Angehörige, mit Ausnahme solcher nach § 78 Abs. 7 Z 2, der Erziehung eines oder mehrerer im gemeinsamen Haushalt lebender Kinder nach § 78 Abs. 4 erster Satz widmet oder durch mindestens vier Jahre hindurch gewidmet hat;
@@ -461,7 +461,7 @@ Der Beitrag ist von der die Zusatzpensionsleistung auszahlenden Stelle einzubeha
 - 1. auf Antrag des Versicherten,
 - 2. in den Fällen, in denen das auf Scheidung lautende Urteil den Ausspruch im Sinne des § 61 Abs. 3 Ehegesetz enthält, auch auf Antrag des Ehegatten, der die Ehescheidungsklage eingebracht hat,
 soweit dies nach den wirtschaftlichen Verhältnissen des Versicherten bzw. in den Fällen der Z. 2 nach den wirtschaftlichen Verhältnissen des Ehegatten, der die Ehescheidungsklage eingebracht hat, gerechtfertigt erscheint, auf einer niedrigeren als der gemäß Abs. 1 in Betracht kommenden Beitragsgrundlage, jedoch nicht unter dem Dreißigfachen des gemäß § 76a Abs. 3 des Allgemeinen Sozialversicherungsgesetzes geltenden Mindestbetrages zuzulassen. Die Herabsetzung der Beitragsgrundlage wirkt, wenn der Antrag zugleich mit dem Antrag auf Weiterversicherung oder innerhalb der sechsmonatigen Frist des § 8 Abs. 2 bzw. Abs. 3 bzw. Abs. 5 gestellt wird, ab dem Beginn der Weiterversicherung, sonst ab dem auf die Antragstellung folgenden Monatsersten; die Herabsetzung gilt jeweils bis zum Ablauf des nächstfolgenden Kalenderjahres. Wurde die Weiterversicherung auf einer niedrigeren als der nach Abs. 1 in Betracht kommenden Beitragsgrundlage zugelassen, so hat der Versicherungsträger ohne Rücksicht auf die Geltungsdauer der Herabsetzung bei einer Änderung in den wirtschaftlichen Verhältnissen des Versicherten auf dessen Antrag oder von Amts wegen eine Erhöhung der Beitragsgrundlage bis auf das nach Abs. 1 in Betracht kommende Ausmaß vorzunehmen. Solche Festsetzungen wirken in allen diesen Fällen nur für die Zukunft.
-(3) Bei Prüfung der wirtschaftlichen Verhältnisse gemäß Abs. 2 sind auch Unterhaltsverpflichtungen von Ehegatten, auch geschiedenen Ehegatten, gegenüber dem Versicherten zu berücksichtigen. Als monatliche Unterhaltsverpflichtungen gelten, gleichviel ob und in welcher Höhe die Unterhaltsleistung tatsächlich erbracht wird, während des Bestandes der Ehe 25 vH, nach Scheidung der Ehe 12,5 vH des nachgewiesenen monatlichen Nettoeinkommens des Unterhaltspflichtigen. Wenn und solange das Nettoeinkommen des Unterhaltspflichtigen nicht nachgewiesen wird, ist
+(3) Bei Prüfung der wirtschaftlichen Verhältnisse gemäß Abs. 2 sind auch Unterhaltsverpflichtungen von Ehegatten, auch geschiedenen Ehegatten, gegenüber dem Versicherten zu berücksichtigen. Wenn und solange das Nettoeinkommen des Unterhaltspflichtigen nicht nachgewiesen wird, ist
 - a) während des Bestandes der Ehe anzunehmen, daß eine Herabsetzung in den wirtschaftlichen Verhältnissen des Versicherten nicht gerechtfertigt erscheint,
 - b) nach Scheidung der Ehe anzunehmen, daß die Höhe der monatlichen Unterhaltsverpflichtung 25 vH der monatlichen Höchstbeitragsgrundlage gemäß § 23 Abs. 9 lit. a beträgt.
 Eine Zurechnung zum Nettoeinkommen erfolgt nur in der Höhe eines Vierzehntels der jährlich tatsächlich zufließenden Unterhaltsleistung, wenn die berechnete Unterhaltsforderung der Höhe nach trotz durchgeführter Zwangsmaßnahmen einschließlich gerichtlicher Exekutionsführung uneinbringlich oder die Verfolgung eines Unterhaltsanspruches in dieser Höhe offenbar aussichtslos ist.
@@ -654,6 +654,12 @@ Bei der Festsetzung des Beitragszuschlages hat der Versicherungsträger insbeson
 § 41. (1) Die Mittel der Versicherung dürfen nur für die gesetzlich vorgeschriebenen oder zulässigen Zwecke verwendet werden. Zu den zulässigen Zwecken gehören im Rahmen der Zuständigkeit des Versicherungsträgers auch die Aufklärung, Information und sonstige Formen der Öffentlichkeitsarbeit sowie die Mitgliedschaft zu gemeinnützigen Einrichtungen, die der Forschung nach den wirksamsten Methoden und Mitteln zur Erfüllung der Aufgaben der Sozialversicherung dienen.
 (2) Zulässig ist auch die Errichtung (Gründung) von oder die Beteiligung an Vereinen, Fonds und Gesellschaften mit beschränkter Haftung im Rahmen von Finanzierungs- und Betreibermodellen, wenn sie der Verbesserung der Servicequalität oder der Erzielung von Einsparungen dient; dabei können auch Gebietskörperschaften einbezogen werden. Unter den gleichen Voraussetzungen ist die Beteiligung von natürlichen oder juristischen Personen an Vereinen, Fonds und Gesellschaften mit beschränkter Haftung, die vom Versicherungsträger errichtet (gegründet) wurden, zulässig.
 
+## § 41a
+<!-- {"label":"§ 41a","id":"NOR40027113","since":"2002-01-01","amended_by":"BGBl. I Nr. 3/2002"} -->
+
+**Informations- und Aufklärungspflicht**
+§ 41a. Der Versicherungsträger und das Bundesministerium für soziale Sicherheit und Generationen haben die Versicherten (LeistungsbezieherInnen) über ihre Rechte und Pflichten nach diesem Bundesgesetz zu informieren und aufzuklären. Der Versicherungsträger hat Informationen und Aufklärungen im Sinne des ersten Satzes mit jenen des Bundesministeriums für soziale Sicherheit und Generationen abzustimmen; Informationen (Aufklärungen) gelten als abgestimmt, wenn sich das Bundesministerium für soziale Sicherheit und Generationen binnen 48 Stunden nach Zustellung nicht dazu äußert; § 108 BAO gilt entsprechend.
+
 ## § 42
 <!-- {"label":"§ 42","id":"NOR40027114","since":"2001-01-01","amended_by":"BGBl. I Nr. 3/2002"} -->
 
@@ -748,7 +754,7 @@ mit dem Anpassungsfaktor (§ 45) zu vervielfachen. Lit. b ist nicht anzuwenden, 
 **Anfall der Leistungen**
 § 51. (1) Soweit nichts anderes bestimmt ist, fallen die sich aus den Leistungsansprüchen ergebenden Leistungen mit dem Entstehen des Anspruches (§ 50) an.
 (2) Pensionen aus der Pensionsversicherung fallen an:
-- 1. Hinterbliebenenpensionen fallen mit dem dem Eintritt des Versicherungsfalles folgenden Tag an, wenn der Antrag binnen sechs Monaten nach Eintritt des Versicherungsfalles gestellt wird. Wird ein Antrag auf Waisenpension nicht fristgerecht gestellt, so fällt die Waisenpension mit dem dem Eintritt des Versicherungsfalles folgenden Tag an, sofern der Antrag längstens bis zum Ablauf von sechs Monaten nach dem Eintritt der Volljährigkeit der Waise gestellt wird. Wird der Antrag auf die Pension erst nach Ablauf dieser Frist gestellt, so fällt die Pension erst mit dem Tag der Antragstellung an. Die Antragsfrist verlängert sich bei Waisenpensionsberechtigten um die Dauer eines Verfahrens zur Feststellung der Vaterschaft bzw. zur Bestellung des Vormundes und beginnt bei Waisenpensionsberechtigten, die erst nach dem Eintritt des Versicherungsfalles geboren werden, mit dem Tag der Geburt. Bei nachträglicher amtlicher Feststellung des Todestages beginnt die Antragsfrist erst mit dem Zeitpunkt dieser Feststellung. Wird für ein doppelt verwaistes Kind ein Antrag auf Waisenpension nach einem Elternteil gestellt, so ist dieser Antrag rechtswirksam für den Anspruch auf Waisenpension bzw. Waisenrente nach beiden Elternteilen und gilt für den Versicherungsträger nach diesem Bundesgesetz sowie für alle Träger der gesetzlichen Unfallversicherung oder Pensionsversicherung nach einem anderen Bundesgesetz.
+- 1. Hinterbliebenenpensionen fallen mit dem dem Eintritt des Versicherungsfalles folgenden Tag an, wenn der Antrag binnen sechs Monaten nach Eintritt des Versicherungsfalles gestellt wird. Wird ein Antrag auf Waisenpension nicht fristgerecht gestellt, so fällt die Waisenpension mit dem dem Eintritt des Versicherungsfalles folgenden Tag an, sofern der Antrag längstens bis zum Ablauf von sechs Monaten nach dem Eintritt der Volljährigkeit der Waise gestellt wird. Wird der Antrag auf die Pension erst nach Ablauf dieser Frist gestellt, so fällt die Pension erst mit dem Tag der Antragstellung an. Die Antragsfrist verlängert sich bei Waisenpensionsberechtigten um die Dauer eines Verfahrens zur Feststellung der Vaterschaft bzw. zur Betrauung einer Person mit der Obsorge und beginnt bei Waisenpensionsberechtigten, die erst nach dem Eintritt des Versicherungsfalles geboren werden, mit dem Tag der Geburt. Bei nachträglicher amtlicher Feststellung des Todestages beginnt die Antragsfrist erst mit dem Zeitpunkt dieser Feststellung. Wird für ein doppelt verwaistes Kind ein Antrag auf Waisenpension nach einem Elternteil gestellt, so ist dieser Antrag rechtswirksam für den Anspruch auf Waisenpension bzw. Waisenrente nach beiden Elternteilen und gilt für den Versicherungsträger nach diesem Bundesgesetz sowie für alle Träger der gesetzlichen Unfallversicherung oder Pensionsversicherung nach einem anderen Bundesgesetz.
 - 2. Alle übrigen Pensionen fallen mit Erfüllung der Anspruchsvoraussetzungen an, wenn sie auf einen Monatsersten fällt, sonst mit dem der Erfüllung der Voraussetzungen folgenden Monatsersten, sofern die Pension binnen einem Monat nach Erfüllung der Voraussetzungen beantragt wird. Wird der Antrag auf die Pension erst nach Ablauf dieser Frist gestellt, so fällt die Pension mit dem Stichtag an. Für den Anfall einer Pension aus dem Versicherungsfall der Erwerbsunfähigkeit ist zusätzlich die Aufgabe der die Pflichtversicherung in der Pensionsversicherung nach diesem Bundesgesetz begründenden Erwerbstätigkeit erforderlich, es sei denn, der (die) Versicherte bezieht ein Pflegegeld ab Stufe 3 gemäß § 4 des Bundespflegegeldgesetzes, BGBl. Nr. 110/1993, oder nach den Bestimmungen der Landespflegegeldgesetze. Werden dem (der) Versicherten medizinische oder berufliche Maßnahmen der Rehabilitation gewährt und sind ihm (ihr) diese Maßnahmen unter Berücksichtigung der Dauer und des Umfanges seiner (ihrer) Ausbildung sowie der von ihm (ihr) bisher ausgeübten Tätigkeit zumutbar, so fällt die Pension aus dem Versicherungsfall der Erwerbsunfähigkeit erst dann an, wenn durch die Rehabilitationsmaßnahmen die Wiedereingliederung des (der) Versicherten in das Berufsleben nicht bewirkt werden kann.
 (3) Nach dem Tod des Empfängers einer Betriebsrente fallen Hinterbliebenenrenten aus der Unfallversicherung mit dem Tag an, der auf den Tod des Rentenempfängers folgt.
 (4) Leistungen aus der Unfallversicherung fallen, wenn innerhalb von zwei Jahren nach Eintritt des Versicherungsfalles weder der Anspruch von Amts wegen festgestellt noch ein Antrag auf Feststellung des Anspruches gestellt wurde, mit dem Tag der späteren Antragstellung bzw. mit dem Tag der Einleitung des Verfahrens an, das zur Feststellung des Anspruches führt. Wird eine Unfallsanzeige innerhalb von zwei Jahren nach Eintritt des Versicherungsfalles erstattet, so gilt der Zeitpunkt des Einlangens der Unfallsanzeige beim Versicherungsträger als Tag der Einleitung des Verfahrens, wenn dem Versicherten zum Zeitpunkt der späteren Antragstellung oder Einleitung des Verfahrens noch ein Anspruch auf Rentenleistungen zusteht. Wird für ein doppelt verwaistes Kind ein Antrag auf Waisenrente nach einem Elternteil gestellt, so ist dieser Antrag rechtswirksam für den Anspruch auf Waisenrente bzw. Waisenpension nach beiden Elternteilen und gilt für alle Unfallversicherungsträger bzw. Pensionsversicherungsträger nach diesem oder einem anderen Bundesgesetz.
@@ -912,9 +918,9 @@ Die im § 1 Z 4 lit. c des Teilpensionsgesetzes, BGBl. I Nr. 138/1997, genannten
 § 68. (1) Die Geldleistungen aus der Krankenversicherung sowie einmalige Geldleistungen aus der Unfall- und Pensionsversicherung sind binnen zwei Wochen nach der Feststellung der Anspruchsberechtigung auszuzahlen.
 (2) Die Renten (Pensionen) und das Übergangsgeld aus der Unfall- und Pensionsversicherung sowie das Versehrtengeld werden monatlich im nachhinein am Ersten des Folgemonats ausgezahlt. Fällt der Auszahlungstermin der genannten Leistungen auf einen Samstag, Sonntag oder gesetzlichen Feiertag, so sind diese Leistungen so zeitgerecht anzuweisen, daß sie an dem diesen Tagen vorhergehenden Werktag dem Leistungsbezieher zur Verfügung stehen. Der Versicherungsträger kann bei der baren Überweisung die Auszahlung auf einen anderen Tag als den Monatsersten vorverlegen.
 (3) Wird das Versehrtengeld als einmalige Leistung gewährt (§ 149g Abs. 3), so kann dieses unter Bedachtnahme auf die Erfordernisse des Versehrten bezüglich seiner Lebenshaltung im vorhinein ausbezahlt werden.
-(4) Alle Pensions- und Rentenzahlungen können auf volle 10 Groschen, alle übrigen Zahlungen auf volle Schilling gerundet werden.
+(Anm.: Abs. 4 aufgehoben durch BGBl. I Nr. 67/2001)
 (5) Auf Verlangen des Versicherungsträgers haben die Anspruchsberechtigten Lebens- oder Witwen(Witwer)schaftsbestätigungen beizubringen. Solange diese Bestätigungen nicht beigebracht sind, können die Renten (Pensionen) zurückgehalten werden.
-(6) Die Renten (Pensionen) und das Übergangsgeld aus der Unfall- und Pensionsversicherung sowie das Versehrtengeld sind in der Regel im Wege der Postsparkasse zu zahlen. Gebühren für die Auszahlung (Überweisung) von Geldleistungen aus der Unfall- und Pensionsversicherung einschließlich des Übergangsgeldes sind vom Versicherungsträger zu tragen. Das gleiche gilt in der Krankenversicherung für die Auszahlung (Überweisung) der Geldleistungen.
+(6) Die Geldleistungen sind bargeldlos zu erbringen, wenn und so lange der (die) Anspruchsberechtigte nicht ausdrücklich Barzahlung verlangt. Gebühren für die Auszahlung (Überweisung) von Geldleistungen aus der Unfall- und Pensionsversicherung einschließlich des Übergangsgeldes sind vom Versicherungsträger zu tragen. Das gleiche gilt in der Krankenversicherung für die Auszahlung (Überweisung) der Geldleistungen.
 (7) Der Versicherungsträger kann sich verpflichten, Geldleistungen der Länder (zB Heizkostenzuschüsse) gegen entsprechende Abgeltung der vollen Kosten zusammen mit den Pensionen auszuzahlen.
 
 ## § 69
@@ -932,7 +938,7 @@ Die im § 1 Z 4 lit. c des Teilpensionsgesetzes, BGBl. I Nr. 138/1997, genannten
 
 **Zahlungsempfänger**
 § 71. (1) Die Leistungen werden, soweit im folgenden nichts anderes bestimmt wird, an den Anspruchsberechtigten ausgezahlt. Ist der Anspruchsberechtigte minderjährig, so ist die Leistung dem gesetzlichen Vertreter auszuzahlen. Mündige Minderjährige sind jedoch für Leistungen, die ihnen auf Grund ihrer eigenen Versicherung zustehen, selbst empfangsberechtigt. In den Fällen des gemäß § 182 entsprechend anzuwendenden § 361 Abs. 2 dritter Satz des Allgemeinen Sozialversicherungsgesetzes ist die Leistung unmittelbar an den Antragsteller auszuzahlen. Ist für einen Anspruchsberechtigten ein Sachwalter bestellt, so ist diesem die Leistung auszuzahlen, wenn die Angelegenheiten, mit deren Besorgung er betraut worden ist, die Empfangnahme der Leistung umfassen.
-(2) Wird wahrgenommen, daß Waisenrenten(Pensionen), Kinderzuschüsse zu Pensionen oder Versehrtengeld gemäß § 149g Abs. 1 Z 2 vom Zahlungsempfänger nicht zugunsten des Kindes verwendet werden, so kann der Versicherungsträger mit Zustimmung des Pflegschafts(Vormundschafts)gerichtes einen anderen Zahlungsempfänger bestellen. Bei Auszahlung des Versehrtengeldes gemäß § 149g Abs. 1 Z 2 an eine andere Person als den Versehrten selbst hat der Versicherungsträger die widmungsgemäße Verwendung des Versehrtengeldes zu beobachten.
+(2) Wird wahrgenommen, daß Waisenrenten(Pensionen), Kinderzuschüsse zu Pensionen oder Versehrtengeld gemäß § 149g Abs. 1 Z 2 vom Zahlungsempfänger nicht zugunsten des Kindes verwendet werden, so kann der Versicherungsträger mit Zustimmung des Pflegschaftsgerichtes einen anderen Zahlungsempfänger bestellen. Bei Auszahlung des Versehrtengeldes gemäß § 149g Abs. 1 Z 2 an eine andere Person als den Versehrten selbst hat der Versicherungsträger die widmungsgemäße Verwendung des Versehrtengeldes zu beobachten.
 (3) Kostenzuschüsse (§ 80), die einem gemäß § 2 Abs. 1 Z 2 Versicherten gebühren, sowie Kosten(Teil)ersätze für Ersatzarbeitskräfte gemäß §§ 148u und 148y Abs. 1 Z 2 nach Arbeitsunfällen oder Berufskrankheiten von Versicherten gemäß § 3 Abs. 1 Z 2 können auch an die Person ausgezahlt werden, die gemäß § 30 Abs. 2 die Beiträge für diesen Versicherten schuldet.
 (4) Von der dem Anspruchsberechtigten gebührenden Pension (Pensionssonderzahlung) ist die Hälfte dem Ehegatten des Pensionsberechtigten auszuzahlen, sofern dieser den land(forst)wirtschaftlichen Betrieb mit dem Pensionsberechtigten auf gemeinsame Rechnung und Gefahr in der Mindestdauer von 120 Kalendermonaten geführt bzw. mindestens in diesem Ausmaß im Betrieb des Pensionsberechtigten hauptberuflich mitgearbeitet hat.
 (5) Ist bei der Feststellung des Pensionsanspruches die Wartezeit
@@ -943,7 +949,7 @@ so tritt an die Stelle der Voraussetzung nach Abs. 4 das Erfordernis einer gemei
 (7) Ein Auszahlungsanspruch nach Abs. 4 besteht nicht, wenn und solange der Ehegatte des Pensionsberechtigten
 - 1. auf Grund dieses oder eines anderen Bundesgesetzes in einer Pensionsversicherung pflichtversichert ist oder auf Grund einer solchen Pflichtversicherung eine Leistung aus einem Versicherungsfall des Alters oder der geminderten Arbeitsfähigkeit bzw. Erwerbsunfähigkeit bezieht;
 - 2. auf Grund einer Beschäftigung in einem öffentlich-rechtlichen oder unkündbaren privatrechtlichen Dienstverhältnis zu einer öffentlich-rechtlichen Körperschaft oder zu von solchen Körperschaften verwalteten Betrieben, Anstalten, Stiftungen oder Fonds steht, wenn ihm aus diesem Dienstverhältnis die Anwartschaft auf Ruhe- und Versorgungsgenuß zusteht, oder wenn er auf Grund eines solchen Dienstverhältnisses einen Ruhegenuß bezieht;
-- 3. als Bezieher einer Geldleistung nach dem Arbeitslosenversicherungsgesetz 1977 oder nach dem Karenzgeldgesetz, BGBl. I Nr. 47/1997, oder nach dem Sonderunterstützungsgesetz, BGBl. Nr. 642/1973, bzw. als Bezieher einer Überbrückungshilfe nach dem Überbrückungshilfegesetz, BGBl. Nr. 174/1963, in der Krankenversicherung nach dem Allgemeinen Sozialversicherungsgesetz versichert ist oder Anspruch auf Kranken- oder Wochengeld aus der Krankenversicherung nach dem Allgemeinen Sozialversicherungsgesetz hat, auch wenn dieser Anspruch ruht;
+- 3. als Bezieher einer Geldleistung nach dem Arbeitslosenversicherungsgesetz 1977 oder nach dem Karenzgeldgesetz, BGBl. I Nr. 47/1997, oder nach dem Kinderbetreuungsgeldgesetz oder nach dem Sonderunterstützungsgesetz, BGBl. Nr. 642/1973, bzw. als Bezieher einer Überbrückungshilfe nach dem Überbrückungshilfegesetz, BGBl. Nr. 174/1963, in der Krankenversicherung nach dem Allgemeinen Sozialversicherungsgesetz versichert ist oder Anspruch auf Kranken- oder Wochengeld aus der Krankenversicherung nach dem Allgemeinen Sozialversicherungsgesetz hat, auch wenn dieser Anspruch ruht;
 - 4. im Anschluß an eine Pflichtversicherung oder im Anschluß an den Anspruch auf Kranken- oder Wochengeld oder im Anschluß an die Anstaltspflege ordentlichen oder außerordentlichen Präsenzdienst bzw. Zivildienst leistet;
 - 5. gemäß § 221 dieses Bundesgesetzes von der Pflichtversicherung in der Pensionsversicherung befreit ist;
 - 6. nicht der Pflichtversicherung unterliegt, weil dessen Berufsgruppe auf Grund eines Antrages nach § 5 des Gewerblichen Sozialversicherungsgesetzes von der Pflichtversicherung in der Pensionsversicherung ausgenommen ist.
@@ -1042,7 +1048,7 @@ gewährt werden.
 - 4. die unehelichen Kinder eines männlichen Versicherten, wenn seine Vaterschaft durch Urteil oder durch Anerkenntnis festgestellt ist (§ 163b ABGB),
 - 5. die Stiefkinder und Enkel, wenn sie mit dem Versicherten ständig in Hausgemeinschaft leben,
 - 6. die Pflegekinder, wenn sie vom Versicherten unentgeltlich verpflegt werden oder das Pflegeverhältnis auf einer behördlichen Bewilligung beruht.
-Die ständige Hausgemeinschaft im Sinne der Z. 5 besteht weiter, wenn sich das Kind nur vorübergehend oder wegen schulmäßiger (beruflicher) Ausbildung oder zeitweilig wegen Heilbehandlung außerhalb der Hausgemeinschaft aufhält; das gleiche gilt, wenn sich das Kind auf Veranlassung des Versicherten und überwiegend auf dessen Kosten oder auf Anordnung der Jugendfürsorge oder des Vormundschafts(Pflegschafts)gerichtes in Pflege eines Dritten befindet.
+Die ständige Hausgemeinschaft im Sinne der Z. 5 besteht weiter, wenn sich das Kind nur vorübergehend oder wegen schulmäßiger (beruflicher) Ausbildung oder zeitweilig wegen Heilbehandlung außerhalb der Hausgemeinschaft aufhält; das gleiche gilt, wenn sich das Kind auf Veranlassung des Versicherten und überwiegend auf dessen Kosten oder auf Anordnung der Jugendfürsorge oder des Pflegschaftsgerichtes in Obsorge eines Dritten befindet.
 (3) Stiefkinder einer Person sind die nicht von ihr abstammenden leiblichen Kinder ihres Ehegatten, und zwar auch dann, wenn der andere leibliche Elternteil des Kindes noch lebt. Die Stiefkindschaft besteht nach Auflösung oder Nichtigerklärung der sie begründenden Ehe weiter.
 (4) Kinder und Enkel (Abs. 2 Z. 2 bis 6) gelten als Angehörige bis zur Vollendung des 18. Lebensjahres. Nach diesem Zeitpunkt gelten sie als Angehörige, wenn und solange sie
 - 1. sich in einer Schul- oder Berufsausbildung befinden, die ihre Arbeitskraft überwiegend beansprucht, längstens bis zur Vollendung des 27. Lebensjahres; die Angehörigeneigenschaft von Kindern, die eine im § 3 des Studienförderungsgesetzes 1992, BGBl. Nr. 305, genannte Einrichtung besuchen, verlängert sich nur dann, wenn sie ein ordentliches Studium ernsthaft und zielstrebig im Sinne des § 2 Abs. 1 lit. b des Familienlastenausgleichsgesetzes 1967, BGBl. Nr. 376, in der Fassung des Bundesgesetzes BGBl. Nr. 311/1992, betreiben;
@@ -1181,12 +1187,12 @@ Behandlung durch Personen, die gemäß § 7 des Bundesgesetzes über die Regelun
 
 **Heilbehelfe**
 § 87. (1) Brillen, orthopädische Schuheinlagen, Bruchbänder und sonstige notwendige Heilbehelfe sind über ärztliche Verordnung in einfacher und zweckentsprechender Ausführung nach Maßgabe der folgenden Bestimmungen zu gewähren.
-(2) Die Kosten der Heilbehelfe werden vom Versicherungsträger nur übernommen, wenn sie höher sind als 20 vH des Meßbetrages (§ 108b des Allgemeinen Sozialversicherungsgesetzes) gerundet auf volle Schilling. Der vom Versicherten zu tragende Kostenanteil (§ 80 Abs. 2) hat mindestens 20 vH des Meßbetrages, gerundet auf volle Schilling, zu betragen.
+(2) Die Kosten der Heilbehelfe werden vom Versicherungsträger nur dann übernommen, wenn sie höher sind als 20% der Höchstbeitragsgrundlage (§ 108 Abs. 3 ASVG). Der vom Versicherten zu tragende Kostenanteil (§ 80) hat mindestens 20% dieser Höchstbeitragsgrundlage zu betragen.
 (3) Abs. 2 gilt nicht für ständig benötigte Heilbehelfe, die nur einmal oder nur kurzfristig verwendet werden können und daher in der Regel mindestens einmal im Monat erneuert werden müssen.
 (4) Der Versicherungsträger hat auch die sonst vom Versicherten gemäß Abs. 2 zu tragenden Kosten bzw. den Kostenanteil (§ 80 Abs. 2) zu übernehmen:
 - a) bei Versicherten (Angehörigen), die das 15. Lebensjahr noch nicht vollendet haben bzw. für die ohne Rücksicht auf das Lebensalter Anspruch auf die erhöhte Familienbeihilfe im Sinne des § 8 Abs. 4 bis 7 des Familienlastenausgleichsgesetzes 1967, BGBl. Nr. 376, besteht und
 - b) bei Vorliegen einer besonderen sozialen Schutzbedürftigkeit des Versicherten im Sinne des § 86 Abs. 5.
-(5) Das Ausmaß der vom Versicherungsträger zu übernehmenden Kosten darf einen durch die Satzung festzusetzenden Höchstbetrag nicht übersteigen; die Satzung kann diesen Höchstbetrag einheitlich oder für bestimmte Arten von Heilbehelfen in unterschiedlicher Höhe, höchstens jedoch mit dem 10fachen des Meßbetrages, gerundet auf volle Schilling, festsetzen. In den Fällen des Abs. 3 gilt der Höchstbetrag für den Monatsbedarf.
+(5) Das Ausmaß der vom Versicherungsträger zu übernehmenden Kosten darf einen durch die Satzung festzusetzenden Höchstbetrag nicht übersteigen; die Satzung kann diesen Höchstbetrag einheitlich oder für bestimmte Arten von Heilbehelfen in unterschiedlicher Höhe, höchstens jedoch mit dem 10fachen der Höchstbeitragsgrundlage (§ 108 Abs. 3 ASVG), festsetzen. In den Fällen des Abs. 3 gilt der Höchstbetrag für den Monatsbedarf.
 (6) Die Krankenordnung kann eine Gebrauchsdauer für Heilbehelfe festsetzen.
 (7) Der Versicherungsträger hat auch die Kosten der Instandsetzung notwendiger Heilbehelfe zu übernehmen, wenn eine Instandsetzung zweckentsprechend ist. Die Abs. 2, 4 und 5 gelten entsprechend.
 (8) Heilbehelfe, die nur vorübergehend gebraucht werden und die nach ihrer Art ohne gesundheitliche Gefahr von mehreren Personen benützt werden können, können auch leihweise entweder vom Versicherungsträger selbst oder durch Vertragspartner auf Rechnung des Versicherungsträgers durch Übernahme der Leihgebühren zur Verfügung gestellt werden. Wird ein solcher Heilbehelf nicht vom Versicherungsträger oder von einem Vertragspartner entliehen, kann für angefallene Leihgebühren ein Kostenersatz bis zur Höhe des mit den Vertragspartnern vereinbarten Tarifes geleistet werden. Abs. 2 gilt in diesen Fällen nicht.
@@ -1213,7 +1219,7 @@ Behandlung durch Personen, die gemäß § 7 des Bundesgesetzes über die Regelun
 - c) wenn der Erkrankte wiederholt den Bestimmungen der Krankenordnung zuwidergehandelt hat, oder
 - d) wenn es sich um eine ansteckende Krankheit handelt.
 (3) Ist die Anstaltspflege oder die medizinische Hauskrankenpflege nicht durch die Notwendigkeit ärztlicher Behandlung bedingt (Asylierung), so wird sie nicht gewährt.
-(4) Als Anstaltspflege gilt nicht die Unterbringung in einem Heim für Genesende, die ärztlicher Behandlung und besonderer Wartung bedürfen (§ 2 Abs. 1 Z. 3 Krankenanstaltengesetz, BGBl. Nr. 1/1957), in einer Pflegeanstalt für chronisch Kranke, die ärztlicher Betreuung und besonderer Pflege bedürfen (§ 2 Abs. 1 Z. 4 Krankenanstaltengesetz, BGBl. Nr. 1/1957), oder in einer Sonderkrankenanstalt, die vorwiegend der Rehabilitation von Versicherten dient.
+(4) Als Anstaltspflege gilt nicht die Unterbringung in einem Heim für Genesende, die ärztlicher Behandlung und besonderer Pflege bedürfen (§ 2 Abs. 1 Z. 3 Krankenanstaltengesetz, BGBl. Nr. 1/1957), in einer Pflegeanstalt für chronisch Kranke, die ärztlicher Betreuung und besonderer Pflege bedürfen (§ 2 Abs. 1 Z. 4 Krankenanstaltengesetz, BGBl. Nr. 1/1957), oder in einer Sonderkrankenanstalt, die vorwiegend der Rehabilitation von Versicherten dient.
 (5) Sofern der körperliche Zustand des Erkrankten oder die Entfernung seines Wohnsitzes seine Beförderung in die oder aus der Anstalt erfordert, sind auch die notwendigen Kosten einer solchen Beförderung vom Versicherungsträger unter Bedachtnahme auf § 85 Abs. 4 zu übernehmen.
 
 ## § 90
@@ -1721,7 +1727,7 @@ Die Tagesbeitragsgrundlage gemäß § 242 Abs. 2 ASVG ist mit der Zahl der inner
 - 3. die unehelichen Kinder eines männlichen Versicherten, wenn seine Vaterschaft durch Urteil oder durch Anerkenntnis festgestellt ist (§ 163b ABGB);
 - 4. die Stiefkinder (§ 78 Abs. 3);
 - 5. die Enkel.
-Die in Z. 4 und 5 genannten Personen gelten nur dann als Kinder, wenn sie mit dem Versicherten ständig in Hausgemeinschaft leben, die in Z. 5 genannten Personen überdies nur dann, wenn sie gegenüber dem Versicherten im Sinne des § 141 ABGB unterhaltsberechtigt sind und sie und der Versicherte ihren Wohnsitz im Inland haben. Die ständige Hausgemeinschaft besteht weiter, wenn sich das Kind nur vorübergehend oder wegen schulmäßiger (beruflicher) Ausbildung oder zeitweilig wegen Heilbehandlung außerhalb der Hausgemeinschaft aufhält; das gleiche gilt, wenn sich das Kind auf Veranlassung des Versicherten und überwiegend auf dessen Kosten oder auf Anordnung der Jugendfürsorge oder des Vormundschafts(Pflegschafts)gerichtes in Pflege eines Dritten befindet.
+Die in Z. 4 und 5 genannten Personen gelten nur dann als Kinder, wenn sie mit dem Versicherten ständig in Hausgemeinschaft leben, die in Z. 5 genannten Personen überdies nur dann, wenn sie gegenüber dem Versicherten im Sinne des § 141 ABGB unterhaltsberechtigt sind und sie und der Versicherte ihren Wohnsitz im Inland haben. Die ständige Hausgemeinschaft besteht weiter, wenn sich das Kind nur vorübergehend oder wegen schulmäßiger (beruflicher) Ausbildung oder zeitweilig wegen Heilbehandlung außerhalb der Hausgemeinschaft aufhält; das gleiche gilt, wenn sich das Kind auf Veranlassung des Versicherten und überwiegend auf dessen Kosten oder auf Anordnung der Jugendfürsorge oder des Pflegschaftsgerichtes in Obsorge eines Dritten befindet.
 (2) Die Kindeseigenschaft besteht auch nach der Vollendung des 18. Lebensjahres, wenn und solange das Kind
 - 1. sich in einer Schul- oder Berufsausbildung befindet, die seine Arbeitskraft überwiegend beansprucht, längstens bis zur Vollendung des 27. Lebensjahres; die Kindeseigenschaft von Kindern, die eine im § 3 des Studienförderungsgesetzes 1992, BGBl. Nr. 305, genannte Einrichtung besuchen, verlängert sich nur dann, wenn sie ein ordentliches Studium ernsthaft und zielstrebig im Sinne des § 2 Abs. 1 lit. b des Familienlastenausgleichsgesetzes 1967, BGBl. Nr. 376, in der Fassung des Bundesgesetzes BGBl. Nr. 311/1992, betreiben;
 - 2. seit der Vollendung des 18. Lebensjahres oder seit dem Ablauf des in Z. 1 genannten Zeitraumes infolge Krankheit oder Gebrechens erwerbsunfähig ist.
@@ -2114,7 +2120,7 @@ das 60fache der Höchstbeitragsgrundlage nach § 45 ASVG, so ist – solange die
 **Voraussetzungen für den Anspruch auf Ausgleichszulage**
 § 140. (1) Erreicht die Pension zuzüglich eines aus übrigen Einkünften des Pensionsberechtigten erwachsenden Nettoeinkommens und der gemäß § 142 zu berücksichtigenden Beträge nicht die Höhe des für ihn geltenden Richtsatzes (§ 141), so hat der Pensionsberechtigte, solange er seinen gewöhnlichen Aufenthalt im Inland hat, nach Maßgabe der Bestimmungen dieses Unterabschnittes Anspruch auf eine Ausgleichszulage zur Pension. Dies gilt nicht im Falle des Bezuges einer Gleitpension.
 (2) Bei Feststellung des Anspruches gemäß Abs. 1 ist auch das gesamte Nettoeinkommen des (der) im gemeinsamen Haushalt lebenden Ehegatten (Ehegattin) unter Bedachtnahme auf § 142 Abs. 4 zu berücksichtigen.
-(3) Nettoeinkommen im Sinne der Abs. 1 und 2 ist, soweit im folgenden nichts anderes bestimmt wird, die Summe sämtlicher Einkünfte in Geld oder Geldeswert nach Ausgleich mit Verlusten und vermindert um die gesetzlich geregelten Abzüge. Für die Bewertung der Sachbezüge gilt, soweit nicht Abs. 7 anzuwenden ist, die Bewertung für Zwecke der Lohnsteuer mit der Maßgabe, daß als Wert der vollen freien Station der Betrag von 2 654 S (Anm. 1) heranzuziehen ist; an die Stelle dieses Betrages tritt ab 1. Jänner eines jeden Jahres, erstmals ab 1. Jänner 1994, der unter Bedachtnahme auf § 47 mit dem Anpassungsfaktor (§ 45) vervielfachte Betrag. Im Falle des Bezuges einer Hinterbliebenenpension (§ 126) vermindert sich dieser Betrag, wenn für die Ermittlung der Ausgleichszulage zur Pension des verstorbenen Ehegatten (Elternteiles) Abs. 7 anzuwenden war oder anzuwenden gewesen wäre und der (die) Hinterbliebene nicht Eigentümer (Miteigentümer) des land(forst)wirtschaftlichen Betriebes war, für Einheitswerte unter 60 000 S im Verhältnis des maßgeblichen Einheitswertes zu dem genannten Einheitswert, gerundet auf volle Schilling; entsprechendes gilt auch bei der Bewertung von sonstigen Sachbezügen.
+(3) Nettoeinkommen im Sinne der Abs. 1 und 2 ist, soweit im folgenden nichts anderes bestimmt wird, die Summe sämtlicher Einkünfte in Geld oder Geldeswert nach Ausgleich mit Verlusten und vermindert um die gesetzlich geregelten Abzüge. Für die Bewertung der Sachbezüge gilt, soweit nicht Abs. 7 anzuwenden ist, die Bewertung für Zwecke der Lohnsteuer mit der Maßgabe, daß als Wert der vollen freien Station der Betrag von 216,78 € (Anm. 1) heranzuziehen ist; an die Stelle dieses Betrages tritt ab 1. Jänner eines jeden Jahres der unter Bedachtnahme auf § 47 mit dem Anpassungsfaktor (§ 45) vervielfachte Betrag. Im Falle des Bezuges einer Hinterbliebenenpension (§ 126) vermindert sich dieser Betrag, wenn für die Ermittlung der Ausgleichszulage zur Pension des verstorbenen Ehegatten (Elternteiles) Abs. 7 anzuwenden war oder anzuwenden gewesen wäre und der (die) Hinterbliebene nicht Eigentümer (Miteigentümer) des land(forst)wirtschaftlichen Betriebes war, für Einheitswerte unter 4 400 € im Verhältnis des maßgeblichen Einheitswertes zu dem genannten Einheitswert, gerundet auf Cent; entsprechendes gilt auch bei der Bewertung von sonstigen Sachbezügen.
 (4) Bei Anwendung der Abs. 1 bis 3 haben außer Betracht zu bleiben:
 - a) die Wohnbeihilfen nach dem Wohnbauförderungsgesetz 1968, BGBl. Nr. 280/1967, bzw. nach dem Wohnungsverbesserungsgesetz, BGBl. Nr. 426/1969, und vom Bund, den Ländern oder Gemeinden zur Erleichterung der Tragung des Mietzinsaufwandes (der Mietzinsmehrbelastung) gewährte Beihilfen (Abgeltungsbeträge);
 - b) die Beihilfen nach den besonderen Vorschriften über den Familienlastenausgleich sowie die Beihilfen nach dem Studienförderungsgesetz 1992 und dem Schülerbeihilfengesetz;
@@ -2123,48 +2129,29 @@ das 60fache der Höchstbeitragsgrundlage nach § 45 ASVG, so ist – solange die
 - e) Bezüge aus Unterhaltsansprüchen privater Art, die gemäß § 142 berücksichtigt werden;
 - f) Bezüge aus Leistungen der Sozialhilfe und der freien Wohlfahrtspflege;
 - g) einmalige Unterstützungen der gesetzlichen beruflichen Vertretungen, Gewerkschafts- und Betriebsratsunterstützungen und Gnadenpensionen;
-- h) von Lehrlingsentschädigungen ein Betrag von 1 140 S (Anm. 2) monatlich; an die Stelle dieses Betrages tritt ab 1. Jänner eines jeden Jahres der unter Bedachtnahme auf § 47 mit der jeweiligen Aufwertungszahl (§ 45) vervielfachte Betrag;
+- h) von Lehrlingsentschädigungen ein Betrag von 149,49 € (Anm. 2) monatlich; an die Stelle dieses Betrages tritt ab 1. Jänner eines jeden Jahres der unter Bedachtnahme auf § 47 mit der jeweiligen Aufwertungszahl (§ 45) vervielfachte Betrag;
 - i) nach dem Kriegsopferversorgungsgesetz 1957, BGBl. Nr. 152, und dem Opferfürsorgegesetz, BGBl. Nr. 183/1947, gewährte Grund- und Elternrenten, ein Drittel der nach dem Heeresversorgungsgesetz, BGBl. Nr. 27/1964, gewährten Beschädigten- und Witwenrenten sowie die Elternrenten einschließlich einer allfälligen Zusatzrente (§§ 23 Abs. 3, 33 Abs. 1 bzw. 44 Abs. 1 und 45 Heeresversorgungsgesetz), ferner eine nach ausländischen Rechtsvorschriften gewährte Rentenleistung, die aus dem Anlaß des Kampfes oder des Einsatzes gegen den Nationalsozialismus gebührt;
 - k) Leistungen auf Grund der Bestimmungen des Teiles I des österreichisch-deutschen Finanz- und Ausgleichsvertrages, BGBl. Nr. 283/1962;
 - l) Leistungen auf Grund der Aufgabe, Übergabe, Verpachtung oder anderweitigen Überlassung eines land(forst)wirtschaftlichen Betriebes, wenn Abs. 7 bzw. Abs. 8 zur Anwendung gelangt;
 (Anm.: lit. m aufgehoben durch BGBl. Nr. 592/1983)
-- n) nach dem Bundesgesetz über die Gewährung von Hilfeleistungen an Opfer von Verbrechen, BGBl. Nr. 288/1972, gewährte Geldleistungen.
-(5) Der Ermittlung des Nettoeinkommens aus einem land(forst)wirtschaftlichen Betrieb sind 70 vH des Versicherungswertes (§ 23) dieses Betriebes zugrunde zu legen. § 23 Abs. 10 ist hiebei nicht anzuwenden. Dieser Betrag, gerundet auf volle Schilling, gilt als monatliches Nettoeinkommen aus einem land(forst)wirtschaftlichen Betrieb.
+- n) nach dem Bundesgesetz über die Gewährung von Hilfeleistungen an Opfer von Verbrechen, BGBl. Nr. 288/1972, gewährte Geldleistungen;
+- o) das Kinderbetreuungsgeld nach dem Kinderbetreuungsgeldgesetz.
+(5) Der Ermittlung des Nettoeinkommens aus einem land(forst)wirtschaftlichen Betrieb sind 70 vH des Versicherungswertes (§ 23) dieses Betriebes zugrunde zu legen. § 23 Abs. 10 ist hiebei nicht anzuwenden. Dieser Betrag, gerundet auf Cent, gilt als monatliches Nettoeinkommen aus einem land(forst)wirtschaftlichen Betrieb.
 (6) Steht das Recht zur Bewirtschaftung des land(forst)wirtschaftlichen Betriebes auf eigene Rechnung und Gefahr nicht einer einzigen Person zu, so gilt das gemäß Abs. 5 ermittelte Nettoeinkommen, sofern bei dessen Ermittlung die Bewirtschaftung durch mehrere Personen nicht bereits berücksichtigt wurde, nur im Verhältnis der Anteile am land(forst)wirtschaftlichen Betrieb als Nettoeinkommen.
-(7) Wurde die Bewirtschaftung eines land(forst)wirtschaftlichen Betriebes aufgegeben, der Betrieb übergeben, verpachtet oder auf andere Weise jemandem zur Bewirtschaftung überlassen, so ist bei Ermittlung des Einkommens des bisherigen Eigentümers (des Verpächters) ohne Rücksicht auf Art und Ausmaß der ausbedungenen Leistungen vom Einheitswert der übergebenen, verpachteten oder zur Bewirtschaftung überlassenen land(forst)wirtschaftlichen Flächen auszugehen, sofern die Übergabe (Verpachtung, Überlassung) nicht mehr als zehn Jahre, gerechnet vom Stichtag, zurückliegt. Bei einer Übergabe (Verpachtung, Überlassung) vor dem Stichtag ist vom durchschnittlichen Einheitswert (Abs. 9), in allen übrigen Fällen von dem auf die übergebenen Flächen entfallenden Einheitswert im Zeitpunkt der Übergabe (Verpachtung, Überlassung) auszugehen. Als monatliches Einkommen gilt für Personen, die mit dem Ehegatten (der Ehegattin) im gemeinsamen Haushalt leben, bei einem Einheitswert von 77 000 S und darüber sowie bei alleinstehenden Personen bei einem Einheitswert von 54 000 S und darüber ein Betrag von 28% des jeweiligen Richtsatzes, und zwar
+(7) Wurde die Bewirtschaftung eines land(forst)wirtschaftlichen Betriebes aufgegeben, der Betrieb übergeben, verpachtet oder auf andere Weise jemandem zur Bewirtschaftung überlassen, so ist bei Ermittlung des Einkommens des bisherigen Eigentümers (des Verpächters) ohne Rücksicht auf Art und Ausmaß der ausbedungenen Leistungen vom Einheitswert der übergebenen, verpachteten oder zur Bewirtschaftung überlassenen land(forst)wirtschaftlichen Flächen auszugehen, sofern die Übergabe (Verpachtung, Überlassung) nicht mehr als zehn Jahre, gerechnet vom Stichtag, zurückliegt. Bei einer Übergabe (Verpachtung, Überlassung) vor dem Stichtag ist vom durchschnittlichen Einheitswert (Abs. 9), in allen übrigen Fällen von dem auf die übergebenen Flächen entfallenden Einheitswert im Zeitpunkt der Übergabe (Verpachtung, Überlassung) auszugehen. Als monatliches Einkommen gilt für Personen, die mit dem Ehegatten (der Ehegattin) im gemeinsamen Haushalt leben, bei einem Einheitswert von 5 600 € und darüber sowie bei alleinstehenden Personen bei einem Einheitswert von 3 900 € und darüber ein Betrag von 27% des jeweiligen Richtsatzes, und zwar
 - 1. für alleinstehende Personen und für Pensionsberechtigte auf Witwen(Witwer)pension bzw. auf Waisenpension des Richtsatzes nach § 141 Abs. 1 lit. a bb,
 - 2. für alle übrigen Personen des Richtsatzes nach § 141 Abs. 1 lit. a aa,
-gerundet auf volle Schilling. Diese Beträge vermindern sich für Einheitswerte unter 77 000 S und 54 000 S im Verhältnis des maßgeblichen Einheitswertes zu den genannten Einheitswerten, gerundet auf volle Schilling. Abs. 6 ist entsprechend anzuwenden.
+gerundet auf Cent. Diese Beträge vermindern sich für Einheitswerte unter 5 600 € und 3 900 € im Verhältnis des maßgeblichen Einheitswertes zu den genannten Einheitswerten, gerundet auf Cent. Abs. 6 ist entsprechend anzuwenden.
 (8) Ist die Gewährung von Gegenleistungen (Ausgedingsleistungen) aus einem übergebenen (aufgegebenen) land(forst)wirtschaftlichen Betrieb in Geld oder Güterform (landwirtschaftliche Produkte, unentgeltlich beigestellte Unterkunft) aus Gründen, die der Einflußnahme des Ausgleichszulagenwerbers entzogen sind, am Stichtag zur Gänze ausgeschlossen oder später unmöglich geworden, so hat eine Ermittlung des Einkommens des bisherigen Eigentümers (Verpächters) zu unterbleiben, und zwar so lange, wie diese Voraussetzungen zutreffen und die Unterlassung der Erbringung von Ausgedingsleistungen dem Ausgleichszulagenwerber nicht zugerechnet werden kann.
 (9) Soweit ein durchschnittlicher Einheitswert gemäß Abs. 7 heranzuziehen ist, ist er durch eine Teilung der Summe der Einheitswerte, die für den land(forst)wirtschaftlichen Betrieb in den einzelnen der letzten 120 Kalendermonate vor dem Stichtag im Sinne des Abs. 10 in Betracht kommen, durch die Anzahl der Monate während dieses Zeitraumes, in denen der land(forst)wirtschaftliche Betrieb (ein Teil dieses Betriebes) noch nicht übergeben (verpachtet, überlassen) war, zu ermitteln.
 (10) Bei der Berücksichtigung der Einheitswerte für jeden nach Abs. 9 in Betracht kommenden Monat ist von dem jeweils für den land(forst)wirtschaftlichen Betrieb bzw. die land(forst)wirtschaftliche Fläche festgestellten Einheitswert unter Hinzurechnung der Einheitswerte der verpachteten, aber ohne die zugepachteten Flächen auszugehen.
 (11) Als Einheitswert im Sinne der Abs. 7, 9 und 10 gilt der für Zwecke der Sozialversicherung maßgebliche Einheitswert. Einheitswerte aus der Zeit vor dem 1. Jänner 1983 sind mit dem Faktor 1,1575 zu vervielfachen.
 (12) In den Fällen des § 64 Abs. 2 erster Satz bleibt für die Anwendung der Abs. 7, 9 und 10 der Stichtag der erloschenen Pension weiterhin maßgebend. Das gleiche gilt für den Anfall einer Hinterbliebenenpension nach einem Pensionsempfänger, sofern der Anspruchsberechtigte auf Hinterbliebenenpension Eigentümer bzw. Miteigentümer des übergebenen (verpachteten, überlassenen) Betriebes bzw. der Fläche gewesen ist.
-(_____________________
-Anm. 1: gemäß BGBl. Nr. 889/1993 für 1994: 2 720 S
-gemäß BGBl. Nr. 1026/1994 für 1995: 2 796 S
-gemäß BGBl. Nr. 808/1995 für 1996: 2 860 S
-gemäß BGBl. Nr. 732/1996 für 1997: 2 860 S
-gemäß BGBl. II Nr. 431/1997 für 1998: 2 898 S
-gemäß BGBl. II Nr. 455/1998 für 1999: 2 941 S
-gemäß BGBl. II Nr. 513/1999 für 2000: 2 959 S
-gemäß BGBl. II Nr. 421/2000 für 2001: 2 983 S
-Anm. 2: gemäß BGBl. Nr. 5/1986 für 1986: 1 187 S
-gemäß BGBl. Nr. 633/1986 für 1987: 1 236 S
-gemäß BGBl. Nr. 691/1987 für 1988: 1 274 S
-gemäß BGBl. Nr. 729/1988 für 1989: 1 307 S
-gemäß BGBl. Nr. 653/1989 für 1990: 1 340 S
-gemäß BGBl. Nr. 792/1990 für 1991: 1 398 S
-gemäß BGBl. Nr. 716/1991 für 1992: 1 475 S
-gemäß BGBl. Nr. 854/1992 für 1993: 1 565 S
-gemäß BGBl. Nr. 889/1993 für 1994: 1 659 S
-gemäß BGBl. Nr. 1026/1994 für 1995: 1 742 S
-gemäß BGBl. Nr. 808/1995 für 1996: 1 817 S
-gemäß BGBl. Nr. 732/1996 für 1997: 1 888 S
-gemäß BGBl. II Nr. 431/1997 für 1998: 1 933 S
-gemäß BGBl. II Nr. 455/1998 für 1999: 1 968 S
-gemäß BGBl. II Nr. 513/1999 für 2000: 2 007 S
-gemäß BGBl. II Nr. 421/2000 für 2001: 2 057 S)
+(_______________
+Anm. 1: gemäß BGBl. II Nr. 475/2001 für 2002: 219,16 €
+gemäß BGBl. II Nr. 479/2002 für 2003: 220,26 €
+Anm. 2: für 2002: 152,18 €
+für 2003: 156,14 €)
 
 ## § 141
 <!-- {"label":"§ 141","id":"NOR40025713","since":"2002-01-01","amended_by":"BGBl. II Nr. 475/2001"} -->
@@ -2195,7 +2182,7 @@ Der Richtsatz nach lit. a erhöht sich um 67,15 € für jedes Kind (§ 119), de
 - c) die Eltern, sofern sie mit dem Pensionsberechtigten im gemeinsamen Haushalt leben,
 gleichviel ob und in welcher Höhe die Unterhaltsleistung tatsächlich erbracht wird, dadurch zu berücksichtigen, daß dem Nettoeinkommen des Pensionsberechtigten in den Fällen der lit. c 12,5 vH des monatlichen Nettoeinkommens der dort genannten Personen zuzurechnen sind. Der so festgestellte Betrag vermindert sich jedoch in dem Ausmaß, in dem das dem Verpflichteten verbleibende Nettoeinkommen den Richtsatz gemäß § 141 Abs. 1 lit. b unterschreitet.
 (2) Ist eine der im Abs. 1 angeführten Personen auch gegenüber anderen Angehörigen als dem Pensionsberechtigten unterhaltspflichtig, so ist der gemäß Abs. 1 in Betracht kommende Hundertsatz des monatlichen Nettoeinkommens für jeden dieser Unterhaltsberechtigten um 2 v. H. zu vermindern.
-(3) Wenn und solange das Nettoeinkommen des Unterhaltspflichtigen nicht nachgewiesen wird, ist anzunehmen, daß die Höhe der monatlichen Unterhaltsverpflichtung 25 vH der Höchstbeitragsgrundlage gemäß § 48 Abs. 3 des Gewerblichen Sozialversicherungsgesetzes beträgt. Eine Zurechnung zum Nettoeinkommen erfolgt nur in der Höhe eines Vierzehntels der jährlich tatsächlich zufließenden Unterhaltsleistung, wenn die nach Abs. 1 und 2 berechnete Unterhaltsforderung der Höhe nach trotz durchgeführter Zwangsmaßnahmen einschließlich gerichtlicher Exekutionsführung uneinbringlich oder die Verfolgung eines Unterhaltsanspruches in dieser Höhe offenbar aussichtslos oder offenbar unzumutbar ist.
+(3) Eine Zurechnung zum Nettoeinkommen erfolgt nur in der Höhe eines Vierzehntels der jährlich tatsächlich zufließenden Unterhaltsleistung, wenn die nach Abs. 1 und 2 berechnete Unterhaltsforderung der Höhe nach trotz durchgeführter Zwangsmaßnahmen einschließlich gerichtlicher Exekutionsführung uneinbringlich oder die Verfolgung eines Unterhaltsanspruches in dieser Höhe offenbar aussichtslos oder offenbar unzumutbar ist.
 (4) Wenn und solange das Nettoeinkommen des (der) im gemeinsamen Haushalt lebenden Ehegatten (Ehegattin) (§ 140 Abs. 2) nicht nachgewiesen wird, ist es in der Höhe der Höchstbeitragsgrundlage gemäß § 48 Abs. 3 des Gewerblichen Sozialversicherungsgesetzes anzunehmen.
 (5) Eine Anrechnung nach Abs. 1 erfolgt nicht, wenn die Ehe aus dem Verschulden des anderen Ehegatten geschieden wurde, eine Unterhaltsleistung aus dieser Scheidung auf Grund eines Unterhaltsverzichtes nicht erbracht wird und dieser Verzicht spätestens 10 Jahre vor dem Stichtag abgegeben wurde.
 
@@ -2884,24 +2871,27 @@ gemäß BGBl. II Nr. 263/2025 für 2026: 708,74 €)
 - c) Beitragsmonate nach dem Gewerblichen Sozialversicherungsgesetz, Ersatzmonate gemäß § 116 Abs. 1 Z. 1 und 2 des Gewerblichen Sozialversicherungsgesetzes
 für die Begründung des Anspruches auf einen Ruhe(Versorgungs)genuß bedingt oder unbedingt an, so hat der gemäß Abs. 5 zuständige Versicherungsträger auf Antrag dem Dienstgeber einen Überweisungsbetrag in der Höhe von je 7 v. H. der Berechnungsgrundlage gemäß Abs. 6 für jeden in der Pensionsversorgung bedingt oder unbedingt angerechneten Beitragsmonat und von je 1 v. H. dieser Berechnungsgrundlage für jeden in der Pensionsversorgung bedingt oder unbedingt angerechneten Ersatzmonat zu leisten. Zur Stellung des Antrages ist sowohl der Dienstgeber als auch der Dienstnehmer berechtigt.
 (2) Als pensionsversicherungsfreies Dienstverhältnis ist jedes Dienstverhältnis im Sinne des § 308 Abs. 2 des Allgemeinen Sozialversicherungsgesetzes anzusehen.
-(Anm.: Abs. 3 aufgehoben durch BGBl. Nr. 201/1996)
+(3) Ist ein Überweisungsbetrag nach Abs. 1 zu leisten, so hat der zuständige Versicherungsträger dem (der) Versicherten auf Antrag folgende Beiträge, aufgewertet mit dem für das Jahr ihrer Entrichtung geltenden Aufwertungsfaktor, zu erstatten:
+- 1. Beiträge zur Höherversicherung nach diesem Bundesgesetz oder dem ASVG oder dem GSVG, die für Zeiten entrichtet wurden, die vor dem Stichtag nach Abs. 7 liegen, soweit sie nicht nur nach § 118b als entrichtet gelten;
+- 2. Beiträge nach § 107 Abs. 9 dieses Bundesgesetzes oder nach § 227 ASVG oder nach § 116 GSVG, die für Zeiten entrichtet wurden, die vor dem Stichtag nach Abs. 7 liegen.
+Diese Beiträge sind dem (der) Versicherten auf Antrag auch dann zu erstatten, wenn ein Überweisungsbetrag nach Abs. 1 nicht zu leisten ist, weil der Dienstgeber keinen Versicherungsmonat anrechnet. § 73 gilt entsprechend.
 (4) Wurde ein in einem pensionsversicherungsfreien Dienstverhältnis stehender Dienstnehmer gegen Entfall des Entgeltes beurlaubt und wurde mit dem Ende der Beurlaubung nicht gleichzeitig das pensionsversicherungsfreie Dienstverhältnis beendet, so steht hinsichtlich der Leistung eines Überweisungsbetrages gemäß Abs. 1 für die während der Beurlaubung erworbenen Beitragsmonate die Beendigung der Beurlaubung einer Aufnahme in ein pensionsversicherungsfreies Dienstverhältnis im Sinne des Abs. 1 gleich.
-(5) Zuständig für die Feststellung und Leistung des Überweisungsbetrages gemäß Abs. 1 ist der Versicherungsträger nach diesem Bundesgesetz, nach dem Allgemeinen Sozialversicherungsgesetz oder nach dem Gewerblichen Sozialversicherungsgesetz, in dessen Versicherung in den letzten 15 Jahren vor dem Stichtag gemäß Abs. 7 ausschließlich mehr oder die meisten Versicherungsmonate erworben wurden. Liegen Versicherungsmonate im gleichen Ausmaß vor, so ist der letzte Versicherungsmonat entscheidend; das gleiche gilt, wenn in den letzten 15 Jahren vor dem Stichtag keine Versicherungsmonate vorliegen. Wurde überhaupt kein Versicherungsmonat erworben, hat jener Versicherungsträger zu entscheiden, bei dem der Antrag eingebracht wurde. § 232a Abs. 3 des Allgemeinen Sozialversicherungsgesetzes ist sinngemäß anzuwenden.
-(6) Grundlage für die Berechnung des Überweisungsbetrages gemäß Abs. 1 sind 35 vH der am Stichtag (Abs. 7) gemäß § 23 Abs. 9 geltenden Höchstbeitragsgrundlage in der Pensionsversicherung (Berechnungsgrundlage).
-(7) Stichtag für die Feststellung des gemäß Abs. 5 zuständigen Versicherungsträgers, der gemäß Abs. 1 zu berücksichtigenden Versicherungsmonate und der Berechnungsgrundlage gemäß Abs. 6 ist der Tag der Aufnahme in das pensionsversicherungsfreie Dienstverhältnis (§ 11 Abs. 5 des Allgemeinen Sozialversicherungsgesetzes), wenn sie an einem Monatsersten erfolgt, sonst der der Aufnahme folgende Monatserste.
+(5) Zuständig für die Feststellung und Leistung des Überweisungsbetrages gemäß Abs. 1 und für die Erstattung der Beiträge nach Abs. 3 ist der Versicherungsträger nach diesem Bundesgesetz, nach dem Allgemeinen Sozialversicherungsgesetz oder nach dem Gewerblichen Sozialversicherungsgesetz, in dessen Versicherung in den letzten 15 Jahren vor dem Stichtag gemäß Abs. 7 ausschließlich mehr oder die meisten Versicherungsmonate erworben wurden. Liegen Versicherungsmonate im gleichen Ausmaß vor, so ist der letzte Versicherungsmonat entscheidend; das gleiche gilt, wenn in den letzten 15 Jahren vor dem Stichtag keine Versicherungsmonate vorliegen. Wurde überhaupt kein Versicherungsmonat erworben, hat jener Versicherungsträger zu entscheiden, bei dem der Antrag eingebracht wurde. § 232a Abs. 3 des Allgemeinen Sozialversicherungsgesetzes ist sinngemäß anzuwenden.
+(6) Grundlage für die Berechnung des Überweisungsbetrages gemäß Abs. 1 und für die Erstattung der Beiträge nach Abs. 3 sind 35 vH der am Stichtag (Abs. 7) gemäß § 23 Abs. 9 geltenden Höchstbeitragsgrundlage in der Pensionsversicherung (Berechnungsgrundlage).
+(7) Stichtag für die Feststellung des gemäß Abs. 5 zuständigen Versicherungsträgers, der gemäß Abs. 1 bzw. Abs. 3 zu berücksichtigenden Versicherungsmonate und der Berechnungsgrundlage gemäß Abs. 6 ist der Tag der Aufnahme in das pensionsversicherungsfreie Dienstverhältnis (§ 11 Abs. 5 des Allgemeinen Sozialversicherungsgesetzes), wenn sie an einem Monatsersten erfolgt, sonst der der Aufnahme folgende Monatserste.
 (8) Bei Anwendung der Abs. 1 und 5 sind Versicherungsmonate nach diesem Bundesgesetz, die auch in der Pensionsversicherung nach dem Allgemeinen Sozialversicherungsgesetz und (oder) in der Pensionsversicherung nach dem Gewerblichen Sozialversicherungsgesetz als Versicherungsmonate gelten, nur einfach zu zählen und nur einer der in Betracht kommenden Versicherungen, und zwar in folgender Reihenfolge zuzuordnen: Pensionsversicherung nach dem Allgemeinen Sozialversicherungsgesetz, Pensionsversicherung nach dem Gewerblichen Sozialversicherungsgesetz, Pensionsversicherung nach dem Bauern-Sozialversicherungsgesetz.
 
 ## § 165
 <!-- {"label":"§ 165","id":"NOR40027153","since":"2002-01-01","amended_by":"BGBl. I Nr. 3/2002"} -->
 
 **Fälligkeit des Überweisungsbetrages**
-§ 165. Der Überweisungsbetrag nach § 164 Abs. 1 ist binnen 18 Monaten nach Einlangen des Anrechnungsbescheides beim zuständigen Versicherungsträger zu leisten. Bei verspäteteter Flüssigmachung ist der Überweisungsbetrag mit dem für das Jahr, in dem der Anrechnungsbescheid beim Versicherungsträger einlangt, geltenden Aufwertungsfaktor gemäß § 45 aufzuwerten.
+§ 165. Der Überweisungsbetrag nach § 164 Abs. 1 ist binnen 18 Monaten nach Einlangen des Anrechnungsbescheides beim zuständigen Versicherungsträger zu leisten. Innerhalb der gleichen Frist sind auch die Beiträge nach § 164 Abs. 3 zu erstatten. Im Fall des § 164 Abs. 3 vorletzter Satz tritt an die Stelle des Anrechnungsbescheides der Antrag des (der) Versicherten. Bei verspäteteter Flüssigmachung ist der Überweisungsbetrag mit dem für das Jahr, in dem der Anrechnungsbescheid bzw. der Antrag beim Versicherungsträger einlangt, geltenden Aufwertungsfaktor gemäß § 45 aufzuwerten.
 
 ## § 166
 <!-- {"label":"§ 166","id":"NOR40027154","since":"2002-01-01","amended_by":"BGBl. I Nr. 3/2002"} -->
 
 **Wirkung der Leistung des Überweisungsbetrages**
-§ 166. Mit der Leistung des Überweisungsbetrages gemäß § 164 Abs. 1 dieses Bundesgesetzes, gemäß § 308 Abs. 1 des Allgemeinen Sozialversicherungsgesetzes oder gemäß § 172 Abs. 1 des Gewerblichen Sozialversicherungsgesetzes erlöschen unbeschadet § 64 Abs. 1 lit. c dieses Bundesgesetzes alle Ansprüche und Berechtigungen aus der Pensionsversicherung, die aus den Versicherungsmonaten erhoben werden können, für die der Überweisungsbetrag geleistet wurde.
+§ 166. Mit der Leistung des Überweisungsbetrages nach § 164 Abs. 1 dieses Bundesgesetzes oder nach § 308 Abs. 1 ASVG oder nach § 172 Abs. 1 GSVG bzw. mit der Erstattung der Beiträge nach § 164 Abs. 3 dieses Bundesgesetzes oder nach § 308 Abs. 3 ASVG oder nach § 172 Abs. 3 GSVG erlöschen unbeschadet des § 64 Abs. 1 lit. c alle Ansprüche und Berechtigungen aus der Pensionsversicherung, die aus den Versicherungsmonaten erfließen, für die der Überweisungsbetrag geleistet oder die Beiträge erstattet wurden.
 
 ## § 167
 <!-- {"label":"§ 167","id":"NOR40006264","since":"1996-07-01","amended_by":"BGBl. Nr. 201/1996"} -->
@@ -2978,7 +2968,7 @@ für die Begründung des Anspruches auf einen Ruhe(Versorgungs)genuß bedingt od
 
 **3. Unterabschnitt**
 **Verwaltungshilfe**
-§ 171. (1) Der Versicherungsträger nach diesem Bundesgesetz und die übrigen Träger der Sozialversicherung (der Hauptverband der österreichischen Sozialversicherungsträger) sind verpflichtet, bei Erfüllung ihrer (seiner) Aufgaben einander zu unterstützen; sie haben insbesondere Ersuchen, die zu diesem Zweck an sie ergehen, im Rahmen ihrer sachlichen und örtlichen Zuständigkeit zu entsprechen und auch unaufgefordert anderen Versicherungsträgern alle Mitteilungen zukommen zu lassen, die für deren Geschäftsbetrieb von Wichtigkeit sind, sowie Anträge und Meldungen fristwahrend weiterzuleiten. Die Verpflichtung zur gegenseitigen Hilfe bezieht sich auch auf die Übermittlung von Daten im Sinne des § 3 des Datenschutzgesetzes im automationsunterstützten Datenverkehr zwischen den Versicherungsträgern, die zur Durchführung des Melde- und Beitragsverfahrens, zur Erbringung von Leistungen sowie zur Durchsetzung von Ersatzansprüchen notwendig sind.
+§ 171. (1) Der Versicherungsträger nach diesem Bundesgesetz und die übrigen Träger der Sozialversicherung (der Hauptverband der österreichischen Sozialversicherungsträger) sind verpflichtet, bei Erfüllung ihrer (seiner) Aufgaben einander zu unterstützen; sie haben insbesondere Ersuchen, die zu diesem Zweck an sie ergehen, im Rahmen ihrer sachlichen und örtlichen Zuständigkeit zu entsprechen und auch unaufgefordert anderen Versicherungsträgern alle Mitteilungen zukommen zu lassen, die für deren Geschäftsbetrieb von Wichtigkeit sind, sowie Anträge und Meldungen fristwahrend weiterzuleiten. Die Verpflichtung zur gegenseitigen Hilfe bezieht sich auch auf die Übermittlung von Daten im Sinne des § 4 des Datenschutzgesetzes 2000 im automationsunterstützten Datenverkehr zwischen den Versicherungsträgern, die zur Durchführung des Melde- und Beitragsverfahrens, zur Erbringung von Leistungen sowie zur Durchsetzung von Ersatzansprüchen notwendig sind.
 (2) Gewährt ein Träger der Unfallversicherung einem Berechtigten, der eine Pension aus der Pensionsversicherung nach diesem Bundesgesetz bezieht, Rente oder Anstaltspflege aus der Unfallversicherung oder treten Änderungen hierin ein, so ist der Versicherungsträger unverzüglich zu benachrichtigen.
 
 ## § 172
@@ -3355,9 +3345,9 @@ soweit nicht die Besorgung darauf Bezug nehmender bestimmter laufender Angelegen
 
 **ABSCHNITT IV**
 **Vermögensverwaltung**
-**Jahresvoranschlag**
-§ 203. (1) Der Versicherungsträger hat für jedes Geschäftsjahr einen Voranschlag aufzustellen.
-(2) Geschäftsjahr ist das Kalenderjahr.
+**Jahresvoranschlag und Gebarungsvorschaurechnung**
+§ 203. (1) Der Versicherungsträger hat für jedes Geschäftsjahr einen Voranschlag und im Zusammenhang damit vierteljährlich für den Bereich der Kranken- und Unfallversicherung eine rollierende Gebarungsvorschaurechnung zu erstellen.
+(2) Geschäftsjahr ist das Kalenderjahr. Der der Gebarungsvorschau zu Grunde zu legende Planungszeitraum sind die dem jeweiligen Geschäftsjahr nächstfolgenden zwei Geschäftsjahre.
 
 ## § 204
 <!-- {"label":"§ 204","id":"NOR40027159","since":"2002-01-01","amended_by":"BGBl. I Nr. 3/2002"} -->
@@ -3367,7 +3357,7 @@ soweit nicht die Besorgung darauf Bezug nehmender bestimmter laufender Angelegen
 (2) Der Versicherungsträger hat statistische Nachweisungen zu verfassen.
 (3) In der Kranken-, Unfall- und Pensionsversicherung hat der Versicherungsträger für jede dieser Versicherungen die Erfolgsrechnung und die statistischen Nachweisungen getrennt zu erstellen. Gemeinsame Erträge und Aufwendungen sind auf die genannten Versicherungen nach den Bestimmungen der Rechnungsvorschriften aufzuteilen.
 (4) Der Bundesminister für soziale Verwaltung hat nach Anhörung des Hauptverbandes der österreichischen Sozialversicherungsträger Weisungen für die Rechnungsführung, Rechnungslegung, die Erstellung des Jahresvoranschlages sowie des Jahresberichtes (Abs. 1) und für die statistischen Nachweisungen (Abs. 2) zu erlassen.
-(5) Der Versicherungsträger hat die von der Generalversammlung beschlossene Erfolgsrechnung binnen vier Monaten nach der Beschlußfassung in der Fachzeitschrift „Soziale Sicherheit“ zu verlautbaren.
+(5) Der Versicherungsträger hat die von der Generalversammlung beschlossene Erfolgsrechnung binnen vier Monaten nach der Beschlußfassung im Internet zu verlautbaren.
 
 ## § 206
 <!-- {"label":"§ 206","id":"NOR40006313","since":"1994-01-01","amended_by":"BGBl. Nr. 22/1994"} -->
@@ -3503,7 +3493,7 @@ Sofern ein Einkommensteuerbescheid oder ein Bescheid zur Feststellung von Einkü
 **Mitwirkung der Abgabenbehörden des Bundes hinsichtlich des Bezuges einer Familienbeihilfe**
 § 217a. (1) Die Abgabenbehörden des Bundes haben dem Versicherungsträger nach Maßgabe des Abs. 3 folgende Daten zu übermitteln:
 Name (Familienname und Vorname), Versicherungsnummer und Anschrift
-- 1. der Person, für die Anspruch auf Familienbeihilfe gemäß § 2 Abs. 1 lit. b des Familienlastenausgleichsgesetzes 1967 besteht, und
+- 1. der Person, für die Anspruch auf Familienbeihilfe nach § 2 Abs. 1 lit. b, c und f sowie nach § 8 Abs. 4 bis 7 des Familienlastenausgleichsgesetzes 1967 besteht, und
 - 2. des Anspruchsberechtigten gemäß § 2 Abs. 2 des Familienlastenausgleichsgesetzes 1967.
 (2) Die übermittelten Daten dürfen nur zur Feststellung des Bestandes und des Umfanges von Leistungen nach diesem Bundesgesetz verwendet werden.
 (3) Das Verfahren der Übermittlung und der Zeitpunkt der erstmaligen Übermittlung von den in Abs. 1 genannten Daten sind vom Bundesminister für Finanzen im Einvernehmen mit dem Bundesminister für Umwelt, Jugend und Familie und dem Bundesminister für Arbeit und Soziales nach Maßgabe der technisch-organisatorischen Möglichkeiten zu bestimmen.
@@ -3538,7 +3528,7 @@ Name (Familienname und Vorname), Versicherungsnummer und Anschrift
 
 **Abschnitt IX**
 **Elektronische Datenverarbeitung**
-§ 219a. Der Versicherungsträger ist insoweit zur Ermittlung, Verarbeitung und Übermittlung von personenbezogenen Daten im Sinne des Datenschutzgesetzes, BGBl. Nr. 565/1978, ermächtigt, als dies zur Erfüllung der ihm gesetzlich übertragenen Aufgaben eine wesentliche Voraussetzung ist. Zu den ihm gesetzlich übertragenen Aufgaben zählt auch die Übermittlung der bei der Einhebung der im § 27a des Krankenanstaltengesetzes vorgesehenen Kostenbeiträge notwendigen Daten.
+§ 219a. Der Versicherungsträger ist insoweit zur Ermittlung, Verarbeitung und Übermittlung von personenbezogenen Daten im Sinne des Datenschutzgesetzes 2000 ermächtigt, als dies zur Erfüllung der ihm gesetzlich übertragenen Aufgaben eine wesentliche Voraussetzung ist. Zu den ihm gesetzlich übertragenen Aufgaben zählt auch die Übermittlung der bei der Einhebung der im § 27a des Krankenanstaltengesetzes vorgesehenen Kostenbeiträge notwendigen Daten.
 
 ## § 220
 <!-- {"label":"§ 220","id":"NOR40006332","since":"1979-01-01"} -->
@@ -3793,115 +3783,65 @@ die letzten 132 Versicherungsmonate,
 - 2. vom 1. Jänner 1996 bis 1. Dezember 1996
 die letzten 156 Versicherungsmonate
 aus allen Zweigen der Pensionsversicherung heranzuziehen sind. Dies gilt bei Anwendung des § 113 Abs. 2 Z 1 und 2 in der am 30. Juni 1993 geltenden Fassung in den Fällen der Z 1, wenn der Stichtag vor bzw. nach Vollendung des 51. Lebensjahres liegt, in den Fällen der Z 2, wenn der Stichtag vor bzw. nach Vollendung des 53. Lebensjahres liegt. Dabei ist § 47 dieses Bundesgesetzes in Verbindung mit § 108c des Allgemeinen Sozialversicherungsgesetzes in der am 30. Juni 1993 in Geltung gestandenen Fassung mit der Maßgabe weiter anzuwenden, daß bei der Festsetzung der Aufwertungsfaktoren für die Jahre 1994 bis 1996 anstelle des Richtwertes der jeweils geltende Anpassungsfaktor des zweitvorangegangenen Kalenderjahres tritt.
-(Anm.: Aufwertungsfaktoren für das Kalenderjahr 1993
-(Verordnung BGBl. Nr. 854/1992)
-| für die Jahre | mit dem Faktor | für die Jahre | mit dem Faktor |
-| 1938 und früher | 69,150 | 1969 | 3,441 |
-| 1939 bis 1946 | 61,462 | 1970 | 3,204 |
-| 1947 | 34,574 | 1971 | 2,942 |
-| 1948 | 20,751 | 1972 | 2,665 |
-| 1949 | 17,413 | 1973 | 2,415 |
-| 1950 | 13,823 | 1974 | 2,166 |
-| 1951 | 10,241 | 1975 | 2,025 |
-| 1952 | 9,218 | 1976 | 1,893 |
-| 1953 | 8,712 | 1977 | 1,778 |
-| 1954 | 8,197 | 1978 | 1,685 |
-| 1955 | 7,936 | 1979 | 1,603 |
-| 1956 | 7,582 | 1980 | 1,521 |
-| 1957 | 7,270 | 1981 | 1,444 |
-| 1958 | 7,073 | 1982 | 1,389 |
-| 1959 | 6,917 | 1983 | 1,346 |
-| 1960 | 6,406 | 1984 | 1,293 |
-| 1961 | 5,945 | 1985 | 1,241 |
-| 1962 | 5,484 | 1986 | 1,203 |
-| 1963 | 5,122 | 1987 | 1,173 |
-| 1964 | 4,788 | 1988 | 1,145 |
-| 1965 | 4,431 | 1989 | 1,097 |
-| 1966 | 4,161 | 1990 | 1,050. |
-| 1967 | 3,885 |
-| 1968 | 3,688 |
-Aufwertungsfaktoren für das Kalenderjahr 1994
-(Verordnung BGBl. Nr. 888/1993)
-| für die Jahre | mit dem Faktor | für die Jahre | mit dem Faktor |
-| 1938 und früher | 71,916 | 1969 | 3,579 |
-| 1939 bis 1946 | 63,920 | 1970 | 3,332 |
-| 1947 | 35,957 | 1971 | 3,060 |
-| 1948 | 21,581 | 1972 | 2,772 |
-| 1949 | 18,110 | 1973 | 2,512 |
-| 1950 | 14,376 | 1974 | 2,253 |
-| 1951 | 10,651 | 1975 | 2,106 |
-| 1952 | 9,587 | 1976 | 1,969 |
-| 1953 | 9,060 | 1977 | 1,849 |
-| 1954 | 8,525 | 1978 | 1,752 |
-| 1955 | 8,253 | 1979 | 1,667 |
-| 1956 | 7,885 | 1980 | 1,582 |
-| 1957 | 7,561 | 1981 | 1,502 |
-| 1958 | 7,356 | 1982 | 1,445 |
-| 1959 | 7,194 | 1983 | 1,400 |
-| 1960 | 6,662 | 1984 | 1,345 |
-| 1961 | 6,183 | 1985 | 1,291 |
-| 1962 | 5,703 | 1986 | 1,251 |
-| 1963 | 5,327 | 1987 | 1,220 |
-| 1964 | 4,980 | 1988 | 1,191 |
-| 1965 | 4,608 | 1989 | 1,141 |
-| 1966 | 4,327 | 1990 | 1,092 |
-| 1967 | 4,040 | 1991 | 1,040. |
-| 1968 | 3,836 |
-Aufwertungsfaktoren für das Kalenderjahr 1995
-(Verordnung BGBl. Nr. 1024/1994)
-| für die Jahre | mit dem Faktor | für die Jahre | mit dem Faktor |
-| 1938 und früher | 74,793 | 1969 | 3,722 |
-| 1939 bis 1946 | 66,477 | 1970 | 3,465 |
-| 1947 | 37,395 | 1971 | 3,182 |
-| 1948 | 22,444 | 1972 | 2,883 |
-| 1949 | 18,834 | 1973 | 2,612 |
-| 1950 | 14,951 | 1974 | 2,343 |
-| 1951 | 11,077 | 1975 | 2,190 |
-| 1952 | 9,970 | 1976 | 2,048 |
-| 1953 | 9,422 | 1977 | 1,923 |
-| 1954 | 8,866 | 1978 | 1,822 |
-| 1955 | 8,583 | 1979 | 1,734 |
-| 1956 | 8,200 | 1980 | 1,645 |
-| 1957 | 7,863 | 1981 | 1,562 |
-| 1958 | 7,650 | 1982 | 1,503 |
-| 1959 | 7,482 | 1983 | 1,456 |
-| 1960 | 6,928 | 1984 | 1,399 |
-| 1961 | 6,430 | 1985 | 1,343 |
-| 1962 | 5,931 | 1986 | 1,301 |
-| 1963 | 5,540 | 1987 | 1,269 |
-| 1964 | 5,179 | 1988 | 1,239 |
-| 1965 | 4,792 | 1989 | 1,187 |
-| 1966 | 4,500 | 1990 | 1,136 |
-| 1967 | 4,202 | 1991 | 1,082 |
-| 1968 | 3,989 | 1992 | 1,040 |
-Aufwertungsfaktoren für das Kalenderjahr 1996
-(Verordnung BGBl. Nr. 806/1995)
-| für die Jahre | mit dem Faktor | für die Jahre | mit dem Faktor |
-| 1938 und früher | 76,663 | 1969 | 3,815 |
-| 1939 bis 1946 | 68,139 | 1970 | 3,552 |
-| 1947 | 38,330 | 1971 | 3,262 |
-| 1948 | 23,005 | 1972 | 2,955 |
-| 1949 | 19,305 | 1973 | 2,677 |
-| 1950 | 15,325 | 1974 | 2,402 |
-| 1951 | 11,354 | 1975 | 2,245 |
-| 1952 | 10,219 | 1976 | 2,099 |
-| 1953 | 9,658 | 1977 | 1,971 |
-| 1954 | 9,088 | 1978 | 1,868 |
-| 1955 | 8,798 | 1979 | 1,777 |
-| 1956 | 8,405 | 1980 | 1,686 |
-| 1957 | 8,060 | 1981 | 1,601 |
-| 1958 | 7,841 | 1982 | 1,541 |
-| 1959 | 7,669 | 1983 | 1,492 |
-| 1960 | 7,101 | 1984 | 1,434 |
-| 1961 | 6,591 | 1985 | 1,377 |
-| 1962 | 6,079 | 1986 | 1,334 |
-| 1963 | 5,679 | 1987 | 1,301 |
-| 1964 | 5,308 | 1988 | 1,270 |
-| 1965 | 4,912 | 1989 | 1,217 |
-| 1966 | 4,613 | 1990 | 1,164 |
-| 1967 | 4,307 | 1991 | 1,109 |
-| 1968 | 4,089 | 1992 | 1,066 |
-| 1993 | 1,025) |
+(Anm.: Aufwertungsfaktoren für das Kalenderjahr 2002
+(Verordnung BGBl. II Nr. 475/2001)
+| für die Jahre | mit dem Faktor |
+| 1938 und früher | 76,197 |
+| 1939 bis 1946 | 67,731 |
+| 1947 | 38,091 |
+| 1948 | 22,864 |
+| 1949 . | 19,184 |
+| 1950 | 15,225 |
+| 1951 | 11,278 |
+| 1952 | 10,150 |
+| 1953 | 9,593 |
+| 1954 | 9,026 |
+| 1955 | 8,735 |
+| 1956 | 8,344 |
+| 1957 | 7,999 |
+| 1958 | 7,782 |
+| 1959 | 7,615 |
+| 1960 | 7,052 |
+| 1961 | 6,540 |
+| 1962 | 6,034 |
+| 1963 | 5,634 |
+| 1964 | 5,264 |
+| 1965 | 4,871 |
+| 1966 | 4,578 |
+| 1967 | 4,274 |
+| 1968 | 4,056 |
+| 1969 | 3,787 |
+| 1970 | 3,526 |
+| 1971 | 3,236 |
+| 1972 | 2,929 |
+| 1973 | 2,670 |
+| 1974 | 2,406 |
+| 1975 | 2,259 |
+| 1976 | 2,125 |
+| 1977 | 2,004 |
+| 1978 | 1,905 |
+| 1979 | 1,822 |
+| 1980 | 1,741 |
+| 1981 | 1,658 |
+| 1982 | 1,602 |
+| 1983 | 1,558 |
+| 1984 | 1,506 |
+| 1985 | 1,450 |
+| 1986 | 1,419 |
+| 1987 | 1,387 |
+| 1988 | 1,362 |
+| 1989 | 1,328 |
+| 1990 | 1,274 |
+| 1991 | 1,218 |
+| 1992 | 1,169 |
+| 1993 | 1,124 |
+| 1994 | 1,097 |
+| 1995 | 1,067 |
+| 1996 | 1,042 |
+| 1997 | 1,042 |
+| 1998 | 1,029 |
+| 1999 | 1,014 |
+| 2000 | 1,008) |
 (7) Eine Pension, die gemäß Abs. 6 nach dem am 30. Juni 1993 geltenden Recht gewährt wird, setzt sich aus zwei Bestandteilen zusammen:
 - 1. der Pension, die auf Grund der ab 1. Juli 1993 geltenden Rechtslage gebühren würde und
 - 2. einem Ergänzungsbetrag, der sich aus der Differenz der Höhe der Pension gemäß Abs. 6 und der Pension gemäß Z 1 ergibt.
@@ -3909,7 +3849,7 @@ Die Pension gemäß Z 1 unterliegt sämtlichen Bestimmungen des ab 1. Juli 1993 
 (8) In den Fällen des Bezuges einer Sonderunterstützung ist Abs. 6 sinngemäß anzuwenden.
 (9) Bei einem Antrag auf eine vorzeitige Alterspension gemäß § 122 oder § 122a oder auf eine Alterspension gemäß § 121 ist das am 30. Juni 1993 geltende Recht weiter anzuwenden, wenn bereits ein rechtskräftig zuerkannter Anspruch auf eine Pension aus dem Versicherungsfall der dauernden Erwerbsunfähigkeit nach diesem Bundesgesetz oder dem Gewerblichen Sozialversicherungsgesetz oder aus dem Versicherungsfall der Invalidität oder Berufsunfähigkeit nach dem Allgemeinen Sozialversicherungsgesetz, deren Stichtag vor dem 1. Juli 1993 liegt, besteht oder bestanden hat und nicht entzogen wurde. Ein Antrag auf eine vorzeitige Alterspension gemäß § 122b oder § 122c ist in diesem Fall unzulässig. Dasselbe gilt bei einem Antrag auf Alterspension gemäß § 121, wenn bereits ein rechtskräftig zuerkannter Anspruch auf eine vorzeitige Alterspension bei langer Versicherungsdauer oder bei Arbeitslosigkeit nach diesem Bundesgesetz, dem Gewerblichen Sozialversicherungsgesetz oder dem Allgemeinen Sozialversicherungsgesetz, deren Stichtag vor dem 1. Juli 1993 liegt, besteht oder bestanden hat. Wird bei einer Erwerbsunfähigkeitspension nach diesem Bundesgesetz oder dem Gewerblichen Sozialversicherungsgesetz, bei einer Invaliditäts- oder Berufsunfähigkeitspension nach dem Allgemeinen Sozialversicherungsgesetz oder bei einer vorzeitigen Alterspension bei langer Versicherungsdauer oder bei Arbeitslosigkeit nach diesem Bundesgesetz, dem Gewerblichen Sozialversicherungsgesetz oder dem Allgemeinen Sozialversicherungsgesetz, deren Stichtag vor dem 1. Juli 1993 liegt, bei Vollendung des 65. Lebensjahres bei Männern bzw. des 60. Lebensjahres bei Frauen kein Antrag auf eine Alterspension gemäß § 121 gestellt, so ist das am 30. Juni 1993 geltende Recht weiter anzuwenden.
 (10) Ein am 30. Juni 1993 bestandener Anspruch auf Höherversicherungspension gemäß § 132 Abs. 2 und 5 in der am 30. Juni 1993 geltenden Fassung bleibt auch über diesen Zeitpunkt hinaus so lange weiterbestehen, solange die Voraussetzungen für den Anspruch nach der am 30. Juni 1993 geltenden Rechtslage gegeben sind; bei Anfall einer Alterspension gemäß § 121 gilt § 132 Abs. 3 in der am 30. Juni 1993 geltenden Fassung.
-(11) Ein am 30. Juni 1993 bestandener Anspruch auf Kinderzuschuß gemäß § 135 in der am 30. Juni 1993 geltenden Fassung bleibt auch über diesen Zeitpunkt hinaus solange weiter bestehen, solange die Voraussetzungen für den Anspruch nach der am 30. Juni 1993 geltenden Rechtslage gegeben sind. Die bis 30. Juni 1993 den Kinderzuschuß betreffenden Bestimmungen sind dabei weiter anzuwenden.
+(11) Ein am 30. Juni 1993 bestandener Anspruch auf Kinderzuschuß gemäß § 135 in der am 30. Juni 1993 geltenden Fassung bleibt auch über diesen Zeitpunkt hinaus solange weiter bestehen, solange die Voraussetzungen für den Anspruch nach der am 30. Juni 1993 geltenden Rechtslage gegeben sind. Die bis 30. Juni 1993 den Kinderzuschuss betreffenden Bestimmungen sind dabei weiter anzuwenden, und zwar so, dass der Kinderzuschuss ab 1. Jänner 2002 mindestens 29,07 € beträgt.
 (12) § 135 in der Fassung des Bundesgesetzes BGBl. Nr. 337/1993 ist nur auf Leistungen anzuwenden, die nach dem 30. Juni 1993 anfallen.
 (13) § 136 in der Fassung des Art. I Z 79 des Bundesgesetzes BGBl. Nr. 337/1993 ist auf alle Versicherungsfälle des Todes, in denen der Stichtag nach dem 30. Juni 1993 liegt, anzuwenden; in den Fällen des § 136 Abs. 1 Z 3 und 4 ist § 136 Abs. 1 in der am 30. Juni 1993 geltenden Fassung weiterhin anzuwenden, wenn der Stichtag der Pension des (der) Verstorbenen vor dem 1. Juli 1993 liegt. Art. II Abs. 9 und 10 der 4. Novelle zum Bauern-Sozialversicherungsgesetz, BGBl. Nr. 284/1981, ist anzuwenden.
 (Anm.: Abs. 14 aufgehoben durch BGBl. Nr. 132/1995)
@@ -4191,7 +4131,7 @@ der gemäß § 130 ohne den besonderen Steigerungsbetrag (§ 132) ermittelten Pe
 
 **Schlußbestimmungen zu Art. 10, Abschnitt II des Arbeits- und SozialrechtsÄnderungsgesetzes 1997, BGBl. I Nr. 139 (Abschnitt II der 21. Novelle)**
 § 263. (1) § 2a Abs. 1 und 2, § 2b samt Überschrift, § 5 Abs. 2 und die §§ 23 Abs. 6, 23 Abs. 10 lit. d, 33b samt Überschrift, 33c, 71 Abs. 7 Z 1 bis 6, 81 Abs. 1 und 97 Abs. 8 in der Fassung des Bundesgesetzes BGBl. I Nr. 139/1997 treten mit 1. Jänner 2000 in Kraft.
-(1a) § 80a samt Überschrift in der Fassung des Bundesgesetzes BGBl. I Nr. 139/1997 tritt mit 1. Jänner 2003 in Kraft.
+(1a) § 80a samt Überschrift in der Fassung des Bundesgesetzes BGBl. I Nr. 139/1997 tritt mit 1. Jänner 2005 in Kraft.
 (2) Die §§ 2a Abs. 3 und 98 Abs. 8 treten mit Ablauf des 31. Dezember 1999 außer Kraft.
 (3) Personen, deren Beitragsgrundlage ab dem Inkrafttreten des § 2a Abs. 1 und 2 in der Fassung der Z 1 bis 2 des Bundesgesetzes BGBl. I Nr. 139/1997, gemäß § 23 Abs. 6 in der Fassung der Z 6 des Bundesgesetzes BGBl. I Nr. 139/1997 festgestellt wird und die am 31. Dezember 1999 nach § 2a in der zu diesem Zeitpunkt in Geltung gestandenen Fassung pflichtversichert waren, können bis 31. Dezember 2002 bei der Sozialversicherungsanstalt der Bauern beantragen, daß ihre jeweilige Beitragsgrundlage mit dem gesamten Versicherungswert des land(forst)wirtschaftlichen Betriebes festgestellt wird. Diese Erhöhung der Beitragsgrundlage auf den gesamten Versicherungswert ist bis zur erstmaligen Anwendung des § 23 Abs. 6 in der Fassung der Z 6 des Bundesgesetzes BGBl. I Nr. 139/1997 rückwirkend zu beantragen. Ein solcher Antrag kann nicht widerrufen werden und wirkt bis zum Stichtag der erstmaligen Zuerkennung einer Leistung aus der Pensionsversicherung nach diesem oder einem anderen Bundesgesetz, solange der land(forst)wirtschaftliche Betrieb zum 31. Dezember 1999 auf gemeinsame Rechnung und Gefahr geführt wird und einer der Ehegatten nach § 2a Abs. 1 und 2 pflichtversichert ist.
 (4) Bezieher einer Pension (Übergangspension) nach diesem Bundesgesetz, die am 31. Dezember 1999 gemäß § 5 Abs. 2 Z 2 oder 3 von der Krankenversicherung nach diesem Bundesgesetz ausgenommen sind, bleiben ausgenommen, solange jener Sachverhalt unverändert bleibt, der für die Ausnahme von der Krankenversicherung am 31. Dezember 1999 maßgeblich war.
@@ -4280,13 +4220,13 @@ gebührt zu der für Jänner 1999 auszuzahlenden Pension eine zusätzliche Ausgl
 **Schlußbestimmungen zum Bundesgesetz BGBl. I Nr. 176/1999**
 § 270. (1) Es treten in Kraft:
 - 1. mit 1. Jänner 2000 die §§ 23 Abs. 6 zweiter Satz in der Fassung der Z 10 sowie 255 Abs. 21 in der Fassung des Bundesgesetzes BGBl. I Nr. 176/1999;
-- 1a. mit 1. Jänner 2003 § 80a Abs. 1 und 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 176/1999;
+- 1a. mit 1. Jänner 2005 § 80a Abs. 1 und 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 176/1999;
 - 2. mit 1. August 1999 § 20a in der Fassung des Bundesgesetzes BGBl. I Nr. 176/1999;
 - 3. rückwirkend mit 1. Jänner 1999 die §§ 2 Abs. 1 Z 1 letzter Satz, 20 Abs. 2, 20 Abs. 3 erster Satz, 23 Abs. 1, 23 Abs. 2 vorletzter Satz, 23 Abs. 4 erster Satz, 23 Abs. 4a, 23 Abs. 6 in der Fassung der Z 9, 23 Abs. 12, 33 Abs. 1, 217 Abs. 2 sowie die Anlage 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 176/1999;
 - 4. rückwirkend mit 1. Jänner 1998 § 23 Abs. 10 lit. a in der Fassung des Bundesgesetzes BGBl. I Nr. 176/1999;
 - 5. rückwirkend mit 1. Juli 1998 § 181 Z 1 bis 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 176/1999.
 (2) Der Versicherungsträger hat aus der allgemeinen Rücklage der Unfallversicherung im Geschäftsjahr 1999 250 Millionen Schilling in die allgemeine Rücklage der von ihr geführten Krankenversicherung zu übertragen.
-(3) Der Versicherungsträger hat aus der allgemeinen Rücklage der Unfallversicherung in den Geschäftsjahren 2000 bis 2005 jeweils zehn Millionen Schilling in die allgemeine Rücklage der von ihr geführten Pensionsversicherung zu übertragen. In diesen Jahren vermindert sich der Bundesbeitrag gemäß § 31 Abs. 3 jeweils um zehn Millionen Schilling.
+(3) Der Versicherungsträger hat aus der allgemeinen Rücklage der Unfallversicherung in den Geschäftsjahren 2000 bis 2005 jeweils 726 728,34 € in die allgemeine Rücklage der von ihr geführten Pensionsversicherung zu übertragen. In diesen Jahren vermindert sich der Bundesbeitrag gemäß § 31 Abs. 3 jeweils um 726 728,34 €.
 (4) Die Summe der Beiträge, die der Bund gemäß § 31 Abs. 2 und 3 für die Jahre 2000 und 2001 zu leisten hat, darf die Summe jener Beiträge gemäß § 31 Abs. 2 und 3, die der Bund auf Grund der am 31. Dezember 1998 geltenden Rechtslage für diese Jahre zu leisten gehabt hätte, nicht übersteigen.
 (5) § 247 Abs. 9 ist ab 1. Jänner 2000 mit folgenden Maßgaben anzuwenden:
 - 1. § 121 Abs. 3 in der am 30. Juni 1993 geltenden Fassung ist weiterhin maßgebend, sofern nach dem Stichtag der weggefallenen Leistung kein weiterer Beitragsmonat der Pflichtversicherung erworben worden ist.
@@ -4750,13 +4690,14 @@ Nachzahlungsbeträge sind in Eurobeträgen vorzuschreiben und einzubringen. Wert
 | 2.1 | Gewerbliche Nutztierhaltung einschließlich Lohnmast (§ 21 Abs. 1 Z 2 EStG 1988 in Verbindung mit § 30 Abs. 3 bis 7 des Bewertungsgesetzes 1955) | § 23 Abs. 1 Z 1, wenn ein Einheitswert festgestellt wird, oder § 23 Abs. 1 Z 2, wenn kein Einheitswert festgestellt wird |
 | 2.2 | Gewerbliche Pflanzenproduktion (Obst-Wein-Gemüse-Gartenbau) (§ 21 Abs. 1 Z 1 EStG 1988 in Verbindung mit § 30 Abs. 9 bis 11 des Bewertungsgesetzes 1955) | § 23 Abs. 1 Z 1, wenn ein Einheitswert festgestellt wird, oder § 23 Abs. 1 Z 2, wenn kein Einheitswert festgestellt wird |
 | 3. | Nebengewerbe der Land- und Forstwirtschaft gemäß § 2 Abs. 4 GewO 1994: |
-| 3.1 | Verarbeitung, Bearbeitung und Vermarktung überwiegend eigener Naturprodukte | in § 23 Abs. 1 Z 1 enthalten |
-| 3.2.1 | Dienstleistungen mit oder ohne Betriebsmittel für andere land(forst)wirtschaftliche Betriebe einschließlich der Tätigkeit als Betriebshelfer im Rahmen eines Maschinen- und Betriebshilferinges sowie als Holzakkordant, sofern die Einnahmen aus diesen Tätigkeiten 330 000 S nicht übersteigen | in § 23 Abs. 1 Z 1 enthalten |
-| 3.2.2 | Dienstleistungen mit oder ohne Betriebsmittel für andere land(forst)wirtschaftliche Betriebe einschließlich der Tätigkeit als Betriebshelfer im Rahmen eines Maschinen- und Betriebshilferinges sowie als Holzakkordant, sofern die Einnahmen aus diesen Tätigkeiten 330 000 S übersteigen | § 23 Abs. 1 Z 3 |
+| 3.1.1 | Vermarktung überwiegend eigener Naturprodukte; Be- und Verarbeitung überwiegend eigener Naturprodukte sowie Mostbuschenschank, sofern die Einnahmen aus diesen Tätigkeiten 3 700 € nicht übersteigen | im § 23 Abs. 1 Z 1 enthalten |
+| 3.1.2 | Be- und Verarbeitung überwiegend eigener Naturprodukte sowie Mostbuschenschank, sofern die Einnahmen aus diesen Tätigkeiten 3 700 € übersteigen | § 23 Abs. 1 Z 3 |
+| 3.2.1 | Dienstleistungen mit oder ohne Betriebsmittel für andere land(forst)wirtschaftliche Betriebe einschließlich der Tätigkeit als Betriebshelfer im Rahmen eines Maschinen- und Betriebshilferinges sowie als Holzakkordant, sofern die Einnahmen aus diesen Tätigkeiten 24 200 € nicht übersteigen | in § 23 Abs. 1 Z 1 enthalten |
+| 3.2.2 | Dienstleistungen mit oder ohne Betriebsmittel für andere land(forst)wirtschaftliche Betriebe einschließlich der Tätigkeit als Betriebshelfer im Rahmen eines Maschinen- und Betriebshilferinges sowie als Holzakkordant, sofern die Einnahmen aus diesen Tätigkeiten 24 200 € übersteigen | § 23 Abs. 1 Z 3 |
 | 3.3 | Kommunaldienstleistungen gemäß § 2 Abs. 4 Z 4 lit. a bis c GewO 1994 | § 23 Abs. 1 Z 3 |
 | 3.4 | Fuhrwerksdienste sowie das Vermieten und Einstellen von Reittieren (§ 2 Abs. 4 Z 5 und 6 GewO 1994) | in § 23 Abs. 1 Z 1 enthalten |
 | 3.5 | Vermietung land(forst)wirtschaftlicher Betriebsmittel (§ 2 Abs. 4 Z 7 und 8 GewO 1994) | § 23 Abs. 1 Z 3 |
-| 4. | Buschenschank gemäß § 2 Abs. 1 Z 5 GewO 1994 in Verbindung mit § 2 Abs. 9 GewO 1994, soweit derselbe weder auf Basis eines „Anmeldegewerbes“ ausgeübt wird, noch ein darüberhinausgehendes Ausmaß vorliegt | in § 23 Abs. 1 Z 1 enthalten |
+| 4. | Buschenschank – mit Ausnahme von Mostbuschenschank – gemäß § 2 Abs. 1 Z 5 GewO 1994 in Verbindung mit § 2 Abs. 9 GewO 1994, soweit derselbe weder auf Basis eines „Anmeldegewerbes“ ausgeübt wird, noch ein darüberhinausgehendes Ausmaß vorliegt | in § 23 Abs. 1 Z 1 enthalten |
 | 5. | Privatzimmervermietung gemäß Artikel III der B-VG-Novelle 1974, BGBl. Nr. 444 in Verbindung mit § 2 Abs. 1 Z 9 bzw. § 143 Z 8 GewO 1994, soweit diese in der spezifischen Form des „Urlaubes am Bauernhof“ erfolgt (§ 148c Abs. 2 Z 11), und sohin als eine „wirtschaftliche Einheit“ mit dem bäuerlichen Betrieb zu verstehen ist | in § 23 Abs. 1 Z 1 enthalten |
 | 6. | Sonstige Tätigkeiten, die im Ergebnis einer Dienstleistung eines Landwirtes für einen anderen gleichkommen: |
 | 6.1 | Schweinetätowierer | § 23 Abs. 1 Z 3 |
