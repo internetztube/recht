@@ -32,7 +32,7 @@ erwächst.
 (4) Vereinbarungen über eine Verminderung oder einen Entfall von Leistungen nach diesem Bundesgesetz, die über allfällige Kürzungs- und Entfallsbestimmungen nach diesem Bundesgesetz hinausgehen, sind zulässig, wenn dem Bediensteten vom Dienstgeber oder von dritter Seite mit Rücksicht auf seine berufliche Stellung Zuwendungen oder Leistungen für dieselbe auswärtige Dienstverrichtung oder Versetzung erbracht werden.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR12093273","since":"1956-02-01","amended_by":"BGBl. Nr. 54/1956"} -->
+<!-- {"label":"§ 2","id":"NOR12114037","since":"1997-02-15","amended_by":"BGBl. I Nr. 61/1997"} -->
 
 §2. (1) Eine Dienstreise im Sinne dieser Verordnung liegt vor, wenn sich ein Beamter zur Ausführung eines ihm erteilten Dienstauftrages oder auf Grund einer Dienstinstruktion an einen außerhalb des Dienstortes (außerhalb des Ortes der Dienstzuteilung) gelegenen Ort begibt und die Wegstrecke von der Dienststelle zu diesem Ort mehr als 2 Kilometer beträgt. Als Dienstreise gilt auch
 - a) die Reise zur Ablegung dienstrechtlich vorgesehener Fachprüfungen,
@@ -41,7 +41,7 @@ erwächst.
 (2) Eine Dienstverrichtung im Dienstort im Sinne dieser Verordnung liegt vor, wenn sich ein Beamter zur Ausführung eines ihm erteilten Dienstauftrages oder auf Grund seiner Dienstinstruktion im Dienstort zu einer Dienstverrichtungsstelle begibt und die Wegstrecke von der Dienststelle zur Dienstverrichtungsstelle mehr als 2 Kilometer beträgt.
 (3) Eine Dienstzuteilung im Sinne dieser Verordnung liegt vor, wenn ein Beamter an einem anderen Ort als dem Dienstort einer Dienststelle zur vorübergehenden Dienstleistung zugewiesen wird und für die Dauer dieser Verwendung entweder der Dienstaufsicht des Leiters dieser Dienststelle unterliegt oder mit der Leitung der zugewiesenen Dienststelle betraut wird.
 (4) Eine Versetzung im Sinne dieser Verordnung liegt vor, wenn der Beamte in einem neuen Dienstort einer Dienststelle zur dauernden Dienstleistung zugewiesen wird. Als Versetzung gilt auch der mit der Aufnahme eines Vertragsbediensteten des Bundes in das öffentlich-rechtliche Dienstverhältnis verbundene Wechsel des Dienstortes.
-(5) Dienstort im Sinne dieser Verordnung ist die Ortsgemeinde, in der die Dienststelle liegt, der der Beamte dauernd zur Dienstleistung zugewiesen ist. Bei Ortsgemeinden mit besonders großer räumlicher Ausdehnung kann das Bundeskanzleramt festsetzen, daß als Dienstort nur bestimmte Ortsteile der Ortsgemeinde gelten.
+(5) Dienstort im Sinne dieser Verordnung ist die Ortsgemeinde, in der die Dienststelle liegt, der der Beamte dauernd zur Dienstleistung zugewiesen ist. Bei Ortsgemeinden mit besonders großer räumlicher Ausdehnung kann der Bundesminister für Finanzen festsetzen, daß als Dienstort nur bestimmte Ortsteile der Ortsgemeinde gelten.
 
 ## § 3
 <!-- {"label":"§ 3","id":"NOR12111941","since":"1996-05-01","amended_by":"BGBl. Nr. 375/1996"} -->
@@ -386,16 +386,16 @@ In den Fällen der Z 1 und 2 tritt an die Stelle der Nächtigungsgebühr die Rei
 § 19. Bei Dienstreisen eines Beamten in seinen Wohnort oder eines dienstzugeteilten Beamten in seinen Dienstort oder Wohnort gelten für die Zeit des Aufenthaltes im Dienst(Wohn)ort die Bestimmungen über Dienstverrichtungen im Dienstort; hiebei gilt für Dienstverrichtungen im Wohnort die Wohnung als Dienststelle. Für Reisebewegungen zwischen dem Dienst(zuteilungs)ort und dem Wohnort besteht kein Anspruch auf Reisekostenvergütung. Allfällige Mehraufwendungen für Fahrtkosten gegenüber dem Aufwand für die tägliche Fahrt zum und vom Dienst(zuteilungs)ort sind gegen Nachweis zu ersetzen.
 
 ## § 20
-<!-- {"label":"§ 20","id":"NOR12093285","since":"1956-02-01","amended_by":"BGBl. Nr. 54/1956"} -->
+<!-- {"label":"§ 20","id":"NOR12114040","since":"1997-02-15","amended_by":"BGBl. I Nr. 61/1997"} -->
 
-ABSCHNITT III
-Dienstverrichtungen im Dienstort
+**ABSCHNITT III**
+**Dienstverrichtungen im Dienstort**
 §20. (1) Bei Dienstverrichtungen im Dienstort gebührt dem Beamten
 - 1. nach Maßgabe der Bestimmungen des Abschnittes II, Unterabschnitt A, der Ersatz der Kosten für die notwendige Benützung eines Massenbeförderungsmittels oder das Kilometergeld sowie der Ersatz der Kosten der Beförderung des erforderlichen Dienstgepäcks;
 - 2. die Tagesgebühr nach Tarif II, wenn der ununterbrochene Aufenthalt außerhalb der Dienststelle die Dauer von zwölf Stunden übersteigt; übersteigt die Dauer des ununterbrochenen Aufenthaltes acht Stunden, so gebühren zwei Drittel dieser Tagesgebühr, übersteigt die Dauer des ununterbrochenen Aufenthaltes fünf Stunden, so gebührt ein Drittel dieser Tagesgebühr. Die sich bei der Teilung ergebenden Beträge werden auf durchS 0,10 teilbare Beträge aufgerundet.
 (2) Die Teilnahme an Sitzungen und Beratungen begründet keinen Anspruch auf die Tagesgebühr.
 (3) Für Dienstverrichtungen, die im Dienstort außerhalb der Dienststelle vorgenommen werden und als regelmäßige und in der Natur des Dienstes gelegene Dienstverrichtungen anzusehen sind, besteht kein Anspruch auf eine Vergütung nach Abs.1.
-(4) Beamten, auf die die Bestimmung des Abs.3 Anwendung findet, kann im Einvernehmen mit dem Bundeskanzleramt und dem Bundesministerium für Finanzen eine besondere Vergütung zuerkannt werden.
+(4) Beamten, auf die Abs.3 anzuwenden ist, kann im Einvernehmen mit dem Bundesminister für Finanzen eine besondere Vergütung zuerkannt werden.
 
 ## § 21
 <!-- {"label":"§ 21","id":"NOR12107156","since":"1993-07-01","amended_by":"BGBl. Nr. 256/1993"} -->
@@ -478,12 +478,12 @@ anzuwenden.
 (3) Muß der Ehegatte eines Beamten aus dienstlichen Gründen an einer Dienstreise nach §25 Abs.1 lit.a oder b teilnehmen, so gebührt dem Beamten die Reisekostenvergütung auch für den mitreisenden Ehegatten.
 
 ## § 25c
-<!-- {"label":"§ 25c","id":"NOR12107157","since":"1993-07-01","amended_by":"BGBl. Nr. 256/1993"} -->
+<!-- {"label":"§ 25c","id":"NOR12114041","since":"1997-02-15","amended_by":"BGBl. I Nr. 61/1997"} -->
 
 §25c. (1) Das Ausmaß der Reisezulage (§4 Z2) ist unter Bedachtnahme auf die Gebührenstufe, in die der Beamte nach §3 Abs.1 eingereiht ist, sowie auf die durchschnittlichen Kosten für Verpflegung und Unterkunft im ausländischen Aufenthaltsort durch Verordnung der Bundesregierung festzusetzen.
 (2) Der zuständige Bundesminister hat die Nächtigungsgebühr im Einzelfall abweichend von den nach Abs.1 bestimmten Ansätzen festzusetzen, wenn der Beamte mit Rücksicht auf die Verhältnisse des Landes, in das die Dienstreise führt oder das bei der Dienstreise durchfahren wird, oder wegen der Besonderheit des Dienstauftrages mit der nach Abs.1 festgesetzten Nächtigungsgebühr nicht das Auslangen zu finden vermag.
 (3) Wird dem Beamten volle Verpflegung und Unterkunft unentgeltlich beigestellt, so gebühren die nach Abs.1 festgesetzten Ansätze der Reisezulage nur zu einem Drittel. Wird nicht die volle Verpflegung beigestellt, so gebührt die Tagesgebühr im vollen Ausmaß.
-(4) Ist für ein Land keine Reisezulage festgesetzt, so hat der zuständige Bundesminister im Einvernehmen mit dem Bundeskanzler die Reisezulage unter Bedachtnahme auf Abs.1 im Einzelfall festzusetzen.
+(4) Ist für ein Land keine Reisezulage festgesetzt, so hat der zuständige Bundesminister im Einvernehmen mit dem Bundesminister für Finanzen die Reisezulage unter Bedachtnahme auf Abs.1 im Einzelfall festzusetzen.
 
 ## § 25d
 <!-- {"label":"§ 25d","id":"NOR12108007","since":"1994-04-01","amended_by":"BGBl. Nr. 665/1994"} -->
@@ -548,10 +548,10 @@ nicht übersteigt. Zu den Frachtkosten gehören auch die Kosten der üblichen Ve
 (3) Der Ersatz der Frachtkosten darf dadurch, daß die Familie des Beamten nicht zur gleichen Zeit übersiedelt wie der Beamte selbst, keine Erhöhung erfahren.
 
 ## § 31
-<!-- {"label":"§ 31","id":"NOR12096236","since":"1971-05-01","amended_by":"BGBl. Nr. 192/1971"} -->
+<!-- {"label":"§ 31","id":"NOR12114042","since":"1997-02-15","amended_by":"BGBl. I Nr. 61/1997"} -->
 
 §31. (1) Wenn der Beamte verpflichtet wird, ohne Wechsel des Dienstortes eine Dienstwohnung zu beziehen, so gebührt ihm der Frachtkostenersatz. Er wird ihm auch dann gewährt, wenn der Beamte aus einer Dienstwohnung binnen sechs Monaten nach Aufhören der Verpflichtung, sie zu benützen, übersiedelt.
-(2) Verlegt der Beamte aus dem Anlaß seines Ausscheidens aus dem Dienststand seinen Wohnsitz außerhalb des letzten Dienstortes, so kann ihm die Reisekostenvergütung und der Frachtkostenersatz vom zuständigen Bundesministerium im Einvernehmen mit dem Bundeskanzleramt ganz oder zum Teil gewährt werden, wenn an der Räumung der bisherigen Wohnung ein dienstliches Interesse besteht. Unter diesen Voraussetzungen kann auch bei einem Wohnungswechsel im Dienstort der Frachtkostenersatz bewilligt werden.
+(2) Verlegt der Beamte aus dem Anlaß seines Ausscheidens aus dem Dienststand seinen Wohnsitz außerhalb des letzten Dienstortes, so kann ihm die Reisekostenvergütung und der Frachtkostenersatz vom zuständigen Bundesminister im Einvernehmen mit dem Bundesminister für Finanzen ganz oder zum Teil gewährt werden, wenn an der Räumung der bisherigen Wohnung ein dienstliches Interesse besteht. Unter diesen Voraussetzungen kann auch bei einem Wohnungswechsel im Dienstort der Frachtkostenersatz bewilligt werden.
 (3) Der Frachtkostenersatz wird auch hinterbliebenen Familienmitgliedern eines Beamten, der eine Dienstwohnung innehatte, gewährt, wenn sie innerhalb von sechs Monaten nach dessen Ableben im Dienstort übersiedeln.
 (4) Abs.2 findet auch auf versorgungsberechtigte Familienmitglieder nach einem im Dienststand oder im Ruhestand verstorbenen Beamten sinngemäß Anwendung, wenn die Übersiedlung binnen sechs Monaten nach dem Tode erfolgt.
 (5) Die in den Abs.1 bis 4 vorgesehenen Fristen können in berücksichtigungswürdigen Fällen vom zuständigen Bundesministerium verlängert werden.
@@ -569,10 +569,10 @@ des Monatsbezuges, der für den Monat gebührt, in dem die Übersiedlung stattfi
 (3) Übersiedelt ein Beamter, dem die Umzugsvergütung in dem Ausmaß gebührt, das in Abs. 2 Z 2 bis 4 festgesetzt ist, allein und verlegt er nicht gleichzeitig den Familienhaushalt in den neuen Dienstort oder in den anläßlich der Versetzung gewählten neuen Wohnort, so gebührt ihm vorerst eine Teil-Umzugsvergütung im Ausmaß von 20% des Monatsbezuges, der für den Monat gebührt, in dem er allein übersiedelt. Der Unterschied auf das in Abs. 2 Z 2 bis 4 festgesetzte Ausmaß der Umzugsvergütung gebührt nach Durchführung der Übersiedlung des Familienhaushaltes und ist von dem Monatsbezug zu berechnen, der für den Monat gebührt, in dem die Übersiedlung des Haushaltes stattfindet.
 
 ## § 33
-<!-- {"label":"§ 33","id":"NOR12099633","since":"1981-09-01","amended_by":"BGBl. Nr. 482/1981"} -->
+<!-- {"label":"§ 33","id":"NOR12114043","since":"1997-02-15","amended_by":"BGBl. I Nr. 61/1997"} -->
 
 §33. (1) Die Mietzinsentschädigung gebührt dem Beamten, wenn er wegen seiner Übersiedlung in den neuen Dienstort seine bisherige Wohnung nicht rechtzeitig kündigen konnte und deshalb den Mietzins für eine über den Tag der vollständigen Räumung der Wohnung hinausreichende Zeit entrichten muß. Die Entschädigung umfaßt den Mietzins (einschließlich der Betriebskosten und sonstiger vom Mieter zu entrichtenden Abgaben), der für den 14 Tage nach der vollständigen Räumung der Wohnung beginnenden Zeitraum zu entrichten ist. Sie gebührt nicht, wenn sich der Beamte durch Weitervermietung schadlos halten konnte.
-(2) In Ausnahmefällen kann der Bundeskanzler im Einvernehmen mit dem Bundesminister für Finanzen den Ersatz der Kosten einer Einlagerung von Übersiedlungsgut, soweit diese nicht mehr als vier Jahre dauert, ganz oder zum Teil bewilligen. Einlagerungskosten, die den Wert des eingelagerten Übersiedlungsgutes übersteigen, dürfen nicht ersetzt werden.
+(2) In Ausnahmefällen kann der Bundesminister für Finanzen den Ersatz der Kosten einer Einlagerung von Übersiedlungsgut, soweit diese nicht mehr als vier Jahre dauert, ganz oder zum Teil bewilligen. Einlagerungskosten, die den Wert des eingelagerten Übersiedlungsgutes übersteigen, dürfen nicht ersetzt werden.
 
 ## § 34
 <!-- {"label":"§ 34","id":"NOR12108009","since":"1994-04-01","amended_by":"BGBl. Nr. 665/1994"} -->
@@ -917,18 +917,17 @@ Seehöhe Zuschlag
 § 66. Das Schiffspersonal des Wasserbaudienstes erhält für die Zeitdauer seiner Einschiffung auf schwimmenden Fahrzeugen und Geräten, falls diese außerhalb des Bauleitungsbereiches des Beamten eingesetzt sind, an Stelle der Reisezulage eine monatliche Bauschvergütung in Höhe des 30fachen der nach dem 31. Tage zustehenden Tagesgebühr gemäß § 22 Abs. 2.
 
 ## § 67
-<!-- {"label":"§ 67","id":"NOR12093317","since":"1956-02-01","amended_by":"BGBl. Nr. 54/1956"} -->
+<!-- {"label":"§ 67","id":"NOR12114046","since":"1997-02-15","amended_by":"BGBl. I Nr. 61/1997"} -->
 
-Straßenbaudienst
+**Straßenbaudienst**
 §67. (1) Für die den Beamten des Straßenwärterdienstes obliegenden Dienstverrichtungen gilt die ständig zugewiesene Dienststrecke als Dienststelle.
-(2) Inwieweit für die Beamten des Straßenbauhilfsdienstes bei Dienstverrichtungen im Bereich ihrer Straßenmeisterei (Straßenaufsicht) Gebühren anfallen, bestimmt das zuständige Bundesministerium im Einvernehmen mit dem Bundeskanzleramt und dem Bundesministerium für Finanzen.
+(2) Inwieweit für die Beamten des Straßenbauhilfsdienstes bei Dienstverrichtungen im Bereich ihrer Straßenmeisterei (Straßenaufsicht) Gebühren anfallen, bestimmt der zuständige Bundesminister im Einvernehmen mit dem Bundesminister für Finanzen.
 
 ## § 68
-<!-- {"label":"§ 68","id":"NOR12111942","since":"1996-05-01","amended_by":"BGBl. Nr. 375/1996"} -->
+<!-- {"label":"§ 68","id":"NOR12114047","since":"1997-02-15","amended_by":"BGBl. I Nr. 61/1997"} -->
 
 **PTA-Bereich und Fernmeldehoheitsverwaltung**
-§68. (1) Inwieweit für Dienstverrichtungen von Beamten, die der Post und Telekom Austria Aktiengesellschaft (PTA) oder einem Unternehmen, an dem die PTA zumindest mehrheitlich beteiligt ist, zur Dienstleistung zugewiesen sind (der die PTA und die übrigen angeführten Unternehmen umfassende Bereich wird in diesem Bundesgesetz als „PTA-Bereich“ bezeichnet), und von Beamten der Fernmeldehoheitsverwaltung an Stelle der in den Abschnitten I bis V des I. Hauptstückes geregelten Gebühren besondere Vergütungen gewährt werden, bestimmt das zuständige Bundesministerium im Einvernehmen mit dem Bundeskanzleramt und dem Bundesministerium für Finanzen.
-(1a) Soweit mit der Anwendung des Abs.1 auf Beamte des PTA-Bereiches keine Belastungen des Bundeshaushaltes verbunden sind, entfällt das Einvernehmen mit dem Bundeskanzler.
+§68. (1) Inwieweit für Dienstverrichtungen von Beamten, die der Post und Telekom Austria Aktiengesellschaft (PTA) oder einem Unternehmen, an dem die PTA zumindest mehrheitlich beteiligt ist, zur Dienstleistung zugewiesen sind (der die PTA und die übrigen angeführten Unternehmen umfassende Bereich wird in diesem Bundesgesetz als „PTA-Bereich“ bezeichnet), und von Beamten der Fernmeldehoheitsverwaltung an Stelle der in den Abschnitten I bis V des I. Hauptstückes geregelten Gebühren besondere Vergütungen gewährt werden, bestimmt der zuständige Bundesminister im Einvernehmen mit dem Bundesminister für Finanzen.
 (2) Für die Anwendung der Bestimmungen des §2 Abs.4 letzter Satz tritt bei der Aufnahme eines Sprengelbediensteten in das öffentlich-rechtliche Dienstverhältnis an die Stelle des Dienstortes der Verwendungsort.
 
 ## § 69
