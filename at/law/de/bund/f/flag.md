@@ -258,11 +258,30 @@ so zu behandeln, als ob das Öffentlichkeitsrecht bereits verliehen wäre.
 (4) Als Schulen im Sinne des Abs. 1 gelten auch Schulen, die gemäß § 12 des Schulpflichtgesetzes als zur Erfüllung der Schulpflicht geeignet anerkannt wurden, sowie Privatschulen, denen die Führung einer gesetzlich geregelten Schulartbezeichnung bewilligt wurde (§ 11 des Privatschulgesetzes).
 (5) Als ordentliche Schüler im Sinne dieses Abschnittes gelten auch Schüler, die wegen mangelnder Kenntnis der Unterrichtssprache oder wegen der Zulassung zur Ablegung einer Einstufungsprüfung (§ 3 Abs. 6 des Schulunterrichtsgesetzes) oder wegen der Zulassung zur Ablegung einer Aufnahmsprüfung (§ 29 Abs. 5 des Schulunterrichtsgesetzes) als außerordentliche Schüler geführt werden.
 
+## § 31a
+<!-- {"label":"§ 31a","id":"NOR12095409","since":"1989-09-01","amended_by":"BGBl. Nr. 652/1989"} -->
+
+§ 31a. (1) Als für den Unterricht notwendige Schulbücher gelten Schulbücher einfachster Ausstattung, die zum Gebrauch als Lehrbuch für die jeweilige Schulart und Schulstufe schulbehördlich zugelassen sind und von der Schule als zur Durchführung des Unterrichtes erforderlich bestimmt wurden, sowie die lehrplanmäßig erforderlichen Religionslehrbücher gleicher Ausstattung. Bestehen für einen berufsbildenden Unterricht keine schulbehördlich zugelassenen Schulbücher, gelten auch entsprechende Fachbücher als für den Unterricht notwendige Schulbücher, sofern die Notwendigkeit von der für die Schule zuständigen Schulbehörde erster Instanz bestätigt wird.
+(2) Die einfachste Ausstattung eines Schulbuches ist gegeben, wenn sie bei sorgfältiger Behandlung des Schulbuches die Gebrauchsfähigkeit während der vorgesehenen Benützungsdauer gewährleistet; sie hat den pädagogischen Erfordernissen Rechnung zu tragen.
+(3) Ein Schulbuch, das für mehrere Schulstufen bestimmt ist, ist dem Schüler nur einmal zur Verfügung zu stellen.
+(4) Der Schüler hat keinen Anspruch auf den Ersatz eines verlorenen oder unbrauchbar gewordenen Schulbuches.
+(5) Die Bestimmungen über die Schulbücher sind auch auf therapeutische Unterrichtsmittel für Behinderte anzuwenden, wenn diese Unterrichtsmittel schulbehördlich zugelassen und für den Unterricht erforderlich sind.
+
 ## § 31b
 <!-- {"label":"§ 31b","id":"NOR12095410","since":"1984-01-01","amended_by":"BGBl. Nr. 617/1983"} -->
 
 § 31b. (1) Den im § 31 Abs. 1 genannten Schülern können an Stelle von Schulbüchern Gutscheine zur Anschaffung der Schulbücher (§ 31a) zur Verfügung gestellt werden. Die Gutscheine haben auf ein bestimmtes Schulbuch und dessen Kaufpreis zu lauten; sie erlangen erst durch die Eintragung des Namens des Schülers und der Angabe der Schulklasse, die der Schüler besucht, sowie durch die Unterschrift eines verantwortlichen Organes der Schule und den Aufdruck des Siegels der Schule Gültigkeit.
 (2) Der Bundesminister für Familie, Jugend und Konsumentenschutz ist ermächtigt, über die Auflage, Ausgabe, Annahme und Einlösung der Gutscheine mit einschlägigen Verlags- und Vertriebsunternehmen sowie mit Unternehmen, deren Zweck die Durchführung der vorgenannten Aufgaben ist, Verträge abzuschließen.
+
+## § 31c
+<!-- {"label":"§ 31c","id":"NOR12095411","since":"1989-09-01","amended_by":"BGBl. Nr. 652/1989"} -->
+
+§ 31c. (1) Zur Ausgabe der Schulbücher oder der Gutscheine (§ 31b Abs. 1) an die Schüler (§ 31 Abs. 1) sind die Schulerhalter der im § 31 genannten Schulen verpflichtet.
+(2) Die Schulbücher oder Gutscheine sind den Schulerhaltern über Anforderung zur Verfügung zu stellen. Die Anforderung hat bei der für die jeweilige Schule örtlich zuständigen Finanzlandesdirektion zu erfolgen. Insoweit Verträge gemäß § 31b Abs. 2 bestehen, kann der Bundesminister für Familie, Jugend und Konsumentenschutz die Schulerhalter durch Verordnung ermächtigen, die erforderlichen Gutscheine direkt bei den Unternehmen, mit denen solche Verträge bestehen, anzufordern. Die Unternehmen sind in der Verordnung anzuführen.
+(3) Den Anforderungen der Schulerhalter gemäß Abs. 2 ist eine Bestätigung der zuständigen Schulbehörde erster Instanz beizufügen, aus der hervorgeht, daß es sich bei den Schulen, für welche die Schulbücher oder Gutscheine bestimmt sind, um Schulen im Sinne des § 31 handelt. Die Schulbehörden erster Instanz sind zur Ausstellung solcher Bestätigungen verpflichtet.
+(4) Insoweit die Schulerhalter den Bedarf der Schüler an Schulbüchern nicht durch Gutscheine decken können, sind die Schulerhalter von der örtlich zuständigen Finanzlandesdirektion (Absatz 2) zur Anschaffung der Schulbücher zu ermächtigen. Die von den Schulerhaltern auf Grund einer solchen Ermächtigung angeschafften Schulbücher sind durch die Finanzlandesdirektion zu bezahlen.
+(5) Die Schulen (§ 31) haben Aufzeichnungen zu führen, aus denen die Empfänger der Schulbücher oder der Gutscheine hervorgehen. Sie sind dem Bundesministerium für Familie, Jugend und Konsumentenschutz und den Finanzlandesdirektionen gegenüber zur Auskunftserteilung verpflichtet und haben diesen in die Aufzeichnungen Einsicht zu geben.
+(6) Über strittige Ansprüche eines Schülers auf ein Schulbuch oder auf einen Gutschein sowie über die Verpflichtung eines Schulerhalters zur Ausgabe eines Schulbuches oder Gutscheines entscheidet die für die Schule, die der Schüler besucht, örtlich zuständige Finanzlandesdirektion nach Anhörung der Schulbehörde erster Instanz. Gegen die Entscheidung der Finanzlandesdirektion ist ein Rechtsmittel nicht zulässig. Die Bestimmungen der Bundesabgabenordnung, BGBl. Nr. 194/1961, sind sinngemäß anzuwenden.
 
 ## § 31d
 <!-- {"label":"§ 31d","id":"NOR12095412","since":"1984-01-01","amended_by":"BGBl. Nr. 617/1983"} -->
