@@ -63,7 +63,7 @@ language_status: "official"
 § 4. Überbetriebliche Pensionskassen sind berechtigt, Pensionskassengeschäfte für Anwartschafts- und Leistungsberechtigte mehrerer Arbeitgeber durchzuführen.
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR40010116","since":"2000-01-01","amended_by":"BGBl. I Nr. 73/2000"} -->
+<!-- {"label":"§ 5","id":"NOR40014391","since":"2001-01-01","amended_by":"BGBl. I Nr. 142/2000"} -->
 
 **Begriffsbestimmungen**
 § 5. Im Sinne dieses Bundesgesetzes sind:
@@ -77,6 +77,7 @@ in Folge von Beiträgen des Arbeitgebers und allenfalls auch eigener Beiträge e
   - b) als Arbeitgeber den Arbeitnehmern seines Betriebes eine Beteiligung am Pensionskassensystem ermöglicht haben und für sich selbst Pensionskassenbeiträge leisten oder geleistet haben oder
   - c) als Mitglieder von Vertretungsorganen juristischer Personen des Privatrechts aus dieser Tätigkeit andere Einkünfte als solche aus nicht selbstständiger Tätigkeit gemäß § 25 EStG 1988 beziehen, wenn der Arbeitgeber Träger einer betrieblichen Pensionskasse ist oder zugunsten seiner Arbeitnehmer einer überbetrieblichen Pensionskasse beigetreten ist;
   - d) auf Grund des BBG oder gleichartiger landesgesetzlicher Vorschriften einen Anspruch auf eine zukünftige Leistung entsprechend dem PKVG oder gleichartigen landesgesetzlichen Vorschriften haben;
+  - e) auf Grund eines bestehenden Arbeitsverhältnisses oder als Mitglieder von Vertretungsorganen juristischer Personen des Privatrechts aus dieser Tätigkeit Einkünfte aus nicht selbstständiger Arbeit gemäß § 25 EStG 1988 beziehen, sofern im Zuge der Beendigung des Arbeits- oder Dienstverhältnisses eine direkte Leistungszusage gemäß § 48 auf eine Pensionskasse übertragen wird;
 - 2. Leistungsberechtigte: diejenigen natürlichen Personen, denen die Pensionskasse entsprechend dem Pensionskassenvertrag bereits folgende Pensionen zu erbringen hat:
   - a) Eigenpensionen (insbesonders Alters- und Invaliditätspension) oder
   - b) Hinterbliebenenpensionen (Witwer-, Witwen- und Waisenpension) nach dem Ableben eines Anwartschaftsberechtigten oder Berechtigten aus einer Eigenpension;
@@ -250,7 +251,7 @@ Die Trennung oder Zusammenlegung von Veranlagungs- und Risikogemeinschaften ist 
 (4) Entspricht ein Pensionskassenvertrag nicht den Vorschriften dieses Bundesgesetzes oder den Vorschriften des § 3 des Betriebspensionsgesetzes, so hat der Bundesminister für Finanzen die Pensionskasse mit der Verbesserung des Vertrages zu beauftragen; kommt die Pensionskasse diesem Auftrag binnen längstens sechs Monaten nicht nach, so ist der Pensionskassenvertrag nichtig.
 
 ## § 15a
-<!-- {"label":"§ 15a","id":"NOR12088338","since":"1997-01-01","amended_by":"BGBl. Nr. 755/1996"} -->
+<!-- {"label":"§ 15a","id":"NOR40014392","since":"2001-01-01","amended_by":"BGBl. I Nr. 142/2000"} -->
 
 § 15a. (1) Personen gemäß § 5 Z 1 lit. b oder c dürfen nur einbezogen werden, wenn bei der Gestaltung der Pensionskassenzusage dem § 18 Abs. 2 BPG Rechnung getragen wurde und das Beitrags- und Leistungsrecht in seiner Gesamtheit dem der Personen gemäß § 5 Z 1 lit. a entspricht, wobei jedenfalls
 - 1. sämtliche im PKG und BPG normierten Fristen für alle Anwartschaftsberechtigten gleich anzuwenden sind und
@@ -266,6 +267,7 @@ Die Trennung oder Zusammenlegung von Veranlagungs- und Risikogemeinschaften ist 
   - c) § 5 BPG hinsichtlich der Unverfallbarkeit der Beitragsleistung;
 das Ausscheiden aus der Funktion im Sinne des § 5 Z 1 lit. b oder c ist einer Beendigung des Dienstverhältnisses gleichzusetzen;
   - d) § 6 BPG hinsichtlich des Einstellens, Aussetzens oder Einschränkens der Beitragsleistung.
+(3) Sofern Personen gemäß § 5 Z 1 lit. e einbezogen werden, hat der Pensionskassenvertrag auf Basis einer zwischen diesen Personen und dem Arbeitgeber abzuschließenden Einzelvereinbarung insbesondere die Höhe des Deckungserfordernisses gemäß § 48, das Leistungsrecht sowie die Anwendbarkeit des § 5 BPG hinsichtlich der Unverfallbarkeit der Beitragsleistung zu enthalten.
 
 ## § 15b
 <!-- {"label":"§ 15b","id":"NOR12089066","since":"1997-08-01","amended_by":"BGBl. I Nr. 64/1997"} -->
