@@ -191,30 +191,30 @@ Besondere Bestimmungen
 (5) Bei Streitigkeiten über die Aufhebung eines Schiedsspruches (§§ 595 ff. ZPO, Artikel XXIII und XXV EGZPO) ist, mit der aus § 18 Abs. 2 Z 3 sich ergebenden Einschränkung, der Wert des Gegenstandes des im Schiedsspruch entschiedenen Streites maßgebend.
 
 ## Art. 1 § 16
-<!-- {"label":"Art. 1 § 16","id":"NOR12039228","since":"1998-01-01","amended_by":"BGBl. I Nr. 130/1997"} -->
+<!-- {"label":"Art. 1 § 16","id":"NOR40018679","since":"2001-07-01","amended_by":"BGBl. II Nr. 213/2001"} -->
 
 Bewertung einzelner Streitigkeiten
 § 16. (1) Die Bemessungsgrundlage beträgt:
-- 1. 7 950 S bei
+- 1. 8 760 S bei
   - a) Streitigkeiten über die Dienstbarkeit der Wohnung und über das Ausgedinge sowie arbeitsrechtliche Streitigkeiten, soweit in diesen Fällen nicht ein Geldbetrag verlangt wird;
   - b) gerichtlichen Kündigungen von Bestandverträgen und Aufträgen zur Übergabe oder Übernahme von Bestandgegenständen;
   - c) Bestandstreitigkeiten, soweit nicht ein Geldbetrag verlangt wird, sowie Streitigkeiten über Räumungs- und Besitzstörungsklagen;
   - d) Streitigkeiten über die Feststellung der Rechtsunwirksamkeit eines Anerkenntnisses der Vaterschaft auf Grund einer Klage (§ 164a ABGB);
   - e) Streitigkeiten über die Feststellung der Vaterschaft zu einem unehelichen Kinde (§ 164c ABGB);
   - f) Streitigkeiten über Oppositions- (§ 35 EO), Impugnations- (§ 36 EO) und Exszindierungsklagen (§ 37 EO);
-- 2. 26 510 S bei Streitigkeiten, die bloß die Rangordnung von Forderungen im Exekutionsverfahren und im Konkurs betreffen.
+- 2. 29 220 S bei Streitigkeiten, die bloß die Rangordnung von Forderungen im Exekutionsverfahren und im Konkurs betreffen.
 (2) Bei den im § 49 Abs. 2 Z 2a bis 2c JN angeführten Streitigkeiten aus dem Ehe- und Elternverhältnis bestimmt sich die Höhe der Pauschalgebühren
 - 1. bei zivilgerichtlichen Verfahren erster Instanz nach der Anmerkung 9 zu Tarifpost 1,
 - 2. bei zivilgerichtlichen Rechtsmittelverfahren zweiter Instanz nach der Anmerkung 6 zu Tarifpost 2,
 - 3. bei zivilgerichtlichen Rechtsmittelverfahren dritter Instanz nach der Anmerkung 6 zu Tarifpost 3.
 
 ## Art. 1 § 17
-<!-- {"label":"Art. 1 § 17","id":"NOR12037864","since":"1994-12-01","amended_by":"BGBl. Nr. 912/1994"} -->
+<!-- {"label":"Art. 1 § 17","id":"NOR40018680","since":"2001-07-01","amended_by":"BGBl. II Nr. 213/2001"} -->
 
 Bewertung des Streitgegenstandes mangels anderer Grundlagen
 § 17. Läßt sich die Bemessungsgrundlage nicht nach den Bestimmungen der §§ 14 bis 16 ermitteln, so ist folgender Wert zugrunde zu legen:
-- a) bei bezirksgerichtlichen und arbeitsrechtlichen Streitigkeiten ein Betrag von 13 250 S;
-- b) bei den zur Zuständigkeit der Gerichtshöfe gehörigen Streitigkeiten ein Betrag von 66 290 S.
+- a) bei bezirksgerichtlichen und arbeitsrechtlichen Streitigkeiten ein Betrag von 14 610 S;
+- b) bei den zur Zuständigkeit der Gerichtshöfe gehörigen Streitigkeiten ein Betrag von 73 060 S.
 
 ## Art. 1 § 18
 <!-- {"label":"Art. 1 § 18","id":"NOR12033554","since":"1985-01-01"} -->
@@ -229,12 +229,12 @@ Bewertung des Streitgegenstandes mangels anderer Grundlagen
 (3) Eine Änderung des Streitwertes für die Pauschalgebühren tritt nicht ein, wenn das Klagebegehren zurückgezogen oder eingeschränkt wird oder wenn ein Teil- oder Zwischenurteil gefällt wird.
 
 ## Art. 1 § 19
-<!-- {"label":"Art. 1 § 19","id":"NOR12037865","since":"1994-12-01","amended_by":"BGBl. Nr. 912/1994"} -->
+<!-- {"label":"Art. 1 § 19","id":"NOR40018681","since":"2001-07-01","amended_by":"BGBl. II Nr. 213/2001"} -->
 
 b) Im Exekutionsverfahren
 § 19. (1) Im Exekutionsverfahren ist Bemessungsgrundlage der Betrag des durchzusetzenden oder zu sichernden Anspruches.
 (2) Für die Bewertung des Anspruches gelten die §§ 14 bis 17 sinngemäß. Ist dem Exekutionsverfahren ein denselben Anspruch betreffender Zivilprozeß vorausgegangen, so bleibt der in diesem Prozeß maßgebende Wert des Streitgegenstandes auch im Exekutionsverfahren für die Bewertung des durchzusetzenden oder zu sichernden Anspruches maßgebend. Betrifft jedoch das Exekutionsverfahren nur einen Teil des ursprünglichen Streitgegenstandes, so kommt nur der Wert dieses Teiles in Betracht. Wird die Exekution nicht zur Hereinbringung eines Geldanspruches geführt, so hat in diesen Fällen der betreibende Gläubiger den Teilwert im Exekutionsantrag anzuführen; unterläßt er dies, ist der Bemessung der Pauschalgebühr für das Exekutionsverfahren der für den vorangegangenen Zivilprozeß maßgebende Wert des Streitgegenstandes zugrunde zu legen. Prozeßkosten oder Nebengebühren sind nur dann zu berücksichtigen, wenn sie allein den Gegenstand des durchzusetzenden oder zu sichernden Anspruches bilden.
-(3) Für Exekutionsanträge nach § 10a EO beträgt die Bemessungsgrundlage 7 950 S.
+(3) Für Exekutionsanträge nach § 10a EO beträgt die Bemessungsgrundlage 8 760 S.
 (4) Eine Änderung der Bemessungsgrundlage für die Pauschalgebühren tritt nicht ein, wenn das Exekutionsverfahren auf einen Teil des vollstreckbaren oder zu sichernden Anspruches eingeschränkt wird.
 
 ## Art. 1 § 19a
@@ -386,7 +386,7 @@ Neufestsetzung von Gebühren und Bemessungsgrundlagen
 (2) Die festen Gebührenbeträge in den Tarifposten 1, 2 und 3 für die Gebührenstufe über 5 Millionen Schilling sind bei der Neufestsetzung der Gebühren - zusätzlich zu den Änderungen nach Abs. 1 - jeweils auch um die Beträge zu erhöhen bzw. zu vermindern, um die die in der vorangehenden Gebührenstufe angeführten Beträge geändert werden.
 
 ## Art. 1 § 32
-<!-- {"label":"Art. 1 § 32","id":"NOR40017648","since":"2001-05-01","amended_by":"BGBl. I Nr. 41/2001"} -->
+<!-- {"label":"Art. 1 § 32","id":"NOR40018682","since":"2001-07-01","amended_by":"BGBl. II Nr. 213/2001"} -->
 
 F. EINBRINGUNG
 § 32. Für die Einbringung der Gerichts- und Justizverwaltungsgebühren gelten die Bestimmungen des Gerichtlichen Einbringungsgesetzes 1962.
@@ -400,21 +400,21 @@ post I I
 I zivilgerichtlichen Verfahren erster I
 I Instanz bei einem Wert des I
 I Streitgegenstandes I
-I bis 2 000 S I 220 S
-I über 2 000 S bis 5 000 S I 440 S
-I über 5 000 S bis 10 000 S I 590 S
-I über 10 000 S bis 30 000 S I 990 S
-I über 30 000 S bis 50 000 S I 1 590 S
-I über 50 000 S bis 100 000 S I 2 910 S
-I über 100 000 S bis 500 000 S I 6 890 S
-I über 500 000 S bis 1 000 000 S I 13 520 S
-I über 1 000 000 S bis 2 000 000 S I 27 040 S
-I über 2 000 000 S bis 3 000 000 S I 40 570 S
-I über 3 000 000 S bis 4 000 000 S I 54 090 S
-I über 4 000 000 S bis 5 000 000 S I 67 620 S
+I bis 2 000 S I 240 S
+I über 2 000 S bis 5 000 S I 480 S
+I über 5 000 S bis 10 000 S I 650 S
+I über 10 000 S bis 30 000 S I 1 090 S
+I über 30 000 S bis 50 000 S I 1 750 S
+I über 50 000 S bis 100 000 S I 3 210 S
+I über 100 000 S bis 500 000 S I 7 590 S
+I über 500 000 S bis 1 000 000 S I 14 900 S
+I über 1 000 000 S bis 2 000 000 S I 29 800 S
+I über 2 000 000 S bis 3 000 000 S I 44 710 S
+I über 3 000 000 S bis 4 000 000 S I 59 610 S
+I über 4 000 000 S bis 5 000 000 S I 74 520 S
 I über 5 000 000 S I 1,2% vom jeweiligen
 I I Streitwert zuzüglich
-I I 13 180 S
+I I 20 770 S
 I I
 Anmerkungen
 - 1. Der Pauschalgebühr nach Tarifpost 1 unterliegen alle mittels Klage einzuleitenden gerichtlichen Verfahren in bürgerlichen Rechtssachen, Verfahren über Nichtigkeitsbeschwerden gegen Erkenntnisse der Börsenschiedsgerichte, Bestandverfahren und Verfahren über Beweissicherungsanträge. Die Pauschalgebühr ist ohne Rücksicht darauf zu entrichten, ob das Verfahren bis zum Ende durchgeführt wird.
@@ -425,7 +425,7 @@ Anmerkungen
 - 6. Die Pauschalgebühr nach Tarifpost 1 ist nur einmal zu entrichten; dies gilt auch dann, wenn infolge Aufhebung der Entscheidung erster Instanz das Verfahren fortgesetzt wird.
 - 7. In einem Verfahren über eine Nichtigkeits- oder Wiederaufnahmsklage ist die Pauschalgebühr nach Tarifpost 1 nur einmal zu entrichten; für das infolge der Nichtigerklärung oder der Bewilligung der Wiederaufnahme durchgeführte weitere Verfahren ist keine zusätzliche Gebühr zu entrichten.
 - 8. Gebührenfrei sind arbeitsrechtliche Streitigkeiten (einschließlich Mahnklagen und gerichtliche Aufkündigungen) bei einem Wert des Streitgegenstandes bis 20 000 S.
-- 9. Für Verfahren erster Instanz, die sich auf die im § 49 Abs. 2 Z 2a bis 2c JN angeführten Streitigkeiten beziehen, betragen die Pauschalgebühren 2 400 S. Die Anmerkungen 1 bis 7 gelten auch für diese Verfahren.
+- 9. Für Verfahren erster Instanz, die sich auf die im § 49 Abs. 2 Z 2a bis 2c JN angeführten Streitigkeiten beziehen, betragen die Pauschalgebühren 2 640 S. Die Anmerkungen 1 bis 7 gelten auch für diese Verfahren.
 ---------------------------------------------------------------------
 Tarif- I Gegenstand I Höhe der Gebühren
 post I I
@@ -434,22 +434,22 @@ post I I
 I Rechtsmittelverfahren zweiter I
 I Instanz bei einem I
 I Berufungsinteresse I
-I bis 2 000 S I 180 S
-I über 2 000 S bis 5 000 S I 380 S
-I über 5 000 S bis 10 000 S I 660 S
-I über 10 000 S bis 30 000 S I 1 320 S
-I über 30 000 S bis 50 000 S I 2 650 S
-I über 50 000 S bis 100 000 S I 5 300 S
-I über 100 000 S bis 500 000 S I 10 600 S
-I über 500 000 S bis 1 000 000 S I 19 880 S
-I über 1 000 000 S bis 2 000 000 S I 39 770 S
-I über 2 000 000 S bis 3 000 000 S I 59 660 S
-I über 3 000 000 S bis 4 000 000 S I 79 550 S
-I über 4 000 000 S bis 5 000 000 S I 99 440 S
+I bis 2 000 S I 200 S
+I über 2 000 S bis 5 000 S I 420 S
+I über 5 000 S bis 10 000 S I 730 S
+I über 10 000 S bis 30 000 S I 1 460 S
+I über 30 000 S bis 50 000 S I 2 920 S
+I über 50 000 S bis 100 000 S I 5 840 S
+I über 100 000 S bis 500 000 S I 11 680 S
+I über 500 000 S bis 1 000 000 S I 21 910 S
+I über 1 000 000 S bis 2 000 000 S I 43 830 S
+I über 2 000 000 S bis 3 000 000 S I 65 750 S
+I über 3 000 000 S bis 4 000 000 S I 87 670 S
+I über 4 000 000 S bis 5 000 000 S I 109 590 S
 I über 5 000 000 S I 1,8% vom
 I I Berufungsinteresse
 I I zuzüglich
-I I 19 380 S
+I I 30 540 S
 I I
 Anmerkungen
 - 1. Der Pauschalgebühr nach Tarifpost 2 unterliegen folgende Rechtsmittelverfahren: Berufungsverfahren, Verfahren über Rekurse gegen Endbeschlüsse in Besitzstörungsverfahren (§ 459 ZPO) und gegen Beschlüsse, mit denen über Nichtigkeitsbeschwerden gegen Erkenntnisse der Börsenschiedsgerichte (Artikel XXIII EGZPO) entschieden wird.
@@ -457,7 +457,7 @@ Anmerkungen
 - 3. Die Pflicht zur Entrichtung der Pauschalgebühr nach Tarifpost 2 wird dadurch nicht berührt, daß eine im Verfahren zweiter Instanz ergangene Entscheidung aufgehoben oder abgeändert wird. Die Gebührenpflicht erlischt auch dann nicht, wenn über das Rechtsmittel nicht entschieden wird.
 - 4. Die Pauschalgebühr nach Tarifpost 2 ist von jedem Rechtsmittelwerber nur einmal zu entrichten; dies gilt auch dann, wenn infolge Aufhebung der Entscheidung zweiter Instanz das Verfahren fortgesetzt oder die zweite Instanz im Zuge des Rechtsstreites mehrmals angerufen wird.
 - 5. Gebührenfrei sind arbeitsrechtliche Rechtsmittelverfahren zweiter Instanz bei einem Berufungsinteresse bis 20 000 S.
-- 6. Für Verfahren zweiter Instanz, die sich auf die im § 49 Abs. 2 Z 2a bis 2c JN angeführten Streitigkeiten beziehen, betragen die Pauschalgebühren 3 170 S. Die Anmerkungen 1 bis 4 gelten auch für diese Verfahren.
+- 6. Für Verfahren zweiter Instanz, die sich auf die im § 49 Abs. 2 Z 2a bis 2c JN angeführten Streitigkeiten beziehen, betragen die Pauschalgebühren 3 490 S. Die Anmerkungen 1 bis 4 gelten auch für diese Verfahren.
 ---------------------------------------------------------------------
 Tarif- I Gegenstand I Höhe der Gebühren
 post I I
@@ -466,19 +466,19 @@ post I I
 I Rechtsmittelverfahren dritter I
 I Instanz bei einem I
 I Revisionsinteresse I
-I bis 30 000 S I 1 980 S
-I über 30 000 S bis 50 000 S I 3 310 S
-I über 50 000 S bis 100 000 S I 6 620 S
-I über 100 000 S bis 500 000 S I 13 250 S
-I über 500 000 S bis 1 000 000 S I 26 510 S
-I über 1 000 000 S bis 2 000 000 S I 53 030 S
-I über 2 000 000 S bis 3 000 000 S I 79 550 S
-I über 3 000 000 S bis 4 000 000 S I 106 070 S
-I über 4 000 000 S bis 5 000 000 S I 132 590 S
+I bis 30 000 S I 2 190 S
+I über 30 000 S bis 50 000 S I 3 650 S
+I über 50 000 S bis 100 000 S I 7 300 S
+I über 100 000 S bis 500 000 S I 14 610 S
+I über 500 000 S bis 1 000 000 S I 29 220 S
+I über 1 000 000 S bis 2 000 000 S I 58 440 S
+I über 2 000 000 S bis 3 000 000 S I 87 670 S
+I über 3 000 000 S bis 4 000 000 S I 116 890 S
+I über 4 000 000 S bis 5 000 000 S I 146 120 S
 I über 5 000 000 S I 2,4% vom jeweiligen
 I I Revisionsinteresse
 I I zuzüglich
-I I 25 840 S
+I I 40 730 S
 I I
 Anmerkungen
 - 1. Der Pauschalgebühr nach Tarifpost 3 unterliegen Revisionsverfahren und Verfahren über Rekurse nach § 519 Abs. 1 Z 2
@@ -487,7 +487,7 @@ ZPO.
 - 3. Neben den Pauschalgebühren nach Tarifpost 3 sind in Verfahren dritter Instanz keine weiteren Gerichtsgebühren zu entrichten.
 - 4. Die Pauschalgebühr nach Tarifpost 3 ist von jedem Rechtsmittelwerber nur einmal zu entrichten; dies gilt auch dann, wenn die dritte Instanz im Zuge des Rechtsstreites mehrmals angerufen wird.
 - 5. Gebührenfrei sind arbeitsrechtliche Rechtsmittelverfahren dritter Instanz bei einem Revisionsinteresse bis 20 000 S.
-- 6. Für Verfahren dritter Instanz, die sich auf die im § 49 Abs. 2 Z 2a bis 2c JN angeführten Streitigkeiten beziehen, betragen die Pauschalgebühren 4 750 S. Die Anmerkungen 1 bis 4 gelten auch für diese Verfahren.
+- 6. Für Verfahren dritter Instanz, die sich auf die im § 49 Abs. 2 Z 2a bis 2c JN angeführten Streitigkeiten beziehen, betragen die Pauschalgebühren 5 230 S. Die Anmerkungen 1 bis 4 gelten auch für diese Verfahren.
 II. Exekutionsverfahren
 ---------------------------------------------------------------------
 Tarif- I Gegenstand I Höhe der Gebühren
@@ -539,8 +539,8 @@ post I I
 -------I-------------------------------------I-----------------------
 5 I Eingabengebühren: I
 I a) Anträge eines Gläubigers auf I
-I Eröffnung des Konkurses; I 420 S
-I b) Forderungsanmeldungen I 220 S
+I Eröffnung des Konkurses; I 460 S
+I b) Forderungsanmeldungen I 240 S
 I I
 Anmerkungen
 - 1. Protokolle, wenn sie die Stelle einer Eingabe vertreten, unterliegen der Eingabengebühr nach Tarifpost 5. 2. Neben den Eingabengebühren nach Tarifpost 5 sind mit Ausnahme der in Tarifpost 6 angeführten Gebühren keine weiteren Gerichtsgebühren zu entrichten; dies gilt auch dann, wenn ein Rechtsmittel erhoben wird.
@@ -556,27 +556,27 @@ I (§ 139 KO) oder durch Zwangs- I
 I ausgleich (§ 157 KO), I 15 vH der Belohnung
 I I des Masseverwalters,
 I I mindestens jedoch
-I I 4 140 S
+I I 4 560 S
 I 2. im Falle der Beendigung des I
 I Konkurses mit Einverständnis I
 I der Gläubiger (§ 167 KO); I
 I I 15 vH der Belohnung
 I I des Masseverwalters,
 I I mindestens jedoch
-I I 4 140 S
+I I 4 560 S
 I b) für das Ausgleichsverfahren im I
 I Falle der gerichtlichen Bestäti- I
 I gung des Ausgleiches (§ 49 AO) I 15 vH der Belohnung
 I I des
 I I Ausgleichsverwalters,
 I I mindestens jedoch
-I I 4 140 S
+I I 4 560 S
 I I
 I c) für ein Reorganisationsverfahren I 7,5 vH der Entlohnung
 I im Falle seiner Aufhebung I des
 I oder Einstellung (§§ 12 und 13 I Reorganisations-
 I URG); I prüfers, mindestens
-I I jedoch 4 140 S
+I I jedoch 4 560 S
 Anmerkungen
 - 1. Die Aufhebung des Konkurses ist davon abhängig, daß die Pauschalgebühr bezahlt wird.
 - 2. Die Pauschalgebühr für das Konkursverfahren ist wie eine Masseforderung (§ 46 KO) zu behandeln. Die Pauschalgebühr für das Ausgleichsverfahren gehört zu den bevorrechteten Forderungen (§ 23 AO).
@@ -593,7 +593,7 @@ I Entscheidungen I
 I a) über den Anspruch auf Unterhalt I
 I vom Wert des Zuerkannten, I 1/2 vH
 I b) über ein Begehren auf I
-I Herabsetzung des I 130 S
+I Herabsetzung des I 140 S
 I Unterhaltsbetrages I
 I I
 Anmerkungen
@@ -613,7 +613,7 @@ I Pauschalgebühren für I
 I Verlassenschaftsabhandlungen I 3 vT des reinen
 I I Nachlaßvermögens,
 I I mindestens jedoch
-I I 530 S
+I I 580 S
 I I
 Anmerkungen
 - 1. Der Wert des Nachlaßvermögens ergibt sich aus § 24. 2. Für die Ermittlung der Pauschalgebühr ist der Wert nachträglich hervorgekommenen Nachlaßvermögens zum Wert des früher abgehandelten Vermögens hinzuzurechnen.
@@ -626,7 +626,7 @@ Tarif- I Gegenstand I Maßstab für die I Höhe der
 post I I Gebührenbemessung I Gebühren
 -------I------------------------------I-------------------I----------
 9 I C. Grundbuchsachen I I
-I a) Eingaben I I 500 S
+I a) Eingaben I I 550 S
 I (Protokollaranträge) um I I
 I Eintragung in das I I
 I Grundbuch (Landtafel, I I
@@ -639,7 +639,7 @@ I 1. Eintragungen I vom Wert des I 1 vH
 I (Einverleibungen) zum I Rechtes I
 I Erwerb des Eigentums I I
 I und des Baurechtes,
-I 2. Vormerkungen zum I I 700 S
+I 2. Vormerkungen zum I I 770 S
 I Erwerb des Eigentums I I
 I und des Baurechtes, I I
 I 3. Anmerkungen der I vom Wert des I 1 vH
@@ -662,14 +662,14 @@ I angemerkten I I
 I Rangordnung der I I
 I beabsichtigten I I
 I Verpfändung; I I
-I c) Grundbuchsauszüge I für jede I 50 S
+I c) Grundbuchsauszüge I für jede I 60 S
 I (Abschriften), die einer I angefangene Seite I
 I Partei auf ihr Verlangen I I
 I oder im I I
 I Verlassenschaftsverfahren I I
 I in ihrem Interesse I I
 I erteilt werden; I I
-I d) Grundbuchsauszüge I für je zwölf I 110 S
+I d) Grundbuchsauszüge I für je zwölf I 120 S
 I (Abschriften) über eine I angefangene I
 I Einlage und Abschriften I Seiten im Format I
 I aus den I A 4 I
@@ -722,97 +722,97 @@ Schiffsregistersachen
 I. Firmenbuch
 a) Eingabengebühren für Eingaben
 folgender Rechtsträger:
-1. bei Einzelkaufleuten 250 S
+1. bei Einzelkaufleuten 270 S
 2. bei offenen
-Handelsgesellschaften 400 S
-3. bei Kommanditgesellschaften 400 S
-4. bei offenen Erwerbsgesellschaften 400 S
-5. bei Kommandit-Erwerbsgesellschaften 400 S
-6. bei Aktiengesellschaften 1 500 S
+Handelsgesellschaften 440 S
+3. bei Kommanditgesellschaften 440 S
+4. bei offenen Erwerbsgesellschaften 440 S
+5. bei Kommandit-Erwerbsgesellschaften 440 S
+6. bei Aktiengesellschaften 1 650 S
 7. bei Gesellschaften mit beschränkter
-Haftung 400 S
+Haftung 440 S
 8. bei Erwerbs- und
-Wirtschaftsgenossenschaften 300 S
+Wirtschaftsgenossenschaften 330 S
 9. bei Versicherungsvereinen auf
-Gegenseitigkeit 600 S
-10. bei Sparkassen 1 000 S
-11. bei Privatstiftungen 2 000 S
+Gegenseitigkeit 660 S
+10. bei Sparkassen 1 100 S
+11. bei Privatstiftungen 2 200 S
 12. bei Europäischen wirtschaftlichen
-Interessenvereinigungen (EWIV) 2 000 S
+Interessenvereinigungen (EWIV) 2 200 S
 13. bei sonstigen Rechtsträgern gemäß
-§ 2 Z 13 FBG 800 S
+§ 2 Z 13 FBG 880 S
 b) Eintragungsgebühren für Neueintragungen
 und Änderungen betreffend:
-1. Firma 100 S
+1. Firma 110 S
 2. Sitz; bei Zweigniederlassungen Ort
-der Niederlassung 100 S
-3. Geschäftsanschrift 100 S
+der Niederlassung 110 S
+3. Geschäftsanschrift 110 S
 4. Kapital (auch Kapitalerhöhung und
--herabsetzung) 1 500 S
+-herabsetzung) 1 650 S
 5. Einreichung des Jahresabschlusses,
 Konzernabschlusses, Durchführung der
-Revision 100 S
-6. Einbringung 900 S
-7. Vermögensübertragung 900 S
+Revision 110 S
+6. Einbringung 990 S
+7. Vermögensübertragung 990 S
 8. Übernahme oder Übertragung von
-Betrieben/Teilbetrieben 900 S
+Betrieben/Teilbetrieben 990 S
 9. Umwandlung einer Kapitalgesellschaft
-gemäß UmwG 3 500 S
+gemäß UmwG 3 850 S
 10. Umwandlung einer Kapitalgesellschaft
-gemäß AktG 1965 2 000 S
-11. Spaltung 3 200 S
+gemäß AktG 1965 2 200 S
+11. Spaltung 3 520 S
 12. Realteilung einer
-Personengesellschaft 1 800 S
-13. Verschmelzung 3 200 S
+Personengesellschaft 1 980 S
+13. Verschmelzung 3 520 S
 14. Gesellschaftsvertrag (Erklärung
 über die Errichtung einer
 Gesellschaft mit beschränkter
 Haftung), Genossenschaftsvertrag und
 Gründungsvertrag einer Europäischen
 wirtschaftlichen
-Interessenvereinigung (EWIV) 1 000 S
+Interessenvereinigung (EWIV) 1 100 S
 15. Satzung, Stiftungs(zusatz)urkunde,
-Verlegungsplan 1 500 S
+Verlegungsplan 1 650 S
 16. Änderung der zu Z 14 und 15
-genannten Urkunden 500 S
+genannten Urkunden 550 S
 c) Eintragungsgebühren für Neueintragungen,
 Änderungen oder Löschungen folgender
 vertretungsberechtigter Personen und
 Funktionen:
-1. Inhaber, Pächter 300 S
-2. persönlich haftender Gesellschafter 400 S
-3. Geschäftsführer 300 S
+1. Inhaber, Pächter 330 S
+2. persönlich haftender Gesellschafter 440 S
+3. Geschäftsführer 330 S
 4. Vorstand, ständiger Vertreter,
-Hauptbevollmächtigter 600 S
-5. vertretungsbefugtes Organ 600 S
-6. Prokurist 250 S
-7. Geschäftsleiter 100 S
+Hauptbevollmächtigter 660 S
+5. vertretungsbefugtes Organ 660 S
+6. Prokurist 270 S
+7. Geschäftsleiter 110 S
 8. Gesellschafter bei Gesellschaft mit
-beschränkter Haftung 200 S
+beschränkter Haftung 220 S
 9. Kommanditist, Mitglied bei
 Europäischer wirtschaftlicher
-Interessenvereinigung (EWIV) 300 S
-10. Aufsichtsratsmitglied 500 S
-11. Abwickler (Liquidator) 600 S
+Interessenvereinigung (EWIV) 330 S
+10. Aufsichtsratsmitglied 550 S
+11. Abwickler (Liquidator) 660 S
 12. Zugehörigkeit einer Genossenschaft zu
 einem Revisionsverband oder zu einer
 sonstigen Revisionseinrichtung oder
 Befreiung einer Genossenschaft von
-der Verbandspflicht; 200 S
+der Verbandspflicht; 220 S
 13. Sachwalter nach ABGB, gesetzlicher
 Vertreter, Vertreter des ruhenden
-Nachlasses. 100 S
+Nachlasses. 110 S
 II. Schiffsregister 1,1 vH vom
 a) Pauschalgebühren für Eintragungen zum Wert des
 Erwerb einer Schiffshypothek Rechtes
 b) Pauschalgebühren für sonstige
-Eintragungen 590 S
+Eintragungen 650 S
 III. Firmenbuch- und
 Schiffsregisterauszüge, die einer Partei
 auf ihr Verlangen erteilt werden
 a) Firmenbuchauszüge für je 12
 angefangene
-Seiten 110 S
+Seiten 120 S
 b) Schiffsregisterauszüge (Ergänzungen, für jede
 Abschriften) angefangene
 Seite 50 S
@@ -829,7 +829,7 @@ des Verfahrens nicht berührt; dies gilt auch dann, wenn die Eingabe zu keiner E
 gebührenfrei.
 Zu Z I lit. b und c:
 - 6. Fallen Einschaltungskosten für Veröffentlichungen im Inland an,
-so ist hiefür eine zusätzliche Gebühr in Höhe von 3 000 S zu entrichten; ist Gegenstand der Veröffentlichung nur die Änderung der Geschäftsanschrift oder nur die Einreichung des Jahresabschlusses, so ermäßigt sich diese Gebühr auf die Hälfte. Einreichungen gemäß §§ 277 bis 281 HGB, die nach Maßgabe der technischen Möglichkeiten im Weg des elektronischen Rechtsverkehrs vorgenommen werden, sind von der Veröffentlichungsgebühr befreit. Kosten, die durch Veröffentlichungen von Anzeigungen im Amtsblatt der Europäischen Gemeinschaften entstehen, sind vom Rechtsträger zu ersetzen.
+so ist hiefür eine zusätzliche Gebühr in Höhe von 3 300 S zu entrichten; ist Gegenstand der Veröffentlichung nur die Änderung der Geschäftsanschrift oder nur die Einreichung des Jahresabschlusses, so ermäßigt sich diese Gebühr auf die Hälfte. Einreichungen gemäß §§ 277 bis 281 HGB, die nach Maßgabe der technischen Möglichkeiten im Weg des elektronischen Rechtsverkehrs vorgenommen werden, sind von der Veröffentlichungsgebühr befreit. Kosten, die durch Veröffentlichungen von Anzeigungen im Amtsblatt der Europäischen Gemeinschaften entstehen, sind vom Rechtsträger zu ersetzen.
 - 7. Die Eintragungsgebühr nach Tarifpost 10 I lit. b und c ist bei
 Zutreffen mehrerer dort angeführter Tatbestände für jede einzelne der Eintragungen zu entrichten.
 - 8. Bei Eintragungen mehrerer vertretungsberechtigter Personen und Funktionen ist für jede einzelne dieser Eintragungen die Eintragungsgebühr nach Tarifpost 10 I lit. c zu entrichten.
@@ -869,15 +869,15 @@ I a) 1. Beglaubigungen von I für jede I
 I Unterschriften bei einer I Unterschrift I
 I Bemessungsgrundlage I I
 I bis 5 000 S I I 40 S
-I über 5 000 S bis 10 000 S I I 60 S
-I über 10 000 S bis 50 000 S I I 130 S
-I über 50 000 S bis 100 000 S I I 260 S
-I über 100 000 S bis 500 000 S I I 390 S
-I über 500 000 S bis 1 000 000 S I I 530 S
+I über 5 000 S bis 10 000 S I I 70 S
+I über 10 000 S bis 50 000 S I I 140 S
+I über 50 000 S bis 100 000 S I I 290 S
+I über 100 000 S bis 500 000 S I I 430 S
+I über 500 000 S bis 1 000 000 S I I 580 S
 I über 1 000 000 S I I
-I für jede weitere I I je 260 S
+I für jede weitere I I je 290 S
 I angefangene 1 000 000 S I I mehr
-I 2. wenn der Wert nicht I I 50 S
+I 2. wenn der Wert nicht I I 60 S
 I bestimmbar ist; I I
 I b) Beglaubigungen von I für jede I 20 S
 I Abschriften, die von den I angefangene I
@@ -928,65 +928,65 @@ I außerstreitigen Verfahrens I I
 I I I
 I Pauschalgebühren für folgende I I
 I Verfahren: I I
-I a) 1. Verfahren über die I I 2 400 S
+I a) 1. Verfahren über die I I 2 640 S
 I Aufteilung ehelichen I I
 I Gebrauchsvermögens und I I
 I ehelicher Ersparnisse I I
 I (§§ 81 bis 96 Ehegesetz), I I
-I 2. Verfahren über die I I 2 000 S
+I 2. Verfahren über die I I 2 200 S
 I Scheidung einer Ehe nach I I
 I § 55a Ehegesetz; I I
-I 3. Verfahren zur Anerkennung I I 990 S
+I 3. Verfahren zur Anerkennung I I 1 090 S
 I ausländischer I I
 I Eheentscheidungen I I
 I (§ 228b AußStrG) I I
-I b) 1. Feststellung von I I 2 000 S
+I b) 1. Feststellung von I I 2 200 S
 I Ansprüchen auf Heiratsgut I I
 I oder Ausstattung, I I
-I 2. Verfahren zur Feststellung I I 550 S
+I 2. Verfahren zur Feststellung I I 600 S
 I der Rechtsunwirksamkeit I I
 I eines Anerkenntnisses der I I
 I Vaterschaft nach § 164 I I
 I ABGB, I I
-I 3. Verfahren zur Erneuerung I I 2 000 S
+I 3. Verfahren zur Erneuerung I I 2 200 S
 I oder Berichtigung der I I
 I Grenzen (§§ 850 ff. ABGB), I I
-I 4. Verfahren nach dem I I 550 S
+I 4. Verfahren nach dem I I 600 S
 I Landpachtgesetz, I I
-I 5. Regelung der Rechte der I I 2 000 S
+I 5. Regelung der Rechte der I I 2 200 S
 I Teilhaber einer gemein- I I
 I schaftlichen Sache nach I I
 I §§ 835, 836 ABGB, I I
-I 6. Verfahren über die I I 2 000 S
+I 6. Verfahren über die I I 2 200 S
 I Abgeltung der Mitwirkung I I
 I eines Ehegatten im Erwerb I I
 I des anderen (§ 98 ABGB), I I
-I 7. Anträge auf Feststellung I I 550 S
+I 7. Anträge auf Feststellung I I 600 S
 I der Rechtmäßigkeit I I
 I gesonderter Wohnungsnahme I I
 I (§ 92 ABGB), I I
-I 8. Annahme an Kindes Statt I I 550 S
+I 8. Annahme an Kindes Statt I I 600 S
 I (§§ 179 ff. ABGB); I I
-I c) 1. Volljährigerklärung I I 330 S
+I c) 1. Volljährigerklärung I I 360 S
 I (§§ 174, 251 ABGB), I I
-I 2. Erklärung der I I 330 S
+I 2. Erklärung der I I 360 S
 I Ehemündigkeit (§ 1 Abs. 2 I I
 I Ehegesetz), I I
 I 3. (Anm.: aufgehoben durch I I
 I BGBl. Nr. 25/1995) I I
-I 4. Todeserklärung und I I 550 S
+I 4. Todeserklärung und I I 600 S
 I Beweisführung des Todes, I I
-I 5. Kraftloserklärung von I I 550 S
+I 5. Kraftloserklärung von I I 600 S
 I Urkunden, I I
-I 6. Verfahren vor dem I I 550 S
+I 6. Verfahren vor dem I I 600 S
 I Bezirksgericht nach dem I I
 I Mietrechtsgesetz, I I
-I 7. Einspruch des Gläubigers I I 550 S
+I 7. Einspruch des Gläubigers I I 600 S
 I gegen die Vornahme eines I I
 I Tausches von Grundstücken I I
 I (§ 11 LiegTeilG), I I
-I 8. Einräumung eines Notweges, I I 550 S
-I 9. Gesuche zwecks Erlages bei I I 550 S
+I 8. Einräumung eines Notweges, I I 600 S
+I 9. Gesuche zwecks Erlages bei I I 600 S
 I der Verwahrungsabteilung; I I
 I d) 1. Freiwillige gerichtliche I vom ermittelten I 1,5 vH
 I Schätzungen (§§ 267 ff. I Schätzwert I
@@ -1003,15 +1003,15 @@ I Handelsgericht Wien gemäß I des Wertpapiers I
 I § 20 des Wertpapier- I I
 I bereinigungsgesetzes; I I
 I e) Verfahren nach dem I I
-I Privatstiftungsgesetz I I 3 310 S
+I Privatstiftungsgesetz I I 3 640 S
 I I I
 Anmerkungen
   - 1. Die Pauschalgebühren nach Tarifpost 12 sind ohne Rücksicht
 darauf zu entrichten, ob der Antrag bewilligt, abgewiesen oder zurückgezogen wird.
   - 2. Wird eine der in lit. d angeführten Amtshandlungen nicht bis
-zum Ende durchgeführt, so ist in den Fällen der lit. d Z 1 und 2 eine Gebühr von 330 S und in den Fällen der lit. d Z 3 und 4 eine Gebühr von 550 S zu entrichten.
+zum Ende durchgeführt, so ist in den Fällen der lit. d Z 1 und 2 eine Gebühr von 360 S und in den Fällen der lit. d Z 3 und 4 eine Gebühr von 600 S zu entrichten.
   - 3. In den Fällen einer Vereinbarung nach § 55a Abs. 2 EheG ist
-hiefür neben der Gebühr nach Tarifpost 12 lit. a Z 2 eine weitere Pauschalgebühr von 2 000 S zu entrichten. Ansonsten fallen in allen in der Tarifpost 12 angeführten außerstreitigen Verfahren keine weiteren Gebühren an; dies gilt auch dann, wenn ein Rechtsmittel erhoben wird.
+hiefür neben der Gebühr nach Tarifpost 12 lit. a Z 2 eine weitere Pauschalgebühr von 2 200 S zu entrichten. Ansonsten fallen in allen in der Tarifpost 12 angeführten außerstreitigen Verfahren keine weiteren Gebühren an; dies gilt auch dann, wenn ein Rechtsmittel erhoben wird.
   - 4. Mit der Pauschalgebühr nach TP 12 lit. e sind
 Eintragungsgebühren nach TP 10 nicht abgegolten.
 V. Strafverfahren auf Grund von Privatanklagen
@@ -1020,14 +1020,14 @@ Tarif-I Gegenstand I Höhe der
 post I I Gebühren
 ------I----------------------------------------------------I---------
 13 I Eingabengebühren: I
-I a) Anträge des Privatanklägers auf Einleitung des I 1 030 S
+I a) Anträge des Privatanklägers auf Einleitung des I 1 130 S
 I Strafverfahrens; I
-I b) 1. Berufungen gegen Urteile der Gerichtshöfe, I 1 200 S
+I b) 1. Berufungen gegen Urteile der Gerichtshöfe, I 1 320 S
 I soweit sie nicht mit einer I
 I Nichtigkeitsbeschwerde verbunden sind, und I
 I Berufungen gegen Urteile der I
 I Bezirksgerichte I
-I 2. Nichtigkeitsbeschwerden. I 1 380 S
+I 2. Nichtigkeitsbeschwerden. I 1 520 S
 I I
 Anmerkungen
   - 1. Neben den Eingabengebühren nach Tarifpost 13 sind in Strafverfahren auf Grund von Privatanklagen keine weiteren Gerichtsgebühren zu entrichten. In den Fällen, in denen eine Partei mehr als zwei Protokollabschriften begehrt, sind für die weiteren Protokollabschriften Gerichtsgebühren nach Tarifpost 15 zu entrichten.
@@ -1045,23 +1045,23 @@ Tarif-I Gegenstand I Höhe der
 post I I Gebühren
 ------I----------------------------------------------------I---------
 14 I Pauschalgebühren: I
-I 1. für das Zeugnis über das in Österreich I 550 S
+I 1. für das Zeugnis über das in Österreich I 600 S
 I geltende Recht (§ 282 AußStrG), I
-I 2. für Zwischenbeglaubigungen von Urkunden für den I 130 S
+I 2. für Zwischenbeglaubigungen von Urkunden für den I 140 S
 I Auslandsverkehr, I
-I 3. für Anträge um Eintragung in die I 550 S
+I 3. für Anträge um Eintragung in die I 600 S
 I Sachverständigen- oder Dolmetscherliste, I
 I einschließlich der Ausstellung des Ausweises I
 I (§§ 8, 14 SDG), I
-I 4. für Anträge um Eintragung in die Liste der I 880 S
+I 4. für Anträge um Eintragung in die Liste der I 960 S
 I Verteidiger in Strafsachen(§ 39 Abs. 3 StPO I
 I 1975). I
 I 5. für Anträge um Eintragung in die Liste der I
 I zugelassenen Revisoren (§ 13 Abs. 2 I
-I GenRevG 1997), I 880 S
+I GenRevG 1997), I 960 S
 I 6. für die Entscheidung über den Antrag auf I
 I Anerkennung als Revisionsverband (§ 19 Abs. 1 I
-I GenRevG 1997). 12 000 S.
+I GenRevG 1997). 13 220 S.
 I I
 Anmerkungen
   - 1. Die in der Tarifpost 14 Z 3 angeführte Amtshandlung wird erst
@@ -1110,7 +1110,7 @@ die für einen bestimmten Zweck gebührenfrei erteilt werden, sind die Gebühren
   - 5. Wenn in Grundbuchsachen eine Urkundenabschrift für die Urkundensammlung herzustellen ist, ohne daß die Partei die hiezu erforderlichen Gerichtskostenmarken beigebracht hat, ist im Falle einer von Amts wegen stattfindenden Eintragung sowie in den Fällen, in denen eine Eintragung bei mehreren Grundbuchsgerichten erbeten wird (§ 90 letzter Satz GBG 1955) das Doppelte, wenn aber die Abschrift nur aus Anlaß des Einbindens der Urkundensammlung hergestellt werden muß, das Einfache der Gebühr nach Tarifpost 15 zu entrichten.
   - 6. Für unbeglaubigte Aktenabschriften oder -ablichtungen ist eine Gebühr in der Höhe von einem Viertel des in der Tarifpost 15 lit. a angeführten Betrages zu entrichten. Die Gebühr ist durch Verwendung von Gerichtskostenmarken oder - abweichend von der Regelung des § 4 Abs. 6 - unmittelbar bei Gericht zu entrichten.
   - 6a. Für Ausdrucke aus der Ediktsdatei, die im Wege der
-automationsunterstützten Datenverarbeitung bei Gericht hergestellt werden, betragen die Gerichtsgebühren 110 S für je zwölf angefangene Seiten im Format DIN A4. Für die Gebührenbemessung ist nicht das Format des verwendeten Papiers, sondern der diesem Format entsprechende Umfang des Ausdrucks maßgeblich.
+automationsunterstützten Datenverarbeitung bei Gericht hergestellt werden, betragen die Gerichtsgebühren 120 S für je zwölf angefangene Seiten im Format DIN A4. Für die Gebührenbemessung ist nicht das Format des verwendeten Papiers, sondern der diesem Format entsprechende Umfang des Ausdrucks maßgeblich.
   - 7. Abschriften (Duplikate, Abschriften aus der Urkundensammlung
 und den Hilfsverzeichnissen, der Urkundensammlung des Firmenbuchs sowie aus den Firmenbuch- und Schiffsregisterakten) und Amtsbestätigungen (Zeugnisse) werden erst ausgefertigt, wenn die Gebühr hiefür beigebracht wird.
 
