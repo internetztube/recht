@@ -138,6 +138,8 @@ language_status: "official"
 ## § 29
 <!-- {"label":"§ 29","id":"NOR40214066","since":"1956-12-08"} -->
 
+**Zweites Hauptstück.**
+**Drittes Hauptstück.**
 § 29. Der Altmieter, der nach Inkrafttreten dieses Bundesgesetzes ohne Inanspruchnahme öffentlicher Mittel die bis zur Kriegseinwirkung von ihm benützten Räume wiederherstellt, hat Anspruch auf die wiederhergestellten Mieträume. Die Bestimmungen des § 20 sind sinngemäß anzuwenden.
 
 ## § 30
