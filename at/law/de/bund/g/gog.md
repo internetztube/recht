@@ -393,6 +393,13 @@ Justizverwaltung und Aufsichtsrecht.
 Die Gerichte und Staatsanwaltschaften sind hinsichtlich der Geschäfte der Justizverwaltung dem Justizminister untergeordnet. Sie können bei Erledigung dieser Geschäfte die Mitwirkung der ihrer Aufsicht unterstellten Beamten in Anspruch nehmen.
 Soweit nichts anderes bestimmt ist, entscheiden die Gerichtshöfe erster Instanz und die Oberlandesgerichte über Angelegenheiten der Justizverwaltung in Senaten, die aus dem Präsidenten des Gerichtshofes oder seinem Stellvertreter als Vorsitzenden und zwei Richtern bestehen.
 
+## § 74
+<!-- {"label":"§ 74","id":"NOR12000149","since":"1986-07-01","amended_by":"BGBl. Nr. 164/1986"} -->
+
+§. 74.
+Die unmittelbare Dienstaufsicht über die Bezirksgerichte führen die Gerichtshöfe erster Instanz und deren Präsidenten, die unmittelbare Dienstaufsicht über die Gerichtshöfe erster Instanz die Oberlandesgerichte und deren Präsidenten; letztere haben auch die Geschäftsführung bei den Bezirksgerichten ihres Sprengels in ihre Aufsicht einzubeziehen.
+Dem Justizminister steht die unmittelbare Dienstaufsicht über die Oberlandesgerichte und zugleich die allgemeine Oberaufsicht über die Ausübung der Rechtspflege bei allen im Geltungsgebiete dieses Gesetzes befindlichen Gerichten zu. Der Justizminister kann diese Gerichte jederzeit eingehend untersuchen oder durch von ihm beauftragte Personen untersuchen lassen.
+
 ## § 75
 <!-- {"label":"§ 75","id":"NOR12000150","since":"1945-07-10","amended_by":"StGBl. Nr. 47/1945"} -->
 
