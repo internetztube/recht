@@ -12,6 +12,27 @@ language_status: "official"
 
 # Verbrechensopfergesetz
 
+## § 1
+<!-- {"label":"§ 1","id":"NOR12096394","since":"1990-01-01","amended_by":"BGBl. Nr. 648/1989"} -->
+
+**Auslobung der Hilfeleistungen; Kreis der Anspruchsberechtigten**
+§ 1. (1) Der Bundesminister für soziale Verwaltung hat den Bund durch Auslobung (§ 860 des allgemeinen bürgerlichen Gesetzbuches) zu verpflichten, nach diesem Bundesgesetz Opfern von Verbrechen oder deren Hinterbliebenen Hilfe zu leisten. Diese Auslobung ist durch Kundmachung im Bundesgesetzblatt zu verlautbaren.
+(2) Die Hilfe ist österreichischen Staatsbürgern zu leisten, wenn mit Wahrscheinlichkeit anzunehmen ist, daß sie
+- 1. durch eine mit einer mehr als sechsmonatigen Freiheitsstrafe bedrohte rechtswidrige und vorsätzliche Handlung eine Körperverletzung oder eine Gesundheitsschädigung erlitten haben oder
+- 2. als Unbeteiligte im Zusammenhang mit einer Handlung im Sinne der Z. 1 eine Körperverletzung oder Gesundheitsschädigung erlitten haben, soweit nicht hieraus Ansprüche nach dem Amtshaftungsgesetz, BGBl. Nr. 20/1949, bestehen,
+und ihnen dadurch Heilungskosten erwachsen sind oder ihre Erwerbsfähigkeit gemindert ist.
+(3) Hilfe ist auch dann zu leisten, wenn
+- 1. die mit Strafe bedrohte Handlung im Zustand der Zurechnungsunfähigkeit begangen worden ist oder der Täter in entschuldigendem Notstand gehandelt hat,
+- 2. die strafgerichtliche Verfolgung des Täters wegen seines Todes, wegen Verjährung oder aus einem anderen Grund unzulässig ist oder
+- 3. der Täter nicht bekannt ist oder wegen seiner Abwesenheit nicht verfolgt werden kann.
+(4) Wegen einer Minderung der Erwerbsfähigkeit ist Hilfe nur zu leisten, wenn
+- 1. dieser Zustand voraussichtlich mindestens sechs Monate dauern wird oder
+- 2. durch die Handlung nach Abs. 2 eine schwere Körperverletzung (§ 84 Abs. 1 StGB, BGBl. Nr. 60/1974) bewirkt wird.
+(5) Hatte die Handlung im Sinne des Abs. 2 den Tod eines Menschen zur Folge, dann ist den Hinterbliebenen, für deren Unterhalt der Getötete nach dem Gesetz zu sorgen hatte, Hilfe zu leisten, wenn sie österreichische Staatsbürger sind und ihnen durch den Tod der Unterhalt entgangen ist.
+(6) Kindern ist Hilfe gemäß Abs. 5 bis zur Vollendung des 18. Lebensjahres zu leisten. Darüber hinaus ist ihnen auch dann Hilfe zu leisten, wenn sie
+- 1. sich wegen wissenschaftlicher oder sonstiger regelmäßiger Schul- oder Berufsausbildung noch nicht selbst erhalten können, bis zur ordnungsmäßigen Beendigung der Ausbildung, längstens jedoch bis zur Vollendung des 25. Lebensjahres. Dieser Zeitraum verlängert sich höchstens bis zur Vollendung des 27. Lebensjahres, wenn die Berufsausbildung über das 25. Lebensjahr hinaus andauert, das Kind ein ordentliches Studium betreibt und eine Studiendauer im Sinne des § 2 Abs. 3 des Studienförderungsgesetzes 1983, BGBl. Nr. 436, ohne wichtige Gründe nicht überschreitet;
+- 2. infolge körperlicher oder geistiger Gebrechen dauernd außerstande sind, sich selbst den Unterhalt zu verschaffen, sofern das Gebrechen vor Vollendung des 18. Lebensjahres oder während des in Z 1 bezeichneten Zeitraumes eingetreten ist und solange dieser Zustand dauert.
+
 ## § 2
 <!-- {"label":"§ 2","id":"NOR12096395","since":"1978-01-01","amended_by":"BGBl. Nr. 620/1977"} -->
 
@@ -54,6 +75,15 @@ language_status: "official"
 (3) Der Bund ersetzt einem im Abs. 2 Z. 2 genannten Träger der Krankenversicherung die entstandenen Kosten, einem im Abs. 2 Z. 1 genannten Träger der Krankenversicherung die Kosten, die über den ihnen erwachsenden Kosten liegen, hätten sie die Leistungen auf Grund eines anderen Bundesgesetzes und der Satzung zu erbringen gehabt. Ferner ersetzt der Bund den Trägern der Krankenversicherung einen entsprechenden Anteil an den Verwaltungskosten.
 (4) Haben Beschädigte oder Hinterbliebene die Kosten der Heilfürsorge selbst getragen, so sind ihnen diese Kosten in der Höhe zu ersetzen, die dem Bund erwachsen wären, wenn die Heilfürsorge durch den Träger der Krankenversicherung auf Grund dieses Bundesgesetzes erbracht worden wäre.
 
+## § 5
+<!-- {"label":"§ 5","id":"NOR12096398","since":"1990-01-01","amended_by":"BGBl. Nr. 648/1989"} -->
+
+**Orthopädische Versorgung**
+§ 5. (1) Hilfe nach § 2 Z. 3 ist nur für Körperverletzungen und Gesundheitsschädigungen im Sinne des § 1 Abs. 2 zu leisten. Beschädigte, die infolge einer Handlung im Sinne des § 1 Abs. 2 eine zumutbare Beschäftigung, die den krankenversicherungsrechtlichen Schutz gewährleistet, nicht mehr ausüben können, sowie Hinterbliebene (§ 1 Abs. 5) erhalten orthopädische Versorgung bei jedem Körperschaden.
+(2) Art und Umfang der Ausstattung mit Körperersatzstücken, orthopädischen und anderen Hilfsmitteln sowie deren Gebrauchsdauer richten sich nach der Anlage zu § 32 des Kriegsopferversorgungsgesetzes 1957, BGBl. Nr. 152.
+(3) Beschafft sich ein Beschädigter oder ein Hinterbliebener ein Körperersatzstück, ein orthopädisches oder anderes Hilfsmittel selbst, so sind ihm die Kosten zu ersetzen, die dem Bund erwachsen wären, wenn die orthopädische Versorgung auf Grund dieses Bundesgesetzes durch diesen erfolgt wäre.
+(4) Die unvermeidlichen Reisekosten (§ 9a), die einem Beschädigten oder Hinterbliebenen beim Bezuge, der Wiederherstellung oder Erneuerung von Körperersatzstücken, orthopädischen oder anderen Hilfsmitteln erwachsen, sind ihm nach Maßgabe des § 49 des Kriegsopferversorgungsgesetzes 1957, BGBl. Nr. 152, zu ersetzen.
+
 ## § 5a
 <!-- {"label":"§ 5a","id":"NOR12096399","since":"1978-01-01","amended_by":"BGBl. Nr. 620/1977"} -->
 
@@ -68,6 +98,24 @@ language_status: "official"
 
 **Pflegezulagen und Blindenzulagen**
 § 6. Ist ein Beschädigter infolge einer Handlung im Sinne des § 1 Abs. 2 so hilflos, daß er für lebenswichtige Verrichtungen der Hilfe einer anderen Person bedarf, so ist ihm nach Maßgabe des § 18 des Kriegsopferversorgungsgesetzes 1957 eine Pflegezulage zu gewähren. Ist ein Beschädigter infolge einer Handlung im Sinne des § 1 Abs. 2 erblindet, so ist ihm nach Maßgabe des § 19 des Kriegsopferversorgungsgesetzes 1957 eine Blindenzulage zu gewähren. Hiebei ist eine Körperverletzung oder Gesundheitsschädigung im Sinne des § 1 Abs. 2 einer Dienstbeschädigung im Sinne des Kriegsopferversorgungsgesetzes 1957 gleichzuhalten.
+
+## § 8
+<!-- {"label":"§ 8","id":"NOR12096402","since":"1990-01-01","amended_by":"BGBl. Nr. 648/1989"} -->
+
+**Ausschlußbestimmungen**
+§ 8. (1) Von den Hilfeleistungen sind Beschädigte ausgeschlossen, wenn sie
+- 1. an der Tat beteiligt gewesen sind,
+- 2. ohne einen von der Rechtsordnung anerkannten Grund den Täter zu dem verbrecherischen Angriff vorsätzlich veranlaßt oder sich ohne anerkennenswerten Grund grob fahrlässig der Gefahr ausgesetzt haben, Opfer eines Verbrechens zu werden,
+- 3. an einem Raufhandel teilgenommen und dabei die Körperverletzung oder die Gesundheitsschädigung (§ 1 Abs. 2) erlitten haben oder
+- 4. es schuldhaft unterlassen haben, zur Aufklärung der Tat, zur Ausforschung des Täters oder zur Feststellung des Schadens beizutragen.
+(2) Von den Hilfeleistungen sind Hinterbliebene (§ 1 Abs. 5) ausgeschlossen, wenn
+- 1. sie oder der Beschädigte an der Tat beteiligt gewesen sind,
+- 2. sie oder der Beschädigte ohne einen von der Rechtsordnung anerkannten Grund den Täter zu dem verbrecherischen Angriff vorsätzlich veranlaßt haben oder
+- 3. sie es schuldhaft unterlassen haben, zur Aufklärung der Tat, zur Ausforschung des Täters oder zur Feststellung des Schadens beizutragen.
+(3) Von Hilfeleistungen sind Personen ausgeschlossen, die auf ihre Schadenersatzansprüche aus dem Verbrechen verzichtet haben.
+(4) Von Hilfeleistungen nach § 2 Z 1, Z 5 lit. c, Z 6 und Z 7 sind Personen ausgeschlossen, die ein ihnen zumutbares Heil- oder Rehabilitationsverfahren ablehnen oder durch ihr Verhalten den Erfolg eines solchen Verfahrens gefährden oder vereiteln.
+(5) Der Ersatz des Verdienst- oder Unterhaltsentganges (§ 2 Z. 1) ist in dem Ausmaß zu mindern, als es der Beschädigte oder Hinterbliebene vorsätzlich oder grob fahrlässig unterlassen hat, zur Minderung des Schadens beizutragen.
+(6) Von der orthopädischen Versorgung sind Personen ausgeschlossen, die auf Grund gesetzlicher Vorschriften Anspruch auf gleichartige Leistungen haben. Schadenersatzansprüche auf Grund bürgerlich-rechtlicher Vorschriften gelten nicht als gleichartige Leistungen.
 
 ## § 9
 <!-- {"label":"§ 9","id":"NOR12096403","since":"1972-09-01"} -->
@@ -115,6 +163,12 @@ language_status: "official"
 § 13. (1) Unterstützt ein Träger der Sozialhilfe auf Grund einer gesetzlichen Pflicht einen Beschädigten oder Hinterbliebenen für eine Zeit, für die ihm nachträglich finanzielle Hilfe nach diesem Bundesgesetz gewährt wird, so sind dem Träger der Sozialhilfe die von diesem geleisteten Unterstützungen bis zur Höhe der nach diesem Bundesgesetz bewilligten Leistungen durch den Bund zu ersetzen.
 (2) Die Hilfe nach diesem Bundesgesetz vermindert sich um die Beträge, die zur Befriedigung des Ersatzanspruches des Trägers der Sozialhilfe aufgewendet wurden.
 
+## § 14
+<!-- {"label":"§ 14","id":"NOR12096409","since":"1990-01-01","amended_by":"BGBl. Nr. 648/1989"} -->
+
+**Belehrung**
+§ 14. Geschädigte, die für Hilfeleistungen nach diesem Bundesgesetz in Betracht kommen, sind über dieses Bundesgesetz zu belehren. Die Belehrung obliegt der Sicherheitsbehörde, welche die Tatsachenfeststellungen trifft und dem Strafgericht erster Instanz, wenn jedoch der Staatsanwalt die Anzeige zurücklegt, diesem.
+
 ## § 14a
 <!-- {"label":"§ 14a","id":"NOR12096410","since":"1978-01-01","amended_by":"BGBl. Nr. 620/1977"} -->
 
@@ -144,6 +198,26 @@ language_status: "official"
 
 **Finanzielle Bestimmungen**
 § 15. Der aus diesem Bundesgesetz erwachsende Aufwand einschließlich des Verwaltungsaufwandes ist aus Bundesmitteln zu bestreiten.
+
+## Art. 2 § 15a
+<!-- {"label":"Art. 2 § 15a","id":"NOR12096412","since":"1990-01-01","amended_by":"BGBl. Nr. 648/1989"} -->
+
+**Verweisungen auf andere Bundesgesetze**
+§ 15a. Soweit in diesem Bundesgesetz auf Bestimmungen anderer Bundesgesetze verwiesen wird, sind diese in ihrer jeweils geltenden Fassung anzuwenden.
+
+## Art. 2 § 17
+<!-- {"label":"Art. 2 § 17","id":"NOR12096414","since":"1990-01-01","amended_by":"BGBl. Nr. 648/1989"} -->
+
+**Vollziehung und Durchführung**
+§ 17. (1) Mit der Vollziehung dieses Bundesgesetzes sind betraut
+- 1. hinsichtlich der §§ 4, 5a und 9a der Bundesminister für Arbeit und Soziales,
+- 2. hinsichtlich des § 9 Abs. 3 letzter Satz und Abs. 4 letzter Satz des § 11 sowie des § 15 der Bundesminister für Arbeit und Soziales im Einvernehmen mit dem Bundesminister für Finanzen,
+- 3. hinsichtlich des § 9 Abs. 3 zweiter und dritter Satz sowie des § 12 der Bundesminister für Justiz,
+- 4. hinsichtlich des § 14 der Bundesminister für Justiz und der Bundesminister für Inneres und
+- 5. hinsichtlich des § 9 Abs. 3 vorletzter Satz der Bundesminister für Arbeit und Soziales im Einvernehmen mit dem Bundesminister für Finanzen und dem Bundesminister für Inneres.
+(2) Mit der Durchführung der vom Bund als Träger von Privatrechten nach diesem Bundesgesetz zu besorgenden Aufgaben ist
+- 1. hinsichtlich des § 14a der Bundesminister für soziale Verwaltung im Einvernehmen mit dem Bundesminister für Finanzen und
+- 2. hinsichtlich aller übrigen Bestimmungen der Bundesminister für soziale Verwaltung im Einvernehmen mit dem Bundesminister für Justiz betraut.
 
 ## Art. 6
 <!-- {"label":"Art. 6","id":"NOR12161237","since":"1988-01-01"} -->
