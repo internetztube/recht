@@ -2142,7 +2142,7 @@ diese Angaben sind von der untersuchten Person durch Unterschrift zu bestätigen
   - c) Befähigungsausweis für Weltweite Fahrt - Berechtigung zur selbständigen Führung von Segeljachten im Fahrtbereich 4.
 
 ## § 202
-<!-- {"label":"§ 202","id":"NOR12149113","since":"1981-04-15"} -->
+<!-- {"label":"§ 202","id":"NOR40054567","since":"2004-07-07","amended_by":"BGBl. II Nr. 274/2004"} -->
 
 **Zulassung zur Prüfung**
 § 202. (1) Zur Ablegung der Prüfung zur selbständigen Führung von Jachten darf nur zugelassen werden, wer
@@ -2153,10 +2153,10 @@ diese Angaben sind von der untersuchten Person durch Unterschrift zu bestätigen
 (3) Die körperliche und geistige Eignung des Bewerbers, insbesondere ein ausreichendes Hör-, Seh- oder Farbenunterscheidungsvermögen, ist durch ein ärztliches Zeugnis nachzuweisen. Bestehen Zweifel an der Eignung, kann die Vorlage eines amts- oder fachärztlichen Zeugnisses verlangt werden.
 (4) Von der Beibringung eines ärztlichen Zeugnisses kann abgesehen werden, wenn der Bewerber ein im Inland zu Recht bestehendes Befähigungszeugnis für die selbständige Führung von Triebwagen, Kraft- oder Luftfahrzeugen oder ein Kapitäns- oder Schiffsführerpatent für österreichische Binnengewässer vorlegt.
 (5) Bewerbern, die beschränkt körperlich geeignet sind, kann der Befähigungsausweis unter Auflagen erteilt werden. Die Auflagen sind im Befähigungsausweis zu vermerken. Tritt nach dem Erwerb des Befähigungsausweises eine Beschränkung der körperlichen Eignung ein, können nachträglich Auflagen erteilt werden, soweit dadurch die mit dem Mangel der Eignung verbundenen Gefahren ausgeglichen werden können.
-(6) Die seemännische Praxis und die Seefahrterfahrung gemäß Abs. 1 Z 3 sind für den Erwerb des Befähigungsausweises für Küstenfahrt für Motorjachten durch 300 Seemeilen, des Befähigungsausweises für Küstennahe Fahrt für Motorjachten durch 500 Seemeilen, des Befähigungsausweises für Weltweite Fahrt für Motorjachten durch 3 000 Seemeilen, des Befähigungsausweises für Küstenfahrt für Segeljachten durch 800 Seemeilen, des Befähigungsausweises für Küstennahe Fahrt für Segeljachten durch 1 500 Seemeilen und des Befähigungsausweises für Weltweite Fahrt für Segeljachten durch 5 000 Seemeilen, insbesondere durch Verwendung als Schiffsführer oder Wachführer, in Berücksichtigung des Fahrtbereiches, der Größe der Jacht und deren unterschiedlichen Bedienung und Führung bei Tag und Nacht nachzuweisen.
+(6) Die seemännische Praxis und die Seefahrterfahrung gemäß Abs. 1 Z 3 sind für den Erwerb des Befähigungsausweises für Motor- und für Segeljachten für Küstenfahrt (§ 2 Z 8) durch 500 Seemeilen, für Küstennahe Fahrt (§ 2 Z 9) durch 1000 Seemeilen und für Weltweite Fahrt (§ 2 Z 10) durch 3500 Seemeilen, insbesondere als Schiffsführer oder Wachführer, in Berücksichtigung des Fahrtbereiches, der Art (Segel- oder Motorjacht) und Größe der Jacht und deren unterschiedlicher Bedienung und Führung bei Tag und Nacht nachzuweisen.
 
 ## § 203
-<!-- {"label":"§ 203","id":"NOR12149114","since":"1996-01-01","amended_by":"BGBl. Nr. 504/1994"} -->
+<!-- {"label":"§ 203","id":"NOR40054568","since":"2004-07-07","amended_by":"BGBl. II Nr. 274/2004"} -->
 
 **Ansuchen**
 § 203. (1) Das Ansuchen um Zulassung zur Prüfung ist beim Bundesministerium für Verkehr einzubringen.
@@ -2167,7 +2167,7 @@ diese Angaben sind von der untersuchten Person durch Unterschrift zu bestätigen
 - 4. ein ärztliches Zeugnis über ausreichendes Hör-, Seh- und Farbenunterscheidungsvermögen;
 - 5. allenfalls ein im Inland zu Recht bestehendes Befähigungszeugnis für die selbständige Führung von Triebwagen, Kraft- oder Luftfahrzeugen oder ein Kapitäns- oder Schiffsführerpatent für österreichische Binnengewässer;
 - 6. bei Bewerbern, die das 19. Lebensjahr noch nicht vollendet haben, die schriftliche Zustimmung des gesetzlichen Vertreters;
-- 7. ein Nachweis über die Ausbildung in Erster-Hilfe-Leistung;
+- 7. als Nachweis über die Unterweisung in lebensrettenden Sofortmaßnahmen eine inländische, nach dem 1. Jänner 1973 ausgestellte und zu Recht bestehende Lenkberechtigung für Kraftfahrzeuge (§ 2 des Führerscheingesetzes – FSG, BGBl. I Nr. 120/1997) oder eine entsprechende Bescheinigung einer der gemäß § 3 Abs. 3 FSG benannten Institutionen;
 - 8. eine Bestätigung über die seemännische Praxis und Seefahrterfahrung;
 
 ## § 204
@@ -2189,10 +2189,12 @@ diese Angaben sind von der untersuchten Person durch Unterschrift zu bestätigen
 § 205. Der Bundesminister für Verkehr hat zur Begutachtung der fachlichen Befähigung von Personen, Jachten selbständig zu führen, einen oder mehrere Prüfungskommissäre als Sachverständige aus dem Mitgliederstand des Motorboot-Sportverbandes für Österreich (MSVÖ) bzw. Österreichischen Segelverbandes (ÖSV) zu bestellen. Die Sachverständigen müssen für diese Begutachtung über eine entsprechende Qualifikation verfügen. Ein Verzeichnis der bestellten Sachverständigen ist beim Bundesministerium für Verkehr aufzulegen.
 
 ## § 206
-<!-- {"label":"§ 206","id":"NOR12149117","since":"1981-04-15"} -->
+<!-- {"label":"§ 206","id":"NOR40054569","since":"2004-07-07","amended_by":"BGBl. II Nr. 274/2004"} -->
 
 **Ausstellung des Befähigungsausweises**
-§ 206. Auf Grund der bestandenen Prüfung ist vom Bundesminister für Verkehr ein Befähigungsausweis nach dem Muster der Anlage 29 (Anm.: Anlage nicht darstellbar) auszustellen.
+§ 206. (1) Auf Grund der bestandenen Prüfung ist vom Bundesminister für Verkehr, Innovation und Technologie ein Befähigungsausweis nach dem Muster der Anlage 29 (Anm.: Anlage nicht darstellbar) auszustellen.
+(2) Ein vom Motorboot-Sportverband für Österreich (MSVÖ) oder vom Österreichischen Segel-Verband (ÖSV) gemäß § 15 Abs. 2 des Seeschifffahrtsgesetzes ausgestellter Befähigungsausweis gilt einem gemäß § 15 Abs. 1 des Seeschifffahrtsgesetzes ausgestellten gegenüber als gleichwertig. MSVÖ und ÖSV sind ermächtigt, in den gemäß § 15 Abs. 2 des Seeschifffahrtsgesetzes ausgestellten Befähigungsausweisen folgenden Vermerk anzubringen: “Gilt gemäß § 15 Abs. 2 des Seeschifffahrtsgesetzes, BGBl. Nr. 174/1981, und § 206 Abs. 2 der Seeschifffahrts-Verordnung, BGBl. Nr. 189/1981, als amtlicher Befähigungsausweis der Republik Österreich.”.
+(3) MSVÖ und ÖSV sind weiters ermächtigt, österreichischen Staatsbürgern oder Personen mit ordentlichem Wohnsitz in Österreich, die einen gemäß § 15 Abs. 2 des Seeschifffahrtsgesetzes ausgestellten Befähigungsausweis besitzen, über Antrag ein Internationales Zertifikat für Führer von Sportfahrzeugen nach dem Muster der Anlage 30 auszustellen. Die Herstellung und Ausfertigung dieser Ausweise erfolgt unter Einhaltung von Sicherheitsvorschriften (Sicherheitsdruck) gemäß § 2 Abs. 3 des Staatsdruckereigesetzes 1996, BGBl. I Nr. 1/1997, ebenso wie deren Zustellung durch die Österreichische Staatsdruckerei GmbH. Die Kosten sind vom Berechtigungsinhaber zu tragen und werden diesem von der Österreichischen Staatsdruckerei GmbH direkt verrechnet. Die näheren Bestimmungen werden durch eine zwischen dem Bundesminister für Verkehr, Innovation und Technologie und der Österreichischen Staatsdruckerei GmbH abzuschließende Vereinbarung geregelt.
 
 ## § 207
 <!-- {"label":"§ 207","id":"NOR12149118","since":"1981-04-15"} -->
@@ -2450,3 +2452,12 @@ Verbandpäckchen verschiedener Größen
 | Anlage 29 |
 | § 206 |
 (Anm.: Anlage 29 ist als PDF dokumentiert.)
+
+## Anl. 30
+<!-- {"label":"Anl. 30","id":"NOR40054570","since":"2004-07-07","amended_by":"BGBl. II Nr. 274/2004"} -->
+
+**Anlage 30**
+**zu § 206 Abs. 3**
+**Internationales Zertifikat für Führer von Sportfahrzeugen**
+**Farbe: weiß; Format: 85 mm x 54 mm**
+(Anm.: Anlage 30 ist als PDF dokumentiert.)
