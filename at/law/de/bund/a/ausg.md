@@ -307,6 +307,24 @@ Abschnitt VII
 Andere Ausschreibungsverfahren
 § 20. In anderen Bundesgesetzen enthaltene Bestimmungen über die Ausschreibung von Funktionen und Planstellen oder Betrauungen mit Arbeitsplätzen bleiben unberührt. Darüber hinaus ist Abschnitt VIII auf die Verwendungen im Höheren und Gehobenen Dienst im Personalstand des Rechnungshofes und im Höheren, Gehobenen und Mittleren Dienst im Personalstand des Bundesministeriums für auswärtige Angelegenheiten nicht anzuwenden.
 
+## § 21
+<!-- {"label":"§ 21","id":"NOR12104042","since":"1990-01-01","amended_by":"BGBl. Nr. 665/1989"} -->
+
+Abschnitt VIII
+Besetzung von Planstellen
+(Anm.: NOV: Art. II, BGBl. Nr. 665/1989)
+§ 21. (1) Planstellen, von denen feststeht, daß sie spätestens am Jahresende des laufenden Kalenderjahres frei werden und nachbesetzt werden sollen, sind in dem am letzten Samstag des Monats Juli des jeweiligen Jahres erscheinenden „Amtsblatt zur Wiener Zeitung'' auszuschreiben. Für allfällige zusätzlich frei werdende und im Laufe des nächsten Kalenderjahres zu besetzende Planstellen sowie für neu geschaffene Planstellen hat die Ausschreibung durch Anschlag an der Amtstafel der jeweils für die Aufnahme zuständigen Dienststelle zu erfolgen.
+(2) Eine Ausschreibung nach Abs. 1 ist nicht durchzuführen:
+- 1. bei Planstellen, die mit vorhandenen Bundesbediensteten besetzt werden sollen,
+- 2. bei Funktionen, die den Ausschreibungsbestimmungen des Abschnittes II unterliegen,
+- 3. bei Tätigkeiten im Rahmen des Kabinetts eines Bundesministers oder des Büros eines Staatssekretärs oder eines anderen in den §§ 5, 6 oder 8 Abs. 1 des Bezügegesetzes, BGBl. Nr. 273/1972, angeführten obersten Organs sowie bei Bediensteten gemäß Art. 30 Abs. 5 B-VG,
+- 4. bei kurzfristigen Tätigkeiten (zB Saisonarbeitskräfte oder Urlaubsersatzkräfte).
+Streben die in den Z 3 und 4 angeführten Bediensteten eine Verwendung an, die nicht nach Z 2, 3 oder 4 von der Ausschreibung ausgenommen ist, haben sie sich abweichend von der Z 1 dem für diese Verwendung vorgesehenen Ausschreibungsverfahren zu unterziehen.
+(3) Alle Bewerber, die die Erfordernisse für die angestrebte Verwendung erfüllen, sind einer Eignungsprüfung zu unterziehen und nach Feststellung der Eignung von der zur Aufnahme zuständigen Dienststelle in die von ihr zu führenden Bewerberlisten aufzunehmen.
+(4) Die Bewerberlisten sind zur öffentlichen Einsicht aufzulegen. Sie können bei Bedarf für jede der in Betracht kommenden Verwendungsarten getrennt geführt werden. Bewerber sind nur dann zur Eignungsprüfung zuzulassen, wenn sie schriftlich ihr Einverständnis zur Aufnahme in die Bewerberliste erklären. Sie hat den Namen und das Geburtsdatum des Bewerbers sowie den Tag des Einlangens der Bewerbung zu enthalten.
+(5) Die Bewerber sind chronologisch nach dem Tag des Einlangens der Bewerbung bei der für die Aufnahme zuständigen Stelle zu reihen. Wird das Bewerbungsgesuch im Postwege eingebracht, so gilt jedoch als Datum des Einlangens das Datum des Poststempels. Jeder Bewerber ist bis zu einer allfälligen Aufnahme in den Bundesdienst - längstens jedoch ein Jahr lang ab der Bewerbung - in der Bewerberliste zu führen.
+(6) Bewerber, die die Voraussetzungen für die Aufnahme in die Bewerberliste nicht erfüllen, sind hievon formlos zu verständigen.
+
 ## § 22
 <!-- {"label":"§ 22","id":"NOR12104186","since":"1990-01-01"} -->
 
@@ -336,6 +354,11 @@ ist. Die Auswertung ist nach einem Punktesystem durchzuführen, das von der Verw
 (2) Die auf Grund der Eignungsprüfung festgestellte Eignung gilt für alle Bewerbungen um eine Planstelle für eine gleichartige Verwendung, die innerhalb von drei Jahren erfolgen.
 (3) Die im § 21 Abs. 4 angeführten Daten dürfen automationsunterstützt verarbeitet werden.
 
+## § 25
+<!-- {"label":"§ 25","id":"NOR12104043","since":"1990-01-01","amended_by":"BGBl. Nr. 665/1989"} -->
+
+§ 25. Für die Aufnahme in den Bundesdienst sind die gemäß § 23 Abs. 1 Z 1 besonders geeigneten Bewerber vor den gemäß § 23 Abs. 1 Z 2 geeigneten Bewerbern heranzuziehen. Weisen mehrere Bewerber denselben Eignungsgrad auf, so ist bei der Auswahl auf den Tag des Einlangens des Bewerbungsschreibens bei der für die Aufnahme zuständigen Dienststelle und auf das Ausmaß sozialer Bedürftigkeit Bedacht zu nehmen. Zu berücksichtigen sind auch die begünstigenden Bestimmungen der §§ 148 Abs. 6 und 7 und 186 Abs. 2 BDG 1979, des § 53 Z 3 des Vertragsbedienstetengesetzes 1948, BGBl. Nr. 86, des § 33 Abs. 8 und 9 des Wehrgesetzes 1978, BGBl. Nr. 150, des § 12 Abs. 6 und 7 des Wehrgesetzes 1978 in der Fassung der Kundmachung BGBl. Nr. 150/1978 in Verbindung mit Art. VII Abs. 1 des Wehrrechtsänderungsgesetzes 1983, BGBl. Nr. 577, und des § 6 Z 3 des Opferfürsorgegesetzes, BGBl. Nr. 183/1947. Der Bewerber hat keinen Rechtsanspruch auf Betrauung mit der ausgeschriebenen Planstelle. Er hat keine Parteistellung.
+
 ## § 26
 <!-- {"label":"§ 26","id":"NOR12104190","since":"1990-01-01"} -->
 
@@ -354,6 +377,15 @@ Abschnitt X
 <!-- {"label":"§ 28","id":"NOR12104192","since":"1990-01-01"} -->
 
 § 28. Soweit in diesem Bundesgesetz auf andere Bundesgesetze verwiesen wird, sind diese, soweit § 25 nicht ausdrücklich anderes bestimmt, in der jeweils geltenden Fassung anzuwenden.
+
+## § 29
+<!-- {"label":"§ 29","id":"NOR12104044","since":"1990-01-01","amended_by":"BGBl. Nr. 665/1989"} -->
+
+§ 29. (1) Dieses Bundesgesetz tritt mit 1. Jänner 1990 in Kraft.
+(2) Mit Ablauf des 31. Dezember 1989 tritt das Ausschreibungsgesetz, BGBl. Nr. 700/1974, zuletzt geändert durch das Bundesgesetz BGBl. Nr. 164/1986, außer Kraft.
+(3) Am Tag des Inkrafttretens dieses Bundesgesetzes anhängige Ausschreibungsverfahren sind nach den bisherigen Vorschriften zu Ende zu führen.
+(4) Verordnungen auf Grund dieses Bundesgesetzes können ab dem Tage seiner Kundmachung erlassen werden. Die Verordnungen treten frühestens mit 1. Jänner 1990 in Kraft.
+(5) Auf die Besetzung von Planstellen der Verwendungsgruppe W 3 ist Abschnitt VIII, abweichend von Abs. 1, ab 1. Juli 1990 anzuwenden.
 
 ## § 30
 <!-- {"label":"§ 30","id":"NOR12104194","since":"1990-01-01"} -->
