@@ -148,3 +148,8 @@ language_status: "official"
 <!-- {"label":"§ 6","id":"NOR40024600","since":"2001-10-26"} -->
 
 § 6. Die Verordnung über die Amtszulagen der akademischen Funktionäre gemäß UOG 1993, BGBl. II Nr. 205/1998, tritt außer Kraft.
+
+## § 7
+<!-- {"label":"§ 7","id":"NOR40040145","since":"2003-03-29","amended_by":"BGBl. II Nr. 201/2003"} -->
+
+§ 7. Die §§ 2 und 4a in der Fassung der Verordnung BGBl. II Nr. 201/2003 treten mit 1. Oktober 2002 in Kraft.
