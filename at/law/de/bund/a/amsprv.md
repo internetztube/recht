@@ -186,3 +186,8 @@ und örtlich für ganz Wien zuständig.
 <!-- {"label":"§ 9","id":"NOR40040062","since":"2003-03-15","amended_by":"BGBl. II Nr. 183a/2003"} -->
 
 § 9. § 3 Z 4 in der Fassung der Verordnung BGBl. II Nr. 183a/2003 tritt mit 17. März 2003 in Kraft.
+
+## § 10
+<!-- {"label":"§ 10","id":"NOR40056975","since":"2004-10-29","amended_by":"BGBl. II Nr. 406/2004"} -->
+
+§ 10. § 3 Z 6 in der Fassung der Verordnung BGBl. II Nr. 406/2004 tritt mit 25. Oktober 2004 in Kraft.
