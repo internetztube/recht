@@ -305,11 +305,11 @@ und dadurch ein Verdienstentgang eingetreten ist.
 (5) Dieser Paragraph findet auch auf die beim Krankentransport und bei der Desinfektion nach § 8 beschäftigten Personen Anwendung.
 
 ## § 36
-<!-- {"label":"§ 36","id":"NOR12130021","since":"1974-11-29","amended_by":"BGBl. Nr. 702/1974"} -->
+<!-- {"label":"§ 36","id":"NOR40029465","since":"2002-08-01","amended_by":"BGBl. I Nr. 65/2002"} -->
 
 **Kostenbestreitung aus dem Bundesschatz.**
 § 36. (1) Aus dem Bundesschatz sind zu bestreiten:
-- a) Aufgehoben; (durch BGBl. Nr. 151/1947, Artikel II Z 5 lit. j.)
+- a) (Anm.: aufgehoben durch BGBl. Nr. 151/1947, Artikel II Z 5 lit. j.)
 - b) die Kosten der in staatlichen Untersuchungsanstalten nach § 5 vorgenommenen Untersuchungen;
 - c) die Kosten der Vertilgung von Tieren, durch die Krankheitskeime verbreitet werden können (§ 14);
 - d) die Kosten der Überwachung und Absonderung ansteckungsverdächtiger Personen (§ 17);
@@ -321,7 +321,7 @@ und dadurch ein Verdienstentgang eingetreten ist.
 - k) die Ruhe- und Versorgungsgenüsse für Ärzte und ihre Hinterbliebenen (§ 34);
 - l) die Ruhe- und Versorgungsgenüsse für Pflegepersonen und ihre Hinterbliebenen (§ 35);
 - m) die Kosten der von den staatlichen Behörden und Organen aus Anlaß der Durchführung dieses Gesetzes zu pflegenden Amtshandlungen.
-(2) Über Ansprüche, die nach Abs. 1 erhoben werden, entscheidet der Landeshauptmann.
+(2) Über Ansprüche, die nach Abs. 1 erhoben werden, entscheidet die Bezirksverwaltungsbehörde.
 (3) Die Bundesregierung hat bei Auftreten oder Umsichgreifen von Epidemien bedürftigen Gemeinden, insbesondere in Grenzbezirken, im Bedarfsfalle Beihilfen in der Höhe von wenigstens der Hälfte der Ausgaben zu gewähren, die ihnen durch die im § 7 und § 8 vorgesehenen Maßnahmen erwachsen.
 
 ## § 37
@@ -366,15 +366,16 @@ macht sich, sofern die Tat nicht mit gerichtlicher Strafe bedroht ist, einer Ver
 § 42. Die Geldstrafen sowie der Erlös für die in Verfall erklärten Gegenstände fließen jenen Gemeinden zu, in deren Gebiet die strafbare Handlung begangen oder der in Verfall erklärte Gegenstand betreten wurde, und sind für Zwecke der öffentlichen Sanitätspflege zu verwenden.
 
 ## § 43
-<!-- {"label":"§ 43","id":"NOR12130028","since":"1947-08-22"} -->
+<!-- {"label":"§ 43","id":"NOR40029466","since":"2002-08-01","amended_by":"BGBl. I Nr. 65/2002"} -->
 
 V. HAUPTSTÜCK.
 Allgemeine Bestimmungen.
 **Behördliche Kompetenzen.**
 § 43. (1) Die Bestimmungen des Gesetzes vom 30. April 1870, RGBl. Nr. 68, betreffend die Organisation des öffentlichen Sanitätsdienstes, bleiben durch die Vorschriften des gegenwärtigen Gesetzes unberührt.
 (2) Demnach obliegen in erster Linie die Einleitung und Durchführung der im § 5 Abs. 1 bezeichneten Erhebungen und der in den §§ 7 bis 14 und 18 bezeichneten Vorkehrungen zur Verhütung ansteckender Krankheiten und ihrer Weiterverbreitung sowie auch die örtliche Mitwirkung bei allen anderen im Sinne dieses Gesetzes zu treffenden Vorkehrungen den Gemeinden im übertragenen Wirkungskreise.
-(3) Beim Auftreten von Scharlach, Diphtherie, Abdominaltyphus, Paratyphus, Flecktyphus, Blattern, Asiatischer Cholera, Pest, Ägyptischer Augenentzündung, Wutkrankheit, Bißverletzungen durch wutkranke oder wutverdächtige Tiere sowie in sonstigen Fällen dringender Gefahr sind die im § 5 Abs. 1 bezeichneten Erhebungen und die in den §§ 7 bis 14 bezeichneten Vorkehrungen auch sofort an Ort und Stelle von den zuständigen, im öffentlichen Sanitätsdienste stehenden Ärzten zu treffen. (BGBl. Nr. 449/1925, Artikel III Abs. 2.)
-(4) Die Einleitung, Durchführung und Sicherstellung sämtlicher in diesem Gesetze vorgeschriebener Erhebungen und Vorkehrungen zur Verhütung und Bekämpfung anzeigepflichtiger Krankheiten beziehungsweise die Überwachung und Förderung der in erster Linie von den Gemeinden oder im Sinne des Abs. 3 von den zuständigen Sanitätsorganen getroffenen Vorkehrungen sind Aufgabe der zur Handhabung des staatlichen Wirkungskreises in Sanitätsangelegenheiten berufenen Behörden der allgemeinen staatlichen Verwaltung. (Übergangsgesetz vom 1. Oktober 1920 in der Fassung BGBl. Nr. 368/1925, § 8 Abs. 5 Eingang und lit. a.)
+(3) Beim Auftreten von Scharlach, Diphtherie, Abdominaltyphus, Paratyphus, Flecktyphus, Blattern, Asiatischer Cholera, Pest, Ägyptischer Augenentzündung, Wutkrankheit, Bißverletzungen durch wutkranke oder wutverdächtige Tiere sowie in sonstigen Fällen dringender Gefahr sind die im § 5 Abs. 1 bezeichneten Erhebungen und die in den §§ 7 bis 14 bezeichneten Vorkehrungen auch sofort an Ort und Stelle von den zuständigen, im öffentlichen Sanitätsdienste stehenden Ärzten zu treffen.
+(4) Die Einleitung, Durchführung und Sicherstellung sämtlicher in diesem Gesetze vorgeschriebener Erhebungen und Vorkehrungen zur Verhütung und Bekämpfung anzeigepflichtiger Krankheiten beziehungsweise die Überwachung und Förderung der in erster Linie von den Gemeinden oder im Sinne des Abs. 3 von den zuständigen Sanitätsorganen getroffenen Vorkehrungen sind Aufgabe der Bezirksverwaltungsbehörde.
+(5) Gegen Bescheide der Bezirksverwaltungsbehörde kann Berufung an den unabhängigen Verwaltungssenat des Landes erhoben werden.
 
 ## § 44
 <!-- {"label":"§ 44","id":"NOR12130029","since":"1947-08-22"} -->
