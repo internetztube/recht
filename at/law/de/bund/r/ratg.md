@@ -13,7 +13,7 @@ language_status: "official"
 # Rechtsanwaltstarifgesetz
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR40016640","since":"1969-07-01"} -->
+<!-- {"label":"§ 1","id":"NOR40023510","since":"2002-01-01","amended_by":"BGBl. I Nr. 132/2001"} -->
 
 Gegenstand des Tarifs
 § 1. (1) Die Rechtsanwälte haben im zivilgerichtlichen Verfahren und im schiedsrichterlichen Verfahren nach den §§ 577 ff. der Zivilprozeßordnung sowie in Strafverfahren über eine Privatanklage und für die Vertretung von Privatbeteiligten Anspruch auf Entlohnung nach Maßgabe der folgenden Bestimmungen und des angeschlossenen, einen Bestandteil dieses Bundesgesetzes bildenden Tarifs.
@@ -69,7 +69,7 @@ Bemessungsgrundlage
 (3) Ansprüche auf Leistung von Ehegattenunterhalt oder Kindesunterhalt einschließlich der Ansprüche auf Leistung des einstweiligen Unterhalts sind mit dem Einfachen der Jahresleistung zu bewerten. Abs. 1 letzter Satz und Abs. 2 gelten sinngemäß.
 
 ## § 10
-<!-- {"label":"§ 10","id":"NOR40016649","since":"1999-06-01","amended_by":"BGBl. I Nr. 71/1999"} -->
+<!-- {"label":"§ 10","id":"NOR40023514","since":"2002-01-01","amended_by":"BGBl. I Nr. 132/2001"} -->
 
 § 10. Der Gegenstand ist zu bewerten:
 1. in Streitigkeiten über Besitzstörungsklagen . mit 8 000 S;
@@ -137,12 +137,12 @@ Bezirksgerichte fallen ...................... mit 30 000 S,
 b) wegen anderer Vergehen und wegen Verbrechen . mit 60 000 S.
 
 ## § 11
-<!-- {"label":"§ 11","id":"NOR40022112","since":"2001-08-08","amended_by":"BGBl. I Nr. 98/2001"} -->
+<!-- {"label":"§ 11","id":"NOR40023516","since":"2002-01-01","amended_by":"BGBl. I Nr. 132/2001"} -->
 
 § 11. Bei Anträgen auf Kostenbestimmung und bei Kostenrekursen dient als Bemessungsgrundlage gegenüber dem Gegner der Kostenbetrag, dessen Zuspruch oder Aberkennung ersiegt wird, gegenüber der eigenen Partei der Betrag, dessen Zuspruch oder Aberkennung beantragt wird. Übersteigt der ersiegte oder aberkannte Kostenbetrag nicht 1 300 S, so besteht gegenüber dem Gegner nur ein Anspruch auf Ersatz der Barauslagen. Erster und zweiter Satz gelten sinngemäß auch für Kostenrekursbeantwortungen.
 
 ## § 12
-<!-- {"label":"§ 12","id":"NOR40016651","since":"1981-03-10","amended_by":"BGBl. Nr. 116/1981"} -->
+<!-- {"label":"§ 12","id":"NOR40023518","since":"2002-01-01","amended_by":"BGBl. I Nr. 132/2001"} -->
 
 § 12. (1) Bei Geltendmachung mehrerer Ansprüche in derselben Klage sind die Werte der Streitgegenstände zusammenzurechnen. Dasselbe gilt für die Dauer der Verbindung mehrerer Rechtsstreite und für die Verbindung von Klage und Widerklage zur gemeinsamen Verhandlung.
 (2) Wird über mehrere in derselben Klage erhobene Ansprüche getrennt verhandelt, so ist während der Dauer der Trennung für jede der getrennten Verhandlungen der entsprechende Teilwert maßgebend.
@@ -173,7 +173,7 @@ eigeschränkt wird.
 (Anm.: Abs. 2 aufgehoben durch BGBl. Nr. 519/1995)
 
 ## § 14
-<!-- {"label":"§ 14","id":"NOR40016653","since":"1981-03-10","amended_by":"BGBl. Nr. 116/1981"} -->
+<!-- {"label":"§ 14","id":"NOR40023520","since":"2002-01-01","amended_by":"BGBl. I Nr. 132/2001"} -->
 
 § 14. Läßt sich die Bemessungsgrundlage nicht nach den vorhergehenden Bestimmungen ermitteln, so sind folgende Werte zugrunde zu legen:
 a) in Rechtssachen vor dem Gerichtshof, die vom Senat
@@ -235,7 +235,7 @@ Auslagen
 § 22. Im Zivilprozeß und im Exekutions(Sicherungs)verfahren werden Schriftsätze nur dann abgesondert entlohnt, wenn sie mit anderen Schriftsätzen nicht verbunden werden können oder das Gericht ihre abgesonderte Anbringung als notwendig oder als zweckmäßig erkennt.
 
 ## § 23
-<!-- {"label":"§ 23","id":"NOR40016662","since":"1998-01-01","amended_by":"BGBl. I Nr. 140/1997"} -->
+<!-- {"label":"§ 23","id":"NOR40023522","since":"2002-01-01","amended_by":"BGBl. I Nr. 132/2001"} -->
 
 Einheitssatz für Nebenleistungen
 § 23. (1) Bei Entlohnung von Leistungen, die unter die Tarifposten 1, 2, 3, 4 oder 7 fallen, gebührt an Stelle aller unter die Tarifposten 5, 6 und 8 fallenden Nebenleistungen und an Stelle des Ersatzes für die Postgebühren im Inland ein Einheitssatz.
@@ -250,7 +250,7 @@ Einheitssatz für Nebenleistungen
 (10) Der Abs. 9 gilt nicht für Berufungsverfahren, in denen § 501 Abs. 1 ZPO anzuwenden ist.
 
 ## § 23a
-<!-- {"label":"§ 23a","id":"NOR40019027","since":"2001-07-01","amended_by":"BGBl. II Nr. 227/2001"} -->
+<!-- {"label":"§ 23a","id":"NOR40023523","since":"2002-01-01","amended_by":"BGBl. I Nr. 132/2001"} -->
 
 **Erhöhung der Entlohnung im elektronischen Rechtsverkehr**
 § 23a. Wird der das Verfahren einleitende Schriftsatz im Weg des elektronischen Rechtsverkehrs eingebracht, so gebührt dem Rechtsanwalt dafür eine Erhöhung der Entlohnung von 44 S; dieser Betrag ist bei der Bemessung des Einheitssatzes (§ 23) und des Streitgenossenzuschlags (§ 15) nicht zu berücksichtigen.
@@ -267,7 +267,7 @@ Einheitssatz für Nebenleistungen
 (2) In den im Abs. 1 genannten Fällen können die Kosten in der Weise verzeichnet werden, daß der Ersatz der Kosten nach dem Normalkostentarif verlangt wird.
 
 ## § 25
-<!-- {"label":"§ 25","id":"NOR40016665","since":"1995-10-01","amended_by":"BGBl. Nr. 519/1995"} -->
+<!-- {"label":"§ 25","id":"NOR40023525","since":"2002-01-01","amended_by":"BGBl. I Nr. 132/2001"} -->
 
 Festsetzung von Zuschlägen
 § 25. Der Bundesminister für Justiz wird ermächtigt, im Einvernehmen mit dem Hauptausschuß des Nationalrates, durch Verordnung zu den im Tarif als Entlohnung des Rechtsanwaltes angeführten festen Beträgen und zu dem im § 23a angeführten Betrag einen Zuschlag festzusetzen, wenn und soweit dies notwendig ist, um den Rechtsanwälten eine den geänderten wirtschaftlichen Verhältnissen entsprechende angemessene Entlohnung zu sichern. Die sich hienach ergebende Entlohnung ist in der Verordnung festzustellen; die Beträge sind auf volle Schilling aufzurunden.
@@ -299,8 +299,19 @@ Schluß- und Übergangsbestimmungen
 - 9. Art. II Z 8 (TP 3D Rechtsanwaltstarifgesetz) ist auf Verfahren anzuwenden, bei denen der Scheidungsantrag nach dem 31. Mai 1999 bei Gericht eingebracht wurde.
 (Anm.: Z 10 und 11 betreffen andere Rechtsvorschriften)
 
+## Art. 96
+<!-- {"label":"Art. 96","id":"NOR40022114","since":"2002-01-01"} -->
+
+**Artikel 96**
+**In-Kraft-Treten, Übergangsbestimmungen**
+**(Anm.: aus BGBl. I Nr. 98/2001, zu § 11 und Anlage 1, BGBl. Nr. 189/1969)**
+- 1. Die Bestimmungen dieses Abschnitts treten – soweit im Folgenden nichts anderes bestimmt ist – mit 1. Jänner 2002 in Kraft.
+(Anm.: Z 2 bis 25 betrifft andere Rechtsvorschriften)
+- 26. Die Art. 76 (RATG) sowie 94 Z 3, 6, 19 und 20 (§§ 69, 220 Abs. 3, 521 Abs. 1, 521a Abs. 1 ZPO) treten nach Ablauf des Tages der Kundmachung dieses Bundesgesetzes in Kraft. Art. 76 (RATG) sowie die §§ 521 und 521a ZPO in der Fassung dieses Bundesgesetzes sind anzuwenden, wenn die angefochtene Entscheidung nach diesem Zeitpunkt ergangen ist.
+(Anm.: Z 27 bis 30 betrifft andere Rechtsvorschriften)
+
 ## Anl. 1
-<!-- {"label":"Anl. 1","id":"NOR40022113","since":"2001-08-08","amended_by":"BGBl. I Nr. 98/2001"} -->
+<!-- {"label":"Anl. 1","id":"NOR40023529","since":"2002-01-01","amended_by":"BGBl. I Nr. 132/2001"} -->
 
 **Tarif**
 **Tarifpost 1**

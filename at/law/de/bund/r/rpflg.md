@@ -136,7 +136,7 @@ language_status: "official"
 (2) Der Gerichtsbeamte hat die Urkunde, mit der ihm die Befugnis zur Besorgung von Geschäften der Gerichtsbarkeit übertragen wurde, binnen drei Tagen nach Zustellung des Bescheides im Dienstweg dem Bundesministerium für Justiz zurückzustellen.
 
 ## § 16
-<!-- {"label":"§ 16","id":"NOR12035829","since":"1992-03-01","amended_by":"BGBl. Nr. 628/1991"} -->
+<!-- {"label":"§ 16","id":"NOR40022115","since":"2002-01-01","amended_by":"BGBl. I Nr. 98/2001"} -->
 
 **II. ABSCHNITT**
 **Wirkungskreis des Rechtspflegers**
@@ -149,7 +149,7 @@ language_status: "official"
 - 3. die Aufhebung einer von einem Rechtspfleger erteilten Bestätigung der Rechtskraft und der Vollstreckbarkeit;
 - 4. die Entscheidung über Anträge auf Bewilligung der Verfahrenshilfe, wenn sie für ein Verfahren vor dem Rechtspfleger begehrt wird;
 - 5. die Vornahme von Amtshandlungen auf Grund eines Rechtshilfeersuchens eines inländischen Gerichtes oder einer inländischen Behörde;
-- 6. die Verhängung von Ordnungsstrafen bis zum Betrag von 2 000 S.
+- 6. die Verhängung von Ordnungsstrafen bis zum Betrag von 200 Euro.
 (2) Dem Richter bleiben stets vorbehalten:
 - 1. die Berichte an vorgesetzte Behörden;
 - 2. die Schreiben an österreichische Vertretungsbehörden im Ausland, an ausländische Vertretungsbehörden im Inland, an andere ausländische Behörden und an zwischenstaatliche Organisationen;
@@ -177,23 +177,23 @@ language_status: "official"
 - 2. die Festsetzung des Schadens sowie die Auferlegung einer Mutwillensstrafe nach § 54g EO.
 
 ## § 17a
-<!-- {"label":"§ 17a","id":"NOR12039595","since":"1997-10-01","amended_by":"BGBl. I Nr. 114/1997"} -->
+<!-- {"label":"§ 17a","id":"NOR40022116","since":"2002-01-01","amended_by":"BGBl. I Nr. 98/2001"} -->
 
 **Wirkungskreis in Insolvenzsachen**
 § 17a. (1) Der Wirkungskreis in Insolvenzsachen umfaßt die Geschäfte in Konkurssachen vor dem Bezirksgericht.
 (2) Dem Richter bleiben vorbehalten:
-- 1. Konkursverfahren, in denen die Aktiven den Betrag von 500 000 S voraussichtlich übersteigen,
+- 1. Konkursverfahren, in denen die Aktiven den Betrag von 50 000 Euro voraussichtlich übersteigen,
 - 2. Beschlüsse nach dem § 213 Abs. 2 bis 4 KO,
 - 3. Entscheidungen, inwieweit für eine Forderung ein Stimmrecht zu gewähren ist.
 
 ## § 18
-<!-- {"label":"§ 18","id":"NOR12037303","since":"1995-01-01","amended_by":"BGBl. Nr. 974/1993"} -->
+<!-- {"label":"§ 18","id":"NOR40022117","since":"2002-01-01","amended_by":"BGBl. I Nr. 98/2001"} -->
 
 **Wirkungskreis in Verlassenschaftssachen**
 § 18. (1) Der Wirkungskreis in Verlassenschaftssachen umfaßt die Geschäfte der Verlassenschaftsabhandlung.
 (2) Dem Richter bleiben vorbehalten:
 - 1. die Erledigung von Verlassenschaftssachen, wenn
-  - a) die Aktiven des Nachlasses voraussichtlich den Betrag von 1 Million Schilling übersteigen,
+  - a) die Aktiven des Nachlasses voraussichtlich den Betrag von 100 000 Euro übersteigen,
   - b) es sich um den Nachlaß eines protokollierten Einzelkaufmannes oder eines Geschäftsführers einer offenen Handelsgesellschaft oder einer Kommanditgesellschaft handelt,
   - c) bei der Abhandlung besondere Erbteilungsvorschriften hinsichtlich bäuerlicher Liegenschaften anzuwenden sind,
   - d) der Erblasser nicht österreichischer Staatsbürger war oder seinen gewöhnlichen Aufenthalt im Ausland hatte,
@@ -203,7 +203,7 @@ language_status: "official"
 - 2. die Anordnung von Zwangsmaßnahmen nach § 19 des Gesetzes über das gerichtliche Verfahren in Rechtsangelegenheiten außer Streitsachen.
 
 ## § 19
-<!-- {"label":"§ 19","id":"NOR40013307","since":"2001-07-01","amended_by":"BGBl. I Nr. 135/2000"} -->
+<!-- {"label":"§ 19","id":"NOR40022118","since":"2002-01-01","amended_by":"BGBl. I Nr. 98/2001"} -->
 
 **Wirkungskreis in Pflegschaftssachen**
 § 19. (1) Der Wirkungskreis in Pflegschaftssachen umfaßt:
@@ -215,7 +215,7 @@ geschaffenen Exekutionstitels über Unterhaltsbeiträge;
 - 1. Verfahren zur Feststellung der Rechtsunwirksamkeit eines Vaterschaftsanerkenntnisses, zur Ehelicherklärung, zur Erklärung der Ehemündigkeit, zur Entscheidung über das Vorliegen der notwendigen Einsichts- und Urteilsfähigkeit oder Geschäftsfähigkeit, zur Genehmigung eines Pflegevertrages oder einer späteren Namensgebung, zur Bewilligung der Annahme an Kindesstatt sowie zum Widerruf der Bewilligung oder zur Aufhebung der Wahlkindschaft;
 - 2. Verfahren zur Regelung und zur Entziehung einzelner oder aller aus den familienrechtlichen Beziehungen erfließenden rein persönlichen Rechte und Pflichten - ausgenommen die Aufnahme von und die Entscheidung über Vereinbarungen über den persönlichen Verkehr eines Elternteiles (von Großeltern) mit seinem Kind (ihrem Enkelkind) und von Vereinbarungen der Eltern gemäß § 177 Abs. 1 ABGB - sowie die Verfahren zur Ersetzung von Einwilligungen und Zustimmungen;
 - 3. die Genehmigung von Vertretungshandlungen und Einwilligungen von gesetzlichen Vertretern, Sachwaltern und Kuratoren, ausgenommen die Ermächtigung zur Erhebung von Klagen auf Feststellung der Vaterschaft und von Klagen auf Leistung des Unterhalts sowie die Genehmigung von Unterhaltsvereinbarungen;
-- 4. die Überwachung der Anlegung, der Verwaltung und der Veränderung am Stand des Vermögens eines Minderjährigen oder sonstigen Pflegebefohlenen, wenn der Wert des Vermögens 500 000 S übersteigt;
+- 4. die Überwachung der Anlegung, der Verwaltung und der Veränderung am Stand des Vermögens eines Minderjährigen oder sonstigen Pflegebefohlenen, wenn der Wert des Vermögens 100 000 Euro übersteigt;
 - 5. die Entscheidungen über den Ersatz zu Unrecht geleisteten vorläufigen Unterhalts gemäß § 399b EO sowie über den Ersatz zu Unrecht gewährter Unterhaltsvorschüsse auf Antrag des Präsidenten des Oberlandesgerichtes und über die unmittelbare Rückzahlungspflicht an den Bund;
 - 6. die Anordnung von Zwangsmaßnahmen nach § 19 des Gesetzes über das gerichtliche Verfahren in Rechtsangelegenheiten außer Streitsachen;
 - 7. Verfahren zur Bestellung oder Enthebung
@@ -244,18 +244,18 @@ geschaffenen Exekutionstitels über Unterhaltsbeiträge;
 (2) Der Wirkungskreis in Schiffsregistersachen umfaßt die Geschäfte des Seeschiffahrts-, Binnenschiffahrts- und Schiffbauregisters.
 
 ## § 22
-<!-- {"label":"§ 22","id":"NOR12039875","since":"1998-01-01","amended_by":"BGBl. I Nr. 140/1997"} -->
+<!-- {"label":"§ 22","id":"NOR40022119","since":"2002-01-01","amended_by":"BGBl. I Nr. 98/2001"} -->
 
 **Wirkungskreis in Sachen des Firmenbuchs**
 § 22. (1) Der Wirkungskreis in Sachen des Firmenbuchs umfaßt alle mit seiner Führung zusammenhängenden Geschäfte.
 (2) Dem Richter bleiben vorbehalten:
 - 1. der Beschluß über die erste Eintragung
   - a) der im § 2 Z 6, 8, 9 und 11 FBG genannten Rechtsträger, soweit sich die Eintragung nicht auf die Zweigniederlassung des Rechtsträgers bezieht;
-  - b) einer Gesellschaft mit beschränkter Haftung mit einem Stammkapital ab einer Million Schilling;
+  - b) einer Gesellschaft mit beschränkter Haftung mit einem Stammkapital ab 70 000 Euro;
   - c) einer Zweigniederlassung einer ausländischen Gesellschaft mit beschränkter Haftung;
   - d) einer Privatstiftung;
 - 2. Beschlüsse über die Eintragungen
-  - a) von Änderungen einer Satzung, eines Gesellschaftsvertrags, eines Genossenschaftsvertrags und einer Stiftungsurkunde, mit Ausnahme von Änderungen eines Gesellschaftsvertrags einer Gesellschaft mit beschränkter Haftung mit einem Stammkapital von weniger als einer Million Schilling,
+  - a) von Änderungen einer Satzung, eines Gesellschaftsvertrags, eines Genossenschaftsvertrags und einer Stiftungsurkunde, mit Ausnahme von Änderungen eines Gesellschaftsvertrags einer Gesellschaft mit beschränkter Haftung mit einem Stammkapital von weniger als 70 000 Euro,
   - b) der Auflösung von Kapitalgesellschaften, Genossenschaften, Versicherungsvereinen auf Gegenseitigkeit und Privatstiftungen, ausgenommen die Fälle, in denen die Auflösung schon auf Grund gesetzlicher Vorschriften erfolgt ist,
   - c) der Nichtigkeit von Hauptversammlungs-, Generalversammlungs- und Gesellschafterbeschlüssen sowie von Beschlüssen des obersten Organs eines Versicherungsvereins auf Gegenseitigkeit;
 - 3. die Entscheidung über die gerichtliche Bestellung und Abberufung von
@@ -529,3 +529,14 @@ geschaffenen Exekutionstitels über Unterhaltsbeiträge;
 (14) Soweit in diesem Bundesgesetz auf Bestimmungen anderer Bundesgesetze verwiesen wird, sind diese in ihrer jeweils geltenden Fassung anzuwenden.
 (15) Verordnungen nach diesem Bundesgesetz können bereits ab dem auf seine Kundmachung folgenden Tag erlassen werden. Sie dürfen jedoch frühestens mit diesem Bundesgesetz in Kraft treten.
 (Anm.: Abs. 16 betrifft andere Rechtsvorschrift)
+
+## Art. 96
+<!-- {"label":"Art. 96","id":"NOR40022120","since":"2002-01-01"} -->
+
+**Artikel 96**
+**In-Kraft-Treten, Übergangsbestimmungen**
+(Anm.: aus BGBl. I Nr. 98/2001, zu den §§ 17a, 18 und 22, BGBl. Nr. 560/1985)
+- 1. Die Bestimmungen dieses Abschnitts treten soweit im Folgenden nichts anderes bestimmt ist mit 1. Jänner 2002 in Kraft.
+(Anm.: Z 2 bis 12 betreffen andere Rechtsvorschriften)
+- 13. Die Art. 49 Z 1 und 2 (§§ 54b Abs. 1 Z 2, 54g EO), 59 (Jurisdiktionsnorm), 77 Z 2, 3 und 5 (§§ 17a Abs. 2 Z 1, 18 Abs. 2 Z 1 lit. a, 22 Abs. 2 Z 1 lit. b und Z 2 lit. a RPflG) sowie 94 Z 1, 2, 9 und 11 (§§ 27 Abs. 1 und Abs. 3, 29 Abs. 1, 448 Abs. 1, 451 Abs. 1 ZPO) sind auf Verfahren anzuwenden, in denen die Klage oder der verfahrenseinleitende Antrag bei Gericht nach dem 31. Dezember 2001 angebracht wird.
+(Anm.: Z 14 bis 30 betreffen andere Rechtsvorschriften)
