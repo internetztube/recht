@@ -123,7 +123,7 @@ in begründeten Ausnahmefällen absehen.
 (4) Abweichend vom Abs. 1 Z 4 gilt für Vertragsbedienstete der Entlohnungsgruppen v5, v4, h5, h4, e, d, p 5 und p 4 ein Lebensalter von mindestens 15 Jahren oder die Erfüllung der Schulpflicht. Eine Nachsicht von diesem Erfordernis ist nicht zulässig.
 
 ## § 3a
-<!-- {"label":"§ 3a","id":"NOR12100161","since":"1984-01-01","amended_by":"BGBl. Nr. 657/1983"} -->
+<!-- {"label":"§ 3a","id":"NOR40033160","since":"2002-07-01","amended_by":"BGBl. I Nr. 100/2002"} -->
 
 Übernahme aus einem anderen Bundesdienstverhältnis
 § 3a. Wird ein Bediensteter aus einem Bundesdienstverhältnis, auf das die Bestimmungen dieses Bundesgesetzes nicht anzuwenden waren, in ein Dienstverhältnis übernommen, das in den Anwendungsbereich dieses Bundesgesetzes fällt, so ist er vom Zeitpunkt der Übernahme an so zu behandeln, als ob er schon während der Zeit des früheren Dienstverhältnisses Vertragsbediensteter nach diesem Bundesgesetz gewesen wäre. Auf die Berücksichtigung dieser Zeit für die Bemessung der Abfertigung im nachfolgenden Dienstverhältnis ist jedoch § 35 Abs. 5 Z 3 anzuwenden.
@@ -1010,7 +1010,7 @@ Sie hat, wenn sie nach Wochen bemessen ist, mit dem Ablauf einer Woche, wenn sie
 (5) Ein wichtiger Grund, der den Dienstnehmer zur vorzeitigen Auflösung des Dienstverhältnisses (Austritt) berechtigt, liegt insbesondere vor, wenn der Vertragsbedienstete zur Dienstleistung unfähig wird oder die Dienstleistung ohne Schaden für seine Gesundheit nicht mehr fortsetzen kann.
 
 ## § 35
-<!-- {"label":"§ 35","id":"NOR40031227","since":"2002-01-01","amended_by":"BGBl. I Nr. 87/2002"} -->
+<!-- {"label":"§ 35","id":"NOR40033161","since":"2002-07-01","amended_by":"BGBl. I Nr. 100/2002"} -->
 
 Abfertigung
 § 35. (1) Dem Vertragsbediensteten gebührt beim Enden des Dienstverhältnisses nach Maßgabe der folgenden Bestimmungen eine Abfertigung.
@@ -1550,7 +1550,7 @@ Der Anspruch nach Z 2 ist bei sonstigem Anspruchsverlust spätestens vor Ablauf 
 (2) Die Kündigungsfrist beträgt für beide Teile einen Monat und hat mit dem Ablauf eines Kalendermonates zu enden. § 33a ist auf die Vertragslehrer des Entlohnungsschemas II L nicht anzuwenden.
 
 ## § 49
-<!-- {"label":"§ 49","id":"NOR12110795","since":"1996-01-01"} -->
+<!-- {"label":"§ 49","id":"NOR12100169","since":"1984-01-01","amended_by":"BGBl. Nr. 657/1983"} -->
 
 Abfertigung der Vertragslehrer
 § 49. (1) § 35 Abs. 2 Z 1 ist nicht anzuwenden, wenn das Dienstverhältnis auf die Dauer von Unterrichtsperioden (§ 38 Abs. 2) eingegangen und ohne Unterbrechung erneuert oder verlängert wurde. Schulferien gelten dabei nicht als Unterbrechung im Sinne dieser Bestimmung.
@@ -1628,7 +1628,7 @@ Sonderbestimmungen für akademische Funktionäre
 (7) Der Anspruch auf diese Freistellung ist bis zum dritten auf die Beendigung der Ausübung der akademischen Funktion folgenden Studienjahr geltend zu machen und möglichst ein Jahr vor dem beabsichtigten Antritt anzumelden.
 
 ## § 49f
-<!-- {"label":"§ 49f","id":"NOR40019842","since":"2001-09-30","amended_by":"BGBl. I Nr. 87/2001"} -->
+<!-- {"label":"§ 49f","id":"NOR40033167","since":"2002-07-01","amended_by":"BGBl. I Nr. 100/2002"} -->
 
 2. Unterabschnitt
 Professoren
@@ -1712,7 +1712,7 @@ Entgelt
 (6) Mit dem Entgelt sind auch alle mengenmäßigen und zeitlichen Mehrleistungen abgegolten, ausgenommen sind ärztliche, zahnärztliche und tierärztliche Journal- und Bereitschaftsdienste sowie Dienstleistungen in deren Rahmen. Ausgenommen sind weiters Tätigkeiten im Rahmen der Teilrechtsfähigkeit der Universität (Universität der Künste), soweit hiefür eine gesonderte Abgeltung (§ 49c Abs. 4) erfolgt. Für außergewöhnliche Leistungen können jederzeit widerrufbare Leistungsprämien zuerkannt werden.
 
 ## § 49k
-<!-- {"label":"§ 49k","id":"NOR40031266","since":"2002-01-01","amended_by":"BGBl. I Nr. 87/2002"} -->
+<!-- {"label":"§ 49k","id":"NOR40033170","since":"2002-07-01","amended_by":"BGBl. I Nr. 100/2002"} -->
 
 Abfertigung
 § 49k. (1) Bei Beendigung des Dienstverhältnisses durch Zeitablauf gebührt dem Vertragsprofessor abweichend von § 35 Abs. 2 Z 1 eine Abfertigung, sofern er zu diesem Zeitpunkt wenigstens eine ununterbrochene fünfjährige tatsächliche Verwendung in dieser Funktion aufweist. Zeiten, in denen der Professor nach § 49d freigestellt war, Zeiten eines Beschäftigungsverbotes nach den §§ 3 bis 5 MSchG und einer Karenz nach dem MSchG oder dem VKG sind in die tatsächliche Verwendungsdauer einzurechnen.
@@ -1727,7 +1727,7 @@ Abfertigung
 (6) Auf die Abfertigung von Universitätsprofessoren ist § 35 anzuwenden.
 
 ## § 49l
-<!-- {"label":"§ 49l","id":"NOR40019849","since":"2001-09-30","amended_by":"BGBl. I Nr. 87/2001"} -->
+<!-- {"label":"§ 49l","id":"NOR40033171","since":"2002-07-01","amended_by":"BGBl. I Nr. 100/2002"} -->
 
 3. Unterabschnitt
 Assistenten
@@ -1794,7 +1794,7 @@ Dienstzeit
 (5) Die vom Assistenten erbrachten wissenschaftlichen (künstlerischen) Leistungen sind nach Maßgabe besonderer Rechtsvorschriften im Rahmen einer späteren Grundausbildung für eine andere Verwendung im Bundesdienst angemessen zu berücksichtigen. Hiebei ist auf Antrag des Assistenten die Stellungnahme eines von ihm namhaft gemachten Experten einzuholen.
 
 ## § 49q
-<!-- {"label":"§ 49q","id":"NOR40019855","since":"2001-09-30","amended_by":"BGBl. I Nr. 87/2001"} -->
+<!-- {"label":"§ 49q","id":"NOR40031269","since":"2002-07-01","amended_by":"BGBl. I Nr. 87/2002"} -->
 
 Entgelt
 § 49q. (1) Das jährliche Bruttoentgelt bei Vollbeschäftigung beträgt
@@ -1807,6 +1807,9 @@ Entgelt
 - 3. für Assistenten in ärztlicher oder zahnärztlicher Verwendung im Klinischen Bereich einer Medizinischen Fakultät
   - a) 600 000 S (ab 1. Jänner 2002 43 952,5 Euro),
   - b) 700 000 S (ab 1. Jänner 2002 51 278,0 Euro), wenn der Assistent Lehrveranstaltungen gemäß § 49n Abs. 3 im Ausmaß von durchschnittlich vier Semesterstunden abhält.
+(1a) Für die Dauer der Wirksamkeit einer Vereinbarung gemäß § 3 Abs. 4 und § 4 KA-AZG, die die nach diesen Bestimmungen zulässigen Arbeitszeitgrenzen voll ausschöpft, tritt an die Stelle
+- 1. des Betrages im Abs. 1 Z 3 lit. a der Betrag 45 260,5 €,
+- 2. des Betrages im Abs. 1 Z 3 lit. b der Betrag 52 586,0 €.
 (2) Bei Teilbeschäftigung gebührt nach § 21 der entsprechende Anteil.
 (3) Das Jahresentgelt ist in 14 gleiche Teile zu teilen, zwölf davon sind als Monatsentgelt, zwei als Sonderzahlungen nach § 8a Abs. 2 auszuzahlen.
 (4) Wird der Assistent nur während eines Teiles des Jahres verwendet, ist das Entgelt anteilig zu kürzen. Wird der Assistent während eines Kalenderjahres teils im Klinischen, teils im nichtklinischen Bereich als Arzt verwendet, gebührt das Entgelt gemäß Abs. 1 Z 2 und 3 anteilig nach der Dauer der Verwendung im jeweiligen Bereich.
@@ -1815,7 +1818,7 @@ Entgelt
 (7) Wird ein Assistent in eine andere Entlohnungsgruppe überstellt, so ist der für die neue Entlohnungsgruppe geltende Vorrückungsstichtag so zu ermitteln, als ob der Vertragsbedienstete in diesem Zeitpunkt in die neue Entlohnungsgruppe aufgenommen worden wäre. § 15a ist sinngemäß anzuwenden.
 
 ## § 49r
-<!-- {"label":"§ 49r","id":"NOR40031271","since":"2002-01-01","amended_by":"BGBl. I Nr. 87/2002"} -->
+<!-- {"label":"§ 49r","id":"NOR40033174","since":"2002-07-01","amended_by":"BGBl. I Nr. 100/2002"} -->
 
 Abfertigung
 § 49r. (1) Bei Beendigung des Dienstverhältnisses durch Zeitablauf gebührt dem Assistenten abweichend von § 35 Abs. 2 Z 1 eine Abfertigung im Ausmaß von 40% des für ein volles Jahr gebührenden Bruttoentgelts, sofern er zu diesem Zeitpunkt wenigstens eine ununterbrochene vierjährige tatsächliche Verwendung in dieser Funktion aufweist. Zeiten, in denen der Assistent nach § 49d freigestellt war, Zeiten eines Beschäftigungsverbotes nach den §§ 3 bis 5 MSchG und einer Karenz nach dem MSchG oder dem VKG sind in die tatsächliche Verwendungsdauer einzurechnen.
@@ -1902,7 +1905,7 @@ der Semesterstunde anzurechnen.
 (7) Im Falle der Überstellung in die Entlohnungsgruppe u1 richten sich die Entlohnungsstufe und der nächste Vorrückungstermin nach dem Vorrückungsstichtag und der Zeit, die für die Vorrückung gemäß Abs. 2 dritter Satz maßgebend gewesen wäre. Zeiten, in denen die Vorrückung in der früheren Entlohnungsgruppe gehemmt gewesen ist, sind nicht zu berücksichtigen. Im Falle der Überstellung aus einer in § 15 Abs. 2 Z 3 angeführten Entlohnungsgruppe ist von einer um vier Jahre verbesserten besoldungsrechtlichen Stellung auszugehen.
 
 ## § 50
-<!-- {"label":"§ 50","id":"NOR12117478","since":"1999-10-01","amended_by":"BGBl. I Nr. 127/1999"} -->
+<!-- {"label":"§ 50","id":"NOR40033176","since":"2002-07-01","amended_by":"BGBl. I Nr. 100/2002"} -->
 
 Abschnitt III
 Sonderbestimmungen für Vertragslehrer und Vertragsassistenten an
@@ -2065,24 +2068,24 @@ Abgeltung der Lehr- und Prüfungstätigkeit
 § 54d. § 53a des Gehaltsgesetzes 1956 ist auf einen Vertragsassistenten, der eine der aufgezählten akademischen Funktionen gemäß UOG 1993 oder KUOG ausübt, anzuwenden.
 
 ## § 54e
-<!-- {"label":"§ 54e","id":"NOR40019872","since":"2002-01-01","amended_by":"BGBl. I Nr. 87/2001"} -->
+<!-- {"label":"§ 54e","id":"NOR40031277","since":"2002-07-01","amended_by":"BGBl. I Nr. 87/2002"} -->
 
 Vergütung für die Erfüllung von ärztlichen oder
 zahnärztlichen Aufgaben im Rahmen einer öffentlichen
 Krankenanstalt
-§ 54e. (1) Den an der Universität in ärztlicher oder zahnärztlicher Verwendung stehenden Vertragsassistenten gebührt für ihre Mitwirkung gemäß § 155 Abs. 5 BDG 1979 eine monatliche Vergütung. Die Vergütung beträgt 297,4 Euro.
+§ 54e. (1) Den an der Universität in ärztlicher oder zahnärztlicher Verwendung stehenden Vertragsassistenten gebührt für ihre Mitwirkung gemäß § 155 Abs. 5 BDG 1979 eine monatliche Vergütung. Die Vergütung beträgt 297,4 Euro. Diese Vergütung erhöht sich für die Dauer der Wirksamkeit einer Vereinbarung gemäß § 3 Abs. 4 und § 4 KA-AZG, die die nach diesen Bestimmungen zulässigen Arbeitszeitgrenzen voll ausschöpft, auf 406,4 €.
 (2) Der Anspruch auf die Vergütung nach Abs. 1 wird durch einen Urlaub oder eine Freistellung gemäß § 160 BDG 1979, während dessen (derer) der Vertragsassistent den Anspruch auf Monatsentgelt behält, oder eine Dienstverhinderung auf Grund eines Dienstunfalles nicht berührt. Unterbleibt die Mitwirkung an den im Abs. 1 genannten Aufgaben aus einem anderen Grund für länger als einen Monat, ruht die Vergütung von dem auf den Ablauf dieser Frist folgenden Monatsersten bis zum Letzten des Monates, in dem der Vertragsassistent die Mitwirkung wieder aufnimmt. Anspruch auf die Vergütung nach Abs. 1 kann jedoch immer nur für Zeiträume bestehen, für die auch ein Anspruch auf Monatsentgelt besteht.
 (3) Nicht vollbeschäftigte Vertragsassistenten erhalten den ihrer Arbeitszeit entsprechenden Teil der Vergütung nach Abs. 1.
 (4) Personen, deren Dienstverhältnis am 1. Jänner 2000 nicht mehr bestanden hat, gebührt für Zeiträume im Kalenderjahr 1999, während derer sie die Anspruchsvoraussetzungen erfüllt haben, die Vergütung nach Abs. 1 nur auf Antrag.
 
 ## § 54f
-<!-- {"label":"§ 54f","id":"NOR40010557","since":"1999-01-01","amended_by":"BGBl. I Nr. 94/2000"} -->
+<!-- {"label":"§ 54f","id":"NOR40033178","since":"2002-07-01","amended_by":"BGBl. I Nr. 100/2002"} -->
 
 Abfertigung des Vertragsassistenten
 § 54f. § 35 Abs. 2 Z 1 ist nicht anzuwenden, wenn die tatsächliche Verwendung als Vertragsassistent ununterbrochen wenigstens vier Jahre gedauert hat. Wurde die tatsächliche Verwendung als Vertragsassistent jedoch deshalb unterbrochen, weil eine dieser Verwendung entsprechende Planstelle vorübergehend nicht zur Verfügung stand, und betragen solche Unterbrechungen nicht mehr als insgesamt drei Monate, so gilt dies nicht als Unterbrechung im Sinne des ersten Satzes. Die Unterbrechungszeiträume sind jedoch in die für den Abfertigungsanspruch und für die Höhe der Abfertigung maßgebende Dauer des Dienstverhältnisses nicht einzurechnen. Bei einer einverständlichen Auflösung des Dienstverhältnisses ist eine Vereinbarung über die Abfertigung nur dann zulässig, wenn das Dienstverhältnis unter den im § 35 Abs. 3 angeführten Voraussetzungen einverständlich aufgelöst wurde und das Dienstverhältnis wenigstens vier Jahre gedauert hat.
 
 ## § 55
-<!-- {"label":"§ 55","id":"NOR40019874","since":"2001-09-30","amended_by":"BGBl. I Nr. 87/2001"} -->
+<!-- {"label":"§ 55","id":"NOR40033180","since":"2002-07-01","amended_by":"BGBl. I Nr. 100/2002"} -->
 
 Abschnitt IV
 Sonderbestimmungen für Vertragsprofessoren an Universitäten und
@@ -2159,16 +2162,16 @@ Abgeltung der Lehr- und Prüfungstätigkeit
 § 56d. § 53a des Gehaltsgesetzes 1956 ist auf einen Vertragsdozenten, der eine der aufgezählten akademischen Funktionen gemäß UOG 1993 oder KUOG ausübt, anzuwenden.
 
 ## § 56e
-<!-- {"label":"§ 56e","id":"NOR40019878","since":"2002-01-01","amended_by":"BGBl. I Nr. 87/2001"} -->
+<!-- {"label":"§ 56e","id":"NOR40031278","since":"2002-07-01","amended_by":"BGBl. I Nr. 87/2002"} -->
 
 Vergütung für die Erfüllung von ärztlichen oder
 zahnärztlichen Aufgaben im Rahmen einer öffentlichen
 Krankenanstalt
-§ 56e. (1) Den an der Universität in ärztlicher oder zahnärztlicher Verwendung stehenden Vertragsdozenten gebührt für ihre Mitwirkung gemäß § 155 Abs. 5 BDG 1979 eine monatliche Vergütung. Die Vergütung beträgt 297,4 Euro.
+§ 56e. (1) Den an der Universität in ärztlicher oder zahnärztlicher Verwendung stehenden Vertragsdozenten gebührt für ihre Mitwirkung gemäß § 155 Abs. 5 BDG 1979 eine monatliche Vergütung. Die Vergütung beträgt 297,4 Euro. Diese Vergütung erhöht sich für die Dauer der Wirksamkeit einer Vereinbarung gemäß § 3 Abs. 4 und § 4 KA-AZG, die die nach diesen Bestimmungen zulässigen Arbeitszeitgrenzen voll ausschöpft, auf 406,4 €.
 (2) § 54e Abs. 2 bis 4 ist anzuwenden.
 
 ## § 57
-<!-- {"label":"§ 57","id":"NOR40019879","since":"2001-09-30","amended_by":"BGBl. I Nr. 87/2001"} -->
+<!-- {"label":"§ 57","id":"NOR40033181","since":"2002-07-01","amended_by":"BGBl. I Nr. 100/2002"} -->
 
 Vertragsprofessoren
 Aufnahme
@@ -2220,7 +2223,7 @@ Abgeltung der Lehr- und Prüfungstätigkeit
 § 58b. Die §§ 53 und 53a des Gehaltsgesetzes 1956 sind auf einen Vertragsprofessor, der eine der aufgezählten akademischen Funktionen ausübt, anzuwenden.
 
 ## § 58c
-<!-- {"label":"§ 58c","id":"NOR40031279","since":"2002-01-01","amended_by":"BGBl. I Nr. 87/2002"} -->
+<!-- {"label":"§ 58c","id":"NOR40033182","since":"2002-07-01","amended_by":"BGBl. I Nr. 100/2002"} -->
 
 Abfertigung
 § 58c. (1) Abweichend von § 35 Abs. 2 Z 1 gebührt dem Vertragsprofessor eine Abfertigung nach einer ununterbrochenen fünfjährigen tatsächlichen Verwendung in dieser Funktion. Zeiten, in denen der Vertragsprofessor gemäß § 160 BDG 1979 freigestellt war, Zeiten eines Beschäftigungsverbotes nach den §§ 3 bis 5 MSchG und einer Karenz nach dem MSchG oder dem VKG sind in die tatsächliche Verwendungsdauer einzurechnen.
@@ -2826,7 +2829,7 @@ Sonderurlaub
 § 83a. Im Zeitpunkt des In-Kraft-Tretens dieser Bestimmung aufrechte Sonderurlaube, welche nach § 29a für eine drei Monate übersteigende Dauer gewährt wurden, enden spätestens mit Ablauf des 31. August 2002. Danach wirksam werdende, nach § 29a für eine drei Monate übersteigende Dauer gewährte Sonderurlaube enden jedenfalls mit Ablauf der Dauer von drei Monaten.
 
 ## § 84
-<!-- {"label":"§ 84","id":"NOR12116855","since":"1999-01-01","amended_by":"BGBl. I Nr. 10/1999"} -->
+<!-- {"label":"§ 84","id":"NOR40033183","since":"2002-07-01","amended_by":"BGBl. I Nr. 100/2002"} -->
 
 Übergangsbestimmung zu § 35
 § 84. (1) Hat eine Vertragsbedienstete eine Abfertigung gemäß § 35 Abs. 3 Z 1 in der vor dem 1. Jänner 1990 geltenden Fassung in Anspruch genommen, so ist in diesem Fall § 35 Abs. 7 in der bis zum Ablauf des 31. Dezember 1989 geltenden Fassung weiterhin anzuwenden.
@@ -2885,34 +2888,26 @@ Kinderheilkunde, Gynäkologie und Geburtshilfe, Geriatrische Pflege, Haut- und G
 § 88. Einstufungen auf Planstellen der Entlohnungsschemata I und II sind nach Ablauf des 31. Dezember 1998 nur mehr für Vertragsbedienstete zulässig, die einem dieser beiden Schemata bereits angehören.
 
 ## § 89
-<!-- {"label":"§ 89","id":"NOR40010598","since":"2000-01-01","amended_by":"BGBl. I Nr. 94/2000"} -->
+<!-- {"label":"§ 89","id":"NOR40031300","since":"2002-07-01","amended_by":"BGBl. I Nr. 87/2002"} -->
 
 Überleitung
-§ 89. (1) Endet ein vor dem 1. Jänner 1999 wirksam gewordener Sondervertrag und dauert das Dienstverhältnis weiterhin an, kann der Vertragsbedienstete durch schriftliche Erklärung seine Überleitung in die Entlohnungsschemata v oder h mit der Wirksamkeit von dem Tag bewirken, der dem Enden des Sondervertrages folgt. Eine solche schriftliche Erklärung kann binnen sechs Monaten ab dem Enden des Sondervertrages abgegeben werden. Sie ist rechtsunwirksam, wenn sie außerhalb dieser Frist abgegeben wird oder der Vertragsbedienstete ihr eine Bedingung beigefügt hat.
-(2) Hat ein in das Entlohnungsschema v oder h übergeleiteter Vertragsbediensteter mit Ablauf des 31. Dezember 1998 eine Gesamtdienstzeit aufgewiesen, die der Länge der Ausbildungsphase für seine Entlohnungsgruppe entspricht, ist er hinsichtlich der Einstufung und Besoldung im neuen Schema so zu behandeln, als hätte er die nach § 67 für seine Verwendung in Betracht kommende Ausbildung erfolgreich abgelegt. Eine allenfalls dienstvertraglich eingegangene Verpflichtung zur Ablegung einer Dienstprüfung wird dadurch nicht berührt.
-(3) Der Dienstgeber hat den übergeleiteten, aber von Abs. 2 nicht erfassten Vertragsbediensteten, deren laufendes Dienstverhältnis schon am 31. Dezember 1998 bestanden hat und die noch keine nach § 67 in Betracht kommende Ausbildung aufweisen, diese Ausbildung so rechtzeitig anzubieten, dass sie diese bis zum Ablauf des Jahres 2001 oder, wenn die schriftliche Erklärung nach dem 1. Juli 2000 abgegeben wurde, innerhalb von achtzehn Monaten nach Abgabe der schriftlichen Erklärung abschließen können. Wird die Ausbildung innerhalb dieses Zeitraumes abgeschlossen oder bietet der Dienstgeber die Ausbildung dem Vertragsbediensteten nicht so rechtzeitig an, dass er sie innerhalb dieses Zeitraumes abschließen kann, gilt die Ausbildungsphase abweichend vom § 66 Abs. 5 als mit dem Tag vollendet, der sich aus § 66 Abs. 2 ergibt, frühestens aber mit dem Tag der Wirksamkeit der Überleitung. § 4 Abs. 2 Z 7 ist auf die im ersten Satz angeführten Vertragsbediensteten nicht anzuwenden.
-(4) Der Vertragsbedienstete wird in jene Entlohnungsgruppe der Entlohnungsschemata v oder h übergeleitet, die seiner Verwendung entspricht. Für die Überleitung ist jene Verwendung maßgebend, mit der der Vertragsbedienstete am Tag der Wirksamkeit dieser Überleitung dauernd betraut ist. Die Entlohnungsstufe und der nächste Vorrückungstermin im neuen Schema sind unter Anwendung des § 77 Abs. 2 und 3 zu ermitteln. Werden für den Übergeleiteten die Bestimmungen über die Ausbildungsphase wirksam, gebührt ihm, wenn es für ihn günstiger ist, das für die Ausbildungsphase vorgesehene Monatsentgelt in der Höhe der Summe des Monatsentgeltes und der Verwaltungsdienstzulage, die ihm bei Verbleib im Entlohnungsschema I oder II gebühren würden.
-(5) Bewirkt die Überleitung eine Einstufung in das Entlohnungsschema h, gilt Abs. 4 erster Satz nur, wenn der Vertragsbedienstete auch die nach § 65 Abs. 7 für die betreffende Entlohnungsgruppe maßgebenden Einstufungserfordernisse erfüllt. Erfüllt ein solcher Vertragsbediensteter diese Erfordernisse nur für eine niedrigere Entlohnungsgruppe des neuen Entlohnungsschemas, wird er nach den für ihn geltenden Bestimmungen der Abs. 1 bis 4 in diese Entlohnungsgruppe übergeleitet. Kommt hiefür mehr als eine Entlohnungsgruppe in Betracht, erfolgt die Überleitung in die höchste dieser Entlohnungsgruppen. Ist ein Vertragsbediensteter am Tag der Wirksamkeit der Überleitung dauernd mit einem der Entlohnungsgruppe h1 zugeordneten Arbeitsplatz betraut und erfüllt er lediglich die Ernennungserfordernisse für die Entlohnungsgruppe h2, ist er in die Bewertungsgruppe 3 der Entlohnungsgruppe h2 überzuleiten.
-(6) Hat sich die Verwendung des Vertragsbediensteten seit dem Tag der Wirksamkeit der Überleitung derart geändert, dass er in eine andere Entlohnungsgruppe einzustufen wäre, ist in der Überleitung auszusprechen, welche geänderte Einstufung für den Vertragsbediensteten ab dem Tag der betreffenden Verwendungsänderung maßgebend ist.
+§ 89. (1) Ein Vertragsbediensteter, der einer der Entlohnungsgruppen a bis e oder p 1 bis p 5 angehört, kann durch schriftliche Erklärung seine Überleitung in die Entlohnungsschemata v oder h bewirken. Eine solche schriftliche Erklärung kann rechtswirksam frühestens am 1. Juli 2002 abgegeben werden. Sie ist rechtsunwirksam, wenn ihr der Vertragsbedienstete eine Bedingung beigefügt hat.
+(2) Die Überleitung in die Entlohnungsschemata v und h auf Grund einer nach Abs. 1 abgegebenen Erklärung wird mit dem Monatsersten wirksam, der der Abgabe der Erklärung folgt.
+(3) Hat ein in das Entlohnungsschema v oder h übergeleiteter Vertragsbediensteter mit Ablauf des 31. Dezember 1998 eine Gesamtdienstzeit aufgewiesen, die der Länge der Ausbildungsphase für seine Entlohnungsgruppe entspricht, ist er hinsichtlich der Einstufung und Besoldung im neuen Schema so zu behandeln, als hätte er die nach § 67 für seine Verwendung in Betracht kommende Ausbildung erfolgreich abgelegt. Eine allenfalls dienstvertraglich eingegangene Verpflichtung zur Ablegung einer Dienstprüfung wird dadurch nicht berührt.
+(4) Der Dienstgeber hat den übergeleiteten, von Abs. 3 nicht erfassten Vertragsbediensteten, deren laufendes Dienstverhältnis schon am 31. Dezember 1998 bestanden hat und die noch keine nach § 67 in Betracht kommende Ausbildung aufweisen, diese Ausbildung so rechtzeitig anzubieten, dass sie diese innerhalb von 18 Monaten nach Wirksamwerden der Überleitung abschließen können. Wird die Ausbildung innerhalb dieses Zeitraumes abgeschlossen oder bietet der Dienstgeber die Ausbildung dem Vertragsbediensteten nicht so rechtzeitig an, dass er sie innerhalb dieses Zeitraumes abschließen kann, gilt die Ausbildungsphase abweichend vom § 66 Abs. 5 als mit dem Tag vollendet, der sich aus § 66 Abs. 2 ergibt, frühestens aber mit dem Tag der Wirksamkeit der Überleitung. § 4 Abs. 2 Z 7 ist auf die im ersten Satz angeführten Vertragsbediensteten nicht anzuwenden.
+(5) Der Vertragsbedienstete wird in jene Entlohnungsgruppe der Entlohnungsschemata v oder h übergeleitet, die seiner Verwendung entspricht. Für die Überleitung ist jene Verwendung maßgebend, mit der der Vertragsbedienstete am Tag der Wirksamkeit dieser Überleitung dauernd betraut ist. Die Entlohnungsstufe und der nächste Vorrückungstermin im neuen Schema sind unter Anwendung des § 77 Abs. 2 und 3 zu ermitteln. Werden für den Übergeleiteten die Bestimmungen über die Ausbildungsphase wirksam, gebührt ihm, wenn es für ihn günstiger ist, das für die Ausbildungsphase vorgesehene Monatsentgelt in der Höhe der Summe des Monatsentgeltes und der Verwaltungsdienstzulage, die ihm bei Verbleib im Entlohnungsschema I oder II gebühren würden.
+(6) Bewirkt die Überleitung eine Einstufung in das Entlohnungsschema h, gilt Abs. 5 erster Satz nur, wenn der Vertragsbedienstete auch die nach § 65 Abs. 7 für die betreffende Entlohnungsgruppe maßgebenden Einstufungserfordernisse erfüllt. Erfüllt ein solcher Vertragsbediensteter diese Erfordernisse nur für eine niedrigere Entlohnungsgruppe des neuen Entlohnungsschemas, wird er nach den für ihn geltenden Bestimmungen der Abs. 1 bis 4 in diese Entlohnungsgruppe übergeleitet. Kommt hiefür mehr als eine Entlohnungsgruppe in Betracht, erfolgt die Überleitung in die höchste dieser Entlohnungsgruppen. Ist ein Vertragsbediensteter am Tag der Wirksamkeit der Überleitung dauernd mit einem der Entlohnungsgruppe h1 zugeordneten Arbeitsplatz betraut und erfüllt er lediglich die Ernennungserfordernisse für die Entlohnungsgruppe h2, ist er in die Bewertungsgruppe 3 der Entlohnungsgruppe h2 überzuleiten.
 (7) Die schriftliche Erklärung nach Abs. 1 tritt rückwirkend außer Kraft, wenn
   - 1. a) der Dienstgeber den Vertragsbediensteten bei gleich gebliebenem Arbeitsplatz in eine andere Entlohnungsgruppe der neuen Schemata überleitet oder dem Vertragsbediensteten auf dem gleich gebliebenen Arbeitsplatz in der betreffenden Entlohnungsgruppe eine geringere Funktionszulage gebührt, als ihm vor Abgabe der schriftlichen Erklärung vom Dienstgeber mitgeteilt worden ist, oder
   - b) dem Vertragsbediensteten bei gleich gebliebenem Arbeitsplatz entgegen einer solchen Mitteilung des Dienstgebers innerhalb der betreffenden Entlohnungsgruppe keine Funktionszulage gebührt und
 - 2. der Vertragsbedienstete innerhalb dreier Monate ab der Bekanntgabe der für ihn nach Z 1 im neuen Schema tatsächlich maßgebenden Umstände die schriftliche Erklärung widerruft.
-(8) Übergenüsse, die ausschließlich auf Grund der Rückwirkung
-- 1. einer schriftlichen Erklärung des Vertragsbediensteten nach Abs. 1 oder
-- 2. des Widerrufs einer schriftlichen Erklärung des Vertragsbediensteten nach Abs. 7
-entstanden sind, sind dem Bund in jedem Fall zu ersetzen. Gegen eine solche Bundesforderung kann guter Glaube nicht eingewendet werden.
-(9) Vertragsbedienstete mit Sondervertrag, deren laufendes Dienstverhältnis vor dem 1. Jänner 1999 begonnen hat, gelten
-- 1. bis zum Tag der Wirksamkeit einer allfälligen Überleitung je nach Verwendung als Vertragsbediensteter des Entlohnungsschemas
-I oder II,
-- 2. ab dem Tag der Wirksamkeit einer allfälligen Überleitung je nach Verwendung als Vertragsbediensteter des Entlohnungsschemas
-v oder h.
-(10) Die Abs. 1 bis 8 sind nicht anzuwenden auf:
-- 1. Vertragsbedienstete, deren Verwendung dem Entlohnungsschema K zuzuordnen ist,
-- 2. Vertragsbedienstete, die nach § 11 des Wehrgesetzes 1990 zur Ausübung einer Unteroffiziersfunktion herangezogen sind, wenn ihre Tätigkeit einem militärischen Arbeitsplatz zuzuordnen ist,
-- 3. Vertragsbedienstete, deren Verwendung bei Beamten dem E-Schema zuzuordnen ist,
-- 4. Bundesbeamte, mit denen ein vertragliches Dienstverhältnis besteht und die deshalb im Beamtendienstverhältnis karenziert worden sind.
-(11) Ändert sich in den Fällen des Abs. 10 Z 1 bis 3 die Verwendung derart, dass kein im Abs. 10 angeführter Ausschlussgrund mehr vorliegt, ist eine Option nach den Abs. 1 bis 8 zulässig. An die Stelle des Tages des Endens des Sondervertrages tritt dabei der Tag des Endens der im Abs. 10 Z 1 bis 3 angeführten Verwendung.
+(8) Übergenüsse, die ausschließlich auf Grund des Widerrufs einer schriftlichen Erklärung des Vertragsbediensteten nach Abs. 7 entstanden sind, sind dem Bund in jedem Fall zu ersetzen. Gegen eine solche Bundesforderung kann guter Glaube nicht eingewendet werden.
+(9) Die Abs. 1 bis 8 gelten für Vertragsbedienstete in einem sondervertraglichen Dienstverhältnis mit der Maßgabe, dass mit der Wirksamkeit der Überleitung jedenfalls sämtliche Bestimmungen des Dienstvertrages außer Kraft treten, die von diesem Bundesgesetz abweichen, und dass damit das Dienstverhältnis kein sondervertragliches mehr ist. Eine allfällige dienstvertragliche Befristung der Verwendung oder des gesamten Dienstverhältnisses wird jedoch durch die Überleitung nicht berührt. Ist jedoch mit einem Vertragsbediensteten im Rahmen eines unbefristeten Dienstverhältnisses ein befristeter Sondervertrag geschlossen worden, wird der Inhalt dieses Sondervertrages durch eine Option nicht berührt, doch gilt der Vertragsbedienstete mit dem Tag der Wirksamkeit der Überleitung je nach Verwendung als Vertragsbediensteter des Entlohnungsschemas v oder h.
+(10) Die Abs. 1 bis 9 sind nicht anzuwenden auf:
+- 1. Vertragsbedienstete, die sich in einer Verwendung befinden, die dem Entlohnungsschema K oder bei Beamten dem E-Schema zuzuordnen ist,
+- 2. Vertragsbedienstete, die nach § 61 Abs. 15 WG 2001 zur Ausübung einer Unteroffiziersfunktion herangezogen sind, wenn ihre Tätigkeit einem militärischen Arbeitsplatz zuzuordnen ist,
+- 3. Bundesbeamte, mit denen ein sondervertragliches Dienstverhältnis besteht und die deshalb im Beamtendienstverhältnis karenziert worden sind.
+(11) Auf Überleitungserklärungen, die auf Grund des § 89 in der bis zum Ablauf des 31. Dezember 2001 geltenden Fassung abgegeben worden sind, ist § 89 in der bis zum Ablauf des 30. Juni 2002 geltenden Fassung weiterhin anzuwenden.
 
 ## § 90
 <!-- {"label":"§ 90","id":"NOR12116856","since":"1999-01-01","amended_by":"BGBl. I Nr. 10/1999"} -->
