@@ -26,22 +26,16 @@ language_status: "official"
 § 2. Die Durchschnittssätze gelten für Unternehmer, deren Umsatz nach § 1 Abs. 1 Z 1 und 2 des Umsatzsteuergesetzes 1972 im vorangegangenen Kalenderjahr nicht mehr als 3,5 Millionen Schilling betragen hat.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR12047833","since":"1984-01-01"} -->
+<!-- {"label":"§ 3","id":"NOR12056151","since":"1997-01-11","amended_by":"BGBl. II Nr. 6/1997"} -->
 
 § 3. Die Durchschnittssätze betragen für
 vH des
 Umsatzes
-1. praktische Ärzte (ausgenommen praktische
-Ärzte mit Hausapotheke) .............................. 1,5
-2. Fachärzte (ausgenommen Zahnärzte und
-Röntgenfachärzte) .................................... 1,4
-3. praktische Ärzte mit Hausapotheke .................... 6,6
-4. Röntgenfachärzte ..................................... 2,8
-5. Zahnärzte und Dentisten .............................. 4,2
-6. Tierärzte ............................................ 4,9
-7. Rechtsanwälte, Patentanwälte und Notare .............. 1,7
-8. Wirtschaftstreuhänder ................................ 1,7
-9. staatlich befugte und beeidete Ziviltechniker ........ 2,8
+(Anm.: Z 1 bis 5 aufgehoben durch BGBl. II Nr. 6/1997)
+- 6. Tierärzte 4,9
+- 7. Rechtsanwälte, Patentanwälte und Notare 1,7
+- 8. Wirtschaftstreuhänder 1,7
+- 9. staatlich befugte und beeidete Ziviltechniker 2,8
 
 ## § 4
 <!-- {"label":"§ 4","id":"NOR12047834","since":"1984-01-01"} -->
@@ -247,11 +241,11 @@ Röntgenfachärzte) .................................... 1,4
 (3) Bei einem Handelsbetrieb, der nach § 6 zu einer der Sektion Handel zugehörigen Berufsgruppe zählt, ist die Ermittlung der abziehbaren Vorsteuer nach einem Durchschnittssatz nur dann ausgeschlossen, wenn die Umsätze im Großhandel sowie allfällige Handelsumsätze von im § 6 nicht angeführten Handelszweigen überwiegen.
 
 ## § 9
-<!-- {"label":"§ 9","id":"NOR12047839","since":"1984-01-01"} -->
+<!-- {"label":"§ 9","id":"NOR12056152","since":"1997-01-11","amended_by":"BGBl. II Nr. 6/1997"} -->
 
 **3. ABSCHNITT**
 **Gemeinnützige Einrichtungen**
-§ 9. (1) Körperschaften, Personenvereinigungen und Vermögensmassen, die gemeinnützigen, mildtätigen oder kirchlichen Zwecken dienen (§§ 34 bis 38 der Bundesabgabenordnung), können für Kindergärten, Ferienaktionen für Kinder und Jugendliche, Tagesmütteraktionen sowie für Siechen- und Pflegeheime, die nach § 12 des Umsatzsteuergesetzes 1972 abziehbaren Vorsteuerbeträge mit einem Durchschnittssatz von 10 vH des aus der Tätigkeit der genannten Betriebe erzielten Umsatzes (§ 1 Abs. 1 Z 1 und 2 des Umsatzsteuergesetzes 1972) berechnen, wenn sie für keine der in den genannten Betrieben erbrachten Leistungen eine Rechnung im Sinne des § 11 des Umsatzsteuergesetzes 1972 ausstellen.
+§ 9. (1) Körperschaften, Personenvereinigungen und Vermögensmassen, die gemeinnützigen, mildtätigen oder kirchlichen Zwecken dienen (§§ 34 bis 38 der Bundesabgabenordnung), können für Ferienaktionen für Kinder und Jugendliche, Tagesmütteraktionen, die nach § 12 des Umsatzsteuergesetzes 1972 abziehbaren Vorsteuerbeträge mit einem Durchschnittssatz von 10 vH des aus der Tätigkeit der genannten Betriebe erzielten Umsatzes (§ 1 Abs. 1 Z 1 und 2 des Umsatzsteuergesetzes 1972) berechnen, wenn sie für keine der in den genannten Betrieben erbrachten Leistungen eine Rechnung im Sinne des § 11 des Umsatzsteuergesetzes 1972 ausstellen.
 (2) Der Durchschnittssatz gilt nicht für Vorsteuern im Zusammenhang mit Leistungen, die im Rahmen eines land- und forstwirtschaftlichen Betriebes, eines Gewerbebetriebes oder eines wirtschaftlichen Geschäftsbetriebes im Sinne des § 45 Abs. 3 der Bundesabgabenordnung ausgeführt werden.
 (3) Betriebe, für welche die Vorsteuern nach dem im Abs. 1 genannten Durchschnittssatz ermittelt werden, gelten als gesondert geführte Betriebe im Sinne des § 12 Abs. 7 des Umsatzsteuergesetzes 1972.
 (4) Mit dem Durchschnittssatz werden sämtliche Vorsteuern abgegolten, die mit den im Abs. 1 bezeichneten Leistungen (einschließlich der Vorsteuern für Bauleistungen) zusammenhängen.
@@ -267,3 +261,10 @@ Röntgenfachärzte) .................................... 1,4
 <!-- {"label":"§ 11","id":"NOR12047841","since":"1984-01-01"} -->
 
 § 11. Diese Verordnung tritt mit 1. Jänner 1984 in Kraft und ist erstmals auf Vorsteuerbeträge anzuwenden, die gemäß § 20 Abs. 2 des Umsatzsteuergesetzes 1972 in das Kalenderjahr 1984 fallen. Die Verordnung vom 3. Dezember 1980, BGBl. Nr. 576, in der Fassung der Verordnung vom 4. Dezember 1981, BGBl. Nr. 547, ist auf Vorsteuerbeträge, die nach dem 31. Dezember 1983 anfallen, nicht mehr anzuwenden.
+
+## Art. 2
+<!-- {"label":"Art. 2","id":"NOR12161830","since":"1997-01-11"} -->
+
+**Artikel II**
+**(Anm.: aus BGBl. II Nr. 6/1997, zu den §§ 3 und 9, BGBl. Nr. 627/1983)**
+Artikel I ist erstmals auf Vorsteuerbeträge anzuwenden, die in das Kalenderjahr 1997 fallen.
