@@ -806,6 +806,11 @@ Artikel 109. Für den Bereich der mittelbaren Bundesverwaltung im Land Wien werd
 
 Artikel 110. Der gemäß Artikel 11, Absatz 5, zur Rechtsprechung oberster Instanz in Verwaltungsstrafsachen des selbständigen Wirkungsbereiches des Landes beim Magistrat der Bundeshauptstadt Wien als Amt der Landesregierung zu bildende Verwaltungsstrafsenat hat zugleich auch die Rechtsprechung oberster Instanz in den Verwaltungsstrafsachen der mittelbaren Bundesverwaltung zu besorgen; zur Handhabung des gesetzlich vorgesehenen Gnadenrechtes ist in diesen Fällen auf Grund der Anträge des Verwaltungsstrafsenates der Bürgermeister als Landeshauptmann berufen.
 
+## Art. 111
+<!-- {"label":"Art. 111","id":"NOR12002786","since":"1945-12-19"} -->
+
+Artikel 111. In den Angelegenheiten des Bauwesens und des Abgabenwesens steht die Entscheidung in oberster Instanz besonderen Kollegialbehörden zu. Die Zusammensetzung und Bestellung dieser Kollegialbehörden wird landesgesetzlich geregelt.
+
 ## Art. 112
 <!-- {"label":"Art. 112","id":"NOR12002787","since":"1945-12-19","amended_by":"StGBl. Nr. 4/1945"} -->
 
