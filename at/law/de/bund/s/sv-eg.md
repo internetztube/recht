@@ -46,11 +46,11 @@ das Notarversicherungsgesetz 1972, BGBl. Nr. 66/1972, in der jeweils geltenden F
 § 3. Führt die Anwendung des Art. 28 oder 28a der Verordnung dazu, daß ein Bezieher einer Rente nach den österreichischen Rechtsvorschriften, der im Gebiet eines anderen Staates wohnt, für den die Verordnung gilt, den ihm nach einem von Österreich geschlossenen Abkommen über Soziale Sicherheit eingeräumten Anspruch auf Leistungen bei Krankheit oder Mutterschaft verliert, so ist diese Person für die Anwendung der Verordnung weiterhin so zu behandeln, als bestünde für sie ein Anspruch auf Leistungen nach den österreichischen Rechtsvorschriften, solange sie im Gebiet dieses anderen Staates wohnt.
 
 ## § 4
-<!-- {"label":"§ 4","id":"NOR12108118","since":"1994-01-01"} -->
+<!-- {"label":"§ 4","id":"NOR12112325","since":"1996-09-01","amended_by":"BGBl. Nr. 602/1996"} -->
 
 **Berechnung der Rente bei sich zeitlich deckenden Zeiten einer Pflichtversicherung und einer freiwilligen Versicherung**
 § 4. (1) Bei Anwendung des Art. 46 zweiter Unterabsatz der Durchführungsverordnung in bezug auf Zeiten einer freiwilligen Versicherung oder freiwilligen Weiterversicherung nach den österreichischen Rechtsvorschriften ist der nach Art. 46 Abs. 2 der Verordnung errechnete tatsächlich geschuldete Betrag um jenen Betrag zu erhöhen, der sich aus der Anwendung eines Hundertsatzes auf die Bemessungsgrundlage ergibt, die aus diesen Zeiten einer freiwilligen Versicherung oder freiwilligen Weiterversicherung zu ermitteln ist.
-(2) Der Hundertsatz gemäß Abs. 1 beträgt für je zwölf Monate der freiwilligen Versicherung oder freiwilligen Weiterversicherung 1,9. Ein Rest von weniger als zwölf solcher Versicherungsmonate wird in der Weise berücksichtigt, daß für jeden restlichen Monat ein Zwölftel dieses Hundertsatzes heranzuziehen ist; der sich ergebende Hundertsatz ist auf drei Dezimalstellen zu runden.
+(2) Der Hundertsatz gemäß Abs. 1 beträgt für je zwölf Monate der freiwilligen Versicherung oder freiwilligen Weiterversicherung 1,83. Ein Rest von weniger als zwölf solcher Versicherungsmonate wird in der Weise berücksichtigt, daß für jeden restlichen Monat ein Zwölftel dieses Hundertsatzes heranzuziehen ist; der sich ergebende Hundertsatz ist auf drei Dezimalstellen zu runden.
 
 ## § 5
 <!-- {"label":"§ 5","id":"NOR12112326","since":"1994-01-01"} -->
