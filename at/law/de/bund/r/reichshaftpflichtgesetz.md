@@ -12,6 +12,12 @@ language_status: "official"
 
 # Reichshaftpflichtgesetz
 
+## § 1
+<!-- {"label":"§ 1","id":"NOR12019843","since":"1959-06-01"} -->
+
+§. 1.
+(Anm.: Aufgehoben durch § 22 Abs. 1 Z 2 EKHG, BGBl. Nr. 48/1959. Betraf die Haftung für Eisenbahnen.)
+
 ## § 1a
 <!-- {"label":"§ 1a","id":"NOR12019844","since":"1943-09-01","amended_by":"dRGBl. I S 489/1943"} -->
 
