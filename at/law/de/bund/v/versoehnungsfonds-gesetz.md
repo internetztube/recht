@@ -159,10 +159,10 @@ language_status: "official"
 (2) Der Generalsekretär wird auf Vorschlag des Vorsitzenden vom Kuratorium bestellt.
 
 ## § 15
-<!-- {"label":"§ 15","id":"NOR40040439","since":"2003-04-26","amended_by":"BGBl. I Nr. 18/2003"} -->
+<!-- {"label":"§ 15","id":"NOR40055251","since":"2004-08-11","amended_by":"BGBl. I Nr. 109/2004"} -->
 
 § 15. (1) Erträge des Fondsvermögens und sonstige Einnahmen sind nur im Sinne des Fondszwecks zu verwenden. Dies schließt Personal- und Sachkosten ein.
-(2) Der Fonds wird befristet bis 31. Dezember 2004 eingerichtet. Nach Zeitablauf wird das restliche Vermögen des Fonds durch Entscheidung des Kuratoriums für Leistungen im Zusammenhang mit Unrecht, das während des nationalsozialistischen Regimes auf dem Gebiet der heutigen Republik Österreich geschah, verwendet werden, wobei vor allem auch Erben jener Sklaven- und Zwangsarbeiter, die vor dem Stichtag (§ 4 Abs. 2) verstorben sind, Berücksichtigung finden sollen.
+(2) Der Fonds wird befristet bis 31. Dezember 2005 eingerichtet. Bis zum 31. Dezember 2004 hat das Kuratorium über die Verwendung des restlichen Vermögens des Fonds für Leistungen im Zusammenhang mit Unrecht, das während des nationalsozialistischen Regimes auf dem Gebiet der heutigen Republik Österreich geschah, zu entscheiden, wobei vor allem auch Erben jener Sklaven- und Zwangsarbeiter, die vor dem Stichtag (§ 4 Abs. 2) verstorben sind, Berücksichtigung finden sollen.
 (3) Der Fonds und seine Organe haften nicht für Ersatzansprüche, die auf die Wahrnehmung der Aufgaben nach diesem Bundesgesetz, insbesondere die Entscheidung über die Zuerkennung von Leistungen und die Auswahl der Stichproben, gegründet werden.
 
 ## § 16
