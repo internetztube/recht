@@ -13,12 +13,12 @@ language_status: "official"
 # Elektrizitätsabgabegesetz
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR12055718","since":"1996-12-31","amended_by":"BGBl. Nr. 797/1996"} -->
+<!-- {"label":"§ 1","id":"NOR40007720","since":"2000-05-20","amended_by":"BGBl. I Nr. 26/2000"} -->
 
 **Steuerbare Vorgänge, Steuergebiet**
 § 1. (1) Der Elektrizitätsabgabe unterliegen
-- 1. die Lieferung von elektrischer Energie im Steuergebiet, ausgenommen an Elektrizitätsversorgungsunternehmen,
-- 2. der Verbrauch von elektrischer Energie durch Elektrizitätsversorgungsunternehmen sowie der Verbrauch von selbst hergestellter oder in das Steuergebiet verbrachter elektrischer Energie im Steuergebiet.
+- 1. die Lieferung von elektrischer Energie im Steuergebiet, ausgenommen an Elektrizitätsunternehmen im Sinne des § 7 Z 20 des Elektrizitätswirtschafts- und -organisationsgesetzes (ElWOG) und an sonstige Wiederverkäufer, soweit die elektrische Energie zur Weiterlieferung bestimmt ist,
+- 2. der Verbrauch von elektrischer Energie durch Elektrizitätsunternehmen sowie der Verbrauch von selbst hergestellter oder in das Steuergebiet verbrachter elektrischer Energie im Steuergebiet.
 (2) Die Lieferung im Sinne des Abs. 1 Z 1 erfolgt an dem Ort, an dem der Empfänger über die elektrische Energie verfügen kann.
 (3) Steuergebiet im Sinne dieses Bundesgesetzes ist das Bundesgebiet, ausgenommen das Gebiet der Ortsgemeinden Jungholz (Tirol) und Mittelberg (Vorarlberg).
 
@@ -31,22 +31,22 @@ language_status: "official"
 - 2. elektrische Energie, soweit sie für die Erzeugung und Fortleitung von elektrischer Energie, von Erdgas oder von Mineralöl verwendet wird.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR12057921","since":"1999-07-15","amended_by":"BGBl. I Nr. 106/1999"} -->
+<!-- {"label":"§ 3","id":"NOR40007721","since":"2000-05-20","amended_by":"BGBl. I Nr. 26/2000"} -->
 
 **Abgabenschuldner**
 § 3. (1) Abgabenschuldner ist
 - 1. im Falle des § 1 Abs. 1 Z 1 der Lieferer der elektrischen Energie,
 - 2. im Falle des § 1 Abs. 1 Z 2 derjenige, der die elektrische Energie verbraucht.
-(2) Wird bei der Lieferung von elektrischer Energie im Steuergebiet (§ 1 Abs. 1 Z 1) oder der Verbringung der elektrischen Energie in das Steuergebiet (§ 1 Abs. 1 Z 2) das Leitungsnetz eines oder mehrerer Netzbetreiber im Sinne des § 7 Z 16 des Elektrizitätswirtschafts- und -organisationsgesetzes (ElWOG) gegen Entgelt verwendet, so hat jener Netzbetreiber, aus dessen Leitungsnetz die elektrische Energie vom Empfänger der Lieferung oder vom Verbraucher entnommen wird, die auf diese Lieferung bzw. den Verbrauch entfallende Elektrizitätsabgabe als Haftender für Rechnung des Abgabenschuldners zu entrichten.
+(2) Wird bei der Lieferung von elektrischer Energie im Steuergebiet (§ 1 Abs. 1 Z 1), beim Verbrauch von selbst hergestellter elektrischer Energie oder bei der Verbringung der elektrischen Energie in das Steuergebiet (§ 1 Abs. 1 Z 2) das Leitungsnetz eines oder mehrerer Netzbetreiber im Sinne des § 7 Z 16 ElWOG gegen Entgelt verwendet, so hat jener Netzbetreiber, aus dessen Leitungsnetz die elektrische Energie vom Empfänger der Lieferung oder vom Verbraucher entnommen wird, die auf diese Lieferung bzw. den Verbrauch entfallende Elektrizitätsabgabe als Haftender für Rechnung des Abgabenschuldners zu entrichten.
 
 ## § 4
-<!-- {"label":"§ 4","id":"NOR12054993","since":"1996-06-01"} -->
+<!-- {"label":"§ 4","id":"NOR40007722","since":"2000-05-20","amended_by":"BGBl. I Nr. 26/2000"} -->
 
-Bemessungsgrundlage und Höhe der Abgabe
+**Bemessungsgrundlage und Höhe der Abgabe**
 § 4. (1) Bemessungsgrundlage der Elektrizitätsabgabe ist
 - 1. im Falle des § 1 Abs. 1 Z 1 die gelieferte elektrische Energie,
 - 2. im Falle des § 1 Abs. 1 Z 2 die verbrauchte elektrische Energie in kWh.
-(2) Die Abgabe beträgt 10 Groschen je kWh.
+(2) Die Abgabe beträgt 0,015 Euro je kWh.
 
 ## § 5
 <!-- {"label":"§ 5","id":"NOR12057922","since":"1999-07-15","amended_by":"BGBl. I Nr. 106/1999"} -->
@@ -68,12 +68,13 @@ Bemessungsgrundlage und Höhe der Abgabe
 (4) Völkerrechtlich privilegierte Personen und Einrichtungen sind von der Elektrizitätsabgabe befreit.
 
 ## § 7
-<!-- {"label":"§ 7","id":"NOR12057924","since":"1999-07-15","amended_by":"BGBl. I Nr. 106/1999"} -->
+<!-- {"label":"§ 7","id":"NOR40007723","since":"2000-05-20","amended_by":"BGBl. I Nr. 26/2000"} -->
 
 **Inkrafttreten**
 § 7. (1) Dieses Bundesgesetz ist auf Vorgänge nach dem 31. Mai 1996 anzuwenden.
 (2) § 5 Abs. 1 in der Fassung des Bundesgesetzes BGBl. Nr. 797/1996 ist auf Fälligkeiten nach dem 31. Dezember 1996 anzuwenden.
 (3) § 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 106/1999 ist erstmalig bei der Veranlagung für das Kalenderjahr 1999 anzuwenden; § 3, § 5 und § 6, jeweils in der Fassung des Bundesgesetzes BGBl. I Nr. 106/1999, sind auf Vorgänge nach dem 31. Juli 1999 anzuwenden.
+(4) § 4 Abs. 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 26/2000 ist auf Vorgänge nach dem 31. Mai 2000 anzuwenden.
 
 ## § 8
 <!-- {"label":"§ 8","id":"NOR12054997","since":"1996-06-01"} -->
