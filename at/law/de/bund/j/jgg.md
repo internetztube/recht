@@ -13,13 +13,13 @@ language_status: "official"
 # Jugendgerichtsgesetz 1988
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR12034426","since":"1989-01-01"} -->
+<!-- {"label":"§ 1","id":"NOR40016954","since":"2001-07-01","amended_by":"BGBl. I Nr. 19/2001"} -->
 
 **ERSTER ABSCHNITT**
 **Begriffsbestimmungen**
 § 1. Im Sinne dieses Bundesgesetzes ist
 - 1. Unmündiger: wer das vierzehnte Lebensjahr noch nicht vollendet hat;
-- 2. Jugendlicher: wer das vierzehnte, aber noch nicht das neunzehnte Lebensjahr vollendet hat;
+- 2. Jugendlicher: wer das vierzehnte, aber noch nicht das achtzehnte Lebensjahr vollendet hat;
 - 3. Jugendstraftat: eine mit gerichtlicher Strafe bedrohte Handlung, die von einem Jugendlichen begangen wird;
 - 4. Jugendstrafsache: ein Strafverfahren wegen einer Jugendstraftat.
 
@@ -140,16 +140,8 @@ language_status: "official"
 **Vorzeitige Beendigung der Probezeit**
 § 18. Das Gericht kann die Probezeit nach einem Schuldspruch unter Vorbehalt der Strafe, nach einer bedingten Strafnachsicht oder einer bedingten Entlassung aus einer wegen einer Jugendstraftat verhängten Freiheitsstrafe nach Ablauf von mindestens einem Jahr vorzeitig beenden und das Absehen vom Strafausspruch, die bedingte Strafnachsicht oder die bedingte Entlassung für endgültig erklären, wenn neue Tatsachen bekräftigen, daß der Verurteilte keine weiteren strafbaren Handlungen begehen werde. Vor der Beschlußfassung ist der Bewährungshelfer zu hören.
 
-## § 22
-<!-- {"label":"§ 22","id":"NOR12040886","since":"2000-01-01"} -->
-
-**Erweiterung des Anwendungsbereiches von Weisungen und Bewährungshilfe**
-§ 22. Soweit dies notwendig oder zweckmäßig ist, um den Beschuldigten oder Verurteilten von strafbaren Handlungen abzuhalten, hat das Gericht ihm Weisungen (§ 51 StGB) auch zu erteilen und Bewährungshilfe auch anzuordnen (§ 52 StGB), wenn
-- 1. der Ausspruch der Strafe vorbehalten wird oder
-- 2. die Einleitung des Vollzuges einer wegen einer Jugendstraftat verhängten Freiheitsstrafe nach § 6 Abs. 1 Z 2 lit. a des Strafvollzugsgesetzes oder nach § 52 für die Dauer von mehr als drei Monaten aufgeschoben wird.
-
 ## § 23
-<!-- {"label":"§ 23","id":"NOR12040887","since":"2000-01-01","amended_by":"BGBl. I Nr. 55/1999"} -->
+<!-- {"label":"§ 23","id":"NOR40016955","since":"2001-07-01","amended_by":"BGBl. I Nr. 19/2001"} -->
 
 **VIERTER ABSCHNITT**
 **Zuständigkeit und Geschäftsverteilung**
@@ -161,8 +153,8 @@ language_status: "official"
 - 2. für den Sprengel des Landesgerichtes für Zivilrechtssachen Wien
   - a) zur Ausübung der Gerichtsbarkeit zweiter Instanz in den unter
 Z 1 lit. a angeführten Verfahren;
-  - b) zur Ausübung der den Gerichtshöfen erster Instanz zustehenden Gerichtsbarkeit in Jugendstrafsachen;
-  - c) zur Ausübung der Aufgaben des Vollzugsgerichtes für das Gefangenenhaus des Jugendgerichtshofes Wien.
+  - b) zur Ausübung der den Gerichtshöfen erster Instanz zustehenden Gerichtsbarkeit in Jugendstrafsachen.
+- 3. zur Ausübung der Aufgaben des Vollzugsgerichtes für das Gefangenenhaus des Jugendgerichtshofes Wien sowie für Freiheitsstrafen und vorbeugende Maßnahmen, auf die vom Jugendgerichtshof Wien erkannt worden ist und die in einer anderen im Sprengel des Landesgerichtes für Zivilrechtssachen Wien gelegenen Justizanstalt vollzogen werden.
 
 ## § 24
 <!-- {"label":"§ 24","id":"NOR12034449","since":"1989-01-01"} -->
@@ -183,20 +175,13 @@ Dieses Gericht ist berufen:
 **Jugendschutzsachen**
 § 25. Den die Gerichtsbarkeit in Jugendstrafsachen ausübenden Gerichten obliegt auch die Gerichtsbarkeit über Erwachsene wegen der §§ 198 und 199 StGB, wenn durch die Tat ausschließlich oder überwiegend Minderjährige verletzt oder gefährdet worden sind.
 
-## § 26
-<!-- {"label":"§ 26","id":"NOR12034451","since":"1989-01-01"} -->
-
-**Geschäftsverteilung**
-§ 26. (1) Bei den Bezirksgerichten sind die Vormundschafts- und Pflegschaftssachen von Minderjährigen, die Jugendstrafsachen und die Jugendschutzsachen derart denselben Gerichtsabteilungen zuzuweisen, daß alle dieselben Minderjährigen betreffenden Angelegenheiten zu einer Gerichtsabteilung gehören, es sei denn, daß dies aus schwerwiegenden Gründen der Geschäftsverteilung nicht möglich ist.
-(2) Bei den Gerichtshöfen erster Instanz und bei den Staatsanwaltschaften soll die Bearbeitung von Jugendstrafsachen und Jugendschutzsachen jeweils in denselben Abteilungen und Referaten vereinigt werden.
-
 ## § 27
-<!-- {"label":"§ 27","id":"NOR12040888","since":"1999-04-10","amended_by":"BGBl. I Nr. 55/1999"} -->
+<!-- {"label":"§ 27","id":"NOR40016956","since":"2001-07-01","amended_by":"BGBl. I Nr. 19/2001"} -->
 
-**Sachliche Zuständigkeit in Jugendstrafsachen**
-§ 27. (1) In Jugendstrafsachen obliegt dem Geschworenengericht die Hauptverhandlung und Urteilsfällung
+**Sachliche Zuständigkeit**
+§ 27. (1) In Jugendstrafsachen und in Strafsachen wegen Straftaten, die vor Vollendung des einundzwanzigsten Lebensjahres begangen worden sind, obliegt dem Geschworenengericht die Hauptverhandlung und Urteilsfällung
 - 1. wegen der im § 14 Abs. 1 Z 1 bis 10 StPO angeführten strafbaren Handlungen und
-- 2. in den Fällen, in denen gemäß § 5 Z 2 lit. a auf eine mehr als zehnjährige Freiheitsstrafe erkannt werden kann.
+- 2. in den Fällen, in denen auf eine mehr als zehnjährige Freiheitsstrafe erkannt werden kann und das herabgesetzte Mindestmaß der Strafdrohung zumindest ein Jahr beträgt.
 (2) Für die Abgrenzung der Zuständigkeit zwischen Einzelrichter und Schöffengericht sowie zwischen Bezirksgericht und Gerichtshof erster Instanz bleibt die Herabsetzung der Strafdrohungen nach § 5 Z 4 außer Betracht.
 
 ## § 28
@@ -207,10 +192,10 @@ Dieses Gericht ist berufen:
 (2) Dem Geschworenengericht müssen mindestens zwei Geschworene, dem Schöffengericht muß mindestens ein Schöffe des Geschlechtes des Angeklagten angehören.
 
 ## § 29
-<!-- {"label":"§ 29","id":"NOR12034454","since":"1989-01-01"} -->
+<!-- {"label":"§ 29","id":"NOR40016958","since":"2001-07-01","amended_by":"BGBl. I Nr. 19/2001"} -->
 
 **Örtliche Zuständigkeit**
-§ 29. Für Jugendstrafsachen ist das Gericht örtlich zuständig, in dessen Sprengel der Beschuldigte zur Zeit der Einleitung des Verfahrens seinen gewöhnlichen Aufenthalt hat.
+§ 29. Für Jugendstrafsachen und für Strafsachen wegen Straftaten, die vor Vollendung des einundzwanzigsten Lebensjahres begangen worden sind, ist das Gericht örtlich zuständig, in dessen Sprengel der Beschuldigte zur Zeit der Einleitung des Verfahrens seinen gewöhnlichen Aufenthalt hat.
 
 ## § 30
 <!-- {"label":"§ 30","id":"NOR12034455","since":"1989-01-01"} -->
@@ -251,15 +236,14 @@ Dieses Gericht ist berufen:
 (6) Die §§ 407, 503 Abs. 1 und 4 StPO, die §§ 3 bis 5 des Strafregistergesetzes 1968, § 25 des Suchtgiftgesetzes 1951 und Art. IV des Verkehrsrecht-Anpassungsgesetzes 1971 bleiben unberührt.
 
 ## § 34
-<!-- {"label":"§ 34","id":"NOR12034458","since":"1989-01-01"} -->
+<!-- {"label":"§ 34","id":"NOR40016959","since":"2001-07-01","amended_by":"BGBl. I Nr. 19/2001"} -->
 
 Verbindung von Jugendstrafsachen mit Strafsachen gegen Erwachsene
 § 34. (1) Eine Jugendstrafsache und eine Strafsache gegen einen Erwachsenen, die sich auf die Beteiligung an derselben strafbaren Handlung beziehen, sind von dem für die Jugendstrafsache zuständigen Gericht gemeinsam zu führen.
 (2) Wenn aber
-- 1. beide Strafsachen nicht ausschließlich oder überwiegend die Beteiligung an derselben strafbaren Handlung betreffen,
-- 2. die Strafsache gegen den Erwachsenen vor ein Gericht höherer Ordnung gehört oder
-- 3. aus der gemeinsamen Führung für einen der Beschuldigten ein unverhältnismäßiger Nachteil zu besorgen ist,
-so ist die Strafsache gegen den Erwachsenen abgesondert zu führen.
+- 1. beide Strafsachen nicht ausschließlich oder überwiegend die Beteiligung an derselben strafbaren Handlung betreffen oder
+- 2. die Strafsache gegen den Erwachsenen vor ein Gericht höherer Ordnung gehört,
+kann die Strafsache gegen den Erwachsenen abgesondert geführt werden.
 
 ## § 35
 <!-- {"label":"§ 35","id":"NOR12036825","since":"1994-01-01","amended_by":"BGBl. Nr. 526/1993"} -->
@@ -279,10 +263,10 @@ Verwahrungs- und Untersuchungshaft bei jugendlichen Beschuldigten
 (4) Jugendliche Häftlinge sind zu beschäftigen und, soweit es möglich und tunlich ist, zu unterrichten.
 
 ## § 37
-<!-- {"label":"§ 37","id":"NOR12036826","since":"1994-01-01","amended_by":"BGBl. Nr. 526/1993"} -->
+<!-- {"label":"§ 37","id":"NOR40016960","since":"2001-07-01","amended_by":"BGBl. I Nr. 19/2001"} -->
 
 **Beiziehung einer Person des Vertrauens**
-§ 37. (1) Der Befragung eines angehaltenen Jugendlichen zur Sache durch ein Organ des öffentlichen Sicherheitsdienstes und seiner förmlichen Vernehmung durch die Sicherheitsbehörde oder das Gericht ist auf Verlangen des Jugendlichen eine Vertrauensperson beizuziehen, sofern damit keine unangemessene Verlängerung der Anhaltung verbunden wäre. Über dieses Recht ist der Jugendliche nach der Festnahme unverzüglich zu belehren.
+§ 37. (1) Der Befragung eines Jugendlichen zur Sache durch ein Organ des öffentlichen Sicherheitsdienstes und seiner förmlichen Vernehmung durch die Sicherheitsbehörde oder das Gericht ist auf Verlangen des Jugendlichen eine Vertrauensperson beizuziehen. Über dieses Recht ist der Jugendliche so rechtzeitig zu belehren, dass ihm dessen Ausübung ermöglicht wird, spätestens jedoch vor Beginn der Befragung oder Vernehmung, im Fall der Festnahme bei dieser oder unmittelbar danach. Erforderlichenfalls ist die Befragung oder Vernehmung bis zum Eintreffen der Vertrauensperson aufzuschieben, so lange das mit dem Zweck der Befragung oder Vernehmung vereinbar ist, es sei denn, dass damit eine unangemesse Verlängerung einer Anhaltung verbunden wäre.
 (2) Als Vertrauensperson des Jugendlichen kommen sein gesetzlicher Vertreter, ein Erziehungsberechtigter, ein Angehöriger, ein Lehrer, ein Erzieher oder ein Vertreter des Jugendwohlfahrtsträgers, der Jugendgerichtshilfe oder der Bewährungshilfe in Betracht.
 (3) Als Vertrauensperson kann ausgeschlossen werden, wer der Mitwirkung an der strafbaren Handlung verdächtig oder am Verfahren beteiligt ist.
 
@@ -323,10 +307,10 @@ Verwahrungs- und Untersuchungshaft bei jugendlichen Beschuldigten
 (2) Haben sich während der Abwesenheit des Beschuldigten neue Verdachtsgründe gegen ihn ergeben, so ist er darüber nach seiner Rückkehr, jedenfalls aber vor Schluß des Beweisverfahrens, bei sonstiger Nichtigkeit zu vernehmen. Die übrigen in seiner Abwesenheit gepflogenen Erörterungen sind ihm nur mitzuteilen, soweit es zur Wahrung seiner Interessen im Strafverfahren erforderlich ist.
 
 ## § 42
-<!-- {"label":"§ 42","id":"NOR12034466","since":"1989-01-01"} -->
+<!-- {"label":"§ 42","id":"NOR40016961","since":"2001-07-01","amended_by":"BGBl. I Nr. 19/2001"} -->
 
 **Öffentlichkeit der Hauptverhandlung**
-§ 42. (1) Die Öffentlichkeit der Hauptverhandlung ist von Amts wegen oder auf Antrag auch auszuschließen, wenn das im Interesse des Jugendlichen geboten ist. Unter denselben Voraussetzungen ist die Öffentlichkeit auch bei Verkündung des Urteils auszuschließen.
+§ 42. (1) Die Öffentlichkeit der Hauptverhandlung ist von Amts wegen oder auf Antrag auch auszuschließen, wenn das im Interesse des Jugendlichen geboten ist.
 (2) Neben den im § 230 StPO genannten Personen können im Falle eines Ausschlusses der Öffentlichkeit auch der gesetzliche Vertreter des Jugendlichen, die Erziehungsberechtigten, ein dem Jugendlichen bestellter Bewährungshelfer sowie Vertreter des Jugendwohlfahrtsträgers, der Jugendgerichtshilfe und der Bewährungshilfe der Hauptverhandlung beiwohnen.
 
 ## § 43
@@ -351,9 +335,17 @@ Verwahrungs- und Untersuchungshaft bei jugendlichen Beschuldigten
 (2) Im Fall eines außergerichtlichen Tatausgleichs ist von einem Pauschalkostenbeitrag nach § 388 StPO abzusehen, wenn die Zahlung dieses Beitrags das Fortkommen des Jugendlichen erschweren würde.
 
 ## § 46
-<!-- {"label":"§ 46","id":"NOR12040896","since":"1999-04-10","amended_by":"BGBl. I Nr. 55/1999"} -->
+<!-- {"label":"§ 46","id":"NOR40016962","since":"2001-07-01","amended_by":"BGBl. I Nr. 19/2001"} -->
 
-§ 46. Ist einem Rechtsbrecher die Weisung erteilt worden, sich einer Entwöhnungsbehandlung, einer psychotherapeutischen oder einer medizinischen Behandlung zu unterziehen (§ 51 Abs. 3 StGB) und hat weder er selbst noch ein anderer für ihn Anspruch auf entsprechende Leistungen aus einer gesetzlichen Krankenversicherung oder einer Krankenfürsorgeeinrichtung eines öffentlich-rechtlichen Dienstgebers, so hat die Kosten der Behandlung der Bund zu übernehmen, jedoch nur bis zu dem Ausmaß, in dem die Versicherungsanstalt öffentlich Bediensteter für die Kosten aufkäme, wenn der Rechtsbrecher in der Krankenversicherung öffentlich Bediensteter versichert wäre; einen Behandlungsbeitrag (§ 63 Abs. 4 des Beamten-, Kranken- und Unfallversicherungsgesetzes, BGBl. Nr. 200/1967) hat er nicht zu erbringen. Die Entscheidung über die Übernahme der Kosten steht dem für die Erteilung der Weisung zuständigen Gericht zu.
+§ 46. (1) Ist einem Rechtsbrecher die Weisung erteilt worden, sich einer Entwöhnungsbehandlung, einer psychotherapeutischen oder einer medizinischen Behandlung zu unterziehen (§ 51 Abs. 3 StGB) und hat weder er selbst noch ein anderer für ihn Anspruch auf entsprechende Leistungen aus einer gesetzlichen Krankenversicherung oder einer Krankenfürsorgeeinrichtung eines öffentlich-rechtlichen Dienstgebers, so hat die Kosten der Behandlung der Bund zu übernehmen, jedoch nur bis zu dem Ausmaß, in dem die Versicherungsanstalt öffentlich Bediensteter für die Kosten aufkäme, wenn der Rechtsbrecher in der Krankenversicherung öffentlich Bediensteter versichert wäre; einen Behandlungsbeitrag (§ 63 Abs. 4 des Beamten-, Kranken- und Unfallversicherungsgesetzes, BGBl. Nr. 200/1967) hat er nicht zu erbringen. Die Entscheidung über die Übernahme der Kosten steht dem für die Erteilung der Weisung zuständigen Gericht zu.
+(2) Der Bundesminister für Justiz kann mit gemeinnützigen therapeutischen Einrichtungen oder Vereinigungen über die Höhe der nach Abs. 1 vom Bund zu übernehmenden Kosten Verträge nach bürgerlichem Recht abschließen. Die Vereinbarung von Pauschalbeträgen ist zulässig. Der Bundesminister für Justiz kann die Grundsätze der Pauschalierung mit Verordnung festlegen. Dabei ist insbesondere das Betreuungsangebot der Einrichtung oder Vereinigung zu berücksichtigen.
+
+## § 46a
+<!-- {"label":"§ 46a","id":"NOR40016963","since":"2001-07-01","amended_by":"BGBl. I Nr. 19/2001"} -->
+
+**Verfahrensbestimmungen für Strafsachen junger Erwachsener**
+§ 46a. (1) Das Strafverfahren wegen einer vor Vollendung des 21. Lebensjahres begangenen Tat obliegt dem die Gerichtsbarkeit in Jugendstrafsachen ausübenden Gericht. § 28 ist anzuwenden.
+(2) Die §§ 31, 32, 35 Abs. 1 zweiter Satz, 36, 37, 40, 42, 43 Abs. 1, 45, 46, 48 Z 1 und 4 sowie 49 gelten in allen Fällen, in denen die Tat vor Vollendung des einundzwanzigsten Lebensjahres begangen wurde beziehungsweise der Beschuldigte im Zeitpunkt der Verfahrenshandlung das einundzwanzigste Lebensjahr noch nicht vollendet hat, entsprechend.
 
 ## § 47
 <!-- {"label":"§ 47","id":"NOR12040897","since":"2000-01-01","amended_by":"BGBl. I Nr. 55/1999"} -->
@@ -399,11 +391,10 @@ Verwahrungs- und Untersuchungshaft bei jugendlichen Beschuldigten
 § 51. Soweit sich aus den Bestimmungen dieses Bundesgesetzes nichts anderes ergibt, gelten für den Vollzug von Freiheitsstrafen an Jugendlichen die allgemeinen Vorschriften für den Strafvollzug.
 
 ## § 52
-<!-- {"label":"§ 52","id":"NOR12034475","since":"1989-01-01"} -->
+<!-- {"label":"§ 52","id":"NOR40016964","since":"2001-07-01","amended_by":"BGBl. I Nr. 19/2001"} -->
 
-Aufschub des Strafvollzuges, um den Abschluß einer Berufsausbildung
-zu ermöglichen
-§ 52. Unter den Voraussetzungen des § 6 des Strafvollzugsgesetzes ist ein Aufschub des Vollzuges der Freiheitsstrafe zur Förderung des späteren Fortkommens (§ 6 Abs. 1 Z 2 lit. a des Strafvollzugsgesetzes) auch für die Dauer von mehr als einem Jahr zu gestatten, wenn dies notwendig ist, um dem Verurteilten den Abschluß seiner Berufsausbildung zu ermöglichen.
+**Aufschub des Strafvollzuges, um den Abschluß einer Berufsausbildung zu ermöglichen**
+§ 52. Einem Jugendlichen oder einem Erwachsenen vor Vollendung des einundzwanzigsten Lebensjahres ist unter den Voraussetzungen des § 6 des Strafvollzugsgesetzes ein Aufschub des Vollzuges der Freiheitsstrafe zur Förderung des späteren Fortkommens (§ 6 Abs. 1 Z 2 lit. a des Strafvollzugsgesetzes) auch für die Dauer von mehr als einem Jahr zu gestatten, wenn dies notwendig ist, um dem Verurteilten den Abschluss seiner Berufsausbildung zu ermöglichen.
 
 ## § 53
 <!-- {"label":"§ 53","id":"NOR12034476","since":"1989-01-01"} -->
