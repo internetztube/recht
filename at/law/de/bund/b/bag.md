@@ -689,7 +689,7 @@ mit Beschwerden bezüglich der dem Lehrberechtigten im § 9 Abs. 8 auferlegten P
 (10) Die Mitglieder (Ersatzmitglieder) des Landes-Berufsausbildungsbeirates versehen ihr Amt auf Grund einer öffentlichen Verpflichtung als ein Ehrenamt; sie und die sonst bei den Sitzungen des Beirates Anwesenden sind verpflichtet, über den Verlauf der Beratungen des Beirates Verschwiegenheit zu bewahren. Die Mitglieder und die Ersatzmitglieder des Beiraten haben das Recht, der Durchführung von Lehrabschlußprüfungen, Ausbilderprüfungen und Ausbilderkursen und allfälligen Teilprüfungen jederzeit beizuwohnen.
 
 ## § 32
-<!-- {"label":"§ 32","id":"NOR12089092","since":"1997-07-01","amended_by":"BGBl. I Nr. 67/1997"} -->
+<!-- {"label":"§ 32","id":"NOR40023572","since":"2002-01-01","amended_by":"BGBl. I Nr. 136/2001"} -->
 
 **Strafbestimmungen**
 § 32. (1) Wer zwar befugt ist, einen Lehrling im Sinne dieses Bundesgesetzes auszubilden, aber seiner Verpflichtung nicht nachgekommen ist,
@@ -701,7 +701,7 @@ mit Beschwerden bezüglich der dem Lehrberechtigten im § 9 Abs. 8 auferlegten P
 - f) einen geeigneten Ausbilder mit der Ausbildung zu betrauen, oder
 - g) eine Anzeige gemäß § 9 Abs. 9 rechtzeitig zu erstatten oder
 - h) die in einem Bescheid gemäß § 3a vorgeschriebenen ergänzenden Ausbildungsmaßnahmen im Rahmen eines Ausbildungsverbundes in erheblichem Ausmaß zu vermitteln oder die zur ordnungsgemäßen Durchführung der ergänzenden Ausbildung erforderlichen Maßnahmen zu treffen,
-begeht eine Verwaltungsübertretung und ist von der Bezirksverwaltungsbehörde mit einer Geldstrafe bis zu 15 000 S, in den Fällen der lit. b, d und f jedoch mit einer Geldstrafe von mindestens 2 000 S, und nach wiederholter Bestrafung mit einer Geldstrafe von mindestens 4 500 S bis 30 000 S zu bestrafen.
+begeht eine Verwaltungsübertretung und ist von der Bezirksverwaltungsbehörde mit einer Geldstrafe bis zu 1 090 €, in den Fällen der lit. b, d und f jedoch mit einer Geldstrafe von mindestens 145 €, und nach wiederholter Bestrafung mit einer Geldstrafe von mindestens 327 € bis 2 180 € zu bestrafen.
 (2) a) Wer unter Vortäuschung, Lehrberechtigter zu sein, eine Person in einem Lehrberuf ausbildet, sofern nicht der Tatbestand der lit. c vorliegt, oder
 - b) wer einen Lehrling im Sinne dieses Bundesgesetzes ausbildet, obwohl dies gemäß § 3a Abs. 1 unzulässig ist, im Falle der Unterlassung der Antragstellung zur Feststellung der Ausbildungseignung in weiteren Lehrberufen gemäß § 3a Abs. 1 jedoch nur dann, wenn der Antrag gemäß § 3a trotz Aufforderung durch die Lehrlingsstelle nicht binnen drei Wochen gestellt wird oder der Lehrvertrag durch die Lehrlingsstelle nicht für aufrecht erklärt wird oder
 - c) wer einen Lehrling im Sinne dieses Bundesgesetzes ausbildet, obwohl ihm die Ausbildung von Lehrlingen gemäß § 4 verboten ist, oder
@@ -709,8 +709,8 @@ begeht eine Verwaltungsübertretung und ist von der Bezirksverwaltungsbehörde m
 - e) wer einen Ausbilderkurs führt, ohne im Besitz einer Berechtigung gemäß § 29g zu sein, oder
 - f) wer Personen in einem Lehrberuf in einer besonderen selbständigen Ausbildungseinrichtung ausbildet, ohne im Besitz einer Bewilligung gemäß § 30 Abs. 1 zu sein, oder
 - g) wer als Lehrberechtigter entgegen einer Verpflichtung gemäß § 2a eine Ausbildung im Rahmen eines Ausbildungsverbundes nicht durchführt,
-begeht eine Verwaltungsübertretung und ist von der Bezirksverwaltungsbehörde mit einer Geldstrafe bis zu 45 000 S zu bestrafen.
-(3) Eine Verwaltungsübertretung, die von der Bezirksverwaltungsbehörde mit Geldstrafe bis zu 30 000 S zu bestrafen ist, begeht, wer die Bestimmungen des § 30a über die Führung der Auszeichnung nicht einhält.
+begeht eine Verwaltungsübertretung und ist von der Bezirksverwaltungsbehörde mit einer Geldstrafe bis zu 3 270 € zu bestrafen.
+(3) Eine Verwaltungsübertretung, die von der Bezirksverwaltungsbehörde mit Geldstrafe bis zu 2 180 € zu bestrafen ist, begeht, wer die Bestimmungen des § 30a über die Führung der Auszeichnung nicht einhält.
 (4) Wenn
 - a) die Bestellung eines gewerberechtlichen Geschäftsführers angezeigt oder genehmigt wurde,
 - b) die Übertragung der Ausübung des Gewerbes an einen gewerberechtlichen Pächter angezeigt oder genehmigt wurde oder
