@@ -81,13 +81,12 @@ Elektrotechnik
 (4) Für die in den Abs. 1 bis 3 genannten Schulen bzw. Kurse gelten die Bestimmungen des § 2 Abs. 2 und 4 Z 4 des Schulzeitgesetzes 1985 hinsichtlich der Semesterferien sinngemäß.
 
 ## § 8
-<!-- {"label":"§ 8","id":"NOR12123450","since":"1991-04-12"} -->
+<!-- {"label":"§ 8","id":"NOR12125430","since":"1994-05-11","amended_by":"BGBl. Nr. 347/1994"} -->
 
 **Sonderbestimmungen für die Schulen für Fremdenverkehrsberufe**
-§ 8. 1. Für die Höheren Lehranstalten für Fremdenverkehrsberufe und die Aufbaulehrgänge für Fremdenverkehrsberufe beginnt das Schuljahr frühestens am 2. Montag, spätestens am letzten Montag im September. Die Festlegung des jeweiligen Beginns des Schuljahres erfolgt durch die Schulbehörde erster Instanz. Die Hauptferien dauern 13 Wochen und umfassen auch den vorangehenden Samstag.
-- 2. Für die Gastgewerbefachschulen, die Hotelfachschulen und die Kollegs für Fremdenverkehrsberufe beginnt das Schuljahr frühestens am 2. Montag im September und spätestens am
-  - 1. Montag im Oktober. Die Hauptferien dauern 17 Wochen und
-umfassen auch den vorangehenden Samstag.
+§ 8.
+- 1. Für die Höheren Lehranstalten für Tourismus und die Aufbaulehrgänge für Tourismus beginnt das Schuljahr frühestens am 2. Montag, spätestens am letzten Montag im September. Die Festlegung des jeweiligen Beginns des Schuljahres erfolgt durch die Schulbehörde erster Instanz. Die Hauptferien dauern 13 Wochen und umfassen auch den vorangehenden Samstag.
+- 2. Für die Hotelfachschulen und die Kollegs für Tourismus beginnt das Schuljahr frühestens am 2. Montag im September und spätestens am 1. Montag im Oktober. Die Hauptferien dauern 17 Wochen und umfassen auch den vorangehenden Samstag.
 - 3. Soweit die Durchführung servierkundlicher Übungen oder die praktische Tätigkeit in der Küche ein Abweichen vom § 3 Abs. 2 des Schulzeitgesetzes 1985 erfordern, ist dies mit Zustimmung der Schulbehörde erster Instanz zulässig. Die Zustimmung darf für Schüler bis zum vollendeten
 - 15. Lebensjahr nur bis 20.00 Uhr und für Schüler bis zum
 vollendeten 18. Lebensjahr nur bis 22.00 Uhr erteilt werden. Für ältere Schüler darf die Zustimmung nach 22.00 Uhr nur ausnahmsweise und unter gleichzeitiger Festlegung eines entsprechend späteren Unterrichtsbeginnes am nächsten Tag erteilt werden.
@@ -112,12 +111,16 @@ forstwirtschaftlichen Lehranstalten
 (2) Folgende Tage des Unterrichtsjahres sind schulfrei: Der 23. Dezember und der 7. Jänner.
 
 ## § 11
-<!-- {"label":"§ 11","id":"NOR12123453","since":"1991-04-12"} -->
+<!-- {"label":"§ 11","id":"NOR12125431","since":"1994-05-11"} -->
 
-(Anm.: Der § 11 wurde aus Redaktionsversehen nicht vergeben)
+Übergangsrecht
+§ 11. Bis zum 31. August 1998 gilt § 8 Z 1 auch für die Aufbaulehrgänge für Fremdenverkehrsberufe und gilt § 8 Z 2 auch für die Kollegs für Fremdenverkehrsberufe.
 
 ## § 12
-<!-- {"label":"§ 12","id":"NOR12123454","since":"1991-04-12"} -->
+<!-- {"label":"§ 12","id":"NOR12125432","since":"1994-05-11","amended_by":"BGBl. Nr. 347/1994"} -->
 
 § 12. (1) Diese Verordnung tritt mit dem auf die Kundmachung folgenden Tag in Kraft.
 (2) Mit dem Inkrafttreten dieser Verordnung tritt die Schulzeitverordnung, BGBL. Nr. 262/1965, in der Fassung der Verordnungen BGBl. Nr. 155/1970, 57/1975, 566/1975, 638/1976 und 451/1978 außer Kraft.
+(3) § 8 Z 1 und 2 sowie § 11 dieser Verordnung in der Fassung der Verordnung BGBl. Nr. 347/1994 treten wie folgt in Kraft:
+- 1. § 8 Z 1 und 2 hinsichtlich der 1. Klasse und des I. Jahrganges mit dem Ablauf des Tages der Kundmachung dieser Verordnung im Bundesgesetzblatt, hinsichtlich der 2. Klasse und des II. Jahrganges mit 1. September 1994, hinsichtlich der 3. Klasse und des III. Jahrganges mit 1. September 1995, hinsichtlich des IV. Jahrganges mit 1. September 1996 und hinsichtlich des V. Jahrganges mit 1. September 1997 sowie
+- 2. § 11 samt Überschrift mit Ablauf des Tages der Kundmachung dieser Verordnung im Bundesgesetzblatt.
