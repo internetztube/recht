@@ -5140,15 +5140,6 @@ I. Instanz an das Amt der Landesregierung (den Wiener Magistrat, das Revierberga
 (1) Im Zwangsversteigerungsverfahren ist ein Kurator zu bestellen, sobald die Besorgnis besteht, daß an einen Beteiligten nicht mehr rechtzeitig zugestellt werden kann. Ist in einem Verfahren bereits für eine Person ein Kurator bestellt worden, so ist, wenn es nicht die Verschiedenartigkeit der Interessen verbietet, derselbe Kurator auch für alle übrigen Beteiligten zu bestellen, an die in diesem Verfahren Zustellungen vergeblich versucht wurden oder nicht mehr rechtzeitig vorgenommen werden könnten.
 (2) Der Beschluß, womit ein bereits bestellter Kurator auch zum Kurator für weitere Personen bestellt wird, ist, so wie der erste Bestellungsbeschluß, auch dem betreibenden Gläubiger und dem Verpflichteten zuzustellen. Dem Kurator sind mit dem Bestellungsbeschluß die als unbestellbar zurückgelangten Schriftstücke zu übersenden. Daß dies geschehen, ist auf den zurückzubehaltenden Briefumschlägen zu vermerken.
 
-## § 560
-<!-- {"label":"§ 560","id":"NOR12004405","since":"1953-01-01"} -->
-
-§ 560. Grundbuchsauszüge im Versteigerungsverfahren.
-(1) Wenn eine Liegenschaft versteigert werden soll, die als Nebeneinlage haftet, hat der betreibende Gläubiger als urkundliche Bescheinigung (§ 133 Abs. 1 EO.) Grundbuchsauszüge (§ 133 Abs. 2 EO.) sowohl über die zu versteigernde Liegenschaft als auch über die Liegenschaft, die als Haupteinlage haftet, beizubringen. Bei der Haupteinlage genügt die Vorlage eines die simultan haftende Forderung betreffenden besonderen Grundbuchsauszuges (§ 585).
-(2) Ist das Exekutionsgericht zugleich Grundbuchsbuchsgericht, so hat der Grundbuchsführer (Anm.: jetzt: Fachdienst im Grundbuch) jedesmal, wenn ihm der Akt zur Eintragung einer auf das Versteigerungsverfahren bezüglichen Anmerkung zukommt, den im Akt erliegenden Grundbuchsauszug auf den letzten Stand zu ergänzen.
-(3) So oft für eine Verfügung des Exekutionsrichters die Kenntnis des Grundbuchsstandes von Wichtigkeit ist, hat er dafür zu sorgen, daß der ihm vorliegende Grundbuchsauszug bis in die letzte Zeit ergänzt wird. Zu diesem Zwecke ist, wenn das Grundbuch bei demselben Gericht geführt wird, der Grundbuchsauszug dem Grundbuchsführer (Anm.: jetzt: Fachdienst im Grundbuch) in kurzem Wege zur Ergänzung mitzuteilen. Wird das Grundbuch an einem anderen Orte geführt, so ist das Grundbuchsgericht unter Bekanntgabe des Tages der Ausstellung oder der letzten Ergänzung des vorliegenden Grundbuchsauszuges zu ersuchen, die seither eingetretenen Änderungen im Grundbuchsstande bekanntzugeben. In beiden Fällen sind dem Exekutionsgericht aus den Grundbuchsakten auch Wohnort und Wohnung der neu eingetragenen Personen und ihrer Vertreter mitzuteilen.
-(4) Wenn eine unverbücherte Liegenschaft (oder ein Bauwerk im Sinne des § 435 ABGB.) zwangsweise versteigert (verkauft) werden soll, ist die Bestimmung des Abs. 3 bezüglich der hinterlegten Urkunden (§ 465) entsprechend anzuwenden.
-
 ## § 561
 <!-- {"label":"§ 561","id":"NOR12004406","since":"1953-01-01"} -->
 
