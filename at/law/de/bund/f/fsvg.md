@@ -153,6 +153,11 @@ sind von der Pflichtversicherung in der Pensionsversicherung nach § 2 auf Antra
 (3) § 14 Abs. 2 in der Fassung des Bundesgesetzes BGBl. Nr. 680/1991 tritt mit 1. April 1991 in Kraft.
 (4) Zur Vorbereitung der Durchführung können schon vor dem 1. Jänner 1979 von dem der Kundmachung dieses Bundesgesetzes folgenden Tag an Maßnahmen getroffen, hiebei insbesondere Verordnungen nach § 2 Abs. 2 erlassen werden. Solche Verordnungen treten frühestens mit 1. Jänner 1979 in Kraft.
 
+## § 21a
+<!-- {"label":"§ 21a","id":"NOR12098460","since":"1993-05-27","amended_by":"BGBl. Nr. 338/1993"} -->
+
+§ 21a. Die §§ 12 Abs. 1 und 14 in der Fassung des Bundesgesetzes BGBl. Nr. 338 treten mit 1. Juli 1993 in Kraft.
+
 ## § 22
 <!-- {"label":"§ 22","id":"NOR12098463","since":"1979-01-01"} -->
 
