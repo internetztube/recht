@@ -172,6 +172,51 @@ Bezüge
 (3) Nicht vollbeschäftigte Bedienstete erhalten den ihrer Arbeitszeit entsprechenden Teil des Monatsbezuges.
 (4) Außer den Monatsbezügen gebührt dem Bediensteten für jedes Kalendervierteljahr eine Sonderzahlung in der Höhe von 50 vH des Monatsbezuges, der ihm für den Monat der Auszahlung zusteht. Steht ein Bediensteter während des Kalendervierteljahres, für das die Sonderzahlung gebührt, nicht ununterbrochen im Genuß des vollen Monatsbezuges, so gebührt ihm als Sonderzahlung nur der entsprechende Teil. Als Monat der Auszahlung gilt bei Ausscheiden aus dem Dienstverhältnis jedenfalls der Monat des Ausscheidens.
 
+## § 21
+<!-- {"label":"§ 21","id":"NOR12102091","since":"1987-01-01","amended_by":"BGBl. Nr. 238/1987"} -->
+
+Gehalt
+§ 21. (1) Das Gehalt des Bediensteten wird durch die Verwendungsgruppe und in ihr durch die Gehaltsstufe bestimmt.
+(2) Das Gehalt beträgt:
+----------+----------------------------------------------------------
+I in der Verwendungsgruppe
+in der I----------------------------------------------------------
+Gehalts- I A B C D
+stufe I----------------------------------------------------------
+I Schilling
+----------+----------------------------------------------------------
+1 16 006 12 074 10 581 9 393
+2 16 385 12 339 10 771 9 566
+3 16 761 12 601 10 962 9 736
+4 17 140 12 876 11 151 9 908
+5 17 519 13 151 11 341 10 081
+6 18 069 13 728 11 750 10 424
+7 18 620 14 304 11 986 10 624
+8 19 166 14 882 12 220 10 822
+9 19 718 15 456 12 456 11 025
+10 20 265 16 033 12 694 11 222
+11 20 966 16 608 12 941 11 433
+12 21 668 17 059 13 186 11 646
+13 22 367 17 508 13 440 11 861
+14 23 067 17 956 13 701 12 077
+15 23 769 18 404 13 955 12 294
+16 24 470 18 854 14 215 12 509
+17 25 170 19 303 14 471 12 731
+18 25 872 19 753 14 727 12 954
+19 27 248 20 806 15 404 13 483
+20 28 629 21 862 16 081 14 027
+(3) Das Gehalt beginnt, soweit im folgenden nicht anderes bestimmt ist, mit der Gehaltsstufe 1.
+(4) Dem Bediensteten der Verwendungsgruppe D gebührt bis zur Vollendung des 18. Lebensjahres anstelle des Gehaltes nach den Abs. 1 und 2 ein Gehalt in nachstehender Höhe:
+------------------+-------------------------+------------------------
+vom I bis zum I
+------------------+-------------------------I
+vollendeten Lebensjahr I Schilling
+------------------+-------------------------+------------------------
+- I 16 I 4 467
+16 I 17 I 6 593
+17 I 18 I 8 694
+(5) Abweichend von den Abs. 1 bis 4 ist das Gehalt der sonstigen Bediensteten bis zur Vollendung des 18. Lebensjahres nach dem Gehalt der Gehaltsstufe 1 abzüglich des Unterschiedsbetrages zwischen den Gehaltsstufen 1 und 2 zu bemessen.
+
 ## § 22
 <!-- {"label":"§ 22","id":"NOR12102092","since":"1986-06-12"} -->
 
@@ -190,6 +235,73 @@ Bezüge
 (6) Ist ein Bediensteter in eine höhere Verwendungsgruppe überstellt worden und wird er nachher in eine niedrigere Verwendungsgruppe überstellt, so ist er so zu behandeln, als ob er bis zur Überstellung in die niedrigere Verwendungsgruppe in der Verwendungsgruppe geblieben wäre, aus der er in die höhere Verwendungsgruppe überstellt worden ist.
 (7) Ist das jeweilige Gehalt in der neuen Verwendungsgruppe niedriger als das Gehalt, das dem Bediensteten jeweils in seiner bisherigen Verwendungsgruppe zukommen würde, so gebührt dem Bediensteten eine Ergänzungszulage auf dieses Gehalt. Ist jedoch das Gehalt, das der Bedienstete bei einer Überstellung in eine niedrigere Verwendungsgruppe erhält, niedriger als das bisherige Gehalt, so gebührt dem Bediensteten abweichend vom ersten Satz eine nach Maßgabe des Erreichens eines höheren Gehaltes einzuziehende Ergänzungszulage auf das bisherige Gehalt.
 (BGBl. Nr. 384/1977, Art. I Z 2)
+
+## § 24
+<!-- {"label":"§ 24","id":"NOR12102094","since":"1987-01-01","amended_by":"BGBl. Nr. 238/1987"} -->
+
+Dienstalterszulage
+§ 24. (1) Den Bediensteten gebührt nach zwei in der höchsten Gehaltsstufe ihrer Verwendungsgruppe verbrachten Jahren eine Dienstalterszulage.
+(2) Die Dienstalterszulage beträgt in der Verwendungsgruppe A 1 491 S, in der Verwendungsgruppe B 1 288 S, in der Verwendungsgruppe C 880 S und in der Verwendungsgruppe D 744 S. Sie erhöht sich nach vier in der höchsten Gehaltsstufe verbrachten Jahren auf das doppelte Ausmaß der vorgenannten Beträge.
+
+## § 25
+<!-- {"label":"§ 25","id":"NOR12102095","since":"1987-01-01","amended_by":"BGBl. Nr. 238/1987"} -->
+
+Verwendungszulagen
+§ 25. (1) Bediensteten, die durch schriftliche Verfügung der Generaldirektion mit einem der im Abs. 3 genannten Arbeitsplätze definitiv betraut werden, gebührt für die Dauer der Betrauung mit dem Arbeitsplatz eine Verwendungszulage.
+(2) Die Verwendungszulage ist einzustellen, wenn der Bedienstete mit einem anderen Arbeitsplatz betraut wird, für den keine oder eine andere Verwendungszulage vorgesehen ist. In den Fällen, in denen eine solche Maßnahme aus Gründen erfolgt, die
+- 1. nicht in der Person des Bediensteten liegen oder
+- 2. darin begründet sind, daß der Bedienstete durch Krankheit oder Unfall zur weiteren Versehung seines bisherigen Dienstes unfähig ist, wenn er diese Unfähigkeit nicht vorsätzlich oder durch grobe Fahrlässigkeit herbeigeführt hat,
+gebührt dem Bediensteten eine nach Maßgabe des Erreichens eines höheren Gehaltes zuzüglich einer allfälligen Verwendungszulage einzuziehende Ergänzungszulage auf das bisherige Gehalt zuzüglich der bisherigen Verwendungszulage. Wird jedoch der Bedienstete mit einem anderen Arbeitsplatz betraut, weil er zur weiteren Versehung seines bisherigen Dienstes infolge eines Dienstunfalles unfähig ist, so gebührt die Verwendungszulage der bisherigen Verwendungs- und Zulagenstufe anstelle einer allfälligen anderen Verwendungszulage bis zur Erreichung einer höheren Verwendungszulage weiter.
+(3) Die Verwendungszulage wird durch die Verwendungsgruppe und in ihr durch die Verwendungsstufe und die Zulagenstufe bestimmt. Es sind einzureihen:
+- 1. in der Verwendungsgruppe A:
+  - a) Leiter einer Abteilung in der Generaldirektion in die Verwendungsstufe A 1,
+  - b) Oberforstmeister und Referatsleiter sowie Fachreferenten und Rechtskonsulenten, die mit einem besonders verantwortungsvollen Arbeitsplatz betraut werden, in die Verwendungsstufe A 2,
+  - c) sonstige Bedienstete frühestens mit Erreichen der Gehaltsstufe 2, 2. Jahr, in die Verwendungsstufe A 3;
+- 2. in der Verwendungsgruppe B:
+  - a) der Leiter der Buchhaltungsabteilung in der Generaldirektion in die Verwendungsstufe B 1,
+  - b) Referenten in der Generaldirektion, die mit einem besonders verantwortungsvollen Arbeitsplatz betraut werden, in die Verwendungsstufe B 2,
+  - c) Referenten, die mit einem verantwortungsvollen Arbeitsplatz betraut werden, und Bediensteten der Buchhaltungsabteilung, die selbständig Gebarungskontrollen durchführen, in die Verwendungsstufe B 3,
+  - d) Referenten in der Generaldirektion nach Ablegung einer die Kenntnisse für den Dienst erweisenden Fachprüfung in die Verwendungsstufe B 4,
+  - e) Bedienstete des gehobenen Forstdienstes frühestens mit Erreichen der Gehaltsstufe 2, 2. Jahr, in die Verwendungsstufe
+B 5;
+- 3. in der Verwendungsgruppe C:
+  - a) der Kanzleileiter in der Generaldirektion in die Verwendungsstufe C 1,
+  - b) Bedienstete der Verwendungsstufe C 3, die als Referenten mit einem selbständigen und besonders verantwortungsvollen Arbeitsplatz betraut werden, frühestens mit Erreichen der Gehaltsstufe 10 in die Verwendungsstufe C 2,
+  - c) Bedienstete, die mit einem besonders verantwortungsvollen Arbeitsplatz betraut werden, nach Ablegung einer die Kenntnisse für den Dienst erweisenden Fachprüfung, frühestens mit Erreichen der Gehaltsstufe 7, 2. Jahr, in die Verwendungsstufe C 3,
+  - d) sonstige Bedienstete nach mindestens einjähriger Bewährung als Bedienstete der Verwendungsgruppe C, frühestens mit Erreichen der Gehaltsstufe 2, 2. Jahr, in die Verwendungsstufe C 4;
+- 4. in der Verwendungsgruppe D:
+Bedienstete des Forstbetriebs- und Forstschutzdienstes, des Jagd- und Jagdschutzdienstes und des Fischereidienstes frühestens mit Erreichen der Gehaltsstufe 2, 2. Jahr, sowie sonstige Bedienstete, die mit einem besonders verantwortungsvollen Arbeitsplatz betraut werden, in die Verwendungsstufe D 1.
+(4) Die Verwendungszulage beträgt
+--------+------------------------------------------------------------
+I in der Zulagenstufe
+in der I----------+------------+------------------------------------
+Verwen- I 1 I frühestens I 2 3 4 5 6
+dungs- I----------I mit Errei- I------------------------------------
+stufe ISchilling I chen der I Schilling
+I IGehaltsstufeI
+--------+----------+------------+------------------------------------
+A 1 10 470 12 13 831 17 461 21 093 24 719 26 533
+A 2 7 479 10, 10 188 13 097 16 007 18 916 21 826
+2. Jahr
+A 3 3 019 10 3 891 4 853 5 822 6 786 7 750
+---------------------------------------------------------------------
+B 1 6 145 13 9 981 13 654 17 490 - -
+B 2 4 583 13 5 514 6 364 7 302 8 239 8 708
+B 3 2 556 13 3 263 3 916 4 625 5 329 -
+B 4 1 536 10 1 783 2 026 2 189 - -
+B 5 1 266 10 1 476 1 687 1 895 2 103 -
+---------------------------------------------------------------------
+C 1 1 973 13 2 322 2 802 3 277 3 754 4 229
+C 2 1 743 15 2 176 2 722 3 263 3 535 -
+C 3 1 046 13 1 470 1 943 2 420 2 896 -
+C 4 406 10 610 813 1 018 1 219 -
+---------------------------------------------------------------------
+D 1 517 10 746 980 1 210 1 442 -
+(5) Die Verwendungszulage der Bediensteten der Verwendungsstufe D 1
+- 1. des Dienstzweiges „Forstbetriebs- und Forstschutzdienst'' und
+- 2. des Mittleren Dienstes, die geschäftsplanmäßig mit der Lohnverrechnung betraut sind,
+erhöht sich um 50 vH.
+(6) Wird eine der im Abs. 3 genannten Funktionen von einem Bediensteten nur vorübergehend oder vertretungsweise, mindestens aber während eines Kalendermonates versehen, so gebührt ihm für die Dauer der Ausübung dieser Funktion, sofern die für diese Funktion vorgesehene Verwendungszulage höher ist als jene, die dem Bediensteten allenfalls zusteht, eine Ergänzungszulage in der Höhe des Unterschiedsbetrages zwischen diesen Verwendungszulagen.
 
 ## § 26
 <!-- {"label":"§ 26","id":"NOR12102096","since":"1986-06-12"} -->
@@ -211,6 +323,67 @@ Bezüge
 (6) Abweichend von den Abs. 1 bis 3 und 5 gebührt den Bediensteten der Verwendungsstufe A 2 der Zulagenstufe 2 und der Verwendungsstufe A 3 der Zulagenstufe 3, die mit einem Arbeitsplatz der Verwendungsstufe A 1 betraut werden, die Zulagenstufe 2 der Verwendungsstufe A 1.
 (7) Die für die Vertragsbediensteten des Bundes geltenden gesetzlichen Bestimmungen über den Zeitpunkt der Vorrückung sind auf die Vorrückung in höhere Zulagenstufen sinngemäß anzuwenden.
 (BGBl. Nr. 594/1980, Art. I Z 13)
+
+## § 28
+<!-- {"label":"§ 28","id":"NOR12102098","since":"1987-01-01","amended_by":"BGBl. Nr. 238/1987"} -->
+
+**Zuschläge zu den Verwendungszulagen**
+§ 28. (1) Den Bediensteten, auf die § 14 Abs. 1 anzuwenden ist, gebührt nach Maßgabe der folgenden Bestimmungen ein Zuschlag zur Verwendungszulage. Die Höhe dieses Zuschlages richtet sich nach dem Grad der Arbeitsbelastung.
+(2) Der Grad der Arbeitsbelastung wird bei Leitern von Forstverwaltungen und bei mit der Versehung eines Försterdienstbezirkes betrauten Revierförstern nach dem auf ein Jahr bezogenen Teil des jeweils geltenden Hiebssatzes, der Fläche, der waldbaulichen Intensität, der Arrondierung und allfälligen Nebenbetrieben ermittelt und in Punkten ausgedrückt.
+(3) Die Anzahl der Punkte für die im Abs. 2 genannten Bediensteten ist wie folgt zu ermitteln:
+  - 1. a) für je 1 000 fm Hiebssatzes gemäß Abs. 2 ein Punkt; für den Anteil an Vornutzung, Laubholz-Endnutzung und Servitutsholz zusätzlich 0,33 Punkte je 1 000 fm und für den Anteil an Nutzung aus dem Schutzwald zusätzlich 0,8 Punkte je 1 000 fm;
+  - b) für je 1 000 ha
+    - aa) Wirtschaftswaldes ein Punkt,
+    - bb) Schutz- oder Bannwaldes und produktiver Nebengründe 0,5 Punkte,
+    - cc) unproduktiver Nebengründe 0,05 Punkte.
+- 2. Die Summe der gemäß Z 1 lit. b ermittelten Punkte ist
+  - a) bei guter Arrondierung mit dem Faktor 1,
+  - b) bei mittelmäßiger Arrondierung mit dem Faktor 1,25,
+  - c) bei schlechter Arrondierung mit dem Faktor 1,50 und
+  - d) bei extrem schlechter Arrondierung mit dem Faktor 1,75 zu vervielfachen.
+- 3. Als Zuschlag für die waldbauliche Intensität ist die Summe der gemäß Z 1 lit. b ermittelten Punkte bei durchschnittlicher waldbaulicher Intensität mit dem Faktor 1, bei hoher waldbaulicher Intensität mit dem Faktor 2 und bei besonders hoher waldbaulicher Intensität mit dem Faktor 3 zu vervielfachen und der Punktesumme gemäß Z 1 lit. a und Z 2 hinzuzuzählen. Der Grad der waldbaulichen Intensität richtet sich nach dem Laubholzanteil und der Absolutbonität der Fichte.
+- 4. Wenn mit dem betreffenden Arbeitsplatz die Führung eines Nebenbetriebes verbunden ist und die daraus sich ergebende Belastung zumindest mit der Belastung bei einem Hiebssatz gemäß Abs. 2 von 1 000 fm zu vergleichen ist, ist die sich gemäß Z 1 bis 3 ergebende Punktesumme je 1 000 fm Hiebssatz vergleichbare Arbeitsbelastung um einen Punkt zu erhöhen.
+- 5. Die sich gemäß Z 1 bis 4 ergebende Punktesumme ist bei Bediensteten des höheren forsttechnischen Dienstes, die mit der Jagdleitung betraut sind, um die doppelte Anzahl der sich gemäß Z 1 lit. b ergebenden Punkte und um 0,5 Punkte für jedes selbständig bewirtschaftete Jagdgebiet zu erhöhen.
+(4) Die Anzahl der Punkte für Bedienstete, die bei Bau- und Maschinenhöfen oder Sägewerken verwendet werden oder in Sonderverwendung stehen, ist von der Generaldirektion unter Bedachtnahme auf die Belastung im Vergleich zu den unter Abs. 2 fallenden Verwendungen festzusetzen.
+(5) Ein Zuschlag zur Verwendungszulage gebührt weiters:
+- 1. Bediensteten des höheren forsttechnischen Dienstes der Verwendungsstufe A 3, die nicht Dienststellenleiter sind, auf die aber § 14 Abs. 1 anzuwenden ist, in dem für 50 Punkte vorgesehenen Ausmaß;
+- 2. Bediensteten des gehobenen Forstdienstes der Verwendungsstufe B 5 mit abgelegter Staatsprüfung für den Försterdienst, die nicht mit der Versehung eines Försterdienstbezirkes betraute Revierförster sind, auf die aber § 14 Abs. 1 anzuwenden ist, in dem für 8 Punkte vorgesehenen Ausmaß.
+(6) Wird ein Dienststellenleiter durch einen oder mehrere Bedienstete des höheren forsttechnischen Dienstes regelmäßig unterstützt, verringert sich die für den Zuschlag zur Verwendungszulage des Dienststellenleiters maßgebende Punktesumme um 20 Punkte. Wird ein mit der Versehung eines Försterdienstbezirkes betrauter Revierförster regelmäßig durch einen oder mehrere Bedienstete des gehobenen Forstdienstes oder des Forstbetriebs- und Forstschutzdienstes oder des Jagd- und Jagdschutzdienstes unterstützt, verringert sich die für den Zuschlag zur Verwendungszulage des Revierförsters maßgebende Punktesumme um 6 Punkte.
+(7) Der Zuschlag zur Verwendungszulage für Oberforstmeister, deren Inspektionsbereiche territorial gegliederte Dienststellen umfassen, ist nach der Summe der Punkte zu bemessen, die der Bemessung des Zuschlages zur Verwendungszulage der Dienststellenleiter des jeweiligen Inspektionsbereiches zugrunde liegen beziehungsweise zugrunde lägen, wobei Abs. 6 nicht anzuwenden ist.
+(8) Den Bediensteten des Fischereidienstes und des Forstbetriebs- und Forstschutzdienstes der Verwendungsstufe D 1 gebührt ein Zuschlag zur Verwendungszulage in dem für 10 Punkte vorgesehenen Ausmaß.
+(9) Die Anzahl der Punkte für den Zuschlag zur Verwendungszulage der Bediensteten des Jagd- und Jagdschutzdienstes der Verwendungsstufe D 1 richtet sich nach Ausmaß und Art der Jagdgebietsfläche, der Arrondierung, der Höhenlage, der Begehbarkeit, der Anzahl der Fütterungen und dem Maß der Verwendung im sonstigen Forstbetrieb.
+(10) Die sich gemäß den vorstehenden Bestimmungen ergebende Punktesumme für einen Bediensteten ist ab 0,50 Punkten aufzurunden, ansonsten abzurunden. Abweichend davon ist die Punktesumme gemäß Abs. 7 ab 5 Punkten auf volle 10 Punkte aufzurunden, ansonsten auf volle 10 Punkte abzurunden.
+(11) Bediensteten des höheren forsttechnischen Dienstes der Verwendungsstufe A 3 gebührt ein Zuschlag zur Verwendungszulage nur, wenn die Anzahl der für den Bediensteten sich aus den vorstehenden Bestimmungen ergebenden Punkte mindestens 30 beträgt. Bediensteten des gehobenen Forstdienstes der Verwendungsstufe B 5 gebührt ein Zuschlag zur Verwendungszulage nur, wenn die Anzahl der für den Bediensteten sich aus den vorstehenden Bestimmungen ergebenden Punkte mindestens 6 beträgt.
+(12) Der Zuschlag zur Verwendungszulage beträgt
+- 1. für Oberforstmeister 19,00 S für jeden vollen Punkt;
+- 2. für Bedienstete der Verwendungsstufe A 3
+  - a) bis einschließlich des 50. Punktes 101,80 S,
+  - b) vom 51. bis einschließlich 65. Punkt 149,10 S,
+  - c) vom 66. bis einschließlich 80. Punkt 230,30 S,
+  - d) vom 81. bis einschließlich 95. Punkt 115,20 S und
+  - e) ab dem 96. Punkt 67,80 S
+für jeden vollen Punkt;
+- 3. für Bedienstete des gehobenen Forstdienstes und Bedienstete, die mit der Leitung eines Sägewerkes betraut sind,
+  - a) bis einschließlich des 6. Punktes 108,50 S,
+  - b) für den 7. Punkt 216,90 S,
+  - c) vom 8. bis einschließlich 10. Punkt 433,60 S,
+  - d) vom 11. bis einschließlich 13. Punkt 650,70 S,
+  - e) für den 14. und 15. Punkt 487,80 S,
+  - f) vom 16. bis einschließlich 20. Punkt 325,30 S und
+  - g) ab dem 21. Punkt 216,90 S
+für jeden vollen Punkt;
+- 4. für Bedienstete der Verwendungsstufe D 1 125,40 S für jeden vollen Punkt.
+(13) Bei einer Änderung der Verwendung oder der Grundlagen für die Zuschlagsermittlung, die eine Änderung oder den Wegfall der für die Ermittlung des Zuschlages maßgebenden Punktezahl bewirkt, ist der Zuschlag zur Verwendungszulage ab dem auf die Änderung folgenden Monatsersten neu zu bemessen beziehungsweise einzustellen.
+(14) Wird eine Tätigkeit, für die ein Zuschlag zur Verwendungszulage gebührt, von einem Bediensteten nur vorübergehend oder vertretungsweise, mindestens aber durch einen Zeitraum von zwei Monaten versehen, so gebührt ihm für die Dauer der Ausübung dieser Tätigkeit, sofern der für diese Tätigkeit vorgesehene Zuschlag zur Verwendungszulage höher ist als jener, der dem Bediensteten zusteht, eine Ergänzungszulage in der Höhe des Unterschiedsbetrages zwischen diesen Zuschlägen zu den Verwendungszulagen.
+(15) Übt ein Bediensteter eine Tätigkeit auf einem anderen Arbeitsplatz vorübergehend, jedoch nicht vertretungsweise, aber zur Unterstützung des Bediensteten, der mit der Wahrnehmung der Aufgaben dieses Arbeitsplatzes betraut ist, aus, so tritt aus diesem Anlaß in den Zuschlägen zur Verwendungszulage beider Bediensteter keine Änderung ein.
+
+## § 29
+<!-- {"label":"§ 29","id":"NOR12102099","since":"1987-01-01","amended_by":"BGBl. Nr. 238/1987"} -->
+
+Dienstzulage
+§ 29. (1) Den Bediensteten des gehobenen Forstdienstes, die mit der hauptverantwortlichen Leitung der Kanzlei einer Dienststelle betraut sind und die hiefür erforderlichen Kenntnisse durch Absolvierung eines Ausbildungslehrganges erworben haben, gebührt eine Dienstzulage.
+(2) Der Grundbetrag der Dienstzulage beträgt 2 034 S; er erhöht sich um den Betrag von 10,90 S für jeden Zuschlagspunkt, auf den der jeweilige Dienststellenleiter gemäß § 28 Anspruch hat beziehungweise hätte, wobei jedoch § 28 Abs. 6 nicht anzuwenden ist.
+(3) Auf die Einstellung der Dienstzulage ist § 28 Abs. 1 anzuwenden.
 
 ## § 30
 <!-- {"label":"§ 30","id":"NOR12102100","since":"1986-06-12"} -->
@@ -766,6 +939,21 @@ Todesfallbeitrag, Bestattungskostenbeitrag und Pflegekostenbeitrag
 § 80. Die für überlebende Ehegatten nach Bundesbeamten geltenden gesetzlichen Bestimmungen über die Abfindung bei Wiederverehelichung und das Wiederaufleben des Versorgungsanspruches sind sinngemäß anzuwenden.
 (BGBl. Nr. 426/1985, Art. IV Z 6)
 
+## § 81
+<!-- {"label":"§ 81","id":"NOR12102151","since":"1987-01-01","amended_by":"BGBl. Nr. 238/1987"} -->
+
+Beitrag
+§ 81. (1) Der Bedienstete hat vom Tage des Dienstantrittes, frühestens jedoch vom Tage der Vollendung des 18. Lebensjahres an, neben seinem Beitrag zur gesetzlichen Pensionsversicherung einen zusätzlichen Beitrag sowie einen Beitrag von jeder Sonderzahlung zu entrichten. Hat der Bedienstete auf Grund eines Verzichtes keine Anwartschaft auf Leistungen nach diesem Abschnitt, so hat er keine Beiträge zu leisten.
+(2) Die Beitragsgrundlage bildet das Gehalt zuzüglich Dienstalterszulage, Verwendungszulage mit allfälligem Zuschlag, Dienstzulage, Leistungszulage, Ergänzungszulage, Teuerungszulage und allfällige im Sinne des Nebengebührenzulagengesetzes anspruchsbegründende Nebengebühren.
+(3) Der monatliche Beitrag beträgt 0,36 vH der Beitragsgrundlage nach Abs. 2 bis zur Höhe der jeweiligen Höchstbeitragsgrundlage in der gesetzlichen Pensionsversicherung und 9 vH des diese Höchstbeitragsgrundlage übersteigenden Teiles. Der Beitrag von der Sonderzahlung beträgt die Hälfte des sich unter Außerachtlassung der Nebengebühren ergebenden monatlichen Beitrages.
+(4) Eine Minderung auf Grund des § 40 wirkt sich auf die Höhe der Beitragsleistung nicht aus.
+(5) Die Beiträge sind im Abzugswege einzubehalten. Die Art der Beitragsentrichtung in den Fällen des § 76 Abs. 4 und 6 kann mit den Bediensteten vereinbart werden.
+(6) Für Zeiten, in denen der Bedienstete wegen
+- 1. Karenzurlaubes nach § 15 des Mutterschutzgesetzes 1979 oder
+- 2. Präsenz- oder Zivildienst
+keinen Anspruch auf Bezüge hat, ist kein Beitrag zu entrichten.
+(7) Rechtmäßig entrichtete Beiträge sind nicht zurückzuzahlen.
+
 ## § 82
 <!-- {"label":"§ 82","id":"NOR12102152","since":"1986-06-12"} -->
 
@@ -989,6 +1177,39 @@ I Schilling
 <!-- {"label":"§ 96","id":"NOR12102166","since":"1986-06-12"} -->
 
 § 96. Mit der Vollziehung dieses Bundesgesetzes ist, soweit darin nicht anderes bestimmt ist, die Bundesregierung, in Angelegenheiten jedoch, die nur den Wirkungsbereich eines Bundesministers betreffen, dieser Bundesminister betraut.
+
+## Art. 3
+<!-- {"label":"Art. 3","id":"NOR12161424","since":"1987-01-01"} -->
+
+**Artikel III**
+(1) Das monatliche Sonderentgelt (mit Ausnahme der Haushaltszulage)
+- 1. jener Vertragsbediensteten des Bundes, mit denen vor dem 1. Jänner 1987 gemäß § 36 des Vertragsbedienstetengesetzes 1948 ein Sondervertrag abgeschlossen worden ist, und
+- 2. jener Bediensteten der Österreichischen Bundesforste, mit denen vor dem 1. Jänner 1987 gemäß § 70 der Bundesforste-Dienstordnung 1986 ein Sondervertrag abgeschlossen worden ist,
+wird ab 1. Jänner 1987 um 2,9 vH erhöht.
+(2) Ergeben sich bei der Anwendung des Abs. 1 im Endergebnis Restbeträge von 50 g und mehr, so sind diese auf volle Schillingbeträge aufzurunden. Ergeben sich jedoch im Endergebnis Restbeträge von weniger als 50 g, so sind diese zu vernachlässigen.
+(3) Eine Erhöhung nach den Abs. 1 und 2 ist jedoch nur dann vorzunehmen, wenn
+- 1. sich diese Erhöhung nicht bereits aus dem Sondervertrag ergibt oder
+- 2. im Sondervertrag die Erhöhung des Sonderentgeltes nicht an andere Anlaßfälle als Bezugserhöhungen oder Teuerungsabgeltungen im öffentlichen Dienst geknüpft ist.
+(4) Die nach den Abs. 1 und 2 in Verbindung mit Abs. 3 erforderlichen Maßnahmen bedürfen nicht der im § 36 des Vertragsbedienstetengesetzes 1948 bzw. im § 70 der Bundesforste-Dienstordnung 1986 vorgesehenen Genehmigung des Bundeskanzlers und des Bundesministers für Finanzen.
+
+## Art. 4
+<!-- {"label":"Art. 4","id":"NOR12161425","since":"1987-01-01"} -->
+
+Artikel IV
+Die für die Zeiträume nach Ablauf des Jahres 1986
+- 1. an die Vertragsbediensteten ausgezahlten Bezüge und Nebengebühren und
+- 2. an die Bediensteten der Österreichischen Bundesforste ausgezahlten Bezüge
+sind auf die nach diesem Bundesgesetz für dieselben Zeiträume gebührenden Bezüge (Monatsbezüge) und Nebengebühren anzurechnen. Diese Regelung gilt sinngemäß auch für pensionsrechtliche Geldansprüche nach Abschnitt VII der Bundesforste-Dienstordnung 1986.
+
+## Art. 5
+<!-- {"label":"Art. 5","id":"NOR12161426","since":"1987-01-01"} -->
+
+Artikel V
+(1) Den vollbeschäftigten Vertragsbediensteten der Entlohnungsgruppen e, d, p 5 und p 4, deren gegenwärtiges Dienstverhältnis vor dem 1. Jänner 1984 begonnen hat und die das 18. Lebensjahr noch nicht vollendet haben, gebühren bis zur Vollendung des 18. Lebensjahres an Stelle des im § 11 Abs. 3 bzw. § 14 Abs. 3 des Vertragsbedienstetengesetzes 1948 vorgesehenen Monatsentgeltes
+- 1. ein Monatsentgelt in der Höhe des Monatsentgeltes der Entlohnungsstufe 1 abzüglich des Unterschiedsbetrages zwischen dem Monatsentgelt der Entlohnungsstufen 1 und 2 und
+- 2. die Verwaltungsdienstzulage nach § 22 Abs. 2 des Vertragsbedienstetengesetzes 1948.
+(2) Abs. 1 ist auf teilbeschäftigte Vertragsbedienstete gemeinsam mit § 21 des Vertragsbedienstetengesetzes 1948 sinngemäß anzuwenden.
+(3) Bediensteten der Österreichischen Bundesforste der Verwendungsgruppe D, deren gegenwärtiges Dienstverhältnis vor dem 1. Jänner 1984 begonnen hat und die das 18. Lebensjahr noch nicht vollendet haben, gebührt bis zur Vollendung des 18. Lebensjahres anstelle des im § 21 Abs. 4 der Bundesforste-Dienstordnung 1986 vorgesehenen Gehaltes das Gehalt der Gehaltsstufe 1 abzüglich des Unterschiedsbetrages zwischen dem Gehalt der Gehaltsstufen 1 und 2. § 20 Abs. 3 der Bundesforste-Dienstordnung 1986 ist anzuwenden.
 
 ## Anl. 1
 <!-- {"label":"Anl. 1","id":"NOR12102167","since":"1986-06-12"} -->
