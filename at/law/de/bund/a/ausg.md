@@ -17,7 +17,12 @@ language_status: "official"
 
 Abschnitt I
 Bewerbung um die Aufnahme in den Bundesdienst und um Funktionen und Arbeitsplätze
-§ 1. Die Bewerbung um die Aufnahme in den Bundesdienst und die Bewerbung um Funktionen und Arbeitsplätze beim Bund stehen allen österreichischen Staatsbürgern offen.
+§ 1. (1) Die Bewerbung um die Aufnahme in den Bundesdienst und die Bewerbung um Funktionen und Arbeitsplätze beim Bund stehen allen österreichischen Staatsbürgern (Inländern) offen.
+(2) Den im Abs. 1 genannten Inländern sind die Staatsangehörigen eines Landes gleichzuhalten, dessen Angehörigen Österreich auf Grund eines Staatsvertrages im Rahmen der europäischen Integration dieselben Rechte für den Berufszugang zu gewähren hat wie Inländern.
+(3) Abs. 2 gilt nicht für Verwendungen, die ein Verhältnis besonderer Verbundenheit zu Österreich voraussetzen, die nur von Personen mit österreichischer Staatsbürgerschaft erwartet werden kann. Solche Verwendungen sind insbesondere jene, die
+- 1. die unmittelbare oder mittelbare Teilnahme an der Besorgung hoheitlicher Aufgaben und
+- 2. die Wahrnehmung allgemeiner Belange des Staates
+beinhalten.
 
 ## § 2
 <!-- {"label":"§ 2","id":"NOR12104154","since":"1990-01-01"} -->
@@ -181,7 +186,7 @@ Leiter einer Buchhaltung in nachgeordneten Dienststellen mit mehr als 20 Bediens
 Abschnitt III
 Ausschreibung und Bewerbung
 § 5. (1) Die Ausschreibung nach den §§ 2, 3 und 4 Abs. 6 hat jene Zentralstelle zu veranlassen, in deren Bereich die Betrauung mit einer Funktion wirksam werden soll. In den übrigen Fällen des § 4 haben die Ausschreibungen von jenen Dienststellen zu erfolgen, die Dienstbehörden erster Instanz sind und in deren Bereich die Betrauung mit dem Arbeitsplatz wirksam werden soll. Im Bereich der Österreichischen Bundesforste kommt diese Aufgabe der Generaldirektion der Österreichischen Bundesforste zu.
-(2) Die Ausschreibung hat neben den Aufnahme- oder Ernennungserfordernissen jene besonderen Kenntnisse und Fähigkeiten zu enthalten, die für die Erfüllung der mit der ausgeschriebenen Funktion oder des Arbeitsplatzes verbundenen Anforderungen von den Bewerbern erwartet werden. Diese besonderen Kenntnisse und Fähigkeiten sind in Übereinstimmung mit den in der Geschäftseinteilung vorgesehenen Aufgaben der jeweiligen Organisationseinheit festzulegen. Die Ausschreibung hat darüber hinaus über die Aufgaben des Inhabers der ausgeschriebenen Funktion oder des Arbeitsplatzes Aufschluß zu geben.
+(2) Die Ausschreibung hat neben den Aufnahme- oder Ernennungserfordernissen jene besonderen Kenntnisse und Fähigkeiten zu enthalten, die für die Erfüllung der mit der ausgeschriebenen Funktion oder des Arbeitsplatzes verbundenen Anforderungen von den Bewerbern erwartet werden. Diese besonderen Kenntnisse und Fähigkeiten sind in Übereinstimmung mit den in der Geschäftseinteilung vorgesehenen Aufgaben der jeweiligen Organisationseinheit festzulegen. Die Ausschreibung hat darüber hinaus über die Aufgaben des Inhabers der ausgeschriebenen Funktion oder des Arbeitsplatzes Aufschluß zu geben. Handelt es sich bei der Funktion oder dem Arbeitsplatz um eine gemäß § 1 Abs. 3 Inländern vorbehaltene Verwendung, ist in der Ausschreibung darauf hinzuweisen.
 (3) Die Ausschreibung hat möglichst drei Monate vor, spätestens jedoch innerhalb eines Monates nach Freiwerden der Funktion oder des Arbeitsplatzes zu erfolgen. Die Frist von einem Monat verlängert sich auf drei Monate, wenn noch nicht feststeht, ob diese Funktion oder dieser Arbeitsplatz bestehenbleiben oder aufgelassen werden soll. Wird eine Funktion neu begründet oder ein Arbeitsplatz neu geschaffen, so sind diese innerhalb eines Monates ab dem Tag der diesbezüglichen organisatorischen Maßnahme auszuschreiben.
 (4) Die in den §§ 2 und 3 umschriebenen Funktionen sind im „Amtsblatt zur Wiener Zeitung'' auszuschreiben. Die Ausschreibung dieser Funktionen kann daneben auch auf andere geeignete Weise, insbesondere in den Amtsblättern und Verordnungsblättern, verlautbart werden. Für Funktionen nach § 3 gilt ferner, daß eine Bekanntgabe nach Abs. 2 im „Amtsblatt zur Wiener Zeitung'' aus Kostengründen entfallen kann, wenn diese Bekanntgabe auf geeignete Weise behördenintern erfolgt und für alle Bewerber die Kenntnisnahme ermöglicht wird. Die im § 4 genannten Referate und Arbeitsplätze sind behördenintern auf geeignete Weise auszuschreiben.
 (5) Für die Überreichung der Bewerbungsgesuche ist eine Frist zu setzen, die nicht weniger als einen Monat betragen darf.
@@ -330,8 +335,9 @@ Inhalt der Ausschreibung
 - 1. ob es unbedingt zu erfüllen ist oder
 - 2. ob von seiner Erfüllung abgesehen wird, wenn sich weder ein geeigneter Bewerber noch eine geeignete Bewerberin meldet, der oder die dieses Erfordernis erfüllt.
 (3) In der Ausschreibung sind ferner anzuführen:
-- 1. die Art des vorgesehenen Auswahlverfahrens (Eignungsprüfung, Aufnahmegespräch, Aufnahmeverfahren nach § 67) und
-- 2. die Dienststelle, bei der die Bewerbung einzubringen ist.
+- 1. die Art des vorgesehenen Auswahlverfahrens (Eignungsprüfung, Aufnahmegespräch, Aufnahmeverfahren nach § 67),
+- 2. die Dienststelle, bei der die Bewerbung einzubringen ist, und
+- 3. - sofern es sich um einen Inländern vorbehaltenen Arbeitsplatz handelt - der Hinweis auf diesen Umstand.
 (4) Liegt in einer bestimmten Verwendung der Anteil der Frauen im Ressort unter 50%, ist in der Ausschreibung darauf hinzuweisen, daß Bewerbungen von Frauen für Planstellen einer solchen Verwendung besonders erwünscht sind. Dies gilt nicht für Planstellen für Verwendungen, für die ausschließlich Männer aufgenommen werden können (zB bestimmte Verwendungen bei den Wachebeamten und im Bundesheer).
 (5) Betrifft eine Planstelle einen Arbeitsplatz mit behindertengerechter Ausstattung oder kann für diesen Arbeitsplatz eine behindertengerechte Ausstattung vorgesehen werden, kann die Ausschreibung auf Bewerber und Bewerberinnen beschränkt werden, die entsprechende Behinderungen aufweisen.
 
