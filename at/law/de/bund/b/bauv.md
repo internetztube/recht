@@ -55,14 +55,14 @@ in jedem Fall gesondert gemeldet werden, sofern die Arbeiten voraussichtlich lä
 (6) Meldungen nach Abs. 1, 4 und 5 sind spätestens eine Woche vor Arbeitsbeginn zu erstatten. In Katastrophenfällen, bei unaufschiebbaren Arbeiten oder bei kurzfristig zu erledigenden Aufträgen ist die Meldung spätestens am Tage des Arbeitsbeginnes zu erstatten.
 
 ## § 4
-<!-- {"label":"§ 4","id":"NOR12108434","since":"1995-01-01"} -->
+<!-- {"label":"§ 4","id":"NOR40034932","since":"2002-08-10","amended_by":"BGBl. II Nr. 313/2002"} -->
 
 Aufsicht und Koordination
 § 4. (1) Bauarbeiten dürfen nur unter Aufsicht einer geeigneten Aufsichtsperson, mit der erforderlichen Sorgfalt und nach fachmännischen Grundsätzen durchgeführt werden. Als Aufsichtsperson kann der Arbeitgeber oder eine von ihm bevollmächtigte, mit entsprechenden Befugnissen ausgestattete Person tätig sein. Als Aufsichtsperson ist nur geeignet, wer
 - 1. die für die auszuführenden Arbeiten erforderlichen theoretischen und praktischen Kenntnisse und Erfahrungen in allen Fragen besitzt, die mit den in Betracht kommenden Arbeiten vom Standpunkt der Sicherheit zusammenhängen,
 - 2. Kenntnisse über die in Betracht kommenden Arbeitnehmerschutzvorschriften besitzt und
 - 3. die Gewähr für eine gewissenhafte Durchführung der übertragenen Aufgaben bietet.
-(2) Die erforderlichen Kenntnisse (Abs. 1 Z 2) sind durch ein Zeugnis einer hiefür in Betracht kommenden Unterrichtsanstalt oder einer vom Bundesminister für Arbeit und Soziales ermächtigten Einrichtung nachzuweisen. Soweit es sich um Bauarbeiten handelt, die der Aufsicht der Verkehrs-Arbeitsinspektion unterliegen, sind diese Kenntnisse durch ein Zeugnis einer hiefür in Betracht kommenden Unterrichtsanstalt oder einer vom Bundesminister für öffentliche Wirtschaft und Verkehr ermächtigten Einrichtung nachzuweisen.
+(2) Die erforderlichen Kenntnisse (Abs. 1 Z 2) sind durch ein Zeugnis einer hiefür in Betracht kommenden Unterrichtsanstalt oder einer anderen im Sinne des § 63 Abs. 1 ASchG ermächtigten Einrichtung nachzuweisen.
 (3) Die Vorlage eines Zeugnisses gemäß Abs. 2 kann entfallen, wenn die Aufsichtsperson durch ein Zeugnis über die erfolgreiche Ablegung einer Prüfung, zB einer Meisterprüfung, nachweist, daß sie die erforderlichen Kenntnisse (Abs. 1 Z 2) besitzt.
 (4) Wenn die Aufsichtsperson auf der Baustelle nicht ständig anwesend ist, ist ein auf der Baustelle beschäftigter geeigneter Arbeitnehmer zu bestellen, der in Abwesenheit der Aufsichtsperson auf die Durchführung und Einhaltung der zum Schutz der Arbeitnehmer notwendigen Maßnahmen zu achten hat. Es darf nur ein Arbeitnehmer bestellt werden, der
 - 1. die Gewähr für eine gewissenhafte Durchführung der übertragenen Aufgaben bietet,
@@ -74,7 +74,7 @@ Aufsicht und Koordination
 (7) Soweit durch das Betreten von Baustellen durch Unbefugte Gefahren für Leben und Gesundheit von Arbeitnehmern herbeigeführt werden können, sind Unbefugte durch geeignete Maßnahmen, wie Absperrungen oder Verweisen, von der Baustelle fernzuhalten und ist das Betreten der Baustelle durch Unbefugte durch Anschlag zu verbieten.
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR12108435","since":"1995-01-01"} -->
+<!-- {"label":"§ 5","id":"NOR40034933","since":"2002-08-10","amended_by":"BGBl. II Nr. 313/2002"} -->
 
 Eignung der Arbeitnehmer
 § 5. (1) Arbeitnehmer, von denen dem Arbeitgeber bekannt ist, daß sie an körperlichen Schwächen oder Gebrechen in einem Maße leiden, daß sie dadurch bei bestimmten Arbeiten einer besonderen Gefahr ausgesetzt wären oder andere gefährden könnten, dürfen mit Arbeiten dieser Art nicht beschäftigt werden.
@@ -95,8 +95,8 @@ Eignung der Arbeitnehmer
 (5) Zum Lenken und Führen von motorisch angetriebenen Fahrzeugen, wie Baggern, Planierraupen, Radladern oder Motorkarren, dürfen nur Arbeitnehmer herangezogen werden, die die hiefür notwendige Eignung und Ausbildung nachweisen. Arbeitnehmer, die zum Lenken und Führen von motorisch angetriebenen Fahrzeugen nicht auf Grund einer Lenkerberechtigung im Sinne der kraftfahrrechtlichen Vorschriften berechtigt sind, dürfen zu solchen Tätigkeiten im Baustellenbereich nur herangezogen werden, wenn sie eine entsprechende Ausbildung nachweisen. Zum Lenken und Führen von motorisch angetriebenen Fahrzeugen ist außerdem eine schriftliche Bewilligung des Arbeitgebers erforderlich. Sobald Umstände bekannt werden, die Zweifel an der Lenkfähigkeit eines solchen Arbeitnehmers entstehen lassen, ist diesem das Lenken und Führen eines motorisch angetriebenen Fahrzeuges zu untersagen und nötigenfalls die Bewilligung zu entziehen.
 (6) Zu Arbeiten mit schweren Baumaschinen, wie Baggern, Planierraupen oder Radladern, dürfen nur Arbeitnehmer herangezogen werden, die
 - 1. die erforderliche körperliche und geistige Eignung und Berufserfahrung besitzen und
-- 2. die vom Standpunkt des Arbeitnehmerschutzes notwendigen Fachkenntnisse für die sichere Durchführung dieser Arbeiten durch ein Zeugnis einer hiefür in Betracht kommenden Unterrichtsanstalt oder einer vom Bundesminister für Arbeit und Soziales ermächtigten Einrichtung nachweisen.
-(7) Soweit es sich um Bauarbeiten handelt, die der Aufsicht der Verkehrs-Arbeitsinspektion unterliegen, ist die Ermächtigung gemäß Abs. 6 Z 2 vom Bundesminister für öffentliche Wirtschaft und Verkehr zu erteilen.
+- 2. die vom Standpunkt des Arbeitnehmerschutzes notwendigen Fachkenntnisse für die sichere Durchführung dieser Arbeiten durch ein Zeugnis einer hiefür in Betracht kommenden Unterrichtsanstalt oder einer anderen im Sinne des § 63 Abs. 1 ASchG ermächtigten Einrichtung nachweisen.
+(7) (Anm.: aufgehoben durch BGBl. II Nr. 313/2002)
 
 ## § 6
 <!-- {"label":"§ 6","id":"NOR40008102","since":"2000-07-01","amended_by":"BGBl. II Nr. 164/2000"} -->
@@ -175,7 +175,7 @@ Absturzsicherungen, Abgrenzungen und Schutzeinrichtungen entfallen, wenn die Arb
 § 12. Vor dem Beginn von Bauarbeiten an bestehenden Bauwerken sind jene Bauwerks- oder Baukonstruktionsteile, auf die sich diese Arbeiten erstrecken oder die durch diese beeinflußt werden, durch eine fachkundige Person auf ihre Standsicherheit und Tragfähigkeit zu prüfen. Sind Standsicherheit und Tragfähigkeit nicht ausreichend gewährleistet, darf erst nach Durchführung der notwendigen Sicherungen mit den Arbeiten begonnen werden.
 
 ## § 13
-<!-- {"label":"§ 13","id":"NOR12110847","since":"1995-10-26","amended_by":"BGBl. Nr. 706/1995"} -->
+<!-- {"label":"§ 13","id":"NOR40034934","since":"2002-08-10"} -->
 
 Allgemeine Bestimmungen über elektrische Anlagen und Betriebsmittel
 § 13. (1) (Anm.: aufgehoben durch BGBl. Nr. 706/1995)
@@ -240,7 +240,7 @@ Lärm und Erschütterungen
 (3) An Arbeitsplätzen muß das Ausmaß von Erschütterungen, die auf den menschlichen Körper übertragen werden können, durch geeignete Maßnahmen möglichst niedrig gehalten werden. Bei Arbeiten mit Betriebseinrichtungen und Betriebsmitteln, wie Schlagwerkzeugen oder Kettensägen, müssen gesundheitsgefährdende Erschütterungen durch entsprechende Vorkehrungen, wie Beistellung geeigneter Einrichtungen und Mittel oder Regelung der Beschäftigungsdauer, möglichst vermieden werden.
 
 ## § 19
-<!-- {"label":"§ 19","id":"NOR12108449","since":"1995-01-01"} -->
+<!-- {"label":"§ 19","id":"NOR40034935","since":"2002-08-10","amended_by":"BGBl. II Nr. 313/2002"} -->
 
 Allgemeine Bestimmungen über Arbeitsstoffe
 § 19. (1) Ist für den Arbeitgeber aus der Zusammensetzung und der Art der Anwendung von Arbeitsstoffen nicht sicher erkennbar, daß die Anwendung dieser Arbeitsstoffe ohne Gefahr für Leben und Gesundheit der Arbeitnehmer möglich ist, hat er diese Arbeitsstoffe vor deren Anwendung dem Arbeitsinspektorat unter Angabe der Handels- oder sonstigen Bezeichnung, des Erzeugers oder Vertreibers sowie des Ortes und der Art der Anwendung bekanntzugeben.
@@ -248,7 +248,7 @@ Allgemeine Bestimmungen über Arbeitsstoffe
 - 1. in gekennzeichneten Originalbehältnissen oder
 - 2. in sonstigen geeigneten Behältnissen, die nach dem Chemikaliengesetz und der darauf beruhenden Verordnung gekennzeichnet sind.
 (3) Abgesaugte Gase, Dämpfe oder Stäube sind so abzuleiten, daß Arbeitnehmer nicht gefährdet sind. Absaugeanlagen sind nach Bedarf zu reinigen.
-(4) Vor der erstmaligen Inbetriebnahme von Absaugeanlagen gemäß § 20 Abs. 8, § 21 Abs. 3 und § 98 Abs. 8 ist deren Wirksamkeit durch Messungen nachzuweisen. Die Messungen sind von einer fachkundigen Person durchzuführen. Die Absaugeanlagen dürfen erst in Betrieb genommen werden, wenn der Nachweis der Wirksamkeit, zB im Rahmen eines Probebetriebes, erbracht wird. Absaugeanlagen sind mindestens einmal jährlich einer wiederkehrenden Prüfung (§ 151 Abs. 6) zu unterziehen. Über das Ergebnis der Messungen und Prüfungen sind Vormerke zu führen.
+(4) Vor der erstmaligen Inbetriebnahme von Absaugeanlagen gemäß § 20 Abs. 8, § 21 Abs. 3 und § 98 Abs. 8 ist deren Wirksamkeit durch Messungen nachzuweisen. Die Messungen sind von einer fachkundigen Person durchzuführen. Die Absaugeanlagen dürfen erst in Betrieb genommen werden, wenn der Nachweis der Wirksamkeit, zB im Rahmen eines Probebetriebes, erbracht wird. Absaugeanlagen sind mindestens einmal jährlich einer wiederkehrenden Prüfung (§ 151) zu unterziehen. Über das Ergebnis der Messungen und Prüfungen sind Vormerke zu führen.
 
 ## § 20
 <!-- {"label":"§ 20","id":"NOR12108450","since":"1995-01-01"} -->
@@ -321,7 +321,7 @@ Schutz des Gehörs
 (5) Die angeführten Dezibelwerte sind A-bewertete Schalldruckpegelwerte, gemessen mit einer Zeitkonstante von 125 Millisekunden.
 
 ## § 25
-<!-- {"label":"§ 25","id":"NOR12108455","since":"1995-01-01"} -->
+<!-- {"label":"§ 25","id":"NOR40034936","since":"2002-08-10"} -->
 
 Schutz der Atmungsorgane
 § 25. (1) Jedem Arbeitnehmer, der Einwirkungen von gesundheitsschädigenden Gasen, Dämpfen oder Schwebstoffen in einer gesundheitsgefährdenden Konzentration (§ 21 Abs. 3) ausgesetzt ist, muß ein geeignetes Atemschutzgerät, wie Filter-, Schlauch-, Regenerations- oder Behältergerät, zur Verfügung gestellt werden. Bei zu geringem Sauerstoffgehalt der Luft ist ein von der Umgebungsluft unabhängiges Atemschutzgerät zur Verfügung zu stellen.
@@ -384,7 +384,7 @@ Schutz der Atmungsorgane
 (5) Zusätzlich zur erforderlichen Schutzkleidung sind jedem Arbeitnehmer, der Arbeiten mit ätzenden oder hautreizenden Arbeitsstoffen durchführt, geeignete Hautschutz- und Hautreinigungsmittel sowie hautfettende Mittel zur Verfügung zu stellen.
 
 ## § 30
-<!-- {"label":"§ 30","id":"NOR12108460","since":"1995-01-01"} -->
+<!-- {"label":"§ 30","id":"NOR40034937","since":"2002-08-10","amended_by":"BGBl. II Nr. 313/2002"} -->
 
 Schutz gegen Absturz
 § 30. (1) Sofern bei Arbeiten an absturzgefährlichen Stellen durch technische Schutzmaßnahmen ein ausreichender Schutz nicht erreicht wird, sind den Arbeitnehmern Sicherheitsgeschirre oder Sicherheitsgürtel einschließlich der dazugehörigen Ausrüstungen, wie Sicherheitsseile (Fangseile), Karabinerhaken, Falldämpfer, Seilkürzer und Höhensicherungsgeräte, zur Verfügung zu stellen. Sicherheitsseile dürfen nur in Verbindung mit Sicherheitsgeschirren oder -gürteln verwendet werden.
@@ -393,7 +393,7 @@ Schutz gegen Absturz
 (4) Das Befestigen, Kürzen oder Verlängern von Sicherheitsseilen (Fangseilen) durch Knoten ist nicht zulässig. Sicherungen gegen unbeabsichtigtes Öffnen der Zungen von Karabinerhaken müssen benützt werden.
 (5) Schutzausrüstungen gemäß Abs. 1 müssen in trockenen, nicht zu warmen Räumen vor schädlichen Einwirkungen geschützt freihängend aufbewahrt sein.
 (6) Schutzausrüstungen gemäß Abs. 1, die durch den Absturz einer Person beansprucht wurden, dürfen nicht mehr verwendet werden. Höhensicherungsgeräte dürfen erst nach Prüfung durch eine in § 151 Abs. 6 genannte Person wieder verwendet werden. Über die Prüfungen sind Vormerke zu führen.
-(7) Schutzausrüstungen gemäß Abs. 1 sind mindestens einmal jährlich einer wiederkehrenden Prüfung (§ 151 Abs. 6) zu unterziehen. Über die Prüfungen sind Vormerke zu führen.
+(7) Schutzausrüstungen gemäß Abs. 1 sind mindestens einmal jährlich einer wiederkehrenden Prüfung (§ 151) zu unterziehen. Über die Prüfungen sind Vormerke zu führen.
 (8) Bei Arbeiten an, über oder in Gewässern ist, sofern Ertrinkungsgefahr besteht, jedem Arbeitnehmer eine geeignete Schwimmweste oder eine gleichwertige Schutzausrüstung zur Verfügung zu stellen.
 
 ## § 31
@@ -543,9 +543,9 @@ Allgemeines
 (2) Leicht entzündliche oder selbstentzündliche Abfälle, Rückstände, Putzmaterialien u. dgl. dürfen an Arbeitsplätzen nur in geringen Mengen vorhanden sein. Sie sind in dichten Behältern aus nicht brennbarem Material, die mit einem dicht schließenden Deckel ausgestattet und entsprechend gekennzeichnet sind, zu sammeln und sobald als möglich von der Baustelle zu entfernen.
 
 ## § 45
-<!-- {"label":"§ 45","id":"NOR12108475","since":"1995-01-01"} -->
+<!-- {"label":"§ 45","id":"NOR40034938","since":"2002-08-10","amended_by":"BGBl. II Nr. 313/2002"} -->
 
-Feuerlöschmittel und Feuerlöschgeräte
+**Feuerlöschmittel und Feuerlöschgeräte**
 § 45. (1) Auf jeder Baustelle müssen unter Berücksichtigung der Art der Arbeitsvorgänge und Arbeitsverfahren, der Art der brandgefährlichen Arbeitsstoffe und explosionsgefährlichen Arbeitsstoffe, insbesondere der leicht brennbaren, leicht entzündlichen oder selbstentzündlichen Abfälle, Rückstände, Putzmaterialien u. dgl., sowie unter Berücksichtigung der Arbeitsweise, allfälliger Lagerungen sowie des Umfanges und der Lage der Baustelle die erforderlichen geeigneten Feuerlöschmittel und Feuerlöschgeräte, wie Löschwasser, Löschsand, Handfeuerlöscher oder fahrbare Feuerlöscher, bereitgehalten werden.
 (2) Diese Mittel und Geräte sind gebrauchsfähig zu halten und müssen erforderlichenfalls gegen Einfrieren geschützt sein. Feuerlöschmittel und Feuerlöschgeräte müssen gut sichtbar, auffallend gekennzeichnet und jederzeit leicht erreichbar sein. Orte, an denen Feuerlöschmittel und Feuerlöschgeräte bereitgestellt sind, müssen deutlich und dauerhaft gekennzeichnet sein.
 (3) Feuerlöschgeräte müssen den für sie geltenden Rechtsvorschriften, Handfeuerlöscher überdies den anerkannten Regeln der Technik entsprechen.
@@ -553,7 +553,7 @@ Feuerlöschmittel und Feuerlöschgeräte
 (5) Auf Baustellen mit besonders brandgefährlichen oder explosionsgefährlichen Arbeitsvorgängen oder Arbeitsverfahren müssen zur Rettung von Personen, deren Kleidung in Brand geraten ist, Löschdecken oder mit Wasser gefüllte geeignete Behälter in ausreichender Anzahl leicht erreichbar bereitgestellt sein.
 (6) Bei Schweiß-, Schneide- und Lötarbeiten sowie bei Arbeiten mit Trennschleifmaschinen in der Nähe von brennbaren oder entzündlichen Materialien müssen geeignete Handfeuerlöscher bereitgestellt sein.
 (7) Mit der Handhabung der Feuerlöschgeräte muß eine für wirksame Brandschutzmaßnahmen ausreichende Zahl von Arbeitnehmern vertraut sein. Diese müssen auch hinsichtlich einer zweckmäßigen Anwendung der Löschverfahren unterwiesen sein.
-(8) Feuerlöschgeräte und Feuerlöschanlagen sind mindestens alle zwei Jahre einer wiederkehrenden Prüfung (§ 151 Abs. 6) zu unterziehen. Werden Feuerlöschmittel, wie Wasser, Sand u. dgl., vorrätig gehalten, so ist deren Vorhandensein und Menge in geeigneten Zeitabständen, zumindest aber halbjährlich zu kontrollieren. Über die Prüfungen und Kontrollen sind Vormerke zu führen. Handfeuerlöscher müssen mit entsprechenden Prüfplaketten versehen sein.
+(8) Feuerlöschgeräte und Feuerlöschanlagen sind mindestens alle zwei Jahre einer wiederkehrenden Prüfung (§ 151) zu unterziehen. Werden Feuerlöschmittel, wie Wasser, Sand u. dgl., vorrätig gehalten, so ist deren Vorhandensein und Menge in geeigneten Zeitabständen, zumindest aber halbjährlich zu kontrollieren. Über die Prüfungen und Kontrollen sind Vormerke zu führen. Handfeuerlöscher müssen mit entsprechenden Prüfplaketten versehen sein.
 
 ## § 46
 <!-- {"label":"§ 46","id":"NOR12108476","since":"1995-01-01"} -->
@@ -591,10 +591,10 @@ Feuerlöschmittel und Feuerlöschgeräte
 (7) Baugruben, Gräben oder Künetten dürfen nur betreten werden, wenn die Sicherungsmaßnahmen nach Abs. 2 durchgeführt sind.
 
 ## § 49
-<!-- {"label":"§ 49","id":"NOR12108479","since":"1995-01-01"} -->
+<!-- {"label":"§ 49","id":"NOR40034940","since":"2002-08-10","amended_by":"BGBl. II Nr. 313/2002"} -->
 
-Arbeitsraumbreite
-§ 49. (1) Baugruben, Gräben und Künetten dürfen nur betreten werden, wenn die erforderliche Arbeitsraumbreite nach Abs. 2 bis 6 eingehalten wird.
+**Arbeitsraumbreite**
+§49. (1) Baugruben, Gräben und Künetten dürfen nur betreten werden, wenn die erforderliche Arbeitsraumbreite nach Abs.2 bis 6 eingehalten wird.
 (2) Die Arbeitsraumbreite wird waagrecht gemessen
 - 1. bei nicht verbauten Gräben oder Künetten bei geböschten Erdwänden von Böschungsfuß zu Böschungsfuß, bei lotrechten Erdwänden von Erdwand zu Erdwand,
 - 2. bei verbauten Gräben oder Künetten von Innenseite zu Innenseite der Verbauwände,
@@ -610,7 +610,7 @@ betragen.
 - 3. bei einer Aushubtiefe über 4,00 m mindestens 90 cm
 betragen.
 (5) Geringere Arbeitsraumbreiten als 60 cm sind nur bei Gräben oder Künetten mit einer Aushubtiefe bis zu 1,25 m zulässig, die zwar betreten werden, in denen jedoch keine Arbeiten in gebückter Haltung, wie das Verlegen oder Prüfen von Leitungen sowie das Spleißen von Kabeln, durchgeführt werden.
-(6) Werden in Gräben oder Künetten Rohrleitungen verlegt, muß eine Arbeitsraumbreite entsprechend der ÖNORM B 2205 „Erdarbeiten'' vom 1. März 1986 eingehalten werden.
+(6) Werden in Gräben oder Künetten Rohrleitungen verlegt, muß eine Arbeitsraumbreite entsprechend der ÖNORM B 2205 „Erdarbeiten” vom 1.November 2000 eingehalten werden.
 
 ## § 50
 <!-- {"label":"§ 50","id":"NOR12108480","since":"1995-01-01"} -->
@@ -752,35 +752,35 @@ Aufstellen und Abtragen von Gerüsten
 (10) Abs. 3 ist nicht anzuwenden, wenn die von der zuständigen Verkehrsbehörde angeordneten Maßnahmen eingehalten werden.
 
 ## § 61
-<!-- {"label":"§ 61","id":"NOR12108491","since":"1995-01-01"} -->
+<!-- {"label":"§ 61","id":"NOR40034942","since":"2002-08-10","amended_by":"BGBl. II Nr. 313/2002"} -->
 
-Prüfung von Gerüsten
-§ 61. (1) Gerüste sind nach ihrer Fertigstellung einer Überprüfung durch eine fachkundige Person des Gerüstaufstellers zu unterziehen.
+**Prüfung von Gerüsten**
+§61. (1) Gerüste sind nach ihrer Fertigstellung einer Überprüfung durch eine fachkundige Person des Gerüstaufstellers zu unterziehen.
 (2) Gerüste sind vor ihrer erstmaligen Benützung von einer fachkundigen Person des Gerüstbenützers auf offensichtliche Mängel zu prüfen. Solche Prüfungen sind nach jeder längeren Arbeitsunterbrechung, nach Sturm, starkem Regen, Frost oder sonstigen Schlechtwetterperioden, bei Systemgerüsten mindestens einmal monatlich, bei sonstigen Gerüsten mindestens einmal wöchentlich, auf offensichtliche Mängel durchzuführen.
 (3) Bei Hängegerüsten ist zusätzlich täglich vor Beginn der Arbeiten durch eine fachkundige Person die Aufhängekonstruktion zu überprüfen.
-(4) Fahrbare und verfahrbare Hängegerüste sind vor der erstmaligen Benützung auf der jeweiligen Baustelle einer Abnahmeprüfung (§ 151 Abs. 3) sowie mindestens einmal jährlich einer wiederkehrenden Prüfung (§ 151 Abs. 5) zu unterziehen. Darüber hinaus sind Prüfungen nach Abs. 2 zweiter Satz durch fachkundige Personen durchzuführen.
-(5) Über die Überprüfungen nach Abs. 1 bis 4 sind Vormerke zu führen, wenn Absturzgefahr über mehr als 2,00 m besteht oder wenn die Gerüste über Gewässern oder Stoffen liegen, in denen man versinken kann.
+(4) (Anm.: aufgehoben durch BGBl.II Nr.313/2002)
+(5) Über die Überprüfungen nach Abs.1 bis 3 sind Vormerke zu führen, wenn Absturzgefahr über mehr als 2,00 m besteht oder wenn die Gerüste über Gewässern oder Stoffen liegen, in denen man versinken kann.
 
 ## § 62
-<!-- {"label":"§ 62","id":"NOR12108492","since":"1995-01-01"} -->
+<!-- {"label":"§ 62","id":"NOR40034943","since":"2002-08-10","amended_by":"BGBl. II Nr. 313/2002"} -->
 
-Benützung von Gerüsten
-§ 62. (1) Gerüste dürfen erst benützt werden nach
+**Benützung von Gerüsten**
+§62. (1) Gerüste dürfen erst benützt werden nach
 - 1. ihrer Fertigstellung,
-- 2. den Prüfungen gemäß § 61 Abs. 1 bis 4 und
+- 2. den Prüfungen gemäß §61 Abs.1 bis 3 und
 - 3. Beseitigung der bei diesen Prüfungen festgestellten Mängel.
 (2) Jedes Gerüst ist in gutem, gebrauchsfähigem Zustand zu erhalten. Änderungen an den Gerüsten oder das Anbringen von Hebezeugen an Gerüsten dürfen nur vom Gerüstaufsteller oder im Einvernehmen mit dem Gerüstaufsteller vorgenommen werden.
 (3) Das Abspringen oder das Abwerfen von Gegenständen auf Gerüstlagen ist verboten.
 (4) Ein unvollständig errichtetes oder nur teilweise abgetragenes Gerüst, das den Anforderungen an Gerüste nicht voll entspricht, darf nicht benützt werden.
 
 ## § 63
-<!-- {"label":"§ 63","id":"NOR12108493","since":"1995-01-01"} -->
+<!-- {"label":"§ 63","id":"NOR40034946","since":"2002-08-10","amended_by":"BGBl. II Nr. 313/2002"} -->
 
-Verwendungszweck von Gerüsten
+**Verwendungszweck von Gerüsten**
 § 63. (1) Sofern nachstehend nicht anders bestimmt ist, darf jedes Gerüst im Rahmen seiner gemäß § 56 nachgewiesenen Belastbarkeit als Schutzgerüst (§ 59) und als Arbeitsgerüst (§ 58) für alle Arbeiten verwendet werden.
 (2) Folgende Gerüste dürfen ausschließlich für Arbeiten verwendet werden, die nur geringe Mengen von Bau- und Werkstoffen erfordern, wie Reinigungs-, Instandhaltungs- und Ausbesserungsarbeiten, Spengler-, Maler- und Anstreicherarbeiten:
 - 1. einfache Leitergerüste, das sind einfach gestellte Leitergerüste gemäß § 64 Abs. 4, bei denen der Gerüstbelag auf den Sprossen der Gerüstleitern aufliegt,
-- 2. Hängegerüste, die an Seilen oder Ketten hängen und nicht von in § 151 Abs. 3 genannten Personen überprüft wurden.
+- 2. Hängegerüste, die an Seilen oder Ketten hängen und keiner der Arbeitsmittelverordnung, AM-VO, BGBl. II Nr. 164/2000, entsprechenden Abnahmeprüfung unterzogen wurden.
 (3) Behelfsgerüste (§ 73) dürfen nur für kurzfristige Arbeiten gemäß Abs. 2 verwendet werden.
 (4) Folgende Gerüste dürfen nur für Arbeiten nach Abs. 2 und für Fassadenherstellungsarbeiten, bei denen keine schweren Bau- und Werkstoffe erforderlich sind, wie Verputz-, Beschichtungs- und Verkleidungsarbeiten, verwendet werden:
 - 1. Konsolleitergerüste, das sind einfach gestellte Leitergerüste gemäß § 64 Abs. 4, bei denen der Gerüstbelag auf stählernen Konsolen, bestehend aus Konsolenstäben und Konsolenstützen, aufliegt,
@@ -844,13 +844,13 @@ Gerüsthöhen bis 8,00 m, 1 : 1 bei Gerüsthöhen bis 12,00 m,
 (4) Bockgerüste von mehr als 2,00 m Höhe müssen eine ausreichende Längs- und Querverstrebung haben. Bei höhenverstellbaren Metallböcken muß der ausgezogene Teil von der Längsverstrebung erfaßt sein. Eine Längsverstrebung ist nicht erforderlich, wenn die Standsicherheit des Bockgerüstes auf andere Weise gewährleistet ist.
 
 ## § 68
-<!-- {"label":"§ 68","id":"NOR12108498","since":"1995-01-01"} -->
+<!-- {"label":"§ 68","id":"NOR40034947","since":"2002-08-10","amended_by":"BGBl. II Nr. 313/2002"} -->
 
-Konsolgerüste
+**Konsolgerüste**
 § 68. (1) Konsolen müssen an tragfähigen Bauteilen derart befestigt werden, daß ein unbeabsichtigtes Lösen der Konsolen auszuschließen ist.
 (2) Werden zur Befestigung der Konsolen Schlaufen verwendet, sind diese doppelt anzuordnen, wobei jede Schlaufe in der Lage sein muß, die volle Last aufzunehmen. Schlaufen müssen aus Betonrundstahl der Stahlgüte I bestehen, dessen Durchmesser mindestens 8 mm betragen muß. Sie müssen unabhängig von der Haftlänge hakenförmig in die Stahlbewehrung der Decke oder in andere geeignete Konstruktionen eingreifen und dürfen erst dann belastet werden, wenn der Beton ausreichende Festigkeit erreicht hat oder durch andere Maßnahmen ein Herausziehen der Schlaufen verhindert wird.
 (3) Erfolgt die Befestigung nicht durch Schlaufen, muß für die Befestigung ein statischer Nachweis durch eine in § 56 Abs. 2 genannte Person erstellt werden.
-(4) Der waagrechte Abstand der Konsolen darf bei Verwendung als Arbeits- oder Fanggerüst maximal 1,50 m, bei Verwendung als Schutzdach maximal 3,00 m betragen.
+(Anm.: Abs. 4 aufgehoben durch BGBl. II Nr. 313/2002)
 (5) An Gebäudeecken müssen der Gerüstbelag, die erforderlichen Wehren und die Blende um die Ecken herumgeführt werden.
 (6) Sind für den unteren Teil der Konsolen keine tragfähigen Auflager vorhanden, wie bei Fensteröffnungen, müssen ausreichend tragfähige Überbrückungselemente unverschiebbar angeordnet werden.
 
@@ -1018,25 +1018,25 @@ In diesen Fällen müssen die Arbeitnehmer mittels Sicherheitsgeschirr angeseilt
 (9) Es ist sicherzustellen, daß Arbeitnehmer durch herabfallende Materialien, Werkzeuge u. dgl. nicht gefährdet werden können.
 
 ## § 88
-<!-- {"label":"§ 88","id":"NOR12108518","since":"1995-01-01"} -->
+<!-- {"label":"§ 88","id":"NOR40034949","since":"2002-08-10","amended_by":"BGBl. II Nr. 313/2002"} -->
 
-Schutzeinrichtungen
-§ 88. (1) Dachschutzblenden dürfen bei Dachneigungen bis zu 60 Grad verwendet werden. Dachschutzblenden müssen eine Bauhöhe von 80 cm haben und so angebracht sein, daß ihr oberer Rand, gemessen im rechten Winkel zur Dachfläche, einen Abstand von mindestens 60 cm von der Dachfläche hat.
+**Schutzeinrichtungen**
+§ 88. (1) Dachschutzblenden dürfen bei Dachneigungen bis zu 60 ° verwendet werden. Dachschutzblenden müssen eine Bauhöhe von mindestens 80 cm haben und so angebracht sein, daß ihr oberer Rand, gemessen im rechten Winkel zur Dachfläche, einen Abstand von mindestens 60 cm von der Dachfläche hat.
 (2) Dachschutzblenden dürfen nur an tragfähigen Teilen des Daches, wie Sparren, befestigt werden. Es müssen Vorrichtungen vorhanden sein, damit benachbarte Halterungen gegeneinander ausgesteift werden können.
 (3) Dachfanggerüste müssen mit einer mindestens 1,00 m hohen tragfähigen Schutzwand ausgerüstet sein, deren oberer Rand, gemessen im rechten Winkel zur Dachfläche, einen Abstand von mindestens 60 cm von der Dachfläche haben muß. Der Belag des Dachfanggerüstes darf bei Arbeiten im Bereich des Dachsaums nicht mehr als 1,50 m unterhalb des Dachsaums liegen.
 (4) Dachschutzblenden und Dachfanggerüste müssen die zu sichernden Arbeitsplätze seitlich um mindestens 2,00 m überragen.
 (5) Dachschutzblenden und die Schutzwände von Dachfanggerüsten müssen aus Brettern oder aus Netzen mit einer Maschenweite von nicht mehr als 10 cm bestehen.
 
 ## § 89
-<!-- {"label":"§ 89","id":"NOR12108519","since":"1995-01-01"} -->
+<!-- {"label":"§ 89","id":"NOR40034956","since":"2002-08-10","amended_by":"BGBl. II Nr. 313/2002"} -->
 
-Arbeitsplätze und Zugänge
+**Arbeitsplätze und Zugänge**
 § 89. (1) Bei Arbeiten auf Dächern mit einer Neigung von mehr als 45 Grad müssen besondere Arbeitsplätze und Zugänge wie Dachdeckerstühle, Dachdeckerfahrstühle oder sicher befestigte Dachleitern, geschaffen werden. Dies gilt auch, wenn gemäß § 87 Schutzeinrichtungen nicht erforderlich sind.
 (2) Dachdeckerstühle müssen Verstelleinrichtungen zur Anpassung an die Dachneigung besitzen, die gegen unbeabsichtigtes Lösen gesichert sein müssen. Belagträger müssen am äußeren Ende mindestens 6 cm hoch aufgekantet sein oder andere Einrichtungen besitzen, die ein Abgleiten der Belagspfosten verhindern. Der Belag muß mindestens 25 cm breit sein. Jeder Dachdeckerstuhl muß an einem ausreichend bemessenen Tragmittel, wie einem Sicherheitsseil, hängen. Das Einhängen der Tragmittel in Dachhaken ist nur zulässig, wenn deren ausreichende Tragfähigkeit vorher festgestellt worden ist. Dachdeckerstühle dürfen nicht mit Geländern ausgestattet sein.
 (3) Dachdeckerfahrstühle dürfen für Arbeiten an Türmen oder turmähnlichen Bauwerken verwendet werden.
-(4) Dachdeckerfahrstühle sind vor ihrer Inbetriebnahme sowie nach größeren Instandsetzungen oder wesentlichen Änderungen einer Abnahmeprüfung (§ 151 Abs. 3) sowie in regelmäßigen Abständen, mindestens aber einmal jährlich, einer wiederkehrenden Prüfung (§ 151 Abs. 5) zu unterziehen.
-(5) Dachdeckerfahrstühle, die zugehörigen Seile und deren Befestigungen sind vor der erstmaligen Verwendung auf der Baustelle durch eine fachkundige Person zu prüfen.
-(6) Über Prüfungen nach Abs. 4 und 5 sind Vormerke zu führen.
+(4) (Anm.: aufgehoben durch BGBl. II Nr. 313/2002)
+(5) (Anm.: aufgehoben durch BGBl. II Nr. 313/2002)
+(6) (Anm.: aufgehoben durch BGBl. II Nr. 313/2002)
 (7) Dachleitern (Auflegeleitern aus Holz) dürfen höchstens 6,00 m lang sein. Zumindest zwei Anfangs- und zwei Endsprossen müssen durch geeignete Beschläge gesichert sein. Werden bei Dacharbeiten mehrere Dachleitern übereinander verwendet, muß die oberste Dachleiter im Firstbereich sicher befestigt und müssen die Dachleitern miteinander sicher verbunden sein. Für die Befestigung der Dachleitern und zum Anseilen sind nach Möglichkeit entsprechend starke Dachhaken zu verwenden, die sicher befestigt sein müssen. Die oberste Sprosse von Dachleitern darf nicht zum Einhängen benützt werden. Bei Dachneigungen von mehr als 75 Grad dürfen Dachleitern nicht verwendet werden.
 
 ## § 90
@@ -1059,20 +1059,20 @@ Arbeitsplätze und Zugänge
 (7) Bei Ausführung von Maurer-, Verputz-, Gerüst- und ähnlichen Arbeiten auf nicht durchbruchsicheren Dachflächen, bei denen zu erwarten ist, daß durch die Art der Arbeiten größere Belastungen auftreten, müssen die Arbeitsplätze und Verkehrswege so hergestellt und gestaltet sein, als ob das Dach nicht eingedeckt wäre.
 
 ## § 91
-<!-- {"label":"§ 91","id":"NOR12108521","since":"1995-01-01"} -->
+<!-- {"label":"§ 91","id":"NOR40034961","since":"2002-08-10","amended_by":"BGBl. II Nr. 313/2002"} -->
 
-12. ABSCHNITT
-Arbeiten an Schornstein- und Feuerungsanlagen
-Einrichtungen zum Befördern von Personen beim Schornsteinbau
+**12. ABSCHNITT**
+**Arbeiten an Schornstein- und Feuerungsanlagen**
+**Einrichtungen zum Befördern von Personen beim Schornsteinbau**
 § 91. (1) Zur Bedienung von Einrichtungen zum Befördern von Personen beim Schornsteinbau dürfen nur entsprechend unterwiesene, erfahrene Arbeitnehmer verwendet werden. Sie dürfen den Bedienungsstand nicht verlassen, solange die Anlage in Betrieb ist. Der Bedienungsstand muß so angeordnet oder eingerichtet sein, daß die Bedienungsperson den Förderkorb möglichst in allen Stellungen, zumindest aber an den Ein- und Ausstiegsstellen, beobachten kann.
 (2) Die Verständigung zwischen der Bedienungsperson des Hebezeuges und den Benützern von Personenförderkörben sowie den Einweisern an den Ein- und Ausstiegsstellen muß jederzeit sicher möglich sein. Erforderlichenfalls sind hierfür geeignete Maßnahmen zu treffen, wie die Verwendung von Gegensprechanlagen oder Funksprechgeräten.
 (3) Personenförderkörbe müssen allseits mindestens 2,00 m hoch, geschlossen und mit einer Türe versehen sein. Diese Türe muß einen Verschluß haben, der gegen unbeabsichtigtes Öffnen gesichert werden kann und im Notfall von außen öffenbar ist. Personenförderkörbe müssen so ausgebildet sein, daß ein hartes Aufsetzen vermieden wird. Ein unbeabsichtigtes Bewegen des Personenförderkorbes während des Ein- und Aussteigens muß durch geeignete Maßnahmen oder Vorrichtungen verhindert sein. Personenförderkörbe müssen durch auffällige Farbgebung deutlich erkennbar sein.
 (4) Winden für Personenförderkörbe müssen für eine zulässige Tragfähigkeit von mindestens dem 1,5fachen der zulässigen Gesamtlast, bestehend aus der Last des Förderkorbes und der Nutzlast, bemessen sein.
 (5) Die bei Einseilaufhängungen als Tragmittel verwendeten Stahldrahtseile müssen spannungsarm und mindestens drehungsarm sein. Drahtseilverbindungen müssen durch Seilschlösser oder als Seilösen mit eingelegter Kausche hergestellt sein. Für die Herstellung der Ösen müssen der Spleiß oder die Preßhülse vorgesehen sein. Die Verwendung von Backenzahnklemmen ist verboten. Lasthaken müssen Sicherungen gegen unbeabsichtigtes Aushängen des Personenförderkorbes haben.
 (6) Winden für Personenförderkörbe müssen mit Einrichtungen ausgestattet sein, die ein einwandfreies Auf- und Abwickeln des Tragmittels gewährleisten, wie eine Seilwickeleinrichtung. Sie müssen neben mindestens einer selbsttätig wirkenden Bremseinrichtung, wie ein selbsthemmendes Getriebe oder eine Betriebsbremse, zusätzlich eine selbsttätig wirkende Sicherheitseinrichtung, wie eine Sicherheitsbremse oder eine Sperrvorrichtung, gegen unbeabsichtigtes Absenken besitzen, die bei Aussetzen der Antriebskraft, bei Versagen der Betriebsbremse oder bei Getriebebruch wirksam ist.
-(7) Einrichtungen nach Abs. 1 dürfen erst in Betrieb genommen werden, wenn sie am Aufstellungsort einer Abnahmeprüfung (§ 151 Abs. 3) unterzogen wurden. Sie sind mindestens einmal jährlich einer wiederkehrenden Prüfung gemäß § 151 Abs. 5 zu unterziehen.
+(Anm.: Abs. 7 aufgehoben durch BGBl. II Nr. 313/2002)
 (8) Einrichtungen nach Abs. 1 sind täglich vor Beginn der Arbeiten durch eine fachkundige Person einer Sicht- und Funktionsprüfung zu unterziehen.
-(9) Über Prüfungen nach Abs. 7 sind Vormerke zu führen.
+(Anm.: Abs. 9 aufgehoben durch BGBl. II Nr. 313/2002)
 
 ## § 92
 <!-- {"label":"§ 92","id":"NOR12108522","since":"1995-01-01"} -->
@@ -1158,18 +1158,15 @@ Elektrische Anlagen und Beleuchtung
 (8) Die Verwendung von Leuchten mit offenem Licht, wie Karbidlampen, ist nicht zulässig.
 
 ## § 98
-<!-- {"label":"§ 98","id":"NOR12108528","since":"1995-01-01"} -->
+<!-- {"label":"§ 98","id":"NOR40034953","since":"2002-08-10","amended_by":"BGBl. II Nr. 313/2002"} -->
 
-Betriebsmittel
-§ 98. (1) Geräte und Fahrzeuge, die unter Tage eingesetzt werden, dürfen nicht mit Benzin oder Flüssiggas betrieben werden. Der Einsatz von Dieselmotoren ist auf das unbedingt notwendige Ausmaß einzuschränken. Bei Einsatz von dieselbetriebenen Fahrzeugen und Geräten dürfen nur schadstoffarme Dieselmotoren (Zweistufenverbrennung) in Verbindung mit Katalysatoren und Rußfiltern eingesetzt werden. Über das Vorliegen der Voraussetzungen nach dem dritten Satz ist ein Nachweis zu führen.
-(2) Der gleichzeitige Einsatz von Geräten und Fahrzeugen nach Abs. 1 ist auf das arbeitstechnisch notwendige Ausmaß zu beschränken.
-(3) Vor ihrem Einsatz müssen Abnahmeprüfungen (§ 151 Abs. 3) und mindestens einmal jährlich wiederkehrende Prüfungen (§ 151 Abs. 5) durchgeführt werden bei
-- 1. mechanischen Vortriebsgeräten, wie Fräsen und Aufbruchgeräten,
-- 2. Förderanlagen, wie Schachtbefahrungsanlagen und Schrägaufzügen,
-- 3. sonstigen Geräten und Anlagen, auf denen Arbeitnehmer transportiert werden oder von denen aus Arbeiten ausgeführt werden.
-(4) Abs. 3 gilt nicht für nach dem Eisenbahngesetz bewilligte Förderanlagen sowie für Stollenbahnen.
-(5) Über die Prüfungen nach Abs. 3 sind Vormerke zu führen.
-(6) Geräte und Anlagen nach Abs. 3 sowie sonstige Geräte und Anlagen, auf denen Arbeitnehmer transportiert werden oder von denen aus Arbeiten ausgeführt werden, sind außer den vorgenannten Prüfungen täglich vor Betriebsaufnahme von einer fachkundigen Person auf ihren betriebssicheren Zustand zu prüfen. Diese Anlagen dürfen erst nach der Behebung eventuell festgestellter Mängel in Betrieb genommen werden.
+**Betriebsmittel**
+§98. (1) Geräte und Fahrzeuge, die unter Tage eingesetzt werden, dürfen nicht mit Benzin oder Flüssiggas betrieben werden. Der Einsatz von Dieselmotoren ist auf das unbedingt notwendige Ausmaß einzuschränken. Bei Einsatz von dieselbetriebenen Fahrzeugen und Geräten dürfen nur schadstoffarme Dieselmotoren (Zweistufenverbrennung) in Verbindung mit Katalysatoren und Rußfiltern eingesetzt werden. Über das Vorliegen der Voraussetzungen nach dem dritten Satz ist ein Nachweis zu führen.
+(2) Der gleichzeitige Einsatz von Geräten und Fahrzeugen nach Abs.1 ist auf das arbeitstechnisch notwendige Ausmaß zu beschränken.
+(3) (Anm.: aufgehoben durch BGBl.II Nr.313/2002)
+(4) (Anm.: aufgehoben durch BGBl.II Nr.313/2002)
+(5) (Anm.: aufgehoben durch BGBl.II Nr.313/2002)
+(6) Mechanische Vortriebsgeräte, wie Fräsen und Aufbruchgeräte, weiters Förderanlagen, wie Schachtbefahrungsanlagen und Schrägaufzüge sowie sonstige Geräte und Anlagen, auf denen Arbeitnehmer transportiert werden oder von denen aus Arbeiten ausgeführt werden, sind täglich vor Betriebsaufnahme von einer fachkundigen Person auf ihren betriebssicheren Zustand zu prüfen. Diese Anlagen dürfen erst nach der Behebung eventuell festgestellter Mängel in Betrieb genommen werden.
 (7) Motorisch betriebene Betriebsmittel, bei deren Wartung und Reinigung im Falle eines unbeabsichtigten Einschaltens eine Gefahr für Arbeitnehmer auftreten kann, wie Förderbänder, Mischmaschinen, Betonnachmischer und Fräsen, müssen gegen unbeabsichtigtes Einschalten durch geeignete Einrichtungen, wie Schlüsselschalter, gesichert sein.
 (8) Der beim Arbeiten mit Vortriebsmaschinen entstehende Staub ist durch geeignete Anlagen abzusaugen, sofern nicht Spritzdüsen im Bereich des Bohr- oder Schneidkopfes ein ausreichendes Niederschlagen des Staubes gewährleisten.
 
@@ -1234,16 +1231,16 @@ vorhanden sind.
 (3) In Schrägschächten müssen außerhalb des Verkehrsbereiches der Fördergeräte liegende Verkehrswege angelegt sein. Bei einer Neigung von 15 ° bis 35 ° muß der Verkehrsweg mit einem Handlauf versehen sein, bei einer Neigung von mehr als 35 ° müssen Stufen mit Handlauf oder Leitergänge angeordnet sein.
 
 ## § 104
-<!-- {"label":"§ 104","id":"NOR12108534","since":"1995-01-01"} -->
+<!-- {"label":"§ 104","id":"NOR40034954","since":"2002-08-10","amended_by":"BGBl. II Nr. 313/2002"} -->
 
-Förderung in Schächten
-§ 104. (1) In Schächten, die mittels fahrbarer Aufbruchbühne von unten nach oben vorgetrieben werden, muß die Aufbruchbühne während des Transportes von Personen und, soweit dies technisch möglich ist, auch während der Vortriebsarbeit mit einem Schutzdach ausgestattet sein. Zwischen Aufbruchfuß und Aufbruchkopf muß eine in jeder Richtung funktionsfähige Sprechverbindung vorhanden sein. Das Begehen dieser Schächte ist verboten. Ein Hinweis auf dieses Verbot ist beim Mundloch anzuschlagen.
+**Förderung in Schächten**
+§104. (1) In Schächten, die mittels fahrbarer Aufbruchbühne von unten nach oben vorgetrieben werden, muß die Aufbruchbühne während des Transportes von Personen und, soweit dies technisch möglich ist, auch während der Vortriebsarbeit mit einem Schutzdach ausgestattet sein. Zwischen Aufbruchfuß und Aufbruchkopf muß eine in jeder Richtung funktionsfähige Sprechverbindung vorhanden sein. Das Begehen dieser Schächte ist verboten. Ein Hinweis auf dieses Verbot ist beim Mundloch anzuschlagen.
 (2) Bei Förderanlagen mit Fahrgeschwindigkeiten von mehr als 0,50 m/s dürfen in Schächten nur Fördergefäße mit geeigneten Führungen verwendet werden. Fördergefäße dürfen nur bis zu 10 cm unter ihrem Rand mit Aushubmaterial gefüllt werden.
 (3) Fördergefäße in Schächten dürfen für die Personenbeförderung verwendet werden, wenn sie mit seitlich bis über die Schulterhöhe geschützten Sitzplätzen mit Dächern ausgerüstet sind.
-(4) In engen Schächten, in denen es in Anbetracht des geringen Querschnitts nicht möglich ist, Leitern anzubringen, darf abweichend von Abs. 3 ein Arbeitnehmer in einem leeren Fördergefäß mitfahren, wobei der Arbeitnehmer in geeigneter Weise zu sichern ist.
+(4) In engen Schächten, in denen es in Anbetracht des geringen Querschnitts nicht möglich ist, Leitern anzubringen, darf abweichend von Abs.3 ein Arbeitnehmer in einem leeren Fördergefäß mitfahren, wobei der Arbeitnehmer in geeigneter Weise zu sichern ist.
 (5) Während der Förderung im Schacht darf sich unmittelbar unterhalb des Bereiches des Fördergerätes kein Arbeitnehmer aufhalten, sofern er nicht durch ein Schutzdach geschützt ist. Arbeiten zur Sicherung der Schachtwände und an den Förderanlagen dürfen erst vorgenommen werden, nachdem der Maschinenführer verständigt und die Last sowie die Förderanlage abgestellt und fixiert ist.
 (6) Besteht die Möglichkeit, daß sich das Fördergut oder die Last verhängen, müssen motorkraftbetriebene Winden mit Überlastsicherungen und Einrichtungen gegen Schlaffseilbildung ausgerüstet sein.
-(7) Förderanlagen, die für die Personenbeförderung verwendet werden, müssen zusätzlich zu den Prüfungen gemäß § 98 Abs. 3 Sicht- und Funktionsprüfungen durch eine fachkundige Person unterzogen werden. Für diese Prüfungen ist von einer in § 151 Abs. 3 genannten Person ein Zeitplan festzulegen.
+(7) Förderanlagen, die für die Personenbeförderung verwendet werden, müssen zusätzlich zu den Prüfungen gemäß §98 Abs.3 Sicht- und Funktionsprüfungen durch eine fachkundige Person unterzogen werden. Für diese Prüfungen ist von einer in §7 Abs.3 AM-VO genannten Person ein Zeitplan festzulegen.
 (8) Förderanlagen, die für die Personenbeförderung verwendet werden, müssen bei Fahrgeschwindigkeiten von mehr als 0,50 m/s mit einer vom Standort des Maschinenführers aus gut sichtbaren Teufenanzeige sowie mit einem laut tönendem Warngerät ausgerüstet sein. Förderanlagen, die mit mehr als 1,50 m/s betrieben werden, müssen ferner mit einem Geschwindigkeitsmesser ausgestattet sein, auf dem die zulässigen Höchstgeschwindigkeiten bei Personentransport (Seilfahrt) und Materialtransport deutlich gekennzeichnet sind.
 
 ## § 105
@@ -1577,10 +1574,10 @@ Betrieb von Flüssiggasanlagen
 (7) Die Hauptabsperreinrichtung der Flüssiggasanlage ist bei längeren Arbeitsunterbrechungen und nach Arbeitsschluß zu schließen.
 
 ## § 133
-<!-- {"label":"§ 133","id":"NOR12108563","since":"1995-01-01"} -->
+<!-- {"label":"§ 133","id":"NOR40034939","since":"2002-08-10","amended_by":"BGBl. II Nr. 313/2002"} -->
 
-Prüfung von Flüssiggasanlagen
-§ 133. (1) Flüssiggasanlagen sind auf jeder Baustelle vor ihrer ersten Inbetriebnahme von einer fachkundigen Person auf ihren ordnungsgemäßen Zustand, insbesondere auf Dichtheit der Anlage und richtige Wirkungsweise der Sicherheitseinrichtungen zu prüfen. Flüssiggasanlagen sind in den erforderlichen regelmäßigen Zeitabständen, mindestens aber einmal jährlich einer wiederkehrenden Prüfung (§ 151 Abs. 6) zu unterziehen. Über die Prüfungen sind Vormerke zu führen.
+**Prüfung von Flüssiggasanlagen**
+§ 133. (1) Flüssiggasanlagen sind auf jeder Baustelle vor ihrer ersten Inbetriebnahme von einer fachkundigen Person auf ihren ordnungsgemäßen Zustand, insbesondere auf Dichtheit der Anlage und richtige Wirkungsweise der Sicherheitseinrichtungen zu prüfen. Flüssiggasanlagen sind in den erforderlichen regelmäßigen Zeitabständen, mindestens aber einmal jährlich einer wiederkehrenden Prüfung (§ 151) zu unterziehen. Über die Prüfungen sind Vormerke zu führen.
 (2) Anlagenteile, die einem Verschleiß oder der Alterung unterliegen, wie Absperreinrichtungen, Druckregler, Leckgas- oder Schlauchbruchsicherungen, sind laufend zu warten und müssen vor einem Wiedereinbau fachgerecht instandgesetzt werden.
 
 ## § 139
@@ -1625,12 +1622,12 @@ nicht gefährdet werden.
 - 3. Schrägaufzügen, bei denen der Zugang zur unteren Ladestelle mehr als 3,00 m vom Bauwerk, an das der Schrägaufzug angelehnt ist, entfernt liegt, sofern eine seitliche Absperrung in mindestens 2,00 m Entfernung von der Fahrbahn errichtet ist.
 
 ## § 141
-<!-- {"label":"§ 141","id":"NOR12108571","since":"1995-01-01"} -->
+<!-- {"label":"§ 141","id":"NOR40034969","since":"2002-08-10","amended_by":"BGBl. II Nr. 313/2002"} -->
 
-Bauaufzüge mit Personenbeförderung
+**Bauaufzüge mit Personenbeförderung**
 § 141. (1) Bauaufzüge mit Personenbeförderung sind Hebezeuge im Sinne des § 139 Abs. 1, die zusätzlich zur Beförderung von Personen auf Baustellen dienen. Sie müssen mit den für die Beförderung von Personen notwendigen Sicherheitseinrichtungen versehen sein.
 (2) § 140 Abs. 2 gilt auch für Bauaufzüge mit Personenbeförderung.
-(3) Bauaufzüge mit Personenbeförderung sind vor ihrer Inbetriebnahme, nach größeren Instandsetzungen, wesentlichen Änderungen sowie nach jeder neuerlichen Aufstellung auf einer Baustelle einer Abnahmeprüfung (§ 151 Abs. 3) zu unterziehen. Sie sind ferner mindestens einmal jährlich einer wiederkehrenden Prüfung (§ 151 Abs. 5) zu unterziehen. Über die Prüfungen sind Vormerke zu führen.
+(Anm.: Abs. 3 aufgehoben durch BGBl. II Nr. 313/2002)
 
 ## § 144
 <!-- {"label":"§ 144","id":"NOR40193924","since":"2000-07-01","amended_by":"BGBl. II Nr. 164/2000"} -->
@@ -1646,18 +1643,18 @@ Bauaufzüge mit Personenbeförderung
 (9) Vor Verlassen des Lenkerplatzes ist die Arbeitseinrichtung abzusetzen und die Erdbaumaschine gegen unbeabsichtigtes Bewegen mit den dafür vorgesehenen Einrichtungen zu sichern. Bevor sich der Lenker von der Erdbaumaschine entfernt, hat er ferner den Antrieb so zu sichern, daß dieser durch Unbefugte nicht in Gang gesetzt werden kann. Bei Arbeitspausen und bei Arbeitsschluß hat der Lenker die Erdbaumaschine auf tragfähigem, möglichst ebenem Untergrund abzustellen. In geneigtem Gelände ist die Erdbaumaschine zusätzlich gegen Abrollen und Abrutschen zu sichern.
 
 ## § 145
-<!-- {"label":"§ 145","id":"NOR12108575","since":"1995-01-01"} -->
+<!-- {"label":"§ 145","id":"NOR40034992","since":"2002-08-10","amended_by":"BGBl. II Nr. 313/2002"} -->
 
-Bagger zum Heben von Einzellasten
-§ 145. (1) Bei Baggern zum Heben und zum Transportieren von Einzellasten, insbesondere mit Hilfe von Anschlagmitteln, muß ein unbeabsichtigtes Zurücklaufen der Last und des Auslegers durch geeignete Einrichtungen verhindert werden. Als geeignete Einrichtung gelten ein Rückschlagventil zwischen Pumpe und Hubzylinder oder ein Windwerk mit selbsthemmendem Getriebe oder selbsttätig wirkende Bremsen.
-(2) Aufwärtsbewegungen von Hubwerken und Auslegereinziehwerken von Baggern nach Abs. 1 müssen durch Notendhalteinrichtungen begrenzt sein. Diese Forderung ist bei hydraulischen oder pneumatischen Systemen auch dann erfüllt, wenn die Bewegung durch Endstellung des Kolbens begrenzt ist oder wenn eine unzulässige Beanspruchung beim Anfahren der Endstellung auf andere Weise verhindert wird. Bagger, bei denen das Hubwerk oder Auslegereinziehwerk ohne Hilfsenergie (direkte Betätigung) gesteuert wird, können anstelle der Notendhalteinrichtungen selbsttätige Vorrichtungen zum Abgeben von deutlich wahrnehmbaren optischen und akustischen Warnzeichen besitzen, von denen jeweils nur eine ausschaltbar sein darf.
-(3) Nach Ansprechen der Notendhalteinrichtung nach Abs. 2 für die Aufwärtsbewegung von Hubwerken muß sichergestellt sein, daß Ausleger nicht abgesenkt werden können, wenn dadurch Gefahren, wie Seilbruch, bestehen.
-(4) Hubwerke und Auslegereinziehwerke von Baggern nach Abs. 1 müssen selbsttätig wirkende Einrichtungen haben, die ein Überschreiten des zulässigen Lastmomentes verhindern. Arbeitsbewegungen, die eine Verringerung des Lastmomentes bewirken, müssen nach Ansprechen der Einrichtungen möglich sein. Bagger, bei denen das Hubwerk oder Auslegereinziehwerk ohne Hilfsenergie (direkte Betätigung) gesteuert wird, sowie Bagger mit Knickausleger können anstelle dieser Einrichtungen eine selbsttätig wirkende Vorrichtung zum Abgeben von deutlich wahrnehmbaren optischen oder akustischen Warnzeichen haben.
+**Bagger zum Heben von Einzellasten**
+§145. (1) Bei Baggern zum Heben und zum Transportieren von Einzellasten, insbesondere mit Hilfe von Anschlagmitteln, muß ein unbeabsichtigtes Zurücklaufen der Last und des Auslegers durch geeignete Einrichtungen verhindert werden. Als geeignete Einrichtung gelten ein Rückschlagventil zwischen Pumpe und Hubzylinder oder ein Windwerk mit selbsthemmendem Getriebe oder selbsttätig wirkende Bremsen.
+(2) Aufwärtsbewegungen von Hubwerken und Auslegereinziehwerken von Baggern nach Abs.1 müssen durch Notendhalteinrichtungen begrenzt sein. Diese Forderung ist bei hydraulischen oder pneumatischen Systemen auch dann erfüllt, wenn die Bewegung durch Endstellung des Kolbens begrenzt ist oder wenn eine unzulässige Beanspruchung beim Anfahren der Endstellung auf andere Weise verhindert wird. Bagger, bei denen das Hubwerk oder Auslegereinziehwerk ohne Hilfsenergie (direkte Betätigung) gesteuert wird, können anstelle der Notendhalteinrichtungen selbsttätige Vorrichtungen zum Abgeben von deutlich wahrnehmbaren optischen und akustischen Warnzeichen besitzen, von denen jeweils nur eine ausschaltbar sein darf.
+(3) Nach Ansprechen der Notendhalteinrichtung nach Abs.2 für die Aufwärtsbewegung von Hubwerken muß sichergestellt sein, daß Ausleger nicht abgesenkt werden können, wenn dadurch Gefahren, wie Seilbruch, bestehen.
+(4) Hubwerke und Auslegereinziehwerke von Baggern nach Abs.1 müssen selbsttätig wirkende Einrichtungen haben, die ein Überschreiten des zulässigen Lastmomentes verhindern. Arbeitsbewegungen, die eine Verringerung des Lastmomentes bewirken, müssen nach Ansprechen der Einrichtungen möglich sein. Bagger, bei denen das Hubwerk oder Auslegereinziehwerk ohne Hilfsenergie (direkte Betätigung) gesteuert wird, sowie Bagger mit Knickausleger können anstelle dieser Einrichtungen eine selbsttätig wirkende Vorrichtung zum Abgeben von deutlich wahrnehmbaren optischen oder akustischen Warnzeichen haben.
 (5) Zum Anschlagen der Last müssen geeignete Einrichtungen, wie Sicherheitslasthaken, vorhanden sein, die mit der Arbeitseinrichtung fest verbunden sind.
 (6) Vor der Verwendung des Baggers zu Hebearbeiten hat der Baggerfahrer die Sicherheitseinrichtungen, insbesondere die Funktion der Bremsen, der Notendhalteinrichtungen und der Warneinrichtungen, zu prüfen.
 (7) Arbeitnehmer, die Lasten anschlagen, dürfen nur nach Zustimmung des Baggerfahrers und nur von der Seite her an den Ausleger herantreten. Der Anschläger und ein allenfalls erforderlicher Einweiser müssen sich stets im Sichtbereich des Baggerfahrers aufhalten. Lasten müssen so angeschlagen werden, daß sie nicht kippen, verrutschen oder herausfallen können. Der Baggerfahrer hat darauf zu achten, daß die Last lotrecht angehoben und Schrägzug vermieden wird. Er darf die Last nicht über Personen hinwegführen und muß sie möglichst nahe über den Boden führen und ihr Pendeln vermeiden.
-(8) Vor der erstmaligen Verwendung zu Hebearbeiten sowie nach wesentlichen Änderungen oder Instandsetzungen ist der Bagger einer Abnahmeprüfung (§ 151 Abs. 3) zu unterziehen. Mindestens einmal jährlich ist der Bagger einer wiederkehrenden Prüfung (§ 151 Abs. 6) zu unterziehen, bei der insbesonders die Wirksamkeit der Sicherheits- und Warneinrichtungen zu prüfen ist.
-(9) Über die Prüfungen nach Abs. 8 sind Vormerke zu führen.
+(8) (Anm.: aufgehoben durch BGBl.II Nr.313/2002)
+(9) (Anm.: aufgehoben durch BGBl.II Nr.313/2002)
 
 ## § 146
 <!-- {"label":"§ 146","id":"NOR12108576","since":"1995-01-01"} -->
@@ -1670,17 +1667,16 @@ Bagger zum Heben von Einzellasten
 (5) An Gleisen für Rammen müssen zur Sicherung gegen Herabfahren der Ramme Gleisendsicherungen an beiden Gleisenden vorhanden sein. Die Gleisendsicherungen müssen an beiden Schienen so angebracht sein, daß sie gleichzeitig zur Wirkung kommen.
 
 ## § 147
-<!-- {"label":"§ 147","id":"NOR12108577","since":"1995-01-01"} -->
+<!-- {"label":"§ 147","id":"NOR40034993","since":"2002-08-10","amended_by":"BGBl. II Nr. 313/2002"} -->
 
-Betonpumpen, Verteilermaste
+**Betonpumpen, Verteilermaste**
 § 147. (1) Verteilermaste müssen standsicher aufgestellt sein. Der Standsicherheit dienende Abstützeinrichtungen müssen während des Betriebes von der Bedienungsperson des Gerätes überprüft und erforderlichenfalls nachgerichtet werden. Soweit dies erforderlich ist, sind ausreichend bemessene lastverteilende Unterlagen zu verwenden. Von Baugruben, Gräben und anderen Vertiefungen ist ein ausreichender Sicherheitsabstand einzuhalten.
 (2) Auf Fahrzeugen aufgebaute Verteilermaste müssen entsprechend den betriebsmäßig zu erwartenden Beanspruchungen mit dem Fahrzeug verbunden sein und gegen unbeabsichtigtes Bewegen gesichert werden können.
 (3) Kann die Bedienungsperson nicht bei allen Mastbewegungen das Ende der Förderleitung beobachten, darf der Verteilermast nur auf Zeichen eines Einweisers bedient werden.
 (4) Vor dem Öffnen von Förderleitungsverbindungen muß das Förderleitungssystem von Verteilermasten drucklos gemacht werden.
 (5) Bei pneumatischer Reinigung von Förderleitungen muß der Endschlauch entfernt und ein Fangkorb oder eine andere gleichwertige Einrichtung verwendet werden.
 (6) Verteilermaste müssen Einrichtungen besitzen, durch die eine ausreichende Standsicherheit gewährleistet ist. Verteilermaste auf Unterbauten, die während des Betriebes verfahrbar sind, müssen Einrichtungen haben, die unbeabsichtigte Fortbewegungen der Unterbauten verhindern.
-(7) Verteilermaste sind vor der erstmaligen Inbetriebnahme sowie nach größeren Instandsetzungen oder wesentlichen Änderungen einer Abnahmeprüfung (§ 151 Abs. 3) zu unterziehen. Verteilermaste sind ferner mindestens einmal jährlich einer wiederkehrenden Prüfung (§ 151 Abs. 6) zu unterziehen.
-(8) Über die Prüfungen sind Vormerke zu führen.
+(Anm.: Abs. 7 und 8 aufgehoben durch BGBl. II Nr. 313/2002)
 
 ## § 148
 <!-- {"label":"§ 148","id":"NOR12108578","since":"1995-01-01"} -->
@@ -1712,45 +1708,11 @@ Betonpumpen, Verteilermaste
 § 150. Arbeitsplätze und die Zugänge zu diesen, Betriebseinrichtungen, sonstige mechanische Einrichtungen, Betriebsmittel, Aufenthaltsräume, Unterkünfte, sanitäre Einrichtungen sowie die Schutzausrüstung und sonstige Einrichtungen oder Gegenstände für den Schutz der Arbeitnehmer sind in gutem und sicherem Zustand zu erhalten.
 
 ## § 151
-<!-- {"label":"§ 151","id":"NOR40009770","since":"2000-07-28","amended_by":"BGBl. II Nr. 232/2000"} -->
+<!-- {"label":"§ 151","id":"NOR40034995","since":"2002-08-10","amended_by":"BGBl. II Nr. 313/2002"} -->
 
-Abnahmeprüfungen und wiederkehrende Prüfungen
-§ 151. (1) Betriebseinrichtungen, sonstige mechanische Einrichtungen, Betriebsmittel und Gegenstände der persönlichen Schutzausrüstung sind in den im I. und II. Hauptstück vorgesehenen Fällen durch Abnahmeprüfungen und wiederkehrende Prüfungen auf ihren ordnungsgemäßen Zustand in besonderer Weise zu prüfen.
-(2) (Anm.: aufgehoben durch BGBl. II Nr. 164/2000)
-(3) Folgende Abnahmeprüfungen sind durch Ziviltechniker des hiefür in Betracht kommenden Fachgebietes, durch fachkundige Organe des Technischen Überwachungs-Vereines oder durch Amtssachverständige (Anm.: Die Worte „durch Amtssachverständige” entfallen.) durchzuführen:
-- 1. (Anm.: aufgehoben durch BGBl. II Nr. 164/2000),
-- 2. bei Hängegerüsten (§ 61 Abs. 4),
-- 3. (Anm.: aufgehoben durch BGBl. II Nr. 164/2000),
-- 4. bei Dachdeckerfahrstühlen (§ 89 Abs. 4),
-- 5. bei Einrichtungen zum Befördern von Personen beim Schornsteinbau (§ 91 Abs. 7),
-- 6. bei Betriebsmitteln bei Untertagebauarbeiten (§ 98 Abs. 3),
-- 7. (Anm.: aufgehoben durch BGBl. II Nr. 164/2000),
-- 8. (Anm.: aufgehoben durch BGBl. II Nr. 164/2000),
-- 9. (Anm.: aufgehoben durch BGBl. II Nr. 164/2000),
-- 10. bei Baggern (§ 145 Abs. 8) und
-- 11. (Anm.: aufgehoben durch BGBl. II Nr. 164/2000).
-(4) Folgende Abnahmeprüfungen sind von den in Abs. 3 genannten Personen oder von sonstigen geeigneten, fachkundigen und hiezu berechtigten Personen durchzuführen, die auch Betriebsangehörige sein können:
-- 1. bei elektrischen Anlagen (§ 13 Abs. 3),
-- 2. (Anm.: aufgehoben durch BGBl. II Nr. 164/2000), und
-- 3. (Anm.: aufgehoben durch BGBl. II Nr. 164/2000).
-(5) Folgende wiederkehrende Prüfungen sind von Ziviltechnikern des hiefür in Betracht kommenden Fachgebietes, fachkundigen Organen des Technischen Überwachungs-Vereines oder Amtssachverständigen (Anm.: Die Worte „oder Amtssachverständigen” entfallen.) durchzuführen:
-- 1. (Anm.: aufgehoben durch BGBl. II Nr. 164/2000),
-- 2. bei fahrbaren und verfahrbaren Hängegerüsten (§ 61 Abs. 4),
-- 3. (Anm.: aufgehoben durch BGBl. II Nr. 164/2000),
-- 4. bei Dachdeckerfahrstühlen (§ 89 Abs. 4),
-- 5. bei Einrichtungen zur Beförderung von Personen im Schornsteinbau (§ 91 Abs. 7),
-- 6. bei Betriebsmitteln bei Untertagebauarbeiten (§ 98 Abs. 3),
-- 7. (Anm.: aufgehoben durch BGBl. II Nr. 164/2000),
-- 8. (Anm.: aufgehoben durch BGBl. II Nr. 164/2000) und
-- 9. bei Bauaufzügen mit Personenbeförderung (§ 141 Abs. 3).
-(6) Alle übrigen im I. und II. Hauptstück vorgesehenen wiederkehrenden Prüfungen sind von den in Abs. 5 genannten Personen oder von sonstigen geeigneten, fachkundigen und hierzu berechtigten Personen durchzuführen, die auch Betriebsangehörige sein können. Bei Bauaufzügen ohne Personenbeförderung (§ 139 Abs. 8) und Verteilermasten (§ 147 Abs. 7) sind die wiederkehrenden Prüfungen mindestens alle vier Jahre von den in Abs. 5 genannten Personen oder von Technischen Büros einschlägiger Fachrichtungen durchzuführen.
-(7) Betriebseinrichtungen, sonstige mechanische Einrichtungen, Betriebsmittel und Gegenstände der persönlichen Schutzausrüstung, für die Abnahmeprüfungen oder wiederkehrende Prüfungen vorgeschrieben sind, dürfen erst verwendet werden, wenn diese Prüfungen durchgeführt und die dabei festgestellten Mängel beseitigt wurden.
-
-## § 152
-<!-- {"label":"§ 152","id":"NOR12108582","since":"1995-01-01"} -->
-
-Prüfung
-§ 152. Soweit nicht im I. und II. Hauptstück besondere Abnahmeprüfungen und wiederkehrende Prüfungen vorgeschrieben sind, sind Betriebseinrichtungen, sonstige mechanische Einrichtungen, Betriebsmittel und Gegenstände der persönlichen Schutzausrüstung in regelmäßigen Abständen, mindestens jedoch einmal jährlich, durch eine fachkundige Person auf ihren ordnungsgemäßen Zustand zu prüfen.
+**Prüfungen**
+§ 151. (1) Betriebseinrichtungen, sonstige mechanische Einrichtungen, Betriebsmittel und Gegenstände der persönlichen Schutzausrüstung, für die im I. oder im II. Hauptstück Prüfungen ihres ordnungsgemäßen Zustands vorgesehen sind, dürfen nur verwendet werden, wenn diese Prüfungen durchgeführt und dabei festgestellte Mängel beseitigt wurden. Die Prüfungen sind von Ziviltechnikern des hiefür in Betracht kommenden Fachgebietes, fachkundigen Organen des Technischen Überwachungsvereines oder von sonstigen geeigneten, fachkundigen und hierzu berechtigten Personen durchzuführen, die auch Betriebsangehörige sein können.
+(2) Soweit in den Arbeitnehmerschutzvorschriften für Betriebseinrichtungen, sonstige mechanische Einrichtungen, Betriebsmittel und Gegenstände der persönlichen Schutzausrüstung nicht besondere Abnahmeprüfungen und wiederkehrende Prüfungen vorgeschrieben sind, sind diese in regelmäßigen Abständen, mindestens jedoch einmal jährlich, von dem in Abs. 1 genannten Personenkreis auf ihren ordnungsgemäßen Zustand zu prüfen.
 
 ## § 153
 <!-- {"label":"§ 153","id":"NOR12108583","since":"1995-01-01"} -->
@@ -1819,13 +1781,13 @@ Unterweisung
 (3) Werden auf einer Baustelle von einem Arbeitgeber weniger als fünf Arbeitnehmer nicht länger als fünf Tage beschäftigt, finden die §§ 32 bis 41 dieser Verordnung keine Anwendung. Der Arbeitgeber hat jedoch im gebotenem Umfang unter Berücksichtigung der örtlichen Gegebenheiten für notwendige Maßnahmen im Sinn der §§ 32 bis 41 dieser Verordnung zu sorgen.
 
 ## § 159
-<!-- {"label":"§ 159","id":"NOR12108589","since":"1995-01-01"} -->
+<!-- {"label":"§ 159","id":"NOR40034994","since":"2002-08-10","amended_by":"BGBl. II Nr. 313/2002"} -->
 
 VI. HAUPTSTÜCK
 Schluß- und Übergangsbestimmungen
 Auflegen von Vorschriften, Vormerken und Nachweisen
 § 159. (1) Der Arbeitgeber hat auf Baustellen einen Abdruck dieser Verordnung sowie eine Abschrift der mit Bescheid vorgeschriebenen Bedingungen und Auflagen sowie der erteilten Aufträge an geeigneter, für die Arbeitnehmer leicht zugänglicher Stelle, wie im Aufenthaltsraum, aufzulegen, sofern er auf dieser Baustelle Arbeitnehmer mehr als fünf Arbeitstage beschäftigt.
-(2) Die im I. und II. Hauptstück sowie in § 151 Abs. 2 vorgeschriebenen Vormerke über Prüfungen müssen auf der Baustelle zur Einsichtnahme aufliegen.
+(2) Die in dieser Verordnung vorgeschriebenen Vormerke über Prüfungen müssen auf der Baustelle zur Einsichtnahme aufliegen.
 (3) Auf der Baustelle müssen weiters zur Einsichtnahme aufliegen:
 - 1. Vormerke über Übungen und Messungen gemäß §§ 19 Abs. 4 und 53 Abs. 3,
 - 2. Nachweise gemäß §§ 5 Abs. 5 und 98 Abs. 1, und
