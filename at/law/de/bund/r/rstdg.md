@@ -255,7 +255,7 @@ Erste und spätere Planstelle.
 § 25. (1) Der Richter erhält seine erste und jede spätere Planstelle durch Ernennung.
 (2) Eine rückwirkende Ernennung ist, soweit nicht durch Gesetz etwas anderes bestimmt wird, rechtsunwirksam.
 (3) Der Richter wird auf Grund eines Bewerbungsgesuches nach Einholung von Besetzungsvorschlägen der Personalsenate ernannt.
-(4) Die Ernennung des Richters auf eine andere Planstelle derselben Gehaltsgruppe (Versetzung) bedarf weder eines Bewerbungsgesuches noch der Einholung eines Besetzungsvorschlages der Personalsenate, wenn sie in Vollziehung eines Erkenntnisses des Disziplinargerichtes oder eines Beschlusses nach § 90 dieses Bundesgesetzes erfolgt. Der Bundesminister für Justiz soll jedoch vor Durchführung von Versetzungen innerhalb eines Oberlandesgerichtssprengels ein Gutachten des Personalsenates des Oberlandesgerichtes, in anderen Fällen ein Gutachten des Personalsenates des Obersten Gerichtshofes einholen.
+(4) Die Ernennung des Richters auf eine andere Planstelle derselben Gehaltsgruppe (Versetzung) bedarf weder eines Bewerbungsgesuches noch der Einholung eines Besetzungsvorschlages der Personalsenate, wenn sie in Vollziehung eines Erkenntnisses des Disziplinargerichtes oder eines Beschlusses nach § 82 Abs. 1 dieses Bundesgesetzes erfolgt. Der Bundesminister für Justiz soll jedoch vor Durchführung von Versetzungen innerhalb eines Oberlandesgerichtssprengels ein Gutachten des Personalsenates des Oberlandesgerichtes, in anderen Fällen ein Gutachten des Personalsenates des Obersten Gerichtshofes einholen.
 
 ## § 26
 <!-- {"label":"§ 26","id":"NOR12105334","since":"1991-01-01","amended_by":"BGBl. Nr. 362/1991"} -->
@@ -679,26 +679,26 @@ Gehalts- I II III
 stufe -----------------------------------------------------
 Schilling
 --------------------------------------------------------------------
-1 18 836 - -
-2 21 050 - -
-3 23 267 - -
-4 25 484 - -
-5 27 700 - -
-6 29 916 - -
-7 32 135 - -
-8 34 349 34 533 -
-9 36 566 36 752 39 486
-10 38 781 38 967 41 703
-11 40 999 41 184 46 136
-12 43 215 43 401 52 786
-13 45 430 47 832 55 001
-14 47 647 52 264 57 218
-15 49 861 56 695 59 433
-16 52 079 58 913 61 651
+1 19 947 - -
+2 22 292 - -
+3 24 640 - -
+4 26 988 - -
+5 29 334 - -
+6 31 681 - -
+7 34 031 - -
+8 36 376 36 570 -
+9 38 723 38 920 41 816
+10 41 069 41 266 44 163
+11 43 418 43 614 48 858
+12 45 765 45 962 55 900
+13 48 110 50 654 58 246
+14 50 458 55 348 60 594
+15 52 803 60 040 62 940
+16 55 152 62 389 65 288
 Ein festes Gehalt gebührt dem
-- 1. Präsidenten des Oberlandesgerichtes im Ausmaß von 67 502 S,
-- 2. Vizepräsidenten des Obersten Gerichtshofes im Ausmaß von 67 502 S und
-- 3. dem Präsidenten des Obersten Gerichtshofes im Ausmaß von 75 043 S.
+- 1. Präsidenten des Oberlandesgerichtes im Ausmaß von 71 485 S,
+- 2. Vizepräsidenten des Obersten Gerichtshofes im Ausmaß von 71 485 S und
+- 3. dem Präsidenten des Obersten Gerichtshofes im Ausmaß von 79 471 S.
 (3) Dem Richter ist die Zeit, die für die Festsetzung des Vorrückungsstichtages berücksichtigt worden ist, für die Vorrückung so weit anzurechnen, als sie vier Jahre übersteigt. Die Zeit, die der Richter nach Ablauf einer vierjährigen Rechtspraxis bis zur Ablegung der Richteramtsprüfung zurückgelegt hat, ist für die Vorrückung nicht anrechenbar, sofern den Richter an der verspäteten Ablegung der Richteramtsprüfung ein Verschulden trifft.
 (4) Wenn es besondere dienstliche Rücksichten geboten erscheinen lassen, kann bei der Ernennung zum Richter durch Verfügung des Bundespräsidenten unmittelbar eine höhere Gehaltsstufe zuerkannt werden. Abs. 1 letzter Halbsatz ist auch in diesen Fällen anzuwenden.
 (5) Der Richter der Gehaltsgruppe I erreicht die Gehaltsstufe 8 nur dann, wenn er mindestens eine seinem Dienstalter entsprechende Durchschnittsleistung erbringt.
@@ -719,12 +719,15 @@ Ein festes Gehalt gebührt dem
 (11) Durch die Ernennung eines Richters zum Richter einer anderen Gehaltsgruppe ändern sich, sofern sich nicht aus Abs. 12 anderes ergibt, die Gehaltsstufe und der Vorrückungstermin nicht.
 (12) Abweichend vom Abs. 11 gebührt dem Richter, der in eine höhere Gehaltsgruppe ernannt wird und die in dieser Gehaltsgruppe vorgesehene Anfangsgehaltsstufe noch nicht erreicht hat, die Anfangsgehaltsstufe der neuen Gehaltsgruppe. Eine Vorrückung in die nächsthöhere Gehaltsstufe erfolgt in der Gehaltsgruppe II nach Maßgabe der gemäß Abs. 3 für die Vorrückung ermittelten Dienstzeit, in der Gehaltsgruppe III nach Maßgabe des § 8 Abs. 2 des Gehaltsgesetzes 1956 zwei Jahre nach der Ernennung. Bei späterer Ernennung auf eine nicht der Gehaltsgruppe III zugeordnete Planstelle gebühren die Gehaltsstufe und der Vorrückungstermin, die sich aus der gemäß Abs. 3 für die Vorrückung ermittelten Dienstzeit ergeben.
 (13) Dem Präsidenten eines Gerichtshofes erster Instanz gebührt eine ruhegenußfähige Ergänzungszulage im Ausmaß des Unterschiedsbetrages zwischen seinem Gehalt und dem Gehalt der Gehaltsstufe 13 der Gehaltsgruppe II. Befindet er sich in einer höheren Gehaltsstufe als der Gehaltsstufe 13, so gebührt ihm diese Ergänzungszulage im Ausmaß des Unterschiedsbetrages zwischen seinem jeweiligen Gehalt und dem Gehalt der gleichen Gehaltsstufe der Gehaltsgruppe II.
+(14) Wird ein Richter, der sich im zeitlichen Ruhestand befunden hat, wieder in den Dienststand aufgenommen, werden abweichend vom § 14 des Gehaltsgesetzes 1956 und vom § 86 jene im zeitlichen Ruhestand verbrachte Zeiten zur Gänze für die Vorrückung in höhere Bezüge wirksam, während derer
+- 1. sein Anspruch auf Ruhebezug wegen seiner Mitgliedschaft zu einem unabhängigen Verwaltungssenat geruht hat oder
+- 2. er Mitglied eines unabhängigen Verwaltungssenates war und keinen Anspruch auf Ruhebezug hatte.
 
 ## § 67
 <!-- {"label":"§ 67","id":"NOR12105231","since":"1991-01-01","amended_by":"BGBl. Nr. 24/1991"} -->
 
 Dienstalterszulage
-§ 67. (1) Dem Richter, der vier Jahre in der Gehaltsstufe 16 verbracht hat, gebührt eine ruhegenußfähige Dienstalterszulage von 3 382 S. Die §§ 8 und 10 des Gehaltsgesetzes 1956 und § 66 Abs. 6 bis 9 sind sinngemäß anzuwenden.
+§ 67. (1) Dem Richter, der vier Jahre in der Gehaltsstufe 16 verbracht hat, gebührt eine ruhegenußfähige Dienstalterszulage von 3 582 S. Die §§ 8 und 10 des Gehaltsgesetzes 1956 und § 66 Abs. 6 bis 9 sind auf diesen Zeitraum anzuwenden.
 (2) Für die im § 66 Abs. 2 letzter Satz angeführten Richter fällt die Dienstalterszulage mit dem Zeitpunkt an, in dem ihre gemäß § 66 Abs. 3, 4 und 6 bis 9 für die Vorrückung anrechenbare Dienstzeit die für den Anfall der Dienstalterszulage gemäß Abs. 1 erforderliche Dauer erreicht.
 
 ## § 68
@@ -780,7 +783,7 @@ b) Vizepräsidenten des Obersten Gerichtshofes .......... 80,3
 <!-- {"label":"§ 68d","id":"NOR12105232","since":"1991-01-01","amended_by":"BGBl. Nr. 24/1991"} -->
 
 § 68d. (1) Die Zeit, die ein Richter in den Jahren 1938 bis 1945 wegen seiner politischen Gesinnung oder wegen tatsächlicher oder angeblicher Betätigung gegen die nationalsozialistische Gewaltherrschaft oder in den Jahren 1933 bis 1938 wegen Betätigung für eine aufgelöste Partei, ausgenommen die NSDAP und den Heimatschutz (Richtung Kammerhofer), in gerichtlicher oder polizeilicher Haft zugebracht hat, ist, wenn die Zeit nach den geltenden Vorschriften für die Vorrückung anrechenbar ist und wenn die Haft nicht auf Handlungen zurückgeht, die den Betroffenen der Begünstigung unwürdig erscheinen lassen, in doppeltem Ausmaß anzurechnen.
-(2) Einem Richter, der dem im Abs. 1 umschriebenen Personenkreis angehört, gebührt nach zwei in der Gehaltsstufe 16 verbrachten Jahren eine Erhöhung des Gehaltes um 3 075 S. Die §§ 8 und 10 des Gehaltsgesetzes 1956 und § 66 Abs. 6 bis 9 sind sinngemäß anzuwenden.
+(2) Einem Richter, der dem im Abs. 1 umschriebenen Personenkreis angehört, gebührt nach zwei in der Gehaltsstufe 16 verbrachten Jahren eine Erhöhung des Gehaltes um 3 256 S. Die §§ 8 und 10 des Gehaltsgesetzes 1956 und § 66 Abs. 6 bis 9 und 14 sind auf diesen Zeitraum anzuwenden.
 (3) Abs. 2 ist auf die im § 66 Abs. 2 letzter Satz genannten Richter anzuwenden, wenn deren gemäß § 66 Abs. 3 für die Vorrückung anrechenbare Dienstzeit die für den Anfall der Erhöhung des Gehaltes gemäß Abs. 2 erforderliche Dauer erreicht.
 
 ## § 68e
@@ -852,7 +855,10 @@ Urlaubsausmaß.
 (2) Für die Berechnung des Urlaubsausmaßes ist die vom Vorrückungsstichtag errechnete Gesamtdienstzeit maßgebend. Stichtag für die Ermittlung des Urlaubsausmaßes ist jeweils der 1. Juli.
 (3) Die für das höhere Urlaubsausmaß maßgebende Dienstzeit gilt auch dann als am 1. Juli erreicht, wenn sie vor Ablauf des dem 1. Juli folgenden 30. September vollendet wird.
 (4) In dem Kalenderjahr, in dem das öffentlichrechtliche Dienstverhältnis begründet wurde, beträgt das Urlaubsausmaß für jeden begonnenen Monat des Dienstverhältnisses ein Zwölftel des jährlichen Ausmaßes. Hat das Dienstverhältnis in diesem Kalenderjahr ununterbrochen sechs Monate gedauert, so gebührt der volle Urlaub. Der erstmalige Anspruch auf Erholungsurlaub entsteht, wenn das Dienstverhältnis ununterbrochen sechs Monate gedauert hat.
-(5) Fallen in ein Kalenderjahr Zeiten eines Karenzurlaubes, so gebührt ein Erholungsurlaub, soweit er noch nicht verbraucht worden ist, in dem Ausmaß, das dem um die Dauer des Karenzurlaubes verkürzten Kalenderjahr entspricht.
+(5) Der Anspruch auf Erholungsurlaub vermindert sich für jenes Kalenderjahr, in das Zeiten
+- 1. eines Karenzurlaubes oder
+- 2. eines zeitlichen Ruhestandes wegen Mitgliedschaft zu einem unabhängigen Verwaltungssenat
+fallen. Der Erholungsurlaub gebührt demnach - soweit er noch nicht verbraucht worden ist - in dem Ausmaß, das dem um diese Zeiten verkürzten Kalenderjahr entspricht.
 (6) Ergeben sich bei der Ermittlung des Urlaubsausmaßes gemäß Abs. 4 und 5 Teile von Tagen, so sind sie auf ganze Tage aufzurunden.
 
 ## § 72a
@@ -970,11 +976,13 @@ Anspruch auf Versetzung in den zeitlichen Ruhestand.
 <!-- {"label":"§ 84","id":"NOR12105234","since":"1991-01-01","amended_by":"BGBl. Nr. 24/1991"} -->
 
 Versetzung in den zeitlichen Ruhestand von Amts wegen.
-§ 84. (1) Der Richter ist in den zeitlichen Ruhestand zu versetzen, wenn er
-- a) infolge Krankheit länger als ein Jahr vom Dienst abwesend ist oder
-- b) wegen körperlicher oder geistiger Eigenschaften oder Gebrechen dienstunfähig ist,
+§ 84. (1) Der Richter ist in den zeitlichen Ruhestand zu versetzen, wenn
+- 1. er infolge Krankheit länger als ein Jahr vom Dienst abwesend ist oder
+- 2. er wegen körperlicher oder geistiger Eigenschaften oder Gebrechen dienstunfähig ist oder
+- 3. mit ihm ein befristetes Dienstverhältnis zu einem Land (zur Gemeinde Wien) als Mitglied eines unabhängigen Verwaltungssenates begründet wird,
 sofern nicht die Voraussetzungen für die Versetzung in den dauernden Ruhestand vorliegen.
 (2) Bei Berechnung der einjährigen Dauer einer durch Krankheit verursachten Abwesenheit vom Dienst ist eine dazwischenliegende, im Urlaubsverhältnis zugebrachte Zeit nicht als Unterbrechung anzusehen. Eine dazwischenliegende aktive Dienstleistung ist nur dann als Unterbrechung anzusehen, wenn sie mindestens die halbe Dauer der unmittelbar vorhergegangenen durch Krankheit verursachten Abwesenheit vom Dienst erreicht. In diesem Fall ist das Jahr erst vom Ende dieser Dienstleistung an zu rechnen. Bei einer dazwischenliegenden Dienstleistung von kürzerer Dauer sind bei Berechnung der einjährigen Krankheitsdauer die einzelnen Krankheitszeiten zusammenzurechnen.
+(3) Solange ein in den zeitlichen Ruhestand versetzter Richter Mitglied eines unabhängigen Verwaltungssenates ist, ruht sein allfälliger Anspruch auf einen Ruhebezug. Diesem Richter steht auch keine Abfertigung zu.
 
 ## § 85
 <!-- {"label":"§ 85","id":"NOR12105235","since":"1991-01-01","amended_by":"BGBl. Nr. 24/1991"} -->
@@ -983,7 +991,7 @@ Prüfung des Fortbestandes der Dienstunfähigkeit.
 Reaktivierung.
 § 85. (1) Der im zeitlichen Ruhestand befindliche Richter hat seiner letzten Dienststelle jede erwerbsmäßige Tätigkeit vor ihrer Aufnahme zu melden.
 (2) Der wegen Dienstunfähigkeit in den zeitlichen Ruhestand versetzte Richter hat sich auf Anordnung seiner letzten Dienststelle einer ärztlichen Untersuchung zur Prüfung des Fortbestandes seiner Dienstunfähigkeit zu unterziehen. Bei dieser Prüfung ist insbesondere auch auf seine Tätigkeit im zeitlichen Ruhestand Bedacht zu nehmen.
-(3) Erlangt der Richter wieder die Dienstfähigkeit, so kann er auf Grund eines Bewerbungsgesuches oder von Amts wegen, jedoch nach Einholung von Besetzungsvorschlägen der Personalsenate, durch Ernennung auf eine Planstelle der Gehaltsgruppe reaktiviert werden, der er vor der Versetzung in den zeitlichen Ruhestand angehört hat. Von Amts wegen darf der Richter nur durch Ernennung auf eine Planstelle an seinem letzten Dienstort reaktiviert werden.
+(3) Erlangt der Richter wieder die Dienstfähigkeit oder scheidet ein im zeitlichen Ruhestand befindlicher Richter aus einem unabhängigen Verwaltungssenat aus, so kann er auf Grund eines Bewerbungsgesuches oder von Amts wegen, jedoch nach Einholung von Besetzungsvorschlägen der Personalsenate, durch Ernennung reaktiviert werden. Von Amts wegen darf der Richter nur durch Ernennung auf eine Planstelle an seinem letzten Dienstort und seiner letzten Gehaltsgruppe reaktiviert werden. Der Bundesminister für Justiz hat darauf hinzuwirken, daß dem Richter, der wegen seiner Tätigkeit in einem unabhängigen Verwaltungssenat in den zeitlichen Ruhestand versetzt worden ist, der Wechsel auf eine entsprechende Planstelle eines Richters gewahrt bleibt.
 
 ## § 86
 <!-- {"label":"§ 86","id":"NOR12094647","since":"1962-05-01"} -->
@@ -996,7 +1004,7 @@ Wertung der im zeitlichen Ruhestand zugebrachten Zeit.
 <!-- {"label":"§ 87","id":"NOR12105236","since":"1991-01-01","amended_by":"BGBl. Nr. 24/1991"} -->
 
 Anspruch auf Versetzung in den dauernden Ruhestand.
-§ 87. Der Richter hat Anspruch auf Versetzung in den dauernden Ruhestand, wenn er das 60. Lebensjahr vollendet hat oder seit mindestens drei Jahren außer Dienst gestellt oder seit mindestens fünf Jahren gemäß § 84 Abs. 1 in den zeitlichen Ruhestand versetzt ist.
+§ 87. Der Richter hat Anspruch auf Versetzung in den dauernden Ruhestand, wenn er das 60. Lebensjahr vollendet hat oder seit mindestens drei Jahren außer Dienst gestellt oder seit mindestens fünf Jahren gemäß § 84 Abs. 1 Z 1 oder 2 in den zeitlichen Ruhestand versetzt ist.
 
 ## § 88
 <!-- {"label":"§ 88","id":"NOR12094649","since":"1968-03-01","amended_by":"BGBl. Nr. 68/1968"} -->
@@ -1009,34 +1017,31 @@ Versetzung in den dauernden Ruhestand von Amts wegen.
 ## § 90
 <!-- {"label":"§ 90","id":"NOR12105238","since":"1991-01-01","amended_by":"BGBl. Nr. 24/1991"} -->
 
-Zuständigkeit zur Beschlußfassung über die unfreiwillige Versetzung
-des Richters auf eine andere Planstelle und über die unfreiwillige
-Versetzung in den zeitlichen oder dauernden Ruhestand
-§ 90. Die Beschlußfassung über die unfreiwillige Versetzung des Richters auf eine andere Planstelle und über die unfreiwillige Versetzung in den zeitlichen oder dauernden Ruhestand sowie die Verfügung, Aufhebung oder Ablehnung der Enthebung nach §§ 95, 96 und 97 obliegt als Dienstgericht
-- 1. dem Oberlandesgericht hinsichtlich der im Sprengel dieses Gerichtshofes ernannten Richter mit Ausnahme der Vizepräsidenten und der Präsidenten der Gerichtshöfe erster Instanz sowie der beim Oberlandesgericht ernannten Richter;
-- 2. dem Obersten Gerichtshof hinsichtlich aller übrigen Richter.
+**Zuständigkeit des Dienstgerichtes**
+§ 90. Als Dienstgericht sind vorbehaltlich des § 82 Abs. 3 zuständig:
+- 1. das Oberlandesgericht hinsichtlich der im Sprengel dieses Gerichtshofes ernannten Richter mit Ausnahme der Vizepräsidenten und der Präsidenten der Gerichtshöfe erster Instanz sowie der beim Oberlandesgericht ernannten Richter,
+- 2. der Oberste Gerichtshof hinsichtlich aller übrigen Richter und als Rechtsmittelgericht hinsichtlich der in Z 1 genannten Richter.
 
 ## § 91
 <!-- {"label":"§ 91","id":"NOR12105239","since":"1991-01-01","amended_by":"BGBl. Nr. 24/1991"} -->
 
-Verfahren bei der unfreiwilligen Versetzung in den zeitlichen oder
-dauernden Ruhestand.
+Aufforderung an den Richter
 § 91. (1) Wenn die Gesamtbeurteilung des Richters durch drei aufeinanderfolgende Jahre auf nicht entsprechend gelautet hat oder Umstände vorliegen, die die Vermutung seiner Dienstunfähigkeit infolge körperlicher oder geistiger Eigenschaften oder Gebrechen begründen, so ist er schriftlich aufzufordern, binnen einem Monat nach Zustellung der Aufforderung um seine Versetzung in den Ruhestand anzusuchen.
-(2) Die Aufforderung hat der Präsident des Oberlandesgerichtes (Präsident des Obersten Gerichtshofes) hinsichtlich der ihm unterstellten Richter, bezüglich der übrigen Richter der Bundesminister für Justiz zu erlassen.
+(2) Ein Richter, mit dem ein befristetes Dienstverhältnis zu einem Land (zur Gemeinde Wien) als Mitglied eines unabhängigen Verwaltungssenates begründet wird, hat seine Versetzung in den zeitlichen Ruhestand zu beantragen. Kommt er dieser Pflicht nicht nach, so ist er schriftlich aufzufordern, binnen einer Woche nach Zustellung der Aufforderung seine Versetzung in den Ruhestand zu beantragen.
+(3) Die Aufforderung hat der Präsident des Oberlandesgerichtes (Präsident des Obersten Gerichtshofes) hinsichtlich der ihm unterstellten Richter, bezüglich der übrigen Richter der Bundesminister für Justiz zu erlassen.
 
 ## § 92
 <!-- {"label":"§ 92","id":"NOR12105240","since":"1991-01-01","amended_by":"BGBl. Nr. 24/1991"} -->
 
-Unterlassung des Ansuchens um Versetzung in den Ruhestand.
-§ 92. Hat der Richter binnen einem Monat nach Zustellung der Aufforderung um Versetzung in den Ruhestand nicht angesucht, so hat die Stelle, die die Aufforderung erlassen hat, die Beschlußfassung des Dienstgerichtes zu veranlassen.
+Nichtbefolgung der Aufforderung
+§ 92. Kommt der Richter einer Aufforderung nach § 91 Abs. 1 oder 2 nicht nach, so hat die Stelle, die die Aufforderung erlassen hat, die Beschlußfassung des Dienstgerichtes zu veranlassen.
 
 ## § 93
 <!-- {"label":"§ 93","id":"NOR12105241","since":"1991-01-01","amended_by":"BGBl. Nr. 24/1991"} -->
 
-Besetzung des Dienstgerichtes und Verfahren vor dem Dienstgericht.
-Rechtsmittel.
-§ 93. (1) Auf die Besetzung des Dienstgerichtes und das Verfahren vor dem Dienstgericht bei der unfreiwilligen Versetzung des Richters auf eine andere Planstelle und bei der unfreiwilligen Versetzung in den zeitlichen oder dauernden Ruhestand sowie der Verfügung, Aufhebung oder Ablehnung der Enthebung nach §§ 95, 96 und 98 sind die Vorschriften des 2. Teiles dieses Bundesgesetzes sinngemäß anzuwenden, ausgenommen die Vorschriften der §§ 137 Abs. 2 und 150 bis 156.
-(2) Gegen den auf Versetzung auf eine andere Planstelle oder in den Ruhestand lautenden Beschluß des Oberlandesgerichtes als Dienstgericht können der betroffene Richter und der Oberstaatsanwalt, gegen den auf Ablehnung der Versetzung auf eine andere Planstelle oder in den Ruhestand lautenden Beschluß der Oberstaatsanwalt Beschwerde an den Obersten Gerichtshof als Dienstgericht erheben.
+Besetzung des Dienstgerichtes und Verfahren
+§ 93. (1) Auf die Besetzung des Dienstgerichtes und das Verfahren vor dem Dienstgericht sind die §§ 112 bis 120, 123 bis 136, 137 Abs. 3, 138 bis 140, 142, 143, 146 Abs. 2, 157 und 161 bis 165 sinngemäß anzuwenden.
+(2) Gegen den Beschluß des Oberlandesgerichtes als Dienstgericht (§ 82 Abs. 1 Z 1 und 2 und § 92) können der betroffene Richter und die Oberstaatsanwaltschaft Beschwerde an den Obersten Gerichtshof als Dienstgericht erheben.
 
 ## § 94
 <!-- {"label":"§ 94","id":"NOR12094655","since":"1962-05-01"} -->
@@ -1051,14 +1056,14 @@ Kurator.
 
 Enthebung des Richters vor der unfreiwilligen Versetzung auf eine
 andere Planstelle oder in den Ruhestand.
-§ 95. (1) Das Oberlandesgericht (Oberster Gerichtshof) als Dienstgericht kann sowohl vor als auch nach Einleitung des Verfahrens gemäß §§ 90 ff. nach Anhörung des Oberstaatsanwaltes (Generalprokurators) ohne mündliche Verhandlung die Enthebung des Richters vom Dienst verfügen, wenn dies mit Rücksicht auf die Art seiner körperlichen oder geistigen Eigenschaften oder Gebrechen erforderlich erscheint.
+§ 95. (1) Das Dienstgericht kann nach Anhörung der Oberstaatsanwaltschaft (der Generalprokuratur) ohne mündliche Verhandlung die Enthebung des Richters vom Dienst verfügen, wenn dies mit Rücksicht auf die Art seiner körperlichen oder geistigen Eigenschaften oder Gebrechen erforderlich ist.
 (2) Die Enthebung vom Dienst hat keine Änderung der Bezüge zur Folge. Die Zeit der Enthebung ist für die Vorrückung und die Bemessung des Ruhegenusses zu berücksichtigen.
 
 ## § 96
 <!-- {"label":"§ 96","id":"NOR12105243","since":"1991-01-01","amended_by":"BGBl. Nr. 24/1991"} -->
 
 Einstweilige Enthebung.
-§ 96. In dringenden Fällen können sowohl der unmittelbar vorgesetzte Gerichtsvorsteher (Präsident) als auch die übergeordneten Gerichtshofpräsidenten die einstweilige Enthebung verfügen; sie sind verpflichtet, die Sache gleichzeitig und unmittelbar an das zuständige Oberlandesgericht (Obersten Gerichtshof) als Dienstgericht zu verweisen, das ohne Verzug nach Anhörung des Oberstaatsanwaltes (Generalprokurators) über die Enthebung zu entscheiden hat. Mit dieser Entscheidung tritt die einstweilige Enthebung außer Kraft.
+§ 96. In dringenden Fällen können sowohl der unmittelbar vorgesetzte Gerichtsvorsteher (Präsident) als auch die übergeordneten Gerichtshofpräsidenten die einstweilige Enthebung verfügen; sie sind verpflichtet, die Sache gleichzeitig und unmittelbar an das zuständige Oberlandesgericht (Obersten Gerichtshof) als Dienstgericht zu verweisen, das ohne Verzug nach Anhörung der Oberstaatsanwaltschaft (der Generalprokuratur) über die Enthebung zu entscheiden hat. Mit dieser Entscheidung tritt die einstweilige Enthebung außer Kraft.
 
 ## § 97
 <!-- {"label":"§ 97","id":"NOR12094658","since":"1962-05-01"} -->
@@ -1070,7 +1075,7 @@ Aufhebung der Enthebung.
 <!-- {"label":"§ 98","id":"NOR12105244","since":"1991-01-01","amended_by":"BGBl. Nr. 24/1991"} -->
 
 Rechtsmittel gegen den Beschluß über die Enthebung.
-§ 98. Gegen den Beschluß, mit dem das Oberlandesgericht als Dienstgericht die Enthebung verfügt hat, kann der betroffene Richter, gegen den Beschluß, mit dem es die Enthebung abgelehnt oder aufgehoben hat, der Oberstaatsanwalt Beschwerde an den Obersten Gerichtshof als Dienstgericht erheben.
+§ 98. Gegen den Beschluß, mit dem das Oberlandesgericht als Dienstgericht die Enthebung verfügt hat, kann der betroffene Richter, gegen den Beschluß, mit dem es die Enthebung abgelehnt oder aufgehoben hat, die Oberstaatsanwaltschaft Beschwerde an den Obersten Gerichtshof als Dienstgericht erheben.
 
 ## § 99
 <!-- {"label":"§ 99","id":"NOR12094660","since":"1962-05-01"} -->
@@ -1081,12 +1086,19 @@ Altersgrenze; Übertritt in den dauernden Ruhestand.
 ## § 100
 <!-- {"label":"§ 100","id":"NOR12105245","since":"1991-01-01","amended_by":"BGBl. Nr. 24/1991"} -->
 
-Auflösung des Dienstverhältnisses.
-§ 100. (1) Der Richter ist berechtigt, seinen Austritt aus dem Dienstverhältnis zu erklären. Diese Erklärung ist schriftlich im Dienstweg einzubringen.
-(2) Die Austrittserklärung bedarf der behördlichen Genehmigung. Sie gilt als genehmigt, wenn die Genehmigung nicht binnen vier Wochen verweigert wird. Die Genehmigung der Austrittserklärung kann an die Bedingung der ordnungsmäßigen Amtsübergabe geknüpft werden.
-(3) Die Genehmigung darf nur verweigert werden, wenn gegen den Richter ein Disziplinarverfahren anhängig ist oder er Geldverbindlichkeiten aus dem Dienstverhältnis zu erfüllen hat.
-(4) Auch der Richter des Ruhestandes kann freiwillig aus diesem Verhältnis austreten.
-(5) Durch den Austritt aus dem Dienst(Ruhestands)verhältnis verliert der Richter alle daraus fließenden Befugnisse, Rechte und Ansprüche sowie alle im Hinblick auf das Dienstverhältnis gewährten außerordentlichen Begünstigungen für sich und seine Angehörigen.
+Auflösung des Dienstverhältnisses
+§ 100. (1) Das Dienstverhältnis wird aufgelöst durch
+- 1. Austritt,
+- 2. Verlust der österreichischen Staatsbürgerschaft,
+- 3. Rechtskraft der Disziplinarstrafe der Dienstentlassung,
+- 4. Amtsverlust gemäß § 27 Abs. 1 des Strafgesetzbuches, BGBl. Nr. 60/1974,
+- 5. Begründung eines unbefristeten Dienstverhältnisses zu einem Land (zur Gemeinde Wien) als Mitglied eines unabhängigen Verwaltungssenates.
+(2) Den Austritt aus dem Dienstverhältnis kann der Richter nur schriftlich erklären. Die Erklärung wird frühestens mit Ablauf des auf die Einbringung nächstfolgenden Kalendermonates, ansonsten mit Ablauf des in der Erklärung angegebenen Kalendermonates wirksam.
+(3) Die Austrittserklärung kann vom Richter bis spätestens einen Monat vor ihrem Wirksamkeitsbeginn widerrufen werden. Der Widerruf ist nicht mehr zulässig, wenn die Planstelle des Richters bereits im ,Amtsblatt zur Wiener Zeitung' zur Besetzung ausgeschrieben worden ist.
+(4) Die Bestimmungen über den Austritt sind auch auf Richter des Ruhestandes anzuwenden. Ansonsten wird das Dienstverhältnis eines Richters des Ruhestandes nur aufgelöst durch die Rechtskraft der
+- 1. Disziplinarstrafe nach § 159 lit. c,
+- 2. Verurteilung durch ein inländisches Gericht wegen einer oder mehrerer mit Vorsatz begangener strafbarer Handlungen zu einer mehr als einjährigen Freiheitsstrafe. Das Dienstverhältnis wird jedoch nicht aufgelöst, wenn diese Rechtsfolge der Verurteilung bedingt nachgesehen wird, es sei denn, daß die Nachsicht widerrufen wird.
+(5) Durch die Auflösung des Dienstverhältnisses erlöschen, soweit gesetzlich nicht anderes bestimmt ist, alle aus dem Dienstverhältnis sich ergebenden Anwartschaften, Rechte und Befugnisse des Richters und seiner Angehörigen. Ansprüche des Richters, die sich auf die Zeit vor der Auflösung des Dienstverhältnisses beziehen, bleiben unberührt.
 
 ## § 101
 <!-- {"label":"§ 101","id":"NOR12094662","since":"1968-03-01","amended_by":"BGBl. Nr. 68/1968"} -->
@@ -1161,7 +1173,7 @@ Ausschluß von der Ernennung in eine höhere Gehaltsgruppe
 Dauer der Versetzung in den Ruhestand mit gemindertem Ruhegenuß.
 Ausmaß der Minderung.
 § 108. (1) Die Versetzung in den Ruhestand mit gemindertem Ruhegenuß ist entweder für eine bestimmte Zeit oder für dauernd auszusprechen; die Minderung des Ruhegenusses (der Abfertigung) ist mit höchstens 25 v.H. festzusetzen.
-(2) Nach Ablauf der im Erkenntnis bestimmten Zeit ist der strafweise in den zeitlichen Ruhestand versetzte Richter so zu behandeln, als wäre er zur Zeit der Rechtskraft des Erkenntnisses auf Grund des § 84 in den zeitlichen Ruhestand versetzt worden.
+(2) Nach Ablauf der im Erkenntnis bestimmten Zeit ist der strafweise in den zeitlichen Ruhestand versetzte Richter so zu behandeln, als wäre er zur Zeit der Rechtskraft des Erkenntnisses auf Grund des § 84 Abs. 1 Z 1 oder 2 in den zeitlichen Ruhestand versetzt worden.
 
 ## § 109
 <!-- {"label":"§ 109","id":"NOR12094670","since":"1962-05-01"} -->
@@ -1675,7 +1687,8 @@ Dieses Bundesgesetz ist auf die Richter und die Richteramtsanwärter anzuwenden.
 ARTIKEL III.
 Richteramtsanwärter.
 (1) Richteramtsanwärter sind die Bundesbeamten im richterlichen Vorbereitungsdienst.
-(2) Soweit dieses Bundesgesetz nicht besondere Vorschriften für die Richteramtsanwärter enthält, sind die für die Richter geltenden Vorschriften auf die Richteramtsanwärter anzuwenden; ausgenommen von einer sinngemäßen Anwendung sind jedoch insbesondere die §§ 25 Abs. 3 und 4, 29, 31 Abs. 2 und 3, 32, 33, 36 bis 49, 60, 70, 77, 82, 90 und 92 bis 98.
+(2) Soweit dieses Bundesgesetz nicht besondere Vorschriften für die Richteramtsanwärter enthält, sind die für die Richter geltenden Vorschriften auf die Richteramtsanwärter anzuwenden; ausgenommen von einer sinngemäßen Anwendung sind jedoch insbesondere die §§ 25 Abs. 3 und 4, 29, 31 Abs. 2 und 3, 32, 33, 36 bis 49, 60, 70, 77, 82 bis 99.
+(3) Ein Richteramtsanwärter, mit dem ein befristetes Dienstverhältnis zu einem Land (zur Gemeinde Wien) als Mitglied eines unabhängigen Verwaltungssenates begründet wird, ist für die Dauer der Mitgliedschaft zum unabhängigen Verwaltungssenat gegen Entfall der Bezüge beurlaubt (Karenzurlaub). Die Zeit dieses Karenzurlaubes ist für Rechte, die von der Dauer des Dienstverhältnisses abhängen, zu berücksichtigen.
 
 ## Art. 4
 <!-- {"label":"Art. 4","id":"NOR12161139","since":"1986-01-01"} -->
