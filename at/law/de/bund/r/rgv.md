@@ -241,7 +241,7 @@ sie umfassen die zusätzlichen Kosten, die über die üblichen, mit der Durchfü
 - 1. Beamte, die in die Gebührenstufen 2a bis 3 eingereiht sind, nach der ersten Klasse,
 - 2. Beamte, die in die Gebührenstufe 1 eingereiht sind, nach der zweiten Klasse
 zu erfolgen.
-(2) Die Reisekostenvergütung für Wachebeamte der Verwendungsgruppe W 1 und für Berufsoffiziere der Verwendungsgruppe H 2 hat nach der ersten Klasse zu erfolgen, wenn sie aus dienstlichen Gründen in Uniform reisen.
+(2) Die Reisekostenvergütung für Beamte des Exekutivdienstes der Verwendungsgruppe E 1, für Wachebeamte der Verwendungsgruppe W 1, für Militärpersonen der Verwendungsgruppen M BO 2 und M ZO 2 und für Berufsoffiziere der Verwendungsgruppe H 2 hat nach der ersten Klasse zu erfolgen, wenn sie aus dienstlichen Gründen in Uniform reisen.
 (3) Führen Beamte, deren Reisekostenvergütung nach der ersten Klasse zu erfolgen hat, und Beamte, deren Reisekostenvergütung nach der zweiten Klasse zu erfolgen hat, gemeinsam eine Dienstreise durch und bestätigt der Leiter der die Dienstreise anordnenden Dienststelle, daß ihr Zusammenreisen in einer Wagenklasse aus zwingenden dienstlichen Gründen erforderlich ist, so gebührt allen Beamten der Ersatz des Fahrpreises der ersten Klasse.
 (4) Wird im benützten Zug nur eine Klasse geführt, so gebührt die Reisekostenvergütung nach dieser Klasse.
 (5) Dem Beamten ist für Dienstreisen gemäß den Abs.1 bis 4 die entsprechende Bahn-Kontokarte zur Verfügung zu stellen oder, wenn es der Beamte wünscht, der Gegenwert der Bahn-Kontokarte, den ein privater Benützer nach den Tarifbestimmungen der ÖBB zu entrichten hätte, auszuzahlen. Hiemit sind die Fahrtauslagen für die Benützung der Eisenbahn abgegolten. Allfällige Ansprüche auf Ersatz von Nebenkosten, wie Liege- oder Schlafwagengebühr oder Beförderungskosten für Reise- und Dienstgepäck, werden hiedurch nicht berührt. Voraussetzung für eine Auszahlung des Gegenwertes der Bahn-Kontokarte 1. Wagenklasse ist der Nachweis der tatsächlichen Benützung dieser Wagenklasse.
@@ -276,7 +276,7 @@ je Fahrkilometer 4,60S.
 (5) Bei Benützung eines eigenen Fahrrades gelten die Bestimmungen über das Kilometergeld (§11).
 (6) Bei Benützung eines dem Beamten unentgeltlich zur Verfügung gestellten Kraftfahrzeuges gebührt keine Reisekostenvergütung.
 (7) Bei Benützung eines dem Beamten zur Verfügung gestellten Dienstfahrrades gelten die Bestimmungen über das Kilometergeld mit der Maßgabe, daß die Entschädigung 25vH des Kilometergeldes beträgt und die Kosten der Mitbeförderung des Dienstfahrrades auf Massenbeförderungsmitteln ersetzt werden. Die bei der Berechnung des Teiles des Kilometergeldes sich ergebenden Beträge werden auf durchS 0,10 teilbare Beträge aufgerundet.
-(8) Patrouillengänge und Dienstgänge der Wache- und sonstigen Aufsichts- und Schutzorgane, sowie Zustellgänge aller Art begründen keinen Anspruch auf eine Entschädigung nach Abs.2 bis 7.
+(8) Patrouillengänge und Dienstgänge der Beamten des Exekutivdienstes und der Wache- und sonstigen Aufsichts- und Schutzorgane sowie Zustellgänge aller Art begründen keinen Anspruch auf eine Entschädigung nach Abs.2 bis 7.
 
 ## § 11
 <!-- {"label":"§ 11","id":"NOR12108001","since":"1994-04-01","amended_by":"BGBl. Nr. 665/1994"} -->
@@ -968,7 +968,7 @@ in beiden Fällen abzüglich des jeweils geltenden Verpflegssatzes.
 
 **III. HAUPTSTÜCK**
 **Vertragsbedienstete**
-§74. Dieses Bundesgesetz ist auch auf die Vertragsbediensteten nach §1 des Vertragsbedienstetengesetzes1948 anzuwenden. Die Vertragsbediensteten werden jedoch in folgende Gebührenstufen eingereiht:
+§74. Dieses Bundesgesetz ist - mit Ausnahme des §27 Abs.2 - auch auf die Vertragsbediensteten nach §1 des Vertragsbedienstetengesetzes1948 anzuwenden. Die Vertragsbediensteten werden jedoch in folgende Gebührenstufen eingereiht:
 - 1. in die Gebührenstufe 1:
   - a) Vertragsbedienstete des Entlohnungsschemas I
     - aa) der Entlohnungsgruppen e, d und c,
