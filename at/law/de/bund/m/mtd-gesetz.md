@@ -612,11 +612,11 @@ Kurse einzurichten. Diese Kurse haben je nach Ausbildungsinhalt unter der Leitun
 - 2. Lehrgänge gemäß § 40a leg. cit. den gemäß § 32 Abs. 1 eingerichteten Sonderausbildungskursen gleichgehalten sind, sofern sie die Vermittlung einer Ausbildung gewährleisten, die die jeweiligen Berufserfordernisse ausreichend berücksichtigt.
 
 ## § 33
-<!-- {"label":"§ 33","id":"NOR12139615","since":"1996-07-01","amended_by":"BGBl. Nr. 327/1996"} -->
+<!-- {"label":"§ 33","id":"NOR40021264","since":"2002-01-01","amended_by":"BGBl. I Nr. 98/2001"} -->
 
 4. Abschnitt
 Strafbestimmungen
-§ 33. Sofern die Tat nicht den Tatbestand einer in die Zuständigkeit der Gerichte fallenden strafbaren Handlung bildet, begeht eine Verwaltungsübertretung und ist mit Geldstrafe bis zu 50 000 S zu bestrafen, wer
+§ 33. Sofern die Tat nicht den Tatbestand einer in die Zuständigkeit der Gerichte fallenden strafbaren Handlung bildet, begeht eine Verwaltungsübertretung und ist mit Geldstrafe bis zu 3 600 Euro zu bestrafen, wer
 - 1. eine Tätigkeit in den gehobenen medizinisch-technischen Diensten im Bereich der Humanmedizin ausübt, ohne hiezu berechtigt zu sein oder jemanden der hiezu nicht berechtigt ist zu einer derartigen Tätigkeit heranzieht;
 - 2. eine Tätigkeit unter der in diesem Bundesgesetz festgelegten Berufsbezeichnung (§ 10 Abs. 1) ausübt oder eine solche Berufsbezeichnung führt, ohne hiezu berechtigt zu sein;
 - 3. den Bestimmungen des § 7b, § 8 Abs. 4, § 10 Abs. 4, § 11, § 11a, § 11b oder § 11c zuwiderhandelt.
