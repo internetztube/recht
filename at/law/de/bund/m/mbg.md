@@ -361,13 +361,13 @@ Bei der Einbeziehung von Daten in eine Verlässlichkeitsprüfung ist die Verhäl
 (3) Im Falle einer Verlässlichkeitsprüfung nach § 23 Abs. 3 Z 1 haben sich die Ermittlungen auf die Überprüfung der Verlässlichkeitserklärung zu beschränken. Widersprechen die Ergebnisse solcher Ermittlungen der Verlässlichkeitserklärung, so ist dem Betroffenen Gelegenheit zu einer Äußerung zu geben.
 
 ## § 25
-<!-- {"label":"§ 25","id":"NOR40033173","since":"2002-10-01","amended_by":"BGBl. I Nr. 103/2002"} -->
+<!-- {"label":"§ 25","id":"NOR40047416","since":"2004-01-01","amended_by":"BGBl. I Nr. 137/2003"} -->
 
 **Übermittlung**
 § 25. (1) Militärische Organe und Dienststellen, die mit Aufgaben der nachrichtendienstlichen Aufklärung oder Abwehr betraut sind, dürfen Daten übermitteln
 - 1. anderen militärischen Dienststellen,
 - 2. den österreichischen Vertretungsbehörden im Ausland in Angelegenheiten der militärischen Landesverteidigung und
-- 3. ausländischen öffentlichen Dienststellen, soweit dies
+- 3. ausländischen öffentlichen Dienststellen oder internationalen Organisationen oder sonstigen zwischenstaatlichen Einrichtungen, soweit dies
   - a) auf einer völkerrechtlichen Verpflichtung beruht oder
   - b) eine wesentliche Voraussetzung für die Erfüllung von Aufgaben der nachrichtendienstlichen Aufklärung oder Abwehr darstellt.
 (1a) Eine Datenübermittlung an andere als militärische Dienststellen ist jedenfalls unzulässig, sofern
@@ -809,17 +809,13 @@ Davon ausgenommen ist die Beurteilung der Rechtmäßigkeit der Datenermittlung d
 Diese Beschwerdemöglichkeit kann sowohl zugunsten als auch zum Nachteil des Betroffenen ausgeübt werden. Die Beschwerdefrist beginnt mit der Zustellung der anzufechtenden Entscheidung.
 
 ## § 57
-<!-- {"label":"§ 57","id":"NOR40010978","since":"2001-07-01"} -->
+<!-- {"label":"§ 57","id":"NOR40047417","since":"2004-01-01","amended_by":"BGBl. I Nr. 137/2003"} -->
 
 **3. Hauptstück**
 **Rechtsschutz im Bereich der Nachrichtendienste**
 **Rechtsschutzbeauftragter**
-§ 57. (1) Der Bundesminister für Landesverteidigung hat nach Anhörung der Präsidenten des Nationalrates sowie des Verfassungs- und Verwaltungsgerichtshofes einen Rechtsschutzbeauftragten zur Prüfung der Rechtmäßigkeit von Maßnahmen der nachrichtendienstlichen Aufklärung oder Abwehr sowie zwei Stellvertreter für die Dauer von zwei Jahren zu bestellen. Wiederbestellungen sind zulässig.
-(2) Der Rechtsschutzbeauftragte und seine Stellvertreter müssen besondere Kenntnisse und Erfahrungen auf den Gebieten der Grund- und Freiheitsrechte sowie der militärischen Landesverteidigung aufweisen. Sie müssen mindestens fünf Jahre in einem Beruf tätig gewesen sein, in dem der Abschluss des Studiums der Rechtswissenschaften Berufsvoraussetzung ist. Nicht bestellt werden dürfen
-- 1. Richter und Staatsanwälte des Dienststandes,
-- 2. Rechtsanwälte, die in die Liste der Rechtsanwälte eingetragen sind, und
-- 3. andere Personen, die vom Amt eines Geschworenen oder Schöffen ausgeschlossen oder zu diesem nicht zu berufen sind.
-Die Bestellung erlischt bei Verzicht oder im Todesfall oder mit Ende der Bestellungsdauer. Wenn ein Grund besteht, die volle Unbefangenheit des Rechtsschutzbeauftragten in Zweifel zu ziehen, hat sich dieser des Einschreitens in der Sache zu enthalten.
+§ 57. (1) Der Bundesminister für Landesverteidigung hat nach Anhörung der Präsidenten des Nationalrates sowie des Verfassungs- und Verwaltungsgerichtshofes einen Rechtsschutzbeauftragten zur Prüfung der Rechtmäßigkeit von Maßnahmen der nachrichtendienstlichen Aufklärung oder Abwehr sowie zwei Stellvertreter für die Dauer von drei Jahren zu bestellen. Wiederbestellungen sind zulässig.
+(2) Der Rechtsschutzbeauftragte und seine Stellvertreter müssen besondere Kenntnisse und Erfahrungen auf den Gebieten der Grund- und Freiheitsrechte sowie der militärischen Landesverteidigung aufweisen. Sie müssen mindestens fünf Jahre in einem Beruf tätig gewesen sein, in dem der Abschluss des Studiums der Rechtswissenschaften Berufsvoraussetzung ist. Nicht bestellt werden dürfen Soldaten sowie alle im Zuständigkeitsbereich des Bundesministers für Landesverteidigung Dienst versehende Bundesbedienstete außerhalb des Präsenzstandes. Die Bestellung erlischt bei Verzicht oder im Todesfall oder mit Wirksamkeit der Neu- oder Wiederbestellung. Besteht ein Grund die volle Unbefangenheit des Rechtsschutzbeauftragten in Zweifel zu ziehen, so hat sich dieser des Einschreitens in der Sache zu enthalten.
 (3) Der Rechtsschutzbeauftragte ist in Ausübung seines Amtes unabhängig und an keine Weisungen gebunden. Er unterliegt der Amtsverschwiegenheit. Seine Stellvertreter haben gleiche Rechte und Pflichten. Der Bundesminister für Landesverteidigung hat dem Rechtsschutzbeauftragten das zur Bewältigung seiner administrativen Tätigkeit notwendige Personal zur Verfügung zu stellen und für seine Sacherfordernisse aufzukommen. Dem Rechtsschutzbeauftragten gebührt für die Erfüllung seiner Aufgaben eine Entschädigung. Der Bundesminister für Landesverteidigung hat mit Verordnung Pauschalsätze für die Bemessung dieser Entschädigung festzusetzen.
 (4) Der Rechtsschutzbeauftragte ist zur rechtlichen Kontrolle von Maßnahmen der nachrichtendienstlichen Aufklärung oder Abwehr befugt. Hiefür sind ihm Einsicht in alle erforderlichen Unterlagen zu gewähren und die erforderlichen Auskünfte zu erteilen. Dies gilt jedoch nicht für Auskünfte und Unterlagen, insbesondere über Quellen, deren Bekanntwerden die nationale Sicherheit oder die Sicherheit von Menschen gefährden würde. Amtsverschwiegenheit kann ihm gegenüber nicht geltend gemacht werden.
 (5) Der Rechtsschutzbeauftragte hat dem Bundesminister für Landesverteidigung jährlich einen Bericht über die Tätigkeit der militärischen Nachrichtendienste zu erstatten. Diesen Bericht hat der Bundesminister für Landesverteidigung dem ständigen Unterausschuss des Nationalrates zur Prüfung von nachrichtendienstlichen Maßnahmen zur Sicherung der militärischen Landesverteidigung auf dessen Verlangen im Rahmen des Auskunfts- und Einsichtsrechtes nach Art. 52a Abs. 2 B-VG zugänglich zu machen.
