@@ -5290,6 +5290,16 @@ bei der Versicherung der Fracht die Chartepartien und Konnossomente;
 (13) Der bisherige Wertansatz darf für die am Übergangsstichtag bestehenden Vermögensgegenstände und Schulden beibehalten werden.
 (14) Widersprechen Bestimmungen von Satzungen und Gesellschaftsverträgen zwingenden Bestimmungen dieses Bundesgesetzes, so gelten ab Inkrafttreten dieses Bundesgesetzes die gesetzlichen Bestimmungen.
 
+## Art. 17
+<!-- {"label":"Art. 17","id":"NOR12160289","since":"1993-07-31"} -->
+
+**Artikel XVII**
+**Änderung des Rechnungslegungsgesetzes**
+**(Anm.: aus BGBl. Nr. 532/1993, zu, dRGBl. S 219/1897)**
+Das Rechnungslegungsgesetz, BGBl. Nr. 475/1990, wird wie folgt geändert:
+Art. XI Abs. 2 wird folgender Satz angefügt:
+„Abweichend davon treten die §§ 244 bis 267 mit 1. Jänner 1995 in Kraft, sofern das Mutterunternehmen ein Kreditinstitut ist.“
+
 ## Art. 25
 <!-- {"label":"Art. 25","id":"NOR12160157","since":"1991-01-01","amended_by":"BGBl. Nr. 10/1991"} -->
 
