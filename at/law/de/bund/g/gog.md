@@ -551,6 +551,12 @@ Elektronische Eingaben und Erledigungen
 
 § 89g. Die Gerichte und Justizverwaltungsbehörden sind zur Übermittlung aller gesetzmäßig ermittelten und verarbeiteten Daten an diejenigen Empfänger im Ausland ermächtigt, welche als solche nach den bestehenden Rechtsvorschriften vorgesehen sind.
 
+## § 89h
+<!-- {"label":"§ 89h","id":"NOR12013225","since":"1990-07-01","amended_by":"BGBl. Nr. 294/1990"} -->
+
+Amtshilfe der Sozialversicherungsträger
+§ 89h. Die Sozialversicherungsträger und deren Hauptverband haben den Gerichten auf deren Ersuchen Auskünfte über verfahrenserhebliche Umstände zu erteilen; die Ersuchen und die Auskünfte haben möglichst automationsunterstützt zu erfolgen (§ 31 Abs. 3 Z 15 ASVG). Vorschriften, die für bestimmte Verfahren besonderes anordnen, bleiben unberührt.
+
 ## § 90
 <!-- {"label":"§ 90","id":"NOR12012935","since":"1989-08-01","amended_by":"BGBl. Nr. 343/1989"} -->
 
