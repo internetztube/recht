@@ -99,15 +99,15 @@ Hörfunkveranstalter
 (6) Werden mehr als 50 vH der Anteile, wie sie zum Zeitpunkt der Erteilung der Zulassung oder einer Feststellung nach diesem Absatz beim Hörfunkveranstalter bestehen, an Dritte übertragen, hat der Hörfunkveranstalter diese Übertragung der Regulierungsbehörde im Vorhinein anzuzeigen. Mehrere Übertragungen sind zusammenzurechnen. Die Regulierungsbehörde hat spätestens innerhalb einer Frist von acht Wochen ab der Anzeige festzustellen, ob unter den geänderten Verhältnissen den Bestimmungen des § 5 Abs. 2 sowie der §§ 7 bis 9 entsprochen wird. Die Zulassung ist zu widerrufen, wenn der Hörfunkveranstalter entgegen dieser Feststellung eine Übertragung der Anteile vorgenommen hat.
 
 ## § 8
-<!-- {"label":"§ 8","id":"NOR40017252","since":"2001-04-01"} -->
+<!-- {"label":"§ 8","id":"NOR40054393","since":"2004-07-31","amended_by":"BGBl. I Nr. 97/2004"} -->
 
-Ausschlussgründe
-§ 8. Eine Zulassung darf nicht erteilt werden an:
-- 1. juristische Personen des öffentlichen Rechts, mit Ausnahme von gesetzlich anerkannten Kirchen und Religionsgesellschaften und des Bundesministeriums für Landesverteidigung zum Zweck des Betriebes eines Informationssenders für Soldaten, insbesondere in einem Einsatzfall gemäß § 2 Abs. 1 lit. a bis d des Wehrgesetzes 1990, BGBl. Nr. 305,
+**Ausschlussgründe**
+§8. Eine Zulassung darf nicht erteilt werden an:
+- 1. juristische Personen des öffentlichen Rechts, mit Ausnahme von gesetzlich anerkannten Kirchen und Religionsgesellschaften und des Bundesministeriums für Landesverteidigung zum Zweck des Betriebes eines Informationssenders für Soldaten, insbesondere in einem Einsatzfall gemäß §2 Abs.1 lit.a bis d des Wehrgesetzes2001, BGBl.I Nr.146,
 - 2. Parteien im Sinne des Parteiengesetzes,
 - 3. den Österreichischen Rundfunk,
-- 4. ausländische Rechtspersonen, die den in Z 1 bis 3 genannten Rechtsträgern gleichzuhalten sind, und
-- 5. juristische Personen oder Personengesellschaften, an denen die in Z 1 bis 4 genannten Rechtsträger unmittelbar beteiligt sind.
+- 4. ausländische Rechtspersonen, die den in Z1 bis 3 genannten Rechtsträgern gleichzuhalten sind, und
+- 5. juristische Personen oder Personengesellschaften, an denen die in Z1 bis 4 genannten Rechtsträger unmittelbar beteiligt sind.
 
 ## § 9
 <!-- {"label":"§ 9","id":"NOR40017253","since":"2001-04-01"} -->
@@ -298,10 +298,10 @@ Verwaltungsstrafbestimmungen
 (5) Verwaltungsstrafen gemäß Abs. 1 bis 3 sind von der Regulierungsbehörde zu verhängen.
 
 ## § 28
-<!-- {"label":"§ 28","id":"NOR40017272","since":"2001-04-01"} -->
+<!-- {"label":"§ 28","id":"NOR40054410","since":"2004-07-31","amended_by":"BGBl. I Nr. 97/2004"} -->
 
 Widerruf der Zulassung
-§ 28. (1) Bei wiederholten oder schwer wiegenden Rechtsverletzungen durch den Hörfunkveranstalter oder wenn der Hörfunkveranstalter die in den §§ 7 bis 9 genannten Voraussetzungen nicht mehr erfüllt oder der Anzeigepflicht gemäß § 7 Abs. 6 erster Satz nicht nachgekommen ist, hat die Regulierungsbehörde von Amts wegen das Verfahren zum Entzug der Zulassung einzuleiten.
+§ 28. (1) Bei wiederholten oder schwer wiegenden Rechtsverletzungen durch den Hörfunkveranstalter oder wenn der Hörfunkveranstalter die in den §§ 7 bis 9 genannten Voraussetzungen nicht mehr erfüllt oder der Anzeigepflicht gemäß § 22 Abs. 5 erster Satz nicht nachgekommen ist, hat die Regulierungsbehörde von Amts wegen das Verfahren zum Entzug der Zulassung einzuleiten.
 (2) Das Verfahren zum Entzug der Zulassung ist weiters einzuleiten, wenn ein Veranstalter von Hörfunk den Charakter des von ihm im Antrag auf Zulassung dargestellten und in der Zulassung genehmigten Programms (§ 3 Abs. 2) wie insbesondere durch eine Änderung der Programmgattung oder eine wesentliche Änderung der Programmdauer grundlegend verändert hat.
 (3) Die Regulierungsbehörde hat eine öffentliche mündliche Verhandlung abzuhalten.
 (4) Liegt eine Rechtsverletzung im Sinne des Abs. 1 oder 2 vor, so hat die Regulierungsbehörde
@@ -344,9 +344,10 @@ Vollziehung
 (7) Die von der Privatrundfunkbehörde am 19. Dezember 2000 beschlossene und im "Amtsblatt zur Wiener Zeitung" am 27. Dezember 2000 veröffentlichte Ausschreibung von Sendelizenzen gemäß § 18 Abs. 2 Z 4 des Regionalradiogesetzes, BGBl. Nr. 506/1993, in der Fassung des Bundesgesetzes BGBl. I Nr. 51/2000 gilt als Ausschreibung der gemäß Abs. 6 zuständigen Regulierungsbehörde.
 
 ## § 33
-<!-- {"label":"§ 33","id":"NOR40023965","since":"2001-11-28","amended_by":"BGBl. I Nr. 136/2001"} -->
+<!-- {"label":"§ 33","id":"NOR40054422","since":"2004-07-31","amended_by":"BGBl. I Nr. 97/2004"} -->
 
 Inkrafttreten
 § 33. (1) Dieses Bundesgesetz tritt mit 1. April 2001 in Kraft. Mit dem Inkrafttreten dieses Bundesgesetzes tritt das Bundesgesetz, mit dem Regelungen über regionalen und lokalen Hörfunk erlassen werden, BGBl. Nr. 506/1993, in der Fassung BGBl. I Nr. 51/2000 außer Kraft.
 (2) Der Frequenznutzungsplan, BGBl. II Nr. 112/2000, tritt mit Inkrafttreten dieses Bundesgesetzes außer Kraft.
 (3) § 27 Abs. 1 bis 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 136/2001 treten mit 1. Jänner 2002 in Kraft.
+(4) Die Bestimmungen der §§ 1 Abs. 2 bis 4, 3 Abs. 3, 3 Abs. 6, 3 Abs. 7, 4, 5, 6, 7, 9 Abs. 6, 10, 11, 12 Abs. 2 bis 8, 13, 15, (Anm.: in der Aufzählung fehlt § 16) 17, 20, 21, 22, 23, 24, 25 Abs. 1, 26 Abs. 1, 27, 28 Abs. 2, 28a bis 28d, 29, 31 und 32 in der Fassung des Bundesgesetzes BGBl. I Nr. 97/2004 treten am 1. August 2004 in Kraft.
