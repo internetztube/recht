@@ -51,6 +51,13 @@ language_status: "official"
 **Übergang von Ersatzansprüchen**
 § 12. Können Personen, denen Leistungen nach diesem Bundesgesetz erbracht werden, den Ersatz des Schadens, der ihnen durch die Handlung im Sinne des § 1 Abs. 2 erwachsen ist, auf Grund anderer gesetzlicher Vorschriften beanspruchen, so geht der Anspruch auf den Bund insoweit über, als dieser Leistungen nach diesem Bundesgesetz erbringt. Für die Wirksamkeit dieses Forderungsüberganges gegenüber dem Schadenersatzpflichtigen gelten der letzte Satz des § 1395 und der erste Satz des § 1396 des allgemeinen bürgerlichen Gesetzbuches sinngemäß.
 
+## § 16
+<!-- {"label":"§ 16","id":"NOR12096413","since":"1972-09-01","amended_by":"BGBl. Nr. 330/1973"} -->
+
+**Inkrafttreten**
+§ 16. Dieses Bundesgesetz tritt am 1. September 1972 in Kraft.
+(2) Dieses Bundesgesetz ist auch anzuwenden, wenn die Handlung im Sinne des § 1 Abs. 2 vor dem Inkrafttreten dieses Bundesgesetzes, aber nach dem 25. Oktober 1955 gesetzt worden ist.
+
 ## Art. 2 § 15
 <!-- {"label":"Art. 2 § 15","id":"NOR12096411","since":"1972-09-01"} -->
 
