@@ -13,14 +13,15 @@ language_status: "official"
 # Bezirksgerichts-Organisationsgesetz für Wien
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR12014136","since":"1993-01-01","amended_by":"BGBl. Nr. 756/1992"} -->
+<!-- {"label":"§ 1","id":"NOR12016064","since":"1997-04-01","amended_by":"BGBl. Nr. 761/1996"} -->
 
 **I. Abschnitt**
 **Organisation der Bezirksgerichte in Wien**
-§ 1. Unter Bedachtnahme auf die §§ 6 und 6a sind in Wien folgende Bezirksgerichte errichtet:
+§ 1. Unter Bedachtnahme auf die §§ 6, 6a und 6b sind in Wien folgende Bezirksgerichte errichtet:
 - 1. das Bezirksgericht Innere Stadt Wien;
 - 1a. das Bezirksgericht Josefstadt;
 - 2. das Bezirksgericht Favoriten;
+- 2a. das Bezirksgericht Meidling;
 - 3. das Bezirksgericht Hietzing;
 - 4. das Bezirksgericht Fünfhaus;
 - 5. das Bezirksgericht Hernals;
@@ -28,14 +29,12 @@ language_status: "official"
 - 7. das Bezirksgericht Floridsdorf;
 - 8. das Bezirksgericht Donaustadt;
 - 9. das Bezirksgericht Liesing;
-- 10. das Bezirksgericht für Handelssachen Wien;
-- 11. das Exekutionsgericht Wien;
-- 12. das Strafbezirksgericht Wien.
+- 10. das Bezirksgericht für Handelssachen Wien.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR12014137","since":"1993-01-01","amended_by":"BGBl. Nr. 756/1992"} -->
+<!-- {"label":"§ 2","id":"NOR12016065","since":"1997-04-01","amended_by":"BGBl. Nr. 761/1996"} -->
 
-§ 2. Soweit in den §§ 3 bis 5 nichts anderes bestimmt ist, umfaßt der Sprengel
+§ 2. Soweit im § 3 nichts anderes bestimmt ist, umfaßt der Sprengel
 - 1. des Bezirksgerichtes Innere Stadt Wien die Bezirke I, III bis VI und XI; außerdem
 (Anm.: lit a aufgehoben durch BGBl. Nr. 291/1988)
   - b) in allen zivilgerichtlichen Angelegenheiten, die nach einer gesetzlichen Vorschrift dem Bezirksgericht am Sitz eines Gerichtshofes I. Instanz in Wien zugewiesen sind, den Sprengel des betreffenden Gerichtshofes;
@@ -44,8 +43,9 @@ language_status: "official"
   - e) in allen Angelegenheiten der Führung des Eisenbahnbuches, soweit es nach den am 12. März 1938 geltenden Vorschriften vom Landesgericht für Zivilrechtssachen Wien zu führen war, das nach diesen Vorschriften bestimmte Gebiet;
 - 1a. des Bezirksgerichtes Josefstadt die Bezirke VII bis IX;
 - 2. des Bezirksgerichtes Favoriten den Bezirk X;
-- 3. des Bezirksgerichtes Hietzing die Bezirke XIII und XIV;
-- 4. des Bezirksgerichtes Fünfhaus die Bezirke XII und XV;
+- 2a. des Bezirksgerichtes Meidling den Bezirk XII;
+- 3. des Bezirksgerichtes Hietzing den Bezirk XIII;
+- 4. des Bezirksgerichtes Fünfhaus die Bezirke XIV und XV;
 - 5. des Bezirksgerichtes Hernals die Bezirke XVI und XVII;
 - 6. des Bezirksgerichtes Döbling die Bezirke XVIII und XIX;
 - 7. des Bezirksgerichtes Floridsdorf die Bezirke XX und XXI;
@@ -56,17 +56,6 @@ language_status: "official"
 <!-- {"label":"§ 3","id":"NOR12011386","since":"1985-05-25"} -->
 
 § 3. Der Sprengel des Bezirksgerichtes für Handelssachen Wien umfaßt die Bezirke I bis XXIII.
-
-## § 4
-<!-- {"label":"§ 4","id":"NOR12014138","since":"1993-01-01"} -->
-
-§ 4. (1) Der Sprengel des Exekutionsgerichtes Wien umfaßt – soweit im Abs. 2 nichts anderes angeordnet ist – in allen Angelegenheiten des Exekutionsverfahrens und der Exekution zur Sicherstellung nach § 18 Z 3 und 4 EO die Bezirke X und XII bis XV.
-(2) Exekutionen nach § 349 EO sind von dem Bezirksgericht durchzuführen, in dessen Sprengel der Bestandgegenstand liegt oder die erste Exekutionshandlung vorzunehmen ist.
-
-## § 5
-<!-- {"label":"§ 5","id":"NOR12014139","since":"1993-01-01"} -->
-
-§ 5. Der Sprengel des Strafbezirksgerichtes Wien umfaßt die Bezirke X und XII bis XV.
 
 ## § 6
 <!-- {"label":"§ 6","id":"NOR12014140","since":"1993-01-01","amended_by":"BGBl. Nr. 756/1992"} -->
@@ -81,6 +70,17 @@ language_status: "official"
 
 § 6a. (1) In Wien wird das Bezirksgericht Josefstadt errichtet.
 (2) Das Bezirksgericht Josefstadt ist zur Ausübung der den Bezirksgerichten übertragenen Gerichtsbarkeit in bürgerlichen Rechtssachen, in Strafsachen (§ 9 Abs. 1 StPO) sowie zur Ausübung der den Bezirksgerichten nach § 17 EO übertragenen Gerichtsbarkeit zuständig, soweit hiezu nicht das Bezirksgericht für Handelssachen Wien, das Bezirksgericht Innere Stadt Wien oder der Jugendgerichtshof Wien berufen sind.
+
+## § 6b
+<!-- {"label":"§ 6b","id":"NOR12016066","since":"1997-04-01","amended_by":"BGBl. Nr. 761/1996"} -->
+
+§ 6b. (1) In Wien wird das Bezirksgericht Meidling errichtet.
+(2) Das Bezirksgericht Meidling ist zur Ausübung der den Bezirksgerichten übertragenen Gerichtsbarkeit in bürgerlichen Rechtssachen, in Strafsachen (§ 9 Abs. 1 StPO) sowie zur Ausübung der den Bezirksgerichten nach § 17 EO übertragenen Gerichtsbarkeit zuständig, soweit hiezu nicht das Bezirksgericht für Handelssachen Wien, das Bezirksgericht Innere Stadt Wien oder der Jugendgerichtshof Wien berufen sind.
+
+## § 6c
+<!-- {"label":"§ 6c","id":"NOR12016067","since":"1997-04-01","amended_by":"BGBl. Nr. 761/1996"} -->
+
+§ 6c. Das Exekutionsgericht Wien und das Strafbezirksgericht Wien werden aufgelassen.
 
 ## § 7
 <!-- {"label":"§ 7","id":"NOR12011390","since":"1986-01-01"} -->
@@ -148,6 +148,24 @@ language_status: "official"
 
 **(Anm.: aus BGBl. Nr. 291/1988, zu § 2, § 4 Abs. 1 und § 5, BGBl. Nr. 203/1985)**
 § 3. Bereits von dem der Kundmachung dieses Bundesgesetzes folgenden Tag an können Durchführungsverordnungen erlassen und organisatorische und personelle Maßnahmen im Zusammenhang mit den Art. I und II sowie dem § 2 Abs. 1 vorbereitet werden. Solche Verordnungen und Maßnahmen dürfen aber erst mit dem im § 1 genannten Zeitpunkt (Anm.: Das ist der 1. Jänner 1989) in Wirksamkeit gesetzt werden.
+
+## Art. 6 § 2
+<!-- {"label":"Art. 6 § 2","id":"NOR12160093","since":"1997-04-01"} -->
+
+**(Anm.: aus BGBl. Nr. 761/1996, zu den §§ 1, 2, 4, 5, 6b und 6c, BGBl. Nr. 203/1985)**
+§ 2. (1) Auf Verfahren, die bei einem nicht aufgelassenen Gericht vor dem 1. April 1997 anhängig geworden sind, ist der Art. I auch nach dem 31. März 1997 nicht anzuwenden; dies gilt auch für Verfahrenshandlungen, Entscheidungen oder Verfügungen, die nach der rechtskräftigen Beendigung dieser Verfahren etwa auch infolge einer Nichtigkeits- oder Wiederaufnahmsklage (§§ 529, 530 f. ZPO) oder einer Wiederaufnahme von Strafverfahren vorzunehmen sind oder vorgenommen werden.
+(2) Auf Exekutionsverfahren ist jedoch der Art. I auch dann anzuwenden, wenn diese Verfahren mit dem Ablauf des 31. März 1997 bereits anhängig waren.
+(3) Weiters ist der Art. I auf Unterbringungs-, Pflegschafts- und Sachwalterschaftsverfahren auch dann anzuwenden, wenn sie bereits vor dem 1. April 1997 anhängig geworden sind. Ist damit eine Änderung der Zuständigkeit verbunden, so bleibt das bisher zuständige Gericht jedoch so lange weiter zuständig, bis alle vor dem 1. April 1997 gestellten Anträge rechtskräftig erledigt worden sind; danach sind diese Verfahren dem nach dem Art. I zuständigen Gericht zu übertragen.
+
+## Art. 6 § 3
+<!-- {"label":"Art. 6 § 3","id":"NOR12160094","since":"1997-04-01"} -->
+
+**(Anm.: aus BGBl. Nr. 761/1996, zu den §§ 1, 2, 4, 5, 6b und 6c, BGBl. Nr. 203/1985)**
+§ 3. (1) Die beim Strafbezirksgericht Wien und vorbehaltlich des Abs. 2 beim Exekutionsgericht Wien vor dem 1. April 1997 anhängig gewordenen Rechtssachen gelten mit dem Tag des Inkrafttretens dieses Bundesgesetzes als an das Bezirksgericht überwiesen, das nach den neuen Bestimmungen zuständig ist.
+(2) Die beim Exekutionsgericht Wien anhängigen bürgerlichen Rechtsstreitigkeiten gelten mit dem 1. April 1997 als an das Bezirksgericht Innere Stadt Wien überwiesen. Tritt dadurch keine Änderung in der Person des Richters ein, so ist die Verhandlung nicht von neuem durchzuführen.
+(3) Die Abs. 1 und 2 sind auch anzuwenden, wenn nach der rechtskräftigen Beendigung von Verfahren, die beim Exekutionsgericht Wien beziehungsweise beim Strafbezirksgericht Wien anhängig waren, Verfahrenshandlungen, Entscheidungen oder Verfügungen etwa auch infolge einer Nichtigkeits- oder Wiederaufnahmsklage (§§ 529, 530 f. ZPO) oder einer Wiederaufnahme von Strafverfahren vorzunehmen sind oder vorgenommen werden.
+(4) Schriftsätze, die in den nach den Abs. 1 oder 2 überwiesenen Rechtssachen an das Exekutionsgericht Wien beziehungsweise an das Strafbezirksgericht Wien gerichtet werden, gelten als bei dem nunmehr zuständigen Gericht angebracht.
+(5) Die Aktenlager des Exekutionsgerichts Wien und des Strafbezirksgerichts Wien werden dem Bezirksgericht Innere Stadt Wien zugewiesen.
 
 ## Art. 7 § 2
 <!-- {"label":"Art. 7 § 2","id":"NOR12160077","since":"1993-01-01"} -->
