@@ -13,7 +13,7 @@ language_status: "official"
 # Arbeitskräfteüberlassungsgesetz
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR12117643","since":"1999-10-01","amended_by":"BGBl. I Nr. 120/1999"} -->
+<!-- {"label":"§ 1","id":"NOR40032725","since":"2002-08-01","amended_by":"BGBl. I Nr. 111/2002"} -->
 
 **Abschnitt I**
 **Allgemeine Bestimmungen**
@@ -33,7 +33,7 @@ die überlassenen Arbeitskräfte als Fachkräfte erforderlich sind und der Wert 
 - 5. die Überlassung von Arbeitskräften zwischen Konzernunternehmen innerhalb eines Konzerns im Sinne des § 15 des Aktiengesetzes 1965, BGBl. Nr. 98, und des § 115 des Gesetzes über Gesellschaften mit beschränkter Haftung, RGBl. Nr. 58/1906, sofern der Sitz und der Betriebsstandort beider Konzernunternehmen innerhalb des EWR liegt und die Überlassung nicht zum Betriebszweck des überlassenden Unternehmens gehört;
 - 6. die Überlassung von Arbeitskräften im Rahmen sozialer Dienste öffentlicher oder öffentlich geförderter Einrichtungen;
 - 7. die Überlassung von Arbeitskräften bei der Entwicklungshilfe nach dem Entwicklungshilfegesetz, BGBl. Nr. 474/1974.
-(3) Der Abschnitt III (§§ 10 bis 14) dieses Bundesgesetzes ist nur auf die bewilligungspflichtige Überlassung von Arbeitskräften anzuwenden.
+(3) Der Abschnitt III (§§ 10 bis 14) dieses Bundesgesetzes ist nur auf die reglementierte Überlassung von Arbeitskräften (§ 94 Z 72 der Gewerbeordnung 1994, BGBl. Nr. 194) anzuwenden.
 (4) § 10 Abs. 1, 3 und 4 sowie § 10a sind jedoch bei Überlassung von Arbeitskräften zwischen Konzernunternehmen (Abs. 1 Z 5) anzuwenden, sofern die Überlassung nicht nur vorübergehend erfolgt.
 
 ## § 2
@@ -158,13 +158,13 @@ die überlassenen Arbeitskräfte als Fachkräfte erforderlich sind und der Wert 
 § 12a. Der Beschäftiger von grenzüberschreitend überlassenen Arbeitskräften ist verpflichtet, in Wahrnehmung der ihm obliegenden Fürsorgepflichten die überlassenen Arbeitskräfte jeweils über die maßgeblichen Umstände der Beschäftigung zu informieren.
 
 ## § 13
-<!-- {"label":"§ 13","id":"NOR40029989","since":"2002-07-01","amended_by":"BGBl. I Nr. 68/2002"} -->
+<!-- {"label":"§ 13","id":"NOR40032726","since":"2002-08-01","amended_by":"BGBl. I Nr. 111/2002"} -->
 
 **Aufzeichnungen**
 § 13. (1) Der Überlasser hat ab Aufnahme der Überlassungtätigkeit (Anm.: richtig: Überlassungstätigkeit) laufend Aufzeichnungen über die Überlassung von Arbeitskräften zu führen.
 (2) Die Aufzeichnungen haben zu enthalten:
 - 1. Namen, Geburtsdaten, Geschlecht und Staatsbürgerschaft der überlassenen Arbeitskräfte, gegliedert nach Arbeitern und Angestellten,
-- 2. Namen der Beschäftiger und deren gesetzliche Interessenvertretung, bei Zugehörigkeit zur Landeskammer der gewerblichen Wirtschaft auch deren zuständige Fachgruppe nach der Fachgruppenordnung, BGBl. Nr. 223/1947,
+- 2. Namen der Beschäftiger und deren gesetzliche Interessenvertretung, bei Zugehörigkeit zur Landeskammer der gewerblichen Wirtschaft auch deren zuständige Fachgruppe,
 - 3. Beginn und Ende der Überlassungen für jede überlassene Arbeitskraft.
 (3) Der Überlasser hat die Aufzeichnungen gemäß Abs. 2 sowie die Ausfertigungen der Dienstzettel gemäß § 11 Abs. 4 und der Mitteilungen gemäß § 12 bis zum Ablauf von drei Jahren nach der letzten Eintragung aufzubewahren.
 (4) Der Überlasser hat der zuständigen Gewerbebehörde einmal jährlich zum Stichtag Ende Juli folgende Daten, geordnet nach den gesetzlichen Interessenvertretungen und Fachgruppen der Beschäftiger, zu übermitteln:
@@ -225,10 +225,10 @@ des Betriebes zulässig ist;
 § 16a. Auf Überlassungen innerhalb des Europäischen Wirtschaftsraumes (EWR) ist § 16 nicht anzuwenden.
 
 ## § 17
-<!-- {"label":"§ 17","id":"NOR40029991","since":"2002-07-01","amended_by":"BGBl. I Nr. 68/2002"} -->
+<!-- {"label":"§ 17","id":"NOR40032727","since":"2002-08-01","amended_by":"BGBl. I Nr. 111/2002"} -->
 
 **Anzeigepflicht**
-§ 17. (1) Der Überlasser, der gemäß § 257 Abs. 2 Z 1 der Gewerbeordnung 1994, BGBl. Nr. 194, nicht der Bewilligungspflicht unterliegt, hat die Überlassung von Arbeitskräften spätestens bis zum Ablauf des auf die erstmalige Überlassung folgenden Monates der zuständigen Gewerbebehörde anzuzeigen.
+§ 17. (1) Der Überlasser, der gemäß § 135 Abs. 2 Z 1 der Gewerbeordnung 1994 (GewO) kein reglementiertes Gewerbe gemäß § 94 Z 72 GewO ausübt, hat die Überlassung von Arbeitskräften spätestens bis zum Ablauf des auf die erstmalige Überlassung folgenden Monates der zuständigen Gewerbebehörde anzuzeigen.
 (2) Der Überlasser hat bei bewilligungsfreier Überlassung von Arbeitskräften vom Ausland nach Österreich die grenzüberschreitende Überlassung der zuständigen Gewerbebehörde vor der Arbeitsaufnahme in Österreich anzuzeigen.
 (3) Die Anzeige gemäß Abs. 2 hat folgende Angaben zu enthalten:
 - 1. Name und Anschrift des Beschäftigers,
@@ -239,10 +239,10 @@ des Betriebes zulässig ist;
 - 6. Art der Tätigkeit und Verwendung der einzelnen Arbeitskräfte.
 
 ## § 18
-<!-- {"label":"§ 18","id":"NOR12108748","since":"1994-07-01","amended_by":"BGBl. Nr. 314/1994"} -->
+<!-- {"label":"§ 18","id":"NOR40032728","since":"2002-08-01","amended_by":"BGBl. I Nr. 111/2002"} -->
 
 **Untersagung**
-§ 18. (1) Die Überlassung von Arbeitskräften durch Überlasser, die gemäß § 257 Abs. 2 der Gewerbeordnung 1994 nicht der Bewilligungspflicht unterliegen, ist zu untersagen, wenn der Überlasser die ihm auf Grund des Arbeitskräfteüberlassungsgesetzes obliegenden Verpflichtungen, insbesondere gegenüber einer Arbeitskraft, erheblich oder wiederholt verletzt hat und trotz schriftlicher Androhung der Untersagung neuerlich verletzt.
+§ 18. (1) Die Überlassung von Arbeitskräften durch Überlasser, die gemäß § 135 Abs. 2 GewO kein reglementiertes Gewerbe gemäß § 94 Z 72 GewO ausüben, ist zu untersagen, wenn der Überlasser die ihm auf Grund des Arbeitskräfteüberlassungsgesetzes obliegenden Verpflichtungen, insbesondere gegenüber einer Arbeitskraft, erheblich oder wiederholt verletzt hat und trotz schriftlicher Androhung der Untersagung neuerlich verletzt.
 (2) Die Untersagung ist nur innerhalb von sechs Monaten ab dem Zeitpunkt zulässig, in dem die zuständige Behörde von dem Sachverhalt Kenntnis erhalten hat, welcher die Untersagung rechtfertigt.
 (3) Die Verträge zwischen dem Überlasser und den überlassenen Arbeitskräften werden durch die Untersagung der Überlassung von Arbeitskräften nicht berührt. Die Untersagung bildet jedoch für die überlassenen Arbeitskräfte binnen drei Monaten ab Kenntnis einen wichtigen, vom Überlasser verschuldeten Grund zur vorzeitigen Vertragsauflösung.
 
@@ -313,6 +313,27 @@ des Betriebes zulässig ist;
 (6) § 22 Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 136/2001 tritt mit 1. Jänner 2002 in Kraft.
 (7) Die §§ 6, 13, 15, 17, 19, 20 und 21 in der Fassung des Konjunkturbelebungsgesetzes 2002, BGBl. I Nr. 68, treten mit 1. Juli 2002 in Kraft.
 (8) Die §§ 1 Abs. 3, 13 Abs. 2 Z 2, 17 Abs. 1, 18 Abs. 1 sowie die §§ 24 bis 26 in der Fassung des Bundesgesetzes BGBl. I Nr. 111/2002, treten mit dem auf die Kundmachung dieses Bundesgesetzes folgenden Monatsersten in Kraft.
+
+## § 24
+<!-- {"label":"§ 24","id":"NOR40032730","since":"2002-08-01","amended_by":"BGBl. I Nr. 111/2002"} -->
+
+**Sprachliche Gleichbehandlung**
+§ 24. Soweit in diesem Bundesgesetz personenbezogene Bezeichnungen nur in männlicher Form angeführt sind, beziehen sie sich auf Frauen und Männer in gleicher Weise.
+
+## § 25
+<!-- {"label":"§ 25","id":"NOR40032731","since":"2002-08-01","amended_by":"BGBl. I Nr. 111/2002"} -->
+
+**Verweisungen**
+§ 25. Soweit in diesem Bundesgesetz auf Bestimmungen anderer Bundesgesetze ohne Bezugnahme auf eine bestimmte Fassung verwiesen wird, sind diese in ihrer jeweils geltenden Fassung anzuwenden.
+
+## § 26
+<!-- {"label":"§ 26","id":"NOR40032732","since":"2002-08-01","amended_by":"BGBl. I Nr. 111/2002"} -->
+
+**Vollziehung**
+§ 26. Mit der Vollziehung dieses Bundesgesetzes sind betraut:
+- 1. hinsichtlich des § 7 Abs. 1 in Bezug auf das Dienstnehmerhaftpflichtgesetz der Bundesminister für Justiz;
+- 2. hinsichtlich des § 19 Abs. 2 und des § 20, soweit das Verkehrs-Arbeitsinspektorat berufen ist, der Bundesminister für Verkehr, Innovation und Technologie;
+- 3. hinsichtlich der übrigen Bestimmungen der Bundesminister für Wirtschaft und Arbeit.
 
 ## Art. 6
 <!-- {"label":"Art. 6","id":"NOR12103832","since":"1988-07-01"} -->
