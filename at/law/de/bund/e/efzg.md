@@ -203,6 +203,15 @@ Das Vermögen des Fonds ist getrennt vom sonstigen Vermögen zu verwalten. Der M
   - d) die §§ 409, 410 und 412 bis 414 mit der Maßgabe, daß hinsichtlich des Anspruches auf Leistung von Erstattungsbeträgen der Einspruch an den Landeshauptmann zusteht; eine Berufung an das Bundesministerium für soziale Verwaltung ist ausgeschlossen;
 - 4. die Bestimmungen des Achten Teiles über den Aufbau der Verwaltung.
 
+## Art. 2
+<!-- {"label":"Art. 2","id":"NOR12161247","since":"1990-06-01","amended_by":"BGBl. Nr. 408/1990"} -->
+
+**Artikel II**
+**Inkrafttreten**
+**(Anm.: aus BGBl. Nr. 300/1990, zu § 2, BGBl. Nr. 399/1974)**
+(1) Dieses Bundesgesetz tritt mit 1. Juni 1990 in Kraft.
+(2) § 2 Abs. 3a ist anzuwenden, wenn der Übergang des Unternehmens, Betriebes oder Betriebsteiles nach dem Inkrafttreten dieses Bundesgesetzes erfolgt.
+
 ## Art. 7
 <!-- {"label":"Art. 7","id":"NOR12097414","since":"1974-09-01"} -->
 
