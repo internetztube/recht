@@ -1158,47 +1158,49 @@ Reife- und Diplomprüfung
 ## § 110
 <!-- {"label":"§ 110","id":"NOR12128651","since":"1999-09-01"} -->
 
-**Abschnitt III**
-**Berufspädagogische Akademien**
-**Aufgabe der Berufspädagogischen Akademien**
-§ 110. Die Berufspädagogischen Akademien haben die Aufgabe, aufbauend auf dem Bildungsgut einer höheren Schule, einer Meisterausbildung oder auf einer gleichwertigen Befähigung Berufsschullehrer, Lehrer für den ernährungswirtschaftlichen und haushaltsökonomischen Fachunterricht an berufsbildenden mittleren und höheren Schulen, Lehrer für den technischen und gewerblichen Fachunterricht an berufsbildenden mittleren und höheren Schulen sowie Lehrer für Textverarbeitung (Computerunterstützte Textverarbeitung, Stenotypie, Phonotypie) heranzubilden, die nach Berufsgesinnung, Berufswissen und Berufskönnen geeignet sind, die Aufgaben des betreffenden Lehrberufs zu erfüllen. Ferner können die Berufspädagogischen Akademien entsprechend den unterrichtlichen Erfordernissen berufspädagogische Tatsachenforschung betreiben.
+Abschnitt II
+Akademien
+1. Berufspädagogische Akademien
+Aufgabe der Berufspädagogischen Akademien
+§ 110. Die Berufspädagogischen Akademien haben die Aufgabe,
+- 1. Personen, die eine höhere Schule, eine Meisterausbildung oder eine gleichwertige Befähigung erfolgreich abgeschlossen haben, im Rahmen einer Erstausbildung jene Berufsgesinnung sowie jenes Berufswissen und Berufskönnen zu vermitteln, das sie befähigt, den Lehrberuf des Berufsschullehrers, des Lehrers für den ernährungswirtschaftlichen und haushaltsökonomischen Fachunterricht an berufsbildenden mittleren und höheren Schulen, des Lehrers für den technischen und gewerblichen Fachunterricht an berufsbildenden mittleren und höheren Schulen sowie des Lehrers für Textverarbeitung (Computerunterstützte Textverarbeitung, Stenotypie, Phonotypie) auszuüben, und
+- 2. in Kooperation mit den Pädagogischen Instituten Personen mit abgeschlossener Erstausbildung (Z 1) in einem Aufbaustudium zur Ausübung eines zusätzlichen in Z 1 genannten Lehramtes zu befähigen oder zur Erlangung zusätzlicher Befähigungen weiterzubilden.
 
 ## § 111
 <!-- {"label":"§ 111","id":"NOR12128652","since":"1999-09-01"} -->
 
 **§ 111. Aufbau der Berufspädagogischen Akademien**
-(1) Die Ausbildung an den Berufspädagogischen Akademien umfaßt zwei bis sechs Semester.
+(1) Das Diplomstudium (Erstausbildung) an Berufspädagogischen Akademien umfasst sechs Semester.
 (2) Die Studienveranstaltungen gliedern sich in Vorlesungen, Seminare, Übungen sowie Schul- und Erziehungspraxis.
 (3) Für jede Berufspädagogische Akademie sind zur schulpraktischen Ausbildung geeignete Schulen in der erforderlichen Zahl als Besuchsschulen zu bestimmen.
 (4) Die Berufspädagogischen Akademien können in folgende Abteilungen gegliedert werden:
-- a) Abteilung für die Lehramtsausbildung für Berufsschulen,
-- b) Abteilung für die Lehramtsausbildung für den ernährungswirtschaftlichen und haushaltsökonomischen Fachunterricht,
-- c) Abteilung für den technischen und gewerblichen Fachunterricht,
-- d) Abteilung für die Lehramtsausbildung für Textverarbeitung.
-(5) An den Berufspädagogischen Akademien können Lehrgänge und Kurse zur Vorbereitung auf Erweiterungsprüfungen für allgemeinbildende und fachliche Unterrichtsgegenstände an berufsbildenden Schulen sowie für Textverarbeitung (Computerunterstützte Textverarbeitung, Stenotypie, Phonotypie) mit einer Dauer bis zu einem Jahr geführt werden. Auf diese Lehrgänge und Kurse sind die Bestimmungen der §§ 112 bis 114 nach den Erfordernissen der Ausbildung sinngemäß anzuwenden.
+- a) Abteilung für das Lehramt für Berufsschulen,
+- b) Abteilung für das Lehramt für den ernährungswirtschaftlichen und haushaltsökonomischen Fachunterricht,
+- c) Abteilung für das Lehramt für den technischen und gewerblichen Fachunterricht,
+- d) Abteilung für das Lehramt für Textverarbeitung.
+(Anm.: Abs. 5 aufgehoben durch BGBl. I Nr. 96/1999)
 (6) An den Berufspädagogischen Akademien sind Studienbibliotheken einzurichten, die der Lehrerausbildung und Lehrerfortbildung zu dienen haben.
-(7) An den einzelnen Berufspädagogischen Akademien ist ein Ständiger Ausschuß einzurichten, dem der Direktor der Berufspädagogischen Akademie, die Abteilungsvorstände, je ein von den Lehrern jeder Abteilung zu wählender Lehrervertreter sowie je ein von der Studentenvertretung jeder Abteilung zu entsendender Studentenvertreter angehört. An privaten Berufspädagogischen Akademien gehört dem Ständigen Ausschuß auch ein Vertreter des Schulerhalters an.
+(Anm.: Abs. 7 aufgehoben durch BGBl. I Nr. 96/1999)
 
 ## § 113
 <!-- {"label":"§ 113","id":"NOR12128653","since":"1999-09-01"} -->
 
 **§ 113. Aufnahmsvoraussetzungen**
-(1) Voraussetzung für die Aufnahme in eine Berufspädagogische Akademie, Abteilung für die Lehramtsausbildung für Berufsschulen, ist:
-- a) für allgemeinbildende und betriebswirtschaftliche Unterrichtsgegenstände: die erfolgreiche Ablegung der Reifeprüfung einer höheren Schule und eine einschlägige Ausbildung,
+(1) Voraussetzung für die Aufnahme in eine Berufspädagogische
+Akademie, Abteilung für das Lehramt für Berufsschulen, ist:
+- a) für allgemeinbildende und betriebswirtschaftliche
+Unterrichtsgegenstände: die erfolgreiche Ablegung der Reifeprüfung einer höheren Schule und eine einschlägige Ausbildung,
 - b) für die fachlich-theoretischen Unterrichtsgegenstände: die erfolgreiche Ablegung der Reifeprüfung einer einschlägigen höheren Schule oder die erfolgreiche Ablegung einer Reifeprüfung und einer einschlägigen Lehrabschlußprüfung sowie der erfolgreiche Abschluß der Berufsschule oder eine gleichwertige einschlägige Befähigung,
 - c) für die fachlich-praktischen Unterrichtsgegenstände: der erfolgreiche Abschluß der achten Schulstufe sowie die erfolgreiche Ablegung einer einschlägigen Meisterprüfung oder eine gleichwertige einschlägige Befähigung,
 - d) in allen Fällen: die Zurücklegung einer Berufspraxis.
-(2) Voraussetzung für die Aufnahme in eine Berufspädagogische Akademie, Abteilung für die Lehramtsausbildung für den ernährungswirtschaftlichen und haushaltsökonomischen Fachunterricht, ist die erfolgreiche Ablegung der Reifeprüfung einer höheren Schule.
-(3) Voraussetzung für die Aufnahme in eine Berufspädagogische Akademie, Abteilung für den technischen und gewerblichen Fachunterricht, ist:
+(2) Voraussetzung für die Aufnahme in eine Berufspädagogische Akademie, Abteilung für das Lehramt für den ernährungswirtschaftlichen und haushaltsökonomischen Fachunterricht, ist die erfolgreiche Ablegung der Reifeprüfung einer höheren Schule.
+(3) Voraussetzung für die Aufnahme in eine Berufspädagogische Akademie, Abteilung für das Lehramt für den technischen und gewerblichen Fachunterricht, ist:
 - a) für die fachlich-theoretischen Unterrichtsgegenstände: die erfolgreiche Ablegung einer Reifeprüfung einer einschlägigen höheren technischen oder gewerblichen Lehranstalt, wenn jedoch eine solche nicht besteht, die erfolgreiche Ablegung einer Reifeprüfung und einer einschlägigen Lehrabschlußprüfung und der erfolgreiche Abschluß der Berufsschule oder eine gleichwertige einschlägige Befähigung;
 - b) für die fachlich-praktischen Unterrichtsgegenstände: der erfolgreiche Abschluß der achten Schulstufe sowie die erfolgreiche Ablegung einer einschlägigen Meisterprüfung oder eine gleichwertige einschlägige Befähigung;
 - c) in beiden Fällen: die Zurücklegung einer Berufspraxis.
-(4) Voraussetzung für die Aufnahme in eine Berufspädagogische Akademie, Abteilung für die Lehramtsausbildung für Textverarbeitung, ist:
-- a) die erfolgreiche Ablegung der Reifeprüfung einer höheren Schule,
-- b) der Nachweis der Kenntnisse und Fertigkeiten in der Stenotypie und
-- c) die Zurücklegung einer Berufspraxis.
-(5) Der Bundesminister für Unterricht und kulturelle Angelegenheiten hat durch Verordnung festzulegen, welche Unterrichtsgegenstände jeweils zu den Fachgruppen im Sinne des Abs. 1 lit. a bis c und des Abs. 3 lit. a und b gehören und welche Mindestdauer und Art der Berufspraxis in den einzelnen Fachgruppen gemäß Abs. 1 lit. d, Abs. 3 lit. c und Abs. 4 lit. c erforderlich sind. Weiters hat der Bundesminister für Unterricht und kulturelle Angelegenheiten durch Verordnung festzulegen, welche höheren Schulen, Ausbildungen, Lehrabschlußprüfungen und Meisterprüfungen im Sinne der Abs. 1 bis 3 als einschlägig anzusehen sind und in welchen Fällen die Absolvierung eines Abiturientenlehrganges die Reifeprüfung einer einschlägigen höheren Schule ersetzt. Ferner ist festzusetzen, welche Befähigung als gleichwertig im Sinne der Abs. 1 und 3 anzusehen ist. Ebenso ist festzulegen, auf welche Weise der im Abs. 4 lit. b geforderte Nachweis der Kenntnisse und Fertigkeiten in der Stenotypie zu erbringen ist.
-(6) Für gemäß § 112 Abs. 2 verkürzte Studiengänge hat der Bundesminister für Unterricht und kulturelle Angelegenheiten zusätzlich zu den auf Grund des Abs. 5 festzulegenden Aufnahmsvoraussetzungen jene Aufnahmsvoraussetzungen festzulegen, die für die Erreichung des Ausbildungszieles bei der verkürzten Studiendauer erforderlich sind.
+(4) Voraussetzung für die Aufnahme in eine Berufspädagogische Akademie, Abteilung für das Lehramt für Textverarbeitung, ist die erfolgreiche Ablegung der Reifeprüfung einer höheren Schule.
+(5) Die Studienkommission hat in den Studienplänen für die einzelnen Lehramtsdiplomstudien auf der Grundlage der Abs. 1 bis 4 nähere Festlegungen über die Aufnahmsvoraussetzungen zu treffen.
+(Anm.: Abs. 6 aufgehoben durch BGBl. I Nr. 96/1999)
 
 ## § 114
 <!-- {"label":"§ 114","id":"NOR12128654","since":"1999-09-01","amended_by":"BGBl. I Nr. 96/1999"} -->
@@ -1214,8 +1216,8 @@ Reife- und Diplomprüfung
 ## § 115
 <!-- {"label":"§ 115","id":"NOR12128655","since":"1999-09-01"} -->
 
-**§ 115. Lehrer**
-(1) Für jede Berufspädagogische Akademie sind ein Direktor, die erforderlichen Abteilungsvorstände und die erforderlichen Lehrer zu bestellen. Für die Bestellung von Lehrbeauftragten sind die Bestimmungen des § 123 Abs. 2 anzuwenden.
+§ 115. Lehrer
+(1) Für jede Berufspädagogische Akademie sind ein Direktor sowie die erforderliche Zahl an Abteilungsleitern und Akademielehrern zu bestellen. Für die Bestellung von Lehrbeauftragten sind die Bestimmungen des § 123 Abs. 2 anzuwenden.
 (2) Die Bestimmung des § 42 Abs. 3 findet Anwendung.
 
 ## § 116
@@ -1242,10 +1244,11 @@ der Amtsdirektor des Landesschulrates, der (die) für die berufsbildenden Schule
 ## § 118
 <!-- {"label":"§ 118","id":"NOR12128657","since":"1999-09-01"} -->
 
-**Abschnitt IV.**
-**Pädagogische Akademien.**
-**§ 118. Aufgabe der Pädagogischen Akademien**
-Die Pädagogischen Akademien haben die Aufgabe, aufbauend auf dem Bildungsgut einer höheren Schule, Volksschullehrer, Hauptschullehrer, Sonderschullehrer und Lehrer für Polytechnische Schulen heranzubilden, die nach Berufsgesinnung, Berufswissen und Berufskönnen geeignet sind, die Aufgaben des Lehrberufes zu erfüllen. Ferner können die Pädagogischen Akademien entsprechend den unterrichtlichen Erfordernissen pädagogische Tatsachenforschung betreiben.
+**2. Pädagogische Akademien**
+**Aufgabe der Pädagogischen Akademien**
+§ 118. Die Pädagogischen Akademien haben die Aufgabe,
+- 1. Personen, die eine höhere Schule erfolgreich abgeschlossen haben, im Rahmen einer Erstausbildung jene Berufsgesinnung sowie jenes Berufswissen und Berufskönnen zu vermitteln, das sie befähigt, den Lehrberuf des Volksschullehrers, des Hauptschullehrers, des Sonderschullehrers und des Lehrers für Polytechnische Schulen auszuüben, und
+- 2. in Kooperation mit den Pädagogischen Instituten Personen mit abgeschlossener Erstausbildung (Z 1) in einem Aufbaustudium zur Ausübung eines zusätzlichen in Z 1 genannten Lehramtes zu befähigen oder zur Erlangung zusätzlicher Befähigungen weiterzubilden.
 
 ## § 119
 <!-- {"label":"§ 119","id":"NOR12128658","since":"1999-09-01","amended_by":"BGBl. I Nr. 96/1999"} -->
@@ -1289,7 +1292,7 @@ Sofern die Ausbildung im Diplomstudium für das Lehramt an Hauptschulen und an P
 <!-- {"label":"§ 123","id":"NOR12128660","since":"1999-09-01"} -->
 
 § 123. Lehrer
-(1) Für jede Pädagogische Akademie sind ein Direktor, ein Abteilungsvorstand für die Übungsschule sowie die erforderlichen weiteren Lehrer zu bestellen. Sofern an einer Pädagogischen Akademie neben dem Studiengang für das Lehramt an Volksschulen ein Studiengang für das Lehramt an Hauptschulen und Polytechnischen Schulen geführt wird, ist für den zuletzt genannten Studiengang ein Abteilungsvorstand zu bestellen; dieser Abteilungsvorstand kann auch mit der Betreuung eines Studienganges für das Lehramt an Sonderschulen an der betreffenden Pädagogischen Akademie betraut werden. Sofern sich die Übungsschule in eine Übungsvolksschule und eine Übungshauptschule mit jeweils mindestens paralleler Führung jeder Schulstufe gliedert, ist für die Übungsvolksschule und für die Übungshauptschule je ein Abteilungsvorstand zu bestellen; im Falle der Führung einer Übungssonderschule ist auch für diese ein eigener Abteilungsvorstand zu bestellen, sofern sie mit mindestens 8 Klassen geführt wird.
+(1) Für jede Pädagogische Akademie sind ein Direktor sowie die erforderliche Zahl an Abteilungsleitern und Akademielehrern zu bestellen.
 (2) Bei Bedarf können Unterrichtsveranstaltungen auf bestimmte oder unbestimmte Zeit Lehrbeauftragten übertragen werden. Als Lehrbeauftragte kommen Fachleute in Betracht, die nicht als Lehrer für die betreffende Schule bestellt sind. Ein Dienstverhältnis wird durch einen Lehrauftrag nicht begründet.
 (3) Der Unterricht in den Klassen der Übungsvolksschule und der Übungssonderschule mit der Volksschule vergleichbarer Organisationsform ist, von einzelnen Gegenständen abgesehen, durch Klassenlehrer zu erteilen. Der Unterricht in den Klassen der Übungshauptschule und der Übungssonderschule mit der Hauptschule vergleichbarer Organisationsform ist durch Fachlehrer zu erteilen.
 (4) Die Bestimmung des § 42 Abs. 3 findet Anwendung.
@@ -1314,12 +1317,14 @@ Der Amtsdirektor des Landesschulrates, der (die) für die Volks-, Haupt- und Son
 ## § 125
 <!-- {"label":"§ 125","id":"NOR12128662","since":"1999-09-01"} -->
 
-**Abschnitt V**
-**Pädagogische Institute**
+**3. Pädagogische Institute**
 **Aufgabe der Pädagogischen Institute**
-§ 125. (1) Die Pädagogischen Institute dienen der Fortbildung von Lehrern an in diesem Bundesgesetz geregelten Schulen, wobei auch die Vorbereitung und Prüfung für zusätzliche Befähigungen erfolgen kann. Ferner können an Pädagogischen Instituten Personen, die die Ausbildung an einer Bildungsanstalt für Kindergartenpädagogik oder Bildungsanstalt für Sozialpädagogik erfolgreich abgeschlossen haben, fortgebildet werden. Sie haben der pädagogischen Tatsachenforschung zu dienen.
-(2) An den Pädagogischen Instituten können Lehrgänge, Kurse sowie einzelne Lehrveranstaltungen, die zur Erfüllung besonderer Unterrichtszwecke dienen, abgehalten werden. Solche Lehrgänge, Kurse sowie einzelne Lehrveranstaltungen können auch außerhalb des Standortes des Pädagogischen Institutes und auch während der nach Maßgabe des Schulzeitgesetzes vorlesungsfreien Zeit veranstaltet werden.
-(3) Die Pädagogischen Institute sind Akademien (§ 3 Abs. 2 lit. b sublit. dd).
+§ 125. Die Pädagogischen Institute haben die Aufgabe,
+- 1. Personen mit abgeschlossener Erstausbildung fortzubilden,
+- 2. Unterrichtspraktikanten gemäß § 11 des Unterrichtspraktikumsgesetzes, BGBl. Nr. 145/1988, in Lehrgängen zur konkreten Einführung in die praktische Unterrichtstätigkeit und zur theoretischen und praktischen Begleitung der Unterrichtspraxis auszubilden,
+- 3. in einem Dienstverhältnis zum Bund oder zu einem Land stehende Lehrer, die eine höhere Schule, eine Meisterausbildung oder eine gleichwertige Befähigung erfolgreich abgeschlossen haben, im Rahmen des ersten Studienabschnittes der Erstausbildung auf den zweiten Studienabschnitt des betreffenden Lehramtsdiplomstudiums vorzubereiten und
+- 4. in Kooperation mit den Berufspädagogischen Akademien bzw. mit den Pädagogischen Akademien Personen mit abgeschlossener Erstausbildung in einem Aufbaustudium unter sinngemäßer Anwendung der §§ 110, 113, 114, 118, 121 und 122 zur Ausübung eines zusätzlichen Lehramtes zu befähigen oder zur Erlangung zusätzlicher Befähigungen weiterzubilden.
+Ferner können an Pädagogischen Instituten Personen, die die Ausbildung an einer Bildungsanstalt für Kindergartenpädagogik oder einer Bildungsanstalt für Sozialpädagogik erfolgreich abgeschlossen haben, fortgebildet werden.
 
 ## § 126
 <!-- {"label":"§ 126","id":"NOR12118537","since":"1993-09-01"} -->
