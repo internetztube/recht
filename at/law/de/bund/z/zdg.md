@@ -426,9 +426,9 @@ Soweit nicht ausdrücklich anderes bestimmt ist, sind Geldleistungen an den Zivi
 (5) Wird der Zivildienst nur während Bruchteilen eines Monats geleistet, so gebührt für jeden Kalendertag ein Dreißigstel der in Abs. 2 und 4 genannten Beträge. Keine Verpflichtungen bestehen für Zeiten, die in den Zivildienst nicht eingerechnet werden. Vom Bund gemäß Abs. 4 geleistete Beträge sind entsprechend zurückzuzahlen.
 
 ## § 28a
-<!-- {"label":"§ 28a","id":"NOR40014309","since":"2001-01-01","amended_by":"BGBl. I Nr. 133/2000"} -->
+<!-- {"label":"§ 28a","id":"NOR40034057","since":"2002-08-07","amended_by":"BGBl. I Nr. 114/2002"} -->
 
-§ 28. (Anm.: richtig: § 28a.) (1) Auf Antrag eines Rechtsträgers hat der Landeshauptmann über die Zugehörigkeit einer Einrichtung zu einem der in § 28 Abs. 2 bis 4 genannten Gebiete mit Bescheid zu erkennen. Bei der Anerkennung neuer Einrichtungen ist hierüber im Anerkennungsbescheid (§ 4 Abs. 1) abzusprechen.
+§ 28a. (1) Auf Antrag eines Rechtsträgers hat der Landeshauptmann über die Zugehörigkeit einer Einrichtung zu einem der in § 28 Abs. 2 bis 4 genannten Gebiete mit Bescheid zu erkennen. Bei der Anerkennung neuer Einrichtungen ist hierüber im Anerkennungsbescheid (§ 4 Abs. 1) abzusprechen.
 (2) Kommt ein Rechtsträger seiner Verpflichtung nach § 28 Abs. 1 nicht nach, so ist der Bund ermächtigt, betroffenen Zivildienstleistenden eine Aushilfe bis zur Höhe der Pauschalvergütung zu gewähren. Ansprüche von Zivildienstleistenden gegenüber dem Rechtsträger gehen in derselben Höhe auf den Bund über.
 
 ## § 31
