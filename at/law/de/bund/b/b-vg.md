@@ -695,7 +695,7 @@ Artikel 65. (1) Der Bundespräsident vertritt die Republik nach außen, empfäng
 ## Art. 66
 <!-- {"label":"Art. 66","id":"NOR12014765","since":"1994-07-09","amended_by":"BGBl. Nr. 506/1994"} -->
 
-Artikel 66. (1) Der Bundespräsident kann das ihm zustehende Recht der Ernennung von Bundesbeamten bestimmter Kategorien den zuständigen Mitgliedern der Bundesregierung übertragen.
+Artikel 66. (1) Der Bundespräsident kann das ihm zustehende Recht der Ernennung von Bundesbeamten bestimmter Kategorien den zuständigen Mitgliedern der Bundesregierung übertragen und sie ermächtigen, ihrerseits diese Befugnis für bestimmte Kategorien von Bundesbeamten an ihnen nachgeordnete Organe weiter zu übertragen.
 (2) Der Bundespräsident kann zum Abschluß bestimmter Kategorien von Staatsverträgen, die weder unter Art. 16 Abs. 1 noch unter Art. 50 fallen, die Bundesregierung oder die zuständigen Mitglieder der Bundesregierung ermächtigen; eine solche Ermächtigung erstreckt sich auch auf die Befugnis zur Anordnung, daß diese Staatsverträge durch Erlassung von Verordnungen zu erfüllen sind.
 (3) Der Bundespräsident kann zum Abschluß von Staatsverträgen nach Art. 16 Abs. 1, die weder gesetzändernd noch gesetzesergänzend sind, auf Vorschlag der Landesregierung und mit Gegenzeichnung des Landeshauptmannes die Landesregierung ermächtigen; eine solche Ermächtigung erstreckt sich auch auf die Befugnis zur Anordnung, daß dieser Staatsvertrag durch Erlassung von Verordnungen zu erfüllen ist.
 
@@ -1577,6 +1577,8 @@ Artikel151. (1) Die Art.78d und 118 Abs.8 in der Fassung des Bundesverfassungsge
 (5) Art.102 Abs.2 in der Fassung des Bundesgesetzes BGBl. Nr.532/1993 tritt mit dem 1.Jänner 1994 in Kraft.
 (Anm.: durch ein Redaktionsversehen wurde der Abs.5 ein zweites Mal vergeben)
 (8) Artikel54 in der Fassung des Bundesverfassungsgesetzes BGBl. Nr.268/1994 tritt mit 1.April 1994 in Kraft.
+(9) Art.6 Abs.2 und 3, Art.26 Abs.2, Art.41 Abs.2, Art.49b Abs.3 und Art.117 Abs.2 erster Satz in der Fassung des Bundesverfassungsgesetzes BGBl. Nr.504/1994 treten mit 1.Jänner 1995 in Kraft. In den Rechtsvorschriften des Bundes und der Länder wird mit Wirkung vom 1.Jänner 1996 der Begriff „ordentlicher Wohnsitz“ in allen seinen grammatikalischen Formen durch den Begriff „Hauptwohnsitz“ in der jeweils entsprechenden grammatikalischen Form ersetzt, sofern der Begriff „ordentlicher Wohnsitz“ nicht bis zum Ablauf des 31.Dezember 1995 durch den Begriff „Wohnsitz“ ersetzt wird; vom 1.Jänner 1996 an darf der Begriff „ordentlicher Wohnsitz“ in den Rechtsvorschriften des Bundes und der Länder nicht mehr verwendet werden; solange die Landesgesetze nicht vorsehen, daß sich das Wahlrecht zum Landtag oder zum Gemeinderat nach dem Hauptwohnsitz oder nach dem Wohnsitz bestimmt, richtet es sich nach dem odentlichen (Anm.: richtig: ordentlichen) Wohnsitz. Bis zum Vorliegen des Ergebnisses der nächsten Volkszählung nach dem genannten Inkrafttretenszeitpunkt ist für die Verteilung der Zahl der Abgeordneten auf die Wahlkreise (Wahlkörper) und auf die Regionalwahlkreise (Art.26 Abs.2) sowie die Vertretung der Länder im Bundesrat (Art.34) der nach dem Ergebnis der letzten Volkszählung festgestellte ordentliche Wohnsitz dem Hauptwohnsitz gleichzuhalten.
+(10) Art.87 Abs.3 und Art.88a in der Fassung des Bundesverfassungsgesetzes BGBl. Nr.506/1994 treten mit 1.Juli 1994 in Kraft.
 
 ## Art. 152
 <!-- {"label":"Art. 152","id":"NOR12013625","since":"1991-11-01","amended_by":"BGBl. Nr. 565/1991"} -->
