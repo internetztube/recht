@@ -175,13 +175,6 @@ und ihnen dadurch Heilungskosten erwachsen sind oder ihre Erwerbsfähigkeit gemi
 **Übergang von Ersatzansprüchen**
 § 12. Können Personen, denen Leistungen nach diesem Bundesgesetz erbracht werden, den Ersatz des Schadens, der ihnen durch die Handlung im Sinne des § 1 Abs. 2 erwachsen ist, auf Grund anderer gesetzlicher Vorschriften beanspruchen, so geht der Anspruch auf den Bund insoweit über, als dieser Leistungen nach diesem Bundesgesetz erbringt. Für die Wirksamkeit dieses Forderungsüberganges gegenüber dem Schadenersatzpflichtigen gelten der letzte Satz des § 1395 und der erste Satz des § 1396 des allgemeinen bürgerlichen Gesetzbuches sinngemäß.
 
-## § 13
-<!-- {"label":"§ 13","id":"NOR40149747","since":"2013-05-01","amended_by":"BGBl. I Nr. 59/2013"} -->
-
-**Ersatz von Leistungen der Sozial- oder Behindertenhilfe**
-§ 13. (1) Unterstützt ein Träger der Sozial- oder Behindertenhilfe auf Grund einer gesetzlichen Pflicht einen Beschädigten oder Hinterbliebenen für eine Zeit, für die ihm nachträglich Hilfe nach diesem Bundesgesetz gewährt wird, so sind dem Träger der Sozial- oder Behindertenhilfe die von diesem geleisteten Unterstützungen bis zur Höhe der nach diesem Bundesgesetz bewilligten Leistungen durch den Bund zu ersetzen.
-(2) Die Hilfe nach diesem Bundesgesetz vermindert sich um die Beträge, die zur Befriedigung des Ersatzanspruches des Trägers der Sozial- oder Behindertenhilfe aufgewendet wurden.
-
 ## § 14
 <!-- {"label":"§ 14","id":"NOR12096409","since":"1990-01-01","amended_by":"BGBl. Nr. 648/1989"} -->
 
