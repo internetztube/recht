@@ -260,10 +260,11 @@ Bewerbungsgespräche
 (5) Eine Durchschrift des Minderheitengutachtens ist unter Einhaltung der im Abs. 4 angeführten Fristen dem oder der Vorsitzenden der Aufnahmekommission zu übermitteln.
 
 ## § 30
-<!-- {"label":"§ 30","id":"NOR12105352","since":"1991-08-29","amended_by":"BGBl. Nr. 467/1991"} -->
+<!-- {"label":"§ 30","id":"NOR12106755","since":"1993-07-22","amended_by":"BGBl. Nr. 484/1993"} -->
 
-ABSCHNITT IV
-Schlußbestimmung
-§ 30. Es treten in Kraft:
+**ABSCHNITT IV**
+**Schlußbestimmung**
+§ 30. (1) Es treten in Kraft:
 - 1. die §§ 1 bis 15 mit 1. Jänner 1990,
 - 2. die §§ 16 bis 29 mit 1. September 1991.
+(2) § 21 tritt mit Ablauf des 31. August 1993 außer Kraft. § 26a samt Überschrift in der Fassung der Verordnung BGBl. Nr. 484/1993 tritt mit 1. September 1993 in Kraft.
