@@ -624,6 +624,16 @@ Jahresabschluß und Wochenausweis
 (2) Im Falle der Auflösung ist den Aktionären das eingezahlte Grundkapital zurückzuerstatten. Im übrigen gehen die Aktiven und die Passiven der Bank auf jene Stelle über, die das Notenbankgeschäft weiterführt. Diese Stelle hat insbesondere auch das aktive Personal der Bank mit allen seinen Rechten und Pflichten sowie die Pensionsverpflichtungen zu übernehmen.
 (3) Für den Tag der Übernahme ist eine Abschlußbilanz aufzustellen.
 
+## Art. 15 § 79
+<!-- {"label":"Art. 15 § 79","id":"NOR12048346","since":"1989-01-01","amended_by":"BGBl. Nr. 597/1988"} -->
+
+ARTIKEL XV
+Strafbestimmungen
+§ 79. (1) Die Fälschung oder Verfälschung der von der Oesterreichischen Nationalbank ausgegebenen Noten wird als Geldfälschung, die Fälschung oder Verfälschung aller sonstigen von der Bank ausgestellten Urkunden gleich der Fälschung oder Verfälschung öffentlicher Urkunden nach den Bestimmungen des Strafgesetzbuches bestraft.
+(2) Die Oesterreichische Nationalbank, die Banken und die öffentlichen Kassen sind verpflichtet, auf welche Weise immer in ihre Innehabung gelangte, der Fälschung oder Verfälschung verdächtige umlauffähige inländische oder ausländische Noten und Münzen zum Zwecke der Überprüfung gegen Bestätigung einzubehalten und, wenn diese sich als gefälscht oder verfälscht erweisen, ohne Ersatzleistung einzuziehen. Zur Durchführung oder Veranlassung dieser Überprüfung ist hinsichtlich Noten und ausländischer Münzen die Oesterreichische Nationalbank, hinsichtlich inländischer Münzen die Münze Österreich Aktiengesellschaft zuständig.
+(3) Als gefälscht oder verfälscht erkannte außer Kurs gesetzte Gold- und Silbermünzen können von der Oesterreichischen Nationalbank, den Banken und den öffentlichen Kassen nur eingezogen werden, wenn Ersatz des Gold- oder Silberwertes geleistet wird; sollen sie wieder ausgefolgt werden, sind sie vorher unbrauchbar zu machen.
+(4) Als gefälscht oder verfälscht erkannte umlauffähige Noten und Münzen sind stets den Sicherheitsbehörden zu übermitteln. Hievon ist die Oesterreichische Nationalbank, wenn es sich aber um inländische Münzen handelt, die Münze Österreich Aktiengesellschaft zu verständigen.
+
 ## Art. 15 § 80
 <!-- {"label":"Art. 15 § 80","id":"NOR12048347","since":"1984-02-01"} -->
 
