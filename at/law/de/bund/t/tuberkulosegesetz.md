@@ -37,12 +37,32 @@ language_status: "official"
 - a) jede Erkrankung an Tuberkulose, die der ärztlichen Behandlung oder Überwachung bedarf;
 - b) jeder Todesfall, wenn anläßlich der Totenbeschau oder Leichenöffnung festgestellt wurde, daß im Zeitpunkt des Todes eine Erkrankung nach lit. a bestanden hat.
 
+## § 4
+<!-- {"label":"§ 4","id":"NOR12131273","since":"1993-05-29","amended_by":"BGBl. Nr. 344/1993"} -->
+
+§ 4. (1) Zur Erstattung der Meldung sind verpflichtet:
+- a) jeder mit dem Erkrankungs- oder Todesfall befaßte Arzt sowie die ärztlichen Leiter von Instituten, an denen solche Ärzte beschäftigt sind;
+- b) in Krankenanstalten, Kuranstalten, Pflegeheimen und ähnlichen Einrichtungen der ärztliche Leiter bzw. der zur ärztlichen Aufsicht verpflichtete Arzt;
+- c) der Totenbeschauer oder der Prosektor;
+- d) der Leiter der militärischen Dienststelle, die zur ärztlichen Betreuung von Angehörigen des Bundesheeres (§ 1 Abs. 3 des Wehrgesetzes 1990, BGBl. Nr. 305) berufen ist.
+(2) Tierärzte, die in Ausübung ihres Berufes begründeten Verdacht auf das Vorliegen von ansteckender Tuberkulose bei Personen in der Umgebung von Tierbeständen hegen, haben dies der Bezirksverwaltungsbehörde zu melden.
+
 ## § 5
 <!-- {"label":"§ 5","id":"NOR12131274","since":"1968-07-01"} -->
 
 § 5. (1) Die Meldung ist innerhalb von drei Tagen nach Stellung der Diagnose der Bezirksverwaltungsbehörde zu erstatten, sofern sich die zur Meldung verpflichtete Person nicht davon überzeugt hat, daß der Erkrankungsfall der Bezirksverwaltungsbehörde bereits gemeldet worden ist.
 (2) Ein Todesfall im Sinne des § 3 lit. b ist von jeder zur Meldung verpflichteten Person zu melden; dies auch dann, wenn bereits eine Meldung über den vorangegangenen Krankheitsfall erfolgt ist.
 (3) Durch die vorstehenden Bestimmungen wird eine auf Grund anderer Rechtsvorschriften bestehende Meldepflicht nicht berührt.
+
+## § 6
+<!-- {"label":"§ 6","id":"NOR12131275","since":"1993-05-29","amended_by":"BGBl. Nr. 344/1993"} -->
+
+**Erhebungen und Untersuchungen über das Auftreten der Tuberkulose**
+§ 6. (1) Die Bezirksverwaltungsbehörde hat alle erforderlichen Erhebungen und Untersuchungen zur Feststellung der Krankheit oder einer Infektionsquelle sowie die nach dem Stand der medizinischen Wissenschaft erforderlichen Untersuchungen des durch die Krankheit gefährdeten Personenkreises zu veranlassen. Bei den Erhebungen ist mit der durch die Umstände gebotenen Rücksichtnahme vorzugehen.
+(2) Den von der Bezirksverwaltungsbehörde entsendeten Organen ist der Zutritt zum Kranken, Krankheitsverdächtigen oder zur Leiche und die Vornahme der für die Ermittlung über die Krankheit, den Krankheitsverdacht oder die Bazillenausscheidung erforderlichen Untersuchungen zu gestatten.
+(3) Um das Vorliegen einer Tuberkulose bei Verstorbenen festzustellen, kann die Bezirksverwaltungsbehörde die Öffnung von Leichen und die Untersuchung von Leichenteilen (sanitätsbehördliche Obduktion) anordnen, wenn der begründete Verdacht einer solchen Erkrankung besteht.
+(4) Die zur Meldung verpflichteten Personen, die Kranken, krankheitsverdächtigen und krankheitsgefährdeten Personen haben auf Befragen über alle mit der Erkrankung im Zusammenhang stehenden Umstände Auskünfte zu erteilen.
+(5) Personen, auf die sich die Erhebungen und Untersuchungen im Sinne des Abs. 1 erstrecken, sind verpflichtet, sich den erforderlichen zumutbaren ärztlichen Untersuchungen, insbesondere auch Prüfungen der Tuberkulinallergie, Röntgenuntersuchungen, Blutabnahmen und Sputumuntersuchungen, zu unterziehen und das notwendige Untersuchungsmaterial unter allfälligen Kontrollen zu liefern.
 
 ## § 7
 <!-- {"label":"§ 7","id":"NOR12131276","since":"1968-07-01"} -->
@@ -51,6 +71,14 @@ language_status: "official"
 § 7. (1) Die Bezirksverwaltungsbehörde hat die Überwachung der Kranken und Krankheitsverdächtigen unverzüglich zu verfügen. Die genannten Personen sind verpflichtet, sich den von der Bezirksverwaltungsbehörde angeordneten Kontrolluntersuchungen zu unterziehen. Von der Vornahme einer Kontrolluntersuchung ist abzusehen, wenn der Vorgeladene einen ärztlichen Befund vorlegt, der zur Erreichung des Zweckes der Überwachung ausreichend ist.
 (2) Die Überwachung ist auch nach Abschluß einer Heilbehandlung so lange fortzusetzen, bis anzunehmen ist, daß eine Konsolidierung des Prozesses eingetreten ist.
 (3) Die der Überwachung unterliegenden Personen sind verpflichtet, allen ihnen von der Bezirksverwaltungsbehörde erteilten Anweisungen für ein hygienisch einwandfreies Verhalten Folge zu leisten.
+
+## § 8
+<!-- {"label":"§ 8","id":"NOR12131277","since":"1993-05-29","amended_by":"BGBl. Nr. 344/1993"} -->
+
+**Einrichtungen der Bezirksverwaltungsbehörden**
+§ 8. (1) Die Bezirksverwaltungsbehörde hat Vorsorge zu treffen, daß geeignete, dem Stand der medizinischen Wissenschaft entsprechende Einrichtungen zur Untersuchung der Kranken, Krankheitsverdächtigen und Krankheitsgefährdeten sowie zur Überwachung und Betreuung der Kranken und Krankheitsverdächtigen vorhanden sind.
+(2) Mit den Aufgaben der Untersuchung, Überwachung und Betreuung ist ein Facharzt für Lungenkrankheiten oder, wenn ein solcher nicht zur Verfügung steht, ein anderer fachlich geeigneter Arzt zu betrauen. Dem Arzt ist zur Durchführung seiner Aufgaben entsprechend ausgebildetes Personal zuzuweisen.
+(3) Erweisen sich Maßnahmen gemäß den Abs. 1 und 2 infolge der geringen Zahl der Kranken, Krankheitsverdächtigen oder Krankheitsgefährdeten als nicht erforderlich, sind die betroffenen Personen der nächsten entsprechend ausgestatteten Bezirksverwaltungsbehörde zur Untersuchung, Überwachung und Betreuung zu überweisen.
 
 ## § 9
 <!-- {"label":"§ 9","id":"NOR12131278","since":"1968-07-01"} -->
@@ -86,6 +114,23 @@ language_status: "official"
 § 12. (1) Jedermann hat über die ihm in Ausübung seines Berufes bei Durchführung dieses Bundesgesetzes bekanntgewordenen Umstände der betroffenen Personen, insbesondere ihre persönlichen, wirtschaftlichen oder sonstigen Verhältnisse, Verschwiegenheit zu bewahren.
 (2) Die Verschwiegenheitspflicht besteht nicht, soweit eine Mitteilung nach Art und Inhalt durch Interessen der öffentlichen Gesundheitspflege oder der Rechtspflege gerechtfertigt ist. Die Verschwiegenheitspflicht besteht auch dann nicht, wenn die durch die Mitteilung berührte Person den zur Verschwiegenheit Verpflichteten davon entbunden hat.
 (3) Außer im Falle einer behördlichen Anfrage kann der zur Verschwiegenheit Verpflichtete die Erlassung eines Feststellungsbescheides darüber, ob ein öffentliches Interesse an der Offenbarung des Geheimnisses vorliegt, von der Bezirksverwaltungsbehörde verlangen.
+
+## § 13
+<!-- {"label":"§ 13","id":"NOR12131282","since":"1993-05-29","amended_by":"BGBl. Nr. 344/1993"} -->
+
+**2. ABSCHNITT**
+**Maßnahmen gegen uneinsichtige Tuberkulosekranke**
+**Belehrung**
+§ 13. (1) Ergeben die Erhebungen der Bezirksverwaltungsbehörde, daß ein an ansteckender Tuberkulose Erkrankter das ihm aufgetragene Verhalten (§ 7 Abs. 3) nicht befolgt oder der Behandlungspflicht gemäß § 2 nicht nachkommt, ist er vorzuladen. Er ist erneut anzuweisen, sich in gesundheitlicher Hinsicht einwandfrei zu verhalten. Außerdem ist er darüber zu belehren, daß er in einer Krankenanstalt angehalten werden wird, wenn er seine Pflichten weiterhin nicht erfüllen sollte. Über die Belehrung ist eine Niederschrift aufzunehmen und eine Durchschrift dem Tuberkulosekranken nachweislich auszufolgen.
+(2) Befindet sich der Tuberkulosekranke in Anstaltspflege oder ist er aus anderen Gründen gehindert, der Ladung Folge zu leisten, so ist er schriftlich im Sinne des Abs. 1 zu belehren; diese Belehrung ist ihm zu eigenen Handen (§ 21 Zustellgesetz, BGBl. Nr. 200/1982) zuzustellen.
+
+## § 14
+<!-- {"label":"§ 14","id":"NOR12131283","since":"1993-05-29","amended_by":"BGBl. Nr. 344/1993"} -->
+
+**Anhaltung**
+**Antrag**
+§ 14. (1) Verstößt ein Tuberkulosekranker auch nach der Belehrung im Sinne des § 13 gegen die ihm obliegenden Pflichten und entsteht dadurch eine Gefahr für die Gesundheit anderer Menschen, so hat die Bezirksverwaltungsbehörde beim Bezirksgericht des gewöhnlichen Aufenthaltes, in Ermangelung eines solchen des Aufenthaltes des Kranken die Feststellung der Zulässigkeit seiner Anhaltung in einer Krankenanstalt zu beantragen.
+(2) Ist der Tuberkulosekranke alkoholkrank und würde sonst der Zweck der Anhaltung voraussichtlich gefährdet werden, so hat die Bezirksverwaltungsbehörde auch die Feststellung zu beantragen, daß die Öffnung der während der Anhaltung an den Kranken gerichteten Postsendungen, in denen nach ihrem Umfang und Gewicht Getränke enthalten sein können, und die Beschlagnahme der in diesen befindlichen alkoholischen Getränke zulässig ist.
 
 ## § 15
 <!-- {"label":"§ 15","id":"NOR12131284","since":"1973-10-01","amended_by":"BGBl. Nr. 372/1973"} -->
@@ -156,6 +201,20 @@ language_status: "official"
 **Sonderbestimmungen für Angehörige des Bundesheeres**
 § 22. Die Durchführung der nach den Bestimmungen dieses Hauptstückes durch die Bezirksverwaltungsbehörde zu treffenden Maßnahmen obliegt, soweit sie Angehörige des Bundesheeres betreffen, den militärischen Dienststellen, die zur ärztlichen Betreuung dieser Personen berufen sind.
 
+## § 23
+<!-- {"label":"§ 23","id":"NOR12131292","since":"1993-05-29","amended_by":"BGBl. Nr. 344/1993"} -->
+
+**II. HAUPTSTÜCK**
+**Vorbeugung gegen Tuberkulose**
+**Reihenuntersuchungen**
+§ 23. (1) Zur Erfassung unbekannter Tuberkulosefälle hat der Landeshauptmann für bestimmte Personengruppen gezielte Reihenuntersuchungen durch Verordnung festzusetzen.
+(2) Durch die Verordnung nach Abs. 1 ist zu bestimmen:
+- a) der Zeitpunkt und der Ort der Reihenuntersuchung nach Maßgabe des zur Verfügung stehenden Personals sowie der organisatorischen und technischen Einrichtungen;
+- b) der jeweils zu untersuchende Personenkreis unter Berücksichtigung der Personen, die nicht einer regelmäßigen gesundheitlichen Kontrolle unterliegen und bei denen nach den Erfahrungen der medizinischen Wissenschaft die erhöhte Gefahr einer unbekannten Tuberkuloseerkrankung besteht.
+(3) Die Gemeinden sind verpflichtet, für die Reihenuntersuchung die erforderlichen Räume zur Verfügung zu stellen und bei der Erfassung des zu untersuchenden Personenkreises mitzuwirken.
+(4) Hinsichtlich der Angehörigen des Bundesheeres (§ 1 des Wehrgesetzes) werden die Reihenuntersuchungen auf Anordnung des Bundesministeriums für Landesverteidigung von den militärischen Dienststellen durchgeführt. Falls die im Bundesheer für die Durchführung der Reihenuntersuchungen zur Verfügung stehenden Einrichtungen nicht ausreichen, werden diese Reihenuntersuchungen im Einvernehmen mit den Bezirksverwaltungsbehörden unter Heranziehung der diesen Behörden zur Verfügung stehenden Einrichtungen durchgeführt.
+(5) Die Reihenuntersuchung hat bei Personen nach vollendetem 14. Lebensjahr jedenfalls in der Anfertigung einer Röntgenaufnahme der Lunge zu bestehen.
+
 ## § 24
 <!-- {"label":"§ 24","id":"NOR12131293","since":"1968-07-01"} -->
 
@@ -194,11 +253,29 @@ vorweist.
 (3) Ergibt die Untersuchung der in Abs. 1 genannten Personen, daß für deren Umgebung die Gefahr der Ansteckung mit Tuberkulose besteht, ist diesen Personen der Besuch der Schule bzw. die Dienstleistung an der Schule für die Dauer des Bestehens dieser Gefahr nicht gestattet.
 (4) Die Bestimmungen der Abs. 1 und 3 gelten sinngemäß auch für Kindergärten, Heime, Anstalten und ähnliche Einrichtungen, in denen Minderjährige untergebracht sind.
 
+## § 29
+<!-- {"label":"§ 29","id":"NOR12131298","since":"1993-05-29"} -->
+
+§ 29. (1) Die Organe der Universitäten und Hochschulen künstlerischer Richtung haben deren Angehörige einschließlich der Studierenden, die Erscheinungen aufweisen, die den Verdacht auf das Vorliegen einer tuberkulösen Erkrankung erwecken, anzuweisen, sich einer ärztlichen Untersuchung zu unterziehen.
+(2) Ergibt die Untersuchung, daß für die Umgebung die Gefahr einer Ansteckung mit Tuberkulose besteht, so ist den im Abs. 1 genannten Personen die Erfüllung ihrer dienstlichen Aufgaben bzw. der Besuch der Lehrveranstaltungen an den Universitäten und Hochschulen künstlerischer Richtung zu untersagen.
+
 ## § 30
 <!-- {"label":"§ 30","id":"NOR12131299","since":"1968-07-01"} -->
 
 **Sonderbestimmungen für Angehörige des Bundesheeres**
 § 30. Die Durchführung der nach den Bestimmungen der §§ 26 bis 28 hinsichtlich der Angehörigen des Bundesheeres (§ 1 des Wehrgesetzes) zu treffenden Maßnahmen obliegt den militärischen Dienststellen, die zur ärztlichen Betreuung dieser Personen berufen sind, im Einvernehmen mit den Bezirksverwaltungsbehörden.
+
+## § 31
+<!-- {"label":"§ 31","id":"NOR12131300","since":"1993-05-29"} -->
+
+§ 31. (Anm.: Aufgehoben durch BGBl. Nr. 344/1993.)
+
+## § 32
+<!-- {"label":"§ 32","id":"NOR12131301","since":"1993-05-29"} -->
+
+§ 32. (1) Personen, die in Einrichtungen, die sich mit der Untersuchung oder Bekämpfung von Tuberkulose beschäftigen, in ihrem Beruf oder während ihrer Berufsausbildung einer überdurchschnittlichen Ansteckungsgefahr mit Tuberkulose ausgesetzt sind, haben sich vor Beginn ihrer Tätigkeit einer Röntgenuntersuchung der Lunge mit Film sowie einer Prüfung der Tuberkulinallergie zu unterziehen.
+(2) Personen, die keine positive Tuberkulinreaktion aufweisen, ist die Möglichkeit einer Schutzimpfung gegen Tuberkulose anzubieten.
+(3) Die Röntgenuntersuchung ist jährlich sowie bei Abschluß der Tätigkeit zu wiederholen.
 
 ## § 33
 <!-- {"label":"§ 33","id":"NOR12131302","since":"1968-07-01"} -->
@@ -218,6 +295,11 @@ vorweist.
 
 **Vergütung der Reisekosten**
 § 35. Personen, die Untersuchungen gemäß den §§ 6, 7, 23, 26, 27 und 32 unterzogen werden, haben Anspruch auf Vergütung der notwendigen Reisekosten. Hiebei sind die Bestimmungen des Gebührenanspruchsgesetzes über die Reisekosten der Zeugen sinngemäß anzuwenden. Der Vergütungsanspruch ist bei sonstigem Ausschluß binnen zwei Wochen nach Abschluß der Untersuchung bei der Bezirksverwaltungsbehörde geltend zu machen.
+
+## § 36
+<!-- {"label":"§ 36","id":"NOR12131305","since":"1993-05-29"} -->
+
+§ 36. (Anm.: Aufgehoben durch BGBl. Nr. 344/1993.)
 
 ## § 37
 <!-- {"label":"§ 37","id":"NOR12131306","since":"1992-01-11","amended_by":"BGBl. Nr. 17/1992"} -->
@@ -246,6 +328,12 @@ vorweist.
 (3) Sofern mit der Behandlung Reise- oder Transportkosten verbunden sind, sind diese nach Maßgabe der Bestimmungen des § 35 zu ersetzen; bei Erkrankten unter 16 Jahren auch für eine Begleitperson.
 (4) (Anm.: Aufgehoben durch BGBl. Nr. 17/1992.)
 
+## § 40
+<!-- {"label":"§ 40","id":"NOR12131309","since":"1993-05-29"} -->
+
+§ 40. (1) Ärztliche Hilfe (§ 39 Abs. 1 lit. a) durch praktische Ärzte und Fachärzte ist durch Abschluß von Verträgen zwischen dem Bundesminister für Gesundheit und Umweltschutz und der örtlich zuständigen Ärztekammer sicherzustellen.
+(2) Zum Zeitpunkt des Inkrafttretens dieses Bundesgesetzes bestehende derartige Verträge gelten als Verträge im Sinne des Abs. 1.
+
 ## § 45
 <!-- {"label":"§ 45","id":"NOR12131314","since":"1992-01-11","amended_by":"BGBl. Nr. 17/1992"} -->
 
@@ -253,6 +341,32 @@ vorweist.
 (2) Die Träger der Sozialversicherung, die Krankenfürsorgeanstalten und die gesetzlichen Interessenvertretungen sind zur Erteilung der zur Vollziehung dieses Hauptstückes notwendigen Auskünfte verpflichtet.
 (3) Die Entscheidung auf Übernahme von Behandlungskosten obliegt dem Landeshauptmann. Gegen den Bescheid des Landeshauptmannes ist eine Berufung an den Bundesminister für Gesundheit, Sport und Konsumentenschutz zulässig.
 (4) Bescheide, mit denen entgegen diesem Hauptstück Behandlungskosten übernommen wurden, leiden an einem mit Nichtigkeit bedrohten Fehler (§ 68 Abs. 4 Z 4 AVG).
+
+## § 47
+<!-- {"label":"§ 47","id":"NOR12131316","since":"1993-05-29","amended_by":"BGBl. Nr. 344/1993"} -->
+
+IV. HAUPTSTÜCK
+Bestreitung der Kosten
+§ 47. (1) Vom Bund sind zu tragen:
+- 1. die Kosten der in Bundesstaatlichen Untersuchungsanstalten gemäß den §§ 6, 26 und 27 vorgenommenen Untersuchungen,
+- 2. die Kosten der Schutzimpfungen nach § 32 Abs. 2,
+- 3. die Kosten der Desinfektion gemäß § 33, einschließlich der Entschädigung für die dabei beschädigten oder vernichteten Gegenstände gemäß § 34,
+- 4. die Reisekosten gemäß § 35 und
+- 5. die Behandlungskosten gemäß den §§ 37 bis 45.
+(2) Über Ansprüche, die nach Abs. 1 Z 1, 2, 3 und 5 erhoben werden, entscheidet der Landeshauptmann, über Ansprüche nach Abs. 1 Z 4 entscheidet die Bezirksverwaltungsbehörde.
+(3) Die Gemeinden haben für die Kosten der ihnen gemäß § 23 Abs. 3 obliegenden Aufgaben einschließlich der Betriebskosten der für die Reihenuntersuchung benützten Räume aufzukommen.
+
+## § 48
+<!-- {"label":"§ 48","id":"NOR12131317","since":"1993-05-29","amended_by":"BGBl. Nr. 344/1993"} -->
+
+V. HAUPTSTÜCK
+Strafbestimmungen
+§ 48. Wer durch Handlungen oder Unterlassungen
+- a) den in den Bestimmungen der §§ 4, 5, 6, 7, 11, 12, 24, 26, 27, 28, 29, 32 und 33 enthaltenen Geboten und Verboten oder
+- b) den auf Grund der in lit. a angeführten Bestimmungen erlassenen behördlichen Geboten oder Verboten oder
+- c) den Geboten oder Verboten, die in den auf Grund dieses Bundesgesetzes erlassenen Verordnungen enthalten sind, zuwiderhandelt oder
+- d) in Verletzung seiner Fürsorgepflichten nicht dafür Sorge trägt, daß die seiner Fürsorge und Obhut unterstellte Person sich einer auf Grund dieses Bundesgesetzes oder auf Grund einer nach diesem Bundesgesetz erlassenen Verordnung angeordneten Untersuchung unterzieht,
+macht sich, sofern die Tat nicht mit gerichtlicher Strafe bedroht ist, einer Verwaltungsübertretung schuldig und ist mit Geldstrafe bis zu 20.000 S oder mit Arrest bis zu vier Wochen zu bestrafen.
 
 ## § 49
 <!-- {"label":"§ 49","id":"NOR12131318","since":"1992-01-11","amended_by":"BGBl. Nr. 17/1992"} -->
@@ -284,6 +398,11 @@ vorweist.
 § 53. (1) Die Bezirksverwaltungsbehörden können sich zur Besorgung der ihnen gemäß § 8 obliegenden Aufgaben bestehender Einrichtungen anderer Rechtsträger weiterhin bedienen, sofern dies im Zeitpunkt des Inkrafttretens dieses Bundesgesetzes bereits geschieht.
 (2) Wurden die im § 8 Abs. 2 genannten Aufgaben im Zeitpunkt des Inkrafttretens dieses Bundesgesetzes durch einen Arzt besorgt, der kein Facharzt für Lungenkrankheiten ist, können sich die Bezirksverwaltungsbehörden weiterhin dieses Arztes bedienen.
 
+## § 53a
+<!-- {"label":"§ 53a","id":"NOR12131323","since":"1993-05-29","amended_by":"BGBl. Nr. 344/1993"} -->
+
+§ 53a. Soweit dieses Bundesgesetz auf andere Bundesgesetze verweist, sind diese in ihrer jeweils geltenden Fassung anzuwenden.
+
 ## § 54
 <!-- {"label":"§ 54","id":"NOR12131324","since":"1968-07-01"} -->
 
@@ -296,6 +415,20 @@ vorweist.
 - 1. die Bestimmungen der Verordnung vom 8. September 1942, Deutsches RGBl. I S. 549, und die zu dieser ergangenen Runderlässe des Reichsministers des Innern,
 - 2. § 1a des Epidemiegesetzes 1950, BGBl. Nr. 186.
 (2) Mit dem Inkrafttreten der entsprechenden, auf Grund des zweiten Hauptstückes dieses Bundesgesetzes erlassenen Verordnungen, treten die Bestimmungen des Runderlasses des Reichsministers des Inneren vom 30. April 1942, Zl. IV g 330/42-5508, MBliV. S. 951 (Schulseuchen-Erlaß), soweit sie sich auf die Tuberkulose beziehen, außer Wirksamkeit.
+
+## § 56
+<!-- {"label":"§ 56","id":"NOR12131326","since":"1993-05-29","amended_by":"BGBl. Nr. 344/1993"} -->
+
+§ 56. Mit der Vollziehung
+- 1. des § 4 Abs. 1 lit. d und des ersten Satzes des § 23 Abs. 4 ist der Bundesminister für Landesverteidigung, der §§ 22 und 30 sowie des zweiten Satzes des § 23 Abs. 4 der Bundesminister für Landesverteidigung im Einvernehmen mit dem Bundesminister für Gesundheit, Sport und Konsumentenschutz,
+- 2. der §§ 14 bis 20 ist der Bundesminister für Justiz im Einvernehmen mit dem Bundesminister für Gesundheit, Sport und Konsumentenschutz,
+- 3. der §§ 26 und 27, soweit sie sich auf den Antritt und die Ausübung von Gewerben beziehen, ist der Bundesminister für Gesundheit, Sport und Konsumentenschutz im Einvernehmen mit dem Bundesminister für wirtschaftliche Angelegenheiten,
+- 4. des § 28 ist, soweit es sich um land- und forstwirtschaftliche Schulen handelt, der Bundesminister für Gesundheit, Sport und Konsumentenschutz im Einvernehmen mit dem Bundesminister für Land- und Forstwirtschaft, soweit es sich nicht um land- und forstwirtschaftliche Schulen handelt, der Bundesminister für Gesundheit, Sport und Konsumentenschutz im Einvernehmen mit dem Bundesminister für Unterricht und Kunst,
+- 5. des § 29 ist der Bundesminister für Gesundheit, Sport und Konsumentenschutz im Einvernehmen mit dem Bundesminister für Wissenschaft und Forschung,
+- 6. des § 51 ist der Bundesminister für Finanzen, hinsichtlich der Verwaltungsabgaben des Bundes die Bundesregierung,
+- 7. des § 51 Abs. 2 ist der Bundesminister für Justiz,
+- 8. aller übrigen Bestimmungen ist der Bundesminister für Gesundheit, Sport und Konsumentenschutz
+betraut.
 
 ## Art. 2
 <!-- {"label":"Art. 2","id":"NOR12161698","since":"1992-01-11","amended_by":"BGBl. Nr. 344/1993"} -->
