@@ -1,0 +1,1012 @@
+---
+title: "Arbeits- und Sozialgerichtsgesetz"
+short: "ASGG"
+type: "bundesgesetze"
+first_published: "BGBl. Nr. 104/1985"
+source_id: "10000813"
+country: "at"
+level: "bund"
+language: "de"
+language_status: "official"
+---
+
+# Arbeits- und Sozialgerichtsgesetz
+
+## § 1
+<!-- {"label":"§ 1","id":"NOR12011261","since":"1987-01-01"} -->
+
+**ERSTES HAUPTSTÜCK**
+**Einrichtung der Arbeits- und Sozialgerichtsbarkeit**
+§ 1. Dieses Bundesgesetz ist auf Arbeitsrechtssachen nach § 50 und Sozialrechtssachen nach § 65 anzuwenden, soweit nichts anderes angeordnet ist.
+
+## § 2
+<!-- {"label":"§ 2","id":"NOR12011262","since":"1987-01-01"} -->
+
+§ 2. (1) Zur Entscheidung über Arbeits- und Sozialrechtssachen sind die ordentlichen Gerichte berufen; soweit nichts anderes angeordnet ist, sind die für die Gerichtsbarkeit in bürgerlichen Rechtssachen geltenden Vorschriften anzuwenden.
+(2) In Wien wird ein Gerichtshof erster Instanz errichtet, der die Bezeichnung „Arbeits- und Sozialgericht Wien“ führt.
+(3) Der Sprengel des Arbeits- und Sozialgerichts Wien umfaßt das Gebiet des Sprengels des Landesgerichts für Zivilrechtssachen Wien.
+(4) Soweit nichts anderes angeordnet ist, sind die Vorschriften für die Landes- und Kreisgerichte auch auf das Arbeits- und Sozialgericht Wien anzuwenden.
+
+## § 3
+<!-- {"label":"§ 3","id":"NOR12011263","since":"1987-01-01"} -->
+
+**ZWEITES HAUPTSTÜCK**
+**I. Abschnitt – Zuständigkeit**
+**1. Sachliche Zuständigkeit**
+§ 3. In erster Instanz sind die Landes- und Kreisgerichte, für den Sprengel des Landesgerichts für Zivilrechtssachen Wien das Arbeits- und Sozialgericht Wien zur Entscheidung in Arbeits- und Sozialrechtssachen zuständig.
+
+## § 4
+<!-- {"label":"§ 4","id":"NOR12011264","since":"1987-01-01"} -->
+
+**2. Örtliche Zuständigkeiten**
+**1. Unterabschnitt – Arbeitsrechtssachen**
+§ 4. (1) Für die im § 50 Abs. 1 genannten Rechtsstreitigkeiten ist nach Wahl des Klägers örtlich zuständig
+- 1. in den Fällen der Z 1 bis 3 auch das Gericht, in dessen Sprengel
+  - a) der Arbeitnehmer seinen Wohnsitz oder gewöhnlichen Aufenthalt während des Arbeitsverhältnisses hat oder wo er ihn im Zeitpunkt der Beendigung des Arbeitsverhältnisses hatte,
+  - b) das Unternehmen seinen Sitz hat,
+  - c) regelmäßig wenigstens ein Teil der Arbeit zu leisten ist oder, sofern das Arbeitsverhältnis beendet ist, zuletzt zu leisten war oder
+  - d) das Entgelt zu zahlen ist oder, sofern das Arbeitsverhältnis beendet ist, zuletzt zu zahlen war;
+- 2. in den Fällen der Z 4 nur das Gericht, in dessen Sprengel
+  - a) die juristische Person ihren Sitz hat,
+  - b) die Ruhegenüsse oder sonstigen Leistungen auszuzahlen sind oder
+  - c) der Kläger seinen Wohnsitz oder gewöhnlichen Aufenthalt hat;
+- 3. in den Fällen der Z 5 und 6 nur das Gericht, in dessen Sprengel
+  - a) die Bauarbeiter-Urlaubskasse beziehungsweise die Gehaltskasse ihren Sitz oder
+  - b) der Kläger seinen Wohnsitz oder gewöhnlichen Aufenthalt hat.
+(2) Das Wahlrecht des Klägers nach Abs. 1 besteht auch in den Fällen, in denen die Rechtsstreitigkeit von einer im § 52 genannten Person geführt wird.
+
+## § 5
+<!-- {"label":"§ 5","id":"NOR12011265","since":"1987-01-01"} -->
+
+§ 5. (1) Für die im § 50 Abs. 2 genannten Rechtsstreitigkeiten, die sich auf den Zentralbetriebsrat oder den Zentralbetriebsratsfonds beziehen, ist nur das Gericht örtlich zuständig, in dessen Sprengel das Unternehmen seinen Sitz hat.
+(2) Sonst ist für die im § 50 Abs. 2 genannten Rechtsstreitigkeiten nur das Gericht örtlich zuständig, in dessen Sprengel sich der Betrieb befindet, auf den sich die Rechtsstreitigkeit bezieht.
+
+## § 6
+<!-- {"label":"§ 6","id":"NOR12011266","since":"1987-01-01"} -->
+
+§ 6. Ist im Inland keiner der in den §§ 4 und 5 genannten Gerichtsstände gegeben, so ist auch das Gericht örtlich zuständig, in dessen Sprengel sich eine Zweigniederlassung des Unternehmens befindet.
+
+## § 7
+<!-- {"label":"§ 7","id":"NOR12011267","since":"1987-01-01"} -->
+
+2. Unterabschnitt - Sozialrechtssachen
+§ 7. (1) Für die im § 65 Abs. 1 Z 1, 2, 4 bis 6 und 8 genannten Rechtsstreitigkeiten ist nur das Gericht örtlich zuständig, in dessen Sprengel der Wohnsitz oder gewöhnliche Aufenthalt des Versicherten liegt.
+(2) Hat der Versicherte keinen Wohnsitz oder gewöhnlichen Aufenthalt im Inland, so ist nur das Gericht örtlich zuständig, in dessen Sprengel der Sitz des Beklagten liegt.
+(3) Verlegt der Versicherte während des Verfahrens, jedoch vor Schluß der mündlichen Streitverhandlung erster Instanz im Inland seinen Wohnsitz (gewöhnlichen Aufenthalt), sodaß er im Sprengel des angerufenen Gerichts weder Wohnsitz noch gewöhnlichen Aufenthalt hat, so geht, wenn er dies geltend macht (§ 38 Abs. 3), die Zuständigkeit auf das Gericht des neuen Wohnsitzes (gewöhnlichen Aufenthalts) über.
+(4) Für die im § 65 Abs. 1 Z 3 genannten Rechtsstreitigkeiten ist nur das Gericht örtlich zuständig, in dessen Sprengel der Sitz des Klägers, für die im § 65 Abs. 1 Z 7 genannten Rechtsstreitigkeiten nur das Gericht, in dessen Sprengel der Sitz des Beklagten liegt.
+
+## § 8
+<!-- {"label":"§ 8","id":"NOR12011268","since":"1987-01-01"} -->
+
+**3. Gerichtsstand des Zusammenhanges**
+§ 8. (1) Wenn bei einem nach den §§ 4 bis 6 zuständigen Gericht eine Arbeitsrechtssache anhängig ist oder gleichzeitig anhängig gemacht wird, so kann, wenn mindestens eine Person in beiden Rechtsstreitigkeiten Partei ist, bei demselben Gericht – ohne Rücksicht auf die §§ 4 bis 6 – ein damit im tatsächlichen oder rechtlichen Zusammenhang stehender Anspruch nach § 50 eingeklagt werden.
+(2) Unter diesen Voraussetzungen kann bei dem im Abs. 1 bezeichneten Gericht auch ein anderer zivilrechtlicher Anspruch zwischen einem Arbeitgeber und einem Arbeitnehmer, zwischen einem Arbeitgeber und einem Dritten oder einem Arbeitnehmer und einem Dritten eingeklagt werden, sofern für die Geltendmachung dieses Anspruchs nicht eine ausschließliche Zuständigkeit eines anderen Gerichts gegeben ist, die auch durch eine Parteienvereinbarung nicht geändert werden könnte.
+
+## § 9
+<!-- {"label":"§ 9","id":"NOR12011269","since":"1987-01-01"} -->
+
+4. Zuständigkeits- und Schiedsgerichtsvereinbarungen
+§ 9. (1) In Arbeits- und Sozialrechtssachen kann durch Parteienvereinbarung die sachliche Zuständigkeit nicht, die örtliche Zuständigkeit nur für einen bestimmten einzelnen Rechtsstreit der im § 50 Abs. 1 Z 1 bis 3 genannten Art sowie für besondere Feststellungsverfahren nach § 54 Abs. 1 geändert werden.
+(2) Eine Vereinbarung der Parteien, wonach ein Rechtsstreit durch einen oder mehrere Schiedsrichter entschieden werden soll, ist in Arbeitsrechtssachen nach § 50 Abs. 2 und in Sozialrechtssachen unwirksam; in Arbeitsrechtssachen nach § 50 Abs. 1 ist eine solche Vereinbarung nur für bereits entstandene Streitigkeiten wirksam; zur Aufhebung von Schiedssprüchen ist das zuständige Landes(Kreis)gericht als Arbeits- und Sozialgericht (§ 36) berufen.
+
+## § 10
+<!-- {"label":"§ 10","id":"NOR12011270","since":"1987-01-01"} -->
+
+**II. Abschnitt – Besondere Organisationsbestimmungen**
+**Ausübung der Arbeits- und Sozialgerichtsbarkeit**
+§ 10. (1) Soweit nichts anderes angeordnet ist, wird die Arbeits- und Sozialgerichtsbarkeit in Senaten ausgeübt.
+(2) Die Senate sind aus Richtern und fachkundigen Laienrichtern zusammenzusetzen; ein Richter hat den Vorsitz zu führen.
+
+## § 11
+<!-- {"label":"§ 11","id":"NOR12011271","since":"1987-01-01"} -->
+
+Zusammensetzung der Senate und die allgemeinen Aufgaben des
+Vorsitzenden
+§ 11. (1) Die Senate der Landes(Kreis)gerichte haben sich aus einem Richter und zwei fachkundigen Laienrichtern, die Senate der Oberlandesgerichte und die einfachen Senate des Obersten Gerichtshofs (§ 6 des Bundesgesetzes über den Obersten Gerichtshof, BGBl. Nr. 328/1968) aus drei Richtern und zwei fachkundigen Laienrichtern zusammenzusetzen.
+(2) Der Dreiersenat des Obersten Gerichtshofs hat sich ausschließlich aus drei Richtern, der verstärkte Senat aus sieben Richtern und vier fachkundigen Laienrichtern (§§ 7 und 8 des Bundesgesetzes über den Obersten Gerichtshof) zusammenzusetzen.
+(3) Der § 7a Abs. 1 und 2 JN, RGBl. Nr. 111/1895, ist nicht anzuwenden; die sonstigen Bestimmungen über die Aufgaben des Vorsitzenden bleiben unberührt.
+
+## § 12
+<!-- {"label":"§ 12","id":"NOR12011272","since":"1987-01-01"} -->
+
+**Grundsätze der Senatsbildung**
+§12. (1) Die für die jeweilige Rechtsstreitigkeit zuzuziehenden fachkundigen Laienrichter werden durch ihre Ladung vom Vorsitzenden bestimmt; vorbehaltlich des Abs.3 zweiter Halbsatz haben sie je zur Hälfte dem Kreis der Arbeitgeber und dem der Arbeitnehmer anzugehören.
+(2) In Arbeitsrechtssachen sollen die fachkundigen Laienrichter den Berufsgruppen der an der Rechtsstreitigkeit beteiligten Parteien angehören.
+(3) In Sozialrechtssachen sollen die fachkundigen Laienrichter den Berufsgruppen der Versicherten und ihrer Arbeitgeber angehören, wenn im Einzelfall besondere Kenntnisse bezüglich der Berufsausübung der Versicherten von Bedeutung sein können; in Streitsachen nach dem Gewerblichen Sozialversicherungsgesetz, BGBl. Nr.560/1978, dem Bauern-Sozialversicherungsgesetz, BGBl. Nr.559/1978, dem Bundesgesetz über die Sozialversicherung freiberuflich selbständig Erwerbstätiger, BGBl. Nr.624/1978, dem Bundesgesetz über die Gewährung der Leistung der Betriebshilfe (des Wochengeldes) an Mütter, die in der gewerblichen Wirtschaft oder in der Land- und Forstwirtschaft selbständig erwerbstätig sind, BGBl. Nr.359/1982, und - wenn der Kläger ein Notar ist - nach dem Notarversicherungsgesetz1972, BGBl. Nr.66, haben alle fachkundigen Laienrichter dem Kreis der Arbeitgeber anzugehören.
+(4) Aus den für den Kreis der Arbeitgeber oder Arbeitnehmer beziehungsweise für eine Berufsgruppe gewählten (entsandten) fachkundigen Laienrichtern sollen diese vom Vorsitzenden für die verschiedenen Rechtsstreitigkeiten in abwechselnder Folge bestimmt werden, wobei auf die Einfachheit, Raschheit und Zweckmäßigkeit des einzelnen Verfahrens sowie - besonders in den Fällen des §35 Abs.7 und 9 - auf den Wohnsitz, gewöhnlichen Aufenthalt oder Beschäftigungsort der fachkundigen Laienrichter und auf ihre Heranziehung in möglichst gleichem Ausmaß Bedacht zu nehmen ist.
+(5) Sind für eine Berufsgruppe keine fachkundigen Laienrichter gewählt (entsandt) oder stehen sie nicht ohne Schwierigkeiten zur Verfügung, so sollen die fachkundigen Laienrichter artverwandten Berufsgruppen angehören.
+(6) Bei der Bestimmung der fachkundigen Laienrichter soll sich die Senatszusammensetzung (§412 ZPO) nicht ändern; soweit dies nicht vermieden werden kann, sind die Gründe hiefür im Akt festzuhalten.
+
+## § 13
+<!-- {"label":"§ 13","id":"NOR12011273","since":"1987-01-01"} -->
+
+Abstimmung
+§ 13. (1) Im Verfahren erster Instanz haben zuerst die fachkundigen Laienrichter ihre Stimme abzugeben, und zwar der an Lebensjahren ältere vor dem an Lebensjahren jüngeren.
+(2) Im Rechtsmittelverfahren gilt der Abs. 1 mit der Maßgabe, daß vor den fachkundigen Laienrichtern der Berichterstatter seine Stimme abzugeben hat.
+
+## § 14
+<!-- {"label":"§ 14","id":"NOR12011274","since":"1987-01-01"} -->
+
+**Geschäftsverteilung**
+§ 14. Arbeits- und Sozialrechtssachen sind bei den Gerichtshöfen erster und zweiter Instanz jeweils zwei Vorsitzenden (Senaten) zuzuweisen, einer größeren Anzahl von Vorsitzenden (Senaten) nur dann, wenn zwei Vorsitzende (Senate) bereits ausgelastet sind; die zusätzliche Anzahl an Vorsitzenden (Senaten) soll so gering wie möglich sein. Den einzelnen Vorsitzenden (Senaten) sind Arbeits- und Sozialrechtssachen in gleichem Verhältnis zueinander zuzuweisen.
+
+## § 15
+<!-- {"label":"§ 15","id":"NOR12011275","since":"1987-01-01"} -->
+
+**III. Abschnitt – Stellung, Wahl (Entsendung) und Pflichten der fachkundigen Laienrichter**
+**Ehrenamt**
+§ 15. Das Amt des fachkundigen Laienrichters ist ein Ehrenamt; gerichtlichen Ladungen hat er nachzukommen.
+
+## § 16
+<!-- {"label":"§ 16","id":"NOR12011276","since":"1987-01-01"} -->
+
+Stellung des fachkundigen Laienrichters
+§ 16. Die fachkundigen Laienrichter sind in Ausübung ihres Amtes unabhängig; sie haben hiebei die mit dem Richteramt verbundenen Befugnisse in vollem Umfang.
+
+## § 17
+<!-- {"label":"§ 17","id":"NOR12011277","since":"1987-01-01"} -->
+
+Amtsdauer der fachkundigen Laienrichter
+§ 17. (1) Die fachkundigen Laienrichter werden für eine einheitliche Amtsdauer von fünf Jahren gewählt (entsandt); ihre Wiederwahl (Wiederentsendung) ist zulässig.
+(2) Die erste einheitliche Amtszeit beginnt mit dem 1. Jänner 1987.
+(3) Das Amt von fachkundigen Laienrichtern, die innerhalb der einheitlichen fünfjährigen Amtszeit gewählt (entsandt) worden sind, endet mit deren Ablauf.
+(4) Nach Ablauf ihrer Amtszeit haben die fachkundigen Laienrichter ihr Amt jedoch so lange weiter auszuüben, bis die für die nächste Amtszeit Gewählten (Entsandten) ihr Gelöbnis geleistet haben.
+
+## § 18
+<!-- {"label":"§ 18","id":"NOR12011278","since":"1987-01-01"} -->
+
+**Aufforderung zur Durchführung der Wahlen und zur Vorbereitung der Entsendungen**
+§ 18. (1) Ein Jahr vor Ablauf der Amtszeit der fachkundigen Laienrichter haben die Präsidenten der Gerichtshöfe die gesetzlichen beruflichen Vertretungen und die Personalvertretungen sowie die zuständigen Organe der Gebietskörperschaften unter gleichzeitiger Mitteilung der voraussichtlichen Anzahl der mit Arbeits- und Sozialrechtssachen zu betrauenden Vorsitzenden (Senate) schriftlich aufzufordern, die Wahlen (die Entsendungen) so rechtzeitig vorzunehmen, daß die neu zu wählenden (zu entsendenden) fachkundigen Laienrichter ihr Amt ab dem Beginn der neuen einheitlichen Amtszeit ausüben können.
+(2) Diese Mitteilung hat von dem während der folgenden Amtsdauer zu erwartenden Anfall und der Geschäftsverteilung auszugehen.
+
+## § 19
+<!-- {"label":"§ 19","id":"NOR12011279","since":"1987-01-01"} -->
+
+Aktives Wahlrecht
+§ 19. (1) Die gesetzlichen beruflichen Vertretungen (§§ 20 und 21 Abs. 1 bis 3) sowie die Zentralausschüsse nach dem Bundes-Personalvertretungsgesetz, BGBl. Nr. 133/1967, und die landesgesetzlich eingerichteten Personalvertretungen der Landesbediensteten in den Ländern und der Gemeinde(Magistrats)bediensteten in denjenigen Gemeinden, in denen ein Landes- oder Kreisgericht seinen Sitz hat oder regelmäßig einen Gerichtstag abhält, haben die fachkundigen Laienrichter durch die vorgesehenen Wahlkörper zu wählen.
+(2) Die Wahlkörper der gesetzlichen beruflichen Vertretungen auf Bundesebene sind zur Wahl der fachkundigen Laienrichter für die Oberlandesgerichte und den Obersten Gerichtshof, diejenigen auf Landesebene zur Wahl der fachkundigen Laienrichter für die jeweiligen Landes- und Kreisgerichte berufen.
+(3) Soweit Wahlkörper von gesetzlichen beruflichen Vertretungen auf Landesebene nicht vorgesehen sind, sind die Wahlkörper auf Bundesebene auch zur Wahl der fachkundigen Laienrichter für die Landes- und Kreisgerichte berufen.
+(4) Es sind zur Wahl der fachkundigen Laienrichter für den Obersten Gerichtshof sowie für diejenigen Gerichtshöfe erster und zweiter Instanz, die für das betreffende Land zuständig sind, berufen:
+- 1. in Tirol die Sektionsversammlungen der Sektion Dienstgeber und der Sektion Dienstnehmer in der Landwirtschaftskammer;
+- 2. in Vorarlberg die Sektionsversammlungen der Landwirte und der land- und fortswirtschaftlichen Dienstnehmer in der Landwirtschaftskammer;
+- 3. in den übrigen Ländern die Vollversammlung der jeweiligen Landwirtschaftskammer;
+- 4. in Niederösterreich, Oberösterreich, Salzburg, Kärnten und Steiermark die Vollversammlung der jeweiligen Landarbeiterkammer;
+- 5. im Burgenland und in Wien die Vollversammlung der jeweiligen Kammer für Arbeiter und Angestellte.
+(5) Die Zentralausschüsse nach dem Bundes-Personalvertretungsgesetz sind - mit Ausnahme der Zentralausschüsse der Landeslehrer - zur Wahl der fachkundigen Laienrichter für sämtliche Gerichtshöfe berufen, die Zentralausschüsse der Landeslehrer nach dem Bundes-Personalvertretungsgesetz sowie die landesgesetzlich eingerichteten Personalvertretungen der Landesbediensteten in den Ländern und der Gemeinde(Magistrats)bediensteten in denjenigen Gemeinden, in denen ein Landes- oder Kreisgericht seinen Sitz hat oder regelmäßig einen Gerichtstag abhält, für den Obersten Gerichtshof und diejenigen Gerichtshöfe erster und zweiter Instanz, die für das betreffende Land zuständig sind.
+
+## § 20
+<!-- {"label":"§ 20","id":"NOR12011280","since":"1987-01-01"} -->
+
+Wahlkörper der Arbeitgeber
+§ 20. (1) Wahlkörper der Arbeitgeber auf Bundesebene für die in der Anlage 1 genannten Berufsgruppen sind:
+- 1. für die Berufsgruppe 1 der Kammertag der Bundeskammer der gewerblichen Wirtschaft,
+- 2. für die Berufsgruppe 2
+  - a) die Vollversammlung der Österreichischen Ärztekammer,
+  - b) die Delegierten der Abteilungsversammlung der selbständigen Apotheker der Österreichischen Apothekerkammer,
+  - c) die Hauptversammlung der Österreichischen Dentistenkammer,
+  - d) die Vertreterversammlung des Österreichischen Rechtsanwaltskammertags,
+  - e) der Delegiertentag der Österreichischen Notariatskammer,
+  - f) die Hauptversammlung der Patentanwaltskammer,
+  - g) der Kammertag der Kammer der Wirtschaftstreuhänder,
+  - h) der Kammertag der Bundesingenieurkammer,
+  - i) die Hauptversammlung der Bundeskammer der Tierärzte Österreichs.
+(2) Wahlkörper der Arbeitgeber auf Landesebene sind:
+- 1. für die Berufsgruppe 1 die Vollversammlung der jeweiligen Landeskammer der gewerblichen Wirtschaft,
+- 2. für die Berufsgruppe 2
+  - a) die Vollversammlung der jeweiligen Ärztekammer,
+  - b) die Plenarversammlung der jeweiligen Rechtsanwaltskammer,
+  - c) die jeweilige Versammlung der Gruppe der Notare des Notariatskollegiums,
+  - d) die Kammervollversammlung der jeweiligen Ingenieurkammer,
+  - e) die Hauptversammlung der jeweiligen Landeskammer der Tierärzte Österreichs.
+(3) Wahlkörper der Arbeitgeber für die Berufsgruppe 3 sind für die im § 19 Abs. 4 genannten Bereiche:
+- 1. in Tirol die Sektionsversammlung der Sektion Dienstgeber in der Landwirtschaftskammer,
+- 2. in Vorarlberg die Sektionsversammlung der Landwirte in der Landwirtschaftskammer,
+- 3. in den übrigen Ländern die Vollversammlung der jeweiligen Landwirtschaftskammer.
+
+## § 21
+<!-- {"label":"§ 21","id":"NOR12011281","since":"1987-01-01"} -->
+
+Wahlkörper der Arbeitnehmer
+§ 21. (1) Wahlkörper der Arbeitnehmer auf Bundesebene für die in der Anlage 1 genannten Berufsgruppen 5 bis 7 ist die Hauptversammlung des Österreichischen Arbeiterkammertags.
+(2) Wahlkörper der Arbeitnehmer auf Landesebene für die Berufsgruppen 5 bis 7 sind die Vollversammlungen der jeweiligen Kammer für Arbeiter und Angestellte.
+(3) Wahlkörper für die Arbeitnehmer der Berufsgruppe 8 sind für die im § 19 Abs. 4 genannten Bereiche:
+- 1. im Burgenland und in Wien die Vollversammlung der jeweiligen Kammer für Arbeiter und Angestellte,
+- 2. in Tirol die Sektionsversammlung der Sektion Dienstnehmer in der Landwirtschaftskammer,
+- 3. in Vorarlberg die Sektionsversammlung der land- und forstwirtschaftlichen Dienstnehmer in der Landwirtschaftskammer,
+- 4. in den übrigen Ländern die Vollversammlung der jeweiligen Landarbeiterkammer.
+(4) Wahlkörper für die Arbeitnehmer der Berufsgruppe 9 sind für die im § 19 Abs. 5 genannten Bereiche die Zentralausschüsse nach dem Bundes-Personalvertretungsgesetz sowie die landesgesetzlich eingerichteten Personalvertretungen der Landesbediensteten in den Ländern und der Gemeinde(Magistrats)bediensteten in denjenigen Gemeinden, in denen ein Landes- oder Kreisgericht seinen Sitz hat oder regelmäßig einen Gerichtstag abhält.
+
+## § 22
+<!-- {"label":"§ 22","id":"NOR12011282","since":"1987-01-01"} -->
+
+**Wahlvorschläge**
+§ 22. (1) Die zuständigen Organe der gesetzlichen beruflichen Vertretungen haben den Wahlkörpern Wahlvorschläge vorzulegen; diese haben je Gerichtshof zumindest so viele Bewerber zu enthalten, wie dies der jeweils zu wählenden Anzahl an fachkundigen Laienrichtern entspricht.
+(2) Jedes Mitglied eines Wahlkörpers kann einen weiteren Wahlvorschlag vorlegen.
+(3) Die in die Wahlvorschläge aufgenommenen Personen müssen das passive Wahlrecht nach § 24 besitzen.
+
+## § 23
+<!-- {"label":"§ 23","id":"NOR12011283","since":"1987-01-01"} -->
+
+**Wahl der fachkundigen Laienrichter**
+§ 23. Die Wahl der fachkundigen Laienrichter ist von den Wahlkörpern durchzuführen, und zwar nach den Grundsätzen des Verhältniswahlrechts. Wird nur ein Wahlvorschlag vorgelegt, so sind die fachkundigen Laienrichter mit einfacher Mehrheit der abgegebenen Stimmen gewählt.
+
+## § 24
+<!-- {"label":"§ 24","id":"NOR12011284","since":"1987-01-01"} -->
+
+Passives Wahlrecht
+§ 24. Zu fachkundigen Laienrichtern dürfen nur Personen gewählt werden, die
+- 1. das 24. Lebensjahr vollendet und das 65. Lebensjahr noch nicht vollendet haben;
+- 2. zur Übernahme des Amtes bereit sind;
+- 3. der Berufsgruppe angehören, für die die fachkundigen Laienrichter zu wählen sind; Funktionäre und Arbeitnehmer gesetzlicher Interessenvertretungen und kollektivvertragsfähiger freiwilliger Berufsvereinigungen gelten hiebei als Angehörige der von ihnen vertretenen Berufsgruppe (Berufsgruppen); und im übrigen
+- 4. die Voraussetzungen für das Wahlrecht zum Nationalrat erfüllen.
+
+## § 25
+<!-- {"label":"§ 25","id":"NOR12011285","since":"1987-01-01"} -->
+
+Entsendung von fachkundigen Laienrichtern durch Gebietskörperschaften
+als Arbeitgeber
+§ 25. (1) Der Bund, die Länder und diejenigen Gemeinden, in denen ein Landes- oder Kreisgericht seinen Sitz hat, haben die fachkundigen Laienrichter für die Berufsgruppe 4 zu entsenden; für den Bund obliegt diese Entsendung dem Bundeskanzler.
+(2) Der § 24 Z 1, 2 und 4 gilt sinngemäß; außerdem darf nur eine solche Person als fachkundiger Laienrichter entsandt werden, die in einem aufrechten Dienstverhältnis zur entsendenden Gebietskörperschaft steht.
+
+## § 26
+<!-- {"label":"§ 26","id":"NOR12011286","since":"1987-01-01"} -->
+
+Anzahl der zu wählenden (zu entsendenden) fachkundigen Laienrichter
+§ 26. (1) Je Vorsitzenden eines mit Arbeits- und Sozialrechtssachen betrauten Senates des jeweiligen Gerichtshofs ist mindestens die folgende Anzahl von fachkundigen Laienrichtern zu wählen (zu entsenden):
+- 1. für die Berufsgruppe 1: 35 fachkundige Laienrichter;
+- 2. für die Berufsgruppe 2: insgesamt 10 fachkundige Laienrichter;
+- 3. für die Berufsgruppen 3 und 8: je insgesamt 10 fachkundige Laienrichter;
+- 4. für die Berufsgruppen 4 und 9: je insgesamt 10 fachkundige Laienrichter;
+- 5. für die Berufsgruppen 5 bis 7: je 15 fachkundige Laienrichter.
+(2) Für die in der Berufsgruppe 8 genannten Untergruppen A und B können gesondert fachkundige Laienrichter gewählt werden.
+(3) Sind für eine Berufsgruppe mehrere Wahlkörper (Entsendungsberechtigte) zur Wahl (Entsendung) von fachkundigen Laienrichtern berufen, so sollen sie sich über die Anzahl der von ihnen jeweils zu wählenden (zu entsendenden) fachkundigen Laienrichter verständigen, um die Erreichung der vorgesehenen Gesamtzahl sicherzustellen. Hiebei sollen sie auf den auf ihre Mitglieder (ihren wahrzunehmenden Interessenbereichen) voraussichtlich entfallenden Jahresanfall an Arbeits- und Sozialrechtssachen Bedacht nehmen.
+
+## § 27
+<!-- {"label":"§ 27","id":"NOR12011287","since":"1987-01-01"} -->
+
+**Bekanntgabe des Wahlergebnisses (der Entsendung)**
+§ 27. Das Wahlergebnis (die verfügte Entsendung) ist dem Präsidenten des Gerichtshofs unter Angabe des Zeitpunktes der Wahl (Entsendung) sowie des Vor- und Familiennamens, des Geburtsdatums, des Berufs, der Anschrift und der Berufsgruppe (Untergruppe) jeder einzelnen zum fachkundigen Laienrichter gewählten (als fachkundiger Laienrichter entsandten) Person mitzuteilen.
+
+## § 28
+<!-- {"label":"§ 28","id":"NOR12011288","since":"1987-01-01"} -->
+
+**Unvereinbarkeit**
+§ 28. Ein fachkundiger Laienrichter darf nicht gleichzeitig
+- 1. fachkundiger Laienrichter aus dem Kreis der Arbeitgeber und aus dem Kreis der Arbeitnehmer sein oder
+- 2. für einen im Instanzenzug übergeordneten Gerichtshof gewählt (entsandt) werden.
+
+## § 29
+<!-- {"label":"§ 29","id":"NOR12011289","since":"1987-01-01"} -->
+
+**Gelöbnis**
+§ 29. (1) Die zu fachkundigen Laienrichtern gewählten (entsandten) Personen haben vor ihrer ersten Verwendung als Beisitzer dem Präsidenten des Gerichtshofs, für den sie gewählt (zu dem sie entsandt) worden sind, folgendes Gelöbnis zu leisten:
+„Ich gelobe, die Verfassung und die anderen Gesetze der Republik Österreich unverbrüchlich zu beachten, die Pflichten meines Amtes gewissenhaft, uneigennützig, unparteiisch und ohne Unterschied der Person – besonders ohne Rücksicht auf deren Angehörigkeit zum Kreis der Arbeitgeber oder der Arbeitnehmer – zu erfüllen und das Amtsgeheimnis zu wahren.“
+(2) Der Präsident des Gerichtshofs kann die Abnahme des Gelöbnisses den Vorsitzenden der Senate überlassen.
+(3) Die Leistung des Gelöbnisses ist in das Beeidigungsbuch einzutragen.
+(4) Nach Leistung des Gelöbnisses ist dem fachkundigen Laienrichter gebührenfrei eine Urkunde auszustellen. Sie hat zu enthalten:
+- 1. den Vor- und Familiennamen, das Geburtsdatum und den Beruf des fachkundigen Laienrichters,
+- 2. das Gericht, die Berufsgruppe (Untergruppe), für die der fachkundige Laienrichter gewählt (entsandt) worden ist, und die Zugehörigkeit zum Kreis der Arbeitgeber oder zu dem der Arbeitnehmer,
+- 3. die Amtsdauer und
+- 4. einen Hinweis auf das Gelöbnis und dessen Wortlaut.
+(5) Die fachkundigen Laienrichter dürfen ihr Amt erst nach Leistung des Gelöbnisses ausüben.
+
+## § 30
+<!-- {"label":"§ 30","id":"NOR12011290","since":"1987-01-01"} -->
+
+**Amtsenthebung**
+§ 30. (1) Ein fachkundiger Laienrichter ist seines Amtes zu entheben, wenn
+- 1. er nicht nach § 23 gewählt (nach § 25 Abs. 1 entsandt) worden ist;
+- 2. im Zeitpunkt seiner Wahl (Entsendung)
+  - a) sein passives Wahlrecht (die Entsendungsvoraussetzungen) nach § 24 (§ 25 Abs. 2) nicht gegeben war (waren) oder
+  - b) Umstände vorlagen, mit denen das Amt eines fachkundigen Laienrichters unvereinbar ist;
+- 3. nach seiner Wahl (Entsendung)
+  - a) sein passives Wahlrecht (die Entsendungsvoraussetzungen) nach § 24 Z 2 und 4 (§ 25 Abs. 2) weggefallen ist (sind) oder
+  - b) Umstände eingetreten sind, mit denen das Amt eines fachkundigen Laienrichters unvereinbar ist;
+- 4. er ohne genügende Entschuldigung die Pflichten seines Amtes wiederholt vernachlässigt;
+- 5. er ein Verhalten setzt, das dem Ansehen des Amtes eines fachkundigen Laienrichters zuwiderläuft;
+- 6. er die Leistung des Gelöbnisses verweigert;
+oder
+- 7. er selbst um seine Amtsenthebung ersucht.
+(2) Ferner sind ihres Amtes zu entheben:
+- 1. ein gewählter fachkundiger Laienrichter, der die Voraussetzung nach § 24 Z 3 verliert, wenn er zum fachkundigen Laienrichter des anderen Kreises wählbar wird, oder
+- 2. ein entsandter fachkundiger Laienrichter, dessen Dienstverhältnis zur entsendenden Gebietskörperschaft nicht mehr aufrecht ist.
+(3) Über die Enthebung nach Abs. 1 Z 1 bis 4 und 6 sowie Abs. 2 hat das Gericht, das im Sinne des § 90 RDG, BGBl. Nr. 305/1961, Dienstgericht wäre, in dem nach § 93 Abs. 1 RDG vorgesehenen Verfahren, über die Enthebung nach Abs. 1 Z 5 das Gericht, das im Sinne des § 111 RDG Disziplinargericht wäre, in dem nach §§ 112 bis 120, 122 bis 149, 151, 152 lit. a, 153, 154, 155 Abs. 1, 157, 161 bis 165 vorgesehenen Verfahren mit der Maßgabe zu entscheiden, daß außer der Enthebung keine Strafe verhängt werden darf.
+(4) Über die Enthebung nach Abs. 1 Z 7 hat der Präsident desjenigen Gerichtshofs zu entscheiden, für den der fachkundige Laienrichter gewählt (zu dem er entsandt) worden ist.
+
+## § 31
+<!-- {"label":"§ 31","id":"NOR12011291","since":"1987-01-01"} -->
+
+**Meldepflicht**
+§ 31. Die fachkundigen Laienrichter haben dem Präsidenten des Gerichtshofs (dem Vorsitzenden des Senats) umgehend bekanntzugeben:
+- 1. jeden Umstand, der sie daran hindert, einer Ladung als fachkundiger Laienrichter nachzukommen,
+- 2. jeden Wohnungswechsel,
+- 3. das Eintreten einer länger dauernden Verhinderung an ihrer Amtsausübung,
+- 4. den Eintritt einer Unvereinbarkeit und
+- 5. den Verlust ihres passiven Wahlrechts nach § 24 Z 2 bis 4 beziehungsweise der diesbezüglichen Entsendungsvoraussetzungen (§ 25 Abs. 2).
+
+## § 32
+<!-- {"label":"§ 32","id":"NOR12011292","since":"1987-01-01"} -->
+
+Entschädigung
+§ 32. Fachkundige Laienrichter haben Anspruch auf Ersatz der Reise- und Aufenthaltskosten sowie auf Entschädigung für Zeitversäumnis entsprechend den für Zeugen geltenden Bestimmungen des GebAG 1975, BGBl. Nr. 136, wobei sich der in dessen § 18 Abs. 2 jeweils genannte Betrag um die Hälfte erhöht.
+
+## § 33
+<!-- {"label":"§ 33","id":"NOR12011293","since":"1987-01-01"} -->
+
+Listen der fachkundigen Laienrichter - Einsichtsrecht
+§ 33. (1) Die fachkundigen Laienrichter sind mit ihren Vor- und Familiennamen, ihren Geburtsdaten, den Zeitpunkten ihrer Wahl (Entsendung), ihren Berufen und Anschriften in Listen getrennt nach ihrer Zugehörigkeit zum Kreis der Arbeitgeber und zu dem der Arbeitnehmer zu erfassen, und zwar innerhalb der jeweiligen Liste getrennt nach den sich aus der Anlage 1 ergebenden Berufsgruppen.
+(2) Jedem, der ein rechtliches Interesse an der Kenntnis der gewählten (entsandten) fachkundigen Laienrichter glaubhaft macht, ist Einsicht in Listen zu gewähren, die die Angaben nach Abs. 1, jedoch nicht die Anschriften der fachkundigen Laienrichter enthalten.
+(3) Die Listen sind vom Präsidenten des jeweiligen Gerichtshofs zu führen; er hat, sofern ein rechtliches Interesse nicht ausreichend glaubhaft gemacht wird, durch unanfechtbaren Beschluß die Einsichtnahme abzulehnen.
+
+## § 34
+<!-- {"label":"§ 34","id":"NOR12011294","since":"1987-01-01"} -->
+
+**Ablehnung von fachkundigen Laienrichtern**
+§ 34. Fachkundige Laienrichter können auch deshalb abgelehnt werden, weil sie im Zeitpunkt ihrer Wahl (Entsendung) oder danach vom passiven Wahlrecht nach § 24 Abs. 1 Z 2 bis 4 ausgeschlossen waren (die diesbezüglichen Entsendungsvoraussetzungen nach § 25 Abs. 2 nicht erfüllt haben) oder weil Umstände vorliegen, mit denen das Amt eines fachkundigen Laienrichters unvereinbar ist.
+
+## § 35
+<!-- {"label":"§ 35","id":"NOR12011295","since":"1987-01-01"} -->
+
+IV. Abschnitt - Gerichtstage, Orte der Berufungsverhandlungen
+§ 35. (1) Der Bundesminister für Justiz hat die Abhaltung regelmäßiger Gerichtstage in Arbeits- und Sozialrechtssachen am Sitz eines Bezirksgerichts durch Verordnung anzuordnen, wenn
+- 1. für die Personen, die sich im Sprengel dieses oder eines benachbarten Bezirksgerichts aufhalten, das Erscheinen vor dem Landes(Kreis)gericht mit Schwierigkeiten verbunden wäre und
+- 2. der aus dem Bezirksgerichtssprengel sowie allenfalls aus seinen benachbarten Bezirksgerichtssprengeln zu erwartende Geschäftsanfall es für zweckmäßig erscheinen läßt.
+(2) Die Bezirksgerichtssprengel, auf die sich die Gerichtstage erstrecken (Gerichtstagsbereich), die Anzahl der Gerichtstage und die Wochentage, an denen diese abzuhalten sind, sind unter Bedachtnahme auf den jeweiligen Bedarf festzusetzen.
+(3) Vor Erlassung der Verordnung ist den in den §§ 20, 21 Abs. 1 bis 3 genannten gesetzlichen beruflichen Vertretungen Gelegenheit zur Stellungnahme zu geben.
+(4) Die genaue Zeit, während der die regelmäßigen Gerichtstage abzuhalten sind, ist vom Präsidenten des Oberlandesgerichts zu bestimmen; sie ist vor Ablauf jeden Jahres für das nächstfolgende Jahr durch Anschläge an den Gerichtstafeln des Landes(Kreis)gerichts und derjenigen Bezirksgerichte, deren Sprengel im Gerichtstagsbereich liegen, zu verlautbaren und außerdem in allen Gemeinden dieser Bezirksgerichtssprengel in ortsüblicher Weise kundzumachen.
+(5) Im Fall eines vorübergehenden zusätzlichen Bedarfs kann der Bundesminister für Justiz für diesen Zeitraum die Abhaltung außerordentlicher Gerichtstage am Sitz eines Bezirksgerichts durch Verordnung anordnen. Die Abs. 1, 2 und 4 sind sinngemäß anzuwenden.
+(6) Die angeordneten Gerichtstage sind von denjenigen Vorsitzenden oder Senaten durchzuführen, die mit Arbeits- und Sozialrechtssachen betraut sind.
+(7) Liegt der für die örtliche Zuständigkeit maßgebende Ort in einem Gerichtstagsbereich, so ist die Rechtsstreitigkeit ausschließlich im Rahmen angeordneter Gerichtstage zu verhandeln. Kommen mehr Orte für die örtliche Zuständigkeit in Betracht und liegen diese in verschiedenen Gerichtstagsbereichen oder einzelne in Bezirksgerichtssprengeln, für die keine Gerichtstage angeordnet sind, so richtet sich der Verhandlungsort nach der vom Kläger in der Klage getroffenen Wahl; hat er eine solche nicht getroffen, so ist für den Verhandlungsort jener Ort maßgebend, der von den gegebenen in der Reihenfolge der §§ 4 bis 6 oder 7 an erster Stelle steht. Die Bestimmungen dieses Absatzes sind nicht anzuwenden, wenn die Parteien Gegenteiliges beantragen.
+(8) Auch beim Bezirksgericht des maßgebenden Gerichtstagsorts können Schriftsätze angebracht oder Anträge zu Protokoll erklärt werden. Diese sind unverzüglich an das zuständige Landes(Kreis)gericht als Arbeits- und Sozialgericht weiterzuleiten.
+(9) Befinden sich die Sitze des Gerichtshofs erster Instanz und des Berufungsgerichts nicht am selben Ort, so sind, sofern die Parteien nicht übereinstimmend Gegenteiliges beantragen, die Berufungsverhandlungen am Sitz des Gerichtshofs erster Instanz durchzuführen, wenn dadurch weder das Verfahren verzögert noch der Kostenaufwand erhöht wird.
+(10) Eine Verletzung der Abs. 7 und 9 kann durch ein Rechtsmittel nicht geltend gemacht werden.
+
+## § 36
+<!-- {"label":"§ 36","id":"NOR12011296","since":"1987-01-01"} -->
+
+DRITTES HAUPTSTÜCK
+Besondere Verfahrensbestimmungen
+I. Abschnitt - Allgemeines
+Bezeichnung
+§ 36. In Ausübung der Gerichtsbarkeit in Arbeits- und Sozialrechtssachen haben die Landes- und Kreisgerichte ihrer Bezeichnung den Zusatz „als Arbeits- und Sozialgericht'', die Oberlandesgerichte und der Oberste Gerichtshof den Zusatz „in Arbeits- und Sozialrechtssachen'' beizufügen. Das gilt nicht für das Arbeits- und Sozialgericht Wien.
+
+## § 37
+<!-- {"label":"§ 37","id":"NOR12011297","since":"1987-01-01"} -->
+
+Unrichtige Gerichtsbesetzung
+§ 37. (1) Auch wenn in einer Arbeits- und Sozialrechtssache gegen die §§ 11 oder 12 Abs. 1 oder 3 zweiter Halbsatz verstoßen worden ist oder über eine Rechtssache, die keine Arbeits- und Sozialrechtssache ist, ein Senat entschieden hat, der nach den §§ 11 und 12 zusammengesetzt war, ist der § 260 Abs. 4 ZPO sinngemäß anzuwenden, sofern die Parteien zur Zeit des Verstoßes durch qualifizierte Personen (§ 40 Abs. 1) vertreten waren.
+(2) Ein Verstoß gegen den § 12 Abs. 2, 3 erster Halbsatz oder 4 bis 6 kann nicht geltend gemacht werden.
+(3) Wird die Richtigkeit der Gerichtsbesetzung bezweifelt, so hat das Gericht, sofern nicht nach Abs. 1 eine Heilung eingetreten ist, mit Beschluß auszusprechen, in welcher Gerichtsbesetzung das Verfahren fortzuführen ist. Gleichzeitig mit der Verkündung dieses Beschlusses kann der Senat anordnen, daß sogleich in der Hauptsache verhandelt wird; der § 261 Abs. 2 zweiter und dritter Satz sowie Abs. 3 ZPO ist sinngemäß anzuwenden. Ändert sich nach dem Beschluß die Gerichtsbesetzung, so ist § 412 Abs. 2 ZPO anzuwenden.
+
+## § 38
+<!-- {"label":"§ 38","id":"NOR12011298","since":"1987-01-01"} -->
+
+Wahrnehmung von Unzuständigkeiten
+§ 38. (1) Soweit im folgenden nichts anderes bestimmt ist, haben die Gerichte ihre sachliche und örtliche Unzuständigkeit in jeder Lage des Verfahrens von Amts wegen wahrzunehmen. Die Unzuständigkeit wird jedoch nach § 104 Abs. 3 JN - gegebenenfalls im Zusammenhalt mit § 40 Abs. 3 - geheilt.
+(2) Ist für eine Rechtsstreitigkeit anstelle des angerufenen Gerichts ein anderes Gericht als Arbeits- und Sozialgericht zuständig, so hat sie das angerufene Gericht, sofern seine Unzuständigkeit nicht geheilt ist, nach Anhörung des Klägers an das nicht offenbar unzuständige Gericht von Amts wegen zu überweisen.
+(3) Eine Änderung der Zuständigkeit nach § 7 Abs. 3 ist nur zu beachten, wenn der Versicherte sie unverzüglich, spätestens jedoch am Beginn der nächsten Tagsatzung zur mündlichen Streitverhandlung, geltend macht. In diesem Fall ist die Rechtsstreitigkeit an das nunmehr zuständige Gericht zu überweisen.
+(4) Das Gericht, an das die Rechtsstreitigkeit überwiesen worden ist, ist an den rechtskräftigen Ausspruch über die sachliche Zuständigkeit gebunden; seine örtliche Unzuständigkeit darf es nicht mit der Begründung aussprechen, daß doch das überweisende Gericht zuständig ist.
+(5) Erklären sich in einer Sozialrechtssache (§ 65) mehrere Landes(Kreis)gerichte als Arbeits- und Sozialgerichte für zuständig, so hat dasjenige den Vorrang, bei dem die Rechtssache als erstem anhängig gemacht worden ist.
+
+## § 39
+<!-- {"label":"§ 39","id":"NOR12011299","since":"1987-01-01"} -->
+
+Verfahrensbesonderheiten
+§ 39. (1) Das Verfahren ist besonders rasch durchzuführen; Ladungen und Entscheidungen sind unverzüglich auszufertigen. Der § 439 ZPO ist anzuwenden.
+(2) Ist eine Partei nicht Versicherungsträger und wird sie auch nicht durch eine qualifizierte Person (§ 40 Abs. 1) vertreten, so sind darüber hinaus anzuwenden:
+- 1. die Bestimmungen über die richterliche Anleitungs- und Belehrungspflicht (§§ 432, 435 ZPO); hiebei hat der Vorsitzende die Parteien über die bei derartigen Arbeits- und Sozialrechtssachen in Betracht kommenden besonderen Vorbringen und Beweisanbietungen zu belehren, die zur zweckentsprechenden Rechtsverfolgung (Rechtsverteidigung) dienen können, und sie zur Vornahme der sich anbietenden derartigen Prozeßhandlungen anzuleiten;
+- 2. die Bestimmungen über die Möglichkeit des Anbringens zu Protokoll (§§ 434, 520 ZPO); liegt der Wohnsitz, der Aufenthalts- oder der Beschäftigungsort der Partei außerhalb des Bezirksgerichtssprengels (des Ortes), in dem das für das Verfahren zuständige Landes(Kreis)gericht seinen Sitz hat, so können die Anbringen auch beim Bezirksgericht des Wohnsitzes, des Aufenthalts- oder des Beschäftigungsorts der Partei zu Protokoll gegeben werden; das Bezirksgericht hat das Protokoll unverzüglich an das zuständige Landes(Kreis)gericht als Arbeits- und Sozialgericht weiterzuleiten;
+- 3. die Bestimmungen über die Ladung des Klägers beziehungsweise des Beklagten (§§ 437, 438 ZPO).
+(3) Vor den Gerichten erster Instanz müssen sich die Parteien nicht vertreten lassen.
+(4) Die Bestimmungen über die Gerichtsferien (§§ 222 bis 225 ZPO) sind nicht anzuwenden.
+(5) Der Erlag eines Kostenvorschusses zur Deckung der mit der Aufnahme eines Beweises verbundenen Kosten ist nicht anzuordnen.
+(6) Von einem schriftlichen Befund oder Gutachten ist den Parteien ehestens je eine Ausfertigung zuzustellen.
+(7) Jeder Entscheidung eines Gerichts erster oder zweiter Instanz, die einer Partei zugestellt wird, ist eine Rechtsmittelbelehrung anzuschließen.
+
+## § 40
+<!-- {"label":"§ 40","id":"NOR12011300","since":"1987-01-01"} -->
+
+Vertretung
+§ 40. (1) Zur Vertretung vor den Gerichten erster und zweiter Instanz qualifizierte Personen sind:
+- 1. Rechtsanwälte;
+- 2. Funktionäre und Arbeitnehmer einer gesetzlichen Interessenvertretung oder freiwilligen kollektivvertragsfähigen Berufsvereinigung, die nach ihrem Wirkungsbereich für die Partei in Betracht kommt oder in Betracht käme, wenn diese noch berufstätig wäre oder ihren Aufenthalt im Inland hätte; die Funktionäre oder Arbeitnehmer bedürfen einer Befugnis der Interessenvertretung oder Berufsvereinigung;
+- 3. wenn die Partei Versicherungsträger ist, ihre Arbeitnehmer sowie ihre Prokuristen, auch wenn diese keine Arbeitnehmer sind, die Mitglieder ihrer jeweils geschäftsführenden Organe, die Arbeitnehmer oder ein Mitglied eines geschäftsführenden Organs eines anderen Versicherungsträgers oder des Hauptverbandes der österreichischen Sozialversicherungsträger;
+- 4. wenn es sich um eine Rechtsstreitigkeit nach § 65 Abs. 1 Z 6 oder 7 handelt, die Bediensteten von Arbeitsämtern hinsichtlich der beklagten Parteien.
+(2) Vor den Gerichten erster Instanz dürfen sich die Parteien außer durch qualifizierte Personen noch vertreten lassen:
+- 1. Arbeitgeber durch einen ihrer Arbeitnehmer oder einen ihrer Prokuristen, auch wenn dieser kein Arbeitnehmer ist, oder durch ein Mitglied ihrer geschäftsführenden Organe;
+- 2. Arbeitnehmer durch ein Mitglied des zuständigen Betriebsrats;
+- 3. parteifähige Organe der Arbeitnehmerschaft (§ 53 Abs. 1) durch eines ihrer Mitglieder;
+- 4. durch jede andere geeignete Person; über die Eignung hat der Vorsitzende durch unanfechtbaren Beschluß zu entscheiden.
+(3) Die mit der Vertretung durch einen Rechtsanwalt verbundenen Rechtsfolgen treten auch ein, wenn eine Partei durch eine andere qualifizierte Person vertreten wird. Dies gilt nicht
+- 1. für den Kostenersatzanspruch;
+- 2. soweit sonst anderes bestimmt ist.
+
+## § 41
+<!-- {"label":"§ 41","id":"NOR12011301","since":"1987-01-01"} -->
+
+§ 41. Läßt sich eine Partei durch eine ausgeschlossene (nicht zugelassene) Person vertreten, ohne selbst zur Verhandlung zu kommen, so hat der Vorsitzende die Verhandlung auf tunlichst kurze Zeit zu erstrecken und die Partei anzuweisen, zu der neuen Tagsatzung entweder persönlich zu kommen oder für sie einen geeigneten Vertreter zu bestellen. Eine wiederholte Erstreckung der Tagsatzung kann aus diesem Grunde nicht stattfinden.
+
+## § 42
+<!-- {"label":"§ 42","id":"NOR12011302","since":"1987-01-01"} -->
+
+Sachverständigengebühren
+§ 42. (1) Einem Sachverständigen steht auch dann eine höhere als die im GebAG 1975 vorgesehene Gebühr zu, wenn der Bestimmung in dieser Höhe zugestimmt haben
+- 1. in Arbeitsrechtssachen die Parteien, sofern keine Partei Verfahrenshilfe genießt und die Gebühr den im § 49 Abs. 1 Z 1 JN genannten Betrag nicht übersteigt;
+- 2. in Sozialrechtssachen nach § 65 Abs. 1 Z 3 die Parteien, in sonstigen Sozialrechtssachen der Versicherungsträger.
+(2) Der Beschluß, mit dem die Sachverständigengebühr bestimmt worden ist, ist dem Revisor
+- 1. in Arbeitsrechtssachen auch dann nicht zuzustellen, wenn die Gebühr nach Abs. 1 Z 1 bestimmt worden ist;
+- 2. in Sozialrechtssachen in keinem Fall zuzustellen.
+
+## § 43
+<!-- {"label":"§ 43","id":"NOR12011303","since":"1987-01-01"} -->
+
+Kollektivrechtliche Normen
+§ 43. (1) Die Behörde, bei der Kollektivverträge, Mindestlohntarife, zur Satzung erklärte Kollektivverträge und Festsetzungen von Lehrlingsentschädigungen zu hinterlegen sind, hat von diesen, soweit sie nach Inkrafttreten dieses Bundesgesetzes hinterlegt worden sind, nach der Kundmachung allen für Arbeits- und Sozialrechtssachen zuständigen Gerichtshöfen Ausfertigungen zu übermitteln.
+(2) Die Landes(Kreis)gerichte haben als Arbeits- und Sozialgerichte jedermann in die ihnen übermittelten kollektivrechtlichen Normen Einsicht zu gewähren.
+(3) Der Inhalt kollektivrechtlicher Normen ist von Amts wegen zu ermitteln, wenn sich eine Partei auf sie beruft; dies gilt auch für das Rechtsmittelverfahren.
+
+## § 44
+<!-- {"label":"§ 44","id":"NOR12011304","since":"1987-01-01"} -->
+
+Berufung und Rekurs
+§ 44. Die §§ 500 Abs. 2, 501 und 517 ZPO sind nicht anzuwenden.
+
+## § 45
+<!-- {"label":"§ 45","id":"NOR12011305","since":"1987-01-01"} -->
+
+§ 45. (1) Das Berufungsgericht hat in seinem Urteil auszusprechen,
+- 1. wenn der Wert des Streitgegenstandes, über den es entscheidet, nicht ausschließlich in einem Geldbetrag besteht, ob er 30 000 S übersteigt;
+- 2. wenn der Wert des Streitgegenstandes, über den es entscheidet, 30 000 S nicht übersteigt, ob die Revision nach § 46 Abs. 2 Z 1 zulässig ist.
+(2) Auf die Berechnung des Wertes des Streitgegenstandes sind die §§ 54 bis 60 JN sinngemäß anzuwenden, jedoch ist das Gericht nicht an die Geldsumme gebunden, zu deren Annahme an Stelle der angesprochenen Sache sich der Kläger erboten oder die er als Wert des Streitgegenstandes angegeben hat. Erforderlichenfalls sind die Parteien in der Berufungsverhandlung über den Wert des Streitgegenstandes zu vernehmen. Die im § 49 Abs. 1 Z 5 JN genannten Streitigkeiten sind jedenfalls mit einem 30 000 S übersteigenden Betrag zu bewerten.
+(3) Das Rekursgericht hat die Abs. 1 und 2 sinngemäß anzuwenden; der § 527 Abs. 1 zweiter Satz ZPO gilt nicht.
+(4) Das Gericht zweiter Instanz darf einen Rechtskraftvorbehalt nach § 519 Abs. 1 Z 3 ZPO oder nach § 527 Abs. 2 erster Satz ZPO nur aussprechen, wenn der Rekurs nicht schon nach § 528 Abs. 1 Z 2 bis 4 oder 6 ZPO unstatthaft ist und es erachtet, daß die Voraussetzungen nach § 46 Abs. 2 Z 1 gegeben sind, oder wenn der Wert des Streitgegenstandes, über den es entscheidet, an Geld oder Geldeswert 30 000 S übersteigt.
+(5) In besonderen Feststellungsverfahren nach § 54 Abs. 1 sowie in Verfahren über wiederkehrende Leistungen in Sozialrechtssachen und über vertragliche Ruhegenüsse hat ein Ausspruch nach Abs. 1 bis 3 zu unterbleiben, ein Rechtskraftvorbehalt ist auch ohne die Voraussetzungen des § 46 Abs. 2 zulässig.
+
+## § 46
+<!-- {"label":"§ 46","id":"NOR12011306","since":"1987-01-01"} -->
+
+Revision und Rekurs an den Obersten Gerichtshof
+§ 46. (1) Die Revisionsbeschränkungen des § 502 Abs. 2 und 3 ZPO gelten nicht.
+(2) Anstelle des § 502 Abs. 4 ZPO gilt, daß die Revision nur zulässig ist, wenn
+- 1. die Entscheidung von der Lösung einer Rechtsfrage des materiellen Rechts oder des Verfahrensrechts abhängt, der zur Wahrung der Rechtseinheit, Rechtssicherheit oder Rechtsentwicklung erhebliche Bedeutung zukommt, etwa weil das Berufungsgericht von der Rechtsprechung des Obersten Gerichtshofs abweicht oder eine solche Rechtsprechung fehlt oder uneinheitlich ist, oder
+- 2. der Streitgegenstand, über den das Berufungsgericht entschieden hat, an Geld oder Geldeswert 30 000 S übersteigt.
+(3) Der Abs. 2 tritt, soweit in gesetzlichen Bestimmungen auf den § 502 Abs. 4 ZPO hingewiesen wird, an dessen Stelle.
+(4) In besonderen Feststellungsverfahren nach § 54 Abs. 1 sowie in Verfahren über wiederkehrende Leistungen in Sozialrechtssachen und über vertragliche Ruhegenüsse ist die Revision ohne die Beschränkungen des Abs. 2 zulässig.
+
+## § 47
+<!-- {"label":"§ 47","id":"NOR12011307","since":"1987-01-01"} -->
+
+§ 47. (1) Die Rekursbeschränkungen des § 528 Abs. 1 Z 1 und 5 ZPO gelten nicht.
+(2) In besonderen Feststellungsverfahren nach § 54 Abs. 1 sowie in Verfahren über wiederkehrende Leistungen in Sozialrechtssachen und über vertragliche Ruhegenüsse ist der § 528 Abs. 2 ZPO nicht anzuwenden.
+
+## § 49
+<!-- {"label":"§ 49","id":"NOR12011309","since":"1987-01-01"} -->
+
+**II. Abschnitt – Arbeitsrechtssachen**
+**1. Unterabschnitt – Allgemeines**
+**Grundsatz**
+§ 49. Für Arbeitsrechtssachen gelten neben dem I. Abschnitt die Besonderheiten dieses Abschnitts.
+
+## § 50
+<!-- {"label":"§ 50","id":"NOR12011310","since":"1987-01-01"} -->
+
+Gegenstand der Arbeitsrechtssachen
+§ 50. (1) Arbeitsrechtssachen sind bürgerliche Rechtsstreitigkeiten
+- 1. zwischen Arbeitgebern und Arbeitnehmern im Zusammenhang mit dem Arbeitsverhältnis oder mit dessen Anbahnung;
+- 2. zwischen Arbeitgebern oder Arbeitnehmern und Mitgliedern der Organe der Arbeitnehmerschaft im Zusammenhang mit deren Organtätigkeit sowie zwischen Arbeitgebern oder Arbeitnehmern und dem Betriebsratsfonds, soweit es sich nicht um Rechtsstreitigkeiten nach Abs. 2 handelt;
+- 3. zwischen Arbeitnehmern im Zusammenhang mit der gemeinsamen Arbeit;
+- 4. zwischen juristischen Personen, die zur Gewährung von Ruhegenüssen, Versorgungsgenüssen oder ähnlichen einem früheren Arbeitsverhältnis entspringenden Leistungen errichtet und keine Sozialversicherungsträger sind, und Personen, die solche Leistungen beanspruchen;
+- 5. über Ansprüche nach dem Bauarbeiter-Urlaubsgesetz 1972, BGBl. Nr. 414, zwischen der Urlaubskasse und Arbeitgebern oder Arbeitnehmern mit Ausnahme des im § 25 des Bauarbeiter-Urlaubsgesetzes 1972 geregelten Verfahrens;
+- 6. über Ansprüche gegen die Gehaltskasse auf Zahlung der nach dem Gehaltskassengesetz 1959, BGBl. Nr. 254, gebührenden Bezüge.
+(2) Ferner sind Arbeitsrechtssachen Streitigkeiten über Rechte oder Rechtsverhältnisse, die sich aus dem II. Teil des Arbeitsverfassungsgesetzes, BGBl. Nr. 22/1974, oder aus gleichartigen bundesrechtlichen Bestimmungen ergeben.
+
+## § 51
+<!-- {"label":"§ 51","id":"NOR12011311","since":"1987-01-01"} -->
+
+**Arbeitgeber- und Arbeitnehmerbegriff**
+§ 51. (1) Arbeitgeber und Arbeitnehmer im Sinn dieses Bundesgesetzes sind alle Personen, die zueinander in einem privat- oder öffentlich-rechtlichen Arbeitsverhältnis, in einem Lehr- oder sonstigen Ausbildungsverhältnis stehen oder gestanden sind.
+(2) Den Arbeitgebern stehen Personen gleich, für die von einem Arbeitnehmer auf Grund eines Arbeitsverhältnisses mit einem anderen wie von einem eigenen Arbeitnehmer Arbeit geleistet wird.
+(3) Den Arbeitnehmern stehen gleich
+- 1. Personen, die den Entgeltschutz für Heimarbeit genießen, sowie
+- 2. sonstige nicht mit gewerblicher Heimarbeit beschäftigte Personen, die, ohne in einem Arbeitsverhältnis zu stehen, im Auftrag und für Rechnung bestimmter Personen Arbeit leisten und wegen wirtschaftlicher Unselbständigkeit als arbeitnehmerähnlich anzusehen sind.
+
+## § 52
+<!-- {"label":"§ 52","id":"NOR12011312","since":"1987-01-01"} -->
+
+**Rechtsnachfolge**
+§ 52. Der § 50 gilt auch für Fälle, in denen die Rechtsstreitigkeiten geführt werden
+- 1. durch einen Rechtsnachfolger,
+- 2. durch eine Person, die kraft Gesetzes an Stelle der ursprünglichen Partei hiezu befugt ist,
+- 3. durch Hinterbliebene des Arbeitnehmers, die für sich
+  - a) aus dessen Arbeitsverhältnis Ansprüche auf Ruhegenuß, Abfertigung oder sonstige Versorgungsansprüche oder
+  - b) aus unerlaubten Handlungen, soweit sie mit dessen Arbeitsverhältnis in Zusammenhang stehen, Ersatzansprüche ableiten oder
+- 4. durch einen Versicherungsträger, der aus einer mit dem Arbeitsverhältnis zusammenhängenden unerlaubten Handlung eines Arbeitgebers oder eines diesem Gleichgestellten Ersatzansprüche nach dem § 334 ASVG, BGBl. Nr. 189/1955, ableitet.
+
+## § 53
+<!-- {"label":"§ 53","id":"NOR12011313","since":"1987-01-01"} -->
+
+**Parteifähigkeit und Klagslegitimation**
+§ 53. (1) Organe der Arbeitnehmerschaft sind, mit Ausnahme der Betriebs-, Betriebshaupt-, Betriebsräte-, Betriebsgruppen- und der Jugendversammlung, parteifähig.
+(2) Wenn nach dem streitigen Recht oder Rechtsverhältnis keine Person (kein parteifähiges Gebilde) in Betracht kommt, gegen die (das) eine Klage auf Feststellung oder Rechtsgestaltung nach § 50 Abs. 2 gerichtet werden könnte, kann sie – je nach dem, ob der Kläger Arbeitnehmer oder Arbeitgeber ist – gegen die zuständige kollektivvertragsfähige Körperschaft (§§ 4 bis 7 ArbVG) der Arbeitgeber beziehungsweise der Arbeitnehmer gerichtet werden.
+
+## § 54
+<!-- {"label":"§ 54","id":"NOR12011314","since":"1987-01-01"} -->
+
+Besondere Feststellungsverfahren
+§ 54. (1) In Arbeitsrechtssachen nach § 50 Abs. 1 können die parteifähigen Organe der Arbeitnehmerschaft im Rahmen ihres Wirkungsbereiches sowie der jeweilige Arbeitgeber auf Feststellung des Bestehens oder Nichtbestehens von Rechten oder Rechtsverhältnissen, die mindestens drei Arbeitnehmer ihres Betriebes oder Unternehmens betreffen, klagen oder geklagt werden.
+(2) Kollektivvertragsfähige Körperschaften der Arbeitgeber und der Arbeitnehmer (§§ 4 bis 7 ArbVG) können im Rahmen ihres Wirkungsbereichs gegen eine kollektivvertragsfähige Körperschaft der Arbeitnehmer beziehungsweise der Arbeitgeber beim Obersten Gerichtshof einen Antrag auf Feststellung des Bestehens oder Nichtbestehens von Rechten oder Rechtsverhältnissen anbringen, die einen von namentlich bestimmten Personen unabhängigen Sachverhalt betreffen. Der Antrag muß eine Rechtsfrage des materiellen Rechts auf dem Gebiet der Arbeitsrechtssachen nach § 50 zum Gegenstand haben, die für mindestens drei Arbeitgeber oder Arbeitnehmer von Bedeutung ist.
+(3) Der Antrag ist dem vom Antragsteller zu bezeichnenden Antragsgegner mit dem Auftrag zuzustellen, hiezu binnen vier Wochen Stellung zu nehmen. Innerhalb dieser Frist können auch andere kollektivvertragsfähige Körperschaften der Arbeitgeber oder der Arbeitnehmer im Rahmen ihres Wirkungsbereichs zu dem Antrag Stellung nehmen.
+(4) Der Oberste Gerichtshof hat über den Feststellungsantrag auf der Grundlage des darin angegebenen Sachverhalts durch den einfachen Senat (§ 11 Abs. 1) zu entscheiden. Die Entscheidung ist allen kollektivvertragsfähigen Körperschaften zuzustellen, die sich am Verfahren beteiligt haben.
+(5) Feststellungsklagen nach Abs. 1 und Anträge nach Abs. 2 können auch dann erhoben werden, wenn der Berechtigte eine Leistungsklage erheben könnte. Für die Dauer des Verfahrens über eine solche Feststellungsklage oder einen solchen Antrag sind alle Fristen zur Geltendmachung des Anspruchs des Berechtigten gehemmt. Nach Beendigung des Verfahrens steht dem Berechtigten zur Erhebung der Leistungsklage zumindest noch eine Frist von drei Monaten offen; war die ursprüngliche Frist kürzer, so steht dem Berechtigten nur diese offen. Der Beendigung steht das Ruhen des Verfahrens gleich.
+
+## § 55
+<!-- {"label":"§ 55","id":"NOR12011315","since":"1987-01-01"} -->
+
+**Verfahren für zusammenhängende Streitigkeiten**
+§ 55. Nimmt der Kläger die Zuständigkeit nach § 8 Abs. 2 zu Recht in Anspruch, so sind die für die Rechtsstreitigkeiten nach § 50 Abs. 1 geltenden Vorschriften anzuwenden.
+
+## § 56
+<!-- {"label":"§ 56","id":"NOR12011316","since":"1987-01-01"} -->
+
+Mahnverfahren
+§ 56. Die Bestimmungen über das Mahnverfahren (§§ 448 bis 453a ZPO) sind anzuwenden. Der bedingte Zahlungsbefehl ist - vorbehaltlich der Befugnisse eines Rechtspflegers - vom Vorsitzenden zu erlassen.
+
+## § 57
+<!-- {"label":"§ 57","id":"NOR12011317","since":"1987-01-01"} -->
+
+**Wert des Streitgegenstandes**
+§ 57. Das Gericht ist nicht an die Geldsumme gebunden, zu deren Annahme an Stelle der angesprochenen Sache sich der Kläger erboten oder die er als Wert des Streitgegenstandes angegeben hat.
+
+## § 58
+<!-- {"label":"§ 58","id":"NOR12011318","since":"1987-01-01"} -->
+
+**Kostenersatz und Gebühren**
+§ 58. (1) In Rechtsstreitigkeiten nach § 50 Abs. 2 steht einer Partei ein Kostenersatzanspruch an die andere nur im Verfahren vor dem Obersten Gerichtshof zu. In besonderen Feststellungsverfahren nach § 54 Abs. 2 steht keiner Partei ein Kostenersatzanspruch an die andere zu.
+(2) Die Parteien haben die den fachkundigen Laienrichtern nach § 32 ausgezahlten Beträge nicht zu ersetzen.
+
+## § 59
+<!-- {"label":"§ 59","id":"NOR12011319","since":"1987-01-01"} -->
+
+2. Unterabschnitt - Verfahren erster Instanz
+Verfahrensvereinfachungen
+§ 59. (1) Anzuwenden sind die Bestimmungen über
+- 1. den Vergleichsversuch (§ 433 ZPO); ihn hat der Vorsitzende durchzuführen;
+- 2. die abgesonderte Abhaltung einer ersten Tagsatzung und den Entfall einer Klagebeantwortung (§ 440 Abs. 1 und 2 ZPO); ist nach der Klage, besonders nach dem Inhalt ihr beigelegter Urkunden anzunehmen, daß sich der Beklagte in die Rechtsstreitigkeit einlassen wird, so soll keine abgesonderte erste Tagsatzung abgehalten werden;
+- 3. die Unzuständigkeitseinrede (§ 441 ZPO);
+- 4. die Versäumungsurteile und die Widersprüche gegen diese (§§ 442, 442a ZPO);
+- 5. die Belehrung über den Vertretungszwang in Rechsmittelverfahren (§ 447 ZPO) mit der Maßgabe, daß sich die Parteien im Verfahren vor der zweiten Instanz außer eines Rechtsanwaltes auch einer anderen qualifizierten Person bedienen können und
+- 6. die Besitzstörungsklagen (§§ 454 bis 459 ZPO).
+(2) Bezirksgerichte, in deren Sprengel ein Landes- oder Kreisgericht seinen Sitz hat oder für deren Sprengel es als Arbeits- und Sozialgericht Gerichtstage abhält, haben nur nach Belehrung der Partei über diesen Umstand und auf Grund eines dennoch von ihr gestellten Antrags Ladungen zum Vergleichsversuch vorzunehmen.
+
+## § 60
+<!-- {"label":"§ 60","id":"NOR12011320","since":"1987-01-01"} -->
+
+**Teilurteil**
+§ 60. In Rechtsstreitigkeiten über den Fortbestand des Arbeitsverhältnisses, in denen auch andere Ansprüche Streitgegenstand sind, kann ein Teilurteil (§ 391 ZPO) über den Fortbestand des Arbeitsverhältnisses nur auf Antrag gefällt werden.
+
+## § 61
+<!-- {"label":"§ 61","id":"NOR12011321","since":"1987-01-01"} -->
+
+Wirkungen von Entscheidungen
+§ 61. (1) Die rechtzeitige Erhebung der Berufung gegen das erste Urteil des Gerichts erster Instanz hemmt nur den Eintritt der Rechtskraft, nicht jedoch den der Vollstreckbarkeit in Rechtsstreitigkeiten
+- 1. über den Fortbestand des Arbeitsverhältnisses und daraus abgeleitete Ansprüche auf das rückständige laufende Arbeitsentgelt;
+- 2. über Ansprüche auf das bei Beendigung des Arbeitsverhältnisses rückständige laufende Arbeitsentgelt;
+- 3. über die Herausgabe der dem Arbeitnehmer bei Auflösung des Arbeitsverhältnisses auszufolgenden Arbeitspapiere und herauszugebenden Gegenstände;
+- 4. über die Zurückstellung der dem Arbeitnehmer vom Arbeitgeber zur Ausübung der Arbeit zur Verfügung gestellten Gegenstände;
+- 5. nach § 50 Abs. 2.
+(2) Das im Abs. 1 genannte Urteil wirkt, auch wenn es inzwischen aufgehoben oder durch ein anderes Urteil ersetzt worden ist, bis zur Beendigung des Verfahrens weiter, soweit die Parteien nichts anderes vereinbaren. Urteile nach Abs. 1 Z 1 oder 2 wirken unbeschadet eines allfälligen Rückzahlungsanspruchs.
+(3) Die Abs. 1 und 2 gelten nicht in besonderen Feststellungsverfahren nach § 54 Abs. 1.
+
+## § 62
+<!-- {"label":"§ 62","id":"NOR12011322","since":"1987-01-01"} -->
+
+§ 62. (1) Betreffen Rechtsstreitigkeiten nach § 50 Abs. 2 namentlich bestimmte Arbeitnehmer, die nicht Partei sind, so ist auch diesen die Klage und die Ladung zur ersten Tagsatzung (ersten Tagsatzung zur mündlichen Streitverhandlung) zuzustellen; die Rechtskraft der in diesen Rechtsstreitigkeiten ergehenden Urteile sowie die Wirkung nach § 61 erstrecken sich auch auf diese namentlich bestimmten Arbeitnehmer.
+(2) In anderen Rechtsstreitigkeiten nach § 50 Abs. 2 ist - außer den Zustellungen an die Parteien - auch die Bekanntmachung des Gegenstandes der Rechtsstreitigkeit sowie des Termins der ersten Tagsatzung (der ersten Tagsatzung zur mündlichen Streitverhandlung) vorzunehmen; die Bekanntmachung ist durch einen Gerichtsbediensteten in dem Betrieb anzuschlagen, auf den sich die Rechtsstreitigkeit bezieht. Der Anschlag ist an einer für Betriebskundmachungen dienenden Stelle oder an einem sonst für alle Betriebsangehörigen zugänglichen Ort anzubringen; der § 26 Abs. 1 und 2 EO ist sinngemäß anzuwenden. Wenn vom Gericht keine längere Frist festgesetzt worden ist, darf die Bekanntmachung frühestens am dreißigsten Tag abgenommen werden; das Beschädigen oder Entfernen der Bekanntmachung läßt die Gültigkeit der Zustellung unberührt.
+(3) Urteile in Rechtsstreitigkeiten nach § 50 Abs. 2 - ausgenommen solche über den Fortbestand des Arbeitsverhältnisses - wirken nicht zurück.
+
+## § 63
+<!-- {"label":"§ 63","id":"NOR12011323","since":"1987-01-01"} -->
+
+**3. Unterabschnitt – Rechtsmittelverfahren**
+**Neuerungszulässigkeit im Berufungsverfahren**
+§ 63. (1) Nicht anzuwenden sind die Bestimmungen über das Neuerungsverbot nach § 482 ZPO in Rechtsstreitigkeiten nach § 50 Abs. 1 und über den Fortbestand des Arbeitsverhältnisses, sofern es sich um ein Vorbringen einer Partei handelt, die bisher in keiner Lage des Verfahrens durch eine qualifizierte Person vertreten war.
+(2) Das nach Abs. 1 zu beachtende neue Vorbringen ist bis zum Schluß der mündlichen Berufungsverhandlung und auch für den Prozeßgegner zulässig, der durch eine qualifizierte Person vertreten war, dies jedoch nur in Ansehung des von der vorgebrachten Neuerung betroffenen Anspruchs. Über die Neuerungen hat das Berufungsgericht selbst zu verhandeln und zu entscheiden, falls es nicht aus anderen Gründen nach § 496 ZPO das angefochtene Urteil aufhebt und die Rechtssache an das Prozeßgericht erster Instanz zurückweist.
+(3) Der Abs. 1 gilt nicht, wenn sich die Berufung gegen ein Versäumungsurteil nach § 396 ZPO richtet.
+
+## § 64
+<!-- {"label":"§ 64","id":"NOR12011324","since":"1987-01-01"} -->
+
+**III. Abschnitt – Sozialrechtssachen**
+**1. Unterabschnitt – Allgemeines**
+**Grundsatz**
+§ 64. Für Sozialrechtssachen gelten neben dem I. Abschnitt die Besonderheiten dieses Abschnitts.
+
+## § 65
+<!-- {"label":"§ 65","id":"NOR12011325","since":"1987-01-01"} -->
+
+**Gegenstand der Sozialrechtssachen**
+§ 65. (1) Sozialrechtssachen sind Rechtsstreitigkeiten über
+- 1. den Bestand, den Umfang oder das Ruhen eines Anspruchs auf Versicherungsleistungen, soweit hiebei nicht die Versicherungszugehörigkeit, die Versicherungszuständigkeit, die Leistungszugehörigkeit oder die Leistungszuständigkeit in Frage stehen (§ 354 Z 1 ASVG, § 194 GSVG, § 182 BSVG, § 65 NVG 1972, § 129 B-KUVG);
+- 2. die Pflicht zum Rückersatz einer zu Unrecht empfangenen Versicherungsleistung (§ 354 Z 2 ASVG, § 194 GSVG, § 182 BSVG, § 65 NVG 1972, § 129 B-KUVG, Z 6 bis 8 sowie §§ 89 und 91);
+- 3. Ersatzansprüche der Träger der Sozialhilfe (§ 354 Z 3 ASVG, § 194 GSVG, § 182 BSVG, § 65 NVG 1972, § 129 B-KUVG);
+- 4. den Bestand von Versicherungszeiten der Pensionsversicherung (§§ 247, 247a ASVG, §§ 117a, 117b GSVG, §§ 108a, 108b BSVG, §§ 46a, 46b NVG 1972), soweit diese Rechtsstreitigkeiten nicht Teil einer Rechtsstreitigkeit nach Z 1 sind (§ 354 Z 4 ASVG, § 194 GSVG, § 182 BSVG, § 65 NVG 1972, § 129 B-KUVG);
+- 5. die Kostenersatzpflicht eines Versicherungsträgers beziehungsweise eines Versicherten in einem Verfahren in Leistungssachen (§ 359 Abs. 2, 4 und 5 ASVG, § 194 GSVG, § 182 BSVG, § 65 NVG 1972, § 129 B-KUVG, Z 6 bis 8);
+- 6. Ansprüche auf Sonderunterstützung nach dem Sonderunterstützungsgesetz, BGBl. Nr. 642/1973;
+- 7. Ansprüche auf Insolvenz-Ausfallgeld oder einen Vorschuß auf dieses nach dem Insolvenz-Entgeltsicherungsgesetz, BGBl. Nr. 324/1977;
+- 8. Ansprüche auf Sonderruhegeld nach dem Nachtschicht-Schwerarbeitsgesetz, BGBl. Nr. 354/1981.
+(2) Unter den Abs. 1 fallen auch Klagen auf Feststellung. Als Feststellung eines Rechtsverhältnisses oder Rechts gilt auch diejenige, daß eine Gesundheitsstörung Folge eines Arbeits(Dienst)unfalls oder einer Berufskrankheit ist (§ 367 Abs. 1 ASVG).
+
+## § 66
+<!-- {"label":"§ 66","id":"NOR12011326","since":"1987-01-01"} -->
+
+Einteilung der Parteien
+§ 66. Diejenigen Bestimmungen dieses Bundesgesetzes, die sich auf Versicherungsträger beziehen, sind auch auf die Träger der Sozialhilfe und die Arbeitsämter (§ 8 SUG, § 10 IESG) anzuwenden, diejenigen Bestimmungen, die sich auf Versicherte beziehen, auf alle anderen Parteien.
+
+## § 67
+<!-- {"label":"§ 67","id":"NOR12011327","since":"1987-01-01"} -->
+
+**Verfahrensvoraussetzungen**
+§ 67. (1) In einer Leistungssache nach § 65 Abs. 1 Z 1, 4 und 6 bis 8 sowie über die Kostenersatzpflicht eines Versicherungsträgers nach § 65 Abs. 1 Z 5 darf – vorbehaltlich des § 68 – vom Versicherten eine Klage nur erhoben werden, wenn der Versicherungsträger
+- 1. darüber bereits mit Bescheid entschieden hat oder
+- 2. den Bescheid nicht innerhalb von sechs Monaten – handelt es sich um Leistungen aus der Krankenversicherung nicht innerhalb von drei Monaten – erlassen hat
+  - a) nach dem Eingang des Antrags auf Erlassung eines Bescheides, wenn ein solcher nur auf ausdrückliches Verlangen zu erlassen ist (§ 367 Abs. 1 Z 2 ASVG);
+  - b) sonst nach dem Eingang des Antrags auf Zuerkennung der Leistung beziehungsweise auf Feststellung von Versicherungszeiten der Pensionsversicherung.
+(2) Die Klage muß in den Fällen des Abs. 1 Z 1 bei sonstigem Verlust der Möglichkeit der gerichtlichen Geltendmachung des Anspruchs innerhalb der unerstreckbaren Frist von vier Wochen – handelt es sich um Leistungen der Pensionsversicherung von drei Monaten – ab Zustellung des Bescheides erhoben werden. Die Tage des Postenlaufs werden in die Frist nicht eingerechnet.
+
+## § 68
+<!-- {"label":"§ 68","id":"NOR12011328","since":"1987-01-01"} -->
+
+§ 68. Hat der Versicherungsträger in den Fällen des § 362 ASVG den Antrag zurückgewiesen und vermag der Versicherte dem Gericht eine wesentliche Änderung des zuletzt festgestellten Gesundheitszustandes glaubhaft zu machen, so hat es das gerichtliche Verfahren ohne Rücksicht auf den § 67 Abs. 1 Z 1 durchzuführen und in der Sache selbst zu entscheiden. Der § 67 Abs. 2 ist sinngemäß anzuwenden.
+
+## § 69
+<!-- {"label":"§ 69","id":"NOR12011329","since":"1987-01-01"} -->
+
+§ 69. In einer Leistungssache nach § 65 Abs. 1 Z 2 und über die Kostenersatzpflicht des Versicherten nach § 65 Abs. 1 Z 5 darf vom Versicherten eine Klage nur erhoben werden, wenn der Versicherungsträger hierüber bereits mit Bescheid entschieden hat. Der § 67 Abs. 2 ist sinngemäß anzuwenden.
+
+## § 70
+<!-- {"label":"§ 70","id":"NOR12011330","since":"1987-01-01"} -->
+
+§ 70. (1) In einer Leistungssache nach § 65 Abs. 1 Z 3 darf eine Klage nur erhoben werden, wenn der Versicherungsträger
+- 1. einen vom Träger der Sozialhilfe geltend gemachten Ersatzanspruch bereits ganz oder teilweise schriftlich abgelehnt oder
+- 2. dem Träger der Sozialhilfe innerhalb von sechs Monaten nach Anmeldung des Anspruchs seine Stellungnahme hiezu nicht schriftlich mitgeteilt hat.
+(2) Die Klage muß in den Fällen des Abs. 1 Z 1 bei sonstigem Verlust der Möglichkeit der gerichtlichen Geltendmachung des Anspruchs innerhalb der unerstreckbaren Frist von vier Wochen nach Zustellung der Ablehnung erhoben werden. Die Tage des Postenlaufs werden in die Frist nicht eingerechnet.
+
+## § 71
+<!-- {"label":"§ 71","id":"NOR12011331","since":"1987-01-01"} -->
+
+Wirkungen der Klage
+§ 71. (1) Wird in einer Leistungssache nach § 65 Abs. 1 Z 1, 2 oder 4 bis 8 die Klage rechtzeitig erhoben, so tritt der Bescheid des Versicherungsträgers im Umfang des Klagebegehrens außer Kraft; Bescheide, die durch den außer Kraft getretenen Bescheid abgeändert worden sind, werden insoweit aber nicht wieder wirksam.
+(2) Nach der Einbringung der Klage in einer Sozialrechtssache nach § 65 Abs. 1 Z 1, 6 oder 8 hat der Versicherungsträger dem Kläger diejenige Leistung, die Gegenstand der Klage ist, bis zur rechtskräftigen Beendigung des Verfahrens vorläufig insoweit zu gewähren, als dies dem außer Kraft getretenen Bescheid entspricht.
+(3) Erläßt der Versicherungsträger wegen einer Änderung der Verhältnisse während des Verfahrens einen neuen Bescheid, so gilt der Abs. 2 nicht.
+(4) Der Abs. 2 gilt auch nicht in Rechtsstreitigkeiten über die Wiederaufnahme der Heilbehandlung Unfallverletzter.
+(5) Tritt durch die Klage ein Bescheid, mit dem der Versicherungsträger wegen einer wesentlichen Änderung der Verhältnisse die Leistung neu festgestellt hat, außer Kraft, so ist in dem über die Klage eingeleiteten Verfahren die Rechtskraft einer den selben Anspruch betreffenden früher gefällten gerichtlichen Entscheidung nicht zu berücksichtigen.
+
+## § 72
+<!-- {"label":"§ 72","id":"NOR12011332","since":"1987-01-01"} -->
+
+Zurücknahme der Klage
+§ 72. Für die Zurücknahme der Klage gelten folgende Besonderheiten:
+- 1. Der durch die Klage außer Kraft getretene Bescheid tritt durch die Zurücknahme der Klage nicht wieder in Kraft;
+- 2. nimmt ein Versicherter seine Klage zurück, so
+  - a) bedarf er hiezu in keinem Fall der Zustimmung des Versicherungsträgers;
+  - b) gilt sein Antrag soweit als zurückgezogen, als der darüber ergangene Bescheid durch die Klage außer Kraft getreten ist;
+  - c) hat der Versicherungsträger binnen vier Wochen ab Kenntnis von der Klagsrücknahme mit Bescheid jene Leistung festzustellen, die er dem Versicherten auch nach dem Zeitpunkt der Zurücknahme der Klage nach dem § 71 Abs. 2 zu gewähren hätte, wenn die Klage nicht zurückgenommen worden wäre;
+  - d) darf er in einer Leistungssache nach § 65 Abs. 1 Z 1, 6 oder 8 eine Klage auf Leistung erheben, wenn der Versicherungsträger seiner Verpflichtung nach lit. c nicht nachkommt;
+- 3. in einer Rechtsstreitigkeit nach § 65 Abs. 1 Z 2 oder über die Kostenersatzpflicht des Versicherten nach § 65 Abs. 1 Z 5 kann die Klage nicht zurückgenommen werden.
+
+## § 73
+<!-- {"label":"§ 73","id":"NOR12011333","since":"1987-01-01"} -->
+
+**Zurückweisung der Klage**
+§ 73. Wird eine Klage erhoben, obwohl die in den §§ 67 bis 70 und § 72 Z 2 lit. d genannten Voraussetzungen nicht vorliegen, so ist die Klage in jeder Lage des Verfahrens zurückzuweisen.
+
+## § 74
+<!-- {"label":"§ 74","id":"NOR12011334","since":"1987-01-01"} -->
+
+Vorfrage
+§ 74. (1) Ist in einer Rechtsstreitigkeit nach § 65 Abs. 1 Z 1 oder 6 bis 8 die Versicherungspflicht, die Versicherungsberechtigung, der Beginn oder das Ende der Versicherung (§ 355 Z 1 ASVG), die maßgebende Beitragsgrundlage oder die Angehörigeneigenschaft (§ 410 Abs. 1 Z 7 ASVG) als Vorfrage strittig, so ist das Verfahren zu unterbrechen, bis über diese Vorfrage als Hauptfrage im Verfahren in Verwaltungssachen rechtskräftig entschieden worden ist, dies einschließlich eines allenfalls anhängig gewordenen Verwaltungsgerichtshofsverfahrens. Ist im Zeitpunkt der Unterbrechung des Verfahrens noch kein Verfahren in Verwaltungssachen anhängig, so hat das Gericht die Einleitung des Verfahrens beim Versicherungsträger anzuregen. Einem Rekurs gegen den Unterbrechungsbeschluß kann aufschiebende Wirkung nicht zuerkannt werden.
+(2) Im Fall einer Unterbrechung nach Abs. 1 hat das Gericht auf Antrag des Klägers dem Beklagten eine vorläufige Leistung bis zur rechtskräftigen Beendigung des gerichtlichen Verfahrens durch Beschluß aufzuerlegen, soweit der Kläger seinen Anspruch dem Grunde und der Höhe nach glaubhaft macht. Dem Rekurs gegen den dem Antrag des Klägers zur Gänze oder teilweise stattgebenden Beschluß kann aufschiebende Wirkung nicht zuerkannt werden. Im übrigen sind die für einstweilige Verfügungen geltenden Bestimmungen sinngemäß anzuwenden, ausgenommen jene über die Gefährdungsbescheinigung und die Sicherheitsleistung. Wird in der Folge die Klage rechtskräftig abgewiesen oder die dem Kläger zustehende Leistung rechtskräftig in einer geringeren Höhe festgesetzt, so gilt für seine Rückzahlungspflicht der § 91 Abs. 2 bis 5 sinngemäß.
+
+## § 75
+<!-- {"label":"§ 75","id":"NOR12011335","since":"1987-01-01"} -->
+
+Weitere Verfahrensbesonderheiten
+§ 75. (1) Die Bestimmungen über das Ruhen des Verfahrens infolge Nichterscheinens der Parteien (§ 170 ZPO) und über das Urteil in Versäumnisfällen (§§ 396 bis 403 ZPO) sind, ausgenommen in Rechtsstreitigkeiten nach § 65 Abs. 1 Z 3, nicht anzuwenden.
+(2) Auch im Falle einer schriftlichen Begutachtung ist der Sachverständige von Amts wegen zur Erörterung des Gutachtens (§ 357 ZPO) zur mündlichen Streitverhandlung zu laden, es sei denn, daß es offenkundig der Erörterung nicht bedarf.
+(3) Rechtsstreitigkeiten können im Umfang des Klagebegehrens durch gerichtlichen Vergleich ganz oder teilweise beigelegt werden.
+
+## § 76
+<!-- {"label":"§ 76","id":"NOR12011336","since":"1987-01-01"} -->
+
+Prozeßnachfolge
+§ 76. (1) In einer Rechtsstreitigkeit nach § 65 Abs. 1 Z 1, 4, 6 oder 8 oder über die Kostenersatzpflicht des Versicherungsträgers nach § 65 Abs. 1 Z 5 wird das Verfahren durch den Tod des Klägers in jeder Lage unterbrochen.
+(2) Zur Aufnahme eines nach Abs. 1 unterbrochenen Verfahrens sind nacheinander der Ehegatte, die leiblichen Kinder, die Wahlkinder, die Stiefkinder, die Eltern und die Geschwister berechtigt, alle diese Personen jedoch nur, wenn sie mit dem Kläger zur Zeit seines Todes in häuslicher Gemeinschaft gelebt haben; steht der Anspruch mehreren Kindern oder Geschwistern des Klägers zu, so sind sie nur bezüglich ihres Teiles zur Aufnahme des unterbrochenen Verfahrens berechtigt. Letztlich sind hiezu die Verlassenschaft nach dem Versicherten beziehungsweise dessen Erben berechtigt.
+(3) Handelt es sich um Ansprüche nach dem BSVG, so gelten die Abs. 1 und 2 mit der Maßgabe, daß nach den Stiefkindern und vor den Eltern des verstorbenen Klägers dessen Schwiegerkinder zur Aufnahme des unterbrochenen Verfahrens berechtigt sind, wenn sie mit ihm zur Zeit seines Todes in häuslicher Gemeinschaft gelebt haben.
+
+## § 77
+<!-- {"label":"§ 77","id":"NOR12011337","since":"1987-01-01"} -->
+
+Kostenersatzansprüche
+§ 77. (1) Vorbehaltlich des Abs. 3 und des § 79 hat in einer Rechtsstreitigkeit zwischen einem Versicherungsträger und einem Versicherten
+- 1. der Versicherungsträger die Kosten, die ihm durch das Verfahren erwachsen sind, ohne Rücksicht auf dessen Ausgang selbst zu tragen; das gilt auch für den Ersatz der Gebühren der Zeugen und Sachverständigen sowie den mit Augenscheinen verbundenen Aufwand;
+- 2. der Versicherte gegenüber dem Versicherungsträger Anspruch auf Ersatz aller seiner sonstigen durch die Prozeßführung verursachten, zur zweckentsprechenden Rechtsverfolgung oder Rechtsverteidigung notwendigen Verfahrenskosten
+  - a) - vorbehaltlich des Abs. 2 - nach dem Wert des Ersiegten;
+  - b) dem Grunde und der Höhe nach nur nach Billigkeit, wenn er zur Gänze unterliegt; dabei ist besonders auf die tatsächlichen oder rechtlichen Schwierigkeiten des Verfahrens sowie auf die Einkommens- und Vermögensverhältnisse des Versicherten Bedacht zu nehmen.
+(2) Hat die Rechtsstreitigkeit eine Feststellung oder einen Anspruch des Versicherten auf eine wiederkehrende Leistung zum Gegenstand, so ist - auch wenn er nur teilweise obsiegt - bei der Festsetzung seines Kostenersatzanspruchs von dem im § 49 Abs. 1 Z 1 JN genannten Betrag auszugehen.
+(3) Hat der Versicherte dem Versicherungsträger durch Mutwillen, Verschleppung oder Irreführung Verfahrenskosten verursacht, so hat er diese Kosten dem Versicherungsträger nach Billigkeit zu ersetzen.
+
+## § 78
+<!-- {"label":"§ 78","id":"NOR12011338","since":"1987-01-01"} -->
+
+Anrechnung
+§ 78. Zahlungen, die der Versicherungsträger nach § 71 Abs. 2 oder 3, § 89 Abs. 2 oder § 91 Abs. 1 erbracht hat, werden auf die von ihm in diesem Zusammenhang zu erbringenden Versicherungsleistungen angerechnet, sobald diese der Höhe nach endgültig festgesetzt sind; dies gilt vorbehaltlich des § 89 Abs. 2 letzter Satz und des § 91 Abs. 2 bis 5.
+
+## § 79
+<!-- {"label":"§ 79","id":"NOR12011339","since":"1987-01-01"} -->
+
+Gebührenansprüche von Versicherten
+§ 79. (1) Ein Versicherter hat in sinngemäßer Anwendung der für Zeugen geltenden Bestimmungen des GebAG 1975 Anspruch auf Ersatz seiner notwendigen Kosten und Entschädigung für Zeitversäumnis sowie auf den Entgang an Krankengeld und an Leistungen nach dem Arbeitslosenversicherungsgesetz 1977, wenn er
+- 1. auf Anordnung des Gerichts bei diesem oder anderenorts erschienen ist oder
+- 2. zwar ohne Anordnung des Gerichts zur mündlichen Verhandlung erschienen ist, aber sein Erscheinen erforderlich war.
+(2) Über das Vorliegen der Anspruchsvoraussetzung nach Abs. 1 Z 2 hat der Vorsitzende zu entscheiden.
+
+## § 80
+<!-- {"label":"§ 80","id":"NOR12011340","since":"1987-01-01"} -->
+
+**Gebührenfreiheit**
+§ 80. Schriften, Amtshandlungen und Vollmachten sind von den Gerichts-, Justizverwaltungs- und Stempelgebühren befreit. Wird außerhalb des Verfahrens über Sozialrechtssachen von den Schriften oder Vollmachten Gebrauch gemacht, so sind die Stempelgebühren zu entrichten.
+
+## § 81
+<!-- {"label":"§ 81","id":"NOR12011341","since":"1987-01-01"} -->
+
+Verständigung vom Verfahrensausgang
+§ 81. Je eine Ausfertigung der Entscheidung, mit der die Sozialrechtssache für die Instanz vollständig erledigt wird, ist auch dem Bundesministerium für soziale Verwaltung und dem Hauptverband der österreichischen Sozialversicherungsträger unmittelbar zu übersenden.
+
+## § 82
+<!-- {"label":"§ 82","id":"NOR12011342","since":"1987-01-01"} -->
+
+**2. Unterabschnitt – Verfahren erster Instanz**
+**Klage**
+§ 82. (1) Die Klage hat ein unter Bedachtnahme auf die Art des erhobenen Anspruchs hinreichend bestimmtes Begehren zu enthalten.
+(2) Das von einem Versicherten erhobene Klagebegehren ist auch dann hinreichend bestimmt (Abs. 1), wenn es
+- 1. auf Leistungen beziehungsweise die Feststellung von Versicherungszeiten der Pensionsversicherung (§§ 247, 247a ASVG, §§ 117a, 117b GSVG, §§ 108a, 108b BSVG, §§ 46a, 46b NVG 1972) „im gesetzlichen Ausmaß“ gerichtet ist und
+- 2. in den angegebenen Tatsachen, auf die es sich stützt, die für die Bestimmung der Leistung dem Grunde und der Höhe nach beziehungsweise die für die Feststellung von Versicherungszeiten der Pensionsversicherung dem Grunde nach erforderlichen Angaben enthält.
+(3) Es ist insbesondere nicht erforderlich, daß das von einem Versicherten erhobene Klagebegehren anführt:
+- 1. einen bestimmten Geldbetrag, wenn es auf eine Leistung gerichtet ist;
+- 2. einen bestimmten Grad der Gesundheitsstörung, wenn es sich darauf stützt, daß sie Folge eines Arbeits(Dienst)unfalls oder einer Berufskrankheit (§ 367 Abs. 1 ASVG) ist (§ 65 Abs. 2);
+- 3. eine bestimmte Anzahl von Versicherungsmonaten, wenn es auf die Feststellung von Versicherungszeiten der Pensionsversicherung gerichtet ist.
+(4) Ein Begehren „im gesetzlichen Ausmaß“ ist so zu verstehen, daß es auf das für den Versicherten Günstigste gerichtet ist.
+(5) Ein auf einen Arbeits(Dienst)unfall oder eine Berufskrankheit gestütztes Leistungsbegehren schließt das Eventualbegehren auf Feststellung ein, daß die geltend gemachte Gesundheitsstörung Folge eines Arbeits(Dienst)unfalls oder einer Berufskrankheit ist, sofern darüber nicht schon abgesprochen worden ist.
+
+## § 83
+<!-- {"label":"§ 83","id":"NOR12011343","since":"1987-01-01"} -->
+
+**Klagseinbringung**
+§ 83. Jeder Klage ist eine Ausfertigung des Bescheides des Versicherungsträgers in Ur- oder Abschrift anzuschließen; dies gilt nicht für Sozialrechtssachen nach § 65 Abs. 1 Z 3.
+
+## § 84
+<!-- {"label":"§ 84","id":"NOR12011344","since":"1987-01-01"} -->
+
+§ 84. In einer Sozialrechtssache nach § 65 Abs. 1 Z 1, 2 und 4 bis 8 kann der Versicherte die Klage bei demjenigen Versicherungsträger einbringen, der den Bescheid erlassen hat. Die Klage gilt als beim zuständigen Gericht eingebracht.
+
+## § 85
+<!-- {"label":"§ 85","id":"NOR12011345","since":"1987-01-01"} -->
+
+Klagebeantwortung
+§ 85. (1) In Rechtsstreitigkeiten nach § 65 Abs. 1 Z 1, 2 und 4 bis 8 hat der Vorsitzende, ohne eine erste Tagsatzung anzuberaumen, dem geklagten Versicherungsträger die Klagebeantwortung mit schriftlichem Beschluß unter Setzung einer Frist von zwei Wochen aufzutragen.
+(2) Wird die Klage beim Versicherungsträger eingebracht, so hat dieser binnen zwei Wochen nach deren Erhalt
+- 1. die Klage an das zuständige Gericht weiterzuleiten und
+- 2. die Klagebeantwortung ohne gerichtlichen Auftrag zu überreichen.
+
+## § 86
+<!-- {"label":"§ 86","id":"NOR12011346","since":"1987-01-01"} -->
+
+**Änderung der Klage**
+§ 86. In Rechtsstreitigkeiten nach § 65 Abs. 1 Z 1, 2, 4 und 6 bis 8 sowie über die Kostenersatzpflicht des Versicherungsträgers nach § 65 Abs. 1 Z 5 ist eine Änderung der Klage hinsichtlich des Gesundheitszustandes, des Ausmaßes der vom Versicherten eingeklagten Versicherungsleistung (des Teils der Versicherungsleistung) sowie der Anzahl der festzustellenden Versicherungszeiten der Pensionsversicherung ohne Zustimmung des Beklagten bis zum Schluß der mündlichen Verhandlung zulässig. Die §§ 67 und 69 sind insoweit nicht anzuwenden.
+
+## § 87
+<!-- {"label":"§ 87","id":"NOR12011347","since":"1987-01-01"} -->
+
+Beweisverfahren
+§ 87. (1) Vorbehaltlich der Abs. 2 bis 4 hat das Gericht sämtliche notwendig erscheinenden Beweise von Amts wegen aufzunehmen; der § 183 Abs. 2 ZPO gilt nicht.
+(2) Der Abs. 1 gilt nicht für Rechtsstreitigkeiten nach § 65 Abs. 1 Z 3.
+(3) Nur gegenüber einer Partei, die Versicherungsträger ist oder als Versicherter von einer qualifizierten Person vertreten wird, sind die Vorschriften über zugestandene Tatsachen (§§ 266, 267 ZPO) anzuwenden.
+(4) In Rechtsstreitigkeiten nach § 65 Abs. 1 Z 2 und über die Kostenersatzpflicht des Versicherten nach § 65 Abs. 1 Z 5 darf eine Klage wegen des Bestehens einer Rück- oder Kostenersatzpflicht des Klägers nur abgewiesen werden, wenn der Beklagte das Vorliegen der Voraussetzungen dieser Pflicht beweist.
+(5) Zum Sachverständigen darf nicht bestellt werden, wer zum Beklagten in einem Arbeitsverhältnis steht oder von ihm in Leistungssachen häufig als Sachverständiger beschäftigt wird.
+
+## § 88
+<!-- {"label":"§ 88","id":"NOR12011348","since":"1987-01-01"} -->
+
+**Vorbereitende Beweisaufnahmen**
+§ 88. Beweisaufnahmen, die während der mündlichen Streitverhandlung nicht durchgeführt werden könnten, diese erheblich erschweren oder unverhältnismäßig verzögern würden, sind möglichst schon vorher vom Vorsitzenden anzuordnen.
+
+## § 89
+<!-- {"label":"§ 89","id":"NOR12011349","since":"1987-01-01"} -->
+
+Urteile
+§ 89. (1) Urteile in Rechtsstreitigkeiten nach § 65 Abs. 1 Z 1 und 6 bis 8 können auch Leistungen auferlegen, die erst nach Erlassung des Urteils fällig werden.
+(2) Ergibt sich in einer Rechtsstreitigkeit nach § 65 Abs. 1 Z 1, 6 oder 8, in der das Klagebegehren auf eine Geldleistung gerichtet und dem Grunde und der Höhe nach bestritten ist, daß das Klagebegehren in einer zahlenmäßig noch nicht bestimmten Höhe gerechtfertigt ist, so kann das Gericht die Rechtsstreitigkeit dadurch erledigen, daß es das Klagebegehren als dem Grunde nach zu Recht bestehend erkennt und dem Versicherungsträger aufträgt, dem Kläger bis zur Erlassung des die Höhe der Leistung festsetzenden Bescheides eine vorläufige Zahlung zu erbringen; deren Ausmaß hat das Gericht unter sinngemäßer Anwendung des § 273 Abs. 1 ZPO festzusetzen. Wird danach die dem Kläger zustehende Leistung rechtskräftig in einer geringeren Höhe festgesetzt, als die vorläufig festgesetzte, so gilt für seine Pflicht zur Rückzahlung des Mehrbetrages der § 91 Abs. 2 bis 5 sinngemäß.
+(3) Wird in einer Rechtsstreitigkeit nach § 65 Abs. 1 Z 1 der Klage stattgegeben, so hat das Gericht für die vom Beklagten zu erbringenden Leistungen aus der Krankenversicherung eine kürzere als die im § 409 ZPO angeordnete Leistungsfrist nach Billigkeit zu bestimmen.
+(4) Wird in einer Rechtsstreitigkeit nach § 65 Abs. 1 Z 2 oder über die Kostenersatzpflicht des Versicherten nach § 65 Abs. 1 Z 5 die Klage abgewiesen, weil eine Rückersatz- oder Kostenersatzpflicht des Klägers besteht, so ist ihm unter einem der Rück(Kosten)ersatz an den Beklagten aufzuerlegen. Hiebei ist die Leistungsfrist unter Berücksichtigung der Familien-, Einkommens- und Vermögensverhältnisse des Klägers nach Billigkeit zu bestimmen; insoweit kann das Gericht die Zahlung auch in Raten anordnen.
+
+## § 90
+<!-- {"label":"§ 90","id":"NOR12011350","since":"1987-01-01"} -->
+
+3. Unterabschnitt - Rechtsmittelverfahren
+§ 90. Für das Rechtsmittelverfahren gelten folgende Besonderheiten:
+- 1. die ausschließliche Anfechtung des Ausspruchs über die Leistungsfrist sowie die Ratenanordnung (§ 89 Abs. 3 und 4) ist nicht zulässig;
+- 2. in Rechtsstreitigkeiten nach § 65 Abs. 1 Z 1, 4, 6 und 8 hemmt die Revision des Versicherungsträgers die Vollstreckbarkeit nicht.
+
+## § 91
+<!-- {"label":"§ 91","id":"NOR12011351","since":"1987-01-01"} -->
+
+Leistungsanspruch des Versicherten auf Grund eines Berufungsurteils
+§ 91. (1) Soweit ein Urteil des Berufungsgerichts in einer Rechtsstreitigkeit nach § 65 Abs. 1 Z 1, 4, 6 oder 8 dem Leistungsbegehren eines Versicherten stattgibt, hat ihm der Versicherungsträger diese Leistung bis zur rechtskräftigen Beendigung der Rechtsstreitigkeit zu gewähren; ergeht im Verfahren ein neuerliches Berufungsurteil, so richtet sich die vom Versicherungsträger an den Versicherten weiter zu gewährende Leistung nach diesem Berufungsurteil. Diese Leistungspflicht ist dem Versicherungsträger mit dem jeweiligen Berufungsurteil aufzuerlegen; der § 89 Abs. 2 ist hiebei anzuwenden.
+(2) Hat der Versicherte die vom Berufungsgericht zugesprochene Leistung erschlichen, so hat er sie rückzuerstatten.
+(3) Gesetzliche Bestimmungen über den Verzicht, die Stundung oder die Rückzahlung in Teilbeträgen von zu Unrecht empfangenen Leistungen bleiben unberührt.
+(4) Das Recht auf Rückforderung nach Abs. 2 verjährt binnen zwei Jahren ab dem Zeitpunkt, in dem die zugesprochene Leistung dem Versicherten rechtskräftig aberkannt worden ist.
+(5) Über den Rückforderungsanspruch des Versicherungsträgers ist nach den für Leistungssachen nach § 354 Z 2 ASVG geltenden Verfahrensvorschriften zu entscheiden.
+(6) Auf Zeiten des Bezuges einer vom Berufungsgericht zugesprochenen Leistung (Abs. 1 und 2) ist § 234 Abs. 1 Z 2 lit. a oder b oder Z 5 ASVG (§ 121 Z 6 lit. a oder b GSVG, § 112 Z 4 lit. a oder b BSVG) sinngemäß anzuwenden.
+
+## § 92
+<!-- {"label":"§ 92","id":"NOR12011352","since":"1987-01-01"} -->
+
+VIERTES HAUPTSTÜCK
+Ergänzende Bestimmungen
+Rechtsbelehrungen, Amtsbestätigungen, Verein-
+barungen
+§ 92. (1) In erster Instanz sind die Landes- und Kreisgerichte als Arbeits- und Sozialgerichte beziehungsweise das Arbeits- und Sozialgericht Wien (§§ 2 und 3) auch dazu berufen, außerhalb von Rechtsstreitigkeiten nach besonderen gesetzlichen Vorschriften vorgesehene Rechtsbelehrungen zu erteilen, Amtsbestätigungen auszustellen und Vereinbarungen zu protokollieren; jedes der genannten Gerichte ist hiefür örtlich zuständig.
+(2) In Angelegenheiten nach Abs. 1 gelten die allgemeinen Bestimmungen über das Verfahren außer Streitsachen; deren Durchführung obliegt dem Vorsitzenden.
+(3) In Angelegenheiten nach Abs. 1 sind die Schriften und Amtshandlungen von den Gerichts-, Justizverwaltungs- und Stempelgebühren befreit.
+
+## § 93
+<!-- {"label":"§ 93","id":"NOR12011353","since":"1987-01-01"} -->
+
+Ersatz des Aufwandes für Verfahren in Sozialrechtssachen
+§ 93. Alle bei den ordentlichen Gerichten im Rahmen ihrer Tätigkeit in Verfahren in Sozialrechtssachen erwachsenden Kosten, in denen ein Träger der Sozialversicherung Partei ist, sind von den Trägern der Sozialversicherung zu tragen; dazu gehören besonders auch die den Zeugen, Sachverständigen und Parteien sowie den fachkundigen Laienrichtern zu leistenden Gebühren beziehungsweise Entschädigungen (§ 32). Der Betrag dieser Kosten ist vom Bundesminister für Justiz dem Hauptverband der österreichischen Sozialversicherungsträger jährlich bekanntzugeben, nachdem er diesem die Einsicht in die Abrechnungen und Gelegenheit zu einer Stellungnahme gegeben hat. Diese Kosten können auch mit einem Pauschalbetrag angegeben werden. Sie sind dem Bund durch Zahlung an den Bundesminister für Justiz zu ersetzen. Das Gerichtliche Einbringungsgesetz 1962, BGBl. Nr. 288, ist nicht anzuwenden.
+
+## § 94
+<!-- {"label":"§ 94","id":"NOR12011360","since":"1987-01-01"} -->
+
+§ 94. (Anm.: Änderung des Amtshaftungsgesetzes)
+
+## § 95
+<!-- {"label":"§ 95","id":"NOR12011361","since":"1987-01-01"} -->
+
+§ 95. (Anm.: Änderung des Organhaftpflichtgesetzes)
+
+## § 96
+<!-- {"label":"§ 96","id":"NOR12011362","since":"1987-01-01"} -->
+
+§ 96. (Anm.: Änderung des ASVG)
+
+## § 98
+<!-- {"label":"§ 98","id":"NOR12011364","since":"1987-01-01"} -->
+
+FÜNFTES HAUPTSTÜCK
+Schluß- und Übergangsbestimmungen
+Inkrafttreten
+§ 98. Dieses Bundesgesetz tritt mit dem 1. Jänner 1987 in Kraft.
+
+## § 99
+<!-- {"label":"§ 99","id":"NOR12011354","since":"1987-01-01"} -->
+
+**Aufhebung von Rechtsvorschriften**
+§ 99. Es verlieren mit dem im § 98 genannten Zeitpunkt alle den gleichen Gegenstand regelnden Bestimmungen ihre Wirksamkeit, insbesondere werden aufgehoben:
+- 1. das Arbeitsgerichtsgesetz, BGBl. Nr. 170/1946,
+- 2. die nachstehenden, das arbeitsgerichtliche Verfahren betreffenden Bestimmungen:
+  - a) die Z 6 des Abs. 1 des § 49 JN,
+  - b) die Wendung „das Verfahren vor den Arbeitsgerichten“ und der davor stehende Beistrich im Abs. 2 des § 223 ZPO,
+  - c) der § 6 Abs. 3 des Bundesgesetzes über den Obersten Gerichtshof,
+  - d) der § 31 des Bauarbeiter-Urlaubsgesetzes 1972,
+  - e) der § 34 Abs. 1 erster und zweiter Satz des Gehaltskassengesetzes 1959,
+  - f) der § 18 des Patentgesetzes 1970, BGBl. Nr. 259,
+  - g) die ArbGerG-DV, BGBl. Nr. 183/1950,
+- 3. die Z 3 bis 6 des Abs. 1 des § 194 GSVG,
+- 4. die Z 3 bis 7 des § 182 BSVG,
+- 5. die Z 1 und die Bezeichnung des bisher zweiten Absatzes mit „2.“ im § 65 NVG 1972,
+- 6. die Wendung „und ferner, daß bei den Schiedsgerichten eine gemeinsame Abteilung für die Angelegenheiten der Kranken- und Unfallversicherung öffentlich Bediensteter zu bilden ist“ im § 129 B-KUVG.
+
+## § 100
+<!-- {"label":"§ 100","id":"NOR12011355","since":"1987-01-01"} -->
+
+**Verweisungen**
+§ 100. Soweit in anderen Rechtsvorschriften auf die Arbeitsgerichte, die Schiedsgerichte der Sozialversicherung, auf Bestimmungen des Arbeitsgerichtsgesetzes oder auf die das Leistungsstreitverfahren erster und zweiter Instanz betreffenden Bestimmungen der Sozialversicherungsgesetze (besonders der §§ 96 Z 8, 99 Z 3 bis 6) verwiesen wird, erhalten die Verweisungen ihren Inhalt aus den entsprechenden Bestimmungen dieses Bundesgesetzes.
+
+## § 101
+<!-- {"label":"§ 101","id":"NOR12011356","since":"1987-01-01"} -->
+
+Übergang von Rechtssachen
+§ 101. (1) Mit dem Inkrafttreten dieses Bundesgesetzes gelten als überwiesen
+- 1. die bei den Arbeitsgerichten anhängigen Rechtssachen an diejenigen Landes(Kreis)gerichte, in deren Sprengel die betreffenden Arbeitsgerichte ihren jeweiligen Sitz gehabt haben;
+- 2. die bei den Schiedsgerichten der Sozialversicherung anhängigen Rechtssachen an diejenigen Landes(Kreis)gerichte, in deren Sprengel der Versicherte seinen Wohnsitz (gewöhnlichen Aufenthalt), sonst der Beklagte seinen Sitz hat;
+- 3. die bei den Landes- und Kreisgerichten anhängigen Rechtsmittel gegen Entscheidungen von Arbeitsgerichten an diejenigen Oberlandesgerichte, in deren Sprengel die betreffenden Landes(Kreis)gerichte ihren jeweiligen Sitz haben;
+- 4. die beim Oberlandesgericht Wien anhängigen Rechtsmittel gegen Entscheidungen der Schiedsgerichte der Sozialversicherung für Oberösterreich, Salzburg, Steiermark, Kärnten, Tirol und Vorarlberg an diejenigen Oberlandesgerichte, in deren Sprengel die genannten Schiedsgerichte ihren jeweiligen Sitz gehabt haben.
+(2) Für die Zulässigkeit von Rechtsmitteln und die Gründe, die mit ihnen geltend gemacht werden können, sind die bis 31. Dezember 1986 hiefür geltenden Vorschriften maßgebend, wenn das Datum der Entscheidung vor dem 1. Jänner 1987 liegt.
+(3) Auf die vor dem Inkrafttreten dieses Bundesgesetzes bei den Landesgerichten nach dem Amtshaftungsgesetz gegen schuldtragende Organe auf Rückersatz oder nach dem Organhaftpflichtgesetz anhängig gewordenen Verfahren sind die bisherigen Verfahrensvorschriften anzuwenden.
+(4) Die im Zeitpunkt des Inkrafttretens dieses Bundesgesetzes bei den Einigungsämtern, Arbeitsämtern oder beim Verwaltungsgerichtshof anhängigen Verfahren sind von diesen nach den bisherigen Vorschriften zu Ende zu führen.
+
+## § 102
+<!-- {"label":"§ 102","id":"NOR12011357","since":"1987-01-01"} -->
+
+Übergangsbestimmungen für die Beisitzer
+§ 102. (1) Bis zur Leistung des Gelöbnisses der für die Landes- und Kreisgerichte jeweils zu wählenden (zu entsendenden) fachkundigen Laienrichter haben dieses Amt bei diesen Gerichten auszuüben:
+- 1. in Arbeitsrechtssachen die auf Grund des Arbeitsgerichtsgesetzes bestellten Beisitzer bei denjenigen Landes- und Kreisgerichten, in deren Sprengel die Arbeitsgerichte ihren Sitz gehabt haben, für die die Beisitzer jeweils bestellt worden waren;
+- 2. in Sozialrechtssachen die auf Grund der Bestimmungen der im § 100 genannten Gesetze bestellten Beisitzer bei sämtlichen Landes- und Kreisgerichten, die ihren Sitz im ehemaligen Sprengel des jeweiligen Schiedsgerichts der Sozialversicherung haben.
+(2) Bis zur Leistung des Gelöbnisses der für die Oberlandesgerichte jeweils zu wählenden (zu entsendenden) fachkundigen Laienrichter haben dieses Amt die auf Grund des Arbeitsgerichtsgesetzes für die im jeweiligen Oberlandesgerichtssprengel gelegenen Landes- und Kreisgerichte bestellten Beisitzer auszuüben.
+(3) Bis zur Leistung des Gelöbnisses der für den Obersten Gerichtshof zu wählenden (zu entsendenden) fachkundigen Laienrichter haben dieses Amt die für diesen Gerichtshof auf Grund des Arbeitsgerichtsgesetzes bestellten Beisitzer auszuüben.
+(4) Beisitzer, die für andere als die in der Anlage 1 aufgezählten Berufsgruppen (Untergruppen) bestellt worden sind, sind von einer weiteren Amtsausübung (Abs. 1 bis 3) ausgeschlossen.
+
+## § 103
+<!-- {"label":"§ 103","id":"NOR12011358","since":"1987-01-01"} -->
+
+**Wahl (Entsendung) der fachkundigen Laienrichter und Maßnahmen der Justizverwaltung**
+§ 103. Die Wahl (Entsendung) der fachkundigen Laienrichter sowie organisatorische und personelle Maßnahmen im Zusammenhang mit der Einrichtung der Arbeits- und Sozialgerichtsbarkeit können bereits von dem der Kundmachung dieses Bundesgesetzes folgenden Tag an getroffen werden. Sie dürfen frühestens mit dem im § 98 genannten Zeitpunkt in Wirksamkeit gesetzt werden.
+
+## § 104
+<!-- {"label":"§ 104","id":"NOR12011359","since":"1987-01-01"} -->
+
+**Vollziehung**
+§ 104. Mit der Vollziehung dieses Bundesgesetzes sind betraut:
+- 1. hinsichtlich der §§ 94 und 95 die Bundesregierung;
+- 2. hinsichtlich des § 97 Z 2 und 4 der Bundesminister für soziale Verwaltung;
+- 3. hinsichtlich des § 25 Abs. 1 letzter Halbsatz der Bundesminister für Justiz im Einvernehmen mit dem Bundeskanzler;
+- 4. soweit sie sich auf die Gerichts- und Justizverwaltungsgebühren beziehen – hinsichtlich der §§ 80 und 92 Abs. 3 der Bundesminister für Justiz im Einvernehmen mit dem Bundesminister für Finanzen, im übrigen hinsichtlich der §§ 80 und 92 Abs. 3 der Bundesminister für Finanzen;
+- 5. hinsichtlich der §§ 96 Z 1 bis 7, 10, 11 lit. a und 12, 97 Z 1, 5 und 6 lit. a, 99 Z 2 lit. d, 5 und 6 sowie – soweit sie sich nicht nur auf das gerichtliche Verfahren bezieht – hinsichtlich der Z 11 lit. b des § 96 – der Bundesminister für soziale Verwaltung im Einvernehmen mit dem Bundesminister für Justiz;
+- 6. hinsichtlich der §§ 96 Z 8 und 9 sowie 99 Z 4 und 5 der Bundesminister für Justiz im Einvernehmen mit dem Bundesminister für soziale Verwaltung;
+- 7. hinsichtlich des § 99 Z 2 lit. e der Bundesminister für Gesundheit und Umweltschutz im Einvernehmen mit dem Bundesminister für Justiz;
+- 8. hinsichtlich des § 99 Z 2 lit. f der Bundesminister für Handel, Gewerbe und Industrie im Einvernehmen mit dem Bundesminister für Justiz;
+- 9. hinsichtlich aller übrigen Bestimmungen der Bundesminister für Justiz.
+
+## Anl. 1
+<!-- {"label":"Anl. 1","id":"NOR12011363","since":"1987-01-01"} -->
+
+Anlage 1
+Aufstellung der für die fachkundigen Laienrichter der Gerichte
+der Sozialgerichtsbarkeit maßgebenden Berufsgruppen
+----------------------------------------------------------------
+Kreis Haupt- Unter- Bezeichnung
+der gruppe gruppe
+----------------------------------------------------------------
+1 Unternehmer, die Mitglieder einer Kammer
+der gewerblichen Wirtschaft sind.
+------------------------------------------------------
+2 Freiberuflich Tätige, die Mitglieder
+einer (der) Ärztekammer, Apothekerkam-
+Arbeit- mer, Dentistenkammer, Rechtsanwalts-
+geber kammer, Notariatskammer, Patentan-
+waltskammer, Kammer der Wirtschaftstreu-
+händer, Ingenieurkammer oder einer Kam-
+mer der Tierärzte sind.
+------------------------------------------------------
+3 Inhaber von Betrieben der Land- und
+Forstwirtschaft im Sinne des § 5 des
+Landarbeitsgesetzes vom 2. Juni 1948,
+BGBl. Nr. 140.
+------------------------------------------------------
+4 Gebietskörperschaften.
+----------------------------------------------------------------
+5 Arbeiter, die einer Kammer für Arbeiter
+und Angestellte zugehören, soweit sie
+nicht zur Berufsgruppe 7 zählen.
+------------------------------------------------------
+Angestellte, die einer Kammer für Ar-
+6 beiter und Angestellte zugehören, so-
+weit sie nicht zur Berufsgruppe 7
+zählen.
+------------------------------------------------------
+Arbeit- 7 Verkehrsbedienstete, die einer Kammer
+nehmer für Arbeiter und Angestellte zugehören.
+------------------------------------------------------
+A Gutsangestellte von Arbeitgebern, die
+zur Berufsgruppe 3 zählen.
+8 -----------------------------------------------
+B Arbeiter und sonstige Arbeitnehmer
+von Arbeitgebern, die zur Berufs-
+gruppe 3 zählen.
+------------------------------------------------------
+Bedienstete des Bundes, der Länder,
+9 der Gemeinden und der Gemeindeverbände,
+soweit sie nicht einer Kammer für Arbei-
+ter und Angestellte zugehören.
+----------------------------------------------------------------
