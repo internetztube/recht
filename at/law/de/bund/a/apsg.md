@@ -34,100 +34,101 @@ language_status: "official"
 - 2. für Arbeiter im Sinne des Landarbeitsgesetzes 1984 mit den im Abschnitt IV vorgesehenen Abweichungen.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR12105890","since":"1992-01-01"} -->
+<!-- {"label":"§ 3","id":"NOR12115411","since":"1998-01-01","amended_by":"BGBl. I Nr. 30/1998"} -->
 
 Begriffsbestimmungen
-§ 3. (1) Präsenzdienst im Sinne dieses Bundesgesetzes ist der ordentliche und der außerordentliche Präsenzdienst gemäß § 27 des Wehrgesetzes 1990, BGBl. Nr. 305.
-(2) Zivildienst im Sinne dieses Bundesgesetzes ist der ordentliche und der außerordentliche Zivildienst gemäß § 6a des Zivildienstgesetzes, BGBl. Nr. 679/1986.
+§ 3. (1) Präsenzdienst im Sinne dieses Bundesgesetzes ist der Präsenzdienst gemäß § 27 des Wehrgesetzes 1990 - WG, BGBl. Nr. 305.
+(2) Ausbildungsdienst im Sinne dieses Bundesgesetzes ist der Ausbildungsdienst für Frauen gemäß §§ 46a bis 46c WG.
+(3) Zivildienst im Sinne dieses Bundesgesetzes ist der ordentliche und der außerordentliche Zivildienst gemäß § 6a des Zivildienstgesetzes, BGBl. Nr. 679/1986.
 
 ## § 4
-<!-- {"label":"§ 4","id":"NOR12105891","since":"1992-01-01"} -->
+<!-- {"label":"§ 4","id":"NOR12115412","since":"1998-01-01","amended_by":"BGBl. I Nr. 30/1998"} -->
 
-ABSCHNITT II
-Aufrechterhaltung bestehender Arbeitsverhältnisse
-§ 4. Das Arbeitsverhältnis bleibt durch die Einberufung (Zuweisung) zum Präsenz(Zivil)dienst unberührt. Während der Zeit des Präsenz(Zivil)dienstes ruhen die Arbeitspflicht des Arbeitnehmers und die Entgeltzahlungspflicht des Arbeitgebers, soweit nicht anderes bestimmt ist.
+**ABSCHNITT II**
+**Aufrechterhaltung bestehender Arbeitsverhältnisse**
+§ 4. Das Arbeitsverhältnis bleibt durch die Einberufung (Zuweisung) zum Präsenz- oder Ausbildungs- oder Zivildienst unberührt. Während der Zeit des Präsenz- oder Ausbildungs- oder Zivildienstes ruhen die Arbeitspflicht des Arbeitnehmers und die Entgeltzahlungspflicht des Arbeitgebers, soweit nicht anderes bestimmt ist.
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR12105892","since":"1992-01-01"} -->
+<!-- {"label":"§ 5","id":"NOR12115413","since":"1998-01-01","amended_by":"BGBl. I Nr. 30/1998"} -->
 
 Mitteilungspflichten
-§ 5. (1) Der Arbeitnehmer, der zum Präsenz(Zivil)dienst einberufen (zugewiesen) wird, hat dem Arbeitgeber hievon unverzüglich nach Zustellung des Einberufungsbefehls, nach der allgemeinen Bekanntmachung der Einberufung oder nach Zustellung des Zuweisungsbescheides Mitteilung zu machen. Der Arbeitnehmer hat dem Arbeitgeber jede Veränderung des bei Antritt des Präsenz(Zivil)dienstes bekannten Zeitausmaßes des Präsenz(Zivil)dienstes unverzüglich bekanntzugeben. Das gleiche gilt bei Entfall des Präsenz(Zivil)dienstes.
+§ 5. (1) Der Arbeitnehmer, der zum Präsenz- oder Ausbildungs- oder Zivildienst einberufen (zugewiesen) wird, hat dem Arbeitgeber hievon unverzüglich nach Zustellung des Einberufungsbefehls, nach der allgemeinen Bekanntmachung der Einberufung oder nach Zustellung des Zuweisungsbescheides Mitteilung zu machen. Der Arbeitnehmer hat dem Arbeitgeber jede Veränderung des bei Antritt des Präsenz- oder Ausbildungs- oder Zivildienstes bekannten Zeitausmaßes des Präsenz- oder Ausbildungs- oder Zivildienst unverzüglich bekanntzugeben. Das gleiche gilt bei Entfall des Präsenz- oder Ausbildungs- oder Zivildienst.
 (2) Ist der Arbeitnehmer aus Gründen, die nicht von ihm zu vertreten sind, an der Mitteilung
 gehindert, so hat er sie nach Wegfall des Hinderungsgrundes unverzüglich nachzuholen.
 
 ## § 6
-<!-- {"label":"§ 6","id":"NOR12105893","since":"1992-01-01"} -->
+<!-- {"label":"§ 6","id":"NOR12115414","since":"1998-01-01","amended_by":"BGBl. I Nr. 30/1998"} -->
 
 Fristenhemmung
-§ 6. (1) Durch die Leistung des Präsenz(Zivil)dienstes wird der Lauf folgender Fristen gehemmt:
+§ 6. (1) Durch die Leistung des Präsenz- oder Ausbildungs- oder Zivildienst wird der Lauf folgender Fristen gehemmt:
 - 1. Fristen für die Geltendmachung von Ansprüchen aus dem Arbeitsverhältnis, die auf Gesetz, Normen der kollektiven Rechtsgestaltung oder Einzelvertrag beruhen,
 - 2. die Frist für die Weiterverwendung von ausgelernten Lehrlingen gemäß § 18 des Berufsausbildungsgesetzes, BGBl. Nr. 142/1969, gemäß § 63 Abs. 4 des Land- und Forstarbeiter-Dienstrechtsgesetzes, BGBl. Nr. 280/1980, oder eine durch Kollektivvertrag festgelegte längere Frist sowie
 - 3. die Kündigungsfrist bei Kündigung durch den Arbeitgeber, die im Zeitpunkt der Zustellung des Einberufungsbefehls, der allgemeinen Bekanntmachung der Einberufung oder der Zustellung des Zuweisungsbescheides bereits läuft, wenn der Arbeitnehmer seiner Mitteilungspflicht gemäß § 5 Abs. 1 spätestens innerhalb von 14 Tagen oder unverzüglich nach Wegfall eines über diese Frist hinaus andauernden Hinderungsgrundes nachkommt.
 (2) Eine Hemmung der Kündigungsfrist gemäß Abs. 1 Z 3 tritt nicht ein, wenn das Gericht auf Grund einer Klage des Arbeitgebers das Vorliegen eines der in § 14 Abs. 1 Z 1 genannten Gründe feststellt.
-(3) Die Hemmung beginnt mit dem Tag, für den der Arbeitnehmer zur Leistung des Präsenz(Zivil)dienstes einberufen (zugewiesen) ist und endet mit dem Tag der Entlassung aus dem Präsenz(Zivil)dienst, bei einem Präsenzdienst als Zeitsoldat gemäß § 32 des Wehrgesetzes 1990 mit dem Ende des Kündigungs- und Entlassungsschutzes gemäß § 13 Abs. 1.
+(3) Die Hemmung beginnt mit dem Tag, für den der Arbeitnehmer zur Leistung des Präsenz- oder Ausbildungs- oder Zivildienstes einberufen (zugewiesen) ist und endet mit dem Tag der Entlassung aus dem Präsenz- oder Ausbildungs- oder Zivildienst, bei einem Präsenzdienst als Zeitsoldat gemäß § 32 des Wehrgesetzes 1990 mit dem Ende des Kündigungs- und Entlassungsschutzes gemäß § 13 Abs. 1.
 
 ## § 7
-<!-- {"label":"§ 7","id":"NOR12105894","since":"1992-01-01"} -->
+<!-- {"label":"§ 7","id":"NOR12115415","since":"1998-01-01","amended_by":"BGBl. I Nr. 30/1998"} -->
 
-Wiederantritt der Arbeit
-§ 7. (1) Tritt der Arbeitnehmer aus seinem Verschulden die Arbeit nicht innerhalb von sechs Werktagen nach seiner Entlassung aus dem Präsenz- oder Zivildienst an, so stellt dies einen Entlassungsgrund im Sinne des § 15 Z 2 dar. Über Verlangen hat der Arbeitnehmer dem Arbeitgeber Einsicht in die Entlassungsbescheinigung zu geben.
+**Wiederantritt der Arbeit**
+§ 7. (1) Tritt der Arbeitnehmer aus seinem Verschulden die Arbeit nicht innerhalb von sechs Werktagen nach seiner Entlassung aus dem Präsenz- oder Ausbildungs- oder Zivildienst an, so stellt dies einen Entlassungsgrund im Sinne des § 15 Z 2 dar. Über Verlangen hat der Arbeitnehmer dem Arbeitgeber Einsicht in die Entlassungsbescheinigung zu geben.
 (2) Ist der Arbeitnehmer am rechtzeitigen Wiederantritt der Arbeit aus Gründen, die nicht von ihm zu vertreten sind, gehindert, so hat er dies dem Arbeitgeber unter Angabe des Grundes ab Kenntnis unverzüglich bekanntzugeben. Nach Wegfall des Hinderungsgrundes ist die Arbeit am nächstfolgenden Tag, an dem im Betrieb gearbeitet wird, anzutreten.
-(3) Ansprüche auf Fortzahlung des Entgelts des Arbeitnehmers bei Unterbleiben der Arbeitsleistung stehen auch dann zu, wenn der Arbeitnehmer aus den Gründen des Abs. 2 nach Entlassung aus dem Präsenz(Zivil)dienst die Arbeit nicht antreten kann.
+(3) Ansprüche auf Fortzahlung des Entgelts des Arbeitnehmers bei Unterbleiben der Arbeitsleistung stehen auch dann zu, wenn der Arbeitnehmer aus den Gründen des Abs. 2 nach Entlassung aus dem Präsenz- oder Ausbildungs- oder Zivildienst die Arbeit nicht antreten kann.
 
 ## § 8
-<!-- {"label":"§ 8","id":"NOR12105895","since":"1992-01-01"} -->
+<!-- {"label":"§ 8","id":"NOR12115416","since":"1998-01-01","amended_by":"BGBl. I Nr. 30/1998"} -->
 
 Anrechnungsbestimmungen
 § 8. Soweit sich Ansprüche eines Arbeitnehmers nach der Dauer der Dienstzeit richten, sind Zeiten
-- 1. des ordentlichen Präsenzdienstes,
-- 2. des außerordentlichen Präsenzdienstes gemäß § 27 Abs. 3 Z 1, 2 und 4 bis 6 des Wehrgesetzes 1990,
-- 3. des außerordentlichen Präsenzdienstes gemäß § 27 Abs. 3 Z 3 des Wehrgesetzes 1990 bis zu zwölf Monaten
-- 4. und des Zivildienstes,
+- 1. des Präsenzdienstes gemäß § 27 Abs. 1 Z 1 bis 4 und 6 bis 8
+WG,
+- 2. des Wehrdienstes als Zeitsoldat gemäß § 27 Abs. 1 Z 5 WG bis zu zwölf Monaten,
+- 3. des Ausbildungsdienstes und
+- 4. des Zivildienstes,
 während derer das Arbeitsverhältnis bestanden hat, auf die Dauer der Dienstzeit anzurechnen.
 
 ## § 9
-<!-- {"label":"§ 9","id":"NOR12105896","since":"1992-01-01"} -->
+<!-- {"label":"§ 9","id":"NOR12115417","since":"1998-01-01","amended_by":"BGBl. I Nr. 30/1998"} -->
 
 Urlaub
-§ 9. (1) Fallen in ein Urlaubsjahr Zeiten eines Präsenz(Zivil)dienstes, so gebührt der Urlaub -
-soweit Abs. 2 nicht anderes bestimmt - in dem Ausmaß, das dem um die Dauer des Präsenz(Zivil)dienstes verkürzten Urlaubsjahr entspricht. Ergeben sich bei der Berechnung des Urlaubsausmaßes Teile von Werktagen, so sind diese auf ganze Werktage aufzurunden.
-(2) Fällt in ein Urlaubsjahr eine kurzfristige Einberufung zum ordentlichen oder außerordentlichen Präsenz(Zivil)dienst, so tritt eine Verkürzung des Urlaubsanspruches nur dann ein, wenn die Zeit dieser Einberufung im Urlaubsjahr 30 Tage übersteigt. Mehrere derartige Einberufungen innerhalb des Urlaubsjahres sind zusammenzurechnen. Abs. 1 Satz 2 gilt sinngemäß.
-(3) Erstreckt sich der Präsenz(Zivil)dienst eines Lehrers ganz oder zum Teil auf die Hauptferien, so hat er unmittelbar nach Beendigung des Präsenz(Zivil)dienstes Anspruch auf Erholungsurlaub bis zu dem Ausmaß, das einem vergleichbaren Arbeitnehmer gemäß Abs. 1 und 2 zusteht. Auf diesen Urlaubsanspruch sind jene Teile der Hauptferien, in denen kein Präsenz(Zivil)dienst geleistet wird, anzurechnen.
+§ 9. (1) Fallen in ein Urlaubsjahr Zeiten eines Präsenz- oder Ausbildungs- oder Zivildienstes, so gebührt der Urlaub - soweit Abs. 2 nicht anderes bestimmt - in dem Ausmaß, das dem um die Dauer des Präsenz- oder Ausbildungs- oder Zivildienstes verkürzten Urlaubsjahr entspricht. Ergeben sich bei der Berechnung des Urlaubsausmaßes Teile von Werktagen, so sind diese auf ganze Werktage aufzurunden.
+(2) Fällt in ein Urlaubsjahr eine kurzfristige Einberufung zum Präsenz- oder Ausbildungs- oder Zivildienst, so tritt eine Verkürzung des Urlaubsanspruches nur dann ein, wenn die Zeit dieser Einberufung im Urlaubsjahr 30 Tage übersteigt. Mehrere derartige Einberufungen innerhalb des Urlaubsjahres sind zusammenzurechnen. Abs. 1 zweiter Satz gilt sinngemäß. Eine Verkürzung des Urlaubsanspruches tritt durch die Leistung von Ausbildungsdiensten im Rahmen der Nachhollaufbahn nach § 46c WG nicht ein.
+(3) Erstreckt sich der Präsenz- oder Ausbildungs- oder Zivildienst eines Lehrers ganz oder zum Teil auf die Hauptferien, so hat er unmittelbar nach Beendigung des Präsenz- oder Ausbildungs- oder Zivildienstes Anspruch auf Erholungsurlaub bis zu dem Ausmaß, das einem vergleichbaren Arbeitnehmer gemäß Abs. 1 und 2 zusteht. Auf diesen Urlaubsanspruch sind jene Teile der Hauptferien, in denen kein Präsenz- oder Ausbildungs- oder Zivildienst geleistet wird, anzurechnen.
 
 ## § 10
-<!-- {"label":"§ 10","id":"NOR12105897","since":"1992-01-01"} -->
+<!-- {"label":"§ 10","id":"NOR12115418","since":"1998-01-01","amended_by":"BGBl. I Nr. 30/1998"} -->
 
-Sonstige Bezüge
-§ 10. Der Arbeitnehmer behält den Anspruch auf sonstige, insbesondere einmalige Bezüge im Sinne des § 67 Abs. 1 des Einkommensteuergesetzes 1988, BGBl. Nr. 400, in den Kalenderjahren, in denen er den Präsenz(Zivil)dienst antritt oder beendet, in dem Ausmaß, das dem um die Dauer des Präsenz(Zivil)dienstes verkürzten Kalenderjahr entspricht.
+**Sonstige Bezüge**
+§ 10. Der Arbeitnehmer behält den Anspruch auf sonstige, insbesondere einmalige Bezüge im Sinne des § 67 Abs. 1 des Einkommensteuergesetzes 1988, BGBl. Nr. 400, in den Kalenderjahren, in denen er den Präsenz- oder Ausbildungs- oder Zivildienst antritt oder beendet, in dem Ausmaß, das dem um die Dauer des Präsenz- oder Ausbildungs- oder Zivildienstes verkürzten Kalenderjahr entspricht.
 
 ## § 11
-<!-- {"label":"§ 11","id":"NOR12105898","since":"1992-01-01"} -->
+<!-- {"label":"§ 11","id":"NOR12115419","since":"1998-01-01","amended_by":"BGBl. I Nr. 30/1998"} -->
 
 Werks(Dienst)wohnung
-§ 11. (1) Vereinbarungen über die Gewährung einer Werks(Dienst)wohnung, die vom Einberufenen (Zugewiesenen) oder seinen Familienangehörigen weiter benötigt wird, bleiben durch die Einberufung (Zuweisung) zum Präsenz(Zivil)dienst solange unberührt, als das Arbeitsverhältnis besteht, bei einem Präsenzdienst als Zeitsoldat gemäß § 32 des Wehrgesetzes 1990 bis zum Ende des Kündigungs- und Entlassungsschutzes gemäß § 13 Abs. 1.
+§ 11. (1) Vereinbarungen über die Gewährung einer Werks(Dienst)wohnung, die vom Einberufenen (Zugewiesenen) oder seinen Familienangehörigen weiter benötigt wird, bleiben durch die Einberufung (Zuweisung) zum Präsenz- oder Ausbildungs- oder Zivildienst solange unberührt, als das Arbeitsverhältnis besteht, bei einem Präsenzdienst als Zeitsoldat gemäß § 32 des Wehrgesetzes 1990 bis zum Ende des Kündigungs- und Entlassungsschutzes gemäß § 13 Abs. 1.
 (2) Eine abweichende Vereinbarung über die Werks(Dienst)wohnung während des aufrechten Arbeitsverhältnisses bedarf zu ihrer Gültigkeit der Schriftform. Dieser Vereinbarung muß überdies eine Bescheinigung des Gerichts (§ 92 des Arbeits- und Sozialgerichtsgesetzes (ASGG), BGBl. Nr. 104/1985) oder einer gesetzlichen Interessenvertretung der Arbeitnehmer beigeschlossen sein, aus der hervorgeht, daß der Arbeitnehmer über Abs. 1 belehrt worden ist.
 
 ## § 12
-<!-- {"label":"§ 12","id":"NOR12105899","since":"1992-01-01"} -->
+<!-- {"label":"§ 12","id":"NOR12115420","since":"1998-01-01","amended_by":"BGBl. I Nr. 30/1998"} -->
 
 Kündigungs- und Entlassungsschutz
 Grundsätze
-§ 12. (1) Arbeitnehmer, die zum Präsenz(Zivil)dienst einberufen (zugewiesen) sind, dürfen vom Zeitpunkt der Mitteilung über die Zustellung des Einberufungsbefehles, der allgemeinen Bekanntmachung der Einberufung oder der Zustellung des Zuweisungsbescheides an bis zu dem in § 13 genannten Tag weder gekündigt noch entlassen werden, soweit nicht anderes bestimmt ist.
-(2) Hat der Arbeitgeber in Unkenntnis über die bereits erfolgte Einberufung (Zuweisung) zum Präsenz(Zivil)dienst innerhalb einer Frist von 14 Tagen ab der Zustellung des Einberufungsbefehles, der allgemeinen Bekanntmachung der Einberufung oder der Zustellung des Zuweisungsbescheides eine Kündigung oder Entlassung ausgesprochen, so ist diese rechtsunwirksam, wenn der Arbeitnehmer seiner Mitteilungspflicht (§ 5) binnen drei Arbeitstagen nach Zugang der Beendigungserklärung nachkommt. Ist der Arbeitnehmer durch einen Hinderungsgrund gemäß § 5 Abs. 2 über die Frist von 14 Tagen hinaus an der Mitteilung verhindert, so ist die Kündigung oder Entlassung rechtsunwirksam, wenn der Arbeitnehmer unverzüglich nach Wegfall dieses Hinderungsgrundes unter Vorlage des Einberufungsbefehles oder des Zuweisungsbescheides oder unter Hinweis auf die erfolgte allgemeine Bekanntmachung der Einberufung seiner Mitteilungspflicht nachkommt.
+§ 12. (1) Arbeitnehmer, die zum Präsenz- oder Ausbildungs- oder Zivildienst einberufen (zugewiesen) sind, dürfen vom Zeitpunkt der Mitteilung über die Zustellung des Einberufungsbefehles, der allgemeinen Bekanntmachung der Einberufung oder der Zustellung des Zuweisungsbescheides an bis zu dem in § 13 genannten Tag weder gekündigt noch entlassen werden, soweit nicht anderes bestimmt ist.
+(2) Hat der Arbeitgeber in Unkenntnis über die bereits erfolgte Einberufung (Zuweisung) zum Präsenz- oder Ausbildungs- oder Zivildienst innerhalb einer Frist von 14 Tagen ab der Zustellung des Einberufungsbefehles, der allgemeinen Bekanntmachung der Einberufung oder der Zustellung des Zuweisungsbescheides eine Kündigung oder Entlassung ausgesprochen, so ist diese rechtsunwirksam, wenn der Arbeitnehmer seiner Mitteilungspflicht (§ 5) binnen drei Arbeitstagen nach Zugang der Beendigungserklärung nachkommt. Ist der Arbeitnehmer durch einen Hinderungsgrund gemäß § 5 Abs. 2 über die Frist von 14 Tagen hinaus an der Mitteilung verhindert, so ist die Kündigung oder Entlassung rechtsunwirksam, wenn der Arbeitnehmer unverzüglich nach Wegfall dieses Hinderungsgrundes unter Vorlage des Einberufungsbefehles oder des Zuweisungsbescheides oder unter Hinweis auf die erfolgte allgemeine Bekanntmachung der Einberufung seiner Mitteilungspflicht nachkommt.
 (3) Die Kündigung oder Entlassung ist rechtswirksam, wenn vor ihrem Ausspruch die Zustimmung des Gerichts eingeholt wurde. Die Zustimmung ist nicht erforderlich, wenn der Betrieb stillgelegt wurde und eine Weiterbeschäftigung des Arbeitnehmers in einem anderen Betrieb des Unternehmens nicht möglich ist.
 (4) Der Arbeitgeber hat gleichzeitig mit der Einbringung der Klage den Betriebsrat zu verständigen.
 (5) Eine entgegen den Bestimmungen der Abs. 1 bis 4 ausgesprochene Kündigung oder Entlassung ist rechtsunwirksam.
 (6) Die Kündigung oder Entlassung ist nur zulässig, wenn sie unverzüglich nach der Entscheidung des Gerichts ausgesprochen wird.
-(7) Für Arbeitnehmer, die unter den Kündigungs- und Entlassungsschutz nach diesem Bundesgesetz fallen, gelten die §§ 105 bis 107 des Arbeitsverfassungsgesetzes, BGBl. Nr. 22/1974, nicht. Für Arbeitnehmer, auf die die §§ 120 bis 122 des Arbeitsverfassungsgesetzes anzuwenden sind, gilt der Kündigungs- und Entlassungsschutz nach diesem Bundesgesetz nicht.
+(7) Für Arbeitnehmer, die unter den Kündigungs- und Entlassungsschutz nach diesem Bundesgesetz fallen, gelten die §§ 105 bis 107 des Arbeitsverfassungsgesetzes, BGBl. Nr. 22/1974, nicht. Für Arbeitnehmer, auf die die §§ 120 bis 122 des Arbeitsverfassungsgesetzes anzuwenden sind, gilt der Kündigungs- und Entlassungsschutz nach diesem Bundesgesetz nicht. Weiters gilt für Arbeitnehmer, auf die die §§ 10 und 12 des Mutterschutzgesetzes 1979, BGBl. Nr. 221, oder § 6 des Eltern-Karenzurlaubsgesetzes, BGBl. Nr. 651/1989, anzuwenden sind, der Kündigungs- und Entlassungsschutz nach diesem Bundesgesetz nicht.
 
 ## § 13
-<!-- {"label":"§ 13","id":"NOR12105900","since":"1992-01-01"} -->
+<!-- {"label":"§ 13","id":"NOR12115421","since":"1998-01-01","amended_by":"BGBl. I Nr. 30/1998"} -->
 
 Ende des Kündigungs- und Entlassungsschutzes
 § 13. (1) Der Kündigungs- und Entlassungsschutz endet:
-- 1. bei einem Präsenz(Zivil)dienst, der kürzer als zwei Monate dauert, nach einem Zeitraum im Ausmaß der halben Dauer dieses Präsenz(Zivil)dienstes nach dessen Beendigung;
+- 1. bei einem Präsenz- oder Ausbildungs- oder Zivildienst, der kürzer als zwei Monate dauert, nach einem Zeitraum im Ausmaß der halben Dauer dieses Präsenz- oder Ausbildungs- oder Zivildienstes nach dessen Beendigung;
 - 2. bei einem Präsenzdienst als Zeitsoldat gemäß § 32 Wehrgesetz, der ununterbrochen länger als vier Jahre dauert, nach vier Jahren ab dessen Antritt;
-- 3. in allen übrigen Fällen einen Monat nach Beendigung des Präsenz(Zivil)dienstes.
+- 3. in allen übrigen Fällen einen Monat nach Beendigung des Präsenz- oder Ausbildungs- oder Zivildienstes.
 (2) Ergeben sich bei Berechnung der Frist gemäß Abs. 1 Z 1 Teile von Tagen, so sind diese auf ganze Tage aufzurunden.
 
 ## § 14
@@ -169,12 +170,12 @@ trotz dessen Verlangen an einem anderen Arbeitsplatz im Betrieb oder in einem an
 § 17. Im Verfahren vor Gericht ist der Arbeitnehmer Partei.
 
 ## § 18
-<!-- {"label":"§ 18","id":"NOR12105905","since":"1992-01-01"} -->
+<!-- {"label":"§ 18","id":"NOR12115422","since":"1998-01-01","amended_by":"BGBl. I Nr. 30/1998"} -->
 
-Heimarbeiter
-§ 18. (1) Heimarbeiter dürfen von dem im § 12 Abs. 1 genannten Zeitpunkt bis zum Antritt des Präsenz(Zivil)dienstes und nach dessen Beendigung während der im § 13 angeführten Zeiträume bei der Ausgabe von Heimarbeit im Vergleich zu anderen Heimarbeitern desselben Auftraggebers nicht benachteiligt werden.
+**Heimarbeiter**
+§ 18. (1) Heimarbeiter dürfen von dem im § 12 Abs. 1 genannten Zeitpunkt bis zum Antritt des Präsenz- oder Ausbildungs- oder Zivildienst und nach dessen Beendigung während der im § 13 angeführten Zeiträume bei der Ausgabe von Heimarbeit im Vergleich zu anderen Heimarbeitern desselben Auftraggebers nicht benachteiligt werden.
 (2) Heimarbeiter, die entgegen Abs. 1 bei der Ausgabe von Heimarbeit benachteiligt worden sind, haben Anspruch auf Leistung des dadurch entgangenen Entgelts. Der Berechnung der Höhe des Entgelts ist das Entgelt zugrunde zu legen, das der Heimarbeiter im Durchschnitt der letzten 13 Wochen vor dem im § 12 Abs. 1 genannten Zeitpunkt erzielt hat oder das ihm bei Bestehen eines Heimarbeitsvertrages oder eines Heimarbeitstarifes gebührt hätte.
-(3) Wird ein Heimarbeiter zum Präsenz(Zivil)dienst einberufen (zugewiesen), so ist das ihm gebührende Entgelt vor Antritt des Präsenz(Zivil)dienstes abzurechnen und auszuzahlen.
+(3) Wird ein Heimarbeiter zum Präsenz- oder Ausbildungs- oder Zivildienst einberufen (zugewiesen), so ist das ihm gebührende Entgelt vor Antritt des Präsenz- oder Ausbildungs- oder Zivildienstes abzurechnen und auszuzahlen.
 
 ## § 19
 <!-- {"label":"§ 19","id":"NOR12105906","since":"1992-01-01"} -->
@@ -189,11 +190,11 @@ Heimarbeiter
 stehen.
 
 ## § 20
-<!-- {"label":"§ 20","id":"NOR12105907","since":"1992-01-01"} -->
+<!-- {"label":"§ 20","id":"NOR12115423","since":"1998-01-01","amended_by":"BGBl. I Nr. 30/1998"} -->
 
-Abweichende Regelungen
+**Abweichende Regelungen**
 § 20. (1) Auf Bedienstete, die nicht unter den II. Teil des Arbeitsverfassungsgesetzes fallen, sind die §§ 6 Abs. 2, 7 Abs. 2, 12 Abs. 3 bis 7 und die §§ 14 und 17 nicht anzuwenden.
-(2) Tritt ein Bediensteter gemäß Abs. 1 aus seinem Verschulden den Dienst nicht innerhalb von sechs Werktagen nach seiner Entlassung aus dem Präsenz(Zivil)dienst an, so stellt dies einen Entlassungsgrund dar. Dies gilt nicht für Bedienstete, die einem Disziplinarrecht unterliegen.
+(2) Tritt ein Bediensteter gemäß Abs. 1 aus seinem Verschulden den Dienst nicht innerhalb von sechs Werktagen nach seiner Entlassung aus dem Präsenz- oder Ausbildungs- oder Zivildienst an, so stellt dies einen Entlassungsgrund dar. Dies gilt nicht für Bedienstete, die einem Disziplinarrecht unterliegen.
 (3) Auf Bedienstete gemäß Abs. 1 ist § 11 Abs. 2 mit der Maßgabe anzuwenden, daß eine Belehrung auch von der Personalvertretung vorgenommen werden kann.
 (4) § 16 ist auf öffentlich-rechtlich Bedienstete nicht anzuwenden. Eine einvernehmliche Auflösung des Dienstverhältnisses eines sonstigen Bediensteten während der Dauer des Kündigungsschutzes ist nur dann rechtswirksam, wenn sie schriftlich vereinbart wurde. Dieser Vereinbarung muß eine Bescheinigung eines Gerichtes (§ 92 ASGG), der Personalvertretung oder des Betriebsrates beigeschlossen sein, aus der hervorgeht, daß der Dienstnehmer über den Kündigungsschutz nach diesem Bundesgesetz belehrt wurde.
 (5) Der Lauf einer Frist, innerhalb der eine Kündigung des Dienstverhältnisses ohne Angabe von Gründen möglich ist, wird während der Dauer des Kündigungs- und Entlassungsschutzes (§§ 12 und 13) gehemmt. Diese Hemmung tritt jedoch nicht ein, wenn zu Beginn des Kündigungs- und Entlassungsschutzes bereits zwei Drittel dieser Frist verstrichen sind.
@@ -261,6 +262,18 @@ des Landarbeitsgesetzes 1984
 § 28. Mit Inkrafttreten dieses Bundesgesetzes treten für Arbeitnehmer, für die dieses Bundesgesetz zur Anwendung kommt, außer Kraft:
 - 1. das Arbeitsplatz-Sicherungsgesetz, BGBl. Nr. 154/1956;
 - 2. § 35 des Zivildienstgesetzes.
+
+## § 28a
+<!-- {"label":"§ 28a","id":"NOR12115424","since":"1998-01-01","amended_by":"BGBl. I Nr. 30/1998"} -->
+
+**Verweisungen**
+§ 28a. Soweit in diesem Bundesgesetz auf andere Bundesgesetze verwiesen wird, sind diese in der jeweils geltenden Fassung anzuwenden.
+
+## § 28b
+<!-- {"label":"§ 28b","id":"NOR12115425","since":"1998-01-01","amended_by":"BGBl. I Nr. 30/1998"} -->
+
+**Personenbezogene Ausdrücke**
+§ 28b. Die in diesem Bundesgesetz verwendeten personenbezogenen Ausdrücke betreffen, soweit dies inhaltlich in Betracht kommt, Frauen und Männer gleichermaßen.
 
 ## § 29
 <!-- {"label":"§ 29","id":"NOR12105916","since":"1992-01-01"} -->
