@@ -380,7 +380,7 @@ Verfahrensbestimmungen.
 (8) Mit der Vollziehung dieses Bundesgesetzes sind der Bundesminister für Arbeit und Soziales und die beteiligten Bundesminister betraut.
 
 ## § 19
-<!-- {"label":"§ 19","id":"NOR12116714","since":"1999-01-13","amended_by":"BGBl. I Nr. 16/1999"} -->
+<!-- {"label":"§ 19","id":"NOR40016486","since":"2001-03-01","amended_by":"BGBl. I Nr. 12/2001"} -->
 
 § 19. (1) Der Abs. 5 des § 11 und der Abs. 2 des § 11a in der Fassung des Bundesgesetzes BGBl. Nr. 17/1993 treten mit 1. Jänner 1993 in Kraft.
 (2) § 6 Z 4 in der Fassung des Bundesgesetzes BGBl. Nr. 314/1994 tritt mit 1. Juli 1994 in Kraft.
@@ -388,6 +388,7 @@ Verfahrensbestimmungen.
 (4) § 7 Abs. 2 in der Fassung des Bundesgesetzes BGBl. Nr. 830/1995 tritt mit 1. Jänner 1996 in Kraft.
 (5) § 17b in der Fassung des Bundesgesetzes BGBl. I Nr. 139/1997 tritt mit 1. Jänner 1998 in Kraft.
 (6) § 17c in der Fassung des Bundesgesetzes BGBl. I Nr. 16/1999 tritt mit 1. Jänner 1999 in Kraft.
+(7) Die §§ 1 Abs. 1 lit. e, Abs. 2 lit. f, 5a Abs. 2 erster Satz, 11 Abs. 14 und 18 Abs. 8 bis 11 in der Fassung des Bundesgesetzes BGBl. I Nr. 12/2001 sowie die Aufhebung des § 4 Abs. 6 treten an dem von der Bundesregierung gemäß § 44 Entschädigungsfondsgesetz, BGBl. I Nr. 12/2001, kundgemachten Tag in Kraft.
 
 ## Art. 1
 <!-- {"label":"Art. 1","id":"NOR12161947","since":"1947-09-02"} -->
