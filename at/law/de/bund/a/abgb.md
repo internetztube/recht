@@ -4468,7 +4468,8 @@ Gemeinschaftliche Rechte der Theilhaber.
 ## § 864
 <!-- {"label":"§ 864","id":"NOR12039263","since":"1997-01-01","amended_by":"BGBl. I Nr. 6/1997"} -->
 
-§ 864. Ist eine ausdrückliche Erklärung der Annahme nach der Natur des Geschäftes oder der Verkehrssitte nicht zu erwarten, so kommt der Vertrag zustande, wenn dem Antrag innerhalb der hierfür bestimmten oder den Umständen angemessenen Frist tatsächlich entsprochen worden ist.
+§ 864. (1) Ist eine ausdrückliche Erklärung der Annahme nach der Natur des Geschäftes oder der Verkehrssitte nicht zu erwarten, so kommt der Vertrag zustande, wenn dem Antrag innerhalb der hierfür bestimmten oder den Umständen angemessenen Frist tatsächlich entsprochen worden ist.
+(2) Das Behalten, Verwenden oder Verbrauchen einer Sache, die dem Empfänger ohne seine Veranlassung übersandt worden ist, gilt nicht als Annahme eines Antrags. Der Empfänger ist nicht verpflichtet, die Sache zu verwahren oder zurückzuleiten, er darf sich ihrer auch entledigen. Muß ihm jedoch nach den Umständen auffallen, daß die Sache irrtümlich an ihn gelangt ist, so hat er in angemessener Frist dies dem Absender mitzuteilen oder die Sache an den Absender zurückzuleiten.
 
 ## § 864a
 <!-- {"label":"§ 864a","id":"NOR12018587","since":"1979-10-01","amended_by":"BGBl. Nr. 140/1979"} -->
@@ -6959,7 +6960,7 @@ Absonderung des Vermögens in dem Falle:
 ## § 1298
 <!-- {"label":"§ 1298","id":"NOR12039264","since":"1997-01-01","amended_by":"BGBl. I Nr. 6/1997"} -->
 
-§1298. Wer vorgibt, daß er an der Erfüllung seiner vertragsmäßigen oder gesetzlichen Verbindlichkeit ohne sein Verschulden verhindert worden sey, dem liegt der Beweis ob.
+§ 1298. Wer vorgibt, daß er an der Erfüllung seiner vertragsmäßigen oder gesetzlichen Verbindlichkeit ohne sein Verschulden verhindert worden sey, dem liegt der Beweis ob. Soweit er auf Grund vertraglicher Vereinbarung nur für grobe Fahrlässigkeit haftet, muß er auch beweisen, daß es an dieser Voraussetzung fehlt.
 
 ## § 1299
 <!-- {"label":"§ 1299","id":"NOR12019041","since":"1812-01-01"} -->

@@ -13,7 +13,7 @@ language_status: "official"
 # Konsumentenschutzgesetz
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR12031483","since":"1979-10-01"} -->
+<!-- {"label":"§ 1","id":"NOR12039265","since":"1997-01-01","amended_by":"BGBl. I Nr. 6/1997"} -->
 
 I. HAUPTSTÜCK
 Besondere Bestimmungen für Verträge zwischen Unternehmern und
@@ -25,7 +25,7 @@ Geltungsbereich
 - 2. andererseits jemand, für den dies nicht zutrifft, (im folgenden kurz Verbraucher genannt) beteiligt sind.
 (2) Unternehmen im Sinn des Abs. 1 Z. 1 ist jede auf Dauer angelegte Organisation selbständiger wirtschaftlicher Tätigkeit, mag sie auch nicht auf Gewinn gerichtet sein. Juristische Personen des öffentlichen Rechts gelten immer als Unternehmer.
 (3) Geschäfte, die eine natürliche Person vor Aufnahme des Betriebes ihres Unternehmens zur Schaffung der Voraussetzungen dafür tätigt, gehören noch nicht im Sinn des Abs. 1 Z. 1 zu diesem Betrieb.
-(4) Dieses Hauptstück gilt nicht für Verträge, die jemand als Arbeitnehmer oder arbeitnehmerähnliche Person (§ 2 Abs. 1 ArbGerG) mit dem Arbeitgeber schließt.
+(4) Dieses Hauptstück gilt nicht für Verträge, die jemand als Arbeitnehmer oder arbeitnehmerähnliche Person (§ 51 Abs. 3 ASGG) mit dem Arbeitgeber schließt.
 
 ## § 2
 <!-- {"label":"§ 2","id":"NOR12031484","since":"1979-10-01"} -->
@@ -34,23 +34,39 @@ Geltungsbereich
 (2) Soweit in Vereinbarungen von diesem Hauptstück zum Nachteil des Verbrauchers abgewichen wird, sind sie unwirksam.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR12036650","since":"1994-01-01","amended_by":"BGBl. Nr. 247/1993"} -->
+<!-- {"label":"§ 3","id":"NOR12039266","since":"1997-01-01","amended_by":"BGBl. I Nr. 6/1997"} -->
 
-**Abschnitt II**
-**Allgemeine Regeln**
-**Rücktrittsrecht**
+Abschnitt II
+Allgemeine Regeln
+Rücktrittsrecht
 § 3. (1) Hat der Verbraucher seine Vertragserklärung weder in den vom Unternehmer für seine geschäftlichen Zwecke dauernd benützten Räumen noch bei einem von diesem dafür auf einer Messe oder einem Markt benützten Stand abgegeben, so kann er von seinem Vertragsantrag oder vom Vertrag zurücktreten. Dieser Rücktritt kann bis zum Zustandekommen des Vertrags oder danach binnen einer Woche erklärt werden; die Frist beginnt mit der Ausfolgung einer Urkunde, die zumindest den Namen und die Anschrift des Unternehmers, die zur Identifizierung des Vertrags notwendigen Angaben sowie eine Belehrung über das Rücktrittsrecht enthält, an den Verbraucher, frühestens jedoch mit dem Zustandekommen des Vertrags zu laufen. Diese Belehrung ist dem Verbraucher anläßlich der Entgegennahme seiner Vertragserklärung auszufolgen. Das Rücktrittsrecht erlischt spätestens einen Monat nach der vollständigen Erfüllung des Vertrags durch beide Vertragspartner, bei Versicherungsverträgen spätestens einen Monat nach dem Zustandekommen des Vertrags.
 (2) Das Rücktrittsrecht besteht auch dann, wenn der Unternehmer oder ein mit ihm zusammenwirkender Dritter den Verbraucher im Rahmen einer Werbefahrt, einer Ausflugsfahrt oder einer ähnlichen Veranstaltung oder durch persönliches, individuelles Ansprechen auf der Straße in die vom Unternehmer für seine geschäftlichen Zwecke benützten Räume gebracht hat.
 (3) Das Rücktrittsrecht steht dem Verbraucher nicht zu,
 - 1. wenn er selbst die geschäftliche Verbindung mit dem Unternehmer oder dessen Beauftragten zwecks Schließung dieses Vertrages angebahnt hat,
 - 2. wenn dem Zustandekommen des Vertrages keine Besprechungen zwischen den Beteiligten oder ihren Beauftragten vorangegangen sind oder
-- 3. bei Verträgen, bei denen die beiderseitigen Leistungen sofort zu erbringen sind, wenn sie üblicherweise von Unternehmern außerhalb ihrer Geschäftsräume geschlossen werden und das vereinbarte Entgelt 100 S, oder wenn das Unternehmen nach seiner Natur nicht in ständigen Geschäftsräumen betrieben wird und das Entgelt 300 S nicht übersteigt.
+- 3. bei Verträgen, bei denen die beiderseitigen Leistungen sofort zu erbringen sind, wenn sie üblicherweise von Unternehmern außerhalb ihrer Geschäftsräume geschlossen werden und das vereinbarte Entgelt 200 S, oder wenn das Unternehmen nach seiner Natur nicht in ständigen Geschäftsräumen betrieben wird und das Entgelt 600 S nicht übersteigt.
 (4) Der Rücktritt bedarf zu seiner Rechtswirksamkeit der Schriftform. Es genügt, wenn der Verbraucher ein Schriftstück, das seine Vertragserklärung oder die des Unternehmers enthält, dem Unternehmer oder dessen Beauftragten, der an den Vertragshandlungen (Anm.: richtig: Vertragsverhandlungen) mitgewirkt hat, mit einem Vermerk zurückstellt, der erkennen läßt, daß der Verbraucher das Zustandekommen oder die Aufrechterhaltung des Vertrages ablehnt. Es genügt, wenn die Erklärung innerhalb des im Abs. 1 genannten Zeitraumes abgesendet wird.
 
-## § 4
-<!-- {"label":"§ 4","id":"NOR12031486","since":"1979-10-01"} -->
+## § 3a
+<!-- {"label":"§ 3a","id":"NOR12039267","since":"1997-01-01","amended_by":"BGBl. I Nr. 6/1997"} -->
 
-§ 4. (1) Tritt der Verbraucher nach § 3 vom Vertrag zurück, so hat Zug um Zug
+§ 3a. (1) Der Verbraucher kann von seinem Vertragsantrag oder vom Vertrag weiters zurücktreten, wenn ohne seine Veranlassung für seine Einwilligung maßgebliche Umstände, die der Unternehmer im Zuge der Vertragsverhandlungen als wahrscheinlich dargestellt hat, nicht oder nur in erheblich geringerem Ausmaß eintreten.
+(2) Maßgebliche Umstände im Sinn des Abs. 1 sind
+- 1. die Erwartung der Mitwirkung oder Zustimmung eines Dritten, die erforderlich ist, damit die Leistung des Unternehmers erbracht oder vom Verbraucher verwendet werden kann,
+- 2. die Aussicht auf steuerrechtliche Vorteile,
+- 3. die Aussicht auf eine öffentliche Förderung und
+- 4. die Aussicht auf einen Kredit.
+(3) Der Rücktritt kann binnen einer Woche erklärt werden. Die Frist beginnt zu laufen, sobald für den Verbraucher erkennbar ist, daß die in Abs. 1 genannten Umstände nicht oder nur in erheblich geringerem Ausmaß eintreten und er eine schriftliche Belehrung über dieses Rücktrittsrecht erhalten hat. Das Rücktrittsrecht erlischt jedoch spätestens einen Monat nach der vollständigen Erfüllung des Vertrags durch beide Vertragspartner, bei Bank- und Versicherungsverträgen mit einer ein Jahr übersteigenden Vertragsdauer spätestens einen Monat nach dem Zustandekommen des Vertrags.
+(4) Das Rücktrittsrecht steht dem Verbraucher nicht zu, wenn
+- 1. er bereits bei den Vertragsverhandlungen wußte oder wissen mußte, daß die maßgeblichen Umstände nicht oder nur in erheblich geringerem Ausmaß eintreten werden,
+- 2. der Ausschluß des Rücktrittsrechts im einzelnen ausgehandelt worden ist oder
+- 3. der Unternehmer sich zu einer angemessenen Anpassung des Vertrags bereit erklärt.
+(5) Für die Rücktrittserklärung gilt § 3 Abs. 4 sinngemäß.
+
+## § 4
+<!-- {"label":"§ 4","id":"NOR12039268","since":"1997-01-01","amended_by":"BGBl. I Nr. 6/1997"} -->
+
+§ 4. (1) Tritt der Verbraucher nach § 3 oder § 3a vom Vertrag zurück, so hat Zug um Zug
 - 1. der Unternehmer alle empfangenen Leistungen samt gesetzlichen Zinsen vom Empfangstag an zurückzuerstatten und den vom Verbraucher auf die Sache gemachten notwendigen und nützlichen Aufwand zu ersetzen,
 - 2. der Verbraucher die empfangenen Leistungen zurückzustellen und dem Unternehmer ein angemessenes Entgelt für die Benützung, einschließlich einer Entschädigung für eine damit verbundene Minderung des gemeinen Wertes der Leistung, zu zahlen; die Übernahme der Leistungen in die Gewahrsame des Verbrauchers ist für sich allein nicht als Wertminderung anzusehen.
 (2) Ist die Rückstellung der vom Unternehmer bereits erbrachten Leistungen unmöglich oder untunlich, so hat der Verbraucher dem Unternehmer deren Wert zu vergüten, soweit sie ihm zum klaren und überwiegenden Vorteil gereichen.
@@ -64,7 +80,7 @@ Geltungsbereich
 (2) Wird dem Vertrag ein Kostenvoranschlag des Unternehmers zugrunde gelegt, so gilt dessen Richtigkeit als gewährleistet, wenn nicht das Gegenteil ausdrücklich erklärt ist.
 
 ## § 6
-<!-- {"label":"§ 6","id":"NOR12031488","since":"1979-10-01"} -->
+<!-- {"label":"§ 6","id":"NOR12039269","since":"1997-01-01","amended_by":"BGBl. I Nr. 6/1997"} -->
 
 Unzulässige Vertragsbestandteile
 § 6. (1) Für den Verbraucher sind besonders solche Vertragsbestimmungen im Sinn des § 879 ABGB jedenfalls nicht verbindlich, nach denen
@@ -76,22 +92,27 @@ Unzulässige Vertragsbestandteile
 - 6. das Recht des Verbrauchers, seine Leistung nach § 1052 ABGB bis zur Bewirkung oder Sicherstellung der Gegenleistung zu verweigern, für den Fall ausgeschlossen oder eingeschränkt wird, daß der Unternehmer seine Leistung nicht vertragsgemäß erbringt oder ihre Erbringung durch seine schlechten Vermögensverhältnisse, die dem Verbraucher zur Zeit der Vertragsschließung weder bekannt waren noch bekannt sein mußten, gefährdet ist, indem etwa das Leistungsverweigerungsrecht davon abhängig gemacht wird, daß der Unternehmer Mängel seiner Leistung anerkennt;
 - 7. ein dem Verbraucher nach dem Gesetz zustehendes Zurückbehaltungsrecht ausgeschlossen oder eingeschränkt wird;
 - 8. das Recht des Verbrauchers, seine Verbindlichkeiten durch Aufrechnung aufzuheben, für den Fall der Zahlungsunfähigkeit des Unternehmers oder für Gegenforderungen ausgeschlossen oder eingeschränkt wird, die im rechtlichen Zusammenhang mit der Verbindlichkeit des Verbrauchers stehen, die gerichtlich festgestellt oder die vom Unternehmer anerkannt worden sind;
-- 9. eine Pflicht des Unternehmers zum Ersatz eines Schadens für den Fall ausgeschlossen wird, daß er oder eine Person, für die er einzustehen hat, den Schaden vorsätzlich oder grob fahrlässig verschuldet hat;
+- 9. eine Pflicht des Unternehmers zum Ersatz eines Schadens an der Person ausgeschlossen oder eingeschränkt wird oder eine Pflicht des Unternehmers zum Ersatz sonstiger Schäden für den Fall ausgeschlossen oder eingeschränkt wird, daß er oder eine Person, für die er einzustehen hat, den Schaden vorsätzlich oder grob fahrlässig verschuldet hat;
 - 10. der Unternehmer oder eine seinem Einflußbereich unterliegende Stelle oder Person ermächtigt wird, mit bindender Wirkung für den Verbraucher darüber zu entscheiden, ob die ihm vom Unternehmer erbrachten Leistungen der Vereinbarung entsprechen;
 - 11. dem Verbraucher eine Beweislast auferlegt wird, die ihn von Gesetzes wegen nicht trifft;
-- 12. die Rechte des Verbrauchers auf eine Sache, die der Unternehmer zur Bearbeitung übernommen hat, in unangemessen kurzer Frist verfallen.
+- 12. die Rechte des Verbrauchers auf eine Sache, die der Unternehmer zur Bearbeitung übernommen hat, in unangemessen kurzer Frist verfallen;
+- 13. (Anm: tritt mit 1. 3. 1997 in Kraft)
+- 14. das Recht zur Geltendmachung eines ihm unterlaufenen Irrtums oder des Fehlens oder Wegfalls der Geschäftsgrundlage im vorhinein ausgeschlossen oder eingeschränkt wird, etwa auch durch eine Vereinbarung, wonach Zusagen des Unternehmers nicht die Hauptsache oder eine wesentliche Beschaffenheit derselben (§ 871 Abs. 1 ABGB) betreffen;
+- 15. er sich nach Eintritt des Verzugs zur Zahlung von Betreibungs- oder Einbringungskosten verpflichtet, sofern diese Kosten in der Vereinbarung nicht gesondert und aufgeschlüsselt ausgewiesen sind oder soweit diese Kosten zur zweckentsprechenden Betreibung oder Einbringung der Forderung nicht notwendig waren.
 (2) Sofern der Unternehmer nicht beweist, daß sie im einzelnen ausgehandelt worden sind, gilt das gleiche auch für Vertragsbestimmungen, nach denen
 - 1. der Unternehmer ohne sachliche Rechtfertigung vom Vertrag zurücktreten kann;
 - 2. dem Unternehmer das Recht eingeräumt wird, seine Pflichten oder den gesamten Vertrag mit schuldbefreiender Wirkung einem Dritten zu überbinden, der im Vertrag nicht namentlich genannt ist;
 - 3. der Unternehmer eine von ihm zu erbringende Leistung einseitig ändern oder von ihr abweichen kann, es sei denn, die Änderung beziehungsweise Abweichung ist dem Verbraucher zumutbar, besonders weil sie geringfügig und sachlich gerechtfertigt ist;
 - 4. dem Unternehmer auf sein Verlangen für seine innerhalb von zwei Monaten nach der Vertragsschließung zu erbringende Leistung ein höheres als das ursprünglich bestimmte Entgelt zusteht;
-- 5. eine Pflicht des Unternehmers zum Ersatz eines Schadens an einer Sache, die er zur Bearbeitung übernommen hat, ausgeschlossen oder beschränkt wird.
+- 5. eine Pflicht des Unternehmers zum Ersatz eines Schadens an einer Sache, die er zur Bearbeitung übernommen hat, ausgeschlossen oder beschränkt wird;
+- 6. Ansprüche des Verbrauchers aus § 908 ABGB eingeschränkt oder ausgeschlossen werden.
+(3) Eine in Allgemeinen Geschäftsbedingungen oder Vertragsformblättern enthaltene Vertragsbestimmung ist unwirksam, wenn sie unklar oder unverständlich abgefaßt ist.
 
 ## § 7
-<!-- {"label":"§ 7","id":"NOR12031489","since":"1979-10-01"} -->
+<!-- {"label":"§ 7","id":"NOR12039270","since":"1997-01-01","amended_by":"BGBl. I Nr. 6/1997"} -->
 
-Reugeld
-§ 7. Ist der Verbraucher zur Zahlung eines Reugeldes (§ 909 ABGB) verpflichtet, so kann es der Richter in sinngemäßer Anwendung des § 1336 Abs. 2 ABGB mäßigen.
+**Angeld und Reugeld**
+§ 7. Ist der Unternehmer zur Einbehaltung oder Rückforderung eines Angeldes (§ 908 ABGB) berechtigt oder der Verbraucher zur Zahlung eines Reugeldes (§ 909 ABGB) verpflichtet, so kann der Richter das Angeld beziehungsweise das Reugeld in sinngemäßer Anwendung des § 1336 Abs. 2 ABGB mäßigen.
 
 ## § 8
 <!-- {"label":"§ 8","id":"NOR12031490","since":"1979-10-01"} -->
@@ -169,14 +190,14 @@ Gerichtsstand
 (4) Eine Kündigung des Verbrauchers, die nicht fristgerecht ausgesprochen worden ist, wird zum nächsten nach Ablauf der Kündigungsfrist liegenden Kündigungstermin wirksam.
 
 ## § 16
-<!-- {"label":"§ 16","id":"NOR12036652","since":"1994-01-01","amended_by":"BGBl. Nr. 247/1993"} -->
+<!-- {"label":"§ 16","id":"NOR12039271","since":"1997-01-01","amended_by":"BGBl. I Nr. 6/1997"} -->
 
-**Abzahlungsgeschäfte**
+Abzahlungsgeschäfte
 § 16. (1) Die §§ 18 bis 25 gelten für Abzahlungsgeschäfte, bei denen
-- 1. das Gesamtentgelt 310 000 S nicht übersteigt oder bei der Vertragsschließung nicht feststeht, daß es 310 000 S übersteigen wird, und
+- 1. der Barzahlungspreis 310 000 S nicht übersteigt oder bei der Vertragsschließung nicht feststeht, daß er 310 000 S übersteigen wird, und
 - 2. nach der Erbringung der Leistung des Unternehmers - abgesehen von einer Anzahlung - mindestens zwei Teilzahlungen zu entrichten sind.
 (2) Ein Abzahlungsgeschäft im Sinn dieser Bestimmungen ist ein Kaufvertrag über eine bewegliche körperliche Sache, auf Grund dessen der Unternehmer die Sache vor vollständiger Bezahlung dem Verbraucher zu übergeben und dieser das Entgelt in Teilzahlungen zu entrichten hat.
-(3) Das Gesamtentgelt im Sinn dieser Bestimmungen besteht aus dem Entgelt, das bei sofortiger Barzahlung zu entrichten wäre, (Barzahlungspreis) und allen Zinsen und sonstigen Zuschlägen.
+(3) Als Barzahlungspreis im Sinn dieser Bestimmungen gilt das Entgelt, das bei sofortiger Barzahlung zu entrichten wäre, als Gesamtentgelt der Barzahlungspreis samt allen Zinsen und sonstigen Zuschlägen.
 
 ## § 17
 <!-- {"label":"§ 17","id":"NOR12031499","since":"1979-10-01"} -->
@@ -190,18 +211,18 @@ Gerichtsstand
 §18. Wird der gleiche wirtschaftliche Zweck dadurch verfolgt, daß ein Dritter die Mittel für das Entgelt zur Verfügung stellt (Geldgeber), und hat der Verbraucher den dem Geldgeber geschuldeten Betrag in Teilbeträgen zu zahlen, so gilt der §17 auch für das Verhältnis des Verbrauchers zum Geldgeber, wenn die Verträge mit dem Unternehmer und dem Geldgeber für diese eine wirtschaftliche Einheit bilden; eine solche ist anzunehmen, wenn der Geldgeber und der Unternehmer im Rahmen dieses Vorganges zueinander in eine Rechtsbeziehung treten oder wenn sie miteinander wegen derartiger Finanzierungen in ständiger Geschäftsverbindung stehen. In diesem Fall kann der Verbraucher die Befriedigung des Geldgebers auch verweigern, soweit ihm Einwendungen aus seinem Rechtsverhältnis zum Unternehmer gegen diesen zustehen.
 
 ## § 19
-<!-- {"label":"§ 19","id":"NOR12036660","since":"1994-01-01","amended_by":"BGBl. Nr. 247/1993"} -->
+<!-- {"label":"§ 19","id":"NOR12039272","since":"1997-01-01"} -->
 
-§ 19. Wird bei einem Kaufvertrag, der weder ein Abzahlungsgeschäft ist noch unter den § 18 fällt, der gleiche wirtschaftliche Zweck dadurch verfolgt, daß der Unternehmer in wirtschaftlicher Einheit mit dem Vertrag den Verbraucher veranlaßt, zur Zahlung des Entgelts ein in Teilbeträgen zurückzuzahlendes Darlehen aufzunehmen, und bei der Vorbereitung der Darlehensaufnahme mitwirkt, so sind die §§ 18 bis 25 auf das Verhältnis zwischen dem Unternehmer und dem Verbraucher sinngemäß mit folgenden Besonderheiten anzuwenden:
+§19. Wird bei einem Kaufvertrag, der weder ein Abzahlungsgeschäft ist noch unter den §18 fällt, der gleiche wirtschaftliche Zweck dadurch verfolgt, daß der Unternehmer in wirtschaftlicher Einheit mit dem Vertrag den Verbraucher veranlaßt, zur Zahlung des Entgelts ein in Teilbeträgen zurückzuzahlendes Darlehen aufzunehmen, und bei der Vorbereitung der Darlehensaufnahme mitwirkt, so sind die §§18 bis 25 auf das Verhältnis zwischen dem Unternehmer und dem Verbraucher sinngemäß mit folgenden Besonderheiten anzuwenden:
 - 1. Soweit dabei der Inhalt des Darlehensvertrags maßgebend ist, kann sich der Verbraucher auf eine Abweichung des tatsächlich geschlossenen von dem in Aussicht genommenen Darlehensvertrag nicht berufen.
-- 2. Für die Wertgrenze von 310 000 S (§ 16 Abs. 1) ist das vereinbarte Entgelt maßgebend.
-- 3. Hat der Verbraucher dem Darlehensgeber Zahlungen zu leisten, zu denen er nicht verpflichtet wäre, wenn der Darlehensvertrag ein Rechtsgeschäft nach § 18 wäre, so hat der Unternehmer den Verbraucher von der Pflicht zur Zahlung dieser Beträge an den Geldgeber zu befreien beziehungsweise dem Verbraucher bereits gezahlte Beträge zu vergüten.
+- 2. (Anm.: aufgehoben durch BGBl.I Nr.6/1997)
+- 3. Hat der Verbraucher dem Darlehensgeber Zahlungen zu leisten, zu denen er nicht verpflichtet wäre, wenn der Darlehensvertrag ein Rechtsgeschäft nach §18 wäre, so hat der Unternehmer den Verbraucher von der Pflicht zur Zahlung dieser Beträge an den Geldgeber zu befreien beziehungsweise dem Verbraucher bereits gezahlte Beträge zu vergüten.
 
 ## § 20
-<!-- {"label":"§ 20","id":"NOR12031502","since":"1979-10-01"} -->
+<!-- {"label":"§ 20","id":"NOR12039273","since":"1997-01-01","amended_by":"BGBl. I Nr. 6/1997"} -->
 
 Anzahlung
-§ 20. (1) Der Verbraucher hat einen Teil des Barzahlungspreises spätestens bei der Übergabe der Sache anzuzahlen; die Anzahlung muß mindestens zehn vom Hundert des Barzahlungspreises und, soweit dieser 3 000 S übersteigt, mindestens zwanzig vom Hundert des Barzahlungspreises betragen. Wird als Anzahlung eine bewegliche körperliche Sache gegeben, so ist ihr gemeiner Wert anzurechnen. In den Fällen der §§ 18 und 19 kann der Verbraucher die Anzahlung entweder dem Unternehmer oder dem Geldgeber leisten.
+§ 20. (1) Der Verbraucher hat einen Teil des Barzahlungspreises spätestens bei der Übergabe der Sache anzuzahlen; die Anzahlung muß mindestens zehn vom Hundert des Barzahlungspreises oder, wenn dieser 3 000 S übersteigt, mindestens zwanzig vom Hundert des Barzahlungspreises betragen. Wird als Anzahlung eine bewegliche körperliche Sache gegeben, so ist ihr gemeiner Wert anzurechnen. In den Fällen der §§ 18 und 19 kann der Verbraucher die Anzahlung entweder dem Unternehmer oder dem Geldgeber leisten.
 (2) Übergibt der Unternehmer dem Verbraucher die Sache, ohne die Mindestanzahlung (Abs. 1) erhalten zu haben, so hat er keinen Anspruch auf den der nicht geleisteten Anzahlung entsprechenden Teil des Kaufpreises.
 
 ## § 21
@@ -224,21 +245,21 @@ Anzahlung
 §23. Solange der Kaufpreis noch nicht vollständig gezahlt ist, kann der Anspruch auf Gewährleistung wegen Sachmängeln über die im §933 ABGB dafür vorgesehenen Fristen hinaus bis zur Fälligkeit der letzten Teilzahlung durch Klage geltend gemacht werden; die Geltendmachung durch Einrede bleibt dem Käufer darüber hinaus vorbehalten, wenn er bis dahin dem Verkäufer den Mangel angezeigt hat.
 
 ## § 24
-<!-- {"label":"§ 24","id":"NOR12031506","since":"1979-10-01"} -->
+<!-- {"label":"§ 24","id":"NOR12039274","since":"1997-01-01"} -->
 
-Ratenbrief
-§ 24. (1) Der Vertrag über das Abzahlungsgeschäft ist schriftlich festzuhalten (Ratenbrief). Der Ratenbrief hat zu enthalten
+**Ratenbrief**
+§24. (1) Der Vertrag über das Abzahlungsgeschäft ist schriftlich festzuhalten (Ratenbrief). Der Ratenbrief hat zu enthalten
 - 1. den Vor- und Familiennamen (die Firma), den Beruf (Gegenstand des Unternehmens) und den gewöhnlichen Aufenthalt (Sitz) der Vertragsteile;
 - 2. den Tag und den Ort des Vertragsantrags beziehungsweise der Vertragsannahme des Verbrauchers;
 - 3. den Gegenstand des Abzahlungsgeschäfts;
 - 4. den Barzahlungspreis;
-- 5. das Gesamtentgelt;
+- 5. das Gesamtentgelt und die Höhe des sich daraus ergebenden effektiven Jahreszinssatzes (§33 Abs.4 BWG);
 - 6. die Höhe der Anzahlung;
 - 7. die Zahl, die Höhe und die Fälligkeit der Teilzahlungen;
 - 8. den Tag der Übergabe der Sache;
 - 9. die Erklärung, ob und wie viele Wechsel zur Sicherung der aushaftenden Teilzahlungsforderungen übergeben und ob sonstige Sicherheiten, einschließlich eines allfälligen Eigentumsvorbehalts, vereinbart worden sind;
-- 10. im Fall des ersten Satzes des § 3 Abs. 1 den Wortlaut des § 3 (Rücktrittsrecht des Verbrauchers) samt Überschrift, jedoch ohne den letzten Satz des Abs. 1.
-(2) Der Unternehmer hat auf seine Kosten unverzüglich nach der Unterfertigung des Ratenbriefs durch den Verbraucher diesem eine Abschrift auszufolgen; die im Abs. 1 genannten Angaben sind darin deutlich lesbar wiederzugeben.
+- 10. im Fall des ersten Satzes des §3 Abs.1 den Wortlaut des §3 (Rücktrittsrecht des Verbrauchers) samt Überschrift, jedoch ohne den letzten Satz des Abs.1.
+(2) Der Unternehmer hat auf seine Kosten unverzüglich nach der Unterfertigung des Ratenbriefs durch den Verbraucher diesem eine Abschrift auszufolgen; die im Abs.1 genannten Angaben sind darin deutlich lesbar wiederzugeben.
 (3) Die Rechtswirksamkeit des Abzahlungsgeschäfts ist von der Errichtung des Ratenbriefs unabhängig.
 
 ## § 25
@@ -247,6 +268,38 @@ Ratenbrief
 §25. (1) Der §24 gilt für Abzahlungsgeschäfte im Handel mit Druckwerken nur, wenn das Geschäft unter solchen Umständen geschlossen worden ist, unter denen der Verbraucher nach §3 zum Rücktritt berechtigt ist.
 (2) In den Fällen des §18 haben der Unternehmer und der Verbraucher über den Kaufvertrag und der Geldgeber und der Verbraucher über ihr Rechtsgeschäft gesonderte Urkunden zu errichten; diese bilden zusammen den Ratenbrief. Die Urkunde über den Kaufvertrag hat die im §24 Abs.1 Z1 bis 4, 6, 8 und 10 genannten Angaben zu enthalten, die Urkunde über das andere Rechtsgeschäft sinngemäß die im §24 Abs.1 Z1, 3, 7 und 9 genannten Angaben, außerdem das finanzierte Entgelt oder den finanzierten Entgeltrest sowie die Gegenleistung für die Kreditgewährung. Die Pflicht nach §24 Abs.2 trifft den Unternehmer und den Geldgeber nur für die jeweils von ihnen zu errichtenden Urkunden.
 (3) In den Fällen des §19 haben der Unternehmer und der Verbraucher über den Vertrag eine Urkunde zu errichten; sie gilt als Ratenbrief. Die Urkunde hat die im §24 Abs.1 Z1, 2, 8, und 10 genannten Angaben, ferner den Gegenstand des Vertrags, das Entgelt und den der Anzahlung entsprechenden Betrag sowie den Betrag und die Laufzeit des vorgesehenen Darlehens zu enthalten.
+
+## § 25a
+<!-- {"label":"§ 25a","id":"NOR12039275","since":"1997-01-01","amended_by":"BGBl. I Nr. 6/1997"} -->
+
+**Kreditgeschäfte von Ehegatten**
+§ 25a. Unternehmer, deren Unternehmensgegenstand die Gewährung oder die Vermittlung von Krediten ist, haben Ehegatten, die als Verbraucher gemeinsam einen Kredit aufnehmen, mag auch einer die Haftung nur als Bürge eingehen, oder einem Ehegatten, der als Verbraucher die Haftung für eine bestehende Kreditverbindlichkeit des anderen übernimmt, durch die Übergabe einer gesonderten Urkunde darüber zu belehren,
+- 1. daß, falls die Ehegatten solidarisch haften, von jedem der Schuldner in beliebiger Reihenfolge der volle Schuldbetrag verlangt werden kann, ohne Rücksicht darauf, wem von ihnen die Kreditsumme zugekommen ist,
+- 2. daß die Haftung auch bei Auflösung der Ehe aufrecht bleibt sowie
+- 3. daß nur das Gericht im Fall der Scheidung die Haftung eines der Ehegatten gemäß § 98 Ehegesetz auf eine Ausfallsbürgschaft beschränken kann, was binnen eines Jahres nach Eintritt der Rechtskraft der Scheidung beantragt werden müßte.
+
+## § 25b
+<!-- {"label":"§ 25b","id":"NOR12039276","since":"1997-01-01","amended_by":"BGBl. I Nr. 6/1997"} -->
+
+**Kreditverbindlichkeiten von Verbrauchern**
+§ 25b. (1) Ist ein Verbraucher Solidarschuldner eines von einem in § 25a genannten Unternehmer gewährten Kredites, so hat der Gläubiger jede Mahnung und sonstige Erklärung wegen einer Säumigkeit eines anderen Solidarschuldners auch dem Verbraucher zuzustellen.
+(2) Ist ein Verbraucher Bürge oder Garant eines von einem in § 25a genannten Unternehmer gewährten Kredites und wird der Hauptschuldner säumig, so hat der Gläubiger den Verbraucher davon in angemessener Frist zu verständigen. Unterläßt er dies, so haftet ihm der Verbraucher nicht für die Zinsen und Kosten, die ab der Kenntnis des Gläubigers von der Säumigkeit des Hauptschuldners bis zu einem Verzug des Verbrauchers selbst entstehen.
+
+## § 25c
+<!-- {"label":"§ 25c","id":"NOR12039277","since":"1997-01-01","amended_by":"BGBl. I Nr. 6/1997"} -->
+
+§ 25c. Tritt ein Verbraucher einer Verbindlichkeit als Mitschuldner, Bürge oder Garant bei (Interzession), so hat ihn der Gläubiger auf die wirtschaftliche Lage des Schuldners hinzuweisen, wenn er erkennt oder erkennen muß, daß der Schuldner seine Verbindlichkeit voraussichtlich nicht oder nicht vollständig erfüllen wird. Unterläßt der Unternehmer diese Information, so haftet der Interzedent nur dann, wenn er seine Verpflichtung trotz einer solchen Information übernommen hätte.
+
+## § 25d
+<!-- {"label":"§ 25d","id":"NOR12039278","since":"1997-01-01","amended_by":"BGBl. I Nr. 6/1997"} -->
+
+**Mäßigungsrecht**
+§ 25d. (1) Der Richter kann die Verbindlichkeit eines Interzedenten (§ 25c) insoweit mäßigen oder auch ganz erlassen, als sie in einem unter Berücksichtigung aller Umstände unbilligen Mißverhältnis zur Leistungsfähigkeit des Interzedenten steht, sofern die Tatsache, daß der Verbraucher bloß Interzedent ist, und die Umstände, die dieses Mißverhältnis begründet oder herbeigeführt haben, bei Begründung der Verbindlichkeit für den Gläubiger erkennbar waren.
+(2) Bei der Entscheidung nach Abs. 1 ist insbesondere zu berücksichtigen:
+- 1. das Interesse des Gläubigers an der Begründung der Haftung des Interzedenten,
+- 2. das Verschulden des Interzedenten an den Umständen, die das in Abs. 1 genannte Mißverhältnis begründet oder herbeigeführt haben,
+- 3. der Nutzen des Interzedenten aus der Leistung des Gläubigers sowie
+- 4. der Leichtsinn, die Zwangslage, die Unerfahrenheit, die Gemütsaufregung oder die Abhängigkeit des Interzedenten vom Schuldner bei Begründung der Verbindlichkeit.
 
 ## § 26
 <!-- {"label":"§ 26","id":"NOR12031508","since":"1985-01-01"} -->
@@ -276,15 +329,30 @@ Ratenbrief
 § 26b. Die §§ 26 und 26a gelten nicht für Verträge, in denen der Gesamtpreis oder, wenn ein solcher noch nicht errechenbar ist, der innerhalb eines Jahres zu leistende Kaufpreis mit mehr als 310 000 S zahlenmäßig bestimmt ist.
 
 ## § 26c
-<!-- {"label":"§ 26c","id":"NOR12036653","since":"1994-01-01","amended_by":"BGBl. Nr. 247/1993"} -->
+<!-- {"label":"§ 26c","id":"NOR12039279","since":"1997-01-01"} -->
 
 **Einwendungsdurchgriff**
-§ 26c. (1) Erhält ein Verbraucher zur Finanzierung des Bezugs von Waren oder von Dienstleistungen einen Kredit von einem anderen als dem Leistenden (dem Lieferanten beziehungsweise dem Dienstleistungserbringer), so kann er die Befriedigung des Geldgebers - ungeachtet der Anwendbarkeit der §§ 17 bis 19 - auch verweigern, soweit ihm Einwendungen aus seinem Rechtsverhältnis zum Leistenden gegen diesen zustehen, sofern für den Bezug von Waren oder Dienstleistungen ein Kredit mit einer anderen Person vereinbart worden ist und
+§26c. (1) Erhält ein Verbraucher zur Finanzierung des Bezugs von Waren oder von Dienstleistungen einen Kredit von einem anderen als dem Leistenden (dem Lieferanten beziehungsweise dem Dienstleistungserbringer), so kann er die Befriedigung des Geldgebers - ungeachtet der Anwendbarkeit der §§17 bis 19 - auch verweigern, soweit ihm Einwendungen aus seinem Rechtsverhältnis zum Leistenden gegen diesen zustehen, sofern für den Bezug von Waren oder Dienstleistungen ein Kredit mit einer anderen Person vereinbart worden ist und
 - a) zwischen dem Kreditgeber und dem Leistenden eine vorherige Abmachung besteht, wonach Kredite an Kunden dieses Leistenden zum Zweck des Erwerbs von Waren oder der Inanspruchnahme von Dienstleistungen dieses Leistenden ausschließlich von diesem Kreditgeber bereitgestellt werden, und
 - b) der Verbraucher seinen Kredit im Rahmen dieser Abmachung erhält und
 - c) die unter den Kreditvertrag fallenden Waren oder Dienstleistungen nicht oder nur teilweise geliefert werden oder dem Liefervertrag nicht entsprechen und
 - d) der Verbraucher seine Rechte gegen den Lieferanten erfolglos geltend gemacht hat.
-(2) Abs. 1 gilt nicht für die im § 12a Abs. 2 Z 2 bis 4 genannten Rechtsgeschäfte.
+(2) Abs.1 gilt nicht für die im §12a Abs.2 genannten Rechtsgeschäfte.
+
+## § 26d
+<!-- {"label":"§ 26d","id":"NOR12039280","since":"1997-01-01","amended_by":"BGBl. I Nr. 6/1997"} -->
+
+**Wohnungsverbesserung**
+§ 26d. (1) Verträge über Leistungen zur Sanierung von Wohnräumen sind schriftlich zu errichten, wenn der Besteller Verbraucher ist und sie unter solchen Umständen geschlossen werden, die ihn nach § 3 zum Rücktritt berechtigen.
+(2) Die Vertragsurkunde hat zu enthalten:
+- 1. den Vor- und den Familiennamen (die Firma), den Beruf (Gegenstand des Unternehmens) und den gewöhnlichen Aufenthalt (Sitz) der Vertragsteile;
+- 2. den Tag und den Ort des Vertragsantrags oder der Vertragsannahme des Verbrauchers;
+- 3. den Gegenstand des Vertrags, und zwar unter Angabe des Herstellers und der Type der Waren, die zur Erfüllung des Vertrags zu liefern sind, sofern deren Umschreibung mit Hersteller und Type üblich ist;
+- 4. die Höhe und die Fälligkeit der zu leistenden Zahlungen;
+- 5. falls der Rücktritt des Verbrauchers nach § 3a Abs. 4 Z 2 ausgeschlossen worden ist, diese Vereinbarung;
+- 6. eine Belehrung über das Rücktrittsrecht nach den §§ 3 und 3a.
+(3) Der Unternehmer hat auf seine Kosten unverzüglich nach Unterfertigung der Vertragsurkunde durch den Verbraucher diesem eine Abschrift auszufolgen; darin sind die in Abs. 2 genannten Angaben deutlich lesbar wiederzugeben.
+(4) Die Rechtswirksamkeit eines Vertrags nach Abs. 1 ist von der Errichtung der Vertragsurkunde unabhängig.
 
 ## § 27
 <!-- {"label":"§ 27","id":"NOR12031509","since":"1979-10-01"} -->
@@ -292,25 +360,32 @@ Ratenbrief
 **Vorauszahlungskäufe**
 § 27. Von einem Vertrag über die Lieferung einer beweglichen körperlichen Sache, mit dem sich der Verbraucher verpflichtet, den Kaufpreis in Teilbeträgen vorauszuzahlen, kann er zurücktreten, sofern die Ware bloß durch Erklärung der Vertragspartner bestimmbar oder der Preis nicht nach den Preisverhältnissen zur Zeit der Vertragsschließung festgelegt und solange der Vertrag nicht beiderseits vollständig erfüllt ist. Für die Rückstellung bereits erbrachter Leistungen gilt der § 4 sinngemäß.
 
+## § 27a
+<!-- {"label":"§ 27a","id":"NOR12039281","since":"1997-01-01","amended_by":"BGBl. I Nr. 6/1997"} -->
+
+**Werkvertrag**
+§ 27a. Ist die Ausführung eines Werkes unterblieben und verlangt der Unternehmer gleichwohl das vereinbarte Entgelt (§ 1168 Abs. 1 ABGB), so hat er dem Verbraucher die Gründe dafür mitzuteilen, daß er infolge Unterbleibens der Arbeit weder etwas erspart noch durch anderweitige Verwendung erworben oder zu erwerben absichtlich versäumt hat.
+
 ## § 28
-<!-- {"label":"§ 28","id":"NOR12031510","since":"1979-10-01"} -->
+<!-- {"label":"§ 28","id":"NOR12039282","since":"1997-01-01","amended_by":"BGBl. I Nr. 6/1997"} -->
 
 II. HAUPTSTÜCK
 Verbandsklage
 Unterlassungsanspruch
-§ 28. Wer im geschäftlichen Verkehr in Allgemeinen Geschäftsbedingungen, die er von ihm geschlossenen Verträgen zugrunde legt, oder in hiebei verwendeten Formblättern für Verträge Bedingungen vorsieht, die gegen ein gesetzliches Verbot oder gegen die guten Sitten verstoßen, kann auf Unterlassung geklagt werden.
+§ 28. (1) Wer im geschäftlichen Verkehr in Allgemeinen Geschäftsbedingungen, die er von ihm geschlossenen Verträgen zugrunde legt, oder in hiebei verwendeten Formblättern für Verträge Bedingungen vorsieht, die gegen ein gesetzliches Verbot oder gegen die guten Sitten verstoßen, oder wer solche Bedingungen für den geschäftlichen Verkehr empfiehlt, kann auf Unterlassung geklagt werden. Dieses Verbot schließt auch das Verbot ein, sich auf eine solche Bedingung zu berufen, soweit sie unzulässigerweise vereinbart worden ist.
+(2) Die Gefahr einer Verwendung und Empfehlung derartiger Bedingungen besteht nicht mehr, wenn der Unternehmer nach Abmahnung durch eine gemäß § 29 klageberechtigte Einrichtung binnen angemessener Frist eine mit angemessener Konventionalstrafe (§ 1336 ABGB) besicherte Unterlassungserklärung abgibt.
 
 ## § 29
-<!-- {"label":"§ 29","id":"NOR12031511","since":"1979-10-01"} -->
+<!-- {"label":"§ 29","id":"NOR12039283","since":"1997-01-01","amended_by":"BGBl. I Nr. 6/1997"} -->
 
 Klageberechtigung
-§ 29. Der Anspruch kann von der Bundeskammer der gewerblichen Wirtschaft, dem Österreichischen Arbeiterkammertag, dem Österreichischen Landarbeiterkammertag, der Präsidentenkonferenz der Landwirtschaftskammern Österreichs, dem Österreichischen Gewerkschaftsbund und dem Verein für Konsumenteninformation geltend gemacht werden.
+§ 29. Der Anspruch kann von der Wirtschaftskammer Österreich, der Bundeskammer für Arbeiter und Angestellte, dem Österreichischen Landarbeiterkammertag, der Präsidentenkonferenz der Landwirtschaftskammern Österreichs, dem Österreichischen Gewerkschaftsbund und dem Verein für Konsumenteninformation geltend gemacht werden.
 
 ## § 30
-<!-- {"label":"§ 30","id":"NOR12031512","since":"1983-05-01","amended_by":"BGBl. Nr. 135/1983"} -->
+<!-- {"label":"§ 30","id":"NOR12039284","since":"1997-01-01","amended_by":"BGBl. I Nr. 6/1997"} -->
 
-Anwendung des UWG
-§ 30. (1) Die §§ 24, 25 Abs. 3 bis 7 und 26 des Bundesgesetzes vom 26. September 1923, BGBl. Nr. 531, gegen den unlauteren Wettbewerb gelten sinngemäß.
+**Anwendung des UWG**
+§ 30. (1) Die §§ 24, 25 Abs. 3 bis 7 und 26 des Bundesgesetzes gegen den unlauteren Wettbewerb 1984 gelten sinngemäß.
 (2) Der § 7 Abs. 2 erster Satz und der § 8 Abs. 2 JN sind nicht anzuwenden.
 
 ## § 30a
@@ -341,25 +416,14 @@ Besondere Aufklärungspflichten des Immobilienmaklers
 (2) Wenn besondere Umstände vorliegen, die die Vermittlung wesentlich erschweren oder verzögern, darf auch eine entsprechend längere als die in Abs. 1 bestimmte Frist vereinbart werden.
 
 ## § 31
-<!-- {"label":"§ 31","id":"NOR12038562","since":"1996-07-01","amended_by":"BGBl. Nr. 262/1996"} -->
+<!-- {"label":"§ 31","id":"NOR12039285","since":"1997-01-01","amended_by":"BGBl. I Nr. 6/1997"} -->
 
 **Schriftlichkeit und zwingende Bestimmungen beim Maklervertrag**
 § 31. (1) Die folgenden Vereinbarungen sind nur rechtswirksam, wenn sie ausdrücklich und schriftlich erfolgen:
 - 1. Vereinbarung des Ersatzes von Aufwendungen auf Grund von zusätzlichen Aufträgen (§ 9 MaklerG);
 - 2. Abschluß und Verlängerung von Alleinvermittlungsaufträgen (§ 14 MaklerG);
 - 3. besondere Vereinbarungen für Fälle fehlenden Vermittlungserfolgs (§ 15 MaklerG).
-(2) Von § 2 Abs. 2, § 3, § 9, § 10, § 28 Z 4 und Z 5 und § 39 MaklerG darf nicht zum Nachteil des Verbrauchers abgegangen werden.
-
-## § 31a
-<!-- {"label":"§ 31a","id":"NOR12031402","since":"1986-01-01"} -->
-
-Kreditgeschäfte
-§ 31a. (1) Unternehmer, deren Unternehmensgegenstand die Gewährung oder die Vermittlung von Krediten ist, haben Ehegatten, die als Verbraucher gemeinsam einen Kredit aufnehmen, mag auch einer die Haftung nur als Bürge eingehen, oder einem Ehegatten, der als Verbraucher die Haftung für eine bestehende Kreditverbindlichkeit des anderen übernimmt, durch die Übergabe einer gesonderten Urkunde darüber zu belehren,
-- a) daß, falls die Ehegatten solidarisch haften, von jedem der Schuldner in beliebiger Reihenfolge der volle Schuldbetrag verlangt werden kann, ohne Rücksicht darauf, wem von ihnen die Kreditsumme zugekommen ist,
-- b) daß die Haftung auch bei Auflösung der Ehe aufrecht bleibt sowie
-- c) daß nur das Gericht im Fall der Scheidung die Haftung eines der Ehegatten gemäß § 98 Ehegesetz auf eine Ausfallsbürgschaft beschränken kann, was binnen eines Jahres nach Eintritt der Rechtskraft der Scheidung beantragt werden müßte.
-(2) Sind Ehegatten oder geschiedene Ehegatten Solidarschuldner (§ 891 ABGB) eines Kredites im Sinn des Abs. 1, so hat der Gläubiger jede Mahnung oder sonstige Erklärung wegen einer Säumigkeit der Schuldner beiden zuzustellen.
-(3) Ist ein Ehegatte oder ein geschiedener Ehegatte Bürge einer Kreditverbindlichkeit des anderen im Sinn des Abs. 1 und wird dieser säumig, so hat der Gläubiger den Bürgen davon in angemessener Frist zu verständigen. Unterläßt er dies, so haftet ihm der Bürge nicht für die Zinsen und Kosten, die ab der Kenntnis des Gläubigers von der Säumigkeit des Hauptschuldners bis zu einem Verzug des Bürgen selbst entstehen.
+(2) Von den Bestimmungen der §§ 30a bis 31 Abs. 1 sowie von § 2 Abs. 2, § 3, § 9, § 10, § 28 Z 4 und Z 5 sowie § 39 MaklerG darf nicht zum Nachteil des Verbrauchers abgegangen werden.
 
 ## § 31b
 <!-- {"label":"§ 31b","id":"NOR12036654","since":"1994-05-01"} -->
@@ -397,24 +461,25 @@ diese Voraussetzung ist auch erfüllt, wenn einzelne Leistungen, die im Rahmen d
 (2) Der Reisende hat jeden Mangel der Erfüllung des Vertrags, den er während der Reise feststellt, unverzüglich einem Repräsentanten des Veranstalters mitzuteilen, wenn ihm ein solcher bekanntgegeben wurde und dieser an Ort und Stelle ohne nennenswerte Mühe erreichbar ist und wenn ihn der Veranstalter schriftlich auf diese Obliegenheit und darauf hingewiesen hat, daß eine Unterlassung der Mitteilung die Gewährleistungsansprüche des Reisenden nicht berührt, sie ihm allerdings als Mitverschulden angerechnet werden kann (§ 1304 ABGB).
 
 ## § 31f
-<!-- {"label":"§ 31f","id":"NOR12036658","since":"1994-05-01","amended_by":"BGBl. Nr. 247/1993"} -->
+<!-- {"label":"§ 31f","id":"NOR12039286","since":"1997-01-01","amended_by":"BGBl. I Nr. 6/1997"} -->
 
-§ 31f. (1) Die Pflicht des Veranstalters zum Ersatz eines Schadens an der Person kann nicht durch Vereinbarung ausgeschlossen oder beschränkt werden. § 6 Abs. 1 Z 9 - soweit er sich auf andere Schäden bezieht - und § 9 sind auch auf Verträge über Reiseveranstaltungen anzuwenden, die im übrigen dem I. Hauptstück nicht unterliegen.
-(2) Soweit in Vereinbarungen von den §§ 31a bis 31e zum Nachteil des Reisenden abgewichen wird, sind sie unwirksam.
+§ 31f. (1) § 6 Abs. 1 Z 9 und § 9 sind auch auf solche Verträge über Reiseveranstaltungen anzuwenden, die im übrigen dem I. Hauptstück nicht unterliegen.
+(2) Soweit in Vereinbarungen von den §§ 31b bis 31e zum Nachteil des Reisenden abgewichen wird, sind sie unwirksam.
 
 ## § 32
-<!-- {"label":"§ 32","id":"NOR12031514","since":"1986-01-01","amended_by":"BGBl. Nr. 481/1985"} -->
+<!-- {"label":"§ 32","id":"NOR12039287","since":"1997-01-01","amended_by":"BGBl. I Nr. 6/1997"} -->
 
 **Strafbestimmungen**
-§ 32. (1) Eine Verwaltungsübertretung begeht - sofern die Tat nicht den Tatbestand einer in die Zuständigkeit der Gerichte fallenden strafbaren Handlung bildet - der Unternehmer, in den Fällen des § 18 auch der Geldgeber, oder ein für diese Personen handelnder Vertreter, der
+§ 32. (1) Sofern die Tat nicht den Tatbestand einer in die Zuständigkeit der Gerichte fallenden strafbaren Handlung bildet, begeht ein Unternehmer, in den Fällen des § 18 auch der Geldgeber, oder ein für diese Personen handelnder Vertreter eine Verwaltungsübertretung und ist mit einer Geldstrafe bis 20 000 S zu bestrafen, der
 - 1. es unterläßt,
-  - a) einen Ratenbrief (§ 24 Abs. 1) beziehungsweise eine in den §§ 25 Abs. 1 bis 3 und § 26 Abs. 1 vorgesehene Urkunde zu errichten,
-  - b) in diese die im § 24 Abs. 1, im § 25 Abs. 2 und 3 und im § 26 Abs. 2 vorgeschriebenen Angaben aufzunehmen oder
-  - c) Kreditnehmer dem § 31a entsprechend zu belehren beziehungsweise zu benachrichtigen,
-- 2. dem § 24 Abs. 2 oder dem § 26 Abs. 3,
-- 3. dem § 11 Abs. 1 oder
+  - a) einen Ratenbrief (§ 24 Abs. 1) oder eine in den §§ 25 Abs. 1 bis 3, 26 Abs. 1 und 26d Abs. 1 vorgesehene Urkunde zu errichten,
+  - b) in diese die in den §§ 24 Abs. 1, 25 Abs. 2 und 3, 26 Abs. 2 beziehungsweise 26d Abs. 2 vorgeschriebenen Angaben aufzunehmen oder
+  - c) Kreditnehmer oder Interzedenten den §§ 25a bis 25c entsprechend zu belehren oder zu informieren,
+- 2. dem § 24 Abs. 2, dem § 26 Abs. 3 oder dem § 26d Abs. 3 zuwiderhandelt,
+- 3. dem § 11 Abs. 1 zuwiderhandelt,
 - 4. dem § 12 Abs. 1 zuwiderhandelt,
-und ist mit einer Geldstrafe bis 20 000 S zu bestrafen.
+- 5. einem Verbraucher ohne dessen Veranlassung Waren übersendet oder Dienstleistungen erbringt und damit eine Zahlungsaufforderung verbindet oder
+- 6. in die dem Verbraucher gemäß § 3 Abs. 1 auszufolgende Urkunde unrichtige Angaben aufnimmt.
 (2) Macht im Fall des Abs. 1 Z 3 ein Dritter gegen den Verbraucher oder dessen Bürgen die Wechselschuld wechselmäßig oder im Fall des Abs. 1 Z 4 der Unternehmer oder ein Dritter die abgetretene Lohn- oder Gehaltsforderung gegen den Dienstgeber geltend, so kann die Obergrenze der Geldstrafe bis zum Betrag der Wechselsumme beziehungsweise dem Betrag, dessen Zahlung vom Dienstgeber verlangt worden ist, jedenfalls aber bis zum Doppelten überschritten werden.
 (3) Die Verjährungsfrist beginnt in den Fällen des Abs. 1 Z 3 und 4 - je nachdem, welcher Zeitpunkt früher liegt - mit der wechselmäßigen Geltendmachung oder mit der Rückstellung oder Vernichtung des Wechsels beziehungsweise mit der Geltendmachung der abgetretenen Lohn- oder Gehaltsforderung gegenüber dem Dienstgeber oder mit dem Zeitpunkt zu laufen, an dem die Abtretung rückgängig gemacht wird.
 
@@ -449,17 +514,15 @@ und ist mit einer Geldstrafe bis 20 000 S zu bestrafen.
 § 41. Mit dem Inkrafttreten dieses Bundesgesetzes tritt der Art. 8 Z 6 der Vierten Verordnung zur Einführung handelsrechtlicher Vorschriften im Lande Österreich vom 24. Dezember 1938, deutsches RGBl. 1 Seite 1999, zuletzt geändert durch das Bundesgesetz BGBl. Nr. 91/1976, außer Kraft. Diese Bestimmung ist jedoch auf Handelsgeschäfte, die vor diesem Zeitpunkt geschlossen worden sind, weiterhin anzuwenden.
 
 ## § 41a
-<!-- {"label":"§ 41a","id":"NOR12036659","since":"1993-04-17","amended_by":"BGBl. Nr. 247/1993"} -->
+<!-- {"label":"§ 41a","id":"NOR12039288","since":"1997-01-01","amended_by":"BGBl. I Nr. 6/1997"} -->
 
-§ 41a. (1) Die Neufassung der §§ 3 Abs. 1, 16 Abs. 1 Z 1, 19 Z 2 und 26b sowie die §§ 12a, 26c und 31b bis 31f treten mit demselben Zeitpunkt in Kraft wie das Abkommen über den Europäischen Wirtschaftsraum *1), die §§ 31b bis 31f jedoch frühestens mit 1. Mai 1994.
+§ 41a. (1) Die §§ 3 Abs. 1, 16 Abs. 1 Z 1, 19 Z 2 und 26b sowie die §§ 12a, 26c und 31b bis 31f in der Fassung des Bundesgesetzes BGBl. Nr. 247/1993 treten mit demselben Zeitpunkt in Kraft wie das Abkommen über den Europäischen Wirtschaftsraum, die §§ 31b bis 31f jedoch frühestens mit 1. Mai 1994.
 (2) Die neuen Bestimmungen sind auf Verträge, die vor den im Abs. 1 genannten Zeitpunkten geschlossen worden sind, nicht anzuwenden.
----------------------------------------------------------------------
-*1) Die Kundmachung des Abkommens und seines Inkrafttretens wird zu einem späteren Zeitpunkt erfolgen.
 
 ## § 42
-<!-- {"label":"§ 42","id":"NOR12031523","since":"1979-10-01"} -->
+<!-- {"label":"§ 42","id":"NOR12039297","since":"1997-01-01","amended_by":"BGBl. I Nr. 6/1997"} -->
 
-§ 42. Mit der Vollziehung dieses Bundesgesetzes sind hinsichtlich des § 32 der Bundesminister für Handel, Gewerbe und Industrie im Einvernehmen mit dem Bundesminister für Justiz und im übrigen der Bundesminister für Justiz betraut.
+§ 42. Mit der Vollziehung dieses Bundesgesetzes sind hinsichtlich des § 32 der Bundesminister für Gesundheit und Konsumentenschutz im Einvernehmen mit dem Bundesminister für Justiz und im übrigen der Bundesminister für Justiz betraut.
 
 ## Art. 2
 <!-- {"label":"Art. 2","id":"NOR12160237","since":"1985-01-01"} -->
