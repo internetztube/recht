@@ -1073,7 +1073,7 @@ in beiden Fällen abzüglich des jeweils geltenden Verpflegssatzes.
 § 76. Soweit in diesem Bundesgesetz auf andere Bundesgesetze verwiesen wird, sind diese in der jeweils geltenden Fassung anzuwenden.
 
 ## § 77
-<!-- {"label":"§ 77","id":"NOR40002062","since":"2000-01-14","amended_by":"BGBl. I Nr. 6/2000"} -->
+<!-- {"label":"§ 77","id":"NOR40010245","since":"2000-08-12","amended_by":"BGBl. I Nr. 94/2000"} -->
 
 **Inkrafttreten von Änderungen dieses**
 **Bundesgesetzes**
@@ -1114,6 +1114,10 @@ Mit Ablauf des 31.Juli 1999 tritt §62 samt Überschrift in der bis zu diesem Ze
 (16) §3 Abs.1 Z2 lit.b, Z3 lit.b und Z4 lit.b und §45 Abs.3 in der Fassung des Bundesgesetzes BGBl.I Nr.5/1999 treten mit 1.Jänner 1999 in Kraft.
 (17) §3 Abs.1 Z1 lit.e, Z2 lit.i, Z3 lit.i und Z4 lit.h in der Fassung des Bundesgesetzes BGBl.I Nr.161/1999 tritt mit 1.September 1999 in Kraft.
 (18) §58 und §77 Abs.5 in der Fassung des Bundesgesetzes BGBl.I Nr.6/2000 treten mit 1.Jänner 2000 in Kraft.
+(19) In der Fassung des Bundesgesetzes BGBl.I Nr.94/2000 treten in Kraft:
+- 1. §3 Abs.1 Z4 lit.b sublit.ee und §7 Abs.5 mit 1.Jänner 1999,
+- 2. §2 Abs.5, §20 Abs.4, §21 Abs.1, §25c Abs.4, §39a, §49a Abs.1, §67 Abs.2 und §68 Abs.1 mit 1.April 2000,
+- 3. §22 Abs.2 Z2 mit 1.September 2000.
 
 ## § 78
 <!-- {"label":"§ 78","id":"NOR12107159","since":"1993-04-21","amended_by":"BGBl. Nr. 256/1993"} -->
