@@ -575,14 +575,6 @@ Erfolgt keine Antragstellung gemäß Z 1 oder Bekanntgabe des Preises gemäß Z 
 (5) Die Länder haben über ihre Tätigkeit auf Grund der Bestimmungen dieses Bundesgesetzes für jedes Jahr längstens bis 31. März des folgenden Jahres dem Bundesminister für wirtschaftliche Angelegenheiten einen Bericht unter Anführung der getroffenen Maßnahmen zu erstatten.
 (6) In die Auszüge gemäß § 28 Abs. 8 ist während der gewöhnlichen Dienststunden des Amtes der Landesregierung jedermann auf Verlangen die Einsichtnahme und auf seine Kosten die Herstellung von Abschriften zu gestatten; das gleiche gilt für eine allfällige Stellungnahme der Bauvereinigung zu einer Einschränkung oder Versagung des Bestätigungs- bzw. Prüfungsvermerkes oder des Gebarungsvermerkes.
 
-## Art. 1 § 30
-<!-- {"label":"Art. 1 § 30","id":"NOR12158029","since":"1998-01-01"} -->
-
-**Gebührenbefreiung**
-§ 30. (1) Die als gemeinnützig anerkannten Bauvereinigungen sind bei der Beglaubigung von Unterschriften, bei Eingaben und Eintragungen in Grundbuchs- und Registersachen sowie in Angelegenheiten der Zwangsvollstreckung in ihr unbewegliches Vermögen von den Gerichtsgebühren befreit.
-(2) Die gerichtlichen Eingaben und die Eintragungen zum Erwerb des Eigentumsrechtes an einer Liegenschaft (Liegenschaftsanteil) durch eine als gemeinnützig anerkannte Bauvereinigung sind von den Gerichtsgebühren befreit.
-(Anm.: Abs. 3 aufgehoben durch BGBl. I Nr. 130/1997)
-
 ## Art. 1 § 31
 <!-- {"label":"Art. 1 § 31","id":"NOR12148601","since":"1991-01-01","amended_by":"BGBl. Nr. 10/1991"} -->
 
