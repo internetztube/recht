@@ -73,10 +73,11 @@ language_status: "official"
 (3) Bei Gegenständen, die aus verschiedenen Edelmetallen bestehen, ist die Gebühr, sofern dies möglich ist, nach dem jeweiligen Edelmetallanteil zu berechnen. Sofern dies nicht möglich ist, sind aus Platin, Gold und Silber oder aus Platin und Gold bestehende Edelmetallgegenstände als Platingegenstände, aus Gold und Silber bestehende Edelmetallgegenstände als Goldgegenstände zu behandeln.
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR40026898","since":"2002-01-01","amended_by":"BGBl. II Nr. 485/2001"} -->
+<!-- {"label":"§ 5","id":"NOR40051852","since":"2004-05-01","amended_by":"BGBl. II Nr. 164/2004"} -->
 
 § 5. (1) Die Anmeldung gemäß § 20 Abs. 5 Punzierungsgesetz 2000 ist unter Verwendung des in Anlage I enthaltenen Anmeldungsformulars für jedes Kalendervierteljahr grundsätzlich einmal einzureichen. Punzierungskontrollgebühren, die infolge von Berichtigungen oder Ergänzungen nachzuzahlen oder abzugsfähig sind, sind für jeden berichtigten oder ergänzten Anmeldungszeitraum getrennt in einem Anmeldungsformular zu erfassen. Fallen in einem Anmeldungszeitraum keine Punzierungskontrollgebühren an, so ist eine Leermeldung abzugeben.
 (2) Die Punzierungskontrollgebühr ist zunächst getrennt nach der in § 3 Z 1 bis Z 6 vorgesehenen Gliederung zu berechnen, sodann ist jeweils die Summe der sich gemäß § 3 Z 1 und Z 4, gemäß § 3 Z 2 und Z 5 und gemäß § 3 Z 3 und Z 6 ergebenden Beträge und sodann eine Summe dieser Beträge zu bilden.
+(3) Die Einreichung von Anbringen gemäß Abs. 1 unter Verwendung eines Telekopierers (Telefaxgerätes) ist zulässig. Wird ein Anbringen unter Verwendung eines Telekopierers eingereicht, so ist der Einschreiter verpflichtet, das Original des Anbringens vor Einreichung zu unterschreiben und sieben Jahre zu Beweiszwecken aufzubewahren. Diese Frist beginnt mit Ablauf des Kalenderjahres, in dem das betreffende Anbringen eingereicht worden ist.
 
 ## § 6
 <!-- {"label":"§ 6","id":"NOR40051853","since":"2004-04-21","amended_by":"BGBl. II Nr. 164/2004"} -->
@@ -86,7 +87,8 @@ language_status: "official"
 (3) § 5 Abs. 3 in der Fassung BGBl. II Nr. 164/2004 tritt mit 1. Mai 2004 in Kraft. Die Anlage I in der Fassung BGBl. II Nr. 164/2004 tritt mit 1. Mai 2004 mit der Maßgabe in Kraft, dass Punzierungskontrollgebührenanmeldungen, die das Jahr 2003 betreffen noch mit dem Formular zur Punzierungskontrollgebührenanmeldung in der bis 30. April 2004 geltenden Fassung vorgenommen werden können.
 
 ## Anl. 1
-<!-- {"label":"Anl. 1","id":"NOR40026900","since":"2002-01-01","amended_by":"BGBl. II Nr. 485/2001"} -->
+<!-- {"label":"Anl. 1","id":"NOR40051854","since":"2004-05-01","amended_by":"BGBl. II Nr. 164/2004"} -->
 
-Anlage I
-(Anm.: Anlage nicht darstellbar!)
+**Anlage 1**
+**Punzierungskontrollgebührenanmeldung für das Quartal**
+(Anm.: Anlage 1 ist als PDF dokumentiert.)
