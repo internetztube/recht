@@ -40,6 +40,39 @@ language_status: "official"
 
 § 31. Die zur Ausübung des im §. 15 gedachten Substitutionsrechtes erforderliche Legitimation wird über Einschreiten des Rechtsanwaltes, bei welchem der Candidat in Verwendung steht, ausgefertigt und verliert ihre Geltung, sobald diese Verwendung aufhört.
 
+## § 43
+<!-- {"label":"§ 43","id":"NOR40012482","since":"1973-12-01","amended_by":"BGBl. Nr. 570/1973"} -->
+
+§ 43. Der Österreichische Rechtsanwaltskammertag hat sich eine Geschäftsordnung zu geben. Sie hat nähere Bestimmungen besonders über die wirtschaftliche Gebarung, über die Geschäftsführung der einzelnen Organe und über die Führung der Kanzleigeschäfte zu enthalten.
+
+## § 44
+<!-- {"label":"§ 44","id":"NOR40012483","since":"1973-12-01","amended_by":"BGBl. Nr. 570/1973"} -->
+
+§44. Die Rechtsanwaltskammern haben im Verhältnis der Anzahl ihrer Mitglieder zueinander die Kosten des Österreichischen Rechtsanwaltskammertags zu tragen. Die Höhe dieser Kosten ist von der Vertreterversammlung jährlich festzustellen.
+
+## § 54
+<!-- {"label":"§ 54","id":"NOR40012494","since":"1973-12-01","amended_by":"BGBl. Nr. 570/1973"} -->
+
+§ 54. Über einen Antrag auf Gewährung von Leistungen aus der Versorgungseinrichtung hat der Ausschuß der Rechtsanwaltskammer längstens innerhalb dreier Monate zu entscheiden.
+
+## § 55
+<!-- {"label":"§ 55","id":"NOR40012495","since":"1973-12-01","amended_by":"BGBl. Nr. 570/1973"} -->
+
+§ 55. Der Österreichische Rechtsanwaltskammertag hat jährlich spätestens zum 31. März des jeweils folgenden Kalenderjahrs dem Bundesminister für Justiz zu berichten über
+- 1. die Verteilung der Pauschalvergütung an die Rechtsanwaltskammern unter Angabe der einzelnen Beträge;
+- 2. die Verwendung der einzelnen Beträge der Pauschalvergütung durch die Rechtsanwaltskammern;
+- 3. die Anzahl der im abgelaufenen Kalenderjahr geleisteten Vertretungen und Verteidigungen (§ 47 Abs. 1).
+
+## § 56
+<!-- {"label":"§ 56","id":"NOR40012496","since":"1973-12-01","amended_by":"BGBl. Nr. 570/1973"} -->
+
+§ 56. (1) Die Rechtsanwaltskammern haben über die Bestellungen im Sinn des § 45 für jedes Kalenderjahr ein besonderes Register zu führen. In dieses sind mindestens einzutragen
+- 1. die mit 1 beginnende fortlaufende Geschäftszahl;
+- 2. die Bezeichnung und das Aktenzeichen des Gerichtes, das die Beigebung eines Rechtsanwalts bewilligt hat;
+- 3. der Name und der Kanzleisitz des bestellten Rechtsanwalts;
+- 4. der Tag des Bestellungsbescheides.
+(2) Die Rechtsanwaltskammern haben diese Register durch sieben Jahre vom Schluß des jeweiligen Kalenderjahrs aufzubewahren und dem Bundesminister für Justiz auf dessen Verlangen jederzeit vorzulegen.
+
 ## Art. 1
 <!-- {"label":"Art. 1","id":"NOR40012422","since":"1919-02-13","amended_by":"StGBl. Nr. 95/1919"} -->
 
@@ -51,6 +84,56 @@ In (Anm.: jetzt: Republik Österreich) wird die nachfolgende Rechtsanwaltsordnun
 
 **Artikel II.**
 Von diesem Tage an sind die bisherige provisorische Rechtsanwaltsordnung vom 16. August 1849, Reichs-Gesetzblatt Nr. 364, sowie überhaupt alle Gesetze und Vorschriften, welche Gegenstände dieser Rechtsanwaltsordnung betreffen, in soweit sie mit den gegenwärtigen Bestimmungen nicht im Einklange stehen, aufgehoben.
+
+## Art. 2 § 3
+<!-- {"label":"Art. 2 § 3","id":"NOR40012503","since":"1973-12-01"} -->
+
+**(Anm.: aus BGBl. Nr. 570/1973, zu § 37 Z 4, RGBl. Nr. 96/1868)**
+§ 3. Durch den § 37 Z 4 der Rechtsanwaltsordnung in der Fassung dieses Bundesgesetzes wird das Kartellgesetz, BGBl. Nr. 460/1972, nicht berührt.
+
+## Art. 2 § 4
+<!-- {"label":"Art. 2 § 4","id":"NOR40012504","since":"1973-12-01"} -->
+
+**(Anm.: aus BGBl. Nr. 570/1973, zu § 41, RGBl. Nr. 96/1868)**
+§ 4. Die erste Vertreterversammlung ist vom Präsidenten der Rechtsanwaltskammer für Wien, Niederösterreich und das Burgenland innerhalb von neun Monaten nach dem Inkrafttreten dieses Bundesgesetzes einzuberufen. Er führt bis zur Wahl des Präsidenten und der Präsidenten-Stellvertreter im Sinn des § 41 der Rechtsanwaltsordnung in der Fassung dieses Bundesgesetzes den Vorsitz in der Vertreterversammlung.
+
+## Art. 2 § 5
+<!-- {"label":"Art. 2 § 5","id":"NOR40012505","since":"1973-12-01"} -->
+
+**(Anm.: aus BGBl. Nr. 570/1973, zu § 45, RGBl. Nr. 96/1868)**
+§ 5. Rechtsanwälte, die vor dem Inkrafttreten dieses Bundesgesetzes zu Armenanwälten, Armenverteidigern oder Pflichtverteidigern bestellt worden sind, gelten als nach § 45 der Rechtsanwaltsordnung in der Fassung dieses Bundesgesetzes bestellt. Die Bestellung anderer Verteidiger bleibt unberührt.
+
+## Art. 2 § 6
+<!-- {"label":"Art. 2 § 6","id":"NOR40012506","since":"1973-12-01"} -->
+
+**(Anm.: aus BGBl. Nr. 570/1973, zu § 46, RGBl. Nr. 96/1868)**
+§ 6. Sofern die Geschäftsordnung der Ausschüsse der Rechtsanwaltskammern nicht bereits dem § 46 der Rechtsanwaltsordnung in der Fassung dieses Bundesgesetzes entsprechen, sind die erforderlichen Änderungen innerhalb von sechs Monaten nach dem Inkrafttreten dieses Bundesgesetzes zu beschließen.
+
+## Art. 2 § 7
+<!-- {"label":"Art. 2 § 7","id":"NOR40012507","since":"1973-12-01"} -->
+
+**(Anm.: aus BGBl. Nr. 570/1973, zu den §§ 47 Abs. 2, 52 Abs. 1 und 2, RGBl. Nr. 96/1868)**
+§ 7. (1) Das Bundesgesetz vom 22. Mai 1969, BGBl. Nr. 191, in der Fassung des Bundesgesetzes vom 15. Feber 1972, BGBl. Nr. 69, über die Zahlung einer Pauschalvergütung für die Tätigkeit von Rechtsanwälten als Armenvertretern in gerichtlichen Verfahren, wird aufgehoben.
+(2) Für die Leistungen der Rechtsanwälte als Armenvertreter in der Zeit vom 1. Jänner 1973 bis 30. November 1973 hat der Bund dem Österreichischen Rechtsanwaltskammertag in Ergänzung des im Abs. 1 genannten Bundesgesetzes einen einmaligen Betrag von 3,000.000 S spätestens zum 30. September 1974 zu zahlen.
+(3) Ein Zwölftel der auf Grund des im Abs. 1 genannten Bundesgesetzes vom Bund den Rechtsanwaltskammern für das Jahr 1973 geleisteten Pauschalvergütung in der Höhe von insgesamt 16,000.000 S ist auf die nach § 47 Abs. 2 der Rechtsanwaltsordnung in der Fassung dieses Bundesgesetzes für Dezember 1973 zu zahlende Pauschalvergütung anzurechnen.
+(4) Der ferner auf Grund des im Abs. 1 genannten Bundesgesetzes vom Bund der Rechtsanwaltskammer für Wien, Niederösterreich und das Burgenland für das Jahr 1973 zusätzlich zugewiesene Betrag von 500.000 S gilt auch für den Monat Dezember 1973 als zur Unterstützung von im Ausland lebenden ehemaligen österreichischen Rechtsanwälten und Rechtsanwaltsanwärtern, die bereits vor dem 1. Juli 1927 in den Listen einer österreichischen Rechtsanwaltskammer eingetragen gewesen sind, in der Folge keinen Anspruch auf Sozialversicherung erworben haben und aus rassischen oder politischen Gründen ausgewandert und jetzt bedürftig sind, oder ihren bedürftigen Hinterbliebenen zugewiesen.
+(5) Der Bund hat dem Österreichischen Rechtsanwaltskammertag für das Jahr 1974 und die folgenden Jahre, solang ein Bedarf besteht, jährlich spätestens zum 30. September für das laufende Kalenderjahr einen Betrag von 500.000 S jährlich zu dem im Abs. 4 genannten Zweck zu zahlen.
+(6) Der Österreichische Rechtsanwaltskammertag hat diesen Betrag im Sinn des Abs. 5 zu verwenden.
+(7) Die hierdurch einem ehemaligen österreichischen Rechtsanwalt, Rechtsanwaltsanwärter oder deren Hinterbliebenen zukommende Unterstützung darf, auf den Monat bezogen, nicht höher sein als die im § 52 Abs. 1 und 2 der Rechtsanwaltsordnung in der Fassung dieses Bundesgesetzes vorgesehenen Mindestbeträge.
+(8) Der Österreichische Rechtsanwaltskammertag hat jährlich spätestens zum 31. März des folgenden Kalenderjahrs dem Bundesminister für Justiz über die Verwendung des ihm nach Abs. 5 zugewiesenen Betrages unter Angabe der Namen und Anschriften der unterstützten Personen sowie der Höhe der jeweils zugewiesenen Beträge zu berichten.
+(9) Der Bundesminister für Justiz hat im Einvernehmen mit dem Hauptausschuß des Nationalrats durch Verordnung die Höhe des im Abs. 5 genannten Betrages niedriger festzusetzen oder ihn ganz aufzuheben, sobald sich der Bedarf im Sinn des Abs. 5 vermindert oder er nicht mehr besteht.
+
+## Art. 2 § 8
+<!-- {"label":"Art. 2 § 8","id":"NOR40012508","since":"1973-12-01"} -->
+
+**(Anm.: aus BGBl. Nr. 570/1973, zu § 49 Abs. 1, RGBl. Nr. 96/1868)**
+§ 8. Die Rechtsanwaltskammern haben die im § 49 Abs. 1 der Rechtsanwaltsordnung in der Fassung dieses Bundesgesetzes vorgeschriebenen Satzungen ihrer Versorgungseinrichtungen erstmals innerhalb von neun Monaten nach dem Inkrafttreten dieses Bundesgesetzes mit Wirksamkeit vom 1. Dezember 1973 zu beschließen.
+
+## Art. 2 § 9
+<!-- {"label":"Art. 2 § 9","id":"NOR40012509","since":"1973-12-01"} -->
+
+**(Anm.: aus BGBl. Nr. 570/1973, zu § 55, RGBl. Nr. 96/1868)**
+§ 9. Der im § 55 vorgeschriebene Bericht ist erstmals zum 31. März 1975 zu erstatten.
 
 ## Art. 3
 <!-- {"label":"Art. 3","id":"NOR40012424","since":"1919-02-13","amended_by":"StGBl. Nr. 95/1919"} -->
