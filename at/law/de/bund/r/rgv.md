@@ -1022,7 +1022,7 @@ in beiden Fällen abzüglich des jeweils geltenden Verpflegssatzes.
 § 76. Soweit in diesem Bundesgesetz auf andere Bundesgesetze verwiesen wird, sind diese in der jeweils geltenden Fassung anzuwenden.
 
 ## § 77
-<!-- {"label":"§ 77","id":"NOR12108019","since":"1994-08-24","amended_by":"BGBl. Nr. 665/1994"} -->
+<!-- {"label":"§ 77","id":"NOR12110235","since":"1995-01-06","amended_by":"BGBl. Nr. 20/1995"} -->
 
 **Inkrafttreten von Änderungen dieses**
 **Bundesgesetzes**
@@ -1034,6 +1034,7 @@ in beiden Fällen abzüglich des jeweils geltenden Verpflegssatzes.
 - 1. §1 Abs.4, §4 Z2 und 3, §7 Abs.1 und 5, §11 Abs.1 und 6, §13 Abs.1 und 7, §17 Abs.3, §18 Abs.3, §19, §23 Abs.1 und 3, §25d Abs.2 und 3, §30 Abs.1, §34 Abs.6 und 7, §36, §36a, §39 Abs.1 (Anm.: richtig: §39 Abs.2), §48a samt Überschrift, §49a Abs.2, §64 Abs.1, §73 samt Überschrift, §74 Z1 und 2 und §75a in der Fassung des Bundesgesetzes BGBl. Nr.665/1994 mit 1.April 1994,
 - 2. §3 Abs.1 in der Fassung der Z2 bis 4 des Bundesgesetzes BGBl. Nr.665/1994 mit 1.April 1994,
 - 3. §3 Abs.1 und 2 in der Fassung der Z5 des Bundesgesetzes BGBl. Nr.665/1994 mit 1.Jänner 1995.
+(6) §10 Abs.3 und 4 in der Fassung des Bundesgesetzes BGBl. Nr.20/1995 tritt mit 1.August 1994 in Kraft.
 
 ## § 78
 <!-- {"label":"§ 78","id":"NOR12107159","since":"1993-04-21","amended_by":"BGBl. Nr. 256/1993"} -->
