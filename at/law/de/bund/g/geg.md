@@ -34,6 +34,13 @@ gerichtlichen Verfahrens für dritte Personen oder Stellen einzubringenden Betr�
 - 7. in bürgerlichen Rechtssachen die Kosten, die von einer
 ausländischen Behörde aus Anlaß der Erledigung eines Zustellungs- oder Rechtshilfeersuchens getragen wurden, auch wenn sie der ersuchten Behörde nicht zu ersetzen sind, sofern sich diese Kosten aus den in Erledigung des Ersuchens übersendeten Akten ergeben.
 
+## § 2
+<!-- {"label":"§ 2","id":"NOR12026980","since":"1989-08-01","amended_by":"BGBl. Nr. 343/1989"} -->
+
+§ 2. (1) Die im § 1 Z 5 genannten Kosten sind, sofern hiefür kein Kostenvorschuß (§ 3) erlegt wurde oder keine andere Regelung getroffen ist, aus Amtsgeldern zu berichtigen; diese und die im § 1 Z 7 genannten Kosten sind dem Bund von der Partei zu ersetzen, die nach den bestehenden Vorschriften hiezu verpflichtet ist. Hiebei ist, wenn über die Kostenersatzpflicht der Parteien schon rechtskräftig entschieden worden ist, von dieser Entscheidung auszugehen. Mangels einer Vorschrift oder Entscheidung sind diese Beträge von denjenigen Beteiligten zu ersetzen, die sie veranlaßt haben oder in deren Interesse die Amtshandlung vorgenommen wurde. Mehrere Personen, die zum Ersatz desselben Betrages verpflichtet sind, haften zur ungeteilten Hand.
+(2) Sind in bürgerlichen Rechtssachen die Kosten einer Amtshandlung, die den Betrag von 3 000 S übersteigen, aus Amtsgeldern zu berichtigen oder berichtigt worden, so hat das erkennende Gericht (der Vorsitzende) mit der Auszahlungsanweisung oder, wenn die Auszahlung nicht vom Richter angeordnet wird, unverzüglich nach dieser Anweisung mit gesondertem Beschluß dem Grunde nach zu bestimmen, welche Partei in welchem Umfang diese Kosten nach Abs. 1 zu ersetzen hat. Gegen diesen Beschluß ist der Rekurs zulässig.
+(3) In den Fällen des § 70 ZPO ist der Gegner der zur Verfahrenshilfe zugelassenen Partei zum Ersatz der im § 1 Z 5 genannten Kosten, die die Verfahrenshilfe genießende Partei zu entrichten gehabt hätte, nur verpflichtet, soweit ihm die Kosten des Rechtsstreites auferlegt sind oder soweit er die Kosten durch Vergleich übernommen hat. Im Zweifel ist die Hälfte der Kosten einzuheben.
+
 ## § 3
 <!-- {"label":"§ 3","id":"NOR12026981","since":"1985-01-01","amended_by":"BGBl. Nr. 501/1984"} -->
 
@@ -49,6 +56,12 @@ ausländischen Behörde aus Anlaß der Erledigung eines Zustellungs- oder Rechts
 
 §5. (1) Zur Sicherung des Anspruches auf die im §1 angeführten Beträge steht dem Bunde schon vor der Entscheidung über den Anspruch das Zurückbehaltungsrecht an den in gerichtliche Verwahrung genommenen Geldbeträgen und beweglichen körperlichen Sachen des Zahlungspflichtigen einschließlich der erlegten Kostenvorschüsse zu. Das Zurückbehaltungsrecht unterliegt den gleichen Beschränkungen, die bei der Eintreibung der zu sichernden Beträge zu beachten sind.
 (2) Der Abs.1 gilt sinngemäß auch für Geldbeträge und bewegliche körperliche Sachen, die in die Verwahrung der gerichtlichen Gefangenenhäuser, Strafvollzugsanstalten oder Anstalten nach §21 Abs.1 oder 2, §22 oder §23 StGB genommen werden. Der Bundesminister für Justiz wird ermächtigt, durch Verordnung Eigengeldbeträge und bewegliche körperliche Sachen vom Zurückbehaltungsrecht zur Gänze oder zum Teil auszunehmen, wenn und insoweit dies im Interesse des Strafvollzuges gelegen oder erforderlich ist, um den Verwahrungs- und Untersuchungshäftlingen, den Strafgefangenen oder den Untergebrachten die Möglichkeit zu sichern, von den ihnen in den einschlägigen Vorschriften zugestandenen Begünstigungen Gebrauch zu machen.
+
+## § 6
+<!-- {"label":"§ 6","id":"NOR12026984","since":"1989-08-01","amended_by":"BGBl. Nr. 343/1989"} -->
+
+§ 6. (1) Wenn der Zahlungspflichtige die geschuldeten Beträge nicht sogleich erlegt oder diese nicht aus einem Kostenvorschuß berichtigt werden können, wird die Einbringung dieser Beträge von dem hiezu bestimmten Beamten des Gerichtes erster Instanz (Kostenbeamter) veranlaßt (Zahlungsauftrag). Der Zahlungsauftrag hat eine Aufstellung der geschuldeten Beträge und die Aufforderung zu enthalten, den Betrag binnen 14 Tagen bei Zwangsfolge einzuzahlen (Einhebung). Für die Einhebung ist vom Zahlungspflichtigen eine Einhebungsgebühr von 50 S zu entrichten. Der Zahlungsauftrag ist ein Exekutionstitel im Sinne der Exekutionsordnung.
+(2) Die im Gerichtsverfahren erteilte Vollmacht gilt - ausgenommen für die Eintreibung (§ 11) - auch für das Einbringungsverfahren.
 
 ## § 6a
 <!-- {"label":"§ 6a","id":"NOR12026985","since":"1985-01-01","amended_by":"BGBl. Nr. 501/1984"} -->
@@ -120,6 +133,12 @@ ausländischen Behörde aus Anlaß der Erledigung eines Zustellungs- oder Rechts
 
 § 13. (1) Von der Einbringung der im § 1 angeführten Gebühren und Kosten ist abzusehen, wenn mit Grund angenommen werden darf, daß sie mangels eines Vermögens erfolglos bleiben wird.
 (2) Die Bestimmung des Abs. 1 findet auf die im § 1 Z. 3 genannten Kosten keine Anwendung. Wann von deren Einbringung abzusehen ist, bestimmt die Strafprozeßordnung.
+
+## § 14
+<!-- {"label":"§ 14","id":"NOR12027051","since":"1989-08-01","amended_by":"BGBl. Nr. 343/1989"} -->
+
+§ 14. (1) Der Kostenbeamte hat vor Erlassung des Zahlungsauftrages (§ 6 Abs. 1) den Zahlungspflichtigen aufzufordern, fällig gewordene Gerichtsgebühren oder Kosten binnen vierzehn Tagen zu entrichten (Zahlungsaufforderung). Von einer Zahlungsaufforderung kann insbesondere dann abgesehen werden, wenn mit der Entrichtung des Betrages nicht gerechnet werden kann.
+(2) Machen Personen, die zur berufsmäßigen Parteienvertretung vor Gericht befugt sind und einer disziplinären Verantwortung unterliegen, oder öffentlich-rechtliche Körperschaften von der Gebührenentrichtung durch Abbuchung und Einziehung nach § 4 Abs. 2 GGG Gebrauch und ist die Einziehung erfolglos geblieben, so ist von der vorherigen Erlassung einer Zahlungsaufforderung abzusehen.
 
 ## § 14a
 <!-- {"label":"§ 14a","id":"NOR12026995","since":"1985-01-01","amended_by":"BGBl. Nr. 501/1984"} -->
