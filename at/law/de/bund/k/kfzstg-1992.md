@@ -29,7 +29,7 @@ Gegenstand der Steuer
   - b) die Steuer gemäß § 6 Abs. 3 Versicherungssteuergesetz 1953 von einem steuerbefreiten Kraftfahrzeug (§ 4 Abs. 3 Versicherungssteuergesetz 1953) zu erheben wäre.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR12051641","since":"1992-07-31"} -->
+<!-- {"label":"§ 2","id":"NOR12052320","since":"1993-04-21","amended_by":"BGBl. Nr. 254/1993"} -->
 
 Steuerbefreiungen
 § 2. (1) Von der Steuer sind befreit:
@@ -43,7 +43,15 @@ Steuerbefreiungen
 - 8. selbstfahrende Arbeitsmaschinen;
 - 9. Kraftfahrzeuge, die ausschließlich elektrisch angetrieben werden;
 - 10. Kraftfahrzeuge, für die der Zulassungsschein und die Kennzeichentafeln bei der Behörde, die den Zulassungsschein ausgestellt hat, für einen Zeitraum von mindestens sechs Monaten hinterlegt werden;
-- 11. Kraftfahrzeuge von Personen, denen eine Steuerbefreiung auf Grund von Staatsverträgen, Gegenseitigkeitserklärungen oder sonst nach den Grundsätzen des zwischenstaatlichen Steuerrechtes zukommt oder auf Grund tatsächlich gewährter Gegenseitigkeit zuerkannt wird.
+- 11. Kraftfahrzeuge von Personen, denen eine Steuerbefreiung auf Grund von Staatsverträgen, Gegenseitigkeitserklärungen oder sonst nach den Grundsätzen des zwischenstaatlichen Steuerrechtes zukommt oder auf Grund tatsächlich gewährter Gegenseitigkeit zuerkannt wird;
+- 12. Kraftfahrzeuge, die für Körperbehinderte zugelassen sind und von diesen infolge körperlicher Schädigung zur persönlichen Fortbewegung verwendet werden müssen, unter folgenden Voraussetzungen:
+  - a) Überreichung einer Abgabenerklärung an das Finanzamt. Bei Erfüllung aller Voraussetzungen entsteht der Anspruch auf Steuerfreiheit mit der Überreichung der Abgabenerklärung; dies gilt auch, wenn der Nachweis über die Körperbehinderung erst nachträglich beigebracht wird;
+  - b) Nachweis der Körperbehinderung durch
+    - - einen Ausweis gemäß § 29b der Straßenverkehrsordnung 1960 oder
+    - - eine Feststellung im Sinne des § 36 Abs. 2 Z 3 des Bundesbehindertengesetzes 1990 oder
+    - - die Eintragung einer dauernden starken Gehbehinderung, der Unzumutbarkeit der Benützung öffentlicher Verkehrsmittel wegen dauernder Gesundheitsschädigung oder der Blindheit im Behindertenpaß (§ 42 Abs. 1 des Bundesbehindertengesetzes 1990);
+  - c) vorwiegende Verwendung des Kraftfahrzeuges zur persönlichen Fortbewegung des Körperbehinderten und für Fahrten, die Zwecken des Körperbehinderten und seiner Haushaltsführung dienen;
+  - d) die Steuerbefreiung steht - von zeitlichen Überschneidungen bis zu einer Dauer von einem Monat abgesehen - nur für ein Kraftfahrzeug zu. Unter einem Wechselkennzeichen zum Verkehr zugelassene Kraftfahrzeuge werden von der Steuerbefreiung miterfaßt.
 (2) Wird für zwei oder drei Kraftfahrzeuge nur ein Zulassungsschein ausgefertigt, so ist die Steuer nur für das Kraftfahrzeug zu entrichten, das der höchsten Steuer unterliegt; Kraftfahrzeuge, die gemäß Abs. 1 von der Steuer befreit sind, sind nicht zu berücksichtigen.
 
 ## § 3
@@ -66,7 +74,7 @@ Steuerbefreiungen
 (3) Kommt es zu einer Änderung der für die Steuerbemessung maßgeblichen Verhältnisse, so ist dies ab dem Tag der Änderung zu berücksichtigen.
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR12051644","since":"1992-07-31"} -->
+<!-- {"label":"§ 5","id":"NOR12052321","since":"1993-04-21","amended_by":"BGBl. Nr. 254/1993"} -->
 
 Steuersatz
 § 5. (1) Die Steuer beträgt je Monat bei
@@ -74,16 +82,19 @@ Steuersatz
 Hubraum ..................................... 0,22 S;
 2. Personenkraftwagen und Kombinationskraftwagen
 je Kilowatt der um 24 Kilowatt verringerten
-Motorleistung................................ 5,50 S,
-mindestens aber 55 S. Für die mit einem
-Fremdzündungsmotor ausgestatteten Kraftwagen,
-die - unabhängig von ihrer Bauweise - den im
-§ 1d Abs. 1 Z 3.1.1. der Kraftfahrgesetz-
-Durchführungsverordnung 1967, BGBl. Nr. 399,
-in der Fassung der 18. Novelle, BGBl. Nr.
-395/1985, angeführten Abgaswerten nicht
-entsprechen, erhöht sich die Steuer ab dem
-1. Jänner 1995 um 20 vH;
+Motorleistung .................................. 5,50 S,
+mindestens aber 55 S. Für mit einem
+Fremdzündungsmotor ausgestattete Kraftwagen,
+die vor dem 1. Jänner 1987 erstmals im
+Inland zum Verkehr zugelassen wurden,
+erhöht sich die Steuer ab dem 1. Jänner 1995
+um 20 vH, sofern nicht nachgewiesen wird, daß
+das Kraftfahrzeug die gemäß § 1d Abs. 1
+Z 3 Kategorie A oder B der KDV 1967,
+BGBl. Nr. 399/1967, in der Fassung der
+34. Novelle, BGBl. Nr. 579/1991,
+vorgeschriebenen Schadstoffgrenzwerte
+einhält;
 3. allen anderen Kraftfahrzeugen
 a) mit einem höchsten zulässigen Gesamtgewicht
 bis 3 500 Kilogramm je Kilowatt der um
@@ -133,17 +144,17 @@ Zuständigkeit zur Erhebung
 (3) Wird in anderen Bundesgesetzen auf Bestimmungen des Kraftfahrzeugsteuergesetzes 1952, BGBl. Nr. 110, verwiesen, bezieht sich diese Verweisung auf die entsprechenden Bestimmungen dieses Bundesgesetzes.
 
 ## § 10
-<!-- {"label":"§ 10","id":"NOR12051649","since":"1992-07-31"} -->
+<!-- {"label":"§ 10","id":"NOR12052322","since":"1993-04-21"} -->
 
-Übergangsbestimmung und Aufhebung bisheriger
-Rechtsvorschriften
+**Übergangsbestimmung und Aufhebung bisheriger Rechtsvorschriften**
 § 10. (1) Der gemäß § 6 Abs. 1 Kraftfahrzeugsteuergesetz 1952 mit 1. Oktober 1992 beginnende Steuerzeitraum 1992/1993 endet am 30. April 1993. Die Steuerkarte für den Steuerzeitraum 1992/1993 ist vom Steuerschuldner unaufgefordert bis spätestens 31. Mai 1993 dem Finanzamt zu übergeben.
 (2) Für Pauschalierungen gemäß § 7 Kraftfahrzeugsteuergesetz 1952 gilt Abs. 1 sinngemäß. Die Kraftfahrzeugsteuernachweisung für den verkürzten Steuerzeitraum ist bis 31. Mai 1993 dem Finanzamt zu übergeben.
 (3) Das Kraftfahrzeugsteuergesetz 1952 ist auf Steuerzeiträume nach dem 30. April 1993 nicht mehr anzuwenden.
+(4) Eine gemäß § 2 Abs. 2 Kraftfahrzeugsteuergesetz 1952 zuerkannte Steuerbefreiung gilt hinsichtlich des in der darüber ausgestellten Bescheinigung angeführten Kraftfahrzeuges mit Wirksamkeit ab 1. Mai 1993 auch als Befreiung gemäß § 2 Abs. 1 Z 12, wenn die Bescheinigung dem Finanzamt überreicht wird.
 
 ## § 11
-<!-- {"label":"§ 11","id":"NOR12051650","since":"1992-07-31"} -->
+<!-- {"label":"§ 11","id":"NOR12052323","since":"1993-04-21","amended_by":"BGBl. Nr. 254/1993"} -->
 
 Inkrafttreten und Vollziehung
-§ 11. (1) Die §§ 1 bis 9 sind für die Besteuerung von Kraftfahrzeugen für Zeiträume nach dem 30. April 1993 anzuwenden.
+§ 11. (1) Die §§ 1 bis 9 sind unter Berücksichtigung der durch das Bundesgesetz BGBl. Nr. 254/1993 getroffenen Änderungen (§ 2 Abs. 1 Z 12 und § 5 Abs. 1 Z 2) für die Besteuerung von Kraftfahrzeugen für Zeiträume nach dem 30. April 1993 anzuwenden.
 (2) Mit der Vollziehung dieses Bundesgesetzes ist der Bundesminister für Finanzen, hinsichtlich des § 8 der Bundesminister für öffentliche Wirtschaft und Verkehr im Einvernehmen mit dem Bundesminister für Finanzen, betraut.
