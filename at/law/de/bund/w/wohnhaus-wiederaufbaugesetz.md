@@ -18,6 +18,34 @@ language_status: "official"
 **II. Wohnhaus-Wiederaufbaufonds.**
 § 3. Zur Finanzierung der Wiederherstellung der unter die Bestimmungen dieses Bundesgesetzes fallenden Wohnhäuser sowie zur Finanzierung eines Ersatzes des zerstörten Hausrates wird ein Wohnhaus-Wiederaufbaufonds (von nun ab Fonds genannt) geschaffen.
 
+## § 4
+<!-- {"label":"§ 4","id":"NOR12145121","since":"1952-07-02","amended_by":"BGBl. Nr. 106/1952"} -->
+
+§ 4. (1) Der Fonds besitzt Rechtspersönlichkeit und hat seinen Sitz in Wien. Er wird vom Bundesministerium für Handel und Wiederaufbau verwaltet.
+(2) Der Fonds wird nach außen durch den Bundesminister für Handel und Wiederaufbau vertreten.
+(3) Für den aus der Besorgung der nicht in den Rahmen der Hoheitsverwaltung fallenden Fondsgeschäfte sich ergebenden Aufwand hat der Fonds aufzukommen.
+
+## § 6
+<!-- {"label":"§ 6","id":"NOR12145123","since":"1952-07-02"} -->
+
+§ 6. Das Bundesministerium für Handel und Wiederaufbau hat nach Anhörung des Bundesministeriums für Finanzen für den Fonds bis spätestens 1. Dezember jedes Jahres einen Wirtschaftsplan für das folgende Jahr aufzustellen und zum 31. Dezember jedes Jahres einen Rechnungsabschluß nach kaufmännischen Grundsätzen zu erstellen. Erstmalig ist der Wirtschaftsplan spätestens zwei Monate nach Inkrafttreten dieses Bundesgesetzes aufzustellen.
+
+## § 9
+<!-- {"label":"§ 9","id":"NOR12145129","since":"1952-07-02"} -->
+
+§ 9. (1) Ab 1. Juli 1950 gilt ein Zuschlag von 13 Groschen für jede Krone des Jahresmietzinses für 1914 zum Hauptmietzins (§§ 2, 7, 12 des Mietengesetzes) vereinbart,
+- a) wenn die Mieträume hinsichtlich der Mietzinsbildung dem Mietengesetz unterliegen,
+- b) wenn der Eigentümer in Ansehung dieser Mieträume nach § 7 Abs. 1 Z. 2 lit. a beitragspflichtig ist und
+- c) wenn und soweit nicht bereits eine rechtswirksame Vereinbarung nach § 16 Abs. 1 des Mietengesetzes vorliegt.
+(2) Für die mit der Einhebung und Entrichtung des Wohnhauswiederaufbaubeitrages verbundene Tätigkeit gebühren dem Hauseigentümer ab 1. Jänner 1952 von dem im Absatz 1 genannten Zuschlag 3 Groschen für jede Krone des Jahresmietzinses für 1914.
+(3) Auf den Zuschlag nach Abs. 1 finden die Vorschriften des § 7 Abs. 2 erster und sechster Satz des Mietengesetzes keine Anwendung; das gleiche gilt für den Neuvermietungszuschlag (§ 16 Abs. 1 zweiter Halbsatz des Mietengesetzes), wenn und soweit der Eigentümer in Ansehung des Bestandobjektes nach § 7 Abs. 1 Z 2 lit. a beitragspflichtig ist. Der Zuschlag nach Abs. 1 schließt die Vereinbarung eines Neuvermietungszuschlages aus.
+(4) Sofern die Beitragspflicht gemäß § 7 Abs. 1 Z 2 lit. a, cc, gemindert ist, verringert sich der Zuschlag nach Abs. 1 um denselben Betrag.
+
+## § 10
+<!-- {"label":"§ 10","id":"NOR12145130","since":"1952-07-02","amended_by":"BGBl. Nr. 106/1952"} -->
+
+§ 10. Als durch Kriegseinwirkung beschädigt oder zerstört (kriegsbeschädigt) im Sinne der §§ 7 und 8 sind Wohnhäuser und andere bebaute Grundstücke anzusehen, wenn die Kosten der Behebung des Schadens den Hauptmietzins für drei Jahre oder den zweifachen Jahresbruttomietzins übersteigen. Hiebei sind die tatsächlichen oder voraussichtlichen Kosten der Kriegsschadensbehebung im Zeitpunkt der Wiederherstellung dem Mietzins im Zeitpunkt der Kriegseinwirkung gegenüberzustellen. Als kriegsbeschädigte bebaute Grundstücke sind auch solche anzusehen, die durch eine Artfortschreibung infolge eines totalen Kriegsschadens als unbebaute Grundstücke erklärt wurden.
+
 ## § 13
 <!-- {"label":"§ 13","id":"NOR12145133","since":"1948-08-06"} -->
 
@@ -88,6 +116,12 @@ language_status: "official"
 
 § 29. Der Altmieter, der nach Inkrafttreten dieses Bundesgesetzes ohne Inanspruchnahme öffentlicher Mittel die bis zur Kriegseinwirkung von ihm benützten Räume wiederherstellt, hat Anspruch auf die wiederhergestellten Mieträume. Die Bestimmungen des § 20 sind sinngemäß anzuwenden.
 
+## § 30
+<!-- {"label":"§ 30","id":"NOR12145150","since":"1952-07-02"} -->
+
+**Viertes Hauptstück.**
+§ 30. Auf die Behebung von Kriegsschäden, für die Fondshilfe nach § 17 lit. d nicht gewährt werden darf, an Bestandobjekten, die hinsichtlich der Mietzinsbildung dem Mietengesetz unterliegen, finden die Bestimmungen der §§ 7 und 8 des Mietengesetzes Anwednung.
+
 ## § 32
 <!-- {"label":"§ 32","id":"NOR12145153","since":"1951-01-01"} -->
 
@@ -120,3 +154,11 @@ die siebente Durchführungs- und Ergänzungsverordnung zur Kriegssachschädenver
 die Verordnung über die Gebühren der Rechtsanwälte im Verfahren nach der Kriegssachschädenverordnung vom 15. Jänner 1944, Deutsches R. G. Bl. I S. 37;
 die Verordnung zur Änderung der sechsten Durchführungs- und Ergänzungsverordnung zur Kriegssachschädenverordnung (Vereinfachung des Verfahrens) vom 2. Oktober 1944, Deutsches R. G. Bl. I S. 242;
 die Verordnung über die Vergütung für die Bearbeitung von Kriegssachschäden vom 18. Dezember 1944, Deutsches R. G. Bl.I S. 350.
+
+## § 34
+<!-- {"label":"§ 34","id":"NOR12145155","since":"1952-07-02","amended_by":"BGBl. Nr. 106/1952"} -->
+
+**II. Vollziehung**
+§ 34. (1) Mit der Vollziehung dieses Bundesgesetzes sind betraut:
+Das Bundesministerium für Handel und Wiederaufbau hinsichtlich der §§ 1 bis 6, § 15 Abs. 1 bis 5 und 14, §§ 16 bis 19, 23, 24 und 33, hinsichtlich des § 5 Abs. 2 auch die Bundesministerien für Finanzen und für soziale Verwaltung; das Bundesministerium für Justiz hinsichtlich der Bestimmungen des § 22, soweit sie sich auf Gerichtgebühren beziehen, der §§ 9, 14 Abs. 4, § 15 Abs. 6 bis 13, des § 19 Abs. 5, der §§ 20, 25, 26, 29 bis 32, in Ansehung der §§ 9, 14 Abs. 4, § 15 Abs. 6 bis 13 und § 20 im Einvernehmen mit dem Bundesministerium für soziale Verwaltung; das Bundesministerium für soziale Verwaltung im Einvernehmen mit dem Bundesministerium für Justiz hinsichtlich der §§ 27 und 28; das Bundesministerium für Finanzen hinsichtlich der §§ 7, 8, 10, 13, 14 Abs. 1 bis 3 und § 22, soweit er sich nicht auf Gerichtsgebühren bezieht; die Bundesregierung hinsichtlich des § 14 Abs. 5.
+(2) Mit der Wahrnehmung der dem Bunde gemäß Art. 15 Abs. 6 des Bundes-Verfassungsgesetzes in der Fassung von 1929 zustehenden Rechte ist hinsichtlich des § 21 das Bundesministerium für Finanzen betraut.
