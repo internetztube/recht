@@ -107,11 +107,11 @@ language_status: "official"
 (3) Der Bundesminister für soziale Sicherheit und Generationen kann durch Verordnung nähere Bestimmungen über die zu erfassenden Daten, die zur Datenerfassung und -übermittlung Verpflichteten, die Form und die Termine für die Datenübermittlung erlassen sowie festlegen, an wen die Datenübermittlung zu erfolgen hat.
 
 ## § 10
-<!-- {"label":"§ 10","id":"NOR12140367","since":"1997-01-01"} -->
+<!-- {"label":"§ 10","id":"NOR40015136","since":"2002-01-01","amended_by":"BGBl. I Nr. 5/2001"} -->
 
 **Hauptstück E**
 **Strafbestimmung**
-§ 10. Die Träger der Krankenanstalten, die den gemäß § 8 auferlegten Verpflichtungen nicht nachkommen, begehen, sofern die Tat nicht den Tatbestand einer in die Zuständigkeit der Gerichte fallenden strafbaren Handlung bildet, eine Verwaltungsübertretung und sind mit einer Geldstrafe bis zu 30 000 S zu bestrafen.
+§ 10. Die Träger der Krankenanstalten, die den gemäß § 8 auferlegten Verpflichtungen nicht nachkommen, begehen, sofern die Tat nicht den Tatbestand einer in die Zuständigkeit der Gerichte fallenden strafbaren Handlung bildet, eine Verwaltungsübertretung und sind mit einer Geldstrafe bis zu 2 180 Euro zu bestrafen.
 
 ## § 11
 <!-- {"label":"§ 11","id":"NOR12140368","since":"1997-01-01"} -->
