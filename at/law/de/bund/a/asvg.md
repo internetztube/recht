@@ -149,12 +149,35 @@ language_status: "official"
 **Kostenerstattung bei Fehlen vertraglicher Regelungen mit den Ärzten (Dentisten).**
 § 131a. Stehen Vertragsärzte (Vertragsdentisten) infolge des Fehlens einer Regelung durch Verträge (§ 338) nicht zur Verfügung, so hat der Versicherungsträger dem Versicherten für die außerhalb einer eigenen Einrichtung in Anspruch genommene Behandlung (den Zahnersatz) die Kostenerstattung in der Höhe des Betrages zu leisten, der vor Eintritt des vertragslosen Zustandes bei Inanspruchnahme eines Wahlarztes (Wahldentisten) zu leisten gewesen wäre. Der Versicherungsträger kann diese Kostenerstattung durch die Satzung unter Bedachtnahme auf seine finanzielle Leistungsfähigkeit und das wirtschaftliche Bedürfnis der Versicherten erhöhen.
 
+## § 146
+<!-- {"label":"§ 146","id":"NOR12093630","since":"1962-01-01"} -->
+
+**Höchstdauer der Pflege in öffentlichen Krankenanstalten für Versicherte.**
+§ 146. (1) Die Pflege in einer öffentlichen Krankenanstalt ist an Versicherte für ein und denselben Versicherungsfall bis zur Dauer von 26 Wochen zu gewähren, auch wenn während dieser Zeit zu der Krankheit, für die Anstaltspflege zuerst gewährt wurde, eine neue Krankheit hinzugetreten ist. Für Versicherte, für die die Höchstdauer des Krankengeldanspruches nach § 139 Abs. 2 durch die Satzung auf 52 Wochen erhöht worden ist, beträgt die Höchstdauer der Anstaltspflege 52 Wochen.
+(2) § 139 Abs. 3 und 4 gilt entsprechend.
+(3) Zeiten, für die der Versicherte Anspruch auf Krankengeld hat oder für die ein solcher Anspruch ruht, sind auf die Höchstdauer gemäß Abs. 1 anzurechnen.
+
+## § 147
+<!-- {"label":"§ 147","id":"NOR12093631","since":"1962-01-01"} -->
+
+**Höchstdauer der Pflege in öffentlichen Krankenanstalten für Angehörige.**
+§ 147. (1) Durch die Satzung kann bestimmt werden, daß für Angehörige die Pflege in einer öffentlichen Krankenanstalt unter den gleichen Voraussetzungen wie für den Versicherten selbst längstens durch 26 Wochen für ein und denselben Versicherungsfall gewährt wird.
+(2) § 139 Abs. 3 gilt entsprechend. War mit der Beendigung der Anstaltspflege für den Angehörigen die Höchstdauer der Pflege abgelaufen, so entsteht ein neuer Anspruch auf Anstaltspflege für den Angehörigen, wenn der Versicherte nachher mindestens 52 Wochen in einer gesetzlichen Krankenversicherung versichert war.
+
 ## § 160
 <!-- {"label":"§ 160","id":"NOR12093647","since":"1956-01-01"} -->
 
 **Heilmittel und Heilbehelfe.**
 § 160. (1) Heilmittel und Heilbehelfe werden in entsprechender Anwendung der §§ 136 und 137 gewährt.
 (2) Als freiwillige Leistungen können vom Versicherungsträger auch Behelfe zur Mutter- und Säuglingspflege (Windeln, Einschlagetücher, wasserundurchlässige Einlagen, Hautpulver und dergleichen) beigestellt werden.
+
+## § 163
+<!-- {"label":"§ 163","id":"NOR12093650","since":"1962-01-01"} -->
+
+**Stillgeld.**
+§ 163. (1) Solange die Versicherte oder die Angehörige (§ 158 Abs. 1) ihr Kind selbst stillt, gebührt ein Stillgeld bis zur Dauer von zwölf Wochen nach der Entbindung. Die Satzung kann diese Frist bis auf 26 Wochen verlängern. § 162 Abs. 5 gilt entsprechend.
+(2) Das tägliche Stillgeld beträgt für jedes Kind 2 S. Es kann durch die Satzung des Versicherungsträgers bis auf 5 S erhöht werden.
+(3) In der Krankenversicherung der Bezieher einer Rente und in der Krankenversicherung der gemäß § 9 einbezogenen Personen wird Stillgeld nicht gewährt.
 
 ## § 180
 <!-- {"label":"§ 180","id":"NOR12093667","since":"1962-01-01","amended_by":"BGBl. Nr. 13/1962"} -->
@@ -232,6 +255,14 @@ language_status: "official"
 **Leistungszuständigkeit der Versicherungsträger.**
 § 246. Die Feststellung und Gewährung der Leistung obliegt dem Versicherungsträger des Zweiges der Pensionsversicherung, dem der Versicherte nach § 245 leistungszugehörig ist (leistungszuständiger Versicherungsträger). Bei Leistungszugehörigkeit zur Pensionsversicherung der Arbeiter ist, wenn in den letzten 15 Jahren vor dem Stichtag (§ 223 Abs. 2) Versicherungsmonate bei mehreren Trägern dieses Zweiges erworben worden sind, der leistungszuständige Versicherungsträger unter entsprechender Anwendung des § 245 zu bestimmen.
 
+## § 268
+<!-- {"label":"§ 268","id":"NOR12093785","since":"1962-01-01"} -->
+
+**Ausstattungsbeitrag.**
+§ 268. (1) Die Versicherte kann, wenn die allgemeinen Voraussetzungen für den Anspruch (§ 235) erfüllt sind, innerhalb von zwei Jahren nach der Eheschließung Anspruch auf einen Ausstattungsbeitrag erheben. Als Ausstattungsbeitrag werden für jeden anrechenbaren Beitragsmonat bis zum Tage der Antragstellung 4 v. H. der Bemessungsgrundlage (§ 238) geleistet. Beitragsmonate, welche bei der Feststellung des Bestandes eines Leistungsanspruches schon berücksichtigt wurden, bleiben hiebei außer Betracht.
+(2) Mit der Gewährung des Ausstattungsbeitrages verlieren die bis zum Tage der Antragstellung zurückgelegten Versicherungszeiten jegliche Wirksamkeit.
+(3) Die Anspruchswerberin ist im Antragsformblatt über die Rechtsfolgen der Gewährung des Ausstattungsbeitrages zu belehren.
+
 ## § 278
 <!-- {"label":"§ 278","id":"NOR12093800","since":"1962-01-01","amended_by":"BGBl. Nr. 13/1962"} -->
 
@@ -294,6 +325,13 @@ language_status: "official"
 **Geltendmachung des Ersatzanspruches.**
 § 319. (1) Ist die Einzelabrechnung der Ersatzansprüche zwischen Versicherungsträgern zugelassen, so sind diese Ersatzansprüche nach Maßgabe der Bestimmungen des Abs. 2 vom ersatzberechtigten Versicherungsträger geltend zu machen.
 (2) Der Ersatzanspruch ist ausgeschlossen, wenn er nicht spätestens sechs Monate nach Beendigung der Leistungen bei dem zum Ersatz Verpflichteten geltend gemacht wird. Hat der Ersatzberechtigte ohne sein Verschulden erst nach Ablauf dieser Zeit davon Kenntnis erhalten, daß die Voraussetzungen für einen Ersatzanspruch zutreffen, so kann er noch innerhalb von zwei Wochen nach dem Tage, an dem er diese Kenntnis erlangt hat, den Anspruch geltend machen.
+
+## § 319c
+<!-- {"label":"§ 319c","id":"NOR12093854","since":"1962-01-01"} -->
+
+**Weiterer Ersatzanspruch im Verhältnis zwischen den im § 319a Abs. 1 genannten Versicherungsträgern.**
+§ 319c. (1) Im Verhältnis zwischen den im § 319a Abs. 1 genannten Versicherungsträgern hat die Allgemeine Unfallversicherungsanstalt dem Krankenversicherungsträger über den Pauschbetrag nach § 319a Abs. 1 hinaus die wiederkehrenden Geldleistungen aus der Krankenversicherung sowie die Aufwendungen für Anstaltspflege bei der durch einen Arbeitsunfall verursachten Krankheit oder bei einer Berufskrankheit ab dem ersten Tage der 27. Woche nach dem Arbeitsunfall beziehungsweise nach dem Beginn der Berufskrankheit zu ersetzen.
+(2) Soweit das Krankengeld von der Allgemeinen Unfallversicherungsanstalt nach Abs. 1 ersetzt wird, entfällt die Ersatzpflicht des Pensionsversicherungsträgers gemäß § 320a.
 
 ## § 320b
 <!-- {"label":"§ 320b","id":"NOR12093857","since":"1962-01-01","amended_by":"BGBl. Nr. 13/1962"} -->
@@ -404,6 +442,14 @@ language_status: "official"
 (4) Als Beisitzer darf nur berufen werden, wer am Tage der Berufung das 24. Lebensjahr vollendet, seinen Wohn(Beschäftigungs)ort oder Betriebssitz im Sprengel des Schiedsgerichtes hat und im übrigen die persönlichen Voraussetzungen für die Bestellung zum Versicherungsvertreter (§ 420) erfüllt.
 (5) Die Beisitzer haben nach Ablauf der Amtsdauer ihr Amt so lange weiterzuführen, bis die neuen Beisitzer berufen sind.
 
+## § 377
+<!-- {"label":"§ 377","id":"NOR12093926","since":"1962-01-01"} -->
+
+**Ablehnung der Berufung zum Beisitzer, Amtsniederlegung und Amtsenthebung des Beisitzers.**
+§ 377. (1) Die Berufung zum Beisitzer kann abgelehnt oder dieses Amt niedergelegt werden, wenn der Berufene das 65. Lebensjahr überschritten hat, an einem die Amtsführung hindernden Gebrechen leidet oder wenn ein sonstiger die ordnungsgemäße Ausübung des Amtes hindernder Grund vorliegt. Über die Zulässigkeit der Ablehnung oder Niederlegung entscheidet der nach dem Sprengel des Schiedsgerichtes in Betracht kommende Landeshauptmann.
+(2) Gegen seinen Willen kann ein Beisitzer nur durch ein Erkenntnis des Oberlandesgerichtes Wien als Disziplinargericht des Amtes enthoben werden. Auf die Enthebung sind die Bestimmungen des § 21 Abs. 2 des Gerichtsorganisationsgesetzes vom 27. November 1896, RGBl. Nr. 217, sinngemäß anzuwenden. Gegen die Entscheidung des Disziplinargerichtes ist ein Rechtsmittel nicht zulässig.
+(3) Ist ein Beisitzer vor Ablauf der Amtsdauer ausgeschieden, so hat der Landeshauptmann, wenn erforderlich, für die restliche Amtsdauer des Ausgeschiedenen einen neuen Beisitzer zu berufen.
+
 ## § 379
 <!-- {"label":"§ 379","id":"NOR12093928","since":"1956-01-01"} -->
 
@@ -412,6 +458,13 @@ language_status: "official"
 (2) Der ständige Vorsitzende kann über Beisitzer, die der Sitzung ferngeblieben sind und ihr Fernbleiben nicht innerhalb einer Woche rechtfertigen, oder die ohne hinreichende Begründung wiederholt verspätet zu den Sitzungen eintreffen, oder die sich in anderer Weise ihren Pflichten entziehen, eine Ordnungsstrafe bis zu 1000 S für jeden Fall verhängen. Der Vorsitzende kann ihnen auch den Ersatz des dem Schiedsgerichte, den Parteien oder sonstigen Beteiligten durch das Fernbleiben oder verspätete Erscheinen erwachsenen Aufwandes ganz oder teilweise auferlegen.
 (3) Gegen Verfügungen nach Abs. 2 ist binnen zwei Wochen die Beschwerde an den Präsidenten des Oberlandesgerichtes Wien zulässig; dieser entscheidet endgültig.
 (4) Urlaube der Beisitzer bewilligt der ständige Vorsitzende.
+
+## § 380
+<!-- {"label":"§ 380","id":"NOR12093929","since":"1962-01-01"} -->
+
+**Ablehnung von Mitgliedern des Schiedsgerichtes.**
+§ 380. (1) Für die Ablehnung von Mitgliedern der Schiedsgerichte gelten sinngemäß die Bestimmungen der §§ 19 bis 22 der Jurisdiktionsnorm, RGBl. Nr. 111/1895, in der jeweils geltenden Fassung. Die Ablehnung ist beim Schiedsgericht zu erklären.
+(2) Über die Ablehnung eines Beisitzers entscheidet der Vorsitzende, über die des ständigen Vorsitzenden oder eines seiner Stellvertreter das Oberlandesgericht Wien. Gegen diese Entscheidung ist ein Rechtsmittel nicht zulässig.
 
 ## § 382
 <!-- {"label":"§ 382","id":"NOR12093931","since":"1956-01-01"} -->
@@ -443,6 +496,12 @@ language_status: "official"
 (2) Ist eine Partei trotz ausgewiesener Ladung zur Verhandlung nicht erschienen, so kann die Verhandlung auch in ihrer Abwesenheit durchgeführt werden.
 (3) Über die mündliche Verhandlung ist ein Protokoll aufzunehmen. Dieses hat die Namen der Mitglieder des Senates, der Parteien und ihrer Vertreter und die wesentlichen Vorkommnisse der Verhandlung zu beurkunden. Das Protokoll ist vom Vorsitzenden und vom Schriftführer, sofern ein solcher der Verhandlung zugezogen war, zu unterfertigen.
 
+## § 390
+<!-- {"label":"§ 390","id":"NOR12093940","since":"1962-01-01"} -->
+
+**Beschlußfassung des Senates.**
+§ 390. Der Vorsitzende kann außerhalb der mündlichen Verhandlung die zur Vorbereitung der Verhandlung notwendigen prozeßleitenden Verfügungen treffen; im übrigen hat der Senat über Verfügungen, Zwischenentscheidungen und das Urteil in nichtöffentlicher Sitzung zu beschließen. Zur Beschlußfassung ist die Anwesenheit aller Mitglieder erforderlich, die bei der Verhandlung anwesend waren. Auf die Beratung und Abstimmung des Senates finden die Bestimmungen der §§ 10 bis 13 der Jurisdiktionsnorm, RGBl. Nr. 111/1895, in der jeweils geltenden Fassung, sinngemäß Anwendung. Über die nichtöffentliche Sitzung ist ein abgesondertes Protokoll zu führen, in dem das Ergebnis der Beratung und Abstimmung ersichtlich zu machen ist; § 389 Abs. 3 letzter Satz gilt für dieses Protokoll entsprechend.
+
 ## § 392
 <!-- {"label":"§ 392","id":"NOR12093942","since":"1956-01-01"} -->
 
@@ -471,6 +530,13 @@ language_status: "official"
 § 395. (1) Zur Vollstreckung rechtskräftiger Urteile und Beschlüsse des Schiedsgerichtes und der vor dem Schiedsgericht abgeschlossenen Vergleiche sind die ordentlichen Gerichte berufen. Die Exekution ist bei dem hiefür nach den §§ 18 und 19 der Exekutionsordnung, RGBl. Nr. 79/1896, in der jeweils geltenden Fassung, zuständigen Gericht zu beantragen und nach deren Bestimmungen durchzuführen.
 (2) Auf Antrag einer Partei hat der Vorsitzende des Schiedsgerichtes die Vollstreckbarkeit des Exekutionstitels zu bestätigen.
 
+## § 397
+<!-- {"label":"§ 397","id":"NOR12093947","since":"1962-01-01"} -->
+
+**Kanzleigeschäfte der Schiedsgerichte.**
+§ 397. (1) Das für Zivilrechtssachen zuständige Landesgericht, in dessen Sprengel das Schiedsgericht seinen Sitz hat, hat dessen Kanzleigeschäfte zu besorgen. Die Kanzleigeschäfte des Schiedsgerichtes in Bregenz werden vom dortigen Bezirksgericht besorgt.
+(2) Dem Gericht, das die Kanzleigeschäfte besorgt, obliegt insbesondere die Übernahme der für das Schiedsgericht bestimmten Eingaben, die Ausfertigung und Zustellung der vom Schiedsgericht schriftlich hinausgegebenen Verfügungen, Beschlüsse und Urteile. Das Gericht hat ferner für die Verhandlungen des Schiedsgerichtes nach Tunlichkeit einen Schriftführer beizustellen.
+
 ## § 398
 <!-- {"label":"§ 398","id":"NOR12093948","since":"1956-01-01"} -->
 
@@ -483,6 +549,19 @@ language_status: "official"
 **Kosten der Schiedsgerichte.**
 § 399. (1) Alle den Schiedsgerichten aus ihrer Tätigkeit erwachsenden Kosten sind von den Trägern der Sozialversicherung zu tragen, soweit sie nicht nach § 407 einem anderen auferlegt werden. Hiezu gehört auch die von den Schiedsgerichten für die Besorgung der Kanzleigeschäfte (§ 397) zu leistende Vergütung. Diese ist vom Bundesministerium für Justiz nach Anhörung des Hauptverbandes festzusetzen; sie kann in einem Pauschbetrag bestimmt werden.
 (2) Zur vorläufigen Bestreitung der Kosten der Schiedsgerichte haben die Träger der Sozialversicherung den Schiedsgerichten einen entsprechenden Erlag zu erteilen. Die tatsächlich erwachsenen Kosten haben die ständigen Vorsitzenden der Schiedsgerichte auf die beteiligten Versicherungsträger nach dem Verhältnis der Zahl der Streitigkeiten, an denen diese beteiligt waren, vierteljährlich aufzuteilen. Die hienach zu leistenden Beträge sind von den Versicherungsträgern binnen vier Wochen nach Bekanntgabe zu leisten.
+
+## § 400
+<!-- {"label":"§ 400","id":"NOR12093950","since":"1962-01-01"} -->
+
+**4. UNTERABSCHNITT.**
+**Leistungsstreitverfahren zweiter Instanz.**
+**Berufung.**
+§ 400. (1) Gegen die Urteile der Schiedsgerichte findet die Berufung statt.
+(2) Die Berufung ist nur aus einem der folgenden Gründe zulässig:
+- 1. weil das Urteil wegen eines der im § 477 der Zivilprozeßordnung, RGBl. Nr. 113/1895, in der jeweils geltenden Fassung, bezeichneten Mängel nichtig ist. Der im § 477 Z. 6 der Zivilprozeßordnung bezeichnete Mangel liegt vor, wenn das Schiedsgericht über eine Sache entschieden hat, die im § 371 nicht aufgezählt ist;
+- 2. weil das Verfahren an einem Mangel leidet, der, ohne die Nichtigkeit zu bewirken, eine erschöpfende Erörterung und gründliche Beurteilung der Streitsache zu hindern geeignet war;
+- 3. weil dem Urteil in einem wesentlichen Punkt eine tatsächliche Voraussetzung zugrunde gelegt erscheint, die mit den Akten im Widerspruch steht;
+- 4. weil das Urteil auf einer unrichtigen rechtlichen Beurteilung der Sache beruht.
 
 ## § 402
 <!-- {"label":"§ 402","id":"NOR12093952","since":"1956-01-01"} -->
@@ -543,6 +622,22 @@ language_status: "official"
 **Nähere Vorschriften über die Führung der Versicherungsunterlagen.**
 § 459. Das Bundesministerium für soziale Verwaltung hat nach Anhörung des Hauptverbandes nähere Vorschriften über den Umfang, den Inhalt und die Form der von den Versicherungsträgern nach § 457 zu führenden Aufzeichnungen sowie über die Mitwirkung der Behörden der Arbeitslosenversicherung und der Kriegsopferversorgung nach § 458 zu erlassen.
 
+## § 462
+<!-- {"label":"§ 462","id":"NOR12094040","since":"1962-01-01"} -->
+
+**Begriff des unständig beschäftigten Arbeiters.**
+§ 462. (1) Als unständig beschäftigter Arbeiter gilt, wer als Arbeiter in wechselnder Folge in mehreren Beschäftigungsverhältnissen, sei es bei mehreren Dienstgebern oder bei ein und demselben Dienstgeber, gegen Entgelt kurzfristig beschäftigt ist.
+(2) Kurzfristig ist das einzelne Beschäftigungsverhältnis, wenn es höchstens zwei unmittelbar aufeinanderfolgende Arbeitstage dauert.
+(3) Arbeitstag im Sinne des Abs. 1 und 2 ist jeder Kalendertag, an dem der unständig beschäftigte Arbeiter in einem Beschäftigungsverhältnis mindestens vier Stunden tätig ist.
+(Anm.: Abs. 4 aufgehoben durch BGBl. Nr. 13/1962)
+
+## § 467
+<!-- {"label":"§ 467","id":"NOR12094045","since":"1962-01-01"} -->
+
+**Abweichende Regelung der Meldungen und Versicherungsbeiträge.**
+§ 467. (1) Auf Antrag des kurzfristig beschäftigten Arbeiters sind die Beiträge fortlaufend für den gesamten Kalendermonat zu berechnen. In solchen Fällen hat der kurzfristig beschäftigte Arbeiter die Beiträge selbst einzuzahlen; es unterbleibt auch die Eintragung in den Ausweis nach § 464 durch die Dienstgeber. Letztere sind jedoch verpflichtet, dem kurzfristig beschäftigten Arbeiter den auf den Dienstgeber entfallenden Beitragsanteil für jeden Arbeitstag auszuzahlen. Der kurzfristig beschäftigte Arbeiter gilt in einem solchen Fall in dem betreffenden Kalendermonat als fortlaufend versichert, wenn er die fällig werdenden Beiträge voll einzahlt.
+(2) Die Begünstigung nach Abs. 1 erlischt, wenn der kurzfristig beschäftigte Arbeiter nacheinander für zwei Beitragsperioden die Beiträge innerhalb der Zahlungsfrist nicht gezahlt hat.
+
 ## § 469
 <!-- {"label":"§ 469","id":"NOR12094047","since":"1956-01-01"} -->
 
@@ -564,6 +659,12 @@ language_status: "official"
 § 478. (1) Die Versicherungsanstalt der österreichischen Eisenbahnen ist berechtigt, für in der Pensionsversicherung pflichtversicherte Bedienstete der Österreichischen Bundesbahnen und der Versicherungsanstalt selbst eine zusätzliche Pensionsversicherung durchzuführen.
 (2) Die Durchführung der zusätzlichen Pensionsversicherung wird durch ein besonderes Bundesgesetz geregelt. Bis zum Inkrafttreten des besonderen Bundesgesetzes ist die zusätzliche Pensionsversicherung unter Bedachtnahme auf die finanzielle Leistungsfähigkeit des Versicherungsträgers und auf die wirtschaftlichen Bedürfnisse der Versicherten durch die Satzung des Versicherungsträgers zu regeln.
 
+## § 480a
+<!-- {"label":"§ 480a","id":"NOR12094074","since":"1962-01-01"} -->
+
+**Leistungen aus dem Versicherungsfall der Mutterschaft bei Wechsel der Versicherungszuständigkeit.**
+§ 480a. Tritt innerhalb der letzten sechs Wochen vor der voraussichtlichen Entbindung ein Wechsel in der Versicherungszuständigkeit zwischen der Krankenversicherungsanstalt der Bundesangestellten oder der Versicherungsanstalt der österreichischen Eisenbahnen, soweit diese Träger der Krankenversicherung im Sinne des § 473 ist, und einem anderen Träger der gesetzlichen Krankenversicherung ein, so ist zur Erbringung der Leistungen aus dem Versicherungsfall der Mutterschaft der Versicherungsträger zuständig, bei dem die Versicherung im Zeitpunkt der Entbindung besteht. Der Versicherungsträger, bei dem die Versicherung vor dem Wechsel der Versicherungszuständigkeit bestanden hat, hat, wenn nur aus dem Grunde des Wechsels der Versicherungszuständigkeit keine Leistung erbracht worden ist, dem leistungszuständigen Versicherungsträger die Hälfte dieser Leistungen zu ersetzen.
+
 ## § 482
 <!-- {"label":"§ 482","id":"NOR12094076","since":"1958-02-08"} -->
 
@@ -581,6 +682,22 @@ language_status: "official"
 
 **Empfänger außerordentlicher Ruhe(Versorgungs)genüsse.**
 § 484. Personen, die von einer öffentlich-rechtlichen Körperschaft, Anstalt, Stiftung oder einem öffentlichen Fonds, deren Bedienstete nach den Bestimmungen des Bundesangestellten-Krankenversicherungsgesetzes 1937, BGBl. Nr. 94, in der jeweils geltenden Fassung versichert sind, einen außerordentlichen, nicht auf Rechtsansprüchen beruhenden Ruhe(Versorgungs)genuß oder einen Unterhaltsbeitrag im Sinne des § 98 des Gesetzes vom 25. Jänner 1914, RGBl. Nr. 15 (Dienstpragmatik), oder anderer gleichartiger Vorschriften erhalten, sind nach den gleichen Bestimmungen versicherungspflichtig und für den Fall der Krankheit versichert.
+
+## § 485
+<!-- {"label":"§ 485","id":"NOR12094080","since":"1962-01-01"} -->
+
+**Anstaltsangehörige.**
+§ 485. (1) In der Krankenversicherung der Bundesangestellten sind die Bestimmungen des § 123 über die Anspruchsberechtigung für Angehörige entsprechend anzuwenden. Die Angehörigen, für die hienach Anspruch auf die Leistungen der Krankenversicherung besteht, gelten als Anstaltsangehörige im Sinne des Bundesangestellten-Krankenversicherungsgesetzes 1937, BGBl. Nr. 94.
+(2) Die schuldlos geschiedene Ehegattin eines nach den Vorschriften über die Krankenversicherung der Bundesangestellten Pflichtversicherten behält die Anstaltsangehörigkeit, solange sie ihren Wohnsitz im Inlande hat und nicht nach diesem oder einem anderen Bundesgesetz in der Krankenversicherung pflichtversichert ist oder die Mitgliedschaft zu einer Krankenfürsorgeeinrichtung eines öffentlich-rechtlichen Dienstgebers besitzt.
+(3) Diese Anstaltsangehörigkeit ist bei Zutreffen der in Abs. 2 angeführten Voraussetzungen auch dann gegeben, wenn die Ehe bereits im Zeitpunkt des Inkrafttretens dieses Bundesgesetzes rechtskräftig geschieden ist.
+(4) Die Bestimmungen des § 133 Abs. 4 sind entsprechend anzuwenden.
+
+## § 485a
+<!-- {"label":"§ 485a","id":"NOR12094081","since":"1962-01-01"} -->
+
+**Anstaltspflege.**
+§ 485a. (1) Als Anstaltspflege im Sinne des § 9 Bundesangestellten - Krankenversicherungsgesetz 1937 gilt nicht die Unterbringung in einem Heim für Genesende, die ärztlicher Behandlung und besonderer Wartung bedürfen (§ 2 Abs. 1 Z. 3 Krankenanstaltengesetz, BGBl. Nr. 1/1957), in einer Pflegeanstalt für Kranke, die an chronischen Krankheiten leiden und die ungeachtet ihrer Unheilbarkeit ärztlicher Behandlung und besonderer Pflege bedürfen (§ 2 Abs. 1 Z. 4 Krankenanstaltengesetz, BGBl. Nr. 1/1957). Die stationäre Behandlung von Erkrankungen an Tuberkulose gilt nur dann als Anstaltspflege, wenn eine solche Behandlung in allgemeinen Krankenanstalten (§ 2 Abs. 1 Z. 1 Krankenanstaltengesetz, BGBl. Nr. 1/1957) durchgeführt oder vertraglich (§ 148 Z. 7) als Anstaltspflege anerkannt wird.
+(2) Im Falle einer Krankheit, die in der Unfallversicherung im Sinne des § 177 als Berufskrankheit anzusehen ist, ist Anstaltspflege so lange und so oft zu gewähren, als durch sie eine Besserung der Folgen der Berufskrankheit oder eine Steigerung der Erwerbsfähigkeit zu erwarten ist oder in Krankenanstalten durchzuführende Heilmaßnahmen erforderlich sind, um eine Verschlimmerung zu verhüten, falls die Leistung nicht von einem Träger der Unfallversicherung zu gewähren ist.
 
 ## § 486
 <!-- {"label":"§ 486","id":"NOR12094082","since":"1956-01-01"} -->
@@ -601,6 +718,39 @@ language_status: "official"
 
 **Aufnahme in ein öffentlich-rechtliches Dienstverhältnis oder Ausscheiden aus einem solchen.**
 § 489. Die Bestimmungen des § 10 Abs. 1 zweiter Satz und des § 11 Abs. 5 über den Wirksamkeitsbeginn des Ausscheidens aus einem öffentlich-rechtlichen Dienstverhältnis beziehungsweise der Aufnahme in ein solches hinsichtlich der Pflichtversicherung sind in der Krankenversicherung der Bundesangestellten entsprechend anzuwenden.
+
+## § 491
+<!-- {"label":"§ 491","id":"NOR12094087","since":"1962-01-01"} -->
+
+**Anwendung sonstiger Bestimmungen des Ersten, Zweiten, Fünften und Achten Teiles in der Meisterkrankenversicherung.**
+§ 491. In der Meisterkrankenversicherung sind außer den gemäß §§ 480 und 481 letzter Satz anzuwendenden Bestimmungen des Ersten bis Achten Teiles noch folgende Bestimmungen des Ersten, Zweiten, Fünften und Achten Teiles entsprechend anzuwenden:
+- 1. von den Bestimmungen des Ersten Teiles die §§ 21, 22, 39, 40, 43, 58 Abs. 3, 59, 64 bis 66, 68, 69, 78 Abs. 1 erster Satz, Abs. 3 und 5, 79, 89, 111 bis 113; ferner die Bestimmungen des § 16 mit der Maßgabe, daß die Frist für die Geltendmachung des Rechtes auf Weiterversicherung mit dem Tag beginnt, an welchem dem Versicherten die Verständigung über das Erlöschen der Pflichtversicherung zugestellt wird, und die Bestimmung des § 98 mit der Maßgabe, daß die Übertragung, Pfändung und Verpfändung von Ansprüchen auf Geldleistungen in der Meisterkrankenversicherung auch wegen rückständiger Beiträge, die nicht seit länger als drei Monaten fällig sind, zulässig ist;
+- 2. von den Bestimmungen des Zweiten Teiles die §§ 120, 121 Abs. 4, 126 bis 129, 131 Abs. 3 und 4, 133 und 144 Abs. 4;
+- 3. von den Bestimmungen des Fünften Teiles die §§ 321 Abs. 1 und 2, 322 bis 325, 329, 330, 332, 336 und 337 Abs. 2;
+- 4. von den Bestimmungen des Achten Teiles die §§ 419 bis 429, 431, 432, 435 bis 438 und 442 mit der Maßgabe, daß die Verwaltungskörper der Meisterkrankenkassen aus Vertretern der Versicherten bestehen, die von den örtlich und sachlich zuständigen öffentlich-rechtlichen Interessenvertretungen der Versicherten in die Verwaltungskörper zu entsenden sind.
+
+## § 492
+<!-- {"label":"§ 492","id":"NOR12094088","since":"1962-01-01"} -->
+
+**Ruhen der Meisterkrankenversicherung.**
+§ 492. (1) Für Personen, die
+- a) nach diesem Bundesgesetz in der Krankenversicherung auf Grund einer Erwerbstätigkeit pflichtversichert sind oder
+- b) Anspruch auf Kranken- oder Wochengeld haben, auch wenn dieser Anspruch ruht, oder auf Rechnung des Versicherungsträgers in Anstaltspflege stehen,
+ruht eine bestehende beziehungsweise eintretende Pflichtversicherung in der Meisterkrankenversicherung, wenn diese Personen einen diesbezüglichen Antrag an den Träger der Meisterkrankenversicherung stellen. Eine Unterbrechung der in lit. a bezeichneten Pflichtversicherung oder der ihr in lit. b gleichgestellten Zeiten bis zu 14 Tagen berührt das Ruhen der Pflichtversicherung in der Meisterkrankenversicherung nicht. Tritt die Pflichtversicherung in der Meisterkrankenversicherung während des Bestehens der Pflichtversicherung nach diesem Bundesgesetz oder während der Zeit einer Anspruchsberechtigung nach lit. b ein, wirkt das Ruhen ab Beginn der Meisterkrankenversicherung, wenn der Antrag innerhalb von vier Wochen ab dem Tag der Verständigung durch die Meisterkrankenkasse über den Eintritt der Pflichtversicherung gestellt wird, sonst von dem Monatsersten an, der auf den Antrag folgt. Ruht die Pflichtversicherung in der Meisterkrankenversicherung, so ruht auch eine allenfalls bestehende Familien- oder Angehörigenversicherung oder eine sonstige Zusatzversicherung beim Träger der Meisterkrankenversicherung.
+(2) Abs. 1 gilt nicht für die gemäß § 5 Abs. 1 Z. 10 von der Vollversicherung ausgenommenen Zwischenmeister (Stückmeister).
+
+## § 493
+<!-- {"label":"§ 493","id":"NOR12094089","since":"1962-01-01"} -->
+
+**Verband der Meisterkrankenkassen.**
+§ 493. (1) Die Meisterkrankenkassen haben dem Verband der Meisterkrankenkassen anzugehören. Diesem obliegen die im § 5a des Bundesgesetzes BGBl. Nr. 547/1935 in der Fassung der Bundesgesetze BGBl. Nr. 466/1936 und 449/1937 bezeichneten Aufgaben, soweit nicht hiefür nach diesem Bundesgesetz der Hauptverband zuständig ist.
+(2) Auf den Verband der Meisterkrankenkassen sind, abgesehen von den in den §§ 480 und 481 letzter Satz bezeichneten Vorschriften, soweit sie für den Verband in Betracht kommen, auch die für die Meisterkrankenkassen geltenden Vorschriften, betreffend die Verwaltungskörper (§ 491 Z. 4), mit folgender Maßgabe entsprechend anzuwenden:
+- 1. Verwaltungskörper des Verbandes der Meisterkrankenkassen sind der Vorstand und der Überwachungsausschuß;
+- 2. die Zahl der Mitglieder des Vorstandes und des Überwachungsausschusses des Verbandes der Meisterkrankenkassen wird durch die Satzung festgesetzt;
+- 3. die Verwaltungskörper des Verbandes der Meisterkrankenkassen bestehen aus Vertretern der angeschlossenen Krankenkassen; die Vertreter im Vorstande werden von den Vorständen, die Vertreter im Überwachungsausschusse von den Überwachungsausschüssen der Krankenkassen aus ihrer Mitte gewählt;
+- 4. das Bundesministerium für soziale Verwaltung bestimmt die in den Verwaltungskörpern des Verbandes auf die einzelnen Meisterkrankenkassen entfallende Zahl von Vertretern;
+- 5. bezüglich der Angelobung des Obmannes des Verbandes der Meisterkrankenkassen sind die Bestimmungen des § 434 über die Angelobung des Präsidenten des Hauptverbandes anzuwenden.
+(3) Hinsichtlich der Aufbringung der Mittel für die Verbandszwecke gilt § 454 entsprechend.
 
 ## § 495
 <!-- {"label":"§ 495","id":"NOR12094091","since":"1956-01-01"} -->
