@@ -265,11 +265,6 @@ vorweist.
 **Sonderbestimmungen für Angehörige des Bundesheeres**
 § 30. Die Durchführung der nach den Bestimmungen der §§ 26 bis 28 hinsichtlich der Angehörigen des Bundesheeres (§ 1 des Wehrgesetzes) zu treffenden Maßnahmen obliegt den militärischen Dienststellen, die zur ärztlichen Betreuung dieser Personen berufen sind, im Einvernehmen mit den Bezirksverwaltungsbehörden.
 
-## § 31
-<!-- {"label":"§ 31","id":"NOR12131300","since":"1993-05-29"} -->
-
-§ 31. (Anm.: Aufgehoben durch BGBl. Nr. 344/1993.)
-
 ## § 32
 <!-- {"label":"§ 32","id":"NOR12131301","since":"1993-05-29"} -->
 
@@ -295,11 +290,6 @@ vorweist.
 
 **Vergütung der Reisekosten**
 § 35. Personen, die Untersuchungen gemäß den §§ 6, 7, 23, 26, 27 und 32 unterzogen werden, haben Anspruch auf Vergütung der notwendigen Reisekosten. Hiebei sind die Bestimmungen des Gebührenanspruchsgesetzes über die Reisekosten der Zeugen sinngemäß anzuwenden. Der Vergütungsanspruch ist bei sonstigem Ausschluß binnen zwei Wochen nach Abschluß der Untersuchung bei der Bezirksverwaltungsbehörde geltend zu machen.
-
-## § 36
-<!-- {"label":"§ 36","id":"NOR12131305","since":"1993-05-29"} -->
-
-§ 36. (Anm.: Aufgehoben durch BGBl. Nr. 344/1993.)
 
 ## § 37
 <!-- {"label":"§ 37","id":"NOR12131306","since":"1992-01-11","amended_by":"BGBl. Nr. 17/1992"} -->
