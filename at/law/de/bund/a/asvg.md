@@ -2225,6 +2225,20 @@ gleichviel ob und in welcher Höhe die Unterhaltsleistung tatsächlich erbracht 
 **Anspruch auf Pension während der Rehabilitation**
 § 307. Für die Dauer der Gewährung von Maßnahmen der Rehabilitation besteht kein Anspruch auf eine Leistung aus einem Versicherungsfall der geminderten Arbeitsfähigkeit, ausgenommen der Anspruch auf Knappschaftspension. Der Anspruch auf eine solche vor der Gewährung von Maßnahmen der Rehabilitation angefallene Leistung wird hiedurch nicht berührt.
 
+## § 307c
+<!-- {"label":"§ 307c","id":"NOR12093835","since":"1994-01-01","amended_by":"BGBl. Nr. 411/1996"} -->
+
+**Vereinbarungen zur Durchführung der Rehabilitation**
+§ 307c. Die Pensionsversicherungsträger haben die von ihnen jeweils zu treffenden Maßnahmen der Rehabilitation mit den in Frage kommenden Versicherungsträgern, Dienststellen und Einrichtungen zu koordinieren und aufeinander abzustimmen. Zu diesem Zweck hat der Hauptverband entsprechende Vereinbarungen herbeizuführen sowie in den gemäß § 31 Abs. 5 Z 20 zu erlassenden Richtlinien insbesondere folgendes zu regeln:
+- 1. Die Abgrenzung des Wirkungsbereiches bei der Gewährung der Maßnahmen der Rehabilitation zwischen den Trägern der Sozialversicherung untereinander und zwischen den Trägern der Sozialversicherung und dem Arbeitsmarktservice sowie den Bundesländern;
+- 2. das Verfahren zur rechtzeitigen Einleitung der Maßnahmen der Rehabilitation (Früherfassung);
+- 3. die Kostentragung der Träger der Rehabilitation bei der Gewährung von Hilfsmitteln;
+- 4. die Information und Beratung über Ziel und Möglichkeiten der Rehabilitation;
+- 5. die Koordination der Versicherungsträger bei der Errichtung und beim Ausbau von Krankenanstalten, die vorwiegend der Rehabilitation dienen;
+- 6. Grundsätze für die Gewährung der sozialen Maßnahmen der Rehabilitation;
+- 7. Grundsätze für die Bemessung des Beitrages zu den Kosten des Unterhaltes (§§ 199 und 306);
+- 8. Grundsätze für die Gewährung von Maßnahmen der Rehabilitation für die im § 300 Abs. 1 bezeichneten Pensionsbezieher.
+
 ## § 307e
 <!-- {"label":"§ 307e","id":"NOR12093837","since":"1993-07-01","amended_by":"BGBl. Nr. 335/1993"} -->
 
@@ -2456,6 +2470,21 @@ gleichviel ob und in welcher Höhe die Unterhaltsleistung tatsächlich erbracht 
 (Anm.: Abs. 2 aufgehoben durch BGBl. Nr. 168/1966)
 (3) Der Inhalt des Gesamtvertrages ist auch Inhalt des zwischen dem Träger der Krankenversicherung und dem Arzt abzuschließenden Einzelvertrages. Vereinbarungen zwischen dem Träger der Krankenversicherung und dem Arzt im Einzelvertrag sind rechtsunwirksam, insoweit sie gegen den Inhalt eines für den Niederlassungsort des Arztes geltenden Gesamtvertrages verstoßen.
 (4) Für Verträge zwischen den Trägern der Unfall- und Pensionsversicherung und den freiberuflich tätigen Ärzten zum Zwecke der Leistungserbringung (§ 338 Abs. 2 erster Satz) gelten unbeschadet der Bestimmungen des § 343b die Abs. 1 und 3 entsprechend.
+
+## § 342
+<!-- {"label":"§ 342","id":"NOR12093880","since":"1994-01-01","amended_by":"BGBl. Nr. 411/1996"} -->
+
+**Inhalt der Gesamtverträge.**
+§ 342. (1) Die zwischen dem Hauptverband und den Ärztekammern abzuschließenden Gesamtverträge haben nach Maßgabe der nachfolgenden Bestimmungen insbesondere folgende Gegenstände zu regeln:
+- 1. die Festsetzung der Zahl und der örtlichen Verteilung der Vertragsärzte mit dem Ziel, daß unter Berücksichtigung der örtlichen und Verkehrsverhältnisse sowie der Bevölkerungsdichte und -struktur eine ausreichende ärztliche Versorgung im Sinne des § 338 Abs. 2 erster Satz der in der gesetzlichen Krankenversicherung Versicherten und deren Angehörigen gesichert ist; in der Regel soll die Auswahl zwischen mindestens zwei in angemessener Zeit erreichbaren Vertragsärzten freigestellt sein;
+- 2. die Auswahl der Vertragsärzte, Abschluß und Lösung der mit diesen zu treffenden Abmachungen (Einzelverträge);
+- 3. die Rechte und Pflichten der Vertragsärzte, insbesondere auch ihre Ansprüche auf Vergütung der ärztlichen Leistung;
+- 4. die Vorsorge zur Sicherstellung einer wirtschaftlichen Behandlung und Verschreibweise;
+- 5. die Ausstellung von Bescheinigungen, die für die Durchführung der Krankenversicherung erforderlich sind;
+- 6. die Zusammenarbeit der Vertragsärzte mit dem beim Versicherungsträger eingerichteten chef- und kontrollärztlichen Dienst unter Zugrundelegung des Heilmittelverzeichnisses (§ 31 Abs. 3 Z 12) und der Richtlinien gemäß § 31 Abs. 5 Z 10 und 13;
+- 7. die Kündigung und Auflösung des Gesamtvertrages;
+- 8. die Verlautbarung des Gesamtvertrages und seiner Abänderungen.
+(2) Die Vergütung der vertragsärztlichen Tätigkeit ist grundsätzlich nach Einzelleistungen zu vereinbaren. Die Vereinbarungen über die Vergütung der ärztlichen Leistungen sind in Honorarordnungen zusammenzufassen; diese bilden einen Bestandteil der Gesamtverträge. Die Gesamtverträge sollen eine Begrenzung der Ausgaben der Träger der Krankenversicherung für die vertragsärztliche Tätigkeit (einschließlich der Rückvergütungen bei Inanspruchnahme der wahlärztlichen Hilfe [§ 131]) enthalten.
 
 ## § 343a
 <!-- {"label":"§ 343a","id":"NOR12093882","since":"1984-01-01","amended_by":"BGBl. Nr. 647/1982"} -->
@@ -3279,6 +3308,17 @@ Name (Familienname und Vorname), Versicherungsnummer und Anschrift
 - 2. des Anspruchsberechtigten gemäß § 2 Abs. 2 des Familienlastenausgleichsgesetzes 1967.
 (2) Die übermittelten Daten dürfen nur zur Feststellung des Bestandes und des Umfanges von Leistungen nach diesem Bundesgesetz verwendet werden.
 (3) Das Verfahren der Übermittlung und der Zeitpunkt der erstmaligen Übermittlung von den in Abs. 1 genannten Daten sind vom Bundesminister für Finanzen im Einvernehmen mit dem Bundesminister für Umwelt, Jugend und Familie und dem Bundesminister für Arbeit und Soziales nach Maßgabe der technisch-organisatorischen Möglichkeiten zu bestimmen.
+
+## § 460
+<!-- {"label":"§ 460","id":"NOR12094035","since":"1994-01-01","amended_by":"BGBl. Nr. 411/1996"} -->
+
+**ABSCHNITT IX**
+**Bedienstete**
+§ 460. (1) Die dienst-, besoldungs- und pensionsrechtlichen Verhältnisse sind für die Bediensteten der Versicherungsträger (des Hauptverbandes) durch privatrechtliche Verträge zu regeln. In begründeten Fällen können im Dienstvertrag von den Dienstordnungen (§ 31 Abs. 3 Z 9) abweichende Vereinbarungen, ausgenommen solche über die Höhe einer Leitungszulage, getroffen werden. Der Abschluß solcher Vereinbarungen obliegt dem Vorstand (Verbandsvorstand); eine Übertragung dieser Obliegenheit ist nicht zulässig. Dienstverträge mit solchen Vereinbarungen sind als Sonderverträge zu bezeichnen und nur dann gültig, wenn sie schriftlich abgeschlossen werden und der Hauptverband vor dem Abschluß schriftlich zugestimmt hat. Die Versicherungsträger und der Hauptverband haben unter Rücksichtnahme auf ihre wirtschaftliche Lage die Zahl der Dienstposten auf das unumgängliche Maß einzuschränken und darnach für ihren Bereich einen Dienstpostenplan zu erstellen.
+(2) Am 31. Dezember 1993 bereits bestehende Sonderverträge über die Höhe einer Leitungszulage bleiben unberührt.
+(3) Die Bediensteten der Versicherungsträger (des Hauptverbandes) unterstehen dienstlich dem Vorstand (Verbandsvorstand). Der Obmann (Präsident) ist berechtigt, nach Maßgabe der dienstrechtlichen Bestimmungen eine einstweilige Enthebung vom Dienste zu verfügen.
+(4) Der leitende Angestellte und der leitende Arzt der im § 427 Abs. 1 Z 1 bis 6 genannten Versicherungsträger bzw. des Hauptverbandes dürfen erst nach vorher eingeholter Zustimmung des Bundesministers für Arbeit und Soziales bestellt und entlassen werden.
+(5) Der Bedienstete hat beim Dienstantritt dem Obmann (Präsidenten) durch Handschlag zu geloben, die Gesetze der Republik Österreich unverbrüchlich zu beachten, sich mit ganzer Kraft dem Dienst zu widmen, seine Dienstobliegenheiten gewissenhaft, unparteiisch und uneigennützig zu erfüllen, jederzeit auf die Wahrung der öffentlichen Interessen bedacht zu sein, die dienstlichen Anordnungen seiner Vorgesetzten zu befolgen, das Dienstgeheimnis treu zu bewahren und bei seinem Verhalten in und außer Dienst sich seiner Stellung angemessen zu betragen. Die Angelobung der Bediensteten der Landesstellen kann vom Obmann einem anderen Versicherungsvertreter übertragen werden. Über die Pflichtenangelobung ist eine Niederschrift aufzunehmen, die der Bedienstete zu unterzeichnen hat.
 
 ## § 460a
 <!-- {"label":"§ 460a","id":"NOR12094036","since":"1994-01-01","amended_by":"BGBl. Nr. 20/1994"} -->
