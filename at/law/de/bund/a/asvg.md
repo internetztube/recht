@@ -768,16 +768,12 @@ Ebenso kann der Verwaltungsrat mit einer Mehrheit von drei Vierteln seiner Mitgl
 (2) Der allgemeine Gerichtsstand der Versicherungsträger und des Hauptverbandes ist das sachlich und örtlich zuständige Gericht ihres Sitzes.
 
 ## § 32a
-<!-- {"label":"§ 32a","id":"NOR40043150","since":"2003-05-01","amended_by":"BGBl. I Nr. 71/2003"} -->
+<!-- {"label":"§ 32a","id":"NOR40050448","since":"2004-03-30","amended_by":"BGBl. I Nr. 20/2004"} -->
 
 **6. Unterabschnitt**
 **Zielvereinbarungen und Controlling in der Sozialversicherung**
 **Zielvereinbarungen**
-§ 32a. (1) Der Verwaltungsrat hat zur Koordinierung des Verwaltungshandelns der Versicherungsträger Zielvereinbarungen zu treffen. Er hat sich dabei eines Zielsteuerungssystems zu bedienen.
-(2) Der Verwaltungsrat hat spätestens im Dezember eines jeden Jahres auf der Grundlage des Monitorings nach § 32b
-- 1. die gesundheits- und sozialpolitischen Ziele für das Verwaltungshandeln der Versicherungsträger im folgenden Kalenderjahr und
-- 2. einen Plan der mittelfristigen gesundheits- und sozialpolitischen Ziele
-zu beschließen.
+§ 32a. (Anm.: Abs. 1 und 2 aufgehoben durch VfGH, BGBl. I Nr. 20/2004)
 (3) Die Geschäftsführung hat die nach Abs. 2 beschlossenen Ziele mit dem Bundesminister für soziale Sicherheit, Generationen und Konsumentenschutz und der Bundesministerin für Gesundheit und Frauen abzustimmen.
 
 ## § 32b
@@ -6359,44 +6355,27 @@ Es ist jeweils das Einvernehmen mit dem Bundesminister für Finanzen herzustelle
 (3) Beschlüsse der Verwaltungskörper über Angelegenheiten nach den Abs. 2 und 2a sind binnen einem Monat nach Beschlußfassung dem jeweils zuständigen Bundesminister (§ 446 Abs. 3 Z 1 und 2) anzuzeigen.
 
 ## § 447a
-<!-- {"label":"§ 447a","id":"NOR40034307","since":"2003-01-01","amended_by":"BGBl. I Nr. 140/2002"} -->
+<!-- {"label":"§ 447a","id":"NOR40050449","since":"2004-03-30","amended_by":"BGBl. I Nr. 20/2004"} -->
 
 **Ausgleichsfonds der Krankenversicherungsträger.**
-§ 447a. (1) Der beim Hauptverband errichtete Ausgleichsfonds hat eine ausgeglichene Gebarung bzw. eine ausreichende Liquidität der Gebietskrankenkassen, der Versicherungsanstalt des österreichischen Bergbaues, der Sozialversicherungsanstalt der gewerblichen Wirtschaft, der Sozialversicherungsanstalt der Bauern, der Versicherungsanstalt der österreichischen Eisenbahnen und der Versicherungsanstalt öffentlich Bediensteter als Träger der Krankenversicherung zu gewährleisten. Das Vermögen dieses Fonds ist getrennt vom sonstigen Vermögen des Hauptverbandes zu verwalten. Für jedes Jahr ist ein Rechnungsabschluß zu erstellen, der jedenfalls aus einer Erfolgsrechnung und einer Schlußbilanz zum Ende des Jahres bestehen muß. Weiters ist zum Abschluß eines jeden Jahres ein Geschäftsbericht zu verfassen und mit dem Rechnungsabschluß dem Bundesministerium für soziale Verwaltung vorzulegen.
+§ 447a. (1) Der beim Hauptverband errichtete Ausgleichsfonds hat eine ausgeglichene Gebarung bzw. eine ausreichende Liquidität der Gebietskrankenkassen, der Versicherungsanstalt des österreichischen Bergbaues als Träger der Krankenversicherung zu gewährleisten. Das Vermögen dieses Fonds ist getrennt vom sonstigen Vermögen des Hauptverbandes zu verwalten. Für jedes Jahr ist ein Rechnungsabschluß zu erstellen, der jedenfalls aus einer Erfolgsrechnung und einer Schlußbilanz zum Ende des Jahres bestehen muß. Weiters ist zum Abschluß eines jeden Jahres ein Geschäftsbericht zu verfassen und mit dem Rechnungsabschluß dem Bundesministerium für soziale Verwaltung vorzulegen.
 (2) Die Mittel des Ausgleichsfonds werden aufgebracht durch:
 - 1. die Beiträge der Krankenversicherungsträger (Abs. 3);
 - 2. das Mehraufkommen an Tabaksteuer des Jahres 2002, das sich aus Preiserhöhungen zwischen 1. Juli 2002 und 31. Dezember 2002 ergibt.
 - 3. sonstige Einnahmen.
-(3) Die Gebietskrankenkassen, die Versicherungsanstalt des österreichischen Bergbaues, die Sozialversicherungsanstalt der gewerblichen Wirtschaft, die Sozialversicherungsanstalt der Bauern, die Versicherungsanstalt der österreichischen Eisenbahnen und die Versicherungsanstalt öffentlich Bediensteter als Träger der Krankenversicherung haben einen Beitrag im Ausmaß von 2,0% ihrer Beitragseinnahmen zu entrichten; bei der Versicherungsanstalt des österreichischen Bergbaues, der Sozialversicherungsanstalt der gewerblichen Wirtschaft, der Sozialversicherungsanstalt der Bauern, der Versicherungsanstalt der österreichischen Eisenbahnen und der Versicherungsanstalt öffentlich Bediensteter ist hiebei nur von den Beitragseinnahmen des Versicherungsträgers als Träger der Krankenversicherung auszugehen. Dieser Beitrag ist von der Summe der für das vorhergehende Kalenderjahr fällig gewordenen Beiträge zu ermitteln; er ist in zwei gleichen Teilbeträgen jeweils am 1. April und am 1. Oktober eines jeden Kalenderjahres dem Hauptverband zu überweisen. Der Betrag nach Abs. 2 Z 2 ist monatlich bis zum 25. des Folgemonats vom Bundesminister für Finanzen an den Ausgleichsfonds der Krankenversicherungsträger zu überweisen.
+(3) Die Gebietskrankenkassen, die Versicherungsanstalt des österreichischen Bergbaues als Träger der Krankenversicherung haben einen Beitrag im Ausmaß von 2,0% ihrer Beitragseinnahmen zu entrichten; bei der Versicherungsanstalt des österreichischen Bergbaues ist hiebei nur von den Beitragseinnahmen des Versicherungsträgers als Träger der Krankenversicherung auszugehen. Dieser Beitrag ist von der Summe der für das vorhergehende Kalenderjahr fällig gewordenen Beiträge zu ermitteln; er ist in zwei gleichen Teilbeträgen jeweils am 1. April und am 1. Oktober eines jeden Kalenderjahres dem Hauptverband zu überweisen. Der Betrag nach Abs. 2 Z 2 ist monatlich bis zum 25. des Folgemonats vom Bundesminister für Finanzen an den Ausgleichsfonds der Krankenversicherungsträger zu überweisen.
 (4) Von den Jahreseinnahmen (Abs. 2) sind 10% zur Bildung einer Rücklage zu verwenden, die nur zur Deckung eines außerordentlichen Aufwandes herangezogen werden darf. Erreicht diese Rücklage die Höhe von 0,5% der Summe der Beitragseinnahmen aller am Fonds beteiligten Krankenversicherungsträger im vorangegangenen Kalenderjahr, dann ist sie nicht weiter zu erhöhen. Die Rücklage ist zinsenbringend im Sinne des § 446 Abs. 1 Z 1 bis 4 anzulegen.
-(5) 45% der Einnahmen des Fonds nach Abs. 2 Z 1 sind zum Ausgleich von Strukturnachteilen (§ 447b) zu verwenden; die restlichen Einnahmen sind für Zielerreichungs-Zuschüsse (§ 447c) heranzuziehen. Mittel, die für die Erfüllung der Aufgaben des Fonds in einem Geschäftsjahr nicht benötigt wurden, sind einer allgemeinen Rücklage zuzuweisen. Diese Rücklage ist zinsenbringend im Sinne des § 446 Abs. 1 Z 1 bis 4 anzulegen.
+(5) Einnahmen des Fonds nach Abs. 2 sind zum Ausgleich von Strukturnachteilen (§ 447b) zu verwenden. Mittel, die für die Erfüllung der Aufgaben des Fonds in einem Geschäftsjahr nicht benötigt wurden, sind einer allgemeinen Rücklage zuzuweisen. Diese Rücklage ist zinsenbringend im Sinne des § 446 Abs. 1 bis 4 anzulegen.
 (6) Leistungen aus dem Ausgleichsfonds der Krankenversicherungsträger gebühren nicht, wenn der Krankenversicherungsträger eine ungünstige Kassenlage durch Außerachtlassung der Grundsätze einer wirtschaftlichen Verwaltung selbst herbeigeführt hat.
 
 ## § 447b
-<!-- {"label":"§ 447b","id":"NOR40034313","since":"2003-01-01","amended_by":"BGBl. I Nr. 140/2002"} -->
+<!-- {"label":"§ 447b","id":"NOR40050451","since":"2004-03-30","amended_by":"BGBl. I Nr. 20/2004"} -->
 
 **Strukturausgleich**
 § 447b. (1) Zum Ausgleich von Strukturnachteilen gebühren den beitragspflichtigen Krankenversicherungsträgern (§ 447a Abs. 3) nach Maßgabe der Abs. 2 bis 5 für ein Geschäftsjahr Strukturausgleichs-Zuschüsse aus dem Ausgleichsfonds.
-(2) Für die Beurteilung, ob Strukturnachteile bestehen, sind insbesondere die Beitragseinnahmen je pflichtversicherter Person, der Aufwand für beitragsfrei anspruchsberechtigte Angehörige, die Beiträge zur Krankenanstaltenfinanzierung je pflichtversicherter Person, der Aufwand für PensionsbezieherInnen, die Belastung durch den Betrieb einer allgemeinen Krankenanstalt und ein Großstadtfaktor sowie die Kassenlage, jeweils im betreffenden Geschäftsjahr, zu berücksichtigen. Das Nähere ist durch Richtlinien des Hauptverbandes festzulegen. Diese Richtlinien bedürfen zu ihrer Wirksamkeit der Zustimmung des Verwaltungsrates und der Genehmigung durch den Bundesminister für soziale Sicherheit und Generationen. Sie sind im Internet zu verlautbaren.
+(2) Für die Beurteilung, ob Strukturnachteile bestehen, sind insbesondere die Beitragseinnahmen je pflichtversicherter Person, der Aufwand für beitragsfrei anspruchsberechtigte Angehörige, die Beiträge zur Krankenanstaltenfinanzierung je pflichtversicherter Person, der Aufwand für PensionsbezieherInnen, die Belastung durch den Betrieb einer allgemeinen Krankenanstalt, jeweils im betreffenden Geschäftsjahr, zu berücksichtigen. Das Nähere ist durch Richtlinien des Hauptverbandes festzulegen. Diese Richtlinien bedürfen zu ihrer Wirksamkeit der Zustimmung des Verwaltungsrates und der Genehmigung durch den Bundesminister für soziale Sicherheit und Generationen. Sie sind im Internet zu verlautbaren.
 (3) Die Strukturausgleichs-Zuschüsse sind entsprechend den Strukturnachteilen nach Maßgabe der vorhandenen Mittel verhältnismäßig aufzuteilen.
 (4) Der Hauptverband hat die Strukturausgleichs-Zuschüsse nach Vorliegen der zu ihrer Ermittlung notwendigen Unterlagen den in Betracht kommenden Krankenversicherungsträgern bis zum 1. Oktober des Folgegeschäftsjahres zu überweisen.
-
-## § 447c
-<!-- {"label":"§ 447c","id":"NOR40034314","since":"2003-01-01"} -->
-
-**Zielerreichung**
-§ 447c. (1) Den beitragspflichtigen Krankenversicherungsträgern (§ 447a Abs. 3) gebühren nach Maßgabe der Abs. 2 bis 5 für ein Geschäftsjahr Zielerreichungs-Zuschüsse aus dem Ausgleichsfonds, wenn sie in diesem Geschäftsjahr
-- 1. alle Richtlinien und Beschlüsse im Sinne des § 31 Abs. 6 und
-- 2. die Zielvereinbarungen nach § 32a auf der Grundlage der Kennzahlen nach § 31 Abs. 3 Z 13 und 14
-eingehalten haben. Ob die Voraussetzungen nach Z 2 für den jeweiligen Krankenversicherungsträger gegeben sind, ist vom Verwaltungsrat auf Grund eines Berichtes der Controllinggruppe festzustellen (§ 32b Abs. 3). Weiters ist die Zuerkennung von Mitteln an defizitäre Krankenversicherungsträger nur unter den Voraussetzungen zulässig, das diese
-- – nicht betriebsnotwendige Vermögensbestandteile zur Finanzierung des Gebarungsabganges veräußern und
-- – kurzfristig nicht veräußerbare Vermögensbestandteile zur Besicherung der von ihnen zur Finanzierung des Gebarungsabganges aufgenommenen Darlehen heranziehen und
-- – die im Rahmen der Zielvereinbarungen nach Z 2 festzulegenden Einsparungen im Bereich der Verwaltungskosten und der eigenen Einrichtungen einhalten;
-darüber hinaus hat der betreffende defizitäre Krankenversicherungsträger alle ihm zur Verfügung stehenden betriebswirtschaftlichen Möglichkeiten zur Sanierung seiner finanziellen Lage zu nützen und dies durch einen Finanzplan nachzuweisen.
-(2) Wurden die Zielvereinbarungen nach Abs. 1 Z 2 nicht zur Gänze eingehalten oder waren sie nachweislich und unbeeinflussbar nicht einhaltbar, so kann die Geschäftsführung mit Zustimmung des Verwaltungsrates dennoch, allerdings gekürzte Zielerreichungs-Zuschüsse zusprechen.
-(3) Die Zielerreichungs-Zuschüsse sind im Folgegeschäftsjahr zunächst für die aliquote Abdeckung der negativen allgemeinen Rücklage und sodann zur aliquoten Auffüllung der untergedeckten Leistungssicherungsrücklage bis zu einem Ausmaß von 50% des Sollbetrages heranzuziehen.
-(4) Die Höhe der jährlich zu erbringenden Zielerreichungs-Zuschüsse legt der Verwaltungsrat auf Vorschlag der Geschäftsführung im Rahmen der vorhandenen und der nach Abs. 3 erforderlichen Mittel mit Zustimmung der Hauptversammlung fest. Stimmt die Hauptversammlung nicht zu, so sind für das betreffende Geschäftsjahr keine Zielerreichungs-Zuschüsse auszuzahlen.
-(5) Auf begründeten Antrag können bei nachgewiesenen Liquiditätsproblemen Vorauszahlungen geleistet werden. Falls die Hauptversammlung der Gewährung von Zielerreichungs-Zuschüssen nicht zustimmt, sind diese Vorauszahlungen verzinst zurückzuzahlen. Über Anträge und Rückzahlung entscheidet der Verwaltungsrat auf Vorschlag der Geschäftsführung. Die Höhe der Verzinsung berechnet sich jeweils für ein Kalenderjahr nach der von der Oesterreichischen Nationalbank verlautbarten Sekundärmarktrendite für Bundesanleihen im Oktober des dem Kalenderjahr vorangegangenen Jahres abzüglich 1,5 Prozentpunkten.
 
 ## § 447f
 <!-- {"label":"§ 447f","id":"NOR40034319","since":"2003-01-01","amended_by":"BGBl. I Nr. 140/2002"} -->
@@ -8609,7 +8588,7 @@ gebührt zu der für Februar 2001 auszuzahlenden Pension eine zusätzliche Ausgl
 § 599. Die §§ 34 Abs. 1, 34b samt Überschrift, 41 Abs. 2 Z 4 und 5 sowie 49 Abs. 3 Z 18 lit. b in der Fassung des Bundesgesetzes BGBl. I Nr. 100/2002 treten mit 1. Juli 2002 in Kraft.
 
 ## § 600
-<!-- {"label":"§ 600","id":"NOR40043276","since":"2003-08-21","amended_by":"BGBl. I Nr. 71/2003"} -->
+<!-- {"label":"§ 600","id":"NOR40050452","since":"2004-03-30","amended_by":"BGBl. I Nr. 20/2004"} -->
 
 **Schlussbestimmungen zum Bundesgesetz BGBl. I Nr. 140/2002 (60. Novelle)**
 § 600. (1) Es treten in Kraft:
@@ -8630,17 +8609,8 @@ gebührt zu der für Februar 2001 auszuzahlenden Pension eine zusätzliche Ausgl
 - 1. auf Personen, die den Antrag auf Weiterversicherung nach § 17 nach Ablauf des 31. August 2002 stellen;
 - 2. auf Personen, die bereits am 31. August 2002 in der Pensionsversicherung weiterversichert sind und einen nahen Angehörigen (eine nahe Angehörige) im Sinne der genannten Bestimmung pflegen, wenn sie dies bis zum Ablauf des 31. August 2003 beim zuständigen Pensionsversicherungsträger beantragen. Diesfalls wird der auf den Dienstgeber entfallende Beitragsteil ab dem 1. September 2002 aus Mitteln des Bundes getragen; die zuviel gezahlten Beiträge sind den Weiterversicherten zu erstatten. Wird der Antrag später gestellt, so erfolgt die Beitragstragung aus Mitteln des Bundes erst ab dem der Antragstellung folgenden Monatsersten.
 (9) Die §§ 178 Abs. 2, 179, 181 Abs. 1 und 181b in der Fassung des Bundesgesetzes BGBl. I Nr. 140/2002 sind nur auf Versicherungsfälle anzuwenden, die nach dem 31. Dezember 2002 eintreten.
-(10) § 447a Abs. 3 erster Satz in der Fassung des Bundesgesetzes BGBl. I Nr. 140/2002 ist für die Geschäftsjahre 2003 und 2004 so anzuwenden, dass an die Stelle von 2,0% der Prozentsatz von 4,0% tritt. Im Geschäftsjahr 2002 sind der Rücklage zur Deckung eines außerordentlichen Aufwandes aus den in § 447c Abs. 1 lit. a angeführten Gründen keine Mittel nach § 447a Abs. 4 zuzuführen. Werden in einem Geschäftsjahr die Mittel der besonderen Rücklage nach § 447a Abs. 5 nicht ausgeschöpft, so ist der Rest dieser Mittel der allgemeinen Rücklage des Ausgleichsfonds zuzuführen.
-(11) Folgende am Ausgleichsfonds der Krankenversicherungsträger nach § 447a beteiligte Träger haben dem Ausgleichsfonds ein verzinsliches Darlehen in folgender Höhe zu gewähren:
-- 1. Niederösterreichische Gebietskrankenkasse 29 Millionen Euro
-- 2. Oberösterreichische Gebietskrankenkasse 37 Millionen Euro
-- 3. Salzburger Gebietskrankenkasse 17 Millionen Euro
-- 4. Vorarlberger Gebietskrankenkasse 12 Millionen Euro
-- 5. Versicherungsanstalt des österreichischen Bergbaues 5 Millionen Euro
-- 6. Sozialversicherungsanstalt der gewerblichen Wirtschaft 72 Millionen Euro
-- 7. Versicherungsanstalt der österreichischen Eisenbahnen 17 Millionen Euro
-- 8. Versicherungsanstalt öffentlich Bediensteter 26 Millionen Euro.
-Das Darlehen ist von den in den Z 1 bis 6 genannten Trägern längstens bis 1. Oktober 2002, von den in den Z 7 und 8 genannten Trägern längstens bis 31. Dezember 2003 zuzuzählen. Ab dem Jahr 2005 bis zum Ablauf des Jahres 2009 sind das als Darlehen überlassene Geld sowie die zusätzlichen Einnahmen aus der Beitragserhöhung nach Abs. 10 samt Verzinsung vom Ausgleichsfonds an den jeweiligen Träger zurückzuzahlen. Die Verzinsung ist nach dem jeweils von der Europäischen Zentralbank für die Einlagefazilität erstellten Zinssatz, erhöht um 0,8 Prozentpunkte, zu berechnen. Auf Vorschlag der Controllinggruppe beschließt der Verwaltungsrat bis 31. Oktober 2003 einen für die gesamte Laufzeit geltenden Plan zur Tilgung des Darlehenskapitals (Tilgungsplan), der die vollständige Rückzahlung bis zum Ablauf des 31. Dezember 2009 sicherstellt. Die Tilgungen beginnen im Jahr 2005; bis 31. Dezember 2007 sind jedenfalls 50% des als Darlehen überlassenen Geldes sowie der zusätzlichen Einnahmen aus der Beitragserhöhung nach Abs. 10 zu tilgen. Die Tilgungszahlungen an die einzelnen darlehensgewährenden Versicherungsträger sind im Verhältnis der jeweils aushaftenden Darlehenssumme vorzunehmen. Sollte der Tilgungsplan nicht eingehalten werden, so sind die darlehensgewährenden Versicherungsträger berechtigt, ihre laut Tilgungsplan jeweils ausständigen Rückzahlungs- und Zinsenraten gegen die Beitragsforderung des Ausgleichsfonds nach § 447a Abs. 3 aufzurechnen.
+(10) Im Geschäftsjahr 2002 sind der Rücklage zur Deckung eines außerordentlichen Aufwandes aus den in § 447c Abs. 1 lit. a angeführten Gründen keine Mittel nach § 447a Abs. 4 zuzuführen. Werden in einem Geschäftsjahr die Mittel der besonderen Rücklage nach § 447a Abs. 5 nicht ausgeschöpft, so ist der Rest dieser Mittel der allgemeinen Rücklage des Ausgleichsfonds zuzuführen.
+(Anm.: Abs. 11 aufgehoben durch VfGH, BGBl. I Nr. 20/2004)
 (12) § 447e in der am 31. Dezember 2002 geltenden Fassung ist auf jene Fälle weiterhin anzuwenden, in denen der Antrag auf Zweckzuschüsse vor dem 1. September 2002 bewilligt wurde.
 (13) Bei der Berechnung der Verwaltungskosten nach § 588 Abs. 14 sind Aufwendungen und Belastungen außer Acht zu lassen, die beim Hauptverband anfallen oder angefallen sind, für die Verwirklichung oder Einführung von
 - 1. Maßnahmen zur Verringerung der Kosten für nicht auf wissenschaftlicher Grundlage oder nicht auf sonst gesichertem Wissen beruhende medizinische Leistungen (evidence based medicine);
