@@ -3591,14 +3591,6 @@ vorgesehene Wertsicherung.
 § 112f. (1) Wurde die tatsächliche Benützung der Naturalwohnung nach § 80 Abs. 9 BDG 1979 oder nach vergleichbaren gesetzlichen Bestimmungen vor dem 1. Juli 1998 Beamten des Ruhestandes oder Hinterbliebenen des Beamten, die mit diesem bis zu dessen Tod im gemeinsamen Haushalt gelebt haben, gestattet, so ist die Grundvergütung nach § 24a Abs. 4 mit Wirksamkeit vom 1. Juli 1998 neu zu bemessen.
 (2) Übersteigt bei einer Neubemessung nach Abs. 1 die Höhe der Grundvergütung 25 vH des Haushaltseinkommens des Naturalwohnungsbenützers und der mit ihm im gemeinsamen Haushalt lebenden Personen, so kann mit Zustimmung des Bundeskanzlers die Grundvergütung mit einem niedrigeren Hundertsatz bemessen werden.
 
-## § 112g
-<!-- {"label":"§ 112g","id":"NOR12114603","since":"1998-04-01","amended_by":"BGBl. I Nr. 123/1998"} -->
-
-§ 112g. Für die Zeit vom 1. April 1998 bis zum 31. März 2005 sind die §§ 24a und 112d auf Beamte des Dienststandes mit folgenden Abweichungen anzuwenden:
-- 1. Für einen Beamten, dessen Monatsbezug höchstens 80 vH des Gehaltes (einschließlich allfälliger Teuerungszulagen) der Gehaltsstufe 2 der Dienstklasse V der Beamten der Allgemeinen Verwaltung ausmacht, darf die Grundvergütung für die Dienst- oder Naturalwohnung 20 vH des Gehaltes (einschließlich allfälliger Teuerungszulagen) der Gehaltsstufe 2 der Dienstklasse V der Beamten der Allgemeinen Verwaltung nicht übersteigen.
-- 2. Für einen Beamten, dessen Monatsbezug mehr als 80 vH des Gehaltes (einschließlich allfälliger Teuerungszulagen) der Gehaltsstufe 2 der Dienstklasse V der Beamten der Allgemeinen Verwaltung, aber höchstens 90 vH dieses Gehaltes ausmacht, darf die Grundvergütung für die Dienst- oder Naturalwohnung 22,5 vH des Gehaltes (einschließlich allfälliger Teuerungszulagen) der Gehaltsstufe 2 der Dienstklasse V der Beamten der Allgemeinen Verwaltung nicht übersteigen.
-- 3. Für einen Beamten, dessen Monatsbezug mehr als 90 vH des Gehaltes (einschließlich allfälliger Teuerungszulagen) der Gehaltsstufe 2 der Dienstklasse V der Beamten der Allgemeinen Verwaltung, aber höchstens 100 vH dieses Gehaltes ausmacht, darf die Grundvergütung für die Dienst- oder Naturalwohnung 25 vH des Gehaltes (einschließlich allfälliger Teuerungszulagen) der Gehaltsstufe 2 der Dienstklasse V der Beamten der Allgemeinen Verwaltung nicht übersteigen.
-
 ## § 112h
 <!-- {"label":"§ 112h","id":"NOR40047617","since":"2003-05-01","amended_by":"BGBl. I Nr. 130/2003"} -->
 
@@ -4179,7 +4171,7 @@ VI bis IX 167,7
 (2) Die Verwaltungsdienstzulage gebührt nicht für Zeiträume, für die der Beamte gemäß § 131 Anspruch auf die Heeresdienstzulage hat.
 
 ## § 121
-<!-- {"label":"§ 121","id":"NOR40034653","since":"2002-08-10","amended_by":"BGBl. I Nr. 119/2002"} -->
+<!-- {"label":"§ 121","id":"NOR40034654","since":"2005-04-01","amended_by":"BGBl. I Nr. 119/2002"} -->
 
 Verwendungszulage
 § 121. (1) Dem Beamten der Allgemeinen Verwaltung und dem Beamten in handwerklicher Verwendung gebührt eine ruhegenußfähige Verwendungszulage, wenn er dauernd
