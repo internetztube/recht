@@ -133,14 +133,20 @@ Bei ganzjährigen Unterrichtsveranstaltungen, die nach dem in der Verordnung BGB
 § 5. Bei Unterrichtserteilung an allgemeinbildenden höheren Schulen für Berufstätige und an berufsbildenden mittleren und höheren Schulen für Berufstätige, die als Abendschulen geführt werden, sind drei gehaltene Unterrichtsstunden als fünf Wochenstunden zu werten.
 
 ## § 6
-<!-- {"label":"§ 6","id":"NOR12095175","since":"1964-09-01"} -->
+<!-- {"label":"§ 6","id":"NOR12107148","since":"1993-07-01","amended_by":"BGBl. Nr. 256/1993"} -->
 
-§ 6. Soweit für einzelne Unterrichtsgegenstände lehrplanmäßig nicht die Erteilung wöchentlicher Unterrichtsstunden (Wochenstunden), sondern nur die Abhaltung von Exkursionen oder tageweisen Lehrveranstaltungen vorgesehen ist, hat das zuständige Bundesministerium im Einvernehmen mit dem Bundeskanzleramt und dem Bundesministerium für Finanzen unter Bedachtnahme auf die Inanspruchnahme des Lehrers bei diesen Lehrveranstaltungen das Ausmaß der Anrechnung auf die Lehrverpflichtung allgemein durch Verordnung oder im Einzelfall zu bestimmen.
+§ 6. Soweit für einzelne Unterrichtsgegenstände lehrplanmäßig nicht die Erteilung wöchentlicher Unterrichtsstunden (Wochenstunden), sondern
+- 1. nur die Abhaltung von Exkursionen oder tageweisen Lehrveranstaltungen oder
+- 2. Fernunterricht
+vorgesehen ist, hat der zuständige Bundesminister im Einvernehmen mit dem Bundesminister für Finanzen unter Bedachtnahme auf die Inanspruchnahme des Lehrers bei diesen Lehrveranstaltungen das Ausmaß der Anrechnung auf die Lehrverpflichtung allgemein durch Verordnung oder im Einzelfall zu bestimmen.
 
 ## § 7
-<!-- {"label":"§ 7","id":"NOR12095176","since":"1982-02-01","amended_by":"BGBl. Nr. 567/1981"} -->
+<!-- {"label":"§ 7","id":"NOR12107149","since":"1993-07-01","amended_by":"BGBl. Nr. 256/1993"} -->
 
-§ 7. (1) Soweit Unterrichtsgegenstände in den Bestimmungen des § 2 nicht erfaßt sind oder Unterrichtsgegenstände neu eingeführt werden, hat das zuständige Bundesministerium im Einvernehmen mit dem Bundeskanzleramt und dem Bundesministerium für Finanzen das Ausmaß der Lehrverpflichtung für die Unterrichtsgegenstände nach Maßgabe der Belastung des Lehrers im Vergleich zu den im § 2 Abs. 1 genannten Unterrichtsgegenständen durch Verordnung festzusetzen.
+§ 7. (1) Der zuständige Bundesminister hat im Einvernehmen mit dem Bundeskanzler für Unterrichtsgegenstände, die
+- 1. vom § 2 nicht erfaßt sind oder
+- 2. neu eingeführt werden,
+das Ausmaß der Lehrverpflichtung durch Verordnung festzusetzen. Maßgebend hiefür ist die Belastung des Lehrers im Vergleich zur Belastung mit den im § 2 Abs. 1 genannten Unterrichtsgegenständen.
 (2) Bei Verordnungen gemäß Abs. 1 kann von einer Kundmachung im Bundesgesetzblatt abgesehen werden, wenn Unterrichtsgegenstände im Rahmen von Schulversuchen oder Organisationsstatuten (§ 14 Abs. 2 des Privatschulgesetzes, BGBl. Nr. 244/1962) nur an einzelenen Schulen geführt werden oder von Landesschulräten im Rahmen zusätzlicher Lehrplanbestimmungen (§ 6 Abs. 1 des Schulorganisationsgesetzes, BGBl. Nr. 242/1962) vorgesehen werden. In diesem Fall sind solche Verordnungen durch Anschlag in der betreffenden Schule kundzumachen. Sie treten, soweit darin nicht anderes bestimmt ist, mit Ablauf des Tages des Anschlages in der Schule in Kraft. Eine Abschrift einer solchen Verordnung ist, sofern die Schule einem Landesschulrat untersteht, überdies im betreffenden Landesschulrat zur Einsicht aufzulegen.
 (3) Die Einreihung des Unterrichtsgegenstandes "Aktuelle Fachgebiete" an berufsbildenden Lehranstalten sowie die Einreihung der Freigegenstände (Vorlesungen und Seminare) und unverbindlichen Übungen an Pädagogischen Akademien in eine der Lehrverpflichtungsgruppen I bis VI hat im Einzelfall durch das zuständige Bundesministerium nach Maßgabe der Belastung des Lehrers im Vergleich zu den im § 2 Abs. 1 geregelten Unterrichtsgegenständen zu erfolgen.
 
@@ -152,7 +158,7 @@ Bei ganzjährigen Unterrichtsveranstaltungen, die nach dem in der Verordnung BGB
 (3) Eine im öffentlichen Interesse gewährte Lehrpflichtermäßigung ist mit einer anteiligen Minderung der Bezüge höchstens bis zum Ausmaß der Vertretungskosten zu verbinden, wenn und soweit der Lehrer aus der Tätigkeit, die zur Lehrpflichtermäßigung Anlaß gab, Einkünfte bezieht; hievon kann vom zuständigen Bundesministerium im Einvernehmen mit dem Bundeskanzleramt und dem Bundesministerium für Finanzen nur aus wichtigen öffentlichen Interessen abgegangen werden. Das Ausmaß der Vertretungskosten ist nach dem Entgelt eines Vertragslehrers der der Verwendungsgruppe des vertretenen Lehrers entsprechenden Entlohnungsgruppe des Entlohnungsschemas II L zu berechnen.
 
 ## § 9
-<!-- {"label":"§ 9","id":"NOR12106573","since":"1993-02-01","amended_by":"BGBl. Nr. 873/1992"} -->
+<!-- {"label":"§ 9","id":"NOR12107150","since":"1993-07-01","amended_by":"BGBl. Nr. 256/1993"} -->
 
 Einrechnung von Nebenleistungen
 § 9. (1) Die mit der Führung der Klassenvorstandsgeschäfte (Ordinariat) verbundene zusätzliche Belastung des Lehrers wird in die Lehrverpflichtung als eine Wochenstunde der Lehrverpflichtungsgruppe II eingerechnet.
@@ -171,7 +177,10 @@ Schüler, rund 5000 Bände, wöchentliche Öffnungszeit: neun Stunden),
 - 3. als neun Wochenstunden der Lehrverpflichtungsgruppe II die Betreuung einer Schulbibliothek der Größenklasse III (über 1000 Schüler, rund 10000 Bände, wöchentliche Öffnungszeit: 13,5 Stunden).
 An Schulen, an denen einem Lehrer eine Einrechnung nach diesem Absatz gebührt, ist eine Einrechnung gemäß Abs. 2 lit. a in Verbindung mit Anlage 7 Abschnitt A Z 1,2 oder 3 unzulässig.
 (2b) Eine Bestellung zur Unterstützung des Schulleiters (Abs. 2 lit. d) ist nur an höheren oder selbständig geführten mittleren Schulen zulässig, die mindestens acht Klassen aufweisen und an denen weder Direktor-Stellvertreter noch Abteilungsvorstande vorgesehen sind. Eine solche Bestellung ist weiters zulässig an Bildungsanstalten für Kindergartenpädagogik und für Erzieher, wenn diese Anstalten mindestens acht Klassen aufweisen. Die Bestellung mehrerer Lehrer an einer Schule ist unzulässig.
-(3) Inwieweit Nebenleistungen, die vom Lehrer außerhalb der mit dem Unterricht verbundenen Pflichten erbracht werden und durch Abs. 1 und 2 nicht erfaßt sind, in die Lehrerverpflichtung eingerechnet werden, hat das zuständige Bundesministerium im Einvernehmen mit dem Bundeskanzleramt und dem Bundesministerium für Finanzen unter Bedachtnahme auf die daraus erwachsende zusätzliche Belastung des Lehrers im Vergleich zu den in Abs. 1 und 2 angeführten Leistungen allgemein durch Verordnung oder im Einzelfall zu bestimmen.
+(3) Inwieweit Nebenleistungen, die
+- 1. vom Lehrer außerhalb der mit dem Unterricht verbundenen Pflichten erbracht werden und
+- 2. durch die Abs. 1 und 2 nicht erfaßt sind,
+in die Lehrverpflichtung eingerechnet werden, hat der zuständige Bundesminister im Einvernehmen mit dem Bundesminister für Finanzen entweder allgemein durch Verordnung oder im Einzelfall zu bestimmen. Maßgebend hiefür ist die aus der Nebenleistung erwachsende zusätzliche Belastung des Lehrers im Vergleich zu den in den Abs. 1 und 2 angeführten Leistungen.
 (4) Für Lehrer der Verwendungsgruppe L PA finden die Abs. 1 bis 3 keine Anwendung.
 (5) Auf Klassenlehrer an allgemeinbildenden Übungsschulen findet Abs. 1 keine Anwendung.
 
@@ -181,7 +190,7 @@ An Schulen, an denen einem Lehrer eine Einrechnung nach diesem Absatz gebührt, 
 § 9a. Die von einem Unterrichtspraktikanten in einem Unterrichtsgegenstand zu haltenden Unterrichtsstunden sind in die Lehrverpflichtung des Lehrers einzurechnen, der mit der Betreuung des Unterrichtspraktikanten im betreffenden Unterrichtsgegenstand betraut ist.
 
 ## § 10
-<!-- {"label":"§ 10","id":"NOR12103804","since":"1988-09-01","amended_by":"BGBl. Nr. 287/1988"} -->
+<!-- {"label":"§ 10","id":"NOR12107151","since":"1993-07-01","amended_by":"BGBl. Nr. 256/1993"} -->
 
 Einrechnung von Erziehertätigkeiten und Aufsichtsführung
 in die Lehrverpflichtung
@@ -198,7 +207,10 @@ auf die Lehrverpflichtung anzurechnen beziehungsweise zu vergüten.
 (7) Für Lehrer ist nach Möglichkeit neben ihrer Erziehertätigkeit eine unterrichtliche Verwendung vorzusehen, wenn sie hiefür die entsprechenden Ernennungserfordernisse erfüllen.
 (8) § 2 Abs. 8 ist mit der Maßgabe anzuwenden, daß für die Berechnung des vollen Ausmaßes der Lehrverpflichtung neben der Unterrichtserteilung auch jene Erziehertätigkeit heranzuziehen ist, die nicht durch die Erzieherzulage nach § 60a des Gehaltsgesetzes 1956 abgegolten wird.
 (9) Die Aufsichtsführung an Tagesschulheimen, offenen Studiersälen und ähnlichen Einrichtungen ist für je zwei tatsächlich gehaltene Stunden als eine Unterrichtsstunde der Lehrverpflichtungsgruppe III auf die Lehrverpflichtung anzurechnen.
-(10) Inwieweit Nebenleistungen, die vom Erzieher außerhalb der gemäß Abs. 1 bis 7 und 9 genannten Leistungen und außerhalb der durch die Erzieherzulage gemäß § 60a des Gehaltsgesetzes 1956 abgegoltenen Leistungen erbracht werden, in die Lehrverpflichtung eingerechnet werden, hat der zuständige Bundesminister im Einvernehmen mit dem Bundeskanzler und dem Bundesminister für Finanzen unter Bedachtnahme auf die daraus erwachsende zusätzliche Belastung des Erziehers im Vergleich zu den im § 9 angeführten Leistungen allgemein durch Verordnung oder im Einzelfall zu bestimmen.
+(10) Inwieweit Nebenleistungen, die vom Erzieher außerhalb
+- 1. der gemäß Abs. 1 bis 7 und 9 genannten Leistungen und
+- 2. der durch die Erzieherzulage gemäß § 60a des Gehaltsgesetzes 1956 abgegoltenen Leistungen
+erbracht werden, in die Lehrverpflichtung eingerechnet werden, hat der zuständige Bundesminister im Einvernehmen mit dem Bundesminister für Finanzen entweder allgemein durch Verordnung oder im Einzelfall zu bestimmen. Maßgebend hiefür ist die aus der Nebenleistung erwachsende zusätzliche Belastung des Erziehers im Vergleich zu den im § 9 angeführten Leistungen.
 
 ## § 11
 <!-- {"label":"§ 11","id":"NOR12105353","since":"1991-02-01","amended_by":"BGBl. Nr. 362/1991"} -->
