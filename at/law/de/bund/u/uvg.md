@@ -19,13 +19,13 @@ language_status: "official"
 § 1. Der Bund hat auf den gesetzlichen Unterhalt minderjähriger Kinder nach diesem Bundesgesetz Vorschüsse zu gewähren.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR40281685","since":"1985-11-07"} -->
+<!-- {"label":"§ 2","id":"NOR12033646","since":"1989-07-01","amended_by":"BGBl. Nr. 162/1989"} -->
 
 **Voraussetzungen**
 § 2. (1) Anspruch auf Vorschüsse haben minderjährige Kinder, die ihren gewöhnlichen Aufenthalt im Inland haben und entweder österreichische Staatsbürger oder staatenlos sind. Hat derjenige, mit dem das Kind im gemeinsamen Haushalt lebt, in Erfüllung seiner Dienstpflicht gegenüber einer inländischen öffentlich-rechtlichen Körperschaft seinen Aufenthalt im Ausland, so ist für die Vollziehung dieses Bundesgesetzes anzunehmen, daß das Kind seinen gewöhnlichen Aufenthalt im Sprengel seines Vormundschafts- oder Pflegschaftsgerichts hat. (BGBl. Nr. 278/1980, Art. I Z 1)
 (2) Ein Anspruch auf Vorschüsse besteht nicht, wenn das Kind
 - 1. mit dem Unterhaltsschuldner im gemeinsamen Haushalt lebt oder
-- 2. auf Grund einer Maßnahme der Jugendwohlfahrtspflege oder der Sozialhilfe in einem Heim oder bei Pflegeeltern untergebracht ist.
+- 2. auf Grund einer Maßnahme der Sozialhilfe oder der vollen Erziehung nach dem öffentlichen Jugendwohlfahrtsrecht in einer Pflegefamilie, in einem Heim oder in einer sonstigen Einrichtung untergebracht ist.
 
 ## § 3
 <!-- {"label":"§ 3","id":"NOR40281686","since":"1985-11-07"} -->
@@ -82,12 +82,12 @@ language_status: "official"
 (BGBl. Nr. 278/1980, Art. I Z 7)
 
 ## § 9
-<!-- {"label":"§ 9","id":"NOR40281688","since":"1985-11-07"} -->
+<!-- {"label":"§ 9","id":"NOR12033653","since":"1989-07-01","amended_by":"BGBl. Nr. 162/1989"} -->
 
 **Vertretung**
 § 9. (1) Wer zur Durchsetzung der Unterhaltsansprüche des Kindes berufen ist, hat dieses auch bei Stellung des Antrags auf Gewährung von Vorschüssen auf den gesetzlichen Unterhalt und in dem gerichtlichen Verfahren darüber zu vertreten.
-(2) Soweit die Bezirksverwaltungsbehörde das Kind nicht ohnedies als Amtsvormund (§ 16 JWG) oder als besonderer Sachwalter (§ 22 JWG, § 198 Abs. 3 ABGB) vertritt, wird sie mit der Zustellung des Beschlusses, mit dem Vorschüsse gewährt werden, an sie von Gesetzes wegen besonderer Sachwalter des Kindes zur Durchsetzung der Unterhaltsansprüche.
-(3) Die Einstellung der Vorschüsse ist kein Grund zur Beendigung der Sachwalterschaft nach Abs. 2. Im Fall der Vorschußgewährung bloß nach § 4 Z 2 oder 3 ist die Bezirksverwaltungsbehörde als besonderer Sachwalter zu entheben, wenn sie zur Durchsetzung des Unterhaltsanspruchs des Kindes nach der Lage des Falles nichts beizutragen vermag. (BGBl. Nr. 278/1980, Art. I Z 8)
+(2) Der Jugendwohlfahrtsträger wird mit der Zustellung des Beschlusses, mit dem Vorschüsse gewährt werden, Sachwalter des minderjährigen Kindes zur Durchsetzung der Unterhaltsansprüche.
+(3) Die Einstellung der Vorschüsse ist kein Grund zur Beendigung der Sachwalterschaft nach Abs. 2. Im Fall der Vorschußgewährung bloß nach § 4 Z 2 oder 3 ist der Jugendwohlfahrtsträger zu entheben, wenn er zur Durchsetzung des Unterhaltsanspruchs des Kindes nach der Lage des Falles nichts beizutragen vermag.
 
 ## § 10
 <!-- {"label":"§ 10","id":"NOR12033654","since":"1985-11-07"} -->
@@ -108,7 +108,7 @@ language_status: "official"
 § 12. Der Unterhaltsschuldner ist nur zu hören, wenn dadurch Zweifel über das Vorliegen der Voraussetzungen geklärt werden können und das Verfahren nicht verzögert wird.
 
 ## § 13
-<!-- {"label":"§ 13","id":"NOR40281689","since":"1985-11-07"} -->
+<!-- {"label":"§ 13","id":"NOR12033657","since":"1989-07-01","amended_by":"BGBl. Nr. 162/1989"} -->
 
 **Bewilligung**
 § 13. (1) In dem Beschluß, mit dem die Vorschüsse bewilligt werden, ist
@@ -116,15 +116,14 @@ language_status: "official"
 - 2. der Zahlungsempfänger zu bezeichnen,
 - 3. die Auszahlung der Vorschüsse durch den Präsidenten des Oberlandesgerichts zu verfügen,
 - 4. dem Unterhaltsschuldner aufzutragen, die der gesetzlichen Regelung der Rückzahlung der Vorschüsse entsprechenden Zahlungen zu leisten, (BGBl. Nr. 278/1980, Art. I Z 9)
-- 5. der Bezirksverwaltungsbehörde als gesetzlichem Vertreter des Kindes, ausgenommen in den Fällen der Vorschußgewährung nach § 4 Z 2 oder 3, aufzutragen, die bevorschußten Unterhaltsbeiträge einzutreiben und, soweit eingebracht, monatlich dem Präsidenten des Oberlandesgerichts zu überweisen, (BGBl. Nr. 278/1980, Art. I Z 9)
+- 5. dem Jugendwohlfahrtssträger als gesetzlichem Vertreter des Kindes, ausgenommen in den Fällen der Vorschußgewährung nach § 4 Z 2 oder 3, aufzutragen, die bevorschußten Unterhaltsbeiträge einzutreiben und, soweit eingebracht, monatlich dem Präsidenten des Oberlandesgerichts zu überweisen,
 - 6. dem Unterhaltsschuldner die Zahlung der Pauschalgebühr nach § 24 binnen 14 Tagen aufzutragen.
 (2) Außerdem ist in dem Beschluß auf die Mitteilungspflicht nach § 21 und die Ersatzpflicht nach § 22 hinzuweisen.
 
 ## § 14
-<!-- {"label":"§ 14","id":"NOR40281690","since":"1985-11-07"} -->
+<!-- {"label":"§ 14","id":"NOR12033658","since":"1989-07-01","amended_by":"BGBl. Nr. 162/1989"} -->
 
-§ 14. Der Beschluß, mit dem die Vorschüsse bewilligt werden, ist dem Kind (§ 9 Abs. 1), der Bezirksverwaltungsbehörde, soweit sie das Kind nicht ohnedies vertritt, dem Unterhaltsschuldner, dem Präsidenten des Oberlandesgerichts und dem Zahlungsempfänger zuzustellen.
-(BGBl. Nr. 278/1980, Art. I Z 10)
+§ 14. Der Beschluß, mit dem die Vorschüsse bewilligt werden, ist dem Kind, dem Jugendwohlfahrtsträger, soweit er das Kind nicht ohnedies vertritt, dem Unterhaltsschuldner, dem Präsidenten des Oberlandesgerichts und dem Zahlungsempfänger zuzustellen.
 
 ## § 15
 <!-- {"label":"§ 15","id":"NOR40281691","since":"1985-11-07"} -->
@@ -215,20 +214,19 @@ language_status: "official"
 § 25. Ansprüche auf Vorschüsse nach diesem Bundesgesetz können durch Pfändung, Verpfändung oder Abtretung nicht übertragen werden.
 
 ## § 26
-<!-- {"label":"§ 26","id":"NOR40281696","since":"1988-01-01","amended_by":"BGBl. Nr. 645/1987"} -->
+<!-- {"label":"§ 26","id":"NOR12033670","since":"1989-07-01","amended_by":"BGBl. Nr. 162/1989"} -->
 
 **Rückzahlung der Vorschüsse**
 § 26. (1) Vorschüsse nach den §§ 3 und 4 Z 1, 4 und 5 hat das Kind insoweit zurückzuzahlen, als diese Beträge vom Unterhaltsschuldner hereingebracht werden.
-(2) Der Unterhaltsschuldner hat ab Zustellung des Beschlusses an ihn die Unterhaltsbeiträge an die Bezirksverwaltungsbehörde zu zahlen.
+(2) Der Unterhaltsschuldner hat ab Zustellung des Beschlusses an ihn die Unterhaltsbeiträge an den Jugendwohlfahrtsträger zu zahlen.
 (3) Die Pflicht des Unterhaltsschuldners zur Leistung der Unterhaltsbeiträge verjährt insoweit nicht, als auf sie Vorschüsse gewährt worden sind.
 
 ## § 27
-<!-- {"label":"§ 27","id":"NOR40281699","since":"1985-11-07"} -->
+<!-- {"label":"§ 27","id":"NOR12033671","since":"1989-07-01","amended_by":"BGBl. Nr. 162/1989"} -->
 
-§ 27. (1) Aus den hereingebrachten Unterhaltsbeiträgen hat die Bezirksverwaltungsbehörde zunächst die Forderung des Kindes auf laufende Unterhaltsbeiträge, soweit auf sie keine Vorschüsse gewährt werden, dann die Forderung des Kindes auf die innerhalb von sechs Monaten vor der Stellung des Antrags auf Vorschußgewährung fällig gewordenen Unterhaltsbeiträge, weiter die Forderung des Bundes auf Rückzahlung der Vorschüsse und schließlich die Forderung des Kindes auf sonstige rückständige Unterhaltsbeiträge zu befriedigen.
-(2) Die Bezirksverwaltungsbehörde hat die von ihr hereingebrachten Unterhaltsbeiträge, soweit aus ihnen die Forderung des Bundes auf Rückzahlung der Vorschüsse zu befriedigen ist, monatlich dem Präsidenten des Oberlandesgerichts samt einer den Unterhaltsschuldner betreffenden Aufstellung zu überweisen. Sind die gewährten Vorschüsse zur Gänze zurückgezahlt oder ist die gesetzliche Vertretung der Bezirksverwaltungsbehörde beendet, so hat diese eine Schlußabrechnung zu verfassen und dem Präsidenten des Oberlandesgerichts zu übersenden.
-(3) Nimmt der Präsident des Oberlandesgerichts wahr, daß die Bezirksverwaltungsbehörde ihre Pflicht zur Einbringung der bevorschußten Unterhaltsbeiträge ungenügend erfüllt, so hat er das Vormundschafts- oder Pflegschaftsgericht zu benachrichtigen.
-(BGBl. Nr. 278/1980, Art. I Z 17)
+§ 27. (1) Aus den hereingebrachten Unterhaltsbeiträgen hat der Jugendwohlfahrtsträger zunächst die Forderung des Kindes auf laufende Unterhaltsbeiträge, soweit auf sie keine Vorschüsse gewährt werden, dann die Forderung des Kindes auf die innerhalb von sechs Monaten vor der Stellung des Antrags auf Vorschußgewährung fällig gewordenen Unterhaltsbeiträge, weiter die Forderung des Bundes auf Rückzahlung der Vorschüsse und schließlich die Forderung des Kindes auf sonstige rückständige Unterhaltsbeiträge zu befriedigen.
+(2) Der Jugendwohlfahrtsträger hat die von ihm hereingebrachten Unterhaltsbeiträge, soweit aus ihnen die Forderung des Bundes auf Rückzahlung der Vorschüsse zu befriedigen ist, monatlich dem Präsidenten des Oberlandesgerichts samt einer den Unterhaltsschuldner betreffenden Aufstellung zu übermitteln. Sind die gewährten Vorschüsse zur Gänze zurückgezahlt oder ist die gesetzliche Vertretung des Jugendwohlfahrtsträgers beendet, so hat dieser dem Präsidenten des Oberlandesgerichts eine Schlußabrechnung zu übersenden.
+(3) Nimmt der Präsident des Oberlandesgerichts wahr, daß der Jugendwohlfahrtsträger ihre Pflicht zur Einbringung der bevorschußten Unterhaltsbeiträge ungenügend erfüllt, so hat er das Vormundschafts- oder Pflegschaftsgericht zu benachrichtigen.
 
 ## § 28
 <!-- {"label":"§ 28","id":"NOR12033672","since":"1985-11-07"} -->
@@ -247,20 +245,19 @@ language_status: "official"
 (BGBl. Nr. 278/1980, Art. I Z 17)
 
 ## § 30
-<!-- {"label":"§ 30","id":"NOR40281700","since":"1985-11-07"} -->
+<!-- {"label":"§ 30","id":"NOR12033674","since":"1989-07-01","amended_by":"BGBl. Nr. 162/1989"} -->
 
 **Übergang der Unterhaltsforderungen auf den Bund**
-§ 30. Mit Beendigung der gesetzlichen Vertretung der Bezirksverwaltungsbehörde gehen die noch nicht eingebrachten Unterhaltsforderungen des Kindes von Gesetzes wegen für die Zeit, für die die Vorschüsse bewilligt worden sind, und im Ausmaß der noch nicht zurückgezahlten Vorschüsse auf den Bund über; die Unterhaltsbeiträge sind bis zur Höhe der gewährten Vorschüsse an den Präsidenten des Oberlandesgerichts zu erbringen; sonst geleistete Zahlungen befreien nicht von der Schuld.
+§ 30. Mit Beendigung der gesetzlichen Vertretung des Jugendwohlfahrtsträgers gehen die noch nicht eingebrachten Unterhaltsforderungen des Kindes von Gesetzes wegen für die Zeit, für die die Vorschüsse bewilligt worden sind, und im Ausmaß der noch nicht zurückgezahlten Vorschüsse auf den Bund über; die Unterhaltsbeiträge sind bis zur Höhe der gewährten Vorschüsse an den Präsidenten des Oberlandesgerichts zu erbringen; sonst geleistete Zahlungen befreien nicht von der Schuld.
 
 ## § 31
-<!-- {"label":"§ 31","id":"NOR40281701","since":"1985-11-07"} -->
+<!-- {"label":"§ 31","id":"NOR12033675","since":"1989-07-01","amended_by":"BGBl. Nr. 162/1989"} -->
 
 **Eintreibung durch den Bund**
 § 31. (1) Soweit der Unterhaltsschuldner keine schuldbefreienden Zahlungen leistet, hat der Präsident des Oberlandesgerichts die Forderung zwangsweise hereinzubringen.
-(2) Der Bund tritt von Gesetzes wegen mit Beendigung der gesetzlichen Vertretung durch die Bezirksverwaltungsbehörde bis zur Höhe der gewährten Vorschüsse in anhängige Exekutions-, Konkurs- oder Ausgleichsverfahren gegen den Unterhaltsschuldner sowie in einen allenfalls anhängigen Rechtsstreit gegen den Drittschuldner anstelle des Kindes ein.
+(2) Der Bund tritt von Gesetzes wegen mit Beendigung der gesetzlichen Vertretung durch den Jugendwohlfahrtsträger bis zur Höhe der gewährten Vorschüsse in anhängige Exekutions-, Konkurs- oder Ausgleichsverfahren gegen den Unterhaltsschuldner sowie in einen allenfalls anhängigen Rechtsstreit gegen den Drittschuldner anstelle des Kindes ein.
 (3) Führen sowohl der Bund als auch das Kind, dieses wegen einer nicht auf den Bund übergegangenen Unterhaltsforderung, auf denselben Gegenstand Exekution, so gilt für die Befriedigung ihrer Forderungen die Rangordnung des § 27 Abs. 1.
 (4) Der Präsident des Oberlandesgerichts kann die Finanzprokuratur ersuchen, den Bund in gerichtlichen Verfahren zu vertreten.
-(BGBl. Nr. 278/1980, Art. I Z 18)
 
 ## § 31a
 <!-- {"label":"§ 31a","id":"NOR12033676","since":"1985-11-07"} -->
@@ -269,9 +266,9 @@ language_status: "official"
 (BGBl. Nr. 278/1980, Art. I Z 19)
 
 ## § 32
-<!-- {"label":"§ 32","id":"NOR40281702","since":"1985-11-07"} -->
+<!-- {"label":"§ 32","id":"NOR12033677","since":"1989-07-01","amended_by":"BGBl. Nr. 162/1989"} -->
 
-§ 32. Die Träger der Sozialversicherung und die Arbeitgeber des Unterhaltsschuldners haben dem Präsidenten des Oberlandesgerichts, gegebenenfalls der Finanzprokuratur, bei der Einbringung der Unterhaltsforderungen in der im § 3 Abs. 5 und 6 JWG bezeichneten Weise Hilfe zu leisten.
+§ 32. Der Präsident des Oberlandesgerichts hat die im § 183 AußStrG dem Gericht eingeräumten Auskunftsrechte, ausgenommen das in dessen Abs. 2 letzter Satz genannte Recht.
 
 ## § 33
 <!-- {"label":"§ 33","id":"NOR12033678","since":"1985-11-07"} -->
@@ -285,14 +282,27 @@ language_status: "official"
 **Örtliche Zuständigkeit des Oberlandesgerichts**
 § 34. Als das in diesem Bundesgesetz genannte Oberlandesgericht ist dasjenige zuständig, in dessen Sprengel das Vormundschafts- oder Pflegschaftsgericht liegt.
 
+## § 34a
+<!-- {"label":"§ 34a","id":"NOR12033680","since":"1989-07-01","amended_by":"BGBl. Nr. 162/1989"} -->
+
+**Automationsunterstützter Datenverkehr**
+§ 34a. (1) Zum Zweck der Aus- und Rückzahlung der Unterhaltsvorschüsse dürfen folgende Daten zwischen den Präsidenten der Oberlandesgerichte und den Jugendwohlfahrtsträgern mittels maschinell lesbarer Datenträger oder im Weg der Datenfernverarbeitung übermittelt werden:
+- 1. die Bezeichnung des Falles,
+- 2. Name, Geburtsdatum, Geburtsort, Beruf und Anschrift des Kindes, des Zahlungsempfängers, des gesetzlichen Vertreters, der Pflegeperson und des Unterhaltsschuldners sowie dessen Sozialversicherungsnummer,
+- 3. die Bezeichnung des Vorganges, die Höhe des Betrages und der jeweils aushaftende Vorschußbetrag.
+(2) Zur Übermittlung nach dem Abs. 1 kann das Bundesrechenamt herangezogen werden.
+
 ## § 35
 <!-- {"label":"§ 35","id":"NOR12033681","since":"1985-11-07"} -->
 
 § 35. (Entfällt samt Überschrift; Art. III der Kundmachung)
 
 ## § 36
-<!-- {"label":"§ 36","id":"NOR12033682","since":"1985-11-07"} -->
+<!-- {"label":"§ 36","id":"NOR40281987","since":"1989-07-01","amended_by":"BGBl. Nr. 162/1989"} -->
 
 **Vollziehung**
-§ 36. Mit der Vollziehung dieses Bundesgesetzes ist der Bundesminister für Justiz betraut; er hat bei der Vollziehung des § 17 Abs. 1 und des § 33 im Zusammenwirken mit dem Bundesminister für Familie, Jugend und Konsumentenschutz und mit dem Bundesminister für Finanzen vorzugehen.
-(BGBl. Nr. 617/1983, Art. III Z 2)
+§ 36. (1) Mit der Vollziehung dieses Bundesgesetzes ist, soweit Abs. 2 nicht anderes bestimmt, der Bundesminister für Justiz betraut.
+(2) Mit der Vollziehung sind betraut:
+- 1. des § 17 Abs. 1 und des § 33 der Bundesminister für Justiz im Zusammenwirken mit dem Bundesminister für Umwelt, Jugend und Familie und mit dem Bundesminister für Finanzen,
+- 2. des § 32 hinsichtlich der Auskunftserteilung durch die Träger der Sozialversicherung der Bundesminister für Arbeit und Soziales im Einvernehmen mit dem Bundesminister für Justiz und
+- 3. des § 34a Abs. 2 der Bundesminister für Justiz im Einvernehmen mit dem Bundesminister für Finanzen.
