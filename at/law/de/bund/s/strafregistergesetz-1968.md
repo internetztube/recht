@@ -138,18 +138,10 @@ Gemeinsame Bestimmungen für Auskünfte und Bescheinigungen
 "Im Strafregister scheint keine Verurteilung auf."
 
 ## § 12
-<!-- {"label":"§ 12","id":"NOR12027824","since":"1975-01-01","amended_by":"BGBl. Nr. 797/1974"} -->
-
-Mitteilungen über Verurteilungen, die in Strafregisterauskünfte
-nicht mehr aufgenommen werden
-§ 12. (1) Die Bundespolizeidirektion Wien hat das Gericht, das in erster Instanz erkannt hat, zu benachrichtigen, wenn eine Verurteilung als getilgt (§ 2 Abs. 1 Z. 4 lit. m und § 11) in Strafregisterauskünfte nicht mehr aufgenommen wird.
-(2) Das Gericht, das in erster Instanz erkannt hat, hat die Mitteilung der Bundespolizeidirektion Wien (Abs. 1) auf der Urschrift des Straferkenntnisses anzumerken.
-
-## § 12a
-<!-- {"label":"§ 12a","id":"NOR12027825","since":"1975-01-01","amended_by":"BGBl. Nr. 797/1974"} -->
+<!-- {"label":"§ 12","id":"NOR12039007","since":"1997-03-01","amended_by":"BGBl. Nr. 762/1996"} -->
 
 Löschung von Strafregisterdaten
-§ 12a. Nach Ablauf von zwei Jahren nach Eintritt der Tilgung sind die die getilgte Verurteilung und den Verurteilten betreffenden Daten im Strafregister zu löschen.
+§ 12. Nach Ablauf von zwei Jahren nach Eintritt der Tilgung sind die die getilgte Verurteilung und den Verurteilten betreffenden Daten im Strafregister zu löschen.
 
 ## § 13
 <!-- {"label":"§ 13","id":"NOR12027826","since":"1975-01-01","amended_by":"BGBl. Nr. 797/1974"} -->
