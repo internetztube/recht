@@ -212,11 +212,11 @@ Pfändung, Verpfändung und Übertragung
 (2) Im Falle der Pfändung, Verpfändung bzw. Übertragung gemäß Abs. 1, bei denen der Insolvenz-Ausfallgeld-Fonds Drittschuldner ist, sind die diesbezüglichen Urkunden oder gerichtlichen Entscheidungen der nach § 5 Abs. 1 bis 3 zuständigen Geschäftsstelle als anweisende Stelle im Sinne des § 295 der Exekutionsordnung zuzustellen.
 
 ## § 9
-<!-- {"label":"§ 9","id":"NOR12098259","since":"1984-01-01","amended_by":"BGBl. Nr. 613/1983"} -->
+<!-- {"label":"§ 9","id":"NOR40019651","since":"2003-01-01","amended_by":"BGBl. I Nr. 88/2001"} -->
 
 Widerruf und Rückforderung
 § 9. (1) Sofern der Bezug von Insolvenz-Ausfallgeld oder einem Vorschuß darauf durch unwahre Angaben oder durch Verschweigung maßgebender Tatsachen herbeigeführt wurde oder der Empfänger erkennen mußte, daß die Zahlung nicht oder nicht in dieser Höhe gebührte, ist die zu Unrecht bezogene Leistung mit Bescheid zu widerrufen und rückzufordern.
-(2) Ausfertigungen der Bescheide nach Abs. 1 sind auch dem Arbeitgeber (ehemaligen Arbeitgeber), im Falle eines Konkursverfahrens dem Masseverwalter, und dem Insolvenz-Ausfallgeld-Fonds sowie der Finanzprokuratur zuzustellen.
+(2) Ausfertigungen der Bescheide nach Abs. 1 sind auch dem Arbeitgeber (ehemaligen Arbeitgeber) und im Falle eines Konkursverfahrens dem Masseverwalter zuzustellen.
 
 ## § 10
 <!-- {"label":"§ 10","id":"NOR40019652","since":"2001-08-01","amended_by":"BGBl. I Nr. 88/2001"} -->
@@ -232,7 +232,7 @@ Widerruf und Rückforderung
 (3) Ist jedoch der Anspruch nach Abs. 1 auf den Insolvenz-Ausfallgeld-Fonds übergegangen, so ist ein Zugriff auf künftiges Vermögen, das der Arbeitgeber nach der Aufhebung des Konkurses erworben hat, insoweit ausgeschlossen. Das gleiche gilt sinngemäß in den im § 1 Abs. 1 Z 1 bis 6 angeführten Fällen, jedoch nicht, wenn die nach dem Zwangsausgleich oder Ausgleich dem Insolvenz-Ausfallgeld-Fonds zustehenden Zahlungen einschließlich solcher allenfalls noch aushaftender Masse- bzw. bevorrechteter Forderungen (Geschäftsführungsforderungen) noch nicht erfolgt sind. Wird der Arbeitgeber bzw. dessen Organ im Zusammenhang mit der Insolvenz nach § 1 allerdings wegen schweren Betruges (§ 147 StGB), wegen gewerbsmäßigen Betruges (§ 148 StGB), wegen betrügerischer Krida (§ 156 StGB), wegen Schädigung fremder Gläubiger (§ 157 StGB) oder wegen Begünstigung eines Gläubigers (§ 158 StGB) verurteilt, so ist der Insolvenz-Ausfallgeld-Fonds berechtigt, zur Hereinbringung der auf ihn übergegangenen und nicht hereingebrachten Forderungen auf das Vermögen des Verurteilten zu greifen.
 
 ## § 12
-<!-- {"label":"§ 12","id":"NOR40019653","since":"2001-08-01","amended_by":"BGBl. I Nr. 88/2001"} -->
+<!-- {"label":"§ 12","id":"NOR40036139","since":"2003-01-01","amended_by":"BGBl. I Nr. 158/2002"} -->
 
 Aufbringung der Mittel und Deckung des Aufwandes
 § 12. (1) Die Mittel des Insolvenz-Ausfallgeld-Fonds (§ 13) werden bestritten aus:
@@ -299,7 +299,7 @@ Vertretung von Anspruchsberechtigten
 (2) Der im Abs. 1 genannte Pauschalbetrag ist mit Wirkung ab 1. Jänner des Jahres 2003 und jedes darauffolgenden Jahres mit der Aufwertungszahl (§ 108a ASVG) des jeweiligen Kalenderjahres zu vervielfachen und kaufmännisch auf einen vollen Eurobetrag zu runden. Der neue Pauschalbetrag gilt hinsichtlich der in diesem Kalenderjahr vertretenen Anspruchsberechtigten.
 
 ## § 13d
-<!-- {"label":"§ 13d","id":"NOR40033121","since":"2002-07-11","amended_by":"BGBl. I Nr. 100/2002"} -->
+<!-- {"label":"§ 13d","id":"NOR40047270","since":"2003-01-01","amended_by":"BGBl. I Nr. 128/2003"} -->
 
 Beiträge nach dem Betrieblichen Mitarbeitervorsorgegesetz
 § 13d. (1) Für die vom Arbeitgeber zu leistenden Beiträge gemäß § 6 Abs. 1 des Betrieblichen Mitarbeitervorsorgegesetzes (BMVG), BGBl. I Nr. 100/2002, oder nach gleichartigen österreichischen Rechtsvorschriften gilt § 13a Abs. 1 bis 4 mit der Maßgabe, dass an die Stelle der Dienstnehmerbeitragsanteile zur gesetzlichen Sozialversicherung die MV-Kassenbeiträge treten.
