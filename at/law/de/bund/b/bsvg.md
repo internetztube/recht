@@ -103,6 +103,22 @@ genannten Personen nur, wenn sie das 15. Lebensjahr vollendet haben.
 - 2. die im § 2 Abs. 1 Z 2 genannten Personen für die Dauer eines Präsenz- oder Ausbildungsdienstes auf Grund der Bestimmungen des Wehrgesetzes 1990, BGBl. Nr. 305, sofern nicht im Zeitpunkt des Antrittes des Präsenz- oder Ausbildungsdienstes ein Ausnahmegrund gemäß § 5 gegeben war;
 - 3. BezieherInnen von Kinderbetreuungsgeld nach dem Kinderbetreuungsgeldgesetz (KBGG), BGBl. I Nr. 103/2001, wenn nach § 28 KBGG die Sozialversicherungsanstalt der Bauern zuständig ist.
 
+## § 4a
+<!-- {"label":"§ 4a","id":"NOR40120828","since":"2005-01-01","amended_by":"BGBl. I Nr. 62/2010"} -->
+
+**Teilversicherung in der Pensionsversicherung**
+§4a. (1) In der Pensionsversicherung sind überdies pflichtversichert:
+- 1. Personen, die nach dem Wehrgesetz2001
+  - a) Präsenz- oder Ausbildungsdienst leisten,
+  - b) Präsenzdienst als Zeitsoldat mit einem Verpflichtungszeitraum von mindestens einem Jahr leisten,
+wenn sie zuletzt nach diesem Bundesgesetz, nicht jedoch nach dem ASVG, GSVG oder FSVG pensionsversichert waren und nicht unter §8 Abs.1 Z5 ASVG fallen;
+- 2. Personen, die auf Grund des Zivildienstgesetzes ordentlichen oder außerordentlichen Zivildienst oder einen Auslandsdienst nach §12b des Zivildienstgesetzes leisten, wenn sie zuletzt nach diesem Bundesgesetz, nicht jedoch nach dem ASVG, GSVG oder FSVG pensionsversichert waren;
+- 3. Personen, die Übergangsgeld nach diesem Bundesgesetz beziehen, wenn sie nicht nach §2 Abs.6 pflichtversichert sind;
+- 4. Personen, die ihr Kind (§107a Abs.2) in den ersten 48 Kalendermonaten nach der Geburt oder im Fall einer Mehrlingsgeburt ihre Kinder in den ersten 60 Kalendermonaten nach der Geburt tatsächlich und überwiegend im Sinne des §107a Abs.4 bis 7 im Inland erziehen, wenn sie zuletzt nach diesem Bundesgesetz, nicht jedoch nach dem ASVG, GSVG oder FSVG pensionsversichert waren.
+(2) Abs.1 Z1, 2 und 4 ist nicht auf Personen in einem pensionsversicherungsfreien Dienstverhältnis (§308 Abs.2 ASVG) anzuwenden, die
+- 1. nach dem 31.Dezember 1954 geboren sind und vor dem 1.Jänner 2005 in das pensionsversicherungsfreie Dienstverhältnis aufgenommen wurden;
+- 2. nach dem 31.Dezember 2004 oder nach §136b des BeamtenDienstrechtsgesetzes1979 in das pensionsversicherungsfreie Dienstverhältnis aufgenommen wurden.
+
 ## § 5
 <!-- {"label":"§ 5","id":"NOR40006015","since":"2000-01-01","amended_by":"BGBl. I Nr. 139/1997"} -->
 
@@ -2878,6 +2894,7 @@ gemäß BGBl. II Nr. 263/2025 für 2026: 708,74 €)
 - b) Beitragsmonate nach dem Allgemeinen Sozialversicherungsgesetz, Ersatzmonate gemäß § 229, § 228 Abs. 1 Z. 1 und 4 bis 6, § 227 Abs. 1 Z 2, 3 und 7 bis 9 des Allgemeinen Sozialversicherungsgesetzes,
 - c) Beitragsmonate nach dem Gewerblichen Sozialversicherungsgesetz, Ersatzmonate gemäß § 116 Abs. 1 Z. 1 und 2 des Gewerblichen Sozialversicherungsgesetzes
 für die Begründung des Anspruches auf einen Ruhe(Versorgungs)genuß bedingt oder unbedingt an, so hat der gemäß Abs. 5 zuständige Versicherungsträger auf Antrag dem Dienstgeber einen Überweisungsbetrag in der Höhe von je 7 v. H. der Berechnungsgrundlage gemäß Abs. 6 für jeden in der Pensionsversorgung bedingt oder unbedingt angerechneten Beitragsmonat und von je 1 v. H. dieser Berechnungsgrundlage für jeden in der Pensionsversorgung bedingt oder unbedingt angerechneten Ersatzmonat zu leisten. Zur Stellung des Antrages ist sowohl der Dienstgeber als auch der Dienstnehmer berechtigt.
+(1a) Wird eine versicherte Person nach dem 31. Dezember 2004 in ein pensionsversicherungsfreies Dienstverhältnis (Abs. 2) aufgenommen und hat der Dienstgeber nach den dienstrechtlichen Vorschriften das ASVG oder das APG anzuwenden, so hat der Versicherungsträger abweichend von Abs. 1 für alle bis zur Aufnahme in das pensionsversicherungsfreie Dienstverhältnis erworbenen Versicherungsmonate (Beitrags- und Ersatzmonate) einen Überweisungsbetrag zu leisten. Dies gilt auch für Bedienstete des Bundes, die nach § 136b des BeamtenDienstrechtsgesetzes 1979 in ein pensionsversicherungsfreies Dienstverhältnis aufgenommen wurden. In den Fällen des § 4a Abs. 2 sind der erste und zweite Satz nicht anzuwenden.
 (2) Als pensionsversicherungsfreies Dienstverhältnis ist jedes Dienstverhältnis im Sinne des § 308 Abs. 2 des Allgemeinen Sozialversicherungsgesetzes anzusehen.
 (3) Ist ein Überweisungsbetrag nach Abs. 1 zu leisten, so hat der zuständige Versicherungsträger dem (der) Versicherten auf Antrag folgende Beiträge, aufgewertet mit dem für das Jahr ihrer Entrichtung geltenden Aufwertungsfaktor, zu erstatten:
 - 1. Beiträge zur Höherversicherung nach diesem Bundesgesetz oder dem ASVG oder dem GSVG, die für Zeiten entrichtet wurden, die vor dem Stichtag nach Abs. 7 liegen, soweit sie nicht nur nach § 118b als entrichtet gelten;
