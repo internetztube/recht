@@ -1,0 +1,492 @@
+---
+title: "MTD-Gesetz"
+short: "MTD-Gesetz"
+type: "bundesgesetze"
+first_published: "BGBl. Nr. 460/1992"
+source_id: "10010701"
+country: "at"
+level: "bund"
+language: "de"
+language_status: "official"
+---
+
+# MTD-Gesetz
+
+## § 1
+<!-- {"label":"§ 1","id":"NOR12135882","since":"1992-09-01"} -->
+
+**1. Abschnitt**
+**Allgemeines**
+§ 1. Die gehobenen medizinisch-technischen Dienste sind:
+- 1. der physiotherapeutische Dienst;
+- 2. der medizinisch-technische Laboratoriumsdienst;
+- 3. der radiologisch-technische Dienst;
+- 4. der Diätdienst und ernährungsmedizinische Beratungsdienst;
+- 5. der ergotherapeutische Dienst,
+- 6. der logopädisch-phoniatrisch-audiologische Dienst;
+- 7. der orthoptische Dienst.
+
+## § 2
+<!-- {"label":"§ 2","id":"NOR12135883","since":"1992-09-01"} -->
+
+Berufsbild
+§ 2. (1) Der physiotherapeutische Dienst umfaßt die eigenverantwortliche Anwendung aller physiotherapeutischen Maßnahmen nach ärztlicher Anordnung im intra- und extramuralen Bereich, unter besonderer Berücksichtigung funktioneller Zusammenhänge auf den Gebieten der Gesundheitserziehung, Prophylaxe, Therapie und Rehabilitation. Hiezu gehören insbesondere mechanotherapeutische Maßnahmen, wie alle Arten von Bewegungstherapie, Perzeption, manuelle Therapie der Gelenke, Atemtherapie, alle Arten von Heilmassagen, Reflexzonentherapien, Lymphdrainagen, Ultraschalltherapie, weiters alle elektro-, thermo-, photo-, hydro- und balneotherapeutischen Maßnahmen sowie berufsspezifische Befundungsverfahren und die Mitwirkung bei elektrodiagnostischen Untersuchungen. Weiters umfaßt er ohne ärztliche Anordnung die Beratung und Erziehung Gesunder in den genannten Gebieten.
+(2) Der medizinisch-technische Laboratoriumsdienst umfaßt die eigenverantwortliche Ausführung aller Laboratoriumsmethoden nach ärztlicher Anordnung, die im Rahmen des medizinischen Untersuchungs-, Behandlungs- und Forschungsbetriebes erforderlich sind. Hiezu gehören insbesondere klinisch-chemische, hämatologische, immunhämatologische, histologische, zytologische, mikrobiologische, parasitologische, mykologische, serologische und nuklearmedizinische Untersuchungen sowie die Mitwirkung bei Untersuchungen auf dem Gebiet der Elektro-Neuro-Funktionsdiagnostik und der Kardio-Pulmonalen-Funktionsdiagnostik.
+(3) Der radiologisch-technische Dienst umfaßt die eigenverantwortliche Ausführung aller radiologisch-technischen Methoden nach ärztlicher Anordnung bei der Anwendung von ionisierenden Strahlen wie diagnostische Radiologie, Strahlentherapie, Nuklearmedizin und anderer bildgebender Verfahren wie Ultraschall und Kernspinresonanztomographie zur Untersuchung und Behandlung von Menschen sowie zur Forschung auf dem Gebiet des Gesundheitswesens.
+(4) Der Diätdienst und ernährungsmedizinische Beratungsdienst umfaßt die eigenverantwortliche Auswahl, Zusammenstellung und Berechnung sowie die Anleitung und Überwachung der Zubereitung besonderer Kostformen zur Ernährung Kranker oder krankheitsverdächtiger Personen nach ärztlicher Anordnung einschließlich der Beratung der Kranken oder ihrer Angehörigen über die praktische Durchführung ärztlicher Diätverordnungen innerhalb und außerhalb einer Krankenanstalt; ohne ärztliche Anordnung die Auswahl, Zusammenstellung und Berechnung der Kost für gesunde Personen und Personengruppen oder Personen und Personengruppen unter besonderen Belastungen (zB Schwangerschaft, Sport) einschließlich der Beratung dieser Personenkreise über Ernährung.
+(5) Der ergotherapeutische Dienst umfaßt die eigenverantwortliche Behandlung von Kranken und Behinderten nach ärztlicher Anordnung durch handwerkliche und gestalterische Tätigkeiten, das Training der Selbsthilfe und die Herstellung, den Einsatz und die Unterweisung im Gebrauch von Hilfsmitteln einschließlich Schienen zu Zwecken der Prophylaxe, Therapie und Rehabilitation; ohne ärztliche Anordnung die Beratungs- und Schulungstätigkeit sowohl auf dem Gebiet der Ergonomie als auch auf dem Gebiet des allgemeinen Gelenkschutzes an Gesunden.
+(6) Der logopädisch-phoniatrisch-audiologische Dienst umfaßt die eigenverantwortliche logopädische Befunderhebung und Behandlung von Sprach-, Sprech-, Stimm- und Hörstörungen sowie audiometrische Untersuchungen nach ärztlicher Anordnung.
+(7) Der orthoptische Dienst umfaßt die eigenverantwortliche Ausführung von vorbeugenden Maßnahmen sowie die Untersuchung, Befunderhebung und Behandlung von Sehstörungen, Schielen, Schwachsichtigkeit und Bewegungsstörungen der Augen nach ärztlicher Anordnung.
+
+## § 3
+<!-- {"label":"§ 3","id":"NOR12135884","since":"1992-09-01"} -->
+
+Berufsberechtigung
+§ 3. (1) Zur berufsmäßigen Ausübung eines bestimmten in diesem Bundesgesetz geregelten gehobenen medizinisch-technischen Dienstes ist berechtigt, wer
+- 1. eigenberechtigt ist,
+- 2. die für die Erfüllung der Berufspflichten notwendige körperliche, geistige und gesundheitliche Eignung und Vertrauenswürdigkeit besitzt und
+- 3. eine Ausbildung an einer medizinisch-technischen Akademie für den entsprechenden gehobenen medizinisch-technischen Dienst erfolgreich absolviert sowie die kommissionelle Diplomprüfung erfolgreich abgelegt hat und dem hierüber ein Diplom ausgestellt wurde.
+(2) Einer Ausbildung gemäß Abs. 1 Z 3 ist gleichgehalten:
+- 1. ein Diplom über eine erfolgreich abgeschlossene Ausbildung an einer medizinisch-technischen Schule für den entsprechenden gehobenen medizinisch-technischen Dienst nach den vor Inkrafttreten dieses Bundesgesetzes geltenden Regelungen des Bundesgesetzes betreffend die Regelung des Krankenpflegefachdienstes, der medizinisch-technischen Dienste und der Sanitätshilfsdienste, BGBl. Nr. 102/1961 (in der Folge: Krankenpflegegesetz) oder
+- 2. eine außerhalb Österreichs erworbene Urkunde über eine erfolgreich absolvierte Ausbildung in der entsprechenden Fachrichtung des gehobenen medizinisch-technischen Dienstes, die gemäß § 6 oder nach den vor Inkrafttreten dieses Bundesgesetzes geltenden Regelungen des Krankenpflegegesetzes als einem österreichischen Diplom gleichwertig anerkannt wurde, nach Erfüllung der im Anerkennungsbescheid vorgeschriebenen Bedingungen.
+
+## § 4
+<!-- {"label":"§ 4","id":"NOR12135885","since":"1992-09-01"} -->
+
+§ 4. (1) Eine Tätigkeit in den gehobenen medizinisch-technischen Diensten darf für den Bereich der Humanmedizin berufsmäßig nur von Personen ausgeübt werden, die nach den Bestimmungen dieses Gesetzes hiezu berechtigt sind. Die Gewerbeordnung 1973, BGBl. Nr. 50/1974, findet auf die berufsmäßige Ausübung der gehobenen medizinischtechnischen Dienste keine Anwendung.
+(2) Personen, die zur Ausübung des medizinisch-technischen Laboratoriumsdienstes oder des radiologisch-technischen Dienstes berechtigt sind, sind befugt, nach ärztlicher Anordnung Blut aus der Vene abzunehmen, wenn sie der (die) verantwortliche Arzt (Ärztin) hiezu ermächtigt hat.
+
+## § 5
+<!-- {"label":"§ 5","id":"NOR12135886","since":"1992-09-01"} -->
+
+§ 5. Personen, die gemäß § 3 zur Ausübung eines gehobenen medizinisch-technischen Dienstes berechtigt sind, ist über Antrag vom Landeshauptmann des Bundeslandes, in dem die Diplomprüfung oder Ergänzungsprüfung (§ 6) abgelegt wurde, ein mit einem Lichtbild versehener Berufsausweis, der die betreffende Berufsbezeichnung (§ 10) enthält, auszustellen. Der Bundesminister für Gesundheit, Sport und Konsumentenschutz hat nähere Bestimmungen über Form und Inhalt der Berufsausweise durch Verordnung festzulegen.
+
+## § 6
+<!-- {"label":"§ 6","id":"NOR12135887","since":"1992-09-01"} -->
+
+Nostrifikation ausländischer Urkunden
+§ 6. (1) Außerhalb Österreichs erworbene Urkunden über eine mit Erfolg abgeschlossene Ausbildung, ausgenommen Sonderausbildungen (§ 32) in den gehobenen medizinisch-technischen Diensten, sind vom Bundesminister für Gesundheit, Sport und Konsumentenschutz als österreichischen Diplomen gleichwertig anzuerkennen, wenn nachgewiesen wird, daß die im Ausland absolvierte Ausbildung die für die Ausübung des entsprechenden Berufes in Österreich notwendigen Kenntnisse, Fähigkeiten und Fertigkeiten vermittelt hat. Hierüber kann erforderlichenfalls ein Sachverständigengutachten einer medizinisch-technischen Akademie für die betreffende Fachrichtung eingeholt werden.
+(2) Die Anerkennung kann an die Bedingung geknüpft werden, daß die im Ausland zurückgelegte Ausbildung durch eine theoretische und/oder praktische Ausbildung an einer medizinisch-technischen Akademie der entsprechenden Fachrichtung ergänzt wird und hierüber kommissionelle Ergänzungsprüfungen mit Erfolg abgelegt werden.
+(3) Weitere im In- oder Ausland erfolgreich absolvierte theoretische und/oder praktische Ausbildungen, die durch Abs. 1 nicht erfaßt sind, können auf Antrag vom Bundesminister für Gesundheit, Sport und Konsumentenschutz im Nostrifikationsverfahren angerechnet werden, wenn die Ausbildungsinhalte und die in der Prüfung nachgewiesenen Fertigkeiten und Kenntnisse gleichwertig sind.
+(4) Wenn die Gleichwertigkeit der ausländischen Urkunden nicht nachgewiesen werden kann, jedoch glaubhaft gemacht wird, daß die im Ausland absolvierte Berufsausbildung in weiten Bereichen einer erfolgreich abgeschlossenen Ausbildung in einem der in diesem Bundesgesetz geregelten Berufe entspricht, kann der Bundesminister für Gesundheit, Sport und Konsumentenschutz statt der Gleichachtung die Zulassung zur kommissionellen Diplomprüfung gemäß § 27 Abs. 2 aussprechen. Gleichzeitig kann er unter Bedachtnahme auf die berufspraktischen Erfordernisse festlegen, welche Gegenstände die kommissionelle Diplomprüfung zu umfassen hat, wobei insbesondere auf die Überprüfung der praktischen Fähigkeiten Bedacht zu nehmen ist.
+(5) Hinsichtlich der Zulassung zur ergänzenden Ausbildung sowie des Ausschlusses von der Ausbildung gilt § 17. Nähere Vorschriften über die Durchführung der Prüfungen, die Wertung der Prüfungsergebnisse und die Voraussetzungen, unter denen eine Prüfung oder die praktische Ausbildung wiederholt werden kann, sind vom Bundesminister für Gesundheit, Sport und Konsumentenschutz im Einvernehmen mit dem Bundesminister für Unterricht und Kunst durch Verordnung zu erlassen.
+(6) Die erfolgreiche Absolvierung der theoretischen und/oder praktischen Ausbildung ist vom Landeshauptmann im Anerkennungsbescheid einzutragen. Die Berechtigung zur Ausübung der entsprechenden beruflichen Tätigkeit entsteht erst mit Eintragung.
+
+## § 7
+<!-- {"label":"§ 7","id":"NOR12135888","since":"1992-09-01"} -->
+
+Berufsausübung
+§ 7. (1) Eine Berufsausübung darf nur
+- 1. im Dienstverhältnis zu einer Krankenanstalt,
+- 2. im Dienstverhältnis zu sonstigen unter ärztlicher Leitung bzw. ärztlicher Aufsicht stehenden Einrichtungen, die der Vorbeugung, Feststellung oder Heilung von Krankheiten oder der Betreuung pflegebedürftiger Personen dienen, oder
+- 3. im Dienstverhältnis zu freiberuflich tätigen Ärzten(Ärztinnen)
+erfolgen.
+(2) Der Diät- und ernährungsmedizinische Beratungsdienst darf auch im Dienstverhältnis zu einem Gast- und Schankgewerbetreibenden ausgeübt werden. Der physiotherapeutische Dienst, der Diät- und ernährungsmedizinische Beratungsdienst, der ergotherapeutische Dienst und der logopädisch-phoniatrisch-audiometrische Dienst dürfen auch im Dienstverhältnis zu sonstigen nicht unter unmittelbarer ärztlicher Leitung oder Aufsicht stehenden Einrichtungen erfolgen, sofern dieser Tätigkeit eine mindestens dreijährige vollbeschäftigte Tätigkeit oder entsprechend längere Tätigkeit auf Teilzeit nach Abs. 1 Z 1 bis 3 vorangeht.
+(3) Freiberuflich dürfen nur
+- 1. der physiotherapeutische Dienst,
+- 2. der Diät- und ernährungsmedizinische Beratungsdienst,
+- 3. der ergotherapeutische Dienst und
+- 4. der logopädisch-phoniatrisch-audiologische Dienst ausgeübt werden. Die freiberufliche Ausübung der in Z 1, 3 und 4 genannten gehobenen medizinisch-technischen Dienste bedarf einer Bewilligung durch den auf Grund des Berufssitzes zuständigen Landeshauptmann. Diese ist zu erteilen, wenn der (die) Bewerber(in) innerhalb der letzten zehn Jahre den betreffenden Beruf befugtermaßen durch drei Jahre vollbeschäftigt oder entsprechend länger bei Teilzeitbeschäftigung in einem Dienstverhältnis gemäß Abs. 1 Z 1 bis 3 ausgeübt hat.
+(4) Die freiberufliche Berufsausübung hat persönlich und unmittelbar zu erfolgen.
+(5) Die Berechtigung zur freiberuflichen Berufsausübung ist zu entziehen, wenn die Berechtigung zur Berufsausübung gemäß § 12 zurückgenommen wird.
+(6) Im Zusammenhang mit der freiberuflichen Ausübung der im Abs. 3 genannten Berufe ist eine dem beruflichen Ansehen abträgliche, insbesondere jede vergleichende, diskriminierende, unsachliche oder marktschreierische Anpreisung oder Werbung verboten.
+
+## § 8
+<!-- {"label":"§ 8","id":"NOR12135889","since":"1992-09-01"} -->
+
+Berufssitz
+§ 8. Für die freiberufliche Ausübung der im § 7 Abs. 3 genannten Dienste ist ein Berufssitz in Österreich erforderlich. Berufssitz ist der Ort, an dem oder von dem aus die freiberufliche Tätigkeit regelmäßig ausgeübt wird. Jede Änderung des Berufssitzes ist dem Landeshauptmann anzuzeigen.
+
+## § 9
+<!-- {"label":"§ 9","id":"NOR12135890","since":"1992-09-01"} -->
+
+Fortbildung bei Ausbildung im Ausland
+§ 9. (1) Personen, die eine außerhalb Österreichs erworbene Urkunde über eine abgeschlossene Ausbildung in einem gehobenen medizinischtechnischen Dienst besitzen, die nicht gemäß § 3 zur Berufsausübung berechtigt, dürfen zur Fortbildung eine unselbständige Tätigkeit in dem entsprechenden gehobenen medizinisch-technischen Dienst mit Bewilligung des Landeshauptmannes bis zur Höchstdauer von zwei Jahren ausüben.
+(2) Die Bewilligung hat unter Bedachtnahme auf die Kenntnisse, Fähigkeiten und Fertigkeiten, die im Ausland vermittelt worden sind, sowie auf die Deutschkenntnisse zu erfolgen. Sie ist auf die Ausübung der Tätigkeit
+- 1. in einer bestimmten Krankenanstalt oder
+- 2. in einer bestimmten sonstigen, unter ärztlicher Leitung oder Aufsicht stehenden Einrichtung, die der Vorbeugung, Feststellung oder Heilung von Krankheiten oder der Betreuung pflegebedürftiger Personen dient, oder
+- 3. bei einem(r) freiberuflich tätigen Arzt(Ärztin)
+zu beschränken.
+
+## § 10
+<!-- {"label":"§ 10","id":"NOR12135891","since":"1992-09-01"} -->
+
+Berufsbezeichnung
+§ 10. (1) Wer zur berufsmäßigen Ausübung der Fachrichtung des gehobenen jeweiligen medizinisch-technischen Dienstes berechtigt ist, hat im Zusammenhang mit der Ausübung seines Berufes die Berufsbezeichnung
+- 1. „Diplomierte Physiotherapeutin'' - „Diplomierter Physiotherapeut'' (§ 1 Abs. 1);
+- 2. „Diplomierte medizinisch-technische Analytikerin'' - „Diplomierter medizinisch-technischer Analytiker'' (§ 1 Abs. 2);
+- 3. „Diplomierte radiologisch-technische Assistentin'' - „Diplomierter radiologisch-technischer Assistent'' (§ 1 Abs. 3);
+- 4. „Diplomierte Diätassistentin und ernährungsmedizinische Beraterin'' - „Diplomierter Diätassistent und ernährungsmedizinischer Berater'' (§ 1 Abs. 4);
+- 5. „Diplomierte Ergotherapeutin'' - „Diplomierter Ergotherapeut'' (§ 1 Abs. 5);
+- 6. „Diplomierte Logopädin'' - „Diplomierter Logopäde'' (§ 1 Abs. 6);
+- 7. „Diplomierte Orthoptistin'' - „Diplomierter Orthoptist'' (§ 1 Abs. 7)
+zu führen.
+(2) Die Führung anderer als durch dieses Bundesgesetz zugelassener Berufsbezeichnungen sowie die Führung gesetzlich zugelassener oder verwechslungsfähiger anderen Berufsbezeichnungen durch hiezu nicht berechtigte Personen ist verboten.
+
+## § 11
+<!-- {"label":"§ 11","id":"NOR12135892","since":"1992-09-01"} -->
+
+Berufspflichten
+§ 11. (1) Personen, die eine Tätigkeit im gehobenen medizinischtechnischen Dienst berufsmäßig ausüben, haben hiebei nach bestem Wissen und Gewissen und unter Beachtung des Fortschritts der fachlichen Erkenntnisse zu handeln. Jede eigenmächtige Heilbehandlung ist zu unterlassen.
+(2) Personen, die eine Tätigkeit im gehobenen medizinischtechnischen Dienst berufsmäßig ausüben, sind zur Verschwiegenheit über alle ihnen in Ausübung ihres Berufes anvertrauten oder bekannt gewordenen Geheimnisse verpflichtet.
+
+## § 12
+<!-- {"label":"§ 12","id":"NOR12135893","since":"1992-09-01"} -->
+
+Zurücknahme der Berufsberechtigung
+§ 12. (1) Der Landeshauptmann hat die Berechtigung zur Ausübung des gehobenen medizinisch-technischen Dienstes zurückzunehmen, wenn hervorkommt, daß die im § 3 genannten Voraussetzungen bereits anfänglich nicht gegeben waren oder weggefallen sind.
+(2) Aus Anlaß der Zurücknahme der Berufsberechtigung gemäß Abs. 1 sind das Diplom, der Berufsausweis und der Berechtigungsbescheid zur freiberuflichen Tätigkeit einzuziehen.
+(3) Wenn späterhin gegen die Wiederaufnahme der Berufsausübung durch Personen, denen die Berechtigung nach Abs. 1 entzogen worden ist, keine Bedenken mehr bestehen, ist die Berechtigung durch den Landeshauptmann wieder zu erteilen und sind die im Abs. 2 genannten Dokumente wieder auszufolgen.
+
+## § 13
+<!-- {"label":"§ 13","id":"NOR12135894","since":"1992-09-01"} -->
+
+**2. Abschnitt**
+**Ausbildung und Prüfung**
+**Medizinisch-technische Akademien**
+§ 13. Zur Ausbildung in den gehobenen medizinisch-technischen Diensten sind medizinisch-technische Akademien für die jeweilige Fachrichtung einzurichten.
+
+## § 14
+<!-- {"label":"§ 14","id":"NOR12135895","since":"1992-09-01"} -->
+
+§ 14. (1) Medizinisch-technische Akademien dürfen nur in Verbindung mit Krankenanstalten errichtet werden, welche die zur praktischen Ausbildung erforderlichen einschlägigen Fachabteilungen besitzen und mit den zur Erreichung des Ausbildungszweckes notwendigen Lehrern(Lehrerinnen) und sonstigem Personal sowie Lehrmitteln ausgestattet sind.
+(2) Die medizinisch-wissenschaftliche Leitung der Akademie obliegt einem(einer) Arzt(Ärztin), der(die) die hiefür erforderliche fachliche Eignung besitzt.
+(3) Die fachspezifische und organisatorische Leitung einschließlich der Dienstaufsicht obliegt einem(einer) hiefür fachlich und pädagogisch geeigneten Direktor(in), der(die) die Berufsberechtigung zur Ausübung des jeweiligen gehobenen medizinisch-technischen Dienstes besitzt und über die notwendige Berufserfahrung verfügt.
+
+## § 15
+<!-- {"label":"§ 15","id":"NOR12135896","since":"1992-09-01"} -->
+
+§ 15. (1) Die Errichtung und Führung einer medizinisch-technischen Akademie bedarf der Bewilligung des Landeshauptmannes.
+(2) Die Bewilligung gemäß Abs. 1 darf nur erteilt werden, wenn
+- 1. die für die Abhaltung des theoretischen und praktischen Unterrichtes erforderlichen Räumlichkeiten und Lehrmittel zur Verfügung stehen,
+- 2. nachgewiesen wird, daß die für die theoretische und praktische Ausbildung erforderlichen Lehrkräfte, die hiezu fachlich und pädagogisch geeignet sind und über die nötige Berufserfahrung verfügen, vorhanden sind,
+- 3. das Erfordernis des § 14 Abs. 1 erfüllt ist und gewährleistet ist, daß die Absolvent(inn)en die erforderlichen Kenntnisse, Erfahrungen und Fertigkeiten erlangen können.
+(3) Eine Bewilligung gemäß Abs. 1 ist zurückzunehmen, wenn die Voraussetzungen des Abs. 2 nicht oder nicht mehr gegeben sind.
+
+## § 16
+<!-- {"label":"§ 16","id":"NOR12135897","since":"1992-09-01"} -->
+
+Aufnahme in eine medizinisch-technische Akademie
+§ 16. (1) Personen, die sich um die Aufnahme in eine medizinischtechnische Akademie bewerben, haben nachzuweisen:
+- 1. die zur Erfüllung der Berufspflichten nötige körperliche, geistige und gesundheitliche Eignung,
+- 2. die Unbescholtenheit,
+- 3. die Reifeprüfung einer allgemeinbildenden höheren Schule, einer berufsbildenden höheren Schule, einer Bildungsanstalt für Kindergartenpädagogik oder eine Bildungsanstalt für Erzieher oder die vor dem Wirksamwerden der diesbezüglichen Bestimmungen des Schulorganisationsgesetzes, BGBl. Nr. 242/1962, an einer Mittelschule oder einer anderen mittleren Lehranstalt abgelegte Reifeprüfung, oder
+- 4. einen in Österreich nostrifizierten, der Reifeprüfung gleichwertigen Abschluß im Ausland, oder
+- 5. ein Diplom im Krankenpflegefachdienst gemäß den Bestimmungen des Krankenpflegegesetzes, oder
+- 6. für die Aufnahme in eine medizinisch-technische Akademie für den physiotherapeutischen Dienst, den medizinisch-technischen Laboratoriumsdienst oder den radiologisch-technischen Dienst ein Diplom über eine erfolgreich abgeschlossene Ausbildung im medizinisch-technischen Fachdienst nach den Bestimmungen des Krankenpflegegesetzes, oder
+- 7. die Studienberechtigungsprüfung für das Studium der Medizin.
+(2) Die Aufnahmewerber(innen) an medizinisch-technischen Akademien für den physiotherapeutischen Dienst, den logopädisch-phoniatrischaudiologischen Dienst oder den orthoptischen Dienst haben die für die jeweilige Berufsausübung erforderliche körperliche Eignung durch einen an der Akademie abzulegenden Eignungstest nachzuweisen.
+(3) Die Aufnahmewerber(innen) an medizinisch-technischen Akademien für den Diätdienst und den ernährungsmedizinischen Beratungsdienst haben fundierte Kenntnisse und Fertigkeiten im Kochen durch einen an der Akademie abzulegenden Eignungstest nachzuweisen.
+
+## § 17
+<!-- {"label":"§ 17","id":"NOR12135898","since":"1992-09-01"} -->
+
+§ 17. (1) Über die Aufnahme der angemeldeten Aufnahmewerber(innen) entscheidet eine Kommission. Diese setzt sich zusammen aus:
+- 1. einem(r) Vertreter(in) des Rechtsträgers der jeweiligen medizinisch-technischen Akademie als Vorsitzenden,
+- 2. den(der) medizinisch-technischen Leiter(in),
+- 3. dem(der) Direktor(in),
+- 4. einem(r) Vertreter(in) der Studierenden an der jeweiligen medizinisch-technischen Akademie und
+- 5. einem(r) Vertreter(in) der gesetzlichen Interessenvertretung der Dienstnehmer.
+(2) Wird die Akademie nicht von einer Gebietskörperschaft geführt, hat der Kommission nach Abs. 1 auch ein(e) Vertreter(in) der gesetzlichen Interessenvertretung der Dienstgeber anzugehören.
+(3) Studierende an den medizinisch-technischen Akademien, die sich während der Ausbildung zur Ausübung des jeweiligen gehobenen medizinisch-technischen Dienstes zu Folge mangelnder körperlicher, geistiger oder gesundheitlicher Eignung oder wegen Nichterreichens des Ausbildungszieles als untauglich erweisen oder wegen solcher strafrechtlicher Verfehlungen rechtskräftig verurteilt worden sind, die eine verläßliche Berufsausübung nicht erwarten lassen, sind vom weiteren Besuch der Akademie auszuschließen. Mit einem Ausschluß ist außerdem bei groben Pflichtverletzungen im Rahmen der theoretischen oder praktischen Ausbildung oder groben Verstößen gegen die Akademieordnung vorzugehen. Der Ausschluß hat durch Bescheid der gemäß § 27 Abs. 2 bestellten Kommission zu erfolgen. Gegen den Bescheid steht die Berufung an den Landeshauptmann offen.
+(4) Die gesundheitliche Eignung der Studierenden ist während der Ausbildungszeit durch jährlich durchzuführende Kontrolluntersuchungen zu überprüfen.
+
+## § 18
+<!-- {"label":"§ 18","id":"NOR12135899","since":"1992-09-01"} -->
+
+**Ausbildung für den physiotherapeutischen Dienst**
+§ 18. Die Ausbildung für den physiotherapeutischen Dienst dauert drei Jahre. Sie umfaßt eine theoretische und praktische Ausbildung insbesondere auf nachstehend angeführten Gebieten:
+- 1. Erste Hilfe und Verbandslehre;
+- 2. Anatomie;
+- 3. Physiologie;
+- 4. Pathologie;
+- 5. Hygiene und Umweltschutz;
+- 6. Chirurgie, Unfallchirurgie, Orthopädie, Innere Medizin, Frauenheilkunde und Geburtshilfe, Kinderheilkunde, Neurologie, Psychiatrie, Intensivmedizin, Sportmedizin, Geriatrie;
+- 7. Physikalische Medizin, sowie Grundlagen der physikalischen Diagnostik;
+- 8. Bewegungslehre einschließlich Biomechanik sowie Trainingslehre und deren Anwendung im Aufbautraining;
+- 9. Mechanotherapie: Bewegungstherapie (Heilgymnastik, Kinesitherapie) mit allen bewegungstherapeutischen Konzepten und Techniken sowie Perzeptionsschulung manuelle Therapie der Gelenke, Atemtherapie, alle Arten von Heilmassagen, Reflexzonentherapien, Lymphdrainagen und Ultraschalltherapie unter besonderer Berücksichtigung der physiotherapeutischen Befunderhebung, der Erstellung der Therapieziele, der Auswahl der Therapiemaßnahmen, deren Durchführung und Evaluierung sowie der Dokumentation, im Hinblick auf den mechanotheraptischen Arbeitsbereich in Prophylaxe, Therapie und Rehabilitation;
+- 10. Praktische Durchführung der Thermo-, Elektro-, Photo-, Hydro- und Balneotherapie und Mitwirkung bei der physikalischen Diagnostik;
+- 11. Anwendung aller physiotherapeutischen Maßnahmen in den Bereichen der Prophylaxe, Therapie und Rehabilitation an Patienten auf den Gebieten Chirurgie, Unfallchirurgie, Orthopädie, Innere Medizin, Frauenheilkunde und Geburtshilfe, Kinderheilkunde, Neurologie, Psychiatrie, Intensivmedizin, Arbeitsmedizin, Sportmedizin, Geriatrie und Onkologie;
+- 12. Körperschulung mit gruppenorientierter Bewegungsarbeit (Saalturnen, Leichtathletik, Spiele, Schwimmen, Schilauf usw.);
+- 13. Methodik der Leitung von körperlichen Übungen für größere Gruppen;
+- 14. Rehabilitation;
+- 15. Grundzüge der Ergotherapie;
+- 16. Berufskunde und Berufsethik;
+- 17. Soziologie und Psychologie;
+- 18. Pädagogik und Gesprächsführung;
+- 19. Grundzüge des Sanitäts-, Arbeits- und Sozialrechtes;
+- 20. Grundzüge der Betriebsführung im Krankenhaus;
+- 21. Elektronische Datenverarbeitung, medizinische Informatik, Statistik und Dokumentation;
+- 22. Medizinisches Englisch;
+- 23. Theoretische und praktische Einführung in die Krankenpflege.
+
+## § 19
+<!-- {"label":"§ 19","id":"NOR12135900","since":"1992-09-01"} -->
+
+**Ausbildung für den medizinisch-technischen Laboratoriumsdienst**
+§ 19. Die Ausbildung für den medizinisch-technischen Laboratoriumsdienst dauert drei Jahre. Sie umfaßt eine theoretische und praktische Ausbildung insbesondere auf nachstehend angeführten Gebieten:
+- 1. Erste Hilfe und Verbandslehre;
+- 2. Anatomie;
+- 3. Physiologie;
+- 4. Pathologie;
+- 5. Hygiene und Umweltschutz;
+- 6. Untersuchungsmethoden im medizinischen Laboratorium;
+- 7. Chemie;
+- 8. Histologie und Histopathologie;
+- 9. Zytologie;
+- 10. Mikrobiologie;
+- 11. Serologie;
+- 12. Hämatologie;
+- 13. Immunhämatologie (Blutgruppenuntersuchungstechnik);
+- 14. Immunologie;
+- 15. Biomedizinische Technik;
+- 16. Physikalischer Strahlenschutz und Grundzüge der Arbeitsmethoden mit radioaktiven Isotopen im medizinischen Laboratorium;
+- 17. Mechanisierte Analytik im medizinischen Laboratorium;
+- 18. Berufskunde und Berufsethik;
+- 19. Psychologie;
+- 20. Grundzüge des Sanitäts-, Arbeits- und Sozialrechtes;
+- 21. Grundzüge der Betriebsführung im Krankenhaus;
+- 22. Elektronische Datenverarbeitung, medizinische Informatik, Statistik und Dokumentation;
+- 23. Medizinisches Englisch;
+- 24. Theoretische und praktische Einführung in die Krankenpflege.
+
+## § 20
+<!-- {"label":"§ 20","id":"NOR12135901","since":"1992-09-01"} -->
+
+**Ausbildung für den radiologisch-technischen Dienst**
+§ 20. Die Ausbildung für den radiologisch-technischen Dienst dauert drei Jahre. Sie umfaßt eine theoretische und praktische Ausbildung insbesondere auf nachstehend angeführten Gebieten:
+- 1. Erste Hilfe und Verbandslehre;
+- 2. Anatomie;
+- 3. Physiologie;
+- 4. Pathologie;
+- 5. Hygiene und Umweltschutz;
+- 6. Chemie, Laborkunde;
+- 7. Grundlagen der Pharmakologie;
+- 8. Strahlenbiologie;
+- 9. Allgemeine Physik;
+- 10. Strahlenphysik;
+- 11. Strahlenschutzausbildung;
+- 12. Allgemeine Photographie;
+- 13. Radiologische Photographie;
+- 14. Projektionslehre;
+- 15. Aufnahmetechnik und Bildanalyse: diagnostische Radiologie, Orthopädie, Pädiatrie, Unfallchirurgie einschließlich intraoperative Aufnahmetechnik;
+- 16. Radiologische Verfahren mit digitaler Bildverarbeitung sowie andere bildgebende Verfahren;
+- 17. Kontrastmittellehre, Vorbereitung und Methodik diagnostischer und interventioneller Verfahren, einschließlich Instrumentenurkunde;
+- 18. Nuklearmedizin, Radiopharmazeutik;
+- 19. Strahlentherapie;
+- 20. Apparatekunde: diagnostische Radiologie, Nuklearmedizin, Strahlentherapie;
+- 21. Berufskunde und Berufsethik;
+- 22. Psychologie;
+- 23. Grundzüge des Sanitäts-, Arbeits- und Sozialrechtes;
+- 24. Grundzüge der Betriebsführung im Krankenhaus;
+- 25. Medizinisches Englisch;
+- 26. Elektronische Datenverarbeitung, medizinische Informatik, Statistik und Dokumentation;
+- 27. Theoretische und praktische Einführung in die Krankenpflege;
+- 28. Qualitätssicherung.
+
+## § 21
+<!-- {"label":"§ 21","id":"NOR12135902","since":"1992-09-01"} -->
+
+**Ausbildung für den Diätdienst und ernährungsmedizinischen Beratungsdienst**
+§ 21. Die Ausbildung für den Diätdienst und ernährungsmedizinischen Beratungsdienst dauert drei Jahre. Sie umfaßt eine theoretische und praktische Ausbildung insbesondere auf nachstehend angeführten Gebieten:
+- 1. Erste Hilfe und Verbandslehre;
+- 2. Anatomie;
+- 3. Physiologie;
+- 4. Patophysiologie;
+- 5. Pathologie;
+- 6. Allgemeine Hygiene und Umweltschutz;
+- 7. Lebensmittelhygiene;
+- 8. Chemie;
+- 9. Ernährungslehre;
+- 10. Ernährung des gesunden Säuglings und Kleinkindes;
+- 11. Lebensmittelkunde;
+- 12. Lebensmittelrecht;
+- 13. Diätetik;
+- 14. Diättherapie im Säuglings- und Kleinkindalter;
+- 15. Energie- und Nährstoffberechnungen;
+- 16. Planung, Auswahl, Gestaltung und Herstellung von Kost für Gesunde und Kranke;
+- 17. Einfache Laboruntersuchungsmethoden;
+- 18. Grundlagen der Betriebswirtschaftslehre, Buchhaltung und Kalkulation;
+- 19. Spezielle Betriebs- und Wirtschaftsführung in der Küche;
+- 20. Grundzüge der Pharmakologie;
+- 21. Theoretische und praktische Grundlagen der Pädagogik, Gesprächsführung sowie Beratungstechnik und Präsentationstechnik;
+- 22. Berufskunde und Berufsethik;
+- 23. Psychologie;
+- 24. Grundzüge des Sanitäts-, Arbeits- und Sozialrechtes;
+- 25. Grundzüge der Betriebsführung im Krankenhaus;
+- 26. Elektronische Datenverarbeitung, medizinische Informatik, Statistik und Dokumentation;
+- 27. Medizinisches Englisch;
+- 28. Theoretische und praktische Einführung in die Krankenpflege.
+
+## § 22
+<!-- {"label":"§ 22","id":"NOR12135903","since":"1992-09-01"} -->
+
+**Ausbildung für den ergotherapeutischen Dienst**
+§ 22. Die Ausbildung für den ergotherapeutischen Dienst dauert drei Jahre. Sie umfaßt eine theoretische und praktische Ausbildung insbesondere auf nachstehend angeführten Gebieten:
+- 1. Erste Hilfe und Verbandslehre;
+- 2. Anatomie;
+- 3. Physiologie;
+- 4. Pathologie;
+- 5. Hygiene und Umweltschutz;
+- 6. Innere Medizin, Chirurgie, Orthopädie, Neurologie, Physikalische Medizin, Pädiatrie, Geriatrie;
+- 7. Psychiatrie;
+- 8. Mechanotherapie und Bewegungslehre;
+- 9. Praktische Übungen in Handfertigkeiten und handwerklichen und gestalterischen Tätigkeiten;
+- 10. Theorie und Praxis der Ergotherapie mit Vorführungen an Patienten auf den Gebieten Innere Medizin, Kinderheilkunde, Chirurgie, Orthopädie, Unfallchirurgie, Neurologie, Psychiatrie und Geriatrie, mit Berücksichtigung der physikalischen Medizin einschließlich der ergotherapeutischen Befunderhebung, der Herstellung und Anpassung von Schienen und Hilfsmitteln;
+- 11. Arbeitsphysiologie und Arbeitsmedizin;
+- 12. Rehabilitation;
+- 13. Psychologie;
+- 14. Berufskunde und Berufsethik;
+- 15. Grundzüge des Sanitäts-, Arbeits- und Sozialrechtes;
+- 16. Grundzüge der Betriebsführung im Krankenhaus;
+- 17. Elektronische Datenverarbeitung, medizinische Informatik, Statistik und Dokumentation;
+- 18. Theoretische und praktische Einführung in die Krankenpflege.
+
+## § 23
+<!-- {"label":"§ 23","id":"NOR12135904","since":"1992-09-01"} -->
+
+**Ausbildung für den logopädisch-phoniatrisch-audiologischen Dienst**
+§ 23. Die Ausbildung für den logopädisch-phoniatrischaudiologischen Dienst dauert drei Jahre. Sie umfaßt eine theoretische und praktische Ausbildung insbesondere auf nachstehend angeführten Gebieten:
+- 1. Erste Hilfe und Verbandslehre;
+- 2. Anatomie;
+- 3. Physiologie;
+- 4. Pathologie;
+- 5. Hygiene und Umweltschutz;
+- 6. Hals-, Nasen- und Ohrenheilkunde;
+- 7. Zahn-, Mund- und Kieferheilkunde;
+- 8. Logopädie;
+- 9. Phoniatrie;
+- 10. Audiologie, Pädaudiologie einschließlich Audiometrie und Hörgerätekunde;
+- 11. Atem-, Stimm- und Sprecherziehung;
+- 12. Logopädische Methodik;
+- 13. Pädagogik und Sonderpädagogik;
+- 14. Neurologie und Psychiatrie;
+- 15. Kinderheilkunde;
+- 16. Neuropsychiatrie des Kindes- und Jugendalters;
+- 17. Linguistik und Phonetik;
+- 18. Grundzüge der Bewegungslehre;
+- 19. Berufskunde und Berufsethik;
+- 20. Psychologie;
+- 21. Grundzüge des Sanitäts-, Arbeits- und Sozialrechtes;
+- 22. Grundzüge der Betriebsführung im Krankenhaus;
+- 23. Elektronische Datenverarbeitung, medizinische Informatik, Statistik und Dokumentation;
+- 24. Medizinisches Englisch;
+- 25. Theoretische und praktische Einführung in die Krankenpflege.
+
+## § 24
+<!-- {"label":"§ 24","id":"NOR12135905","since":"1992-09-01"} -->
+
+**Ausbildung für den orthoptischen Dienst**
+§ 24. Die Ausbildung für den orthoptischen Dienst dauert drei Jahre. Sie umfaßt eine theoretische und praktische Ausbildung insbesondere auf nachstehend angeführten Gebieten:
+- 1. Erste Hilfe und Verbandslehre;
+- 2. Anatomie;
+- 3. Physiologie;
+- 4. Pathologie;
+- 5. Hygiene und Umweltschutz;
+- 6. Physik, insbesondere Optik und Brillenlehre;
+- 7. Gerätekunde und pflege;
+- 8. Formen und Behandlung des Schielens;
+- 9. Theoretische Grundlagen der orthoptischen und pleoptischen Untersuchung und Behandlung;
+- 10. Kinderheilkunde, Pädagogik und Psychologie des Kindes;
+- 11. Grundzüge der Arzneimittellehre;
+- 12. Grundzüge der Anästehsie;
+- 13. Ophthalmologische Untersuchungsmethoden (außer orthoptischen und pleoptischen) einschließlich Perimetrie;
+- 14. Physiologische, optische und praktische Grundlagen der Kontaktlinsenanpassung;
+- 15. Neurologie und Neuroophthalmologie;
+- 16. Theoretische und praktische Grundlagen der Behandlung organisch Sehgeschädigter einschließlich der Anpassung von vergrößernden Sehhilfen;
+- 17. Bilddokumentation;
+- 18. Berufskunde und Berufsethik;
+- 19. Psychologie;
+- 20. Grundzüge des Sanitäts-, Arbeits- und Sozialrechtes;
+- 21. Grundzüge der Betriebsführung im Krankenhaus;
+- 22. Elektronische Datenverarbeitung, medizinische Informatik, Statistik und Dokumentation;
+- 23. Medizinisches Englisch;
+- 24. Theoretische und praktische Einführung in die Krankenpflege.
+
+## § 25
+<!-- {"label":"§ 25","id":"NOR12135906","since":"1992-09-01"} -->
+
+§ 25. Die näheren Bestimmungen über die fachliche Eignung der erforderlichen Lehrer(Lehrerinnen) und des sonstigen Personals, über den Lehrplan, Schülerhöchstzahlen und den Betrieb der medizinischtechnischen Akademien sind vom Bundesminister für Gesundheit, Sport und Konsumentenschutz im Einvernehmen mit dem Bundesminister für Unterricht und Kunst durch Verordnung festzulegen. Hiebei sind insbesondere auch die Ausbildungsbedingungen festzulegen. Die Ausbildungszeit ist so zu begrenzen, daß sie die jeweils gesetzlich festgelegte Normalarbeitszeit nicht überschreitet.
+
+## § 26
+<!-- {"label":"§ 26","id":"NOR12135907","since":"1992-09-01"} -->
+
+Anrechnungen
+§ 26. Hat ein(e) Studierende(r) einer medizinisch-technischen Akademie bereits erfolgreich Prüfungen im Rahmen der Ausbildung in den Krankenpflegefachdiensten oder in einem anderen medizinischtechnischen Dienst oder im Rahmen eines Universitätsstudiums vor nicht mehr als fünf Jahren abgelegt, so sind ihm (ihr) die erwähnten Prüfungen auf die abzulegenden Prüfungen durch den (die) Direktor(in) der medizinisch-technischen Akademie insoweit anzurechnen, als sie nach entsprechendem Inhalt und Umfang gleichwertig sind. Die Anrechnung befreit von der Ablegung der Prüfungen aus den jeweiligen Fächern. Inwieweit solche Prüfungen im einzelnen gleichwertig sind, ist durch Verordnung des Bundesministers für Gesundheit, Sport und Konsumentenschutz festzulegen.
+
+## § 27
+<!-- {"label":"§ 27","id":"NOR12135908","since":"1992-09-01"} -->
+
+**Prüfungen und Diplome**
+§ 27. (1) Zur Beurteilung des Ausbildungserfolges im Rahmen der theoretischen Ausbildung sind während der Ausbildung Prüfungen von den Lehrkräften des betreffenden Unterrichtsfaches abzuhalten, worüber am Ende des jeweiligen Ausbildungsjahres ein Zeugnis auszustellen ist. Darüber hinaus haben sich die Lehrer während der gesamten Ausbildungszeit vom Ausbildungserfolg der Studierenden laufend zu überzeugen.
+(2) Nach Abschluß der Gesamtausbildung ist eine kommissionelle Diplomprüfung vor einer vom Landeshauptmann zu bestellenden Prüfungskommission abzulegen. Zweck der kommissionellen Prüfung ist es festzustellen, ob sich der (die) Studierende, die für die Ausübung der berufsmäßigen Tätigkeit des jeweiligen gehobenen medizinischtechnischen Dienstes erforderlichen Kenntnisse, Fähigkeiten und Fertigkeiten angeeignet hat und in der Lage ist, die berufliche Tätigkeit selbständig und fachgerecht auszuführen.
+
+## § 28
+<!-- {"label":"§ 28","id":"NOR12135909","since":"1992-09-01"} -->
+
+§ 28. Personen, die die Diplomprüfung mit Erfolg abgelegt haben, erhalten ein Diplom. Dieses hat die Tätigkeit, für die es gilt, sowie die der betreffenden Person zukommende Berufsbezeichnung (§ 10) anzuführen.
+
+## § 29
+<!-- {"label":"§ 29","id":"NOR12135910","since":"1992-09-01"} -->
+
+§ 29. Nähere Vorschriften über die Durchführung der Prüfungen, die Wertung des Prüfungsergebnisses und über die Voraussetzungen, unter denen eine Prüfung oder ein Ausbildungsjahr wiederholt werden kann, sowie über die Form und den Inhalt der auszustellenden Zeugnisse und Diplome sind vom Bundesminister für Gesundheit, Sport und Konsumentenschutz im Einvernehmen mit dem Bundesminister für Unterricht und Kunst durch Verordnung zu erlassen.
+
+## § 30
+<!-- {"label":"§ 30","id":"NOR12135911","since":"1992-09-01"} -->
+
+Akademieordnung
+§ 30. (1) Die Leitung der medizinisch-technischen Akademie hat den im Rahmen der Ausbildung durchzuführenden Dienst und Unterrichtsbetrieb durch eine Akademieordnung festzulegen und für deren Einhaltung zu sorgen.
+(2) Die Akademieordnung ist vor Aufnahme des Akademiebetriebes dem Landeshauptmann zur Genehmigung vorzulegen. Wird die Genehmigung innerhalb eines Zeitraumes von drei Monaten nicht untersagt, gilt sie als erteilt.
+
+## § 31
+<!-- {"label":"§ 31","id":"NOR12135912","since":"1992-09-01"} -->
+
+3. Abschnitt
+Fort- und Sonderausbildung
+Fortbildungskurse
+§ 31. (1) Zur Vertiefung der in der Ausbildung erworbenen Kenntnisse und unter Berücksichtigung des Fortschrittes der Entwicklung können Personen, die gemäß § 3 zur Ausübung eines gehobenen medizinisch-technischen Dienstes berechtigt sind, der Fortbildung dienende Lehrkurse besuchen.
+(2) Lehrkurse gemäß Abs. 1 sind dem Landeshauptmann anzuzeigen. Dieser hat die Abhaltung eines Kurses binnen sechs Wochen nach Anzeige zu untersagen, wenn die organisatorischen und fachlichen Voraussetzungen für die Vermittlung einer den jeweiligen Berufserfordernissen entsprechenden Fortbildung nicht gewährleistet sind.
+(3) Über den regelmäßigen Besuch des Lehrkurses ist eine Bestätigung auszustellen.
+(4) Der Bundesminister für Gesundheit, Sport und Konsumentenschutz kann durch Verordnung Richtlinien über den Lehrplan und die Abhaltung der Lehrkurse gemäß Abs. 1 unter Bedachtnahme auf die zu vermittelnden Kenntnisse und auf einen geordneten, zweckmäßigen Kursbetrieb erlassen.
+
+## § 32
+<!-- {"label":"§ 32","id":"NOR12135913","since":"1992-09-01"} -->
+
+Sonderausbildung
+§ 32. (1) Für Personen, die gemäß § 3 zur Ausübung eines medizinisch-technischen Dienstes berechtigt sind, sind zur Erlangung zusätzlicher erforderlicher Kenntnisse, Fähigkeiten und Fertigkeiten für die Ausübung von
+- 1. Spezialaufgaben,
+- 2. Lehr- und Unterrichtstätigkeit und
+- 3. Führungsaufgaben
+Kurse einzurichten. Diese Kurse haben je nach Ausbildungsinhalt unter der Leitung eines diplomierten Angehörigen der gehobenen medizinischtechnischen Dienste oder eines Arztes (einer Ärztin) zu stehen.
+(2) Die Kurse gemäß Abs. 1 bedürfen der Bewilligung des Landeshauptmannes. Die Bewilligung ist zu erteilen, wenn die Voraussetzungen für die Vermittlung der für die Erfüllung der in Abs. 1 genannten Aufgaben und Tätigkeiten gewährleistet sind.
+(3) Nach Abschluß eines Kurses gemäß Abs. 1 ist von einer durch den Landeshauptmann zu bestellenden Kommission eine Prüfung abzunehmen. Über die erfolgreich abgelegte Prüfung ist ein Zeugnis auszustellen.
+(4) Der Bundesminister für Gesundheit, Sport und Konsumentenschutz hat durch Verordnung Richtlinien über den Lehrplan und die Abhaltung der Kurse unter Bedachtnahme auf einen geordneten und zweckmäßigen Kursbetrieb sowie über die Durchführung der Prüfung, die Wertung des Prüfungsergebnisses und über die Voraussetzungen, unter denen eine Prüfung wiederholt werden kann sowie über die Form und den Inhalt der auszustellenden Prüfungszeugnisse zu erlassen.
+
+## § 33
+<!-- {"label":"§ 33","id":"NOR12135914","since":"1992-09-01"} -->
+
+4. Abschnitt
+Strafbestimmungen
+§ 33. Sofern die Tat nicht den Tatbestand einer in die Zuständigkeit der Gerichte fallenden strafbaren Handlung bildet, begeht eine Verwaltungsübertretung und ist mit Geldstrafe bis zu 50 000 S zu bestrafen, wer
+- 1. eine Tätigkeit in den gehobenen medizinisch-technischen Diensten im Bereich der Humanmedizin ausübt, ohne hiezu berechtigt zu sein oder jemanden der hiezu nicht berechtigt ist zu einer derartigen Tätigkeit heranzieht;
+- 2. eine Tätigkeit unter der in diesem Bundesgesetz festgelegten Berufsbezeichnung (§ 10 Abs. 1) ausübt oder eine solche Berufsbezeichnung führt, ohne hiezu berechtigt zu sein;
+- 3. den Bestimmungen des § 10 Abs. 2 oder § 11 zuwiderhandelt.
+
+## § 34
+<!-- {"label":"§ 34","id":"NOR12135915","since":"1992-09-01"} -->
+
+**5. Abschnitt**
+**Schluß- und Übergangsbestimmungen**
+§ 34. Eine bestehende Bewilligung für die Errichtung und Führung einer medizinisch-technischen Schule nach den vor Inkrafttreten dieses Bundesgesetzes geltenden Regelungen des Krankenpflegegesetzes gilt als Bewilligung zur Errichtung und Führung einer medizinischtechnischen Akademie für den entsprechenden gehobenen medizinischtechnischen Dienst, wenn
+- 1. auf Grund dieser Bewilligung während der Jahre 1990 und 1991 tatsächlich ein Jahrgang geführt wurde und
+- 2. der Rechtsträger der Schule dies bis längstens 1. März 1993 dem Landeshauptmann unter Vorlage des Bewilligungsbescheides eines diesem Bundesgesetz entsprechenden Lehrplanes und Angabe des(der) Direktors(Direktorin) und des(der) medizinischwissenschaftlichen Leiters(Leiterin) anzeigt.
+
+## § 35
+<!-- {"label":"§ 35","id":"NOR12135916","since":"1992-09-01"} -->
+
+§ 35. Mit der Vollziehung dieses Bundesgesetzes ist der Bundesminister für Gesundheit, Sport und Konsumentenschutz, hinsichtlich der §§ 6, 25 und 29 im Einvernehmen mit dem Bundesminister für Unterricht und Kunst, betraut.
+
+## § 36
+<!-- {"label":"§ 36","id":"NOR12135917","since":"1992-09-01"} -->
+
+§ 36. Dieses Bundesgesetz tritt mit 1. September 1992 in Kraft.
