@@ -850,18 +850,19 @@ und jedermann die Einsichtnahme in den Bescheid gewährleistet ist.
 § 81. Mit der Vollziehung dieses Bundesgesetzes mit Ausnahme des § 78 ist die Bundesregierung betraut. Mit der Vollziehung des § 78 ist, unbeschadet der Zuständigkeit der Bundesregierung zur Erlassung von Verordnungen auf Grund des § 78 Abs. 2, der Bundesminister für Finanzen betraut.
 
 ## § 82
-<!-- {"label":"§ 82","id":"NOR40007917","since":"2000-06-01","amended_by":"BGBl. I Nr. 29/2000"} -->
+<!-- {"label":"§ 82","id":"NOR40024018","since":"2001-11-28","amended_by":"BGBl. I Nr. 137/2001"} -->
 
 **Inkrafttreten**
 § 82. (1) § 78 Abs. 2 in der Fassung des Bundesgesetzes BGBl. Nr. 866/1992 tritt mit 1. Jänner 1993 in Kraft.
 (2) § 18 Abs. 3 fünfter bis neunter Satz, § 18 Abs. 4 zweiter Satz, § 38a, § 39a Abs. 1 zweiter Satz, § 47, § 51a, § 52 Abs. 2 bis 4, § 53a Abs. 1, § 63 Abs. 5, § 64a Abs. 1, § 67c Abs. 3 sowie die Neubezeichnung der Abs. 4 und 5, § 67d Abs. 2, § 67g, § 67h samt Überschrift, § 68 Abs. 2, § 70 Abs. 3, § 71 Abs. 6, § 73 Abs. 1 und 3, § 76 Abs. 1 zweiter und dritter Satz, § 76 Abs. 5, § 76a, die Überschrift vor § 79b, die Neubezeichnung des § 79b Abs. 1 sowie die Überschrift vor § 80 in der Fassung des Bundesgesetzes BGBl. Nr. 471/1995 treten mit 1. Juli 1995 in Kraft.
 (3) § 79a in der Fassung des Bundesgesetzes BGBl. Nr. 471/1995 tritt mit 1. Jänner 1996 in Kraft. Verordnungen auf Grund des § 79a in der Fassung des Bundesgesetzes BGBl. Nr. 471/1995 können bereits ab dem auf seine Kundmachung folgenden Tag erlassen werden; sie dürfen jedoch frühestens mit dem 1. Jänner 1996 in Kraft gesetzt werden.
 (4) § 63 Abs. 5 in der Fassung des Bundesgesetzes BGBl. Nr. 471/1995 gilt für Bescheide, die nach dem 30. Juni 1995 erlassen werden. § 67c Abs. 3 in der Fassung des Bundesgesetzes BGBl. Nr. 471/1995 gilt für Verwaltungsakte, die nach dem 30. Juni 1995 gesetzt werden.
-(5) § 52 Abs. 3 und § 76 Abs. 1 dritter Satz in der Fassung des Bundesgesetzes BGBl. Nr. 471/1995 treten mit Ablauf des 31. Dezember 2001 außer Kraft.
+(5) (Anm.: aufgehoben durch BGBl. I Nr. 137/2001)
 (6) Die §§ 3 Z 3, 10 Abs. 1, 13 samt Überschrift, 14 samt Überschrift, 18 Abs. 3 und 4, 20, 34 Abs. 2, 35, 36 Abs. 2, 37 zweiter Satz, 39 Abs. 2 und 3, 41 Abs. 1, 42, 43, 44, 44a bis 44g samt Überschrift, 51a bis 51d samt Überschrift, 53a samt Überschrift, 53b samt Überschrift, 56, 59 Abs. 1 erster und zweiter Satz, 61 Abs. 1 zweiter Satz, 61 Abs. 5, 61a, 63 Abs. 2, 64a, 66 Abs. 1 und 2, 67a samt Überschrift, 67b samt Überschrift, der neu bezeichnete § 67c Abs. 3, § 67d samt Überschrift, die Überschrift zu § 67e, die Überschrift zu § 67f, die §§ 67g samt Überschrift, 69 Abs. 2, 71 Abs. 1 Z 2, 71 Abs. 6 zweiter Satz, 73, 76 Abs. 1 erster Satz und 76a in der Fassung des Bundesgesetzes BGBl. I Nr. 158/1998 treten mit 1. Jänner 1999 in Kraft. Die §§ 61 Abs. 5, 67c Abs. 3 und 5, 67f Abs. 3, 67h samt Überschrift sowie die Telekopie-Verordnung, BGBl. Nr. 110/1991, treten mit Ablauf des 31. Dezember 1998 außer Kraft.
 (7) Alle in Vorschriften des Bundes und der Länder enthaltenen Bestimmungen, die von den §§ 13 Abs. 3 bis 8, 14, 18 Abs. 3 und 4, 37 zweiter Satz, 39 Abs. 2 und 3, 42, 43, 44, 44a bis 44g, 59 Abs. 1 erster und zweiter Satz, 61 Abs. 1 zweiter Satz, 63 Abs. 2, 64a, 66 Abs. 1 und 2, 69 Abs. 2, 71 Abs. 1 Z 2, 73 Abs. 2 und 3 und 76 Abs. 1 erster Satz in der Fassung des Bundesgesetzes BGBl. I Nr. 158/1998 abweichen, treten mit Ablauf des 31. Dezember 1998 außer Kraft. Dies gilt nicht, wenn diese Bestimmungen nach dem 30. Juni 1998 kundgemacht worden sind.
 (8) In am 1. Jänner 1999 anhängigen Verfahren gilt § 44f mit der Maßgabe, daß die Behörde ein Schriftstück an mehr als 100 Personen auch dann durch Edikt zustellen kann, wenn diese persönlich verständigt worden sind, daß die Kundmachungen und Zustellungen im Verfahren künftig durch Edikt vorgenommen werden können.
 (9) § 78 Abs. 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 29/2000 tritt mit 1. Juni 2000 in Kraft.
+(10) § 13 Abs. 5, § 16 Abs. 2 letzter Satz, § 18 Abs. 3 letzter Satz, § 34 Abs. 2, § 35, § 51b Z 1 letzter Satz und Z 2 zweiter Satz, § 53a Abs. 2 erster und letzter Satz, § 67d, § 76 Abs. 4 und § 79a Abs. 4 Z 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 137/2001 treten mit 1. Jänner 2002 in Kraft.
 _____________________________________________________________________
 **Anmerkung zu Abs. 7**
 **Etwaige materielle Derogationen von Rechtsvorschriften**
@@ -872,14 +873,10 @@ I. Folgende Rechtsvorschriften des Bundes erscheinen seit dem 1. Jänner 1999 ga
 Eisenbahnenteignungsgesetz
 BGBl. Nr. 71/1954;
 § 12 Abs. 3, die Wortfolge “und ordnet, wenn es ihn zur Ausführung für geeignet erachtet, die Bau- und Enteignungsverhandlung (§ 11) an“;
-50.01.02
-Gewerbeordnung 1994
-BGBl. Nr. 194/1994
-§§ 356 Abs. 3 und 4, 356a, 356d (die Derogationswirkung ist mit 11. 8. 2000 bzw. 1. 9. 2000 aufgehoben, vgl. Z 21.2, 21.3, 22 und 24, BGBl. I Nr. 88/2000);
 50.03.04
 Rohrleitungsgesetz
 BGBl. Nr. 411/1975
-§§ 18 Abs. 3, 19 Abs. 1 erster Satz, 23 zweiter und dritter Satz;
+§§ 18 Abs. 3, 19 Abs. 1 erster Satz, 23 zweiter und dritter Satz (alle §§: die Derogationswirkung ist mit 1. 4. 2002 aufgehoben, vgl. Art. 3 Z 9, 11 und 18, BGBl. I Nr. 151/2001);
 60.03.02/011
 Bundeseinigungsamt-Geschäftsordnung
 BGBl. Nr. 415/1987
@@ -891,7 +888,7 @@ BGBl. Nr. 444/1987
 60.04.11/001
 Heimarbeitskommissions-Rahmengeschäftsordnung
 BGBl. Nr. 223/1954
-§ 34 Abs. 3, insoweit auf § 9 Abs. 3 bis 5 verwiesen wird (die Derogationswirkung ist mit 1. 8. 2001 aufgehoben, vgl. BGBl. II Nr. 270/2001) und § 9 Abs. 3 bis 5 (seit 1. 8. 2001 nunmehr bloß Abs. 3, 4 und 5 zweiter und letzter Satz, vgl. BGBl. II Nr. 270/2001);
+§ 9 Abs. 3, 4 und 5 zweiter und letzter Satz;
 62.01.03
 Ausländerbeschäftigungsgesetz
 BGBl. Nr. 218/1975
@@ -904,10 +901,6 @@ BGBl. Nr. 152/1957
 Heeresversorgungsgesetz
 BGBl. Nr. 27/1964
 § 90 (die Derogationswirkung ist mit 1. 1. 2002 aufgehoben, vgl. Art. 3 Z 32, BGBl. I Nr. 70/2001);
-70.10.01
-Schülerbeihilfengesetz 1983
-BGBl. Nr. 455/1983
-§ 16 Abs. 3 (die Derogationswirkung ist mit 13. 7. 2001 aufgehoben, vgl. Art. 3 Z 7, BGBl. I Nr. 75/2001);
 80.02.02
 Forstgesetz 1975
 BGBl. Nr. 440/1975
@@ -915,7 +908,7 @@ BGBl. Nr. 440/1975
 81.01.01
 Wasserrechtsgesetz 1959
 BGBl. Nr. 215/1959
-§§ 31d Abs. 6, 33b Abs. 10, 33c Abs. 4, 5 und 8, 33f Abs. 4, 104 Abs. 1, 107 Abs. 1 und 2, 110, 111a (§ 33f Abs. 4 und § 31d Abs. 6: die Derogationswirkung ist mit 1. 1. 2001 aufgehoben, vgl. Art. 5 Z 2, BGBl. I Nr. 39/2000 und Art. 2 Z 2, BGBl. I Nr. 90/2000, §§ 104 Abs. 1, 107 Abs. 1 und 2, 110 und 111a: die Derogationswirkung ist mit 11. 8. 2001 aufgehoben, vgl. Art. 7, BGBl. I Nr. 109/2001);
+§§ 33b Abs. 10, 33c Abs. 4, 5 und 8;
 82.02.24
 Gentechnikgesetz 1994
 BGBl. Nr. 510/1994;
@@ -924,14 +917,10 @@ BGBl. Nr. 510/1994;
 Luftreinhaltegesetz für Kesselanlagen
 BGBl. Nr. 380/1988
 § 4 Abs. 3 letzter Satz und Abs. 4;
-83.01.17
-Umweltverträglichkeitsprüfungsgesetz
-BGBl. Nr. 697/1993
-§§ 5 Abs. 6, 7 bis 9, 15, 16 Abs. 2, 3 und 7, 19 Abs. 1 und 2 (die Derogationswirkung ist mit 11. 8. 2000 aufgehoben, vgl. BGBl. I Nr. 89/2000);
 93.01.05
 Eisenbahngesetz 1957
 BGBl. Nr. 60/1957
-§ 33 vierter und fünfter Satz
+§ 33 vierter und fünfter Satz (mit Ablauf des 31. 3. 2002 außer Kraft getreten, vgl. Art. 2 Z 11, BGBl. I Nr. 151/2001)
 II. Folgende Rechtsvorschriften der Länder erscheinen seit dem 1. Jänner 1999 ganz oder teilweise derogiert.
 II.1. Burgenland:
 5060

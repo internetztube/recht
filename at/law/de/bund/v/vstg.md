@@ -744,7 +744,7 @@ und keine Partei die Durchführung einer Verhandlung beantragt hat. Der Berufung
 § 66a. Soweit in diesem Bundesgesetz auf Bestimmungen anderer Bundesgesetze verwiesen wird, sind diese in ihrer jeweils geltenden Fassung anzuwenden.
 
 ## § 66b
-<!-- {"label":"§ 66b","id":"NOR40007765","since":"2000-05-20","amended_by":"BGBl. I Nr. 26/2000"} -->
+<!-- {"label":"§ 66b","id":"NOR40024057","since":"2001-11-28","amended_by":"BGBl. I Nr. 137/2001"} -->
 
 **Inkrafttreten**
 § 66b. (1) § 50 Abs. 1 in der Fassung des Bundesgesetzes BGBl. Nr. 867/1992 tritt mit 1. Jänner 1993 in Kraft.
@@ -756,6 +756,7 @@ und keine Partei die Durchführung einer Verhandlung beantragt hat. Der Berufung
 (7) § 49 Abs. 2 letzter Satz in der Fassung des Bundesgesetzes BGBl. Nr. 620/1995 ist für Bescheide anzuwenden, die nach dem 30. Juni 1995 erlassen werden. § 51 Abs. 3 in der Fassung des Bundesgesetzes BGBl. Nr. 620/1995 ist in Fällen anzuwenden, in denen die Berufung nach dem 30. Juni 1995 eingebracht wird.
 (8) § 54 Abs. 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 158/1998 tritt mit 1. Jänner 1998 in Kraft. Die §§ 9 Abs. 1, 3, 4 und 7, 24, 29a, 31 Abs. 1, 32 Abs. 3, 33 Abs. 1 erster Satz, 49a Abs. 4 und 6, die Überschrift zu § 50, die §§ 50 Abs. 2, 6 und 8, 51 Abs. 3, 5 und 7, 51a samt Überschrift, 51c samt Überschrift, 51d samt Überschrift, 51e, 51f Abs. 3, 51i, die Überschrift zu § 52a, die §§ 52a Abs. 1, 52b samt Überschrift, 56 Abs. 3, 65 und 66a samt Überschrift in der Fassung des Bundesgesetzes BGBl. I Nr. 158/1998 treten mit 1. Jänner 1999 in Kraft. Die Überschrift nach § 51a tritt mit Ablauf des 31. Dezember 1998 außer Kraft.
 (9) § 15 in der Fassung des Bundesgesetzes BGBl. I Nr. 26/2000 tritt mit 1. Jänner 2000 in Kraft. § 54d in der Fassung desselben Bundesgesetzes tritt mit 1. Jänner 1997 in Kraft.
+(10) § 9 Abs. 4, § 12 Abs. 2, § 13, § 37 Abs. 2 und 6, § 37a Abs. 1, Abs. 2 Z 2, Abs. 3 und Abs. 5, § 47 Abs. 1 und 2, § 48 Abs. 1 Z 2, § 49a Abs. 1, § 50 Abs. 1 und 6, § 51 Abs. 1, § 51c, § 51e Abs. 3 Z 3, § 54a Abs. 3 und § 64 Abs. 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 137/2001 treten mit 1. Jänner 2002 in Kraft. Zugleich tritt § 54c außer Kraft.
 
 ## § 67
 <!-- {"label":"§ 67","id":"NOR12063174","since":"1991-02-01"} -->

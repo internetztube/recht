@@ -110,10 +110,11 @@ b) Zwangsstrafen
 § 12. Die den Verwaltungsbehörden in den Verwaltungsvorschriften eingeräumten besonderen Zwangsbefugnisse bleiben unberührt.
 
 ## § 13
-<!-- {"label":"§ 13","id":"NOR12066862","since":"1998-10-01","amended_by":"BGBl. I Nr. 158/1998"} -->
+<!-- {"label":"§ 13","id":"NOR40024063","since":"2001-11-28","amended_by":"BGBl. I Nr. 137/2001"} -->
 
 § 13. (1) § 7 zweiter Satz in der Fassung des Bundesgesetzes BGBl. Nr. 472/1995 tritt mit 1. Juli 1995 in Kraft.
 (2) § 5 Abs. 4 in der Fassung des Bundesgesetzes BGBl. I Nr. 158/1998 tritt mit 1. Jänner 1999 in Kraft.
+(3) § 3 Abs. 3 und § 5 Abs. 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 137/2001 treten mit 1. Jänner 2002 in Kraft.
 
 ## § 14
 <!-- {"label":"§ 14","id":"NOR12066864","since":"1998-10-01","amended_by":"BGBl. I Nr. 158/1998"} -->
