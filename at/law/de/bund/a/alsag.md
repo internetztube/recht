@@ -60,7 +60,7 @@ language_status: "official"
 (15) Kulturfähige Erde im Sinne dieses Bundesgesetzes ist nicht kontaminiertes bodenidentes oder bodenähnliches mineral-organisches Material, das in den wesentlichen Merkmalen natürlich entstandenem Boden entspricht und relevante Bodenfunktionen (zB Lebensraum-, Filter-, Puffer- und Transformatorfunktion) übernehmen kann. Nicht als kulturfähige Erde gelten reine Mischungen von feinkörnigen mineralischen Substraten mit einem Nährstofflieferanten, zB Sand mit Klärschlamm. Bei Einsatz von organischen Ausgangsmaterialien sind diese vorher einem Humifizierungsprozess (wie Kompostierung oder Vererdung) zu unterziehen.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR40036061","since":"2002-10-05","amended_by":"BGBl. I Nr. 155/2002"} -->
+<!-- {"label":"§ 3","id":"NOR40043903","since":"2003-07-01","amended_by":"BGBl. I Nr. 71/2003"} -->
 
 **II. ABSCHNITT**
 **Altlastenbeitrag**
@@ -80,7 +80,7 @@ Der Nachweis gemäß Z 1 ist durch eine Bestätigung der zuständigen Behörde, 
 (3) Von der Beitragspflicht ausgenommen ist eine Rekultivierungsschicht von maximal 2 m Dicke für Deponien, für Verfüllungen oder im Rahmen von Geländeanpassungen, wenn der Nachweis der Einhaltung folgender Voraussetzungen erbracht wird:
 - 1. Die Rekultivierungsschicht wird aus kulturfähiger Erde (§ 2 Abs. 15) hergestellt, wobei Hausmüll oder hausmüllähnliche Abfälle (einschließlich Abfälle aus der mechanisch-biologischen Behandlung) nicht als Ausgangsmaterial verwendet werden, und
 - 2. die Herstellung erfolgt nach detaillierten Plänen eines konkreten Projekts, wobei die relevanten Bodenfunktionen (zB Lebensraum-, Filter-, Puffer- und Transformatorfunktion) gewährleistet und die Anforderungen der Anlage 1 eingehalten werden.
-(4) Von der Beitragspflicht ausgenommen ist das Ablagern, Verfüllen, Lagern und Befördern von Abfällen, die nachweislich und unmittelbar durch Katastrophenereignisse, insbesondere durch Hochwasser, Erdrutsche, Vermurungen und Lawinen, angefallen sind. Der Nachweis ist durch eine Bestätigung der Gemeinde, in der das Katastrophenereignis stattgefunden hat, zu erbringen. Aus der Bestätigung muss ersichtlich sein, dass die Abfälle unmittelbar durch Katastrophenereignisse angefallen sind. Sofern der Beitragsschuldner nicht selbst Geschädigter der Katastrophenereignisse ist, gilt die Beitragsfreiheit nur dann, wenn der Abgabenvorteil an den Geschädigten der Katastrophenereignisse weitergegeben wird. Dies ist vom Beitragsschuldner in geeigneter Weise auf Rechnungen, Lieferscheinen oder Wiegezetteln für seine Kunden ersichtlich zu machen.
+(4) Von der Beitragspflicht ausgenommen ist das Ablagern, Verfüllen, Lagern und Befördern von Abfällen, die nachweislich und unmittelbar durch Katastrophenereignisse, insbesondere durch Hochwasser, Erdrutsche, Vermurungen und Lawinen, angefallen sind. Der Nachweis ist durch eine Bestätigung der Gemeinde, in der das Katastrophenereignis stattgefunden hat, zu erbringen. Aus der Bestätigung muss ersichtlich sein, dass die Abfälle unmittelbar durch Katastrophenereignisse angefallen sind. Sofern der Beitragsschuldner nicht selbst Geschädigter der Katastrophenereignisse ist, gilt die Beitragsfreiheit nur dann, wenn der Abgabenvorteil an den Geschädigten der Katastrophenereignisse weitergegeben wird. Dies ist vom Beitragsschuldner in geeigneter Weise auf Rechnungen, Lieferscheinen oder Wiegezetteln für seine Kunden ersichtlich zu machen. Als Geschädigter im Sinne dieser Bestimmung gilt derjenige, der die Kosten der Behandlung zu tragen hat.
 
 ## § 4
 <!-- {"label":"§ 4","id":"NOR12139557","since":"1996-05-01","amended_by":"BGBl. Nr. 201/1996"} -->
@@ -171,7 +171,7 @@ Als Baurestmassen-, Reststoff- oder Massenabfalldeponien im Sinne dieses Bundesg
 (4) Die Zollbehörden haben den übrigen mit dem Vollzug dieses Bundesgesetzes betrauten Behörden die für diese Zwecke erforderlichen Daten zu übermitteln, sofern der Verdacht einer Verwaltungsübertretung besteht.
 
 ## § 10
-<!-- {"label":"§ 10","id":"NOR40013632","since":"2001-01-01","amended_by":"BGBl. I Nr. 142/2000"} -->
+<!-- {"label":"§ 10","id":"NOR40043915","since":"2003-07-01","amended_by":"BGBl. I Nr. 71/2003"} -->
 
 **Feststellungsbescheid**
 § 10. (1) Die Behörde (§ 21) hat in begründeten Zweifelsfällen auf Antrag des in Betracht kommenden Beitragsschuldners oder des Hauptzollamtes des Bundes durch Bescheid festzustellen,
@@ -179,9 +179,10 @@ Als Baurestmassen-, Reststoff- oder Massenabfalldeponien im Sinne dieses Bundesg
 - 2. ob ein Abfall dem Altlastenbeitrag unterliegt,
 - 3. welche Abfallkategorie gemäß § 6 Abs. 1 oder welcher Deponietyp gemäß § 6 Abs. 4 vorliegt,
 - 4. ob die Voraussetzungen vorliegen, die Zuschläge gemäß § 6 Abs. 2 oder 3 nicht anzuwenden.
-(2) Der Bescheid ist unverzüglich an den Bundesminister für Umwelt, Jugend und Familie zu übermitteln. Unbeschadet des § 68 Allgemeines Verfahrensgesetz 1991 (AVG), BGBl. Nr. 51/1991, kann ein Bescheid gemäß Abs. 1 vom Bundesminister für Umwelt, Jugend und Familie innerhalb von sechs Wochen nach Einlangen abgeändert oder aufgehoben werden, wenn
+(2) Der Bescheid samt einer Kopie der Akten des Verwaltungsverfahrens ist unverzüglich an den Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft zu übermitteln. Unbeschadet des § 68 des Allgemeinen Verwaltungsverfahrensgesetzes 1991 (AVG), BGBl. Nr. 51, kann ein Bescheid gemäß Abs. 1 vom Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft innerhalb von sechs Wochen nach Einlangen abgeändert oder aufgehoben werden, wenn
 - 1. der dem Bescheid zugrunde liegende Sachverhalt unrichtig festgestellt oder aktenwidrig angenommen wurde oder
 - 2. der Inhalt des Bescheides rechtswidrig ist.
+Die Zeit des Parteiengehörs ist nicht in die Frist einzurechnen.
 (3) Dem Bund, vertreten durch das Hauptzollamt, wird das Recht eingeräumt, Beschwerde gemäß Art. 131 Abs. 2 B-VG an den Verwaltungsgerichtshof zu erheben.
 
 ## § 11
@@ -198,21 +199,21 @@ Als Baurestmassen-, Reststoff- oder Massenabfalldeponien im Sinne dieses Bundesg
 - 6. zur Finanzierung der für die Abgeltung der Abwicklungsstelle gemäß § 11 Abs. 1 Umweltförderungsgesetz, BGBl. Nr. 185/1993, in der jeweils geltenden Fassung für die Abwicklung der Altlastenförderung (§§ 29 ff UFG) entstehenden Kosten.
 
 ## § 12
-<!-- {"label":"§ 12","id":"NOR40036063","since":"2003-01-01","amended_by":"BGBl. I Nr. 155/2002"} -->
+<!-- {"label":"§ 12","id":"NOR40043918","since":"2003-07-01","amended_by":"BGBl. I Nr. 71/2003"} -->
 
 **Überweisung der Altlastenbeiträge**
 § 12. (1) Die ab dem 1. Jänner 1993 eingehenden Mittel an Altlastenbeiträgen kommen zur Gänze dem Bundesminister für Umwelt, Jugend und Familie zugute.
 (2) 15 vH des Aufkommens von Altlastenbeiträgen ist vom Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft zur Erfüllung der Aufgaben gemäß den §§ 13 und 14, mit Ausnahme des Personal- und Amtssachaufwandes, sowie für Studien und Projekte zur Erfassung, Abschätzung und Bewertung von Verdachtsflächen und zur Erfassung von Altlasten sowie zur Abgeltung der gemäß § 11 Abs. 2 Z 6 anfallenden Abwicklungskosten zu verwenden. Die für die Erfüllung dieser Aufgaben nicht ausgeschöpften Mittel sind für die Förderung nach §§ 30 ff UFG zu verwenden.
-(3) Der Bundesminister für Umwelt, Jugend und Familie hat aus Mitteln gemäß Abs. 2 den Aufwand, der mit der Besorgung der Aufgaben des Landeshauptmannes gemäß dem § 13 verbunden ist, und den Aufwand für Planungsaufträge des Bundes zu tragen; für Personal- und Amtssachaufwand besteht keine Kostentragungspflicht.
-(4) Für den Fall, dass über die budgetären Vorkehrungen in den Jahren 2001 und 2002 hinausgehend Finanzmittel für die Finanzierung von Ersatzvornahmen gemäß § 4 Verwaltungsvollstreckungsgesetz (VVG), BGBl. Nr. 53/1991 in der jeweils geltenden Fassung, bei Altlasten erforderlich sind, wird der Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft ermächtigt, jeweils in den Jahren 2001 und 2002 bis zu 22 Millionen Euro aus den Mitteln der Altlastenbeiträge für die Finanzierung von Ersatzvornahmen bei Altlasten zu verwenden. Für den Fall, dass über die budgetären Vorkehrungen in den Jahren 2003 und 2004 hinausgehend Finanzmittel für die Finanzierung von Ersatzvornahmen gemäß § 4 VVG bei Altlasten erforderlich sind, wird der Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft ermächtigt, in beiden Jahren insgesamt bis zu 70 Millionen Euro aus den Mitteln der Altlastenbeiträge für die Finanzierung der Ersatzvornahmen zu verwenden. Weiters wird der Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft ermächtigt, im Einvernehmen mit dem Bundesminister für Finanzen mit anderen Gebietskörperschaften Vereinbarungen über Beiträge des Bundes zu deren Personal – und Amtsachaufwand für Ersatzvornahmen bei Altlasten abzuschließen; dieser Aufwand ist aus Mitteln der Altlastenbeiträge zu tragen. § 11 VVG bleibt davon unberührt.
+(3) Der Bundesminister für Umwelt, Jugend und Familie hat aus Mitteln gemäß Abs. 2 den Aufwand, der mit der Besorgung der Aufgaben des Landeshauptmannes gemäß dem § 13 verbunden ist, und den Aufwand für Planungsaufträge des Bundes zu tragen; für Personal- und Amtssachaufwand besteht keine Kostentragungspflicht. Für die Besorgung der Aufgaben des Landeshauptmanns gemäß § 13 können angemessene Vorschüsse geleistet werden. Die Endabrechnung des Landeshauptmanns mit dem Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft hat längstens zwei Monate nach Vorliegen der Endabrechnung des Auftragnehmers zu erfolgen.
+(4) Für den Fall, dass über die budgetären Vorkehrungen in den Jahren 2001 und 2002 hinausgehend Finanzmittel für die Finanzierung von Ersatzvornahmen gemäß § 4 Verwaltungsvollstreckungsgesetz (VVG), BGBl. Nr. 53/1991 in der jeweils geltenden Fassung, bei Altlasten erforderlich sind, wird der Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft ermächtigt, jeweils in den Jahren 2001 und 2002 bis zu 22 Millionen Euro aus den Mitteln der Altlastenbeiträge für die Finanzierung von Ersatzvornahmen bei Altlasten zu verwenden. Für den Fall, dass über die budgetären Vorkehrungen in den Jahren 2003 und 2004 hinausgehend Finanzmittel für die Finanzierung von Ersatzvornahmen gemäß § 4 VVG bei Altlasten erforderlich sind, wird der Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft ermächtigt, in beiden Jahren insgesamt bis zu 78 Millionen Euro aus den Mitteln der Altlastenbeiträge für die Finanzierung der Ersatzvornahmen zu verwenden. Weiters wird der Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft ermächtigt, im Einvernehmen mit dem Bundesminister für Finanzen mit anderen Gebietskörperschaften Vereinbarungen über Beiträge des Bundes zu deren Personal – und Amtsachaufwand für Ersatzvornahmen bei Altlasten abzuschließen; dieser Aufwand ist aus Mitteln der Altlastenbeiträge zu tragen. § 11 VVG bleibt davon unberührt.
 
 ## § 13
-<!-- {"label":"§ 13","id":"NOR12136055","since":"1992-12-05","amended_by":"BGBl. Nr. 760/1992"} -->
+<!-- {"label":"§ 13","id":"NOR40043919","since":"2003-07-01","amended_by":"BGBl. I Nr. 71/2003"} -->
 
 **III. ABSCHNITT**
 **Erfassung,Abschätzung und Bewertung von Altlasten**
 **Aufsuchen von Altlasten**
-§ 13. (1) Der Landeshauptmann hat dem Bundesminister für Umwelt, Jugend und Familie Verdachtsflächen bekanntzugeben. Der Bundesminister für Umwelt, Jugend und Familie hat zur Erfassung von Altlasten die bundesweite Erfassung, Abschätzung und Bewertung von Verdachtsflächen im Zusammenwirken mit dem Bundesminister für wirtschaftliche Angelegenheiten und dem Bundesminister für Land- und Forstwirtschaft zu koordinieren und ergänzende Untersuchungen, soweit diese zur Erfassung, Abschätzung und Bewertung von Verdachtsflächen sowie zur Prioritätenklassifizierung erforderlich sind, nach Maßgabe der vorhandenen Mittel (§ 12 Abs. 2) durch den Landeshauptmann zu veranlassen. Die aus der Erfassung gewonnenen Daten und Kenntnisse sind an das Umweltbundesamt zu übermitteln, durch das Umweltbundesamt zu verwerten und in einem Verdachtsflächenkataster (§ 11 Abs. 2 Z 2) zu führen.
+§ 13. (1) Der Landeshauptmann hat dem Bundesminister für Umwelt, Jugend und Familie Verdachtsflächen bekanntzugeben. Der Bundesminister für Umwelt, Jugend und Familie hat zur Erfassung von Altlasten die bundesweite Erfassung, Abschätzung und Bewertung von Verdachtsflächen im Zusammenwirken mit dem Bundesminister für wirtschaftliche Angelegenheiten und dem Bundesminister für Land- und Forstwirtschaft zu koordinieren und ergänzende Untersuchungen, soweit diese zur Erfassung, Abschätzung und Bewertung von Verdachtsflächen sowie zur Prioritätenklassifizierung erforderlich sind, nach Maßgabe der vorhandenen Mittel (§ 12 Abs. 2) durch den Landeshauptmann zu veranlassen; dazu zählen auch Beobachtungen, soweit diese für die Bewertung der Verdachtsfläche notwendig sind, weil eine abschließende Bewertung auf Grund der vorgenommenen ergänzenden Untersuchungen noch nicht möglich ist. Die aus der Erfassung gewonnenen Daten und Kenntnisse sind an das Umweltbundesamt zu übermitteln, durch das Umweltbundesamt zu verwerten und in einem Verdachtsflächenkataster (§ 11 Abs. 2 Z 2) zu führen.
 (2) Der Bundesminister für Umwelt, Jugend und Familie hat zur Erfassung von Altlasten alle Maßnahmen zur Abschätzung des Gefährdungspotentials der erfaßten Verdachtsflächen zu koordinieren. Die auf Grund der Gefährdungsabschätzung festgestellten sicherungs- bzw. sanierungsbedürftigen Verdachtsflächen sind in einem Altlastenatlas (11 Abs. 2 Z 2) als Altlasten auszuweisen, der vom Umweltbundesamt zu führen ist. Der Bundesminister für Umwelt, Jugend und Familie hat den Landeshauptmann von der beabsichtigten Eintragung der festgestellten Altlasten zu verständigen. Die Eintragung von Altlasten in den Altlastenatlas erfolgt durch das Bundesministerium für Umwelt, Jugend und Familie nach Ablauf einer Woche, gerechnet ab dem Genehmigungsdatum der Mitteilung. Der Landeshauptmann hat jene Eigentümer, die zum Zeitpunkt der Eintragung Eigentümer der betroffenen Liegenschaften sind, von der Eintragung in den Altlastenatlas zu verständigen. In den Altlastenatlas ist beim Bundesministerium für Umwelt, Jugend und Familie und beim Amt der jeweiligen Landesregierung während der Amtsstunden öffentliche Einsicht zu gewähren.
 (3) Der Bundesminister für Umwelt, Jugend und Familie hat beim Umweltbundesamt die EDV-technischen und fachlichen Voraussetzungen für die Führung des Verdachtsflächenkatasters und für die Führung und Einsichtnahme in den Altlastenatlas zu schaffen.
 (4) Das Bundesministerium für Umwelt, Jugend und Familie hat jedermann auf Anfrage Auskunft zu geben:
@@ -336,6 +337,38 @@ Anm. 1: Die Novellierungsanweisung in Art. V Z 2, BGBl. Nr. 325/1990 lautet: „
 | statt | 21 800,00 Euro | 300 000 S |
 | statt | 36 300,00 Euro | 500 000 S |
 | statt | 22 000 000,00 Euro | 300 000 000 S. |
+
+## § 27
+<!-- {"label":"§ 27","id":"NOR40043925","since":"2003-07-01","amended_by":"BGBl. I Nr. 71/2003"} -->
+
+§ 27. Mit 1. Jänner 2004 bis zum Ablauf des 31. Dezember 2005 lautet § 6 Abs. 1 bis 4 wie folgt:
+(1) Der Altlastenbeitrag beträgt für gemäß § 3 beitragspflichtige Tätigkeiten je angefangene Tonne für
+  - 1. a) Baurestmassen oder
+  - b) Erdaushub, welcher im Rahmen von Aushub- oder Abraumtätigkeiten von Boden anfällt, den Kriterien der Baurestmassendeponie der Deponieverordnung (Anlage 1, Tabelle 3 und 4), BGBl. Nr. 164/1996, entspricht, aber den Anteil an bodenfremden Bestandteilen von fünf Volumsprozent überschreitet,
+ab 1. Jänner 2001 7,20 €,
+- 2. Erdaushub, welcher im Rahmen von Aushub- oder Abraumtätigkeiten von Boden anfällt und nicht den Kriterien der Baurestmassendeponie der Deponieverordnung (Anlage 1, Tabelle 3 und 4), BGBl. Nr. 164/1996, entspricht,
+ab 1. Jänner 2004 21,80 €,
+- 3. mineralische Abfälle, welche einen Gesamtgehalt an organischem Kohlenstoff von maximal 3% und einen Gesamtgehalt an Kohlenwasserstoffen von 200 mg/kg in der Trockenmasse und die sonstigen Kriterien der Baurestmassendeponie der Deponieverordnung (Anlage 1, Tabelle 3 und 4), BGBl. Nr. 164/1996, einhalten,
+ab 1. Jänner 2004 14,50 €,
+- 4. alle übrigen Abfälle
+ab 1. Jänner 2004 65,00 €.
+(2) Werden Abfälle auf einer Deponie abgelagert und verfügt die Deponie weder über ein Deponiebasisdichtungssystem gemäß § 2 Abs. 8a noch über eine vertikale Umschließung gemäß § 2 Abs. 10, erhöht sich der Beitrag gemäß Abs. 1 oder 4 je angefangene Tonne für
+- 1. Abfälle gemäß Abs. 1 Z 1 oder Abfälle, die auf einer Baurestmassendeponie gemäß Abs. 4 lit. a abgelagert werden, um 2,10 €,
+- 2. Abfälle gemäß Abs. 1 Z 2 um 14,50 €,
+- 3. Abfälle gemäß Abs. 1 Z 3 oder 4 oder Abfälle, die auf einer Reststoffdeponie gemäß Abs. 4 lit. b oder auf einer Massenabfalldeponie gemäß Abs. 4 lit. c abgelagert werden, um 29 €.
+Im Falle der Einbringung in Untertagedeponien ist der Zuschlag nicht abzuführen, wenn das anstehende Gestein einen Wassereintritt dauerhaft verhindert.
+(3) Wird eine Deponie mit der Bewilligung zur Ablagerung von Hausmüll und hausmüllähnlichen Gewerbeabfällen ohne eine dem Stand der Technik entsprechende Deponiegaserfassung und -behandlung betrieben, erhöht sich der Beitrag je angefangene Tonne für alle übrigen Abfälle (Abs. 1 Z 4) zusätzlich um 29 €.
+(4) Werden Abfälle
+- 1. auf einer Deponie abgelagert, die nach dem in der Deponieverordnung, BGBl. Nr. 164/1996, festgelegten Stand der Technik genehmigt wurde (Neuanlage), oder
+- 2. auf einer Deponie abgelagert, deren Anpassung an den für den jeweiligen Deponietyp in der Deponieverordnung, BGBl. Nr. 164/1996, festgelegten Stand der Technik – mit Ausnahme der Anforderungen an den Deponiestandort und das Deponiebasisdichtungssystem – abgeschlossen wurde (Altanlage), oder
+- 3. zur Ablagerung auf einer Deponie außerhalb des Bundesgebietes befördert – bei der Beurteilung der Gleichwertigkeit des Deponietyps sind die wesentlichen Abfallannahmekriterien, insbesondere die genehmigten Abfallarten, zu berücksichtigen –,
+beträgt der Altlastenbeitrag je angefangene Tonne für
+- 1. Baurestmassendeponien
+ab 1. Jänner 2004 7,20 €,
+- 2. Reststoffdeponien
+ab 1. Jänner 2004 14,50 €,
+- 3. Massenabfalldeponien
+ab 1. Jänner 2004 21,80 €.
 
 ## Art. 7
 <!-- {"label":"Art. 7","id":"NOR40036064","since":"2002-10-05","amended_by":"BGBl. I Nr. 155/2002"} -->
