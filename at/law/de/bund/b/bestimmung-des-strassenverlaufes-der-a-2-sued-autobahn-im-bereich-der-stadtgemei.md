@@ -1,0 +1,22 @@
+---
+title: "Bestimmung des Straßenverlaufes der A 2 Süd Autobahn im Bereich der Stadtgemeinde Völkermarkt"
+short: "Bestimmung des Straßenverlaufes der A 2 Süd Autobahn im Bereich der Stadtgemeinde Völkermarkt"
+type: "verordnungen"
+first_published: "BGBl. Nr. 50/1988"
+source_id: "10011785"
+country: "at"
+level: "bund"
+language: "de"
+language_status: "official"
+---
+
+# Bestimmung des Straßenverlaufes der A 2 Süd Autobahn im Bereich der Stadtgemeinde Völkermarkt
+
+## Art. 1
+<!-- {"label":"Art. 1","id":"NOR12151246","since":"1988-01-30"} -->
+
+Der Straßenverlauf eines Abschnittes der A 2 Süd Autobahn wird im Bereich der Stadtgemeinde Völkermarkt wie folgt bestimmt:
+Die neu herzustellende Straßentrasse zweigt bei km 291,667 von dem bereits mit Verordnung vom 28. August 1980, BGBl. Nr. 406, festgelegten Abschnitt „Griffen-Grafenstein“ ab und bindet bei km 294,613 wieder in diesen ein.
+Im einzelnen ist der Verlauf der neu herzustellenden Straßentrasse aus den beim Bundesministerium für wirtschaftliche Angelegenheiten, beim Amt der Kärntner Landesregierung sowie bei der Stadtgemeinde Völkermarkt aufliegenden Planunterlagen (Plan Nr. 100 252/1 im Maßstab 1 : 2 880) zu ersehen.
+§ 15 Bundesstraßengesetz 1971 findet auf den vorangeführten Straßenabschnitt Anwendung. Die Grenzen des Bundesstraßenbaugebietes sind den aufliegenden Planunterlagen zu entnehmen.
+Durch diese Verordnung wird die Verordnung vom 28. August 1980, BGBl. Nr. 406, von km 291,667 bis km 294,613 abgeändert.
