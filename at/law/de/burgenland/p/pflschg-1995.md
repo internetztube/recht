@@ -653,12 +653,10 @@ hinsichtlich der 4. und 8. Schulstufe mit 1. September 1997,
 (2) Mit dem Wirksamwerden dieses Gesetzes treten die Bestimmungen des § 7 Abs. 7 des Burgenländischen Landesschulgesetzes 1937 über die Regelung des Volksschulwesens im Burgenland, LGBl. Nr. 40, und das Gesetz vom 14. Juli 1994 über die äußere Organisation der öffentlichen Pflichtschulen und der öffentlichen Schülerheime (Burgenländisches Pflichtschulgesetz - PflSchG), LGBl. Nr. 53, außer Kraft.
 
 ## Art. 2
-<!-- {"label":"Art. 2","id":"LBG40016089","since":"1997-09-01","amended_by":"LGBl. Nr. 61/1997"} -->
+<!-- {"label":"Art. 2","id":"LBG40016090","since":"1999-09-28","amended_by":"LGBl. Nr. 46/1996"} -->
 
-**Artikel II (LGBl. Nr. 61/1997)**
-Die Bestimmungen dieses Gesetzes treten wie folgt in Kraft:
-- 1. Art. I Z 1 bis 4, Z 9 bis 11 und Z 13 bis 21 mit 1. September 1997,
-- 2. Art. I Z 5 bis 8 und Z 12 mit 1. September 1997 schulstufenweise aufsteigend.
+**Artikel II (LGBl. Nr. 46/1996)**
+Die Bestimmungen des Artikel I Z 11 und 14 dieses Gesetzes treten hinsichtlich § 48 Abs. 2 dritter Satz und § 51 Abs. 1 vierter Satz mit 1. Februar 1997, die übrigen Bestimmungen mit Ablauf des Tages der Kundmachung im Landesgesetzblatt in Kraft.
 
 ## Anl. 1
 <!-- {"label":"Anl. 1","id":"LBG40016085","since":"1996-05-14","amended_by":"LGBl. Nr. 46/1996"} -->
