@@ -672,8 +672,8 @@ Hiebei ist der monatliche Arbeitsverdienst von Lohnklasse zu Lohnklasse jeweils 
 
 **Bevorschussung von Leistungen aus der Pensionsversicherung**
 § 23. (1) Arbeitslosen, die die Zuerkennung
-- 1. einer Leistung aus dem Versicherungsfall der geminderten Arbeitsfähigkeit oder der Erwerbsunfähigkeit, einer vorzeitigen Alterspension wegen geminderter Arbeitsfähigkeit oder Erwerbsunfähigkeit oder eines Übergangsgeldes aus der gesetzlichen Pensions- oder Unfallversicherung oder
-- 2. einer Leistung aus einem der Versicherungsfälle des Alters mit Ausnahme einer vorzeitigen Alterspension wegen geminderter Arbeitsfähigkeit oder Erwerbsunfähigkeit aus der Pensionsversicherung nach dem Allgemeinen Sozialversicherungsgesetz, dem Gewerblichen Sozialversicherungsgesetz, dem Bauern-Sozialversicherungsgesetz oder eines Sonderruhegeldes nach dem Nachtschwerarbeitsgesetz
+- 1. einer Leistung aus dem Versicherungsfall der geminderten Arbeitsfähigkeit oder der Erwerbsunfähigkeit oder eines Übergangsgeldes aus der gesetzlichen Pensions- oder Unfallversicherung oder
+- 2. einer Leistung aus einem der Versicherungsfälle des Alters aus der Pensionsversicherung nach dem Allgemeinen Sozialversicherungsgesetz, dem Gewerblichen Sozialversicherungsgesetz, dem Bauern-Sozialversicherungsgesetz oder eines Sonderruhegeldes nach dem Nachtschwerarbeitsgesetz
 beantragt haben, kann bis zur Entscheidung über ihren Antrag auf diese Leistungen vorschußweise Arbeitslosengeld oder Notstandshilfe gewährt werden.
 (2) Für die vorschußweise Gewährung von Arbeitslosengeld oder Notstandshilfe ist erforderlich, daß
 - 1. abgesehen von der Arbeitsfähigkeit, Arbeitswilligkeit und Arbeitsbereitschaft gemäß § 7 Abs. 3 Z 1, die übrigen Voraussetzungen für die Inanspruchnahme dieser Leistungen vorliegen,
