@@ -65,7 +65,7 @@ language_status: "official"
 § 9. Mit der Vollziehung dieses Bundesgesetzes ist das Bundesministerium für Vermögenssicherung und Wirtschaftsplanung im Einvernehmen mit den beteiligten Bundesministerien, hinsichtlich der Bestimmungen des § 2, Abs. (2), die Bundesregierung betraut. Das Bundesministerium für Vermögenssicherung und Wirtschaftsplanung kann erforderlichenfalls die Firmenbezeichnung der in der Anlage genannten Gesellschaften und der dort angeführten Unternehmungen und Betriebe durch Verordnung richtigstellen.
 
 ## Anl. 1
-<!-- {"label":"Anl. 1","id":"NOR12068243","since":"1946-09-17"} -->
+<!-- {"label":"Anl. 1","id":"NOR40251078","since":"1954-05-01","amended_by":"BGBl. Nr. 80/1954"} -->
 
 **Anlage.**
 **Es werden folgende Gesellschaften, Unternehmungen und Betriebe verstaatlicht:**
@@ -144,7 +144,7 @@ Kohle-Öl Union von Busse Komm.Ges., Berlin,
 Louis Ritz Co. Hamburg,
 Aktiengesellschaft der Kohlenwertstoff-Verbände, Bochum;
 **ferner mit allen dazugehörigen Aktiven und Passiven:**
-der Betrieb Kupferbergbau Mitterberg der Studiengesellschaft Deutscher Kupferbergbau Ges.m.b.H., Berlin,
+Betrieb Kupferbergbau Mitterberg der Studiengesellschaft Deutscher Kupferbergbau Ges. m. b. H., Eisleben,
 der Betrieb Aluminiumwerk Mattighofen-Ranshofen der Vereinigten Aluminiumwerke Aktiengesellschaft, Berlin,
 der Betrieb Rohöl-Raffinerie Moosbierbaum der Donau Chemie-Aktiengesellschaft, Wien,
 der Betrieb Kohlenbergbau Grünbach der „Sirius-Grünbach“ Aktiengesellschaft für Industrie und Steinkohlenbergbau, Wien.
