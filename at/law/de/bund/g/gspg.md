@@ -332,7 +332,7 @@ Spielbankbesucher
 (4) Die Aufteilung der Cagnotte (Abs.3) unter die Arbeitnehmer des Konzessionärs ist durch Kollektivvertrag und durch eine Betriebsvereinbarung zu regeln. Dem Konzessionär steht kein wie immer gearteter Anspruch auf diese Zuwendungen zu. Von der Verteilung der Cagnotte sind Vorstandsmitglieder, leitende Angestellte mit Sonderverträgen sowie Arbeitnehmer von Nebenbetrieben ausgenommen.
 
 ## § 28
-<!-- {"label":"§ 28","id":"NOR12050491","since":"1990-01-01"} -->
+<!-- {"label":"§ 28","id":"NOR40068714","since":"1999-01-01","amended_by":"BGBl. I Nr. 105/2005"} -->
 
 Spielbankabgabe
 § 28. (1) Der Konzessionär hat eine Spielbankabgabe zu entrichten.
@@ -586,6 +586,16 @@ Teilnahme an ausländischen Glücksspielen
 - 2. die Zurverfügungstellung oder die Ermöglichung der Zurverfügungstellung von Möglichkeiten zur Teilnahme an ausländischen Glücksspielen aus dem Inland.
 (2) Der Verstoß gegen die in Abs. 1 enthaltenen Verbote wird bei vorsätzlicher Begehung mit einer Geldstrafe bis zu 300 000 S, ansonsten mit einer Geldstrafe bis zu 40 000 S geahndet.
 (3) Verboten ist auch die Teilnahme an ausländischen Glücksspielen, wenn die erforderlichen Einsätze vom Inland aus geleistet werden. Der Verstoß gegen dieses Verbot wird bei vorsätzlicher Begehung mit einer Geldstrafe bis zu 100 000 S, ansonsten mit einer Geldstrafe bis zu 20 000 S geahndet.
+
+## § 56a
+<!-- {"label":"§ 56a","id":"NOR12055576","since":"1999-01-01","amended_by":"BGBl. Nr. 747/1996"} -->
+
+**Betriebsschließung**
+§ 56a. (1) Besteht der begründete Verdacht, daß im Rahmen einer betrieblichen Tätigkeit Glücksspiele entgegen den Vorschriften dieses Bundesgesetzes veranstaltet oder durchgeführt werden, und ist mit Grund anzunehmen, daß eine Gefahr der Fortsetzung besteht, so kann die Behörde ohne vorausgegangenes Verfahren, aber nicht ohne vorher zur Einstellung der entgegen den Bestimmungen dieses Bundesgesetzes veranstalteten oder durchgeführten Glücksspiele aufgefordert zu haben, an Ort und Stelle die gänzliche oder teilweise Schließung des Betriebes verfügen. Von einer Betriebsschließung ist Abstand zu nehmen, wenn eine weitere Gefährdung der Interessen des Glücksspielmonopols durch andere geeignete Vorkehrungen, wie die Stillegung von Einrichtungen, Beschlagnahmen oder sonstige Maßnahmen, mit Sicherheit ausgeschlossen werden kann.
+(2) Bei der Erlassung einer Verfügung nach Abs. 1 sind bestehende Rechte soweit zu schonen, als dies ohne Gefährdung der Ziele dieses Bundesgesetzes möglich ist. Eine Verfügung nach Abs. 1 ist unverzüglich aufzuheben, wenn feststeht, daß der Grund für ihre Erlassung nicht mehr besteht.
+(3) Über eine Verfügung nach Abs. 1 ist binnen drei Tagen ein schriftlicher Bescheid zu erlassen, widrigenfalls die Verfügung als aufgehoben gilt. Ein Bescheid gilt auch dann als erlassen, wenn eine Zustellung an den Verfügungsberechtigten an dessen Unternehmenssitz oder an der Betriebsstätte nicht möglich ist. Die Zustellung des Bescheides kann in einem solchen Fall durch öffentliche Bekanntmachung erfolgen.
+(4) In einem Bescheid nach Abs. 3 können auch andere nach Abs. 1 zulässige Maßnahmen angeordnet werden. Ein Bescheid ist aufzuheben, wenn eine fortdauernde Gefährdung der Interessen des Glücksspielmonopols nicht mehr besteht.
+(5) Ordentlichen Rechtsmitteln gegen Bescheide über Verfügungen nach Abs. 1 kommt keine aufschiebende Wirkung zu.
 
 ## § 57
 <!-- {"label":"§ 57","id":"NOR12051271","since":"1991-04-01","amended_by":"BGBl. Nr. 344/1991"} -->
