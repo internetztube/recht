@@ -13,7 +13,7 @@ language_status: "official"
 # AMA-Gesetz 1992
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR12086586","since":"1995-01-01","amended_by":"BGBl. Nr. 298/1995"} -->
+<!-- {"label":"§ 1","id":"NOR12087830","since":"1996-07-01","amended_by":"BGBl. Nr. 420/1996"} -->
 
 § 1. (Verfassungsbestimmung) Die Erlassung und Aufhebung von Vorschriften, wie sie im vorliegenden Bundesgesetz enthalten sind, sowie deren Vollziehung sind auch in den Belangen Bundessache, hinsichtlich derer das B-VG etwas anderes vorsieht. Soweit durch Bundesgesetz oder durch Verordnungen, die auf Grund von Bundesgesetzen erlassen werden, Aufgaben an die Agrarmarkt Austria (AMA) übertragen werden, können diese Angelegenheiten von der AMA unmittelbar als Bundesbehörde versehen werden.
 
@@ -238,7 +238,7 @@ Sorgfalt eines ordentlichen Kaufmanns
 § 21. Die Organe der AMA haben die ihnen zur Verfügung stehenden Mittel unter Anwendung der Sorgfalt eines ordentlichen Kaufmanns zu verwalten.
 
 ## § 21a
-<!-- {"label":"§ 21a","id":"NOR12083538","since":"1994-11-01","amended_by":"BGBl. Nr. 664/1994"} -->
+<!-- {"label":"§ 21a","id":"NOR12087831","since":"1996-07-01","amended_by":"BGBl. Nr. 420/1996"} -->
 
 2. Abschnitt
 Aufbringung von Beiträgen zur Förderung des Agrarmarketings
@@ -247,17 +247,18 @@ Beitragszweck
 - 1. zur Förderung und Sicherung des Absatzes von inländischen land- und forstwirtschaftlichen Erzeugnissen und daraus hergestellten Erzeugnissen;
 - 2. zur Erschließung und Pflege von Märkten für diese Erzeugnisse im In- und Ausland;
 - 3. zur Verbesserung des Vertriebs dieser Erzeugnisse;
-- 4. zur Förderung von allgemeinen Maßnahmen zur Qualitätsverbesserung und -sicherung bezüglich dieser Erzeugnisse (insbesondere der entsprechenden landwirtschaftlichen Erzeugnisse);
+- 4. zur Förderung von allgemeinen Maßnahmen zur Qualitätsverbesserung und -sicherung bezüglich dieser Erzeugnisse (insbesondere der entsprechenden landwirtschaftlichen Erzeugnisse) sowie zur Vermittlung von für die Verbraucher relevanten Informationen hinsichtlich Qualität und sonstiger Produkteigenschaften dieser Erzeugnisse;
 - 5. zur Förderung sonstiger Marketingmaßnahmen (insbesondere damit zusammenhängen der Serviceleistungen und Personalkosten).
 
 ## § 21b
-<!-- {"label":"§ 21b","id":"NOR12086594","since":"1995-01-01","amended_by":"BGBl. Nr. 298/1995"} -->
+<!-- {"label":"§ 21b","id":"NOR12087832","since":"1996-07-01","amended_by":"BGBl. Nr. 420/1996"} -->
 
 Begriffsbestimmungen
 § 21b. Im Sinne dieses Abschnitts sind:
 - 1. Milch: Kuhmilch, frisch, weder eingedickt noch gezuckert;
 - 2. Versand: die Übernahme von Milch und deren Weiterleitung zur Bearbeitung oder Verarbeitung;
-- 3. Bearbeitungs- und Verarbeitungsbetrieb: Unternehmen, das Milch unter Einhaltung ihrer Wesensart bearbeitet (zum Beispiel pasteurisiert, homogenisiert, auf einen bestimmten Fettgehalt einstellt) oder zu Erzeugnissen aus Milch verarbeitet, soweit diese Tätigkeiten der Gewerbeordnung 1994 unterliegen oder lediglich gemäß § 2 Abs. 1 Z 4 lit. a der Gewerbeordnung 1994 von deren Bestimmungen ausgenommen sind; Gemeinschaftsanlagen gemäß § 16a MOG sowie Betriebe gemäß § 69a MOG gelten nicht als Bearbeitungs- und Verarbeitungsbetriebe;
+- 3. Bearbeitungs- und Verarbeitungsbetrieb:
+Abnehmer im Sinne des Art. 9 lit. e der Verordnung (EWG) Nr. 3950/92 des Rates über die Erhebung einer Zusatzabgabe im Milchsektor;
 - 4. Getreide: Weizen, Roggen, Gerste, Mais, Hafer, Triticale und Menggetreide, für den menschlichen Genuß;
 - 5. Handelsvermahlung: jede Vermahlung, die keine Lohnvermahlung für landwirtschaftliche Selbstversorger ist;
 - 6. Schlachtgeflügel: Masthühner und Truthühner, die zum Schlachten bestimmt sind;
@@ -272,7 +273,7 @@ Begriffsbestimmungen
 - 15. Wein: Wein im Sinne des § 1 Abs. 1 Weingesetz 1985, BGBl. Nr. 444 in der jeweils geltenden Fassung.
 
 ## § 21c
-<!-- {"label":"§ 21c","id":"NOR12083540","since":"1994-11-01","amended_by":"BGBl. Nr. 664/1994"} -->
+<!-- {"label":"§ 21c","id":"NOR12087833","since":"1996-07-01","amended_by":"BGBl. Nr. 420/1996"} -->
 
 Beitragsgegenstand
 § 21c. (1) Bei
@@ -280,8 +281,8 @@ Beitragsgegenstand
 - 2. Vermahlung von Getreide im Rahmen einer Handelsvermahlung,
 - 3. Schlachtung von Rindern, Kälbern, Schweinen, Lämmern, Schafen und Schlachtgeflügel,
 - 4. Haltung von Legehennen zur Erzeugung von Hühnereiern,
-- 5. Übernahme von Gemüse und Obst,
-- 6. Übernahme von Kartoffeln (ausgenommen Kartoffeln zur Stärke- und Alkoholerzeugung),
+- 5. Erzeugung von Gemüse und Obst,
+- 6. Erzeugung von Kartoffeln (ausgenommen Kartoffeln zur Stärke- und Alkoholerzeugung),
 - 7. Erzeugung oder Kultivierung von Gartenbauerzeugnissen,
 - 8. Bewirtschaftung von Weingartenflächen,
 - 9. erstmaligem Inverkehrbringen von Wein in Behältnissen mit einem Inhalt bis zu 50 Litern,
@@ -289,45 +290,49 @@ ist nach Maßgabe der folgenden Bestimmungen ein Beitrag zu entrichten.
 (2) Auf eingeführte Waren mit Ursprung im Ausland werden keine Beiträge erhoben, wenn vom Beitragsschuldner der Ursprung im Ausland nachgewiesen wird.
 
 ## § 21d
-<!-- {"label":"§ 21d","id":"NOR12083541","since":"1994-11-01","amended_by":"BGBl. Nr. 664/1994"} -->
+<!-- {"label":"§ 21d","id":"NOR12087834","since":"1996-07-01","amended_by":"BGBl. Nr. 420/1996"} -->
 
 Beitragshöhe
-§ 21d. (1) Die AMA hat durch Verordnung die Beitragshöhe für alle oder einzelne der in § 21c Abs. 1 Z 1 bis 7 genannten Erzeugnisse unter Bedachtnahme auf die Marktlage der jeweiligen Erzeugnisse und die Notwendigkeit und Zweckmäßigkeit der Durchführung von Marketingmaßnahmen, höchstens aber bis zu den in Abs. 2 jeweils angeführten Sätzen, festzusetzen. Dabei ist insbesondere auf die Absatzentwicklung und die Erlössituation inländischer Erzeugnisse in Österreich und im Ausland Rücksicht zu nehmen.
-Schilling je
-Bezugseinheit
-(2) Der Höchstbeitrag beträgt für
-1. Milch............................... 75 S je t übernommener
-Milch
-2. Getreide.............................45 S je t
-Handelsvermahlung
-3. Rinder, zum
-Schlachten bestimmt................. 150 S je Stück
-geschlachtetem Rind
-4. Kälber, zum
-Schlachten bestimmt................. 30 S je Stück
-geschlachtetem Kalb
+§ 21d. (1) Die AMA hat bis Ende Oktober jedes Jahres für das nächstfolgende Kalenderjahr durch Verordnung die Beitragshöhe für die in § 21c Abs. 1 Z 1 bis 7 genannten Erzeugnisse unter Bedachtnahme auf die Marktlage der jeweiligen Erzeugnisse und die Notwendigkeit und Zweckmäßigkeit der Durchführung von Marketingmaßnahmen, höchstens aber bis zu den in Abs. 2 jeweils angeführten Sätzen, festzusetzen. Dabei ist insbesondere auf die Absatzentwicklung und die Erlössituation inländischer Erzeugnisse in Österreich und im Ausland Rücksicht zu nehmen.
+(1a) Für das Kalenderjahr 1996 sind die Beitragssätze für die in Abs. 2 Z 9 bis 16 genannten Erzeugnisse abweichend von Abs. 1 durch die AMA bis 31. August 1996 festzusetzen.
+(2) Der Höchstbeitrag beträgt Schilling je Bezugseinheit
+1. Milch ................ 75 S je t übernommene Milch
+2. Getreide ............. 45 S je t Handelsvermahlung
+3. Rinder, zum Schlachten
+bestimmt ............. 150 S je Stück geschlachtetem Rind
+4. Kälber, zum Schlachten
+bestimmt ............. 30 S je Stück geschlachtetem Kalb
 5. Schweine, zum
-Schlachten bestimmt................. 30 S je Stück
-geschlachtetem Schwein
+Schlachten bestimmt .. 30 S je Stück geschlachtetem Schwein
 6. Lämmer, Schafe, zum
-Schlachten bestimmt................. 30 S je Stück
-geschlachtetem Lamm, Schaf
-7. Schlachtgeflügel.................... 30 S je 100 kg
-Lebendgewicht
-8. Legehennen.......................... 0,90 S je
-Legehenne
-9. Gemüse und Obst 20.................. 20 S je 1 000
-angekaufter Waren
-10. Kartoffeln.......................... 20 S je 1 000 S
-angekaufter Waren
-11. Gartenbauerzeugnisse................. 3 S je Flächeneinheit
+Schlachten bestimmt .. 30 S je Stück geschlachtetem Lamm,
+Schaf
+7. Schlachtgeflügel ..... 30 S je 100 kg Lebendgewicht
+8. Legehennen ........... 0,90 S je Legehenne
+9. Gemüse, im Glashaus
+gezogen .............. 10 000 S je Hektar
+10. Gemüse, im Folienhaus
+gezogen .............. 7 000 S je Hektar
+11. Frischmarktgemüse
+intensiv (mit
+mindestens zwei Ernten
+pro Jahr und Fläche) . 1 300 S je Hektar
+12. Frischmarktgemüse
+extensiv (eine Ernte
+pro Jahr und Fläche) . 650 S je Hektar
+13. Einlegegurken ........ 500 S je Hektar
+14. sonstiges
+Verarbeitungsgemüse .. 200 S je Hektar
+15. Intensivobstanbau .... 1 000 S je Hektar
+16. Kartoffeln ........... 400 S je Hektar
+17. Gartenbauerzeugnisse . 3 S je Flächeneinheit
 (3) Der Beitrag beträgt für
-Wein...................................... 750 S je Hektar
-Weingartenfläche sowie
-0,15 S je Liter Wein
+Wein ....................... 750 S je Hektar Weingartenfläche
+sowie
+0,15 S je Liter Wein.
 
 ## § 21e
-<!-- {"label":"§ 21e","id":"NOR12086595","since":"1995-01-01","amended_by":"BGBl. Nr. 298/1995"} -->
+<!-- {"label":"§ 21e","id":"NOR12087835","since":"1996-07-01","amended_by":"BGBl. Nr. 420/1996"} -->
 
 **Beitragsschuldner**
 § 21e. (1) Beitragsschuldner ist:
@@ -335,38 +340,33 @@ Weingartenfläche sowie
 - 2. für Getreide der Inhaber der Mühle;
 - 3. für Rinder, Kälber, Schweine, Lämmer und Schafe, die zum Schlachten bestimmt sind, der Inhaber des Betriebs, in dem die der Untersuchungspflicht nach dem Fleischuntersuchungsgesetz, BGBl. Nr. 522/1982, unterliegenden Tiere geschlachtet werden und monatlich jeweils mehr als fünf Tiere geschlachtet werden;
 - 4. für Schlachtgeflügel der Inhaber der Geflügelschlächterei, sofern jährlich mindestens 5 000 Tiere geschlachtet werden;
-- 5. für Legehennen der Inhaber des Betriebs, der mehr als 1 000 Legehennen hält;
-- 6. für Gemüse und Obst
-  - a) der Erzeugerzusammenschluß oder
-  - b) der Inhaber des Betriebs, der mit diesen Waren Großhandel treibt, oder,
-  - c) soweit nicht ein anderer Betriebsinhaber bereits beitragspflichtig ist, der Inhaber des Betriebs, der diese Waren als Händler verkauft, bearbeitet oder zu Erzeugnissen verarbeitet, deren Charakter überwiegend von diesen Waren bestimmt wird und der Umsatz (§ 1 Abs. 1 Z 1 und 2 sowie Art. 3 und 7 UStG 1994) bei Gemüse und Obst mehr als 1 Million Schilling pro Jahr beträgt;
-- 7. für Kartoffeln
-  - a) der Erzeugerzusammenschluß oder
-  - b) der Inhaber des Betriebs, der mit Kartoffeln Großhandel treibt, oder,
-  - c) soweit nicht ein anderer Betriebsinhaber bereits beitragspflichtig ist, – der Inhaber des Betriebs, der Kartoffeln als Händler verkauft, bearbeitet oder zu Erzeugnissen verarbeitet, deren Charakter überwiegend von Kartoffeln bestimmt wird und der Umsatz (§ 1 Abs. 1 Z 1 und 2 und Art. 3 und 7 UStG 1994) bei Kartoffeln mehr als 1 Million Schilling pro Jahr beträgt;
+- 5. für Legehennen der Inhaber des Betriebs, der mehr als 500 Legehennen hält;
+- 6. für Gemüse und Obst der Bewirtschafter der Gemüse- und Obstanbauflächen, soweit die Flächen je Bewirtschafter bei Glashaus- oder Folienhausbewirtschaftung ein Mindestausmaß von 400 m2, bei Freilandbewirtschaftung ein Mindestausmaß von 0,25 ha aufweisen;
+- 7. für Kartoffeln der Bewirtschafter der Kartoffelanbauflächen, die je Bewirtschafter ein Mindestausmaß von 0,5 ha aufweisen;
 - 8. für Gartenbauerzeugnisse der Inhaber des Betriebs, der Schnittblumen, Zierpflanzen, Zier- und Nutzgehölze oder deren Pflanzgut (ausgenommen Forstpflanzgut) auf einer Mindestgrundfläche von 200 Flächeneinheiten erzeugt oder kultiviert. Als Flächeneinheiten gelten folgende Anbauflächen:
-  - a) bei Schnittblumen, Zierpflanzen oder deren Pflanzgut: 10,0 m2 Freiland, 1,0 m2 Gewächshaus oder beheizbares Folienhaus;
+  - a) bei Schnittblumen, Zierpflanzen oder deren Pflanzgut:
+10,0 m2 Freiland, 2,0 m2 Niederglasflächen (befestigte Mist- und Frühbeete), 1,0 m2 Gewächshaus oder beheizbares Folienhaus.
   - b) bei Zier- und Nutzgehölzen oder deren Pflanzgut: 20,0 m2 Freiland.
 Werden die unter den lit. a und b genannten Pflanzen miteinander im zeitlichen Wechsel oder gemischt angebaut, gelten als Flächeneinheit die Quadratmetersätze derjenigen Pflanzen, deren Anbau überwiegt;
 - 9. für Wein hinsichtlich des Flächenbeitrags der Bewirtschafter der Weingartenflächen, die je Bewirtschafter ein Gesamtausmaß von 0,3 ha übersteigen, sowie hinsichtlich des Beitrags auf die abgefüllte Menge die Winzergenossenschaft oder der Inhaber des Handelsbetriebs, die (der) Wein, der in Behältnissen mit einem Inhalt bis zu 50 l abgefüllt ist, erstmals in Verkehr bringt.
-(2) Der Verwaltungsrat kann festlegen, in welchem Ausmaß in den Fällen des Abs. 1 Z 1, 2, 3, 4, 6 und 7 der zu entrichtende Beitrag auf den jeweiligen Erzeuger überwälzt werden kann.
+(2) Der Verwaltungsrat kann festlegen, in welchem Ausmaß in den Fällen des Abs. 1 Z 1, 2, 3 und 4 der zu entrichtende Beitrag auf den jeweiligen Erzeuger überwälzt werden kann.
 
 ## § 21f
-<!-- {"label":"§ 21f","id":"NOR12086596","since":"1995-01-01","amended_by":"BGBl. Nr. 298/1995"} -->
+<!-- {"label":"§ 21f","id":"NOR12087836","since":"1996-07-01","amended_by":"BGBl. Nr. 420/1996"} -->
 
 Entstehung der Beitragsschuld
 § 21f. (1) Die Beitragsschuld entsteht
-- 1. in den Fällen des § 21c Abs. 1 Z 1, 5 und 6 im Zeitpunkt der Übernahme der Waren durch den Beitragsschuldner,
+- 1. in den Fällen des § 21c Abs. 1 Z 1 im Zeitpunkt der Übernahme der Waren durch den Beitragsschuldner,
 - 2. in den Fällen des § 21c Abs. 1 Z 2 im Zeitpunkt der Vermahlung des Getreides,
 - 3. in den Fällen des § 21c Abs. 1 Z 3 im Zeitpunkt der Schlachtung,
 - 4. in den Fällen des § 21c Abs. 1 Z 4 jeweils am 1. Jänner, 1. April, 1. Juli, 1. Oktober für die in den vorangegangenen drei Monaten jeweils am Quartalsende gehaltenen Legehennen,
-- 5. in den Fällen des § 21c Abs. 1 Z 8 und 9 jeweils am 1. Jänner für die im vorangegangenen Kalenderjahr mit Gartenbauerzeugnissen bebauten Flächeneinheiten bzw. bewirtschafteten Weingartenflächen,
+- 5. in den Fällen des
+  - a) § 21c Abs. 1 Z 5 und 6 jeweils am 15. Oktober für die im laufenden Kalenderjahr für die Erzeugung von Gemüse, Obst und Kartoffeln genutzten Flächen,
+  - b) § 21c Abs. 1 Z 7 jeweils am 15. April für die im vorangegangenen Kalenderjahr mit Gartenbauerzeugnissen bebauten Flächeneinheiten und
+  - c) in den Fällen des § 21c Abs. 1 Z 8 jeweils am 1. Jänner für die im vorangegangenen Kalenderjahr bewirtschafteten Weingartenflächen,
 - 6. in den Fällen des § 21c Abs. 1 Z 9 jeweils am 1. Jänner, 1. April, 1. Juli, 1. Oktober, erstmals aber am 1. April 1995, für die in den vorangegangenen drei Monaten erstmals in Verkehr gebrachten Mengen an Wein in Behältnissen mit einem 50 Litern.
 (2) Der Beitrag ist spätestens am letzten Tag des der Entstehung folgenden Kalendermonats an die AMA zu entrichten.
-(3) Wenn der Beitragsschuldner der AMA glaubhaft macht, daß
-- 1. in den Fällen des Abs. 1 Z 1 bis 3 im Jahresdurchschnitt der gemäß Abs. 2 zu entrichtende Beitrag geringer als 5 000 S ist oder
-- 2. in den Fällen des Abs. 1 Z 1 hinsichtlich der Übernahme von Gemüse, Obst sowie Kartoffeln beim Verkauf als Händler der jährlich zu erwartende Umsatz unter 1 Million Schilling liegt,
-kann die AMA im Falle der Z 1 eine Entrichtung für jeweils drei Kalendermonate oder im Falle der Z 2 eine andere abweichende Form der Entrichtung genehmigen oder verfügen. Die abweichende Entrichtungsform ist zu widerrufen, wenn im Fall der Z 1 die Beitragsschuld in drei aufeinanderfolgenden Monaten jeweils mehr als 5 000 S beträgt oder wenn die Einbringlichkeit gefährdet erscheint.
+(3) Wenn der Beitragsschuldner der AMA glaubhaft macht, daß in den Fällen des Abs. 1 Z 1 bis 3 im Jahresdurchschnitt der gemäß Abs. 2 zu entrichtende Beitrag geringer als 5 000 S ist, kann die AMA eine Entrichtung für jeweils drei Kalendermonate genehmigen oder verfügen. Die abweichende Entrichtungsform ist zu widerrufen, wenn die Beitragsschuld in drei aufeinanderfolgenden Monaten jeweils mehr als 5 000 S beträgt oder wenn die Einbringlichkeit gefährdet erscheint.
 
 ## § 21g
 <!-- {"label":"§ 21g","id":"NOR12083544","since":"1994-11-01","amended_by":"BGBl. Nr. 664/1994"} -->
@@ -377,17 +377,17 @@ Beitragserklärung
 (3) Stellt die AMA fest, daß der Beitrag nicht oder nicht in der richtigen Höhe entrichtet wurde, kann sie eine Erhöhung bis zum Zweifachen des Beitrags vorschreiben. Bei der Festsetzung dieser Erhöhung ist zu berücksichtigen, inwieweit dem Beitragsschuldner bei Beachtung der Bestimmungen dieses Bundesgesetzes das Erkennen der Beitragsschuld zugemutet werden konnte und die Nichtentrichtung oder nicht richtige Entrichtung erstmalig oder wiederholt erfolgt ist. Bei verspäteter Entrichtung kann die AMA, soweit es im Einzelfall keine unbillige Härte bedeutet, Verzugszinsen vorschreiben, deren Höhe den Diskontsatz der Oesterreichischen Nationalbank um 6 vH übersteigt.
 
 ## § 21h
-<!-- {"label":"§ 21h","id":"NOR12083545","since":"1994-11-01","amended_by":"BGBl. Nr. 664/1994"} -->
+<!-- {"label":"§ 21h","id":"NOR12087837","since":"1996-07-01","amended_by":"BGBl. Nr. 420/1996"} -->
 
 Aufzeichnungspflicht
-§ 21h. (1) Der Beitragsschuldner hat zur Feststellung des Beitrags und der Grundlagen seiner Berechnung geeignete Aufzeichnungen zu führen, die mindestens zu enthalten haben:
-- 1. Tag, Monat und Jahr des Entstehens der Beitragsschuld in den Fällen des § 21c Abs. 1 Z 1 bis 6 und 9,
+§ 21h. (1) Der Beitragsschuldner hat zur Feststellung des Beitrags und der Grundlage seiner Berechnung geeignete Aufzeichnungen zu führen, die mindestens zu enthalten haben:
+- 1. Tag, Monat und Jahr des Entstehens der Beitragsschuld in den Fällen des § 21c Abs. 1 Z 1 bis 4 und 9,
 - 2. Flächeneinheiten, aufgeschlüsselt nach einzelnen Kategorien gemäß § 21e Z 8 lit. a und b und deren überwiegender Bebauung mit den einzelnen Gartenbauerzeugnissen im vergangenen Jahr, in den Fällen des § 21c Abs. 1 Z 7,
 - 3. Art und Menge des vermahlenen Getreides in den Fällen des § 21c Abs. 1 Z 2,
-- 4. Art und Menge der übernommenen Erzeugnisse in den Fällen des § 21c Abs. 1 Z 1, 5 und 6,
+- 4. Art und Menge der übernommenen Erzeugnisse in den Fällen des § 21c Abs. 1 Z 1,
 - 5. Anzahl der geschlachteten Tiere in den Fällen des § 21c Abs. 1 Z 3,
 - 6. Anzahl der gehaltenen Legehennen in den Fällen des § 21c Abs. 1 Z 4,
-- 7. Wert der übernommenen Erzeugnisse in den Fällen des § 21c Abs. 1 Z 5 und 6,
+- 7. Art und Ausmaß der für die Gemüse-, Obst- und Kartoffelerzeugung genutzten Flächen in den Fällen des § 21c Abs. 1 Z 5 und 6,
 - 8. Anzahl der Flächeneinheiten in den Fällen des § 21c Abs. 1 Z 7,
 - 9. Ausmaß der Weingartenflächen in den Fällen des § 21c Abs. 1 Z 8,
 - 10. Menge des erstmals in Behältnissen mit einem Inhalt bis zu 50 Litern in Verkehr gebrachten Weins in den Fällen des § 21c Abs. 1 Z 9,
@@ -395,12 +395,13 @@ Aufzeichnungspflicht
 (2) Die der AMA im Zusammenhang mit der Beitragserhebung bekanntgewordenen Daten dürfen ohne ausdrückliche schriftliche Zustimmung des Beitragsschuldners nur zur Wahrnehmung der auf Grund dieses Abschnitts durchzuführenden Aufgaben herangezogen werden.
 
 ## § 21i
-<!-- {"label":"§ 21i","id":"NOR12083546","since":"1994-11-01","amended_by":"BGBl. Nr. 664/1994"} -->
+<!-- {"label":"§ 21i","id":"NOR12087838","since":"1996-07-01","amended_by":"BGBl. Nr. 420/1996"} -->
 
 Beitragserhebung
 § 21i. (1) Die Erhebung des Beitrags obliegt der AMA.
 (2) Gegen Bescheide der AMA auf Grund dieses Abschnitts ist eine Berufung an den Bundesminister für Land- und Forstwirtschaft zulässig.
 (3) Die AMA und der Bundesminister für Land- und Forstwirtschaft sind bei der Vollziehung dieses Abschnitts Abgabenbehörden im Sinne des § 49 Abs. 1 BAO in der jeweils geltenden Fassung; weiters ist der Bundesminister für Land- und Forstwirtschaft Oberbehörde bei Ausübung des Aufsichtsrechts.
+(4) Die AMA ist berechtigt, im Interesse der Raschheit, Zweckmäßigkeit und Wirtschaftlichkeit fällige Beiträge unter Anwendung des § 1438 ABGB aufzurechnen gegen von der AMA auszubezahlende Förderungen, die dem Beitragsschuldner gewährt werden, soweit diese Förderungen nicht durch Gemeinschaftsmittel finanziert werden.
 
 ## § 21j
 <!-- {"label":"§ 21j","id":"NOR12083547","since":"1994-11-01","amended_by":"BGBl. Nr. 664/1994"} -->
@@ -411,13 +412,13 @@ Beitragserhebung
 (3) Die restlichen Einnahmen aus dem Beitragsaufkommen bei Wein sind der österreichischen Weinmarketingservice GesmbH als Finanzierungsanteil des Bundes zur Durchführung von Marketingmaßnahmen im Weinbereich zur Verfügung zu stellen. Soweit diese Einnahmen bei der Österreichischen Weinmarketingservice GesmbH nicht zur Durchführung von Marketingmaßnahmen im Weinbereich verwendet werden oder werden können, gilt Abs. 2.
 
 ## § 21k
-<!-- {"label":"§ 21k","id":"NOR12083548","since":"1994-11-01","amended_by":"BGBl. Nr. 664/1994"} -->
+<!-- {"label":"§ 21k","id":"NOR12087839","since":"1996-07-01","amended_by":"BGBl. Nr. 420/1996"} -->
 
 Auskunftspflicht und Überprüfung
 § 21k. (1) Die AMA wird ermächtigt, zur Überprüfung der Einhaltung der Bestimmungen dieses Abschnitts durch ihre Organe oder die von ihr beauftragten Sachverständigen im gesamten Bundesgebiet die in Betracht kommenden Wirtschaftsräume, Betriebsflächen, Transportmittel und Aufzeichnungen zu überprüfen sowie von den Beitragsschuldnern Berichte und Nachweise zu fordern. Insbesondere
 - 1. ist Zutritt zu allen Wirtschaftsräumen, Betriebsflächen und Transportmitteln zu gewähren, die der Haltung, Bewirtschaftung oder Aufbewahrung der in § 21c genannten Erzeugnisse dienen oder dienen können,
 - 2. ist Auskunft über einschlägige Betriebsvorgänge zu geben,
-- 3. sind auf Verlangen vorhandene einschlägige Aufzeichnungen und Unterlagen, aus denen sich insbesondere die Menge der in § 21c genannten Erzeugnisse, die Anzahl der Schlachtungen, die Anzahl der Legehennen, der Wert der Erzeugnisse (§ 21c Abs. 1 Z 5 und 6), die Anzahl der Flächeneinheiten und die Art der Bebauung dieser Flächeneinheiten mit bestimmten Gartenbauerzeugnissen und das Ausmaß der Flächen ergibt, vorzulegen und ist in diese Einsicht zu gewähren und
+- 3. sind auf Verlangen vorhandene einschlägige Aufzeichnungen und Unterlagen, aus denen sich insbesondere die Menge der in § 21c genannten Erzeugnisse, die Anzahl der Schlachtungen, die Anzahl der Legehennen, das Ausmaß und die Art der Nutzung der der Gemüse-, Obst- und Kartoffelerzeugung dienenden Flächen, die Anzahl der Flächeneinheiten und die Art der Bebauung dieser Flächeneinheiten mit bestimmten Gartenbauerzeugnissen und das Ausmaß der Flächen ergibt, vorzulegen und ist in diese Einsicht zu gewähren und
 - 4. sind auf Verlangen vorhandene einschlägige Betriebseinrichtungen kostenlos zur Verfügung zu stellen, um eine Überprüfung abwickeln zu können.
 (2) In den Fällen des § 21c Abs. 1 Z 8 und 9 wird - unbeschadet der Kontrolle durch Organe der AMA oder von ihr beauftragte Sachverständige - auch der Bundesminister für Land- und Forstwirtschaft (Bundeskellereiinspektion) ermächtigt, Kontrollen gemäß Abs. 1 durchzuführen.
 
@@ -514,10 +515,11 @@ Förderungsverwaltung durch die AMA
 § 28a. Die AMA kann, soweit von den Ländern für gemeinschaftlich finanzierte Maßnahmen Geldmittel bereitzustellen sind, auf Ersuchen der Länder bei gemeinschaftlich finanzierten Förderungsmaßnahmen die Auszahlung von Landesmitteln gemeinsam mit den Bundesmitteln abwickeln.
 
 ## § 29
-<!-- {"label":"§ 29","id":"NOR12078603","since":"1992-07-01"} -->
+<!-- {"label":"§ 29","id":"NOR12087840","since":"1996-07-01","amended_by":"BGBl. Nr. 420/1996"} -->
 
 Verwaltungsvorschriften
 § 29. (1) Die AMA hat bei der Durchführung von Verwaltungsverfahren das Allgemeine Verwaltungsverfahrensgesetz anzuwenden, soweit nicht ausdrücklich anderes angeordnet ist.
+(1a) Ausfertigungen der AMA, die mittels automationsunterstützter Datenverarbeitung erstellt werden, bedürfen weder einer Unterschrift noch einer Beglaubigung und gelten, wenn sie weder eine Unterschrift noch eine Beglaubigung aufweisen, als durch den Zeichnungsberechtigten des auf der Ausfertigung bezeichneten Organs der AMA genehmigt.
 (2) Das Recht, Beiträge und Zuschüsse festzusetzen oder zu beanspruchen oder zu Unrecht geleistete Beiträge und Zuschüsse zurückzufordern, unterliegt der Verjährung. Die Verjährungsfrist beträgt fünf Jahre, bei Vorliegen einer gerichtlich strafbaren Handlung zehn Jahre. Die Verjährungsfrist beginnt mit Ablauf des Kalenderjahres, für das die Leistungspflicht oder der Leistungsanspruch entstanden ist oder für das zu Unrecht Leistungen erbracht wurden. Hinsichtlich der Unterbrechung der Verjährung ist § 209 Abs. 1 und § 238 BAO anzuwenden.
 (3) Soweit auf Grund des Marktordnungsgesetzes 1985, des Mühlengesetzes 1981 oder des Viehwirtschaftsgesetzes 1983 Berufungen zulässig sind, kann gegen Bescheide des zuständigen Organs der AMA Berufung an den Bundesminister für Land- und Forstwirtschaft und hinsichtlich des Geschäftsbereichs Mühlen jedoch an den Bundesminister für wirtschaftliche Angelegenheiten erhoben werden.
 
@@ -549,13 +551,14 @@ Verlautbarungen
 (2) Verordnungen gemäß Abs. 1 treten am Tag nach ihrer Kundmachung in Wirksamkeit, sofern nicht darin ein anderer Wirksamkeitsbeginn festgesetzt ist.
 
 ## § 33
-<!-- {"label":"§ 33","id":"NOR12078607","since":"1992-07-01"} -->
+<!-- {"label":"§ 33","id":"NOR12087841","since":"1996-07-01","amended_by":"BGBl. Nr. 420/1996"} -->
 
 Aufbewahrungspflicht
-§ 33. Die AMA hat Unterlagen und Aufzeichnungen von allgemeiner oder grundsätzlicher Bedeutung dauernd aufzubewahren. Sonstige Unterlagen und Aufzeichnungen sind mindestens zehn Jahre aufzubewahren; diese Frist beginnt mit Ablauf des Kalenderjahres, in welchem
+§ 33. (1) Die AMA hat Unterlagen und Aufzeichnungen von allgemeiner oder grundsätzlicher Bedeutung dauernd aufzubewahren. Sonstige Unterlagen und Aufzeichnungen sind mindestens sieben Jahre aufzubewahren; diese Frist beginnt mit Ablauf des Kalenderjahres, in welchem
 - 1. bei Dauerrechtsverhältnissen das Rechtsverhältnis geendet hat,
 - 2. in den übrigen Fällen die AMA letztmalig in der betreffenden Angelegenheit tätig gewesen ist.
-Die AMA ist verpflichtet, alle Unterlagen und Aufzeichnungen, die ihr vom Milchwirtschaftsfonds, vom Getreidewirtschaftsfonds, vom Mühlenfonds, von der Vieh- und Fleischkommission beim Bundesministerium für Land- und Forstwirtschaft oder von den Bundesministern für Land- und Forstwirtschaft und für wirtschaftliche Angelegenheiten übermittelt wurden, nach den gleichen Grundsätzen wie ihre eigenen Unterlagen aufzubewahren.
+(2) Die AMA ist verpflichtet, alle Unterlagen und Aufzeichnungen, die ihr vom Milchwirtschaftsfonds, vom Getreidewirtschaftsfonds, vom Mühlenfonds, von der Vieh- und Fleischkommission beim Bundesministerium für Land- und Forstwirtschaft oder von den Bundesministern für Land- und Forstwirtschaft und für wirtschaftliche Angelegenheiten übermittelt wurden, nach den gleichen Grundsätzen wie ihre eigenen Unterlagen aufzubewahren.
+(3) Die AMA kann die in Abs. 1 bezeichneten Unterlagen auch in Form von Datenträgern aufbewahren. Dabei ist sicherzustellen, daß die Daten bei Bedarf abrufbar sind und schriftliche Ausdrucke hergestellt werden können.
 
 ## § 34
 <!-- {"label":"§ 34","id":"NOR12078608","since":"1993-07-01"} -->
@@ -641,6 +644,14 @@ Datenverkehr
 
 **Verweisungen**
 § 42. Soweit in diesem Bundesgesetz auf Bestimmungen anderer Bundesgesetze verwiesen wird, sind diese in ihrer jeweils geltenden Fassung anzuwenden.
+
+## § 42a
+<!-- {"label":"§ 42a","id":"NOR12087842","since":"1996-07-01","amended_by":"BGBl. Nr. 420/1996"} -->
+
+Strafbestimmungen
+§ 42a. (1) Sofern die Tat nicht den Tatbestand einer in die Zuständigkeit der Gerichte fallenden strafbaren Handlung bildet, begeht eine Verwaltungsübertretung, wer entgegen einer Vorschrift in Verordnungen auf Grund des § 12 Z 12 einer Meldungs-, Aufzeichnungs- oder Aufbewahrungspflicht zuwiderhandelt. Die Verwaltungsübertretung ist von der Bezirksverwaltungsbehörde mit Geldstrafe bis zu 50 000 S zu bestrafen.
+(2) Der Versuch ist strafbar. Für den Fall der Uneinbringlichkeit der Geldstrafe ist eine Ersatzfreiheitsstrafe bis zu sechs Wochen festzusetzen.
+(3) Die AMA ist nach Maßgabe ihrer Zuständigkeit von den Verwaltungsbehörden und Gerichten über den Ausgang der bei ihnen auf Grund dieser Bestimmung anhängigen Strafverfahren zu verständigen.
 
 ## § 43
 <!-- {"label":"§ 43","id":"NOR12086606","since":"1995-05-05","amended_by":"BGBl. Nr. 298/1995"} -->
