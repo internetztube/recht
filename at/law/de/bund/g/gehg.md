@@ -2954,7 +2954,7 @@ Referent B in der Generaldirektion für die Post- und Telegraphenverwaltung und 
 Referent B im Fernmeldezentralbüro,
 2.4. in der Dienstzulagengruppe 2:
 2.4.1. im Verwaltungsdienst:
-Stellvertreter des Leiters des Rechenzentrums,
+Leiter einer Service-Abteilung im Rechenzentrum
 2.4.2. im Postdienst:
 Leiter eines Postamtes I. Klasse, zweiter Stufe,
 2.4.3. im Postautodienst:
@@ -2972,7 +2972,7 @@ Referent in gehobener technischer Verwendung im Fernmeldetechnischen Zentralamt,
 Referent B in gehobener technischer Verwendung im Frequenzbüro und im Zulassungsbüro,
 2.6. in der Dienstzulagengruppe 3:
 2.6.1. im Verwaltungsdienst:
-Leiter der RZ-Planung,
+ADV-Planer und -Controller im Rechenzentrum
 2.6.2. im Postdienst:
 Leiter eines Postamtes I. Klasse, dritter Stufe,
 2.6.3. im Postautodienst:
@@ -2989,7 +2989,7 @@ Referent B in einem Fernmeldebüro,
 3. in der Verwendungsgruppe PT 3:
 3.1. in der Dienstzulagengruppe 1:
 3.1.1. im Verwaltungsdienst:
-Anwendungsorganisator im Rechenzentrum,
+ADV-Anwendungsentwickler im Rechenzentrum,
 3.1.2. im Postdienst:
 Leiter eines Postamtes II. Klasse, erster Stufe,
 3.1.3. im Postautodienst:
@@ -3003,7 +3003,7 @@ Leiter eines Funküberwachungsbereiches,
 Referent B 4 in einer Post- und Telegraphendirektion,
 3.3. in der Dienstzulagengruppe 2:
 3.3.1. im Verwaltungsdienst:
-Programmierer im Rechenzentrum,
+ADV-Beschaffer und -Disponent im Rechenzentrum,
 3.3.2. im Postdienst:
 Leiter eines Postamtes II. Klasse, zweiter Stufe,
 3.3.3. im Postautodienst:
