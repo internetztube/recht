@@ -13,7 +13,7 @@ language_status: "official"
 # Erklärung von Straßen als Eisenbahnzufahrtsstraßen
 
 ## § 1
-<!-- {"label":"§ 1","id":"LBG40010385","since":"1934-11-08"} -->
+<!-- {"label":"§ 1","id":"LBG40010386","since":"1959-09-22","amended_by":"LGBl. Nr. 15/1959"} -->
 
 A. Im Bezirk Neusiedl am See
 Bahnhöfe
@@ -32,7 +32,7 @@ Von der Gemeindestraße in Gattendorf (Bahngrenzstein 32 und 33) bis zur Einfahr
 - 7. Pama:
 Von der Pama - Deutsch Jahrndorf Bezirksstraße (Bahn-km. 56,235), bis zur Einfahrt zu den Güterdienstanlagen des Bahnhofes Pama (Bahn-km. 56,235), 200 Meter.
 - 8. Kittsee:
-Von der Kittseer Bundesstraße (Bahn-km. 61,340) bis zu Einfahrt zu den Güterdienstanlagen des Bahnhofes Kittsee (Bahn-km. 61,058), 291 Meter.
+Von der Kittseer Bundesstraße (Bahn-km. 61,340) bis zu Einfahrt zu den Güterdienstanlagen des Bahnhofes Kittsee (Bahn-km. 61.058), 291 Meter.
 - 9. Neusiedl am See:
 Von der Neusiedler Landesstraße km. 36,727 bis zum Aufnahmsgebäude des Bahnhofes Neusiedl am See, 322 Meter.
 - 10. Weiden am See: Von der Hauptstraße in Weiden am See bis zum Bahnhof Weiden am See, 71 Meter.
@@ -96,7 +96,7 @@ Von der Steinberg-Mannersdorfer Gemeindestraße bis zum Gütermagazin des Bahnho
 - 9. Rattersdorf-Liebing:
 Von der Tatzmannsdorfer Bundesstraße, Günser Ast, bis zum Güterschuppen des Bahnhofes Rattersdorf-Liebing, 90. Meter.
 - 10. Unterloisdorf:
-Von der Günser Bundesstraße (Bahn-km. 95,517) bis zum Fuße der Güterschuppenrampenauffachrt des Bahnhofes Unterloisdorf (Bahnkm. 95,517), 175 Meter.
+Von der Günser Bundesstraße (Bahn-km. 95,517) bis zum Fuße der Güterschuppenrampenauffachrt des Bahnhofes Unterloisdorf (Bahnkm. 95.517), 175 Meter.
 - 11. Kloster-Marienberg:
 Von der Gemeindestraße (Bahn-km. 93,154) bis zum Gütermagazin des Bahnhofes Kloster-Marienberg (Bahn-km. 93,226), 135 Meter.
 - 12. Frankenau: Von der Lutzmannsburger Bezirksstraße (Bahn-km 88.850) bis zum Ende der Magazinsverladerampe des Bahnhofes Frankenau (Bahn-km. 89,033) 160 Meter.
@@ -116,7 +116,7 @@ Von der Güssinger Bundesstraße bei km. 0,6 bis zum Bahnhofvorplatz, 108 Meter.
 - 6. Oberwart:
 Von der Steinamangerstraße bsi km. 16,3 bis zum Bahnhofvorplatz, 180 Meter.
 - 7. Pinkafeld:
-Von der Neustifter Bezirksstraße bei km. 50,15 bis zum Aufnahmsgebäude des Bahnhofes Pinkafeld, 20 Meter.
+Von der Neustifter Bezirksstraße II. Ordnung bei km. 50,15 bis zum Aufnahmsgebäude des Bahnhofes Pinkafeld, 63 m.
 - 8. Oberschützen:
 Von der Oberschützener Bezirksstraße, bei km. 2,6 bis 14 Meter vor der straßenseitigen Flucht des Aufnahmsgebäudes des Bahnhofes Oberschützen, 547 Meter.
 - 9. Bad Tatzmannsdorf:
