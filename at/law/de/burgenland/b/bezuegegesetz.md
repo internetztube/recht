@@ -70,11 +70,11 @@ Den obersten Organen im Sinne des § 1 gebührt neben ihren Bezügen ein monatli
 Für die Ermittlung der Höhe der Sonderzahlung gilt § 3 Abs. 3 des Gehaltsgesetzes 1956, BGBl. Nr. 54, in der für die landesbeamten jeweils geltenden Fassung sinngemäß.
 
 ## § 9
-<!-- {"label":"§ 9","id":"LBG40012433","since":"1981-01-01","amended_by":"LGBl. Nr. 12/1981"} -->
+<!-- {"label":"§ 9","id":"LBG40012440","since":"1983-02-01","amended_by":"LGBl. Nr. 4/1983"} -->
 
 **§ 9**
 (1) Die Mitglieder des Landtages, der Landeshauptmannstellvertreter und die Landesräte haben einen monatlichen Pensionsbeitrag sowie einen Pensionsbeitrag von jeder Sonderzahlung zu entrichten.
-(2) Der monatliche Pensionsbeitrag beträgt für Mitglieder des Landtages 7 v.H., für den Landeshauptmann-Stellvertreter und die Landesräte 9 v.H. des Bezuges und der Sonderzahlungen.
+(2) Der monatliche Pensionsbeitrag beträgt für Mitglieder des Landtages 13 v.H., für den Landeshauptmann-Stellvertreter und die Landesräte 16 v.H. des Bezuges und der Sonderzahlungen.
 (3) Werden als Mitglied des Nationalrates oder Bundesrates oder eines anderen Landtages verbrachte Zeiten gemäß § 19 Abs. 2 lit. b eingerechnet, so ist nachträglich ein Beitrag zu leisten. Dieser beträgt
 - a) für Zeiten vom 1. Jänner 1961 bis 31. Dezember 1977 5 v.H.
 - b) für Zeiten vom 1. Jänner 1978 bis 31. Dezember 1978 5,5 v.H.
