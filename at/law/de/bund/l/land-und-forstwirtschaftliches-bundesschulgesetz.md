@@ -12,6 +12,21 @@ language_status: "official"
 
 # Land- und forstwirtschaftliches Bundesschulgesetz
 
+## § 10
+<!-- {"label":"§ 10","id":"NOR12118761","since":"1967-09-01"} -->
+
+**§ 10. Aufbau**
+(1) Die höheren land- und forstwirtschaftlichen Lehranstalten schließen an die 8. Schulstufe an und umfassen fünf Schulstufen (9. bis 13. Schulstufe).
+(2) Jeder Schulstufe hat ein Jahrgang zu entsprechen.
+(3) Die Bestimmung des Abs. 1 gilt nicht für die Sonderformen (§ 18) der höheren land- und forstwirtschaftlichen Lehranstalten.
+
+## § 16
+<!-- {"label":"§ 16","id":"NOR12118767","since":"1967-09-01"} -->
+
+**§ 16. Unterricht und Lehreinrichtungen**
+(1) Der Unterricht an höheren land- und forstwirtschaftlichen Lehranstalten besteht aus einem allgemeinbildenden Unterricht und einem Fachunterricht. Letzterer gliedert sich in einen theoretischen und soweit ihn die Bildungs- und Lehraufgaben erforderlich machen einen praktischen Unterricht.
+(2) Der gesetzliche Schulerhalter hat Vorsorge zu treffen, daß der praktische Unterricht in Lehreinrichtungen (wie Lehrbetrieb, Lehrhaushalt, Lehrwerkstätte) durchgeführt werden kann.
+
 ## § 20
 <!-- {"label":"§ 20","id":"NOR12118771","since":"1966-09-01"} -->
 
