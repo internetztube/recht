@@ -493,7 +493,7 @@ zu übermitteln.
 (5) Die §§ 13 Abs. 2, 18 Abs. 2, 19 Abs. 3, 20 Abs. 4 und 21 Abs. 4 in der Fassung des Bundesgesetzes BGBl. I Nr. 102/2002 treten mit 1. Juli 2002, jedoch nicht vor dem vierten der Kundmachung folgenden Monatszweiten in Kraft.
 
 ## Anl. 1
-<!-- {"label":"Anl. 1","id":"NOR40019230","since":"2001-07-07","amended_by":"BGBl. I Nr. 62/2001"} -->
+<!-- {"label":"Anl. 1","id":"NOR40019281","since":"2005-01-01","amended_by":"BGBl. I Nr. 62/2001"} -->
 
 Anlage 1: Konzentration
 zu § 3 Abs. 1
@@ -505,7 +505,7 @@ ____________________________________________________________________
 Schwefeldioxid 200 *1) 120
 Kohlenstoffmonoxid 10
 Stickstoffdioxid 200 30 *2)
-Schwebestaub 150
+Schwebestaub (Anm.: tritt am 31. 12. 2004 außer Kraft)
 PM tief 10 50 *3) 40
 Blei in PM tief 10 0,5
 Benzol 5

@@ -130,7 +130,7 @@ sowie Angaben über die zur Abschätzung der Umweltauswirkungen angewandten Meth
 <!-- {"label":"§ 7","id":"NOR40058723","since":"2005-01-01","amended_by":"BGBl. I Nr. 153/2004"} -->
 
 **Zeitplan**
-§ 7. (1) Die Behörde hat einen Zeitplan für den Ablauf des Verfahrens zu erstellen, in dem für die einzelnen Verfahrensschritte unter Berücksichtigung der durch Art, Größe und Standort des Vorhabens notwendigen Erhebungen und Untersuchungen Fristen festgelegt werden.
+§ 7. (1) Die Behörde hat einen Zeitplan für den Ablauf des Verfahrens zu erstellen, in dem für die einzelnen Verfahrensschritte unter Berücksichtigung der durch Art, Größe und Standort des Vorhabens notwendigen Erhebungen und Untersuchungen Fristen festgelegt werden. Der Zeitplan ist im Internet zu veröffentlichen. Erhebliche Überschreitungen des Zeitplans sind im Genehmigungsbescheid zu begründen.
 (2) Bei Vorhaben, die in Spalte 1 des Anhanges 1 angeführt sind, hat die Behörde erster Instanz die Entscheidung (§ 73 AVG) über den Antrag gemäß § 5 ohne unnötigen Aufschub, spätestens neun Monate nach Antragstellung zu treffen.
 (3) Bei Vorhaben, die in Spalte 2 oder 3 des Anhanges 1 angeführt sind, hat die Behörde die Entscheidung (§ 73 AVG) über den Antrag gemäß § 5 ohne unnötigen Aufschub, spätestens sechs Monate nach Antragstellung zu treffen.
 (4) Hat die Behörde aus anderen Verfahren wesentliche Kenntnisse über Inhalte eines Vorhabens erlangt, so ist auf solche aktuellen Kenntnisse zurückzugreifen und die Entscheidungsfristen gemäß Abs. 2 und 3 sind um jeweils drei Monate zu verkürzen, sofern der Antrag gemäß § 5 in zeitlich engem Zusammenhang mit diesen steht.
@@ -258,14 +258,22 @@ Die Behörde hat dabei das Ermittlungsverfahren und die Umweltverträglichkeitsp
 hinsichtlich Nachbarn/Nachbarinnen im Ausland gilt für Staaten, die nicht Vertragsparteien des Abkommens über den Europäischen Wirtschaftsraum sind, der Grundsatz der Gegenseitigkeit;
 - 2. die nach den anzuwendenden Verwaltungsvorschriften vorgesehenen Parteien, soweit ihnen nicht bereits nach Z 1 Parteistellung zukommt;
 - 3. der Umweltanwalt gemäß Abs. 3;
-- 4. das wasserwirtschaftliche Planungsorgan gemäß Abs. 3;
-- 5. Gemeinden gemäß Abs. 3 und
-- 6. Bürgerinitiativen gemäß Abs. 4, ausgenommen im vereinfachten Verfahren (Abs. 2).
+- 4. das wasserwirtschaftliche Planungsorgan zur Wahrnehmung der wasserwirtschaftlichen Interessen gemäß § 55 Abs. 4 WRG 1959;
+- 5. Gemeinden gemäß Abs. 3;
+- 6. Bürgerinitiativen gemäß Abs. 4, ausgenommen im vereinfachten Verfahren (Abs. 2) und
+- 7. Umweltorganisationen, die gemäß Abs. 7 anerkannt wurden.
 (2) Im vereinfachten Verfahren können Bürgerinitiativen gemäß Abs. 4 als Beteiligte mit dem Recht auf Akteneinsicht am Verfahren teilnehmen.
-(3) Der Umweltanwalt, das wasserwirtschaftliche Planungsorgan sowie die Standortgemeinde und die an diese unmittelbar angrenzenden österreichischen Gemeinden, die von wesentlichen negativen Auswirkungen des Vorhabens auf die Umwelt betroffen sein können, haben im Genehmigungsverfahren und im Verfahren nach § 20 Parteistellung. Sie sind berechtigt, die Einhaltung von Rechtsvorschriften, die dem Schutz der Umwelt oder der von ihnen wahrzunehmenden öffentlichen Interessen dienen, als subjektives Recht im Verfahren geltend zu machen, Rechtsmittel zu ergreifen und Beschwerde an den Verwaltungsgerichtshof oder den Verfassungsgerichtshof zu erheben. Die Parteistellung und Beschwerdebefugnis des wasserwirtschaftlichen Planungsorgans dient der Wahrnehmung wasserwirtschaftlicher Interessen.
-(4) Eine Stellungnahme gemäß § 9 Abs. 4 kann durch Eintragung in eine Unterschriftenliste unterstützt werden, wobei Name, Anschrift und Geburtsdatum anzugeben und die Unterschrift beizufügen ist. Die Unterschriftenliste ist gleichzeitig mit der Stellungnahme einzubringen. Wurde eine Stellungnahme von mindestens 200 Personen, die zum Zeitpunkt der Unterstützung in der Standortgemeinde oder in einer an diese unmittelbar angrenzenden Gemeinde für Gemeinderatswahlen wahlberechtigt waren, unterstützt, dann nimmt diese Personengruppe (Bürgerinitiative) am Verfahren zur Erteilung der Genehmigung für das Vorhaben und nach § 20 als Partei oder als Beteiligte (Abs. 2) teil. Als Partei ist sie berechtigt, die Einhaltung von Umweltschutzvorschriften als subjektives Recht im Verfahren geltend zu machen, Rechtsmittel zu ergreifen und Beschwerde an den Verwaltungsgerichtshof oder den Verfassungsgerichtshof zu erheben.
+(3) Der Umweltanwalt, die Standortgemeinde und die an diese unmittelbar angrenzenden österreichischen Gemeinden, die von wesentlichen Auswirkungen des Vorhabens auf die Umwelt betroffen sein können, haben im Genehmigungsverfahren und im Verfahren nach § 20 Parteistellung. Sie sind berechtigt, die Einhaltung von Rechtsvorschriften, die dem Schutz der Umwelt oder der von ihnen wahrzunehmenden öffentlichen Interessen dienen, als subjektives Recht im Verfahren geltend zu machen und Beschwerde an den Verwaltungsgerichtshof zu erheben.
+(4) (Verfassungsbestimmung) Eine Stellungnahme gemäß § 9 Abs. 5 kann durch Eintragung in eine Unterschriftenliste unterstützt werden, wobei Name, Anschrift und Geburtsdatum anzugeben und die Unterschrift beizufügen ist. Die Unterschriftenliste ist gleichzeitig mit der Stellungnahme einzubringen. Wurde eine Stellungnahme von mindestens 200 Personen, die zum Zeitpunkt der Unterstützung in der Standortgemeinde oder in einer an diese unmittelbar angrenzenden Gemeinde für Gemeinderatswahlen wahlberechtigt waren, unterstützt, dann nimmt diese Personengruppe (Bürgerinitiative) am Verfahren zur Erteilung der Genehmigung für das Vorhaben und nach § 20 als Partei oder als Beteiligte (Abs. 2) teil. Als Partei ist sie berechtigt, die Einhaltung von Umweltschutzvorschriften als subjektives Recht im Verfahren geltend zu machen und Beschwerde an den Verwaltungsgerichtshof oder den Verfassungsgerichtshof zu erheben.
 (5) Vertreter/in der Bürgerinitiative ist die in der Unterschriftenliste als solche bezeichnete Person, mangels einer solchen Bezeichnung die in der Unterschriftenliste an erster Stelle genannte Person. Der Vertreter/die Vertreterin ist auch Zustellungsbevollmächtigter gemäß § 9 Abs. 1 des Zustellgesetzes, BGBl. Nr. 200/1982. Scheidet der Vertreter/die Vertreterin aus, so gilt als Vertreter/in der Bürgerinitiative die in der Unterschriftenliste jeweils nächstgereihte Person. Der Vertreter/die Vertreterin kann mittels schriftlicher Erklärung an die Behörde durch eine/n andere/n ersetzt werden. Eine solche Erklärung bedarf der Unterschrift der Mehrheit der Bürgerinitiative.
-(Anm.: Abs. 6 bis 10 treten mit 1.1.2005 in Kraft)
+(6) Umweltorganisation ist ein Verein oder eine Stiftung,
+- 1. der/die als vorrangigen Zweck gemäß Vereinsstatuten oder Stiftungserklärung den Schutz der Umwelt hat,
+- 2. der/die gemeinnützige Ziele im Sinn der §§ 35 und 36 BAO, BGBl. Nr. 194/1961, verfolgt und
+- 3. der/die vor Antragstellung gemäß Abs. 7 mindestens drei Jahre mit dem unter Z 1 angeführten Zweck bestanden hat.
+(7) (Verfassungsbestimmung) Der Bundesminister/die Bundesministerin für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft hat im Einvernehmen mit dem Bundesminister/der Bundesministerin für Wirtschaft und Arbeit auf Antrag mit Bescheid zu entscheiden, ob eine Umweltorganisation die Kriterien des Abs. 6 erfüllt und in welchen Bundesländern die Umweltorganisation zur Ausübung der Parteienrechte befugt ist. Gegen die Entscheidung kann auch Beschwerde an den Verfassungsgerichtshof erhoben werden.
+(8) Dem Antrag gemäß Abs. 7 sind geeignete Unterlagen anzuschließen, aus denen hervorgeht, dass die Kriterien des Abs. 6 erfüllt werden und auf welches Bundesland/welche Bundesländer sich der Tätigkeitsbereich der Umweltorganisation erstreckt. Eine Ausübung der Parteienrechte ist in Verfahren betreffend Vorhaben möglich, die in diesem Bundesland/in diesen Bundesländern oder daran unmittelbar angrenzenden Bundesland/Bundesländern verwirklicht werden sollen. Der Bundesminister/die Bundesministerin für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft veröffentlicht auf der Homepage des Bundesministeriums für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft eine Liste jener Umweltorganisationen, die mit Bescheid gemäß Abs. 7 anerkannt wurden. In der Liste ist anzuführen, in welchen Bundesländern die Umweltorganisation zur Ausübung der Parteienrechte befugt ist.
+(9) Eine gemäß Abs. 7 anerkannte Umweltorganisation ist verpflichtet, den Wegfall eines in Abs. 6 festgelegten Kriteriums unverzüglich dem Bundesminister/der Bundesministerin für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft zu melden. Auf Verlangen des Bundesministers/der Bundesministerin für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft hat die Umweltorganisation geeignete Unterlagen vorzulegen, aus denen hervorgeht, dass die Kriterien des Abs. 6 weiterhin erfüllt werden. Wird dem Bundesminister/der Bundesministerin für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft bekannt, dass eine anerkannte Umweltorganisation ein Kriterium gemäß Abs. 6 nicht mehr erfüllt, ist dies mit Bescheid im Einvernehmen mit dem Bundesminister/der Bundesministerin für Wirtschaft und Arbeit festzustellen. Die Liste gemäß Abs. 8 ist entsprechend zu ändern.
+(10) Eine gemäß Abs. 7 anerkannte Umweltorganisation hat Parteistellung und ist berechtigt, die Einhaltung von Umweltschutzvorschriften im Verfahren geltend zu machen, soweit sie während der Auflagefrist gemäß § 9 Abs. 1 schriftlich Einwendungen erhoben hat. Sie ist auch berechtigt, Beschwerde an den Verwaltungsgerichtshof zu erheben.
 (11) Eine Umweltorganisation aus einem anderen Staat kann die Rechte gemäß Abs. 10 wahrnehmen, wenn eine Benachrichtigung des anderen Staates gemäß § 10 Abs. 1 Z 1 erfolgt ist, sich die Auswirkungen auf jenen Teil der Umwelt des anderen Staates erstrecken, für deren Schutz die Umweltorganisation eintritt und sich die Umweltorganisation im anderen Staat am Verfahren zur Umweltverträglichkeitsprüfung beteiligen könnte, wenn das Vorhaben in diesem Staat verwirklicht würde.
 
 ## § 20
@@ -637,66 +645,43 @@ Bei der Entscheidung im Einzelfall ist § 24 Abs. 5 anzuwenden.
 Der Anhang enthält die gemäß § 3 UVP-pflichtigen Vorhaben.
 In Spalte 1 und 2 finden sich jene Vorhaben, die jedenfalls UVP-pflichtig sind und einem UVP-Verfahren (Spalte 1) oder einem vereinfachten Verfahren (Spalte 2) zu unterziehen sind. Bei in Anhang 1 angeführten Änderungstatbeständen ist ab dem angeführten Schwellenwert eine Einzelfallprüfung durchzuführen; sonst gilt § 3a Abs. 2 und 3, außer es wird ausdrücklich nur die “Neuerrichtung”, der “Neubau” oder die “Neuerschließung” erfasst.
 In Spalte 3 sind jene Vorhaben angeführt, die nur bei Zutreffen besonderer Voraussetzungen der UVP-Pflicht unterliegen. Für diese Vorhaben hat ab den angegebenen Mindestschwellen eine Einzelfallprüfung zu erfolgen. Ergibt diese Einzelfallprüfung eine UVP-Pflicht, so ist nach dem vereinfachten Verfahren vorzugehen.
-Die in der Spalte 3 genannten Kategorien schutzwürdiger Gebiete werden in Anhang 2 definiert. Gebiete der Kategorien A, C und D sind für die UVP-Pflicht eines Vorhabens jedoch nur dann zu berücksichtigen, wenn sie am Tag der Antragstellung ausgewiesen sind.
-____________________________________________________________________
+Die in der Spalte 3 genannten Kategorien schutzwürdiger Gebiete werden in Anhang 2 definiert. Gebiete der Kategorien A, C, D und E sind für die UVP-Pflicht eines Vorhabens jedoch nur dann zu berücksichtigen, wenn sie am Tag der Antragstellung ausgewiesen sind.
+___________________________________________________________________
 UVP UVP im vereinfachten Verfahren
-________________________________________________________________
+___________________________________________________________________
 Spalte 1 Spalte 2 Spalte 3
-____________________________________________________________________
+___________________________________________________________________
 Abfallwirtschaft
-____________________________________________________________________
-Z 1 a) Untertage-
-deponien für
+___________________________________________________________________
+Z 1 a) Deponien für
 gefährliche
 Abfälle;
-Berechnungs-
-grundlage
-(§ 3a Abs. 2)
-für Änderungen
-ist das
-bescheidmäßig
+Berechnungsgrundlage
+(§ 3a Abs. 3) für
+Änderungen ist
+das bescheidmäßig
 genehmigte
 Gesamtvolumen;
 b) Anlagen zur
-biologischen
+biologischen,
+physikalischen
 oder
-mechanisch-
-biologischen
-Behandlung
-von
-gefährlichen
-Abfällen oder
-von Altölen
-mit einer
-Kapazität von
-mindestens
+mechanisch-biologischen
+Behandlung von
+gefährlichen Abfällen
+mit einer Kapazität
+von mindestens
 20 000 t/a;
-c) sonstige
+c) sonstige Anlagen
+zur Behandlung
+(thermisch, chemisch)
+von gefährlichen
+Abfällen;
+ausgenommen sind
 Anlagen zur
-Behandlung
-(thermisch,
-chemisch,
-physikalisch)
-von
-gefährlichen
-Abfällen oder
-von Altölen
-mit einer
-Kapazität von
-mindestens
-1 000 t/a;
-ausgenommen
-sind Anlagen
-zur
 ausschließlich
 stofflichen
-Verwertung;
-Änderungen ab
-einer
-Kapazitäts-
-ausweitung
-von mindestens
-10 000 t/a.
+Verwertung.
 ____________________________________________________________________
 Z 2 a) Massenabfall- d) Baurestmassen-
 oder deponien mit
@@ -730,7 +715,8 @@ Abfällen mit
 einer
 Kapazität von
 mindestens
-35 000 t/a,
+35 000 t/a
+oder 100 t/d,
 ausgenommen
 sind Anlagen
 zur
@@ -888,152 +874,276 @@ ____________________________________________________________________
 Infrastruktur-
 projekte
 ____________________________________________________________________
-Z 9 a) Neubau von d) Neubau e) Ausbaumaßnahmen
-Schnellstraßen sonstiger sonstiger Art an
-*1) oder ihrer Straßen oder Schnellstraßen oder
-Teilabschnitte; ihrer Neubau sonstiger
-als Neubau gilt Teilabschnitte Straßen oder ihrer
-auch die mit einer Teilabschnitte,
-Zulegung von durchgehenden wenn ein
-zwei oder mehr Länge von schutzwürdiges
-Fahrstreifen mindestens Gebiet der
-auf einer 5 km, wenn auf Kategorien A, B
-durchgehenden der neuen oder D berührt wird
-Länge von Straße eine und eine
-mindestens durchschnitt- durchschnittliche
-10 km; liche tägliche tägliche
-b) Neubau Verkehrsbe- Verkehrsbelastung
-sonstiger lastung (DTV) (DTV) von
-Straßen oder von mindestens mindestens
-ihrer 15 000 Kraft- 2 000 Kraftfahr-
-Teilabschnitte fahrzeugen in zeugen in einem
-mit einer einem Prognose- Prognosezeitraum
-durchgehenden zeitraum von von fünf Jahren zu
-Länge von fünf Jahren zu erwarten ist;
-mindestens erwarten ist; ausgenommen ist die
-10 km; als Berührung von
-Neubau gilt Schutzgebieten
-auch die ausschließlich
-Zulegung von durch Schutzbauten
-zwei oder mehr zur Beseitigung von
-Fahrstreifen; Gefahrenbereichen
-c) Errichtung oder durch auf
-einer zweiten Grund von
-Richtungsfahr- Katastrophenfällen,
-bahn auf einer durch die
-durchgehenden Niveaufreimachung
-Länge von von
-mindestens Eisenbahnkreuzungen
-10 km; oder durch
+Z 9 a) Neubau von d) Neubau g) Ausbaumaßnahmen
+Schnellstraßen zusätzlicher sonstiger Art an
+oder ihrer Anschluss- Schnellstraßen *1)
+Teilabschnitte, stellen an oder Neubau
+ausgenommen Schnellstraßen sonstiger Straßen
+zusätzliche *1), wenn auf oder ihrer
+Anschluss- allen Rampen Teilabschnitte,
+stellen; insgesamt eine wenn ein
+als Neubau durchschnitt- schutzwürdiges
+gilt auch liche tägliche Gebiet der
+die Zulegung Verkehrsbe- Kategorien A oder C
+von zwei auf lastung (DTV) berührt wird und
+vier oder von mindestens eine
+mehr 8 000 Kraft- durchschnittliche
+Fahrstreifen fahrzeugen in tägliche
+auf einer einem Progno- Verkehrsbelastung
+durchgehenden sezeitraum von (DTV) von
+Länge von fünf Jahren zu mindestens
+mindestens erwarten ist; 2 000 Kraftfahr-
+10 km; e) Neubau zeugen in einem
+b) Neubau sonstiger Prognosezeitraum
+sonstiger Straßen oder von fünf Jahren zu
+Straßen oder ihrer Teilab- erwarten ist;
+ihrer Teilab- schnitte mit h) Ausbaumaßnahmen
+schnitte mit einer sonstiger Art an
+einer durchgehenden Schnellstraßen *1),
+durchgehenden Länge von Neubau sonstiger
+Länge von mindestens Straßen oder ihrer
+mindestens 5 km, wenn auf Teilabschnitte mit
+10 km, wenn der neuen einer durchgehenden
+auf der neuen Straße eine Länge von
+Straße eine durchschnitt- mindestens 500 m,
+durchschnitt- liche tägliche jeweils wenn ein
+liche tägliche Verkehrsbe- schutzwürdiges
+Verkehrsbe- lastung (DTV) Gebiet der
+lastung (DTV) von mindestens Kategorien B oder D
+von mindestens 15 000 Kraft- berührt wird und
+2 000 Kraft- fahrzeugen in eine
+fahrzeugen in einem Progno- durchschnittliche
+einem Progno- sezeitraum von tägliche
+sezeitraum von fünf Jahren zu Verkehrsbelastung
+fünf Jahren zu erwarten ist; (DTV) von
+erwarten ist; f) Vorhaben der mindestens
+als Neubau gilt lit. a, b, c 2 000 Kraftfahr-
+auch die oder e, wenn zeugen in einem
+Zulegung von das Längenkri- Prognosezeitraum
+zwei auf vier terium der von fünf Jahren
+oder mehr jeweiligen lit. zu erwarten ist;
+Fahrstreifen; nur gemeinsam i) Neubau sonstiger
+c) Neuerrichtung mit daran Straßen oder ihrer
+einer zweiten unmittelbar Teilabschnitte,
+Richtungsfahr- angrenzenden, wenn ein
+bahn auf einer noch nicht oder schutzwürdiges
+durchgehenden in den letzten Gebiet der
+Länge von 10 Jahren dem Kategorie E berührt
+mindestens Verkehr frei wird und eine
+10 km; gegebenen durchschnittliche
+Teilstücken tägliche
+erreicht wird; Verkehrsbelastung
+(DTV) von
+mindestens
+15 000 Kraftfahr-
+zeugen in einem
+Prognosezeitraum
+von fünf Jahren zu
+erwarten ist;
+Als Neubau im Sinn
+der lit. g bis i gilt
+auch die Zulegung von
+zwei auf vier oder
+mehr Fahrstreifen;
+ausgenommen von lit. g
+bis i ist die
+Berührung von
+schutzwürdigen
+Gebieten
+ausschließlich durch
+Schutzbauten zur
+Beseitigung von
+Gefahrenbereichen oder
+durch auf Grund von
+Katastrophenfällen,
+durch die
+Niveaufreimachung von
+Eisenbahnkreuzungen
+oder durch
 Brückenneubauten
 bedingte Umlegungen
 von bestehenden
 Straßen.
-Bei lit. e ist § 3a
-Abs. 5 nicht
+Bei lit. g und h ist
+§ 3a Abs. 5 nicht
 anzuwenden.
 Von Z 9 sind
-Bundesstraßen,
-Forststraßen und
-Güterwege nicht
+Bundesstraßen (§ 23a)
+nicht erfasst.
+____________________________________________________________________
+Z 10 a) Neubau von d) Vorhaben der e) Neubau von
+Eisenbahn-Fern- lit. b und c, Eisenbahnstrecken
+verkehrs- wenn das oder ihrer
+strecken oder Längenkriterium Teilabschnitte wenn
+ihrer nur gemeinsam ein schutzwürdiges
+Teilabschnitte; mit daran Gebiet der
+b) Neubau von unmittelbar Kategorien A, B, C
+sonstigen angrenzenden, oder E berührt
+Eisenbahn- noch nicht oder wird;
+strecken oder in den letzten f) Änderung von
+ihrer 10 Jahren dem Eisenbahnstrecken
+Teilabschnitte Verkehr frei oder ihrer
+auf einer gegebenen Teilabschnitte wenn
+durchgehenden Teilstücken die Mitte des
+Länge von erfüllt ist und äußersten Gleises
+mindestens die Behörde im der geänderten
+10 km; Einzelfall Trasse von der
+c) Änderung von feststellt, Mitte des äußersten
+Eisenbahn- dass auf Grund Gleises der
+strecken oder einer bestehenden Trasse
+ihrer Kumulierung der mehr als 100 m
+Teilabschnitte Auswirkungen entfernt ist und
+auf einer der Teilstücke ein schutzwürdiges
+durchgehenden mit erheblichen Gebiet der
+Länge von schädlichen, Kategorien A, B, C
+mindestens belästigenden oder E berührt
+10 km, sofern oder wird;
+die Mitte des belastenden g) Änderung von
+äußersten Auswirkungen Eisenbahnstrecken
+Gleises der auf die Umwelt durch Zulegung
+geänderten zu rechnen und eines Gleises auf
+Trasse von der daher eine einer durchgehenden
+Mitte des Umweltverträg- Länge von
+äußersten lichkeitsprü- mindestens 2,5 km,
+Gleises der fung für das wenn ein
+bestehenden geplante schutzwürdiges
+Trasse mehr als Vorhaben Gebiet der
+100 m entfernt durchzuführen Kategorien A, B
+ist; ist; oder C berührt
+wird;
+h) Änderung von
+Eisenbahnstrecken
+oder ihrer
+Teilabschnitte mit
+einem
+Verkehrsaufkommen
+(vor oder nach der
+Kapazitätserhöhung)
+von mindestens
+60 000 Zügen/Jahr
+durch Erhöhung der
+Zugkapazität um
+mindestens 25%,
+wenn ein
+schutzwürdiges
+Gebiet der
+Kategorie E berührt
+wird.
+Ausgenommen von
+lit. e bis h sind
+Straßenbahnen,
+Stadtschnellbahnen
+in Hochlage,
+Untergrundbahnen,
+Hängebahnen und
+ähnliche Bahnen
+besonderer Bauart,
+die ausschließlich
+oder vorwiegend
+der Personenbeför-
+derung dienen,
+innerhalb
+geschlossener
+Siedlungsgebiete,
+sowie
+Anschlussbahnen;
+ausgenommen ist
+auch die Berührung
+von schutzwürdigen
+Gebieten
+ausschließlich
+durch Schutzbauten
+zur Beseitigung
+von
+Gefahrenbereichen
+oder durch auf
+Grund von
+Katastrophenfällen
+bedingte
+Umlegungen.
+Bei lit. c, f, g
+und h ist § 3a
+Abs. 5 nicht
+anzuwenden. Von
+Z 10 sind Hoch-
+leistungsstrecken
+(§ 23b) nicht
 erfasst.
 ____________________________________________________________________
-Z 10 a) Neubau von d) Neubau von
-Eisenbahn-Fern- Eisenbahnstrecken
-verkehrs- oder ihrer
-strecken oder Teilabschnitte auf
-ihrer einer durchgehenden
-Teilabschnitte; Länge von
-b) Neubau von mindestens 5 km,
-sonstigen sofern ein
-Eisenbahn- schutzwürdiges
-strecken oder Gebiet der
-ihrer Kategorien A oder B
-Teilabschnitte berührt wird;
-auf einer e) Änderung von
-durchgehenden Eisenbahnstrecken
-Länge von oder ihrer
-mindestens Teilabschnitte auf
-10 km; einer durchgehenden
-c) Änderung von Länge von
-Eisenbahn- mindestens 5 km,
-strecken oder wenn die Mitte des
-ihrer äußersten Gleises
-Teilabschnitte der geänderten
-auf einer Trasse von der
-durchgehenden Mitte des äußersten
-Länge von Gleises der
-mindestens bestehenden Trasse
-10 km, sofern mehr als 100 m
-die Mitte des entfernt ist und
-äußersten ein schutzwürdiges
-Gleises der Gebiet der
-geänderten Kategorien A oder B
-Trasse von der berührt wird;
-Mitte des
-äußersten ausgenommen ist die
-Gleises der Berührung von
-bestehenden Schutzgebieten der
-Trasse mehr als Kategorie B
-100 m entfernt ausschließlich durch
-ist; Schutzbauten zur
-Beseitigung von
-Gefahrenbereichen oder
-durch auf Grund von
-Katastrophenfällen
-bedingte Umlegungen.
-Bei lit. c und e ist
-§ 3a Abs. 5 nicht
-anzuwenden. Von Z 10
-sind
-Hochleistungsstrecken
-(§ 23b) nicht erfasst.
-____________________________________________________________________
-Z 11 a) Verschubbahn-
-höfe mit einer
-Flächeninan-
-spruchnahme von
-mindestens
-75 ha;
-b) Frachtenbahn-
-höfe,
-Güterterminals
-oder Güterver-
-kehrszentren
-mit einer
-Flächeninan-
-spruchnahme von
-mindestens
-50 ha.
+Z 11 a) Verschubbahn- c) Verschubbahnhöfe in
+höfe mit einer schutzwürdigen
+Flächeninan- Gebieten der
+spruchnahme von Kategorien A oder C
+mindestens mit einer Flächen-
+75 ha; inanspruchnahme von
+b) Frachtenbahn- mindestens 30 ha;
+höfe, d) Frachtenbahnhöfe,
+Güterterminals Güterterminals oder
+oder Güterver- Güterverkehrs-
+kehrszentren zentren in
+mit einer schutzwürdigen
+Flächeninan- Gebieten der
+spruchnahme von Kategorien A oder C
+mindestens mit einer Flächen-
+50 ha; inanspruchnahme von
+mindestens 25 ha.
 ____________________________________________________________________
 Z 12 a) Neuerschließung c) Neuerschließung
-von Gletscher- oder Änderung
-schigebieten; (Erweiterung) von
-b) Neuerschließung Schigebieten durch
-oder Änderung Errichtung von
-(Erweiterung) Seilförderanlagen
-von zur
-Schigebieten Personenbeförderung
-durch oder Schleppliften
-Errichtung von oder Errichtung von
-Seilförder- Pisten in
-anlagen zur schutzwürdigen
-Personenbeför- Gebieten der
-derung oder Kategorie A, wenn
-Schleppliften damit eine Flächen-
-oder Errichtung inanspruchnahme
-von Pisten, durch Pistenneubau
-wenn damit eine oder durch
-Flächeninan- Lifttrassen von
-spruchnahme mit mindestens 10 ha
-Geländeverän- verbunden ist.
-derung durch
-Pistenneubau
-oder durch
-Lifttrassen von
-mindestens
-20 ha verbunden
-ist;
+oder Änderung oder Änderung
+(Erweiterung) (Erweiterung) von
+von Gletscher- Schigebieten *1a)
+schigebieten, durch Errichtung
+wenn damit von
+eine Flächenin- Seilförderanlagen
+anspruchnahme zur
+durch Personenbeförderung
+Pistenneubau oder Schleppliften
+oder durch oder Errichtung von
+Lifttrassen Pisten in
+verbunden ist; schutzwürdigen
+b) Neuerschließung Gebieten der
+oder Änderung Kategorie A, wenn
+(Erweiterung) damit eine Flächen-
+von inanspruchnahme
+Schigebieten durch Pistenneubau
+*1a) durch oder durch
+Errichtung von Lifttrassen von
+Seilförder- mindestens 10 ha
+anlagen zur verbunden ist.
+Personenbeför-
+derung oder Bei Z 12 sind § 3
+Schleppliften Abs. 2 und § 3a Abs. 6
+oder Errichtung mit der Maßgabe
+von Pisten, anzuwenden, dass die
+wenn damit eine Behörde im Einzelfall
+Flächeninan- festzustellen hat, ob
+spruchnahme mit auf Grund einer
+Geländeverän- Kumulierung der
+derung durch Auswirkungen mit
+Pistenneubau erheblichen
+oder durch schädlichen,
+Lifttrassen von belästigenden oder
+mindestens belastenden
+20 ha verbunden Auswirkungen auf die
+ist; Umwelt zu rechnen und
+daher eine Umweltver-
+träglichkeitsprüfung
+durchzuführen ist,
+wenn mit dem
+beantragten Vorhaben
+oder der beantragten
+Änderung eine
+Flächeninanspruchnahme
+durch Pistenneubau
+oder durch Lifttrassen
+von mindestens 5 ha
+verbunden ist und
+dieses Vorhaben mit
+einem oder mehreren
+anderen derartigen
+Vorhaben in einem
+räumlichen
+Zusammenhang steht.
 ____________________________________________________________________
 Z 13 a) Rohrleitungen b) Rohrleitungen für
 für den den Transport von
@@ -1042,8 +1152,8 @@ Transport von Öl, Erdölprodukten,
 Erdölprodukten, Gas in
 Chemikalien schutzwürdigen
 oder Gas mit Gebieten der
-einem Innen- Kategorie A mit
-durchmesser von einem
+einem Innen- Kategorien A oder C
+durchmesser von mit einem
 mindestens Innendurchmesser
 800 mm und von mindestens
 einer Länge von 500 mm und einer
@@ -1055,110 +1165,94 @@ Abs. 2 und 3) der
 lit. a und b ist die
 Leitungslänge.
 ____________________________________________________________________
-Z 14 a) Neubau von
-Flugplätzen,
-ausgenommen
-Segelflugfelder
-und Flugplätze
-für
-Hubschrauber,
-die überwiegend
-Rettungsein-
-sätzen,
-Einsätzen der
-Sicherheitsver-
-waltung, der
-Erfüllung von
-Aufgaben der
-Landesverteidi-
-gung oder der
-Verkehrsüber-
-wachung mit
-Hubschraubern
-dienen;
-b) Neuerrichtung
-von Pisten mit
-einer
-Grundlänge von
-mindestens
-2 100 m;
-c) Änderungen von
-Flugplätzen
-durch
-Neuerrichtung
-oder
-Verlängerung
-von Pisten,
-wenn durch die
-Neuerrichtung
-oder
-Verlängerung
-die Gesamt-
-pistenlänge um
-mindestens 25%
-erweitert wird;
+Z 14 a) Neubau von e) Neuerrichtung von
+Flugplätzen, Pisten in
+ausgenommen schutzwürdigen
+Segelflugfelder Gebieten der
+und Flugplätze Kategorien A, D
+für oder E mit einer
+Hubschrauber, Grundlänge von
+die überwiegend mindestens 1 050 m;
+Rettungsein- f) Änderungen von
+sätzen, Flugplätzen durch
+Einsätzen der Neuerrichtung oder
+Sicherheitsver- Verlängerung von
+waltung, der Pisten in
+Erfüllung von schutzwürdigen
+Aufgaben der Gebieten der
+Landesverteidi- Kategorien A, D
+gung oder der oder E, wenn durch
+Verkehrsüber- die Neuerrichtung
+wachung mit oder Verlängerung
+Hubschraubern die
+dienen; Gesamtpistenlänge
+b) Neuerrichtung um mindestens 12,5%
+von Pisten mit erweitert wird;
+einer g) Änderungen von
+Grundlänge von Flugplätzen in
+mindestens schutzwürdigen
+2 100 m; Gebieten der
+c) Änderungen von Kategorien A, D
+Flugplätzen oder E, wenn
+durch dadurch eine
+Neuerrichtung Erhöhung der Anzahl
+oder der Flugbewegungen
+Verlängerung (mit
+von Pisten, Motorflugzeugen,
+wenn durch die Motorseglern im
+Neuerrichtung Motorflug oder
+oder Hubschraubern) um
+Verlängerung mindestens 12,5% in
+die Gesamt- einem
+pistenlänge um Prognosezeitraum
+mindestens 25% von 5 Jahren zu
+erweitert wird; erwarten ist.
 d) Änderungen von
-Flugplätzen,
-wenn dadurch
-eine Erhöhung
-der Anzahl der
-Flugbewegungen
-(mit Motorflug-
-zeugen,
-Motorseglern im
-Motorflug oder
-Hubschraubern)
-um mindestens
-20 000 pro Jahr
-oder mehr zu
-erwarten ist.
-Von lit. b, c und
-d ausgenommen ist
-die Errichtung von
-Pisten für Zwecke
-der
-Militärluftfahrt
-aus Anlass eines
-Einsatzes des
-Bundesheeres gemäß
-§ 2 Abs. 1 des
-Wehrgesetzes 1990
-(WG), BGBl.
-Nr. 305.
-Von lit. c
-ausgenommen sind
-weiters Vorhaben,
-die ausschließlich
-der Erhöhung der
-Flugsicherheit
-dienen.
+Flugplätzen, Von lit. b bis g
+wenn dadurch ausgenommen ist die
+eine Erhöhung Errichtung von Pisten
+der Anzahl der für Zwecke der
+Flugbewegungen Militärluftfahrt aus
+(mit Motorflug- Anlass eines Einsatzes
+zeugen, des Bundesheeres gemäß
+Motorseglern im § 2 Abs. 1 des
+Motorflug oder Wehrgesetzes 2001
+Hubschraubern) (WG 2001), BGBl. I
+um mindestens Nr. 146.
+15.000 in einem
+Prognosezeit- Von lit. c und f
+raum von ausgenommen sind
+5 Jahren zu weiters Vorhaben, die
+erwarten ist. ausschließlich der
+Erhöhung der
+Flugsicherheit dienen.
 ____________________________________________________________________
-Z 15 a) Häfen, Kohle-
-oder Ölländen,
-die Schiffen
-mit einer
-Tragfähigkeit
-von mehr als
-1 350 t
-zugänglich
-sind;
-b) Neubau von
-Wasserstraßen,
-die Schiffen
-mit einer
-Tragfähigkeit
-von mehr als
+Z 15 a) Neubau von d) Neubau von
+Häfen, Kohle- Häfen, Kohle- oder
+oder Ölländen, Ölländen in
+die Schiffen schutzwürdigen
+mit einer Gebieten der
+Tragfähigkeit Kategorien A
+von mehr als oder C;
+1 350 t e) Änderungen von
+zugänglich Häfen in
+sind; schutzwürdigen
+b) Änderungen von Gebieten der
+Häfen durch Kategorien A oder C
+Erweiterung der durch Erweiterung
+Wasserfläche der Wasserfläche
+oder Vertiefung oder Vertiefung
+jeweils um jeweils um
+mindestens 25%; mindestens 12,5%;
+c) Neubau von f) Neubau von
+Wasserstraßen, Wasserstraßen in
+die Schiffen schutzwürdigen
+mit einer Gebieten der
+Tragfähigkeit Kategorien A
+von mehr als oder C.
 1 350 t
 zugänglich
 sind.
-Berechnungsgrund-
-lage für
-Änderungen (§ 3a
-Abs. 2) von lit. a
-ist die
-bescheidmäßig
-genehmigte
-Umschlagkapazität.
 ____________________________________________________________________
 Z 16 a) Starkstromfrei- b) Starkstromfrei-
 leitungen mit leitungen in
@@ -1177,34 +1271,61 @@ lit. a und b ist die
 Leitungslänge.
 ____________________________________________________________________
 Z 17 a) Freizeit- oder b) Freizeit- oder
-Vergnügungs- Vergnügungsparks *2)
-parks *2) mit in
-einer Flächen- schutzwürdigen
-inanspruchnahme Gebieten der
-von mindestens Kategorien A oder D
+Vergnügungs- Vergnügungsparks
+parks *2), *2), Sportstadien
+Sportstadien oder Golfplätze in
+oder Golfplätze schutzwürdigen
+mit einer Gebieten der
+Flächeninan- Kategorien A oder D
+spruchnahme von mit einer Flächen-
+mindestens inanspruchnahme
+10 ha oder von mindestens 5 ha
+mindestens oder mindestens
+1 500 750 Stellplätzen
+Stellplätzen für Kraftfahrzeuge.
+für
+Kraftfahrzeuge; Bei lit. a und b ist
+§ 3a Abs. 5 mit der
+Maßgabe anzuwenden,
+dass die beantragte
+Änderung eine Kapazi-
+tätsausweitung von 25%
+des Schwellenwertes
+nicht erreichen muss.
+____________________________________________________________________
+Z 18 a) Industrie- oder c) Industrie- oder
+Gewerbeparks Gewerbeparks *3) in
+*3) mit einer schutzwürdigen
+Flächeninan- Gebieten der
+spruchnahme von Kategorien A oder D
+mindestens mit einer Flächen-
+50 ha; inanspruchnahme von
+b) Städtebauvor- mindestens 25 ha.
+haben *3a) mit
+einer
+Nutzfläche von
+mehr als
+100.000 m2;
+____________________________________________________________________
+Z 19 a) Einkaufszentren b) Einkaufszentren
+*4) mit einer *4) in
+Flächeninan- schutzwürdigen
+spruchnahme von Gebieten der
+mindestens Kategorien A oder D
 10 ha oder mit einer Flächen-
 mindestens inanspruchnahme von
-1 500 von mindestens
-Stellplätzen 5 ha oder
-für mindestens
-Kraftfahrzeuge; 750 Stellplätzen
+1 000 Stell- mindestens 5 ha
+plätzen für oder mindestens
+Kraftfahrzeuge; 500 Stellplätzen
 für Kraftfahrzeuge.
-____________________________________________________________________
-Z 18 Industrie- oder
-Gewerbeparks *3)
-mit einer
-Flächeninan-
-spruchnahme von
-mindestens 50 ha.
-____________________________________________________________________
-Z 19 Einkaufszentren *4)
-mit einer Flächen-
-inanspruchnahme
-von mehr als 10 ha
-oder mit mehr als
-1 000 Stellplätzen
-für
-Kraftfahrzeuge.
+Bei lit. a und b ist
+§ 3a Abs. 5 mit der
+Maßgabe anzuwenden,
+dass die beantragte
+Änderung eine Kapazi-
+tätsausweitung von 25%
+des Schwellenwertes
+nicht erreichen muss.
 ____________________________________________________________________
 Z 20 a) Beherbergungs- b) Beherbergungs-
 betriebe, wie betriebe, wie
@@ -1228,13 +1349,14 @@ ____________________________________________________________________
 Z 21 a) Öffentlich b) öffentlich
 zugängliche zugängliche
 Parkplätze oder Parkplätze oder
-Parkgaragen für Parkgaragen für
-Kraftfahrzeuge Kraftfahrzeuge in
-mit mehr als schutzwürdigen
-1 500 Gebieten der
-Stellplätzen Kategorie A, B oder
-für D mit mehr als
-Kraftfahrzeuge; 750 Stellplätzen
+Parkgaragen *4a) Parkgaragen *4a)
+für für Kraftfahrzeuge
+Kraftfahrzeuge in schutzwürdigen
+mit mindestens Gebieten der
+1 500 Stell- Kategorie A, B
+plätzen für oder D mit
+Kraftfahrzeuge; mindestens
+750 Stellplätzen
 für Kraftfahrzeuge.
 ____________________________________________________________________
 Z 22 a) Jachthäfen b) Jachthäfen
@@ -1257,11 +1379,12 @@ Stellplätzen; außerhalb
 geschlossener
 Siedlungsgebiete.
 ____________________________________________________________________
-Z 24 Ständige
-Freiluftanlagen
-für Motorsport-
-veranstaltungen ab
-2 km Länge.
+Z 24 a) Ständige Renn- b) ständige Renn- oder
+oder Teststrecken für
+Teststrecken Kraftfahrzeuge in
+für schutzwürdigen
+Kraftfahrzeuge Gebieten der
+ab 2 km Länge; Kategorie A.
 ____________________________________________________________________
 Bergbau
 ____________________________________________________________________
@@ -1269,57 +1392,74 @@ Z 25 a) Entnahme von c) Entnahme von
 mineralischen mineralischen
 Rohstoffen im Rohstoffen im
 Tagbau Tagbau
-(Lockergestein, (Lockergestein,
+(Lockergestein (Lockergestein -
+- Nass- oder - Nass- oder
+Trocken- Trocken-
+baggerung, baggerung,
 Festgestein im Festgestein im
-Trichterabbau Trichterabbau
+Kulissenabbau Kulissenabbau
 mit mit
 Sturzschacht, Sturzschacht,
-plattenförmige plattenförmige
-Festgesteins- Festgesteins-
-vorkommen) oder vorkommen) oder
-Torfgewinnung Torfgewinnung in
-mit einer schutzwürdigen
+Schlauchband- Schlauchband-
+förderung oder förderung oder
+einer in ihren einer in ihren
+Umweltaus- Umweltaus-
+wirkungen wirkungen
+gleichartigen gleichartigen
+Fördertechnik) Fördertechnik)
+oder oder
+Torfgewinnung Torfgewinnung
+mit einer in schutzwürdigen
 Fläche *5) von Gebieten der
-mindestens Kategorie A oder in
-20 ha; oder nahe
-b) Erweiterungen Siedlungsgebieten
-einer Entnahme *6) mit einer Fläche
-von *5) von mindestens
-mineralischen 10 ha;
-Rohstoffen im d) Erweiterungen einer
-Tagbau Entnahme von
-(Lockergestein, mineralischen
-Festgestein im Rohstoffen im
-Trichterabbau Tagbau
-mit (Lockergestein,
-Sturzschacht, Festgestein im
-plattenförmige Trichterabbau mit
-Festgesteins- Sturzschacht,
-vorkommen) oder plattenförmige
-einer Festgesteins-
-Torfgewinnung, vorkommen) oder
+mindestens Kategorien A oder E
+20 ha; und für
+b) Erweiterungen Nassbaggerung und
+einer Entnahme Torfgewinnung auch
+von Kategorie C, mit
+mineralischen einer Fläche *5)
+Rohstoffen im von mindestens
+Tagbau 10 ha;
+(Lockergestein d) Erweiterungen einer
+- Nass- oder Entnahme von
+Trocken- mineralischen
+baggerung, Rohstoffen im
+Festgestein im Tagbau
+Kulissenabbau (Lockergestein -
+mit Nass- oder
+Sturzschacht, Trockenbaggerung,
+Schlauchband- Festgestein im
+förderung oder Kulissenabbau mit
+einer in ihren Sturzschacht,
+Umweltaus- Schlauchbandförde-
+wirkungen rung oder einer in
+gleichartigen ihren
+Fördertechnik) Umweltauswirkungen
+oder einer gleichartigen
+Torfgewinnung, Fördertechnik) oder
 wenn die Fläche einer Torfgewinnung
 *5) der in den in schutzwürdigen
-letzten zehn Gebieten der
-Jahren Kategorie A oder in
-bestehenden oder nahe
-oder Siedlungsgebieten
-genehmigten *6), wenn die Fläche
-Abbaue und der *5) der in den
-beantragten letzten Jahren
-Erweiterung bestehenden oder
-mindestens genehmigten Abbau
-20 ha und die und der beantragten
-zusätzliche Erweiterung
-Flächeninan- mindestens 10 ha
-spruchnahme *5) und die zusätzliche
-mindestens 5 ha Flächeninanspruch-
-beträgt; nahme *5) mindestens
-2,5 ha beträgt;
-ausgenommen von Z 25
-sind die unter den
-Z 37 und 38 erfassten
-Tätigkeiten.
+letzten Gebieten der
+10 Jahren Kategorien A oder E
+bestehenden und für
+oder Nassbaggerung und
+genehmigten Torfgewinnung auch
+Abbaue und der Kategorie C, wenn
+beantragten die Fläche *5) der
+Erweiterung in den letzten
+mindestens 10 Jahren
+20 ha und die bestehenden oder
+zusätzliche genehmigten Abbaue
+Flächeninan- und der beantragten
+spruchnahme *5) Erweiterung
+mindestens 5 ha mindestens 10 ha
+beträgt; und die zusätzliche
+Flächeninanspruch-
+nahme *5)
+mindestens 2,5 ha
+beträgt;
+Ausgenommen von Z 25
+sind die unter Z 37
+erfassten Tätigkeiten.
 ____________________________________________________________________
 Z 26 a) Entnahme von c) Entnahme von
 mineralischen mineralischen
@@ -1328,36 +1468,32 @@ Tagbau Tagbau
 (Festgestein) (Festgestein) in
 mit einer schutzwürdigen
 Fläche *5) von Gebieten der
-mindestens Kategorie A oder in
-10 ha; oder nahe
-b) Erweiterungen Siedlungsgebieten
-einer Entnahme *6) mit einer Fläche
-von *5) von mindestens
-mineralischen 5 ha;
-Rohstoffen im d) Erweiterungen einer
-Tagbau Entnahme von
-(Festgestein), mineralischen
-wenn die Fläche Rohstoffen im
-*5) der in den Tagbau
-letzten zehn (Festgestein) in
-Jahren schutzwürdigen
-bestehenden Gebieten der
-oder Kategorie A oder in
-genehmigten oder nahe
-Abbaue und der Siedlungsgebieten
-beantragten *6), wenn die Fläche
-Erweiterung *5) der in den
-mindestens letzten zehn Jahren
-13 ha und die bestehenden oder
-zusätzliche genehmigten Abbaue
-Flächeninan- und der beantragten
-spruchnahme *5) Erweiterung
-mindestens 3 ha mindestens 7,5 ha
-beträgt; und die zusätzliche
-Flächeninan-
-spruchnahme *5)
-mindestens 1,5 ha
-beträgt.
+mindestens Kategorie A oder E
+10 ha; mit einer Fläche
+b) Erweiterungen *5) von mindestens
+einer Entnahme 5 ha;
+von d) Erweiterungen einer
+mineralischen Entnahme von
+Rohstoffen im mineralischen
+Tagbau Rohstoffen im
+(Festgestein), Tagbau
+wenn die Fläche (Festgestein) in
+*5) der in den schutzwürdigen
+letzten zehn Gebieten der
+Jahren Kategorie A oder E,
+bestehenden wenn die Fläche *5)
+oder der in den letzten
+genehmigten zehn Jahren
+Abbaue und der bestehenden oder
+beantragten genehmigten Abbaue
+Erweiterung und der beantragten
+mindestens Erweiterung
+13 ha und die mindestens 7,5 ha
+zusätzliche und die zusätzliche
+Flächeninan- Flächeninanspruch-
+spruchnahme *5) nahme *5)
+mindestens 3 ha mindestens 1,5 ha
+beträgt; beträgt.
 ____________________________________________________________________
 Z 27 a) Untertagebau b) Untertagebau in
 mit einer schutzwürdigen
@@ -1550,18 +1686,7 @@ flussbauliche
 Erhaltungsmaßnahmen an
 diesem Fluss.
 ____________________________________________________________________
-Z 38 a) Nassbaggerungen b) Nassbaggerungen in
-mit einer schutzwürdigen
-Flächeninan- Gebieten der
-spruchnahme Kategorien A oder C
-(für die oder in oder nahe
-Baggerung und Siedlungsgebieten
-die *6) mit einer
-Transportwege) Flächeninanspruch-
-von mehr als nahme (für die
-25 ha; Baggerung und die
-Transportwege) von
-mehr als 10 ha.
+Z 38 (Anm.: aufgehoben durch BGBl. I Nr. 153/2004)
 ____________________________________________________________________
 Z 39 a) Bauvorhaben zur c) Bauvorhaben zur
 Umleitung von Umleitung von
@@ -1608,8 +1733,8 @@ Z 40 a) Abwasserreini- b) Abwasserreini-
 gungsanlagen gungsanlagen in
 mit einem schutzwürdigen
 Bemessungswert Gebieten der
-von mindestens Kategorien A oder
-150 000 Einwoh- C mit einem
+von mindestens Kategorien A oder C
+150 000 Einwoh- mit einem
 nerwerten *10); Bemessungswert von
 mehr als
 100 000 Einwohner-
@@ -1665,25 +1790,26 @@ Halten oder zur oder zur Aufzucht
 Aufzucht von von Tieren in
 Tieren ab schutzwürdigen
 folgender Gebieten der
-Größe: Kategorie C oder
-48 000 Lege- in bzw. nahe
-hennen-, Siedlungsgebieten
-Jung- *11) ab folgender
-hennen- Größe:
-oder 40 000 Lege-
-Trut- hennen-,
-hühner- Junghennen-
-plätze oder Trut-
-65 000 Mastge- hühnerplätze
-flügel- 42 500 Mastgeflü-
+Größe: Kategorie C
+48 000 Lege- oder E ab folgender
+hennen-, Größe:
+Jung- 40 000 Lege-
+hennen-, hennen-,
+Mast- Junghennen-,
+eltern- Masteltern-
+tier- tier- oder
+oder Truthühner-
+Trut- plätze
+hühner- 42 500 Mastgeflü-
 plätze gelplätze
-2 500 Mast- 1 400 Mastschwei-
-schwei- neplätze
-neplätze 450 Sauenplätze;
-700 Sauen- betreffend lit. a
-plätze; und b gilt: bei
-gemischten Beständen
-werden die
+65 000 Mastge- 1 400 Mastschwei-
+flügel- neplätze
+plätze 450 Sauenplätze
+2 500 Mast-
+schweine- Betreffend lit. a
+plätze und b gilt: Bei
+700 Sauen- gemischten Beständen
+plätze; werden die
 Prozentsätze der
 jeweils erreichten
 Platzzahlen addiert,
@@ -2180,6 +2306,7 @@ oder Karton mit
 einer Produk-
 tionskapazität
 von mehr als
+200 t/d oder
 72 000 t/a;
 b) sonstige
 Anlagen zur
@@ -2206,13 +2333,14 @@ mehr als
 ____________________________________________________________________
 Z 63 a) Anlagen zum b) Anlagen zum Gerben
 Gerben von von Tierhäuten oder
-Tierhäuten oder Tierfellen in oder
-Tierfellen mit nahe
-einer Verarbei- Siedlungsgebieten
-tungskapazität *21) mit einer
-von mehr als Verarbeitungs-
-20 000 t/a; kapazität von mehr
-als 10 000 t/a.
+Tierhäuten oder Tierfellen in
+Tierfellen mit schutzwürdigen
+einer Verarbei- Gebieten der
+tungskapazität Kategogorie E mit
+von mehr als einer Verarbei-
+20 000 t/a; tungskapazität von
+mehr als
+10 000 t/a.
 ____________________________________________________________________
 Z 64 a) Neuerrichtung e) Anlagen zur
 von Herstellung von
@@ -2223,19 +2351,19 @@ von Roheisen Gebieten der
 oder Rohstahl; Kategorie D mit
 b) Anlagen zum einer Produktions-
 Rösten und kapazität von mehr
-Sintern von als 250 000 t/a.
-Erzen;
-c) Anlagen zur
-Herstellung von
-Roheisen oder
-Rohstahl mit
-einer Produk-
-tionskapazität
-von mehr als
-500 000 t/a;
-d) Anlagen zur
-Verarbeitung
-von
+Sintern von als 250 000 t/a;
+Erzen; f) Anlagen zur
+c) Anlagen zur Verarbeitung von
+Herstellung von Eisenmetallen
+Roheisen oder (Warmwalzen,
+Rohstahl mit Schmieden mit
+einer Produk- Hämmern) in
+tionskapazität schutzwürdigen
+von mehr als Gebieten der
+500 000 t/a; Kategorie D mit
+d) Anlagen zur einer Produktions-
+Verarbeitung kapazität von mehr
+von als 250 000 t/a.
 Eisenmetallen
 (Warmwalzen,
 Schmieden mit
@@ -2462,19 +2590,22 @@ kapazität von kapazität von mehr
 mehr als als 150 000 t/a.
 300 000 t/a;
 ____________________________________________________________________
-Z 79 Raffinerien für
-Erdöl (ausgenommen
-Anlagen, die
-ausschließlich
-Schmierstoffe
-herstellen).
-Berechnungsgrund-
-lage für
-Änderungen (§ 3a
+Z 79 a) Raffinerien für b) Neuerrichtung von
+Erdöl Anlagen in einer
+(ausgenommen Raffinerie für
+Anlagen, die Erdöl (ausgenommen
+ausschließlich Anlagen, die
+Schmierstoffe ausschließlich
+herstellen); Schmierstoffe
+herstellen) in
+Berechnungs- schutzwürdigen
+grundlage für Gebieten der
+Änderungen der Kategorie D.
+lit. a (§ 3a
 Abs. 3) ist die
 Verarbeitungs-
 kapazität an Rohöl
-in Tonnen.
+in Tonnen;
 ____________________________________________________________________
 Z 80 a) Anlagen zur
 Lagerung von
@@ -2508,7 +2639,20 @@ mit einer
 Gesamtlager-
 kapazität von
 mehr als
-500 000 t.
+500 000 t;
+d) Anlagen zur
+Lagerung von
+Erdöl,
+petrochemischen
+oder chemischen
+Erzeugnissen in
+schutzwürdigen
+Gebieten der
+Kategorie C mit
+einer Gesamt-
+lagerkapazität
+von mehr als
+100 000 t.
 ____________________________________________________________________
 Z 81 a) Anlagen zur
 Brikettierung
@@ -2537,7 +2681,10 @@ Beseitigung oder
 Verwertung von
 Tierkörpern oder
 tierischen
-Abfällen.
+Abfällen mit einer
+Verarbeitungskapa-
+zität von mehr als
+10 t/d.
 ____________________________________________________________________
 Z 83 a) Anlagen zur
 Herstellung von
@@ -2638,25 +2785,29 @@ mehr als
 40 000 t/a.
 ____________________________________________________________________
 *1) Schnellstraßen gemäß den Begriffsbestimmungen des Europäischen Übereinkommens über die Hauptstraßen des internationalen Verkehrs vom 15. November 1975.
-*2) Freizeit- oder Vergnügungsparks sind dauernde Einrichtungen zur Unterhaltung einer großen Anzahl von Besuchern, gleichgültig, ob sie in einer Zusammenfassung verschiedener Stände, Buden und Spiele bestehen (klassische Vergnügungsparks mit Ringelspielen, Hochschaubahnen, Schießbuden u. dgl.) oder unter ein bestimmtes Thema gestellt sind. Erfasst sind insbesondere auch multifunktionale, einem umfassenden Bedürfnis nach Freizeitbeschäftigung dienende Einrichtungskomplexe, die Sport-, Gastronomie- und sonstige Dienstleistungseinrichtungen umfassen und die eine funktionelle Einheit bilden. Zur Berechnung der Flächeninanspruchnahme ist die gesamte Fläche heranzuziehen, die mit dem Vorhaben in einem funktionellen Zusammenhang steht, insbesondere die überdachte Nutzfläche und die Flächen für Kfz-Parkplätze oder Parkgaragen.
-*3) Industrie- oder Gewerbeparks sind Flächen, die von einem Errichter und Betreiber zum Zweck der gemeinsamen industriellen oder gewerblichen Nutzung durch mehrere Betriebe aufgeschlossen und mit der dafür notwendigen Infrastruktur ausgestattet werden, die in einem räumlichen Naheverhältnis stehen und eine betriebsorganisatorische oder funktionelle Einheit bilden. *4) Einkaufszentren sind Gebäude und Gebäudekomplexe mit Verkaufs- und Ausstellungsräumen von Handels- und Gewerbebetrieben samt den damit in Zusammenhang stehenden Dienstleistungs- und Freizeiteinrichtungen, die in einem räumlichen Naheverhältnis stehen und eine betriebsorganisatorische oder funktionelle Einheit bilden. Zur Berechnung der Flächeninanspruchnahme ist die gesamte Fläche heranzuziehen, die mit dem Vorhaben in einem funktionellen Zusammenhang steht, insbesondere die überdachte Nutzfläche und die Flächen für Kfz-Parkplätze oder Parkgaragen.
+*1a) Ein Schigebiet umfasst einen Bereich aus einzelnen oder zusammenhängenden technischen Aufstiegshilfen und dazugehörigen präparierten oder gekennzeichneten Schipisten, in dem ein im Wesentlichen durchgehendes Befahren mit Wintersportgeräten möglich ist und das eine Grundausstattung mit notwendiger Infrastruktur (wie z. B. Verkehrserschließung, Versorgungsbetriebe, Übernachtungsmöglichkeiten, Wasserversorgung und Kanalisation usw.) aufweist.
+Begrenzt wird das Schigebiet entweder
+- a) morphologisch nach Talräumen: Bei Talräumen handelt es sich um
+geschlossene, durch markante natürliche Geländelinien und Geländeformen (z. B. Grate, Kämme usw.) abgrenzbare Landschaftsräume, die in sich eine topographische Einheit darstellen. Ist keine eindeutige Abgrenzung durch markante natürliche Geländelinien und Geländeformen möglich, so kann ein Schigebiet auch mehrere Talräume umfassen; oder
+- b) nach Einzugs- bzw. Teileinzugsgebieten der Fließgewässer: Dieses Wassereinzugsgebiet ist bis zum vorhandenen Talsammler zu berücksichtigen.
+*2) Freizeit- oder Vergnügungsparks sind dauernde Einrichtungen zur Unterhaltung einer großen Anzahl von Besuchern, gleichgültig, ob sie in einer Zusammenfassung verschiedener Stände, Buden und Spiele bestehen (klassische Vergnügungsparks mit Ringelspielen, Hochschaubahnen, Schießbuden u. dgl.) oder unter ein bestimmtes Thema gestellt sind. Erfasst sind insbesondere auch multifunktionale, einem umfassenden Bedürfnis nach Freizeitbeschäftigung dienende Einrichtungskomplexe, die Sport-, Gastronomie- und sonstige Dienstleistungseinrichtungen umfassen und die eine funktionelle Einheit bilden. Zur Berechnung der Flächeninanspruchnahme ist die gesamte Fläche heranzuziehen, die mit dem Vorhaben in einem funktionellen Zusammenhang steht, insbesondere die überdachte Grundfläche und die Flächen für Kfz-Parkplätze oder Parkgaragen.
+*3) Industrie- oder Gewerbeparks sind Flächen, die von einem Errichter oder Betreiber zum Zweck der gemeinsamen industriellen oder gewerblichen Nutzung durch mehrere Betriebe aufgeschlossen und mit der dafür notwendigen Infrastruktur ausgestattet werden, die in einem räumlichen Naheverhältnis stehen und eine betriebsorganisatorische oder funktionelle Einheit bilden. *3a) Städtebauvorhaben sind Wohn- oder Geschäftsbauten einschließlich der zugehörigen Infrastruktureinrichtungen wie Einkaufszentren, Einrichtungen zur Nahversorgung, Kindergärten, Schulen, Veranstaltungsflächen, Hotels und Gastronomie, Parkplätze udgl.
+*4) Einkaufszentren sind Gebäude und Gebäudekomplexe mit Verkaufs- und Ausstellungsräumen von Handels- und Gewerbebetrieben samt den damit in Zusammenhang stehenden Dienstleistungs- und Freizeiteinrichtungen, die in einem räumlichen Naheverhältnis stehen und eine betriebsorganisatorische oder funktionelle Einheit bilden. Zur Berechnung der Flächeninanspruchnahme ist die gesamte Fläche heranzuziehen, die mit dem Vorhaben in einem funktionellen Zusammenhang steht, insbesondere die überdachte Grundfläche und die Flächen für Kfz-Parkplätze oder Parkgaragen.
+*4a) Öffentlich zugängliche Parkplätze sind solche, die ausschließlich für Parkzwecke (wie Parkhaus, Park- and Rideanlage) oder im Zusammenhang mit einem anderen Vorhaben errichtet werden (wie Kundenparkplätze zu einem Einkaufszentrum, Besucherparkplätze eines Freizeitparks etc.), und ohne weitere Zugangsbeschränkung der Allgemeinheit zugänglich sind (auch beispielsweise wenn eine Parkgebühr zu entrichten ist oder Parkplätze auf Dauer an jedermann vermietet werden). Parkplätze, die hingegen nur einem von vornherein eingeschränkten Nutzerkreis zugänglich sind (etwa für Lieferanten/Lieferantinnen oder Beschäftigte des Betriebes – d.h. es muss eine Zugangsbeschränkung vorgesehen sein, die die Allgemeinheit von der Benutzung dieses Parkplatzes ausschließt), sind demnach nicht öffentlich zugängliche Parkplätze.
 *5) Bei Entnahmen von mineralischen Rohstoffen im Tagbau sind zur Berechnung der Fläche die in den Lageplänen gemäß § 80 Abs. 2 Z 8 bzw. 113 Abs. 2 Z 1 MinroG (BGBl. I Nr. 38/1999) bekannt zu gebenden Aufschluss- und Abbauabschnitte heranzuziehen.
-*6) Als Nahebereich eines Siedlungsgebietes gilt ein Umkreis von 300 m um das Vorhaben, in dem Grundstücke wie folgt festgelegt oder ausgewiesen sind:
-- 1. Bauland, in dem Wohnbauten errichtet werden dürfen (ausgenommen Einzelgehöfte oder Einzelbauten),
-- 2. erweitertes Wohngebiet: das sind Bauhoffnungsgebiete und Flächen für die künftige Errichtung von Wohnhäusern, Appartementhäusern, Ferienhäusern, Wochenendhäusern und Wochenendsiedlungen, Garten- und Kleingartensiedlungen,
-- 3. Gebiete für Kinderbetreuungseinrichtungen, Kinderspielplätze, Schulen oder ähnliche Einrichtungen, Krankenhäuser, Kuranstalten, Seniorenheime, Friedhöfe, Kirchen und gleichwertige Einrichtungen anerkannter Religionsgemeinschaften, Parkanlagen, Campingplätze und Freibeckenbäder.
+*6) (Anm.: aufgehoben durch BGBl. I Nr. 153/2004)
 *7) Unter einer Kraftwerkskette ist eine Aneinanderreihung von zwei oder mehreren Stauhaltungen zur Nutzung der Wasserkraft ohne dazwischenliegende freie Fließstrecke, berechnet auf Basis der Ausbauwassermenge, von zumindest 2 km Länge zu verstehen. *8) Die Berechnung hat unabhängig davon zu erfolgen, aus welchem Horizont das Grundwasser entnommen werden soll.
 *9) Die Berechnung hat unabhängig davon zu erfolgen, welcher Horizont mit Grundwasser dotiert werden soll.
 *10) Definition Einwohnerwert (EW) gemäß Art. 2 Pkt. 6 der Richtlinie des Rates 91/271/EWG: 1 EW entspricht der organisch-biologisch abbaubaren Belastung mit einem biochemischen Sauerstoffbedarf in fünf Tagen [BSB tief 5] von 60 g Sauerstoff pro Tag.
-*11) Siehe Fußnote 6.
+*11) (Anm.: aufgehoben durch BGBl. I Nr. 153/2004)
 *12) Unter intensiver Fischzucht sind Fischhaltungen zu verstehen, bei denen durch Maßnahmen wie kohlenhydratreiche Beifütterung, Belüftung oder Begasung oder durch Wasseraufbereitung die Fischproduktion erhöht wird.
 *13) Unter Ödland ist ein offenes, nicht unter Kultur genommenes Land zu verstehen, das wegen seiner ungünstigen ökologischen Verhältnisse land- und forstwirtschaftlich nicht genutzt wird, das aber durch Kultivierung und Melioration einer ökonomischen Nutzung zugeführt werden könnte.
 *14) Unter intensiver Landwirtschaftsnutzung ist eine Form der Landwirtschaft mit hohem Einsatz von Produktionsmitteln je Flächeneinheit (dh. meist hohem Düngemitteleinsatz, relativ großem Aufwand an synthetisch hergestellten Pflanzenschutz-, Pflanzenbehandlungs- und Unkrautbekämpfungsmitteln und intensiven künstlichen Bewässerungsmethoden) zu verstehen.
-*15) Flächen, auf denen eine Rodungsbewilligung (§ 18 Abs. 1 lit. a ForstG) zum Antragszeitpunkt erloschen ist, sowie Flächen, für die Ersatzaufforstungen gemäß § 18 Abs. 2 ForstG vorgeschrieben wurden, sind nicht einzurechnen.
+*15) Flächen, auf denen eine Rodungsbewilligung zum Antragszeitpunkt erloschen ist (§ 18 Abs. 1 Z 1 ForstG) sowie Flächen, für die Ersatzaufforstungen gemäß § 18 Abs. 2 ForstG vorgeschrieben wurden, sind nicht einzurechnen.
 *16) Hier sind Anlagen gemeint, die stabile chemische Zwischen- oder Endprodukte (insbesondere marktfähige Produkte) herstellen. *17) Unter Verbund in funktioneller Hinsicht ist zu verstehen, dass der Output einer Anlage als Input einer weiteren Anlage dient (unabhängig von der Art der Beförderung zwischen den Anlagen). Infrastrukturleitungen sowie ein Rohstoff- oder Reststoffverbund stellen keinen Verbund in funktioneller Hinsicht dar. Als Rohstoffe gelten typischerweise Erdöl (zB Naphtha), Erdgas, Erze, Luft, Mineralien, Kohle. Chemische Grundstoffe (zB Ammoniak, Schwefelsäure, Ethylen) gelten nicht als Rohstoffe, dh. Anlagen, die chemische Grundstoffe herstellen, sind bei der Prüfung des Verbundes in funktioneller Hinsicht zu berücksichtigen. Als Reststoffe gelten Stoffe, deren Herstellung nicht primärer Zweck der Anlage ist, die jedoch verfahrenstechnisch bedingt (zB durch unvollständige Umsetzung) anfallen.
 *18) Sonstige Änderungen innerhalb eines integrierten chemischen Werkes, dh. Kapazitätserweiterungen von Einzelanlagen innerhalb eines integrierten chemischen Werkes, sind durch die Tatbestände der Z 48 bis 57 erfasst.
 *19) Die Produktionskapazitäten dieser Ziffer sind jeweils auf die in den Unterpunkten genannten Stoffgruppen zu beziehen, dh. die Produktionskapazitäten von Chemikalien ein und derselben Stoffgruppe sind zu addieren (zB sauerstoffhaltige Kohlenwasserstoffe). *20) Hier sind jene Mehrzweck- bzw. Mehrprodukteanlagen erfasst, die Feinchemikalien bzw. Arzneimittel, Biozide oder Pflanzenschutzmittel herstellen. Die Produktionskapazitäten sind auf Einzelanlagen zu beziehen.
-*21) Siehe Fußnote 6.
+*21) (Anm.: aufgehoben durch BGBl. I Nr. 153/2004)
 
 ## Anl. 2
 <!-- {"label":"Anl. 2","id":"NOR40058778","since":"2005-01-01","amended_by":"BGBl. I Nr. 153/2004"} -->

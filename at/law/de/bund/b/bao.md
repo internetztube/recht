@@ -1522,13 +1522,14 @@ C. Steuermeßbeträge.
 
 §209. (1) Werden innerhalb der Verjährungsfrist (§207) nach außen erkennbare Amtshandlungen zur Geltendmachung des Abgabenanspruches oder zur Feststellung des Abgabepflichtigen (§77) von der Abgabenbehörde unternommen, so verlängert sich die Verjährungsfrist um ein Jahr. Die Verjährungsfrist verlängert sich jeweils um ein weiteres Jahr, wenn solche Amtshandlungen in einem Jahr unternommen werden, bis zu dessen Ablauf die Verjährungsfrist verlängert ist.
 (2) Die Verjährung ist gehemmt, solange die Geltendmachung des Anspruches innerhalb der letzten sechs Monate der Verjährungsfrist wegen höherer Gewalt nicht möglich ist.
-(3) Das Recht auf Festsetzung einer Abgabe verjährt spätestens fünfzehn Jahre nach Entstehung des Abgabenanspruches (§4). In den Fällen eines Erwerbes von Todes wegen oder einer Zweckzuwendung von Todes wegen verjährt das Recht auf Festsetzung der Erbschafts- und Schenkungssteuer jedoch spätestens fünfzehn Jahre nach dem Zeitpunkt der Anzeige.
+(3) Das Recht auf Festsetzung einer Abgabe verjährt spätestens zehn Jahre nach Entstehung des Abgabenanspruches (§4). In den Fällen eines Erwerbes von Todes wegen oder einer Zweckzuwendung von Todes wegen verjährt das Recht auf Festsetzung der Erbschafts- und Schenkungssteuer jedoch spätestens zehn Jahre nach dem Zeitpunkt der Anzeige.
 
 ## § 209a
 <!-- {"label":"§ 209a","id":"NOR40062327","since":"2005-01-01","amended_by":"BGBl. I Nr. 180/2004"} -->
 
-§209a. (1) Einer Abgabenfestsetzung, die in einer Berufungsentscheidung zu erfolgen hat, steht der Eintritt der Verjährung nicht entgegen.
-(2) Hängt eine Abgabenfestsetzung unmittelbar oder mittelbar von der Erledigung einer Berufung oder eines in Abgabenvorschriften vorgesehenen Antrages (§85) ab, so steht der Abgabenfestsetzung der Eintritt der Verjährung nicht entgegen, wenn die Berufung oder der Antrag vor diesem Zeitpunkt, wenn ein Antrag auf Aufhebung gemäß §299 Abs.1 vor Ablauf der Jahresfrist des §302 Abs.1 oder wenn ein Antrag auf Wiederaufnahme des Verfahrens rechtzeitig im Sinn des §304 eingebracht wurde.
+§ 209a. (1) Einer Abgabenfestsetzung, die in einer Berufungsentscheidung zu erfolgen hat, steht der Eintritt der Verjährung nicht entgegen.
+(2) Hängt eine Abgabenfestsetzung unmittelbar oder mittelbar von der Erledigung einer Berufung oder eines in Abgabenvorschriften vorgesehenen Antrages (§ 85) ab, so steht der Abgabenfestsetzung der Eintritt der Verjährung nicht entgegen, wenn die Berufung oder der Antrag vor diesem Zeitpunkt, wenn ein Antrag auf Aufhebung gemäß § 299 Abs. 1 vor Ablauf der Jahresfrist des § 302 Abs. 1 oder wenn ein Antrag auf Wiederaufnahme des Verfahrens rechtzeitig im Sinn des § 304 eingebracht wurde.
+(3) Sofern nicht Abs. 1 oder 2 anzuwenden ist, darf in einem an die Stelle eines früheren Bescheides tretenden Abgabenbescheid, soweit für einen Teil der festzusetzenden Abgabe bereits Verjährung eingetreten ist, vom früheren Bescheid nicht abgewichen werden.
 
 ## § 210
 <!-- {"label":"§ 210","id":"NOR40013957","since":"2000-12-30","amended_by":"BGBl. I Nr. 142/2000"} -->
