@@ -6964,6 +6964,13 @@ Absonderung des Vermögens in dem Falle:
 **1a. an der geschlechtlichen Selbstbestimmung**
 § 1328. Wer jemanden durch eine strafbare Handlung oder sonst durch Hinterlist, Drohung oder Ausnutzung eines Abhängigkeits- oder Autoritätsverhältnisses zur Beiwohnung oder sonst zu geschlechtlichen Handlungen mißbraucht, hat ihm den erlittenen Schaden und den entgangenen Gewinn zu ersetzen sowie eine angemessene Entschädigung für die erlittene Beeinträchtigung zu leisten.
 
+## § 1328a
+<!-- {"label":"§ 1328a","id":"NOR40045309","since":"2004-01-01","amended_by":"BGBl. I Nr. 91/2003"} -->
+
+**1b. am Recht auf Wahrung der Privatsphäre**
+§ 1328a. (1) Wer rechtswidrig und schuldhaft in die Privatsphäre eines Menschen eingreift oder Umstände aus der Privatsphäre eines Menschen offenbart oder verwertet, hat ihm den dadurch entstandenen Schaden zu ersetzen. Bei erheblichen Verletzungen der Privatsphäre, etwa wenn Umstände daraus in einer Weise verwertet werden, die geeignet ist, den Menschen in der Öffentlichkeit bloßzustellen, umfasst der Ersatzanspruch auch eine Entschädigung für die erlittene persönliche Beeinträchtigung.
+(2) Abs. 1 ist nicht anzuwenden, sofern eine Verletzung der Privatsphäre nach besonderen Bestimmungen zu beurteilen ist. Die Verantwortung für Verletzungen der Privatsphäre durch Medien richtet sich allein nach den Bestimmungen des Mediengesetzes, BGBl. Nr. 314/1981, in der jeweils geltenden Fassung.
+
 ## § 1329
 <!-- {"label":"§ 1329","id":"NOR12019073","since":"1917-01-01","amended_by":"RGBl. Nr. 69/1916"} -->
 

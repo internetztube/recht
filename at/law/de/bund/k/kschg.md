@@ -34,12 +34,12 @@ language_status: "official"
 (2) Soweit in Vereinbarungen von diesem Hauptstück zum Nachteil des Verbrauchers abgewichen wird, sind sie unwirksam.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR40032722","since":"2002-08-01","amended_by":"BGBl. I Nr. 111/2002"} -->
+<!-- {"label":"§ 3","id":"NOR40045311","since":"2004-01-01","amended_by":"BGBl. I Nr. 91/2003"} -->
 
 Abschnitt II
 Allgemeine Regeln
 Rücktrittsrecht
-§ 3. (1) Hat der Verbraucher seine Vertragserklärung weder in den vom Unternehmer für seine geschäftlichen Zwecke dauernd benützten Räumen noch bei einem von diesem dafür auf einer Messe oder einem Markt benützten Stand abgegeben, so kann er von seinem Vertragsantrag oder vom Vertrag zurücktreten. Dieser Rücktritt kann bis zum Zustandekommen des Vertrags oder danach binnen einer Woche erklärt werden; die Frist beginnt mit der Ausfolgung einer Urkunde, die zumindest den Namen und die Anschrift des Unternehmers, die zur Identifizierung des Vertrags notwendigen Angaben sowie eine Belehrung über das Rücktrittsrecht enthält, an den Verbraucher, frühestens jedoch mit dem Zustandekommen des Vertrags zu laufen. Diese Belehrung ist dem Verbraucher anläßlich der Entgegennahme seiner Vertragserklärung auszufolgen. Das Rücktrittsrecht erlischt spätestens einen Monat nach der vollständigen Erfüllung des Vertrags durch beide Vertragspartner, bei Versicherungsverträgen spätestens einen Monat nach dem Zustandekommen des Vertrags.
+§ 3. (1) Hat der Verbraucher seine Vertragserklärung weder in den vom Unternehmer für seine geschäftlichen Zwecke dauernd benützten Räumen noch bei einem von diesem dafür auf einer Messe oder einem Markt benützten Stand abgegeben, so kann er von seinem Vertragsantrag oder vom Vertrag zurücktreten. Dieser Rücktritt kann bis zum Zustandekommen des Vertrags oder danach binnen einer Woche erklärt werden; die Frist beginnt mit der Ausfolgung einer Urkunde, die zumindest den Namen und die Anschrift des Unternehmers, die zur Identifizierung des Vertrags notwendigen Angaben sowie eine Belehrung über das Rücktrittsrecht enthält, an den Verbraucher, frühestens jedoch mit dem Zustandekommen des Vertrags zu laufen. Diese Belehrung ist dem Verbraucher anläßlich der Entgegennahme seiner Vertragserklärung auszufolgen. Das Rücktrittsrecht erlischt bei Versicherungsverträgen spätestens einen Monat nach Zustandekommen des Vertrags.
 (2) Das Rücktrittsrecht besteht auch dann, wenn der Unternehmer oder ein mit ihm zusammenwirkender Dritter den Verbraucher im Rahmen einer Werbefahrt, einer Ausflugsfahrt oder einer ähnlichen Veranstaltung oder durch persönliches, individuelles Ansprechen auf der Straße in die vom Unternehmer für seine geschäftlichen Zwecke benützten Räume gebracht hat.
 (3) Das Rücktrittsrecht steht dem Verbraucher nicht zu,
 - 1. wenn er selbst die geschäftliche Verbindung mit dem Unternehmer oder dessen Beauftragten zwecks Schließung dieses Vertrages angebahnt hat,
@@ -173,9 +173,9 @@ Rücktrittsrecht
 § 5j. Unternehmer, die Gewinnzusagen oder andere vergleichbare Mitteilungen an bestimmte Verbraucher senden und durch die Gestaltung dieser Zusendungen den Eindruck erwecken, daß der Verbraucher einen bestimmten Preis gewonnen habe, haben dem Verbraucher diesen Preis zu leisten; er kann auch gerichtlich eingefordert werden.
 
 ## § 6
-<!-- {"label":"§ 6","id":"NOR12039296","since":"1997-03-01","amended_by":"BGBl. I Nr. 6/1997"} -->
+<!-- {"label":"§ 6","id":"NOR40045312","since":"2004-01-01","amended_by":"BGBl. I Nr. 91/2003"} -->
 
-Unzulässige Vertragsbestandteile
+**Unzulässige Vertragsbestandteile**
 § 6. (1) Für den Verbraucher sind besonders solche Vertragsbestimmungen im Sinn des § 879 ABGB jedenfalls nicht verbindlich, nach denen
 - 1. sich der Unternehmer eine unangemessen lange oder nicht hinreichend bestimmte Frist ausbedingt, während deren er einen Vertragsantrag des Verbrauchers annehmen oder ablehnen kann oder während deren der Verbraucher an den Vertrag gebunden ist;
 - 2. ein bestimmtes Verhalten des Verbrauchers als Abgabe oder Nichtabgabe einer Erklärung gilt, es sei denn, der Verbraucher wird bei Beginn der hiefür vorgesehenen Frist auf die Bedeutung seines Verhaltens besonders hingewiesen und hat zur Abgabe einer ausdrücklichen Erklärung eine angemessene Frist;
@@ -198,7 +198,8 @@ Unzulässige Vertragsbestandteile
 - 3. der Unternehmer eine von ihm zu erbringende Leistung einseitig ändern oder von ihr abweichen kann, es sei denn, die Änderung beziehungsweise Abweichung ist dem Verbraucher zumutbar, besonders weil sie geringfügig und sachlich gerechtfertigt ist;
 - 4. dem Unternehmer auf sein Verlangen für seine innerhalb von zwei Monaten nach der Vertragsschließung zu erbringende Leistung ein höheres als das ursprünglich bestimmte Entgelt zusteht;
 - 5. eine Pflicht des Unternehmers zum Ersatz eines Schadens an einer Sache, die er zur Bearbeitung übernommen hat, ausgeschlossen oder beschränkt wird;
-- 6. Ansprüche des Verbrauchers aus § 908 ABGB eingeschränkt oder ausgeschlossen werden.
+- 6. Ansprüche des Verbrauchers aus § 908 ABGB eingeschränkt oder ausgeschlossen werden;
+- 7. ein Rechtsstreit zwischen dem Unternehmer und dem Verbraucher durch einen oder mehrere Schiedsrichter entschieden werden soll.
 (3) Eine in Allgemeinen Geschäftsbedingungen oder Vertragsformblättern enthaltene Vertragsbestimmung ist unwirksam, wenn sie unklar oder unverständlich abgefaßt ist.
 
 ## § 7
@@ -487,13 +488,14 @@ insoweit unbeachtlich, als das gewählte Recht für den Verbraucher nachteiliger
 § 27a. Ist die Ausführung eines Werkes unterblieben und verlangt der Unternehmer gleichwohl das vereinbarte Entgelt (§ 1168 Abs. 1 ABGB), so hat er dem Verbraucher die Gründe dafür mitzuteilen, daß er infolge Unterbleibens der Arbeit weder etwas erspart noch durch anderweitige Verwendung erworben oder zu erwerben absichtlich versäumt hat.
 
 ## § 28
-<!-- {"label":"§ 28","id":"NOR12039282","since":"1997-01-01","amended_by":"BGBl. I Nr. 6/1997"} -->
+<!-- {"label":"§ 28","id":"NOR40045313","since":"2004-01-01","amended_by":"BGBl. I Nr. 91/2003"} -->
 
-II. HAUPTSTÜCK
-Verbandsklage
-Unterlassungsanspruch
+**II. HAUPTSTÜCK**
+**Verbandsklage**
+**Unterlassungsanspruch**
 § 28. (1) Wer im geschäftlichen Verkehr in Allgemeinen Geschäftsbedingungen, die er von ihm geschlossenen Verträgen zugrunde legt, oder in hiebei verwendeten Formblättern für Verträge Bedingungen vorsieht, die gegen ein gesetzliches Verbot oder gegen die guten Sitten verstoßen, oder wer solche Bedingungen für den geschäftlichen Verkehr empfiehlt, kann auf Unterlassung geklagt werden. Dieses Verbot schließt auch das Verbot ein, sich auf eine solche Bedingung zu berufen, soweit sie unzulässigerweise vereinbart worden ist.
 (2) Die Gefahr einer Verwendung und Empfehlung derartiger Bedingungen besteht nicht mehr, wenn der Unternehmer nach Abmahnung durch eine gemäß § 29 klageberechtigte Einrichtung binnen angemessener Frist eine mit angemessener Konventionalstrafe (§ 1336 ABGB) besicherte Unterlassungserklärung abgibt.
+(3) Wer Allgemeine Geschäftsbedingungen oder Formblätter für Verträge verwendet oder empfiehlt, hat diese einer nach § 29 klagebefugten Einrichtung auf deren Verlangen binnen vier Wochen auszufolgen, sofern die Einrichtung glaubhaft macht, dass die Kenntnis der Geschäftsbedingungen oder Formblätter zur Wahrnehmung der Interessen der Verbraucher erforderlich ist.
 
 ## § 28a
 <!-- {"label":"§ 28a","id":"NOR40018141","since":"2002-01-01","amended_by":"BGBl. I Nr. 48/2001"} -->
@@ -530,11 +532,11 @@ Unterlassungsanspruch
 (4) Die Zahlung eines Angelds, Reugelds oder einer Anzahlung vor Ablauf der Rücktrittsfrist kann nicht wirksam vereinbart werden.
 
 ## § 30b
-<!-- {"label":"§ 30b","id":"NOR12038560","since":"1996-07-01","amended_by":"BGBl. Nr. 262/1996"} -->
+<!-- {"label":"§ 30b","id":"NOR40045314","since":"2004-01-01","amended_by":"BGBl. I Nr. 91/2003"} -->
 
-Besondere Aufklärungspflichten des Immobilienmaklers
+**Besondere Aufklärungspflichten des Immobilienmaklers**
 § 30b. (1) Der Immobilienmakler hat vor Abschluß des Maklervertrags dem Auftraggeber, der Verbraucher ist, mit der Sorgfalt eines ordentlichen Immobilienmaklers eine schriftliche Übersicht zu geben, aus der hervorgeht, daß er als Makler einschreitet, und die sämtliche dem Verbraucher durch den Abschluß des zu vermittelnden Geschäfts voraussichtlich erwachsenden Kosten, einschließlich der Vermittlungsprovision, ausweist. Die Höhe der Vermittlungsprovision ist gesondert anzuführen; auf ein allfälliges wirtschaftliches oder familiäres Naheverhältnis im Sinn des § 6 Abs. 4 dritter Satz MaklerG ist hinzuweisen. Wenn der Immobilienmakler kraft Geschäftsgebrauchs als Doppelmakler tätig sein kann, hat diese Übersicht auch einen Hinweis darauf zu enthalten. Bei erheblicher Änderung der Verhältnisse hat der Immobilienmakler die Übersicht entsprechend richtigzustellen. Erfüllt der Makler diese Pflichten nicht spätestens vor einer Vertragserklärung des Auftraggebers zum vermittelten Geschäft, so gilt § 3 Abs. 4 MaklerG.
-(2) Zu den erforderlichen Nachrichten, die der Immobilienmakler dem Auftraggeber nach § 3 Abs. 3 MaklerG zu geben hat, zählen jedenfalls auch sämtliche Umstände, die für die Beurteilung des zu vermittelnden Geschäfts wesentlich sind.
+(2) Der Immobilienmakler hat dem Auftraggeber die nach § 3 Abs. 3 MaklerG erforderlichen Nachrichten schriftlich mitzuteilen. Zu diesen zählen jedenfalls auch sämtliche Umstände, die für die Beurteilung des zu vermittelnden Geschäfts wesentlich sind.
 
 ## § 30c
 <!-- {"label":"§ 30c","id":"NOR12038561","since":"1996-07-01","amended_by":"BGBl. Nr. 262/1996"} -->
@@ -591,15 +593,16 @@ diese Voraussetzung ist auch erfüllt, wenn einzelne Leistungen, die im Rahmen d
 - 2. die Stornierung erfolgt auf Grund höherer Gewalt, das heißt auf Grund ungewöhnlicher und unvorhersehbarer Ereignisse, auf die derjenige, der sich auf höhere Gewalt beruft, keinen Einfluß hat und deren Folgen trotz Anwendung der gebotenen Sorgfalt nicht hätten vermieden werden können; hiezu zählt jedoch nicht die Überbuchung.
 
 ## § 31e
-<!-- {"label":"§ 31e","id":"NOR12036657","since":"1994-05-01","amended_by":"BGBl. Nr. 247/1993"} -->
+<!-- {"label":"§ 31e","id":"NOR40045315","since":"2004-01-01"} -->
 
 § 31e. (1) Ergibt sich nach der Abreise, daß ein erheblicher Teil der vertraglich vereinbarten Leistungen nicht erbracht wird oder nicht erbracht werden kann, so hat der Veranstalter ohne zusätzliches Entgelt angemessene Vorkehrungen zu treffen, damit die Reiseveranstaltung weiter durchgeführt werden kann. Können solche Vorkehrungen nicht getroffen werden oder werden sie vom Reisenden aus triftigen Gründen nicht akzeptiert, so hat der Veranstalter ohne zusätzliches Entgelt gegebenenfalls für eine gleichwertige Möglichkeit zu sorgen, mit der der Reisende zum Ort der Abreise oder an einen anderen mit ihm vereinbarten Ort befördert wird. Im übrigen ist der Veranstalter verpflichtet, bei Nichterfüllung oder mangelhafter Erfüllung des Vertrags dem Reisenden zur Überwindung von Schwierigkeiten nach Kräften Hilfe zu leisten.
 (2) Der Reisende hat jeden Mangel der Erfüllung des Vertrags, den er während der Reise feststellt, unverzüglich einem Repräsentanten des Veranstalters mitzuteilen, wenn ihm ein solcher bekanntgegeben wurde und dieser an Ort und Stelle ohne nennenswerte Mühe erreichbar ist und wenn ihn der Veranstalter schriftlich auf diese Obliegenheit und darauf hingewiesen hat, daß eine Unterlassung der Mitteilung die Gewährleistungsansprüche des Reisenden nicht berührt, sie ihm allerdings als Mitverschulden angerechnet werden kann (§ 1304 ABGB).
+(3) Wenn der Reiseveranstalter einen erheblichen Teil der vertraglich vereinbarten Leistung nicht erbracht hat und dies auf einem dem Reiseveranstalter zurechenbaren Verschulden beruht, hat der Reisende auch Anspruch auf angemessenen Ersatz der entgangenen Urlaubsfreude. Bei der Bemessung dieses Ersatzanspruchs ist insbesondere auf die Schwere und Dauer des Mangels, den Grad des Verschuldens, den vereinbarten Zweck der Reise sowie die Höhe des Reisepreises Bedacht zu nehmen.
 
 ## § 31f
-<!-- {"label":"§ 31f","id":"NOR12039286","since":"1997-01-01","amended_by":"BGBl. I Nr. 6/1997"} -->
+<!-- {"label":"§ 31f","id":"NOR40045316","since":"2004-01-01"} -->
 
-§ 31f. (1) § 6 Abs. 1 Z 9 und § 9 sind auch auf solche Verträge über Reiseveranstaltungen anzuwenden, die im übrigen dem I. Hauptstück nicht unterliegen.
+§ 31f. (1) § 6 Abs. 1 Z 9 und § 9 sind auch auf solche Verträge über Reiseveranstaltungen anzuwenden, die im Übrigen nicht dem I. Hauptstück unterliegen. Die Verjährungsfrist für Schadenersatzansprüche nach § 31e Abs. 3, kann auf ein Jahr verkürzt werden, sofern dies im Einzelnen ausgehandelt wird.
 (2) Soweit in Vereinbarungen von den §§ 31b bis 31e zum Nachteil des Reisenden abgewichen wird, sind sie unwirksam.
 
 ## § 32
@@ -674,9 +677,9 @@ diese Voraussetzung ist auch erfüllt, wenn einzelne Leistungen, die im Rahmen d
 (16) Die §§ 3 und 31e in der Fassung des Bundesgesetzes BGBl. I Nr. 91/2003 treten mit 1. Jänner 2004 in Kraft.
 
 ## § 42
-<!-- {"label":"§ 42","id":"NOR12041218","since":"1999-10-01","amended_by":"BGBl. I Nr. 185/1999"} -->
+<!-- {"label":"§ 42","id":"NOR40045318","since":"2004-01-01","amended_by":"BGBl. I Nr. 91/2003"} -->
 
-§ 42. Mit der Vollziehung dieses Bundesgesetzes sind hinsichtlich des § 32 der Bundeskanzler im Einvernehmen mit dem Bundesminister für Justiz und im übrigen der Bundesminister für Justiz betraut.
+§ 42. Mit der Vollziehung dieses Bundesgesetzes sind hinsichtlich des § 32 der Bundesminister für soziale Sicherheit, Generationen und Konsumentenschutz im Einvernehmen mit dem Bundesminister für Justiz und im übrigen der Bundesminister für Justiz betraut.
 
 ## Art. 2
 <!-- {"label":"Art. 2","id":"NOR12160237","since":"1985-01-01"} -->
