@@ -113,11 +113,6 @@ language_status: "official"
 (7) In der Geschäftsabteilung der Präsidenten der Gerichtshöfe I. und II. Instanz ist als Beilage zum Standesausweis eine Beschreibungsübersicht nach GeoForm. Nr. 1 zu führen. Hier sind die im § 13 Abs. 7 genannten Ausfertigungen der Dienstbeschreibung und die Abschriften der bei Amtsuntersuchungen nach § 97 Abs. 1 abgegebenen Äußerungen einzulegen sowie die zu Bewerbungsgesuchen abgegebenen Gutachten der Gerichtsvorsteher und Äußerungen der Präsidenten abschriftlich vorzumerken.
 (8) Der Standesausweis und die angeschlossenen Dienstbeschreibungen sind vertraulich zu behandeln. Der Bedienstete hat das Recht, seinen Standesausweis einzusehen und abzuschreiben.
 
-## § 13
-<!-- {"label":"§ 13","id":"NOR12003857","since":"1969-05-21"} -->
-
-§ 13. (Anm.: Aufgehoben durch Art. II, Z 1 BGBl. Nr. 148/1969)
-
 ## § 14
 <!-- {"label":"§ 14","id":"NOR12003858","since":"1959-06-05","amended_by":"BGBl. Nr. 130/1959"} -->
 
