@@ -30,14 +30,14 @@ language_status: "official"
 (2) Das öffentliche Interesse am Umweltschutz, die technische Wirksamkeit sowie die betriebswirtschaftliche und volkswirtschaftliche Zweckmäßigkeit der Maßnahme sind zu beachten. Auf die Art und das Ausmaß der voraussichtlichen Auswirkungen der Maßnahme auf die Umwelt, die Verhinderung einer Verlagerung von Umweltbelastungen sowie den Anreiz zur Entwicklung und Verbesserung umweltschonender, rohstoff- und energiesparender Technologien ist Bedacht zu nehmen.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR12136472","since":"1993-04-01"} -->
+<!-- {"label":"§ 3","id":"NOR12141260","since":"1997-08-15","amended_by":"BGBl. I Nr. 96/1997"} -->
 
 **Allgemeine Förderungsvoraussetzungen**
 § 3. (1) Die Förderung setzt voraus, daß
 - 1. die Maßnahme den Anforderungen der jeweiligen Richtlinien (§ 13) entspricht;
 - 2. die Finanzierung der zu fördernden Maßnahme unter Berücksichtigung der Förderung sichergestellt ist.
 (2) Über zugesagte Förderungen kann weder durch Abtretung, Anweisung oder Verpfändung noch auf eine andere Weise unter Lebenden verfügt werden.
-(3) Der Förderungswerber hat sich bei Antragstellung und in der Folge über den gesamten Zeitraum der Förderungsabwicklung hin zu verpflichten, die gemäß § 11 betraute Abwicklungsstelle über die Inanspruchnahme weiterer Förderungen zu informieren. Dies ist auch der jeweiligen Kommission mitzuteilen. Die Abwicklungsstelle ist verpflichtet, die mit der jeweiligen Abwicklung der betreffenden anderen Förderungen betrauten Institutionen über die beabsichtigte oder erfolgte Vergabe von Förderungsmitteln nach diesem Bundesgesetz zu benachrichtigen.
+(3) Der Förderungswerber hat sich bei Stellung des Ansuchens und in der Folge über den gesamten Zeitraum der Förderungsabwicklung hin zu verpflichten, die gemäß § 11 betraute Abwicklungsstelle über die Inanspruchnahme weiterer Förderungen zu informieren. Dies ist auch der jeweiligen Kommission mitzuteilen. Die Abwicklungsstelle ist verpflichtet, die mit der jeweiligen Abwicklung der betreffenden anderen Förderungen betrauten Institutionen über die beabsichtigte oder erfolgte Vergabe von Förderungsmitteln nach diesem Bundesgesetz zu benachrichtigen.
 
 ## § 4
 <!-- {"label":"§ 4","id":"NOR12136473","since":"1993-04-01"} -->
@@ -45,13 +45,13 @@ language_status: "official"
 § 4. Ein Rechtsanspruch auf Förderung besteht nicht.
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR12136474","since":"1993-04-01"} -->
+<!-- {"label":"§ 5","id":"NOR12141261","since":"1997-08-15","amended_by":"BGBl. I Nr. 96/1997"} -->
 
 **Förderungsarten**
-§ 5. Zur Durchführung von Maßnahmen nach diesem Bundesgesetz können entweder Annuitäten und Zinsenzuschüsse oder Investitionszuschüsse gewährt werden.
+§ 5. Zur Durchführung von Maßnahmen nach diesem Bundesgesetz können entweder Annuitäten- und Zinsenzuschüsse oder Investitionszuschüsse, für laufende Altlastensanierungs- oder -sicherungsmaßnahmen gemäß § 30 Z 1 und 3 auch sonstige Zuschüsse, gewährt werden.
 
 ## § 6
-<!-- {"label":"§ 6","id":"NOR12141262","since":"1996-05-01","amended_by":"BGBl. I Nr. 96/1997"} -->
+<!-- {"label":"§ 6","id":"NOR12141272","since":"1997-08-15","amended_by":"BGBl. I Nr. 96/1997"} -->
 
 **Mittelaufbringung**
 § 6. (1) Die Mittel für Förderungen nach diesem Bundesgesetz werden aufgebracht
@@ -103,10 +103,10 @@ language_status: "official"
 (4) Die Mitglieder und Ersatzmitglieder einer Kommission dürfen ein als solches bezeichnetes Geschäfts- oder Betriebsgeheimnis, das ihnen in dieser Eigenschaft anvertraut worden oder zugänglich geworden ist, während der Dauer ihrer Bestellung und auch nach Erlöschen ihrer Funktion nicht offenbaren oder verwerten.
 
 ## § 11
-<!-- {"label":"§ 11","id":"NOR12136480","since":"1993-04-01"} -->
+<!-- {"label":"§ 11","id":"NOR12141273","since":"1997-08-15","amended_by":"BGBl. I Nr. 96/1997"} -->
 
 § 11. (1) Mit der Abwicklung der Förderungen kann ein sachlich und fachlich geeigneter Rechtsträger (Abwicklungsstelle) gemäß einem mit dem Bundesminister für Umwelt, Jugend und Familie im Einvernehmen mit dem Bundesminister für Finanzen abzuschließenden Vertrag betraut werden.
-(2) Der Bundesminister für Umwelt, Jugend und Familie wird ermächtigt, für den Zeitraum bis zum 31. Dezember 1997 mit der Österreichischen Kommunalkredit AG einen Vertrag nach Abs. 1 abzuschließen. Eine Verlängerung gemäß Abs. 11 im Einvernehmen mit dem Bundesminister für Finanzen ist möglich.
+(2) Der Bundesminister für Umwelt, Jugend und Familie wird ermächtigt, für den Zeitraum bis zum 31. Dezember 1997 mit der Österreichischen Kommunalkredit AG einen Vertrag nach Abs. 1 abzuschließen.
 (3) Der Vertrag hat insbesondere zu regeln
 - 1. die Aufbereitung und Prüfung der Förderungsansuchen gemäß den Bestimmungen dieses Gesetzes und den jeweiligen Richtlinien;
 - 2. die Übermittlung der aufbereiteten Förderungsansuchen an die entsprechende Kommission zur Beratung des Bundesministers für Umwelt, Jugend und Familie hinsichtlich der Förderungsentscheidung;
@@ -125,7 +125,7 @@ language_status: "official"
 (8) Dem Bundesminister für Umwelt, Jugend und Familie sind von der Abwicklungsstelle Auskünfte über Förderungsansuchen und deren Abwicklung zu erteilen und auf Verlangen entsprechende Berichte zu übermitteln.
 (9) Für die Prüfung der Tätigkeit nach diesem Bundesgesetz hat der Bundesminister für Umwelt, Jugend und Familie einen Wirtschaftsprüfer zu bestellen, der nicht mit dem nach handelsrechtlichen Bestimmungen zu bestellenden Abschlußprüfer ident ist. Der Wirtschaftsprüfer hat auch die Angemessenheit des jährlich festzustellenden Entgelts und die Kosten zu prüfen. Der Wirtschaftsprüfer hat das Ergebnis der Prüfung dem Bundesminister für Umwelt, Jugend und Familie umgehend vorzulegen.
 (10) Die Abwicklungsstelle unterliegt hinsichtlich ihrer Tätigkeit nach diesem Gesetz der Kontrolle durch den Rechnungshof.
-(11) Der Vertrag kann höchstens für die Dauer von fünf Jahren abgeschlossen werden. Eine Verlängerung des Vertrages um jeweils höchstens weitere fünf Jahre ist zulässig.
+(11) (Anm.: aufgehoben durch BGBl. I Nr. 96/1997)
 
 ## § 12
 <!-- {"label":"§ 12","id":"NOR12136481","since":"1993-04-01"} -->
@@ -179,9 +179,9 @@ herzustellen.
 (7) Die vom Bundesminister für Umwelt, Jugend und Familie zu erlassenden Richtlinien (Abs. 2 bis 4) sind im „Amtsblatt zur Wiener Zeitung“ zu verlautbaren. Diese Verlautbarung kann durch die Bekanntgabe der Erlassung der Richtlinien unter Angabe des Ortes ihres Aufliegens im „Amtsblatt zur Wiener Zeitung“ ersetzt werden.
 
 ## § 14
-<!-- {"label":"§ 14","id":"NOR12136483","since":"1993-04-01"} -->
+<!-- {"label":"§ 14","id":"NOR12141264","since":"1997-08-15","amended_by":"BGBl. I Nr. 96/1997"} -->
 
-§ 14. (1) Der Bundesminister für Umwelt, Jugend und Familie hat Erfolg und Effizienz der Förderungen in ökologischer und ökonomischer Hinsicht in regelmäßigen Abständen, spätestens jedoch alle drei Jahre, zu untersuchen und zu bewerten und dem Bundeskanzler und dem Bundesminister für Finanzen sowie dem Nationalrat im Rahmen des Berichtes nach Abs. 4 zur Kenntnis zu bringen. Ein nach § 33e Wasserrechtsgesetz 1959 erstellter Gewässerschutzbericht ist dabei zu berücksichtigen.
+§ 14. (1) Der Bundesminister für Umwelt, Jugend und Familie hat Erfolg und Effizienz der Förderungen in ökologischer und ökonomischer Hinsicht in regelmäßigen Abständen, spätestens jedoch alle drei Jahre, zu untersuchen und zu bewerten und dem Bundeskanzler und dem Bundesminister für Finanzen sowie dem Nationalrat im Rahmen des Berichts nach Abs. 4 zur Kenntnis zu bringen. Ein nach § 33e Wasserrechtsgesetz 1959 (WRG), BGBl. Nr. 215/1959 in der jeweils geltenden Fassung, erstellter Gewässerschutzbericht ist dabei zu berücksichtigen.
 (2) Berichte und Analysen der mit der Durchführung betrauten Abwicklungsstelle sind ebenfalls dem Bundeskanzler und dem Bundesminister für Finanzen umgehend zur Kenntnis zu bringen.
 (3) Der Bundesminister für Umwelt, Jugend und Familie bzw. die Abwicklungsstelle haben dem Bundeskanzler und dem Bundesminister für Finanzen über dessen Ersuchen Auskünfte in bezug auf Förderungsprogramme, Einzelförderungen und daraus erwachsende finanzielle Verpflichtungen zu erteilen.
 (4) Der Bundesminister für Umwelt, Jugend und Familie hat über die Vollziehung dieses Bundesgesetzes sowie über die dem Bund daraus erwachsenden Belastungen dem Nationalrat bis spätestens 1. Juni des Folgejahres zu berichten.
@@ -221,39 +221,39 @@ II. Abschnitt:
 (2) Weiters können Maßnahmen zur betrieblichen Abwasserentsorgung und sonstige innerbetriebliche abwasserbezogene Maßnahmen gefördert werden.
 
 ## § 18
-<!-- {"label":"§ 18","id":"NOR12136487","since":"1993-04-01"} -->
+<!-- {"label":"§ 18","id":"NOR12141265","since":"1997-08-15","amended_by":"BGBl. I Nr. 96/1997"} -->
 
 **Besondere Förderungsvoraussetzungen**
 § 18. Die Förderung setzt voraus, daß
-- 1. die Maßnahme erst nach Einbringung des Ansuchens in Angriff genommen wurde. Dies gilt nicht für Vorleistungen, für Sofortmaßnahmen gemäß § 122 Abs. 1 und § 138 Abs. 3 des Wasserrechtsgesetzes, BGBl. Nr. 215/1959 in der Fassung BGBl. Nr. 760/1992, im Falle eines Notstandes sowie für Teile einer Anlage, die nach dem Zeitpunkt der Einbringung des Ansuchens hergestellt wurden und
+- 1. die Maßnahme erst nach Einbringung des Ansuchens in Angriff genommen wurde. Dies gilt nicht für Vorleistungen, für Sofortmaßnahmen gemäß § 122 Abs. 1 und § 138 Abs. 3 WRG, im Falle eines Notstandes sowie für Teile einer Anlage, die nach dem Zeitpunkt der Einbringung des Ansuchens hergestellt wurden und
 - 2. das Ansuchen mit Ausnahme solcher nach § 17 Abs. 2 im Wege des Amtes der Landesregierung bei der Abwicklungsstelle eingebracht wird und das Land die Maßnahme begutachtet hat.
 
 ## § 19
-<!-- {"label":"§ 19","id":"NOR12136488","since":"1993-04-01"} -->
+<!-- {"label":"§ 19","id":"NOR12141266","since":"1997-08-15","amended_by":"BGBl. I Nr. 96/1997"} -->
 
 **Förderungswerber**
 § 19. Ein Ansuchen auf Förderung kann gestellt werden von
-- 1. Gemeinden, die im eigenen Namen und auf eigene Rechnung Wasserversorgungs- oder Abwasserentsorgungsanlagen errichten oder betreiben sowie Länder, die über ein nichtselbständiges Landesunternehmen Wasserversorgungsanlagen errichten oder betreiben;
-- 2. Genossenschaften nach dem Wasserrechtsgesetz, die Wasserversorgungsanlagen errichten oder betreiben;
-- 3. Gemeinden gemeinsam mit einem Dritten (zB Genossenschaften nach dem Wasserrechtsgesetz, Verbände und Unternehmen), wenn dieser zum Teil oder zur Gänze im eigenen Namen und auf eigene Rechnung Wasserversorgungs- oder Abwasserentsorgungsanlagen errichtet oder betreibt und die Kosten dafür einer oder mehreren Gemeinden in Rechnung stellt;
-- 4. Unternehmen, Betriebe von Gebietskörperschaften und Landesgesellschaften, die im eigenen Namen und auf eigene Rechnung Wasserversorgungs- oder Abwasserentsorgungsanlagen errichten oder betreiben und Liefer- bzw. Leistungsverträge mit Trinkwasserabnehmern oder Abwasserproduzenten abgeschlossen haben;
+- 1. Gemeinden, die im eigenen Namen und auf eigene Rechnung Wasserversorgungs-, Abwasserentsorgungs- oder Schlammbehandlungsanlagen errichten oder betreiben sowie Länder, die über ein nichtselbständiges Landesunternehmen Wasserversorgungsanlagen errichten oder betreiben;
+- 2. Genossenschaften und Verbände, die Wasserversorgungs-, Abwasserentsorgungs- oder Schlammbehandlungsanlagen errichten oder betreiben, sofern seitens der betroffenen Gemeinden eine schriftliche Zustimmung zum Ansuchen vorliegt;
+- 3. Gemeinden gemeinsam mit einem Dritten (zB Genossenschaften nach dem Wasserrechtsgesetz, Verbände und Unternehmen), wenn dieser zum Teil oder zur Gänze im eigenen Namen und auf eigene Rechnung Wasserversorgungs-, Abwasserentsorgungs- oder Schlammbehandlungsanlagen errichtet oder betreibt und die Kosten dafür einer oder mehreren Gemeinden in Rechnung stellt;
+- 4. Unternehmen, Betriebe von Gebietskörperschaften und Landesgesellschaften, die im eigenen Namen und auf eigene Rechnung Wasserversorgungs-, Abwasserentsorgungs- oder Schlammbehandlungsanlagen errichten oder betreiben und Liefer- bzw. Leistungsverträge mit Trinkwasserabnehmern oder Abwasserproduzenten abgeschlossen haben;
 - 5. physische oder juristische Personen, die im eigenen Namen und auf eigene Rechnung Einzelwasserversorgungs- oder Einzelabwasserentsorgungsanlagen für den eigenen Bedarf errichten. Ist der Förderungswerber Nutzungsberechtigter, ist die Voraussetzung für die Förderung, daß die Zustimmung des Liegenschaftseigentümers vorliegt;
 - 6. physische oder juristische Personen für Anlagen gemäß § 17 Abs. 2.
 
 ## § 20
-<!-- {"label":"§ 20","id":"NOR12139544","since":"1996-05-01","amended_by":"BGBl. Nr. 201/1996"} -->
+<!-- {"label":"§ 20","id":"NOR12141267","since":"1997-08-15","amended_by":"BGBl. I Nr. 96/1997"} -->
 
 **Förderungsausmaß**
 § 20. (1) Die Höhe der Förderung ist in den Richtlinien unter Bedachtnahme auf die Zielsetzung dieses Bundesgesetzes festzulegen und darf 60 vH der förderbaren Kosten nicht übersteigen. Soweit die Förderobergrenze von 60 vH nicht überschritten wird, sind in diese Berechnung die Mittel aus den EU-Strukturfonds nicht einzubeziehen.
 (2) Bei der Abwasserentsorgung ist insbesondere auf die spezifischen Gesamtkosten in einem Entsorgungsgebiet Bedacht zu nehmen.
 (3) Für die betrieblichen Anlagen gemäß § 17 Abs. 2 kann die Höhe der Förderung auch nach dem Wirkungs- und Innovationsgrad der Anlagen festgelegt werden.
-(4) Bei Einzelanlagen kann die Höhe der Förderung mit höchstens 35 vH der förderbaren Kosten festgelegt werden, wobei Voraussetzung ist, daß das Land eine Förderung in mindestens gleicher Höhe leistet.
+(4) Bei Einzelanlagen kann die Höhe der Förderung mit höchstens 35 vH der förderbaren Kosten oder im Rahmen einer Pauschalierung festgelegt werden, wobei jeweils Voraussetzung ist, daß das Land eine Förderung in mindestens gleicher Höhe leistet.
 
 ## § 21
-<!-- {"label":"§ 21","id":"NOR12136490","since":"1993-04-01"} -->
+<!-- {"label":"§ 21","id":"NOR12141268","since":"1997-08-15","amended_by":"BGBl. I Nr. 96/1997"} -->
 
 **Forschung**
-§ 21. Forschungsvorhaben, die den Zwecken der Siedlungswasserwirtschaft dienen, können ganz oder teilweise aus den Mitteln nach § 6 Abs. 1 Z 1 finanziert werden. Hiebei sind §§ 10 bis 13 des Forschungsorganisationsgesetzes, BGBl. Nr. 341/1981 in der jeweils geltenden Fassung, anzuwenden. Hiefür dürfen jährlich höchstens 20 Millionen Schilling zur Verfügung gestellt werden. Aus diesen Mitteln können auch Beträge für Zwecke der Dokumentation von Forschungsergebnissen bereitgestellt werden.
+§ 21. Forschungsvorhaben, die den Zwecken der Siedlungswasserwirtschaft dienen, können ganz oder teilweise aus den Mitteln nach § 6 Abs. 1 Z 1 finanziert werden. Hierbei sind §§ 10 bis 13 des Forschungsorganisationsgesetzes (FOG), BGBl. Nr. 341/1981 in der jeweils geltenden Fassung, anzuwenden. Hiefür dürfen jährlich höchstens 20 Millionen Schilling zur Verfügung gestellt werden. Aus diesen Mitteln können auch Beträge für Zwecke der Dokumentation von Forschungsergebnissen bereitgestellt werden.
 
 ## § 22
 <!-- {"label":"§ 22","id":"NOR12136491","since":"1993-04-01"} -->
@@ -395,6 +395,11 @@ einer Liegenschaft, auf der sich eine Altlast befindet;
 **Kostenersatz**
 § 33. Die zur Durchführung von Sofortmaßnahmen erforderlichen Kosten sind dem Bund von dem vom Förderungswerber verschiedenen Dritten zu ersetzen. § 18 des Altlastensanierungsgesetzes, BGBl. Nr. 299/1989 in der jeweils geltenden Fassung, ist sinngemäß anzuwenden.
 
+## § 33a
+<!-- {"label":"§ 33a","id":"NOR12141269","since":"1997-08-15","amended_by":"BGBl. I Nr. 96/1997"} -->
+
+§ 33a. Forschungsvorhaben, die den Zwecken der Altlastensanierung oder -sicherung dienen, können ganz oder teilweise aus den Mitteln nach § 6 Abs. 1 Z 3 finanziert werden. Hierbei sind §§ 10 bis 13 FOG anzuwenden.
+
 ## § 34
 <!-- {"label":"§ 34","id":"NOR12139550","since":"1996-05-01","amended_by":"BGBl. Nr. 201/1996"} -->
 
@@ -442,11 +447,11 @@ VI. Abschnitt:
 § 36. Sofern zur Abwicklung der Aufgaben nach diesem Bundesgesetz Personen, die zum Zeitpunkt des Inkrafttretens dieses Gesetzes dem Personalstand des Bundesministers für Umwelt, Jugend und Familie - Zentralleitung (Umwelt- und Wasserwirtschaftsfonds) angehörten, in einer gemäß § 11 betrauten Abwicklungsstelle tätig werden sollen, kann der Bundesminister für Umwelt, Jugend und Familie auf Wunsch der betroffenen Personen diese für die Dauer von maximal drei Jahren karenzieren.
 
 ## § 37
-<!-- {"label":"§ 37","id":"NOR12139551","since":"1996-05-01","amended_by":"BGBl. Nr. 201/1996"} -->
+<!-- {"label":"§ 37","id":"NOR12141274","since":"1997-08-15","amended_by":"BGBl. I Nr. 96/1997"} -->
 
 VII. Abschnitt:
 **Übergangsbestimmungen**
-§ 37. (1) Der Umwelt- und Wasserwirtschaftsfonds (Fonds) wird mit Inkrafttreten dieses Bundesgesetzes nur mehr als Träger der Rechte und Pflichten tätig, die auf Grund von Förderungen nach den §§ 12, 13 und 14 des Wasserbautenförderungsgesetzes, BGBl. Nr. 148/1984 in der Fassung BGBl. Nr. 299/1989 (WBFG), rechtsverbindlich entstanden oder zugesichert worden sind. Weiterhin bleibt er als Träger von Rechten und Pflichten nach § 3 Abs. 1 Z 2 des Marchfeldkanal-Gesetzes, BGBl. Nr. 507/1985 in der Fassung BGBl. Nr. 494/1990, bestehen.
+§ 37. (1) Der Umwelt- und Wasserwirtschaftsfonds (Fonds) wird mit Inkrafttreten dieses Bundesgesetzes nur mehr als Träger der Rechte und Pflichten tätig, die auf Grund von Förderungen nach den §§ 12, 13 und 14 des Wasserbautenförderungsgesetzes, BGBl. Nr. 148/1984 in der jeweils geltenden Fassung (WBFG), rechtsverbindlich entstanden oder zugesichert worden sind. Weiterhin bleibt er als Träger von Rechten und Pflichten nach § 3 Abs. 1 Z 2 des Marchfeldkanal-Gesetzes, BGBl. Nr. 507/1985 in der jeweils geltenden Fassung, bestehen.
 (2) Der Fonds wird mit Inkrafttreten dieses Bundesgesetzes vom Bundesminister für Umwelt, Jugend und Familie vertreten. Dabei kann sich der Bundesminister für Umwelt, Jugend und Familie zur Abwicklung der Geschäfte einer Geschäftsführung bedienen. Zur Geschäftsführung kann die gemäß § 11 betraute Abwicklungsstelle bestellt werden.
 (3) Die Aufgaben der Wasserwirtschaftsfondskommission (§ 21 WBFG) werden von der Kommission in Angelegenheiten der Siedlungswasserwirtschaft (§ 7 Z 1) wahrgenommen.
 (4) Der Fonds kann
@@ -454,7 +459,7 @@ VII. Abschnitt:
 - b) Ansuchen nach § 18 Abs. 1 bis 4 und Art. 11 WBFG erledigen, sofern sie bis 31. Dezember 1992 eingebracht wurden. In diesen Fällen dürfen die Förderungswerber bei wirtschaftlicher Betrachtungsweise nicht besser gestellt werden, als sie bei einer Neuantragstellung nach § 19 dieses Bundesgesetzes zum seinerzeitigen Zeitpunkt der Antragstellung nach § 18 WBFG gestellt gewesen wären;
 - c) Stundungen gewähren, Laufzeiten verlängern, Sicherheiten freigeben und Verzugszinsen nachlassen.
 (5) Die nach § 6 Abs. 1 Z 1 aufgebrachten Mittel sind dem Fonds zur Erfüllung seiner Aufgaben gemäß Abs. 1 und 4 insoweit zur Verfügung zu stellen, als seine eigenen Mittel nicht ausreichen. Soweit der Fonds seine Mittel nicht mehr für die Aufgaben gemäß Abs. 1 und 4 benötigt, sind sie an den Bund zu überweisen und den Mitteln gemäß § 6 Abs. 1 Z 1 zuzuschlagen.
-(5a) Der Fonds hat dem Bund aus seinem Reinvermögen jeweils Mittel in jenem Ausmaß zur Verfügung zu stellen, die erforderlich sind, um die Sondertranchen Siedlungswasserwirtschaft (§ 6 Abs. 2a und 2b) mit einem Barwert von 3 300 Millionen Schilling zu bedecken.
+(5a) Der Fonds hat dem Bund aus seinem Reinvermögen jeweils Mittel in jenem Ausmaß zur Verfügung zu stellen, die erforderlich sind, um die Sondertranchen Siedlungswasserwirtschaft (§ 6 Abs. 2a und 2b) mit einem Barwert von 4 300 Millionen Schilling zu bedecken.
 (5b) Der Fonds ist ermächtigt, vorbereitende wirtschaftliche Analysen für Maßnahmen anzustellen, welche Auswirkungen auf den Finanzstatus zur Folge haben.
 (5c) Nach Abschluß der vorbereitenden wirtschaftlichen Analysen ist der Fonds im Einvernehmen mit dem Bundesminister für Finanzen ermächtigt, aushaftende Darlehensforderungen gemäß WBFG zu verkaufen. Durch den Verkauf bleibt die Befreiung von den Rechtsgebühren gemäß § 8 Abs. 2 UWFG unberührt.
 (5d) Soweit die Forderungen gemäß Abs. 5c nicht verkauft werden, kann der Fonds Darlehensschuldnern aushaftender Forderungen, soweit diese die noch nicht fällige Darlehensschuld durch Leistung eines einmaligen Tilgungsbetrages vorzeitig zurückzahlen, einen Nachlaß gewähren. Dabei ist der Barwert nach finanzmathematischen Methoden zu berechnen. Der Fonds hat die Vorgangsweise hinsichtlich der Tilgungen im Einvernehmen mit dem Bundesminister für Finanzen festzusetzen. Das Ansuchen auf vorzeitige Rückzahlung ist bei der Geschäftsführung des Fonds einzubringen.
@@ -468,7 +473,11 @@ VII. Abschnitt:
 (11) Für Anträge gemäß § 12 WBFG, die vor dem 31. Dezember 1992 beim Fonds eingelangt sind, ist in den Richtlinien gemäß § 13 dieses Bundesgesetzes ein vereinfachtes Verfahren vorzusehen. Die Höhe der Förderung ist dafür zunächst in dem voraussichtlich zu erwartenden Ausmaß abzuschätzen, sie hat jedoch mindestens 20% der förderbaren Investitionskosten zu betragen. Stellt sich bei der endgültigen Festlegung heraus, daß die vorläufig geschätzte Förderungshöhe über oder unter der endgültigen Förderungshöhe liegt, so sind die Annuitätenzuschüsse entsprechend anzupassen und bereits ausbezahlte zu hohe Förderungsbeträge zurückzubezahlen. Werden die auf Grund dieser Richtlinie erforderlichen Unterlagen nicht bis zum 31. Dezember 1995 vorgelegt, so ist nach Setzung einer angemessenen Nachfrist das Förderungsausmaß in diesen Fällen endgültig auf 20% der förderbaren Investitionskosten festzulegen.
 
 ## § 38
-<!-- {"label":"§ 38","id":"NOR12136508","since":"1993-04-01"} -->
+<!-- {"label":"§ 38","id":"NOR12141271","since":"1997-08-15","amended_by":"BGBl. I Nr. 96/1997"} -->
 
 **Inkrafttreten**
-§ 38. Dieses Bundesgesetz tritt am 1. April 1993 in Kraft.
+§ 38. (1) Dieses Bundesgesetz tritt am 1. April 1993 in Kraft.
+(2) § 6 Abs. 2a in der Fassung BGBl. I Nr. 96/1997 tritt mit 1. Jänner 1996 in Kraft.
+(3) § 11 Abs. 2 zweiter Satz und Abs. 11 treten mit Inkrafttreten des BGBl. I Nr. 96/1997 außer Kraft.
+(4) § 11 Abs. 2 erster Satz in der Fassung BGBl. Nr. 185/1993 tritt mit Ablauf des 31. Dezember 1997 außer Kraft.
+(5) § 11 Abs. 1 und § 37 Abs. 2 zweiter Satz, jeweils in der Fassung BGBl. I Nr. 96/1997, treten mit 1. Jänner 1998 in Kraft.
