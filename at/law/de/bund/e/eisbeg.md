@@ -176,6 +176,13 @@ III. Enteignungsverfahren.
 (3) Dem Gesuch um diese Feststellung ist der Enteignungsbescheid nebst den zur Identifizierung des Gegenstandes der Enteignung erforderlichen Behelfen beizulegen.
 (4) Das Gesuch kann für alle in dem Sprengel einer Katastralgemeinde gelegenen Gegenstände der Enteignung in einer einzigen Eingabe gestellt werden.
 
+## § 24
+<!-- {"label":"§ 24","id":"NOR12025369","since":"1975-05-01","amended_by":"BGBl. Nr. 137/1975"} -->
+
+§ 24. (1) Das Gericht hat alle für die Feststellung der Entschädigung maßgebenden Verhältnisse nach den Grundsätzen des Verfahrens außer Streitsachen an Ort und Stelle unter Zuziehung eines, oder, wenn es die besonderen Verhältnisse erfordern, zweier Sachverständiger zu erheben. (BGBl. Nr. 277/1925, Artikel 52 Z. VI.)
+(Anm.: Abs. 2 aufgehoben durch § 15 Z 3 BGBl. Nr. 137/1975)
+(3) Die Parteien können Einwendungen gegen die Eignung der Sachverständigen bis zum Beginn der Erhebungen vorbringen. Diese Einwendungen sind, wenn sie dem Gericht glaubwürdig erscheinen, von Amts wegen zu berücksichtigen.
+
 ## § 25
 <!-- {"label":"§ 25","id":"NOR12025370","since":"1954-04-15"} -->
 
