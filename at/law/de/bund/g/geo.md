@@ -3028,46 +3028,6 @@ Geringwertige gerichtliche Verwahrnisse.
 § 350. Geringwertige Wertpapiere.
 Bei Wertpapieren, deren Wert 20 S nicht übersteigt, entfällt die Verpflichtung zur Vornahme der Umsatzgeschäfte, wenn diese mit einem unverhältnismäßigen Kosten- oder Arbeitsaufwand verbunden wären.
 
-## § 351
-<!-- {"label":"§ 351","id":"NOR12004196","since":"1962-05-29"} -->
-
-§ 351. (Anm.: Aufgehoben durch BGBl. Nr. 138/1962.)
-
-## § 352
-<!-- {"label":"§ 352","id":"NOR12004197","since":"1962-05-29"} -->
-
-§ 352. (Anm.: Aufgehoben durch BGBl. Nr. 138/1962.)
-
-## § 353
-<!-- {"label":"§ 353","id":"NOR12004198","since":"1962-05-29"} -->
-
-§ 353. (Anm.: Aufgehoben durch BGBl. Nr. 138/1962.)
-
-## § 354
-<!-- {"label":"§ 354","id":"NOR12004199","since":"1962-05-29"} -->
-
-§ 354. (Anm.: Aufgehoben durch BGBl. Nr. 138/1962.)
-
-## § 355
-<!-- {"label":"§ 355","id":"NOR12004200","since":"1962-05-29"} -->
-
-§ 355. (Anm.: Aufgehoben durch BGBl. Nr. 138/1962.)
-
-## § 356
-<!-- {"label":"§ 356","id":"NOR12004201","since":"1962-05-29"} -->
-
-§ 356. (Anm.: Aufgehoben durch BGBl. Nr. 138/1962.)
-
-## § 357
-<!-- {"label":"§ 357","id":"NOR12004202","since":"1962-05-29"} -->
-
-§ 357. (Anm.: Aufgehoben durch BGBl. Nr. 138/1962.)
-
-## § 358
-<!-- {"label":"§ 358","id":"NOR12004203","since":"1962-05-29"} -->
-
-§ 358. (Anm.: Aufgehoben durch BGBl. Nr. 138/1962.)
-
 ## § 359
 <!-- {"label":"§ 359","id":"NOR12004204","since":"1953-01-01"} -->
 
