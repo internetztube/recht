@@ -368,6 +368,13 @@ Behörden
 **Mitwirkung staatsanwaltschaftlicher Behörden in bürgerlichen Rechtssachen**
 § 38. Soweit den staatsanwaltschaftlichen Behörden Aufgaben im Zusammenhang mit bürgerlichen Rechtssachen obliegen, sind die Vorschriften dieses Gesetzes sinngemäß anzuwenden. Bezirksanwälte sind mit Tätigkeiten in bürgerlichen Rechtssachen nicht zu betrauen.
 
+## § 39
+<!-- {"label":"§ 39","id":"NOR12014813","since":"1996-01-01"} -->
+
+Abschnitt IX
+Staatsanwälte im Bundesministerium für Justiz
+§ 39. Für die auf Planstellen im Bundesministerium für Justiz ernannten Staatsanwälte gelten von den vorstehenden Bestimmungen nur § 12, § 16 Abs. 1 und 2, die §§ 17 bis 19, § 20 Abs. 1, § 21 Abs. 1, 5 und 6 Z 1, § 22, § 24, § 25, § 27 und § 28.
+
 ## § 40
 <!-- {"label":"§ 40","id":"NOR12014814","since":"1994-07-01","amended_by":"BGBl. Nr. 507/1994"} -->
 
@@ -399,10 +406,3 @@ Inkrafttreten
 **Vollziehung**
 § 43. (1) Mit der Vollziehung dieses Bundesgesetzes ist der Bundesminister für Justiz betraut.
 (2) Der Bundesminister für Justiz hat die zur Vollziehung dieses Bundesgesetzes erforderlichen Vorschriften, insbesondere über die innere Einrichtung und die Geschäftsführung der staatsanwaltschaftlichen Behörden, über die Geschäftsführung der Personalkommissionen sowie über die Beschaffenheit, das Tragen und die Tragdauer des Amtskleides der Staatsanwälte, durch Verordnung zu erlassen.
-
-## Art. 1 § 39
-<!-- {"label":"Art. 1 § 39","id":"NOR12011495","since":"1986-07-01"} -->
-
-**Abschnitt IX**
-**Staatsanwälte im Bundesministerium für Justiz**
-§ 39. Für die auf Planstellen im Bundesministerium für Justiz ernannten Staatsanwälte gilt von den vorstehenden Bestimmungen nur § 12. Diese Staatsanwälte führen den Amtstitel Staatsanwalt, in der Gehaltsgruppe III den Amtstitel Generalanwalt.
