@@ -1369,14 +1369,11 @@ im Sinne des § 2 Abs. 1 Satz 1 BLVG an Dienstleistung entfallen.
 ## § 47a
 <!-- {"label":"§ 47a","id":"NOR12114662","since":"1998-01-01","amended_by":"BGBl. I Nr. 123/1998"} -->
 
-Dienstfreistellung für Gemeindemandatare
-§ 47a. (1) § 29g ist auf Vertragslehrer mit folgenden Abweichungen anzuwenden:
-- 1. Durch die Gewährung der erforderlichen freien Zeit gemäß § 29g Abs. 2 Z 2 dürfen nicht mehr als 36 und bei Bürgermeistern nicht mehr als 72 Unterrichtsstunden je Schuljahr entfallen.
-- 2. Die Gewährung der erforderlichen freien Zeit soll im Monatsdurchschnitt eines Semesters vier Unterrichtsstunden, bei Bürgermeistern acht Unterrichtsstunden nicht überschreiten.
-- 3. Die Dienstfreistellung darf das Ausmaß von 90 Unterrichtsstunden je Semester nicht übersteigen und ist in vollen Unterrichtsstunden zu gewähren. Sie soll im Monatsdurchschnitt innerhalb eines Semesters 20 Stunden nicht überschreiten. In einer Kalenderwoche darf höchstens die Hälfte der als Monatsdurchschnitt festgelegten Dienstfreistellung in Anspruch genommen werden.
-- 4. Für die Tätigkeit als Gemeindemandatar darf eine über die Maßnahmen nach Z 1 bis 3 hinausgehende Lehrpflichtermäßigung nicht gewährt werden.
-- 5. Die datums- und uhrzeitmäßige Festlegung nach § 29g Abs. 5 ist nicht erforderlich, wenn die Zeit der Dienstfreistellung auf Grund der Lehrfächerverteilung im Stundenplan bereits berücksichtigt ist.
-(2) § 29g ist auf Vertragslehrer, die eine im § 8 Abs. 1 BDG 1979 angeführte Leitungsfunktion ausüben, und auf Klassenlehrer nicht anzuwenden.
+Herabsetzung der Lehrverpflichtung mit geblockter Dienstleistung
+§ 47a. (1) Dem Vertragslehrer des Entlohnungsschemas I L, der zumindest zehn Jahre ununterbrochen im Dienst einer inländischen Gebietskörperschaft gestanden ist, kann auf Antrag eine Herabsetzung der Lehrverpflichtung mit Freistellung gewährt werden, wenn
+- 1. wegen der Arbeitsmarktsituation ein öffentliches Interesse gegeben ist, verstärkt Bewerber im Schuldienst zu beschäftigen, und
+- 2. kein wichtiger dienstlicher Grund entgegensteht.
+(2) Die Freistellung nach Abs. 1 kann in einer Rahmenzeit von zwei, drei, vier oder fünf Schuljahren in der Dauer eines Schuljahres gewährt werden. Während der übrigen Rahmenzeit (Dienstleistungszeit) hat der Vertragslehrer den regelmäßigen Dienst zu leisten. Die Freistellung darf im Fall der zwei-, drei- oder vierjährigen Rahmenzeit erst nach Zurücklegung einer einjährigen und im Fall der fünfjährigen Rahmenzeit erst nach Zurücklegung einer zweijährigen Dienstleistungszeit angetreten werden.
 
 ## § 47b
 <!-- {"label":"§ 47b","id":"NOR12112915","since":"1998-01-01","amended_by":"BGBl. I Nr. 138/1997"} -->
@@ -1385,6 +1382,31 @@ Dienstfreistellung für Gemeindemandatare
 - 1. wegen der Arbeitsmarktsituation ein öffentliches Interesse gegeben ist, verstärkt Bewerber im Schuldienst zu beschäftigen, und
 - 2. kein wichtiger dienstlicher Grund entgegensteht.
 (2) Die Freistellung nach Abs. 1 kann in einer Rahmenzeit von höchstens zehn Schuljahren in der Dauer von höchstens fünf Schuljahren gewährt werden, wobei die Dienstleistungszeit mindestens die Hälfte der Rahmenzeit betragen muß. Die Freistellung ist nur für die Dauer eines oder mehrerer Schuljahre zulässig. Während der Dienstleistungszeit hat der Vertragslehrer den regelmäßigen Dienst zu leisten. Die Freistellung darf erst nach Zurücklegung der Dienstleistungszeit angetreten werden und endet frühestens mit Ablauf des Monats, in dem der Vertragslehrer das 60. Lebensjahr vollendet.
+
+## § 47c
+<!-- {"label":"§ 47c","id":"NOR12114663","since":"1998-01-01","amended_by":"BGBl. I Nr. 123/1998"} -->
+
+§ 47c. (1) Der Antrag auf Gewährung einer Freistellung nach § 47a oder § 47b hat Angaben über Beginn und Dauer der Rahmenzeit sowie über Beginn und Dauer der Freistellung zu enthalten.
+(2) Die Freistellung ist ungeteilt zu verbrauchen. Der Vertragslehrer darf während ihrer Dauer nicht zur Dienstleistung herangezogen werden.
+(3) Der Ablauf der Rahmenzeit wird gehemmt durch
+- 1. den Antritt eines Karenzurlaubes oder
+- 2. den Antritt des Präsenz- oder Ausbildungs- oder Zivildienstes oder
+- 3. eine unentschuldigte Abwesenheit vom Dienst oder
+- 4. ein Beschäftigungsverbot nach dem MSchG,
+wenn die Abwesenheit vom Dienst nach Z 1 bis 4 die Dauer eines Monats überschreitet. Während der Dauer einer solchen Hemmung darf die Freistellung nicht angetreten werden. Die kalendermäßige Lagerung der Freistellung nach Ablauf des Hemmungszeitraumes ist neu festzusetzen, falls dies erforderlich ist.
+(4) Der Dienstgeber kann auf Antrag des Vertragslehrers die Gewährung der Freistellung widerrufen oder ihre vorzeitige Beendigung verfügen, wenn kein wichtiger dienstlicher Grund entgegensteht. Eine Freistellung nach § 47b kann nach Zurücklegung der Dienstleistungszeit nicht mehr widerrufen werden.
+(4a) Soweit in dienstrechtlichen Regelungen auf das Ausmaß der Lehrverpflichtung abgestellt wird, ist jeweils das über die gesamte Rahmenzeit gemessene durchschnittliche Ausmaß der Lehrverpflichtung maßgeblich.
+(5) Das Ausmaß der Lehrverpflichtung muß im über die gesamte Rahmenzeit gemessenen Durchschnitt mindestens die Hälfte der vollen Lehrverpflichtung betragen.
+(6) Für die Dauer der Dienstleistungszeit nach § 47a Abs. 2 oder § 47b Abs. 2 gebührt dem Vertragslehrer das Monatsentgelt in dem Ausmaß, das
+- 1. seiner besoldungsrechtlichen Stellung und
+- 2. dem Ausmaß seiner Lehrverpflichtung im jeweiligen Schuljahr und
+- 3. dem Anteil der Dienstleistungszeit an der gesamten Rahmenzeit entspricht. Auf Dienstzulagen, auf die § 58 Abs. 7, § 59a Abs. 5 oder 5a, § 59b oder § 60 Abs. 6 bis 8 des Gehaltsgesetzes 1956 anzuwenden sind, und auf die Erzieherzulage ist die Aliquotierungsbestimmung des ersten Satzes nicht anzuwenden. Allfällige Nebengebühren gebühren während der Dienstleistungszeit in demjenigen Ausmaß, in dem sie gebühren würden, wenn keine Freistellung gewährt worden wäre.
+(7) Für die Dauer der Freistellung nach § 47a oder § 47b gebührt dem Vertragslehrer das Monatsentgelt, das
+- 1. seiner besoldungsrechtlichen Stellung und
+- 2. dem durchschnittlichen Ausmaß seiner Lehrverpflichtung während der Rahmenzeit entspricht. Während der Freistellung gebühren - abgesehen von einer allfälligen Jubiläumszuwendung - keine Nebengebühren.
+(8) Ändert sich das Ausmaß der Lehrverpflichtung während der Dienstleistungszeit oder wird die Freistellung vorzeitig beendet, so sind die für die Dauer der Rahmenzeit gebührenden Bezüge, soweit erforderlich, neu zu berechnen. Gegen eine sich daraus ergebende Bundesforderung kann guter Glaube nicht eingewendet werden.
+(9) Scheidet der Vertragslehrer vor Ablauf der Rahmenzeit aus dem Dienstverhältnis oder aus der Entlohnungsgruppe der Lehrer aus, so sind die während des abgelaufenen Teiles der Rahmenzeit gebührenden Bezüge unter Berücksichtigung der bis zum Ausscheiden tatsächlich erbrachten Dienstleistung neu zu berechnen. Gegen eine sich daraus ergebende Bundesforderung kann guter Glaube nicht eingewendet werden.
+(10) Abs. 9 ist nicht anzuwenden, wenn der Vertragslehrer unmittelbar nach Beendigung des vertraglichen Dienstverhältnisses in ein öffentlich-rechtliches Dienstverhältnis aufgenommen wird. In diesem Fall ist die Herabsetzung der Lehrverpflichtung mit geblockter Dienstleistung nach den für Beamte geltenden Bestimmungen weiterzuführen.
 
 ## § 47d
 <!-- {"label":"§ 47d","id":"NOR12112917","since":"1998-01-01","amended_by":"BGBl. I Nr. 138/1997"} -->
