@@ -485,7 +485,7 @@ alle diese Personen jedoch nur, wenn sie ihren Wohnsitz im Inland haben und nich
 (4) Soll sich der Versicherungsschutz auch auf Tätigkeiten gemäß § 176 Abs. 1 Z 7 lit. b erstrecken, so ist dies in einem Antrag an den Unfallversicherungsträger gesondert zu erklären. Der erweiterte Versicherungsschutz beginnt mit jenem Tag, der dem Tag der Antragstellung folgt. Ein Antrag auf Beendigung dieses erweiterten Versicherungsschutzes kann nur mit Wirkung ab dem jeweils nächstfolgenden Kalenderjahr gestellt werden. Abs. 2 ist sinngemäß anzuwenden.
 
 ## § 23
-<!-- {"label":"§ 23","id":"NOR12093463","since":"1994-07-01","amended_by":"BGBl. Nr. 450/1994"} -->
+<!-- {"label":"§ 23","id":"NOR40121097","since":"2002-04-20","amended_by":"BGBl. I Nr. 61/2010"} -->
 
 **ABSCHNITT III.**
 **Versicherungsträger und ihre Zuständigkeit; Hauptverband der österreichischen Sozialverversicherungsträger.**
@@ -504,7 +504,7 @@ alle diese Personen jedoch nur, wenn sie ihren Wohnsitz im Inland haben und nich
 (6) Die Träger der Krankenversicherung sind berechtigt, nach Maßgabe der hiefür geltenden gesetzlichen Vorschriften
 - a) Krankenanstalten, Heil- und Kuranstalten, Erholungs- und Genesungsheime, sonstige Einrichtungen der Krankenbehandlung und
 - b) Einrichtungen zur Feststellung des Gesundheitszustandes
-zu errichten, zu erwerben und zu betreiben oder sich an solchen Einrichtungen zu beteiligen; Gebietskrankenkassen, die am 30. Juni 1994 eine Krankenanstalt im Sinne des § 2 Abs. 1 Z 1 des Krankenanstaltengesetzes, BGBl. Nr. 1/1957, betreiben, sind ab diesem Zeitpunkt zu deren Betrieb verpflichtet. Die Neuerrichtung von Ambulatorien oder deren Erweiterung ist nur zulässig, wenn der Bedarf von der zur Genehmigung berufenen Behörde festgestellt ist.
+zu errichten, zu erwerben und zu betreiben oder sich an solchen Einrichtungen zu beteiligen; Gebietskrankenkassen, die am 30. Juni 1994 eine Krankenanstalt im Sinne des § 2 Abs. 1 Z 1 des Bundesgesetzes über Krankenanstalten und Kuranstalten (KAKuG), BGBl. Nr. 1/1957, betreiben, sind ab diesem Zeitpunkt zu deren Betrieb verpflichtet. Die Neuerrichtung von Ambulatorien oder deren Erweiterung ist nur zulässig, wenn der Bedarf von der zur Genehmigung berufenen Behörde festgestellt ist.
 
 ## § 24
 <!-- {"label":"§ 24","id":"NOR12093464","since":"1995-01-01","amended_by":"BGBl. Nr. 450/1994"} -->
@@ -2401,7 +2401,7 @@ Die Angehörigeneigenschaft bleibt in den Fällen der Z 2 lit. b längstens für
 (6) § 132b Abs. 6 findet bei der Durchführung der sonstigen Maßnahmen zur Erhaltung der Volksgesundheit entsprechend Anwendung.
 
 ## § 133
-<!-- {"label":"§ 133","id":"NOR12093617","since":"1988-01-01","amended_by":"BGBl. Nr. 609/1987"} -->
+<!-- {"label":"§ 133","id":"NOR40121012","since":"2002-04-20","amended_by":"BGBl. I Nr. 61/2010"} -->
 
 **2. UNTERABSCHNITT.**
 **Krankenbehandlung.**
@@ -2413,7 +2413,7 @@ Die Angehörigeneigenschaft bleibt in den Fällen der Z 2 lit. b längstens für
 (2) Die Krankenbehandlung muß ausreichend und zweckmäßig sein, sie darf jedoch das Maß des Notwendigen nicht überschreiten. Durch die Krankenbehandlung sollen die Gesundheit, die Arbeitsfähigkeit und die Fähigkeit, für die lebenswichtigen persönlichen Bedürfnisse zu sorgen, nach Möglichkeit wiederhergestellt, gefestigt oder gebessert werden. Die Leistungen der Krankenbehandlung werden, soweit in diesem Bundesgesetz nichts anderes bestimmt wird, als Sachleistungen erbracht.
 (3) Kosmetische Behandlungen gelten als Krankenbehandlung, wenn sie zur Beseitigung anatomischer oder funktioneller Krankheitszustände dienen. Andere kosmetische Behandlungen können als freiwillige Leistungen gewährt werden, wenn sie der vollen Wiederherstellung der Arbeitsfähigkeit förderlich oder aus Berufsgründen notwendig sind. Als Leistung der Krankenbehandlung gilt auch die Übernahme der für eine Organtransplantation notwendigen Anmelde- und Registrierungskosten bei einer Organbank.
 (4) Für Angehörige, die sonst einen gesetzlichen Anspruch auf Krankenbehandlung haben, besteht kein Anspruch auf die Leistungen der Krankenbehandlung nach diesem Bundesgesetz.
-(5) Befindet sich ein Versicherter (Angehöriger) in Anstaltspflege, so besteht für diese Zeit kein Anspruch auf Leistungen der Krankenbehandlung, soweit die entsprechenden Leistungen nach dem Krankenanstaltengesetz, BGBl. Nr. 1/1957, im Rahmen der Anstaltspflege zu gewähren sind.
+(5) Befindet sich ein Versicherter (Angehöriger) in Anstaltspflege, so besteht für diese Zeit kein Anspruch auf Leistungen der Krankenbehandlung, soweit die entsprechenden Leistungen nach dem Bundesgesetz über Krankenanstalten und Kuranstalten, im Rahmen der Anstaltspflege zu gewähren sind.
 
 ## § 134
 <!-- {"label":"§ 134","id":"NOR12093618","since":"1996-05-01","amended_by":"BGBl. Nr. 201/1996"} -->
@@ -2578,7 +2578,7 @@ In den Fällen des Abs. 1 Z. 3 hat eine Erhöhung der Geld- und Sachbezüge, die
 in allen diesen Fällen, wenn der Versicherte vorher auf die Folgen seines Verhaltens schriftlich hingewiesen worden ist.
 
 ## § 144
-<!-- {"label":"§ 144","id":"NOR40027892","since":"2002-01-01","amended_by":"BGBl. I Nr. 1/2002"} -->
+<!-- {"label":"§ 144","id":"NOR40121100","since":"2002-04-20","amended_by":"BGBl. I Nr. 61/2010"} -->
 
 **4. UNTERABSCHNITT.**
 **Anstaltspflege, medizinische Hauskrankenpflege**
@@ -2590,7 +2590,7 @@ in allen diesen Fällen, wenn der Versicherte vorher auf die Folgen seines Verha
 - c) wenn der Erkrankte wiederholt den Bestimmungen der Krankenordnung zuwidergehandelt hat, oder
 - d) wenn es sich um eine ansteckende Krankheit handelt.
 (3) Ist die Anstaltspflege oder die medizinische Hauskrankenpflege nicht durch die Notwendigkeit ärztlicher Behandlung bedingt (Asylierung), so wird sie nicht gewährt.
-(4) Als Anstaltspflege gilt nicht die Unterbringung in einem Heim für Genesende, die ärztlicher Behandlung und besonderer Pflege bedürfen (§ 2 Abs. 1 Z. 3 Krankenanstaltengesetz, BGBl. Nr. 1/1957), in einer Pflegeanstalt für chronisch Kranke, die ärztlicher Betreuung und besonderer Pflege bedürfen (§ 2 Abs. 1 Z. 4 Krankenanstaltengesetz, BGBl. Nr. 1/1957) oder in einer Sonderkrankenanstalt, die vorwiegend der Rehabilitation von Versicherten dient.
+(4) Als Anstaltspflege gilt nicht die Unterbringung in einem Heim für Genesende, die ärztlicher Behandlung und besonderer Pflege bedürfen (§ 2 Abs. 1 Z. 3 des Bundesgesetzes über Krankenanstalten und Kuranstalten), in einer Pflegeanstalt für chronisch Kranke, die ärztlicher Betreuung und besonderer Pflege bedürfen (§ 2 Abs. 1 Z. 4 KAKuG) oder in einer Sonderkrankenanstalt, die vorwiegend der Rehabilitation von Versicherten dient.
 (5) Sofern der körperliche Zustand des Erkrankten oder die Entfernung seines Wohnsitzes seine Beförderung in die oder aus der Anstalt erfordert, sind auch die notwendigen Kosten einer solchen Beförderung vom Versicherungsträger unter Bedachtnahme auf § 135 Abs. 4 zu übernehmen.
 
 ## § 145
@@ -5050,10 +5050,10 @@ In den Fällen der lit. b kann der Versicherungsträger den Schadenersatzanspruc
 (4) Die Versicherungsträger sind ermächtigt, den Vertragspartnern alle die Versicherten (Angehörigen) betreffenden Informationen zu erteilen, soweit sie für die Erbringung von Leistungen aus dem Vertrag notwendig sind.
 
 ## § 339
-<!-- {"label":"§ 339","id":"NOR12093877","since":"1979-01-01","amended_by":"BGBl. Nr. 684/1978"} -->
+<!-- {"label":"§ 339","id":"NOR40121103","since":"2002-04-20","amended_by":"BGBl. I Nr. 61/2010"} -->
 
 **Errichtung, Erwerbung oder Erweiterung von Ambulatorien durch die Träger der Krankenversicherung**
-§ 339. (1) Vor der beabsichtigten Errichtung, Erwerbung oder Erweiterung von Ambulatorien (§ 2 Abs. 1 Z. 7 des Krankenanstaltengesetzes) haben die Träger der Krankenversicherung das Einvernehmen mit der in Betracht kommenden örtlich zuständigen Ärztekammer bzw. der Österreichischen Dentistenkammer herzustellen. Kommt ein Einvernehmen innerhalb von drei Monaten nach der diesbezüglichen Anzeige des Krankenversicherungsträgers nicht zustande, so ist über Ersuchen des Krankenversicherungsträgers oder der zuständigen gesetzlichen beruflichen Vertretung innerhalb weiterer drei Monate der Versuch zu unternehmen, das Einvernehmen zwischen dem Hauptverband und der Österreichischen Ärztekammer bzw. der Österreichischen Dentistenkammer herzustellen.
+§ 339. (1) Vor der beabsichtigten Errichtung, Erwerbung oder Erweiterung von Ambulatorien (§ 2 Abs. 1 Z. 7 des Bundesgesetzes über Krankenanstalten und Kuranstalten) haben die Träger der Krankenversicherung das Einvernehmen mit der in Betracht kommenden örtlich zuständigen Ärztekammer bzw. der Österreichischen Dentistenkammer herzustellen. Kommt ein Einvernehmen innerhalb von drei Monaten nach der diesbezüglichen Anzeige des Krankenversicherungsträgers nicht zustande, so ist über Ersuchen des Krankenversicherungsträgers oder der zuständigen gesetzlichen beruflichen Vertretung innerhalb weiterer drei Monate der Versuch zu unternehmen, das Einvernehmen zwischen dem Hauptverband und der Österreichischen Ärztekammer bzw. der Österreichischen Dentistenkammer herzustellen.
 (2) Ein nach Abs. 1 erzieltes Einvernehmen ist schriftlich festzuhalten.
 
 ## § 340
@@ -6539,10 +6539,10 @@ Name (Familienname und Vorname), Versicherungsnummer und Anschrift
 § 460d. Die Versicherungsnummer nach § 31 Abs. 4 Z 1 sowie die bei den Sozialversicherungsträgern (Hauptverband) verwendeten personenbezogenen Ordnungsbegriffe (wie beispielsweise Dienstgeberkontonummer und Vertragspartnernummer) können in der elektronischen Datenverarbeitung für Zwecke der Sozialversicherung und des Arbeitsmarktservice verwendet werden. Veränderungen oder Feststellungen der Versicherungsnummer sowie von Familiennamen, Vornamen, Geschlechtsangaben, Staatsbürgerschaft und Geburtsdaten, deren Notwendigkeit sich im Verfahren vor den Sozialversicherungsträgern ergeben hat, sind dem Bundesminister für Inneres zur Verwendung im Rahmen der Gleichsetzungstabelle (§ 16b des Meldegesetzes 1991 in der Fassung des Art. II des Bundesgesetzes BGBl. I Nr. 28/2001) zu übermitteln.
 
 ## § 460e
-<!-- {"label":"§ 460e","id":"NOR40027967","since":"2002-01-01","amended_by":"BGBl. I Nr. 1/2002"} -->
+<!-- {"label":"§ 460e","id":"NOR40121064","since":"2002-04-20","amended_by":"BGBl. I Nr. 61/2010"} -->
 
 **Berechtigung zur Datenverarbeitung**
-§460e. Die Versicherungsträger sind insoweit zur Ermittlung, Verarbeitung und Übermittlung von personenbezogenen Daten im Sinne des Datenschutzgesetzes2000 ermächtigt, als dies zur Erfüllung der ihnen gesetzlich übertragenen Aufgaben eine wesentliche Voraussetzung ist. Zu den ihnen gesetzlich übertragenen Aufgaben zählt auch die Übermittlung der bei der Einhebung der im §27a des Krankenanstaltengesetzes vorgesehenen Kostenbeiträge und der gemäß §45a des Arbeiterkammergesetzes1992 zum Zwecke der Erfassung der Kammerzugehörigen notwendigen Daten.
+§ 460e. Die Versicherungsträger sind insoweit zur Ermittlung, Verarbeitung und Übermittlung von personenbezogenen Daten im Sinne des Datenschutzgesetzes 2000 ermächtigt, als dies zur Erfüllung der ihnen gesetzlich übertragenen Aufgaben eine wesentliche Voraussetzung ist. Zu den ihnen gesetzlich übertragenen Aufgaben zählt auch die Übermittlung der bei der Einhebung der im § 27a des Bundesgesetzes über Krankenanstalten und Kuranstalten vorgesehenen Kostenbeiträge und der gemäß § 45a des Arbeiterkammergesetzes 1992 zum Zwecke der Erfassung der Kammerzugehörigen notwendigen Daten.
 
 ## § 461
 <!-- {"label":"§ 461","id":"NOR12094039","since":"1974-01-01"} -->
@@ -7353,7 +7353,7 @@ Hinterbliebenenrenten nach Rentenberechtigten sind, wenn der Tod des Rentenberec
 (6) der Überleitungsausschuss besteht ab 1. Juli 2002 aus 15 Mitgliedern, die gemäß §§ 420 bis 426 bis 30. April 2002 neu zu entsenden sind. Dabei ist § 421 mit der Maßgabe anzuwenden, dass sowohl das Mandatsergebnis (§ 421 Abs. 1) als auch das Ergebnis der Stichtagserhebung (§ 421 Abs. 2 in Verbindung mit Abs. 4), das der letztmaligen Entsendung in die Verwaltungskörper der Pensionsversicherungsanstalt der Arbeiter und der Pensionsversicherungsanstalt der Angestellten zu Grunde zu legen war, auch für die erstmalige Entsendung in den Überleitungsausschuss heranzuziehen ist. Auf die Wahl des Vorsitzenden bzw. seiner Stellvertreter ist Abs. 3 sinngemäß anzuwenden, soweit diese dem Überleitungsausschuss auf Grund der Neuentsendung nicht mehr angehören.
 
 ## § 538d
-<!-- {"label":"§ 538d","id":"NOR40027973","since":"2002-01-01","amended_by":"BGBl. I Nr. 1/2002"} -->
+<!-- {"label":"§ 538d","id":"NOR40121105","since":"2002-04-20","amended_by":"BGBl. I Nr. 61/2010"} -->
 
 **Überleitungsausschuss – Aufgaben**
 § 538d. (1) Der Überleitungsausschuss hat zur Vorbereitung der Zusammenführung nach § 538a aus seinen Mitgliedern jedenfalls zwei Ausschüsse einzusetzen, und zwar einen Strukturausschuss und einen Organisationsentwicklungsausschuss. Der Strukturausschuss hat dem Bundesminister für soziale Sicherheit und Generationen bis längstens 30. Juni 2002 einen Bericht über den Fortgang der Zusammenführung zu erstatten; der Organisationsentwicklungsausschuss hat dem Bundesminister für soziale Sicherheit und Generationen bis längstens 31. August 2002 einen Bericht über die Personalstruktur der zusammenzuführenden Pensionsversicherungsanstalten zu erstatten.
@@ -7361,7 +7361,7 @@ Hinterbliebenenrenten nach Rentenberechtigten sind, wenn der Tod des Rentenberec
 - 1. sämtliche Beschlüsse, für deren Wirksamkeit die Zustimmung der Kontrollversammlung erforderlich ist;
 - 2. Beschlüsse betreffend EDV und Informatik, mit welchen Verfügungen über einen 200 000 € übersteigenden Betrag getroffen werden;
 - 3. sämtliche Beschlüsse betreffend Bedienstete im leitenden (DO. A/Gehaltsgruppe G), höheren (DO. A/Gehaltsgruppe F) oder gehobenen Dienst (DO. A/Gehaltsgruppe E);
-- 4. sämtliche Beschlüsse betreffend Bedienstete der kollegialen Führung im Sinne des § 6a des Krankenanstaltengesetzes, soweit diese Personen nicht unter Z 3 Berücksichtigung finden.
+- 4. sämtliche Beschlüsse betreffend Bedienstete der kollegialen Führung im Sinne des § 6a des Bundesgesetzes über Krankenanstalten und Kuranstalten, soweit diese Personen nicht unter Z 3 Berücksichtigung finden.
 (3) Die nach Abs. 2 zustimmungsbedürftigen Beschlüsse sind dem Überleitungsausschuss unverzüglich vorzulegen. Die Zustimmung gilt als erteilt, wenn der vorgelegte Beschluss nicht innerhalb von vier Wochen ab Vorlage mit Beschluss abgelehnt wird. Die Ablehnung ist zu begründen. Ist strittig, ob ein Beschluss nach Abs. 2 zustimmungsbedürftig ist, so entscheidet darüber der Bundesminister für soziale Sicherheit und Generationen auf Antrag des Ausschusses oder eines Versicherungsträgers. Durch einen solchen Antrag wird die vierwöchige Entscheidungsfrist bis zur Entscheidung durch den Bundesminister für soziale Sicherheit und Generationen gehemmt.
 (4) Der Überleitungsausschuss bestellt bis zum 30. Juni 2002 mit Wirkung ab 1. Jänner 2003 den leitenden Angestellten und leitenden Arzt sowie ihre ständigen Stellvertreter und erlässt für die Pensionsversicherungsanstalt bis zum 31. Dezember 2002 eine vorläufige Satzung. Diese tritt unter Bedachtnahme auf § 455 Abs. 1 frühestens mit 1. Jänner 2003 in Kraft.
 (5) Die Pensionsversicherungsanstalt der Arbeiter und die Pensionsversicherungsanstalt der Angestellten haben dem Überleitungsausschuss auf sein Verlangen sämtliche zur Ausübung des Zustimmungsrechtes erforderlichen Mitteilungen zu machen. Der Ausschuss kann die notwendigen Erhebungen durch eines oder mehrere seiner Mitglieder (Stellvertreter) auch unmittelbar bei den einzelnen Versicherungsträgern durchführen.
