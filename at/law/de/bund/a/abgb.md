@@ -425,27 +425,12 @@ zur Sicherstellung unbedeckter Forderungen.
 Caution.
 § 237. Der Vormund ist bey Antretung der Vormundschaft nicht schuldig, Caution zu leisten. Er bleibt auch in der Folge von der Caution befreyt, so lange er die durch das Gesetz zur Sicherheit des Vermögens bestehenden Vorschriften genau beobachtet und zur gehörigen Zeit ordentlich Rechnung legt.
 
-## § 246
-<!-- {"label":"§ 246","id":"NOR12017973","since":"1973-07-01"} -->
-
-§ 246. (Anm.: Aufgehoben durch Art. I, Z 8, BGBl. Nr. 108/1973.)
-
-## § 248
-<!-- {"label":"§ 248","id":"NOR12017975","since":"1973-07-01"} -->
-
-§ 248. (Anm.: Aufgehoben durch Art. I Z 9, BGBl. Nr. 108/1973.)
-
 ## § 249
 <!-- {"label":"§ 249","id":"NOR12017976","since":"1812-01-01"} -->
 
 Endigung der Vormundschaft:
 a) durch den Tod;
 § 249. Eine Vormundschaft endiget sich gänzlich durch den Tod des Minderjährigen. Stirbt aber der Vormund, oder wird er entlassen; so muß nach der Vorschrift des Gesetzes (§ 198 und 199) ein anderer bestellet werden.
-
-## § 252
-<!-- {"label":"§ 252","id":"NOR12017979","since":"1973-07-01"} -->
-
-§ 252. (Anm.: Aufgehoben durch Art. I Z 11, BGBl. Nr. 108/1973.)
 
 ## § 255
 <!-- {"label":"§ 255","id":"NOR12017982","since":"1967-04-01"} -->
@@ -461,11 +446,6 @@ a) durch den Tod;
 <!-- {"label":"§ 258","id":"NOR12017984","since":"1812-01-01"} -->
 
 § 258. Einem Vormunde, dem man als vermeintlichen nächsten Verwandten des Minderjährigen die Vormundschaft aufgetragen hat, steht es frey, einen später entdeckten, nähern und tauglichen Verwandten an seine Stelle vorzuschlagen: allein der nähere Verwandte hat kein Recht, zu fordern, daß ihm ein minder naher Verwandter eine bereits angetretene Vormundschaft abtrete; er wäre denn früher sich zu melden gehindert worden.
-
-## § 260
-<!-- {"label":"§ 260","id":"NOR12017986","since":"1973-07-01"} -->
-
-§ 260. (Anm.: Aufgehoben durch Art. I Z 12, BGBl. Nr. 108/1973.)
 
 ## § 261
 <!-- {"label":"§ 261","id":"NOR12017987","since":"1812-01-01"} -->
@@ -521,11 +501,6 @@ a) für Minderjährige;
 
 d) für Ungeborne;
 § 274. In Rücksicht auf Ungeborne wird ein Sachwalter entweder für die Nachkommenschaft überhaupt, oder für eine bereits vorhandene Leibesfrucht (§ 22) aufgestellet. Im ersten Falle hat der Sachwalter dafür zu sorgen, daß die Nachkommenschaft bey einem ihr bestimmten Nachlasse nicht verkürzet werde; im zweyten Falle aber, daß die Rechte des noch ungebornen Kindes erhalten werden.
-
-## § 275
-<!-- {"label":"§ 275","id":"NOR12018002","since":"1973-07-01"} -->
-
-§ 275. (Anm.: Aufgehoben durch Art. I Z 13, BGBl. Nr. 108/1973.)
 
 ## § 276
 <!-- {"label":"§ 276","id":"NOR12019248","since":"1812-01-01"} -->
