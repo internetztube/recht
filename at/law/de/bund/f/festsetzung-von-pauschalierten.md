@@ -33,6 +33,11 @@ gruppe W 3 ......................................... 120 S
 - 1. Beamte, die den Einführungslehrgang an der Justizwachschule besuchen oder die unmittelbar zur Dienstleistung in einer Vollzugsanstalt einberufen werden, bis zum Zeitpunkt, zu dem sie voll in den Dienstbetrieb eingegliedert sind und Nachtdienst verrichten können, mindestens aber bis drei Monate nach Dienstantritt;
 - 2. Beamte, die den Lehrgang zur Vorbereitung auf die Dienstprüfung an der Justizwachschule besuchen.
 
+## § 3
+<!-- {"label":"§ 3","id":"NOR12096478","since":"1973-05-01"} -->
+
+§ 3. Weiters gebührt den im § 1 genannten Beamten für jede dienstliche Tätigkeit während der Nachtzeit (22.00 bis 06.00 Uhr) eine zusätzliche Aufwandsentschädigung (Nachtdienstgeld).
+
 ## § 5
 <!-- {"label":"§ 5","id":"NOR12096479","since":"1973-05-01"} -->
 
