@@ -35,6 +35,28 @@ language_status: "official"
 - 3. für Heimarbeiterinnen mit den in Abschnitt V vorgesehenen Abweichungen.
 (BGBl. Nr. 342/1978, Art. I Z 2)
 
+## § 6
+<!-- {"label":"§ 6","id":"NOR12099212","since":"1984-07-01","amended_by":"BGBl. Nr. 213/1984"} -->
+
+**Verbot der Nachtarbeit**
+§ 6. (1) Werdende und stillende Mütter dürfen abgesehen von den durch die Abs. 2 und 3 zugelassenen Ausnahmen von zwanzig bis sechs Uhr nicht beschäftigt werden.
+(2) Werdende und stillende Mütter, die im Verkehrswesen, bei Musikaufführungen, Theatervorstellungen, öffentlichen Schaustellungen, Darbietungen, Lustbarkeiten, Filmaufnahmen und in Lichtspieltheatern oder als Krankenpflegepersonal in Kranken-, Heil-, Pflege- oder Wohlfahrtsanstalten oder in mehrschichtigen Betrieben beschäftigt sind, dürfen bis zweiundzwanzig Uhr beschäftigt werden, sofern im Anschluß an die Nachtarbeit eine ununterbrochene Ruhezeit von mindestens elf Stunden gewährt wird.
+(3) Auf Antrag des Dienstgebers kann das Arbeitsinspektorat im Einzelfall die Beschäftigung werdender und stillender Mütter im Gastgewerbe bis zweiundzwanzig Uhr, bei Musikaufführungen, Theatervorstellungen, öffentlichen Schaustellungen, Darbietungen, Lustbarkeiten und in Lichtspieltheatern bis dreiundzwanzig Uhr bewilligen, wenn dies aus betrieblichen Gründen notwendig ist und es der Gesundheitszustand der Dienstnehmerin erlaubt. Diese Bewilligung darf nur erteilt werden, wenn der Dienstnehmerin im Anschluß an die Nachtarbeit eine ununterbrochene Ruhezeit von mindestens elf Stunden gesichert ist.
+(4) Die Ausnahmen der Abs. 2 und 3 gelten nur insoweit, als Nachtarbeit für Dienstnehmerinnen nicht auf Grund anderer Vorschriften verboten ist.
+
+## § 7
+<!-- {"label":"§ 7","id":"NOR12099213","since":"1984-07-01","amended_by":"BGBl. Nr. 213/1984"} -->
+
+**Verbot der Sonn- und Feiertagsarbeit**
+§ 7. (1) Werdende und stillende Mütter dürfen abgesehen von den durch die Abs. 2 und 3 zugelassenen Ausnahmen an Sonn- und gesetzlichen Feiertagen nicht beschäftigt werden.
+(2) Das Verbot nach Abs. 1 gilt nicht
+- 1. für die Beschäftigung bei Musikaufführungen, Theatervorstellungen, öffentlichen Schaustellungen, Darbietungen, Lustbarkeiten, Filmaufnahmen, im Gastgewerbe und in Betrieben, in denen ununterbrochen mit Schichtwechsel gearbeitet wird, im Rahmen der sonst zulässigen Sonn- und Feiertagsarbeit;
+- 2. für die Beschäftigung in Betrieben, für die Sonn- und Feiertagsarbeit zugelassen ist, wenn die wöchentliche Ruhezeit für die gesamte Belegschaft auf einen bestimmten Werktag fällt;
+- 3. für die Beschäftigung in Betrieben, für die Sonn- und Feiertagsarbeit zugelassen ist, wenn im Betrieb insgesamt nicht mehr als fünf Dienstnehmer regelmäßig beschäftigt sind und außer der werdenden oder stillenden Mutter nur noch ein Dienstnehmer beschäftigt ist, der eine gleichartige Beschäftigung ausüben kann.
+(3) Auf Antrag des Dienstgebers kann das Arbeitsinspektorat im Einzelfall weitere Ausnahmen bewilligen, wenn dies aus betrieblichen Gründen unerläßlich ist.
+(4) Die Dienstnehmerin hat in der auf die Sonntagsarbeit folgenden Kalenderwoche Anspruch auf eine ununterbrochene Ruhezeit von mindestens 36 Stunden (Wochenruhe), in der auf die Feiertagsarbeit folgenden Woche Anspruch auf eine ununterbrochene Ruhezeit von mindestens 24 Stunden im Anschluß an eine Nachtruhe. Die Ruhezeit hat einen ganzen Wochentag einzuschließen. Während dieser Ruhezeit darf die Dienstnehmerin nicht beschäftigt werden.
+(5) Die Ausnahmen der Abs. 2 und 3 gelten nur, soweit Sonn- und Feiertagsarbeit für Dienstnehmerinnen nicht auf Grund anderer Vorschriften verboten ist.
+
 ## § 9
 <!-- {"label":"§ 9","id":"NOR12099215","since":"1979-06-01"} -->
 
