@@ -549,7 +549,7 @@ __________________________________________
 (2) Eine allfällige Kürzung nach § 5b und eine allfällige Zurechnung nach § 9 des Pensionsgesetzes 1965 sind im Rahmen der Bemessung des Vergleichsruhebezuges bis zum Ablauf jenes Monates zu berechnen, zu dem der Bundestheaterbedienstete nach der am 31. Dezember 2003 geltenden Rechtslage frühestens auf seinen Antrag in den Ruhestand versetzt werden können hätte.
 
 ## § 22
-<!-- {"label":"§ 22","id":"NOR40058674","since":"2004-12-10","amended_by":"BGBl. I Nr. 142/2004"} -->
+<!-- {"label":"§ 22","id":"NOR40058675","since":"2004-12-16","amended_by":"BGBl. I Nr. 142/2004"} -->
 
 **Wirksamkeitsbeginn.**
 § 22. (1) Dieses Bundesgesetz tritt mit 1. September 1958 in Kraft.
@@ -609,6 +609,11 @@ __________________________________________
 - 1. § 18f Abs. 5 mit 1. Dezember 2003,
 - 2. § 5b Abs. 2, 3 und 7, § 18a Abs. 1, § 18f Abs. 4a und 5, § 18h Abs. 1, § 18j Abs. 2 und 5, § 18k sowie die Aufhebung der §§ 8 Abs. 2, 19 bis § 21a samt Überschriften am 1. Jänner 2004.
 (25) § 1a Abs. 2 Z 1 und § 6a Abs. 6 Z 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 134/2004 treten mit 1. Juli 2004 in Kraft.
+(25) In der Fassung des Bundesgesetzes BGBl. I Nr. 142/2004 treten in Kraft:
+- 1. § 5b Abs. 2b und § 18k Abs. 1b sowie die Aufhebung des § 18j Abs. 3 und 4 mit 1. Jänner 2004,
+- 2. § 2f samt Überschrift, § 5b Abs. 2, 2a und 3 bis 5, § 10 Abs. 2a bis 3a, § 11, die Abschnittsüberschrift des Abschnitts II, § 18g Abs. 1 und 7, § 18k Abs. 1a, § 18l samt Überschrift, Abschnitt III samt Überschrift und den §§ 19 bis 21c und die Abschnittsüberschrift des Abschnitts IV mit 1. Jänner 2005,
+- 3. § 2e samt Überschrift mit 1. Jänner 2007,
+- 4. § 5b Abs. 6 mit 1. Jänner 2008.
 
 ## § 23
 <!-- {"label":"§ 23","id":"NOR12114030","since":"1997-02-15","amended_by":"BGBl. I Nr. 61/1997"} -->
