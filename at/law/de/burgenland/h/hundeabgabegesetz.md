@@ -13,30 +13,32 @@ language_status: "official"
 # Hundeabgabegesetz
 
 ## § 1
-<!-- {"label":"§ 1","id":"LBG12000344","since":"1950-06-21"} -->
+<!-- {"label":"§ 1","id":"LBG40010222","since":"1969-12-31","amended_by":"LGBl. Nr. 41/1969"} -->
 
 **§ 1**
 **Abgabeberechtigung**
-(1) Die Gemeinden des Burgenlandes, einschließlich der Freistädte Eisenstadt und Rust, sind ermächtigt, eine Abgabe für das Halten von Hunden nach den Bestimmungen dieses Gesetzes einzuheben.
-(2) Der Gemeinderatsbeschluß über die Hundeabgabe ist 14 Tage hindurch öffentlich kundzumachen und wird mit dem dem Ablauf der Kundmachungsfrist folgenden Monatsersten rechtswirksam. Er ist dem Amt der burgenländischen Landesregierung bekanntzugeben.
+(1) Die Bestimmungen dieses Gesetzes gelten für die Gemeinden des Burgenlandes einschließlich der Freistädte Eisenstadt und Rust, die für das Halten von Hunden auf Grund bundesgesetzlicher Ermächtigung eine Abgabe durch Verordnung des Gemeinderates ausschreiben.
+(2) Dem Gemeinderat steht es frei, innerhalb der bundesgesetzlichen Ermächtigung hinsichtlich des Abgabengegenstandes, der Entstehung der Abgabenschuld, des Abgabenschuldners, der Bemessungsgrundlage und der Fälligkeit von diesem Gesetz abweichende Bestimmungen zu treffen.
+(3) Die Gemeinden werden gem. § 8 Abs. 5 F.-VG. 1948, BGBl. Nr. 45, ermächtigt, durch Verordnung des Gemeinderates Abgaben für das Halten von Wachhunden und von Hunden, die in Ausübung eines Berufes oder Erwerbes gehalten werden (Nutzhunde), nach Maßgabe der Bestimmungen dieses Gesetzes zu erheben.
+(4) Die Gemeinde hat ihre in diesem Gesetz geregelten Aufgaben mit Ausnahme der Durchführung des Verwaltungsstrafverfahrens im eigenen Wirkungsbereich zu besorgen.
 
 ## § 2
-<!-- {"label":"§ 2","id":"LBG12000345","since":"1950-06-21"} -->
+<!-- {"label":"§ 2","id":"LBG40010224","since":"1969-12-31","amended_by":"LGBl. Nr. 41/1969"} -->
 
 **§ 2**
 **Höhe der Abgabe**
-(1) Die Höhe der Abgabe setzt der Gemeinderat fest; sie darf für Nutzhunde nicht weniger als 10,- S und nicht mehr als 20,- S, für andere Hunde nicht weniger als 20,- S im Jahr betragen.
-(2) Nutzhunde sind Wachhunde jeder Art, Diensthunde des beeideten Jagdpersonals, der bestätigten Jagdaufseher, der beeideten Waldaufseher und Flurhüter, sowie Hunde, die in Ausübung eines anderen Berufes oder Erwerbes gehalten werden.
+(1) Die Höhe der Abgabe setzt der Gemeinderat fest; sie darf für Nutzhunde nicht weniger als S 20,- und nicht mehr als S 40,-, für andere Hunde nicht weniger als S 40,- im Jahr betragen.
+(2) Nutzhunde sind insbesondere Diensthunde des beeideten Jagdpersonals, der bestätigten Jagdaufseher, der beeideten Waldaufseher und Feldhüter, sowie Hunde, die in Ausübung eines anderen Berufes oder Erwerbs gehalten werden.
 (3) In einem Hause, in dem von mehreren Inwohnern Hunde zu Wachzwecken gehalten werden, kommt nur dem Besitzer eines, und zwar des vom Hauseigentümer oder dessen Stellvertreter hiefür bezeichneten Hundes die Begünstigung als Wachhund zu.
 (4) Im Gemeinderatsbeschluß über die Hundeabgabe kann festgesetzt werden, daß sich die Abgabe für einen Hund, der in einem wenigstens einen halben Kilometer vom geschlossenen Ortsgebiet entfernten Anwesen zu Wachtzwecken gehalten wird, auf die Hälfte ermäßigt.
 (5) In der Abgabe ist der Betrag für die Hundemarke nicht enthalten.
 
 ## § 3
-<!-- {"label":"§ 3","id":"LBG12000346","since":"1950-06-21"} -->
+<!-- {"label":"§ 3","id":"LBG40010226","since":"1969-12-31","amended_by":"LGBl. Nr. 41/1969"} -->
 
 **§ 3**
 **Befreiungen**
-Der Hundeabgabe unterliegen nicht:
+Der Hundeabgabe unterliegen unbeschadet der Vorschriften des § 1 Abs. 2 nicht:
 - 1. Hunde unter 6 Wochen,
 - 2. Hunde, die nachweislich zur Führung Blinder und zum Schutz hilfloser Personen (Invalider) verwendet werden,
 - 3. Diensthunde der Polizei, Gendarmerie, Zollwache.
@@ -95,15 +97,9 @@ Der Hundeabgabe unterliegen nicht:
 (3) Hunde, die auf der Straße, in nicht abschließbaren Höfen oder anderen öffentlich zugänglichen Orten ohne giltige Hundemarke angetroffen werden, können durch Beauftragte der Gemeinde eingefangen werden. Meldet sich der Halter des Hundes auf öffentliche Bekanntmachung nicht innerhalb einer Woche, oder unterläßt er es, den Hund durch Zahlung einer vom Gemeinderat festzusetzenden Fanggebühr, einer Unkostenvergütung für die Aufbewahrung des Hundes und der etwa rückständigen Hundeabgaben auszulösen, so kann die Gemeinde über den Hund frei verfügen.
 
 ## § 10
-<!-- {"label":"§ 10","id":"LBG40010231","since":"1963-01-01","amended_by":"LGBl. Nr. 2/1963"} -->
+<!-- {"label":"§ 10","id":"LBG40010232","since":"1969-12-31","amended_by":"LGBl. Nr. 41/1969"} -->
 
 **§ 10**
-(Anm.: aufgehoben durch LGBl. Nr. 2/1963)
-
-## § 12
-<!-- {"label":"§ 12","id":"LBG40010235","since":"1950-06-21"} -->
-
-**§ 12**
 **Strafen**
 (1) Handlungen oder Unterlassungen, durch die die Hundeabgabe verkürzt oder der Verkürzung ausgesetzt wird, insbesondere, wenn die im § 6 vorgeschriebene Meldung unterlassen wird, werden als Verwaltungsübertretungen bis zum Zehnfachen des Betrages bestraft, um den die Abgabe verkürzt oder der Verkürzung ausgesetzt wurde, mindestens aber mit dem Zweifachen dieses Betrages. Läßt sich das Ausmaß der Abgabenverkürzung oder Gefährdung nicht feststellen, so ist der Bemessung der Strafe der volle Abgabensatz zu Grunde zu legen. Im Falle der Uneinbringlichkeit tritt an Stelle der Geldstrafe Arrest bis zu 3 Monaten.
 (2) Sonstige Übertretungen der Vorschriften dieses Gesetzes oder der hiezu erlassenen Durchführungsbestimmungen werden als Verwaltungsübertretungen mit Geld bis zu 2.000 S, im Falle der Uneinbringlichkeit mit Arrest bis zu 2 Wochen bestraft.
