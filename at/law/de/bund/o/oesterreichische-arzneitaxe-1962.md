@@ -114,7 +114,7 @@ Rechnungslegung
 (2) § 1 Abs. 1 und 2 (Anm.: richtig: § 1 Abs. 1 und § 2 Abs. 1), der Entfall des § 1 Abs. 3, § 8 und § 9 in der Fassung der Verordnung BGBl. II Nr. 235/2003 tritt mit 1. Mai 2003 in Kraft.
 
 ## § 11
-<!-- {"label":"§ 11","id":"NOR40040117","since":"2002-12-21","amended_by":"BGBl. II Nr. 493/2002"} -->
+<!-- {"label":"§ 11","id":"NOR40041936","since":"2003-06-25","amended_by":"BGBl. II Nr. 298/2003"} -->
 
 § 11. (1) Die Anlage B in der Fassung der Verordnung BGBl. Nr. 34/1993 tritt mit 1. Februar 1993 in Kraft.
 (2) Die Anlage B in der Fassung der Verordnung BGBl. Nr. 399/1993 tritt mit 1. Juli 1993 in Kraft.
@@ -139,6 +139,7 @@ Rechnungslegung
 (21) Die Anlage B in der Fassung der Verordnung BGBl. II Nr. 480/2001 tritt mit 1. Jänner 2002 in Kraft. Die Anlage B der Verordnung BGBl. Nr. 128/1962, zuletzt geändert durch die Verordnung BGBl. II Nr. 240/2001, tritt zu diesem Zeitpunkt außer Kraft.
 (22) Die Anlage B in der Fassung der Verordnung BGBl. II Nr. 288/2002 tritt mit 1. Juli 2002 in Kraft.
 (23) Die Anlage B in der Fassung der Verordnung BGBl. II Nr. 493/2002 tritt mit 1. Jänner 2003 in Kraft.
+(24) Die Anlage B in der Fassung der Verordnung BGBl. II Nr. 298/2003 tritt mit 1. Juli 2003 in Kraft.
 
 ## Anl. 1
 <!-- {"label":"Anl. 1","id":"NOR40040118","since":"2000-07-01","amended_by":"BGBl. II Nr. 210/2000"} -->
