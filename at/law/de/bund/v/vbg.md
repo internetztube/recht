@@ -69,7 +69,7 @@ besitzen und
 (4) Der zuständige Bundesminister kann den Teilnehmer jederzeit ohne Begründung von der weiteren Teilnahme an der Eignungsausbildung ausschließen.
 
 ## § 2c
-<!-- {"label":"§ 2c","id":"NOR40038810","since":"2003-01-01","amended_by":"BGBl. I Nr. 7/2003"} -->
+<!-- {"label":"§ 2c","id":"NOR40042893","since":"2003-07-01"} -->
 
 § 2c. (1) Durch die Teilnahme an der Eignungsausbildung wird kein Dienstverhältnis begründet.
 (2) Dem Teilnehmer an der Eignungsausbildung gebührt für die Dauer der ordnungsgemäßen Teilnahme ein Ausbildungsbeitrag. Dieser Ausbildungsbeitrag beträgt monatlich in der Ausbildung
@@ -270,38 +270,38 @@ Entlohnungsgruppe d = mittlerer Dienst,
 Entlohnungsgruppe e = Hilfsdienst.
 
 ## § 11
-<!-- {"label":"§ 11","id":"NOR40038811","since":"2003-01-01","amended_by":"BGBl. I Nr. 7/2003"} -->
+<!-- {"label":"§ 11","id":"NOR40042895","since":"2003-07-01","amended_by":"BGBl. I Nr. 71/2003"} -->
 
 Monatsentgelt des Entlohnungsschemas I
 § 11. (1) Das Monatsentgelt des vollbeschäftigten Vertragsbediensteten des Entlohnungsschemas I beträgt:
-____________________________________________________________________
+______________________________________________________
 in der in der Entlohnungsgruppe
-Entlohnungs- ___________________________________________________
-stufe a b c d e
-___________________________________________________
+Entloh- ____________________________________________
+nungs- a b c d e
+stufe ____________________________________________
 Euro
-____________________________________________________________________
-1 1634,2 1290,9 1143,4 1096,0 1048,8
-2 1674,4 1322,3 1170,5 1117,1 1060,7
-3 1714,9 1353,7 1197,6 1138,1 1072,5
-4 1755,5 1385,4 1224,5 1159,2 1084,3
-5 1796,1 1419,0 1251,5 1180,1 1096,0
-6 1836,7 1453,2 1278,5 1201,1 1108,1
-7 1905,5 1489,7 1305,6 1222,1 1119,9
-8 1975,1 1526,1 1332,7 1242,9 1131,8
-9 2044,3 1577,6 1359,6 1264,1 1143,5
-10 2113,2 1630,2 1386,9 1285,1 1155,6
-11 2182,3 1699,1 1415,7 1306,0 1167,3
-12 2251,0 1768,4 1445,2 1326,8 1179,3
-13 2320,3 1837,4 1475,9 1347,8 1191,0
-14 2389,5 1906,1 1507,1 1369,0 1202,8
-15 2458,5 1975,3 1538,6 1390,4 1214,7
-16 2548,7 2044,5 1570,3 1412,6 1226,6
-17 2638,8 2113,9 1602,3 1435,3 1238,5
-18 2729,0 2182,6 1634,2 1458,4 1250,4
-19 2819,3 2252,1 1666,0 1483,0 1262,2
-20 2909,7 2320,9 1697,8 1507,1 1274,1
-21 - - 1729,7 1531,8 1285,9
+______________________________________________________
+1 1650,5 1303,8 1154,8 1107,0 1059,3
+2 1691,1 1335,5 1182,2 1128,3 1071,3
+3 1732,0 1367,2 1209,6 1149,5 1083,2
+4 1773,1 1399,3 1236,7 1170,8 1095,1
+5 1814,1 1433,2 1264,0 1191,9 1107,0
+6 1855,1 1467,7 1291,3 1213,1 1119,2
+7 1924,4 1504,6 1318,7 1234,3 1131,1
+8 1994,0 1541,4 1346,0 1255,3 1143,1
+9 2063,2 1593,4 1373,2 1276,7 1154,9
+10 2132,1 1646,5 1400,8 1298,0 1167,2
+11 2201,2 1716,1 1429,9 1319,1 1179,0
+12 2269,9 1786,1 1459,7 1340,1 1191,1
+13 2339,2 1855,8 1490,7 1361,3 1202,9
+14 2408,4 1925,0 1522,2 1382,7 1214,8
+15 2477,4 1994,2 1554,0 1404,3 1226,8
+16 2567,6 2063,4 1586,0 1426,7 1238,9
+17 2657,7 2132,8 1618,3 1449,7 1250,9
+18 2747,9 2201,5 1650,5 1473,0 1262,9
+19 2838,2 2271,0 1682,7 1497,8 1274,8
+20 2928,6 2339,8 1714,8 1522,2 1286,8
+21 - - 1747,0 1547,1 1298,8
 (2) Das Monatsentgelt beginnt mit der Entlohnungsstufe 1.
 (3) Abweichend von den Bestimmungen des Abs. 1 und 2 ist das Monatsentgelt des vollbeschäftigten Vertragsbediensteten des Entlohnungsschemas I bis zur Vollendung des 18. Lebensjahres nach dem Monatsentgelt der Entlohnungsstufe 1 abzüglich des Unterschiedsbetrages zwischen dem Monatsentgelt der Entlohnungsstufen 2 und 1 zu bemessen.
 
@@ -323,38 +323,38 @@ der Verwendungsgruppe P 4 die Entlohnungsgruppe p 4,
 der Verwendungsgruppe P 5 die Entlohnungsgruppe p 5.
 
 ## § 14
-<!-- {"label":"§ 14","id":"NOR40038813","since":"2003-01-01","amended_by":"BGBl. I Nr. 7/2003"} -->
+<!-- {"label":"§ 14","id":"NOR40042896","since":"2003-07-01","amended_by":"BGBl. I Nr. 71/2003"} -->
 
 Monatsentgelt des Entlohnungsschemas II
 § 14. (1) Das Monatsentgelt des vollbeschäftigten Vertragsbediensteten des Entlohnungsschemas II beträgt:
-____________________________________________________________________
+______________________________________________________
 in der in der Entlohnungsgruppe
-Entlohnungs- ___________________________________________________
-stufe p 1 p 2 p 3 p 4 p 5
-___________________________________________________
+Entloh- ____________________________________________
+nungs- p 1 p 2 p 3 p 4 p 5
+stufe ____________________________________________
 Euro
-____________________________________________________________________
-1 1149,3 1125,5 1101,7 1077,8 1053,9
-2 1176,6 1149,0 1122,8 1094,4 1066,0
-3 1203,9 1172,5 1143,8 1110,9 1077,9
-4 1231,1 1195,7 1165,0 1127,4 1090,1
-5 1258,5 1219,1 1186,2 1143,8 1101,9
-6 1285,6 1242,5 1207,4 1160,3 1113,8
-7 1313,1 1265,9 1228,2 1176,9 1125,8
-8 1340,3 1289,0 1249,3 1193,5 1137,9
-9 1367,5 1312,5 1270,5 1209,9 1149,6
-10 1395,2 1336,1 1291,7 1226,6 1161,7
-11 1424,5 1359,4 1312,8 1243,1 1173,7
-12 1454,2 1382,9 1333,9 1259,7 1185,9
-13 1485,8 1407,4 1354,8 1276,1 1197,7
-14 1517,6 1433,1 1376,0 1292,6 1209,6
-15 1549,2 1458,4 1397,7 1309,4 1221,8
-16 1581,4 1485,6 1420,2 1325,9 1233,4
-17 1613,4 1512,9 1443,3 1342,4 1245,6
-18 1645,5 1539,9 1467,0 1359,0 1257,4
-19 1677,7 1567,3 1491,8 1375,5 1269,5
-20 1709,9 1594,8 1516,1 1392,3 1281,4
-21 1741,9 1622,5 1540,8 1410,1 1293,6
+______________________________________________________
+1 1160,8 1136,8 1112,7 1088,6 1064,4
+2 1188,4 1160,5 1134,0 1105,3 1076,7
+3 1215,9 1184,2 1155,2 1122,0 1088,7
+4 1243,4 1207,7 1176,7 1138,7 1101,0
+5 1271,1 1231,3 1198,1 1155,2 1112,9
+6 1298,5 1254,9 1219,5 1171,9 1124,9
+7 1326,2 1278,6 1240,5 1188,7 1137,1
+8 1353,7 1301,9 1261,8 1205,4 1149,3
+9 1381,2 1325,6 1283,2 1222,0 1161,1
+10 1409,2 1349,5 1304,6 1238,9 1173,3
+11 1438,7 1373,0 1325,9 1255,5 1185,4
+12 1468,7 1396,7 1347,2 1272,3 1197,8
+13 1500,7 1421,5 1368,3 1288,9 1209,7
+14 1532,8 1447,4 1389,8 1305,5 1221,7
+15 1564,7 1473,0 1411,7 1322,5 1234,0
+16 1597,2 1500,5 1434,4 1339,2 1245,7
+17 1629,5 1528,0 1457,7 1355,8 1258,1
+18 1662,0 1555,3 1481,7 1372,6 1270,0
+19 1694,5 1583,0 1506,7 1389,3 1282,2
+20 1727,0 1610,7 1531,3 1406,2 1294,2
+21 1759,3 1638,7 1556,2 1424,2 1306,5
 (2) Das Monatsentgelt beginnt mit der Entlohnungsstufe 1.
 (3) Abweichend von den Bestimmungen der Abs. 1 und 2 ist das Monatsentgelt des vollbeschäftigten Vertragsbediensteten des Entlohnungsschemas II bis zur Vollendung des 18. Lebensjahres nach dem Monatsentgelt der Entlohnungsstufe 1 abzüglich des Unterschiedsbetrages zwischen dem Monatsentgelt der Entlohnungsstufen 2 und 1 zu bemessen.
 (4) Ergibt sich die Notwendigkeit, einen Vertragsbediensteten des Entlohnungsschemas II vorübergehend zu Arbeiten heranzuziehen, die von Vertragsbediensteten einer höheren Entlohnungsgruppe des Entlohnungsschemas II versehen werden, so gebührt ihm für die Dauer dieser Verwendung eine Ergänzungszulage auf das Monatsentgelt, auf das er in der höheren Entlohnungsgruppe Anspruch hätte, jedoch nur dann, wenn die vorübergehende Verwendung ununterbrochen länger als einen Monat dauert. Die Dauer dieser Verwendung darf sechs Monate nicht überschreiten.
@@ -1145,38 +1145,37 @@ aufweisen.
 - 6. Berufspraxis gemäß Anlage 1 Z 24.1 Abs. 4 BDG 1979.
 
 ## § 41
-<!-- {"label":"§ 41","id":"NOR40038816","since":"2003-01-01","amended_by":"BGBl. I Nr. 7/2003"} -->
+<!-- {"label":"§ 41","id":"NOR40042897","since":"2003-07-01","amended_by":"BGBl. I Nr. 71/2003"} -->
 
 Monatsentgelt, Dienstzulagen, Erzieherzulage und Vergütungen für
 Schul- und Unterrichtspraktika im Entlohnungsschema I L
 § 41. (1) Das Monatsentgelt der Vertragslehrer des Entlohnungsschemas I L beträgt:
-____________________________________________________________________
-in der in der
-Entloh- Entlohnungsgruppe
-nungs- _________________________________________________________
-stufe l pa l 1 l 2a 2 l 2a 1 l 2b 1 l 3
-_________________________________________________________
+____________________________________________________________
+in der in der Entlohnungsgruppe
+Entloh- __________________________________________________
+nungs- l pa l 1 l 2a 2 l 2a 1 l 2b 1 l 3
+stufe __________________________________________________
 Euro
-____________________________________________________________________
-1 1983,6 1792,0 1629,5 1523,1 1391,5 1250,1
-2 1983,6 1850,3 1678,8 1568,6 1416,9 1271,5
-3 1983,6 1909,0 1727,8 1614,3 1443,8 1292,5
-4 2152,2 1974,6 1777,2 1660,1 1471,0 1313,8
-5 2321,5 2116,3 1826,2 1705,8 1499,5 1335,1
-6 2490,6 2265,2 1927,0 1799,3 1573,6 1368,0
-7 2659,3 2414,2 2048,2 1895,9 1649,0 1419,4
-8 2828,2 2557,9 2168,8 1992,5 1724,3 1474,2
-9 2997,9 2706,7 2308,1 2103,5 1799,0 1530,9
-10 3168,0 2859,5 2447,3 2215,0 1874,1 1588,6
-11 3338,3 2994,7 2588,2 2327,7 1948,9 1646,9
-12 3509,3 3142,6 2728,9 2439,6 2052,6 1704,3
-13 3679,6 3290,4 2869,1 2552,6 2156,4 1762,7
-14 3850,0 3438,4 3009,7 2665,2 2259,7 1821,3
-15 4020,8 3586,2 3150,3 2777,5 2363,2 1901,1
-16 4258,3 3729,6 3275,0 2875,6 2454,7 1981,5
-17 4484,5 3916,6 3406,4 2979,9 2550,3 2061,1
-18 4710,7 3916,6 3546,1 3091,2 2652,5 2141,0
-19 4936,1 4196,6 3673,9 3192,2 2745,6 2220,9
+____________________________________________________________
+1 2002,5 1809,9 1645,8 1538,3 1405,4 1262,6
+2 2002,5 1868,8 1695,6 1584,3 1431,1 1284,2
+3 2002,5 1927,9 1745,1 1630,4 1458,2 1305,4
+4 2171,1 1993,5 1795,0 1676,7 1485,7 1326,9
+5 2340,4 2135,2 1844,5 1722,9 1514,5 1348,5
+6 2509,5 2284,1 1945,9 1817,3 1589,3 1381,7
+7 2678,2 2433,1 2067,1 1914,8 1665,5 1433,6
+8 2847,1 2576,8 2187,7 2011,4 1741,5 1488,9
+9 3016,8 2725,6 2327,0 2122,4 1817,0 1546,2
+10 3186,9 2878,4 2466,2 2233,9 1892,8 1604,5
+11 3357,2 3013,6 2607,1 2346,6 1967,8 1663,4
+12 3528,2 3161,5 2747,8 2458,5 2071,5 1721,3
+13 3698,5 3309,3 2888,0 2571,5 2175,3 1780,3
+14 3868,9 3457,3 3028,6 2684,1 2278,6 1839,5
+15 4039,7 3605,1 3169,2 2796,4 2382,1 1920,0
+16 4277,2 3748,5 3293,9 2894,5 2473,6 2000,4
+17 4503,4 3935,5 3425,3 2998,8 2569,2 2080,0
+18 4729,6 3935,5 3565,0 3110,1 2671,4 2159,9
+19 4955,0 4215,5 3692,8 3211,1 2764,5 2239,8
 (2) Den Vertragslehrern des Entlohnungsschemas I L gebühren Dienstzulagen und die Erzieherzulage im Ausmaß der um 5 vH erhöhten Dienstzulagen bzw. Erzieherzulage, auf die die vergleichbaren Lehrer, die im öffentlich-rechtlichen Dienstverhältnis stehen, nach den §§ 57 bis 60a des Gehaltsgesetzes 1956, BGBl. Nr. 54, Anspruch haben. Hiebei ist § 60a Abs. 1 Z 2 und Abs. 5 des Gehaltsgesetzes 1956 mit der Maßgabe anzuwenden, daß die dort angeführte Erziehertätigkeit nicht neben einer unterrichtlichen Verwendung ausgeübt werden muß.
 § 17 bleibt unberührt. Die Dienstzulagen, auf die § 58 Abs. 7, § 59a Abs. 5 oder 5a, § 59b oder § 60 Abs. 6 bis 8 des Gehaltsgesetzes 1956 anzuwenden sind, und die Erzieherzulage bleiben vom § 21 unberührt.
 (3) Vertragslehrer des Entlohnungsschemas I L, die an land- und forstwirtschaftlichen Lehranstalten zwar für eine dauernde Beschäftigung aufgenommen werden, aber nur während eines Teiles des Schuljahres zur Unterrichtserteilung herangezogen werden oder deren Beschäftigungsausmaß sich während des Schuljahres ändert, gebührt während der Zeit der Unterrichtserteilung das Monatsentgelt nach dem tatsächlichen Beschäftigungsausmaß. In den Monaten Juli und August gebührt ein Monatsentgelt in der Höhe von je einem Zehntel der Summe der während der Unterrichtserteilung im betreffenden Schuljahr bezogenen Monatsentgelte und der Kinderzulage.
@@ -1311,30 +1310,32 @@ Entlohnungsgruppen des Entlohnungsschemas II L
 (2) § 40 Abs. 2 bis 5 ist auf die Einreihung in die Entlohnungsgruppen des Entlohnungsschemas II L anzuwenden.
 
 ## § 44
-<!-- {"label":"§ 44","id":"NOR40038817","since":"2003-01-01","amended_by":"BGBl. I Nr. 7/2003"} -->
+<!-- {"label":"§ 44","id":"NOR40042899","since":"2003-07-01","amended_by":"BGBl. I Nr. 71/2003"} -->
 
 Jahresentlohnung des Entlohnungsschemas II L
 § 44. Die Jahresentlohnung der Vertragslehrer des Entlohnungsschemas II L beträgt:
-_______________________________________________
+______________________________________________________
 für Unterrichts- für jede
 in der gegenstände der Jahreswochen-
 Entlohnungs- Lehrverpflich- stunde
-gruppe tungsgruppe Euro
-_______________________________________________
-l pa 1807,2
-_______________________________________________
-I 1382,4
-II 1309,2
-III 1244,4
-l 1 IV 1081,2
-IVa 1131,6
-IVb 1158,0
-V 1036,8
-_______________________________________________
-l 2a 2 913,2
-l 2a 1 853,2
-l 2b 1 750,0
-l 3 709,2
+gruppe tungsgruppe __________________
+Euro
+______________________________________________________
+l pa 1822,8
+______________________________________________________
+I 1395,6
+II 1321,2
+III 1255,2
+l 1 IV 1092,0
+IVa 1142,4
+IVb 1168,8
+V 1046,4
+______________________________________________________
+l 2a 2 922,8
+l 2a 1 861,6
+l 2b 1 757,2
+______________________________________________________
+l 3 716,4
 
 ## § 44a
 <!-- {"label":"§ 44a","id":"NOR40038819","since":"2003-01-01","amended_by":"BGBl. I Nr. 7/2003"} -->
@@ -1766,22 +1767,22 @@ Dienstzeit
 (5) Die vom Assistenten erbrachten wissenschaftlichen (künstlerischen) Leistungen sind nach Maßgabe besonderer Rechtsvorschriften im Rahmen einer späteren Grundausbildung für eine andere Verwendung im Bundesdienst angemessen zu berücksichtigen. Hiebei ist auf Antrag des Assistenten die Stellungnahme eines von ihm namhaft gemachten Experten einzuholen.
 
 ## § 49q
-<!-- {"label":"§ 49q","id":"NOR40038823","since":"2003-01-01","amended_by":"BGBl. I Nr. 7/2003"} -->
+<!-- {"label":"§ 49q","id":"NOR40042904","since":"2003-07-01","amended_by":"BGBl. I Nr. 71/2003"} -->
 
 Entgelt
 § 49q. (1) Das jährliche Bruttoentgelt bei Vollbeschäftigung beträgt
 - 1. für Assistenten, die nicht von Z 2 oder 3 erfasst sind,
-  - a) 37 396,3 €,
-  - b) 44 875,5 €, wenn der Assistent Lehrveranstaltungen gemäß § 49n Abs. 3 im Ausmaß von durchschnittlich vier Semesterstunden abhält;
+  - a) 37 660,9 €,
+  - b) 45 140,1 €, wenn der Assistent Lehrveranstaltungen gemäß § 49n Abs. 3 im Ausmaß von durchschnittlich vier Semesterstunden abhält;
 - 2. für Assistenten in ärztlicher Verwendung im nichtklinischen Bereich
-  - a) 41 135,9 €,
-  - b) 48 615,1 €, wenn der Assistent Lehrveranstaltungen gemäß § 49n Abs. 3 im Ausmaß von durchschnittlich vier Semesterstunden abhält;
+  - a) 41 400,5 €,
+  - b) 48 879,7 €, wenn der Assistent Lehrveranstaltungen gemäß § 49n Abs. 3 im Ausmaß von durchschnittlich vier Semesterstunden abhält;
 - 3. für Assistenten in ärztlicher oder zahnärztlicher Verwendung im Klinischen Bereich einer Medizinischen Fakultät
-  - a) 44 875,5 €,
-  - b) 52 354,8 €, wenn der Assistent Lehrveranstaltungen gemäß § 49n Abs. 3 im Ausmaß von durchschnittlich vier Semesterstunden abhält.
+  - a) 45 140,1 €,
+  - b) 52 619,4 €, wenn der Assistent Lehrveranstaltungen gemäß § 49n Abs. 3 im Ausmaß von durchschnittlich vier Semesterstunden abhält.
 (1a) Für die Dauer der Wirksamkeit einer Vereinbarung gemäß § 3 Abs. 4 und § 4 KA-AZG, die die nach diesen Bestimmungen zulässigen Arbeitszeitgrenzen voll ausschöpft, tritt an die Stelle
-- 1. des Betrages im Abs. 1 Z 3 lit. a der Betrag 46 211,0 €,
-- 2. des Betrages im Abs. 1 Z 3 lit. b der Betrag 53 690,3 €.
+- 1. des Betrages im Abs. 1 Z 3 lit. a der Betrag 46 475,6 €,
+- 2. des Betrages im Abs. 1 Z 3 lit. b der Betrag 53 954,9 €.
 (2) Bei Teilbeschäftigung gebührt nach § 21 der entsprechende Anteil.
 (3) Das Jahresentgelt ist in 14 gleiche Teile zu teilen, zwölf davon sind als Monatsentgelt, zwei als Sonderzahlungen nach § 8a Abs. 2 auszuzahlen.
 (4) Wird der Assistent nur während eines Teiles des Jahres verwendet, ist das Entgelt anteilig zu kürzen. Wird der Assistent während eines Kalenderjahres teils im Klinischen, teils im nichtklinischen Bereich als Arzt verwendet, gebührt das Entgelt gemäß Abs. 1 Z 2 und 3 anteilig nach der Dauer der Verwendung im jeweiligen Bereich.
@@ -1844,25 +1845,25 @@ zugeordnet.
 (3) Die Aufgaben des Staff Scientist sind vom Institutsvorstand unter Berücksichtigung der Widmung des Arbeitsplatzes schriftlich festzulegen und bei Bedarf anzupassen. Der Staff Scientist und sein unmittelbarer Dienstvorgesetzter sind hiezu anzuhören. Der Staff Scientist hat seine dienstlichen Aufgaben persönlich und, soweit der Gegenstand nicht anderes erfordert, an der Universität (Universität der Künste) zu erfüllen.
 
 ## § 49v
-<!-- {"label":"§ 49v","id":"NOR40038824","since":"2003-01-01","amended_by":"BGBl. I Nr. 7/2003"} -->
+<!-- {"label":"§ 49v","id":"NOR40042905","since":"2003-07-01","amended_by":"BGBl. I Nr. 71/2003"} -->
 
 Entgelt
 § 49v. (1) Das Monatsentgelt in der Entlohnungsgruppe u1 beträgt:
-_______________________________________
+__________________________________
 in der
 Entlohnungsstufe Euro
-_______________________________________
-1 1921,1
-2 2184,1
-3 2259,0
-4 2453,4
-5 2647,8
-6 2842,3
-7 3014,3
-8 3186,3
-9 3298,5
-10 3410,8
-11 3485,5
+__________________________________
+1 1940,0
+2 2203,0
+3 2277,9
+4 2472,3
+5 2666,7
+6 2861,2
+7 3033,2
+8 3205,2
+9 3317,4
+10 3429,7
+11 3504,4
 (2) Das Monatsentgelt beginnt mit der Entlohnungsstufe 1. Die Entlohnungsstufe und der Vorrückungstermin bestimmen sich nach der für die Vorrückung in höhere Entlohnungsstufen maßgebenden Dienstzeit. § 19 ist mit der Maßgabe anzuwenden, dass anstelle des zweijährigen Zeitraums ein vierjähriger Zeitraum erforderlich ist.
 (3) Mit dem Entgelt sind auch alle mengenmäßigen und zeitlichen Mehrleistungen abgegolten. Ausgenommen sind ärztliche, zahnärztliche und tierärztliche Journal- und Bereitschaftsdienste sowie Dienstleistungen in deren Rahmen. Ausgenommen sind weiters Tätigkeiten im Rahmen der Teilrechtsfähigkeit der Universität (Universität der Künste), soweit hiefür eine gesonderte Abgeltung (§ 49c Abs. 4) erfolgt. Für außergewöhnliche Leistungen können jederzeit widerrufbare Leistungsprämien zuerkannt werden.
 (4) Auf Staff Scientists, die als Oberärzte im Klinischen Bereich einer Medizinischen Fakultät verwendet werden, ist § 40c des Gehaltsgesetzes 1956 in Verbindung mit § 78 dieses Bundesgesetzes anzuwenden.
@@ -1979,35 +1980,33 @@ beträgt; eine darüber hinausgehende Beauftragung bis zu insgesamt acht Semeste
 - 4. § 186 Abs. 2 mit der Erweiterung, daß auch Planstellen für Universitätsassistenten und für Bundeslehrer an Universitäten und an Universitäten der Künste in Betracht kommen.
 
 ## § 54
-<!-- {"label":"§ 54","id":"NOR40038825","since":"2003-01-01","amended_by":"BGBl. I Nr. 7/2003"} -->
+<!-- {"label":"§ 54","id":"NOR40042906","since":"2003-07-01","amended_by":"BGBl. I Nr. 71/2003"} -->
 
 Monatsentgelt
 § 54. Das Monatsentgelt des vollbeschäftigten Vertragsassistenten beträgt:
-_____________________________________________________________________
-in der Entlohnungsstufe Euro
-_______________________________________
+__________________________________
 in der
 Entlohnungsstufe Euro
-_______________________________________
-1 1792,0
-2 1850,3
-3 1909,0
-4 1974,6
-5 2116,3
-6 2265,2
-7 2414,2
-8 2557,9
-9 2706,7
-10 2859,5
-11 2994,7
-12 3142,6
-13 3290,4
-14 3438,4
-15 3586,2
-16 3729,6
-17 3916,6
-18 3916,6
-19 4196,6
+__________________________________
+1 1809,9
+2 1868,8
+3 1927,9
+4 1993,5
+5 2135,2
+6 2284,1
+7 2433,1
+8 2576,8
+9 2725,6
+10 2878,4
+11 3013,6
+12 3161,5
+13 3309,3
+14 3457,3
+15 3605,1
+16 3748,5
+17 3935,5
+18 3935,5
+19 4215,5
 
 ## § 54a
 <!-- {"label":"§ 54a","id":"NOR40019868","since":"1999-10-01","amended_by":"BGBl. I Nr. 87/2001"} -->
@@ -2080,33 +2079,33 @@ Dienstvertrag und Funktionsbezeichnung
 (2) Der Vertragsdozent führt die Funktionsbezeichnung „Außerordentlicher Universitätsprofessor''.
 
 ## § 56
-<!-- {"label":"§ 56","id":"NOR40038827","since":"2003-01-01","amended_by":"BGBl. I Nr. 7/2003"} -->
+<!-- {"label":"§ 56","id":"NOR40042907","since":"2003-07-01","amended_by":"BGBl. I Nr. 71/2003"} -->
 
 Monatsentgelt
 § 56. Das Monatsentgelt des vollbeschäftigten Vertragsdozenten beträgt:
-_______________________________________
+__________________________________
 in der
 Entlohnungsstufe Euro
-_______________________________________
-1 1950,3
-2 2008,6
-3 2067,3
-4 2498,0
-5 2644,4
-6 2790,6
-7 2941,5
-8 3085,5
-9 3227,0
-10 3374,8
-11 3522,9
-12 3670,6
-13 3816,2
-14 3981,5
-15 4215,0
-16 4495,1
-17 4775,1
-18 4775,1
-19 5055,1
+__________________________________
+1 1969,2
+2 2027,5
+3 2086,2
+4 2516,9
+5 2663,3
+6 2809,5
+7 2960,4
+8 3104,4
+9 3245,9
+10 3393,7
+11 3541,8
+12 3689,5
+13 3835,1
+14 4000,4
+15 4233,9
+16 4514,0
+17 4794,0
+18 4794,0
+19 5074,0
 
 ## § 56a
 <!-- {"label":"§ 56a","id":"NOR40019875","since":"1999-01-01","amended_by":"BGBl. I Nr. 87/2001"} -->
@@ -2237,39 +2236,39 @@ der Verwendungsgruppe K 5 die Entlohnungsgruppe k 5,
 der Verwendungsgruppe K 6 die Entlohnungsgruppe k 6.
 
 ## § 61
-<!-- {"label":"§ 61","id":"NOR40038829","since":"2003-01-01","amended_by":"BGBl. I Nr. 7/2003"} -->
+<!-- {"label":"§ 61","id":"NOR40042908","since":"2003-07-01","amended_by":"BGBl. I Nr. 71/2003"} -->
 
 Monatsentgelt des Entlohnungsschemas K
 § 61. (1) Das Monatsentgelt des vollbeschäftigten Vertragsbediensteten des Entlohnungsschemas K beträgt:
-____________________________________________________________________
-in der Ent- in der Entlohnungsgruppe
-lohnungs- _________________________________________________________
-stufe k 6 k 5 k 4 k 3 k 2 k 1
-_________________________________________________________
+____________________________________________________________
+in der in der Entlohnungsgruppe
+Entloh- __________________________________________________
+nungs- k 6 k 5 k 4 k 3 k 2 k 1
+__________________________________________________
 Euro
-____________________________________________________________________
-1 1310,3 1420,9 1459,7 1694,7 1546,3 1718,9
-2 1332,8 1456,0 1497,0 1739,2 1589,4 1767,2
-3 1355,3 1492,2 1534,5 1783,7 1632,7 1815,6
-4 1377,9 1528,3 1571,9 1828,1 1675,9 1864,0
-5 1401,2 1564,7 1609,7 1872,5 1719,2 1912,4
-6 1424,6 1601,3 1647,5 1917,0 1808,2 2012,4
-7 1448,1 1638,0 1685,5 1961,4 1897,5 2112,2
-8 1478,4 1685,3 1734,0 2018,6 1986,6 2212,2
-9 1509,0 1732,3 1782,7 2075,9 2075,9 2311,9
-10 1539,8 1779,6 1831,2 2132,9 2164,9 2411,8
-11 1570,6 1826,7 1879,9 2190,1 2254,1 2511,7
-12 1601,5 1873,8 1928,6 2247,1 2343,4 2611,5
-13 1632,7 1920,9 1977,0 2304,3 2432,5 2711,3
-14 1663,7 1979,9 2037,9 2375,7 2521,6 2800,9
-15 1694,7 2039,1 2098,6 2447,2 2610,8 2885,9
-16 1725,8 2098,0 2159,5 2518,6 2699,9 2970,7
-17 1757,1 2156,9 2220,3 2590,1 2782,1 3055,5
-18 1788,1 2215,9 2281,1 2661,5 2857,8 3140,6
-19 1819,0 2274,9 2341,8 2732,8 2933,6 3233,9
-20 1850,2 2333,8 2402,5 2795,0 3009,4 3331,3
-21 1881,3 2392,5 2463,3 2857,1 3085,3 3428,8
-22 1928,1 2481,0 2554,6 2950,4 3199,1 3575,0
+____________________________________________________________
+1 1323,4 1435,1 1474,3 1711,6 1561,8 1736,1
+2 1346,1 1470,6 1512,0 1756,6 1605,3 1784,9
+3 1368,9 1507,1 1549,8 1801,5 1649,0 1833,8
+4 1391,7 1543,6 1587,6 1846,4 1692,7 1882,6
+5 1415,2 1580,3 1625,8 1891,2 1736,4 1931,3
+6 1438,8 1617,3 1664,0 1935,9 1826,3 2031,3
+7 1462,6 1654,4 1702,4 1980,3 1916,4 2131,1
+8 1493,2 1702,2 1751,3 2037,5 2005,5 2231,1
+9 1524,1 1749,6 1800,5 2094,8 2094,8 2330,8
+10 1555,2 1797,4 1849,5 2151,8 2183,8 2430,7
+11 1586,3 1845,0 1898,7 2209,0 2273,0 2530,6
+12 1617,5 1892,5 1947,5 2266,0 2362,3 2630,4
+13 1649,0 1939,8 1995,9 2323,2 2451,4 2730,2
+14 1680,3 1998,8 2056,8 2394,6 2540,5 2819,8
+15 1711,6 2058,0 2117,5 2466,1 2629,7 2904,8
+16 1743,1 2116,9 2178,4 2537,5 2718,8 2989,6
+17 1774,7 2175,8 2239,2 2609,0 2801,0 3074,4
+18 1806,0 2234,8 2300,0 2680,4 2876,7 3159,5
+19 1837,2 2293,8 2360,7 2751,7 2952,5 3252,8
+20 1868,7 2352,7 2421,4 2813,9 3028,3 3350,2
+21 1900,1 2411,4 2482,2 2876,0 3104,2 3447,7
+22 1947,0 2499,9 2573,5 2969,3 3218,0 3593,9
 (2) Das Monatsengelt beginnt mit der Entlohnungsstufe 1.
 (3) Das Monatsentgelt des vollbeschäftigten Vertragsbediensteten des Entlohnungsschemas K beträgt bis zur Vollendung des 18. Lebensjahres 95% des Monatsentgelts der Entlohnungsstufe 1 der betreffenden Entlohnungsgruppe.
 
@@ -2426,142 +2425,142 @@ Ist jedoch in diesen Fällen der Arbeitsplatz, mit dem der Vertragsbedienstete b
 (3) Steht ein Arbeitsplatz nach Abs. 1 nicht zur Verfügung, ist die Kündigung sofort zulässig. Steht ein Arbeitsplatz nach Abs. 1 zur Verfügung, ist der Vertragsbedienstete von diesem und den mit diesem Arbeitsplatz verbundenen Anforderungen in der künftigen Dienststelle mit dem Beifügen zu verständigen, daß bei Nichtannahme dieses Arbeitsplatzes innerhalb einer Frist von zwei Wochen ab Zustellung dieser Verständigung seine Kündigung in Aussicht genommen ist. Auf die nachweisliche Zustellung dieser Verständigung ist § 24 Abs. 9 anzuwenden. Nimmt der Vertragsbedienstete dieses Angebot nachweislich innerhalb einer Frist von zwei Wochen nach dessen nachweislicher Zustellung an, ist seine Kündigung unzulässig. Eine Ausschreibung des vom Vertragsbediensteten innerhalb dieser Frist angenommenen Arbeitsplatzes hat zu unterbleiben.
 
 ## § 71
-<!-- {"label":"§ 71","id":"NOR40038830","since":"2003-01-01","amended_by":"BGBl. I Nr. 7/2003"} -->
+<!-- {"label":"§ 71","id":"NOR40042909","since":"2003-07-01","amended_by":"BGBl. I Nr. 71/2003"} -->
 
 Monatsentgelt der Entlohnungsschemata v und h
 § 71. (1) Das Monatsentgelt des vollbeschäftigten
 Vertragsbediensteten des Entlohnungsschemas v wird durch die
 Entlohnungsgruppe und in ihr durch die Entlohnungsstufe bestimmt und
 beträgt
-____________________________________________________________________
-in der Ent- in der Entlohnungsgruppe
-lohnungs- ___________________________________________________
-stufe v1 v2 v3 v4 v5
-___________________________________________________
+______________________________________________________
+in der in der Entlohnungsgruppe
+Entloh- ____________________________________________
+nungs- v1 v2 v3 v4 v5
+stufe ____________________________________________
 Euro
-____________________________________________________________________
-1 1921,1 1483,4 1327,6 1233,6 1173,8
-2 1921,1 1517,1 1342,5 1255,5 1187,2
-3 1921,1 1554,8 1380,0 1276,8 1200,5
-4 2027,6 1632,6 1406,4 1298,1 1213,9
-5 2138,4 1710,5 1432,7 1319,5 1227,3
-6 2286,2 1788,2 1458,9 1340,9 1240,7
-7 2402,8 1864,4 1485,8 1362,2 1254,0
-8 2527,4 1946,0 1512,6 1383,6 1267,3
-9 2657,3 1987,9 1539,5 1404,9 1278,2
-10 2737,6 2029,6 1566,4 1426,3 1289,2
-11 2811,4 2071,5 1593,7 1447,7 1300,0
-12 2853,4 2113,2 1620,8 1469,2 1310,9
-13 2895,5 2154,9 1648,1 1491,1 1321,8
-14 2937,4 2196,9 1675,4 1512,8 1332,7
-15 2979,5 2238,5 1702,6 1534,7 1343,6
-16 3021,5 2280,4 1729,8 1556,4 1354,5
-17 3063,5 2322,2 1757,1 1578,7 1365,4
-18 3105,5 2364,0 1784,3 1600,7 1376,3
-19 3147,6 2405,8 1811,6 1624,8 1387,1
-20 3189,6 2447,6 1838,8 1648,1 1398,0
-21 3231,6 2449,6 1866,0 1694,8 1409,0
+______________________________________________________
+1 1940,0 1498,2 1340,9 1245,9 1185,5
+2 1940,0 1532,3 1355,9 1268,1 1199,1
+3 1940,0 1570,3 1393,8 1289,6 1212,5
+4 2046,5 1648,9 1420,5 1311,1 1226,0
+5 2157,3 1727,6 1447,0 1332,7 1239,6
+6 2305,1 1806,1 1473,5 1354,3 1253,1
+7 2421,7 1883,0 1500,7 1375,8 1266,5
+8 2546,3 1964,9 1527,7 1397,4 1280,0
+9 2676,2 2006,8 1554,9 1418,9 1291,0
+10 2756,5 2048,5 1582,1 1440,6 1302,1
+11 2830,3 2090,4 1609,6 1462,2 1313,0
+12 2872,3 2132,1 1637,0 1483,9 1324,0
+13 2914,4 2173,8 1664,6 1506,0 1335,0
+14 2956,3 2215,8 1692,2 1527,9 1346,0
+15 2998,4 2257,4 1719,6 1550,0 1357,0
+16 3040,4 2299,3 1747,1 1572,0 1368,0
+17 3082,4 2341,1 1774,7 1594,5 1379,1
+18 3124,4 2382,9 1802,1 1616,7 1390,1
+19 3166,5 2424,7 1829,7 1641,0 1401,0
+20 3208,5 2466,5 1857,2 1664,6 1412,0
+21 3250,5 2468,5 1884,7 1711,7 1423,1
 (2) Das Monatsentgelt des vollbeschäftigten Vertragsbediensteten
 des Entlohnungsschemas h wird durch die Entlohnungsgruppe und in ihr
 durch die Entlohnungsstufe bestimmt und beträgt
-____________________________________________________________________
-in der Ent- in der Entlohnungsgruppe
-lohnungs- ___________________________________________________
-stufe h1 h2 h3 h4 h5
-___________________________________________________
+______________________________________________________
+in der in der Entlohnungsgruppe
+Entloh- ____________________________________________
+nungs- h1 h2 h3 h4 h5
+stufe ____________________________________________
 Euro
-____________________________________________________________________
-1 1336,2 1272,0 1241,7 1211,5 1181,4
-2 1351,3 1293,9 1263,6 1229,2 1194,8
-3 1389,1 1315,3 1285,1 1246,8 1208,4
-4 1415,6 1336,9 1306,6 1264,2 1221,8
-5 1442,0 1358,4 1328,2 1281,7 1235,3
-6 1468,7 1379,8 1349,7 1299,2 1248,7
-7 1495,7 1401,4 1371,1 1316,7 1262,2
-8 1522,8 1422,8 1392,6 1334,1 1275,6
-9 1549,8 1444,4 1414,1 1350,3 1286,6
-10 1577,1 1466,1 1435,7 1366,7 1297,6
-11 1604,6 1488,1 1457,2 1382,9 1308,5
-12 1632,0 1510,1 1479,1 1399,1 1319,5
-13 1659,3 1531,9 1501,1 1415,3 1330,4
-14 1686,8 1557,3 1523,0 1431,5 1341,4
-15 1714,3 1583,6 1544,9 1447,8 1352,4
-16 1741,6 1611,0 1567,1 1464,2 1363,3
-17 1769,1 1638,8 1589,4 1480,7 1374,3
-18 1796,6 1666,2 1611,6 1497,3 1385,3
-19 1823,9 1693,8 1635,9 1514,8 1396,2
-20 1851,4 1721,4 1659,3 1532,0 1407,2
-21 1878,8 1749,1 1706,4 1560,8 1418,2
+______________________________________________________
+1 1349,6 1284,7 1254,1 1223,6 1193,2
+2 1364,8 1306,8 1276,2 1241,5 1206,7
+3 1403,0 1328,5 1298,0 1259,3 1220,5
+4 1429,8 1350,3 1319,7 1276,8 1234,0
+5 1456,4 1372,0 1341,5 1294,5 1247,7
+6 1483,4 1393,6 1363,2 1312,2 1261,2
+7 1510,7 1415,4 1384,8 1329,9 1274,8
+8 1538,0 1437,0 1406,5 1347,4 1288,4
+9 1565,3 1458,8 1428,2 1363,8 1299,5
+10 1592,9 1480,8 1450,1 1380,4 1310,6
+11 1620,6 1503,0 1471,8 1396,7 1321,6
+12 1648,3 1525,2 1493,9 1413,1 1332,7
+13 1675,9 1547,2 1516,1 1429,5 1343,7
+14 1703,7 1572,9 1538,2 1445,8 1354,8
+15 1731,4 1599,4 1560,3 1462,3 1365,9
+16 1759,0 1627,1 1582,8 1478,8 1376,9
+17 1786,8 1655,2 1605,3 1495,5 1388,0
+18 1814,6 1682,9 1627,7 1512,3 1399,2
+19 1842,1 1710,7 1652,3 1529,9 1410,2
+20 1869,9 1738,6 1675,9 1547,3 1421,3
+21 1897,6 1766,6 1723,5 1576,4 1432,4
 (3) Das Monatsentgelt beginnt mit der Entlohnungsstufe 1.
 (4) Abweichend von den Abs. 1 bis 3 ist das Monatsentgelt des vollbeschäftigten Vertragsbediensteten der Entlohnungsschemata v und h bis zur Vollendung des 18. Lebensjahres nach dem Monatsentgelt der Entlohnungsstufe 1 abzüglich des Unterschiedsbetrages zwischen dem Monatsentgelt der Entlohnungsstufen 2 und 1 zu bemessen.
 
 ## § 72
-<!-- {"label":"§ 72","id":"NOR40038831","since":"2003-01-01","amended_by":"BGBl. I Nr. 7/2003"} -->
+<!-- {"label":"§ 72","id":"NOR40042910","since":"2003-07-01","amended_by":"BGBl. I Nr. 71/2003"} -->
 
 Höhe des Monatsentgelts während der Ausbildungsphase
 § 72. (1) Während der Ausbildungsphase gebührt das Monatsentgelt des vollbeschäftigten Vertragsbediensteten der Entlohnungsgruppen v1, v2, v3 und v4 abweichend vom § 71 Abs. 1 in folgender Höhe:
-_______________________________________________________________
+_________________________________________________
 in der Ent- in der Entlohnungsgruppe
-lohnungs- ________________________________________________
+lohnungs- ____________________________________
 stufe v1 v2 v3 v4
-________________________________________________
+____________________________________
 Euro
-_______________________________________________________________
-1 1827,1 1413,3 1265,6 1176,4
-2 1827,1 1444,6 1279,8 1197,1
-3 1827,1 1479,9 1315,5 1217,4
-4 1928,2 1552,8 1340,5 1237,7
-5 2033,2 1626,8 1365,4 1258,0
-6 2173,7 1700,7 1390,4 1278,2
-7 2284,6 1773,2 1415,4 1298,6
-8 2402,8 1850,7 1440,4 1318,9
-9 2526,3 1890,3 1465,4 1339,1
-10 2602,4 1930,0 1491,0 1359,4
-11 2672,8 1969,7 1516,4 1379,7
-12 2712,7 2009,4 1541,9 1400,0
-13 2752,5 2049,1 1567,6 1420,2
-14 2792,4 2088,8 1593,4 1440,6
-15 2832,4 2128,6 1619,3 1460,9
-16 2872,3 2168,2 1645,2 1481,6
-17 2912,3 2207,9 1671,1 1502,3
-18 2952,1 2247,6 1697,0 1523,1
-19 2992,0 2287,4 1722,8 1545,6
-20 3032,0 2327,1 1748,8 1567,6
-21 3072,0 2329,0 1774,5 1611,9
+_________________________________________________
+1 1845,4 1427,4 1278,3 1188,2
+2 1845,4 1459,0 1292,6 1209,1
+3 1845,4 1494,7 1328,7 1229,6
+4 1947,1 1568,3 1353,9 1250,1
+5 2052,1 1643,1 1379,1 1270,6
+6 2192,6 1717,7 1404,3 1291,0
+7 2303,5 1790,9 1429,6 1311,6
+8 2421,7 1869,2 1454,8 1332,1
+9 2545,2 1909,2 1480,1 1352,5
+10 2621,3 1948,9 1505,9 1373,0
+11 2691,7 1988,6 1531,6 1393,5
+12 2731,6 2028,3 1557,3 1414,0
+13 2771,4 2068,0 1583,3 1434,4
+14 2811,3 2107,7 1609,3 1455,0
+15 2851,3 2147,5 1635,5 1475,5
+16 2891,2 2187,1 1661,7 1496,4
+17 2931,2 2226,8 1687,8 1517,3
+18 2971,0 2266,5 1714,0 1538,3
+19 3010,9 2306,3 1740,0 1561,1
+20 3050,9 2346,0 1766,3 1583,3
+21 3090,9 2347,9 1792,2 1628,0
 (2) Während der Ausbildungsphase gebührt das Monatsentgelt des
 vollbeschäftigten Vertragsbediensteten der Entlohnungsgruppen h1, h2
 und h3 abweichend vom § 71 Abs. 2 in folgender Höhe:
-__________________________________________________
-in der Entlohnungsgruppe
-in der Ent- ______________________________________
-lohnungs- h1 h2 h3
-stufe ______________________________________
+_________________________________________
+in der Ent- in der Entlohnungsgruppe
+lohnungs- _____________________________
+stufe h1 h2 h3
+_____________________________
 Euro
-__________________________________________________
-1 1273,9 1212,8 1184,0
-2 1288,1 1233,5 1204,8
-3 1324,0 1254,0 1225,3
-4 1349,2 1274,4 1245,7
-5 1374,4 1294,9 1266,2
-6 1399,5 1315,2 1286,6
-7 1424,7 1335,8 1307,0
-8 1449,8 1356,2 1327,4
-9 1475,3 1376,6 1347,8
-10 1501,0 1397,0 1368,3
-11 1526,6 1417,5 1388,7
-12 1552,3 1437,9 1409,2
-13 1578,3 1458,3 1429,7
-14 1604,3 1482,5 1450,0
-15 1630,3 1506,9 1470,6
-16 1656,4 1532,7 1491,6
-17 1682,5 1558,9 1512,5
-18 1708,5 1584,8 1533,3
-19 1734,6 1611,0 1555,9
-20 1760,7 1637,2 1578,3
-21 1786,8 1663,5 1623,0
+_________________________________________
+1 1286,6 1224,9 1195,8
+2 1301,0 1245,8 1216,8
+3 1337,2 1266,5 1237,6
+4 1362,7 1287,1 1258,2
+5 1388,1 1307,8 1278,9
+6 1413,5 1328,4 1299,5
+7 1438,9 1349,2 1320,1
+8 1464,3 1369,8 1340,7
+9 1490,1 1390,4 1361,3
+10 1516,0 1411,0 1382,0
+11 1541,9 1431,7 1402,6
+12 1567,8 1452,3 1423,3
+13 1594,1 1472,9 1444,0
+14 1620,3 1497,3 1464,5
+15 1646,6 1522,0 1485,3
+16 1673,0 1548,0 1506,5
+17 1699,3 1574,5 1527,6
+18 1725,6 1600,6 1548,6
+19 1751,9 1627,1 1571,5
+20 1778,3 1653,6 1594,1
+21 1804,7 1680,1 1639,2
 
 ## § 73
-<!-- {"label":"§ 73","id":"NOR40038832","since":"2003-01-01","amended_by":"BGBl. I Nr. 7/2003"} -->
+<!-- {"label":"§ 73","id":"NOR40042911","since":"2003-07-01","amended_by":"BGBl. I Nr. 71/2003"} -->
 
 Funktionszulage
 § 73. (1) Dem Vertragsbediensteten der Entlohnungsschemata v und h gebührt eine Funktionszulage, wenn er dauernd mit einem Arbeitsplatz betraut ist, der nach § 65 Abs. 4 oder 5 in Verbindung mit § 137 BDG 1979 einer der nachstehend angeführten Bewertungsgruppen zugeordnet ist. Eine solche dauernde Betrauung ist auch in befristeten Dienstverhältnissen und bei Ersatzkräften zulässig. Eine dauernde Betrauung mit einem Arbeitsplatz ist jedoch immer nur dann möglich, wenn keine andere Person mit diesem Arbeitsplatz dauernd betraut ist.
@@ -2573,7 +2572,7 @@ gruppe
 _______________________________________
 v1/2 360,3
 v1/3 451,3
-v1/4 1098,6
+v1/4 1 089,4
 _______________________________________
 v2/2 39,0
 v2/3 202,4
@@ -2594,20 +2593,20 @@ v4/3, h2/3 74,0
 (6) Während der Ausbildungsphase am Beginn des Dienstverhältnisses nach § 66 besteht kein Anspruch auf Funktionszulage.
 
 ## § 74
-<!-- {"label":"§ 74","id":"NOR40038833","since":"2003-01-01","amended_by":"BGBl. I Nr. 7/2003"} -->
+<!-- {"label":"§ 74","id":"NOR40042913","since":"2003-07-01","amended_by":"BGBl. I Nr. 71/2003"} -->
 
 Fixes Monatsentgelt
 § 74. (1) Dem Vertragsbediensteten der Bewertungsgruppen v1/5, v1/6 und v1/7 gebührt anstelle des Monatsentgelts nach den §§ 71 oder 72 und einer Funktionszulage ein fixes Monatsentgelt nach Abs. 2.
 (2) Das fixe Monatsentgelt beträgt für Vertragsbedienstete
 1. in der Bewertungsgruppe v1/5
-a) für die ersten fünf Jahre .................... 6 284,2 €,
-b) ab dem sechsten Jahr ......................... 6 636,5 €,
+a) für die ersten fünf Jahre ........... 6 303,1 €,
+b) ab dem sechsten Jahr ................ 6 655,4 €,
 2. in der Bewertungsgruppe v1/6
-a) für die ersten fünf Jahre .................... 6 701,9 €,
-b) ab dem sechsten Jahr ......................... 7 054,3 €,
+a) für die ersten fünf Jahre ........... 6 720,8 €,
+b) ab dem sechsten Jahr ................ 7 073,2 €,
 3. in der Bewertungsgruppe v1/7
-a) für die ersten fünf Jahre .................... 7 054,3 €,
-b) ab dem sechsten Jahr ......................... 7 543,9 €.
+a) für die ersten fünf Jahre ........... 7 073,2 €,
+b) ab dem sechsten Jahr ................ 7 562,8 €.
 (3) Auf die Vorrückung in das höhere Fixgehalt der betreffenden Bewertungsgruppe sind
 - 1. § 29c, § 29e Abs. 5 und § 29h Abs. 2 anzuwenden und
 - 2. Zeiten einzurechnen, die
@@ -3025,7 +3024,7 @@ Abfertigung der Vertragslehrer
 (4) Bei erfolglosem Ablauf dieser Frist ist der Vertragsbedienstete wieder jener Verwendung zuzuweisen, die er vor der Betrauung innehatte. Ist er im Zusammenhang mit der Betrauung in eine höhere Entlohnungsgruppe überstellt worden, so ist er bei erfolglosem Ablauf der Frist in jene Entlohnungsgruppe zu überstellen, der er vor der seinerzeitigen Überstellung angehört hat. Die angeführten Maßnahmen bedürfen nicht der Zustimmung des Vertragsbediensteten. Der Vertragsbedienstete ist danach so zu behandeln, als wäre die seinerzeitige Betrauung (Überstellung) unterblieben.
 
 ## § 95
-<!-- {"label":"§ 95","id":"NOR40049195","since":"2003-05-01","amended_by":"BGBl. I Nr. 130/2003"} -->
+<!-- {"label":"§ 95","id":"NOR40047773","since":"2003-07-01","amended_by":"BGBl. I Nr. 130/2003"} -->
 
 Abschnitt IX
 Schlußbestimmungen
