@@ -130,17 +130,20 @@ Ist zum Zeitpunkt der Beendigung des Arbeitsverhältnisses der Arbeitnehmer an d
 (3) Eine Abfindung im Sinne des Abs. 1 gebührt den Erben, wenn das Arbeitsverhältnis durch Tod des Arbeitnehmers endet.
 
 ## § 10a
-<!-- {"label":"§ 10a","id":"NOR12097980","since":"1993-01-01","amended_by":"BGBl. Nr. 473/1992"} -->
+<!-- {"label":"§ 10a","id":"NOR12116511","since":"2000-01-01","amended_by":"BGBl. I Nr. 181/1999"} -->
 
-**Zusatzurlaub**
+**Zusatzurlaub bei Nachtschwerarbeit**
 § 10a. (1) Arbeitnehmer haben für jedes Arbeitsjahr, in dem sie mindestens 50mal in der Zeit zwischen 22,00 Uhr und 6,00 Uhr mindestens sechs Stunden Schwerarbeit im Sinne des Art. VII Abs. 2, einer Verordnung gemäß Art. VII Abs. 3 und 4 oder eines Kollektivvertrages gemäß Art. VII Abs. 6 des Nachtschwerarbeitsgesetzes (NSchG), BGBl. Nr. 354/1981, geleistet haben, Anspruch auf Zusatzurlaub im Ausmaß von zwei Werktagen. Der Anspruch auf Zusatzurlaub erhöht sich auf vier Werktage, wenn sie fünf Jahre, und auf sechs Werktage, wenn sie 15 Jahre solche Arbeiten geleistet haben.
+(1a) Hat ein Arbeitnehmer in einem Urlaubsjahr weniger als 50mal, mindestens jedoch 40mal Nachtschwerarbeit geleistet, hat er für dieses Urlaubsjahr Anspruch auf einen Zusatzurlaub in dem sich nach Abs. 1 ergebenden Ausmaß, wenn er in diesem und im unmittelbar vorangegangenen Urlaubsjahr insgesamt mindestens 100mal Nachtschwerarbeit geleistet hat.
+(1b) Hat ein Arbeitnehmer zusätzlich zu Nachtschwerarbeit, die zu einem Zusatzurlaub nach Abs. 1 oder Abs. 1a geführt hat, mindestens 50mal Nachtschwerarbeit geleistet, gebührt ihm ein zusätzlicher Urlaubstag.
+(1c) In jedem Urlaubsjahr gebührt jedoch nur ein zusätzlicher Urlaubstag nach Abs. 1b. Nachtschwerarbeit darf für die Berechnung eines Zusatzurlaubs nur einmal herangezogen werden. Drei Jahre nach Ablauf des Urlaubsjahres, in dem Nachtschwerarbeit geleistet wurde, ist diese Nachtschwerarbeit bei der Berechnung eines Zusatzurlaubs nach Abs. 1b nicht mehr heranzuziehen.
 (2) § 3 Abs. 2 bis 4, §§ 9, 10 und 14 finden auf den Zusatzurlaub keine Anwendung.
 (3) § 3 Abs. 1 ist mit der Maßgabe anzuwenden, daß für die Bemessung des Urlaubsausmaßes Dienstzeiten bei demselben Arbeitgeber, die unter den Voraussetzungen des Abs. 1 geleistet wurden, zusammenzurechnen sind.
-(4) Für die Entstehung des Anspruches auf Zusatzurlaub werden nicht abgefundene Nachtschwerarbeiten im Sinne des Abs. 1, die in dem der Unterbrechung unmittelbar vorangegangenen Arbeitsverhältnis bei demselben Arbeitgeber geleistet wurden, angerechnet, sofern es sich um eine Unterbrechung gemäß § 3 Abs. 1 handelt und die Voraussetzung des § 2 Abs. 2 erfüllt ist.
+(4) Für die Entstehung des Anspruches auf Zusatzurlaub werden nicht abgefundene Nachtschwerarbeiten, die in dem der Unterbrechung unmittelbar vorangegangenen Arbeitsverhältnis bei demselben Arbeitgeber geleistet wurden, angerechnet, sofern es sich um eine Unterbrechung gemäß § 3 Abs. 1 handelt und die Voraussetzung des § 2 Abs. 2 erfüllt ist.
 (5) Für die Bemessung des Urlaubsausmaßes ist weiters die in einem anderen Arbeitsverhältnis im Inland zugebrachte Dienstzeit, sofern sie unter den Voraussetzungen des Abs. 1 geleistet wurde und mindestens sechs Monate gedauert hat, bis zum Höchstausmaß von fünf Jahren anzurechnen.
 (6) Für die Bemessung des Urlaubsausmaßes werden nur volle Arbeitsjahre berücksichtigt. Nicht volle Arbeitsjahre werden voll berücksichtigt, wenn die Voraussetzungen der Abs. 1 und 5 erfüllt sind.
 (7) Dem Arbeitnehmer gebührt eine Entschädigung in der höhe des noch ausstehenden Urlaubsentgeltes, wenn das Arbeitsverhältnis nach Entstehung des Anspruches auf Zusatzurlaub, jedoch vor dessen Verbrauch endet. Die Entschädigung gebührt nicht, wenn der Arbeitnehmer ohne wichtigen Grund vorzeitig austritt.
-(8) Dem Arbeitnehmer gebührt eine Abfindung in der Höhe des halben Urlaubsentgelts, wenn er im Arbeitsjahr mindestens 25mal Nachtschwerarbeit im Sinne des Abs. 1 geleistet hat und das Arbeitsverhältnis durch Kündigung seitens des Arbeitgebers, einvernehmliche Lösung oder durch den Tod des Arbeitnehmers endet, sofern die Voraussetzung des § 2 Abs. 2 erfüllt ist.
+(8) Dem Arbeitnehmer gebührt eine Abfindung in der Höhe des halben Urlaubsentgelts, wenn er im Arbeitsjahr mindestens 25mal Nachtschwerarbeit geleistet hat und das Arbeitsverhältnis durch Kündigung seitens des Arbeitgebers, einvernehmliche Lösung oder durch den Tod des Arbeitnehmers endet, sofern die Voraussetzung des § 2 Abs. 2 erfüllt ist.
 (9) Der Arbeitnehmer, der in insgesamt 20 Arbeitsjahren Anspruch auf Zusatzurlaub im Sinne des Abs. 1 hatte, behält - wenn er wegen Berufskrankheit oder Arbeitsunfall nicht mehr Nachtschwerarbeit leisten kann - den Anspruch auf Zusatzurlaub in dem vor der Erkrankung oder dem Unfall zuletzt zustehenden Ausmaß. Pfändungsschutz
 
 ## § 12
@@ -177,12 +180,12 @@ Ist zum Zeitpunkt der Beendigung des Arbeitsverhältnisses der Arbeitnehmer an d
 - 5. Arbeitsverhältnisse zu Stiftungen, Anstalten oder Fonds, auf die das Vertragsbedienstetengesetz 1948, BGBl. Nr. 86, gemäß § 1 Abs. 2 VBG sinngemäß anzuwenden ist.
 
 ## § 16
-<!-- {"label":"§ 16","id":"NOR12097986","since":"1992-12-30","amended_by":"BGBl. Nr. 833/1992"} -->
+<!-- {"label":"§ 16","id":"NOR12116512","since":"2000-01-01","amended_by":"BGBl. I Nr. 181/1999"} -->
 
 **Pflegefreistellung**
 § 16. (1) Ist der Arbeitnehmer nach Antritt des Arbeitsverhältnisses an der Arbeitsleistung
 - 1. wegen der notwendigen Pflege eines im gemeinsamen Haushalt lebenden, erkrankten, nahen Angehörigen oder
-- 2. wegen der notwendigen Betreuung seines Kindes (Wahl- oder Pflegekindes) infolge Ausfalles einer Person, die das Kind ständig betreut hat, aus den Gründen des § 15b Abs. 2 Z 1 bis 4 des Mutterschutzgesetzes 1979, BGBl. Nr. 221, in der jeweils geltenden Fassung,
+- 2. wegen der notwendigen Betreuung seines Kindes (Wahl- oder Pflegekindes) infolge Ausfalles einer Person, die das Kind ständig betreut hat, aus den Gründen des § 15d Abs. 2 Z 1 bis 4 des Mutterschutzgesetzes 1979, BGBl. Nr. 221, in der jeweils geltenden Fassung,
 nachweislich verhindert, so hat er Anspruch auf Fortzahlung des Entgelts bis zum Höchstausmaß seiner regelmäßigen wöchentlichen Arbeitszeit innerhalb eines Arbeitsjahres. Als nahe Angehörige im Sinne dieses Bundesgesetzes sind der Ehegatte und Personen anzusehen, die mit dem Arbeitnehmer in gerader Linie verwandt sind, ferner Wahl- und Pflegekinder sowie die Person, mit der der Arbeitnehmer in Lebensgemeinschaft lebt.
 (2) Darüber hinaus besteht Anspruch auf Freistellung von der Arbeitsleistung bis zum Höchstausmaß einer weiteren regelmäßigen wöchentlichen Arbeitszeit innerhalb eines Arbeitsjahres, wenn der Arbeitnehmer den Freistellungsanspruch gemäß Abs. 1 verbraucht hat, wegen der notwendigen Pflege seines im gemeinsamen Haushalt lebenden erkrankten Kindes (Wahl- oder Pflegekindes), welches das zwölfte Lebensjahr noch nicht überschritten hat, an der Arbeitsleistung neuerlich verhindert ist, und ihm für diesen Zeitraum der Dienstverhinderung kein Anspruch auf Entgeltfortzahlung wegen Dienstverhinderung aus wichtigen in seiner Person gelegenen Gründen auf Grund anderer gesetzlicher Bestimmungen, Normen der kollektiven Rechtsgestaltung oder des Arbeitsvertrages zusteht. Der Arbeitgeber hat Anspruch auf Erstattung des für den Arbeitnehmer aufgewendeten Bruttoentgelts nach Abschnitt 2 des Entgeltfortzahlungsgesetzes, BGBl. Nr. 399/1974 in der jeweils geltenden Fassung.
 (3) Ist der Anspruch auf Entgeltfortzahlung bei Entfall der Arbeitsleistung aus einem der in Abs. 1 und 2 genannten Dienstverhinderungsgründe erschöpft, kann zu einem in Abs. 2 genannten Zweck Urlaub ohne vorherige Vereinbarung mit dem Arbeitgeber angetreten werden.
