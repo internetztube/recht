@@ -221,15 +221,15 @@ Die Freibeträge dürfen jedoch die Summe der Einkünfte der jeweiligen Personen
 - 4. an den übrigen Schulen in erster Instanz der für die Schule örtlich zuständige Landesschulrat, in zweiter Instanz der Bundesminister für Unterricht und kulturelle Angelegenheiten.
 
 ## Art. 2 § 14
-<!-- {"label":"Art. 2 § 14","id":"NOR12127007","since":"1997-03-28","amended_by":"BGBl. I Nr. 34/1997"} -->
+<!-- {"label":"Art. 2 § 14","id":"NOR12128498","since":"1999-04-10","amended_by":"BGBl. I Nr. 54/1999"} -->
 
 **Anträge**
-§14. (1) Anträge auf Gewährung von Beihilfen können jederzeit eingebracht werden. Die Fahrtkostenbeihilfe gemäß §11a bedarf keines besonderen Antrages.
+§ 14. (1) Anträge auf Gewährung von Beihilfen können jederzeit eingebracht werden. Die Fahrtkostenbeihilfe gemäß § 11a bedarf keines besonderen Antrages.
 (2) Sofern der Schüler minderjährig ist, sind die Anträge von den Erziehungsberechtigten einzubringen.
 (3) Die Anträge sind zusammen mit den vorgeschriebenen Nachweisen der Bedürftigkeit bei der in erster Instanz zuständigen Behörde einzubringen.
 (4) Unvollständige Anträge sind zur Ergänzung zurückzustellen; bis zum Ablauf des Unterrichtsjahres nicht ergänzte Anträge gelten als zurückgezogen.
 (5) Für den Antrag und die Nachweise der Bedürftigkeit sind die von den zuständigen Bundesministerien aufzulegenden Formblätter zu verwenden. Sofern das elterliche Einkommen maßgebend ist und der Antrag nicht von einem Elternteil (Wahlelternteil) gestellt wird, sind die Angaben der Familien- und Einkommensverhältnisse von einem Elternteil (Wahlelternteil) zu unterfertigen.
-(6) Die Erfüllung der Voraussetzungen des §2 Abs.1 Z3 und Abs.2 sowie der §§8 und 12 Abs.4 ist von der Leitung der Schule, die der Schüler besucht, auf dem Antrag zu bestätigen.
+(6) Die Erfüllung der Voraussetzungen des § 2 Abs. 1 Z 3 und Abs. 2 sowie der §§ 8 und 12 Abs. 4 ist von der Leitung der Schule, die der Schüler besucht, auf dem Antrag zu bestätigen.
 
 ## Art. 2 § 15
 <!-- {"label":"Art. 2 § 15","id":"NOR12127008","since":"1997-03-28","amended_by":"BGBl. I Nr. 34/1997"} -->
@@ -346,7 +346,7 @@ Die Freibeträge dürfen jedoch die Summe der Einkünfte der jeweiligen Personen
 - 4. im übrigen der Bundesminister für Unterricht und kulturelle Angelegenheiten.
 
 ## Art. 2 § 26
-<!-- {"label":"Art. 2 § 26","id":"NOR12127013","since":"1997-03-28","amended_by":"BGBl. I Nr. 34/1997"} -->
+<!-- {"label":"Art. 2 § 26","id":"NOR12128503","since":"1999-04-10","amended_by":"BGBl. I Nr. 54/1999"} -->
 
 §26. (1) §1 Abs.7, §3 Abs.2, §8 Abs.2, §11 Abs.1, §12 Abs.9 und 11, §13, §16 Abs.2, §18 Abs.2 sowie §25 dieses Bundesgesetzes in der Fassung des Bundesgesetzes BGBl. Nr.186/1993 treten gleichzeitig mit dem Inkrafttreten des Abkommens über den Europäischen Wirtschaftsraum *1) in Kraft.
 (2) §1 Abs.7, §3, §4 Abs.2, §5 Z2, §6, §9 Abs.1, §10, §11 Abs.2, §12 Abs.2 bis 6 und 8 bis 10, §18 Abs.2 und 3 sowie §24a dieses Bundesgesetzes in der Fassung des Bundesgesetzes BGBl. Nr.640/1994 treten mit 1.September 1994 in Kraft.
@@ -355,6 +355,10 @@ Die Freibeträge dürfen jedoch die Summe der Einkünfte der jeweiligen Personen
 (5) Die nachstehend genannten Bestimmungen dieses Bundesgesetzes in der Fassung des Bundesgesetzes BGBl.I Nr.34/1997 treten wie folgt in Kraft:
 - 1. §1 Abs.2, §8 Abs.4, §9 Abs.5, §11 Abs.1 und 6, §13, (Anm.: es fehlt der Entfall §14 Abs.5 letzter Satz), §15 Abs.1 und 5 sowie §25 mit Ablauf des Tages der Kundmachung im Bundesgesetzblatt,
 - 2. §1 Abs.2a, §8 Abs.2, §12 Abs.4, §16 Abs.1, §18 Abs.1, 2 und 3, §24b sowie der Entfall des §8 Abs.3 mit 1.März 1997 und 3. §1 Abs.1 und 4 sowie §2 Abs.5 mit 1.September 1997.
+(6) Die nachstehend genannten Bestimmungen dieses Bundesgesetzes in der Fassung des Bundesgesetzes BGBl.I Nr.54/1999 treten wie folgt in Kraft bzw. außer Kraft:
+- 1. §14 Abs.4 tritt mit Ablauf des Tages der Kundmachung im Bundesgesetzblatt in Kraft,
+- 2. §1 samt Überschrift, §1a samt Überschrift, §1b samt Überschrift, §2 Abs.1 und 5, §3 Abs.6, §4 Abs.1 und 4, §5 Z1, §8 Abs.1 Z1 und Abs.4 Z2 lit.a, §9 Abs.1, 1a und 3, §10 Abs.1, 1a, 1b, 4 und 5, §11 Abs.1, 2 und 4, §11a Abs.1 und 2, die Überschrift des §12, §12 Abs.2, 3, 4, 5, 6, 8, 9 und 10, §15 Abs.5, §18 Abs.2, §20a samt Überschrift sowie §25 Z1 und 2 treten mit 1.September 1999 in Kraft,
+- 3. §24a und §24b treten mit Ablauf des 31.August 1999 außer Kraft.
 ---------------------------------------------------------------------
 *1) Die Kundmachung des Abkommens und seines Inkrafttretens wird zu einem späteren Zeitpunkt erfolgen.
 
