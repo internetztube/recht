@@ -2813,7 +2813,7 @@ Diese weiteren Gehaltsstufen sind bei der Beurteilung des Anspruches auf eine Di
 § 89. Auf Personen, die in einem öffentlich-rechtlichen Dienstverhältnis zu Fonds, Stiftungen oder Anstalten stehen, die von Organen des Bundes oder von Personen (Personengemeinschaften) verwaltet werden, die hiezu von Organen des Bundes bestellt sind, sind die Bestimmungen dieses Bundesgesetzes dem Sinne nach so weit anzuwenden, als nicht etwas anderes bestimmt ist.
 
 ## § 90
-<!-- {"label":"§ 90","id":"NOR12108280","since":"1994-01-06","amended_by":"BGBl. Nr. 16/1994"} -->
+<!-- {"label":"§ 90","id":"NOR12107840","since":"1994-07-09","amended_by":"BGBl. Nr. 507/1994"} -->
 
 § 90. (1) Dieses Bundesgesetz tritt - unbeschadet der Vorschrift des § 91 - am 1. Feber 1956 in Kraft.
 (2) Es treten in Kraft:
@@ -2838,6 +2838,11 @@ Diese weiteren Gehaltsstufen sind bei der Beurteilung des Anspruches auf eine Di
   - b) hinsichtlich der zweiten und sechsten Schulstufe mit 1. September 1995,
   - c) hinsichtlich der dritten und siebenten Schulstufe mit 1. September 1996 und
   - d) hinsichtlich der vierten und achten Schulstufe mit 1. September 1997.
+(9) (Abs. 9 wurde nicht vergeben)
+(10) (Abs. 10 wurde nicht vergeben)
+(11) Es treten, jeweils in der Fassung des Bundesgesetzes BGBl. Nr. 507/1994 in Kraft:
+- 1. § 44 Abs. 5 Z 1 mit 1. Juli 1994,
+- 2. § 42 Abs. 2 Z 1 mit 1. Jänner 1995.
 
 ## § 91
 <!-- {"label":"§ 91","id":"NOR12107467","since":"1993-07-01"} -->
