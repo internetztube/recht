@@ -69,7 +69,7 @@ Ein Peloid darf nur dann als Heilpeloid anerkannt werden, wenn nachgewiesen wird
 (3) Darüber hinaus muß radioaktive Luft für Inhalationen mindestens 1.10-9 Curie Radiumemanation/Liter enthalten.
 
 ## § 6
-<!-- {"label":"§ 6","id":"LBG12000529","since":"1963-12-01"} -->
+<!-- {"label":"§ 6","id":"LBG40010532","since":"1989-09-07","amended_by":"LGBl. Nr. 48/1989"} -->
 
 **§ 6**
 **Nutzungsbewilligung**
@@ -80,7 +80,8 @@ Ein Peloid darf nur dann als Heilpeloid anerkannt werden, wenn nachgewiesen wird
 - a) die Anerkennung (§ 2) ausgesprochen worden ist;
 - b) die hygienisch und technisch einwandfreie Fassung der Heilquellen, die hygienisch und technisch einwandfreie Gewinnung bzw. Aufbereitung der Produkte eines Heilvorkommens nachgewiesen wird;
 - c) bei ortsgebundener Nutzung eines Heilvorkommens mit Inhaltsstoffen flüchtiger oder leicht veränderlicher Natur, die für die Heilwirkung von Bedeutung sind, gewährleistet ist, daß auch am Ort der Anwendung der Mindestgehalt im Sinne des § 3 Z 2 vorhanden ist; nur bei Säuerlingen für Badekuren (Anhang II lit. d) genügt als Mindestwert die Menge von 700 mg/kg freies Kohlendioxyd in der Badewanne.
-(5) Jede Nutzung natürlicher Vorkommen als Heilvorkommen entgegen den Vorschriften dieses Gesetzes ist verboten. Als Nutzung im Sinne dieses Gesetzes gilt jedoch nicht die Benützung eines natürlichen Vorkommens zum persönlichen Gebrauch.
+(5) Der Entzug von Wasserinhaltsstoffen von Heilquellen darf nur insoweit erfolgen, als die für die Heilwirkung charakteristischen Merkmale dabei nicht verändert werden. Der Entzug ist unter Bezeichnung des entzogenen Wasserinhaltsstoffes deutlich lesbar und verständlich anzugeben (z. B.: Eisen - nicht wertbestimmend - ausgefällt oder abgefallen; Schwefelwasserstoff und Hydrogensulfid - nicht wertbestimmend - ausgefällt oder verschwunden; Fluorid vermindert; Radium vermindert oder entfernt).
+(6) Jede Nutzung natürlicher Vorkommen als Heilvorkommen entgegen den Vorschriften dieses Gesetzes ist verboten. Als Nutzung im Sinne dieses Gesetzes gilt jedoch nicht die Benützung eines natürlichen Vorkommens zum persönlichen Gebrauch.
 
 ## § 7
 <!-- {"label":"§ 7","id":"LBG12000530","since":"1963-12-01"} -->
@@ -113,7 +114,7 @@ Ein Peloid darf nur dann als Heilpeloid anerkannt werden, wenn nachgewiesen wird
 (5) Werden bei einem Heilvorkommen auf Grund neuer wissenschaftlicher Forschungsergebnisse über die ursprünglich angezeigten und nicht untersagten Indikationen und therapeutischen Anwendungsformen hinausgehende Indikationen und therapeutische Anwendungsformen bekannt, so sind hierauf die vorstehenden Bestimmungen mit der Maßgabe anzuwenden, daß die im Abs. 1 vorgesehene Anzeige zu erstatten ist, wenn sie angewendet werden sollen oder auf sie in der Werbung hingewiesen werden soll.
 
 ## § 10
-<!-- {"label":"§ 10","id":"LBG12006789","since":"1963-12-01"} -->
+<!-- {"label":"§ 10","id":"LBG40010533","since":"1989-09-07","amended_by":"LGBl. Nr. 48/1989"} -->
 
 **§ 10**
 **Vertrieb der Produkte von Heilvorkommen**
@@ -125,7 +126,7 @@ Ein Peloid darf nur dann als Heilpeloid anerkannt werden, wenn nachgewiesen wird
 - b) das Produkt eines Heilvorkommens im natürlichen Zustand versand- und lagerfähig ist;
 - c) sich die chemischen oder physikalischen Eigenschaften des Produktes eines Heilvorkommens beim Lagern oder beider Versandbereitmachung nicht in einer die Heilwirkung maßgeblich beeinflussenden Weise ändern;
 - d) die erforderlichen Abfüll-, Aufbereitungs- und Lagerungseinrichtungen in hygienisch und technisch einwandfreier Ausführung vorhanden sind.
-(5) Die zum Versand gelangenden Flaschen und Abpackungen der Produkte von Heilvorkommen sind mit Etiketten zu versehen, die den Namen und die örtliche Lage des Heilvorkommens, eine kurze Darstellung der letzten Vollanalyse mit Angabe des Datums und der untersuchenden Stelle, der für das Versandprodukt anerkannten Indikationen und bei Wässern von Heilquellen die Angabe über einen allfällig erfolgten Zusatz von Kohlensäure zu enthalten haben.
+(5) Die zum Versand gelangenden Flaschen und Abpackungen der Produkte von Heilvorkommen sind mit Etiketten zu versehen, die den Namen und die örtliche Lage des Heilvorkommens, eine kurze Darstellung der letzten Vollanalyse mit Angabe des Datums und der untersuchenden Stelle, der für das Versandprodukt anerkannten Indikationen und bei Wässern von Heilquellen die Angabe über einen allfällig erfolgten Zusatz von Kohlensäure zu enthalten haben. Der Entzug von Wasserinhaltsstoffen (§ 6 Abs. 5) ist unter Bezeichnung des entzogenen Wasserinhaltsstoffes deutlich lesbar und verständlich auf der Etikette anzugeben.
 (6) Wässer von Heilquellen, die im naturbelassenen Zustand zum Versand gelangen und bei denen ein Zusatz von Kohlensäure nicht erfolgt ist, können als „natürlich abgefüllte Heilwässer“ bezeichnet werden.
 (7) Eine Inverkehrsetzung von Produkten, die nicht von anerkannten Heilvorkommen stammen, mit einer Bezeichnung, die den Anschein erweckt, als ob es sich um Produkte anerkannter Heilvorkommen handle, ist verboten.
 
@@ -554,14 +555,14 @@ Charakteristik des Quellwassers; Menge und Zusammensetzung der frei aufsteigende
 - g) Bewertung des Analysenbefundes und Diskussion etwaiger, seit der vorausgegangenen Analyse eingetretener Veränderungen des Quellwassers.
 
 ## Anl. 4
-<!-- {"label":"Anl. 4","id":"LBG40010572","since":"1972-07-28","amended_by":"LGBl. Nr. 29/1972"} -->
+<!-- {"label":"Anl. 4","id":"LBG40010573","since":"1989-09-07","amended_by":"LGBl. Nr. 48/1989"} -->
 
 Anhang IV
 (Zu § 8)
 Eine Kleine Heilwasseranalyse muß folgende Angaben umfassen:
 - a) Sinnesprüfung bei der Probenahme und im Laboratorium mit Datum;
 - b) physikalische und physikalisch-chemische Untersuchung:
-Quellschüttung, Quelltemperatur, Lufttemperatur, Wetter und vorausgegangene Witterung, Luftdruck, Dichte bei 20 Grad C, elektrolytische Leitfähigkeit bei 20 Grad C, Trockenrückstand bei 180 Grad C, pH-Wert elektrometrisch an der Quelle bestimmt, radioaktive Spurenstoffe Radium und Radon, Menge der frei aufsteigenden Quellgase;
+Quellschüttung, Quelltemperatur, Lufttemperatur, Wetter und vorausgegangene Witterung, Luftdruck, Dichte bei 20 Grad C, elektrolytische Leitfähigkeit bei 20 Grad C, Trockenrückstand bei 180 Grad C, pH-Wert elektrometrisch an der Quelle bestimmt, radioaktive Spurenstoffe Radium und Radon, Menge der frei aufsteigenden Quellgase, Untersuchung auf Spurenstoffen (insbesondere schädliche);
 - c) chemische Untersuchung; mindestens die Ionen: Kalium, Natrium, Ammonium, Calcium, Magnesium, Eisen, Mangan, Nitrit, Nitrat, Chlorid, Sulfat und Hydrogencarbonat, gegebenenfalls sonstige, die Quelle charakterisierende Bestandteile wie Jod, Hydrogensulfid in mg/kg, mval/kg und mval%; von nichtdissoziierten Bestandteilen meta-Kiesel-säure in mg/kg und mmol/kg; von Quellgasen freies Kohlen-dioxyd und, falls charakterisierend, Schwefelwasserstoff in mg/kg, mmol/kg und ml/kg bezogen auf 0 Grad C und 760 mmHg;
 Summenbildung in den genannten Stoffgruppen, Zusammensetzung der frei aufsteigenden Quellgase, falls für die Quellnutzung wesentlich (z.B. Nutzung zu Kohlensäure-Gasbädern);
 Kaliumpermanganatverbrauch; Charakteristik des Quellwassers;
