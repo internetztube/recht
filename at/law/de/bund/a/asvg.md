@@ -4181,7 +4181,7 @@ der Alterspension gemäß § 253, die nach den am Stichtag der erhöhten Altersp
 - 2. das 57. (55.) Lebensjahr vollendet und keinen Anspruch auf Invaliditäts(Alters)pension hatte, die Alterspension, auf die er (sie) in diesem Zeitpunkt Anspruch gehabt hätte;
 - 3. Anspruch auf Invaliditäts(Alters)pension hatte, ohne nach dem Stichtag weitere Beitragszeiten der Pflichtversicherung erworben zu haben, diese Pension;
 - 4. Anspruch auf Invaliditätspension und nach dem Stichtag weitere Beitragszeiten der Pflichtversicherung nach diesem Bundesgesetz, dem Gewerblichen Sozialversicherungsgesetz oder dem Bauern-Sozialversicherungsgesetz erworben hatte, diese Invaliditätspension; hiebei ist das Ausmaß des in der Invaliditätspension berücksichtigten Steigerungsbetrages (§ 261) um den auf die weiteren Beitragszeiten entfallenden Steigerungsbetrag und das Ausmaß des in der Invaliditätspension berücksichtigten besonderen Steigerungsbetrages (§ 248) unter Berücksichtigung weiterer Höherversicherungsbeiträge zu erhöhen. Wurden gemäß § 261 Abs. 3 Monate bei der Invaliditätspension angerechnet, so sind diese unter Berücksichtigung der weiteren Beitragszeiten entsprechend zu vermindern. Der Steigerungsbetrag der Pension darf 80 vH der höchsten zur Anwendung kommenden Bemessungsgrundlage (§§ 238 Abs. 1, 239 Abs. 1, 241) nicht übersteigen;
-- 5. Anspruch auf Alterspension (§ 253), vorzeitige Alterspension bei Arbeitslosigkeit (§ 253a), vorzeitige Alterspension bei langer Versicherungsdauer (§ 253b), Gleitpension (§ 253c) oder vorzeitige Alterspension wegen geminderter Arbeitsfähigkeit (§ 253d) und nach deren Anfall weitere Beitragszeiten der Pflichtversicherung nach diesem Bundesgesetz, dem Gewerblichen Sozialversicherungsgesetz oder dem Bauern-Sozialversicherungsgesetz erworben hatte, die unter Anwendung des § 261b zum Zeitpunkt des Todes zu ermittelnde Pension.
+- 5. Anspruch auf eine Leistung aus den Versicherungsfällen des Alters und nach deren Anfall weitere Beitragszeiten der Pflichtversicherung nach diesem Bundesgesetz, dem Gewerblichen Sozialversicherungsgesetz oder dem Bauern-Sozialversicherungsgesetz erworben hatte, die unter Anwendung des § 261b zum Zeitpunkt des Todes zu ermittelnde Pension.
 In den Fällen der Z 1, 3 und 4 ist ein zur Invaliditätspension gebührender Zurechnungszuschlag ohne Anwendung des § 261a Abs. 3 zu ermitteln. Bei der Bemessung der Witwen(Witwer)pension haben Kinderzuschüsse sowie ein besonderer Steigerungsbetrag (§ 248) außer Ansatz zu bleiben. Zu der so bemessenen Witwen(Witwer)pension sind 60 vH des besonderen Steigerungsbetrages (§ 248) zuzuschlagen.
 (2) Zur Ermittlung des Hundertsatzes wird vorerst die Berechnungsgrundlage der Witwe (des Witwers) durch die Berechnungsgrundlage des (der) Verstorbenen geteilt, mit der Zahl 24 vervielfacht und auf drei Dezimalstellen gerundet. Der Hundertsatz ergibt sich sodann aus der Verminderung der Zahl 76 um die vorhin ermittelte Zahl. Er beträgt jedoch mindestens 40 und höchstens 60.
 (3) Als Berechnungsgrundlage der Witwe (des Witwers) im Sinne des Abs. 2 gilt für den Fall, daß die Witwe (der Witwer) im Zeitpunkt des Todes des (der) Versicherten
@@ -4229,7 +4229,34 @@ Kann eine vergleichbare Berechnungsgrundlage nicht ermittelt werden, so ist § 1
   - a) die Frau (der Mann) seit dem Zeitpunkt des Eintrittes der Rechtskraft des Scheidungsurteiles erwerbsunfähig ist oder
   - b) nach dem Tod des Mannes (der Frau) eine Waisenpension für ein Kind im Sinne des § 252 Abs. 1 Z 1 und Abs. 2 anfällt, sofern dieses Kind aus der geschiedenen Ehe stammt oder von den Ehegatten gemeinsam an Kindes Statt angenommen worden ist und das Kind in allen diesen Fällen im Zeitpunkt des Todes des in Betracht kommenden Elternteiles ständig in Hausgemeinschaft (§ 252 Abs. 1 letzter Satz) mit dem anderen Eheteil lebt. Das Erfordernis der ständigen Hausgemeinschaft entfällt bei nachgeborenen Kindern.
 (_______________________
-Anm. 1: gemäß BGBl. II Nr. 513/1999 für 2000: 16 936 S)
+Anm. 1: gemäß BGBl. II Nr. 513/1999 für 2000: 16 936 S
+gemäß BGBl. II Nr. 421/2000 für 2001: 17 071 S
+gemäß BGBl. II Nr. 475/2001 für 2002: 1 254,25 €
+gemäß BGBl. II Nr. 479/2002 für 2003: 1 260,52 €
+gemäß BGBl. II Nr. 611/2003 für 2004: 1 273,13 €
+gemäß BGBl. II Nr. 531/2004 für 2005: 1 292,23 €
+gemäß BGBl. II Nr. 446/2005 für 2006: 1 324,54 €
+gemäß BGBl. II Nr. 532/2006 für 2007: 1 345,73 €
+gemäß BGBl. II Nr. 359/2007 für 2008: 1 368,61 €
+gemäß BGBl. II Nr. 7/2009 für 2009: 1 412,41 €
+gemäß BGBl. I Nr. 14/2009 rückwirkend ab 1.11.2008: 1 415,14 €
+gemäß BGBl. II Nr. 450/2009 für 2010: 1 436,37 €
+gemäß BGBl. II Nr. 403/2010 für 2011: 1 453,61 €
+gemäß BGBl. II Nr. 398/2011 für 2012: 1 492,86 €
+gemäß BGBl. II Nr. 441/2012 für 2013: 1 534,66 €
+gemäß BGBl. II Nr. 434/2013 für 2014: 1 571,49 €
+gemäß BGBl. II Nr. 288/2014 für 2015: 1 598,21 €
+gemäß BGBl. II Nr. 417/2015 für 2016: 1 617,39 €
+gemäß BGBl. II Nr. 391/2016 für 2017: 1 630,33 €
+gemäß BGBl. II Nr. 339/2017 für 2018: 1 656,42 €
+gemäß BGBl. II Nr. 329/2018 für 2019: 1 689,55 €
+gemäß BGBl. II Nr. 348/2019 für 2020: 1 719,96 €
+gemäß BGBl. II Nr. 576/2020 für 2021: 1 745,76 €
+gemäß BGBl. II Nr. 590/2021 für 2022: 1 777,18 €
+gemäß BGBl. II Nr. 459/2022 für 2023: 1 880,26 €
+gemäß BGBl. II Nr. 407/2023 für 2024: 2 062,65 €
+gemäß BGBl. II Nr. 417/2024 für 2025: 2 157,53 €
+gemäß BGBl. II Nr. 263/2025 für 2026: 2 215,78 €)
 
 ## § 265
 <!-- {"label":"§ 265","id":"NOR12093782","since":"1996-08-01","amended_by":"BGBl. Nr. 411/1996"} -->
@@ -6420,7 +6447,7 @@ gemäß BGBl. II Nr. 421/2000 für 2001: 5 854 S)
 
 **Genehmigungspflicht**
 § 455. (1) Die Satzung und jede ihrer Änderungen bedürfen zu ihrer Wirksamkeit der Genehmigung durch den Bundesminister für Arbeit und Soziales und sind binnen vier Monaten nach der Genehmigung in der Fachzeitschrift „Soziale Sicherheit“ zu verlautbaren. Nach jeder fünften Änderung der Satzung, frühestens am Beginn der Amtsdauer (§ 425), ist diese unverzüglich neu zu beschließen.
-(2) Der Hauptverband hat für den Bereich der Krankenversicherung eine Mustersatzung aufzustellen und Bestimmungen dieser Mustersatzung für alle Versicherungsträger oder bestimmte Gruppen von Versicherungsträgern für verbindlich zu erklären, insoweit dies zur Wahrung der Einheitlichkeit der Durchführung sozialversicherungsrechtlicher Bestimmungen notwendig erscheint. Er hat dabei auch auf das Interesse der Versicherten und der Dienstgeber an einer bundeseinheitlichen Vorgangsweise der Versicherungsträger Bedacht zu nehmen. Die Erklärung der Verbindlichkeit von Bestimmungen der Mustersatzung und die Mustersatzung selbst bedürfen zu ihrer Wirksamkeit der Genehmigung durch den Bundesminister für Arbeit und Soziales. Abs. 1 ist anzuwenden.
+(2) Der Hauptverband hat für den Bereich der Krankenversicherung eine Mustersatzung aufzustellen und Bestimmungen dieser Mustersatzung für alle Versicherungsträger oder bestimmte Gruppen von Versicherungsträgern für verbindlich zu erklären, insoweit dies zur Wahrung der Einheitlichkeit der Durchführung sozialversicherungsrechtlicher Bestimmungen notwendig erscheint. Er hat dabei auch auf das Interesse der Versicherten und der Dienstgeber an einer bundeseinheitlichen Vorgangsweise der Versicherungsträger Bedacht zu nehmen. In der Mustersatzung ist unter Bedachtnahme auf die finanzielle Leistungsfähigkeit der Krankenversicherung nach diesem Bundesgesetz eine für alle Krankenversicherungsträger verbindliche Bandbreite für die über die gesetzlichen Mindestleistungen hinausgehenden Mehrleistungen (§ 121 Abs. 3) festzulegen. Die Erklärung der Verbindlichkeit von Bestimmungen der Mustersatzung und die Mustersatzung selbst bedürfen zu ihrer Wirksamkeit der Genehmigung durch den Bundesminister für Arbeit und Soziales. Abs. 1 ist anzuwenden.
 (3) Wird eine verbindliche Bestimmung der Mustersatzung nicht durch eine ihr entsprechende Änderung der Satzung eines Krankenversicherungsträgers in der der Verlautbarung dieser verbindlichen Bestimmung nächstfolgenden Generalversammlung dieses Krankenversicherungsträgers übernommen, so geht die Zuständigkeit zur Änderung der Satzung, die die Übernahme der verbindlichen Bestimmung der Mustersatzung zum Gegenstand hat, auf den Verbandsvorstand über. Sobald die Generalversammlung des Krankenversicherungsträgers die Übernahme der verbindlichen Bestimmung der Mustersatzung durch eine ihr entsprechende Satzungsänderung beschlossen hat, tritt der Beschluß des Verbandsvorstandes mit Wirksamkeitsbeginn der Satzungsänderung außer Kraft.
 
 ## § 456
