@@ -5551,7 +5551,7 @@ bei der Versicherung der Fracht die Chartepartien und Konnossomente;
 (2) Die Verjährung beginnt mit dem Ablaufe des Jahres, in welchem die versicherte Reise beendigt ist, und bei der Versicherung auf Zeit mit dem Ablaufe des Tages, an welchem die Versicherungszeit endet. Sie beginnt, wenn das Schiff verschollen ist, mit dem Ablaufe des Tages, an welchem die Verschollenheitsfrist endet.
 
 ## § 906
-<!-- {"label":"§ 906","id":"NOR40032811","since":"2002-07-17","amended_by":"BGBl. I Nr. 108/2002"} -->
+<!-- {"label":"§ 906","id":"NOR40034182","since":"2002-08-10","amended_by":"BGBl. I Nr. 118/2002"} -->
 
 **Inkrafttreten**
 § 906. (1) § 17 Abs. 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 158/1998 tritt mit 1. Jänner 1999 in Kraft.
@@ -5560,6 +5560,7 @@ bei der Versicherung der Fracht die Chartepartien und Konnossomente;
 (4) § 223 Abs. 2 sowie § 277 Abs. 3, 4, 7 und 8 in der Fassung des Bundesgesetzes BGBl. I Nr. 41/2001 treten mit 1. Mai 2001 in Kraft. Werden Einreichungen gemäß §§ 277 bis 281 für Geschäftsjahre, die spätestens am 31. Dezember 2002 enden, im Weg des elektronischen Rechtsverkehrs vorgenommen, so verlängert sich die Frist des § 277 Abs. 1 auf zwölf Monate.
 (5) § 239 Abs. 1 Z 5 in der Fassung des Bundesgesetzes BGBl. I Nr. 42/2001 tritt am 1. Mai 2001 in Kraft und ist auf danach endende Geschäftsjahre anzuwenden.
 (6) § 271 Abs. 2 Z 9 und Abs. 4 Z 2 sowie § 275 Abs. 1 und 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 97/2001 treten am 1. Jänner 2002 in Kraft. § 271 Abs. 2 Z 9 und Abs. 4 Z 2 ist auf Prüfungen von Geschäftsjahren anzuwenden, die nach dem 31. Dezember 2003 beginnen und § 275 Abs. 1 und Abs. 2 auf Prüfungen von Geschäftsjahren, die nach dem 31. Dezember 2001 beginnen. Bis zur Prüfung von Geschäftsjahren, die nach dem 31. Dezember 2003 beginnen, ist § 275 Abs. 2 mit der Maßgabe anzuwenden, dass im vierten Satz der Betrag von zwei Millionen Euro durch den Betrag von einer Million Euro zu ersetzen ist. Sofern in den Bestimmungen über andere Prüfungen auf § 275 verwiesen wird, ist § 275 Abs. 1 und 2 in der Fassung des BGBl. I Nr. 97/2001 anzuwenden, wenn der Prüfungsbericht nach dem 31. Dezember 2002 erstattet wird; für Berichte, die bis zum 31. Dezember 2004 erstattet werden, gilt dies mit der Maßgabe, dass im vierten Satz des Abs. 2 der Betrag von zwei Millionen Euro durch den Betrag von einer Million Euro zu ersetzen ist.
+(7) § 352 und die Aufhebung des § 353 in der Fassung des Bundesgesetzes BGBl. I Nr. 118/2002 treten mit 1. August 2002 in Kraft.
 
 ## Art. 6 § 1
 <!-- {"label":"Art. 6 § 1","id":"NOR12160376","since":"1999-03-27"} -->
@@ -5570,19 +5571,12 @@ bei der Versicherung der Fracht die Chartepartien und Konnossomente;
 § 1. Die Bestimmungen dieses Bundesgesetzes können erstmalig auf Geschäftsjahre angewendet werden, die nach dem 31. Dezember 1997 beginnen.
 
 ## Art. 8
-<!-- {"label":"Art. 8","id":"NOR12160297","since":"1994-03-05"} -->
+<!-- {"label":"Art. 8","id":"NOR40034183","since":"2002-08-10"} -->
 
 **Artikel VIII**
-**Inkrafttreten**
-**Schluß- und Übergangsbestimmungen**
-**(Anm.: aus BGBl. Nr. 153/1994, zu § 277, dRGBl. S 219/1897)**
-(1) Art. I Z 1, 2, 3 lit. a, Z 4 und 5, Art. II sowie Art. IV bis VII dieses Bundesgesetzes treten mit 1. März 1994 in Kraft.
-(2) Art. I Z 3 lit. b und Z 6 dieses Bundesgesetzes treten mit 1. Jänner 1995 in Kraft.
-(3) Art. I Z 1, 2, 3 lit. a, Z 4 und 5 und Art. II sind auf Verfahren anzuwenden, die nach dem 28. Februar 1994 eingeleitet werden. Wird der Konkurs wieder aufgenommen (§ 158 Abs. 2 KO), so ist der Tag des Wiederaufnahmebeschlusses maßgebend.
-(4) Stellt der Gemeinschuldner in einem am 1. März 1994 anhängigen Konkursverfahren den Antrag auf Abschluß eines Zwangsausgleichs, so ist § 147 KO in der Fassung des Art. I Z 4 anzuwenden.
-(5) § 277 HGB in der Fassung des Art. IV Z 2 dieses Bundesgesetzes, §§ 104, 125, 126, 127, 188, 195, 211 und 258 AktG in der Fassung des Art. V dieses Bundesgesetzes sowie die §§ 22 und 35 GmbHG in der Fassung des Art. VI Z 3 und 4 dieses Bundesgesetzes sind erstmals auf Geschäftsjahre anzuwenden, die nach dem 31. Dezember 1993 beginnen.
-(6) § 31a GGG (einschließlich der in dieser Gesetzesstelle genannten Ausgangsgrundlage für die Neufestsetzung fester Gebühren) ist auch für die in Art. VII zahlenmäßig angeführten Beträge anzuwenden.
-(7) Art. VII ist auf Verfahren anzuwenden, die nach dem 28. Februar 1994 eingeleitet werden.
+**Umsetzung**
+**(Anm.: aus BGBl. I Nr. 118/2002, zu den §§ 352 und 353, dRGBl. S 219/1897)**
+Mit diesem Bundesgesetz wird die Richtlinie 2000/35/EG zur Bekämpfung von Zahlungsverzug im Geschäftsverkehr, ABl. Nr. L 200 vom 8. August 2000, S 35, umgesetzt.
 
 ## Art. 10
 <!-- {"label":"Art. 10","id":"NOR12160159","since":"1990-08-01"} -->

@@ -2290,19 +2290,20 @@ die Verhältnisse der Gesellschaft oder mit ihr verbundener Unternehmen oder erh
 § 260. Für Aktiengesellschaften, die auf Grund der hiefür geltenden gesetzlichen Bestimmungen als gemeinnützige Bauvereinigungen anerkannt sind, gelten die §§ 201 bis 211, 260, 274 und 275 HGB sinngemäß, die §§ 268 bis 273 und 276 HGB gelten nicht.
 
 ## § 262
-<!-- {"label":"§ 262","id":"NOR40021333","since":"2002-01-01","amended_by":"BGBl. I Nr. 98/2001"} -->
+<!-- {"label":"§ 262","id":"NOR40034186","since":"2002-08-10","amended_by":"BGBl. I Nr. 118/2002"} -->
 
 **FÜNFZEHNTER TEIL**
 **Übergangs- und Schlußbestimmungen**
 ERSTER ABSCHNITT
-**§ 262. Inkrafttreten des Aktiengesetzes 1965. Auflösung von Aktiengesellschaften von Amts wegen**
+§ 262. Inkrafttreten des Aktiengesetzes 1965. Auflösung von Aktiengesellschaften von Amts wegen
 (1) Dieses Bundesgesetz tritt am 1. Jänner 1966 nach Maßgabe der folgenden Bestimmungen in Kraft.
 (2) Soweit die Satzung einer Aktiengesellschaft den Bestimmungen dieses Bundesgesetzes nicht entspricht, ist die Anpassung der Satzung zu beschließen und bis zum 31. Dezember 1966 zum Firmenbuch einzureichen. Für den Beschluß genügt die einfache Mehrheit des bei der Beschlußfassung vertretenen Grundkapitals; § 145 Abs. 1 Satz 2 bleibt unberührt.
-(Anm.: Abs. 3 aufgehoben durch BGBl. I Nr. 98/2001)
-(Anm.: Abs. 4 aufgehoben durch BGBl. I Nr. 98/2001)
+(3) (Anm.: aufgehoben durch BGBl. I Nr. 98/2001)
+(4) (Anm.: aufgehoben durch BGBl. I Nr. 98/2001)
 (5) § 65 Abs. 1 Z 4 bis 8, Abs. 1a, 1b, Abs. 2 bis 4, § 65a Abs. 1, § 66 Abs. 2, § 92 Abs. 4 und 5, § 95 Abs. 5 Z 10 und Z 11, Abs. 6 und 7, § 98 Abs. 3, § 153 Abs. 4 und 5, § 159 Abs. 2 bis 7, § 171 Abs. 1 und § 199 Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 42/2001 treten mit 1. Mai 2001 in Kraft.
 (6) Sollen auf Grund bereits erteilter Ermächtigungen zum Rückkauf eigener Aktien nach dem 31. Dezember 2001 Optionen an Arbeitnehmer, leitende Angestellte und Organmitglieder eingeräumt werden, so sind die §§ 95 und 98 in der Fassung dieses Bundesgesetzes zu beachten.
 (7) § 42 und § 255 in der Fassung des Bundesgesetzes BGBl. I Nr. 97/2001 treten am 1. Jänner 2002 in Kraft; § 42 ist auf Gründungsprüfungen anzuwenden, über die der Bericht nach dem 31. Dezember 2002 erstattet wird.
+(8) § 57 Abs. 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 118/2002 tritt mit 1. August 2002 in Kraft.
 
 ## § 265
 <!-- {"label":"§ 265","id":"NOR12027510","since":"1966-01-01"} -->
@@ -2388,19 +2389,12 @@ vom 5. Mai 1942, DRGBl. I S. 261;
 (2) Mit der Vollziehung dieses Bundesgesetzes sind hinsichtlich der Art. I und II der Bundesminister für Justiz, hinsichtlich des Art. III der Bundesminister für Finanzen und hinsichtlich des Art. V der Bundesminister für Justiz und der Bundesminister für Finanzen betraut.
 
 ## Art. 8
-<!-- {"label":"Art. 8","id":"NOR12160298","since":"1994-03-05"} -->
+<!-- {"label":"Art. 8","id":"NOR40034187","since":"2002-08-10"} -->
 
 **Artikel VIII**
-**Inkrafttreten**
-**Schluß- und Übergangsbestimmungen**
-**(Anm.: aus BGBl. Nr. 153/1994, zu den §§ 104, 125, 126, 127, 188, 195, 211 und 258, BGBl. Nr. 98/1965)**
-(1) Art. I Z 1, 2, 3 lit. a, Z 4 und 5, Art. II sowie Art. IV bis VII dieses Bundesgesetzes treten mit 1. März 1994 in Kraft.
-(2) Art. I Z 3 lit. b und Z 6 dieses Bundesgesetzes treten mit 1. Jänner 1995 in Kraft.
-(3) Art. I Z 1, 2, 3 lit. a, Z 4 und 5 und Art. II sind auf Verfahren anzuwenden, die nach dem 28. Februar 1994 eingeleitet werden. Wird der Konkurs wieder aufgenommen (§ 158 Abs. 2 KO), so ist der Tag des Wiederaufnahmebeschlusses maßgebend.
-(4) Stellt der Gemeinschuldner in einem am 1. März 1994 anhängigen Konkursverfahren den Antrag auf Abschluß eines Zwangsausgleichs, so ist § 147 KO in der Fassung des Art. I Z 4 anzuwenden.
-(5) § 277 HGB in der Fassung des Art. IV Z 2 dieses Bundesgesetzes, §§ 104, 125, 126, 127, 188, 195, 211 und 258 AktG in der Fassung des Art. V dieses Bundesgesetzes sowie die §§ 22 und 35 GmbHG in der Fassung des Art. VI Z 3 und 4 dieses Bundesgesetzes sind erstmals auf Geschäftsjahre anzuwenden, die nach dem 31. Dezember 1993 beginnen.
-(6) § 31a GGG (einschließlich der in dieser Gesetzesstelle genannten Ausgangsgrundlage für die Neufestsetzung fester Gebühren) ist auch für die in Art. VII zahlenmäßig angeführten Beträge anzuwenden.
-(7) Art. VII ist auf Verfahren anzuwenden, die nach dem 28. Februar 1994 eingeleitet werden.
+**Umsetzung**
+**(Anm.: aus BGBl. I Nr. 118/2002, zu § 57, BGBl. Nr. 98/1965)**
+Mit diesem Bundesgesetz wird die Richtlinie 2000/35/EG zur Bekämpfung von Zahlungsverzug im Geschäftsverkehr, ABl. Nr. L 200 vom 8. August 2000, S 35, umgesetzt.
 
 ## Art. 10
 <!-- {"label":"Art. 10","id":"NOR12160206","since":"1990-08-01"} -->

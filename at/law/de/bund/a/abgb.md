@@ -7998,6 +7998,14 @@ Besonders durch die Verzögerung der Zahlung.
 **(Anm.: aus BGBl. Nr. 162/1989, zu § 176a ABGB, JGS. Nr. 946/1811)**
 § 9. Die gerichtliche Anordnung einer Erziehungsmaßnahme nach dem bisherigen Jugendwohlfahrtsrecht gilt als Verfügung nach § 176 ABGB, ist aber das Kind dadurch gänzlich aus seiner bisherigen Umgebung entfernt worden, als Verfügung nach dem § 176 a ABGB in der Fassung dieses Bundesgesetzes.
 
+## Art. 8
+<!-- {"label":"Art. 8","id":"NOR40034180","since":"2002-08-10"} -->
+
+**Artikel VIII**
+**Umsetzung**
+**(Anm.: aus BGBl. I Nr. 118/2002, zu den §§ 1000, 1333, 1334 und 1335, JGS Nr. 946/1811)**
+Mit diesem Bundesgesetz wird die Richtlinie 2000/35/EG zur Bekämpfung von Zahlungsverzug im Geschäftsverkehr, ABl. Nr. L 200 vom 8. August 2000, S 35, umgesetzt.
+
 ## Art. 10
 <!-- {"label":"Art. 10","id":"NOR12160107","since":"1984-07-01"} -->
 
