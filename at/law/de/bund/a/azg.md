@@ -400,6 +400,19 @@ Außergewöhnliche Fälle
 Ausnahmen im öffentlichen Interesse
 § 23. Wenn es das öffentliche Interesse infolge besonders schwerwiegender Umstände erfordert, können durch Verordnung für einzelne Arten oder Gruppen von Betrieben Ausnahmen von den Bestimmungen der §§ 3, 4, 9, 11, 12, 14 bis 16, 18 und 19 zugelassen oder abweichende Regelungen hinsichtlich der Dauer der Ruhepausen getroffen werden.
 
+## § 24
+<!-- {"label":"§ 24","id":"NOR12095943","since":"1995-01-01","amended_by":"BGBl. Nr. 446/1994"} -->
+
+**ABSCHNITT 8**
+**Gemeinsame Vorschriften**
+**Auflagepflicht**
+§ 24. Jeder Arbeitgeber hat in der Betriebsstätte an geeigneter, für die Arbeitnehmer leicht zugänglicher Stelle einen Abdruck aufzulegen
+- 1. dieses Bundesgesetzes und,
+  - 2. a) der auf Grund dieses Bundesgesetzes erlassenen Verordnungen oder Regierungsübereinkommen,
+  - b) der Verordnung (EWG) Nr. 3820/85 und
+  - c) der Verordnung (EWG) Nr. 3821/85,
+soweit diese für die Betriebsstätte in Betracht kommen.
+
 ## § 25
 <!-- {"label":"§ 25","id":"NOR12095944","since":"1994-07-01","amended_by":"BGBl. Nr. 446/1994"} -->
 
