@@ -13,12 +13,13 @@ language_status: "official"
 # Pauschalierung einer Aufwandsentschädigung für Betriebsprüfer-Zoll und für Hausbeschauen außerhalb der vorgeschriebenen Dienstzeit sowie für Bedienstete im Bereich der Kontrolle der illegalen Ausländerbeschäftigung (KIAB)
 
 ## Art. 1 § 1
-<!-- {"label":"Art. 1 § 1","id":"NOR40025532","since":"2002-01-01","amended_by":"BGBl. II Nr. 464/2001"} -->
+<!-- {"label":"Art. 1 § 1","id":"NOR40036293","since":"2002-07-01","amended_by":"BGBl. II Nr. 388/2002"} -->
 
 **Artikel I**
 § 1. Eine Aufwandsentschädigung gebührt:
 - 1. den Betriebsprüfern – Zoll und
 - 2. den Beamten der Allgemeinen Verwaltung und den Vertragsbediensteten für jede angeordnete Überstunde, die sie zur Durchführung von Hausbeschauen (§ 11 Abs. 6 des Zollrechts-Durchführungsgesetzes, BGBl. Nr. 659/1994) geleistet haben (Hausbeschauorgane). Dies gilt nicht für die Zeit, die die Hausbeschauorgane zur Überprüfung der Anmeldungen bzw. zur Ausfertigung der Mitteilungen, einen bestimmten Zollbetrag zu entrichten, benötigen.
+- 3. den Bediensteten der Verwendungs-/Entlohnungsgruppen A2/v2 und A3/v3 im Bereich der Kontrolle der illegalen Ausländerbeschäftigung (KIAB)
 
 ## Art. 1 § 2
 <!-- {"label":"Art. 1 § 2","id":"NOR40025533","since":"2002-01-01","amended_by":"BGBl. II Nr. 464/2001"} -->
@@ -39,6 +40,11 @@ language_status: "official"
 <!-- {"label":"Art. 1 § 5","id":"NOR12103931","since":"1989-07-01"} -->
 
 § 5. Bei der monatlichen Abrechnung der Aufwandsentschädigung für Hausbeschau- und Hausbeschau-Kontrollorgane sind Überstundenbruchteile, wenn sie mehr als 30 Minuten betragen, als volle Stunde zu rechnen, wenn sie weniger als 30 Minuten betragen, unberücksichtigt zu lassen.
+
+## Art. 1 § 5a
+<!-- {"label":"Art. 1 § 5a","id":"NOR40036294","since":"2002-07-01","amended_by":"BGBl. II Nr. 388/2002"} -->
+
+§ 5a. Das Pauschale für Bedienstete der Verwendungs-/Entlohnungsgruppen A2/v2 und A3/v3 im Bereich der Kontrolle der illegalen Ausländerbeschäftigung beträgt 32,8 €.
 
 ## Art. 2 § 6
 <!-- {"label":"Art. 2 § 6","id":"NOR12103932","since":"1989-07-01"} -->
