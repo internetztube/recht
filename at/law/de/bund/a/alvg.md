@@ -1093,7 +1093,7 @@ Strafbestimmungen
 (2) Mit der Vollziehung des § 60 Abs. 2 lit. b ist der Bundesminister für Familie, Jugend und Konsumentenschutz betraut.
 
 ## Art. 7 § 79
-<!-- {"label":"Art. 7 § 79","id":"NOR12112584","since":"1997-07-15","amended_by":"BGBl. I Nr. 78/1997"} -->
+<!-- {"label":"Art. 7 § 79","id":"NOR12113381","since":"1997-11-07","amended_by":"BGBl. I Nr. 126/1997"} -->
 
 **Inkrafttreten**
 § 79. (1) § 14 Abs. 7, § 18 Abs. 8, § 31a Abs. 10 bis 12, § 40a erster Satz und § 60 Abs. 2 lit. b in der Fassung des Bundesgesetzes BGBl. Nr. 833/1992 treten mit 1. Jänner 1993 in Kraft.
@@ -1134,6 +1134,9 @@ Strafbestimmungen
 (38) § 51 Abs. 4 in der Fassung des Bundesgesetzes BGBl. Nr. 764/1996 tritt mit 1. Jänner 1997 in Kraft.
 (39) Die §§ 6, 12 Abs. 7, 14 Abs. 7 bis 9, 15 Abs. 1, 16 Abs. 1, 18 Abs. 8, 19 Abs. 3, 20 Abs. 2, 23, 25 Abs. 8, 33 Abs. 1 und 4, 34 Abs. 4, 36 Abs. 6, 36a Abs. 1, 36c Abs. 6, 39, 41, 44, 47 Abs. 1, 51, 54 und 58 in der Fassung des Bundesgesetzes BGBl. I Nr. 47/1997 treten mit 1. Juli 1997 in Kraft. Für Ansprüche auf Grund von Geburten vor dem 1. Juli 1997 ist dieses Bundesgesetz weiterhin in der am 30. Juni 1997 geltenden Fassung anzuwenden.
 (40) § 7 in der Fassung des Bundesgesetzes BGBl. I Nr. 78/1997 tritt mit 1. Jänner 1998 in Kraft und gilt für Zuerkennungen ab 1. Jänner 1998. Für die übrigen Fälle ist diese Bestimmung weiterhin in der am 31. Dezember 1997 geltenden Fassung anzuwenden. Die §§ 33 Abs. 2 und 34 in der Fassung des Bundesgesetzes BGBl. I Nr. 78/1997 treten mit 1. Jänner 2000 in Kraft und gelten für Fälle, deren Arbeitslosengeld- oder Karenz(urlaubs)geldanspruch frühestens mit Ablauf des 31. Dezember 1999 erschöpft war. Für die übrigen Fälle sind diese Bestimmungen weiterhin in der am 31. Dezember 1999 geltenden Fassung anzuwenden. § 51 Abs. 4 in der Fassung des Bundesgesetzes BGBl. Nr. 764/1996 tritt mit 1. Juli 1997 in Kraft.
+(Anm.: Abs. 41 wurde nicht vergeben)
+(Anm.: Abs. 42 wurde nicht vergeben)
+(43) § 18 Abs. 7 und Abs. 9 in der Fassung des Bundesgesetzes BGBl. I Nr. 126/1997 tritt mit 1. Jänner 1998 in Kraft.
 
 ## Art. 7 § 80
 <!-- {"label":"Art. 7 § 80","id":"NOR12113804","since":"1997-04-25","amended_by":"BGBl. I Nr. 47/1997"} -->
