@@ -31,7 +31,7 @@ language_status: "official"
 § 3. Diese Verordnung tritt am 1. Juli 1984 in Kraft.
 
 ## Anl. 1
-<!-- {"label":"Anl. 1","id":"NOR12113671","since":"1997-04-04","amended_by":"BGBl. II Nr. 92/1997"} -->
+<!-- {"label":"Anl. 1","id":"NOR12114168","since":"1997-06-11","amended_by":"BGBl. II Nr. 152/1997"} -->
 
 Anlage
 Ausnahmen von der Wochenend- und Feiertagsruhe (Ausnahmekatalog)
@@ -166,6 +166,8 @@ Das Bohren der Leiterplatten, das galvanische Aufbringen von Kupfer und die Stru
 - 20. Herstellung von Aluminium-Getränkedosen
 Stanzen und Ziehen des Aluminium-Bandmaterials, Reinigung und Behandlung der Blankdose, Vorlackieren und Drucken einschließlich der Trocknung, Innenlackieren, Necken und Bördeln, Testen sowie Palettieren.
 - 21. Beschichtung von Preßwalzen für Papiermaschinen mit Granitersatz-Keramikbezügen Sandstrahlen, Korrosionsbeschichtung und Aufbringung der Granitersatz-Schicht.
+- 22. Bestücken von Printplatten
+Bestücken von Printplatten in Verbindung mit elektromechanischen Großkomponenten (Laufwerken) unter Verwendung der Spitzenfertigungstechnologien des Wellen- und Reflowlötens (Feinstleitertechnik) in Größtserienfertigung.
 IV. Holzverarbeitung
 - 1. Spanplattenerzeugung
 Bedienung der Späneerzeugung und der Trockner, der im kontinuierlichen Stofffluß unmittelbar anschließenden Silo- und Verleimstationen, der Schüttstation und des Formstranges sowie der Heißpressen, Aufteilsäge und Schleifstraße einschließlich Abnahme, Klimatisierung und Lagerung.
@@ -173,6 +175,7 @@ Bedienung der Späneerzeugung und der Trockner, der im kontinuierlichen Stoffflu
 Bedienung der Defibratoren und Refiner, der Stoffaufbereitungs- und Verleimungsanlagen, der Langsiebmaschine sowie der Heißetagenpresse bzw. der Trockner, Aufteilsäge und Schleifstraße einschließlich Abnahme, Klimatisierung und Lagerung des gepreßten Produktes.
 - 3. Holztrockenkammern
 Die für mehrtägige Holztrocknungsprozesse unbedingt erforderlichen Arbeiten bei Trockenkammern und Trockenkanälen, wie die rechtzeitige Entladung und Beschickung dieser mit vorbereitetem Holz, sowie der Betrieb der Anlagen zur Bereitstellung der Wärmeenergie.
+- 4. Brettschichtholzerzeugung im Durchlaufpressverfahren Beschicken und Bedienen der Vorhobelanlage, der Beleimung und der Durchlaufleimpresse und der Nachhobelung einschließlich Lagerung des fertigen Produktes.
 V. Bauwirtschaft
 - 1. Vermessungen
 Ausführung von Vermessungsarbeiten, bei denen nur während der Ruhezeiten einwandfreie geophysikalische Untersuchungsergebnisse erzielt werden können.
