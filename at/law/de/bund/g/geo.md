@@ -778,12 +778,12 @@ Für die Richtigkeit der Ausfertigung der Leiter der Geschäftsabteilung:
 (4) In die nach § 67 Abs. 8 zu führende Sammlung von Abdrücken der Stampiglien sind auch die Abdrücke der bei Gericht verwendeten Siegel aufzunehmen; hiebei ist anzugeben, von welchen Bediensteten das Gerichtssiegel geführt wird.
 
 ## § 69
-<!-- {"label":"§ 69","id":"NOR12003914","since":"1953-01-01"} -->
+<!-- {"label":"§ 69","id":"NOR12017159","since":"1999-04-01"} -->
 
 **10. Kapitel.**
 **Auswärtige Amtshandlungen.**
-§ 69. Anordnung und Bekanntmachung der Gerichtstage.
-(1) Wenn ein Gerichtstag außerhalb des Sitzes eines Bezirksgerichtes eingeführt wird (§ 29 Abs. 1 GOG.), bestimmt das Bundesministerium für Justiz, in welcher Ortsgemeinde, für welches Gebiet und wie oft der Gerichtstag abzuhalten ist. Die näheren Anordnungen hinsichtlich des Amtsraumes und der zu wählenden Tage trifft der Oberlandesgerichtspräsident.
+**§ 69. Anordnung und Bekanntmachung der Gerichtstage.**
+(1) Wenn ein Gerichtstag außerhalb des Sitzes eines Bezirksgerichtes eingeführt wird (§ 29 Abs. 1 GOG.), bestimmt das Bundesministerium für Justiz, in welcher Ortsgemeinde, für welches Gebiet und wie oft der Gerichtstag abzuhalten ist. Die näheren Anordnungen hinsichtlich des Amtsraumes trifft der Oberlandesgerichtspräsident.
 (2) Für den Gerichtstag ist ein- für allemal ein bestimmter Wochentag zu wählen. Die Stunde des Beginnes und des Endes des Gerichtstages sind unter Berücksichtigung der örtlichen und der Verkehrsverhältnisse sowie des zu erwartenden Geschäftsumfanges vom Gerichtsvorsteher festzusetzen. Mit Genehmigung des Präsidenten des Gerichtshofes I. Instanz können im Bedarfsfalle auch außerordentliche Gerichtstage abgehalten werden.
 (3) Zeit und Ort des Gerichtstages sind vom Gerichtsvorsteher nach Vorschrift des § 29 Abs. 2 GOG. bekanntzumachen. Fällt der Gerichtstag auf einen Feiertag, so ist er vom Gerichtsvorsteher nach Tunlichkeit auf einen Tag der nämlichen Woche zu verlegen. Dies ist auf dem letztvorangehenden Gerichtstage zu verlautbaren. Im übrigen können die über einen Gerichtstag ergangenen Anordnungen nur von der Stelle abgeändert werden, die sie erlassen hat.
 
@@ -1735,7 +1735,7 @@ Zustellungen an Exterritoriale und Zustellungen ins Ausland sind im Rechtshilfee
 (4) Zur Auffindung der Akten im Aktenlager dienen die Namenverzeichnisse und Register, die seinerzeit bei Bearbeitung der Sache geführt wurden. Die nach § 171 Abs. 5 abgesondert verwahrten Akten, ferner die Akten, die nach §§ 173 Abs. 1 Z 1, 2, 3 oder 177 Abs. 1 dauernd verwahrt werden, sind besonders zu verzeichnen (Archivalien).
 
 ## § 173
-<!-- {"label":"§ 173","id":"NOR12004018","since":"1953-01-01"} -->
+<!-- {"label":"§ 173","id":"NOR12017160","since":"1999-04-01","amended_by":"BGBl. II Nr. 69/1999"} -->
 
 **9. Kapitel.**
 **Aktenvernichtung.**
@@ -1753,13 +1753,15 @@ abzugeben sind.
 - 9. aus den Akten über Abhandlungen: die Todfallsaufnahmen, Abhandlungsprotokolle, Erbübereinkommen, Erbteilungen und Einantwortungsurkunden sowie alle nach § 168 Abs. 2 zu den Akten genommenen beglaubigten Abschriften von Urkunden;
 - 10. aus sonstigen außerstreitigen Akten: die Aktenstücke, die sich auf den Personalstand beziehen, insbesondere über die Todeserklärung, den Beweis des Todes, die Annahme an Kindes Statt oder Legitimation sowie alle nach § 168 Abs. 2 zu den Akten genommenen beglaubigten Abschriften von Urkunden;
 - 11. die Akten zu denen noch Verwahrnisse erliegen;
-- 12. die bei den Oberlandesgerichten verwahrten Standesausweise.
-(2) Die im Abs. 1 Z 1, 6, 8, 9 und 10 genannten Akten und Aktenteile sind nach Ablauf von 50 Jahren dem Archiv des Bundeslandes auf dessen Verlangen zu übergeben, sofern es sich schriftlich verpflichtet, diese Akten (Aktenteile) dauernd aufzubewahren. Das gleiche gilt für Grundbücher, die durch Neuanlegung außer Kraft gesetzt werden. Für die Berechnung der 50jährigen Frist gelten die Bestimmungen des § 174 Abs. 2 sinngemäß; für Grundbücher beginnt die Frist mit dem Ablauf des Jahres, in dem das neue Grundbuch eröffnet wurde. Aus der Übergabe der Akten und Bücher an die Archive dürfen dem Gerichte Kosten nicht erwachsen.
+- 12. die bei den Oberlandesgerichten verwahrten Standesausweise;
+- 13. Akten der Rückstellungskommissionen und Rückgabekommissionen;
+- 14. Akten der Geschworenen- und Schwurgerichte sowie der Volksgerichte.
+(2) Die im Abs. 1 Z 1, 6, 8, 9, 10, 13 und 14 genannten Akten und Aktenteile sind nach Ablauf von 50 Jahren dem Archiv des Bundeslandes auf dessen Verlangen zu übergeben, sofern es sich schriftlich verpflichtet, diese Akten (Aktenteile) dauernd aufzubewahren. Das gleiche gilt für Grundbücher, die durch Neuanlegung außer Kraft gesetzt werden. Für die Berechnung der 50jährigen Frist gelten die Bestimmungen des § 174 Abs. 2 sinngemäß; für Grundbücher beginnt die Frist mit dem Ablauf des Jahres, in dem das neue Grundbuch eröffnet wurde. Aus der Übergabe der Akten und Bücher an die Archive dürfen dem Gerichte Kosten nicht erwachsen.
 
 ## § 174
-<!-- {"label":"§ 174","id":"NOR12004019","since":"1953-01-01"} -->
+<!-- {"label":"§ 174","id":"NOR12017161","since":"1999-04-01","amended_by":"BGBl. II Nr. 69/1999"} -->
 
-§ 174. Aufbewahrungsfristen für Akten.
+**§ 174. Aufbewahrungsfristen für Akten.**
 (1) Unbeschadet der in § 173 für einzelne Akten und einzelne Aktenstücke festgesetzten Ausnahmen sind nach Ablauf folgender Zeiten auszuscheiden:
 - 1. Akten des streitigen Verfahrens (§ 385) nach 30 Jahren;
 - 2. Akten des Mahnverfahrens und Exekutionsakten nach 15 Jahren;
@@ -1771,21 +1773,21 @@ abzugeben sind.
 - 8. alle Akten der Gerichte I. Instanz über das Strafverfahren einschließlich der Ns-Akten nach 30 Jahren, wenn aber eine Verurteilung wegen Verbrechens erfolgte, nach 50 Jahren;
 - 9. die Akten der Rechtsmittelgerichte in Zivil- und Strafsachen nach zehn Jahren;
 - 10. Akten der Miet- und Grundverkehrskommissionen sowie der Pachtämter nach zehn Jahren;
-- 11. Akten der Rückstellungskommissionen und Rückgabekommissionen nach 30 Jahren;
+- 11. (Anm.: aufgehoben durch BGBl. II Nr. 69/1999)
 - 12. Akten von Justizverwaltungssachen nach 30 Jahren.
 (2) Die Fristen zu Abs. 1 Z 1 bis 10 beginnen, unbeschadet der besonderen Anordnung zu Z 6, mit dem 1. Jänner nach Ablauf des Jahres, in dessen Verlauf in der Angelegenheit die letzte Verfügung erging. Gewährung von Akteneinsicht, Aushebung und Übersendung zur Akteneinsicht gelten nicht als Verfügung in diesem Sinne. Für Akten über das Strafverfahren beginnen die Fristen mit dem 1. Jänner des Jahres, in dem die Sache im Register abgestrichen worden ist. Die Fristen zu Abs. 1 Z 11 beginnen mit dem 1. Jänner, der auf die Errichtung des Geschäftsstückes folgt, doch dürfen die Personalakten bei den Oberlandesgerichten erst 20 Jahre, nachdem der Richter oder sonstige Bedienstete aus dem Dienste geschieden ist, ausgeschieden werden.
 
 ## § 175
-<!-- {"label":"§ 175","id":"NOR12004020","since":"1953-01-01"} -->
+<!-- {"label":"§ 175","id":"NOR12017162","since":"1999-04-01","amended_by":"BGBl. II Nr. 69/1999"} -->
 
 § 175. Aufbewahrungsfristen für Geschäftsbehelfe.
 (1) Geschäftskalender, Abgangsverzeichnisse, Verzeichnisse der mit Nachgebühren belasteten Sendungen, Verzeichnisse der für einen Tag bestimmten Verhandlungen oder Sitzungsstücke und ähnliche Geschäftsbehelfe von vorübergehender Bedeutung sind, wenn sie ihren Zweck erfüllt haben, sogleich auszuscheiden. Dasselbe gilt auch für Fristenvormerke und Verzeichnisse unvollstreckter Strafen, wenn alle Eintragungen abgestrichen sind.
 (2) Rechtshilferegister, Zustellbücher, Zustellisten, Übergabs-, Vollzugs- und Zuteilbücher (GeoForm. Nr. 37, 38, 39, 43, 99, 128), ferner Pfändungsregister und Pfändungskarten, Postaufgabebücher (§ 199 Abs. 3), Verzeichnisse der Haushaltsausgaben (§ 248 Abs. 5), Verzeichnisse über die bei den Bezirksgerichten in Wien und Graz hinterlegten Sendungen (§ 159 Abs. 6) sowie Verzeichnisse der Gerichtstagsakten (§ 7) sind, nachdem sie außer Gebrauch gesetzt wurden, durch drei Jahre aufzubewahren.
-(3) Die Register A, P, T, Streitregister und die dazugehörigen Namenverzeichnisse einschließlich der ausgeschiedenen Namenskarten (§§ 422 Abs. 3, 525) sind dauernd, G-Register durch zehn Jahre aufzubewahren; die übrigen Register einschließlich der Tagebücher, der früheren Vormerke und der vor dem 1. Jänner 1898 geführten Hauptregister und Einreichungsprotokolle mit den dazugehörigen Namenverzeichnissen (Namenskarten) sowie die früher in der Registratur geführten Nachschlagebücher sind so lange aufzubewahren, als in den Büchern eingetragene Akten aufbewahrt werden. Wenn sämtliche Akten oder Teile von Akten, die in das A-, P-, T- oder in das Streitregister eingetragen und nach § 173 Abs. 1 Z 1, 8, 9 oder 10 dauernd aufzubewahren sind, nach § 173 Abs. 2 an das Archiv des Bundeslandes abgegeben werden, so sind auch die dazugehörigen Jahrgänge der Register mit zu übergeben.
+(3) Die Register A, P, T, Streitregister und die dazugehörigen Namenverzeichnisse einschließlich der ausgeschiedenen Namenskarten (§§ 422 Abs. 3, 525) sind dauernd, G-Register durch zehn Jahre aufzubewahren; die übrigen Register einschließlich der Tagebücher, der früheren Vormerke und der vor dem 1. Jänner 1898 geführten Hauptregister und Einreichungsprotokolle mit den dazugehörigen Namenverzeichnissen (Namenskarten) sowie die früher in der Registratur geführten Nachschlagebücher sind so lange aufzubewahren, als in den Büchern eingetragene Akten aufbewahrt werden. Wenn sämtliche Akten oder Teile von Akten, die in das A-, P-, T- oder in das Streitregister eingetragen und nach § 173 Abs. 1 Z 1, 6, 8, 9 10, 13 und 14 dauernd aufzubewahren sind, nach § 173 Abs. 2 an das Archiv des Bundeslandes abgegeben werden, so sind auch die dazugehörigen Jahrgänge der Register mit zu übergeben.
 (4) Die zurückbehaltenen Gleichschriften der Amtsrechnung samt Buchungsausweis, Verzeichnis der bezahlten Zeugengebühren und Verzeichnis der Einschaltungskosten, die Geldbücher, Tagesaufzeichnungen des Rechnungsführers, Vormerke über die Bestätigungshefte, Scheckvormerkblätter, Ausgabenverzeichnisse (§ 264), Gerichtskostenmarkenrechnungen, Kostenvorschreibungsbücher und Tagesnachweisungen der Einbringungsstelle sowie die Mappeneinzeichnungsvormerke sind durch zehn Jahre nach der letzten Eintragung aufzubewahren. Die Materialverrechnungen über Einrichtungsgegenstände sind dauernd, die übrigen Materialverrechnungen durch drei Jahre, nachdem sie außer Gebrauch gesetzt wurden, aufzubewahren.
 (5) In den Verwahrungsabteilungen sind die Hinterlegungsmassebücher und Hinterlegungsgeldbücher und die dazugehörigen Verwahraufträge, Ausfolgeaufträge und sonstigen Aktenstücke zehn Jahre nach gänzlicher Ausfolgung einer Masse, das Scheckkontotagebuch, der Durchlaufervormerk, das Vormerkbuch für gestundete Verwahrungsgebühren und ausständige Barauslagen zehn Jahre nach der letzten Eintragung aufzubewahren. Das Einnahmetagebuch, Ausgabetagebuch, die Tagesnachweisungen und das Lagerbuch sowie das Vormerkbuch für Umsatzgeschäfte sind durch zehn Jahre nach der letzten Eintragung, jedenfalls aber so lange aufzubewahren, als noch eine Masse vorhanden ist, auf die sich eine Eintragung in diesen Büchern bezieht. In den Verwahrungsstellen sind die Standblätter und die dazugehörigen Aktenstücke, die Namenverzeichnisse und die Verzeichnisse der Ausfolgeaufträge zehn Jahre nach gänzlicher Ausfolgung einer Masse, die Kassabücher zehn Jahre nach der letzten Eintragung aufzubewahren; die Eingangsbücher sind durch zehn Jahre nach der letzten Eintragung, jedenfalls aber so lange aufzubewahren, als noch eine Masse vorhanden ist, auf die sich eine Eintragung in diesen Büchern bezieht.
 (6) Die Tagebücher der Gefangenhausvorsteher, die Gefangenenvormerke und die Strafbücher sind durch zehn Jahre nach der letzten Eintragung, Personalakten und Standblätter über die Verwahrnisse der Gefangenen sind zehn Jahre nach der Entlassung aufzubewahren.
-(7) Das Zentralpolizeiblatt ist von den Gerichten 30 Jahre, die “Täglichen Fahndungsblätter” sind von den Gerichtshöfen I. Instanz 30 Jahre, von den Bezirksgerichten 15 Jahre aufzubewahren. Die Frist beginnt mit dem 1. Jänner des auf das Erscheinen des Fahndungsblattes folgenden Jahres.
+(7) Das Zentralpolizeiblatt ist von den Gerichten 30 Jahre, die „Täglichen Fahndungsblätter“ sind von den Gerichtshöfen I. Instanz 30 Jahre, von den Bezirksgerichten 15 Jahre aufzubewahren. Die Frist beginnt mit dem 1. Jänner des auf das Erscheinen des Fahndungsblattes folgenden Jahres.
 (8) Gesetzblätter, das Amtsblatt der österreichischen Justizverwaltung und die Fachzeitschriften sind nach Ablauf eines Jahres für die Amtsbücherei einzubinden (§ 8). Andere Druckschriften sind nach angemessener Zeit als Altpapier zu veräußern.
 
 ## § 176
@@ -1850,11 +1852,11 @@ abzugeben sind.
 (2) Ist der Gerichtsvorsteher selbst ausgeschlossen oder hält er sich für befangen, so hat er die Anzeige nach Vorschrift des § 22 Abs. 1 GOG. oder § 70 Abs. 1 StPO. zu erstatten. Der Präsident des übergeordneten Gerichtes hat je nach Lage des Falles gemäß § 28 Abs. 2 GOG. vorzugehen oder eine Entscheidung nach § 23 JN., § 74 StPO. zu erwirken.
 
 ## § 183
-<!-- {"label":"§ 183","id":"NOR12004028","since":"1959-05-22","amended_by":"BGBl. Nr. 127/1959"} -->
+<!-- {"label":"§ 183","id":"NOR12017163","since":"1999-04-01","amended_by":"BGBl. II Nr. 69/1999"} -->
 
 § 183. Behandlung von Ablehnungsanträgen.
 (1) Eingaben, womit ein Richter, ein Geschworner oder ein Schöffe abgelehnt wird, sind von der Einlaufstelle dem Gerichtsvorsteher vorzulegen, auch wenn die Ablehnung nicht den einzigen Inhalt der Eingabe bildet (§ 106 Abs. 3).
-(2) Mündliche Ablehnungsanträge sind vom Gerichtsvorsteher oder einem vom Gerichtsvorsteher bestimmten Richter oder sonstigen Bediensteten zu Protokoll zu nehmen. Wird eine Ablehnung im Zuge einer Verhandlung oder sonstigen Tagsatzung erklärt, so ist sie in dem über die Verhandlung (Tagsatzung) aufzunehmenden Protokoll zu beurkunden. In bürgerlichen Rechtsachen kann der Richter die ablehnende Partei anweisen, die Gründe der Ablehnung durch Schriftsatz oder Protokollaranbringen unmittelbar dem Gerichtsvorsteher bekanntzugeben. Protokolle, die einen Ablehnungsantrag enthalten, sind - sofern es sich nicht um die Ablehnung eines Geschwornen oder Schöffen in der Hauptverhandlung handelt (§ 74a StPO.) - dem Gerichtsvorsteher unverzüglich vorzulegen (§ 511 Abs. 2).
+(2) Mündliche Ablehnungsanträge sind vom Gerichtsvorsteher oder einem vom Gerichtsvorsteher bestimmten Richter oder sonstigen Bediensteten zu Protokoll zu nehmen. Wird eine Ablehnung im Zuge einer Verhandlung oder sonstigen Tagsatzung erklärt, so ist sie in dem über die Verhandlung (Tagsatzung) aufzunehmenden Protokoll zu beurkunden. In bürgerlichen Rechtsachen kann der Richter die ablehnende Partei anweisen, die Gründe der Ablehnung durch Schriftsatz oder Protokollaranbringen unmittelbar dem Gerichtsvorsteher bekanntzugeben. Protokolle, die einen Ablehnungsantrag enthalten, sind - sofern es sich nicht um die Ablehnung eines Geschwornen oder Schöffen in der Hauptverhandlung handelt (§ 74a StPO.) - dem Gerichtsvorsteher unverzüglich vorzulegen.
 (3) Der Gerichtsvorsteher hat den Ablehnungsantrag nötigenfalls durch die ablehnende Partei ergänzen zu lassen und den Schriftsatz oder das Protokoll dem abgelehnten Richter zur Äußerung binnen bestimmter Frist zu übersenden.
 Sodann hat der Gerichtsvorsteher, falls er nicht eine Stellvertretung anzuordnen findet (§ 28 GOG.), je nach den Fällen des § 23 JN. über den Antrag zu entscheiden oder den Antrag dem übergeordneten Gerichte vorzulegen oder dem Senate, der über die Ablehnung zu entscheiden hat, zu übermitteln oder in Strafsachen der Entscheidung nach §§ 74, 74a StPO. zuzuführen. In bürgerlichen Rechtsachen sind Entscheidungen, womit der Ablehnung des Vorstehers eines Bezirksgerichtes allein oder zugleich mit anderen Richtern des Bezirksgerichtes stattgegeben wurde, dem Präsidenten des übergeordneten Gerichtshofes, Entscheidungen, womit der Ablehnung des Richters eines Gerichtshofes stattgegeben wurde, dem Präsidenten dieses Gerichtshofes von Amts wegen mitzuteilen; wenn die Ablehnung den Präsidenten eines Gerichtshofes trifft, ist von der Entscheidung der Stellvertreter des Gerichtshofpräsidenten und, wenn der Präsident eines Gerichtshofes zugleich mit allen Mitgliedern seines Gerichtshofes abgelehnt wurde, der Präsident des übergeordneten Gerichtshofes zu verständigen. Der Vorsteher eines Bezirksgerichtes, der einer Ablehnung stattgibt, und die nach dem Vorgesagten zu verständigenden Präsidenten haben ohne Aufschub das Nötige zu verfügen, damit durch Bestellung eines geeigneten Richters das der Aufnahme der Verhandlung oder der Erledigung der Rechtsache entgegenstehende Hindernis tunlichst bald beseitigt werde.
 (4) Die Vorschriften der §§ 19 bis 22 und 25 JN. über die Ablehnung von Richtern sind sinngemäß auf die Rechtspfleger anzuwenden. Über die Ablehnung entscheidet der Gerichtsvorsteher endgültig; wenn er der Ablehnung stattgibt, hat der Richter die Rechtsache zu erledigen.
@@ -2743,13 +2745,13 @@ Dieses hat zu enthalten: die anwesenden Personen, die Dauer der Prüfung, den Ze
 (4) Bis zum 31. März des folgenden Jahres erstattet der Bezirksrevisor auf dem Dienstwege einen Bericht über die Wahrnehmungen anläßlich der Prüfungen des abgelaufenen Jahres an den Präsidenten des Oberlandesgerichtes; dieser trifft die erforderlichen Anordnungen, um die wahrgenommenen Mängel zu beseitigen.
 
 ## § 283
-<!-- {"label":"§ 283","id":"NOR12004128","since":"1953-01-01"} -->
+<!-- {"label":"§ 283","id":"NOR12017164","since":"1999-04-01","amended_by":"BGBl. II Nr. 69/1999"} -->
 
 § 283. Überprüfung der Zeugen- und Sachverständigengebühren in bürgerlichen Rechtsachen.
-(1) Die Befugnis zur Überprüfung der Zeugen- und Sachverständigengebühren in bürgerlichen Rechtsachen (§§ 347 Abs. 2 und 365 Abs. 4 ZPO. und Art. (II Abs. 1 des Bundesgesetzes BGBl. Nr. 1/1948) steht, sofern diese Gebühren bei einem Oberlandesgericht bestimmt wurden, dem Revisor beim Oberlandesgericht, sonst dem Bezirksrevisor zu.
+(1) Die nach gesetzlichen Bestimmungen eingeräumte Befugnis zur Überprüfung der Sachverständigen- und Dolmetschergebühren in Zivilsachen und der Zeugengebühren in Zivil- und Strafsachen steht, sofern das Oberlandesgericht angerufen bzw. von ihm entschieden worden ist, dem Revisor beim Oberlandesgericht, sonst dem Revisor beim Gerichtshof I. Instanz zu.
 (2) Die Überprüfung der Zeugengebühren durch die Bezirksrevisoren bei dem Gerichtshof, bei dem sie bestellt sind, und bei den Gerichten am Sitze dieses Gerichtshofes hat fallweise und stichprobenweise zu geschehen, bei den übrigen Gerichten in ihren Sprengeln ist diese Überprüfung nur im Zuge der periodischen örtlichen Prüfungen vorzunehmen, soweit die im § 347 Abs. 2 ZPO. vorgesehene dreitägige Frist noch nicht abgelaufen ist. Bei unrichtiger Bestimmung der Gebühren ist die Entscheidung des Vorstehers des Gerichtes (Präsidenten) zu begehren. Werden Fehler grundsätzlicher Natur (zum Beispiel Fehlauslegungen von Vorschriften und Tarifen) wahrgenommen, so hat der Revisor überdies einer Wiederholung dieser Fehler durch entsprechende Belehrung des Bediensteten, dem die Bestimmung der Zeugengebühr übertragen ist, vorzubeugen. Werden solche Fehler bei mehreren Gerichten des Sprengels festgestellt, so hat der Revisor hierüber dem Präsidenten des Gerichtshofes, bei dem er bestellt ist, zu berichten.
-(3) Die Gerichte haben eine Ausfertigung des Beschlusses über die Bestimmung von Sachverständigen- und Dolmetschgebühren in bürgerlichen Rechtsachen - sofern die Gebühren nicht aus einem bereits erlegten Kostenvorschuß bezahlt werden können - dem zuständigen Revisor unter Anschluß der Akten zuzustellen.
-(4) Schriftliche Rekurse der Revisoren müssen nicht mit der Unterschrift eines Rechtsanwaltes versehen sein; eine Vertretung durch die Finanzprokuratur ist nicht erforderlich (§ 3 Abs. 2 des Prokuraturgesetzes StGBl. Nr. 172/1945, in der Fassung der Prokuraturgesetz-Novelle BGBl. Nr. 154/1948).
+(3) Ist der Revisor zur Überprüfung der Gebühren (Abs. 1) befugt, sind Ausfertigungen oder Gleichschriften von Geschäftsstücken dem Revisor unter Anschluß der Akten im Wege der Einlaufstelle des Gerichtshofs zuzustellen, bei dem der Revisor bestellt ist; die Übersendung des gesamten Aktes kann entfallen, wenn während der Frist des Revisors zur Äußerung bzw. Rechtsmittelerhebung das ordentliche Verfahren fortgesetzt werden soll und der für den Revisor bestimmten Antrags-, Beschluß- oder Bescheidausfertigung bzw. Rekursgleichschrift die zur Überprüfung der Sach- und Rechtslage bzw. zur Gegenäußerung notwendigen Aktenteile in Ablichtung angeschlossen werden. Mit dem Datum des Eingangsvermerks der Einlaufstelle (§ 102 Abs. 1) gilt die Ausfertigung oder Gleichschrift des Geschäftsstücks als dem Revisor zugestellt.
+(4) Schriftliche Rekurse der Revisoren müssen nicht mit der Unterschrift eines Rechtsanwaltes versehen sein.
 
 ## § 284
 <!-- {"label":"§ 284","id":"NOR12004129","since":"1953-01-01"} -->
@@ -3531,15 +3533,15 @@ Aktenzahl ist die innerhalb jeder Geschäftsgattung jährlich mit l beginnende Z
 (3) Für genähte Akten (§ 381) sind Übersichten nicht zu führen.
 
 ## § 381
-<!-- {"label":"§ 381","id":"NOR12004226","since":"1953-01-01"} -->
+<!-- {"label":"§ 381","id":"NOR12017165","since":"1999-04-01","amended_by":"BGBl. II Nr. 69/1999"} -->
 
-§ 381. Aktenheft, Aktendeckel, Aktenumschlag.
+**§ 381. Aktenheft, Aktendeckel, Aktenumschlag.**
 (1) Wo die erforderlichen Behelfe und Arbeitskräfte vorhanden sind, werden die Akten mäßigen Umfanges, soweit es zweckmäßig erscheint, in Aktenrücken, GeoForm. Nr. 78, eingenäht (Aktenheft). Jv-, S-, Sa-, dann Strafakten, Akten des Handels-, Genossenschafts- und Schiffsregisters und Zwangsversteigerungsakten dürfen nicht genäht, Beratungsprotokolle und Pfändungsprotokolle niemals eingeheftet werden.
-(2) Zivil- und Strafakten, die auf mehr als zehn Ordnungsnummern angewachsen sind, ferner alle Akten, die einem Rechtsmittelgericht oder einer vorgesetzten Behörde vorgelegt werden, endlich alle Akten des Handels-, Genossenschafts- oder Schiffsregisters sind, wenn sie nicht oder nicht ganz genäht sind, in einen halbsteifen Aktendeckel zu legen. Hiefür sind zu verwenden: GeoForm. Nr. 79 für Streitakten, GeoForm. Nr. 80 und 81 für Strafakten und GeoForm. Nr. 82 für alle übrigen Akten. In allen anderen Fällen sind Akten, die aus mehreren Geschäftsstücken bestehen in einen Aktenumschlag zu legen.
+(2) Zivil- und Strafakten, die auf mehr als zehn Ordnungsnummern angewachsen sind, ferner alle Akten, die einem Rechtsmittelgericht oder einer vorgesetzten Behörde vorgelegt werden, endlich alle Akten des Firmenbuchs oder Schiffsregisters und solche Akten, für die dies aus sonstigen besonderen Gründen zweckmäßig erscheint, sind in einen festen Aktendeckel zu legen. Hiefür sind zu verwenden: GeoForm. Nr. 79 für Streitakten, GeoForm. Nr. 80 und 81 für Strafakten und GeoForm. Nr. 82 für alle übrigen Akten. In allen anderen Fällen sind Akten, die aus mehreren Geschäftsstücken bestehen in einen Aktenumschlag zu legen.
 (3) Für die Aktenrücken und Aktendeckel ist Papier in folgenden Farben zu verwenden: für Akten des streitigen Verfahrens gelb, für Exekutionssachen blau, für Akten des außerstreitigen Verfahrens grau, für Konkurs- und Ausgleichsakten braun, für Grundbuch- und Registerakten grün, für Straf- und Dienststrafakten rot.
 
 ## § 382
-<!-- {"label":"§ 382","id":"NOR12004227","since":"1953-01-01"} -->
+<!-- {"label":"§ 382","id":"NOR12017166","since":"1999-04-01","amended_by":"BGBl. II Nr. 69/1999"} -->
 
 § 382. Äußere Bezeichnung des Aktes.
 (1) Auf dem Aktenrücken, Aktendeckel oder Aktenumschlag sind das Gericht und das Aktenzeichen anzuführen.
@@ -3550,7 +3552,8 @@ Aktenzahl ist die innerhalb jeder Geschäftsgattung jährlich mit l beginnende Z
 - 4. ein gerichtlicher Erlag (zum Beispiel Kostenvorschuß, Sicherheitsleistung). Bei gänzlicher Ausfolgung des Erlages ist der Vermerk zu streichen, bei teilweiser richtigzustellen;
 - 5. die Berechnung der Gebühren und Kosten und die Abfertigung des Zahlungsauftrages (§§ 211 Abs. 2 und 218 Abs. 2) oder das Unterbleiben der Berechnung (§ 215 Abs. 3);
 - 6. wenn der Akt wissenschaftliches, geschichtliches oder politisches Interesse bietet, auf Anordnung des Richters der Vermerk:
-“Von Bedeutung wegen ..... Nicht vernichten!”.
+„Von Bedeutung wegen ..... Nicht vernichten!“;
+- 7. die in den ADV-Handbüchern Justiz des Bundesministeriums für Justiz festgelegten Fallcodes.
 (3) Auf der Innenseite des Aktendeckels sind die im Laufe des Verfahrens entstehenden Gebühren und Kosten zu verzeichnen (§ 214).
 (4) Solange der Vermerk nach Abs. 2 Z 4 nicht gestrichen oder nach Abs. 2 Z 5 nicht angebracht ist, dürfen Akten nicht an das Aktenlager abgegeben werden.
 
@@ -3718,12 +3721,11 @@ Eisenbahnbuchgericht den Exekutionsvollzug nach § 19 EO. an ein anderes Gericht
 (4) Solange das Beitrittsverhältnis nicht gelöst ist, sind sämtliche Akten im gemeinsamen Aktenbunde aufzubewahren. Wird eine beigetretene Sache eingestellt, so scheidet dieser Akt aus; wird nur die führende Sache eingestellt, so bleibt der führende Akt im Aktenbund.
 
 ## § 401
-<!-- {"label":"§ 401","id":"NOR12004246","since":"1953-01-01"} -->
+<!-- {"label":"§ 401","id":"NOR12017167","since":"1999-04-01","amended_by":"BGBl. II Nr. 69/1999"} -->
 
-§ 401. Beitritt zur Zwangsverwaltung, Zwangsversteigerung und Zwangsverwertung von Rechten.
-(1) Wird ein Beitritt zur Zwangsverwaltung oder Zwangsversteigerung von Liegenschaften oder zur Zwangsverwaltung (Verpachtung) von anderen Vermögensrechten bewilligt, so ist die Urschrift des Beschlusses, womit der Beitritt ausgesprochen wird, zur führenden Sache zu nehmen. Eine Ausfertigung der Beitrittsbewilligung ist als neue Ordnungsnummer dem beitretenden Akte beizulegen.
-(2) Bei der führenden Sache ist mit roter Tinte a) außen am Akte,
-b) in Spalte 3 des Registers das Aktenzeichen der beigetretenen Sache anzumerken (“beigetreten E......”). Beides ist zu streichen, wenn die beigetretene Sache wieder ausscheidet. Bei der führenden Sache kann ein Übersichtsblatt nach GeoForm. Nr. 87 geführt werden.
+**§ 401. Beitritt zur Zwangsverwaltung, Zwangsversteigerung und Zwangsverwertung von Rechten.**
+(1) Wird ein Beitritt zur Zwangsverwaltung oder Zwangsversteigerung von Liegenschaften oder zur Zwangsverwaltung (Verpachtung) von anderen Vermögensrechten bewilligt, so ist eine Ausfertigung des Beschlusses, womit der Beitritt ausgesprochen wird, zur führenden Sache zum Akt zu nehmen und in diesem Verfahren die Zustellung des Beschlusses zu überwachen.
+(2) Bei der führenden Sache ist mit roter Tinte a) außen am Akte, b) in Spalte 3 des Registers das Aktenzeichen der beigetretenen Sache anzumerken („beigetreten E......“). Beides ist zu streichen, wenn die beigetretene Sache wieder ausscheidet. Bei der führenden Sache kann ein Übersichtsblatt nach GeoForm. Nr. 87 geführt werden.
 
 ## § 402
 <!-- {"label":"§ 402","id":"NOR12004247","since":"1953-01-01"} -->
@@ -3955,11 +3957,11 @@ Wird ein Pflegschaftsakt gemäß § 109 Abs. 2 JN. dem Gerichtshof I. Instanz zu
 (2) Stand für die Amtshandlung kein Register (Registerabschnitt) zur Verfügung (§ 426 Abs. 2), kann also im Vermerk eine G-Zahl nicht angeführt werden, so ist im Vermerk der Ort zu bezeichnen, an dem die Amtshandlung vorgenommen wurde.
 
 ## § 429
-<!-- {"label":"§ 429","id":"NOR12004274","since":"1953-01-01"} -->
+<!-- {"label":"§ 429","id":"NOR12017168","since":"1999-04-01","amended_by":"BGBl. II Nr. 69/1999"} -->
 
-§ 429. Nicht in das Beglaubigungsregister gehörige Sachen.
+**§ 429. Nicht in das Beglaubigungsregister gehörige Sachen.**
 (1) Bei der Beglaubigung schon beglaubigter Urkunden durch den Präsidenten eines Gerichtshofes oder seinen Stellvertreter und bei der Beglaubigung amtlicher Zuschriften für den diplomatischen Weg (§ 286 AusstreitG.), ferner bei der Beglaubigung von Abschriften und Übersetzungen (§§ 283, 284, 287 bis 292 AusstreitG.) wird das G Register nicht verwendet.
-(2) Wenn um die Vornahme der im Abs. 1 genannten Beglaubigungen nur mündlich angesucht wird, ist die Amtshandlung in keinem Geschäftsbehelf zu verzeichnen.
+(2) (Anm.: aufgehoben durch BGBl. II Nr. 69/1999)
 
 ## § 430
 <!-- {"label":"§ 430","id":"NOR12004275","since":"1953-01-01"} -->
@@ -4579,11 +4581,11 @@ Die Vollziehung der Unterbringung in einem Arbeitshaus und im Falle einer Unterb
 (6) Für die Aktenbezeichnung und Aktenbildung gelten die Bestimmungen der §§ 470 und 471 Abs. 2, 3 und 5.
 
 ## § 503
-<!-- {"label":"§ 503","id":"NOR12004348","since":"1953-01-01"} -->
+<!-- {"label":"§ 503","id":"NOR12017169","since":"1999-04-01","amended_by":"BGBl. II Nr. 69/1999"} -->
 
 § 503. Strafgerichtliche Sachen des allgemeinen Registers.
 (1) Strafgerichtliche Geschäftsstücke, die in keines der Register U, Z, Vr, Hs, Bl oder Bs einzutragen sind und auch nicht zu einem bestehenden Akt genommen werden können, sind in ein nach GeoForm. Nr. 109 zu führendes allgemeines Register Ns einzutragen.
-(2) Als Ns-Sachen sind insbesondere zu behandeln: unklare Eingaben, deren Zweck und Gegenstand nicht zu erkennen ist (vgl. § 472 Abs. 2), Anfragen die sich auf kein anhängiges Verfahren beziehen, Geschäftsstücke, die sich auf ein bei einem anderen Gericht anhängiges Verfahren beziehen, Anzeigen der Sicherheitsbehörden von der Auffindung oder Verhaftung von Beschuldigten, gegen die von einem anderen Gerichte ein Steckbrief oder ein Ausforschungsauftrag erlassen wurde, bei den Gerichtshöfen I. Instanz einlangende Anzeigen von strafbaren Handlungen, wenn noch kein Antrag des Anklägers vorliegt, Ratskammersachen, die sich auf keine beim Gerichtshof anhängige Strafsache beziehen (zum Beispiel Anträge auf Ablehnung des Vorstehers eines Bezirksgerichtes, auf Entscheidung eines Zuständigkeitsstreites zwischen Bezirksgerichten usw.) die Akten über die endgültige Bestimmung der Sachverständigengebühr durch den übergeordneten Gerichtshof nach § 20 GebAG., BGBl. Nr. 136/1946 in der Fassung des Art. IV der II. Strafgesetznovelle 1947, BGBl. Nr. 243, endlich bei den Gerichtshöfen I. Instanz Anträge auf Tilgung der Verurteilung einschließlich der Tilgung im Gnadenwege.
+(2) Als Ns-Sachen sind insbesondere zu behandeln: unklare Eingaben, deren Zweck und Gegenstand nicht zu erkennen ist (vgl. § 472 Abs. 2), Anfragen, die sich auf kein anhängiges Verfahren beziehen, Geschäftsstücke, die sich auf ein bei einem anderen Gericht anhängiges Verfahren beziehen, und Anträge auf Ablehnung von Richtern, Schöffen und Geschworenen sowie sonstigen Gerichtspersonen, soweit über einen solchen Antrag nicht der Gerichtshof oder der Vorsitzende in der Hauptverhandlung zu entscheiden hat (§§ 74a und 238 StPO).
 (3) Bei den Oberlandesgerichten sind ins Ns-Register insbesondere einzutragen: die Erklärung des Privatbeteiligten, daß er die Verfolgung aufrechterhalte (§ 48 Z 2 StPO.), Anträge auf Verlängerung der wegen Verabredungsgefahr verhängten Haft nach § 190 StPO., Anträge, den Beschuldigten auf freiem Fuße zu belassen oder auf freien Fuß zu setzen (§ 194 Abs. 1 StPO.), Gesuche um Strafaufschub, um Milderung der Strafe nach § 410 StPO., Gnadengesuche, Delegierungen, Auslieferungssachen und Ablehnungen.
 (4) Wo es zweckmäßig erscheint, sind im Ns-Register für die häufig wiederkehrenden Arten von Geschäften besondere Abschnitte des Registers zu bilden; die Vorschriften des § 474 Abs. 1 sind sinngemäß anzuwenden. Ist für Tilgungsanträge nicht ein besonderer Abschnitt im Ns-Register bestimmt, so sind Anträge auf Tilgung der Verurteilung in der Bemerkungsspalte mit Farbstift durch ein T zu kennzeichnen.
 
@@ -4660,15 +4662,15 @@ Für den Antrags- und Verfügungsbogen gelten folgende Bestimmungen:
 (2) Über die Eintragung der Akten, die wegen ihres geheimzuhaltenden Inhaltes vom Gerichtsvorsteher verschlossen gehalten werden, trifft der Gerichtsvorsteher die erforderlichen Anordnungen.
 
 ## § 511
-<!-- {"label":"§ 511","id":"NOR12004356","since":"1953-01-01"} -->
+<!-- {"label":"§ 511","id":"NOR12017170","since":"1999-04-01","amended_by":"BGBl. II Nr. 69/1999"} -->
 
 § 511. (1) Aufsichtsbeschwerden sind, soweit sie nicht nach § 15 StPO. zu behandeln und in das Bs-Register einzutragen sind, zum Jv-Register zu nehmen. Aufsichtsbeschwerden, die mit Rechtsmitteln verbunden sind, werden beim Rechtsmittelgericht nur dann in das Jv-Register eingetragen, wenn der Senat eine Anzeige an den Präsidenten des Gerichtshofes beschließt.
-(2) Ablehnungen von Richtern, sonstigen Bediensteten und Schriftführern sind bei dem Gerichte, dem der Abgelehnte angehört, in das Jv-Register einzutragen; beim vorgesetzten Gerichte sind sie in Zivilsachen Nc-Sache, in Strafsachen Ns-Sache. Die Ablehnung eines Geschwornen oder Schöffen wird im Akte der Strafsache, die Ablehnung eines Beisitzers der Mietkommission oder des Pachtamtes im Akte der Msch- (Psch) Sache behandelt.
+(2) (Anm.: aufgehoben durch BGBl. II Nr. 69/1999)
 (3) Ausstellungen, Weisungen und Belehrungen, die ein Rechtsmittelgericht im Aufsichtsweg ergehen läßt, sind auf abgesondertem Blatt auszufertigen und an den Vorsteher des nachgeordneten Gerichtes zu leiten; bei diesem sind sie in das Jv-Register einzutragen, wenn die Ausstellung eine bestimmte Person betrifft auch in deren Personalakt zu vermerken.
 (4) Gesuche um Entschädigung für Untersuchungshaft oder wegen ungerechtfertigter Verurteilung und die zugehörigen Aufträge sind nicht zum Akte der Strafsache zu nehmen, sondern als Jv-Sache zu behandeln.
 (5) Geschäftsstücke, welche die Anlegung eines Grundbuches oder die Ergänzung eines Grundbuches durch Eintragung einer bisher noch nicht verbücherten Liegenschaft betreffen, sind beim Grundbuchsgerichte (§ 65 AllgGAG.) und beim Oberlandesgerichte (§ 35 AllgGAG.) Nc-, beim Gerichtshof I. Instanz (§ 30 AllgGAG.) aber Jv-Sache.
 (6) Die Strafsachen der Grundverkehrskommissionen und Mietkommissionen sind in I. und II. Instanz Jv-Sache (Verwaltungsstrafverfahren), auch wenn der Vorsitzende der Kommission nicht der Gerichtsvorsteher ist.
-(7) Jv-Sachen sind endlich die Überbeglaubigungen bei den Gerichtshöfen (§ 430). Eine Eintragung in das Jv-Register ist aber nur zu machen, wenn um die Überbeglaubigung schriftlich angesucht wird. Bei mündlichem Ansuchen wird die Überbeglaubigung in keinem Geschäftsbehelfe verzeichnet.
+(7) Jv-Sachen sind auch die Überbeglaubigungen bei den Gerichtshöfen (§ 430). Die Eintragung in das Jv-Register ist ohne Rücksicht darauf vorzunehmen, ob um eine Überbeglaubigung schriftlich oder mündlich angesucht wird.
 
 ## § 512
 <!-- {"label":"§ 512","id":"NOR12004357","since":"1953-01-01"} -->
