@@ -360,9 +360,10 @@ Verfahrensbestimmungen.
 (6) Mit der Vollziehung dieses Bundesgesetzes sind der Bundesminister für Arbeit und Soziales und die beteiligten Bundesminister betraut.
 
 ## § 19
-<!-- {"label":"§ 19","id":"NOR12106923","since":"1993-01-13","amended_by":"BGBl. Nr. 17/1993"} -->
+<!-- {"label":"§ 19","id":"NOR12108764","since":"1994-04-29","amended_by":"BGBl. Nr. 314/1994"} -->
 
-§ 19. Der Abs. 5 des § 11 und der Abs. 2 des § 11a in der Fassung des Bundesgesetzes BGBl. Nr. 17/1993 treten mit 1. Jänner 1993 in Kraft.
+§ 19. (1) Der Abs. 5 des § 11 und der Abs. 2 des § 11a in der Fassung des Bundesgesetzes BGBl. Nr. 17/1993 treten mit 1. Jänner 1993 in Kraft.
+(2) § 6 Abs. 4 in der Fassung des Bundesgesetzes BGBl. Nr. 314/1994 tritt mit 1. Juli 1994 in Kraft.
 
 ## Art. 1
 <!-- {"label":"Art. 1","id":"NOR12161947","since":"1947-09-02"} -->
