@@ -2739,7 +2739,7 @@ Die Bestimmungen der §§. 283 bis 287 haben für die Verwendung des Erlöses si
 § 289. Gegen Beschlüsse, durch die die Verwahrung bewilligt wird, ist kein Rekurs zulässig.
 
 ## § 290
-<!-- {"label":"§ 290","id":"NOR12037741","since":"1995-01-01","amended_by":"BGBl. Nr. 624/1994"} -->
+<!-- {"label":"§ 290","id":"NOR40022433","since":"2001-08-08","amended_by":"BGBl. I Nr. 103/2001"} -->
 
 Zweite Abtheilung.
 Exekution auf Geldforderungen.
@@ -2754,7 +2754,7 @@ Unpfändbare Forderungen.
 - 7. Leistungen aus dem Unterstützungsfonds und besondere Unterstützungen nach den Sozialversicherungsgesetzen;
 - 8. gesetzliche Beihilfen zur Zahlung des Mietzinses oder zur Deckung des sonstigen Wohnungsaufwands;
 - 9. gesetzliche Familienbeihilfe einschließlich Familienzuschlag und Schulfahrtbeihilfe sowie der Unterhaltsabsetzbetrag;
-- 10. gesetzliche Leistungen, die aus Anlaß der Geburt eines Kindes zu gewähren sind, soweit sie nicht unter § 290a Abs. 1 Z 6 fallen, insbesondere das Karenzurlaubsgeld, die Karenzurlaubshilfe, die Teilzeitbeihilfe, die Sondernotstandshilfe und das Sonderkarenzurlaubsgeld sowie die Geburtenbeihilfe und die Sonderzahlung zur Geburtenbeihilfe;
+- 10. gesetzliche Leistungen, die aus Anlaß der Geburt eines Kindes zu gewähren sind, soweit sie nicht unter § 290a Abs. 1 Z 6 fallen, insbesondere das Kinderbetreuungsgeld, das Karenzurlaubsgeld, die Karenzurlaubshilfe, die Teilzeitbeihilfe, die Sondernotstandshilfe und das Sonderkarenzurlaubsgeld sowie die Geburtenbeihilfe und die Sonderzahlung zur Geburtenbeihilfe;
 - 11. Beihilfen und Stipendien, die Schülern und Studenten gewährt werden;
 - 12. (Anm.: aufgehoben durch BGBl. Nr. 624/1994)
 - 13. (Anm.: aufgehoben durch BGBl. Nr. 624/1994)
