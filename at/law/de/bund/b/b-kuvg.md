@@ -2395,6 +2395,13 @@ Die Anwartschaft (Pension) darf das im § 132 Abs. 5 und den darauf beruhenden R
 Schlussbestimmung zum Bundesgesetz BGBl. I Nr. 103/2001
 § 201. Die §§ 1 Abs. 1 Z 18 und 19, 3 Z 3 und 4, 5 Abs. 1 Z 5 und 6 sowie 6 Abs. 1 Z 4 und 5 in der Fassung des Bundesgesetzes BGBl. I Nr. 103/2001 treten mit 1. Jänner 2002 in Kraft.
 
+## § 202
+<!-- {"label":"§ 202","id":"NOR40023310","since":"2001-11-28","amended_by":"BGBl. I Nr. 131/2001"} -->
+
+**Schlussbestimmungen zu Art. 10 des Bundesgesetzes BGBl. I Nr. 131/2001**
+§ 202. (1) Die §§ 171 Abs. 1 und 192 Abs. 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 131/2001 treten mit 1. Jänner 2002 in Kraft.
+(2) § 110 Abs. 1 ASVG in der Fassung des Bundesgesetzes BGBl. I Nr. 131/2001 in Verbindung mit § 30 dieses Bundesgesetzes ist auf alle Schriften und Amtshandlungen anzuwenden, bezüglich deren der Anspruch auf die Gebühr nach dem 31. Dezember 2001 begründet wird.
+
 ## Art. 2
 <!-- {"label":"Art. 2","id":"NOR12161195","since":"1990-07-01"} -->
 
