@@ -27,6 +27,21 @@ verursacht worden sind, nach Maßgabe dieses Bundesgesetzes Entschädigung zu le
 
 § 1a. Der Bund hat ferner für Schäden, die durch eine Schutzimpfung auf Grund der Bestimmungen des Impfgesetzes vom 8. April 1874, deutsches RGBl., S. 31, in der Fassung der Kundmachung GBlÖ. 1939, Nr. 936, ab 27. April 1945 im Bundesgebiet verursacht worden sind, nach Maßgabe dieses Bundesgesetzes Entschädigung zu leisten.
 
+## § 1b
+<!-- {"label":"§ 1b","id":"NOR12131776","since":"1991-08-01","amended_by":"BGBl. Nr. 278/1991"} -->
+
+§ 1b. (1) Der Bund hat ferner für Schäden nach Maßgabe dieses Bundesgesetzes Entschädigung zu leisten, die durch eine Impfung verursacht worden sind, die nach einer gemäß Abs. 2 erlassenen Verordnung zur Abwehr einer Gefahr für den allgemeinen Gesundheitszustand der Bevölkerung im Interesse der Volksgesundheit empfohlen ist.
+(2) Der Bundesminister für Gesundheit, Sport und Konsumentenschutz hat durch Verordnung jene Impfungen zu bezeichnen, die nach dem jeweiligen Stand der medizinischen Wissenschaft zur Abwehr einer Gefahr für den allgemeinen Gesundheitszustand der Bevölkerung im Interesse der Volksgesundheit empfohlen sind.
+(3) Nach Maßgabe dieses Bundesgesetzes ist Entschädigung jedenfalls für Schäden zu leisten, die durch im jeweils ausgestellten Mutter-Kind-Paß genannte Impfungen verursacht worden sind.
+
+## § 2a
+<!-- {"label":"§ 2a","id":"NOR12131778","since":"1991-08-01","amended_by":"BGBl. Nr. 278/1991"} -->
+
+§ 2a. (1) Hat die Schädigung Dauerfolgen nicht bewirkt, gebührt eine Entschädigung im Sinne des § 2 Abs. 1 lit. a und b nur, wenn durch die Impfung eine schwere Körperverletzung im Sinne des § 84 Abs. 1 StGB bewirkt worden ist.
+(2) Die Entschädigung nach Abs. 1 ist grundsätzlich als einmalige pauschalierte Geldleistung im Betrag von 10 000 Schilling zu leisten. Dieser Betrag erhöht sich für jeden Tag, an dem beim Geschädigten Anstaltsbedürftigkeit gegeben war, um ein Dreißigstel der Pflegezulage der höchsten Stufe.
+(3) Eine über den im Abs. 2 genannten Betrag hinausgehende Entschädigung setzt voraus, daß der Geschädigte den Pauschalbetrag übersteigende Kosten im Sinne des § 2 Abs. 1 lit. a und b nachweist.
+(4) Eine Entschädigung nach Abs. 2 oder 3 steht einer Entschädigung für später hervorkommende Dauerfolgen nicht entgegen und ist auf eine solche nicht anzurechnen.
+
 ## § 4
 <!-- {"label":"§ 4","id":"NOR12131780","since":"1973-08-01"} -->
 
