@@ -224,7 +224,7 @@ Wien ! I ! I ! - 3) ! I ! - 3)
 (3) Die Dienstzulage für die Leiter der im § 2 Abs. 5 genannten Schulen wird um 15 vH erhöht.
 
 ## § 4
-<!-- {"label":"§ 4","id":"NOR12115075","since":"1998-09-01","amended_by":"BGBl. II Nr. 339/1998"} -->
+<!-- {"label":"§ 4","id":"NOR12117246","since":"1999-09-01","amended_by":"BGBl. II Nr. 193/1999"} -->
 
 § 4. Für die Einreihung der Schulen in die Dienstzulagengruppen gelten folgende weitere Bestimmungen:
 - 1. Sind einer mittleren oder höheren Schule eine oder mehrere Volks-, Haupt- oder Sonderschulklassen, Klassen der Polytechnischen Schulen, Berufsschulklassen, Kindergarten- oder Sonderkindergartenabteilungen oder Hort- oder Sonderhortabteilungen eingegliedert, so ist jede solche Klasse oder Abteilung als eine halbe Klasse der mittleren beziehungsweise höheren Schule zu zählen, wobei ein Bruchteil auf die nächstfolgende ganze Zahl zu erhöhen ist.
@@ -237,6 +237,7 @@ Wien ! I ! I ! - 3) ! I ! - 3)
 - 8. An Berufsschulen, berufsbildenden mittleren und höheren Schulen sind auch die für den praktischen Unterricht in Verwendung stehenden organisationsmäßig vorgesehenen Werkstätten, Laboratorien und gleichgearteten Einrichtungen als Klassen zu zählen.
 - 9. An lehrgangsmäßigen und saisonmäßigen Berufsschulen entspricht jede Klasse eines solchen Lehrganges einer Klasse, die an einer ganzjährigen Berufsschule während des ganzen Schuljahres geführt wird.
 - 10. An ganztägigen Schulformen ist neben der Klassenanzahl die Anzahl der Gruppen des Betreuungsteiles zu berücksichtigen, wobei jede Gruppe des Betreuungsteiles als eine halbe Klasse gilt. Ein Bruchteil ist dabei auf die nächstfolgende ganze Zahl zu erhöhen. Ist die Anzahl der Gruppen des Betreuungsteiles innerhalb einer Woche nicht an jedem Tag gleich groß, ist von der durchschnittlichen Anzahl der Gruppen des Betreuungsteiles in der Woche auszugehen.
+- 11. Im Zuständigkeitsbereich eines Sonderpädagogischen Zentrums (§ 27a des Schulorganisationsgesetzes) sind je zehn betreute Kinder mit sonderpädagogischem Förderbedarf in allgemeinbildenden Pflichtschulen oder Unterstufen der allgemeinbildenden höheren Schulen als eine Klasse der Sonderschule, die als Sonderpädagogisches Zentrum festgelegt ist, zu zählen.
 
 ## § 5
 <!-- {"label":"§ 5","id":"NOR12098108","since":"1976-09-01","amended_by":"BGBl. Nr. 503/1977"} -->
