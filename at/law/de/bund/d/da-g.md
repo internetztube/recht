@@ -1,0 +1,190 @@
+---
+title: "Diplomatische Akademie-Gesetz"
+short: "DA-G"
+type: "bundesgesetze"
+first_published: "BGBl. Nr. 178/1996"
+source_id: "10009008"
+country: "at"
+level: "bund"
+language: "de"
+language_status: "official"
+---
+
+# Diplomatische Akademie-Gesetz
+
+## § 1
+<!-- {"label":"§ 1","id":"NOR12111414","since":"1996-07-01"} -->
+
+§ 1. In Wien wird unter der Bezeichnung „Diplomatische Akademie Wien“ („Diplomatische Akademie“) eine Anstalt öffentlichen Rechts errichtet.
+
+## § 7
+<!-- {"label":"§ 7","id":"NOR12111420","since":"1996-07-01"} -->
+
+**Organe**
+§ 7. Die Organe der Diplomatischen Akademie sind
+- 1. das Kuratorium (§§ 8 bis 11),
+- 2. der Direktor (§§ 12 bis 14),
+- 3. die Studienkommission (§§ 18 und 19).
+
+## § 8
+<!-- {"label":"§ 8","id":"NOR12111421","since":"1996-07-01"} -->
+
+**Kuratorium**
+§ 8. (1) Das Kuratorium besteht aus dem Generalsekretär für auswärtige Angelegenheiten als Vorsitzenden und aus zehn weiteren Mitgliedern, die vom Bundesminister für auswärtige Angelegenheiten wie folgt bestellt werden:
+- 1. je ein Mitglied auf Vorschlag des Bundeskanzlers, des Bundesministers für Wissenschaft, Forschung und Kunst und des Bundesministers für Finanzen,
+- 2. zwei Mitglieder auf einvernehmlichen Vorschlag der Länder,
+- 3. drei Mitglieder, die Angehörige des höheren Dienstes im Bundesministerium für auswärtige Angelegenheiten sind, sowie
+- 4. zwei weitere Mitglieder.
+(2) Der Bundesminister für auswärtige Angelegenheiten bestellt auf Vorschlag des Kuratoriums aus dem Kreis seiner Mitglieder einen stellvertretenden Vorsitzenden.
+(3) Für jedes Mitglied des Kuratoriums wird im Verfahren gemäß Abs. 1 und 2 ein Ersatzmitglied bestellt.
+(4) Bei der Auswahl der Kuratoriumsmitglieder und Ersatzmitglieder nach Abs. 1 Z 1, 2 und 3 sind vorzugsweise, nach Z 4 jedenfalls Persönlichkeiten zu berücksichtigen, die über die Lehrbefugnis (venia docendi) oder über eine durch qualifizierte Berufserfahrung nachgewiesene praktische Befähigung zur Erfüllung der Aufgaben der Diplomatischen Akademie verfügen.
+(5) Die Mitglieder nach Abs. 1 Z 2 sind vorzugsweise aus dem Kreis jener Länder zu bestellen, die Beiträge für die Stiftung „Stipendienfonds der Diplomatischen Akademie“ leisten.
+(6) Die Tätigkeit im Kuratorium wird ehrenamtlich ausgeübt.
+
+## § 9
+<!-- {"label":"§ 9","id":"NOR12111422","since":"1996-07-01"} -->
+
+§ 9. (1) Das Kuratorium hat mit einer Mehrheit von zwei Drittel der Stimmen eine Geschäftsordnung zu beschließen, die das Tätigwerden und Zusammenwirken der Organe der Diplomatischen Akademie in Erfüllung ihrer Aufgaben festlegt. Diese Geschäftsordnung bedarf der Genehmigung des Bundesministers für auswärtige Angelegenheiten.
+(2) Das Kuratorium kann durch Ausschüsse seiner Mitglieder tätig werden. Diese Ausschüsse bereiten die Beschlüsse des Kuratoriums vor und überwachen deren Durchführung.
+(3) Die Funktionsperiode des Kuratoriums beträgt sechs Jahre vom Tage seines ersten Zusammentretens an gerechnet, jedenfalls aber bis zu dem Tag, an dem das neu bestellte Kuratorium zusammentritt. Im Falle des vorzeitigen Ausscheidens eines Mitglieds oder Ersatzmitglieds ist ein neues Mitglied bzw. Ersatzmitglied für den Rest der Funktionsperiode nach dem Verfahren gemäß § 8 Abs. 1 zu bestellen. Mitglieder des Kuratoriums können wegen gröblicher Verletzung der von ihnen übernommenen Aufgaben, Verzicht oder längerfristiger Verhinderung abberufen werden.
+(4) Das Kuratorium hat mindestens zweimal jährlich eine ordentliche Sitzung abzuhalten. Die Sitzungen des Kuratoriums werden von dessen Vorsitzenden unter Einhaltung einer zweiwöchigen Frist einberufen. Der Vorsitzende hat das Kuratorium unverzüglich einzuberufen, wenn dies von einem Drittel seiner Mitglieder oder vom Direktor schriftlich und unter Beifügung des Entwurfes einer Tagesordnung verlangt wird. Der Direktor und der stellvertretende Direktor sowie die Ersatzmitglieder sind von der Einberufung einer Sitzung des Kuratoriums zu verständigen und zur Teilnahme ohne Stimmrecht berechtigt. Der Direktor und der stellvertretende Direktor sind zur Teilnahme verpflichtet, wenn das Kuratorium dies verlangt.
+
+## § 10
+<!-- {"label":"§ 10","id":"NOR12111423","since":"1996-07-01"} -->
+
+§ 10. (1) Dem Kuratorium obliegt:
+- 1. die Beschlußfassung über das vom Direktor für jedes Geschäftsjahr zu erstellende Jahresbudget inklusive eines Finanz- und Investitionsplans, der insbesondere die geplanten Investitions- und Kreditvorhaben, den Erwerb von Liegenschaften und Anmietungen, Vorhaben, die eine dauernde oder mehrjährige Belastung der Anstalt zum Gegenstand haben, sowie geplante Verfügungen betreffend das Anstaltsvermögen zu umfassen hat,
+- 2. die Festsetzung von Richtlinien und Wertgrenzen für die Genehmigung der Vorhaben gemäß Z 1,
+- 3. die Bestellung eines Wirtschaftsprüfers aus dem Kreis der in Österreich zugelassenen beeideten Wirtschafts- und Steuerberater,
+- 4. die Genehmigung des Rechnungsabschlusses sowie die Entlastung des Direktors,
+- 5. die Festsetzung von Richtlinien über die Dienst- und Werkverträge des Personals insbesondere hinsichtlich der Bemessung der Gehälter des Direktors, des stellvertretenden Direktors, der hauptberuflich Vortragenden und des sonstigen Personals, sowie der Honorare für nebenberuflich Vortragende,
+- 6. die Festsetzung von Richtlinien für Studiengebühren für Lehrgänge und Veranstaltungen gemäß § 4 Abs. 1, der Entgelte für die Unterbringung und Verpflegung, sowie die Festsetzung von Voraussetzungen, unter denen eine teilweise oder gänzliche Befreiung davon vorgesehen werden kann,
+- 7. die öffentliche Ausschreibung des Postens des Direktors und des stellvertretenden Direktors und jeweils die Erstellung eines Dreiervorschlags,
+- 8. die Bestellung eines Mitglieds des Kuratoriums zum Mitglied der Studienkommission,
+- 9. die Entscheidung über Angelegenheiten, die es seiner Zustimmung unterwirft.
+(2) Das Kuratorium trifft seine Beschlüsse mit einfacher Mehrheit bei Anwesenheit von mindestens der Hälfte seiner Mitglieder. Bei gleichzeitiger Anwesenheit eines Mitglieds und seines Ersatzmitglieds ist nur das Mitglied zur Stimmabgabe berechtigt.
+(3) Die Beschlüsse des Kuratoriums gemäß Abs. 1 Z 1, 2, 4, 5 und 6 bedürfen der Genehmigung des Bundesministers für auswärtige Angelegenheiten im Einvernehmen mit dem Bundesminister für Finanzen.
+
+## § 11
+<!-- {"label":"§ 11","id":"NOR12111424","since":"1996-07-01"} -->
+
+§ 11. Das Kuratorium ist in folgenden Angelegenheiten zu hören:
+- 1. bei der Festlegung der Lehrpläne für Studien gemäß § 4 Abs. 1 Z 1 und 2,
+- 2. bei der Festlegung von Richtlinien über die Zulassung zu und den Abschluß von Studien sowie über die Feststellung der Studienerfolge gemäß § 4 Abs. 1,
+- 3. bei der Bestellung und Abberufung der hauptberuflich Vortragenden,
+- 4. bei einer Weiterbestellung oder vorzeitigen Abberufung des Direktors oder des stellvertretenden Direktors.
+
+## § 12
+<!-- {"label":"§ 12","id":"NOR12111425","since":"1996-07-01"} -->
+
+**Direktor**
+§ 12. Der Direktor leitet die Diplomatische Akademie. Er wird von einem stellvertretenden Direktor unterstützt und vertreten.
+
+## § 13
+<!-- {"label":"§ 13","id":"NOR12111426","since":"1996-07-01"} -->
+
+§ 13. (1) Der Direktor und der stellvertretende Direktor werden nach öffentlicher Ausschreibung gemäß § 10 Abs. 1 Z 7 vom Bundesminister für auswärtige Angelegenheiten für vier Jahre bestellt. Eine einmalige Weiterbestellung ist ohne öffentliche Ausschreibung zulässig. Bei vorzeitiger Abberufung des Direktors oder des stellvertretenden Direktors wegen gröblicher Verletzung der Dienstpflichten, Verzicht oder längerfristiger Dienstverhinderung ist das Kuratorium anzuhören.
+(2) Zum Direktor und zum stellvertretenden Direktor können Personen bestellt werden, die neben einer entsprechenden Qualifikation in einer Leitungsfunktion in mindestens einem der Fachbereiche der Diplomatischen Akademie
+- 1. die Lehrbefugnis (venia docendi) an einer in- oder ausländischen Universität besitzen oder
+- 2. über eine qualifizierte Berufserfahrung in Theorie und Praxis verfügen.
+(3) Die Dienstverträge mit dem Direktor und dem stellvertretenden Direktor werden vom Vorsitzenden des Kuratoriums im Namen der Diplomatischen Akademie abgeschlossen.
+
+## § 14
+<!-- {"label":"§ 14","id":"NOR12111427","since":"1996-07-01"} -->
+
+§ 14. Der Direktor ist für die Durchführung aller Aufgaben der Diplomatischen Akademie zuständig, für die nach diesem Gesetz nicht ausdrücklich ein anderes Organ der Diplomatischen Akademie zuständig ist, insbesondere für
+- 1. die Einrichtung der Lehrgänge und Höheren Lehrgänge,
+- 2. die Erstellung von Lehrplänen nach Anhörung des Kuratoriums gemäß § 11 Z 1,
+- 3. die Erstellung von Richtlinien über die Zulassung zu und den Ausschluß von Studien sowie über die Feststellung des Erfolges bei Studien gemäß § 4 Abs. 1,
+- 4. die Erstattung von Vorschlägen bezüglich jener Angelegenheiten, die vom Kuratorium zu besorgen oder zu genehmigen sind, mit Ausnahme der Erstellung des Dreiervorschlages gemäß § 10 Abs. 1 Z 7,
+- 5. die Bestellung und Abberufung des wissenschaftlichen und sonstigen Personals sowie der hauptberuflich Vortragenden nach Anhörung des Kuratoriums gemäß § 11 Z 3.
+
+## § 21
+<!-- {"label":"§ 21","id":"NOR12111434","since":"1996-07-01"} -->
+
+**Finanzierung**
+§ 21. (1) Der Bund ist Erhalter der Diplomatischen Akademie.
+(2) Die Diplomatische Akademie bestreitet ihre Ausgaben
+- 1. aus Zuwendungen des Bundes nach Maßgabe der jeweils geltenden finanzgesetzlichen Ermächtigung,
+- 2. aus Studiengebühren,
+- 3. aus Entgelten für die Unterbringung und Verpflegung,
+- 4. aus Spenden und Zuwendungen aus privaten und öffentlichen Mitteln,
+- 5. aus sonstigen Einnahmen.
+
+## § 22
+<!-- {"label":"§ 22","id":"NOR12111435","since":"1996-07-01"} -->
+
+**Gebarung und Rechnungslegung**
+§ 22. (1) Die Diplomatische Akademie besorgt ihre Gebarung und Rechnungslegung nach den Grundsätzen eines ordentlichen Kaufmannes. Sie ist nach betriebswirtschaftlichen Grundsätzen zu führen.
+(2) Der Direktor hat bis längstens 31. Mai eines jeden Jahres das Jahresbudget und einen Geschäftsbericht über das abgelaufene Geschäftsjahr sowie den von einem Wirtschaftsprüfer überprüften Rechnungsabschluß dem Kuratorium vorzulegen. Das Geschäftsjahr fällt mit dem Kalenderjahr zusammen.
+(3) Die Gebarung der Diplomatischen Akademie unterliegt der Prüfung durch den Rechnungshof.
+
+## § 23
+<!-- {"label":"§ 23","id":"NOR12111436","since":"1996-07-01"} -->
+
+**Vermögensübertragung**
+§ 23. Der Bundesminister für Finanzen hat im Einvernehmen mit dem Bundesminister für auswärtige Angelegenheiten das bisher im Eigentum des Bundes gestandene, der Diplomatischen Akademie gewidmete bewegliche Vermögen einschließlich Forderungen und Verbindlichkeiten in das Eigentum der Anstalt zu übertragen.
+
+## § 24
+<!-- {"label":"§ 24","id":"NOR12111437","since":"1996-07-01"} -->
+
+§ 24. Die Diplomatische Akademie gilt abgabenrechtlich als Körperschaft öffentlichen Rechts und nicht als Betrieb gewerblicher Art.
+
+## § 25
+<!-- {"label":"§ 25","id":"NOR12111438","since":"1996-07-01"} -->
+
+§ 25. Durch Rechtsgeschäfte unter Lebenden oder von Todes wegen errichtete Stipendien sind von der Diplomatischen Akademie der Stiftung „Stipendienfonds der Diplomatischen Akademie“ zu übertragen.
+
+## § 26
+<!-- {"label":"§ 26","id":"NOR12111439","since":"1996-07-01"} -->
+
+**Aufsicht**
+§ 26. (1) Die Organe der Diplomatischen Akademie unterliegen der Aufsicht des Bundesministers für auswärtige Angelegenheiten. Diese Aufsicht umfaßt die Sorge für die Gesetzmäßigkeit der Führung der Geschäfte und die Aufrechterhaltung der ordnungsgemäßen Erfüllung der Aufgaben sowie die Kontrolle der Gebarung der Diplomatischen Akademie.
+(2) Der Bundesminister für auswärtige Angelegenheiten hat Beschlüsse oder Entscheidungen von Organen der Diplomatischen Akademie aufzuheben sowie bei den seinem Genehmigungsvorbehalt gemäß § 10 Abs. 3 unterliegenden Beschlüssen die Genehmigung zu verweigern oder ihre Durchführung zu untersagen, wenn sie
+- 1. von einem unzuständigen Organ herrühren,
+- 2. in Widerspruch zu geltenden Bundesgesetzen, Verordnungen einer Bundesbehörde oder zu den Verfahrensvorschriften dieses Gesetzes stehen,
+- 3. wegen der finanziellen Auswirkungen nicht durchführbar sind.
+
+## § 27
+<!-- {"label":"§ 27","id":"NOR12111440","since":"1996-07-01"} -->
+
+**Übergangsbestimmungen und Vollziehung**
+§ 27. (1) Die §§ 1, 7, 8, 9, 10, 11, 12, 13, 14, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30, 31, 32, 33 und 34 dieses Bundesgesetzes treten am 1. Juli 1996 in Kraft.
+(2) Die §§ 2, 3, 4, 5, 6, 15, 16, 17, 18, 19 und 20 treten am 1. Jänner 1997 in Kraft.
+
+## § 28
+<!-- {"label":"§ 28","id":"NOR12111441","since":"1996-07-01"} -->
+
+§ 28. Das Bundesgesetz über die Diplomatische Akademie, BGBl. Nr. 135/1979 („Akademiegesetz“), tritt mit 31. Dezember 1996 außer Kraft.
+
+## § 29
+<!-- {"label":"§ 29","id":"NOR12111442","since":"1996-07-01"} -->
+
+§ 29. Die Vertragsbediensteten des Bundes werden mit ihren zum 30. Juni 1996 bestehenden Rechten dienst- und besoldungsrechtlicher Art Arbeitnehmer der Diplomatischen Akademie im Sinn dieses Gesetzes.
+
+## § 30
+<!-- {"label":"§ 30","id":"NOR12111443","since":"1996-07-01"} -->
+
+§ 30. (1) Auf Teilnehmer und Teilnehmerinnen, die ihr Studium vor Inkrafttreten dieses Bundesgesetzes begonnen haben, sind die §§ 2 bis 4, 16 und 17 des Akademiegesetzes bis zum Abschluß ihrer Studien anzuwenden.
+(2) Die Durchführung dieser Studien hat durch die mit dem vorliegenden Bundesgesetz errichtete Diplomatische Akademie zu erfolgen.
+(3) Die nach dem Akademiegesetz für das Studienjahr 1995/1996 gewählte Hörer- und Hörerinnenvertretung bleibt bis zum Ende dieses Studienjahres bestehen und nimmt die ihr nach dem Akademiegesetz zukommenden Aufgaben gegenüber den Organen der mit diesem Bundesgesetz errichteten Diplomatischen Akademie wahr. Im Studienjahr 1996/97 wird die Hörer- und Hörerinnenvertretung nach den Bestimmungen des Akademiegesetzes gebildet und nimmt die ihr nach dem Akademiegesetz zukommenden Aufgaben gegenüber den Organen der mit diesem Bundesgesetz errichteten Diplomatischen Akademie wahr.
+
+## § 31
+<!-- {"label":"§ 31","id":"NOR12111444","since":"1996-07-01"} -->
+
+§ 31. Die gemäß § 23 in das Eigentum der Diplomatischen Akademie übergeführten Vermögenswerte stehen den gemäß § 30 weitergeführten Lehrgängen bis zum 1. Jänner 1997 unentgeltlich zur Verfügung.
+
+## § 32
+<!-- {"label":"§ 32","id":"NOR12111445","since":"1996-07-01"} -->
+
+§ 32. Bis zur Arbeitsaufnahme der in § 7 genannten Organe werden die mit dem jeweiligen Inkrafttreten der Bestimmungen dieses Gesetzes zu besorgenden Aufgaben von den durch das Akademiegesetz eingerichteten Organen wahrgenommen.
+
+## § 33
+<!-- {"label":"§ 33","id":"NOR12111446","since":"1996-07-01"} -->
+
+§ 33. Soweit in diesem Bundesgesetz auf Bestimmungen anderer Bundesgesetze verwiesen wird, sind diese in ihrer jeweils geltenden Fassung anzuwenden.
+
+## § 34
+<!-- {"label":"§ 34","id":"NOR12111447","since":"1996-07-01"} -->
+
+§ 34. Mit der Vollziehung dieses Bundesgesetzes ist der Bundesminister für auswärtige Angelegenheiten, hinsichtlich § 4 Abs. 3 im Einvernehmen mit dem Bundesminister für Wissenschaft, Forschung und Kunst betraut. Mit der Vollziehung von § 23 ist der Bundesminister für Finanzen im Einvernehmen mit dem Bundesminister für auswärtige Angelegenheiten betraut. Mit der Vollziehung von § 24 ist der Bundesminister für Finanzen betraut. Mit der Vollziehung von § 17 Abs. 2 ist der Bundesminister für auswärtige Angelegenheiten im Einvernehmen mit dem Bundeskanzler und dem Bundesminister für Finanzen betraut.
