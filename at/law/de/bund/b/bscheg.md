@@ -178,3 +178,9 @@ Die von einem Arbeitnehmer in der Sommerperiode für eine Entschädigung gemäß
 - 2. ein Verwaltungskostenbeitrag von 9,6 Millionen Schilling, fällig in acht monatlichen Teilbeträgen beginnend am 25. April 1996.
 (6) Abweichend von § 12 Abs. 3 und 7 gilt für das Jahr 1996, daß das Arbeitsmarktservice aus den Beiträgen der Monate Jänner bis April 1996 eine Rücklage zu bilden hat. Die Rücklage dient der Bedeckung von Rückerstattungen für den Zeitraum bis 1. Mai 1996. Nach dem endgültigen Abschluß dieser Verfahren ist die Rücklage aufzulösen und eine allenfalls verbleibende Summe an die Bauarbeiter-Urlaubs- und Abfertigungskasse zu überweisen.
 (7) Insoweit im Jahre 1996 die Schlechtwetterentschädigungsbeiträge (§ 12 Abs. 1) zur Deckung des Aufwandes nicht ausreichen, ist abweichend von § 12 Abs. 3 und 7 ein Beitrag aus der Gebarung Arbeitsmarktpolitik (§ 1 des Arbeitsmarktpolitik-Finanzierungsgesetzes, BGBl. Nr. 315/1994) zu leisten.
+
+## § 19
+<!-- {"label":"§ 19","id":"NOR40028083","since":"1998-08-15","amended_by":"BGBl. I Nr. 113/1998"} -->
+
+§ 19. (1) § 12 Abs. 5 in der Fassung des Bundesgesetzes BGBl. I Nr. 113/1998 tritt mit 1. Juli 1998 in Kraft. Für das Kalenderjahr 1998 ist der Pauschalbetrag gemäß § 12 Abs. 5 letzter Satz gesondert unter Berücksichtigung bereits einbehaltener Einhebungsvergütungen festzusetzen.
+(2) § 1 Abs. 5 und § 12 Abs. 4 in der Fassung des Bundesgesetzes BGBl. I Nr. 113/1998 treten mit 1. August 1998 in Kraft.
