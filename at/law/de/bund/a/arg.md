@@ -460,7 +460,7 @@ Weitergelten von Rechtsvorschriften
 § 32a. Soweit in diesem Bundesgesetz auf andere Bundesgesetze verwiesen wird, sind diese in ihrer jeweils geltenden Fassung anzuwenden.
 
 ## § 33
-<!-- {"label":"§ 33","id":"NOR12113683","since":"1997-04-25","amended_by":"BGBl. I Nr. 46/1997"} -->
+<!-- {"label":"§ 33","id":"NOR12117229","since":"1999-06-25","amended_by":"BGBl. I Nr. 88/1999"} -->
 
 Inkrafttreten
 § 33. (1) Dieses Bundesgesetz tritt mit 1. Juli 1984 in Kraft.
@@ -469,6 +469,7 @@ Inkrafttreten
 (1c) § 13a in der Fassung des Bundesgesetzes BGBl. Nr. 804/1995 tritt mit 1. Dezember 1995 in Kraft. Mit diesem Tag tritt auch § 7a außer Kraft.
 (1d) § 1 Abs. 2 Z 7 in der Fassung des Bundesgesetzes BGBl. Nr. 410/1996 tritt mit 1. Juli 1996 in Kraft.
 (1e) § 3 Abs. 4, § 6a, § 10a, § 12a, § 22a Abs. 1a, § 27 Abs. 1 und § 32a in der Fassung des Bundesgesetzes, BGBl. I Nr. 46/1997, treten mit 1. Mai 1997 in Kraft.
+(1f) § 21 Abs. 1, 3 und 4 und § 27 Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 88/1999 treten mit 1. Jänner 2000 in Kraft.
 (2) Verordnungen auf Grund dieses Bundesgesetzes können bereits von dem seiner Kundmachung folgenden Tag an erlassen werden. Diese Verordnungen dürfen frühestens mit dem im Abs. 1 bezeichneten Tag in Kraft gesetzt werden.
 
 ## § 34

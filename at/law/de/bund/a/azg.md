@@ -638,7 +638,7 @@ S. 415/1944.
 - 3. Die durch Bescheid des Bundesministers für Arbeit, Gesundheit und Soziales gemäß § 17 Abs. 4 in der Fassung vor den Änderungen durch das Bundesgesetz BGBl. I Nr. 46/1997 zugelassenen Nachweise gelten als geeigneter Nachweis im Sinne des § 17 Abs. 4. Eine Übermittlung an das Arbeitsinspektorat gemäß § 17 Abs. 4 vierter Satz kann entfallen.
 
 ## § 33
-<!-- {"label":"§ 33","id":"NOR12113723","since":"1997-04-25","amended_by":"BGBl. I Nr. 46/1997"} -->
+<!-- {"label":"§ 33","id":"NOR12117226","since":"1999-06-25","amended_by":"BGBl. I Nr. 88/1999"} -->
 
 Inkrafttreten und Vollziehung
 § 33. (1) Dieses Bundesgesetz tritt, soweit im folgenden nicht anderes bestimmt wird, am 5. Jänner 1970 in Kraft.
@@ -648,9 +648,10 @@ Inkrafttreten und Vollziehung
 (1d) Die §§ 3 Abs. 1, 4 Abs. 1 bis 6, 8 und 9, 4a, 4b, 4c, 5, 5a, 6 Abs. 1 und 1a, 8 Abs. 5, 9, 12 Abs. 2a und 2b, 13, 14, 15, 15a bis 15e, 16, 17 Abs. 1, 2, 5, 6 und Überschrift, 18 Abs. 1 und 2, 19 Abs. 3, 20 Abs. 1 erster Halbsatz, 25, 26, 27 Abs. 2, 28, 32a, 32b, 32c und 33 Abs. 2, in der Fassung des Bundesgesetzes BGBl. Nr. 446/1994 treten mit 1. Juli 1994 in Kraft. Mit diesem Tag tritt auch § 19 Abs. 4 außer Kraft. Verordnungen gemäß § 15e können bereits vor diesem Zeitpunkt erlassen werden, sie treten jedoch frühestens gemeinsam mit § 15e in Kraft.
 (1e) § 24 in der Fassung des Bundesgesetzes BGBl. Nr. 446/1994 tritt mit 1. Jänner 1995 in Kraft.
 (1f) § 4 Abs. 8 und 9 in der Fassung des Bundesgesetzes BGBl. Nr. 417/1996 tritt mit 1. Juli 1996 in Kraft.
-(1g) § 1 Abs. 2 Z 10 und 11, § 9 Abs. 2 und 3, § 20 Abs. 1, § 23, § 27 Abs. 2, § 28 Abs. 1 Z 1, 2 und 7, § 29 Abs. 2 und § 32b in der Fassung des Bundesgesetzes BGBl. I Nr. 8/1997 treten mit 1. Jänner 1997 in Kraft. § 19 tritt mit Ablauf des 31. Dezember 1996 außer Kraft.
+(1g) § 1 Abs. 2 Z 9 und 10, § 9 Abs. 2 und 3, § 20 Abs. 1, § 23, § 27 Abs. 2, § 28 Abs. 1 Z 1, 2 und 7, § 29 Abs. 2 und § 32b in der Fassung des Bundesgesetzes BGBl. I Nr. 8/1997 treten mit 1. Jänner 1997 in Kraft. § 19 tritt mit Ablauf des 31. Dezember 1996 außer Kraft.
 (1h) § 1 Abs. 2 Z 2, 3 und 5, § 4, § 4a, § 5, § 5a Abs. 4, § 6 Abs. 1 und 1a, § 7 Abs. 2 bis 6, § 8 Abs. 2 und 4, § 9 Abs. 1 bis 3, § 10, § 11 Abs. 1 und 5, § 12 Abs. 1, 2 und 2b, § 14, § 14a, § 15, § 16, § 17 Abs. 4, § 18 Abs. 1, § 19b Abs. 3 und 4, §§ 19c bis 19g, § 20 Abs. 1, § 20a, § 20b, § 26 Abs. 1 und 7, § 27, § 28 Abs. 1, Abs. 1a Z 3 und 10, Abs. 1b Z 1, § 32a, § 32b und § 32c, in der Fassung des Bundesgesetzes BGBl. I Nr. 46/1997, treten mit 1. Mai 1997 in Kraft. Mit diesem Zeitpunkt treten § 28 Abs. 1a Z 11 und § 32 außer Kraft.
 (1i) § 9 Abs. 4 und 5, in der Fassung des Bundesgesetzes BGBl. I Nr. 46/1997, treten mit 1. Jänner 1998 in Kraft.
+(1j) § 9 Abs. 2, 3 und 5, § 19a, § 20 Abs. 1, § 27 Abs. 4 und § 28 Abs. 1 Z 1 bis 8, in der Fassung des Bundesgesetzes BGBl. I Nr. 88/1999 treten mit 1. Jänner 2000 in Kraft.
 (2) Die Bestimmung des § 12 Abs. 3 betreffend die ununterbrochene Wochenruhe tritt mit der gemäß § 12 Abs. 4 zu erlassenden Verordnung in Kraft.
 (3) (Anm.: aufgehoben durch BGBl. I Nr. 46/1997)
 (4) Mit der Vollziehung dieses Bundesgesetzes sind betraut:
