@@ -13,28 +13,28 @@ language_status: "official"
 # Arbeitsruhegesetz
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR40051225","since":"2004-05-01","amended_by":"BGBl. I Nr. 30/2004"} -->
+<!-- {"label":"§ 1","id":"NOR40060438","since":"2005-01-01","amended_by":"BGBl. I Nr. 159/2004"} -->
 
-1. ABSCHNITT
-Geltungsbereich
-§ 1. (1) Dieses Bundesgesetz gilt für Arbeitnehmer aller Art, soweit im folgenden nicht anderes bestimmt wird.
+**1. ABSCHNITT**
+**Geltungsbereich**
+§1. (1) Dieses Bundesgesetz gilt für Arbeitnehmer aller Art, soweit im folgenden nicht anderes bestimmt wird.
 (2) Ausgenommen sind:
 - 1. Arbeitnehmer, die in einem Arbeitsverhältnis zu einer Gebietskörperschaft oder zu einem Gemeindeverband stehen, soweit sie nicht
   - a) in Betrieben eines Landes, einer Gemeinde oder eines Gemeindeverbandes beschäftigt sind,
   - b) in Betrieben des Bundes beschäftigt sind;
-- 2. Arbeitnehmer von Kraftfahrlinienunternehmungen im Sinne des Kraftfahrliniengesetzes (KfLG), BGBl. I Nr. 203/1999, soweit für diese Arbeitnehmer zwingende dienstrechtliche Vorschriften über die wöchentliche Ruhezeit gelten;
-- 3. fliegendes Personal von Luftverkehrsunternehmen im Sinne des § 101 Luftfahrtgesetz, BGBl. Nr. 253/1957, soweit diese Unternehmen im internationalen Verkehr tätig sind und für das in diesen Unternehmen beschäftigte fliegende Personal kollektivvertragliche Regelungen über die wöchentliche Ruhezeit gelten;
-- 4. Lehr- und Erziehungskräfte an Unterrichts- und Erziehungsanstalten, soweit sie nicht bereits unter Z 1 fallen;
+- 2. Arbeitnehmer von Kraftfahrlinienunternehmungen im Sinne des Kraftfahrliniengesetzes (KfLG), BGBl.I Nr.203/1999, soweit für diese Arbeitnehmer zwingende dienstrechtliche Vorschriften über die wöchentliche Ruhezeit gelten;
+- 3. (Anm.: aufgehoben durch BGBl.I Nr.159/2004)
+- 4. Lehr- und Erziehungskräfte an Unterrichts- und Erziehungsanstalten, soweit sie nicht bereits unter Z1 fallen;
 - 5. leitende Angestellte, denen maßgebliche Führungsaufgaben selbstverantwortlich übertragen sind;
 - 6. Arbeitnehmer, für die folgende Vorschriften gelten:
-  - a) das Hausbesorgergesetz, BGBl. Nr. 16/1970;
-  - b) das Hausgehilfen- und Hausangestelltengesetz, BGBl. Nr. 235/1962;
-  - c) das Bundesgesetz über die Beschäftigung von Kindern und Jugendlichen 1987, BGBl. Nr. 599;
-  - d) das Landarbeitsgesetz 1984, BGBl. Nr. 287;
-  - e) das Seeschifffahrtsgesetz, BGBl. Nr. 174/1981, soweit für diese Arbeitnehmer kollektivvertragliche Regelungen entsprechend § 4 des Anhanges der Richtlinie 1999/63/EG gelten;
-- 7. Arbeitnehmer, die dem Bäckereiarbeiter/innengesetz 1996, BGBl. Nr. 410/1996, unterliegen;
-- 8. Arbeitnehmer, die in Theaterbetrieben im Sinne des § 1 Abs. 2 Schauspielergesetz, BGBl. Nr. 441/1922, beschäftigt sind;
-- 9. Heimarbeiter, auf die das Heimarbeitsgesetz 1960, BGBl. Nr. 105/1961, anzuwenden ist.
+  - a) das Hausbesorgergesetz, BGBl. Nr.16/1970;
+  - b) das Hausgehilfen- und Hausangestelltengesetz, BGBl. Nr.235/1962;
+  - c) das Bundesgesetz über die Beschäftigung von Kindern und Jugendlichen 1987, BGBl. Nr.599;
+  - d) das Landarbeitsgesetz1984, BGBl. Nr.287;
+  - e) das Seeschifffahrtsgesetz, BGBl. Nr.174/1981, soweit für diese Arbeitnehmer kollektivvertragliche Regelungen entsprechend §4 des Anhanges der Richtlinie 1999/63/EG gelten;
+- 7. Arbeitnehmer, die dem Bäckereiarbeiter/innengesetz1996, BGBl. Nr.410/1996, unterliegen;
+- 8. Arbeitnehmer, die in Theaterbetrieben im Sinne des §1 Abs.2 Schauspielergesetz, BGBl. Nr.441/1922, beschäftigt sind;
+- 9. Heimarbeiter, auf die das Heimarbeitsgesetz1960, BGBl. Nr.105/1961, anzuwenden ist.
 (3) Auf Arbeitnehmer gesetzlich anerkannter Kirchen und Religionsgesellschaften, die nicht in Betrieben beschäftigt sind, findet dieses Gesetz Anwendung, wenn keine gleichwertige interne Regelung besteht.
 
 ## § 2
@@ -94,13 +94,13 @@ Wochenendruhe
 § 6a. Rufbereitschaft außerhalb der Arbeitszeit darf nur während zwei wöchentlicher Ruhezeiten pro Monat vereinbart werden.
 
 ## § 7
-<!-- {"label":"§ 7","id":"NOR12099994","since":"1990-07-01","amended_by":"BGBl. Nr. 413/1990"} -->
+<!-- {"label":"§ 7","id":"NOR40060439","since":"2005-01-01","amended_by":"BGBl. I Nr. 159/2004"} -->
 
-Feiertagsruhe
+**Feiertagsruhe**
 § 7. (1) Der Arbeitnehmer hat an Feiertagen Anspruch auf eine ununterbrochene Ruhezeit von mindestens 24 Stunden, die frühestens um 0 Uhr und spätestens um 6 Uhr des Feiertages beginnen muß.
 (2) Feiertage im Sinne dieses Bundesgesetzes sind:
 1. Jänner (Neujahr), 6. Jänner (Heilige Drei Könige), Ostermontag, 1. Mai (Staatsfeiertag), Christi Himmelfahrt, Pfingstmontag, Fronleichnam, 15. August (Mariä Himmelfahrt), 26. Oktober (Nationalfeiertag), 1. November (Allerheiligen), 8. Dezember (Mariä Empfängnis), 25. Dezember (Weihnachten), 26. Dezember (Stephanstag).
-(3) Für Angehörige der evangelischen Kirchen AB und HB, der Altkatholischen Kirche und der Methodistenkirche ist auch der Karfreitag ein Feiertag.
+(3) Für Angehörige der evangelischen Kirchen AB und HB, der Altkatholischen Kirche und der Evangelisch-methodistischen Kirche ist auch der Karfreitag ein Feiertag.
 (4) Feiertage dürfen auf die wöchentliche Ruhezeit nur angerechnet werden, soweit sie in die Zeit der wöchentlichen Ruhezeit fallen.
 (5) In Betrieben mit einer werktags durchlaufenden mehrschichtigen Arbeitsweise hat die Feiertagsruhe spätestens mit Ende der Nachtschicht zum Feiertag zu beginnen und darf frühestens mit Beginn der Nachtschicht zum nächsten Werktag enden.
 (6) Ist für die Normalarbeitszeit (§ 3 Arbeitszeitgesetz) an Feiertagen Zeitausgleich vereinbart, so muß dieser mindestens einen Kalendertag oder 36 Stunden umfassen.
@@ -251,7 +251,7 @@ und Schiffslandeplätzen, Zollfreiläden
 (2) Für den Verkauf des Sortiments von Zollfreiläden auf Flughäfen dürfen Arbeitnehmer auch während der Wochenend- und Feiertagsruhe beschäftigt werden.
 
 ## § 19
-<!-- {"label":"§ 19","id":"NOR40051228","since":"2004-05-01","amended_by":"BGBl. I Nr. 30/2004"} -->
+<!-- {"label":"§ 19","id":"NOR40060440","since":"2005-01-01","amended_by":"BGBl. I Nr. 159/2004"} -->
 
 5. ABSCHNITT
 Sonderbestimmungen
@@ -272,6 +272,8 @@ kann durch Kollektivvertrag die wöchentliche Ruhezeit und die Ruhezeit an Feier
 - 2. Die Lage der Ersatzruhe kann abweichend von § 6 festgelegt werden.
 - 3. In Fällen des besonderen Bedarfes kann zur Aufrechterhaltung des Verkehrs durch Betriebe im Sinne des Abs. 1 eine finanzielle Abgeltung der Ersatzruhe vorgesehen werden.
 (3) In Betrieben von Gebietskörperschaften können dienstrechtliche Vorschriften, die den wesentlichen Inhalt des Arbeitsverhältnisses zwingend festlegen, Regelungen im Sinne der Abs. 1 und 2 treffen.
+(4) Arbeitnehmern, die im Rahmen des fliegenden Personals von Luftfahrtunternehmen beschäftigt werden, sind in einem Durchrechnungszeitraum von einem Jahr pro Kalendermonat durchschnittlich mindestens acht, in jedem Monat jedoch mindestens sieben arbeitsfreie Kalendertage am Wohnsitzort zu gewähren. Arbeitsfreie Kalendertage sind den Arbeitnehmern mindestens zehn Tage im Voraus bekannt zu geben. Fallen diese in eine wöchentliche Ruhezeit, sind sie anzurechnen.
+(5) Auf Arbeitnehmer gemäß Abs. 4, für die kollektivvertragliche Regelungen über die wöchentliche Ruhezeit gelten, sind die Abschnitte 2 bis 4 dieses Bundesgesetzes nicht anzuwenden.
 
 ## § 20
 <!-- {"label":"§ 20","id":"NOR12100008","since":"1984-07-01"} -->
@@ -463,14 +465,15 @@ Strafbestimmungen
 § 32a. Soweit in diesem Bundesgesetz auf andere Bundesgesetze verwiesen wird, sind diese in ihrer jeweils geltenden Fassung anzuwenden.
 
 ## § 32b
-<!-- {"label":"§ 32b","id":"NOR40051231","since":"2004-05-01","amended_by":"BGBl. I Nr. 30/2004"} -->
+<!-- {"label":"§ 32b","id":"NOR40060442","since":"2005-01-01","amended_by":"BGBl. I Nr. 159/2004"} -->
 
 Bezugnahme auf Richtlinien
 § 32b. Durch dieses Bundesgesetz werden folgende Richtlinien der Europäischen Union umgesetzt:
 - 1. Richtlinie 93/104/EG des Rates über bestimmte Aspekte der Arbeitszeitgestaltung vom 23. November 1993 (ABl. Nr. L 307 vom 13.12.1993 S. 18), geändert durch die Richtlinie 2000/34/EG des Europäischen Parlaments und des Rates zur Änderung der Richtlinie 93/104/EG des Rates über bestimmte Aspekte der Arbeitszeitgestaltung hinsichtlich der Sektoren und Tätigkeitsbereiche, die von jener Richtlinie ausgeschlossen sind vom 22. Juni 2000 (ABl. Nr. L 195 vom 01.08.2000 S. 41);
 - 2. Richtlinie 97/81/EG des Rates vom 15. Dezember 1997 zu der von UNICE, CEEP und EGB geschlossenen Rahmenvereinbarung über Teilzeitarbeit (ABl. Nr. L 14 vom 20.01.1998 S. 9);
 - 3. Richtlinie 1999/63/EG des Rates vom 21. Juni 1999 zu der vom Verband der Reeder in der Europäischen Gemeinschaft (European Community Shipowners’ Association ECSA) und dem Verband der Verkehrsgewerkschaften in der Europäischen Union (Federation of Transport Workers’ Unions in the European Union FST) getroffenen Vereinbarung über die Regelung der Arbeitszeit von Seeleuten 2000 (ABl. Nr. L 167 vom 02.07.1999 S. 33);
-- 4. Richtlinie 1999/95/EG des Europäischen Parlaments und des Rates zur Durchsetzung der Arbeitszeitregelung für Seeleute an Bord von Schiffen, die Gemeinschaftshäfen anlaufen, vom 13. Dezember 1999 (ABl. Nr. L 14 vom 20.01.2000 S. 29).
+- 4. Richtlinie 1999/95/EG des Europäischen Parlaments und des Rates zur Durchsetzung der Arbeitszeitregelung für Seeleute an Bord von Schiffen, die Gemeinschaftshäfen anlaufen, vom 13. Dezember 1999 (ABl. Nr. L 14 vom 20.01.2000 S. 29);
+- 5. Richtlinie 2000/79/EG des Rates vom 27. November 2000 über die Durchführung der von der Vereinigung Europäischer Fluggesellschaften (AEA), der Europäischen Transportarbeiter-Föderation (ETF), der European Cockpit Association (ECA), der European Regions Airline Association (ERA) und der International Air Carrier Association (IACA) geschlossenen Europäischen Vereinbarung über die Arbeitszeitorganisation für das fliegende Personal der Zivilluftfahrt (ABl. Nr. L 302 vom 01.12.2000 S. 57).
 
 ## § 33
 <!-- {"label":"§ 33","id":"NOR40060444","since":"2004-12-31","amended_by":"BGBl. I Nr. 175/2004"} -->

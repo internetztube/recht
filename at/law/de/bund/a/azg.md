@@ -13,10 +13,10 @@ language_status: "official"
 # Arbeitszeitgesetz
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR40026155","since":"2002-01-01","amended_by":"BGBl. I Nr. 162/2001"} -->
+<!-- {"label":"§ 1","id":"NOR40060399","since":"2005-01-01","amended_by":"BGBl. I Nr. 159/2004"} -->
 
-Abschnitt 1
-Geltungsbereich
+**ABSCHNITT 1**
+**Geltungsbereich**
 § 1. (1) Die Bestimmungen dieses Bundesgesetzes gelten für die Beschäftigung von Arbeitnehmern (Lehrlingen), die das 18. Lebensjahr vollendet haben.
 (2) Ausgenommen vom Geltungsbereich dieses Bundesgesetzes sind:
 - 1. Arbeitnehmer, die in einem Arbeitsverhältnis zu einer Gebietskörperschaft, zu einer Stiftung, zu einem Fonds oder zu einer Anstalt stehen, sofern diese Einrichtungen von Organen einer Gebietskörperschaft oder von Personen verwaltet werden, die hiezu von Organen einer Gebietskörperschaft bestellt sind; die Bestimmungen dieses Bundesgesetzes gelten jedoch für Arbeitnehmer, die nicht im Bereich der Hoheitsverwaltung tätig sind, sofern für ihr Arbeitsverhältnis ein Kollektivvertrag wirksam ist;
@@ -30,7 +30,7 @@ Geltungsbereich
     - bb) zu einer im Sinne des § 7 Abs. 4b Wohnungsgemeinnützigkeitsgesetz, BGBl. Nr. 139/1979, gegründeten Gesellschaft.
 Für diese Arbeitnehmer ist jedoch § 19 anzuwenden.
 - 6. Lehr- und Erziehungskräfte an Unterrichts- und Erziehungsanstalten, soweit sie nicht unter Z 1 fallen;
-- 7. Arbeitnehmer, die im Rahmen des Bordpersonals von Luftverkehrsunternehmungen tätig sind;
+(Anm.: Z 7 aufgehoben durch BGBl. I Nr. 159/2004)
 - 8. leitende Angestellte, denen maßgebliche Führungsaufgaben selbstverantwortlich übertragen sind;
 - 9. Heimarbeiter im Sinne des Heimarbeitsgesetzes, 1960, BGBl. Nr. 105/1961;
 - 10. Dienstnehmer, die unter das Krankenanstalten-Arbeitszeitgesetz, BGBl. I Nr. 8/1997, fallen.
@@ -439,6 +439,12 @@ Arbeitnehmer in Eisenbahn-, Straßenbahn- und Seilbahnunternehmen
 **Arbeitnehmer in Luftfahrtunternehmen**
 § 18d. Für Arbeitnehmer gemäß § 18 Abs. 1 Z 6 kann durch Kollektivvertrag zugelassen werden, dass die gemäß § 12 zustehende tägliche Ruhezeit auf mindestens zehn Stunden verkürzt wird, wenn in der unmittelbar auf diese verkürzte Ruhezeit folgenden Arbeitszeit spätestens nach sechs Stunden neben der Ruhepause gemäß § 11 zusätzlich eine Ruhepause von 30 Minuten gewährt wird. § 12 Abs. 2 bleibt unberührt.
 
+## § 18e
+<!-- {"label":"§ 18e","id":"NOR40060422","since":"2005-01-01","amended_by":"BGBl. I Nr. 159/2004"} -->
+
+Fliegendes Personal
+§ 18e. Für das fliegende Personal von Luftfahrtunternehmen sind die Abschnitte 2 und 3 sowie die §§ 12a Abs. 4 bis 6, 20a und 20b nicht anzuwenden. Für diese Arbeitnehmer richten sich die höchstzulässigen Arbeitszeiten und die täglichen Mindestruhezeiten nach den auf Grund der Verordnung des Bundesministers für Verkehr, Innovation und Technologie betreffend die Voraussetzungen für die Erteilung des Luftverkehrsbetreiberzeugnisses (AOC) – AOCV 2004, BGBl. II Nr. 425/2004, in der jeweils geltenden Fassung, durch Bescheid genehmigten Flugbetriebsvorschriften.
+
 ## § 19
 <!-- {"label":"§ 19","id":"NOR40008474","since":"2000-07-01","amended_by":"BGBl. I Nr. 37/2000"} -->
 
@@ -643,7 +649,7 @@ Aufzeichnungs- und Auskunftspflicht
 (4) Meldungen nach §§7 Abs.4, 11 Abs.8, 17 Abs.4 und §20 Abs.2 sind von Stempel- und Rechtsgebühren des Bundes befreit.
 
 ## § 28
-<!-- {"label":"§ 28","id":"NOR40051222","since":"2004-05-01","amended_by":"BGBl. I Nr. 30/2004"} -->
+<!-- {"label":"§ 28","id":"NOR40060424","since":"2005-01-01","amended_by":"BGBl. I Nr. 159/2004"} -->
 
 § 28. (1) Arbeitgeber und deren Bevollmächtigte, die
 - 1. Arbeitnehmer über die Höchstgrenzen der täglichen oder wöchentlichen Arbeitszeit gemäß § 2 Abs. 2, § 7, § 8 Abs. 1, 2 oder 4, § 9, § 12a Abs. 5, § 18 Abs. 2 oder 3, § 19a Abs. 2 oder 6 oder § 20a Abs. 2 Z 1 hinaus einsetzen;
@@ -674,7 +680,11 @@ sind, sofern die Tat nicht nach anderen Vorschriften einer strengeren Strafe unt
 - 2. die Pflichten betreffend das Kontrollgerät und das Schaublatt gemäß Art. 3 Abs. 1, Art. 13, Art. 14, Art. 15 Abs. 1 bis 3, 5 oder 7 oder Art. 16 der Verordnung (EWG)
 Nr. 3821/85 verletzen,
 sind, sofern die Tat nicht nach anderen Vorschriften einer strengeren Strafe unterliegt, von der Bezirksverwaltungsbehörde mit einer Geldstrafe von 218 Euro bis 2 180 Euro, im Wiederholungsfall von 360 Euro bis 3 600 Euro zu bestrafen.
-(2) Abs. 1 bis 1b ist nicht anzuwenden, wenn die Zuwiderhandlung von Organen einer Gebietskörperschaft begangen wurde. Besteht bei einer Bezirksverwaltungsbehörde der Verdacht einer Zuwiderhandlung durch ein solches Organ, so hat sie, wenn es sich um ein Organ des Bundes oder eines Landes handelt, eine Anzeige an das oberste Organ, dem das der Zuwiderhandlung verdächtige Organ untersteht (Art. 20 Abs. 1 erster Satz des Bundes-Verfassungsgesetzes in der Fassung von 1929), in allen anderen Fällen aber eine Anzeige an die Aufsichtsbehörde zu erstatten.
+(1c) Arbeitgeber und deren Bevollmächtigte, die
+- 1. Arbeitnehmer über die durch einen Bescheid gemäß § 18e festgelegten Arbeitszeiten hinaus beschäftigen, oder
+- 2. diesen Arbeitnehmern die durch einen Bescheid gemäß § 18e festgelegten täglichen Ruhezeiten nicht gewähren,
+sind, sofern die Tat nicht bereits gemäß § 169 des Luftfahrtgesetzes 1957 geahndet wurde, von der Bezirksverwaltungsbehörde mit einer Geldstrafe von 218 Euro bis 2 180 Euro, im Wiederholungsfall von 360 Euro bis 3 600 Euro, zu bestrafen.
+(2) Abs. 1 bis 1c ist nicht anzuwenden, wenn die Zuwiderhandlung von Organen einer Gebietskörperschaft begangen wurde. Besteht bei einer Bezirksverwaltungsbehörde der Verdacht einer Zuwiderhandlung durch ein solches Organ, so hat sie, wenn es sich um ein Organ des Bundes oder eines Landes handelt, eine Anzeige an das oberste Organ, dem das der Zuwiderhandlung verdächtige Organ untersteht (Art. 20 Abs. 1 erster Satz des Bundes-Verfassungsgesetzes in der Fassung von 1929), in allen anderen Fällen aber eine Anzeige an die Aufsichtsbehörde zu erstatten.
 (3) Kommt im internationalen Straßenverkehr als verletzte Verwaltungsvorschrift je nach Fahrtstrecke entweder eine Bestimmung dieses Bundesgesetzes oder die entsprechende Vorschrift der Verordnung (EWG) Nr. 3820/85 in Frage, genügt abweichend von § 44a Z 2 des Verwaltungsstrafgesetzes 1991 (VStG), BGBl. Nr. 52, als Angabe der verletzten Verwaltungsvorschrift die Angabe des entsprechenden Gebotes oder Verbotes der Verordnung (EWG) Nr. 3820/85.
 (4) Für Verstöße gegen die im Abs. 1a und 1b angeführten Rechtsvorschriften im internationalen Straßenverkehr beträgt die Verjährungsfrist abweichend von § 31 Abs. 2 VStG ein Jahr.
 
@@ -729,14 +739,15 @@ S. 415/1944.
 § 31. Bescheide, die auf Grund von durch dieses Bundesgesetz außer Kraft gesetzten Arbeitszeitvorschriften erlassen wurden, verlieren spätestens mit dem Ablauf von drei Monaten nach dem Inkrafttreten dieses Bundesgesetzes ihre Wirksamkeit.
 
 ## § 32
-<!-- {"label":"§ 32","id":"NOR40051223","since":"2004-05-01","amended_by":"BGBl. I Nr. 30/2004"} -->
+<!-- {"label":"§ 32","id":"NOR40060428","since":"2005-01-01","amended_by":"BGBl. I Nr. 159/2004"} -->
 
 Bezugnahme auf Richtlinien
 § 32. Durch dieses Bundesgesetz werden folgende Richtlinien der Europäischen Union umgesetzt:
 - 1. Richtlinie 93/104/EG des Rates über bestimmte Aspekte der Arbeitszeitgestaltung vom 23. November 1993 (ABl. Nr. L 307 vom 13.12.1993 S. 18), geändert durch die Richtlinie 2000/34/EG des Europäischen Parlaments und des Rates zur Änderung der Richtlinie 93/104/EG des Rates über bestimmte Aspekte der Arbeitszeitgestaltung hinsichtlich der Sektoren und Tätigkeitsbereiche, die von jener Richtlinie ausgeschlossen sind, vom 22. Juni 2000 (ABl. Nr. L 195 vom 01.08.2000 S. 41);
 - 2. Richtlinie 97/81/EG des Rates vom 15. Dezember 1997 zu der von UNICE, CEEP und EGB geschlossenen Rahmenvereinbarung über Teilzeitarbeit (ABl. Nr. L 14 vom 20.01.1998 S. 9);
 - 3. Richtlinie 1999/63/EG des Rates vom 21. Juni 1999 zu der vom Verband der Reeder in der Europäischen Gemeinschaft (European Community Shipowners’ Association ECSA) und dem Verband der Verkehrsgewerkschaften in der Europäischen Union (Federation of Transport Workers’ Unions in the European Union FST) getroffenen Vereinbarung über die Regelung der Arbeitszeit von Seeleuten 2000 (ABl. Nr. L 167 vom 02.07.1999 S. 33);
-- 4. Richtlinie 1999/95/EG des Europäischen Parlaments und des Rates zur Durchsetzung der Arbeitszeitregelung für Seeleute an Bord von Schiffen, die Gemeinschaftshäfen anlaufen, vom 13. Dezember 1999 (ABl. Nr. L 14 vom 20.01.2000 S. 29).
+- 4. Richtlinie 1999/95/EG des Europäischen Parlaments und des Rates zur Durchsetzung der Arbeitszeitregelung für Seeleute an Bord von Schiffen, die Gemeinschaftshäfen anlaufen, vom 13. Dezember 1999 (ABl. Nr. L 14 vom 20.01.2000 S. 29);
+- 5. Richtlinie 2000/79/EG des Rates vom 27. November 2000 über die Durchführung der von der Vereinigung Europäischer Fluggesellschaften (AEA), der Europäischen Transportarbeiter-Föderation (ETF), der European Cockpit Association (ECA), der European Regions Airline Association (ERA) und der International Air Carrier Association (IACA) geschlossenen Europäischen Vereinbarung über die Arbeitszeitorganisation für das fliegende Personal der Zivilluftfahrt (ABl. Nr. L 302 vom 01.12.2000 S. 57).
 
 ## § 32a
 <!-- {"label":"§ 32a","id":"NOR12113720","since":"1997-05-01","amended_by":"BGBl. I Nr. 46/1997"} -->
