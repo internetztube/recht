@@ -254,13 +254,13 @@ Sprechfunkdienst in englischer und deutscher Sprache bei Binnen- und Seefunkstel
 (3) Funkerprüfungen werden von den bei den Fernmeldebüros eingerichteten Funkerprüfungskommissionen abgenommen.
 
 ## § 20
-<!-- {"label":"§ 20","id":"NOR12159506","since":"1999-02-01"} -->
+<!-- {"label":"§ 20","id":"NOR40026709","since":"2002-01-01","amended_by":"BGBl. I Nr. 32/2002"} -->
 
 **Verwaltungsstrafbestimmungen**
-§ 20. (1) Eine Verwaltungsübertretung begeht und ist mit Geldstrafe bis zu 50 000 S zu bestrafen, wer
+§ 20. (1) Eine Verwaltungsübertretung begeht und ist mit Geldstrafe bis zu 3 633 Euro zu bestrafen, wer
 - 1. entgegen § 3 Abs. 1 eine österreichische Luftfahrzeug-, See- oder Binnenschiffsfunkstelle, Boden-, Küsten- oder Uferfunkstelle betreibt, ohne Inhaber der entsprechenden von der Fernmeldebehörde ausgestellten Berechtigung oder Anerkennung oder eines ausländischen Zeugnisses, welches durch eine auf Grund des § 8 Abs. 1 erlassene Verordnung anerkannt wurde, zu sein;
 - 2. entgegen § 3 Abs. 1 als Inhaber eines ausländischen Zeugnisses, welches durch eine auf Grund des § 8 Abs. 1 erlassene Verordnung anerkannt wurde, eine österreichische Luftfahrzeug-, See- oder Binnenschiffsfunkstelle, Boden-, Küsten- oder Uferfunkstelle betreibt, obwohl ihm das Recht, die mit diesem Funker-Zeugnis verliehene Berechtigung auszuüben, gemäß § 12 Abs. 2 aberkannt worden ist.
-(2) Eine Verwaltungsübertretung begeht und ist mit Geldstrafe bis zu 10 000 S zu bestrafen, wer entgegen § 3 Abs. 3 das Funker-Zeugnis oder die Anerkennung des Funker-Zeugnisses oder das ausländische Zeugnis, welches durch eine auf Grund des § 8 Abs. 1 erlassene Verordnung anerkannt wurde, bei Ausübung des Funkdienstes nicht mitführt oder nicht vorweist.
+(2) Eine Verwaltungsübertretung begeht und ist mit Geldstrafe bis zu 726 Euro zu bestrafen, wer entgegen § 3 Abs. 3 das Funker-Zeugnis oder die Anerkennung des Funker-Zeugnisses oder das ausländische Zeugnis, welches durch eine auf Grund des § 8 Abs. 1 erlassene Verordnung anerkannt wurde, bei Ausübung des Funkdienstes nicht mitführt oder nicht vorweist.
 (3) Eine Verwaltungsübertretung gemäß Abs. 1 und 2 liegt nicht vor, wenn die Tat den Tatbestand einer in die Zuständigkeit der Gerichte fallenden strafbaren Handlung bildet oder nach anderen Verwaltungsstrafbestimmungen mit strengerer Strafe bedroht ist.
 
 ## § 21
