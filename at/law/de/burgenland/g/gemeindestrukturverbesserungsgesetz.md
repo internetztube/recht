@@ -124,7 +124,7 @@ zur Gemeinde Weiden bei Rechnitz,
 zur Gemeinde Wiesfleck.
 
 ## § 6
-<!-- {"label":"§ 6","id":"LBG12001573","since":"1971-01-01"} -->
+<!-- {"label":"§ 6","id":"LBG40009486","since":"1991-06-01","amended_by":"LGBl. Nr. 52/1990"} -->
 
 **§ 6**
 Im politischen Bezirk Güssing werden folgende Gemeinden zu einer neuen Gemeinde vereinigt:
@@ -139,8 +139,6 @@ zur Gemeinde Gerersdorf-Sulz,
 zur Gemeinde Heiligenbrunn,
 - 7. die Gemeinden Eisenhüttl, Kukmirn, Limbach im Burgenland und Neusiedl bei Güssing
 zur Gemeinde Kukmirn,
-- 8. die Gemeinden Kleinmürbisch, Inzenhof, Neustift bei Güssing und Tschanigraben
-zur Gemeinde Neustift bei Güssing,
 - 9. die Gemeinden Hackerberg, Ollersdorf im Burgenland und Wörterberg
 zur Gemeinde Ollersdorf im Burgenland,
 - 10. die Gemeinden Gamischdorf, Rauchwart im Burgenland, Sankt Michael im Burgenland und Schallendorf im Burgenland zur Gemeinde Sankt Michael im Burgenland,
