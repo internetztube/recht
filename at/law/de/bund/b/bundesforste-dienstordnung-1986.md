@@ -754,26 +754,29 @@ bis längstens zum Beginn der Schulpflicht des betreffenden Kindes gewährt werd
 (7) Ist der Anspruch auf Pflegefreistellung erschöpft, kann zu einem in Abs. 4 genannten Zweck noch nicht verbrauchter Erholungsurlaub ohne vorherige Vereinbarung mit dem Dienstgeber angetreten werden.
 
 ## § 57a
-<!-- {"label":"§ 57a","id":"NOR12106602","since":"1993-01-01","amended_by":"BGBl. Nr. 873/1992"} -->
+<!-- {"label":"§ 57a","id":"NOR12109544","since":"1994-10-01"} -->
 
-Dienstfreistellung für Gemeindemandatare
+**Dienstfreistellung für Gemeindemandatare**
 § 57a. (1) Dem vollbeschäftigten Bediensteten, der
 - 1. Bürgermeister oder
 - 2. Bezirksvorsteher oder
 - 3. Bezirksvorsteher-Stellvertreter oder
 - 4. Mitglied eines Gemeindevorstandes oder eines Stadtsenates oder eines Gemeinderates oder einer Bezirksvertretung
-ist, ist auf sein Ansuchen die zur Ausübung des Mandates erforderliche Dienstfreistellung zu gewähren, wenn dem Bund von der Gebietskörperschaft, für die der Bedienstete tätig wird, Ersatz nach den Abs. 6 und 7 geleistet wird.
+ist, ist auf sein Ansuchen die zur Ausübung des Mandates erforderliche Dienstfreistellung zu gewähren, wenn dem Bund von der Gebietskörperschaft, für die der Bedienstete tätig wird, Ersatz nach den Abs. 6 und 7 geleistet wird, oder der Bedienstete diese Dienstfreistellung unter anteiliger Kürzung der Bezüge beantragt hat.
 (2) Die Dienstfreistellung ist nur dann zu gewähren, wenn
 - 1. mit Dienstplanerleichterungen (zB Einarbeitung, Diensttausch) oder
-- 2. durch Gewährung der erforderlichen freien Zeit bis zum Höchstausmaß von acht Stunden je Kalendermonat, bei Bürgermeistern bis zum Höchstausmaß von 16 Stunden je Kalendermonat
+- 2. durch Gewährung der erforderlichen freien Zeit bis zum Höchstausmaß von 90 Stunden je Kalenderjahr, bei Bürgermeistern bis zum Höchstausmaß von 180 Stunden je Kalenderjahr
 nicht das Auslangen gefunden werden kann. Eine Maßnahme nach Z 2 ist nur zulässig, wenn Maßnahmen nach Z 1 nicht möglich sind oder nicht ausreichen.
 (3) Eine Dienstfreistellung darf nicht gewährt werden, wenn der Bedienstete eine Teilzeitbeschäftigung nach § 15c MSchG oder nach § 8 EKUG in Anspruch nimmt.
-(4) Dienstfreistellung, Dienstplanerleichterungen und Gewährung der erforderlichen freien Zeit dürfen nicht zu einer erheblichen Beeinträchtigung des Dienstbetriebes führen.
-(5) Die Dienstfreistellung kann bis zum Ausmaß von zehn Stunden je Woche und nur in vollen Stunden gewährt werden. Der Zeitraum der Inanspruchnahme ist unter Berücksichtigung der Erfordernisse eines geordneten Dienstbetriebes und unter Bedachtnahme auf die zur Ausübung des Mandates erforderlichen Zeiträume im vorhinein datums- und uhrzeitmäßig von der Generaldirektion festzulegen.
+(4) Die Dienstfreistellung kann bis zum Ausmaß der Hälfte der regelmäßigen Wochendienstzeit des Bediensteten und nur in vollen Stunden gewährt werden.
+(5) Dienstfreistellung, Dienstplanerleichterungen und Gewährung der erforderlichen freien Zeit dürfen nicht zu einer erheblichen Beeinträchtigung des Dienstbetriebes führen und sind unter Berücksichtigung der dienstlichen Interessen und unter Bedachtnahme auf die zur Ausübung des Mandates erforderlichen Zeiträume möglichst gleichmäßig und bleibend im vorhinein datums- und uhrzeitmäßig festzulegen.
+(5a) Die Gewährung der erforderlichen freien Zeit soll im halbjährigen Monatsdurchschnitt acht Stunden, bei Bürgermeistern 16 Stunden nicht überschreiten. Die Dienstfreistellung soll im Monatsdurchschnitt eines Kalenderhalbjahres 78 Stunden nicht überschreiten. In einer Kalenderwoche darf höchstens die Hälfte der als Monatsdurchschnitt festgelegten Dienstfreistellung in Anspruch genommen werden.
 (6) Der Ersatz für die Dienstfreistellung hat zu umfassen:
 - 1. den der Zeit der Dienstfreistellung entsprechenden Aktivitätsaufwand für den Bediensteten und
 - 2. einen Zuschlag im Ausmaß von 50% der der Zeit der Dienstfreistellung entsprechenden Bezüge, von denen der Bedienstete einen Pensionsbeitrag gemäß § 81 Abs. 2 zu leisten hat.
 (7) Hat der Bedienstete keine Anwartschaft auf zusätzliche Pensionsleistungen nach Abschnitt VII, so tritt an die Stelle des Zuschlages nach Abs. 6 Z 2 ein Zuschlag im Ausmaß von 50% der der Zeit der Dienstfreistellung entsprechenden Bezüge, von denen ein Bediensteter mit Anwartschaft auf zusätzliche Pensionsleistungen nach Abschnitt VII einen Pensionsbeitrag gemäß § 81 Abs. 2 zu leisten hätte.
+(8) Eine dem Bediensteten unter anteiliger Kürzung der Bezüge gewährte Dienstfreistellung gemäß Abs. 1 bewirkt eine dem Ausmaß der durch die Dienstfreistellung entfallenden Dienststunden entsprechende Kürzung der Bezüge gemäß § 20 Abs. 2. Wird das Ausmaß der Dienstfreistellung nicht einheitlich für alle Wochen des Kalendervierteljahres festgelegt, ist für das Ausmaß der Kürzung der Monatsdurchschnitt des jeweiligen Kalenderjahres heranzuziehen. Diese Kürzung wird für den Zeitraum wirksam, für den dem Bediensteten die Dienstfreistellung gewährt wurde.
+(9) Abs. 8 ist auf die Zuschläge zu den Verwendungszulagen (§ 28) und auf Ansprüche nach den §§ 89 bis 91 nicht anzuwenden.
 
 ## § 58
 <!-- {"label":"§ 58","id":"NOR12102128","since":"1986-06-12"} -->
@@ -1086,7 +1089,7 @@ Todesfallbeitrag, Bestattungskostenbeitrag und Pflegekostenbeitrag
 (BGBl. Nr. 426/1985, Art. IV Z 6)
 
 ## § 81
-<!-- {"label":"§ 81","id":"NOR12107220","since":"1994-01-01","amended_by":"BGBl. Nr. 334/1993"} -->
+<!-- {"label":"§ 81","id":"NOR12109546","since":"1994-10-01","amended_by":"BGBl. Nr. 665/1994"} -->
 
 Beitrag
 § 81. (1) Der Bedienstete hat vom Tage des Dienstantrittes, frühestens jedoch vom Tage der Vollendung des 18. Lebensjahres an, neben seinem Beitrag zur gesetzlichen Pensionsversicherung einen zusätzlichen Beitrag sowie einen Beitrag von jeder Sonderzahlung zu entrichten. Hat der Bedienstete auf Grund eines Verzichtes keine Anwartschaft auf Leistungen nach diesem Abschnitt, so hat er keine Beiträge zu leisten.
@@ -1095,7 +1098,7 @@ Beitrag
 - 1. bis zur Höhe der jeweiligen Höchstbeitragsgrundlage in der gesetzlichen Pensionsversicherung 0,41% der Beitragsgrundlage nach Abs. 2 und
 - 2. für den diese Höchstbeitragsgrundlage übersteigenden Teil der Beitragsgrundlage 10,25%.
 Der Beitrag von der Sonderzahlung beträgt die Hälfte des sich unter Außerachtlassung der Nebengebühren ergebenden monatlichen Beitrages.
-(4) Eine Minderung auf Grund des § 40 wirkt sich auf die Höhe der Beitragsleistung nicht aus.
+(4) Eine Minderung auf Grund des § 40 und eine dem Bediensteten unter anteiliger Kürzung der Bezüge gewährte Dienstfreistellung gemäß § 57a Abs. 1 wirkt sich auf die Höhe der Beitragsleistung nicht aus.
 (5) Die Beiträge sind im Abzugswege einzubehalten. Die Art der Beitragsentrichtung in den Fällen des § 76 Abs. 4 und 6 kann mit den Bediensteten vereinbart werden.
 (6) Für Zeiten, in denen der Bedienstete wegen
 - 1. Karenzurlaubes nach den §§ 15 bis 15b und 15d MSchG oder nach den §§ 2 bis 5 und 9 EKUG oder
