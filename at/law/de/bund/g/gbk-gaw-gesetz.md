@@ -77,11 +77,12 @@ Diskriminierung ist jede benachteiligende Differenzierung, die ohne sachliche Re
 § 2c. Der Arbeitgeber darf einen Arbeitsplatz, weder öffentlich noch innerhalb des Betriebes (Unternehmens) nur für Männer oder nur für Frauen ausschreiben oder durch Dritte ausschreiben lassen, es sei denn, ein bestimmtes Geschlecht ist unverzichtbare Voraussetzung für die Ausübung der vorgesehenen Tätigkeit. Die Ausschreibung darf auch keine zusätzlichen Anmerkungen enthalten, die auf ein bestimmtes Geschlecht schließen lassen.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR12114379","since":"1998-05-01","amended_by":"BGBl. I Nr. 44/1998"} -->
+<!-- {"label":"§ 3","id":"NOR40024614","since":"2001-11-28","amended_by":"BGBl. I Nr. 129/2001"} -->
 
 **Gleichbehandlungskommission**
-§ 3. (1) Beim Bundeskanzleramt ist eine Gleichbehandlungskommission einzurichten.
-(2) Die Kommission hat aus dem Vorsitzenden und zehn weiteren Mitgliedern zu bestehen. Den Vorsitz hat der Bundeskanzler oder ein von ihm nach Anhörung der in Abs. 3 Z 1 bis 4 genannten Interessenvertretungen betrauter Bediensteter des Bundes zu führen.
+§ 3. (1) Beim Bundesministerium für soziale Sicherheit und Generationen ist eine Gleichbehandlungskommission einzurichten.
+(2) Die Kommission hat aus dem Vorsitzenden und zehn weiteren Mitgliedern zu bestehen. Den Vorsitz hat der Bundesminister/in für soziale Sicherheit und Generationen oder ein von ihm nach Anhörung der in Abs. 3 Z 1 bis 4 genannten Interessenvertretungen betrauter Bediensteter des Bundes zu führen.
+(2a) Eine/ein weitere/er Bedienstete/r des Bundes ist auf dieselbe Weise mit der Stellvertretung für die/den mit dem Vorsitz betraute/n Bedienstete/n des Bundes zu betrauen.
 (3) Der Kommission haben als weitere Mitglieder anzugehören:
 - 1. zwei Mitglieder, die von der Wirtschaftskammer Österreich entsendet werden;
 - 2. zwei Mitglieder, die von der Bundeskammer für Arbeiter und Angestellte entsendet werden;
@@ -168,10 +169,12 @@ Diskriminierung ist jede benachteiligende Differenzierung, die ohne sachliche Re
 § 9. Die Geschäftsführung der Kommission und ihrer Ausschüsse ist durch Verordnung des Bundesministers für soziale Verwaltung näher zu regeln.
 
 ## § 10
-<!-- {"label":"§ 10","id":"NOR12099267","since":"1992-12-30","amended_by":"BGBl. Nr. 833/1992"} -->
+<!-- {"label":"§ 10","id":"NOR40024615","since":"2001-11-28","amended_by":"BGBl. I Nr. 129/2001"} -->
 
-**Rechtsstellung der Mitglieder (Ersatzmitglieder)der Kommission**
-§ 10. (1) Die Mitglieder (Ersatzmitglieder) der Kommission haben ihre Tätigkeit ehrenamtlich auszuüben. Sie haben Anspruch auf Ersatz der notwendigen Reise- und Aufenthaltskosten; gleiches gilt für die Vertreter der Kollektivvertragsparteien und für die sonstigen Fachleute (§§ 5 Abs. 2 und 7 Abs. 4) mit Ausnahme jener Fachleute, die schriftliche Fachgutachten im Auftrag der Kommission erstellen.
+**Rechtsstellung der Mitglieder (Ersatzmitglieder) der Kommission**
+§ 10. (1) Die Mitglieder (Ersatzmitglieder) der Kommission mit Ausnahme der/des mit dem Vorsitz betrauten Bediensteten des Bundes und seiner/seines Stellvertreterin/Stellvertreters haben ihre Tätigkeit ehrenamtlich auszuüben. Sie haben Anspruch auf Ersatz der notwendigen Reise- und Aufenthaltskosten; gleiches gilt für die Vertreter der Kollektivvertragsparteien und für die sonstigen Fachleute (§§ 5 Abs. 2 und 7 Abs. 4) mit Ausnahme jener Fachleute, die schriftliche Fachgutachten im Auftrag der Kommission erstellen.
+(1a) (Verfassungsbestimmung) Die/der Vorsitzende und seine/sein Stellvertreter/in sind in Ausübung ihrer Tätigkeit selbstständig und unabhängig. Der/dem Vorsitzenden und deren/dessen Stellvertreter/in stehen unter Fortzahlung ihrer/seiner Dienstbezüge die zur Erfüllung ihrer/seiner Aufgaben notwendige freie Zeit zu; die Inanspruchnahme ist der/dem Dienstvorgesetzten mitzuteilen.
+(1b) (Verfassungsbestimmung) Die Leiter/innen der Dienststellen dürfen der/den Vorsitzenden und ihre/seinen Stellvertreter/in in der Ausübung ihrer/seiner Tätigkeit nicht beschränken und sie/ihn aus diesem Grund auch nicht benachteiligen. Aus dieser Tätigkeit darf ihnen bei der Leistungsfeststellung und in der dienstlichen Laufbahn kein Nachteil erwachsen. Soweit es die dienstlichen Erfordernisse gestatten, hat die Dienststellenleitung der/dem Vorsitzenden und ihrer/seinem Stellvertreter/in die Teilnahme an Fortbildungsveranstaltungen auf den Gebieten des Gleichbehandlungsrechts zu ermöglichen.
 (2) Die Arbeitgeber und alle Beschäftigten der betroffenen Betriebe sind verpflichtet, der Kommission und den Ausschüssen (§ 8) die für die Durchführung ihrer Aufgaben erforderlichen Auskünfte zu erteilen.
 (3) Die Mitglieder (Ersatzmitglieder) der Kommission sind verpflichtet, über alle ihnen bei der Ausübung ihrer Tätigkeit bekanntgewordenen Geschäfts- und Betriebsgeheimnisse Verschwiegenheit zu bewahren; dies gilt sinngemäß auch für die Vertreter der Kollektivvertragsparteien und für die sonstigen Fachleute.
 
@@ -182,10 +185,10 @@ Diskriminierung ist jede benachteiligende Differenzierung, die ohne sachliche Re
 § 10a. Der Bundesminister für Arbeit und Soziales hat dem Nationalrat jährlich einen Bericht über die Vollziehung des Gleichbehandlungsgesetzes vorzulegen. Dieser Bericht hat insbesondere Angaben über die Tätigkeit und Wahrnehmungen der Anwältin für Gleichbehandlungsfragen (Stellvertreterin), die Verfahren vor der Kommission und die sonstige Tätigkeit der Kommission zu enthalten. Der Bundesminister für Arbeit und Soziales hat weiter dem Nationalrat alle fünf Jahre einen Bericht über Zustand und Entwicklung der Gleichbehandlung in Österreich (Gleichbehandlungsbericht) zu erstatten
 
 ## § 10b
-<!-- {"label":"§ 10b","id":"NOR12114382","since":"1998-05-01","amended_by":"BGBl. I Nr. 44/1998"} -->
+<!-- {"label":"§ 10b","id":"NOR40024616","since":"2001-11-28"} -->
 
 § 10b. (1) Ansprüche nach § 2a Abs. 1, 5 und 7 sind binnen sechs Monaten gerichtlich geltend zu machen. Die Frist zur Geltendmachung der Ansprüche nach § 2a Abs. 1 oder 5 beginnt mit der Ablehnung der Bewerbung oder Beförderung. Eine Kündigung oder Entlassung gemäß § 2a Abs. 8 ist binnen 14 Tagen ab ihrem Zugang beim Gericht anzufechten. Für Ansprüche nach § 2a Abs. 2, 3, 4 und 6 gilt die dreijährige Verjährungsfrist gemäß § 1486 des Allgemeinen Bürgerlichen Gesetzbuches, soweit für diese Ansprüche durch Kollektivverträge, die nach Inkrafttreten des Bundesgesetzes BGBl. Nr. 833/1992 abgeschlossen wurden, nicht anderes bestimmt wird.
-(2) Die Einbringung des Antrages auf Prüfung der Verletzung des Gleichbehandlungsgebotes bewirkt die Hemmung der Fristen zur gerichtlichen Geltendmachung.
+(2) Die Einbringung des Antrages oder das Einlangen eines Verlangens der Anwältin für Gleichbehandlungsfragen auf Prüfung der Verletzung des Gleichbehandlungsgebotes oder ein amtswegiges Tätigwerden der Kommission zur Prüfung der Verletzung des Gleichbehandlungsgebotes bewirken die Hemmung der Fristen zur gerichtlichen Geltendmachung.
 (3) Übermittelt die Kommission dem Arbeitgeber schriftlich einen Vorschlag zur Verwirklichung der Gleichbehandlung (§ 6 Abs. 2) und kommt der Arbeitgeber diesem Auftrag innerhalb eines Monats nicht nach, so hat dies die Geschäftsführung der Kommission dem Arbeitnehmer unverzüglich und nachweislich mitzuteilen; die Monatsfrist verlängert sich im Fall der Verletzung des Gleichbehandlungsgebotes bei der Festsetzung des Entgelts (§ 2 Abs. 1 Z 2) bis zum Ende des Entgeltzeitraumes. Die Zustellung der Mitteilung der Geschäftsführung der Kommission beendet die Hemmung der Fristen zur gerichtlichen Geltendmachung.
 (4) Wird dem Arbeitnehmer nachweislich
 - 1. ein Beschluß der Kommission, in dem festgestellt wird, daß keine Diskriminierung im Einzelfall (§ 6) vorliegt, oder
