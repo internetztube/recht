@@ -92,7 +92,7 @@ ausgenommen die Leiter der Verwendungsgruppen L 2b 2, L 2b 3 und L 2a 2,
     - ee) der Verwendungsgruppe A 2 der Funktionsgruppen 3 bis 8 in den Gehaltsstufen 8 bis 15,
     - ff) der Verwendungsgruppe A 1 der Grundlaufbahn und der Funktionsgruppen 1 bis 6 bis Gehaltsstufe 10,
     - b) aa) Richteramtsanwärter,
-    - bb) Richter und Staatsanwälte der Gehaltsstufen 1 bis 9 der Gehaltsgruppe I, soweit nicht eine Einreihung in eine höhere Gebührenstufe in Betracht kommt,
+    - bb) Richter und Staatsanwälte der Gehaltsstufen 1 bis 9 der Gehaltsgruppe I und der Gehaltsstufen 1 bis 4 der Gehaltsgruppen R 1a, R 1b und St 1, soweit nicht eine Einreihung in eine höhere Gebührenstufe in Betracht kommt,
   - c) Universitäts(Hochschul)assistenten bis Gehaltsstufe 10,
   - d) Lehrer
     - aa) der Verwendungsgruppe L 3 ab der Gehaltsstufe 12,
@@ -142,10 +142,10 @@ ausgenommen die Leiter der Verwendungsgruppen L 2b 2, L 2b 3 und L 2a 2,
     - aa) der Verwendungsgruppe A 2 der Grundlaufbahn und der Funktionsgruppen 1 und 2 ab der Gehaltsstufe 18,
     - bb) der Verwendungsgruppe A 2 der Funktionsgruppen 3 bis 8 in den Gehaltsstufen 16 bis 19 (erstes bis viertes Jahr),
     - cc) der Verwendungsgruppe A 1 der Grundlaufbahn und der Funktionsgruppe 1 in den Gehaltsstufen 11 bis 16 und der Funktionsgruppen 2 bis 6 in den Gehaltsstufen 11 und 12,
-    - b) aa) Richter und Staatsanwälte der Gehaltsstufen 10 bis 13 der Gehaltsgruppe I, soweit nicht eine Einreihung in eine höhere Gebührenstufe in Betracht kommt,
-    - bb) Vizepräsidenten eines Gerichtshofes erster Instanz bis zur Gehaltsstufe 11 der Gehaltsgruppe I,
-    - cc) Richter beim Oberlandesgericht bis zur Gehaltsstufe 11 der Gehaltsgruppe II,
-    - dd) Stellvertreter des Leiters der Oberstaatsanwaltschaft bis zur Gehaltsstufe 11 der Gehaltsgruppe II,
+    - b) aa) Richter und Staatsanwälte der Gehaltsstufen 10 bis 13 der Gehaltsgruppe I und der Gehaltsstufen 5 und 6 der Gehaltsgruppen R 1a, R 1b und St 1, soweit nicht eine Einreihung in eine höhere Gebührenstufe in Betracht kommt,
+    - bb) Vizepräsidenten eines Gerichtshofes erster Instanz bis zur Gehaltsstufe 11 der Gehaltsgruppe I und bis zur Gehaltsstufe 5 der Gehaltsgruppe R 1b,
+    - cc) Richter beim Oberlandesgericht bis zur Gehaltsstufe 11 der Gehaltsgruppe II und bis zur Gehaltsstufe 5 der Gehaltsgruppe R 2,
+    - dd) Stellvertreter des Leiters der Oberstaatsanwaltschaft bis zur Gehaltsstufe 11 der Gehaltsgruppe II und bis zur Gehaltsstufe 5 der Gehaltsgruppe St 2,
     - c) aa) Universitäts(Hochschul)assistenten ab der Gehaltsstufe 11,
     - bb) Universitäts(Hochschul)dozenten bis Gehaltsstufe 9,
     - cc) Außerordentliche Universitätsprofessoren bis Gehaltsstufe 9,
@@ -180,11 +180,11 @@ ausgenommen die Leiter der Verwendungsgruppen L 2b 2, L 2b 3 und L 2a 2,
     - aa) der Verwendungsgruppe A 2 der Funktionsgruppen 3 bis 8 ab der Gehaltsstufe 19 (fünftes Jahr),
     - bb) der Verwendungsgruppe A 1 der Grundlaufbahn und der Funktionsgruppe 1 ab der Gehaltsstufe 17,
     - cc) der Verwendungsgruppe A 1 der Funktionsgruppen 2 bis 6 ab der Gehaltsstufe 13 und der Funktionsgruppen 7, 8 und 9,
-    - b) aa) Richter und Staatsanwälte ab der Gehaltsstufe 14 der Gehaltsgruppe I,
+    - b) aa) Richter und Staatsanwälte ab der Gehaltsstufe 14 der Gehaltsgruppe I und ab der Gehaltsstufe 7 der Gehaltsgruppen R 1a, R 1b und St 1,
     - bb) Präsidenten eines Gerichtshofes erster Instanz,
-    - cc) Vizepräsidenten eines Gerichtshofes erster Instanz ab der Gehaltsstufe 12 der Gehaltsgruppe I,
+    - cc) Vizepräsidenten eines Gerichtshofes erster Instanz ab der Gehaltsstufe 12 der Gehaltsgruppe I und ab der Gehaltsstufe 6 der Gehaltsgruppe R 1b,
     - dd) Leiter der Staatsanwaltschaft,
-    - ee) Richter und Staatsanwälte der Gehaltsgruppen II und III und mit festen Bezügen, soweit sie nicht unter die Gebührenstufe 2b fallen,
+    - ee) Richter und Staatsanwälte der Gehaltsgruppen II und III bzw. R 2, R 3, St 2 und St 3 sowie Richter und Staatsanwälte mit festen Bezügen, soweit sie nicht unter die Gebührenstufe 2b fallen,
     - c) aa) Universitäts(Hochschul)dozenten ab der Gehaltsstufe 10,
     - bb) Universitätsprofessoren gemäß UOG1993,
     - cc) Außerordentliche Universitätsprofessoren ab der Gehaltsstufe 10 und Ordentliche Universitäts(Hochschul)professoren,
@@ -252,7 +252,7 @@ zu erfolgen.
 (2) Die Reisekostenvergütung für Beamte des Exekutivdienstes der Verwendungsgruppe E 1, für Wachebeamte der Verwendungsgruppe W 1, für Militärpersonen der Verwendungsgruppen M BO 2 und M ZO 2 und für Berufsoffiziere der Verwendungsgruppe H 2 hat nach der ersten Klasse zu erfolgen, wenn sie aus dienstlichen Gründen in Uniform reisen.
 (3) Führen Beamte, deren Reisekostenvergütung nach der ersten Klasse zu erfolgen hat, und Beamte, deren Reisekostenvergütung nach der zweiten Klasse zu erfolgen hat, gemeinsam eine Dienstreise durch und bestätigt der Leiter der die Dienstreise anordnenden Dienststelle, daß ihr Zusammenreisen in einer Wagenklasse aus zwingenden dienstlichen Gründen erforderlich ist, so gebührt allen Beamten der Ersatz des Fahrpreises der ersten Klasse.
 (4) Wird im benützten Zug nur eine Klasse geführt, so gebührt die Reisekostenvergütung nach dieser Klasse.
-(5) Dem Beamten ist für Dienstreisen gemäß den Abs.1 bis 4 die entsprechende Bahn-Kontokarte zur Verfügung zu stellen oder, wenn es der Beamte wünscht, der Gegenwert der Bahn-Kontokarte, den ein privater Benützer nach den Tarifbestimmungen der ÖBB zu entrichten hätte, auszuzahlen. Hiemit sind die Fahrtauslagen für die Benützung der Eisenbahn abgegolten. Allfällige Ansprüche auf Ersatz von Nebenkosten, wie Liege- oder Schlafwagengebühr oder Beförderungskosten für Reise- und Dienstgepäck, werden hiedurch nicht berührt. Voraussetzung für eine Auszahlung des Gegenwertes der Bahn-Kontokarte 1. Wagenklasse ist der Nachweis der tatsächlichen Benützung dieser Wagenklasse.
+(5) Dem Beamten sind für Dienstreisen gemäß den Abs.1 bis 4 die entsprechende Bahn-Kontokarte oder, wenn dies zweckmäßiger und die Vollziehbarkeit sichergestellt ist, sonstige Tarifermäßigungen zur Verfügung zu stellen. Wenn es der Beamte wünscht, ist der Gegenwert der Bahn-Kontokarte, den ein privater Benützer nach den Tarifbestimmungen der ÖBB zu entrichten hätte, oder der Gegenwert sonstiger, nach dem ersten Satz in Betracht kommender Tarifermäßigungen auszuzahlen. Hiermit sind die Fahrtauslagen für die Benützung der Eisenbahn abgegolten. Allfällige Ansprüche auf Ersatz von Nebenkosten, wie Liege- oder Schlafwagengebühr oder Beförderungskosten für Reise- und Dienstgepäck, werden hiedurch nicht berührt. Voraussetzung für eine Auszahlung des Gegenwertes der Bahn-Kontokarte oder sonstiger Tarifermäßigungen für die 1. Wagenklasse ist der Nachweis der tatsächlichen Benützung dieser Wagenklasse.
 (6) Ausnahmen von den Abs.1 bis 3 sind nur insoweit zulässig, als es der Zweck der Dienstreise unbedingt erfordert. In diesem Fall sind die Fahrtauslagen nachzuweisen.
 
 ## § 8
