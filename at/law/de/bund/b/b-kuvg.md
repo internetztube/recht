@@ -2311,10 +2311,10 @@ Die Anwartschaft (Pension) darf das im § 132 Abs. 5 und den darauf beruhenden R
 (2) Bis zum Inkrafttreten des § 57 in der Fassung des Bundesgesetzes BGBl. I Nr. 174/1999 mit 1. Jänner 2002 sind die im § 1 Abs. 1 bezeichneten Personen, die nach einem anderen Bundesgesetz in der Krankenversicherung pflichtversichert sind, in der Krankenversicherung nach diesem Bundesgesetz nur dann versichert, wenn ihre Beitragsgrundlage nach § 19 die Geringfügigkeitsgrenze nach § 5 Abs. 2 Z 2 ASVG übersteigt und das Versicherungsverhältnis nach dem 31. Dezember 1999 begründet wird.
 
 ## § 195
-<!-- {"label":"§ 195","id":"NOR40016681","since":"2000-07-01","amended_by":"BGBl. I Nr. 142/2000"} -->
+<!-- {"label":"§ 195","id":"NOR40016207","since":"2000-07-08","amended_by":"BGBl. I Nr. 142/2000"} -->
 
 **Schlussbestimmung zu Art. 4 des Sozialversicherungs-Änderungsgesetzes 2000, BGBl. I Nr. 43**
-§ 195. (Anm.: Abs. 1 tritt mit 8.7.2000 in Kraft)
+§ 195. (1) Die §§ 149a Abs. 3, 5 und 6, 149b Abs. 4, 149d Abs. 4 sowie 149g Abs. 3 und 4 in der Fassung des Bundesgesetzes BGBl. I Nr. 43/2000 treten mit 1. Juli 2000 in Kraft.
 (2) Alle Versicherungsvertreter nach diesem Bundesgesetz sind bis längstens 31. Dezember 2000 neu zu bestellen; mit dem Tag der Neubestellung gilt jedes amtierende Mitglied als seines Amtes enthoben.
 
 ## Art. 2
