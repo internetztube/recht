@@ -4210,6 +4210,12 @@ gebührt zu der für Februar 2001 auszuzahlenden Pension eine zusätzliche Ausgl
 - 2. auf Personen, die bereits am 31. August 2002 in der Pensionsversicherung weiterversichert sind und einen nahen Angehörigen (eine nahe Angehörige) im Sinne der genannten Bestimmung pflegen, wenn sie dies bis zum Ablauf des 31. August 2003 bei der Sozialversicherungsanstalt der gewerblichen Wirtschaft beantragen. Diesfalls trägt der Bund den Beitragsteil in der Höhe von 12,55% der Beitragsgrundlage ab dem 1. September 2002; die zuviel gezahlten Beiträge sind den Weiterversicherten zu erstatten. Wird der Antrag später gestellt, so erfolgt die Beitragstragung aus Mitteln des Bundes erst ab dem der Antragstellung folgenden Monatsersten.
 (5) § 102c in der Fassung des Bundesgesetzes BGBl. I Nr. 100/2001 ist für Geburten ab dem 1. Juli 2000 bis einschließlich 31. Dezember 2001, mit der Maßgabe anzuwenden, dass der Bezug von Kinderbetreuungsgeld eines Elternteils nach dem KBGG, BGBl. I Nr. 103/2001, ab dem 1. Jänner 2002 das Ruhen der Teilzeitbeihilfe dieses Elternteils zur Folge hat.
 
+## § 297
+<!-- {"label":"§ 297","id":"NOR40037531","since":"2002-12-24","amended_by":"BGBl. I Nr. 169/2002"} -->
+
+**Schlussbestimmung zu Art. VIII des Bundesgesetzes BGBl. I Nr. 169/2002**
+§ 297. Die §§ 91 Abs. 1 und 193 in der Fassung des Bundesgesetzes BGBl. I Nr. 169/2002 treten mit 1. März 2003, jedoch nicht vor dem vierten der Kundmachung des Bundesgesetzes BGBl. I Nr. 169/2002 folgenden Monatsersten, in Kraft.
+
 ## Art. 2
 <!-- {"label":"Art. 2","id":"NOR12161291","since":"1993-07-01","amended_by":"BGBl. Nr. 336/1993"} -->
 
