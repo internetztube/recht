@@ -300,9 +300,11 @@ des Betriebes zulässig ist;
 (3) Die Eingänge aus den gemäß Abs. 1 verhängten Geldstrafen fließen dem Arbeitsmarktservice zu.
 
 ## § 23
-<!-- {"label":"§ 23","id":"NOR40029995","since":"2002-04-27","amended_by":"BGBl. I Nr. 68/2002"} -->
+<!-- {"label":"§ 23","id":"NOR40032729","since":"2002-07-24","amended_by":"BGBl. I Nr. 111/2002"} -->
 
-**Inkrafttreten**
+**Abschnitt V**
+**Schlussbestimmungen**
+**In-Kraft-Treten**
 § 23. (1) Dieses Bundesgesetz tritt mit 1. Juli 1988 in Kraft.
 (2) § 1 Abs. 4 in der Fassung des Bundesgesetzes BGBl. Nr. 460/1993 tritt mit 1. Juli 1993 in Kraft.
 (3) Die §§ 1 Abs. 3, 13 Abs. 4 und 5, 15, 17, 18 Abs. 1, 19 Abs. 1 bis 3, 20 Abs. 1, 21 Abs. 1 und 22 Abs. 3 in der Fassung des Bundesgesetzes BGBl. Nr. 314/1994 treten mit 1. Juli 1994 in Kraft. Bis zum In-Kraft-Treten des § 5 Z 1 lit. b des Bundessozialämtergesetzes (Art. 33 des Arbeitsmarktservice-Begleitgesetzes, BGBl. Nr. 314/1994) obliegen die Aufgaben und Befugnisse der Bundesämter für Soziales und Behindertenwesen den jeweiligen Landesgeschäftsstellen des Arbeitsmarktservice.
@@ -310,6 +312,7 @@ des Betriebes zulässig ist;
 (5) § 11 Abs. 4 in der Fassung des Bundesgesetzes BGBl. I Nr. 44/2000 tritt mit 1. Juli 2000 in Kraft.
 (6) § 22 Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 136/2001 tritt mit 1. Jänner 2002 in Kraft.
 (7) Die §§ 6, 13, 15, 17, 19, 20 und 21 in der Fassung des Konjunkturbelebungsgesetzes 2002, BGBl. I Nr. 68, treten mit 1. Juli 2002 in Kraft.
+(8) Die §§ 1 Abs. 3, 13 Abs. 2 Z 2, 17 Abs. 1, 18 Abs. 1 sowie die §§ 24 bis 26 in der Fassung des Bundesgesetzes BGBl. I Nr. 111/2002, treten mit dem auf die Kundmachung dieses Bundesgesetzes folgenden Monatsersten in Kraft.
 
 ## Art. 6
 <!-- {"label":"Art. 6","id":"NOR12103832","since":"1988-07-01"} -->
