@@ -81,11 +81,10 @@ Arbeitsverfahren.
 (3) Ist die Wiederholungsprüfung auf die mit „nichtgenügend“ bewerteten Gegenstände zu beschränken, hat die Prüfungskommission unter Berücksichtigung der festgestellten Mängel an Fertigkeiten und Kenntnissen eine Wiederholungsprüfung zuzulassen, die frühestens drei, spätestens sechs Monate nach der nichtbestandenen Lehrabschlußprüfung zu liegen hat. Ansonsten darf die Wiederholungsprüfung frühestens sechs Monate nach der nichtbestandenen Lehrabschlußprüfung liegen.
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR12071226","since":"1976-02-01"} -->
+<!-- {"label":"§ 5","id":"NOR12074666","since":"1986-10-25","amended_by":"BGBl. Nr. 569/1986"} -->
 
 **Zusatzprüfung**
-§ 5. (1) Nach erfolgreich abgelegter Lehrabschlußprüfung in den Lehrberufen Gasinstallateur, Gas- und Wasserleitungsinstallateur oder Wasserleitungsinstallateur kann eine Zusatzprüfung im Lehrberuf Kupferschmied abgelegt werden. Diese hat die Gegenstände „Prüfarbeit“ und „Fachgespräch“ zu umfassen.
-(2) Für die Zusatzprüfung gilt § 2 sinngemäß.
+§ 5. Nach erfolgreich abgelegter Lehrabschlußprüfung in den Lehrberufen Gasinstallateur, Gas- und Wasserleitungsinstallateur, Spengler oder Wasserleitungsinstallateur kann eine Zusatzprüfung im Lehrberuf Kupferschmied abgelegt werden. Diese hat die Gegenstände „Prüfarbeit“ und „Fachgespräch“ zu umfassen. Für diese Zusatzprüfung gilt § 2 sinngemäß.
 
 ## § 6
 <!-- {"label":"§ 6","id":"NOR12071227","since":"1976-02-01"} -->
