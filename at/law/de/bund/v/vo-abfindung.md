@@ -19,33 +19,37 @@ language_status: "official"
 § 1. Abfindungsmenge ist die Alkoholmenge, die bei der Herstellung von Alkohol unter Abfindung der Alkoholsteuer unterliegt. Die Abfindungsmenge ist nach den Alkoholausbeuten für 100 Liter zur Destillation der in den §§ 2 und 3 genannten aufbereiteten alkoholbildenden Stoffe oder 100 kg des in § 4 genannten Getreides zu ermitteln. Von der in einer Abfindungsanmeldung insgesamt ermittelten Alkoholausbeute sind Mengen, die gemäß § 4 Abs. 2 Z 5 in Verbindung mit § 70 Abs. 1 des Alkohol – Steuer und Monopolgesetzes 1995, dem Abfindungsberechtigten als Hausbrand steuerfrei zustehen, vor Berechnung der Steuer abzuziehen.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR12054306","since":"1995-01-01"} -->
+<!-- {"label":"§ 2","id":"NOR12054883","since":"1996-05-01","amended_by":"BGBl. Nr. 115/1996"} -->
 
-§ 2. Unbeschadet der für Probebetriebe gemäß § 69 Abs. 3 des Alkohol – Steuer und Monopolgesetzes 1995 und in Abs. 3 vorgesehenen Regelungen, gelten für 100 Liter zur Destillation aufbereitete alkoholbildende Stoffe folgende Ausbeuten:
+§ 2. Unbeschadet der für Probebetriebe gemäß § 69 Abs. 3 des Alkohol – Steuer und Monopolgesetzes 1995, BGBl. Nr. 703/1994, und in § 3 vorgesehenen Regelungen, gelten für 100 Liter zur Destillation aufbereitete alkoholbildende Stoffe und Obstweine folgende Ausbeuten:
 l A
 - 1. Äpfel, Birnen 3
 - 2. Sonstiges Kernobst 2
 - 3. Zwetschken, Pflaumen, Mirabellen 5,5
-- 4. Kirschen 5
-- 5. Sonstiges Steinobst 3
-- 6. Wacholderbeeren, Vogelbeeren 1,5
-- 7. Sonstige Beeren 2
-- 8. Weintrauben 4,5
-- 9. Obstweinhefe und Traubenweinhefe, flüssig 3
-- 10. Obstweinhefe und Traubenweinhefe, gepreßt 2
-- 11. Treber und Trester 2,5
-- 12. Enzianwurzeln 2
-- 13. Halmrüben 2
+- 4. Kirschen, Weichseln 5
+- 5. Schlehen, Kornelkirschen 2
+- 6. Sonstiges Steinobst 3
+- 7. Wacholderbeeren, Vogelbeeren 1,5
+- 8. Hagebutten 2
+- 9. Sonstige Beeren 2
+- 10. Weintrauben 4,5
+- 11. Traubenwein 10
+- 12. Sonstiger Obstwein aus in Z 1 bis 9 genannten Stoffen 6
+- 13. Obstweinhefe und Traubenweinhefe, flüssig 3
+- 14. Obstweinhefe und Traubenweinhefe, gepreßt 2
+- 15. Treber und Trester 2,5
+- 16. Meisterwurz, Enzianwurzeln 2
+- 17. Halmrüben 2
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR12054307","since":"1995-01-01"} -->
+<!-- {"label":"§ 3","id":"NOR12054884","since":"1996-05-01","amended_by":"BGBl. Nr. 115/1996"} -->
 
-§ 3. Für Wein und gegorene Getränke aus den in § 2 genannten Waren entspricht die Alkoholausbeute für 100 Liter der alkoholbildenden Stoffe dem durchschnittlichen Alkoholgehalt dieser Stoffe vermindert um zwei. Als Nachweis des durchschnittlichen Alkoholgehaltes dient ein Untersuchungszeugnis einer Untersuchungsanstalt über eine repräsentative Probe jedes Stoffes, welcher zur Alkoholherstellung verwendet werden soll.
+§ 3. Abweichend von § 2 Z 11 und 12 gilt für 100 Liter Obstwein als Alkoholausbeute der durch eine Untersuchungsanstalt nachweislich festgestellte Alkoholgehalt (Volumenkonzentration in Prozent) einer repräsentativen Probe des zur Destillation bestimmten Stoffes, vermindert, soweit dadurch die Ausbeute nach § 2 für den maßgeblichen alkoholbildenden Stoff nicht unterschritten wird, höchstens um zwei.
 
 ## § 4
-<!-- {"label":"§ 4","id":"NOR12054308","since":"1995-01-01"} -->
+<!-- {"label":"§ 4","id":"NOR12054885","since":"1996-05-01","amended_by":"BGBl. Nr. 115/1996"} -->
 
-§ 4. Für 100 kg Getreide gilt eine Ausbeute von 18 l A. Die zur Verzuckerung der Maische bestimmten Zusätze sind wie Getreide zu berücksichtigen.
+§ 4. Für 100 kg Getreide gilt eine Ausbeute von 21 l A. Die zur Verzuckerung der Maische bestimmten Zusätze sind wie Getreide zu berücksichtigen.
 
 ## § 5
 <!-- {"label":"§ 5","id":"NOR12054309","since":"1995-01-01"} -->
@@ -93,32 +97,39 @@ bedingt ist und in der Abfindungsanmeldung erklärt wird. Brennfrist sind der Te
 § 11. Für die Abfindungsanmeldung ist der beim zuständigen Zollamt aufliegende Vordruck zu verwenden. Wird der dem Vordruck angeschlossene Zahlschein zur Entrichtung der Steuerschuld verwendet, so gilt die Zahlung an das Hauptzollamt als Zahlung an das zuständige Zollamt.
 
 ## § 12
-<!-- {"label":"§ 12","id":"NOR12054316","since":"1995-01-01"} -->
+<!-- {"label":"§ 12","id":"NOR12054887","since":"1996-05-01","amended_by":"BGBl. Nr. 115/1996"} -->
 
-§ 12. Diese Verordnung tritt gleichzeitig mit dem Inkrafttreten des Alkohol – Steuer und Monopolgesetzes 1995 in Kraft.
+§ 12. (1) Diese Verordnung tritt gleichzeitig mit dem Inkrafttreten des Alkohol – Steuer und Monopolgesetzes 1995 in Kraft.
+(2) § 2, § 3, § 4, die Anlage zu § 6 und § 12 dieser Verordnung in der Fassung der Verordnung BGBl. Nr. 115/1996 treten mit 1. Mai 1996 in Kraft.
 
 ## Anl. 1
-<!-- {"label":"Anl. 1","id":"NOR12054317","since":"1995-01-01"} -->
+<!-- {"label":"Anl. 1","id":"NOR12054886","since":"1996-05-01","amended_by":"BGBl. Nr. 115/1996"} -->
 
 **Anlage zu § 6 der VO-Abfindung**
 **Konstanten zur Ermittlung der Brenndauer**
 **Brenndauer = angemeldete Maischemenge in Hektoliter x Konstante**
-| Füllraum der Brennblase | Art des Brennverfahrens |
-| Roh- und Feinbrand Konstante | Dreiviertelbrennen und andere Konstante |
-| bis 30 Liter | 11,5 | 8,6 |
-| 35 | 11,0 | 8,3 |
-| 40 | 10,5 | 7,9 |
-| 45 | 9,4 | 7,1 |
-| 50 | 7,8 | 5,9 |
-| 55 | 7,2 | 5,4 |
-| 60 | 6,6 | 5,0 |
-| 65 | 6,3 | 4,7 |
-| 70 | 5,9 | 4,4 |
-| 75 | 5,8 | 4,3 |
-| 80 | 5,6 | 4,2 |
-| 85 | 5,4 | 4,0 |
-| 90 | 5,3 | 3,9 |
-| 95 | 5,0 | 3,8 |
-| 100 | 4,8 | 3,6 |
-| Darüber | 4,6 | 3,5 |
+| Füllraum der Brennblase | Konstante A | Konstante B *) | Konstante C **) |
+| Art des Brennverfahrens |
+| Roh- und Feinbrand | Dreiviertelbrennen |
+| bis 30 | 16,0 | 10,0 |
+| 35 | 13,6 | 8,5 |
+| 40 | 11,8 | 7,5 |
+| 45 | 10,4 | 6,6 |
+| 50 | 9,3 | 6,0 |
+| 55 | 8,4 | 5,4 |
+| 60 | 7,6 | 5,0 |
+| 65 | 7,0 | 4,5 |
+| 70 | 6,4 | 4,2 |
+| 80 | 5,5 | 3,7 | 3,4 |
+| 90 | 4,8 | 3,4 | 3,2 |
+| 100 | 4,2 | 3,2 | 3,0 |
+| 110 | 4,0 | 3,0 | 2,9 |
+| 120 | 4,0 | 3,0 | 2,8 |
+| 130 | 4,0 | 3,0 | 2,7 |
+| 140 | 4,0 | 3,0 | 2,6 |
+| 150 | 4,0 | 3,0 | 2,5 |
 Bruchteile einer Stunde sind auf volle Stunden aufzurunden!
+Unabhängig von der Art des Brennverfahrens ist bei Brenngeräten mit
+*) Dampfüberleitungsrohr Konstante B
+**) Verstärkungsanlagen (Böden, Dephlegmator) Konstante C
+anzuwenden.
