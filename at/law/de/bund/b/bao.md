@@ -246,6 +246,13 @@ angegebene Zeitpunkt.
 
 § 33. Von den Grundsätzen der §§ 28 bis 32 abweichende Bestimmungen der Abgabenvorschriften, insbesondere die im Bewertungsgesetz 1955, BGBl. Nr. 148, enthaltenen Anordnungen über die Zusammenfassung von Wirtschaftsgütern zu wirtschaftlichen Einheiten, bleiben unberührt.
 
+## § 34
+<!-- {"label":"§ 34","id":"NOR12043805","since":"1983-12-14","amended_by":"BGBl. Nr. 587/1983"} -->
+
+8. Gemeinnützige, mildtätige und kirchliche Zwecke.
+§34. (1) Die Begünstigungen, die bei Betätigung für gemeinnützige, mildtätige oder kirchliche Zwecke auf abgabenrechtlichem Gebiet in einzelnen Abgabenvorschriften gewährt werden, sind an die Voraussetzungen geknüpft, daß die Körperschaft, Personenvereinigung oder Vermögensmasse, der die Begünstigung zukommen soll, nach Gesetz, Satzung, Stiftungsbrief oder ihrer sonstigen Rechtsgrundlage und nach ihrer tatsächlichen Geschäftsführung ausschließlich und unmittelbar der Förderung der genannten Zwecke zumindest überwiegend im Bundesgebiet dient. Das Erfordernis der zumindest überwiegenden Förderung im Bundesgebiet entfällt für Entwicklungshilfe (§1 Abs.1 Entwicklungshilfegesetz, BGBl. Nr.474/1974).
+(2) Die in den §§35 bis 47 für Körperschaften getroffenen Anordnungen gelten auch für Personenvereinigungen, Vermögensmassen und für Betriebe gewerblicher Art von Körperschaften des öffentlichen Rechtes.
+
 ## § 35
 <!-- {"label":"§ 35","id":"NOR12043806","since":"1962-01-01"} -->
 
@@ -318,6 +325,11 @@ Nebenzwecken, keine anderen als gemeinnützige, mildtätige oder kirchliche Zwec
 - b) Die genannten Zwecke dürfen nicht anders als durch den wirtschaftlichen Geschäftsbetrieb erreichbar sein.
 - c) Der wirtschaftliche Geschäftsbetrieb darf zu abgabepflichtigen Betrieben derselben oder ähnlicher Art nicht in größerem Umfang in Wettbewerb treten, als dies bei Erfüllung der Zwecke unvermeidbar ist.
 (3) Unterhält eine Körperschaft einen wirtschaftlichen Geschäftsbetrieb, auf den weder die Voraussetzungen des Abs. 1 noch jene des Abs. 2 zutreffen, so findet § 44 Anwendung.
+
+## § 45a
+<!-- {"label":"§ 45a","id":"NOR12043817","since":"1983-12-14","amended_by":"BGBl. Nr. 587/1983"} -->
+
+§45a. Übersteigen Umsätze gemäß §1 Abs.1 Z1 und 2 des Umsatzsteuergesetzes1972, BGBl. Nr.223, die von einer Körperschaft im Rahmen von land- und forstwirtschaftlichen Betrieben, Gewerbebetrieben und wirtschaftlichen Geschäftsbetrieben gemäß §45 Abs.3 ausgeführt werden, im Veranlagungszeitraum insgesamt nicht den Betrag von 500000S, so gilt unbeschadet der Ermächtigung des §44 Abs.2 eine Bewilligung im Sinne der letztgenannten Bestimmung insoweit als erteilt, als die Abgabepflicht hinsichtlich dieser Betriebe zwar bestehen bleibt, die Begünstigungen der Körperschaft auf abgabenrechtlichem Gebiet jedoch nicht berührt werden. Voraussetzung dafür ist, daß erzielte Überschüsse dieser Betriebe zur Förderung gemeinnütziger, mildtätiger oder kirchlicher Zwecke der Körperschaft dienen.
 
 ## § 46
 <!-- {"label":"§ 46","id":"NOR12043818","since":"1962-01-01"} -->
@@ -2233,13 +2245,11 @@ S. 489;
 (2) Mit der Vollziehung dieses Bundesgesetzes ist das Bundesministerium für Finanzen, und zwar hinsichtlich der §§117 und 118 im Einvernehmen mit dem Bundesministerium für Inneres und hinsichtlich der §§82, 158 Abs.3, 160, 229, 233 und 234 im Einvernehmen mit dem Bundesministerium für Justiz betraut.
 
 ## Art. 2
-<!-- {"label":"Art. 2","id":"NOR12160479","since":"1981-12-31"} -->
+<!-- {"label":"Art. 2","id":"NOR12160480","since":"1983-12-14"} -->
 
 **Artikel II**
-**(Anm.: aus BGBl. Nr. 620/1981, zu § 132a, BGBl. Nr. 194/1961)**
-Art. I Z 2 ist anzuwenden
-- 1. auf noch nicht abgerechnete Lieferungen und sonstige Leistungen, die auf Grund eines Dauerschuldverhältnisses erbracht werden und in einen Abrechnungszeitraum fallen, der nach dem 31. Dezember 1981 endet,
-- 2. auf alle übrigen Lieferungen und sonstigen Leistungen, die nach dem 31. Dezember 1981 erbracht werden.
+**(Anm.: aus BGBl. Nr. 587/1983, zu § 34 Abs. 1, BGBl. Nr. 194/1961)**
+Art. I Z 1 ist auf Tatbestände anzuwenden, die nach dem 31. Dezember 1983 verwirklicht werden.
 
 ## Art. 3
 <!-- {"label":"Art. 3","id":"NOR12160477","since":"1976-12-17"} -->
