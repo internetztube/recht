@@ -715,7 +715,7 @@ Versicherungskostenbeitrag
 (3) Für das Erlöschen und für die Rückzahlung des Versicherungskostenbeitrages sind die §§ 50 und 51 anzuwenden.
 
 ## § 52b
-<!-- {"label":"§ 52b","id":"NOR12128369","since":"1999-03-01","amended_by":"BGBl. I Nr. 23/1999"} -->
+<!-- {"label":"§ 52b","id":"NOR40013590","since":"2000-12-30","amended_by":"BGBl. I Nr. 142/2000"} -->
 
 Studienabschlussstipendium
 § 52b. (1) Zur Förderung der Studienabschlussphase haben ordentliche Studierende an Universitäten und Universitäten der Künste Anspruch auf ein Studienabschlussstipendium in der Höhe von monatlich 15 000 S.
@@ -727,7 +727,7 @@ Studienabschlussstipendium
 - 5. ab Zuerkennung des Studienabschlussstipendiums jede Berufstätigkeit aufgibt,
 - 6. bisher noch kein Studienabschlussstipendium erhalten hat.
 (3) In der Studienabschlussphase befindet sich ein Studierender, wenn er das Thema der Diplomarbeit bereits übernommen hat und ihm neben dem Abschluss der Diplomarbeit höchstens Lehrveranstaltungen und Prüfungen aus Pflicht- und Wahlfächern im Umfang von zehn Semesterstunden oder zwei Fachprüfungen zum Abschluss des Studiums fehlen. Ist keine Diplomarbeit anzufertigen, so darf der Umfang der fehlenden Lehrveranstaltungen und Prüfungen höchstens zwanzig Semesterstunden oder vier Fachprüfungen betragen.
-(4) Der Studierende kann den Monat, ab dem ihm das Studienabschlussstipendium zuerkannt wird, in seinem Antrag bestimmen. Der Antrag kann frühestens drei Monate vor Beginn und muss spätestens drei Monate nach Beginn der beantragten Zuerkennung bei der Studienbeihilfenbehörde eingebracht werden. Die Auszahlung erfolgt durch zwölf Monate.
+(4) Weist der Studierende nicht innerhalb von sechs Monaten nach der letzten Auszahlung eines Studienabschluss-Stipendiums den Abschluss des geförderten Studiums nach, hat die Studienbeihilfenbehörde den ausbezahlten Betrag mit Bescheid zurückzufordern. Der Antrag kann frühestens drei Monate vor Beginn und muss spätestens drei Monate nach Beginn der beantragten Zuerkennung bei der Studienbeihilfenbehörde eingebracht werden. Die Auszahlung erfolgt durch zwölf Monate.
 (5) Weist der Studierende nicht innerhalb von achtzehn Monaten ab Zuerkennung den Abschluss des Studiums nach, ist das ausbezahlte Studienabschlussstipendium zurückzuzahlen. Für das Erlöschen und für die Rückzahlung des Studienabschlussstipendiums sind § 50 Abs. 1 und § 51 Abs. 1 Z 1 bis 4, Abs. 2, Abs. 3 Z 2 sowie Abs. 4 bis 6 anzuwenden.
 
 ## § 53
