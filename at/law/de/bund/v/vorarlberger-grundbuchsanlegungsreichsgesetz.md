@@ -31,11 +31,25 @@ Der Kreis der zur Beglaubigung der Echtheit von Unterschriften auf Privaturkunde
 **§. 1.**
 Der gerichtlichen oder notariellen Legalisirung der Unterschriften von Privaturkunden ist nach Maßgabe der nachfolgenden Bestimmungen die Beglaubigung der Unterschriften durch die als Legalisatoren in Grundbuchssachen bestellten Vertrauensmänner gleichzuachten. Doch kann auf Grund einer von dem Legalisator beglaubigten Urkunde eine grundbücherliche Eintragung nur im Lande Vorarlberg vorgenommen werden.
 
+## Art. 4 § 2
+<!-- {"label":"Art. 4 § 2","id":"NOR12022791","since":"1989-08-01","amended_by":"BGBl. Nr. 343/1989"} -->
+
+**§. 2.**
+(1) In der Regel ist für jede Gemeinde über Antrag des Gemeindeausschusses ein Legalisator zu bestellen. Ausnahmsweise kann für das Gebiet mehrerer benachbarter Gemeinden nur ein Legalisator bestellt werden. Insbesondere kann bei länger andauernder Verhinderung eines Legalisators der Legalisator einer Nachbargemeinde als dessen Substitut bestellt werden.
+(2) Die vom Gemeindeausschusse verlangte Bestellung eines Legalisators, der die gesetzliche Eignung besitzt (§. 3), kann nicht verweigert werden.
+
 ## Art. 4 § 3
 <!-- {"label":"Art. 4 § 3","id":"NOR12022792","since":"1900-03-15"} -->
 
 §. 3.
 Zum Amte eines Legalisators ist nur derjenige geeignet, welcher nach dem Gesetze nicht von der Wählbarkeit zum Mitgliede eines Gemeindeausschusses ausgeschlossen ist, welcher ferner in dem Gebiete, auf welches sich seine Amtswirksamkeit erstrecken soll, seinen ordentlichen Wohnsitz hat und von welchem nach seinen Eigenschaften und Verhältnissen eine verlässliche und dem Zwecke entsprechende Erfüllung seiner Aufgabe zu erwarten ist.
+
+## Art. 4 § 4
+<!-- {"label":"Art. 4 § 4","id":"NOR12022793","since":"1989-08-01","amended_by":"BGBl. Nr. 343/1989"} -->
+
+**§. 4.**
+(1) Die Bestellung der Legalisatoren erfolgt durch den Präsidenten des Oberlandesgerichtes auf Grund der von den Gemeindeausschüssen gemachten Vorschläge.
+(2) Gegen die Verfügung des Oberlandesgerichtspräsidenten, womit die Bestellung eines von dem Gemeindeausschusse vorgeschlagenen Legalisators verweigert wird, steht dem Gemeindeausschusse die Beschwerde an den Justizminister offen. Die Beschwerde ist binnen 14 Tagen nach erfolgter Zustellung der bezüglichen Entschließung bei dem Bezirksgerichte zu überreichen.
 
 ## Art. 4 § 5
 <!-- {"label":"Art. 4 § 5","id":"NOR12022794","since":"1900-03-15"} -->
@@ -43,11 +57,54 @@ Zum Amte eines Legalisators ist nur derjenige geeignet, welcher nach dem Gesetze
 **§. 5.**
 Dem Legalisator liegt ob, sich eines Amtssiegels zu bedienen, welches den österreichischen Adler, den Vor- und Zunamen des Legalisators, seine Amtseigenschaft und den Namen seines Wohnsitzes zu enthalten hat.
 
+## Art. 4 § 6
+<!-- {"label":"Art. 4 § 6","id":"NOR12022795","since":"1989-08-01","amended_by":"BGBl. Nr. 343/1989"} -->
+
+**§. 6.**
+(1) Vor Antritt des Amtes hat der Legalisator einen Eid nach folgender Eidesformel abzulegen:
+„Ich schwöre, dem Kaiser treu und gehorsam zu sein, die Staatsgrundgesetze unverbrüchlich beobachten und mein Amt als Legalisator in Grundbuchssachen nach Vorschrift der Gesetze genau und gewissenhaft versehen zu wollen. So wahr mir Gott helfe!“
+(2) Die Abnahme des Eides erfolgt durch den Präsidenten des Gerichtshofes erster Instanz. Dieser kann mit der Vornahme der Beeidigung den betreffenden Bezirksrichter betrauen.
+
 ## Art. 4 § 7
 <!-- {"label":"Art. 4 § 7","id":"NOR12022796","since":"1900-03-15"} -->
 
 **§. 7.**
 Der Präsident des Gerichtshofes erster Instanz bestimmt den Tag des Beginnes der Wirksamkeit des Legalisators.
+
+## Art. 4 § 8
+<!-- {"label":"Art. 4 § 8","id":"NOR12022797","since":"1989-08-01","amended_by":"BGBl. Nr. 343/1989"} -->
+
+**§. 8.**
+(1) Der Legalisator darf die Echtheit einer Unterschrift nur innerhalb seines Amtsgebietes und nur dann beglaubigen, wenn ihm die Partei, um deren Unterschrift es sich handelt, persönlich bekannt ist, oder deren Identität durch zwei verläßliche Zeugen bestätigt wird, und wenn die Partei die Urkunde in seiner Gegenwart eigenhändig unterfertigt oder die auf der Urkunde befindliche Unterfertigung vor ihm als die ihrige anerkannt.
+(2) Ob die Feststellung der Echtheit der Unterschrift in dieser oder jener Art erfolgte, hat der Legalisator in der Echtheitsclausel auf der Urkunde ausdrücklich anzugeben, ferner hat derselbe Ort und Tag der Amtshandlung nebst seiner ämtlichen Unterschrift und dem Amtssiegel beizufügen. Auch ist die Clausel mit der Geschäftszahl, unter welcher die Amtshandlung in dem von ihm zu führenden Legalisirungsregister erscheint, zu versehen und der Betrag der eingehobenen Legalisirungsgebür (§. 10, Absatz 1 und 2) ersichtlich zu machen.
+(3) Außer den Unterschriften solcher Personen, die im Amtsgebiete des Legalisators wohnen, darf derselbe auch die Unterschriften anderer Personen beglaubigen, wenn es sich um Urkunden handelt, die sich auf eine im Amtsgebiete liegende Realität beziehen, oder wenn wenigstens eine von den in der betreffenden Urkunde unterfertigten Personen innerhalb des Amtsgebietes ihren Wohnsitz hat.
+
+## Art. 4 § 9
+<!-- {"label":"Art. 4 § 9","id":"NOR12022798","since":"1989-08-01","amended_by":"BGBl. Nr. 343/1989"} -->
+
+**§. 9.**
+(1) In Sachen, in welchen der Legalisator selbst betheiligt ist, darf derselbe bei sonstiger Nichtigkeit der Beurkundung keine Beglaubigung von Unterschriften vornehmen.
+(2) Auch ist dem Legalisator die Beglaubigung von Unterschriften untersagt, wenn in der Urkunde eine Verfügung zum Vortheile seiner Ehefrau, seiner Eltern, Kinder oder Geschwister, der Geschwister seiner Ehefrau, der Ehegatten seiner Kinder oder Geschwister aufgenommen erscheint.
+
+## Art. 4 § 10
+<!-- {"label":"Art. 4 § 10","id":"NOR12022799","since":"1989-08-01","amended_by":"BGBl. Nr. 343/1989"} -->
+
+§. 10.
+(1) Dem Legalisator ist für die Beglaubigung einer Unterschrift von der Partei in der Regel eine Gebür zu entrichten. Das Nähere ist vom Justizminister im Verordnungswege derart festzusetzen, dass die Kosten der Beglaubigung einer Unterschrift durch den Lagalisator jene einer gerichtlichen Legalisirung nicht übersteigen.
+(2) Sind auf einer Urkunde die Unterschriften zweier oder mehrerer gleichzeitig erscheinender Personen zu beglaubigen, so beträgt die Legalisirungsgebür für die zweite und jede weitere Unterschrift die Hälfte der gemäß Abs. 1 festzusetzenden Gebür.
+(3) Die von dem Legalisator vorgenommenen Beglaubigungen unterliegen der für gleichartige notarielle Legalisirungen zu entrichtenden Stempelgebür.
+(4) In Angelegenheiten, bei denen es sich um Werte von nicht mehr als 3 000 S handelt und die im Sinne des § 34 GBG. 1955 als geringfügige Grundbuchssachen erscheinen, entfällt die Entrichtung jeder Legalisirungs- und Stempelgebür.
+
+## Art. 4 § 11
+<!-- {"label":"Art. 4 § 11","id":"NOR12022800","since":"1989-08-01","amended_by":"BGBl. Nr. 343/1989"} -->
+
+§. 11.
+(1) Der Legalisator besorgt bei Ausübung seines Amtes Geschäfte der Justizverwaltung und untersteht der Aufsicht des Bezirksgerichtes, in dessen Sprengel er seinen ordentlichen Wohnsitz hat (§. 3), und der Disciplinargewalt des Präsidenten des Gerichtshofes erster Instanz.
+(2) Dieser ist ermächtigt, den Legalisator wegen Ordnungswidrigkeiten in Geldstrafen bis zu 3 000 S zu Gunsten des Armenfondes des Wohnsitzes des Legalisators zu verfällen, nöthigenfalls dessen Suspension vom Dienste zu verfügen, und wenn sich ergeben sollte, daß der Legalisator die Eignung zu dem Amte nicht besitzt, sowie im Falle erwiesener Vertrauensunwürdigkeit dessen Entlassung auszusprechen.
+(3) Gegen Verfügungen des Präsidenten des Gerichtshofes erster Instanz kann der Legalisator die Beschwerde an den Oberlandesgerichtspräsidenten ergreifen.
+(4) Die Beschwerde ist binnen 14 Tagen nach Zustellung der betreffenden Verfügung bei dem Bezirksgerichte zu überreichen.
+(5) Beschwerden gegen die Suspension vom Dienste haben keine aufschiebende Wirkung.
+(6) Auf die Fortführung einer gegen den Legalisator eingeleiteten Disciplinaruntersuchung hat ein freiwilliger Amtsverzicht desselben keinen Einfluss.
 
 ## Art. 4 § 12
 <!-- {"label":"Art. 4 § 12","id":"NOR12022801","since":"1900-03-15"} -->
@@ -106,6 +163,30 @@ Die Bestimmungen des Gesetzes vom 30. März 1879, R. G. Bl. Nr. 50, betreffend d
 
 **Artikel XII.**
 Zur Herbeiführung der Beseitigung gesetzwidriger Eintragungen wird verfügt:
+
+## Art. 12 § 1
+<!-- {"label":"Art. 12 § 1","id":"NOR12022811","since":"1989-08-01","amended_by":"BGBl. Nr. 343/1989"} -->
+
+**§. 1.**
+(1) Das Oberlandesgericht hat, wenn es in Kenntnis kommt, dass eine Eintragung im Grundbuche vorgekommen ist, welche nach dem bestehenden Gesetze dem Gegenstande und Inhalte nach eine grundbücherliche Eintragung überhaupt nicht bilden kann, von amtswegen auf die Löschung der Eintragung zu erkennen.
+(2) Wenn auf Grund der gesetzwidrigen Eintragung grundbücherliche Rechte für dritte Personen eingetragen wurden, so ist auch auf deren Löschung zu erkennen.
+(3) Die Löschung der dem Gesetze widerstreitenden Eintragung der Theilung von Gebäuden nach materiellen Antheilen darf, wenn auf solchen Antheilen nachträglich erworbene Rechte dritter Personen haften, nur mit deren Zustimmung erfolgen.
+
+## Art. 12 § 2
+<!-- {"label":"Art. 12 § 2","id":"NOR12022812","since":"1989-08-01","amended_by":"BGBl. Nr. 343/1989"} -->
+
+**§. 2.**
+(1) Vor Fällung des Erkenntnisses sind die interessirten Parteien, allenfalls auch die betheiligten Verwaltungsbehörden zu hören, und ist auf eine gütliche Beilegung widerstreitender Privatinteressen hinzuwirken.
+(2) Das Erkenntnis ist im verstärkten Senate des Oberlandesgerichtes zu beschließen (§§. 36 und 42 des Gesetzes vom 27. November 1896, R. G. Bl. Nr. 217).
+(3) Gegen das Erkenntnis auf Löschung steht den Interessenten (und dem Oberstaatsanwalte) der Recurs an den Obersten Gerichtshof zu.
+(4) Das Erkenntnis ist nach Eintritt der Rechtskraft desselben in Vollzug zu setzen.
+
+## Art. 12 § 3
+<!-- {"label":"Art. 12 § 3","id":"NOR12022813","since":"1989-08-01","amended_by":"BGBl. Nr. 343/1989"} -->
+
+**§. 3.**
+(1) Die Einleitung des Verfahrens ist im Grundbuche anzumerken. Die Anmerkung hat die Wirkung, dass durch nach derselben erfolgte grundbücherliche Eintragungen ein Anspruch auf vorläufige Einvernehmung oder ein Recursrecht nicht begründet wird.
+(2) Die Anmerkung ist nach rechtkräftiger Durchführung des eingeleiteten Verfahrens zu löschen.
 
 ## Art. 12 § 4
 <!-- {"label":"Art. 12 § 4","id":"NOR12022814","since":"1900-03-15"} -->
