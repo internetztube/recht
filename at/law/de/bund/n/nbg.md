@@ -717,3 +717,8 @@ ARTIKEL XVI
 <!-- {"label":"Art. 16 § 86","id":"NOR12048353","since":"1984-02-01"} -->
 
 § 86. Mit der Vollziehung dieses Bundesgesetzes ist hinsichtlich der §§ 79 Abs. 1 und 81 der Bundesminister für Justiz, im übrigen der Bundesminister für Finanzen betraut.
+
+## Art. 16 § 87
+<!-- {"label":"Art. 16 § 87","id":"NOR12048354","since":"1991-12-07","amended_by":"BGBl. Nr. 625/1991"} -->
+
+§ 87. § 43 Abs. 2 in der Fassung des Bundesgesetzes BGBl. Nr. 625/1991 tritt mit 1. Jänner 1992 in Kraft.
