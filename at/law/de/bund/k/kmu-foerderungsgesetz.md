@@ -20,14 +20,14 @@ language_status: "official"
 (2) Die Förderungsmaßnahmen haben mit dem Ziel, durch eine verstärkte Förderung der KMU das Beschäftigungsvolumen, die Innovationskraft und die Dynamik der Wirtschaft zu erhöhen der Sicherung oder Hebung der Ertragsfähigkeit (Strukturverbesserung) von bestehenden KMU durch Erleichterung von Marktanpassungsmaßnahmen und von Maßnahmen zur Verbesserung der Wettbewerbsfähigkeit sowie der Gründung von wettbewerbsfähigen KMU zu dienen.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR12091102","since":"1999-01-01","amended_by":"BGBl. I Nr. 34/1999"} -->
+<!-- {"label":"§ 2","id":"NOR40010419","since":"2000-09-01","amended_by":"BGBl. I Nr. 82/2000"} -->
 
 Förderungsarten
 § 2. (1) Die Förderung kann gewährt werden durch:
 - 1. Annuitäten-, Zinsen- und Kreditkostenzuschüsse;
 - 2. sonstige Geldzuwendungen;
 - 3. sonstige geldwerte Leistungen, wie Beratungen oder Serviceleistungen.
-(2) Als weitere Förderungsmaßnahme steht die Übernahme von Haftungen (Bürgschaften, Garantien) durch die im Bundeseigentum stehende „BÜRGES Förderungsbank des Bundesministeriums für wirtschaftliche Angelegenheiten Gesellschaft mit beschränkter Haftung'', im folgenden kurz BÜRGES genannt, und durch die Österreichische Hotel- und Tourismusbank Gesellschaft m. b. H., im folgenden kurz ÖHT genannt, nach Maßgabe ihrer rechtlichen und finanziellen Möglichkeiten zur Verfügung.
+(2) Als weitere Förderungsmaßnahme stehen die Übernahme von Haftungen (Bürgschaften, Garantien) durch die im Bundeseigentum stehende BÜRGES Förderungsbank Gesellschaft mit beschränkter Haftung, im Folgenden kurz BÜRGES genannt, und die Übernahme von Haftungen und die Einräumung von Darlehen durch die Österreichische Hotel- und Tourismusbank Gesellschaft m.b.H., im Folgenden kurz ÖHT genannt, nach Maßgabe ihrer rechtlichen und finanziellen Möglichkeiten zur Verfügung.
 (3) Die Gewährung einer Förderung durch mehr als eine der Maßnahmen nach Abs. 1 und Abs. 2 für dasselbe Vorhaben sowie durch gemeinsame, den Zielsetzungen dieses Gesetzes entsprechende Förderungsmaßnahmen mit anderen Rechtsträgern ist zulässig.
 (4) Ein Rechtsanspruch des Förderungswerbers auf Gewährung einer Förderung wird durch dieses Bundesgesetz unmittelbar nicht begründet.
 
@@ -49,16 +49,16 @@ Förderungsarten
 (4) Die Abwicklungsstelle unterliegt hinsichtlich ihrer Tätigkeit nach diesem Bundesgesetz der Kontrolle durch den Rechnungshof.
 
 ## § 4
-<!-- {"label":"§ 4","id":"NOR12087864","since":"1996-08-21"} -->
+<!-- {"label":"§ 4","id":"NOR40010420","since":"2000-09-01","amended_by":"BGBl. I Nr. 82/2000"} -->
 
-Richtlinien
+**Richtlinien**
 § 4. (1) Für die Durchführung von Förderungsmaßnahmen sind Richtlinien zu erlassen.
 (2) Diese Förderungsrichtlinien haben jedenfalls Bestimmungen zu enthalten über
 - 1. den Gegenstand der Förderung;
 - 2. die förderbaren Kosten;
 - 3. persönliche und sachliche Voraussetzungen für das Erlangen der Förderung;
 - 4. Art und Ausmaß der Förderung;
-- 5. die Höhe eines allfälligen Haftungsentgeltes;
+- 5. die Höhe eines allfälligen Entgeltes (insbesondere Haftungs- oder Bearbeitungsentgelt);
 - 6. das Verfahren
   - a) Ansuchen (Art und Umfang der erforderlichen Unterlagen)
   - b) Entscheidung über ein Förderungsansuchen
@@ -66,13 +66,13 @@ Richtlinien
   - d) Kontrollrechte
   - e) Einstellung und Rückforderung der Förderung;
 - 7. den Gerichtsstand.
-(3) Diese Richtlinien sind im „Amtsblatt zur Wiener Zeitung'' kundzumachen. Aus besonderen in der Eigenart der betreffenden Förderung gelegenen Gründen, insbesondere wegen des Umfanges solcher Richtlinien, kann die Kundmachung auf den Hinweis beschränkt werden, daß Richtlinien erlassen wurden und wo in diese Einsicht genommen werden kann oder wo solche erhältlich sind.
+(3) Diese Richtlinien sind im „Amtsblatt zur Wiener Zeitung“ kundzumachen. Aus besonderen in der Eigenart der betreffenden Förderung gelegenen Gründen, insbesondere wegen des Umfanges solcher Richtlinien, kann die Kundmachung auf den Hinweis beschränkt werden, daß Richtlinien erlassen wurden und wo in diese Einsicht genommen werden kann oder wo solche erhältlich sind.
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR12091103","since":"1999-01-01","amended_by":"BGBl. I Nr. 34/1999"} -->
+<!-- {"label":"§ 5","id":"NOR40010421","since":"2000-09-01","amended_by":"BGBl. I Nr. 82/2000"} -->
 
 Förderungsentscheidung
-§ 5. (1) Die Entscheidungsbefugnis steht dem Bundesminister für wirtschaftliche Angelegenheiten zu, der diese Befugnis in Fällen geringer finanzieller oder sachlicher Bedeutung an die jeweilige Abwicklungsstelle delegieren kann. In diesem Fall entscheidet die Abwicklungsstelle im Namen und auf Rechnung des Bundes. Die Förderungsentscheidung ist vom Bundesminister für wirtschaftliche Angelegenheiten oder im Beauftragungsfall von der jeweiligen Abwicklungsstelle dem Förderungswerber in Form eines schriftlichen Förderungsanbotes zu übermitteln. Bietet die BÜRGES oder die ÖHT eine Haftungsübernahme an, so erfolgt dies im eigenen Namen und auf eigene Rechnung.
+§ 5. (1) Die Entscheidungsbefugnis steht dem Bundesminister für wirtschaftliche Angelegenheiten zu, der diese Befugnis in Fällen geringer finanzieller oder sachlicher Bedeutung an die jeweilige Abwicklungsstelle delegieren kann. In diesem Fall entscheidet die Abwicklungsstelle im Namen und auf Rechnung des Bundes. Die Förderungsentscheidung ist vom Bundesminister für wirtschaftliche Angelegenheiten oder im Beauftragungsfall von der jeweiligen Abwicklungsstelle dem Förderungswerber in Form eines schriftlichen Förderungsanbotes zu übermitteln. Bietet die BÜRGES eine Haftungsübernahme oder die ÖHT eine Haftungsübernahme und/oder eine Darlehenseinräumung an, so erfolgt dies im eigenen Namen und auf eigene Rechnung.
 (2) Zur Sicherung des durch die Förderungsmaßnahme angestrebten Erfolges sind die erforderlichen Auflagen und Bedingungen in das Förderungsanbot aufzunehmen.
 
 ## § 6
@@ -82,12 +82,12 @@ Förderungsentscheidung
 § 6. Die Mittel für Förderungen nach diesem Bundesgesetz werden nach Maßgabe der jeweiligen bundesfinanzgesetzlichen Ermächtigung aufgebracht.
 
 ## § 7
-<!-- {"label":"§ 7","id":"NOR12091104","since":"1999-01-01","amended_by":"BGBl. I Nr. 34/1999"} -->
+<!-- {"label":"§ 7","id":"NOR40010422","since":"2000-09-01","amended_by":"BGBl. I Nr. 82/2000"} -->
 
 **Haftungen**
-§ 7. (1) Der Bundesminister für Finanzen wird ermächtigt, sich namens des Bundes vertraglich zu verpflichten, die BÜRGES und die ÖHT schadlos zu halten, wenn diese aus der Erfüllung ihrer Verbindlichkeiten aus Förderungsmaßnahmen gemäß § 2 Abs. 2 Zahlungen zu leisten haben, soweit diese Zahlungen nicht im Rahmen jener Mittel Bedeckung finden, die der BÜRGES und der ÖHT für Zahlungen zur Erfüllung von Leistungen aus übernommenen Haftungen zur Verfügung stehen. In dem jeweiligen Vertrag ist jedenfalls auf die Absätze 2 bis 5 Bedacht zu nehmen sowie Aufbau und Verwendung einer Rücklage für Schadensfälle zu regeln.
-(2) Der Bundesminister für Finanzen darf Verpflichtungen gemäß Abs. 1 nur bis zu einem aushaftenden Gesamtobligo von 10,5 Milliarden Schilling an Kapital zuzüglich Zinsen und Kosten einerseits für die BÜRGES und von 3,5 Milliarden Schilling an Kapital zuzüglich Zinsen und Kosten andererseits für die ÖHT übernehmen.
-(3) Weiters darf der Bundesminister für Finanzen Verpflichtungen im Einzelfall nur bis zu einem Obligo von 10 Millionen Schilling an Kapital zuzüglich Zinsen und Kosten im Falle der BÜRGES sowie von 25 Millionen Schilling an Kapitel zuzüglich Zinsen und Kosten im Falle der ÖHT und für eine maximale Laufzeit von 20 Jahren übernehmen.
+§ 7. (1) Der Bundesminister für Finanzen wird ermächtigt, sich namens des Bundes vertraglich zu verpflichten, die BÜRGES und die ÖHT schadlos zu halten, wenn diese auf Grund von Förderungsmaßnahmen gemäß § 2 Abs. 2 entweder Ausfälle wegen Uneinbringlichkeit von durch sie selbst eingeräumten Darlehen erleiden oder Zahlungen aus von ihnen übernommenen Haftungen zu leisten haben, soweit diese Ausfälle und Zahlungen nicht im Rahmen jener Mittel Bedeckung finden, die der BÜRGES und der ÖHT für die Abdeckung derartiger Ausfälle oder für die Zahlungen zur Erfüllung von Leistungen aus übernommenen Haftungen zur Verfügung stehen. In dem jeweiligen Vertrag ist jedenfalls auf die Absätze 2 bis 5 Bedacht zu nehmen sowie Aufbau und Verwendung einer Rücklage für Schadensfälle zu regeln.
+(2) Der Bundesminister für Finanzen darf Verpflichtungen gemäß Abs. 1 nur bis zu einem Gesamtobligo von 10,5 Milliarden Schilling, ab 1. Jänner 2002 jedoch 750 Millionen Euro, an Kapital zuzüglich Zinsen und Kosten einerseits für die BÜRGES und 3,5 Milliarden Schilling, ab 1. Jänner 2002 jedoch 250 Millionen Euro, an Kapital zuzüglich Zinsen und Kosten andererseits für die ÖHT übernehmen.
+(3) Weiters darf der Bundesminister für Finanzen Verpflichtungen im Einzelfall nur bis zu einem Obligo von 25 Millionen Schilling, ab 1. Jänner 2002 jedoch 2 Millionen Euro, an Kapital zuzüglich Zinsen und Kosten und für eine maximale Laufzeit von 20 Jahren übernehmen.
 (4) Der Bundesminister für Finanzen hat zur Wahrung der Rechte und Interessen des Bundes je Abwicklungsstelle einen Beauftragten und einen Stellvertreter des Beauftragten zu bestellen. Der Beauftragte (Stellvertreter) hat die Voraussetzungen zur Übernahme der Verpflichtung des Bundes gemäß Abs. 1 bis 3 zu prüfen. Voraussetzung für die Übernahme der Verpflichtung des Bundes ist die Zustimmung des Beauftragten (Stellvertreters). Verweigert der Beauftragte (Stellvertreter) die Zustimmung, so kann die BÜRGES oder die ÖHT binnen acht Tagen, gerechnet vom Zeitpunkt der Verweigerung der Zustimmung an, beim Bundesminister für Finanzen die Erteilung der Zustimmung beantragen. Gleiches gilt, wenn der Beauftragte (Stellvertreter) nicht binnen zwei Wochen ab Kenntnis des Förderungsfalles entscheidet. Wird ein solcher Antrag nicht fristgerecht gestellt oder verweigert der Bundesminister für Finanzen die Zustimmung oder bestätigt er die Verweigerung der Zustimmung, so darf die BÜRGES oder die ÖHT eine solche Haftung nicht übernehmen. Die Zustimmung gilt als erteilt, wenn der Bundesminister für Finanzen nicht binnen zwei Wochen nach Einlangen des Antrages der BÜRGES oder der ÖHT eine Entscheidung trifft.
 (5) Dem Beauftragten und seinem Stellvertreter steht das Recht zu, in die Schriftstücke und Datenträger der BÜRGES und der ÖHT Einsicht zu nehmen, soweit es für die Erfüllung ihrer Aufgaben gemäß Abs. 4 erforderlich ist. § 76 Abs. 9 BWG in der jeweils geltenden Fassung ist auf den Beauftragten (Stellvertreter) sinngemäß anzuwenden.
 (6) Auf Haftungen gemäß Abs. 1 ist § 66 Abs. 2 BHG nicht anzuwenden.
