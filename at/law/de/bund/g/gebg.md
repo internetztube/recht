@@ -109,7 +109,7 @@ language_status: "official"
 (4) Der Gebührenschuldner hat die Gebühren des § 14 Tarifpost 7 Abs. 1 Z 4 bis 6 und Tarifpost 13 an die Urkundsperson (§ 3 Abs. 5), bei den übrigen Schriften und Amtshandlungen an die Behörde, bei der die gebührenpflichtige Schrift anfällt oder von der die gebührenpflichtige Amtshandlung vorgenommen wird, zu entrichten. Die Urkundsperson oder die Behörde haben auf der gebührenpflichtigen Schrift einen Vermerk über die Höhe der entrichteten oder zu entrichtenden Gebühr anzubringen. Verbleibt die gebührenpflichtige Schrift nicht im Verwaltungsakt, hat der Vermerk außerdem die Bezeichnung der Behörde oder der Urkundsperson sowie das Datum, an dem diese den Vermerk angebracht hat, zu enthalten. Für die Urkundsperson sind hinsichtlich der Gebühren des § 14 Tarifpost 7 Abs. 1 Z 4 bis 6 und Tarifpost 13 die Vorschriften des § 34 Abs. 1 sinngemäß anzuwenden.
 
 ## § 14
-<!-- {"label":"§ 14","id":"NOR40053611","since":"2004-07-15","amended_by":"BGBl. I Nr. 72/2004"} -->
+<!-- {"label":"§ 14","id":"NOR40053612","since":"2004-08-01","amended_by":"BGBl. I Nr. 72/2004"} -->
 
 § 14. Tarife der festen Stempelgebühren für Schriften und Amtshandlungen.
 Tarifpost
@@ -228,7 +228,7 @@ sonstige Eingaben im öffentlichen Fürsorgewesen;
 - 21. Eingaben an die parlamentarischen Organe und Einrichtungen (die Präsidenten des Nationalrates, die Präsidenten des Bundesrates, die parlamentarischen Ausschüsse, die Ausschußobmänner sowie die Parlamentsdirektion);
 - 22. Eingaben an gemäß § 40a KFG 1967, BGBl. Nr. 267, in der jeweils geltenden Fassung, eingerichtete Zulassungsstellen;
 - 23. Anträge auf Bekanntgabe von Umweltdaten nach dem Umweltinformationsgesetz, BGBl. Nr. 495/1993, in der jeweils geltenden Fassung, und nach gleichartigen landesgesetzlichen Vorschriften;
-- 24. Ansuchen um Ausstellung und Vornahme der im § 14 Tarifpost 8 Abs. 1 und 2, Tarifpost 9 und Tarifpost 16 angeführten Schriften und Amtshandlungen;
+- 24. Ansuchen um Ausstellung und Vornahme der in § 14 Tarifpost 8, Tarifpost 9 und Tarifpost 16 angeführten Schriften und Amtshandlungen;
 - 25. Anfragen über das Bestehen von Rechtsvorschriften oder deren Anwendung;
 - 26. Eingaben um Ausstellung von Bescheinigungen und Genehmigungen in Angelegenheiten der Verordnung (EG) Nr. 939/97 der Kommission vom 26. Mai 1997 mit Durchführungsbestimmungen zur Verordnung (EG) Nr. 338/97 des Rates über den Schutz von Exemplaren wild lebender Tiere und Pflanzenarten durch Überwachung des Handels in der jeweils geltenden Fassung;
 - 27. Eingaben um Ausstellung von Strafregisterbescheinigungen für ehrenamtliche Sanitäter gemäß § 14 Abs. 1 Z 1 Sanitätergesetz.
@@ -263,60 +263,27 @@ haben, sind gebührenfrei.
 Tarifpost
 8 Einreise- und Aufenthaltstitel
 (1) Erteilung eines Einreisetitels (Visum)
-1. Durchreisevisum (Visum B) ....................... 10 Euro.
-2. Reisevisum (Visum C)
-a) für den Aufenthalt bis zu 30 Tagen ........... 25 Euro;
-b) für den Aufenthalt bis zu 90 Tagen ........... 30,50 Euro;
-c) für den Aufenthalt bis zu 90 Tagen mit
-mehreren Einreisen, beginnend mit der zweiten
-Einreise ..................................... 35,60 Euro;
-d) für die mehrmalige Einreise mit einer
-Gültigkeitsdauer von einem Jahr .............. 50 Euro;
-e) für die mehrmalige Einreise mit einer
-Gültigkeitsdauer bis zu fünf Jahren .......... 50 Euro
-plus 30,50 Euro
-für jedes
-zusätzliche
-Jahr.
+1. Durchreisevisum (Visum B) ................... 35 Euro.
+2. Reisevisum (Visum C) ........................ 35 Euro.
 3. Sammelvisum
-a) Durchreisevisum (Visum B) für 5 bis
-50 Personen .................................. 10 Euro
-plus 1 Euro
-pro Person;
-b) Reisevisum (Visum C) für den Aufenthalt bis zu
-30 Tagen und für ein oder zwei Einreisen für
-5 bis 50 Personen ............................ 30,50 Euro
-plus 1 Euro
-pro Person;
-c) Reisevisum (Visum C) für den Aufenthalt bis zu
-30 Tagen für mehr als zwei Einreisen für 5 bis
-50 Personen .................................. 30,50 Euro
-plus 3 Euro
-pro Person.
-4. Durchreisevisum (Visum B) oder Reisevisum
-(Visum C)
-a) mit räumlich beschränkter Gültigkeit ......... 50 vH der für
-die
-betreffende
-Visakategorie
-(B oder C)
-geltenden
-Gebühr;
-b) an der Grenze ausgestellt .................... das Zweifache
-der für die
-betreffende
-Visakategorie
-(B oder C)
-geltenden
-Gebühr.
-5. Aufenthaltsvisum (Visum D) ...................... 43 Euro.
+Durchreisevisum (Visum B) oder Reisevisum
+(Visum C) für 5 bis 50 Personen ............. 35 Euro
+plus 1 Euro pro Person.
+4. Aufenthaltsvisum (Visum D) .................. 43 Euro.
+- 5. Aufenthaltsvisum, das gleichzeitig als Visum
+für den kurzfristigen Aufenthalt Gültigkeit
+besitzt (Visum D + C) ....................... 75 Euro.
 (2) 1. Die Erteilung von Einreisetiteln gemäß Abs. 1 sowie die Ausstellung von Diplomatenvisa und Dienstvisa, sind von den Verwaltungsabgaben des Bundes befreit;
 2. Einreisetitel gemäß Abs. 1, wenn diese der Wahrung kultureller, außenpolitischer, entwicklungspolitischer, humanitärer oder sonstiger erheblicher öffentlicher Interessen dienen oder dafür eine völkerrechtliche Verpflichtung besteht, sowie Diplomatenvisa und Dienstvisa, sofern Gegenseitigkeit besteht, sind von den Gebühren befreit.
 (3) Die Gebührenschuld für die Erteilung von Einreisetiteln gemäß Abs. 1 entsteht mit der Hinausgabe (Aushändigung) durch die Behörde. Gebührenschuldner ist derjenige, für den oder in dessen Interesse der Einreisetitel ausgestellt wird. Die Behörde darf den Einreisetitel nur nach erfolgter Entrichtung der Gebühr aushändigen.
 (4) Erfolgt die Ausstellung des Einreisetitels gemäß Abs. 1 durch eine Behörde eines Landes oder einer Gemeinde, steht dieser Gebietskörperschaft je erteiltem Einreisetitel ein Pauschalbetrag von 2,10 Euro zu.
-(5) Erteilung eines Aufenthaltstitels
-1. befristeter Aufenthaltstitel .................... 34,80 Euro,
-2. unbefristeter Aufenthaltstitel .................. 76 Euro.
+(5) Erteilung eines Aufenthaltstitels durch eine Behörde mit dem
+Sitz im Inland
+1. befristeter Aufenthaltstitel ................ 75 Euro
+2. unbefristeter Aufenthaltstitel
+(Niederlassungsnachweis) ................... 130 Euro
+(6) Die Erteilung von Aufenthaltstiteln gemäß Abs. 5 ist von den Verwaltungsabgaben des Bundes befreit.
+(7) Hinsichtlich des Entstehens der Gebührenschuld, des Gebührenschuldners sowie des Pauschalbetrages bei Aufenthaltstiteln gemäß Abs. 5 gelten die Abs. 3 und 4 sinngemäß mit der Maßgabe, dass der Pauschalbetrag im Falle des Abs. 5 Z 1 10 Euro, im Falle des Abs. 5 Z 2 38 Euro je erteiltem Aufenthaltstitel beträgt. Die Behörde darf den Aufenthaltstitel nur nach erfolgter Entrichtung der Gebühr aushändigen.
 Tarifpost
 9 Reisedokumente
 (1) Reisepässe
@@ -358,13 +325,13 @@ je Reisedokument ein Pauschalbetrag zu. Dieser beträgt in den Fällen
 - des Abs. 1 Z 3 ..................................... 34,50 Euro,
 - des Abs. 1 Z 4 ..................................... 13 Euro,
 - des Abs. 1 Z 6 ..................................... 30,50 Euro,
-- des Abs. 2 Z 1 ..................................... 34,80 Euro,
+- des Abs. 2 Z 1 ..................................... 35,00 Euro,
 - des Abs. 2 Z 2 ..................................... 3,60 Euro
 je Person,
 mindestens
 jedoch
 32,70 Euro.
-In den Fällen des Abs. 2 Z 3 steht der Gebietskörperschaft der gesamte Betrag zu. Wird durch Verordnung des Bundesministers für Inneres im Einvernehmen mit dem Hauptausschuss des Nationalrates gemäß § 3 Abs. 2 Passgesetz 1992 festgelegt, dass der Personalausweis im Format ID-1 gemäß ISO-Norm 7810 Stand 1995 zu gestalten ist, steht der Gebietskörperschaft mit Inkrafttreten der Verordnung ein Pauschalbetrag von 30,50 Euro je Personalausweis zu.
+In den Fällen des Abs. 2 Z 3 steht der Gebietskörperschaft der gesamte Betrag zu.
 Tarifpost
 10 (Anm.: aufgehoben durch BGBl. I Nr. 144/2001)
 Tarifpost
