@@ -203,6 +203,12 @@ Das Vermögen des Fonds ist getrennt vom sonstigen Vermögen zu verwalten. Der M
   - d) die §§ 409, 410 und 412 bis 414 mit der Maßgabe, daß hinsichtlich des Anspruches auf Leistung von Erstattungsbeträgen der Einspruch an den Landeshauptmann zusteht; eine Berufung an das Bundesministerium für soziale Verwaltung ist ausgeschlossen;
 - 4. die Bestimmungen des Achten Teiles über den Aufbau der Verwaltung.
 
+## Art. 1 § 20
+<!-- {"label":"Art. 1 § 20","id":"NOR12097408","since":"1992-12-30","amended_by":"BGBl. Nr. 833/1992"} -->
+
+**Inkrafttreten**
+§ 20. § 8 Abs. 7 und § 19 dieses Bundesgesetzes in der Fassung des Bundesgesetzes BGBl. Nr. 833/1992 tritt mit 1. Jänner 1993 in Kraft.
+
 ## Art. 2
 <!-- {"label":"Art. 2","id":"NOR12161247","since":"1990-06-01","amended_by":"BGBl. Nr. 408/1990"} -->
 

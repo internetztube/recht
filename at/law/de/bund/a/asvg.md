@@ -2552,6 +2552,11 @@ Witwenprovisionen sind, wenn ihnen weniger als 25 Versicherungsjahre zugrunde li
 (4) Für Selbstversicherte in der Krankenversicherung gemäß § 16 Abs. 2, für deren Beitragsgrundlage am 31. August 1992 § 76 Abs. 1 Z 2 erster Halbsatz anzuwenden ist, nach den Bestimmungen des Bundesgesetzes BGBl. Nr. 474/1992 aber nicht mehr anzuwenden wäre, ist die bisherige Beitragsgrundlage längstens bis 30. September 1992 weiter anzuwenden.
 (5) § 252 Abs. 2 Z 1 erster Halbsatz in der vor dem 1. September 1992 geltenden Fassung, ist in allen Fällen weiter anzuwenden, in denen das Kind das 18. Lebensjahr vor dem 1. September 1992 vollendet hat und eine im § 1 des Studienförderungsgesetzes 1983, BGBl. Nr. 436, genannte Einrichtung besucht hat.
 
+## § 549
+<!-- {"label":"§ 549","id":"NOR12094167","since":"1992-12-30","amended_by":"BGBl. Nr. 833/1992"} -->
+
+§ 549. § 5 Abs. 2 zweiter Satz dieses Bundesgesetzes in der Fassung des Bundesgesetzes BGBl. Nr. 833/1992 tritt mit 1. Jänner 1993 in Kraft.
+
 ## Art. 2
 <!-- {"label":"Art. 2","id":"NOR12161101","since":"1989-01-01"} -->
 
