@@ -663,10 +663,10 @@ Sonderbewertungsrechte
 (2) Ebenso ist das Arbeitsmarktservice berechtigt, im Falle von Kreditaufnahmen gemäß § 48 Abs. 1 Z 1 den Ersatzanspruch gegen den Bund gemäß § 48 Abs. 6 in voller Höhe der aushaftenden Kreditschuld zu aktivieren.
 
 ## § 50
-<!-- {"label":"§ 50","id":"NOR40013476","since":"2001-01-01","amended_by":"BGBl. I Nr. 142/2000"} -->
+<!-- {"label":"§ 50","id":"NOR40047274","since":"2003-01-01","amended_by":"BGBl. I Nr. 128/2003"} -->
 
-Arbeitsmarktrücklage
-§ 50. (1) Das durch Überweisungen des Bundes gemäß § 1 Abs. 2 Z 13 des Arbeitsmarktpolitik-Finanzierungsgesetzes (AMPFG), BGBl. Nr. 315/1994, entstehende Vermögen ist durch Bildung einer besonderen Rücklage (Arbeitsmarktrücklage) zu binden.
+**Arbeitsmarktrücklage**
+§ 50. (1) Das durch Überweisungen des Bundes gemäß § 1 Abs. 2 Z 11 des Arbeitsmarktpolitik-Finanzierungsgesetzes (AMPFG), BGBl. Nr. 315/1994, entstehende Vermögen ist durch Bildung einer besonderen Rücklage (Arbeitsmarktrücklage) zu binden.
 (2) Die Arbeitsmarktrücklage ist gewinnbringend so anzulegen, dass sie umgehend für Zwecke des § 51 herangezogen werden kann.
 
 ## § 51
