@@ -79,7 +79,7 @@ Steuerbefreiungen
 (3) Kommt es zu einer Änderung der für die Steuerbemessung maßgeblichen Verhältnisse, so ist dies ab dem Tag der Änderung zu berücksichtigen.
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR12053089","since":"1994-08-20","amended_by":"BGBl. Nr. 629/1994"} -->
+<!-- {"label":"§ 5","id":"NOR12054530","since":"1995-08-05","amended_by":"BGBl. Nr. 503/1995"} -->
 
 Steuersatz
 § 5. (1) Die Steuer beträgt je Monat bei
@@ -100,15 +100,10 @@ BGBl. Nr. 399/1967, in der Fassung der
 34. Novelle, BGBl. Nr. 579/1991,
 vorgeschriebenen Schadstoffgrenzwerte
 einhält;
-3. allen anderen Kraftfahrzeugen
-a) mit einem höchsten zulässigen Gesamtgewicht
-bis 3,5 Tonnen je Kilowatt der um 24 Kilowatt
-verringerten Motorleistung .................. 5,50 S,
+- 3. allen anderen Kraftfahrzeugen
+  - a) mit einem höchsten zulässigen Gesamtgewicht bis 3,5 Tonnen je Kilowatt der um 24 Kilowatt verringerten Motorleistung .................. 5,50 S,
 mindestens 55 S, höchstens 600 S;
-b) mit einem höchsten zulässigen Gesamtgewicht
-von mehr als 3,5 Tonnen für jede angefangene
-Tonne höchstes zulässiges Gesamtgewicht ..... 80 S,
-mindestens 600 S, höchstens 3 040 S, bei Anhängern höchstens 2 400 S. Die für einen Anhänger errechnete Monatssteuer ist jeweils um 100 S zu verringern, höchstens jedoch um den Betrag, der für den Anhänger an Steuer zu entrichten ist. Bei Sattelanhängern ist das kraftfahrrechtlich höchste zulässige Gesamtgewicht um die Sattellast zu verringern.
+  - b) mit einem höchsten zulässigen Gesamtgewicht von mehr als 3,5 Tonnen für jede angefangene Tonne höchstes zulässiges Gesamtgewicht 80 S, ab 1. Juli 1995 70 S, mindestens 600 S, höchstens 3 040 S, ab 1. Juli 1995 höchstens 2 660 S, bei Anhängern höchstens 2 400 S, ab 1. Juli 1995 höchstens 2 100 S. Die für einen Anhänger errechnete Monatssteuer ist jeweils um 100 S zu verringern, höchstens jedoch um den Betrag, der für den Anhänger an Steuer zu entrichten ist. Bei Sattelanhängern ist das kraftfahrrechtlich höchste zulässige Gesamtgewicht um die Sattellast zu verringern.
 (2) Für die Steuerberechnung gemäß Abs. 1 sind die im Typenschein oder im Bescheid über die Einzelgenehmigung eingetragenen Werte maßgebend. Bei unterschiedlichen Angaben über die Motorleistung ist die kleinere Zahl maßgebend. Ist die Motorleistung nicht in Kilowatt angegeben, hat die Umrechnung gemäß § 64 des Maß- und Eichgesetzes 1950, BGBl. Nr. 152, in der Fassung des Bundesgesetzes BGBl. Nr. 174/1973, zu erfolgen. Bruchteile von Kilowatt sind auf volle Kilowatt aufzurunden. Fehlt eine entsprechende Eintragung, ist bei Krafträdern ein Hubraum von 350 cm3, bei Personenkraftwagen und Kombinationskraftwagen eine Motorleistung von 50 Kilowatt, im übrigen ein höchstes zulässiges Gesamtgewicht von 8 Tonnen anzusetzen.
 (3) Zur Berechnung der Steuer ist der Monat mit 30 Tagen anzusetzen. Angefangene Tage zählen als volle Tage.
 (4) Für ein in einem ausländischen Zulassungsverfahren zugelassenes Kraftfahrzeug, das vorübergehend im Inland benützt wird, beträgt der Tagessteuersatz für:
