@@ -864,88 +864,99 @@ Artikel 120. (1) Die Festsetzung der weiteren Grundsätze für die Organisation 
 - 8. Bau- und Feuerpolizei.
 
 ## Art. 121
-<!-- {"label":"Art. 121","id":"NOR12002796","since":"1945-12-19","amended_by":"StGBl. Nr. 4/1945"} -->
+<!-- {"label":"Art. 121","id":"NOR12003717","since":"1948-08-14","amended_by":"BGBl. Nr. 143/1948"} -->
 
-**Fünftes Hauptstück.**
-**Rechnungskontrolle des Bundes.**
-Artikel 121. (1) Zur Überprüfung der Gebarung der gesamten Staatswirtschaft des Bundes, ferner der Gebarung der von Organen des Bundes verwalteten Stiftungen, Fonds und Anstalten ist der Rechnungshof berufen. Ihm kann auch die Überprüfung der Gebarung von Unternehmungen übertragen werden, an denen der Bund finanziell beteiligt ist.
+Fünftes Hauptstück.
+Rechnungs- und Gebarungskontrolle.
+Artikel 121. (1) Zur Überprüfung der Gebarung des Bundes, der Länder, der Gemeindeverbände, der Gemeinden und anderer durch Gesetz bestimmter Rechtsträger ist der Rechnungshof berufen.
 (2) Der Rechnungshof verfaßt den Bundesrechnungsabschluß und legt ihn dem Nationalrat vor.
-(3) Alle Urkunden über Staatsschulden (Finanz- und Verwaltungsschulden) sind, insoweit sie eine Verpflichtung des Bundes beinhalten, vom Präsidenten des Rechnungshofes gegenzuzeichnen; durch diese Gegenzeichnung wird lediglich die Gesetzmäßigkeit und rechnungsmäßige Richtigkeit der Gebarung bekräftigt.
+(3) Alle Urkunden über Finanzschulden des Bundes sind, soweit sich aus ihnen eine Verpflichtung des Bundes ergibt, vom Präsidenten des Rechnungshofes, in dessen Verhinderung von seinem Stellvertreter, gegenzuzeichnen. Die Gegenzeichnung gewährleistet lediglich die Gesetzmäßigkeit der Schuldaufnahme und die ordnungsmäßige Eintragung in das Hauptbuch der Staatsschuld.
 
 ## Art. 122
-<!-- {"label":"Art. 122","id":"NOR12002797","since":"1945-12-19","amended_by":"StGBl. Nr. 4/1945"} -->
+<!-- {"label":"Art. 122","id":"NOR12003718","since":"1948-08-14","amended_by":"BGBl. Nr. 143/1948"} -->
 
-Artikel 122. (1) Der Rechnungshof untersteht unmittelbar dem Nationalrat.
-(2) Der Rechnungshof besteht aus einem Präsidenten und den erforderlichen Beamten und Hilfskräften.
-(3) Der Präsident des Rechnungshofes wird auf Vorschlag des Hauptausschusses vom Nationalrat gewählt. Das Gelöbnis auf die Bundesverfassung leistet er vor dem Antritt seines Amtes dem Bundespräsidenten.
-(4) Der Präsident des Rechnungshofes darf keinem allgemeinen Vertretungskörper angehören und in den letzten vier Jahren nicht Mitglied der Bundesregierung oder einer Landesregierung gewesen sein.
+Artikel 122. (1) Der Rechnungshof untersteht unmittelbar dem Nationalrat. Er ist in Angelegenheiten der Bundesgebarung als Organ des Nationalrates, in Angelegenheiten der Länder-, Gemeindeverbände- und Gemeindegebarung als Organ des betreffenden Landtages tätig.
+(2) Der Rechnungshof ist von der Bundesregierung und den Landesregierungen unabhängig und nur den Bestimmungen des Gesetzes unterworfen.
+(3) Der Rechnungshof besteht aus einem Präsidenten, einem Vizepräsidenten und den sonst erforderlichen Beamten und Hilfskräften.
+(4) Der Präsident des Rechnungshofes wird auf Vorschlag des Hauptausschusses vom Nationalrat gewählt. Er leistet vor Antritt seines Amtes dem Bundespräsidenten die Angelobung.
+(5) Der Präsident des Rechnungshofes darf keinem allgemeinen Vertretungskörper angehören und in den letzten vier Jahren nicht Mitglied der Bundesregierung oder einer Landesregierung gewesen sein.
 
 ## Art. 123
-<!-- {"label":"Art. 123","id":"NOR12002798","since":"1945-12-19","amended_by":"StGBl. Nr. 4/1945"} -->
+<!-- {"label":"Art. 123","id":"NOR12003719","since":"1948-08-14","amended_by":"BGBl. Nr. 143/1948"} -->
 
-Artikel 123. (1) Der Präsident des Rechnungshofes ist hinsichtlich der Verantwortlichkeit den Mitgliedern der Bundesregierung gleichgestellt.
+Artikel 123. (1) Der Präsident des Rechnungshofes ist hinsichtlich der Verantwortlichkeit den Mitgliedern der Bundesregierung oder den Mitgliedern der in Betracht kommenden Landesregierung gleichgestellt, je nachdem der Rechnungshof als Organ des Nationalrates oder eines Landtages tätig ist.
 (2) Er kann durch Beschluß des Nationalrates abberufen werden.
 
 ## Art. 124
-<!-- {"label":"Art. 124","id":"NOR12002799","since":"1945-12-19","amended_by":"StGBl. Nr. 4/1945"} -->
+<!-- {"label":"Art. 124","id":"NOR12003720","since":"1948-08-14","amended_by":"BGBl. Nr. 143/1948"} -->
 
-Artikel 124. (1) Der Präsident wird von dem im Rang nächsten Beamten des Rechnungshofes vertreten.
-(2) Im Fall der Stellvertretung des Präsidenten gelten für den Stellvertreter die Bestimmungen des Artikels 123.
+Artikel 124. (1) Der Präsident des Rechnungshofes wird im Falle seiner Verhinderung vom Vizepräsidenten und, wenn auch dieser verhindert ist, von dem rangältesten Beamten des Rechnungshofes vertreten. Dies gilt auch, wenn das Amt des Präsidenten erledigt ist.
+(2) Im Falle der Stellvertretung des Präsidenten gelten für den Stellvertreter die Bestimmungen des Artikels 123, Absatz 1.
 
 ## Art. 125
-<!-- {"label":"Art. 125","id":"NOR12002800","since":"1945-12-19","amended_by":"StGBl. Nr. 4/1945"} -->
+<!-- {"label":"Art. 125","id":"NOR12003721","since":"1948-08-14","amended_by":"BGBl. Nr. 143/1948"} -->
 
-Artikel 125. (1) Die Beamten des Rechnungshofes ernennt auf Vorschlag und unter Gegenzeichnung des Präsidenten des Rechnungshofes der Bundespräsident; das gleiche gilt für die Verleihung von Amtstiteln. Doch kann der Bundespräsident den Präsidenten des Rechnungshofes ermächtigen, Beamte bestimmter Kategorien zu ernennen.
+Artikel 125. (1) Den Vizepräsidenten sowie die übrigen Beamten des Rechnungshofes ernennt auf Vorschlag und unter Gegenzeichnung des Präsidenten des Rechnungshofes der Bundespräsident; das gleiche gilt für die Verleihung der Amtstitel. Doch kann der Bundespräsident den Präsidenten des Rechnungshofes ermächtigen, Beamte bestimmter Kategorien zu ernennen.
 (2) Die Hilfskräfte ernennt der Präsident des Rechnungshofes.
 
 ## Art. 126
-<!-- {"label":"Art. 126","id":"NOR12002801","since":"1945-12-19","amended_by":"StGBl. Nr. 4/1945"} -->
+<!-- {"label":"Art. 126","id":"NOR12003722","since":"1948-08-14","amended_by":"BGBl. Nr. 143/1948"} -->
 
-Artikel 126. Kein Mitglied des Rechnungshofes darf an der Leitung und Verwaltung von Unternehmungen beteiligt sein, die dem Bund oder den Ländern Rechnung zu legen haben oder zum Bund oder einem Land in einem Subventions- oder Vertragsverhältnis stehen. Ausgenommen sind Unternehmungen, die ausschließlich die Förderung humanitärer Bestrebungen oder der wirtschaftlichen Verhältnisse von öffentlichen Angestellten oder deren Angehörigen zum Zweck haben.
+Artikel 126. Kein Mitglied des Rechnungshofes darf an der Leitung und Verwaltung von Unternehmungen beteiligt sein, die der Kontrolle durch den Rechnungshof unterliegen. Ebensowenig darf ein Mitglied des Rechnungshofes an der Leitung und Verwaltung sonstiger auf Gewinn gerichteter Unternehmungen teilnehmen.
 
 ## Art. 126a
-<!-- {"label":"Art. 126a","id":"NOR12002802","since":"1945-12-19","amended_by":"StGBl. Nr. 4/1945"} -->
+<!-- {"label":"Art. 126a","id":"NOR12003723","since":"1948-08-14","amended_by":"BGBl. Nr. 143/1948"} -->
 
-Artikel 126a. Der Rechnungshof hat auf Ersuchen der Bundesregierung oder eines Bundesministers in seinen Wirkungsbereich (Artikel 121, Absatz 1) fallende besondere Akte der Gebarungsüberprüfung durchzuführen und das Ergebnis der ersuchenden Stelle mitzuteilen.
+Artikel 126a. Entstehen zwischen dem Rechnungshof und der Bundesregierung oder einem Bundesminister oder einer Landesregierung Meinungsverschiedenheiten über die Auslegung der gesetzlichen Bestimmungen, die die Zuständigkeit des Rechnungshofes regeln, so entscheidet auf Anrufung durch die Bundes(Landes)regierung oder den Rechnungshof der Verfassungsgerichtshof in nichtöffentlicher Verhandlung. Das Verfahren wird durch Verordnung geregelt.
 
 ## Art. 126b
-<!-- {"label":"Art. 126b","id":"NOR12002803","since":"1945-12-19","amended_by":"StGBl. Nr. 4/1945"} -->
+<!-- {"label":"Art. 126b","id":"NOR12003724","since":"1948-08-14","amended_by":"BGBl. Nr. 143/1948"} -->
 
-Artikel 126b. Entstehen zwischen dem Rechnungshof und der Bundesregierung oder einem Bundesminister Meinungsverschiedenheiten über die Auslegung der gesetzlichen Bestimmungen, die die Zuständigkeiten des Rechnungshofes regeln, entscheidet auf Anrufung durch die Bundesregierung oder den Rechnungshof der Verfassungsgerichtshof in nichtöffentlicher Verhandlung. Das Verfahren wird durch Verordnung geregelt.
+Artikel 126b. (1) Der Rechnungshof hat die gesamte Staatswirtschaft des Bundes, ferner die Gebarung von Stiftungen, Fonds und Anstalten zu überprüfen die von Organen des Bundes oder von Personen (Personengemeinschaften) verwaltet werden, die hiezu von Organen des Bundes bestellt sind.
+(2) Der Kontrolle des Rechnungshofes unterliegt weiter die Gebarung von Unternehmungen, die der Bund allein betreibt oder an denen der Bund finanziell beteiligt ist. Überprüft der Rechnungshof die Gebarung einer solchen Unternehmung, so kann er auch die Gebarung von Unternehmungen überprüfen, an denen diese Unternehmung finanziell beteiligt ist. Einer finanziellen Beteiligung ist die treuhändige Verwaltung von Bundesvermögen, die Übernahme der Ertrags- oder Ausfallshaftung für eine Unternehmung, die Gewährung eines zur Führung einer Unternehmung notwendigen Darlehens aus Bundesmitteln oder die Zuwendung einer demselben Zwecke dienenden Beihilfe aus Bundesmitteln gleichzuhalten.
+(3) Der Rechnungshof ist befugt, die Gebarung öffentlich-rechtlicher Körperschaften mit Mitteln des Bundes zu überprüfen.
+(4) Der Rechnungshof hat auf begründetes Ersuchen der Bundesregierung oder eines Bundesministers in seinen Wirkungsbereich fallende besondere Akte der Gebarungsüberprüfung durchzuführen und das Ergebnis der ersuchenden Stelle mitzuteilen.
+(5) Die Überprüfung des Rechnungshofes hat sich auf die ziffernmäßige Richtigkeit, die Übereinstimmung mit den bestehenden Vorschriften, ferner auf die Sparsamkeit, Wirtschaftlichkeit und Zweckmäßigkeit zu erstrecken.
 
 ## Art. 126c
-<!-- {"label":"Art. 126c","id":"NOR12002804","since":"1945-12-19","amended_by":"StGBl. Nr. 4/1945"} -->
+<!-- {"label":"Art. 126c","id":"NOR12003725","since":"1948-08-14","amended_by":"BGBl. Nr. 143/1948"} -->
 
-Artikel 126c. (1) Der Rechnungshof hat jeden Bericht vor der Vorlage an den Nationalrat dem Bundeskanzler mitzuteilen. Die Bundesregierung kann binnen drei Wochen Äußerungen zu einem solchen Bericht erstatten, die der Rechnungshof auf ihren Wunsch zugleich mit dem Bericht dem Nationalrat vorzulegen hat. Der Bericht kann jedoch auch schon vor Ablauf dieser dreiwöchigen Frist mit Zustimmung der Bundesregierung dem Nationalrat vorgelegt werden. Nach der Vorlage an den Nationalrat ist der Bericht zu veröffentlichen.
+Artikel 126c. Der Rechnungshof ist befugt, die Gebarung der Träger der Sozialversicherung zu überprüfen.
+
+## Art. 126d
+<!-- {"label":"Art. 126d","id":"NOR12003726","since":"1948-08-14","amended_by":"BGBl. Nr. 143/1948"} -->
+
+Artikel 126d. (1) Der Rechnungshof erstattet dem Nationalrat über seine Tätigkeit jährlich spätestens bis zur ersten Sitzung der Herbsttagung Bericht. Überdies kann der Rechnunshof über einzelne Wahrnehmungen jederzeit unter allfälliger Antragstellung an den Nationalrat berichten. Der Rechnungshof hat jeden Bericht gleichzeitig mit der Vorlage an den Nationalrat dem Bundeskanzler mitzuteilen. Der Jahrestätigkeitsbericht des Rechnungshofes ist nach Vorlage an den Nationalrat zu veröffentlichen.
 (2) Für die Verhandlung der Berichte des Rechnungshofes wird im Nationalrat ein ständiger Ausschuß eingesetzt. Bei der Einsetzung ist der Grundsatz der Verhältniswahl einzuhalten. Der Ausschuß hat die Verhandlung jedes Berichtes binnen sechs Wochen durchzuführen. Dann erstattet er dem Nationalrat Bericht.
 
 ## Art. 127
-<!-- {"label":"Art. 127","id":"NOR12002805","since":"1945-12-19","amended_by":"StGBl. Nr. 4/1945"} -->
+<!-- {"label":"Art. 127","id":"NOR12003727","since":"1948-08-14","amended_by":"BGBl. Nr. 143/1948"} -->
 
-Artikel 127. (1) Der Rechnungshof hat die Gebarung der Länder zu überprüfen. Die Überprüfung hat sich auf die ziffernmäßige Richtigkeit, die Übereinstimmung mit den bestehenden Vorschriften, ferner die Wirtschaftlichkeit und Zweckmäßigkeit der Gebarung zu erstrecken. Die Überprüfung hat jedoch nicht auch die für die Gebarung maßgebenden Beschlüsse der verfassungsgemäß zuständigen Vertretungskörper zu umfassen. Der Rechnungshof ist bei dieser Tätigkeit unter sinngemäßer Anwendung der Artikel 126a, 126b und 126c als Organ des betreffenden Landtages tätig, dem der Präsident des Rechnungshofes in bezug auf diese Überprüfung verantwortlich ist (Artikel 142, Absatz 2, lit. c). Die nach Artikel 126a der Bundesregierung oder einem Bundesminister zustehenden Rechte stehen bezüglich der Gebarungskontrolle gegenüber dem Land der Landesregierung oder dem Landeshauptmann zu.
-(2) Jede Landesregierung hat alljährlich eine oder mehrere mit den besonderen Verhältnissen des Landes vertraute Personen, die nicht der Landesregierung angehören dürfen, dem Rechnungshof namhaft zu machen, die diesen bei Durchführung seiner auf das Land bezüglichen Tätigkeit zu unterstützen haben. Der Rechnungshof ist gehalten, allen Amtshandlungen, die er hinsichtlich der Gebarung eines Landes vornimmt, insbesondere den an Ort und Stelle vorzunehmenden Überprüfungen, den in Betracht kommenden Beauftragten des Landes zuzuziehen.
-(3) Ebenso hat der Rechnungshof in allen Fällen, in denen er über Kontrollergebnisse an den Landtag zu berichten beabsichtigt, diese Berichte vorher dem in Betracht kommenden Beauftragten des Landes und überdies, wenn das betreffende Land eine eigene Kontrollstelle besitzt, deren Vorstande mitzuteilen. Dem Beauftragten sowie dem Vorstande der eben erwähnten Kontrollstelle des Landes steht eine Frist von drei Wochen zur Äußerung offen.
-(4) Für die Zwecke der im Absatz 1 vorgesehenen Überprüfung haben die Landesregierungen die jährlichen Rechnungsabschlüsse über die Gebarung im selbständigen Wirkungsbereich der Länder dem Rechnungshof zu übermitteln.
-(5) Der Rechnungshof hat die Rechnungsabschlüsse auf Grund Einsichtnahme an Ort und Stelle in die Bücher und sonstigen mit der Gebarung im Zusammenhang stehenden Belege zu überprüfen und das Ergebnis der Überprüfung der Landesregierung mitzuteilen. Die Landesregierung legt den Bericht über das Ergebnis der Überprüfung dem Landtage zugleich mit dem Landesrechnungsabschluß vor.
-(6) Unternehmungen unterliegen der Überprüfung des Rechnungshofes wie die übrige Gebarung des Landes, wenn sie in der Privatwirtschaft des betreffenden Landes keine Konkurrenz haben. Hinsichtlich anderer Unternehmungen, die das Land allein betreibt, sowie hinsichtlich Unternehmungen, an denen das Land finanziell beteiligt ist oder für die es eine Ausfallshaftung trägt, hat der Rechnungshof die Betätigung des Landes als Teilhaber oder Bürge derartiger Unternehmungen auf Ersuchen der Landesregierung zu überprüfen und das Ergebnis seiner Prüfung der Landesregierung mitzuteilen.
-(7) Der Rechnungshof hat das Ergebnis seiner Gebarungsüberprüfung auch der Bundesregierung zur Kenntnis zu bringen.
-(8) Die Bestimmungen dieses Artikels gelten auch für die Überprüfung der Gebarung (Landes- und Gemeindegebarung) der Bundeshauptstadt Wien mit der Maßgabe, daß an Stelle des Landtages der Gemeinderat, an Stelle der Landesregierung der Stadtsenat und an Stelle des Landeshauptmannes der Bürgermeister zu treten hat.
+Artikel 127. (1) Der Rechnungshof hat die in den selbständigen Wirkungsbereich der Länder fallende Gebarung sowie die Gebarung von Stiftungen, Fonds und Anstalten zu überprüfen, die von Organen eines Landes oder von Personen (Personengemeinschaften) verwaltet werden, die hiezu von Organen eines Landes bestellt sind. Die Überprüfung hat sich auf die ziffernmäßige Richtigkeit, die Übereinstimmung mit den bestehenden Vorschriften, ferner auf die Sparsamkeit, Wirtschaftlichkeit und Zweckmäßigkeit der Gebarung zu erstrecken; sie umfaßt jedoch nicht die für die Gebarung maßgebenden Beschlüsse der verfassungsmäßig zuständigen Vertretungskörper.
+(2) Die Landesregierungen haben alljährlich die Voranschläge und Rechnungsabschlüsse dem Rechnungshof zu übermitteln.
+(3) Unternehmungen, die ein Land allein betreibt oder an denen alle finanziellen Anteile einem Land zustehen, unterliegen der Überprüfung wie die übrige Gebarung des Landes. Dies gilt auch für Unternehmungen, an denen außer einem Land ausschließlich öffentlich-rechtliche Gebietskörperschaften finanziell beteiligt sind. Andere Unternehmungen, an denen das Land finanziell beteiligt ist, überprüft der Rechnungshof nur auf begründetes Ersuchen der Landesregierung. Hinsichtlich des Begriffes der finanziellen Beteiligung gilt Artikel 126b, Absatz 2, sinngemäß.
+(4) Der Rechnungshof ist befugt, die Gebarung öffentlich-rechtlicher Körperschaften mit Mitteln des Landes zu überprüfen.
+(5) Das Ergebnis seiner Überprüfung hat der Rechnungshof der Landesregierung zur Vorlage an den Landtag und zur allfälligen Abgabe einer Äußerung mitzuteilen, die binnen drei Wochen zu erstatten ist. Die Landesregierung hat die auf Grund des Prüfungsergebnisses getroffenen Maßnahmen innerhalb von drei Monaten dem Rechnungshof mitzuteilen.
+(6) Der Rechnungshof hat den an den Landtag erstatteten Bericht samt einer allfälligen Äußerung der Landesregierung auch der Bundesregierung zur Kenntnis zu bringen.
+(7) Der Rechnungshof hat auf begründetes Ersuchen einer Landesregierung in seinen Wirkungsbereich fallende besondere Akte der Gebarungsüberprüfung durchzuführen und das Ergebnis der ersuchenden Stelle mitzuteilen.
+(8) Die Bestimmungen dieses Artikels gelten auch für die Überprüfung der Gebarung der Stadt Wien, wobei an die Stelle des Landtages der Gemeinderat und an Stelle der Landesregierung der Stadtsenat tritt.
 
 ## Art. 127a
-<!-- {"label":"Art. 127a","id":"NOR12002806","since":"1945-12-19","amended_by":"StGBl. Nr. 4/1945"} -->
+<!-- {"label":"Art. 127a","id":"NOR12003728","since":"1948-08-14","amended_by":"BGBl. Nr. 143/1948"} -->
 
-Artikel 127a. (1) Die Gebarung der Gemeinden mit über 20.000 Einwohnern (Städte, Ortsgemeinden) unterliegt der Überprüfung durch den Rechnungshof. Die Überprüfung hat sich auf die ziffernmäßige Richtigkeit, die Übereinstimmung mit den bestehenden Vorschriften, ferner die Wirtschaftlichkeit und Zweckmäßigkeit der Gebarung zu erstrecken. Der Rechnungshof übt diese Überprüfung als Organ des zuständigen Landtages aus, dem der Präsident des Rechnungshofes in bezug auf diese Überprüfung verantwortlich ist.
-(2) Der Rechnungshof ist befugt, durch Einschau an Ort und Stelle in die Bücher und in die sonstigen mit der Gebarung im Zusammenhang stehenden Belege die Gebarung im ganzen oder hinsichtlich gewisser Teilgebiete zu überprüfen. Unbeschadet seiner Überprüfungstätigkeit auf Grund der vorstehenden Bestimmungen hat der Rechnungshof auf begründetes Ersuchen der zuständigen Landesregierung besondere, in seinen Wirkungsbereich fallende Akte der Gebarungsüberprüfung bei den im Absatz 1 bezeichneten Gemeinden durchzuführen und das Ergebnis der Landesregierung mitzuteilen.
-(3) Die Bestimmungen des Artikels 127, Absätze 2 bis 4, sind sinngemäß auf die Überprüfung der Gemeindegebarung anzuwenden, mit der Maßgabe, daß an Stelle der in den Absätzen 2 und 3 genannten Beauftragten des Landes solche der Gemeinden treten.
-(4) Das Ergebnis seiner Überprüfung hat der Rechnungshof dem Gemeindevorstand sowie der zuständigen Landesregierung, letzterer zusammen mit den seitens des Gemeindevorstandes hiezu allenfalls gemachten Äußerungen, mitzuteilen. Die Landesregierung bringt die Vorlage des Rechnungshofes dem Landtag zur Kenntnis.
-(5) Unternehmungen unterliegen der Überprüfung des Rechnungshofes wie die übrige Gebarung der Gemeinden, wenn sie in der Privatwirtschaft der betreffenden Gemeinden keine Konkurrenz haben. Hinsichtlich anderer Unternehmungen, die die Gemeinde allein betreibt, sowie hinsichtlich Unternehmungen, an denen eine Gemeinde finanziell beteiligt ist oder für die sie eine Ausfallshaftung trägt, hat der Rechnungshof die Betätigung der Gemeinde als Teilhaber oder Bürge derartiger Unternehmungen auf Ersuchen der zuständigen Landesregierung zu überprüfen und das Ergebnis seiner Prüfung unter Einhaltung des im Absatz 4 angeordneten Vorganges der Landesregierung mitzuteilen.
-(6) Der Rechnungshof hat auf begründetes Ersuchen der zuständigen Landesregierung auch die Gebarung von Gemeinden mit weniger als 20.000 Einwohnern fallweise zu überprüfen und das Ergebnis dieser Überprüfung der Landesregierung mitzuteilen.
-(7) Artikel 127, Absatz 7, findet sinngemäß Anwendung.
+Artikel 127a. (1) Der Kontrolle durch den Rechnungshof unterliegt die Gebarung der Gemeinden mit mindestens 20.000 Einwohnern sowie die Gebarung von Stiftungen, Fonds und Anstalten, die von Organen einer Gemeinde oder von Personen (Personengemeinschaften) verwaltet werden, die hiezu von Organen einer Gemeinde bestellt sind. Die Überprüfung hat sich auf die ziffernmäßige Richtigkeit, die Übereinstimmung mit den bestehenden Vorschriften, ferner auf die Sparsamkeit, Wirtschaftlichkeit und Zweckmäßigkeit der Gebarung zu erstrecken.
+(2) Die Bürgermeister haben alljährlich die Voranschläge und Rechnungsabschlüsse dem Rechnungshof und gleichzeitig der Landesregierung zu übermitteln.
+(3) Unternehmungen, die eine Gemeinde allein betreibt oder an denen alle finanziellen Anteile einer solchen Gemeinde zustehen, unterliegen der Überprüfung des Rechnungshofes wie die übrige Gebarung der Gemeinde. Dies gilt, sofern nicht ohnedies die Prüfungszuständigkeit des Rechnungshofes gemäß Artikel 127, Absatz 3, Satz 2, gegeben ist, auch für Unternehmungen, an denen außer einer Gemeinde mit mindestens 20.000 Einwohnern ausschließlich öffentlich-rechtliche Gebietskörperschaften finanziell beteiligt sind. Andere Unternehmungen, an denen die Gemeinde finanziell beteiligt ist, überprüft der Rechnungshof nur auf begründetes Ersuchen der Landesregierung. Hinsichtlich des Begriffes der finanziellen Beteiligung gilt Artikel 126b, Absatz 2, sinngemäß.
+(4) Der Rechnungshof ist befugt, die Gebarung öffentlich-rechtlicher Körperschaften mit Mitteln einer Gemeinde mit mindestens 20.000 Einwohnern zu überprüfen.
+(5) Das Ergebnis seiner Überprüfung hat der Rechnungshof dem Bürgermeister zur Vorlage an den Gemeinderat und zur allfälligen Abgabe einer Äußerung mitzuteilen, die binnen drei Wochen zu erstatten ist. Nach Ablauf dieser Frist übermittelt der Rechnungshof das Prüfungsergebnis samt einer allenfalls abgegebenen Äußerung der Landesregierung, die die Vorlage dem Landtag mitteilt. Der Bürgermeister hat die auf Grund des Prüfungsergebnisses getroffenen Maßnahmen innerhalb von drei Monaten dem Rechnungshof mitzuteilen.
+(6) Der Rechnungshof hat das Ergebnis seiner Gebarungsüberprüfung auch der Bundesregierung mitzuteilen.
+(7) Der Rechnungshof hat auf begründetes Ersuchen der zuständigen Landesregierung auch die Gebarung von Gemeinden mit weniger als 20.000 Einwohnern fallweise zu überprüfen und das Ergebnis dieser Überprüfung der Landesregierung mitzuteilen. Die Absätze 1 und 3 dieses Artikels finden Anwendung.
+(8) Die für die Überprüfung der Gebarung der Gemeinden mit mindestens 20.000 Einwohnern geltenden Bestimmungen sind bei der Überprüfung der Gebarung der Gemeindeverbände sinngemäß anzuwenden.
 
 ## Art. 128
-<!-- {"label":"Art. 128","id":"NOR12002807","since":"1945-12-19","amended_by":"StGBl. Nr. 4/1945"} -->
+<!-- {"label":"Art. 128","id":"NOR12003730","since":"1948-08-14","amended_by":"BGBl. Nr. 143/1948"} -->
 
-Artikel 128. Die näheren Bestimmungen über die Tätigkeit des Rechnungshofes erfolgen durch Bundesgesetz.
+Artikel 128. Die näheren Bestimmungen über die Einrichtung und Tätigkeit des Rechnungshofes werden durch Bundesgesetz getroffen.
 
 ## Art. 129
 <!-- {"label":"Art. 129","id":"NOR12003564","since":"1946-12-25","amended_by":"BGBl. Nr. 211/1946"} -->
