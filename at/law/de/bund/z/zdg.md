@@ -13,11 +13,11 @@ language_status: "official"
 # Zivildienstgesetz 1986
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR12063465","since":"1992-01-01","amended_by":"BGBl. Nr. 675/1991"} -->
+<!-- {"label":"§ 1","id":"NOR12063577","since":"1992-07-01","amended_by":"BGBl. Nr. 424/1992"} -->
 
 **Abschnitt I**
 **Allgemeine Grundsätze**
-§ 1. (Verfassungsbestimmung) Die Erlassung und Aufhebung von Vorschriften, wie sie in diesem Bundesgesetz enthalten sind, sowie die Vollziehung dieser Vorschriften sind auch in den Belangen Bundessache, hinsichtlich derer das Bundes-Verfassungsgesetz in der Fassung von 1929 etwas anderes besagt. Die in diesen Vorschriften geregelten Angelegenheiten können unmittelbar von Bundesbehörden versehen werden.
+§ 1. (Verfassungsbestimmung) Die Erlassung und Aufhebung von Vorschriften, wie sie in diesem Bundesgesetz enthalten sind, sowie die Vollziehung dieser Vorschriften sind auch in den Belangen Bundessache hinsichtlich derer das Bundes-Verfassungsgesetz in der Fassung von 1929 etwas anderes besagt. Die in diesen Vorschriften geregelten Angelegenheiten können unmittelbar von Bundesbehörden versehen werden.
 
 ## § 2
 <!-- {"label":"§ 2","id":"NOR12063466","since":"1992-01-01","amended_by":"BGBl. Nr. 675/1991"} -->
@@ -397,9 +397,9 @@ nicht überschreiten.
 (5) Die Exekutionsordnung, RGBl. Nr. 79/1896, regelt, inwieweit Ansprüche nach diesem Bundesgesetz pfändbar sind.
 
 ## § 25a
-<!-- {"label":"§ 25a","id":"NOR12063482","since":"1992-06-01","amended_by":"BGBl. Nr. 675/1991"} -->
+<!-- {"label":"§ 25a","id":"NOR12063578","since":"1992-07-01","amended_by":"BGBl. Nr. 424/1992"} -->
 
-§ 25a. (1) Dem Zivildienstleistenden gebührt an Stelle der dem Wehrmann nach dem Heeresgebührengesetz 1985 - HGG, BGBl. Nr. 87, zustehenden Ansprüche für Taggeld, Monatsprämie, Unterbringung, Bekleidung und Reinigung der Bekleidung eine Pauschalvergütung (Grundvergütung und Zuschläge).
+§ 25a. (1) Dem Zivildienstleistenden gebührt an Stelle der dem Wehrmann nach dem Heeresgebührengesetz 1992 - HGG 1992, BGBl. Nr. 422, zustehenden Ansprüche für Monatsgeld, Prämie im Grundwehrdienst, Unterbringung, Bekleidung und Reinigung der Bekleidung eine Pauschalvergütung (Grundvergütung und Zuschlag).
 (2) Die Grundvergütung nach Abs. 1 beträgt monatlich:
 1. Bei einem ordentlichen Zivildienst nach § 8
 Abs. 1 und § 8a Abs. 1 sowie bei einem daran
@@ -408,12 +408,10 @@ nach § 8a Abs. 6 ............................ 3 102 S
 und
 2. bei einem außerordentlichen Zivildienst nach
 § 21 Abs. 1 ................................. 2 922 S.
-(3) Die Zuschläge nach Abs. 1 zur Grundvergütung für erhöhtes
-Taggeld betragen monatlich:
-1. Bei Einsätzen nach § 8a Abs. 1 und § 21
-Abs. 1 ...................................... 600 S
-und
-2. bei Einsätzen nach § 8a Abs. 6 .............. 1 200 S.
+(3) Der Zuschlag nach Abs. 1 zur
+Grundvergütung beträgt bei Einsätzen
+nach § 8a Abs. 1, § 8a Abs. 6 und § 21
+Abs. 1 monatlich ................................. 1 500 S.
 (4) Soweit der Bund oder der Rechtsträger der Einrichtung für die
 nachstehenden Leistungen sorgt, ist die Grundvergütung gemäß Abs. 2
 nach Maßgabe der §§ 27 bis 30 für jeden vollen Monat wie folgt zu
@@ -464,7 +462,7 @@ auf unentgeltliche Verpflegung. Er ist verpflichtet, an dieser Verpflegung teilz
 (2) In diesen Fällen ist die in Betracht kommende Grundvergütung nach § 25a Abs. 2 um den in § 25a Abs. 4 Z 3 und/oder 4 festgesetzten Betrag zu kürzen.
 
 ## § 31
-<!-- {"label":"§ 31","id":"NOR12063510","since":"1992-06-01","amended_by":"BGBl. Nr. 675/1991"} -->
+<!-- {"label":"§ 31","id":"NOR12063579","since":"1992-07-01","amended_by":"BGBl. Nr. 424/1992"} -->
 
 § 31. (1) Dem Zivildienstpflichtigen sind die notwendigen Fahrtkosten für folgende Reisen zu ersetzen:
 - 1. Bei Antritt des Zivildienstes die Anreise von der Wohnung oder Arbeitsstelle des Zivildienstpflichtigen im Inland, sofern aber diese im Ausland gelegen sind, von der Staatsgrenze zur Einrichtung (Dienstverrichtungsstelle),
@@ -472,7 +470,7 @@ auf unentgeltliche Verpflegung. Er ist verpflichtet, an dieser Verpflegung teilz
 - 1b. bei Beendigung des Grundlehrganges die Rückreise auf der in Z 1a genannten Strecke,
 - 2. bei Beendigung des Zivildienstes die Rückreise auf der in Z 1 genannten Strecke,
 - 3. die bei Antritt und Beendigung einer Dienstfreistellung nach § 23a notwendige Hin- und Rückreise auf der in Z 1 genannten Strecke,
-- 4. vier Fahrten im Monat während des Grundzivildienstes in beliebiger Richtung auf der in Z 1 genannten Strecke, soweit im selben Monat nicht Z 2 oder Z 3 anzuwenden ist und sofern es die jeweiligen Erfordernisse des Zivildienstes sonst zulassen, daß der Zivildienstleistende seine Einrichtung verläßt,
+- 4. vier Fahrten im Monat während des ordentlichen Zivildienstes in beliebiger Richtung auf der in Z 1 genannten Strecke, soweit im selben Monat nicht Z 2 oder Z 3 anzuwenden ist und sofern es die jeweiligen Erfordernisse des Zivildienstes sonst zulassen, daß der Zivildienstleistende seine Einrichtung verläßt,
 - 5. bei Versetzung nach § 18 die Reise von der bisherigen Einrichtung zur neuen Einrichtung,
 - 6. die täglichen Fahrten zwischen der Unterkunft (Wohnung) im Dienstort und der Einrichtung (Dienstverrichtungsstelle),
 - 7. die täglichen Fahrten nach § 27 Abs. 2,
@@ -489,13 +487,13 @@ auf unentgeltliche Verpflegung. Er ist verpflichtet, an dieser Verpflegung teilz
 Die Abs. 5 und 6 sind sinngemäß anzuwenden.
 
 ## § 32
-<!-- {"label":"§ 32","id":"NOR12063489","since":"1992-06-01","amended_by":"BGBl. Nr. 675/1991"} -->
+<!-- {"label":"§ 32","id":"NOR12063581","since":"1992-07-01","amended_by":"BGBl. Nr. 424/1992"} -->
 
 § 32. (1) Die nach den §§ 26 bis 30 sowie nach § 31 Abs. 1 Z 1 bis 7 und Abs. 8 gebührenden Beträge sind vom Bund zu tragen. Das Bundesministerium für Inneres hat sie zu berechnen, zahlbar zu stellen, auszuzahlen und zu verrechnen. Auf Verlangen des Bundesministeriums für Inneres ist der Rechtsträger der Einrichtung verpflichtet, die Auszahlung durchzuführen.
-(2) Die Pauschalvergütung (Grundvergütung und Zuschläge) ist am Dienstantrittstag für den laufenden Monat, für die übrige Zeit jeweils am ersten jeden Monats im voraus auszuzahlen. § 44 Abs. 1 und 2 HGG ist anzuwenden.
+(2) Die Pauschalvergütung (Grundvergütung und Zuschläge) ist am Dienstantrittstag für den laufenden Monat, für die übrige Zeit jeweils am ersten jeden Monats im voraus auszuzahlen. § 49 Abs. 1 bis 3 HGG 1992 ist anzuwenden.
 (3) Die Reisekostenvergütung für die im § 31 Abs. 1 Z 8 genannten Reisen ist vom Rechtsträger der Einrichtung auf eigene Kosten auszuzahlen.
 (4) Auf Antrag des Zivildienstleistenden hat der Bundesminister für Inneres über die nach den §§ 26 bis 31 gebührenden Geldbeträge mit Bescheid zu erkennen.
-(5) Der Zivildienstleistende hat zu Unrecht empfangene Bezüge der auszahlenden Stelle zu ersetzen. § 45 HGG ist mit der Maßgabe anzuwenden, daß die dort genannten Entscheidungen vom Bundesminister für Inneres zu treffen sind.
+(5) Der Zivildienstleistende hat zu Unrecht empfangene Bezüge der auszahlenden Stelle zu ersetzen. § 50 HGG 1992 ist mit der Maßgabe anzuwenden, daß die dort genannten Entscheidungen vom Bundesminister für Inneres zu treffen sind.
 (6) Die während eines Einsatzes im außerordentlichen Zivildienst (§ 21 Abs. 1) gebührenden Beträge, die vom Bundesministerium für Inneres auszuzahlen sind, sind insoweit abweichend von den in diesem Bundesgesetz und den darauf beruhenden Verordnungen festgelegten Auszahlungsfristen und Auszahlungstagen auszuzahlen, als dies die jeweiligen Erfordernisse des Zivildienstes notwendig machen.
 
 ## § 32a
@@ -511,25 +509,24 @@ Die Abs. 5 und 6 sind sinngemäß anzuwenden.
 § 33. Die Zivildienstleistenden und ihre Angehörigen sind nach Maßgabe des ASVG kranken- und unfallversichert.
 
 ## § 34
-<!-- {"label":"§ 34","id":"NOR12063490","since":"1992-06-01","amended_by":"BGBl. Nr. 675/1991"} -->
+<!-- {"label":"§ 34","id":"NOR12063582","since":"1992-07-01","amended_by":"BGBl. Nr. 424/1992"} -->
 
 § 34. (1) Der Zivildienstpflichtige, der
 - 1. einen ordentlichen Zivildienst oder
-- 2. einen außerordentlichen Zivildienst gemäß § 8a Abs. 6 im Anschluß an einen in Z 1 genannten Zivildienst leistet, hat Anspruch auf Familienunterhalt und Wohnkostenbeihilfe, wie er einem Wehrpflichtigen nach den §§ 25 und 30 HGG zusteht.
-(2) Auf den Familienunterhalt und die Wohnkostenbeihilfe sind die Bestimmungen des V. Abschnittes des Heeresgebührengesetzes sowie dessen §§ 43, 44 Abs. 1 und 2 und § 45 nach Maßgabe des Absatzes 3 sinngemäß anzuwenden. Dabei tritt an die Stelle
+- 2. einen außerordentlichen Zivildienst gemäß § 8a Abs. 6 im Anschluß an einen in Z 1 genannten Zivildienst
+leistet, hat Anspruch auf Familienunterhalt und Wohnkostenbeihilfe, wie er einem Wehrpflichtigen nach § 26 HGG 1992 zusteht.
+(2) Auf den Familienunterhalt und die Wohnkostenbeihilfe sind die Bestimmungen des V. Hauptstückes des HGG 1992 sowie dessen §§ 48, 49 Abs. 1 bis 3 und § 50 nach Maßgabe des Absatzes 3 sinngemäß anzuwenden. Dabei tritt an die Stelle
 - 1. der militärischen Dienststelle die Einrichtung, die im Zuweisungsbescheid angegeben ist (§ 11 Abs. 1) und
-- 2. des im § 45 Abs. 3 HGG genannten Bundesministers für Landesverteidigung der Bundesminister für Inneres.
-(3) Der Familienunterhalt und die Wohnkostenbeihilfe sind von jener Bezirksverwaltungsbehörde auszuzahlen, die über den Familienunterhalt und die Wohnkostenbeihilfe zu entscheiden hat (§ 33 Abs. 1 HGG).
-(4) (Anm.: Entfällt; BGBl. Nr. 315/1982, Art. II Z 9.)
-(5) (Anm.: Entfällt; BGBl. Nr. 315/1982, Art. II Z 9.)
+- 2. des im § 50 Abs. 3 HGG 1992 genannten Bundesministers für Landesverteidigung der Bundesminister für Inneres.
+(3) Der Familienunterhalt und die Wohnkostenbeihilfe sind von jener Bezirksverwaltungsbehörde auszuzahlen, die über den Familienunterhalt und die Wohnkostenbeihilfe zu entscheiden hat (§ 36 Abs. 1 HGG).
 
 ## § 34b
-<!-- {"label":"§ 34b","id":"NOR12063491","since":"1992-06-01","amended_by":"BGBl. Nr. 675/1991"} -->
+<!-- {"label":"§ 34b","id":"NOR12063583","since":"1992-07-01","amended_by":"BGBl. Nr. 424/1992"} -->
 
 § 34b. (1) Der Zivildienstpflichtige, der einen außerordentlichen Zivildienst gemäß § 21 Abs. 1 leistet, hat für die Dauer eines solchen Zivildienstes Anspruch auf Entschädigung oder Fortzahlung der Dienstbezüge, wie er einem Wehrpflichtigen zusteht, der einen außerordentlichen Präsenzdienst gemäß § 2 Abs. 1 lit. a WG leistet.
-(2) Auf die Entschädigung und die Fortzahlung der Dienstbezüge sind die Bestimmungen des VI. Abschnittes des HGG sowie dessen §§ 43, 44 Abs. 1 und 2 und § 45 sinngemäß anzuwenden. Dabei tritt an die Stelle
-- 1. des im § 41 Abs. 2 letzter Satz HGG genannten zuständigen Militärkommandos das Bundesministerium für Inneres und
-- 2. des im § 45 Abs. 3 HGG genannten Bundesministers für Landesverteidigung der Bundesminister für Inneres.
+(2) Auf die Entschädigung und die Fortzahlung der Dienstbezüge sind die Bestimmungen des VI. Hauptstückes des HGG 1992 sowie dessen §§ 48, 49 Abs. 1 bis 3 und § 50 sinngemäß anzuwenden. Dabei tritt an die Stelle
+- 1. des im § 46 Abs. 6 HGG 1992 genannten Heeresgebührenamtes die Bezirksverwaltungsbehörde und des gleichfalls dort genannten Bundesministers für Landesverteidigung der Landeshauptmann und
+- 2. des im § 50 Abs. 3 HGG 1992 genannten Bundesministers für Landesverteidigung der Bundesminister für Inneres.
 
 ## § 36
 <!-- {"label":"§ 36","id":"NOR12061659","since":"1986-12-24"} -->
