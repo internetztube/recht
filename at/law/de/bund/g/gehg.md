@@ -2467,6 +2467,13 @@ je Monatswochenstunde. Durch diese Dienstzulage werden die Unterrichtsstunden in
 (2) Für eine vertretungsweise gehaltene Unterrichtsstunde in der verbindlichen Übung “Lebende Fremdsprache” gebührt eine Vergütung in der Höhe von 25 vH des in Abs. 1 angeführten Betrages.
 (3) Auf die Dienstzulage gemäß Abs. 1 und die Vergütung gemäß Abs. 2 sind die für die nebengebührenzulagenrechtliche Behandlung der Mehrdienstleistungsvergütung gemäß § 61 des Gehaltsgesetzes 1956 maßgebenden Bestimmungen des Nebengebührenzulagengesetzes, BGBl. Nr. 485/1971, sinngemäß anzuwenden.
 
+## Art. 14
+<!-- {"label":"Art. 14","id":"NOR12161355","since":"1984-01-01"} -->
+
+Artikel XIV
+(Anm.: Zu den §§ 82a bis 82e des Gehaltsgesetzes 1956, BGBl. Nr. 54)
+Wird ein Beamter gemäß Art. II und III des Bundesgesetzes BGBl. Nr. 659/1983, mit dem das BDG 1979 geändert wird, in die Besoldungsgruppe der Beamten der Post- und Telegraphenverwaltung übergeleitet, so gebührt ihm die besoldungsrechtliche Stellung, die sich aus der sinngemäßen Anwendung des § 82e des Gehaltsgesetzes 1956 ergibt. § 12a Abs. 9 letzter Satz des Gehaltsgesetzes 1956 ist mit der Maßgabe anzuwenden, daß auch eine allfällige Verwendungszulage und eine allfällige Dienstzulage nach § 82c des Gehaltsgesetzes 1956 bei der Ermittlung der Ergänzungszulage dem Gehalt zuzurechnen sind.
+
 ## Art. 15
 <!-- {"label":"Art. 15","id":"NOR12161356","since":"1984-01-01"} -->
 
