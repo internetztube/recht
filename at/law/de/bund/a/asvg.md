@@ -6437,6 +6437,13 @@ Die Verbandskonferenz (§ 441 Abs. 1 Z 1) hat mit verbindlicher Wirkung im Sinne
 - 2. die sich im abgelaufenen Kalenderjahr für die Träger der Pensionsversicherung aus der Wanderversicherung gemäß den §§ 251a dieses Bundesgesetzes, 129 GSVG und 120 BSVG ergebenden Änderungen der Leistungszuständigkeit
 vorzulegen.
 
+## § 447i
+<!-- {"label":"§ 447i","id":"NOR12116958","since":"1999-01-01"} -->
+
+**Ausgleich von Änderungen der Einnahmen- und Risikostruktur durch Zuständigkeitswechsel**
+§ 447i. (1) Der Hauptverband hat jährlich bis zum 31. Dezember, erstmals für das Kalenderjahr 1999 bis zum 31. Dezember 2000, dem Bundesminister für Arbeit, Gesundheit und Soziales einen Bericht darüber vorzulegen, ob und wie Einnahmen- und Risikostruktur der jeweils betroffenen einzelnen Versicherungsträger durch Veränderungen in der Zuständigkeit für die Durchführung der Versicherung von Vertragsbediensteten beeinflußt werden. Die Auswirkungen solcher Veränderungen sind durch Zahlungen der dadurch begünstigten Versicherungsträger an die dadurch benachteiligten Versicherungsträger auszugleichen.
+(2) Der Bundesminister für Arbeit, Gesundheit und Soziales hat die Ausgleichszahlungen gemäß Abs. 1 jährlich auf Grund des Berichtes des Hauptverbandes durch Verordnung festzusetzen. Die Verordnung ist dem Hauptausschuß des Nationalrates zur Zustimmung vorzulegen.
+
 ## § 448
 <!-- {"label":"§ 448","id":"NOR12115948","since":"1998-08-01","amended_by":"BGBl. I Nr. 138/1998"} -->
 
