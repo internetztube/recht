@@ -375,11 +375,6 @@ language_status: "official"
 
 § 55. Die Zeit, während der eine Exekutionsführung zufolge der Bestimmungen des § 19 des Verbotsgesetzes vom 8. Mai 1945, St. G. Bl. Nr. 13, in der Fassung der 2. Verbotsgesetz-Novelle vom 16. November 1945, B. G. Bl. Nr. 16/1946, oder des § 20 des Verbotsgesetzes 1947 tatsächlich nicht möglich ist, wird in die Verjährungsfristen und in die Fristen der §§ 216 und 256 EO. nicht eingerechnet.
 
-## § 56
-<!-- {"label":"§ 56","id":"NOR12003636","since":"1947-04-19"} -->
-
-§ 56. Von der Beeidigung der Schöffen in der Hauptverhandlung an hat das Volksgericht in der im § 24 des Verbotsgesetzes 1947 angeführten Zusammensetzung alle, auch die außerhalb der Hauptverhandlung und nach der Urteilsfällung zu treffenden Entscheidungen zu fällen, soweit sie nicht nach der Strafprozeßordnung oder sonstigen Vorschriften dem Vorsitzenden allein obliegen.
-
 ## § 57
 <!-- {"label":"§ 57","id":"NOR12003637","since":"1947-04-19"} -->
 
