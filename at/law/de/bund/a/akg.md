@@ -105,7 +105,7 @@ language_status: "official"
 - 3. die Beschlußfassung über Maßnahmen im Sinne des § 4 Abs. 2, soweit solche Maßnahmen über den Wirkungsbereich einer einzelnen Arbeiterkammer hinausgehen. Soweit solche Maßnahmen finanzielle Auswirkungen haben, sind Beschlüsse nur nach Maßgabe des § 85 Abs. 3 wirksam.
 
 ## § 10
-<!-- {"label":"§ 10","id":"NOR12112102","since":"1996-08-01","amended_by":"BGBl. Nr. 411/1996"} -->
+<!-- {"label":"§ 10","id":"NOR12115759","since":"1998-08-01","amended_by":"BGBl. I Nr. 104/1998"} -->
 
 **Abschnitt 3**
 **Zugehörigkeit**
@@ -119,7 +119,7 @@ language_status: "official"
 (2) Der Arbeiterkammer gehören nicht an:
 - 1. (Verfassungsbestimmung) Arbeitnehmer von Gebietskörperschaften, die
   - a) dem Personalstand einer Dienststelle angehören, die in Vollziehung der Gesetze tätig ist, und bei einer solchen Dienststelle verwendet werden;
-  - b) in Unterrichts- und Erziehungsanstalten, Archiven, Bibliotheken, Museen, wissenschaftlichen Anstalten oder bei der Österreichischen Postsparkasse beschäftigt sind;
+  - b) in Unterrichts- und Erziehungsanstalten, Archiven, Bibliotheken, Museen oder wissenschaftlichen Anstalten beschäftigt sind;
   - c) in land- und forstwirtschaftlichen Betrieben von Gebietskörperschaften beschäftigt sind;
 - 2. Geschäftsführer und Vorstandsmitglieder, wenn das Unternehmen in der Rechtsform einer Kapitalgesellschaft betrieben wird; in Unternehmen mit anderer Rechtsform – unbeschadet Abs. 2 Z 4 – leitende Angestellte, denen dauernd maßgebender Einfluß auf die Führung des Unternehmens zusteht;
 - 3. Ärzte, Rechts- und Patentanwaltsanwärter, Notariatskandidaten und Berufsanwärter der Wirtschaftstreuhänder;
@@ -182,59 +182,58 @@ language_status: "official"
 - 1. nach dem Berufsausbildungsgesetz oder nach gleichartigen Rechtsvorschriften in Berufsausbildung befindliche Arbeitnehmer;
 - 2. Arbeitslose gemäß § 10 Abs. 1 Z 1.
 
+## § 17a
+<!-- {"label":"§ 17a","id":"NOR12115760","since":"1998-08-01","amended_by":"BGBl. I Nr. 104/1998"} -->
+
+**Mitgliederevidenz**
+§ 17a. (1) Jeder kammerzugehörige Arbeitnehmer ist in einer von der Arbeiterkammer zu führenden ständigen Mitgliederevidenz zu verzeichnen. Diese Mitgliederevidenz dient zur Betreuung und Information der Kammerzugehörigen, zur Überprüfung der Kammerzugehörigkeit bei Inanspruchnahme des Rechtsschutzes und anderer Rechte sowie als Grundlage für die Erfassung der Wahlberechtigten.
+(2) Die Sozialversicherungsträger und Krankenfürsorgeeinrichtungen haben auf Anfrage in regelmäßigen Abständen auf Grundlage der Versicherungsunterlagen erstellte Listen der Kammerzugehörigen auf Datenträger an die Arbeiterkammer gegen Ersatz der tatsächlichen Kosten zur Erstellung einer ständigen Mitgliederevidenz zu übermitteln. Die Listen haben Namen, Geburtsdatum, Geschlecht, Sozialversicherungsnummern und Wohnanschriften der Kammerzugehörigen, sowie deren Arbeitgeber, dessen Dienstgeberkontonummer beim Sozialversicherungsträger und Wirtschaftsklassenzuordnung sowie die Art der Beschäftigung (Beschäftigung als Arbeiter oder Angestellter bzw. Lehrling oder geringfügig beschäftigt als Arbeiter oder Angestellter) zu enthalten.
+(3) (Verfassungsbestimmung) Auch solche Krankenfürsorgeeinrichtungen, die landesgesetzlichen Vorschriften unterliegen, sind zur Bereitstellung der für die Führung der Mitgliederevidenz erforderlichen Daten der Kammerzugehörigen gegen Ersatz der tatsächlichen Kosten verpflichtet.
+(4) Die Arbeiterkammer ist berechtigt, die Wählerliste (§§ 35 und 36) für die Erstellung oder Bearbeitung der Mitgliederevidenz zu verwenden.
+(5) Den in der Vollversammlung vertretenen wahlwerbenden Gruppen sind auf Verlangen gegen Kostenersatz jene Daten aus der Mitgliederevidenz zu übermitteln, die im Wahlverfahren gemäß § 45 Abs. 3 zu übermitteln sind. Die Daten dürfen nur für Zwecke der Wahlwerbung verwendet werden. Die Datenübermittlung kann auch in Form von elektronisch lesbaren Datenträgern erfolgen. Der Kostenersatz ist vom Vorstand der Arbeiterkammer zu regeln. Den wahlwerbenden Gruppen ist eine Weitergabe dieser Daten untersagt.
+
 ## § 18
-<!-- {"label":"§ 18","id":"NOR12105790","since":"1992-01-01"} -->
+<!-- {"label":"§ 18","id":"NOR12115761","since":"1998-08-01","amended_by":"BGBl. I Nr. 104/1998"} -->
 
 **Abschnitt 5**
 **Wahl der Vollversammlung**
-**Festlegung des Termines zur Wahl der Vollversammlung**
-§ 18. (1) Die allgemeine Funktionsperiode der Vollversammlung beträgt fünf Jahre und beginnt mit der konstituierenden Vollversammlung. Der Wahltermin ist für alle Arbeiterkammern gemeinsam festzulegen, außer wenn die Vollversammlung einer Arbeiterkammer innerhalb der allgemeinen Funktionsperiode neu gewählt werden muß. In diesem Fall reicht die Funktionsperiode dieser Vollversammlung nur bis zum Ende der laufenden allgemeinen Funktionsperiode.
-(2) Der Wahltermin ist so festzulegen, daß die konstituierenden Vollversammlungen im Zeitraum zwischen sechs Monaten vor und sechs Monaten nach Ablauf der Fünfjahresfrist zusammentreten können. Die Funktionsperiode verkürzt oder verlängert sich dementsprechend.
-(3) Mit dem Wahltermin ist auch der für die Ausübung des Wahlrechtes maßgebende Stichtag festzulegen. Dieser hat zwischen der 36. und der 18. Woche vor dem Wahltermin zu liegen.
-(4) Wahltermin ist der erste Sonntag und der darauffolgende Montag in jenem Oktober, der dem Ablauf der allgemeinen Funktionsperiode nach Abs. 1 in der Mehrzahl der Arbeiterkammern am nächsten liegt. Der Vorstand der Bundesarbeitskammer kann einen anderen Wahltermin bestimmen, wobei die Wahl an zwei unmittelbar aufeinanderfolgenden Tagen stattzufinden hat, deren erster ein Sonntag sein muß. Ein derartiger Beschluß ist nur dann gültig, wenn er die Zustimmung der Präsidenten aller Arbeiterkammern findet. Dies gilt auch für die Festlegung des Stichtages gemäß Abs. 3. Kommt kein gültiger Beschluß über den Stichtag zustande, so gilt der Montag der 27. Woche vor dem Wahltermin als Stichtag.
+**Festlegung des Termins zur Wahl der Vollversammlung**
+§ 18. (1) Die Funktionsperiode der Vollversammlung beträgt fünf Jahre und beginnt mit der konstituierenden Vollversammlung. Die Wahlen zu den Vollversammlungen sind, ausgehend vom Jahr 1994, in fünfjährigen Abständen abzuhalten. Die Wahlen zu den Vollversammlungen müssen in diesen für alle Arbeiterkammern geltenden Wahljahren abgeschlossen werden. Die Funktionsperiode der Vollversammlung verkürzt oder verlängert sich entsprechend bis zur Konstituierung der im Wahljahr gewählten Vollversammlung.
+(2) Muß die Vollversammlung einer Arbeiterkammer innerhalb des Fünfjahreszeitraumes neu gewählt werden, so läuft die Funktionsperiode dieser Vollversammlung bis zur Konstituierung der im nächstfolgenden Wahljahr (Abs. 1) gewählten Vollversammlung.
+(3) Der Wahlzeitraum (Wahltermin) beginnt mit dem ersten Montag im Oktober des jeweiligen Wahljahres und dauert bis einschließlich den darauffolgenden Sonntag. Der Vorstand der Arbeiterkammer kann diesen Wahlzeitraum verlängern, verkürzen oder einen anderen Wahltermin bestimmen, wobei sich die Wahl über einen Zeitraum von mindestens zwei Tagen und höchstens drei Wochen zu erstrecken und jedenfalls einen Sonntag zu umfassen hat.
+(4) Der für die Ausübung des Wahlrechts maßgebende Stichtag ist der Montag der 12. Woche vor dem Wahltermin. Der Vorstand kann einen anderen Stichtag bestimmen; dieser hat zwischen der 16. und der 8. Woche vor dem Wahltermin zu liegen.
+(5) Den in der Vollversammlung vertretenen wahlwerbenden Gruppen sind auf Verlangen gegen Kostenersatz jene Daten aus der Mitgliederevidenz zu übermitteln, die im Wahlverfahren gemäß § 45 Abs. 3 zu übermitteln sind. Die Daten dürfen nur für Zwecke der Wahlwerbung verwendet werden. Die Datenübemittlung kann auch in Form von elektronisch lesbaren Datenträgern erfolgen. Der Kostenersatz ist vom Vorstand der Arbeiterkammer zu regeln. Den wahlwerbenden Gruppen ist eine Weitergabe dieser Daten untersagt.
 
 ## § 19
-<!-- {"label":"§ 19","id":"NOR12105791","since":"1992-01-01"} -->
+<!-- {"label":"§ 19","id":"NOR12115762","since":"1998-08-01","amended_by":"BGBl. I Nr. 104/1998"} -->
 
 **Wahlgrundsätze**
-§ 19. (1) Die Vollversammlung der Arbeiterkammer wird von den wahlberechtigten Arbeitnehmern durch gleiche, unmittelbare und geheime Wahl nach den Grundsätzen des Verhältniswahlrechtes gewählt. Das Wahlrecht ist persönlich auszuüben. Die Arbeiterkammer-Wahlordnung kann vorsehen, daß sich blinde, schwer sehbehinderte oder gebrechliche Wähler von einer Begleitperson, die sie sich selbst auswählen können, führen und sich bei der Wahlhandlung helfen lassen dürfen.
-(2) Die Wahl ist getrennt in drei Wahlkörpern, und zwar je einem für Arbeiter, Angestellte und Verkehrsbedienstete, durchzuführen.
-(3) In den einzelnen Wahlkörpern wählen:
-- a) im Wahlkörper für Arbeiter: alle Wahlberechtigten, die zur Pensionsversicherung der Arbeiter gehören oder nach den Merkmalen ihrer Berufstätigkeit gehören würden, sofern sie nicht im Wahlkörper der Verkehrsbediensteten wählen;
-- b) im Wahlkörper für Angestellte: alle Wahlberechtigten, die zur Pensionsversicherung der Angestellten gehören oder nach den Merkmalen ihrer Berufstätigkeit gehören würden, sofern sie nicht im Wahlkörper für Verkehrsbedienstete wählen;
-- c) im Wahlkörper für Verkehrsbedienstete: alle in den dem öffentlichen Verkehr dienenden Betrieben (wie Eisenbahnen, Straßenbahnen, Seilbahnen, Lifte, Schiffahrtsbetriebe, Luftfahrtbetriebe, Dienststellen der Post- und Telegraphenverwaltung, Rundfunk) beschäftigten wahlberechtigten Arbeiter und Angestellten.
-(4) Wahlberechtigte, die am Stichtag arbeitslos sind, wählen in dem Wahlkörper (Abs. 3), dem sie nach ihrem letzten Arbeitsverhältnis zugehörten.
-(5) Die Anzahl der auf die einzelnen Wahlkörper entfallenden Kammerräte ist durch Verordnung in dem Ausmaß festzusetzen, das dem Verhältnis der Zahl der dem betreffenden Wahlkörper angehörenden Arbeitnehmer zur Gesamtzahl der kammerzugehörigen Arbeitnehmer entspricht. Diese Festsetzung ist auf Grund der Ergebnisse der im letzten Kalenderjahr vor dem Wahljahr zum 30. September von allen Krankenversicherungsträgern durchzuführenden Zählung nach kammerzugehörigen und nicht kammerzugehörigen Arbeitnehmern vorzunehmen. Die Verordnung ist unter Bedachtnahme auf den Wahltermin so zu erlassen, daß die Hauptwahlkommissionen in der Wahlkundmachung die Verteilung der Mandate auf die Wahlkörper berücksichtigen können.
+§ 19. Die Vollversammlung der Arbeiterkammer wird von den wahlberechtigten Arbeitnehmern durch gleiche, unmittelbare und geheime Wahl nach den Grundsätzen des Verhältniswahlrechtes gewählt. Das Wahlrecht ist persönlich durch Abgabe der Stimme vor einer Wahlkommission oder auf dem Postweg auszuüben. Die Arbeiterkammer-Wahlordnung kann vorsehen, daß sich blinde, schwer sehbehinderte oder gebrechliche Wähler von einer Begleitperson, die sie sich selbst auswählen können, führen und sich bei der Wahlhandlung helfen lassen dürfen.
 
 ## § 20
-<!-- {"label":"§ 20","id":"NOR12105792","since":"1992-01-01"} -->
+<!-- {"label":"§ 20","id":"NOR12115763","since":"1998-08-01","amended_by":"BGBl. I Nr. 104/1998"} -->
 
 **Wahlberechtigung**
-§ 20. (1) Wahlberechtigt sind nach Maßgabe des Abs. 2 in ihrem Wahlkörper ohne Unterschied der Staatszugehörigkeit alle kammerzugehörigen Arbeitnehmer (§ 10), die am Stichtag
-- 1. das 18. Lebensjahr vollendet haben,
-- 2. abgesehen vom Erfordernis des Wahlalters und der österreichischen Staatsbürgerschaft vom Wahlrecht in den Nationalrat nicht ausgeschlossen sind,
-- 3. in Beschäftigung stehen oder
-- 4. nach einem Arbeitsverhältnis arbeitslos sind (§ 10 Abs. 1 Z 1).
-(2) Kammerzugehörige, die in zwei oder mehreren Arbeits- oder Beschäftigungsverhältnissen stehen, sind nur einmal, und zwar auf Grund jenes Arbeitsverhältnisses wahlberechtigt, in dem sie überwiegend beschäftigt sind.
-(3) Ergeben sich im Wahlverfahren Zweifel über die Zugehörigkeit zur Arbeiterkammer, so gilt, sofern die Voraussetzungen gemäß Abs. 1 Z 1 bis 3 vorliegen, als wahlberechtigt auch derjenige, von dem im Monat des Stichtages die Arbeiterkammerumlage einbehalten wurde oder dem sie vorgeschrieben wurde.
+§ 20. (1) Wahlberechtigt sind ohne Unterschied der Staatszugehörigkeit alle am Stichtag kammerzugehörigen Arbeitnehmer (§ 10).
+(2) Kammerzugehörige, die in zwei oder mehreren Arbeits- oder Beschäftigungsverhältnissen stehen, sind nur einmal, und zwar auf Grund jenes Arbeits- oder Beschäftigungsverhältnisses wahlberechtigt, in dem sie überwiegend beschäftigt sind.
+(3) Ergeben sich im Zuge des Wahlverfahrens Zweifel über die Zugehörigkeit zur Arbeiterkammer, so gilt als wahlberechtigt auch derjenige, von dem im Monat des Stichtags die Arbeiterkammerumlage einbehalten wurde oder dem sie vorgeschrieben wurde.
 
 ## § 21
-<!-- {"label":"§ 21","id":"NOR12105793","since":"1992-01-01"} -->
+<!-- {"label":"§ 21","id":"NOR12115764","since":"1998-08-01","amended_by":"BGBl. I Nr. 104/1998"} -->
 
 **Wählbarkeit**
-§ 21. (1) Wählbar in eine Arbeiterkammer sind alle kammerzugehörigen Arbeitnehmer, die am Stichtag
-- 1. abgesehen vom Erfordernis des Wahlalters von der Wählbarkeit in den Nationalrat nicht ausgeschlossen sind;
-- 2. das 21. Lebensjahr vollendet haben;
-- 3. insgesamt mindestens zwei Jahre in Österreich in einem die Kammerzugehörigkeit begründenden Arbeits- oder Beschäftigungsverhältnis standen.
-(2) Die Kandidatur ist nur in einem Wahlkörper einer Arbeiterkammer zulässig, jedoch unabhängig davon, in welchem Wahlkörper der Kandidat wahlberechtigt ist.
+§ 21. Wählbar in eine Arbeiterkammer sind alle kammerzugehörigen Arbeitnehmer, die am Stichtag
+- 1. das 19. Lebensjahr vollendet haben und
+- 2. in den letzten fünf Jahren insgesamt mindestens zwei Jahre in Österreich in einem die Kammerzugehörigkeit begründenden Arbeits- oder Beschäftigungsverhältnis standen und,
+- 3. abgesehen vom Erfordernis des Wahlalters von der Wählbarkeit in den Nationalrat nicht ausgeschlossen sind.
 
 ## § 22
-<!-- {"label":"§ 22","id":"NOR12105794","since":"1992-01-01"} -->
+<!-- {"label":"§ 22","id":"NOR12115765","since":"1998-08-01","amended_by":"BGBl. I Nr. 104/1998"} -->
 
 **Wahlbehörden**
 § 22. (1) Zur Leitung und Durchführung der Wahl sind Wahlbehörden berufen. Sie werden vor jeder Wahl neu gebildet. Die Hauptwahlkommission bleibt bis zur Konstituierung der Hauptwahlkommission anläßlich der nächsten Wahl, die anderen Wahlbehörden bis zum rechtskräftigen Ende der Wahl im Amt.
-(2) Für den gesamten Kammerbereich werden am Sitz der Arbeiterkammer die Hauptwahlkommission sowie die Einspruchskommission errichtet. Das Kammergebiet ist in allen Bundesländern mit Ausnahme Wiens in Wahlkreise mit jeweils einem örtlich begrenzten Gebiet aufzuteilen. Die Wahlberechtigten eines Wahlkreises bzw. des Kammerbereiches Wien sind so auf Wahlsprengel zu verteilen, daß die Stimmabgabe unter Berücksichtigung örtlicher und betrieblicher Gegebenheiten möglichst erleichtert wird. Für jeden Wahlkreis ist eine Zweigwahlkommission und für jeden Wahlsprengel eine Sprengelwahlkommission zu bilden. Im Bereich der Arbeiterkammer Wien sind die Aufgaben der Zweigwahlkommission von der Hauptwahlkommission wahrzunehmen.
-(3) Die Wahlbehörden bestehen aus einem Vorsitzenden sowie weiteren Mitgliedern. Mit Ausnahme der Vorsitzenden der Wahlkommissionen und deren Stellvertreter, der von den Gemeinden entsendeten Mitglieder und deren Ersatzmitglieder sowie der Mitglieder und Ersatzmitglieder der Sprengelwahlkommissionen müssen alle Kommissionsmitglieder und deren Ersatzmitglieder wahlberechtigt sein. Jeder Kammerzugehörige ist verpflichtet, der Berufung als Mitglied (Ersatzmitglied) Folge zu leisten. Jeder Berufene übt diese Tätigkeit als öffentliches Ehrenamt aus und erhält eine vom Vorstand der Arbeiterkammer nach den Richtlinien der Bundesarbeitskammer festzusetzende angemessene Entschädigung.
+(2) Für den gesamten Kammerbereich wird am Sitz der Arbeiterkammer die Hauptwahlkommission errichtet. Das Kammergebiet ist in Wahlkreise mit jeweils einem örtlich begrenzten Gebiet aufzuteilen. Soweit die Stimmabgabe unter Berücksichtigung organisatorischer Gesichtspunkte tunlichst ohne Störung betrieblicher Abläufe möglich ist, sind die Wahlberechtigten nach Betrieben bzw. Betriebsstätten auf Wahlsprengel zu verteilen, sodaß die Stimmabgabe womöglich am Arbeitsort erfolgen kann. Wahlberechtigte, die keinem Betriebswahlsprengel zugeordnet werden können, sind in einem Wahlsprengel zusammenzufassen (Allgemeiner Wahlsprengel). Jeder Betriebswahlsprengel ist einem Wahlkreis zuzuordnen. Für jeden Wahlkreis ist eine Zweigwahlkommission und für jeden Betriebswahlsprengel eine Sprengelwahlkommission zu bilden. Für den Allgemeinen Wahlsprengel hat die Hauptwahlkommission die für eine geordnete Durchführung der Wahl erforderliche Zahl von Sprengelwahlkommissionen zu bestimmen.
+(3) Die Wahlbehörden bestehen aus einem Vorsitzenden sowie weiteren Mitgliedern. Mit Ausnahme der Vorsitzenden der Wahlkommissionen und deren Stellvertreter sowie der Mitglieder und Ersatzmitglieder der Sprengelwahlkommissionen müssen alle Kommissionsmitglieder und Ersatzmitglieder wahlberechtigt sein. Jeder Kammerzugehörige ist verpflichtet, der Berufung als Mitglied (Ersatzmitglied) Folge zu leisten. Jeder Berufene übt diese Tätigkeit als öffentliches Ehrenamt aus und erhält eine vom Vorstand der Arbeiterkammer nach den Richtlinien der Bundesarbeitskammer festzusetzende angemessene Entschädigung.
 (4) Zur Aufbereitung der Unterlagen für die Wählererfassung sowie zur Unterstützung der Wahlbehörden ist am Sitz der Arbeiterkammer ein Wahlbüro einzurichten.
 
 ## § 23
@@ -245,85 +244,83 @@ language_status: "official"
 (2) Der Vorsitzende der Hauptwahlkommission (Wahlkommissär) und sein Stellvertreter werden vor Antritt ihres Amtes vom Bundesminister für Arbeit und Soziales angelobt. Die Angelobung der übrigen in Abs. 1 genannten Personen ist in der Arbeiterkammer-Wahlordnung zu regeln.
 
 ## § 24
-<!-- {"label":"§ 24","id":"NOR12105796","since":"1992-01-01"} -->
+<!-- {"label":"§ 24","id":"NOR12115766","since":"1998-08-01","amended_by":"BGBl. I Nr. 104/1998"} -->
 
 **Geschäftsführung und Beschlußfassung der Kommissionen**
-§ 24. (1) Die Hauptwahlkommission, die Zweigwahlkommissionen, die Sprengelwahlkommissionen und die Einspruchskommission werden von ihren Vorsitzenden zu den Sitzungen einberufen. Sie sind beschlußfähig, wenn außer dem Vorsitzenden oder seinem Stellvertreter mindestens die Hälfte der stimmberechtigten Mitglieder anwesend ist.
-(2) Die Kommissionen fassen ihre Beschlüsse mit einfacher Mehrheit der abgegebenen Stimmen, bei Stimmengleichheit gibt die Stimme des Vorsitzenden (Stellvertreters) den Ausschlag. Ist ein Kommissionsmitglied an der Abgabe seiner Stimme verhindert, so ist dessen Ersatzmitglied stimmberechtigt. Die von den Gemeinden gemäß § 25 und § 27 entsendeten Mitglieder haben kein Stimmrecht.
+§ 24. (1) Die Hauptwahlkommission, die Zweigwahlkommissionen und die Sprengelwahlkommissionen werden von ihren Vorsitzenden zu den Sitzungen einberufen. Sie sind beschlußfähig, wenn neben dem Vorsitzenden oder seinem Stellvertreter mindestens die Hälfte der stimmberechtigten Mitglieder anwesend sind.
+(2) Die Kommissionen fassen ihre Beschlüsse mit einfacher Mehrheit der abgegebenen Stimmen, bei Stimmengleichheit gibt die Stimme des Vorsitzenden (Stellvertreters) den Ausschlag. Ist ein Kommissionsmitglied an der Abgabe seiner Stimme verhindert, so ist dessen Ersatzmitglied stimmberechtigt.
 
 ## § 25
-<!-- {"label":"§ 25","id":"NOR12105797","since":"1992-01-01"} -->
+<!-- {"label":"§ 25","id":"NOR12115767","since":"1998-08-01","amended_by":"BGBl. I Nr. 104/1998"} -->
 
 **Hauptwahlkommission**
 § 25. (1) Die Hauptwahlkommission besteht aus dem Wahlkommissär als Vorsitzendem sowie zehn weiteren Mitgliedern und hat ihren Sitz am Standort der Arbeiterkammer. Für den Wahlkommissär ist ein Stellvertreter, für jedes weitere Mitglied ist ein Ersatzmitglied zu bestellen.
-(2) Der Wahlkommissär und sein Stellvertreter werden vom Bundesminister für Arbeit und Soziales über Vorschlag des Vorstandes der Arbeiterkammer bestellt; sie müssen sachkundig sein. Zwei Mitglieder und deren Ersatzmitglieder werden von der Gemeinde entsendet, in der die Arbeiterkammer ihren Sitz hat. Die übrigen Mitglieder und Ersatzmitglieder werden vom Bundesminister für Arbeit und Soziales auf Grund von Vorschlägen des Vorstandes der betreffenden Arbeiterkammer berufen. Die Arbeiterkammern haben bei Erstellung ihrer Vorschläge für diese Mitglieder auf das Verhältnis Bedacht zu nehmen, in dem die wahlwerbenden Gruppen in der Vollversammlung vertreten sind.
+(2) Der Wahlkommissär und sein Stellvertreter werden vom Bundesminister für Arbeit und Soziales über Vorschlag des Vorstandes der Arbeiterkammer bestellt; sie müssen sachkundig sein. Die übrigen Mitglieder und Ersatzmitglieder werden vom Bundesminister für Arbeit und Soziales auf Grund von Vorschlägen des Vorstandes der betreffenden Arbeiterkammer berufen. Die Arbeiterkammern haben bei Erstellung ihrer Vorschläge für diese Mitglieder auf das Verhältnis Bedacht zu nehmen, in dem die wahlwerbenden Gruppen in der Vollversammlung vertreten sind.
 (3) Jede wahlwerbende Gruppe, die Wahlvorschläge gemäß § 37 überreicht hat, kann zwei Vertrauenspersonen zur Teilnahme an Sitzungen der Hauptwahlkommission ohne Stimmrecht namhaft machen.
 (4) Der Leiter des Wahlbüros und der Direktor haben an den Sitzungen der Hauptwahlkommission mit beratender Stimme teilzunehmen.
 
 ## § 26
-<!-- {"label":"§ 26","id":"NOR12105798","since":"1992-01-01"} -->
+<!-- {"label":"§ 26","id":"NOR12115768","since":"1998-08-01","amended_by":"BGBl. I Nr. 104/1998"} -->
 
 **Aufgaben der Hauptwahlkommission**
-§ 26. (1) Die Hauptwahlkommission hat
+§ 26. Die Hauptwahlkommission hat
 - 1. die Wahl durch Erlassung der Wahlkundmachung auszuschreiben;
-- 2. die Zahl und Abgrenzung der Wahlsprengel und der Wahlkreise und den Amtssitz der Zweigwahlkommissionen festzulegen und in Wien überdies die Aufgaben der Zweigwahlkommission wahrzunehmen;
-- 3. durch einstimmigen Beschluß die Gemeinden festzulegen, in denen keine Wahllokale einzurichten sind;
-- 4. über die Wählbarkeit der Wahlwerber und die Gültigkeit der Wahlvorschläge zu entscheiden und diese zu verlautbaren;
-- 5. Form und Inhalt der amtlichen Stimmzettel zu bestimmen;
-- 6. über Berufungen gegen die Entscheidungen der Einspruchskommission zu entscheiden;
-- 7. das endgültige Wahlergebnis festzustellen und zu verlautbaren und die Mandate zuzuweisen;
-- 8. die Enthebung eines Kammerrates gemäß § 44 vorzunehmen.
+- 2. die Zahl und Abgrenzung der Wahlsprengel und der Wahlkreise und den Amtssitz der Zweigwahlkommissionen sowie der Sprengelwahlkommissionen festzulegen;
+- 3. die Zahl der Sprengelwahlkommissionen für den Allgemeinen Wahlsprengel zu bestimmen;
+- 4. die Wählerliste aufzulegen;
+- 5. über die Wählbarkeit der Wahlwerber und die Gültigkeit der Wahlvorschläge zu entscheiden und diese zu verlautbaren;
+- 6. Form und Inhalt des amtlichen Stimmzettels zu bestimmen;
+- 7. über Einsprüche gegen die Wählerliste zu entscheiden;
+- 8. die Orte und Zeiten der Stimmabgabe im Allgemeinen Wahlsprengel festzusetzen;
+- 9. das Abstimmungsergebnis der persönlich abgegebenen Stimmen im Allgemeinen Wahlsprengel festzustellen;
+- 10. das Abstimmungsergebnis der mittels Wahlkarte auf postalischem Weg abgegebenen Stimmen festzustellen;
+- 11. das endgültige Wahlergebnis festzustellen und zu verlautbaren und die Mandate zuzuweisen.
 
 ## § 27
-<!-- {"label":"§ 27","id":"NOR12105799","since":"1992-01-01"} -->
+<!-- {"label":"§ 27","id":"NOR12115769","since":"1998-08-01","amended_by":"BGBl. I Nr. 104/1998"} -->
 
 **Zweigwahlkommission**
 § 27. (1) Die Zweigwahlkommission besteht aus dem Wahlleiter und sechs weiteren Mitgliedern. Für den Wahlleiter ist ein Stellvertreter, für jedes weitere Mitglied ist ein Ersatzmitglied zu bestellen.
-(2) Der Wahlleiter und dessen Stellvertreter werden von der nach dem Amtssitz der Zweigwahlkommission zuständigen Bezirksverwaltungsbehörde bestellt. Sie sind dem Stand der rechtskundigen oder sachkundigen Beamten zu entnehmen. Ein Mitglied und ein Ersatzmitglied werden von der Gemeinde entsendet, in der die Zweigwahlkommission ihren Amtssitz hat. Die weiteren Mitglieder und deren Ersatzmitglieder werden vom Vorstand der Arbeiterkammer unter Bedachtnahme auf das Verhältnis, in dem die wahlwerbenden Gruppen in der Vollversammlung vertreten sind, bestellt.
+(2) Der Wahlleiter und dessen Stellvertreter werden von der nach dem Amtssitz der Zweigwahlkommission zuständigen Bezirksverwaltungsbehörde bestellt. Sie sind dem Stand der rechtskundigen oder sachkundigen Beamten zu entnehmen. Die weiteren Mitglieder und deren Ersatzmitglieder werden vom Vorstand der Arbeiterkammer unter Bedachtnahme auf das Verhältnis, in dem die wahlwerbenden Gruppen in der Vollversammlung vertreten sind, bestellt.
 (3) § 25 Abs. 3 ist anzuwenden.
+(4) Ein Vertreter des Wahlbüros hat an den Sitzungen der Zweigwahlkommission mit beratender Stimme teilzunehmen.
 
 ## § 28
-<!-- {"label":"§ 28","id":"NOR12105800","since":"1992-01-01"} -->
+<!-- {"label":"§ 28","id":"NOR12115770","since":"1998-08-01","amended_by":"BGBl. I Nr. 104/1998"} -->
 
 **Aufgaben der Zweigwahlkommission**
 § 28. Die Zweigwahlkommission hat
-- 1. die Wählerlisten aufzulegen;
-- 2. die Stunden zur Stimmabgabe festzusetzen;
-- 3. das Abstimmungsergebnis im Wahlkreis festzustellen.
+- 1. die Orte und Zeiten der Stimmabgabe in den Betriebswahlsprengeln festzusetzen, wobei sich die Stimmabgabe in den einzelnen Betriebsstätten nicht über mehr als drei Tage erstrecken soll, sofern nicht zur ordnungsgemäßen Durchführung der Wahl im Hinblick auf die Struktur des Betriebes eine längere Dauer notwendig ist;
+- 2. über die Durchführung der Wahl in mehreren Wahllokalen oder mittels eines mobilen Wahllokals zu entscheiden (§ 29 Abs. 3);
+- 3. das Abstimmungsergebnis der persönlich abgegebenen Stimmen in den Betriebswahlsprengeln des Wahlkreises und im Wahlkreis insgesamt festzustellen.
 
 ## § 29
-<!-- {"label":"§ 29","id":"NOR12105801","since":"1992-01-01"} -->
+<!-- {"label":"§ 29","id":"NOR12115771","since":"1998-08-01","amended_by":"BGBl. I Nr. 104/1998"} -->
 
 **Sprengelwahlkommission**
-§ 29. (1) Die Sprengelwahlkommission besteht aus einem Vorsitzenden und mindestens zwei, höchstens jedoch fünf weiteren Mitgliedern, die vom Vorstand der Arbeiterkammer bestellt werden. Für den Vorsitzenden ist ein Stellvertreter, für jedes weitere Mitglied ist ein Ersatzmitglied zu bestellen. Bei Bestimmung der Anzahl der Kommissionsmitglieder ist auf die voraussichtliche Anzahl der Wahlberechtigten in den Wahlsprengeln Bedacht zu nehmen. Ferner ist bei der Bestellung der Kommissionsmitglieder das Verhältnis zu berücksichtigen, in dem die wahlwerbenden Gruppen in der Vollversammlung vertreten sind.
+§ 29. (1) Die Sprengelwahlkommission besteht aus einem Vorsitzenden und mindestens zwei weiteren geeigneten Mitgliedern, die vom Vorstand der Arbeiterkammer bestellt werden. Jede im Vorstand vertretene wahlwerbende Gruppe ist berechtigt, ein Mitglied der Sprengelwahlkommission zu nominieren. Mindestens eines der Mitglieder ist als Stellvertreter des Vorsitzenden zu bestimmen. Werden mehrere Stellvertreter bestimmt, ist auch die Reihenfolge ihrer Vertretungsbefugnis festzulegen. Für die Mitglieder der Sprengelwahlkommission können Ersatzmitglieder bestellt werden, wenn dies zur ordnungsgemäßen Durchführung der Wahl notwendig ist.
 (2) § 25 Abs. 3 ist anzuwenden. Eine Einflußnahme auf den Gang der Wahlhandlung steht diesen Vertrauenspersonen (Wahlzeugen) nicht zu.
-(3) Die Sprengelwahlkommission hat die Wahl in den Wahllokalen innerhalb des Wahlsprengels durchzuführen. Sie kann mit Zustimmung der Hauptwahlkommission die Wahl zu unterschiedlichen Zeiten in mehreren Wahllokalen durchführen oder sich eines mobilen Wahllokales bedienen. Die Standorte und Zeiten der Stimmabgabe sind zu verlautbaren; die Form der Verlautbarung ist in der Arbeiterkammer-Wahlordnung zu regeln.
-
-## § 30
-<!-- {"label":"§ 30","id":"NOR12105802","since":"1992-01-01"} -->
-
-**Einspruchskommission**
-§ 30. (1) Die Einspruchskommission hat ihren Sitz am Standort der Arbeiterkammer und besteht aus einem Vorsitzenden und aus fünf weiteren Mitgliedern, die vom Vorstand der Arbeiterkammer unter Bedachtnahme auf das Verhältnis, in dem die wahlwerbenden Gruppen in der Vollversammlung vertreten sind, bestellt werden. Für den Vorsitzenden ist ein Stellvertreter, für jedes weitere Mitglied ist ein Ersatzmitglied zu bestellen.
-(2) § 25 Abs. 3 ist anzuwenden.
-(3) Die Einspruchskommission hat über Einsprüche gegen die Wählerlisten zu entscheiden.
+(3) Die Sprengelwahlkommission hat die Wahl in den Wahllokalen innerhalb des Wahlsprengels durchzuführen. Sie kann mit Zustimmung der Zweigwahlkommission die Wahl zu unterschiedlichen Zeiten in mehreren Wahllokalen durchführen oder sich eines mobilen Wahllokals bedienen. Die jeweiligen Orte und Zeiten der Stimmabgabe sind zu verlautbaren; die Form der Verlautbarung ist in der Arbeiterkammer-Wahlordnung zu regeln.
+(4) Die Sprengelwahlkommissionen des Allgemeinen Wahlsprengels haben die Wahl im Allgemeinen Wahlsprengel durchzuführen, wobei die Wählerliste des Allgemeinen Wahlsprengels nach Maßgabe des § 35 Abs. 2 allen Sprengelwahlkommissionen des Allgemeinen Wahlsprengels gleichzeitig zur Verfügung stehen muß und gewährleistet sein muß, daß die Eintragung der Stimmabgabe in der Wählerliste des Allgemeinen Wahlsprengels für alle diese Sprengelwahlkommissionen gleichzeitig erkennbar und wirksam ist.
 
 ## § 31
-<!-- {"label":"§ 31","id":"NOR12105803","since":"1992-01-01"} -->
+<!-- {"label":"§ 31","id":"NOR12115772","since":"1998-08-01","amended_by":"BGBl. I Nr. 104/1998"} -->
 
 **Wahlbüro**
 § 31. (1) Das Wahlbüro besteht aus dem Leiter des Wahlbüros, dessen Stellvertreter und dem zur Besorgung der Geschäfte notwendigen Personal.
 (2) Der Leiter des Wahlbüros und dessen Stellvertreter sowie das übrige Personal werden von der Arbeiterkammer bestellt, die Bestellung des Leiters und seines Stellvertreters erfolgt auf Grund eines Vorschlags des Vorstandes der Arbeiterkammer durch den Präsidenten.
-(3) Das Wahlbüro hat insbesondere die Wählerlisten anzulegen, die Wahllokale nach Maßgabe des § 32 zu bestimmen und alle sonstigen zur Vorbereitung der Wahl erforderlichen Arbeiten zu besorgen, soweit diese nicht durch dieses Bundesgesetz anderen Stellen übertragen werden.
+(3) Das Wahlbüro hat insbesondere die Wählerliste, gegliedert nach Wahlsprengeln, anzulegen, ein Verzeichnis der Orte und Zeiten für die Stimmabgabe in den Wahlsprengeln zu führen, und alle sonstigen zur Vorbereitung und Durchführung der Wahl erforderlichen Arbeiten zu besorgen, soweit diese nicht durch dieses Bundesgesetz anderen Stellen übertragen werden.
 
 ## § 32
-<!-- {"label":"§ 32","id":"NOR12105804","since":"1992-01-01"} -->
+<!-- {"label":"§ 32","id":"NOR12115773","since":"1998-08-01","amended_by":"BGBl. I Nr. 104/1998"} -->
 
 **Wahllokale**
-§ 32. (1) In jeder Gemeinde ist von der für den Bereich zuständigen Wahlbehörde im Wege des Wahlbüros mindestens ein Wahllokal einzurichten. Die Hauptwahlkommission kann wegen der geringen Anzahl Wahlberechtigter durch einstimmigen Beschluß von der Errichtung eines Wahllokals in einer Gemeinde Abstand nehmen, sofern für diese Wahlberechtigten eine zumutbare Möglichkeit der Stimmabgabe besteht.
-(2) Die gemäß Abs. 1 erforderliche Anzahl von Wahllokalen, einschließlich der notwendigen Einrichtungsgegenstände, ist von den Gemeinden auf deren Kosten in einem für die Durchführung der Wahlhandlung bereiten Zustand zur Verfügung zu stellen.
+§ 32. (1) In jeder Gemeinde ist von der für den Bereich zuständigen Wahlbehörde im Wege des Wahlbüros mindestens ein Wahllokal einzurichten. Die Hauptwahlkommission kann wegen der geringen Anzahl Wahlberechtigter durch Beschluß mit Zweidrittelmehrheit von der Errichtung eines Wahllokals in einer Gemeinde Abstand nehmen, sofern für diese Wahlberechtigten eine zumutbare Möglichkeit der Stimmabgabe besteht.“
+(2) Die Wahllokale nach Abs. 1 sind einschließlich der notwendigen Einrichtungsgegenstände von den Gemeinden auf deren Kosten in einem für die Durchführung der Wahlhandlung bereiten Zustand zur Verfügung zu stellen.
+(3) Ist in einem solchen Wahllokal keine On-line-Verbindung für die Wählerliste verfügbar (§ 35 Abs. 2), so kann die persönliche Stimmabgabe nur unter Vorlage der Wahlkarte erfolgen. Die Hauptwahlkommission hat durch geeignete Maßnahmen dafür Sorge zu tragen, daß die Stimmabgabe unverzüglich in der Wählerliste des Allgemeinen Wahlsprengels verzeichnet wird.
 
 ## § 33
-<!-- {"label":"§ 33","id":"NOR12105805","since":"1992-01-01"} -->
+<!-- {"label":"§ 33","id":"NOR12115092","since":"1998-08-01","amended_by":"BGBl. I Nr. 166/1998"} -->
 
 **Erfassung der Wahlberechtigten**
 § 33. (1) Die Erfassung der zur Wahl der Vollversammlung wahlberechtigten Kammerzugehörigen erfolgt unter Mitwirkung der für den Bereich der jeweiligen Arbeiterkammer zuständigen Sozialversicherungsträger, insbesondere der Träger der gesetzlichen Krankenversicherung und der Krankenfürsorgeeinrichtungen im Sinne des § 2 Abs. 1 Z 2 des Beamten-Kranken- und Unfallversicherungsgesetzes, BGBl. Nr. 200/1967, in der jeweils geltenden Fassung.
@@ -338,58 +335,59 @@ language_status: "official"
 (6) Die Arbeitgeber sind verpflichtet, der Arbeiterkammer, dem Sozialversicherungsträger und der Wahlbehörde die in Abs. 3 Z 1 und 2 bezeichneten personenbezogenen Daten zu übermitteln.
 
 ## § 34
-<!-- {"label":"§ 34","id":"NOR12108737","since":"1994-07-01","amended_by":"BGBl. Nr. 314/1994"} -->
+<!-- {"label":"§ 34","id":"NOR12115775","since":"1998-08-01","amended_by":"BGBl. I Nr. 104/1998"} -->
 
-**Erfassung der wahlberechtigten Arbeitslosen**
-§ 34. (1) Wahlberechtigte Kammerzugehörige, die am Stichtag arbeitslos sind und beim Arbeitsmarktservice als arbeitssuchend geführt werden, sind vom Wahlbüro in die Wählerliste des Wahlsprengels aufzunehmen, in dem ihr Wohnsitz liegt.
-(2) Die Erfassung der wahlberechtigten Arbeitslosen hat auf Antrag der Arbeiterkammer durch das Arbeitsmarktservice zu erfolgen.
+§ 34. (1) Kammerzugehörige, die am Stichtag arbeitslos sind, sind vom Wahlbüro in die Wählerliste des Allgemeinen Wahlsprengels aufzunehmen.
+(2) Zum Zweck der Erfassung der wahlberechtigten Arbeitslosen durch das Wahlbüro hat das Arbeitsmarktservice gegen Ersatz der tatsächlichen Kosten auf Antrag der Arbeiterkammer die Daten (Name, Geburtsdatum, Geschlecht, Staatsangehörigkeit, Sozialversicherungsnummer, Wohnanschrift) der Arbeitslosen nach Abs. 1, mit Ausnahme jener, die offensichtlich nicht kammerzugehörig sind, mitzuteilen. Diese sind durch das Wahlbüro auf geeignete Weise einzuladen, die ihre Wahlberechtigung begründenden Umstände glaubhaft zu machen. Die vorläufige Aufnahme in die nach § 35 zu erstellende Wählerliste hat auf Grund der bekanntgegebenen Umstände durch das Wahlbüro zu erfolgen.
+(3) Für die Erfassung sonstiger wahlberechtigter Kammerzugehöriger, von denen im Monat des Stichtags die Arbeiterkammerumlage nicht einbehalten oder denen sie nicht vorgeschrieben wurde, gelten die Abs. 1 und 2 sinngemäß mit der Maßgabe, daß
+- 1. die Datenermittlung der wahlberechtigten Kammerzugehörigen unter Mitwirkung der zuständigen Sozialversicherungsträger (§ 33 Abs. 1) zu erfolgen hat, wobei bei aufrechtem Arbeits- oder Beschäftigungsverhältnis auch der Name des Arbeitgebers, dessen Dienstgeberkontonummer beim Sozialversicherungsträger, Wirtschaftsklassenzuordnung und die Art des Beschäftigungsverhältnisses (Beschäftigung als Arbeiter oder Angestellter bzw. Lehrling oder geringfügig beschäftigt als Arbeiter oder Angestellter) zu übermitteln sind, und
+- 2. die Wahlberechtigten gegebenenfalls in die Wählerliste des Betriebswahlsprengels des Betriebs, in dem sie beschäftigt sind, im übrigen in die Wählerliste des Allgemeinen Wahlsprengels, aufzunehmen sind.
+(4) Die Einladung an wahlberechtigte Kammerzugehörige, deren Daten nicht ermittelt werden können, die für ihre Wahlberechtigung maßgebenden Umstände bekanntzugeben und dadurch in die Wählerliste aufgenommen zu werden, hat durch entsprechende Kundmachung der Hauptwahlkommission zu erfolgen.
 
 ## § 35
-<!-- {"label":"§ 35","id":"NOR12105807","since":"1992-01-01"} -->
+<!-- {"label":"§ 35","id":"NOR12115776","since":"1998-08-01","amended_by":"BGBl. I Nr. 104/1998"} -->
 
-**Erstellung der Wählerlisten**
-§ 35. (1) Das Wahlbüro hat sämtliche Unterlagen zusammenzufassen und auf ihre Vollständigkeit und Richtigkeit zu prüfen. Es hat vor allem die Abgleichung der Sozialversicherungsnummern der in diesen Wählerverzeichnissen enthaltenen Personen vorzunehmen. Wahlberechtigte, die mehrfach in den Wählerverzeichnissen aufscheinen, hat das Wahlbüro nur einem Wahlsprengel zuzuordnen. Hiebei ist tunlichst das Arbeits- oder Beschäftigungsverhältnis, in dem der Wahlberechtigte überwiegend beschäftigt ist, für die Zuständigkeitsentscheidung heranzuziehen.
-(2) Die verbesserten und ergänzten Wählerverzeichnisse sind zu Wählerlisten zusammenzufassen. Diese sind nach Wahlkreisen und Wahlsprengeln und innerhalb dieser nach Wahlkörpern zu gliedern. Jede wahlberechtigte Person, ausgenommen wahlberechtigte Arbeitslose (§ 34), ist in der Wählerliste jenes Wahlsprengels zu verzeichnen, in dessen örtlichem Bereich der Betrieb (Betriebs- oder Arbeitsstätte) liegt, in dem sie am Stichtag beschäftigt war. Die Anführung des Wahlberechtigten in der Wählerliste bildet die Grundlage für die Stimmabgabe vor der Sprengelwahlkommission.
-(3) Das Wahlbüro hat jeden in die Wählerliste aufgenommenen Wahlberechtigten, soweit dessen Wohnadresse bekannt ist, noch vor dem Einspruchsverfahren von der Aufnahme in die Wählerliste und dem zuständigen Wahllokal schriftlich zu informieren. Der Information ist ein Antrag auf Ausstellung einer Wahlkarte beizufügen.
+**Erstellung der Wählerliste**
+§ 35. (1) Das Wahlbüro hat sämtliche Unterlagen zusammenzufassen und auf ihre Vollständigkeit und Richtigkeit zu prüfen. Es hat vor allem die Abgleichung der Sozialversicherungsnummern der in diesen Unterlagen enthaltenen Personen vorzunehmen. Wahlberechtigte, die mehrfach in den Unterlagen aufscheinen, hat das Wahlbüro nur einem Wahlsprengel zuzuordnen. Hiebei ist tunlichst das Arbeits- oder Beschäftigungsverhältnis, in dem der Wahlberechtigte überwiegend beschäftigt ist, für die Zuständigkeitsentscheidung heranzuziehen.
+(2) Die Wahlberechtigten sind in eine nach den Wahlsprengeln gegliederte Wählerliste einzutragen. Alle Beschäftigten von Betrieben und Betriebsstätten, in denen die Wahl durchgeführt werden kann, sind in der Wählerliste des entsprechenden Betriebswahlsprengels zu verzeichnen. Die Anführung des Wahlberechtigten in dieser Wählerliste bildet die Grundlage für die Stimmabgabe vor der Betriebssprengelwahlkommission. Die übrigen Wahlberechtigten sind in einer automationsunterstützt zu führenden Wählerliste des Allgemeinen Wahlsprengels zu verzeichnen. Die Wählerliste des Allgemeinen Wahlsprengels bildet die Grundlage für die Stimmabgabe vor einer der Allgemeinen Sprengelwahlkommissionen oder auf postalischem Weg. Sie ist so einzurichten, daß sie von allen Allgemeinen Sprengelwahlkommissionen zeitgleich benützt werden kann (On-Line-Zugriff), soweit dies technisch möglich und im Verhältnis zur Zahl der Wahlberechtigten wirtschaftlich vertretbar ist.
+(3) Das Wahlbüro hat jeden in die Wählerliste aufgenommenen Wahlberechtigten, soweit dessen Wohnadresse bekannt ist, noch vor dem Einspruchsverfahren von der Aufnahme in die Wählerliste schriftlich zu informieren. Der Information ist bei Wahlberechtigten, die in die Wählerliste eines Betriebswahlsprengels aufgenommen sind, ein Antragsformular für die Ausstellung einer Wahlkarte beizufügen.
 
 ## § 36
-<!-- {"label":"§ 36","id":"NOR12105808","since":"1992-01-01"} -->
+<!-- {"label":"§ 36","id":"NOR12115777","since":"1998-08-01","amended_by":"BGBl. I Nr. 104/1998"} -->
 
-**Auflage der Wählerlisten und Einspruchsverfahren**
-§ 36. (1) Die Wählerlisten sind von den Zweigwahlkommissionen, in Wien vom Wahlbüro, mindestens sechs Kalendertage hindurch öffentlich aufzulegen. Im Bundesland Wien ist hiefür zumindest in jedem Gemeindebezirk eine Stelle und in größeren Städten sind nach Maßgabe der Wahlordnung unter Bedachtnahme auf die Zahl der Wahlberechtigten und die örtlichen Gegebenheiten eine oder mehrere Stellen festzulegen.
-(2) Während der Zeit, in der die Wählerlisten zur Einsichtnahme aufliegen, sind die Wahlberechtigten, die Organe der betrieblichen Interessenvertretung und die wahlwerbenden Gruppen berechtigt, bei der Einspruchskommission Einsprüche gegen die Wählerliste schriftlich einzubringen.
-(3) Die Einspruchskommission hat über die Einsprüche zu entscheiden und sowohl den Einspruchswerber als auch die von der Entscheidung betroffenen Wahlberechtigten von ihrer Entscheidung schriftlich zu verständigen.
-(4) Der Einspruchswerber und die von der Entscheidung betroffenen Wahlberechtigten haben das Recht, gegen die Entscheidung bei der Hauptwahlkommission schriftlich Berufung einzulegen. Die Entscheidung der Hauptwahlkommission ist endgültig.
+**Auflage der Wählerliste und Einspruchsverfahren**
+§ 36. (1) Die gesamte Wählerliste ist von der Hauptwahlkommission mindestens sechs Kalendertage hindurch zur öffentlichen Einsichtnahme am Sitz der Hauptwahlkommission und den Sitzen der Zweigwahlkommissionen zugänglich zu machen.
+(2) Während der Zeit, in der die Wählerliste zur Einsichtnahme zugänglich ist, sind die Wahlberechtigten, die Organe der betrieblichen Interessenvertretung und die wahlwerbenden Gruppen berechtigt, bei der Hauptwahlkommission schriftlich Einsprüche gegen die Wählerliste wegen der Aufnahme vermeintlich nicht Wahlberechtigter oder der Nichtaufnahme vermeintlich Wahlberechtigter einzubringen.
+(3) Die Hauptwahlkommission entscheidet endgültig über die Einsprüche. Sie hat den Einspruchswerber sowie den von der Entscheidung Betroffenen, soweit dieser nicht selbst Einspruchswerber ist, von ihrer Entscheidung schriftlich zu verständigen.
 
 ## § 37
-<!-- {"label":"§ 37","id":"NOR12105809","since":"1992-01-01"} -->
+<!-- {"label":"§ 37","id":"NOR12115778","since":"1998-08-01","amended_by":"BGBl. I Nr. 104/1998"} -->
 
 **Wahlvorschläge**
-§ 37. (1) Die Wahlvorschläge sind gesondert für jeden Wahlkörper innerhalb der in der Wahlordnung vorgesehenen Frist schriftlich bei der Hauptwahlkommission einzubringen. Sie dürfen nicht mehr Wahlwerber als die doppelte Anzahl der auf den jeweiligen Wahlkörper entfallenden Kammerräte aufweisen und müssen von mindestens 100 Wahlberechtigten dieses Wahlkörpers oder von fünf Kammerräten unterstützt sein. Aus den Unterstützungserklärungen muß die Identität und die Wahlberechtigung des Unterstützenden hervorgehen. Den Wahlvorschlägen ist die eigenhändig unterfertigte Erklärung jedes Wahlwerbers beizufügen, daß er mit der Aufnahme in den Wahlvorschlag einverstanden ist. Ferner hat jeder Wahlvorschlag Namen und Anschrift des zustellungsbevollmächtigten Vertreters zu enthalten.
-(2) Die wahlwerbenden Gruppen haben für jeden Wahlvorschlag, den sie in einem Wahlkörper einbringen, an die Arbeiterkammer einen Beitrag für die Kosten des Wahlverfahrens in der Höhe von 6 000 S zu leisten. Dieser Beitrag ist gleichzeitig mit der Einbringung der Wahlvorschläge zu erlegen; unterbleibt dies, so gilt der Wahlvorschlag als nicht eingebracht.
-(3) Die gültigen Wahlvorschläge sind getrennt nach Wahlkörpern von der Hauptwahlkommission so zu verlautbaren, daß die Wahlberechtigten von ihrem wesentlichen Inhalt zeitgerecht Kenntnis nehmen können. Die Reihung der Wahlvorschläge ist in allen Wahlkörpern gleich. Für die Reihenfolge, in der die Wahlvorschläge in der Verlautbarung angeführt werden, ist maßgeblich, wie viele Kammerräte von einer wahlwerbenden Gruppe bereits bei der letzten Arbeiterkammerwahl in die Vollversammlung gewählt wurden, bei gleicher Mandatszahl entscheidet die bei der letzten Wahl ermittelte Gesamtzahl der für eine wahlwerbende Gruppe abgegebenen Stimmen. Die Wahlvorschläge jener wahlwerbenden Gruppen, die nicht in der Vollversammlung vertreten sind, werden nach den anderen Wahlvorschlägen entsprechend dem Zeitpunkt ihrer Einbringung angeführt.
+§ 37. (1) Die Wahlvorschläge sind innerhalb der in der Wahlordnung vorgesehenen Frist schriftlich bei der Hauptwahlkommission einzubringen. Bei der Erstellung der Wahlvorschläge soll auf eine angemessene Vertretung sowohl der Arbeitnehmergruppen einerseits als auch der Arbeitnehmerinnen und Arbeitnehmer andererseits Bedacht genommen werden. Die Wahlvorschläge haben eine unterscheidende Bezeichnung der wahlwerbenden Gruppe sowie allenfalls eine Kurzbezeichnung zu enthalten. Sie dürfen nicht mehr Wahlwerber als die doppelte Anzahl der zu wählenden Kammerräte aufweisen und müssen von mindestens 300 Wahlberechtigten oder von fünf Kammerräten unterstützt sein. Aus den Unterstützungserklärungen muß die Identität und die Wahlberechtigung des Unterstützenden hervorgehen. Den Wahlvorschlägen ist die eigenhändig unterfertigte Erklärung jedes Wahlwerbers beizufügen, daß er mit der Aufnahme in den Wahlvorschlag einverstanden ist. Ferner hat jeder Wahlvorschlag Namen und Anschrift des zustellungsbevollmächtigten Vertreters zu enthalten.
+(2) Die wahlwerbenden Gruppen haben für jeden Wahlvorschlag, den sie einbringen, an die Arbeiterkammer einen Beitrag für die Kosten des Wahlverfahrens in der Höhe von 7 000 S zu leisten. Dieser Beitrag ist gleichzeitig mit der Einbringung der Wahlvorschläge zu erlegen; unterbleibt dies, so gilt der Wahlvorschlag als nicht eingebracht.
+(3) Die Hauptwahlkommission hat die eingebrachten Wahlvorschläge zu prüfen. Wahlwerber, denen die Wählbarkeit fehlt, sind vom Wahlvorschlag zu streichen. Die Nennung eines anderen Wahlwerbers kann innerhalb einer Frist von zehn Tagen nach Verständigung von der Streichung erfolgen. Mängel eines Wahlvorschlages durch fehlende Bezeichnung oder fehlende Wahlwerbererklärungen oder Nichtvorliegen der notwendigen Zahl an Unterstützungserklärungen können binnen einer Frist von zehn Tagen behoben werden, widrigenfalls der Wahlvorschlag nicht zuzulassen ist beziehungsweise im Fall des Fehlens einer Wahlwerbererklärung der Wahlwerber vom Wahlvorschlag zu streichen ist. Weisen mehrere Wahlvorschläge dieselben oder schwer unterscheidbare Bezeichnungen oder Kurzbezeichnungen wahlwerbender Gruppen auf, so gilt § 44 Nationalrats-Wahlordnung 1992, BGBl. Nr. 471, in der jeweils geltenden Fassung sinngemäß. Die gültigen Wahlvorschläge sind von der Hauptwahlkommission so zu verlautbaren, daß die Wahlberechtigten von ihrem wesentlichen Inhalt zeitgerecht Kenntnis nehmen können. Für die Reihenfolge, in der die Wahlvorschläge in der Verlautbarung angeführt werden, ist maßgeblich, wie viele Kammerräte von einer wahlwerbenden Gruppe bereits bei der letzten Arbeiterkammerwahl in die Vollversammlung gewählt wurden, bei gleicher Mandatszahl entscheidet die bei der letzten Wahl ermittelte Gesamtzahl der für eine wahlwerbende Gruppe abgegebenen Stimmen. Die Wahlvorschläge jener wahlwerbenden Gruppen, die nicht in der Vollversammlung vertreten sind, werden nach den anderen Wahlvorschlägen entsprechend dem Zeitpunkt ihrer Einbringung angeführt.
 
 ## § 38
-<!-- {"label":"§ 38","id":"NOR12105810","since":"1992-01-01"} -->
+<!-- {"label":"§ 38","id":"NOR12115779","since":"1998-08-01","amended_by":"BGBl. I Nr. 104/1998"} -->
 
 **Amtliche Stimmzettel**
-§ 38. (1) Die Stimmabgabe erfolgt mittels amtlichen Stimmzettels. Für jeden Wahlkörper ist ein amtlicher Stimmzettel aufzulegen, der die Bezeichnung der wahlwerbenden Gruppen in der Reihenfolge zu enthalten hat, in der ihre Wahlvorschläge verlautbart wurden. Dem Wähler ist in geeigneter Form die Möglichkeit zu geben, den Wählerwillen zum Ausdruck zu bringen.
-(2) Für jeden Wahlkörper ist ferner ein leerer amtlicher Stimmzettel aufzulegen, der ausschließlich von jenen Wahlberechtigten zu verwenden ist, die mittels Wahlkarten im Bereich einer anderen Arbeiterkammer, deren Vollversammlung zum gleichen Wahltermin gewählt wird, ihre Stimme abgeben.
-(3) Wird bei der Stimmabgabe ein anderer Stimmzettel als der amtlich aufgelegte verwendet, so ist diese Wahlstimme ungültig. Die Wahlstimme ist auch dann ungültig, wenn aus der Kennzeichnung des amtlichen Stimmzettels der Wille des Wählers nicht eindeutig erkennbar ist.
+§ 38. (1) Die Stimmabgabe erfolgt mittels amtlichen Stimmzettels. Es ist ein amtlicher Stimmzettel aufzulegen, der die Bezeichnung der wahlwerbenden Gruppen in der Reihenfolge zu enthalten hat, in der ihre Wahlvorschläge verlautbart wurden. Dem Wähler ist in geeigneter Form die Möglichkeit zu geben, den Wählerwillen zum Ausdruck zu bringen.
+(2) Wird bei der Stimmabgabe ein anderer Stimmzettel als der amtlich aufgelegte verwendet, so ist diese Wahlstimme ungültig. Die Wahlstimme ist auch dann ungültig, wenn aus der Kennzeichnung des amtlichen Stimmzettels der Wille des Wählers nicht eindeutig erkennbar ist.
 
 ## § 39
-<!-- {"label":"§ 39","id":"NOR12105811","since":"1992-01-01"} -->
+<!-- {"label":"§ 39","id":"NOR12115780","since":"1998-08-01","amended_by":"BGBl. I Nr. 104/1998"} -->
 
 **Wahlkarte**
-§ 39. (1) Wahlberechtigte, die nach dem Stichtag ihr Arbeits- oder Beschäftigungsverhältnis gewechselt haben oder sich aus anderen wichtigen Gründen an den Wahltagen außerhalb des örtlichen Bereiches ihres Wahlsprengels aufhalten, haben Anspruch auf Ausstellung einer Wahlkarte. Auf Grund der Wahlkarte sind sie berechtigt, vor jeder Sprengelwahlkommission sowohl im Bereich der Arbeiterkammer, der sie angehören, als auch im Bereich jeder anderen Arbeiterkammer, deren Vollversammlung zum gleichen Termin gewählt wird, ihre Stimme abzugeben.
+§ 39. (1) Alle Wahlberechtigten, die dem Allgemeinen Wahlsprengel zugeordnet sind, erhalten vom Wahlbüro von Amts wegen eine Wahlkarte. Wahlberechtigte eines Betriebswahlsprengels, die sich an den Wahltagen voraussichtlich außerhalb ihres Wahlsprengels aufhalten, haben auf Antrag Anspruch auf Ausstellung einer Wahlkarte. Die Wahlkarte berechtigt zur Stimmabgabe auf postalischem Weg. Auf postalischem Weg abgegebene Stimmen sind nur gültig, wenn sie spätestens am letzten Wahltag aufgegeben worden und spätestens am dritten Tag nach dem letzten Wahltag bei der Hauptwahlkommission eingelangt sind. Die Abgabe der Stimme mittels Wahlkarte ist in der Wählerliste des Allgemeinen Wahlsprengels zu verzeichnen. Wahlberechtigte, denen eine Wahlkarte ausgestellt wurde, können ihre Stimme auch persönlich vor einer der Allgemeinen Sprengelwahlkommissionen abgeben; in diesem Fall ist eine Stimmabgabe auf postalischem Weg unzulässig. Ist die persönliche Stimmabgabe bereits in der Wählerliste des Allgemeinen Wahlsprengels verzeichnet, so hat die Hauptwahlkommission die auf postalischem Weg übermittelte Wahlkarte zu vernichten.
 (2) Gegen die Verweigerung der Ausstellung der Wahlkarte steht kein ordentliches Rechtsmittel zu.
-(3) Wahlberechtigte, die sich voraussichtlich an beiden Wahltagen im Ausland aufhalten werden, können auf Grund einer für die Stimmabgabe im Ausland bestimmten Wahlkarte ihr Wahlrecht durch briefliche Stimmabgabe, die im Postwege zu erfolgen hat, ausüben.
+(Anm.: Abs. 3 aufgehoben durch BGBl. I Nr. 104/1998)
 
 ## § 40
-<!-- {"label":"§ 40","id":"NOR12105812","since":"1992-01-01"} -->
+<!-- {"label":"§ 40","id":"NOR12115781","since":"1998-08-01","amended_by":"BGBl. I Nr. 104/1998"} -->
 
 **Gesamtergebnis der Wahl**
-§ 40. (1) Das Gesamtergebnis der Wahl im Kammerbereich wird von der Hauptwahlkommission festgestellt; von ihr werden die Kammerratsmandate den gültigen Wahlvorschlägen der einzelnen Wahlkörper nach den Grundsätzen der Verhältniswahl unter Anwendung des d’Hondt’schen Systems mittels der Wahlzahl zugeteilt.
+§ 40. (1) Das Gesamtergebnis der Wahl im Kammerbereich wird von der Hauptwahlkommission festgestellt; von ihr werden die Kammerratsmandate den gültigen Wahlvorschlägen nach den Grundsätzen der Verhältniswahl unter Anwendung des d’Hondt’schen Systems mittels der Wahlzahl zugeteilt.
 (2) Der zustellungsbevollmächtigte Vertreter einer wahlwerbenden Gruppe kann binnen drei Tagen gegen die ziffernmäßige Ermittlung des Wahlergebnisses und der Mandatszuteilung schriftlich begründeten Einspruch an die Hauptwahlkommission erheben. In der Begründung des Einspruchs ist die Gesetzwidrigkeit der Ermittlung glaubhaft zu machen. Der Einspruch ist abzuweisen, wenn
 - 1. er keine Begründung enthält oder
 - 2. die behauptete Gesetzwidrigkeit der Ermittlung nicht vorliegt.
@@ -418,24 +416,26 @@ language_status: "official"
 § 43. Die näheren Bestimmungen über die Durchführung der Wahl werden in der Arbeiterkammer-Wahlordnung getroffen, die der Bundesminister für Arbeit und Soziales durch Verordnung erläßt.
 
 ## § 44
-<!-- {"label":"§ 44","id":"NOR12105816","since":"1992-01-01"} -->
+<!-- {"label":"§ 44","id":"NOR12115782","since":"1998-08-01","amended_by":"BGBl. I Nr. 104/1998"} -->
 
-**Mandatsentzug**
-§ 44. Ein Kammerrat, bei dem nachträglich Umstände eintreten oder bekannt werden, die seine Wählbarkeit (§ 21) ausschließen, ist von der Hauptwahlkommission seines Mandates zu entheben.
+**Erlöschen des Mandats**
+§ 44. Das Mandat eines Kammerrats erlischt, wenn
+- 1. er das Mandat zurücklegt oder
+- 2. bei ihm nachträglich Umstände eintreten oder bekannt werden, die seine Wählbarkeit (§ 21) ausschließen.
 
 ## § 45
-<!-- {"label":"§ 45","id":"NOR12105817","since":"1992-01-01"} -->
+<!-- {"label":"§ 45","id":"NOR12115783","since":"1998-08-01","amended_by":"BGBl. I Nr. 104/1998"} -->
 
 **Datenschutz im Wahlverfahren**
-§ 45. (1) Die Wahlbehörden und das Wahlbüro sind im Sinne des Datenschutzgesetzes, BGBl. Nr. 565/1978, in der jeweils geltenden Fassung, ermächtigt, die zur Durchführung der Wahl der Vollversammlung notwendigen personenbezogenen Daten wie Name, Sozialversicherungsnummer des Arbeitnehmers, dessen Wohnanschrift und Beschäftigungsort (Anschrift der Betriebsstätte), Name des Arbeitgebers, dessen Dienstgeberkontonummer beim Krankenversicherungsträger sowie die Art der Beschäftigung und den Wahlkörper zu ermitteln und zu verarbeiten.
-(2) Das Wahlbüro ist verpflichtet, zwei Wochen vor Auflage der Wählerlisten auf Verlangen und gegen Ersatz der Kosten den wahlwerbenden Gruppen, die einen gültigen Wahlvorschlag für einen Wahlkörper eingebracht haben, die Namen der in diesem Wahlkörper Wahlberechtigten, deren Geburtsdaten, Wohnanschriften, Beschäftigungsorte und Wahlsprengel zu übermitteln. Eine Weitergabe dieser Daten durch die wahlwerbenden Gruppen ist verboten.
+§ 45. (1) Die Wahlbehörden sind im Sinne des Datenschutzgesetzes, BGBl. Nr. 565/1978, in der jeweils geltenden Fassung, ermächtigt, die zur Durchführung der Wahl der Vollversammlung notwendigen personenbezogenen Daten, nämlich Name, Geburtsdatum, Staatsangehörigkeit, Geschlecht, Sozialversicherungsnummer, Wohnanschrift und Beschäftigungsort (Anschrift der Betriebsstätte) des Kammerzugehörigen sowie den Arbeitgeber, dessen Dienstgeberkontonummer beim Sozialversicherungsträger und Wirtschaftsklassenzuordnung sowie die Art der Beschäftigung (Beschäftigung als Arbeiter oder Angestellter bzw. Lehrling oder geringfügig beschäftigt als Arbeiter oder Angestellter) zu ermitteln und zu verarbeiten.
+(2) Die Wahlbehörden sind berechtigt, die in Abs. 1 genannten Daten, mit Ausnahme der Staatsangehörigkeit, an die Arbeiterkammer zu übermitteln. Die Arbeiterkammer ist verpflichtet, den Wahlbehörden die in der ständigen Mitgliederevidenz der Arbeiterkammer (§ 17a) verzeichneten Daten zur Verfügung zu stellen.
+(3) Das Wahlbüro ist verpflichtet, auf Verlangen und gegen Ersatz der Kosten den wahlwerbenden Gruppen, die einen gültigen Wahlvorschlag eingebracht haben, die Namen der in der vorläufigen Wählerliste enthaltenen Wahlberechtigten, deren Geburtsdaten, Wohnanschriften und Beschäftigungsorte zu übermitteln, auf Verlangen auch in Form von Datenträgern. Eine Weitergabe dieser Daten durch die wahlwerbenden Gruppen ist verboten.
 
 ## § 45a
-<!-- {"label":"§ 45a","id":"NOR12111035","since":"1996-01-01","amended_by":"BGBl. Nr. 832/1995"} -->
+<!-- {"label":"§ 45a","id":"NOR12115784","since":"1998-08-01","amended_by":"BGBl. I Nr. 104/1998"} -->
 
-**Befragung der Kammerzugehörigen**
-§ 45a. (1) Die Arbeiterkammern und die Bundesarbeitskammer sind im Sinne des Datenschutzgesetzes, BGBl. Nr. 565/1978, in der jeweils geltenden Fassung ermächtigt, die zur Durchführung einer Befragung der Kammerzugehörigen im Jahr 1996 notwendigen personenbezogenen Daten (§ 45) zu ermitteln und zu verarbeiten.
-(2) Für die Mitwirkung der Sozialversicherungsträger, der Krankenfürsorgeeinrichtungen und der Arbeitgeber bei der Erfassung der Kammerzugehörigen gilt § 33 sinngemäß mit der Maßgabe, daß die ansonsten dem Wahlbüro und den Wahlbehörden übertragenen Aufgaben von der Arbeiterkammer wahrzunehmen sind.
+**Fristen**
+§ 45a. Für die Fristen im Wahlverfahren gilt § 123 Nationalrats-Wahlordnung 1992, BGBl. Nr. 471, in der jeweils geltenden Fassung.
 
 ## § 46
 <!-- {"label":"§ 46","id":"NOR12105818","since":"1992-01-01"} -->
@@ -475,16 +475,16 @@ language_status: "official"
 - 10. die Beschlußfassung über sonstige der Vollversammlung durch Bundesgesetz übertragene Aufgaben.
 
 ## § 48
-<!-- {"label":"§ 48","id":"NOR12105820","since":"1992-01-01"} -->
+<!-- {"label":"§ 48","id":"NOR12115785","since":"1998-08-01","amended_by":"BGBl. I Nr. 104/1998"} -->
 
 **Konstituierung der Vollversammlung und Wahl des Präsidenten**
 § 48. (1) Nach der Neuwahl der Vollversammlung hat binnen acht Wochen ab dem letzten Wahltag die Konstituierung der Vollversammlung zu erfolgen. Ihre Einberufung obliegt dem amtierenden Präsidenten oder, wenn die Neuwahl auf Grund der Auflösung der Vollversammlung durchgeführt wurde (§ 53), dem Präsidenten der Bundesarbeitskammer. Der Bundesminister für Arbeit und Soziales ist zur konstituierenden Tagung einzuladen.
 (2) Nach der Eröffnung der konstituierenden Tagung haben die neugewählten Kammerräte vor der Vollversammlung zu geloben, ihre Pflichten gewissenhaft zu erfüllen, die Interessen der Arbeitnehmer wahrzunehmen und in Ausübung ihrer Funktion die Gesetze der Republik Österreich zu achten.
-(3) Nach der Angelobung wählt die Vollversammlung aus ihrer Mitte mit einfacher Mehrheit den Präsidenten. Wahlvorschläge können von jeder in der Vollversammlung vertretenen wahlwerbenden Gruppe erstattet werden. Bei Stimmengleichheit ist derjenige gewählt, der auf dem Wahlvorschlag jener wahlwerbenden Gruppe aufscheint, die über die größere Anzahl der Mandate in der Vollversammlung verfügt. Bei Mandatsgleichheit entscheidet die höhere Zahl der bei der Wahl der Vollversammlung für die wahlwerbenden Gruppen abgegebenen Stimmen. Die Wahl des Präsidenten erfolgt geheim, wenn dies mindestens ein Viertel der stimmberechtigten Mitglieder der Vollversammlung verlangt. Der Präsident ist vom Bundesminister für Arbeit und Soziales anzugeloben.
+(3) Nach der Angelobung wählt die Vollversammlung aus ihrer Mitte mit einfacher Mehrheit den Präsidenten. Wahlvorschläge können von jeder in der Vollversammlung vertretenen wahlwerbenden Gruppe bis zum Beginn der Tagung der Vollversammlung erstattet werden. Über die Wahlvorschläge ist in der Reihenfolge ihres Einlangens abzustimmen. Bei Stimmengleichheit ist derjenige gewählt, der auf dem Wahlvorschlag jener wahlwerbenden Gruppe aufscheint, die über die größere Anzahl der Mandate in der Vollversammlung verfügt. Bei Mandatsgleichheit entscheidet die höhere Zahl der bei der Wahl der Vollversammlung für die wahlwerbenden Gruppen abgegebenen Stimmen. Die Wahl des Präsidenten erfolgt geheim, wenn dies mindestens ein Viertel der stimmberechtigten Mitglieder der Vollversammlung verlangt. Bei geheimer Wahl ist über die Wahlvorschläge unter einem abzustimmen. Der Präsident ist vom Bundesminister für Arbeit, Gesundheit und Soziales anzugeloben.
 (4) Nach seiner Wahl übernimmt der Präsident den Vorsitz in der Vollversammlung.
 
 ## § 49
-<!-- {"label":"§ 49","id":"NOR12105821","since":"1992-01-01"} -->
+<!-- {"label":"§ 49","id":"NOR12115786","since":"1998-08-01","amended_by":"BGBl. I Nr. 104/1998"} -->
 
 **Wahl der Vizepräsidenten und des Vorstandes**
 § 49. (1) Nach der Wahl des Präsidenten hat die Vollversammlung aus ihrer Mitte die Vizepräsidenten zu wählen. In den Arbeiterkammern Niederösterreich, Oberösterreich, Steiermark und Wien sind je vier Vizepräsidenten, in den anderen Arbeiterkammern je drei Vizepräsidenten zu wählen.
@@ -492,17 +492,18 @@ language_status: "official"
 (3) Jede Fraktion ist berechtigt, einen Wahlvorschlag einzubringen, der so viele Kammerräte zu enthalten hat, wie ihr Vizepräsidenten gemäß Abs. 2 zukommen. Der Wahlvorschlag muß zumindest von der Hälfte der Kammerräte dieser Fraktion unterstützt werden. Kommt eine Fraktion ihrem Vorschlagsrecht nicht bis zu Beginn der Wahlhandlung in der Vollversammlung nach, in der die Wahl nach der ausgesendeten Tagesordnung erfolgen soll, so geht dieses Recht auf jene Fraktion oder Fraktionen über, die bei der Aufteilung gemäß Abs. 2 als nächste zu berücksichtigen wären.
 (4) Die Vollversammlung wählt die Vizepräsidenten auf Grund der Wahlvorschläge gemäß Abs. 3, wobei über jeden Wahlvorschlag getrennt abzustimmen ist und die auf einem Wahlvorschlag angeführten Kammerräte gewählt sind, wenn für den Wahlvorschlag zumindest so viele Stimmen abgegeben worden sind, wie es der einfachen Mehrheit der Kammerräte jener Fraktion entspricht, die den Wahlvorschlag erstattet hat oder anstelle der der Wahlvorschlag erstattet worden ist.
 (5) Nach der Wahl der Vizepräsidenten hat die Vollversammlung aus ihrer Mitte die übrigen Mitglieder des Vorstandes (§ 54 Abs. 1) zu wählen. Für die Verteilung der Sitze im Vorstand und die Erstattung von Wahlvorschlägen gelten die Abs. 2 und 3 mit der Maßgabe, daß der Präsident bei der Ermittlung der verhältnismäßigen Verteilung der Sitze der übrigen Vorstandsmitglieder auf die einzelnen Fraktionen nicht zu berücksichtigen ist. Gewählt sind die auf einem Wahlvorschlag angeführten Kammerräte, wenn für den Wahlvorschlag zumindest so viele Stimmen abgegeben worden sind, wie es der einfachen Mehrheit der Kammerräte der Fraktion, die den Wahlvorschlag erstattet hat oder anstelle der der Wahlvorschlag erstattet worden ist, entspricht.
-(6) § 48 Abs. 3 vorletzter Satz ist anzuwenden.
+(6) § 48 Abs. 3 sechster und siebenter Satz ist anzuwenden.
 
 ## § 50
-<!-- {"label":"§ 50","id":"NOR12105822","since":"1992-01-01"} -->
+<!-- {"label":"§ 50","id":"NOR12115787","since":"1998-08-01","amended_by":"BGBl. I Nr. 104/1998"} -->
 
 **Wahl des Kontrollausschusses**
 § 50. (1) Die Vollversammlung hat aus ihrer Mitte die Mitglieder des Kontrollausschusses zu wählen.
 (2) Der Kontrollausschuß besteht aus 15 Mitgliedern. Die Sitze im Kontrollausschuß sind wie folgt zu verteilen:
 - 1. Jeder Fraktion (§ 72) ist zunächst ein Sitz zuzuweisen.
 - 2. Die verbleibenden Sitze sind auf die Fraktionen nach dem Verhältnis ihrer Größe zu verteilen.
-(3) Auf die Wahl sind die Bestimmungen der§§ 48 Abs. 3 vorletzter Satz sowie 49 Abs. 3 und 5 letzter Satz anzuwenden.
+Die Geschäftsordnung kann die Wahl von Ersatzmitgliedern vorsehen.
+(3) Auf die Wahl sind die Bestimmungen der §§ 48 Abs. 3 sechster und siebenter Satz sowie 49 Abs. 3 und 5 letzter Satz anzuwenden.
 (4) Mit Zustimmung der Vorsitzenden aller Fraktionen können folgende Abweichungen von Abs. 2 in der Vollversammlung beschlossen werden:
 - 1. Es kann eine geringere Zahl von Mitgliedern des Kontrollausschusses als 15 festgelegt werden;
 - 2. es können auch Vertreter jener wahlwerbenden Gruppen in den Kontrollausschuß gewählt werden, denen nicht die Eigenschaft einer Fraktion (§ 72) zukommt;
@@ -526,10 +527,10 @@ language_status: "official"
 (7) Eine Neuwahl ist auch vorzunehmen, wenn der Präsident, ein Vizepräsident, ein Vorstandsmitglied oder ein Mitglied des Kontrollausschusses durch Rücktritt, Mandatsentzug oder aus anderen Gründen aus seiner Funktion ausscheidet.
 
 ## § 52
-<!-- {"label":"§ 52","id":"NOR12105824","since":"1992-01-01"} -->
+<!-- {"label":"§ 52","id":"NOR12115788","since":"1998-08-01","amended_by":"BGBl. I Nr. 104/1998"} -->
 
 **Tagung der Vollversammlung**
-§ 52. (1) Die Vollversammlung ist vom Präsidenten mindestens einmal im Kalenderhalbjahr zu ordentlichen Tagungen einzuberufen. Außerordentliche Tagungen hat der Präsident unverzüglich so einzuberufen, daß binnen drei Wochen die Vollversammlung zusammentritt, wenn dies von mindestens einem Drittel der Kammerräte schriftlich verlangt wird.
+§ 52. (1) Die Vollversammlung ist vom Präsidenten mindestens einmal im Kalenderhalbjahr zu ordentlichen Tagungen einzuberufen. Mindestens ein Drittel der Kammerräte können schriftlich eine außerordentliche Tagung der Vollversammlung verlangen; in diesem Fall hat der Präsident die Vollversammlung unverzüglich so einzuberufen, daß sie binnen drei Wochen nach dem Einlangen des schriftlichen Verlangens zusammentritt.
 (2) Die Vollversammlung tagt öffentlich. Zu jeder Tagung ist die Aufsichtsbehörde unter Bekanntgabe der Tagesordnung einzuladen.
 (3) Die Tagesordnung beschließt der Vorstand auf Vorschlag des Präsidenten. Dabei sind alle Gegenstände zu berücksichtigen, deren Behandlung von einer Fraktion bis spätestens zwei Wochen vor dem Beginn der ordentlichen Tagung oder zugleich mit dem Verlangen auf Einberufung einer außerordentlichen Tagung schriftlich verlangt wird. Außerdem sind in der Tagesordnung Anträge gemäß § 15 und Petitionen gemäß § 16 zu berücksichtigen, die dem Vorstand spätestens zwei Wochen vor Beginn der Tagung der Vollversammlung zugegangen sind, soweit für die Behandlung von Petitionen kein Ausschuß (§ 16 Abs. 3) eingerichtet ist. Die Tagesordnung ist den Kammerräten vor der Tagung schriftlich bekanntzugeben. Gegenstände, deren Behandlung die Vollversammlung durch Beschluß als dringlich erklärt, können ohne vorherige Mitteilung in Verhandlung gezogen werden.
 (4) Den Vorsitz in der Vollversammlung führt der Präsident oder der von ihm mit der Vorsitzführung betraute Vizepräsident. Die ordnungsgemäß einberufene Vollversammlung ist beschlußfähig, wenn mindestens die Hälfte der Kammerräte anwesend ist. Ihre Beschlüsse faßt sie, soweit dieses Gesetz nicht anderes bestimmt, mit einfacher Mehrheit der abgegebenen Stimmen. Bei gleichgeteilten Stimmen ist jene Meinung angenommen, für die der Vorsitzende gestimmt hat.
@@ -638,7 +639,7 @@ in der Arbeiterkammer Burgenland neun Mitglieder an.
 - 4. Ordnungsvorschriften betreffend die Einbringung von Wahlvorschlägen gemäß §§ 48 bis 50.
 
 ## § 61
-<!-- {"label":"§ 61","id":"NOR12105833","since":"1992-01-01"} -->
+<!-- {"label":"§ 61","id":"NOR12115093","since":"1998-08-01","amended_by":"BGBl. I Nr. 166/1998"} -->
 
 **Abschnitt 7**
 **Finanzen und Kontrolle**
@@ -756,10 +757,10 @@ Der Rechnungsabschluß ist mit den erforderlichen Erläuterungen zu versehen.
 (3) Die Kammerräte haben Anspruch auf Ersatz des ihnen in Ausübung ihrer Tätigkeit erwachsenden Aufwandes. Der Vorstand hat die Höhe des zu ersetzenden Aufwandes festzustellen und kann hiefür Richtlinien für regelmäßig auftretende Aufwände erlassen. Durch Richtlinie der Bundesarbeitskammer können bestimmte Aufgaben im Sinne dieses Bundesgesetzes bezeichnet werden, bei deren Erfüllung Kammerräten ein pauschalierter Aufwandersatz nach den Erfahrungswerten des tatsächlichen durchschnittlichen Aufwands zuerkannt werden kann. Auch in diesen Fällen legt der Vorstand im Einzelfall fest, ob und in welcher Höhe eine Pauschale gebührt.
 
 ## § 72
-<!-- {"label":"§ 72","id":"NOR12105844","since":"1992-01-01"} -->
+<!-- {"label":"§ 72","id":"NOR12115790","since":"1998-08-01","amended_by":"BGBl. I Nr. 104/1998"} -->
 
 **Fraktion**
-§ 72. Werden auf einem Wahlvorschlag einer wahlwerbenden Gruppe mindestens zwei, in Vollversammlungen ab 110 Kammerräten mindestens drei Kammerräte in die Vollversammlung gewählt, so bilden sie für die Dauer der Funktionsperiode der Vollversammlung eine Fraktion. Nach außen wird die Fraktion von einem Vorsitzenden vertreten, den sie aus der Mitte ihrer Angehörigen namhaft zu machen und der Vollversammlung bekanntzugeben hat.
+§ 72. Werden auf einem Wahlvorschlag einer wahlwerbenden Gruppe mindestens zwei, in Vollversammlungen ab 110 Kammerräten mindestens drei Kammerräte in die Vollversammlung gewählt, so bilden sie für die Dauer der Funktionsperiode der Vollversammlung eine Fraktion. Die Bezeichnung der wahlwerbenden Gruppe (§ 37 Abs. 1) bildet für die Dauer der Funktionsperiode die Bezeichnung der Fraktion. Während der Funktionsperiode ist eine Änderung oder Neugründung einer Fraktion nicht möglich. Nach außen wird die Fraktion von einem Vorsitzenden vertreten, den sie aus der Mitte ihrer Angehörigen namhaft zu machen und der Vollversammlung bekanntzugeben hat.
 
 ## § 73
 <!-- {"label":"§ 73","id":"NOR12113095","since":"1997-08-01","amended_by":"BGBl. I Nr. 64/1997"} -->
@@ -848,19 +849,19 @@ Der Rechnungsabschluß ist mit den erforderlichen Erläuterungen zu versehen.
 - 3. der Präsident der Bundesarbeitskammer.
 
 ## § 81
-<!-- {"label":"§ 81","id":"NOR12105853","since":"1992-01-01"} -->
+<!-- {"label":"§ 81","id":"NOR12115791","since":"1998-08-01","amended_by":"BGBl. I Nr. 104/1998"} -->
 
 **Hauptversammlung**
 § 81. (1) Die Hauptversammlung besteht aus den Präsidenten der Arbeiterkammern und weiteren 58 Kammerräten.
-(2) Der Vorstand der Bundesarbeitskammer hat auf Grund der Wählerlisten (§§ 35, 36) nach Abschluß allfälliger Einspruchsverfahren jeweils für die kommende Funktionsperiode die Sitze der weiteren 58 Kammerräte auf die Arbeiterkammern nach dem Verhältnis der Zahl der zur Wahl der einzelnen Vollversammlungen Wahlberechtigten zur Gesamtzahl der Wahlberechtigten aufzuteilen.
+(2) Der Vorstand der Bundesarbeitskammer hat auf Grund der Wählerliste (§§ 35 und 36) nach Kundmachung des Wahlergebnisses in allen Arbeiterkammern jeweils für die kommende Funktionsperiode die Sitze der weiteren 58 Kammerräte auf die Arbeiterkammern nach dem Verhältnis der Zahl der zur letzten Wahl der einzelnen Vollversammlungen Wahlberechtigten zur Gesamtzahl der bei den letzten Arbeiterkammerwahlen Wahlberechtigten aufzuteilen.
 (3) Die gemäß der Aufteilung nach Abs. 2 von einer Arbeiterkammer zu entsendenden Kammerräte werden für die Dauer der Funktionsperiode vom Vorstand der jeweiligen Arbeiterkammer in dessen erster Sitzung bestellt. Zugleich sind doppelt so viele Ersatzmitglieder zu bestellen. Die Bestellung hat nach dem Verhältnis, in dem die wahlwerbenden Gruppen in der Vollversammlung vertreten sind, und auf deren Vorschlag zu erfolgen.
 
 ## § 82
-<!-- {"label":"§ 82","id":"NOR12105854","since":"1992-01-01"} -->
+<!-- {"label":"§ 82","id":"NOR12115792","since":"1998-08-01","amended_by":"BGBl. I Nr. 104/1998"} -->
 
 **Tagungen der Hauptversammlung**
 § 82. (1) Die Hauptversammlung tagt öffentlich. Sie wird vom Präsidenten der Bundesarbeitskammer nach Bedarf, mindestens aber zweimal im Jahr, zu einer Tagung einberufen. Zu jeder Tagung ist die Aufsichtsbehörde einzuladen.
-(2) Außerordentliche Tagungen der Hauptversammlung sind einzuberufen, wenn dies von mindestens zwei Präsidenten oder einem Drittel der Mitglieder der Hauptversammlung schriftlich verlangt wird.
+(2) Mindestens zwei Präsidenten oder mindestens ein Drittel der Mitglieder der Hauptversammlung können schriftlich eine außerordentliche Tagung der Hauptversammlung verlangen. In diesem Fall hat der Präsident die Hauptversammlung unverzüglich so einzuberufen, daß sie binnen drei Wochen nach dem Einlangen des schriftlichen Verlangens zusammentritt. Abs. 1 letzter Satz gilt sinngemäß.
 (3) Die Tagesordnung ist vor jeder Tagung den Arbeiterkammern und der Aufsichtsbehörde bekanntzugeben. Die Arbeiterkammern haben die Tagesordnung den jeweiligen Mitgliedern der Hauptversammlung zu übermitteln. Dringende Angelegenheiten, die nicht in der Tagesordnung enthalten sind, können während der Tagung über Beschluß der Hauptversammlung behandelt werden.
 (4) Die Hauptversammlung ist beschlußfähig, wenn die Präsidenten von mindestens fünf Arbeiterkammern und mindestens 29 entsandte Kammerräten anwesend sind. Die Beschlüsse werden mit einfacher Mehrheit der abgegebenen Stimmen gefaßt. Bei Stimmengleichheit ist die Meinung angenommen, für die der Präsident der Bundesarbeitskammer gestimmt hat.
 (5) Jeder Direktor hat an der Hauptversammlung mit beratender Stimme teilzunehmen.
@@ -910,10 +911,10 @@ Der Rechnungsabschluß ist mit den erforderlichen Erläuterungen zu versehen.
 (4) Die Direktoren aller Arbeiterkammern haben an den Beratungen des Vorstandes mit beratender Stimme teilzunehmen. Bezüglich der Teilnahme anderer Bediensteter der Arbeiterkammer gilt § 54 Abs. 4 letzter Satz.
 
 ## § 86
-<!-- {"label":"§ 86","id":"NOR12105858","since":"1992-01-01"} -->
+<!-- {"label":"§ 86","id":"NOR12115793","since":"1998-08-01","amended_by":"BGBl. I Nr. 104/1998"} -->
 
 **Wahl des Präsidenten der Bundesarbeitskammer**
-§ 86. Der Präsident der Bundesarbeitskammer wird von der Hauptversammlung aus dem Kreis der Präsidenten der Arbeiterkammern mit einfacher Mehrheit gewählt.
+§ 86. Der Präsident der Bundesarbeitskammer wird von der Hauptversammlung aus dem Kreis der Präsidenten der Arbeiterkammern mit einfacher Mehrheit gewählt. Für die Wahl gilt § 48 Abs. 3 sinngemäß.
 
 ## § 87
 <!-- {"label":"§ 87","id":"NOR12105859","since":"1992-01-01"} -->
@@ -944,12 +945,12 @@ Der Rechnungsabschluß ist mit den erforderlichen Erläuterungen zu versehen.
 (5) Für die Abberufung eines Vizepräsidenten oder eines der weiteren Vorstandsmitglieder gilt § 51 Abs. 3 sinngemäß.
 
 ## § 90
-<!-- {"label":"§ 90","id":"NOR12105862","since":"1992-01-01"} -->
+<!-- {"label":"§ 90","id":"NOR12115794","since":"1998-08-01","amended_by":"BGBl. I Nr. 104/1998"} -->
 
 **Büro der Bundesarbeitskammer**
 § 90. (1) Die Bürogeschäfte der Bundesarbeitskammer werden durch das Kammerbüro der Arbeiterkammer für Wien als Büro der Bundesarbeitskammer besorgt.
 (2) Der Direktor der Arbeiterkammer für Wien leitet das Büro der Bundesarbeitskammer.
-(3) Der Arbeiterkammer für Wien ist von den anderen Arbeiterkammern ein Kostenbeitrag in der Höhe von 3% der jährlichen Einnahmen aus Kammerumlagen spätestens zwei Wochen nach Genehmigung ihres Rechnungsabschlusses zu leisten.
+(3) Der Arbeiterkammer für Wien ist von den anderen Arbeiterkammern ein Kostenbeitrag in der Höhe von 3% der jährlichen Einnahmen aus Kammerumlagen spätestens zwei Wochen nach Genehmigung ihres Rechnungsabschlusses zu leisten. Bei Nichtgenehmigung des Rechnungsabschlusses hat die betreffende Arbeiterkammer einen vorläufigen Kostenbeitrag auf Grundlage des letzten genehmigten Rechnungsabschlusses zu leisten. Nach Genehmigung des Rechnungsabschlusses ist eine allfällige Differenz nachzuzahlen oder rückzuerstatten.
 
 ## § 91
 <!-- {"label":"§ 91","id":"NOR12105863","since":"1992-01-01"} -->
@@ -968,12 +969,12 @@ Der Rechnungsabschluß ist mit den erforderlichen Erläuterungen zu versehen.
 (5) Die Arbeiterkammern und die Bundesarbeitskammer haben in den sie betreffenden Aufsichtsverfahren Parteistellung, unbeschadet einer allfälligen Parteistellung weiterer betroffener Personen.
 
 ## § 92
-<!-- {"label":"§ 92","id":"NOR12105864","since":"1992-01-01"} -->
+<!-- {"label":"§ 92","id":"NOR12115795","since":"1998-08-01","amended_by":"BGBl. I Nr. 104/1998"} -->
 
 **Abschnitt 12**
 **Schlußbestimmungen**
 **Datenschutz**
-§ 92. (1) Die Arbeiterkammern und die Bundesarbeitskammer sind im Sinne des Datenschutzgesetzes, BGBl. Nr. 565/1978, in der jeweils geltenden Fassung, ermächtigt, persönliche, auf das Arbeits- oder Beschäftigungsverhältnis bezogene Daten der kammerzugehörigen Arbeitnehmer zu ermitteln und zu verarbeiten. Zu diesen Daten zählen insbesondere die in § 45 angeführten Daten.
+§ 92. (1) Die Arbeiterkammern und die Bundesarbeitskammer sind im Sinne des Datenschutzgesetzes, BGBl. Nr. 565/1978, in der jeweils geltenden Fassung, ermächtigt, persönliche, auf das Arbeits- oder Beschäftigungsverhältnis bezogene Daten der kammerzugehörigen Arbeitnehmer zu ermitteln und zu verarbeiten. Zu diesen Daten zählen insbesondere die in § 17a angeführten Daten.
 (2) Die Übermittlung von Daten zwischen Arbeiterkammern oder zwischen Arbeiterkammern und Bundesarbeitskammer ist zulässig.
 (3) Die Arbeiterkammern und die Bundesarbeitskammer sind berechtigt, die zur Vertretung der Arbeitnehmerinteressen erforderlichen Daten im Sinne des Datenschutzgesetzes an kollektivvertragsfähige freiwillige Berufsvereinigungen zu übermitteln. Diese dürfen die übermittelten Daten nicht weitergeben.
 
@@ -1011,12 +1012,13 @@ Der Rechnungsabschluß ist mit den erforderlichen Erläuterungen zu versehen.
 § 97. Wird in diesem Bundesgesetz bei der Ermittlung von Wahlergebnissen, ferner bei Vorschlagsrechten und Delegierungen die Verhältnismäßigkeit vorgeschrieben, so ist das Ergebnis, sofern nicht ausdrücklich anderes bestimmt ist, nach den Grundsätzen des d’Hondtschen Systems zu bestimmen.
 
 ## § 98
-<!-- {"label":"§ 98","id":"NOR12105870","since":"1992-01-01"} -->
+<!-- {"label":"§ 98","id":"NOR12115796","since":"1998-08-01","amended_by":"BGBl. I Nr. 104/1998"} -->
 
 **Strafbestimmungen**
 § 98. (1) Wer den ihm gemäß § 33 obliegenden Verpflichtungen trotz nachweislicher Aufforderungen nicht oder nicht rechtzeitig nachkommt oder bewußt unwahre Angaben macht, begeht eine Verwaltungsübertretung und wird, wenn die Handlung nicht nach anderen Bestimmungen einer strengeren Strafe unterliegt, von der Bezirksverwaltungsbehörde mit einer Geldstrafe bis zu 10 000 S bestraft.
 (2) Wer unbefugt amtliche Stimmzettel oder wer dem amtlichen Stimmzettel gleiche oder ähnliche Stimmzettel in Auftrag gibt, herstellt, vertreibt oder verteilt, begeht eine Verwaltungsübertretung und wird, wenn darin keine strenger zu bestrafende Handlung gelegen ist, von der Bezirksverwaltungsbehörde mit einer Geldstrafe bis zu 20 000 S bestraft. Hiebei können unbefugt hergestellte amtliche Stimmzettel oder Stimmzettel, die dem amtlichen Stimmzettel gleichen oder ähnlich sind, für verfallen erklärt werden, ohne Rücksicht darauf, wem sie gehören.
 (3) Der Strafe nach Abs. 2 unterliegt auch, wer unbefugt amtliche Stimmzettel, die zur Ausgabe für die Wahl bestimmt sind, auf irgendeine Weise kennzeichnet.
+(4) Wer entgegen § 17a Abs. 5 oder § 45 Abs. 3 letzter Satz entgeltlich oder unentgeltlich Daten an Datenverarbeitungsinstitute, Adreßbüros oder sonst an Dritte weitergibt, begeht eine Verwaltungsübertretung und ist, wenn die Handlung nicht nach anderen Bestimmungen einer strengeren Strafe unterliegt, von der Bezirksverwaltungsbehörde mit Geldstrafe bis zu 30 000 S zu bestrafen.
 
 ## § 99
 <!-- {"label":"§ 99","id":"NOR12105871","since":"1992-01-01"} -->
@@ -1048,7 +1050,7 @@ Der Rechnungsabschluß ist mit den erforderlichen Erläuterungen zu versehen.
 (3) Im Zeitpunkt des Inkrafttretens dieses Gesetzes bestehende Verträge zwischen Arbeiterkammern und deren (früheren) Funktionären, aus denen diesen Anwartschaften oder Leistungen auf laufende Bezüge, Abfertigungen oder Pensionen zustehen, bleiben in Geltung.
 
 ## § 102
-<!-- {"label":"§ 102","id":"NOR12105874","since":"1992-01-01"} -->
+<!-- {"label":"§ 102","id":"NOR12115798","since":"1998-08-01","amended_by":"BGBl. I Nr. 104/1998"} -->
 
 **Übergangsvorschriften**
 § 102. (1) Die im Zeitpunkt des Inkrafttretens laufenden Funktionsperioden auf Grund der bis zum 31. Dezember 1991 geltenden Vorschriften werden ausgeschöpft, für die Festlegung des Termines der nächsten Wahlen der Vollversammlungen gilt § 18.
@@ -1059,6 +1061,7 @@ Der Rechnungsabschluß ist mit den erforderlichen Erläuterungen zu versehen.
 (6) Auf Grund des Arbeiterkammergesetzes, BGBl. Nr. 105/1954, zuletzt geändert durch das Bundesgesetz BGBl. Nr. 202/1982, am 31. Dezember 1991 geltende Geschäftsordnungen, Rahmen-Geschäftsordnungen und sonstige Richtlinien, die für Organe der Selbstverwaltung verbindliche Wirkung haben, bleiben bis zu einer Neuregelung (Abs. 2), längstens aber bis 30. Juni 1992 in Kraft.
 (7) Haushaltsordnungen (§ 63 Abs. 1 und 5) sind bis spätestens 30. Juni 1992 zu erlassen, sie gelten erstmals für das Rechnungsjahr 1993.
 (8) Der Rechnungsabschluß 1991 ist, auch wenn die Beschlußfassung sowie die Genehmigung durch die Aufsichtsbehörde erst nach Inkrafttreten dieses Bundesgesetzes erfolgt, noch nach den Grundsätzen zu erstellen und von der Aufsichtsbehörde zu prüfen, die am 31. Dezember 1991 maßgeblich sind.
+(9) Abweichend von § 18 können die im Wahljahr 1999 abzuhaltenden Wahlen so terminisiert werden, daß sie spätestens bis 30. Juni 2000 abgeschlossen werden.
 
 ## § 103
 <!-- {"label":"§ 103","id":"NOR12105875","since":"1992-01-01"} -->
