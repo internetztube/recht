@@ -45,14 +45,6 @@ wenn
 (3) Warenausspielungen mittels eines Glücksspielapparates unterliegen nicht dem Glücksspielmonopol, wenn die vermögensrechtliche Leistung den Betrag oder den Gegenwert von 5 S nicht übersteigt und es sich um die Schaustellergeschäfte des "Fadenziehens", "Stoppelziehens", "Glücksrades", "Blinkers", "Fische- oder Entenangelns", "Plattenangelns", "Fische- oder Entenangelns mit Magneten", "Plattenangelns mit Magneten", "Zahlenkesselspiels", "Zetteltopfspiels" sowie um diesen ähnliche Spiele handelt. Eine Warenausspielung liegt nicht vor, wenn die Einlösung des Gewinns in Geld möglich ist.
 (4) Lebensversicherungsverträge, nach denen die in Ab- und Erlebensfall zu leistende Versicherungssumme für den Fall der Auslosung vorzeitig zu zahlen ist, unterliegen nicht dem Glücksspielmonopol.
 
-## § 5
-<!-- {"label":"§ 5","id":"NOR12050461","since":"1990-01-01"} -->
-
-Österreichische Glücksspielmonopolverwaltung
-§ 5. (1) Die Durchführung der dem Glücksspielmonopol unterliegenden Glücksspiele obliegt der Österreichischen Glücksspielmonopolverwaltung, sofern das Recht zu ihrer Durchführung nicht an andere Personen übertragen wird.
-(2) Die Österreichische Glücksspielmonopolverwaltung kann sich im Interesse einer rascheren und vereinfachten betriebsmäßigen Abwicklung von Glücksspielen der Mithilfe von Einrichtungen der Österreichischen Postsparkasse bedienen.
-(3) Die Österreichische Glücksspielmonopolverwaltung ist dem Bundesministerium für Finanzen nachgeordnet.
-
 ## § 6
 <!-- {"label":"§ 6","id":"NOR12050463","since":"1990-01-01"} -->
 
@@ -134,13 +126,13 @@ Beteiligungen des Konzessionärs und der Geschäftsleiter
 (2) Die Geschäftsleiter des Konzessionärs dürfen Beteiligungen an Betrieben, die ausschließlich oder überwiegend im Glücksspielwesen tätig sind, nur mit Bewilligung des Bundesministers für Finanzen erwerben. Die Bewilligung darf nicht erteilt werden, wenn durch die Beteiligung ein Nachteil für den Bund oder den Konzessionär zu erwarten ist.
 
 ## § 16
-<!-- {"label":"§ 16","id":"NOR12050479","since":"1990-01-01"} -->
+<!-- {"label":"§ 16","id":"NOR12051255","since":"1991-04-01","amended_by":"BGBl. Nr. 344/1991"} -->
 
 **Spielbedingungen und Vertrieb**
 § 16. (1) Der Konzessionär hat für die übertragenen Glücksspiele Spielbedingungen aufzustellen; diese bedürfen der vorherigen Bewilligung des Bundesministers für Finanzen. Die bewilligten Spielbedingungen sind im Amtsblatt zur Wiener Zeitung zu verlautbaren und in den Geschäftslokalen des Konzessionärs und bei seinen Vertriebsstellen (Annahmestellen) zur Einsicht aufzulegen.
 (2) In den Spielbedingungen für das Lotto das Toto und das Zusatzspiel sind jedenfalls zu regeln:
 - 1. die Höhe des vom Teilnehmer (Spieler) zu leistenden Wetteinsatzes und Verwaltungskostenbeitrages;
-- 2. die Ausstattung, Ausgabe und Hereinnahme der Wettscheine oder Wettbestätigungen;
+- 2. die Ausstattung, Ausgabe und Hereinnahme der Wettscheine oder Wettbestätigungen oder die Annahme und das Einlangen der Wettscheindaten;
 - 3. die Geltendmachung und die Auszahlung der Gewinne;
 - 4. das Verhältnis der Gewinnsumme zur Summe der eingezahlten Wetteinsätze;
 - 5. die Gewinnränge und die Aufteilung der Gewinnsumme auf die einzelnen Gewinnränge;
@@ -156,7 +148,7 @@ Beteiligungen des Konzessionärs und der Geschäftsleiter
 - 4. nähere Bestimmungen über die Ziehungen.
 (5) In den Spielbedingungen für das Zahlenlotto sind jedenfalls zu regeln:
 - 1. die Höhe des vom Spielteilnehmer zu leistenden Wetteinsatzes und Verwaltungskostenbeitrages;
-- 2. die Ausstattung, Ausgabe und Hereinnahme der Wettscheine oder Wettbestätigungen;
+- 2. die Ausstattung, Ausgabe und Hereinnahme der Wettscheine oder Wettbestätigungen oder die Annahme und das Einlangen der Wettscheindaten;
 - 3. die Geltendmachung und die Auszahlung der Gewinne;
 - 4. die Wettarten und das Verhältnis des Wetteinsatzes zum auszuzahlenden Gewinn;
 - 5. nähere Bestimmungen über die Ziehungen.
@@ -165,8 +157,8 @@ Beteiligungen des Konzessionärs und der Geschäftsleiter
 - 2. die Geltendmachung und die Auszahlung der Gewinne;
 - 3. die Anzahl und die Höhe der Gewinne.
 (7) Der Konzessionär hat im Falle einer Zusammenlegung (Poolung) von ihm übertragenen Glücksspielen mit Spielen von Glücksspielbetreibern im Ausland nähere Bestimmungen für eine Poolung der Spiele in die Spielbedingungen aufzunehmen.
-(8) Die Ziehungen des Lottos, des Zusatzspieles, der Klassenlotterie, des Zahlenlottos, der Nummernlotterien und die Ersatzziehungen des Totos sind unter Aufsicht der Österreichischen Glücksspielmonopolverwaltung durchzuführen.
-(9) Bei der Klassenlotterie und bei Sofort- und Nummernlotterien sind der Losdruck und die Skartierung unverkaufter Lose unter Aufsicht der Österreichischen Glücksspielmonopolverwaltung durchzuführen, bei Sofortlotterien auch die Treffereinmischung. Für den Fall des Losdruckes in der Österreichischen Staatsdruckerei ist § 13 des Staatsdruckereigesetzes, BGBl. Nr. 340/1981, anzuwenden.
+(8) Die Ziehungen des Lottos, des Zusatzspieles, der Klassenlotterie, des Zahlenlottos, der Nummernlotterien, die Ersatzziehungen des Totos und Ziehungen im Sinne des § 13 sind unter Aufsicht eines öffentlichen Notars durchzuführen.
+(9) Bei der Klassenlotterie und bei Sofort- und Nummernlotterien sind der Losdruck, bei Sofortlotterien auch die Treffereinmischung durch einen öffentlichen Notar zu überprüfen. Für den Fall des Losdruckes in der Österreichischen Staatsdruckerei ist § 13 des Staatsdruckereigesetzes, BGBl. Nr. 340/1981, anzuwenden. Sofern bei der Klassenlotterie die Ausgabe körperlicher Lose unterbleibt, sind die entsprechenden automationsunterstützten Verfahren von einem öffentlichen Notar zu überprüfen.
 (10) Der Konzessionär hat im Inland den Vertrieb der Klassenlotterie und des Zahlenlottos über Geschäftsstellen der Klassenlotterie und über Lottokollekturen durchzuführen.
 (11) Der Konzessionär hat mit Geschäftsstellen der Klassenlotterie Vertriebsverträge, ausgenommen Regelungen betreffend Loszuteilungen, auf die Dauer von mindestens drei Lotterien abzuschließen.
 (12) Bei Abschluß von Verträgen für Spiele gemäß Abs. 2 sind Tabakverschleißgeschäfte bevorzugt zu berücksichtigen, wenn sie von folgenden Personen betrieben werden:
@@ -177,7 +169,7 @@ Beteiligungen des Konzessionärs und der Geschäftsleiter
 Bei der Vergabe ist insbesondere auf die für einen befriedigenden Vertrieb erforderliche Geschäftstüchtigkeit, die Verfügung über voll entsprechende Geschäftsräumlichkeiten sowie die günstige örtliche Lage Bedacht zu nehmen.
 
 ## § 17
-<!-- {"label":"§ 17","id":"NOR12050480","since":"1990-01-01"} -->
+<!-- {"label":"§ 17","id":"NOR12051256","since":"1991-04-01","amended_by":"BGBl. Nr. 344/1991"} -->
 
 Konzessionsabgabe
 § 17. (1) Der Konzessionär hat für die Überlassung des Rechts zur Durchführung der Glücksspiele eine Konzessionsabgabe zu entrichten.
@@ -197,7 +189,7 @@ für alle weiteren Beträge ............ 27,5 vH;
 4. für das Zahlenlotto .................. 27,5 vH;
 5. für Nummernlotterien ................. 17,5 vH.
 (4) Für die Erhebung der Konzessionsabgabe ist das Finanzamt für Gebühren und Verkehrsteuern zuständig, in dessen örtlichem Wirkungsbereich der Sitz des Konzessionärs liegt.
-(5) Die Konzessionsabgabe ist jeweils am 10. des der Leistung der Wetteinsätze folgenden zweiten Kalendermonates fällig. Bis zum selben Zeitpunkt hat der Konzessionär über die abzuführenden Beträge an Konzessionsabgabe dem Finanzamt für Gebühren und Verkehrsteuern im Wege der Österreichischen Glücksspielmonopolverwaltung eine Abrechnung vorzulegen. Diese Abrechnung gilt als Steuererklärung. Ein Abgabenbescheid ist nur zu erlassen, wenn der Konzessionär die Einreichung der Abrechnung unterläßt oder wenn diese als unvollständig oder unrichtig befunden wird.
+(5) Die Konzessionsabgabe ist jeweils am 10. des der Leistung der Wetteinsätze folgenden zweiten Kalendermonates fällig. Bis zu diesem Zeitpunkt hat der Konzessionär über die abzuführenden Beträge an Konzessionsabgabe dem Finanzamt für Gebühren und Verkehrsteuern eine Abrechnung vorzulegen. Dieser Abrechnung sind Unterlagen anzuschließen, die eine Überprüfung der Wetteinsätze der Glücksspiele während des Abrechnungszeitraumes gewährleisten. Die Abrechnung gilt als Abgabenerklärung.
 (6) Der Konzessionär trägt die Wettgebühren nach dem Gebührengesetz, BGBl. Nr. 267/1957, in der jeweils geltenden Fassung für die durchgeführten Glücksspiele.
 (7) Der Bund sorgt für die generelle mediale Unterstützung, ausgenommen die Werbung im engeren Sinne wie insbesondere Inserate und Werbesendungen, der vom Konzessionär betriebenen Spiele.
 
@@ -209,13 +201,14 @@ für alle weiteren Beträge ............ 27,5 vH;
 (2) Treten Umstände auf, die darauf schließen lassen, daß die in §14 Abs.2 Z2 verlangte Zuverlässigkeit dieser Personen nicht mehr gegeben ist, so kann der Bundesminister für Finanzen die Ausübung des Stimmrechtes im Zusammenhang mit Aktien oder Anteilen, die von einer dieser Personen gehalten werden, durch Bescheid aussetzen.
 
 ## § 19
-<!-- {"label":"§ 19","id":"NOR12050482","since":"1990-01-01"} -->
+<!-- {"label":"§ 19","id":"NOR12051257","since":"1991-04-01","amended_by":"BGBl. Nr. 344/1991"} -->
 
 Aufsicht
-§ 19. (1) Der Bundesminister für Finanzen hat den Konzessionär auf die Einhaltung der Bestimmungen dieses Bundesgesetzes, des Konzessionsbescheides sowie sonstiger, auf Grund dieses Bundesgesetzes erlassener Bescheide des Bundesministers für Finanzen zu überwachen. Zu diesem Zweck kann der Bundesminister für Finanzen in die Bücher und Schriften des Konzessionärs Einschau nehmen; er kann Überprüfungen an Ort und Stelle vornehmen oder durch Abschlußprüfer oder sonstige sachverständige Personen vornehmen lassen und vom Konzessionär Auskünfte über Geschäftsvorfälle, die Vorlage von Zwischenabschlüssen und von Ausweisen in bestimmter Form und Gliederung verlangen. Der Bundesminister für Finanzen kann sich für Zwecke seiner Überwachung auch der Österreichischen Glücksspielmonopolverwaltung bedienen. Organe und Personen, deren sich der Bundesminister für Finanzen zur Ausübung seines Aufsichtsrechtes bedient, dürfen die Geschäftsräume des Konzessionärs betreten und haben sich zu Beginn der Amtshandlung unaufgefordert durch Vorlage eines schriftlichen Prüfungsauftrages auszuweisen. Die Kosten der Überwachung trägt der Konzessionär; sie sind vom Bundesminister für Finanzen mit Bescheid zu bemessen.
+§ 19. (1) Der Bundesminister für Finanzen hat den Konzessionär auf die Einhaltung der Bestimmungen dieses Bundesgesetzes, des Konzessionsbescheides sowie sonstiger, auf Grund dieses Bundesgesetzes erlassener Bescheide des Bundesministers für Finanzen zu überwachen. Zu diesem Zweck kann der Bundesminister für Finanzen in die Bücher und Schriften des Konzessionärs Einsicht nehmen; er kann Überprüfungen an Ort und Stelle vornehmen oder durch Abschlußprüfer oder sonstige sachverständige Personen vornehmen lassen und vom Konzessionär Auskünfte über Geschäftsvorfälle, die Vorlage von Zwischenabschlüssen und von Ausweisen in bestimmter Form und Gliederung verlangen; solchen Verlangen hat der Konzessionär unverzüglich nachzukommen. Organe und Personen, deren sich der Bundesminister für Finanzen zur Ausübung seines Aufsichtsrechtes bedient, dürfen die Geschäftsräume des Konzessionärs betreten und haben sich zu Beginn der Amtshandlung unaufgefordert durch Vorlage eines schriftlichen Prüfungsauftrages auszuweisen. Die Kosten der Überwachung trägt der Konzessionär; sie sind vom Bundesminister für Finanzen mit Bescheid zu bemessen.
 (2) Zur Ausübung seines Aufsichtsrechtes hat der Bundesminister für Finanzen unbeschadet des Abs. 1 beim Konzessionär einen Staatskommissär und dessen Stellvertreter zu bestellen. § 26 des Kreditwesengesetzes, BGBl. Nr. 63/1979, in der jeweils geltenden Fassung ist sinngemäß anzuwenden.
 (3) Ein Mitglied des Aufsichtsrates der Gesellschaft des Konzessionärs ist über Vorschlag des Bundesministers für Finanzen zu bestellen. Ein weiteres Mitglied des Aufsichtsrates der Gesellschaft des Konzessionärs ist über Vorschlag der Österreichischen Bundes-Sportorganisation zu bestellen.
 (4) Der geprüfte Jahresabschluß, der Geschäftsbericht und der Prüfungsbericht über den Jahresabschluß des Konzessionärs sind dem Bundesminister für Finanzen binnen sechs Monaten nach Abschluß des Geschäftsjahres zu übermitteln.
+(5) Der Konzessionär hat den öffentlichen Notar nach § 16 Abs. 8 und 9 spätestens zwei Monate vor Ablauf eines Kalenderjahres nach vorheriger Anzeige der beabsichtigten Bestellung an den Bundesminister für Finanzen für das folgende Kalenderjahr zu bestellen. Der bestellte öffentliche Notar hat dem Bundesminister für Finanzen bis spätestens zwei Monate nach Ablauf des Kalenderjahres, für das er bestellt wurde, über die Ergebnisse seiner Überprüfungen zu berichten. Der Bundesminister für Finanzen kann die Bestellung nach dem ersten Satz untersagen, wenn eine ordnungsgemäße Aufsicht und Überwachung durch den zur Bestellung vorgesehenen öffentlichen Notar nicht gewährleistet erscheint.
 
 ## § 20
 <!-- {"label":"§ 20","id":"NOR12050483","since":"1990-01-01"} -->
@@ -242,14 +235,14 @@ Konzession
 (5) Treten mehrere Konzessionswerber, die die Voraussetzungen des Abs. 2 Z 1 bis 4 erfüllen, gleichzeitig auf, so hat der Bundesminister für Finanzen auf Grund des Abs. 2 Z 5 zu entscheiden.
 
 ## § 22
-<!-- {"label":"§ 22","id":"NOR12050485","since":"1990-01-01"} -->
+<!-- {"label":"§ 22","id":"NOR12051258","since":"1991-04-01","amended_by":"BGBl. Nr. 344/1991"} -->
 
-§ 22. Im Konzessionsbescheid ist insbesondere festzusetzen:
+§22. Im Konzessionsbescheid ist insbesondere festzusetzen:
 - 1. Die Dauer der Konzession; sie darf 15 Jahre nicht überschreiten;
 - 2. die Höhe und die Art der zu leistenden Sicherstellung;
-diese ist mit mindestens 10 vH des Grundkapitals des Konzessionärs festzusetzen; die finanziellen Verpflichtungen des Konzessionärs gegenüber dem Bund und den Spielern sind hiebei zu berücksichtigen;
+diese ist mit mindestens 10vH des Grundkapitals des Konzessionärs festzusetzen; die finanziellen Verpflichtungen des Konzessionärs gegenüber dem Bund und den Spielern sind hiebei zu berücksichtigen;
 - 3. die Bezeichnung und die Art der Durchführung der Glücksspiele, die in Spielbanken betrieben werden dürfen;
-- 4. die Art der Kontrolle der Besucher gemäß § 25 und der Spielbanken gemäß § 31;
+- 4. die Art der Kontrolle der Besucher gemäß §25;
 - 5. die Spielzeit in den Spielbanken und der Preis der Eintrittskarten;
 - 6. eine Betriebspflicht für Lebendspiele.
 
@@ -315,11 +308,11 @@ für alle weiteren Beträge .......... 80 vH.
 - 2. von den Jahresbruttospieleinnahmen aus sonstigen in der Spielbank betriebenen Glücksspielen 48 vH.
 
 ## § 29
-<!-- {"label":"§ 29","id":"NOR12050492","since":"1990-01-01"} -->
+<!-- {"label":"§ 29","id":"NOR12051259","since":"1991-04-01","amended_by":"BGBl. Nr. 344/1991"} -->
 
 § 29. (1) Für die Erhebung der Spielbankabgabe ist das Finanzamt für Gebühren und Verkehrsteuern zuständig, in dessen örtlichem Wirkungsbereich die Geschäftsleitung des Konzessionärs gelegen ist.
-(2) Die Spielbankabgabe ist am 10. des der Spieleinnahme folgenden zweiten Kalendermonats fällig. Bis zum selben Zeitpunkt hat der Konzessionär über die abzuführenden Beträge an Spielbankabgabe dem Finanzamt für Gebühren und Verkehrsteuern im Wege der Österreichischen Glücksspielmonopolverwaltung eine nach Spielbanken gegliederte Abrechnung vorzulegen. Diese Abrechnung gilt als Steuererklärung.
-(3) Ein Abgabenbescheid ist nur zu erlassen, wenn der Abgabepflichtige die Einreichung der Abrechnung (Abs. 2) unterläßt oder wenn diese als unvollständig oder unrichtig befunden wird.
+(2) Die Spielbankabgabe ist am 10. des der Spieleinnahme folgenden zweiten Kalendermonats fällig. Bis zum selben Zeitpunkt hat der Konzessionär über die abzuführenden Beträge an Spielbankabgabe dem Finanzamt für Gebühren und Verkehrsteuern eine nach Spielbanken gegliederte Abrechnung vorzulegen. Diese Abrechnung gilt als Abgabenerklärung.
+(3) Das Finanzamt ist unbeschadet der Befugnisse, die ihm nach der Bundesabgabenordnung, BGBL. Nr. 194/1961, in der jeweils geltenden Fassung, zustehen, berechtigt, den Betrieb der Spielbank zu überwachen. Insbesondere dürfen Organe des Finanzamtes zu Überwachungszwecken während der Spielzeit in den Räumen, in denen die Spiele stattfinden, anwesend sein. Der Konzessionär ist verpflichtet, solche Überwachungsmaßnahmen zu dulden. Die mit der Vornahme der Überwachungsmaßnahmen beauftragten Organe haben sich zu Beginn der Amtshandlung unaufgefordert über ihre Person und darüber auszuweisen, daß sie zur Vornahme der Überwachungsmaßnahmen berechtigt sind. Die Kosten der Überwachung trägt der Konzessionär; sie sind vom Finanzamt zu bemessen.
 (4) Auf die Umrechnung von Tagesspieleinnahmen in fremder Währung findet § 10 Wertzollgesetz 1980, BGBl. Nr. 221, sinngemäß Anwendung.
 
 ## § 30
@@ -330,10 +323,10 @@ für alle weiteren Beträge .......... 80 vH.
 (2) Treten Umstände auf, die darauf schließen lassen, daß die in §21 Abs.2 Z2 verlangte Zuverlässigkeit dieser Personen nicht gegeben ist, so kann der Bundesminister für Finanzen die Ausübung des Stimmrechts im Zusammenhang mit Aktien, die von dieser Person gehalten werden, durch Bescheid aussetzen.
 
 ## § 31
-<!-- {"label":"§ 31","id":"NOR12050494","since":"1990-01-01"} -->
+<!-- {"label":"§ 31","id":"NOR12051260","since":"1991-04-01","amended_by":"BGBl. Nr. 344/1991"} -->
 
 Aufsicht
-§ 31. (1) Der Bundesminister für Finanzen hat den Konzessionär und die von ihm betriebenen Spielbanken auf die Einhaltung der Bestimmungen dieses Bundesgesetzes, des Konzessionsbescheides sowie sonstiger, auf Grund dieses Bundesgesetzes erlassener Bescheide des Bundesministers für Finanzen zu überwachen. Zu diesem Zweck kann der Bundesminister für Finanzen in die Bücher und Schriften des Konzessionärs Einschau nehmen; er kann Überprüfungen an Ort und Stelle vornehmen oder durch Abschlußprüfer oder sonstige sachverständige Personen vornehmen lassen und vom Konzessionär Auskünfte über Geschäftsvorfälle, die Vorlage von Zwischenabschlüssen und von Ausweisen in bestimmter Form und Gliederung verlangen. Der Bundesminister für Finanzen kann sich für Zwecke seiner Überwachung auch der Österreichischen Glücksspielmonopolverwaltung bedienen. Organe und Personen, deren sich der Bundesminister für Finanzen zur Ausübung seines Aufsichtsrechtes bedient, dürfen die Geschäftsräume des Konzessionärs betreten und haben sich zu Beginn der Amtshandlung unaufgefordert durch Vorlage eines schriftlichen Prüfungsauftrages auszuweisen. Die Kosten der Überwachung trägt der Konzessionär; sie sind vom Bundesminister für Finanzen zu bemessen.
+§ 31. (1) Der Bundesminister für Finanzen hat den Konzessionär auf die Einhaltung der Bestimmungen dieses Bundesgesetzes, des Konzessionsbescheides sowie sonstiger, auf Grund dieses Bundesgesetzes erlassener Bescheide des Bundesministers für Finanzen zu überwachen. Zu diesem Zweck kann der Bundesminister für Finanzen auch in die Bücher und Schriften des Konzessionärs Einschau nehmen; er kann Überprüfungen an Ort und Stelle vornehmen oder durch Abschlußprüfer oder sonstige sachverständige Personen vornehmen lassen und vom Konzessionär Auskünfte über Geschäftsvorfälle, die Vorlage von Zwischenabschlüssen und von Ausweisen in bestimmter Form und Gliederung verlangen; solchen Verlangen hat der Konzessionär unverzüglich zu entsprechen. Organe und Personen, deren sich der Bundesminister für Finanzen zur Ausübung seines Aufsichtsrechtes bedient, dürfen die Geschäftsräume des Konzessionärs betreten und haben sich zu Beginn der Amtshandlung unaufgefordert durch Vorlage eines schriftlichen Prüfungsauftrages auszuweisen. Die Kosten der Überwachung trägt der Konzessionär; sie sind vom Bundesminister für Finanzen zu bemessen.
 (2) Der Bundesminister für Finanzen hat zur Ausübung seines Aufsichtsrechtes unbeschadet des Abs. 1 bei der Spielbankunternehmung einen Staatskommissär und dessen Stellvertreter zu bestellen. § 26 des Kreditwesengesetzes, BGBl. Nr. 63/1979, in der jeweils geltenden Fassung ist sinngemäß anzuwenden.
 (3) Der geprüfte Jahresabschluß, der Geschäftsbericht und der Prüfungsbericht über den Jahresabschluß sind dem Bundesminister für Finanzen binnen sechs Monaten nach Abschluß des Geschäftsjahres zu übermitteln.
 
@@ -374,13 +367,13 @@ Aufsicht
 § 35. Juxausspielungen sind Ausspielungen, bei denen auf jeden Spielanteil (Loszettel) ein Treffer entfällt und die Spieler durch Ziehung die auf ihre Spielanteile entfallenden Treffer ermitteln.
 
 ## § 36
-<!-- {"label":"§ 36","id":"NOR12050499","since":"1990-01-01"} -->
+<!-- {"label":"§ 36","id":"NOR12051261","since":"1991-04-01","amended_by":"BGBl. Nr. 344/1991"} -->
 
 Übertragung des Rechts zur Durchführung sonstiger Ausspielungen
 § 36. (1) Der Bund kann die Ausübung des ihm zustehenden Rechtes zur Durchführung von sonstigen Nummernlotterien (§ 32), Tombolaspielen (§ 33), Glückshäfen (§ 34) und Juxausspielungen (§ 35) durch Bewilligung an andere Personen übertragen.
 (2) Eine Bewilligung nach Abs. 1 ist nur zulässig:
-- 1. zur Durchführung von Tombolaspielen, Glückshäfen und Juxausspielungen mit einem Spielkapital bis einschließlich 50 000 S an natürliche und bis einschließlich 200 000 S an juristische Personen, die ihren Wohnsitz (Sitz) im Inland haben, wenn mit der Veranstaltung nicht persönliche Interessen der Veranstalter oder Erwerbszwecke verfolgt werden;
-- 2. zur Durchführung von anderen Tombolaspielen, Glückshäfen, Juxausspielungen und sonstigen Nummernlotterien nur an juristische Personen, die ihren Sitz im Inland haben und auf Grund ihrer im Interesse des allgemeinen Wohles gelegenen Tätigkeit eine Förderung verdienen, wenn durch die Veranstaltung die Erreichung bestimmter Einzelzwecke mildtätiger, kirchlicher oder gemeinnütziger Art im Inland angestrebt wird.
+- 1. zur Durchführung von Tombolaspielen, Glückshäfen und Juxausspielungen mit einem Spielkapital bis einschließlich 200 000 S an juristische Personen, die ihren Sitz im Inland haben, wenn mit der Veranstaltung nicht Erwerbszwecke verfolgt werden;
+- 2. zur Durchführung von Tombolaspielen, Glückshäfen und Juxausspielungen mit höherem Spielkapital sowie von sonstigen Nummernlotterien nur an juristische Personen, die ihren Sitz im Inland haben und auf Grund ihrer im Interesse des allgemeinen Wohls gelegenen Tätigkeit eine Förderung verdienen, wenn durch die Veranstaltung die Erreichung bestimmter Einzelzwecke mildtätiger, kirchlicher oder gemeinnütziger Art im Inland angestrebt wird.
 
 ## § 37
 <!-- {"label":"§ 37","id":"NOR12050500","since":"1990-01-01"} -->
@@ -391,12 +384,12 @@ Aufsicht
 - 3. für Glückshäfen und Juxausspielungen die für den Veranstaltungsort örtlich zuständige Bezirksverwaltungsbehörde.
 
 ## § 38
-<!-- {"label":"§ 38","id":"NOR12050501","since":"1990-01-01"} -->
+<!-- {"label":"§ 38","id":"NOR12051262","since":"1991-04-01","amended_by":"BGBl. Nr. 344/1991"} -->
 
 § 38. Die Bewilligung gemäß § 36 ist zu erteilen, wenn
 - 1. eine ordnungsgemäße Durchführung der Ausspielung im vorgesehenen Umfang zu erwarten ist,
 - 2. keine Umstände vorliegen, die gegen die Vertrauenswürdigkeit der bei einer Ausspielung mitwirkenden oder für die Veranstaltung verantwortlichen Personen sprechen,
-- 3. die Abrechnung über die Einnahmen und Ausgaben (§ 48) der letzten dem Antragsteller bewilligten Ausspielung anerkannt und eine widmungsgemäße Verwendung des Reinerträgnisses festgestellt wurde,
+- 3. der Antragsteller die Richtigkeit der Abrechnung über die Einnahmen und Ausgaben der letzten dem Antragsteller bewilligten Ausspielung und die widmungsgemäße Verwendung ihres Reinertrages von einem öffentlichen Notar überprüfen ließ und hiefür einen Kontrollvermerk erhalten hat,
 - 4. die Sicherheitsleistung gemäß § 42 Abs. 3 nachgewiesen wurde und
 - 5. seit dem Ziehungstermin der letzten vom Antragsteller durchgeführten gleichartigen Veranstaltung bis zum neuen Ziehungstermin bei Lotterien neun Monate und bei Tombolaspielen, Glückshäfen und Juxausspielungen sechs Monate verflossen sind.
 
@@ -406,13 +399,15 @@ Aufsicht
 § 39. Eine Ausspielung darf erst nach Erteilung der Bewilligung (§ 36) öffentlich angekündigt werden.
 
 ## § 40
-<!-- {"label":"§ 40","id":"NOR12050503","since":"1990-01-01"} -->
+<!-- {"label":"§ 40","id":"NOR12051263","since":"1991-04-01","amended_by":"BGBl. Nr. 344/1991"} -->
 
-Durchführungs- und Überwachungsbestimmungen
-§ 40. (1) Das Spielkapital ist das Produkt aus der Anzahl und dem Stückpreis der aufgelegten Spielanteile einer Ausspielung. Anzahl und Stückpreis der Spielanteile sind den Absatzmöglichkeiten anzupassen. Auf den Spielanteilen von sonstigen Nummernlotterien und Tombolaspielen ist der Preis ersichtlich zu machen.
-(2) Die Österreichische Glücksspielmonopolverwaltung hat zu prüfen, ob die Spielanteile von sonstigen Nummernlotterien den Bedingungen des Bewilligungsbescheides sowie den gesetzlichen Vorschriften entsprechen. Trifft dies zu, so sind die Spielanteile mit einem Kontrollvermerk zu versehen. Die Aufsicht über die Anbringung des Kontrollvermerkes obliegt der Österreichischen Glücksspielmonopolverwaltung, wenn die Spielanteile in Wien gedruckt werden, ansonsten dem für die Erhebung der Gebühren örtlich zuständigen Finanzamt.
-(3) Bei Tombolaspielen, Glückshäfen und Juxausspielungen sind nur die von der Österreichischen Glücksspielmonopolverwaltung aufgelegten und mit Kontrollvermerk versehenen Spielanteile zu verwenden.
-(4) Die mit Kontrollvermerk versehenen Spielanteile sind an den Veranstalter erst auszufolgen, wenn die Entrichtung der Gebühren (§ 33 TP 17 des Gebührengesetzes 1957) oder einer ihrer voraussichtlichen Höhe entsprechenden Vorauszahlung nachgewiesen wurde.
+**Durchführungs- und Überwachungsbestimmungen**
+§40. (1) Das Spielkapital ist das Produkt aus der Anzahl und dem Stückpreis der aufgelegten Spielanteile einer Ausspielung. Anzahl und Stückpreis der Spielanteile sind den Absatzmöglichkeiten anzupassen. Auf den Spielanteilen von sonstigen Nummernlotterien und Tombolaspielen ist der Preis ersichtlich zu machen.
+(2) Das für die Erhebung der Gebühren und Verkehrsteuern örtlich zuständige Finanzamt hat zu prüfen, ob die Spielanteile von sonstigen Nummernlotterien den Bestimmungen des Bewilligungsbescheides sowie den gesetzlichen Vorschriften entsprechen. Trifft dies zu, so sind die Spielanteile mit einem Kontrollvermerk zu versehen.
+(3) Bei Tombolaspielen, Glückshäfen und Juxausspielungen dürfen nur die von der Österreichischen Staatsdruckerei aufgelegten und mit Kontrollvermerk versehenen Spielanteile verwendet werden.
+(4) Die Österreichische Staatsdruckerei darf die mit Kontrollvermerk versehenen Spielanteile erst ausfolgen, wenn
+- 1. die Entrichtung der Gebühren (§33 TP 17 des Gebührengesetzes1957) nachgewiesen oder sichergestellt wurde und
+- 2. die Bewilligung für die Ausspielung vorliegt.
 
 ## § 41
 <!-- {"label":"§ 41","id":"NOR12050504","since":"1990-01-01"} -->
@@ -421,11 +416,11 @@ Durchführungs- und Überwachungsbestimmungen
 (2) Zum Vertrieb der Spielanteile von sonstigen Nummernlotterien und Tombolaspielen sind der Konzessionär nach § 14 und dessen Vertragspartner, Tabaktrafiken und Banken berechtigt. Auf Antrag des Veranstalters kann ein zusätzlicher anderweitiger Vertrieb der Spielanteile im Bewilligungsbescheid unter Berücksichtigung des Umfanges und Zweckes der Veranstaltung festgelegt werden.
 
 ## § 42
-<!-- {"label":"§ 42","id":"NOR12050505","since":"1990-01-01"} -->
+<!-- {"label":"§ 42","id":"NOR12051264","since":"1991-04-01","amended_by":"BGBl. Nr. 344/1991"} -->
 
-§ 42. (1) Bei sonstigen Nummernlotterien, Tombolaspielen, Glückshäfen und Juxausspielungen hat die Anzahl der Treffer mindestens 1 vH der aufgelegten Spielanteile und der Gesamtwert der Treffer mindestens 25 vH des Spielkapitals zu betragen.
+§ 42. (1) Bei sonstigen Nummernlotterien, Tombolaspielen und Glückshäfen hat die Anzahl der Treffer mindestens 1 vH der aufgelegten Spielanteile zu betragen. Der Gesamtwert der Treffer hat bei sonstigen Ausspielungen mindestens 25 vH des Spielkapitals zu betragen.
 (2) Als Treffer dürfen Wertpapiere und unverarbeitetes Edelmetall nicht ausgespielt werden. Die Ablösbarkeit von Warenhaupttreffern in Geld kann bei Nummernlotterien auf Antrag des Veranstalters bewilligt werden.
-(3) Bei sonstigen Nummernlotterien und Tombolaspielen ist für den Gesamttrefferwert, bei Glückshäfen und Juxausspielungen mit einem Spielkapital von über 50 000 S für den Wert der nicht gespendeten Treffer Sicherheit zu leisten. Die Sicherheitsleistung hat der Veranstalter der Bewilligungsbehörde bereits vor Erteilung der Bewilligung (§ 36) nachzuweisen. Sie kann insbesondere durch Hinterlegung nicht gesperrter Spareinlagebücher inländischer Banken oder durch Haftungserklärung als Bürge und Zahler oder Garantieerklärung einer Bank oder eines Unternehmens der Vertragsversicherung mit dem Sitz im Inland erfolgen.
+(3) Bei sonstigen Nummernlotterien und Tombolaspielen ist für den Gesamttrefferwert, bei Glückshäfen und Juxausspielungen für den Wert der nicht gespendeten Treffer Sicherheit zu leisten. Die Sicherheitsleistung hat der Veranstalter der Bewilligungsbehörde bereits vor Erteilung der Bewilligung (§ 36) nachzuweisen. Sie kann insbesondere durch Hinterlegung nicht gesperrter Spareinlagebücher inländischer Banken oder durch Haftungserklärung als Bürge und Zahler oder Garantieerklärung einer Bank oder eines Unternehmens der Vertragsversicherung mit dem Sitz im Inland erfolgen.
 
 ## § 43
 <!-- {"label":"§ 43","id":"NOR12050506","since":"1990-01-01"} -->
@@ -433,10 +428,10 @@ Durchführungs- und Überwachungsbestimmungen
 § 43. Enthalten die Spielbedingungen keine näheren Bestimmungen über die Frist zur Einlösung der Treffer, so ist der Anspruch auf die Treffer bei Lotterien innerhalb eines Zeitraumes von zwei Monaten nach der Ziehung, bei Tombolaspielen, Glückshäfen und Juxausspielungen vor Ablauf des auf die Veranstaltung folgenden Werktages beim Veranstalter geltend zu machen. Wird der Anspruch nicht fristgerecht geltend gemacht, so verfällt der Treffer zugunsten des Ausspielungszweckes.
 
 ## § 44
-<!-- {"label":"§ 44","id":"NOR12050507","since":"1990-01-01"} -->
+<!-- {"label":"§ 44","id":"NOR12051265","since":"1991-04-01","amended_by":"BGBl. Nr. 344/1991"} -->
 
 § 44. (1) Das Spielergebnis ist durch öffentliche Ziehung zu ermitteln. Durch ein unabwendbares Ereignis verhinderte oder unterbrochene Ziehungen sind ehestmöglich durch- oder zu Ende zu führen.
-(2) Bei sonstigen Nummernlotterien ist die Nummernziehung auf Kosten des Veranstalters entweder von der Österreichischen Glücksspielmonopolverwaltung oder unter Kontrolle eines öffentlichen Notars entsprechend dem Ziehungsplan durchzuführen. Das Ergebnis der Ziehung ist in Ziehungsprotokollen festzuhalten und im Amtsblatt zur Wiener Zeitung zu verlautbaren.
+(2) Bei sonstigen Nummernlotterien ist die Nummernziehung auf Kosten des Veranstalters unter Kontrolle eines öffentlichen Notars entsprechend dem Ziehungsplan durchzuführen. Das Ergebnis der Ziehung ist in Ziehungsprotokollen festzuhalten und im Amtsblatt zur Wiener Zeitung zu verlautbaren.
 
 ## § 45
 <!-- {"label":"§ 45","id":"NOR12050508","since":"1990-01-01"} -->
@@ -445,12 +440,11 @@ Durchführungs- und Überwachungsbestimmungen
 (2) Gewinnansprüche dürfen nur von den bei der Veranstaltung anwesenden Spielern angemeldet werden. Die Treffer sind in der Reihenfolge der Anmeldung der Gewinnansprüche gegen Einziehung der Tombolakarten zuzuerkennen. Sind in einer Zahlenkombination die Treffer verschiedenwertig oder werden mehr Gewinnansprüche angemeldet als Treffer für die Kombination vorgesehen sind, so ist durch eine Sonderverlosung zu entscheiden, wer von den anspruchsberechtigten Spielern die einzelnen Treffer erhält. Die nicht eingelösten Tombolakarten verbleiben den Spielern.
 
 ## § 46
-<!-- {"label":"§ 46","id":"NOR12050509","since":"1990-01-01"} -->
+<!-- {"label":"§ 46","id":"NOR12051266","since":"1991-04-01","amended_by":"BGBl. Nr. 344/1991"} -->
 
-§ 46. (1) Zum Zwecke der Überwachung der Einhaltung der Bestimmungen dieses Bundesgesetzes und des Bewilligungsbescheides durch den Veranstalter hat die Bewilligungsbehörde für jede Ausspielung, deren Spielkapital 50 000 S übersteigt, eine Aufsicht zu bestellen.
-(2) Bei Ausspielungen mit einem Spielkapital bis einschließlich 50 000 S kann die Bewilligungsbehörde eine Aufsicht (Abs. 1) bestellen, wenn sie dies für die ordnungsgemäße Abwicklung der Veranstaltung für notwendig erachtet.
-(3) Die Bewilligungsbehörde kann die Aufgaben gemäß Abs. 1 und 2 bei sonstigen Nummernlotterien und Tombolaspielen, die in Wien oder Niederösterreich durchgeführt werden, der Österreichischen Glücksspielmonopolverwaltung, bei den sonstigen Nummernlotterien der nach dem Veranstaltungsort zuständigen Finanzlandesdirektion und bei allen übrigen Ausspielungen dem nach dem Veranstaltungsort zuständigen Finanzamt übertragen.
-(4) Die Aufsicht ist im Bewilligungsbescheid zu bestellen. Das Aufsichtsorgan hat über die Ausspielung der Bewilligungsbehörde und der Österreichischen Glücksspielmonopolverwaltung innerhalb eines Monats nach Durchführung zu berichten. Die Kosten der notwendigen Aufsicht hat der Veranstalter zu tragen.
+§ 46. (1) Zum Zwecke der Überwachung der Einhaltung der Bestimmungen dieses Bundesgesetzes und des Bewilligungsbescheides durch den Veranstalter kann die Bewilligungsbehörde für sonstige Ausspielungen eine Aufsicht bestellen.
+(2) Die Bewilligungsbehörde kann die Aufgaben nach Abs. 1 bei sonstigen Nummernlotterien dem nach dem Veranstaltungsort für die Erhebung der Gebühren und Verkehrsteuern zuständigen Finanzamt und bei allen übrigen sonstigen Ausspielungen dem nach dem Veranstaltungsort zuständigen Finanzamt übertragen.
+(3) Die Aufsicht ist im Bewilligungsbescheid zu bestellen. Das Aufsichtsorgan hat über die sonstige Ausspielung der Bewilligungsbehörde innerhalb eines Monats nach Durchführung zu berichten. Die Kosten der notwendigen Aufsicht hat der Veranstalter zu tragen.
 
 ## § 47
 <!-- {"label":"§ 47","id":"NOR12050510","since":"1990-01-01"} -->
@@ -460,25 +454,21 @@ Durchführungs- und Überwachungsbestimmungen
 (3) Falls die Fortsetzung einer Ausspielung durch das Aufsichtsorgan untersagt (Abs. 1) oder die Bewilligung durch die Bewilligungsbehörde zurückgenommen (Abs. 2) wird, bleibt die Haftung des Veranstalters für alle ihm aus der Veranstaltung erwachsenen privatrechtlichen Verpflichtungen unberührt.
 
 ## § 48
-<!-- {"label":"§ 48","id":"NOR12050511","since":"1990-01-01"} -->
+<!-- {"label":"§ 48","id":"NOR12051267","since":"1991-04-01","amended_by":"BGBl. Nr. 344/1991"} -->
 
-§ 48. (1) Der Veranstalter hat über die Einnahmen und Ausgaben sowie über die widmungsgemäße Verwendung des Reinerträgnisses einer Ausspielung, die gemäß § 46 unter Aufsicht gestellt worden ist, der Österreichischen Glücksspielmonopolverwaltung gegenüber Rechnung zu legen.
-(2) Bei sonstigen Nummernlotterien ist die Abrechnung der Einnahmen und Ausgaben (Abs. 1) innerhalb eines Monates nach Ablauf der Frist zur Treffereinlösung, bei Tombolaspielen, Glückshäfen und Juxausspielungen innerhalb eines Monates nach Ziehung vorzulegen. Die Frist für die Einbringung des Nachweises der widmungsgemäßen Verwendung des Reinerträgnisses ist von der Österreichischen Glücksspielmonopolverwaltung jeweils unter Berücksichtigung des Verwendungszweckes festzusetzen.
-(3) Das Ergebnis der Überprüfung der Abrechnung (Abs. 1) ist dem Veranstalter, der Bewilligungsbehörde und, wenn sich eine Beanstandung ergab, auch dem für die Erhebung der Gebühren zuständigen Finanzamt bekanntzugeben.
+§48. (1) Der Veranstalter hat über die Einnahmen und Ausgaben sowie über die widmungsgemäße Verwendung des Reinertrages einer sonstigen Ausspielung binnen dreier Monate nach der Ziehung eine Abrechnung zu erstellen. Die Gebarung der sonstigen Ausspielung ist von einem vom Veranstalter bestellten öffentlichen Notar auf die sachliche und rechnerische Richtigkeit zu prüfen. Die Prüfung hat auch die Einhaltung der Vorschriften dieses Bundesgesetzes und des Bewilligungsbescheides zu umfassen.
+(2) Die gemäß Abs.1 bestellten öffentlichen Notare haben der Bewilligungsbehörde bei sonstigen Nummernlotterien innerhalb von sechs Monaten nach Ablauf der Frist zur Treffereinlösung, bei Glückshäfen, Juxausspielungen und Tombolaspielen innerhalb von vier Monaten nach der Ziehung über das Ergebnis der Überprüfung nach Abs.1 schriftlich zu berichten. Im Falle von Beanstandungen ist mit innerhalb der vorgenannten Fristen auch an das nach dem Veranstaltungsort für die Erhebung der Gebühren und Verkehrsteuern zuständige Finanzamt zu berichten.
 
 ## § 49
-<!-- {"label":"§ 49","id":"NOR12050512","since":"1990-01-01"} -->
+<!-- {"label":"§ 49","id":"NOR12051268","since":"1991-04-01","amended_by":"BGBl. Nr. 344/1991"} -->
 
-§ 49. Glückshäfen und Juxausspielungen, deren Spielkapital 50 000 S übersteigt, sowie Ziehungen bei Tombolaspielen sind auch sicherheitspolizeilich zu überwachen. Die notwendigen Kosten der Überwachung hat der Veranstalter zu tragen.
+§ 49. Die dem Glücksspielmonopol unterliegenden Ziehungen bei Glückshäfen, Juxausspielungen und Tombolaspielen sind sicherheitspolizeilich zu überwachen. Die notwendigen Kosten der Überwachung hat der Veranstalter zu tragen.
 
 ## § 50
-<!-- {"label":"§ 50","id":"NOR12050513","since":"1990-01-01"} -->
+<!-- {"label":"§ 50","id":"NOR12051269","since":"1991-04-01","amended_by":"BGBl. Nr. 344/1991"} -->
 
 Behörden und Verfahren
-§ 50. (1) Die Österreichische Glücksspielmonopolverwaltung hat auf Antrag festzustellen, ob ein Spiel ein dem Bund vorbehaltenes Glücksspiel ist. Der Antrag hat die Spielregeln zu enthalten.
-(2) Gegen die Entscheidung der Österreichischen Glücksspielmonopolverwaltung ist kein ordentliches Rechtsmittel zulässig.
-(3) Wird ein Vorschuß im Sinne des § 76 Abs. 4 AVG 1950 vorgeschrieben, so gilt der Antrag als zurückgezogen, sofern der Vorschuß nicht binnen 14 Tagen erlegt wird.
-(4) Für Strafverfahren nach diesem Bundesgesetz ist in erster Instanz die Bezirksverwaltungsbehörde, im örtlichen Wirkungsbereich einer Bundespolizeidirektion diese, und in zweiter Instanz der Landeshauptmann zuständig. Diese Behörden können sich dabei der Mitwirkung der Organe des öffentlichen Sicherheitsdienstes bedienen.
+§ 50. Für Strafverfahren nach diesem Bundesgesetz sind in erster Instanz die Bezirksverwaltungsbehörde, im örtlichen Wirkungsbereich einer Bundespolizeidirektion diese, und in zweiter Instanz die unabhängigen Verwaltungssenate gemäß § 51 Abs. 1 VStG 1950 zuständig. Diese Behörden können sich dabei der Mitwirkung der Organe des öffentlichen Sicherheitsdienstes bedienen.
 
 ## § 51
 <!-- {"label":"§ 51","id":"NOR12050514","since":"1990-01-01"} -->
@@ -492,10 +482,10 @@ Spielgeheimnis
 - 4. wenn der Spielteilnehmer der Offenbarung des Geheimnisses ausdrücklich zustimmt.
 
 ## § 52
-<!-- {"label":"§ 52","id":"NOR12050515","since":"1990-01-01"} -->
+<!-- {"label":"§ 52","id":"NOR12051270","since":"1991-04-01","amended_by":"BGBl. Nr. 344/1991"} -->
 
 Straf- und Verfahrensbestimmungen
-§ 52. (1) Sofern die Tat nicht den Tatbestand einer in die Zuständigkeit der Gerichte fallenden strafbaren Handlung bildet, begeht eine Verwaltungsübertretung und ist von der Behörde mit Geldstrafe bis zu 300 000 S zu bestrafen,
+§ 52. (1) Es begeht eine Verwaltungsübertretung und ist von der Behörde mit Geldstrafe bis zu 300 000 S zu bestrafen,
 - 1. wer Glücksspiele entgegen den Vorschriften dieses Bundesgesetzes veranstaltet;
 - 2. wer gewerbsmäßig ohne Berechtigung Spielanteile eines von diesem Bundesgesetz erfaßten Glücksspieles oder Urkunden, durch welche solche Spielanteile zum Eigentum oder zum Gewinnbezug übertragen werden, veräußert oder an andere überläßt;
 - 3. wer die Bewilligungsbedingungen eines genehmigten Glücksspieles nicht einhält;
@@ -537,10 +527,16 @@ Teilnahme an ausländischen Glücksspielen
 (2) Der Verstoß gegen die in Abs. 1 enthaltenen Verbote wird bei vorsätzlicher Begehung mit einer Geldstrafe bis zu 100 000 S, ansonsten mit einer Geldstrafe bis zu 40 000 S geahndet.
 
 ## § 57
-<!-- {"label":"§ 57","id":"NOR12050520","since":"1990-01-01"} -->
+<!-- {"label":"§ 57","id":"NOR12051271","since":"1991-04-01","amended_by":"BGBl. Nr. 344/1991"} -->
 
-**Erhöhte Beugestrafen**
-§57. Für die Vollstreckung eines Bescheides nach diesem Bundesgesetz tritt an die Stelle des im §5 Abs.3 VVG1950 vorgesehenen Betrages von 10000S der Betrag von 300000S.
+§57. (1) Die Bediensteten der Österreichischen Glücksspielmonopolverwaltung werden mit Wirksamkeit vom 1.April 1991 Bedienstete der Finanzlandesdirektion für Wien, Niederösterreich und Burgenland.
+(2) Die bei der Österreichischen Glücksspielmonopolverwaltung für die Bediensteten eingerichteten Personalvertretungsorgane bleiben bis zum Ablauf ihrer Funktionsdauer als Personalvertretungsorgane der Finanzlandesdirektion für Wien, Niederösterreich und Burgenland bestehen.
+
+## § 58
+<!-- {"label":"§ 58","id":"NOR12051272","since":"1991-04-01","amended_by":"BGBl. Nr. 344/1991"} -->
+
+§58. (1). Die bisher von der Buchhaltung der Österreichischen Glücksspielmonopolverwaltung wahrgenommenen Agenden sind mit Wirksamkeit vom 1.April 1991 von der Buchhaltung des Bundesministeriums für Finanzen zu übernehmen.
+(2) Die bisher von der Österreichischen Glücksspielmonopolverwaltung wahrgenommenen sonstigen administrativen Agenden sind mit Wirksamkeit vom 1.April 1991 vom Bundesministerium für Finanzen zu übernehmen.
 
 ## Art. 1
 <!-- {"label":"Art. 1","id":"NOR12050521","since":"1990-01-01"} -->
