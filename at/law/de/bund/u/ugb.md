@@ -1121,29 +1121,29 @@ Wertansätze für Gegenstände des Anlagevermögens;
 § 216. Wer Eintragungen oder Aufbewahrungen in der Form des § 189 Abs. 3 vorgenommen hat muß, soweit er zur Einsichtgewährung verpflichtet ist, auf seine Kosten innerhalb angemessener Frist diejenigen Hilfsmittel zur Verfügung stellen, die notwendig sind, um die Unterlagen lesbar zu machen, und, soweit erforderlich, die benötigte Anzahl ohne Hilfsmittel lesbarer, dauerhafter Wiedergaben beibringen.
 
 ## § 221
-<!-- {"label":"§ 221","id":"NOR40009645","since":"2000-07-12","amended_by":"BGBl. I Nr. 61/2000"} -->
+<!-- {"label":"§ 221","id":"NOR40061599","since":"2005-01-01","amended_by":"BGBl. I Nr. 161/2004"} -->
 
 **ZWEITER ABSCHNITT**
-**Ergänzende Vorschriften für Kapitalgesellschaften**
+Ergänzende Vorschriften für Kapitalgesellschaften
 (Aktiengesellschaften und Gesellschaften mit beschränkter Haftung)
 ERSTER TITEL
 Größenklassen
 Umschreibung
 § 221. (1) Kleine Kapitalgesellschaften sind solche, die mindestens zwei der drei nachstehenden Merkmale nicht überschreiten:
-- 1. 3,125 Millionen Euro Bilanzsumme;
-- 2. 6,250 Millionen Euro Umsatzerlöse in den zwölf Monaten vor dem Abschlußstichtag;
+- 1. 3,65 Millionen Euro Bilanzsumme;
+- 2. 7,3 Millionen Euro Umsatzerlöse in den zwölf Monaten vor dem Abschlußstichtag;
 - 3. im Jahresdurchschnitt 50 Arbeitnehmer.
 (2) Mittelgroße Kapitalgesellschaften sind solche, die mindestens zwei der drei in Abs. 1 bezeichneten Merkmale überschreiten und mindestens zwei der drei nachstehenden Merkmale nicht überschreiten:
-- 1. 12,5 Millionen Euro Bilanzsumme;
-- 2. 25 Millionen Euro Umsatzerlöse in den zwölf Monaten vor dem Abschlußstichtag;
+- 1. 14,6 Millionen Euro Bilanzsumme;
+- 2. 29,2 Millionen Euro Umsatzerlöse in den zwölf Monaten vor dem Abschlußstichtag;
 - 3. im Jahresdurchschnitt 250 Arbeitnehmer.
-(3) Große Kapitalgesellschaften sind solche, die mindestens zwei der drei in Abs. 2 bezeichneten Merkmale überschreiten. Eine Kapitalgesellschaft gilt stets als groß, wenn Aktien oder andere von ihr ausgegebene Wertpapiere an einer Börse in einem Mitgliedstaat der Europäischen Union oder eines Vertragsstaats des Abkommens über die Schaffung eines Europäischen Wirtschaftsraumes, BGBl. Nr. 909/1993, zum amtlichen Handel zugelassen oder in den geregelten Freiverkehr einbezogen sind.
+(3) Große Kapitalgesellschaften sind solche, die mindestens zwei der drei in Abs. 2 bezeichneten Merkmale überschreiten. Eine Kapitalgesellschaft gilt stets als groß, wenn Aktien oder andere von ihr ausgegebene Wertpapiere an einem geregelten Markt im Sinne des § 2 Z 37 BWG oder an einem anerkannten, für das Publikum offenen, ordnungsgemäß funktionierenden Wertpapiermarkt in einem Vollmitgliedstaat der OECD zum Handel zugelassen sind.
 (4) Die Rechtsfolgen der Größenmerkmale (Abs. 1 bis Abs. 3 erster Satz) treten ab dem folgenden Geschäftsjahr ein, wenn diese Merkmale
 - 1. an den Abschlußstichtagen von zwei aufeinanderfolgenden Geschäftsjahren überschritten beziehungsweise nicht mehr überschritten werden;
 - 2. bei Umgründungen (Verschmelzung, Umwandlung, Einbringung, Zusammenschluß, Realteilung oder Spaltung) und Neugründungen am ersten Abschlußstichtag nach der Umgründung oder Neugründung vorliegen; dies gilt auch bei der Aufgabe eines Betriebes oder eines Teilbetriebes, wenn die Größenmerkmale um mindestens die Hälfte unterschritten werden.
 (5) Ist bei einer Personengesellschaft des Handelsrechts kein persönlich haftender Gesellschafter mit Vertretungsbefugnis eine natürliche Person, so unterliegt die Personengesellschaft hinsichtlich der in den §§ 222 bis 243 und §§ 268 bis 283 geregelten Tatbestände den der Rechtsform ihres vertretungsbefugten Gesellschafters entsprechenden Rechtsvorschriften; ist dieser keine Kapitalgesellschaft, so gelten die Vorschriften für Gesellschaften mit beschränkter Haftung.
 (6) Der Durchschnitt der Arbeitnehmeranzahl bestimmt sich nach der Arbeitnehmeranzahl an den jeweiligen Monatsletzten innerhalb des Geschäftsjahrs.
-(7) Der Bundesminister für Justiz wird ermächtigt, zur Erfüllung der die Republik Österreich nach den Rechtsvorschriften der Europäischen Union treffenden Verpflichtungen durch Verordnung an Stelle der in Abs. 1 und 2 angeführten Merkmale andere Zahlen festzusetzen.
+(7) Der Bundesminister für Justiz wird ermächtigt, in Umsetzung von Rechtsvorschriften der Europäischen Union durch Verordnung an Stelle der in Abs. 1 und 2 angeführten Merkmale andere Zahlen festzusetzen.
 
 ## § 222
 <!-- {"label":"§ 222","id":"NOR12021942","since":"1990-08-01","amended_by":"BGBl. Nr. 475/1990"} -->
@@ -1274,12 +1274,12 @@ E. Rechnungsabgrenzungsposten.
 § 227. Forderungen mit einer Laufzeit von mindestens fünf Jahren sind jedenfalls als Ausleihungen auszuweisen. Ausleihungen mit einer Restlaufzeit bis zu einem Jahr sind im Anhang anzugeben.
 
 ## § 228
-<!-- {"label":"§ 228","id":"NOR12040485","since":"1999-01-01","amended_by":"BGBl. I Nr. 125/1998"} -->
+<!-- {"label":"§ 228","id":"NOR40061600","since":"2005-01-01","amended_by":"BGBl. I Nr. 161/2004"} -->
 
 **Beteiligungen, verbundene Unternehmen**
 § 228. (1) Beteiligungen sind Anteile an anderen Unternehmen, die bestimmt sind, dem eigenen Geschäftsbetrieb durch eine dauernde Verbindung zu diesen Unternehmen zu dienen. Dabei ist es unerheblich, ob die Anteile in Wertpapieren verbrieft sind oder nicht. Als Beteiligungen gelten im Zweifel Anteile an einer Kapitalgesellschaft oder an einer Genossenschaft, die insgesamt den fünften Teil des Nennkapitals dieser Gesellschaft erreichen.
 (2) Die Beteiligung als persönlich haftender Gesellschafter an einer Personengesellschaft des Handelsrechts gilt stets als Beteiligung; für andere Beteiligungen an Personengesellschaften des Handelsrechts gilt Abs. 1 sinngemäß.
-(3) Verbundene Unternehmen im Sinne dieser Vorschriften sind solche Unternehmen, die nach den Vorschriften über die vollständige Zusammenfassung der Jahresabschlüsse verbundener Unternehmen (Vollkonsolidierung) in den Konzernabschluß eines Mutterunternehmens gemäß § 244 einzubeziehen sind, das als oberstes Mutterunternehmen den am weitestgehenden Konzernabschluß gemäß §§ 244 bis 267 aufzustellen hat, auch wenn die Aufstellung unterbleibt. Dies gilt sinngemäß, wenn das oberste Mutterunternehmen seinen Sitz im Ausland hat. Tochterunternehmen, die gemäß §§ 248 oder 249 nicht einbezogen werden, sind ebenfalls verbundene Unternehmen.
+(3) Verbundene Unternehmen im Sinne dieser Vorschriften sind solche Unternehmen, die nach den Vorschriften über die vollständige Zusammenfassung der Jahresabschlüsse verbundener Unternehmen (Vollkonsolidierung) in den Konzernabschluß eines Mutterunternehmens gemäß § 244 einzubeziehen sind, das als oberstes Mutterunternehmen den am weitestgehenden Konzernabschluß gemäß §§ 244 bis 267 aufzustellen hat, auch wenn die Aufstellung unterbleibt. Dies gilt sinngemäß, wenn das oberste Mutterunternehmen seinen Sitz im Ausland hat. Tochterunternehmen, die gemäß § 249 nicht einbezogen werden, sind ebenfalls verbundene Unternehmen.
 
 ## § 229
 <!-- {"label":"§ 229","id":"NOR12040784","since":"1999-08-20","amended_by":"BGBl. I Nr. 187/1999"} -->
@@ -1551,19 +1551,21 @@ Die Angabe des Eigenkapitals und des Jahresergebnisses kann unterbleiben, wenn d
 (2) Kleine Gesellschaften mit beschränkter Haftung (§ 221 Abs. 1) brauchen in ihrem Anhang nur die Angaben gemäß § 222 Abs. 2, § 223 Abs. 1 bis 3 sowie Abs. 5, § 225 Abs. 1, § 226 Abs. 1, § 230 Abs. 2, § 236, § 237 Z 2 bis 4, 10 und 12, § 237a Abs. 1 Z 2, § 238 Z 2, § 239 Abs. 1 Z 1 und 2 und Abs. 2 sowie § 241 Abs. 2 letzter Satz aufzunehmen; die Angaben gemäß § 237 Z 1 sind zusammengefasst für alle betroffenen Posten zu machen. Auf schriftliches Verlangen einer Minderheit, deren Anteile den zehnten Teil des Nennkapitals oder den anteiligen Betrag von 1 400 000 Euro erreichen, ist ein vollständiger Anhang zu erstellen. Dieses Verlangen muss vor Ablauf des Geschäftsjahrs bei der Gesellschaft einlangen.
 
 ## § 243
-<!-- {"label":"§ 243","id":"NOR40046936","since":"2004-01-01","amended_by":"BGBl. I Nr. 118/2003"} -->
+<!-- {"label":"§ 243","id":"NOR40061603","since":"2005-01-01","amended_by":"BGBl. I Nr. 161/2004"} -->
 
 **Lagebericht**
-§ 243. (1) Im Lagebericht sind der Geschäftsverlauf und die Lage des Unternehmens so darzustellen, daß ein möglichst getreues Bild der Vermögens-, Finanz- und Ertragslage vermittelt wird.
-(2) Der Lagebericht hat auch einzugehen auf:
-- 1. Vorgänge von besonderer Bedeutung, die nach dem Schluß des Geschäftsjahrs eingetreten sind;
+§ 243. (1) Im Lagebericht sind der Geschäftsverlauf, einschließlich des Geschäftsergebnisses, und die Lage des Unternehmens so darzustellen, dass ein möglichst getreues Bild der Vermögens-, Finanz- und Ertragslage vermittelt wird, und die wesentlichen Risiken und Ungewissheiten, denen das Unternehmen ausgesetzt ist, zu beschreiben.
+(2) Der Lagebericht hat eine ausgewogene und umfassende, dem Umfang und der Komplexität der Geschäftstätigkeit angemessene Analyse des Geschäftsverlaufs, einschließlich des Geschäftsergebnisses, und der Lage des Unternehmens zu enthalten. Abhängig von der Größe des Unternehmens und von der Komplexität des Geschäftsbetriebs hat die Analyse auf die für die jeweilige Geschäftstätigkeit wichtigsten finanziellen Leistungsindikatoren einzugehen und sie unter Bezugnahme auf die im Jahresabschluss ausgewiesenen Beträge und Angaben zu erläutern.
+(3) Der Lagebericht hat auch einzugehen auf
+- 1. Vorgänge von besonderer Bedeutung, die nach dem Schluss des Geschäftsjahrs eingetreten sind;
 - 2. die voraussichtliche Entwicklung des Unternehmens;
 - 3. den Bereich Forschung und Entwicklung;
 - 4. bestehende Zweigniederlassungen der Gesellschaft;
 - 5. die Verwendung von Finanzinstrumenten, sofern dies für die Beurteilung der Vermögens-, Finanz- und Ertragslage von Bedeutung ist; diesfalls sind anzugeben
-  - a) die Risikomanagementziele und -methoden, einschließlich der Methoden zur Absicherung aller wichtigen Arten geplanter Transaktionen, die im Rahmen der Bilanzierung von Sicherungsgeschäften angewandt werden, und
+  - a) die Risikomanagementziele und methoden, einschließlich der Methoden zur Absicherung aller wichtigen Arten geplanter Transaktionen, die im Rahmen der Bilanzierung von Sicherungsgeschäften angewandt werden, und
   - b) bestehende Preisänderungs-, Ausfall-, Liquiditäts- und Cashflow-Risiken.
-(3) Kleine Gesellschaften mit beschränkter Haftung (§ 221 Abs. 1) brauchen den Lagebericht nicht aufzustellen.
+(4) Kleine Gesellschaften mit beschränkter Haftung (§ 221 Abs. 1) brauchen den Lagebericht nicht aufzustellen.
+(5) Für große Kapitalgesellschaften umfasst die Analyse nach Abs. 2 letzter Satz auch die wichtigsten nichtfinanziellen Leistungsindikatoren, einschließlich Informationen über Umwelt- und Arbeitnehmerbelange. Abs. 3 bleibt unberührt.
 
 ## § 244
 <!-- {"label":"§ 244","id":"NOR12040490","since":"1999-01-01","amended_by":"BGBl. I Nr. 125/1998"} -->
@@ -1590,65 +1592,52 @@ Vom Mutter- als auch vom Tochterunternehmen sind antragsberechtigt:
 jedes Vorstands- und Aufsichtsratsmitglied, der Abschlußprüfer und eine Minderheit, deren Anteile den zwanzigsten Teil des Nennkapitals oder den anteiligen Betrag von 700 000 Euro erreichen. Diese Regelung gilt sinngemäß für Personengesellschaften des Handelsrechts.
 
 ## § 245
-<!-- {"label":"§ 245","id":"NOR12040491","since":"1999-01-01","amended_by":"BGBl. I Nr. 125/1998"} -->
+<!-- {"label":"§ 245","id":"NOR40061604","since":"2005-01-01","amended_by":"BGBl. I Nr. 161/2004"} -->
 
 **Befreiende Konzernabschlüsse und Konzernlageberichte**
 § 245. (1) Tochterunternehmen, die in Österreich ihren Sitz haben und in einen Konzernabschluß samt Konzernlagebericht einbezogen sind, der nach österreichischen oder diesen gleichwertigen ausländischen Vorschriften aufgestellt und geprüft worden ist, haben nur dann einen Teilkonzernabschluß aufzustellen, wenn dies spätestens sechs Monate vor Ablauf des Konzerngeschäftsjahres vom Aufsichtsrat oder von einer Minderheit, deren Anteile den zehnten Teil des Nennkapitals oder den anteiligen Betrag von 1 400 000 Euro erreichen, verlangt wird; ist eine inländische Tochtergesellschaft nur in einen ausländischen Konzernabschluß einbezogen, so können Anteilsberechtigte, die über den zwanzigsten Teil des Nennkapitals oder den Nennbetrag von anteiligen Betrag von 700 000 Euro verfügen, das Verlangen stellen.
 (2) Ist nach ausländischem Recht ein Zwischenabschluß im Sinne des § 252 Abs. 2 nicht aufzustellen, so ist dennoch der ausländische Konzernabschluß gleichwertig, wenn der Abschlußstichtag um höchstens drei Monate vor dem Stichtag des Konzernabschlusses liegt.
 (3) Bei Wegfall der Befreiung gemäß Abs. 1 gilt § 246 Abs. 2 sinngemäß.
 (4) Der Bundesminister für Justiz wird ermächtigt, durch Verordnung festzustellen, ob die in einem anderen Staat geltenden Vorschriften für die Konzernabschlüsse und Konzernlageberichte gleichwertig sind, welche Voraussetzungen im Ausland aufgestellte Konzernabschlüsse und Konzernlageberichte erfüllen müssen und wie die Befähigung von Abschlußprüfern beschaffen sein muß, damit der Konzernabschluß nach Abs. 1 gleichwertig ist. Erforderlichenfalls sind zusätzliche Angaben und Erläuterungen zum Konzernabschluß vorzuschreiben, um die Gleichwertigkeit dieser Konzernabschlüsse und Konzernlageberichte mit solchen nach diesem Gesetz herzustellen.
+(5) Die Befreiung nach Abs. 1 darf nicht in Anspruch genommen werden, wenn von dem zu befreienden Tochterunternehmen Aktien oder andere von ihm ausgegebene Wertpapiere an einem geregelten Markt im Sinne des § 2 Z 37 BWG oder an einem anerkannten, für das Publikum offenen, ordnungsgemäß funktionierenden Wertpapiermarkt in einem Vollmitgliedstaat der OECD zum Handel zugelassen sind.
 
 ## § 245a
-<!-- {"label":"§ 245a","id":"NOR12040670","since":"1999-03-27","amended_by":"BGBl. I Nr. 49/1999"} -->
+<!-- {"label":"§ 245a","id":"NOR40061605","since":"2005-01-01","amended_by":"BGBl. I Nr. 161/2004"} -->
 
 **Konzernabschlüsse nach international anerkannten**
 **Rechnungslegungsgrundsätzen**
-§ 245a. (1) Ein Mutterunternehmen, das einen Konzernabschluß und einen Konzernlagebericht nach international anerkannten Rechnungslegungsgrundsätzen aufstellt, muß die Bestimmungen der §§ 248 bis 267 für diesen Konzernabschluß und Konzernlagebericht nicht anwenden, wenn
-- 1. der Konzernabschluß und der Konzernlagebericht im Einklang mit der Richtlinie 83/349/EWG über den konsolidierten Abschluß, Abl. Nr. L 193 vom 18. Juli 1983, S 1, stehen;
-- 2. der Anhang oder die Erläuterungen zum Konzernabschluß die Bezeichnung der angewandten Rechnungslegungsgrundsätze sowie eine Erläuterung der vom österreichischen Recht abweichenden Bilanzierungs-, Bewertungs- und Konsolidierungsmethoden enthalten;
-- 3. die Aussagekraft des nach international anerkannten Rechnungslegungsgrundsätzen aufgestellten Konzernabschlusses und Konzernlageberichts der Aussagekraft eines nach den Bestimmungen dieses Abschnitts aufgestellten Konzernabschlusses und Konzernlageberichts mindestens gleichwertig ist;
-- 4. der gemäß § 268 Abs. 2 bestellte Abschlußprüfer bestätigt, daß die in Z 1 bis 3 genannten Voraussetzungen erfüllt sind; und wenn
-- 5. der Bestätigungsvermerk des Abschlußprüfers in einer dem § 274 Abs. 1 bis 4 mindestens gleichwertigen Art über das Ergebnis der Prüfung des Konzernabschlusses und des Konzernlageberichts berichtet.
-(2) Bei der Offenlegung ist ausdrücklich darauf hinzuweisen, daß es sich um einen nach international anerkannten Rechnungslegungsgrundsätzen erstellten Konzernabschluß und Konzernlagebericht handelt; die angewandten Rechnungslegungsgrundsätze sind dabei anzugeben.
-(3) Der Bundesminister für Justiz kann durch Verordnung feststellen, welche Voraussetzungen Konzernabschlüsse und Konzernlageberichte im einzelnen erfüllen müssen, um Abs. 1 Z 3 zu entsprechen. Dies kann auch durch die Bezeichnung bestimmter Rechnungslegungsgrundsätze geschehen, bei deren Anwendung Abs. 1 Z 3 entsprochen wird.
+§ 245a. (1) Ein Mutterunternehmen, das nach Art. 4 der Verordnung (EG) Nr. 1606/2002 betreffend die Anwendung internationaler Rechnungslegungsstandards, Abl. Nr. L 243 vom 11.9.2002 S.1, dazu verpflichtet ist, den Konzernabschluss nach den internationalen Rechnungslegungsstandards aufzustellen, die nach Art. 3 der Verordnung übernommen wurden, hat dabei die §§ 193 Abs. 4 zweiter Halbsatz und 194 sowie von den Vorschriften des zweiten bis neunten Titels die §§ 247 Abs. 3, 265 Abs. 2 bis 4, 266 Z 4, 5 und 7 und 267 anzuwenden.
+(2) Ein Mutterunternehmen, das nicht unter Abs. 1 fällt, kann den Konzernabschluss nach den Rechnungslegungsvorschriften in Abs. 1 aufstellen.
+(3) Ein Mutterunternehmen, das einen Konzernabschluss nach den in Abs. 1 bezeichneten Rechnungslegungsstandards aufstellt, hat bei der Offenlegung ausdrücklich darauf hinzuweisen, dass es sich um einen nach den in Abs. 1 bezeichneten Rechnungslegungsstandards aufgestellten Konzernabschluss und Konzernlagebericht handelt.
 
 ## § 246
-<!-- {"label":"§ 246","id":"NOR40009646","since":"2000-07-12","amended_by":"BGBl. I Nr. 61/2000"} -->
+<!-- {"label":"§ 246","id":"NOR40061606","since":"2005-01-01","amended_by":"BGBl. I Nr. 161/2004"} -->
 
 **Größenabhängige Befreiungen**
 § 246. (1) Ein Mutterunternehmen ist von der Pflicht, einen Konzernabschluß und einen Konzernlagebericht aufzustellen, befreit, wenn
 - 1. am Abschlußstichtag seines Jahresabschlusses und am vorhergehenden Abschlußstichtag
 mindestens zwei der drei nachstehenden Merkmale zutreffen:
-  - a) Die Bilanzsummen in den Bilanzen des Mutterunternehmens und der Tochterunternehmen, die in den Konzernabschluß einzubeziehen wären, übersteigen insgesamt nicht 15 Millionen Euro.
-  - b) Die Umsatzerlöse des Mutterunternehmens und der Tochterunternehmen, die in den Konzernabschluß einzubeziehen wären, übersteigen in den zwölf Monaten vor dem Abschlußstichtag insgesamt nicht 30 Millionen Euro.
+  - a) Die Bilanzsummen in den Bilanzen des Mutterunternehmens und der Tochterunternehmen, die in den Konzernabschluß einzubeziehen wären, übersteigen insgesamt nicht 17,52 Millionen Euro.
+  - b) Die Umsatzerlöse des Mutterunternehmens und der Tochterunternehmen, die in den Konzernabschluß einzubeziehen wären, übersteigen in den zwölf Monaten vor dem Abschlußstichtag insgesamt nicht 35,04 Millionen Euro.
   - c) Das Mutterunternehmen und die Tochterunternehmen, die in den Konzernabschluß einzubeziehen wären, haben in den zwölf Monaten vor dem Abschlußstichtag im Jahresdurchschnitt nicht mehr als 250 Arbeitnehmer beschäftigt; oder
 - 2. am Abschlußstichtag eines von ihm aufzustellenden Konzernabschlusses und am vorhergehenden Abschlußstichtag mindestens zwei der drei nachstehenden Merkmale zutreffen:
-  - a) Die Bilanzsumme übersteigt nicht 12,5 Millionen Euro.
-  - b) Die Umsatzerlöse in den zwölf Monaten vor dem Abschlußstichtag übersteigen nicht 25 Millionen Euro.
+  - a) Die Bilanzsumme übersteigt nicht 14,6 Millionen Euro.
+  - b) Die Umsatzerlöse in den zwölf Monaten vor dem Abschlußstichtag übersteigen nicht 29,2 Millionen Euro.
   - c) Das Mutterunternehmen und die in den Konzernabschluß einbezogenen Tochterunternehmen haben in den zwölf Monaten vor dem Abschlußstichtag im Jahresdurchschnitt nicht mehr als 250 Arbeitnehmer beschäftigt.
 (2) Die Rechtsfolgen der Merkmale gemäß Abs. 1 Z 1 und 2 treten, wenn diese Merkmale an den Abschlußstichtagen von zwei aufeinanderfolgenden Geschäftsjahren zutreffen, ab dem folgenden Geschäftsjahr ein.
-(3) Abs. 1 ist nicht anzuwenden, wenn am Abschlußstichtag Aktien oder andere von dem Mutterunternehmen oder einem in den Konzernabschluß des Mutterunternehmens einbezogenen Tochterunternehmens ausgegebene Wertpapiere an einer Börse in einem Mitgliedstaat der Europäischen Union oder eines Vertragsstaats des Abkommens über die Schaffung eines Europäischen Wirtschaftsraumes, BGBl. Nr. 909/1993, zum amtlichen Handel zugelassen oder in den geregelten Freiverkehr einbezogen sind.
+(3) Abs. 1 ist nicht anzuwenden, wenn am Abschlussstichtag Aktien oder andere von dem Mutterunternehmen oder einem in den Konzernabschluss des Mutterunternehmens einbezogenen Tochterunternehmen ausgegebene Wertpapiere an einem geregelten Markt im Sinne des § 2 Z 37 BWG oder an einem anerkannten, für das Publikum offenen, ordnungsgemäß funktionierenden Wertpapiermarkt in einem Vollmitgliedstaat der OECD zum Handel zugelassen sind.
 (4) § 221 Abs. 7 gilt sinngemäß für die in Abs. 1 Z 1 und 2 angeführten Merkmale.
 
 ## § 247
-<!-- {"label":"§ 247","id":"NOR12021967","since":"1994-01-01","amended_by":"BGBl. Nr. 475/1990"} -->
+<!-- {"label":"§ 247","id":"NOR40061607","since":"2005-01-01","amended_by":"BGBl. I Nr. 161/2004"} -->
 
 **ZWEITER TITEL**
 **Umfang der einzubeziehenden Unternehmen**
 **(Konsolidierungskreis)**
 **Einzubeziehende Unternehmen, Vorlage- und Auskunftspflichten**
-§ 247. (1) In den Konzernabschluß sind das Mutterunternehmen und alle Tochterunternehmen ohne Rücksicht auf den Sitz der Tochterunternehmen einzubeziehen, sofern die Einbeziehung nicht gemäß den §§ 248 ff. unterbleibt.
+§ 247. (1) In den Konzernabschluß sind das Mutterunternehmen und alle Tochterunternehmen ohne Rücksicht auf den Sitz der Tochterunternehmen einzubeziehen, sofern die Einbeziehung nicht gemäß § 249 unterbleibt.
 (2) Hat sich die Zusammensetzung der in den Konzernabschluß einbezogenen Unternehmen im Laufe des Geschäftsjahrs wesentlich geändert, so sind in den Konzernabschluß Angaben aufzunehmen, die es ermöglichen, die aufeinanderfolgenden Konzernabschlüsse sinnvoll zu vergleichen. Dieser Verpflichtung kann auch dadurch entsprochen werden, daß die entsprechenden Beträge des vorhergehenden Konzernabschlusses an die Änderung angepaßt werden.
 (3) Die Tochterunternehmen haben dem Mutterunternehmen ihre Jahresabschlüsse, Lageberichte, Konzernabschlüsse, Konzernlageberichte und, wenn eine Prüfung des Jahresabschlusses oder des Konzernabschlusses stattgefunden hat, die Prüfungsberichte sowie, wenn ein Zwischenabschluß aufzustellen ist, einen auf den Stichtag des Konzernabschlusses aufgestellten Abschluß unverzüglich einzureichen. Das Mutterunternehmen kann von jedem Tochterunternehmen alle Aufklärungen und Nachweise verlangen, welche die Aufstellung des Konzernabschlusses und des Konzernlageberichts erfordert.
-
-## § 248
-<!-- {"label":"§ 248","id":"NOR12038650","since":"1996-07-01"} -->
-
-**Verbot der Einbeziehung**
-§ 248. (1) Ein Tochterunternehmen darf in den Konzernabschluß nicht einbezogen werden, wenn sich seine Tätigkeit von der Tätigkeit der anderen einbezogenen Unternehmen derart unterscheidet, daß die Einbeziehung in den Konzernabschluß mit der Verpflichtung, ein möglichst getreues Bild der Vermögens-, Finanz- und Ertragslage des Konzerns zu vermitteln, unvereinbar ist; § 263 über die Einbeziehung von assoziierten Unternehmen bleibt unberührt.
-(2) Abs. 1 ist nicht allein deshalb anzuwenden, weil die in den Konzernabschluß einbezogenen Unternehmen teils Industrie-, teils Handels- und teils Dienstleistungsunternehmen sind oder weil diese Unternehmen unterschiedliche Erzeugnisse herstellen, mit unterschiedlichen Erzeugnissen Handel treiben oder Dienstleistungen unterschiedlicher Art erbringen.
-(3) Die Anwendung des Abs. 1 ist im Konzernanhang anzugeben und zu begründen.
-(4) Wird der Jahresabschluß oder der Konzernabschluß eines gemäß Abs. 1 nicht einbezogenen Unternehmens im Geltungsbereich dieses Gesetzes nicht offengelegt, so ist er gemeinsam mit dem Konzernabschluß zum Firmenbuch einzureichen.
 
 ## § 249
 <!-- {"label":"§ 249","id":"NOR12021969","since":"1994-01-01","amended_by":"BGBl. Nr. 475/1990"} -->
@@ -1661,12 +1650,12 @@ mindestens zwei der drei nachstehenden Merkmale zutreffen:
 (3) Die Anwendung der Abs.1 und 2 ist im Konzernanhang, falls kein Konzernanhang aufzustellen ist, im Anhang des Jahresabschlusses der Muttergesellschaft anzugeben und zu begründen.
 
 ## § 250
-<!-- {"label":"§ 250","id":"NOR12021970","since":"1994-01-01","amended_by":"BGBl. Nr. 475/1990"} -->
+<!-- {"label":"§ 250","id":"NOR40061608","since":"2005-01-01","amended_by":"BGBl. I Nr. 161/2004"} -->
 
 **DRITTER TITEL**
 **Inhalt und Form des Konzernabschlusses**
 **Inhalt**
-§ 250. (1) Der Konzernabschluß besteht aus der Konzernbilanz, der Konzern-Gewinn- und Verlustrechnung und dem Konzernanhang.
+§ 250. (1) Der Konzernabschluss besteht aus der Konzernbilanz, der Konzern-Gewinn- und Verlustrechnung, dem Konzernanhang, der Konzernkapitalflussrechnung und einer Darstellung der Komponenten des Eigenkapitals und ihrer Entwicklung. Er kann um die Segmentberichterstattung erweitert werden.
 (2) Der Konzernabschluß hat den Grundsätzen ordnungsmäßiger Buchführung zu entsprechen. Er ist klar und übersichtlich aufzustellen. Er hat ein möglichst getreues Bild der Vermögens-, Finanz- und Ertragslage des Konzerns zu vermitteln. Wenn dies aus besonderen Umständen nicht gelingt, sind im Konzernanhang die erforderlichen zusätzlichen Angaben zu machen.
 (3) Im Konzernabschluß ist die Vermögens-, Finanz- und Ertragslage der einbezogenen Unternehmen so darzustellen, als ob diese Unternehmen insgesamt ein einziges Unternehmen wären. Die auf den vorhergehenden Konzernabschluß angewandten Zusammenfassungs(Konsolidierungs)methoden sind beizubehalten. Ein Abweichen von diesem Grundsatz ist nur bei Vorliegen besonderer Umstände zulässig; der Grund und die Auswirkungen auf die Vermögens-, Finanz- und Ertragslage sind im Konzernanhang darzustellen.
 
@@ -1751,14 +1740,14 @@ Die Anwendung der Z 1 ist im Konzernanhang anzugeben und, wenn der Einfluß auf 
 (2) In der Konzern-Gewinn- und Verlustrechnung ist der im Jahresergebnis enthaltene, anderen Gesellschaftern zustehende Gewinn und der auf sie entfallende Verlust nach dem Posten „Jahresüberschuß/Jahresfehlbetrag“ unter entsprechender Bezeichnung gesondert auszuweisen.
 
 ## § 260
-<!-- {"label":"§ 260","id":"NOR12036413","since":"1994-01-01","amended_by":"BGBl. Nr. 532/1993"} -->
+<!-- {"label":"§ 260","id":"NOR40061609","since":"2005-01-01","amended_by":"BGBl. I Nr. 161/2004"} -->
 
 **FÜNFTER TITEL**
 **Bewertungsvorschriften**
 **Einheitliche Bewertung**
 § 260. (1) Die in den Konzernabschluß gemäß § 253 Abs. 2 übernommenen Vermögensgegenstände und Schulden der in den Konzernabschluß einbezogenen Unternehmen sind nach den auf den Jahresabschluß des Mutterunternehmens anwendbaren Bewertungsmethoden einheitlich zu bewerten; zulässige Bewertungswahlrechte können im Konzernabschluß unabhängig von ihrer Ausübung in den Jahresabschlüssen der in den Konzernabschluß einbezogenen Unternehmen ausgeübt werden. Abweichungen von den auf den Jahresabschluß des Mutterunternehmens angewandten Bewertungsmethoden sind im Konzernanhang anzugeben und zu begründen.
 (2) Sind in den Konzernabschluß aufzunehmende Vermögensgegenstände oder Schulden des Mutterunternehmens oder der Tochterunternehmen in den Jahresabschlüssen dieser Unternehmen nach Methoden bewertet worden, die sich von denen unterscheiden, die auf den Konzernabschluß anzuwenden sind oder die von den gesetzlichen Vertretern des Mutterunternehmens in Ausübung von Bewertungswahlrechten auf den Konzernabschluß angewendet werden, so sind die abweichend bewerteten Vermögensgegenstände oder Schulden nach den auf den Konzernabschluß angewandten Bewertungsmethoden neu zu bewerten und mit den neuen Wertansätzen in den Konzernabschluß zu übernehmen. Wertansätze, die auf Sondervorschriften für Kreditinstitute oder Versicherungsunternehmen beruhen, sind beizubehalten; auf die Anwendung dieser Ausnahme ist im Konzernanhang hinzuweisen. Eine einheitliche Bewertung nach dem ersten Satz braucht nicht vorgenommen zu werden, wenn ihre Auswirkungen für die Vermittlung eines möglichst getreuen Bildes der Vermögens-, Finanz- und Ertragslage des Konzerns von nur untergeordneter Bedeutung sind. Darüber hinaus ist ein Abweichen bei Vorliegen besonderer Umstände zulässig; der Grund und die Auswirkungen auf die Vermögens-, Finanz- und Ertragslage sind im Konzernanhang darzustellen.
-(3) Wurden in den Konzernabschluß zu übernehmende Vermögensgegenstände oder Schulden im Jahresabschluß eines in den Konzernabschluß einbezogenen Unternehmens mit einem nur nach Steuerrecht zulässigen Wert angesetzt, weil dieser Wertansatz sonst nicht bei der steuerrechtlichen Gewinnermittlung berücksichtigt werden würde, so darf dieser Wertansatz unverändert in den Konzernabschluß übernommen werden. Der Betrag, der sich aus Abweichungen der angewandten Bewertungsmethoden ergibt, ist im Konzernanhang anzugeben und zu erläutern.
+(3) (Anm.: aufgehoben durch BGBl. I Nr. 161/2004)
 
 ## § 261
 <!-- {"label":"§ 261","id":"NOR12021981","since":"1994-01-01","amended_by":"BGBl. Nr. 475/1990"} -->
@@ -1802,7 +1791,7 @@ Die Anwendung der Z 1 ist im Konzernanhang anzugeben und, wenn der Einfluß auf 
 (6) Es ist jeweils der letzte Jahresabschluß des angeschlossenen (assoziierten) Unternehmens zu Grunde zu legen. Stellt das angeschlossene (assoziierte) Unternehmen einen Konzernabschluß auf, so ist von diesem und nicht vom Jahresabschluß des angeschlossenen (assoziierten) Unternehmens auszugehen.
 
 ## § 265
-<!-- {"label":"§ 265","id":"NOR12040492","since":"1999-01-01","amended_by":"BGBl. I Nr. 125/1998"} -->
+<!-- {"label":"§ 265","id":"NOR40061610","since":"2005-01-01","amended_by":"BGBl. I Nr. 161/2004"} -->
 
 **ACHTER TITEL**
 **Konzernanhang**
@@ -1813,7 +1802,7 @@ Die Anwendung der Z 1 ist im Konzernanhang anzugeben und, wenn der Einfluß auf 
 - 2. die Grundlagen für die Umrechnung in Euro, sofern der Konzernabschluß Posten enthält, denen Beträge zugrunde liegen, die auf fremde Währung lauten oder ursprünglich auf fremde Währung lauteten;
 - 3. Änderungen der Bilanzierungs-, Bewertungs- und Zusammenfassungs(Konsolidierungs)methoden; diese sind zu begründen und ihr Einfluß auf die Vermögens-, Finanz- und Ertragslage des Konzerns ist gesondert darzustellen.
 (2) Im Konzernanhang sind ferner anzugeben:
-- 1. Name und Sitz der in den Konzernabschluß einbezogenen Unternehmen, der Anteil am Kapital der Tochterunternehmen, der dem Mutterunternehmen und den in den Konzernabschluß einbezogenen Tochterunternehmen gehört oder für Rechnung dieser Unternehmen von einer anderen Person gehalten wird, sowie der zur Einbeziehung in den Konzernabschluß verpflichtende Sachverhalt, sofern die Einbeziehung nicht auf einer der Kapitalbeteiligung entsprechenden Mehrheit der Stimmrechte beruht. Diese Angaben sind auch für Tochterunternehmen zu machen, die gemäß den §§ 248 ff. nicht einbezogen worden sind;
+- 1. Name und Sitz der in den Konzernabschluß einbezogenen Unternehmen, der Anteil am Kapital der Tochterunternehmen, der dem Mutterunternehmen und den in den Konzernabschluß einbezogenen Tochterunternehmen gehört oder für Rechnung dieser Unternehmen von einer anderen Person gehalten wird, sowie der zur Einbeziehung in den Konzernabschluß verpflichtende Sachverhalt, sofern die Einbeziehung nicht auf einer der Kapitalbeteiligung entsprechenden Mehrheit der Stimmrechte beruht. Diese Angaben sind auch für Tochterunternehmen zu machen, die gemäß § 249 nicht einbezogen worden sind;
 - 2. Name und Sitz der angeschlossenen (assoziierten) Unternehmen, der Anteil am Kapital der angeschlossenen (assoziierten) Unternehmen, der dem Mutterunternehmen und den in den Konzernabschluß einbezogenen Tochter unternehmen gehört oder für Rechnung dieser Unternehmen von einer anderen Person gehalten wird. Die Anwendung des § 263 Abs. 2 ist jeweils anzugeben und zu begründen;
 - 3. Name und Sitz der Unternehmen, die gemäß § 262 nur anteilmäßig in den Konzernabschluß einbezogen worden sind, der Tatbestand, aus dem sich die Anwendung dieser Vorschrift ergibt, sowie der Anteil am Kapital dieser Unternehmen, der dem Mutterunternehmen und den in den Konzernabschluß einbezogenen Tochterunternehmen gehört oder für Rechnung dieser Unternehmen von einer anderen Person gehalten wird;
 - 4. Name und Sitz anderer als der unter den Z 1 bis 3 bezeichneten Unternehmen, bei denen das Mutterunternehmen, ein Tochterunternehmen oder für Rechnung eines dieser Unternehmen eine andere Person mindestens den fünften Teil der Anteile besitzt, unter Angabe des Anteils am Kapital sowie der Höhe des Eigenkapitals und des Ergebnisses des letzten Geschäftsjahrs, für das ein Abschluß aufgestellt worden ist. Diese Angaben brauchen nicht gemacht zu werden, wenn sie für die Vermittlung eines möglichst getreuen Bildes der Vermögens-, Finanz- und Ertragslage des Konzerns von untergeordneter Bedeutung sind. Das Eigenkapital und das Ergebnis brauchen nicht angegeben zu werden, wenn das in Anteilsbesitz stehende Unternehmen seinen Jahresabschluß nicht offenzulegen hat und das Mutterunternehmen, das Tochterunternehmen oder die andere Person weniger als die Hälfte der Anteile an diesem Unternehmen besitzt.
@@ -1850,20 +1839,21 @@ Betrifft diese Aufschlüsselung weniger als drei Personen, so kann sie unterblei
   - b) die Gründe für das Unterlassen einer Abschreibung gemäß § 204 Abs. 2 und jene Anhaltspunkte, die darauf hindeuten, dass die Wertminderung voraussichtlich nicht von Dauer ist.
 
 ## § 267
-<!-- {"label":"§ 267","id":"NOR40046949","since":"2004-01-01","amended_by":"BGBl. I Nr. 118/2003"} -->
+<!-- {"label":"§ 267","id":"NOR40061611","since":"2005-01-01","amended_by":"BGBl. I Nr. 161/2004"} -->
 
 **NEUNTER TITEL**
 **Konzernlagebericht**
 **Begriff**
-§ 267. (1) Im Konzernlagebericht sind der Geschäftsverlauf und die Lage des Konzerns so darzustellen, daß ein möglichst getreues Bild der Vermögens-, Finanz- und Ertragslage vermittelt wird.
-(2) Der Konzernlagebericht hat auch einzugehen auf:
-- 1. Vorgänge von besonderer Bedeutung, die nach dem Schluß des Konzerngeschäftsjahrs eingetreten sind;
+§ 267. (1) Im Konzernlagebericht sind der Geschäftsverlauf, einschließlich des Geschäftsergebnisses, und die Lage des Konzerns so darzustellen, dass ein möglichst getreues Bild der Vermögens-, Finanz- und Ertragslage vermittelt wird, und die wesentlichen Risiken und Ungewissheiten, denen der Konzern ausgesetzt ist, zu beschreiben.
+(2) Der Konzernlagebericht hat eine ausgewogene und umfassende, dem Umfang und der Komplexität der Geschäftstätigkeit angemessene Analyse des Geschäftsverlaufs, einschließlich des Geschäftsergebnisses, und der Lage des Konzerns zu enthalten. Abhängig von der Größe des Konzerns und von der Komplexität des Geschäftsbetriebs der einbezogenen Unternehmen hat die Analyse auf die für die jeweilige Geschäftstätigkeit wichtigsten finanziellen und nichtfinanziellen Leistungsindikatoren, einschließlich Informationen über Umwelt- und Arbeitnehmerbelange, einzugehen und sie unter Bezugnahme auf die im Konzernabschluss ausgewiesenen Beträge und Angaben zu erläutern.
+(3) Der Konzernlagebericht hat auch einzugehen auf
+- 1. Vorgänge von besonderer Bedeutung, die nach dem Schluss des Konzerngeschäftsjahrs eingetreten sind;
 - 2. die voraussichtliche Entwicklung des Konzerns;
 - 3. den Bereich Forschung und Entwicklung des Konzerns;
 - 4. die Verwendung von Finanzinstrumenten, sofern dies für die Beurteilung der Vermögens-, Finanz- und Ertragslage von Bedeutung ist; diesfalls sind anzugeben
   - a) die Risikomanagementziele und -methoden, einschließlich der Methoden zur Absicherung aller wichtigen Arten geplanter Transaktionen, die im Rahmen der Bilanzierung von Sicherungsgeschäften angewandt werden, und
   - b) bestehende Preisänderungs-, Ausfall-, Liquiditäts- und Cashflow-Risiken.
-(3) § 251 Abs. 3 über die Zusammenfassung von Konzernanhang und Anhang ist entsprechend anzuwenden.
+(4) § 251 Abs. 3 über die Zusammenfassung von Konzernanhang und Anhang ist entsprechend anzuwenden.
 
 ## § 268
 <!-- {"label":"§ 268","id":"NOR12038656","since":"1996-07-01","amended_by":"BGBl. Nr. 304/1996"} -->
@@ -1938,14 +1928,22 @@ Betrifft diese Aufschlüsselung weniger als drei Personen, so kann sie unterblei
 (3) Der Abschlußprüfer hat den Bericht zu unterzeichnen und den gesetzlichen Vertretern sowie den Mitgliedern des Aufsichtsrats vorzulegen. Ist bei einem persönlich haftenden Gesellschafter einer Personengesellschaft des Handelsrechts im Sinne des § 221 Abs. 5 ein Aufsichtsrat eingerichtet, so hat der Abschlußprüfer den Bericht hinsichtlich der Personengesellschaft auch den Mitgliedern dieses Aufsichtsrats vorzulegen.
 
 ## § 274
-<!-- {"label":"§ 274","id":"NOR12040671","since":"1999-03-27","amended_by":"BGBl. I Nr. 49/1999"} -->
+<!-- {"label":"§ 274","id":"NOR40061612","since":"2005-01-01","amended_by":"BGBl. I Nr. 161/2004"} -->
 
 **Bestätigungsvermerk**
-§ 274. (1) Sind nach dem abschließenden Ergebnis der Prüfung keine Einwendungen zu erheben, so hat der Abschlußprüfer dies durch folgenden Vermerk zum Jahresabschluß und zum Konzernabschluß, zu bestätigen: „Die Buchführung und der Jahresabschluß entsprechen/Der Konzernabschluß entspricht nach meiner/unserer pflichtgemäßen Prüfung den gesetzlichen Vorschriften. Der Jahresabschluß/Konzernabschluß vermittelt unter Beachtung der Grundsätze ordnungsmäßiger Buchführung ein möglichst getreues Bild der Vermögens-, Finanz- und Ertragslage der Gesellschaft/des Konzerns. Der Lagebericht/Konzernlagebericht steht im Einklang mit dem Jahresabschluß/Konzernabschluß.“
-(2) Der Bestätigungsvermerk ist in geeigneter Weise zu ergänzen, wenn zusätzliche Bemerkungen erforderlich erscheinen, um einen falschen Eindruck über den Inhalt der Prüfung und die Tragweite des Bestätigungsvermerks zu vermeiden. Wenn der Gesellschaftsvertrag oder die Satzung in zulässiger Weise ergänzende Vorschriften über den Jahresabschluß oder den Konzernabschluß enthalten, so Ist auf die Übereinstimmung mit diesen Vorschriften hinzuweisen.
-(3) Sind Einwendungen zu erheben, so hat der Abschlußprüfer den Bestätigungsvermerk einzuschränken oder zu versagen. Die Versagung ist durch einen Vermerk zum Jahresabschluß oder zum Konzernabschluß zu erklären. Die Einschränkung und die Versagung sind zu begründen. Einschränkungen sind so darzustellen, daß deren Tragweite deutlich erkennbar wird. Ergänzungen des Bestätigungsvermerks gemäß Abs. 2 sind nicht als Einschränkungen anzusehen.
-(4) Der Abschlußprüfer hat den Bestätigungsvermerk oder den Vermerk über seine Versagung unter Angabe von Ort und Tag zu unterzeichnen. Der Bestätigungsvermerk oder der Vermerk über seine Versagung ist auch in den Prüfungsbericht aufzunehmen.
-(5) Bei einem nach § 245a aufgestellten Konzernabschluß kann der Bestätigungsvermerk nach international anerkannten Prüfungsgrundsätzen gestaltet werden; seine Aussagekraft muß mindestens den Abs. 1 bis 4 entsprechen.
+§ 274. (1) Der Abschlussprüfer hat das Ergebnis seiner Prüfung in einem Bestätigungsvermerk zum Jahresabschluss oder Konzernabschluss zusammenzufassen. Der Bestätigungsvermerk umfasst
+- 1. eine Einleitung, die zumindest angibt, welcher Jahresabschluss beziehungsweise Konzernabschluss Gegenstand der gesetzlichen Abschlussprüfung ist und nach welchen Rechnungslegungsgrundsätzen er aufgestellt wurde,
+- 2. eine Beschreibung der Art und des Umfanges der gesetzlichen Abschlussprüfung, die zumindest Angaben über die Prüfungsgrundsätze enthält, nach denen die Prüfung durchgeführt wurde, sowie
+- 3. ein Prüfungsurteil, das zweifelsfrei ergibt, ob
+  - a) ein uneingeschränkter Bestätigungsvermerk erteilt,
+  - b) ein eingeschränkter Bestätigungsvermerk erteilt,
+  - c) der Bestätigungsvermerk auf Grund von Einwendungen versagt oder
+  - d) der Bestätigungsvermerk deshalb versagt wird, weil der Abschlussprüfer nicht in der Lage ist, ein Prüfungsurteil abzugeben.
+(2) In einem uneingeschränkten Bestätigungsvermerk (Abs. 1 Z 3 lit. a) hat der Abschlussprüfer zu erklären, dass die von ihm nach § 269 durchgeführte Prüfung zu keinen Einwendungen geführt hat und dass der geprüfte Jahres- oder Konzernabschluss auf Grund der bei der Prüfung gewonnenen Erkenntnisse des Abschlussprüfers den gesetzlichen Vorschriften entspricht und unter Beachtung der Grundsätze ordnungsmäßiger Buchführung oder sonstiger maßgeblicher Rechnungslegungsgrundsätze ein möglichst getreues Bild der Vermögens-, Finanz- und Ertragslage des Unternehmens oder des Konzerns vermittelt. Der uneingeschränkte Bestätigungsvermerk ist in geeigneter Weise zu ergänzen, wenn zusätzliche Bemerkungen erforderlich erscheinen, um einen falschen Eindruck über den Inhalt der Prüfung und die Tragweite des Bestätigungsvermerks zu vermeiden.
+(3) Sind Einwendungen zu erheben, so hat der Abschlussprüfer seine Erklärung nach Abs. 2 erster Satz einzuschränken (Abs. 1 Z 3 lit. b) oder den Bestätigungsvermerk zu versagen (Abs. 1 Z 3 lit. c). Die Versagung ist in einen Vermerk, der nicht als Bestätigungsvermerk zu bezeichnen ist, aufzunehmen. Die Einschränkung oder Versagung ist zu begründen. Ein eingeschränkter Bestätigungsvermerk darf nur erteilt werden, wenn der geprüfte Abschluss unter Beachtung der vom Abschlussprüfer vorgenommenen, in ihrer Tragweite erkennbaren Einschränkung ein im Wesentlichen getreues Bild der Vermögens-, Finanz- und Ertragslage vermittelt.
+(4) Der Bestätigungsvermerk ist auch dann zu versagen, wenn der Abschlussprüfer nach Ausschöpfung aller angemessenen Möglichkeiten zur Klärung des Sachverhalts nicht in der Lage ist, ein Prüfungsurteil abzugeben (Abs. 1 Z 3 lit. d).
+(5) Der Bestätigungsvermerk enthält auch ein Urteil, ob der Lagebericht oder der Konzernlagebericht nach dem Urteil des Abschlussprüfers mit dem Jahresabschluss oder mit dem Konzernabschluss in Einklang steht.
+(6) Der Abschlussprüfer hat den Bestätigungsvermerk oder den Vermerk über seine Versagung unter Angabe von Ort und Tag zu unterzeichnen. Der Bestätigungsvermerk oder der Vermerk über seine Versagung ist auch in den Prüfungsbericht aufzunehmen.
 
 ## § 275
 <!-- {"label":"§ 275","id":"NOR40021026","since":"2002-01-01","amended_by":"BGBl. I Nr. 97/2001"} -->
