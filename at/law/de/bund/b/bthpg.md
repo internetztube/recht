@@ -233,10 +233,13 @@ des sich nach § 5 Abs. 14 und 15 ergebenden Betrages für je 5,7 Tage der gemä
 § 10a. Die Bestimmungen über den Beitrag gemäß § 13a des Pensionsgesetzes 1965, BGBl. Nr. 340, sind auf die nach diesem Bundesgesetz gebührenden monatlich wiederkehrenden Leistungen anzuwenden.
 
 ## § 11
-<!-- {"label":"§ 11","id":"NOR12114771","since":"1998-01-01","amended_by":"BGBl. I Nr. 123/1998"} -->
+<!-- {"label":"§ 11","id":"NOR12112851","since":"1999-01-01","amended_by":"BGBl. I Nr. 138/1997"} -->
 
-**Änderung der Ruhe(Versorgungs)genüsse**
-§ 11. Werden die Gehälter der Beamten der Allgemeinen Verwaltung im Rahmen einer allgemeinen Bezugserhöhung angehoben, so ändert sich die Ruhegenußermittlungsgrundlage in dem Ausmaß, in dem sie sich als Gehaltsansatz eines Beamten der Allgemeinen Verwaltung ändern würde. Die Bestimmung des § 5 Abs. 10 über das Höchstausmaß der Ruhegenußermittlungsgrundlage bleibt unberührt.
+**Anpassung der Ruhe(Versorgungs)genüsse**
+§ 11. (1) Die nach diesem Bundesgesetz gebührenden Ruhe- und Versorgungsgenüsse sind mit Wirkung vom 1. Jänner eines jeden Jahres mit dem jeweils in Betracht kommenden Anpassungsfaktor nach Abs. 2 zu vervielfachen, wenn auf sie bereits
+- 1. vor dem 1. Jänner des betreffenden Jahres ein Anspruch bestanden hat oder
+- 2. sie von Ruhegenüssen abgeleitet werden, auf die vor dem 1. Jänner des betreffenden Jahres ein Anspruch bestanden hat.
+(2) Der Anpassungsfaktor entspricht dem für das jeweilige Kalenderjahr gemäß § 108 Abs. 5 und § 108f ASVG festgesetzten Anpassungsfaktor.
 
 ## § 13
 <!-- {"label":"§ 13","id":"NOR12094447","since":"1958-09-01"} -->
