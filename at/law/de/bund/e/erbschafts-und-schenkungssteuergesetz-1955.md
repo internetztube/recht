@@ -210,7 +210,7 @@ mit dem Zeitpunkt des Eintrittes der Verpflichtung des Beschwerten.
 (3) Bei Schenkungen unter Lebenden zwischen Ehegatten bleiben neben dem Freibetrag nach Abs. 1 Z 1 100 000 S steuerfrei.
 
 ## § 15
-<!-- {"label":"§ 15","id":"NOR12048906","since":"1987-07-18","amended_by":"BGBl. Nr. 312/1987"} -->
+<!-- {"label":"§ 15","id":"NOR12052196","since":"1993-01-13","amended_by":"BGBl. Nr. 12/1993"} -->
 
 § 15. (1) Steuerfrei bleiben außerdem
   - 1. a) Hausrat (einschließlich Wäsche und Kleidungsstücke) beim Erwerb durch Personen der Steuerklasse I oder II ohne Rücksicht auf den Wert,
@@ -233,7 +233,8 @@ Die Befreiung gilt nicht für Gegenstände, die zum land- und forstwirtschaftlic
 - 13. Zuwendungen, die der Pflege des Andenkens oder dem Seelenheile des Zuwendenden oder seiner Angehörigen dienen;
 - 14. Zuwendungen unter Lebenden von körperlichen beweglichen Sachen und Geldforderungen an inländische juristische Personen, die ausschließlich gemeinnützige, mildtätige oder kirchliche Zwecke verfolgen, an gesetzlich anerkannte Kirchen und Religionsgesellschaften selbst sowie an politische Parteien;
 - 15. Zuwendungen öffentlich-rechtlicher Körperschaften;
-- 16. Ruhegehälter und ähnliche Zuwendungen, die Ehegatten oder Kinder auf Grund eines vom Erblasser mit seinem Dienstgeber geschlossenen Pensionsvertrages oder auf Grund eines für die Pensionsansprüche geltenden Kollektivvertrages oder auf Grund einer Pensionszusage des Dienstgebers oder von einer Pensionskasse des Betriebes des Dienstgebers beziehen.
+- 16. Ruhegehälter und ähnliche Zuwendungen, die Ehegatten oder Kinder auf Grund eines vom Erblasser mit seinem Dienstgeber geschlossenen Pensionsvertrages oder auf Grund eines für die Pensionsansprüche geltenden Kollektivvertrages oder auf Grund einer Pensionszusage des Dienstgebers oder von einer Pensionskasse des Betriebes des Dienstgebers beziehen;
+- 17. Erwerbe von Todes wegen von Kapitalvermögen, soweit dessen Erträge im Zeitpunkt des Todes des Erblassers der Steuerabgeltung gemäß § 97 des Einkommensteuergesetzes 1988 unterliegen.
 (2) Angemessen im Sinne des Abs. 1 Z. 9 ist eine den Vermögensverhältnissen und der Lebensstellung des Bedachten entsprechende Zuwendung. Eine dieses Maß übersteigende Zuwendung ist in vollem Umfang steuerpflichtig.
 (3) Jede Befreiungsbestimmung ist für sich anzuwenden.
 
@@ -383,3 +384,13 @@ Art. I ist auf alle Sachverhalte anzuwenden, die nach dem 31. Dezember 1985 verw
 1. Dieses Bundesgesetz tritt mit dem 1. Jänner 1991 in Kraft. Es ist anzuwenden, wenn der Erblasser nach dem Inkrafttreten dieses Bundesgesetzes gestorben ist.
 2. § 45 des Generalsanitätsnormativums vom 2. Jänner 1770, Slg. 1152 Bd. 6, 87, und § 71 des Hofdekrets vom 30. Juni 1837, PGS 65 (Pestpolizeiordnung), werden aufgehoben.
 3. Mit der Vollziehung des Art. I ist der Bundesminister für Justiz, mit der Vollziehung des Art. II der Bundesminister für Finanzen betraut.
+
+## Art. 5
+<!-- {"label":"Art. 5","id":"NOR12160666","since":"1993-01-13"} -->
+
+**Artikel V**
+**Erbschafts- und Schenkungssteuergesetz 1955**
+**(Anm.: aus BGBl. Nr. 12/1993, zu § 15, BGBl. Nr. 141/1955)**
+Das Erbschafts- und Schenkungssteuergesetz 1955, BGBl. Nr. 41/1955, zuletzt geändert durch BGBl. Nr. 656/1989, wird wie folgt geändert:
+- 1. (Anm.: Änderung des § 15)
+- 2. Z 1 ist auf Erwerbe von Todes wegen nach Personen anzuwenden, die nach dem 31. Dezember 1992 verstorben sind.
