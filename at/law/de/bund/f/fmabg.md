@@ -283,7 +283,7 @@ Der Finanzplan für das FMA-Geschäftsjahr 2002 ist unverzüglich,
 spätestens jedoch bis zum 28. Februar 2002, zu erstellen.
 
 ## § 26
-<!-- {"label":"§ 26","id":"NOR40020512","since":"2001-08-08"} -->
+<!-- {"label":"§ 26","id":"NOR40041922","since":"2003-06-14","amended_by":"BGBl. I Nr. 35/2003"} -->
 
 § 26. (zu § 19)
 (1) Die Kostenpflichtigen haben für die FMA-Geschäftsjahre 2002 und 2003 Vorauszahlungen zu leisten. Hierbei sind jene natürlichen und juristischen Personen zahlungspflichtig, die jeweils am 30. November 2001 und am 31. Oktober 2002 über die Berechtigung zum Betrieb des Bankgeschäftes, Versicherungsgeschäftes, Finanzdienstleistungsgeschäftes oder Pensionskassengeschäftes verfügen.
@@ -310,6 +310,7 @@ Die so ermittelten Einzelbeträge sind gemäß Abs. 4 den Kostenpflichtigen zur 
 (7) Die FMA ist berechtigt, das zum 31. März 2002 für Zwecke der Bankenaufsicht, der Versicherungsaufsicht und der Pensionskassenaufsicht genutzte bewegliche Vermögen des Bundes (Sachausstattung der Aufsicht) weiterhin bis zum 31. Dezember 2002 unentgeltlich zu nutzen.
 (8) Bis zur Erlassung einer Gebührenverordnung der FMA gemäß § 19 Abs. 10 sind für die Bewilligung von Tatbeständen gemäß den Tarifposten 44, 45 und 50 bis 59 der Bundesverwaltungsabgabenverordnung 1983, BGBl. Nr. 24/1983, in der Fassung des BGBl. II Nr. 146/2000 an Stelle der Bundesverwaltungsabgaben Bewilligungsgebühren in Höhe der in den Tarifposten 50 bis 59 der Bundesverwaltungsabgabenverordnung 1983 genannten Beträge an die FMA zu entrichten.
 (9) Bei der Berechnung der Vorauszahlungsbeträge für das Geschäftsjahr 2004 sind die Kosten der FMA im Rumpfgeschäftsjahr 2002 (1. April bis 31. Dezember 2002) um ein Drittel zu erhöhen.
+(10) Die FMA ist verpflichtet, den sich auf der Grundlage eines jeden Jahresabschlusses aus der Abschreibung des von der Bundes-Wertpapieraufsicht übernommenen abnutzbaren Anlagevermögens errechnenden Betrag bis zum 31. Juli des darauf folgenden Jahres auf das vom Bundesministerium für Finanzen bekannt zu gebende Konto dem Bund zu überweisen.
 
 ## § 27
 <!-- {"label":"§ 27","id":"NOR40020513","since":"2001-08-08"} -->
