@@ -2354,6 +2354,16 @@ Die Anwartschaft (Pension) darf das im § 132 Abs. 5 und den darauf beruhenden R
 (5) Der Behandlungsbeitrag-Ambulanz nach § 63a ist für das Jahr 2001 erst für Behandlungsfälle ab dem 1. März 2001 einzuheben. Bis zu diesem Zeitpunkt ist § 63 Abs. 4 in der am 31. Dezember 2000 geltenden Fassung weiterhin anzuwenden.
 (6) Am 31. Dezember 2000 geltende, nach § 68 Abs. 3 vertraglich festgelegte Verpflegskosten pro Tag – ausgenommen Leistungen im Sinne des § 59 Abs. 1 zweiter Satz – für Privatkrankenanstalten, die vom Vertrag zwischen Hauptverband und Wirtschaftskammer Österreich erfasst sind, sind für das Jahr 2001 um 3,3% zu erhöhen.
 
+## § 199
+<!-- {"label":"§ 199","id":"NOR40021345","since":"2001-07-11","amended_by":"BGBl. I Nr. 67/2001"} -->
+
+**Schlussbestimmungen zu Art. 5 des Sozialversicherungs-Währungsumstellungs-Begleitgesetzes, BGBl. I Nr. 67/2001**
+§ 199. (1) Die §§ 22 Abs. 6, 26a Abs. 2, 51 Abs. 5, 63a Abs. 1, 64 Abs. 3, 65 Abs. 2 und 5, 65a Abs. 5, 70a Abs. 3, 93 Abs. 3, 105 Abs. 1 sowie 156 Abs. 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 67/2001 treten mit 1. Jänner 2002 in Kraft.
+(2) § 45 Abs. 3 tritt mit Ablauf des 31. Dezember 2001 außer Kraft.
+(3) Die Überschrift des Abschnittes VIII des Vierten Teiles sowie § 159c treten mit Ablauf des 31. Dezember 2001 außer Kraft.
+(4) Schillingbeträge, die am 31. Dezember 2001 zur Bemessung einer (künftigen) Geldleistung bei der Versicherungsanstalt (beim Hauptverband) gespeichert sind, sind mit Wirksamkeit vom 1. Jänner 2002 in Euro umzurechnen.
+(5) Die Verordnung des Bundesministers für Arbeit und Soziales über die Durchführung der Kranken- und Unfallversicherung nach dem B-KUVG in den Zollausschlussgebieten der Gemeinden Jungholz und Mittelberg, BGBl. Nr. 496/1993, wird mit Ablauf des 31. Dezember 2001 aufgehoben.
+
 ## Art. 2
 <!-- {"label":"Art. 2","id":"NOR12161195","since":"1990-07-01"} -->
 
