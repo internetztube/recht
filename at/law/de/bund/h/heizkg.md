@@ -261,7 +261,7 @@ und
 § 24a. Nimmt ein Wärmeabnehmer, nachdem bereits die Voraussetzungen für die Ermittlung der Verbrauchsanteile (§ 5 Abs. 1) vorgelegen sind, eine Zusatzheizung in Betrieb, so berechtigt ihn allein dieser Umstand nicht, eine Untauglichkeit im Sinn des § 5 Abs. 2 und 3 geltend zu machen oder Einwendungen gegen die Abrechnung zu erheben.
 
 ## § 25
-<!-- {"label":"§ 25","id":"NOR12089324","since":"1998-01-01","amended_by":"BGBl. I Nr. 140/1997"} -->
+<!-- {"label":"§ 25","id":"NOR40047088","since":"2005-01-01","amended_by":"BGBl. I Nr. 113/2003"} -->
 
 **IV. Abschnitt**
 **Besondere Verfahrensvorschriften**
@@ -277,7 +277,7 @@ und
 - 8. Legung der Abrechnung (§§ 17 bis 20, 22 Abs. 1 und 3);
 - 9. Durchsetzung des Anspruchs auf Zwischenermittlung der Verbrauchsanteile (§ 23 Abs. 1);
 - 10. Änderung der vor dem 1. Jänner 1993 angewendeten Aufteilungsschlüssel (§ 29 Abs. 5).
-(2) In den im Abs. 1 genannten Angelegenheiten entscheidet das Gericht im Verfahren außer Streitsachen. § 37 Abs. 3 und 4 und die §§ 39, 40 und 41 MRG sind sinngemäß anzuwenden. Der § 37 Abs. 3 Z 18a MRG gilt nur in den im Abs. 1 Z 2, 5, 6, 7, 8 und 9 angeführten Angelegenheiten.
+(2) In den im Abs. 1 genannten Angelegenheiten entscheidet das Gericht im Verfahren außer Streitsachen. § 37 Abs. 3 und 4 und die §§ 39, 40 und 41 MRG sind sinngemäß anzuwenden.
 (3) Soweit in diesem Bundesgesetz nichts anderes bestimmt wird, können in den im Abs. 1 genannten Angelegenheiten Anträge sowohl von jedem Wärmeabnehmer als auch vom Wärmeabgeber gestellt werden. In den Verfahren nach Abs. 1 sind auch der Verwalter des Gebäudes und das mit der Wärmeabrechnung beauftragte Unternehmen, in den Verfahren nach Abs. 1 Z 1, 4 und 5 auch ein gewerbsmäßiger Wärmeerzeuger im Sinn des § 4 Abs. 2 Z 2 von Amts wegen beizuziehen. Wenn an einem Nutzungsobjekt Wohnungseigentum begründet ist, kommt dem Verwalter in den Verfahren nach Abs. 1 Z 8 auch Parteistellung zu.
 (4) Wird ein Verfahren nach Abs. 1 Z 2, 3, 6, 8 oder 10 anhängig gemacht, so wird der Fortlauf der in § 21 Abs. 6 angeführten Frist für die Dauer dieses Verfahrens gehemmt.
 (5) Der Bundesminister für wirtschaftliche Angelegenheiten kann durch Verordnung für verbindlich erklärte ÖNORMEN bezeichnen, die in besonderem Maß geeignet sind, das Vorliegen der Voraussetzungen
@@ -348,6 +348,14 @@ so gelten – frühestens mit Wirkung ab 1. Jänner 1994 – die Bestimmungen di
 - 9. Auf am 1. September 1999 anhängige Verfahren gemäß § 25 Abs. 1 Z 1, 2 und 3 HeizKG ist § 24a HeizKG nicht anzuwenden.
 - 10. (Anm.: betrifft das Kleingartengesetz)
 - 11. Im übrigen sind die Bestimmungen dieses Bundesgesetzes ab dem jeweiligen Zeitpunkt ihres Inkrafttretens auch auf Verträge anzuwenden, die vor diesem Zeitpunkt geschlossen worden sind.
+
+## Art. 10 § 2
+<!-- {"label":"Art. 10 § 2","id":"NOR40048044","since":"2005-01-01"} -->
+
+**Übergangsbestimmungen**
+**(Anm.: aus BGBl. I Nr. 113/2003, zu § 25, BGBl. Nr. 827/1992)**
+§ 2. (1) Dieses Bundesgesetz ist soweit im Folgenden nicht anderes bestimmt wird auch auf Verfahren anzuwenden, die vor seinem In-Kraft-Treten anhängig geworden sind.
+(2) bis (4) (Anm.: betreffen andere Rechtsvorschriften)
 
 ## Art. 32
 <!-- {"label":"Art. 32","id":"NOR12160917","since":"1998-01-01"} -->
