@@ -60,18 +60,18 @@ language_status: "official"
 - 3. an Transportmitteln, mit denen Kernmaterial befördert wird.
 
 ## § 6
-<!-- {"label":"§ 6","id":"NOR12040230","since":"1999-01-01"} -->
+<!-- {"label":"§ 6","id":"NOR40021346","since":"2002-01-01","amended_by":"BGBl. I Nr. 98/2001"} -->
 
 **Sicherstellung**
 § 6. (1) Der Betriebsunternehmer einer in Österreich gelegenen Kernanlage hat zur Deckung seiner Haftpflicht eine Haftpflichtversicherung abzuschließen. Diese Haftpflichtversicherung ist zumindest bis zum Ablauf von zehn Jahren nach Beendigung des Betriebs der Kernanlage aufrechtzuerhalten. Sie hat sich auf alle Schäden zu erstrecken, die während der Versicherungszeit verursacht und längstens innerhalb von zehn Jahren nach Eintritt geltend gemacht werden. Diese Sicherstellungspflicht erstreckt sich nicht auf Schäden, die auf einen Krieg, ein kriegerisches Unternehmen, einen Bürgerkrieg, einen Aufruhr oder einen Aufstand zurückzuführen sind.
-(2) Die Haftpflichtversicherung muß mindestens den Betrag von 5 600 000 000 S je Versicherungsfall zuzüglich 560 000 000 S für Zinsen und Kosten, für Versuchs- oder Forschungsreaktoren aber den Betrag von 560 000 000 S je Versicherungsfall zuzüglich 56 000 000 S für Zinsen und Kosten, abdecken.
+(2) Die Haftpflichtversicherung muß mindestens den Betrag von 406 000 000 Euro je Versicherungsfall zuzüglich 40 600 000 Euro für Zinsen und Kosten, für Versuchs- oder Forschungsreaktoren aber den Betrag von 40 600 000 Euro je Versicherungsfall zuzüglich 4 060 000 Euro für Zinsen und Kosten, abdecken.
 (3) Eine Versicherungspflicht besteht nicht, wenn der Bund oder ein Land selbst haftpflichtig ist oder dem Betriebsunternehmer einer Kernanlage gegenüber eine Haftungserklärung zumindest über den in den Abs. 1 und 2 angeführten Umfang abgegeben hat. Der Bundesminister für Finanzen wird ermächtigt, eine solche Haftung zu übernehmen, soweit der Abschluß einer Haftpflichtversicherung für den Haftpflichtigen wirtschaftlich nicht tragbar ist und die Haftungsübernahme durch den Bund im öffentlichen Interesse liegt.
 
 ## § 7
-<!-- {"label":"§ 7","id":"NOR12040231","since":"1999-01-01"} -->
+<!-- {"label":"§ 7","id":"NOR40021347","since":"2002-01-01","amended_by":"BGBl. I Nr. 98/2001"} -->
 
 § 7. (1) Der Beförderer von Kernmaterial hat zur Deckung seiner Haftpflicht eine Haftpflichtversicherung abzuschließen, soweit das Risiko nicht auf Grund einer anderen Pflichtversicherung gedeckt ist. Die Haftpflichtversicherung hat sich auf alle Schäden zu erstrecken, die auf die Beförderung von Kernmaterial in Österreich zurückzuführen sind. Diese Sicherstellungspflicht erstreckt sich nicht auf Schäden, die auf einen Krieg, ein kriegerisches Unternehmen, einen Bürgerkrieg, einen Aufruhr oder einen Aufstand zurückzuführen sind.
-(2) Die Haftpflichtversicherung muß mindestens den Betrag von 560 000 000 S je Versicherungsfall zuzüglich 56 000 000 S für Zinsen und Kosten, für Ausgangsmaterial aber den Betrag von 56 000 000 S je Versicherungsfall zuzüglich 5 600 000 S für Zinsen und Kosten, abdecken.
+(2) Die Haftpflichtversicherung muß mindestens den Betrag von 40 600 000 Euro je Versicherungsfall zuzüglich 4 060 000 Euro für Zinsen und Kosten, für Ausgangsmaterial aber den Betrag von 4 060 000 Euro je Versicherungsfall zuzüglich 406 000 Euro für Zinsen und Kosten, abdecken.
 (3) Bei der Beförderung von Kernmaterial ist der Versicherungsnachweis (§ 158i Versicherungsvertragsgesetz 1958) mitzuführen und jederzeit auf Verlangen denjenigen Organen vorzulegen, die für die Überprüfung der Einhaltung der für die Beförderung maßgeblichen Rechts- und Sicherheitsvorschriften zuständig sind.
 (4) § 6 Abs. 3 über den Entfall der Sicherstellungspflicht des Betriebsunternehmers ist auch auf die Sicherstellungspflicht des Beförderers von Kernmaterial anzuwenden.
 
@@ -91,16 +91,16 @@ language_status: "official"
 (2) Der Halter haftet nicht, wenn er beweist, daß er und seine Leute jede nach den Umständen des Einzelfalls gebotene Sorgfalt zur Verhinderung des Schadens aufgewendet haben. Bei der Verwendung von Radionukliden zur ärztlichen Heilbehandlung genügt dem geschädigten Patienten gegenüber der Beweis, daß die verwendeten Stoffe und Einrichtungen dem jeweiligen Stand der Wissenschaft und Technik entsprochen haben und der eingetretene Schaden nicht auf einem Versagen der Verrichtungen beruht.
 
 ## § 10
-<!-- {"label":"§ 10","id":"NOR12040234","since":"1999-01-01"} -->
+<!-- {"label":"§ 10","id":"NOR40021348","since":"2002-01-01","amended_by":"BGBl. I Nr. 98/2001"} -->
 
 **Deckungsvorsorge**
 § 10. (1) Der Halter eines Radionuklides hat in einer Art und in einem Ausmaß, wie sie im redlichen Geschäftsverkehr üblich sind, durch Eingehen einer Versicherung oder in anderer geeigneter Weise dafür Vorsorge zu treffen, daß Schadenersatzpflichten nach diesem Bundesgesetz erfüllt werden können.
-(2) Für Radionuklide mit einer Aktivität von mehr als 370 Gigabecquerel muß diese Vorsorge jedenfalls in einer Haftpflichtversicherung mit einer Versicherungssumme von mindestens 56 000 000 S je Versicherungsfall bestehen. Die Haftpflichtversicherung muß bei einem zum Betrieb dieses Versicherungszweigs in Österreich berechtigten Versicherer abgeschlossen sein. Darauf muß österreichisches Recht anzuwenden sein. Der Versicherer hat die Versicherungsbedingungen vor ihrer Verwendung dem Bundesminister für Finanzen mitzuteilen.
+(2) Für Radionuklide mit einer Aktivität von mehr als 370 Gigabecquerel muß diese Vorsorge jedenfalls in einer Haftpflichtversicherung mit einer Versicherungssumme von mindestens 4 060 000 Euro je Versicherungsfall bestehen. Die Haftpflichtversicherung muß bei einem zum Betrieb dieses Versicherungszweigs in Österreich berechtigten Versicherer abgeschlossen sein. Darauf muß österreichisches Recht anzuwenden sein. Der Versicherer hat die Versicherungsbedingungen vor ihrer Verwendung dem Bundesminister für Finanzen mitzuteilen.
 (3) Zuständige Stelle für die in § 158c Abs. 2 Versicherungsvertragsgesetz 1958 vorgesehene Anzeige ist die für die Bewilligung nach strahlenschutzrechtlichen Vorschriften zuständige Behörde.
 (4) Eine Verpflichtung zur Deckungsvorsorge besteht nicht, wenn der Bund, ein Land, ein Gemeindeverband oder eine Ortsgemeinde mit mehr als 50 000 Einwohnern Halter des Radionuklides ist.
 
 ## § 11
-<!-- {"label":"§ 11","id":"NOR12040235","since":"1999-01-01"} -->
+<!-- {"label":"§ 11","id":"NOR40021349","since":"2002-01-01","amended_by":"BGBl. I Nr. 98/2001"} -->
 
 **4. Abschnitt**
 **Gegenstand des Ersatzes, Verursachungsvermutung und Auskunftspflichten**
@@ -108,7 +108,7 @@ language_status: "official"
 § 11. (1) Die Ersatzpflicht für Schäden an der Person und an Sachen richtet sich nach den Bestimmungen des ABGB. Die Ersatzpflicht für Sachschäden umfaßt auch die Kosten der Beseitigung der von einer Sache ausgehenden Gefahr ionisierender Strahlung.
 (2) Ist der Schaden an einer körperlichen Sache auch eine wesentliche Beeinträchtigung der Umwelt und ist eine Wiederherstellung des vorigen Zustandes durch den Haftpflichtigen nicht tunlich oder findet sich dieser nicht zur Wiederherstellung bereit, so gebührt dem Geschädigten auch dann der Ersatz der Kosten der Wiederherstellung, wenn diese Kosten den Wert der beschädigten Sache übersteigen. Der Geschädigte kann die Wiederherstellungskosten vorschußweise verlangen, hat eine Vorschußleistung in einem den Wert der beschädigten Sache übersteigenden Ausmaß jedoch zurückzuerstatten, wenn er nicht innerhalb angemessener Zeit den vorigen Zustand wiederherstellt.
 (3) Die Ersatzpflicht umfaßt weiters die Kosten angemessener vorbeugender Maßnahmen zur Abwehr einer von einer Kernanlage, von Kernmaterial oder von Radionukliden ausgehenden, unmittelbar drohenden Gefahr (Rettungskosten). Anspruch auf Ersatz dieser Kosten hat diejenige Person, die sie tatsächlich getragen hat.
-(4) Die Ersatzpflicht umfaßt auch den Verdienstentgang von Personen, die durch vorbeugende Maßnahmen (Abs. 3) oder wegen der Gefahren ionisierender Strahlung in der Ausübung ihrer Erwerbstätigkeit gehindert sind, sowie eine angemessene Entschädigung der erlittenen Beeinträchtigungen. Diese Ansprüche sind der Höhe nach mit dem Betrag von höchstens 560 000 S je Person begrenzt.
+(4) Die Ersatzpflicht umfaßt auch den Verdienstentgang von Personen, die durch vorbeugende Maßnahmen (Abs. 3) oder wegen der Gefahren ionisierender Strahlung in der Ausübung ihrer Erwerbstätigkeit gehindert sind, sowie eine angemessene Entschädigung der erlittenen Beeinträchtigungen. Diese Ansprüche sind der Höhe nach mit dem Betrag von höchstens 40 600 Euro je Person begrenzt.
 
 ## § 12
 <!-- {"label":"§ 12","id":"NOR12040236","since":"1999-01-01"} -->
@@ -205,14 +205,14 @@ language_status: "official"
 (2) Abs. 1 ist auch auf eine Haftungserklärung des Bundes oder Landes (§ 6 Abs. 3 und § 7 Abs. 4) anzuwenden.
 
 ## § 25
-<!-- {"label":"§ 25","id":"NOR12040249","since":"1999-01-01"} -->
+<!-- {"label":"§ 25","id":"NOR40021350","since":"2002-01-01","amended_by":"BGBl. I Nr. 98/2001"} -->
 
 **Strafbestimmungen**
-§ 25. (1) Wer eine Kernanlage betreibt oder Kernmaterial befördert, ohne eine Haftpflichtversicherung, Pflichtversicherung oder eine sonstige Sicherstellung nach den §§ 6 und 7 zu erbringen oder aufrechtzuerhalten, begeht, sofern die Tat nicht den Tatbestand einer in die Zuständigkeit der Gerichte fallenden strafbaren Handlung bildet, eine Verwaltungsübertretung und ist mit Geldstrafe bis zu 500 000 S zu bestrafen.
+§ 25. (1) Wer eine Kernanlage betreibt oder Kernmaterial befördert, ohne eine Haftpflichtversicherung, Pflichtversicherung oder eine sonstige Sicherstellung nach den §§ 6 und 7 zu erbringen oder aufrechtzuerhalten, begeht, sofern die Tat nicht den Tatbestand einer in die Zuständigkeit der Gerichte fallenden strafbaren Handlung bildet, eine Verwaltungsübertretung und ist mit Geldstrafe bis zu 36 000 Euro zu bestrafen.
 (2) Wer
 - 1. Radionuklide hält, ohne die in § 10 vorgesehene Haftpflichtversicherung zu erbringen, oder
 - 2. Kernmaterial befördert, ohne einen Versicherungsnachweis mit sich zu führen,
-begeht, sofern die Tat nicht den Tatbestand einer in die Zuständigkeit der Gerichte fallenden strafbaren Handlung bildet, eine Verwaltungsübertretung und ist mit Geldstrafe bis zu 50 000 S zu bestrafen.
+begeht, sofern die Tat nicht den Tatbestand einer in die Zuständigkeit der Gerichte fallenden strafbaren Handlung bildet, eine Verwaltungsübertretung und ist mit Geldstrafe bis zu 3 600 Euro zu bestrafen.
 
 ## § 26
 <!-- {"label":"§ 26","id":"NOR12040250","since":"1999-01-01"} -->
@@ -240,11 +240,13 @@ begeht, sofern die Tat nicht den Tatbestand einer in die Zuständigkeit der Geri
 - 4. hinsichtlich der übrigen Bestimmungen der Bundesminister für Justiz betraut.
 
 ## § 29
-<!-- {"label":"§ 29","id":"NOR12040255","since":"1999-01-01"} -->
+<!-- {"label":"§ 29","id":"NOR40021351","since":"2002-01-01","amended_by":"BGBl. I Nr. 98/2001"} -->
 
 **Inkrafttreten**
 § 29. (1) Dieses Bundesgesetz tritt mit 1. Jänner 1999 in Kraft. Es ist auf Schäden anzuwenden, die nach diesem Zeitpunkt verursacht werden.
 (2) Die Haftung nach § 16 Abs. 1 tritt erst ein, wenn das schädigende Verhalten nach dem Inkrafttreten dieses Bundesgesetzes gesetzt worden ist.
+(3) Die §§ 6, 7, 10, 11, 25 und 29 in der Fassung des Bundesgesetzes BGBl. I Nr. 98/2001 treten mit 1. Jänner 2002 in Kraft.
+(4) § 11 in der in Abs. 3 genannten Fassung ist auf Schadensereignisse anzuwenden, die sich nach dem 31. Dezember 2001 ereignet haben. § 25 in der in Abs. 3 genannten Fassung ist auf strafbare Handlungen anzuwenden, die nach dem 31. Dezember 2001 begangen worden sind.
 
 ## § 30
 <!-- {"label":"§ 30","id":"NOR12040256","since":"1999-01-01"} -->

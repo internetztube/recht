@@ -45,19 +45,10 @@ language_status: "official"
 § 5. (1) Es ist verboten, in Druckwerken oder auf andere Art eine Ankündigung über eine offene Stelle zu veröffentlichen, worin der Abschluß eines Dienstvertrages von der Leistung einer Kaution in einer nach diesem Gesetze nicht zulässigen Art oder von der Gewährung eines Darlehens oder von einer Beteiligung an dem Unternehmen des Dienstgebers mit einer Geldeinlage als stiller Gesellschafter abhängig gemacht wird.
 (2) Es ist ferner verboten, eine Ankündigung über eine offene Stelle, worin der Abschluß eines Dienstvertrages von dem Besitz von Vermögen oder von der Leistung einer nach diesem Gesetze zulässigen Kaution abhängig gemacht wird, ohne Angabe des Vor- und Zunamens (der Firma) und der Anschrift des Dienstgebers, insbesondere bloß unter Chiffreanschrift oder unter Anschrift von Vermittlungsstellen (Anzeigenbureaus, Stellenvermittlungen und dergleichen), in Druckwerken oder auf andere Art zu veröffentlichen.
 
-## § 6
-<!-- {"label":"§ 6","id":"NOR12092706","since":"1937-07-15"} -->
-
-§ 6. (1) Vor dem Wirksamkeitsbeginn dieses Gesetzes geleistete Kautionen, die den Bestimmungen des § 1, Absatz 1, nicht entsprechen, sind, sofern der Vertrag nicht die frühere Freigabe vorsieht oder das Dienstverhältnis nicht früher beendet wird, binnen sechs Monaten nach Wirksamkeitsbeginn dieses Gesetzes freizugeben.
-(2) Vor dem Wirksamkeitsbeginn dieses Gesetzes gegebene Darlehen, die nach den Vorschriften dieses Gesetzes nicht rechtswirksam gewährt werden könnten, können ungeachtet entgegenstehender vertraglicher Bestimmungen nach Ablauf von sechs Monaten seit Inkrafttreten dieses Gesetzes zurückgefordert werden, sofern nicht die Rückforderung nach Vertrag oder Gesetz früher möglich ist. Das gleiche gilt für die vor dem Wirksamkeitsbeginn dieses Gesetzes eingezahlten, den Bestimmungen des § 3 nicht entsprechenden Geschäftseinlagen, jedoch mit der Maßgabe, daß der Rückforderungsanspruch durch eingetretene Verluste vermindert, durch zufallenden Gewinn erhöht wird.
-(3) Die Vorschriften der Absätze 1 und 2 finden keine Anwendung:
-- a) wenn das Dienstverhältnis beim Wirksamkeitsbeginn dieses Gesetzes schon zwei Jahre gedauert hat und das dem Dienstnehmer gebührende Entgelt 6 000 S jährlich übersteigt;
-- b) wenn es sich um Dienstverhältnisse zwischen Tabaktrafikanten oder Tabakverlegern und ihren Verschleiß- oder Verlagsgehilfen handelt.
-
 ## § 7
-<!-- {"label":"§ 7","id":"NOR12092707","since":"1948-04-01","amended_by":"BGBl. Nr. 50/1948"} -->
+<!-- {"label":"§ 7","id":"NOR40022542","since":"2002-01-01","amended_by":"BGBl. I Nr. 98/2001"} -->
 
-§ 7. (1) Wer sich entgegen den Bestimmungen des § 1 eine Kaution bestellen läßt oder den Bestimmungen der §§ 2, 3, 5, 6 Absatz 1, zuwiderhandelt, begeht eine Verwaltungsübertretung und wird unbeschadet einer allfälligen strafgerichtlichen Verfolgung von der Bezirksverwaltungsbehörde mit Geld bis zu 4 000 S oder mit Arrest bis zu sechs Monaten bestraft. Diese Strafen können auch nebeneinander verhängt werden.
+§ 7. (1) Wer sich entgegen den Bestimmungen des § 1 eine Kaution bestellen lässt oder den Bestimmungen der §§ 2, 3 und 5 zuwiderhandelt, begeht eine Verwaltungsübertretung und ist unbeschadet einer allfälligen strafgerichtlichen Verfolgung von der Bezirksverwaltungsbehörde mit einer Geldstrafe bis zu 290 Euro zu bestrafen.
 (2) Der Versuch ist strafbar.
 
 ## § 8
