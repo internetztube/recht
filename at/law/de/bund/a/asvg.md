@@ -60,6 +60,11 @@ language_status: "official"
 **Einbeziehung in die Krankenversicherung im Verordnungsweg.**
 § 9. Das Bundesministerium für soziale Verwaltung kann nach Anhörung der in Betracht kommenden Interessenvertretungen und des Hauptverbandes (§ 31) Gruppen von Personen, die keinem Erwerbe nachgehen oder als Grenzgänger in einem benachbarten Staat unselbständig erwerbstätig sind und einer gesetzlichen Pflichtversicherung für den Fall der Krankheit nicht unterliegen, aber eines Versicherungsschutzes bedürfen, durch Verordnung in die Krankenversicherung nach diesem Bundesgesetz einbeziehen, wenn der Einbeziehung nicht öffentliche Rücksichten vom Gesichtspunkt der Sozialversicherung entgegenstehen. Die Verordnung bedarf der Zustimmung des Hauptausschusses des Nationalrates.
 
+## § 10a
+<!-- {"label":"§ 10a","id":"NOR12093446","since":"1996-07-01","amended_by":"BGBl. Nr. 411/1996"} -->
+
+§ 10a. Die im § 4 Abs. 4 und 5 genannten Personen gelten von der Aufnahme der versicherungspflichtigen Tätigkeit (§ 10 Abs. 2) an bis zum Ende der Pflichtversicherung (§ 12 Abs. 1) – unabhängig von der Verteilung der Arbeitsleistung – als durchgehend versichert.
+
 ## § 13
 <!-- {"label":"§ 13","id":"NOR12093449","since":"1956-01-01"} -->
 
@@ -311,6 +316,17 @@ zu errichten, zu erwerben und zu betreiben oder sich an solchen Einrichtungen zu
 **Meldungen zum Aufbau einer Evidenz der Arbeiterkammerzugehörigen**
 § 34b. Die zum Zweck der Ermittlung und Erfassung der zur Durchführung einer Befragung der Kammerzugehörigen im Jahr 1996 notwendigen personenbezogenen Daten (§ 45a des Arbeiterkammergesetzes 1992) sind von den Dienstgebern dem zuständigen Träger der Krankenversicherung innerhalb der im § 33 Abs. 1 genannten Fristen zu melden.
 
+## § 35
+<!-- {"label":"§ 35","id":"NOR12093477","since":"1996-07-01","amended_by":"BGBl. Nr. 411/1996"} -->
+
+**Dienstgeber (Auftraggeber)**
+§ 35. (1) Als Dienstgeber im Sinne dieses Bundesgesetzes gilt derjenige, für dessen Rechnung der Betrieb (die Verwaltung, die Hauswirtschaft, die Tätigkeit) geführt wird, in dem der Dienstnehmer (Lehrling) in einem Beschäftigungs(Lehr)verhältnis steht, auch wenn der Dienstgeber den Dienstnehmer durch Mittelspersonen in Dienst genommen hat oder ihn ganz oder teilweise auf Leistungen Dritter an Stelle des Entgeltes verweist. Dies gilt entsprechend auch für die gemäß § 4 Abs. 1 Z. 3 pflichtversicherten, nicht als Dienstnehmer beschäftigten Personen.
+(2) Bei den nach § 4 Abs. 1 Z. 4 und 5 Pflichtversicherten sowie den nach § 8 Abs. 1 Z. 3 lit. c Teilversicherten gilt der Träger der Einrichtung, in der die Ausbildung bzw. Unterbringung erfolgt, bei den nach § 4 Abs. 1 Z. 8 Pflichtversicherten der Versicherungsträger, der die berufliche Ausbildung gewährt, bei den nach § 4 Abs. 1 Z. 9 Pflichtversicherten die Entwicklungshilfeorganisation, bei der die Versicherten beschäftigt oder ausgebildet werden, als Dienstgeber. Bei Heimarbeitern (§ 4 Abs. 1 Z. 7) gilt als Dienstgeber der Auftraggeber im Sinne der gesetzlichen Vorschriften über die Heimarbeit, auch wenn sich der Auftraggeber zur Weitergabe der Arbeit an die Heimarbeiter einer Mittelsperson bedient. Bei den im § 3 Abs. 3 vorletzter Satz genannten Personen gilt der Beschäftiger im Sinne des § 3 Abs. 3 des Arbeitskräfteüberlassungsgesetzes als Dienstgeber.
+(3) Der Dienstgeber kann die Erfüllung der ihm nach den §§ 33 und 34 obliegenden Pflichten auf Bevollmächtigte übertragen. Name und Anschrift dieser Bevollmächtigten sind unter deren Mitfertigung dem zuständigen Versicherungsträger bekanntzugeben.
+(4) Der Dienstnehmer hat die in den §§ 33 und 34 vorgeschriebenen Meldungen selbst zu erstatten,
+- a) wenn der Dienstgeber die Vorrechte der Exterritorialität genießt oder wenn dem Dienstgeber im Zusammenhang mit einem zwischenstaatlichen Vertrag oder der Mitgliedschaft Österreichs bei einer internationalen Organisation besondere Privilegien oder Immunitäten eingeräumt sind, oder
+- b) wenn der Dienstgeber (Auftraggeber) im Inland keine Betriebsstätte (Niederlassung, Geschäftsstelle, Niederlage) hat.
+
 ## § 37a
 <!-- {"label":"§ 37a","id":"NOR12093480","since":"1967-07-01","amended_by":"BGBl. Nr. 201/1967"} -->
 
@@ -359,6 +375,17 @@ haben während des Leistungsbezuges jede Aufnahme einer Erwerbstätigkeit sowie 
 **Besondere Auskunftspflicht der Inhaber (Bevollmächtigten) von knappschaftlichen und diesen gleichgestellten Betrieben**
 § 42a. Die Inhaber (Bevollmächtigten) von knappschaftlichen und diesen gleichgestellten Betrieben sind verpflichtet, der Versicherungsanstalt des österreichischen Bergbaues jene nichtknappschaftlichen Betriebe bekanntzugeben, die mit Arbeiten im Bereich des knappschaftlichen oder gleichgestellten Betriebes befaßt sind; sie sind ferner verpflichtet, der Versicherungsanstalt des österreichischen Bergbaues alle für die Feststellung der Versicherungszugehörigkeit nach § 15 Abs. 4 erforderlichen Auskünfte über die Art der im Bereich des knappschaftlichen oder gleichgestellten Betriebes vergebenen Arbeiten zu erteilen. § 42 gilt entsprechend.
 
+## § 45
+<!-- {"label":"§ 45","id":"NOR12093493","since":"1996-07-01","amended_by":"BGBl. Nr. 411/1996"} -->
+
+**Höchstbeitragsgrundlage**
+§ 45. (1) Die allgemeine Beitragsgrundlage, die im Durchschnitt des Beitragszeitraumes oder des Teiles des Beitragszeitraumes, in dem Beitragspflicht bestanden hat, auf den Kalendertag entfällt, darf die Höchstbeitragsgrundlage nicht überschreiten. Als Höchstbeitragsgrundlage gilt der gemäß § 108 Abs. 1 und 3 festgestellte Betrag. Umfaßt der Beitragszeitraum einen Kalendermonat und hat für den ganzen Kalendermonat Beitragspflicht bestanden, so ist bei der Anwendung der Höchstbeitragsgrundlage der Beitragszeitraum jedenfalls mit 30 Tagen anzusetzen.
+(2) Übt der Pflichtversicherte gleichzeitig mehrere die Versicherungspflicht begründende Beschäftigungen aus, so ist bei der Bemessung der Beiträge in jedem einzelnen Beschäftigungsverhältnis die Höchstbeitragsgrundlage zu berücksichtigen. Dies gilt entsprechend auch, wenn der Pflichtversicherte außer der die Versicherungspflicht nach diesem Bundesgesetz begründenden Beschäftigung eine die Versicherungspflicht nach den Bestimmungen über die Krankenversicherung öffentlich Bediensteter begründende Beschäftigung ausübt.
+(3) Abweichend von Abs. 1 darf für die nach § 4 Abs. 4 und 5 Pflichtversicherten die allgemeine Beitragsgrundlage, die im Beitragszeitraum auf den Kalendermonat entfällt, die monatliche Höchstbeitragsgrundlage nicht überschreiten. Als monatliche Höchstbeitragsgrundlage gilt
+- 1. wenn keine Sonderzahlungen im Sinne des § 49 Abs. 2 bezogen werden, das 35fache,
+- 2. sonst das 30fache
+der Höchstbeitragsgrundlage nach Abs. 1.
+
 ## § 46
 <!-- {"label":"§ 46","id":"NOR12093494","since":"1982-01-01"} -->
 
@@ -386,6 +413,17 @@ haben während des Leistungsbezuges jede Aufnahme einer Erwerbstätigkeit sowie 
 **Bewertung von Sachbezügen.**
 § 50. Für die Bewertung der Sachbezüge gilt die Bewertung für Zwecke der Lohnsteuer.
 
+## § 51a
+<!-- {"label":"§ 51a","id":"NOR12093500","since":"1996-07-01","amended_by":"BGBl. Nr. 411/1996"} -->
+
+**Zusatzbeitrag in der Pensionsversicherung**
+§ 51a. (1) Für in der Pensionsversicherung pflichtversicherte Personen ist für den Ausgleichsfonds der Pensionsversicherungsträger ein Zusatzbeitrag in der Pensionsversicherung im Ausmaß von 4,3 vH der allgemeinen Beitragsgrundlage zu leisten. Von diesem Zusatzbeitrag entfallen
+- 1. auf den Versicherten 1,0 vH
+- 2. auf dessen Dienstgeber 3,3 vH
+der allgemeinen Beitragsgrundlage.
+(2) Alle für die Beiträge zur Pflichtversicherung in der Pensionsversicherung geltenden Rechtsvorschriften sind, sofern nichts anderes bestimmt wird, auf den Zusatzbeitrag nach Abs. 1 anzuwenden.
+(Anm.: Abs. 3 aufgehoben durch BGBl. Nr. 411/1996)
+
 ## § 53
 <!-- {"label":"§ 53","id":"NOR12093503","since":"1996-07-01","amended_by":"BGBl. Nr. 201/1996"} -->
 
@@ -407,6 +445,13 @@ haben während des Leistungsbezuges jede Aufnahme einer Erwerbstätigkeit sowie 
 (3) Die Bestimmungen der §§ 51 bis 53 über die Aufteilung der allgemeinen Beiträge auf den Versicherten und den Dienstgeber gelten entsprechend für die Sonderbeiträge.
 (4) § 44 Abs. 5 gilt entsprechend.
 (5) Der Zusatzbeitrag nach § 51a und § 51b ist unter Bedachtnahme auf Abs. 1, 2 und 4 auch von den Sonderzahlungen zu leisten.
+
+## § 55
+<!-- {"label":"§ 55","id":"NOR12093505","since":"1996-07-01","amended_by":"BGBl. Nr. 411/1996"} -->
+
+**Dauer der Beitragspflicht.**
+§ 55. (1) Die allgemeinen Beiträge sind, sofern im folgenden nichts anderes bestimmt wird, für die Dauer der Versicherung zu entrichten.
+(2) Für Pflichtversicherte gemäß § 4 Abs. 4 und 5 sind die allgemeinen Beiträge jedenfalls für Kalendermonate, in denen eine versicherungspflichtige Tätigkeit ausgeübt wurde, zu entrichten.
 
 ## § 56
 <!-- {"label":"§ 56","id":"NOR12093506","since":"1968-01-01"} -->
@@ -881,6 +926,20 @@ der Erträge an Versicherungsbeiträgen nicht übersteigen.
 (8) Beitragsbelastungsfaktor: Für Kalenderjahre vor dem Jahr 1993 beträgt der Beitragsbelastungsfaktor 1,00000. Für jedes weitere Kalenderjahr ergibt sich der Beitragsbelastungsfaktor aus der Vervielfachung der Beitragsbelastungsmeßzahl (§ 108d Abs. 4) dieses Kalenderjahres mit der Pensionsbelastungsmeßzahl des Jahres 1992 (§ 108d Abs. 7), geteilt durch die Beitragsbelastungsmeßzahl des Jahres 1992 und die Pensionsbelastungsmeßzahl dieses Kalenderjahres. Der Beitragsbelastungsfaktor ist bei der Bildung der Bemessungsgrundlage aus den jeweiligen Beitragsgrundlagen heranzuziehen.
 (9) Anpassung fester Beträge: Sind nach den Bestimmungen dieses Bundesgesetzes feste Beträge mit der Aufwertungszahl beziehungsweise mit dem Anpassungsfaktor zu vervielfachen, ist diese Vervielfachung mit Wirksamkeit ab 1. Jänner eines jeden Jahres in der Weise vorzunehmen, daß der Vervielfachung mit der Aufwertungszahl beziehungsweise mit dem Anpassungsfaktor der am 31. Dezember des vorangegangenen Jahres in Geltung gestandene Betrag zugrunde zu legen ist. Die vervielfachten Beträge sind auf volle Schilling zu runden.
 
+## § 108a
+<!-- {"label":"§ 108a","id":"NOR12093575","since":"1996-07-01","amended_by":"BGBl. Nr. 411/1996"} -->
+
+**2. Unterabschnitt: Durchführung**
+**Aufwertungszahl**
+§ 108a. (1) Die Aufwertungszahl eines Kalenderjahres gemäß § 108 Abs. 2 ist durch Teilung der durchschnittlichen Beitragsgrundlage des zweitvorangegangenen Kalenderjahres (Ausgangsjahr) durch die durchschnittliche Beitragsgrundlage des drittvorangegangenen Kalenderjahres (Vergleichsjahr) zu errechnen. Die Berechnung der durchschnittlichen Beitragsgrundlage ist gemäß Abs. 2, 3 und 4 vorzunehmen. Die Aufwertungszahl ist auf drei Dezimalstellen zu runden. (Anm. 1)
+(2) Zur Ermittlung der durchschnittlichen Beitragsgrundlage eines Jahres sind alle Versicherungstage von Pflichtversicherten – ausgenommen die im § 4 Abs. 4 und 5 genannten Personen – eines Jahres, für die eine Tagesbeitragsgrundlage vorgesehen ist, für alle Versicherten sowie getrennt nach Arbeitern und Angestellten in die Lohnstufen (§ 46 Abs. 2 bis 5) einzureihen. Der Hauptverband hat bei Erreichen eines Auswertungsgrades der Beitragsgrundlagen von 99 vH für das Ausgangsjahr diese Einreihung für das Ausgangsjahr, das Vergleichsjahr und das dem Vergleichsjahr vorangegangene Jahr auf Grund der Daten der Versicherungsdatei durchzuführen. Die Einreihung ist aber auf jeden Fall so rechtzeitig durchzuführen, daß sie dem Bundesministerium für Arbeit und Soziales am 15. Juni eines jeden Jahres zur Verfügung steht.
+(3) Zur Feststellung der durchschnittlichen Beitragsgrundlage (Abs. 1) ist die Zahl der in jeder Lohnstufe eingereihten Versicherungstage mit dem Tageswert (§ 46 Abs. 4) dieser Lohnstufe zu vervielfachen.
+(4) Die durchschnittliche Beitragsgrundlage des Vergleichs- bzw. Ausgangsjahres ist der Betrag, der sich aus der Summe der nach Abs. 3 errechneten Beträge für alle Lohnstufen im Vergleichsjahr bzw. im Ausgangsjahr, geteilt durch die Summe der im Vergleichsjahr bzw. im Ausgangsjahr in diese Lohnstufen eingereihten Versicherungstage ergibt. Die durchschnittliche Beitragsgrundlage ist auf Groschen zu runden.
+(_________________
+Anm. 1: Aufwertungszahl
+gemäß BGBl. Nr. 808/1995 für 1996: 1,043
+gemäß BGBl. Nr. 732/1996 für 1997: 1,039)
+
 ## § 108b
 <!-- {"label":"§ 108b","id":"NOR12093576","since":"1993-07-01","amended_by":"BGBl. Nr. 335/1993"} -->
 
@@ -1239,6 +1298,22 @@ gewährt werden.
 (8) Heilbehelfe, die nur vorübergehend gebraucht werden und die nach ihrer Art ohne gesundheitliche Gefahr von mehreren Personen benützt werden können, können auch leihweise entweder vom Versicherungsträger selbst oder durch Vertragspartner für Rechnung des Versicherungsträgers durch Übernahme der Leihgebühr zur Verfügung gestellt werden. Wird ein solcher Heilbehelf nicht vom Versicherungsträger oder von einem Vertragspartner entliehen, kann für die angefallenen Leihgebühren ein Kostenersatz bis zur Höhe des mit den Vertragspartnern vereinbarten Tarifes geleistet werden. Abs. 2 gilt in diesen Fällen nicht.
 (9) Für die Übernahme von Reise(Fahrt)- bzw. Transportkosten, die im Zusammenhang mit der körpergerechten Anpassung von Heilbehelfen erwachsen, gilt § 135 Abs. 4 und 5 entsprechend.
 
+## § 138
+<!-- {"label":"§ 138","id":"NOR12093622","since":"1996-07-01","amended_by":"BGBl. Nr. 411/1996"} -->
+
+**3. UNTERABSCHNITT.**
+**Krankengeld.**
+**Anspruchsberechtigung.**
+§ 138. (1) Pflichtversicherte sowie aus der Pflichtversicherung ausgeschiedene nach § 122 Anspruchsberechtigte haben aus dem Versicherungsfall der Arbeitsunfähigkeit infolge Krankheit vom vierten Tag der Arbeitsunfähigkeit an Anspruch auf Krankengeld.
+(2) Vom Anspruch auf Krankengeld sind ausgeschlossen:
+- a) Lehrlinge ohne Entgelt,
+- b) die gemäß § 4 Abs. 1 Z. 3 pflichtversicherten, nicht als Dienstnehmer beschäftigten Personen sowie die gemäß § 4 Abs. 1 Z. 4 und 5 und gemäß § 7 Z. 1 lit. e pflichtversicherten, in Ausbildung stehenden Personen ohne Bezüge,
+- c) in der Krankenversicherung der Rentner Bezieher einer Rente aus der Pensionsversicherung gemäß § 8 Abs. 1 Z. 1,
+- d) gemäß § 9 in die Krankenversicherung einbezogene Personen;
+- e) gemäß § 8 Abs. 1 Z. 4 lit. b und c teilversicherte Pflichtmitglieder der Tierärztekammern und Mitglieder der Österreichischen Dentistenkammer während der ersten sechs Wochen einer ununterbrochenen Arbeitsunfähigkeit infolge Krankheit;
+- f) die gemäß § 4 Abs. 4 und 5 pflichtversicherten Personen.
+(3) Nach Abs. 1 Anspruchsberechtigte, die Pflichtmitglieder der Tierärztekammern und die Mitglieder der Österreichischen Dentistenkammer haben den Beginn der Arbeitsunfähigkeit infolge Krankheit dem Versicherungsträger innerhalb einer Woche zu melden. Die Meldung der Arbeitsunfähigkeit durch den behandelnden Arzt oder durch eine Krankenanstalt ist der Meldung durch den Anspruchsberechtigten gleichzuhalten.
+
 ## § 141
 <!-- {"label":"§ 141","id":"NOR12093625","since":"1993-07-01","amended_by":"BGBl. Nr. 335/1993"} -->
 
@@ -1414,6 +1489,12 @@ so bleiben diese Zeiten bei der Ermittlung des durchschnittlichen Arbeitsverdien
 
 **Wochengeld beim Tod der Wöchnerin**
 § 167. Stirbt eine Wöchnerin bei der Entbindung oder während der Dauer des Bezuges des Wochengeldes, so ist dieses bis zum Ablauf der gesetzlichen Höchstdauer an denjenigen weiterzuzahlen, der für den Unterhalt des Kindes sorgt.
+
+## § 168
+<!-- {"label":"§ 168","id":"NOR12093655","since":"1996-07-01","amended_by":"BGBl. Nr. 411/1996"} -->
+
+**Aufwendungen für das Wochengeld**
+§ 168. Die Aufwendungen für das Wochengeld (§ 162) sind unbeschadet des aus Mitteln des Familienlastenausgleichsfonds zu leistenden Ersatzes von den Trägern der Krankenversicherung zu 30 vH zu tragen.
 
 ## § 172
 <!-- {"label":"§ 172","id":"NOR12093659","since":"1995-01-01","amended_by":"BGBl. Nr. 450/1994"} -->
@@ -2450,6 +2531,35 @@ Für die Feststellung des Eintrittes des Versicherungsfalles gilt § 223 Abs. 1 
 **Hinterbliebenenpensionen**
 § 257. Als Hinterbliebenenpensionen gebühren Witwenpensionen, Witwerpensionen und Waisenpensionen, wenn die Wartezeit erfüllt ist (§ 236). Für diese Leistungen gilt die Wartezeit jedenfalls als erfüllt, wenn der Versicherte bis zum Tod Anspruch auf Pension aus der Pensionsversicherung hatte.
 
+## § 258
+<!-- {"label":"§ 258","id":"NOR12093771","since":"1996-07-01","amended_by":"BGBl. Nr. 411/1996"} -->
+
+**Witwen(Witwer)pension**
+§ 258. (1) Anspruch auf
+- 1. Witwenpension hat die Witwe nach dem Tod des versicherten Ehegatten;
+- 2. Witwerpension hat der Witwer nach dem Tod der versicherten Ehegattin.
+(2) Die Pension nach Abs. 1 gebührt bis zum Ablauf von 30 Kalendermonaten nach dem Letzten des Monats des Todes des (der) versicherten Ehegatten (Ehegattin),
+- 1. wenn der überlebende Ehegatte bei Eintritt des Versicherungsfalles des Todes des (der) Versicherten das 35. Lebensjahr noch nicht vollendet hat, es wäre denn, daß die Ehe mindestens zehn Jahre gedauert hat;
+- 2. wenn der überlebende Ehegatte bei Eintritt des Versicherungsfalles des Todes des (der) Versicherten das 35. Lebensjahr bereits vollendet hat und die Ehe in einem Zeitpunkt geschlossen wurde, in dem der andere Ehegatte einen bescheidmäßig zuerkannten Anspruch auf eine Pension aus einem Versicherungsfall des Alters oder der geminderten Arbeitsfähigkeit mit Ausnahme des Knappschaftssoldes und der Knappschaftspension hatte, es wäre denn, daß
+  - a) die Ehe mindestens drei Jahre gedauert und der Altersunterschied der Ehegatten nicht mehr als 20 Jahre betragen hat oder
+  - b) die Ehe mindestens fünf Jahre gedauert und der Altersunterschied der Ehegatten nicht mehr als 25 Jahre betragen hat oder
+  - c) die Ehe mindestens zehn Jahre gedauert und der Altersunterschied der Ehegatten mehr als 25 Jahre betragen hat;
+- 3. wenn der überlebende Ehegatte bei Eintritt des Versicherungsfalles des Todes des (der) Versicherten das 35. Lebensjahr bereits vollendet hat und die Ehe in einem Zeitpunkt geschlossen wurde, in dem der Ehegatte bereits das 65. Lebensjahr (die Ehegattin bereits das 60. Lebensjahr) überschritten und keinen bescheidmäßig zuerkannten Anspruch auf eine in Z 2 bezeichnete Pension hatte, es wäre denn, daß die Ehe zwei Jahre gedauert hat.
+Wäre der überlebende Ehegatte im Zeitpunkt des Ablaufs der Frist, für die die Pension zuerkannt wurde, in sinngemäßer Anwendung der §§ 254 Abs. 1 Z 1 und 255 Abs. 3 als invalid anzusehen und wurde die Weitergewährung der Pension spätestens innerhalb eines Monats nach deren Wegfall beantragt, so ist die Pension für die weitere Dauer der Invalidität zuzuerkennen. Der Anspruch auf eine befristet zuerkannte bzw. für die Dauer der Invalidität weitergewährte Witwen(Witwer)pension erlischt ohne weiteres Verfahren, wenn sich der Bezieher (die Bezieherin) einer solchen Pension wiederverehelicht.
+(3) Abs. 2 gilt nicht,
+- 1. wenn in der Ehe ein Kind geboren oder durch die Ehe ein Kind legitimiert wurde oder die Witwe sich im Zeitpunkt des Todes des Ehegatten erwiesenermaßen im Zustand der Schwangerschaft befunden hatte oder in diesem Zeitpunkt dem Haushalt der Witwe (des Witwers) ein Kind des (der) Verstorbenen angehörte, das Anspruch auf Waisenpension hat;
+- 2. wenn die Ehe vor dem 12. Juni 1949 geschlossen worden ist;
+- 3. wenn die Ehe von Personen geschlossen wurde, die bereits früher miteinander verheiratet gewesen sind und bei Fortdauer der früheren Ehe der Witwen(Witwer)pensionsanspruch nicht ausgeschlossen gewesen wäre.
+(4) Die Pension nach Abs. 1 gebührt nach Maßgabe der Abs. 2 und 3 auch
+- 1. der Frau,
+- 2. dem Mann,
+deren (dessen) Ehe mit dem (der) Versicherten für nichtig erklärt, aufgehoben oder geschieden worden ist, wenn ihr (ihm) der (die) Versicherte zur Zeit seines (ihres) Todes Unterhalt (einen Unterhaltsbeitrag) zu leisten hatte bzw. Unterhalt geleistet hat, und zwar
+- a) auf Grund eines gerichtlichen Urteiles,
+- b) auf Grund eines gerichtlichen Vergleiches,
+- c) auf Grund einer vor Auflösung (Nichtigerklärung) der Ehe eingegangenen vertraglichen Verpflichtung,
+- d) regelmäßig zur Deckung des Unterhaltsbedarfs ab einem Zeitpunkt nach der Rechtskraft der Scheidung bis zu seinem (ihrem) Tod, mindestens während der Dauer des letzten Jahres vor seinem (ihrem) Tod, wenn die Ehe mindestens zehn Jahre gedauert hat,
+sofern und solange die Frau (der Mann) nicht eine neue Ehe geschlossen hat.
+
 ## § 260
 <!-- {"label":"§ 260","id":"NOR12093773","since":"1979-01-01","amended_by":"BGBl. Nr. 684/1978"} -->
 
@@ -3412,6 +3522,16 @@ sind beendet, wenn der Hauptverband innerhalb von sechs Monaten ab der Übernahm
 (4) Kosten, die von einer Partei durch Mutwillen, Verschleppung oder Irreführung veranlaßt worden sind, hat ihr der Versicherungsträger zum Ersatz aufzuerlegen.
 (5) Lehnt der Versicherungsträger den Kostenersatz gemäß Abs. 2 ganz oder zum Teil ab, so hat er die Ablehnung auf Antrag bescheidmäßig auszusprechen. Ein Kostenersatz gemäß Abs. 4 ist auf jeden Fall bescheidmäßig aufzuerlegen. Gegen Bescheide über Kostenersatz im Verfahren in Verwaltungssachen ist das gegen Bescheide der Versicherungsträger in Verwaltungssachen vorgesehene Rechtsmittel zulässig.
 
+## § 360
+<!-- {"label":"§ 360","id":"NOR12093909","since":"1996-07-01","amended_by":"BGBl. Nr. 411/1996"} -->
+
+**Rechts- und Verwaltungshilfe.**
+§ 360. (1) Die Verwaltungsbehörden und die Gerichte sind verpflichtet, den im Vollzug dieses Bundesgesetzes an sie ergehenden Ersuchen der Versicherungsträger und des Hauptverbandes im Rahmen ihrer sachlichen und örtlichen Zuständigkeit zu entsprechen. In gleicher Weise haben die Versicherungsträger (der Hauptverband) den Verwaltungsbehörden und den Gerichten Verwaltungshilfe zu leisten.
+(2) Barauslagen, die der ersuchten Stelle aus der Hilfeleistung erwachsen, mit Ausnahme von Portokosten, sind von der ersuchenden Stelle zu erstatten.
+(3) Die Sozialversicherungsträger und der Hauptverband sind berechtigt, auf automationsunterstütztem Weg Einsicht in das automationsunterstützt geführte Grundbuch, in das zentrale Gewerberegister und in das automationsunterstützt geführte Firmenbuch zu nehmen, soweit dies zur Erfüllung der ihnen übertragenen Aufgaben, insbesondere zur Erbringung von Leistungen und zur Durchführung des Versicherungs-, Melde- und Beitragswesens, notwendig ist. Die Berechtigung zur Einsicht in das Grundbuch umfaßt auch die Einsichtnahme in das Personenverzeichnis. Die Berechtigung zur Einsicht in das Firmenbuch umfaßt auch die bundesweite Suche nach im Zusammenhang mit den Rechtsträgern gespeicherten Personen.
+(4) Die Gerichte erster Instanz haben mit dem Abschluß der Eintragung des Namens, des Geburtsdatums, des Sterbedatums und einer allfälligen Adresse des Verstorbenen in das gerichtliche Abhandlungsregister diese Daten unverzüglich an den Hauptverband automationsunterstützt zu übermitteln.
+(5) Die Personenstandsbehörde, die das Sterbebuch führt, hat jeden Todesfall der Gebietskrankenkasse ihres Zuständigkeitsbereiches mitzuteilen.
+
 ## § 363
 <!-- {"label":"§ 363","id":"NOR12093912","since":"1994-09-01","amended_by":"BGBl. I Nr. 131/2006"} -->
 
@@ -3996,6 +4116,28 @@ anzugehören haben.
 (6) Die sich aus der Anwendung des Abs. 1 für ein Geschäftsjahr ergebenden Zweckzuschüsse dürfen zusammen höchstens 60 v. H. der am Ende des vorangegangenen Geschäftsjahres frei verfügbaren Mittel des Ausgleichsfonds betragen. Wird diese Grenze überschritten, so sind die Zweckzuschüsse innerhalb des Höchstausmaßes verhältnismäßig zu kürzen.
 (7) Nach Vollendung des Vorhabens ist ohne Verzug, längstens jedoch ein Jahr nach Erteilung der Benützungsbewilligung, eine Endabrechnung über die Gesamtkosten vorzulegen.
 (8) Die Bestimmungen des § 447c Abs. 4 gelten entsprechend.
+
+## § 447g
+<!-- {"label":"§ 447g","id":"NOR12094017","since":"1996-07-01","amended_by":"BGBl. Nr. 411/1996"} -->
+
+**Ausgleichsfonds der Pensionsversicherungsträger**
+§ 447g. (1) Beim Hauptverband ist ein Ausgleichsfonds der Träger der Pensionsversicherung nach diesem Bundesgesetz, dem Gewerblichen Sozialversicherungsgesetz, dem Bauern-Sozialversicherungsgesetz und dem Freiberuflichen Sozialversicherungsgesetz zu errichten. Das Vermögen dieses Fonds ist getrennt vom sonstigen Vermögen des Hauptverbandes zu verwalten. Für jedes Geschäftsjahr ist ein Rechnungsabschluß zu erstellen, der jedenfalls aus einer Erfolgsrechnung und einer Schlußbilanz zum Ende des Jahres bestehen muß. Weiters ist zum Abschluß eines jeden Jahres ein Geschäftsbericht zu verfassen und mit dem Rechnungsabschluß dem Bundesministerium für Arbeit und Soziales vorzulegen. Darüber hinaus ist bis zum 30. April des folgenden Jahres der Gesamtbetrag der Überweisungen nach Abs. 5 dem Bundesministerium für Arbeit und Soziales bekanntzugeben.
+(2) Die Mittel des Ausgleichsfonds werden aufgebracht durch:
+- a) die Erträge an Zusatzbeiträgen (§ 51a);
+(Anm.: lit. b aufgehoben durch BGBl. Nr. 411/1996)
+- c) die Überweisungen gemäß Abs. 3 und 4;
+- d) sonstige Einnahmen.
+(3) An den Ausgleichsfonds gemäß Abs. 1 sind zu überweisen:
+- 1. zur Abgeltung bzw. teilweisen Abgeltung der Aufwendungen, die den Pensionsversicherungsträgern aus der Anrechnung von Ersatzzeiten erwachsen,
+  - a) für Zeiten des Bezuges einer Geldleistung aus der Arbeitslosenversicherung wegen Arbeitslosigkeit bzw. des Ruhens des Anspruches auf Arbeitslosengeld gemäß § 16 Abs. 1 lit. l des Arbeitslosenversicherungsgesetzes 1977 und für Zeiten des Bezuges von Sonderunterstützung bzw. des Ruhens des Anspruches auf Sonderunterstützung gemäß § 2 des Sonderunterstützungsgesetzes, BGBl. Nr. 642/1973, aus Mitteln der Arbeitslosenversicherung ein Betrag in der Höhe von 22,8 vH der Aufwendungen für Arbeitslosengeld, Notstandshilfe und Sonderunterstützung nach dem Sonderunterstützungsgesetz, ausgenommen der Aufwand für die Krankenversicherung der Bezieher dieser Geldleistungen;
+  - b) für Zeiten gemäß § 227a dieses Bundesgesetzes, § 116a des Gewerblichen Sozialversicherungsgesetzes sowie § 107a des Bauern-Sozialversicherungsgesetzes, soweit nicht Abs. 8 dieser Bestimmungen anzuwenden ist, ein Betrag in der Höhe von 22,7 vH des Aufwandes für Karenzurlaubsgeld (§ 6 Abs. 1 lit. d AlVG) und Teilzeitbeihilfe aus Mitteln des Ausgleichsfonds für Familienbeihilfen;
+  - c) für Zeiten des Wehrdienstes als Zeitsoldat der Abgeltungsbetrag gemäß § 22 Abs. 5 des Heeresgebührengesetzes 1992, BGBl. Nr. 422;
+- 2. zur Abgeltung bzw. teilweisen Abgeltung der Aufwendungen, die den Pensionsversicherungsträgern auf Grund der Gewährung von vorzeitigen Alterspensionen (Knappschaftsalterspensionen) bei Arbeitslosigkeit erwachsen, die im § 6 Abs. 8 AMPFG genannten Beträge.
+(4) Zur Abgeltung der Aufwendungen, die den Pensionsversicherungsträgern aus der Anrechnung der Ersatzzeiten gemäß § 227 Abs. 1 Z 11, § 228 Abs. 1 Z 1 lit. b sowie § 228 Abs. 1 Z 7 und 8 erwachsen, ist an den Ausgleichsfonds nach Abs. 1 aus Mitteln der Kriegsopferversorgung sowie aus Mitteln der Opferfürsorge jeweils ein jährlicher Pauschbetrag zu überweisen. Ausmaß und Fälligkeit dieser Pauschbeträge werden durch ein besonderes Bundesgesetz bestimmt.
+(5) Der Hauptverband hat für jedes Geschäftsjahr von den Erträgen an Zusatzbeiträgen (Abs. 2 lit. a) zunächst insgesamt 5 vH an die Sozialversicherungsanstalt der gewerblichen Wirtschaft und an die Sozialversicherungsanstalt der Bauern, beide Anstalten als Träger der Pensionsversicherung, zu überweisen. Die verbleibenden Mittel gemäß Abs. 2 abzüglich der Ersätze gemäß § 70 dieses Bundesgesetzes, gemäß § 127b des Gewerblichen Sozialversicherungsgesetzes und gemäß § 118b des Bauern-Sozialversicherungsgesetzes sowie sonstiger Ausgaben sind an die Träger der Pensionsversicherung nach diesem Bundesgesetz zu überweisen. Die Überweisung an die Pensionsversicherungsträger ist nach den sich gemäß Abs. 7 ergebenden Aufteilungsschlüsseln vorzunehmen.
+(6) Der Hauptverband hat nach dem 20. eines jeden Kalendermonates die Überweisungen gemäß Abs. 5 nach Aufteilungsschlüsseln zu bevorschussen, die vom Bundesminister für Arbeit und Soziales für das in Betracht kommende Geschäftsjahr auf Grund der voraussichtlichen Gebarungsergebnisse unter Berücksichtigung des Abs. 7 zu schätzen und dem Hauptverband bekanntzugeben sind; hiebei sind alle bei ihm jeweils eingelangten Beträge an die Träger der Pensionsversicherung nach Abs. 1 so rechtzeitig zu überweisen, daß die Vorschüsse für die Pensionszahlung des folgenden Kalendermonates zur Verfügung stehen. Um eine ungünstige Kassenlage eines Trägers der Pensionsversicherung ganz oder teilweise zu beheben, kann der Hauptverband zusätzliche Vorschußzahlungen vornehmen.
+(7) Die Aufteilungsschlüssel gemäß Abs. 5 für ein Geschäftsjahr sind – getrennt für die Träger der Pensionsversicherung nach diesem Bundesgesetz bzw. nach dem Gewerblichen Sozialversicherungsgesetz und dem Bauern-Sozialversicherungsgesetz – unter Zugrundelegung des Verhältnisses, in welchem der nicht gedeckte Aufwand aller Pensionsversicherungsträger nach diesem Bundesgesetz bzw. der Pensionsversicherungsträger der Selbständigen auf die einzelnen Träger entfällt, festzusetzen. Die Aufteilungsschlüssel sind auf zwei Dezimalstellen zu runden.
+(8) Nicht gedeckter Aufwand gemäß Abs. 7 ist der Betrag, um den die Aufwendungen die Erträge übersteigen. Hiebei sind bei den Aufwendungen die Ausgleichszulagen sowie der Verwaltungs- und Verrechnungsaufwand der Pensionsversicherungsträger mit Ausnahme der Vergütungen an Sozialversicherungsträger, bei den Erträgen der Bundesbeitrag gemäß § 80 Abs. 1 dieses Bundesgesetzes, gemäß § 34 Abs. 1 und 2 des Gewerblichen Sozialversicherungsgesetzes und gemäß § 31 Abs. 2 und 3 des Bauern-Sozialversicherungsgesetzes, die Ersätze für Ausgleichszulagen sowie der Beitrag gemäß § 80b dieses Bundesgesetzes, gemäß § 34b des Gewerblichen Sozialversicherungsgesetzes und gemäß § 31e des Bauern-Sozialversicherungsgesetzes und die Überweisung gemäß Abs. 5 außer Betracht zu lassen. Der nicht gedeckte Aufwand eines Geschäftsjahres ist von jedem Pensionsversicherungsträger nach Abs. 1 bis zum 30. April des folgenden Jahres dem Bundesministerium für Arbeit und Soziales bekanntzugeben.
 
 ## § 448
 <!-- {"label":"§ 448","id":"NOR12094018","since":"1994-01-01","amended_by":"BGBl. Nr. 20/1994"} -->
