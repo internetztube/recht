@@ -826,11 +826,11 @@ Inkrafttreten
 (2) § 13 Abs. 3, § 14 Abs. 4, § 28 Abs. 1, 3c, 4, 4c und 4d in der Fassung des Bundesgesetzes BGBl. Nr. 518/1993 treten mit 1. Juli 1993 in Kraft.
 
 ## § 94
-<!-- {"label":"§ 94","id":"NOR12099507","since":"1980-07-01"} -->
+<!-- {"label":"§ 94","id":"NOR12114069","since":"1997-02-15","amended_by":"BGBl. I Nr. 61/1997"} -->
 
 9. ABSCHNITT
 Vollziehung
-§ 94. Mit der Vollziehung dieses Bundesgesetzes ist der Bundeskanzler, in Angelegenheiten jedoch, die nur den Wirkungsbereich eines Bundesministers betreffen, dieser Bundesminister, betraut.
+§ 94. Mit der Vollziehung dieses Bundesgesetzes ist der Bundesminister für Finanzen, in Angelegenheiten jedoch, die nur den Wirkungsbereich eines Bundesministers betreffen, dieser Bundesminister, betraut.
 
 ## Art. 3
 <!-- {"label":"Art. 3","id":"NOR12161323","since":"1982-01-01"} -->
