@@ -372,9 +372,9 @@ Gefahrenzulage
 ## § 20
 <!-- {"label":"§ 20","id":"NOR12104570","since":"1990-07-01","amended_by":"BGBl. Nr. 447/1990"} -->
 
-Aufwandsentschädigung
+**Aufwandsentschädigung**
 § 20. (1) Der Beamte hat Anspruch auf Ersatz des Mehraufwandes, der ihm in Ausübung des Dienstes oder aus Anlaß der Ausübung des Dienstes notwendigerweise entstanden ist.
-(2) Der Ersatz des Mehraufwandes, der einem Beamten durch eine auswärtige Dienstverrichtung oder eine Versetzung entsteht, wird durch ein besonderes Bundesgesetz geregelt.
+(2) Der Ersatz des Mehraufwandes, der einem Beamten durch eine auswärtige Dienstverrichtung oder eine Versetzung entsteht, wird, soweit es sich nicht um den Ersatz eines Schadens handelt, durch ein besonderes Bundesgesetz geregelt.
 
 ## § 20a
 <!-- {"label":"§ 20a","id":"NOR12096361","since":"1972-12-01","amended_by":"BGBl. Nr. 214/1972"} -->
@@ -544,7 +544,7 @@ Abfertigung
   - a) eines eigenen Kindes,
   - b) eines von ihm allein oder gemeinsam mit seinem Ehegatten an Kindes Statt angenommenen Kindes oder
   - c) eines von ihm in unentgeltliche Pflege übernommenen Kindes (§ 15 Abs. 6 Z 2 MSchG oder § 2 Abs. 2 Z 2 EKUG),
-das im Zeitpunkt des Ausscheidens noch lebt, freiwillig aus dem Dienstverhältnis austritt. Aus dem Anlaß seiner Eheschließung kann nur einer der beiden Ehegatten - und auch das nur einmal - die Abfertigung in Anspruch nehmen. Die Abfertigung nach der Z 2 kann für ein und dasselbe Kind nur einmal in Anspruch genommen werden. Stehen beide Ehepartner bzw. beide Elternteile (Adoptivelternteile, Pflegeelternteile) in einem Dienstverhältnis zu einer inländischen Gebietskörperschaft und hatten beide Anspruch auf Abfertigung aus Anlaß derselben Eheschließung oder wegen desselben Kindes, so geht der früher entstandene Anspruch dem später entstandenen vor. Bei gleichzeitigem Entstehen der Ansprüche geht im Falle der Z 1 der Anspruch des älteren Ehegatten, in den Fällen der Z 2 der Anspruch der Mutter (Adoptivmutter, Pflegemutter) vor.
+das im Zeitpunkt des Ausscheidens noch lebt, freiwillig aus dem Dienstverhältnis austritt. Aus dem Anlaß seiner Eheschließung kann nur einer der beiden Ehegatten - und auch das nur einmal - die Abfertigung in Anspruch nehmen. Die Abfertigung nach der Z 2 kann für ein und dasselbe Kind nur einmal in Anspruch genommen werden. Stehen beide Ehepartner bzw. beide Elternteile (Adoptivelternteile, Pflegeelternteile) in einem Dienstverhältnis zu einer inländischen Gebietskörperschaft und hatten beide Anspruch auf Abfertigung aus Anlaß derselben Eheschließung oder wegen desselben Kindes, so geht der früher entstandene Anspruch dem später entstandenen vor. Bei gleichzeitigem Entstehen der Ansprüche geht im Falle der Z 1 der Anspruch des älteren Ehegatten, in den Fällen der Z 2 der Anspruch der Mutter (Adoptivmutter, Pflegemutter) vor. Eine Abfertigung nach Z 1 und 2 gebührt nicht, wenn im Zeitpunkt des Austritts ein weiteres Dienstverhältnis zu einer inländischen Gebietskörperschaft besteht.
 
 ## § 27
 <!-- {"label":"§ 27","id":"NOR12103479","since":"1988-06-01","amended_by":"BGBl. Nr. 288/1988"} -->
@@ -732,10 +732,9 @@ Beförderung
 <!-- {"label":"§ 38","id":"NOR12104559","since":"1990-07-01","amended_by":"BGBl. Nr. 447/1990"} -->
 
 Exekutivdienstzulage
-§ 38. (1) Dem Beamten des rechtskundigen Dienstes bei den Bundespolizeibehörden gebührt,
-- 1. solange er im Exekutivdienst verwendet wird,
-- 2. wenn er infolge eines im Exekutivdienst erlittenen Dienstunfalles nicht mehr in diesem Dienst verwendet werden kann,
-eine Exekutivdienstzulage von 861 S. Die Exekutivdienstzulage gebührt auch den Beamten des höheren Dienstes an Justizanstalten.
+§ 38. (1) Dem Beamten des rechtskundigen Dienstes bei den Bundespolizeibehörden und bei den Sicherheitsdirektionen gebührt,
+- 1. solange er im Exekutivdienst oder im wissenschaftlichen Dienst verwendet wird oder mit Aufgaben der Wirtschaftspolizei betraut ist,
+- 2. wenn er infolge eines in seinem Dienst erlittenen Dienstunfalles nicht mehr in diesem Dienst verwendet werden kann, eine Exekutivdienstzulage von 861 S. Die Exekutivdienstzulage gebührt auch den Beamten des Höheren Dienstes an Justizanstalten.
 (2) Von der Exekutivdienstzulage und dem der Exekutivdienstzulage entsprechenden Teil der Sonderzahlung ist der Pensionsbeitrag zu entrichten.
 
 ## § 38a
@@ -2088,7 +2087,7 @@ PT 3 1 1 237 2 471 3 707
 2 866 1 730 2 594
 3 617 989 1 358
 ---------------------------------------------------------------------
-PT 4 1 432 803 1 173
+PT 4 1 552 803 1 173
 ---------------------------------------------------------------------
 PT 5 1 247 370 495
 (2) Den Dienstzulagengruppen werden folgende Richtfunktionen
