@@ -55,6 +55,37 @@ Gegenstand des Tarifs
 (3) Abs. 2 gilt auch im Rechtsmittelverfahren, für die Kosten der im Instanzenzug untergeordneten Gerichte jedoch nur dann, wenn diese Kosten von dem Gericht höherer Instanz bestimmt werden. Wurden die Entscheidungen untergeordneter Gerichte im Instanzenzug ganz oder teilweise aufgehoben, so ist der neuen Entscheidung über die Hauptsache auch bei der Bestimmung der Kosten jener Gerichte, deren Entscheidungen aufgehoben worden sind, der zuletzt festgesetzte Streitwert zugrunde zu legen.
 (4) Abs. 3 gilt auch dann, wenn der nach § 6 für die Bewertung maßgebende Umrechnungskurs sich während des Instanzenzuges geändert hat.
 
+## § 12
+<!-- {"label":"§ 12","id":"NOR40016651","since":"1981-03-10","amended_by":"BGBl. Nr. 116/1981"} -->
+
+§ 12. (1) Bei Geltendmachung mehrerer Ansprüche in derselben Klage sind die Werte der Streitgegenstände zusammenzurechnen. Dasselbe gilt für die Dauer der Verbindung mehrerer Rechtsstreite und für die Verbindung von Klage und Widerklage zur gemeinsamen Verhandlung.
+(2) Wird über mehrere in derselben Klage erhobene Ansprüche getrennt verhandelt, so ist während der Dauer der Trennung für jede der getrennten Verhandlungen der entsprechende Teilwert maßgebend.
+(3) Eine Änderung in dem Wert des Streitgegenstandes infolge einer Änderung einer Klage, infolge einer Einschränkung des Klagebegehrens oder infolge einer teilweisen Erledigung des Streites ist für die der Wertänderung nachfolgenden Leistungen und, sofern die Änderung durch eine Parteierklärung bewirkt wird, auch schon für den betreffenden Schriftsatz zu berücksichtigen. Wird der Streitwert während einer Tagsatzung geändert, so ist die Änderung bereits für jene Stunde der Tagsatzung, in der die Änderung eintritt, zu berücksichtigen.
+(4) Wird das Klagebegehren auf Nebengebühren eingeschränkt, so sind folgende Streitwerte, jedoch nie mehr als die Hälfte des ursprünglichen Streitwertes, anzunehmen:
+a) in Streitigkeiten vor dem Gerichtshof, die vor dem
+Senat verhandelt werden, .......................... 20 000 S,
+b) in Streitigkeiten vor dem Gerichtshof, die vor dem
+Einzelrichter verhandelt werden, .................. 10 000 S,
+c) in Streitigkeiten vor dem Bezirksgericht .......... 2 000 S.
+Das gleiche gilt, wenn das Klagebegehren
+a) in Streitigkeiten vor dem Gerichtshof, die vor dem
+Senat verhandelt werden, auf weniger als .......... 20 000 S,
+b) in Streitigkeiten vor dem Gerichtshof, die vor dem
+Einzelrichter verhandelt werden, auf weniger als .. 10 000 S,
+c) in Streitigkeiten vor dem Bezirksgericht auf
+weniger als ....................................... 2 000 S
+eigeschränkt wird.
+
+## § 14
+<!-- {"label":"§ 14","id":"NOR40016653","since":"1981-03-10","amended_by":"BGBl. Nr. 116/1981"} -->
+
+§ 14. Läßt sich die Bemessungsgrundlage nicht nach den vorhergehenden Bestimmungen ermitteln, so sind folgende Werte zugrunde zu legen:
+a) in Rechtssachen vor dem Gerichtshof, die vom Senat
+zu entscheiden sind, .............................. 300 000 S,
+b) in Rechtssachen vor dem Gerichtshof, die vom
+Einzelrichter zu entscheiden sind, ................ 100 000 S,
+c) in Rechtssachen vor dem Bezirksgericht ............ 10 000 S.
+
 ## § 15
 <!-- {"label":"§ 15","id":"NOR40016654","since":"1969-07-01"} -->
 
