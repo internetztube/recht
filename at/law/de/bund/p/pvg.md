@@ -123,7 +123,7 @@ Dienststellenausschüsse
 - d) eine Unfallsanzeige;
 - e) die Versetzung eines Bediensteten in den Ruhestand, sofern sie gesetzlich vorgeschrieben ist;
 - f) die gewährten Belohnungen;
-- g) die beabsichtigte Ausschreibung einer Funktion oder eines Arbeitsplatzes nach § 5 des Ausschreibungsgesetzes 1989 (AusG), BGBl. Nr. 85, sowie der Wortlaut der Ausschreibung.
+- g) die beabsichtigte Ausschreibung einer Funktion oder eines Arbeitsplatzes nach § 5 des Ausschreibungsgesetzes 1989 (AusG), BGBl. Nr. 85, sowie der Wortlaut der Ausschreibung;
 Die Mitteilung hat in den Fällen der lit. a, b und e spätestens zwei Wochen vorher, in Dringlichkeitsfällen jedoch spätestens am Tage ihres Wirksamkeitsbeginnes zu erfolgen.
 (4) Weiters obliegt es dem Dienststellenausschuß:
 - a) Anregungen zu geben und Vorschläge zu erstatten, mit dem Ziele, zum allgemeinen Nutzen und im Interesse der Bediensteten den Dienstbetrieb zu fördern;
