@@ -13,60 +13,38 @@ language_status: "official"
 # Garantiegesetz 1977
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR12050948","since":"1990-05-01","amended_by":"BGBl. Nr. 254/1990"} -->
+<!-- {"label":"§ 1","id":"NOR12055246","since":"1996-08-01","amended_by":"BGBl. Nr. 424/1996"} -->
 
-**Abschnitt I**
-§ 1. (1) Der Bundesminister für Finanzen ist ermächtigt, zur Erleichterung der Finanzierung von Unternehmungen mit Sitz im Inland sich namens des Bundes zu verpflichten, die Finanzierungsgarantie-Gesellschaft mit beschränkter Haftung (im folgenden Gesellschaft genannt) nach Maßgabe dieses Bundesgesetzes schadlos zu halten, falls diese aus der Erfüllung ihrer Verbindlichkeiten auf Grund dieses Bundesgesetzes Zahlungen zu leisten hat, die nicht aus Mitteln der Deckungsrücklage gemäß § 2 Abs. 1 gedeckt werden können. Finanzierungen von Unternehmungen auf Grund dieses Bundesgesetzes können in Form von Krediten (Darlehen) oder durch Übernahme von Beteiligungen bestehen.
-(2) Der Bundesminister für Finanzen darf Verpflichtungen gemäß Abs. 1 nur bis zu einem jeweils ausstehenden Gesamtbetrag von 10 Mrd. S an Kapital zuzüglich Zinsen und Kosten und nur dann übernehmen, wenn
-- 1. die von der Gesellschaft zu übernehmenden Haftungen in Form von Garantien oder Ausfallbürgschaften (im folgenden Garantien genannt) zur Förderung der
-  - a) langfristigen Finanzierung von Investitionen einschließlich nicht aktivierungsfähiger Projektsaufwendungen und des damit verbundenen Betriebsmittelbedarfes; oder
-  - b) Finanzierung von Fertigungsüberleitungen; oder
-  - c) Finanzierung von Maßnahmen zum Schutze der Umwelt im Sinne des § 3 des Umweltfondsgesetzes, BGBl Nr. 567/1983, sofern die rechtsverbindliche zustimmende Erklärung des Umweltfonds über die Förderungswürdigkeit vorliegt; oder
-  - d) Verbesserung der Finanzierungsstruktur durch Beteiligungsfinanzierung, durch gegenüber den übrigen Gläubigern nachrangige Kreditfinanzierung oder durch sonstige langfristige Kreditfinanzierung
-dienen;
-- 2. auf Grund der von der Gesellschaft zu beurteilenden Vorschauen der wirtschaftlichen Verhältnisse des Unternehmens, zu dessen Gunsten die Garantie übernommen wird, erwarten lassen, daß die Verbindlichkeiten aus den garantierten Krediten (Darlehen) während der Laufzeit der Garantie vereinbarungsgemäß zurückgezahlt werden können oder die garantierte Beteiligung eine nachhaltige Verbesserung der Finanzierungsstruktur ergibt.
-- 3. sich die Finanzierung auf inländische industrielle oder gewerbliche Produktions- oder Forschungsunternehmungen sowie Unternehmungen der inländischen Fremdenverkehrs- oder Verkehrswirtschaft erstreckt.
-(3) Weiters darf der Bundesminister für Finanzen Verpflichtungen gemäß Abs. 1 nur dann übernehmen, wenn
-- 1. die von der Gesellschaft zu übernehmende Garantie
-  - a) 85 vH des Buchwertes des garantierten Rechtes zuzüglich anteiliger Zinsen und Kosten nicht übersteigt oder
-  - b) höchstens den vollen Buchwert des garantierten Rechtes zuzüglich anteiliger Zinsen und Kosten umfaßt, falls
-    - aa) der gewährte Kredit als Deckung für vom Kreditgeber auszugebende langfristige Teilschuldverschreibungen bestimmt oder es zufolge gesetzlicher Veranlagungsvorschriften beim Kreditgeber erforderlich ist, und sich der Kreditgeber, eine andere Bank oder eine Körperschaft des öffentlichen Rechtes verpflichtet, im Falle der Inanspruchnahme der Garantie die Gesellschaft nach Erfüllung der Garantieverpflichtung mit mindestens 15 vH des Ausfalls schadlos zu halten; oder
-    - bb) der gewährte Kredit der Finanzierung von Fertigungsüberleitungen dient; oder
-    - cc) der gewährte Kredit gegenüber den übrigen Gläubigern als nachrangig erklärt ist; oder
-    - dd) der gewährte Kredit der Finanzierung von Maßnahmen zum Schutze der Umwelt dient;
-- 2. die Gesamtlaufzeit der Garantie 20 Jahre nicht übersteigt;
-- 3. die Garantie auf Schillingwährung lautet und
-- 4. die von der Gesellschaft zu übernehmende Garantie im Einzelfall 2,5 Mill. S hinsichtlich der inländischen Fremdenverkehrswirtschaft 1 Mill. S nicht unterschreitet. Falls es die Übernahme der Garantie zur Verbesserung der Finanzstruktur erfordert oder die Garantie für Kredite zur Finanzierung von Fertigungsüberleitungen übernommen wird, können jedoch die genannten Betragsgrenzen auch unterschritten werden.
+Abschnitt I
+§ 1. (1) Der Bundesminister für Finanzen ist ermächtigt, sich namens des Bundes zu verpflichten, die Finanzierungsgarantie-Gesellschaft mit beschränkter Haftung (im folgenden Gesellschaft genannt) nach Maßgabe dieses Bundesgesetzes schadlos zu halten, falls diese aus der Erfüllung ihrer Verbindlichkeiten im Zusammenhang mit der Finanzierung von Unternehmen mit Sitz oder Betriebsstätte im Inland auf Grund dieses Bundesgesetzes Zahlungen zu leisten hat, die nicht aus Mitteln der Deckungsrücklage gemäß § 2 Abs. 1 gedeckt werden können. Finanzierungen von Unternehmen im Sinne dieses Bundesgesetzes können in Form von Eigenkapital oder von Fremdkapital erfolgen.
+(2) Der Bundesminister für Finanzen darf Verpflichtungen gemäß Abs. 1 nur bis zu einem jeweils ausstehenden Gesamtbetrag von 10 Milliarden Schilling an Kapital zuzüglich Zinsen und Kosten und nur dann übernehmen, wenn
+- 1. die von der Gesellschaft zu übernehmenden Garantien, Ausfallsbürgschaften oder sonstigen Sicherungsgeschäfte (im folgenden Garantien genannt) der Aufbringung von Eigenkapital oder zur langfristigen Finanzierung von
+  - a) Investitionen einschließlich nicht aktivierungsfähiger Projektaufwendungen und des damit verbundenen Betriebsmittelbedarfes oder
+  - b) Forschungs- und Entwicklungsprojekten oder Umweltschutz- oder Energieeinsparungsinvestitionen oder
+  - c) Verbesserungen der Finanzierungsstruktur durch Beteiligungsfinanzierung, durch gegenüber den übrigen Gläubigern nachrangige Kreditfinanzierung oder durch sonstige langfristige Kreditfinanzierung
+dienen,
+- 2. auf Grund der von der Gesellschaft zu beurteilenden Vorschauen die wirtschaftlichen Verhältnisse des Unternehmens, zu dessen Finanzierung die Garantie übernommen wird, erwarten lassen, daß das garantierte Eigenkapital werthaltig bleibt oder die garantierten Verbindlichkeiten während der Laufzeit der Garantie vereinbarungsgemäß erfüllt werden können, und
+- 3. die Gesamtlaufzeit der Garantie 20 Jahre nicht übersteigt.
+(3) Für die Übernahme der Garantien hat die Gesellschaft unter Beachtung der verfahrensmäßigen und inhaltlichen Vorschriften des europäischen Beihilfenkontrollrechtes Richtlinien zu erlassen, die der Zustimmung des Bundesministers für Finanzen bedürfen und insbesondere nachstehende Regelungen enthalten müssen:
+- 1. Festlegung des Kreises der begünstigten Unternehmen.
+- 2. Ausmaß und Ausgestaltung der von der Gesellschaft zu übernehmenden Garantien.
+- 3. Grundsätze der Festlegung von Garantieentgelten.
 (4) Die Garantie der Gesellschaft ist auf Grund der vom Bund übernommenen Verpflichtung der Haftung öffentlich-rechtlicher Körperschaften gleichzuhalten.
 
-## § 1a
-<!-- {"label":"§ 1a","id":"NOR12046655","since":"1981-08-01"} -->
-
-§ 1a. (1) Der Bundesminister für Finanzen ist ferner ermächtigt, sich namens des Bundes zu verpflichten, die Gesellschaft nach Maßgabe dieses Bundesgesetzes schadlos zu halten, falls diese im besonderen gesamtwirtschaftlichen Interesse die Einbringlichkeit von Forderungen von Unternehmungen mit Sitz im Inland (Garantienehmer) gegen Unternehmungen mit Sitz im Inland (Schuldner), über die ein Ausgleichs- oder Konkursverfahren eröffnet, dessen Eröffnung beantragt wurde oder bei denen nach Auffassung der Gesellschaft die Voraussetzungen für ein Insolvenzverfahren vorliegen, höchstens zu dem aushaftenden Betrag garantiert und diese aus der Erfüllung ihrer Verbindlichkeiten auf Grund dieses Bundesgesetzes Zahlungen zu leisten hat, die nicht aus Mitteln der Deckungsrücklage gemäß § 2 Abs. 1 gedeckt werden können. Die Gesellschaft kann Forderungen aus Eventualverbindlichkeiten in die Garantie einbeziehen.
-(2) Der Bundesminister für Finanzen darf die Verpflichtung gemäß Abs. 1 erst nach Anhörung des gemäß Abs. 4 eingerichteten Beirates und nur dann übernehmen, wenn
-- 1. die von der Gesellschaft nach Abs. 1 insgesamt übernommenen Garantien einen Betrag von 4 Mrd. S nicht übersteigen;
-- 2. die Garantie der Gesellschaft innerhalb einer Laufzeit von höchstens 25 Jahren durch Wertberichtigungen in vereinbarten Zeitabschnitten hinfällig wird;
-- 3. bei dem Garantienehmer auf die garantierte Forderung eingehende Leistung die Garantie der Gesellschaft sofort dergestalt vermindern, daß sich die Laufzeit der Garantie entsprechend verkürzt;
-- 4. die Garantie auf Schillingwährung lautet;
-- 5. die Garantie im Einzelfall 50 Mill. S nicht unterschreitet;
-- 6. auf Grund der von der Gesellschaft zu beurteilenden wirtschaftlichen und rechtlichen Verhältnisse des Garantienehmers zu erwarten ist, daß die garantierte Forderung während der Laufzeit der Garantie - unter Berücksichtigung der von Schuldnern oder Dritten zu erwartenden Leistungen - durch den Garantienehmer vereinbarungsgemäß wertberichtigt werden kann.
-(3) Der Garantienehmer hat den garantierten Teil der Forderung in der jeweiligen Höhe als Vermögen auszuweisen; wird die Garantie jedoch in längeren Zeiträumen als einem Jahr vermindert, können zwischenzeitlich Rückstellungen steuerwirksam bis zur Höhe des Betrages vorgenommen werden, um den die Garantie von einem Stichtag zum folgenden vermindert wird.
-(4) Beim Bundesministerium für Finanzen wird ein Beirat zur Beratung des Bundesministers für Finanzen bei der Ausübung seiner Kompetenzen gemäß § 1a eingerichtet. In diesen Beirat entsendet zwei Mitglieder der Bundesminister für Finanzen und je ein Mitglied jede der im Hauptausschuß des Nationalrates vertretenen Parteien. Der Vorsitzende und sein Stellvertreter werden von den Mitgliedern aus ihrer Mitte gewählt.
-
 ## § 1b
-<!-- {"label":"§ 1b","id":"NOR12051019","since":"1991-01-01","amended_by":"BGBl. Nr. 10/1991"} -->
+<!-- {"label":"§ 1b","id":"NOR12055247","since":"1996-08-01","amended_by":"BGBl. Nr. 424/1996"} -->
 
-§ 1b. (1) Zur Förderung der Finanzierung von Investitionen von besonderem gesamtwirtschaftlichen Interesse ist die Gesellschaft ermächtigt, nach Maßgabe der ihr vom Bund zur Verfügung gestellten Mittel Annuitäten-, Zinsen- und Kreditkostenzuschüsse oder sonstige Zuschüsse an nach dem 31. Dezember 1978 im Firmenbuch eingetragene Unternehmungen mit Sitz im Inland zu gewähren, wenn
+§ 1b. (1) Zur Förderung der Finanzierung von Investitionen von besonderem gesamtwirtschaftlichen Interesse ist die Gesellschaft unter Beachtung der verfahrensmäßigen und inhaltlichen Vorschriften des europäischen Beihilfenkontrollrechtes ermächtigt, nach Maßgabe der ihr vom Bund zur Verfügung gestellten Mittel Annuitäten-, Zinsen- und Kreditkostenzuschüsse oder sonstige Zuschüsse an Unternehmungen mit Sitz oder Betriebsstätte im Inland zu gewähren, wenn
 - 1. auf Grund der von der Gesellschaft zu beurteilenden Vorschauen nach angemessener Anlaufzeit eine nachhaltige Verbesserung der Ertragslage der Unternehmung erwartet werden kann und
 - 2. sich die Finanzierung auf inländische industrielle Produktions- oder Forschungsunternehmungen erstreckt.
-(2) Die Gesellschaft ist ferner ermächtigt, Finanzierungshilfen zur Durchführung der Sanierung von Unternehmungen mit Sitz im Inland zu leisten, soweit die Realisierung des Sanierungsvorhabens auf Grund des von der Gesellschaft zu beurteilenden Sanierungskonzeptes erwartet werden kann. Für die Zeit der Ausarbeitung dieses Sanierungskonzeptes kann die Gesellschaft Kosten für die Untersuchung der Sanierungsfähigkeit übernehmen und Finanzierungshilfen leisten, die vermeiden, daß das Unternehmen vor der Realisierung des Sanierungsvorhabens insolvent wird. Die Gesellschaft ist ferner ermächtigt, die Kosten für Konsulenten zu übernehmen, die für die Sanierung von Unternehmungen mit Sitz im Inland eingesetzt werden können, sowie die Kosten für Konsulenten gemäß § 12. Der Bundesminister für Finanzen stellt der Gesellschaft für diese Zwecke ab 1981 jährlich 75 Mill. S nicht rückzahlbarer Mittel zur Verfügung.
-(3) Die Gesellschaft ist ferner ermächtigt, zur Abwendung nachhaltiger Schädigung der Ertragskraft von Unternehmungen mit Sitz im Inland Forderungen gegen Unternehmungen mit Sitz im Inland, über die ein Ausgleichs- oder Konkursverfahren eröffnet, dessen Eröffnung beantragt wurde oder bei denen nach Auffassung der Gesellschaft die Voraussetzungen für ein Insolvenzverfahren vorliegen, höchstens zum aushaftenden Betrag bis zur Höhe von insgesamt 870 Mill. S im Zessionsweg unter Ausschluß der Haftung des Zedenten zu erwerben, wenn mit dem Zedenten vereinbart wurde, daß die Gesellschaft diesem den Gegenwert innerhalb eines Zeitraumes von 15 Jahren ohne Verrechnung von Zinsen abzustatten hat. Der Zedent hat den Gegenwert in der jeweils aushaftenden Höhe als Vermögen auszuweisen. Soweit die Abstattungen an den Zedenten nicht aus allfälligen Eingängen auf die Forderung geleistet werden können, hat die Gesellschaft die Forderung nach Maßgabe der Abstattung des Gegenwertes wertzuberichtigen. Der Bundesminister für Finanzen ist ermächtigt, sich namens des Bundes zu verpflichten, die Gesellschaft im Ausmaß der nach diesem Absatz vorzunehmenden Wertberichtigungen auf Grund der Bestimmungen dieses Bundesgesetzes schadlos zu halten.
-(4) Bei der Festlegung von Verfahrensgrundsätzen zur Abwicklung des Abs. 3 ist der gemäß § 1a Abs. 4 eingerichtete Beirat im Wege des Bundesministers für Finanzen anzuhören.
+(2) Die Gesellschaft ist ferner ermächtigt, Finanzierungshilfen zur Durchführung der Sanierung von Unternehmungen mit Sitz oder Betriebsstätte im Inland zu leisten, soweit die Realisierung des Sanierungsvorhabens auf Grund des von der Gesellschaft zu beurteilenden Sanierungskonzeptes erwartet werden kann. Für die Zeit der Ausarbeitung dieses Sanierungskonzeptes kann die Gesellschaft Kosten für die Untersuchung der Sanierungsfähigkeit übernehmen und Finanzierungshilfen leisten, die vermeiden, daß das Unternehmen vor der Realisierung des Sanierungsvorhabens insolvent wird. Die Gesellschaft ist ferner ermächtigt, die Kosten für Konsulenten zu übernehmen, die für die Sanierung von Unternehmungen mit Sitz im Inland eingesetzt werden können, sowie die Kosten für Konsulenten gemäß § 12. Für die Finanzierungshilfen hat die Gesellschaft unter Beachtung der verfahrensmäßigen und inhaltlichen Vorschriften des europäischen Beihilfenkontrollrechtes Richtlinien zu erlassen, die der Zustimmung des Bundesministers für Finanzen bedürfen. Der Bundesminister für Finanzen stellt der Gesellschaft für diese Zwecke nicht rückzahlbare Mittel zur Verfügung.
+(3) (Anm.: aufgehoben durch BGBl. Nr. 424/1996)
+(4) (Anm.: aufgehoben durch BGBl. Nr. 424/1996)
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR12050950","since":"1990-05-01","amended_by":"BGBl. Nr. 254/1990"} -->
+<!-- {"label":"§ 2","id":"NOR12055248","since":"1996-08-01"} -->
 
-§ 2. (1) Die Gesellschaft hat ein Konto für eine Deckungsrücklage einzurichten. Diesem Konto ist der jährliche Saldo aus Erträgen und Aufwendungen (ausschließlich der Dotierung der Wertberichtigungen gemäß § 1b Abs. 3) gutzuschreiben oder anzulasten; ferner sind die Rückflüsse auf aus den Garantien geleisteten Zahlungen und die Zahlungen des Bundes gemäß § 3 gutzuschreiben sowie die Zahlungen aus von der Gesellschaft übernommenen Garantien und die Wertberichtigungen gemäß § 1b Abs. 3 anzulasten.
+§ 2. (1) Die Gesellschaft hat ein Konto für eine Deckungsrücklage einzurichten. Diesem Konto ist der jährliche Saldo aus Erträgen und Aufwendungen gutzuschreiben oder anzulasten; ferner sind die Rückflüsse auf aus den Garantien geleisteten Zahlungen und die Zahlungen des Bundes gemäß § 3 gutzuschreiben sowie die Zahlungen aus von der Gesellschaft übernommenen Garantien anzulasten.
 (2) Zahlungen aus von der Gesellschaft übernommenen Garantien sind insoweit nicht dem Konto für eine Deckungsrücklage anzulasten, als diese Zahlungen durch Kreditoperationen gemäß § 6 finanziert werden.
 
 ## § 3
@@ -100,13 +78,13 @@ dienen;
 (4) Die prozentuelle Gesamtbelastung gemäß Abs. 3 lit. d ist der jährliche, dekursive Zinsfuß, der sich finanzmathematisch aus jenem Abzinsungsfaktor ableitet, zu dem sämtliche während der Kreditlaufzeit vertraglich bedungenen Zins- und Tilgungszahlungen auf den Barwert zum Zeitpunkt der Begebung abgezinst dem Nettoerlös aus der Kreditoperation entsprechen. Für die Beurteilung der Gesamtbelastung bei Kreditoperationen, bei welchen die Zinssätze variabel festgesetzt werden, ist für die vertragliche Laufzeit als Basis der Zinssatz für die erste Verzinsungsperiode, ermittelt zum Zeitpunkt der Vertragsunterzeichnung, heranzuziehen.
 
 ## § 7
-<!-- {"label":"§ 7","id":"NOR12053053","since":"1994-01-01","amended_by":"BGBl. Nr. 532/1993"} -->
+<!-- {"label":"§ 7","id":"NOR12055249","since":"1996-08-01","amended_by":"BGBl. Nr. 424/1996"} -->
 
 § 7. (1) Für die Übernahme von Verpflichtungen des Bundes gemäß §§ 1 bis 3 sowie 11 und der Haftung des Bundes gemäß § 6 ist kein Entgelt zu erheben.
 (2) Durch dieses Bundesgesetz unmittelbar veranlaßte Rechtsgeschäfte und Rechtsvorgänge sind von der Gesellschaftsteuer und von den Stempel- und Rechtsgebühren des Bundes befreit.
 (3) Grundbücherliche Eingaben und grundbücherliche Eintragungen zur pfandrechtlichen Sicherstellung der von der Gesellschaft garantierten Finanzierungen sind von Gerichtsgebühren befreit.
-(4) Die Gesellschaft ist soweit sie im Rahmen dieses Bundesgesetzes tätig ist von den bundesgesetzlich geregelten Abgaben vom Einkommen und vom Vermögen sowie von der Gewerbesteuer (Bundesgewerbesteuer) und den Kapitalverkehrsteuern befreit.
-(5) Die Gesellschaft ist von der Sonderabgabe für Kreditinstitute (Bundesgesetz, BGBl. Nr. 553/1980) befreit.
+(4) Die Gesellschaft ist soweit sie im Rahmen dieses Bundesgesetzes tätig ist von den bundesgesetzlich geregelten Abgaben vom Einkommen und vom Vermögen sowie von und den Kapitalverkehrsteuern befreit.
+(5) (Anm.: aufgehoben durch BGBl. Nr. 424/1996)
 
 ## § 7a
 <!-- {"label":"§ 7a","id":"NOR12046663","since":"1984-01-01"} -->
@@ -114,9 +92,9 @@ dienen;
 § 7a. Der Finanzprokuratur wird übertragen, die Gesellschaft gemäß dem Prokuraturgesetz, StGBl. Nr. 172/1945, vor allen Gerichten zu vertreten und auf deren Verlangen zu beraten. Unbeschadet dessen ist die Gesellschaft ermächtigt, sich von einer hiefür geeigneten physischen und juristischen Person vertreten und beraten zu lassen.
 
 ## § 8
-<!-- {"label":"§ 8","id":"NOR12046664","since":"1981-08-01","amended_by":"BGBl. Nr. 338/1981"} -->
+<!-- {"label":"§ 8","id":"NOR12055250","since":"1996-08-01","amended_by":"BGBl. Nr. 424/1996"} -->
 
-§ 8. Der Bundesminister für Finanzen wird ermächtigt, der Gesellschaft für die im § 1b Abs. 1 genannten Zwecke Zuschüsse zu gewähren. Die Höhe der entsprechenden Mittel wird durch Gesetz festgelegt. Die bisher für Zuschüsse gemäß § 1 Abs. 5 gesetzlich der Höhe nach bestimmten Mittel werden nun gemäß § 1b Abs. 1 vergeben.
+§ 8. Der Bundesminister für Finanzen wird ermächtigt, der Gesellschaft für die im § 1b Abs. 1 genannten Zwecke Zuschüsse zu gewähren. Die Höhe der entsprechenden Mittel wird durch Gesetz festgelegt.
 
 ## § 9
 <!-- {"label":"§ 9","id":"NOR12046665","since":"1977-07-01"} -->
@@ -133,23 +111,23 @@ Abschnitt II - Ost-West-Fonds
 § 10. Unter der Bezeichnung „Ost-West-Fonds'' wird für die Gesellschaft nach Maßgabe dieses Abschnittes ein weiterer Garantierahmen geschaffen. Die Gesellschaft hat bei ihrer Geschäftstätigkeit nach diesem Abschnitt ihrem Firmenwortlaut die Bezeichnung „Ost-West-Fonds'' beizufügen und die entsprechenden Garantien im Jahresabschluß gesondert auszuweisen.
 
 ## § 11
-<!-- {"label":"§ 11","id":"NOR12052287","since":"1993-04-21","amended_by":"BGBl. Nr. 255/1993"} -->
+<!-- {"label":"§ 11","id":"NOR12055251","since":"1996-08-01","amended_by":"BGBl. Nr. 424/1996"} -->
 
-§ 11. (1) Der Bundesminister für Finanzen ist ermächtigt, sich namens des Bundes zu verpflichten, die Gesellschaft nach Maßgabe dieses Bundesgesetzes schadlos zu halten, falls diese aus der Erfüllung ihrer Verbindlichkeiten auf Grund von Abschnitt II dieses Bundesgesetzes Zahlungen zu leisten hat, die nicht aus Mitteln der Deckungsrücklage gemäß § 2 Abs. 1 gedeckt werden können.
+§ 11. (1) Der Bundesminister für Finanzen ist ermächtigt, sich namens des Bundes zu verpflichten, die Gesellschaft nach Maßgabe dieses Bundesgesetzes schadlos zu halten, falls diese aus der Erfüllung ihrer Verbindlichkeiten aus Garantien, Ausfallsbürgschaften oder sonstigen Sicherungsgeschäften (im folgenden Garantien genannt) auf Grund von Abschnitt II dieses Bundesgesetzes Zahlungen zu leisten hat, die nicht aus Mitteln der Deckungsrücklage gemäß § 2 Abs. 1 gedeckt werden können.
 (2) Der Bundesminister für Finanzen darf Verpflichtungen gemäß Abs. 1 nur bis zu einem jeweils ausstehenden Gesamtbetrag von 10 Milliarden Schilling an Kapital zuzüglich Zinsen und Kosten und nur dann übernehmen, wenn
-- 1. die Gesellschaft gegenüber Unternehmen mit Sitz im Inland Garantien zur Deckung von wirtschaftlichen Risken im Zusammenhang mit Beteiligungen oder sonstigen Investitionen im Ausland übernimmt oder
-- 2. die Gesellschaft Garantien zur Förderung der langfristigen Finanzierung von Beteiligungen oder sonstigen Investitionen im Ausland von Unternehmen mit Sitz im Inland übernimmt.
+- 1. die Gesellschaft gegenüber Unternehmen mit Sitz oder Betriebsstätte im Inland Garantien zur Deckung von wirtschaftlichen Risken im Zusammenhang mit Beteiligungen oder sonstigen Investitionen im Ausland übernimmt oder
+- 2. die Gesellschaft Garantien zur Förderung der langfristigen Finanzierung von Beteiligungen oder sonstigen Investitionen im Ausland von Unternehmen mit Sitz oder Betriebsstätte im Inland übernimmt.
 (3) Garantien gemäß Abs. 2 dürfen nur dann übernommen werden, wenn auf Grund der von der Gesellschaft zu beurteilenden wirtschaftlichen Verhältnisse des Unternehmens, zu dessen Gunsten die Garantie übernommen wird, erwartet werden kann, daß die Beteiligung oder sonstige Investition im Ausland einen positiven Beitrag zur wirtschaftlichen Entwicklung des Unternehmens leistet und bei Garantieübernahme gemäß Abs. 2 Z 2 die Verbindlichkeiten aus den garantierten Finanzierungen vereinbarungsgemäß zurückgezahlt werden können.
-(4) Für die Übernahme der Garantien gemäß Abs. 2 hat die Gesellschaft Richtlinien zu erlassen, die der Zustimmung durch den Bundesminister für Finanzen bedürfen und insbesondere nachstehende Regelungen enthalten müssen:
+(4) Für die Übernahme der Garantien gemäß Abs. 2 hat die Gesellschaft unter Beachtung der verfahrensmäßigen und inhaltlichen Vorschriften des europäischen Beihilfenkontrollrechtes Richtlinien zu erlassen, die der Zustimmung durch den Bundesminister für Finanzen bedürfen und insbesondere nachstehende Regelungen enthalten müssen:
 - 1. Festlegung der Staaten, die als Standort der Beteiligungen oder sonstigen Investitionen in Betracht kommen;
 - 2. Festlegung des Kreises der begünstigten Unternehmen mit Sitz im Inland;
 - 3. Ausmaß und Ausgestaltung der von der Gesellschaft zu übernehmenden Garantien;
-- 4. Festlegung des von der Gesellschaft mit dem Garantienehmer zu vereinbarenden Garantieentgeltes.
+- 4. Grundsätze der Festlegung von Garantieentgelten.
 
 ## § 12
-<!-- {"label":"§ 12","id":"NOR12050956","since":"1990-05-01","amended_by":"BGBl. Nr. 254/1990"} -->
+<!-- {"label":"§ 12","id":"NOR12055252","since":"1996-08-01"} -->
 
-§ 12. Die Gesellschaft ist ermächtigt, im Rahmen der ihr gemäß § 1b Abs. 2 zur Verfügung gestellten Mittel die Kosten für Konsulenten zu übernehmen, die für die Projektsbeurteilung und Projektsbetreuung im Zusammenhang mit dem Erwerb von Beteiligungen oder sonstigen Investitionen im Ausland durch Unternehmungen mit Sitz im Inland eingesetzt werden können.
+§ 12. Die Gesellschaft ist ermächtigt, im Rahmen der ihr gemäß § 1b Abs. 2 zur Verfügung gestellten Mittel die Kosten für Konsulenten zu übernehmen, die für die Projektsbeurteilung und Projektsbetreuung im Zusammenhang mit dem Erwerb von Beteiligungen oder sonstigen Investitionen im Ausland durch Unternehmungen mit Sitz oder Betriebsstätte im Inland eingesetzt werden können.
 
 ## § 13
 <!-- {"label":"§ 13","id":"NOR12050957","since":"1990-05-01","amended_by":"BGBl. Nr. 254/1990"} -->
