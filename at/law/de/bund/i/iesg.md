@@ -12,6 +12,13 @@ language_status: "official"
 
 # Insolvenz-Entgeltsicherungsgesetz
 
+## § 9
+<!-- {"label":"§ 9","id":"NOR12098259","since":"1984-01-01","amended_by":"BGBl. Nr. 613/1983"} -->
+
+Widerruf und Rückforderung
+§ 9. (1) Sofern der Bezug von Insolvenz-Ausfallgeld oder einem Vorschuß darauf durch unwahre Angaben oder durch Verschweigung maßgebender Tatsachen herbeigeführt wurde oder der Empfänger erkennen mußte, daß die Zahlung nicht oder nicht in dieser Höhe gebührte, ist die zu Unrecht bezogene Leistung mit Bescheid zu widerrufen und rückzufordern.
+(2) Ausfertigungen der Bescheide nach Abs. 1 sind auch dem Arbeitgeber (ehemaligen Arbeitgeber), im Falle eines Konkursverfahrens dem Masseverwalter, und dem Insolvenz-Ausfallgeld-Fonds sowie der Finanzprokuratur zuzustellen.
+
 ## § 15
 <!-- {"label":"§ 15","id":"NOR12098266","since":"1978-01-01"} -->
 
