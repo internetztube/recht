@@ -293,13 +293,6 @@ Für Privatlehranstalten kann eine von den Bestimmungen des § 20 abweichende Re
 **Artikel V.**
 Auf Handlungslehrlinge im Sinne der Gewerbeordnung finden hinsichtlich des Urlaubes die Bestimmungen des Arbeiterurlaubsgesetzes vom 30. Juli 1919, St. G. Bl. Nr. 395, Anwendung.
 
-## Art. 6
-<!-- {"label":"Art. 6","id":"NOR12092417","since":"1921-07-01"} -->
-
-**Artikel VI.**
-(1) Nach Anhörung der Körperschaften, denen die Vertretung der in Betracht kommenden Interessen obliegt, kann unter Bedacht auf die Art des Unternehmens und die Bedürfnisse der Bevölkerung durch Verordnung bestimmt werden, daß die Vorschriften über die Sonntagsruhe und die achtstündige Arbeitszeit auf die im § 2 dieses Gesetzes angeführten Unternehmungen, soweit für diese nicht schon eine gesetzliche Regelung gilt, entsprechende Anwendung finden.
-(2) Die näheren Anordnungen über die Kompetenz und über die Befugnisse der Behörden zur Entgegennahme von Anzeigen und zur Ahndung von Zuwiderhandlungen, und zwar im Rahmen der Bestimmungen des § 133 Gew. O., sowie über die zulässigen Rechtsmittel sind durch Verordnung zu erlassen.
-
 ## Art. 7
 <!-- {"label":"Art. 7","id":"NOR12092418","since":"1921-07-01"} -->
 
