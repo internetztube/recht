@@ -239,26 +239,6 @@ vorweist.
 (3) Sofern mit der Behandlung Reise- oder Transportkosten verbunden sind, sind diese nach Maßgabe der Bestimmungen des § 35 zu ersetzen; bei Erkrankten unter 16 Jahren auch für eine Begleitperson.
 (4) (Anm.: Aufgehoben durch BGBl. Nr. 17/1992.)
 
-## § 41
-<!-- {"label":"§ 41","id":"NOR12131310","since":"1992-01-11"} -->
-
-§ 41. (Anm.: Aufgehoben durch BGBl. Nr. 17/1992.)
-
-## § 42
-<!-- {"label":"§ 42","id":"NOR12131311","since":"1992-01-11"} -->
-
-§ 42. (Anm.: Aufgehoben durch BGBl. Nr. 17/1992.)
-
-## § 43
-<!-- {"label":"§ 43","id":"NOR12131312","since":"1992-01-11"} -->
-
-§ 43. (Anm.: Aufgehoben durch BGBl. Nr. 17/1992.)
-
-## § 44
-<!-- {"label":"§ 44","id":"NOR12131313","since":"1992-01-11"} -->
-
-§ 44. (Anm.: Aufgehoben durch BGBl. Nr. 17/1992.)
-
 ## § 45
 <!-- {"label":"§ 45","id":"NOR12131314","since":"1992-01-11","amended_by":"BGBl. Nr. 17/1992"} -->
 
@@ -266,11 +246,6 @@ vorweist.
 (2) Die Träger der Sozialversicherung, die Krankenfürsorgeanstalten und die gesetzlichen Interessenvertretungen sind zur Erteilung der zur Vollziehung dieses Hauptstückes notwendigen Auskünfte verpflichtet.
 (3) Die Entscheidung auf Übernahme von Behandlungskosten obliegt dem Landeshauptmann. Gegen den Bescheid des Landeshauptmannes ist eine Berufung an den Bundesminister für Gesundheit, Sport und Konsumentenschutz zulässig.
 (4) Bescheide, mit denen entgegen diesem Hauptstück Behandlungskosten übernommen wurden, leiden an einem mit Nichtigkeit bedrohten Fehler (§ 68 Abs. 4 Z 4 AVG).
-
-## § 46
-<!-- {"label":"§ 46","id":"NOR12131315","since":"1992-01-11"} -->
-
-§ 46. (Anm.: Aufgehoben durch BGBl. Nr. 17/1992.)
 
 ## § 49
 <!-- {"label":"§ 49","id":"NOR12131318","since":"1992-01-11","amended_by":"BGBl. Nr. 17/1992"} -->
