@@ -19,13 +19,17 @@ language_status: "official"
 § 1. Die Allgemeinen Dienstvorschriften gelten für alle Soldaten. Für Soldaten, die dem Bundesheer auf Grund eines Dienstverhältnisses angehören, gelten die Allgemeinen Dienstvorschriften jedoch nur insoweit, als in den dienstrechtlichen Vorschriften nicht anderes bestimmt ist.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR12067007","since":"1998-01-16","amended_by":"BGBl. II Nr. 7/1998"} -->
+<!-- {"label":"§ 2","id":"NOR40017539","since":"2001-07-01","amended_by":"BGBl. II Nr. 134/2001"} -->
 
 **Begriffsbestimmungen**
 § 2. Im Sinne dieser Verordnung gelten als
 - 1. Soldat: jeder Angehörige des Präsenzstandes des Bundesheeres (§ 1 des Wehrgesetzes 1978);
 - 2. Dienst: alle Verrichtungen, die der Erfüllung der gesetzlichen Aufgaben des Bundesheeres dienen, einschließlich der Maßnahmen, welche die notwendigen Voraussetzungen für diese Aufgabenerfüllung bilden;
-- 3. Einsatz: Dienst in den Fällen des § 2 Abs. 1 des Wehrgesetzes 1978, einschließlich der Bereitstellung und des Anmarsches zu einem solchen Dienst, sowie Dienst bei voller Bereitschaft;
+- 3. Einsatz: Dienst
+  - a) zur unmittelbaren Gewährleistung der Unabhängigkeit nach außen sowie der Unverletzlichkeit und Einheit des Bundesgebietes mit militärischen Mitteln,
+  - b) im Rahmen von Assistenzeinsätzen oder Auslandseinsätzen,
+jeweils einschließlich der Bereitstellung und des Anmarsches zu einem solchen Dienst, und
+  - c) bei voller Bereitschaft;
 - 4. Befehle: alle von Vorgesetzten gegenüber Untergebenen getroffenen Anordnungen (Gebote und Verbote) zu einem bestimmten Verhalten;
 - 5. Vorgesetzter: wem auf Grund besonderer Anordnung (Gesetze, Verordnungen, Organisationsvorschriften, Dienstanweisungen und Befehle) das Recht der Befehlsgebung gegenüber jenen Soldaten zusteht, die auf Grund dieser Anordnung an seine Befehle gebunden sind (Untergebene);
 - 6. Ranghöherer: ein Soldat, der im Verhältnis zu einem anderen Soldaten einen höheren Dienstgrad führt; bei gleichem Dienstgrad der im Dienstgrad Ältere, bei gleichem Dienstgradalter der an Lebensjahren Ältere;
@@ -200,12 +204,12 @@ Weiterführung eines Wunsches
 (5) Wird ein Wunsch nicht oder nicht vollständig erfüllt, so hat der Soldat das Recht, seinen Wunsch dem Vorgesetzten vorzutragen, der dem nach Abs. 4 zur Erledigung Zuständigen unmittelbar übergeordnet ist. Eine Weiterführung dieses Wunsches ist nicht zulässig. Die Befugnisse des Soldatenvertreters und der Personalvertretung bleiben jedoch unberührt.
 
 ## § 12
-<!-- {"label":"§ 12","id":"NOR12060360","since":"1979-03-01"} -->
+<!-- {"label":"§ 12","id":"NOR40017540","since":"2001-07-01","amended_by":"BGBl. II Nr. 134/2001"} -->
 
 **Beschwerderecht**
 § 12. (1) Dem Soldaten steht das Recht zu, sich über ihn betreffende Mängel und Übelstände im militärischen Dienstbereich, insbesondere über erlittenes Unrecht oder Eingriffe in seine dienstlichen Befugnisse, mündlich oder schriftlich zu beschweren.
 Arten der Beschwerde
-(2) Die Mittel zur Ausübung des Beschwerderechtes sind die ordentliche und die außerordentliche Beschwerde. Die ordentliche Beschwerde ist an den zur Erledigung der Beschwerde zuständigen Vorgesetzten, die außerordentliche Beschwerde an die beim Bundesministerium für Landesverteidigung eingerichtete Beschwerdekommission in militärischen Angelegenheiten zu richten.
+(2) Die Mittel zur Ausübung des Beschwerderechtes sind die ordentliche und die außerordentliche Beschwerde. Die ordentliche Beschwerde ist an den zur Erledigung der Beschwerde zuständigen Vorgesetzten, die außerordentliche Beschwerde an die beim Bundesministerium für Landesverteidigung eingerichtete Beschwerdekommission in militärischen Angelegenheiten (Bundesheer-Beschwerdekommission) zu richten.
 Beschwerdeniederschrift
 (3) Über jede mündliche Beschwerde ist eine Niederschrift zu verfassen, die alle Beschwerdepunkte zu enthalten hat. Diese Niederschrift ist dem Beschwerdeführer vorzulesen und nach Aufnahme aller Einwände gegen ihre Richtigkeit vom Verfasser und vom Beschwerdeführer zu unterfertigen.
 Beschwerde mehrerer Soldaten aus gleichem Anlaß
@@ -241,7 +245,7 @@ Weiterführung der Beschwerde
 (7) Wird einer ordentlichen Beschwerde zur Gänze oder teilweise nicht entsprochen oder wird eine Beschwerde nicht rechtzeitig erledigt, so ist der Beschwerdeführer berechtigt, die Beschwerde spätestens am siebenten Tag nach Erhalt der Mitteilung (§ 12 Abs. 6) bzw. nach Ablauf der Frist zu ihrer Erledigung (§ 12 Abs. 5) zum nächsthöheren Vorgesetzten weiterzuführen. Der letzte Satz des Abs. 3 gilt sinngemäß. Die Weiterführung der ordentlichen Beschwerde ist nur bis zum Kommandanten des zuständigen Heereskörpers zulässig. Ist dieser jedoch als erster zur Erledigung der Beschwerde zuständig, so kann die ordentliche Beschwerde unter den im ersten Satz angeführten Voraussetzungen bis zu dem diesem Kommandanten übergeordneten Vorgesetzten weitergeführt werden. Dieser hat sie endgültig zu erledigen.
 
 ## § 14
-<!-- {"label":"§ 14","id":"NOR12060362","since":"1979-03-01"} -->
+<!-- {"label":"§ 14","id":"NOR40017541","since":"2001-07-01","amended_by":"BGBl. II Nr. 134/2001"} -->
 
 **Außerordentliche Beschwerde**
 Einbringen
@@ -251,6 +255,7 @@ Einbringen
 eingebracht werden.
 Weiterleitung
 (2) Eine nach Abs. 1 Z. 1 eingebrachte außerordentliche Beschwerde bzw. die Niederschrift über eine solche Beschwerde ist ohne Stellungnahme und Zwischenerledigung unverzüglich unter Ausschluß des Dienstweges an die Beschwerdekommission in militärischen Angelegenheiten weiterzuleiten.
+(3) Die außerordentliche Beschwerde ist vom Bundesminister für Landesverteidigung zu erledigen (§ 12 Abs. 5). Liegt eine Empfehlung der Beschwerdekommission in militärischen Angelegenheiten vor, so ist auf diese Bedacht zu nehmen.
 
 ## § 15
 <!-- {"label":"§ 15","id":"NOR12060363","since":"1979-03-01"} -->
@@ -396,13 +401,17 @@ Volle Bereitschaft
 (9) Bei Anordnung der vollen Bereitschaft haben sich alle Truppen in ihren Unterkünften zu jederzeitiger Verwendung zur Verfügung zu halten. Jeweils ein Drittel hat strenge Bereitschaft zu halten. Soldaten dürfen die Unterkunft einzeln und unbewaffnet nicht verlassen. Alle militärischen Objekte sind durch Wachen zu sichern. Streifen müssen mindestens die Stärke einer Schützengruppe haben.
 
 ## § 22
-<!-- {"label":"§ 22","id":"NOR12060370","since":"1979-03-01"} -->
+<!-- {"label":"§ 22","id":"NOR40017542","since":"2001-07-01","amended_by":"BGBl. II Nr. 134/2001"} -->
 
 **Wachdienst**
 Begriff
-§ 22. (1) Wachdienst ist Dienst, der auf Grund besonderen Auftrages (Wachauftrag) zum Schutz und zur Sicherung von Personen und Sachen verrichtet wird. Der Wachdienst ist von Soldaten als Wachkommandanten, Posten, Streifen, Bedeckungen oder Wachbereitschaften zu versehen (Wachen). Soweit Soldaten vom Tag oder Militärstreifen Aufgaben zum Schutz und zur Sicherung von Personen und Sachen wahrzunehmen haben, gelten sie ebenfalls als Wachen; auf sie sind die Bestimmungen über den Wachdienst entsprechend ihrer jeweiligen Verwendung sinngemäß anzuwenden.
+§ 22. (1) Der Wachdienst als Dienst zum Schutz und zur Sicherung bestimmter Personen und Sachen auf Grund eines Wachauftrages ist von Soldaten als Wachkommandanten oder Posten oder Streifen oder Bedeckungen oder Wachbereitschaften zu versehen (Wachen). Soweit Soldaten vom Tag oder Militärstreifen Aufgaben zum Schutz und zur Sicherung von Personen und Sachen wahrzunehmen haben, gelten sie ebenfalls als Wachen. Auf diese Soldaten sind die Bestimmungen über den Wachdienst entsprechend ihrer jeweiligen Verwendung anzuwenden.
 Wachauftrag
-(2) Der Wachauftrag hat die genaue Bezeichnung der Personen oder Sachen, die bewacht werden müssen, die Einteilung der Soldaten zum Wachdienst sowie besondere Anordnungen für diesen Dienst zu enthalten; er ist schriftlich festzulegen.
+(2) Der Wachauftrag hat zu enthalten
+- 1. die genaue Bezeichnung der zu bewachenden Personen oder Sachen,
+- 2. die Einteilung der Soldaten zum Wachdienst und
+- 3. allfällige besondere Anordnungen für den Wachdienst.
+Er ist, sofern dies aus militärischen Gründen erforderlich ist, schriftlich festzulegen.
 Arten
 (3) Der innere Wachdienst erstreckt sich auf die Bewachung der Kasernen, der in diesen befindlichen Unterkünfte und der den Kasernen nächstgelegenen militärischen Anlagen, der äußere Wachdienst auf alle sonstigen Bewachungen. Den inneren Wachdienst hat der zuständige Kasernkommandant, den äußeren der Kommandant zu verfügen, in dessen Dienstbereich die Bewachung fällt.
 Anordnungen der Wachen
@@ -421,8 +430,7 @@ Ablösung der Wache
 (10) Die Wache ist nach den jeweiligen militärischen Erfordernissen abzulösen. Die Ablösung ist unter Wahrung der Sicherheit der zu bewachenden Personen und Sachen durchzuführen.
 Allgemeine Pflichten der Wachen
 (11) Wachen haben ihren Dienst nach einsatzmäßigen Grundsätzen unter strikter Beachtung ihres Wachauftrages pflichtgetreu, wachsam und gewissenhaft zu erfüllen.
-Besondere Rechte der Wachen
-(12) Die Berechtigung der Wachen zur vorläufigen Verwahrung, Festnahme oder Anhaltung von Personen sowie zum Waffengebrauch richtet sich nach den gesetzlichen Bestimmungen.
+(Anm.: Abs. 12 aufgehoben durch BGBl. II Nr. 134/2001)
 
 ## § 23
 <!-- {"label":"§ 23","id":"NOR12060371","since":"1979-03-01"} -->
@@ -436,7 +444,7 @@ Verfehlungen von Wachsoldaten
 (3) Soldaten, die sich während des Wachdienstes einer Verfehlung schuldig machen, sind vom Wachkommandanten erst nach ihrem Einrücken vom Wachdienst der Bestrafung zuzuführen. Kann ein Soldat wegen Art und Schwere der Verfehlung nicht weiter im Wachdienst belassen werden, so hat der Wachkommandant zu veranlassen, daß der Soldat abgelöst wird.
 
 ## § 24
-<!-- {"label":"§ 24","id":"NOR12060372","since":"1979-03-01"} -->
+<!-- {"label":"§ 24","id":"NOR40017543","since":"2001-07-01","amended_by":"BGBl. II Nr. 134/2001"} -->
 
 **Posten**
 Verhalten
@@ -449,21 +457,7 @@ Ablösung
 Verhalten in Bedrängnis
 (5) Hat ein Posten eine dringende Meldung zu erstatten, insbesondere wenn ein unverzügliches Eingreifen der Wachbereitschaft erforderlich ist, wenn er erkrankt oder wenn er nicht zur gehörigen Zeit abgelöst wird, dann hat er mangels anderer Verständigungsmittel den nächsten Posten anzurufen, der die Nachricht in gleicher Weise zur Wachbereitschaft weiterzuleiten hat. Ist dies nicht möglich und erscheint ihm die Erfüllung des Wachauftrages gefährdet, so hat der Posten unter Beobachtung der nötigen Vorsicht mit hochangeschlagener Schußwaffe einen oder mehrere Alarmschüsse abzugeben.
 Torposten
-(6) Die zum Tordienst eingeteilten Posten haben den Personen- und Fahrzeugverkehr am Eingang der Kaserne zu überwachen. Sie haben alle die Kaserne betretenden oder sie verlassenden Personen zu überprüfen und Unbefugten das Passieren zu untersagen. Sofern es zur Durchsetzung dieses Verbotes oder zur Erfüllung ihrer sonstigen Aufgaben als Wache notwendig ist, haben sie bei Vorliegen der gesetzlichen Voraussetzungen von ihrem Recht zur vorläufigen Verwahrung, Festnahme oder Anhaltung, erforderlichenfalls auch von ihrer Waffe, Gebrauch zu machen.
-
-## § 25
-<!-- {"label":"§ 25","id":"NOR12060373","since":"1979-03-01"} -->
-
-**Stellen und Abfertigen fremder Personen**
-Stellen
-§ 25. (1) Posten dürfen niemanden so nahe an sich herankommen lassen, daß sie überfallen werden könnten. Sie dürfen in ihrem Wachbereich keine Zusammenrottung dulden. Nähert sich eine Person in verdächtiger Weise oder wird der Aufforderung umzukehren nicht Folge geleistet, so ist die Person zu stellen.
-(2) Das Stellen hat durch den Anruf „Halt! – Wer da?“ mit gesicherter Schußwaffe bei gehobener Mündung zu erfolgen.
-Abfertigen
-(3) Wird durch die Antwort der gestellten Person jeder Verdacht beseitigt, so ist diese mit dem Ruf „Weg frei!“ abzufertigen. Der Gestellte darf in diesem Fall seinen Weg fortsetzen, ist aber weiter zu beobachten.
-(4) Gibt der Angerufene jedoch keine oder eine ungenügende Antwort, so hat ihn der Posten unter Androhung der Festnahme und erforderlichenfalls des Waffengebrauches zur Umkehr aufzufordern.
-(5) Leistet die gestellte Person dieser Aufforderung keine Folge, so hat der Posten bei Vorliegen der gesetzlichen Voraussetzungen von seinem Recht zur vorläufigen Verwahrung, Festnahme oder Anhaltung, erforderlichenfalls auch von seiner Waffe, Gebrauch zu machen.
-Ausnahme
-(6) Die Abs. 1 bis 5 finden auf die zum Tordienst eingeteilten Posten keine Anwendung, solange sie Aufgaben nach § 24 Abs. 6 wahrnehmen.
+(6) Die zum Tordienst eingeteilten Posten haben den Personen- und Fahrzeugverkehr am Eingang der Kaserne zu überwachen.
 
 ## § 26
 <!-- {"label":"§ 26","id":"NOR12060374","since":"1979-03-01"} -->
@@ -479,10 +473,10 @@ Ausnahme
 § 27. Die Wachbereitschaft besteht aus jenen Soldaten der Wache, die nicht als Posten, Streife oder Bedeckung Wachdienst versehen. Die Soldaten der Wachbereitschaft haben sich in den Wachräumlichkeiten zur Übernahme des Dienstes als Posten, Streife oder Bedeckung sowie für besondere Fälle, in denen ihr Eingreifen zur Erfüllung des Wachauftrages erforderlich ist, bereit zu halten. § 24 Abs. 3 gilt sinngemäß.
 
 ## § 28
-<!-- {"label":"§ 28","id":"NOR12060376","since":"1979-03-01"} -->
+<!-- {"label":"§ 28","id":"NOR40017544","since":"2001-07-01","amended_by":"BGBl. II Nr. 134/2001"} -->
 
 **Einsatzbestimmung für den Wachdienst**
-§ 28. Im Einsatz, bei der Vorbereitung eines Einsatzes sowie bei einsatzähnlichen Übungen sind die Abs. 2, 5, 7, 8 und 9 des § 22, die Abs. 4 und 5 des § 24 sowie § 25 nur insoweit anzuwenden, als die Einhaltung dieser Bestimmungen mit dem Einsatz- oder Übungszweck vereinbar ist.
+§ 28. Im Einsatz, bei der Vorbereitung eines Einsatzes sowie bei einsatzähnlichen Übungen sind § 22 Abs. 2, 5 und 7 bis 9 sowie § 24 Abs. 4 und 5 nur insoweit anzuwenden, als die Einhaltung dieser Bestimmungen mit dem Einsatz- oder Übungszweck vereinbar ist.
 
 ## § 29
 <!-- {"label":"§ 29","id":"NOR12067015","since":"1998-01-16","amended_by":"BGBl. II Nr. 7/1998"} -->
