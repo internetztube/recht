@@ -480,14 +480,14 @@ Umkleideräume müssen nur dann vorhanden sein, wenn ein Wechsel der Bekleidung 
 - 2. Instandsetzungs-, Umbau-, Instandhaltungs-, Reinigungs- und Wartungsarbeiten nur von eigens hiezu befugten, speziell unterwiesenen Personen durchgeführt werden.
 
 ## § 37
-<!-- {"label":"§ 37","id":"NOR12117071","since":"2002-11-01"} -->
+<!-- {"label":"§ 37","id":"NOR40048793","since":"2003-12-31","amended_by":"BGBl. I Nr. 131/2003"} -->
 
 **Prüfung von Arbeitsmitteln**
 § 37. (1) Wenn es auf Grund der Art oder der Einsatzbedingungen für die Gewährleistung der Sicherheit und Gesundheit der Bediensteten erforderlich ist, müssen Arbeitsmittel vor der erstmaligen Inbetriebnahme, nach dem Aufbau an jedem neuen Einsatzort sowie nach größeren Instandsetzungen und wesentlichen Änderungen auf ihren ordnungsgemäßen Zustand, ihre korrekte Montage und ihre Stabilität überprüft werden (Abnahmeprüfungen). Dies gilt insbesondere für Krane, Aufzüge, Hebebühnen sowie bestimmte Zentrifugen und Hub- und Kipptore.
 (2) Arbeitsmittel, bei denen Abnahmeprüfungen durchzuführen sind, sind darüber hinaus in regelmäßigen Abständen auf ihren ordnungsgemäßen Zustand besonders zu überprüfen (wiederkehrende Prüfungen). Wiederkehrende Prüfungen sind weiters durchzuführen bei Arbeitsmitteln, die Belastungen und Einwirkungen ausgesetzt sind, durch die sie derart geschädigt werden können, daß dadurch entstehende Mängel des Arbeitsmittels zu gefährlichen Situationen für die Bediensteten führen können.
 (3) Arbeitsmittel, bei denen wiederkehrende Prüfungen durchzuführen sind, sind außerdem nach außergewöhnlichen Ereignissen, die schädigende Auswirkungen auf die Sicherheit des Arbeitsmittels haben können, auf ihren ordnungsgemäßen Zustand zu prüfen.
 (4) Abnahmeprüfungen, wiederkehrende Prüfungen und Prüfungen nach außergewöhnlichen Ereignissen dürfen nur durch geeignete fachkundige Personen durchgeführt werden.
-(5) Für Arbeitsmittel, bei denen Abnahmeprüfungen oder wiederkehrende Prüfungen durchzuführen sind, ist durch eine geeignete fachkundige Person auf der Grundlage einer Risikoanalyse und nach Maßgabe der vorgesehenen Einsatzbedingungen ein Plan für die Prüfung des Arbeitsmittels zu erstellen. Der Prüfplan hat zu enthalten:
+(5) Für Arbeitsmittel, bei denen Abnahmeprüfungen oder wiederkehrende Prüfungen durchzuführen sind, ist durch eine geeignete fachkundige Person auf der Grundlage einer Gefahrenanalyse und nach Maßgabe der vorgesehenen Einsatzbedingungen ein Plan für die Prüfung des Arbeitsmittels zu erstellen. Der Prüfplan hat zu enthalten:
 - 1. die Art, die Methode und die Häufigkeit der Prüfung,
 - 2. Kriterien zur Bewertung der Prüfung und die daraus zu ziehenden Schlußfolgerungen,
 - 3. Ereignisse, die eine außerordentliche Prüfung erforderlich machen und
@@ -1028,6 +1028,15 @@ Stunden.
 - 8. die Tätigkeit im Rahmen des Arbeitsschutzausschusses und
 - 9. die Dokumentation der Tätigkeit und der Ergebnisse von Untersuchungen sowie die Erstellung von Berichten und Programmen auf dem Gebiet des Gesundheitsschutzes und der Gesundheitsförderung.
 
+## § 78a
+<!-- {"label":"§ 78a","id":"NOR40048803","since":"2003-12-31","amended_by":"BGBl. I Nr. 131/2003"} -->
+
+**Sonstige Fachleute**
+§ 78a. (1) Der Dienstgeber hat den in der Präventionszeit beschäftigten sonstigen Fachleuten alle zur Erfüllung ihrer Aufgaben erforderlichen Informationen und Unterlagen zur Verfügung zu stellen. Die sonstigen Fachleute sind bei Anwendung ihrer Fachkunde selbständig und unabhängig.
+(2) Die Präventivfachkräfte, Personalvertreter und sonstigen Fachleute haben zusammenzuarbeiten.
+(3) § 80 Abs. 1 gilt auch für die sonstigen Fachleute. Die sonstigen Fachleute haben, sofern ihre Beschäftigung innerhalb der Präventionszeit ein Kalenderjahr nicht überschreitet, nach Beendigung ihrer Tätigkeit, ansonsten jährlich, dem Dienstgeber einen zusammenfassenden Bericht über ihre Tätigkeit samt Vorschlägen zur Verbesserung der Arbeitsbedingungen vorzulegen, der auch eine systematische Darstellung der Auswirkungen ihrer Tätigkeit zu enthalten hat. Im Übrigen gilt § 80 Abs. 3 zweiter bis vierter Satz.
+(4) Besteht in der Arbeitsstätte ein Arbeitsschutzausschuss (§ 84) und findet eine Sitzung des Ausschusses während der Beschäftigung sonstiger Fachleute innerhalb der Präventionszeit statt, sind sie der Sitzung beizuziehen und hat die Tagesordnung dieser Sitzung die Behandlung ihrer Berichte vorzusehen. Für diese gilt § 80 Abs. 2 zweiter Satz.
+
 ## § 79
 <!-- {"label":"§ 79","id":"NOR12117113","since":"1999-06-01"} -->
 
@@ -1179,58 +1188,30 @@ Stunden.
 (4) § 7 der Verordnung BGBl. Nr. 696/1976 gilt mit der Maßgabe, daß an die Stelle eines Bescheides des Arbeitsinspektorates die Entscheidung der vorgesetzten Dienststelle (Zentralstelle) nach Einholung einer Stellungnahme des zuständigen Arbeitsinspektorates oder auf dessen Anregung tritt.
 
 ## § 95
-<!-- {"label":"§ 95","id":"NOR12117129","since":"1999-06-01"} -->
+<!-- {"label":"§ 95","id":"NOR40048811","since":"2003-12-31","amended_by":"BGBl. I Nr. 131/2003"} -->
 
 **Allgemeine Übergangsbestimmungen für Arbeitsstätten**
 § 95. (1) Für Arbeitsstätten, die am 1. Jänner 1993 bereits genutzt wurden, sind in den Verordnungen zur Durchführung des 2. Abschnittes dieses Bundesgesetzes die erforderlichen Abweichungen und Anpassungsfristen festzulegen. In den Verordnungen ist insbesondere auch zu regeln, unter welchen Voraussetzungen für solche Arbeitsstätten die Bestimmungen der Verordnungen bei Änderungen oder Erweiterungen der Arbeitsstätte wirksam werden.
-(2) Bis zum Inkrafttreten einer Verordnung nach diesem Bundesgesetz zur Durchführung des 2. Abschnittes gelten für Arbeitsstätten, auf die dieses Bundesgesetz anzuwenden ist, die nachstehend angeführten Bestimmungen der Allgemeinen Dienstnehmerschutzverordnung (ADSV), BGBl. Nr. 265/1951 in der Fassung der Verordnungen BGBl. Nr. 32/1962, BGBl. Nr. 39/1974, BGBl. Nr. 117/1976 und BGBl. Nr. 696/1976 und der Kundmachung vom 9. Feber 1965, BGBl. Nr. 31, mit den angeführten Maßgaben als Bundesgesetz:
-- 1. Für Luftraum und Bodenfläche gilt § 2 ADSV.
-- 2. Für die lichte Raumhöhe gilt § 3, für Fußböden § 8, für die Beleuchtung § 11, für das Arbeitsklima § 14, für die Raumheizung § 18, für die Kühlung § 19, für Lagerräume § 5
-ADSV.
-- 3. Für Wände und Decken gilt § 9 ADSV. Für Arbeitsstätten, die erstmalig ab dem 1. Jänner 1993 genutzt werden, gilt § 9 ADSV mit der Maßgabe, daß durchsichtige oder lichtdurchlässige Wände, insbesondere Ganzglaswände, in Räumen oder im Bereich von Arbeitsplätzen und Verkehrswegen deutlich gekennzeichnet sein und aus Sicherheitswerkstoff bestehen oder so gegen die Arbeitsplätze und Verkehrswege abgeschirmt sein müssen, daß die Bediensteten nicht mit den Wänden in Berührung kommen und beim Zersplittern der Wände nicht verletzt werden können.
-- 4. Für die Belichtung gilt § 10 ADSV. § 22 Abs. 6 erster Satz zweiter Halbsatz dieses Bundesgesetzes gilt nicht für Arbeitsräume, die schon vor dem 1. Juni 1999 als solche genutzt wurden.
-- 5. Für Ausgänge gilt § 20 Abs. 1 bis 4 und Abs. 6 bis 8 ADSV mit der Maßgabe, daß durchsichtige Türen in Augenhöhe gekennzeichnet sein müssen. Für Arbeitsstätten, die erstmalig ab dem 1. Jänner 1993 genutzt werden, gelten diese Bestimmungen weiters mit der Maßgabe, daß, wenn bei durchsichtigen oder lichtdurchlässigen Flächen von Türen und Toren, die nicht aus Sicherheitsmaterial bestehen, zu befürchten ist, daß sich Bedienstete beim Zersplittern der Flächen verletzen können, diese Flächen gegen Eindrücken zu schützen sind; kraftbetätigte Türen und Tore müssen ohne Gefährdung der Bediensteten bewegt werden können; sie müssen mit gut erkennbaren und leicht zugänglichen Notschalteinrichtungen ausgestattet und auch von Hand zu öffnen sein, sofern sie sich bei Stromausfall nicht automatisch öffnen.
-- 6. Für Notausgänge gilt § 21 ADSV mit der Maßgabe, daß bei Ausgängen und Ausstiegen, die aus Betriebsrücksichten versperrt sein müssen, durch geeignete Vorkehrungen dafür zu sorgen ist, daß diese im Bedarfsfalle leicht und rasch geöffnet werden können. Notausgänge dürfen nicht mittels eines Schlüssels verschlossen werden. Türen von Notausgängen müssen sich nach außen öffnen. Türen von Notausgängen dürfen nicht so verschlossen werden, daß sie nicht leicht und unmittelbar von jeder Person geöffnet werden können, die sie im Notfall benutzen müßte. Schiebe- und Drehtüren sind als Nottüren nicht zulässig.
-- 7. Für Verkehrswege gilt § 22 ADSV. Für Arbeitsstätten, die erstmalig ab dem 1. Jänner 1993 genutzt werden, gilt § 22 ADSV mit der Maßgabe, daß die Begrenzungen der Verkehrswege gekennzeichnet sein müssen, soweit dies auf Grund der Nutzung und Einrichtung der Räume zum Schutz der Bediensteten erforderlich ist; Laderampen sind den Abmessungen der transportierten Lasten entsprechend auszulegen; Laderampen müssen mindestens einen Abgang haben; soweit es betriebstechnisch möglich ist, ist für längere Laderampen in jedem Endbereich ein Abgang anzubringen.
-- 8. Für Stiegen, Notstiegen, festverlegte Leitern und Steigeisen gelten die §§ 23 und 24 ADSV.
-- 9. § 12 ADSV gilt mit der Maßgabe, daß die Notbeleuchtung als Sicherheitsbeleuchtung im Sinne dieses Bundesgesetzes gilt.
-- 10. Für die Warnbeleuchtung gilt § 13 ADSV.
-- 11. Für die Lüftung in Arbeitsräumen gilt § 15 ADSV mit der Maßgabe, daß bei Verwendung einer lüftungstechnischen Anlage diese jederzeit funktionsfähig sein muß. Eine etwaige Störung muß durch eine Warneinrichtung angezeigt werden, wenn dies mit Rücksicht auf die Gesundheit der Bediensteten erforderlich ist. In anderen Räumen als Arbeitsräumen darf nur gearbeitet werden, wenn zumindest im unumgänglich notwendigen Ausmaß für Lüftungsmaßnahmen im Sinne des § 15 ADSV gesorgt ist. Für Arbeitsstätten, die erstmalig ab dem 1. Jänner 1993 genutzt werden, gilt § 15 ADSV weiters mit der Maßgabe, daß Ablagerungen und Verunreinigungen, die zu einer unmittelbaren Gesundheitsgefährdung der Bediensteten durch Verschmutzung der Raumluft führen könnten, rasch beseitigt werden müssen.
-- 12. Für Umwehrung und Abdeckung gilt § 25 ADSV. In sonstigen Räumen und auf Arbeitsstätten im Freien ist zumindest im unumgänglich notwendigen Ausmaß für Schutzmaßnahmen im Sinne des § 25 ADSV zu sorgen. Für Arbeitsstätten, die erstmalig ab dem 1. Jänner 1993 genutzt werden, gilt § 25 ADSV mit der Maßgabe, daß Fenster, Oberlichter und Lüftungsvorrichtungen sich von den Bediensteten sicher öffnen, schließen, verstellen und festlegen lassen müssen; sie dürfen nicht so angeordnet sein, daß sie in geöffnetem Zustand eine Gefahr für die Bediensteten darstellen; Fenster und Oberlichter müssen in Verbindung mit der Einrichtung konzipiert oder mit Vorrichtungen versehen sein, die es ermöglichen, sie ohne Gefährdung der die Reinigung durchführenden Bediensteten sowie der in den Gebäuden und um die Gebäude herum anwesenden Bediensteten zu reinigen; bei Laderampen müssen die Bediensteten nach Möglichkeit gegen Abstürzen gesichert sein.
-- 13. Für Lagerungen in Arbeitsstätten gelten die §§ 39 und 40 ADSV.
+(Anm.: Abs. 2 aufgehoben durch BGBl. I Nr. 131/2003)
 (3) Werden an Arbeitsstätten ab 1. Juni 1999 Änderungen, Erweiterungen oder Umgestaltungen vorgenommen, so sind die erforderlichen Maßnahmen zu treffen, damit diese Änderungen, Erweiterungen oder Umgestaltungen jenen Bestimmungen entsprechen, die für Arbeitsstätten, die erstmalig ab dem 1. Jänner 1993 genutzt werden, gelten.
 
-## § 96
-<!-- {"label":"§ 96","id":"NOR12117130","since":"1999-06-01"} -->
-
-**Brandschutz und Erste Hilfe**
-§ 96. (1) Bis zum Inkrafttreten einer Verordnung nach diesem Bundesgesetz, die den Brandschutz regelt, gelten die §§ 46 bis 50 ADSV als Bundesgesetz.
-(2) § 25 Abs. 4 erster Satz und § 25 Abs. 5 treten erst mit Inkrafttreten einer Verordnung nach diesem Bundesgesetz, die die Bestellung von Personen für die Brandbekämpfung und Evakuierung und die Brandschutzgruppe regelt, in Kraft.
-(3) Bis zum Inkrafttreten einer Verordnung nach diesem Bundesgesetz, die die Erste Hilfe regelt, gilt § 51 Abs. 1 bis Abs. 3 ADSV mit folgender Maßgabe als Bundesgesetz: In Arbeitsstätten bis zu vier Bediensteten soll eine Person für die erste Hilfeleistung ausgebildet sein; in Arbeitsstätten von 5 bis 20 Bediensteten muß mindestens eine Person für die erste Hilfeleistung ausgebildet sein. In Arbeitsstätten mit mehr als 20 Bediensteten oder erhöhtem Gefahrenpotential ist eine dem Umfang der Arbeitsstätte entsprechende Zahl von für die erste Hilfeleistung ausgebildeten Personen zu bestellen. Solche Helfer müssen während der Dienststunden jederzeit erreichbar sein. Für Arbeitsstätten, die am 1. Jänner 1993 bereits genutzt wurden, gilt anstelle des § 26 Abs. 4 erster Satz dieses Bundesgesetzes § 51 Abs. 5 ADSV.
-
 ## § 97
-<!-- {"label":"§ 97","id":"NOR12117131","since":"1999-06-01"} -->
+<!-- {"label":"§ 97","id":"NOR40048813","since":"2003-12-31"} -->
 
 **Sanitäre Vorkehrungen und Sozialeinrichtungen**
 § 97. (1) § 28 Abs. 3 tritt erst mit Inkrafttreten einer Verordnung nach diesem Bundesgesetz, die die Bereitschaftsräume regelt, in Kraft.
-(2) Bis zum Inkrafttreten einer Verordnung nach diesem Bundesgesetz, die die sanitären Vorkehrungen und die Sozialeinrichtungen in Arbeitsstätten regelt, gilt für das Trinkwasser § 52 ADSV, für Waschgelegenheiten § 53 Abs. 1, erster und zweiter Satz und Abs. 2 bis 4 ADSV, für Aborte § 54 Abs. 2 bis 5 ADSV, für Aufenthaltsräume § 56 Abs. 3 ADSV und für Wohnräume § 57 ADSV als Bundesgesetz.
+(Anm.: Abs. 2 aufgehoben durch BGBl. I Nr. 131/2003)
 
 ## § 98
-<!-- {"label":"§ 98","id":"NOR12117132","since":"1999-06-01"} -->
+<!-- {"label":"§ 98","id":"NOR40048814","since":"2003-12-31","amended_by":"BGBl. I Nr. 131/2003"} -->
 
 **Arbeitsmittel**
 § 98. (1) § 36 tritt erst mit Inkrafttreten einer Verordnung nach diesem Bundesgesetz, die eine Liste der gefährlichen Arbeitsmittel festlegt, in Kraft.
-(2) Bis zum Inkrafttreten einer Verordnung nach diesem Bundesgesetz zur Durchführung des 3. Abschnittes gelten für Arbeitsmittel im Sinne dieses Bundesgesetzes § 22 Abs. 6, 8, 9 und 10, § 27 Abs. 2 bis 4, § 29 Abs. 2 bis 8, § 30, § 31, § 32 samt Anhang 1 bis 4, § 33 Abs. 1 bis 8 und Abs. 10, §§ 34 bis 36, §§ 39 bis 47, §§ 58 bis 60 und § 62 Abs. 4 bis 10 der Allgemeinen Arbeitnehmerschutzverordnung (AAV), BGBl. Nr. 218/1983, als Bundesgesetz. § 29 Abs. 8 AAV gilt mit der Maßgabe, daß Bedienungsanleitungen als Betriebsanweisung gemäß § 14 dieses Bundesgesetzes gelten.
-(3) Bis zum Inkrafttreten einer Verordnung nach diesem Bundesgesetz über Sicherheits- und Gesundheitsanforderungen für Arbeitsmittel dürfen Maschinen und Geräte nur benutzt werden, wenn sie den nachstehend angeführten Bestimmungen entsprechen:
-- 1. § 4 Abs. 5 bis 9 und Abs. 11 bis 13, § 6 Abs. 1 und 2, § 9 Abs. 5, 6, 13 und 14, § 10 Abs. 2, 4, 5 und 6, § 12 und § 13 Abs. 1 der Allgemeinen Maschinen- und Geräte-Sicherheitsverordnung (AMGSV), BGBl. Nr. 219/1983, in der Fassung der Verordnungen BGBl. Nr. 575/1985, 667/1987 und 669/1989. § 6 Abs. 1 und § 10 Abs. 2 finden mit der Maßgabe Anwendung, daß Sicherheitsabstände nach § 5 als Sicherheitsabstände gemäß § 32 AAV gelten. § 12 ist mit der Maßgabe anzuwenden, daß Bedienungsanleitungen als Betriebsanweisung gemäß § 14 dieses Bundesgesetzes gelten.
-- 2. §§ 8 bis 61 der Maschinen-Schutzvorrichtungsverordnung, BGBl. Nr. 43/1961, zuletzt geändert durch die Verordnung BGBl. Nr. 219/1983.
-(4) Bis zum Inkrafttreten einer Verordnung nach diesem Bundesgesetz zur Durchführung des 3. Abschnittes gelten für Arbeitsmittel im Sinne dieses Bundesgesetzes folgende Bestimmungen der Allgemeinen Dienstnehmerschutzverordnung (ADSV), BGBl. Nr. 265/1951, zuletzt geändert durch die Verordnung BGBl. Nr. 290/1989, als Bundesgesetz weiter: § 80 (Sägen), § 81 (Hobel- und Fräsmaschinen), § 82 (Bohrmaschinen, Drehbänke, Gewindeschneid- und Gewindedrückmaschinen), § 84 (Pressen und Stanzen), § 85 (Hammer und Fallwerke), § 86 (Kompressorenanlagen), § 87 Abs. 8 (Preßluftwerkzeuge), § 89 (Dampftrocken- und Schlichtzylinder), § 90 (Zentrifugen), § 91 (Mangeln), § 93 Abs. 3 bis 6 (Krane, Winden und Flaschenzüge), § 94 (Hebebühnen), § 95 (Nahfördermittel), §§ 96 bis 103, § 104 Abs. 3 (Schienengebundene Transportmittel), § 105 Abs. 2 bis 7 sowie § 106 (Verkehr mit Fahrzeugen).
-(5) Bis zum Inkrafttreten einer Verordnung nach diesem Bundesgesetz, die Regelungen über die nachstehend angeführten Arbeitsmittel trifft, gelten weiters nach Maßgabe des Geltungsbereiches dieses Bundesgesetzes nachstehende Verordnungen, mit denen ÖNORMEN für verbindlich erklärt werden, als Bundesgesetz:
-- 1. die Verordnung über die Verbindlicherklärung von ÖNORMEN über Bauvorschriften für Krane und Windwerke sowie über Betriebs- und Wartungsvorschriften für Krane, BGBl. Nr. 505/1981,
-- 2. die Verordnung, mit der eine ÖNORM über Prüfvorschriften für Krane und Hebezeuge verbindlich erklärt wird, BGBl. Nr. 68/1985,
-- 3. die Verordnung über die Verbindlicherklärung einer ÖNORM für die Verwendung künstlicher Schleifkörper, BGBl. Nr. 506/1981, ausgenommen Punkt 2.2 der ÖNORM, und
-- 4. die Verordnung, mit der ÖNORMEN über Bolzensetzgeräte für verbindlich erklärt werden, BGBl. Nr. 290/1989, mit Ausnahme der §§ 4 bis 6.
-(6) § 37 Abs. 1 bis 5 tritt mit Inkrafttreten einer Verordnung nach diesem Bundesgesetz über die Prüfung von Arbeitsmitteln in Kraft. Soweit sich aus den in Abs. 2 bis 5 angeführten Bestimmungen nichts anderes ergibt, sind Abnahmeprüfungen und wiederkehrende Prüfungen von Ziviltechnikern des hiefür in Betracht kommenden Fachgebiets oder von fachkundigen Personen des Technischen Überwachungs-Vereins durchzuführen. Wiederkehrende Prüfungen von Arbeitsmitteln zum Heben und Tragen ausschließlich von Lasten und von sonstigen mechanischen Arbeitsmitteln können auch von sonstigen geeigneten, fachkundigen und hiezu berechtigten Personen durchgeführt werden.
+(2) Bis zum In-Kraft-Treten einer Verordnung nach diesem Bundesgesetz, die den entsprechenden Gegenstand regelt, gelten die §§ 41 Abs. 8, 59 und 60 der Allgemeinen Arbeitnehmerschutzverordnung (AAV), BGBl. Nr. 218/1983, als Bundesgesetz.
+(3) (Anm.: aufgehoben durch BGBl. I Nr. 131/2003)
+(4) (Anm.: aufgehoben durch BGBl. I Nr. 131/2003)
+(5) (Anm.: aufgehoben durch BGBl. I Nr. 131/2003)
+(6) § 37 Abs. 1 bis 5 tritt mit Inkrafttreten einer Verordnung nach diesem Bundesgesetz über die Prüfung von Arbeitsmitteln in Kraft.
 (7) Bis zum Inkrafttreten einer Verordnung nach diesem Bundesgesetz über Einbau, Wartung, Inbetriebnahme und Prüfung von Aufzügen in Dienststellen des Bundes gelten der § 2 Abs. 1 und 2, der III. Abschnitt und die §§ 27 und 28 der Aufzüge-Sicherheitsverordnung 1996 - ASV 1996, BGBl. Nr. 780, als Bundesgesetz.
 (8) Soweit die in Abs. 2 bis 5 angeführten Bestimmungen Vorschriften über die Konstruktion, den Bau und weitere Schutzmaßnahmen einschließlich der Mitlieferung von Beschreibungen und von Bedienungs- und Wartungsanleitungen enthalten, sind sie nicht anzuwenden auf Arbeitsmittel, für die die nachstehenden Vorschriften gelten. Diese Arbeitsmittel dürfen nur benutzt werden, wenn sie den Sicherheits- und Gesundheitsanforderungen der jeweils für sie geltenden nachstehend angeführten Rechtsvorschriften entsprechen. Die Verpflichtung des Dienstgebers zum Aushang von mitgelieferten Bedienungs- und Wartungsanleitungen wird hiedurch nicht berührt. Dies gilt für folgende Vorschriften:
 - 1. der II. Abschnitt der Aufzüge-Sicherheitsverordnung (ASV), BGBl. Nr. 4/1994, über das Inverkehrbringen und Ausstellen, oder der II. Abschnitt der Aufzüge-Sicherheitsverordnung 1996 - ASV 1996, BGBl. Nr. 780, über das Inverkehrbringen und Ausstellen,
@@ -1244,28 +1225,26 @@ ADSV.
 - 9. die Verordnung über die Aufstellung und den Betrieb von Dampfkesseln - ABV, BGBl. Nr. 353/1995.
 
 ## § 99
-<!-- {"label":"§ 99","id":"NOR40036295","since":"2002-11-01","amended_by":"BGBl. II Nr. 393/2002"} -->
+<!-- {"label":"§ 99","id":"NOR40048815","since":"2003-12-31","amended_by":"BGBl. I Nr. 131/2003"} -->
 
 **Allgemeine Übergangsbestimmungen betreffend Arbeitsstoffe**
 § 99. (1) § 41 Abs. 2 bis 6 tritt mit 1. Juli 1999 in Kraft. Die Umsetzung der in § 41 Abs. 2 bis 6 festgelegten Verpflichtungen muß spätestens mit 31. Dezember 2000 fertiggestellt sein. § 42 Abs. 6 tritt erst mit Inkrafttreten einer Verordnung nach diesem Bundesgesetz, die die Meldung von biologischen Arbeitsstoffen regelt, in Kraft.
 (2) § 44 Abs. 2 und 5 tritt erst mit Inkrafttreten einer Verordnung nach diesem Bundesgesetz, die die Kennzeichnung von gefährlichen Arbeitsstoffen regelt, in Kraft.
-(3) (Anm.: aufgehoben durch BGBl. II Nr. 393/2002)
+(3) (Anm.: aufgehoben durch BGBl. II Nr. 393/2002 und BGBl. I Nr. 131/2003)
 (4) § 46 tritt erst mit Inkrafttreten einer Verordnung nach diesem Bundesgesetz, die Messungen gemäß § 48 Abs. 1 Z 4 regelt, in Kraft.
-(5) Bis zum Inkrafttreten einer Verordnung nach diesem Bundesgesetz zur Durchführung des 4. Abschnittes gelten die nachstehend angeführten Bestimmungen der Allgemeinen Arbeitnehmerschutzverordnung (AAV) als Bundesgesetz: Für Schutzmaßnahmen gegen Gase, Dämpfe, Schwebstoffe und sonstige Beeinträchtigungen gilt § 16 Abs. 3 bis 11, für Arbeiten mit gesundheitsgefährdenden Arbeitsstoffen § 52 Abs. 3 bis 6, für Arbeiten mit infektiösen Arbeitsstoffen § 53 Abs. 1 bis 8, für Arbeiten mit brandgefährlichen und explosionsgefährlichen Arbeitsstoffen § 54 Abs. 2 bis 9, für den Ersatz und das Verbot von Arbeitsstoffen und Arbeitsverfahren und die Verwendungsbeschränkungen § 55 Abs. 2 bis 10 und für die Lagerung von besonderen Arbeitsstoffen § 65 AAV.
+(5) Bis zum Inkrafttreten einer Verordnung nach diesem Bundesgesetz zur Durchführung des 4. Abschnittes gelten die nachstehend angeführten Bestimmungen der Allgemeinen Arbeitnehmerschutzverordnung (AAV) als Bundesgesetz: Für Schutzmaßnahmen gegen Gase, Dämpfe, Schwebstoffe und sonstige Beeinträchtigungen gilt § 16 Abs. 3, 4, 5 erster Satz und Abs. 6 bis 11, für Arbeiten mit gesundheitsgefährdenden Arbeitsstoffen § 52 Abs. 3 bis 6, für Arbeiten mit brandgefährlichen und explosionsgefährlichen Arbeitsstoffen § 54 Abs. 2 bis 9, für den Ersatz und das Verbot von Arbeitsstoffen und Arbeitsverfahren und die Verwendungsbeschränkungen § 55 Abs. 2 bis 10 und für die Lagerung von besonderen Arbeitsstoffen § 65 AAV mit der Maßgabe, dass in Abs. 9 erster Satz die Wortfolge “oder infektiösen” entfällt.
 
 ## § 100
-<!-- {"label":"§ 100","id":"NOR12117134","since":"1999-06-01"} -->
+<!-- {"label":"§ 100","id":"NOR40048816","since":"2003-12-31","amended_by":"BGBl. I Nr. 131/2003"} -->
 
 **Gesundheitsüberwachung**
 § 100. (1) Die §§ 51 und 55 treten erst mit Inkrafttreten einer Verordnung nach diesem Bundesgesetz, die sonstige besondere Untersuchungen regelt, in Kraft.
 (2) Bis zum rechtsgültigen Abschluß eines Vertrages gemäß § 57 Abs. 4 sind auf den Kostenersatz gemäß § 57 Abs. 3 die bei der Versicherungsanstalt öffentlich Bediensteter jeweils geltenden Honorarsätze sinngemäß anzuwenden.
-(3) Bis zum Inkrafttreten einer Verordnung nach diesem Bundesgesetz, die Eignungsuntersuchungen, Folgeuntersuchungen und Untersuchungen bei Lärmeinwirkung regelt, gelten die §§ 49, 50 und 52 nach Maßgabe der folgenden Bestimmungen:
-- 1. Für Eignungsuntersuchungen, Folgeuntersuchungen und wiederkehrende Untersuchungen der Hörfähigkeit gelten § 2 Abs. 2 und 3, § 3 Abs. 1 bis 5 und 9, § 4 Abs. 1 letzter Satz, Abs. 2 erster bis dritter Satz und Abs. 3 sowie die Anlage der Verordnung über die gesundheitliche Eignung von Bediensteten für bestimmte Tätigkeiten, BGBl. Nr. 2/1985, als Bundesgesetz.
-- 2. Die Untersuchungen sind durch Ärzte durchzuführen, die gemäß § 8 Abs. 4 des Arbeitnehmerschutzgesetzes, BGBl. Nr. 234/1972, oder gemäß den §§ 56 oder 112 ASchG dazu ermächtigt wurden.
+(Anm.: Abs. 3 aufgehoben durch BGBl. I Nr. 131/2003)
 (4) Die Verordnung der Bundesregierung über den Schutz von Bundesbediensteten in Dienststellen des Bundes in Tropenländern (Tropentauglichkeitsverordnung), BGBl. Nr. 630/1983, gilt als Verordnung zu § 59 dieses Bundesgesetzes.
 
 ## § 101
-<!-- {"label":"§ 101","id":"NOR12117135","since":"1999-06-01"} -->
+<!-- {"label":"§ 101","id":"NOR40048817","since":"2003-12-31","amended_by":"BGBl. I Nr. 131/2003"} -->
 
 **Arbeitsvorgänge und Arbeitsplätze**
 § 101. (1) Auf den Nachweis der erforderlichen Fachkenntnisse gemäß § 62 Abs. 1 Z 2 ist § 113 ASchG anzuwenden.
@@ -1274,15 +1253,15 @@ ADSV.
 (4) § 71 Abs. 2 tritt erst mit Inkrafttreten einer Verordnung betreffend die Arbeitskleidung gemäß § 72 Z 6 in Kraft.
 (5) Darüber hinaus gelten die nachstehenden Bestimmungen der AAV als Bundesgesetz:
 - 1. § 48 Abs. 4 und 5 AAV bis zum Inkrafttreten einer Verordnung nach diesem Bundesgesetz, die in Durchführung des § 60 Arbeitsvorgänge regelt,
-- 2. § 49 AAV bis zum Inkrafttreten einer Verordnung nach diesem Bundesgesetz, die in Durchführung des § 61 Abs. 5 Regelungen über Sitze, Tische und Werkbänke trifft,
+- 2. § 49 AAV mit der Maßgabe, dass in Abs. 7 zweiter Halbsatz die Wortfolge “infektiösen” entfällt, bis zum Inkrafttreten einer Verordnung nach diesem Bundesgesetz, die in Durchführung des § 61 Abs. 5 Regelungen über Sitze, Tische und Werkbänke trifft,
 - 3. § 62 Abs. 1 bis 3 AAV bis zum Inkrafttreten einer Verordnung nach diesem Bundesgesetz, die in Durchführung des § 64 die Handhabung von Lasten regelt,
 - 4. § 17 Abs. 4 und § 51 Abs. 2 AAV bis zum Inkrafttreten einer Verordnung nach diesem Bundesgesetz, die in Durchführung des § 66 Erschütterungen regelt,
 - 5. § 16 Abs. 1 AAV bis zum Inkrafttreten einer Verordnung nach diesem Bundesgesetz, die § 66 Abs. 2 näher durchführt,
-- 6. §§ 66 bis 72 AAV bis zum Inkrafttreten einer Verordnung nach diesem Bundesgesetz über persönliche Schutzausrüstungen,
+- 6. §§ 66 bis 72 AAV mit der Maßgabe, dass in §§ 70 Abs. 1 erster Halbsatz und 71 Abs. 1 erster Halbsatz jeweils die Wortfolge “infektiöse,” entfällt, bis zum Inkrafttreten einer Verordnung nach diesem Bundesgesetz über persönliche Schutzausrüstungen,
 - 7. § 73 AAV bis zum Inkrafttreten einer Verordnung nach diesem Bundesgesetz, die in Durchführung des § 71 Abs. 1 die Arbeitskleidung regelt.
 
 ## § 102
-<!-- {"label":"§ 102","id":"NOR12117136","since":"1999-06-01"} -->
+<!-- {"label":"§ 102","id":"NOR40048819","since":"2003-12-31","amended_by":"BGBl. I Nr. 131/2003"} -->
 
 **Bestellung von Sicherheitsfachkräften und arbeitsmedizinischen**
 **Zentren sowie Einrichtung der Arbeitsschutzausschüsse**
@@ -1290,14 +1269,14 @@ ADSV.
 - 1. für Dienststellen (Dienststellenteile) mit einem hohen und mittleren Gefährdungspotential mit 1. Jänner 2000,
 - 2. für Dienststellen (Dienststellenteile) mit einem geringen Gefährdungspotential mit 1. Jänner 2001.
 (2) Bedienstete, die vor dem 1. Juni 1999 nachweislich als Sicherheitstechniker in einer Dienststelle des Bundes bestellt wurden und seither ununterbrochen als Sicherheitstechniker tätig waren, oder vor dem 1. Juni 1999 nachweislich mindestens drei Jahre als Sicherheitstechniker in einer Dienststelle des Bundes bestellt waren und einen Lehrgang für Sicherheitstechniker in der Dauer von mindestens zwei Wochen absolviert haben, dürfen ohne den gemäß § 73 Abs. 2 erforderlichen Nachweis der Fachkenntnisse als Sicherheitsfachkraft an Dienststellen des Bundes bestellt werden, wenn folgende Voraussetzungen vorliegen:
-- 1. Im Zeitpunkt der erstmaligen Beschäftigung als Sicherheitstechniker mußten diese Bediensteten zumindest jene Fachkenntnisse besitzen, die jenen entsprachen, die nach den hiefür zu diesem Zeitpunkt geltenden Rechtsvorschriften für die Verleihung der Standesbezeichnung „Ingenieur“ Voraussetzung waren.
+- 1. Im Zeitpunkt der erstmaligen Beschäftigung als Sicherheitstechniker mußten diese Bediensteten zumindest jene Fachkenntnisse besitzen, die jenen entsprachen, die nach den hiefür zu diesem Zeitpunkt geltenden Rechtsvorschriften für die Verleihung der Standesbezeichnung “Ingenieur” Voraussetzung waren.
 - 2. Ferner müssen diese Bediensteten das für ihre Tätigkeit notwendige Wissen auf dem Gebiet der Sicherheitstechnik sowie entsprechende Erfahrungen in Betrieben oder Bundesdienststellen und Kenntnisse über die Bundesbedienstetenschutzvorschriften besitzen.
 (3) Der Dienstgeber kann Bedienstete, die ein Drittel der Fachausbildung als Sicherheitsfachkraft absolviert haben, für einen Zeitraum von höchstens zwei Jahren als Sicherheitsfachkräfte bestellen, wenn sie seit mindestens drei Jahren in einer Dienststelle des Bundes beschäftigt sind.
 (4) Für die unter den Geltungsbereich dieses Bundesgesetzes fallenden Dienststellen (Dienststellenteile) tritt die Verpflichtung zur Bestellung eines arbeitsmedizinischen Zentrums nach Maßgabe der folgenden Bestimmungen in Kraft:
 - 1. für Dienststellen (Dienststellenteile) mit einem hohen und mittleren Gefährdungspotential mit 1. Juni 1999,
 - 2. für Dienststellen (Dienststellenteile) mit einem geringen Gefährdungspotential mit 1. Jänner 2000.
-(5) Die Verordnung der Bundesregierung über die Zuordnung von Dienststellen und Dienststellenteilen zu Gefahrenklassen (Gefahrenklassenverordnung), BGBl. Nr. 637/1995, gilt als Verordnung zu § 85 Z 2 dieses Bundesgesetzes, mit der Maßgabe, daß anstelle der Worte „höheres Gefährdungspotential“ die Worte „hohes Gefährdungspotential“ treten.
-(6) § 84 tritt erst mit Inkrafttreten einer Verordnung nach diesem Bundesgesetz, die den Arbeitsschutzausschuß regelt, in Kraft. Arbeitsschutzausschüsse müssen darüber hinaus frühestens mit dem Zeitpunkt der Verpflichtung zur Bestellung einer Sicherheitsfachkraft und eines arbeitsmedizinischen Zentrums für eine Dienststelle (Dienststellenteil) bestellt werden.
+(5) Die Verordnung der Bundesregierung über die Zuordnung von Dienststellen und Dienststellenteilen zu Gefahrenklassen (Gefahrenklassenverordnung), BGBl. Nr. 637/1995, gilt als Verordnung zu § 85 Z 2 dieses Bundesgesetzes, mit der Maßgabe, daß anstelle der Worte “höheres Gefährdungspotential” die Worte “hohes Gefährdungspotential” treten.
+(6) (Anm.: aufgehoben durch BGBl. I Nr. 131/2003)
 
 ## § 103
 <!-- {"label":"§ 103","id":"NOR12117137","since":"1999-06-01"} -->
@@ -1339,7 +1318,7 @@ ADSV.
 - 2. die auf Grund des Bundes-Bedienstetenschutzgesetzes erlassenen Verordnungen.
 
 ## § 107
-<!-- {"label":"§ 107","id":"NOR40020058","since":"2001-08-01","amended_by":"BGBl. I Nr. 87/2001"} -->
+<!-- {"label":"§ 107","id":"NOR40048822","since":"2003-12-31","amended_by":"BGBl. I Nr. 131/2003"} -->
 
 **Inkrafttreten**
 § 107. (1) (Verfassungsbestimmung) § 11 Abs. 2 und § 73 Abs. 3 treten mit 1. Juni 1999 in Kraft.
@@ -1347,6 +1326,11 @@ ADSV.
 (3) Verordnungen auf Grund dieses Bundesgesetzes können bereits vor dem in Abs. 1 und 2 genannten Zeitpunkt erlassen werden, sie treten aber frühestens mit diesem Zeitpunkt in Kraft.
 (4) § 56 Abs. 1 und 2, § 63 Abs. 1 Z 2 und 3, § 73 Abs. 1 Z 3 und Abs. 2, § 76 Abs. 2, § 90 Abs. 1 und 2, § 91 Abs. 4, § 92, § 99 Abs. 3 und § 108 Abs. 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 94/2000 treten mit 1. April 2000 in Kraft.
 (5) § 2 Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 87/2001 tritt mit 30. September 2001 in Kraft.
+(6) Es treten
+- 1. mit Ablauf des 31. Dezember 2003 außer Kraft: §§ 10 Abs. 2 zweiter Satz, 40 Abs. 6 Z 1, 2 und 5, 58 Abs. 3, 79 Abs. 3 sowie 85 Abs. 1 Z 3 und 4;
+- 2. mit 1. Jänner 2004 in Kraft: das Inhaltsverzeichnis zum
+- 7. Abschnitt, §§ 1 Abs. 3, 2 Abs. 2 und 12, 4 Abs. 2, 8 Abs. 2 Z 3 und 4 und Abs. 3, 10 Abs. 3, 14 Abs. 2 und 3, 15 Abs. 3, 30
+Abs. 2, 35 Abs. 1 Z 3, 4 und 5, Abs. 2, Abs. 4 Z 2 und 3 und Abs. 5, 40 Abs. 3 Z 1 und 2, Abs. 4 und 5, 41 Abs. 4 Z 1 und 2, 62 Abs. 5, 68 Abs. 6, 73 Abs. 1, 75 Abs. 1 bis 4 samt Überschrift, 77 Abs. 3 Z 1, 78 Abs. 1 bis 4 samt Überschrift, 80 Abs. 1 bis 3 und Abs. 4 Z 3, 84 samt Überschrift, 84a samt Überschrift, 86 Abs. 1, 87 Abs. 3, 89 Abs. 7 bis 9 (Anm.: richtig: § 89 Abs. 7), 101 Abs. 2, 104 Abs. 3 sowie 106 in der Fassung BGBl. I Nr. 131/2003.
 
 ## § 108
 <!-- {"label":"§ 108","id":"NOR40010285","since":"2000-04-01","amended_by":"BGBl. I Nr. 94/2000"} -->
