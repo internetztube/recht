@@ -122,7 +122,7 @@ Auszahlung
 <!-- {"label":"§ 10","id":"NOR12102961","since":"1987-01-01","amended_by":"BGBl. Nr. 237/1987"} -->
 
 § 10. (1) Die Vorrückung wird gehemmt
-- 1. durch eine bescheidmäßige Feststellung, daß der Beamte den von ihm zu erwartenden Arbeitserfolg trotz Ermahnung nicht aufgewiesen hat, vom Zeitpunkt der Rechtskraft dieses Bescheides an; die Dauer der Hemmung richtet sich nach der Anzahl der Kalenderjahre, für die diese bescheidmäßige Feststellung gilt;
+- 1. durch eine bescheidmäßige Feststellung, daß der Beamte den von ihm zu erwartenden Arbeitserfolg trotz Ermahnung nicht aufgewiesen hat, vom Zeitpunkt der Rechtskraft dieses Bescheides an; die Dauer der Hemmung richtet sich nach der Anzahl der Kalenderjahre, für die diese bescheidmäßige Feststellung gilt; der Rechtskraft der Feststellung ist die Endgültigkeit des Beurteilungsergebnisses im Sinne des § 87 Abs. 2 BDG 1979 gleichzuhalten;
 - 2. durch Nichtablegung einer für die dienstrechtliche Stellung des Beamten maßgebenden Prüfung innerhalb der hiefür festgesetzten Frist vom Zeitpunkt des fruchtlosen Ablaufes der Frist bis zum Nachholen der Prüfung; wird jedoch der Beamte wegen Nichtablegens der Prüfung in eine niedrigere Verwendungsgruppe überstellt, so gilt für diese Verwendungsgruppe die Hemmung als nicht eingetreten;
 - 3. durch Antritt eines Karenzurlaubes (Urlaubes gegen Entfall der Bezüge), soweit nicht gemäß § 75 des Beamten-Dienstrechtsgesetzes 1979, BGBl. Nr. 333, oder gemäß § 75 des Richterdienstgesetzes, BGBl. Nr. 305/1961, etwas anderes verfügt wurde; eine Hemmung tritt jedoch nicht ein, wenn der Karenzurlaub nach § 15 des Mutterschutzgesetzes 1979, BGBl. Nr. 221, gewährt worden ist.
 (2) Die Zeit der Hemmung ist für den Lauf der Vorrückungsfrist (§ 8 Abs. 1) nicht zu berücksichtigen.
@@ -443,7 +443,7 @@ Besoldung der im Ausland verwendeten Beamten
 Pensionsbeitrag
 § 22. (1) Der Beamte hat, soweit gesetzlich nicht anderes
 bestimmt ist, für jeden Kalendermonat seiner ruhegenußfähigen Bundesdienstzeit im voraus einen monatlichen Pensionsbeitrag zu entrichten.
-(2) Der Pensionsbeitrag beträgt 8,5 vH der Bemessungsgrundlage.
+(2) Der Pensionsbeitrag beträgt 9 vH der Bemessungsgrundlage.
 Diese besteht aus
 - 1. dem Gehalt,
 - 2. den als ruhegenußfähig erklärten Zulagen und
@@ -595,33 +595,24 @@ Gehalts- I E D C B A
 stufe I----------------------------------------------------------
 I Schilling
 ---------------------------------------------------------------------
-1 8 279 8 758 9 239 10 680 13 877
-2 8 411 8 975 9 527 11 039 -
-3 8 543 9 191 9 815 11 399 -
-4 8 675 9 407 10 103 11 759 -
-5 8 807 9 623 10 391 12 119 -
-6 8 939 9 838 10 680 12 489 -
-7 9 072 10 054 10 966 12 869 -
-8 9 203 10 271 11 256 - -
-9 9 335 10 488 11 543 - -
-10 9 467 10 703 11 831 - -
----------------------------------------------------------------------
-in der Dienstklasse III
----------------------------------------------------------------------
-I in der Verwendungsgruppe
-in der I----------------------------------------------------------
-Gehalts- I E D C B A
-stufe I----------------------------------------------------------
-I Schilling
----------------------------------------------------------------------
-11 9 600 10 920 12 119 - -
-12 9 732 11 134 12 414 - -
-13 9 862 11 351 - - -
-14 9 995 11 567 - - -
-15 10 127 11 784 - - -
-16 10 260 12 000 - - -
-17 10 391 12 581 - - -
-18 10 524 - - - -
+1 8 519 9 012 9 507 10 990 14 279
+2 8 655 9 235 9 803 11 359 -
+3 8 791 9 458 10 100 11 730 -
+4 8 927 9 680 10 396 12 100 -
+5 9 062 9 902 10 692 12 470 -
+6 9 198 10 123 10 990 12 851 -
+7 9 335 10 346 11 284 13 242 -
+8 9 470 10 569 11 582 - -
+9 9 606 10 792 11 878 - -
+10 9 742 11 013 12 174 - -
+11 9 878 11 237 12 470 - -
+12 10 014 11 457 12 774 - -
+13 10 148 11 680 - - -
+14 10 285 11 902 - - -
+15 10 421 12 126 - - -
+16 10 558 12 348 - - -
+17 10 692 12 946 - - -
+18 10 829 - - - -
 ---------------------------------------------------------------------
 I in der Dienstklasse
 in der I----------------------------------------------------------
@@ -629,15 +620,15 @@ Gehalts- I IV V VI VII VIII IX
 stufe I----------------------------------------------------------
 I Schilling
 ---------------------------------------------------------------------
-1 - - 20 251 24 874 33 908 48 702
-2 - 17 043 20 892 25 713 35 748 51 480
-3 13 195 17 686 21 530 26 548 37 588 54 258
-4 13 837 18 324 22 368 28 388 40 368 57 039
-5 14 476 18 966 23 206 30 227 43 143 59 816
-6 15 117 19 605 24 039 32 069 45 922 62 596
-7 15 758 20 251 24 874 33 908 48 702 -
-8 16 402 20 892 25 713 35 748 51 480 -
-9 17 043 21 530 26 548 37 588 - -
+1 - - 20 838 25 595 34 891 50 114
+2 - 17 537 21 498 26 459 36 785 52 973
+3 13 578 18 199 22 154 27 318 38 678 55 831
+4 14 238 18 855 23 017 29 211 41 539 58 693
+5 14 896 19 516 23 879 31 104 44 394 61 551
+6 15 555 20 174 24 736 32 999 47 254 64 411
+7 16 215 20 838 25 595 34 891 50 114 -
+8 16 878 21 498 26 459 36 785 52 973 -
+9 17 537 22 154 27 318 38 678 - -
 (4) Das Gehalt beginnt, soweit im folgenden nichts anderes bestimmt wird, mit der Gehaltsstufe 1. In der Dienstklasse IV beginnt das Gehalt in den Verwendungsgruppen D und C mit der Gehaltsstufe 3, in der Verwendungsgruppe B mit der Gehaltsstufe 4 und in der Verwendungsgruppe A mit der Gehaltsstufe 5. In der Dienstklasse V beginnt das Gehalt in den Verwendungsgruppen C und B mit der Gehaltsstufe 2 und in der Verwendungsgruppe A mit der Gehaltsstufe 3. In der Dienstklasse VI beginnt das Gehalt in der Verwendungsgruppe A mit der Gehaltsstufe 2. Wenn es besondere dienstliche Rücksichten geboten erscheinen lassen, kann dem Beamten bei der Anstellung durch Verfügung des Bundespräsidenten unmittelbar eine höhere Gehaltsstufe zuerkannt werden; Abs. 2 letzter Halbsatz ist auch in diesen Fällen anzuwenden.
 
 ## § 29
@@ -657,8 +648,8 @@ Verwaltungsdienstzulage
 ---------------------------------+-------------------------------
 in den Dienstklassen I Schilling
 ---------------------------------+-------------------------------
-III bis V I 1 219
-VI bis IX I 1 548
+III bis V I 1 254
+VI bis IX I 1 593
 (2) Die Verwaltungsdienstzulage gebührt nicht für Zeiträume, für die der Beamte gemäß § 85d Anspruch auf Heeresdienstzulage hat.
 
 ## § 30a
@@ -680,11 +671,11 @@ Verwendungszulage, Verwendungsabgeltung
 Pflegedienstzulage
 § 30b. (1) Beamten, die zur Ausübung von Tätigkeiten im Sinne des Krankenpflegegesetzes, BGBl. Nr. 102/1961, oder des Hebammengesetzes 1963, BGBl. Nr. 3/1964 (beide in der jeweils geltenden Fassung), berechtigt sind, gebührt für die Dauer der einschlägigen Verwendung eine ruhegenußfähige Pflegedienstzulage.
 (2) Die Pflegedienstzulage beträgt monatlich
-- 1. für Beamte der Sanitätshilfsdienste 420 S,
-- 2. für Beamte der medizinisch-technischen Dienste 1 102 S,
+- 1. für Beamte der Sanitätshilfsdienste 432 S,
+- 2. für Beamte der medizinisch-technischen Dienste 1 134 S,
 - 3. für Beamte des Krankenpflegefachdienstes und für Hebammen
-  - a) bis zur Gehaltsstufe 9 der Dienstklasse III 1 102 S,
-  - b) ab der Gehaltsstufe 10 der Dienstklasse III 1 325 S.
+  - a) bis zur Gehaltsstufe 9 der Dienstklasse III 1 134 S,
+  - b) ab der Gehaltsstufe 10 der Dienstklasse III 1 363 S.
 
 ## § 30c
 <!-- {"label":"§ 30c","id":"NOR12102969","since":"1987-01-01","amended_by":"BGBl. Nr. 237/1987"} -->
@@ -692,9 +683,9 @@ Pflegedienstzulage
 Pflegedienst-Chargenzulage
 § 30c. (1) Beamten des Krankenpflegefachdienstes, die zur Ausübung von Tätigkeiten im Sinne des Krankenpflegegesetzes in der jeweils geltenden Fassung berechtigt sind, gebührt für die Dauer der Ausübung einer der im Abs. 2 angeführten Funktionen zusätzlich zur Pflegedienstzulage eine ruhegenußfähige Pflegedienst-Chargenzulage.
 (2) Die Pflegedienst-Chargenzulage beträgt monatlich
-- 1. für Stationspfleger und Stationsschwestern 1 644 S,
-- 2. für Oberpfleger und Oberschwestern 2 116 S,
-- 3. für Pflegevorsteher und Oberinnen 2 587 S.
+- 1. für Stationspfleger und Stationsschwester 1 692 S,
+- 2. für Oberpfleger und Oberschwestern 2 177 S,
+- 3. für Pflegevorsteher und Oberinnen 2 662 S.
 
 ## § 31
 <!-- {"label":"§ 31","id":"NOR12098077","since":"1977-06-01","amended_by":"BGBl. Nr. 318/1977"} -->
@@ -743,7 +734,7 @@ Exekutivdienstzulage
 § 38. (1) Dem Beamten des rechtskundigen Dienstes bei den Bundespolizeibehörden gebührt,
 - 1. solange er im Exekutivdienst verwendet wird,
 - 2. wenn er infolge eines im Exekutivdienst erlittenen Dienstunfalles nicht mehr in diesem Dienst verwendet werden kann,
-eine Exekutivdienstzulage von 780 S. Die Exekutivdienstzulage gebührt auch den Beamten des höheren Dienstes an Justizanstalten.
+eine Exekutivdienstzulage von 803 S. Die Exekutivdienstzulage gebührt auch den Beamten des höheren Dienstes an Justizanstalten.
 (2) Von der Exekutivdienstzulage und dem der Exekutivdienstzulage entsprechenden Teil der Sonderzahlung ist der Pensionsbeitrag zu entrichten.
 
 ## § 38a
@@ -753,7 +744,7 @@ Omnibuslenkerzulage
 § 38a. (1) Dem Beamten des Mittleren Post- und Fernmeldedienstes gebührt,
 - 1. solange er ständig als Omnibuslenker verwendet wird,
 - 2. wenn er infolge eines im Omnibuslenkerdienst erlittenen Dienstunfalles nicht mehr in diesem Dienst verwendet werden kann,
-eine Omnibuslenkerzulage von 582 S.
+eine Omnibuslenkerzulage von 599 S.
 (2) Von der Omnibuslenkerzulage und dem der Omnibuslenkerzulage entsprechenden Teil der Sonderzahlung ist der Pensionsbeitrag zu entrichten.
 
 ## § 39
@@ -777,31 +768,24 @@ Gehalts- P 1 P 2 P 3 P 4 P 5
 stufe ----------------------------------------------------------
 Schilling
 ---------------------------------------------------------------------
-1 9 239 8 999 8 758 8 518 8 279
-2 9 527 9 239 8 975 8 687 8 411
-3 9 815 9 479 9 191 8 854 8 543
-4 10 103 9 719 9 407 9 023 8 675
-5 10 391 9 959 9 623 9 191 8 807
-6 10 680 10 200 9 838 9 358 8 939
-7 10 966 10 438 10 054 9 527 9 072
-8 11 256 10 680 10 271 9 695 9 203
-9 11 543 10 920 10 488 9 862 9 335
-10 11 831 11 158 10 703 10 031 9 467
-11 12 119 11 399 10 920 10 200 9 600
-12 12 414 11 640 11 134 10 367 9 732
-13 12 714 11 880 11 351 10 535 9 862
----------------------------------------------------------------------
-in der Verwendungsgruppe
-in der ----------------------------------------------------------
-Gehalts- P 1 P 2 P 3 P 4 P 5
-stufe ----------------------------------------------------------
-Schilling
----------------------------------------------------------------------
-14 13 026 12 119 11 567 10 703 9 995
-15 - 12 363 11 784 10 872 10 127
-16 - 12 614 12 000 11 039 10 260
-17 - 13 103 12 581 11 207 10 391
-18 - - - 11 376 10 524
+1 9 507 9 260 9 012 8 765 8 519
+2 9 803 9 507 9 235 8 939 8 655
+3 10 100 9 754 9 458 9 111 8 791
+4 10 396 10 001 9 680 9 285 8 927
+5 10 692 10 248 9 902 9 458 9 062
+6 10 990 10 496 10 123 9 629 9 198
+7 11 284 10 741 10 346 9 803 9 335
+8 11 582 10 990 10 569 9 976 9 470
+9 11 878 11 237 10 792 10 148 9 606
+10 12 174 11 482 11 013 10 322 9 742
+11 12 470 11 730 11 237 10 496 9 878
+12 12 774 11 978 11 457 10 668 10 014
+13 13 083 12 225 11 680 10 841 10 148
+14 13 404 12 470 11 902 11 013 10 285
+15 - 12 722 12 126 11 187 10 421
+16 - 12 980 12 348 11 359 10 558
+17 - 13 483 12 946 11 532 10 692
+18 - - - 11 706 10 829
 (4) Für das Gehalt der Dienstklasse IV sind die im § 28 Abs. 3 für diese Dienstklasse vorgesehenen Gehaltsstufen und Gehaltsansätze maßgebend.
 (5) Das Gehalt beginnt, soweit im folgenden nichts anderes bestimmt ist, mit der Gehaltsstufe 1. In der Dienstklasse IV beginnt das Gehalt mit der Gehaltsstufe 3. Wenn es besondere dienstliche Rücksichten geboten erscheinen lassen, kann dem Beamten bei der Anstellung durch Verfügung des Bundespräsidenten unmittelbar eine höhere Gehaltsstufe zuerkannt werden; hiebei ist nach Maßgabe der Bestimmungen über den Vorrückungsstichtag auf die bisherige Berufslaufbahn und die künftige Verwendung des Beamten Bedacht zu nehmen.
 
@@ -834,7 +818,9 @@ UNTERABSCHNITT B
 Staatsanwälte
 -------------
 Gehalt
-§ 42. (1) Der Gehalt des Staatsanwaltes wird durch die Gehaltsgruppe und in ihr durch die Gehaltsstufe bestimmt und beträgt
+§ 42. (1) Das Gehalt des Staatsanwaltes wird durch die
+Gehaltsgruppe und in ihr durch die Gehaltsstufe bestimmt und
+beträgt
 ---------------------------------------------------------------------
 in der Gehaltsgruppe
 in der -------------------------------------------------------
@@ -842,30 +828,23 @@ Gehalts- I II III
 stufe -------------------------------------------------------
 Schilling
 ---------------------------------------------------------------------
-1 16 646 - -
-2 18 678 - -
-3 20 712 - -
-4 22 748 - -
-5 24 781 - -
-6 26 815 - -
-7 28 851 - -
-8 30 884 31 053 -
-9 32 918 33 089 35 599
-10 34 951 35 122 37 634
-11 36 987 37 157 41 703
-12 39 021 39 192 47 806
-13 41 054 43 259 49 839
-----------------------------------------------------------------
-in der Gehaltsgruppe
-in der -----------------------------------------------------
-Gehalts- I II III
-stufe -----------------------------------------------------
-Schilling
-----------------------------------------------------------------
-14 43 089 47 327 51 873
-15 45 121 51 394 53 907
-16 47 156 53 430 55 942
-Der Gehalt des Leiters der Generalprokuratur beträgt 61 312 S.
+1 17 129 - -
+2 19 220 - -
+3 21 313 - -
+4 23 408 - -
+5 25 500 - -
+6 27 593 - -
+7 29 688 - -
+8 31 780 31 954 -
+9 33 873 34 049 36 631
+10 35 965 36 141 38 725
+11 38 060 38 235 42 912
+12 40 153 40 329 49 192
+13 42 245 44 514 51 284
+14 44 339 48 699 53 377
+15 46 430 52 884 55 470
+16 48 524 54 979 57 564
+Das Gehalt des Leiters der Generalprokuratur beträgt 63 090 S.
 (2) Es haben Anspruch auf ein Gehalt der
 - 1. Gehaltsgruppe I: Staatsanwälte, Erste Stellvertreter des Leiters einer Staatsanwaltschaft, Leiter einer Staatsanwaltschaft;
 - 2. Gehaltsgruppe II: Stellvertreter des Leiters einer Oberstaatsanwaltschaft, Erste Stellvertreter des Leiters einer Oberstaatsanwaltschaft, Leiter einer Oberstaatsanwaltschaft;
@@ -879,7 +858,7 @@ Der Gehalt des Leiters der Generalprokuratur beträgt 61 312 S.
 <!-- {"label":"§ 43","id":"NOR12102974","since":"1987-01-01","amended_by":"BGBl. Nr. 237/1987"} -->
 
 Dienstalterszulage
-§ 43. (1) Dem Staatsanwalt, der vier Jahre in der Gehaltsstufe 16 verbracht hat, gebührt eine ruhegenußfähige Dienstalterszulage von 3 067 S. Die §§ 8 und 10 sind sinngemäß anzuwenden.
+§ 43. (1) Dem Staatsanwalt, der vier Jahre in der Gehaltsstufe 16 verbracht hat, gebührt eine ruhegenußfähige Dienstalterszulage von 3 156 S. Die §§ 8 und 10 sind sinngemäß anzuwenden.
 (2) Für den Leiter der Generalprokuratur fällt die Dienstalterszulage mit dem Zeitpunkt an, in dem seine Dienstzeit, die gemäß § 42 Abs. 6 für die Vorrückung maßgebend ist, die für den Anfall der Dienstalterszulage gemäß Abs. 1 erforderliche Dauer erreicht.
 
 ## § 44
@@ -894,18 +873,18 @@ Dienstzulage
 
 Verwendungszulage
 § 45. (1) Eine ruhegenußfähige Verwendungszulage gebührt
-- 1. im Ausmaß von 7 284 S
+- 1. im Ausmaß von 7 495 S
   - a) dem Leiter einer Staatsanwaltschaft, die nicht unter Z 2 oder 3 angeführt ist und
   - b) dem Stellvertreter des Leiters der Oberstaatsanwaltschaft ab dem zweiten Jahr nach dem Anfall der Gehaltsstufe 13;
-- 2. im Ausmaß von 9 105 S
+- 2. im Ausmaß von 9 369 S
   - a) dem Leiter der Staatsanwaltschaft am Sitz eines Oberlandesgerichts, soweit sie nicht unter Z 3 angeführt ist, dem Leiter der Staatsanwaltschaft Klagenfurt sowie dem Leiter der Staatsanwaltschaft Salzburg und
   - b) dem Ersten Stellvertreter des Leiters der Oberstaatsanwaltschaft;
-- 3. im Ausmaß von 10 924 S
+- 3. im Ausmaß von 11 241 S
   - a) dem Leiter der Staatsanwaltschaft Wien,
   - b) dem Leiter der Oberstaatsanwaltschaft und
   - c) dem Stellvertreter des Leiters der Generalprokuratur;
-- 4. im Ausmaß von 12 747 S dem Ersten Stellvertreter des Leiters der Generalprokuratur;
-- 5. im Ausmaß von 14 568 S dem Leiter der Generalprokuratur.
+- 4. im Ausmaß von 13 117 S dem Ersten Stellvertreter des Leiters der Generalprokuratur;
+- 5. im Ausmaß von 14 990 S dem Leiter der Generalprokuratur.
 (2) Durch die Verwendungszulage gelten alle Mehrleistungen des Staatsanwaltes in zeitlicher und mengenmäßiger Hinsicht als abgegolten. Jeweils die Hälfte der Verwendungszulage gilt als Abgeltung für zeitliche Mehrleistungen.
 
 ## § 46
@@ -938,30 +917,21 @@ stufe I I schul)professoren
 --------------------------------------------------------
 I Schilling
 ---------------------------------------------------------------------
-1 23 672 31 394
-2 24 461 32 976
-3 25 248 34 558
-4 26 036 36 140
-5 26 826 38 244
-----------+-----------------------------------------------------
-I für
-+-------------------------+---------------------------
-in der I Außerordentliche I Ordentliche
-Gehalts- I Universitätsprofessoren I Universitäts(Hochschul)-
-stufe I I professoren
-+-------------------------+---------------------------
-I Schilling
-----------+-----------------------------------------------------
-6 28 230 40 367
-7 29 810 43 124
-8 31 394 45 885
-9 32 976 48 644
-10 34 558 51 407
-11 36 140 -
-12 38 244 -
-13 40 367 -
-14 43 124 -
-15 45 885 -
+1 24 358 32 304
+2 25 170 33 932
+3 25 980 35 560
+4 26 791 37 188
+5 27 604 39 353
+6 29 049 41 538
+7 30 674 44 375
+8 32 304 47 216
+9 33 932 50 055
+10 35 560 52 898
+11 37 188 -
+12 39 353 -
+13 41 538 -
+14 44 375 -
+15 47 216 -
 (4) Der Gehalt des Universitäts(Hochschul)professors beginnt, soweit im folgenden nichts anderes bestimmt wird, mit der Gehaltsstufe 1.
 (5) Wird ein Universitätsassistent zum außerordentlichen
 Universitätsprofessor ernannt, so gebühren ihm die Gehaltsstufe und
@@ -985,7 +955,7 @@ Vorrückung
 Dienstalterszulage
 § 50. (1) Dem Universitäts(Hochschul)assistenten gebührt eine Dienstalterszulage nach § 56 Abs. 1.
 (2) Dem außerordentlichen Universitätsprofessor oder ordentlichen Universitäts(Hochschul)professor, der als außerordentlicher Universitätsprofessor oder ordentlicher Universitäts(Hochschul)professor des Dienststandes vier Jahre in der höchsten Gehaltsstufe verbracht hat, gebührt eine ruhegenußfähige Dienstalterszulage.
-(3) Die Dienstalterszulage des außerordentlichen Universitätsprofessors gebührt im Ausmaß von eineinhalb Vorrückungsbeträgen, die Dienstalterszulage des ordentlichen Universitäts(Hochschul)professors beträgt 5 574 S.
+(3) Die Dienstalterszulage des außerordentlichen Universitätsprofessors gebührt im Ausmaß von eineinhalb Vorrückungsbeträgen, die Dienstalterszulage des ordentlichen Universitäts(Hochschul)professors beträgt 5 736 S.
 (4) Hat der Universitäts(Hochschul)professor im Zeitpunkt der Emeritierung mindestens zwei Jahre in der höchsten Gehaltsstufe verbracht, so gebührt ihm die Dienstalterszulage mit diesem Zeitpunkt im halben Ausmaß.
 (5) In den Fällen der Abs. 2 und 4 sind die Bestimmungen der §§ 8 und 10 sinngemäß anzuwenden.
 
@@ -1131,31 +1101,24 @@ Ge- L 3 L 2b 1 L 2b 2 L 2b 3 L 2a 1 L 2a 2 L 1 L PA
 halts- --------------------------------------------------------------
 stufe Schilling
 ---------------------------------------------------------------------
-1 10 319 11 513 12 371 12 836 12 706 13 697 - 17 153
-2 10 523 11 763 12 573 13 047 13 136 14 153 15 686 17 153
-3 10 724 12 010 12 773 13 257 13 564 14 611 16 280 17 153
-4 10 927 12 259 12 983 13 468 13 997 15 068 16 870 18 735
-5 11 130 12 517 13 193 13 677 14 424 15 524 17 725 20 316
-6 11 451 13 197 14 030 14 518 15 285 16 444 19 164 21 900
-7 11 943 13 886 14 873 15 360 16 178 17 559 20 605 23 481
-8 12 441 14 579 15 714 16 200 17 068 18 673 22 047 25 062
-9 12 965 15 271 16 556 17 043 18 098 19 964 23 484 26 645
-10 13 502 15 962 17 399 17 884 19 129 21 254 24 924 28 230
-11 14 042 16 652 18 240 18 722 20 160 22 544 26 364 29 810
-12 14 579 17 607 19 246 19 732 21 189 23 834 27 805 31 394
----------------------------------------------------------------------
-in in der Verwendungsgruppe
-der --------------------------------------------------------------
-Ge- L 3 L 2b 1 L 2b 2 L 2b 3 L 2a 1 L 2a 2 L 1 L PA
-halts- --------------------------------------------------------------
-stufe Schilling
----------------------------------------------------------------------
-13 15 116 18 560 20 252 20 738 22 223 25 124 29 244 32 976
-14 15 654 19 515 21 258 21 742 23 252 26 415 30 684 34 558
-15 16 402 20 468 22 267 22 752 24 282 27 704 32 125 36 140
-16 17 148 21 422 23 274 23 759 25 314 28 996 33 564 38 244
-17 17 896 22 374 24 277 24 763 26 345 30 288 35 010 40 349
-18 - - - - - - 37 009 42 455
+1 10 618 11 847 12 730 13 208 13 074 14 094 - 17 650
+2 10 828 12 104 12 938 13 425 13 517 14 563 16 141 17 650
+3 11 035 12 358 13 143 13 641 13 957 15 035 16 752 17 650
+4 11 244 12 615 13 360 13 859 14 403 15 505 17 359 19 278
+5 11 453 12 880 13 576 14 074 14 842 15 974 18 239 20 905
+6 11 783 13 580 14 437 14 939 15 728 16 921 19 720 22 535
+7 12 289 14 289 15 304 15 805 16 647 18 068 21 203 24 162
+8 12 802 15 002 16 170 16 670 17 563 19 215 22 686 25 789
+9 13 341 15 714 17 036 17 537 18 623 20 543 24 165 27 418
+10 13 894 16 425 17 904 18 403 19 684 21 870 25 647 29 049
+11 14 449 17 135 18 769 19 265 20 745 23 198 27 129 30 674
+12 15 002 18 118 19 804 20 304 21 803 24 525 28 611 32 304
+13 15 554 19 098 20 839 21 339 22 867 25 853 30 092 33 932
+14 16 108 20 081 21 874 22 373 23 926 27 181 31 574 35 560
+15 16 878 21 062 22 913 23 412 24 986 28 507 33 057 37 188
+16 17 645 22 043 23 949 24 448 26 048 29 837 34 537 39 353
+17 18 415 23 023 24 981 25 481 27 109 31 166 36 025 41 519
+18 - - - - - - 38 082 43 686
 (2) Das Gehalt des Lehrers beginnt, soweit im folgenden nicht anderes bestimmt wird, mit der Gehaltsstufe 1, in der Verwendungsgruppe L 1 jedoch mit der Gehaltsstufe 2. Wenn es jedoch besondere dienstliche Rücksichten geboten erscheinen lassen, kann dem Lehrer bei der Anstellung als Lehrer durch Verfügung des Bundespräsidenten unmittelbar eine höhere Gehaltsstufe zuerkannt werden; hiebei ist nach Maßgabe der Bestimmungen über den Vorrückungsstichtag auf die bisherige Berufslaufbahn und auf die künftige Verwendung des Lehrers Bedacht zu nehmen.
 (3) § 10 Abs. 1 Z 1 und § 10 Abs. 3 sind auf Lehrer mit der Abweichung anzuwenden, daß an die Stelle des Kalenderjahres das Schuljahr tritt. Als Schuljahr gilt der Zeitraum vom 1. September bis zum 31. August.
 
@@ -1164,7 +1127,7 @@ stufe Schilling
 
 Dienstalterszulage
 § 56. (1) Dem Lehrer, der vier Jahre in der höchsten Gehaltsstufe verbracht hat, gebührt eine ruhegenußfähige Dienstalterszulage im Ausmaß von eineinhalb Vorrückungsbeträgen. Die §§ 8 und 10 sind sinngemäß anzuwenden.
-(2) Für Lehrer der Verwendungsgruppen L 2b 3 und L 2b 2 beträgt die Dienstalterszulage abweichend vom Abs. 1 jedoch 2 438 S.
+(2) Für Lehrer der Verwendungsgruppen L 2b 3 und L 2b 2 beträgt die Dienstalterszulage abweichend vom Abs. 1 jedoch 2 509 S.
 
 ## § 57
 <!-- {"label":"§ 57","id":"NOR12102980","since":"1987-01-01","amended_by":"BGBl. Nr. 237/1987"} -->
@@ -1172,7 +1135,7 @@ Dienstalterszulage
 Dienstzulagen
 § 57. (1) Den Leitern von Unterrichtsanstalten (mit Ausnahme der Pädagogischen Institute) gebührt eine Dienstzulage, die durch die Verwendungsgruppe, die Dienstzulagengruppe und die Gehaltsstufe bestimmt wird. Die Dienstzulagengruppe richtet sich nach Bedeutung und Umfang der Anstalt. Die Einreihung der Anstalten in die Dienstzulagengruppen ist vom zuständigen Bundesminister im Einvernehmen mit dem Bundeskanzler durch Verordnung festzusetzen.
 (2) Die Dienstzulage beträgt
-- a) für Leiter der Verwendungsgruppe L PA
+a) für Leiter der Verwendungsgruppe L PA
 ---------------+-------------------------------+---------------------
 I in den Gehaltsstufen I
 in der I-------------+-----------------I ab der
@@ -1180,12 +1143,12 @@ Dienstzulagen- I 1 bis 8 I 9 bis 12 I Gehaltsstufe 13
 gruppe I-------------+-----------------+---------------------
 I Schilling
 ---------------+-----------------------------------------------------
-I 6 626 7 082 7 517
-II 5 963 6 377 6 766
-III 5 297 5 665 6 015
-IV 4 634 4 956 5 269
-V 3 975 4 245 4 505
-- b) für Leiter der Verwendungsgruppe L 1
+I 6 818 7 287 7 735
+II 6 136 6 562 6 962
+III 5 451 5 829 6 189
+IV 4 768 5 100 5 422
+V 4 090 4 368 4 636
+b) für Leiter der Verwendungsgruppe L 1
 ---------------+-------------------------------+---------------------
 I in den Gehaltsstufen I
 in der I------------+------------------I ab der
@@ -1193,12 +1156,12 @@ Dienstzulagen- I 2 bis 9 I 10 bis 13 I Gehaltsstufe 14
 gruppe I------------+------------------+---------------------
 I Schilling
 ---------------+-----------------------------------------------------
-I 5 523 5 904 6 265
-II 4 970 5 316 5 640
-III 4 416 4 728 5 013
-IV 3 861 4 130 4 391
-V 3 314 3 539 3 758
-- c) für Leiter der Verwendungsgruppen L 2a 2, L 2b 3 und L 2b 2
+I 5 683 6 075 6 447
+II 5 114 5 470 5 804
+III 4 544 4 865 5 158
+IV 3 973 4 250 4 518
+V 3 410 3 642 3 867
+c) für Leiter der Verwendungsgruppe L 2 a 2, L 2 b 3 und L 2 b 2
 ---------------+-------------------------------+---------------------
 I in den Gehaltsstufen I
 in der I-------------+-----------------I ab der
@@ -1206,12 +1169,12 @@ Dienstzulagen- I 1 bis 8 I 9 bis 12 I Gehaltsstufe 13
 gruppe I-------------+-----------------+---------------------
 I Schilling
 ---------------+-----------------------------------------------------
-I 2 701 2 922 3 145
-II 2 215 2 391 2 572
-III 1 780 1 914 2 049
-IV 1 488 1 596 1 706
-V 1 241 1 331 1 423
-- d) für Leiter der Verwendungsgruppen L 2a 1 und L 2b 1
+I 2 779 3 007 3 236
+II 2 279 2 460 2 647
+III 1 832 1 970 2 108
+IV 1 531 1 642 1 755
+V 1 277 1 370 1 464
+d) für Leiter der Verwendungsgruppe L 2 a 1 und L 2 b 1
 ---------------+-------------------------------+---------------------
 I in den Gehaltsstufen I
 in der I-------------+-----------------I ab der
@@ -1220,11 +1183,12 @@ gruppe I-------------+-----------------+---------------------
 I Schilling
 ---------------+-----------------------------------------------------
 I 2 103 2 297 2 472
-II 1 775 1 924 2 053
-III 1 483 1 600 1 708
-IV 1 236 1 341 1 423
-V 889 959 1 024
-- e) für Leiter der Verwendungsgruppe L 3
+I 2 164 2 364 2 544
+II 1 826 1 980 2 113
+III 1 526 1 646 1 758
+IV 1 272 1 380 1 464
+V 915 987 1 054
+e) für Leiter der Verwendungsgruppe L 3
 ---------------+-------------------------------+---------------------
 I in den Gehaltsstufen I
 in der I------------+------------------I ab der
@@ -1232,12 +1196,12 @@ Dienstzulagen- I 1 bis 10 I 11 bis 15 I Gehaltsstufe 16
 gruppe I------------+------------------+---------------------
 I Schilling
 ---------------+-----------------------------------------------------
-I 1 666 1 701 1 812
-II 1 236 1 278 1 372
-III 1 157 1 185 1 256
-IV 832 854 908
-V 581 593 624
-VI 404 426 462
+I 1 714 1 750 1 865
+II 1 272 1 315 1 412
+III 1 191 1 219 1 292
+IV 856 879 934
+V 598 610 642
+VI 416 438 475
 (3) Die Dienstzulage der Leiter der Verwendungsgruppe L 1 erhöht sich nach sechsjähriger Ausübung der Funktion um 15 vH, nach zehnjähriger Ausübung der Funktion um 25 vH und nach vierzehnjähriger Ausübung der Funktion um 40 vH. In die Zeit der Ausübung der Funktion sind Zeiträume einer Betrauung mit der Leitung von Unterrichtsanstalten oder der pädagogischen Leitung einer Expositur zur Gänze und Zeiträume der Ausübung einer Funktion, für die eine Dienstzulage gemäß § 58 Abs. 1 gebührt, zu zwei Dritteln einzurechnen.
 (4) Die Dienstzulage der Leiter der Verwendungsgruppe L 2 erhöht sich nach achtjähriger Ausübung der Funktion um 15 vH, nach zwölfjähriger Ausübung der Funktion um 25 vH und nach sechzehnjähriger Ausübung der Funktion um 40 vH. Zeiträume der Ausübung der Leiterfunktion, für die eine Dienstzulage gemäß Abs. 2 lit. d gebührt, und Zeiträume der Ausübung einer Funktion, für die eine Dienstzulage gemäß § 58 Abs. 1 gebührt, sind in die Zeiträume der Ausübung einer Leiterfunktion, für die die Dienstzulage gemäß Abs. 2 lit. c gebührt, zu zwei Dritteln einzurechnen. Zeiträume einer Betrauung mit der Leitung von Unterrichtsanstalten oder mit der pädagogischen Leitung einer Expositur (§ 59 Abs. 1) sind der Zeit der Innehabung der Funktion gleichzuhalten.
 (5) Leitern der Verwendungsgruppen L 2a 2 oder L 2b 3 an höheren Lehranstalten gebührt die Dienstzulage, die ihnen gemäß Abs. 2 lit. b gebühren würde, wenn sie in die Verwendungsgruppe L 1 überstellt worden wären.
@@ -1253,7 +1217,7 @@ VI 404 426 462
 - 1. den Direktorstellvertretern an Höheren Internatsschulen des Bundes,
 - 2. den Direktorstellvertretern an Berufsschulen,
 - 3. den Erziehungsleitern an Höheren Internatsschulen des Bundes,
-- 4. den Erziehungsleitern am Bundes-Blindeninstitut und am Bundes-Taubstummeninstitut,
+- 4. den Erziehungsleitern am Bundes-Blindenerziehungsinstitut und am Bundesinstitut für Gehörlosenbildung,
 - 5. dem Erziehungsleiter am Schülerheim der Höheren technischen Bundeslehranstalt und Bundes-Handelsschule Wien V für Körperbehinderte (Sonderlehranstalt),
 - 6. den Abteilungsvorständen an technischen, gewerblichen und kunstgewerblichen Lehranstalten,
 - 7. den Abteilungsvorständen an höheren land- und forstwirtschaftlichen Lehranstalten,
@@ -1269,7 +1233,7 @@ VI 404 426 462
 - 1. für Abteilungsvorstände an Pädagogischen Akademien und Religionspädagogischen Akademien für den Studiengang für das Lehramt an Hauptschulen, die auch mit der Betreuung eines oder mehrerer anderer Studiengänge oder einer Übungsschule betraut sind,
 - 2. für Abteilungsvorstände an Berufspädagogischen Akademien, die mit der Betreuung einer oder mehrerer anderer Abteilungen betraut sind, und
 - 3. für Abteilungsvorstände für Übungsschulen an Pädagogischen Akademien und Religionspädagogischen Akademien, die mit der Betreuung eines oder mehrerer Studiengänge betraut sind.
-(4) Lehrern der Verwendungsgruppe L 2b 1, die an Hauptschulen Fremdsprachen unterrichten, gebührt eine Dienstzulage in der Höhe von 594 S. Lehrern der Verwendungsgruppe L 2b 1, die an Polytechnischen Lehrgängen Fremdsprachen unterrichten, gebührt eine Dienstzulage in der Höhe von 1 088 S.
+(4) Lehrern der Verwendungsgruppe L 2b 1, die an Hauptschulen Fremdsprachen unterrichten, gebührt eine Dienstzulage in der Höhe von 611 S. Lehrern der Verwendungsgruppe L 2b 1, die an Polytechnischen Lehrgängen Fremdsprachen unterrichten, gebührt eine Dienstzulage in der Höhe von 1 120 S.
 (5) Den nachstehend angeführten Lehrern der Verwendungsgruppe L 3 gebührt eine Dienstzulage:
 - 1. Fremdsprachlehrern an Hauptschulen und Polytechnischen Lehrgängen,
 - 2. Musiklehrern an mittleren und höheren Schulen sowie an den den Akademien verwandten Lehranstalten mit der Lehrbefähigungsprüfung (Staatsprüfung) aus Gesang,
@@ -1278,16 +1242,24 @@ VI 404 426 462
 - 5. Sonderkindergärtnerinnen.
 Lehrern, die auf den in Z 3 und 4 angeführten Arbeitsplätzen verwendet werden und die auch die dort angeführte Befähigung aufweisen, gebührt eine Dienstzulage auch dann, wenn sie der Verwendungsgruppe L 2b 1 angehören.
 (6) Die im Abs. 5 angeführte Dienstzulage beträgt
--------------+----------------------------+---------------------
-in der I in den Gehaltsstufen I ab der
-Ver- I-------------+--------------I Gehalts-
-wendungs- I 1 bis 5 I 6 bis 11 I stufe 12
-gruppe I-------------+--------------+-------------------
+---------------+-------------------------------+---------------------
+I in den Gehaltsstufen I
+in der I-------------+-----------------I ab der
+Verwendungs- I 1 bis 5 I 6 bis 11 I Gehaltsstufe 12
+gruppe I-------------+-----------------+---------------------
 I Schilling
--------------I--------------------------------------------------
-L 3 660 927 1.320
-L 2b 1 199 278 395
-In der Verwendungsgruppe L 3 erhöht sich diese Dienstzulage bei den im Abs. 5 Z 1 genannten Fremdsprachlehrern an Polytechnischen Lehrgängen und bei den im Abs. 5 Z 3 genannten Lehrern für Werkerziehung an Polytechnischen Lehrgängen und an hauswirtschaftlichen Berufsschulen um 325 S. In der Verwendungsgruppe L 2b 1 erhöht sich die im ersten Satz angeführte Dienstzulage bei den im Abs. 5 Z 3 genannten Lehrern für Werkerziehung an Polytechnischen Lehrgängen und an hauswirtschaftlichen Berufsschulen um 97 S.
+---------------+-----------------------------------------------------
+L 3 679 954 1 358
+L 2b 1 205 286 406
+In der Verwendungsgruppe L 3 erhöht sich diese Dienstzulage bei den
+im Abs. 5 Z 1 genannten Fremdsprachenlehrern an Polytechnischen
+Lehrgängen und bei den im Abs. 5 Z 3 genannten Lehrern für
+Werkerziehung an Polytechnischen Lehrgängen und an
+hauswirtschaftlichen Berufsschulen um 334 S. In der Verwendungsgruppe
+L 2 b 1 erhöht sich die im ersten Satz angeführte Dienstzulage bei
+den im Abs. 5 Z 3 genannten Lehrern für Werkerziehung an
+Polytechnischen Lehrgängen und an hauswirtschaftlichen Berufsschulen
+um 100 S.
 (7) Wird ein Lehrer, auf den die Bestimmungen der Abs. 4 bis 6 anzuwenden sind, nur zum Teil in einer den Anspruch auf die Dienstzulage begründenden Verwendung oder in Verwendungen beschäftigt, die den Anspruch auf verschiedene Dienstzulagen begründen, so gebührt die jeweilige Dienstzulage nur im Verhältnis des Beschäftigungsausmaßes in der den Anspruch begründenden Verwendung zur vollen Lehrverpflichtung in dieser Verwendung.
 (8) Lehrern der Verwendungsgruppe L 1 an Übungsschulen der Pädagogischen Akademien und Religionslehrern der Verwendungsgruppe L1 an Übungsschulen der Religionspädagogischen Akademien gebührt eine Ergänzungszulage im Ausmaß des Unterschiedsbetrages zwischen ihrem Bezug als Lehrer der Verwendungsgruppe L 1 und dem Bezug, der ihnen gebühren würde, wenn sie in der vor der Ernennung zu Lehrern der Verwendungsgruppe L 1 innegehabten Verwendungsgruppe geblieben wären und als Lehrer an Übungsschulen der Pädagogischen Akademien oder als Religionslehrer an Übungsschulen der Religionspädagogischen Akademien verwendet würden (§ 59a Abs. 4 Z 3 lit. b).
 (9) Die Dienstzulagen nach den Abs. 2 bis 7 und die Ergänzungszulage nach Abs. 8 sind für die Bemessung des Ruhegenusses anrechenbar. Im Falle des Abs. 7 ist der Bemessung des Ruhegenusses der Durchschnittsbetrag der während der letzten fünf Jahre zustehenden Dienstzulage zugrunde zu legen.
@@ -1296,7 +1268,7 @@ In der Verwendungsgruppe L 3 erhöht sich diese Dienstzulage bei den im Abs. 5 Z
 <!-- {"label":"§ 59","id":"NOR12102982","since":"1987-01-01","amended_by":"BGBl. Nr. 237/1987"} -->
 
 § 59. (1) Lehrern, die mit der Leitung von Unterrichtsanstalten, mit der pädagogischen Leitung einer Expositur oder mit den im § 58 Abs. 1 angeführten Funktionen betraut sind, gebührt für die Dauer dieser Verwendung eine Dienstzulage, deren Höhe sich nach den Bestimmungen der §§ 57 bzw. 58 richtet; bei Anwendung des § 57 Abs. 1 sind hiebei die Klassen einer Expositur wie die Klassen einer selbständigen Schule zu zählen.
-(2) Lehrern der Verwendungsgruppe L 1, die Abteilungsleiter an Kunsthochschulen (Kunsthochschul-Organisationsgesetz) sind, gebührt für die Dauer dieser Verwendung eine Dienstzulage in der Höhe von 1 964 S.
+(2) Lehrern der Verwendungsgruppe L 1, die Abteilungsleiter an Kunsthochschulen (Kunsthochschul-Organisationsgesetz) sind, gebührt für die Dauer dieser Verwendung eine Dienstzulage in der Höhe von 2 021 S.
 (3) Lehrern der Verwendungsgruppe L 1, die an Akademien in Unterrichtsgegenständen unterrichten, für die Arbeitsplätze der Verwendungsgruppe L PA (Anlage 1 Z 22 zum Beamten-Dienstrechtsgesetz) vorgesehen sind und die die Ernennungserfordernisse für die entsprechenden Verwendungen in der Verwendungsgruppe L PA erfüllen, gebührt für die Dauer einer solchen Verwendung eine Dienstzulage im Ausmaß des Unterschiedsbetrages zwischen ihrem Gehalt und dem Gehalt der Verwendungsgruppe L PA in der Gehaltsstufe, die sich im Falle einer Überstellung in diese Verwendungsgruppe ergeben würde, sofern dieses Gehalt das Gehalt der Verwendungsgruppe L 1 übersteigt. § 58 Abs. 7 gilt sinngemäß.
 (4) Lehrern der Verwendungsgruppe L 2a 2, die
 - 1. an Pädagogischen Akademien, Religionspädagogischen Akademien oder Berufspädagogischen Akademien in Didaktik und Schulpraktischer Ausbildung sowie in ergänzenden Studienveranstaltungen,
@@ -1312,11 +1284,11 @@ unterrichten und die Ernennungserfordernisse für die entsprechenden Verwendunge
 <!-- {"label":"§ 59a","id":"NOR12102983","since":"1987-01-01","amended_by":"BGBl. Nr. 237/1987"} -->
 
 § 59a. (1) Klassenlehrern an Volksschulen (Sonderschulklassen) mit mehreren Schulstufen gebührt für die Dauer dieser Verwendung eine Dienstzulage. Die Dienstzulage beträgt für Klassenlehrer
-- 1. an Volksschulklassen (Sonderschulklassen) mit mehreren Schulstufen in mehrklassigen Volksschulen (Sonderschulen), soweit nicht Z 2 anzuwenden ist, 660 S,
-- 2. an ungeteilten einklassigen Volksschulen (Sonderschulen) und an geteilten Klassen zweiklassiger Volksschulen (Sonderschulen) 1 002 S,
-- 3. an geteilten einklassigen Volksschulen (Sonderschulen) 1 374 S.
-(2) Lehrern an zweisprachigen Schulklassen mit der Befähigung zur Unterrichtserteilung in beiden Sprachen gebührt für die Dauer dieser Verwendung eine Dienstzulage von 660 S.
-(3) Lehrern an der Höheren technischen Bundeslehranstalt und Bundes-Handelsschule Wien V, an Blindeninstituten und an Instituten für Gehörlosenbildung, die in Klassen zu unterrichten haben oder als Erzieher oder Sonderkindergärtnerinnen Gruppen zu betreuen haben, in denen sich Schüler mit verschiedenen Arten von Behinderungen befinden, gebührt für die Dauer einer solchen Verwendung eine Dienstzulage von 1 002 S; § 58 Abs. 7 gilt sinngemäß.
+- 1. an Volksschulklassen (Sonderschulklassen) mit mehreren Schulstufen in mehrklassigen Volksschulen (Sonderschulen), soweit nicht Z 2 anzuwenden ist, 679 S,
+- 2. an ungeteilten einklassigen Volksschulen (Sonderschulen) und an geteilten Klassen zweiklassiger Volksschulen (Sonderschulen) 1 031 S,
+- 3. an geteilten einklassigen Volksschulen (Sonderschulen) 1 414 S.
+(2) Lehrern an zweisprachigen Schulklassen mit der Befähigung zur Unterrichtserteilung in beiden Sprachen gebührt für die Dauer dieser Verwendung eine Dienstzulage von 679 S.
+(3) Lehrern an der Höheren technischen Bundeslehranstalt und Bundes-Handelsschule Wien V, an Blindeninstituten und an Instituten für Gehörlosenbildung, die in Klassen zu unterrichten haben oder als Erzieher oder Sonderkindergärtnerinnen Gruppen zu betreuen haben, in denen sich Schüler mit verschiedenen Arten von Behinderungen befinden, gebührt für die Dauer einer solchen Verwendung eine Dienstzulage von 1 031 S; § 58 Abs. 7 gilt sinngemäß.
 (4) Eine Dienstzulage gebührt
 - 1. Klassenlehrern der Verwendungsgruppe L 2a 1 an Volksschulen, die mit der Führung einer ganzjährig übungsschulmäßig eingerichteten Besuchsschulklasse betraut sind, sowie Religionslehrern der Verwendungsgruppe L 2a 1, die als Besuchsschullehrer an Volksschulen ganzjährig mit der Erteilung übungsschulmäßigen Religionsunterrichts betraut sind,
 - 2. Klassenlehrern der Verwendungsgruppe L 2b 1 an Volksschulen, die mit der Führung einer ganzjährig übungsschulmäßig eingerichteten Besuchsschulklasse betraut sind, sowie Religionslehrern der Verwendungsgruppe L 2b 1, die als Besuchsschullehrer an Volksschulen ganzjährig mit der Erteilung übungsschulmäßigen Religionsunterrichts betraut sind,
@@ -1337,7 +1309,7 @@ die an allgemeinbildenden Pflichtschulen ganzjährig mit der Erteilung übungssc
 - 1. wenn der Unterricht im Umfang des Unterrichts an Übungsschulen erteilt wird,
   - a) im Falle des Abs. 4 Z 1 den Unterschiedsbetrag zwischen dem Gehalt (einschließlich einer allfälligen Dienstalterszulage) des Lehrers und dem Gehalt (einschließlich einer allfälligen Dienstalterszulage) eines Lehrers der Verwendungsgruppe L 2a 2 in der gleichen Gehaltsstufe,
   - b) im Falle des Abs. 4 Z 2 den Unterschiedsbetrag zwischen dem Gehalt (einschließlich einer allfälligen Dienstalterszulage) des Lehrers und dem Gehalt (einschließlich einer allfälligen Dienstalterszulage) eines Lehrers der Verwendungsgruppe L 2b 2 in der gleichen Gehaltsstufe,
-  - c) im Falle des Abs. 4 Z 3 den Unterschiedsbetrag zwischen dem Gehalt (einschließlich einer allfälligen Dienstalterszulage) des Lehrers und dem Gehalt (einschließlich einer allfälligen Dienstalterszulage), der dem Lehrer gebühren würde, wenn er zum Lehrer der Verwendungsgruppe L 1 ernannt worden wäre, mindestens jedoch 792 S,
+  - c) im Falle des Abs. 4 Z 3 den Unterschiedsbetrag zwischen dem Gehalt (einschließlich einer allfälligen Dienstalterszulage) des Lehrers und dem Gehalt (einschließlich einer allfälligen Dienstalterszulage), der dem Lehrer gebühren würde, wenn er zum Lehrer der Verwendungsgruppe L 1 ernannt worden wäre, mindestens jedoch 815 S,
   - d) in den Fällen des Abs. 4 Z 4 und 5 den Unterschiedsbetrag zwischen dem Gehalt (einschließlich einer allfälligen Dienstalterszulage) des Lehrers und dem Gehalt (einschließlich einer allfälligen Dienstalterszulage), das dem Lehrer gebühren würde, wenn er
     - aa) im Falle des Abs. 4 Z 4 lit. a und des Abs. 4 Z 5 lit. a zum Lehrer der Verwendungsgruppe L 2b 1 ernannt worden wäre,
     - bb) im Falle des Abs. 4 Z 4 lit. b und des Abs. 4 Z 5 lit. b zum Lehrer der Verwendungsgruppe L 2a 1 ernannt worden wäre,
@@ -1354,41 +1326,41 @@ Die Dienstzulage nach Abs. 1 ist für den Ruhegenuß auch dann anrechenbar, wenn
 § 59b. (1) An Hauptschulen, an Sonderschulen, die nach dem Lehrplan einer Hauptschule geführt werden, und in Polytechnischen Lehrgängen gebührt den Lehrern für die Dauer einer der
 nachstehenden Verwendungen eine Dienstzulage. Die Dienstzulage beträgt für
 - 1. Lehrer in den Unterrichtsgegenständen Deutsch, Mathematik bzw. Lebende Fremdsprache
-  - a) 468 S, wenn sie in einer Schülergruppe oder Klasse leistungsdifferenzierten Unterricht erteilen,
-  - b) 585 S, wenn sie in zwei oder mehr Schülergruppen oder Klassen im selben Unterrichtsgegenstand leistungsdifferenzierten Unterricht erteilen,
-  - c) 703 S, wenn sie in zwei oder mehr Schülergruppen oder Klassen in verschiedenen Unterrichtsgegenständen leistungsdifferenzierten Unterricht erteilen,
+  - a) 482 S, wenn sie in einer Schülergruppe oder Klasse leistungsdifferenzierten Unterricht erteilen,
+  - b) 602 S, wenn sie in zwei oder mehr Schülergruppen oder Klassen im selben Unterrichtsgegenstand leistungsdifferenzierten Unterricht erteilen,
+  - c) 723 S, wenn sie in zwei oder mehr Schülergruppen oder Klassen in verschiedenen Unterrichtsgegenständen leistungsdifferenzierten Unterricht erteilen,
 - 2. Fachkoordinatoren für die Unterrichtsgegenstände Deutsch, Mathematik bzw. Lebende Fremdsprache
-  - a) 468 S, wenn sie an der betreffenden Schule in weniger als vier Schulstufen die Unterrichtstätigkeit der Lehrer für insgesamt fünf bis elf,
-  - b) 585 S, wenn sie an der betreffenden Schule in vier Schulstufen die Unterrichtstätigkeit der Lehrer für insgesamt fünf bis elf,
-  - c) 585 S, wenn sie an der betreffenden Schule in weniger als vier Schulstufen die Unterrichtstätigkeit der Lehrer insgesamt für mindestens zwölf,
-  - d) 703 S, wenn sie an der betreffenden Schule in vier Schulstufen die Unterrichtstätigkeit der Lehrer insgesamt für mindestens zwölf
+  - a) 482 S, wenn sie an der betreffenden Schule in weniger als vier Schulstufen die Unterrichtstätigkeit der Lehrer für insgesamt fünf bis elf,
+  - b) 602 S, wenn sie an der betreffenden Schule in vier Schulstufen die Unterrichtstätigkeit der Lehrer für insgesamt fünf bis elf,
+  - c) 602 S, wenn sie an der betreffenden Schule in weniger als vier Schulstufen die Unterrichtstätigkeit der Lehrer insgesamt für mindestens zwölf,
+  - d) 723 S, wenn sie an der betreffenden Schule in vier Schulstufen die Unterrichtstätigkeit der Lehrer insgesamt für mindestens zwölf
 Schülergruppen zu koordinieren haben,
 - 3. Leiter einer Hauptschule, einer Sonderschule, die nach dem Lehrplan einer Hauptschule geführt wird, und eines als selbständige Schule geführten Polytechnischen Lehrganges sowie Lehrer, die mit der Leitung einer solchen Schule betraut sind,
-  - a) 468 S, wenn an der betreffenden Schule in weniger als 60 Schülergruppen,
-  - b) 585 S, wenn an der betreffenden Schule in mindestens 60 Schülergruppen
+  - a) 482 S, wenn an der betreffenden Schule in weniger als 60 Schülergruppen,
+  - b) 602 S, wenn an der betreffenden Schule in mindestens 60 Schülergruppen
 leistungsdifferenzierter Unterricht erteilt wird,
-- 4. Leiter einer sonstigen allgemeinbildenden Pflichtschule mit angeschlossenem Polytechnischen Lehrgang und Lehrer, die mit der Leitung einer solchen Schule betraut sind, 235 S.
+- 4. Leiter einer sonstigen allgemeinbildenden Pflichtschule mit angeschlossenem Polytechnischen Lehrgang und Lehrer, die mit der Leitung einer solchen Schule betraut sind, 242 S.
 Der Anspruch nach den Z 1 bis 4 besteht auch während des Beobachtungszeitraumes, der am Beginn des Schuljahres der Einstufung in die einzelnen Leistungsgruppen vorangeht.
 (2) An Berufsschulen gebührt den Lehrern für die Dauer einer der nachstehenden Verwendungen eine Dienstzulage. Die Dienstzulage beträgt für
 - 1. Lehrer für die leistungsdifferenzierten Pflichtgegenstände im Bereich des betriebswirtschaftlichen und fachtheoretischen Unterrichts
-  - a) 468 S, wenn sie in einer oder zwei,
-  - b) 585 S, wenn sie in drei oder vier,
-  - c) 646 S, wenn sie in fünf oder mehr
+  - a) 482 S, wenn sie in einer oder zwei,
+  - b) 602 S, wenn sie in drei oder vier,
+  - c) 665 S, wenn sie in fünf oder mehr
 Schülergruppen je Schuljahr leistungsdifferenzierten Unterricht erteilen,
 - 2. Fachkoordinatoren an ganzjährigen und saisonmäßigen Berufsschulen für die leistungsdifferenzierten Pflichtgegenstände im Bereich des betriebswirtschaftlichen und fachtheoretischen Unterrichts
-  - a) 468 S, wenn sie im Schuljahr an der betreffenden Schule die Unterrichtstätigkeit der Lehrer für fünf bis elf,
-  - b) 585 S, wenn sie im Schuljahr an der betreffenden Schule die Unterrichtstätigkeit der Lehrer für mindestens zwölf Schülergruppen zu koordinieren haben,
+  - a) 482 S, wenn sie im Schuljahr an der betreffenden Schule die Unterrichtstätigkeit der Lehrer für fünf bis elf,
+  - b) 602 S, wenn sie im Schuljahr an der betreffenden Schule die Unterrichtstätigkeit der Lehrer für mindestens zwölf Schülergruppen zu koordinieren haben,
 - 3. Fachkoordinatoren an lehrgangsmäßigen Berufsschulen für die leistungsdifferenzierten Pflichtgegenstände im Bereich des betriebswirtschaftlichen und fachtheoretischen Unterrichts
-  - a) 468 S, wenn sie an der betreffenden Schule die Unterrichtstätigkeit der Lehrer während eines Lehrganges für mindestens fünf, aber - bezogen auf das ganze Schuljahr - für weniger als zwölf,
-  - b) 585 S, wenn sie an der betreffenden Schule die Unterrichtstätigkeit der Lehrer - bezogen auf das ganze Schuljahr - für zwölf bis 16,
-  - c) 646 S, wenn sie an der betreffenden Schule die Unterrichtstätigkeit der Lehrer - bezogen auf das ganze Schuljahr - für mehr als 16
+  - a) 482 S, wenn sie an der betreffenden Schule die Unterrichtstätigkeit der Lehrer während eines Lehrganges für mindestens fünf, aber - bezogen auf das ganze Schuljahr - für weniger als zwölf,
+  - b) 602 S, wenn sie an der betreffenden Schule die Unterrichtstätigkeit der Lehrer - bezogen auf das ganze Schuljahr - für zwölf bis 16,
+  - c) 665 S, wenn sie an der betreffenden Schule die Unterrichtstätigkeit der Lehrer - bezogen auf das ganze Schuljahr - für mehr als 16
 Schülergruppen zu koordinieren haben,
-- 4. Leiter einer Berufsschule, an der leistungsdifferenzierter Unterricht erteilt wird, 462 S,
-- 5. Direktorstellvertreter einer Berufsschule, an der leistungsdifferenzierter Unterricht erteilt wird, 231 S.
+- 4. Leiter einer Berufsschule, an der leistungsdifferenzierter Unterricht erteilt wird, 475 S,
+- 5. Direktorstellvertreter einer Berufsschule, an der leistungsdifferenzierter Unterricht erteilt wird, 238 S.
 Der Anspruch nach den Z 1 bis 5 besteht auch während des Beobachtungszeitraumes, der am Beginn des Schuljahres der Einstufung in die einzelnen Leistungsgruppen vorangeht. Abweichend vom ersten Satz gebührt die Dienstzulage an lehrgangsmäßigen Berufsschulen für die Dauer des betreffenden Schuljahres.
 (3) An Schulen mit besonderer Berücksichtigung der musischen oder sportlichen Ausbildung gebührt den nach § 2 der Verordnung BGBl. Nr. 135/1985 bestellten Fachkoordinatoren für die Dauer dieser Verwendung eine Dienstzulage. Die Dienstzulage beträgt für Fachkoordinatoren, die den Unterricht an der betreffenden Schule in den den Schwerpunkt betreffenden Gegenständen in 4 bis 8 Klassen zu koordinieren haben,
-- 1. 703 S in einer der Verwendungsgruppen L 2 oder L 3,
-- 2. 824 S in der Verwendungsgruppe L 1.
+- 1. 723 S in einer der Verwendungsgruppen L 2 oder L 3,
+- 2. 848 S in der Verwendungsgruppe L 1.
 Die Dienstzulage erhöht sich in der jeweiligen Verwendungsgruppe um 40 vH, wenn der Fachkoordinator den Unterricht an der betreffenden Schule in den den Schwerpunkt betreffenden Gegenständen in 9 bis 12 Klassen zu koordinieren hat. Sie erhöht sich in der jeweiligen Verwendungsgruppe um 80 vH, wenn der Fachkoordinator den Unterricht an der betreffenden Schule in den den Schwerpunkt betreffenden Gegenständen in 13 oder mehr Klassen zu koordinieren hat. Ergeben sich bei der Erhöhung um die angeführten Hundertsätze Restbeträge von 50 g und mehr, so sind diese auf volle Schillingbeträge aufzurunden, ergeben sich Restbeträge von weniger als 50 g, so sind diese zu vernachlässigen.
 
 ## § 59c
@@ -1429,9 +1401,13 @@ der Verwendungsgruppe L 2a 2 vorgesehenen Arbeitsplatz verwendet werden,
   - b) Religionslehrer an Haupt- oder Sonderschulen oder
   - c) Lehrer für Fremdsprachen an Haupt- oder Sonderschulen oder an Polytechnischen Lehrgängen
 vorgesehenen Arbeitsplatz verwendet werden,
-- 3. der Verwendungsgruppe L 2b 1, die, ohne die bis zum 31. Dezember 1977 geltenden Voraussetzungen für eine Anstellung in der Verwendungsgruppe L 2b 3 zu erfüllen, auf einem für
-  - a) Berufsschullehrer oder Lehrer an Polytechnischen Lehrgängen oder
-  - b) Religionslehrer an Berufsschulen oder an Polytechnischen Lehrgängen
+- 3. der Verwendungsgruppe L 2b 1, die, ohne die bis zum 31.
+Dezember 1977 geltenden Voraussetzungen für eine Anstellung in
+der Verwendungsgruppe L 2b 3 zu erfüllen, auf einem für
+a) Berufsschullehrer oder Lehrer an Polytechnischen Lehrgängen
+oder
+b) Religionslehrer an Berufsschulen oder an Polytechnischen
+Lehrgängen
 vorgesehenen Arbeitsplatz verwendet werden,
 gebührt für die Dauer dieser Verwendung eine Dienstzulage. Sie
 beträgt
@@ -1441,16 +1417,16 @@ der Z I 1 bis 9 I 10
 ---------------+------------------------+----------------------------
 I Schilling
 ---------------+------------------------+----------------------------
-1 und 2 I 594 I 686
-3 I 1 088 I 1 088
+1 und 2 I 611 I 706
+3 I 1 120 I 1 120
 Die Dienstzulage beträgt jedoch höchstens den Unterschied zwischen dem Gehalt (einschließlich einer allfälligen Dienstalterszulage) des Lehrers und dem Gehalt (einschließlich einer allfälligen Dienstalterszulage) eines Lehrers der Verwendungsgruppe L 2a 2 (Z 1), der Verwendungsgruppe L 2b 2 (Z 2) oder der Verwendungsgruppe L 2b 3 (Z 3) in der gleichen Gehaltsstufe. § 58 Abs. 7 gilt sinngemäß.
 (2) Lehrern der Verwendungsgruppe L 2b 2, die, ohne die bis zum 31. Dezember 1977 geltenden Voraussetzungen für eine Anstellung in der Verwendungsgruppe L 2b 3 zu erfüllen, auf einem für Lehrer dieser Verwendungsgruppe vorgesehenen Arbeitsplatz an einem Polytechnischen Lehrgang oder an einer Berufsschule verwendet werden, gebührt für die Dauer dieser Verwendung eine Dienstzulage in der Höhe des Unterschiedes zwischen ihrem Gehalt (einschließlich einer allfälligen Dienstalterszulage) und dem Gehalt (einschließlich einer allfälligen Dienstalterszulage) eines Lehrers der Verwendungsgruppe L 2b 3 in der gleichen Gehaltsstufe; dies gilt sinngemäß auch dann, wenn ein Lehrer der Verwendungsgruppe L 2b 1, der die bis zum 31. Dezember 1977 geltenden Erfordernisse für eine Anstellung in der Verwendungsgruppe L 2b 2, nicht aber für eine Anstellung in der Verwendungsgruppe L 2b 3 erfüllt, auf einem für Lehrer der Verwendungsgruppe L 2b 3 vorgesehenen Arbeitsplatz an einem Polytechnischen Lehrgang oder an einer Berufsschule verwendet wird; § 58 Abs. 7 gilt sinngemäß.
 (3) Für die Dauer der betreffenden Verwendung gebührt
 - 1. Lehrern (Kindergärtnerinnen) der Verwendungsgruppe L 3, die - ohne die im § 58 Abs. 5 Z 3, 4 oder 5 angeführten Befähigungen aufzuweisen - in einer der in diesen Bestimmungen angeführten Verwendungen beschäftigt werden,
 - 2. Religionslehrern der Verwendungsgruppe L 3, die an Hauptschulen, Sonderschulen oder Polytechnischen Lehrgängen verwendet werden,
 - 3. Übungskindergärtnerinnen der Verwendungsgruppe L 2b 1 mit der Befähigung für Sonderkindergärtnerinnen, die eine qualifizierte Betreuung behinderter Kinder an Übungskindergärten ausüben,
-eine Dienstzulage von 389 S. Sie erhöht sich bei den an Polytechnischen Lehrgängen verwendeten Lehrern um 325 S. § 58 Abs. 7 gilt sinngemäß.
-(4) Abs. 3 ist auf Lehrer der Verwendungsgruppe L 2b 1, die das Ernennungserfordernis für diese Verwendungsgruppe ausschließlich nach Z 26.2 lit. b oder Z 26.8 der Anlage 1 zum BDG 1979 erfüllen, sinngemäß mit der Maßgabe anzuwenden, daß die Dienstzulage 117 S und die für die Verwendung an Polytechnischen Lehrgängen vorgesehene Erhöhung der Dienstzulage 97 S beträgt; Abs. 1 ist auf diese Lehrer nicht anzuwenden.
+eine Dienstzulage von 400 S. Sie erhöht sich bei den an Polytechnischen Lehrgängen verwendeten Lehrern um 334 S. § 58 Abs. 7 gilt sinngemäß.
+(4) Abs. 3 ist auf Lehrer der Verwendungsgruppe L 2b 1, die das Ernennungserfordernis für diese Verwendungsgruppe ausschließlich nach Z 26.2 lit. b oder Z 26.8 der Anlage 1 zum BDG 1979 erfüllen, sinngemäß mit der Maßgabe anzuwenden, daß die Dienstzulage 120 S und die für die Verwendung an Polytechnischen Lehrgängen vorgesehene Erhöhung der Dienstzulage 100 S beträgt; Abs. 1 ist auf diese Lehrer nicht anzuwenden.
 (5) Erziehern der Verwendungsgruppe L 2b 1 mit der Befähigung und Verwendung als Sondererzieher, die nicht die Voraussetzungen des § 59a Abs. 3 erfüllen, gebührt eine Dienstzulage in halber Höhe der Dienstzulage nach § 59a Abs. 3.
 (6) Lehrern, auf die § 59a Abs. 4 nur deswegen nicht anzuwenden ist, weil sie mit der Erteilung des in dieser Bestimmung angeführten Unterrichtes nicht ganzjährig, sondern nur während eines Semesters betraut sind, gebührt für die Dauer der Erteilung dieses Unterrichtes eine Dienstzulage nach der entsprechenden Bestimmung des § 59a Abs. 5 Z 1.
 (7) Die Dienstzulage nach Abs. 6 gebührt,
@@ -1475,10 +1451,10 @@ Verwendungs- I 1 I 2 I 3 I 4 I 5
 gruppe(n) I--------+----------+---------+-----------+------------
 I Schilling
 ---------------------------------------------------------------------
-L 1 3 479 3 821 4 398 4 977 5 553
-L 2a 3 108 3 354 3 809 4 341 4 893
-L 2b 2 523 2 881 3 278 3 393 3 598
-L 3 2 218 2 326 2 535 2 765 2 995
+L 1 3 580 3 932 4 526 5 121 5 714
+L 2a 3 198 3 451 3 919 4 467 5 035
+L 2b 2 596 2 965 3 373 3 491 3 702
+L 3 2 282 2 393 2 609 2 845 3 082
 (3) Durch die Erzieherzulage werden abgegolten:
 - 1. 1,5 neunstündige Nachtdienste je Woche und
 - 2. alle sonstigen Dienstleistungen, die auf Grund der Tätigkeit als Erzieher zu erbringen und gemäß § 10 BLVG nicht auf die Lehrverpflichtung anzurechnen sind.
@@ -1539,10 +1515,10 @@ je Studenten, um den die Zahl vier unterschritten wird. Auf die für die Höhe d
 <!-- {"label":"§ 62a","id":"NOR12102988","since":"1987-01-01","amended_by":"BGBl. Nr. 237/1987"} -->
 
 § 62a. (1) Dem Lehrer der Verwendungsgruppe L 1, der mit der Betreuung von Studenten im Rahmen der Einführungsphase des Schulpraktikums betraut ist, gebührt für diese Tätigkeit eine Vergütung im Ausmaß von 5 vH des Unterschiedsbetrages zwischen dem Gehalt der Gehaltsstufe 12 der Verwendungsgruppe L 1 und dem Gehalt der Gehaltsstufe 11 der Verwendungsgruppe L PA.
-(2) Für die Mitwirkung an den im Rahmen der Einführungsphase des Schulpraktikums gemäß dem Studienplan von Universitätslehrern durchzuführenden Seminarstunden gebührt dem Lehrer der Verwendungsgruppe L 1 eine Vergütung. Die Vergütung beträgt 3 800 S, wenn auf jeden mitwirkenden Lehrer im Durchschnitt wenigstens 10 teilnehmende Studenten entfallen. Diese Vergütung vermindert sich um 5 vH je Studenten, um den die Verhältniszahl 10 unterschritten wird. Bei der Berechnung der Verhältniszahl sind Bruchteile des Berechnungsergebnisses von weniger als 0,5 zu vernachlässigen und Bruchteile von 0,5 und mehr als ganze Zahl zu werten.
-(3) Für die im Zusammenhang mit den Unterrichtsstunden im Rahmen der Einführungsphase des Schulpraktikums gemäß dem Studienplan durchzuführenden Vor- und Nachbesprechungen gebührt eine Vergütung im Ausmaß von 560 S.
+(2) Für die Mitwirkung an den im Rahmen der Einführungsphase des Schulpraktikums gemäß dem Studienplan von Universitätslehrern durchzuführenden Seminarstunden gebührt dem Lehrer der Verwendungsgruppe L 1 eine Vergütung. Die Vergütung beträgt 3 910 S, wenn auf jeden mitwirkenden Lehrer im Durchschnitt wenigstens 10 teilnehmende Studenten entfallen. Diese Vergütung vermindert sich um 5 vH je Studenten, um den die Verhältniszahl 10 unterschritten wird. Bei der Berechnung der Verhältniszahl sind Bruchteile des Berechnungsergebnisses von weniger als 0,5 zu vernachlässigen und Bruchteile von 0,5 und mehr als ganze Zahl zu werten.
+(3) Für die im Zusammenhang mit den Unterrichtsstunden im Rahmen der Einführungsphase des Schulpraktikums gemäß dem Studienplan durchzuführenden Vor- und Nachbesprechungen gebührt eine Vergütung im Ausmaß von 576 S.
 (4) Dem Lehrer der Verwendungsgruppe L 1, der mit der Betreuung von Studenten im Rahmen der Übungsphase des Schulpraktikums betraut ist, gebührt für die Betreuung einer Gruppe von Studenten im Ausmaß von 3 Semesterwochenstunden eine Vergütung in der Höhe des Unterschiedsbetrages zwischen dem Gehalt der Gehaltsstufe 12 der Verwendungsgruppe L 1 und dem Gehalt der Gehaltsstufe 11 der Verwendungsgruppe L PA.
-(5) Für die im Zusammenhang mit den Unterrichtsstunden in der Übungsphase des Schulpraktikums gemäß dem Studienplan durchzuführenden Vor- und Nachbesprechungen gebührt eine Vergütung im Ausmaß von 5 600 S.
+(5) Für die im Zusammenhang mit den Unterrichtsstunden in der Übungsphase des Schulpraktikums gemäß dem Studienplan durchzuführenden Vor- und Nachbesprechungen gebührt eine Vergütung im Ausmaß von 5 762 S.
 (6) 33 vH der in den Abs. 2, 3 und 5 angeführten Vergütung gelten als Überstundenzuschlag.
 (7) Die Vergütung nach
 - 1. Abs. 4 gebührt für die Betreuung einer Studentengruppe von mindestens vier Studenten. Umfaßt die Gruppe weniger Studenten, so vermindert sich der Vergütungsbetrag um 10 vH je Studenten, um den die Zahl vier unterschritten wird.
@@ -1585,19 +1561,19 @@ Gehalts- I S 2 I S 1
 stufe I--------------------+----------------------------------
 I Schilling
 -------------+-------------------------------------------------------
-1 23 918 29 650
-2 25 102 31 384
-3 26 287 33 121
-4 27 468 34 857
-5 28 651 36 594
-6 30 633 38 328
-7 32 613 40 650
-8 34 594 42 969
-9 36 577 45 287
-10 38 559 47 608
+1 24 612 30 510
+2 25 830 32 294
+3 27 049 34 082
+4 28 265 35 868
+5 29 482 37 655
+6 31 521 39 440
+7 33 559 41 829
+8 35 597 44 215
+9 37 638 46 600
+10 39 677 48 989
 (2) Der Gehalt des Beamten beginnt, soweit im folgenden nichts anderes bestimmt wird, mit der Gehaltsstufe 1. Wird ein Landeslehrer zum Beamten des Schulaufsichtsdienstes ernannt, so gebührt ihm die Gehaltsstufe, die ihm zukäme, wenn er vor seiner Anstellung als Beamter des Schulaufsichtsdienstes Bundeslehrer gewesen wäre. In sonstigen Fällen kann dem Beamten des Schulaufsichtsdienstes bei seiner Anstellung, wenn es besondere dienstliche Rücksichten geboten erscheinen lassen, durch Verfügung des Bundespräsidenten unmittelbar eine höhere Gehaltsstufe zuerkannt werden; hiebei ist nach Maßgabe der Bestimmungen über den Vorrückungsstichtag auf die bisherige Berufslaufbahn und auf die künftige Verwendung des Beamten Bedacht zu nehmen.
-(3) Beamten der Verwendungsgruppe S 1, die durch zwölf Jahre dieser Verwendungsgruppe angehören und zwei Jahre in der höchsten Gehaltsstufe verbracht haben, gebührt eine ruhegenußfähige Dienstzulage in der Höhe von 2 249 S; in den Zeitraum von zwölf Jahren sind Zeiten einzurechnen, in denen der Beamte mit der Funktion eines Landesschulinspektors betraut war (§ 71).
-(4) Beamten der Verwendungsgruppe S 2, die durch zwölf Jahre dieser Verwendungsgruppe angehören und zwei Jahre in der höchsten Gehaltsstufe verbracht haben, gebührt eine ruhegenußfähige Dienstzulage in der Höhe von 1 320 S; in den Zeitraum von zwölf Jahren sind Zeiten einzurechnen, in denen der Beamte mit der Funktion eines Beamten des Schulaufsichtsdienstes der Verwendungsgruppe S 2 betraut war (§ 71).
+(3) Beamten der Verwendungsgruppe S 1, die durch zwölf Jahre dieser Verwendungsgruppe angehören und zwei Jahre in der höchsten Gehaltsstufe verbracht haben, gebührt eine ruhegenußfähige Dienstzulage in der Höhe von 2 314 S; in den Zeitraum von zwölf Jahren sind Zeiten einzurechnen, in denen der Beamte mit der Funktion eines Landesschulinspektors betraut war (§ 71).
+(4) Beamten der Verwendungsgruppe S 2, die durch zwölf Jahre dieser Verwendungsgruppe angehören und zwei Jahre in der höchsten Gehaltsstufe verbracht haben, gebührt eine ruhegenußfähige Dienstzulage in der Höhe von 1 358 S; in den Zeitraum von zwölf Jahren sind Zeiten einzurechnen, in denen der Beamte mit der Funktion eines Beamten des Schulaufsichtsdienstes der Verwendungsgruppe S 2 betraut war (§ 71).
 
 ## § 66
 <!-- {"label":"§ 66","id":"NOR12098116","since":"1978-01-01","amended_by":"BGBl. Nr. 662/1977"} -->
@@ -1668,16 +1644,16 @@ Gehalt und Dienstalterszulage
 ---------------------------------------------------------------------
 in der Gehaltsstufe I Schilling
 ---------------------------------------------------------------------
-1 I 8 879
-2 I 9 017
-3 I 9 155
-4 I 9 292
-5 I 9 430
-6 I 9 766
-7 I 9 988
-8 I 10 214
-9 I 10 434
-10 I 10 657
+1 I 9 136
+2 I 9 278
+3 I 9 420
+4 I 9 561
+5 I 9 703
+6 I 10 049
+7 I 10 278
+8 I 10 510
+9 I 10 737
+10 I 10 966
 Im übrigen gelten für das Gehalt der Wachebeamten die Bestimmungen des Abschnittes II mit der Abweichung, daß die Verwendungsgruppe W 2 der Verwendungsgruppe C und die Verwendungsgruppe W 1 der Verwendungsgruppe B entspricht und daß für Wachebeamte der Verwendungsgruppe W 1 die Dienstklassen III bis VIII in Betracht kommen.
 (2) Es sind sinngemäß anzuwenden:
 - 1. § 29 (mit Ausnahme der Z 2) auf Wachebeamte der Verwendungsgruppen W 1 und W 2,
@@ -1687,20 +1663,19 @@ Im übrigen gelten für das Gehalt der Wachebeamten die Bestimmungen des Abschni
 <!-- {"label":"§ 73","id":"NOR12102991","since":"1987-01-01","amended_by":"BGBl. Nr. 237/1987"} -->
 
 Dienstzulagen
-§ 73. (1) Dem Wachebeamten gebührt eine ruhegenußfähige
-Dienstzulage. Sie beträgt während der Dauer des provisorischen
-Dienstverhältnisses 237 S und nach der Definitivstellung
+§ 73. (1) Dem Wachebeamten gebührt eine ruhegenußfähige Dienstzulage. Sie beträgt während der Dauer des provisorischen Dienstverhältnisses 244 S und nach der Definitivstellung
 ---------------------------------------------------------------------
 in der Verwendungsgruppe W 3
 ---------------------------+-----------------------------------------
 Dienstzeit I Dienstzulage
+---------------------------+-----------------------------------------
 Jahre I Schilling
 ---------------------------+-----------------------------------------
-- I 379
-10 I 491
-16 I 691
-22 I 876
-30 I 1 043
+- I 390
+10 I 505
+16 I 711
+22 I 901
+30 I 1 073
 ---------------------------------------------------------------------
 in der Verwendungsgruppe W 2
 ---------------------------------------------------------------------
@@ -1710,11 +1685,11 @@ in der I 1 I 2
 I-------------------+------------------------------
 I Schilling
 --------------------------------------+------------------------------
-Grundstufe I 491 I 876
-Dienst- a) I 1 043 I 1 491
-stufe 1 b) I 1 320 I 1 886
-Dienststufe 2 I 1 886 I 2 330
-Dienststufe 3 I 2 778 I 3 327
+Grundstufe I 505 I 901
+Dienst- a) I 1 073 I 1 534
+stufe 1 b) I 1 358 I 1 941
+Dienststufe 2 I 1 941 I 2 398
+Dienststufe 3 I 2 859 I 3 423
 ---------------------------------------------------------------------
 in der Verwendungsgruppe W 1
 ---------+--------------------------------------------+--------------
@@ -1722,11 +1697,11 @@ in den I bei Führung eines Amtstitels, der einem I Dienstzulage
 Dienst- I der nachstehend angeführten Amtstitel I--------------
 klassen I vergleichbar ist I Schilling
 ---------+--------------------------------------------+--------------
-III I Leutnant I 824
-und I Oberleutnant I 989
-IV I Hauptmann I 1 153
+III I Leutnant I 848
+und I Oberleutnant I 1 018
+IV I Hauptmann I 1 186
 ---------+--------------------------------------------+--------------
-ab der Dienstklasse V 1 286
+ab der Dienstklasse V 1 323
 (2) In der Verwendungsgruppe W 3 wird die Dienstzulage durch die tatsächliche Dienstzeit in der Verwendungsgruppe bestimmt. Die als zeitverpflichteter Soldat, als gemäß § 11 des Wehrgesetzes zur Ausübung einer Unteroffiziersfunktion herangezogener Beamter oder Vertragsbediensteter oder als Vertragsbediensteter des Wachdienstes zurückgelegte Zeit ist hiebei der tatsächlichen Dienstzeit zuzurechnen.
 (3) Eine Dienstzulage der Dienststufe 1 nach den unter lit. b angeführten Ansätzen gebührt den Wachebeamten der Verwendungsgruppe W 2, die
 - 1. die Grundausbildung für dienstführende Wachebeamte oder für Kriminalbeamte der Verwendungsgruppe W 2 (Anlage 1 Z 12.3 des Beamten-Dienstrechtsgesetzes 1979) gemäß den §§ 25 bis 35 des Beamten-Dienstrechtsgesetzes 1979 erfolgreich abgeschlossen haben oder die die Ernennungserfordernisse für die Verwendungsgruppe W 2 gemäß § 192 Abs. 2 des Beamten-Dienstrechtsgesetzes 1979 erfüllt haben, oder
@@ -1744,13 +1719,13 @@ zurückgelegte Zeit bis zum Höchstausmaß von vier Jahren für die Vorrückung 
 <!-- {"label":"§ 73a","id":"NOR12102992","since":"1987-01-01","amended_by":"BGBl. Nr. 237/1987"} -->
 
 Besondere Dienstzulage
-§ 73a. Den Wachebeamten gebührt eine ruhegenußfähige besondere Dienstzulage. Sie beträgt in der Verwendungsgruppe W 3 792 S, in der Verwendungsgruppe W 2 838 S und in der Verwendungsgruppe W 1 992 S.
+§ 73a. Den Wachebeamten gebührt eine ruhegenußfähige besondere Dienstzulage. Sie beträgt in der Verwendungsgruppe W 3 815 S, in der Verwendungsgruppe W 2 862 S und in der Verwendungsgruppe W 1 1 021 S.
 
 ## § 73b
 <!-- {"label":"§ 73b","id":"NOR12102993","since":"1987-01-01","amended_by":"BGBl. Nr. 237/1987"} -->
 
 Dienstzulage
-§ 73b. (1) Dem exekutivdiensttauglichen Wachebeamten der Verwendungsgruppe W 2, der eine in der Anlage 1 Z 12.3 zum BDG 1979 angeführte Grundausbildung erfolgreich absolviert hat und ständig mit der Wahrnehmung der Aufgaben einer im Abs. 2 angeführten Richtverwendung oder einer gemäß Abs. 3 gleichzuhaltenden Verwendung betraut ist, ist für die Dauer der Betrauung mit dieser Verwendung eine ruhegenußfähige Dienstzulage von 468 S zuzuerkennen. Diese Dienstzulage ist auch dem exekutivdiensttauglichen Wachebeamten der Verwendungsgruppe W 1 zuzuerkennen. Die Zuerkennung bedarf der Zustimmung des Bundeskanzlers und des Bundesministers für Finanzen.
+§ 73b. (1) Dem exekutivdiensttauglichen Wachebeamten der Verwendungsgruppe W 2, der eine in der Anlage 1 Z 12.3 zum BDG 1979 angeführte Grundausbildung erfolgreich absolviert hat und ständig mit der Wahrnehmung der Aufgaben einer im Abs. 2 angeführten Richtverwendung oder einer gemäß Abs. 3 gleichzuhaltenden Verwendung betraut ist, ist für die Dauer der Betrauung mit dieser Verwendung eine ruhegenußfähige Dienstzulage von 482 S zuzuerkennen. Diese Dienstzulage ist auch dem exekutivdiensttauglichen Wachebeamten der Verwendungsgruppe W 1 zuzuerkennen. Die Zuerkennung bedarf der Zustimmung des Bundeskanzlers und des Bundesministers für Finanzen.
 (2) Richtverwendungen im Sinne des Abs. 1 sind:
 - 1. im Gendarmeriedienst
 Kommandant eines Gendarmeriepostens,
@@ -1793,9 +1768,9 @@ Sie beträgt:
 --------------------------------+------------------------------------
 in der Verwendungsgruppe I Schilling
 --------------------------------+------------------------------------
-W 3 I 582
-W 2 I 682
-W 1 I 780
+W 3 I 599
+W 2 I 702
+W 1 I 803
 (2) Von der Wachdienstzulage und dem der Wachdienstzulage entsprechenden Teil der Sonderzahlung ist der Pensionsbeitrag zu entrichten.
 
 ## § 75
@@ -1824,12 +1799,12 @@ in den I bei Führung eines Amtstitels, der einem I Dienstzulage
 Dienst- I der nachstehend angeführten Amtstitel I--------------
 klassen I vergleichbar ist I Schilling
 ---------+--------------------------------------------+--------------
-I Fähnrich I 660
-III I Leutnant I 824
-und I Oberleutnant I 989
-IV I Hauptmann I 1 153
+I Fähnrich I 679
+III I Leutnant I 848
+und I Oberleutnant I 1 018
+IV I Hauptmann I 1 186
 ---------+--------------------------------------------+--------------
-ab der Dienstklasse V 1 286
+ab der Dienstklasse V 1 323
 (2) Bei Anwendung des Abs. 1 ist ein Militärkapellmeister mit einer in der Verwendungsgruppe H 2 tatsächlich zurückgelegten Dienstzeit
 von weniger als drei Jahren einem Leutnant,
 von mindestens drei, aber weniger als acht Jahren einem Oberleutnant,
@@ -1845,11 +1820,11 @@ des Ruhegenusses anrechenbare Heeresdienstzulage. Die
 Heeresdienstzulage richtet sich nach der besoldungsrechtlichen
 Stellung und beträgt
 in den Gehaltsstufen 1 bis 4 der Dienstklasse III der
-Verwendungsgruppe H 2 ...............................942 S,
+Verwendungsgruppe H 2 ...............................969 S,
 in den Gehaltsstufen 5 bis 7 der Dienstklasse III der
 Verwendungsgruppe H 2, in der Dienstklasse III der
-Verwendungsgruppe H 1 und in der Dienstklasse IV ... 707 S,
-in der Dienstklasse V ................................. 469 S.
+Verwendungsgruppe H 1 und in der Dienstklasse IV ... 728 S,
+in der Dienstklasse V ................................. 483 S.
 (2) Für die Anwendung des § 33 Abs. 3 gilt die Heeresdienstzulage als Gehaltsbestandteil.
 
 ## § 77
@@ -1859,7 +1834,7 @@ Truppendienstzulage
 § 77. (1) Dem Berufsoffizier gebührt,
 - 1. solange er im Truppendienst verwendet wird,
 - 2. wenn er infolge eines im Truppendienst erlittenen Dienstunfalles nicht mehr in diesem Dienst verwendet werden kann,
-eine Truppendienstzulage von 780 S.
+eine Truppendienstzulage von 803 S.
 (2) Von der Truppendienstzulage und dem der Truppendienstzulage entsprechenden Teil der Sonderzahlung ist der Pensionsbeitrag zu entrichten.
 
 ## § 78
@@ -1912,7 +1887,7 @@ entsprechen. § 30b Abs. 2 Z 3 lit. b ist nicht anzuwenden.
 <!-- {"label":"§ 79a","id":"NOR12102999","since":"1987-01-01","amended_by":"BGBl. Nr. 237/1987"} -->
 
 Heeresdienstzulage
-§ 79a. Dem zeitverpflichteten Soldaten gebührt eine Heeresdienstzulage in der Höhe von 2 001 S.
+§ 79a. Dem zeitverpflichteten Soldaten gebührt eine Heeresdienstzulage in der Höhe von 2 059 S.
 
 ## § 79b
 <!-- {"label":"§ 79b","id":"NOR12103000","since":"1987-01-01","amended_by":"BGBl. Nr. 237/1987"} -->
@@ -1927,8 +1902,8 @@ Verwendung im Probedienst in einem Wachekörper erlittenen
 Dienstunfalles nicht mehr in diesen Diensten verwendet werden
 kann,
 eine Truppenverwendungszulage. Sie beträgt
-in der Verwendungsgruppe H 4 ..................... 383 S,
-in der Verwendungsgruppe H 3 ..................... 461 S.
+in der Verwendungsgruppe H 4 ..................... 394 S,
+in der Verwendungsgruppe H 3 ..................... 474 S.
 
 ## § 80
 <!-- {"label":"§ 80","id":"NOR12094259","since":"1956-02-01"} -->
@@ -1978,31 +1953,24 @@ Ge- I PT 9 PT 8 PT 7 PT 6 PT 5 PT 4 PT 3 PT 2 PT 1
 halts- I------------------------------------------------------------
 stufe I Schilling
 -------+-------------------------------------------------------------
-1 9 812 10 280 10 388 10 770 10 770 12 300 12 300 12 300 15 071
-2 9 905 10 395 10 540 10 902 10 902 12 583 12 583 12 583 15 071
-3 10 004 10 531 10 712 11 078 11 690 12 919 12 919 12 919 15 071
-4 10 109 10 687 10 904 11 297 11 732 13 313 13 322 13 322 15 900
-5 10 220 10 864 11 117 11 559 11 853 13 758 13 788 14 140 16 777
-6 10 336 11 062 11 350 11 866 12 054 14 253 14 317 14 679 17 705
-7 10 458 11 281 11 603 12 215 12 334 14 797 14 913 15 301 18 682
-8 10 586 11 520 11 876 12 608 12 694 15 391 15 570 16 003 19 710
-9 10 720 11 780 12 170 13 045 13 134 16 035 16 293 16 787 20 785
-10 10 860 12 061 12 484 13 525 13 653 16 730 17 079 17 654 21 912
-11 11 005 12 362 12 818 14 049 14 252 17 474 17 930 18 601 23 088
-12 11 156 12 684 13 172 14 616 14 930 18 268 18 846 19 631 24 314
-13 11 314 13 027 13 547 15 227 15 688 19 112 19 826 20 743 25 590
--------+-------------------------------------------------------------
-in I in der Verwendungsgruppe
-der I------------------------------------------------------------
-Ge- I PT 9 PT 8 PT 7 PT 6 PT 5 PT 4 PT 3 PT 2 PT 1
-halts- I------------------------------------------------------------
-stufe I Schilling
--------+-------------------------------------------------------------
-14 11 476 13 390 13 942 15 881 16 526 20 005 20 868 21 938 26 916
-15 11 645 13 775 14 357 16 579 17 443 20 948 21 975 23 213 28 290
-16 11 820 14 179 14 792 17 320 18 440 21 943 23 147 24 572 29 715
-17 12 000 14 605 15 248 18 105 19 516 22 986 24 382 26 011 31 190
-(3) Den im § 184b Abs. 4 BDG 1979 angeführten Beamten gebührt während der Zeit ihrer innerbetrieblichen Ausbildung zu dem gemäß Abs. 2 in Betracht kommenden Gehalt eine ruhegenußfähige Ergänzungszulage von 2 177 S. Diese Ergänzungszulage erhöht sich nach zweijähriger Verwendung auf 2 374 S.
+1 10 097 10 578 10 689 11 082 11 082 12 657 12 657 12 657 15 508
+2 10 192 10 696 10 846 11 218 11 218 12 948 12 948 12 948 15 508
+3 10 294 10 836 11 023 11 399 12 029 13 294 13 294 13 294 15 508
+4 10 402 10 997 11 220 11 625 12 072 13 699 13 708 13 708 16 361
+5 10 516 11 179 11 439 11 894 12 197 14 157 14 188 14 550 17 264
+6 10 636 11 383 11 679 12 210 12 404 14 666 14 732 15 105 18 218
+7 10 761 11 608 11 939 12 569 12 692 15 226 15 345 15 745 19 224
+8 10 893 11 854 12 220 12 974 13 062 15 837 16 022 16 467 20 282
+9 11 031 12 122 12 523 13 423 13 515 16 500 16 765 17 274 21 388
+10 11 175 12 411 12 846 13 917 14 049 17 215 17 574 18 166 22 547
+11 11 324 12 720 13 190 14 456 14 665 17 981 18 450 19 140 23 758
+12 11 480 13 052 13 554 15 040 15 363 18 798 19 393 20 200 25 019
+13 11 642 13 405 13 940 15 669 16 143 19 666 20 401 21 345 26 332
+14 11 809 13 778 14 346 16 342 17 005 20 585 21 473 22 574 27 697
+15 11 983 14 174 14 773 17 060 17 949 21 555 22 612 23 886 29 110
+16 12 163 14 590 15 221 17 822 18 975 22 579 23 818 25 285 30 577
+17 12 348 15 029 15 690 18 630 20 082 23 653 25 089 26 765 32 095
+(3) Den im § 184b Abs. 4 BDG 1979 angeführten Beamten gebührt während der Zeit ihrer innerbetrieblichen Ausbildung zu dem gemäß Abs. 2 in Betracht kommenden Gehalt eine ruhegenußfähige Ergänzungszulage von 2 240 S. Diese Ergänzungszulage erhöht sich nach zweijähriger Verwendung auf 2 443 S.
 (4) Das Gehalt des Beamten der Post- und Telegraphenverwaltung beginnt, soweit im folgenden nicht anderes bestimmt wird, mit der Gehaltsstufe 1. Wenn es jedoch besondere dienstliche Rücksichten geboten erscheinen lassen, kann dem Beamten der Post- und Telegraphenverwaltung bei der Anstellung durch Verfügung des Bundespräsidenten unmittelbar eine höhere Gehaltsstufe zuerkannt werden; hiebei ist nach Maßgabe der Bestimmungen über den Vorrückungsstichtag auf die bisherige Berufslaufbahn und die künftige Verwendung des Beamten Bedacht zu nehmen.
 
 ## § 82b
@@ -2020,120 +1988,113 @@ Dienstzulage, Dienstabgeltung
 § 82c. (1) Dem Beamten der Post- und Telegraphenverwaltung, der dauernd mit der Ausübung einer im Abs. 2 oder in einer Verordnung gemäß Abs. 3 angeführten Funktion betraut ist, gebührt eine ruhegenußfähige Dienstzulage. Sie beträgt:
 -------------+-----------+--------------------------+----------------
 I I in den Gehaltsstufen I ab der
-auf Arbeits- I in der I--------------------------I Gehaltsstufe
-plätzen der I Dienst- I 1 bis 10 11 bis 14 I 15
-Verwendungs- I zulagen- I--------------------------+----------------
+auf Arbeits- I in der I-----------+--------------I Gehaltsstufe
+plätzen der I Dienst- I 1 bis 10 I 11 bis 14 I 15
+Verwendungs- I zulagen- I-----------+--------------+----------------
 gruppe I gruppe I Schilling
 -------------+-----------+-------------------------------------------
-1 8 966 11 207 20 172
-PT 1 2 6 724 8 966 17 930
-3 6 163 8 405 11 207
+S 10 475 20 000 32 000
+1 9 226 11 532 20 757
+PT 1 2 6 919 9 226 18 450
+3 6 342 8 649 11 532
 ---------------------------------------------------------------------
-1 5 603 7 845 9 525
-PT 2 2 2 240 5 043 6 724
-3 1 121 2 240 4 483
+1 5 765 8 073 9 801
+2 2 305 5 189 6 919
+PT 2 2 b 808 2 305 6 919
+3 1 154 2 305 4 613
 ---------------------------------------------------------------------
-1 1 121 2 240 3 362
-PT 3 2 785 1 569 2 353
-3 560 897 1 232
+1 1 154 2 305 3 459
+PT 3 2 808 1 615 2 421
+3 576 923 1 268
 ---------------------------------------------------------------------
--------------+-----------+--------------------------+----------------
-I I in den Gehaltsstufen I ab der
-auf Arbeits- I in der I--------------------------I Gehaltsstufe
-plätzen der I Dienst- I 1 bis 10 11 bis 14 I 15
-Verwendungs- I zulagen- I--------------------------+----------------
-gruppe I gruppe I Schilling
--------------+-----------+-------------------------------------------
-PT 4 1 392 728 1 064
+PT 4 1 403 749 1 095
 ---------------------------------------------------------------------
-PT 5 1 224 336 448
-(2) Den Dienstzulagengruppen werden folgende Richtfunktionen zugewiesen:
+PT 5 1 230 346 461
+(2) Den Dienstzulagengruppen werden folgende Richtfunktionen
+zugewiesen:
 ---------------------------------------------------------------------
-in der der im
-Verwen- Dienst- ----------------------------------------------------
-dungs zulagen- Post- Postauto- Fernmelde-
-gruppe gruppe dienst dienst dienst
+in der der
+Verwen- Dienst- im
+dung- zulagen- -------------------------------------------------
+gruppe gruppe Postdienst Postautodienst Fernmeldedienst
 ---------------------------------------------------------------------
-Leiter der Post- Leiter des Fern-
-1 -- autobetriebslei- meldebetriebsam-
-tung Wien tes Wien, Graz
-oder Linz
---------------------------------------------------------------
-Leiter einer son- Leiter eines
-PT 1 2 -- stigen Postautobe- sonstigen Fern-
-triebsleitung meldebetriebs-
-amtes
---------------------------------------------------------------
-Stellvertreter des Stellvertreter
-3 -- Leiters einer Post- des Leiters ein-
-autobetriebsleitung es Fernmeldebe-
-triebsamtes
+Leiter des
+S - - Fernmelde-
+technischen
+Zentralamtes
+-------------------------------------------------------------
+Leiter der Leiter des
+Postautobe- Fernmelde-
+1 - triebsleitung betriebsamtes
+Wien Wien, Graz oder
+Linz
+PT 1 -------------------------------------------------------------
+Leiter einer Leiter eines
+2 - sonstigen sonstigen
+Postautobe- Fernmeldebe-
+triebsleitung triebsamtes
+-------------------------------------------------------------
+Stellvertreter Stellvertreter
+des Leiters des Leiters
+3 - einer eines
+Postautobe- Fernmelde-
+triebsleitung betriebsamtes
 ---------------------------------------------------------------------
-in der der im
-Verwen- Dienst- ----------------------------------------------------
-dungs zulagen- Post- Postauto- Fernmelde-
-gruppe gruppe dienst dienst dienst
----------------------------------------------------------------------
-Leiter eines Leiter der Post- Leiter der tech-
-Postamtes autohauptwerk- nischen Stelle
-1 I. Klasse stätte in einem Fern-
-erster Stufe meldebetriebs-
-amt
-PT 2 --------------------------------------------------------------
-Leiter eines Leiter einer Ver- Leiter eines Be-
-Postamtes waltungsabteilung triebsbezirkes
-I. Klasse in einer Postauto- mit mehr als
-2 zweiter Stufe betriebsleitung 15 000 Teilneh-
-mern oder eines
-Betriebsbezirkes
-B in einem Fern-
-meldebetriebsamt
----------------------------------------------------------------------
-in der der im
-Verwen- Dienst- ----------------------------------------------------
-dungs zulagen- Post- Postauto- Fernmelde-
-gruppe gruppe dienst dienst dienst
----------------------------------------------------------------------
-Leiter eines Leiter einer Post- Leiter der
-PT 2 3 Postamtes garage I Stromver-
+Leiter eines Leiter der Leiter der
+Postamtes Postauto- Technischen
+1 I. Klasse hauptwerk- Stelle in einem
+erster Stufe stätte Fernmelde-
+betriebsamt
+-------------------------------------------------------------
+Leiter eines Leiter einer Leiter eines
+Postamtes Verwal- Betriebsbezirkes
+I. Klasse tungsabteilung mit mehr als
+zweiter Stufe in einer 15 000
+Postautobe- Teilnehmern
+2 triebsleitung oder eines
+Betriebsbe-
+zirkes B in
+einem
+PT 2 Fernmeldebe-
+triebsamt
+-------------------------------------------------------------
+Referent in
+gehobener
+technischer
+2 b - - Verwendung im
+Fernmelde-
+technischen
+Zentralamt
+-------------------------------------------------------------
+Leiter eines Leiter einer Leiter der
+3 Postamtes Postgarage I Stromver-
 I. Klasse sorgungsaufsicht
 dritter Stufe
 ---------------------------------------------------------------------
----------------------------------------------------------------------
-in der der im
-Verwen- Dienst- ----------------------------------------------------
-dungs zulagen- Post- Postauto- Fernmelde-
-gruppe gruppe dienst dienst dienst
----------------------------------------------------------------------
-Leiter eines Leiter einer Post- Leiter einer
-1 Postamtes garage II Fernmeldezeug-
-II. Klasse abteilung
+Leiter eines Leiter einer Leiter einer
+1 Postamtes Postgarage II Fernmelde-
+II. Klasse zeugabteilung
 erster Stufe
---------------------------------------------------------------
-Leiter eines Leiter einer Post- Meßspezialist
-2 Postamtes garage III
-PT 3 II. Klasse
-zweiter Stufe
---------------------------------------------------------------
-Leiter eines
-3 Postamtes -- --
+-------------------------------------------------------------
+Leiter eines Leiter einer Meßspezialist
+2 Postamtes Postgarage III
 II. Klasse
-dritter Stufe
+PT 3 zweiter Stufe
+-------------------------------------------------------------
+Leiter eines Systemtechniker/
+Postamtes OES im Turnus-
+3 II. Klasse - dienst mit
+dritter Stufe regelmäßigem
+Nachtdienst
 ---------------------------------------------------------------------
-in der der im
-Verwen- Dienst- ----------------------------------------------------
-dungs zulagen- Post- Postauto- Fernmelde-
-gruppe gruppe dienst dienst dienst
----------------------------------------------------------------------
-Leiter eines Leiter einer Post- Heimaufsicht in
-PT 4 1 Postamtes garage IV einem Lehrlings-
-II. Klasse heim
+Leiter eines Leiter einer Heimaufsicht in
+PT 4 1 Postamtes Postgarage IV einem Lehrlings-
+II. Klasse wohnheim
 vierter Stufe
 ---------------------------------------------------------------------
 Leiter eines
-PT 5 1 Postamtes -- --
+PT 5 1 Postamtes - -''
 III. Klasse
----------------------------------------------------------------------
 (3) Durch Verordnung sind den Dienstzulagengruppen weitere Funktionen zuzuordnen, die den im Abs. 2 angeführten Richtfunktionen hinsichtlich ihrer Bedeutung und der mit ihrer Ausübung verbundenen Verantwortung gleichzuhalten sind. Bei der Zuordnung der Funktionen sind insbesondere Art und Schwierigkeit der Tätigkeit, der Umfang des Aufgabenbereiches, die dem Arbeitsplatzinhaber in seinem Aufgabenbereich eingeräumte Selbständigkeit, die Verfügungsberechtigung, die Eigenverantwortlichkeit der Tätigkeit und die organisatorische Stellung des Arbeitsplatzes zu berücksichtigen. Diese Verordnung ist vom Bundesminister für Verkehr im Einvernehmen mit dem Bundeskanzler zu erlassen.
 (4) Durch die für die Verwendungsgruppe PT 1 vorgesehene Dienstzulage gelten alle Mehrleistungen des Beamten in zeitlicher und mengenmäßiger Hinsicht als abgegolten. Jeweils die Hälfte dieser Dienstzulage gilt als Abgeltung für zeitliche Mehrleistungen.
 (5) Dem Beamten der Post- und Telegraphenverwaltung, der dauernd mit der Ausübung einer der nachstehend angeführten Verwendungen betraut ist, gebührt eine ruhegenußfähige Dienstzulage. Sie beträgt:
@@ -2142,14 +2103,14 @@ in der in der für die Verwendung
 Verwendungs- Dienstzulagen- als (im) Schilling
 gruppe gruppe
 ---------------------------------------------------------------------
-PT 5 A Bautruppführer 672
+PT 5 A Bautruppführer 691
 ---------------------------------------------------------------------
 Dienst des
 Facharbeiters
 als Vorarbeiter,
 der im
 einschlägigen
-PT 7 A Lehrberuf 336
+PT 7 A Lehrberuf 346
 verwendet wird
 und mit der
 Überwachung der
@@ -2157,21 +2118,16 @@ Tätigkeit
 anderer Arbeiter
 beauftragt ist
 ---------------------------------------------------------------------
----------------------------------------------------------------------
-in der in der für die Verwendung
-Verwendungs- Dienstzulagen- als (im) Schilling
-gruppe gruppe
----------------------------------------------------------------------
-A Omnibuslenkerdienst 1 636
-PT 8
-B Landzustelldienst,
-Codierer bei 336
+A Omnibuslenkerdienst 1 683
+-------------------------------------------------------
+PT 8 B Landzustelldienst,
+Codierer bei 346
 automatischen
 Verteilanlagen
 Die für den Omnibuslenkerdienst vorgesehene Dienstzulage gebührt dem Beamten der Verwendungsgruppe PT 8 auch dann, wenn er infolge eines im Omnibuslenkerdienst erlittenen Dienstunfalles nicht mehr in diesem Dienst verwendet werden kann.
 (6) Durch Verordnung können weitere Verwendungen der Verwendungsgruppe PT 5 der Anwendung des Abs. 5 unterstellt werden, wenn sie hinsichtlich ihrer Bedeutung und der mit ihrer Ausübung verbundenen Verantwortung der im Abs. 5 angeführten Verwendung eines Bautruppführers gleichzuhalten sind. Diese Verordnung ist vom Bundesminister für Verkehr im Einvernehmen mit dem Bundeskanzler zu erlassen. Abs. 3 zweiter Satz ist sinngemäß anzuwenden.
 (7) Übt ein Beamter der Post- und Telegraphenverwaltung eine im Abs. 2 oder 5 angeführte oder gemäß Verordnung nach Abs. 3 oder 6 gleichzuhaltende Verwendung nicht dauernd, aber mindestens während eines Kalendermonates aus, so gebührt ihm hiefür eine nicht ruhegenußfähige Dienstabgeltung im Ausmaß der Dienstzulage, die sich gemäß den entsprechenden Bestimmungen des Abs. 2 beziehungsweise Abs. 5 ergibt. Hat der Beamte bereits Anspruch auf eine Dienstzulage, so gebührt die Dienstabgeltung nur in dem diese Dienstzulage übersteigenden Ausmaß. Abs. 4 ist sinngemäß anzuwenden.
-(8) Auf Beamte, die mit der vertretungsweisen Wahrnehmung wechselnder Arbeitsplätze betraut sind, sind Abs. 7 und gegebenenfalls § 82d Abs. 2 mit der Maßgabe anzuwenden, daß die verschiedenen Vertretungstätigkeiten wie eine durchgehende Vertretungstätigkeit zu werten sind. Die Höhe der Dienstabgeltung und einer allfälligen Verwendungsabgeltung nach § 82d Abs. 2 ist je nach ausgeübter Tätigkeit anteilsmäßig zu ermitteln. Arbeitsfreie Tage sind hiebei der unmittelbar zuvor ausgeübten Tätigkeit zuzurechnen.
+(8) Auf Beamte, die mit der vertretungsweisen Wahrnehmung wechselnder Arbeitsplätze betraut sind, sind Abs. 7 und gegebenenfalls § 82d Abs. 2 (Anm.: richtig: § 82d Abs. 3 siehe Z. 60 BGBl. Nr. 237/1987) mit der Maßgabe anzuwenden, daß die verschiedenen Vertretungstätigkeiten wie eine durchgehende Vertretungstätigkeit zu werten sind. Die Höhe der Dienstabgeltung und einer allfälligen Verwendungsabgeltung nach § 82d Abs. 2 (Anm.: richtig: § 82d Abs. 3 siehe Z. 60 BGBl. Nr. 237/1987) ist je nach ausgeübter Tätigkeit anteilsmäßig zu ermitteln. Arbeitsfreie Tage sind hiebei der unmittelbar zuvor ausgeübten Tätigkeit zuzurechnen.
 (9) Die Abs. 1 bis 8 sind nicht auf Zeiten anzuwenden, in denen die vom Beamten ausgeübte Verwendung einer niedrigeren Verwendungsgruppe zugeordnet ist als jener, der der Beamte angehört.
 
 ## § 82d
@@ -2214,7 +2170,7 @@ ABSCHNITT X
 ## § 85b
 <!-- {"label":"§ 85b","id":"NOR12103004","since":"1987-01-01","amended_by":"BGBl. Nr. 237/1987"} -->
 
-§ 85b. (1) Die Dienstzulage gemäß § 58 Abs. 6 erhöht sich für Fremdsprachlehrer der Verwendungsgruppe L 3 mit der Lehrbefähigung für den Fremdsprachenunterricht an Volks- und Hauptschulen um 368 S.
+§ 85b. (1) Die Dienstzulage gemäß § 58 Abs. 6 erhöht sich für Fremdsprachlehrer der Verwendungsgruppe L 3 mit der Lehrbefähigung für den Fremdsprachenunterricht an Volks- und Hauptschulen um 379 S.
 (2) Übungskindergärtnerinnen der Verwendungsgruppe L 3 gebührt eine für die Bemessung des Ruhegenusses anrechenbare Dienstzulage im Ausmaß der Dienstzulage gemäß § 58 Abs. 6.
 
 ## § 85c
@@ -2225,7 +2181,7 @@ ABSCHNITT X
 ## § 85d
 <!-- {"label":"§ 85d","id":"NOR12103005","since":"1987-01-01","amended_by":"BGBl. Nr. 237/1987"} -->
 
-§ 85d. (1) Beamten, die nach § 11 des Wehrgesetzes 1978 zur Ausübung einer Unteroffiziersfunktion herangezogen werden, gebührt für die Dauer dieser Verwendung eine für die Bemessung des Ruhegenusses anrechenbare Heeresdienstzulage in der Höhe von 1 764 S.
+§ 85d. (1) Beamten, die nach § 11 des Wehrgesetzes 1978 zur Ausübung einer Unteroffiziersfunktion herangezogen werden, gebührt für die Dauer dieser Verwendung eine für die Bemessung des Ruhegenusses anrechenbare Heeresdienstzulage in der Höhe von 1 815 S.
 (2) Auf die im Abs. 1 angeführten Beamten sind die §§ 30b und 30c in Verbindung mit § 78 Abs. 4 erster Satz sinngemäß anzuwenden.
 (3) § 75 Abs. 4 ist auf die dem Anwendungsbereich des Heeresdisziplinargesetzes 1985 unterliegenden Beamten, die nach § 11 des Wehrgesetzes 1978 zur Ausübung einer Unteroffiziersfunktion herangezogen sind, sinngemäß anzuwenden.
 
@@ -2235,59 +2191,58 @@ ABSCHNITT X
 § 86. (1) Die Zeit, die ein Beamter in den Jahren 1938 bis 1945 wegen seiner politischen Gesinnung oder wegen tatsächlicher oder angeblicher Betätigung gegen die nationalsozialistische Gewaltherrschaft oder in den Jahren 1933 bis 1938 wegen Betätigung für eine aufgelöste Partei, ausgenommen die NSDAP und den Heimatschutz (Richtung Kammerhofer), in gerichtlicher oder polizeilicher Haft zugebracht hat, ist, wenn die Zeit nach den geltenden Vorschriften für die Vorrückung anrechenbar ist und wenn die Haft nicht auf Handlungen zurückgeht, die den Betroffenen der Begünstigung unwürdig erscheinen lassen, in doppeltem Ausmaß anzurechnen.
 (2) Ein Beamter, der dem im Abs. 1 umschriebenen Personenkreis angehört, kann durch Vorrückung die nachstehenden weiteren Gehaltsstufen erreichen:
 - 1. Beamte der Allgemeinen Verwaltung, Wachebeamte und Berufsoffiziere
-  - a) in den Verwendungsgruppen E und D
-------------------------------+--------------------------------------
-in der I in der
-Verwendungsgruppe E, I Verwendungsgruppe D,
-Dienstklasse III I Dienstklasse III
---------------+---------------+-----------------+--------------------
-die Gehalts- I Schilling I die Gehalts- I Schilling
-stufe I I stufe I
---------------+---------------+-----------------+--------------------
-19 I 10 656 I 18 I 13 195
-20 I 10 788 I 19 I 13 837
-- b) in den Verwendungsgruppen A, H 1, B, W 1, H 2, C und W 2
-----------+----------------------------------------------------------
-I die Gehaltsstufe
-in der I----------------------------------------------------------
-Dienst- I 10 I 9 I 7
-klasse I----------------------------------------------------------
-I Schilling
-----------+----------------------------------------------------------
-I I I
-IV I 18 324 I - I -
-V I 22 368 I - I -
-VI I 28 388 I - I -
-VII I 40 368 I - I -
-VIII I - I 54 258 I -
-IX I - I - I 65 374
-- 2. Beamte in handwerklicher Verwendung
-----------+----------------------------------------------------------
-I in der Dienstklasse
-I-----------+----------------------------------------------
-die I IV I III
-Gehalts- I-----------+-----------+---------+---------+--------------
-stufe I P 1 I P 2 I P 3 I P 4 I P 5
-I-----------+-----------+---------+---------+--------------
-I Schilling
-----------+-----------+-----------+---------+---------+--------------
-10 I 18 324 I - I - I - I -
-18 I - I 13 600 I 13 195 I - I -
-19 I - I 14 099 I 13 837 I 11 544 I 10 656
-20 I - I - I - I 11 713 I 10 788
-- 3. Universitäts(Hochschul)professoren
--------------+-------------------------------------------------------
+a) in den Verwendungsgruppen E und D
+---------------------------------------------------------------------
+in der in der
+Verwendungsgruppe E, Verwendungsgruppe D,
+Dienstklasse III Dienstklasse III
+---------------------------------------------------------------------
+die Gehalts- Schilling die Gehalts- Schilling
+stufe stufe
+---------------------------------------------------------------------
+19 10 965 18 13 578
+20 11 101 19 14 238
+b) in den Verwendungsgruppen A, H 1, B, W 1, H 2, C und W 2
+---------------------------------------------------------------------
+die Gehaltsstufe
+in der ---------------------------------------------------------
+Dienst- 10 9 7
+klasse ---------------------------------------------------------
+Schilling
+---------------------------------------------------------------------
+IV 18 855 - -
+V 23 017 - -
+VI 29 211 - -
+VII 41 539 - -
+VIII - 55 831 -
+IX - - 67 270
+2. Beamte in handwerklicher Verwendung
+---------------------------------------------------------------------
+in der Dienstklasse
+----------------------------------------------------------
+IV III
+die ----------------------------------------------------------
+Gehalts- P 1 P 2 P 3 P 4 P 5
+stufe ----------------------------------------------------------
+Schilling
+---------------------------------------------------------------------
+10 18 855 - - - -
+18 - 13 994 13 578 - -
+19 - 14 508 14 238 11 879 10 965
+20 - - - 12 053 11 101
+3. Universitäts(Hochschul)professoren
+---------------------------------------------------------------------
 I für
-I---------------------------+---------------------------
+--------------------------------------------------------
 in der I Außerordentliche I Ordentliche
 Gehalts- I Universitätsprofessoren I Universitäts(Hoch-
 stufe I I schul)professoren
-I---------------------------+---------------------------
+--------------------------------------------------------
 I Schilling
--------------+---------------------------+---------------------------
-11 I - I 54 164
-16 I 48 644 I -
-- 4. Lehrer
+---------------------------------------------------------------------
+11 - 55 735
+16 50 055 -
+4. Lehrer
 ---------------------------------------------------------------------
 in der Verwendungsgruppe
 die --------------------------------------------------------------
@@ -2295,19 +2250,19 @@ Ge- L 3 L 2b 1 L 2b 2 L 2b 3 L 2a 1 L 2a 2 L 1 L PA
 halts- --------------------------------------------------------------
 stufe Schilling
 ---------------------------------------------------------------------
-18 18 642 23 330 25 288 25 773 27 377 31 580 - -
-19 19 388 24 283 26 294 26 779 28 408 32 871 39 008 44 559
-20 - - - - - - 41 006 46 662
-- 5. Beamte des Schulaufsichtsdienstes
-----------------+----------------------------------------------------
+18 19 183 24 007 26 021 26 520 28 171 32 496 - -
+19 19 950 24 987 27 057 27 556 29 232 33 824 40 139 45 851
+20 - - - - - - 42 195 48 015
+5. Beamte des Schulaufsichtsdienstes
+-------------+-------------------------------------------------------
 I in der Verwendungsgruppe
-die I------------------------+---------------------------
-Gehaltsstufe I S 2 I S 1
-I------------------------+---------------------------
+die I--------------------+----------------------------------
+Gehalts- I S 2 I S 1
+stufe I--------------------+----------------------------------
 I Schilling
-----------------+------------------------+---------------------------
-11 I 40 542 I 49 928
-- 6. Beamte der Post- und Telegraphenverwaltung
+-------------+-------------------------------------------------------
+11 41 718 51 376
+6. Beamte der Post- und Telegraphenverwaltung
 -------+-------------------------------------------------------------
 in I in der Verwendungsgruppe
 der I------------------------------------------------------------
@@ -2315,10 +2270,10 @@ Ge- I PT 9 PT 8 PT 7 PT 6 PT 5 PT 4 PT 3 PT 2 PT 1
 halts- I------------------------------------------------------------
 stufe I Schilling
 -------+-------------------------------------------------------------
-18 12 180 15 031 15 704 18 890 20 592 24 030 25 618 27 451 32 665
-19 12 360 15 457 16 160 - - - - - -''
+18 12 533 15 467 16 159 19 438 21 189 24 727 26 361 28 247 33 612
+19 12 718 15 905 16 629 - - - - - -''
 Diese weiteren Gehaltsstufen sind bei der Beurteilung des Anspruches auf eine Dienstalterszulage außer Betracht zu lassen.
-(3) Staatsanwälten, die dem im Abs. 1 umschriebenen Personenkreis angehören, gebührt nach zwei in der Gehaltsstufe 16 verbrachten Jahren eine Erhöhung des Gehaltes um 2 789 S. Die §§ 8 und 10 sind sinngemäß anzuwenden.
+(3) Staatsanwälten, die dem im Abs. 1 umschriebenen Personenkreis angehören, gebührt nach zwei in der Gehaltsstufe 16 verbrachten Jahren eine Erhöhung des Gehaltes um 2 870 S. Die §§ 8 und 10 sind sinngemäß anzuwenden.
 (4) Abs. 3 ist auch auf die im § 43 Abs. 2 genannten Staatsanwälte anzuwenden, wenn ihre gemäß § 42 Abs. 6 für die Vorrückung anrechenbare Dienstzeit die für den Anfall der Erhöhung des Gehaltes gemäß Abs. 3 erforderliche Dauer erreicht.
 
 ## § 87
@@ -2482,34 +2437,28 @@ Artikel IV
 (1) Einem Universitäts(Hochschul)assistenten, der sich vor dem 1. Jänner 1978 im Dienststand befunden hat, gebührt zu seinem Gehalt gemäß § 48 Abs. 1 des Gehaltsgesetzes 1956 eine ruhegnußfähige Ergänzungszulage auf den jeweiligen Gehalt der entsprechenden Gehaltsstufe des Gehaltes gemäß Abs. 3.
 (2) Einem Universitäts(Hochschul)assistenten, der vor dem 1. Jänner 1978 im Bezug einer Verwendungszulage gemäß § 30a Abs. 1 Z 2 des Gehaltsgesetzes 1956 im Zusammenhang mit § 48 Abs. 8 des Gehaltsgesetzes 1956 in der bis zum 31. Dezember 1977 geltenden Fassung stand, gebührt ab 1. Jänner 1978 zu seinem Gehalt und einer allfälligen ruhegenußfähigen Ergänzungszulage gemäß Abs. 1 eine weitere ruhegenußfähige Ergänzungszulage im Ausmaß des Unterschiedsbetrages zwischen der jeweiligen Dienstzulage gemäß § 48 Abs. 2 des Gehaltsgesetzes 1956 und der ihm vor dem 1. Jänner 1978 zuerkannten Verwendungszulage. Bei der Ermittlung der vor dem 1. Jänner 1978 zuerkannten Verwendungszulage ist der auf volle Schillingbeträge gerundete durchschnittliche Vorrückungsbetrag zwischen den Gehaltsstufen 8 und 13 aus dem Gehalt gemäß Abs. 3 heranzuziehen.
 (3) Der Berechnung der Ergänzungszulage ist folgender Gehalt zugrunde zu legen:
------------------------------+---------------------------------------
-I Gehalt
-Gehaltsstufe I---------------------------------------
-I Schilling
------------------------------+---------------------------------------
-2 I 15 317
-3 I 15 317
-4 I 15 317
-5 I 15 317
-6 I 16 468
-7 I 18 762
------------------------------+---------------------------------------
-I Gehalt
-Gehaltsstufe I---------------------------------------
-I Schilling
------------------------------+---------------------------------------
-8 I 19 913
-9 I 21 062
-10 I 22 208
-11 I 23 360
-12 I 24 507
-13 I 25 657
-14 I 26 806
-15 I 27 953
-16 I 28 456
-17 I 28 953
-18 1. und 2. Jahr I 29 452
-18 ab 3. Jahr I 29 951
+---------------------------------------------------------------------
+Gehaltsstufe Schilling
+---------------------------------------------------------------------
+2 15 761
+3 15 761
+4 15 761
+5 15 761
+6 16 946
+7 19 306
+8 20 490
+9 21 673
+10 22 852
+11 24 037
+12 25 218
+13 26 401
+14 27 583
+15 28 764
+16 29 281
+17 29 793
+18 1. und 30 306
+2. Jahr
+18 ab 3. Jahr 30 820
 (4) (Anm.: Aufgehoben durch Art. XI Z 5 des Bundesgesetzes BGBl. Nr. 306/1981)
 
 ## Art. 5
@@ -2587,7 +2536,7 @@ Artikel XI
 
 Artikel XII
 (Anm.: Zu § 59 des Gehaltsgesetzes 1956, BGBl. Nr. 54)
-(1) Einem als Klassenlehrer verwendeten Volksschullehrer gebührt für die Unterrichtserteilung in der verbindlichen Übung "Lebende Fremdsprache" eine Dienstzulage. Diese Dienstzulage beträgt, wenn er in diesem Gegenstand dauernd unterrichtet, 812 S je Monatswochenstunde. Durch diese Dienstzulage werden die Unterrichtsstunden in der verbindlichen Übung "Lebende Fremdsprache" zur Gänze abgegolten; sie sind daher weder auf das Ausmaß der Lehrverpflichtung anzurechnen, noch als Mehrdienstleistung zu vergüten.
+(1) Einem als Klassenlehrer verwendeten Volksschullehrer gebührt für die Unterrichtserteilung in der verbindlichen Übung "Lebende Fremdsprache" eine Dienstzulage. Diese Dienstzulage beträgt, wenn er in diesem Gegenstand dauernd unterrichtet, 836 S je Monatswochenstunde. Durch diese Dienstzulage werden die Unterrichtsstunden in der verbindlichen Übung "Lebende Fremdsprache" zur Gänze abgegolten; sie sind daher weder auf das Ausmaß der Lehrverpflichtung anzurechnen, noch als Mehrdienstleistung zu vergüten.
 (2) Für eine vertretungsweise gehaltene Unterrichtsstunde in der verbindlichen Übung "Lebende Fremdsprache" gebührt eine Vergütung in der Höhe von 25 vH des in Abs. 1 angeführten Betrages.
 (3) Auf die Dienstzulage gemäß Abs. 1 und die Vergütung gemäß Abs. 2 sind die für die nebengebührenzulagenrechtliche Behandlung der Mehrdienstleistungsvergütung gemäß § 61 des Gehaltsgesetzes 1956 maßgebenden Bestimmungen des Nebengebührenzulagengesetzes, BGBl. Nr. 485/1971, sinngemäß anzuwenden.
 
