@@ -193,13 +193,6 @@ language_status: "official"
 **Leistungszuständigkeit der Versicherungsträger.**
 § 246. Die Feststellung und Gewährung der Leistung obliegt dem Versicherungsträger des Zweiges der Pensionsversicherung, dem der Versicherte nach § 245 leistungszugehörig ist (leistungszuständiger Versicherungsträger). Bei Leistungszugehörigkeit zur Pensionsversicherung der Arbeiter ist, wenn in den letzten 15 Jahren vor dem Stichtag (§ 223 Abs. 2) Versicherungsmonate bei mehreren Trägern dieses Zweiges erworben worden sind, der leistungszuständige Versicherungsträger unter entsprechender Anwendung des § 245 zu bestimmen.
 
-## § 272
-<!-- {"label":"§ 272","id":"NOR12093789","since":"1956-01-01"} -->
-
-**Berufsunfähigkeitsrente bei Arbeitslosigkeit.**
-§ 272. (1) Anspruch auf Berufsunfähigkeitsrente hat, wenn die allgemeinen Voraussetzungen für den Anspruch (§ 235) erfüllt sind, auch der Versicherte, der das 60. Lebensjahr vollendet hat und seit mindestens einem Jahr ununterbrochen arbeitslos im Sinne des § 11 des Arbeitslosenversicherungsgesetzes, BGBl. Nr. 184/1949, in der jeweils geltenden Fassung ist, für die weitere Dauer der Arbeitslosigkeit. Die Rente fällt mit dem Ablauf des Monates weg, in dem der Berechtigte eine pensionsversicherungspflichtige Beschäftigung oder eine selbständige Erwerbstätigkeit antritt. § 253 Abs. 2 und § 254 Abs. 3 sind auf die Berufsunfähigkeitsrente bei Arbeitslosigkeit entsprechend anzuwenden.
-(2) Ist eine Rente nach Abs. 1 wegen Antritt einer Beschäftigung oder selbständigen Erwerbstätigkeit weggefallen und endet die Beschäftigung (Erwerbstätigkeit), so lebt die Rente auf die dem Träger der Pensionsversicherung erstattete Anzeige über das Ende der Beschäftigung im früher gewährten Ausmaß wieder auf, und zwar mit dem dem Ende der Beschäftigung folgenden Monatsersten, wenn die Anzeige vor Ablauf des dem Ende der Beschäftigung folgenden Monates erstattet wird, sonst mit dem der Erstattung der Anzeige folgenden Monatsersten.
-
 ## § 282
 <!-- {"label":"§ 282","id":"NOR12093804","since":"1956-01-01"} -->
 
@@ -619,6 +612,33 @@ language_status: "official"
 **Beitragsgrundlage bei bisheriger freiwilliger Rentenversicherung.**
 § 521. Für Personen, die nach den bisherigen Bestimmungen in einer Rentenversicherung selbst- oder weiterversichert waren und gemäß § 515 Abs. 1 Z. 2 als Weiterversicherte gelten, ist die Beitragsgrundlage – unbeschadet des § 76 Abs. 2 – der Betrag, der der Höhe des im letzten Beitragszeitraum vor dem 1. Jänner 1956 entrichteten Beitrages unter Berücksichtigung der Beitragssätze nach § 77 entspricht.
 
+## § 522a
+<!-- {"label":"§ 522a","id":"NOR12094126","since":"1958-01-01","amended_by":"BGBl. Nr. 294/1957"} -->
+
+**Bemessung der Altrenten.**
+§ 522a. (1) Die Renten aus der Pensionsversicherung sind, soweit für sie die Bestimmungen des Vierten Teiles dieses Bundesgesetzes über die Leistungen der Pensionsversicherung gemäß § 522 Abs. 1 und 2 nicht gelten (Altrenten), von dem im § 522c bezeichneten Tag ab, wenn die Rente aber erst nach diesem Tag angefallen ist oder anfällt, vom späteren Anfallstag ab, nach Maßgabe der Bestimmungen der Abs. 2 bis 5 zu bemessen.
+(2) Die nach den bisherigen Vorschriften gebührenden Renten sind nach Ausscheiden allfälliger Kinderzuschüsse, eines allfälligen Hilflosenzuschusses und der Wohnungsbeihilfe wie folgt zu bemessen:
+- 1. in der Pensionsversicherung der Arbeiter
+  - a) Versichertenrenten für männliche Versicherte, die nicht auf Grund des 1. Sozialversicherungs-Neuregelungsgesetzes, BGBl. Nr. 86/1952, festgestellt worden sind, mit dem 2,2fachen Betrag der um 250 S verminderten Rente,
+  - b) sonstige Versichertenrenten mit dem 1,7fachen der um 250 S verminderten Rente,
+  - c) Witwen(Witwer)renten, die nicht auf Grund des 1. Sozialversicherungs-Neuregelungsgesetzes, BGBl. Nr. 86/1952, festgestellt worden sind, mit dem 2,2fachen Betrag der um 125 S verminderten Rente,
+  - d) sonstige Witwen(Witwer)renten mit dem 1,7fachen der um 125 S verminderten Rente,
+  - e) Waisenrenten, die nicht auf Grund des 1. Sozialversicherungs-Neuregelungsgesetzes, BGBl. Nr. 86/1952, festgestellt worden sind, mit dem 2,2fachen Betrag der um 50 S verminderten Rente,
+  - f) sonstige Waisenrenten mit dem 1,7fachen der um 50 S verminderten Rente;
+in allen diesen Fällen jedoch mindestens mit dem 1,1fachen der nach den bisherigen Vorschriften gebührenden Rente;
+- 2. in der Pensionsversicherung der Angestellten
+  - a) Versichertenrenten mit dem 1,32fachen der um 40 S verminderten Rente,
+  - b) Witwen(Witwer)renten mit dem 1,32fachen der um 20 S verminderten Rente,
+  - c) Waisenrenten mit dem 1,32fachen der um 8 S verminderten Rente,
+in allen diesen Fällen jedoch mindestens mit dem 1,1667fachen dieser Rente;
+- 3. in der knappschaftlichen Pensionsversicherung, soweit in den Abs. 4 und 5 nichts anderes bestimmt wird, mit dem 1,1667fachen der Rente.
+(3) Als gebührende Rente im Sinne des Abs. 2 gilt die Rente, auf die nach den am 31. Dezember 1955 in Geltung gestandenen Vorschriften vor allfälliger Anwendung von Kürzungs- und Ruhensbestimmungen Anspruch besteht, bei Waisenrenten jedoch nach Abzug eines Betrages von 147 S, bei Knappschaftsrenten und beim Knappschaftssold nach Abzug eines Betrages von 239 S. In der knappschaftlichen Pensionsversicherung sind hiebei die Kürzungen aus der Anwendung der vor dem 1. April 1952 geltenden Bestimmungen über das Höchstausmaß der Rente außer acht zu lassen. Ferner gilt in dieser Versicherung, soweit es sich nicht um eine Witwenvollrente handelt, als gebührende Witwenrente im Sinne des Abs. 2 das 1⅓fache ihres Betrages.
+(4) Von der Bemessung nach Abs. 2 Z. 3 sind auszunehmen:
+- 1. der Knappschaftssold; soweit er jedoch weniger als 200 S monatlich beträgt, ist er auf 200 S zu erhöhen;
+- 2. die Invalidenprovisionen aus der knappschaftlichen Rentenversicherung; diese sind jedoch, wenn sie wegen Alters oder Invalidität (§ 255) gebühren, auf 700 S monatlich, sofern ihnen aber eine Versicherungszeit von mindestens 300 Monaten zugrunde liegt, auf 900 S monatlich zu erhöhen.
+(5) Die nach den bisherigen Vorschriften mit festen Beträgen festgesetzten Waisenrenten und Waisenprovisionen der knappschaftlichen Rentenversicherung sind auf 150 S monatlich zu erhöhen. Witwenprovisionen sind auf 450 S monatlich, wenn ihnen aber eine Versicherungszeit von mindestens 300 Monaten zugrunde liegt, auf 550 S monatlich zu erhöhen.
+(6) Zu den nach Abs. 1 bis 5 bemessenen Renten (Provisionen) treten allfällige Kinderzuschüsse, ein allfälliger Hilflosenzuschuß und die Wohnungsbeihilfe nach den hiefür geltenden Vorschriften; die Kinderzuschüsse sind hiebei um ein Sechstel zu erhöhen.
+
 ## § 522b
 <!-- {"label":"§ 522b","id":"NOR12094127","since":"1957-01-01","amended_by":"BGBl. Nr. 266/1956"} -->
 
@@ -630,6 +650,12 @@ language_status: "official"
 
 § 522c. (1) Die nach den Bestimmungen des § 522a zu bemessenden Renten sind in der Pensionsversicherung der Angestellten und in der knappschaftlichen Pensionsversicherung vom 1. Jänner 1957 an, in der Pensionsversicherung der Arbeiter von dem Tag an zu gewähren, der unter Bedachtnahme auf die Gesamtlage des Bundeshaushaltes, frühestens jedoch mit 1. Jänner 1958, durch Verordnung des Bundesministeriums für soziale Verwaltung im Einvernehmen mit dem Bundesministerium für Finanzen festzusetzen ist; die Verordnung bedarf der Zustimmung des Hauptausschusses des Nationalrates.
 (2) In der Pensionsversicherung der Arbeiter sind vom 1. Jänner 1957 an bis zu dem nach Abs. 1 durch Verordnung festzusetzenden Zeitpunkt die nach den bisherigen Vorschriften gebührenden Renten (§ 522a Abs. 3) um zwei Drittel des Mehrbetrages zu erhöhen, der sich bei Anwendung des § 522a Abs. 2 oder des § 522b Abs. 1 ergeben würde; hiezu tritt der sich aus der Erhöhung allfälliger Kinderzuschüsse nach § 522a Abs. 6 ergebende Mehrbetrag.
+
+## § 522d
+<!-- {"label":"§ 522d","id":"NOR12094129","since":"1958-01-01","amended_by":"BGBl. Nr. 294/1957"} -->
+
+§ 522d. (1) Die Bemessung der am 1. Jänner 1957 laufenden Renten nach den Bestimmungen der §§ 522a und 522b Abs. 1 und die Neufeststellung der Ausgleichszulagen zu diesen Renten ist von Amts wegen vorzunehmen. Die Erhöhung der Renten aus der Pensionsversicherung der Angestellten ab 1. Jänner 1958 und die Erhöhung der Renten aus der Pensionsversicherung der Arbeiter auf den vollen Mehrbetrag (§ 522c Abs. 1) gilt nicht als Neufeststellung der Rente im Sinne des § 296.
+(2) Über die Bemessung der im Abs. 1 bezeichneten Renten ist ein schriftlicher Bescheid nur zu erteilen, wenn die Erteilung eines Bescheides bis 31. Dezember 1957 verlangt wird.
 
 ## § 523
 <!-- {"label":"§ 523","id":"NOR12094138","since":"1956-01-01"} -->
@@ -763,6 +789,21 @@ language_status: "official"
 § 541. (1) Sind nach § 23 des Verbotsgesetzes 1947, BGBl. Nr. 25, Leistungen aus der Sozialversicherung ganz oder teilweise einzustellen oder der Nachlaß von Verbindlichkeiten aus der Sozialversicherung unwirksam zu erklären, so hat der zuständige Versicherungsträger dies bescheidmäßig festzustellen. Das gleiche gilt, wenn bescheidmäßig festgestellte Anwartschaften im Sinne der angeführten Bestimmung ganz oder teilweise aufzuheben sind. Zu erstattende Beträge sind im Bescheid ziffernmäßig anzuführen.
 (2) Rechtsmittel gegen Bescheide nach Abs. 1 haben keine aufschiebende Wirkung.
 (3) Zur Hereinbringung der nach Abs. 1 zu erstattenden Beträge kann mangels anderweitiger ausreichender Deckung auf rückständige Rentenbeträge und auf solche für die Zeit des vollständigen Unterhalts in einer Anstalt bis zu ihrer vollen Höhe, auf andere Rentenbeträge bis zu ihrer halben Höhe gegriffen werden. Kinderzuschüsse und Waisenrenten dürfen nicht herangezogen werden.
+
+## Art. 4
+<!-- {"label":"Art. 4","id":"NOR12160979","since":"1958-01-01"} -->
+
+**Artikel IV.**
+**Wirksamkeitsbeginn.**
+**(Anm.: aus BGBl. Nr. 294/1957, zu BGBl. Nr. 189/1955)**
+(1) Dieses Bundesgesetz tritt, soweit im folgenden nichts anderes bestimmt ist, am 1. Jänner 1958 in Kraft.
+(2) Es treten in Kraft
+- a) rückwirkend mit dem 1. Jänner 1956 die Bestimmungen des Art. I Z. 7, 8, 11 bis 14,
+- b) rückwirkend mit dem 1. Jänner 1957 die Bestimmungen des Art. I Z. 6 und 9 lit. b und c,
+- c) mit dem 1. Juli 1958 die Bestimmungen des Art. II Z. 10 und 12.
+(3) Die Bestimmungen des Art. I Z. 2, 3 und 4 gelten nur für Leistungen, wenn der Stichtag (§ 223 Abs. 2 Allgemeines Sozialversicherungsgesetz) nach dem 31. Dezember 1957 liegt. Liegt der Stichtag vor dem 1. Jänner 1958, so sind in der Pensionsversicherung der Angestellten noch die bisherigen Bestimmungen des § 272 Allgemeines Sozialversicherungsgesetz über die Berufsunfähigkeitsrente bei Arbeitslosigkeit weiter anzuwenden, dies auch dann, wenn die Rente nach § 272 Abs. 1 des bezogenen Gesetzes wegen Antrittes einer Beschäftigung oder selbständigen Erwerbstätigkeit nach dem 31. Dezember 1957 wegfällt und diese Beschäftigung (Erwerbstätigkeit) später wieder endet.
+(4) Die Bestimmungen des Art. II Z. 5 gelten nur für Leistungen, wenn der Stichtag (§ 223 Abs. 2 Allgemeines Sozialversicherungsgesetz, BGBl. Nr. 189/1955) nach dem 30. Juni 1958 liegt.
+(5) Die nach den Bestimmungen des § 522a Abs. 2 Z. 2 Allgemeines Sozialversicherungsgesetz in der Fassung des Art. I Z. 9 lit. a erhöhten Renten in der Pensionsversicherung der Angestellten gebühren für die Zeit ab 1. Jänner 1958.
 
 ## Anl. 3
 <!-- {"label":"Anl. 3","id":"NOR12094189","since":"1956-01-01"} -->
