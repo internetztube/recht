@@ -247,7 +247,7 @@ Anwartschaft
 (Anm.: Abs. 8 aufgehoben durch BGBl. I Nr. 71/2003)
 
 ## Art. 2 § 16
-<!-- {"label":"Art. 2 § 16","id":"NOR40022442","since":"2001-08-08","amended_by":"BGBl. I Nr. 103/2001"} -->
+<!-- {"label":"Art. 2 § 16","id":"NOR40044054","since":"2003-08-21","amended_by":"BGBl. I Nr. 71/2003"} -->
 
 **Ruhen des Arbeitslosengeldes**
 § 16. (1) Der Anspruch auf Arbeitslosengeld ruht während
@@ -264,7 +264,8 @@ Anwartschaft
 - k) des Zeitraumes, für den Kündigungsentschädigung gebührt,
 - l) des Zeitraumes, für den Anspruch auf eine Ersatzleistung für Urlaubsentgelt (Urlaubsabfindung, Urlaubsentschädigung) nach dem Urlaubsgesetz, BGBl. Nr. 390/1976, in der jeweils geltenden Fassung besteht oder eine Urlaubsabfindung nach dem Bauarbeiter-Urlaubs- und Abfertigungsgesetz (BUAG), BGBl. Nr. 414/1972, in der jeweils geltenden Fassung gewährt wird, nach Maßgabe des Abs. 4,
 - m) des Bezuges von Leistungen nach dem Bundesgesetz über die Gewährung von Überbrückungshilfen an ehemalige Bundesbedienstete, BGBl. Nr. 174/1963 in der jeweils geltenden Fassung,
-- n) des Bezuges einer Beihilfe zur Deckung des Lebensunterhaltes gemäß § 35 des Arbeitsmarktservicegesetzes (AMSG), BGBl. Nr. 313/1994.
+- n) des Bezuges einer Beihilfe zur Deckung des Lebensunterhaltes gemäß § 35 des Arbeitsmarktservicegesetzes (AMSG), BGBl. Nr. 313/1994,
+- o) des Bezuges von Übergangsgeld nach Altersteilzeit oder Übergangsgeld.
 (2) Ist der Anspruch auf Kündigungsentschädigung strittig, oder wird Kündigungsentschädigung aus sonstigen Gründen nicht bezahlt, wird das Arbeitslosengeld (die Notstandshilfe) für diesen Zeitraum als Vorschuß auf die Kündigungsentschädigung gewährt. Wird der Arbeitgeber von der Gewährung des Vorschusses verständigt, so geht der Anspruch des Arbeitslosen auf die fällige Kündigungsentschädigung für denselben Zeitraum auf den Bund zugunsten der Arbeitslosenversicherung in der Höhe des als Arbeitslosengeld (Notstandshilfe) gewährten Vorschusses über und ist vom Arbeitgeber unbeschadet von Übertragungen, Verpfändungen oder Pfändungen der Kündigungsentschädigung vorrangig zu befriedigen. Das Recht auf gerichtliche Durchsetzung dieses Anspruches verbleibt jedoch beim Arbeitnehmer. Wird Insolvenz-Ausfallgeld nach dem Insolvenz-Entgeltsicherungsgesetz, BGBl. Nr. 324/1977, für die Kündigungsentschädigung beantragt, so gilt das Gleiche hinsichtlich dieses Anspruches auf Insolvenz-Ausfallgeld und der Insolvenz-Ausfallgeld-Fonds tritt an die Stelle des Arbeitgebers. Findet der Übergang statt, so ist der Anspruch auf Arbeitslosengeld unter Bedachtnahme auf Abs. 1 lit. k neu zu bemessen. Dem Anspruch auf Kündigungsentschädigung steht der Anspruch auf Schadenersatz nach § 25 Abs. 2 KO bzw. nach § 20d AO gleich, wobei der Anspruch auf Arbeitslosengeld unter Bedachtnahme auf Abs. 1 lit. d bzw. Abs. 1 lit. e neu zu bemessen ist.
 (3) Auf Antrag des Arbeitslosen ist das Ruhen des Arbeitslosengeldes gemäß Abs. 1 lit. g bei Vorliegen berücksichtigungswürdiger Umstände nach Anhörung des Regionalbeirates bis zu drei Monate während eines Leistungsanspruches (§ 18) nachzusehen. Berücksichtigungswürdige Umstände sind Umstände, die im Interesse der Beendigung der Arbeitslosigkeit gelegen sind, insbesondere wenn sich der Arbeitslose ins Ausland begibt, um nachweislich einen Arbeitsplatz zu suchen oder um sich nachweislich beim Arbeitgeber vorzustellen oder um sich einer Ausbildung zu unterziehen, oder Umstände, die auf zwingenden familiären Gründen beruhen.
 (4) Besteht Anspruch auf eine Ersatzleistung für Urlaubsentgelt (Urlaubsabfindung, Urlaubsentschädigung) im Zeitpunkt der Auflösung des Beschäftigungsverhältnisses, beginnt der Ruhenszeitraum mit dem Ende des anspruchsbegründenden Beschäftigungsverhältnisses, besteht jedoch auch Anspruch auf Kündigungsentschädigung mit dem Ende des Zeitraumes, für den Kündigungsentschädigung gebührt. Ist der Anspruch auf eine Ersatzleistung für Urlaubsentgelt (Urlaubsabfindung, Urlaubsentschädigung) strittig oder wird eine Ersatzleistung für Urlaubsentgelt (Urlaubsabfindung, Urlaubsentschädigung) aus sonstigen Gründen (zB Konkurs des Arbeitgebers) nicht bezahlt, so ist Abs. 2 sinngemäß anzuwenden. Wird hingegen eine Urlaubsabfindung nach dem BUAG gewährt, beginnt der Ruhenszeitraum mit dem achten Tag, der auf die Zahlbarstellung durch die Urlaubs- und Abfertigungskasse folgt. Ansprüche auf Tagesteile bleiben immer außer Betracht.
@@ -609,13 +610,12 @@ Krankenversicherung der Leistungsbezieher
 Die Entscheidung darüber trifft die zuständige Landesgeschäftsstelle. Antragsberechtigt ist der Arbeitslose oder der Krankenversicherungsträger. Die Zahlung erfolgt an die Stelle, welche den Kostenersatz begehrt.
 
 ## Art. 2 § 42
-<!-- {"label":"Art. 2 § 42","id":"NOR40022449","since":"2002-01-01","amended_by":"BGBl. I Nr. 103/2001"} -->
+<!-- {"label":"Art. 2 § 42","id":"NOR40044065","since":"2003-08-21","amended_by":"BGBl. I Nr. 71/2003"} -->
 
 § 42. (1) Zur Abgeltung der Aufwendungen der Träger der Krankenversicherung für Leistungsbezieher nach diesem Bundesgesetz ist in den Jahren 2002 bis 2004 jeweils ein Pauschalbetrag in der Höhe der Summe der im Jahr 2001 für Bezieher von Arbeitslosengeld, Notstandshilfe und Weiterbildungsgeld entrichteten Krankenversicherungsbeiträge einschließlich der für das Jahr 2001 zu entrichtenden Beträge gemäß § 43a Abs. 1 und 2 zu leisten. § 43a ist für diesen Zeitraum nicht anzuwenden.
-(2) Die Aufwendungen der Träger der Krankenversicherung für Sachleistungen an Leistungsbezieher nach diesem Bundesgesetz sind ab dem Jahr 2005 durch einen Krankenversicherungsbeitrag in der Höhe von 6,8 vH der bezogenen Leistung abzugelten.
-(3) Zur Abgeltung der von den Trägern der Krankenversicherung zu tragenden Aufwendungen für Krankengeld und Wochengeld an Leistungsbezieher nach diesem Bundesgesetz sind die Träger der Krankenversicherung ab dem Jahr 2005 zum Abzug der entsprechenden Beträge von den eingehobenen Beiträgen zur Arbeitslosenversicherung auf der Grundlage einer entsprechenden Kostenrechnung berechtigt.
-(4) Die Beiträge zur Krankenversicherung werden aus den Mitteln der Arbeitslosenversicherung bestritten.
-(5) Meldungen, die nach den Vorschriften der gesetzlichen Krankenversicherung dem Dienstgeber obliegen, hat die regionale Geschäftsstelle zu erstatten. Der Bundesminister für Wirtschaft und Arbeit kann durch Verordnung Bestimmungen über die Vereinfachung des Meldewesens und über die Art der Entrichtung der Beiträge erlassen.
+(2) Die Aufwendungen der Träger der Krankenversicherung für Leistungsbezieher nach diesem Bundesgesetz sind ab dem Jahr 2005 durch einen Krankenversicherungsbeitrag in der Höhe von 7,3 vH der bezogenen Leistung abzugelten.
+(3) Die Beiträge zur Krankenversicherung werden aus den Mitteln der Arbeitslosenversicherung bestritten.
+(4) Meldungen, die nach den Vorschriften der gesetzlichen Krankenversicherung dem Dienstgeber obliegen, hat die regionale Geschäftsstelle zu erstatten. Der Bundesminister für Wirtschaft und Arbeit kann durch Verordnung Bestimmungen über die Vereinfachung des Meldewesens und über die Art der Entrichtung der Beiträge erlassen.
 
 ## Art. 2 § 43
 <!-- {"label":"Art. 2 § 43","id":"NOR12112134","since":"1996-05-01","amended_by":"BGBl. Nr. 411/1996"} -->
@@ -882,7 +882,7 @@ Strafbestimmungen
 (2) Mit der Vollziehung des § 60 Abs. 2 lit. b ist der Bundesminister für Familie, Jugend und Konsumentenschutz betraut.
 
 ## Art. 7 § 79
-<!-- {"label":"Art. 7 § 79","id":"NOR40031572","since":"2002-06-26","amended_by":"BGBl. I Nr. 89/2002"} -->
+<!-- {"label":"Art. 7 § 79","id":"NOR40044068","since":"2003-08-21","amended_by":"BGBl. I Nr. 71/2003"} -->
 
 **Inkrafttreten**
 § 79. (1) § 14 Abs. 7, § 18 Abs. 8, § 31a Abs. 10 bis 12, § 40a erster Satz und § 60 Abs. 2 lit. b in der Fassung des Bundesgesetzes BGBl. Nr. 833/1992 treten mit 1. Jänner 1993 in Kraft.
@@ -951,9 +951,14 @@ Strafbestimmungen
 (66) Die §§ 36 Abs. 6 und 52 in der Fassung des Konjunkturbelebungsgesetzes 2002, BGBl. I Nr. 68, treten rückwirkend mit 1. Jänner 2002 in Kraft.
 (67) Die §§ 1 Abs. 2, 15 Abs. 8, 22, 26, 26a und 36 Abs. 8 in der Fassung des Konjunkturbelebungsgesetzes 2002, BGBl. I Nr. 68, treten mit 1. Juli 2002 in Kraft.
 (68) Die §§ 15 Abs. 1, 21 Abs. 1 sowie 29 bis 32 samt Überschriften in der Fassung des Bundesgesetzes BGBl. I Nr. 89/2002 treten mit 1. Juli 2002 in Kraft.
+(69) § 14 Abs. 4 in der Fassung des Bundesgesetzes BGBl. I Nr. 71/2003 tritt rückwirkend mit 1. Juli 2002 in Kraft.
+(70) Die §§ 7 Abs. 3 Z 2, 12 Abs. 7, 14 Abs. 5, 15, 36 Abs. 4, 51 Abs. 2 und 69 Abs. 4 in der Fassung des Bundesgesetzes BGBl. I Nr. 71/2003 treten mit 1. Juli 2003 in Kraft.
+(71) § 18 Abs. 4 in der Fassung des Bundesgesetzes BGBl. I Nr. 71/2003 tritt mit 1. Juli 2003 in Kraft und gilt für alle Fälle, in denen der Eintritt in eine Maßnahme nach dem 30. Juni 2003 erfolgt ist.
+(72) Die §§ 1 Abs. 2 lit. e, 6, 21 Abs. 1, 24, 39, 39a und 40 Abs. 1 treten mit 1. Jänner 2004 in Kraft.
+(73) § 27 in der Fassung des Bundesgesetzes BGBl. I Nr. 71/2003 tritt mit 1. Jänner 2004 in Kraft und gilt für Ansprüche auf Altersteilzeitgeld auf Grund von Vereinbarungen, deren Laufzeit nach dem 31. Dezember 2003 beginnt. Für Ansprüche auf Altersteilzeitgeld, die vor dem Ablauf des 31. Dezember 2003 erfolgreich geltend gemacht wurden, gilt § 27 in der bisher anzuwendenden Fassung weiter.
 
 ## Art. 7 § 80
-<!-- {"label":"Art. 7 § 80","id":"NOR40022453","since":"2001-08-08","amended_by":"BGBl. I Nr. 103/2001"} -->
+<!-- {"label":"Art. 7 § 80","id":"NOR40044069","since":"2003-08-21","amended_by":"BGBl. I Nr. 71/2003"} -->
 
 **Außerkrafttreten**
 § 80. (1) § 18 Abs. 2 lit. c und Abs. 4 sowie die Verordnung des Bundesministers für Arbeit, Gesundheit und Soziales, mit der Regionen festgelegt werden, in denen ältere Arbeitnehmer einen längeren Arbeitslosengeldbezug haben, BGBl. Nr. 635/1991, treten mit Ablauf des 31. Juli 1993 außer Kraft. Vor dem Außerkrafttreten dieser Bestimmung geltend gemachte Ansprüche (§ 46) werden nicht berührt. Eine Geltendmachung liegt auch vor, wenn der Anspruch ruht.
@@ -964,8 +969,8 @@ Strafbestimmungen
 (6) Abschnitt 2 (§§ 26 bis 32) und § 59 treten mit Ablauf des 30. Juni 1997 außer Kraft; sie sind jedoch für Ansprüche auf Grund von Geburten vor dem 1. Juli 1997 in der am 30. Juni 1997 geltenden Fassung mit Ausnahme des § 32 weiterhin anzuwenden. Soweit § 79 Abs. 39 Abweichendes bestimmt, gilt dieses.
 (7) § 34 in der Fassung des Bundesgesetzes BGBl. I Nr. 179/1999 tritt mit Ablauf des 31. Juli 1999 außer Kraft.
 (8) Die §§ 6, 27, 28, 40 Abs. 1, 44 Abs. 1 Z 3 und 50 Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 139/1997 treten mit Ablauf des 31. Dezember 1999 außer Kraft; sie sind jedoch auf laufende Fälle weiter anzuwenden. Für die Bemessung des Grundbetrages des Arbeitslosengeldes nach dem Bezug einer Solidaritätsprämie gilt § 21 Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 139/1997.
-(9) Die §§ 26a und 27 in der Fassung des Bundesgesetzes BGBl. I Nr. 92/2000 und § 28 in der Fassung des Bundesgesetzes BGBl. I Nr. 179/1999 treten mit Ablauf des 31. Dezember 2003 außer Kraft; sie sind jedoch auf laufende Fälle weiter anzuwenden.
-(10) Die §§ 15 Abs. 5 und 18 Abs. 4 in der Fassung des Bundesgesetzes BGBl. I Nr. 92/2000 treten mit Ablauf des 31. Dezember 2003 außer Kraft; sie sind jedoch auf laufende Fälle weiter anzuwenden.
+(Anm.: Abs. 9 aufgehoben durch BGBl. I Nr. 71/2003)
+(10) § 15 Abs. 5 in der Fassung des Bundesgesetzes BGBl. I Nr. 92/2000 tritt mit Ablauf des 31. Dezember 2004 außer Kraft; er ist jedoch auf laufende Fälle weiter anzuwenden.
 (11) Abschnitt 4 in der Fassung des Bundesgesetzes BGBl. I Nr. 142/2000 tritt mit 31. Dezember 2001 außer Kraft; auf Ansprüche auf Sondernotstandshilfe, die bereits vor dem 1. Jänner 2002 zuerkannt wurden oder Elternteile betreffen, deren Kind vor dem 1. Juli 2000 geboren wurde, sind die §§ 6 und 39 in der Fassung des Bundesgesetzes BGBl. I Nr. 142/2000 weiter anzuwenden.
 
 ## Art. 7 § 81
@@ -987,6 +992,23 @@ Strafbestimmungen
 - 1. Fortbezug von Arbeitslosengeld gemäß § 19 nach einem Unterbrechungs- oder Ruhenszeitraum von mehr als 62 Tagen oder
 - 2. Zuerkennung von Notstandshilfe oder Fortbezug von Notstandshilfe gemäß § 37 nach einem Unterbrechungs- oder Ruhenszeitraum von mehr als 62 Tagen
 nach dem 31. Dezember 2001, ist der gemäß § 21 Abs. 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 142/2000 im Jahr 2001 festgesetzte Grundbetrag des Arbeitslosengeldes neu festzusetzen. Dabei ist von dem im Jahr 2001 herangezogenen monatlichen Bruttoeinkommen und den zum Zeitpunkt der Geltendmachung nach dem 31. Dezember 2001 maßgeblichen steuer- und abgabenrechtlichen Bestimmungen auszugehen.
+
+## Art. 7 § 82
+<!-- {"label":"Art. 7 § 82","id":"NOR40044070","since":"2003-08-21","amended_by":"BGBl. I Nr. 71/2003"} -->
+
+Übergangsregelungen für Altersteilzeitvereinbarungen
+§ 82. (1) Einem Arbeitgeber, der auf Grund einer Altersteilzeitvereinbarung, die nach dem 31. März 2003 und vor dem 1. Jänner 2004 wirksam geworden ist, Anspruch auf Altersteilzeitgeld gemäß § 27 in der Fassung des Bundesgesetzes BGBl. I Nr. 92/2000 hat, gebührt Altersteilzeitgeld für Personen, die auf Grund der Erhöhung des für einen Anspruch auf Alterspension erforderlichen Mindestalters nicht mit dem Ende der ursprünglichen Altersteilzeitvereinbarung in Pension gehen können, bei Verlängerung der Altersteilzeitvereinbarung und Erfüllung der übrigen Voraussetzungen nach der bisherigen Rechtslage längstens bis zum Ablauf des Kalendermonates nach Erreichung des frühestmöglichen Pensionsanfallsalters.
+(2) Abweichend von § 27 Abs. 2 (Einleitungssatz) in der Fassung des Bundesgesetzes BGBl. I Nr. 71/2003 gebührt Altersteilzeitgeld bei Vorliegen der Voraussetzungen des § 27 Abs. 2 Z 1 bis 4
+- 1. im Jahr 2004 für Frauen, die den 606. und für Männer, die den 666. Lebensmonat vollendet haben, längstens bis zum Ablauf des Kalendermonates nach Erreichung des frühestmöglichen Pensionsanfallsalters,
+- 2. im Jahr 2005 für Frauen, die den 612. und für Männer, die den 672. Lebensmonat vollendet haben, längstens bis zum Ablauf des Kalendermonates nach Erreichung des frühestmöglichen Pensionsanfallsalters,
+- 3. im Jahr 2006 für Frauen, die den 618. und für Männer, die den 678. Lebensmonat vollendet haben, längstens bis zum Ablauf des Kalendermonates nach Erreichung des frühestmöglichen Pensionsanfallsalters,
+- 4. im Jahr 2007 für Frauen, die den 624. und für Männer, die den 684. Lebensmonat vollendet haben, längstens bis zum Ablauf des Kalendermonates nach Erreichung des frühestmöglichen Pensionsanfallsalters,
+- 5. im Jahr 2008 für Frauen, die den 630. und für Männer, die den 690. Lebensmonat vollendet haben, längstens bis zum Ablauf des Kalendermonates nach Erreichung des frühestmöglichen Pensionsanfallsalters,
+- 6. im Jahr 2009 für Frauen, die den 636. und für Männer, die den 696. Lebensmonat vollendet haben, längstens bis zum Ablauf des Kalendermonates nach Erreichung des frühestmöglichen Pensionsanfallsalters,
+- 7. im Jahr 2010 für Frauen, die den 642. und für Männer, die den 702. Lebensmonat vollendet haben, längstens bis zum Ablauf des Kalendermonates nach Erreichung des frühestmöglichen Pensionsanfallsalters,
+- 8. im Jahr 2011 für Frauen, die den 648. und für Männer, die den 708. Lebensmonat vollendet haben, längstens bis zum Ablauf des Kalendermonates nach Erreichung des frühestmöglichen Pensionsanfallsalters,
+- 9. im Jahr 2012 für Frauen, die den 654. und für Männer, die den 714. Lebensmonat vollendet haben, längstens bis zum Ablauf des Kalendermonates nach Erreichung des frühestmöglichen Pensionsanfallsalters.
+(3) Bei unterschiedlichen wöchentlichen Normalarbeitszeiten oder einer unterschiedlichen Verteilung der wöchentlichen Normalarbeitszeit kann eine Übergangsregelung gemäß Abs. 2 nur in Anspruch genommen werden, wenn die Freizeitphase nicht mehr als zweieinhalb Jahre beträgt.
 
 ## Art. 24
 <!-- {"label":"Art. 24","id":"NOR12161615","since":"1997-04-25","amended_by":"BGBl. I Nr. 47/1997"} -->
