@@ -240,35 +240,64 @@ rückgeführt wird.
 33. (Anm.: aufgehoben durch BGBl. Nr. 740/1990)
 
 ## Anl. 2/02
-<!-- {"label":"Anl. 2/02","id":"NOR12062887","since":"1990-12-08","amended_by":"BGBl. Nr. 740/1990"} -->
+<!-- {"label":"Anl. 2/02","id":"NOR12066116","since":"1997-07-12","amended_by":"BGBl. II Nr. 190/1997"} -->
 
 II. Waffen-, Schieß- und Sprengmittelwesen
-34. Ausstellung
-a) eines Waffenpasses (§ 16 Abs. 1 Waffengesetz
-1967, BGBl. Nr. 121) ............................... 600
-b) einer Waffenbesitzkarte (§ 16 Abs. 1 Waffen-
-gesetz 1967) ....................................... 300
-c) eines Waffenscheines (§ 29 Abs. 1 Waffengesetz
-1967) .............................................. 150
-35. Erteilung
-a) einer Ausnahmebewilligung zum Besitz verbotener
-Waffen (§ 11 Abs. 2 Waffengesetz 1967) ............. 150
-b) einer Ausnahmebewilligung zur Einfuhr verbotener
-Waffen (§ 11 Abs. 2 Waffengesetz 1967) ............. 300
-c) einer Ausnahmebewilligung für Jugendliche
-zum Besitz von Waffen und Munition (§ 14
-Abs. 2 Waffengesetz 1967) .......................... 150
-d) einer Erlaubnis zum Besitz von mehr als zwei
-Faustfeuerwaffen (§ 19 Abs. 2 Waffengesetz 1967) ... 300
-e) einer Ausnahmebewilligung zum Erwerb und
-(oder) zum Besitz von Kriegsmaterial (§ 28a
-Abs. 2 des Waffengesetzes 1967) .................... 300
-f) einer Ausnahmebewilligung zum Führen von Kriegs-
-material (§ 28a Abs. 2 des Waffengesetzes 1967) .... 300
-g) einer Bewilligung zur Ein-, Aus- und Durchfuhr
-von Kriegsmaterial (§ 3 Abs. 1 des Bundesgesetzes
-über die Ein-, Aus- und Durchfuhr von Kriegs-
-material, BGBl. Nr. 540/1977) ..................... 300
+34. Bewilligung einer Ausnahme
+1. vom Verbot des Besitzes von Waffen, Munition
+oder Knallpatronen durch Jugendliche (§ 11 Abs. 2
+des Waffengesetzes 1996 - WaffG, BGBl. I
+Nr. 12/1997) .................................... 400
+2. von Verboten des § 18 Abs. 1 WaffG (§ 18 Abs. 2
+WaffG) .......................................... 1 000
+34a. Ausstellung
+1. einer Waffenbesitzkarte (§ 21 Abs. 1 WaffG) ..... 400
+a) sofern der Besitz von mehr als zwei
+Schußwaffen erlaubt wird (§ 23 Abs. 2 WaffG),
+zusätzlich ................................... 400
+b) sofern dadurch eine Ausnahme von den Verboten
+des § 17 Abs. 1 oder 2 WaffG bewilligt wird
+(§ 17 Abs. 3 WaffG), zusätzlich .............. 400
+2. eines Waffenpasses (§ 21 Abs. 2 WaffG) .......... 800
+a) sofern der Besitz von mehr als zwei
+Schußwaffen erlaubt wird (§ 23 Abs. 2 WaffG),
+zusätzlich ................................... 800
+b) sofern dadurch eine Ausnahme von den Verboten
+des § 17 Abs. 1 oder 2 WaffG bewilligt wird
+(§ 17 Abs. 3 WaffG), zusätzlich .............. 800
+3. einer Bestätigung über die Ablieferung oder
+Einziehung eines Waffenpasses, einer
+Waffenbesitzkarte oder eines Europäischen
+Feuerwaffenpasses (§ 27 Abs. 2 WaffG) ........... 200
+34b. Einwilligung zum Erwerb genehmigungspflichtiger
+Schußwaffen oder Munition (§ 28 Abs. 6 WaffG) ...... 400
+34c. Ausstellung
+1. eines Waffenpasses für meldepflichtige oder
+sonstige Schußwaffen (§ 35 Abs. 3 WaffG) ........ 800
+2. eines Europäischen Feuerwaffenpasses (§ 36 Abs. 2
+WaffG) .......................................... 400
+3. eines Erlaubnisscheines zum Verbringen von
+Schußwaffen oder Munition in einen anderen
+Mitgliedstaat der Europäischen Union (§ 37 Abs. 1
+WaffG) .......................................... 400
+4. einer Einwilligungserklärung für das Verbringen
+von Schußwaffen oder Munition aus einem
+Mitgliedstaat der Europäischen Union in das
+Bundesgebiet (§ 37 Abs. 3 WaffG) ................ 400
+34d. Genehmigung des Verbringens von Schußwaffen oder
+Munition zu einem Gewerbetreibenden, der in einem
+anderen Mitgliedstaat der Europäischen Union
+ansässig ist (§ 37 Abs. 2 WaffG) ................... 800
+34e. Bewilligung zum Führen einer gemäß § 38 WaffG
+mitgebrachten oder gemäß § 39 WaffG eingeführten
+Schußwaffe (§ 40 Abs. 1 WaffG) ..................... 400
+34f. Bestimmung einer Schußwaffe (§ 44 WaffG) ........... 400
+35. Bewilligung zur Ein-, Aus- und Durchfuhr von
+Kriegsmaterial (§ 3 Abs. 1 des Bundesgesetzes über
+die Ein-, Aus- und Durchfuhr von Kriegsmaterial,
+BGBl. Nr. 540/1977, in der Fassung der Bundesgesetze
+BGBl. Nr. 358/1982 und 30a/1991 und des
+Bundesverfassungsgesetzes BGBl. I Nr. 38/1997) ..... 1 500
 36. Erteilung einer Berechtigung nach den §§ 6, 10
 und 31 Schieß- und Sprengmittelgesetz, BGBl.
 Nr. 196/1935, in der Fassung des GBlÖ Nr. 483/1938
@@ -913,7 +942,7 @@ des Wasserrechtes sowie Wechsel
 der Wasserberechtigung ......................... frei
 
 ## Anl. 2/10
-<!-- {"label":"Anl. 2/10","id":"NOR12064671","since":"1994-04-15","amended_by":"BGBl. Nr. 284/1994"} -->
+<!-- {"label":"Anl. 2/10","id":"NOR12066117","since":"1997-07-12","amended_by":"BGBl. II Nr. 190/1997"} -->
 
 X. Angelegenheiten des Gewerbes und der Industrie
 132. Feststellungsbescheid über das Vorliegen der
@@ -1005,13 +1034,7 @@ GewO 1973) ........................................ 400
 geschäftlichen Verkehr das Wappen der
 Republik Österreich (Bundeswappen) führen
 zu dürfen (§ 68 GewO 1973) ........................... 4500
-142a. Erteilung der Auszeichnung, im geschäftlichen
-Verkehr das Bundeswappen der Republik Österreich
-mit dem Hinweis „Staatlich ausgezeichneter
-Ausbildungsbetrieb” führen zu dürfen (§ 30a
-Berufsausbildungsgesetz, BGBl. Nr. 142/1969,
-zuletzt geändert durch das Bundesgesetz
-BGBl. Nr. 23/1993) .................................. 4 500
+142a. (Anm.: aufgehoben durch BGBl. II Nr. 190/1997)
 143. Zulassung von Maßnahmen im Sinne des § 69
 Abs. 1 GewO 1973, die von den Bestimmungen
 einer Verordnung gemäß § 69 Abs. 1 GewO 1973
