@@ -53,17 +53,17 @@ language_status: "official"
 (4) Bei Drittverwahrung im Ausland hat der Zwischenverwahrer dem ausländischen Drittverwahrer ausdrücklich und schriftlich mitzuteilen, daß die Wertpapiere nicht sein Eigentum sind.
 
 ## § 10
-<!-- {"label":"§ 10","id":"NOR12028063","since":"1970-01-01"} -->
+<!-- {"label":"§ 10","id":"NOR40220765","since":"1987-01-01","amended_by":"BGBl. Nr. 325/1986"} -->
 
 **§ 10. Ermächtigung zur Verpfändung**
-(1) Der Verwahrer darf ihm anvertraute Wertpapiere oder Sammelbestandanteile nur an eine Kreditunternehmung, nur bis zur Höhe des von ihm dem Hinterleger eingeräumten Kredites oder gewährten Darlehens und nur auf Grund einer Ermächtigung verpfänden; einem dem Hinterleger eingeräumten Kredit oder gewährten Darlehen steht ein einem Dritten eingeräumter Kredit oder gewährtes Darlehen gleich, wenn der Hinterleger die Haftung übernimmt.
+(1) Der Verwahrer darf ihm anvertraute Wertpapiere oder Sammelbestandanteile nur an eine Bank, nur bis zur Höhe des von ihm dem Hinterleger eingeräumten Kredites oder gewährten Darlehens und nur auf Grund einer Ermächtigung verpfänden; einem dem Hinterleger eingeräumten Kredit oder gewährten Darlehen steht ein einem Dritten eingeräumter Kredit oder gewährtes Darlehen gleich, wenn der Hinterleger die Haftung übernimmt.
 (2) Die im Abs. 1 genannte Ermächtigung muß bei sonstiger Rechtsunwirksamkeit für das einzelne Verwahrungsgeschäft ausdrücklich und schriftlich erteilt werden und darf nicht mit anderen Erklärungen verbunden werden. Ein Hinweis auf andere Urkunden oder in Geschäftsbedingungen vorgesehene Ermächtigungen sind nicht ausreichend.
 
 ## § 12
-<!-- {"label":"§ 12","id":"NOR12028065","since":"1970-01-01"} -->
+<!-- {"label":"§ 12","id":"NOR40220767","since":"1987-01-01","amended_by":"BGBl. Nr. 325/1986"} -->
 
 **§ 12. Sonstige Fälle**
-Falls eine Kreditunternehmung Wertpapiere, die ihr zu anderen Zwecken als zur Verwahrung anvertraut sind, nicht als Eigentümer inne hat, so sind die §§ 2 bis 6, 9 und 10 sinngemäß anzuwenden. Die Wertpapiere sind buchmäßig aufzuzeichnen.
+Falls eine Bank Wertpapiere, die ihr zu anderen Zwecken als zur Verwahrung anvertraut sind, nicht als Eigentümer inne hat, so sind die §§ 2 bis 6, 9 und 10 sinngemäß anzuwenden. Die Wertpapiere sind buchmäßig aufzuzeichnen.
 
 ## § 13
 <!-- {"label":"§ 13","id":"NOR12028066","since":"1970-01-01"} -->
@@ -114,10 +114,10 @@ Die Übersendung des Stückeverzeichnisses kann unterbleiben, soweit innerhalb d
 (2) Der Kommissionär, der die Pflichten gemäß Abs. 1 nicht erfüllt, verliert den Anspruch auf Provision für die Ausführung des Auftrages (§ 396 Abs. 1 des Handelsgesetzbuches).
 
 ## § 20
-<!-- {"label":"§ 20","id":"NOR12028073","since":"1970-01-01"} -->
+<!-- {"label":"§ 20","id":"NOR40220769","since":"1987-01-01","amended_by":"BGBl. Nr. 325/1986"} -->
 
 **§ 20. Unabdingbarkeit der Verpflichtungen des Kommissionärs**
-Die Verpflichtungen des Kommissionärs gemäß §§ 13 bis 19 können durch Rechtsgeschäft weder aufgehoben noch beschränkt werden; dies gilt nicht, wenn der Kommittent eine Kreditunternehmung ist.
+Die Verpflichtungen des Kommissionärs gemäß §§ 13 bis 19 können durch Rechtsgeschäft weder aufgehoben noch beschränkt werden; dies gilt nicht, wenn der Kommittent eine Bank ist.
 
 ## § 21
 <!-- {"label":"§ 21","id":"NOR12028074","since":"1970-01-01"} -->
@@ -133,17 +133,17 @@ Gibt der Kommissionär einen ihm erteilten Auftrag zur Anschaffung von Wertpapie
 Die §§ 13 bis 21 sind sinngemäß anzuwenden, wenn ein Auftrag zum Kauf oder zum Umtausch von Wertpapieren durch Selbsteintritt ausgeführt wird; das gleiche gilt für Eigengeschäfte.
 
 ## § 23
-<!-- {"label":"§ 23","id":"NOR12028076","since":"1983-01-01","amended_by":"BGBl. Nr. 370/1982"} -->
+<!-- {"label":"§ 23","id":"NOR40220713","since":"1987-01-01","amended_by":"BGBl. Nr. 325/1986"} -->
 
 **IV. ABSCHNITT**
 **Insolvenzverfahren**
 **§ 23. Vorrechte von Hinterlegern und Kommittenten**
 (1) Im Konkursverfahren eines Verwahrers (§ 1) oder eines Kommissionärs (§ 13) haben die Hinterleger und Kommittenten ein Vorrecht nach Maßgabe der folgenden Bestimmungen.
-(2) Kommittenten, deren Anspruch auf Verschaffung von Eigentum oder Miteigentum an Wertpapieren bei Eröffnung des Konkursverfahrens noch nicht erfüllt ist, die aber ihre Verpflichtungen aus dem Geschäft über diese Wertpapiere der Kreditunternehmung als Kommissionär gegenüber vollständig erfüllt haben, sind gemäß Abs. 6 zu befriedigen.
-(3) Hinterleger und Kommittenten, deren Eigentum oder Miteigentum an Wertpapieren durch eine rechtswidrige Verfügung der Kreditunternehmung als Verwahrers oder Kommissionärs oder ihrer Leute verletzt worden ist, sind gemäß Abs. 6 zu befriedigen, wenn sie bei Eröffnung des Konkursverfahrens ihre Verpflichtungen aus dem Geschäft über diese Wertpapiere der Kreditunternehmung gegenüber vollständig erfüllt haben.
+(2) Kommittenten, deren Anspruch auf Verschaffung von Eigentum oder Miteigentum an Wertpapieren bei Eröffnung des Konkursverfahrens noch nicht erfüllt ist, die aber ihre Verpflichtungen aus dem Geschäft über diese Wertpapiere der Bank als Kommissionär gegenüber vollständig erfüllt haben, sind gemäß Abs. 6 zu befriedigen.
+(3) Hinterleger und Kommittenten, deren Eigentum oder Miteigentum an Wertpapieren durch eine rechtswidrige Verfügung der Bank als Verwahrers oder Kommissionärs oder ihrer Leute verletzt worden ist, sind gemäß Abs. 6 zu befriedigen, wenn sie bei Eröffnung des Konkursverfahrens ihre Verpflichtungen aus dem Geschäft über diese Wertpapiere der Bank gegenüber vollständig erfüllt haben.
 (4) Abs. 2 und 3 sind auch anzuwenden, wenn der nichterfüllte Teil der Verpflichtungen von Hinterlegern und Kommittenten bei Eröffnung des Konkursverfahrens 10 vom Hundert des Wertes ihres Wertpapierlieferungsanspruches nicht übersteigt und wenn binnen einer Woche nach Aufforderung durch den Masseverwalter diese Verpflichtungen vollständig erfüllt worden sind. Diese Aufforderung hat der Masseverwalter binnen drei Wochen nach Eröffnung des Konkursverfahrens im Amtsblatt zur Wiener Zeitung zu veröffentlichen. Als Wert des Wertpapierlieferungsanspruches bei der Einkaufskommission gilt der Kaufpreis.
 (5) Gleiches gilt für Ansprüche aus Geschäften gemäß § 22.
-(6) Die der Kreditunternehmung gehörenden Wertpapiere derselben Art und die Ansprüche der Kreditunternehmung auf Lieferung solcher Wertpapiere bilden eine Sondermasse. Die Ansprüche gemäß Abs. 2 bis 5 werden vor den Forderungen anderer Konkursgläubiger aus dieser Sondermasse berichtigt. Sind Wertpapiere derselben Art nicht in ausreichender Menge vorhanden, so sind sie, soweit dies nach dem Verhältnis der Ansprüche möglich ist, an die Berechtigten zu verteilen. Verbleibende Wertpapiere (Spitzen) sind in sinngemäßer Anwendung der handelsrechtlichen Bestimmungen über den Pfandverkauf zu verwerten und ihr Erlös ist nach dem Verhältnis der nichtbefriedigten Ansprüche zu verteilen. Soweit solche Ansprüche nicht aus der Sondermasse befriedigt werden, sind sie wie andere Konkursforderungen zu behandeln.
+(6) Die der Bank gehörenden Wertpapiere derselben Art und die Ansprüche der Bank auf Lieferung solcher Wertpapiere bilden eine Sondermasse. Die Ansprüche gemäß Abs. 2 bis 5 werden vor den Forderungen anderer Konkursgläubiger aus dieser Sondermasse berichtigt. Sind Wertpapiere derselben Art nicht in ausreichender Menge vorhanden, so sind sie, soweit dies nach dem Verhältnis der Ansprüche möglich ist, an die Berechtigten zu verteilen. Verbleibende Wertpapiere (Spitzen) sind in sinngemäßer Anwendung der handelsrechtlichen Bestimmungen über den Pfandverkauf zu verwerten und ihr Erlös ist nach dem Verhältnis der nichtbefriedigten Ansprüche zu verteilen. Soweit solche Ansprüche nicht aus der Sondermasse befriedigt werden, sind sie wie andere Konkursforderungen zu behandeln.
 (7) Zur Geltendmachung von Ansprüchen mit einem Vorrecht (Abs. 1 bis 6) ist ein Kurator vom Konkursgericht zu bestellen. Artikel V der Kaiserlichen Verordnung vom 10. Dezember 1914, RGBl. Nr. 337, über die Einführung einer Konkursordnung, einer Ausgleichsordnung und einer Anfechtungsordnung sowie die Bestimmungen des Gesetzes vom 24. April 1874, RGBl. Nr. 49, und des Gesetzes vom 5. Dezember 1877, RGBl. Nr. 111, sind sinngemäß anzuwenden. Das Stimmrecht nach § 10 Abs. 3 des zuletztgenannten Gesetzes richtet sich nach dem Wert des Anspruches zur Zeit der Konkurseröffnung.
 (8) Die vorstehenden Bestimmungen sind auch im Verfahren über die Geschäftsaufsicht sinngemäß anzuwenden.
 
@@ -156,11 +156,11 @@ Schlußbestimmungen
 Dieses Bundesgesetz tritt mit dem 1. Jänner 1970 in Kraft.
 
 ## § 28
-<!-- {"label":"§ 28","id":"NOR12028081","since":"1970-01-01"} -->
+<!-- {"label":"§ 28","id":"NOR40220715","since":"1987-01-01","amended_by":"BGBl. Nr. 325/1986"} -->
 
 **§ 28. Übergangsbestimmungen**
-(1) Ermächtigungen, die einer Kreditunternehmung auf Grund des Gesetzes über die Verwahrung und Anschaffung von Wertpapieren vom 4. Februar 1937, deutsches RGBl. I S. 171, erteilt worden sind, gelten mit der Wirkung weiter, die sich aus diesem Bundesgesetz ergibt.
-(2) Ist eine Kreditunternehmung am Tage des Inkrafttretens dieses Bundesgesetzes durch Verordnung als Wertpapiersammelbank bezeichnet, so gilt diese Kreditunternehmung als mit der Aufgabe einer Wertpapiersammelbank gemäß § 1 Abs. 3 betraut.
+(1) Ermächtigungen, die einer Bank auf Grund des Gesetzes über die Verwahrung und Anschaffung von Wertpapieren vom 4. Februar 1937, deutsches RGBl. I S. 171, erteilt worden sind, gelten mit der Wirkung weiter, die sich aus diesem Bundesgesetz ergibt.
+(2) Ist eine Bank am Tage des Inkrafttretens dieses Bundesgesetzes durch Verordnung als Wertpapiersammelbank bezeichnet, so gilt diese Bank als mit der Aufgabe einer Wertpapiersammelbank gemäß § 1 Abs. 3 betraut.
 
 ## § 29
 <!-- {"label":"§ 29","id":"NOR12028082","since":"1970-01-01"} -->
