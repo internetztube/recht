@@ -3147,6 +3147,40 @@ Vergütung im militärluftfahrttechnischen Dienst
 - 6. im leitenden militärluftfahrttechnischen Dienst der Verwendungsgruppen M BO 1 oder M ZO 1 139,6 €.
 (3) § 40b Abs. 3 bis 5 ist auf die im Abs. 1 angeführten Militärpersonen anzuwenden.
 
+## § 101a
+<!-- {"label":"§ 101a","id":"NOR40047609","since":"2003-12-01","amended_by":"BGBl. I Nr. 130/2003"} -->
+
+Vergütung für Kräfte für internationale Operationen
+§ 101a. (1) Der Bundesminister für Landesverteidigung hat Organisationseinheiten des Bundesheeres mit hohem Bereitschaftsgrad für die Entsendung zu Auslandseinsätzen festzulegen.
+(2) Militärpersonen, die
+- 1. durch eine freiwillige schriftliche Meldung ihre Bereitschaft erklären, innerhalb eines Zeitraumes von drei Jahren an Auslandseinsätzen in der Dauer von insgesamt mindestens sechs Monaten teilzunehmen (Auslandseinsatzbereitschaft) und
+- 2. in Organisationseinheiten gemäß Abs. 1 verwendet werden,
+gebührt eine monatliche Vergütung.
+(3) Die freiwillige Meldung darf nicht an Bedingungen und Vorbehalte gebunden werden. Sie bedarf der Annahme. Dabei sind auch die Eignung der Militärperson zur Teilnahme an Auslandseinsätzen und der militärische Bedarf zu prüfen.
+(4) Die Auslandseinsatzbereitschaft kann durch freiwillige schriftliche Meldung auf ein weiteres Jahr oder das Vielfache eines Jahres verlängert werden. Abs. 3 ist anzuwenden. Die Meldung der Weiterverpflichtung gilt als angenommen, wenn sie nicht binnen vier Wochen abgelehnt wird.
+(5) Die Vergütung beträgt in den Verwendungsgruppen
+1. M BO 1, M BO 2, M BUO 1 und M BUO 2 ...... 100 € (ab 1. Jänner
+2004: 101,9 €),
+2. M ZO 1, M ZO 2, M ZUO 1, M ZUO 2 und M ZCh 200 € (ab 1. Jänner
+2004: 203,7 €).
+(6) Die Vergütung ist am Ende der jeweiligen Auslandseinsatzbereitschaft auszuzahlen. Tritt während der Auslandseinsatzbereitschaft eine Änderung in der Höhe der Vergütung ein, so wird diese mit dem folgenden Monatsersten wirksam. Besteht der Anspruch auf die Vergütung nicht für einen vollen Kalendermonat, so ist der verhältnismäßige Teil abzuziehen.
+(7) Die Vergütung ist einzustellen für die Dauer
+- 1. des Bezuges der Auslandszulage gemäß Auslandszulagen- und -hilfeleistungsgesetz (AZHG), BGBl. I Nr. 66/1999, oder
+- 2. einer mehr als einmonatigen krankheitsbedingten Abwesenheit (ausgenommen auf Grund eines Dienstunfalls).
+(8) Die Auslandseinsatzbereitschaft endet vorzeitig, wenn
+- 1. die Teilnahme an einem Auslandseinsatz von der zu entsendenden Militärperson abgelehnt wird oder
+- 2. die mangelnde Eignung der Militärperson zur Teilnahme an Auslandseinsätzen festgestellt wird oder
+- 3. kein militärischer Bedarf an der Aufrechterhaltung der Auslandseinsatzbereitschaft vorliegt.
+(9) Das vorzeitige Enden der Auslandseinsatzbereitschaft ist mit Bescheid festzustellen.
+(10) Kein militärischer Bedarf gemäß Abs. 8 Z 3 liegt vor, wenn
+- 1. Organisationseinheiten oder Teile dieser nicht mehr Organisationseinheiten gemäß Abs. 1 sind, oder
+- 2. innerhalb der Organisationseinheit an bestimmten Funktionen oder Verwendungen kein Bedarf mehr besteht.
+(11) Militärpersonen, deren Auslandseinsatzbereitschaft aus Gründen des Abs. 8 Z 1 und 2 vorzeitig endet, gebührt, sofern während ihrer Auslandseinsatzbereitschaft
+- 1. kein Auslandseinsatz geleistet wurde, oder
+- 2. keine Auslandseinsätze in der Dauer von insgesamt mindestens sechs Monaten geleistet wurden, ab dem Ende des letzten Auslandseinsatzes
+keine Vergütung.
+(12) Für die Vollziehung ist § 30 AZHG anzuwenden.
+
 ## § 102
 <!-- {"label":"§ 102","id":"NOR12109268","since":"1995-01-01","amended_by":"BGBl. Nr. 550/1994"} -->
 
@@ -4134,6 +4168,12 @@ gebührt.
 **Vergütung für die Erfüllung von ärztlichen oder zahnärztlichen Aufgaben im Rahmen einer öffentlichen Krankenanstalt**
 § 133a. § 40c ist auf an der Universität in ärztlicher oder zahnärztlicher Verwendung stehende Beamte der Allgemeinen Verwaltung anzuwenden.
 
+## § 133b
+<!-- {"label":"§ 133b","id":"NOR40047634","since":"2003-12-01","amended_by":"BGBl. I Nr. 130/2003"} -->
+
+**Vergütung für Kräfte für internationale Operationen**
+§ 133b. § 101a ist auf Beamte in Unteroffiziersfunktion mit der Maßgabe anzuwenden, dass für die Vergütung § 101a Abs. 5 Z 1 zur Anwendung kommt.
+
 ## § 134
 <!-- {"label":"§ 134","id":"NOR12110215","since":"1995-01-01","amended_by":"BGBl. Nr. 43/1995"} -->
 
@@ -4850,6 +4890,12 @@ Vergütung im militärluftfahrttechnischen Dienst
 1. der Verwendungsgruppe H 2 ......................... 188,9 €,
 2. der Verwendungsgruppe H 1 ......................... 139,6 €.
 (3) § 40b Abs. 3 bis 5 ist auf die im Abs. 1 angeführten Berufsoffiziere anzuwenden.
+
+## § 153a
+<!-- {"label":"§ 153a","id":"NOR40047643","since":"2003-12-01","amended_by":"BGBl. I Nr. 130/2003"} -->
+
+**Vergütung für Kräfte für internationale Operationen**
+§ 153a. § 101a ist auf Berufsoffiziere mit der Maßgabe anzuwenden, dass für die Vergütung § 101a Abs. 5 Z 1 zur Anwendung kommt.
 
 ## § 154
 <!-- {"label":"§ 154","id":"NOR12110230","since":"1995-01-01","amended_by":"BGBl. Nr. 43/1995"} -->
