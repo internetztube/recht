@@ -233,16 +233,16 @@ ist sie hinsichtlich der Subventionierung auf Antrag der betreffenden gesetzlich
 (2) Die Aufsicht über private Schülerheime erstreckt sich auf die im § 10 Abs. 2 vorgesehenen Maßnahmen.
 
 ## § 23
-<!-- {"label":"§ 23","id":"NOR12118604","since":"1994-01-01","amended_by":"BGBl. Nr. 448/1994"} -->
+<!-- {"label":"§ 23","id":"NOR40019345","since":"2001-07-13","amended_by":"BGBl. I Nr. 75/2001"} -->
 
 § 23. Behördenzuständigkeit.
 (1) Zuständige Schulbehörde erster Instanz im Sinne dieses Bundesgesetzes ist der örtlich zuständige Landesschulrat, soweit im folgenden nicht anderes bestimmt ist.
-(2) Der Bundesminister für Unterricht und Kunst ist in erster Instanz zuständig
+(2) Der Bundesminister für Bildung, Wissenschaft und Kultur ist in erster Instanz zuständig
 - a) für die Angelegenheiten der privaten Pädagogischen Akademien sowie für die Angelegenheiten der privaten Schülerheime, soweit sie ausschließlich oder vorwiegend von Studierenden öffentlicher oder privater Pädagogischer Akademien besucht werden,
 - b) für die Verleihung und den Entzug des Öffentlichkeitsrechtes,
 - c) für die Subventionierung von Privatschulen gemäß § 21 mit Ausnahme der nach Abs. 5 zu beurteilenden Zuständigkeiten für die einzelne Zuweisung von Lehrern.
 (3) Bei privaten Volks-, Haupt- und Sonderschulen und Polytechnischen Lehrgängen sowie bei privaten Schülerheimen, soweit sie ausschließlich oder vorwiegend von Schülern derartiger öffentlicher oder privater Schulen besucht werden, sind die nach diesem Bundesgesetz in Betracht kommenden Anzeigen und Ansuchen (ausgenommen in Angelegenheiten der Subventionierung von konfessionellen Privatschulen) beim örtlich zuständigen Bezirksschulrat einzubringen, welcher sie mit seiner Stellungnahme dem Landesschulrat vorzulegen hat. Für diese Schulen ist der örtlich zuständige Bezirksschulrat zuständige Schulbehörde im Sinne des § 16 Abs. 2 zweiter Satz.
-(4) Ansuchen um Verleihung des Öffentlichkeitsrechtes sind beim örtlich zuständigen Landesschulrat einzubringen, soweit es sich nicht um Schulen nach Abs. 2 lit. a handelt oder Abs. 3 anzuwenden ist. Der Landesschulrat hat derartige bei ihm eingebrachte oder ihm gemäß Abs. 3 vom Bezirksschulrat vorgelegte Ansuchen mit seiner Stellungnahme dem Bundesminister für Unterricht und Kunst vorzulegen. Ansuchen dieser Art für die im Abs. 2 lit. a genannten Schulen sind unmittelbar beim Bundesminister für Unterricht und Kunst einzubringen.
+(4) Ansuchen um Verleihung des Öffentlichkeitsrechtes sind beim örtlich zuständigen Landesschulrat einzubringen, soweit es sich nicht um Schulen nach Abs. 2 lit. a handelt oder Abs. 3 anzuwenden ist. Der Landesschulrat hat derartige bei ihm eingebrachte oder ihm gemäß Abs. 3 vom Bezirksschulrat vorgelegte Ansuchen mit seiner Stellungnahme dem Bundesminister für Bildung, Wissenschaft und Kultur vorzulegen. Ansuchen dieser Art für die im Abs. 2 lit. a genannten Schulen sind unmittelbar beim Bundesminister für Bildung, Wissenschaft und Kultur einzubringen.
 (5) Die Zuständigkeit für die im Rahmen der gewährten Subventionen zum Personalaufwand zu erfolgende Zuweisung der einzelnen Lehrer (§ 19 Abs. 1) richtet sich nach den für die Zuweisung von Lehrern an gleichartigen öffentlichen Schulen geltenden Zuständigkeitsbestimmungen.
 (6) Im übrigen richtet sich die Zuständigkeit zur Schulaufsicht und in den Angelegenheiten, die in gleicher Weise öffentliche und private Schulen betreffen, nach den allgemeinen schulrechtlichen Vorschriften.
 
@@ -299,14 +299,17 @@ Im Zeitpunkte des Inkrafttretens dieses Bundesgesetzes bestehende Privatschulen,
 - c) die §§ 187 bis 203 der Verordnung des Ministeriums für Kultus und Unterricht vom 29. September 1905, RGBl. Nr. 159 (Schul- und Unterrichtsordnung für allgemeine Volksschulen und für Bürgerschulen).
 
 ## § 29
-<!-- {"label":"§ 29","id":"NOR12118610","since":"1994-06-17","amended_by":"BGBl. Nr. 448/1994"} -->
+<!-- {"label":"§ 29","id":"NOR40019347","since":"2001-07-13","amended_by":"BGBl. I Nr. 75/2001"} -->
 
 § 29.
 (1) Dieses Bundesgesetz tritt am 1. November 1962 in Kraft.
 (2) § 2 Abs. 4, § 2a, § 4 Abs. 1 und 2, § 5 Abs. 1, 4 und 5, § 14 Abs. 2, § 23 Abs. 2 und 4, § 29 Abs. 1 sowie § 30 dieses Bundesgesetzes in der Fassung des Bundesgesetzes BGBl. Nr. 448/1994 treten mit 1. Jänner 1994 in Kraft.
+(3) Die nachstehend genannten Bestimmungen dieses Bundesgesetzes in der Fassung des Bundesgesetzes BGBl. I Nr. 75/2001 treten wie folgt in Kraft:
+- 1. § 23 Abs. 2 und 4 sowie § 30 treten mit Ablauf des Tages der Kundmachung im Bundesgesetzblatt in Kraft,
+- 2. § 24 tritt mit 1. Jänner 2002 in Kraft.
 
 ## § 30
-<!-- {"label":"§ 30","id":"NOR12118611","since":"1994-01-01","amended_by":"BGBl. Nr. 448/1994"} -->
+<!-- {"label":"§ 30","id":"NOR40019348","since":"2001-07-13","amended_by":"BGBl. I Nr. 75/2001"} -->
 
 § 30.
-Mit der Vollziehung dieses Bundesgesetzes ist der Bundesminister für Unterricht und Kunst betraut.
+Mit der Vollziehung dieses Bundesgesetzes ist der Bundesminister für Bildung, Wissenschaft und Kultur betraut.
