@@ -222,22 +222,6 @@ von der Verpflichtung zur Entrichtung der Sühneabgabe (IX. Hauptstück des Nati
 § 23. Bezüge welcher Art immer, die aus Mitteln des Staates, der Länder (Stadt Wien), der Gemeinden oder öffentlich-rechtlicher Körperschaften wegen einer Betätigung für die NSDAP oder einen ihrer Wehrverbände (SS, SA, NSKK, NSFK) gewährt worden sind, beispielsweise die Bezüge der sogenannten Opfer der Bewegung und ihrer Hinterbliebenen, oder die sogenannten Wiedergutmachungsbeträge, werden sofort eingestellt; die erhaltenen Beträge sind von den Empfängern oder deren Rechtsnachfolgern sofort zu erstatten.
 Der Nachlaß von Verbindlichkeiten, insbesondere von Steuer- und Abgabeschulden an den Staat, die Länder (Stadt Wien), die Gemeinden, öffentlich-rechtliche Körperschaften sowie der Österreichischen (Anm.: richtig: Oesterreichischen) Nationalbank und Anstalten, der mit Rücksicht auf eine Tätigkeit für die NSDAP oder einen ihrer Wehrverbände (SS, SA, NSKK, NSFK) oder mit Rücksicht auf die Zugehörigkeit zu ihnen gewährt worden ist, ist unwirksam. Auch diese Beträge sind sofort zu erstatten.
 
-## Art. 5 § 24
-<!-- {"label":"Art. 5 § 24","id":"NOR12003500","since":"1955-12-31"} -->
-
-**Artikel V: Volksgerichte**
-§ 24. (Anm.: aufgehoben durch Art. II, § 3 des BG, BGBl. Nr. 285/1955)
-
-## Art. 5 § 25
-<!-- {"label":"Art. 5 § 25","id":"NOR12003501","since":"1955-12-31"} -->
-
-§ 25. (Anm.: aufgehoben durch Art. II, § 3 des BG, BGBl. Nr. 285/1955)
-
-## Art. 5 § 26
-<!-- {"label":"Art. 5 § 26","id":"NOR12003502","since":"1955-12-31"} -->
-
-§ 26. (Anm.: aufgehoben durch Art. II, § 3 des BG, BGBl. Nr. 285/1955)
-
 ## Art. 6 § 27
 <!-- {"label":"Art. 6 § 27","id":"NOR12003503","since":"1947-02-18","amended_by":"BGBl. Nr. 25/1947"} -->
 
