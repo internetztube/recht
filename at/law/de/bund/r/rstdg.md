@@ -1011,18 +1011,43 @@ Sonderurlaub
 (4) Die Gewährung eines Sonderurlaubes, der ununterbrochen mehr als drei Monate dauern soll, bedarf der Zustimmung des Bundesministers für Finanzen.
 
 ## § 75
-<!-- {"label":"§ 75","id":"NOR12106089","since":"1992-07-01","amended_by":"BGBl. Nr. 315/1992"} -->
+<!-- {"label":"§ 75","id":"NOR12114072","since":"1997-07-01","amended_by":"BGBl. I Nr. 61/1997"} -->
 
 Karenzurlaub
-§ 75. (1) Dem Richter kann auf sein Ansuchen ein Urlaub unter Entfall der Bezüge (Karenzurlaub) gewährt werden, sofern nicht zwingende dienstliche Gründe entgegenstehen.
-(2) Die Zeit des Karenzurlaubes ist für Rechte, die von der Dauer des Dienstverhältnisses abhängen, nicht zu berücksichtigen, soweit in den Besoldungsvorschriften nicht anderes bestimmt ist.
-(3) Sind für die Gewährung eines Karenzurlaubes andere als private Interessen maßgebend und liegen berücksichtigungswürdige Gründe vor, so kann der Bundesminister für Justiz verfügen, daß die gemäß Abs. 2 mit der Gewährung des Karenzurlaubes verbundenen Folgen nicht oder nicht im vollen Umfang eintreten.
-(4) Für die Gewährung eines Karenzurlaubes, auf den kein Rechtsanspruch besteht und der mehr als fünf Jahre dauern soll, sowie für eine Verfügung gemäß Abs. 3 ist die Zustimmung des Bundeskanzlers und des Bundesministers für Finanzen erforderlich. Bei der Berechnung der fünfjährigen Dauer eines Karenzurlaubes sind in einem öffentlichrechtlichen Dienstverhältnis bereits verbrauchte Karenzurlaube, auf die kein gesetzlicher Rechtsanspruch bestanden hat, einzurechnen.
+§ 75. (1) Dem Richter kann auf Antrag ein Urlaub unter Entfall der Bezüge (Karenzurlaub) gewährt werden, sofern nicht zwingende dienstliche Gründe entgegenstehen.
+(2) Ein Richter, der befristet zum Mitglied eines Organes einer zwischenstaatlichen Einrichtung über Vorschlag der oder im Einvernehmen mit der Republik Österreich bestellt wird, ist für die Dauer der Mitgliedschaft zu diesem Organ gegen Entfall der Bezüge beurlaubt.
+(3) Ein Karenzurlaub endet
+- 1. spätestens mit Ablauf des Kalendermonates, in dem er gemeinsam mit früheren Karenzurlauben eine Gesamtdauer von zehn Jahren erreicht, oder
+- 2. spätestens mit Ablauf des Jahres, in dem der Richter sein 64. Lebensjahr vollendet.
+(4) Abs. 3 gilt nicht für Karenzurlaube,
+- 1. die zur Betreuung
+  - a) eines eigenen Kindes,
+  - b) eines Wahl- oder Pflegekindes oder
+  - c) eines sonstigen Kindes, das dem Haushalt des Richters angehört und für dessen Unterhalt überwiegend er und (oder) sein Ehegatte aufkommen,
+längstens bis zum Beginn der Schulpflicht des betreffenden Kindes gewährt worden sind,
+- 2. auf die ein Rechtsanspruch besteht oder
+- 3. die kraft Gesetzes eintreten.
 
 ## § 75a
-<!-- {"label":"§ 75a","id":"NOR12106090","since":"1992-07-01","amended_by":"BGBl. Nr. 315/1992"} -->
+<!-- {"label":"§ 75a","id":"NOR12114073","since":"1997-07-01","amended_by":"BGBl. I Nr. 61/1997"} -->
 
-§ 75a. (1) Dem Richter ist auf sein Ansuchen ein Urlaub unter Entfall der Bezüge zu gewähren (Karenzurlaub), wenn er sich der Pflege eines im gemeinsamen Haushalt lebenden behinderten Kindes widmet, für das erhöhte Familienbeihilfe im Sinne des § 8 Abs. 4 des Familienlastenausgleichsgesetzes 1967, BGBl. Nr. 376, gewährt wird, und seine Arbeitskraft aus diesem Grund gänzlich beansprucht wird (Abs. 2), längstens jedoch bis zur Vollendung des 30. Lebensjahres des Kindes. Der gemeinsame Haushalt besteht weiter, wenn sich das behinderte Kind nur zeitweilig wegen Heilbehandlung außerhalb der Hausgemeinschaft aufhält.
+Berücksichtigung des Karenzurlaubes für zeitabhängige Rechte
+§ 75a. (1) Die Zeit eines Karenzurlaubes ist, soweit bundesgesetzlich nicht anderes bestimmt wird, für Rechte, die von der Dauer des Dienstverhältnisses abhängen, nicht zu berücksichtigen.
+(2) Abweichend von Abs. 1 ist die Zeit eines Karenzurlaubes für Rechte, die von der Dauer des Dienstverhältnisses abhängen, in den nachstehend angeführten Fällen bis zum jeweils angeführten zeitlichen Höchstausmaß zu berücksichtigen,
+- 1. wenn der Karenzurlaub kraft Gesetzes eintritt: für die Dauer des Anlasses des Karenzurlaubes;
+- 2. wenn der Karenzurlaub
+  - a) zur Begründung eines Dienstverhältnisses gemäß §§ 3 oder 4 des Entwicklungshelfergesetzes, BGBl. Nr. 574/1983, oder
+  - b) zur Begründung eines Dienstverhältnisses zu einer Einrichtung der Europäischen Union oder zu einer sonstigen zwischenstaatlichen Einrichtung, der Österreich angehört, oder
+  - c) zur Ausbildung des Richters für seine dienstliche Verwendung
+gewährt worden ist: für alle von Z 2 erfaßten Karenzurlaube insgesamt drei Jahre.
+(3) In den Fällen des Abs. 2 Z 2 bedarf die Berücksichtigung für zeitabhängige Rechte eines Antrages.
+(4) Zeiten eines früheren Karenzurlaubes, die für Rechte, die von der Dauer des Dienstverhältnisses abhängen, berücksichtigt worden sind, sind auf die Höchstdauer nach Abs. 2 Z 2 anzurechnen. Dies gilt nicht für berücksichtigte Zeiten eines Karenzurlaubes, der kraft Gesetzes eingetreten ist oder auf dessen Gewährung ein Rechtsanspruch bestanden hat.
+
+## § 75b
+<!-- {"label":"§ 75b","id":"NOR12114074","since":"1997-07-01","amended_by":"BGBl. I Nr. 61/1997"} -->
+
+Karenzurlaub zur Pflege eines behinderten Kindes
+§ 75b. (1) Dem Richter ist auf sein Ansuchen ein Urlaub unter Entfall der Bezüge zu gewähren (Karenzurlaub), wenn er sich der Pflege eines im gemeinsamen Haushalt lebenden behinderten Kindes widmet, für das erhöhte Familienbeihilfe im Sinne des § 8 Abs. 4 des Familienlastenausgleichsgesetzes 1967, BGBl. Nr. 376, gewährt wird, und seine Arbeitskraft aus diesem Grund gänzlich beansprucht wird (Abs. 2), längstens jedoch bis zur Vollendung des 30. Lebensjahres des Kindes. Der gemeinsame Haushalt besteht weiter, wenn sich das behinderte Kind nur zeitweilig wegen Heilbehandlung außerhalb der Hausgemeinschaft aufhält.
 (2) Eine gänzliche Beanspruchung der Arbeitskraft im Sinne des Abs. 1 liegt vor, solange das behinderte Kind
 - 1. das Alter für den Beginn der allgemeinen Schulpflicht (§ 2 des Schulpflichtgesetzes 1985, BGBl. Nr. 76) noch nicht erreicht hat und ständiger persönlicher Hilfe und Pflege bedarf,
 - 2. während der Dauer der allgemeinen Schulpflicht wegen Schulunfähigkeit (§ 15 des Schulpflichtgesetzes 1985) entweder von der allgemeinen Schulpflicht befreit ist oder ständiger persönlicher Hilfe und Pflege bedarf,
@@ -1034,11 +1059,11 @@ Karenzurlaub
 (7) Ist der Dienstbehörde der Wegfall einer der für die Karenzierung maßgebenden Voraussetzungen (Abs. 1 und 2) zur Kenntnis gelangt, hat sie die Beendigung des Karenzurlaubes mit Ablauf des nächstfolgenden Kalendermonates zu verfügen.
 (8) Die Dienstbehörde kann auf Antrag des Richters die vorzeitige Beendigung des Karenzurlaubes verfügen, wenn keine wichtigen dienstlichen Interessen entgegenstehen.
 
-## § 75b
-<!-- {"label":"§ 75b","id":"NOR12106585","since":"1993-01-01","amended_by":"BGBl. Nr. 873/1992"} -->
+## § 75c
+<!-- {"label":"§ 75c","id":"NOR12114075","since":"1997-07-01","amended_by":"BGBl. I Nr. 61/1997"} -->
 
 Pflegefreistellung
-§ 75b. (1) Der Richter hat - unbeschadet des § 74 - Anspruch auf Pflegefreistellung, wenn er aus einem der folgenden Gründe nachweislich an der Dienstleistung verhindert ist:
+§ 75c. (1) Der Richter hat - unbeschadet des § 74 - Anspruch auf Pflegefreistellung, wenn er aus einem der folgenden Gründe nachweislich an der Dienstleistung verhindert ist:
 - 1. wegen der notwendigen Pflege eines im gemeinsamen Haushalt lebenden erkrankten oder verunglückten nahen Angehörigen oder
 - 2. wegen der notwendigen Betreuung seines Kindes, Wahl- oder Pflegekindes, wenn die Person, die das Kind ständig betreut hat, aus den Gründen des § 15b Abs. 2 Z 1 bis 4 MSchG für diese Pflege ausfällt.
 (2) Als nahe Angehörige im Sinne des Abs. 1 sind der Ehegatte und Personen anzusehen, die mit dem Richter in gerader Linie verwandt sind, ferner Geschwister, Stief-, Wahl- und Pflegekinder sowie die Person, mit der der Richter in Lebensgemeinschaft lebt.
@@ -1049,63 +1074,59 @@ Pflegefreistellung
 (5) Ist der Anspruch auf Pflegefreistellung erschöpft, kann zu einem in Abs. 4 genannten Zweck noch nicht verbrauchter Erholungsurlaub ohne vorherige kalendermäßige Festlegung nach § 71 Abs. 3 angetreten werden.
 
 ## § 76
-<!-- {"label":"§ 76","id":"NOR12106586","since":"1993-01-01","amended_by":"BGBl. Nr. 873/1992"} -->
+<!-- {"label":"§ 76","id":"NOR12114076","since":"1997-07-01","amended_by":"BGBl. I Nr. 61/1997"} -->
 
-Unterbrechung des Erholungsurlaubes und Verhinderung des
-Urlaubsantrittes
+**Unterbrechung des Erholungsurlaubes und Verhinderung des Urlaubsantrittes**
 § 76. (1) Die kalendermäßige Festlegung des Erholungsurlaubes schließt eine aus besonderen dienstlichen Rücksichten gebotene abändernde Verfügung nicht aus. Der Antritt oder die Fortsetzung des Erholungsurlaubes ist zu ermöglichen, sobald es der Dienst zuläßt.
-(2) Konnte ein Richter wegen einer solchen abändernden Verfügung den Erholungsurlaub nicht zum festgesetzten Tag antreten oder ist der Richter aus dem Urlaub zurückberufen worden, sind ihm die hiedurch entstandenen unvermeidlichen Mehrauslagen zu ersetzen, soweit sie nicht gemäß § 15 der Reisegebührenvorschrift 1955 zu ersetzen sind. Die Ersatzpflicht umfaßt auch die entstandenen unvermeidlichen Mehrauslagen für die mit ihm im gemeinsamen Haushalt lebenden nahen Angehörigen im Sinne des § 75b Abs. 2, wenn ihnen ein Urlaubsantritt oder eine Fortsetzung des Urlaubes ohne den Richter nicht zumutbar ist.
+(2) Konnte ein Richter wegen einer solchen abändernden Verfügung den Erholungsurlaub nicht zum festgesetzten Tag antreten oder ist der Richter aus dem Urlaub zurückberufen worden, sind ihm die hiedurch entstandenen unvermeidlichen Mehrauslagen zu ersetzen, soweit sie nicht gemäß § 15 der Reisegebührenvorschrift 1955 zu ersetzen sind. Die Ersatzpflicht umfaßt auch die entstandenen unvermeidlichen Mehrauslagen für die mit ihm im gemeinsamen Haushalt lebenden nahen Angehörigen im Sinne des § 75c Abs. 2, wenn ihnen ein Urlaubsantritt oder eine Fortsetzung des Urlaubes ohne den Richter nicht zumutbar ist.
 
 ## § 76a
-<!-- {"label":"§ 76a","id":"NOR12106092","since":"1992-07-01","amended_by":"BGBl. Nr. 315/1992"} -->
+<!-- {"label":"§ 76a","id":"NOR12114077","since":"1997-07-01","amended_by":"BGBl. I Nr. 61/1997"} -->
 
-Herabsetzung der Auslastung
-§ 76a. (1) Der regelmäßige Dienst des Richters ist auf seinen Antrag zur Pflege
+**Herabsetzung der Auslastung**
+§76a. (1) Der regelmäßige Dienst des Richters ist auf seinen Antrag zur Pflege
 - 1. eines eigenen Kindes,
 - 2. eines Wahl- oder Pflegekindes oder
 - 3. eines sonstigen Kindes, das dem Haushalt des Richters angehört und für dessen Unterhalt überwiegend er und (oder) sein Ehegatte aufkommt,
 auf die Hälfte zu ermäßigen (Herabsetzung der Auslastung).
-(2) Die Herabsetzung der Auslastung nach Abs. 1 darf nur - ausgenommen im Falle des § 76c Abs. 5 - für mindestens ein Jahr und längstens bis zum Schuleintritt des Kindes bewilligt werden.
+(2) Die Herabsetzung der Auslastung nach Abs.1 darf nur - ausgenommen im Falle des §76c Abs.5 - für mindestens ein Jahr und längstens bis zum Schuleintritt des Kindes bewilligt werden.
 (3) Diese Herabsetzung der Auslastung ist nur zulässig, wenn
 - 1. das Kind noch nicht schulpflichtig ist,
 - 2. das Kind dem Haushalt des Richters angehört und
 - 3. der Richter das Kind überwiegend selbst betreuen will.
 (4) Der Richter hat den Antrag auf Herabsetzung der Auslastung spätestens drei Monate vor dem angestrebten Wirksamkeitsbeginn einzubringen.
-(5) Die Zeiträume der Herabsetzung der Auslastung gemäß Abs. 1 zur Pflege von Kindern, die das dritte Lebensjahr vollendet haben, dürfen für einen Richter insgesamt vier Jahre nicht übersteigen. Bereits vor der Ernennung zum Richter in einem öffentlich-rechtlichen Dienstverhältnis in Anspruch genommene Begünstigungen gleicher oder ähnlicher Art sind bei der Berechnung der vierjährigen Dauer zu berücksichtigen.
+(5) (Anm.: aufgehoben durch BGBl.I Nr.61/1997)
 
 ## § 76b
-<!-- {"label":"§ 76b","id":"NOR12106093","since":"1992-07-01","amended_by":"BGBl. Nr. 315/1992"} -->
+<!-- {"label":"§ 76b","id":"NOR12114078","since":"1997-07-01","amended_by":"BGBl. I Nr. 61/1997"} -->
 
 § 76b. (1) Der regelmäßige Dienst des Richters kann auf seinen Antrag auf die Hälfte ermäßigt werden (Herabsetzung der Auslastung), wenn
-- 1. dies zur Pflege oder Betreuung naher Angehöriger notwendig ist,
-- 2. seit seiner erstmaligen Ernennung zum Richter zumindest zwei Jahre vergangen sind,
-- 3. der Zeitraum der Herabsetzung der Auslastung nicht nach dem 55. Lebensjahr des Richters endet und
-- 4. wichtige dienstliche Interessen nicht entgegenstehen.
-(2) Nahe Angehörige im Sinne des Abs. 1 sind die im § 75b Abs. 2 genannten Personen und die Schwiegereltern.
-(3) Die Auslastung darf nach Abs. 1 nur - ausgenommen im Falle des § 76c Abs. 5 - für mindestens ein Jahr herabgesetzt werden. Für einen Richter dürfen die Zeiträume dieser Herabsetzung insgesamt vier Jahre nicht überschreiten.
-(4) § 76a Abs. 4 und 5 letzter Satz ist anzuwenden.
+- 1. dies zur Pflege oder Betreuung naher Angehöriger oder zur Betreuung eines schulpflichtigen Kindes (§ 76a Abs. 1) notwendig ist,
+- 2. der Zeitraum der Herabsetzung der Auslastung nicht nach dem 55. Lebensjahr des Richters endet und
+- 3. wichtige dienstliche Interessen nicht entgegenstehen.
+(2) Nahe Angehörige im Sinne des Abs. 1 sind die im § 75d Abs. 2 genannten Personen und die Schwiegereltern.
+(3) Die Auslastung darf nach Abs. 1 nur - ausgenommen im Falle des § 76c Abs. 5 - für mindestens ein Jahr herabgesetzt werden. Für einen Richter dürfen die Zeiträume dieser Herabsetzung insgesamt zehn Jahre nicht überschreiten.
+(4) § 76a Abs. 4 ist anzuwenden.
 
 ## § 76c
-<!-- {"label":"§ 76c","id":"NOR12106094","since":"1992-07-01","amended_by":"BGBl. Nr. 315/1992"} -->
+<!-- {"label":"§ 76c","id":"NOR12114079","since":"1997-07-01","amended_by":"BGBl. I Nr. 61/1997"} -->
 
 § 76c. (1) Der Richter hat den Wegfall einer der Voraussetzungen für die Herabsetzung der Auslastung nach den §§ 76a oder 76b innerhalb von zwei Wochen zu melden.
 (2) Ist der Dienstbehörde der Wegfall einer der für die Herabsetzung der Auslastung maßgebenden Voraussetzungen zur Kenntnis gelangt, hat sie die Beendigung der Herabsetzung der Auslastung mit Ablauf des nächstfolgenden Kalendermonates zu verfügen.
-(3) Die Dienstbehörde kann auf Antrag des Richters die vorzeitige Beendigung der Herabsetzung der Auslastung verfügen, wenn
-- 1. das Ausschöpfen der ursprünglich verfügten Dauer der Herabsetzung für den Richter eine Härte bedeuten würde und
-- 2. keine wichtigen dienstlichen Interessen entgegenstehen.
-(4) Zeiten, um die sich dadurch die ursprünglich vorgesehene Dauer der Herabsetzung der Auslastung verkürzt, bleiben für eine neuerliche Herabsetzung der Auslastung gewahrt.
-(5) Soweit für eine neuerliche Herabsetzung der Auslastung auf Grund des § 76a Abs. 5 oder des § 76b Abs. 3 und 4 nur mehr weniger als ein Jahr zur Verfügung steht, kann abweichend vom § 76a Abs. 2 oder vom § 76b Abs. 3 erster Satz die Auslastung für diesen kürzeren Zeitraum herabgesetzt werden.
+(3) Die Dienstbehörde kann auf Antrag des Richters die vorzeitige Beendigung der Herabsetzung der Auslastung verfügen, wenn keine wichtigen dienstlichen Interessen entgegenstehen. Die Dienstbehörde hat die vorzeitige Beendigung der Herabsetzung der Auslastung zu verfügen, wenn der Richter eine Teilauslastung nach § 15c MSchG oder § 8 EKUG in Anspruch nimmt.
+(4) Zeiten, um die sich dadurch ein ursprünglich vorgesehener Zeitraum der Herabsetzung der Auslastung nach § 76b verkürzt, bleiben für eine neuerliche Herabsetzung der Auslastung gewahrt.
+(5) Soweit für eine neuerliche Herabsetzung der Auslastung nur mehr weniger als ein Jahr zur Verfügung steht, kann abweichend vom § 76a Abs. 2 die Auslastung für diesen kürzeren Zeitraum herabgesetzt werden.
 
 ## § 76d
-<!-- {"label":"§ 76d","id":"NOR12110639","since":"1996-01-01","amended_by":"BGBl. Nr. 522/1995"} -->
+<!-- {"label":"§ 76d","id":"NOR12114080","since":"1997-07-01","amended_by":"BGBl. I Nr. 61/1997"} -->
 
 § 76d. (1) Der Monatsbezug und die Aufwandsentschädigung des Richters nach § 68e gebühren im halben Ausmaß, wenn
 - 1. seine Auslastung nach den §§ 76a oder 76b auf die Hälfte herabgesetzt worden ist oder
 - 2. er eine Teilauslastung nach § 15c MSchG oder nach § 8 EKUG in Anspruch nimmt.
 Diese Verminderung wird abweichend vom § 6 des Gehaltsgesetzes 1956 für den Zeitraum wirksam, für den die Maßnahme nach der Z 1 oder 2 gilt.
 (2) Für den Zeitraum der Herabsetzung der Auslastung oder der Teilauslastung umfaßt die Bemessungsgrundlage des Pensionsbeitrages nach § 22 des Gehaltsgesetzes 1956 die nach Abs. 1 halbierten Bezüge.
-(3) § 15a des Gehaltsgesetzes 1956 und § 2 Abs. 1a des Nebengebührenzulagengesetzes. BGBl. Nr. 485/1971, sind mit der Maßgabe anzuwenden, daß
-- 1. an die Stelle des Begriffes der Herabsetzung der Wochendienstzeit auf die Hälfte der Begriff der Herabsetzung der Auslastung und
+(3) § 15a des Gehaltsgesetzes 1956 und § 2 Abs. 1a des Nebengebührenzulagengesetzes, BGBl. Nr. 485/1971, sind mit der Maßgabe anzuwenden, daß
+- 1. an die Stelle des Begriffes der Herabsetzung der regelmäßigen Wochendienstzeit der Begriff der Herabsetzung der Auslastung und
 - 2. an die Stelle des Begriffes der Teilzeitbeschäftigung der Begriff der Teilauslastung treten.
 (4) Ein Zuschlag gemäß § 16 Gehaltsgesetz 1956 für zusätzliche Dienstleistungen (zB auf Grund einer Inanspruchnahme im Rahmen der Rufbereitschaft) gebührt nur dann, wenn damit das Ausmaß des regelmäßigen Dienstes bei voller Auslastung überschritten wird.
 (5) § 12 des Karenzurlaubsgeldgesetzes, BGBl. Nr. 395/1974, ist mit der Maßgabe anzuwenden, daß bei einem Richter an die Stelle des Begriffes der Teilzeitbeschäftigung der Begriff der Teilauslastung und an die Stelle des Begriffes der wöchentlichen Normalarbeitszeit der Begriff des regelmäßigen Dienstes treten.
@@ -1141,7 +1162,7 @@ hat die Geschäftsverteilung des Gerichtshofes erster Instanz Vertretungsrichter
 § 79. Die §§ 17 bis 19 BDG 1979 sind auf Richteramtsanwärter zur Gänze und auf Richter mit der Maßgabe anzuwenden, daß anstelle der Bestimmungen über die Verfügung im § 17 Abs. 4 BDG 1979 § 82 anzuwenden ist und bei Anwendung des § 17 Abs. 5 BDG 1979 als Dienstbehörde das im § 82 angeführte Dienstgericht tätig wird.
 
 ## § 82
-<!-- {"label":"§ 82","id":"NOR12111934","since":"1996-08-01","amended_by":"BGBl. Nr. 392/1996"} -->
+<!-- {"label":"§ 82","id":"NOR12113089","since":"1997-07-01","amended_by":"BGBl. I Nr. 64/1997"} -->
 
 **Unfreiwillige Versetzung auf eine andere Planstelle**
 § 82. (1) Der Richter ist auf Grund eines Erkenntnisses des Dienstgerichtes auf eine andere Planstelle derselben Gehaltsgruppe zu versetzen, wenn
@@ -1813,6 +1834,12 @@ Fristen.
 
 § 166a. (Verfassungsbestimmung) Ein Richter, der vor dem 1. August 1996 gemäß § 83 Abs. 2 in der bis zum Ablauf des 31. Juli 1996 geltenden Fassung in den zeitlichen Ruhestand versetzt worden ist, ist nach Einholung von Besetzungsvorschlägen der Personalsenate für die Zeit ab 1. Jänner 1997 durch Ernennung zu reaktivieren. Wenn der Richter zustimmt, kann die Reaktivierung schon zu einem früheren Monatsersten, frühestens jedoch mit 1. August 1996, erfolgen. § 85 Abs. 3 zweiter Satz ist anzuwenden.
 
+## § 166b
+<!-- {"label":"§ 166b","id":"NOR12114081","since":"1997-07-01","amended_by":"BGBl. I Nr. 61/1997"} -->
+
+Karenzurlaub
+§ 166b. Auf Karenzurlaube, die gemäß § 75 in der bis zum Ablauf des 30. Juni 1997 geltenden Fassung gewährt worden sind, ist § 75 in dieser Fassung weiterhin anzuwenden.
+
 ## § 167
 <!-- {"label":"§ 167","id":"NOR12107834","since":"1994-07-01","amended_by":"BGBl. Nr. 507/1994"} -->
 
@@ -1850,7 +1877,7 @@ Fristen.
 § 172. Soweit in anderen gesetzlichen Vorschriften auf Vorschriften des Gesetzes vom 21. Mai 1868, RGBl. Nr. 46, verwiesen wird, treten an deren Stelle die entsprechenden Vorschriften dieses Bundesgesetzes.
 
 ## § 173
-<!-- {"label":"§ 173","id":"NOR12111937","since":"1996-08-01","amended_by":"BGBl. Nr. 392/1996"} -->
+<!-- {"label":"§ 173","id":"NOR12114082","since":"1997-07-01","amended_by":"BGBl. I Nr. 61/1997"} -->
 
 § 173. (1) Dieses Bundesgesetz tritt, soweit nicht in den §§ 168 und 169 etwas anderes bestimmt wird, am 1. Mai 1962 in Kraft.
 (2) Mit dem Inkrafttreten dieses Bundesgesetzes werden alle älteren gesetzlichen Vorschriften über Gegenstände, die in diesem Bundesgesetz geregelt sind, aufgehoben. Insbesondere werden aufgehoben:
@@ -1897,6 +1924,9 @@ des Bundesgesetzes BGBl. Nr. 201/1996 mit 1. Jänner 1997.
 (14) § 64a samt Überschrift in der Fassung des Bundesgesetzes BGBl. Nr. 375/1996 tritt mit dem der Kundmachung des Bundesgesetzes BGBl Nr. 375/1996 folgenden Tag in Kraft.
 (15) (Verfassungsbestimmung) § 166a in der Fassung des Bundesgesetzes BGBl. Nr. 392/1996 tritt mit 1. August 1996 in Kraft.
 (16) § 79 samt Überschrift, § 82 Abs. 1 und 3 und § 83 in der Fassung des Bundesgesetzes BGBl. Nr. 392/1996 treten mit 1. August 1996 in Kraft.
+(17) In der Fassung des Bundesgesetzes BGBl. I Nr. 61/1997 treten in Kraft:
+- 1. Art. VI Abs. 2 und 3 und § 74 Abs. 4 mit 15. Februar 1997,
+- 2. die §§ 75 bis 75b samt Überschriften, § 75c, § 76 Abs. 2, § 76b, § 76c Abs. 3 bis 5, § 76d Abs. 3 Z 1 und § 166b samt Überschrift sowie die Aufhebung des § 76a Abs. 5 mit 1. Juli 1997.
 
 ## § 174
 <!-- {"label":"§ 174","id":"NOR12094735","since":"1962-05-01"} -->
