@@ -561,7 +561,7 @@ BESONDERE BESTIMMUNGEN FÜR WASSERWIRTSCHAFTLICH BEDEUTSAME VORHABEN
   - c) entgegen § 23 Abs. 1 und 2 Erhebungen, Kontrollen oder Probenahmen nicht ermöglicht oder behindert oder Auskünfte nicht erteilt oder verlangte Unterlagen nicht zur Verfügung stellt.
 
 ## § 46
-<!-- {"label":"§ 46","id":"NOR40022846","since":"2001-08-11","amended_by":"BGBl. I Nr. 108/2001"} -->
+<!-- {"label":"§ 46","id":"NOR40025746","since":"2001-12-22","amended_by":"BGBl. I Nr. 151/2001"} -->
 
 **Inkrafttreten, Außerkraftreten, Übergangsbestimmungen**
 § 46. (1) Dieses Bundesgesetz tritt, sofern im folgenden nichts anderes bestimmt wird, am 1. Juli 1994 in Kraft.
@@ -576,6 +576,7 @@ BESONDERE BESTIMMUNGEN FÜR WASSERWIRTSCHAFTLICH BEDEUTSAME VORHABEN
 (10) Der Übergang der Zuständigkeit für Vorhaben, für die vor dem in Abs. 8 bezeichneten Zeitpunkt ein Abnahmebescheid erlassen wurde, richtet sich nach § 20 Abs. 3 dieses Bundesgesetzes in der Fassung BGBl. Nr. 773/1996.
 (11) Auf Vorhaben, für die ein Genehmigungsverfahren nach dem 5. Abschnitt dieses Bundesgesetzes in der Fassung BGBl. Nr. 773/1996 vor dem in Abs. 8 bezeichneten Zeitpunkt eingeleitet wurde und die nicht vom Geltungsbereich dieses Bundesgesetzes in der Fassung BGBl. I Nr. 89/2000 erfasst sind, sind die Bestimmungen der §§ 30 bis 38 bis zum Abschluss der laufenden Verfahren anzuwenden.
 (12) § 45 Z 1 und Z 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 108/2001 treten mit 1. Jänner 2002 in Kraft.
+(13) § 24 Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 151/2001 tritt mit 1. Jänner 2002 in Kraft.
 
 ## § 47
 <!-- {"label":"§ 47","id":"NOR40011281","since":"2000-08-11","amended_by":"BGBl. I Nr. 89/2000"} -->

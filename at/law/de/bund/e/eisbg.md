@@ -673,13 +673,13 @@ Zwangsmaßnahmen
 (2) Kommt das Eisenbahnunternehmen dieser Aufforderung innerhalb der gesetzten Frist nicht nach, so darf die Schienen-Control GmbH mit Bescheid die zur Ermöglichung des Anschlusses, der Mitbenützung, der Zurverfügungstellung von sonstigen Leistungen und Anlagen (§ 58) oder des Zuganges zur Schieneninfrastruktur erforderlichen Maßnahmen verfügen.
 
 ## § 76
-<!-- {"label":"§ 76","id":"NOR12159953","since":"1999-08-20","amended_by":"BGBl. I Nr. 166/1999"} -->
+<!-- {"label":"§ 76","id":"NOR40025738","since":"2001-12-22","amended_by":"BGBl. I Nr. 151/2001"} -->
 
 2. Teil
 Schienen-Control GmbH
 Gründung der Schienen-Control GmbH
-§ 76. (1) Zur Wahrung der ihr durch dieses Bundesgesetz übertragenen Aufgaben wird eine Gesellschaft mit beschränkter Haftung mit einem Stammkapital von 10 Millionen Schilling gegründet. Der Sitz der Gesellschaft ist Wien. Sie ist nicht gewinnorientiert.
-(2) Die Gesellschaft mit beschränkter Haftung führt die Firma „Schienen-Control Österreichische Gesellschaft für Schienenverkehrsmarktregulierung mit beschränkter Haftung'' (Schienen-Control GmbH). Ihre Anteile sind zu 100% dem Bund vorbehalten. Die Verwaltung der Anteilsrechte für den Bund obliegt dem Bundesminister für Wissenschaft und Verkehr.
+§ 76. (1) Zur Wahrung der ihr durch dieses Bundesgesetz übertragenen Aufgaben wird eine Gesellschaft mit beschränkter Haftung mit einem Stammkapital von 726 728 Euro gegründet. Der Sitz der Gesellschaft ist Wien. Sie ist nicht gewinnorientiert.
+(2) Die Gesellschaft mit beschränkter Haftung führt die Firma „Schienen-Control Österreichische Gesellschaft für Schienenverkehrsmarktregulierung mit beschränkter Haftung” (Schienen-Control GmbH). Ihre Anteile sind zu 100% dem Bund vorbehalten. Die Verwaltung der Anteilsrechte für den Bund obliegt dem Bundesminister für Wissenschaft und Verkehr.
 (3) Der Bundesminister für Wissenschaft und Verkehr wird ermächtigt, im Einvernehmen mit dem Bundesminister für Finanzen Kapitalerhöhungen zuzustimmen.
 (4) Der Bundesminister für Wissenschaft und Verkehr hat dafür Sorge zu tragen, daß dem Aufsichtsrat der Schienen-Control GmbH auch ein Vertreter des Bundesministers für Finanzen angehört.
 (5) Das Stammkapital für die Gründung der Gesellschaft ist beim bundesfinanzgesetzlichen Ansatz 1/65133 im Jahr 1999 zu budgetieren.
@@ -918,8 +918,9 @@ ABSCHNITT VIII.
 § 95. Mit der Vollziehung dieses Bundesgesetzes ist, soweit in diesem Bundesgesetz nichts anderes bestimmt ist, das Bundesministerium für Verkehr und Elektrizitätswirtschaft betraut.
 
 ## § 96
-<!-- {"label":"§ 96","id":"NOR12159973","since":"2000-01-01","amended_by":"BGBl. I Nr. 166/1999"} -->
+<!-- {"label":"§ 96","id":"NOR40025744","since":"2001-12-22","amended_by":"BGBl. I Nr. 151/2001"} -->
 
 Inkraftreten, Außerkrafttreten
 § 96. (1) § 10a, § 14 Abs. 6 erster Satz, § 17 Abs. 2, § 22 Abs. 1 letzter Satz, § 28, § 30 lit. b, § 52 Abs. 1, die §§ 54 bis 75 samt Überschriften, die §§ 77 bis 85 samt Überschriften, § 88, § 91 Abs. 7 und 8, § 93 Abs. 4 und § 96 samt Überschrift in der Fassung des Bundesgesetzes BGBl. I Nr. 166/1999 sowie die Änderung der Bezeichnung der §§ 54 bis 61 treten mit 1. Jänner 2000 in Kraft.
 (2) Die §§ 24 bis 24g treten mit Ablauf des 31. Dezember 1999 außer Kraft.
+(3) § 12 Abs. 1 bis 3, § 13 Abs. 1 bis 3, § 15 samt Überschrift, § 16, § 17 Abs. 1, § 19 Abs. 1, § 26 Abs. 5, § 37 Abs. 3, § 43 Abs. 7, § 48, § 49 Abs. 1 und 2, § 51 Abs. 1, § 52 Abs. 1, § 81 Abs. 2 und § 93 Abs. 5 in der Fassung des Bundesgesetzes BGBl. I Nr. 151/2001 treten drei Monate nach dem der Kundmachung des Bundesgesetzes BGBl. I Nr. 151/2001 folgenden Monatsersten in Kraft. Gleichzeitig treten § 26 Abs. 2 und § 33 vierter und fünfter Satz außer Kraft. § 31 Abs. 1 bis 4 tritt mit Ablauf des 31. Dezember 2001 außer Kraft. § 86 Abs. 1 bis 3 und 6 Z 3, § 87 und § 88 Abs. 1 bis 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 151/2001 treten mit 1. Jänner 2002 in Kraft.
