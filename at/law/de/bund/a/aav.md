@@ -15,84 +15,24 @@ language_status: "official"
 ## § 1
 <!-- {"label":"§ 1","id":"NOR12108876","since":"1995-01-01","amended_by":"BGBl. Nr. 450/1994"} -->
 
-I. HAUPTSTÜCK
-BEGRIFFE
+**I. HAUPTSTÜCK**
+**BEGRIFFE**
 § 1. Im Sinne dieser Verordnung sind
-- 1. „Arbeitsräume''
+- 1. „Arbeitsräume“
 Räume von Betrieben, in denen nach ihrer Zweckbestimmung Arbeiten ausgeführt werden und in denen mindestens ein ständiger Arbeitsplatz eingerichtet ist; Führer- und Bedienungsstände von Betriebseinrichtungen und Betriebsmitteln sowie vorwiegend als Schutz gegen Witterungseinflüsse errichtete Räume, wie Verkaufsstände oder Kassenschalter, gelten nicht als Arbeitsräume,
-- 2. „Ständige Arbeitsplätze''
+- 2. „Ständige Arbeitsplätze“
   - a) Bereiche, in denen Arbeitnehmer entweder an 30 oder mehr Tagen im Jahr beschäftigt sind oder
   - b) Bereiche, in denen Arbeitnehmer an weniger als 30 Tagen im Jahr, aber in der Regel länger als vier Stunden täglich beschäftigt sind;
 Bereiche, in denen Arbeitnehmer mit Bauarbeiten sowie fallweise mit Instandsetzungs-, Instandhaltungs- oder Montagearbeiten beschäftigt sind, gelten nicht als ständige Arbeitsplätze,
-- 3. „Sonstige Betriebsräume''
+- 3. „Sonstige Betriebsräume“
 Räume von Betrieben, die keine Arbeitsräume sind, in denen jedoch vorübergehend Arbeiten ausgeführt werden; Führer- und Bedienungsstände von Betriebseinrichtungen und Betriebsmitteln sowie vorwiegend als Schutz gegen Witterungseinflüsse errichtete Räume, wie Verkaufsstände oder Kassenschalter, gelten nicht als Betriebsräume,
-- 4. „Betriebsräume''
+- 4. „Betriebsräume“
 Räume von Betrieben nach den Z 1 und 3,
-- 5. „Arbeitsstellen''
+- 5. „Arbeitsstellen“
 alle Stellen in Räumen, die keine Betriebsräume sind, und alle Stellen im Freien, an denen Arbeiten ausgeführt werden; hiezu gehören beispielsweise außerhalb des Standortes des Betriebes gelegene Arbeitsbereiche in einer Wohnung, Montage- und Baustellen auf dem Betriebsgelände oder außerhalb desselben im Freien, Führer- und Bedienungsstände von Betriebseinrichtungen und Betriebsmitteln sowie vorwiegend als Schutz gegen Witterungseinflüsse errichtete Räume, wie Verkaufsstände oder Kassenschalter,
-- 6. „Stockwerke''
+- 6. „Stockwerke“
 Geschosse eines Gebäudes, die über dem Erdgeschoß liegen,
-- 7. „Wohnräume''
-Räume, die vom Arbeitgeber für Wohnzwecke den Arbeitnehmern zur Verfügung gestellt werden, ohne daß hiezu eine gesetzliche Verpflichtung besteht,
-- 8. „Unterkünfte''
-Räumlichkeiten, die vom Arbeitgeber für Wohnzwecke den Arbeitnehmern zur Verfügung gestellt werden, wenn der Arbeitgeber unter den im § 16 Abs. 2 des Arbeitnehmerschutzgesetzes festgelegten Voraussetzungen zur Beistellung dieser Räumlichkeiten verpflichtet ist, wobei unter „Unterkunft'' hiebei nicht das einzelne Unterkunftsbauwerk, sondern die Gesamtheit der örtlich zusammengehörigen, diesem Zweck unmittelbar oder mittelbar dienenden Baulichkeiten verstanden wird,
-- 9. „Betriebseinrichtungen, sonstige mechanische Einrichtungen und Betriebsmittel''
-Einrichtungen, Geräte und sonstige materielle Mittel, die bei der Arbeit verwendet werden, mit Ausnahme der in Z 13 angeführten Arbeitsstoffe,
-- 10. „Anerkannte Regeln der Technik''
-Bestimmungen, die aus Wissenschaft oder Erfahrung auf technischem Gebiet gewonnene Grundsätze enthalten und von durch Rechtsvorschriften anerkannten fachlichen Stellen herausgegeben sind, wie ÖNormen oder ÖVE-Bestimmungen,
-- 11. „Arbeitsphysiologische Erkenntnisse''
-die aus der Lehre vom Bau, den Funktionen und der Energetik des menschlichen Körpers, die bei der Arbeit eine Rolle spielen, gewonnenen Gesetzmäßigkeiten und Erfahrungen, nach denen die Arbeit an den Menschen anzupassen ist,
-- 12. „Ergonomische Erkenntnisse''
-das Ergebnis der wissenschaftlichen Studien der Beziehungen zwischen dem arbeitenden Menschen und seiner Umgebung, das sind insbesondere die nächste Umgebung innerhalb der der Mensch arbeitet, die Einrichtungen, Geräte und sonstigen materiellen Mittel, die bei der Arbeit verwendet werden, die Materialien, Arbeitsmethoden und Arbeitsverfahren sowie die Organisation der Arbeit. Diese Erkenntnisse dienen dazu, die Gesundheit des Menschen am Arbeitsplatz und in seiner Arbeitsumgebung zu erhalten und ein optimales Wohlbefinden bei der Arbeit zu sichern,
-- 13. „Arbeitsstoffe''
-alle Stoffe, die in Betrieben gewonnen, erzeugt, verwendet oder gelagert werden, anfallen oder entstehen; als „Verwenden'' gilt das Gebrauchen, Verbrauchen, Bearbeiten, Verarbeiten, Abfüllen, Umfüllen, Mischen, Beseitigen und innerbetriebliche Befördern,
-- 14. „Gesundheitsgefährdende Arbeitsstoffe''
-Arbeitsstoffe mit giftigen, gesundheitsschädlichen, fibrogenen, ätzenden, reizenden, krebserzeugenden, erbgutverändernden, fruchtschädigenden, radioaktiven, infektiösen, biologisch inerten oder sonstigen Eigenschaften, durch deren Einwirkung sich Berufskrankheiten im Sinne der sozialversicherungsrechtlichen Vorschriften, sonstige Krankheiten oder andere nachteilige Einflüsse auf die Gesundheit ergeben können,
-- 15. „Brandgefährliche Arbeitsstoffe''
-Arbeitsstoffe mit brandfördernden, leicht entzündlichen, entzündlichen, schwer entzündlichen oder sonstigen Eigenschaften, durch die Brände oder Explosionen von Gas-, Dampf- oder Staub-Luftgemischen hervorgerufen werden können,
-- 16. „Explosionsgefährliche Arbeitsstoffe''
-Arbeitsstoffe, die durch mechanische Beanspruchung oder thermische Einwirkung ohne Luftzutritt explodieren können.
-
-## § 2
-<!-- {"label":"§ 2","id":"NOR12100197","since":"1984-01-01"} -->
-
-§ 2. (1) Gesundheitsgefährdende Arbeitsstoffe (§ 1 Z 14) sind
-- 1. „giftig'',
-wenn sie auch in geringeren Mengen durch Einatmen, Verschlucken oder Aufnahme durch die Haut erhebliche akute oder chronische Gesundheitsschäden oder den Tod verursachen können,
-- 2. „gesundheitsschädlich (mindergiftig)'',
-wenn sie durch Einatmen, Verschlucken oder Aufnahme durch die Haut Gesundheitsschäden von beschränkter Wirkung verursachen können,
-- 3. „fibrogen'',
-wenn sie als Schwebstoffe durch Einatmen mit Bindegewebsbildung einhergehende Erkrankungen der Lunge verursachen können,
-- 4. „ätzend'',
-wenn sie bei Berühren mit lebenden Geweben deren Zerstörung verursachen können,
-- 5. „reizend (haut- oder schleimhautreizend)'',
-wenn sie, ohne ätzend zu sein, durch unmittelbare, längere oder wiederholte Berührung mit der Haut oder mit Schleimhäuten eine Entzündung verursachen können,
-- 6. „krebserzeugend (kanzerogen)'',
-wenn sie durch Einatmen, Verschlucken oder Aufnahme durch die Haut Krebs verursachen oder die Krebshäufigkeit erhöhen können; dies ist jedenfalls dann gegeben, wenn sie
-  - a) Krebs verursachen können, der im Sinne der sozialversicherungsrechtlichen Vorschriften als Berufskrankheit gilt, oder
-  - b) beim Menschen erfahrungsgemäß bösartige Neubildungen zu verursachen vermögen oder sich im Tierversuch als krebserzeugend erwiesen haben und in einer Verlautbarung in den Amtlichen Nachrichten des Bundesministeriums für soziale Verwaltung und des Bundesministeriums für Gesundheit und Umweltschutz als krebserzeugend bezeichnet wurden,
-- 7. „radioaktiv'',
-wenn sie zufolge spontaner Kernprozesse ionisierende Strahlen aussenden,
-- 8. „infektiös'',
-wenn sie mit Mikroorganismen behaftet sind, die beim Menschen Krankheiten hervorrufen können,
-- 9. „biologisch inert'',
-wenn sie als Schwebstoffe weder giftig noch fibrogen wirken und keine spezifischen Krankheitserscheinungen hervorrufen, jedoch eine Beeinträchtigung von Funktionen der Atmungsorgane verursachen können.
-(2) Brandgefährliche Arbeitsstoffe (§ 1 Z 15) sind
-- 1. „brandfördernd'',
-wenn sie in Berührung mit anderen, insbesondere brennbaren Stoffen stark exotherm reagieren können oder wenn sie organische Peroxide sind,
-- 2. „leicht entzündlich'',
-wenn sie
-  - a) in flüssigem Zustand einen Flammpunkt unter 21 Grad C aufweisen oder
-  - b) als Gase im Gemisch mit Luft bei 20 Grad C und 1 bar einen Explosionsbereich (Zündbereich) haben oder
-  - c) bei Berührung mit Wasser oder mit feuchter Luft leicht entzündliche Gase in gefährlicher Menge bilden oder
-  - d) in festem Zustand durch kurzzeitige Einwirkung einer Zündquelle leicht entzündet werden können und nach deren Entfernen in gefährlicher Weise weiterbrennen oder weiterglimmen oder
-  - e) an der Luft ohne Energiezufuhr sich erhitzen und schließlich entzünden können oder
-  - f) in staubförmigem Zustand mit Luft einen Explosionsbereich (Zündbereich) haben,
-- 3. „entzündlich'',
-wenn sie in flüssigem Zustand einen Flammpunkt im Bereich von 21 Grad C bis einschließlich 55 Grad C aufweisen,
-- 4. „schwer entzündlich'',
-wenn sie in flüssigem Zustand einen Flammpunkt im Bereich von über 55 Grad C bis einschließlich 100 Grad C aufweisen.
-(3) Zur Bestimmung des Flammpunktes nach Abs. 2 dürfen nur Apparate und Prüfverfahren verwendet werden, die auf Grund von Rechtsvorschriften für diese Zwecke heranzuziehen sind.
+(Anm.: Z 7 bis 16 aufgehoben durch BGBl. Nr. 450/1994)
 
 ## § 3
 <!-- {"label":"§ 3","id":"NOR12108041","since":"1995-01-01"} -->
@@ -113,6 +53,7 @@ Luftraum und Bodenfläche in Arbeitsräumen
 Lichte Höhe der Arbeitsräume
 § 4. (1) Ständige Arbeitsplätze müssen, sofern nachstehend nicht anderes bestimmt ist, in Räumen eingerichtet sein, deren lichte Höhe mindestens 3 m beträgt. Bei einer Verunreinigung der Luft durch gesundheitsgefährdende Arbeitsstoffe und bei erschwerenden Arbeitsbedingungen, wie erhöhter Wärmeeinwirkung, hat die Behörde eine größere lichte Raumhöhe vorzuschreiben.
 (2) Sofern nur Arbeiten mit geringer körperlicher Beanspruchung durchgeführt werden und Verunreinigungen oder Arbeitsbedingungen nach Abs. 1 nicht vorliegen, dürfen ständige Arbeitsplätze in Räumen mit einer Bodenfläche von weniger als 100 m2 auch eingerichtet sein, wenn deren Höhe mindestens 2,50 m beträgt; unter den gleichen Voraussetzungen dürfen ständige Arbeitsplätze in Räumen mit einer Bodenfläche von 100 bis 500 m2 eingerichtet sein, wenn deren Höhe mindestens 2,80 m beträgt.
+(3) Auf Baustellen dürfen ständige Arbeitsplätze auch in Containern oder anderen Raumzellen mit einer lichten Höhe von mindestens 2,30 m und in sonstigen Räumen mit einer lichten Höhe von mindestens 2,60 m eingerichtet werden.
 
 ## § 6
 <!-- {"label":"§ 6","id":"NOR12108043","since":"1995-01-01","amended_by":"BGBl. Nr. 450/1994"} -->
@@ -207,10 +148,9 @@ Kühlung von Arbeitsräumen
 ## § 16
 <!-- {"label":"§ 16","id":"NOR12108877","since":"1995-01-01","amended_by":"BGBl. Nr. 450/1994"} -->
 
-Schutzmaßnahmen gegen Gase, Dämpfe, Schwebstoffe und sonstige
-Beeinträchtigungen in Betriebsräumen
+**Schutzmaßnahmen gegen Gase, Dämpfe, Schwebstoffe und sonstige Beeinträchtigungen in Betriebsräumen**
 § 16. (1) Betriebseinrichtungen, Arbeitsvorgänge und Arbeitsverfahren, mit denen eine erhebliche Beeinträchtigung der Arbeitnehmer durch Gase, Dämpfe, Schwebstoffe, blendendes Licht, schädliche Strahlen, Wärme, üblen Geruch oder ähnliche Einwirkungen verbunden ist, sind nach Möglichkeit in eigenen Räumen unterzubringen oder durchzuführen; anderenfalls müssen solche Betriebseinrichtungen, Arbeitsvorgänge und Arbeitsverfahren von den übrigen Arbeitsplätzen soweit als möglich getrennt sein oder die Arbeiten sind so auszuführen, daß die nicht unmittelbar mit solchen Arbeiten Beschäftigten Einwirkungen der angeführten Art nicht ausgesetzt sind. Sofern durch diese Einwirkungen die Gesundheit von Arbeitnehmern gefährdet werden kann, die wohl im selben Raum, jedoch nicht an Betriebseinrichtungen oder bei Arbeitsvorgängen und Arbeitsverfahren im Sinne des ersten Satzes beschäftigt sind, hat die Behörde die Beistellung eigener Räume oder andere Schutzmaßnahmen, wie Durchführung der Arbeitsvorgänge in geschlossenen Apparaten, vorzuschreiben.
-(2) Bei Arbeiten in Betriebsräumen, bei denen sich die Entwicklung von Gasen, Dämpfen oder Schwebstoffen gesundheitsgefährdender Arbeitsstoffe in einer gefährlichen oder in anderer Weise für die Gesundheit nachteiligen Konzentration nicht vermeiden läßt, ist die mit diesen Arbeitsstoffen verunreinigte Luft durch geräuscharm arbeitende Absaugeanlagen möglichst an der Entstehungs- oder Austrittsstelle abzuführen. Eine Konzentration im Sinne des ersten Satzes liegt jedenfalls dann vor, wenn die in den Amtlichen Nachrichten des Bundesministeriums für soziale Verwaltung und des Bundeministeriums für Gesundheit und Umweltschutz verlautbarten Maximalen Arbeitsplatzkonzentrationen und Technischen Richtkonzentrationen von Arbeitsstoffen überschritten sind. Absaugeanlagen und Raumlüftung (§ 13) müssen so gestaltet und wirksam sein, daß sich Gase, Dämpfe oder Schwebstoffe gesundheitsgefährdender Arbeitsstoffe in einer gefährlichen oder in anderer Weise für die Gesundheit nachteiligen Konzentration nicht ansammeln und insbesondere nicht in den Bereich der Atmungsorgane gelangen können; hiebei ist anzustreben, daß insbesondere die Technischen Richtkonzentrationen, tunlichst aber auch die Maximalen Arbeitsplatzkonzentrationen so weit wie möglich unterschritten sind.
+(Anm.: Abs. 2 aufgehoben durch BGBl. Nr. 450/1994)
 (3) Bei Arbeiten in Betriebsräumen, bei denen sich die Entwicklung einer für die Sicherheit der Arbeitnehmer gefährlichen Konzentration von Gasen, Dämpfen oder Staub leicht entzündlicher, entzündlicher oder schwer entzündlicher Arbeitsstoffe nicht vermeiden läßt, ist die mit diesen Arbeitsstoffen verunreinigte Luft durch geräuscharm arbeitende Absaugeanlagen möglichst an der Entstehungs- oder Austrittsstelle abzuführen. Eine Konzentration im Sinne des ersten Satzes liegt jedenfalls dann vor, wenn sie 50 Prozent der unteren Explosionsgrenze erreicht, sofern die Behörde im Einzelfall nicht eine geringere Konzentration festgelegt hat. Absaugeanlagen und Raumlüftung müssen so gestaltet und wirksam sein, daß sich Gase, Dämpfe oder Staub leicht entzündlicher, entzündlicher oder schwer entzündlicher Arbeitsstoffe in einer für die Sicherheit der Arbeitnehmer gefährlichen Konzentration nicht ansammeln können.
 (4) Abgesaugte Gase, Dämpfe oder Schwebstoffe sind so abzuleiten, abzuscheiden oder zu sammeln, daß Arbeitnehmer nicht gefährdet und die Luftverhältnisse im Betrieb nicht beeinträchtigt sind. Absaugung und Raumlüftung dürfen einander nicht ungünstig beeinflussen.
 (5) Den Betriebsräumen ist die der abgesaugten Luftmenge entsprechende Frischluftmenge, wenn notwendig vorgewärmt, unter Vermeidung schädlicher Zugluft zuzuführen. Umluftbetrieb (§ 13 Abs. 5) ist bei Verwendung krebserzeugender Arbeitsstoffe verboten.
@@ -252,12 +192,9 @@ Betriebsräume
 ## § 20
 <!-- {"label":"§ 20","id":"NOR12108878","since":"1995-01-01","amended_by":"BGBl. Nr. 450/1994"} -->
 
-Arbeitsstellen
-§ 20. (1) An Arbeitsstellen in Räumen, die keine Betriebsräume sind, darf nur gearbeitet werden, wenn die Arbeitsbedingungen den Erfordernissen des Arbeitnehmerschutzes entsprechen; insbesondere müssen solche Arbeitsstellen im Bedarfsfall den Arbeiten entsprechend ausreichend und möglichst gleichmäßig beleuchtet sein. Weiters ist zumindest im unumgänglich notwendigen Ausmaß für Maßnahmen im Sinne der §§ 10, 11, 13, 14 und 16 bis 18 zu sorgen.
-(2) Arbeitsstellen im Freien müssen derart beschaffen sein oder es müssen solche Vorkehrungen getroffen sein, daß die Arbeitsbedingungen den Erfordernissen des Arbeitnehmerschutzes entsprechen; insbesondere sind solche Arbeitsstellen bei Bedarf den Arbeiten entsprechend ausreichend zu beleuchten. Weiters ist zumindest im unumgänglich notwendigen Ausmaß für Maßnahmen im Sinne der §§ 11 und 16 bis 18 zu sorgen.
-(3) Arbeitsstellen auf dem Betriebsgelände im Freien müssen so gestaltet sein, daß sich die Arbeitnehmer bei jeder Witterung sicher bewegen können. Im Gefahrenfall müssen die Stellen rasch und sicher verlassen werden können.
-(4) Arbeitsstellen auf dem Betriebsgelände im Freien, an denen Arbeitnehmer ständig oder regelmäßig an Betriebseinrichtungen, sonstigen mechanischen Einrichtungen oder Betriebsmitteln beschäftigt werden, sind nur zulässig, wenn dies aus betriebstechnischen Gründen erforderlich ist; Arbeitnehmer, die an diesen Arbeitsstellen beschäftigt sind, müssen durch geeignete Einrichtungen gegen Witterungseinflüsse, wie Kälte, Wind, Niederschläge oder Bodennässe, soweit als möglich geschützt sein. Sofern an diesen Arbeitsstellen Arbeiten mit geringer körperlicher Beanspruchung ausgeübt werden, müssen sie in der kalten Jahreszeit beheizt sein.
-(5) An offenen Verkaufsständen im Freien, die organisatorisch und räumlich im Zusammenhang mit Verkaufsläden stehen, dürfen Arbeitnehmer nur dann beschäftigt werden, wenn die Außentemperatur am Verkaufsstand mehr als +16 Grad C beträgt. Solche Verkaufsstände sind in Straßen, in denen die Abgase von Kraftfahrzeugen hohe Konzentrationen erreichen können, nicht zulässig. Verkaufsstände im Sinne des ersten Satzes müssen weitgehend Schutz vor Witterungseinflüssen und schädlicher Zugluft bieten; sie müssen so aufgestellt sein, daß Arbeitnehmer auch schädigenden Einwirkungen von Temperaturunterschieden, Lärm, Erschütterungen und Abgasen von Kraftfahrzeugen nicht ausgesetzt sind. Bei den Verkaufsständen muß für jeden Arbeitnehmer eine freie Bodenfläche von mindestens 1,50 m2 vorhanden sein; Sitze zum Ausruhen sind zur Verfügung zu stellen. Dieser Absatz ist nicht anzuwenden auf offene Warenauslagen, wenn sich die Arbeitnehmer im Verkaufsladen befinden und die Waren im Laden verkauft werden sowie auf im Freien aufgestellte Verkaufsstände, die einen vorwiegend als Schutz gegen Witterungseinflüsse dienenden Raum bilden, wie Verkaufskioske, Verkaufswagen oder Verkaufsstände auf Messen und Märkten.
+**Arbeitsstellen**
+§ 20. (Anm.: Abs. 1 bis 4 aufgehoben durch BGBl. Nr. 450/1994)
+(5) Bei den Verkaufsständen muß für jeden Arbeitnehmer eine freie Bodenfläche von mindestens 1,50 m2 vorhanden sein; Sitze zum Ausruhen sind zur Verfügung zu stellen.
 
 ## § 21
 <!-- {"label":"§ 21","id":"NOR12108056","since":"1995-01-01"} -->
@@ -470,15 +407,6 @@ Ein- und Ausschaltvorrichtungen
 § 37. (1) Maschinen und Geräte müssen mit den in der Allgemeinen Maschinen- und Geräte-Sicherheitsverordnung, BGBl. Nr. 219/1983, angeführten allgemeinen Schutzvorrichtungen und Schutzmaßnahmen anderer Art verwendet werden, soweit sich nicht bereits aus der Allgemeinen Arbeitnehmerschutzverordnung eine Verpflichtung hiezu ergibt.
 (2) Abs. 1 gilt auch für Maschinen und Geräte, die der Arbeitgeber zur Herstellung eigener Erzeugnisse oder zur Durchführung von Arbeiten selbst anfertigt.
 
-## § 38
-<!-- {"label":"§ 38","id":"NOR12100232","since":"1987-12-16"} -->
-
-Elektrische Anlagen und Betriebsmittel
-§ 38. (1) Auf elektrische Anlagen und Betriebsmittel sind die auf Grund des Elektrotechnikgesetzes durch Verordnung verbindlich erklärten elektrotechnischen Sicherheitsvorschriften und Vorschriften über Normalisierung und Typisierung (SNT-Vorschriften) anzuwenden, soweit Abs. 2 nicht anderes bestimmt.
-(2) Für Zwecke des Betriebes errichtete Freileitungen müssen als isolierte Leitungen ausgeführt oder in anderer Weise so geschützt sein, daß ein gefahrbringendes Annähern oder ein unbeabsichtigtes Berühren mit Betriebseinrichtungen, Betriebsmitteln oder sonstigen Gegenständen, die üblicherweise im Betrieb verwendet werden, nicht möglich ist.
-(3) Im Bereich von nicht für Zwecke des Betriebes errichteten, nicht isolierten Freileitungen dürfen nur Betriebseinrichtungen und Betriebsmittel verwendet werden, durch deren Höhe und Reichweite ein gefahrbringendes Annähern an diese Leitungen nicht möglich ist, soweit ein solches Annähern nicht durch andere Maßnahmen verhindert ist.
-(4) Die Abs. 2 und 3 gelten nicht für Betriebe von Elektrizitätsversorgungsunternehmungen und für Verkehrsmittel, deren Stromversorgung durch Oberleitungen erfolgt.
-
 ## § 39
 <!-- {"label":"§ 39","id":"NOR12108070","since":"1995-01-01"} -->
 
@@ -598,22 +526,18 @@ Handwerkzeuge
 ## § 48
 <!-- {"label":"§ 48","id":"NOR12108881","since":"1995-01-01","amended_by":"BGBl. Nr. 450/1994"} -->
 
-IV. ABSCHNITT
-Arbeitsvorgänge, Arbeitsverfahren, Arbeitsplätze
-Allgemeines
-§ 48. (1) Die Vorbereitung, Gestaltung und Durchführung von Arbeitsvorgängen und Arbeitsverfahren hat derart zu erfolgen, daß unter Berücksichtigung aller Umstände, insbesondere der technischen Möglichkeiten und der besonderen betrieblichen Verhältnisse, Arbeitsbedingungen gegeben sind, durch die bei umsichtiger Verrichtung der beruflichen Tätigkeit ein möglichst wirksamer Schutz des Lebens und der Gesundheit der Arbeitnehmer erreicht wird. Dementsprechend sind die hiefür notwendigen und geeigneten Betriebseinrichtungen, sonstigen mechanischen Einrichtungen und Betriebsmittel mit den notwendigen Schutzvorrichtungen zur Verfügung zu stellen oder Schutzmaßnahmen anderer Art zu treffen; auch ist die Arbeitsweise in diesem Sinne einzurichten.
-(2) Soweit Arbeitnehmer Arbeiten ausführen, die mit einer besonderen Gefahr für sie oder für andere Arbeitnehmer verbunden sind, müssen Schutzmaßnahmen soweit wie möglich auch bei menschlichem Fehlverhalten wirksam sein.
-(3) Bei der Vorbereitung, Gestaltung und Durchführung von Arbeitsvorgängen und Arbeitsverfahren ist dem allgemeinen Stand der Technik und der Medizin entsprechend auch auf die arbeitshygienischen, arbeitsphysiologischen, arbeitspsychologischen und ergonomischen Erkenntnisse Bedacht zu nehmen.
+**IV. ABSCHNITT**
+**Arbeitsvorgänge, Arbeitsverfahren, Arbeitsplätze**
+**Allgemeines**
+§ 48. (Anm.: Abs. 1 bis 3 aufgehoben durch BGBl. Nr. 450/1994)
 (4) Arbeitsvorgänge und Arbeitsverfahren müssen so gestaltet sein, daß Arbeiten nach Möglichkeit auch im Sitzen durchgeführt werden können. Die ständige Durchführung von Arbeiten in Zwangshaltung, insbesondere mit nicht gestützten oder über den Kopf gestreckten Armen sowie in stark gebückter oder knieender Stellung, muß möglichst vermieden sein. Um die Durchführung von Arbeiten in nicht körpergerechter Stellung zu vermeiden, sind erforderlichenfalls entsprechende Betriebseinrichtungen und Betriebsmittel, wie Hebe- oder Absenkvorrichtungen, zur Verfügung zu stellen.
 (5) Sofern Arbeitsvorgänge oder Arbeitsverfahren spürbare elektrostatische Aufladungen verursachen können, sind diese im Rahmen der betrieblichen Möglichkeiten durch geeignete Schutzmaßnahmen, wie Erdung, leitfähige Fußböden oder Erhöhung der Luftfeuchtigkeit, abzuleiten oder es müssen Vorkehrungen getroffen sein, die das Entstehen solcher Aufladungen verhindern.
-(6) Arbeitsplätze in Betriebsräumen und Arbeitsplätze im Freien müssen unter Bedachtnahme auf die Arbeitsvorgänge und die Arbeitsbedingungen entsprechend den Erfordernissen des Schutzes der Arbeitnehmer gestaltet sein; hiebei ist entsprechend Abs. 3 auch auf die arbeitshygienischen, arbeitsphysiologischen, arbeitspsychologischen und ergonomischen Erkenntnisse Bedacht zu nehmen.
-(7) Arbeitsplätze in nicht allseits geschlossenen Betriebsräumen oder in Betriebsräumen, deren unmittelbar ins Freie führenden Türen und Tore häufig offen gehalten werden müssen, wie Hallen oder Lagerhäuser mit ständigem Fahrzeugverkehr, müssen so eingerichtet sein, daß Arbeitnehmer gegen Witterungseinflüsse und schädliche Zugluft weitgehend geschützt sind.
-(8) Sofern trotz entsprechender technischer oder organisatorischer Maßnahmen ein ausreichender Schutz der Arbeitnehmer nicht erreicht wird, ist die für ihren persönlichen Schutz notwendige und hiefür geeignete Schutzausrüstung nach dem VI. Abschnitt dieser Verordnung zur Verfügung zu stellen; dies ist auch dann erforderlich, wenn solche Maßnahmen nicht durchführbar sind. Die zweckentsprechende Verwendung der Schutzausrüstung ist in gebotenem Umfang zu überwachen.
+(Anm.: Abs. 6 bis 8 aufgehoben durch BGBl. Nr. 450/1994)
 
 ## § 49
 <!-- {"label":"§ 49","id":"NOR12108079","since":"1995-01-01","amended_by":"BGBl. Nr. 450/1994"} -->
 
-Sitze, Tische, Werkbänke
+**Sitze, Tische, Werkbänke**
 § 49. (1) Für Arbeiten, die ständig oder zeitweise sitzend verrichtet werden können, sind den Arbeitnehmern am Arbeitsplatz Arbeitssitze zur Verfügung zu stellen. Sofern aus betrieblichen Gründen Arbeitssitze unmittelbar am Arbeitsplatz nicht aufgestellt oder verwendet werden können, obwohl die Arbeitsvorgänge und Arbeitsverfahren ein zeitweises Sitzen zulassen, müssen in der Nähe der Arbeitsplätze Sitze bereitgestellt sein.
 (2) Arbeitssitze müssen den menschlichen Körpermaßen angepaßt sein; Arbeitssitze müssen eine solche Form und Höhe aufweisen, daß sie eine ungezwungene Körperhaltung zulassen und die Beine vom Körpergewicht entlasten. Beim Sitzen müssen die Füße auf den Fußboden oder auf eine Fußstütze aufgestellt werden können. Die Sitzfläche muß genügend groß sein und aus glattem Material bestehen; Bezüge müssen luftdurchlässig sein. Die Tiefe der Sitzfläche hat etwa 0,35 m bis 0,45 m zu betragen. Die Vorderkante der Sitzfläche muß abgerundet oder gepolstert sein, ohne daß dadurch die Tiefe der Sitzfläche verringert wird. Arbeitssitze müssen eine Rückenlehne haben, die so geformt ist, daß sie die Lendenwirbelsäule stützt; erforderlichenfalls müssen auch Fuß- und Armstützen vorhanden sein. Sitzfläche und Rückenlehne müssen nötigenfalls verstellbar sein.
 (3) Sofern für Arbeiten besondere Arten von Arbeitssitzen, wie Hochstühle mit Fußstützen, Hocker oder Stehsitze, erforderlich sind, dürfen diese anstelle von Arbeitssitzen nach Abs. 2 am Arbeitsplatz verwendet werden.
@@ -621,14 +545,6 @@ Sitze, Tische, Werkbänke
 (5) Nicht fest mit dem Fußboden verbundene Sitze müssen bei ordnungsgemäßem Gebrauch kippsicher, Sitze mit Rollen überdies gegen unbeabsichtigtes Wegrollen gesichert sein.
 (6) Arbeitssitze müssen so aufgestellt oder angeordnet sein, daß den Arbeitsvorgängen und Arbeitsverfahren entsprechend Betriebseinrichtungen und Betriebsmittel leicht zu bedienen sind und mit Arbeitsstoffen leicht umgegangen werden kann sowie die Arbeitsplätze im Gefahrenfall möglichst unbehindert verlassen werden können.
 (7) Arbeitstische und Werkbänke müssen eine nach Art der durchzuführenden Arbeit entsprechende Höhe, Form und Oberfläche aufweisen und nötigenfalls verstellbar sein; bei Arbeiten mit giftigen, ätzenden, infektiösen oder leicht zersetzlichen Arbeitsstoffen muß die Oberfläche glatt, dicht und leicht zu reinigen sein.
-
-## § 50
-<!-- {"label":"§ 50","id":"NOR12100243","since":"1987-12-16"} -->
-
-Arbeiten an elektrischen Anlagen
-§ 50. (1) Für Arbeiten an elektrischen Anlagen und für das Bedienen solcher Anlagen sind die auf Grund des Elektrotechnikgesetzes durch Verordnung verbindlich erklärten elektrotechnischen Sicherheitsvorschriften und Vorschriften über Normalisierung und Typisierung (SNT-Vorschriften) anzuwenden.
-(2) Arbeiten an elektrischen Anlagen und das Bedienen solcher Anlagen dürfen nur von Personen durchgeführt werden, die nach den im Abs. 1 angeführten „SNT-Vorschriften'' hiezu berechtigt sind.
-(3) An unter Spannung stehenden Teilen von elektrischen Anlagen oder in der Nähe solcher Teile dürfen Arbeiten nur unter Beachtung der erforderlichen Schutzmaßnahmen und nur dann durchgeführt werden, wenn diese Arbeiten nach den im Abs. 1 angeführten „SNT-Vorschriften'' zulässig sind.
 
 ## § 51
 <!-- {"label":"§ 51","id":"NOR12108080","since":"1995-01-01"} -->
@@ -641,9 +557,8 @@ Arbeiten unter Einwirkung von Lärm und Erschütterungen
 ## § 52
 <!-- {"label":"§ 52","id":"NOR12108882","since":"1995-01-01","amended_by":"BGBl. Nr. 450/1994"} -->
 
-Arbeiten mit gesundheitsgefährdenden Arbeitsstoffen
-§ 52. (1) Arbeitsvorgänge und Arbeitsverfahren bei der Gewinnung, Erzeugung, Verwendung und Lagerung von gesundheitsgefährdenden Arbeitsstoffen sind in einer solchen Weise und unter solchen Sicherheitsvorkehrungen vorzubereiten, zu gestalten und durchzuführen, daß eine Gefährdung der Arbeitnehmer durch Einwirkungen dieser Arbeitsstoffe möglichst vermieden wird.
-(2) Die Vorbereitung, Gestaltung und Durchführung von Arbeitsvorgängen und Arbeitsverfahren hat derart zu erfolgen, daß die Entwicklung von Gasen, Dämpfen oder Schwebstoffen gesundheitsgefährdender Arbeitsstoffe in einer gefährlichen oder in anderer Weise für die Gesundheit nachteiligen Konzentration im Sinne des § 16 Abs. 2 am Arbeitsplatz vermieden wird. Dementsprechend müssen Gase, Dämpfe oder Schwebstoffe an der Entstehungs- oder Austrittsstelle entsprechend § 16 abgesaugt oder die jeweils erforderlichen anderen Schutzmaßnahmen, wie Vornahme der Arbeiten in geschlossenen Apparaten sowie künstliche oder natürliche Raumlüftung bei Vorhandensein nur geringer Mengen von Gasen, Dämpfen oder Schwebstoffen, getroffen sein.
+**Arbeiten mit gesundheitsgefährdenden Arbeitsstoffen**
+§ 52. (Anm.: Abs. 1 und 2 aufgehoben durch BGBl. Nr. 450/1994)
 (3) Sofern bei Arbeitsvorgängen und Arbeitsverfahren die Überschreitung einer gefährlichen Konzentration gesundheitsgefährdender Arbeitsstoffe zu einer akuten Gefährdung der Arbeitnehmer führen kann, hat die Behörde die Aufstellung von kontinuierlich messenden Einrichtungen vorzuschreiben, die rechtzeitig vor dem Erreichen der gefährlichen Konzentration ein Warnsignal geben und die die erforderlichen zusätzlichen Schutzmaßnahmen, wie Einschalten von weiteren Absaugevorrichtungen oder Einleiten von Abschaltvorgängen, selbsttätig und rechtzeitig auslösen.
 (4) Gesundheitsgefährdende Arbeitsstoffe dürfen an Arbeitsplätzen nur in der für den Fortgang der Arbeiten erforderlichen Menge, höchstens jedoch jener eines Tagesbedarfes, vorhanden sein. Verschüttete Arbeitsstoffe sind unverzüglich unter Beachtung der nötigen Vorsichtsmaßnahmen zu beseitigen. Abfälle und Rückstände sind gefahrlos zu entfernen.
 (5) Bei Arbeiten mit gesundheitsgefährdenden Arbeitsstoffen ist das Essen, Trinken und Rauchen, die Einnahme von Medikamenten und die Verwendung von kosmetischen Mitteln verboten. In Arbeitsräume, in denen Arbeiten mit solchen Arbeitsstoffen vorgenommen werden, dürfen Getränke, Eß- und Rauchwaren nicht mitgebracht werden. Auf diese Verbote muß durch deutlich sichtbare Anschläge hingewiesen sein. Arbeitnehmer, die Arbeiten mit gesundheitsgefährdenden Arbeitsstoffen durchführen, sind zu verhalten, sich insbesondere vor dem Essen, Trinken oder Rauchen und nach Arbeitsschluß gründlich zu reinigen. Arbeitnehmer mit Erkrankungen oder Verletzungen der Haut, die eine Aufnahme von gesundheitsgefährdenden Arbeitsstoffen durch die Haut begünstigen, dürfen zu Arbeiten mit solchen Arbeitsstoffen nicht herangezogen werden.
@@ -667,9 +582,9 @@ Arbeiten mit infektiösen Arbeitsstoffen
 ## § 54
 <!-- {"label":"§ 54","id":"NOR12108884","since":"1995-01-01","amended_by":"BGBl. Nr. 450/1994"} -->
 
-Arbeiten mit brandgefährlichen und explosionsgefährlichen
-Arbeitsstoffen
-§ 54. (1) Arbeitsvorgänge und Arbeitsverfahren bei der Gewinnung, Erzeugung, Verwendung und Lagerung von brandgefährlichen Arbeitsstoffen und explosionsgefährlichen Arbeitsstoffen sind in einer solchen Weise und unter solchen Sicherheitsvorkehrungen vorzubereiten, zu gestalten und durchzuführen, daß eine Gefährdung der Arbeitnehmer durch Brände oder Explosionen möglichst vermieden wird.
+**Arbeiten mit brandgefährlichen und explosionsgefährlichen**
+**Arbeitsstoffen**
+§ 54. (Anm.: Abs. 1 aufgehoben durch BGBl. Nr. 450/1994)
 (2) Die Vorbereitung, Gestaltung und Durchführung von Arbeitsvorgängen und Arbeitsverfahren hat derart zu erfolgen, daß die Entwicklung von Gasen, Dämpfen oder Staub leicht entzündlicher, entzündlicher oder schwer entzündlicher Arbeitsstoffe in einer für die Sicherheit der Arbeitnehmer gefährlichen Konzentration im Sinne des § 16 Abs. 3 in Räumen, Bereichen und im Inneren von Betriebseinrichtungen möglichst vermieden wird. Dementsprechend müssen Gase, Dämpfe oder Staub an der Entstehungs- oder Austrittsstelle entsprechend § 16 abgesaugt oder die jeweils erforderlichen anderen Schutzmaßnahmen, wie Vornahme der Arbeiten in geschlossenen Apparaten, künstliche oder natürliche Raumlüftung bei Vorhandensein nur geringer Mengen explosibler Gemische sowie Vermeiden von explosiblen Gemischen im Inneren von Behältern durch Konzentrationsbegrenzungen oder Inertisierung, getroffen sein; es müssen auch wirksame Zündquellen ausgeschaltet sein, sofern die Bildung explosibler Gemische nicht mit Sicherheit vermieden ist.
 (3) Die Behörde hat vorzuschreiben, innerhalb welcher Bereiche wirksame Zündquellen nicht vorhanden sein dürfen.
 (4) Die Behörde hat abweichend vom Abs. 2 auch die Aufstellung von kontinuierlich messenden Einrichtungen an geeigneten Stellen zuzulassen, wenn durch diese Einrichtungen die erforderlichen Schutzmaßnahmen, wie Einschalten von Absaugevorrichtungen oder Einleiten von Abschaltvorgängen, selbsttätig und so rechtzeitig ausgelöst werden, daß an keiner Stelle des Gefahrenbereiches eine Konzentration von 50 Prozent der unteren Explosionsgrenze erreicht wird; das Auslösen dieser Schutzmaßnahmen muß erforderlichenfalls im Gefahrenbereich oder an einer anderen geeigneten Stelle durch ein Signal angezeigt werden. Weiters hat die Behörde auch konstruktive Maßnahmen an Betriebseinrichtungen, die die Auswirkung einer Explosion auf ein unbedenkliches Maß beschränken, wie explosionsdruckfeste Bauweise, Explosionsdruckentlastung oder Explosionsunterdrückung, zuzulassen.
@@ -682,12 +597,10 @@ Arbeitsstoffen
 ## § 55
 <!-- {"label":"§ 55","id":"NOR12108885","since":"1995-01-01","amended_by":"BGBl. Nr. 450/1994"} -->
 
-Ersatz von Arbeitsstoffen und Arbeitsverfahren,
-Verwendungsbeschränkungen, Meldepflicht
-§ 55. (1) Soweit es die Art der Arbeiten zuläßt, sind nach Möglichkeit Arbeitsstoffe und Arbeitsverfahren, durch welche gesundheitsgefährdende Einwirkungen, Brandgefahren oder Explosionsgefahren auftreten können, durch Arbeitsstoffe und Arbeitsverfahren zu ersetzen, bei denen Einwirkungen oder Gefahren dieser Art nicht oder nur in einem geringeren Maße auftreten.
+**Ersatz von Arbeitsstoffen und Arbeitsverfahren, Verwendungsbeschränkungen, Meldepflicht**
+§ 55. (Anm.: Abs. 1 aufgehoben durch BGBl. Nr. 450/1994)
 (2) Sofern Benzol, Tetrachlorkohlenstoff, 1,1,2,2-Tetrachloräthan und Pentachloräthan sowie Arbeitsstoffe, die einen Volumenanteil von mehr als ein Prozent der genannten Stoffe enthalten, durch nicht oder weniger gesundheitsgefährdende Arbeitsstoffe ersetzt werden können, sind diese Arbeitsstoffe zu verwenden. Dies gilt nicht für die Erzeugung der Arbeitsstoffe, für ihre Verwendung für chemische Synthesen oder für analytische Zwecke und Forschungszwecke in Laboratorien sowie für die Verwendung von Benzol in Motortreibstoffen.
-(3) Benzol, Tetrachlorkohlenstoff, 1,1,2,2-
-Tetrachloräthan und Pentachloräthan sowie Arbeitsstoffe, die einen Volumenanteil von mehr als ein Prozent der genannten Stoffe enthalten, dürfen als Löse-, Verdünnungs-, Reinigungs- und Entfettungsmittel nicht verwendet werden.
+(3) Benzol, Tetrachlorkohlenstoff, 1,1,2,2-Tetrachloräthan und Pentachloräthan sowie Arbeitsstoffe, die einen Volumenanteil von mehr als ein Prozent der genannten Stoffe enthalten, dürfen als Löse-, Verdünnungs-, Reinigungs- und Entfettungsmittel nicht verwendet werden.
 (4) Schwefelkohlenstoff darf als Lösemittel nicht verwendet werden; dies gilt nicht für die Verwendung von Schwefelkohlenstoff zur Erzeugung von Chemiefasern nach dem Viskoseverfahren. Abs. 2 zweiter Satz ist sinngemäß anzuwenden.
 (5) Arsen sowie arsenhaltige Arbeitsstoffe dürfen zum Reinigen und Beizen nicht verwendet werden.
 (6) Die Verwendung von Asbest für Zwecke der Wärme- und Schallisolierung sowie für Zwecke der Dekoration ist nicht zulässig; dies gilt nicht für Preßformen bei der Erzeugung von gebogenem Sicherheitsglas sowie für die Verwendung von Asbestplatten zur Wärmedämmung für Schmelzöfen in der Gießereiindustrie. Das Auftragen von Asbest, von asbesthaltigen Spritzputzmassen und von asbesthaltigen Isolierlacken ist im Spritz- oder Sprühverfahren, ausgenommen in geschlossenen Apparaten, nicht zulässig.
@@ -696,20 +609,6 @@ Tetrachloräthan und Pentachloräthan sowie Arbeitsstoffe, die einen Volumenante
 (9) Strahlmittel, die einen Masseanteil von mehr als zwei Prozent Quarz enthalten, dürfen, ausgenommen in geschlossenen Apparaten, zum Strahlen nicht verwendet werden.
 (10) Leichtmetalle dürfen mit chlorierten Kohlenwasserstoffen nur entfettet werden, wenn diese stabilisiert sind; dies gilt nicht für Perchloräthylen.
 (11) Ist für den Arbeitgeber aus der Zusammensetzung und der Art der Anwendung von Arbeitsstoffen nicht sicher erkennbar, daß die Anwendung dieser Arbeitsstoffe ohne Gefahr für Leben und Gesundheit der Arbeitnehmer möglich ist, hat er diese Arbeitsstoffe vor deren Anwendung dem Arbeitsinspektorat unter Angabe der Handels- oder sonstigen Bezeichnung, des Erzeugers oder Vertreibers sowie des Ortes und der Art der Anwendung bekanntzugeben.
-
-## § 56
-<!-- {"label":"§ 56","id":"NOR12100249","since":"1984-01-01"} -->
-
-Schutz vor der Einwirkung von Tabakrauch
-§ 56. Durch geeignete technische oder organisatorische Maßnahmen ist, soweit es die Art des Betriebes und der Betriebsorganisation gestattet, dafür Sorge zu tragen, daß Nichtraucher vor der Einwirkung von Tabakrauch geschützt sind. Solche Maßnahmen sind insbesondere eine verstärkte Be- und Entlüftung von Arbeitsräumen, in denen geraucht wird, eine räumliche Trennung der Arbeitsplätze von Rauchern und Nichtrauchern oder örtlich angeordnete Rauchverbote.
-
-## § 57
-<!-- {"label":"§ 57","id":"NOR12100250","since":"1984-01-01"} -->
-
-Mit besonderen Gefahren verbundene Arbeiten
-§ 57. (1) Arbeitnehmer, von denen dem Arbeitgeber bekannt ist, daß sie an körperlichen oder geistigen Gebrechen, wie Anfallsleiden, Krämpfen, zeitweiligen Bewußtseinstrübungen, Beeinträchtigungen des Seh- oder Hörvermögens oder schweren Depressionszuständen, in einem Maße leiden, daß sie Arbeiten, die mit einer besonderen Gefahr für sie oder für andere Arbeitnehmer verbunden sind, nicht sicher durchführen können, dürfen zu Arbeiten dieser Art nicht herangezogen werden.
-(2) Für Arbeiten, die mit einer besonderen Gefahr für die damit beschäftigten oder für andere Arbeitnehmer verbunden sind sowie für Arbeiten, die zur Vermeidung von solchen Gefahren in einer bestimmten Weise durchzuführen sind, insbesondere wenn solche Arbeiten von mehreren Personen gemeinsam durchgeführt werden und eine gegenseitige Verständigung erforderlich ist, muß eine zuverlässige, mit den Arbeiten vertraute Person mit der Aufsicht und Verständigung betraut sein; diese Person darf auch selbst Arbeiten ausführen, sofern dadurch eine der Art der Arbeit angemessene Aufsicht nicht verhindert wird.
-(3) Sofern Arbeiten von einem Arbeitnehmer allein ausgeführt werden und für diesen mit einer besonderen Gefahr verbunden sind, muß eine wirksame Überwachung dieses Arbeitnehmers sichergestellt sein. Die Überwachung kann durch Ausführen der Arbeiten in Sichtweite einer anderen Person, durch Beaufsichtigen des Arbeitnehmers durch Kontrollgänge in kurzen Zeitabständen oder durch Personenüberwachungsanlagen, wie Fernsprech-, Fernseh-, Gegensprech-, Funk-, Notruf- oder Alarmanlagen, erfolgen.
 
 ## § 58
 <!-- {"label":"§ 58","id":"NOR12108081","since":"1995-01-01"} -->
@@ -817,17 +716,16 @@ Allgemeines über Lagerungen
 ## § 65
 <!-- {"label":"§ 65","id":"NOR12108086","since":"1995-01-01","amended_by":"BGBl. Nr. 450/1994"} -->
 
-Lagerung von besonderen Arbeitsstoffen
+**Lagerung von besonderen Arbeitsstoffen**
 § 65. (1) Bei der Lagerung von gesundheitsgefährdenden, brandgefährlichen oder explosionsgefährlichen Arbeitsstoffen müssen die durch deren Eigenschaften bedingten Schutzmaßnahmen getroffen sein. Dies gilt insbesondere bei der Lagerung von leicht entzündlichen oder selbstentzündlichen Abfällen, Rückständen, Putzmaterialien u. dgl. sowie von leeren Behältern, die Reste von leicht entzündlichen oder entzündlichen Arbeitsstoffen enthalten.
 (2) Giftige, gesundheitsschädliche, ätzende, brandgefährliche oder explosionsgefährliche Arbeitsstoffe dürfen über Arbeitsplätzen und Verkehrswegen, in Ausfahrten, Durchgängen, Durchfahrten, Schleusen und Pufferräumen sowie auf oder unter Stiegen, Laufstegen, Podesten, Plattformen, Rampen und ähnlichen Verkehrswegen nicht gelagert werden. Behälter, die solche Arbeitsstoffe enthalten, dürfen nicht aufeinandergestellt werden, wenn die Gefahr besteht, daß die Behälter dadurch beschädigt oder undicht werden.
 (3) Für die Aufbewahrung von gesundheitsgefährdenden, brandgefährlichen oder explosionsgefährlichen Arbeitsstoffen dürfen Trinkgefäße, Getränkeflaschen und Gefäße, die ihrer Art nach für die Aufbewahrung von Lebens- oder Genußmitteln bestimmt sind, nicht verwendet werden; dies gilt auch für Behälter, die mit solchen Gefäßen oder Flaschen verwechselt werden können.
-(4) Lagerräume für Behälter, die giftige oder ätzende Arbeitsstoffe, verdichtete, verflüssigte oder unter Druck gelöste Gase dieser Art oder nicht atembare Gase enthalten, müssen so angelegt sein, daß im Gefahrenfall Fluchtwege, wie Notausstiege, Ausgänge, Notausgänge, Stiegen, Gänge oder sonstige Verkehrswege, nicht unbenützbar werden; erforderlichenfalls müssen ins Freie gut lüftbare Pufferräume vorhanden sein. Solche Lagerräume müssen eine wirksame, erforderlichenfalls mechanische Lüftung besitzen. Sofern Gase oder Dämpfe dieser Arbeitsstoffe schwerer als Luft sind, darf der Fußboden solcher Lagerräume nicht tiefer als das angrenzende Gelände liegen; es muß Vorsorge getroffen sein, daß sich solche Gase und Dämpfe in tiefer gelegenen Räumen in gefahrdrohender Menge nicht ansammeln können. Die Lagerräume müssen bei den Zugängen deutlich und dauerhaft gekennzeichnet und gegen Zutritt Unbefugter gesichert sein.
-§ 52 Abs. 5 ist sinngemäß anzuwenden.
+(4) Lagerräume für Behälter, die giftige oder ätzende Arbeitsstoffe, verdichtete, verflüssigte oder unter Druck gelöste Gase dieser Art oder nicht atembare Gase enthalten, müssen so angelegt sein, daß im Gefahrenfall Fluchtwege, wie Notausstiege, Ausgänge, Notausgänge, Stiegen, Gänge oder sonstige Verkehrswege, nicht unbenützbar werden; erforderlichenfalls müssen ins Freie gut lüftbare Pufferräume vorhanden sein. Solche Lagerräume müssen eine wirksame, erforderlichenfalls mechanische Lüftung besitzen. Sofern Gase oder Dämpfe dieser Arbeitsstoffe schwerer als Luft sind, darf der Fußboden solcher Lagerräume nicht tiefer als das angrenzende Gelände liegen; es muß Vorsorge getroffen sein, daß sich solche Gase und Dämpfe in tiefer gelegenen Räumen in gefahrdrohender Menge nicht ansammeln können. Die Lagerräume müssen bei den Zugängen deutlich und dauerhaft gekennzeichnet und gegen Zutritt Unbefugter gesichert sein. § 52 Abs. 5 ist sinngemäß anzuwenden. (Anm.: Gilt bis zum Inkrafttreten einer Verordnung nach dem ASchG gemäß § 110 Abs. 8 Z 5 ASchG ab 1.6.2015 mit der Maßgabe, dass in Abs. 4 die Wortfolge „bei den Zugängen deutlich und dauerhaft gekennzeichnet und“ entfällt.)
 (5) Bei der Lagerung von brandgefährlichen oder explosionsgefährlichen Arbeitsstoffen müssen insbesondere Schutzmaßnahmen gegen Entzündung derselben getroffen sein; dies gilt insbesondere bei der Lagerung von leicht brennbaren, leicht entzündlichen oder selbstentzündlichen Abfällen, Rückständen, Putzmaterialien, losem Papier, Holzwolle u. dgl. Solche Lagerungen müssen auch gegen Brandeinwirkung von außen gesichert sowie so eingerichtet und angelegt sein, daß ein Brand rasch und ungehindert bekämpft werden kann. Lagerräume für Behälter, die brandgefährliche oder explosionsgefährliche Arbeitsstoffe sowie verdichtete, verflüssigte oder unter Druck gelöste Gase dieser Art enthalten, müssen Abs. 4 entsprechen, sofern in anderen Rechtsvorschriften nicht anderes bestimmt ist.
 (6) Für Lagerungen von Arbeitsstoffen nach den Abs. 4 und 5 außerhalb von Lagerräumen gelten die Bestimmungen dieser Absätze sinngemäß.
 (7) Behälter für verdichtete, verflüssigte oder unter Druck gelöste Gase dürfen nicht geworfen oder gestürzt werden; sie müssen, auch im entleerten Zustand, gegen Umfallen gesichert sein. Gefüllte Behälter müssen vor gefahrbringender Erwärmung oder starkem Frost geschützt sein.
 (8) Arbeitsstoffe, wie Chemikalien oder leicht brennbare, leicht entzündliche oder selbstentzündliche Abfälle, Rückstände, Putzmaterialien, Holzwolle u. dgl., die miteinander unter starker Erwärmung, Flammenbildung oder unter Entwicklung von gefährlichen Gasen oder Dämpfen reagieren können, müssen sicher getrennt oder genügend weit voneinander entfernt gelagert werden.
-(9) Lagerungen von ekelerregenden oder infektiösen Arbeitsstoffen dürfen nur in ausschließlich diesen Zwecken dienenden, von anderen Betriebsräumen abgetrennten Lagerräumen vorgenommen werden. Diese Lagerräume müssen bei den Zugängen als solche deutlich und dauerhaft gekennzeichnet und gegen Zutritt Unbefugter gesichert sein. § 52 Abs. 5 ist sinngemäß anzuwenden.
+(9) Lagerungen von ekelerregenden oder infektiösen Arbeitsstoffen dürfen nur in ausschließlich diesen Zwecken dienenden, von anderen Betriebsräumen abgetrennten Lagerräumen vorgenommen werden. Diese Lagerräume müssen bei den Zugängen als solche deutlich und dauerhaft gekennzeichnet und gegen Zutritt Unbefugter gesichert sein. § 52 Abs. 5 ist sinngemäß anzuwenden. (Anm.: Gilt bis zum Inkrafttreten einer Verordnung nach dem ASchG gemäß § 110 Abs. 8 Z 5 ASchG ab 1.6.2015 mit der Maßgabe, dass in Abs. 9 die Wortfolge „bei den Zugängen als solche deutlich und dauerhaft gekennzeichnet und“ entfällt und in Abs. 9 erster Satz die Wortfolge „oder infektiösen“ entfällt, als Bundesgesetz.)
 
 ## § 66
 <!-- {"label":"§ 66","id":"NOR12108087","since":"1995-01-01"} -->
@@ -845,7 +743,7 @@ Lagerung von besonderen Arbeitsstoffen
 ## § 67
 <!-- {"label":"§ 67","id":"NOR12108088","since":"1995-01-01","amended_by":"BGBl. Nr. 450/1994"} -->
 
-Schutz des Gehörs
+**Schutz des Gehörs**
 § 67. (1) Jedem Arbeitnehmer, für den bei der beruflichen Tätigkeit trotz entsprechender anderer Schutzmaßnahmen oder infolge Undurchführbarkeit solcher Schutzmaßnahmen die Gefahr einer gesundheitlichen Schädigung durch andauernden starken Lärm besteht, bei dem ein Schalldruckpegelwert von 85 dB oder bei nicht andauerndem Lärm der energieäquivalente Pegelwert überschritten wird, ist ein geeignetes Gehörschutzmittel zur Verfügung zu stellen. Leichter Gehörschutz, wie Gehörschutzwatte, Dehnschaumstöpsel oder leichte Ausführungen von Kapselgehörschützern, darf nur bei Schalldruckpegelwerten bis 100 dB, mittelschwerer Gehörschutz, wie Gehörschutzstöpsel oder mittelschwere Ausführungen von Kapselgehörschützern, nur bei Schalldruckpegelwerten bis 110 dB und schwerer Gehörschutz, wie schwere Ausführungen von Kapselgehörschützern, nur bei Schalldruckpegelwerten bis 130 dB getragen werden. Bei Schalldruckpegelwerten von über 130 dB sind Schallschutzhelme oder andere gleichwertige Gehörschutzmittel zu verwenden. Die in diesem Absatz angeführten Dezibelwerte sind A-bewertete Schalldruckpegelwerte, gemessen mit einer Zeitkonstante von 127 Millisekunden.
 (2) Gehörschutzmittel müssen vor allem bei hohen Frequenzen eine ausreichend hohe Schalldämmung aufweisen. Sie müssen dementsprechend ausgewählt und erforderlichenfalls angepaßt sein. Nötigenfalls müssen Gehörschutzmittel eine Sprachverständigung ermöglichen.
 (3) Gehörschutzmittel müssen bei Nichtgebrauch vor Beschädigung und Verschmutzung geschützt aufbewahrt sein; erforderlichenfalls sind geeignete Behältnisse beizustellen.
@@ -938,7 +836,7 @@ Rauchverbot, Verbot der Verwendung von offenem Feuer und Licht
 ## § 75
 <!-- {"label":"§ 75","id":"NOR12108096","since":"1995-01-01","amended_by":"BGBl. Nr. 450/1994"} -->
 
-Brennbare Abfälle und Rückstände
+**Brennbare Abfälle und Rückstände**
 § 75. (1) Leicht brennbare Abfälle, Rückstände, Holzwolle, Sägespäne, loses Papier u. dgl. dürfen in Arbeitsräumen nur in solchen Mengen vorhanden sein, daß das Entstehen eines größeren Brandherdes oder das rasche Ausbreiten eines Brandes möglichst vermieden wird; im Falle eines Brandes von Abfällen, Rückständen, Holzwolle, Sägespänen, losem Papier u. dgl. dürfen Fluchtwege, wie Notausstiege, Ausgänge, Notausgänge, Stiegen, Gänge oder sonstige Verkehrswege, nicht unbenützbar werden. Von Feuerstätten und anderen Zünd- oder Wärmequellen sind leicht brennbare Abfälle, Rückstände, Holzwolle, Sägespäne, loses Papier u. dgl. fernzuhalten; sie sind zu sammeln, aus den Arbeitsräumen zumindest nach jeder Arbeitsschicht zu entfernen und brandsicher zu verwahren.
 (2) Leicht entzündliche oder selbstentzündliche Abfälle, Rückstände, Putzmaterialien u. dgl. dürfen in Arbeitsräumen nur in geringen Mengen vorhanden sein; sie sind in dichten Behältern aus nicht brennbarem Material, die mit einem dicht schließenden Deckel ausgestattet und entsprechend gekennzeichnet sein müssen, zu sammeln und sobald als möglich aus dem Betrieb zu entfernen.
 
@@ -996,7 +894,7 @@ Erste Hilfeleistung
 (2) Für die erste Hilfeleistung müssen die entsprechenden Mittel in einer der Größe des Betriebes ausreichenden Zahl von staubdicht schließenden Behältern, wie Kasten, jederzeit gebrauchsfertig und in hygienisch einwandfreiem Zustand bereitgestellt sein. Die Behälter müssen entsprechend gekennzeichnet sein; die Kennzeichnung hat deutlich und dauerhaft zu erfolgen. Bei der Ausstattung der Behälter ist insbesondere auf die Art der Arbeitsvorgänge, Arbeitsverfahren und Arbeitsstoffe, auf die Arbeitsweise sowie auf die Zahl der Arbeitnehmer Bedacht zu nehmen. Insbesondere sind Mittel zur ersten Hilfeleistung für Augenverletzungen, Verbrennungen und Knochenbrüche, Verbandzeug für Wunden und Mittel zur Blutstillung zur Verfügung zu stellen. Außerhalb des Standortes des Betriebes tätigen Arbeitnehmern sind die notwendigen Mittel mitzugeben, sofern diese auf der auswärtigen Arbeitsstelle nicht unmittelbar zur Verfügung stehen.
 (3) Eine ausführliche Anleitung zur ersten Hilfeleistung, Vermerke mit den Namen der für die erste Hilfeleistung ausgebildeten Personen sowie je nach den Erfordernissen Vermerke über Unfallmeldestelle, Krankentransportmittel, Ärzte und Krankenhäuser müssen in jedem Behälter nach Abs. 2 enthalten oder an bzw. neben diesem angebracht sein.
 (4) Für den Transport von Verletzten oder Erkrankten müssen nach Erfordernis geeignete Einrichtungen in ausreichender Zahl bereitgestellt sein. Die Aufbewahrungsorte dieser Einrichtungen müssen entsprechend gekennzeichnet sein; die Kennzeichnung hat deutlich und dauerhaft zu erfolgen.
-(5) In Betrieben bis zu vier Arbeitnehmern sowie auf auswärtigen Arbeitsstellen bis zu 19 Arbeitnehmern soll eine Person für die erste Hilfeleistung nachweislich ausgebildet sein; in Betrieben mit fünf bis 20 Arbeitnehmern sowie auf auswärtigen Arbeitsstellen, auf denen regelmäßig 20 oder mehr Arbeitnehmer beschäftigt werden, muß mindestens eine Person diese Voraussetzung erfüllen. In Betrieben mit mehr als 20 Arbeitnehmern oder mit besonderen Betriebsgefahren muß eine dem Umfang des Betriebes entsprechende Zahl von für die erste Hilfeleistung ausgebildeten Personen bestellt sein; in Handelsbetrieben, Banken, Versicherungsanstalten, anderen Verwaltungsstellen und sonstigen Bürobetrieben müssen mindestens 5 Prozent, in sonstigen Betrieben mindestens 10 Prozent der Arbeitnehmer für die erste Hilfeleistung ausgebildet sein. Während der Betriebszeit muß in jeder festen Betriebsstätte entsprechend der Anzahl der anwesenden Arbeitnehmer die erforderliche Anzahl ausgebildeter Personen anwesend sein.
+(5) In Arbeitsstätten bis zu vier Arbeitnehmern sowie auf auswärtigen Arbeitsstellen bis zu 19 Arbeitnehmern soll eine Person für die erste Hilfeleistung nachweislich ausgebildet sein; in Arbeitsstätten mit fünf bis 20 Arbeitnehmern sowie auf auswärtigen Arbeitsstellen, auf denen regelmäßig 20 oder mehr Arbeitnehmer beschäftigt werden, muß mindestens eine Person diese Voraussetzung erfüllen. In Arbeitsstätten mit mehr als 20 Arbeitnehmern oder mit besonderen Betriebsgefahren muß eine dem Umfang der Arbeitsstätte entsprechende Zahl von für die erste Hilfeleistung ausgebildeten Personen bestellt sein; in Handelsbetrieben, Banken, Versicherungsanstalten, anderen Verwaltungsstellen und sonstigen Bürobetrieben müssen mindestens 5 Prozent, in sonstigen Arbeitsstätten mindestens 10 Prozent der Arbeitnehmer für die erste Hilfeleistung ausgebildet sein. Während der Betriebszeit muß in jeder Arbeitsstätte entsprechend der Anzahl der anwesenden Arbeitnehmer die erforderliche Anzahl ausgebildeter Personen anwesend sein.
 (6) Eine Ausbildung in erster Hilfeleistung nach Abs. 5 ist dann als ausreichend anzusehen, wenn sie mindestens acht Doppelstunden umfaßt und nach den vom Österreichischen Roten Kreuz hiefür ausgearbeiteten Lehrplänen erfolgt oder wenn es sich um eine andere zumindest gleichwertige Ausbildung handelt, wie einer solchen im Rahmen der Grundwehrdienstausbildung des Österreichischen Bundesheeres. Die Ausbildung in erster Hilfeleistung ist spätestens nach jeweils zehn Jahren zu wiederholen. Übungen in erster Hilfeleistung sind in Abständen von längstens fünf Jahren abzuhalten, wobei neue Erkenntnisse auf dem Gebiet der ersten Hilfeleistung zu berücksichtigen sind.
 (7) In Betrieben mit besonderen Betriebsgefahren hat die Behörde die Bereitstellung entsprechender Einrichtungen für die ärztliche Erstversorgung, wie Elektrokardiographen, Defibrillatoren oder Infusionsgeräte, sowie eine den Erfordernissen entsprechende bestimmte Ausbildung in erster Hilfeleistung vorzuschreiben. Ferner hat die Behörde aufzutragen, daß für einen möglichst raschen Transport Verletzter oder Erkrankter und für deren rasche Behandlung Vorsorge getroffen wird.
 (8) In Räumen, in denen giftige, ätzende oder infektiöse Arbeitsstoffe verwendet werden, muß zur raschen Beseitigung von Verunreinigungen der Haut oder Schleimhaut eine Waschgelegenheit und überdies ein betriebsbereiter Wasseranschluß mit Schlauch und Handbrause vorhanden sein. Beim Verwenden ätzender Arbeitsstoffe müssen ferner auch sofort einsatzbereite Augenduschen oder Augenspülflaschen bereitstehen.
@@ -1021,13 +919,13 @@ Trinkwasserentnahmestellen und allenfalls zur Verfügung gestellte Trinkgefäße
 ## § 84
 <!-- {"label":"§ 84","id":"NOR12108886","since":"1995-01-01","amended_by":"BGBl. Nr. 450/1994"} -->
 
-Waschgelegenheiten
+**Waschgelegenheiten**
 § 84. (1) In jedem Betrieb muß Vorsorge getroffen sein, daß einwandfreies Waschwasser zur Verfügung steht, das in hygienischer Hinsicht den an Trinkwasser zu stellenden Forderungen möglichst nahe kommt. Für je fünf Arbeitnehmer, die gleichzeitig ihre Arbeit beenden, muß ein hygienisch unbedenklicher Waschplatz zur Verfügung stehen. Waschplätze müssen so eingerichtet sein, daß die Hände unter fließendem, nach Möglichkeit auch warmem Wasser gewaschen werden können; für diese Zwecke können auch Vorratsbehälter entsprechender Größe verwendet werden.
-(2) In Betrieben, in denen regelmäßig mehr als zwölf Arbeitnehmer beschäftigt werden, und in den Fällen des Abs. 5 erster Satz müssen Waschräume vorhanden sein. Für Männer und Frauen müssen getrennte Waschräume zur Verfügung stehen, sofern mindestens fünf Arbeitnehmer dem anderen Geschlecht angehören als die übrigen Arbeitnehmer. In Betrieben, in denen höchstens fünf Arbeitnehmer beschäftigt sind, ist die getrennte Benützung der Waschplätze durch Männer und Frauen durch organisatorische Maßnahmen sicherzustellen.
+(Anm.: Abs. 2 aufgehoben durch BGBl. Nr. 450/1994)
 (3) Bei jedem Waschplatz müssen die notwendigen Mittel zum Reinigen, wie Seife in Cremeform, Pulverform oder flüssiger Form in Seifenspendern oder als Seifenstück, sofern dieses ausschließlich von einer Person verwendet wird, sowie die notwendigen Mittel zum Abtrocknen beigestellt sein; sofern nicht jedem Arbeitnehmer ein eigenes Handtuch zur Verfügung gestellt wird, dürfen Handtücher nur zur einmaligen Benützung bestimmt sein.
 (4) Zur Beseitigung von stärkeren Verschmutzungen der Haut muß auch warmes fließendes Wasser zur Verfügung stehen; ferner müssen geeignete hautschonende Reinigungsmittel in gebrauchsfertiger Form bereitgestellt sein. Bei Arbeiten mit ätzenden oder reizenden Arbeitsstoffen, wie Säuren, Laugen, Lacke, Lösemittel, Entfettungsmittel oder Mineralöle, müssen außerdem geeignete Hautschutz- und Hautpflegemittel sowie bei Arbeiten mit infektiösen Arbeitsstoffen auch geeignete Desinfektionsmittel zur Verfügung stehen.
-(5) Arbeitnehmern, die einer besonders starken Verschmutzung, starker Staubeinwirkung, der Einwirkung giftiger, ätzender, leicht zersetzlicher, ekelerregender oder infektiöser Arbeitsstoffe oder größerer Hitze ausgesetzt sind, müssen auch Baderäume zur Verfügung stehen, wobei auf höchstens fünf Arbeitnehmer, die ihre Arbeit gleichzeitig beenden, eine Brauseeinrichtung mit fließendem Kalt- und Warmwasser zu entfallen hat. Bei Brauseeinrichtungen muß eine Vorrichtung vorhanden sein, durch die die Wassertemperatur auf höchstens 40 Grad C begrenzt wird. Es muß Vorsorge getroffen sein, daß die Arbeitnehmer nach Geschlecht getrennt Gelegenheit zum Baden haben. Abs. 3 und 4 sind anzuwenden.
-(6) Wasch- und Baderäume müssen ausreichend beleucht- und lüftbar eingerichtet und in der Regel in der Nähe der Umkleideräume so angeordnet sein, daß sie ohne Gefahr einer Erkältung erreicht werden können. Durch Heizeinrichtungen muß in Wasch- und Baderäumen sowie in mit diesen verbundenen Umkleideräumen eine Temperatur von mindestens 24 Grad C erreicht werden. Fußroste aus Holz dürfen nicht verwendet werden; für eine regelmäßige und wirksame Desinfektion von Fußböden und Rosten muß gesorgt sein. Fußböden und Roste müssen gleitsicher sein.
+(5) Arbeitnehmern, die einer besonders starken Verschmutzung, starker Staubeinwirkung, der Einwirkung giftiger, ätzender, leicht zersetzlicher, ekelerregender oder infektiöser Arbeitsstoffe oder größerer Hitze ausgesetzt sind, müssen auch Baderäume zur Verfügung stehen, wobei auf höchstens fünf Arbeitnehmer, die ihre Arbeit gleichzeitig beenden, eine Brauseeinrichtung mit fließendem Kalt- und Warmwasser zu entfallen hat. Bei Brauseeinrichtungen muß eine Vorrichtung vorhanden sein, durch die die Wassertemperatur auf höchstens 40 ºC begrenzt wird. Es muß Vorsorge getroffen sein, daß die Arbeitnehmer nach Geschlecht getrennt Gelegenheit zum Baden haben. Abs. 3 und 4 sind anzuwenden.
+(6) Wasch- und Baderäume müssen ausreichend beleucht- und lüftbar eingerichtet und in der Regel in der Nähe der Umkleideräume so angeordnet sein, daß sie ohne Gefahr einer Erkältung erreicht werden können. Durch Heizeinrichtungen muß in Wasch- und Baderäumen sowie in mit diesen verbundenen Umkleideräumen eine Temperatur von mindestens 24 ºC erreicht werden. Fußroste aus Holz dürfen nicht verwendet werden; für eine regelmäßige und wirksame Desinfektion von Fußböden und Rosten muß gesorgt sein. Fußböden und Roste müssen gleitsicher sein.
 
 ## § 85
 <!-- {"label":"§ 85","id":"NOR12108887","since":"1995-01-01"} -->
@@ -1046,7 +944,7 @@ Umkleideräume
 § 86. (1) Jedem Arbeitnehmer ist zur Aufbewahrung und zur Sicherung gegen Wegnahme seiner Straßen-, Arbeits- und Schutzkleidung ein ausreichend großer, luftiger und versperrbarer Kasten zur Verfügung zu stellen, in dem die Kleidung gegen Einwirkungen, wie Nässe, Staub, Rauch, Dämpfe oder Gerüche, geschützt ist.
 (2) Kasten müssen auch für jene Gegenstände, die für die Verrichtung der Arbeitsleistung vom Arbeitnehmer mitgebracht und für jene Sachen, die von ihm nach Verkehrsauffassung und Berufsüblichkeit zur Arbeitsstätte mitgenommen werden, wie Taschen, Platz bieten. Diese Gegenstände und Sachen können auch getrennt von der Straßen-, Arbeits- und Schutzkleidung in anderen versperrbaren Einrichtungen aufbewahrt werden, wenn sie dadurch Einwirkungen nach Abs. 1 nicht ausgesetzt sind; jedem Arbeitnehmer muß eine solche Einrichtung zur Verfügung gestellt werden.
 (3) Kasten müssen nach Möglichkeit in besonderen Umkleideräumen aufgestellt sein. In Betrieben, in denen die Straßen- oder Arbeitskleidung in den Arbeitsräumen Einwirkungen nach Abs. 1 oder einer Verschmutzung erfahrungsgemäß nicht ausgesetzt ist, wie in Banken, Versicherungsanstalten, anderen Verwaltungsstellen oder sonstigen Bürobetrieben, können diese Kasten auch in Büroräumen aufgestellt werden.
-(4) Es muß Vorsorge getroffen sein, daß die Arbeitnehmer nach Geschlecht getrennt Gelegenheit zum Umkleiden haben. In Betrieben, in denen regelmäßig mehr als zwölf Arbeitnehmer beschäftigt werden, und in den Fällen des § 84 Abs. 5 erster Satz müssen Umkleideräume vorhanden sein. Für Männer und Frauen sind getrennte Umkleideräume (Abteile) zur Verfügung zu stellen, sofern mindestens fünf Arbeitnehmer dem anderen Geschlecht angehören als die übrigen Arbeitnehmer.
+(4) (Anm.: aufgehoben durch BGBl. Nr. 450/1994)
 (5) Umkleideräume müssen ausreichend beleucht- und lüftbar eingerichtet sein; im Bedarfsfall sind sie zu beheizen. Durch Heizeinrichtungen muß eine Temperatur von mindestens 21 Grad C erreicht werden; § 84 Abs. 6 wird hiedurch nicht berührt.
 (6) Sofern die Arbeitskleidung bei Arbeiten stark verschmutzt wird oder die Schutzkleidung mit giftigen, ätzenden, leicht zersetzlichen, ekelerregenden oder infektiösen Arbeitsstoffen in Berührung kommt, muß die Straßenkleidung von der Arbeits- und Schutzkleidung getrennt verwahrt werden.
 (7) Sofern die Arbeits- oder Schutzkleidung bei Arbeiten naß oder feucht wird, muß für deren Trocknen gesorgt sein; erforderlichenfalls müssen gut lüftbare Trockenräume beigestellt sein. Das Trocknen nasser Arbeits- und Schutzkleidung in Umkleideräumen ist nicht zulässig.
@@ -1057,7 +955,7 @@ Umkleideräume
 <!-- {"label":"§ 87","id":"NOR12108889","since":"1995-01-01","amended_by":"BGBl. Nr. 450/1994"} -->
 
 Räume zum Aufenthalt während der Arbeitspausen
-§ 87. (1) Für den Aufenthalt während der Arbeitspausen müssen den Arbeitnehmern zumindest entsprechende freie Plätze mit einer ausreichenden Zahl von Sitzgelegenheiten und Tischen für das Einnehmen der Mahlzeiten sowie Einrichtungen für das Wärmen mitgebrachter Speisen zur Verfügung stehen. In Betrieben, in denen regelmäßig mehr als zwölf Arbeitnehmer tätig sind, müssen für den Aufenthalt während der Arbeitspausen geeignete und entsprechend eingerichtete Räume zur Verfügung stehen, die leicht erreichbar sein müssen. Arbeitnehmern, die bei längerdauernden Arbeiten im Freien sowie in Räumen beschäftigt werden, die mit Rücksicht auf die Betriebsweise nicht beheizt werden können, sind, unabhängig von der Zahl der Arbeitnehmer, bei Nässe oder Kälte Räume zum Aufenthalt während der Arbeitspausen zur Verfügung zu stellen; den Arbeitnehmern ist in entsprechenden Zeitabständen Gelegenheit zum Aufenthalt in diesen Räumen zu geben. Räume für das Einnehmen der Mahlzeiten sind, unabhängig von der Zahl der Arbeitnehmer, insbesondere auch bei Arbeiten mit giftigen, ätzenden, ekelerregenden oder infektiösen Arbeitsstoffen sowie bei Lärmeinwirkungen, die die Gesundheit der Arbeitnehmer gefährden, oder bei Arbeiten unter starken Erschütterungen zur Verfügung zu stellen. Räume zum Aufenthalt während der Arbeitspausen müssen so gelegen sein, daß Arbeitnehmer durch Erschütterungen und Lärmeinwirkungen von mehr als 50 dB nicht beeinträchtigt werden; dieser Dezibelwert ist ein A-bewerteter Schalldruckpegelwert, gemessen mit einer Zeitkonstante von 127 Millisekunden.
+§ 87. (1) Arbeitnehmern, die bei längerdauernden Arbeiten im Freien sowie in Räumen beschäftigt werden, die mit Rücksicht auf die Betriebsweise nicht beheizt werden können, sind, unabhängig von der Zahl der Arbeitnehmer, bei Nässe oder Kälte Räume zum Aufenthalt während der Arbeitspausen zur Verfügung zu stellen; den Arbeitnehmern ist in entsprechenden Zeitabständen Gelegenheit zum Aufenthalt in diesen Räumen zu geben. Räume für das Einnehmen der Mahlzeiten sind, unabhängig von der Zahl der Arbeitnehmer, insbesondere auch bei Arbeiten mit giftigen, ätzenden, ekelerregenden oder infektiösen Arbeitsstoffen sowie bei Lärmeinwirkungen, die die Gesundheit der Arbeitnehmer gefährden, oder bei Arbeiten unter starken Erschütterungen zur Verfügung zu stellen. Räume zum Aufenthalt während der Arbeitspausen müssen so gelegen sein, daß Arbeitnehmer durch Erschütterungen und Lärmeinwirkungen von mehr als 50 dB nicht beeinträchtigt werden; dieser Dezibelwert ist ein A-bewerteter Schalldruckpegelwert, gemessen mit einer Zeitkonstante von 127 Millisekunden.
 (2) Räume nach Abs. 1 müssen so bemessen sein, daß auf jede darin befindliche Person ein Luftraum von mindestens 3,50 m3 und eine Bodenfläche von mindestens 1 m2 entfällt. Die lichte Höhe dieser Räume muß mindestens 2,50 m betragen.
 (3) Räume nach Abs. 1 müssen ausreichend lüft-, heiz- und beleuchtbar eingerichtet und im Bedarfsfall beheizt sein. Durch Heizeinrichtungen muß eine Temperatur von mindestens 21 Grad C erreicht werden. Für Arbeitnehmer, die ihre Tätigkeit in Räumen ohne natürliche Belichtung verrichten, müssen Räume nach Abs. 1 ausreichend natürlich belichtet sein.
 (4) Vor dem Betreten von Räumen nach Abs. 1 ist Schutzkleidung, die durch giftige, ätzende, ekelerregende oder infektiöse Arbeitsstoffe verunreinigt ist, an hiefür bestimmten Stellen abzulegen.
@@ -1076,145 +974,14 @@ Wohnräume, Unterkünfte
 (6) Die §§ 81 und 83 bis 85 sind auf Wohnräume und Unterkünfte sinngemäß anzuwenden.
 (7) In Wohnräumen und Unterkünften ist durch geeignete technische oder organisatorische Maßnahmen dafür Sorge zu tragen, daß Nichtraucher vor der Einwirkung von Tabakrauch geschützt sind. Solche Maßnahmen sind insbesondere eine verstärkte Be- und Entlüftung der Wohnräume und Unterkünfte oder eine getrennte Unterbringung von Rauchern und Nichtrauchern.
 
-## § 89
-<!-- {"label":"§ 89","id":"NOR12100282","since":"1984-01-01"} -->
-
-X. ABSCHNITT
-Instandhaltung, Prüfung, Reinigung
-Instandhaltung
-§ 89. Betriebsgebäude, Betriebsräumlichkeiten, Verkehrswege im Betriebsgelände und sonstige, für betriebliche Zwecke benützte Teile desselben, Betriebseinrichtungen, sonstige mechanische Einrichtungen und Betriebsmittel, Wohnräume und Unterkünfte sowie die Schutzausrüstung und sonstige Einrichtungen oder Gegenstände für den Schutz der Arbeitnehmer sind in gutem und sicherem Zustand zu erhalten.
-
 ## § 90
 <!-- {"label":"§ 90","id":"NOR12108890","since":"1995-01-01","amended_by":"BGBl. Nr. 450/1994"} -->
 
 Prüfung
-§ 90. (1) Abnahmeprüfungen nach den §§ 22 Abs. 10, 27 Abs. 4 und 44 Abs. 4 müssen von dem im § 5 Abs. 3 des Arbeitnehmerschutzgesetzes genannten Personenkreis, Wiederkehrende Prüfungen nach § 22 Abs. 10 von dem im § 5 Abs. 4 dieses Gesetzes genannten Personenkreis und Wiederkehrende Prüfungen nach den §§ 27 Abs. 4 und 44 Abs. 4 von dem im § 5 Abs. 3 dieses Gesetzes genannten Personenkreis durchgeführt sein. Über die Prüfungen sind Vormerke zu führen.
+§ 90. (1) (Anm.: aufgehoben durch BGBl. Nr. 450/1994)
 (2) Betriebsgebäude, Betriebsräumlichkeiten, Verkehrswege im Betriebsgelände und sonstige, für betriebliche Zwecke benützte Teile desselben, Betriebseinrichtungen, sonstige mechanische Einrichtungen und Betriebsmittel, Wohnräume und Unterkünfte sowie die Schutzausrüstung und sonstige Einrichtungen oder Gegenstände für den Schutz der Arbeitnehmer sind, soweit nicht besondere Prüfungen in bestimmten Zeitabständen festgelegt sind, in regelmäßigen Zeitabständen, nach Möglichkeit mindestens jedoch einmal jährlich, ihrer Eigenart entsprechend durch geeignete, fachkundige Personen im Sinne des § 5 Abs. 4 des Arbeitnehmerschutzgesetzes auf ihren ordnungsgemäßen Zustand zu prüfen; dies gilt sinngemäß auch für sonstige Schutzmaßnahmen und Schutzvorkehrungen, die der Gestaltung der Arbeitsvorgänge und Arbeitsbedingungen dienen, wie Prüfung von Ausschaltvorrichtungen, Warn- und Signaleinrichtungen oder Verriegelungen, auf ihre ordnungsgemäße Funktion. Solche Prüfungen sowie besondere Prüfungen sind zusätzlich dann vorzunehmen, wenn begründete Zweifel darüber bestehen, ob sich die Objekte, Teile des Betriebsgeländes, Einrichtungen, Mittel oder Gegenstände in ordnungsgemäßem Zustand befinden sowie nach größeren Instandhaltungsarbeiten oder nach längerem Betriebsstillstand.
 (3) Soweit auf Grund dieser Verordnung über die Prüfung der im Abs. 2 angeführten Objekte, Teile des Betriebsgeländes, Einrichtungen, Mittel oder Gegenstände Vormerke oder Aufzeichnungen zu führen sind, müssen diese im Betrieb oder, soweit Einrichtungen, Mittel oder Ausrüstungen außerhalb der festen Betriebsstätte verwendet werden, an der Arbeitsstelle aufbewahrt sein.
 (4) Vormerke und Aufzeichnungen über die auf Grund dieser Verordnung durchgeführten Prüfungen, Untersuchungen oder Übungen sind bis mindestens drei Jahre nach Durchführung der darauffolgenden Prüfung, Untersuchung oder Übung im Betrieb aufzubewahren.
-
-## § 91
-<!-- {"label":"§ 91","id":"NOR12100284","since":"1984-01-01"} -->
-
-Reinigung
-§ 91. (1) Für die Reinhaltung der Betriebsgebäude, Betriebsräumlichkeiten, Betriebseinrichtungen, sonstigen mechanischen Einrichtungen und Betriebsmittel, der Schutzausrüstung und sonstiger Einrichtungen oder Gegenstände für den Schutz der Arbeitnehmer ist Sorge zu tragen; dies gilt auch für Wohnräume und Unterkünfte. Sofern gesundheitsgefährdende, brandgefährliche, explosionsgefährliche, leicht zersetzliche oder ekelerregende Arbeitsstoffe gewonnen, erzeugt, verwendet oder gelagert werden, ist dafür Sorge zu tragen, daß auch Abfälle oder Rückstände derselben bei der Reinigung gefahrlos beseitigt werden.
-(2) Erforderlichenfalls ist in regelmäßigen Zeitabständen eine Desinfektion der im Abs. 1 angeführten Objekte, Einrichtungen, Mittel oder Gegenstände vorzunehmen.
-(3) § 58 Abs. 11 ist auf Reinigungsarbeiten anzuwenden.
-
-## § 92
-<!-- {"label":"§ 92","id":"NOR12100285","since":"1984-01-01"} -->
-
-XI. ABSCHNITT
-Unterweisung
-Besondere Unterweisung der Arbeitnehmer
-§ 92. (1) Arbeitnehmer müssen vor der erstmaligen Aufnahme der Tätigkeit im Betrieb in der sicheren Durchführung der Arbeiten unterwiesen sein. Die Unterweisung hat sich auch auf die fachgerechte Durchführung der Arbeiten zu erstrecken, soweit dies auf Grund des Ausbildungsstandes der Arbeitnehmer im Interesse des Schutzes von Leben und Gesundheit der Arbeitnehmer geboten ist.
-(2) Vor der erstmaligen Heranziehung von Arbeitnehmern zu Arbeiten mit gesundheitsgefährdenden, brandgefährlichen und explosionsgefährlichen Arbeitsstoffen, ferner zu Arbeitsvorgängen und Arbeitsverfahren, bei denen Einwirkungen durch solche Arbeitsstoffe auftreten können, müssen die Arbeitnehmer insbesondere über die wesentlichen Eigenschaften dieser Arbeitsstoffe, über die von ihnen ausgehenden Gesundheits-, Brand-, Explosions- oder Infektionsgefahren, über die zu beachtenden Schutzmaßnahmen sowie über die allenfalls zu tragende Schutzausrüstung mündlich und erforderlichenfalls auch schriftlich unterwiesen sein. Vom Erzeuger oder Vertreiber den Verpackungen beigegebene Anleitungen, die bei der Verwendung der Arbeitsstoffe zu beachten sind, müssen den Arbeitnehmern bekanntgegeben oder ausgefolgt werden.
-(3) Vor der erstmaligen Verwendung von Arbeitnehmern an Betriebseinrichtungen, sonstigen mechanischen Einrichtungen und Betriebsmitteln sowie vor der erstmaligen Beiziehung zu Arbeiten, die mit einer besonderen Gefahr für die damit beschäftigten Arbeitnehmer oder für andere Arbeitnehmer verbunden sind, müssen die Arbeitnehmer, sofern sie noch nicht über die geforderten Kenntnisse oder Erfahrungen verfügen, über die Arbeitsweise und ihr Verhalten sowie über die bestehenden oder anzuwendenden Schutzmaßnahmen mündlich und, sofern dies in dieser Verordnung verlangt wird, auch schriftlich unterwiesen sein. Vom Erzeuger oder Vertreiber solcher Einrichtungen und Mittel herausgegebene Bedienungsanleitungen und Wartungsvorschriften sind den Arbeitnehmern bekanntzugeben oder auszufolgen.
-(4) Die Unterweisung hat durch den Arbeitgeber zu erfolgen. Der Arbeitgeber kann diese Aufgabe auch in fachlicher Hinsicht geeigneten und verläßlichen Personen, wie Betriebsleitern oder Werkmeistern, übertragen, sofern die Unterweisung nicht dem sicherheitstechnischen Dienst oder der betriebsärztlichen Betreuung obliegt.
-(5) Die Unterweisung der Arbeitnehmer hat in mündlicher und erforderlichenfalls in schriftlicher Form zu erfolgen. Arbeitnehmer, die der deutschen Sprache nicht hinreichend mächtig sind, müssen in einer Sprache unterwiesen werden, die eine für sie verständliche Unterweisung ermöglicht; die Unterweisung hat durch geeignete Personen und erforderlichenfalls in schriftlicher Form und bildlicher Darstellung zu erfolgen. Über die Durchführung der Unterweisungen sind Aufzeichnungen zu führen. Nach erfolgter Unterweisung ist in geeigneter Form zu prüfen, ob die Unterweisung verstanden wurde; für eine angemessene Aufsicht, insbesondere bei der erstmaligen Durchführung von Arbeiten, muß gesorgt sein.
-(6) Eine Unterweisung in fachlicher Hinsicht ist nicht erforderlich, wenn der Nachweis der Fachkenntnisse für das Führen von Kranen oder Staplern, für Arbeiten im Rahmen des Einsatzes von Gasrettungsdiensten sowie für die selbständige Durchführung von Sprengarbeiten durch ein Zeugnis nach der Verordnung über den Nachweis der Fachkenntnisse für bestimmte Arbeiten, BGBl. Nr. 441/1975, erbracht wurde. Dies gilt auch in bezug auf die Verkehrsvorschriften für Fahrer von motorisch angetriebenen Fahrzeugen, die einen Lenkerausweis im Sinne der kraftfahrrechtlichen Vorschriften besitzen.
-(7) Unterweisungen sind nach Erfordernis, zumindest aber einmal im Kalenderjahr, in dem jeweils gebotenen Umfang zu wiederholen. Ein solches Erfordernis ist jedenfalls bei Änderungen im Betrieb gegeben, durch die eine neue Gefährdung für Leben oder Gesundheit der Arbeitnehmer hervorgerufen werden kann. Unterweisungen sind ferner nach Unfällen zu wiederholen, soweit dies zur Verhütung weiterer Unfälle nützlich erscheint; dies gilt auch nach Ereignissen, die beinahe zu einem Unfall geführt hätten und von denen der Arbeitgeber oder die für die Unterweisung zuständige Person Kenntnis erhalten hat.
-
-## § 93
-<!-- {"label":"§ 93","id":"NOR12100286","since":"1987-12-16"} -->
-
-XII. ABSCHNITT
-Anwendung anderer Rechtsvorschriften
-§ 93. (1) Dampfkessel, Dampfgefäße und Druckbehälter sind nach den Bestimmungen der Dampfkesselverordnung, BGBl. Nr. 510/1986, zu bauen, aufzustellen, zu überwachen und zu betreiben.
-(2) Anlagen für den Umgang mit radioaktiven Stoffen und Anlagen für Strahleneinrichtungen sind nach den Bestimmungen des Strahlenschutzgesetzes, BGBl. Nr. 227/1969, und der Strahlenschutzverordnung, BGBl. Nr. 47/1972, zu errichten und zu betreiben; beim sonstigen Umgang mit radioaktiven Stoffen und beim sonstigen Betrieb von Strahleneinrichtungen sind diese Rechtsvorschriften ebenfalls einzuhalten.
-(3) Bei der Aufbewahrung von Giften sind außer § 65 dieser Verordnung auch die §§ 22, 25 und 26 der Giftverordnung, BGBl. Nr. 362/1928, einzuhalten.
-(4) Schieß- und Sprengmittelanlagen sind nach den Bestimmungen der Schieß- und Sprengmittelmonopolsverordnung, BGBl. Nr. 204/1935, zu errichten, einzurichten und zu betreiben.
-(5) Soweit in anderen Rechtsvorschriften auf die Allgemeine Dienstnehmerschutzverordnung, BGBl. Nr. 265/1951, hingewiesen wird, bezieht sich dieser Hinweis nunmehr auf die Allgemeine Arbeitnehmerschutzverordnung und auf den nicht durch diese Verordnung außer Kraft gesetzten Teil der Allgemeinen Dienstnehmerschutzverordnung.
-
-## § 94
-<!-- {"label":"§ 94","id":"NOR12100287","since":"1984-01-01"} -->
-
-III. HAUPTSTÜCK
-DURCHFÜHRUNG DES ARBEITNEHMERSCHUTZES IN DEN BETRIEBEN
-Besondere Pflichten der Arbeitgeber
-§ 94. (1) Der Arbeitgeber hat dafür zu sorgen, daß den Vorschriften des II. Hauptstückes dieser Verordnung sowie den auf Grund dieser Bestimmungen von der Behörde vorgeschriebenen Bedingungen und Auflagen sowie den erteilten Aufträgen sowohl bei der Einrichtung als auch bei der Unterhaltung und Führung des Betriebes entsprochen wird. Davon abweichende Anordnungen sind in Fällen unmittelbar drohender oder eingetretener Gefährdung des Lebens und der Gesundheit der Arbeitnehmer soweit zulässig, als dies im Interesse des Schutzes der Arbeitnehmer geboten erscheint, um die Gefährdung abzuwenden oder zu beseitigen.
-(2) Der Arbeitgeber ist verpflichtet, Betriebseinrichtungen, sonstige mechanische Einrichtungen, Betriebsmittel sowie Gegenstände der Schutzausrüstung und sonstige Einrichtungen oder Gegenstände für den Schutz der Arbeitnehmer in einen den Vorschriften des II. Hauptstückes dieser Verordnung entsprechenden Zustand zu versetzen und in diesem zu erhalten; dies gilt sinngemäß für Arbeitsräume, sonstige Betriebsräume und Arbeitsstellen.
-(3) Der Arbeitgeber darf Personen, die sich offenbar in einem durch Alkohol, Medikamente oder Suchtgift beeinträchtigten Zustand befinden, in dem sie sich selbst oder andere im Betrieb Beschäftigte gefährden, wie beim Lenken von Fahrzeugen oder beim Führen von Kranen, im Betrieb nicht dulden.
-
-## § 95
-<!-- {"label":"§ 95","id":"NOR12100288","since":"1984-01-01"} -->
-
-Besondere Pflichten und Verhalten der Arbeitnehmer
-§ 95. (1) Jeder Arbeitnehmer hat die zum Schutz des Lebens und der Gesundheit der Arbeitnehmer durch das II. Hauptstück dieser Verordnung gebotenen Schutzmaßnahmen anzuwenden sowie sich entsprechend diesen Anordnungen zu verhalten bzw. die ihm im Zusammenhang damit erteilten Weisungen zu befolgen.
-(2) Arbeitnehmer haben alle Einrichtungen und Vorrichtungen, die zum Schutz des Lebens und der Gesundheit der Arbeitnehmer im Betrieb auf Grund des II. Hauptstückes dieser Verordnung oder entsprechend den dem Arbeitgeber von der Behörde vorgeschriebenen Bedingungen und Auflagen sowie den erteilten Aufträgen zu errichten und beizustellen sind, den Erfordernissen des Schutzzweckes entsprechend zu benützen und pfleglich zu behandeln.
-(3) Arbeitnehmer dürfen an Betriebseinrichtungen, sonstigen mechanischen Einrichtungen und Betriebsmitteln angebrachte Schutzvorrichtungen oder Schutzmaßnahmen anderer Art weder beschädigen noch, ausgenommen in den Fällen der §§ 58 Abs. 10 bis 12 sowie 91 Abs. 3, abnehmen oder unwirksam machen; sie dürfen ferner die Betätigung von Schutzvorrichtungen, die Anwendung von Schutzmaßnahmen anderer Art sowie von Arbeitsvorgängen und Arbeitsverfahren, die zum Zweck einer Verringerung der Gefahren für Leben und Gesundheit vorgeschrieben sind, nicht verhindern.
-(4) Den Arbeitnehmern ist es verboten, sich an Betriebseinrichtungen, sonstigen mechanischen Einrichtungen und Betriebsmitteln zu betätigen, deren Bedienung, Benützung oder Instandhaltung ihnen nicht obliegt.
-(5) In der Nähe bewegter Teile von Betriebseinrichtungen und Betriebsmitteln sowie bewegter Maschinenwerkzeuge und Werkstücke beschäftigten Arbeitnehmern ist das Tragen von frei hängenden Kleidern, Schleifen, Bändern, lose hängenden Haaren u. dgl. untersagt. In den Fällen des ersten Satzes sowie bei Transportarbeiten und Arbeiten im Bereich von elektrischen Anlagen dürfen Fingerringe nicht getragen werden. Bei der Arbeit ist geeignetes Schuhwerk zu tragen. Das An- und Auskleiden sowie das Aufbewahren von Kleidungsstücken in unmittelbarer Nähe von bewegten Teilen von Betriebseinrichtungen und Betriebsmitteln, von bewegten Maschinenwerkzeugen und Werkstücken sowie von elektrischen Anlagen ist untersagt.
-(6) Arbeitnehmer, die sich in einem durch Alkohol, Medikamente oder Suchtgift beeinträchtigten Zustand befinden, dürfen den Betrieb nicht betreten. Der Genuß alkoholhältiger Getränke während der Arbeitszeit ist verboten. In den Ruhepausen dürfen solche Getränke nur getrunken werden, wenn sich die Arbeitnehmer dadurch nicht in einen Zustand versetzen, in dem sie sich selbst oder andere im Betrieb Beschäftigte gefährden.
-
-## § 96
-<!-- {"label":"§ 96","id":"NOR12100289","since":"1984-01-01"} -->
-
-IV. HAUPTSTÜCK
-BEHÖRDLICHE MASSNAHMEN ZUM SCHUTZ DER ARBEITNEHMER
-Weitergehende Schutzmaßnahmen
-§ 96. Wenn die besonderen Betriebsverhältnisse im Einzelfall Maßnahmen zum Schutz des Lebens, der Gesundheit und der Sittlichkeit der Arbeitnehmer erfordern, die über die Vorschriften des II. Hauptstückes dieser Verordnung hinausgehen, hat die Behörde im Rahmen der Bestimmungen des Arbeitnehmerschutzgesetzes solche Maßnahmen auf Antrag des Arbeitsinspektorates durch Bescheid vorzuschreiben.
-
-## § 97
-<!-- {"label":"§ 97","id":"NOR12100290","since":"1984-01-01"} -->
-
-Ausnahmen, Abweichungen
-§ 97. (1) Die Behörde hat im Einzelfall nach Anhörung des Arbeitsinspektorates andere als im II. Hauptstück dieser Verordnung vorgeschriebene Vorkehrungen zuzulassen, wenn hiedurch dem Schutz des Lebens, der Gesundheit und der Sittlichkeit der Arbeitnehmer in demselben Maße Rechnung getragen wird.
-(2) Die Behörde hat im Einzelfall nach Anhörung des Arbeitsinspektorates auch Abweichungen von den Vorschriften des II. Hauptstückes dieser Verordnung zuzulassen, insoweit hiedurch die Belange des Arbeitnehmerschutzes nicht beeinträchtigt werden.
-
-## § 98
-<!-- {"label":"§ 98","id":"NOR12100291","since":"1984-01-01"} -->
-
-V. HAUPTSTÜCK
-SCHLUSS- UND ÜBERGANGSBESTIMMUNGEN
-Auflegen der Vorschriften
-§ 98. Der Arbeitgeber hat neben den sonst für seinen Betrieb in Betracht kommenden Arbeitnehmerschutzvorschriften einen Abdruck dieser Verordnung sowie eine Abschrift der ihm mit Bescheid vorgeschriebenen Bedingungen und Auflagen sowie der erteilten Aufträge, soweit diese das II. Hauptstück dieser Verordnung betreffen, im Betrieb an geeigneter, für die Arbeitnehmer leicht zugänglicher Stelle aufzulegen.
-
-## § 99
-<!-- {"label":"§ 99","id":"NOR12100292","since":"1984-01-01"} -->
-
-Behördenzuständigkeit
-§ 99. (1) Behörde im Sinne dieser Verordnung ist die nach § 30 des Arbeitnehmerschutzgesetzes zuständige Behörde.
-(2) Die nach dieser Verordnung dem Arbeitsinspektorat zustehenden Befugnisse sind hinsichtlich der dem Verkehrs-Arbeitsinspektionsgesetz unterliegenden Betriebe vom Verkehrs-Arbeitsinspektorat auszuüben.
-
-## § 100
-<!-- {"label":"§ 100","id":"NOR12100293","since":"1984-01-01"} -->
-
-Strafbestimmungen
-§ 100. Übertretungen dieser Verordnung sind nach Maßgabe des § 31 des Arbeitnehmerschutzgesetzes zu ahnden.
-
-## § 101
-<!-- {"label":"§ 101","id":"NOR12100294","since":"1984-01-01"} -->
-
-Außerkrafttreten von Vorschriften
-§ 101. Mit dem Inkrafttreten dieser Verordnung treten gemäß § 33 Abs. 1, 2 und 4 des Arbeitnehmerschutzgesetzes außer Kraft:
-- 1. Abschnitt B der Verordnung, durch welche zum Schutze der bei der Erzeugung von Phosphorzündwaren beschäftigten Personen bezüglich der in den Betriebsanlagen erforderlichen Einrichtungen und Vorkehrungen Anordnungen getroffen werden, RGBl. Nr. 8/1885,
-- 2. Verordnung, womit Vorschriften zum Schutze des Lebens und der Gesundheit der bei der Zuckerfabrikation beschäftigten Arbeiter getroffen werden, RGBl. Nr. 172/1911,
-- 3. Verordnung, mit welcher Vorschriften zum Schutze des Lebens und der Gesundheit der bei der Papierfabrikation beschäftigten Arbeiter erlassen werden, RGBl. Nr. 199/1911,
-- 4. Verordnung, womit Vorschriften zum Schutze des Lebens und der Gesundheit der Hilfsarbeiter gegen Milzbrand erlassen werden, BGBl. Nr. 588/1922,
-- 5. Benzolverordnung, BGBl. I Nr. 205/1934,
-- 6. Verordnung über Magnesiumlegierungen und Sicherheitsvorschriften für Magnesiumlegierungen, GBlÖ Nr. 744/1939,
-- 7. Verordnung über die Verwendung von Methanol in Lacken und Anstrichmitteln, dRGBl. 1942 I S 498,
-- 8. Verordnung über das Verbot der Verwendung von Arsen und arsenhaltigen Stoffen in Reinigungsmitteln, dRGBl. 1945 I S 31,
-- 9. die §§ 2 bis 61, 63 bis 79, 87 Abs. 9, 88, 107 Abs. 2 und 3 sowie 108 Abs. 2 bis 9 der Allgemeinen Dienstnehmerschutzverordnung, BGBl. Nr. 265/1951.
-
-## § 102
-<!-- {"label":"§ 102","id":"NOR12100295","since":"1984-01-01"} -->
-
-Übergangsbestimmungen
-§ 102. (1) In Gebäuden, die vor dem Inkrafttreten dieser Verordnung errichtet wurden, dürfen auf Grund einer bundesgesetzlichen Vorschrift als Arbeitsräume genehmigte Räume als solche auch dann weiterverwendet werden, wenn sie § 4 dieser Verordnung nicht entsprechen. Dies gilt auch für Arbeitsräume in Gebäuden, die vor dem Inkrafttreten dieser Verordnung errichtet wurden, wenn diese Räume den für sie in Betracht kommenden Vorschriften über den Dienstnehmerschutz entsprochen haben und wenn für die betreffenden Betriebe eine Bewilligung auf Grund einer bundesgesetzlichen Vorschrift nicht erforderlich war.
-(2) Abs. 1 ist sinngemäß auf die §§ 21 Abs. 1, 3 und 4 sowie 26 Abs. 1 bis 4, 7, 11 und 12 betreffend Ausgänge, Stiegen und Gänge anzuwenden.
-(3) Die in den Abs. 1 und 2 nicht angeführten Bestimmungen des II. Hauptstückes dieser Verordnung finden auf bestehende Betriebe, die im Zeitpunkt des Inkrafttretens dieser Verordnung den für sie in Betracht kommenden Vorschriften über den Dienstnehmerschutz entsprochen haben nur insofern Anwendung, als die dadurch bedingten Änderungen ohne wesentliche Beeinträchtigung des Betriebes durchführbar sind, es sei denn, daß es sich um Beseitigung von das Leben, die Gesundheit oder die Sittlichkeit der Arbeitnehmer offenbar gefährdenden Mißständen handelt oder daß die gestellten Anforderungen ohne unverhältnismäßigen Kostenaufwand und ohne größere Betriebsstörung durchführbar sind. Dies gilt auch bei einem Wechsel in der Person des Arbeitgebers.
-(4) Auf bestehende Betriebe, für die auf Grund einer bundesgesetzlichen Vorschrift eine Bewilligung erteilt wurde, finden die im Abs. 3 angeführten Bestimmungen dieser Verordnung insofern Anwendung, als die dadurch bedingten Änderungen ohne wesentliche Beeinträchtigung der durch den Bewilligungsbescheid erworbenen Rechte durchführbar sind, es sei denn, daß es sich um Beseitigung von das Leben, die Gesundheit oder die Sittlichkeit der Arbeitnehmer offenbar gefährdenden Mißständen handelt oder daß die gestellten Anforderungen ohne unverhältnismäßigen Kostenaufwand und ohne größere Betriebsstörung durchführbar sind. Das gleiche gilt für sonstige Betriebe, insoweit für diese aus Gründen des Dienstnehmerschutzes von der Behörde bestimmte Anordnungen getroffen worden sind.
-
-## § 103
-<!-- {"label":"§ 103","id":"NOR12100296","since":"1984-01-01"} -->
-
-Inkrafttreten
-§ 103. (1) Diese Verordnung tritt mit Ausnahme des § 37 mit 1. Jänner 1984 in Kraft.
-(2) § 37 tritt im Zeitpunkt des Inkrafttretens der Allgemeinen Maschinen- und Geräte-Sicherheitsverordnung in Kraft.
-(3) § 4 Abs. 3 und § 46 in der Fassung der Verordnung BGBl. Nr. 341/1994 treten mit 1. Jänner 1995 in Kraft.
-(4) Die Aufhebung des § 61 durch die Verordnung BGBl. Nr. 341/1994 tritt mit 1. Jänner 1995 in Kraft.
 
 ## Anl. 1
 <!-- {"label":"Anl. 1","id":"NOR12108106","since":"1995-01-01"} -->
