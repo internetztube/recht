@@ -13,44 +13,37 @@ language_status: "official"
 # Zivildienstgesetz 1986
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR12063577","since":"1992-07-01","amended_by":"BGBl. Nr. 424/1992"} -->
+<!-- {"label":"§ 1","id":"NOR12064597","since":"1994-01-01","amended_by":"BGBl. Nr. 187/1994"} -->
 
 **Abschnitt I**
 **Allgemeine Grundsätze**
-§ 1. (Verfassungsbestimmung) Die Erlassung und Aufhebung von Vorschriften, wie sie in diesem Bundesgesetz enthalten sind, sowie die Vollziehung dieser Vorschriften sind auch in den Belangen Bundessache hinsichtlich derer das Bundes-Verfassungsgesetz in der Fassung von 1929 etwas anderes besagt. Die in diesen Vorschriften geregelten Angelegenheiten können unmittelbar von Bundesbehörden versehen werden.
+§ 1. (Verfassungsbestimmung) Die Erlassung und Aufhebung von Vorschriften, wie sie in diesem Bundesgesetz enthalten sind, sowie die Vollziehung dieser Vorschriften sind auch in den Belangen Bundessache, hinsichtlich derer das Bundes-Verfassungsgesetz in der Fassung von 1929 etwas anderes besagt. Die in diesen Vorschriften geregelten Angelegenheiten können unmittelbar von Bundesbehörden versehen werden.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR12064375","since":"1993-08-26","amended_by":"BGBl. Nr. 597/1993"} -->
+<!-- {"label":"§ 2","id":"NOR12064598","since":"1994-01-01","amended_by":"BGBl. Nr. 187/1994"} -->
 
-§ 2. (1) (Verfassungsbestimmung) Der Wehrpflichtige im Sinne des Wehrgesetzes 1990 – WG, BGBl. Nr. 305, der tauglich zum Wehrdienst befunden wurde, kann nach Maßgabe des § 5 Abs. 1, 4 und 5 ausdrücklich erklären,
-- 1. die Wehrpflicht nicht erfüllen zu können, weil er es – von den Fällen der persönlichen Notwehr oder Nothilfe abgesehen – aus Gewissensgründen ablehnt, Waffengewalt gegen andere Menschen anzuwenden und daher bei Leistung des Wehrdienstes in Gewissensnot geraten würde,
-- 2. aus den in Z 1 angeführten Gründen Zivildienst leisten und die Zivildienstpflichten gewissenhaft erfüllen zu wollen und
-- 3. keinem der in § 5a Abs. 1 Z 2 genannten Wachkörper anzugehören.
-Er hat nach Maßgabe der Bestimmungen dieses Bundesgesetzes Zivildienst zu leisten. Die Dauer des Zivildienstes kann die Dauer des Wehrdienstes übersteigen.
-(2) Der Wehrpflichtige hat der Erklärung nach Abs. 1 einen Lebenslauf und eine Strafregisterbescheinigung gemäß § 10 des Strafregistergesetzes 1968, BGBl. Nr. 277, oder den Nachweis über die Einbringung des Antrages auf Ausstellung einer solchen Bescheinigung beizuschließen, deren Ausstellungsdatum nicht länger als einen Monat zurückliegen darf.
-(3) Der Zivildienst (Abschnitt IIa) ist außerhalb des Bundesheeres zu leisten.
+§ 2. (Verfassungsbestimmung) (1) Der Wehrpflichtige im Sinne des Wehrgesetzes 1990 – WG, BGBl. Nr. 305, der erstmals tauglich zum Wehrdienst befunden wurde, kann innerhalb eines Monates nach Abschluß des Stellungsverfahrens erklären (Zivildiensterklärung),
+- 1. die Wehrpflicht nicht erfüllen zu können, weil er es – von den Fällen der persönlichen Notwehr oder Nothilfe abgesehen – aus Gewissensgründen ablehnt, Waffengewalt gegen Menschen anzuwenden und daher bei Leistung des Wehrdienstes in Gewissensnot geraten würde,
+- 2. deshalb Zivildienst leisten zu wollen und
+- 3. keinem Wachkörper (Art. 78d B-VG) anzugehören.
+Die Zivildiensterklärung darf nicht an Vorbehalte und Bedingungen gebunden werden; ihr sind Angaben zum Lebenslauf (Schul- und Berufsausbildung sowie beruflicher Werdegang) anzuschließen. Das Recht, eine Zivildiensterklärung abzugeben, kann ausgeschlossen sein. Die näheren Bestimmungen trifft dieses Bundesgesetz.
+(2) Mit Einbringung einer Zivildiensterklärung gemäß Abs. 1 wird der Wehrpflichtige von der Wehrpflicht befreit und zivildienstpflichtig. Er hat nach Maßgabe dieses Bundesgesetzes Zivildienst zu leisten.
+(3) Der Zivildienst ist außerhalb des Bundesheeres zu leisten. Die Dauer des Zivildienstes kann die Dauer des Wehrdienstes übersteigen.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR12063467","since":"1992-01-01","amended_by":"BGBl. Nr. 675/1991"} -->
+<!-- {"label":"§ 3","id":"NOR12064599","since":"1994-01-01","amended_by":"BGBl. Nr. 187/1994"} -->
 
-§ 3. (1) Der Zivildienstpflichtige ist zu Dienstleistungen heranzuziehen, die dem allgemeinen Besten, insbesondere der Zivilen Landesverteidigung, dienen und den Zivildienstpflichtigen ähnlich wie der Wehrdienst den Wehrpflichtigen belasten; sie dürfen nicht in der Anwendung von Gewalt gegen andere Menschen bestehen.
-(2) Diese Dienstleistungen sind - unbeschadet des Abs. 3 - auf folgenden Gebieten zu erbringen:
-Dienst in Krankenanstalten,
-Rettungswesen,
-Sozial- und Behindertenhilfe,
-Altenbetreuung,
-Krankenpflege,
-Betreuung von Drogenabhängigen,
-Betreuung von Asylwerbern und Flüchtlingen,
-Einsätze bei Epidemien,
-Katastrophenhilfe und Zivilschutz sowie
-andere Tätigkeiten im Rahmen der Zivilen Landesverteidigung.
+§ 3. (1) Der Zivildienstpflichtige ist zu Dienstleistungen heranzuziehen, die der Zivilen Landesverteidigung oder sonst dem allgemeinen Besten dienen und den Zivildienstpflichtigen ähnlich wie der Wehrdienst den Wehrpflichtigen belasten; sie dürfen nicht in der Anwendung von Gewalt gegen Menschen bestehen.
+(2) Die Dienstleistungen sind - unbeschadet des Abs. 3 - auf folgenden Gebieten zu erbringen:
+Dienst in Krankenanstalten, Rettungswesen, Sozial- und Behindertenhilfe, Altenbetreuung, Krankenpflege, Betreuung von Drogenabhängigen, Betreuung von Vertriebenen, Asylwerbern und Flüchtlingen, Einsätze bei Epidemien, Katastrophenhilfe und Zivilschutz, Dienst in inländischen Gedenkstätten für die Opfer des Nationalsozialismus, Vorsorge für die öffentliche Sicherheit und die Sicherheit im Straßenverkehr sowie Tätigkeiten im Rahmen der Zivilen Landesverteidigung.
 (3) Durch Verordnung des Bundesministers für Inneres können im Einvernehmen mit dem Hauptausschuß des Nationalrates weitere Dienstleistungsgebiete bestimmt werden, die dem Abs. 1 entsprechen und in ihrer Bedeutung den in Abs. 2 genannten Leistungen für die Allgemeinheit gleichkommen.
 
 ## § 4
-<!-- {"label":"§ 4","id":"NOR12063468","since":"1992-01-01","amended_by":"BGBl. Nr. 675/1991"} -->
+<!-- {"label":"§ 4","id":"NOR12064600","since":"1994-01-01","amended_by":"BGBl. Nr. 187/1994"} -->
 
-§ 4. (1) Der Zivildienst ist in Einrichtungen zu leisten, die auf Antrag ihres Rechtsträgers vom Landeshauptmann durch Bescheid als geeignete Träger des Zivildienstes anerkannt sind.
+§ 4. (1) Der Zivildienst ist in Einrichtungen zu leisten, die auf Antrag ihres Rechtsträgers vom Landeshauptmann als Träger des Zivildienstes anerkannt sind. Im Anerkennungsbescheid ist anzugeben,
+- 1. welche Tätigkeiten die Zivildienstpflichtigen bei der Einrichtung zu verrichten haben und
+- 2. wie viele Zivildienstplätze in der Einrichtung zugelassen werden.
 (2) In Betracht kommen Einrichtungen
 - 1. des Bundes, der Länder, der Gemeinden und Gemeindeverbände,
 - 2. sonstiger öffentlich-rechtlicher Körperschaften oder
@@ -62,62 +55,48 @@ andere Tätigkeiten im Rahmen der Zivilen Landesverteidigung.
 - 1. dies der Rechtsträger der Einrichtung beantragt,
 - 2. die Einrichtung den in den Abs. 2 und 3 festgelegten Voraussetzungen nicht mehr entspricht oder
 - 3. der Rechtsträger der Einrichtung die ihm nach Abschnitt VI obliegenden Pflichten nicht erfüllt.
-(5) Die örtliche Zuständigkeit des Landeshauptmannes richtet sich nach dem Sitz der Einrichtung. Der Landeshauptmann hat vor Erlassung der Bescheide nach Abs. 1 und 4 Z 2 und 3 ein Gutachten des Zivildienstrates (Abschnitt VII) einzuholen. Langt dieses Gutachten nicht binnen zwei Monaten ab dem Zeitpunkt seiner Anforderung beim Landeshauptmann ein, so ist dieser berechtigt, seine Entscheidung zu treffen, ohne das Gutachten abzuwarten.
+(5) Die örtliche Zuständigkeit des Landeshauptmannes richtet sich nach dem Sitz der Einrichtung. Der Landeshauptmann hat vor Erlassung der Bescheide nach Abs. 1 und 4 Z 2 und 3 ein Gutachten des Zivildienstrates einzuholen. Im Anerkennungsverfahren hat sich der Zivildienstrat zur Eignung der Einrichtung als Träger des Zivildienstes, im Widerrufsverfahren zur Frage zu äußern, ob auf Grund bestehender Mängel oder wegen Verletzung der dem Rechtsträger obliegenden Pflichten die Anerkennung der Einrichtung widerrufen werden soll. Wird dieses Gutachten nicht binnen drei Monaten erstattet, so ist der Landeshauptmann berechtigt, seine Entscheidung zu treffen, ohne das Gutachten abzuwarten.
+(5a) Sofern sich der Antrag eines Rechtsträgers auf die Erhöhung bereits zugelassener Zivildienstplätze bezieht und an diesen Zivildienstplätzen gleichartige Tätigkeiten erbracht werden sollen, kann der Landeshauptmann, wenn er am Vorliegen der Voraussetzungen gemäß Abs. 3 nicht zweifelt, von der Einholung eines Gutachtens des Zivildienstrates absehen, den Bescheid gemäß Abs. 1 ohne weiteres Verfahren erlassen und dem Bundesminister für Inneres zur Kenntnis bringen. Dieser kann, wenn er das Vorliegen der Voraussetzungen des Abs. 3 für zweifelhaft hält, hierüber ein Gutachten des Zivildienstrates einholen.
 (6) Der Bundesminister für Inneres hat mindestens einmal jährlich im „Amtsblatt zur Wiener Zeitung'' oder in anderer geeigneter Weise, insbesondere in einem „Verlautbarungsblatt für den Zivildienst'' ein Verzeichnis der als geeignete Träger des Zivildienstes anerkannten Einrichtungen zu veröffentlichen. In das Verzeichnis sind nur solche Einrichtungen aufzunehmen, für die der Rechtsträger dem Bundesminister für Inneres eine Bedarfsanmeldung im Sinne des § 8 Abs. 3 erstattet hat. In das Verzeichnis sind insbesondere der Name des Rechtsträgers und der Einrichtung, die Anzahl der bei der Einrichtung zur Verfügung stehenden Zivildienstplätze und die von den Zivildienstpflichtigen bei der Einrichtung zu erbringenden Tätigkeiten aufzunehmen.
 (7) Das Verzeichnis gemäß Abs. 6 hat der Bundesminister für Inneres vor Veröffentlichung dem Hauptausschuß des Nationalrates zur Kenntnis zu bringen.
 
-## § 4a
-<!-- {"label":"§ 4a","id":"NOR12063469","since":"1992-01-01","amended_by":"BGBl. Nr. 675/1991"} -->
-
-§ 4a. (1) Im Anerkennungsbescheid nach § 4 Abs. 1 ist auch anzugeben,
-- 1. welche Tätigkeiten die Zivildienstpflichtigen bei der Einrichtung zu erbringen haben und
-- 2. für wie viele Zivildienstplätze die Einrichtung höchstens zugelassen wird.
-(2) Der Landeshauptmann hat innerhalb von zwei Wochen nach Eintritt der Rechtskraft eine Ausfertigung des Bescheides nach § 4 Abs. 1 samt den dazugehörenden Akten des Verwaltungsverfahrens an die Kommission zur Entscheidung nach § 54a Abs. 2 weiterzuleiten. In gleicher Weise ist vorzugehen, wenn der Rechtsträger eine Änderung der Tätigkeiten oder eine Änderung der Zahl der Zivildienstplätze (Abs. 1 Z 1 und 2) beantragt.
-(3) Eine vom Rechtsträger nach § 39a erstattete Mitteilung ist vom Landeshauptmann unter Anschluß der Akten des Anerkennungsverfahrens ebenfalls unverzüglich an die Kommission zur Entscheidung weiterzuleiten.
-
 ## § 5
-<!-- {"label":"§ 5","id":"NOR12063470","since":"1992-01-01","amended_by":"BGBl. Nr. 675/1991"} -->
+<!-- {"label":"§ 5","id":"NOR12064601","since":"1994-01-01","amended_by":"BGBl. Nr. 187/1994"} -->
 
 **Abschnitt II**
 **Befreiung von der Wehrpflicht und Widerruf der Befreiung**
-§ 5. (1) Das Recht, eine Erklärung nach § 2 Abs. 1 abzugeben, ruht
-- 1. bei der Einberufung des Wehrpflichtigen, der noch keinerlei Grundwehrdienst geleistet hat, nach Ablauf von zwei Wochen nach Zustellung des Einberufungsbefehles oder allgemeiner Bekanntmachung der Einberufung bis zur Entlassung aus dem Grundwehrdienst, im Falle der Behebung des Einberufungsbefehles oder des Außerkrafttretens desselben kraft Gesetzes jedoch nur bis zu diesem Zeitpunkt,
-- 2. in den übrigen Fällen des ordentlichen und außerordentlichen Präsenzdienstes ab dem Tag der Zustellung des Einberufungsbefehles oder allgemeiner Bekanntmachung der Einberufung bis zur Entlassung aus dem Präsenzdienst, bis zur Behebung des Einberufungsbefehles oder bis zum Außerkrafttreten desselben kraft Gesetzes sowie in den Fällen des Präsenzstandes nach § 1 Abs. 3 Z 2 bis 4 WG und
-- 3. während eines Jahres nach Eintritt der Rechtskraft der Bescheide nach § 6 Abs. 2 und 3.
-(2) Die Erklärung nach § 2 Abs. 1 ist im Stellungsverfahren bei der Stellungskommission, sonst bei dem nach dem Wohnsitz des Wehrpflichtigen zuständigen Militärkommando schriftlich einzubringen oder mündlich zu Protokoll zu geben.
-(3) Das Militärkommando, oder im Stellungsverfahren die Stellungskommission, hat innerhalb von zwei Wochen die Erklärung an den Bundesminister für Inneres unter Bekanntgabe des Beschlusses über die Eignung zum Wehrdienst weiterzuleiten.
-(4) Der Bundesminister für Inneres hat ohne unnötigen Aufschub, spätestens aber zwei Monate, nachdem die Erklärung nach § 2 Abs. 1 bei ihm eingelangt ist, mit Bescheid festzustellen, ob die Erklärung den gesetzlichen Anforderungen entspricht. Weist die Erklärung Mängel auf (Abs. 5), wodurch sie nicht rechtswirksam werden kann, so sind diese im Feststellungsbescheid einzeln anzuführen.
-(5) Als Mängel nach Abs. 4 gelten:
-- 1. Untauglichkeit für den Wehrdienst (§ 2 Abs. 1 erster Satz),
-- 2. Unvollständigkeit der Erklärung (§ 2 Abs. 1 Z 1 bis 3),
-- 3. Vorliegen von Tatsachen gemäß § 5a Abs. 1,
-- 4. Abgabe der Erklärung unter Vorbehalten oder Bedingungen,
-- 5. Ruhen des Rechtes zur Abgabe der Erklärung (§ 5 Abs. 1 Z 1 bis 3) und
-- 6. Fehlen des Lebenslaufes oder der Strafregisterbescheinigung oder des Nachweises über die Einbringung des Antrages auf Ausstellung einer solchen Bescheinigung (§ 2 Abs. 2).
-(6) Das Bundesministerium für Inneres hat innerhalb von zwei Wochen nach Eintritt der Rechtskraft des Feststellungsbescheides diesen unter Angabe des Tages des Eintrittes der Rechtskraft dem nach Abs. 2 zuständigen Militärkommando zur Kenntnis zu bringen.
-(7) Das nach Abs. 2 zuständige Militärkommando hat innerhalb von zwei Wochen nach Einlangen des Bescheides über die Feststellung der Rechtsgültigkeit der Abgabe der Erklärung dem Bundesministerium für Inneres die im Zuge des Stellungsverfahrens oder einer Nachstellung festgestellten Untersuchungsergebnisse (§ 23 Abs. 2 WG) sowie das Stellungs- und Stellungsuntersuchungsblatt weiterzuleiten. In diesen Fällen ist § 23 Abs. 7 Z 1 und 2 WG über die Weitergabe und Verwendung der dort angeführten Unterlagen auch auf Zivildienstpflichtige anzuwenden.
+§ 5. (1) Die Wehrpflichtigen sind im Zuge des Stellungsverfahrens (§§ 24 und 25 WG) über das Recht und die Möglichkeiten, eine Zivildiensterklärung abzugeben, in geeigneter Weise zu informieren.
+(2) Die Zivildiensterklärung ist im Stellungsverfahren bei der Stellungskommission, sonst bei dem nach dem Wohnsitz des Wehrpflichtigen zuständigen Militärkommando schriftlich einzubringen oder mündlich zu Protokoll zu geben. Mit der fristgerechten Einbringung einer mängelfreien Zivildiensterklärung tritt ein bestehender Einberufungsbefehl außer Kraft.
+(3) Die Einbringungsbehörde hat die Zivildiensterklärung unverzüglich an den Bundesminister für Inneres weiterzuleiten. Außerdem hat sie den Stammdatensatz (§ 57a Abs. 2) des Zivildienstwerbers sowie sein Religionsbekenntnis, die Vornamen seiner Eltern, seine Schulbildung, seinen Beruf sowie seine besonderen Kenntnisse, das Ergebnis des Stellungsverfahrens und die in diesem Verfahren festgestellten Untersuchungsergebnisse (§ 23 Abs. 2 WG) zu übermitteln. In diesen Fällen ist § 23 Abs. 7 Z 1 und 2 WG über die Weitergabe und Verwendung der dort angeführten Unterlagen auch auf Zivildienstpflichtige anzuwenden.
+(4) Der Bundesminister für Inneres hat ohne unnötigen Aufschub mit Bescheid festzustellen, ob Zivildienstpflicht eingetreten ist. Für Formgebrechen der Erklärung oder fehlende Angaben zum Lebenslauf gilt § 13 Abs. 3 des Allgemeinen Verwaltungsverfahrensgesetzes 1991 – AVG, BGBl. Nr. 51. Der Feststellungsbescheid ist innerhalb von zwei Wochen nach Erlassung unter Angabe des Rechtskraftdatums dem Militärkommando (Abs. 2) zur Kenntnis zu bringen.
+(5) (Verfassungsbestimmung) In dem Bescheid gemäß Abs. 4 hat der Bundesminister für Inneres jedem Zivildienstpflichtigen den Erwerb und den Besitz von Faustfeuerwaffen sowie das Führen von Schußwaffen für die Dauer der Zivildienstpflicht, höchstens jedoch für 15 Jahre, zu untersagen.
 
 ## § 5a
-<!-- {"label":"§ 5a","id":"NOR12063471","since":"1992-01-01","amended_by":"BGBl. Nr. 675/1991"} -->
+<!-- {"label":"§ 5a","id":"NOR12064602","since":"1994-01-01","amended_by":"BGBl. Nr. 187/1994"} -->
 
-§ 5a. (1) Als Tatsachen im Sinne des § 5 Abs. 5 Z 3 gelten:
-- 1. Eine Verurteilung wegen einer mit Vorsatz begangenen gerichtlich strafbaren Handlung, bei der Waffengewalt gegen Menschen angewendet oder angedroht wurde, oder die im Zusammenhang mit Waffen oder Sprengstoff begangen wurde, zu einer Freiheitsstrafe von mehr als sechs Monaten, es sei denn, daß die Verurteilung getilgt ist oder der Beschränkung der Auskunft aus dem Strafregister unterliegt. Eine Anwendung oder Androhung von Waffengewalt nach dieser Bestimmung liegt vor, wenn dabei eine Waffe im Sinne des § 1 des Waffengesetzes 1986, BGBl. Nr. 443, oder ein anderes gleichwertiges Mittel verwendet wurde.
-- 2. Die Zugehörigkeit des Zivildienstwerbers zu einem Wachkörper des Bundes oder einer Gemeinde zum Zeitpunkt der Abgabe seiner Erklärung nach § 2 Abs. 1.
-(2) Alle Behörden und Ämter haben dem Bundesministerium für Inneres die von ihm verlangten, für die Feststellung nach § 5 Abs. 4 erforderlichen Auskünfte zu erteilen, soweit nicht
-andere Rechtsvorschriften eine Beschränkung der Auskunftspflicht vorsehen.
-(3) Ist der Zivildienstwerber nicht ausschließlich wegen einer der im Abs. 1 Z 1 genannten strafbaren Handlungen verurteilt worden, so hat das Gericht auf Antrag des Bundesministeriums für Inneres mit Beschluß festzustellen, ob auf eine solche strafbare Handlung eine mehr als sechsmonatige Freiheitsstrafe entfallen ist. Gegen diesen Beschluß steht dem Zivildienstwerber und dem Staatsanwalt die binnen 14 Tagen einzubringende Beschwerde an den übergeordneten Gerichtshof zu.
-(4) Die Wehrpflichtigen sind im Zuge des Stellungsverfahrens (§§ 24 und 25 WG) in geeigneter Weise über das Recht, eine Erklärung nach § 2 Abs. 1 abzugeben, zu informieren.
-(5) Liegt eine rechtsgültige Erklärung nach § 2 Abs. 1 vor, sind Zeiten des geleisteten Präsenzdienstes in den ordentlichen Zivildienst einzurechnen. Vom Zivildienstpflichtigen, der bereits Präsenzdienst geleistet hat, ist jedoch mindestens ein ordentlicher Zivildienst in der Dauer von vier Monaten zu leisten; in diesem Falle ist § 7 Abs. 1 zweiter Satz nicht anzuwenden.
+§ 5a. (1) Das Recht, eine Zivildiensterklärung abzugeben, ist ausgeschlossen,
+- 1. wenn der Wehrpflichtige wegen einer mit Vorsatz begangenen gerichtlich strafbaren Handlung, bei der Waffengewalt gegen Menschen angewendet oder angedroht wurde oder die im Zusammenhang mit Waffen oder Sprengstoff begangen wurde, zu einer Freiheitsstrafe von mehr als sechs Monaten rechtskräftig verurteilt wurde, es sei denn, daß die Verurteilung getilgt ist oder der Beschränkung der Auskunft aus dem Strafregister unterliegt. Eine Anwendung oder Androhung von Waffengewalt nach dieser Bestimmung liegt vor, wenn dabei eine Waffe im Sinne des § 1 Waffengesetz 1986, BGBl. Nr. 443, oder ein anderes gleichwertiges Mittel verwendet wurde,
+- 2. wenn der Wehrpflichtige einem Wachkörper (Art. 78d B-VG) angehört.
+(2) Ist der Zivildienstwerber nicht ausschließlich wegen einer der im Abs. 1 Z 1 genannten strafbaren Handlungen verurteilt worden, so hat das Gericht auf Antrag des Bundesministers für Inneres mit Beschluß festzustellen, ob auf eine solche strafbare Handlung eine mehr als sechsmonatige Freiheitsstrafe entfallen ist. Gegen diesen Beschluß steht dem Zivildienstwerber und dem Staatsanwalt die binnen zwei Wochen einzubringende Beschwerde an den übergeordneten Gerichtshof zu.
+(3) Eine Zivildiensterklärung ist mangelhaft, wenn
+- 1. der Wehrpflichtige für den Wehrdienst nicht tauglich ist (§ 2 Abs. 1), oder
+- 2. die Frist für die Abgabe der Zivildiensterklärung (§ 2 Abs. 1) abgelaufen ist, oder
+- 3. die Zivildiensterklärung unter Vorbehalten oder Bedingungen abgegeben wird (§ 2 Abs. 1),
+- 4. die Zivildiensterklärung unvollständig ist (§ 2 Abs. 1 Z 1 bis 3), oder
+- 5. ein Ausschlußgrund nach Abs. 1 vorliegt.
+(4) Weist eine Zivildiensterklärung Mängel auf, ist mit Bescheid festzustellen (§ 5 Abs. 4), daß Zivildienstpflicht nicht eingetreten ist.
 
 ## § 6
-<!-- {"label":"§ 6","id":"NOR12063472","since":"1992-01-01","amended_by":"BGBl. Nr. 675/1991"} -->
+<!-- {"label":"§ 6","id":"NOR12064603","since":"1994-01-01","amended_by":"BGBl. Nr. 187/1994"} -->
 
-§ 6. (1) Der Zivildienstpflichtige kann dem Bundesminister für Inneres gegenüber schriftlich erklären oder mündlich zu Protokoll geben, daß er die Erfüllung der Wehrpflicht nicht mehr aus den im § 2 Abs. 1 genannten Gewissensgründen verweigere. Eine solche Erklärung ist nicht zulässig, wenn
-- 1. der Zivildienstpflichtige seinen ordentlichen Zivildienst noch nicht abgeleistet hat und seit Eintritt der Rechtswirksamkeit der Erklärung nach § 2 Abs. 1 noch kein Jahr verstrichen ist oder
-- 2. der in Z 1 genannte Zeitraum zwar verstrichen, der Zivildienstpflichtige jedoch im Besitze eines rechtskräftigen Zuweisungsbescheides zur Ableistung des Zivildienstes ist oder einen solchen Dienst gerade leistet.
-(2) Der Bundesminister für Inneres hat mit Bescheid festzustellen, ob eine rechtsgültige Erklärung vorliegt.
-(3) Werden dem Zivildienstrat über den Zivildienstpflichtigen Tatsachen gemäß § 5a Abs. 1 bekannt, so hat er den gemäß § 2 Abs. 1 rechtskräftig gewordenen Bescheid zu widerrufen.
-(4) Mit Rechtskraft der in Abs. 2 und 3 genannten Bescheide unterliegt der Betreffende der Wehrpflicht im Sinne des Wehrgesetzes. Das Bundesministerium für Inneres hat das zuständige Militärkommando davon unverzüglich in Kenntnis zu setzen und gleichzeitig diesem Kommando die in § 5 Abs. 7 angeführten Unterlagen zurückzusenden.
+§ 6. (1) Der Zivildienstpflichtige kann die Zivildiensterklärung widerrufen. Hiezu muß er ausdrücklich erklären, daß er die Erfüllung der Wehrpflicht nicht mehr aus den in § 2 Abs. 1 genannten Gründen verweigere. Die Widerrufserklärung ist schriftlich oder mündlich beim Bundesminister für Inneres oder beim Militärkommando einzubringen. Das Recht, die Widerrufserklärung abzugeben, ist zwei Wochen nach Zustellung eines Zuweisungsbescheides ausgeschlossen. Mit der fristgerechten Einbringung einer mängelfreien Widerrufserklärung tritt ein bestehender Zuweisungsbescheid außer Kraft.
+(2) Mit Einbringung einer Widerrufserklärung gemäß Abs. 1 erlischt die Zivildienstpflicht. Der Bundesminister für Inneres hat mit Bescheid festzustellen, ob die Zivildienstpflicht erloschen ist.
+(3) Der Zivildienstrat hat die Zivildienstpflicht aufzuheben, wenn ein Zivildienstpflichtiger
+- 1. wegen einer in § 5a Abs. 1 Z 1 genannten strafbaren Handlung rechtskräftig zu einer Freiheitsstrafe von mehr als sechs Monaten verurteilt worden ist, oder
+- 2. einem Wachkörper des Bundes oder einer Gemeinde angehört, oder
+- 3. dem Verbot, Faustfeuerwaffen zu erwerben oder zu besitzen oder Schußwaffen zu führen, zuwidergehandelt hat.
+Gemäß Z 3 ist die Zivildienstpflicht nicht aufzuheben, wenn der Erwerb oder Besitz einer Faustfeuerwaffe den §§ 25 und 26 des Waffengesetzes 1986 entsprochen hat.
+(4) Mit Einbringung einer Widerrufserklärung (Abs. 2) und mit Aufhebung der Zivildienstpflicht (Abs. 3) unterliegt der Betreffende der Wehrpflicht im Sinne des Wehrgesetzes. Der Bundesminister für Inneres hat das Militärkommando davon unverzüglich in Kenntnis zu setzen und ihm gleichzeitig die in § 5 Abs. 3 angeführten Unterlagen zurückzusenden.
 (5) Zeiten des geleisteten ordentlichen Zivildienstes sind in den ordentlichen Präsenzdienst einzurechnen. Vom Wehrpflichtigen gemäß Abs. 4 ist jedoch mindestens ein ordentlicher Präsenzdienst in der Dauer von vier Monaten zu leisten.
 
 ## § 6a
@@ -135,14 +114,16 @@ zu leisten.
 - 2. als Einsatz gemäß § 8a Abs. 6 zu leisten.
 
 ## § 7
-<!-- {"label":"§ 7","id":"NOR12063474","since":"1992-06-01","amended_by":"BGBl. Nr. 675/1991"} -->
+<!-- {"label":"§ 7","id":"NOR12064604","since":"1994-01-01","amended_by":"BGBl. Nr. 187/1994"} -->
 
 **Abschnitt III**
 **Ordentlicher Zivildienst**
-§ 7. (1) Zum ordentlichen Zivildienst sind alle Zivildienstpflichtigen verpflichtet, die das 35. Lebensjahr noch nicht vollendet haben. Zivildienstpflichtige, bei denen sich die Dauer des ordentlichen Zivildienstes vom Tag der Zuweisung an über die Vollendung des 35. Lebensjahres hinaus erstreckt, sind verpflichtet, diesen Zivildienst noch zur Gänze zu leisten.
-(2) Die Dauer des ordentlichen Zivildienstes beträgt, unbeschadet des § 5a Abs. 5, zehn Monate. Sie beträgt acht Monate, wenn für den Zivildienstpflichtigen auf Grund der Art der von ihm zu erbringenden Dienstleistungen gegenüber den üblicherweise von Zivildienstpflichtigen zu erbringenden Dienstleistungen besondere physische, psychische und arbeitszeitliche Belastungen verbunden sind. Diese werden in der Regel bei der sozialen oder gesundheitlichen Betreuung von Pflegebedürftigen oder kranken Menschen anzunehmen sein.
-(3) Eine besondere arbeitszeitliche Belastung ist gegeben, wenn Zivildienstpflichtige bei der Einrichtung regelmäßig zumindest sechsmal innerhalb eines Kalendermonats in der Zeit von 22 Uhr bis 6 Uhr für mindestens sechs Stunden zu Dienstleistungen herangezogen werden.
-(4) Der ordentliche Zivildienst ist, von den im § 12 Abs. 2, § 13 Abs. 1 bis 3, § 19 Abs. 3 und § 19a Abs. 5 geregelten Ausnahmefällen abgesehen, ohne Unterbrechung zu leisten.
+§ 7. (1) Zum ordentlichen Zivildienst sind alle Zivildienstpflichtigen verpflichtet, die das 35. Lebensjahr noch nicht vollendet haben. Zivildienstflichtige, bei denen sich die Dauer des ordentlichen Zivildienstes vom Tag der Zuweisung an über die Vollendung des 35. Lebensjahres hinaus erstreckt, sind verpflichtet, diesen Zivildienst noch zur Gänze zu leisten.
+(2) Die Dauer des ordentlichen Zivildienstes beträgt elf Monate. Zeiten des geleisteten Präsenzdienstes sind in den ordentlichen Zivildienst einzurechnen. Vom Zivildienstpflichtigen, der bereits Präsenzdienst geleistet hat, ist jedoch ein ordentlicher Zivildienst in der Dauer von mindestens vier Monaten zu leisten; in diesem Fall ist Abs. 1 erster Satz nicht anzuwenden.
+(3) Wenn der Zivildienstpflichtige dies innerhalb eines Monates ab Zustellung des Feststellungsbescheides gemäß § 5 Abs. 4 beantragt, und wenn eine entsprechende Zuweisung unter Bedachtnahme auf die Eignung des Zivildienstpflichtigen und auf die Erfordernisse des Zivildienstes möglich ist, hat der Zivildienstpflichtige an Stelle des letzten Monates im Rahmen des ordentlichen Zivildienstes Übungen im Bereich des Zivilschutzes oder Dienst im Katastropheneinsatz im Ausmaß von 30 Tagen zu leisten; hiezu ist er möglichst innerhalb eines Zeitraumes von zwei Jahren nach Ableistung dieses Zivildienstes heranzuziehen. Die Anrechnungsbestimmungen des Abs. 2 gelten.
+(4) Der ordentliche Zivildienst ist, von den im Abs. 3 und in § 12 Abs. 2, § 13 Abs. 1 bis 3, § 19 Abs. 3, § 19a Abs. 5 und § 19b geregelten Ausnahmefällen abgesehen, ohne Unterbrechung zu leisten.
+(5) (Verfassungsbestimmung) Die Dauer der zu leistenden Dienstzeit richtet sich nach der Rechtslage zum Zeitpunkt der Erlassung des Zuweisungsbescheides.
+(Anm.: Abs. 6 tritt erst mit 11.3.1994 in Kraft)
 
 ## § 8
 <!-- {"label":"§ 8","id":"NOR12063475","since":"1992-06-01","amended_by":"BGBl. Nr. 675/1991"} -->
@@ -204,10 +185,10 @@ zu leisten.
 (2) Zivildienstpflichtige, die neben der österreichischen Staatsbürgerschaft auch die Staatsangehörigkeit eines anderen Staates besitzen und in dem anderen Staat ihren Wehr- oder Zivildienst (Wehrersatzdienst) abgeleistet haben, sind – unbeschadet bestehender zwischenstaatlicher Vereinbarungen – zur Leistung des ordentlichen Zivildienstes in der in § 7 Abs. 2 festgelegten Dauer nicht mehr heranzuziehen.
 
 ## § 12b
-<!-- {"label":"§ 12b","id":"NOR12063478","since":"1992-01-01","amended_by":"BGBl. Nr. 675/1991"} -->
+<!-- {"label":"§ 12b","id":"NOR12064607","since":"1994-01-01","amended_by":"BGBl. Nr. 187/1994"} -->
 
 § 12b. (Verfassungsbestimmung) (1) Zivildienstpflichtige werden nicht zum ordentlichen Zivildienst herangezogen, wenn
-- 1. sie sich gegenüber einem nach Abs. 3 anerkannten Träger zur Leistung eines vor Vollendung des achtundzwanzigsten Lebensjahres anzutretenden, durchgehend mindestens zwölf Monate dauernden Dienstes im Ausland vertraglich verpflichtet haben,
+- 1. sie sich gegenüber einem nach Abs. 3 anerkannten Träger zur Leistung eines vor Vollendung des achtundzwanzigsten Lebensjahres anzutretenden, durchgehend mindestens 14 Monate dauernden Dienstes im Ausland vertraglich verpflichtet haben,
 - 2. sie diesen Dienst unentgeltlich leisten und
 - 3. der Dienst die Mitwirkung an der Lösung internationaler Probleme sozialer oder humanitärer Art zum Ziele hat.
 Die Träger sind verpflichtet, dem Bundesministerium für Inneres das Vorliegen sowie den Wegfall der Voraussetzungen für die Nichtheranziehung von Zivildienstpflichtigen zum ordentlichen Zivildienst anzuzeigen.
@@ -243,13 +224,13 @@ Die Träger sind verpflichtet, dem Bundesministerium für Inneres das Vorliegen 
 (BGBl. Nr. 459/1984, Art. II Z 9)
 
 ## § 14
-<!-- {"label":"§ 14","id":"NOR12061629","since":"1986-12-24"} -->
+<!-- {"label":"§ 14","id":"NOR12064608","since":"1994-01-01","amended_by":"BGBl. Nr. 187/1994"} -->
 
 § 14. Zivildienstpflichtigen, die
 - 1. Schüler der beiden obersten Jahrgänge einer öffentlichen höheren Schule oder einer höheren Schule mit Öffentlichkeitsrecht sind, sowie Zivildienstpflichtigen, die sonst in einer Berufsvorbereitung stehen und durch eine Unterbrechung dieser Vorbereitungszeit bedeutenden Nachteil erleiden würden oder die andere rücksichtswürdige Umstände nachweisen,
 - 2. einem Hochschulstudium obliegen oder sich nach dessen Abschluß auf eine zugehörige Prüfung vorbereiten oder
-- 3. Ärzte im Sinne des § 3 Abs. 2 ÄrzteG, BGBl. Nr. 373/1984, sind,
-ist - sofern Erfordernisse des Zivildienstes nicht entgegenstehen - auf deren Antrag der Antritt des ordentlichen Zivildienstes bis längstens 1. Oktober des Jahres, in dem die in Z 1 Genannten das 25. Lebensjahr, die in Z 2 Genannten das 28. Lebensjahr und die in Z 3 Genannten das 30. Lebensjahr vollenden, aufzuschieben.
+- 3. Ärzte im Sinne des § 2 Abs. 3 ÄrzteG, BGBl. Nr. 373/1984, sind,
+ist - sofern Erfordernisse des Zivildienstes nicht entgegenstehen - auf deren Antrag der Antritt des ordentlichen Zivildienstes längstens bis zum Ablauf des 30. September des Kalenderjahres, in dem die in Z 1 Genannten das 25. Lebensjahr, die in Z 2 Genannten das 28. Lebensjahr und die in Z 3 Genannten das 30. Lebensjahr vollenden, aufzuschieben.
 
 ## § 15
 <!-- {"label":"§ 15","id":"NOR12061630","since":"1986-12-24"} -->
@@ -313,13 +294,15 @@ unfähig ist.
 §20. In den Verfahren nach diesem Abschnitt kommt nicht nur dem Zivildienstpflichtigen, sondern auch dem Rechtsträger der Einrichtung Parteistellung zu.
 
 ## § 21
-<!-- {"label":"§ 21","id":"NOR12062048","since":"1988-12-01","amended_by":"BGBl. Nr. 598/1988"} -->
+<!-- {"label":"§ 21","id":"NOR12064612","since":"1994-01-01","amended_by":"BGBl. Nr. 187/1994"} -->
 
 Abschnitt IV
 Außerordentlicher Zivildienst
-§ 21. (1) Der Bundesminister für Inneres hat Zivildienstpflichtige bei Elementarereignissen, Unglücksfällen außergewöhnlichen Umfanges und außerordentlichen Notständen (insbesondere in Zeiten, in denen Wehrpflichtige zur Leistung des außerordentlichen Präsenzdienstes einberufen werden) im personell und zeitlich notwendigen Ausmaß zur Leistung des außerordentlichen Zivildienstes zu verpflichten. Die Zivildienstpflichtigen sind anerkannten Einrichtungen (§ 4 Abs. 1) zuzuweisen, die in besonderem Maße geeignet sind, die Erfüllung des Zweckes dieses außerordentlichen Zivildienstes zu gewährleisten.
+§ 21. (1) Der Bundesminister für Inneres hat Zivildienstpflichtige bei Elementarereignissen, Unglücksfällen außergewöhnlichen Umfanges und außerordentlichen Notständen (insbesondere in Zeiten, in denen Wehrpflichtige zur Leistung des Einsatzpräsenzdienstes einberufen werden) im personell und zeitlich notwendigen Ausmaß zur Leistung des außerordentlichen Zivildienstes zu verpflichten. Die Zivildienstpflichtigen sind anerkannten Einrichtungen (§ 4 Abs. 1) zuzuweisen, die in besonderem Maße geeignet sind, die Erfüllung des Zweckes dieses außerordentlichen Zivildienstes zu gewährleisten.
 (2) Die §§ 8 (ausgenommen Abs. 2), 9 (ausgenommen Abs. 3), 11 (ausgenommen Abs. 1, soweit dieser die Angabe des Zeitpunktes, in dem der Zivildienst endet, und den Ausspruch der Verpflichtung nach Abs. 1 letzter Satz betrifft), 12, 13, 13a, 15, 17, 18, 19, 19a und 20 sind anzuwenden.
 (3) Die Pflicht, außerordentlichen Zivildienst zu leisten, erlischt mit der Vollendung des 50. Lebensjahres.
+(4) Sofern der Umfang der für die Verpflichtung gemäß Abs. 1 maßgeblichen Umstände den Einsatz so vieler Zivildienstpflichtiger erfordert, daß die Kapazität der zur Verfügung stehenden Einrichtungen für ihre Aufnahme nicht ausreicht, kann der Bundesminister für Inneres die Zuweisung zur Leistung des außerordentlichen Zivildienstes zum Bundesministerium für Inneres vornehmen. Abschnitt IV ist anzuwenden.
+(5) Wird ein gemäß § 7 Abs. 3 Zivildienstpflichtiger zum außerordentlichen Zivildienst herangezogen, so sind ihm diese Zeiten als Übungszeiten anzurechnen.
 
 ## § 21a
 <!-- {"label":"§ 21a","id":"NOR12061639","since":"1986-12-24"} -->
@@ -349,15 +332,13 @@ Außerordentlicher Zivildienst
 (5) Die Zivildienstleistenden sind von den Bestimmungen des Arbeitsverfassungsgesetzes, BGBl. Nr. 22/1974, des Bundes-Personalvertretungsgesetzes, BGBl. Nr. 133/1967, und der Landesgesetze auf dem Gebiete des Personalvertretungsrechtes ausgenommen.
 
 ## § 23a
-<!-- {"label":"§ 23a","id":"NOR12063480","since":"1992-06-01","amended_by":"BGBl. Nr. 675/1991"} -->
+<!-- {"label":"§ 23a","id":"NOR12064613","since":"1994-01-01","amended_by":"BGBl. Nr. 187/1994"} -->
 
 § 23a. (1) Als Anerkennung für besondere Leistungen im Dienst, insbesondere als Ausgleich für Mehrdienstleistungen, kann der Vorgesetzte (§ 38 Abs. 5) Zivildienstleistende unter folgenden Voraussetzungen vom Dienst freistellen:
 - 1. Die Dienstfreistellung darf im Einzelfall unter Bedachtnahme auf die jeweiligen dienstlichen Erfordernisse bis zu einer Dauer von zwei Werktagen gewährt werden.
 - 2. Die Gesamtdauer solcher Dienstfreistellungen darf innerhalb des ordentlichen Zivildienstes
-  - a) nach § 7 Abs. 2 erster Satz zehn Werktage
-und
-  - b) nach § 7 Abs. 2 zweiter Satz acht Werktage
-nicht überschreiten.
+  - a) nach § 7 Abs. 2 erster Satz elf Werktage und
+  - b) nach § 7 Abs. 3 erster Satz zehn Werktage nicht überschreiten.
 - 3. Im Falle einer Zuweisung für einen kürzeren als unter Z 2 genannten Zeitraum vermindert sich die Gesamtdauer solcher Dienstfreistellungen entsprechend.
 - 4. Der Zeitpunkt der Dienstfreistellung ist nach den dienstlichen Erfordernissen festzusetzen.
 (2) Sofern besondere Leistungen im Dienst eine höhere Anerkennung verdienen, als im Abs. 1 vorgesehen ist, kann der Bundesminister für Inneres zusätzlich zu Dienstfreistellungen nach Abs. 1 Dienstfreistellungen bis zur Dauer von drei Werktagen gewähren. Der Zeitpunkt dieser Dienstfreistellungen ist nach den dienstlichen Erfordernissen festzusetzen.
@@ -521,12 +502,19 @@ leistet, hat Anspruch auf Familienunterhalt und Wohnkostenbeihilfe, wie er einem
 (3) Der Familienunterhalt und die Wohnkostenbeihilfe sind von jener Bezirksverwaltungsbehörde auszuzahlen, die über den Familienunterhalt und die Wohnkostenbeihilfe zu entscheiden hat (§ 36 Abs. 1 HGG).
 
 ## § 34b
-<!-- {"label":"§ 34b","id":"NOR12063583","since":"1992-07-01","amended_by":"BGBl. Nr. 424/1992"} -->
+<!-- {"label":"§ 34b","id":"NOR12064623","since":"1994-01-01","amended_by":"BGBl. Nr. 187/1994"} -->
 
-§ 34b. (1) Der Zivildienstpflichtige, der einen außerordentlichen Zivildienst gemäß § 21 Abs. 1 leistet, hat für die Dauer eines solchen Zivildienstes Anspruch auf Entschädigung oder Fortzahlung der Dienstbezüge, wie er einem Wehrpflichtigen zusteht, der einen außerordentlichen Präsenzdienst gemäß § 2 Abs. 1 lit. a WG leistet.
-(2) Auf die Entschädigung und die Fortzahlung der Dienstbezüge sind die Bestimmungen des VI. Hauptstückes des HGG 1992 sowie dessen §§ 48, 49 Abs. 1 bis 3 und § 50 sinngemäß anzuwenden. Dabei tritt an die Stelle
-- 1. des im § 46 Abs. 6 HGG 1992 genannten Heeresgebührenamtes die Bezirksverwaltungsbehörde und des gleichfalls dort genannten Bundesministers für Landesverteidigung der Landeshauptmann und
-- 2. des im § 50 Abs. 3 HGG 1992 genannten Bundesministers für Landesverteidigung der Bundesminister für Inneres.
+§ 34b. (1) Der Zivildienstpflichtige, der
+- 1. einen außerordentlichen Zivildienst gemäß § 21 Abs. 1 oder
+- 2. eine Übung oder einen Dienst gemäß § 7 Abs. 3
+leistet, hat für die Dauer eines solchen Dienstes Anspruch auf Entschädigung oder Fortzahlung der Dienstbezüge, wie er einem Wehrpflichtigen zusteht, der gemäß § 2 Abs. 1 lit. a WG einen Einsatzpräsenzdienst leistet.
+(2) Auf die Entschädigung und die Fortzahlung der Dienstbezüge sind die Bestimmung des VI. Hauptstückes des Heeresgebührengesetzes 1992 - HGG 1992, BGBl. Nr. 422/1992, sowie dessen §§ 48, 49 Abs. 1 bis 3 und § 50 sinngemäß anzuwenden. Dabei treten an die Stelle
+- 1. des im § 46 Abs. 6 HGG 1992 im ersten Satz genannten Heeresgebührenamtes die Bezirksverwaltungsbehörde und des im letzten Satz genannten Bundesministers für Landesverteidigung der Landeshauptmann,
+- 2. des im § 50 Abs. 3 HGG 1992 genannten Bundesministers für Landesverteidigung der Bundesminister für Inneres und
+- 3. der in § 47 Abs. 4 letzter Satz HGG 1992 in Z 1 genannten militärischen Dienststelle und des in Z 2 genannten Heeresgebührenamtes die Bezirksverwaltungsbehörde.
+(3) Bei einer Übung oder einem Dienst gemäß Abs. 1 Z 2 sind auszuzahlen:
+- 1. die Pauschalentschädigung gemäß § 39 Abs. 1 HGG vom Bundesminister für Inneres bei der Entlassung aus diesem Zivildienst und
+- 2. die Entschädigungen gemäß §§ 39 Abs. 2 und 45 Abs. 2 und 3 HGG sowie der Kostenersatz gemäß § 44 Abs. 2 HGG von der Bezirksverwaltungsbehörde, die über diese Ansprüche zu entscheiden hat.
 
 ## § 36
 <!-- {"label":"§ 36","id":"NOR12061659","since":"1986-12-24"} -->
@@ -630,11 +618,6 @@ Beziehungen zum Bund sowie Pflichten des Vorgesetzten
 (2) Der Vorgesetzte des Zivildienstleistenden (§ 38 Abs. 5) ist verpflichtet, dem Rechtsträger entsprechende Wahrnehmungen zu melden.
 (3) Der Vorgesetzte (§ 38 Abs. 5), der eine Dienstpflichtverletzung eines ihm unterstellten Zivildienstleistenden selbst wahrnimmt oder auf Grund eines vor ihm abgelegten Geständnisses von einer solchen Kenntnis erlangt, ist den anzeigeberechtigten Organen des § 47 Abs. 1 Verwaltungsstrafgesetz 1991 - VStG, BGBl. Nr. 52, gleichgestellt.
 
-## § 39a
-<!-- {"label":"§ 39a","id":"NOR12063497","since":"1991-12-28","amended_by":"BGBl. Nr. 187/1994"} -->
-
-§ 39a. Treten Umstände ein, die zu einer Änderung der von der Kommission gemäß § 54a Abs. 2 Z 1 oder 2 getroffenen Entscheidung führen könnten, so hat dies der Rechtsträger dem Landeshauptmann unter Darlegung des hiefür maßgeblichen Sachverhaltes unverzüglich mitzuteilen.
-
 ## § 40
 <!-- {"label":"§ 40","id":"NOR12062068","since":"1988-12-01","amended_by":"BGBl. Nr. 598/1988"} -->
 
@@ -664,7 +647,7 @@ Beziehungen zum Bund sowie Pflichten des Vorgesetzten
 (2) Liegt der Sitz des Rechtsträgers im Ausland, so bestimmt sich die Zuständigkeit für eine Klage gegen ihn nach dem Ort, an dem sich die Geschäftsleitung befindet.
 
 ## § 43
-<!-- {"label":"§ 43","id":"NOR12063499","since":"1992-01-01","amended_by":"BGBl. Nr. 675/1991"} -->
+<!-- {"label":"§ 43","id":"NOR12064626","since":"1994-01-01","amended_by":"BGBl. Nr. 187/1994"} -->
 
 **Abschnitt VII**
 **Zivildienstrat**
@@ -673,7 +656,7 @@ Beziehungen zum Bund sowie Pflichten des Vorgesetzten
 - 1. den Bundesminister für Inneres vor Erlassung der Verordnungen nach § 29 Abs. 2 und nach § 31 Abs. 3 zu beraten,
 - 2. Beschwerden nach § 37 zu behandeln und über ihre Erledigung Empfehlungen an den Bundesminister für Inneres zu beschließen,
 - 3. Bescheide nach § 6 Abs. 3 zu erlassen und
-- 4. Gutachten nach § 4 Abs. 5 zu erstatten.
+- 4. Gutachten nach § 4 zu erstatten.
 
 ## § 44
 <!-- {"label":"§ 44","id":"NOR12063500","since":"1992-01-01","amended_by":"BGBl. Nr. 675/1991"} -->
@@ -724,9 +707,9 @@ Beziehungen zum Bund sowie Pflichten des Vorgesetzten
 § 50. Die Beistellung der sachlichen und personellen Erfordernisse sowie die Führung der Geschäfte des Zivildienstrates obliegen dem Bundesministerium für Inneres.
 
 ## § 51
-<!-- {"label":"§ 51","id":"NOR12063506","since":"1992-01-01","amended_by":"BGBl. Nr. 675/1991"} -->
+<!-- {"label":"§ 51","id":"NOR12064627","since":"1994-01-01","amended_by":"BGBl. Nr. 187/1994"} -->
 
-§ 51. (1) Der Senatsvorsitzende und der Berichterstatter haben Anspruch auf Vergütung der Reise(Fahrt)auslagen nach Maßgabe der Reisegebührenvorschriften des Bundes. Der Senatsvorsitzende hat ferner Anspruch auf eine dem Zeit- und Arbeitsaufwand entsprechende Vergütung, die vom Bundesminister für Inneres im Einvernehmen mit dem Bundesminister für Finanzen festzusetzen ist.
+§ 51. (1) Der Senatsvorsitzende und der Berichterstatter haben Anspruch auf Vergütung der Reise(Fahrt)Auslagen nach Maßgabe der Reisegebührenvorschriften des Bundes. Der Senatsvorsitzende hat ferner Anspruch auf eine dem Zeit- und Arbeitsaufwand entsprechende Vergütung. Dem Vorsitzenden des Zivildienstrates und seinem an Jahren ältesten Stellvertreter steht für den mit der Leitung des Zivildienstrates verbundenen notwendigen Zeit- und Arbeitsaufwand eine Pauschalvergütung zu. Die Vergütungen für Zeit- und Arbeitsaufwand sind vom Bundesminister für Inneres im Einvernehmen mit dem Bundesminister für Finanzen festzusetzen.
 (2) Die übrigen Ratsmitglieder haben Anspruch auf Vergütung der Reise(Fahrt)auslagen, wie sie einem auf Dienstreise befindlichen Bundesbeamten der Gebührenstufe 3 nach der Reisegebührenvorschrift 1955 zusteht. Ferner haben sie für die Teilnahme an einem Verhandlungs- bzw. Sitzungstag Anspruch auf eine dem Zeit- und Arbeitsaufwand entsprechende Sitzungsgebühr, die vom Bundesminister für Inneres im Einvernehmen mit dem Bundesminister für Finanzen festzusetzen ist. Darüber hinaus gebührt ihnen eine Entschädigung für Zeitversäumnis nach dem Gebührenanspruchsgesetz 1975 (GebAG), BGBl. Nr. 136, wie sie Vertrauenspersonen in den im Geschwornen- und Schöffenlistengesetz zur Bildung der Jahreslisten berufenen Kommissionen zusteht.
 (3) Über die Ansprüche nach Abs. 1 und 2 hat der Bundesminister für Inneres zu entscheiden. Die Auszahlung der Vergütungen obliegt dem Bundesministerium für Inneres.
 
@@ -750,79 +733,6 @@ Beziehungen zum Bund sowie Pflichten des Vorgesetzten
 § 54. (1) Die Bundesregierung hat für den Zivildienstrat eine Geschäftsordnung zu erlassen, in der vor allem nähere Bestimmungen über die Aufgaben des Berichterstatters und des Vorsitzenden sowie über die Einladungen zu den Ratssitzungen zu treffen sind.
 (2) Der Vorsitzende des Zivildienstrates hat jährlich bis spätestens 15. März des darauffolgenden Jahres dem Bundesminister für Inneres einen Bericht über die Tätigkeit des Zivildienstrates im abgelaufenen Kalenderjahr zu erstatten. In diesem sind allenfalls auch Anregungen für Änderungen des Zivildienstgesetzes oder der Geschäftsordnung des Zivildienstrates zu geben.
 
-## § 54a
-<!-- {"label":"§ 54a","id":"NOR12063512","since":"1992-01-01","amended_by":"BGBl. Nr. 675/1991"} -->
-
-ABSCHNITT VIIa
-Kommission
-§ 54a. (1) Beim Bundesministerium für Inneres wird eine Kommission mit den in Abs. 2 angeführten Aufgaben eingerichtet.
-(2) Die Kommission hat
-- 1. über die Zuordnung, auf welchen der in § 4a Abs. 1 Z 2 erwähnten Zivildienstplätze auf Grund der in § 7 Abs. 2 und 3 festgelegten Kriterien
-  - a) ein ordentlicher Zivildienst von zehn Monaten oder
-  - b) ein solcher von acht Monaten zu leisten ist
-und
-- 2. über die Höhe der dem Zivildienstleistenden gemäß § 28 Abs. 3 und 4 zustehenden Abfindung
-zu entscheiden.
-(3) Im Verfahren nach Abs. 2 kommt dem Rechtsträger Parteistellung zu.
-
-## § 54b
-<!-- {"label":"§ 54b","id":"NOR12063513","since":"1992-01-01","amended_by":"BGBl. Nr. 675/1991"} -->
-
-§ 54b. (1) Die Kommission besteht aus dem Vorsitzenden, seinen Stellvertretern und der erforderlichen Anzahl der weiteren Mitglieder. Die Mitglieder der Kommission sind unter Bedachtnahme auf die Bestimmungen über die Zusammensetzung der Senate (§ 54c) vom Bundespräsidenten über Vorschlag der Bundesregierung oder des von ihr ermächtigten Bundesministers (Art. 67 Abs. 1 B-VG) für eine Funktionsperiode von drei Jahren zu bestellen.
-(2) Scheiden Mitglieder während der Funktionsperiode aus oder kann mit den bestellten Mitgliedern nicht das Auslangen gefunden werden, so sind, wenn erforderlich, für den Rest der Funktionsperiode neue Mitglieder zu bestellen.
-
-## § 54c
-<!-- {"label":"§ 54c","id":"NOR12063514","since":"1992-01-01","amended_by":"BGBl. Nr. 675/1991"} -->
-
-§ 54c. (1) Die Kommission beschließt in Senaten.
-(2) Jedes Mitglied der Kommission kann mehreren Senaten angehören.
-(3) Jedem Senat der Kommission gehören als Mitglieder an:
-- 1. Der Vorsitzende der Kommission oder einer seiner Stellvertreter als Senatsvorsitzender und
-- 2. je ein Vertreter jedes Landes auf Vorschlag des jeweiligen Landeshauptmannes.
-(4) Bei der Bestellung nach Abs. 3 Z 1 ist auf § 63a Abs. 2 des Richterdienstgesetzes 1961, BGBl. Nr. 305, Bedacht zu nehmen. Die Vorschläge nach Abs. 3 Z 2 sind dem Bundesminister für Inneres zu erstatten. Sofern dies nicht binnen acht Wochen erfolgt, entfällt für die betreffende Funktionsperiode das Vorschlagsrecht.
-
-## § 54d
-<!-- {"label":"§ 54d","id":"NOR12063515","since":"1992-01-01","amended_by":"BGBl. Nr. 675/1991"} -->
-
-§ 54d. (1) Zu einem Beschluß ist die Anwesenheit des Vorsitzenden und von vier weiteren Senatsmitgliedern erforderlich.
-(2) Ein Beschluß bedarf der Mehrheit der abgegebenen Stimmen. Eine Stimmenthaltung ist unzulässig. Bei Stimmengleichheit gibt die Stimme des Vorsitzenden den Ausschlag.
-
-## § 54e
-<!-- {"label":"§ 54e","id":"NOR12063516","since":"1992-01-01","amended_by":"BGBl. Nr. 675/1991"} -->
-
-§ 54e. (1) Der Senatsvorsitzende hat Anspruch auf Vergütung der Reise(Fahrt)auslagen nach Maßgabe der Reisegebührenvorschriften des Bundes und auf eine dem Zeit- und Arbeitsaufwand entsprechende Vergütung, die vom Bundesminister für Inneres im Einvernehmen mit dem Bundesminister für Finanzen festzusetzen ist.
-(2) Über die Ansprüche nach Abs. 1 hat der Bundesminister für Inneres zu entscheiden. Die Auszahlung der Vergütung obliegt dem Bundesministerium für Inneres.
-
-## § 54f
-<!-- {"label":"§ 54f","id":"NOR12063517","since":"1992-01-01","amended_by":"BGBl. Nr. 675/1991"} -->
-
-§ 54f. (1) Die Kommission hat das AVG anzuwenden, soweit in diesem Bundesgesetz nichts anderes bestimmt ist.
-(2) Die Kommission entscheidet in oberster Instanz. Gegen ihre Bescheide ist die Beschwerde an den Verwaltungsgerichtshof zulässig.
-(3) Die Bezirksverwaltungsbehörden haben über Ersuchen der Kommission mittelbare Beweisaufnahmen und Erhebungen (§ 55 Abs. 1 AVG) durchzuführen, soweit dies für die Entscheidung der Kommission nach § 54a Abs. 2 erforderlich ist.
-(4) Alle Behörden und Ämter haben der Kommission die von ihr verlangten, für die Entscheidung nach § 54a Abs. 2 erforderlichen Auskünfte zu erteilen, soweit nicht andere Rechtsvorschriften eine Beschränkung der Auskunftspflicht vorsehen.
-
-## § 54g
-<!-- {"label":"§ 54g","id":"NOR12063518","since":"1992-01-01","amended_by":"BGBl. Nr. 675/1991"} -->
-
-§ 54g. Die Kommission hat eine Geschäftsordnung zu erlassen, in der vor allem nähere Bestimmungen über die Aufgaben des Vorsitzenden, der Senatsvorsitzenden und der weiteren Mitglieder, sowie über die Einladungen zu den Kommissionssitzungen zu treffen sind.
-
-## § 54h
-<!-- {"label":"§ 54h","id":"NOR12063519","since":"1992-01-01","amended_by":"BGBl. Nr. 675/1991"} -->
-
-§ 54h. Die Kommission hat je eine Ausfertigung ihrer Entscheidungen nach § 54a Abs. 2 innerhalb von vier Wochen nach Eintritt der Rechtskraft
-- 1. dem nach § 4 Abs. 5 zuständigen Landeshauptmann und
-- 2. dem Bundesministerium für Inneres zu übermitteln.
-
-## § 54i
-<!-- {"label":"§ 54i","id":"NOR12063520","since":"1992-01-01","amended_by":"BGBl. Nr. 675/1991"} -->
-
-§ 54i. Die §§ 45, 46, 49, 50 und 52 sind auf die Kommission mit der Maßgabe anzuwenden, daß jeweils anstelle der Ausdrücke „Zivildienstrat'', „der Vorsitzende des Zivildienstrates'' sowie „Ratsmitglieder'' die Ausdrücke „Kommission'', „der Vorsitzende der Kommission'' sowie „Kommissionsmitglieder'' treten.
-
-## § 54j
-<!-- {"label":"§ 54j","id":"NOR12063521","since":"1992-01-01","amended_by":"BGBl. Nr. 675/1991"} -->
-
-§ 54j. Der Vorsitzende der Kommission hat jährlich bis spätestens 15. März des darauffolgenden Jahres dem Bundesminister für Inneres einen Bericht über die Tätigkeit der Kommission im abgelaufenen Kalenderjahr zu erstatten.
-
 ## § 55
 <!-- {"label":"§ 55","id":"NOR12061679","since":"1986-12-24"} -->
 
@@ -834,15 +744,14 @@ Behördliche Überwachung
 (4) Die Überwachungsbehörden haben festgestellte Verstöße unverzüglich dem Bundesministerium für Inneres zu berichten.
 
 ## § 56
-<!-- {"label":"§ 56","id":"NOR12061680","since":"1986-12-24"} -->
+<!-- {"label":"§ 56","id":"NOR12064628","since":"1994-01-01","amended_by":"BGBl. Nr. 187/1994"} -->
 
-§ 56. (1) Jeder Zivildienstpflichtige hat bei seiner polizeilichen Anmeldung bei der Meldebehörde seine Zivildiensteigenschaft bekanntzugeben, und zwar
-- 1. durch Vorlage eines zusätzlichen Meldezettels oder
-- 2. falls eine Anmeldung auf andere Weise vorgesehen ist, in der von der Meldebehörde geforderten Art. Die Meldebehörde hat dem Bundesministerium für Inneres jeweils unverzüglich im Falle der Z 1 den zusätzlichen Meldezettel zu übermitteln bzw. im Falle der Z 2 die Anmeldung mitzuteilen. (BGBl. Nr. 496/1980, Art. II Z 59; BGBl. Nr. 459/1984, Art. II Z 20)
+§ 56. (1) Jeder Zivildienstpflichtige hat bei seiner Anmeldung bei der Meldebehörde bekanntzugeben, daß er zivildienstpflichtig ist, und zwar
+- 1. durch Vorlage eines zusätzlichen Meldezettels oder,
+- 2. falls eine Anmeldung auf andere Weise vorgesehen ist, in der von der Meldebehörde geforderten Art. Bei der Anmeldung eines minderjährigen oder eines behinderten Zivildienstpflichtigen trifft diese Verpflichtung die Person nach § 7 Abs. 2 und 3 Meldegesetz 1991 MeldeG, BGBl. Nr. 9/1992. Die Meldebehörde hat dem Bundesministerium für Inneres jeweils unverzüglich im Falle der Z 1 den zusätzlichen Meldezettel zu übermitteln oder im Falle der Z 2 die Anmeldung mitzuteilen.
 (2) Zivildienstpflichtige, die ihren Aufenthalt für länger als sechs Monate in das Ausland verlegen, haben dies unverzüglich dem Bundesministerium für Inneres zu melden. Die Rückverlegung des Aufenthaltes in das Inland ist vom Zivildienstpflichtigen binnen drei Wochen dem Bundesministerium für Inneres zu melden. Dies gilt jedoch nicht für Zivildienstpflichtige,
 - 1. deren dauernde Untauglichkeit für jeden Zivildienst festgestellt worden ist oder
 - 2. die ihren ordentlichen Zivildienst vollständig geleistet haben und denen kein Bereitstellungsschein (§ 21a Abs. 2) ausgefolgt worden ist.
-(BGBl. Nr. 496/1980, Art. II Z 59)
 
 ## § 57
 <!-- {"label":"§ 57","id":"NOR12063522","since":"1992-01-01","amended_by":"BGBl. Nr. 675/1991"} -->
@@ -851,6 +760,22 @@ Abschnitt IX
 Finanzielle Gebarung des Bundes
 § 57. (1) Die Zivildienstgebarung ist im Entwurf des Bundesvoranschlages bei einem besonderen Titel „Zivildienst'' darzustellen.
 (2) Der Bundesminister für Inneres hat dem Nationalrat erstmals im Jahre 1993 und in der Folge jeweils nach zwei Jahren über den Zivildienst und die mit ihm zusammenhängende finanzielle Gebarung in den abgelaufenen zwei Kalenderjahren Bericht zu erstatten. Dieser Bericht ist bis spätestens 15. April des dem Berichtszeitraum folgenden Jahres vorzulegen.
+
+## § 57a
+<!-- {"label":"§ 57a","id":"NOR12064629","since":"1994-01-01","amended_by":"BGBl. Nr. 187/1994"} -->
+
+Abschnitt IXa
+Verwendung personenbezogener Daten
+§ 57a. (1) Der Bundesminister für Inneres darf personenbezogene Daten nur verwenden, wenn das zur Vollziehung des Zivildienstgesetzes erforderlich ist. Er darf insbesondere die hiefür nötigen Daten von Zivildienstwerbern und Zivildienstpflichtigen sowie von Rechtsträgern und Einrichtungen ermitteln, verarbeiten und benützen, soweit dies zur Wahrnehmung der ihm gesetzlich übertragenen Aufgaben eine wesentliche Voraussetzung bildet.
+(2) Der Bundesminister für Inneres ist ermächtigt, an die in Abs. 3 genannten Empfänger folgende Daten zu übermitteln, soweit dies für die Erfüllung der diesen Empfängern jeweils übertragenen Aufgaben erforderlich ist:
+Name, Geburtsdatum, Geburtsort und Adresse des Zivildienstwerbers und des Zivildienstpflichtigen (Stammdatensatz), Daten des Bescheides gemäß § 5 Abs. 4 und 5 sowie des Zuweisungsbescheides, Dauer des Zivildienstes und Art der vom Zivildienstleistenden zu erbringenden Tätigkeiten, Datum des Dienstantritts beim Grundlehrgang sowie Bezeichnung und Adresse von Rechtsträgern und Einrichtungen.
+(3) Die Empfänger der Daten sind:
+- 1. die Rechtsträger und ihre Einrichtungen;
+- 2. die Landeshauptmänner, Bezirksverwaltungsbehörden und Bundespolizeidirektionen;
+- 3. die Militärkommanden;
+- 4. der Zivildienstrat;
+- 5. der Hauptverband der österreichischen Sozialversicherungsträger und die Träger der Sozialversicherung.
+(4) Der Hauptverband der österreichischen Sozialversicherungsträger ist verpflichtet, dem Bundesministerium für Inneres auf Anfrage die Sozialversicherungsnummer von Zivildienstpflichtigen bekanntzugeben.
 
 ## § 58
 <!-- {"label":"§ 58","id":"NOR12061682","since":"1987-09-01","amended_by":"BGBl. Nr. 336/1987"} -->
@@ -974,26 +899,14 @@ Subsidiaritätsklausel
 § 75a. Soweit in diesem Bundesgesetz auf Bestimmungen anderer Bundesgesetze verwiesen wird, sind diese in ihrer jeweils geltenden Fassung anzuwenden.
 
 ## § 75b
-<!-- {"label":"§ 75b","id":"NOR12063527","since":"1992-01-01","amended_by":"BGBl. Nr. 675/1991"} -->
+<!-- {"label":"§ 75b","id":"NOR12064634","since":"1994-01-01","amended_by":"BGBl. Nr. 187/1994"} -->
 
-§ 75b. (Verfassungsbestimmung) (1) Die Bezirksverwaltungsbehörden, im örtlichen Wirkungsbereich von Bundespolizeibehörden diese, haben Zivildienstpflichtigen zwanzig Jahre ab Rechtskraft des Bescheides, mit dem die rechtsgültige Abgabe der Erklärung nach § 2 Abs. 1 festgestellt worden ist, unbeschadet des Abs. 2, keine waffenrechtlichen Urkunden auszustellen, die zum Erwerb, zum Besitz oder zum Führen von Waffen im Sinne des § 1 des Waffengesetzes 1986 berechtigen.
-(2) Abs. 1 ist hinsichtlich waffenrechtlicher Urkunden zum Führen von Faustfeuerwaffen nicht anzuwenden, wenn eine Person glaubhaft macht, daß sie außerhalb von Wohn- und Betriebsräumen oder ihrer eingefriedeten Liegenschaften besonderen Gefahren ausgesetzt ist, denen am zweckmäßigsten mit der Gewalt von Waffen im Sinne des Waffengesetzes 1986 wirksam begegnet werden kann.
-(3) Der Zivildienstpflichtige hat die Behörde, die ihm eine waffenrechtliche Urkunde ausgestellt hat, von der Feststellung seiner Zivildienstpflicht in Kenntnis zu setzen. Ausgestellte waffenrechtliche Urkunden hat die Behörde, ausgenommen in den Fällen des Abs. 2, binnen vier Wochen ab Rechtskraft des Bescheides, mit dem die rechtsgültige Abgabe der Erklärung nach § 2 Abs. 1 festgestellt worden ist, zu entziehen.
+§ 75b. (Verfassungsbestimmung) Zivildienstpflichtigen darf innerhalb der Geltung des Verbotes gemäß § 5 Abs. 5 von den Sicherheitsbehörden keine Erlaubnis zum Erwerb, Besitz oder Führen von Waffen im Sinne des § 1 des Waffengesetzes 1986 erteilt werden; ausgestellte derartige Urkunden sind zu entziehen.
 
 ## § 76
-<!-- {"label":"§ 76","id":"NOR12063585","since":"1992-07-18","amended_by":"BGBl. Nr. 424/1992"} -->
+<!-- {"label":"§ 76","id":"NOR12064635","since":"1994-01-01","amended_by":"BGBl. Nr. 187/1994"} -->
 
-§ 76. (1) § 1, § 2, § 3 Abs. 2 und 3, § 4 Abs. 3 Z 2, § 4 Abs. 5, § 4a, § 5, § 5a, § 6, § 6a, § 8a Abs. 1, § 12a Abs. 1 und 2, § 12b, § 31 Abs. 3, § 37 Abs. 1, § 37 Abs. 2, § 37c Abs. 6, § 39 Abs. 3, § 41 Abs. 2, § 43, § 44 Abs. 1, § 45, § 46, § 47, § 49 Abs. 1, § 50, § 51 Abs. 2, § 51 Abs. 3, § 52, § 53, § 54, Abschnitt VIIa, § 57 Abs. 2, § 74, § 75, § 75a, § 75b, § 76b, § 76d, § 77 Abs. 1 Z 1, 2, 5, 5a und 6 sowie die Überschrift zu Abschnitt VII in der Fassung des Bundesgesetzes BGBl. Nr. 675/1991 treten mit 1. Jänner 1992 in Kraft.
-(1a) § 1 in der Fassung des Bundesgesetzes BGBl. Nr. 424/1992 tritt mit 1. Juli 1992 in Kraft.
-(2) § 7, § 8 Abs. 2, § 10, § 12a Abs. 1 und 2, § 18a Abs. 1, § 23a Abs. 1, § 25, § 25a, § 26, § 27, § 28, § 29, § 30, § 31 Abs. 1 Z 4, 6 und 7, § 32 Abs. 2, § 34 Abs. 1, § 34b Abs. 1, § 37b Abs. 1, § 37d Abs. 2, § 37d Abs. 4 Z 1 und § 65 in der Fassung des Bundesgesetzes BGBl. Nr. 675/1991 treten mit 1. Juni 1992 in Kraft.
-(2a) § 25a Abs. 1 und 3, § 31 Abs. 1 Z 4, § 32 Abs. 2 und 5, § 34 und § 34b Abs. 2 treten mit 1. Juli 1992 in Kraft.
-(3) Es treten außer Kraft:
-- 1. § 51 Abs. 4 mit Ablauf des 31. Dezember 1991;
-- 2. § 26a, § 34a und § 34b Abs. 3 mit Ablauf des 31. Mai 1992 und
-- 3. die im Abs. 1 zitierten Bestimmungen, ausgenommen § 3 Abs. 2 und 3, § 4a Abs. 1 Z 1 und 2, § 6a, § 12a, § 12b, § 37c Abs. 6, § 39 Abs. 3, § 41 Abs. 2, § 65, § 74, § 75a, § 75b, § 76b Abs. 3 und § 77 Abs. 1 Z 1, 2, 5, 5a und 6, mit Ablauf des 31. Dezember 1993.
-(4) § 7 erhält mit Wirkung vom 1. Jänner 1994 folgende Fassung:
-(Anm.: Es folgt die neue Fassung des § 7)
-(5) (Verfassungsbestimmung) § 5 Abs. 6 und § 43 Abs. 4 in der vor dem 1. Jänner geltenden Fassung treten mit Ablauf des 31. Dezember 1991 außer Kraft.
+§ 76. Die Mitglieder der Zivildienstoberkommission, die bis zum 31. Dezember 1991 im Amt waren, gelten – ungeachtet des § 44 Abs. 1 zweiter Satz – bis 31. Dezember 1994 als Mitglieder des Zivildienstrates in der bestellten Funktion (Vorsitzender, Berichterstatter, übriges Mitglied).
 
 ## § 76a
 <!-- {"label":"§ 76a","id":"NOR12063928","since":"1992-10-29","amended_by":"BGBl. Nr. 662/1992"} -->
@@ -1012,14 +925,6 @@ Subsidiaritätsklausel
 <!-- {"label":"§ 76c","id":"NOR12063530","since":"1991-12-28","amended_by":"BGBl. Nr. 675/1991"} -->
 
 § 76c. Der Landeshauptmann hat bis längstens 1. Februar 1992 die Rechtsträger der vor dem 1. Jänner 1992 anerkannten Einrichtungen bei Setzung einer höchstens mit vier Wochen zu bestimmenden Frist aufzufordern, die für die Entscheidung der Kommission nach § 54a Abs. 2 erforderlichen Angaben zu machen. Diese Angaben sind von ihm mit den Akten des Verwaltungsverfahrens unverzüglich an die Kommission weiterzuleiten.
-
-## § 76d
-<!-- {"label":"§ 76d","id":"NOR12063531","since":"1992-01-01","amended_by":"BGBl. Nr. 675/1991"} -->
-
-§ 76d. (1) Durchführungsverordnungen können bereits vor dem 1. Jänner 1992 erlassen werden, treten jedoch frühestens mit den ihre Grundlage bildenden gesetzlichen Bestimmungen in Kraft.
-(2) Die Vorsitzenden der Zivildienstkommission und der Zivildienstoberkommission haben für das Kalenderjahr 1991 je einen Bericht nach § 54 Abs. 2 bzw. Abs. 3 in der vor dem 1. Jänner 1992 geltenden Fassung zu erstatten.
-(3) Die bis zum 31. Dezember 1991 im Amt befindlichen Mitglieder der Zivildienstoberkommission gelten für den restlichen Zeitraum ihrer Bestellung zu dieser Kommission als Mitglieder des Zivildienstrates in der bisherigen Funktion (Vorsitzender, Berichterstatter, übriges Mitglied).
-(4) Die Funktion der Mitglieder der Zivildienstkommission erlischt mit Ablauf des 31. Dezember 1991.
 
 ## § 77
 <!-- {"label":"§ 77","id":"NOR12063532","since":"1992-01-01","amended_by":"BGBl. Nr. 675/1991"} -->
