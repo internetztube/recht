@@ -74,6 +74,13 @@ Ein solches Ansuchen kann rechtswirksam frühestens zwölf Monate vor dem beabsi
 (3) Soweit die Beurteilung eines Rechtsbegriffes im Abs. 1 Z 2 oder Abs. 2 Z 1 (wenn Versetzung in den dauernden Ruhestand aus den Gründen des Abs. 1 Z 2 erfolgen soll) oder Z 3 von der Beantwortung von Fragen abhängt, die in das Gebiet ärztlichen oder berufskundlichen Fachwissens fallen, ist von der Pensionversicherungsanstalt der Angestellten (ab 1. Jänner 2003: Pensionsversicherungsanstalt) Befund und Gutachten einzuholen.
 (4) Eine Versetzung in den dauernden Ruhestand nach Abs. 1 Z 2 oder Abs. 2 Z 1 (wenn die Versetzung in den dauernden Ruhestand aus den Gründen des Abs. 1 Z 2 erfolgen soll) oder Z 3 bedarf der Zustimmung des Bundesministers für Finanzen.
 
+## § 2b
+<!-- {"label":"§ 2b","id":"NOR40058609","since":"2005-01-01","amended_by":"BGBl. I Nr. 142/2004"} -->
+
+**Vorzeitige Versetzung in den Ruhestand auf Antrag**
+§ 2b. (1) Der Beamte ist auf seinen schriftlichen Antrag frühestens mit Ablauf des Monats, in dem er sein 62. Lebensjahr vollendet, in den Ruhestand zu versetzen, sofern er zum Zeitpunkt der Wirksamkeit der Versetzung in den Ruhestand eine ruhegenussfähige Gesamtdienstzeit von 450 Monaten (einschließlich bedingt angerechneter Ruhegenussvordienstzeiten) aufweist.
+(2) § 2 Abs. 1 letzter Satz ist anzuwenden.
+
 ## § 3
 <!-- {"label":"§ 3","id":"NOR40020559","since":"2000-10-01"} -->
 
@@ -101,7 +108,7 @@ Ein solches Ansuchen kann rechtswirksam frühestens zwölf Monate vor dem beabsi
 so besteht der Anspruch nach Abs. 1 ohne Rücksicht auf die Dauer der ruhegenussfähigen Gesamtdienstzeit.
 
 ## § 4
-<!-- {"label":"§ 4","id":"NOR40043228","since":"2004-01-01","amended_by":"BGBl. I Nr. 71/2003"} -->
+<!-- {"label":"§ 4","id":"NOR40103811","since":"2005-01-01","amended_by":"BGBl. I Nr. 147/2008"} -->
 
 **Ruhegenussberechnungsgrundlage**
 § 4. Die Ruhegenussberechnungsgrundlage ist wie folgt zu ermitteln:
@@ -116,10 +123,14 @@ so besteht der Anspruch nach Abs. 1 ohne Rücksicht auf die Dauer der ruhegenuss
 - 6. Liegen weniger als die nach Z 3 bis 5, allenfalls in Verbindung mit § 53a Abs. 2, jeweils zu berücksichtigenden Beitragsmonate vor, so ist die Ruhegenussberechnungsgrundlage die Summe aller vorhandenen Beitragsgrundlagen, geteilt durch die Anzahl der vorhandenen Beitragsmonate.
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR40031428","since":"2003-01-01","amended_by":"BGBl. I Nr. 87/2002"} -->
+<!-- {"label":"§ 5","id":"NOR40058610","since":"2005-01-01","amended_by":"BGBl. I Nr. 142/2004"} -->
 
 **Ruhegenussbemessungsgrundlage**
-§ 5. 83% der Ruhegenussberechnungsgrundlage bilden die volle Ruhegenussbemessungsgrundlage.
+§ 5. (1) 83% der Ruhegenussberechnungsgrundlage bilden die volle Ruhegenussbemessungsgrundlage.
+(2) Für jeden vollen Monat, der zwischen dem Tag der Wirksamkeit der Versetzung in den Ruhestand und dem Tag liegt, mit dessen Ablauf der Beamte frühestens jeweils seine Versetzung in den Ruhestand nach § 2 Abs. 1 Z 1 oder 3 in Verbindung mit § 54a Abs. 1 oder 2 bewirken hätte können, ist der Ruhebezug (mit Ausnahme der Kinderzulage) um 0,35% zu vermindern. Die Kürzung darf insgesamt 15% nicht überschreiten.
+(3) Bei einer Ruhestandsversetzung nach § 2a beträgt das Ausmaß der Kürzung abweichend von Abs. 2 0,175 Prozentpunkte pro Monat, wenn der Beamte 180 Schwerarbeitsmonate aufzuweisen hat. Dieser Wert verringert sich für jeweils weitere zwölf Monate Schwerarbeit um 0,0041 Prozentpunkte, darf jedoch 0,0708 Prozentpunkte nicht unterschreiten. Das sich aus dieser Kürzung ergebende Prozentausmaß der Ruhegenussbemessungsgrundlage ist auf zwei Kommastellen zu runden.
+(4) Bleibt der Beamte nach Vollendung seines 65. Lebensjahres im Dienststand, so ist der Ruhebezug für jeden vollen Monat, der zwischen dem auf die Vollendung des 65. Lebensjahres folgenden Monatsletzten und dem Zeitpunkt der Wirksamkeit der Versetzung in den Ruhestand liegt, um 0,35% zu erhöhen. Die Erhöhung darf insgesamt 12,6% nicht überschreiten.
+(5) Abs. 2 ist nur auf Beamte anzuwenden, die nach dem 31. Dezember 1954 geboren sind.
 
 ## § 6
 <!-- {"label":"§ 6","id":"NOR40020565","since":"2000-10-01"} -->
@@ -248,7 +259,7 @@ so besteht der Anspruch nach Abs. 1 ohne Rücksicht auf die Dauer der ruhegenuss
 § 14a. Die dieses Bundesgesetz vollziehenden Stellen gelten für Zwecke der Bemessung einer Witwen- oder Witwerpension oder eines Witwen- oder Witwerversorgungsbezuges als Versicherungsträger im Sinne der §§ 321 und 460e ASVG.
 
 ## § 14b
-<!-- {"label":"§ 14b","id":"NOR40058613","since":"2004-07-01","amended_by":"BGBl. I Nr. 134/2004"} -->
+<!-- {"label":"§ 14b","id":"NOR40089200","since":"2005-01-01","amended_by":"BGBl. I Nr. 53/2007"} -->
 
 **Erhöhung des Witwen- und Witwerversorgungsbezuges**
 § 14b. (1) Erreicht die Summe aus Versorgungsbezug und sonstigem Einkommen (§ 14 Abs. 4) des überlebenden Ehegatten oder der überlebenden Ehegattin nicht den Betrag von 1.503,50 €, so ist, solange diese Voraussetzung zutrifft, der Versorgungsbezug soweit zu erhöhen, dass die Summe den genannten Betrag erreicht. Der Prozentsatz des so ermittelten Versorgungsbezuges darf jedoch 60 nicht überschreiten. An die Stelle des Betrages von 1.503,50 €
@@ -522,7 +533,7 @@ der sich gemäß § 4 ergebenden Ruhegenussberechnungsgrundlage des Beamten. § 
 (4) Aus berücksichtigungswürdigen Gründen kann die Rückzahlung gestundet werden. Von der Hereinbringung rückforderbarer Leistungen kann Abstand genommen werden, wenn die Hereinbringung eine besondere Härte bedeuten würde oder mit Kosten und Weiterungen verbunden wäre, die in keinem Verhältnis zum Rückforderungsbetrag stehen würden.
 
 ## § 37
-<!-- {"label":"§ 37","id":"NOR40067075","since":"2003-08-21","amended_by":"BGBl. I Nr. 80/2005"} -->
+<!-- {"label":"§ 37","id":"NOR40067078","since":"2005-01-01","amended_by":"BGBl. I Nr. 80/2005"} -->
 
 Auswirkung künftiger Änderungen pensionsrechtlicher Bestimmungen,
 des Gehaltes und der ruhegenussfähigen Zulagen
@@ -534,7 +545,7 @@ Die erstmalige Anpassung eines Ruhebezuges ist abweichend vom ersten Satz erst m
 (3) Der Anpassungsfaktor entspricht dem für das jeweilige Kalenderjahr gemäß § 108 Abs. 5 und § 108f ASVG festgesetzten Anpassungsfaktor.
 
 ## § 37a
-<!-- {"label":"§ 37a","id":"NOR40020630","since":"2000-10-01"} -->
+<!-- {"label":"§ 37a","id":"NOR40085566","since":"2006-12-23","amended_by":"BGBl. I Nr. 165/2006"} -->
 
 **Wertausgleich**
 § 37a. Wird Beziehern einer Pension nach dem ASVG ein Wertausgleich nach § 299a ASVG gewährt, so gebührt Beziehern einer wiederkehrenden Leistung nach diesem Bundesgesetz unter denselben Voraussetzungen zu denselben Terminen ein Wertausgleich in derselben Höhe.
@@ -645,7 +656,7 @@ Der Tod im Monat des Wirksamwerdens der Ruhestandsversetzung ist dem Tod im Dien
 (4) Im Einvernehmen mit dem Bundesministerium für Finanzen können auch andere als die in den Abs. 2 und 3 angeführten Zeiten, die vor dem Beginn der ruhegenussfähigen Bundesbahndienstzeit liegen und für die dienstliche Verwendung des Beamten von wesentlicher Bedeutung sind, als Ruhegenussvordienstzeiten angerechnet werden.
 
 ## § 47
-<!-- {"label":"§ 47","id":"NOR40020643","since":"2000-10-01"} -->
+<!-- {"label":"§ 47","id":"NOR40067086","since":"2005-01-01","amended_by":"BGBl. I Nr. 80/2005"} -->
 
 **Ausschluss der Anrechnung und Verzicht**
 § 47. (1) Die Anrechnung von Ruhegenussvordienstzeiten ist ausgeschlossen, wenn der Beamte auf die Anwartschaft auf Pensionsversorgung verzichtet hat.
@@ -972,7 +983,7 @@ zugrunde zu legen, sofern die Person, die die selbständige Erwerbstätigkeit au
 § 59. Die im § 56 Abs. 2 Z 3 angeführten Eurobeträge sind erstmals mit Wirkung ab 1. Jänner 2002 mit dem jeweiligen Anpassungsfaktor nach § 108f ASVG zu vervielfachen.
 
 ## § 60
-<!-- {"label":"§ 60","id":"NOR40067090","since":"2004-01-01","amended_by":"BGBl. I Nr. 80/2005"} -->
+<!-- {"label":"§ 60","id":"NOR40067092","since":"2005-01-01","amended_by":"BGBl. I Nr. 80/2005"} -->
 
 **Übergangsbestimmungen**
 § 60. (1) Die §§ 55 bis 59 und die Abs. 2 und 3 sind nur auf Pensionen anzuwenden, die nach dem 31. Dezember 2000 erstmals gebühren.
@@ -1074,8 +1085,51 @@ der Vollpension nicht überschreiten.
 (2) § 38 Abs. 1 lit. c in der am 31. Dezember 2003 geltenden Fassung ist auf vor dem 1. Jänner 2004 eingetretene Todesfälle weiterhin anzuwenden.
 
 ## § 66
-<!-- {"label":"§ 66","id":"NOR40058622","since":"2004-07-01","amended_by":"BGBl. I Nr. 134/2004"} -->
+<!-- {"label":"§ 66","id":"NOR40058623","since":"2005-01-01","amended_by":"BGBl. I Nr. 142/2004"} -->
 
-**Übergangsbestimmungen zur Novelle BGBl. I Nr. 134/2004**
-§ 66. (1) Die §§ 14 bis 14c in der Fassung dieser Novelle sind bei der Bemessung von Witwen- und Witwerversorgungsgenüssen, die ab 1. Juli 2004 gebühren, anzuwenden.
-(2) Bei der Bemessung von Witwen- und Witwerversorgungsgenüssen nach Todesfällen von Beamten und Beamtinnen, die im Zeitraum von 1. Juni 2004 bis 30. November 2004 eintreten, sind die §§ 14 bis 14c in der bis zum 30. Juni 2004 geltenden Fassung weiter anzuwenden, sofern ausschließlich Berechnungsgrundlagen nach § 14 Abs. 1 Z 2, Abs. 1a Z 2 oder Abs. 2, jeweils in der bis zum 30. Juni 2004 geltenden Fassung, heranzuziehen sind.
+**Abschnitt XII**
+**Sonderbestimmungen für nach dem 31. Dezember 1954 geborene Beamte**
+**Parallelrechnung**
+§ 66. (1) Abschnitt XIII gilt nur für Beamte, die nach dem 31. Dezember 1954 geboren sind und sich am 31. Dezember 2004 im Dienststand befinden.
+(2) Dem Beamten gebührt der nach den Bestimmungen dieses Bundesgesetzes bemessene Ruhebezug nur in dem Ausmaß, das dem Prozentausmaß nach § 7 bzw. § 64 Abs. 1 entspricht, das sich aus der vom Beamten bis zum 31. Dezember 2004 erworbenen ruhegenussfähigen Gesamtdienstzeit ergibt.
+(3) Neben dem Ruhebezug ist für den Beamten eine Pension unter Anwendung des APG zu bemessen. § 16 Abs. 5 APG ist dabei nicht anzuwenden. Die Pension nach dem APG gebührt in dem Ausmaß, das der Differenz des Prozentsatzes nach Abs. 2 auf 100% entspricht.
+(4) Nach § 9 zugerechnete Zeiten sind bei der Anwendung der Abs. 2, 3 und 6 nicht zu berücksichtigen. Bei angerechneten Zeiträumen ist jeweils die tatsächliche zeitliche Lagerung des angerechneten Zeitraums maßgebend.
+(5) Die Gesamtpension des Beamten setzt sich aus dem anteiligen Ruhebezug nach Abs. 2 und aus der anteiligen Pension nach Abs. 3 zusammen.
+(6) Eine Parallelrechnung ist nicht durchzuführen, wenn der Anteil der ab 1. Jänner 2005 erworbenen ruhegenussfähigen Gesamtdienstzeit an der gesamten ruhegenussfähigen Gesamtdienstzeit weniger als 5% oder weniger als 12 Monate beträgt. Der Ruhebezug ist in diesem Fall nach den Bestimmungen dieses Bundesgesetzes mit Ausnahme dieses Abschnitts zu bemessen.
+
+## § 68
+<!-- {"label":"§ 68","id":"NOR40058625","since":"2005-01-01","amended_by":"BGBl. I Nr. 142/2004"} -->
+
+Führung des Pensionskontos; Erhebung der Daten für die Zeit bis zum 31. Dezember 2004
+§ 68. (1) Die für die Zeit bis zum 31. Dezember 2004 für die Führung des Pensionskontos maßgebenden Daten sind von der ÖBB Dienstleistungs GmbH zu erheben und dem Beamten schriftlich mitzuteilen.
+(2) Der vor der Anstellung jeweils zuletzt zuständige Pensionsversicherungsträger stellt der ÖBB Dienstleistungs GmbH auf Anfrage die für die Führung des Pensionskontos maßgebenden Daten für die Zeit vor der Anstellung zur Verfügung.
+(3) Die Erhebung nach Abs. 1 hat so zeitgerecht zu erfolgen, dass die Richtigkeit und Vollständigkeit der Kontomitteilung nach § 69 gewährleistet ist.
+
+## § 69
+<!-- {"label":"§ 69","id":"NOR40058626","since":"2005-01-01","amended_by":"BGBl. I Nr. 142/2004"} -->
+
+**Kontomitteilung**
+§ 69. (1) Die ÖBB Dienstleistungs GmbH informiert ab dem Jahr 2007 jeden Beamten einmal jährlich über sein Pensionskonto (Kontomitteilung). Die Kontomitteilung enthält die bis zum 31. Dezember des jeweiligen Vorjahres relevanten Daten.
+(2) Die Kontomitteilung soll nach Möglichkeit automationsunterstützt erfolgen. Darüber hinaus ist nach Maßgabe der technischen Voraussetzungen dafür vorzusorgen, dass das Pensionskonto auch automationsunterstützt eingesehen werden kann.
+(3) Ergibt sich nachträglich, dass die in der Kontomitteilung enthaltenen Daten unrichtig waren, so sind diese unverzüglich richtig zu stellen und der Beamte darüber zu informieren.
+
+## § 70
+<!-- {"label":"§ 70","id":"NOR40058627","since":"2005-01-01","amended_by":"BGBl. I Nr. 142/2004"} -->
+
+**Anwendung dieses Bundesgesetzes auf die Gesamtpension**
+§ 70. (1) Der Pensionssicherungsbeitrag nach § 52 Abs. 3c und 4 des Bundesbahngesetzes 1992 ist nur vom anteiligen Ruhebezug nach § 66 Abs. 2 oder vom entsprechenden Teil des Versorgungsbezuges zu entrichten.
+(2) Der Witwen- und Witwerversorgungsbezug ergibt sich aus der Anwendung des nach § 14 Abs. 2 maßgebenden Prozentsatzes auf die Gesamtpension nach § 66 Abs. 5, die dem Beamten
+- 1. gebührte oder
+- 2. im Falle des Todes im Dienststand gebührt hätte, wenn er an seinem Todestag in den Ruhestand versetzt worden wäre.
+(3) Der Waisenversorgungsbezug beträgt für die Halbwaise 24% und für die Vollwaise 36% der Gesamtpension nach § 66 Abs. 5, die dem Beamten
+- 1. gebührte oder
+- 2. im Falle des Todes im Dienststand gebührt hätte, wenn er an seinem Todestag in den Ruhestand versetzt worden wäre.
+(4) Im Anwendungsbereich dieses Bundesgesetzes tritt die Gesamtpension nach § 66 Abs. 5 an die Stelle des Ruhebezuges. Das gilt nicht für Bestimmungen, die für die Bemessung des Ruhebezuges nach § 66 Abs. 2 maßgebend sind.
+
+## § 71
+<!-- {"label":"§ 71","id":"NOR40058628","since":"2005-01-01","amended_by":"BGBl. I Nr. 142/2004"} -->
+
+**Nachträgliche Anrechnung von Zeiten**
+§ 71. (1) Auf Antrag des Beamten sind Ruhegenussvordienstzeiten nachträglich anzurechnen, die er gemäß § 47 von der Anrechnung ausgeschlossen hat. Der für die Anrechnung dieser Zeiten nach § 49 zu entrichtende besondere Pensionsbeitrag ist mit jenem auf drei Kommastellen gerundeten Faktor zu vervielfachen, um den sich das Gehalt der Gehaltsstufe 2 der Dienstklasse V eines Beamten der Allgemeinen Verwaltung einschließlich einer allfälligen Teuerungszulage seit dem Tag, an dem das Dienstverhältnis des Beamten begonnen hat, bis zum Tag der Antragstellung erhöht hat.
+(2) Wurden Versicherungszeiten durch Leistung eines Erstattungsbetrages nach den jeweils anzuwendenden sozialversicherungsrechtlichen Bestimmungen entfertigt, so kann der Beamte für die Berücksichtigung dieser entfertigten Monate als Versicherungszeit im Sinne des § 3 APG den seinerzeit empfangenen Erstattungsbetrag als besonderen Pensionsbeitrag an den Bund leisten. Der Erstattungsbetrag ist mit jenem auf drei Kommastellen gerundeten Faktor zu vervielfachen, um den sich das Gehalt der Gehaltsstufe 2 der Dienstklasse V eines Beamten der Allgemeinen Verwaltung einschließlich einer allfälligen Teuerungszulage seit dem Monat der Auszahlung des Erstattungsbetrages an den Beamten bis zum Datum des Antrages auf nachträgliche Entrichtung eines besonderen Pensionsbeitrages oder Erstattungsbetrages erhöht hat. Der Nachweis über die Anzahl der entfertigten Monate ist vom Beamten zu erbringen und der Monat der Auszahlung des Erstattungsbetrages von ihm glaubhaft zu machen.
+(3) Die nach Abs. 1 und 2 angerechneten Zeiten sind für die Voraussetzungen des Anspruchs auf Versetzung in den Ruhestand (der Ruhestandsversetzung von Dienstes wegen) nach § 2 und § 2a nicht zu berücksichtigen.
