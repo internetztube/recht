@@ -56,10 +56,10 @@ Allgemeine Bestimmungen.
 (2) Die Strafe richtet sich nach dem zur Zeit der Tat geltenden Recht, es sei denn, daß das zur Zeit der Entscheidung erster Instanz geltende Recht in seiner Gesamtauswirkung für den Täter günstiger wäre.
 
 ## Art. 1 § 5
-<!-- {"label":"Art. 1 § 5","id":"NOR12057360","since":"1999-01-13","amended_by":"BGBl. I Nr. 28/1999"} -->
+<!-- {"label":"Art. 1 § 5","id":"NOR40047368","since":"2004-05-01","amended_by":"BGBl. I Nr. 124/2003"} -->
 
 § 5. (1) Ein Finanzvergehen ist nur strafbar, wenn es im Inland begangen worden ist.
-(2) Ein Finanzvergehen ist im Inland begangen, wenn der Täter im Inland gehandelt hat oder hätte handeln sollen oder wenn der dem Tatbild entsprechende Erfolg im Inland eingetreten ist oder nach der Vorstellung des Täters hätte eintreten sollen. Wird das Finanzvergehen nicht im Inland, aber im Zollgebiet der Europäischen Union begangen und im Inland entdeckt oder wird es von einem österreichischen Staatsangehörigen im Ausland begangen oder wird es gegenüber einem auf Grund eines zwischenstaatlichen Vertrages im Ausland einschreitenden Organ einer Abgabenbehörde oder der Zollwache begangen, so gilt es als im Inland begangen.
+(2) Ein Finanzvergehen ist im Inland begangen, wenn der Täter im Inland gehandelt hat oder hätte handeln sollen oder wenn der dem Tatbild entsprechende Erfolg im Inland eingetreten ist oder nach der Vorstellung des Täters hätte eintreten sollen. Wird das Finanzvergehen nicht im Inland, aber im Zollgebiet der Europäischen Union begangen und im Inland entdeckt oder wird es von einem österreichischen Staatsangehörigen im Ausland begangen oder wird es gegenüber einem auf Grund eines zwischenstaatlichen Vertrages im Ausland einschreitenden Organ einer Abgabenbehörde begangen, so gilt es als im Inland begangen.
 (3) Niemand darf wegen eines Finanzvergehens an einen fremden Staat ausgeliefert werden, und eine von einer ausländischen Behörde wegen eines solchen Vergehens verhängte Strafe darf im Inland nicht vollstreckt werden, es sei denn, daß in zwischenstaatlichen Verträgen ausdrücklich anderes vorgesehen ist.
 
 ## Art. 1 § 6
@@ -554,7 +554,7 @@ Allgemeine Bestimmungen.
 (4) (Anm.: Aufgehoben durch Art. I Z 24 lit. b BG, BGBl. Nr. 335/1975)
 
 ## Art. 1 § 58
-<!-- {"label":"Art. 1 § 58","id":"NOR40047370","since":"2004-01-01","amended_by":"BGBl. I Nr. 124/2003"} -->
+<!-- {"label":"Art. 1 § 58","id":"NOR40047371","since":"2004-05-01","amended_by":"BGBl. I Nr. 124/2003"} -->
 
 II. Hauptstück.
 Behörden des verwaltungsbehördlichen Finanzstrafverfahrens.
@@ -644,7 +644,7 @@ beim Finanzamt Feldkirch als Organ sämtlicher Finanzämter des Landes Vorarlber
 (3) Die Bestellung gemäß Abs. 1 erster und zweiter Satz gilt jeweils für die Dauer von sechs Jahren. Eine Wiederbestellung ist zulässig. Die infolge Ablaufes der Amtsdauer ausscheidenden Senatsmitglieder haben bis zur Wiederbesetzung der Stellen im Amt zu bleiben.
 
 ## Art. 1 § 68
-<!-- {"label":"Art. 1 § 68","id":"NOR40032071","since":"2003-01-01","amended_by":"BGBl. I Nr. 97/2002"} -->
+<!-- {"label":"Art. 1 § 68","id":"NOR40047376","since":"2004-05-01","amended_by":"BGBl. I Nr. 124/2003"} -->
 
 § 68. (1) Vor Ablauf jedes Jahres sind für die Dauer des nächsten Jahres unter Berücksichtigung des voraussichtlichen Bedarfes die Anzahl der Spruchsenate und der Berufungssenate, deren Vorsitzende und die übrigen Mitglieder sowie die Reihenfolge, in der diese im Falle der Verhinderung des zunächst berufenen Senatsmitgliedes einzutreten haben, zu bestimmen. Jedes Mitglied kann auch mehreren Senaten angehören.
 (2) Bei der Einrichtung der Spruchsenate und der Berufungssenate ist jeweils vorzusehen
@@ -652,7 +652,7 @@ beim Finanzamt Feldkirch als Organ sämtlicher Finanzämter des Landes Vorarlber
 - b) mindestens ein Senat, dessen Laienbeisitzer von gesetzlichen Berufsvertretungen unselbständiger Berufe entsendet sind.
 (3) Die Geschäfte sind für jedes Jahr im Voraus unter die Senate so zu verteilen, dass die Durchführung des Verfahrens und die Fällung der Entscheidung bei selbständig berufstätigen Beschuldigten einem nach Abs. 2 lit. a zusammengesetzten Senat oder dessen Mitglied und bei unselbständig berufstätigen Beschuldigten einem nach Abs. 2 lit. b zusammengesetzten Senat oder dessen Mitglied obliegt. Wird gegen einen Beschuldigten, der beiden oder keiner der vorgenannten Berufsgruppen angehört, oder wird im selben Verfahren gegen mehrere Beschuldigte verhandelt, die verschiedenen der vorgenannten Berufsgruppen angehören, so obliegt die Führung des Verfahrens einem nach Abs. 2 lit. a zusammengesetzten Senat; gleiches gilt, wenn gegen ein Mitglied eines zur gesetzlichen Vertretung berufenen Organs einer juristischen Person (§ 36 Abs. 3 Z 1 des Arbeitsverfassungsgesetzes, BGBl. Nr. 22/1974) oder gegen einen leitenden Angestellten (§ 36 Abs. 2 Z 2 des Arbeitsverfassungsgesetzes) wegen eines im Rahmen dieser Funktion begangenen Finanzvergehens verhandelt wird.
 (4) Soweit dies für den ordentlichen Geschäftsgang erforderlich ist, kann die Zusammensetzung der Senate und deren Geschäftsverteilung für den Rest des Jahres geändert werden, wenn Veränderungen im Stand der Senatsmitglieder eingetreten sind oder wenn dies wegen Überlastung eines Senates oder einzelner Mitglieder notwendig ist.
-(5) Die Zusammensetzung der Spruchsenate und deren Geschäftsverteilung hat die Finanzlandesdirektion für die in ihrem Bereich bestehenden Senate zu bestimmen, die Zusammensetzung der Berufungssenate und deren Geschäftsverteilung der unabhängige Finanzsenat.
+(5) Die Zusammensetzung der Spruchsenate und deren Geschäftsverteilung hat der Vorstand der Finanzstrafbehörde erster Instanz, bei der die Spruchsenate eingerichtet sind, zu bestimmen, die Zusammensetzung der Berufungssenate und deren Geschäftsverteilung der unabhängige Finanzsenat.
 
 ## Art. 1 § 69
 <!-- {"label":"Art. 1 § 69","id":"NOR12043100","since":"1976-01-01","amended_by":"BGBl. Nr. 335/1975"} -->
@@ -660,15 +660,15 @@ beim Finanzamt Feldkirch als Organ sämtlicher Finanzämter des Landes Vorarlber
 § 69. Die Zusammensetzung der Senate und deren Geschäftsverteilung sind durch Anschlag an der Amtstafel der Behörde, bei der der Senat eingerichtet ist (§ 65), zu veröffentlichen.
 
 ## Art. 1 § 70
-<!-- {"label":"Art. 1 § 70","id":"NOR40032072","since":"2003-01-01","amended_by":"BGBl. I Nr. 97/2002"} -->
+<!-- {"label":"Art. 1 § 70","id":"NOR40047377","since":"2004-05-01","amended_by":"BGBl. I Nr. 124/2003"} -->
 
-§ 70. (1) Die Tätigkeit der Richter in den Spruchsenaten stellt eine Nebentätigkeit im Sinne der dienstrechtlichen Vorschriften dar; hiefür gebührt den Richtern eine angemessene Vergütung. Die Bemessung der Vergütung obliegt den Finanzlandesdirektionen für die in ihrem Bereich bestehenden Senate. Gegen die Bemessung der Vergütung ist nach Maßgabe der dienstrechtlichen Vorschriften die Berufung an das Bundesministerium für Finanzen zulässig.
-(2) Die Laienbeisitzer haben Anspruch auf Vergütung der Reise(Fahrt)auslagen und der Aufenthaltskosten, die ihnen durch ihre Tätigkeit in den Spruchsenaten und in den Berufungssenaten erwachsen. Sie haben ferner Anspruch auf Entschädigung für die durch diese Tätigkeit verursachte Zeitversäumnis. Hinsichtlich der Höhe der Vergütungen und Entschädigungen und hinsichtlich der Voraussetzungen, unter denen sie zu leisten sind, sind die für Schöffen im gerichtlichen Strafverfahren geltenden Bestimmungen anzuwenden. Die Bemessung der Vergütung obliegt den Finanzlandesdirektionen für die in ihrem Bereich bestehenden Spruchsenate und dem unabhängigen Finanzsenat für die Berufungssenate.
+§ 70. (1) Die Tätigkeit der Richter in den Spruchsenaten stellt eine Nebentätigkeit im Sinne der dienstrechtlichen Vorschriften dar; hiefür gebührt den Richtern eine angemessene Vergütung. Die Bemessung der Vergütung obliegt den Finanzämtern und den Zollämtern für die bei ihnen eingerichteten Senate. Gegen die Bemessung der Vergütung ist nach Maßgabe der dienstrechtlichen Vorschriften die Berufung an das Bundesministerium für Finanzen zulässig.
+(2) Die Laienbeisitzer haben Anspruch auf Vergütung der Reise(Fahrt)auslagen und der Aufenthaltskosten, die ihnen durch ihre Tätigkeit in den Spruchsenaten und in den Berufungssenaten erwachsen. Sie haben ferner Anspruch auf Entschädigung für die durch diese Tätigkeit verursachte Zeitversäumnis. Hinsichtlich der Höhe der Vergütungen und Entschädigungen und hinsichtlich der Voraussetzungen, unter denen sie zu leisten sind, sind die für Schöffen im gerichtlichen Strafverfahren geltenden Bestimmungen anzuwenden. Die Bemessung der Vergütung obliegt den Finanzämtern und den Zollämtern für die bei ihnen eingerichteten Spruchsenate und dem unabhängigen Finanzsenat für die Berufungssenate.
 
 ## Art. 1 § 71
-<!-- {"label":"Art. 1 § 71","id":"NOR40032073","since":"2003-01-01","amended_by":"BGBl. I Nr. 97/2002"} -->
+<!-- {"label":"Art. 1 § 71","id":"NOR40047378","since":"2004-05-01","amended_by":"BGBl. I Nr. 124/2003"} -->
 
-§ 71. Die Angelobung der Mitglieder der Spruchsenate und der Berufungssenate ist nach den Angelobungsbestimmungen des Bundesgesetzes über den unabhängigen Finanzsenat vorzunehmen. Die Angelobung der Mitglieder der Spruchsenate obliegt jedoch dem Präsidenten der Finanzlandesdirektion für die in deren Bereich bestehenden Senate.
+§ 71. Die Angelobung der Mitglieder der Spruchsenate und der Berufungssenate ist nach den Angelobungsbestimmungen des Bundesgesetzes über den unabhängigen Finanzsenat vorzunehmen. Die Angelobung der Mitglieder der Spruchsenate obliegt jedoch dem Vorstand der Finanzstrafbehörde erster Instanz, bei der der Senat eingerichtet ist.
 
 ## Art. 1 § 72
 <!-- {"label":"Art. 1 § 72","id":"NOR12043103","since":"1986-01-01","amended_by":"BGBl. Nr. 571/1985"} -->
@@ -774,7 +774,7 @@ Aufdeckung und Verfolgung der Finanzvergehen.
 (3) Der Vernehmung ist ein Dolmetscher beizuziehen, wenn der Beschuldigte oder ein Nebenbeteiligter der Verhandlungssprache nicht hinreichend kundig, gehörlos oder hochgradig hörbehindert ist.
 
 ## Art. 1 § 85
-<!-- {"label":"Art. 1 § 85","id":"NOR12043116","since":"1986-01-01","amended_by":"BGBl. Nr. 571/1985"} -->
+<!-- {"label":"Art. 1 § 85","id":"NOR40047379","since":"2004-05-01","amended_by":"BGBl. I Nr. 124/2003"} -->
 
 B. Festnahme, Vorführung, vorläufige Verwahrung und
 Untersuchungshaft.
@@ -783,7 +783,7 @@ Untersuchungshaft.
 - b) wenn er flüchtig ist oder sich verborgen hält oder wenn auf Grund bestimmter Tatsachen die Gefahr besteht, er werde wegen der Größe der ihm mutmaßlich bevorstehenden Strafe oder aus anderen Gründen flüchten oder sich verborgen halten;
 - c) wenn er andere an der Tat Beteiligte, Hehler, Zeugen oder Sachverständige zu beeinflussen, die Spuren der Tat zu beseitigen oder sonst die Ermittlung der Wahrheit zu erschweren versucht hat oder wenn auf Grund bestimmter Tatsachen die Gefahr besteht, er werde dies versuchen; oder
 - d) wenn auf Grund bestimmter Tatsachen anzunehmen ist, er werde das ihm angelastete versuchte Finanzvergehen ausführen oder in unmittelbarer Folge ein weiteres gleichartiges Finanzvergehen begehen.
-(2) Die Anordnung der Festnahme bedarf eines Bescheides des Vorsitzenden des Spruchsenates, dem gemäß § 58 Abs. 2 unter den dort vorgesehenen Voraussetzungen die Durchführung der mündlichen Verhandlung und die Fällung des Erkenntnisses obliegen würde. Auf Grund dieser Anordnung sind die hiefür vom Präsidenten der Finanzlandesdirektion bestellten Organe der Finanzämter sowie die Organe der Zollämter, der Zollwache und des öffentlichen Sicherheitsdienstes zur Festnahme der verdächtigen Person befugt. Der Bescheid muß sogleich bei der Festnahme oder doch innerhalb der nächsten 24 Stunden dem Festgenommenen zugestellt werden.
+(2) Die Anordnung der Festnahme bedarf eines Bescheides des Vorsitzenden des Spruchsenates, dem gemäß § 58 Abs. 2 unter den dort vorgesehenen Voraussetzungen die Durchführung der mündlichen Verhandlung und die Fällung des Erkenntnisses obliegen würde. Auf Grund dieser Anordnung sind die hiefür vom Vorstand des Finanzamtes bestellten Organe sowie die Organe der Zollämter und des öffentlichen Sicherheitsdienstes zur Festnahme der verdächtigen Person befugt. Der Bescheid muß sogleich bei der Festnahme oder doch innerhalb der nächsten 24 Stunden dem Festgenommenen zugestellt werden.
 (3) Ausnahmsweise kann die Festnahme durch die im Abs. 2 genannten Organe auch ohne schriftliche Anordnung vorgenommen werden
 - a) in den Fällen des Abs. 1 lit. a sowie
 - b) in den Fällen des Abs. 1 lit. b bis d, wenn die Einholung der schriftlichen Anordnung wegen Gefahr im Verzug nicht tunlich ist.
@@ -835,11 +835,11 @@ Die Anwendung gelinderer Mittel ist aufzuheben, sobald ihre Voraussetzungen nich
 - d) wenn der Vollzug einer verhängten Freiheitsstrafe begonnen hat.
 
 ## Art. 1 § 89
-<!-- {"label":"Art. 1 § 89","id":"NOR12052114","since":"1994-01-01","amended_by":"BGBl. Nr. 532/1993"} -->
+<!-- {"label":"Art. 1 § 89","id":"NOR40047380","since":"2004-05-01","amended_by":"BGBl. I Nr. 124/2003"} -->
 
 C. Beschlagnahme.
 § 89. (1) Die Finanzstrafbehörde hat mit Bescheid die Beschlagnahme von verfallsbedrohten Gegenständen und von Gegenständen, die als Beweismittel in Betracht kommen, anzuordnen, wenn dies zur Sicherung des Verfalls oder zur Beweissicherung geboten ist. Der Bescheid ist dem anwesenden Inhaber des in Beschlag zu nehmenden Gegenstandes bei der Beschlagnahme zuzustellen; ist der Inhaber nicht anwesend, so ist der Bescheid nach § 23 des Zustellgesetzes zu hinterlegen.
-(2) Bei Gefahr im Verzug sind neben den Organen der Finanzstrafbehörden auch die Organe der Abgabenbehörden, der Zollwache und des öffentlichen Sicherheitsdienstes berechtigt, die im Abs. 1 bezeichneten Gegenstände auch dann in Beschlag zu nehmen, wenn eine Anordnung der Finanzstrafbehörde nicht vorliegt. In diesem Fall sind dem anwesenden Inhaber die Gründe für die Beschlagnahme und für die Annahme von Gefahr im Verzug mündlich bekanntzugeben und in einer Niederschrift festzuhalten. Die beschlagnahmten Gegenstände sind, falls nicht nach § 90 Abs. 1 zweiter Satz vorgegangen wird, der zuständigen Finanzstrafbehörde abzuführen.
+(2) Bei Gefahr im Verzug sind neben den Organen der Finanzstrafbehörden auch die Organe der Abgabenbehörden und des öffentlichen Sicherheitsdienstes berechtigt, die im Abs. 1 bezeichneten Gegenstände auch dann in Beschlag zu nehmen, wenn eine Anordnung der Finanzstrafbehörde nicht vorliegt. In diesem Fall sind dem anwesenden Inhaber die Gründe für die Beschlagnahme und für die Annahme von Gefahr im Verzug mündlich bekanntzugeben und in einer Niederschrift festzuhalten. Die beschlagnahmten Gegenstände sind, falls nicht nach § 90 Abs. 1 zweiter Satz vorgegangen wird, der zuständigen Finanzstrafbehörde abzuführen.
 (3) Beweismittel, auf die sich eine gesetzlich anerkannte Pflicht zur Verschwiegenheit erstreckt, unterliegen bei dem zur Verschwiegenheit Verpflichteten der Beschlagnahme nur,
 - a) soweit begründeter Verdacht besteht, daß dieser selbst Beteiligter, Hehler oder Begünstigender in bezug auf das Finanzvergehen ist, oder
 - b) wenn es sich um Bücher oder Aufzeichnungen nach den §§ 124 bis 130 BAO oder um dazugehörende Belege oder um solche Gegenstände, welche zur Begehung des Finanzvergehens bestimmt waren oder diese erleichtert haben oder die aus dem Finanzvergehen herrühren, handelt.
@@ -896,9 +896,9 @@ C. Beschlagnahme.
 (5) Wird die Öffnung der zu durchsuchenden Räume oder Behältnisse verweigert, so kann sie das mit der Durchsuchung befaßte Organ entweder selbst öffnen oder aber die Öffnung durch andere Personen veranlassen.
 
 ## Art. 1 § 95
-<!-- {"label":"Art. 1 § 95","id":"NOR12043125","since":"1986-01-01","amended_by":"BGBl. Nr. 571/1985"} -->
+<!-- {"label":"Art. 1 § 95","id":"NOR40047381","since":"2004-05-01","amended_by":"BGBl. I Nr. 124/2003"} -->
 
-§ 95. Zur Personendurchsuchung ist die zu durchsuchende Person auf ihr Verlangen der Finanzstrafbehörde erster Instanz, dem nächsten Finanzamt (Zollamt, Zollwachabteilung) oder der nächsten Sicherheitsdienststelle vorzuführen. Diese Vorführung hat stets einzutreten, wenn die Herausgabe der am Körper oder in der Kleidung verborgenen Gegenstände oder die Vornahme der Durchsuchung am Betretungsort untunlich erscheint. Personen dürfen nur von Personen desselben Geschlechts und nicht im Beisein von Personen des anderen Geschlechts durchsucht werden § 94 Abs. 2 gilt sinngemäß.
+§ 95. Zur Personendurchsuchung ist die zu durchsuchende Person auf ihr Verlangen der Finanzstrafbehörde erster Instanz, dem nächsten Finanzamt (Zollamt) oder der nächsten Sicherheitsdienststelle vorzuführen. Diese Vorführung hat stets einzutreten, wenn die Herausgabe der am Körper oder in der Kleidung verborgenen Gegenstände oder die Vornahme der Durchsuchung am Betretungsort untunlich erscheint. Personen dürfen nur von Personen desselben Geschlechts und nicht im Beisein von Personen des anderen Geschlechts durchsucht werden § 94 Abs. 2 gilt sinngemäß.
 
 ## Art. 1 § 96
 <!-- {"label":"Art. 1 § 96","id":"NOR12043126","since":"1986-01-01","amended_by":"BGBl. Nr. 571/1985"} -->
@@ -906,10 +906,10 @@ C. Beschlagnahme.
 § 96. Werden die gesuchten Beweismittel vorgefunden, so sind sie zu beschlagnahmen, ohne daß es hiezu einer besonderen Anordnung bedarf. Andere Beweismittel, die auf die Begehung eines Finanzvergehens schließen lassen, sind nur dann in Beschlag zu nehmen, wenn Gefahr im Verzug ist. Im übrigen sind die für Beschlagnahmen geltenden Bestimmungen anzuwenden.
 
 ## Art. 1 § 97
-<!-- {"label":"Art. 1 § 97","id":"NOR12043127","since":"1976-01-01","amended_by":"BGBl. Nr. 335/1975"} -->
+<!-- {"label":"Art. 1 § 97","id":"NOR40047382","since":"2004-05-01","amended_by":"BGBl. I Nr. 124/2003"} -->
 
-E. Gemeinsame Bestimmungen.
-§ 97. Die den Organen der Zollämter und der Zollwache zur Ausübung ihres Dienstes in den Zollvorschriften eingeräumten Befugnisse bleiben unberührt.
+**E. Gemeinsame Bestimmungen.**
+§ 97. Die den Organen der Zollämter zur Ausübung ihres Dienstes in den Zollvorschriften eingeräumten Befugnisse bleiben unberührt.
 
 ## Art. 1 § 98
 <!-- {"label":"Art. 1 § 98","id":"NOR12043128","since":"1986-01-01","amended_by":"BGBl. Nr. 571/1985"} -->
@@ -1284,7 +1284,7 @@ Die Öffentlichkeit ist auszuschließen:
 (5) Ist ein Einspruch nicht mehr zulässig, so hat die Strafverfügung die Wirkung eines rechtskräftigen Erkenntnisses.
 
 ## Art. 1 § 146
-<!-- {"label":"Art. 1 § 146","id":"NOR40024970","since":"2002-01-01","amended_by":"BGBl. I Nr. 144/2001"} -->
+<!-- {"label":"Art. 1 § 146","id":"NOR40051393","since":"2004-05-01","amended_by":"BGBl. I Nr. 26/2004"} -->
 
 § 146. (1) Unter der Voraussetzung des § 58 Abs. 1 lit. g können die Zollämter bei geringfügigen Finanzvergehen auf Grund eines Geständnisses durch Strafverfügung Geldstrafen nach Maßgabe der Strafsätze der §§ 33 bis 37, 44 bis 46 und 51, jedoch nur bis zu einem Höchstausmaß von 1 450 Euro verhängen und, soweit dies in den §§ 35, 37, 44 und 46 vorgesehen ist, den Verfall aussprechen (vereinfachte Strafverfügung). Gegen diese Strafverfügung ist ein Einspruch unzulässig. Eine solche Strafverfügung darf nur erlassen werden, wenn sich der Beschuldigte nach Bekanntgabe der in Aussicht genommenen Strafe und nach Belehrung, daß ein Einspruch unzulässig sei, mit der Erlassung der vereinfachten Strafverfügung einverstanden erklärt. Kosten des Strafverfahrens sind nicht zu ersetzen.
 (2) Als geringfügige Finanzvergehen gelten:
@@ -1577,11 +1577,11 @@ und die Kenntnis dieser Umstände allein oder in Verbindung mit dem sonstigen Er
 (2) Einem jugendlichen Beschuldigten ist von Amts wegen ein Verteidiger zu bestellen, wenn sein gesetzlicher Vertreter an der strafbaren Tat beteiligt ist oder wenn es wegen der geringeren geistigen Entwicklung des Beschuldigten notwendig oder zweckmäßig ist und die Verteidigung durch den gesetzlichen Vertreter aus irgend einem Grund nicht Platz greifen kann. Dieser Verteidiger hat die Rechte des gesetzlichen Vertreters. Als Verteidiger kann ein Beamter der Finanzstrafbehörde erster Instanz oder eine andere geeignete Person bestellt werden.
 
 ## Art. 1 § 181
-<!-- {"label":"Art. 1 § 181","id":"NOR12049671","since":"1989-01-01","amended_by":"BGBl. Nr. 599/1988"} -->
+<!-- {"label":"Art. 1 § 181","id":"NOR40047383","since":"2004-05-01","amended_by":"BGBl. I Nr. 124/2003"} -->
 
-(1) Bei Jugendlichen ist die Untersuchungshaft nur zulässig, wenn ihr Zweck nicht durch andere Maßnahmen, insbesondere familienrechtlicher oder jugendwohlfahrtsrechtlicher Art, erreicht werden kann. Überdies darf die Untersuchungshaft nur dann verhängt werden, wenn die mit ihr verbundenen Nachteile für die Persönlichkeitsentwicklung und für das Fortkommen des Jugendlichen nicht außer Verhältnis zur Bedeutung der Tat und zu der zu erwartenden Strafe stehen.
+§ 181. (1) Bei Jugendlichen ist die Untersuchungshaft nur zulässig, wenn ihr Zweck nicht durch andere Maßnahmen, insbesondere familienrechtlicher oder jugendwohlfahrtsrechtlicher Art, erreicht werden kann. Überdies darf die Untersuchungshaft nur dann verhängt werden, wenn die mit ihr verbundenen Nachteile für die Persönlichkeitsentwicklung und für das Fortkommen des Jugendlichen nicht außer Verhältnis zur Bedeutung der Tat und zu der zu erwartenden Strafe stehen.
 (2) Wird die Untersuchungshaft verhängt, so ist sie möglichst abgesondert von Häftlingen der polizeilichen und gerichtlichen Strafrechtspflege und von Erwachsenen zu vollziehen. Der Jugendliche ist während der Untersuchungshaft zu beschäftigen.
-(3) Der Befragung eines angehaltenen Jugendlichen zur Sache durch Organe der Finanz- oder Zollämter, der Zollwache oder des öffentlichen Sicherheitsdienstes und seiner förmlichen Vernehmung durch die Finanzstrafbehörde ist auf Verlangen des Jugendlichen sein gesetzlicher Vertreter, ein Erziehungsberechtigter oder ein Vertreter des Jugendwohlfahrtsträgers, der Jugendgerichtshilfe oder der Bewährungshilfe beizuziehen, sofern damit keine unangemessene Verlängerung der Anhaltung verbunden wäre. Über das Recht auf Beiziehung ist der Jugendliche zu belehren, nachdem er festgenommen worden ist.
+(3) Der Befragung eines angehaltenen Jugendlichen zur Sache durch Organe der Finanz- oder Zollämter oder des öffentlichen Sicherheitsdienstes und seiner förmlichen Vernehmung durch die Finanzstrafbehörde ist auf Verlangen des Jugendlichen sein gesetzlicher Vertreter, ein Erziehungsberechtigter oder ein Vertreter des Jugendwohlfahrtsträgers, der Jugendgerichtshilfe oder der Bewährungshilfe beizuziehen, sofern damit keine unangemessene Verlängerung der Anhaltung verbunden wäre. Über das Recht auf Beiziehung ist der Jugendliche zu belehren, nachdem er festgenommen worden ist.
 
 ## Art. 1 § 182
 <!-- {"label":"Art. 1 § 182","id":"NOR12043212","since":"1976-01-01","amended_by":"BGBl. Nr. 335/1975"} -->
@@ -1755,7 +1755,7 @@ Zu den §§ 9 und 10.
 § 196a. Die Führung von Vorerhebungen und Voruntersuchungen wegen Finanzvergehen, deren Ahndung dem Gericht zusteht, obliegt den Gerichtshöfen erster Instanz. Die Hauptverhandlung und Urteilsfällung obliegt dem Schöffengericht.
 
 ## Art. 1 § 197
-<!-- {"label":"Art. 1 § 197","id":"NOR12054032","since":"1995-01-01","amended_by":"BGBl. Nr. 681/1994"} -->
+<!-- {"label":"Art. 1 § 197","id":"NOR40047384","since":"2004-05-01"} -->
 
 Zu den §§ 24 und 26.
 § 197. (1) Die Gerichte und die Staatsanwaltschaften können bei der Verfolgung der Finanzvergehen die Hilfe der Finanzstrafbehörden, der Zollämter, der Zollwache und ihrer Organe in Anspruch nehmen. Der Hilfe der Sicherheitsbehörden und ihrer Organe dürfen sich die Gerichte und Staatsanwaltschaften nur bedienen, wenn die Finanzstrafbehörden, die Zollämter, die Zollwache oder ihre Organe nicht rechtzeitig zu erreichen sind; sie können sich aber der Sicherheitsbehörden und ihrer Organe stets bedienen, wenn das aufzuklärende Finanzvergehen zugleich auch den Tatbestand einer gerichtlich strafbaren Handlung erfüllt, die kein Finanzvergehen ist.
@@ -1998,11 +1998,11 @@ Zum XX. Hauptstück.
 § 226. Werden neue Tatsachen und Beweismittel, die gegen die gerichtliche Zuständigkeit sprechen, während eines Rechtsmittelverfahrens beigebracht, so entscheidet das Rechtsmittelgericht endgültig, ob die gerichtliche Zuständigkeit zur Ahndung des Finanzvergehens gegeben sei.
 
 ## Art. 1 § 227
-<!-- {"label":"Art. 1 § 227","id":"NOR12043259","since":"1976-01-01","amended_by":"BGBl. Nr. 335/1975"} -->
+<!-- {"label":"Art. 1 § 227","id":"NOR40047385","since":"2004-05-01","amended_by":"BGBl. I Nr. 124/2003"} -->
 
-Zu § 381.
+**Zu § 381.**
 § 227. (1) Zu den Kosten des Strafverfahrens gehören auch die Auslagen, die der Finanzstrafbehörde als Privatbeteiligtem oder Ankläger an Stelle des Staatsanwaltes erwachsen; sie fallen nicht unter die Pauschalkosten.
-(2) Die Kosten, die den Finanzstrafbehörden, den Zollämtern, ihren Organen und der Zollwache im Dienste der Strafjustiz erwachsen, sind bei der Bestimmung des Pauschalkostenbeitrages zu berücksichtigen, soweit sie nicht nach § 381 Abs. 1, Z. 3, 4 oder 5 StPO. besonders zu ersetzen sind.
+(2) Die Kosten, die den Finanzstrafbehörden, den Zollämtern und ihren Organen im Dienste der Strafjustiz erwachsen, sind bei der Bestimmung des Pauschalkostenbeitrages zu berücksichtigen, soweit sie nicht nach § 381 Abs. 1, Z 3, 4 oder 5 StPO. besonders zu ersetzen sind.
 (3) Der Finanzverwaltung werden nur Barauslagen und außerdem die Kosten erstattet, die der Finanzprokuratur nach § 5 des Prokuraturgesetzes, StGBl. Nr. 172/1945, gebühren.
 
 ## Art. 1 § 228
