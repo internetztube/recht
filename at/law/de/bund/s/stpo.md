@@ -1246,6 +1246,12 @@ Nimmt der Staatsanwalt später die vorbehaltene Verfolgung wieder auf, so ist ei
 (4) Nach Beendigung der Überwachung ist dem Rechtsschutzbeauftragten der Bericht nach § 149f Abs. 2 zu übermitteln und ihm Gelegenheit zu geben, die gesamte Aufnahme anzusehen und anzuhören sowie die hergestellten Bilder und schriftlichen Aufzeichnungen einzusehen, bevor diese zum Akt genommen werden (§ 149m Abs. 2). Er ist ferner berechtigt, die Vernichtung von Bildern und Teilen der schriftlichen Aufzeichnungen (§ 149g Abs. 6) zu beantragen und sich von der ordnungsgemäßen Vernichtung von Aufnahmen und Aufzeichnungen zu überzeugen. Das gleiche gilt für die ordnungsgemäße Löschung von Daten, die in einen Datenabgleich einbezogen oder durch ihn gewonnen wurden. Beabsichtigt der Untersuchungsrichter, einem solchen Antrag des Rechtsschutzbeauftragten nicht nachzukommen, so hat er unverzüglich die Entscheidung der Ratskammer einzuholen.
 (5) Bis zum 31. März eines jeden Jahres hat der Rechtsschutzbeauftragte dem Bundesminister für Justiz einen Bericht über seine Tätigkeit und seine Wahrnehmungen zur Anwendung der Bestimmungen über die optische und akustische Überwachung nach § 149d Abs. 1 Z 3 sowie über den automationsunterstützten Datenabgleich im vorangegangenen Jahr zu übermitteln.
 
+## § 149p
+<!-- {"label":"§ 149p","id":"NOR12039420","since":"1998-01-01"} -->
+
+**X. Schadenersatz**
+§ 149p. Der Bund haftet für vermögensrechtliche Nachteile, die durch den Einsatz technischer Mittel zur Bild- oder Tonübertragung und zur Bild- oder Tonaufnahme, insbesondere durch das Eindringen in eine Wohnung oder sonstige zum Hauswesen gehörige Räumlichkeiten oder die sonstigen Vorkehrungen für die Durchführung einer Überwachung nach § 149d Abs. 1 oder 2, oder durch einen automationsunterstützten Datenabgleich entstanden sind. Der Ersatzanspruch ist ausgeschlossen, wenn der Geschädigte die Anordnung des Einsatzes technischer Mittel oder des automationsunterstützten Datenabgleichs vorsätzlich herbeigeführt hat. Weitergehende Ansprüche bleiben unberührt. Auf das Verfahren ist das Amtshaftungsgesetz, BGBl. Nr. 20/1949, anzuwenden.
+
 ## § 150
 <!-- {"label":"§ 150","id":"NOR12030452","since":"1975-12-31"} -->
 
