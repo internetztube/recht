@@ -126,13 +126,16 @@ zu leisten.
 (6) Zivildienstpflichtige, deren Zivildienstpflicht durch die Zivildienstkommission oder Zivildienstoberkommission verfügt wurde, haben unbeschadet der Anrechnungsbestimmungen des Abs. 2 eine Dienstzeit von acht Monaten zu leisten.
 
 ## § 8
-<!-- {"label":"§ 8","id":"NOR12063475","since":"1992-06-01","amended_by":"BGBl. Nr. 675/1991"} -->
+<!-- {"label":"§ 8","id":"NOR12064606","since":"1995-01-01","amended_by":"BGBl. Nr. 187/1994"} -->
 
 § 8. (1) Der Zivildienstpflichtige ist vom Bundesminister für Inneres einer gemäß § 4 anerkannten Einrichtung zur Leistung des ordentlichen Zivildienstes durch Bescheid zuzuweisen.
 (2) Der Zuweisungsbescheid ist vom Bundesminister für Inneres bei einer Zuweisung zum ordentlichen Zivildienst spätestens vier Wochen vor dem Tag des vorgesehenen Dienstantrittes zuzustellen, sofern dies mit dem Zweck des Einsatzes vereinbar ist.
 (3) Zivildienstpflichtige dürfen der Einrichtung in keiner größeren Anzahl zugewiesen werden, als der Rechtsträger durch Bedarfsanmeldung beantragt. Handelt es sich bei dem Rechtsträger um eine Gemeinde, so fällt die Antragstellung in deren eigenen Wirkungsbereich. Das Bundesministerium für Inneres hat den Rechtsträger aufzufordern, innerhalb eines Monats eine Bedarfsanmeldung für den nächsten Zuweisungstermin zu erstatten.
 (4) Einrichtungen, die von einem Streik oder einer Aussperrung betroffen sind, dürfen keine Zivildienstpflichtigen zugewiesen werden.
 (5) Bei der Zuweisung ist darauf Bedacht zu nehmen, daß dadurch bestehende Arbeitsplätze nicht gefährdet werden oder Arbeitsuchenden das Finden geeigneter Arbeitsplätze nicht erschwert wird.
+(6) Die Zuweisung zu Dienstleistungen (§ 7 Abs. 3) kann außer zu gemäß § 4 anerkannten Einrichtungen auch
+- 1. mit deren Zustimmung zu vom Bundesminister für Inneres ausdrücklich hiefür bestimmten Rechtsträgern oder
+- 2. zum Bundesministerium für Inneres verfügt werden. Abschnitt VI ist anzuwenden, die § 9 Abs. 3 und § 14 hingegen nicht.
 
 ## § 8a
 <!-- {"label":"§ 8a","id":"NOR12062040","since":"1989-02-01","amended_by":"BGBl. Nr. 598/1988"} -->
