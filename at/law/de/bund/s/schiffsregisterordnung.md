@@ -252,6 +252,14 @@ Eine Schiffshypothek darf im Wege der Berichtigung nur mit Zustimmung des Eigent
 **§ 36**
 In Eintragungsbewilligungen und Eintragungsanträgen sind einzutragende Geldbeträge in Reichswährung anzugeben.
 
+## § 37
+<!-- {"label":"§ 37","id":"NOR12144807","since":"1941-01-01","amended_by":"dRGBl. I S 1621/1940"} -->
+
+**§ 37**
+(1) Eine Eintragung soll nur vorgenommen werden, wenn die Eintragungsbewilligung oder die sonstigen zu der Eintragung erforderlichen Erklärungen vor dem Registergericht zur Niederschrift des Registerrichters abgegeben oder durch öffentliche oder öffentlich beglaubigte Urkunden nachgewiesen werden. Andere Voraussetzungen der Eintragung bedürfen, soweit sie nicht bei dem Registergericht offenkundig sind, des Nachweises durch öffentliche Urkunden; kann der Nachweis in dieser Form nicht oder nur mit unverhältnismäßigen Schwierigkeiten geführt werden, so kann das Registergericht einen anderen Nachweis für ausreichend erachten, wenn durch ihn die Tatsache für das Gericht außer Zweifel gestellt ist.
+(2) Auf die Niederschrift des Registerrichters sind die Vorschriften der Zivilprozeßordnung vom 1. August 1895 (RGBl. Nr. 113) über Protokolle sinngemäß anzuwenden.
+(3) Erklärungen und Ersuchen einer Behörde, auf Grund deren eine Eintragung vorgenommen werden soll, sind zu unterschreiben und mit Siegel oder Stempel zu versehen.
+
 ## § 38
 <!-- {"label":"§ 38","id":"NOR12144808","since":"1941-01-01"} -->
 
