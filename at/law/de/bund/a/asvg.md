@@ -290,6 +290,14 @@ language_status: "official"
 **Versicherungszeiten.**
 § 224. Unter Versicherungszeiten sind die in den §§ 225 und 226 angeführten Beitragszeiten und die in den §§ 227, 228 und 229 angeführten Ersatzzeiten zu verstehen.
 
+## § 232a
+<!-- {"label":"§ 232a","id":"NOR12093733","since":"1971-01-01"} -->
+
+**Sonderbestimmungen für Ersatzzeiten nach § 227 Z. 5**
+§ 232a. (1) Sind Zeiten der im § 227 Z. 5 genannten Art vorhanden, so sind vorerst ohne Berücksichtigung dieser Zeiten die sonstigen Versicherungszeiten in Versicherungsmonate zusammenzufassen. Sodann sind die Zeiten der im § 227 Z. 5 genannten Art, soweit sie nicht in Kalendermonaten liegen, die schon aus einem anderen Grund als Versicherungsmonate gelten, als Ersatzzeiten in Ersatzmonate zusammenzufassen; § 231 Z. 1 gilt entsprechend.
+(2) Ersatzmonate nach Abs. 1 gelten höchstens in dem Ausmaß als erworben, als der Hälfte der vom Versicherten für die Zeit nach dem 31. Dezember 1970 und vor dem Stichtag (§ 223 Abs. 2) erworbenen Beitragsmonate entspricht. Vermindert sich hiedurch die Zahl dieser Ersatzmonate, so gelten die am weitesten zurückliegenden Ersatzmonate nach Abs. 1 als nicht erworben.
+(3) Bei Feststellung der Leistungszugehörigkeit (§ 245) bleiben Ersatzmonate nach Abs. 1 außer Betracht.
+
 ## § 246
 <!-- {"label":"§ 246","id":"NOR12093750","since":"1956-01-01"} -->
 
