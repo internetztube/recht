@@ -1,0 +1,111 @@
+---
+title: "Unternehmerprüfungsordnung"
+short: "Unternehmerprüfungsordnung"
+type: "verordnungen"
+first_published: "BGBl. Nr. 453/1993"
+source_id: "10007425"
+country: "at"
+level: "bund"
+language: "de"
+language_status: "official"
+---
+
+# Unternehmerprüfungsordnung
+
+## § 1
+<!-- {"label":"§ 1","id":"NOR12081233","since":"1993-07-10"} -->
+
+**Anmeldung zur Unternehmerprüfung**
+§ 1. Der Anmeldung zur Unternehmerprüfung sind anzuschließen
+- a) Urkunden zum Nachweis des Vor- und Familiennamens,
+- b) der Nachweis über die Entrichtung der Prüfungsgebühr.
+
+## § 2
+<!-- {"label":"§ 2","id":"NOR12081234","since":"1993-07-10"} -->
+
+**Einladung zur Unternehmerprüfung**
+§ 2. Der Prüfungswerber ist von der Prüfungsstelle zur Unternehmerprüfung rechtzeitig einzuladen. In der Einladung sind dem Prüfungswerber bekanntzugeben:
+- 1. Zeit und Ort der Unternehmerprüfung (Zeit und Ort der schriftlichen und der mündlichen Prüfung) und
+- 2. die zur Unternehmerprüfung mitzubringenden Unterlagen und Hilfsmittel.
+
+## § 4
+<!-- {"label":"§ 4","id":"NOR12081236","since":"1993-07-10"} -->
+
+Prüfungsgebühr
+§ 4. (1) Der Prüfungswerber hat als Kostenbeitrag zur Durchführung der Prüfung
+- 1. in vollem Umfang eine Prüfungsgebühr von 12 Prozent,
+- 2. im Fall einer auf einen Gegenstand eingeschränkten Wiederholungsprüfung eine Prüfungsgebühr von 8 Prozent des Gehaltes eines Bundesbeamten der Dienstklasse V, Gehaltsstufe 2 einschließlich einer allfälligen Teuerungszulage, aufgerundet auf einen durch fünfzig teilbaren Betrag, zu entrichten.
+(2) Wenn der Prüfungswerber die Prüfungsgebühr selbst zu tragen hat und nachweist, daß die Entrichtung der Prüfungsgebühr in der sich aus dem Abs. 1 ergebenden Höhe wegen seiner Einkommensverhältnisse oder Sorgepflichten eine erhebliche wirtschaftliche Härte darstellt, ist die Prüfungsgebühr entsprechend den Einkommensverhältnissen und Sorgepflichten des Prüfungswerbers bis auf zwei Fünftel der sich aus dem Abs. 1 ergebenden jeweiligen Prüfungsgebühr zu ermäßigen.
+(3) Den Mitgliedern der Prüfungskommissionen gebührt eine angemessene, ihrer Prüfungstätigkeit entsprechende Entschädigung, die die Prüfungsstelle aus neun Zehnteln der Einnahmen von Prüfungsgebühren zu bezahlen hat. Das verbleibende Zehntel ist zur Abdeckung des durch die Abhaltung der Prüfungen entstandenen sonstigen besonderen Verwaltungsaufwandes zu verwenden.
+(4) Die Prüfungsgebühr ist dem Prüfungswerber von der Prüfungsstelle zur Gänze zurückzuerstatten, wenn der Prüfungswerber
+- 1. spätestens zehn Tage vor dem Prüfungstermin die Bekanntgabe, vom Prüfungstermin zurückzutreten, eingeschrieben zur Post gibt oder
+- 2. nachweist, daß er an der termingemäßen Ablegung der Unternehmerprüfung ohne sein Verschulden verhindert war.
+
+## § 5
+<!-- {"label":"§ 5","id":"NOR12081237","since":"1993-07-10"} -->
+
+**Prüfungszeugnis**
+§ 5. (1) Auf Grund des Beschlusses der Prüfungskommission hat die Prüfungsstelle über die bestandene Unternehmerprüfung ein Zeugnis entsprechend der Anlage 1 zu dieser Verordnung auszustellen (§ 350 Abs. 6 GewO 1973). Die Mitunterfertigung des Prüfungszeugnisses durch die Mitglieder der Prüfungskommission ist zulässig. Ein Zeugnis entsprechend der Anlage 1 zu dieser Verordnung ist dem Geprüften von der Prüfungsstelle (Meisterprüfungsstelle) auch dann auszustellen, wenn er bei einer Meisterprüfung oder bei einer Befähigungsprüfung für ein nicht bewilligungspflichtiges gebundenes Gewerbe, bei dem die Prüfung vor einer bei der Prüfungsstelle eingerichteten Kommission abzulegen ist, nur den Prüfungsteil Unternehmerprüfung bestanden hat.
+(2) Hat der Geprüfte bei einer Befähigungsprüfung für ein bewilligungspflichtiges gebundenes Gewerbe oder bei einer Befähigungsprüfung für ein nicht bewilligungspflichtiges gebundenes Gewerbe, bei dem die Prüfung vor einer vom Landeshauptmann zu bestellenden Kommission abzulegen ist, nur den Prüfungsteil Unternehmerprüfung bestanden, so ist ihm vom Landeshauptmann ein Zeugnis entsprechend der Anlage 2 zu dieser Verordnung auszustellen (§ 350 Abs. 6 GewO 1973).
+
+## § 6
+<!-- {"label":"§ 6","id":"NOR12081238","since":"1993-07-10"} -->
+
+**Wiederholungsprüfungen**
+§ 6. Auf Wiederholungsprüfungen finden die §§ 1 bis 5 sinngemäß Anwendung. Hat der Kandidat die Unternehmerprüfung nur teilweise bestanden, so gelten bei der Festlegung des Umfanges der Wiederholungsprüfung durch die Prüfungskommission der schriftliche Teil und der mündliche Teil der Prüfung jeweils als ein Prüfungsgegenstand.
+
+## § 7
+<!-- {"label":"§ 7","id":"NOR12081239","since":"1993-07-10"} -->
+
+**Prüfungsteil Unternehmerprüfung**
+§ 7. Wird die Unternehmerprüfung bei Meisterprüfungen oder bei sonstigen Befähigungsprüfungen als Prüfungsteil durchgeführt, so ist auf dessen Durchführung § 3 anzuwenden.
+
+## § 8
+<!-- {"label":"§ 8","id":"NOR12081240","since":"1993-07-10"} -->
+
+Entfall des Prüfungsteiles Unternehmerprüfung
+§ 8. (1) Der Prüfungsteil Unternehmerprüfung entfällt, wenn der Prüfungswerber durch Zeugnisse nachweist, daß er
+- 1. die Unternehmerprüfung als Einzelprüfung bereits erfolgreich abgelegt hat oder
+- 2. den Prüfungsteil Unternehmerprüfung im Rahmen einer Meisterprüfung oder einer Prüfung zum Nachweis der Befähigung für ein gebundenes Gewerbe bestanden hat oder
+- 3. im Rahmen einer Meisterprüfung den kaufmännisch-rechtskundlichen Teil bestanden hat oder
+- 4. bis zum Ablauf des 30. Juni 1993 im Rahmen der Erbringung des Befähigungsnachweises für ein konzessioniertes Gewerbe oder bis zum Ablauf des 30. Juni 1993 oder nach diesem Zeitpunkt im Rahmen der Erbringung des Befähigungsnachweises für ein gebundenes Gewerbe auf andere Art als durch die erfolgreiche Ablegung des Prüfungsteiles Unternehmerprüfung unternehmerische Kenntnisse in vergleichbarem Umfang nachgewiesen hat.
+(2) Weiters entfällt der Prüfungsteil Unternehmerprüfung, wenn der Prüfungswerber durch Zeugnisse den erfolgreichen Abschluß einer der im folgenden genannten Schulen nachweist:
+- 1. Handelsakademie sowie deren Sonderformen gemäß § 75 Abs. 1 lit. a bis c und Abs. 3 des Schulorganisationsgesetzes,
+- 2. Höhere Lehranstalt für wirtschaftliche Berufe und deren Sonderformen gemäß § 77 Abs. 1 lit. a bis c des Schulorganisationsgesetzes,
+- 3. nicht unter Z 1, 2 oder 4 fallende berufsbildende höhere Schulen, deren schwerpunktmäßige Ausbildung im betriebswirtschaftlich-kaufmännischen Bereich liegt,
+- 4. berufsbildende höhere Schulen, sofern durch das Zeugnis über den erfolgreichen Besuch der betreffenden berufsbildenden höheren Schule und das Zeugnis über eine mindestens dreijährige fachliche Tätigkeit der Befähigungsnachweis für ein Handwerk gemäß § 18 Abs. 1 Z 4 GewO 1973 erbracht wurde,
+- 5. dreijährige Handelsschule,
+- 6. dreijährige Fachschule für wirtschaftliche Berufe,
+- 7. Hotelfachschule, Gastgewerbefachschule und Tourismusfachschule,
+- 8. Werkmeisterschule, sofern Unterricht im Ausmaß von mindestens 160 Unterrichtseinheiten in Deutsch und Schriftverkehr, Kommunikationstechnik, Wirtschaftlicher Bildung und Rechtskunde, Betriebstechnik, Betriebsorganisation, Mitarbeiterausbildung und Führungstechnik erteilt wurde oder ein Zusatzlehrgang im Ausmaß von mindestens 80 Stunden erfolgreich besucht wurde, in dem die zur selbständigen Ausübung eines Gewerbes notwendigen unternehmerischen Kenntnisse vermittelt werden.
+(3) Abs. 2 Z 5 und 6 gilt nicht für Absolventen, die im Schuljahr 1994/95 oder später mit der Schulausbildung begonnen haben, sofern der erfolgreiche Abschluß der Handelsschule oder der dreijährigen Fachschule für wirtschaftliche Berufe nicht durch die erfolgreiche Ablegung einer Abschlußprüfung nachgewiesen wird.
+(4) Weiters entfällt der Prüfungsteil Unternehmerprüfung, wenn der Prüfungswerber durch Zeugnisse den erfolgreichen Abschluß der Hochschule für Welthandel in Wien entsprechend der Studien- und Prüfungsordnung BGBl. Nr. 318/1930 oder einer der im folgenden genannten Studienrichtungen (Studienversuche) an einer inländischen Universität nachweist:
+- 1. Studienversuch Angewandte Betriebswirtschaft,
+- 2. Studienrichtung Betriebswirtschaft,
+- 3. Studienrichtung Handelswissenschaft,
+- 4. Studienversuch Internationale Betriebswirtschaft,
+- 5. Studienrichtung Volkswirtschaft,
+- 6. Studienrichtung Wirtschaftsinformatik,
+- 7. Studienrichtung Wirtschaftspädagogik,
+- 8. Aufbaustudium Betriebs-, Rechts- und Wirtschaftswissenschaften.
+
+## § 9
+<!-- {"label":"§ 9","id":"NOR12081241","since":"1993-07-10"} -->
+
+Schlußbestimmung
+§ 9. (1) § 3 tritt mit 1. August 1994 in Kraft. Bis zum Ablauf des 31. Juli 1994 gilt für die Abwicklung der Unternehmerprüfung und des Prüfungsteiles Unternehmerprüfung § 3 der Allgemeinen Meisterprüfungsordnung, BGBl. Nr. 356/1979. Als Prüfungsstoff des schriftlichen und mündlichen Teils der Unternehmerprüfung und des Prüfungsteiles Unternehmerprüfung gilt der im § 3 der Allgemeinen Meisterprüfungsordnung, BGBl. Nr. 356/1979, festgelegte Prüfungsstoff des kaufmännisch-rechtskundlichen Teils der Meisterprüfung.
+(2) Wiederholungsprüfungen nach einer nicht bestandenen
+Unternehmerprüfung oder nach einem nicht bestandenen Prüfungsteil
+Unternehmerprüfung oder einem nicht bestandenen kaufmännischrechtskundlichen Teil einer Meisterprüfung dürfen bis zum Ablauf des 30. Juni 1995 über den im Abs. 1 genannten Prüfungsstoff abgelegt werden, sofern der nicht bestandenen Prüfung oder dem nicht bestandenen Prüfungsteil der im Abs. 1 genannte Prüfungsstoff zugrunde lag.
+
+## Anl. 1
+<!-- {"label":"Anl. 1","id":"NOR12081242","since":"1993-07-10"} -->
+
+**Anlage 1**
+/Dokumente/Bundesnormen/NOR12081242/image001.png
+
+## Anl. 2
+<!-- {"label":"Anl. 2","id":"NOR12081243","since":"1993-07-10"} -->
+
+**Anlage 2**
+/Dokumente/Bundesnormen/NOR12081243/image001.png
