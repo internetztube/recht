@@ -597,7 +597,7 @@ Das Umgründungssteuergesetz, BGBl. Nr. 699/1991, zuletzt geändert durch das Bu
 - 3. Der 3. Teil Z 4 lit. a tritt mit 31. Dezember 2000 außer Kraft. Der nach Abzug der auf die Jahre bis einschließlich 2000 entfallenden Fünfzehntel verbleibende Restbetrag eines Firmenwertes auf Grund einer Umgründung auf einen Stichtag vor dem 1. Jänner 1996 kann vom anspruchsberechtigten Steuerpflichtigen in den nach dem 31. Dezember 2000 endenden Wirtschaftsjahren mit je einem Dreißigstel des Firmenwertes geltend gemacht werden.
 
 ## Anl. 1
-<!-- {"label":"Anl. 1","id":"NOR12057879","since":"1999-07-15","amended_by":"BGBl. I Nr. 106/1999"} -->
+<!-- {"label":"Anl. 1","id":"NOR40007488","since":"2001-01-01","amended_by":"BGBl. I Nr. 22/2000"} -->
 
 **3. TEIL**
 **ÜBERGANGS- UND SCHLUSSBESTIMMUNGEN**
@@ -608,9 +608,9 @@ Das Umgründungssteuergesetz, BGBl. Nr. 699/1991, zuletzt geändert durch das Bu
 - 2. Der 2. Teil dieses Bundesgesetzes ist, wenn die Steuern veranlagt werden, erstmalig bei der Veranlagung für das Kalenderjahr 1992 anzuwenden.
   - 3. a) Abweichend von Abschnitt IX Art. II des Bundesgesetzes vom 10. Juni 1986, mit dem das Kreditwesengesetz, das Postsparkassengesetz, das Rekonstruktionsgesetz, das Einkommensteuergesetz, das Körperschaftsteuergesetz, das Bewertungsgesetz, die Bundesabgabenordnung und das Strukturverbesserungsgesetz geändert und kapitalverkehrsteuerliche Bestimmungen geschaffen werden, BGBl. Nr. 325, gilt folgendes:
 Die Art. I, III und V bis VII des Strukturverbesserungsgesetzes, BGBl. Nr. 69/1969, in der geltenden Fassung, sowie die Bestimmungen zu Vorgängen im Sinne des Kreditwesengesetzes, BGBl. Nr. 63/1979, in der jeweils geltenden Fassung, sind letztmalig auf Vorgänge anzuwenden, denen ein Stichtag vor dem 1. Jänner 1992 zugrunde gelegt wird.
-- b) Die Rücklagen nach § 1 Abs. 3 und in § 8 Abs. 1 lit. d des Strukturverbesserungsgesetzes gelten ab dem 1. Jänner 1992 als versteuerte Rücklagen.
-- c) Abweichend von § 1 Abs. 2 und § 8 Abs. 4 des Strukturverbesserungsgesetzes kann bei Einbringungen jeder Stichtag innerhalb der dort genannten Frist zugrunde gelegt werden. Voraussetzung ist bei der Einbringung von Betrieben oder Teilbetrieben, daß zum gewählten Stichtag eine Bilanz (§ 4 Abs. 1 des Einkommensteuergesetzes) des gesamten Betriebes vorliegt.
-  - 4. a) Die Abschreibung eines nach § 3 Abs. 2 Z 2 in der Fassung des Bundesgesetzes BGBl. Nr. 699/1991 ermittelten Firmenwertes gemäß § 8 Abs. 3 des Einkommensteuergesetzes 1988 kann letztmalig im letzten vor dem 1. Jänner 1997 endenden Wirtschaftsjahr geltend gemacht werden.
+  - b) Die Rücklagen nach § 1 Abs. 3 und in § 8 Abs. 1 lit. d des Strukturverbesserungsgesetzes gelten ab dem 1. Jänner 1992 als versteuerte Rücklagen.
+  - c) Abweichend von § 1 Abs. 2 und § 8 Abs. 4 des Strukturverbesserungsgesetzes kann bei Einbringungen jeder Stichtag innerhalb der dort genannten Frist zugrunde gelegt werden. Voraussetzung ist bei der Einbringung von Betrieben oder Teilbetrieben, daß zum gewählten Stichtag eine Bilanz (§ 4 Abs. 1 des Einkommensteuergesetzes) des gesamten Betriebes vorliegt.
+(Anm.: Z 4a aufgehoben durch VfGH, BGBl. I Nr. 22/2000)
   - b) § 3 Abs. 3 Z 1 in der Fassung des Bundesgesetzes BGBl. Nr. 699/1991 ist auch auf Umgründungen anzuwenden, denen ein Stichtag nach dem 31. Dezember 1995 zugrunde liegt.
   - c) § 9 Abs. 8 in der Fassung des Bundesgesetzes BGBl. Nr. 201/1996 ist erstmalig auf Umwandlungen anzuwenden, denen ein Stichtag nach dem 30. Dezember 1995 zugrunde gelegt wird.
   - d) § 2 Abs. 4, § 3 Abs. 2 und 3, § 8 Abs. 4, § 9 Abs. 3 und 6, § 16 Abs. 5 Z 5, § 18 Abs. 5 und § 34 Abs. 1, jeweils in der Fassung des Bundesgesetzes BGBl. Nr. 201/1996, sind erstmalig auf Umgründungen anzuwenden, denen ein Stichtag nach dem 31. Dezember 1995 zugrunde gelegt wird.
