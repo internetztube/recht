@@ -31,7 +31,7 @@ language_status: "official"
 § 3. Diese Verordnung tritt am 1. Juli 1984 in Kraft.
 
 ## Anl. 1
-<!-- {"label":"Anl. 1","id":"NOR40031760","since":"2002-06-19","amended_by":"BGBl. II Nr. 233/2002"} -->
+<!-- {"label":"Anl. 1","id":"NOR40033665","since":"2002-08-01","amended_by":"BGBl. II Nr. 307/2002"} -->
 
 Anlage
 Ausnahmen von der Wochenend- und Feiertagsruhe (Ausnahmekatalog)
@@ -669,6 +669,8 @@ Der Auf- und Abbau der Szenenbilder; die Bild- und Tonaufnahme; die Filmentwickl
 Durchsehen; Expedition von Filmen.
 - 3. Lichtspieltheater
 Bedienung der Vorführanlage sowie die Beschäftigung des für die Durchführung des Kinobetriebes unbedingt erforderlichen Personals.
+- 4. Berufsbegleitende Fachhochschul- Studiengänge
+Alle Tätigkeiten, die zur Betreuung der Teilnehmer dieser Studiengänge unbedingt erforderlich sind, an Samstagen bis 18.00 Uhr sowie im Rahmen von Wochenend-Blockseminaren an höchstens zwei Sonntagen im Semester pro Studiengang von 8.00 bis 16.00 Uhr. Jedoch darf ein einzelner Arbeitnehmer zur Betreuung mehrerer Studiengänge insgesamt nur an höchstens sechs Sonntagen pro Jahr beschäftigt werden.
 XV. Gesundheitswesen und Sanitärdienste
 - 1. Heil- und Pflegeanstalten (Krankenanstalten), Kuranstalten Alle Tätigkeiten in Gesundheitsberufen und sonstige Tätigkeiten, die aus medizinischen Gründen zur Fortführung der Therapien und zur Aufrechterhaltung des Betriebes unbedingt erforderlich sind.
 - 2. Apotheken
