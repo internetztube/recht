@@ -356,6 +356,7 @@ festzusetzen.
 - 2. der Beamte eine Teilzeitbeschäftigung nach § 15c MSchG oder nach § 8 EKUG in Anspruch nimmt,
 gebühren dem Beamten abweichend vom § 15 Abs. 2 bis 5 keine pauschalierten Nebengebühren der im § 15 Abs. 1 Z 1 und 3 bis 5 angeführten Art. Laufende pauschalierte Nebengebühren dieser Art erlöschen abweichend vom § 15 Abs. 6 mit dem Wirksamwerden einer Maßnahme nach den Z 1 oder 2.
 (2) Sonstige pauschalierte Nebengebühren gebühren in dem Ausmaß, das sich bei Anwendung des § 15 Abs. 2 bis 5 durch die auf Grund der Herabsetzung der Wochendienstzeit oder der Teilzeitbeschäftigung geänderten Verhältnisse ergibt. Die sich daraus ergebende Verringerung solcher pauschalierter Nebengebühren wird abweichend vom § 15 Abs. 6 für den Zeitraum wirksam, für den die Maßnahme nach Abs. 1 Z 1 oder 2 gilt.
+(3) Abs. 1 erster Satz gilt nicht für die Leistung von Journaldiensten gemäß § 155 Abs. 5a BDG 1979. Auf die Bemessung der hiefür gebührenden Journaldienstzulage sind die Grundsätze des § 16 Abs. 8 anzuwenden.
 
 ## § 16
 <!-- {"label":"§ 16","id":"NOR12114552","since":"1998-07-01","amended_by":"BGBl. I Nr. 123/1998"} -->
@@ -5248,9 +5249,9 @@ Bei der Bemessung von Versorgungsbezügen des überlebenden Ehegatten ist dessen
 
 Anlage
 -------------------
-zu § 12 Abs. 2a Z 2
+zu § 12 Abs. 2a Z 3
 des Gehaltsgesetzes 1956
-Das Höchstausmaß für die Berücksichtigung der Zeit des Hochschulstudiums nach § 12 Abs. 2a Z 2 des Gehaltsgesetzes 1956 beträgt:
+Das Höchstausmaß für die Berücksichtigung der Zeit des Hochschulstudiums nach § 12 Abs. 2a Z 3 des Gehaltsgesetzes 1956 beträgt:
 - a) sieben Jahre für die Studienrichtungen Chemie, Nachrichtentechnik und Elektrotechnik;
 - b) sechs Jahre für die Studienrichtungen Bauingenieurwesen, Medizin, Schiffstechnik und Technische Chemie;
 - c) fünfeinhalb Jahre für die Studienrichtungen Physik, Architektur, Maschinenbau, Technische Physik, Wirtschaftsingenieurwesen, Kulturtechnik, Bergwesen, Hüttenwesen, Erdölwesen und Markscheidewesen;
