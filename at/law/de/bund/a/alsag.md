@@ -60,7 +60,7 @@ language_status: "official"
 (15) Kulturfähige Erde im Sinne dieses Bundesgesetzes ist nicht kontaminiertes bodenidentes oder bodenähnliches mineral-organisches Material, das in den wesentlichen Merkmalen natürlich entstandenem Boden entspricht und relevante Bodenfunktionen (zB Lebensraum-, Filter-, Puffer- und Transformatorfunktion) übernehmen kann. Nicht als kulturfähige Erde gelten reine Mischungen von feinkörnigen mineralischen Substraten mit einem Nährstofflieferanten, zB Sand mit Klärschlamm. Bei Einsatz von organischen Ausgangsmaterialien sind diese vorher einem Humifizierungsprozess (wie Kompostierung oder Vererdung) zu unterziehen.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR40016894","since":"2001-04-01","amended_by":"BGBl. I Nr. 27/2001"} -->
+<!-- {"label":"§ 3","id":"NOR40028841","since":"2002-03-30","amended_by":"BGBl. I Nr. 48/2002"} -->
 
 **II. ABSCHNITT**
 **Altlastenbeitrag**
@@ -75,7 +75,7 @@ language_status: "official"
   - a) im Verdachtsflächenkataster eingetragenen Verdachtsflächen oder
   - b) im Altlastenatlas eingetragenen Altlasten anfallen,
 oder
-- 2. das Umlagern von Abfällen, soweit bereits ein Altlastenbeitrag entrichtet wurde.
+- 2. das Umlagern von Abfällen innerhalb einer Deponie und das Umlagern von Abfällen, soweit bereits ein Altlastenbeitrag entrichtet wurde.
 Der Nachweis gemäß Z 1 ist durch eine Bestätigung der zuständigen Behörde, dass Sicherungs- oder Sanierungsmaßnahmen für die entsprechende Verdachtsfläche oder Altlast genehmigt oder beauftragt wurden, zu erbringen.
 (3) Von der Beitragspflicht ausgenommen ist eine Rekultivierungsschicht von maximal 2 m Dicke für Deponien, für Verfüllungen oder im Rahmen von Geländeanpassungen, wenn der Nachweis der Einhaltung folgender Voraussetzungen erbracht wird:
 - 1. Die Rekultivierungsschicht wird aus kulturfähiger Erde (§ 2 Abs. 15) hergestellt, wobei Hausmüll oder hausmüllähnliche Abfälle (einschließlich Abfälle aus der mechanisch-biologischen Behandlung) nicht als Ausgangsmaterial verwendet werden, und
