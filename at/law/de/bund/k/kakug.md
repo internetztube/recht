@@ -81,6 +81,16 @@ Leichenöffnung (Obduktion).
 (2) Liegt keiner der in Abs. 1 erwähnten Fälle vor und hat der Verstorbene nicht schon bei Lebzeiten einer Obduktion zugestimmt, darf eine Obduktion nur mit Zustimmung der nächsten Angehörigen vorgenommen werden.
 (3) Über jede Obduktion ist eine Niederschrift aufzunehmen und entsprechend zu verwahren.
 
+## § 28a
+<!-- {"label":"§ 28a","id":"NOR12130381","since":"1991-01-01","amended_by":"BGBl. Nr. 474/1995"} -->
+
+§ 28a. (1) Bei der Festsetzung der Höhe der Pflegegebührenersätze nach § 28 Abs. 12 ist die Schiedskommission an die mit Zustimmung des Bundesministers für Arbeit und Soziales festgesetzten Erhöhungssätze gemäß § 28 Abs. 5 bis 10 gebunden.
+(2) Entscheidungen der Landesregierung gemäß § 28 Abs. 3 über die Gleichartigkeit oder annähernde Gleichwertigkeit dürfen von der Schiedskommission nicht berücksichtigt werden, wenn die Feststellung der Gleichartigkeit oder annähernden Gleichwertigkeit
+- 1. Krankenanstalten betrifft, die nach dem Krankenanstaltenplan nicht ausdrücklich als gleichartig oder annähernd gleichwertig bezeichnet sind, oder
+- 2. Krankenanstalten betrifft, deren Ausstattung hinsichtlich der Zahl der Abteilungen, der Bettenzahl, des Personalstandes oder der medizinisch-technischen Geräte wesentliche Unterschiede aufweist, oder
+- 3. dazu führen würde, daß Krankenanstalten, die für Gebiete mit deutlich unterschiedlicher Größe und Bevölkerungszahl bestimmt sind (§ 33 Abs. 1), als gleichartig oder annähernd gleichwertig bezeichnet werden.
+(3) In den Fällen des Abs. 2 hat die Schiedskommission nach den von ihr angenommenen sachlichen Kriterien zu entscheiden.
+
 ## § 31
 <!-- {"label":"§ 31","id":"NOR12130385","since":"1957-01-08"} -->
 
