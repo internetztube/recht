@@ -34,12 +34,12 @@ Geltungsbereich
 (2) Soweit in Vereinbarungen von diesem Hauptstück zum Nachteil des Verbrauchers abgewichen wird, sind sie unwirksam.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR12031485","since":"1985-01-01","amended_by":"BGBl. Nr. 456/1984"} -->
+<!-- {"label":"§ 3","id":"NOR12036650","since":"1994-01-01","amended_by":"BGBl. Nr. 247/1993"} -->
 
-Abschnitt II
-Allgemeine Regeln
-Rücktrittsrecht
-§ 3. (1) Hat der Verbraucher seine Vertragserklärung weder in den vom Unternehmer für seine geschäftlichen Zwecke dauernd benützten Räumen noch bei einem von diesem dafür auf einer Messe oder einem Markt benützten Stand abgegeben, so kann er von seinem Vertragsantrag oder vom Vertrag zurücktreten. Dieser Rücktritt kann bis zum Zustandekommen des Vertrages oder danach binnen einer Woche erklärt werden; die Frist beginnt mit der Ausfolgung einer Urkunde, die zumindest den Namen und die Anschrift des Unternehmers sowie eine Belehrung über das Rücktrittsrecht enthält, an den Verbraucher, frühestens jedoch mit dem Zustandekommen des Vertrages zu laufen. Handelt es sich nicht um ein Abzahlungsgeschäft (§ 16) oder ein Geschäft im Sinn des § 26 und ist dem Verbraucher der Name und die Anschrift des Unternehmers bekanntgegeben worden, so erlischt das Rücktrittsrecht spätestens einen Monat nach dem Zustandekommen des Vertrages.
+**Abschnitt II**
+**Allgemeine Regeln**
+**Rücktrittsrecht**
+§ 3. (1) Hat der Verbraucher seine Vertragserklärung weder in den vom Unternehmer für seine geschäftlichen Zwecke dauernd benützten Räumen noch bei einem von diesem dafür auf einer Messe oder einem Markt benützten Stand abgegeben, so kann er von seinem Vertragsantrag oder vom Vertrag zurücktreten. Dieser Rücktritt kann bis zum Zustandekommen des Vertrags oder danach binnen einer Woche erklärt werden; die Frist beginnt mit der Ausfolgung einer Urkunde, die zumindest den Namen und die Anschrift des Unternehmers, die zur Identifizierung des Vertrags notwendigen Angaben sowie eine Belehrung über das Rücktrittsrecht enthält, an den Verbraucher, frühestens jedoch mit dem Zustandekommen des Vertrags zu laufen. Diese Belehrung ist dem Verbraucher anläßlich der Entgegennahme seiner Vertragserklärung auszufolgen. Das Rücktrittsrecht erlischt spätestens einen Monat nach der vollständigen Erfüllung des Vertrags durch beide Vertragspartner, bei Versicherungsverträgen spätestens einen Monat nach dem Zustandekommen des Vertrags.
 (2) Das Rücktrittsrecht besteht auch dann, wenn der Unternehmer oder ein mit ihm zusammenwirkender Dritter den Verbraucher im Rahmen einer Werbefahrt, einer Ausflugsfahrt oder einer ähnlichen Veranstaltung oder durch persönliches, individuelles Ansprechen auf der Straße in die vom Unternehmer für seine geschäftlichen Zwecke benützten Räume gebracht hat.
 (3) Das Rücktrittsrecht steht dem Verbraucher nicht zu,
 - 1. wenn er selbst die geschäftliche Verbindung mit dem Unternehmer oder dessen Beauftragten zwecks Schließung dieses Vertrages angebahnt hat,
@@ -131,6 +131,18 @@ Gewährleistung
 § 12. (1) Eine Lohn- oder Gehaltsforderung des Verbrauchers darf dem Unternehmer nicht zur Sicherung oder Befriedigung seiner noch nicht fälligen Forderungen abgetreten werden.
 (2) Hat der Dienstgeber dem Unternehmer oder einem Dritten auf Grund einer entgegen dem Abs. 1 abgetretenen Lohn- oder Gehaltsforderung Beträge mit der Wirkung gezahlt, daß er von der Lohn- oder Gehaltsforderung des Verbrauchers befreit worden ist, so hat der Verbraucher an den Unternehmer einen Anspruch auf Ersatz dieses Betrages, soweit nicht der Unternehmer beweist, daß der Verbraucher durch die Abtretung oder die Bezahlung der Lohn- oder Gehaltsforderung von einer Schuld befreit worden ist.
 
+## § 12a
+<!-- {"label":"§ 12a","id":"NOR12036651","since":"1994-01-01","amended_by":"BGBl. Nr. 247/1993"} -->
+
+Vorzeitige Rückzahlung
+§ 12a. (1) Der Verbraucher ist berechtigt, seine Verbindlichkeiten aus einem Kreditvertrag vorzeitig zu erfüllen. In diesem Fall hat er Anspruch auf Ermäßigung der Kreditkosten um jenen Betrag an Zinsen und laufzeitabhängigen Kosten, der bei kontokorrentmäßiger Abrechnung des vorzeitig zurückgezahlten Betrags nicht anfällt. Die Vereinbarung oder Verrechnung darüber hinausgehender Entgelte ist nicht zulässig.
+(2) Abs. 1 gilt nicht für
+- 1. Kredite,
+  - a) die zur Schaffung oder Sanierung von Gebäuden bestimmt sind und eine Laufzeit von mindestens 10 Jahren haben oder
+  - b) die durch eine Hypothek gesichert sind oder
+  - c) die 310 000 S übersteigen, und
+- 2. Leasingverträge, die nicht den Übergang des Eigentums am Leasinggegenstand auf den Leasingnehmer vorsehen.
+
 ## § 13
 <!-- {"label":"§ 13","id":"NOR12031495","since":"1979-10-01"} -->
 
@@ -157,11 +169,11 @@ Gerichtsstand
 (4) Eine Kündigung des Verbrauchers, die nicht fristgerecht ausgesprochen worden ist, wird zum nächsten nach Ablauf der Kündigungsfrist liegenden Kündigungstermin wirksam.
 
 ## § 16
-<!-- {"label":"§ 16","id":"NOR12031498","since":"1979-10-01"} -->
+<!-- {"label":"§ 16","id":"NOR12036652","since":"1994-01-01","amended_by":"BGBl. Nr. 247/1993"} -->
 
-Abzahlungsgeschäfte
+**Abzahlungsgeschäfte**
 § 16. (1) Die §§ 18 bis 25 gelten für Abzahlungsgeschäfte, bei denen
-- 1. das Gesamtentgelt 150 000 S nicht übersteigt oder bei der Vertragsschließung nicht feststeht, daß es 150 000 S übersteigen wird, und
+- 1. das Gesamtentgelt 310 000 S nicht übersteigt oder bei der Vertragsschließung nicht feststeht, daß es 310 000 S übersteigen wird, und
 - 2. nach der Erbringung der Leistung des Unternehmers - abgesehen von einer Anzahlung - mindestens zwei Teilzahlungen zu entrichten sind.
 (2) Ein Abzahlungsgeschäft im Sinn dieser Bestimmungen ist ein Kaufvertrag über eine bewegliche körperliche Sache, auf Grund dessen der Unternehmer die Sache vor vollständiger Bezahlung dem Verbraucher zu übergeben und dieser das Entgelt in Teilzahlungen zu entrichten hat.
 (3) Das Gesamtentgelt im Sinn dieser Bestimmungen besteht aus dem Entgelt, das bei sofortiger Barzahlung zu entrichten wäre, (Barzahlungspreis) und allen Zinsen und sonstigen Zuschlägen.
@@ -178,11 +190,11 @@ Abzahlungsgeschäfte
 §18. Wird der gleiche wirtschaftliche Zweck dadurch verfolgt, daß ein Dritter die Mittel für das Entgelt zur Verfügung stellt (Geldgeber), und hat der Verbraucher den dem Geldgeber geschuldeten Betrag in Teilbeträgen zu zahlen, so gilt der §17 auch für das Verhältnis des Verbrauchers zum Geldgeber, wenn die Verträge mit dem Unternehmer und dem Geldgeber für diese eine wirtschaftliche Einheit bilden; eine solche ist anzunehmen, wenn der Geldgeber und der Unternehmer im Rahmen dieses Vorganges zueinander in eine Rechtsbeziehung treten oder wenn sie miteinander wegen derartiger Finanzierungen in ständiger Geschäftsverbindung stehen. In diesem Fall kann der Verbraucher die Befriedigung des Geldgebers auch verweigern, soweit ihm Einwendungen aus seinem Rechtsverhältnis zum Unternehmer gegen diesen zustehen.
 
 ## § 19
-<!-- {"label":"§ 19","id":"NOR12031501","since":"1979-10-01"} -->
+<!-- {"label":"§ 19","id":"NOR12036660","since":"1994-01-01","amended_by":"BGBl. Nr. 247/1993"} -->
 
 § 19. Wird bei einem Kaufvertrag, der weder ein Abzahlungsgeschäft ist noch unter den § 18 fällt, der gleiche wirtschaftliche Zweck dadurch verfolgt, daß der Unternehmer in wirtschaftlicher Einheit mit dem Vertrag den Verbraucher veranlaßt, zur Zahlung des Entgelts ein in Teilbeträgen zurückzuzahlendes Darlehen aufzunehmen, und bei der Vorbereitung der Darlehensaufnahme mitwirkt, so sind die §§ 18 bis 25 auf das Verhältnis zwischen dem Unternehmer und dem Verbraucher sinngemäß mit folgenden Besonderheiten anzuwenden:
 - 1. Soweit dabei der Inhalt des Darlehensvertrags maßgebend ist, kann sich der Verbraucher auf eine Abweichung des tatsächlich geschlossenen von dem in Aussicht genommenen Darlehensvertrag nicht berufen.
-- 2. Für die Wertgrenze von 150 000 S (§ 16 Abs. 1) ist das vereinbarte Entgelt maßgebend.
+- 2. Für die Wertgrenze von 310 000 S (§ 16 Abs. 1) ist das vereinbarte Entgelt maßgebend.
 - 3. Hat der Verbraucher dem Darlehensgeber Zahlungen zu leisten, zu denen er nicht verpflichtet wäre, wenn der Darlehensvertrag ein Rechtsgeschäft nach § 18 wäre, so hat der Unternehmer den Verbraucher von der Pflicht zur Zahlung dieser Beträge an den Geldgeber zu befreien beziehungsweise dem Verbraucher bereits gezahlte Beträge zu vergüten.
 
 ## § 20
@@ -259,9 +271,20 @@ Ratenbrief
 (2) Der Abs. 1 gilt nicht für periodische Druckschriften, die mindestens sechsmal wöchentlich erscheinen.
 
 ## § 26b
-<!-- {"label":"§ 26b","id":"NOR12031401","since":"1985-01-01","amended_by":"BGBl. Nr. 456/1984"} -->
+<!-- {"label":"§ 26b","id":"NOR12036661","since":"1994-01-01","amended_by":"BGBl. Nr. 247/1993"} -->
 
-§ 26b. Die §§ 26 und 26a gelten nicht für Verträge, in denen der Gesamtpreis oder, wenn ein solcher noch nicht errechenbar ist, der innerhalb eines Jahres zu leistende Kaufpreis mit mehr als 150 000 S zahlenmäßig bestimmt ist.
+§ 26b. Die §§ 26 und 26a gelten nicht für Verträge, in denen der Gesamtpreis oder, wenn ein solcher noch nicht errechenbar ist, der innerhalb eines Jahres zu leistende Kaufpreis mit mehr als 310 000 S zahlenmäßig bestimmt ist.
+
+## § 26c
+<!-- {"label":"§ 26c","id":"NOR12036653","since":"1994-01-01","amended_by":"BGBl. Nr. 247/1993"} -->
+
+**Einwendungsdurchgriff**
+§ 26c. (1) Erhält ein Verbraucher zur Finanzierung des Bezugs von Waren oder von Dienstleistungen einen Kredit von einem anderen als dem Leistenden (dem Lieferanten beziehungsweise dem Dienstleistungserbringer), so kann er die Befriedigung des Geldgebers - ungeachtet der Anwendbarkeit der §§ 17 bis 19 - auch verweigern, soweit ihm Einwendungen aus seinem Rechtsverhältnis zum Leistenden gegen diesen zustehen, sofern für den Bezug von Waren oder Dienstleistungen ein Kredit mit einer anderen Person vereinbart worden ist und
+- a) zwischen dem Kreditgeber und dem Leistenden eine vorherige Abmachung besteht, wonach Kredite an Kunden dieses Leistenden zum Zweck des Erwerbs von Waren oder der Inanspruchnahme von Dienstleistungen dieses Leistenden ausschließlich von diesem Kreditgeber bereitgestellt werden, und
+- b) der Verbraucher seinen Kredit im Rahmen dieser Abmachung erhält und
+- c) die unter den Kreditvertrag fallenden Waren oder Dienstleistungen nicht oder nur teilweise geliefert werden oder dem Liefervertrag nicht entsprechen und
+- d) der Verbraucher seine Rechte gegen den Lieferanten erfolglos geltend gemacht hat.
+(2) Abs. 1 gilt nicht für die im § 12a Abs. 2 Z 2 bis 4 genannten Rechtsgeschäfte.
 
 ## § 27
 <!-- {"label":"§ 27","id":"NOR12031509","since":"1979-10-01"} -->
