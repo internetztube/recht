@@ -13,7 +13,7 @@ language_status: "official"
 # Arbeitsmarktpolitik-Finanzierungsgesetz
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR40043998","since":"2003-01-01","amended_by":"BGBl. I Nr. 71/2003"} -->
+<!-- {"label":"§ 1","id":"NOR40059365","since":"2005-01-01","amended_by":"BGBl. I Nr. 136/2004"} -->
 
 Gebarung Arbeitsmarktpolitik
 § 1. (1) Durch die Einnahmen aus
@@ -22,7 +22,7 @@ Gebarung Arbeitsmarktpolitik
 - 3. den Beiträgen der Dienstgeber gemäß den §§ 5b und 5c,
 - 4. einem Beitrag der Bauarbeiter-Urlaubs- und Abfertigungskasse gemäß § 13j Abs. 3 des Bauarbeiter-Urlaubs- und Abfertigungsgesetzes (BUAG), BGBl. Nr. 414/1972,
 - 5. sonstigen bundesgesetzlich vorgesehenen Beiträgen und
-- 6. einem Beitrag des Arbeitsmarktservice an den Bund gemäß § 6 Abs. 1
+- 6. sonstigen zur Verfügung gestellten Mitteln
 sind die Ausgaben gemäß Abs. 2 zu bestreiten.
 (2) Die Einnahmen gemäß Abs. 1 sind für folgende Ausgaben zu verwenden:
 - 1. für die Abgeltung der Personal- und Sachausgaben des Arbeitsmarktservice [§ 41 Abs. 1 des Arbeitsmarktservicegesetzes (AMSG)], BGBl. Nr. 313/1994,
@@ -32,13 +32,14 @@ sind die Ausgaben gemäß Abs. 2 zu bestreiten.
 - 5. für Kurzarbeitsbeihilfen nach dem Arbeitsmarktförderungsgesetz (AMFG), BGBl. Nr. 31/1969,
 - 6. für Kostenersätze für die Durchführung und Auswertung statistischer Erhebungen über Arbeitskräfte,
 - 7. für Leistungen gemäß § 447g Abs. 3 des Allgemeinen Sozialversicherungsgesetzes (ASVG), BGBl. Nr. 189/1955,
-- 8. für Ersatzleistungen an das Arbeitsmarktservice gemäß § 48 Abs. 6 AMSG,
+- 8. für Ersatzleistungen an das Arbeitsmarktservice gemäß § 48 Abs. 5 AMSG,
 - 9. für Aufwendungen des Bundesministers für Wirtschaft und Arbeit gemäß § 59 AMSG bis zum Höchstausmaß von 0,25 vH der Einnahmen gemäß Abs. 1 Z 1,
 - 10. für einen Beitrag zu den Aufwendungen nach dem Bauarbeiter-Schlechtwetterentschädigungsgesetz (BSchEG), BGBl. Nr. 129/1957,
-- 11. für Überweisungen des Bundes an das Arbeitsmarktservice gemäß § 6 Abs. 2,
-- 12. für Überweisungen an den Ausgleichsfonds der Träger der Pensionsversicherung gemäß § 6 Abs. 3 und
+- 11. für Überweisungen des Bundes an das Arbeitsmarktservice gemäß § 6 Abs. 1,
+- 12. für Überweisungen an Träger der Pensionsversicherung gemäß § 6 Abs. 2 und
 - 13. für sonstige in diesem Bundesgesetz vorgesehene Überweisungen.
 (3) Kurzarbeitsbeihilfen nach dem AMFG und Beihilfen nach dem AMSG können aus dem für Leistungen nach dem Arbeitslosenversicherungsgesetz 1977 vorgesehenen Aufwand bedeckt werden.
+(4) Abgänge in der Gebarung Arbeitsmarktpolitik sind vom Bund zu tragen.
 
 ## § 2
 <!-- {"label":"§ 2","id":"NOR40043999","since":"2004-01-01","amended_by":"BGBl. I Nr. 71/2003"} -->
@@ -92,9 +93,9 @@ Einhebung des Arbeitslosenversicherungsbeitrages
 - 3. das Dienstverhältnis nicht für die Dauer von mindestens einem Monat vereinbart wird oder die eingestellte Person nicht mindestens einen Monat lang durchlaufend arbeitslosenversicherungspflichtig beschäftigt wird.
 
 ## § 5b
-<!-- {"label":"§ 5b","id":"NOR40044000","since":"2004-01-01","amended_by":"BGBl. I Nr. 71/2003"} -->
+<!-- {"label":"§ 5b","id":"NOR40059366","since":"2005-01-01"} -->
 
-Arbeitslosenversicherungsbeitrag bei Freisetzung Älterer
+**Arbeitslosenversicherungsbeitrag bei Freisetzung Älterer**
 § 5b. (1) Wird das Dienstverhältnis einer Person, die zum Beendigungszeitpunkt das 50. Lebensjahr vollendet oder überschritten hat, aufgelöst, so hat der Dienstgeber einen Beitrag zu entrichten, wenn das Dienstverhältnis mindestens zehn Jahre gedauert hat. Bei der Berechnung der Dauer des Dienstverhältnisses werden Unterbrechungen der Beschäftigung bis zu einem Jahr sowie die Zeit der Beschäftigung in einem anderen Unternehmen innerhalb eines Konzerns oder innerhalb einer Gesellschaft nach bürgerlichem Recht (zB ARGE) eingerechnet.
 (2) Die Beitragspflicht besteht nicht, wenn
 - 1. die Dienstnehmerin oder der Dienstnehmer
@@ -102,7 +103,7 @@ Arbeitslosenversicherungsbeitrag bei Freisetzung Älterer
   - b) ohne wichtigen Grund vorzeitig ausgetreten ist oder
   - c) aus gesundheitlichen Gründen vorzeitig ausgetreten ist oder
   - d) im Zeitpunkt der Auflösung des Dienstverhältnisses einen Anspruch auf eine Invaliditäts- oder Berufsunfähigkeitspension hat oder
-  - e) zum Zeitpunkt der Auflösung des Dienstverhältnisses das frühestmögliche Pensionsanfallsalter erreicht hat oder
+  - e) zum Zeitpunkt der Auflösung des Dienstverhältnisses die Anspruchsvoraussetzungen für eine andere (vorzeitige) Alterspension als die Korridorpension gemäß § 4 Abs. 2 des Allgemeinen Pensionsgesetzes (APG), BGBl. I Nr. 142/2004, erfüllt oder
   - f) im Zeitpunkt der Auflösung des Dienstverhältnisses die Voraussetzungen für die Inanspruchnahme eines Sonderruhegeldes nach Art. X des Nachtschwerarbeitsgesetzes (NSchG), BGBl. Nr. 354/1981, erfüllt oder
 - 2. die Entlassung gerechtfertigt ist oder
 - 3. innerhalb eines Konzerns oder innerhalb einer Gesellschaft nach bürgerlichem Recht (zB ARGE) im unmittelbaren Anschluss an das beendete Dienstverhältnis ein neues Dienstverhältnis begründet wird oder
@@ -122,25 +123,22 @@ Arbeitslosenversicherungsbeitrag bei Freisetzung Älterer
 (2) Die Beiträge gemäß § 5b sind vom Dienstgeber binnen vier Wochen nach Beendigung des Dienstverhältnisses zu entrichten. Im Falle der Einbringung einer Klage über die Berechtigung der Beendigung des Dienstverhältnisses ist die Verjährung der Beiträge ab der Klagseinbringung bis zur Zustellung der Ausfertigung der Entscheidung des Gerichtes an den zuständigen Krankenversicherungsträger gemäß § 68 ASVG gehemmt.
 
 ## § 6
-<!-- {"label":"§ 6","id":"NOR40044001","since":"2003-01-01","amended_by":"BGBl. I Nr. 71/2003"} -->
+<!-- {"label":"§ 6","id":"NOR40059367","since":"2005-01-01","amended_by":"BGBl. I Nr. 136/2004"} -->
 
 Sonstige Beiträge und Überweisungen
-§ 6. (1) Der Beitrag gemäß § 1 Abs. 1 Z 6 ist, soweit es die Vermögenslage des Arbeitsmarktservice unter Hinzurechnung der Kreditaufnahmemöglichkeiten gemäß § 48 AMSG zulässt, zum Ausgleich der Gebarung Arbeitsmarktpolitik in der Höhe zu leisten, wie in einem Kalenderjahr die Ausgaben gemäß § 1 Abs. 2, ausgenommen Z 11, die Einnahmen gemäß § 1 Abs. 1, ausgenommen Z 6, übersteigen.
-(2) Die Überweisungen an das Arbeitsmarktservice gemäß § 1 Abs. 2 Z 11 sind zum Ausgleich der Gebarung Arbeitsmarktpolitik in der Höhe zu leisten, wie in einem Kalenderjahr die Einnahmen gemäß § 1 Abs. 1, ausgenommen Z 6, die Ausgaben gemäß § 1 Abs. 2, ausgenommen Z 11, übersteigen.
-(3) Das Arbeitsmarktservice hat in den Jahren 2003 und 2004 aus der Gebarung Arbeitsmarktpolitik je 356 096 887 € an den beim Hauptverband der Sozialversicherungsträger eingerichteten Ausgleichsfonds der Träger der Pensionsversicherung (§ 447g ASVG) zur pauschalen Abgeltung der Aufwendungen für vorzeitige Alterspensionen bei Arbeitslosigkeit zu überweisen. Das Arbeitsmarktservice hat ab dem Jahr 2005 aus der Gebarung Arbeitsmarktpolitik die angefallenen Aufwendungen für vorzeitige Alterspensionen bei Arbeitslosigkeit auf der Grundlage einer entsprechenden Kostenrechnung jährlich im Nachhinein durch Überweisung an den beim Hauptverband der Sozialversicherungsträger eingerichteten Ausgleichsfonds der Träger der Pensionsversicherung (§ 447g ASVG) abzugelten.
-(4) Wenn durch die Überweisung gemäß Abs. 3 ein Abgang in der Gebarung Arbeitsmarktpolitik entsteht, ist dieser vom Bund zu tragen.
-(5) Das Arbeitsmarktservice hat ab dem Jahr 2005 aus der Gebarung Arbeitsmarktpolitik für Zwecke der unternehmensbezogenen Arbeitsmarktförderung einen 21 801 850 € nicht übersteigenden Betrag in jener Höhe, um den die erforderlichen Zahlungen den Bundesvoranschlag für diesen Zweck überschreiten, an den Bund zu überweisen.
+§ 6. (1) Die Überweisungen an das Arbeitsmarktservice gemäß § 1 Abs. 2 Z 11 sind zum Ausgleich der Gebarung Arbeitsmarktpolitik in der Höhe zu leisten, in der in einem Kalenderjahr die Einnahmen gemäß § 1 Abs. 1 die Ausgaben gemäß § 1 Abs. 2, ausgenommen Z 11, übersteigen.
+(2) Das Arbeitsmarktservice hat in den Jahren 2005 und 2006 unter der Voraussetzung, dass § 44 Abs. 1 Z 13 ASVG in der Fassung des Pensionsharmonisierungsgesetzes noch nicht anzuwenden ist, aus der Gebarung Arbeitsmarktpolitik je 228 000 000 Euro an die Pensionsversicherungsanstalt zur pauschalen Abgeltung der Aufwendungen für vorzeitige Alterspensionen bei Arbeitslosigkeit zu überweisen.
+(3) Das Arbeitsmarktservice ist berechtigt, im Jahr 2005 bis zu 6 800 000 Euro und im Jahr 2006 bis zu 20 100 000 Euro aus den für Zwecke der unternehmensbezogenen Arbeitsmarktförderung nicht verwendeten Mitteln für Leistungen gemäß § 1 Abs. 2 Z 2 zu verwenden.“
+(4) Das Arbeitsmarktservice hat ab dem Jahr 2007 aus der Gebarung Arbeitsmarktpolitik für Zwecke der unternehmensbezogenen Arbeitsmarktförderung einen 21 801 850 Euro nicht übersteigenden Betrag in jener Höhe, um den die erforderlichen Zahlungen den Bundesvoranschlag für diesen Zweck überschreiten, an den Bund zu überweisen.
 
 ## § 7
-<!-- {"label":"§ 7","id":"NOR40053756","since":"2004-01-01","amended_by":"BGBl. I Nr. 77/2004"} -->
+<!-- {"label":"§ 7","id":"NOR40059368","since":"2005-01-01","amended_by":"BGBl. I Nr. 136/2004"} -->
 
-Vorschußpflichten und Abrechnung
-§ 7. (1) Der Bund bestreitet die Ausgaben gemäß § 1 Abs. 2, ausgenommen Z 11, vorschussweise. Dem Bund fließen die Einnahmen gemäß § 1 Abs. 1 ausgenommen Z 9 (Anm.: richtig Z 6), zu.
-(2) Der Beitrag gemäß § 1 Abs. 1 Z 6 ist wie folgt zu bevorschussen: Auf der Grundlage des Ergebnisses der Gebarung Arbeitsmarktpolitik des 1. bis 3. Quartals ist eine Prognose des Gebarungsergebnisses des Finanzjahres zu erstellen und ist der voraussichtliche Beitrag in der entsprechenden Höhe zu bevorschussen.
-(3) Die Abgeltung der Personal- und Sachausgaben (§ 1 Abs. 2 Z 1) ist dem Arbeitsmarktservice vorschussweise in monatlichen Teilbeträgen jeweils in Höhe eines Zwölftels des entsprechenden bundesfinanzgesetzlichen Ansatzes jeweils bis zum Fünften des Monats zu überweisen. Am Ende eines Kalenderjahres ist vom Arbeitsmarktservice dem Bund unverzüglich eine vorläufige Abrechnung der Personal- und Sachausgaben zu übermitteln, auf deren Grundlage der vorläufige Ausgleich der Verpflichtungen zwischen Bund und Arbeitsmarktservice zu erfolgen hat.
-(4) Die Ersatzleistungen des Bundes an das Arbeitsmarktservice gemäß § 1 Abs. 2 Z 8 sind so rechtzeitig anzuweisen, dass der zwischen dem Arbeitsmarktservice und dem jeweiligen Kreditgeber vereinbarte Tilgungsplan erfüllt werden kann.
-(5) Der Beitrag gemäß § 1 Abs. 1 Z 6 und der Überweisungsbetrag gemäß § 1 Abs. 2 Z 11 sind am Ende eines Finanzjahres im Zuge der Erstellung des vorläufigen Bundesrechnungsabschlusses der Gebarung Arbeitsmarktpolitik zu bemessen und sodann ist unverzüglich der Gebarungsausgleich durch Tätigung der Überweisungen durchzuführen. Die endgültige Abrechnung der Gebarung Arbeitsmarktpolitik hat auf Grund des Bundesrechnungsabschlusses zu erfolgen. Diese Überweisungen sind so rechtzeitig zu leisten, dass sie nach dem Bundeshaushaltsgesetz, BGBl. Nr. 213/1986, noch jenem Finanzjahr zugerechnet werden können, für die sie zu leisten sind.
-(6) Verbleibt in der Gebarung Arbeitsmarktpolitik trotz Anwendung des § 1 Abs. 1 Z 6 in Verbindung mit § 6 Abs. 1 ein Abgang, so ist dieser zunächst vom Bund zu tragen und dem Bund aus künftigen Gebarungsüberschüssen zu ersetzen. Zu diesem Zweck ist § 1 Abs. 2 Z 11 in den Folgejahren soweit nicht anzuwenden, soweit die vom Bund vorläufig getragenen Abgangsbeträge aus den Vorjahren nicht vollständig rückerstattet sind.
+**Vorschußpflichten und Abrechnung**
+§ 7. (1) Der Bund bestreitet die Ausgaben gemäß § 1 Abs. 2, ausgenommen Z 11, vorschussweise. Dem Bund fließen die Einnahmen gemäß § 1 Abs. 1 zu.
+(2) Die Abgeltung der Personal- und Sachausgaben (§ 1 Abs. 2 Z 1) ist dem Arbeitsmarktservice vorschussweise in monatlichen Teilbeträgen jeweils in Höhe eines Zwölftels des entsprechenden bundesfinanzgesetzlichen Ansatzes jeweils bis zum Fünften des Monats zu überweisen. Am Ende eines Kalenderjahres hat das Arbeitsmarktservice dem Bund unverzüglich eine vorläufige Abrechnung der Personalund Sachausgaben zu übermitteln, auf deren Grundlage der vorläufige Ausgleich der Verpflichtungen zwischen Bund und Arbeitsmarktservice zu erfolgen hat.
+(3) Die Ersatzleistungen des Bundes an das Arbeitsmarktservice gemäß § 1 Abs. 2 Z 8 sind so rechtzeitig anzuweisen, dass der zwischen dem Arbeitsmarktservice und dem jeweiligen Kreditgeber vereinbarte Tilgungsplan erfüllt werden kann.
+(4) Der Überweisungsbetrag gemäß § 1 Abs. 2 Z 11 ist am Ende eines Finanzjahres im Zuge der Erstellung des vorläufigen Bundesrechnungsabschlusses der Gebarung Arbeitsmarktpolitik zu bemessen und sodann ist unverzüglich der Gebarungsausgleich durch Tätigung der Überweisungen durchzuführen. Die endgültige Abrechnung der Gebarung Arbeitsmarktpolitik hat auf Grund des Bundesrechnungsabschlusses zu erfolgen. Die Überweisungen sind so rechtzeitig zu leisten, dass sie nach dem Bundeshaushaltsgesetz, BGBl. Nr. 213/1986, noch jenem Finanzjahr zugerechnet werden können, für die sie zu leisten sind.
 
 ## § 8
 <!-- {"label":"§ 8","id":"NOR12108428","since":"1995-01-01"} -->
