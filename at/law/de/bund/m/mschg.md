@@ -358,6 +358,16 @@ Spätere Geltendmachung der Karenz
 § 15j. (1) Lehnt der Dienstgeber des Vaters eine Teilzeitbeschäftigung ab und nimmt der Vater keine Karenz für diese Zeit in Anspruch, so kann die Dienstnehmerin für diese Zeit, längstens bis zum Ablauf des zweiten Lebensjahres des Kindes Karenz in Anspruch nehmen.
 (2) Die Dienstnehmerin hat Beginn und Dauer der Karenz unverzüglich nach der Ablehnung der Teilzeitbeschäftigung durch den Dienstgeber des Vaters bekannt zu geben und die anspruchsbegründenden Umstände nachzuweisen.
 
+## § 15k
+<!-- {"label":"§ 15k","id":"NOR40033110","since":"2003-01-01","amended_by":"BGBl. I Nr. 100/2002"} -->
+
+Austritt aus Anlass der Geburt eines Kindes
+§ 15k. Die Dienstnehmerin kann
+- 1. nach der Geburt eines lebenden Kindes während der Schutzfrist nach § 5 Abs. 1,
+- 2. nach der Annahme eines Kindes, welches das zweite Lebensjahr noch nicht vollendet hat, an Kindes Statt (§ 15c Abs. 1 Z 1) oder nach Übernahme eines solchen Kindes in unentgeltliche Pflege (§ 15c Abs. 1 Z 2) innerhalb von acht Wochen,
+- 3. bei Inanspruchnahme einer Karenz nach §§ 15, 15a, 15c, 15d oder 15j bis spätestens drei Monate vor Ende der Karenz
+ihren vorzeitigen Austritt aus dem Dienstverhältnis erklären.
+
 ## § 16
 <!-- {"label":"§ 16","id":"NOR12117711","since":"2000-01-01","amended_by":"BGBl. I Nr. 153/1999"} -->
 
@@ -416,7 +426,7 @@ stehen, weiters für Dienstnehmerinnen in einem Dienstverhältnis zu einer Stift
 (2) Unbeschadet der im § 12 Abs. 2 angeführten Entlassungsgründe kann das Gericht die Zustimmung zur Entlassung erteilen, wenn sich nachträglich herausstellt, daß die Vertragsbedienstete die Aufnahme in das Dienstverhältnis durch unwahre Angaben, ungültige Urkunden oder durch Verschweigen von Umständen erschlichen hat, die ihre Aufnahme nach den Bestimmungen des Vertragsbedienstetengesetzes oder anderer österreichischer Rechtsvorschriften ausgeschlossen hätten.
 
 ## § 23
-<!-- {"label":"§ 23","id":"NOR40022220","since":"2002-01-01","amended_by":"BGBl. I Nr. 103/2001"} -->
+<!-- {"label":"§ 23","id":"NOR40033111","since":"2003-01-01","amended_by":"BGBl. I Nr. 100/2002"} -->
 
 § 23. (1) § 15 Abs. 3 letzter Satz und § 15a Abs. 3 letzter Satz sind mit der Maßgabe anzuwenden, dass Karenz gewährt werden kann, sofern nicht zwingende dienstliche Gründe entgegenstehen.
 (2) § 15b ist mit der Maßgabe anzuwenden, dass die Beamtin aufgeschobene Karenz zu dem von ihr gewünschten Zeitpunkt in Anspruch nehmen kann.
@@ -453,6 +463,10 @@ RDG.
 - 2. im § 15h Abs. 10 und 11 die Verweisung auf die §§ 10 und 12 mit den Änderungen anzuwenden ist, die sich aus den §§ 20 bis 22 ergeben.
 (13) § 15f Abs. 4 ist nicht anzuwenden. Wird der gemeinsame Haushalt der Mutter mit dem Kind aufgehoben, so endet die Karenz nach diesem Bundesgesetz. Die Bedienstete gilt ab diesem Zeitpunkt bis zum Ende der ursprünglich nach diesem Bundesgesetz gewährten Karenz als gegen Entfall der Bezüge im Sinne der dienstrechtlichen Vorschriften beurlaubt. Wenn es der Dienstgeber jedoch begehrt, hat die Bedienstete vorzeitig den Dienst anzutreten.
 (14) § 15e Abs. 2 ist auf Richterinnen nicht anzuwenden.
+(15) § 15k ist nicht anzuwenden auf
+- 1. öffentlich-rechtliche Dienstnehmerinnen und
+- 2. Vertragsbedienstete, deren Dienstverhältnis vor dem 1. Jänner 2003 begonnen hat, soweit nicht durch Verordnung gemäß § 46 Abs. 1 letzter Satz des Betrieblichen Mitarbeitervorsorgegesetzes (BMVG), BGBl. I Nr. 100/2002, etwas
+anderes angeordnet wird.
 
 ## § 24
 <!-- {"label":"§ 24","id":"NOR12110940","since":"1995-07-01","amended_by":"BGBl. Nr. 434/1995"} -->
