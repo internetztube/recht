@@ -105,7 +105,7 @@ language_status: "official"
 - 3. die Beschlußfassung über Maßnahmen im Sinne des § 4 Abs. 2, soweit solche Maßnahmen über den Wirkungsbereich einer einzelnen Arbeiterkammer hinausgehen. Soweit solche Maßnahmen finanzielle Auswirkungen haben, sind Beschlüsse nur nach Maßgabe des § 85 Abs. 3 wirksam.
 
 ## § 10
-<!-- {"label":"§ 10","id":"NOR12105782","since":"1992-01-01"} -->
+<!-- {"label":"§ 10","id":"NOR12112102","since":"1996-08-01","amended_by":"BGBl. Nr. 411/1996"} -->
 
 **Abschnitt 3**
 **Zugehörigkeit**
@@ -124,7 +124,7 @@ language_status: "official"
 - 2. Geschäftsführer und Vorstandsmitglieder, wenn das Unternehmen in der Rechtsform einer Kapitalgesellschaft betrieben wird; in Unternehmen mit anderer Rechtsform – unbeschadet Abs. 2 Z 4 – leitende Angestellte, denen dauernd maßgebender Einfluß auf die Führung des Unternehmens zusteht;
 - 3. Ärzte, Rechts- und Patentanwaltsanwärter, Notariatskandidaten und Berufsanwärter der Wirtschaftstreuhänder;
 - 4. in öffentlichen oder Anstaltsapotheken angestellte pharmazeutische Fachkräfte;
-- 5. Seelsorger von Kirchen und Religionsgesellschaften sowie Ordensangehörige, wenn sie nicht in einem der gesetzlichen Krankenversicherungspflicht unterliegenden Arbeitsverhältnis stehen;
+- 5. Seelsorger von Kirchen und Religionsgesellschaften sowie Ordensangehörige, wenn sie nicht in einem der gesetzlichen Krankenversicherungspflicht – ausgenommen nach § 4 Abs. 1 Z 13 des Allgemeinen Sozialversicherungsgesetzes – unterliegenden Arbeitsverhältnis stehen;
 - 6. land- und forstwirtschaftliche Arbeiter und Angestellte, unbeschadet des § 101 Abs. 2;
 - 7. Arbeitnehmer der öffentlich-rechtlichen Körperschaften und der kollektivvertragsfähigen Berufsvereinigungen der Land- und Forstwirtschaft, soweit sie nicht in Betrieben, Anstalten und Fonds beschäftigt sind.
 (3) Die örtliche Zugehörigkeit richtet sich nach dem Ort der Beschäftigung, bei Arbeitslosen (Abs. 1 Z 1) nach dem Wohnsitz, an dem sich der Arbeitslose überwiegend tatsächlich aufhält.
