@@ -111,6 +111,17 @@ unbeachtlich ist, ob eine Verfügung gemäß § 7 Abs. 3 Z 1 bis 3 BPG erfolgt o
 - 3. ein Anspruch auf Leistung eines Abfindungsbetrages nach § 5 Abs. 2 Arbeitsvertragsrechts-Anpassungsgesetz, BGBl. Nr. 459/1993, in der jeweils geltenden Fassung, so gebührt für den Abfindungsbetrag eine Zahlung in der Höhe von 24 Monatsbeträgen, wobei sich die Höhe des Monatsbetrages aus dem Abfindungsbetrag unter sinngemäßer Anwendung der Berechnungsvorschriften des § 7 Abs. 3 Z 4 BPG ergibt; dasselbe gilt, wenn in einem Insolvenzverfahren der Anspruch auf Abfindung wegen eines Betriebsüberganges entsteht.
 (6) Besteht am Stichtag (Abs. 5) Anspruch auf Zahlung einer Pension aus einer Leistungszusage, die nicht dem Betriebspensionsgesetz unterliegt, gebührt als Insolvenz-Ausfallgeld für nach dem Stichtag gebührende Leistungen ausschließlich eine einmalige Zahlung von zwölf Monatsbeträgen.
 
+## § 3a
+<!-- {"label":"§ 3a","id":"NOR12112722","since":"1997-08-20","amended_by":"BGBl. I Nr. 107/1997"} -->
+
+Für laufendes Entgelt
+§ 3a. (1) (Anm.: tritt am 1. 4. 1998 in Kraft)
+(2) (Anm.: tritt am 1. 10. 1997 in Kraft)
+(3) (Anm.: tritt am 1. 10. 1997 in Kraft)
+(4) (Anm.: tritt am 1. 10. 1997 in Kraft)
+in den übrigen Fällen
+(5) Insolvenz-Ausfallgeld gebührt im Fall eines Beschlusses nach § 1 Abs. 1 Z 3 bis 6, soweit nicht anderes bestimmt ist, für laufendes Entgelt einschließlich der gebührenden Sonderzahlungen, die bis zum Ende des dritten Monats entstanden sind, der auf den Stichtag (§ 3 Abs. 1) folgt.
+
 ## § 4
 <!-- {"label":"§ 4","id":"NOR12098254","since":"1994-07-01","amended_by":"BGBl. Nr. 314/1994"} -->
 
@@ -205,7 +216,7 @@ Aufbringung der Mittel und Deckung des Aufwandes
 (5) Die Mittel des Insolvenz-Ausfallgeld-Fonds gemäß Abs. 1 Z 1 bis 4 sind für den Aufwand gemäß § 12 Abs. 1 zweckgebunden.
 
 ## § 13
-<!-- {"label":"§ 13","id":"NOR12112370","since":"1996-12-31","amended_by":"BGBl. Nr. 754/1996"} -->
+<!-- {"label":"§ 13","id":"NOR12112731","since":"1997-08-20","amended_by":"BGBl. I Nr. 107/1997"} -->
 
 Insolvenz-Ausfallgeld-Fonds
 § 13. (1) Die Mittel gemäß § 12 Abs. 1 sind einem Insolvenz-Ausfallgeld-Fonds (im folgenden „Fonds'' bezeichnet) zuzuführen. Dieser Fonds wird beim Bundesministerium für soziale Verwaltung eingerichtet und besitzt Rechtspersönlichkeit. Der Fonds wird vom Bundesminister für soziale Verwaltung vertreten. Überträgt der Bundesminister für soziale Verwaltung die Verwaltung des Fonds durch Geschäftsordnung an Bundesdienststellen, so hat der Fonds dem Bund den dadurch entstehenden Verwaltungsaufwand jährlich im nachhinein zu vergüten. Die Vergütung wird mit dem 14fachen Jahresbezug eines Beamten der Allgemeinen Verwaltung der Dienstklasse V, Gehaltsstufe 2, einschließlich der Verwaltungsdienstzulage, festgesetzt.
@@ -218,7 +229,8 @@ Insolvenz-Ausfallgeld-Fonds
 (8) Hinsichtlich der nachstehenden Angelegenheiten von grundsätzlicher Bedeutung sind die gesetzlichen Interessenvertretungen der Arbeitgeber und Arbeitnehmer zu hören:
 - 1. vor Erlassung einer Verordnung über Höhe und Änderung des Zuschlages gemäß § 12 Abs. 1 Z 4;
 - 2. vor Erstellung des Voranschlages, des Rechnungsabschlusses und des Geschäftsberichtes gemäß § 13 Abs. 2;
-- 3. vor Erlassung von Durchführungsrichtlinien grundsätzlicher Art, insbesondere hinsichtlich der gesicherten Ansprüche im Sinne des § 1 Abs. 2 Z 4.
+- 3. (Anm.: tritt am 1. 9. 1997 in Kraft)
+- 4. vor Erlassung von Durchführungsrichtlinien grundsätzlicher Art, insbesondere hinsichtlich der gesicherten Ansprüche im Sinne des § 1 Abs. 2 Z 4;
 
 ## § 13a
 <!-- {"label":"§ 13a","id":"NOR12098264","since":"1986-08-01","amended_by":"BGBl. Nr. 395/1986"} -->
@@ -281,7 +293,7 @@ Strafbestimmungen
 (6) Der Reservefonds der Arbeitslosenversicherung (§64 AlVG1958) hat bis zu 200 Millionen Schilling je nach Bedarf auf das Konto des Insolvenz-Ausfallgeld-Fonds im Jahre 1978 zu überweisen. Bei dieser Überweisung handelt es sich um ein verzinsliches Darlehen, das bis spätestens 31.Dezember 1981 zurückzuzahlen ist. Die Zinsen sind in der Höhe des jeweiligen Eckzinssatzes bei zweijähriger Bindung zu leisten. Bei der Festsetzung des Beitragszuschlages ist auf die Rückzahlung des Darlehens entsprechend Bedacht zu nehmen.
 
 ## § 17a
-<!-- {"label":"§ 17a","id":"NOR12112373","since":"1996-12-31","amended_by":"BGBl. Nr. 754/1996"} -->
+<!-- {"label":"§ 17a","id":"NOR12112734","since":"1997-08-20","amended_by":"BGBl. I Nr. 107/1997"} -->
 
 Novellen; Inkrafttreten und Übergangsbestimmungen
 § 17a. (1) § 1 Abs. 1 Z 3, § 1a, § 3 Abs. 2 Z 1 und Abs. 3a, § 6 Abs. 1 Z 3 und Z 4, der an § 7 Abs. 1 angefügte Satz, § 7 Abs. 6 letzter Satz, § 7 Abs. 7 und die im § 13 Abs. 4 anstelle des letzten Satzes tretenden Sätze in der Fassung des Bundesgesetzes BGBl. Nr. 835/1992 treten mit 1. Jänner 1993 in Kraft.
@@ -293,6 +305,11 @@ Novellen; Inkrafttreten und Übergangsbestimmungen
 (7) § 3 Abs. 5 und 6 und § 7 Abs. 8 in der Fassung des Bundesgesetzes BGBl. Nr. 754/1996 treten mit 1. Jänner 1997 in Kraft. Sie sind auf Beschlüsse über die Eröffnung eines Insolvenzverfahrens nach § 1 Abs. 1 oder über einen anderen Insolvenztatbestand nach § 1 Abs. 1 Z 3 bis 7 nicht anzuwenden, die vor dem 1. Jänner 1997 gefaßt wurden.
 (8) § 12 Abs. 1, § 12 Abs. 2, § 12 Abs. 4, § 12 Abs. 5, § 13 Abs. 5, § 13 Abs. 8 Z 1, § 13b und § 14 Abs. 4 in der Fassung des Bundesgesetzes BGBl. Nr. 754/1996 treten mit Beginn der Beitragsperiode 1997 in Kraft. Gewährte Darlehen nach § 12 Abs. 1 Z 4 in Verbindung mit § 13 Abs. 5 in der Fassung vor dem Bundesgesetz BGBl. Nr. 754/1996 sind nach den bisherigen Bestimmungen abzuwickeln.
 (9) Der vom Arbeitgeber zu tragende Zuschlag gemäß § 12 Abs. 1 Z 4 in der Fassung des Bundesgesetzes BGBl. Nr. 754/1996 wird für das Beitragsjahr 1997 mit 0,7 vH festgesetzt.
+(10) § 1 Abs. 1, 3 und 5, § 2, § 3, § 3a Abs. 2 bis 4, § 3b, § 3c, § 3d, § 5 Abs. 1, § 6 Abs. 1, 4 und 7, § 7 Abs. 1, 6a und 7, § 11 Abs. 3 und § 13a Abs. 3 in der Fassung des Bundesgesetzes BGBl. I. Nr. 107/1997 treten mit 1. Oktober 1997 in Kraft und sind anzuwenden, wenn der Beschluß über die Eröffnung eines Insolvenzverfahrens nach § 1 Abs. 1 bzw. der sonst nach § 1 Abs. 1 maßgebende Beschluß nach dem 30. September 1997 gefaßt wurde. § 1 Abs. 1, 3 und 5, § 2, § 3, § 5 Abs. 1, § 6 Abs. 1, 4 und 7, § 7 Abs. 1, 6a und 7, § 11 Abs. 3 und § 13a Abs. 3 in der Fassung vor dem Bundesgesetz BGBl. I Nr. 107/1997 sind weiterhin anzuwenden, wenn der Beschluß über die Eröffnung eines Insolvenzverfahrens nach § 1 Abs. 1 bzw. der sonst nach § 1 Abs. 1 maßgebende Beschluß vor dem 1. Oktober 1997 gefaßt wurde. § 1 Abs. 1 Z 5, § 1 Abs. 3 Z 2 lit. a und § 13a Abs. 3 Z 6 in der Fassung vor dem Bundesgesetz BGBl. I Nr. 107/1997 sind weiterhin anzuwenden, sofern die Eröffnung des Vorverfahrens vor dem 1. Oktober 1997 erfolgt ist.
+(11) § 3a Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 107/1997 tritt mit 1. April 1998 in Kraft und ist nicht anzuwenden, wenn der Beschluß über die Eröffnung eines Insolvenzverfahrens nach § 1 Abs. 1 bzw. der sonst nach § 1 Abs. 1 maßgebende Beschluß vor dem 1. April 1998 gefaßt wurde.
+(12) § 1 Abs. 6 Z 5, § 1a Abs. 1, § 2, § 3 Abs. 2, § 5 Abs. 4, § 12 Abs. 1 Z 4 und § 13b in der Fassung des Bundesgesetzes BGBl. I Nr. 107/1997 treten mit 1. Oktober 1997 in Kraft. Bis zur Erlassung der Verordnung gemäß Abs. 13 ist § 3 Abs. 2 mit der Maßgabe anzuwenden, daß Insolvenz-Ausfallgeld für Zinsen für Zeiträume ab dem nach § 6 Abs. 1 in Frage kommenden Zeitpunkt im Ausmaß von sechs Monaten gebührt.
+(13) § 13 Abs. 5 und § 13 Abs. 8 Z 5 in der Fassung des Bundesgesetzes BGBl. I Nr. 107/1997 treten in Kraft, wenn die notwendigen technischen und personellen Voraussetzungen vorliegen. Der Bundesminister für Arbeit, Gesundheit und Soziales hat das Vorliegen dieser Voraussetzungen mit Verordnung festzustellen. Die entsprechende Verordnung ist bis spätestens 31. Dezember 2002 zu erlassen.
+(14) § 13 Abs. 1 fünfter bis achter Satz, § 13 Abs. 2 und § 13 Abs. 8 Z 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 107/1997 treten mit 1. September 1997 mit der Maßgabe in Kraft, daß abweichend von § 13 Abs. 1 letzter Satz in den Geschäftsjahren des Insolvenz-Ausfallgeld-Fonds 1998 bis einschließlich 2002 der gesamte Gegenwert der gemäß § 13 Abs. 1 fünfter Satz zulässigen finanziellen Mittel den 175fachen Jahresbezug nach dem fünften Satz nicht überschreiten darf. Der Plan gemäß § 13 Abs. 1 fünfter Satz in der Fassung des Bundesgesetzes BGBl. I Nr. 107/1997 für das Geschäftsjahr 1998 ist bis spätestens 1. Jänner 1998 zu erstellen.
 
 ## § 18
 <!-- {"label":"§ 18","id":"NOR12098270","since":"1987-01-01","amended_by":"BGBl. Nr. 104/1985"} -->
