@@ -13,292 +13,207 @@ language_status: "official"
 # GBK/GAW-Gesetz
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR12099253","since":"1990-07-14","amended_by":"BGBl. Nr. 410/1990"} -->
-
-**I. Teil**
-**Geltungsbereich**
-§ 1. (1) Die Bestimmungen des I. Teiles gelten für Arbeitsverhältnisse aller Art, die auf privatrechtlichem Vertrag beruhen.
-(2) Ausgenommen sind Arbeitsverhältnisse
-- 1. der land- und forstwirtschaftlichen Arbeiter im Sinne des Landarbeitsgesetzes 1984, BGBl. Nr. 287;
-- 2. zu einem Land, einem Gemeindeverband oder einer Gemeinde;
-- 3. zum Bund.
-(3) Die Bestimmungen des I. Teiles gelten auch für Beschäftigungsverhältnisse, auf die das Heimarbeitsgesetz 1960, BGBl. Nr. 105/1961, anzuwenden ist.
-(4) Bei allen personenbezogenen Bezeichnungen (Arbeitnehmer, Stellenwerber, Arbeitgeber, Vorsitzender der Gleichbehandlungskommission) gilt die gewählte Form für beide Geschlechter.
-
-## § 2
-<!-- {"label":"§ 2","id":"NOR12114377","since":"1998-05-01","amended_by":"BGBl. I Nr. 44/1998"} -->
-
-**Gleichbehandlungsgebot**
-§ 2. (1) Auf Grund des Geschlechtes darf im Zusammenhang mit einem Arbeitsverhältnis niemand unmittelbar oder mittelbar diskriminiert werden, insbesondere nicht
-- 1. bei der Begründung des Arbeitsverhältnisses,
-- 2. bei der Festsetzung des Entgelts,
-- 3. bei der Gewährung freiwilliger Sozialleistungen, die kein Entgelt darstellen,
-- 4. bei Maßnahmen der Aus- und Weiterbildung auf betrieblicher Ebene,
-- 5. beim beruflichen Aufstieg, insbesondere bei Beförderungen,
-- 6. bei den sonstigen Arbeitsbedingungen und
-- 7. bei der Beendigung des Arbeitsverhältnisses.
-Diskriminierung ist jede benachteiligende Differenzierung, die ohne sachliche Rechtfertigung vorgenommen wird.
-(1a) Eine Diskriminierung auf Grund des Geschlechtes liegt auch vor, wenn der Arbeitnehmer im Zusammenhang mit seinem Arbeitsverhältnis
-- 1. vom Arbeitgeber selbst sexuell belästigt wird oder
-- 2. durch Dritte sexuell belästigt wird oder
-- 3. der Arbeitgeber es schuldhaft unterläßt, eine auf Grund gesetzlicher Bestimmungen, Normen der kollektiven Rechtsgestaltung oder des Arbeitsvertrages angemessene Abhilfe zu schaffen, wenn der Arbeitnehmer durch Dritte sexuell belästigt wird.
-(1b) Sexuelle Belästigung liegt vor, wenn ein der sexuellen Sphäre zugehöriges Verhalten gesetzt wird, das die Würde einer Person beeinträchtigt, für die betroffene Person unerwünscht, unangebracht oder anstößig ist und
-- 1. eine einschüchternde, feindselige oder demütigende Arbeitsumwelt für die betroffene Person schafft oder
-- 2. wenn der Umstand, daß die betroffene Person ein der sexuellen Sphäre zugehöriges Verhalten seitens des Arbeitgebers oder Vorgesetzten oder Kollegen zurückweist oder duldet, ausdrücklich oder stillschweigend zur Grundlage einer Entscheidung mit nachteiligen Auswirkungen auf den Zugang dieser Person zur Berufsausbildung, Beschäftigung, Weiterbeschäftigung, Beförderung oder Entlohnung oder zur Grundlage einer anderen nachteiligen Entscheidung über das Arbeitsverhältnis gemacht wird.
-(2) Betriebliche Einstufungsregelungen und Normen der kollektiven Rechtsgestaltung haben bei der Regelung der Entlohnungskriterien den Grundsatz des gleichen Entgelts für gleiche Arbeit oder für eine Arbeit, die als gleichwertig anerkannt wird, zu beachten und dürfen keine Kriterien für die Beurteilung der Arbeit der Frauen einerseits und der Arbeit der Männer andererseits vorschreiben, die zu einer Diskriminierung führen.
-(3) Die in Gesetzen, in Verordnungen, in Instrumenten der kollektiven Rechtsgestaltung oder in generellen mehrere Arbeitnehmerinnen umfassende Verfügungen des Arbeitgebers getroffenen vorübergehenden Sondermaßnahmen zur beschleunigten Herbeiführung der De-facto-Gleichberechtigung von Frau und Mann im Sinne des Art. 4 der UN-Konvention zur Beseitigung jeder Form von Diskriminierung der Frau, BGBl. Nr. 443/1982, gelten nicht als Diskriminierung im Sinne dieses Gesetzes. Der Bund kann für besondere Aufwendungen, die Arbeitgebern bei der Durchführung vorübergehende Sondermaßnahmen entstehen, Förderungen gewähren.
-
-## § 2a
-<!-- {"label":"§ 2a","id":"NOR40022253","since":"2002-01-01"} -->
-
-**Rechtsfolgen der Verletzung des Gleichbehandlungsgebotes**
-§ 2a. (1) Ist das Arbeitsverhältnis wegen einer vom Arbeitgeber zu vertretenden Verletzung des Gleichbehandlungsgebotes des § 2 Abs. 1 Z 1 nicht begründet worden, so ist der Arbeitgeber gegenüber dem Stellenwerber zum Schadenersatz im Ausmaß von bis zu zwei Monatsentgelten verpflichtet.
-(1a) Machen mehrere Bewerber Ansprüche nach Abs. 1 klagsweise geltend, so ist die Summe dieser Ersatzansprüche mit zwei Monatsentgelten begrenzt und auf die diskriminierten Kläger nach Köpfen aufzuteilen.
-(2) Erhält ein Arbeitnehmer wegen Verletzung des Gleichbehandlungsgebotes des § 2 Abs. 1 Z 2 durch den Arbeitgeber für gleiche Arbeit oder für eine Arbeit, die als gleichwertig anerkannt wird, ein geringeres Entgelt als ein Arbeitnehmer des anderen Geschlechtes, so hat er gegenüber dem Arbeitgeber Anspruch auf Bezahlung der Differenz.
-(3) Bei Verletzung des Gleichbehandlungsgebotes des § 2 Abs. 1 Z 3 hat der Arbeitnehmer Anspruch auf Gewährung der betreffenden Sozialleistung.
-(4) Bei Verletzung des Gleichbehandlungsgebotes des § 2 Abs. 1 Z 4 ist der Arbeitnehmer auf Verlangen in die entsprechenden betrieblichen Aus- und Weiterbildungsmaßnahmen einzubeziehen.
-(5) Ist ein Arbeitnehmer wegen einer vom Arbeitgeber zu vertretenden Verletzung des Gleichbehandlungsgebotes des § 2 Abs. 1 Z 5 nicht beruflich aufgestiegen, so ist der Arbeitgeber gegenüber dem Arbeitnehmer zum Schadenersatz verpflichtet. Der Ersatzanspruch ist der Höhe nach begrenzt mit der Entgeltdifferenz für vier Monate zwischen dem Entgelt, das der Arbeitnehmer bei erfolgtem beruflichen Aufstieg erhalten hätte, und dem tatsächlich erhaltenen Entgelt.
-(5a) Machen mehrere Arbeitnehmer Ansprüche nach Abs. 5 klagsweise geltend, so ist der Ersatzanspruch des einzelnen diskriminierten Bewerbers begrenzt mit der durch die Anzahl der diskriminierten Kläger geteilten Entgeltdifferenz für vier Monate zwischen dem Entgelt, das der Arbeitnehmer bei erfolgtem beruflichen Aufstieg erhalten hätte, und dem tatsächlich erhaltenen Entgelt.
-(6) Bei Verletzung des Gleichbehandlungsgebotes des § 2 Abs. 1 Z 6 hat der Arbeitnehmer Anspruch auf Gewährung der gleichen Arbeitsbedingungen wie ein Arbeitnehmer des anderen Geschlechtes.
-(7) Ein infolge sexueller Belästigung im Zusammenhang mit seinem Arbeitsverhältnis diskriminierter Arbeitnehmer hat gegenüber dem Belästiger und im Fall des § 2 Abs. 1a Z 3 auch gegenüber dem Arbeitgeber Anspruch auf Ersatz des erlittenen Schadens. Soweit der Nachteil nicht in einer Vermögenseinbuße besteht, hat der Arbeitnehmer zum Ausgleich des durch die Verletzung der Würde entstandenen Nachteils Anspruch auf angemessenen, mindestens jedoch auf 363,40 Euro Schadenersatz.
-(8) Ist das Arbeitsverhältnis vom Arbeitgeber wegen des Geschlechtes des Arbeitnehmers oder wegen der offenbar nicht unberechtigten Geltendmachung von Ansprüchen nach diesem Gesetz gekündigt oder vorzeitig beendet worden, so kann die Kündigung oder Entlassung beim Gericht angefochten werden.
-(9) Insoweit sich im Streitfall der Arbeitnehmer oder Stellenwerber auf einen Diskriminierungstatbestand im Sinne des § 2 Abs. 1 beruft, hat er diesen glaubhaft zu machen. Die Klage ist abzuweisen, wenn bei Abwägung aller Umstände eine höhere Wahrscheinlichkeit dafür spricht, daß ein anderes vom Arbeitgeber glaubhaft gemachtes Motiv für die unterschiedliche Behandlung ausschlaggebend war oder das andere Geschlecht unverzichtbare Voraussetzung für die auszuübende Tätigkeit ist.
-
-## § 2b
-<!-- {"label":"§ 2b","id":"NOR12099256","since":"1994-05-17"} -->
-
-**Förderungsmaßnahmen**
-§ 2b. Die Richtlinien über die Vergabe von Förderungen des Bundes für Unternehmen haben Förderungen nur für Unternehmen vorzusehen, die das Gleichbehandlungsgesetz beachten.
-
-## § 2c
-<!-- {"label":"§ 2c","id":"NOR12099257","since":"1990-07-14"} -->
-
-**Gebot der geschlechtsneutralen Stellenausschreibung**
-§ 2c. Der Arbeitgeber darf einen Arbeitsplatz, weder öffentlich noch innerhalb des Betriebes (Unternehmens) nur für Männer oder nur für Frauen ausschreiben oder durch Dritte ausschreiben lassen, es sei denn, ein bestimmtes Geschlecht ist unverzichtbare Voraussetzung für die Ausübung der vorgesehenen Tätigkeit. Die Ausschreibung darf auch keine zusätzlichen Anmerkungen enthalten, die auf ein bestimmtes Geschlecht schließen lassen.
-
-## § 3
-<!-- {"label":"§ 3","id":"NOR40024614","since":"2001-11-28","amended_by":"BGBl. I Nr. 129/2001"} -->
+<!-- {"label":"§ 1","id":"NOR40052966","since":"2004-07-01","amended_by":"BGBl. I Nr. 66/2004"} -->
 
 **Gleichbehandlungskommission**
-§ 3. (1) Beim Bundesministerium für soziale Sicherheit und Generationen ist eine Gleichbehandlungskommission einzurichten.
-(2) Die Kommission hat aus dem Vorsitzenden und zehn weiteren Mitgliedern zu bestehen. Den Vorsitz hat der Bundesminister/in für soziale Sicherheit und Generationen oder ein von ihm nach Anhörung der in Abs. 3 Z 1 bis 4 genannten Interessenvertretungen betrauter Bediensteter des Bundes zu führen.
-(2a) Eine/ein weitere/er Bedienstete/r des Bundes ist auf dieselbe Weise mit der Stellvertretung für die/den mit dem Vorsitz betraute/n Bedienstete/n des Bundes zu betrauen.
-(3) Der Kommission haben als weitere Mitglieder anzugehören:
+§ 1. (1) Beim Bundesministerium für Gesundheit und Frauen ist eine Gleichbehandlungskommission (GBK) einzurichten.
+(2) Die Gleichbehandlungskommission besteht aus drei Senaten. Die Senate sind für folgende Bereiche zuständig:
+- 1. Senat I für die Gleichbehandlung von Frauen und Männern in der Arbeitswelt (Teil I des Gleichbehandlungsgesetzes - GlBG, BGBl. I Nr. 66/2004);
+- 2. Senat II für die Gleichbehandlung ohne Unterschied der ethnischen Zugehörigkeit, der Religion oder der Weltanschauung, des Alters oder der sexuellen Orientierung in der Arbeitswelt (Teil II GlBG);
+- 3. Senat III für die Gleichbehandlung ohne Unterschied der ethnischen Zugehörigkeit in sonstigen Bereichen (Teil III, 1. Abschnitt GlBG).
+(3) Betrifft ein von der Gleichbehandlungskommission zu behandelnder Fall sowohl die Gleichbehandlung von Frauen und Männern in der Arbeitswelt als auch die Gleichbehandlung ohne Unterschied der ethnischen Zugehörigkeit, der Religion oder Weltanschauung, des Alters oder der sexuellen Orientierung in der Arbeitswelt, so ist Senat I zuständig. Er hat dabei auch die Bestimmungen über die Gleichbehandlung ohne Unterschied der ethnischen Zugehörigkeit, der Religion oder Weltanschauung, des Alters oder der sexuellen Orientierung in der Arbeitswelt (Teil II GlBG) anzuwenden.
+(4) Der/die Vorsitzende des Senates I hat die Tätigkeit der Gleichbehandlungskommission zu koordinieren.
+
+## § 2
+<!-- {"label":"§ 2","id":"NOR40052967","since":"2004-07-01","amended_by":"BGBl. I Nr. 66/2004"} -->
+
+**Zusammensetzung der Senate**
+§ 2. (1) Jeder Senat hat aus dem/der Vorsitzenden und weiteren Mitgliedern zu bestehen.
+(2) Dem Senat I haben als weitere Mitglieder anzugehören:
 - 1. zwei Mitglieder, die von der Wirtschaftskammer Österreich entsendet werden;
 - 2. zwei Mitglieder, die von der Bundeskammer für Arbeiter und Angestellte entsendet werden;
 - 3. zwei Mitglieder, die von der Vereinigung der Österreichischen Industrie entsendet werden;
 - 4. zwei Mitglieder, die vom Österreichischen Gewerkschaftsbund entsendet werden;
-- 5. ein Mitglied, das vom Bundesminister für Arbeit, Gesundheit und Soziales bestellt wird;
-- 6. ein Mitglied, das vom Bundeskanzler bestellt wird.
-(4) Bilden Förderungsrichtlinien oder Förderungsmaßnahmen (§ 2b) eines Bundesministeriums den Gegenstand der Beratungen der Kommission, so hat dieser als weiteres Mitglied ein Vertreter des betreffenden Bundesministeriums anzugehören.
-(5) Für jedes der in Abs. 3 genannten Mitglieder ist mindestens ein Ersatzmitglied zu entsenden bzw. zu bestellen. Die Funktionsdauer der Mitglieder und deren Ersatzmitglieder beträgt vier Jahre. Wiederentsendung bzw. Wiederbestellung sind zulässig. Bei Verzicht, Widerruf der Entsendung oder Bestellung, grober Verletzung oder Vernachlässigung der Pflichten sind die Mitglieder bzw. Ersatzmitglieder vom Bundeskanzler vor Ablauf der Funktionsdauer von ihrer Funktion zu entheben. Im Bedarfsfalle ist die Kommission durch Neuentsendungen bzw. Neubestellungen für den Rest der Funktionsdauer zu ergänzen. Wird das Entsendungsrecht bzw. das Bestellungsrecht nicht binnen zwei Monaten nach Aufforderung ausgeübt, so hat der Bundeskanzler die betreffenden Mitglieder bzw. Ersatzmitglieder zu bestellen.
-(6) Die im Abs. 3 Z 1 bis 4 genannten Mitglieder und deren Ersatzmitglieder haben vor Antritt ihrer Funktion dem Vorsitzenden die gewissenhafte und unparteiische Ausübung ihrer Tätigkeit zu geloben.
-(7) Jede der in Abs. 3 Z 1 bis 4 genannten Interessenvertretungen soll zumindest eine Frau als Mitglied entsenden. Bei der Entsendung der Ersatzmitglieder sollen von jeder Interessenvertretung mindestens 50% Frauen berücksichtigt werden.
+- 5. ein Mitglied, das vom/von der Bundeskanzler/in bestellt wird;
+- 6. ein Mitglied, das vom/von der Bundesminister/in für Gesundheit und Frauen bestellt wird;
+- 7. ein Mitglied, das vom/von der Bundesminister/in für Wirtschaft und Arbeit bestellt wird.
+(3) Dem Senat II haben als weitere Mitglieder anzugehören:
+- 1. zwei Mitglieder, die von der Wirtschaftskammer Österreich entsendet werden;
+- 2. zwei Mitglieder, die von der Bundeskammer für Arbeiter und Angestellte entsendet werden;
+- 3. zwei Mitglieder, die von der Vereinigung der Österreichischen Industrie entsendet werden;
+- 4. zwei Mitglieder, die vom Österreichischen Gewerkschaftsbund entsendet werden;
+- 5. ein Mitglied, das vom/von der Bundeskanzler/in bestellt wird;
+- 6. ein Mitglied, das vom/von der Bundesminister/in für Wirtschaft und Arbeit bestellt wird.
+(4) Dem Senat III haben als weitere Mitglieder anzugehören:
+- 1. zwei Mitglieder, die von der Wirtschaftskammer Österreich entsendet werden;
+- 2. zwei Mitglieder, die von der Bundeskammer für Arbeiter und Angestellte entsendet werden;
+- 3. ein Mitglied, das vom/von der Bundesminister/in für Bildung, Wissenschaft und Kultur bestellt wird;
+- 4. ein Mitglied, das vom/von der Bundeskanzler/in bestellt wird;
+- 5. ein Mitglied, das vom/von der Bundesminister/in für Inneres bestellt wird;
+- 6. ein Mitglied, das vom/von der Bundesminister/in für Justiz bestellt wird;
+- 7. ein Mitglied, das vom/von der Bundesminister/in für soziale Sicherheit, Generationen und Konsumentenschutz bestellt wird;
+- 8. ein Mitglied, das vom/von der Bundesminister/in für Wirtschaft und Arbeit bestellt wird.
+(5) Bilden Förderungsrichtlinien oder Förderungsmaßnahmen eines Bundesministeriums den Gegenstand der Beratungen eines Senates, so hat diesem als zusätzliches weiteres Mitglied auch ein/e Vertreter/in des betreffenden Bundesministeriums anzugehören.
+(6) Den Vorsitz hat jeweils ein/e vom/von der Bundesminister/in für Gesundheit und Frauen betraute/r Bedienstete/r des Bundes zu führen. Ein/e weitere/r Bedienstete/r des Bundes ist erforderlichenfalls auf dieselbe Weise jeweils mit der Stellvertretung für den/der mit dem Vorsitz betrauten/betrauter Bediensteten des Bundes zu betrauen. Vor der Betrauung der Vorsitzenden der Senate sind die jeweils entsendungsberechtigten Interessenvertretungen zu hören.
+(7) Für jedes weitere Senatsmitglied ist mindestens ein Ersatzmitglied zu entsenden bzw. zu bestellen. Die Funktionsdauer der Mitglieder und deren Ersatzmitglieder beträgt vier Jahre. Wiederentsendung bzw. Wiederbestellung sind zulässig. Bei Verzicht, Widerruf der Entsendung oder Bestellung, grober Verletzung oder dauernder Vernachlässigung der Pflichten sind die Mitglieder bzw. Ersatzmitglieder vom/von der Bundesminister/in für Gesundheit und Frauen vor Ablauf der Funktionsdauer von ihrer Funktion zu entheben. Im Bedarfsfall ist ein Senat durch Neuentsendungen bzw. Neubestellungen für den Rest der Funktionsdauer zu ergänzen. Wird das Entsendungsrecht bzw. das Bestellungsrecht nicht binnen zwei Monaten nach Aufforderung ausgeübt, so hat der/die Bundesminister/in für Gesundheit und Frauen die betreffenden Mitglieder bzw. Ersatzmitglieder zu bestellen.
+(8) Die von einer Interessenvertretung entsendeten Mitglieder und deren Ersatzmitglieder haben vor Antritt ihrer Funktion dem/der Vorsitzenden die gewissenhafte und unparteiische Ausübung ihrer Tätigkeit zu geloben.
+(9) Jede der Stellen, die zwei Mitglieder entsenden oder bestellen, soll zumindest eine Frau als Mitglied entsenden oder bestellen. Bei der Entsendung oder Bestellung von deren Ersatzmitgliedern sollen mindestens 50 % Frauen berücksichtigt werden. Jedes der Bundesministerien, die ein Mitglied bestellen, soll zumindest eine Frau als Mitglied oder Ersatzmitglied bestellen.
 
-## § 3a
-<!-- {"label":"§ 3a","id":"NOR12114380","since":"1998-05-01"} -->
+## § 3
+<!-- {"label":"§ 3","id":"NOR40052968","since":"2004-07-01","amended_by":"BGBl. I Nr. 66/2004"} -->
 
-**Anwältin für Gleichbehandlungsfragen**
-§ 3a. (1) Die Anwältin für Gleichbehandlungsfragen und ihre Stellvertreterin sind vom Bundeskanzler nach Anhörung der in § 3 Abs. 3 Z 1 bis 4 genannten Interessenvertretungen für unbestimmte Zeit auf Widerruf zu bestellen. Der Bundeskanzler hat Bedienstete aus dem Personalstand des Bundeskanzleramtes mit dieser Funktion zu betrauen.
-(2) Die Anwältin für Gleichbehandlungsfragen (Stellvertreterin) ist zuständig für die Beratung und Unterstützung von Personen, die sich im Sinne dieses Gesetzes diskriminiert fühlen. Sie kann zu diesem Zweck Sprechstunden und Sprechtage im gesamten Bundesgebiet abhalten.
-(2a) Wenn es zur Verbesserung der Beratung und Unterstützung von Personen in Fragen der Gleichbehandlung im Sinne dieses Bundesgesetzes erforderlich ist, kann der Bundeskanzler in den Ländern Regionalbüros der Anwältin für Gleichbehandlungsfragen durch Verordnung einrichten und Regionalanwältinnen (allenfalls Stellvertreterinnen) zu Leiterinnen der Regionalbüros bestellen. In der Verordnung ist der jeweilige örtliche Wirkungsbereich der Regionalbüros festzulegen. Im Rahmen dieses Wirkungsbereiches kann die Regionalanwältin (Stellvertreterin) zum Zweck der Erfüllung der Aufgaben Sprechstunden und Sprechtage abhalten.
-(3) Die Anwältin für Gleichbehandlungsfragen (Stellvertreterin) kann, falls erforderlich, auf Grund einer behaupteten Verletzung des Gleichbehandlungsgebotes den Arbeitgeber zur Abgabe einer schriftlichen Stellungnahme auffordern. Sie kann auch weitere Auskünfte vom Arbeitgeber, vom Betriebsrat oder von den Beschäftigten des betroffenen Betriebes einholen. Diese sind verpflichtet, der Anwältin für Gleichbehandlungsfragen (Stellvertreterin) die für die Durchführung ihrer Aufgaben erforderlichen Auskünfte zu erteilen.
-(3a) Die Regionalbüros gemäß Abs. 2a haben folgenden sachlichen Wirkungsbereich:
-- 1. die Beratung und Unterstützung von Personen, die sich im Sinne dieses Gesetzes diskriminiert fühlen;
-- 2. die Einholung von schriftlichen Stellungnahmen und weiteren Auskünften gemäß Abs. 3, wobei die Auskunftspflicht auch gegenüber der Regionalanwältin (Stellvertreterin) besteht;
-- 3. die Durchführung von Ermittlungstätigkeiten gemäß Abs. 5 im Auftrag der Gleichbehandlungskommission;
-- 4. die Antragstellung an die Bezirksverwaltungsbehörden gemäß § 10d;
-- 5. die Mitwirkung an der Erstellung der Berichte an den Nationalrat gemäß § 10a.
-(4) Wenn die Anwältin für Gleichbehandlungsfragen (Stellvertreterin) die Nichteinhaltung des Gleichbehandlungsgebotes vermutet und der Kommission die behaupteten Umstände glaubhaft macht, hat die Kommission von Amts wegen ein Verfahren gemäß § 5 oder § 6 einzuleiten. Die Kommission hat sich mit einem von der Anwältin für Gleichbehandlungsfragen vorgelegten Fall in ihrer nächsten Sitzung, jedoch spätestens innerhalb eines Monats, zu befassen.
-(5) Die Kommission kann die Anwältin für Gleichbehandlungsfragen (Stellvertreterin) mit der Durchführung der Ermittlungstätigkeit beauftragen. Die Anwältin für Gleichbehandlungsfragen (Stellvertreterin) kann im Auftrag der Kommission die betrieblichen Räume betreten und in die Unterlagen der Betriebe Einsicht nehmen. Auf Verlangen sind ihr Abschriften oder Ablichtungen dieser Unterlagen oder Auszüge davon zur Verfügung zu stellen. Die Anwältin für Gleichbehandlungsfragen (Stellvertreterin) hat bei ihrer Ermittlungstätigkeit den Betriebsrat zur Mitwirkung heranzuziehen. Vor Besichtigung eines der bergbehördlichen Aufsicht unterstehenden Betriebes ist der Bergbauberechtigte so rechtzeitig zu verständigen, daß dieser oder eine von ihm namhaft gemachte Person an der Besichtigung teilnehmen kann.
-(6) Wenn sich die Entscheidung der Kommission in einem von der Anwältin für Gleichbehandlungsfragen (Stellvertreterin) vorgelegten Fall nicht mit deren Auffassung deckt, so findet § 6 Abs. 3 sinngemäß Anwendung.
-(7) Die Anwältin für Gleichbehandlungsfragen (Stellvertreterin) und die Regionalanwältinnen (Stellvertreterinnen) - diese jedoch nur in den ihren Wirkungsbereich betreffenden Angelegenheiten - sind berechtigt, an den Sitzungen der Gleichbehandlungskommission und ihrer Arbeitsausschüsse teilzunehmen. Ihnen ist auf Verlangen das Wort zu erteilen.
+**Anwaltschaft für Gleichbehandlung**
+§ 3. (1) Beim Bundesministerium für Gesundheit und Frauen ist eine Anwaltschaft für Gleichbehandlung (Gleichbehandlungsanwaltschaft - GAW) einzurichten.
+(2) Die Anwaltschaft für Gleichbehandlung besteht aus:
+- 1. der Anwältin für die Gleichbehandlung von Frauen und Männern in der Arbeitswelt (Teil I GlBG);
+- 2. dem/der Anwalt/Anwältin für die Gleichbehandlung ohne Unterschied der ethnischen Zugehörigkeit, der Religion oder der Weltanschauung, des Alters oder der sexuellen Orientierung in der Arbeitswelt (Teil II GlBG);
+- 3. dem/der Anwalt/Anwältin für die Gleichbehandlung ohne Unterschied der ethnischen Zugehörigkeit in sonstigen Bereichen (Teil III, 1. Abschnitt GlBG);
+- 4. den Regionalanwältinnen und Regionalvertreter/inne/n;
+- 5. den erforderlichen Stellvertreter/innen der in Z 1 bis 4 genannten Personen;
+- 6. der erforderlichen Zahl von Mitarbeiter/inne/n.
+(3) Die Anwältin für die Gleichbehandlung von Frauen und Männern in der Arbeitswelt hat die Tätigkeit der Anwaltschaft für Gleichbehandlung zu koordinieren.
+(4) Die Anwaltschaft für Gleichbehandlung ist zuständig für die Beratung und Unterstützung von Personen, die sich im Sinne des GlBG diskriminiert fühlen. Sie kann zu diesem Zweck Sprechstunden und Sprechtage im gesamten Bundesgebiet abhalten.
+(5) Die Anwaltschaft für Gleichbehandlung kann unabhängige Untersuchungen zum Thema der Diskriminierung durchführen sowie unabhängige Berichte veröffentlichen und Empfehlungen zu allen die Diskriminierung berührenden Fragen abgeben.
+(6) Die Anwältin für die Gleichbehandlung von Frauen und Männern in der Arbeitswelt, der/die Anwalt/Anwältin für die Gleichbehandlung ohne Unterschied der ethnischen Zugehörigkeit, der Religion oder der Weltanschauung, des Alters oder der sexuellen Orientierung in der Arbeitswelt sowie der/die Anwalt/Anwältin für die Gleichbehandlung ohne Unterschied der ethnischen Zugehörigkeit in sonstigen Bereichen sowie deren Stellvertreter/innen sind nach Anhörung der jeweils entsendungsberechtigten Interessenvertretungen vom/von der Bundesminister/in für Gesundheit und Frauen zu bestellen. Der/die
+Bundesminister/in für Gesundheit und Frauen hat Bedienstete des Bundes mit diesen Funktionen zu betrauen.
+(7) Die Funktionen nach Abs. 2 Z 1 bis 5 ruhen
+- 1. ab der Einleitung eines Disziplinarverfahren bis zu dessen rechtskräftigen Abschluss und
+- 2. während der Zeit
+  - a) der Suspendierung,
+  - b) der Außerdienststellung,
+  - c) einer Karenzierung oder eines Urlaubs von mehr als drei Monaten und
+  - d) der Leistung des Präsenz- oder Ausbildungs- oder Zivildienstes.
+(8) Die Funktionen nach Abs. 2 Z 1 bis 5 enden
+- 1. mit der rechtskräftigen Verhängung einer Disziplinarstrafe,
+- 2. mit der Versetzung ins Ausland,
+- 3. mit dem Ausscheiden aus dem Bundesdienst,
+- 4. durch Verzicht.
+(9) Der/die Bundesminister/in für Gesundheit und Frauen hat die Anwältin für die Gleichbehandlung von Frauen und Männern in der Arbeitswelt, den/die Anwalt/Anwältin für die Gleichbehandlung ohne Unterschied der ethnischen Zugehörigkeit, der Religion oder der Weltanschauung, des Alters oder der sexuellen Orientierung in der Arbeitswelt, den/die Anwalt/Anwältin für die Gleichbehandlung ohne Unterschied der ethnischen Zugehörigkeit in sonstigen Bereichen sowie deren Stellvertreter/innen und die Regionalanwältinnen und Regionalvertreter/innen von ihrer Funktion zu entheben, wenn diese
+- 1. aus gesundheitlichen Gründen ihr Amt nicht mehr ausüben können oder
+- 2. die ihnen obliegenden Amtspflichten grob verletzt oder dauernd vernachlässigt haben.
+(10) Die in Abs. 2 Z 1 bis 5 genannten Mitglieder der Anwaltschaft für Gleichbehandlung sind in den ihren Wirkungsbereich betreffenden Angelegenheiten berechtigt, an den Sitzungen der Senate der Gleichbehandlungskommission und ihrer Arbeitsausschüsse teilzunehmen. Ihnen ist auf Verlangen das Wort zu erteilen.
+(11) Den Stellvertreter/inne/n nach Abs. 2 Z 5 kommen dieselben Rechte und Pflichten zu wie den Mitgliedern der Gleichbehandlungsanwaltschaft, mit deren Vertretung sie betraut sind.
 
 ## § 4
-<!-- {"label":"§ 4","id":"NOR12099260","since":"1985-07-13","amended_by":"BGBl. Nr. 290/1985"} -->
+<!-- {"label":"§ 4","id":"NOR40052969","since":"2004-07-01","amended_by":"BGBl. I Nr. 66/2004"} -->
 
-**Aufgaben der Gleichbehandlungskommission**
-§ 4. Die Kommission hat sich mit allen die Diskriminierung (§ 2) berührenden Fragen und mit Verstößen gegen die Beachtung des Gleichbehandlungsgebotes regelnde Förderungsrichtlinien zu befassen.
+**Anwältin für die Gleichbehandlung von Frauen und Männern in der Arbeitswelt**
+§ 4. (1) Die Anwältin für die Gleichbehandlung von Frauen und Männern in der Arbeitswelt ist zuständig für die Beratung und Unterstützung von Personen, die sich im Sinne von Teil I GlBG diskriminiert fühlen. Sie ist in Ausübung dieser Tätigkeit selbständig und unabhängig.
+(2) Die Anwältin kann, falls erforderlich, auf Grund einer behaupteten Verletzung des Gleichbehandlungsgebotes den/die Arbeitgeber/in zur Abgabe einer schriftlichen Stellungnahme auffordern. Sie kann auch weitere Auskünfte vom/von der Arbeitgeber/in, vom Betriebsrat oder von den Beschäftigten des betroffenen Betriebes einholen. Diese sind verpflichtet, der Anwältin die für die Durchführung ihrer Aufgaben erforderlichen Auskünfte zu erteilen.
+(3) Wenn die Anwältin die Nichteinhaltung des Gleichbehandlungsgebotes vermutet und dem Senat die behaupteten Umstände glaubhaft macht, hat der Senat von Amts wegen ein Verfahren gemäß § 11 oder § 12 einzuleiten. Der Senat hat sich mit einem von der Anwältin vorgelegten Fall in seiner nächsten Sitzung, jedoch bis spätestens innerhalb eines Monats, zu befassen.
+(4) Der Senat kann die Anwältin mit der Durchführung der Ermittlungstätigkeit beauftragen. Die Anwältin kann im Auftrag des Senates die betrieblichen Räume betreten und in die Unterlagen der Betriebe Einsicht nehmen. Auf Verlangen sind ihr Abschriften oder Ablichtungen dieser Unterlagen oder Auszüge davon zur Verfügung zu stellen. Die Anwältin hat bei ihrer Ermittlungstätigkeit den Betriebsrat zur Mitwirkung heranzuziehen. Vor Besichtigung eines Betriebes ist der/die Arbeitgeber/in so rechtzeitig zu verständigen, dass diese/r oder eine von ihm/ihr namhaft gemachte Person an der Besichtigung teilnehmen kann.
+(5) Wenn sich die Entscheidung des Senates in einem von der Anwältin oder Regionalanwältin vorgelegten Fall nicht mit deren Auffassung deckt, so findet § 12 Abs. 5 Anwendung.
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR12099261","since":"1992-12-30","amended_by":"BGBl. Nr. 833/1992"} -->
+<!-- {"label":"§ 5","id":"NOR40052970","since":"2004-07-01","amended_by":"BGBl. I Nr. 66/2004"} -->
 
-§ 5. (1) Auf Antrag einer der in § 3 Abs. 3 Z 1 bis 4 genannten Interessenvertretungen, auf Verlangen der Anwältin für Gleichbehandlungsfragen (Stellvertreterin) (§ 3a) oder von Amts wegen hat die Kommission insbesondere Gutachten über Fragen der Verletzung des Gleichbehandlungsgebotes zu erstatten.
-(2) Betrifft ein gemäß Abs. 1 zu erstellendes Gutachten Diskriminierungen in Regelungen der kollektiven Rechtsgestaltung, so kann die Kommission zur Vorbereitung ihrer Beschlußfassung einen Arbeitsausschuß bilden, dem neben dem Vorsitzenden (§ 3 Abs. 2) je eines der in § 3 Abs. 3 Z 1 bis 4 genannten Mitglieder anzugehören hat. Den Beratungen sind Vertreter der jeweiligen Kollektivvertragsparteien beizuziehen. § 7 Abs. 2 bis 4 und 5 erster Satz gilt sinngemäß.
-(3) Gutachten der Kommission sind nach den Bestimmungen des Verlautbarungsgesetzes 1985, BGBl. Nr. 201/1985, zu verlautbaren.
+**Anwalt/Anwältin für die Gleichbehandlung ohne Unterschied der der ethnischen Zugehörigkeit, der Religion oder der Weltanschauung,**
+**des Alters oder der sexuellen Orientierung in der Arbeitswelt**
+§ 5. (1) Der/die Anwalt/Anwältin für die Gleichbehandlung ohne Unterschied der ethnischen Zugehörigkeit, der Religion oder der Weltanschauung, des Alters oder der sexuellen Orientierung in der Arbeitswelt ist zuständig für die Beratung und Unterstützung von Personen, die sich im Sinne von Teil I, 2. Abschnitt GlBG diskriminiert fühlen. Er/sie ist in Ausübung dieser Tätigkeit selbständig und unabhängig.
+(2) Der/die Anwalt/Anwältin kann, falls erforderlich, auf Grund einer behaupteten Verletzung des Gleichbehandlungsgebotes den/die Arbeitgeber/in oder die betroffene Organisation zur Abgabe einer schriftlichen Stellungnahme auffordern. Er/sie kann auch weitere Auskünfte vom/von der Arbeitgeber/in oder der Organisation, vom Betriebsrat oder von den Beschäftigten des betroffenen Betriebes einholen. Diese sind verpflichtet, dem/der Anwalt/Anwältin die für die Durchführung seiner/ihrer Aufgaben erforderlichen Auskünfte zu erteilen.
+(3) Wenn der/die Anwalt/Anwältin die Nichteinhaltung des Gleichbehandlungsgebotes vermutet und dem Senat die behaupteten Umstände glaubhaft macht, hat der Senat von Amts wegen ein Verfahren gemäß § 11 oder § 12 einzuleiten. Der Senat hat sich mit einem vom/von der Anwalt/Anwältin vorgelegten Fall in seiner nächsten Sitzung, jedoch bis spätestens innerhalb eines Monats, zu befassen.
+(4) Der Senat kann den/die Anwalt/Anwältin/n mit der Durchführung der Ermittlungstätigkeit beauftragen. Der/die Anwalt/Anwältin kann im Auftrag des Senates die betrieblichen Räume betreten und in die Unterlagen der Betriebe Einsicht nehmen. Auf Verlangen sind ihm/ihr Abschriften oder Ablichtungen dieser Unterlagen oder Auszüge davon zur Verfügung zu stellen. Der/die Anwalt/Anwältin hat bei seiner/ihrer Ermittlungstätigkeit den Betriebsrat zur Mitwirkung heranzuziehen. Vor Besichtigung eines Betriebes ist der/die Arbeitgeber/in so rechtzeitig zu verständigen, dass diese/r oder eine von ihm/ihr namhaft genannte Person an der Besichtigung teilnehmen kann.
+(5) Wenn sich die Entscheidung des Senates in einem vom/von der Anwalt/Anwältin oder Regionalvertreter/in vorgelegten Fall nicht mit deren Auffassung deckt, so findet § 12 Abs. 5 Anwendung.
 
 ## § 6
-<!-- {"label":"§ 6","id":"NOR12099262","since":"1992-12-30","amended_by":"BGBl. Nr. 833/1992"} -->
+<!-- {"label":"§ 6","id":"NOR40052971","since":"2004-07-01","amended_by":"BGBl. I Nr. 66/2004"} -->
 
-§ 6. (1) Auf Antrag eines Arbeitnehmers, eines Arbeitgebers, eines Betriebsrates, einer der in § 3 Abs. 3 Z 1 bis 4 genannten Interessenvertretungen auf Verlangen der Anwältin für Gleichbehandlungsfragen (Stellvertreterin) oder von Amts wegen hat die Kommission im Einzelfall zu prüfen, ob eine Verletzung des Gleichbehandlungsgebotes vorliegt.
-(2) Ist die Kommission der Auffassung, daß eine Verletzung des Gleichbehandlungsgebotes vorliegt, so hat sie dem Arbeitgeber schriftlich einen Vorschlag zur Verwirklichung der Gleichbehandlung zu übermitteln und ihn aufzufordern, die Diskriminierung zu beenden.
-(3) Kommt der Arbeitgeber diesem Auftrag innerhalb eines Monats nicht nach, so kann jede der in § 3 Abs. 3 Z 1 bis 4 genannten Interessenvertretungen beim zuständigen Arbeitsgericht auf Feststellung der Verletzung des Gleichbehandlungsgebotes ( § 2) klagen; die Frist verlängert sich im Falle der Verletzung des Gleichbehandlungsgebotes gemäß § 2 Abs. 1 Z 2 bis zum Ende des Entgeltzahlungszeitraumes, wenn dieser länger als einen Monat dauert. Der Ablauf der gesetzlichen Verjährungsfrist sowie kollektivvertraglicher Verfallfristen wird bis zum Ende des Monats nach Eintritt der Rechtskraft solcher Urteile gehemmt.
-(4) Die Kommission hat rechtskräftige Urteile im Sinne des Abs. 3, die Verletzungen des Gleichbehandlungsgebotes feststellen, nach den Bestimmungen des Verlautbarungsgesetzes 1985, BGBl. Nr. 201/1985, zu veröffentlichen.
-
-## § 6a
-<!-- {"label":"§ 6a","id":"NOR12099263","since":"1992-12-30"} -->
-
-**Verpflichtung zur Berichtslegung**
-§ 6a. (1) Ergibt sich auf Grund einer Mitteilung eines Antragsberechtigten gemäß § 6 Abs. 1 oder der Anwältin für Gleichbehandlungsfragen (Stellvertreterin), in der die behaupteten Umstände glaubhaft zu machen sind, die Vermutung der Nichteinhaltung des Gleichbehandlungsgebotes, so hat der Arbeitgeber der Kommission auf Verlangen einen schriftlichen Bericht zu erstatten. Dieser hat für die von der Vermutung betroffenen Betriebsbereiche unter Bedachtnahme auf die vermutete Nichteinhaltung des Gleichbehandlungsgebotes durch zahlenmäßige Aufgliederung einen Vergleich der Beschäftigungsbedingungen, der Aus- und Weiterbildungsmaßnahmen, der Aufstiegsmöglichkeiten sowie der Beschäftigungsdauer und der Art der Beendigung der Arbeitsverhältnisse von Frauen und Männern im Betrieb zu ermöglichen. Erforderlichenfalls hat der Bericht auch Aufschluß zu geben über den Zusammenhang zwischen den Aus- und Weiterbildungsmaßnahmen und den Aufstiegsmöglichkeiten.
-(2) Ein solcher Bericht kann im Falle einer von der Kommission festgestellten Verletzung des Gleichbehandlungsgebotes für ein oder mehrere Folgejahre verlangt werden.
-(3) Die Gleichbehandlungskommission kann auf Grund der Berichte Gutachten (§ 5) über die Erfüllung des Gleichbehandlungsgebotes im Betrieb erstellen.
-(4) Kommt der Arbeitgeber der Verpflichtung nach Abs. 1 und 2 nicht nach, so hat die Kommission diesen Umstand nach den Bestimmungen des Verlautbarungsgesetzes 1985, BGBl. Nr. 201/1985, zu verlautbaren.
+**Anwalt/Anwältin für die Gleichbehandlung ohne Unterschied der ethnischen Zugehörigkeit in sonstigen Bereichen**
+§ 6. (1) Der/die Anwalt/Anwältin für die Gleichbehandlung ohne Unterschied der ethnischen Zugehörigkeit in sonstigen Bereichen ist zuständig für die Beratung und Unterstützung von Personen, die sich im Sinne von Teil II, 1. Abschnitt GlBG diskriminiert fühlen. Er/sie ist in Ausübung dieser Tätigkeit selbständig und unabhängig.
+(2) Der/die Anwalt/Anwältin kann, falls erforderlich, auf Grund einer behaupteten Verletzung des Gleichbehandlungsgebotes Auskünfte einholen. Die Auskunftspersonen sind verpflichtet, dem/der Anwalt/Anwältin die für die Durchführung seiner/ihrer Aufgaben erforderlichen Auskünfte zu erteilen.
+(3) Wenn der/die Anwalt/Anwältin die Nichteinhaltung des Gleichbehandlungsgebotes vermutet und dem Senat die behaupteten Umstände glaubhaft macht, hat der Senat von Amts wegen ein Verfahren gemäß § 11 oder 12 einzuleiten. Der Senat hat sich mit einem vom/von der Anwalt/Anwältin vorgelegten Fall in seiner nächsten Sitzung, jedoch bis spätestens innerhalb eines Monats, zu befassen.
+(4) Der Senat kann den/die Anwalt/Anwältin mit der Durchführung der Ermittlungstätigkeit beauftragen.
+(5) Wenn sich die Entscheidung des Senates in einem vom/von der Anwalt/Anwältin oder Regionalvertreter/in vorgelegten Fall nicht mit deren Auffassung deckt, so findet § 12 Abs. 5 Anwendung.
 
 ## § 7
-<!-- {"label":"§ 7","id":"NOR12114381","since":"1998-05-01","amended_by":"BGBl. I Nr. 44/1998"} -->
+<!-- {"label":"§ 7","id":"NOR40052972","since":"2004-07-01","amended_by":"BGBl. I Nr. 66/2004"} -->
 
-**Geschäftsführung der Kommission**
-§ 7. (1) Der Vorsitzende (§ 3 Abs. 2) hat die Kommission nach Bedarf einzuberufen. Eine Einberufung der Kommission hat auch dann zu erfolgen, wenn dies mehr als ein Drittel der Mitglieder oder die Anwältin für Gleichbehandlungsfragen (Stellvertreterin) verlangt.
-(2) Die Mitglieder (Ersatzmitglieder) sind rechtzeitig und nachweislich unter Bekanntgabe der Tagesordnung zu laden.
-(3) Die Kommission ist beschlußfähig, wenn mehr als die Hälfte der Mitglieder (Ersatzmitglieder) anwesend ist. Für Beschlüsse der Kommission ist die Mehrheit der abgegebenen Stimmen erforderlich. Bei Stimmengleichheit gilt die Meinung als angenommen, für die der Vorsitzende gestimmt hat.
-(4) Die Sitzungen der Kommission sind vertraulich und nicht öffentlich. Der Vorsitzende kann den Sitzungen des Kommission auch sonstige Fachleute mit beratender Stimme beiziehen. Dem Verlangen von mehr als einem Drittel der Mitglieder oder der Anwältin für Gleichbehandlungsfragen (Stellvertreterin) nach Beiziehung bestimmter Fachleute hat der Vorsitzende zu entsprechen.
-(5) Die Führung der laufenden Geschäfte, die Vorbereitung der Sitzungen und die Besorgung der Kanzleigeschäfte der Kommission kann unter der Leitung des Vorsitzenden einem, falls erforderlich, mehreren Bediensteten aus dem Personalstand des Bundesministeriums für soziale Verwaltung übertragen werden.
-(6) Personen, die der Ladung zur Auskunftserteilung vor der Kommission nachkommen, haben auf Antrag Anspruch auf Ersatz der notwendigen Kosten, die durch die Reise an den Ort der Befragung, durch den Aufenthalt an diesem Ort und durch die Rückreise verursacht werden. Die Höhe des Kostenersatzes bestimmt sich nach den für Zeugen geltenden Bestimmungen des Gebührenanspruchsgesetzes 1975. Die Geltendmachung des Kostenersatzes ist von Gebühren und Bundesverwaltungsabgaben befreit.
+**Regionalbüros**
+§ 7. (1) Wenn es zur Verbesserung der Beratung und Unterstützung von Personen in Fragen der Gleichbehandlung im Sinne dieses Bundesgesetzes erforderlich ist, kann der/die Bundesminister/in für Gesundheit und Frauen in den Ländern Regionalbüros der Anwältin für die Gleichbehandlung von Frauen und Männern in der Arbeitswelt sowie weitere Regionalbüros der Anwaltschaft für Gleichbehandlung durch Verordnung einrichten und Regionalvertreter/innen (allenfalls Stellvertreter/innen) als Leiter/innen der Regionalbüros bestellen. Die Regionalvertreterinnen für den Bereich der Gleichbehandlung von Frauen und Männern in der Arbeitswelt führen die Bezeichnung Regionalanwältinnen. In der Verordnung ist der jeweilige örtliche Wirkungsbereich der Regionalbüros festzulegen. Im Rahmen dieses Wirkungsbereiches kann der/die Regionalvertreter/in zum Zweck der Erfüllung der Aufgaben Sprechstunden und Sprechtage abhalten.
+(2) Die Regionalbüros haben folgende Aufgaben:
+- 1. die Beratung und Unterstützung von Personen, die sich im Sinne des GlBG diskriminiert fühlen;
+- 2. die Einholung von schriftlichen Stellungnahmen und Auskünften gemäß §§ 4 Abs. 2, 5 Abs. 2 und 6 Abs. 2 im Auftrag des zuständigen Mitglieds der Anwaltschaft für Gleichbehandlung. In diesen Fällen besteht die Auskunftspflicht auch gegenüber dem/der Regionalvertreter/in;
+- 3. die Durchführung von Ermittlungstätigkeiten gemäß §§ 4 Abs. 4, 5 Abs. 4 und § 6 Abs. 4 im Auftrag des zuständigen Senates der Gleichbehandlungskommission;
+- 4. die Antragstellung an die Bezirksverwaltungsbehörde gemäß §§ 9 und 23 GlBG;
+- 5. das Verlangen an die Gleichbehandlungskommission gemäß §§ 4 Abs. 3, 5 Abs. 3 und 6 Abs. 3 auf Einleitung eines Verfahrens von Amts wegen.
 
 ## § 8
-<!-- {"label":"§ 8","id":"NOR12099265","since":"1990-07-14","amended_by":"BGBl. Nr. 410/1990"} -->
+<!-- {"label":"§ 8","id":"NOR40052973","since":"2004-07-01","amended_by":"BGBl. I Nr. 66/2004"} -->
 
-**Ausschüsse der Kommission**
-§ 8. (1) Die Kommission kann die Behandlung von Verletzungen des Gleichbehandlungsgebotes im Einzelfall (§ 6) einem Ausschuß übertragen; falls erforderlich, können mehrere Ausschüsse errichtet werden.
-(2) Jeder Ausschuß hat aus mindestens drei Mitgliedern zu bestehen. Den Vorsitz hat der Vorsitzende der Kommission oder ein von ihm damit betrauter Bediensteter des Bundesministeriums für Arbeit und Soziales zu führen; die übrigen Mitglieder sind vom Vorsitzenden der Kommission aus dem Kreise der in § 3 Abs. 3 Z 1 bis 4 genannten Mitglieder oder deren Ersatzmitglieder zu entnehmen.
-(3) Für die Geschäftsführung dieser Ausschüsse gilt § 7 Abs. 1 bis 5 sinngemäß.
+**Aufgaben der Senate der Gleichbehandlungskommission**
+§ 8. Die Senate der Gleichbehandlungskommission haben sich in ihrem Zuständigkeitsbereich (§ 1) mit allen die Diskriminierung berührenden Fragen und mit Verstößen gegen die Beachtung des Gleichbehandlungsgebotes regelnde Förderungsrichtlinien zu befassen.
 
 ## § 9
-<!-- {"label":"§ 9","id":"NOR12099266","since":"1979-07-01"} -->
+<!-- {"label":"§ 9","id":"NOR40052974","since":"2004-07-01","amended_by":"BGBl. I Nr. 66/2004"} -->
 
-§ 9. Die Geschäftsführung der Kommission und ihrer Ausschüsse ist durch Verordnung des Bundesministers für soziale Verwaltung näher zu regeln.
+**Geschäftsordnung**
+§ 9. Die Geschäftsordnung der Senate und ihrer Ausschüsse ist durch Verordnung des/der Bundesministers/Bundesministerin für Gesundheit und Frauen näher zu regeln.
 
 ## § 10
-<!-- {"label":"§ 10","id":"NOR40024615","since":"2001-11-28","amended_by":"BGBl. I Nr. 129/2001"} -->
+<!-- {"label":"§ 10","id":"NOR40052975","since":"2004-07-01","amended_by":"BGBl. I Nr. 66/2004"} -->
 
 **Rechtsstellung der Mitglieder (Ersatzmitglieder) der Kommission**
-§ 10. (1) Die Mitglieder (Ersatzmitglieder) der Kommission mit Ausnahme der/des mit dem Vorsitz betrauten Bediensteten des Bundes und seiner/seines Stellvertreterin/Stellvertreters haben ihre Tätigkeit ehrenamtlich auszuüben. Sie haben Anspruch auf Ersatz der notwendigen Reise- und Aufenthaltskosten; gleiches gilt für die Vertreter der Kollektivvertragsparteien und für die sonstigen Fachleute (§§ 5 Abs. 2 und 7 Abs. 4) mit Ausnahme jener Fachleute, die schriftliche Fachgutachten im Auftrag der Kommission erstellen.
+§ 10. (1) Die Mitglieder (Ersatzmitglieder) der Kommission mit Ausnahme der/des mit dem Vorsitz betrauten Bediensteten des Bundes und seiner/seines Stellvertreterin/Stellvertreters haben ihre Tätigkeit ehrenamtlich auszuüben. Sie haben Anspruch auf Ersatz der notwendigen Reise- und Aufenthaltskosten; gleiches gilt für die Vertreter/innen der Kollektivvertragsparteien und für die sonstigen Fachleute (§§ 11 Abs. 2 und 14 Abs. 4) mit Ausnahme jener Fachleute, die schriftliche Fachgutachten im Auftrag der Kommission erstellen.
 (1a) (Verfassungsbestimmung) Die/der Vorsitzende und seine/sein Stellvertreter/in sind in Ausübung ihrer Tätigkeit selbstständig und unabhängig. Der/dem Vorsitzenden und deren/dessen Stellvertreter/in stehen unter Fortzahlung ihrer/seiner Dienstbezüge die zur Erfüllung ihrer/seiner Aufgaben notwendige freie Zeit zu; die Inanspruchnahme ist der/dem Dienstvorgesetzten mitzuteilen.
 (1b) (Verfassungsbestimmung) Die Leiter/innen der Dienststellen dürfen der/den Vorsitzenden und ihre/seinen Stellvertreter/in in der Ausübung ihrer/seiner Tätigkeit nicht beschränken und sie/ihn aus diesem Grund auch nicht benachteiligen. Aus dieser Tätigkeit darf ihnen bei der Leistungsfeststellung und in der dienstlichen Laufbahn kein Nachteil erwachsen. Soweit es die dienstlichen Erfordernisse gestatten, hat die Dienststellenleitung der/dem Vorsitzenden und ihrer/seinem Stellvertreter/in die Teilnahme an Fortbildungsveranstaltungen auf den Gebieten des Gleichbehandlungsrechts zu ermöglichen.
-(2) Die Arbeitgeber und alle Beschäftigten der betroffenen Betriebe sind verpflichtet, der Kommission und den Ausschüssen (§ 8) die für die Durchführung ihrer Aufgaben erforderlichen Auskünfte zu erteilen.
-(3) Die Mitglieder (Ersatzmitglieder) der Kommission sind verpflichtet, über alle ihnen bei der Ausübung ihrer Tätigkeit bekanntgewordenen Geschäfts- und Betriebsgeheimnisse Verschwiegenheit zu bewahren; dies gilt sinngemäß auch für die Vertreter der Kollektivvertragsparteien und für die sonstigen Fachleute.
-
-## § 10a
-<!-- {"label":"§ 10a","id":"NOR12099268","since":"1990-07-14"} -->
-
-**Berichte an den Nationalrat**
-§ 10a. Der Bundesminister für Arbeit und Soziales hat dem Nationalrat jährlich einen Bericht über die Vollziehung des Gleichbehandlungsgesetzes vorzulegen. Dieser Bericht hat insbesondere Angaben über die Tätigkeit und Wahrnehmungen der Anwältin für Gleichbehandlungsfragen (Stellvertreterin), die Verfahren vor der Kommission und die sonstige Tätigkeit der Kommission zu enthalten. Der Bundesminister für Arbeit und Soziales hat weiter dem Nationalrat alle fünf Jahre einen Bericht über Zustand und Entwicklung der Gleichbehandlung in Österreich (Gleichbehandlungsbericht) zu erstatten
-
-## § 10b
-<!-- {"label":"§ 10b","id":"NOR40024616","since":"2001-11-28"} -->
-
-§ 10b. (1) Ansprüche nach § 2a Abs. 1, 5 und 7 sind binnen sechs Monaten gerichtlich geltend zu machen. Die Frist zur Geltendmachung der Ansprüche nach § 2a Abs. 1 oder 5 beginnt mit der Ablehnung der Bewerbung oder Beförderung. Eine Kündigung oder Entlassung gemäß § 2a Abs. 8 ist binnen 14 Tagen ab ihrem Zugang beim Gericht anzufechten. Für Ansprüche nach § 2a Abs. 2, 3, 4 und 6 gilt die dreijährige Verjährungsfrist gemäß § 1486 des Allgemeinen Bürgerlichen Gesetzbuches, soweit für diese Ansprüche durch Kollektivverträge, die nach Inkrafttreten des Bundesgesetzes BGBl. Nr. 833/1992 abgeschlossen wurden, nicht anderes bestimmt wird.
-(2) Die Einbringung des Antrages oder das Einlangen eines Verlangens der Anwältin für Gleichbehandlungsfragen auf Prüfung der Verletzung des Gleichbehandlungsgebotes oder ein amtswegiges Tätigwerden der Kommission zur Prüfung der Verletzung des Gleichbehandlungsgebotes bewirken die Hemmung der Fristen zur gerichtlichen Geltendmachung.
-(3) Übermittelt die Kommission dem Arbeitgeber schriftlich einen Vorschlag zur Verwirklichung der Gleichbehandlung (§ 6 Abs. 2) und kommt der Arbeitgeber diesem Auftrag innerhalb eines Monats nicht nach, so hat dies die Geschäftsführung der Kommission dem Arbeitnehmer unverzüglich und nachweislich mitzuteilen; die Monatsfrist verlängert sich im Fall der Verletzung des Gleichbehandlungsgebotes bei der Festsetzung des Entgelts (§ 2 Abs. 1 Z 2) bis zum Ende des Entgeltzeitraumes. Die Zustellung der Mitteilung der Geschäftsführung der Kommission beendet die Hemmung der Fristen zur gerichtlichen Geltendmachung.
-(4) Wird dem Arbeitnehmer nachweislich
-- 1. ein Beschluß der Kommission, in dem festgestellt wird, daß keine Diskriminierung im Einzelfall (§ 6) vorliegt, oder
-- 2. ein Schreiben der Geschäftsführung der Kommission, aus dem hervorgeht, daß die Voraussetzungen für die Prüfung einer Verletzung des Gleichbehandlungsgebotes im Einzelfall (§ 6) nicht bzw. nicht mehr vorliegen,
-zugestellt, beendet die Zustellung ebenfalls die Hemmung der Fristen zur gerichtlichen Geltendmachung.
-
-## § 10c
-<!-- {"label":"§ 10c","id":"NOR12099270","since":"1992-12-30"} -->
-
-**Auflegen des Gesetzes**
-§ 10c. Jeder Arbeitgeber hat einen Abdruck dieses Bundesgesetzes im Betrieb an geeigneter für die Arbeitnehmer leicht zugänglicher Stelle aufzulegen.
-
-## § 10d
-<!-- {"label":"§ 10d","id":"NOR40022254","since":"2002-01-01"} -->
-
-**Strafbestimmungen**
-§ 10d. Wer als privater Arbeitsvermittler gemäß den §§ 17 ff Arbeitsmarktförderungsgesetz, BGBl. Nr. 31/1969, in der jeweils geltenden Fassung, oder als mit der Arbeitsvermittlung betraute juristische Person öffentlichen Rechts entgegen der Bestimmung des § 2c einen Arbeitsplatz nur für Männer oder nur für Frauen ausschreibt, ist auf Antrag eines Stellenwerbers oder der Anwältin für Gleichbehandlungsfragen von der Bezirksverwaltungsbehörde mit Geldstrafe bis zu 360 Euro zu bestrafen.
+(2) Die Arbeitgeber/innen und alle Beschäftigten der betroffenen Betriebe sind verpflichtet, der Kommission und den Ausschüssen (§ 15) die für die Durchführung ihrer Aufgaben erforderlichen Auskünfte zu erteilen.
+(3) Die Mitglieder (Ersatzmitglieder) der Kommission sind verpflichtet, über alle ihnen bei der Ausübung ihrer Tätigkeit bekanntgewordenen Geschäfts- und Betriebsgeheimnisse Verschwiegenheit zu bewahren; dies gilt sinngemäß auch für die Vertreter/innen der Kollektivvertragsparteien und für die sonstigen Fachleute.
 
 ## § 11
-<!-- {"label":"§ 11","id":"NOR12099273","since":"1985-07-13","amended_by":"BGBl. Nr. 290/1985"} -->
+<!-- {"label":"§ 11","id":"NOR40052976","since":"2004-07-01","amended_by":"BGBl. I Nr. 66/2004"} -->
 
-**II. Teil**
-Für die Regelung der Gleichbehandlung von Frau und Mann im Arbeitsleben in der Land- und Forstwirtschaft werden gemäß Art. 12 Abs. 1 Z 6 des Bundes-Verfassungsgesetzes die folgenden Grundsätze aufgestellt:
-**Geltungsbereich**
-§ 11. Die Bestimmungen des II. Teiles gelten für die Arbeitsverhältnisse der land- und forstwirtschaftlichen Arbeiter im Sinne des Landarbeitsgesetzes 1984, BGBl Nr. 287.
+**Gutachten**
+§ 11. (1) Auf Antrag einer der der im jeweiligen Senat der Kommission vertretenen Interessenvertretungen, auf Verlangen der Anwältin für die Gleichbehandlung von Frauen und Männern in der Arbeitswelt, einer Regionalanwältin, des/der Anwalt/Anwältin für die Gleichbehandlung nach § 5 oder § 6, eines/einer Regionalvertreters/Regionalvertreterin oder von Amts wegen hat der damit befasste Senat insbesondere Gutachten über Fragen der Verletzung des Gleichbehandlungsgebotes zu erstatten.
+(2) Betrifft ein gemäß Abs. 1 zu erstellendes Gutachten Diskriminierungen in Regelungen der kollektiven Rechtsgestaltung, so kann der befasste Senat zur Vorbereitung der Beschlussfassung einen Arbeitsausschuss bilden, dem neben dem/der Vorsitzenden je ein Mitglied der im jeweiligen Senat vertretenen Interessenvertretungen anzugehören hat. Den Beratungen sind Vertreter/innen der jeweiligen Kollektivvertragsparteien beizuziehen. § 14 Abs. 2 bis 5 gilt sinngemäß.
+(3) Gutachten des Senates sind von der Gleichbehandlungskommission in vollem Wortlaut, jedoch in anonymisierter Form auf der Homepage des Bundesministeriums für Gesundheit und Frauen kostenlos zur Verfügung zu stellen.
 
 ## § 12
-<!-- {"label":"§ 12","id":"NOR12114383","since":"1998-02-28","amended_by":"BGBl. I Nr. 44/1998"} -->
+<!-- {"label":"§ 12","id":"NOR40052977","since":"2004-07-01","amended_by":"BGBl. I Nr. 66/2004"} -->
 
-**Gleichbehandlungsgebot**
-§ 12. (1) Auf Grund des Geschlechtes darf im Zusammenhang mit einem Arbeitsverhältnis niemand unmittelbar oder mittelbar diskriminiert werden, insbesondere nicht
-- 1. bei der Begründung des Arbeitsverhältnisse,
-- 2. bei der Festsetzung des Entgelts,
-- 3. bei der Gewährung freiwilliger Sozialleistungen, die kein Entgelt darstellen,
-- 4. bei Maßnahmen der Aus- und Weiterbildung auf betrieblicher Ebene,
-- 5. beim beruflichen Aufstieg, insbesondere bei Beförderungen,
-- 6. bei den sonstigen Arbeitsbedingungen und
-- 7. bei der Beendigung des Arbeitsverhältnisses.
-Diskriminierung ist jede benachteiligende Differenzierung, die ohne sachliche Rechtfertigung vorgenommen wird.
-(1a) Eine Diskriminierung und Grund des Geschlechtes liegt auch vor, wenn der Arbeitnehmer im Zusammenhang mit seinem Arbeitsverhältnis
-- 1. vom Arbeitgeber selbst sexuell belästigt wird oder
-- 2. durch Dritte sexuell belästigt wird oder
-- 3. der Arbeitgeber es schuldhaft unterläßt, eine auf Grund gesetzlicher Bestimmungen, Normen der kollektiven Rechtsgestaltung oder des Arbeitsvertrages angemessene Abhilfe zu schaffen, wenn der Arbeitnehmer durch Dritte sexuell belästigt wird.
-(1b) Sexuelle Belästigung liegt vor, wenn ein der sexuellen Sphäre zugehöriges Verhalten gesetzt wird, das die Würde einer Person beeinträchtigt, für die betroffene Person unerwünscht, unangebracht oder anstößig ist und
-- 1. eine einschüchternde, feindselige oder demütigende Arbeitsumwelt für die betroffene Person schafft oder
-- 2. wenn der Umstand, daß die betroffene Person ein der sexuellen Sphäre zugehöriges Verhalten seitens des Arbeitgebers oder Vorgesetzten oder Kollegen zurückweist oder duldet, ausdrücklich oder stillschweigend zur Grundlage einer Entscheidung mit nachteiligen Auswirkungen auf den Zugang dieser Person zur Berufsausbildung, Beschäftigung, Weiterbeschäftigung, Beförderung oder Entlohnung oder zur Grundlage einer anderen nachteiligen Entscheidung über das Arbeitsverhältnis gemacht wird.
-(2) Betriebliche Einstufungsregelungen und Normen der kollektiven Rechtsgestaltung haben bei der Regelung der Entlohnungskriterien den Grundsatz des gleichen Entgelts für gleiche Arbeit oder für eine Arbeit, die als gleichwertig anerkannt wird, zu beachten und dürfen keine Kriterien für die Beurteilung der Arbeit der Frauen einerseits und der Arbeit der Männer andererseits vorschreiben, die zu einer Diskriminierung führen.
-(3) Vorübergehende Sondermaßnahmen zur beschleunigten Herbeiführung der De-facto-Gleichberechtigung von Frau und Mann im Sinne des Art. 4 der UN-Konvention zur Beseitigung jeder Form von Diskriminierung der Frau, BGBl. Nr. 443/1982, gelten nicht als Diskriminierung im Sinne dieses Gesetzes.
+**Einzelfallprüfung**
+§ 12. (1) Auf Antrag eines/einer Arbeitnehmers/Arbeitnehmerin, eines/einer Arbeitgebers/Arbeitgeberin, eines Betriebsrates, einer der im jeweiligen Senat der Kommission vertretenen Interessenvertretungen, einer/eines von Diskriminierung im Sinne des III. Teiles, 1. Abschnitt, GlBG Betroffenen, auf Verlangen der Anwältin für die Gleichbehandlung von Frauen und Männern in der Arbeitswelt, einer Regionalanwältin, des/der Anwalt/Anwältin für die Gleichbehandlung nach § 5 oder § 6, eines/einer Regionalvertreters/Regionalvertreterin oder von Amts wegen hat der damit befasste Senat im Einzelfall zu prüfen, ob eine Verletzung des Gleichbehandlungsgebotes vorliegt.
+(2) Der/die Arbeitnehmer/in oder die von Diskriminierung im Sinne des III. Teiles, 1. Abschnitt GlBG betroffene Person hat das Recht, sich durch eine Person ihres Vertrauens, insbesondere eine/n Vertreter/in einer Interessenvertretung oder einer Nichtregierungsorganisation, im Verfahren vor der Kommission vertreten zu lassen. Der Senat hat auf Antrag des/der Arbeitnehmers/Arbeitnehmerin oder der von Diskriminierung im Sinne des III. Teiles, 1. Abschnitt GlBG betroffenen Person eine/n Vertreter/in einer von dieser Person namhaft gemachten Nichtregierungsorganisation gemäß § 14 Abs. 4 beizuziehen. Der Senat hat den/die Arbeitnehmer/in oder die betroffene Person zugleich mit der Einleitung der jeweiligen Einzelfallprüfung über dieses Antragsrecht ausdrücklich zu belehren.
+(3) Ist der Senat der Auffassung, dass eine Verletzung des Gleichbehandlungsgebotes vorliegt, so hat er dem/der Arbeitgeber/in oder in Fällen in Zusammenhang mit einer sonstigen Diskriminierung in der Arbeitswelt dem/der für die Diskriminierung Verantwortlichen oder dem/der für eine Diskriminierung im Sinne des III. Teiles, 1. Abschnitt GlBG Verantwortlichen schriftlich einen Vorschlag zur Verwirklichung der Gleichbehandlung zu übermitteln und ihn/sie aufzufordern, die Diskriminierung zu beenden.
+(4) Wird einem Auftrag nach Abs. 3 nicht entsprochen, so kann jede der im jeweiligen Senat vertretenen Interessenvertretungen beim zuständigen Arbeitsgericht oder Zivilgericht auf Feststellung der Verletzung des Gleichbehandlungsgebotes klagen. Der Ablauf der gesetzlichen Verjährungsfrist sowie kollektivvertraglicher Verfallfristen wird bis zum Ende des Monats nach Eintritt der Rechtskraft solcher Urteile gehemmt.
+(5) In einem auf Verlangen der Anwältin für die Gleichbehandlung von Frauen und Männern in der Arbeitswelt, des/der Anwalt/Anwältin für die Gleichbehandlung nach § 5 oder § 6, der Regionalanwältin oder eines/einer Regionalvertreters/Regionalvertreterin eingeleiteten Verfahrens steht das Klagerecht gemäß Abs. 4 auch der Anwältin für die Gleichbehandlung, der/dem Anwalt/Anwältin für die Gleichbehandlung nach § 5 oder § 6, der Regionalanwältin oder dem/der Regionalvertreter/in zu, wobei die Klage nur mit Zustimmung des/der Arbeitnehmers/Arbeitnehmerin oder der betroffenen Person eingebracht werden darf.
+(6) Der Senat hat rechtskräftige Gerichtsurteile im Sinne des Abs. 4 und 5, die Verletzungen des Gleichbehandlungsgebotes feststellen, im vollen Wortlaut, jedoch in anonymisierter Form auf der Homepage des Bundesministeriums für Gesundheit und Frauen kostenlos zu veröffentlichen.
 
 ## § 13
-<!-- {"label":"§ 13","id":"NOR40022255","since":"2001-08-08","amended_by":"BGBl. I Nr. 98/2001"} -->
+<!-- {"label":"§ 13","id":"NOR40052978","since":"2004-07-01","amended_by":"BGBl. I Nr. 66/2004"} -->
 
-**Rechtsfolgen der Verletzung des Gleichbehandlungsgebotes**
-§ 13. (1) Ist das Arbeitsverhältnis wegen einer vom Arbeitgeber zu vertretenden Verletzung des Gleichbehandlungsgebotes des § 12 Abs. 1 Z 1 nicht begründet worden, so ist der Arbeitgeber gegenüber dem Stellenwerber zum Schadenersatz im Ausmaß von bis zu zwei Monatsentgelten verpflichtet.
-(1a) Machen mehrere Bewerber Ansprüche nach Abs. 1 klagsweise geltend, so ist die Summe dieser Ersatzansprüche mit zwei Monatsentgelten begrenzt und auf die diskriminierten Kläger nach Köpfen aufzuteilen.
-(2) Erhält ein Arbeitnehmer wegen Verletzung des Gleichbehandlungsgebotes des § 12 Abs. 1 Z 2 durch den Arbeitgeber für gleiche Arbeit oder für eine Arbeit, die als gleichwertig anerkannt wird, ein geringeres Entgelt als ein Arbeitnehmer des anderen Geschlechtes, so hat er gegenüber dem Arbeitgeber Anspruch auf Bezahlung der Differenz.
-(3) Bei Verletzung des Gleichbehandlungsgebotes des § 12 Abs. 1 Z 3 hat der Arbeitnehmer Anspruch auf Gewährung der betreffenden Sozialleistung.
-(4) Bei Verletzung des § 12 Abs. 1 Z 4 ist der Arbeitnehmer auf Verlangen in die entsprechenden betrieblichen Aus- und Weiterbildungsmaßnahmen einzubeziehen.
-(5) Ist ein Arbeitnehmer wegen einer vom Arbeitgeber zu vertretenden Verletzung des Gleichbehandlungsgebotes des § 12 Abs. 1 Z 5 nicht beruflich aufgestiegen, so ist der Arbeitgeber gegenüber dem Arbeitnehmer zum Schadenersatz verpflichtet. Der Ersatzanspruch ist der Höhe nach begrenzt mit der Entgeltdifferenz für vier Monate zwischen dem Entgelt, das der Arbeitnehmer bei erfolgtem beruflichen Aufstieg erhalten hätte, und dem tatsächlich erhaltenen Entgelt.
-(5a) Machen mehrere Arbeitnehmer Ansprüche nach Abs. 5 klagsweise geltend, so ist der Ersatzanspruch des einzelnen diskriminierten Klägers begrenzt mit der durch die Anzahl der diskriminierten Kläger geteilten Entgeltdifferenz für vier Monate zwischen dem Entgelt, das der Arbeitnehmer bei erfolgtem beruflichen Aufstieg erhalten hätte, und dem tatsächlich erhaltenen Entgelt.
-(6) Bei Verletzung des Gleichbehandlungsgebotes des § 12 Abs. 1 Z 6 hat der Arbeitnehmer Anspruch auf Gewährung der gleichen Arbeitsbedingungen wie ein Arbeitnehmer des anderen Geschlechtes.
-(7) Ein infolge sexueller Belästigung im Zusammenhang mit seinem Arbeitsverhältnis diskriminierte Arbeitnehmer hat gegenüber dem Belästiger und im Falle des § 12 Abs. 1a Z 3 auch gegenüber dem Arbeitgeber Anspruch auf Ersatz des erlittenen Schadens. Soweit der Nachteil nicht in einer Vermögenseinbuße besteht, hat der Arbeitnehmer zum Ausgleich des durch die Verletzung der Würde entstandenen Nachteils Anspruch auf angemessenen, mindestens jedoch auf 363,40 Euro Schadenersatz.
-(8) Ist das Arbeitsverhältnis vom Arbeitgeber wegen des Geschlechtes des Arbeitnehmers oder wegen der offenbar nicht unberechtigten Geltendmachung von Ansprüchen nach diesem Gesetz gekündigt oder vorzeitig beendet worden, so kann die Kündigung oder Entlassung beim Gericht angefochten werden.
-(9) Insoweit sich im Streitfall der Arbeitnehmer oder Stellenwerber auf einen Diskriminierungstatbestand im Sinne des § 12 Abs. 1 beruft, hat er diesen glaubhaft zu machen. Die Klage ist abzuweisen, wenn bei Abwägung aller Umstände eine höhere Wahrscheinlichkeit dafür spricht, daß ein anderes vom Arbeitgeber glaubhaft gemachtes Motiv für die unterschiedliche Behandlung ausschlaggebend war oder das andere Geschlecht unverzichtbare Voraussetzung für die auszuübende Tätigkeit ist.
-
-## § 13a
-<!-- {"label":"§ 13a","id":"NOR12099276","since":"1990-07-14"} -->
-
-**Gebot der geschlechtsneutralen Stellenausschreibung**
-§ 13a. Der Arbeitgeber darf einen Arbeitsplatz weder öffentlich noch innerhalb des Betriebes (Unternehmens) nur für Männer oder nur für Frauen ausschreiben oder durch Dritte ausschreiben lassen, es sei denn, ein bestimmtes Geschlecht ist unverzichtbare Voraussetzung für die Ausübung der vorgesehenen Tätigkeit. Die Ausschreibung darf auch keine zusätzlichen Anmerkungen enthalten, die auf ein bestimmtes Geschlecht schließen lassen.
+**Verpflichtung zur Berichtslegung**
+§ 13. (1) Ergibt sich auf Grund einer Mitteilung eines/einer Antragsberechtigten gemäß § 12 Abs. 1, der Anwältin für die Gleichbehandlung von Frauen und Männern in der Arbeitswelt oder des/der Anwalt/Anwältin für die Gleichbehandlung nach § 5 oder § 6, in der die behaupteten Umstände glaubhaft zu machen sind, die Vermutung der Nichteinhaltung des Gleichbehandlungsgebotes, so hat
+- 1. in Fällen der Gleichbehandlung im Zusammenhang mit einem Arbeitsverhältnis der/die Arbeitgeber/in oder in Fällen in Zusammenhang mit einer sonstigen Diskriminierung in der Arbeitswelt der/die für die vermutete Diskriminierung vermutlich Verantwortliche,
+- 2. in Fällen im Sinne des III. Teiles, 1. Abschnitt GlBG der/die für die vermutete Diskriminierung vermutlich Verantwortliche,
+der Kommission auf Verlangen einen schriftlichen Bericht zu erstatten. Wird ein solcher Bericht von Arbeitgeber/innen verlangt, hat er für die von der Vermutung betroffenen Betriebsbereiche unter Bedachtnahme auf die vermutete Nichteinhaltung des Gleichbehandlungsgebotes durch zahlenmäßige Aufgliederung einen Vergleich der Beschäftigungsbedingungen, der Aus- und Weiterbildungsmaßnahmen, der Aufstiegsmöglichkeiten sowie der Beschäftigungsdauer und der Art der Beendigung der Arbeitsverhältnisse von Frauen und Männern oder in Bezug auf ein anderes behauptetes diskriminierendes Merkmal zu ermöglichen. Erforderlichenfalls hat der Bericht auch Aufschluss zu geben über den Zusammenhang zwischen den Aus- und Weiterbildungsmaßnahmen und den Aufstiegsmöglichkeiten. Wird ein solcher Bericht im Fall von Diskriminierungen nach Teil III, 1. Abschnitt GlBG von der/dem dafür vermutlich Verantwortlichen verlangt, hat er/sie alle Umstände des Falles aus seiner/ihrer Sicht umfassend und detailliert darzulegen.
+(2) Ein solcher Bericht kann im Falle einer vom Senat festgestellten Verletzung des Gleichbehandlungsgebotes für ein oder mehrere Folgejahre verlangt werden.
+(3) Die Kommission kann auf Grund der Berichte Gutachten (§ 11) über die Erfüllung des Gleichbehandlungsgebotes im Betrieb erstellen.
+(4) Kommt der/die Arbeitgeber/in oder der/die für eine Diskriminierung vermutlich Verantwortliche der Verpflichtung nach Abs. 1 und 2 nicht nach, so hat die Kommission diesen Umstand auf der Homepage des Bundesministeriums für Gesundheit und Frauen zu veröffentlichen.
 
 ## § 14
-<!-- {"label":"§ 14","id":"NOR12099277","since":"1985-07-13","amended_by":"BGBl. Nr. 290/1985"} -->
+<!-- {"label":"§ 14","id":"NOR40052979","since":"2004-07-01","amended_by":"BGBl. I Nr. 66/2004"} -->
 
-**Aufgaben einer Gleichbehandlungskommission**
-§ 14. (1) Soweit die Landesgesetzgebung eine Gleichbehandlungskommission vorsieht, hat sich diese mit allen die Diskriminierung im Sinne des § 12 berührenden Fragen zu befassen.
-(2) Die Kommission kann Gutachten über Fragen der Diskriminierung im Sinne des § 12 erstatten. Gutachten sind insbesondere bei Verletzung des Gleichbehandlungsgebotes durch Regelungen der kollektiven Rechtsgestaltung zu erstatten.
+**Geschäftsführung der Kommission**
+§ 14. (1) Der/die Vorsitzende hat den Senat nach Bedarf einzuberufen. Eine Einberufung des Senates hat auch dann zu erfolgen, wenn dies mehr als ein Drittel der Mitglieder, die Anwältin für die Gleichbehandlung von Frauen und Männern in der Arbeitswelt oder der/die Anwalt/Anwältin für die Gleichbehandlung nach § 5 oder § 6 verlangt.
+(2) Die Mitglieder (Ersatzmitglieder) sind rechtzeitig und nachweislich unter Bekanntgabe der Tagesordnung zu laden.
+(3) Der Senat ist beschlussfähig, wenn mehr als die Hälfte der Mitglieder (Ersatzmitglieder) anwesend ist. Für Beschlüsse des Senates ist die Mehrheit der abgegebenen Stimmen erforderlich. Bei Stimmengleichheit gilt die Meinung als angenommen, für die der/die Vorsitzende gestimmt hat.
+(4) Die Sitzungen des Senates sind vertraulich und nicht öffentlich. Der/die Vorsitzende kann den Sitzungen des Senates auch sonstige Fachleute mit beratender Stimme beiziehen. Dem Verlangen von mehr als einem Drittel der Mitglieder, der Anwältin für die Gleichbehandlung von Frauen und Männern in der Arbeitswelt oder der/des Anwalts/Anwältin für die Gleichbehandlung nach § 5 oder § 6 nach Beiziehung bestimmter Fachleute hat der/die Vorsitzende zu entsprechen.
+(5) Die Führung der laufenden Geschäfte, die Vorbereitung der Sitzungen und die Besorgung der Kanzleigeschäfte des Senates kann unter der Leitung des/der Vorsitzenden einem/einer, falls erforderlich, mehreren Bediensteten des Bundes übertragen werden.
+(6) Personen, die der Ladung zur Auskunftserteilung vor dem Senat nachkommen, haben auf Antrag Anspruch auf Ersatz der notwendigen Kosten, die durch die Reise an den Ort der Befragung, durch den Aufenthalt an diesem Ort und durch die Rückreise verursacht werden. Die Höhe des Kostenersatzes bestimmt sich nach den für Zeugen/Zeuginnen geltenden Bestimmungen des Gebührenanspruchsgesetzes 1975. Die Geltendmachung des Kostenersatzes ist von Gebühren und Bundesverwaltungsabgaben befreit.
 
 ## § 15
-<!-- {"label":"§ 15","id":"NOR12099278","since":"1985-07-13","amended_by":"BGBl. Nr. 290/1985"} -->
+<!-- {"label":"§ 15","id":"NOR40052980","since":"2004-07-01","amended_by":"BGBl. I Nr. 66/2004"} -->
 
-§ 15. (1) Die Kommission kann im Einzelfall prüfen, ob eine Verletzung des Gleichbehandlungsgebotes vorliegt. Stellt die Kommission eine Verletzung des Gleichbehandlungsgebotes fest, so kann sie den Arbeitgeber davon benachrichtigen und ihn zur Beendigung der Diskriminierung auffordern.
-(2) Kommt der Arbeitgeber der Aufforderung der Kommission nicht nach, so können die zuständigen kollektivvertragsfähigen Körperschaften die gerichtliche Feststellung der Verletzung des Gleichbehandlungsgebotes begehren.
-(3) Die Kommission kann im Falle einer Vermutung der Verletzung des Gleichbehandlungsgebotes den Arbeitgeber zur Erstattung eines schriftlichen Berichtes auffordern. Der Bericht hat alle zur Beurteilung der Einhaltung des Gleichbehandlungsgebotes notwendigen Angaben zu enthalten.
-
-## § 15a
-<!-- {"label":"§ 15a","id":"NOR12099279","since":"1990-07-14"} -->
-
-**Anwältin für Gleichbehandlungsfragen**
-§ 15a. (1) Wenn die Landesgesetzgebung vorsieht, daß der Gleichbehandlungskommission eine Anwältin für Gleichbehandlungsfragen angehört, ist diese zuständig für die Beratung und Unterstützung von Personen, die sich im Sinne dieses Gesetzes diskriminiert fühlen.
-(2) Der Arbeitgeber, der Betriebsrat und alle Beschäftigten des betroffenen Betriebes sind durch die Landesgesetzgebung zu verpflichten, einer Anwältin für Gleichbehandlungsfragen die für die Durchführung ihrer Aufgaben erforderlichen Auskünfte zu erteilen.
-(3) Wenn eine Anwältin für Gleichbehandlungsfragen die Vermutung der Nichteinhaltung des Gleichbehandlungsgebotes hat und der Kommission die behaupteten Umstände glaubhaft macht, hat die Kommission von Amtswegen ein Verfahren einzuleiten.
-(4) Die Landesgesetzgebung hat vorzusehen, daß eine Anwältin für Gleichbehandlungsfragen im Auftrag der Kommission berechtigt ist, die betrieblichen Räume zu betreten, in die Unterlagen der Betriebe Einsicht zu nehmen und Abschriften oder Ablichtungen der Unterlagen anzufertigen.
-(5) Die Landesgesetzgebung hat vorzusehen, daß eine Anwältin für Gleichbehandlungsfragen bei ihrer Ermittlungstätigkeit den Betriebsrat zur Mitwirkung heranzuziehen hat.
+**Ausschüsse des Senates**
+§ 15. (1) Der Senat kann die Behandlung von Verletzungen des Gleichbehandlungsgebotes im Einzelfall einem Ausschuss übertragen; falls erforderlich, können mehrere Ausschüsse errichtet werden.
+(2) Jeder Ausschuss hat aus mindestens drei Mitgliedern zu bestehen. Den Vorsitz hat der/die Vorsitzende des Senates oder ein/e von ihm/ihr damit betraute/r Bedienstete/r des Bundes zu führen; die übrigen Mitglieder sind vom/von der Vorsitzenden des Senates aus dem Kreise der Mitglieder oder Ersatzmitglieder der im jeweiligen Senat vertretenen Interessenvertretungen zu entnehmen.
+(3) Für die Geschäftsführung dieser Ausschüsse gilt § 14 Abs. 1 bis 5 sinngemäß.
 
 ## § 16
-<!-- {"label":"§ 16","id":"NOR12099280","since":"1985-07-13","amended_by":"BGBl. Nr. 290/1985"} -->
+<!-- {"label":"§ 16","id":"NOR40052981","since":"2004-07-01","amended_by":"BGBl. I Nr. 66/2004"} -->
 
-§ 16. Die Landesgesetzgebung kann vorsehen, daß die Kommission ihre Gutachten sowie rechtskräftige Urteile, die Verletzungen des Gleichbehandlungsgebotes feststellen, in einem Publikationsorgan des Landes zu veröffentlichen hat. Diese Veröffentlichung kann auch im Falle der Nichtbeachtung der Aufforderung gemäß § 15 Abs. 3 durch den Arbeitgeber vorgesehen werden.
-
-## § 17
-<!-- {"label":"§ 17","id":"NOR12099281","since":"1985-07-13"} -->
-
-§ 17. Die Arbeitgeber und alle Beschäftigten der betroffenen Betriebe sind durch die Landesgesetzgebung zu verpflichten, eine Gleichbehandlungskommission die für die Durchführung ihrer Aufgaben erforderlichen Auskünfte zu erteilen.
-
-## § 18
-<!-- {"label":"§ 18","id":"NOR12099282","since":"1992-12-30"} -->
-
-**Strafbestimmungen**
-§ 18. Die Ausführungsgesetzgebung hat zu bestimmen, daß Stellenausschreibungen entgegen den in Ausführung des § 13a ergangenen landesgesetzlichen Bestimmungen durch private Arbeitsvermittler gemäß den §§ 17ff Arbeitsmarktförderungsgesetz oder durch mit der Arbeitsvermittlung betraute juristische Personen öffentlichen Rechts von der Bezirksverwaltungsbehörde auf Antrag des Stellenwerbers oder der Anwältin für Gleichbehandlungsfragen, sofern eine solche durch die Landesgesetzgebung vorgesehen ist, mit Geldstrafe zu bestrafen sind. Deren Höhe ist von der Ausführungsgesetzgebung festzusetzen.
+**Anwendung des AVG**
+§ 16. Auf das Verfahren vor den Senaten der Gleichbehandlungskommission sind die §§ 6 Abs. 1, 7, 13, 14 bis 16 sowie 18 bis 22, 32 und 33 sowie - nach Maßgabe der §§ 20 Abs. 12 und 30 Abs. 3 des Gleichbehandlungsgesetzes - §§ 45 und 46 AVG, BGBl. Nr. 51/1991, anzuwenden. Für die Beiziehung von Dolmetschern und Übersetzern gelten die Bestimmungen der §§ 39a, 52 Abs. 3 und 4 sowie 53 AVG, wobei die Kosten von Amts wegen zu tragen sind.
 
 ## § 21
 <!-- {"label":"§ 21","id":"NOR40052982","since":"2004-06-24","amended_by":"BGBl. I Nr. 66/2004"} -->
@@ -313,16 +228,18 @@ Diskriminierung ist jede benachteiligende Differenzierung, die ohne sachliche Re
 (8) §§ 1 bis 16 sowie 22 bis 24 in der Fassung des Bundesgesetzes BGBl. I Nr. 66/2004 sowie der Entfall der Überschriften „I. Teil“, „III. Teil“ und „Schlussbestimmungen“ treten mit 1. Juli 2004 in Kraft. §§ 10a bis 10d sowie der bisherige II. Teil treten mit 30. Juni 2004 außer Kraft.
 
 ## § 22
-<!-- {"label":"§ 22","id":"NOR12099286","since":"1979-07-01"} -->
+<!-- {"label":"§ 22","id":"NOR40052983","since":"2004-07-01","amended_by":"BGBl. I Nr. 66/2004"} -->
 
-§ 22. Mit der Vollziehung des I. Teiles ist der Bundesminister für soziale Verwaltung, hinsichtlich des § 6 Abs. 3 der Bundesminister für Justiz, betraut.
+§ 22. Mit der Vollziehung dieses Bundesgesetzes sind hinsichtlich der §§ 4 Abs. 5, 5 Abs. 5, 6 Abs. 5 und 12 Abs. 4 und 5 der/die Bundesminister/in für Justiz, hinsichtlich des § 24 der/die Bundesminister/in für Gesundheit und Frauen im Einvernehmen mit dem/der Bundesminister/in für Wirtschaft und Arbeit, im Übrigen der/die Bundesminister/in für Gesundheit und Frauen betraut.
 
 ## § 23
-<!-- {"label":"§ 23","id":"NOR12099287","since":"1979-07-01"} -->
+<!-- {"label":"§ 23","id":"NOR40052984","since":"2004-07-01","amended_by":"BGBl. I Nr. 66/2004"} -->
 
-§ 23. Die Ausführungsgesetze der Bundesländer zu den Grundsätzen des II. Teiles sind bis längstens 1. April 1980 zu erlassen.
+**Verweisungen**
+§ 23. Soweit in diesem Bundesgesetz auf andere Bundesgesetze verwiesen wird, sind diese in der jeweils geltenden Fassung anzuwenden.
 
 ## § 24
-<!-- {"label":"§ 24","id":"NOR12099288","since":"1979-07-01"} -->
+<!-- {"label":"§ 24","id":"NOR40052985","since":"2004-07-01","amended_by":"BGBl. I Nr. 66/2004"} -->
 
-§ 24. Mit der Wahrnehmung der dem Bund nach Art. 15 Abs. 8 des Bundes-Verfassungsgesetzes hinsichtlich des II. Teiles zustehenden Rechte ist der Bundesminister für soziale Verwaltung, hinsichtlich des § 16 Abs. 3 der Bundesminister für Justiz, betraut.
+**Berichte an den Nationalrat**
+§ 24. Der/die Bundesminister/in für Gesundheit und Frauen und der/die Bundesminister/in für Wirtschaft und Arbeit haben dem Nationalrat alle zwei Jahre einen Bericht über die Vollziehung des Gleichbehandlungsgesetzes vorzulegen. Dieser Bericht hat insbesondere Angaben über die Tätigkeit und Wahrnehmungen der Gleichbehandlungsanwaltschaft, die Verfahren vor der Kommission und die sonstige Tätigkeit der Kommission zu enthalten. Jedes zweite Mal ist dieser zweijährige Bericht durch Beiträge der Interessenvertretungen der Arbeitgeber/innen und Arbeitnehmer/innen zu ergänzen und dem Nationalrat vorzulegen.
