@@ -94,11 +94,13 @@ von einem Gericht rechtskräftig verurteilt worden ist.
 (3) Die Höhe des Pauschalsatzes (Abs. 2 Z 4) beträgt 3 vH der Herstellungskosten gemäß Abs. 2 Z 1 und 2.
 
 ## § 8
-<!-- {"label":"§ 8","id":"NOR12148752","since":"1994-11-26","amended_by":"BGBl. Nr. 925/1994"} -->
+<!-- {"label":"§ 8","id":"NOR40015373","since":"2001-01-17","amended_by":"BGBl. II Nr. 29/2001"} -->
 
 § 8. (1) Diese Verordnung tritt mit 1. Jänner 1980 in Kraft.
 (2) § 5 Abs. 3 in der Fassung der Verordnung BGBl. Nr. 549/1991 tritt mit 1. Jänner 1992 in Kraft; er ist auf Geschäftsjahre anzuwenden, die nach dem 31. Dezember 1991 beginnen.
 (3) § 2 Abs. 1, § 5 Abs. 2 und die §§ 7a und 7b in der Fassung der Verordnung BGBl. Nr. 925/1994 treten mit 1. Jänner 1995 in Kraft.
+(4) § 2 Abs. 2, § 5 Abs. 2, § 6a, § 6b und § 7 in der Fassung der Verordnung BGBl. II Nr. 29/2001 treten mit 1. Jänner 2001 in Kraft.
+(5) § 6 in der Fassung der Verordnung BGBl. II Nr. 29/2001 tritt mit 1. Jänner 2001 in Kraft und ist für Baulichkeiten anzuwenden, deren Baubeginn nach dem 1. Juli 2000 gelegen ist.
 
 ## Anl. 1
 <!-- {"label":"Anl. 1","id":"NOR12148753","since":"1992-01-01","amended_by":"BGBl. Nr. 549/1991"} -->
