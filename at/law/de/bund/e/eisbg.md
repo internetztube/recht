@@ -268,6 +268,13 @@ Eisenbahnaufsichtsorgane.
 (6) Die an Kreuzungen zwischen den Österreichischen Bundesbahnen und Bundesstraßen vorzunehmenden Änderungen werden vom Bundesministerium für Verkehr und Elektrizitätswirtschaft und Bundesministerium für Handel und Wiederaufbau auf Grund eines mehrjährigen Bauprogramms gemeinsam festgelegt. Die Frage der Kostentragung wird hiebei im Einvernehmen mit dem Bundesministerium für Finanzen geregelt.
 (7) Die Bestimmungen der Abs. 2 bis 5 stehen einer einvernehmlichen Kostenregelung der Verkehrsträger nicht entgegen.
 
+## § 49
+<!-- {"label":"§ 49","id":"NOR12146294","since":"1992-08-01","amended_by":"BGBl. Nr. 899/1993"} -->
+
+§ 49. (1) Der Bundesminister für öffentliche Wirtschaft und Verkehr setzt durch Verordnung fest, in welcher Weise schienengleiche Eisenbahnübergänge nach dem jeweiligen Stand der technischen Entwicklung einerseits und nach den Bedürfnissen des Verkehrs andererseits entsprechend zu sichern sind und inwieweit bestehende Sicherungseinrichtungen an schienengleichen Eisenbahnübergängen weiterbelassen werden dürfen. Die Verordnung kann auch festsetzen, daß die Straßenverwaltungen zur kostenlosen Duldung von Sicherheitseinrichtungen und Verkehrszeichen, einschließlich von Geschwindigkeitsbeschränkungstafeln, verpflichtet sind.
+(2) Für die im Einzelfall zur Anwendung kommende technische Sicherung sowie für die Überprüfung einer technischen Sicherung ist der Bundesminister für öffentliche Wirtschaft und Verkehr zuständig. Für die im Einzelfall zur Anwendung kommende nichttechnische Sicherung sowie für die Überprüfung einer nichttechnischen Sicherung ist der Landeshauptmann zuständig. Die Bestimmungen des § 48 Abs. 2 bis 4 finden sinngemäß Anwendung.
+(3) Der Bundesminister für öffentliche Wirtschaft und Verkehr kann zwecks möglichster Hintanhaltung von Gefährdungen im Verkehr durch Verordnung Vorschriften über das Verhalten bei Annäherung an schienengleiche Eisenbahnübergänge und bei Übersetzung solcher Übergänge sowie über die Beachtung der den schienengleichen Eisenbahnübergang sichernden Verkehrszeichen erlassen.
+
 ## § 50
 <!-- {"label":"§ 50","id":"NOR12146295","since":"1957-03-08"} -->
 
