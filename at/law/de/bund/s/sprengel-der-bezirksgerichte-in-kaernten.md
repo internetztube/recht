@@ -48,17 +48,44 @@ language_status: "official"
 § 13. Der Sprengel des Bezirksgerichts Klagenfurt umfaßt die Stadt mit eigenem Statut Klagenfurt und folgende Gemeinden:
 | Ebental, Grafenstein, Keutschach, Köttmannsdorf, Krumpendorf, Ludmannsdorf, Magdalensberg, Maria Rain, Maria Saal, Maria Wörth, Moosburg, Pörtschach am Wörther See, Poggersdorf, Schiefling am See, Techelsberg am Wörther See. |
 
+## Art. 1 § 16
+<!-- {"label":"Art. 1 § 16","id":"NOR12007451","since":"1979-07-01"} -->
+
+§ 16. (Anm.: Aufgehoben durch Art. II Z 1 lit. c der V, BGBl. Nr. 37/1977)
+
+## Art. 1 § 18
+<!-- {"label":"Art. 1 § 18","id":"NOR12007453","since":"1979-07-01"} -->
+
+§ 18. (Anm.: Aufgehoben durch Art. II Z 1 lit. c der V, BGBl. Nr. 37/1977)
+
 ## Art. 1 § 20
 <!-- {"label":"Art. 1 § 20","id":"NOR12007455","since":"1979-04-28","amended_by":"BGBl. Nr. 168/1979"} -->
 
 § 20. Der Sprengel des Bezirksgerichts Sankt Veit an der Glan umfaßt folgende Gemeinden:
 | Althofen, Brückl, Eberstein, Frauenstein, Friesach, Gurk, Guttaring, Hüttenberg, Klein Sankt Paul, Kappel am Krappfeld, Liebenfels, Metnitz, Mölbling, Sankt Georgen am Längsee, Sankt Veit an der Glan, Straßburg, Weitensfeld-Flattnitz. |
 
+## Art. 1 § 21
+<!-- {"label":"Art. 1 § 21","id":"NOR12007456","since":"1979-07-01","amended_by":"BGBl. Nr. 37/1977"} -->
+
+§ 21. Der Sprengel des Bezirksgerichts Spittal an der Drau umfaßt folgende Gemeinden:
+| Bad Kleinkirchheim, Baldramsdorf, Berg im Drautal, Dellach im Drautal, Döllach im Mölltal, Flattach, Gmünd, Greifenburg, Heiligenblut, Irschen, Kleblach-Lind, Krems in Kärnten, Lendorf, Lurnfeld, Mallnitz, Malta, Millstatt, Oberdrauburg, Obervellach, Radenthein, Rangersdorf, Reißeck, Rennweg, Seeboden, Spittal an der Drau, Stall, Steinfeld, Trebesing, Weißensee, Winklern. |
+
+## Art. 1 § 22
+<!-- {"label":"Art. 1 § 22","id":"NOR12007457","since":"1979-07-01","amended_by":"BGBl. Nr. 37/1977"} -->
+
+§ 22. Der Sprengel des Bezirksgerichts Villach umfaßt die Stadt mit eigenem Statut Villach und folgende Gemeinden:
+| Arnoldstein, Arriach, Bleiberg ob Villach, Feld am See, Ferndorf, Finkenstein, Fresach, Hohenthurn, Nötsch im Gailtal, Paternion, Rosegg, Sankt Jakob im Rosental, Stockenboi, Treffen, Velden am Wörther See, Weißenstein, Wernberg. |
+
 ## Art. 1 § 23
 <!-- {"label":"Art. 1 § 23","id":"NOR12007458","since":"1977-07-01","amended_by":"BGBl. Nr. 37/1977"} -->
 
 § 23. Der Sprengel des Bezirksgerichts Völkermarkt umfaßt folgende Gemeinden:
 | Diex, Eberndorf, Griffen, Ruden, Sankt Kanzian am Klopeinersee, Völkermarkt. |
+
+## Art. 1 § 24
+<!-- {"label":"Art. 1 § 24","id":"NOR12007459","since":"1979-07-01"} -->
+
+§ 24. (Anm.: Aufgehoben durch Art. II Z 1 lit. c der V, BGBl. Nr. 37/1977)
 
 ## Art. 1 § 25
 <!-- {"label":"Art. 1 § 25","id":"NOR12007460","since":"1978-07-01","amended_by":"BGBl. Nr. 37/1977"} -->
