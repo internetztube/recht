@@ -1,0 +1,326 @@
+---
+title: "Begrenzung von Abwasseremissionen aus der Herstellung und Verarbeitung von Glas und künstlichen Mineralfasern"
+short: "AEV Glasindustrie"
+type: "verordnungen"
+first_published: "BGBl. Nr. 888/1995"
+source_id: "10010938"
+country: "at"
+level: "bund"
+language: "de"
+language_status: "official"
+---
+
+# Begrenzung von Abwasseremissionen aus der Herstellung und Verarbeitung von Glas und künstlichen Mineralfasern
+
+## § 1
+<!-- {"label":"§ 1","id":"NOR12139093","since":"1996-12-29"} -->
+
+§ 1. (1) Bei der wasserrechtlichen Bewilligung einer Einleitung von Abwasser aus Betrieben bzw. Anlagen gemäß Abs. 6 in ein Fließgewässer oder in eine öffentliche Kanalisation sind die in Anlage A festgelegten Emissionswerte vorzuschreiben.
+(2) Bei der wasserrechtlichen Bewilligung einer Einleitung von Abwasser aus Betrieben bzw. Anlagen gemäß Abs. 7 in ein Fließgewässer oder in eine öffentliche Kanalisation sind die in Anlage B festgelegten Emissionswerte vorzuschreiben.
+(3) Bei der wasserrechtlichen Bewilligung einer Einleitung von Abwasser aus Betrieben bzw. Anlagen gemäß Abs. 8 in ein Fließgewässer oder in eine öffentliche Kanalisation sind die in Anlage C festgelegten Emissionswerte vorzuschreiben.
+(4) Bei der wasserrechtlichen Bewilligung einer Einleitung von Abwasser aus Betrieben bzw. Anlagen gemäß Abs. 9 in ein Fließgewässer oder in eine öffentliche Kanalisation sind die in Anlage D festgelegten Emissionswerte vorzuschreiben.
+(5) Bei der wasserrechtlichen Bewilligung einer Einleitung von Abwasser aus Betrieben bzw. Anlagen gemäß Abs. 10 in ein Fließgewässer oder in eine öffentliche Kanalisation sind die in Anlage E festgelegten Emissionswerte vorzuschreiben.
+(6) Abs. 1 gilt für Abwasser aus Betrieben bzw. Anlagen mit folgenden Tätigkeiten:
+- 1. Satzbereiten, Schmelzen und Formgeben von Glas, Glasfasern und künstlichen Mineralfasern,
+- 2. Reinigen der Abluft aus Tätigkeiten gemäß Z 1 unter Einsatz von wäßrigen Medien.
+(7) Abs. 2 gilt für Abwasser aus Betrieben bzw. Anlagen mit folgenden Tätigkeiten:
+Mechanisches Bearbeiten (Pressen, Trennen, Biegen, Wölben, Vorspannen, Schleifen, Polieren, Fräsen) von Flachglas, Spezialglas, optischem Glas oder Bleiglas.
+(8) Abs. 3 gilt für Abwasser aus Betrieben bzw. Anlagen mit folgenden Tätigkeiten:
+- 1. Chemisches Bearbeiten (Säurepolieren, Ätzen, Mattieren) von Spezialglas, optischem Glas oder Bleiglas;
+- 2. Reinigen der Abluft aus Tätigkeiten gemäß Z 1 mit wäßrigen Medien.
+(9) Abs. 4 gilt für Abwasser aus Betrieben bzw. Anlagen mit folgenden Tätigkeiten:
+- 1. Versilbern und Verkupfern von Flachglas (Spiegelherstellen);
+- 2. Versilbern von kleinstückigen Glaskörpern.
+(10) Abs. 5 gilt für Abwasser aus Betrieben bzw. Anlagen mit folgenden Tätigkeiten:
+- 1. Weiterverarbeiten von Glasfasern oder künstlichen Mineralfasern zu Textilglaserzeugnissen oder Dämmstoffen;
+- 2. Reinigen der Abluft aus Tätigkeiten gemäß Z 1 unter Einsatz von wäßrigen Medien.
+(11) Die Absätze 1 bis 5 gelten nicht für die Einleitung von
+- 1. Abwasser aus Kühlsystemen und Dampferzeugern (§ 4 Abs. 2 Z 4.1 AAEV);
+- 2. Abwasser aus der Wasseraufbereitung (§ 4 Abs. 2 Z 4.4 AAEV);
+- 3. Abwasser aus der elektrochemischen Abscheidung von Metallen auf Glas (§ 4 Abs. 2 Z 6.4 AAEV);
+- 4. Abwasser aus der Herstellung von Kunstgläsern auf der Basis von organischen Polymeren;
+- 5. häuslichem Abwasser aus Betrieben gemäß Abs. 6 bis 10.
+(12) Soweit diese Verordnung keine von der AAEV abweichende Regelung enthält, gilt die AAEV ausgenommen § 4 Abs. 7 AAEV für Abwasser aus der Abluftreinigung. Werden Abwässer gemäß Abs. 1 bis 5 miteinander vermischt, so sind bei einer derartigen Abwassermischung die den Anlagen A bis E zuzuordnenden Abwässer als Teilströme im Sinne des § 4 Abs. 5 bis 7 AAEV zu behandeln.
+(13) Sofern es bei einer rechtmäßig bestehenden Abwassereinleitung gemäß Abs. 1 bis 5 für die Einhaltung der Emissionswerte der Anlagen
+A bis E erforderlich ist bzw. sofern bei einer beantragten Abwassereinleitung gemäß Abs. 1 bis 5 die Einhaltung der Emissionswerte der Anlagen A bis E nicht durch andere Maßnahmen gewährleistet ist, können ua. folgende die wasserwirtschaftlichen Verhältnisse von Betrieben bzw. Anlagen gemäß Abs. 6 bis 10 betreffende Maßnahmen entweder bei alleinigem oder bei kombiniertem Einsatz in Betracht gezogen werden (Stand der Vermeidungs-, Rückhalte- und Reinigungstechnik):
+- 1. Bei Betrieben bzw. Anlagen gemäß Abs. 6
+  - a) Kreislaufführung von Waschwasser aus der Anlagenreinigung sowie aus der Abluftreinigung;
+  - b) Kreislaufführung von Kühlschmieremulsionen aus der Formgebung; bevorzugter Einsatz biologisch abbaubarer Kühlschmiermittel; vom Abwasser gesonderte Entsorgung verbrauchter nicht regenerierbarer Kühlschmieremulsionen;
+  - c) Einsatz physikalisch-chemischer Abwasserreinigungsverfahren;
+vom Abwasser gesonderte Entsorgung der Rückstände aus der Abwasserreinigung als Abfall.
+- 2. Bei Betrieben bzw. Anlagen gemäß Abs. 7
+  - a) Kreislaufführung von Kühlwasser oder Kühlemulsionen, erforderlichenfalls unter Einschaltung von Reinigungsmaßnahmen; bevorzugte Anwendung biologisch abbaubarer Kühlmittel in den Kühlemulsionen;
+  - b) Verzicht auf den Einsatz von Hilfs- oder Zusatzstoffen, die halogenierte Kohlenwasserstoffe enthalten;
+  - c) Einsatz von Wasch- und Reinigungsmitteln, die den Anforderungen des Waschmittelgesetzes (BGBl. Nr. 300/1984) und den darauf aufbauenden Verordnungen entsprechen;
+Beachtung der ökotoxikologischen Angaben in den Sicherheitsdatenblättern der eingesetzten Arbeitsstoffe;
+bevorzugter Einsatz solcher nichttoxischer Arbeitsstoffe, deren Gesamtabbaubarkeit durch aerobe Mikroorganismen in einem wäßrigen Medium größer ist als 80% nach einer Testdauer von 14 Tagen (ÖNORM ISO 7827 Dez. 1987); Verzicht auf den Einsatz von Ethylendiamintetraessigsäure, ihren Homologen und deren Salzen sowie von anderen Aminopolycarbonsäuren, ihren Homologen und deren Salzen;
+  - d) weitestgehende Kreislaufführung des Abwassers aus der mechanischen Bearbeitung, erforderlichenfalls unter Einschaltung von Abwasserreinigungsanlagen in den Wasserkreislauf; Einsatz von Kohlenstoffdioxid zur Abwasserneutralisation; Wiederverwendung von Schleifmitteln;
+  - e) Einsatz physikalisch-chemischer Abwasserreinigungsverfahren;
+  - f) vom Abwasser gesonderte Entsorgung von verunreinigten organischen Lösemitteln, von Schleifschlämmen sowie von Rückständen aus der Abwasserreinigung als Abfall.
+- 3. Bei Betrieben bzw. Anlagen gemäß Abs. 8
+  - a) Einsatz von Rückgewinnungstechniken zwecks Wiederverwertung der in den Polier-, Mattier- oder Ätzbädern eingesetzten Arbeitsstoffe;
+  - b) weitestgehende Verlängerung der Standzeiten von Polier-, Mattier- oder Ätzbädern durch Einsatz von Regenerations- oder Aufkonzentrierungstechniken;
+  - c) geschlossene Kreislaufführung von Waschwasser aus der Abluftreinigung; weitestgehende Kreislaufführung von Spülwässern aus der Werkstückreinigung;
+  - d) Verzicht auf den Einsatz von Hilfs- oder Zusatzstoffen, die halogenierte Kohlenwasserstoffe enthalten;
+  - e) Einsatz physikalisch-chemischer Abwasserreinigungsverfahren;
+  - f) vom Abwasser gesonderte Entsorgung von Ätzschlämmen, von Schutzlacken oder -harzen, von Rückständen aus der Abwasserreinigung sowie von verbrauchten nicht regenerierbaren Bädern als Abfall.
+- 4. Bei Betrieben bzw. Anlagen gemäß Abs. 9
+  - a) Einsatz von Rückgewinnungstechniken für die verwendeten Arbeitsstoffe (insbesondere Silber);
+  - b) getrennte Erfassung von kupferhaltigen und ammoniakhaltigen Abwässern zwecks Vermeidung der Bildung von Kupfer-Tetramin-Komplexen;
+  - c) Kreislaufführung von Spül- und Waschwasser;
+  - d) Einsatz physikalisch-chemischer Abwasserreinigungsverfahren;
+  - e) vom Abwasser gesonderte Entsorgung von silber- oder kupferhaltigen Schlämmen sowie von Rückständen aus der Abwasserreinigung als Abfall.
+- 5. Bei Betrieben bzw. Anlagen gemäß Abs. 10
+  - 1. weitestgehend geschlossene Kreislaufführung des Produktionswassers sowie des Waschwassers aus der Abluftreinigung und der Anlagenreinigung;
+  - 2. bevorzugter Einsatz biologisch abbaubarer Faserbindemittel;
+  - 3. Einsatz physikalischer-chemischer, bei Direkteinleitern auch biologischer Abwasserreinigungsverfahren; vom Abwasser gesonderte Entsorgung der Produktionsrückstände sowie der Rückstände aus der Abwasserreinigung als Abfall.
+
+## § 2
+<!-- {"label":"§ 2","id":"NOR12139094","since":"1996-12-29"} -->
+
+§ 2. Bei der wasserrechtlichen Bewilligung einer Abwassereinleitung gemäß § 1 Abs. 1 bis 5 ist die Bewilligungsfrist für die Parameter Antimon (Nr. 4), Arsen (Nr. 5), Barium (Nr. 6), Blei (Nr. 7), Cadmium (Nr. 8), Chrom-Gesamt (Nr. 9), Kupfer (Nr. 10), Nickel (Nr. 11), Silber (Nr. 12), Zink (Nr. 13), Ammonium (Nr. 14), AOX (Nr. 19), Summe der Kohlenwasserstoffe (Nr. 20) und Phenolindex (Nr. 21) der Anlagen A bis E gesondert zu begrenzen; die Frist hat fünf Jahre zu betragen.
+
+## § 3
+<!-- {"label":"§ 3","id":"NOR12139095","since":"1996-12-29"} -->
+
+§ 3. (1) Eine Abwassereinleitung gemäß § 1 Abs. 1 bis 5 in ein Fließgewässer oder in eine öffentliche Kanalisation ist unter Bedachtnahme auf § 3 Abs. 10 AAEV an Hand der eingeleiteten Tagesfrachten der Abwasserinhaltsstoffe zu beurteilen (§ 6 AAEV).
+(2) Bei einer Abwassereinleitung gemäß § 1 Abs. 3 ergibt sich die höchstzulässige Tagesfracht für einen Parameter, dessen Emissionswert als spezifische Fracht festgelegt ist, durch Multiplikation des Emissionswertes mit der bei der wasserrechtlichen Bewilligung festzulegenden maximalen Tageseinsatzkapazität für Fluorwasserstoffsäure (berechnet in Tonnen HF pro Tag).
+(3) Bei einer Abwassereinleitung gemäß § 1 Abs. 4 ergibt sich die höchstzulässige Tagesfracht für einen Parameter, dessen Emissionswert als spezifische Fracht festgelegt ist, durch Multiplikation des Emissionswertes mit der bei der wasserrechtlichen Bewilligung festzulegenden maximalen Tagesproduktionskapazität für Spiegelglas (berechnet in m2 Spiegelfläche pro Tag) oder der maximalen Tageseinsatzkapazität für Silber (berechnet als kg Ag pro Tag) bei der Versilberung von kleinstückigen Glaskörpern.
+
+## § 4
+<!-- {"label":"§ 4","id":"NOR12139096","since":"1996-12-29"} -->
+
+§ 4. (1) Ein Emissionswert für einen Abwasserparameter der Anlagen A bis E ist im Rahmen der Eigenüberwachung und im Rahmen der Fremdüberwachung einzuhalten.
+(2) Für die Eigenüberwachung gilt:
+- 1. Ein Emissionswert für einen Abwasserparameter Nr. 2 oder 4 bis 21 der Anlagen A bis E gilt als eingehalten, wenn bei fünf aufeinanderfolgenden Messungen vier Meßwerte nicht größer sind als der Emissionswert und lediglich ein Meßwert den Emissionswert um nicht mehr als 50% überschreitet („4 von 5“-Regel).
+- 2. Beim Paramter Temperatur ist die „4 von 5“-Regel auf die Stichproben eines Tages anzuwenden; der höchste Meßwert darf das 1,2fache des Emissionswertes nicht überschreiten.
+- 3. Beim Parameter pH-Wert ist die „4 von 5“-Regel auf die Stichproben eines Tages anzuwenden; der Emissionsbereich darf um nicht mehr als maximal 0,3 pH-Einheiten über- bzw. unterschritten werden.
+- 4. Bei kontinuierlicher Messung der Parameter Temperatur oder pH-Wert ist die „4 von 5“-Regel durch die 80%-Unterschreitung über die Abwasserablaufzeit eines Tages zu ersetzen.
+(3) Für die Fremdüberwachung gilt:
+- 1. Wird bei bis zu viermal im Jahr durchgeführter Fremdüberwachung einer Einleitung ein Meßwert eines Abwasserparameters Nr. 2 oder 4 bis 21 der Anlagen A bis E ermittelt, der zwischen dem Emissionswert und dessen 1,5fachem liegt, ist die Messung zu wiederholen. Ist bei der Wiederholungsmessung der Meßwert nicht größer als der Emissionswert, gilt der Emissionswert als eingehalten. Bei häufigerer Fremdüberwachung im Jahr gilt die „4 von 5“-Regel gemäß Abs. 2.
+- 2. Für die Parameter Temperatur und pH-Wert gilt Abs. 2.
+(4) Probenahme und Analyse für einen Abwasserparameter der Anlagen A bis E sind bei der Eigenüberwachung und bei der Fremdüberwachung gemäß § 7 Abs. 4 AAEV sowie gemäß den in Anlage F enthaltenen Methodenvorschriften durchzuführen.
+
+## § 5
+<!-- {"label":"§ 5","id":"NOR12139097","since":"1996-12-29"} -->
+
+§ 5. (1) Eine bei Inkrafttreten dieser Verordnung rechtmäßig bestehende Abwassereinleitung gemäß § 1 Abs. 1 bis 5 hat innerhalb von fünf Jahren den Emissionsbegrenzungen der Anlagen A bis E (für einen sonstigen Abwasserparameter gemäß § 4 Abs. 3 AAEV der entsprechenden Emissionsbegrenzung der Anlage A der AAEV) zu entsprechen.
+(2) Diese Verordnung tritt ein Jahr nach ihrer Kundmachung in Kraft.
+
+## Anl. 1
+<!-- {"label":"Anl. 1","id":"NOR12139098","since":"1996-12-29"} -->
+
+ANLAGE A
+**Emissionsbegrenzungen gemäß § 1 Abs. 1**
+| I) Anforderungen an Einleitungen in ein Fließgewässer | II) Anforderungen an Einleitungen in eine öffentliche Kanalisation |
+| A.1 Allgemeine Parameter |
+| 1. | Temperatur | 30 ºC | 35 ºC |
+| 2. | Abfiltrierbare | 30 mg/l | 150 mg/l |
+| Stoffe | b) |
+| a) |
+| 3. | pH-Wert | 6,5-8,5 | 6,5-9,5 |
+| A.2 Anorganische Parameter |
+| 4. | Antimon | 0,3 mg/l | 0,3 mg/l |
+| ber. als Sb |
+| 5. | Arsen | 0,3 mg/l | 0,3 mg/l |
+| ber. als As |
+| 7. | Blei | 0,5 mg/l | 0,5 mg/l |
+| ber. als Pb |
+| 15. | Fluorid | 30 mg/l | 30 mg/l |
+| ber. als F |
+| 17. | Sulfat | 3 000 mg/l | c) |
+| ber. als SO4 |
+| A.3 Organische Parameter |
+| 18. | Chem. Sauer- | 130 mg/l | - |
+| stoffbedarf, CSB |
+| ber. als O2 |
+| d) |
+| 20. | Summe d. Kohlenwasserstoffe | 10 mg/l | 20 mg/l |
+- a) Die Festlegung für den Parameter Abfiltrierbare Stoffe erübrigt eine Festlegung für den Parameter Absetzbare Stoffe.
+- b) Im Einzelfall ist ein höherer Emissionswert zulässig, wenn sichergestellt ist, daß es zu keinen Ablagerungen infolge einer Einleitung gemäß § 1 Abs. 1 kommt, die den Betrieb der öffentlichen Kanalisation oder der öffentlichen Abwasserreinigungsanlage stören.
+- c) Der Emissionswert ist im Einzelfall bei Korrosionsgefahr für zementgebundene Werkstoffe im Kanalisations- und Kläranlagenbereich (ÖNORM B 2503, Sept. 1992) festzulegen.
+- d) Die Festlegung für den Parameter Chemischer Sauerstoffbedarf erübrigt eine Festlegung für die Parameter Ges. org. geb. Kohlenstoff und Biochemischer Sauerstoffbedarf.
+
+## Anl. 2
+<!-- {"label":"Anl. 2","id":"NOR12139099","since":"1996-12-29"} -->
+
+**ANLAGE B**
+**Emissionsbegrenzungen gemäß § 1 Abs. 2**
+| I) Anforderungen an Einleitungen in ein Fließgewässer | II) Anforderungen an Einleitungen in eine öffentliche Kanalisation |
+| B.1 Allgemeine Parameter |
+| 1. | Temperatur | 30 ºC | 30 ºC |
+| 2. | Abfiltrierbare | 30 mg/l | 150 mg/l |
+| Stoffe | b) |
+| a) |
+| 3. | pH-Wert | 6,5-8,5 | 6,5-9,5 |
+| B.2 Anorganische Parameter |
+| 4. | Antimon | 0,3 mg/l | 0,3 mg/l |
+| ber. als Sb |
+| 5. | Arsen | 0,3 mg/l | 0,3 mg/l |
+| ber. als As |
+| 6. | Barium | 3,0 mg/l | 3,0 mg/l |
+| ber. als Ba |
+| 7. | Blei | 0,5 mg/l | 0,5 mg/l |
+| ber. als Pb |
+| 8. | Cadmium | 0,1 mg/l | 0,1 mg/l |
+| ber. als Cd |
+| 9. | Chrom-gesamt | 0,5 mg/l | 0,5 mg/l |
+| ber. als Cr |
+| 10. | Kupfer | 0,5 mg/l | 0,5 mg/l |
+| ber. als Cu |
+| 11. | Nickel | 0,5 mg/l | 0,5 mg/l |
+| ber. als Ni |
+| 15. | Fluorid | 30 mg/l | 30 mg/l |
+| ber. als F |
+| 16. | Gesamt- | 2,0 mg/l | - |
+| Phosphor |
+| ber. als P |
+| 17. | Sulfat | 3 000 mg/l | c) |
+| ber. als SO4 |
+| B.3 Organische Parameter |
+| 18. | Chem. Sauer- | 130 mg/l | - |
+| stoffbedarf, CSB |
+| ber. als O2 |
+| d) |
+| 19. | Adsorb. |
+| org. geb. | 0,5 mg/l | 0,5 mg/l |
+| Halogene, (AOX) |
+| ber. als Cl |
+| e) |
+| 20. | Summe d. Kohlen- | 10 mg/l | 20 mg/l |
+| wasserstoffe |
+- a) Die Festlegung für den Parameter Abfiltrierbare Stoffe erübrigt eine Festlegung für den Parameter Absetzbare Stoffe.
+- b) Im Einzelfall ist ein höherer Emissionswert zulässig, wenn sichergestellt ist, daß es zu keinen Ablagerungen infolge einer Einleitung gemäß § 1 Abs. 2 kommt, die den Betrieb der öffentlichen Kanalisation oder der öffentlichen Abwasserreinigungsanlage stören.
+- c) Der Emissionswert ist im Einzelfall bei Korrosionsgefahr für zementgebundene Werkstoffe im Kanalisations- und Kläranlagenbereich (ÖNORM B 2503, Sept. 1992) festzulegen.
+- d) Die Festlegung für den Parameter CSB erübrigt eine Festlegung für die Parameter TOC und BSB5.
+- e) Die Festlegung für den Parameter AOX erübrigt eine Festlegung für den Parameter POX. Der Emissionswert für den Parameter AOX gilt im Rahmen der Eigenüberwachung und im Rahmen der Fremdüberwachung auch als eingehalten, wenn der Wasserrechtsbehörde nachgewiesen wird, daß die eingesetzten Hilfs- oder Zusatzstoffe (zB Kühlschmiermittel) keine halogenierten Kohlenwasserstoffe enthalten.
+
+## Anl. 3
+<!-- {"label":"Anl. 3","id":"NOR12139100","since":"1996-12-29"} -->
+
+**ANLAGE C**
+**Emissionsbegrenzungen gemäß § 1 Abs. 3**
+| I) Anforderungen an Einleitungen in ein Fließgewässer | II) Anforderungen an Einleitungen in eine öffentliche Kanalisation |
+| C.1 Allgemeine Parameter |
+| 1. | Temperatur | 30 ºC | 30 ºC |
+| 2. | Abfiltrierbare | 30 mg/l | 150 mg/l |
+| Stoffe | b) |
+| a) |
+| 3. | pH-Wert | 6,5-8,5 | 6,5-9,5 |
+| C.2 Anorganische Parameter |
+| 4. | Antimon | 0,3 mg/l | 0,3 mg/l |
+| ber. als Sb |
+| 5. | Arsen | 0,3 mg/l | 0,3 mg/l |
+| ber. als As | 0,05 kg/t b) | 0,05 kg/t b) |
+| 6. | Barium | 3,0 mg/l | 3,0 mg/l |
+| ber. als Ba |
+| 7. | Blei | 0,5 mg/l | 0,5 mg/l |
+| ber. als Pb | 0,05 kg/t b) | 0,05 kg/t b) |
+| 8. | Cadmium | 0,1 mg/l | 0,1 mg/l |
+| ber. als Cd |
+| 9. | Chrom-gesamt | 0,5 mg/l | 0,5 mg/l |
+| ber. als Cr |
+| 10. | Kupfer | 0,5 mg/l | 0,5 mg/l |
+| ber. als Cu |
+| 11. | Nickel | 0,5 mg/l | 0,5 mg/l |
+| ber. als Ni |
+| 13. | Zink | 2,0 mg/l | 2,0 mg/l |
+| ber. als Zn |
+| 15. | Fluorid | 30 mg/l | 30 mg/l |
+| ber. als F |
+| 16. | Gesamt- | 2,0 mg/l | - |
+| Phosphor |
+| ber. als P |
+| 17. | Sulfat | 3 000 mg/l | c) |
+| ber. als SO4 |
+| C.3 Organische Parameter |
+| 18. | Chem. Sauer- | 130 mg/l | - |
+| stoffbedarf, CSB |
+| ber. als O2 |
+| d) |
+| 19. | Adsorb. org.geb. | 0,5 mg/l | 0,5 mg/l |
+| Halogene, (AOX) |
+| ber. als Cl |
+| e) |
+- a) Die Festlegung für den Parameter Abfiltrierbare Stoffe erübrigt eine Festlegung für den Parameter Absetzbare Stoffe.
+- b) Der Emissionswert für die spez. Fracht ist zusätzlich zum Emissionswert für die Konzentration vorzuschreiben; er bezieht sich auf die Tonne installierte Einsatzkapazität für Fluorwasserstoffsäure (berechnet als HF).
+- c) Der Emissionswert ist im Einzelfall bei Korrosionsgefahr für zementgebundene Werkstoffe im Kanalisations- und Kläranlagenbereich (ÖNORM B 2503, Sept. 1992) festzulegen.
+- d) Die Festlegung für den Parameter CSB erübrigt eine Festlegung für die Parameter TOC und BSB5.
+- d) Die Festlegung für den Parameter AOX erübrigt eine Festlegung für den Parameter POX. Der Emissionswert für den Parameter AOX gilt im Rahmen der Eigenüberwachung und im Rahmen der Fremdüberwachung auch als eingehalten, wenn der Wasserrechtsbehörde nachgewiesen wird, daß die eingesetzten Hilfs- und Zusatzstoffe keine halogenierten Kohlenwasserstoffe enthalten.
+
+## Anl. 4
+<!-- {"label":"Anl. 4","id":"NOR12139101","since":"1996-12-29"} -->
+
+**ANLAGE D**
+**Emissionsbegrenzungen gemäß § 1 Abs. 4**
+| I) Anforderungen an Einleitungen in ein Fließgewässer | II) Anforderungen an Einleitungen in eine öffentliche Kanalisation |
+| D.1 Allgemeine Parameter |
+| 1. | Temperatur | 30 ºC | 30 ºC |
+| 2. | Abfiltrierbare | 30 mg/l | 150 mg/l |
+| Stoffe |
+| a) |
+| 3. | pH-Wert | 6,5-8,5 | 6,5-9,5 |
+| D.2 Anorganische Parameter |
+| 10. | Kupfer | 0,5 mg/l | 0,5 mg/l |
+| ber. als Cu | 6 mg/m2 b) | 6 mg/m2 | b) |
+| 4 g/kg c) | 4 g/kg | c) |
+| 12. | Silber | 0,5 mg/l | 0,5 mg/l |
+| ber. als Ag | 3 mg/m2 b) | 3 mg/m2 | b) |
+| 2 g/kg c) | 2 g/kg | c) |
+| 13. | Zink | 2,0 mg/l | 2,0 mg/l |
+| ber. als Zn | 30 mg/m2 b) | 30 mg/m2 | b) |
+| 20 g/kg c) | 20 g/kg | c) |
+| 14. | Ammonium | 10 mg/l | d) |
+| ber. als N |
+| 17. | Sulfat | 3 000 mg/l | d) |
+| ber. als SO4 |
+| D.3 Organische Parameter |
+| 18. | Chem. Sauer- | 130 mg/l | - |
+| stoffbedarf, CSB |
+| ber. als O2 |
+| e) |
+- a) Die Festlegung für den Parameter Abfiltrierbare Stoffe erübrigt eine Festlegung für den Parameter Absetzbare Stoffe.
+- b) Der Emissionswert für die spezifische Fracht ist zusätzlich zum Emissionswert für die Konzentration vorzuschreiben; er bezieht sich auf den Quadratmeter installierte Produktionskapazität verspiegelte Glasfläche.
+- c) Der Emissionswert für die spezifische Fracht ist zusätzlich zum Emissionswert für die Konzentration vorzuschreiben; er bezieht sich auf das Kilogramm installierte Einsatzkapazität für Silber bei der Versilberung von kleinstückigen Glaskörpern.
+- d) Der Emissionswert ist im Einzelfall bei Gefahr von Geruchsbelästigungen oder bei Korrosionsgefahr für zementgebundene Werkstoffe im Kanalisations- und Kläranlagenbereich (ÖNORM B 2503, Sept. 1992) festzulegen.
+- e) Die Festlegung für den Parameter CSB erübrigt eine Festlegung für die Parameter TOC und BSB5.
+
+## Anl. 5
+<!-- {"label":"Anl. 5","id":"NOR12139102","since":"1996-12-29"} -->
+
+**ANLAGE E**
+**Emissionsbegrenzungen gemäß § 1 Abs. 5**
+| I) Anforderungen an Einleitungen in ein Fließgewässer | II) Anforderungen an Einleitungen in eine öffentliche Kanalisation |
+| E.1 Allgemeine Parameter |
+| 1. | Temperatur | 30 ºC | 30 ºC |
+| 2. | Abfiltrierbare | 30 mg/l | 150 mg/l |
+| Stoffe | b) |
+| a) |
+| 3. | pH-Wert | 6,5-8,5 | 6,5-9,5 |
+| E.3 Organische Parameter |
+| 18. | Chem. Sauer- | 130 mg/l | - |
+| stoffbedarf, CSB |
+| ber. als O2 |
+| c) |
+| 20. | Summe d. Kohlen- | 10 mg/l | 20 mg/l |
+| wasserstoffe |
+| 21. | Phenolindex | 0,1 mg/l | 10 mg/l |
+| ber. als Phenol |
+- a) Die Festlegung für den Parameter Abfiltrierbare Stoffe erübrigt eine Festlegung für den Parameter Absetzbare Stoffe.
+- b) Im Einzelfall ist ein höherer Emissionswert zulässig, wenn sichergestellt ist, daß es zu keinen Ablagerungen infolge einer Einleitung gemäß § 1 Abs. 5 kommt, die den Betrieb der öffentlichen Kanalisation oder der öffentlichen Abwasserreinigungsanlage stören.
+- c) Die Festlegung für den Parameter Chemischer Sauerstoffbedarf erübrigt eine Festlegung für die Parameter Ges. org. geb. Kohlenstoff und Biochemischer Sauerstoffbedarf.
+
+## Anl. 6
+<!-- {"label":"Anl. 6","id":"NOR12139103","since":"1996-12-29"} -->
+
+**ANLAGE F**
+Methodenvorschriften gemäß § 4
+- 1. Ein Parameter Nr. 4 bis 21 der Anlagen A bis E ist anhand einer mengenproportionalen nicht abgesetzten homogenisierten Tagesmischprobe zu bestimmen. Bei der Entleerung von Stapelbehältern gilt die Stichprobe als mengenproportionale Probenahme für das entleerte Abwasservolumen.
+- 2. Ein Parameter Nr. 1 bis 3 der Anlagen A bis E ist anhand einer Stichprobe zu bestimmen. Tägliche Häufigkeit und Intervalle der Stichprobenahmen sind in Abhängigkeit vom Abflußverhalten der Abwasserinhaltsstoffe (Eigenschaften) festzulegen; Konzentrationen und Frachten sind mengenproportional zu ermitteln.
+- 3. Die Parameter Nr. 2, Nr. 4 bis 13, Nr. 16 und Nr. 18 bis 21 der Anlagen A bis E beziehen sich auf Gesamtgehalte.
+- 4. Den Emissionswerten der Parameter Nr. 4 und 15 der Anlagen A bis
+E liegen folgende oder gleichwertige Analysenmethoden zugrunde. Für einen Parameter Nr. 4 oder 15 der Anlagen A bis E gilt eine Analysenmethode als gleichwertig, wenn ihre Bestimmungsgrenze unter dem Emissionswert liegt.
+| Nr. | Parameter | Analysenmethode |
+| 4 | Antimon | DIN 38406-E22, März 1988 |
+| ÖNORM M 6279, Okt. 1991 |
+| 15 | Fluorid | DIN 38405-D4-2, Juli 1985 |
