@@ -365,11 +365,34 @@ Vermutung der Ehelichkeit
 § 154a. (1) In zivilgerichtlichen Verfahren ist nur ein Elternteil allein zur Vertretung des Kindes berechtigt; solange sich die Eltern nicht auf den anderen Elternteil einigen oder das Gericht nach § 176 diesen oder einen Dritten als Vertreter bestimmt, ist Vertreter derjenige Elternteil, der die erste Verfahrenshandlung setzt.
 (2) Die nach § 154 erforderliche Zustimmung des anderen Elternteils und Genehmigung des Gerichtes gelten für das ganze Verfahren.
 
+## § 156
+<!-- {"label":"§ 156","id":"NOR12017852","since":"1978-01-01"} -->
+
+Bestreitung der Ehelichkeit
+§ 156. (1) Der Ehemann der Mutter kann die Ehelichkeit des Kindes binnen Jahresfrist bestreiten.
+(2) Die Frist beginnt mit dem Zeitpunkt, in dem der Mann Kenntnis von den Umständen erlangt, die für die Unehelichkeit des Kindes sprechen. Sie beginnt frühestens mit der Geburt des Kindes.
+(3) Der Lauf der Frist ist gehemmt, solange der Mann innerhalb der letzten sechs Monate der Frist durch ein unvorhergesehenes oder unabwendbares Ereignis an der Bestreitung gehindert ist.
+
+## § 158
+<!-- {"label":"§ 158","id":"NOR12017854","since":"1978-01-01"} -->
+
+§ 158. Hat der Mann die Ehelichkeit eines Kindes nicht innerhalb eines Jahres seit der Geburt bestritten, oder ist er gestorben oder ist sein Aufenthalt unbekannt, so kann der Staatsanwalt die Ehelichkeit bestreiten, wenn er dies im öffentlichen Interesse oder im Interesse des Kindes oder seiner Nachkommenschaft für geboten erachtet.
+
 ## § 159
 <!-- {"label":"§ 159","id":"NOR12017855","since":"1978-01-01","amended_by":"BGBl. Nr. 403/1977"} -->
 
 § 159. (1) Die Bestreitung der Ehelichkeit erfolgt bei Lebzeiten des Kindes durch Erhebung der Klage. Die Klage ist gegen das Kind zu richten. Wird sie zurückgenommen, so ist die Bestreitung als nicht erfolgt anzusehen.
 (2) Nach dem Tode des Kindes kann nur der Staatsanwalt die Ehelichkeit bestreiten. Die Bestreitung erfolgt durch Antrag auf Feststellung der Unehelichkeit. Über den Antrag entscheidet das Vormundschaftsgericht.
+
+## § 159a
+<!-- {"label":"§ 159a","id":"NOR12017856","since":"1978-01-01"} -->
+
+§ 159a. (Anm.: Aufgehoben durch Art. I Z 6, BGBl. Nr. 403/1977.)
+
+## § 159b
+<!-- {"label":"§ 159b","id":"NOR12017857","since":"1978-01-01"} -->
+
+§ 159b. (Anm.: Aufgehoben durch Art. I Z 6, BGBl. Nr. 403/1977.)
 
 ## § 162
 <!-- {"label":"§ 162","id":"NOR12017860","since":"1812-01-01"} -->
@@ -395,6 +418,31 @@ unehelichen Kindern
 
 § 165c. (1) Die Namensgebung und die Zustimmungen hierzu sind dem Standesbeamten in öffentlicher oder öffentlich beglaubigter Urkunde zu erklären.
 (2) Die Namensgebung kommt zustande, sobald die erforderlichen Erklärungen und, gegebenenfalls, die gerichtlichen Entscheidungen dem Standesbeamten zugekommen sind.
+
+## § 166a
+<!-- {"label":"§ 166a","id":"NOR12017879","since":"1978-01-01"} -->
+
+§ 166a. (Anm.: Aufgehoben durch Art. I Z 9, BGBl. Nr. 403/1977.)
+
+## § 169
+<!-- {"label":"§ 169","id":"NOR12017882","since":"1978-01-01"} -->
+
+§ 169. (Anm.: Aufgehoben durch Art. I Z 10, BGBl. Nr. 403/1977.)
+
+## § 169a
+<!-- {"label":"§ 169a","id":"NOR12017883","since":"1978-01-01"} -->
+
+§ 169a. (Anm.: Aufgehoben durch Art. I Z 10, BGBl. Nr. 403/1977.)
+
+## § 170a
+<!-- {"label":"§ 170a","id":"NOR12017885","since":"1978-01-01"} -->
+
+§ 170a. (Anm.: Aufgehoben durch Art. I Z 12, BGBl. Nr. 403/1977.)
+
+## § 171
+<!-- {"label":"§ 171","id":"NOR12017886","since":"1978-01-01"} -->
+
+§ 171. (Anm.: Aufgehoben durch Art. I Z 12, BGBl. Nr. 403/1977.)
 
 ## § 178a
 <!-- {"label":"§ 178a","id":"NOR12017894","since":"1978-01-01","amended_by":"BGBl. Nr. 403/1977"} -->
@@ -458,6 +506,12 @@ Bewilligung.
 § 183. (1) Das Wahlkind erhält den Familiennamen des Annehmenden. Wird ein Ehegatte an Kindesstatt angenommen, so ändert sich der Familienname, den die Ehegatten gemeinsam führen, wenn der andere Ehegatte dem vor der gerichtlichen Bewilligung zugestimmt hat; sonst führen sie den bisherigen Familiennamen weiter, es ändert sich nur der Geschlechtsname des Angenommenen.
 (2) Nehmen Ehegatten gemeinsam oder nimmt ein Ehegatte das leibliche Kind des anderen an und stimmen die Familiennamen der Ehegatten nicht überein, so erhält (behält) das Wahlkind den Familiennamen des Wahlvaters (Vaters).
 (3) Bleiben bei einer Annahme nur durch einen Wahlvater (eine Wahlmutter) allein die familienrechtlichen Beziehungen des minderjährigen Wahlkindes zu seinem leiblichen Elternteil im Sinn des § 182 Abs. 2 dritter Satz (Anm.: richtig: zweiter Satz) aufrecht und führt das Wahlkind einen von diesem Elternteil abgeleiteten Familiennamen, so behält es diesen.
+
+## § 183a
+<!-- {"label":"§ 183a","id":"NOR12017904","since":"1978-01-01"} -->
+
+§ 183a. (1) Hat das Wahlkind ein bei Wirksamwerden der Annahme noch minderjähriges eheliches, uneheliches oder angenommenes Kind und führt dieses einen von ihm allein abgeleiteten Familiennamen, so geht der vom Wahlkind durch die Annahme erworbene Familienname (Geschlechtsname) auf dieses Kind über.
+(2) Leitet dieses Kind aber seinen Familiennamen auch von dem Ehegatten oder einem noch lebenden früheren Ehegatten des Wahlkindes ab, so tritt der Übergang nur ein, wenn dieser Ehegatte dem vor der gerichtlichen Bewilligung zugestimmt hat.
 
 ## § 184
 <!-- {"label":"§ 184","id":"NOR12017905","since":"1960-07-01","amended_by":"BGBl. Nr. 58/1960"} -->
@@ -526,6 +580,31 @@ Nothwendige Entschuldigung von einer Vormundschaft überhaupt;
 
 § 192. Auch Ordensgeistlichen und Ausländern soll in der Regel keine Vormundschaft aufgetragen werden.
 
+## § 194
+<!-- {"label":"§ 194","id":"NOR12017917","since":"1978-01-01"} -->
+
+oder von einer bestimmten Vormundschaft
+§ 194. Zum Vormund darf nicht bestellt werden, wen ein Elternteil als gesetzlicher Vertreter von der Vormundschaft ausgeschlossen hat, wer mit den Eltern des Minderjährigen oder mit ihm selbst in Feindschaft gelebt hat oder wer mit dem Minderjährigen in einem Rechtsstreit verwickelt ist. Ob eine Person infolge des Bestandes unberichtigter Forderungen zwischen ihr und dem Minderjährigen zur Übernahme der Vormundschaft ungeeignet erscheint, hat das Gericht zu beurteilen.
+
+## § 195
+<!-- {"label":"§ 195","id":"NOR12017918","since":"1978-01-01"} -->
+
+Freiwillige Entschuldigungsgründe.
+§ 195. Wider ihren Willen können zur Übernahme einer Vormundschaft nicht angehalten werden: Geistliche, in dauernder aktiver Dienstleistung stehende Militärpersonen und öffentliche Beamte, ebenso derjenige, der sechzig Jahre alt ist, dem die Obsorge über fünf Kinder oder Enkel obliegt oder der schon eine mühsame Vormundschaft oder drei kleinere zu besorgen hat, endlich wer dieses Amt wegen der Entfernung seines Wohnsitzes von dem Vormundschaftsgerichte nur schwer oder mit erheblichen Kosten ausüben könnte.
+
+## § 196
+<!-- {"label":"§ 196","id":"NOR12017919","since":"1978-01-01"} -->
+
+Arten der Berufung zur Vormundschaft.
+1) testamentarische;
+§ 196. (1) Zum Vormund ist, wenn er geeignet ist, in erster Linie derjenige zu bestellen, den ein Elternteil als gesetzlicher Vertreter letztwillig berufen hat. Hat ein Elternteil aber bloß einen Verwalter für das Vermögen des Minderjährigen letztwillig berufen, so wird vermutet, daß er ihn zum Vormund überhaupt habe berufen wollen; sonst ist, sofern nicht der Fall des § 145c Abs. 3 vorliegt, der berufene Verwalter, wenn er geeignet ist, nur zum Sachwalter für das Vermögen zu bestellen.
+(2) Haben die Eltern letztwillig Unterschiedliches verfügt, so ist derjenige zum Vormund beziehungsweise Sachwalter zu bestellen, der besser geeignet ist.
+
+## § 197
+<!-- {"label":"§ 197","id":"NOR12017920","since":"1978-01-01"} -->
+
+§ 197. (Anm.: Aufgehoben durch Art. I Z 25, BGBl. Nr. 403/1977.)
+
 ## § 199
 <!-- {"label":"§ 199","id":"NOR12017922","since":"1812-01-01"} -->
 
@@ -562,11 +641,49 @@ in Rücksicht dieses Gegenstandes.
 Antritt der Vormundschaft.
 § 204. Man kann das vormundschaftliche Amt nur nach einem von dem gehörigen Gerichtsstande dazu erhaltenen Auftrage übernehmen. Wer sich eigenmächtig in eine Vormundschaft eindringt, ist verbunden, allen dem Minderjährigen dadurch erwachsenen Schaden zu ersetzen.
 
+## § 206
+<!-- {"label":"§ 206","id":"NOR12017929","since":"1978-01-01"} -->
+
+Urkunde
+§ 206. Jedem Vormund hat das Gericht eine Urkunde über seine Bestellung auszufertigen.
+
+## § 209
+<!-- {"label":"§ 209","id":"NOR12017932","since":"1978-01-01"} -->
+
+Ausschließung des Vormundes von der Vermögensverwaltung
+§ 209. Hat jemand einem Minderjährigen, der unter Vormundschaft steht, ein Vermögen zugewendet und den Vormund von der Verwaltung dieses Vermögens ausgeschlossen oder einen Verwalter für das zugewendete Vermögen bestimmt, so gilt der § 145c, sofern er nicht unmittelbar anzuwenden ist, sinngemäß.
+
+## § 210
+<!-- {"label":"§ 210","id":"NOR12017933","since":"1978-01-01"} -->
+
+Stellung mehrerer Vormünder
+§ 210. Sind mehrere Vormünder ernannt worden, so können sie zwar das Vermögen des Minderjährigen gemeinschaftlich oder theilweise verwalten. Verwalten sie es aber gemeinschaftlich, oder theilen sie die Verwaltung ohne Genehmhaltung des Gerichtes unter sich; so haftet jeder Einzelne für den ganzen dem Minderjährigen erwachsenden Schaden. Immer muß auch das Gericht veranstalten, daß die Person des Minderjährigen und die Hauptführung der Geschäfte nur von Einem besorget werde.
+
 ## § 217
 <!-- {"label":"§ 217","id":"NOR12017940","since":"1812-01-01"} -->
 
 Entsprechende Verbindlichkeit der Pflegebefohlenen.
 § 217. Der Minderjährige ist seinem Vormunde Ehrerbiethung und Folgsamkeit schuldig; er ist aber auch berechtigt, sich bey seinen nächsten Verwandten, oder bey der gerichtlichen Behörde zu beschweren, wenn der Vormund seine Macht auf was immer für eine Art mißbrauchen, oder die Pflichten der nöthigen Obsorge und Pflege hintansetzen würde. Auch den Verwandten des Minderjährigen und jedem, der hiervon Kenntniß erhält, steht die Anzeige bevor. An diese Behörde hat sich auch der Vormund zu wenden, wenn er den Vergehungen des Minderjährigen durch die zur Erziehung ihm eingeräumte Gewalt Einhalt zu thun nicht vermag.
+
+## § 218
+<!-- {"label":"§ 218","id":"NOR12017941","since":"1978-01-01"} -->
+
+§ 218. (Anm.: Aufgehoben durch Art. I Z 33, BGBl. Nr. 403/1977.)
+
+## § 219
+<!-- {"label":"§ 219","id":"NOR12017942","since":"1978-01-01"} -->
+
+§ 219. (Anm.: Aufgehoben durch Art. I Z 33, BGBl. Nr. 403/1977.)
+
+## § 220
+<!-- {"label":"§ 220","id":"NOR12017943","since":"1978-01-01"} -->
+
+§ 220. (Anm.: Aufgehoben durch Art. I Z 33, BGBl. Nr. 403/1977.)
+
+## § 221
+<!-- {"label":"§ 221","id":"NOR12017944","since":"1978-01-01"} -->
+
+§ 221. (Anm.: Aufgehoben durch Art. I Z 33, BGBl. Nr. 403/1977.)
 
 ## § 222
 <!-- {"label":"§ 222","id":"NOR12017945","since":"1812-01-01"} -->
@@ -576,12 +693,39 @@ b) in Rücksicht der Vermögensverwaltung.
 Erforschung und Sicherstellung des Vermögens,
 § 222. Die dem vormundschaftlichen Gerichte über das Vermögen des Waisen anvertraute Obsorge fordert, daß es zuerst desselben Vermögen zu erforschen und es durch Sperre, durch Inventur und Schätzung sicher zu stellen suche.
 
+## § 223
+<!-- {"label":"§ 223","id":"NOR12017946","since":"1978-01-01"} -->
+
+durch die Sperre und Inventur;
+§ 223. Gerätschaften werden durch gerichtliche Sperre in Verwahrung genommen, wenn es zur Sicherstellung notwendig ist. Ein Verzeichnis des Vermögens des Minderjährigen muß stets errichtet werden.
+
 ## § 224
 <!-- {"label":"§ 224","id":"NOR12017947","since":"1812-01-01"} -->
 
 dann durch die Schätzung des Vermögens entweder
 unmittelbar von dem vormundschaftlichen Gerichte,
 § 224. Das Verzeichniß des Vermögens und die Schätzung der beweglichen Sachen müssen ohne Zeitverlust, allenfalls auch vor Bestellung eines Vormundes, vorgenommen werden. Das Inventarium wird bey den Verlassenschafts-Acten aufbewahrt und dem Vormunde eine beglaubigte Abschrift davon mitgetheilet. Die Schätzung des unbeweglichen Vermögens muß, sobald es thunlich ist, vorgenommen werden; sie kann aber auch, wenn der Werth sich aus andern zuverlässigen Quellen darstellet, ganz unterbleiben.
+
+## § 225
+<!-- {"label":"§ 225","id":"NOR12017948","since":"1978-01-01"} -->
+
+§ 225. (Anm.: Aufgehoben durch Art. I Z 35, BGBl. Nr. 403/1977.)
+
+## § 226
+<!-- {"label":"§ 226","id":"NOR12017949","since":"1978-01-01"} -->
+
+§ 226. (Anm.: Aufgehoben durch Art. I Z 35, BGBl. Nr. 403/1977.)
+
+## § 227
+<!-- {"label":"§ 227","id":"NOR12017950","since":"1978-01-01"} -->
+
+§ 227. (Anm.: Aufgehoben durch Art. I Z 35, BGBl. Nr. 403/1977.)
+
+## § 228
+<!-- {"label":"§ 228","id":"NOR12017951","since":"1978-01-01"} -->
+
+Allgemeine Vorschrift in Rücksicht auf die Vermögensverwaltung.
+§ 228. Auf die Vermögensverwaltung durch den Vormund sind die Bestimmungen über die Verwaltung des Vermögens eines minderjährigen ehelichen Kindes durch seine Eltern anzuwenden; außerdem gelten die folgenden Bestimmungen.
 
 ## § 229
 <!-- {"label":"§ 229","id":"NOR12017952","since":"1812-01-01"} -->
@@ -630,11 +774,21 @@ des übrigen beweglichen Vermögens;
 in Rücksicht des unbeweglichen;
 § 232. Ein unbewegliches Gut kann nur im Nothfalle oder zum offenbaren Vortheile des Minderjährigen mit Genehmhaltung des vormundschaftlichen Gerichtes, und in der Regel nur vermittelst öffentlicher Versteigerung veräußert, aus wichtigen Gründen aber kann auch eine Veräußerung aus freyer Hand von dem Gerichte bewilliget werden.
 
+## § 233
+<!-- {"label":"§ 233","id":"NOR12017960","since":"1978-01-01"} -->
+
+§ 233. (Anm.: Aufgehoben durch Art. I Z 40, BGBl. Nr. 403/1977.)
+
 ## § 234
 <!-- {"label":"§ 234","id":"NOR12017961","since":"1812-01-01"} -->
 
 bey Einhebung der Capitalien;
 § 234. Ein Vormund kann für sich allein kein Capital des Minderjährigen, wenn es zurückbezahlt wird, in Empfang nehmen. Der Schuldner, dem ein solches Capital aufgekündiget wird, muß sich zu seiner Sicherheit von dem Vormunde die gerichtliche Bewilligung zur Erhebung des Capitals vorzeigen lassen, und sich nicht mit der Quittung des Vormundes allein begnügen, auch steht es ihm frey, die Zahlung unmittelbar an das Gericht selbst zu leisten.
+
+## § 235
+<!-- {"label":"§ 235","id":"NOR12017962","since":"1978-01-01"} -->
+
+§ 235. (Anm.: Aufgehoben durch Art. I Z 41, BGBl. Nr. 403/1977.)
 
 ## § 236
 <!-- {"label":"§ 236","id":"NOR12017963","since":"1812-01-01"} -->
@@ -647,6 +801,48 @@ zur Sicherstellung unbedeckter Forderungen.
 
 Caution.
 § 237. Der Vormund ist bey Antretung der Vormundschaft nicht schuldig, Caution zu leisten. Er bleibt auch in der Folge von der Caution befreyt, so lange er die durch das Gesetz zur Sicherheit des Vermögens bestehenden Vorschriften genau beobachtet und zur gehörigen Zeit ordentlich Rechnung legt.
+
+## § 238
+<!-- {"label":"§ 238","id":"NOR12017965","since":"1978-01-01"} -->
+
+Verbindlichkeit zur Rechnungslegung.
+§ 238. Auf die Rechnungslegung des Vormundes sind die Bestimmungen über die Rechnungslegung der Eltern eines minderjährigen Kindes anzuwenden.
+
+## § 239
+<!-- {"label":"§ 239","id":"NOR12017966","since":"1978-01-01"} -->
+
+§ 239. (Anm.: Aufgehoben durch Art. I Z 43, BGBl. Nr. 403/1977.)
+
+## § 240
+<!-- {"label":"§ 240","id":"NOR12017967","since":"1978-01-01"} -->
+
+§ 240. (Anm.: Aufgehoben durch Art. I Z 43, BGBl. Nr. 403/1977.)
+
+## § 241
+<!-- {"label":"§ 241","id":"NOR12017968","since":"1978-01-01"} -->
+
+§ 241. (Anm.: Aufgehoben durch Art. I Z 43, BGBl. Nr. 403/1977.)
+
+## § 242
+<!-- {"label":"§ 242","id":"NOR12017969","since":"1978-01-01"} -->
+
+§ 242. (Anm.: Aufgehoben durch Art. I Z 43, BGBl. Nr. 403/1977.)
+
+## § 243
+<!-- {"label":"§ 243","id":"NOR12017970","since":"1978-01-01"} -->
+
+§ 243. (Anm.: Aufgehoben durch Art. I Z 43, BGBl. Nr. 403/1977.)
+
+## § 245
+<!-- {"label":"§ 245","id":"NOR12017972","since":"1978-01-01"} -->
+
+Vertretung
+§ 245. Vertreter eines unter Vormundschaft stehenden Minderjährigen ist, soweit dieser nicht durch einen besonderen Sachwalter vertreten wird, der Vormund. Soweit nicht anderes bestimmt ist, bedarf er zur Vertretung in den Angelegenheiten des § 154 Abs. 2 und 3 der Genehmigung des Gerichtes. Der § 154a Abs. 2 gilt sinngemäß.
+
+## § 247
+<!-- {"label":"§ 247","id":"NOR12017974","since":"1978-01-01"} -->
+
+§ 247. (Anm.: Aufgehoben durch Art. I Z 45, BGBl. Nr. 403/1977.)
 
 ## § 249
 <!-- {"label":"§ 249","id":"NOR12017976","since":"1812-01-01"} -->
@@ -669,6 +865,11 @@ a) durch den Tod;
 <!-- {"label":"§ 258","id":"NOR12017984","since":"1812-01-01"} -->
 
 § 258. Einem Vormunde, dem man als vermeintlichen nächsten Verwandten des Minderjährigen die Vormundschaft aufgetragen hat, steht es frey, einen später entdeckten, nähern und tauglichen Verwandten an seine Stelle vorzuschlagen: allein der nähere Verwandte hat kein Recht, zu fordern, daß ihm ein minder naher Verwandter eine bereits angetretene Vormundschaft abtrete; er wäre denn früher sich zu melden gehindert worden.
+
+## § 259
+<!-- {"label":"§ 259","id":"NOR12017985","since":"1978-01-01"} -->
+
+§ 259. (Anm.: Aufgehoben durch Art. I Z 47, BGBl. Nr. 403/1977.)
 
 ## § 261
 <!-- {"label":"§ 261","id":"NOR12017987","since":"1812-01-01"} -->
@@ -713,6 +914,12 @@ b) oder bey dem Austritte.
 
 II. Von der Kuratel
 § 269. Demjenigen, der seine oder einzelne seiner Angelegenheiten gehörig zu besorgen nicht vermag, ist, soweit er nicht durch einen Elternteil oder Vormund gesetzlich vertreten ist oder vertreten werden kann, ein Kurator oder Sachwalter zu bestellen.
+
+## § 270
+<!-- {"label":"§ 270","id":"NOR12017996","since":"1978-01-01"} -->
+
+Fälle der Curatel;
+§ 270. (Anm.: Aufgehoben durch Art. I, Z 49, BGBl. Nr. 403/1977.)
 
 ## § 271
 <!-- {"label":"§ 271","id":"NOR12017997","since":"1812-01-01"} -->
@@ -2808,6 +3015,11 @@ Von den begünstigten letzten Anordnungen.
 
 **e) des Heirathsgutes;**
 §669. Das Heirathsgut kann vermacht werden, entweder um den Gatten von der Zurückzahlung desselben zu befreyen; oder, um den Erben zu verpflichten, daß er der Gattinn die als Heirathsgut eingebrachte Summe oder Sache ohne Beweis, und ohne Abzug der darauf verwendeten Kosten abführe. Hier gelten die für andere vermachte Forderungen gegebenen Vorschriften.
+
+## § 670
+<!-- {"label":"§ 670","id":"NOR12018395","since":"1978-01-01"} -->
+
+§ 670. Vermacht der Erblasser einer dritten Person ein unbestimmtes Heiratsgut, so versteht man darunter, ohne Rücksicht auf ihr eigenes Vermögen, ein solches Heiratsgut, das die Eltern dieser Person zu geben schuldig wären, wenn sie ein ihren Lebensverhältnissen entsprechendes durchschnittliches Vermögen hätten.
 
 ## § 671
 <!-- {"label":"§ 671","id":"NOR12018396","since":"1812-01-01"} -->
@@ -5763,6 +5975,12 @@ Von den Ehe-Pacten.
 
 **1) Heirathsgut.**
 §1218. Unter Heirathsgut versteht man dasjenige Vermögen, welches von der Ehegattin, oder für sie von einem Dritten dem Manne zur Erleichterung des mit der ehelichen Gesellschaft verbundenen Aufwandes übergeben oder zugesichert wird.
+
+## § 1219
+<!-- {"label":"§ 1219","id":"NOR12018961","since":"1978-01-01"} -->
+
+**Dessen Bestellung.**
+§1219. Wenn die Braut eigenes Vermögens besitzt, und volljährig ist; so hängt es von ihr und dem Bräutigame ab, wie sie sich wegen des Heirathsgutes, und wegen anderer wechselseitigen Gaben mit einander verstehen wollen. Ist aber die Braut noch minderjährig, so muß der Vertrag von ihrem gesetzlichen Vertreter geschlossen werden.
 
 ## § 1220
 <!-- {"label":"§ 1220","id":"NOR12018962","since":"1978-01-01","amended_by":"BGBl. Nr. 403/1977"} -->
