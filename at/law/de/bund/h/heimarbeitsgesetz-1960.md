@@ -20,6 +20,31 @@ language_status: "official"
 **Geltungsbereich**
 § 1. Dieses Bundesgesetz gilt für Heimarbeit jeder Art, ausgenommen die Heimarbeit im Rahmen der land- und forstwirtschaftlichen Produktion.
 
+## § 2
+<!-- {"label":"§ 2","id":"NOR12094738","since":"1975-07-01","amended_by":"BGBl. Nr. 303/1975"} -->
+
+**Begriffsbestimmungen**
+§ 2. (1) Im Sinne dieses Bundesgesetzes ist:
+- a) Heimarbeiter, wer, ohne Gewerbetreibender nach den Bestimmungen der Gewerbeordnung zu sein, in eigener Wohnung oder selbstgewählter Arbeitsstätte im Auftrage und für Rechnung von Personen, die Heimarbeit vergeben, mit der Herstellung, Bearbeitung, Verarbeitung oder Verpackung von Waren beschäftigt ist:
+- b) Zwischenmeister (Stückmeister) ein Gewerbetreibender, der in eigener Wohnung oder selbstgewählter Arbeitsstätte allein oder unter Mithilfe von Familienangehörigen oder fremden Arbeitskräften (im Betrieb Beschäftigten, Heimarbeitern) im Auftrage von Personen, die Heimarbeit vergeben, mit der Herstellung, Bearbeitung, Verarbeitung oder Verpackung von Waren beschäftigt ist und selbst wesentlich am Stücke mitarbeitet; dabei ist es ohne Bedeutung, ob er die hierzu erforderlichen Stoffe ganz oder teilweise selbst beistellt und ob er auch unmittelbar, jedoch in untergeordnetem Umfange für den Absatzmarkt arbeitet;
+- c) Auftraggeber, wer Waren durch Heimarbeiter oder Zwischenmeister, sei es unmittelbar, sei es unter Verwendung von Mittelspersonen, herstellen, bearbeiten, verarbeiten oder verpacken läßt, und zwar auch dann, wenn keine Gewinnerzielung beabsichtigt ist oder die Waren für den Verbrauch bzw. Gebrauch durch die eigenen Dienstnehmer bestimmt sind;
+- d) Mittelsperson eine Person, deren sich die Auftraggeber zur Weitergabe der Arbeit an die Heimarbeiter oder Zwischenmeister bedienen.
+(2) Als Familienangehörige im Sinne des Abs. 1 lit. b sind der Ehegatte (Lebensgefährte) des Zwischenmeisters und Personen zu verstehen, die mit dem Zwischenmeister in gerader Linie oder bis zum dritten Grade der Seitenlinie verwandt oder verschwägert sind oder zu ihm im Verhältnis von Wahlkindern stehen, sofern diese Personen in Hausgemeinschaft mit dem Zwischenmeister leben.
+
+## § 3
+<!-- {"label":"§ 3","id":"NOR12094739","since":"1975-07-01"} -->
+
+§ 3. (1) Die in diesem Bundesgesetz für Heimarbeiter vorgesehenen Schutzbestimmungen gelten auch für Zwischenmeister, die in der Regel mit nicht mehr als zwei familienfremden Arbeitskräften (im Betrieb Beschäftigten, Heimarbeitern) arbeiten.
+(2) Die Bestimmungen des Abs. 1 gelten nicht für Zwischenmeister in der Lohnmaschinstickerei in Vorarlberg.
+
+## § 4
+<!-- {"label":"§ 4","id":"NOR12094740","since":"1975-07-01"} -->
+
+**Gleichstellung**
+§ 4. (1) Zwischenmeister, die mit mehr als zwei familienfremden Arbeitskräften arbeiten, und Mittelspersonen können bei Vorliegen einer besonderen Schutzbedürftigkeit den im § 3 genannten Personen gleichgestellt werden. Die Gleichstellung kann nur für einzelne Erzeugungszweige angeordnet werden; sie kann sich auf alle oder einzelne Schutzbestimmungen dieses Bundesgesetzes erstrecken.
+(2) Die Gleichstellung ordnet die zuständige Heimarbeitskommission (§ 28) an.
+(3) Die Bestimmungen der Abs. 1 und 2 gelten nicht für Zwischenmeister und Mittelspersonen in der Lohnmaschinstickerei in Vorarlberg.
+
 ## § 5
 <!-- {"label":"§ 5","id":"NOR12094741","since":"1961-04-27"} -->
 
@@ -29,11 +54,57 @@ language_status: "official"
 § 5. (1) Auftraggeber haben gelegentlich der erstmaligen Vergebung der Heimarbeit hierüber dem nach dem Standorte des Auftraggebers zuständigen Arbeitsinspektorat Anzeige zu erstatten.
 (2) Die Anzeigepflicht nach Abs. 1 obliegt auch Zwischenmeistern, die Heimarbeiter beschäftigen, sowie Mittelspersonen.
 
+## § 6
+<!-- {"label":"§ 6","id":"NOR12094742","since":"1975-07-01"} -->
+
+§ 6. Die Anzeige nach § 5 Abs. 1 und 2 hat Namen und Standort desjenigen, der Heimarbeit vergibt, sowie die Art der Heimarbeit zu enthalten. Sie ist innerhalb einer Woche nach der erstmaligen Vergebung der Heimarbeit zu erstatten. Mit der Anzeige ist auch ein Verzeichnis aller unmittelbar beschäftigten Heimarbeiter, Zwischenmeister und verwendeten Mittelspersonen vorzulegen. Die näheren Bestimmungen über Form und Inhalt der Anzeige erläßt der Bundesminister für soziale Verwaltung durch Verordnung.
+
+## § 7
+<!-- {"label":"§ 7","id":"NOR12094743","since":"1975-07-01"} -->
+
+**Listenführung**
+§ 7. (1) Die Auftraggeber sind verpflichtet, eine fortlaufend richtiggestellte Liste aller unmittelbar beschäftigten Heimarbeiter, Zwischenmeister und verwendeten Mittelspersonen in zweifacher Ausfertigung zu führen. Diese Verpflichtung gilt auch für Mittelspersonen und Zwischenmeister hinsichtlich der Personen, an die sie Heimarbeit weitergeben. Form und Inhalt der zu führenden Liste werden durch Verordnung des Bundesministers für soziale Verwaltung geregelt.
+(2) Bis zum 15. Jänner eines jeden Jahres ist die erste Ausfertigung der nach Abs. 1 zu führenden Liste dem Arbeitsinspektorat, in dessen Aufsichtsbezirk der zur Listenführung Verpflichtete seinen Standort hat, vorzulegen. Außerhalb dieses Termins sind Abschriften der Liste dem Arbeitsinspektorat auf besonderes Verlangen vorzulegen.
+
+## § 11
+<!-- {"label":"§ 11","id":"NOR12094747","since":"1975-07-01"} -->
+
+§ 11. Erfolgt die Vergabe der Heimarbeit durch Mittelspersonen, die gemäß § 4 gleichgestellt sind, so gilt § 10 für sie sinngemäß.
+
+## § 13
+<!-- {"label":"§ 13","id":"NOR12094749","since":"1975-07-01","amended_by":"BGBl. Nr. 303/1975"} -->
+
+§ 13. (1) Wer Heimarbeit vergibt, hat dafür zu sorgen, daß die Ausgabe (Zustellung) der Heimarbeit und die Übernahme (Abholung) der durchgeführten Heimarbeit zu dem vereinbarten Zeitpunkt ohne ungebührliche Wartezeit vorgenommen wird.
+(2) Eine sich dennoch ergebende, 30 Minuten übersteigende Wartezeit des mit Heimarbeit Beschäftigten hat derjenige, der Heimarbeit vergibt, zur Gänze zu vergüten. Die Vergütung ist nach dem der Entgeltberechnung zugrunde liegenden Stundenlohn zu bemessen.
+(3) Ein Anspruch auf Vergütung der Wartezeit besteht nur, wenn sich der mit der Heimarbeit Beschäftigte zu dem für die Ausgabe und Ablieferung der Heimarbeit vorgesehenen Zeitpunkt bei der Person, die die Ausgabe (Übernahme) vornimmt, gemeldet bzw. sich zu der für die Zustellung (Abholung) vorgesehenen Zeit am vereinbarten Ort aufgehalten hat.
+
+## § 14
+<!-- {"label":"§ 14","id":"NOR12094750","since":"1975-07-01","amended_by":"BGBl. Nr. 303/1975"} -->
+
+§ 14. (1) Vereinbarungen über Vorleistungen des Heimarbeiters für die Vergabe oder die Zusicherung der Vergabe von Heimarbeit sind rechtsunwirksam.
+(2) Der Auftraggeber darf für einen bestimmten, einen Monat keinesfalls überschreitenden Zeitraum keine größere Arbeitsmenge an einen Heimarbeiter ausgeben, als im Betrieb von einer vollwertigen vergleichbaren Arbeitskraft ohne Hilfskräfte bei gleicher maschineller Ausstattung des Arbeitsplatzes oder, wenn keine vergleichbare Betriebsarbeit besteht, von einem vollbeschäftigten durchschnittlichen Heimarbeiter bei Einhaltung der jeweils geltenden gesetzlichen Normalarbeitszeit bewältigt werden kann. Bei Lösung des Heimarbeitsverhältnisses durch den Heimarbeiter ist unabhängig vom Ausmaß der ausgegebenen Arbeitsmenge lediglich das in Arbeit befindliche Stück fertigzustellen.
+(3) Wenn die Beschaffenheit der Arbeitsstücke es erfordert, kann die Heimarbeitskommission einen kürzeren oder längeren Zeitraum für deren Ausgabe festsetzen. Auf die Beschlußfassung der Heimarbeitskommission sind die §§ 32 bis 34 sinngemäß anzuwenden. Liegt kein Beschluß der Heimarbeitskommission vor, so kann im Einzelfall das Arbeitsinspektorat, in dessen Aufsichtsbezirk der Auftraggeber seinen Standort hat, durch Bescheid einen kürzeren oder längeren Ausgabezeitraum festlegen.
+(4) Die Lieferfristen sind so zu bemessen, daß die Aufträge bei Einhaltung der jeweils geltenden gesetzlichen Normalarbeitszeit und ohne Sonn- und Feiertagsarbeit ausgeführt werden können. Für Frauen und Jugendliche sind die Lieferfristen überdies so zu bemessen, daß die Aufträge ohne Nachtarbeit und unter Beobachtung der für diese Personen geltenden besonderen Arbeitnehmerschutzvorschriften ausgeführt werden können. Welche Zeit als Nachtzeit gilt, bestimmt sich nach den für den betreffenden Erzeugungszweig geltenden arbeitsrechtlichen Vorschriften.
+
+## § 15
+<!-- {"label":"§ 15","id":"NOR12094751","since":"1975-07-01","amended_by":"BGBl. Nr. 303/1975"} -->
+
+**Beschränkung der Vergabe von Heimarbeit an im Betrieb Beschäftigte**
+§ 15. Der Auftraggeber (Zwischenmeister) darf an die in seinem Betrieb beschäftigten Dienstnehmer (Lehrlinge) Heimarbeit nur insoweit ausgeben, als durch die dafür aufzuwendende Zeit zuzüglich der Arbeitszeit im Betrieb die gesetzliche Normalarbeitszeit nicht überschritten wird.
+
 ## § 16
 <!-- {"label":"§ 16","id":"NOR12094752","since":"1961-04-27"} -->
 
 **Gefahrenschutz**
 § 16. Arbeitsstätten, in denen Heimarbeit verrichtet wird, müssen, soweit es die Natur der Beschäftigung gestattet, derart beschaffen und eingerichtet sein, daß Gefahren für Leben, Gesundheit und Sittlichkeit der Beschäftigten vermieden werden.
+
+## § 17
+<!-- {"label":"§ 17","id":"NOR12094753","since":"1975-07-01","amended_by":"BGBl. Nr. 303/1975"} -->
+
+§ 17. (1) Die Herstellung, Bearbeitung, Verarbeitung oder Verpackung von Lebens- und Genußmitteln, von Heilmitteln sowie von kosmetischen Mitteln in Heimarbeit ist verboten, wobei unter Verpackung das Anbringen der mit diesen Waren unmittelbar in Berührung stehenden Hülle zu verstehen ist. Darüber hinaus kann der Bundesminister für soziale Verwaltung nach Anhören der gesetzlichen Interessenvertretungen der Dienstnehmer und der Dienstgeber und der in Betracht kommenden Heimarbeitskommissionen im Einvernehmen mit dem Bundesminister für Handel, Gewerbe und Industrie für Erzeugungszweige, in denen sich aus der Art der Herstellung, Bearbeitung, Verarbeitung oder Verpackung von Waren eine Gefährdung des Lebens oder der Gesundheit der mit Heimarbeit Beschäftigten oder der Verbraucher der Waren ergibt, durch Verordnung Heimarbeit verbieten oder besondere Vorschriften für die Vergabe oder Verrichtung von Heimarbeit erlassen.
+(2) Wird Heimarbeit, für die nach Abs. 1 besondere Vorschriften erlassen worden sind, erstmalig vergeben, so ist in der nach § 5 zu erstattenden Anzeige ausdrücklich darauf hinzuweisen. Wurde Heimarbeit bereits vor der Erlassung solcher Vorschriften vergeben, so ist binnen einer Woche nach Inkrafttreten dieser Vorschriften eine neue Anzeige nach § 5 zu erstatten.
+(3) Wird Heimarbeit, bei der infolge ihrer besonderen Art erfahrungsgemäß das Leben oder die Gesundheit der damit Beschäftigten gefährdet erscheint, erstmalig vergeben und sind für diese Heimarbeit besondere Schutzvorschriften nach Abs. 1 nicht erlassen worden, so haben die Auftraggeber hierüber dem nach ihrem Standorte zuständigen Arbeitsinspektorat Anzeige zu erstatten. § 5 Abs. 2 findet Anwendung.
+(4) In Erzeugungszweigen, für die Vorschriften gemäß Abs. 1 nicht erlassen sind, kann das Arbeitsinspektorat im Einzelfalle die Vergebung bestimmter Heimarbeiten untersagen oder für die Durchführung von Heimarbeit Bedingungen vorschreiben, wenn infolge der besonderen Art der Heimarbeit das Leben, die Gesundheit oder die Sittlichkeit der mit Heimarbeit Beschäftigten gefährdet erscheint.
 
 ## § 19
 <!-- {"label":"§ 19","id":"NOR12094755","since":"1961-04-27"} -->
@@ -41,11 +112,65 @@ language_status: "official"
 **Regelung für Zwischenmeister und Mittelspersonen**
 § 19. Auf Zwischenmeister und Mittelspersonen, die unter die Bestimmungen des § 3 oder des § 4 fallen, finden hinsichtlich des Feiertagsentgeltes die Vorschriften des § 18 Anwendung, jedoch kann durch Heimarbeitsgesamtvertrag oder Heimarbeitstarif die Höhe des Zuschlages mit einem anderen Hundertsatz und der Zeitpunkt, in dem der Zuschlag zu leisten ist, abweichend festgesetzt werden.
 
+## § 29
+<!-- {"label":"§ 29","id":"NOR12094770","since":"1975-07-01","amended_by":"BGBl. Nr. 303/1975"} -->
+
+§ 29. (1) Die Heimarbeitskommissionen haben die Aufgabe, für die ihrer Zuständigkeit unterworfenen Zweige der Heimarbeit die Arbeits- und Lieferungsbedingungen zu regeln. In Durchführung dieser Aufgaben obliegt ihnen insbesondere
+- a) Heimarbeitstarife zu erlassen;
+- b) die Gleichstellung von Zwischenmeistern und Mittelspersonen im Sinne des § 4 anzuordnen;
+- c) Beschlüsse im Sinne des § 14 Abs. 3 zu fassen;
+- d) auf Antrag von Auftraggebern, Zwischenmeistern, Mittelspersonen, Heimarbeitern, einer Interessenvertretung dieser Gruppen oder eines Arbeitsinspektorates Entgeltberechnungen auf ihre Übereinstimmung mit dem jeweils geltenden Heimarbeitsgesamtvertrag, Heimarbeitstarif (Kollektivvertrag, Tarifordnung) oder Einzelvertrag zu überprüfen und das für die Stück- oder Leistungseinheit gebührende Entgelt festzustellen;
+- e) auf Ersuchen eines Gerichtes oder einer Verwaltungsbehörde Gutachten über die Auslegung der von ihnen erlassenen Heimarbeitstarife oder eines Heimarbeitsgesamtvertrages abzugeben;
+- f) einen Kataster der von ihnen erlassenen Heimarbeitstarife und der hinterlegten Heimarbeitsgesamtverträge zu führen.
+(2) Zur Erledigung der in Abs. 1 lit. d angeführten Aufgabe hat die Heimarbeitskommission einen Ausschuß (Entgeltberechnungsausschuß) einzusetzen.
+
+## § 31
+<!-- {"label":"§ 31","id":"NOR12094772","since":"1975-07-01"} -->
+
+§ 31. (1) Als Vorsitzende, Stellvertreter und Mitglieder können nur österreichische Staatsbürger berufen werden, die das 24. Lebensjahr vollendet haben und eigenberechtigt sind. Ausgeschlossen vom Amt eines Vorsitzenden, Stellvertreters oder Mitgliedes sind Personen, die nach dem Geschwornen- und Schöffenlistengesetz, BGBl. Nr. 135/1946, in der jeweils geltenden Fassung wegen einer strafgerichtlichen Verurteilung zum Amt eines Geschwornen oder Schöffen unfähig sind.
+(2) Die Vorsitzenden, Stellvertreter und Mitglieder werden gemeinsam für eine Amtsdauer von fünf Jahren berufen. Das Amt von Vorsitzenden, Stellvertretern und Mitgliedern, die innerhalb der allgemeinen fünfjährigen Amtsdauer berufen werden, endet mit deren Ablauf. Sie haben bei Ausscheiden infolge des Ablaufes der allgemeinen Amtsdauer ihr Amt bis zur Wiederbesetzung auszuüben. Wiederbestellung ist zulässig. Die Mitglieder haben vor Antritt ihres Amtes dem Vorsitzenden (Stellvertreter) durch Handschlag die gewissenhafte und unparteiische Ausübung des Amtes zu geloben.
+(3) Der Bundesminister für soziale Verwaltung hat einen Vorsitzenden, einen Stellvertreter oder ein Mitglied seines Amtes zu entheben, wenn ein der Bestellung entgegenstehendes gesetzliches Hindernis bekannt wird oder wenn der Betreffende sich einer groben Verletzung oder dauernden Vernachlässigung seiner Amtspflichten schuldig gemacht hat. Ein Mitglied ist auch dann zu entheben, wenn in seiner Berufstätigkeit eine Änderung eintritt, durch die es nicht mehr geeignet erscheint, die Interessen jener Gruppe wahrzunehmen, zu deren Vertretung es bestellt wurde. Der Bundesminister für soziale Verwaltung kann ferner einen Vorsitzenden, einen Stellvertreter oder ein Mitglied auf begründeten Antrag der Stelle, auf deren Vorschlag die Bestellung erfolgte, seines Amtes entheben; zugleich mit dem Antrag auf Enthebung ist ein neuer Besetzungsvorschlag zu erstatten.
+
+## § 33
+<!-- {"label":"§ 33","id":"NOR12094774","since":"1975-07-01"} -->
+
+§ 33. (1) Die Heimarbeitskommission faßt ihre Beschlüsse, soweit in diesem Bundesgesetz nicht anderes bestimmt ist, mit einfacher Mehrheit der abgegebenen Stimmen. Der Vorsitzende gibt seine Stimme zuletzt ab. Bei gleichgeteilten Stimmen ist jene Meinung angenommen, für die der Vorsitzende gestimmt hat.
+Der Vorsitzende darf sich der Stimme nicht enthalten.
+(2) Der Vorsitzende kann, wenn er es für erforderlich hält, den Verhandlungen außer den Fachleuten mit beratender Stimme auch sonstige Sachverständige und Auskunftspersonen beiziehen; er hat Sachverständige und Auskunftspersonen beizuziehen, wenn dies von einer stimmberechtigten Gruppe in der Heimarbeitskommission verlangt wird. Diesen Personen kommt ein Stimmrecht nicht zu.
+(3) Das Bundesministerium für soziale Verwaltung und das nach dem Sitze der Heimarbeitskommission örtlich zuständige Arbeitsinspektorat sind berechtigt, zu den Sitzungen der Heimarbeitskommission und der Berufungskommission Vertreter zu entsenden; ihnen ist auf Verlangen das Wort zu erteilen.
+
+## § 34
+<!-- {"label":"§ 34","id":"NOR12094775","since":"1975-07-01","amended_by":"BGBl. Nr. 303/1975"} -->
+
+**Abschnitt 2**
+**Heimarbeitstarife**
+§ 34. (1) Jede Heimarbeitskommission kann in den ihrer Zuständigkeit unterworfenen Zweigen der Heimarbeit Heimarbeitstarife beschließen, durch die Arbeits- und Lieferungsbedingungen für Heimarbeiter, Zwischenmeister und Mittelspersonen geregelt werden. Verhandlungen über die Erlassung eines Heimarbeitstarifes sind auf Vorschlag des Vorsitzenden, einer Interessenvertretung der Gruppen, für die der Heimarbeitstarif Anwendung finden soll, oder der Hälfte der für den betreffenden Erzeugungszweig bestellten Mitglieder dieser Gruppen aufzunehmen. Der Vorsitzende kann jedoch seinen Vorschlag, Verhandlungen über die Erlassung eines Heimarbeitstarifes aufzunehmen, der Heimarbeitskommission nur dann unterbreiten, wenn er vorher die Interessenvertretungen der Gruppen, für die der Heimarbeitstarif Anwendung finden soll, gehört hat. Ein Heimarbeitstarif kann nur erlassen werden, wenn für die von dem Heimarbeitstarif zu erfassenden Personen die im Heimarbeitstarif festzulegenden Arbeits- und Lieferungsbedingungen nicht bereits in einem Heimarbeitsgesamtvertrag geregelt sind.
+(2) Im Beschluß sind der Inhalt, der Geltungsumfang, der Beginn der Wirksamkeit und die Geltungsdauer des Heimarbeitstarifes festzusetzen. Enthält ein Heimarbeitstarif Bestimmungen, wonach die Höhe des Entgelts bzw. die Höhe allfälliger Sonderzahlungen den für Betriebsarbeiter des betreffenden Erzeugungszweiges vorgenommenen kollektivvertraglichen Abänderungen anzugleichen sind, so kann als Beginn der Wirksamkeit des Heimarbeitstarifes, in dem die Angleichung beschlossen wird, der Zeitpunkt des Inkrafttretens des die Abänderung für Betriebsarbeiter enthaltenden Kollektivvertrages festgesetzt werden.
+(3) Der Heimarbeitstarif ist im „Amtsblatt zur Wiener Zeitung“ kundzumachen.
+(4) Je eine Abschrift des Heimarbeitstarifes ist von der Heimarbeitskommission dem Bundesministerium für soziale Verwaltung, den nach dem örtlichen Wirkungsbereiche des Heimarbeitstarifes zuständigen Arbeitsinspektoraten und den in Betracht kommenden Interessenvertretungen der Dienstnehmer und der Dienstgeber zu übermitteln. Eine Ausfertigung ist von der Heimarbeitskommission dem Kataster der Heimarbeitstarife einzuverleiben.
+
 ## § 35
 <!-- {"label":"§ 35","id":"NOR12094776","since":"1961-04-27"} -->
 
 § 35. (1) Der Heimarbeitstarif tritt an dem der Kundmachung im „Amtsblatt zur Wiener Zeitung“ folgenden Tag in Kraft, sofern im Heimarbeitstarif der Wirksamkeitsbeginn nicht anders bestimmt ist.
 (2) Der Heimarbeitstarif ist innerhalb seines sachlichen und örtlichen Wirkungsbereiches als Mindestbedingung rechtsverbindlich. Er kann durch Einzelvereinbarung weder aufgehoben noch beschränkt werden. Sondervereinbarungen sind nur gültig, soweit sie für den, der Heimarbeit übernimmt, günstiger sind oder Ansprüche betreffen, die im Heimarbeitstarif nicht geregelt sind.
+
+## § 36
+<!-- {"label":"§ 36","id":"NOR12094777","since":"1975-07-01","amended_by":"BGBl. Nr. 303/1975"} -->
+
+§ 36. (1) Die Heimarbeitskommission kann den von ihr beschlossenen Heimarbeitstarif aufheben oder abändern.
+(2) Die Heimarbeitskommission hat auf Vorschlag des Vorsitzenden, einer Interessenvertretung der Gruppen, für die der Heimarbeitstarif Anwendung findet, oder der Hälfte der für den betreffenden Erzeugungszweig bestellten Mitglieder aus einer dieser Gruppen Verhandlungen über die Aufhebung oder Abänderung des Heimarbeitstarifes aufzunehmen. Der Vorsitzende kann jedoch seinen Vorschlag, Verhandlungen über die Aufhebung oder Abänderung des Heimarbeitstarifes aufzunehmen, der Heimarbeitskommission nur dann unterbreiten, wenn er vorher die Interessenvertretungen der Gruppen, für die der Heimarbeitstarif Anwendung findet, gehört hat.
+(3) Die Bestimmungen des § 34 Abs. 2 bis 4 und des § 35 finden auf die Aufhebung oder Abänderung von Heimarbeitstarifen sinngemäß Anwendung.
+
+## § 37
+<!-- {"label":"§ 37","id":"NOR12094778","since":"1975-07-01"} -->
+
+**Abschnitt 3**
+**Gleichstellungsanordnungen**
+§ 37. (1) Verhandlungen über Gleichstellungsanordnungen sind aufzunehmen, wenn ein Vorschlag von einer kollektivvertragsfähigen Körperschaft oder der Hälfte der für den betreffenden Erzeugungszweig bestellten Mitglieder der Heimarbeitskommission aus der Gruppe der Zwischenmeister oder der Mittelspersonen oder vom Vorsitzenden der Heimarbeitskommission erstattet wird. Der Vorsitzende kann jedoch seinen Vorschlag, Verhandlungen über Gleichstellungsanordnungen aufzunehmen, der Heimarbeitskommission nur dann unterbreiten, wenn er vorher die Interessenvertretungen der Gruppen, die von der Gleichstellung berührt werden würden, gehört hat. Vor Erlassung der Anordnung sind die in Betracht kommenden gesetzlichen Interessenvertretungen der Dienstgeber und der Dienstnehmer zu hören.
+(2) Die Heimarbeitskommission kann eine von ihr getroffene Gleichstellungsanordnung abändern oder aufheben; die Bestimmungen des Abs. 1 gelten sinngemäß.
+(3) Von der Heimarbeitskommission getroffene Anordnungen, mit denen eine Gleichstellung ausgesprochen, abgeändert oder aufgehoben wurde, sind im „Amtsblatt zur Wiener Zeitung“ kundzumachen. Je eine Abschrift dieser Gleichstellungsanordnung ist von der Heimarbeitskommission dem Bundesministerium für soziale Verwaltung, den zuständigen Arbeitsinspektoraten und den in Betracht kommenden Interessenvertretungen der Dienstnehmer und der Dienstgeber zu übermitteln.
+(4) Die Gleichstellungsanordnungen gemäß Abs. 1 und 2 treten an dem der Kundmachung im „Amtsblatt zur Wiener Zeitung“ folgenden Tag in Kraft, sofern in der Gleichstellungsanordnung nicht anderes bestimmt ist.
 
 ## § 38
 <!-- {"label":"§ 38","id":"NOR12094779","since":"1961-04-27"} -->
@@ -67,6 +192,14 @@ language_status: "official"
 (3) Die Senate der Berufungskommission sind verhandlungs- und beschlußfähig, wenn außer dem Vorsitzenden (Stellvertreter) wenigstens je ein Beisitzer aus den in Betracht kommenden Gruppen anwesend ist. Die Bestimmungen der §§ 32 Abs. 5 und 33 gelten sinngemäß.
 (4) Die Bescheide der Berufungskommission unterliegen nicht der Aufhebung oder Abänderung im Verwaltungswege.
 
+## § 41
+<!-- {"label":"§ 41","id":"NOR12094782","since":"1975-07-01"} -->
+
+**Abschnitt 5**
+**Gemeinsame Bestimmungen**
+**Geschäftsführung**
+§ 41. Die näheren Vorschriften über die Geschäftsführung der Heimarbeitskommissionen und der Entgeltberechnungsausschüsse werden in einer Rahmengeschäftsordnung geregelt, die vom Bundesminister für soziale Verwaltung durch Verordnung erlassen wird.
+
 ## § 42
 <!-- {"label":"§ 42","id":"NOR12094783","since":"1961-04-27"} -->
 
@@ -77,6 +210,17 @@ language_status: "official"
 (4) Hinsichtlich der Geltendmachung, der Bestimmung und Zahlung der Gebühr, die den im Abs. 3 genannten Personen zusteht, finden die Bestimmungen des Gebührenanspruchsgesetzes sinngemäß mit der Maßgabe Anwendung, daß die Gebühr von einem damit Beauftragten jener Kommission (jenes Ausschusses) bestimmt wird, bei der die Person tätig wurde, und daß gegen die Bestimmung der Gebühr die Beschwerde an den Vorsitzenden der in Betracht kommenden Kommission (des in Betracht kommenden Ausschusses) zulässig ist. Handelt es sich um eine Beschwerde des Vorsitzenden, so entscheidet hierüber der Stellvertreter des Vorsitzenden.
 (5) Die Kosten, die durch die Heranziehung von Zeugen und Sachverständigen entstehen, trägt der Bund in allen Fällen, in denen die Heranziehung der Zeugen und Sachverständigen nicht nur für einen in der Heimarbeit beschäftigten Heimarbeiter oder Zwischenmeister, sondern von allgemeiner Bedeutung ist.
 (6) Den Vorsitzenden (Stellvertreter) der Heimarbeitskommissionen, der Entgeltberechnungsausschüsse und der Berufungskommission sowie den Mitgliedern der Entgeltberechnungsausschüsse kann eine Aufwandsentschädigung gewährt werden, deren Höhe das Bundesministerium für soziale Verwaltung festsetzt. In diesen Fällen besteht kein Anspruch auf Entschädigung für Zeitversäumnis gemäß Abs. 3.
+
+## § 43
+<!-- {"label":"§ 43","id":"NOR12094784","since":"1975-07-01","amended_by":"BGBl. Nr. 303/1975"} -->
+
+**V. Hauptstück**
+**Heimarbeitsgesamtverträge**
+**Abschluß von Heimarbeitsgesamtverträgen**
+§ 43. (1) Durch Heimarbeitsgesamtverträge können die Heimarbeit betreffende Arbeits- und Lieferungsbedingungen der Heimarbeiter, der Zwischenmeister und der Mittelspersonen sowie die Rechtsbeziehungen zwischen den Vertragsparteien des Heimarbeitsgesamtvertrages geregelt werden. Die Heimarbeitsgesamtverträge bedürfen der Schriftform.
+(2) Zum Abschluß von Heimarbeitsgesamtverträgen sind kollektivvertragsfähige juristische Personen befugt. Auf freiwilliger Mitgliedschaft beruhende Berufsvereinigungen der Zwischenmeister und der Mittelspersonen, denen die Kollektivvertragsfähigkeit zuerkannt wurde, besitzen diese nur hinsichtlich des Abschlusses von Heimarbeitsgesamtverträgen mit den Auftraggebern.
+(3) Wird einer auf freiwilliger Mitgliedschaft beruhenden Berufsvereinigung die Kollektivvertragsfähigkeit zuerkannt und schließt diese einen Heimarbeitsgesamtvertrag ab, so verliert die in Betracht kommende gesetzliche Interessenvertretung hinsichtlich der Mitglieder der Berufsvereinigung die Fähigkeit zum Abschluß von Heimarbeitsgesamtverträgen für die Dauer der Geltung des von der Berufsvereinigung abgeschlossenen Heimarbeitsgesamtvertrages.
+(4) Die Bestimmungen in Heimarbeitsgesamtverträgen können durch Einzelvertrag weder aufgehoben noch beschränkt werden. Sondervereinbarungen sind, sofern sie der Heimarbeitsgesamtvertrag nicht ausschließt, nur gültig, soweit sie für den Heimarbeiter günstiger sind oder Angelegenheiten betreffen, die im Heimarbeitsgesamtvertrag nicht geregelt sind. Der vorangeführte Grundsatz gilt auch für Zwischenmeister und Mittelspersonen, sofern es sich um Heimarbeitsgesamtverträge handelt, die zwischen Auftraggebern einerseits und Zwischenmeistern oder Mittelspersonen andererseits abgeschlossen wurden.
 
 ## § 44
 <!-- {"label":"§ 44","id":"NOR12094785","since":"1961-04-27"} -->
@@ -95,6 +239,14 @@ language_status: "official"
 (5) Jeder Heimarbeitsgesamtvertrag setzt für seinen Geltungsbereich von einem bestehenden Heimarbeitstarif außer Kraft:
 - a) die Bestimmungen, die Gegenstand der Regelung des Heimarbeitsgesamtvertrages sind,
 - b) die Bestimmungen, die, ohne Gegenstand der Regelung des Heimarbeitsgesamtvertrages zu sein, ausdrücklich außer Kraft gesetzt werden.
+
+## § 46
+<!-- {"label":"§ 46","id":"NOR12094787","since":"1975-07-01","amended_by":"BGBl. Nr. 303/1975"} -->
+
+**Hinterlegung und Kundmachung der Heimarbeitsgesamtverträge**
+§ 46. (1) Jeder Heimarbeitsgesamtvertrag ist innerhalb von 14 Tagen nach seinem Abschluß von der daran beteiligten Interessenvertretung der Heimarbeiter (der in Heimarbeit beschäftigten Zwischenmeister und Mittelspersonen) in zwei gleichlautenden Ausfertigungen, die von den vertragschließenden Parteien ordnungsgemäß gezeichnet sein müssen, bei jeder fachlich zuständigen Heimarbeitskommission zu hinterlegen. Auch die an einem Heimarbeitsgesamtvertrag beteiligte Interessenvertretung der Auftraggeber (Zwischenmeister, Mittelspersonen) ist berechtigt, die von ihr abgeschlossenen Heimarbeitsgesamtverträge bei der fachlich zuständigen Heimarbeitskommission zu hinterlegen.
+(2) Die Heimarbeitskommission hat eine Ausfertigung des bei ihr hinterlegten Heimarbeitsgesamtvertrages dem Hinterleger mit der Bestätigung der durchgeführten Hinterlegung zurückzustellen; eine Ausfertigung ist von der Heimarbeitskommission einem Kataster der Heimarbeitsgesamtverträge einzuverleiben.
+(3) Die Heimarbeitskommission hat den Abschluß eines jeden bei ihr hinterlegten Heimarbeitsgesamtvertrages durch Einschaltung im „Amtsblatt zur Wiener Zeitung“ kundzumachen. Die Kundmachung ist binnen einer Woche nach Vorlage des Heimarbeitsgesamtvertrages zu veranlassen. Die Kosten der Kundmachung sind von den vertragschließenden Parteien zu gleichen Teilen zu tragen.
 
 ## § 47
 <!-- {"label":"§ 47","id":"NOR12094788","since":"1961-04-27"} -->
@@ -124,16 +276,58 @@ dem Österreichischen Statistischen Zentralamt in Wien, den nach dem örtlichen 
 
 § 50. Die Rechtswirkungen des Heimarbeitsgesamtvertrages bleiben nach seinem Erlöschen für Vertragsverhältnisse, die unmittelbar vor seinem Erlöschen durch ihn erfaßt waren, so lange aufrecht, als für diese Vertragsverhältnisse nicht ein neuer Heimarbeitsgesamtvertrag oder ein Heimarbeitstarif wirksam oder nicht ein neuer Einzelvertrag abgeschlossen wird.
 
+## § 51
+<!-- {"label":"§ 51","id":"NOR12094792","since":"1975-07-01","amended_by":"BGBl. Nr. 303/1975"} -->
+
+**VI. Hauptstück**
+**Entgeltschutz**
+**Auskunft über Entgelte**
+§ 51. Auftraggeber, Zwischenmeister, Mittelspersonen und Heimarbeiter sind verpflichtet, über alle die Arbeits- und Lieferungsbedingungen berührenden Fragen den Arbeitsinspektoraten, den Heimarbeitskommissionen, den Entgeltberechnungsausschüssen und der Berufungskommission sowie deren Organen Auskunft zu geben, auf Verlangen in Ausgabe- und Abrechnungsnachweise und sonstige für die Entgeltermittlung notwendige Unterlagen Einsicht zu gewähren und, sofern es erforderlich ist, diese sowie Arbeitsstücke und Stoffproben vorzulegen.
+
 ## § 53
 <!-- {"label":"§ 53","id":"NOR12094794","since":"1961-04-27"} -->
 
 § 53. Erhält das Arbeitsinspektorat innerhalb der von ihm nach § 52 Abs. 3 festgesetzten Frist vom Auftraggeber (Zwischenmeister, Mittelsperson) nicht den geforderten Zahlungsnachweis oder die Mitteilung, daß er die der Zahlungsaufforderung zugrunde liegenden Entgeltsätze anerkennt, so hat es in Fällen einer Unterentlohnung infolge Anwendung unrichtiger Entgeltsätze beim Entgeltberechnungsausschuß einen Antrag auf Überprüfung der Entgeltberechnung und Feststellung des für die Stück- oder Leistungseinheit gebührenden Entgelts gemäß § 29 Abs. 1 lit. d einzubringen. Von der Einbringung des Antrages ist Abstand zu nehmen, wenn in der gleichen Sache bereits ein rechtskräftiger Bescheid des Entgeltberechnungsausschusses oder der Berufungskommission vorliegt oder ein Verfahren bei den genannten Stellen anhängig ist.
+
+## § 54
+<!-- {"label":"§ 54","id":"NOR12094795","since":"1975-07-01","amended_by":"BGBl. Nr. 303/1975"} -->
+
+§ 54. (1) Das Arbeitsinspektorat hat, wenn es eine erhebliche oder eine wiederholte Unterentlohnung im Sinne des § 52 Abs. 2 feststellt, die Anzeige an die zuständige Bezirksverwaltungsbehörde zu erstatten.
+(2) Mit der Anzeige kann auch ein Antrag hinsichtlich des Strafausmaßes gestellt werden.
+(3) Die zuständige Bezirksverwaltungsbehörde hat über die Anzeige längstens binnen zwei Wochen das Strafverfahren einzuleiten; gelangt die Bezirksverwaltungsbehörde auf Grund des durchgeführten Ermittlungsverfahrens zu der Ansicht, daß das Strafverfahren einzustellen oder eine niedrigere Strafe als vom Arbeitsinspektorat beantragt wurde, zu verhängen ist, so hat sie vor Fällung des Erkenntnisses dem Arbeitsinspektorat Gelegenheit zur Stellungnahme zu geben. Eine schriftliche Ausfertigung des erlassenen Bescheides ist dem Arbeitsinspektorat zuzustellen. Im übrigen gelten die Bestimmungen des § 9 des Arbeitsinspektionsgesetzes 1974, BGBl. Nr. 143, in der jeweils geltenden Fassung sinngemäß.
+(4) Bezieht sich die Anzeige auf die Nichtbefriedigung oder die nicht ordnungsgemäße Befriedigung der Ansprüche auf Weihnachtsremuneration, Urlaubszuschuß oder Entgelt gemäß § 27, so hat die Bezirksverwaltungsbehörde auf Antrag des Auftraggebers (des Zwischenmeisters, der Mittelsperson), wenn über diese Ansprüche ein Verfahren beim Arbeitsgericht anhängig ist oder gleichzeitig anhängig gemacht wird, das Strafverfahren hinsichtlich dieser Ansprüche bis zur rechtskräftigen Entscheidung durch das Arbeitsgericht auszusetzen.
+
+## § 55
+<!-- {"label":"§ 55","id":"NOR12094796","since":"1975-07-01"} -->
+
+**Haftung**
+§ 55. Auftraggeber, die Mittelspersonen verwenden, haften mit diesen zu ungeteilter Hand für den Ausfall an Entgelt, den Heimarbeiter oder unter die Bestimmungen des § 3 oder des § 4 fallende Zwischenmeister durch Nichteinhaltung der durch Heimarbeitsgesamtvertrag oder Heimarbeitstarif (Kollektivvertrag, Tarifordnung) festgesetzten Arbeits- und Lieferungsbedingungen erleiden. Diese Haftung erstreckt sich auch auf Feiertagsentgelte, Urlaubsentgelte, Abfindungen, Weihnachtsremunerationen, Urlaubszuschüsse und Entgelte gemäß § 27.
+
+## § 56
+<!-- {"label":"§ 56","id":"NOR12094797","since":"1975-07-01"} -->
+
+**Entgeltschutz für Mittelspersonen**
+§ 56. Wenn ein Auftraggeber an eine von ihm verwendete, unter die Bestimmung des § 4 fallende Mittelsperson ein Entgelt zahlt, von dem er weiß oder nach den Umständen wissen mußte, daß es zur Zahlung der nach diesem Bundesgesetz, Heimarbeitsgesamtvertrag oder Heimarbeitstarif (Kollektivvertrag, Tarifordnung) für Heimarbeiter und Zwischenmeister gebührenden Entgelte, Feiertagsentgelte, Urlaubsentgelte, Abfindungen, Weihnachtsremunerationen, Urlaubszuschüsse und Entgelte gemäß § 27 nicht ausreicht, so schuldet er der Mittelsperson den sich ergebenen Unterschiedsbetrag.
+
+## § 57
+<!-- {"label":"§ 57","id":"NOR12094798","since":"1975-07-01","amended_by":"BGBl. Nr. 303/1975"} -->
+
+**VII. Hauptstück**
+**Allgemeine Bestimmungen**
+**Arbeitnehmerschutzbestimmungen in anderen Vorschriften**
+§ 57. In anderen gesetzlichen Vorschriften enthaltene Arbeitnehmerschutzbestimmungen, die über die in diesem Bundesgesetze getroffenen Regelungen hinausgehen, werden nicht berührt.
 
 ## § 58
 <!-- {"label":"§ 58","id":"NOR12094799","since":"1961-04-27"} -->
 
 **Unabdingbarkeit**
 § 58. Ansprüche, die den in Heimarbeit Beschäftigten nach diesem Bundesgesetze zustehen, können durch Einzelvertrag und – soweit dieses Bundesgesetz nicht anderes bestimmt – durch Heimarbeitsgesamtvertrag oder Heimarbeitstarif weder aufgehoben noch beschränkt werden.
+
+## § 58a
+<!-- {"label":"§ 58a","id":"NOR12094800","since":"1975-07-01"} -->
+
+**Verfallsfrist für Zwischenmeister**
+§ 58a. Alle Ansprüche eines Zwischenmeisters aus einem Heimarbeitsverhältnis müssen bei sonstigem Verfall innerhalb eines Jahres nach Lieferung gegenüber dem Auftraggeber schriftlich geltend gemacht werden.
 
 ## § 59
 <!-- {"label":"§ 59","id":"NOR12094801","since":"1961-04-27"} -->
@@ -146,6 +340,24 @@ dem Österreichischen Statistischen Zentralamt in Wien, den nach dem örtlichen 
 
 **Rechtshilfe**
 § 60. Die Interessenvertretungen der Dienstnehmer und der Dienstgeber sowie die Träger der Sozialversicherung haben die Heimarbeitskommissionen, die Entgeltberechnungsausschüsse und die Berufungskommission bei der Erfüllung ihrer Aufgaben zu unterstützen.
+
+## § 61
+<!-- {"label":"§ 61","id":"NOR12094803","since":"1975-07-01"} -->
+
+**Verschwiegenheitspflicht**
+§ 61. (1) Vorsitzende (Stellvertreter) und Mitglieder (Beisitzer) der Heimarbeitskommissionen, der Entgeltberechnungsausschüsse und der Berufungskommission sind verpflichtet, über alle ihnen bei der Ausübung ihrer Tätigkeit bekanntgewordenen oder als solche bezeichneten Geschäfts- oder Betriebsgeheimnisse strengste Verschwiegenheit zu beobachten. An diese Verschwiegenheitspflicht sind sie auch nach Ablauf ihrer Amtsdauer gebunden. Die Einhaltung der Verschwiegenheitspflicht ist bei Aufnahme der Tätigkeit zu geloben; dies gilt nicht für Personen, die schon als öffentliche Beamte zur Verschwiegenheit verpflichtet sind.
+(2) Aus wichtigen Gründen können die im Abs. 1 genannten Personen für einen bestimmten Fall von der Verpflichtung zur Verschwiegenheit entbunden werden. Zuständig hiefür ist hinsichtlich der Vorsitzenden (Stellvertreter) der Heimarbeitskommissionen und der Entgeltberechnungsausschüsse das Bundesministerium für soziale Verwaltung, hinsichtlich des Vorsitzenden (Stellvertreters) der Berufungskommission das Bundesministerium für Justiz im Einvernehmen mit dem Bundesministerium für soziale Verwaltung, im übrigen der Vorsitzende (Stellvertreter) der Heimarbeitskommission oder der Berufungskommission.
+
+## § 62
+<!-- {"label":"§ 62","id":"NOR12094804","since":"1975-07-01"} -->
+
+§ 62. (Anm.: aufgehoben durch Art. I Z 58, BGBl. Nr. 303/1975)
+
+## § 63
+<!-- {"label":"§ 63","id":"NOR12094805","since":"1975-07-01"} -->
+
+**Stempel- und Gebührenfreiheit**
+§ 63. Die in Verfahren nach diesem Bundesgesetz erforderlichen Schriften und Amtshandlungen sind von den Stempelgebühren und den Bundes-Verwaltungsabgaben befreit.
 
 ## § 65
 <!-- {"label":"§ 65","id":"NOR12094807","since":"1961-04-27"} -->
@@ -166,3 +378,16 @@ dem Österreichischen Statistischen Zentralamt in Wien, den nach dem örtlichen 
 S. 441,
 - 5. die Anordnung zur Sicherung kriegswichtiger Heimarbeit vom 1. Oktober 1942, Reichsanzeiger Nr. 235/1942,
 - 6. Art. III der Verordnung des Staatsamtes für soziale Verwaltung vom 29. Oktober 1945 über die Lohnzahlung an Feiertagen, StGBl. Nr. 212.
+
+## § 73
+<!-- {"label":"§ 73","id":"NOR12094815","since":"1975-07-01","amended_by":"BGBl. Nr. 303/1975"} -->
+
+**Vollziehung**
+§ 73. Mit der Vollziehung dieses Bundesgesetzes ist hinsichtlich der §§ 24, 39 Abs. 4, 58a, 61 Abs. 2, soweit die Entbindung von der Verschwiegenheitspflicht des Vorsitzenden (Stellvertreters) der Berufungskommission in Frage kommt, der Bundesminister für Justiz, hinsichtlich des § 63 der Bundesminister für Finanzen, hinsichtlich der übrigen Bestimmungen der Bundesminister für soziale Verwaltung betraut.
+
+## Art. 3
+<!-- {"label":"Art. 3","id":"NOR12161140","since":"1975-07-01"} -->
+
+**Artikel III**
+**(aus BGBl. Nr. 303/1975, zu § 27, BGBl. Nr. 105/1961)**
+Durch das Inkrafttreten dieses Bundesgesetzes bleibt der Begriff des regelmäßig beschäftigten Heimarbeiters (§ 27 des Heimarbeitsgesetzes 1960) hinsichtlich der §§ 49 Abs. 1, 50 Abs. 2, 52 Abs. 1, 117 Abs. 4, 124 Abs. 6, 125 Abs. 3 und 126 Abs. 4 des Arbeitsverfassungsgesetzes, BGBl. Nr. 22/1974, unberührt.
