@@ -13,13 +13,13 @@ language_status: "official"
 # Ehegesetz
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR12024695","since":"1973-07-01","amended_by":"BGBl. Nr. 108/1973"} -->
+<!-- {"label":"§ 1","id":"NOR40013408","since":"2001-07-01","amended_by":"BGBl. I Nr. 135/2000"} -->
 
-Erster Abschnitt
-Recht der Eheschließung
-A. Ehefähigkeit
-§ 1. (1) Ein Mann wird mit dem vollendeten neunzehnten, eine Frau mit dem vollendeten sechzehnten Lebensjahr ehemündig.
-(2) Einen Mann, der das achtzehnte, und eine Frau, die das fünfzehnte Lebensjahr vollendet haben, hat das Gericht auf ihren Antrag für eine bestimmte Ehe als ehemündig zu erklären, wenn sie für diese Ehe reif erscheinen.
+**Erster Abschnitt**
+**Recht der Eheschließung**
+**A. Ehefähigkeit**
+§ 1. (1) Personen, die das 18. Lebensjahr vollendet haben, sind ehemündig.
+(2) Das Gericht hat eine Person, die das 16. Lebensjahr vollendet hat, auf ihren Antrag für ehemündig zu erklären, wenn der künftige Ehegatte volljährig ist und sie für diese Ehe reif erscheint.
 
 ## § 2
 <!-- {"label":"§ 2","id":"NOR12024697","since":"1938-08-01"} -->
@@ -171,14 +171,14 @@ Einem Dritten gegenüber können aus der Nichtigkeit der Ehe Einwendungen gegen 
 Die Ehe wird durch gerichtliches Urteil aufgehoben. Sie ist mit der Rechtskraft des Urteils aufgelöst.
 
 ## § 35
-<!-- {"label":"§ 35","id":"NOR12024763","since":"1938-08-01"} -->
+<!-- {"label":"§ 35","id":"NOR40013409","since":"2001-07-01","amended_by":"BGBl. I Nr. 135/2000"} -->
 
-II. Aufhebungsgründe
-§ 35
-Mangel der Einwilligung des gesetzlichen Vertreters
+**II. Aufhebungsgründe**
+**§ 35**
+**Mangel der Einwilligung des gesetzlichen Vertreters**
 (1) Ein Ehegatte kann Aufhebung der Ehe begehren, wenn er zur Zeit der Eheschließung oder im Falle des § 22 Abs. 2 zur Zeit der Bestätigung in der Geschäftsfähigkeit beschränkt war und sein gesetzlicher Vertreter nicht die Einwilligung zur Eheschließung oder zur Bestätigung erteilt hatte. Solange der Ehegatte in der Geschäftsfähigkeit beschränkt ist, kann nur sein gesetzlicher Vertreter die Aufhebung der Ehe begehren.
 (2) Die Aufhebung ist ausgeschlossen, wenn der gesetzliche Vertreter die Ehe genehmigt oder der Ehegatte, nachdem er unbeschränkt geschäftsfähig geworden ist, zu erkennen gegeben hat, daß er die Ehe fortsetzen will.
-(3) Verweigert der gesetzliche Vertreter die Genehmigung ohne triftige Gründe, so kann der Vormundschaftsrichter sie auf Antrag eines Ehegatten ersetzen.
+(3) Verweigert der gesetzliche Vertreter die Genehmigung ohne triftige Gründe, so kann das Pflegschaftsgericht sie auf Antrag eines Ehegatten ersetzen.
 
 ## § 36
 <!-- {"label":"§ 36","id":"NOR12024765","since":"1938-08-01"} -->
@@ -315,11 +315,11 @@ In den Fällen der §§ 50 bis 52 darf die Ehe nicht geschieden werden, wenn das
 (3) Dem Scheidungsbegehren ist jedenfalls stattzugeben, wenn die häusliche Gemeinschaft der Ehegatten seit sechs Jahren aufgehoben ist.
 
 ## § 55a
-<!-- {"label":"§ 55a","id":"NOR12024795","since":"1978-07-01","amended_by":"BGBl. Nr. 280/1978"} -->
+<!-- {"label":"§ 55a","id":"NOR40013410","since":"2001-07-01","amended_by":"BGBl. I Nr. 135/2000"} -->
 
-Einvernehmen
+**Einvernehmen**
 § 55a. (1) Ist die eheliche Lebensgemeinschaft der Ehegatten seit mindestens einem halben Jahr aufgehoben, gestehen beide die unheilbare Zerrüttung des ehelichen Verhältnisses zu und besteht zwischen ihnen Einvernehmen über die Scheidung, so können sie die Scheidung gemeinsam begehren.
-(2) Die Ehe darf nur geschieden werden, wenn die Ehegatten eine schriftliche Vereinbarung über die Zuteilung der aus den familienrechtlichen Beziehungen zwischen Eltern und minderjährigen Kindern erfließenden rein persönlichen Rechte und Pflichten, die Ausübung des Rechtes auf persönlichen Verkehr und die Unterhaltspflicht hinsichtlich ihrer gemeinsamen Kinder sowie ihre unterhaltsrechtlichen Beziehungen und die gesetzlichen vermögensrechtlichen Ansprüche im Verhältnis zueinander für den Fall der Scheidung dem Gericht unterbreiten oder vor Gericht schließen. Hinsichtlich des Rechtes auf persönlichen Verkehr mit gemeinsamen Kindern können die Ehegatten vereinbaren, daß sie sich die Regelung vorbehalten.
+(2) Die Ehe darf nur geschieden werden, wenn die Ehegatten eine schriftliche Vereinbarung über den hauptsächlichen Aufenthalt der Kinder oder die Obsorge, die Ausübung des Rechtes auf persönlichen Verkehr und die Unterhaltspflicht hinsichtlich ihrer gemeinsamen Kinder sowie ihre unterhaltsrechtlichen Beziehungen und die gesetzlichen vermögensrechtlichen Ansprüche im Verhältnis zueinander für den Fall der Scheidung dem Gericht unterbreiten oder vor Gericht schließen. Hinsichtlich des Rechtes auf persönlichen Verkehr mit gemeinsamen Kindern können die Ehegatten vereinbaren, daß sie sich die Regelung vorbehalten.
 (3) Einer Vereinbarung nach Abs. 2 bedarf es nicht, soweit über diese Gegenstände bereits eine rechtskräftige gerichtliche Entscheidung vorliegt. Daß die für eine solche Vereinbarung allenfalls erforderliche gerichtliche Genehmigung noch nicht vorliegt, ist für den Ausspruch der Scheidung nicht zu beachten.
 
 ## § 56
@@ -331,13 +331,13 @@ Einvernehmen
 Das Recht auf Scheidung wegen Verschuldens besteht nicht, wenn sich aus dem Verhalten des verletzten Ehegatten ergibt, daß er die Verfehlung des anderen verziehen oder sie als ehezerstörend nicht empfunden hat.
 
 ## § 57
-<!-- {"label":"§ 57","id":"NOR12024797","since":"1945-06-30","amended_by":"StGBl. Nr. 31/1945"} -->
+<!-- {"label":"§ 57","id":"NOR40013413","since":"2001-07-01","amended_by":"BGBl. I Nr. 135/2000"} -->
 
-Fristablauf
-§ 57
+**Fristablauf**
+**§ 57**
 (1) Das Recht auf Scheidung wegen Verschuldens erlischt, wenn der Ehegatte nicht binnen sechs Monaten die Klage erhebt. Die Frist beginnt mit der Kenntnis des Scheidungsgrundes. Sie läuft nicht, solange die häusliche Gemeinschaft der Ehegatten aufgehoben ist. Fordert der schuldige Ehegatte den anderen auf, die Gemeinschaft herzustellen oder die Klage auf Scheidung zu erheben, so läuft die Frist vom Empfang der Aufforderung an.
 (2) Die Scheidung ist nicht mehr zulässig, wenn seit dem Eintritt des Scheidungsgrundes zehn Jahre verstrichen sind.
-(3) Der Erhebung der Klage steht der Antrag auf Anberaumung eines Sühnetermins gleich, sofern die Ladung demnächst erfolgt. Der Antrag verliert diese Wirkung, wenn der Antragsteller im Sühnetermin nicht erscheint oder die Klage nicht binnen drei Monaten seit dem Abschluß des Sühneverfahrens erhebt.
+(Anm.: Abs. 3 aufgehoben durch BGBl. I Nr. 135/2000)
 (4) Für die Sechs- und die Dreimonatsfrist gilt § 40 Abs. 3 und 4 entsprechend.
 
 ## § 59
@@ -349,22 +349,22 @@ Fristablauf
 (2) Eheverfehlungen, auf die eine Scheidungsklage nicht mehr gegründet werden kann, können nach Ablauf der Fristen des § 57 zur Unterstützung einer auf andere Eheverfehlungen gegründeten Scheidungsklage geltend gemacht werden.
 
 ## § 60
-<!-- {"label":"§ 60","id":"NOR12024800","since":"1938-08-01"} -->
+<!-- {"label":"§ 60","id":"NOR40013415","since":"2001-07-01","amended_by":"BGBl. I Nr. 135/2000"} -->
 
-D. Schuldausspruch
-§ 60
-Bei Scheidung wegen Verschuldens
+**D. Schuldausspruch**
+**§ 60**
+**Bei Scheidung wegen Verschuldens**
 (1) Wird die Ehe wegen Verschuldens des Beklagten geschieden, so ist dies im Urteil auszusprechen.
 (2) Hat der Beklagte Widerklage erhoben und wird die Ehe wegen Verschuldens beider Ehegatten geschieden, so sind beide für schuldig zu erklären. Ist das Verschulden des einen Ehegatten erheblich schwerer als das des anderen, so ist zugleich auszusprechen, daß seine Schuld überwiegt.
-(3) Auch ohne Erhebung einer Widerklage ist auf Antrag des Beklagten die Mitschuld des Klägers auszusprechen, wenn die Ehe wegen einer Verfehlung des Beklagten geschieden wird und dieser zur Zeit der Erhebung der Klage oder später auf Scheidung wegen Verschuldens hätte klagen können. Hatte der Beklagte bei der Klageerhebung das Recht, die Scheidung wegen Verschuldens des Klägers zu begehren, bereits verloren, so ist dem Antrag gleichwohl stattzugeben, wenn dies der Billigkeit entspricht. Abs. 2 Satz 2 und § 57 Abs. 3 gelten entsprechend.
+(3) Auch ohne Erhebung einer Widerklage ist auf Antrag des Beklagten die Mitschuld des Klägers auszusprechen, wenn die Ehe wegen einer Verfehlung des Beklagten geschieden wird und dieser zur Zeit der Erhebung der Klage oder später auf Scheidung wegen Verschuldens hätte klagen können. Hatte der Beklagte bei der Klageerhebung das Recht, die Scheidung wegen Verschuldens des Klägers zu begehren, bereits verloren, so ist dem Antrag gleichwohl stattzugeben, wenn dies der Billigkeit entspricht. Abs. 2 Satz 2 gelten entsprechend.
 
 ## § 61
-<!-- {"label":"§ 61","id":"NOR12024801","since":"1978-07-01","amended_by":"BGBl. Nr. 280/1978"} -->
+<!-- {"label":"§ 61","id":"NOR40013417","since":"2001-07-01","amended_by":"BGBl. I Nr. 135/2000"} -->
 
-§ 61
-Bei Scheidung aus anderen Gründen
+**§ 61**
+**Bei Scheidung aus anderen Gründen**
 (1) Wird die Ehe auf Klage und Widerklage geschieden und trifft nur einen Ehegatten ein Verschulden, so ist dies im Urteil auszusprechen.
-(2) Wird die Ehe lediglich auf Grund der Vorschriften der §§ 50 bis 53 geschieden und hätte der Beklagte zur Zeit der Erhebung der Klage oder später auf Scheidung wegen Verschuldens des Klägers klagen können, so ist auch ohne Erhebung einer Widerklage auf Antrag des Beklagten auszusprechen, daß den Kläger ein Verschulden trifft. Hatte der Beklagte bei der Klageerhebung das Recht, die Scheidung wegen Verschuldens des Klägers zu begehren, bereits verloren, so ist dem Antrag gleichwohl stattzugeben, wenn dies der Billigkeit entspricht. § 57 Abs. 3 findet entsprechende Anwendung.
+(2) Wird die Ehe lediglich auf Grund der Vorschriften der §§ 50 bis 53 geschieden und hätte der Beklagte zur Zeit der Erhebung der Klage oder später auf Scheidung wegen Verschuldens des Klägers klagen können, so ist auch ohne Erhebung einer Widerklage auf Antrag des Beklagten auszusprechen, daß den Kläger ein Verschulden trifft. Hatte der Beklagte bei der Klageerhebung das Recht, die Scheidung wegen Verschuldens des Klägers zu begehren, bereits verloren, so ist dem Antrag gleichwohl stattzugeben, wenn dies der Billigkeit entspricht.
 (3) Wird die Ehe nach § 55 geschieden und hat der Kläger die Zerrüttung allein oder überwiegend verschuldet, so ist dies auf Antrag des Beklagten im Urteil auszusprechen.
 
 ## § 62
