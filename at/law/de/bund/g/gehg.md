@@ -310,6 +310,19 @@ entstanden sind, sind dem Bund abweichend vom Abs. 1 in jedem Fall zu ersetzen.
 (3) Was trotz Verjährung geleistet worden ist, kann nicht zurückgefordert werden.
 (4) Die Bestimmungen des bürgerlichen Rechtes über die Hemmung und Unterbrechung der Verjährung sind mit der Maßgabe anzuwenden, daß die Geltendmachung eines Anspruches im Verwaltungsverfahren einer Klage gleichzuhalten ist.
 
+## § 13c
+<!-- {"label":"§ 13c","id":"NOR40019794","since":"2000-10-01","amended_by":"BGBl. I Nr. 86/2001"} -->
+
+Ansprüche bei Dienstverhinderung
+§ 13c. (1) Ist der Beamte durch Unfall (ausgenommen Dienstunfall) oder durch Krankheit an der Dienstleistung verhindert, gebührt dem Beamten ab einer Dauer der Dienstverhinderung von 182 Kalendertagen der Monatsbezug in der Höhe von 80% des Ausmaßes, das dem Beamten ohne diese Dienstverhinderung gebührt hätte. Die Kinderzulage ist von einer solchen Kürzung ausgenommen.
+(2) Tritt innerhalb von sechs Monaten nach Wiederantritt des Dienstes abermals eine Dienstverhinderung durch Krankheit oder infolge desselben Unfalls ein, gilt sie als Fortsetzung der früheren Dienstverhinderung.
+(3) Die Kürzung gemäß Abs. 1 vermindert sich um 80% der Bemessungsbasis gemäß Abs. 4, höchstens jedoch um das Gesamtausmaß der Kürzung gemäß Abs. 1.
+(4) Bemessungsbasis im Sinne des Abs. 3 ist die Summe der Zulagen (ohne Sonderzahlung), Vergütungen, Abgeltungen und Nebengebühren (ausgenommen jene gemäß den §§ 19, 20b oder 20c), die der Beamte ohne Dienstverhinderung beziehen würde und die ihm zufolge der Abwesenheit vom Dienst nicht mehr gebühren. Bei nicht pauschalierten Nebengebühren im Sinne des ersten Satzes ist von der Summe dieser Nebengebühren auszugehen, die der Beamte für die letzten 30 Tage bezogen hat, an denen er Dienst geleistet hat.
+(5) Die Verringerung des Monatsbezuges wird mit dem Tag des Beginns der jeweiligen Dienstverhinderung, frühestens aber mit dem auf den Ablauf der im Abs. 1 angeführten Frist von 182 Kalendertagen folgenden Tag, bis einschließlich zu dem Tag wirksam, der dem Tag des Wiederantritts des Dienstes unmittelbar vorangeht. Ergeben sich daraus innerhalb desselben Kalendermonats Tage mit unterschiedlichen Bezugsansprüchen, ist für jeden Tag der Kürzung ein Dreißigstel des Kürzungsbetrages nach den Abs. 1 bis 4 für die Bemessung des Monatsbezuges zu berücksichtigen.
+(6) Sinkt der Monatsbezug durch die Maßnahmen nach den Abs. 1 bis 5 unter die nach der jeweiligen Ergänzungszulagenverordnung zum Pensionsgesetz 1965 geltenden Mindestsätze ab, gebührt dem Beamten die dort vorgesehene Ergänzungszulage im Ausmaß des Unterschiedsbetrages zwischen seinem gekürzten Monatsbezug und den in Betracht kommenden Mindestsätzen. Die für die Ergänzungszulage geltenden Bestimmungen des Pensionsgesetzes 1965 sind anzuwenden. Die Ergänzungszulage darf das Ausmaß der Kürzung des Monatsbezuges nicht übersteigen und ist der Bemessung der Sonderzahlung zugrunde zu legen.
+(7) Allfällige Übergenüsse, die sich aus der Anwendung der Abs. 1 bis 6 ergeben, sind dem Bund abweichend vom § 13a in jedem Fall zu ersetzen.
+(8) Während eines Beschäftigungsverbotes nach dem MSchG (sowohl vor als auch nach der Entbindung) sind die Abs. 1 bis 6 nicht anzuwenden. Ein solches Beschäftigungsverbot beendet alle in den Abs. 1 bis 6 angeführten Fristenläufe.
+
 ## § 14
 <!-- {"label":"§ 14","id":"NOR12099085","since":"1980-01-01","amended_by":"BGBl. Nr. 561/1979"} -->
 
@@ -486,7 +499,7 @@ monatlich, jedenfalls aber die Kosten eines vom Beamten zu benützenden innerst�
 (9) Der Fahrtkostenzuschuß gilt als Aufwandsentschädigung.
 
 ## § 20c
-<!-- {"label":"§ 20c","id":"NOR40020206","since":"1999-01-01","amended_by":"BGBl. I Nr. 87/2001"} -->
+<!-- {"label":"§ 20c","id":"NOR40020207","since":"2000-10-01","amended_by":"BGBl. I Nr. 87/2001"} -->
 
 Jubiläumszuwendung
 § 20c. (1) Dem Beamten kann aus Anlaß der Vollendung einer Dienstzeit von 25 und 40 Jahren für treue Dienste eine Jubiläumszuwendung gewährt werden. Die Jubiläumszuwendung beträgt bei einer Dienstzeit von 25 Jahren 200 vH und bei einer Dienstzeit von 40 Jahren 400 vH des Monatsbezuges, der der besoldungsrechtlichen Stellung des Beamten in dem Monat entspricht, in den das Dienstjubiläum fällt.
@@ -562,11 +575,11 @@ entstanden sind, deren Ursache zwingend in der früheren Auslandsverwendung lieg
 (13) Die Abs. 1 bis 10 und 12 sind auch auf den Beamten anzuwenden, der seinen Dienstort in einem österreichischen Zollausschlußgebiet hat.
 
 ## § 22
-<!-- {"label":"§ 22","id":"NOR40010673","since":"2000-09-01","amended_by":"BGBl. I Nr. 94/2000"} -->
+<!-- {"label":"§ 22","id":"NOR40019796","since":"2000-10-01","amended_by":"BGBl. I Nr. 86/2001"} -->
 
 Pensionsbeitrag
 § 22. (1) Der Beamte hat, soweit gesetzlich nicht anderes bestimmt ist, für jeden Kalendermonat seiner ruhegenußfähigen Bundesdienstzeit im voraus einen monatlichen Pensionsbeitrag zu entrichten.
-(2) Der Pensionsbeitrag beträgt 11,75% der Bemessungsgrundlage. Diese besteht aus
+(2) Der Pensionsbeitrag beträgt 12,55% der Bemessungsgrundlage. Diese besteht aus
 - 1. dem Gehalt,
 - 2. den als ruhegenußfähig erklärten Zulagen und
 - 3. den einen Anspruch auf eine Zulage zum Ruhegenuß begründenden Zulagen,
@@ -2555,7 +2568,7 @@ in dem Ausmaß, das der Arbeitszeit entspricht. Diese Verminderung wird für den
 - 5. die für die nebengebührenzulagenrechtliche Behandlung der Erschwerniszulage maßgebenden Bestimmungen des Nebengebührenzulagengesetzes.
 
 ## § 83a
-<!-- {"label":"§ 83a","id":"NOR40031172","since":"1998-01-01","amended_by":"BGBl. I Nr. 87/2002"} -->
+<!-- {"label":"§ 83a","id":"NOR40031173","since":"2000-10-01","amended_by":"BGBl. I Nr. 87/2002"} -->
 
 Besondere Bestimmungen für Beamte des Exekutivdienstes mit
 langer Exekutivdienstzeit
