@@ -803,7 +803,7 @@ Lehrverpflichtungsgruppe III
 - 264. Zoologie an höheren land- und forstwirtschaftlichen Lehranstalten und an Bundesförsterschulen.
 
 ## Anl. 4
-<!-- {"label":"Anl. 4","id":"NOR12105359","since":"1990-09-01","amended_by":"BGBl. Nr. 362/1991"} -->
+<!-- {"label":"Anl. 4","id":"NOR12105360","since":"1991-09-01","amended_by":"BGBl. Nr. 362/1991"} -->
 
 Anlage 4
 ------------
@@ -837,12 +837,13 @@ Lehrverpflichtungsgruppe IV
 - 26. Werkerziehung an allgemeinbildenden höheren Schulen und an Bildungsanstalten für Arbeitslehrerinnen, für Kindergärtnerinnen und für Erzieher.
 
 ## Anl. 4a
-<!-- {"label":"Anl. 4a","id":"NOR12095188","since":"1982-02-01","amended_by":"BGBl. Nr. 567/1981"} -->
+<!-- {"label":"Anl. 4a","id":"NOR12105361","since":"1991-09-01","amended_by":"BGBl. Nr. 362/1991"} -->
 
 Anlage 4a
 -------------
 Lehrverpflichtungsgruppe IVa
 - 1. Bildnerische Erziehung an Bildungsanstalten für Arbeitslehrerinnen, für Kindergärtnerinnen und für Erzieher, an höheren Schulen und an Akademien für Sozialarbeit.
+- 1a. Entwurf- und Modezeichnen an höheren Lehranstalten für Mode und Bekleidungstechnik und an deren Sonderformen, an Fachschulen für Mode und Bekleidungstechnik einschließlich der Fachrichtung Herrenbekleidung und der Sonderform für Gehörlose sowie an Meisterklassen für Damenkleidermacher und Herrenkleidermacher.
 - 2. Leibeserziehung.
 - 3. Leibesübungen.
 - 4. Musikerziehung an Akademien für Sozialarbeit, an Bildungsanstalten für Arbeitslehrerinnen, für Kindergärtnerinnen und für Erzieher, an allgemeinbildenden höheren Schulen und an Höheren Lehranstalten für wirtschaftliche Frauenberufe.
@@ -857,7 +858,7 @@ Lehrverpflichtungsgruppe IVa
 - 3. Stenotypie und Textverarbeitung an Handelsschulen, Handelsakademien und deren Sonderformen, an mittleren und höheren Lehranstalten für Fremdenverkehrsberufe sowie an Höheren Lehranstalten für wirtschaftliche Frauenberufe.
 
 ## Anl. 5
-<!-- {"label":"Anl. 5","id":"NOR12095190","since":"1982-02-01","amended_by":"BGBl. Nr. 567/1981"} -->
+<!-- {"label":"Anl. 5","id":"NOR12105362","since":"1991-09-01","amended_by":"BGBl. Nr. 362/1991"} -->
 
 Anlage 5
 ------------
@@ -875,7 +876,7 @@ Lehrverpflichtungsgruppe V
 - 11. Chorgesang und Orchesterübungen an höheren technischen und gewerblichen Lehranstalten und an gewerblichen, technischen und kunstgewerblichen Fachschulen.
 - 12. (Anm.: Aufgehoben durch Art. I Z 15, BGBl. Nr. 228/1972)
 - 13. (Anm.: Aufgehoben durch Art. I Z 15, BGBl. Nr. 228/1972)
-- 14. Entwurf- und Modezeichnen an Fachschulen für Damenkleidermacher, für Herrenkleidermacher, für Damenkleiderkonfektion, für Herrenkleiderkonfektion, für Wäschewarenerzeuger und für Modisten.
+- 14. (Anm.: Aufgehoben durch Art. III Z 8, BGBl. Nr. 362/1991) Damenkleidermacher, für Herrenkleidermacher, für Damenkleiderkonfektion, für Herrenkleiderkonfektion, für Wäschewarenerzeuger und für Modisten.
 - 15. Ergänzende Unterrichtsveranstaltungen an Bildungsanstalten für Kindergärtnerinnen.
 - 16. Ernährungslehre, Lebensmittel- und Diätkunde an höheren Lehranstalten und an Fachschulen für wirtschaftliche Frauenberufe.
 - 17. Fachausbildung (verschiedene Techniken, Weißnähen einschließlich Schnittzeichnen und Kleidernähen einschließlich Schnittzeichnen) an Bildungsanstalten für Arbeitslehrerinnen.
