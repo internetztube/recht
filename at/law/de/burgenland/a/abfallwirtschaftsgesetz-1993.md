@@ -31,7 +31,7 @@ language_status: "official"
 (1) Abfälle im Sinne dieses Gesetzes sind bewegliche Sachen,
 - 1. deren sich der Eigentümer oder Inhaber entledigen will oder entledigt hat, oder
 - 2. deren geordnete Erfassung, Lagerung, Sammlung, Beförderung und Behandlung als Abfall im öffentlichen Interesse (§ 4 Abs. 3) geboten ist.
-(2) Haushaltsmüll sind alle in diesem Gesetz unterliegenden Abfälle, die üblicherweise in einem Haushalt anfallen, die in Betrieben, Anstalten und sonstigen Arbeitsstellen anfallenden Abfälle gleicher Art und Menge sowie Gartenabfälle gleicher Art und Menge sowie Gartenabfälle, die auf Grund ihrer Mengen gemeinsam mit dem übrigen Haushaltsmüll gesammelt werden können.
+(2) Haushaltsmüll sind alle diesem Gesetz unterliegenden Abfälle, die üblicherweise in einem Haushalt anfallen, die in Betrieben, Anstalten und sonstigen Arbeitsstellen anfallenden Abfälle gleicher Art und Menge sowie Gartenabfälle gleicher Art und Menge sowie Gartenabfälle, die auf Grund ihrer Mengen gemeinsam mit dem übrigen Haushaltsmüll gesammelt werden können.
 (3) Sperrmüll ist jener Haushaltsmüll, der wegen seiner Größe oder Form nicht in die für die Sammlung des Haushaltsmülls bestimmten Müllsammelgefäße (§ 14) eingebracht werden kann.
 (4) Betriebliche Abfälle sind alle Abfälle mit Ausnahme des Haushaltsmülls.
 (5) Biogene Abfälle sind Abfälle, die auf Grund ihres hohen organischen, biologisch abbaubaren Anteils einer sachgerechten (ordnungsgemäßen) aeroben oder anaeroben Verwertung (z. B. Kompostierung) zugeführt werden können, wie Garten- und Parkabfälle, Küchenabfälle, Speisereste und sonstige organische Abfälle.
@@ -47,7 +47,11 @@ language_status: "official"
 (15) Holsystem ist jene Erfassungsart, bei der Abfall vom Eigentümer oder Inhaber in Abfallbehälter auf Grundstücken im Pflichtbereich eingebracht und zu bestimmten Terminen bereitgestellt wird. Eine vorgesehene Trennung der Abfallarten (§ 6 Abs. 1) ist vom Eigentümer oder Inhaber zu berücksichtigen.
 (16) Unter öffentlichen Abfallbehandlungsanlagen versteht man alle nach dem V. Abschnitt genehmigten, vom Verband oder in seinem Auftrag oder von Gemeinden (Gemeindeverbänden) betriebenen Einrichtungen, die geeignet sind, Haushalts- und Sperrmüll sowie allenfalls auch betriebliche Abfälle den natürlichen oder künstlichen Stoffkreisläufen oder einer Nutzung ihrer Energieinhalte zuzuführen oder endgültig abzulagern.
 (17) Abfallbehälter sind Gefäße, Gebinde oder andere Behältnisse, die zur Aufnahme, Sammlung und Lagerung des Abfalls bis zu dessen Abfuhr dienen.
-(18) Müllsammelgefäße sind Abfallbehälter mit verschließbaren Deckel, welche aus medienbeständigem und flüssigkeitsdichtem Material hergestellt sind und die zur Aufnahme, Sammlung und Lagerung von Haushaltsmüll dienen (z. B. Großraumbehälter, Tonnen).
+(18) Müllsammelgefäße sind Abfallbehälter mit verschließbarem Deckel, welche aus medienbeständigem und flüssigkeitsdichtem Material hergestellt sind und die zur Aufnahme, Sammlung und Lagerung von Haushaltsmüll dienen (z. B. Großraumbehälter, Tonnen).
+(19) Grundstücke im Sinne dieses Gesetzes sind:
+- 1. jene Teile einer Katastralgemeinde, die im Grenzkataster oder im Grundsteuerkataster als solche mit einer eigenen Nummer bezeichnet sind;
+- 2. Grundflächen im Pflichtbereich, insbesondere auf Camping- und Mobilheimplätzen und im Bereich von Gewässern, die von anderen Grundflächen derart abgegrenzt sind, dass sie ausschließlich vom Eigentümer oder einem sonstigen berechtigten Dritten regelmäßig betreten und benutzt werden können.
+(20) Stand der Technik ist der auf den einschlägigen wissenschaftlichen Erkenntnissen beruhende Entwicklungsstand fortschrittlicher Verfahren, Einrichtungen oder Betriebsweisen, deren Funktionstüchtigkeit erprobt und erwiesen ist. Bei der Bestimmung des Standes der Technik sind insbesondere vergleichbare Verfahren, Einrichtungen oder Betriebsweisen heranzuziehen.
 
 ## § 3
 <!-- {"label":"§ 3","id":"LBG12004943","since":"1994-01-01"} -->
@@ -89,7 +93,7 @@ Bestehen begründete Zweifel, ob eine Sache Abfall im Sinne dieses Gesetzes ist 
 **§ 5**
 **Abfallvermeidung**
 (1) Die Abfallvermeidung umfaßt die qualitative und die quantitative Vermeidung:
-- 1. qualitative Vermeidung ist das Ersetzen umweltbelastender Stoffe durch weniger oder nicht umweltbelastender Stoffe;
+- 1. qualitative Vermeidung ist das Ersetzen umweltbelastender Stoffe durch weniger oder nicht umweltbelastende Stoffe;
 - 2. quantitative Vermeidung ist die Verringerung des Abfallaufkommens.
 (2) Das Land Burgenland, der Burgenländische Müllverband und die Gemeinden haben als Träger von Privatrechten die Vermeidung und die Verwertung von Abfällen, insbesondere durch Vorbildwirkung sowie durch Aufklärung und Beratung der Bevölkerung, zu fördern.
 (3) Das Land Burgenland hat im Rahmen der Wirtschaftsförderung auf jene Unternehmen Bedacht zu nehmen, die solche Produkte erzeugen, welche bei ihrer Herstellung und Verwendung im Verhältnis zu gleichartigen Produkten geringere Abfallmengen hervorrufen oder deren Abfälle leichter einer Wiederverwertung zugeführt werden können.
@@ -113,7 +117,7 @@ Bestehen begründete Zweifel, ob eine Sache Abfall im Sinne dieses Gesetzes ist 
 **Planung und Vollziehung der abfallwirtschaftlichen Aufgaben**
 **§ 7**
 **Landes-Abfallwirtschaftsplan**
-(1) Zur Umsetzung der in diesem Gesetz vorgegebenen Ziele und Grundsätze (§ 4) hat die Landesregierung nach Anhörung des Burgenländischen Müllverbandes, der Interessenvertretungen der Gemeinden, der Kammer für Arbeiter und Angestellte für das Burgenland, der Kammer der gewerblichen Wirtschaft für das Burgenland, der Burgenländischen Landwirtschaftskammer und des Österreichischen Gewerkschaftsbundes - Landesexekutive Burgenland einen Landes- und Abfallwirtschaftsplan unter Bedachtnahme auf die abfallwirtschaftliche Planung des Bundes zu erstellen und zu veröffentlichen. Dieser Plan ist längstens alle drei Jahre nach Anhörung derselben Einrichtungen fortzuschreiben.
+(1) Zur Umsetzung der in diesem Gesetz vorgegebenen Ziele und Grundsätze (§ 4) hat die Landesregierung nach Anhörung des Burgenländischen Müllverbandes, der Interessenvertretungen der Gemeinden, der Kammer für Arbeiter und Angestellte für das Burgenland, der Wirtschaftskammer Burgenland, der Burgenländischen Landwirtschaftskammer und des Österreichischen Gewerkschaftsbundes - Landesexekutive Burgenland einen Landes-Abfallwirtschaftsplan unter Bedachtnahme auf die abfallwirtschaftliche Planung des Bundes zu erstellen und zu veröffentlichen. Dieser Plan ist längstens alle drei Jahre nach Anhörung derselben Einrichtungen fortzuschreiben.
 (2) Der Landes-Abfallwirtschaftsplan hat mindestens zu umfassen:
 - 1. eine Bestandsaufnahme der Situation der Abfallwirtschaft im Burgenland
 - 2. die aus § 4 abgeleiteten konkreten Vorgaben
@@ -139,10 +143,9 @@ Bestehen begründete Zweifel, ob eine Sache Abfall im Sinne dieses Gesetzes ist 
 - 1. zwei von der Landesregierung auf Vorschlag der im Landtag vertretenen Parteien zu bestellende Mitglieder,
 - 2. zwei Mitglieder der Burgenländischen Landesregierung,
 - 3. ein Vertreter der Kammer für Arbeiter und Angestellte für das Burgenland,
-- 4. ein Vertreter der Kammer der gewerblichen Wirtschaft für das Burgenland,
+- 4. ein Vertreter der Wirtschaftskammer Burgenland,
 - 5. ein Vertreter der Burgenländischen Landwirtschaftskammer,
-- 6. ein Vertreter des Österreichischen Gewerkschaftsbundes -
-Landesexekutive Burgenland,
+- 6. ein Vertreter des Österreichischen Gewerkschaftsbundes - Landesexekutive Burgenland,
 - 7. zwei Vertreter des Burgenländischen Müllverbandes und
 - 8. je ein Vertreter der Interessenvertretungen der Gemeinden.
 (3) Die Mitglieder des Beirates sind von der Landesregierung, im Falle des Abs. 2 Z 1, Z 3 bis 8 auf Vorschlag der genannten Rechtsträger zu bestellen. Im Falle des Abs. 2 Z 1 ist bei der Bestellung der Mitglieder darauf Bedacht zu nehmen, daß die Zusammensetzung der zwei Mitglieder dem Stärkeverhältnis der Parteien im Landtag entspricht.
@@ -176,7 +179,9 @@ Landesexekutive Burgenland,
 **§ 11**
 **Anschlußpflicht**
 (1) Die Eigentümer der im Pflichtbereich gelegenen Grundstücke sind verpflichtet, die Sammlung, Beförderung und die Behandlung des auf ihren Grundstücken anfallenden Haushalts- und Sperrmülls durch die öffentliche Müllabfuhr besorgen zu lassen (Anschlußpflicht). Sind die im Pflichtbereich gelegenen Grundstücke vermietet, verpachtet oder sonst zum Gebrauch überlassen, trifft die Anschlußpflicht den Inhaber (Mieter, Pächter oder Fruchtnießer).
-(2) Bei Bauten auf fremdem Grund (Superädifikate, Bauwerke als Zubehör eines Baurechtes) sind für die Eigentümer (Inhaber) geltenden Bestimmungen dieses Gesetzes sinngemäß auch auf den Eigentümer der Bauten anzuwenden.
+(2) Die für Eigentümer (Inhaber) von im Pflichtbereich gelegenen Grundstücken geltenden Bestimmungen dieses Gesetzes sind sinngemäß auch auf Eigentümer (Inhaber)
+- 1. von Bauten auf fremdem Grund (Superädifikate, Bauwerke als Zubehör eines Baurechtes),
+- 2. von auf Campingplätzen abgestellten und bewohnten Wohnwägen oder Mobilheimen anzuwenden.
 
 ## § 12
 <!-- {"label":"§ 12","id":"LBG12004952","since":"1994-01-01"} -->
@@ -225,8 +230,8 @@ Hiebei dürfen keine vermeidbaren Belästigungen der Umwelt durch Staub, Geruch 
 <!-- {"label":"§ 16","id":"LBG40000595","since":"2000-07-01","amended_by":"LGBl. Nr. 40/2000"} -->
 
 **§ 16**
-**Anzahl und Art der Müllsammelgefäße, Zahl der Einsammlungen**
-(1) Die Anzahl und die Art der für ein Grundstück zu verwendenden Müllsammelgefäße hat der Verband unter Bedachtnahme auf die anfallende Haushaltsmüllmenge und die sanitären Erfordernisse bescheidmäßig festzusetzen.
+**Anzahl und Art der Müllsammelgefäße, der Abfallbehälter, Zahl der Einsammlungen**
+(1) Die Anzahl und die Art der für ein Grundstück zu verwendenden Müllsammelgefäße und/oder Abfallbehälter hat der Verband unter Bedachtnahme auf die anfallende Haushaltsmüllmenge und die sanitären Erfordernisse bescheidmäßig festzusetzen.
 (2) Bei Änderung der Bedarfsverhältnisse ist der Eigentümer (Inhaber) verhalten, umgehend hievon dem Verband Mitteilung zu machen. Der Verband hat auch von Amts wegen diese Umstände wahrzunehmen.
 (3) Die Anzahl der Abholungen ist entsprechend den Erfordernissen des § 4 durch Verordnung des Verbandes festzusetzen. Unter den gleichen Voraussetzungen kann der Verband die Zahl der jährlichen Abholungen für einzelne Grundstücke mit Bescheid ändern.
 
@@ -260,7 +265,7 @@ Wird dieser Verpflichtung nicht entsprochen, hat der Verband den Ort der Aufstel
 
 **§ 19**
 **Abfallbehälter, Gebote und Verbote**
-(1) Die Müllsammelgefäße dürfen nur soweit gefüllt werden, daß der Deckel ordnungsgemäß geschlossen werden kann; das Einstampfen von Haushaltsmüll sowie das Einbringen von Sperrmüll, betrieblichen Abfällen, Problemstoffen und gefährlichem Abfall gemäß § 2 Abs. 5 Abfallwirtschaftsgesetz, BGBl. Nr. 325/1990, zuletzt geändert durch das Bundesgesetz BGBl. Nr. 257/1993, in die Müllsammelgefäße ist verboten.
+(1) Die Müllsammelgefäße dürfen nur soweit gefüllt werden, daß der Deckel ordnungsgemäß geschlossen werden kann; das Einstampfen von Haushaltsmüll sowie das Einbringen von Sperrmüll, betrieblichen Abfällen, Problemstoffen und gefährlichem Abfall gemäß § 2 Abs. 5 bis 7 Abfallwirtschaftsgesetz, BGBl. Nr. 325/1990, zuletzt geändert durch das Bundesgesetz BGBl. I Nr. 151/1998, in die Müllsammelgefäße ist verboten.
 (2) Das Entleeren der Abfallbehälter durch andere Personen als durch die Beauftragten der öffentlichen Müllabfuhr sowie das Umleeren und Durchsuchen der Abfallbehälter ohne zwingenden Grund ist verboten.
 (3) Weiters sind die mutwillige Beschädigung von Abfallbehältern, die grundlose Entfernung vom jeweiligen Standplatz und jede Änderung der Beschaffenheit der Abfallbehälter, etwa durch Entfernung der Lärmdämpfer, des Deckels udgl., verboten.
 
@@ -302,20 +307,21 @@ Wird dieser Verpflichtung nicht entsprochen, hat der Verband den Ort der Aufstel
 
 **§ 23**
 **Pflichten der Abfallsammler und -behandler**
-(1) Wer Abfälle im Sinne dieses Gesetzes gewerbsmäßig sammelt oder behandelt, hat dies der Landesregierung innerhalb eines Monats nach Aufnahme der Tätigkeit unter Vorlage der Betriebsanlagenbewilligung anzuzeigen.
-(2) Abfälle gemäß Abs. 1 müssen einer entsprechenden Behandlung im Sinne dieses Gesetzes zugeführt werden.
+(1) Wer Abfälle im Sinne dieses Gesetzes gewerbsmäßig sammelt oder behandelt, hat dies der Landesregierung vor Aufnahme der Tätigkeit unter Vorlage sonstiger erforderlicher Bewilligungen für eine entsprechende geeignete Betriebsanlage anzuzeigen. Die Tätigkeit ist, gegebenenfalls unter Vorschreibung der zur Wahrung der Ziele und Grundsätze dieses Gesetzes erforderlichen Nebenbestimmungen (Bedingungen, Befristungen, Auflagen), von der Landesregierung binnen acht Wochen ab Einlangen der Anzeige und sämtlicher erforderlicher Unterlagen
+- 1. zur Kenntnis zu nehmen oder
+- 2. zu untersagen, wenn die Wahrung der Ziele und Grundsätze dieses Gesetzes auch bei Einhaltung vorzuschreibender Nebenbestimmungen nicht gewährleistet ist.
+(2) Abfälle gemäß Abs. 1 müssen einer entsprechenden Behandlung im Sinne dieses Gesetzes zugeführt werden. Die Landesregierung hat in regelmäßigen Abständen angemessen zu überprüfen, ob die in Abs. 1 bezeichneten Abfälle einer Behandlung im Sinne dieses Gesetzes zugeführt werden.
 
 ## § 24
 <!-- {"label":"§ 24","id":"LBG40000600","since":"2000-07-01","amended_by":"LGBl. Nr. 40/2000"} -->
 
 **§ 24**
 **Abfuhrordnung**
-(1) Der Verband hat für jede Gemeinde unter Bedachtnahme auf die im § 4 Abs. 3 festgelegten öffentlichen Interessen, den Stand der Technik (§ 2 Abs. 8 Abfallwirtschaftsgesetz, BGBl. Nr. 325/1990, zuletzt geändert durch das Bundesgesetz BGBl. Nr. 257/1993), die organisatorischen Erfordernisse und die wirtschaftliche Lage des Verbandes, nach Anhörung der Gemeinde sowie des Gemeinde- oder Kreisarztes eine Abfuhrordnung zu erlassen.
+(1) Der Verband hat für jede Gemeinde unter Bedachtnahme auf die im § 4 Abs. 3 festgelegten öffentlichen Interessen, den Stand der Technik (§ 2 Abs. 20), die organisatorischen Erfordernisse und die wirtschaftliche Lage des Verbandes, nach Anhörung der Gemeinde sowie des Gemeinde- oder Kreisarztes eine Abfuhrordnung zu erlassen.
 (2) Die Abfuhrordnung hat insbesondere zu enthalten:
 - 1. Die Art und Weise der Abfuhr des Haushaltsmülls (§ 2 Abs. 2 und 3),
 - 2. den Pflichtbereich (§ 2 Abs. 12),
-- 3. die Festlegung der Art der für die Sammlung des Haushaltsmülls
-(§ 2 Abs. 2 und 3) zu verwendenden Abfallbehälter und
+- 3. die Festlegung der Art der für die Sammlung des Haushaltsmülls (§ 2 Abs. 2 und 3) zu verwendenden Abfallbehälter und
 - 4. die Zahl der Entleerungen (Abholungen) der Abfallbehälter und die Wochentage, während derer die Entleerungen (Abholungen) der Abfallbehälter erfolgen.
 
 ## § 25
@@ -354,30 +360,29 @@ Der Grundstückseigentümer hat auf allgemein zugänglichen Plätzen im Freien, 
 
 **§ 29**
 **Bewilligungspflicht, Verfahren**
-(1) Die Errichtung oder wesentliche Änderung sowie die Inbetriebnahme einer Abfallbehandlungsanlage, die nicht unter § 29 Abfallwirtschaftsgesetz, BGBl. Nr. 325/1990, zuletzt geändert durch Bundesgesetz BGBl. Nr. 257/1993, fällt, bedarf - unbeschadet der nach anderen Gesetzen erforderlichen behördlichen Bewilligungen - einer abfallrechtlichen Bewilligung der Bezirksverwaltungsbehörde.
-(2) Abfallsammelstellen (§ 20) und nicht ortsfeste Abfallbehandlungsanlagen bedürfen keiner Bewilligung nach Abs. 1; sie sind der Bezirksverwaltungsbehörde jedoch unter Darlegung der Erfüllung der Voraussetzungen gemäß § 30 Abs. 2 anzuzeigen. Die Errichtung und der Betrieb sind zu untersagen, wenn diese Voraussetzungen auch bei Einhaltung der in sinngemäßer Anwendung dieser Gesetzesstelle vorzuschreibenden Auflagen nicht gegeben sind.
+(1) Die Errichtung oder wesentliche Änderung sowie die Inbetriebnahme einer Abfallbehandlungsanlage, die nicht unter § 29 Abfallwirtschaftsgesetz, BGBl. Nr. 325/1990, zuletzt geändert durch Bundesgesetz BGBl. I Nr. 151/1998, fällt, bedarf - unbeschadet der nach anderen Gesetzen erforderlichen behördlichen Bewilligungen - einer abfallrechtlichen Bewilligung der Bezirksverwaltungsbehörde.
+(2) Abfallsammelstellen (§ 20) und nicht ortsfeste Abfallbehandlungsanlagen bedürfen keiner Bewilligung nach Abs. 1; sie sind der Bezirksverwaltungsbehörde jedoch unter Darlegung der Erfüllung der Voraussetzungen gemäß § 30 Abs. 2 anzuzeigen. Die Anzeige ist von der Bezirksverwaltungsbehörde, gegebenenfalls unter Vorschreibung der zur Wahrung der Ziele und Grundsätze dieses Gesetzes erforderlichen Nebenbestimmungen (Bedingungen, Befristungen, Auflagen), zur Kenntnis zu nehmen, oder es sind die Errichtung und der Betrieb zu untersagen, wenn die Voraussetzungen des § 30 Abs. 2 auch bei Einhaltung der in sinngemäßer Anwendung dieser Gesetzesstelle vorzuschreibenden Nebenbestimmungen nicht gegeben sind.
 (3) Dem Antrag nach Abs. 1 sind in vierfacher Ausfertigung insbesonders anzuschließen:
 - 1. Angaben über die Eignung des vorgesehenen Standortes,
 - 2. Angaben über Art, Zweck, Umfang und Dauer des Vorhabens,
-- 3. grundbuchsmäßige Bezeichnung der durch Anlagen beanspruchten
-Liegenschaften unter Anführung des Eigentümers,
+- 3. grundbuchsmäßige Bezeichnung der durch Anlagen beanspruchten Liegenschaften unter Anführung des Eigentümers,
 - 4. Angaben über Gegenstand und Umfang der vorgesehenen Inanspruchnahme fremder Rechte,
 - 5. eine Grundbuchsabschrift, die nicht älter als sechs Wochen ist,
 - 6. die Zustimmungserklärung des Grundeigentümers, wenn der Antragsteller nicht selbst Eigentümer ist,
 - 7. eine Betriebsbeschreibung einschließlich eines Verzeichnisses der Maschinen und sonstigen Betriebseinrichtungen,
 - 8. eine Baubeschreibung mit den erforderlichen Plänen und Skizzen,
-- 9. eine Beschreibung der beim Betrieb der Behandlungsanlage
-eingesetzten Abfälle und der betrieblichen Vorkehrungen zur Verwertung und Entsorgung,
-- 10. eine Beschreibung der zum Schutz der Gewässer vorgesehenen Maßnahmen,
+- 9. eine Beschreibung der beim Betrieb der Behandlungsanlage eingesetzten Abfälle und der betrieblichen Vorkehrungen zur Verwertung und Entsorgung,
+- 10. eine Beschreibung der zum Schutz der Gewässer vorgesehenen Maßnahmen sowie Angaben über die vorgesehene Sammlung und Entsorgung von Sickerwasser,
 - 11. eine Beschreibung der zu erwartenden Emissionen der Behandlungsanlage und
-- 12. eine Sicherheitsanlyse und ein Maßnahmenplan (§ 82a Gewerbeordnung 1973, BGBl. Nr. 50/1974, zuletzt geändert durch das Bundesgesetz BGBl. Nr. 532/1993).
+- 12. eine Sicherheitsanlyse und ein Maßnahmenplan (§ 82a Gewerbeordnung 1994, BGBl. Nr. 194, zuletzt geändert durch das Bundesgesetz BGBl. I Nr. 59/1999).
 (4) Bei der Errichtung von Anlagen gemäß § 37 sind lediglich die in Abs. 3 Z 1 bis 11 erforderlichen Unterlagen beizubringen.
 (5) Wird eine Bewilligung gemäß Abs. 1 beantragt, so hat die Bezirksverwaltungsbehörde den Antrag durch Anschlag in der Gemeinde des Standortes und, sofern es sich nicht um Anlagen gemäß § 37 handelt, im Landesamtsblatt für das Burgenland öffentlich bekanntzumachen. Mit der Bekanntmachung ist eine Frist von sechs Wochen, bei Anlagen gemäß § 37 eine Frist von zwei Wochen, einzuräumen, innerhalb der gegen die Bewilligung der Abfallbehandlungsanlage von den Nachbarn (Abs. 7) begründete schriftliche Einwendungen bei der Bezirksverwaltungsbehörde eingebracht werden können.
 (6) Parteistellung in diesem Verfahren haben:
-- 1. die betroffenen Grundstückseigentümer,
-- 2. die Gemeinden des Standortes und die unmittelbar angrenzenden
-Gemeinden der Abfallbehandlungsanlage und
-- 3. Nachbarn (Abs. 7), die fristgerecht Einwendungen gemäß Abs. 5 erhoben haben.
+- 1. der Antragsteller,
+- 2. die Eigentümer der Grundstücke, auf denen die Anlage errichtet oder wesentlich geändert werden soll,
+- 3. die Eigentümer der Grundstücke, die unmittelbar an die Grundstücke, auf denen die Anlage errichtet oder wesentlich geändert werden soll, angrenzen,
+- 4. die Gemeinde des Standortes und die an diese unmittelbar angrenzenden österreichischen Gemeinden,
+- 5. Nachbarn (Abs. 7).
 (7) Nachbarn im Sinne dieses Gesetzes sind alle Personen, die durch die Errichtung, den Bestand oder den Betrieb der Abfallbehandlungsanlage gefährdet oder belästigt oder deren Eigentum oder sonstige dingliche Rechte gefährdet werden können. Als Nachbarn gelten nicht Personen, die sich vorübergehend in der Nähe der Abfallbehandlungsanlage aufhalten und nicht im Sinne des vorherigen Satzes dinglich berechtigt sind. Als Nachbarn gelten jedoch die Inhaber von Einrichtungen, in denen sich, wie etwa in Beherbergungsbetrieben, Krankenanstalten und Heimen, regelmäßig Personen vorübergehend aufhalten, hinsichtlich des Schutzes dieser Personen, und die Erhalter von Schulen hinsichtlich des Schutzes der Schüler, der Lehrer und der sonst in Schulen ständig beschäftigten Personen.
 (8) Vor der Entscheidung über die Erteilung oder Versagung der Bewilligung ist eine mit einem Augenschein verbundene mündliche Verhandlung durchzuführen. Zur mündlichen Verhandlung sind alle Beteiligten und Parteien, wie Nachbarn, Planverfasser, beteiligte Behörden, Sachverständige, insbesondere ein Amtssachverständiger für Wasser- und Abfallwirtschaft, für Sanitätswesen und Raumplanung, allenfalls für Naturschutz, zu laden. Die Planungsunterlagen sind den Ämtern, die diese Sachverständigen entsenden, mindestens drei Wochen vor der mündlichen Verhandlung zu übermitteln.
 (9) Werden von Nachbarn privatrechtliche Einwendungen gegen die Abfallbehandlungsanlage vorgebracht, so hat der Verhandlungsleiter auf eine Einigung hinzuwirken; die etwa herbeigeführte Einigung ist in der Niederschrift über die Verhandlung zu beurkunden. Im übrigen sind solche Einwendungen auf den Zivilrechtsweg zu verweisen.
@@ -394,8 +399,16 @@ Die Betriebsordnung bedarf der Genehmigung der Bezirksverwaltungsbehörde. Die G
 
 **§ 30**
 **Abfallrechtliche Bewilligung**
-(1) Die Behörde hat über ein Ansuchen nach § 29 Abs. 1 mit schriftlichem Bescheid zu entscheiden.
-(2) Die abfallrechtliche Bewilligung ist zu erteilen, wenn die Anlage den Vorschriften des § 4, dem Stand der Technik (§ 2 Abs. 8 Abfallwirtschaftsgesetz, BGBl. Nr. 325/1990, zuletzt geändert durch das Bundesgesetz BGBl. Nr. 257/1993) sowie dem Landes-Abfallwirtschaftsplan (§ 7) entspricht und nach dem Stand der medizinischen und der sonst in Betracht kommenden Wissenschaften überhaupt oder bei Einhaltung der erforderlichenfalls vorzuschreibenden geeigneten Auflagen zu erwarten ist, daß durch das Vorhaben
+(1) Die Behörde hat über ein Ansuchen nach § 29 Abs. 1 mit schriftlichem Bescheid zu entscheiden. Der Bescheid, mit dem die Behandlungsanlage genehmigt wird, hat zutreffendenfalls zu enthalten
+- 1. Art und Menge der zu behandelnden Abfälle,
+- 2. Angaben über die beim Betrieb der Behandlungsanlage anfallenden bzw. eingesetzten Abfälle und die betrieblichen Vorkehrungen zur Verwertung und Entsorgung dieser Abfälle,
+- 3. Angaben (Hinweise) über die Behandlung von Abwasser und/oder Abluft,
+- 4. Vorschreibungen betreffend
+  - a) die Eingangskontrolle,
+  - b) die Qualitätssicherung,
+  - c) den Betrieb der Anlage,
+  - d) Sicherheitsvorkehrungen.
+(2) Die abfallrechtliche Bewilligung ist zu erteilen, wenn die Anlage den Vorschriften des § 4, dem Stand der Technik (§ 2 Abs. 20) sowie dem Landes-Abfallwirtschaftsplan (§ 7) entspricht und nach dem Stand der medizinischen und der sonst in Betracht kommenden Wissenschaften überhaupt oder bei Einhaltung der erforderlichenfalls vorzuschreibenden geeigneten Auflagen zu erwarten ist, daß durch das Vorhaben
 - 1. das Leben oder die Gesundheit von Menschen nicht gefährdet wird,
 - 2. die Tier- und Pflanzenwelt nicht gefährdet sowie Gewässer, Luft und Boden nicht nachhaltig beeinträchtigt werden,
 - 3. Interessen des Schutzes der Natur sowie des Orts- oder Landschaftsbildes nicht wesentlich beeinträchtigt werden,
@@ -428,14 +441,14 @@ Der Rechtsträger, der eine Abfallbehandlungsanlage betreibt, ist verpflichtet, 
 **§ 33**
 **Aufsicht**
 (1) Abfallbehandlungsanlagen unterliegen der Aufsicht der Bezirksverwaltungsbehörde. Die Einhaltung der Bestimmungen dieses Gesetzes ist in gebotenen regelmäßigen Abständen an Ort und Stelle zu überprüfen. Der Überprüfung sind die erforderlichen Sachverständigen beizuziehen.
-(2) Werden bei der Überprüfung Mängel festgestellt, hat die Bezirksverwaltungsbehörde dem Betreiber der Abfallbehandlungsanlage die Beseitigung dieser Mängel entsprechend dem Stand der Technik (§ 2 Abs. 8 Abfallwirtschaftsgesetz, BGBl. Nr. 325/1990, zuletzt geändert durch das Bundesgesetz BGBl. Nr. 257/1993) binnen angemessener Frist mit Bescheid aufzutragen. § 34 ist sinngemäß anzuwenden.
+(2) Werden bei der Überprüfung Mängel festgestellt, hat die Bezirksverwaltungsbehörde dem Betreiber der Abfallbehandlungsanlage die Beseitigung dieser Mängel entsprechend dem Stand der Technik (§ 2 Abs. 20) binnen angemessener Frist mit Bescheid aufzutragen. § 34 ist sinngemäß anzuwenden.
 
 ## § 34
 <!-- {"label":"§ 34","id":"LBG40000604","since":"2000-07-01","amended_by":"LGBl. Nr. 40/2000"} -->
 
 **§ 34**
 **Abänderung von Bewilligungen**
-Ergibt sich nach Erteilung einer Bewilligung gemäß § 30 bzw. nach Erteilung von Bewilligungen gemäß § 20 Müllgesetz 1980, LGBl. Nr. 15, daß öffentliche Interessen (§ 4 Abs. 3) oder Nachbarn (§ 29 Abs. 7) trotz Einhaltung der in den Bewilligungsbescheiden oder sonstigen Bestimmungen enthaltenen Auflagen und Vorschriften nicht hinreichend geschützt sind, hat die Bezirksverwaltungsbehörde die nach dem Stand der Technik (§ 2 Abs. 8 Abfallwirtschaftsgesetz, BGBl. Nr. 325/1990, zuletzt geändert durch das Bundesgesetz BGBl. Nr. 257/1993) zur Erreichung dieses Schutzes erforderlichen anderen oder zusätzlichen Auflagen vorzuschreiben. Die Behörde hat solche Auflagen nicht vorzuschreiben, wenn sie unverhältnismäßig sind, vor allem wenn der mit der Erfüllung der Auflagen verbundene Aufwand außer Verhältnis zu dem mit den Auflagen angestrebten Erfolg steht. Dabei sind insbesondere Art, Menge und Gefährlichkeit der von der Anlage ausgehenden Emissionen und der von ihr verursachten Immissionen sowie die Nutzungsdauer und die technischen Besonderheiten der Anlage zu berücksichtigen.
+Ergibt sich nach Erteilung einer Bewilligung gemäß § 30 bzw. nach Erteilung von Bewilligungen gemäß § 20 Müllgesetz 1980, LGBl. Nr. 15, daß öffentliche Interessen (§ 4 Abs. 3) oder Nachbarn (§ 29 Abs. 7) trotz Einhaltung der in den Bewilligungsbescheiden oder sonstigen Bestimmungen enthaltenen Auflagen und Vorschriften nicht hinreichend geschützt sind, hat die Bezirksverwaltungsbehörde die nach dem Stand der Technik (§ 2 Abs. 20) zur Erreichung dieses Schutzes erforderlichen anderen oder zusätzlichen Auflagen vorzuschreiben. Die Behörde hat solche Auflagen nicht vorzuschreiben, wenn sie unverhältnismäßig sind, vor allem wenn der mit der Erfüllung der Auflagen verbundene Aufwand außer Verhältnis zu dem mit den Auflagen angestrebten Erfolg steht. Dabei sind insbesondere Art, Menge und Gefährlichkeit der von der Anlage ausgehenden Emissionen und der von ihr verursachten Immissionen sowie die Nutzungsdauer und die technischen Besonderheiten der Anlage zu berücksichtigen.
 
 ## § 35
 <!-- {"label":"§ 35","id":"LBG12004975","since":"1994-01-01"} -->
@@ -452,18 +465,21 @@ Ergibt sich nach Erteilung einer Bewilligung gemäß § 30 bzw. nach Erteilung v
 **§ 36**
 **Enteignung**
 (1) Für die Errichtung oder wesentliche Änderung von öffentlichen Abfallbehandlungsanlagen und für die Schaffung notwendiger Zufahrtswege zu diesen können auf Antrag des Verbandes das Eigentum und andere private Rechte an Grundstücken entzogen werden, wenn der Verband ein für diese Zwecke geeignetes Grundstück weder aus seinem Eigentum bereitstellen noch gegen ein verkehrsübliches Entgelt beschaffen kann.
-(2) Auf die Enteignung und das Enteignungsverfahren ist das Eisenbahnenteignungsgesetz 1954, BGBl. Nr. 71, zuletzt geändert durch das Bundesgesetz BGBl. Nr. 137/1975, sinngemäß mit nachstehenden Abweichungen anzuwenden:
-- 1. Der Enteigungsgegner kann im Zuge des Enteignungsverfahrens die Einlösung der durch Dienstbarkeiten oder andere dringliche Rechte einschließlich der Nutzungsrechte im Sinne des Grundsatzgesetzes 1951 über die Behandlung der Wald- und Weidenutzungsrechte sowie besonderer Felddienstbarkeiten, BGBl. Nr. 103 (Einforstungsrechte) in Anspruch zu nehmenden Grundstücke oder des gesamten Grundstückes oder der Teile von solchen gegen Entschädigung verlangen, wenn diese durch die beantragte Belastung ihre bisherige Benützbarkeit verlieren würden.
-- 2. Es gelten hinsichtlich der Rückübereignung im Sinne des § 20 a des Bundesstraßengesetzes 1971, BGBl. Nr. 286, zuletzt geändert durch das Bundesgesetz BGBl. Nr. 420/1992, und zwar auch dann, wenn der Betrieb der Anlage vor Ablauf von zwangzig Jahren ab Rechtskraft der Enteignung dauernd eingestellt wird.
+(2) Auf die Enteignung und das Enteignungsverfahren ist das Eisenbahnenteignungsgesetz 1954, BGBl. Nr. 71, in der Fassung des Bundesgesetzes BGBl. Nr. 297/1995 und der Kundmachung BGBl. I Nr. 156/1998, sinngemäß mit nachstehenden Abweichungen anzuwenden:
+- 1. Der Enteigungsgegner kann im Zuge des Enteignungsverfahrens die Einlösung der durch Dienstbarkeiten oder andere dringliche Rechte einschließlich der Nutzungsrechte im Sinne des Grundsatzgesetzes 1951 über die Behandlung der Wald- und Weidenutzungsrechte sowie besonderer Felddienstbarkeiten, BGBl. Nr. 103 (Einforstungsrechte), zuletzt geändert durch das Bundesgesetz BGBl. Nr. 301/1976 in Anspruch zu nehmenden Grundstücke oder des gesamten Grundstückes oder der Teile von solchen gegen Entschädigung verlangen, wenn diese durch die beantragte Belastung ihre bisherige Benützbarkeit verlieren würden.
+- 2. Es gelten hinsichtlich der Rückübereignung im Sinne des § 20 a des Bundesstraßengesetzes 1971, BGBl. Nr. 286, zuletzt geändert durch das Bundesgesetz BGBl. I Nr. 31/1997, und zwar auch dann, wenn der Betrieb der Anlage vor Ablauf von zwangzig Jahren ab Rechtskraft der Enteignung dauernd eingestellt wird.
 
 ## § 37
 <!-- {"label":"§ 37","id":"LBG40000607","since":"2000-07-01","amended_by":"LGBl. Nr. 40/2000"} -->
 
 **§ 37**
 **Behandlung von Bauschutt, Bodenaushub und Abraummaterial**
-(1) Jede Gemeinde hat vorzusorgen, daß in ihrem Gebiet geeignete Anlagen errichtet und betrieben werden, in denen Bauschutt, Bodenaushub und Abraummaterial (§ 2 Abs. 7 und 8), die im Gemeindegebiet anfallen, nach dem Stand der Technik (§ 2 Abs. 8 Abfallwirtschaftsgesetz, BGBl. Nr. 325/1990, zuletzt geändert durch das Bundesgesetz BGBl. Nr. 257/1993) und unter Wahrung der öffentlichen Interessen (§ 4 Abs. 3) abgelagert werden können.
+(1) Jede Gemeinde hat vorzusorgen, dass in ihrem Gebiet geeignete Anlagen errichtet und betrieben werden, in denen Bauschutt, Bodenaushub sowie Abraummaterial (§ 2 Abs. 7 und 8), die im Gemeindegebiet anfallen, nach dem Stand der Technik (§ 2 Abs. 20) und unter Wahrung der öffentlichen Interessen (§ 4 Abs. 3) gelagert oder abgelagert werden können.
 (2) Diese Verpflichtung entfällt, wenn die Beseitigung von Bauschutt, Bodenaushub und Abraummaterial durch Beauftragung befugter Dritter oder Gemeindeverbände durchgeführt wird und in einer Gemeinde des Gemeindeverbandes geeignete Anlage zur Verfügung stehen.
 (3) Für die Errichtung und den Betrieb von Anlagen zur Ablagerung von Bauschutt, Bodenaushub und Abraummaterial gelten die §§ 28 bis 36 mit Ausnahme der Bestimmung des § 29 Abs. 3 Z 12 sinngemäß.
+(4) Die Errichtung oder eine wesentliche Änderung von Anlagen zur bloßen Lagerung von Abfällen ist der Bezirksverwaltungsbehörde anzuzeigen. Der Anzeige sind die im § 29 Abs. 3 Z 1 bis Z 10 angeführten Unterlagen in 4-facher Ausfertigung anzuschließen.
+(5) Die Bezirksverwaltungsbehörde hat die Errichtung, den Betrieb und die wesentliche Änderung von Anlagen gemäß Abs. 4 innerhalb von 8 Wochen nach Einlangen der Anzeige mit Bescheid zu untersagen, wenn das Vorhaben den Grundsätzen des § 4, dem Stand der Technik (§ 2 Abs. 20) oder dem Landesabfallwirtschaftsplan (§ 7) widerspricht.
+Vor Ablauf der Frist oder vor einer Feststellung, dass das Vorhaben nicht untersagt wird, darf mit der Errichtung, mit wesentlichen Änderungen oder mit dem Betrieb nicht begonnen werden.
 
 ## § 38
 <!-- {"label":"§ 38","id":"LBG40000608","since":"2000-07-01","amended_by":"LGBl. Nr. 40/2000"} -->
@@ -472,7 +488,7 @@ Ergibt sich nach Erteilung einer Bewilligung gemäß § 30 bzw. nach Erteilung v
 **Pflichten und Verbote**
 **§ 38**
 **Betreten von Grundstücken**
-(1) Den Organen und Behörden im Rahmen ihrer Zuständigkeiten und den von diesen herangezogenen Sachverständigen bzw. den Beauftragten des Verbandes in Besorgung der im § 1 Abs. 3 genannten Angelegenheiten ist zur Prüfung, ob die Bestimmungen dieses Gesetzes oder der darauf gegründeten Verordnungen und Bescheide befolgt werden, ungehinderter Zutritt zu allen in Frage kommenden Teilen von Grundstücken und erforderliche Auskunft zu gewähren. Die Auskunftspflicht ist ausgeschlossen in den Fällen des § 49 Abs. 1 AVG sowie im Hinblick auf § 1 Datenschutzgesetz, BGBl. Nr. 565/1978, zuletzt geändert durch das Bundesgesetz BGBl. Nr. 91/1993, in jenen Fällen, in denen das Interesse des Betroffenen an der Geheimhaltung das öffentliche Interesse an der Erteilung der Auskunft offenkundig überwiegt. Die Beauftragten haben einen vom Verband ausgestellten Ausweis mit sich zu führen und diesen auf Verlangen den Grundstückseigentümern oder sonstigen Berechtigten vorzuweisen.
+(1) Den Organen und Behörden im Rahmen ihrer Zuständigkeiten und den von diesen herangezogenen Sachverständigen bzw. den Beauftragten des Verbandes in Besorgung der im § 1 Abs. 3 genannten Angelegenheiten ist zur Prüfung, ob die Bestimmungen dieses Gesetzes oder der darauf gegründeten Verordnungen und Bescheide befolgt werden, ungehinderter Zutritt zu allen in Frage kommenden Teilen von Grundstücken und erforderliche Auskunft zu gewähren. Die Auskunftspflicht ist ausgeschlossen in den Fällen des § 49 Abs. 1 AVG sowie im Hinblick auf § 1 Datenschutzgesetz, BGBl. Nr. 565/1978, zuletzt geändert durch das Bundesgesetz BGBl. Nr. 632/1994, in jenen Fällen, in denen das Interesse des Betroffenen an der Geheimhaltung das öffentliche Interesse an der Erteilung der Auskunft offenkundig überwiegt. Die Beauftragten haben einen vom Verband ausgestellten Ausweis mit sich zu führen und diesen auf Verlangen den Grundstückseigentümern oder sonstigen Berechtigten vorzuweisen.
 (2) Die den Beauftragten des Verbandes dabei bekanntgewordenen persönlichen, betrieblichen oder gesellschaftlichen Verhältnisse unterliegen der Amtsverschwiegenheit.
 (3) Erfordert die Projektierung oder Ausführung von Abfallbehandlungsanlagen Vorarbeiten (z. B. Bohrungen, Messungen, Materialentnahmen) auf fremdem Grund und will der Grundstückseigentümer deren Vornahme nicht gestatten, so kann ihn die Behörde zur Duldung verpflichten. § 36 Abs. 2 gilt sinngemäß.
 
@@ -495,9 +511,12 @@ Die nach diesem Gesetz an Eigentümer von Grundstücken oder Baulichkeiten erlas
 
 **§ 41**
 **Ablagerungsverbot, Beseitigung von widerrechtlichen Ablagerungen, Sanierung von Altlasten**
-(1) Es ist verboten, Landschaftsteile - wie Wiesen, Felder, Gewässer, Uferböschungen, Rastplätze, Wege aller Art, Schottergruben und Steinbrüche - durch Ablagern oder Wegwerfen von Abfall zu verunstalten oder zu verunreinigen.
+(1) Das Ablagern von Abfällen ist verboten:
+- 1. unzulässigerweise auf Landschaftsteilen, wie Wiesen, Feldern, Gewässern, Uferböschungen, Rastplätzen, Wegen aller Art, Schottergruben und Steinbrüchen,
+- 2. außerhalb der hiefür zulässigerweise vorgesehenen Anlagen,
+- 3. außerhalb von zur Sammlung oder Verwertung zulässigerweise vorgesehenen Orten oder Behältern.
 (2) Wenn jemand widerrechtlich Abfall ablagert, hat die Gemeinde seine Identität festzustellen und ihm aufzutragen, den Abfall auf seine Kosten zu entfernen. Wenn sie seine Identität nicht feststellen kann, hat sie die Abfallentfernung dem Liegenschaftseigentümer, auf dessen Grundstück Abfall widerrechtlich zurückgelassen wurde, aufzutragen, allerdings nur dann, wenn er der Ablagerung zugestimmt oder sie freiwillig geduldet hat und ihm zumutbare Abwehrmaßnahmen unterlassen hat; dies gilt auch für Rechtsnachfolger des Liegenschaftseigentümers, wenn sie von der Ablagerung Kenntnis hatten oder bei gehöriger Aufmerksamkeit Kenntnis haben mußten. Kann weder ein Verursacher festgestellt, noch dem Liegenschaftseigentümer eine Zustimmung bzw. ein Verschulden nachgewiesen werden, so hat die Gemeinde, in deren Gebiet die Ablagerung erfolgte, für die Beseitigung des Abfalls auf ihre Kosten, unbeschadet des Anspruchs auf Kostenersatz gegen den Verursacher, zu sorgen.
-(3) Ist die Gemeinde zur Sicherung oder Sanierung von Altlasten nach dem Altlastensanierungsgesetz, BGBl. Nr. 299/1989, zuletzt geändert durch das Bundesgesetz BGBl. Nr. 185/1993, bzw. zur Herstellung des gesetzmäßigen Zustandes gemäß dem Wasserrechtsgesetz, BGBl. Nr. 216/1959, in der Fassung BGBl. Nr. 185/1993, verpflichtet, kann sie den Verband beauftragen, die erforderlichen Maßnahmen gegen Kostenersatz durchzuführen. Der Verband ist zur Übernahme dieses Auftrages verpflichtet, wenn die Finanzierung der einzelnen Maßnahmen gesichert ist.
+(3) Ist die Gemeinde zur Sicherung oder Sanierung von Altlasten nach dem Altlastensanierungsgesetz, BGBl. Nr. 299/1989, zuletzt geändert durch das Bundesgesetz BGBl. I Nr. 151/1998 bzw. zur Herstellung des gesetzmäßigen Zustandes gemäß dem Wasserrechtsgesetz, BGBl. Nr. 215/1959, in der Fassung BGBl. I Nr. 155/1999, verpflichtet, kann sie den Verband beauftragen, die erforderlichen Maßnahmen gegen Kostenersatz durchzuführen. Der Verband ist zur Übernahme des Auftrages verpflichtet, wenn die Finanzierung der einzelnen Maßnahmen gesichert ist.
 
 ## § 42
 <!-- {"label":"§ 42","id":"LBG12004981","since":"1994-01-01"} -->
@@ -709,7 +728,7 @@ Der Verband unterliegt, soweit er Angelegenheiten des eigenen Wirkungsbereiches 
 
 **§ 64**
 **Höhe der Beiträge, Tarifverordnung**
-(1) Die Höhe der Beiträge ist vom Verband nach Anhörung der Kammer für Arbeiter und Angestellte für das Burgenland, der Kammer der gewerblichen Wirtschaft für das Burgenland, der Burgenländischen Landwirtschaftskammer und des Österreichischen Gewerkschaftsbundes - Landesexekutive Burgenland in Orientierung an den Grundsätzen der Abfallvermeidung und -verwertung in einer Tarifverordnung festzusetzen. Für nach Art und Umfang gleichartiger Leistungen oder Teilleistungen sind dem Solidaritätsprinzip entsprechend landesweit einheitliche Tarife festzusetzen.
+(1) Die Höhe der Beiträge ist vom Verband nach Anhörung der Kammer für Arbeiter und Angestellte für das Burgenland, der Wirtschaftskammer Burgenland, der Burgenländischen Landwirtschaftskammer und des Österreichischen Gewerkschaftsbundes - Landesexekutive Burgenland in Orientierung an den Grundsätzen der Abfallvermeidung und -verwertung in einer Tarifverordnung festzusetzen. Für nach Art und Umfang gleichartiger Leistungen oder Teilleistungen sind dem Solidaritätsprinzip entsprechend landesweit einheitliche Tarife festzusetzen.
 (2) Die Beiträge bestehen aus einem Grundbeitrag zu den Aufwendungen des Verbandes für die Bereitstellung der Einrichtungen zur Abfallsammlung, -beförderung und -behandlung und den nicht direkt verursachergerecht zuordenbaren Aufwendungen sowie aus einem Entsorgungsbeitrag zu den Aufwendungen des Verbandes für die Sammlung, Beförderung und Behandlung des Abfalls.
 (3) Die Höhe der Beiträge ist nach der Anzahl der für ein Grundstück verwendeten Abfallbehälter, nach dem Behältervolumen, nach der Anzahl der Entleerungen oder nach Art, Gewicht oder Menge der zu behandelnden Abfälle so festzulegen, daß der mutmaßliche Jahresertrag das jährliche Erfordernis für Maßnahmen zur Abfallvermeidung und Abfallverwertung einschließlich notwendiger Abfallberatung und Öffentlichkeitsarbeit sowie für die Errichtung, die Bereitstellung, die Erhaltung, den Betrieb und die Auflassung der vom Verband oder in seinem Auftrag betriebenen Einrichtungen zur Abfallsammlung und -behandlung (§ 2 Abs. 9 und 10) einschließlich der Zinsen für Fremdkapital, der kalkulatorischen Zinsen auf das Eigenkapital sowie der Bildung der nach kaufmännischer Sorgfaltspflicht erforderlichen Rückstellungen sowie der durch Rückstellungsdotierung nicht abgedeckten kalkulatorischen Wagnisse nicht übersteigt. Bei der Kostenermittlung ist der betriebswirtschaftliche Kostenbegriff zugrundezulegen.
 (4) Im Sinne der Ziele und Grundsätze gemäß § 4 sollen bei der Beitragsbemessung Anreize zur Vermeidung oder Verwertung von Abfällen geschaffen werden.
@@ -731,10 +750,10 @@ Der Verband unterliegt, soweit er Angelegenheiten des eigenen Wirkungsbereiches 
 <!-- {"label":"§ 66","id":"LBG40000616","since":"2000-07-01","amended_by":"LGBl. Nr. 40/2000"} -->
 
 **IX. Abschnitt**
-**Abfallbehandlungsabgabe, Eigener Wirkungsbereich und Auskunftspflicht**
+**Gebühren und Entgelte für die Benützung der Abfallsammelstelle und der Abfallbehandlungsanlage, eigener Wirkungsbereich, Auskunftspflicht**
 **§ 66**
-**Abfallbehandlungsabgabe**
-Für die Benützung von Gemeindeeinrichtungen gemäß §§ 20 und 37 werden die Gemeinden gemäß § 8 Abs. 5 Finanz-Verfassungsgesetz 1948 zur Erhebung einer Abfallbehandlungsabgabe ermächtigt.
+**Gebühren und Entgelte für die Benützung der Abfallsammelstelle und der Abfallbehandlungsanlage**
+Für die Benützung von Gemeindeeinrichtungen gemäß §§ 20 und 37 können die Gemeinden ein (privatrechtliches) Entgelt einheben oder Gebühren auf Grund der gemäß § 7 Abs. 5 des Finanz-Verfassungsgesetzes 1948 erteilten bundesgesetzlichen Ermächtigung ausschreiben. Das Entgelt darf jenes Ausmaß nicht übersteigen, welches bundesgesetzlich als Höchstgrenze für die Bemessung der Gebühr gilt.
 
 ## § 67
 <!-- {"label":"§ 67","id":"LBG12005006","since":"1994-01-01"} -->
@@ -765,12 +784,12 @@ Die Gemeinden haben dem Verband für die Feststellung der Beitragspflicht nach d
 - 2. mit einer Geldstrafe von S 1.000,-- bis S 100.000,--, wer
   - a) betriebliche Abfälle nicht entsprechend einem Bescheid der Bezirksverwaltungsbehörde gemäß § 21 Abs. 2 oder entgegen einer Verordnung der Landesregierung gemäß § 21 Abs. 3 erfaßt oder behandelt;
   - b) entgegen § 21 Abs. 2 den vorgeschriebenen Nachweis nicht erbringt;
-  - c) eine Anzeige gemäß § 23 Abs. 1 nicht oder nicht rechtzeitig erstattet;
+  - c) eine Anzeige gemäß § 23 Abs. 1 oder gemäß § 37 Abs. 4 nicht oder nicht rechtzeitig erstattet oder die Tätigkeit vor Kenntnisnahme (§ 23 Abs. 1), vor Ablauf der Frist oder vor einer Feststellung, dass das Vorhaben nicht untersagt wird (§ 37 Abs. 5) oder trotz Untersagung durch die Behörde aufnimmt,
   - d) entgegen § 23 Abs. 2 Abfälle einer diesem Gesetz widersprechenden Behandlung zuführt;
   - e) entgegen § 29 Abs. 10 eine Abfallbehandlungsanlage ohne Vorliegen einer Betriebsordnung betreibt;
   - f) gegen die sich aus § 32 ergebenden Verpflichtung, die Anlage in einem der Bewilligung entsprechenden Zustand zu erhalten, verstößt;
   - g) die gemäß § 33 oder § 34 vorgeschriebenen Auflagen nicht einhält;
-  - h) entgegen § 41 Abs. 1 Landschaftsteile durch Ablagern oder Wegwerfen von Abfall verunstaltet oder verunreinigt;
+  - h) entgegen § 41 Abs. 1 Abfälle ablagert;
   - i) entgegen § 69 Abs. 3 einem Auftrag zur Wiederherstellung des gesetzmäßigen Zustandes nicht nachkommt;
 - 3. mit einer Geldstrafe von S 500,-- bis S 50.000,--, wer
   - a) einer nach § 6 Abs. 1 erlassenen Verordnung über die getrennte Erfassung und Behandlung von bestimmten Abfallarten zuwiderhandelt;
@@ -778,8 +797,9 @@ Die Gemeinden haben dem Verband für die Feststellung der Beitragspflicht nach d
   - c) entgegen § 15 ungeeignete Müllsammelgefäße verwenden oder den Vorschriften über die Reinigung der Müllsammelgefäße zuwiderhandelt;
   - d) auf eine andere als in § 17 Abs. 1 oder Abs. 5 festgelegte Weise Müllsammelgefäße bereitstellt;
   - e) entgegen § 19 Abfallbehälter befüllt, entleert, umleert, durchsucht, Haushaltsmüll in Müllsammelgefäße einstampft, andere Abfälle als Haushaltsmüll einbringt oder Abfallbehälter mutwillig beschädigt, vom jeweiligen Standplatz grundlos entfernt oder deren Beschaffenheit ändert;
-  - f) Abfälle, die außerhalb des Pflichtbereiches anfallen, entgegen § 25 sammelt, abführt oder behandelt;
-  - g) entgegen § 38 den Zutritt nicht gewährt oder die erforderlichen Auskünfte nicht erteilt oder die erforderlichen Vorarbeiten nicht vornehmen läßt.
+  - f) entgegen § 20 Abs. 2 den auf seinem Grundstück anfallenden Sperrmüll nicht in der Abfallsammelstelle jener Gemeinde abliefert, in deren Gemeindegebiet das Grundstück liegt;
+  - g) Abfälle, die außerhalb des Pflichtbereiches anfallen, entgegen § 25 sammelt, abführt oder behandelt;
+  - h) entgegen § 38 den Zutritt nicht gewährt oder die erforderlichen Auskünfte nicht erteilt oder die erforderlichen Vorarbeiten nicht vornehmen läßt.
 (2) Die Strafgelder fließen der Gemeinde, in deren Gebiet die Verwaltungsübertretung begangen wurde, zu.
 (3) Unabhängig von einer Bestrafung, einer Schadenersatzpflicht oder einer sonstigen Geldleistungsverpflichtung, ist demjenigen, der die Bestimmungen dieses Gesetzes, ausgenommen § 37 Abs. 1, übertreten hat, von der Bezirksverwaltungsbehörde aufzutragen, den gesetzmäßigen Zustand innerhalb einer angemessenen Frist wiederherzustellen. Bei Gefahr im Verzug hat dies die Behörde unmittelbar anzuordnen und gegen Ersatz der Kosten durch den Verpflichteten nötigenfalls unverzüglich durchführen zu lassen.
 
