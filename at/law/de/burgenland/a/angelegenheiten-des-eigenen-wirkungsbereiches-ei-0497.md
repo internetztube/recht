@@ -13,7 +13,7 @@ language_status: "official"
 # Angelegenheiten des eigenen Wirkungsbereiches einiger Gemeinden aus dem Bereich der örtlichen Baupolizei
 
 ## Art. 1
-<!-- {"label":"Art. 1","id":"LBG40006571","since":"1999-04-14"} -->
+<!-- {"label":"Art. 1","id":"LBG40006631","since":"1999-12-16","amended_by":"LGBl. Nr. 66/1999"} -->
 
 - 1. In jenen Fällen, in denen nach der Gewerbeordnung die gewerbebehördliche Genehmigung der Betriebsanlage erforderlich ist: Feststellung in Zweifelfällen, ob ein geringfügiges Bauvorhaben vorliegt oder ein Bauverfahren durchzuführen ist, Baufreigabe durch Anbringung eines Freigabevermerks, Erteilung von Baubewilligungen und Mitteilung eines beabsichtigten Abbruchs eines Gebäudes sowie Abbruchbewilligung. Die Übertragung bezieht sich auf den gesamten Bau, wenn auch nur ein Teil des Baues der gewerbebehördlichen Genehmigung unterliegt;
 - 2. für Bauten in Grünflächen (§ 16 des Burgenländischen Raumplanungsgesetzes): Feststellung in Zweifelsfällen, ob ein geringfügiges Bauvorhaben vorliegt oder ein Bauverfahren durchzuführen ist, Baufreigabe durch Anbringung eines Freigabevermerks, Erteilung von Baubewilligungen und Mitteilung eines beabsichtigten Abbruchs eines Gebäudes sowie Abbruchbewilligung;
@@ -27,6 +27,6 @@ Königsdorf
 - 3. Bezirkshauptmannschaft Eisenstadt-Umgebung:
 Neufeld an der Leitha
 - 4. Bezirkshauptmannschaft Oberwart:
-Rechnitz
+Rechnitz; die Übertragung der Bauagenden bezieht sich jedoch nicht auf die Z 2
 - 5. Bezirkshauptmannschaft Mattersburg:
 Zemendorf-Stöttera
