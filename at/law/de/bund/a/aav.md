@@ -114,13 +114,6 @@ Lichte Höhe der Arbeitsräume
 § 4. (1) Ständige Arbeitsplätze müssen, sofern nachstehend nicht anderes bestimmt ist, in Räumen eingerichtet sein, deren lichte Höhe mindestens 3 m beträgt. Bei einer Verunreinigung der Luft durch gesundheitsgefährdende Arbeitsstoffe und bei erschwerenden Arbeitsbedingungen, wie erhöhter Wärmeeinwirkung, hat die Behörde eine größere lichte Raumhöhe vorzuschreiben.
 (2) Sofern nur Arbeiten mit geringer körperlicher Beanspruchung durchgeführt werden und Verunreinigungen oder Arbeitsbedingungen nach Abs. 1 nicht vorliegen, dürfen ständige Arbeitsplätze in Räumen mit einer Bodenfläche von weniger als 100 m2 auch eingerichtet sein, wenn deren Höhe mindestens 2,60 m beträgt; unter den gleichen Voraussetzungen dürfen ständige Arbeitsplätze in Räumen mit einer Bodenfläche von 100 bis 500 m2 eingerichtet sein, wenn deren Höhe mindestens 2,80 m beträgt.
 
-## § 5
-<!-- {"label":"§ 5","id":"NOR12100200","since":"1984-01-01"} -->
-
-Lage der Arbeitsräume
-§ 5. (1) Ständige Arbeitsplätze dürfen nur in Räumen eingerichtet sein, deren Fußboden nicht allseits tiefer als 1 m unter dem angrenzenden Gelände liegt, und wenn das Eindringen von Bodenfeuchtigkeit in die Räume verhindert ist.
-(2) Abweichend vom Abs. 1 hat die Behörde auf Antrag die Einrichtung von ständigen Arbeitsplätzen auch in Räumen zuzulassen, deren Fußboden allseits tiefer als 1 m unter dem angrenzenden Gelände liegt, wenn eine solche Lage der Arbeitsräume aus produktionstechnischen oder konstruktiven Gründen erforderlich ist, das Eindringen von Grundwasser und Bodenfeuchtigkeit in die Räume verhindert und eine dem § 13 entsprechende Lüftung vorhanden ist.
-
 ## § 6
 <!-- {"label":"§ 6","id":"NOR12100201","since":"1984-01-01"} -->
 
@@ -1222,10 +1215,10 @@ Außerkrafttreten von Vorschriften
 - 9. die §§ 2 bis 61, 63 bis 79, 87 Abs. 9, 88, 107 Abs. 2 und 3 sowie 108 Abs. 2 bis 9 der Allgemeinen Dienstnehmerschutzverordnung, BGBl. Nr. 265/1951.
 
 ## § 102
-<!-- {"label":"§ 102","id":"NOR12100295","since":"1984-01-01"} -->
+<!-- {"label":"§ 102","id":"NOR12107125","since":"1993-04-01"} -->
 
 Übergangsbestimmungen
-§ 102. (1) In Gebäuden, die vor dem Inkrafttreten dieser Verordnung errichtet wurden, dürfen auf Grund einer bundesgesetzlichen Vorschrift als Arbeitsräume genehmigte Räume als solche auch dann weiterverwendet werden, wenn sie den §§ 4 und 5 dieser Verordnung nicht entsprechen. Dies gilt auch für Arbeitsräume in Gebäuden, die vor dem Inkrafttreten dieser Verordnung errichtet wurden, wenn diese Räume den für sie in Betracht kommenden Vorschriften über den Dienstnehmerschutz entsprochen haben und wenn für die betreffenden Betriebe eine Bewilligung auf Grund einer bundesgesetzlichen Vorschrift nicht erforderlich war.
+§ 102. (1) In Gebäuden, die vor dem Inkrafttreten dieser Verordnung errichtet wurden, dürfen auf Grund einer bundesgesetzlichen Vorschrift als Arbeitsräume genehmigte Räume als solche auch dann weiterverwendet werden, wenn sie § 4 dieser Verordnung nicht entsprechen. Dies gilt auch für Arbeitsräume in Gebäuden, die vor dem Inkrafttreten dieser Verordnung errichtet wurden, wenn diese Räume den für sie in Betracht kommenden Vorschriften über den Dienstnehmerschutz entsprochen haben und wenn für die betreffenden Betriebe eine Bewilligung auf Grund einer bundesgesetzlichen Vorschrift nicht erforderlich war.
 (2) Abs. 1 ist sinngemäß auf die §§ 21 Abs. 1, 3 und 4 sowie 26 Abs. 1 bis 4, 7, 11 und 12 betreffend Ausgänge, Stiegen und Gänge anzuwenden.
 (3) Die in den Abs. 1 und 2 nicht angeführten Bestimmungen des II. Hauptstückes dieser Verordnung finden auf bestehende Betriebe, die im Zeitpunkt des Inkrafttretens dieser Verordnung den für sie in Betracht kommenden Vorschriften über den Dienstnehmerschutz entsprochen haben nur insofern Anwendung, als die dadurch bedingten Änderungen ohne wesentliche Beeinträchtigung des Betriebes durchführbar sind, es sei denn, daß es sich um Beseitigung von das Leben, die Gesundheit oder die Sittlichkeit der Arbeitnehmer offenbar gefährdenden Mißständen handelt oder daß die gestellten Anforderungen ohne unverhältnismäßigen Kostenaufwand und ohne größere Betriebsstörung durchführbar sind. Dies gilt auch bei einem Wechsel in der Person des Arbeitgebers.
 (4) Auf bestehende Betriebe, für die auf Grund einer bundesgesetzlichen Vorschrift eine Bewilligung erteilt wurde, finden die im Abs. 3 angeführten Bestimmungen dieser Verordnung insofern Anwendung, als die dadurch bedingten Änderungen ohne wesentliche Beeinträchtigung der durch den Bewilligungsbescheid erworbenen Rechte durchführbar sind, es sei denn, daß es sich um Beseitigung von das Leben, die Gesundheit oder die Sittlichkeit der Arbeitnehmer offenbar gefährdenden Mißständen handelt oder daß die gestellten Anforderungen ohne unverhältnismäßigen Kostenaufwand und ohne größere Betriebsstörung durchführbar sind. Das gleiche gilt für sonstige Betriebe, insoweit für diese aus Gründen des Dienstnehmerschutzes von der Behörde bestimmte Anordnungen getroffen worden sind.
