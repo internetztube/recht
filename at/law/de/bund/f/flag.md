@@ -61,7 +61,7 @@ Ein Kind gilt bei beiden Elternteilen als haushaltszugehörig, wenn diese einen 
 <!-- {"label":"§ 3","id":"NOR40059683","since":"2004-05-01","amended_by":"BGBl. I Nr. 142/2004"} -->
 
 § 3. (1) Personen, die nicht österreichische Staatsbürger sind, haben nur dann Anspruch auf Familienbeihilfe, wenn sie im Bundesgebiet bei einem Dienstgeber beschäftigt sind und aus dieser Beschäftigung Einkünfte aus nichtselbständiger Arbeit oder zufolge einer solchen Beschäftigung Bezüge aus der gesetzlichen Krankenversicherung im Bundesgebiet beziehen; kein Anspruch besteht jedoch, wenn die Beschäftigung nicht länger als drei Monate dauert. Kein Anspruch besteht außerdem, wenn die Beschäftigung gegen bestehende Vorschriften über die Beschäftigung ausländischer Arbeitnehmer verstößt.
-(2) Abs. 1 gilt nicht für Personen, die sich seit mindestens sechzig Kalendermonaten ständig im Bundesgebiet aufhalten, sowie für Staatenlose und für Flüchtlinge im Sinne des Art. 1 des Abkommens über die Rechtsstellung der Flüchtlinge vom 28. Juli 1951, BGBl. Nr. 55/1955, und des Protokolls über die Rechtsstellung der Flüchtlinge, BGBl. Nr. 78/1974.
+(2) Abs. 1 gilt nicht für Personen, die sich seit mindestens sechzig Kalendermonaten ständig im Bundesgebiet aufhalten, sowie für Staatenlose und Personen, denen Asyl nach dem Asylgesetz 1997 gewährt wurde.
 (3) Ist der Elternteil, der den Haushalt überwiegend führt (§ 2a Abs. 1), nicht österreichischer Staatsbürger, genügt für dessen Anspruch auf Familienbeihilfe, wenn der andere Elternteil österreichischer Staatsbürger ist oder die Voraussetzungen nach Abs. 1 oder 2 erfüllt.
 
 ## § 4
@@ -513,7 +513,7 @@ bezieht.
 **Familienhärteausgleich**
 § 38a. (1) Der Bundesminister für Umwelt, Jugend und Familie kann Familien sowie werdenden Müttern, die durch ein besonderes Ereignis unverschuldet in Not geraten sind, finanzielle Zuwendungen zur Milderung oder Beseitigung der Notsituation gewähren.
 (2) Als Familien sind Eltern (Großeltern, Adoptiveltern, Pflegeeltern) oder Elternteile mit Kindern zu verstehen, für die ihnen Familienbeihilfe gewährt wird. Leben beide Elternteile mit den Kindern im gemeinsamen Haushalt, kann die Zuwendung ihnen gemeinsam gewährt werden. Zuwendungen können auch Kindern gewährt werden, die für sich selbst Anspruch auf Familienbeihilfe haben.
-(3) Empfänger von Zuwendungen können nur österreichische Staatsbürger, Staatenlose mit ausschließlichem Wohnsitz im Bundesgebiet und Flüchtlinge im Sinne des Art. 1 des Abkommens über die Rechtsstellung der Flüchtlinge vom 28. Juli 1951, BGBl. Nr. 55/1955, und des Protokolls über die Rechtsstellung der Flüchtlinge, BGBl. Nr. 78/1974, die voraussichtlich im Bundesgebiet bleiben werden, sein.
+(3) Empfänger von Zuwendungen können nur österreichische Staatsbürger, Staatenlose mit ausschließlichem Wohnsitz im Bundesgebiet und Personen, denen Asyl nach dem Asylgesetz 1997 gewährt wurde, sein.
 (4) Auf die Gewährung von Zuwendungen besteht kein Rechtsanspruch.
 
 ## § 38b
