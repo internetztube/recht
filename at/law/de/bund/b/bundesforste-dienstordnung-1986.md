@@ -194,6 +194,11 @@ darf eine erwerbsmäßige Nebenbeschäftigung nur ausüben, wenn und insoweit di
 **Meldepflicht**
 § 18a. Der Bedienstete hat der Generaldirektion den Besitz eines Bescheides nach § 14 Abs. 1 oder 2 des Behinderteneinstellungsgesetzes, BGBl. Nr. 22/1970, und einer Bescheinigung des Pensionsversicherungsträgers über die vorläufige Krankenversicherung nach § 10 Abs. 7 des Allgemeinen Sozialversicherungsgesetzes (ASVG), BGBl. Nr. 189/1955, zu melden.
 
+## § 18b
+<!-- {"label":"§ 18b","id":"NOR12112012","since":"1996-08-01"} -->
+
+§ 18b. Ist eine Dienstverhinderung des Bediensteten ganz oder teilweise auf das Einwirken Dritter zurückzuführen, hat der Bedienstete dies unverzüglich der Generaldirektion zu melden. Auf Verlangen der Generaldirektion hat er sämtliche für die Geltendmachung von Ersatzansprüchen erforderlichen Daten und Beweismittel bekanntzugeben.
+
 ## § 19
 <!-- {"label":"§ 19","id":"NOR12102089","since":"1986-06-12"} -->
 
@@ -662,9 +667,9 @@ im § 120 Abs. 1 des Gehaltsgesetzes 1956 vorgesehene Betrag.
 (2) Konnte ein Bediensteter wegen einer solchen abändernden Verfügung den Erholungsurlaub nicht zum festgesetzten Tag antreten oder ist der Bedienstete aus dem Urlaub zurückberufen worden, sind ihm die hiedurch entstandenen unvermeidlichen Mehrauslagen zu ersetzen, soweit sie nicht gemäß § 15 der Reisegebührenvorschrift 1955, BGBl. Nr. 133, zu ersetzen sind. Die Ersatzpflicht umfaßt auch die entstandenen unvermeidlichen Mehrauslagen für die mit ihm im gemeinsamen Haushalt lebenden nahen Angehörigen im Sinne des § 57 Abs. 2, wenn ihnen ein Urlaubsantritt oder eine Fortsetzung des Urlaubes ohne den Bediensteten nicht zumutbar ist.
 
 ## § 52
-<!-- {"label":"§ 52","id":"NOR12108350","since":"1994-01-01","amended_by":"BGBl. Nr. 16/1994"} -->
+<!-- {"label":"§ 52","id":"NOR12112013","since":"1996-08-01"} -->
 
-Entschädigung für den Erholungsurlaub
+**Entschädigung für den Erholungsurlaub**
 § 52. (1) Der Bedienstete hat Anspruch auf eine Entschädigung, wenn das Dienstverhältnis nach dem Entstehen des Urlaubsanspruches, jedoch vor Verbrauch des Erholungsurlaubes endet (Urlaubsentschädigung).
 (2) Die Urlaubsentschädigung gebührt in der Höhe jenes Teiles des Monatsbezuges, der dem Bediensteten während des Erholungsurlaubes zugekommen wäre, wenn er diesen in dem Kalenderjahr verbraucht hätte, in dem der Urlaubsanspruch entstanden ist.
 (3) Endet das Dienstverhältnis nach dem Entstehen des Urlaubsanspruches, jedoch vor Verbrauch des Erholungsurlaubes während einer Teilzeitbeschäftigung gemäß § 15c MSchG oder § 8 EKUG durch
@@ -673,12 +678,13 @@ Entschädigung für den Erholungsurlaub
 - 3. Kündigung durch den Dienstgeber oder
 - 4. einvernehmliche Auflösung,
 so ist der Berechnung der Urlaubsentschädigung jenes Beschäftigungsausmaß zugrunde zu legen, das in dem Urlaubsjahr, in dem der zu entschädigende Urlaubsanspruch entstanden ist, für den Bediensteten überwiegend maßgebend war.
-(4) Ein Anspruch auf Urlaubsentschädigung besteht nicht, wenn der Bedienstete
-- 1. in ein öffentlich-rechtliches Dienstverhältnis zum Bund übernommen wird,
-- 2. ohne wichtigen Grund vorzeitig austritt,
-- 3. aus seinem Verschulden entlassen wird oder
-- 4. wenn das Dienstverhältnis in den ersten sechs Monaten des Kalenderjahres durch einverständliche Lösung, Zeitablauf oder Kündigung seitens des Bediensteten endet.
-(5) Ein Anspruch auf Urlaubsentschädigung besteht ferner nicht, wenn das Dienstverhältnis noch nicht ein Jahr gedauert hat und durch Kündigung durch den Bediensteten endet.
+(4) Ein Anspruch auf Urlaubsentschädigung besteht nicht, wenn
+- 1. der Bedienstete in ein öffentlich-rechtliches Dienstverhältnis zum Bund übernommen wird,
+- 2. der Bedienstete ohne wichtigen Grund vorzeitig austritt,
+- 3. der Bedienstete aus seinem Verschulden entlassen wird,
+- 4. das Dienstverhältnis in den ersten sechs Monaten seiner Dauer durch einverständliche Lösung oder Zeitablauf endet oder
+- 5. das Dienstverhältnis im ersten Jahr seiner Dauer durch Kündigung seitens des Bediensteten endet.
+(5) Ein Anspruch auf Urlaubsentschädigung aus einem im laufenden Kalenderjahr entstandenen Erholungsurlaub besteht nicht, wenn das Dienstverhältnis in den ersten sechs Monaten des Kalenderjahres durch einverständliche Lösung, Zeitablauf oder Kündigung seitens des Bediensteten endet.
 
 ## § 53
 <!-- {"label":"§ 53","id":"NOR12102123","since":"1986-06-12"} -->
@@ -1093,9 +1099,9 @@ hat, innerhalb von sechs Monaten nach Beendigung dieses Dienstverhältnisses in 
 (BGBl. Nr. 426/1985, Art. IV Z 6)
 
 ## § 81
-<!-- {"label":"§ 81","id":"NOR12110493","since":"1995-05-01","amended_by":"BGBl. Nr. 297/1995"} -->
+<!-- {"label":"§ 81","id":"NOR12112017","since":"1996-08-01"} -->
 
-Beitrag
+**Beitrag**
 § 81. (1) Der Bedienstete hat vom Tage des Dienstantrittes, frühestens jedoch vom Tage der Vollendung des 18. Lebensjahres an, neben seinem Beitrag zur gesetzlichen Pensionsversicherung einen zusätzlichen Beitrag sowie einen Beitrag von jeder Sonderzahlung zu entrichten. Hat der Bedienstete auf Grund eines Verzichtes keine Anwartschaft auf Leistungen nach diesem Abschnitt, so hat er keine Beiträge zu leisten.
 (2) Die Beitragsgrundlage bildet das Gehalt zuzüglich Dienstalterszulage, Verwendungszulage mit allfälligem Zuschlag, Dienstzulage, Leistungszulage, Ergänzungszulage, Teuerungszulage und allfällige im Sinne des Nebengebührenzulagengesetzes anspruchsbegründende Nebengebühren.
 (3) Der monatliche Beitrag beträgt
@@ -1110,6 +1116,7 @@ Der Beitrag von der Sonderzahlung beträgt die Hälfte des sich unter Außeracht
 - 3. Präsenz- oder Zivildienstes
 keinen Anspruch auf Bezüge hat, ist kein Beitrag zu entrichten.
 (7) Rechtmäßig entrichtete Beiträge sind nicht zurückzuzahlen.
+(8) Die Zeit einer Außerdienststellung nach § 29f des Vertragsbedienstetengesetzes 1948 in Verbindung mit § 17 Abs. 3 oder § 19 BDG 1979 ist für die Bemessung des Zuschusses nicht anrechenbar, es sei denn, der Bedienstete verpflichtet sich zur Zahlung des Beitrages von den entfallenen Bezügen. Im Falle einer solchen Verpflichtung beträgt der Beitrag abweichend vom Abs. 3 jedenfalls 11,75%.
 
 ## § 82
 <!-- {"label":"§ 82","id":"NOR12102152","since":"1986-06-12"} -->
@@ -1357,9 +1364,9 @@ I Schilling
 (2) Hat ein Bediensteter eine Abfertigung gemäß § 67 Abs. 3 Z 1 in der vom 1. Jänner 1990 bis zum 30. Juni 1990 geltenden Fassung in Anspruch genommen, so ist in diesem Fall § 67 Abs. 7 in der vom 1. Jänner 1990 bis zum 30. Juni 1990 geltenden Fassung weiterhin anzuwenden.
 
 ## § 101
-<!-- {"label":"§ 101","id":"NOR12111491","since":"1996-05-01","amended_by":"BGBl. Nr. 201/1996"} -->
+<!-- {"label":"§ 101","id":"NOR12112018","since":"1996-08-01"} -->
 
-Inkrafttreten von Änderungen dieses Bundesgesetzes
+**Inkrafttreten von Änderungen dieses Bundesgesetzes**
 § 101. (1) § 21 Abs. 2, § 24 Abs. 2, § 25 Abs. 4, § 28 Abs. 12, § 29 Abs. 2, § 29a, § 51 Abs. 2, die §§ 57 und 57a samt Überschriften und § 93a in der Fassung des Bundesgesetzes BGBl. Nr. 873/1992 treten mit 1. Jänner 1993 in Kraft.
 (2) § 5 und § 70 Abs. 1 bis 4 in der Fassung des Bundesgesetzes BGBl. Nr. 256/1993 treten mit 1. Juli 1993 in Kraft.
 (3) Es treten in Kraft:
@@ -1383,6 +1390,11 @@ Inkrafttreten von Änderungen dieses Bundesgesetzes
 - 2. § 75 Abs. 1 und 2 in der Fassung des Art. XII Z 2 lit. b des Bundesgesetzes BGBl. Nr. 522/1995 sowie § 94 und Art. XIII Abs. 1 in der Fassung des Bundesgesetzes BGBl. Nr. 522/1995 mit 1. Mai 1995,
 - 3. § 40 Abs. 9 in der Fassung des Bundesgesetzes BGBl. Nr. 522/1995 mit dem auf die Kundmachung des Bundesgesetzes BGBl. Nr. 522/1995 folgenden Tag.
 (12) § 82a in der Fassung des Bundesgesetzes BGBl. Nr. 201/1996 tritt mit 1. Juni 1996 in Kraft.
+(13) In der Fassung des Bundesgesetzes BGBl. Nr. 375/1996 treten in Kraft:
+- 1. § 76 Abs. 7 mit 1. Mai 1996,
+- 2. die Aufhebung der Überschrift des § 82a mit 1. Juni 1996,
+- 3. § 18b und § 52 Abs. 4 und 5 sowie die Aufhebung der Anlage 2 Art. II, III, IV, VI, VII, IX und XIII mit dem auf die Kundmachung des Bundesgesetzes BGBl. Nr. 375/1996 folgenden Tag.
+(13) § 81 Abs. 8 in der Fassung des Bundesgesetzes BGBl. Nr. 392/1996 tritt mit 1. August 1996 in Kraft.
 
 ## § 102
 <!-- {"label":"§ 102","id":"NOR12110502","since":"1995-05-01"} -->
