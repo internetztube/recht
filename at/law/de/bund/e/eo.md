@@ -718,3 +718,10 @@ Die Vollziehung einer bewilligten Verfügung ist, soferne sie nicht wegen eines 
 
 **§. 400.**
 Eine zur Deckung der Kosten oder der Schadenersatzansprüche von der gefährdeten Partei erlegte Sicherheit (§§. 390 und 398) darf ihr erst nach Ablauf von vierzehn Tagen seit Eintritt der Rechtskraft des Beschlusses ausgefolgt werden, durch welchen die einstweilige Verfügung aufgehoben wird.
+
+## Art. 3
+<!-- {"label":"Art. 3","id":"NOR12160153","since":"1922-09-01"} -->
+
+**Artikel III.**
+**(Anm.: Zu § 293 EO, RGBl. Nr. 79/1896.)**
+Soweit noch bestehende Vorschriften gewisse Forderungen der Exekution wegen Geldforderungen ganz entziehen oder nur in bestimmten Grenzen oder unter bestimmten Beschränkungen unterwerfen, finden die Bestimmungen des § 293 EO. in der Fassung des Artikels I, Z 4, dieses Gesetzes Anwendung.
