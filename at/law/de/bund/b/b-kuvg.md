@@ -400,6 +400,16 @@ gemäß BGBl. II Nr. 454/1998 für 1999: 210 S)
 (2) Die Aufrechnung nach Abs. 1 Z. 1 ist nur bis zur Hälfte der zu erbringenden Geldleistung zulässig.
 (3) Ist im Zeitpunkt des Todes des Anspruchsberechtigten eine fällige Geldleistung noch nicht ausgezahlt, ist die Aufrechnung nach Abs. 1 Z. 1 ohne Begrenzung bis zur vollen Höhe der noch nicht ausgezahlten Geldleistung zulässig.
 
+## § 45
+<!-- {"label":"§ 45","id":"NOR12095515","since":"1997-01-01","amended_by":"BGBl. Nr. 414/1996"} -->
+
+**Auszahlung von Leistungen**
+§ 45. (1) Die Renten aus der Unfallversicherung werden monatlich im nachhinein am Ersten des Folgemonats ausgezahlt. Fällt der Auszahlungstermin der genannten Leistungen auf einen Samstag, Sonntag oder einen gesetzlichen Feiertag, so sind diese Leistungen so zeitgerecht anzuweisen, daß sie an dem diesen Tagen vorhergehenden Werktag dem Rentenbezieher zur Verfügung stehen. Die Versicherungsanstalt kann bei der baren Überweisung die Auszahlung auf einen anderen Tag als den Monatsersten vorverlegen. Das Versehrtengeld ist wöchentlich im nachhinein auszuzahlen. Die Satzung kann bestimmen, daß die Auszahlung auch für längere, längstens zwei Wochen betragende Zeiträume im nachhinein vorgenommen wird.
+(2) Einmalige Geldleistungen sind binnen zwei Wochen nach der Feststellung der Anspruchsberechtigung auszuzahlen.
+(3) Alle Rentenzahlungen können auf volle 10 Groschen, alle übrigen Zahlungen auf volle Schilling gerundet werden.
+(4) Auf Verlangen der Versicherungsanstalt haben die Anspruchsberechtigten Lebens- oder Witwen(Witwer)schaftsbestätigungen beizubringen. Solange diese Bestätigungen nicht beigebracht sind, können die Renten zurückgehalten werden.
+(5) Die Renten sind in der Regel über das Postsparkassenamt auszuzahlen. Gebühren für die Zustellung sind von der Versicherungsanstalt zu zahlen. Das gleiche gilt in der Krankenversicherung für die Zustellung der Geldleistungen (der an Stelle von Sachleistungen gewährten Erstattungsbeträge), soweit diese im Wege der Postsparkasse vorgenommen wird.
+
 ## § 48
 <!-- {"label":"§ 48","id":"NOR12095518","since":"1988-01-01","amended_by":"BGBl. Nr. 612/1987"} -->
 
