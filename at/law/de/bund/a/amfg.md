@@ -142,6 +142,11 @@ Durchführung der Arbeitsvermittlung
 - c) Unterlagen über Betriebe.
 (2) Die Dienststellen der Arbeitsmarktverwaltung haben für eine Veröffentlichung gemeldeter freier Arbeitsplätze und Ausbildungsstellen sowie der Arbeitsgesuche zu sorgen, soweit dies zur erfolgreichen Durchführung der Arbeitsvermittlung zweckmäßig und unter Berücksichtigung des damit verbundenen Aufwandes gerechtfertigt erscheint.
 
+## § 14
+<!-- {"label":"§ 14","id":"NOR12095849","since":"1991-12-28"} -->
+
+§ 14. Bei der Arbeitsvermittlung dürfen nur solche Daten erhoben und verarbeitet werden, die in einem unmittelbaren sachlichen Zusammenhang mit der beabsichtigten Besetzung der offenen Stelle oder mit der beabsichtigten beruflichen Verwendung des Arbeitsuchenden stehen. Insbesondere dürfen Daten, welche ausschließlich die persönliche oder religiöse Sphäre betreffen, und Daten über die Mitgliedschaft in Parteien oder Vereinen nicht erfaßt werden. Die Aufnahme einer offenen Stelle und die Vormerkung eines Arbeitsuchenden gelten als Zustimmung zur Weitergabe der Daten an Arbeitsuchende bzw. Arbeitgeber. Bei der Weitergabe der Daten ist auf gerechtfertigte Einschränkungen, insbesondere auf sachlich gebotene Sperrvermerke, Rücksicht zu nehmen. Auf Verlangen sind den Arbeitsuchenden schriftliche Unterlagen über die konkret angebotene Stelle auszuhändigen.
+
 ## § 15
 <!-- {"label":"§ 15","id":"NOR12095850","since":"1969-01-01"} -->
 
@@ -620,6 +625,16 @@ S. 786, sowie alle auf Grund dieser Bestimmungen ergangenen Verordnungen und Ano
 - 6. die Verordnung über die Vermittlung, Anwerbung und Verpflichtung von Arbeitnehmern nach dem Ausland vom 28. Juni 1935, DRGBl. I
 S. 903.
 (2) Die Vorschriften der §§ 198 bis 201 und 300a des Allgemeinen Sozialversicherungsgesetzes, BGBl. Nr. 189/1955, des § 98a des Gewerblichen Selbständigen-Pensionsversicherungsgesetzes, BGBl. Nr. 292/1957, und des § 96 des Bauern-Pensionsversicherungsgesetzes, BGBl. Nr. 28/1970, bleiben unberührt.
+
+## Art. 2
+<!-- {"label":"Art. 2","id":"NOR12161208","since":"1991-12-28"} -->
+
+**Artikel II**
+**(Anm.: aus BGBl. Nr. 685/1991, zu den §§ 17a 17d, BGBl. Nr. 31/1969)**
+(1) §§ 17a bis 17d treten für die Vermittlung von Führungskräften mit 1. Jänner 1992 in Kraft.
+(2) Die Vermittlung von Führungskräften im Sinne des Abs. 1 ist die Vermittlungstätigkeit (§ 9 Abs. 1) in bezug auf offene Stellen, die nach dem Inhalt der Tätigkeit von leitenden Angestellten, denen maßgebender Einfluß auf die Führung des Betriebes zusteht, welche gemäß § 36 Abs. 2 Z 3 des Arbeitsverfassungsgesetzes, BGBl. Nr. 22/1974, nicht als Arbeitnehmer gelten, ausgeübt werden und hinsichtlich derer das angebotene Entgelt zumindest die Höhe der Höchstbeitragsgrundlage in der Pensionsversicherung nach § 45 des Allgemeinen Sozialversicherungsgesetzes erreicht.
+(3) Auf Personen, auf welche § 376 Z 14a der Gewerbeordnung 1973, BGBl. Nr. 50/1974, in der Fassung BGBl. Nr. 686/1991, anzuwenden ist, ist § 17a Abs. 2 Z 4 nicht anzuwenden. Auf Personen, welche am 1. Jänner 1992 bei Inhabern einer solchen Berechtigung beschäftigt sind, ist § 17a Abs. 8 nicht anzuwenden.
+(4) Hinsichtlich der Vermittlung auf andere als die in Abs. 1 bezeichneten offenen Stellen treten die §§ 17a bis 17d mit 1. Juli 1993 in Kraft, sofern spätestens zu diesem Zeitpunkt ein Bundesgesetz über die Ausgliederung der Arbeitsmarktverwaltung aus der Hoheitsverwaltung des Bundes in Kraft tritt.
 
 ## Art. 3
 <!-- {"label":"Art. 3","id":"NOR12161205","since":"1983-02-10"} -->
