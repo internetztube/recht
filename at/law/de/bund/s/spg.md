@@ -1135,7 +1135,7 @@ Sicherheitsbericht
 (3) Zur Erfüllung der Aufgaben nach den Abs. 1 und 2 sind die Sicherheitsbehörden ermächtigt, personenbezogene Daten aus offenen Quellen zu ermitteln. Solche Daten sind nach fünf Jahren zu löschen, es sei denn, daß bereits früher erkennbar ist, daß ermittelte Daten zu weiterer Aufgabenerfüllung nicht benötigt werden.
 
 ## § 94
-<!-- {"label":"§ 94","id":"NOR40027525","since":"2002-01-12","amended_by":"BGBl. I Nr. 22/2002"} -->
+<!-- {"label":"§ 94","id":"NOR40032780","since":"2002-07-17","amended_by":"BGBl. I Nr. 104/2002"} -->
 
 **8. Teil**
 **Schlußbestimmungen**
@@ -1154,6 +1154,7 @@ Sicherheitsbericht
 (12) Die §§ 16 Abs. 1 Z 2 und Abs. 2 Z 1, 17, 21 Abs. 3, 28, 28a, 29 Abs. 1, 35a Abs.1 und Abs. 5, 53 Abs. 1 Z 2a, 54 Abs. 2 bis 4a, 62 Abs. 2 Z 2, 62a sowie 62b in der Fassung des Bundesgesetzes BGBl. I Nr. 85/2000 treten mit 1. Oktober 2000 in Kraft.
 (13) Die §§ 81 Abs. 1, 82 Abs. 1, 83 Abs. 1 und 84 Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 98/2001 treten mit 1. Jänner 2002 in Kraft.
 (14) Die §§ 6 Abs. 1 und 14 Abs. 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 22/2002 treten mit 1. Jänner 2002 in Kraft.
+(15) Die §§ 5 Abs. 5, 10a und 10b, 22 Abs. 1 Z 5, 39 Abs. 4, 51, 53 Abs. 1 bis 3 sowie Abs. 3b und 4, 54a, 54b, 56 Abs. 1, 3 und 4, 57 Abs. 1 und Abs. 3, 58 Abs. 1 Z 6, 59, 62, 62a, 63 Abs. 2, 64 Abs. 1, 65 Abs. 1 und 6, 65a, 67 Abs. 1 und 1a, 70 Abs. 4, 71 Abs. 1, 3 bis 5, 73 Abs. 1 Z 5 und 6, 73 Abs. 4, 75, 79 Abs. 1, 80, 80a, 90 und 96 Abs. 4 in der Fassung des Bundesgesetzes BGBl. I Nr. 104/2002 treten mit 1. Oktober 2002 in Kraft. Die §§ 4 Abs. 3, 14 Abs. 5, 14a, 22 Abs. 1a, 42 Abs. 2 und 3, 42a, 53 Abs. 5 und 96 Abs. 5 in der Fassung des Bundesgesetzes BGBl. I Nr. 104/2002 treten mit 1. Februar 2003 in Kraft. § 62 in der Fassung des Bundesgesetzes BGBl. I Nr. 85/2000 sowie die §§ 63 Abs. 3, 71 Abs. 2, 76 Abs. 5 und 88 Abs. 5 treten mit 1. Oktober 2002 außer Kraft.
 
 ## § 95
 <!-- {"label":"§ 95","id":"NOR12063397","since":"1993-05-01"} -->

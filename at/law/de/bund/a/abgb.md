@@ -7927,12 +7927,13 @@ Insonderheit durch Verzögerung der Zahlung.
 - 3. Mit der Vollziehung des Art. I ist der Bundesminister für Justiz, mit der Vollziehung des Art. II der Bundesminister für Finanzen betraut.
 
 ## Art. 5
-<!-- {"label":"Art. 5","id":"NOR40018135","since":"2001-05-09"} -->
+<!-- {"label":"Art. 5","id":"NOR40032805","since":"2002-07-17"} -->
 
 **Artikel V**
-**Umsetzung**
-**(Anm.: aus BGBl. I Nr. 48/2001, zu JGS Nr. 946/1811)**
-Mit diesem Bundesgesetz wird die Richtlinie 1999/44/EG zu bestimmten Aspekten des Verbrauchsgüterkaufs und der Garantien für Verbrauchsgüter, ABl. Nr. L 171 vom 7. Juli 1999, S 12, umgesetzt.
+**In-Kraft-Treten**
+**(Anm.: aus BGBl. I Nr. 104/2002, zu den §§ 392 – 397, JGS Nr. 946/1811)**
+(1) Art. IV tritt mit 1. Februar 2003 in Kraft.
+(2) Die §§ 392 bis 397 ABGB in der Fassung dieses Bundesgesetzes gelten nicht, wenn der Finder die verlorene oder vergessene Sache vor dem In-Kraft-Treten dieses Bundesgesetzes entdeckt und an sich genommen hat.
 
 ## Art. 6 § 2
 <!-- {"label":"Art. 6 § 2","id":"NOR12160365","since":"1997-04-01"} -->
