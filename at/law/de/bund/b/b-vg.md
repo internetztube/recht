@@ -1663,7 +1663,7 @@ Artikel 150. (1) Der Übergang zu der durch dieses Gesetz eingeführten bundesst
 (2) Gesetze, die erst einer neuen Fassung bundesverfassungsgesetzlicher Bestimmungen entsprechen, dürfen von der Kundmachung des die Änderung bewirkenden Bundesverfassungsgesetzes an erlassen werden. Sie dürfen jedoch nicht vor dem Inkrafttreten der neuen bundesverfassungsgesetzlichen Bestimmungen in Kraft treten, soweit sie nicht lediglich Maßnahmen vorsehen, die für ihre mit dem Inkrafttreten der neuen bundesverfassungsgesetzlichen Bestimmungen beginnende Vollziehung erforderlich sind.
 
 ## Art. 151
-<!-- {"label":"Art. 151","id":"NOR12017380","since":"1997-08-14","amended_by":"BGBl. I Nr. 8/1999"} -->
+<!-- {"label":"Art. 151","id":"NOR12017381","since":"1998-01-15","amended_by":"BGBl. I Nr. 8/1999"} -->
 
 Artikel151. (1) Die Art.78d und 118 Abs.8 in der Fassung des Bundesverfassungsgesetzes BGBl. Nr.565/1991 treten mit 1.Jänner 1992 in Kraft.
 (2) Die Art.10 Abs.1 Z7, 52a, 78a bis 78c, Art.102 Abs.2, die Bezeichnungsänderungen im dritten Hauptstück und in Art.102 in der Fassung des Bundesverfassungsgesetzes BGBl. Nr.565/1991 treten mit 1.Mai 1993 in Kraft.
@@ -1692,6 +1692,7 @@ Artikel151. (1) Die Art.78d und 118 Abs.8 in der Fassung des Bundesverfassungsge
 (15) Art.55 in der Fassung des Bundesverfassungsgesetzes BGBl.I Nr.2/1997 tritt mit 1.Jänner 1997 in Kraft. Zugleich tritt Art.54 außer Kraft.
 (16) Art.147 Abs.2 in der Fassung des Bundesverfassungsgesetzes BGBl.I Nr.64/1997 tritt mit 1.August 1997 in Kraft.
 (17) Art.69 Abs.2 und 3, Art.73 Abs.1, Art.73 Abs.3 sowie Art.148d in der Fassung des Bundesverfassungsgesetzes BGBl.I 87/1997 treten mit 1.September 1997, Art.129, Abschnitt B des sechsten Hauptstückes, Art.131 Abs.3 und die neuen Abschnittsbezeichnungen im sechsten Hauptstück treten mit 1.Jänner 1998 in Kraft.
+(18) Art.9a Abs.4 in der Fassung des Bundesgesetzes BGBl.I Nr.30/1998 tritt mit 1.Jänner 1998 in Kraft.
 --------------------------------------------------------------------
 *1) Die Kundmachung des Vertrages und seines Inkrafttretens wird zu einem späteren Zeitpunkt erfolgen.
 
