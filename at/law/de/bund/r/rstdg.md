@@ -135,6 +135,12 @@ Richteramtsprüfung.
 - 6. die Grundzüge des Verfassungs-, Verwaltungs- und des Finanzrechtes sowie des Dienstrechtes der öffentlich-rechtlichen Bediensteten des Bundes.
 (5) Die mündliche Prüfung ist nicht öffentlich und soll mindestens zwei Stunden dauern. Die gleichzeitige Vornahme der Prüfung ist nur mit zwei Kandidaten zulässig; in diesem Falle soll die Prüfung mindestens drei Stunden dauern.
 
+## § 17
+<!-- {"label":"§ 17","id":"NOR12094569","since":"1978-07-01","amended_by":"BGBl. Nr. 292/1978"} -->
+
+Richteramtspüfungskommission.
+§ 17. Zur Vornahme der Richteramtsprüfung ist vom Bundesministerium für Justiz bei jedem Oberlandesgericht eine Prüfungskommission für die Dauer von jeweils drei Jahren zu bilden und erforderlichenfalls in der Zwischenzeit zu ergänzen. Zu Prüfungskommissären sind der Präsident und der Vizepräsident des Oberlandesgerichtes und eine angemessene Anzahl von Richtern, Staatsanwälten, Rechtsanwälten und, falls sich am Sitze des Oberlandesgerichtes eine Universität befindet, auch ordentliche und außerordentliche Professoren der rechtswissenschaftlichen Fakultät, die für die im § 16 Abs. 4 Z. 1 bis 4 angeführten Fächer ernannt sind und sich zur Vornahme von Richteramtsprüfungen bereit erklären, zu bestellen. Außerdem kann das Bundesministerium für Justiz auch andere geeignete rechtskundige Personen, die sich hiefür bereit erklären, zu Mitgliedern einer oder mehrerer Prüfungskommissionen bestellen.
+
 ## § 18
 <!-- {"label":"§ 18","id":"NOR12094570","since":"1962-05-01"} -->
 
@@ -199,6 +205,39 @@ Gebührenfreiheit der Richteramtsprüfung.
 Beginn des Dienstverhältnisses und Dienstantritt.
 § 28. (1) Das öffentlich-rechtliche Dienstverhältnis zur Republik Österreich beginnt mit dem Tag der Zustellung des Ernennungs(Aufnahme)dekretes, es sei denn, daß in diesem ausdrücklich ein späterer Tag bestimmt ist.
 (2) Der Dienst ist an dem im Dekret bezeichneten Tag und, wenn kein Tag angegeben ist, binnen zwei Wochen nach Zustellung des Dekretes anzutreten. Im Fall eines Verzuges tritt die Aufnahme außer Kraft, wenn das Säumnis nicht binnen einer weiteren Frist von zwei Wochen ausreichend gerechtfertigt wird.
+
+## § 29
+<!-- {"label":"§ 29","id":"NOR12094581","since":"1978-07-01","amended_by":"BGBl. Nr. 292/1978"} -->
+
+Diensteid des Richters.
+§ 29. (1) Der Richter hat bei Antritt seiner ersten Planstelle folgenden Diensteid zu leisten:
+Ich schwöre, daß ich die Verfassung und die Gesetze der Republik Österreich unverbrüchlich beachten und meine ganze Kraft in den Dienst der Republik Österreich stellen werde.
+(2) Für die Abnahme des Diensteides ist zuständig:
+- 1. der Präsident des Oberlandesgerichtes hinsichtlich der ihm unterstellten Richter der Bezirksgerichte, der Gerichtshöfe erster Instanz und des Oberlandesgerichtes;
+- 2. der Präsident des Obersten Gerichtshofes hinsichtlich der Richter dieses Gerichtshofes mit Ausnahme der Vizepräsidenten des Obersten Gerichtshofes;
+- 3. der Bundespräsident hinsichtlich der übrigen Richter.
+
+## § 30
+<!-- {"label":"§ 30","id":"NOR12094582","since":"1978-07-01","amended_by":"BGBl. Nr. 292/1978"} -->
+
+Ausschreibung der Planstellen.
+§ 30. (1) Jede zu besetzende Planstelle ist auszuschreiben, mehrere gleichartige Planstellen können gemeinsam ausgeschrieben werden. Mit der Ausschreibung einer Planstelle kann die Ausschreibung der durch die Besetzung dieser Planstelle allenfalls freiwerdenden Planstelle (Folgeposten) verbunden werden.
+(2) Die Planstellen des Präsidenten und der Vizepräsidenten des Obersten Gerichtshofes und der Präsidenten der Oberlandesgerichte sind vom Bundesministerium für Justiz auszuschreiben. Mit seiner Ermächtigung sind die anderen Planstellen des Obersten Gerichtshofes vom Präsidenten dieses Gerichtshofes, alle übrigen Planstellen vom Präsidenten des Oberlandesgerichtes, in dessen Sprengel die Planstelle zu besetzen ist, auszuschreiben.
+(3) Die Ausschreibung ist mindestens einmal im "Amtsblatt zur Wiener Zeitung" zu veröffentlichen.
+
+## § 31
+<!-- {"label":"§ 31","id":"NOR12094583","since":"1978-07-01","amended_by":"BGBl. Nr. 292/1978"} -->
+
+Bewerbungsgesuche.
+§ 31. (1) Zur Überreichung der Bewerbungsgesuche ist ein Termin zu setzen, der vier Wochen nach der letzten Veröffentlichung der Ausschreibung liegen soll.
+(2) Richter, Staatsanwälte und Richteramtsanwärter haben ihrem Bewerbungsgesuch einen Standesbogen anzuschließen. Andere Bewerber haben die Aufnahmeerfordernisse für die Ernennung zum Richter nachzuweisen.
+(3) Die Bewerbungsgesuche sind im Dienstweg an den Präsidenten des Gerichtshofes zu richten, dessen Personalsenat zur Erstattung des ersten Besetzungsvorschlages zuständig ist. Bewerbungsgesuche um die Planstellen des Präsidenten und der Vizepräsidenten des Obersten Gerichtshofes sind an das Bundesministerium für Justiz zu richten.
+
+## § 35
+<!-- {"label":"§ 35","id":"NOR12094587","since":"1978-07-01","amended_by":"BGBl. Nr. 292/1978"} -->
+
+Hinweis auf ein Angehörigkeitsverhältnis im Bewerbungsgesuch.
+§ 35. Der Bewerber um eine Planstelle hat in seinem Gesuch auf eine die Ernennung hindernde Verwandtschaft, Schwägerschaft oder auf ein solches Ehe- oder Wahlkindschaftsverhältnis hinzuweisen.
 
 ## § 36
 <!-- {"label":"§ 36","id":"NOR12094588","since":"1971-08-01","amended_by":"BGBl. Nr. 283/1971"} -->
@@ -328,6 +367,27 @@ Entwurf und Festsetzung der Dienstbeschreibung.
 (3) Vor der Beschlußfassung über die Dienstbeschreibung der bei den Bezirksgerichten verwendeten Richter ist eine Äußerung des Gerichtsvorstehers einzuholen und der Vorsitzende des Rechtsmittelsenates, erforderlichenfalls durch Beiziehung zur Beratung, anzuhören.
 (4) Ist gegen den Richter wegen eines in den Beurteilungszeitraum fallenden Verhaltens ein Disziplinarverfahren eingeleitet worden (§ 123 Abs. 6), so ist das Dienstbeschreibungsverfahren vor dem Personalsenat bis zur rechtskräftigen Beendigung des Disziplinarverfahrens zu unterbrechen.
 
+## § 54
+<!-- {"label":"§ 54","id":"NOR12094606","since":"1978-07-01","amended_by":"BGBl. Nr. 292/1978"} -->
+
+Gesamtbeurteilung.
+§ 54. (1) Bei der Dienstbeschreibung sind zu berücksichtigen:
+- 1. die fachlichen Kenntnisse, insbesondere der zur Amtsführung notwendigen Vorschriften;
+- 2. die Fähigkeiten und die Auffassung;
+- 3. der Fleiß, die Ausdauer, Gewissenhaftigkeit, Verläßlichkeit, Entschlußkraft und Zielstrebigkeit;
+- 4. die Bewährung im Parteienverkehr und Außendienst;
+- 5. die Ausdrucksfähigkeit (schriftlich und mündlich) in der deutschen Sprache und, sofern es für den Dienst erforderlich ist, die Kenntnis von Fremdsprachen;
+- 6. das Verhalten im Dienst, insbesondere das Benehmen gegenüber Vorgesetzten und Mitarbeitern, sowie das Verhalten außerhalb des Dienstes, sofern Rückwirkungen auf den Dienst eintreten;
+- 7. bei Richtern, die sich auf einer leitenden Planstelle befinden oder deren Berufung auf einen solchen Posten in Frage kommt, die Eignung hiezu;
+- 8. der Erfolg der Verwendung.
+(2) Besondere, für die Dienstbeschreibung entscheidende Umstände sind ausdrücklich anzuführen.
+(3) Die Gesamtbeurteilung hat zu lauten:
+- 1. ausgezeichnet, bei hervorragenden Kenntnissen, Fähigkeiten und Leistungen;
+- 2. sehr gut, bei überdurchschnittlichen Kenntnissen, Fähigkeiten und Leistungen;
+- 3. gut, bei durchschnittlichen Kenntnissen, Fähigkeiten und Leistungen;
+- 4. entsprechend, wenn das zur ordnungsgemäßen Versehung des Dienstes unerläßliche Mindestmaß an Leistung ständig erreicht wird;
+- 5. nicht entsprechend, wenn das zur ordnungsgemäßen Versehung des Dienstes unerläßliche Mindestmaß an Leistung nicht erreicht wird.
+
 ## § 55
 <!-- {"label":"§ 55","id":"NOR12094607","since":"1971-08-01","amended_by":"BGBl. Nr. 283/1971"} -->
 
@@ -409,6 +469,22 @@ Nebenbeschäftigung.
 Anzeige der Verehelichung.
 § 64. Verehelicht sich der Richter, so hat er dies binnen zwei Wochen seiner Dienststelle anzuzeigen.
 
+## § 70
+<!-- {"label":"§ 70","id":"NOR12094628","since":"1978-07-01","amended_by":"BGBl. Nr. 292/1978"} -->
+
+Amtskleid.
+§ 70. (1) Dem Richter ist bei seiner ersten Ernennung ein Amtskleid aus Bundesmitteln beizustellen.
+(2) Wenn durch die Ernennung des Richters auf eine andere Planstelle eine Änderung des Amtskleides erforderlich wird, ist diese von Amts wegen durchzuführen.
+(3) Nach Ablauf der Tragdauer geht das Amtskleid in das Eigentum des Richters über; auf sein Verlangen ist ihm nach Ablauf der Tragdauer ein neues Amtskleid aus Bundesmitteln beizustellen.
+(4) Das Amtskleid besteht aus einem Talar und einem Barett. Es ist in sechs verschiedenen Ausstattungen vorzusehen, und zwar je eine für:
+- 1. den Richter der Gehaltsgruppe I soweit er nicht unter Z. 2 angeführt ist und den Richter des Oberlandesgerichtes;
+- 2. den Präsidenten des Gerichtshofes erster Instanz, den Senatspräsidenten des Oberlandesgerichtes und den Vizepräsidenten des Oberlandesgerichtes;
+- 3. den Präsidenten des Oberlandesgerichtes;
+- 4. den Hofrat des Obersten Gerichtshofes;
+- 5. den Senatspräsidenten des Obersten Gerichtshofes und den Vizepräsidenten des Obersten Gerichtshofes;
+- 6. den Präsidenten des Obersten Gerichtshofes.
+(5) Die näheren Bestimmungen über die Beschaffenheit, das Tragen und die Tragdauer des Amtskleides hat das Bundesministerium für Justiz durch Verordnung zu erlassen.
+
 ## § 71
 <!-- {"label":"§ 71","id":"NOR12094629","since":"1977-01-01","amended_by":"BGBl. Nr. 381/1977"} -->
 
@@ -453,6 +529,16 @@ Urlaubsantrittes
 Dienstleistung bei Bundesministerien.
 § 78. Die Zuteilung des Richters zu einem Bundesministerium oder zu einem unmittelbar einem Bundesministerium angegliederten Amt ist nur zulässig, wenn er während der letzten fünf Jahre mindestens sehr gut qualifiziert war.
 
+## § 84
+<!-- {"label":"§ 84","id":"NOR12094645","since":"1978-07-01","amended_by":"BGBl. Nr. 292/1978"} -->
+
+Versetzung in den zeitlichen Ruhestand von Amts wegen.
+§ 84. (1) Der Richter ist in den zeitlichen Ruhestand zu versetzen, wenn er
+- a) infolge Krankheit länger als ein Jahr vom Dienst abwesend ist oder
+- b) wegen körperlicher oder geistiger Eigenschaften oder Gebrechen dienstunfähig ist,
+sofern nicht die Voraussetzungen für die Versetzung in den dauernden Ruhestand vorliegen.
+(2) Bei Berechnung der einjährigen Dauer einer durch Krankheit verursachten Abwesenheit vom Dienst ist eine dazwischenliegende, im Urlaubsverhältnis zugebrachte Zeit nicht als Unterbrechung anzusehen. Eine dazwischenliegende aktive Dienstleistung ist nur dann als Unterbrechung anzusehen, wenn sie mindestens die halbe Dauer der unmittelbar vorhergegangenen durch Krankheit verursachten Abwesenheit vom Dienst erreicht. In diesem Fall ist das Jahr erst vom Ende dieser Dienstleistung an zu rechnen. Bei einer dazwischenliegenden Dienstleistung von kürzerer Dauer sind bei Berechnung der einjährigen Krankheitsdauer die einzelnen Krankheitszeiten zusammenzurechnen.
+
 ## § 86
 <!-- {"label":"§ 86","id":"NOR12094647","since":"1962-05-01"} -->
 
@@ -488,6 +574,14 @@ dauernden Ruhestand.
 Unterlassung des Ansuchens um Versetzung in den Ruhestand.
 § 92. Hat der Richter binnen einem Monat nach Zustellung der Aufforderung um Versetzung in den Ruhestand nicht angesucht, so hat die Stelle, die die Aufforderung erlassen hat, die Beschlußfassung des Dienstgerichtes zu veranlassen.
 
+## § 93
+<!-- {"label":"§ 93","id":"NOR12094654","since":"1978-07-01","amended_by":"BGBl. Nr. 292/1978"} -->
+
+Besetzung des Dienstgerichtes und Verfahren vor dem Dienstgericht.
+Rechtsmittel.
+§ 93. (1) Auf die Besetzung des Dienstgerichtes und das Verfahren vor dem Dienstgericht bei der unfreiwilligen Versetzung des Richters auf eine andere Planstelle und bei der unfreiwilligen Versetzung in den zeitlichen oder dauernden Ruhestand sowie der Verfügung, Aufhebung oder Ablehnung der Enthebung nach §§ 95, 96 und 98 sind die Vorschriften des 2. Teiles dieses Bundesgesetzes sinngemäß anzuwenden, ausgenommen die Vorschriften der §§ 137 Abs. 2 und 150 bis 156.
+(2) Gegen den auf Versetzung auf eine andere Planstelle oder in den Ruhestand lautenden Beschluß des Oberlandesgerichtes als Dienstgericht können der betroffene Richter und der Oberstaatsanwalt, gegen den auf Ablehnung der Versetzung auf eine andere Planstelle oder in den Ruhestand lautenden Beschluß der Oberstaatsanwalt Beschwerde an den Obersten Gerichtshof als Dienstgericht erheben.
+
 ## § 94
 <!-- {"label":"§ 94","id":"NOR12094655","since":"1962-05-01"} -->
 
@@ -495,6 +589,14 @@ Kurator.
 § 94. (1) Bei Vorliegen von Umständen, die die Vermutung begründen, daß der Richter infolge geistiger Gebrechen unfähig ist, seine Angelegenheiten selbst zu besorgen, hat das Oberlandesgericht (Oberster Gerichtshof) als Dienstgericht von Amts wegen für das Verfahren bei der unfreiwilligen Versetzung dieses Richters in den zeitlichen oder dauernden Ruhestand einen Kurator aus dem Kreise der Richter zu bestellen, wenn der betroffene Richter eines gesetzlichen Vertreters entbehrt.
 (2) Der Kurator hat für den Richter bis zum Eintreten des gesetzlichen Vertreters am gerichtlichen Verfahren teilzunehmen und, wenn nötig, die Bestellung des gesetzlichen Vertreters durch geeignete Anträge zu veranlassen.
 (3) Ein Richter darf seine Bestellung zum Kurator nur aus wichtigen Gründen binnen zwei Wochen ablehnen. Ob ein Grund als wichtig anzusehen ist, entscheidet das Oberlandesgericht (Oberster Gerichtshof) als Dienstgericht. Im übrigen sind auf den Kurator die Vorschriften des § 120 Abs. 3 zweiter Satz und Abs. 4 sinngemäß anzuwenden.
+
+## § 95
+<!-- {"label":"§ 95","id":"NOR12094656","since":"1978-07-01","amended_by":"BGBl. Nr. 292/1978"} -->
+
+Enthebung des Richters vor der unfreiwilligen Versetzung auf eine
+andere Planstelle oder in den Ruhestand.
+§ 95. (1) Das Oberlandesgericht (Oberster Gerichtshof) als Dienstgericht kann sowohl vor als auch nach Einleitung des Verfahrens gemäß §§ 90 ff. nach Anhörung des Oberstaatsanwaltes (Generalprokurators) ohne mündliche Verhandlung die Enthebung des Richters vom Dienst verfügen, wenn dies mit Rücksicht auf die Art seiner körperlichen oder geistigen Eigenschaften oder Gebrechen erforderlich erscheint.
+(2) Die Enthebung vom Dienst hat die rechtliche Wirkung der Außerdienststellung.
 
 ## § 96
 <!-- {"label":"§ 96","id":"NOR12094657","since":"1962-05-01"} -->
@@ -886,6 +988,12 @@ Rechtsmittel gegen den Beschluß über die Suspendierung.
 § 149. (1) Gegen den Beschluß, mit dem das Oberlandesgericht die Suspendierung verfügt hat, kann der Beschuldigte, gegen den Beschluß, mit dem es die Suspendierung abgelehnt oder aufgehoben hat, der Disziplinaranwalt Beschwerde an den Obersten Gerichtshof erheben.
 (2) Die Beschwerde hat keine aufschiebende Wirkung.
 
+## § 150
+<!-- {"label":"§ 150","id":"NOR12094711","since":"1978-07-01"} -->
+
+Minderung der Bezüge für die Dauer der Suspendierung
+§ 150. Durch Beschluß des Disziplinargerichtes können die Bezüge des Richters mit Ausnahme der Haushaltszulage für die Dauer der Suspendierung bis auf zwei Drittel gemindert werden.
+
 ## § 151
 <!-- {"label":"§ 151","id":"NOR12094712","since":"1962-05-01"} -->
 
@@ -1001,6 +1109,15 @@ Zulässigkeit von Rechtsmitteln.
 Fristen.
 § 165. (1) Die gesetzlichen Fristen sind nicht erstreckbar.
 (2) Die Fristen beginnen mit dem der Zustellung folgenden Tag. Der Beginn oder Lauf einer Frist wird durch Sonntage und Feiertage nicht gehemmt. Fällt das Ende einer Frist auf einen Samstag, einen Sonntag, einen Feiertag oder den Karfreitag, so endet die Frist mit dem nächsten Werktag. Die Tage des Postenlaufes werden in die Frist nicht eingerechnet.
+
+## § 166
+<!-- {"label":"§ 166","id":"NOR12094727","since":"1978-07-01","amended_by":"BGBl. Nr. 292/1978"} -->
+
+3. TEIL.
+Übergangs- und Schlußvorschriften.
+§ 166. (1) Die bisher für den Sprengel des Oberlandesgerichtes ernannten Richter (§ 3 Abs. 2 Gerichtsverfassungsnovelle, BGBl. Nr. 422/1921) sind mit Inkrafttreten dieses Bundesgesetzes Richter beim Oberlandesgericht für den Sprengel des Oberlandesgerichtes in der 1. Standesgruppe.
+(2) Die beim Gerichtshof erster Instanz ernannten Richter der
+1. Standesgruppe sind mit Inkrafttreten dieses Bundesgesetzes bis zu ihrer Ernennung auf eine Planstelle anderer Art Richter dieses Gerichtshofes in der 1. Standesgruppe.
 
 ## § 167
 <!-- {"label":"§ 167","id":"NOR12094728","since":"1962-05-01"} -->
