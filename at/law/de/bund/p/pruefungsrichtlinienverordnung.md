@@ -31,6 +31,23 @@ Unabhängigkeit der Prüfer
 § 3. (1) Die Prüfung ist von unabhängigen Prüfern gewissenhaft und unparteiisch unter Wahrung der Verschwiegenheitspflicht vorzunehmen. Bei der Bestellung von Prüfern, die nicht in das Revisionsverzeichnis eingetragen sind, ist die Unabhängigkeit in bezug auf die Prüfungstätigkeit sicherzustellen. Jeder Prüfer haftet der geprüften Bauvereinigung für jede Verletzung der ihm obliegenden Verpflichtungen. Der Prüfer hat selbständig und unabhängig die Ergebnisse der Prüfung in einem Bericht zu erfassen und diesen schriftlich, falls er Dienstnehmer eines Revisionsverbandes ist im Wege des Verbandsvorstandes, zu erstatten.
 (2) Die Prüfer müssen die erforderliche fachliche und persönliche Eignung besitzen.
 
+## § 4
+<!-- {"label":"§ 4","id":"NOR12148729","since":"1995-01-01","amended_by":"BGBl. Nr. 926/1994"} -->
+
+Gegenstand der Prüfung
+§ 4. (1) Die Prüfung hat die gesamte Geschäftsführung der Bauvereinigung zu umfassen; insbesondere sind die wirtschaftlichen Verhältnisse, auch unter Bedachtnahme auf ihre Entwicklung bis zum Zeitpunkt der Prüfung, die Ordnungsmäßigkeit der Geschäftsgebarung und die Einhaltung des örtlichen Geschäftsbereiches und des Geschäftskreises der Bauvereinigung zu prüfen.
+(2) Zur Feststellung der wirtschaftlichen Verhältnisse, der Ordnungsmäßigkeit der Geschäftsgebarung sowie der Einhaltung des örtlichen Geschäftsbereiches und des Geschäftskreises hat die Prüfung die rechtlichen Grundlagen der Bauvereinigung, die Organisation und Wirtschaftlichkeit des Geschäftsbetriebes, die Buchführung, die Jahresabschlüsse und Geschäftsberichte, die wohnungswirtschaftliche Tätigkeit und die wirtschaftliche Lage zu umfassen.
+(3) Bei der Prüfung der rechtlichen Grundlagen sind insbesondere auch die Beachtung der gemeinnützigkeitsrechtlichen Bestimmungen, die Rechtsgeschäfte im Sinne des § 9a Abs. 2 WGG, die Erteilung von Ausnahmegenehmigungen, die Art und der Umfang sonstiger Geschäfte, die geschäftliche Zuverlässigkeit der Verwaltung und die Zulässigkeit von Zahlungen an die Mitglieder (Genossenschafter, Gesellschafter) wie Anteile am vereinbarten Gewinn oder die Rückzahlung von eingezahlten Einlagen, zu prüfen.
+
+## § 5
+<!-- {"label":"§ 5","id":"NOR12148730","since":"1995-01-01","amended_by":"BGBl. Nr. 926/1994"} -->
+
+§ 5. (1) Bei der Feststellung der wirtschaftlichen Verhältnisse ist die Vermögens- und Kapitalslage, die Zahlungsbereitschaft, die Ertragslage und die Wirtschaftlichkeit zu prüfen.
+(2) Grundlage für die Beurteilung der Vermögens- und Kapitalslage ist der Jahresabschluß, wobei als Beurteilungskriterium die Fristigkeit sowohl des Vermögens als auch des Kapitals und deren Gegenüberstellung dient. Im Anschluß daran sind die zum Bilanzstichtag bestehenden Finanzierungsspitzen und weitere wesentliche Faktoren, wie unbebaute Grundstücke, stille Reserven oder schwer verwertbare Objekte zu berücksichtigen.
+(3) Grundlagen für die Beurteilung der Zahlungsbereitschaft sind die geprüfte Bilanz, die daraus entwickelte Stichtagsliquidität, die zugesagten Finanzierungsmittel und die fälligen Zahlungsverpflichtungen.
+(4) Bei der Untersuchung der Ertragslage ist von der geprüften Gewinn- und Verlustrechnung auszugehen. Zwecks Feststellung der Ergebnisse der einzelnen Betriebssparten (Hausbewirtschaftung, Neubautätigkeit, sonstige und außerordentliche Gebarung) sind die auf diese entfallenden Aufwendungen (Kosten) und Erträge zu ermitteln.
+(5) Zur Feststellung der Wirtschaftlichkeit sind unter Zugrundelegung des Betriebsabrechnungsbogens die Kosten der Verwaltung, sowohl im Bereich der Bautätigkeit als auch im Bereich der Verwaltungstätigkeit sowie Kosten sonstiger Tätigkeiten zu den erbrachten Leistungen in Beziehung zu setzen. Dabei sind die Kosten der Verwaltung und Geschäftsführung, insbesondere die Höhe der Bezüge und sonstigen Vergütungen im Hinblick auf die wirtschaftliche Lage, den Umfang der Bau- und Verwaltungstätigkeit und die Organisation der Bauvereinigung auf ihre Angemessenheit zu prüfen. Die sonstige Gebarung und die Besonderheiten sind in die gemeinsamen Schlußfolgerungen einzubeziehen.
+
 ## § 6
 <!-- {"label":"§ 6","id":"NOR12148731","since":"1979-12-29"} -->
 
