@@ -125,14 +125,14 @@ Behinderten entfällt und der Dienstgeber nachweist, daß der begünstigte Behin
 § 8a. Soweit in dienstrechtlichen Vorschriften für Bedienstete einer Gebietskörperschaft die Beendigung des Dienstverhältnisses wegen langer Dienstverhinderung infolge Krankheit kraft Gesetzes vorgesehen ist, ist im Falle eines begünstigten Behinderten (§ 2) der Behindertenausschuß spätestens drei Monate vor Ablauf dieser Frist von Amts wegen zu verständigen. Der Behindertenausschuß hat zur Zweckmäßigkeit einer Vereinbarung über die Fortsetzung des Dienstverhältnisses Stellung zu nehmen. Die Beendigung des Dienstverhältnisses wird – ungeachtet der dienstrechtlichen Vorschriften – frühestens drei Monate nach Einlangen der Verständigung beim Behindertenausschuß wirksam.
 
 ## Art. 2 § 9
-<!-- {"label":"Art. 2 § 9","id":"NOR12111466","since":"1997-01-01","amended_by":"BGBl. Nr. 201/1996"} -->
+<!-- {"label":"Art. 2 § 9","id":"NOR12116776","since":"1999-01-13","amended_by":"BGBl. I Nr. 17/1999"} -->
 
 **Ausgleichstaxe**
 § 9. (1) Vom Bundesamt für Soziales und Behindertenwesen ist die Entrichtung einer Ausgleichstaxe alljährlich für das jeweils abgelaufene Kalenderjahr mittels Bescheides vorzuschreiben, wenn die Beschäftigungspflicht nicht erfüllt ist.
-(2) Die Ausgleichstaxe beträgt für jede einzelne Person, die zu beschäftigen wäre, monatlich 1 990 S. Dieser Betrag ist ab 1. Jänner 1998 und in der Folge mit Wirkung vom 1. Jänner eines jeden Jahres mit dem für den Bereich des Allgemeinen Sozialversicherungsgesetzes festgesetzten Anpassungsfaktor zu vervielfachen. Der vervielfachte Betrag ist auf volle 10 S abzurunden, der gerundete Betrag ist der folgenden Anpassung zugrunde zu legen. Der Bundesminister für Arbeit und Soziales hat die jeweilige Höhe der Ausgleichstaxe mit Verordnung festzustellen. Diese Verordnung kann auch rückwirkend in Kraft gesetzt werden.
+(2) Die Ausgleichstaxe beträgt für jede einzelne Person, die zu beschäftigen wäre, monatlich 1 990 S. Dieser Betrag ist ab 1. Jänner 1998 und in der Folge mit Wirkung vom 1. Jänner eines jeden Jahres mit dem für den Bereich des Allgemeinen Sozialversicherungsgesetzes festgesetzten Anpassungsfaktor zu vervielfachen. Der vervielfachte Betrag ist auf volle 10 S abzurunden, der gerundete Betrag ist der folgenden Anpassung zugrunde zu legen. Der Bundesminister für Arbeit, Gesundheit und Soziales hat die jeweilige Höhe der Ausgleichstaxe mit Verordnung festzustellen. Diese Verordnung kann auch rückwirkend in Kraft gesetzt werden.
 (3) Die Entrichtung der Ausgleichstaxe kann nur binnen zwei Jahren, gerechnet vom Einlangen der Abschrift des Verzeichnisses (§ 16 Abs. 2) an, falls der Dienstgeber von der Vorlage des Verzeichnisses gemäß § 16 Abs. 5 und 6 befreit war, binnen drei Jahren nach Ablauf des Jahres, für das die Ausgleichstaxe zu zahlen ist, vorgeschrieben werden. Hat der Dienstgeber der Auskunfts- und Meldepflicht (§ 16) nicht entsprochen bzw. unwahre oder unvollständige Angaben gemacht, kann die Entrichtung der Ausgleichstaxe binnen sieben Jahren, gerechnet vom Ende des Kalenderjahres an, für das keine bzw. unvollständige oder unrichtige Meldungen erstattet wurden, vorgeschrieben werden. Diese Frist beginnt durch jede Maßnahme des Bundesamtes für Soziales und Behindertenwesen, die auf Einholung der Verzeichnisabschrift oder einer wahrheitsgetreuen Meldung gerichtet ist, neu zu laufen.
 (4) Die Ausgleichstaxe wird nach Ablauf von vier Wochen, gerechnet vom Eintritt der Rechtskraft des Bescheides, mit dem die Ausgleichstaxe vorgeschrieben wurde, fällig. Sie ist spätestens bis zum Fälligkeitstag unaufgefordert an das Bundesamt für Soziales und Behindertenwesen einzuzahlen.
-(5) Wird die Ausgleichstaxe nicht bis zum Fälligkeitstag (Abs. 4) eingezahlt, so sind ab dem darauffolgenden Kalendertag Zinsen in der Höhe von 4 vH über dem jeweils geltenden Zinsfuß für Eskontierungen der Oesterreichischen Nationalbank pro Jahr an den Ausgleichstaxfonds (§ 10) zu entrichten. Die Geltendmachung eines Zinsenanspruches hat zu unterbleiben, wenn der Zinsenbetrag 100 S nicht übersteigt.
+(5) Wird die Ausgleichstaxe nicht bis zum Fälligkeitstag (Abs. 4) eingezahlt, so sind ab dem darauffolgenden Kalendertag Zinsen in der Höhe von 4 vH über dem jeweils geltenden Zinsfuß für Eskontierungen der Oesterreichischen Nationalbank (Anm.: Basiszinssatz) pro Jahr an den Ausgleichstaxfonds (§ 10) zu entrichten. Die Geltendmachung eines Zinsenanspruches hat zu unterbleiben, wenn der Zinsenbetrag 100 S nicht übersteigt.
 (Anm.: Abs. 6 und 7 aufgehoben durch BGBl. Nr. 721/1988)
 
 ## Art. 2 § 9a
@@ -198,15 +198,34 @@ Wenn bei der Durchführung des zu fördernden Vorhabens Einrichtungen oder Gerä
 - 3. die Einziehung mit Kosten verbunden wäre, die in keinem Verhältnis zur Höhe der Forderung stehen.
 Bei einem Verzicht auf eine Forderung ist jedenfalls auszubedingen, daß ein Widerruf zulässig ist, wenn der Verzicht durch Fälschung einer Urkunde, falsches Zeugnis oder eine andere gerichtlich strafbare Handlung oder sonstwie erschlichen worden ist.
 
+## Art. 2 § 11
+<!-- {"label":"Art. 2 § 11","id":"NOR12116780","since":"1999-01-13","amended_by":"BGBl. I Nr. 17/1999"} -->
+
+**Integrative Betriebe**
+§ 11. (1) Integrative Betriebe im Sinne dieses Bundesgesetzes sind die von Gebietskörperschaften, Körperschaften des öffentlichen Rechtes, von Trägern der freien Wohlfahrtspflege oder sonstigen Rechtspersonen (Rechtsträgern) geführten Einrichtungen zur Beschäftigung begünstigter Behinderter, die wegen Art und Schwere der Behinderung noch nicht oder nicht wieder auf dem allgemeinen Arbeitsmarkt tätig sein können, bei denen aber eine wirtschaftlich verwertbare Mindestleistungsfähigkeit vorliegt.
+(2) Der Integrative Betrieb muß es den begünstigten Behinderten ermöglichen, ihre Leistungsfähigkeit mit dem Ziel der Eingliederung in den freien Arbeitsmarkt zu entwickeln, zu erhöhen oder wiederzugewinnen.
+(3) Der Bundesminister für Arbeit, Gesundheit und Soziales als Vertreter des Ausgleichstaxfonds hat als Grundlage für die Förderung aus den Mitteln des Fonds im Rahmen eines für Arbeitsplätze in Integrativen Betrieben im Einvernehmen mit den anderen Rehabilitationsträgern zu erstellenden Bedarfsplanes Richtlinien zu erlassen.
+(4) Die Förderung einer im Abs. 1 genannten Werkstätte aus Mitteln des Ausgleichstaxfonds kann insbesondere erfolgen, wenn
+- a) die beschäftigten begünstigten Behinderten nach dem Kollektivvertrag der jeweiligen Sparte, in der sie beschäftigt sind, entlohnt werden und nach den Bestimmungen des Allgemeinen Sozialversicherungsgesetzes als Vollversicherte pflichtversichert sind;
+- b) der Integrative Betrieb in baulicher und personeller Hinsicht die Voraussetzungen erfüllt, die eine wirtschaftliche Führung zulassen;
+- c) durch begleitende Dienste die medizinische, soziale, heilpädagogische und psychologische Betreuung der beschäftigten Behinderten sichergestellt ist;
+- d) Möglichkeiten für Arbeitserprobung und Arbeitstraining vorgesehen sind;
+- e) sich der Rechtsträger des Integrativen Betriebes verpflichtet, diese nach den Grundsätzen der Wirtschaftlichkeit und Sparsamkeit zu führen;
+- f) sich der Rechtsträger des Integrativen Betriebes ferner verpflichtet, im Falle einer Förderung durch den Ausgleichstaxfonds die von diesem Fonds zur Verfügung gestellten einheitlichen Grundlagen für Verrechnung und Buchführung anzuwenden, dem Fonds alljährlich die Bilanz sowie die Finanzierungspläne für das Folgejahr vorzulegen und den vom Fonds namhaft gemachten Vertretern Einsicht in alle Bücher und Unterlagen zu gewähren;
+- g) der Integrative Betrieb die in den Richtlinien (Abs. 3) festzulegende Mindestwertschöpfung nicht unterschreitet.
+(5) Vor Aufnahme in einen Integrativen Betrieb, die Förderungsmittel aus dem Ausgleichstaxfonds erhält oder in Anspruch zu nehmen beabsichtigt, ist ein Team anzuhören, dem als Mitglieder je ein Vertreter des Arbeitsmarktservice, des Bundesamtes für Soziales und Behindertenwesen, des Landes (Behindertenhilfe) und der Leiter jenes Integrativen Betriebes angehören, in der der begünstigte Behinderte untergebracht werden soll. Es tagt am Sitz jener Werkstätte, in der der begünstigte Behinderte untergebracht werden soll und ist je nach Bedarf von jenem Teammitglied einzuberufen, von dem der Vorschlag für die Unterbringung des begünstigten Behinderten in den Integrativen Betrieb ausgeht. Für die Beiziehung von weiteren Sachverständigen gilt § 6 Abs. 5 letzter Satz sinngemäß. Auf die Aufnahme eines begünstigten Behinderten in den Integrativen Betrieb besteht kein Rechtsanspruch.
+(6) Beim Bundesministerium für Arbeit, Gesundheit und Soziales ist ein Verzeichnis über die im Sinne dieses Bundesgesetzes aus dem Ausgleichstaxfonds geförderten Integrativen Betriebe zu führen.
+(7) Bei Aufträgen im Bereich der Bundesverwaltung, die von Integrativen Betrieben im Sinne dieses Bundesgesetzes ausgeführt werden können, sind diese Werkstätten in jedem Fall zur Anbotstellung einzuladen bzw. von ihnen Angebote einzuholen. Aufträge im Bereich der Bundesverwaltung sind auch dann an Integrative Betriebe zu vergeben, wenn deren Angebote unter Berücksichtigung der gebührenden Prämie nach § 9a Abs. 3 nach den Vergaberichtlinien bei Wertung aller technischen und wirtschaftlichen Gesichtspunkte am besten entsprechen.
+
 ## Art. 2 § 11a
-<!-- {"label":"Art. 2 § 11a","id":"NOR12096109","since":"1989-01-01","amended_by":"BGBl. Nr. 721/1988"} -->
+<!-- {"label":"Art. 2 § 11a","id":"NOR12116781","since":"1999-01-13","amended_by":"BGBl. I Nr. 17/1999"} -->
 
 **Ausbildungseinrichtungen**
 § 11a. (1) Ausbildungseinrichtungen im Sinne dieses Bundesgesetzes sind Einrichtungen gemäß § 30 des Berufsausbildungsgesetzes, BGBl. Nr. 142/1969, die Behinderte (§ 10a Abs. 3) in einem Lehrberuf ausbilden.
-(2) Der Bundesminister für Arbeit und Soziales ist ermächtigt, Richtlinien über Art und Höhe der Förderung aus den Mitteln des Ausgleichstaxfonds für die Ausbildungseinrichtungen nach Abs. 1 zu erlassen. Die Richtlinien haben insbesondere Angaben über die besonderen Anforderungen an das Ausbildungspersonal, die besonderen Voraussetzungen hinsichtlich des Baues und der Ausstattung der Ausbildungseinrichtung sowie Auflagen hinsichtlich der medizinischen, sozialen, heilpädagogischen und psychologischen Betreuung der in Ausbildung befindlichen Behinderten zu enthalten.
+(2) Der Bundesminister für Arbeit, Gesundheit und Soziales ist ermächtigt, Richtlinien über Art und Höhe der Förderung aus den Mitteln des Ausgleichstaxfonds für die Ausbildungseinrichtungen nach Abs. 1 zu erlassen. Die Richtlinien haben insbesondere Angaben über die besonderen Anforderungen an das Ausbildungspersonal, die besonderen Voraussetzungen hinsichtlich des Baues und der Ausstattung der Ausbildungseinrichtung sowie Auflagen hinsichtlich der medizinischen, sozialen, heilpädagogischen und psychologischen Betreuung der in Ausbildung befindlichen Behinderten zu enthalten.
 
 ## Art. 2 § 12
-<!-- {"label":"Art. 2 § 12","id":"NOR12116975","since":"1999-01-01","amended_by":"BGBl. I Nr. 17/1999"} -->
+<!-- {"label":"Art. 2 § 12","id":"NOR12116782","since":"1999-01-13","amended_by":"BGBl. I Nr. 17/1999"} -->
 
 **Behindertenausschuß**
 § 12. (1) Bei jedem Bundesamt für Soziales und Behindertenwesen wird ein Behindertenausschuß errichtet (beim Bundesamt für Soziales und Behindertenwesen für Wien, Niederösterreich und Burgenland einer für jedes Bundesland), der in den von diesem Bundesgesetz bestimmten Fällen zu entscheiden (§ 8) oder Stellung zu nehmen (§ 8a) hat.
@@ -233,10 +252,10 @@ Bei einem Verzicht auf eine Forderung ist jedenfalls auszubedingen, daß ein Wid
 (4) Die laufenden Geschäfte des Behindertenausschusses hat das Bundesamt für Soziales und Behindertenwesen zu führen.
 
 ## Art. 2 § 13a
-<!-- {"label":"Art. 2 § 13a","id":"NOR12106128","since":"1992-07-01","amended_by":"BGBl. Nr. 313/1992"} -->
+<!-- {"label":"Art. 2 § 13a","id":"NOR12116783","since":"1999-01-13","amended_by":"BGBl. I Nr. 17/1999"} -->
 
 **Berufungskommission**
-§ 13a. Beim Bundesministerium für Arbeit und Soziales wird die Berufungskommission errichtet, die in den von diesem Bundesgesetz bestimmten Fällen (§ 19a Abs. 2a) zu entscheiden hat. Die Berufungskommission hat in Senaten zu entscheiden. Die Anzahl der Senate ist vom Bundesminister für Arbeit und Soziales im Einvernehmen mit dem Bundesminister für Justiz nach Maßgabe der zu erledigenden Geschäftsfälle durch Verordnung zu bestimmen.
+§ 13a. Beim Bundesministerium für Arbeit, Gesundheit und Soziales wird die Berufungskommission errichtet, die in den von diesem Bundesgesetz bestimmten Fällen (§ 19a Abs. 2a) zu entscheiden hat. Die Berufungskommission hat in Senaten zu entscheiden. Die Anzahl der Senate ist vom Bundesminister für Arbeit, Gesundheit und Soziales im Einvernehmen mit dem Bundesminister für Justiz nach Maßgabe der zu erledigenden Geschäftsfälle durch Verordnung zu bestimmen.
 
 ## Art. 2 § 13b
 <!-- {"label":"Art. 2 § 13b","id":"NOR12116784","since":"1999-01-01","amended_by":"BGBl. I Nr. 17/1999"} -->
@@ -261,10 +280,10 @@ Wird ein Mitglied seines Amtes enthoben, so ist solange sein Stellvertreter hera
 (4) Die Bestimmungen für die Amtsenthebung der Mitglieder gelten in gleicher Weise für ihre Stellvertreter.
 
 ## Art. 2 § 13d
-<!-- {"label":"Art. 2 § 13d","id":"NOR12106131","since":"1992-07-01","amended_by":"BGBl. Nr. 313/1992"} -->
+<!-- {"label":"Art. 2 § 13d","id":"NOR12116785","since":"1999-01-13"} -->
 
-§ 13d. (1) Die in der Berufungskommission tätigen Richter erhalten eine Entschädigung, deren Höhe vom Bundesminister für Arbeit und Soziales im Einvernehmen mit dem Bundesminister für Justiz und mit Zustimmung des Bundesministers für Finanzen festgesetzt wird. Die übrigen Mitglieder der Berufungskommission üben ihre Tätigkeit ehrenamtlich aus. Ihnen gebührt der Ersatz der Reise- und Aufenthaltskosten sowie die allfällige Entschädigung für Zeitversäumnis entsprechend der Bestimmung des § 10 Abs. 4. Diese Regelung gilt auch für die Stellvertreter der Mitglieder.
-(2) Die Bemessung der nach Abs. 1 gebührenden Entschädigungen und Ersätze obliegt dem Bundesminister für Arbeit und Soziales.
+§ 13d. (1) Die in der Berufungskommission tätigen Richter erhalten eine Entschädigung, deren Höhe vom Bundesminister für Arbeit, Gesundheit und Soziales im Einvernehmen mit dem Bundesminister für Justiz und mit Zustimmung des Bundesministers für Finanzen festgesetzt wird. Die übrigen Mitglieder der Berufungskommission üben ihre Tätigkeit ehrenamtlich aus. Ihnen gebührt der Ersatz der Reise- und Aufenthaltskosten sowie die allfällige Entschädigung für Zeitversäumnis entsprechend der Bestimmung des § 10 Abs. 4. Diese Regelung gilt auch für die Stellvertreter der Mitglieder.
+(2) Die Bemessung der nach Abs. 1 gebührenden Entschädigungen und Ersätze obliegt dem Bundesminister für Arbeit, Gesundheit und Soziales.
 
 ## Art. 2 § 13e
 <!-- {"label":"Art. 2 § 13e","id":"NOR12106132","since":"1992-07-01"} -->
@@ -274,7 +293,7 @@ Wird ein Mitglied seines Amtes enthoben, so ist solange sein Stellvertreter hera
 (3) Über die Beratung und Abstimmung ist ein Protokoll zu führen. Es ist vom Vorsitzenden und vom Schriftführer zu unterfertigen. Eine Abschrift des Protokolls ist allen Mitgliedern des Senates zu übermitteln.
 
 ## Art. 2 § 13f
-<!-- {"label":"Art. 2 § 13f","id":"NOR12116786","since":"1999-01-01","amended_by":"BGBl. I Nr. 17/1999"} -->
+<!-- {"label":"Art. 2 § 13f","id":"NOR12116976","since":"1999-01-13","amended_by":"BGBl. I Nr. 17/1999"} -->
 
 **Geschäftsordnung,**
 **Geschäftsverteilung**
@@ -372,11 +391,11 @@ Der Verzicht auf eine Forderung ist zu widerrufen, wenn er durch Fälschung eine
 (5) Für die Vorschreibung einer Ausgleichstaxe (§ 9) oder die Gewährung einer Prämie (§ 9a) ist das Bundesamt für Soziales und Behindertenwesen zuständig, in dessen Amtsbereich der Dienstgeber seinen Sitz hat. Besteht ein solcher im Bundesgebiet nicht, so richtet sich die Zuständigkeit nach der an Dienstnehmern größten inländischen Betriebsstätte.
 
 ## Art. 2 § 19a
-<!-- {"label":"Art. 2 § 19a","id":"NOR12109819","since":"1994-07-01","amended_by":"BGBl. Nr. 314/1994"} -->
+<!-- {"label":"Art. 2 § 19a","id":"NOR12116792","since":"1999-01-13","amended_by":"BGBl. I Nr. 17/1999"} -->
 
 **Rechtsmittel**
 § 19a. (1) Über Berufungen gegen Bescheide des Bundesamtes für Soziales und Behindertenwesen in Durchführung dieses Bundesgesetzes entscheidet, soweit dieses Bundesgesetz nicht anderes bestimmt, der Landeshauptmann. Gegen seine Entscheidung ist eine weitere Berufung unzulässig. Dem Ausgleichstaxfonds (§ 10 Abs. 1) kommt im Berufungsverfahren über Ausgleichstaxen oder Prämien Parteistellung zu.
-(2) Über Berufungen gegen Bescheide des Bundesamtes für Soziales und Behindertenwesen, womit dem Bund die Entrichtung einer Ausgleichstaxe vorgeschrieben oder über einen Anspruch des Bundes auf Prämie entschieden wird, entscheidet der Bundesminister für Arbeit und Soziales.
+(2) Über Berufungen gegen Bescheide des Bundesamtes für Soziales und Behindertenwesen, womit dem Bund die Entrichtung einer Ausgleichstaxe vorgeschrieben oder über einen Anspruch des Bundes auf Prämie entschieden wird, entscheidet der Bundesminister für Arbeit, Gesundheit und Soziales.
 (2a) Über Berufungen gegen Bescheide des Behindertenausschusses (§ 8) entscheidet die Berufungskommission. Über Berufungen gegen Bescheide der Bezirksverwaltungsbehörde (§ 21) entscheidet der unabhängige Verwaltungssenat.
 (3) Gegen Bescheide, die nach der Vorschrift des § 19 Abs. 2 erlassen worden sind, kann bei der Behörde, die den Bescheid erlassen hat, innerhalb von zwei Wochen nach Zustellung des Bescheides schriftlich Vorstellung erhoben werden. Die Behörde hat nach Prüfung der Sach- und Rechtslage die Angelegenheit neuerlich zu entscheiden. Der Vorstellung kommt aufschiebende Wirkung zu.
 
@@ -472,23 +491,25 @@ Der Verzicht auf eine Forderung ist zu widerrufen, wenn er durch Fälschung eine
 (Anm.: Abs. 7 Vollziehungsklausel)
 
 ## Art. 3 § 25
-<!-- {"label":"Art. 3 § 25","id":"NOR12111467","since":"1996-05-01","amended_by":"BGBl. Nr. 201/1996"} -->
+<!-- {"label":"Art. 3 § 25","id":"NOR12116794","since":"1999-01-13","amended_by":"BGBl. I Nr. 17/1999"} -->
 
 **Artikel III**
 **Übergangs- und Schlußbestimmungen**
 **Inkrafttreten**
 § 25. (1) Die §§ 6 Abs. 1 und 5, 11 Abs. 5, 12 Abs. 2 lit. b, 15 Abs. 1 und 2, 16 Abs. 2 und 22 Abs. 5 in der Fassung des Bundesgesetzes BGBl. Nr. 314/1994 treten mit 1. Juli 1994 in Kraft.
 (2) § 9 Abs. 2 in der Fassung des Bundesgesetzes BGBl. Nr. 201/1996 tritt mit 1. Jänner 1997 in Kraft.
+(3) § 1 Abs. 3, § 2 Abs. 2 lit. d, § 3, § 4, § 6, § 8, § 8a, § 9a Abs.1, § 10, § 10a Abs. 1 lit. c, g, h und i, § 10a Abs. 2, 2a, 3a und 7, § 11, § 12 Abs. 5, § 13b Abs. 1, § 13f Abs. 4, § 14, § 15 Abs. 1, § 16, § 17a Abs. 2, § 19 Abs. 4, § 22a Abs. 11, 13 und 15, § 27, § 28 und § 29 in der Fassung des Bundesgesetzes BGBl. I Nr. 17/1999 treten mit 1. Jänner 1999 in Kraft.
+(4) § 1 Abs. 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 17/1999 tritt mit 1. Jänner 2000 in Kraft.
 
 ## Art. 3 § 26
-<!-- {"label":"Art. 3 § 26","id":"NOR12096129","since":"1989-01-01","amended_by":"BGBl. Nr. 721/1988"} -->
+<!-- {"label":"Art. 3 § 26","id":"NOR12116977","since":"1999-01-13","amended_by":"BGBl. I Nr. 17/1999"} -->
 
 § 26. Mit der Vollziehung dieses Bundesgesetzes sind betraut:
 - a) hinsichtlich der Bestimmung des Artikels I (Verfassungsbestimmung) die Bundesregierung;
 - b) hinsichtlich der Bestimmungen des § 16 Abs. 3 und des § 23 Abs. 1, soweit sie Verwaltungsabgaben betreffen, der Bundeskanzler;
 - c) hinsichtlich der Bestimmungen des § 18 Abs. 2 bis 4 und des § 23 Abs. 2 der Bundesminister für Justiz;
 - d) hinsichtlich der Bestimmungen des § 23 Abs. 1, soweit sie bundesgesetzlich geregelte Gebühren und Verkehrsteuern betreffen, der Bundesminister für Finanzen und
-- e) hinsichtlich aller übrigen Bestimmungen der Bundesminister für Arbeit und Soziales.
+- e) hinsichtlich aller übrigen Bestimmungen der Bundesminister für Arbeit, Gesundheit und Soziales.
 
 ## Art. 3 § 27
 <!-- {"label":"Art. 3 § 27","id":"NOR12116795","since":"1999-01-01","amended_by":"BGBl. I Nr. 17/1999"} -->
