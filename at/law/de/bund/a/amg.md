@@ -1355,6 +1355,12 @@ direkt an diese sowie an Zahnambulatorien abgegeben werden.
 - 5. die Führung und Aufbewahrung von Vormerkungen und Aufzeichnungen und
 - 6. die Betriebsüberprüfung.
 
+## § 62b
+<!-- {"label":"§ 62b","id":"NOR40061674","since":"2004-12-31","amended_by":"BGBl. I Nr. 168/2004"} -->
+
+§ 62b. (1) Der Bundesminister für Gesundheit und Frauen kann, ergänzend zu den in § 62 und § 62a genannten Verordnungen, durch Verordnung nähere Vorschriften für Betriebe erlassen, die menschliches Blut oder Blutbestandteile, sofern diese zur Transfusion bestimmt sind, verarbeiten, lagern und verteilen.
+(2) Die Verordnung gemäß Abs. 1 hat im Hinblick auf ein hohes Gesundheitsschutzniveau für Spender und Empfänger insbesondere die Anforderungen an die personelle Ausstattung sowie die Qualitäts- und Sicherheitsanforderungen zu regeln.
+
 ## § 63
 <!-- {"label":"§ 63","id":"NOR12133236","since":"1984-04-01"} -->
 
@@ -1385,11 +1391,11 @@ anzuschließen.
 § 66. Ergibt sich nach Erteilung der Bewilligung gemäß § 63 Abs. 1 oder § 65, daß trotz Einhaltung der vorgeschriebenen Auflagen die für die Gesundheit und das Leben von Mensch oder Tier erforderliche Beschaffenheit der Arzneimittel nicht ausreichend gewährleistet ist, so hat der Bundesminister für Gesundheit und Umweltschutz andere oder zusätzliche Auflagen vorzuschreiben.
 
 ## § 67
-<!-- {"label":"§ 67","id":"NOR12133240","since":"1989-01-01","amended_by":"BGBl. Nr. 748/1988"} -->
+<!-- {"label":"§ 67","id":"NOR40061675","since":"2004-12-31","amended_by":"BGBl. I Nr. 168/2004"} -->
 
 **Betriebsüberprüfung**
 § 67. (1) Der Bundeskanzler hat Betriebe im Sinne des § 62 Abs. 1 periodisch im Hinblick darauf zu überprüfen, ob der Betriebsordnung entsprochen wird und die für die Gesundheit und das Leben von Mensch oder Tier erforderliche Beschaffenheit der Arzneimittel gewährleistet ist. Der Bundeskanzler kann durch Verordnung die Landeshauptmänner ermächtigen, solche Arten von Betrieben im betreffenden Bundesland zu überprüfen, bei denen dies auf Grund der Produktpalette im Hinblick auf die Arzneimittelsicherheit gerechtfertigt erscheint.
-(2) Die Überprüfungen sind wenigstens einmal in drei Jahren durchzuführen. Sie sind, außer bei Gefahr im Verzug oder wenn die begründete Annahme besteht, daß die Wirksamkeit der Amtshandlung dadurch beeinträchtigt wird, vorher anzukündigen.
+(2) Die Überprüfungen sind wenigstens einmal in drei Jahren, bei Betrieben, die menschliches Blut oder Blutbestandteile, sofern diese zur Transfusion bestimmt sind, verarbeiten, lagern oder verteilen, einmal in zwei Jahren durchzuführen. Sie sind, außer bei Gefahr im Verzug oder wenn die begründete Annahme besteht, daß die Wirksamkeit der Amtshandlung dadurch beeinträchtigt wird, vorher anzukündigen.
 (3) Der Bundesminister für Gesundheit und Umweltschutz ist ermächtigt, mit den obersten Gesundheitsbehörden jener Staaten, in die Arzneimittel exportiert oder aus denen Arzneimittel importiert werden sollen, Verwaltungsübereinkommen hinsichtlich der Überprüfung der Betriebe, in denen diese Arzneimittel hergestellt werden, der gegenseitigen Anerkennung dieser Überprüfungen und des Austausches von Informationen über diese Betriebe abzuschließen.
 
 ## § 68
@@ -1522,6 +1528,16 @@ auf Grund des gemeldeten Sachverhaltes zu enthalten und muß dem zum Zeitpunkt d
 (7) Der Bundesminister für Gesundheit und Konsumentenschutz hat in einer Verordnung gemäß Abs. 6 nähere Bestimmungen über das Erfordernis einer für die Arzneimittelüberwachung verantwortlichen und qualifizierten Person, insbesondere im Hinblick auf ihre Aufgaben und ihre Qualifikationen und Erreichbarkeit, über die Erfordernisse im Zusammenhang mit Inhalt sowie Art und Weise der Durchführung von Anwendungsbeobachtungen, und soweit dies unter Bedachtnahme auf die Arzneimittelsicherheit oder zur Gewährleistung des Informationsgehalts der vorgelegten Aufzeichnungen geboten erscheint, über die Berichtspflicht gemäß Abs. 4, insbesondere im Hinblick auf die Abfassung der Unterlagen und die Anforderungen an die ihnen beizufügende wissenschaftliche Beurteilung sowie über die Art und Weise der Informationsübermittlung bei Vorliegen von Änderungen im Sinne des Abs. 5 zu treffen.
 (8) Die Abs. 1 und 2 gelten sinngemäß auch für den Inhaber einer Genehmigung für den Vertrieb im Parallelimport gemäß § 20a. Dieser hat darüber hinaus ausführliche Aufzeichnungen über die ihm zur Kenntnis gelangten unerwünschten Arzneimittelwirkungen zu führen. Diese Aufzeichnungen sind dem Bundesministerium für soziale Sicherheit und Generationen unmittelbar nach Aufforderung vorzulegen.
 
+## § 75b
+<!-- {"label":"§ 75b","id":"NOR40061676","since":"2004-12-31","amended_by":"BGBl. I Nr. 168/2004"} -->
+
+**Hämovigilanz**
+§ 75b. (1) Jeder Betrieb, der menschliches Blut oder Blutbestandteile, sofern diese zur Transfusion bestimmt sind, verarbeitet, lagert oder verteilt, ist verpflichtet, ernste Zwischenfälle im Zusammenhang mit der Verarbeitung, Lagerung und Verteilung von Blut oder Blutbestandteilen, die die Qualität und Sicherheit beeinflussen können, dem Bundesministerium für Gesundheit und Frauen oder einer vom Bundesministerium für Gesundheit und Frauen beauftragten Stelle unverzüglich zu melden.
+(2) Jeder Betrieb, der menschliches Blut oder Blutbestandteile, sofern diese zur Transfusion bestimmt sind, verarbeitet, lagert oder verteilt, muss über ein Verfahren verfügen, durch das Blut und Blutbestandteile, die Gegenstand einer Meldung gemäß Abs. 1 sind, wirksam und nachprüfbar von der Verteilung zurückgezogen werden können.
+(3) Der Leiter eines Blutdepots im Sinne des § 8f KAKuG (und die jeweils dazu ergangenen Ausführungsbestimmungen) oder, wo ein solches nicht besteht, der ärztliche Leiter ist verpflichtet, ernste Zwischenfälle, die bei der Lagerung oder Verteilung von Blut und Blutbestandteilen auftreten und die Qualität und Sicherheit beeinflussen können, sowie ernste unerwünschte Reaktionen, die bei oder nach der Transfusion auftreten und auf die Qualität und Sicherheit von Blut oder Blutbestandteilen zurückgeführt werden können, dem Bundesministerium für Gesundheit und Frauen oder einer vom Bundesministerium für Gesundheit und Frauen beauftragten Stelle unverzüglich zu melden.
+(4) Der Bundesminister für Gesundheit und Frauen kann, soweit dies im Hinblick auf die Einheitlichkeit und den Informationsgehalt der Meldungen erforderlich ist, mittels Verordnung nähere Bestimmungen über Inhalt, Umfang und Form der Meldungen gemäß Abs. 1 und 3 erlassen.
+(5) Betrifft eine Meldung gemäß Abs. 1 eine bestimmte Blutspendeeinrichtung, so hat der Bundesminister für Gesundheit und Frauen die betreffende Blutspendeeinrichtung darüber zu informieren.
+
 ## § 76
 <!-- {"label":"§ 76","id":"NOR12133249","since":"1989-01-01","amended_by":"BGBl. Nr. 748/1988"} -->
 
@@ -1616,7 +1632,7 @@ Ausfertigungen des Tarifs sind vom Bundeministerium (Anm.: richtig: Bundesminist
 § 82. Alle mit Aufgaben im Rahmen der Vollziehung dieses Bundesgesetzes betrauten Personen sind, soweit gesetzlich nicht anderes bestimmt ist, zur Verschwiegenheit über alle ihnen ausschließlich aus dieser Tätigkeit bekanntgewordenen Tatsachen verpflichtet, deren Geheimhaltung im Interesse einer Gebietskörperschaft oder der Parteien geboten ist.
 
 ## § 83
-<!-- {"label":"§ 83","id":"NOR40051407","since":"2004-04-30","amended_by":"BGBl. I Nr. 35/2004"} -->
+<!-- {"label":"§ 83","id":"NOR40061677","since":"2004-12-31","amended_by":"BGBl. I Nr. 168/2004"} -->
 
 **XIII. ABSCHNITT**
 **Strafbestimmungen**
@@ -1630,7 +1646,7 @@ Ausfertigungen des Tarifs sind vom Bundeministerium (Anm.: richtig: Bundesminist
 - 7. als Beschäftigter im Sinne des § 71 Abs. 1 das Vorliegen der in § 71 Abs. 1 Z 1 bis 3 genannten Umstände nicht unverzüglich meldet,
 - 8. in einem Betrieb im Sinne des § 62 Abs. 1 Personen im Sinne des § 71 Abs. 1 beschäftigt, die nicht gemäß § 71 Abs. 3 belehrt wurden,
 - 9. die Tätigkeit eines Pharmareferenten ohne die Voraussetzungen des § 72 oder vorsätzlich entgegen den §§ 73 oder 74 ausübt oder
-- 10. die Meldepflicht gemäß § 75, § 75a, einer Verordnung gemäß § 75 Abs. 4, einer Verordnung gemäß § 75a Abs. 6 oder 7, oder der Verordnung (EWG) Nr. 2309/93 oder der Verordnung (EG) Nr. 540/95, ABl. Nr. L 55/5 vom 11. 3. 95, vorsätzlich verletzt,
+- 10. die Meldepflicht gemäß § 75, § 75a, § 75b, einer Verordnung gemäß § 75 Abs. 4, einer Verordnung gemäß 75a Abs. 6 oder 7, oder der Verordnung (EWG) Nr. 2309/93, der Verordnung (EG) Nr. 726/2004 oder der Verordnung (EG) Nr. 540/95, vorsätzlich verletzt,
 macht sich, wenn die Tat nicht mit gerichtlicher Strafe bedroht ist, einer Verwaltungsübertretung schuldig und ist mit Geldstrafe bis zu 3 600 Euro, im Wiederholungsfalle bis zu 7 260 Euro zu bestrafen.
 
 ## § 84
