@@ -59,6 +59,12 @@ zu errichten, zu erwerben und zu betreiben oder sich an solchen Einrichtungen zu
 **Meldung der Leistungsempfänger**
 § 15. Die Leistungsempfänger sind verpflichtet, jede Änderung in den für den Fortbestand ihrer Bezugsberechtigung maßgebenden Verhältnissen sowie jede Änderung ihres Wohnsitzes binnen zwei Wochen der Versicherungsanstalt zu melden.
 
+## § 16
+<!-- {"label":"§ 16","id":"NOR12095478","since":"1981-01-01","amended_by":"BGBl. Nr. 589/1980"} -->
+
+**Auskünfte zwischen der Versicherungsanstalt und den meldepflichtigen Stellen**
+§ 16. Die Dienstgeber (§ 13) haben der Versicherungsanstalt über alle für das Versicherungsverhältnis maßgebenden Umstände auf Anfrage längstens binnen zwei Wochen wahrheitsgemäß Auskunft zu erteilen und den gehörig ausgewiesenen Bediensteten der Versicherungsanstalt während der Dienstzeit Einsicht in alle Bücher und Belege sowie sonstige Aufzeichnungen zu gewähren, die für das Versicherungsverhältnis von Bedeutung sind. Die Versicherungsanstalt ist ermächtigt, den Dienstgebern alle Informationen über die bei ihnen beschäftigten oder beschäftigt gewesenen Dienstnehmer zu erteilen, soweit die Dienstgeber diese Information für die Erfüllung der Verpflichtungen benötigen, die ihnen in sozialversicherungs- und arbeitsrechtlicher Hinsicht aus dem Beschäftigungsverhältnis der bei ihnen beschäftigten oder beschäftigt gewesenen Dienstnehmer erwachsen.
+
 ## § 18
 <!-- {"label":"§ 18","id":"NOR12095480","since":"1967-07-01"} -->
 
@@ -250,6 +256,18 @@ zu errichten, zu erwerben und zu betreiben oder sich an solchen Einrichtungen zu
 § 89. Der Versicherungsfall gilt als eingetreten:
 - 1. bei Dienstunfällen mit dem Unfallereignis;
 - 2. bei Berufskrankheiten mit dem Beginn der Krankheit (§ 53 Abs. 1 Z. 1) oder, wenn dies für den Versicherten günstiger ist, mit dem Beginn der Minderung der Erwerbsfähigkeit (§ 101).
+
+## § 91
+<!-- {"label":"§ 91","id":"NOR12095571","since":"1981-01-01","amended_by":"BGBl. Nr. 589/1980"} -->
+
+**Dienstunfällen gleichgestellte Unfälle**
+§ 91. (1) Den Dienstunfällen sind Unfälle gleichgestellt, die sich ereignen:
+- 1. bei der Betätigung als Mitglied einer gesetzlichen Vertretung des Personals, ferner als in derselben Dienststätte Beschäftigter bei der Mitwirkung an der Besorgung von Aufgaben einer gesetzlichen Vertretung im Auftrag oder über Ersuchen eines Mitgliedes dieser Vertretung oder bei der Teilnahme an einer von einer gesetzlichen Vertretung des Personals einberufenen Versammlung
+- 2. bei der Ausübung des Wahlrechtes zu einer gesetzlichen Vertretung des Personals;
+- 3. beim Besuch von Kursen, die der Vorbereitung zur Ablegung von Dienstprüfungen dienen, oder von dienstlichen Lehrveranstaltungen;
+- 4. beim Besuch beruflicher Schulungs(Fortbildungs)kurse, soweit dieser Besuch geeignet ist, das berufliche Fortkommen des Versicherten zu fördern.
+(2) Den Dienstunfällen sind ferner Ereignisse gleichgestellt, durch die eine Person, die von der Bundesregierung auf Ersuchen internationaler Organisationen um Hilfeleistung im Rahmen einer österreichischen Einheit in das Ausland entsendet wird, eine körperliche Schädigung erlitten hat, sofern das schädigende Ereignis im örtlichen, zeitlichen und ursächlichen Zusammenhang mit dem Auslandseinsatz steht und nicht aus demselben schädigenden Ereignis ein Versorgungsanspruch nach dem Heeresversorgungsgesetz besteht. Die Leistungen der Unfallversicherung werden auch gewährt, wenn die betreffende Person nicht nach diesem Bundesgesetz unfallversichert ist.
+(3) Die Bestimmungen des § 90 Abs. 2 Z. 1 und Abs. 3 sind entsprechend anzuwenden.
 
 ## § 93
 <!-- {"label":"§ 93","id":"NOR12095573","since":"1979-01-01","amended_by":"BGBl. Nr. 685/1978"} -->
@@ -526,23 +544,24 @@ zu errichten, zu erwerben und zu betreiben oder sich an solchen Einrichtungen zu
 - 10. § 14 des Bundesgesetzes vom 15. Dezember 1961, BGBl. Nr. 16/1962, mit dem bestimmten obersten Organen der Vollziehung und des Rechnungshofes Ruhebezüge gewährt werden, und das Bundesgesetz vom 29. Feber 1956, BGBl. Nr. 57, über die Bezüge der Mitglieder des Nationalrates und des Bundesrates, bestimmter oberster Organe der Vollziehung und des Präsidenten des Rechnungshofes abgeändert und ergänzt wird.
 
 ## Art. 2
-<!-- {"label":"Art. 2","id":"NOR12161180","since":"1980-01-01"} -->
+<!-- {"label":"Art. 2","id":"NOR12161182","since":"1981-01-01"} -->
 
-**ARTIKEL II**
+**Artikel II**
 **Übergangsbestimmungen**
-**(Anm.: aus BGBl. Nr. 534/1979, zu BGBl. Nr. 200/1967)**
-(1) Ist eine Person am 1. Jänner 1980 auf Grund der Folgen eines Unfalles, der erst gemäß § 90 Abs. 2 Z. 6 des Beamten-Kranken- und Unfallversicherungsgesetzes in der Fassung des Art. I Z. 5 als Dienstunfall anerkannt wird, völlig erwerbsunfähig, so sind ihr die Leistungen aus der Unfallversicherung zu gewähren, wenn der Versicherungsfall nach dem 30. Juni 1967 eingetreten ist und der Antrag bis 31. Dezember 1980 gestellt wird. Die Leistungen sind frühestens ab 1. Jänner 1980 zu gewähren. Wird der Antrag später gestellt, gebühren die Leistungen ab dem auf die Antragstellung folgenden Monatsersten.
-(2) Im Fall des durch einen Unfall verursachten Todes des Versicherten, der erst gemäß § 90 Abs. 2 Z. 6 des Beamten-Kranken- und Unfallversicherungsgesetzes in der Fassung des Art. I Z. 5 als Dienstunfall anerkannt wird, sind die Leistungen der Unfallversicherung an die Hinterbliebenen zu gewähren, wenn der Versicherungsfall nach dem 30. Juni 1967 eingetreten ist und der Antrag bis 31. Dezember 1980 gestellt wird. Die Leistungen sind frühestens ab 1. Jänner 1980 zu gewähren. Wird der Antrag später gestellt, gebühren die Leistungen ab dem auf die Antragstellung folgenden Monatsersten.
+**(Anm.: aus BGBl. Nr. 589/1980, zu BGBl. Nr. 200/1967)**
+(1) Für die Berechnung der Verzugszinsen für rückständige Beiträge und Zuschläge gemäß § 23 letzter Satz des Beamten-Kranken- und Unfallversicherungsgesetzes ist bis zur Erlassung einer Verordnung im Sinne des § 59 Abs. 1 des Allgemeinen Sozialversicherungsgesetzes Art. VI Abs. 6 der 35. Novelle zum Allgemeinen Sozialversicherungsgesetz, BGBl. Nr. 585/1980, entsprechend anzuwenden. Das gleiche gilt für rückständige Beiträge und Zuschläge aus Kalendermonaten, die vor dem 1. Jänner 1981 liegen, soweit sie in diesem Zeitpunkt nicht bereits vorgeschrieben sind.
+(2) Im Falle des durch eine Krankheit verursachten Todes des Versicherten, die erst auf Grund der Bestimmungen des Art. V Z. 29 der 35. Novelle zum Allgemeinen Sozialversicherungsgesetz, BGBl. Nr. 585/1980, in Verbindung mit § 92 Abs. 1 und 2 des Beamten-Kranken- und Unfallversicherungsgesetzes als Berufskrankheit anerkannt wird, sind die Leistungen der Unfallversicherung an die Hinterbliebenen zu gewähren, wenn der Versicherungsfall vor dem 1. Jänner 1981 eingetreten ist und der Antrag bis 31. Dezember 1981 gestellt wird. Die Leistungen sind frühestens ab 1. Jänner 1981 zu gewähren. Wird der Antrag später gestellt, gebühren die Leistungen ab dem auf die Antragstellung folgenden Monatsersten.
+(3) Leidet ein Versicherter am 1. Jänner 1981 an einer Krankheit, die erst aufgrund der Bestimmungen des Art. V Z. 29 der 35. Novelle zum Allgemeinen Sozialversicherungsgesetz, BGBl. Nr. 585/1980, in Verbindung mit § 92 Abs. 1 und 2 des Beamten-Kranken- und Unfallversicherungsgesetzes als Berufskrankheit anerkannt wird, so sind ihm die Leistungen der Unfallversicherung zu gewähren, wenn der Versicherungsfall vor dem 1. Jänner 1981 eingetreten ist und der Antrag bis 31. Dezember 1981 gestellt wird. Die Leistungen sind frühestens ab 1. Jänner 1981 zu gewähren. Wird der Antrag später gestellt, gebühren die Leistungen ab dem auf die Antragstellung folgenden Monatsersten.
 
 ## Art. 3
-<!-- {"label":"Art. 3","id":"NOR12161181","since":"1980-01-01"} -->
+<!-- {"label":"Art. 3","id":"NOR12161183","since":"1981-01-01"} -->
 
-**ARTIKEL III**
+**Artikel III**
 **Schlußbestimmungen**
-**(Anm.: aus BGBl. Nr. 534/1979, zu BGBl. Nr. 200/1967)**
-(1) Abweichend von den Bestimmungen des § 22 Abs. 3 des Beamten-Kranken- und Unfallversicherungsgesetzes beträgt für das Geschäftsjahr 1980 der vom Dienstgeber zur Bestreitung von Auslagen der erweiterten Heilbehandlung (§ 70 des Beamten-Kranken- und Unfallversicherungsgesetzes) zu entrichtende Zuschlag zu den Beiträgen 0,28 v. H. der Beitragsgrundlage (§ 19 des Beamten-Kranken- und Unfallversicherungsgesetzes) bzw. der beitragspflichtigen Sonderzahlungen.
-(2) Die Versicherungsanstalt hat abweichend von den Bestimmungen des § 151 Abs. 4 des Beamten-Kranken- und Unfallversicherungsgesetzes für das Geschäftsjahr 1980
-- a) 2 v. H. der Erträge an Versicherungsbeiträgen der im § 151 Abs. 3 des Beamten-Kranken- und Unfallversicherungsgesetzes bezeichneten gesonderten Rücklage zuzuführen,
+**(Anm.: aus BGBl. Nr. 589/1980, zu BGBl. Nr. 200/1967)**
+(1) Abweichend von den Bestimmungen des § 22 Abs. 3 des Beamten-Kranken- und Unfallversicherungsgesetzes beträgt für das Geschäftsjahr 1981 der vom Dienstgeber zur Bestreitung von Auslagen der erweiterten Heilbehandlung (§ 70 des Beamten-Kranken- und Unfallversicherungsgesetzes) zu entrichtende Zuschlag zu den Beiträgen 0,34 v.H. der Beitragsgrundlage (§ 19 des Beamten-Kranken- und Unfallversicherungsgesetzes) bzw. der beitragspflichtigen Sonderzahlungen.
+(2) Die Versicherungsanstalt hat abweichend von den Bestimmungen des § 151 Abs. 4 des Beamten-Kranken- und Unfallversicherungsgesetzes für das Geschäftsjahr 1981
+- a) 1 v.H. der Erträge an Versicherungsbeiträgen der im § 151 Abs. 3 des Beamten-Kranken- und Unfallversicherungsgesetzes bezeichneten gesonderten Rücklage zuzuführen,
 - b) die Aufwendungen der Gesundenuntersuchungen einschließlich der Kosten für die Errichtung und den Betrieb der hiezu erforderlichen eigenen Einrichtungen bzw. der Bereitstellung entsprechender Vertragseinrichtungen aus der im § 151 Abs. 4 des Beamten-Kranken- und Unfallversicherungsgesetzes bezeichneten gesonderten Rücklage zu bestreiten.
 
 ## Art. 4
