@@ -1009,7 +1009,7 @@ Universitäts(Hochschul)professoren
 (3) Mit Anfall dieser besonderen Dienstalterszulage vermindert sich eine gemäß § 52 Abs. 1 Z 2 zuerkannte Kollegiengeldabgeltung um den siebenfachen Betrag der besonderen Dienstalterszulage, höchstens jedoch auf die gemäß den §§ 51 und 51a gebührende Kollegiengeldabgeltung.
 
 ## § 51
-<!-- {"label":"§ 51","id":"NOR12103225","since":"1988-10-01","amended_by":"BGBl. Nr. 148/1988"} -->
+<!-- {"label":"§ 51","id":"NOR12104081","since":"1989-02-01","amended_by":"BGBl. Nr. 344/1989"} -->
 
 Kollegiengeld an Universitäten
 § 51. (1) Ordentlichen und außerordentlichen Universitätsprofessoren sowie Universitätsassistenten, die zur verantwortlichen Mitarbeit bei Lehrveranstaltungen herangezogen werden (§ 184 Abs. 2 BDG 1979) gebührt für jedes Semester, in dem sie Lehrveranstaltungen abgehalten haben, eine Kollegiengeldabgeltung nach den folgenden Bestimmungen.
@@ -1024,7 +1024,7 @@ Kollegiengeld an Universitäten
 (6) Übt der Universitätsprofessor seine Lehrtätigkeit nur während eines Teiles des Semesters aus, so vermindert sich die Kollegiengeldabgeltung nach dem Verhältnis seiner tatsächlichen Lehrtätigkeit zu seiner auf das ganze Semester bezogenen vollen Lehrverpflichtung.
 (7) Wenn nach den Studienvorschriften Lehrveranstaltungen eines Fachgebietes auf zwei Semester eines Studienjahres ungleich verteilt sind, ist für die Berechnung der Kollegiengeldabgeltung vom Durchschnitt der gemäß Abs. 1 bis 4 anrechenbaren Wochenstundenzahl im Studienjahr auszugehen.
 (8) Einem Universitätsassistenten, der bei Pflichtlehrveranstaltungen ohne remunerierten Lehrauftrag im Sinne des § 184 Abs. 2 BDG 1979 mitgearbeitet hat, gebührt in den nachstehend angeführten Fällen eine Kollegiengeldabgeltung in der Höhe eines Achtels des Grundbetrages gemäß Abs. 2 lit. a für jede Wochenstunde im Semester, höchstens jedoch in der Höhe des Grundbetrages.
-- a) Die Abgeltung gebührt nur für Lehrveranstaltungen, die von wenigstens 30 Hörern inskribiert wurden.
+- a) Die Abgeltung gebührt nur für Lehrveranstaltungen, an denen wenigstens 30 Hörer teilnehmen.
 - b) Die Abgeltung gebührt für die einzige abgehaltene, zur Erfüllung des Studienplanes notwendige Pflichtveranstaltung ihrer Art. c) Ist eine dieser Pflichtveranstaltungen, soweit es sich um
 Proseminare, Übungen, Arbeitsgemeinschaften oder Repetitorien handelt, in Gruppen für je 30 Hörer abgehalten worden, so gebührt die Abgeltung jedem Assistenten, der die Lehrveranstaltungen für eine Gruppe abgehalten hat. Einem Assistenten, der eine Lehrveranstaltung in mehreren solchen Gruppen zu verschiedenen Zeiten abgehalten hat, gebührt die Abgeltung für jede Gruppe.
 - d) Verlangt eine intensiv geführte Übung aus pädagogischen Gründen nicht die Teilung der Lehrveranstaltung in mehrere Gruppen, wohl aber die Betreuung einer großen Zahl von Studierenden durch mehrere Assistenten, so gebührt die Abgeltung für eine solche Lehrveranstaltung jedem Assistenten, der während der vollen angekündigten Zeit der Lehrveranstaltung wenigstens 30 Hörer angeleitet und betreut hat.
