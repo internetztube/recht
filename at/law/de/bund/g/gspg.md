@@ -21,12 +21,12 @@ language_status: "official"
 (2) Der Bundesminister für Finanzen ist ermächtigt, durch Verordnung bestimmte Spiele als Glücksspiele im Sinne des Abs. 1 zu bezeichnen. Eine solche Verordnung ist nur zu erlassen, wenn sie aus Gründen der Rechtssicherheit entsprechend den ordnungs- und fiskalpolitischen Zielsetzungen dieses Bundesgesetzes erforderlich ist.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR12055568","since":"1997-01-01","amended_by":"BGBl. Nr. 747/1996"} -->
+<!-- {"label":"§ 2","id":"NOR12055879","since":"1997-10-01","amended_by":"BGBl. I Nr. 69/1997"} -->
 
-§ 2. (1) Ausspielungen sind Glücksspiele, bei denen der Unternehmer (Veranstalter) den Spielern für eine vermögensrechtliche Leistung eine vermögensrechtliche Gegenleistung in Aussicht stellt.
-(2) Eine Ausspielung mittels eines Glücksspielapparates liegt vor, wenn die Entscheidung über Gewinn und Verlust durch eine mechanische oder elektronische Vorrichtung herbeigeführt wird.
+§2. (1) Ausspielungen sind Glücksspiele, bei denen der Unternehmer (Veranstalter) den Spielern für eine vermögensrechtliche Leistung eine vermögensrechtliche Gegenleistung in Aussicht stellt.
+(2) Eine Ausspielung mittels eines Glücksspielapparates liegt vor, wenn die Entscheidung über Gewinn und Verlust durch eine mechanische oder elektronische Vorrichtung durch den Apparat selbst, also nicht zentralseitig, herbeigeführt oder zur Verfügung gestellt wird.
 (3) Ein Glücksspielautomat ist ein Glücksspielapparat, der die Entscheidung über Gewinn und Verlust selbsttätig herbeiführt oder den Gewinn selbsttätig ausfolgt.
-(4) Eine Ausspielung liegt auch dann vor, wenn die Möglichkeit zur Erlangung der Gegenleistung (Abs. 1) zwar nicht vom Unternehmer (Veranstalter) erbracht wird, aber von diesem oder einem Dritten entsprechend organisiert, veranstaltet oder angeboten wird.
+(4) Eine Ausspielung liegt auch dann vor, wenn die Möglichkeit zur Erlangung der Gegenleistung (Abs.1) zwar nicht vom Unternehmer (Veranstalter) erbracht wird, aber von diesem oder einem Dritten entsprechend organisiert, veranstaltet oder angeboten wird.
 
 ## § 3
 <!-- {"label":"§ 3","id":"NOR12050525","since":"1990-01-01"} -->
@@ -91,6 +91,17 @@ wenn
 **Nummernlotterien**
 § 12. Nummernlotterien sind Ausspielungen, bei denen die Spielanteile durch fortlaufende Nummern gekennzeichnet sind. Die Treffer werden in einer öffentlichen Ziehung ermittelt.
 
+## § 12a
+<!-- {"label":"§ 12a","id":"NOR12055880","since":"1997-10-01","amended_by":"BGBl. I Nr. 69/1997"} -->
+
+**Elektronische Lotterien, Bingo und Keno**
+§12a. Elektronische Lotterien, sind Ausspielungen, bei denen der Spielvertrag über elektronische Medien abgeschlossen, die Entscheidung über Gewinn oder Verlust zentralseitig herbeigeführt oder zur Verfügung gestellt wird und der Spielteilnehmer unmittelbar nach Spielteilnahme vom Ergebnis dieser Entscheidung Kenntnis erlangen kann.
+
+## § 12b
+<!-- {"label":"§ 12b","id":"NOR12055881","since":"1997-10-01","amended_by":"BGBl. I Nr. 69/1997"} -->
+
+§ 12b. Bingo und Keno sind Ausspielungen, bei denen ein Veranstalter Wetten über die Gewinnchancen von Zahlenkombinationen annimmt und durchführt, wobei Gewinne von den Spielteilnehmern durch Übereinstimmung der entsprechenden Zahlenkombinationen mit den ermittelten Gewinnzahlen erzielt werden.
+
 ## § 13
 <!-- {"label":"§ 13","id":"NOR12050476","since":"1990-01-01"} -->
 
@@ -99,15 +110,15 @@ wenn
 (2) Die Ausspielungen nach den §§ 6 bis 12 können ein- oder mehrstufig durchgeführt werden.
 
 ## § 14
-<!-- {"label":"§ 14","id":"NOR12052640","since":"1993-11-01","amended_by":"BGBl. Nr. 695/1993"} -->
+<!-- {"label":"§ 14","id":"NOR12055882","since":"1997-10-01","amended_by":"BGBl. I Nr. 69/1997"} -->
 
 **Übertragung von Ausspielungen**
 **Konzession**
-§ 14. (1) Der Bundesminister für Finanzen kann das Recht zur Durchführung der Ausspielungen nach den §§ 6 bis 12 durch Erteilung einer Konzession übertragen.
+§ 14. (1) Der Bundesminister für Finanzen kann das Recht zur Durchführung der Ausspielungen nach den §§ 6 bis 12b durch Erteilung einer Konzession übertragen.
 (2) Die Konzession nach Abs. 1 darf nur einem Konzessionswerber erteilt werden, der
 - 1. eine Kapitalgesellschaft mit dem Sitz im Inland ist,
 - 2. keine Eigentümer (Gesellschafter) hat, die über einen beherrschenden Einfluß verfügen und durch deren Einfluß eine Zuverlässigkeit in ordnungspolitischer Hinsicht nicht gewährleistet ist,
-- 3. einen Aufsichtsrat und ein eingezahltes Stamm- bzw. Grundkapital von mindestens 300 Millionen Schilling hat,
+- 3. einen Aufsichtsrat und ein eingezahltes Stamm- bzw. Grundkapital von zumindest 1 500 Millionen Schilling hat, wobei die rechtmäßige Mittelherkunft in geeigneter Art und Weise nachzuweisen ist,
 - 4. Geschäftsleiter bestellt, die auf Grund entsprechender Vorbildung fachlich geeignet sind, über die für den ordnungsgemäßen Geschäftsbetrieb erforderlichen Eigenschaften und Erfahrungen verfügen und gegen die kein Ausschließungsgrund nach § 13 der Gewerbeordnung 1973, BGBl. Nr. 50/1974, vorliegt und
 - 5. auf Grund der Umstände (insbesondere Erfahrungen, Kenntnisse und Eigenmittel) erwarten läßt, daß er für den Bund den besten Abgabenertrag (Konzessionsabgabe und Wettgebühren) erzielt sowie
 - 6. bei dem die Struktur des allfälligen Konzerns, dem der oder die Eigentümer, die eine qualifizierte Beteiligung an dem Unternehmen halten, angehören, eine wirksame Aufsicht über den Konzessionär nicht behindert.
@@ -134,7 +145,7 @@ wenn
 §15a. Die Erweiterung des Geschäftsgegenstandes des Konzessionärs bedarf der Bewilligung des Bundesministers für Finanzen. Die Bewilligung ist zu erteilen, wenn keine Beeinträchtigung des Aufkommens des Bundes aus Konzessionsabgabe oder Wettgebühren zu erwarten ist.
 
 ## § 16
-<!-- {"label":"§ 16","id":"NOR12051255","since":"1991-04-01","amended_by":"BGBl. Nr. 344/1991"} -->
+<!-- {"label":"§ 16","id":"NOR12055883","since":"1997-10-01","amended_by":"BGBl. I Nr. 69/1997"} -->
 
 **Spielbedingungen und Vertrieb**
 § 16. (1) Der Konzessionär hat für die übertragenen Glücksspiele Spielbedingungen aufzustellen; diese bedürfen der vorherigen Bewilligung des Bundesministers für Finanzen. Die bewilligten Spielbedingungen sind im Amtsblatt zur Wiener Zeitung zu verlautbaren und in den Geschäftslokalen des Konzessionärs und bei seinen Vertriebsstellen (Annahmestellen) zur Einsicht aufzulegen.
@@ -164,12 +175,21 @@ wenn
 - 1. die Höhe des vom Spielteilnehmer zu leistenden Wetteinsatzes und Verwaltungskostenbeitrages;
 - 2. die Geltendmachung und die Auszahlung der Gewinne;
 - 3. die Anzahl und die Höhe der Gewinne.
-(7) Der Konzessionär hat im Falle einer Zusammenlegung (Poolung) von ihm übertragenen Glücksspielen mit Spielen von Glücksspielbetreibern im Ausland nähere Bestimmungen für eine Poolung der Spiele in die Spielbedingungen aufzunehmen.
-(8) Die Ziehungen des Lottos, des Zusatzspieles, der Klassenlotterie, des Zahlenlottos, der Nummernlotterien, die Ersatzziehungen des Totos und Ziehungen im Sinne des § 13 sind unter Aufsicht eines öffentlichen Notars durchzuführen.
-(9) Bei der Klassenlotterie und bei Sofort- und Nummernlotterien sind der Losdruck, bei Sofortlotterien auch die Treffereinmischung durch einen öffentlichen Notar zu überprüfen. Für den Fall des Losdruckes in der Österreichischen Staatsdruckerei ist § 13 des Staatsdruckereigesetzes, BGBl. Nr. 340/1981, anzuwenden. Sofern bei der Klassenlotterie die Ausgabe körperlicher Lose unterbleibt, sind die entsprechenden automationsunterstützten Verfahren von einem öffentlichen Notar zu überprüfen.
-(10) Der Konzessionär hat im Inland den Vertrieb der Klassenlotterie und des Zahlenlottos über Geschäftsstellen der Klassenlotterie und über Lottokollekturen durchzuführen.
-(11) Der Konzessionär hat mit Geschäftsstellen der Klassenlotterie Vertriebsverträge, ausgenommen Regelungen betreffend Loszuteilungen, auf die Dauer von mindestens drei Lotterien abzuschließen.
-(12) Bei Abschluß von Verträgen für Spiele gemäß Abs. 2 sind Tabakverschleißgeschäfte bevorzugt zu berücksichtigen, wenn sie von folgenden Personen betrieben werden:
+(7) In den Spielbedingungen für Elektronische Lotterien sind jedenfalls zu regeln:
+- 1. die Höhe des vom Spielteilnehmer zu leistenden Wetteinsatzes und eines allfälligen Verwaltungskostenbeitrages;
+- 2. das Verhältnis der Gewinnsumme zur Summe der Wetteinsätze;
+- 3. die Geltendmachung und die Auszahlung der Gewinne.
+(8) In den Spielbedingungen für Bingo und Keno sind jedenfalls zu regeln:
+- 1. die Höhe des vom Spielteilnehmer zu leistenden Wetteinsatzes und eines allfälligen Verwaltungskostenbeitrages;
+- 2. das Verhältnis der Gewinnsumme zur Summe der eingezahlten Wetteinsätze bzw. das Verhältnis des Wetteinsatzes zum auszuzahlenden Gewinn;
+- 3. die Geltendmachung und die Auszahlung der Gewinne;
+- 4. nähere Bestimmungen über die Ziehungen.
+(9) Der Konzessionär hat im Falle einer Zusammenlegung (Poolung) von ihm übertragenen Glücksspielen mit Spielen von Glücksspielbetreibern im Ausland nähere Bestimmungen für eine Poolung der Spiele in die Spielbedingungen aufzunehmen.
+(10) Die Ziehungen des Lottos, des Zusatzspieles, der Klassenlotterie, des Zahlenlottos, der Nummernlotterien, die Ersatzziehungen des Totos und Ziehungen im Sinne des § 13 sind unter Aufsicht eines öffentlichen Notars durchzuführen.
+(11) Bei der Klassenlotterie und bei Sofort- und Nummernlotterien sind der Losdruck, bei Sofortlotterien auch die Treffereinmischung durch einen öffentlichen Notar zu überprüfen. Für den Fall des Losdruckes in der Österreichischen Staatsdruckerei ist § 13 des Staatsdruckereigesetzes, BGBl. Nr. 340/1981, anzuwenden. Sofern bei der Klassenlotterie die Ausgabe körperlicher Lose unterbleibt, sind die entsprechenden automationsunterstützten Verfahren von einem öffentlichen Notar zu überprüfen.
+(12) Der Konzessionär hat im Inland den Vertrieb der Klassenlotterie und des Zahlenlottos über Geschäftsstellen der Klassenlotterie und über Lottokollekturen durchzuführen.
+(13) Der Konzessionär hat mit Geschäftsstellen der Klassenlotterie Vertriebsverträge, ausgenommen Regelungen betreffend Loszuteilungen, auf die Dauer von mindestens drei Lotterien abzuschließen.
+(14) Bei Abschluß von Verträgen für Spiele gemäß Abs. 2 sind Tabakverschleißgeschäfte bevorzugt zu berücksichtigen, wenn sie von folgenden Personen betrieben werden:
 - 1. Inhaber einer Amtsbescheinigung oder eines Opferausweises nach § 4 des Opferfürsorgegesetzes BGBl. Nr. 183/1947;
 - 2. Empfänger einer Beschädigtenrente nach dem Kriegsopferversorgungsgesetz 1957, BGBl. Nr. 152, oder dem Heeresversorgungsgesetz, BGBl. Nr. 27/1964, wenn ihre Erwerbsfähigkeit um mindestens 50 vH gemindert ist;
 - 3. Empfänger einer Witwenrente oder Witwenbeihilfe nach dem Opferfürsorgegesetz, dem Kriegsopferversorgungsgesetz 1957 oder dem Heeresversorgungsgesetz;
@@ -177,25 +197,27 @@ wenn
 Bei der Vergabe ist insbesondere auf die für einen befriedigenden Vertrieb erforderliche Geschäftstüchtigkeit, die Verfügung über voll entsprechende Geschäftsräumlichkeiten sowie die günstige örtliche Lage Bedacht zu nehmen.
 
 ## § 17
-<!-- {"label":"§ 17","id":"NOR12055570","since":"1997-01-01","amended_by":"BGBl. Nr. 747/1996"} -->
+<!-- {"label":"§ 17","id":"NOR12055884","since":"1997-10-01","amended_by":"BGBl. I Nr. 69/1997"} -->
 
 Konzessionsabgabe
 § 17. (1) Der Konzessionär hat für die Überlassung des Rechts zur Durchführung der Glücksspiele eine Konzessionsabgabe zu entrichten.
 (2) Die Konzessionsabgabe ist eine ausschließliche Bundesabgabe.
-(3) Die Bemessungsgrundlage der Konzessionsabgabe bildet die Summe der Wetteinsätze der Glücksspiele während eines Kalenderjahres. Die Konzessionsabgabe beträgt:
+(3) Die Bemessungsgrundlage der Konzessionsabgabe bildet für die in Z 1 bis 5 und 7 genannten Ausspielungen die Summe der Wetteinsätze der Glücksspiele während eines Kalenderjahres, für die in Z 6 genannten Ausspielungen die Jahresbruttospieleinnahmen, das sind die im Kalenderjahr dem Konzessionär zugekommenen Wetteinsätze abzüglich Ausschüttungen (Gewinne). Die Konzessionsabgabe beträgt:
 1. für Lotto, Toto und Zusatzspiele nach § 8
-für die ersten 1 200 Mill. S ......... 18,5 vH,
-für die nächsten 200 Mill. S ......... 19,5 vH,
-für die nächsten 200 Mill. S ......... 20,5 vH,
-für die nächsten 200 Mill. S ......... 21,5 vH,
-für die nächsten 200 Mill. S ......... 22,5 vH,
-für die nächsten 200 Mill. S ......... 24 vH,
-für die nächsten 200 Mill. S ......... 26 vH,
-für alle weiteren Beträge ............ 27,5 vH;
-2. für Sofortlotterien .................. 17,5 vH;
-3. für die Klassenlotterie .............. 2 vH;
-4. für das Zahlenlotto .................. 27,5 vH;
-5. für Nummernlotterien ................. 17,5 vH.
+für die ersten 1 200 Millionen Schilling ....... 18,5 vH,
+für die nächsten 200 Millionen Schilling ....... 19,5 vH,
+für die nächsten 200 Millionen Schilling ....... 20,5 vH,
+für die nächsten 200 Millionen Schilling ....... 21,5 vH,
+für die nächsten 200 Millionen Schilling ....... 22,5 vH,
+für die nächsten 200 Millionen Schilling ....... 24 vH,
+für die nächsten 200 Millionen Schilling ....... 26 vH,
+für alle weiteren Beträge ...................... 27,5 vH;
+2. für Sofortlotterien ............................ 17,5 vH;
+3. für die Klassenlotterie ........................ 2 vH;
+4. für das Zahlenlotto ............................ 27,5 vH;
+5. für Nummernlotterien ........................... 17,5 vH;
+6. für Elektronische Lotterien .................... 24 vH;
+7. für Bingo und Keno ............................. 27,5 vH.
 (4) Für die Erhebung der Konzessionsabgabe ist das Finanzamt für Gebühren und Verkehrsteuern zuständig, in dessen örtlichem Wirkungsbereich der Sitz des Konzessionärs liegt.
 (5) Die Konzessionsabgabe ist jeweils am 20. des der Leistung der Wetteinsätze folgenden Kalendermonats fällig; bei Sofortlotterien berechnet sich die Frist ab dem Zeitpunkt, in dem im Verhältnis zwischen Konzessionär und Vertriebsstelle die Abrechenbarkeit der geleisteten Wetteinsätze oder Spieleinsätze eingetreten ist. Bis zum Zeitpunkt der Fälligkeit hat der Konzessionär über die abzuführenden Beträge an Konzessionsabgabe dem Finanzamt für Gebühren und Verkehrsteuern eine Abrechnung vorzulegen. Dieser Abrechnung sind Unterlagen anzuschließen, die eine Überprüfung der Wetteinsätze oder Spieleinsätze der Glücksspiele während des Abrechnungszeitraumes gewährleisten. Die Abrechnung gilt als Abgabenerklärung.
 (6) Der Konzessionär trägt die Wettgebühren nach dem Gebührengesetz, BGBl. Nr. 267/1957, in der jeweils geltenden Fassung für die durchgeführten Glücksspiele.
@@ -213,14 +235,14 @@ Konzessionsabgabe ............................ 4 vH.
 (2) Treten Umstände auf, die darauf schließen lassen, daß die in §14 Abs.2 Z2 verlangte Zuverlässigkeit dieser Personen nicht mehr gegeben ist, so kann der Bundesminister für Finanzen die Ausübung des Stimmrechtes im Zusammenhang mit Aktien oder Anteilen, die von einer dieser Personen gehalten werden, durch Bescheid aussetzen.
 
 ## § 19
-<!-- {"label":"§ 19","id":"NOR12052643","since":"1994-01-01","amended_by":"BGBl. Nr. 695/1993"} -->
+<!-- {"label":"§ 19","id":"NOR12055885","since":"1997-10-01","amended_by":"BGBl. I Nr. 69/1997"} -->
 
-Aufsicht
-§ 19. (1) Der Bundesminister für Finanzen hat den Konzessionär auf die Einhaltung der Bestimmungen dieses Bundesgesetzes, des Konzessionsbescheides sowie sonstiger, auf Grund dieses Bundesgesetzes erlassener Bescheide des Bundesministers für Finanzen zu überwachen. Zu diesem Zweck kann der Bundesminister für Finanzen in die Bücher und Schriften des Konzessionärs Einsicht nehmen; er kann Überprüfungen an Ort und Stelle vornehmen oder durch Abschlußprüfer oder sonstige sachverständige Personen vornehmen lassen und vom Konzessionär Auskünfte über Geschäftsvorfälle, die Vorlage von Zwischenabschlüssen und von Ausweisen in bestimmter Form und Gliederung verlangen; solchen Verlangen hat der Konzessionär unverzüglich nachzukommen. Organe und Personen, deren sich der Bundesminister für Finanzen zur Ausübung seines Aufsichtsrechtes bedient, dürfen die Geschäftsräume des Konzessionärs betreten und haben sich zu Beginn der Amtshandlung unaufgefordert durch Vorlage eines schriftlichen Prüfungsauftrages auszuweisen. Die Kosten der Überwachung trägt der Konzessionär; sie sind vom Bundesminister für Finanzen mit Bescheid zu bemessen.
-(2) Zur Ausübung seines Aufsichtsrechtes hat der Bundesminister für Finanzen unbeschadet des Abs. 1 beim Konzessionär einen Staatskommissär und dessen Stellvertreter zu bestellen. § 26 des Kreditwesengesetzes, BGBl. Nr. 63/1979, in der jeweils geltenden Fassung ist sinngemäß anzuwenden.
+**Aufsicht**
+§19. (1) Der Bundesminister für Finanzen hat den Konzessionär auf die Einhaltung der Bestimmungen dieses Bundesgesetzes, des Konzessionsbescheides sowie sonstiger, auf Grund dieses Bundesgesetzes erlassener Bescheide des Bundesministers für Finanzen zu überwachen. Zu diesem Zweck kann der Bundesminister für Finanzen in die Bücher und Schriften des Konzessionärs Einsicht nehmen; er kann Überprüfungen an Ort und Stelle vornehmen oder durch Abschlußprüfer oder sonstige sachverständige Personen vornehmen lassen und vom Konzessionär Auskünfte über Geschäftsvorfälle, die Vorlage von Zwischenabschlüssen und von Ausweisen in bestimmter Form und Gliederung verlangen; solchen Verlangen hat der Konzessionär unverzüglich nachzukommen. Organe und Personen, deren sich der Bundesminister für Finanzen zur Ausübung seines Aufsichtsrechtes bedient, dürfen die Geschäftsräume des Konzessionärs betreten und haben sich zu Beginn der Amtshandlung unaufgefordert durch Vorlage eines schriftlichen Prüfungsauftrages auszuweisen. Die Kosten der Überwachung trägt der Konzessionär; der Bundesminister für Finanzen hat den jährlichen Personal- und Sachaufwand für die Überwachung des Konzessionärs gemäß den Richtlinien zu §14 Abs.5 BHG mit Bescheid zu bemessen und dem Konzessionär innerhalb von drei Monaten nach Ablauf jedes Quartals zur Zahlung innerhalb von 14 Tagen vorzuschreiben.
+(2) Zur Ausübung seines Aufsichtsrechtes hat der Bundesminister für Finanzen unbeschadet des Abs.1 beim Konzessionär einen Staatskommissär und dessen Stellvertreter zu bestellen. §26 des Kreditwesengesetzes, BGBl. Nr.63/1979, in der jeweils geltenden Fassung ist sinngemäß anzuwenden.
 (3) Ein Mitglied des Aufsichtsrates der Gesellschaft des Konzessionärs ist über Vorschlag des Bundesministers für Finanzen zu bestellen. Ein weiteres Mitglied des Aufsichtsrates der Gesellschaft des Konzessionärs ist über Vorschlag der Österreichischen Bundes-Sportorganisation zu bestellen.
 (4) Der geprüfte Jahresabschluß, Lagebericht, Konzernabschluß und Konzernlagebericht sowie der Prüfungsbericht über den Jahresabschluß, Lagebericht, Konzernabschluß und Konzernlagebericht sind vom Konzessionär längstens innerhalb von sechs Monaten nach Abschluß des Geschäftsjahres dem Bundesminister für Finanzen vorzulegen.
-(5) Der Konzessionär hat den öffentlichen Notar nach § 16 Abs. 8 und 9 spätestens zwei Monate vor Ablauf eines Kalenderjahres nach vorheriger Anzeige der beabsichtigten Bestellung an den Bundesminister für Finanzen für das folgende Kalenderjahr zu bestellen. Der bestellte öffentliche Notar hat dem Bundesminister für Finanzen bis spätestens zwei Monate nach Ablauf des Kalenderjahres, für das er bestellt wurde, über die Ergebnisse seiner Überprüfungen zu berichten. Der Bundesminister für Finanzen kann die Bestellung nach dem ersten Satz untersagen, wenn eine ordnungsgemäße Aufsicht und Überwachung durch den zur Bestellung vorgesehenen öffentlichen Notar nicht gewährleistet erscheint.
+(5) Der Konzessionär hat den öffentlichen Notar nach §16 Abs.8 und 9 spätestens zwei Monate vor Ablauf eines Kalenderjahres nach vorheriger Anzeige der beabsichtigten Bestellung an den Bundesminister für Finanzen für das folgende Kalenderjahr zu bestellen. Der bestellte öffentliche Notar hat dem Bundesminister für Finanzen bis spätestens zwei Monate nach Ablauf des Kalenderjahres, für das er bestellt wurde, über die Ergebnisse seiner Überprüfungen zu berichten. Der Bundesminister für Finanzen kann die Bestellung nach dem ersten Satz untersagen, wenn eine ordnungsgemäße Aufsicht und Überwachung durch den zur Bestellung vorgesehenen öffentlichen Notar nicht gewährleistet erscheint.
 
 ## § 20
 <!-- {"label":"§ 20","id":"NOR12054943","since":"1996-01-01","amended_by":"BGBl. Nr. 201/1996"} -->
@@ -231,7 +253,7 @@ Sportförderung
 (3) Die Mittel nach Abs. 1 und 2 erhöhen sich um jenen Betrag, um den der dem Toto nach dem Verhältnis der Wetteinsätze des Totos zu den gesamten Wetteinsätzen der vom Konzessionär nach den §§ 6 bis 8 durchgeführten Ausspielungen zuzurechnende Anteil am jährlichen Abgabenertrag des Bundes die Mittel nach Abs. 1 und 2 übersteigt.
 
 ## § 21
-<!-- {"label":"§ 21","id":"NOR12052644","since":"1993-11-01","amended_by":"BGBl. Nr. 695/1993"} -->
+<!-- {"label":"§ 21","id":"NOR12055886","since":"1997-10-01","amended_by":"BGBl. I Nr. 69/1997"} -->
 
 Spielbanken
 Konzession
@@ -239,7 +261,7 @@ Konzession
 (2) Eine Konzession nach Abs. 1 darf nur einem Konzessionswerber erteilt werden, der
 - 1. eine Aktiengesellschaft mit dem Sitz im Inland ist,
 - 2. keine Aktionäre hat, die über einen beherrschenden Einfluß verfügen und durch deren Einfluß eine Zuverlässigkeit in ordnungspolitischer Hinsicht nicht gewährleistet ist,
-- 3. über ein eingezahltes Grundkapital von mindestens 100 Millionen Schilling verfügt,
+- 3. über ein eingezahltes Grundkapital von mindestens 300 Millionen Schilling verfügt, wobei die rechtmäßige Mittelherkunft in geeigneter Weise nachzuweisen ist,
 - 4. Geschäftsleiter bestellt, die auf Grund entsprechender Vorbildung fachlich geeignet sind, über die für den ordnungsgemäßen Geschäftsbetrieb erforderlichen Eigenschaften und Erfahrungen verfügen und gegen die kein Ausschließungsgrund nach § 13 der Gewerbeordnung 1973, BGBl. Nr. 50/1974, vorliegt und
 - 5. auf Grund der Umstände (insbesondere Erfahrungen, Kenntnisse und Eigenmittel) erwarten läßt, daß er unter Beachtung der Vorschriften dieses Bundesgesetzes über den Schutz der Spielteilnehmer für die Gebietskörperschaften den besten Spielbankabgabenertrag erzielt sowie
 - 6. bei dem die Struktur des allfälligen Konzerns, dem der oder die Eigentümer, die eine qualifizierte Beteiligung an dem Unternehmen halten, angehören, eine wirksame Aufsicht über den Konzessionär nicht behindert.
@@ -328,12 +350,12 @@ für alle weiteren Beträge .......... 80 vH.
 - 2. von den Jahresbruttospieleinnahmen aus sonstigen in der Spielbank betriebenen Glücksspielen 48 vH.
 
 ## § 29
-<!-- {"label":"§ 29","id":"NOR12051259","since":"1991-04-01","amended_by":"BGBl. Nr. 344/1991"} -->
+<!-- {"label":"§ 29","id":"NOR12055887","since":"1997-10-01","amended_by":"BGBl. I Nr. 69/1997"} -->
 
-§ 29. (1) Für die Erhebung der Spielbankabgabe ist das Finanzamt für Gebühren und Verkehrsteuern zuständig, in dessen örtlichem Wirkungsbereich die Geschäftsleitung des Konzessionärs gelegen ist.
+§29. (1) Für die Erhebung der Spielbankabgabe ist das Finanzamt für Gebühren und Verkehrsteuern zuständig, in dessen örtlichem Wirkungsbereich die Geschäftsleitung des Konzessionärs gelegen ist.
 (2) Die Spielbankabgabe ist am 10. des der Spieleinnahme folgenden zweiten Kalendermonats fällig. Bis zum selben Zeitpunkt hat der Konzessionär über die abzuführenden Beträge an Spielbankabgabe dem Finanzamt für Gebühren und Verkehrsteuern eine nach Spielbanken gegliederte Abrechnung vorzulegen. Diese Abrechnung gilt als Abgabenerklärung.
-(3) Das Finanzamt ist unbeschadet der Befugnisse, die ihm nach der Bundesabgabenordnung, BGBL. Nr. 194/1961, in der jeweils geltenden Fassung, zustehen, berechtigt, den Betrieb der Spielbank zu überwachen. Insbesondere dürfen Organe des Finanzamtes zu Überwachungszwecken während der Spielzeit in den Räumen, in denen die Spiele stattfinden, anwesend sein. Der Konzessionär ist verpflichtet, solche Überwachungsmaßnahmen zu dulden. Die mit der Vornahme der Überwachungsmaßnahmen beauftragten Organe haben sich zu Beginn der Amtshandlung unaufgefordert über ihre Person und darüber auszuweisen, daß sie zur Vornahme der Überwachungsmaßnahmen berechtigt sind. Die Kosten der Überwachung trägt der Konzessionär; sie sind vom Finanzamt zu bemessen.
-(4) Auf die Umrechnung von Tagesspieleinnahmen in fremder Währung findet § 10 Wertzollgesetz 1980, BGBl. Nr. 221, sinngemäß Anwendung.
+(3) Das Finanzamt ist unbeschadet der Befugnisse, die ihm nach der Bundesabgabenordnung, BGBL. Nr.194/1961, in der jeweils geltenden Fassung, zustehen, berechtigt, den Betrieb der Spielbank zu überwachen. Insbesondere dürfen Organe des Finanzamtes zu Überwachungszwecken während der Spielzeit in den Räumen, in denen die Spiele stattfinden, anwesend sein. Der Konzessionär ist verpflichtet, solche Überwachungsmaßnahmen zu dulden. Die mit der Vornahme der Überwachungsmaßnahmen beauftragten Organe haben sich zu Beginn der Amtshandlung unaufgefordert über ihre Person und darüber auszuweisen, daß sie zur Vornahme der Überwachungsmaßnahmen berechtigt sind. Die Kosten der Überwachung trägt der Konzessionär; das Finanzamt hat den monatlichen Personal- und Sachaufwand für die Überwachung des Konzessionärs gemäß den Richtlinien zu §14 Abs.5 BHG mit Bescheid zu bemessen und dem Konzessionär innerhalb von drei Monaten nach Ablauf jedes Kalendermonates zur Zahlung innerhalb von 14 Tagen vorzuschreiben.
+(4) Auf die Umrechnung von Tagesspieleinnahmen in fremder Währung findet §10 Wertzollgesetz1980, BGBl. Nr.221, sinngemäß Anwendung.
 
 ## § 30
 <!-- {"label":"§ 30","id":"NOR12050493","since":"1990-01-01"} -->
@@ -343,10 +365,10 @@ für alle weiteren Beträge .......... 80 vH.
 (2) Treten Umstände auf, die darauf schließen lassen, daß die in §21 Abs.2 Z2 verlangte Zuverlässigkeit dieser Personen nicht gegeben ist, so kann der Bundesminister für Finanzen die Ausübung des Stimmrechts im Zusammenhang mit Aktien, die von dieser Person gehalten werden, durch Bescheid aussetzen.
 
 ## § 31
-<!-- {"label":"§ 31","id":"NOR12052649","since":"1994-01-01","amended_by":"BGBl. Nr. 695/1993"} -->
+<!-- {"label":"§ 31","id":"NOR12055888","since":"1997-10-01","amended_by":"BGBl. I Nr. 69/1997"} -->
 
-Aufsicht
-§ 31. (1) Der Bundesminister für Finanzen hat den Konzessionär auf die Einhaltung der Bestimmungen dieses Bundesgesetzes, des Konzessionsbescheides sowie sonstiger, auf Grund dieses Bundesgesetzes erlassener Bescheide des Bundesministers für Finanzen zu überwachen. Zu diesem Zweck kann der Bundesminister für Finanzen auch in die Bücher und Schriften des Konzessionärs Einschau nehmen; er kann Überprüfungen an Ort und Stelle vornehmen oder durch Abschlußprüfer oder sonstige sachverständige Personen vornehmen lassen und vom Konzessionär Auskünfte über Geschäftsvorfälle, die Vorlage von Zwischenabschlüssen und von Ausweisen in bestimmter Form und Gliederung verlangen; solchen Verlangen hat der Konzessionär unverzüglich zu entsprechen. Organe und Personen, deren sich der Bundesminister für Finanzen zur Ausübung seines Aufsichtsrechtes bedient, dürfen die Geschäftsräume des Konzessionärs betreten und haben sich zu Beginn der Amtshandlung unaufgefordert durch Vorlage eines schriftlichen Prüfungsauftrages auszuweisen. Die Kosten der Überwachung trägt der Konzessionär; sie sind vom Bundesminister für Finanzen zu bemessen.
+**Aufsicht**
+§ 31. (1) Der Bundesminister für Finanzen hat den Konzessionär auf die Einhaltung der Bestimmungen dieses Bundesgesetzes, des Konzessionsbescheides sowie sonstiger, auf Grund dieses Bundesgesetzes erlassener Bescheide des Bundesministers für Finanzen zu überwachen. Zu diesem Zweck kann der Bundesminister für Finanzen auch in die Bücher und Schriften des Konzessionärs Einschau nehmen; er kann Überprüfungen an Ort und Stelle vornehmen oder durch Abschlußprüfer oder sonstige sachverständige Personen vornehmen lassen und vom Konzessionär Auskünfte über Geschäftsvorfälle, die Vorlage von Zwischenabschlüssen und von Ausweisen in bestimmter Form und Gliederung verlangen; solchen Verlangen hat der Konzessionär unverzüglich zu entsprechen. Organe und Personen, deren sich der Bundesminister für Finanzen zur Ausübung seines Aufsichtsrechtes bedient, dürfen die Geschäftsräume des Konzessionärs betreten und haben sich zu Beginn der Amtshandlung unaufgefordert durch Vorlage eines schriftlichen Prüfungsauftrages auszuweisen. Die Kosten der Überwachung trägt der Konzessionär; der Bundesminister für Finanzen hat den jährlichen Personal- und Sachaufwand für die Überwachung des Konzessionärs gemäß den Richtlinien zu § 14 Abs. 5 BHG mit Bescheid zu bemessen und dem Konzessionär innerhalb von drei Monaten nach Ablauf jedes Kalenderjahres zur Zahlung innerhalb von 14 Tagen vorzuschreiben.
 (2) Der Bundesminister für Finanzen hat zur Ausübung seines Aufsichtsrechtes unbeschadet des Abs. 1 bei der Spielbankunternehmung einen Staatskommissär und dessen Stellvertreter zu bestellen. § 26 des Kreditwesengesetzes, BGBl. Nr. 63/1979, in der jeweils geltenden Fassung ist sinngemäß anzuwenden.
 (3) Der geprüfte Jahresabschluß, Lagebericht, Konzernabschluß und Konzernlagebericht sowie der Prüfungsbericht über den Jahresabschluß, Lagebericht, Konzernabschluß und Konzernlagebericht sind vom Konzessionär längstens innerhalb von sechs Monaten nach Abschluß des Geschäftsjahres dem Bundesminister für Finanzen vorzulegen.
 
@@ -466,11 +488,11 @@ Aufsicht
 (2) Gewinnansprüche dürfen nur von den bei der Veranstaltung anwesenden Spielern angemeldet werden. Die Treffer sind in der Reihenfolge der Anmeldung der Gewinnansprüche gegen Einziehung der Tombolakarten zuzuerkennen. Sind in einer Zahlenkombination die Treffer verschiedenwertig oder werden mehr Gewinnansprüche angemeldet als Treffer für die Kombination vorgesehen sind, so ist durch eine Sonderverlosung zu entscheiden, wer von den anspruchsberechtigten Spielern die einzelnen Treffer erhält. Die nicht eingelösten Tombolakarten verbleiben den Spielern.
 
 ## § 46
-<!-- {"label":"§ 46","id":"NOR12051266","since":"1991-04-01","amended_by":"BGBl. Nr. 344/1991"} -->
+<!-- {"label":"§ 46","id":"NOR12055889","since":"1997-10-01","amended_by":"BGBl. I Nr. 69/1997"} -->
 
-§ 46. (1) Zum Zwecke der Überwachung der Einhaltung der Bestimmungen dieses Bundesgesetzes und des Bewilligungsbescheides durch den Veranstalter kann die Bewilligungsbehörde für sonstige Ausspielungen eine Aufsicht bestellen.
-(2) Die Bewilligungsbehörde kann die Aufgaben nach Abs. 1 bei sonstigen Nummernlotterien dem nach dem Veranstaltungsort für die Erhebung der Gebühren und Verkehrsteuern zuständigen Finanzamt und bei allen übrigen sonstigen Ausspielungen dem nach dem Veranstaltungsort zuständigen Finanzamt übertragen.
-(3) Die Aufsicht ist im Bewilligungsbescheid zu bestellen. Das Aufsichtsorgan hat über die sonstige Ausspielung der Bewilligungsbehörde innerhalb eines Monats nach Durchführung zu berichten. Die Kosten der notwendigen Aufsicht hat der Veranstalter zu tragen.
+§46. (1) Zum Zwecke der Überwachung der Einhaltung der Bestimmungen dieses Bundesgesetzes und des Bewilligungsbescheides durch den Veranstalter kann die Bewilligungsbehörde für sonstige Ausspielungen eine Aufsicht bestellen.
+(2) Die Bewilligungsbehörde kann die Aufgaben nach Abs.1 bei sonstigen Nummernlotterien dem nach dem Veranstaltungsort für die Erhebung der Gebühren und Verkehrsteuern zuständigen Finanzamt und bei allen übrigen sonstigen Ausspielungen dem nach dem Veranstaltungsort zuständigen Finanzamt übertragen.
+(3) Die Aufsicht ist im Bewilligungsbescheid zu bestellen. Das Aufsichtsorgan hat über die sonstige Ausspielung der Bewilligungsbehörde innerhalb eines Monats nach Durchführung zu berichten. Die Kosten der Überwachung trägt der Veranstalter; das gemäß Abs.2 für die Überwachung zuständige Finanzamt hat den Personal- und Sachaufwand für die Überwachung der Ausspielung gemäß den Richtlinien zu §14 Abs.5 BHG mit Bescheid zu bemessen und dem Veranstalter innerhalb von drei Monaten nach Durchführung der Ausspielung zur Zahlung innerhalb von 14 Tagen vorzuschreiben.
 
 ## § 47
 <!-- {"label":"§ 47","id":"NOR12050510","since":"1990-01-01"} -->
