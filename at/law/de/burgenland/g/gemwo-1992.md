@@ -171,13 +171,13 @@ Die Zusammensetzung der Landeswahlbehörde und Bezirkswahlbehörden ist vom Land
 Wenn ungeachtet der ordnungsgemäßen Einberufung eine Wahlbehörde, insbesondere am Wahltag, nicht in beschlußfähiger Anzahl zusammentritt oder während einer Amtshandlung beschlußunfähig wird und deren Dringlichkeit einen Aufschub nicht zuläßt, hat der Wahlleiter die Amtshandlung selbständig durchzuführen. In diesem Falle hat er nach Möglichkeit und unter Berücksichtigung der Stärkeverhältnisse der Parteien Vertrauenspersonen heranzuziehen.
 
 ## § 16
-<!-- {"label":"§ 16","id":"LBG40012266","since":"1992-07-01"} -->
+<!-- {"label":"§ 16","id":"LBG40012276","since":"1995-01-01","amended_by":"LGBl. Nr. 10/1995"} -->
 
 **3. Abschnitt**
 **Wahlrecht und Wählbarkeit**
 **§ 16**
 **Wahlberechtigung**
-(1) Zur Wahl des Gemeinderates und zur Wahl des Bürgermeisters sind alle Männer und Frauen wahlberechtigt, die die österreichische Staatsbürgerschaft besitzen, am Stichtag das 19. Lebensjahr vollendet haben, vom Wahlrecht nicht ausgeschlossen sind und in der Gemeinde ihren Wohnsitz haben.
+(1) Zur Wahl des Gemeinderates und zur Wahl des Bürgermeisters sind alle Männer und Frauen wahlberechtigt, die die österreichische Staatsbürgerschaft besitzen, am Stichtag das 18. Lebensjahr vollendet haben, vom Wahlrecht nicht ausgeschlossen sind und in der Gemeinde ihren ordentlichen Wohnsitz haben.
 (2) Ob die Voraussetzungen nach Abs. 1 zutreffen, ist nach dem Stichtag (§ 3) zu beurteilen.
 
 ## § 17
@@ -204,14 +204,14 @@ Vom Wahlrecht zum Gemeinderat und zum Bürgermeister ist ausgeschlossen, wer vom
 (3) Zum Bürgermeister wählbar sind alle nach Abs. 1 wählbaren Männer und Frauen, die die österreichische Staatsbürgerschaft besitzen.
 
 ## § 20
-<!-- {"label":"§ 20","id":"LBG40012277","since":"1992-07-01"} -->
+<!-- {"label":"§ 20","id":"LBG40012309","since":"1995-01-01","amended_by":"LGBl. Nr. 10/1995"} -->
 
 **4. Abschnitt**
 **Erfassung der Wahlberechtigten**
 **§ 20**
 **Wählerevidenz, Wählerverzeichnisse**
-(1) Von den Gemeinden ist entsprechend den Bestimmungen des Wählerevidenzgesetzes 1973, BGBl. Nr. 601, in der Fassung BGBl. Nr. 427/1985 und BGBl. Nr. 148/1990, eine ständige Evidenz der Wahlberechtigten zu führen; dabei sind jedoch die §§ 2 Abs. 5 und 2a des Waählerevidenzgesetzes 1973 nicht anzuwenden.
-(2) Auf Grundlage der Wählerevidenz nach Abs. 1 sind die Wahlberechtigten von den Gemeinden in Wählerverzeichnisse einzutragen. In die Wählerverzeichnisse sind außer den bereits in die Wählerevidenz eingetragenen Wahlberechtigten auch noch alle österreichischen Staatsbürger aufzunehmen, die am Stichtag (§ 3) das 19. Lebensjahr vollendet haben, in der Gemeinde ihren ordentlichen Wohnsitz haben und nicht vom Wahlrecht ausgeschlossen.
+(1) Von den Gemeinden ist entsprechend den Bestimmungen des Wählerevidenzgesetzes 1973, BGBl. Nr. 601, in der Fassung BGBl. Nr. 427/1985 und BGBl. Nr. 148/1990, eine ständige Evidenz der Wahlberechtigten zu führen; dabei sind jedoch die §§ 2 Abs. 5 und 2a des Wählerevidenzgesetzes 1973 nicht anzuwenden.
+(2) Auf Grundlage der Wählerevidenz nach Abs. 1 sind die Wahlberechtigten von den Gemeinden in Wählerverzeichnisse einzutragen. In die Wählerverzeichnisse sind außer den bereits in die Wählerevidenz eingetragenen Wahlberechtigten auch noch alle österreichischen Staatsbürger aufzunehmen, die am Stichtag (§ 3) das 18. Lebensjahr vollendet haben, vom Wahlrecht nicht ausgeschlossen sind und in der Gemeinde ihren ordentlichen Wohnsitz haben.
 (3) Jeder Wahlberechtigte darf in einer Gemeinde nur einmal im Wählerverzeichnis eingetragen sein.
 (4) Die Wählerverzeichnisse haben die aus dem Muster in Anlage 1 ersichtlichen Angaben zu enthalten und sind nach Ortschaften, Straßen und Hausnummern, wenn aber eine Gemeinde in Wahlsprengel eingeteilt ist, auch nach Wahlsprengel anzulegen.
 
@@ -1205,6 +1205,13 @@ Die in diesem Gesetz geregelten Angelegenheiten sind, unbeschadet der Zuständig
 (1) Dieses Gesetz tritt mit 1. Juli 1992 in Kraft.
 (2) Mit Inkrafttreten dieses Gesetzes tritt die Gemeindewahlordnung 1982, LGBl. Nr. 27, in der Fassung des Gesetzes LGBl. Nr. 43/1987, außer Kraft.
 (3) Sofern Wahlverfahren, die vor dem Inkrafttreten dieses Gesetzes stattgefunden haben, aufgrund eines Einspruches von der Landeswahlbehörde oder aufgrund einer Wahlanfechtung vom Verfassungsgerichtshof aufgehoben werden, finden auf die Wiederholung dieser Wahlverfahren die bisher geltenden Bestimmungen weiterhin Anwendung.
+
+## Art. 2
+<!-- {"label":"Art. 2","id":"LBG40012283","since":"1995-01-01","amended_by":"LGBl. Nr. 10/1995"} -->
+
+**Artikel II**
+**(LGBl. Nr. 10/1995)**
+Dieses Gesetz tritt mit 1. Jänner 1995 in Kraft.
 
 ## Anl. 1
 <!-- {"label":"Anl. 1","id":"LBG40012256","since":"1992-07-01"} -->
