@@ -45,28 +45,28 @@ language_status: "official"
 (3) Hilfspersonal ist in dem zur Unterstützung der ArbeitsmedizinerInnen und des Fachpersonals notwendigen Ausmaß zu beschäftigen, mindestens aber insgesamt im Ausmaß von regelmäßig 38 Stunden wöchentlich.
 
 ## § 4
-<!-- {"label":"§ 4","id":"NOR12112154","since":"1997-01-01"} -->
+<!-- {"label":"§ 4","id":"NOR12115236","since":"1999-01-01","amended_by":"BGBl. II Nr. 441/1998"} -->
 
 **Räumlichkeiten**
 § 4. (1) Den im arbeitsmedizinischen Zentrum beschäftigten Personen müssen entsprechende Arbeitsräume zur Verfügung stehen.
 (2) Den Arbeitsmediziner/innen müssen geeignete und entsprechend ausgestattete Räume für Untersuchungen zur Verfügung stehen.
-(3) Das arbeitsmedizinische Zentrum muß weiters über folgende Räume verfügen: Warteraum, Laborraum, Raum für funktionsanalytische Untersuchungen, Waschraum, Toilette, Umkleideraum oder Umkleidekabine in der Nähe der für Untersuchungen vorgesehenen Räume.
+(3) Das arbeitsmedizinische Zentrum muß weiters über folgende Räume verfügen: Warteraum, Raum für funktionsanalytische Untersuchungen, Waschraum und Toilette, Umkleideraum oder Umkleidekabine in der Nähe der für Untersuchungen vorgesehenen Räume. Werden die Laboruntersuchungen nicht nachweislich an Speziallabors ausgelagert oder die Verträge gekündigt, ist auch ein Laborraum erforderlich.
 (4) Die Räumlichkeiten des arbeitsmedizinischen Zentrums sind durch eine entsprechende äußere Bezeichnung kenntlich zu machen und in einem solchen Zustand zu halten, daß sie den hygienischen Anforderungen entsprechen.
 (5) Durch entsprechende versperrbare Einrichtungen wie ein Archiv oder eine Ablage muß gewährleistet sein, daß betriebsbezogene Unterlagen und arbeitnehmerbezogene Unterlagen, insbesondere Befunde, Unbefugten nicht zugänglich sind.
 (6) Daten, die zu Zwecken der arbeitsmedizinischen Betreuung verarbeitet werden, müssen vor dem Zugriff Unbefugter in geeigneter Weise geschützt werden.
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR12112155","since":"1997-01-01"} -->
+<!-- {"label":"§ 5","id":"NOR12115237","since":"1999-01-01","amended_by":"BGBl. II Nr. 441/1998"} -->
 
 **Ausstattung und Mittel**
 § 5. (1) Das arbeitsmedizinische Zentrum muß über die Arbeitnehmerschutzvorschriften sowie über die erforderliche einschlägige periodische und nichtperiodische Fachliteratur verfügen.
-(2) Das arbeitsmedizinische Zentrum muß über folgende Ausstattung verfügen: Personenwaage, Körpergrößenmeßgerät, Blutdruckmeßgerät, Notfallausrüstung, Nasenspekulum, Dermatoskop, Otoskop, Audiometer, Sehtestgerät, Spirometer, Zentrifuge, Photometer.
+(2) Das arbeitsmedizinische Zentrum muß über folgende Ausstattung verfügen: Personenwaage, Körpergrößenmeßgerät, Blutdruckmeßgerät, Notfallausrüstung, Nasenspekulum, Dermatoskop, Otoskop, Audiometer, Sehtestgerät und Spirometer.
 (3) Das arbeitsmedizinische Zentrum muß weiters über die notwendigen Geräte zur Durchführung von Messungen auf dem Gebiet des Arbeitnehmerschutzes verfügen. Zur Mindestausstattung gehören:
 - 1. Geräte oder kombiniertes Gerät zur Messung der Beleuchtungsstärke und der Leuchtdichte,
 - 2. Geräte oder kombiniertes Gerät geeignet für die Messung der Behaglichkeitsbedingungen von Luftfeuchte, Lufttemperatur und Luftgeschwindigkeit,
 - 3. Schallpegelmesser mit Prüfschallquelle geeignet für die Messung des A-bewerteten energieäquivalenten Dauerschallpegels,
 - 4. Prüfröhrchenpumpe mit Prüfröhrchenöffner für Prüfröhrchen zur Kurzzeitmessung,
-- 5. Längenmeßgerät.
+(Anm.: Z 5 aufgehoben durch BGBl. II Nr. 441/1998).
 
 ## § 6
 <!-- {"label":"§ 6","id":"NOR12112156","since":"1997-01-01"} -->
