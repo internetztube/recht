@@ -49,19 +49,19 @@ des ihm nach dem Gehaltsgesetz 1956 gebührenden Monatsbezuges mit Ausnahme der 
 (2) Als Beginn der unmittelbaren Vorbereitung eines Einsatzes gilt die Alarmierung zur sofortigen Herstellung der Bereitschaft der Truppe zum Einsatz.
 
 ## § 4
-<!-- {"label":"§ 4","id":"NOR40017098","since":"2002-01-01","amended_by":"BGBl. I Nr. 30/2001"} -->
+<!-- {"label":"§ 4","id":"NOR40048895","since":"2005-01-01","amended_by":"BGBl. I Nr. 130/2003"} -->
 
-Auszahlung
+**Auszahlung**
 § 4. (1) Geldleistungen nach diesem Bundesgesetz sind monatlich im Nachhinein auszuzahlen.
-(2) Ist der Betrag der auszuzahlenden Geldleistung nicht durch 10 Cent teilbar, sind Restbeträge von weniger als 5 Cent zu vernachlässigen und Restbeträge von 5 Cent und mehr als volle 10 Cent auszuzahlen („kaufmännische Rundung”).
+(2) Auszahlungsbeträge oder einzelne Bestandteile der Bezüge sind nötigenfalls auf ganze Cent kaufmännisch zu runden.
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR40017100","since":"2001-04-01","amended_by":"BGBl. I Nr. 30/2001"} -->
+<!-- {"label":"§ 5","id":"NOR40048896","since":"2005-01-01","amended_by":"BGBl. I Nr. 130/2003"} -->
 
-Beginn und Enden des Anspruches
+**Beginn und Enden des Anspruches**
 § 5. (1) Der Anspruch auf die Einsatzzulage entsteht mit dem Tag der Verfügung des Einsatzes und besteht für die Dauer des Einsatzes.
 (2) Der Anspruch auf den Gefahrenzuschlag besteht nur für die Dauer der außergewöhnlichen Gefährdung gemäß § 2a Abs. 1.
-(3) Sind die Voraussetzungen für den Anspruch auf die Einsatzzulage oder den Gefahrenzuschlag nicht für den Zeitraum eines vollen Kalendermonats gegeben, so ist für jeden Kalendertag, an dem kein Anspruch besteht, ein Dreißigstel des Monatsbetrages abzuziehen.
+(3) Sind die Voraussetzungen für den Anspruch auf die Einsatzzulage oder den Gefahrenzuschlag nicht für den Zeitraum eines vollen Kalendermonats gegeben, so ist für jeden Kalendertag, an dem kein Anspruch besteht, der verhältnismäßige Teil des Monatsbetrages abzuziehen.
 
 ## § 6
 <!-- {"label":"§ 6","id":"NOR12063836","since":"1992-07-01"} -->
