@@ -115,6 +115,13 @@ zu leisten.
 
 § 8b. Versorgungsberechtigten, die im August 1998 eine vom Einkommen abhängige Leistung nach diesem Bundesgesetz beziehen, gebührt zu den im August 1998 auszuzahlenden Versorgungsleistungen eine Zusatzzahlung, sofern weder sie noch ihr im gemeinsamen Haushalt lebender Ehegatte im Jahr 1998 Anspruch auf eine zusätzliche Ausgleichszulage nach den sozialversicherungsrechtlichen Vorschriften haben. Die Zusatzzahlung beträgt für Versorgungsberechtigte, die mit dem Ehegatten im gemeinsamen Haushalt leben, 1 950 S und für die übrigen Versorgungsberechtigten 1 300 S. Haben beide Ehegatten Anspruch auf eine vom Einkommen abhängige Leistung und leben sie im gemeinsamen Haushalt, gebührt die Zusatzzahlung zur jeweils höheren einkommensabhängigen Versorgungsleistung. Diese Beträge gelten nicht als Einkommen im Sinne des § 25 des Heeresversorgungsgesetzes.
 
+## § 8c
+<!-- {"label":"§ 8c","id":"NOR12143354","since":"1999-01-01","amended_by":"BGBl. I Nr. 16/1999"} -->
+
+§ 8c. (1) Versorgungsberechtigten, die im Juli 1999 eine vom Einkommen abhängige Leistung nach diesem Bundesgesetz beziehen, gebührt zu den im Juli 1999 auszuzahlenden Versorgungsleistungen eine Zusatzzahlung, sofern weder sie noch ihr im gemeinsamen Haushalt lebender Ehegatte Anspruch auf eine zusätzliche Ausgleichszulage 1999 nach den sozialversicherungsrechtlichen Vorschriften haben. Die Zusatzzahlung beträgt für Versorgungsberechtigte, die mit dem Ehegatten im gemeinsamen Haushalt leben, 900 S und für die übrigen Versorgungsberechtigten 600 S. Haben beide Ehegatten Anspruch auf eine vom Einkommen abhängige Leistung und leben sie im gemeinsamen Haushalt, gebührt die Zusatzzahlung zur jeweils höheren einkommensabhängigen Versorgungsleistung.
+(2) Die Zusatzzahlung gemäß Abs. 1 ist bei Versorgungsberechtigten, die keinen Anspruch auf eine besondere Pensionszulage 1999 nach den sozialversicherungsrechtlichen Vorschriften haben, um den Betrag von 300 S zu erhöhen. Versorgungsberechtigten im Sinne des Abs. 1, die eine besondere Pensionszulage 1999 von weniger als 300 S erhalten, ist die Zusatzzahlung gemäß Abs. 1 um den Differenzbetrag zu den 300 S zu erhöhen.
+(3) Die Beträge gemäß Abs. 1 und 2 gelten nicht als Einkommen im Sinne des § 25 des Heeresversorgungsgesetzes.
+
 ## § 9
 <!-- {"label":"§ 9","id":"NOR12141075","since":"1997-12-30","amended_by":"BGBl. I Nr. 139/1997"} -->
 
