@@ -616,7 +616,7 @@ zu errichten, zu erwerben und zu betreiben oder sich an solchen Einrichtungen zu
 (5) Die für das Land Wien bestehende Gebietskrankenkasse ist ausschließliche Trägerin der Krankenversicherung aller im § 3 Abs. 2 lit. f genannten Personen.
 
 ## § 31
-<!-- {"label":"§ 31","id":"NOR40034202","since":"2002-10-01","amended_by":"BGBl. I Nr. 140/2002"} -->
+<!-- {"label":"§ 31","id":"NOR40036073","since":"2002-10-05","amended_by":"BGBl. I Nr. 155/2002"} -->
 
 **3. UNTERABSCHNITT.**
 **Hauptverband der österreichischen Sozialversicherungsträger**
@@ -671,7 +671,7 @@ Die Aufnahme von Arzneispezialitäten in das Heilmittelverzeichnis (§§ 351c ff
 - 15. für das Zusammenwirken der Versicherungsträger untereinander und mit dem Hauptverband im Bereich des Vertragspartnerrechtes, der Leistungserbringung und Leistungsverrechnung;
 - 16. für die Befreiung von der Rezeptgebühr (Herabsetzung der Rezeptgebühr) sowie für die Befreiung von der Krankenscheingebühr bei Vorliegen einer besonderen sozialen Schutzbedürftigkeit des (der) Versicherten; in diesen Richtlinien ist der für die Befreiung (Herabsetzung) in Betracht kommende Personenkreis nach allgemeinen Gruppenmerkmalen zu umschreiben; darüber hinaus ist eine Befreiungs-(Herabsetzungs-)Möglichkeit im Einzelfall in Berücksichtigung der Familien-, Einkommens- und Vermögensverhältnisse des (der) Versicherten sowie der Art und Dauer der Erkrankung vorzusehen;
 - 16a. für die Befreiung vom Zusatzbeitrag (Herabsetzung des Zusatzbeitrages) für Angehörige nach § 51d bei Vorliegen einer besonderen sozialen Schutzbedürftigkeit des (der) Versicherten; in diesen Richtlinien ist der für die Befreiung (Herabsetzung) in Betracht kommende Personenkreis nach allgemeinen Gruppenmerkmalen zu umschreiben; darüber hinaus ist eine Befreiungs-(Herabsetzungs-)Möglichkeit im Einzelfall in Berücksichtigung der Familien-, Einkommens- und Vermögensverhältnisse des (der) Versicherten vorzusehen;
-- 16b. für die Nachsicht vom Behandlungsbeitrag – Ambulanz bei Vorliegen einer besonderen sozialen Schutzbedürftigkeit des (der) Versicherten;
+- 16b. für die Nachsicht vom Behandlungsbeitrag-Ambulanz bei Vorliegen einer besonderen sozialen Schutzbedürftigkeit des (der) Versicherten nach § 135a Abs. 3 zweiter und dritter Satz;
 - 17. für die Durchführung und Auswertung der Ergebnisse der Jugendlichenuntersuchungen (§ 132a);
 - 18. für die Durchführung und Auswertung der Ergebnisse der Vorsorge(Gesunden)untersuchungen (§ 132b);
 - 19. für die Koordinierung der Aufgaben der Kranken-, Unfall- und Pensionsversicherungsträger bei der Gewährung freiwilliger Leistungen, insbesondere für das koordinierte Zusammenwirken bei der Behandlung von Anträgen;
@@ -1624,13 +1624,14 @@ zu überweisen.
 § 80b. Der Bund leistet in den Geschäftsjahren 1996 und 1997 zur Tragung des Verwaltungs- und Verrechnungsaufwandes der Pensionsversicherungsträger mit Ausnahme der Vergütungen an Sozialversicherungsträger einen Beitrag in der Höhe des Verwaltungs- und Verrechnungsaufwandes des Jahres 1995 mit Ausnahme der Vergütungen an Sozialversicherungsträger. Unterschreitet der tatsächliche Verwaltungs- und Verrechnungsaufwand eines Pensionsversicherungsträgers im betreffenden Geschäftsjahr den für ihn geltenden Betrag, so leistet der Bund den Zuschuß in der Höhe des tatsächlichen Aufwandes.
 
 ## § 81
-<!-- {"label":"§ 81","id":"NOR40023524","since":"2001-08-01","amended_by":"BGBl. I Nr. 99/2001"} -->
+<!-- {"label":"§ 81","id":"NOR40036078","since":"2002-10-05","amended_by":"BGBl. I Nr. 155/2002"} -->
 
 **5. UNTERABSCHNITT.**
 **Gemeinsame Bestimmungen.**
 **Verwendung der Mittel.**
 § 81. (1) Die Mittel der Sozialversicherung dürfen nur für die gesetzlich vorgeschriebenen oder zulässigen Zwecke verwendet werden. Zu den zulässigen Zwecken gehören im Rahmen der Zuständigkeit der Versicherungsträger (des Hauptverbandes) auch die Aufklärung, Information und sonstige Formen der Öffentlichkeitsarbeit sowie die Mitgliedschaft zu gemeinnützigen Einrichtungen, die der Forschung nach den wirksamsten Methoden und Mitteln zur Erfüllung der Aufgaben der Sozialversicherung dienen.
 (2) Zulässig ist auch die Errichtung (Gründung) von oder die Beteiligung an Vereinen, Fonds und Gesellschaften mit beschränkter Haftung im Rahmen von Finanzierungs- und Betreibermodellen, wenn sie der Verbesserung der Servicequalität oder der Erzielung von Einsparungen dient; dabei können auch Gebietskörperschaften einbezogen werden. Unter den gleichen Voraussetzungen ist die Beteiligung von natürlichen oder juristischen Personen an Vereinen, Fonds und Gesellschaften mit beschränkter Haftung, die von einem Versicherungsträger (dem Hauptverband) errichtet (gegründet) wurden, zulässig.
+(3) Zulässig ist auch die Bereitstellung von Mitteln für epidemiologische Maßnahmen und zur Unterstützung von Versicherten und ihren Angehörigen nach Elementarereignissen, wie zum Beispiel Hochwasser, Erdrutsch, Vermurung oder Lawinen. Das Nähere hat der Bundesminister für soziale Sicherheit und Generationen im Einvernehmen mit dem Bundesminister für Finanzen nach Anhörung des Hauptverbandes durch Verordnung zu regeln.
 
 ## § 81a
 <!-- {"label":"§ 81a","id":"NOR40027866","since":"2002-01-01","amended_by":"BGBl. I Nr. 1/2002"} -->
@@ -8552,6 +8553,13 @@ Das Darlehen ist von den in den Z 1 bis 6 genannten Trägern längstens bis 1. O
 **Schlussbestimmungen zu Art. XI des Bundesgesetzes BGBl. I Nr. 132/2002**
 § 601. (1) Die §§ 31 Abs. 5 Z 15 und Abs. 11, 34 Abs. 2, 41a samt Überschrift, 43a samt Überschrift, 321 Abs. 1, 360 Abs. 7 und 545 Abs. 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 132/2002 treten mit 1. Jänner 2003 in Kraft.
 (2) § 34 in der Fassung des Bundesgesetzes BGBl. I Nr. 132/2002 ist für Beitragszeiträume anzuwenden, die nach Ablauf des 31. Dezember 2002 enden; § 41a in der Fassung des Bundesgesetzes BGBl. I Nr. 132/2002 ist auf Prüfungen anzuwenden, die nach Ablauf des 31. Dezember 2002 beginnen.
+
+## § 603
+<!-- {"label":"§ 603","id":"NOR40036082","since":"2002-10-05","amended_by":"BGBl. I Nr. 155/2002"} -->
+
+**Schlussbestimmungen zum Bundesgesetz BGBl. I Nr. 155/2002**
+§ 603. (1) Die §§ 53b samt Überschrift, 57a samt Überschrift und 575 Abs. 7 in der Fassung des Bundesgesetzes BGBl. I Nr. 155/2002 treten mit 1. Oktober 2002 in Kraft.
+(2) § 135a Abs. 2 und 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 155/2002 tritt mit 1. Oktober 2002 in Kraft und ist auf alle anhängigen Fälle, weiters über Antrag des Versicherten auch auf Fälle, in denen der Behandlungsbeitrag-Ambulanz bereits entrichtet wurde, sowie auf Rückerstattungsanträge nach § 135a Abs. 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 155/2002 anzuwenden.
 
 ## Art. 2
 <!-- {"label":"Art. 2","id":"NOR12161101","since":"1989-01-01"} -->

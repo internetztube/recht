@@ -1490,10 +1490,10 @@ C. Steuermeßbeträge.
 (5) Differenzbeträge zu Gunsten des Abgabepflichtigen sind nur insoweit zu verzinsen (Gutschriftszinsen), als die nach Abs.1 gegenüberzustellenden Beträge entrichtet sind.
 
 ## § 206
-<!-- {"label":"§ 206","id":"NOR12050431","since":"1989-12-30","amended_by":"BGBl. Nr. 660/1989"} -->
+<!-- {"label":"§ 206","id":"NOR40036109","since":"2002-10-05","amended_by":"BGBl. I Nr. 155/2002"} -->
 
 §206. Die Oberbehörden sind ermächtigt, in Ausübung des Aufsichtsrechtes die nachgeordneten Abgabenbehörden anzuweisen, von der Festsetzung bestimmter Abgaben ganz oder teilweise Abstand zu nehmen,
-- a) soweit Abgabepflichtige von den Folgen eines durch höhere Gewalt ausgelösten Notstandes betroffen wurden;
+- a) soweit Abgabepflichtige von den Folgen eines durch höhere Gewalt ausgelösten Notstandes betroffen werden, vor allem soweit abgabepflichtige Vorgänge durch Katastrophenschäden (insbesondere Hochwasser-, Erdrutsch-, Vermurungs- und Lawinenschäden) veranlasst worden sind,
 - b) wenn im Einzelfall auf Grund der der Abgabenbehörde zur Verfügung stehenden Unterlagen und der durchgeführten Erhebungen mit Bestimmtheit anzunehmen ist, daß der Abgabenanspruch nicht durchsetzbar sein wird;
 - c) wenn in einer Mehrheit von gleichgelagerten Fällen der behördliche Verwaltungsaufwand außer Verhältnis zur Höhe der festzusetzenden Abgabe steht.
 

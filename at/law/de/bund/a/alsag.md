@@ -60,7 +60,7 @@ language_status: "official"
 (15) Kulturfähige Erde im Sinne dieses Bundesgesetzes ist nicht kontaminiertes bodenidentes oder bodenähnliches mineral-organisches Material, das in den wesentlichen Merkmalen natürlich entstandenem Boden entspricht und relevante Bodenfunktionen (zB Lebensraum-, Filter-, Puffer- und Transformatorfunktion) übernehmen kann. Nicht als kulturfähige Erde gelten reine Mischungen von feinkörnigen mineralischen Substraten mit einem Nährstofflieferanten, zB Sand mit Klärschlamm. Bei Einsatz von organischen Ausgangsmaterialien sind diese vorher einem Humifizierungsprozess (wie Kompostierung oder Vererdung) zu unterziehen.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR40028841","since":"2002-03-30","amended_by":"BGBl. I Nr. 48/2002"} -->
+<!-- {"label":"§ 3","id":"NOR40036061","since":"2002-10-05","amended_by":"BGBl. I Nr. 155/2002"} -->
 
 **II. ABSCHNITT**
 **Altlastenbeitrag**
@@ -80,6 +80,7 @@ Der Nachweis gemäß Z 1 ist durch eine Bestätigung der zuständigen Behörde, 
 (3) Von der Beitragspflicht ausgenommen ist eine Rekultivierungsschicht von maximal 2 m Dicke für Deponien, für Verfüllungen oder im Rahmen von Geländeanpassungen, wenn der Nachweis der Einhaltung folgender Voraussetzungen erbracht wird:
 - 1. Die Rekultivierungsschicht wird aus kulturfähiger Erde (§ 2 Abs. 15) hergestellt, wobei Hausmüll oder hausmüllähnliche Abfälle (einschließlich Abfälle aus der mechanisch-biologischen Behandlung) nicht als Ausgangsmaterial verwendet werden, und
 - 2. die Herstellung erfolgt nach detaillierten Plänen eines konkreten Projekts, wobei die relevanten Bodenfunktionen (zB Lebensraum-, Filter-, Puffer- und Transformatorfunktion) gewährleistet und die Anforderungen der Anlage 1 eingehalten werden.
+(4) Von der Beitragspflicht ausgenommen ist das Ablagern, Verfüllen, Lagern und Befördern von Abfällen, die nachweislich und unmittelbar durch Katastrophenereignisse, insbesondere durch Hochwasser, Erdrutsche, Vermurungen und Lawinen, angefallen sind. Der Nachweis ist durch eine Bestätigung der Gemeinde, in der das Katastrophenereignis stattgefunden hat, zu erbringen. Aus der Bestätigung muss ersichtlich sein, dass die Abfälle unmittelbar durch Katastrophenereignisse angefallen sind. Sofern der Beitragsschuldner nicht selbst Geschädigter der Katastrophenereignisse ist, gilt die Beitragsfreiheit nur dann, wenn der Abgabenvorteil an den Geschädigten der Katastrophenereignisse weitergegeben wird. Dies ist vom Beitragsschuldner in geeigneter Weise auf Rechnungen, Lieferscheinen oder Wiegezetteln für seine Kunden ersichtlich zu machen.
 
 ## § 4
 <!-- {"label":"§ 4","id":"NOR12139557","since":"1996-05-01","amended_by":"BGBl. Nr. 201/1996"} -->
@@ -151,13 +152,13 @@ Als Baurestmassen-, Reststoff- oder Massenabfalldeponien im Sinne dieses Bundesg
 § 8. Der Beitragsschuldner hat fortlaufend Aufzeichnungen zu führen, aus denen die Bemessungsgrundlage, getrennt nach den Beitragssätzen gemäß § 6 Abs. 1 bis 4, sowie Umfang und Zeitpunkt des Entstehens der Beitragsschuld zu ersehen sind. Weiters hat der Beitragsschuldner bei der erstmaligen Anmeldung des Beitrags geeignete Unterlagen insbesondere Bewilligungs- oder Kollaudierungsbescheide zum Nachweis, daß die Zuschläge gemäß § 6 Abs. 2 und 3 nicht zur Anwendung kommen, anzuschließen. Die Aufzeichnungen und Belege, die für die Beitragserhebung von Bedeutung sind, wie insbesondere die Wiegebelege (§ 20 Abs. 1), müssen sieben Jahre aufbewahrt werden.
 
 ## § 9
-<!-- {"label":"§ 9","id":"NOR40016896","since":"2001-04-01","amended_by":"BGBl. I Nr. 27/2001"} -->
+<!-- {"label":"§ 9","id":"NOR40036062","since":"2002-10-05","amended_by":"BGBl. I Nr. 155/2002"} -->
 
 **Erhebung des Beitrags**
 § 9. (1) Die Erhebung des Beitrages obliegt dem Hauptzollamt der Finanzlandesdirektion, in deren Bereich der Beitragsschuldner seinen Sitz oder Wohnsitz hat. Hat der Beitragsschuldner seinen Sitz oder Wohnsitz im Ausland, so ist das Hauptzollamt Innsbruck zuständig.
 (2) Der Beitragschuldner hat spätestens am 15. Tag (Fälligkeitstag) des auf das Kalendervierteljahr (Anmeldungszeitraum) zweitfolgenden Kalendermonates eine Anmeldung bei dem für die Einhebung zuständigen Hauptzollamt einzureichen, in der er den für den Anmeldungszeitraum zu entrichtenden Beitrag selbst zu berechnen hat. Die Anmeldung gilt als Abgabenerklärung. Der Beitragschuldner hat den Beitrag spätestens am Fälligkeitstag zu entrichten.
 (2a) Ein Bescheid nach § 201 BAO ist nicht zu erlassen, wenn der Beitragsschuldner vor Erlassung eines derartigen Bescheides von sich aus die Unrichtigkeit oder Unvollständigkeit durch eine neue Selbstberechnung beseitigt und diese Berichtigung oder Ergänzung spätestens bis zum Ablauf des dem im Abs. 2 genannten Zeitpunkt zweitfolgenden Kalendermonats vornimmt.
-(2b) Der Beitragsschuldner hat in der Anmeldung auch die Menge an übernommenen Abfällen anzugeben, die gemäß § 3 Abs. 2 beitragsfrei sind und eine Kopie der Bestätigung gemäß § 3 Abs. 2 beizulegen.
+(2b) Der Beitragsschuldner hat in der Anmeldung auch die Menge an übernommenen Abfällen anzugeben, die gemäß § 3 Abs. 2 und 4 beitragsfrei sind und eine Kopie der Bestätigung gemäß § 3 Abs. 2 und 4 beizulegen.
 (3) Ein gemäß § 201 BAO, in der jeweils geltenden Fassung, festgesetzter Beitrag hat den in Abs. 2 genannten Fälligkeitstag.
 
 ## § 9a
@@ -337,7 +338,7 @@ Anm. 1: Die Novellierungsanweisung in Art. V Z 2, BGBl. Nr. 325/1990 lautet: „
 | statt | 22 000 000,00 Euro | 300 000 000 S. |
 
 ## Art. 7
-<!-- {"label":"Art. 7","id":"NOR40019238","since":"2001-07-07","amended_by":"BGBl. I Nr. 63/2001"} -->
+<!-- {"label":"Art. 7","id":"NOR40036064","since":"2002-10-05","amended_by":"BGBl. I Nr. 155/2002"} -->
 
 **Artikel VII**
 **Inkrafttreten**
@@ -355,6 +356,8 @@ Anm. 1: Die Novellierungsanweisung in Art. V Z 2, BGBl. Nr. 325/1990 lautet: „
 - 2. §§ 3 Abs. 2 und 9 Abs. 2b in der Fassung des Bundesgesetzes BGBl. I Nr. 27/2001 treten mit 1. April 2001 in Kraft.
 - 3. § 2 Abs. 5 Z 4 tritt mit dem Ablauf des 31. Dezember 2006 außer Kraft.
 (9) Die §§ 12 Abs. 4 und 24 Abs. 2a in der Fassung des Bundesgesetzes BGBl. I Nr. 63/2001 treten mit 1. Jänner 2001 in Kraft.
+(10) § 3 Abs. 4 und § 9 Abs. 2b in der Fassung des Bundesgesetzes BGBl. I Nr. 155/2002 sind auf steuerbare Umsätze anzuwenden, die nach dem 1. Juli 2002 ausgeführt werden.
+(11) § 12 Abs. 4 in der Fassung des Bundesgesetzes BGBl. I Nr. 155/2002 (HWG 2002) tritt mit 1. Jänner 2003 in Kraft.
 
 ## Art. 19
 <!-- {"label":"Art. 19","id":"NOR12161712","since":"1993-12-01"} -->
