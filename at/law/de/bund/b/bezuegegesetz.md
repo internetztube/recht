@@ -1,0 +1,160 @@
+---
+title: "Bezügegesetz"
+short: "Bezügegesetz"
+type: "bundesgesetze"
+first_published: "BGBl. Nr. 273/1972"
+source_id: "10000513"
+country: "at"
+level: "bund"
+language: "de"
+language_status: "official"
+---
+
+# Bezügegesetz
+
+## Art. 1 § 2
+<!-- {"label":"Art. 1 § 2","id":"NOR12007549","since":"1972-07-01"} -->
+
+§ 2. (1) Die Bezüge sind im voraus am Anfang eines jeden Monates, und zwar beginnend mit dem Monat, in dem die Angelobung geleistet wird, auszuzahlen.
+(2) Mit dem Ausscheiden aus der Funktion erlischt der Bezugsanspruch.
+
+## Art. 2 § 3
+<!-- {"label":"Art. 2 § 3","id":"NOR12007550","since":"1972-07-01"} -->
+
+**Artikel II**
+§ 3. Der Anfangsbezug eines Mitgliedes des Nationalrates entspricht dem jeweiligen Gehalt eines Bundesbeamten des Dienststandes der Allgemeinen Verwaltung, Dienstklasse IX, Gehaltsstufe 1, zuzüglich allfälliger Teuerungszulagen.
+
+## Art. 2 § 4
+<!-- {"label":"Art. 2 § 4","id":"NOR12007551","since":"1972-07-01"} -->
+
+§ 4. Der Anfangsbezug eines Mitgliedes des Bundesrates beträgt 50 v. H. des Anfangsbezuges eines Mitgliedes des Nationalrates.
+
+## Art. 2 § 11
+<!-- {"label":"Art. 2 § 11","id":"NOR12007558","since":"1972-07-01"} -->
+
+§ 11. Für die Ermittlung der Höhe der Sonderzahlung gilt § 3 Abs. 3 des Gehaltsgesetzes 1956, BGBl. Nr. 54, sinngemäß.
+
+## Art. 2 § 13
+<!-- {"label":"Art. 2 § 13","id":"NOR12007560","since":"1972-07-01"} -->
+
+§ 13. Der Beitrag, den der Bund nach den bestehenden Bestimmungen den einzelnen Ländern als Entschädigung für die Stellvertreter des Landeshauptmannes zu leisten hat, beträgt 80 v. H. des einem Landeshauptmann nach § 6 zukommenden Anfangsbezuges.
+
+## Art. 3 § 15
+<!-- {"label":"Art. 3 § 15","id":"NOR12007562","since":"1972-07-01"} -->
+
+Artikel III
+§ 15. Für die in diesem Bundesgesetz geregelten Bezüge gilt - unbeschadet der Bestimmung des § 2 Abs. 1 und 2 - auch der Monat als ganzer, in den der Beginn oder das Ende der Amtswirksamkeit fällt.
+
+## Art. 3 § 20
+<!-- {"label":"Art. 3 § 20","id":"NOR12007567","since":"1972-07-01"} -->
+
+§ 20. Der mit der Durchführung dieses Bundesgesetzes verbundene Aufwand wird aus Bundesmitteln bestritten.
+
+## Art. 3 § 21
+<!-- {"label":"Art. 3 § 21","id":"NOR12007568","since":"1972-07-01"} -->
+
+§ 21. Die Bezugsberechtigten dürfen auf die ihnen nach Abschnitt I dieses Bundesgesetzes zukommenden Bezüge und sonstigen Gebühren nicht verzichten.
+
+## Art. 3 § 22
+<!-- {"label":"Art. 3 § 22","id":"NOR12007569","since":"1972-07-01"} -->
+
+§ 22. (1) Die in den Art. I und II dieses Bundesgesetzes geregelten Bezüge und sonstigen Gebühren sind exekutionsfrei.
+(2) Dies gilt auch für Entschädigungen und sonstige Gebühren von Mitgliedern einer Landesregierung oder des Wiener Stadtsenates, wenn unter sinngemäßer Anwendung der Bestimmunen der Artikel I und II und unter Einbeziehung eines Bezuges gemäß den §§ 3 und 4 sowie einer Entschädigung für das Mitglied eines Landtages (des Wiener Gemeinderates) der Bezug des Landeshauptmannes (Bürgermeisters der Stadt Wien) nicht den Bezug eines Bundesministers, der eines Landeshauptmannstellvertreters (Vizebürgermeisters der Stadt Wien) nicht den Bezug eines Staatssekretärs oder der eines sonstigen Mitgliedes der Landesregierung (des Wiener Stadtsenates) nicht den Betrag von 90 v. H. des Bezuges eines Staatssekretärs überschreitet.
+
+## Art. 4 § 24
+<!-- {"label":"Art. 4 § 24","id":"NOR12007571","since":"1972-07-01"} -->
+
+ABSCHNITT II
+Artikel IV
+§ 24. (1) Einem Mitglied des Nationalrates oder des Bundesrates gebührt nach Maßgabe der folgenden Bestimmungen auf Antrag ein monatlicher Ruhebezug, wenn die ruhebezugsfähige Gesamtzeit (§ 25 Abs. 2) mindestens zehn Jahre beträgt.
+(2) Der § 8 des Pensionsgesetzes 1965, BGBl. Nr. 340, ist mit der Maßgabe sinngemäß anzuwenden, daß an die Stelle der Dienstunfähigkeit die Unfähigkeit zur weiteren Funktionsausübung und an die Stelle der ruhegenußfähigen Gesamtdienstzeit die ruhebezugsfähige Gesamtzeit zu treten hat.
+
+## Art. 4 § 26
+<!-- {"label":"Art. 4 § 26","id":"NOR12007573","since":"1972-07-01"} -->
+
+§ 26. (1) 80 v. H. des Bezuges nach § 25 Abs. 1 bilden die Bemessungsgrundlage des Ruhebezuges.
+(2) Der Ruhebezug beträgt bei einer ruhebezugsfähigen Gesamtzeit von zehn Jahren 60 v. H. der Bemessungsgrundlage nach Abs. 1. Er erhöht sich für jedes weitere Jahr um 2 v. H. dieser Bemessungsgrundlage.
+(3) Der Ruhebezug darf die Bemessungsgrundlage nach Abs. 1 nicht übersteigen.
+
+## Art. 4 § 27
+<!-- {"label":"Art. 4 § 27","id":"NOR12007574","since":"1972-07-01"} -->
+
+§ 27. (1) Der Ruhebezug gebührt dem Mitglied des Nationalrates oder des Bundesrates von dem dem Ausscheiden aus der Funktion, frühestens jedoch von dem der Vollendung des 55. Lebensjahres oder dem Eintritt der Unfähigkeit zur weiteren Funktionsausübung folgenden Monatsersten an.
+(2) Wird der Antrag später als drei Monate nach dem sich aus Abs. 1 ergebenden Anfallstag gestellt, so gebührt der Ruhebezug von dem der Einbringung des Antrages folgenden Monatsersten an.
+
+## Art. 4 § 28
+<!-- {"label":"Art. 4 § 28","id":"NOR12007575","since":"1972-07-01"} -->
+
+§ 28. (1) Den Hinterbliebenen eines Mitgliedes des Nationalrates oder des Bundesrates gebühren auf Antrag monatliche Versorgungsbezüge, wenn das Mitglied des Nationalrates oder des Bundesrates am Sterbetag Anspruch auf Ruhebezug gehabt hat oder im Falle der mit Ablauf dieses Tages eingetretenen Unfähigkeit zur weiteren Funktionsausübung gehabt hätte.
+(2) Für die Beurteilung des Anspruches der Hinterbliebenen auf Versorgungsbezüge gelten im übrigen die Bestimmungen der §§ 14 Abs. 2 bis 4, 17 Abs. 1 bis 7, 18 Abs. 2 bis 4 und 19 des Pensionsgesetzes 1965 sinngemäß.
+(3) Der Versorgungsbezug eines Hinterbliebenen gebührt von dem dem Ableben des Mitgliedes des Nationalrates oder des Bundesrates folgenden Monatsersten an. Wird der Antrag nicht binnen drei Monaten nach diesem Tag gestellt, gebührt der Versorgungsbezug von dem der Einbringung des Antrages folgenden Monatsersten an.
+
+## Art. 4 § 29
+<!-- {"label":"Art. 4 § 29","id":"NOR12007576","since":"1972-07-01"} -->
+
+§ 29. (1) Der Witwenversorgungsbezug beträgt 60 v. H. des Ruhebezuges, der der ruhebezugsfähigen Gesamtzeit des Mitgliedes des Nationalrates oder des Bundesrates und dem Bezug nach § 25 Abs. 1 entspricht, mindestens aber 42 v. H. der Bemessungsgrundlage nach § 26 Abs. 1.
+(2) Der Waisenversorgungsbezug beträgt
+- a) für jede Halbwaise 12 v. H. des Ruhebezuges, der der ruhebezugsfähigen Gesamtzeit des Mitgliedes des Nationalrates oder des Bundesrates und dem Bezug nach § 25 Abs. 1 entspricht, mindestens aber 8.4 v. H. der Bemessungsgrundlage nach § 26 Abs. 1,
+- b) für jede Vollwaise 30 v. H. des Ruhebezuges, der der ruhebezugsfähigen Gesamtzeit des Mitgliedes des Nationalrates oder des Bundesrates und dem Bezug nach § 25 Abs. 1 entspricht, mindestens aber 21 v. H. der Bemessungsgrundlage nach § 26 Abs. 1.
+
+## Art. 4 § 30
+<!-- {"label":"Art. 4 § 30","id":"NOR12007577","since":"1972-07-01"} -->
+
+§ 30. Hat ein Mitglied des Nationalrates oder des Bundesrates, das im Jahre 1934 einer dieser Körperschaften angehört hat, infolge politischer oder rassischer Verfolgung (§ 1 des Opferfürsorgegesetzes) den Tod gefunden, so gebühren seinen Hinterbliebenen Versorgungsbezüge unter voller Anrechnung der Zeit vom Ausscheiden aus der Körperschaft im Jahre 1934 bis zum 26. April 1945.
+
+## Art. 6 § 37
+<!-- {"label":"Art. 6 § 37","id":"NOR12007585","since":"1972-07-01"} -->
+
+§ 37. Der Ruhebezug beträgt nach Vollendung des vierten Jahres der Funktionsdauer 50 v. H. des Bezuges nach § 35 Abs. 2 und erhöht sich für jedes weitere Jahr der Funktionsdauer um 6 v. H. dieses Bezuges. Der Ruhebezug darf 80 v. H. des Bezuges nach § 35 Abs. 2 nicht übersteigen.
+
+## Art. 6 § 40
+<!-- {"label":"Art. 6 § 40","id":"NOR12007588","since":"1972-07-01"} -->
+
+§ 40. Zeiten, während welcher eine im Art. 71 des Bundes-Verfassungsgesetzes in der Fassung von 1929 genannte Person mit der Fortführung der Verwaltung betraut war, sind wie Zeiten der Ausübung der entsprechenden Funktion zu behandeln.
+
+## Art. 6 § 42
+<!-- {"label":"Art. 6 § 42","id":"NOR12007590","since":"1972-07-01"} -->
+
+§ 42. (1) Den Hinterbliebenen eines obersten Organs im Sinne des § 35 Abs. 1 gebühren auf Antrag monatliche Versorgungsbezüge, wenn das oberste Organ am Sterbetag Anspruch auf Ruhebezug gehabt hat oder im Falle der mit Ablauf dieses Tages eingetretenen Unfähigkeit zur weiteren Funktionsausübung gehabt hätte.
+(2) Die Bestimmungen des § 28 Abs. 2 und 3 gelten entsprechend.
+
+## Art. 6 § 43
+<!-- {"label":"Art. 6 § 43","id":"NOR12007591","since":"1972-07-01"} -->
+
+§ 43. (1) Der Witwenversorgungsbezug beträgt 60 v. H., der Waisenversorgungsbezug für eine Halbwaise 12 v. H. und der Waisenversorgungsbezug für eine Vollwaise 30 v. H. des Ruhebezuges des obersten Organs.
+(2) Auf die Versorgungsbezüge der Witwe und der Waisen sind die Bestimmungen des § 38 sinngemäß mit der Maßgabe anzuwenden, daß der im § 38 vorgesehenen Vergleichsberechnung bei der Witwe 60 v. H., bei einer Vollwaise 30 v. H. und bei einer Halbwaise 12 v. H. des Bezuges nach § 35 Abs. 2 zugrunde zu legen sind.
+
+## Art. 7 § 45
+<!-- {"label":"Art. 7 § 45","id":"NOR12007594","since":"1972-07-01"} -->
+
+ABSCHNITT III
+Artikel VII
+Übergangsbestimmungen
+§ 45. Dieses Bundesgesetz tritt am 1. Juli 1972 in Kraft. In diesem Zeitpunkt treten die Bundesgesetze vom 29. Feber 1956, BGBl. Nr. 57, über die Bezüge der Mitglieder des Nationalrates und des Bundesrates, bestimmter oberster Organe der Vollziehung und des Präsidenten des Rechnungshofes und vom 15. Dezember 1961, BGBl. Nr. 16/1962, mit dem bestimmten obersten Organen der Vollziehung und des Rechnungshofes Ruhebezüge gewährt werden und das Bundesgesetz vom 29. Feber 1956, BGBl. Nr. 57, über die Bezüge der Mitglieder des Nationalrates und des Bundesrates, bestimmter oberster Organe der Vollziehung und des Präsidenten des Rechnungshofes abgeändert und ergänzt wird, außer Kraft.
+
+## Art. 7 § 46
+<!-- {"label":"Art. 7 § 46","id":"NOR12007595","since":"1972-07-01"} -->
+
+§ 46. Für die in § 1 Abs. 1 genannten obersten Organe sind die ab dem Inkrafttreten dieses Bundesgesetzes gebührenden Bezüge auf Grund der Bestimmungen der §§ 3 bis 8 neu festzusetzen.
+
+## Art. 7 § 47
+<!-- {"label":"Art. 7 § 47","id":"NOR12007596","since":"1972-07-01"} -->
+
+§ 47. (1) Den in den §§ 24 Abs. 1, 34 Abs. 1 und 35 Abs. 1 genannten Personen und deren Hinterbliebenen, die im Zeitpunkt des Inkrafttretens dieses Bundesgesetzes Anspruch auf laufende Zuwendungen oder Ruhe-(Versorgungs-)bezüge nach den bisherigen Bestimmungen gehabt haben, gebühren Ruhe-(Versorgungs-)bezüge nach den Bestimmungen des Abschnittes II dieses Bundesgesetzes. Für diese Personen gilt folgende besondere Bestimmung:
+Die Ruhebezüge gebühren auch vor Vollendung des 55. Lebensjahres.
+(2) Für die in § 35 Abs. 1 umschriebenen Personen und deren Hinterbliebene gelten darüber hinaus folgende Bestimmungen:
+Für die Begründung des Anspruches gelten die bisherigen Bestimmungen. Der für die Bemessung des Ruhebezuges maßgebende Hundertsatz ist unter Zugrundelegung der der bisherigen Ermittlung zugrunde gelegten Funktionsdauer (Dauer der Amtswirksamkeit) unter Berücksichtigung der Bestimmungen des § 35 Abs. 3 bis 6 nach § 37 neu zu berechnen. Ist der auf diese Weise ermittelte Hundertsatz niedriger als der Hundertsatz, der nach den bisherigen Bestimmungen für die Bemessung des Ruhebezuges maßgebend gewesen ist, so ist dieser Hundertsatz weiterhin für die Bemessung des Ruhebezuges maßgebend.
+
+## Art. 7 § 48
+<!-- {"label":"Art. 7 § 48","id":"NOR12007597","since":"1972-07-01"} -->
+
+§ 48. (1) Ehemaligen obersten Organen im Sinne der §§ 24 Abs. 1 und 35 Abs. 1, die nach den bisherigen Vorschriften keinen Anspruch auf Ruhebezüge gehabt haben, gebühren bei Erfüllung der Voraussetzungen auf Antrag Ruhebezüge nach den Bestimmungen der Artikel IV und VI.
+Für diese obersten Organe gelten aber folgende Bestimmungen:
+- 1. Die Ruhebezüge gebühren frühestens ab dem Zeitpunkt des Inkrafttretens dieses Bundesgesetzes, wenn der Antrag binnen sechs Monaten nach dem Inkrafttreten gestellt wird. In allen übrigen Fällen gebührt der Ruhebezug frühestens von dem der Einbringung des Antrages folgenden Monatsersten an.
+- 2. Mit der Erlangung des Anspruches auf Ruhebezug erlischt ein außerordentlicher Versorgungsgenuß. Die nach diesem Zeitpunkt allenfalls noch ausgezahlten außerordentlichen Versorgungsgenüsse sind auf die nach den Bestimmungen der Artikel IV und VI gebührenden Ruhebezüge anzurechnen.
+(2) Auf die Hinterbliebenen von obersten Organen sind die Bestimmungen des Abs. 1 sinngemäß anzuwenden.
+
+## Art. 9 § 51
+<!-- {"label":"Art. 9 § 51","id":"NOR12007600","since":"1972-07-01"} -->
+
+§ 51. Mit der Vollziehung dieses Bundesgesetzes ist, soweit sie nicht gemäß § 50 dem Präsidenten des Nationalrates obliegt, die Bundesregierung betraut. Die Vorbereitung der nach diesem Bundesgesetz der Bundesregierung zukommenden Akte obliegt dem Bundeskanzler.
