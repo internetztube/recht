@@ -649,10 +649,10 @@ Zustellungen
 (5) Für die Akteneinsicht gilt § 47 Abs. 7 sinngemäß.
 
 ## § 58
-<!-- {"label":"§ 58","id":"NOR40023377","since":"2001-09-01"} -->
+<!-- {"label":"§ 58","id":"NOR40051524","since":"2004-05-01"} -->
 
-Disziplinarberufungssenat
-§ 58. (1) Der Disziplinarberufungssenat besteht aus einem Richter des Ruhestandes als Vorsitzendem, zwei Beisitzern aus dem Stand der Beamten des Bundesministeriums für soziale Sicherheit und Generationen, von denen einer rechtskundig sein muss, sowie zwei weiteren Beisitzern.
+**Disziplinarberufungssenat**
+§ 58. (1) Der Disziplinarberufungssenat besteht aus einem Richter als Vorsitzendem, zwei Beisitzern aus dem Stand der Beamten des Bundesministeriums für soziale Sicherheit und Generationen, von denen einer rechtskundig sein muss, sowie zwei weiteren Beisitzern.
 (2) Der Vorsitzende des Disziplinarberufungssenates wird vom Bundesminister für soziale Sicherheit und Generationen im Einvernehmen mit dem Bundesminister für Justiz, die Beisitzer aus dem Stand der Beamten werden vom Bundesministerium für soziale Sicherheit und Generationen bestellt. Die Abteilungsausschüsse der Apothekerkammer bestellen jeweils einen Beisitzer aus der Abteilung. In gleicher Weise ist für den Vorsitzenden und jeden Beisitzer je ein Stellvertreter zu bestellen. Mitglieder (Stellvertreter) des Disziplinarrates und des Kammervorstandes dürfen dem Disziplinarberufungssenat nicht angehören.
 (3) Die Mitglieder des Disziplinarberufungssenates haben ihr Amt unparteiisch auszuüben. Die Beisitzer aus dem Apothekerstand haben vor Antritt ihrer Tätigkeit dem Vorsitzenden die gewissenhafte und unparteiische Erfüllung ihrer Pflichten zu geloben.
 (4) Die Mitglieder des Disziplinarberufungssenates und ihre Stellvertreter werden für eine Funktionsperiode von fünf Jahren bestellt. Neuerliche Bestellungen sind zulässig.
