@@ -82,6 +82,14 @@ Auszahlung
 (3) Ist der sich nach Durchführung der der auszahlenden Stelle obliegenden Abzüge ergebende Betrag nicht durch 10 g teilbar, so sind Restbeträge bis einschließlich 5 g zu vernachlässigen und Restbeträge von mehr als 5 g als volle 10 g auszuzahlen.
 (4) Der Beamte ist verpflichtet, für die Möglichkeit vorzusorgen, daß die ihm gebührenden Geldleistungen unbar auf ein Konto überwiesen werden können. Die Überweisung hat so zu erfolgen, daß der Monatsbezug und die Sonderzahlungen spätestens an den in den Abs. 1 und 2 angeführten Auszahlungstagen zur Verfügung stehen.
 
+## § 8
+<!-- {"label":"§ 8","id":"NOR12099596","since":"1981-07-01","amended_by":"BGBl. Nr. 306/1981"} -->
+
+**Vorrückung**
+§ 8. (1) Der Beamte rückt nach jeweils zwei Jahren in die nächsthöhere für ihn vorgesehene Gehaltsstufe vor. Für die Vorrückung ist, soweit im folgenden nichts anderes bestimmt ist, der Vorrückungsstichtag maßgebend.
+(2) Die Vorrückung findet an dem auf die Vollendung des zweijährigen Zeitraumes folgenden 1. Jänner oder 1. Juli statt (Vorrückungstermin), sofern sie nicht an diesem Tage aufgeschoben oder gehemmt ist. Die zweijährige Frist gilt auch dann als am Vorrückungstermin vollstreckt, wenn sie vor dem Ablauf des dem Vorrückungstermin folgenden 31. März beziehungsweise 30. September endet.
+(3) Der Beamte, dessen Übertritt in den Ruhestand durch die Bundesregierung aufgeschoben worden ist, rückt nach dem Ablauf des Jahres, in dem er das 65. Lebensjahr vollendet hat, nicht mehr vor, wenn er die Anwartschaft auf den vollen Ruhegenuß bereits erlangt hat.
+
 ## § 10
 <!-- {"label":"§ 10","id":"NOR12099084","since":"1980-01-01","amended_by":"BGBl. Nr. 561/1979"} -->
 
@@ -117,6 +125,36 @@ Ersatz zu Unrecht empfangener Leistungen
 
 **Wiederaufnahme in den Dienststand**
 § 14. Wird ein Beamter des Ruhestandes wieder in den Dienststand aufgenommen und ist damit keine Beförderung verbunden, so gebührt ihm die besoldungsrechtliche Stellung, die er im Zeitpunkt seiner Versetzung in den Ruhestand innegehabt hat. In diesem Fall ist dem Beamten in der Gehaltsstufe, die er anläßlich der Wiederaufnahme in den Dienststand erhält, die Zeit, die er vor seiner Versetzung in den Ruhestand in dieser Gehaltsstufe verbracht hat, soweit für die Vorrückung anzurechnen, als sie nach den damals geltenden Vorschriften für die Vorrückung wirksam gewesen ist.
+
+## § 15
+<!-- {"label":"§ 15","id":"NOR12099597","since":"1981-07-01","amended_by":"BGBl. Nr. 306/1981"} -->
+
+Nebengebühren
+§ 15. (1) Nebengebühren sind
+- 1. die Überstundenvergütung (§ 16),
+- 2. die Pauschalvergütung für verlängerten Dienstplan (§ 16a),
+- 3. die Sonn- und Feiertagsvergütung (Sonn- und Feiertagszulage) (§ 17),
+- 4. die Journaldienstzulage (§ 17a),
+- 5. die Bereitschaftsentschädigung (§ 17b),
+- 6. die Mehrleistungszulage (§ 18),
+- 7. die Belohnung (§ 19),
+- 8. die Erschwerniszulage (§ 19a),
+- 9. die Gefahrenzulage (§ 19b),
+- 10. die Aufwandsentschädigung (§ 20),
+- 11. die Fehlgeldentschädigung (§ 20a),
+- 12. der Fahrtkostenzuschuß (§ 20b),
+- 13. die Jubiläumszuwendung (§ 20c),
+- 14. die Vergütung nach § 23 des Volksgruppengesetzes, BGBl. Nr. 396/1976 (§ 20d).
+(2) Die unter Abs. 1 Z 1, 4 bis 6 und 8 bis 11 angeführten Nebengebühren sowie die im Abs. 1 Z 3 angeführte Sonn- und Feiertagsvergütung können pauschaliert werden, wenn die Dienstleistungen, die einen Anspruch auf eine solche Nebengebühr begründen, dauernd oder so regelmäßig erbracht werden, daß die Ermittlung monatlicher Durchschnittswerte möglich ist. Die Pauschalierung bedarf der Zustimmung des Bundeskanzlers und des Bundesministers für Finanzen. Die Festsetzung einheitlicher Pauschale für im wesentlichen gleichartige Dienste ist zulässig. Bei pauschalierten Überstundenvergütungen ist zu bestimmen, welcher Teil der Vergütung den Überstundenzuschlag darstellt.
+(3) Das Pauschale hat den ermittelten Durchschnittswerten unter Bedachtnahme auf Abs. 5 angemessen zu sein und ist
+- 1. bei Pauschalierung der Überstundenvergütung und der Sonn- und Feiertagsvergütung in einem Hundertsatz des Gehaltes zuzüglich einer allfälligen Dienstalterszulage, Dienstzulage, Verwaltungsdienstzulage, Verwendungszulage, Pflegedienstzulage, Pflegedienst-Chargenzulage, Ergänzungszulage, Exekutivdienstzulage, Heeresdienstzulage, Omnibuslenkerzulage, Truppendienstzulage, Truppenverwendungszulage, Wachdienstzulage und Teuerungszulage,
+- 2. bei Pauschalierung von Nebengebühren gemäß Abs. 1 Z 2, 4 bis 6, 8 und 9 in einem Hundertsatz des Gehaltes (einschließlich allfälliger Teuerungszulagen) der Gehaltsstufe 2 der Dienstklasse V der Beamten der Allgemeinen Verwaltung und
+- 3. bei den übrigen Nebengebühren in einem Schillingbetrag
+festzusetzen.
+(4) Pauschalierte Nebengebühren sind mit dem jeweiligen Monatsbezug im voraus auszuzahlen.
+(5) Der Anspruch auf pauschalierte Nebengebühren wird durch einen Urlaub, während dessen der Beamte den Anspruch auf Monatsbezüge behält, oder eine Dienstverhinderung auf Grund eines Dienstunfalles nicht berührt. Ist der Beamte aus einem anderen Grund länger als einen Monat vom Dienst abwesend, so ruht die pauschalierte Nebengebühr von dem auf den Ablauf dieser Frist folgenden Monatsersten bis zum Letzten des Monates, in dem der Beamte den Dienst wieder antritt.
+(6) Die pauschalierte Nebengebühr ist neu zu bemessen, wenn sich der ihrer Bemessung zugrunde liegende Sachverhalt wesentlich geändert hat. Die Neubemessung wird im Falle der Erhöhung der pauschalierten Nebengebühr mit dem auf die Änderung folgenden Monatsersten, in allen anderen Fällen mit dem auf die Zustellung des Bescheides folgenden Monatsersten wirksam.
+(7) Der Bundeskanzler und der Bundesminister für Finanzen haben, soweit ihnen eine Mitwirkung bei der Zuerkennung oder Bemessung von Nebengebühren zukommt, dafür zu sorgen, daß eine gleichmäßige Behandlung der Bundesbeamten im Bereiche sämtlicher Bundesdienststellen gewährleistet ist.
 
 ## § 16
 <!-- {"label":"§ 16","id":"NOR12099086","since":"1980-01-01","amended_by":"BGBl. Nr. 561/1979"} -->
@@ -215,6 +253,16 @@ Jubiläumszuwendung
 (3) Die Jubiläumszuwendung im Ausmaß von 200 vH des Monatsbezuges kann auch gewährt werden, wenn der Beamte nach einer Dienstzeit von mindestens 35 Jahren aus dem Dienststand ausscheidet. In diesem Fall ist der Jubiläumszuwendung der Monatsbezug im Zeitraum des Ausscheidens aus dem Dienststand zugrunde zu legen.
 (4) Hat der Beamte die Voraussetzung für die Gewährung einer Jubiläumszuwendung erfüllt und ist er gestorben, ehe die Jubiläumszuwendung ausgezahlt worden ist, so kann die Jubiläumszuwendung seinen versorgungsberechtigten Hinterbliebenen zur ungeteilten Hand ausgezahlt werden.
 
+## § 20d
+<!-- {"label":"§ 20d","id":"NOR12099598","since":"1981-07-01","amended_by":"BGBl. Nr. 306/1981"} -->
+
+Vergütung nach § 23 des Volksgruppengesetzes
+§ 20d. (1) Dem Beamten, der bei einer Behörde oder Dienststelle beschäftigt ist, die in der auf Grund des § 2 Abs. 1 Z 3 des Volksgruppengesetzes, BGBl. Nr. 396/1976, ergangenen Verordnung angeführt sind, der die dort zugelassene Sprache einer Volksgruppe im Sinne des § 1 Abs. 2 des Volksgruppengesetzes beherrscht und diese Sprache in Vollziehung des Volksgruppengesetzes tatsächlich verwendet, gebührt auf Antrag eine monatliche Vergütung.
+(2) Die Vergütung gilt als Erschwerniszulage und ist unter Bedachtnahme auf die Art und den Umfang der tatsächlichen Anwendung im Sinne des Abs. 1 in Hundertsätzen der im § 59 Abs. 10 angeführten Dienstzulage zu bemessen. Die Bemessung bedarf der Zustimmung des Bundeskanzlers und des Bundesministers für Finanzen.
+(3) Auf den Anspruch und das Ruhen der Vergütung ist § 15 Abs. 5 und 6 sinngemäß anzuwenden.
+(4) Sind - bezogen auf den Zeitraum eines Kalenderjahres - erhebliche Änderungen in den Bemessungsvoraussetzungen des Abs. 2 eingetreten, so ist die Vergütung mit Beginn des Folgejahres neu festzusetzen.
+(5) Die Abs. 1 bis 4 sind auf Beamte, die eine Dienstzulage gemäß § 59 Abs. 10 beziehen, und auf Beamte, die die Sprache einer Volksgruppe im Sinne des Abs. 1 ausschließlich in ihrer Eigenschaft als hiefür bestellter Dolmetscher oder Übersetzer verwenden, nicht anzuwenden.
+
 ## § 21
 <!-- {"label":"§ 21","id":"NOR12095817","since":"1969-09-01","amended_by":"BGBl. Nr. 198/1969"} -->
 
@@ -251,6 +299,15 @@ Vergütung für Nebentätigkeit
 § 25. (1) Soweit die Nebentätigkeit eines Beamten nicht nach den Bestimmungen eines privatrechtlichen Vertrages zu entlohnen ist, gebührt dem Beamten eine angemessene Nebentätigkeitsvergütung. Ihre Bemessung bedarf der Zustimmung des Bundesministers für Finanzen.
 (2) Die Vergütungen, die eine juristische Person des privaten Rechts nach den für sie maßgebenden Bestimmungen einem Beamten für seine Nebentätigkeit in einem ihrer Organe zu leisten hätte, sind - mit Ausnahme der Sitzungsgelder und des Reisekostenersatzes - dem Bund (Bundesministerium für Finanzen) abzuführen. Für die Bemessung der Vergütung, die dem Beamten für eine solche Nebentätigkeit aus Bundesmitteln gebührt, gelten die Vorschriften des Abs. 1.
 
+## § 29
+<!-- {"label":"§ 29","id":"NOR12099599","since":"1981-07-01","amended_by":"BGBl. Nr. 306/1981"} -->
+
+Dienstalterszulage
+§ 29. Dem Beamten der Allgemeinen Verwaltung, der die höchste Gehaltsstufe einer Dienstklasse erreicht hat, aus der eine Zeitvorrückung nicht mehr vorgesehen ist, gebührt
+- 1. in den Verwendungsgruppen A und B nach vier Jahren, die er in der höchsten Gehaltsstufe verbracht hat, eine für die Bemessung des Ruhegenusses anrechenbare Dienstalterszulage im Ausmaß von eineinhalb Vorrückungsbeträgen seiner Dienstklasse;
+- 2. in den Verwendungsgruppen C, D und E nach zwei Jahren, die er in der höchsten Gehaltsstufe verbracht hat, eine für die Bemessung des Ruhegenusses anrechenbare Dienstalterszulage im Ausmaß eines Vorrückungsbetrages seiner Dienstklasse; die Dienstalterszulage erhöht sich nach vier in der höchsten Gehaltsstufe verbrachten Jahren auf das Ausmaß von zweieinhalb Vorrückungsbeträgen seiner Dienstklasse.
+Die §§ 8 und 10 sind sinngemäß anzuwenden.
+
 ## § 31
 <!-- {"label":"§ 31","id":"NOR12098077","since":"1977-06-01","amended_by":"BGBl. Nr. 318/1977"} -->
 
@@ -260,6 +317,47 @@ Vorrückung (§§ 8 und 10),
 Zeitvorrückung (§ 32),
 Beförderung (§ 33),
 Überstellung in eine höhere Verwendungsgruppe (§ 12a Abs. 1 bis 4 und § 34) und Neufestsetzung der besoldungsrechtlichen Stellung (§ 12a Abs. 5).
+
+## § 32
+<!-- {"label":"§ 32","id":"NOR12099600","since":"1981-07-01","amended_by":"BGBl. Nr. 306/1981"} -->
+
+Zeitvorrückung
+§ 32. (1) Durch die Zeitvorrückung erreicht der Beamte der Allgemeinen Verwaltung den Gehalt der nächsthöheren Dienstklasse, ohne zum Beamten dieser Dienstklasse ernannt zu werden.
+(2) Im Wege der Zeitvorrückung erreicht der Beamte der Verwendungsgruppe C - die Dienstklasse IV,
+der Verwendungsgruppe B - die Dienstklassen IV und V,
+der Verwendungsgruppe A - die Dienstklassen IV bis VI.
+(3) Die Zeitvorrückung tritt nach zwei Jahren, die der Beamte in der höchsten Gehaltsstufe einer Dienstklasse verbracht hat, ein. Die Bestimmungen der §§ 8 und 10 sind sinngemäß anzuwenden.
+(4) Ist der Gehalt der niedrigsten in der neuen Dienstklasse für die Verwendungsgruppe des Beamten vorgesehenen Gehaltsstufe niedriger als der bisherige Gehalt oder ist er diesem gleich, so gebührt dem Beamten der in der neuen Dienstklasse vorgesehene nächsthöhere Gehalt.
+
+## § 33
+<!-- {"label":"§ 33","id":"NOR12099601","since":"1981-07-01","amended_by":"BGBl. Nr. 306/1981"} -->
+
+Beförderung
+§ 33. (1) Beförderung ist die Ernennung eines Beamten der Allgemeinen Verwaltung zum Beamten der nächsthöheren Dienstklasse seiner Verwendungsgruppe.
+(2) Für Beamte der Verwendungsgruppen D, C, B und A kann eine Beförderung in die Dienstklasse IV frühestens mit einer für die Vorrückung maßgebenden Dienstzeit erfolgen, die nach zwei in der höchsten Gehaltsstufe ihrer Verwendungsgruppe in der Dienstklasse III verbrachten Jahren erreicht wird. Die §§ 8 und 10 sind sinngemäß anzuwenden.
+(3) Ist das Gehalt der niedrigsten in der neuen Dienstklasse für die Verwendungsgruppe eines Beamten vorgesehenen Gehaltsstufe niedriger als das bisherige Gehalt, so erhält der Beamte die dem bisherigen Gehalt entsprechende Gehaltsstufe, wenn aber ein solches Gehalt nicht vorgesehen ist, die Gehaltsstufe mit dem nächsthöheren Gehalt.
+(4) Nach einer Beförderung rückt der Beamte in dem Zeitpunkt vor, in dem er nach Abs. 3 in der bisherigen Dienstklasse die Voraussetzung für das Erreichen der nächsthöheren Gehaltsstufe der neuen Dienstklasse erfüllt hätte, spätestens aber nach zwei Jahren. Eine in der höchsten Gehaltsstufe einer Dienstklasse verbrachte Zeit wird bis zum Ausmaß von vier Jahren angerechnet. Abweichend hievon wird in jenen Fällen, in denen für die Beförderung in eine höhere Dienstklasse zwingend die Zurücklegung von zwei Jahren in der höchsten Gehaltsstufe der niedrigsten Dienstklasse vorgeschrieben ist, die in der höchsten Gehaltsstufe dieser Dienstklasse verbrachte Zeit bis zum Ausmaß von vier Jahren angerechnet, soweit sie die zwingend in dieser Gehaltsstufe zurückzulegende Zeit übersteigt. Die §§ 8 und 10 sind sinngemäß anzuwenden.
+(5) Hat der Beamte das Gehalt der Dienstklasse, in die er ernannt wird, im Wege der Zeitvorrückung bereits erreicht, so ändern sich mit der Beförderung die Gehaltsstufe und der nächste Vorrückungstermin nicht.
+(6) Wird ein Beamter der Verwendungsgruppe C in die Dienstklasse V befördert, so wird abweichend vom Abs. 4 auch die in der Gehaltsstufe 8 der Dienstklasse IV zurückgelegte Dienstzeit angerechnet. Die §§ 8 und 10 sind sinngemäß anzuwenden.
+
+## § 34
+<!-- {"label":"§ 34","id":"NOR12099602","since":"1981-07-01","amended_by":"BGBl. Nr. 306/1981"} -->
+
+Überstellung
+§ 34. (1) Wird ein Beamter der Dienstklasse V oder einer höheren Dienstklasse in eine gleichwertige oder höhere Verwendungsgruppe überstellt und hat er in der bisherigen Verwendungsgruppe bereits eine in seiner Dienstklasse auch für die neue Verwendungsgruppe vorgesehene Gehaltsstufe erreicht, so ändern sich abweichend vom § 12a Abs. 3 und 4 die Gehaltsstufe und der nächste Vorrückungstermin nicht. Dem Beamten gebührt jedoch mindestens die besoldungsrechtliche Stellung, die sich ergeben würde, wenn er die in der bisherigen Verwendungsgruppe für die Vorrückung berücksichtigte Gesamtdienstzeit in dem Ausmaß als Beamter der höheren Verwendungsgruppe zurückgelegt hätte, die sich bei sinngemäßer Anwendung des § 12a Abs. 3 beziehungsweise 4 ergeben würde.
+(2) Wird ein Beamter einer anderen Besoldungsgruppe oder ein Beamter in handwerklicher Verwendung zum Beamten der Allgemeinen Verwaltung ernannt, so kann er auch in eine höhere als die für die neue Verwendungsgruppe des Beamten vorgesehene niedrigste Dienstklasse ernannt werden. Überdies kann vom zuständigen Bundesminister im Einvernehmen mit dem Bundeskanzler eine höhere als die niedrigste in dieser Dienstklasse für die neue Verwendungsgruppe des Beamten vorgesehene Gehaltsstufe zuerkannt werden. Auf die bisherige Stellung und die künftige Verwendung ist dabei Bedacht zu nehmen.
+(3) Ist bei einer Überstellung nach § 12a Abs. 6 oder 7 die bisherige Dienstklasse des Beamten in der neuen Verwendungsgruppe nicht mehr durch Zeitvorrückung erreichbar, so gebühren dem Beamten die höchste Gehaltsstufe der Dienstklasse, die in der niedrigeren Verwendungsgruppe noch durch Zeitvorrückung erreichbar ist, und die entsprechende Dienstalterszulage.
+
+## § 40
+<!-- {"label":"§ 40","id":"NOR12099603","since":"1981-07-01","amended_by":"BGBl. Nr. 306/1981"} -->
+
+Dienstalterszulage, Dienstzulagen, Zeitvorrückung,
+Beförderung, Überstellung
+§ 40. (1) Dem Beamten in handwerklicher Verwendung, der die höchste Gehaltsstufe einer Dienstklasse erreicht hat, aus der eine Zeitvorrückung nicht mehr vorgesehen ist, gebührt nach zwei Jahren, die er in der höchsten Gehaltsstufe verbracht hat, eine für die Bemessung des Ruhegenusses anrechenbare Dienstalterszulage im Ausmaß eines Vorrückungsbetrages seiner Dienstklasse; die Dienstalterszulage erhöht sich nach vier in der höchsten Gehaltsstufe verbrachten Jahren auf das Ausmaß von zweieinhalb Vorrückungsbeträgen seiner Dienstklasse. Die §§ 8 und 10 sind sinngemäß anzuwenden.
+(2) Der Beamte der Verwendungsgruppe P 1 erreicht im Wege der Zeitvorrückung die Dienstklasse IV. § 32 Abs. 1 und 3 ist sinngemäß anzuwenden.
+(3) Es sind ferner sinngemäß anzuwenden
+- 1. die §§ 30 bis 31 auf alle in Betracht kommenden Beamten in handwerklicher Verwendung,
+- 2. § 33 Abs. 1 bis 5 und § 34 Abs. 2 und 3 auf die Beamten der Verwendungsgruppen P 1 und P 2.
 
 ## § 41
 <!-- {"label":"§ 41","id":"NOR12098811","since":"1979-07-01","amended_by":"BGBl. Nr. 136/1979"} -->
@@ -498,6 +596,34 @@ Betrauung mit Aufgaben der Schulaufsicht
 (2) Die Dienstzulage nach Abs. 1 ist für die Bemessung des Ruhegenusses anrechenbar, wenn der Lehrer im Zeitpunkt der Versetzung oder des Übertrittes in den Ruhestand seit mindestens einem Jahr in einer den Anspruch auf diese Dienstzulage begründenden Verwendung steht. Von dieser Dienstzulage und dem entsprechenden Teil der Sonderzahlung ist der Pensionsbeitrag zu entrichten.
 (3) Lehrern, die im schulpsychologischen Dienst bei den Schulbehörden des Bundes in leitender Funktion tätig sind, gebührt eine Dienstzulage, für die Abs. 1 und 2 sinngemäß anzuwenden sind.
 
+## § 75
+<!-- {"label":"§ 75","id":"NOR12099604","since":"1981-07-01","amended_by":"BGBl. Nr. 306/1981"} -->
+
+ABSCHNITT VIII
+Berufsoffiziere und zeitverpflichtete Soldaten
+----------------------------------------------
+UNTERABSCHNITT A
+Berufsoffiziere
+---------------
+Gehalt und Dienstalterszulage
+§ 75. (1) Für das Gehalt der Berufsoffiziere gelten die Bestimmungen des Abschnittes II mit der Maßgabe, daß die Verwendungsgruppe H 1 der Verwendungsgruppe A und die Verwendungsgruppe H 2 der Verwendungsgruppe B entspricht und daß für Berufsoffiziere der Verwendungsgruppe H 2 die Dienstklassen III bis VIII in Betracht kommen.
+(2) § 29 (mit Ausnahme der Z 2) und § 30a sind auf Berufsoffiziere sinngemäß anzuwenden.
+(3) Bei der Anwendung der Überstellungsbestimmungen gilt die für Berufsoffiziere der Verwendungsgruppe H 1 an Stelle einer Hochschulbildung vorgeschriebene besondere Ausbildung als abgeschlossenes Hochschulstudium.
+(4) Die Vorrückung der Berufsoffiziere wird aufgeschoben
+- 1. durch Einleitung eines Disziplinarverfahrens gegen den betreffenden Berufsoffizier bis zum Abschluß des Verfahrens;
+- 2. durch Verhängung der Suspendierung des Berufsoffiziers bis zu ihrer Aufhebung.
+(5) Ist der Aufschiebungsgrund weggefallen, so ist die Vorrückung rückwirkend zu vollziehen. Die zufolge der Aufschiebung zurückbehaltenen Teile des Monatsbezuges und allfälliger Sonderzahlungen sind nachzuzahlen. Dies gilt jedoch nur so weit, als nicht die Vorrückung gehemmt oder eingestellt ist.
+(6) Die Einstellung der Vorrückung besteht darin, daß die aufgeschobene Vorrückung nicht mehr zu vollziehen ist. Die Einstellung der Vorrückung tritt ein,
+- 1. wenn der Berufsoffizier entlassen wird,
+- 2. wenn über den Berufsoffizier die Disziplinarstrafe der Versetzung in den Ruhestand verhängt wird,
+- 3. wenn der Berufsoffizier während eines gegen ihn laufenden Disziplinarverfahrens aus dem Dienstverhältnis austritt.
+(7) § 10 Abs. 1 ist auf Berufsoffiziere mit der Maßgabe anzuwenden, daß zu den dort angeführten Hemmungsgründen folgende Hemmungsgründe hinzutreten:
+- 1. Disziplinarerkenntnis, das auf die Ausschließung von der Vorrückung oder auf die Minderung der Bezüge lautet; die Hemmung gilt für die im Erkenntnis bestimmte Zeit und beginnt mit dem der Einleitung des Disziplinarverfahrens nächstfolgenden 1. Jänner oder 1. Juli;
+- 2. Verhängung einer Disziplinarstrafe, wenn der Berufsoffizier während des Disziplinarverfahrens vom Dienst suspendiert war;
+die Hemmung gilt für die Zeit der Suspendierung.
+§ 10 Abs. 2 und 3 ist auf die in den Z 1 und 2 angeführten Fälle anzuwenden.
+(8) § 13 Abs. 1 ist auf Berufsoffiziere mit der Abweichung anzuwenden, daß an die Stelle der in der Z 2 genannten Disziplinarstrafen jegliche Disziplinarstrafe tritt.
+
 ## § 79
 <!-- {"label":"§ 79","id":"NOR12095056","since":"1964-08-01","amended_by":"BGBl. Nr. 153/1964"} -->
 
@@ -625,14 +751,14 @@ Artikel II
 Art. III der 28. Gehaltsgesetz-Novelle, BGBl. Nr. 396/1975, ist ab 1. September 1976 auch auf die Schulversuche gemäß Art. II und III der 5. Schulorganisationsgesetz-Novelle, BGBl. Nr. 323/1975, anzuwenden.
 
 ## Art. 3
-<!-- {"label":"Art. 3","id":"NOR12161266","since":"1978-01-01"} -->
+<!-- {"label":"Art. 3","id":"NOR12161331","since":"1981-07-01"} -->
 
 **Artikel III**
 **(Anm.: aus BGBl. Nr. 677/1978, zu den §§ 50 und 50a, BGBl. Nr. 54/1956)**
 Für das Erreichen der Dienstalterszulage gemäß § 50 des Gehaltsgesetzes 1956 und für die Berechnung des vierjährigen Zeitraumes gemäß § 50a Abs. 1 des Gehaltsgesetzes 1956 sind Personalzulagen, die Universitäts(Hochschul)professoren auf Grund des Gesetzes StGBl. Nr. 94/1920 im Ausmaß von Vorrückungsbeträgen zuerkannt wurden, mit zwei Jahren je Vorrückungsbetrag anzurechnen.
 
 ## Art. 4
-<!-- {"label":"Art. 4","id":"NOR12161253","since":"1976-06-26"} -->
+<!-- {"label":"Art. 4","id":"NOR12161332","since":"1981-07-01"} -->
 
 Artikel IV
 (1) (Anm.: Gegenstandslos)
@@ -696,7 +822,7 @@ Leiter der Generalprokuratur Leiter der Generalprokuratur
 (4) (Anm.: Zu den §§ 42 bis 44 des Gehaltsgesetzes 1956, BGBl. Nr. 54) Art. V Abs. 6 und 7 ist auf Staatsanwälte sinngemäß anzuwenden.
 
 ## Art. 7
-<!-- {"label":"Art. 7","id":"NOR12161258","since":"1980-01-01"} -->
+<!-- {"label":"Art. 7","id":"NOR12161338","since":"1981-07-01"} -->
 
 Artikel VII
 (1) (Anm.: Zu § 73 Abs. 3 des Gehaltsgesetzes 1956, BGBl. Nr. 54) Bei Beamten, die gemäß § 141 des Beamten-Dienstrechtsgesetzes (Anm.: BGBl. Nr. 329/1977) in die Grundstufe der Verwendungsgruppe W 2 überstellt werden, gilt bei der Anwendung des § 73 Abs. 3 des Gehaltsgesetzes 1956 die in der Verwendungsgruppe W 3 tatsächlich zurückgelegte Dienstzeit, soweit sie nach der Erfüllung der Ernennungserfordernisse für die Grundstufe der Verwendungsgruppe W 2 liegt, als in der Grundstufe der Verwendungsgruppe W 2 zurückgelegt. Die §§ 8 und 10 des Gehaltsgesetzes 1956 und Art. II Abs. 4 sind auf diese Zeit sinngemäß anzuwenden.
@@ -714,7 +840,7 @@ Artikel VII
 (8) (Anm.: Zum BDG, BGBl. Nr. 329/1977; aufgehoben durch § 185 Abs. 2 Z 5 BDG 1979, BGBl. Nr. 333)
 
 ## Art. 8
-<!-- {"label":"Art. 8","id":"NOR12161322","since":"1979-07-01"} -->
+<!-- {"label":"Art. 8","id":"NOR12161339","since":"1981-07-01"} -->
 
 **Artikel VIII**
 **(Anm.: aus BGBl. Nr. 561/1979, zu § 12a Abs. 9, BGBl. Nr. 54/1956)**
