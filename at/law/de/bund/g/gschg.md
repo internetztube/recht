@@ -129,9 +129,9 @@ Verfahren bei Gericht
 (4) Ein des Amtes enthobener Geschworener oder Schöffe ist vom Vorsitzenden aus der Dienstliste zu streichen, ein befreiter nur dann, wenn sich der Befreiungsgrund auf die gesamte verbleibende Geltungsdauer der Dienstliste erstreckt.
 
 ## § 16
-<!-- {"label":"§ 16","id":"NOR12035419","since":"1991-01-01"} -->
+<!-- {"label":"§ 16","id":"NOR40023242","since":"2002-01-01","amended_by":"BGBl. I Nr. 130/2001"} -->
 
-§ 16. (1) Über einen Geschworenen oder Schöffen, der einer Verhandlung fernbleibt oder sich in anderer Weise seinen Obliegenheiten entzieht, ohne ein unabwendbares Hindernis zu bescheinigen, verhängt der Vorsitzende eine Ordnungsstrafe bis zu 10 000 S, enthebt ihn seines Amtes und streicht ihn aus der Dienstliste. Überdies kann einem solchen Geschworenen oder Schöffen der Ersatz der Kosten einer durch sein Verhalten vereitelten oder ergebnislos verlaufenen Verhandlung auferlegt werden. Eine Umwandlung der Geldstrafe in eine Ersatzfreiheitsstrafe im Falle der Uneinbringlichkeit findet nicht statt.
+§ 16. (1) Über einen Geschworenen oder Schöffen, der einer Verhandlung fernbleibt oder sich in anderer Weise seinen Obliegenheiten entzieht, ohne ein unabwendbares Hindernis zu bescheinigen, verhängt der Vorsitzende eine Ordnungsstrafe bis zu 726 Euro, enthebt ihn seines Amtes und streicht ihn aus der Dienstliste. Überdies kann einem solchen Geschworenen oder Schöffen der Ersatz der Kosten einer durch sein Verhalten vereitelten oder ergebnislos verlaufenen Verhandlung auferlegt werden. Eine Umwandlung der Geldstrafe in eine Ersatzfreiheitsstrafe im Falle der Uneinbringlichkeit findet nicht statt.
 (2) Gegen einen Beschluß nach Abs. 1 kann der Geschworene oder Schöffe binnen vierzehn Tagen beim Vorsitzenden Einspruch erheben und unter Bescheinigung, daß ihn ein unabwendbares Hindernis vom Erscheinen abgehalten habe oder daß die ausgesprochene Strafe oder der ihm auferlegte Kostenbetrag unrichtig bemessen sei oder nicht im richtigen Verhältnis zu seinem Versäumnis stehe, die Aufhebung des Beschlusses oder eine Minderung der Strafe oder des Kostenbetrages durch den Vorsitzenden beantragen.
 (3) Gegen die Entscheidung über einen Einspruch nach Abs. 2 ist ein Rechtsmittel nicht zulässig.
 
@@ -171,3 +171,12 @@ Schluß- und Übergangsbestimmungen
 - 1. hinsichtlich der §§ 1 bis 4 und 19 die Bundesminister für Inneres und für Justiz je nach ihrem Wirkungsbereich,
 - 2. hinsichtlich der §§ 5 bis 11 der Bundesminister für Inneres,
 - 3. hinsichtlich der §§ 12 bis 18 der Bundesminister für Justiz.
+
+## Art. 12
+<!-- {"label":"Art. 12","id":"NOR40023741","since":"2002-01-01"} -->
+
+**Artikel XII**
+**Übergangsbestimmung**
+**(Anm.: Zu § 16, BGBl. Nr. 256/1990)**
+(1) Die durch dieses Bundesgesetz geänderten Strafbestimmungen sind in Strafsachen nicht anzuwenden, in denen vor ihrem In-Kraft-Treten das Urteil in erster Instanz gefällt worden ist. Nach Aufhebung eines Urteils infolge Nichtigkeitsbeschwerde, Berufung, Wiederaufnahme oder Erneuerung des Strafverfahrens oder infolge eines Einspruches ist jedoch im Sinne der §§ 1, 61 StGB vorzugehen.
+(2) (Anm.: betrifft das Strafgesetzbuch)

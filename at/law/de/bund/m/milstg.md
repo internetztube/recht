@@ -21,24 +21,18 @@ language_status: "official"
 § 1. Dieses Bundesgesetz gilt, soweit darin nichts anderes bestimmt wird, nur für Soldaten. Die allgemeinen Strafgesetze finden auf Soldaten insoweit Anwendung, als dieses Bundesgesetz keine besonderen Bestimmungen enthält.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR12059516","since":"1998-01-01","amended_by":"BGBl. I Nr. 30/1998"} -->
+<!-- {"label":"§ 2","id":"NOR40023091","since":"2002-01-01","amended_by":"BGBl. I Nr. 130/2001"} -->
 
-Begriffsbestimmungen
+**Begriffsbestimmungen**
 § 2. Im Sinne dieses Bundesgesetzes ist
 - 1. Soldat: jeder Angehörige des Präsenzstandes des Bundesheeres (§ 1 des Wehrgesetzes 1990 - WG, BGBl. Nr. 305);
 - 2. Einsatz: das Einschreiten des Bundesheeres oder eines Teiles des Bundesheeres zu einem der im § 2 Abs. 1 WG genannten Zwecke, einschließlich der Bereitstellung und des Anmarsches zu diesem Einschreiten;
-- 3. Wache: ein Soldat, der als Posten, Streife, Bedeckung oder
-Wachbereitschaft im Dienst steht;
-- 4. erheblicher Nachteil: eine Minderung der Einsatzbereitschaft
-des Bundesheeres, ein den Zweck eines Einsatzes gefährdender Mangel an Menschen oder Material oder ein 500 000 S übersteigender Vermögensschaden;
-- 5. Befehl: eine von einem militärischen Vorgesetzten an
-Untergebene gerichtete, für einen Einzelfall geltende Anordnung zu einem bestimmten Verhalten;
-- 6. militärisches Geheimnis: alles, was an militärisch bedeutsamen
-Tatsachen, Gegenständen, Erkenntnissen, Nachrichten und Vorhaben dem Soldaten ausdrücklich als geheim bezeichnet worden ist oder seiner Art nach offenbar nicht ohne Gefahr für die Erfüllung einer Aufgabe des Bundesheeres preisgegeben werden kann;
-- 7. wichtige Meldung: eine dienstliche Mitteilung eines Soldaten,
-die militärisch bedeutsame Tatsachen, Nachrichten und Vorhaben betrifft und ihrer Art nach offenbar nicht ohne Gefahr für die Erfüllung einer Aufgabe des Bundesheeres unterbleiben oder falsch oder verspätet erstattet werden kann;
-- 8. wichtiger Befehl: ein Befehl, der militärisch bedeutsame
-Tatsachen, Nachrichten und Vorhaben betrifft und dessen rechtzeitige und richtige Befolgung der Art des Befehles nach offenbar nicht ohne Gefahr für die Erfüllung einer Aufgabe des Bundesheeres unterbleiben kann.
+- 3. Wache: ein Soldat, der als Posten, Streife, Bedeckung oder Wachbereitschaft im Dienst steht;
+- 4. erheblicher Nachteil: eine Minderung der Einsatzbereitschaft des Bundesheeres, ein den Zweck eines Einsatzes gefährdender Mangel an Menschen oder Material oder ein 40 000 Euro übersteigender Vermögensschaden;
+- 5. Befehl: eine von einem militärischen Vorgesetzten an Untergebene gerichtete, für einen Einzelfall geltende Anordnung zu einem bestimmten Verhalten;
+- 6. militärisches Geheimnis: alles, was an militärisch bedeutsamen Tatsachen, Gegenständen, Erkenntnissen, Nachrichten und Vorhaben dem Soldaten ausdrücklich als geheim bezeichnet worden ist oder seiner Art nach offenbar nicht ohne Gefahr für die Erfüllung einer Aufgabe des Bundesheeres preisgegeben werden kann;
+- 7. wichtige Meldung: eine dienstliche Mitteilung eines Soldaten, die militärisch bedeutsame Tatsachen, Nachrichten und Vorhaben betrifft und ihrer Art nach offenbar nicht ohne Gefahr für die Erfüllung einer Aufgabe des Bundesheeres unterbleiben oder falsch oder verspätet erstattet werden kann;
+- 8. wichtiger Befehl: ein Befehl, der militärisch bedeutsame Tatsachen, Nachrichten und Vorhaben betrifft und dessen rechtzeitige und richtige Befolgung der Art des Befehles nach offenbar nicht ohne Gefahr für die Erfüllung einer Aufgabe des Bundesheeres unterbleiben kann.
 
 ## § 3
 <!-- {"label":"§ 3","id":"NOR12059517","since":"1975-01-01","amended_by":"BGBl. Nr. 511/1974"} -->
@@ -281,10 +275,10 @@ und dadurch, wenn auch nur fahrlässig, eine Gefahr für das Leben, die Gesundhe
 (2) Mit Freiheitsstrafe bis zu einem Jahr ist zu bestrafen, wer einen anderen Soldaten bestiehlt.
 
 ## § 32
-<!-- {"label":"§ 32","id":"NOR12059546","since":"1988-03-01","amended_by":"BGBl. Nr. 605/1987"} -->
+<!-- {"label":"§ 32","id":"NOR40023093","since":"2002-01-01","amended_by":"BGBl. I Nr. 130/2001"} -->
 
-Beschädigung von Heeresgut
-§ 32. Wer grob fahrlässig eine Sache, die dem Bundesheer gehört oder für dieses oder für den Einsatz bestimmt ist, zerstört, beschädigt, unbrauchbar macht oder preisgibt und dadurch fahrlässig an der Sache einen 25 000 S übersteigenden Schaden verursacht und eine Gefahr für das Leben, die Gesundheit oder die körperliche Sicherheit einer größeren Zahl von Menschen oder die Gefahr eines erheblichen Nachteils (§ 2 Z 4) herbeiführt, ist mit Freiheitsstrafe bis zu einem Jahr zu bestrafen.
+**Beschädigung von Heeresgut**
+§ 32. Wer grob fahrlässig eine Sache, die dem Bundesheer gehört oder für dieses oder für den Einsatz bestimmt ist, zerstört, beschädigt, unbrauchbar macht oder preisgibt und dadurch fahrlässig an der Sache einen 2 000 Euro übersteigenden Schaden verursacht und eine Gefahr für das Leben, die Gesundheit oder die körperliche Sicherheit einer größeren Zahl von Menschen oder die Gefahr eines erheblichen Nachteils (§ 2 Z 4) herbeiführt, ist mit Freiheitsstrafe bis zu einem Jahr zu bestrafen.
 
 ## § 33
 <!-- {"label":"§ 33","id":"NOR12059547","since":"1975-01-01","amended_by":"BGBl. Nr. 511/1974"} -->
@@ -392,3 +386,12 @@ Dieses Bundesgesetz tritt am 1. Jänner 1971 in Kraft.
 
 **Artikel VIII**
 Mit der Vollziehung dieses Bundesgesetzes ist der Bundesminister für Justiz im Einvernehmen mit dem Bundesminister für Landesverteidigung, bei der Vollziehung des § 5 auch im Einvernehmen mit dem Bundesminister für Inneres betraut.
+
+## Art. 12
+<!-- {"label":"Art. 12","id":"NOR40023740","since":"2002-01-01"} -->
+
+**Artikel XII**
+**Übergangsbestimmung**
+**(Anm.: Zu den §§ 2 und 32, BGBl. Nr. 344/1970)**
+(1) Die durch dieses Bundesgesetz geänderten Strafbestimmungen sind in Strafsachen nicht anzuwenden, in denen vor ihrem In-Kraft-Treten das Urteil in erster Instanz gefällt worden ist. Nach Aufhebung eines Urteils infolge Nichtigkeitsbeschwerde, Berufung, Wiederaufnahme oder Erneuerung des Strafverfahrens oder infolge eines Einspruches ist jedoch im Sinne der §§ 1, 61 StGB vorzugehen.
+(2) (Anm.: betrifft das Strafgesetzbuch)
