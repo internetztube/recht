@@ -194,7 +194,7 @@ hinsichtlich derer der Dienststellenausschuß Einwendungen oder Gegenvorschläge
 (3) Die Einsichtnahme in einen Personalakt und in automationsunterstützt aufgezeichnete Dienstnehmerdaten, die über die im Personalverzeichnis enthaltenen Daten hinausgehen, ist nur mit Zustimmung des betroffenen Bediensteten zulässig.
 
 ## § 11
-<!-- {"label":"§ 11","id":"NOR40054309","since":"2004-05-01","amended_by":"BGBl. I Nr. 76/2004"} -->
+<!-- {"label":"§ 11","id":"NOR40054310","since":"2004-09-01","amended_by":"BGBl. I Nr. 76/2004"} -->
 
 Fachausschüsse
 § 11. (1) Am Sitz folgender Dienststellen sind Fachausschüsse einzurichten:
@@ -205,8 +205,9 @@ Fachausschüsse
   - a) die Bediensteten der Sicherheitswache,
   - b) die Bediensteten des Kriminaldienstes und
   - c) die Bediensteten der Sicherheitsverwaltung,
-  - 4. a) bei den Oberlandesgerichten für die Beamten des Allgemeinen Verwaltungsdienstes und für die Vertragsbediensteten der Gerichte und Staatsanwaltschaften,
-  - b) beim Bundesministerium für Justiz für die Bediensteten der Bewährungshilfe und des Sozialen Dienstes an Justizanstalten sowie für die Bediensteten der Wiener Jugendgerichtshilfe,
+- 4. bei den Oberlandesgerichten je zwei, und zwar je einer für
+  - a) die Beamten des Allgemeinen Verwaltungsdienstes und die Vertragsbediensteten der Gerichte und Staatsanwaltschaften,
+  - b) die Bediensteten des Exekutivdienstes der Justizanstalten,
 - 5. bei den Landesschulräten je drei, und zwar je einer für
   - a) die beim Landesschulrat und den nachgeordneten Dienststellen verwendeten Bundesbediensteten, ausgenommen die an Schulen und Schülerheimen verwendeten Bundeslehrer und Bundeserzieher,
   - b) die Bundeslehrer an den dem Landesschulrat unterstehenden allgemeinbildenden Schulen und Pädagogischen Instituten sowie die Bundeserzieher an Schülerheimen, die ausschließlich oder vorwiegend für Schüler dieser Schulen bestimmt sind,
@@ -245,7 +246,7 @@ Fachausschüsse
 (2) Im Falle des Abs. 1 lit. a und e ist § 10 anzuwenden.
 
 ## § 13
-<!-- {"label":"§ 13","id":"NOR40054312","since":"2004-07-15","amended_by":"BGBl. I Nr. 76/2004"} -->
+<!-- {"label":"§ 13","id":"NOR40054313","since":"2004-09-01","amended_by":"BGBl. I Nr. 76/2004"} -->
 
 Zentralausschüsse
 § 13. (1) Am Sitz der Zentralstellen sind folgende Zentralausschüsse einzurichten:
@@ -254,10 +255,11 @@ Zentralausschüsse
   - b) die Bediensteten der Sicherheitswache,
   - c) die Bediensteten des Kriminaldienstes und
   - d) die Bediensteten der Sicherheitsverwaltung,
-- 2. beim Bundesministerium für Justiz drei, und zwar je einer für
+- 2. beim Bundesministerium für Justiz vier, und zwar je einer für
   - a) die Staatsanwälte,
   - b) die Beamten des Allgemeinen Verwaltungsdienstes und die Vertragsbediensteten der Planstellenbereiche Justizbehörden in den Ländern und Zentralleitung,
-  - c) die Bediensteten der Justizwache und die anderen Bediensteten des Planstellenbereiches Justizanstalten sowie für die Bediensteten des Planstellenbereiches Bewährungshilfe,
+  - c) die Bediensteten des Exekutivdienstes der Justizanstalten,
+  - d) die nicht dem Exekutivdienst zugeordneten Bediensteten des Planstellenbereiches Justizanstalten und die Beamten der Bewährungshilfe,
 - 3. beim Bundesministerium für Unterricht und kulturelle Angelegenheiten vier, und zwar je einer für
   - a) die Bundeslehrer an allgemeinbildenden Schulen und die Bundeserzieher an Schülerheimen, die ausschließlich oder vorwiegend für Schüler dieser Schulen bestimmt sind,
   - b) die Bundeslehrer an berufsbildenden Schulen und Anstalten der Lehrerbildung und der Erzieherbildung mit Ausnahme der lit. c und die Bundeserzieher an Schülerheimen, die ausschließlich oder vorwiegend für Schüler dieser Schulen bestimmt sind,
