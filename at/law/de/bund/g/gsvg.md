@@ -3964,12 +3964,18 @@ Beträgt das Gesamtpensionseinkommen mehr als 10 400 S monatlich, so ist es jede
 (4) Bezieht eine Person zwei oder mehrere Pensionen aus der gesetzlichen Pensionsversicherung, so ist der Erhöhungsbetrag nach Abs. 2 auf die einzelne Pension im Verhältnis der Pensionen zueinander aufzuteilen.
 
 ## § 284
-<!-- {"label":"§ 284","id":"NOR40015876","since":"2000-07-01","amended_by":"BGBl. I Nr. 142/2000"} -->
+<!-- {"label":"§ 284","id":"NOR40015877","since":"2000-07-08","amended_by":"BGBl. I Nr. 142/2000"} -->
 
 **Schlussbestimmungen zu Art. 2 des Sozialversicherungs-Änderungsgesetzes 2000, BGBl. I Nr. 43**
 § 284. (Anm.: Abs. 1 bis 5 treten mit 8.7.2000 in Kraft)
 (6) Alle Versicherungsvertreter sind nach § 198 in der Fassung des Bundesgesetzes BGBl. I Nr. 43/2000 bis längstens 31. Dezember 2000 neu zu bestellen; mit dem Tag der Neubestellung gilt jedes amtierende Mitglied als seines Amtes enthoben.
 (Anm.: Abs. 7 tritt mit 8.7.2000 in Kraft)
+
+## § 285
+<!-- {"label":"§ 285","id":"NOR40011973","since":"2000-07-08","amended_by":"BGBl. I Nr. 44/2000"} -->
+
+**Schlussbestimmung zu Art. 13 des Bundesgesetzes BGBl. I Nr. 44/2000**
+§ 285. Die §§ 131 Abs. 1 Z 4 und Abs. 3 sowie 131a Abs. 2 Z 4 in der Fassung des Bundesgesetzes BGBl. I Nr. 44/2000 treten mit 1. Jänner 2001 in Kraft.
 
 ## Art. 2
 <!-- {"label":"Art. 2","id":"NOR12161291","since":"1993-07-01","amended_by":"BGBl. Nr. 336/1993"} -->
