@@ -438,7 +438,7 @@ Verschwiegenheitspflicht
   - a) der Suspendierung,
   - b) der Außerdienststellung,
   - c) eines Urlaubes von mehr als drei Monaten und
-  - d) der Ableistung des Präsenzdienstes oder des Zivildienstes.
+  - d) der Leistung des Präsenz- oder Ausbildungs- oder Zivildienstes.
 (2) Die Mitgliedschaft und die Funktionen nach Abs. 1 enden
 - 1. mit dem Ablauf der Funktionsdauer,
 - 2. mit der rechtskräftigen Verhängung einer Disziplinarstrafe,
