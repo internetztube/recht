@@ -41,7 +41,7 @@ language_status: "official"
 - 14. sonstige Rechtsträger, deren Eintragung gesetzlich vorgesehen ist.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR12036746","since":"1993-07-01","amended_by":"BGBl. Nr. 458/1993"} -->
+<!-- {"label":"§ 3","id":"NOR40061649","since":"2005-01-01","amended_by":"BGBl. I Nr. 161/2004"} -->
 
 **Allgemeine Eintragungen**
 § 3. Bei allen Rechtsträgern sind einzutragen:
@@ -128,7 +128,7 @@ bei Personengesellschaften des Handelsrechts und Erwerbsgesellschaften außerdem
 § 9. Bei allen Rechtsträgern mit Ausnahme der Einzelkaufleute sind die Auflösung und Fortsetzung, bei Personengesellschaften des Handelsrechts und eingetragenen Erwerbsgesellschaften die Auflösung auch dann, wenn gleichzeitig ein neuer Rechtsträger eingetragen wird, einzutragen.
 
 ## § 10
-<!-- {"label":"§ 10","id":"NOR12038603","since":"1996-07-01","amended_by":"BGBl. Nr. 304/1996"} -->
+<!-- {"label":"§ 10","id":"NOR40061650","since":"2005-01-01","amended_by":"BGBl. I Nr. 161/2004"} -->
 
 **Änderungen (Löschungen)**
 § 10. (1) Änderungen eingetragener Tatsachen sind, unbeschadet sonstiger gesetzlicher Vorschriften, beim Gericht unverzüglich anzumelden; das Gericht hat die Eintragungen entsprechend zu ändern, im Fall ihrer Unzulässigkeit zu löschen.
@@ -163,16 +163,16 @@ bei Personengesellschaften des Handelsrechts und Erwerbsgesellschaften außerdem
 (3) Die zuständigen gesetzlichen Interessenvertretungen, bei Eintragungen von Erwerbs- oder Wirtschaftsgenossenschaften die hiefür gesetzlich zuständigen Revisionsverbände, haben das Gericht bei der Vermeidung unrichtiger Eintragungen, bei der Berichtigung und Vervollständigung des Firmenbuchs sowie beim Einschreiten wegen unzulässigen Firmengebrauchs zu unterstützen; sie können zu diesem Zweck Anträge stellen und Rechtsmittel erheben.
 
 ## § 15
-<!-- {"label":"§ 15","id":"NOR12035641","since":"1991-01-01"} -->
+<!-- {"label":"§ 15","id":"NOR40047232","since":"2005-01-01","amended_by":"BGBl. I Nr. 112/2003"} -->
 
-2. ABSCHNITT
-Verfahren
-Allgemeines
-§ 15. (1) Soweit nichts anderes bestimmt ist, sind die Bestimmungen des Ersten Hauptstückes des Gesetzes vom 9. August 1854, RGBl. Nr. 208, über das gerichtliche Verfahren in Rechtsangelegenheiten außer Streitsachen anzuwenden.
+**2. ABSCHNITT**
+**Verfahren**
+**Allgemeines**
+§ 15. (1) Soweit nichts anderes bestimmt ist, sind die allgemeinen Bestimmungen des Außerstreitgesetzes, ausgenommen die §§ 72 bis 77 über das Abänderungsverfahren, anzuwenden.
 (2) Rechtsträger, die ihre Rechtspersönlichkeit erst durch die Eintragung in das Firmenbuch erlangen, sind im Verfahren über die erste Eintragung parteifähig und von den vorgesehenen Organen zu vertreten.
 
 ## § 16
-<!-- {"label":"§ 16","id":"NOR12039260","since":"1996-07-01","amended_by":"BGBl. I Nr. 10/1997"} -->
+<!-- {"label":"§ 16","id":"NOR40061651","since":"2005-01-01","amended_by":"BGBl. I Nr. 161/2004"} -->
 
 **Eintragungsbegehren**
 § 16. (1) Die Anmeldung hat die begehrte Eintragung bestimmt zu bezeichnen.
@@ -186,7 +186,7 @@ Allgemeines
 (2) Ein Beschluß nach Abs. 1 kann durch ein abgesondertes Rechtsmittel nicht angefochten werden.
 
 ## § 18
-<!-- {"label":"§ 18","id":"NOR12035644","since":"1991-01-01"} -->
+<!-- {"label":"§ 18","id":"NOR40061652","since":"2005-01-01","amended_by":"BGBl. I Nr. 161/2004"} -->
 
 **Verständigung**
 § 18. Soll durch eine Verfügung des Gerichts in Rechte eines in das Firmenbuch Eingetragenen eingegriffen werden, so ist dieser hievon zu verständigen; das Gericht hat ihn hiebei unter Setzung einer angemessenen, mindestens vierzehntägigen Frist zur Äußerung aufzufordern und kann im Falle der Nichtäußerung annehmen, daß er der beabsichtigten Verfügung keine Einwendungen entgegensetzt; die Aufforderung hat den Hinweis auf diese Rechtsfolge zu enthalten. Dies gilt jedoch nicht in den Fällen des § 24.
@@ -200,14 +200,14 @@ Allgemeines
 (3) Die Abweisung oder Zurückweisung eines Antrags auf Unterbrechung kann nicht angefochten werden.
 
 ## § 20
-<!-- {"label":"§ 20","id":"NOR12035646","since":"1991-01-01"} -->
+<!-- {"label":"§ 20","id":"NOR40061653","since":"2005-01-01","amended_by":"BGBl. I Nr. 161/2004"} -->
 
 **Entscheidung des Gerichts**
 § 20. (1) Der Beschluß des Gerichts über die Eintragung hat deren Wortlaut zu enthalten.
 (2) Der Beschluß des Rechtsmittelgerichts, mit dem eine Eintragung rechtskräftig geändert oder aufgehoben wird, ist vom Gericht erster Instanz zu vollziehen.
 
 ## § 21
-<!-- {"label":"§ 21","id":"NOR12035647","since":"1991-01-01"} -->
+<!-- {"label":"§ 21","id":"NOR40061654","since":"2005-01-01","amended_by":"BGBl. I Nr. 161/2004"} -->
 
 **Zustellungen**
 § 21. (1) Der Beschluß über die Eintragung ist dem Antragsteller, der zuständigen gesetzlichen Interessenvertretung, bei Eintragungen von Erwerbs- und Wirtschaftsgenossenschaften dem zuständigen gesetzlichen Revisionsverband und dem Betroffenen zuzustellen.
@@ -330,13 +330,13 @@ bleiben unberührt.
 § 36. Für die Abfrage aus dem Firmenbuch können zur Sicherung des ordnungsgemäßen Betriebs Auflagen erteilt werden.
 
 ## § 37
-<!-- {"label":"§ 37","id":"NOR12035663","since":"1991-01-01"} -->
+<!-- {"label":"§ 37","id":"NOR40192674","since":"2017-06-01","amended_by":"BGBl. I Nr. 60/2017"} -->
 
 **Haftung des Bundes**
 § 37. Für die durch den Einsatz der automationsunterstützten Datenverarbeitung verursachten Schäden aus Fehlern bei der Führung des Firmenbuchs haftet der Bund. Die Haftung ist ausgeschlossen, wenn der Schaden durch ein unabwendbares Ereignis verursacht wird, das weder auf einem Fehler in der Beschaffenheit noch auf einem Versagen der Mittel der automationsunterstützten Datenverarbeitung beruht. Im übrigen ist das Amtshaftungsgesetz, BGBl. Nr. 20/1949, anzuwenden.
 
 ## § 38
-<!-- {"label":"§ 38","id":"NOR12036751","since":"1993-07-01"} -->
+<!-- {"label":"§ 38","id":"NOR40258422","since":"2024-01-01","amended_by":"BGBl. I Nr. 178/2023"} -->
 
 **Anwendung des Datenschutzgesetzes**
 § 38. Die §§ 8 Abs. 5, 11, 12, 25 und 32 bis 34 des Datenschutzgesetzes, BGBl. Nr. 565/1978, in der jeweils geltenden Fassung, sind auf das Firmenbuch nicht anzuwenden.
@@ -360,7 +360,7 @@ bleiben unberührt.
 (4) Stellt sich nach der Löschung das Vorhandensein von Vermögen heraus, das der Verteilung unterliegt, so findet die Abwicklung statt. Die Abwickler sind auf Antrag eines Beteiligten vom Gericht zu ernennen.
 
 ## § 41
-<!-- {"label":"§ 41","id":"NOR40053037","since":"2004-10-08","amended_by":"BGBl. I Nr. 67/2004"} -->
+<!-- {"label":"§ 41","id":"NOR40061655","since":"2005-01-01","amended_by":"BGBl. I Nr. 161/2004"} -->
 
 **Verfahren und Zustellungen**
 § 41. (1) Auf das einzuhaltende Verfahren ist der zweite Abschnitt mit folgender Maßgabe anzuwenden: Mißlingt eine Zustellung an der für Zustellungen maßgeblichen Geschäftsanschrift (§ 3 Z 4), so ist zunächst die Zustellung an den dem Gericht bekannten Privatanschriften der Mitglieder des vertretungsbefugten Organs der Gesellschaft zu versuchen. Bleibt dies gleichfalls erfolglos, so erfolgt die öffentliche Bekanntmachung durch Aufnahme in die Ediktsdatei. Die Zustellung gilt als bewirkt, wenn zwei Wochen nach der Aufnahme in die Ediktsdatei verstrichen sind.
@@ -540,6 +540,14 @@ Vollziehungsklausel
 - 16. die Verordnung des Staatsamtes für Justiz über die Zuständigkeit zur Führung des Handelsregisters, BGBl. Nr. 21/1946.
 (3) Die im Abs. 2 angeführten Rechtsvorschriften sind jedoch nach Maßgabe des Art. XXIII Abs. 11, soweit dies zur Führung des noch nicht auf ADV umgestellten Firmenbuchs erforderlich ist, auf Rechtsträger bis zum Zeitpunkt ihrer vollständigen Übertragung in die Datenbank (Art. XXIII Abs. 5) weiter anzuwenden.
 (4) Mit der Vollziehung dieses Bundesgesetzes ist der Bundesminister für Justiz betraut, hinsichtlich des Art. XX der Bundesminister für Justiz im Einvernehmen mit dem Bundesminister für Finanzen, hinsichtlich des § 13 Abs. 2 FBG, des Art. XXI und des Art. XXIII Abs. 8, soweit diese Bestimmung sich an die Gewerbebehörden richtet, der Bundesminister für wirtschaftliche Angelegenheiten im Einvernehmen mit dem Bundesminister für Justiz.
+
+## Art. 31
+<!-- {"label":"Art. 31","id":"NOR40047233","since":"2005-01-01"} -->
+
+**Artikel XXXI**
+**Justizverwaltungsmaßnahmen**
+**(Anm.: aus BGBl. I Nr. 112/2003, zu § 15, BGBl. Nr. 10/1991)**
+Mit Rücksicht auf dieses Bundesgesetz dürfen bereits von dem seiner Kundmachung folgenden Tag an Verordnungen erlassen sowie sonstige organisatorische und personelle Maßnahmen getroffen werden. Die Verordnungen dürfen frühestens mit dem 1. Jänner 2005 in Wirksamkeit gesetzt werden.
 
 ## Art. 96
 <!-- {"label":"Art. 96","id":"NOR40021423","since":"2002-01-01"} -->
