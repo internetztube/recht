@@ -225,11 +225,11 @@ Für die Führung des Haushaltes des Kurfonds gilt, soweit in dieser Verordnung 
 (3) Die Nachsaison beginnt am 16. Oktober und endet am 31. Dezember.
 
 ## § 24
-<!-- {"label":"§ 24","id":"LBG40016328","since":"1995-11-01"} -->
+<!-- {"label":"§ 24","id":"LBG12006205","since":"1996-01-01","amended_by":"LGBl. Nr. 35/1996"} -->
 
 **§ 24**
 **Kurtaxe**
-(1) An Kurtaxe ist für jeden Tag S 15,- zu entrichten.
+(1) An Kurtaxe ist für jeden Tag S 20,- zu entrichten.
 (2) Bei Vorliegen der Voraussetzungen gemäß §§ 23 und 24 lit. a bis c des Burgenländischen Heilvorkommen- und Kurortegesetzes 1963 ist eine Befreiung bzw. eine Ermäßigung der Kurtaxe im festgelegten Ausmaß vorzunehmen.
 (3) Bei der Berechnung der Kurtaxe wird bei einem mehr als dreitägigen Aufenthalt der Ankunfts- und Abreisetag zusammen als ein Tag gezählt. Die Kurtaxe darf nur für eine Aufenthaltsdauer bis zu drei Monaten berechnet werden.
 
