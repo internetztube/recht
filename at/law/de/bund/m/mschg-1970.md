@@ -483,6 +483,11 @@ Vollziehung
 - 4. hinsichtlich des § 70 Abs. 1 der Bundesminister für Handel, Gewerbe und Industrie im Einvernehmen mit dem Bundesminister für Finanzen,
 - 5. hinsichtlich aller übrigen Bestimmungen der Bundesminister für Handel, Gewerbe und Industrie.
 
+## § 72
+<!-- {"label":"§ 72","id":"NOR12036151","since":"1992-07-18","amended_by":"BGBl. Nr. 418/1992"} -->
+
+§ 72. § 18 Abs. 1, 2 und 4, § 40 Abs. 1, §§ 42, 61, 69 Abs. 1, § 70 sowie die Überschrift des IX. Abschnittes in der Fassung des Bundesgesetzes BGBl. Nr. 418/1992 treten mit Beginn des vierten auf die Kundmachung des Bundesgesetzes BGBl. Nr. 418/1992 folgenden Monats in Kraft.
+
 ## Art. 2
 <!-- {"label":"Art. 2","id":"NOR12160216","since":"1977-08-01"} -->
 
