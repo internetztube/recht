@@ -61,7 +61,7 @@ kann, und dem die Betreuung fortsetzenden Prüfer jeweils die in Z 2 lit. a und 
 § 7. Mit der Vollziehung dieses Bundesgesetzes ist, soweit sie nicht den Ländern obliegt, der Bundesminister für Unterricht und Kunst, hinsichtlich der land- und forstwirtschaftlichen Schulen jedoch der Bundesminister für Land- und Forstwirtschaft betraut.
 
 ## Anl. 1
-<!-- {"label":"Anl. 1","id":"NOR12120056","since":"1994-04-15","amended_by":"BGBl. Nr. 645/1994"} -->
+<!-- {"label":"Anl. 1","id":"NOR12127015","since":"1997-03-01","amended_by":"BGBl. I Nr. 35/1997"} -->
 
 Anlage I
 ---------
@@ -211,11 +211,13 @@ wie Z 4
 Rahmen der Reifeprüfung abgelegt werden
 (§ 41 Abs. 2 SchUG):
 wie Z 4
-8. Abschlußprüfungen an Gymnasien und Realgymnasien
-für Berufstätige:
-Vorsitzender ...................................... 22,-
-Prüfer ............................................ 58,-
-Beisitzer als Schriftführer ....................... 22,-
+8. Kolloquien an Gymnasien, Realgymnasien und
+Wirtschaftskundlichen Realgymnasien für
+Berufstätige:
+Prüfer:
+für die mündliche Prüfung ......................... 29,-
+für die schriftliche, graphische oder praktische
+Prüfung ........................................... 43,-
 9. Kommissionelle Prüfung (§ 70 Abs. 3 SchUG):
 Vorsitzender ...................................... 29,-
 Prüfer:
@@ -228,7 +230,8 @@ Schulen sowie der entsprechenden Schulen für
 Berufstätige:
 1. Reifeprüfung (§§ 34 ff. SchUG):
 Vorsitzender ........................................... 86,-
-Schulleiter ............................................ 72,-
+Schulleiter (oder von ihm bestimmter
+Abteilungsvorstand an Schulen für Berufstätige) ........ 72,-
 Abteilungsvorstand oder Fachvorstand ................... 44,-
 Werkstättenleiter ...................................... 44,-
 Jahrgangsvorstand ...................................... 72,-
@@ -398,6 +401,12 @@ fachkundiger Beisitzer als Schriftführer ......... 22,-
 9. Prüfungen für Nostrifikationen von
 ausländischen Zeugnissen (§ 73 SchUG):
 wie Z 5
+10. Kolloquien an berufsbildenden mittleren und höheren Schulen
+für Berufstätige:
+Prüfer:
+für die mündliche Prüfung ........................ 29,-
+für die schriftliche, graphische oder praktische
+Prüfung .......................................... 43,-
 IV. Akademien für Sozialarbeit:
 1. Diplomprüfung:
 Vorsitzender der Prüfungskommission ........... 43,-
