@@ -204,7 +204,7 @@ Suchtstofflabor der Vereinten Nationen
 § 21. Diese Verordnung tritt mit 1. Jänner 1998 in Kraft.
 
 ## Anl. 1
-<!-- {"label":"Anl. 1","id":"NOR12141478","since":"1998-01-01"} -->
+<!-- {"label":"Anl. 1","id":"NOR40048549","since":"2003-12-31","amended_by":"BGBl. II Nr. 606/2003"} -->
 
 Anhang
 - 1. Stoffe und Zubereitungen des Anhanges III des Übereinkommens der Vereinten Nationen über Psychotrope Stoffe (§ 3 Abs. 1 Suchtmittelgesetz):
@@ -245,6 +245,7 @@ Fencamfamin
 Fenproporex
 Fludiazepam
 Flurazepam
+GHB
 Halazepam
 Haloxazolam
 Ketazolam
