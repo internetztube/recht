@@ -105,17 +105,21 @@ Fassung vorgegebenen Höchstgrenzen vereinbart werden.
 § 14. Die Entwicklungshilfeorganisation ist verpflichtet, den Bundeskanzler vor dem Einsatz einer Fachkraft in einem Entwicklungsland über die vorgesehene Art und Dauer des Einsatzes zu unterrichten. Der Bundeskanzler wird den Bundesminister für Auswärtige Angelegenheiten darüber unverzüglich informieren.
 
 ## § 15
-<!-- {"label":"§ 15","id":"NOR12010673","since":"1983-11-26"} -->
+<!-- {"label":"§ 15","id":"NOR12016622","since":"1997-07-01","amended_by":"BGBl. I Nr. 61/1997"} -->
 
 § 15. Die Vorbereitung und der Einsatz der Fachkraft sowie der Zeitraum gemäß § 9 Abs. 1 gelten als im öffentlichen Interesse gelegen, insbesondere im Sinne
-- 1. des § 37 Abs. 2 lit. a und Abs. 3 des Wehrgesetzes
-- 2. des § 13 Abs. 1 Z 1 des Zivildienstgesetzes
-und als berücksichtigungswürdiger Grund im Sinne des § 75 Abs. 3 des Beamten-Dienstrechtsgesetzes 1979, BGBl. Nr. 333, in der jeweils geltenden Fassung.
+- 1. des § 37 Abs. 2 lit. a und Abs. 3 des Wehrgesetzes 1990 in der jeweils geltenden Fassung und
+- 2. des § 13 Abs. 1 Z 1 des Zivildienstgesetzes 1986 in der jeweils geltenden Fassung.
 
 ## § 16
 <!-- {"label":"§ 16","id":"NOR12010674","since":"1983-11-26"} -->
 
 § 16. Dieses Bundesgesetz ist mit Ausnahme der §§ 4, 5, 7 und 8 auch auf Dienstverträge anzuwenden, die vor dem Inkrafttreten dieses Bundesgesetzes abgeschlossen wurden.
+
+## § 16a
+<!-- {"label":"§ 16a","id":"NOR12016623","since":"1997-07-01","amended_by":"BGBl. I Nr. 61/1997"} -->
+
+§ 16a. § 15 in der Fassung des Bundesgesetzes BGBl. I Nr. 61/1997 tritt mit 1. Juli 1997 in Kraft.
 
 ## § 17
 <!-- {"label":"§ 17","id":"NOR12010675","since":"1983-11-26"} -->
