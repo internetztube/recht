@@ -1086,18 +1086,12 @@ in allen diesen Fällen jedoch mindestens mit dem 1,1667fachen dieser Rente;
 (12) In Fällen, in denen der Stichtag nach dem 31. Dezember 1966 liegt, gelten Zeiten, für die gemäß § 502 Abs. 4 des Allgemeinen Sozialversicherungsgesetzes in der am 31. Dezember 1966 in Geltung gestandenen Fassung durch Nachzahlung von Beiträgen Steigerungsbeträge erworben wurden, als Beitragszeiten der Pflichtversicherung nach § 251 Abs. 4 des Allgemeinen Sozialversicherungsgesetzes in der Fassung des Artikels I Z. 25 dieses Bundesgesetzes, und zwar in dem Zweig der Pensionsversicherung, den der Versicherungsträger durchführt, der den Erwerb der Steigerungsbeträge bewilligt hat.
 
 ## Art. 3
-<!-- {"label":"Art. 3","id":"NOR12161018","since":"1967-01-01"} -->
+<!-- {"label":"Art. 3","id":"NOR12161020","since":"1967-06-01"} -->
 
 **Artikel III**
-**(Anm.: aus BGBl. Nr. 67/1967, zu BGBl. Nr. 189/1955)**
-(1) Von dem nach Anwendung des § 80 Abs. 3 des Allgemeinen Sozialversicherungsgesetzes verbleibenden Restbetrag an Bundesbeitrag für das Jahr 1966 erhält die Land- und Forstwirtschaftliche Sozialversicherungsanstalt vor Durchführung des § 80 Abs. 4 des Allgemeinen Sozialversicherungsgesetzes einen Betrag von 44,6 Millionen Schilling als außerordentlichen Bundesbeitrag, der einer Bindung im Sinne des § 80 Abs. 5 des Allgemeinen Sozialversicherungsgesetzes nicht unterliegt.
-(2) Der ohne Berücksichtigung der Abzweigung gemäß Abs. 1 auf die einzelnen Versicherungsträger nach Durchführung des § 80 Abs. 4 des Allgemeinen Sozialversicherungsgesetzes entfallende Restbetrag an Bundesbeitrag für das Jahr 1966 vermindert sich bei der
-Pensionsversicherungsanstalt der Arbeiter um 20,6 Millionen Schilling
-Versicherungsanstalt der österreichischen Eisenbahnen um 0,6 Millionen Schilling
-Pensionsversicherungsanstalt der Angestellten um 20,5 Millionen Schilling
-Versicherungsanstalt des österreichischen Bergbaues um 2,9 Millionen Schilling.
-(3) Aufwände und Erträge (Einnahmen) aus der Abrechnung der Ersatzansprüche nach § 247 des Allgemeinen Sozialversicherungsgesetzes in der am 31. Dezember 1965 in Geltung gestandenen Fassung bleiben bei der Anwendung der Bestimmungen des § 80 des Allgemeinen Sozialversicherungsgesetzes für das Jahr 1966 und die folgenden Jahre außer Betracht.
-(4) Ist die Frist zur Stellung eines Antrages nach § 308 des Allgemeinen Sozialversicherungsgesetzes vor dem 1. Jänner 1967 abgelaufen, ohne daß innerhalb dieser Frist ein Antrag auf Leistung des Überweisungsbetrages gestellt worden ist, so ist der Antrag noch bis zum 31. Dezember 1967 zulässig.
+**(Anm.: aus BGBl. Nr. 201/1967, zu BGBl. Nr. 189/1955)**
+(1) Personen, die nach Artikel II dieses Bundesgesetzes als Pflichtversicherte in die Krankenversicherung einbezogen werden und die am 1. Juni 1967 bei einem Versicherungsunternehmen vertragsmäßig krankenversichert sind, können den Versicherungsvertrag bis 30. November 1967 zum Ablauf des auf die Aufkündigung folgenden Kalendermonates aufkündigen. Für einen Zeitraum nach dem Erlöschen des Versicherungsvertrages bereits entrichtete Versicherungsbeiträge (Prämien) sind vom Versicherungsunternehmen nicht zu erstatten.
+(2) Versicherungsunternehmen, die das Krankenversicherungsgeschäft betreiben, können jene Teile der versicherungstechnischen Rückstellungen, die zufolge Kündigung gemäß Abs. 1 aufzulösen sind, steuerfrei auf eine Sonderrücklage für die Umstellung des Geschäftsbetriebes übertragen. Diese Rücklage ist in den folgenden Geschäftsjahren mit einem Teilbetrag von je 20 v. H. gewinnerhöhend (verlustmindernd) aufzulösen.
 
 ## Art. 4
 <!-- {"label":"Art. 4","id":"NOR12161019","since":"1967-01-01"} -->
