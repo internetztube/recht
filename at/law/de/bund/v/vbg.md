@@ -55,16 +55,16 @@ Stellenplan und Planstellen
 (5) Durch die Abs. 1 bis 4 werden die wechselseitigen Rechtsbeziehungen zwischen Dienstgeber und Dienstnehmer nicht berührt.
 
 ## § 2b
-<!-- {"label":"§ 2b","id":"NOR12102467","since":"1986-08-01","amended_by":"BGBl. Nr. 388/1986"} -->
+<!-- {"label":"§ 2b","id":"NOR12103451","since":"1987-07-01","amended_by":"BGBl. Nr. 289/1988"} -->
 
 Eignungsausbildung
 § 2b. (1) Zur fachlichen Vorbereitung und Feststellung der Eignung von Bewerbern für Verwendungen des Gehobenen und des Mittleren Dienstes kann der jeweils zuständige Bundesminister in seinem Ressort eine Eignungsausbildung einrichten. Er hat die Anzahl der jährlich zur Eignungsausbildung zuzulassenden Teilnehmer im voraus im Einvernehmen mit dem Bundeskanzler und dem Bundesminister für Finanzen festzulegen.
 (2) Zu dieser Eignungsausbildung können Bewerber, die die österreichische Staatsbürgerschaft besitzen und ein Dienstverhältnis zum Bund im Gehobenen oder im Mittleren Dienst anstreben, vom zuständigen Bundesminister zugelassen werden.
-(3) Die Eignungsausbildung umfaßt eine Einführung in die einschlägige Verwaltungstätigkeit, nach Möglichkeit eine ergänzende kursmäßige Ausbildung mit abschließender Kontrolle des Teilnahmeerfolges, sowie die praktische Erprobung auf einem Arbeitsplatz. Die Eignungsausbildung endet spätestens nach einer Gesamtdauer von neun Monaten.
+(3) Die Eignungsausbildung umfaßt eine Einführung in die einschlägige Verwaltungstätigkeit, nach Möglichkeit eine ergänzende kursmäßige Ausbildung mit abschließender Kontrolle des Teilnahmeerfolges, sowie die praktische Erprobung auf einem Arbeitsplatz. Die Eignungsausbildung endet spätestens nach einer Gesamtdauer von zwölf Monaten.
 (4) Der zuständige Bundesminister kann den Teilnehmer jederzeit ohne Begründung von der weiteren Teilnahme an der Eignungsausbildung ausschließen.
 
 ## § 2c
-<!-- {"label":"§ 2c","id":"NOR12102468","since":"1986-08-01","amended_by":"BGBl. Nr. 388/1986"} -->
+<!-- {"label":"§ 2c","id":"NOR12103452","since":"1987-07-01","amended_by":"BGBl. Nr. 289/1988"} -->
 
 § 2c. (1) Durch die Teilnahme an der Eignungsausbildung wird kein Dienstverhältnis begründet.
 (2) Dem Teilnehmer an der Eignungsausbildung gebührt für die Dauer der ordnungsgemäßen Teilnahme ein Ausbildungsbeitrag. Dieser Ausbildungsbeitrag beträgt monatlich in der Ausbildung
@@ -81,9 +81,11 @@ in Verbindung mit § 18 Abs. 3 und 4 sinngemäß anzuwenden.
 - 3. der Eignungsausbildung fernbleibt,
 ist der auf die tatsächliche Teilnahme an der Eignungsausbildung entfallende verhältnismäßige Teil des Ausbildungsbeitrages auszuzahlen. Dabei ist für einen Tag ein Dreißigstel des monatlichen Ausbildungsbeitrages zu rechnen.
 (6) Ist der Teilnehmer nach Beginn der Eignungsausbildung durch Unfall oder frühestens 14 Tage nach Beginn der Eignungsausbildung durch Krankheit an der Teilnahme verhindert, ohne daß er die Verhinderung vorsätzlich oder durch grobe Fahrlässigkeit herbeigeführt hat, so behält er abweichend vom Abs. 5 Z 3 den Anspruch auf den Ausbildungsbeitrag bis zur Dauer von insgesamt 42 Kalendertagen ungekürzt.
-(7) Der Leiter der Dienststelle, in dem die Eignungsausbildung stattfindet, kann dem Teilnehmer aus wichtigen persönlichen oder familiären Gründen eine Abwesenheit von bis zu drei Werktagen genehmigen. Auf diese Tage ist Abs. 5 Z 3 nicht anzuwenden.
+(7) Der Leiter der Dienststelle, in der die Eignungsausbildung stattfindet, kann dem Teilnehmer aus wichtigen persönlichen oder familiären Gründen eine Abwesenheit von bis zu drei Werktagen genehmigen. Auf diese Tage ist Abs. 5 Z 3 nicht anzuwenden.
 (8) Ist der Teilnehmer verhindert, an der Eignungsausbildung teilzunehmen, so hat er den Hinderungsgrund dem Leiter der Dienststelle, in der die Eignungsausbildung stattfindet, unverzüglich mitzuteilen und auf dessen Verlangen den Grund der Verhinderung zu bescheinigen.
 (9) Für die pflichtgemäße Teilnahme an Kursen besteht Anspruch auf Reisegebühen nach Maßgabe der für Bedienstete der Gebührenstufe 1 geltenden Bestimmungen der RGV 1955, BGBl. Nr. 133.
+(10) Für die Eignungsausbildung hat der Teilnehmer Anspruch auf Freistellung im Ausmaß von 30 Werktagen. Der Verbrauch des Freistellungsanspruches ist erst möglich, wenn die Eignungsausbildung sechs Monate gedauert hat. Die Freistellung hat unter Berücksichtigung der Erfordernisse der Ausbildung durch den Leiter der Dienststelle, bei der die Eignungsausbildung stattfindet, zu erfolgen, wobei auf die persönlichen Verhältnisse des Teilnehmers angemessen Rücksicht zu nehmen ist.
+(11) Die §§ 27c und 27d gelten sinngemäß. Bei ihrer Anwendung ist vom Ausmaß der Freistellung nach Abs. 10 auszugehen.
 
 ## § 2d
 <!-- {"label":"§ 2d","id":"NOR12102469","since":"1986-08-01"} -->
