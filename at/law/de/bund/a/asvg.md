@@ -123,7 +123,7 @@ wenn sie aus dieser Tätigkeit ein Entgelt beziehen, die Dienstleistungen im wes
   - a) deren Dienstverhältnis gemäß dem Vertragsbedienstetengesetz 1948 nach Ablauf des 31. Dezember 1998 begründet wird oder
   - b) auf deren öffentlich-rechtliches Dienstverhältnis gemäß § 136b Abs. 4 des Beamten-Dienstrechtsgesetzes 1979 die für Vertragsbedienstete des Bundes geltenden besoldungs- und sozialversicherungsrechtlichen Vorschriften anzuwenden sind;
 - 4. Universitäts(Hochschul)assistenten, soweit sie nicht unter Z 3 fallen, und die Angestellten des Dorotheums, soweit sie im pragmatischen Dienstverhältnis stehen oder der vom Vorstand des Dorotheums erlassenen und vom Kuratorium genehmigten Dienstordnung unterliegen;
-- 5. die Lehrenden an Einrichtungen, die vorwiegend Erwachsenenbildung im Sinne des § 1 Abs. 2 des Bundesgesetzes über die Förderung der Erwachsenenbildung und des Volksbüchereiwesens aus Bundesmitteln, BGBl. Nr. 171/1973, betreiben, sofern diese Tätigkeit nicht den Hauptberuf und die Hauptquelle ihrer Einnahmen bildet;
+(Anm.: Z 5 aufgehoben durch BGBl. I Nr. 139/1997)
 - 6. die ständigen Arbeiter des Hauptmünzamtes, die den Bestimmungen über die Ruhe- und Versorgungsgenüsse der Münzarbeiterschaft sowie deren Hinterbliebenen unterstellt sind;
 - 7. Priester der Katholischen Kirche hinsichtlich der Seelsorgetätigkeit und der sonstigen Tätigkeit, die sie in Erfüllung ihrer geistlichen Verpflichtung ausüben, zum Beispiel des Religionsunterrichtes, ferner Angehörige der Orden und Kongregationen der Katholischen Kirche sowie der Anstalten der Evangelischen Diakonie, alle diese Personen, wenn sie nicht in einem Dienstverhältnis zu einer anderen Körperschaft (Person) als ihrer Kirche bzw. deren Einrichtungen (Orden, Kongregation, Anstalt der Evangelischen Diakonie) stehen;
 - 8. Notariatskandidaten im Sinne des Notarversicherungsgesetzes 1972, hinsichtlich einer Beschäftigung, welche die Pensionsversicherung für das Notariat begründet, sowie Rechtsanwaltsanwärter;
@@ -174,7 +174,7 @@ Anm. 2: für 1999: 3 899 S)
   - a) die im § 5 Abs. 1 Z. 2 von der Vollversicherung ausgenommenen Beschäftigten;
   - b) die Angestellten der Österreichischen Bundesbahnen mit Anwartschaft auf Ruhe- und Versorgungsgenüsse nach der Bundesbahn-Pensionsordnung 1966, BGBl. Nr. 313;
   - c) die öffentlichen Verwalter, soweit sie unmittelbar vor ihrer Bestellung zu öffentlichen Verwaltern ausschließlich selbständig erwerbstätig gewesen sind;
-  - d) die im § 5 Abs. 1 Z 5 von der Vollversicherung ausgenommenen Personen;
+(Anm.: lit. d aufgehoben durch BGBl. I Nr. 139/1997)
 - 4. in der Pensionsversicherung
   - a) die Vertragsbediensteten des Bundes, deren Dienstverhältnis gemäß dem Vertragsbedienstetengesetz 1948 nach Ablauf des 31. Dezember 1998 begründet wird;
   - b) Beamte, auf deren öffentlich-rechtliches Dienstverhältnis gemäß § 136b Abs. 4 des Beamten-Dienstrechtsgesetzes 1979 die für Vertragsbedienstete des Bundes geltenden besoldungs- und sozialversicherungsrechtlichen Vorschriften anzuwenden sind;
@@ -330,7 +330,7 @@ ferner die Witwen und Deszendenten, für deren Rechnung ein Witwenfortbetrieb bz
 (2) Abs. 1 gilt für
 - 1. Hörer an einer Lehranstalt im Sinne des § 3 Abs. 1 Z 1 bis 7 des Studienförderungsgesetzes 1992 und Studierende von Fachhochschul-Studiengängen im Sinne des § 3 Abs. 1 Z 9 des Studienförderungsgesetzes 1992, die im Rahmen des für die betreffende Studienart vorgeschriebenen normalen Studienganges inskribiert (zum Studium zugelassen) sind,
 - 2. Personen, die im Hinblick auf das Fehlen der Gleichwertigkeit ihres Reifezeugnisses Lehrveranstaltungen, Hochschulkurse oder Hochschullehrgänge, die der Vorbereitung auf das Hochschulstudium dienen, besuchen,
-- 3. Personen, die zur Studienberechtigungsprüfung im Sinne des Studienberechtigungsgesetzes zugelassen sind oder sich auf Prüfungen zwecks Zulassung zu einem Fachhochschul-Studiengang vorbereiten und die zwecks Vorbereitung auf diese Prüfungen Kurse bzw. Lehrgänge an Universitäten, Hochschulen, Einrichtungen der Erwachsenenbildung im Sinne des § 5 Abs. 1 Z 5, privaten Werkmeisterschulen mit Öffentlichkeitsrecht, Einrichtungen, die Fachhochschul-Studiengänge durchführen, oder staatlich organisierte Lehrgänge besuchen, sowie
+- 3. Personen, die zur Studienberechtigungsprüfung im Sinne des Studienberechtigungsgesetzes zugelassen sind oder sich auf Prüfungen zwecks Zulassung zu einem Fachhochschul-Studiengang vorbereiten und die zwecks Vorbereitung auf diese Prüfungen Kurse bzw. Lehrgänge an Universitäten, Hochschulen, Einrichtungen der Erwachsenenbildung, privaten Werkmeisterschulen mit Öffentlichkeitsrecht, Einrichtungen, die Fachhochschul-Studiengänge durchführen, oder staatlich organisierte Lehrgänge besuchen, sowie
 - 4. Hörer (Lehrgangsteilnehmer) der Diplomatischen Akademie in Wien
 mit der Maßgabe, daß an die Stelle des Wohnsitzes im Inland der gewöhnliche Aufenthalt im Inland tritt; zum Studien(Lehr)gang zählt auch ein angemessener Zeitraum für die Vorbereitung auf die Ablegung der entsprechenden Abschlußprüfungen und auf die Erwerbung eines akademischen Grades.
 (3) Die Selbstversicherung beginnt
