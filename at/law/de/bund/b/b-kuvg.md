@@ -865,7 +865,7 @@ Behandlung durch Personen, die gemäß § 7 des Bundesgesetzes über die Regelun
 (4) In den durch die Satzung unter Bedachtnahme auf eine ökonomische Beistellung der ärztlichen Hilfe und auf die finanzielle Leistungsfähigkeit der Versicherungsanstalt festzusetzenden Fällen der Inanspruchnahme der ärztlichen Hilfe hat der Versicherte einen Behandlungsbeitrag in der Höhe von 20 v. H. des jeweiligen Vertragshonorares zu entrichten. § 22 Abs. 5 gilt entsprechend. Der Behandlungsbeitrag ist in der Regel nachträglich vorzuschreiben. Er ist längstens innerhalb eines Monates nach erfolgter Vorschreibung einzuzahlen. Erfolgt die Einzahlung nicht innerhalb dieser Zeit, erhöht sich der Behandlungsbeitrag um 10 v. H. Zur Eintreibung des Behandlungsbeitrages wird der Versicherungsanstalt die Einbringung im Verwaltungswege gewährt (§ 3 Abs. 3 des Verwaltungsvollstreckungsgesetzes 1950). Die Versicherungsanstalt kann bei Vorliegen einer besonderen sozialen Schutzbedürftigkeit des Versicherten von der Einhebung des Behandlungsbeitrages absehen oder einen bereits entrichteten Behandlungsbeitrag rückerstatten.
 
 ## § 63a
-<!-- {"label":"§ 63a","id":"NOR40011953","since":"2001-01-01","amended_by":"BGBl. I Nr. 101/2000"} -->
+<!-- {"label":"§ 63a","id":"NOR40016209","since":"2001-01-10"} -->
 
 **Behandlungsbeitrag-Ambulanz**
 § 63a. (1) Für jede Inanspruchnahme einer ambulanten Behandlung nach diesem Abschnitt
@@ -882,6 +882,7 @@ ist pro Ambulanzbesuch ein Behandlungsbeitrag zu zahlen. Liegt ein entsprechende
 - 6. wenn Untersuchungs- oder Behandlungsmethoden erforderlich sind, die außerhalb der Krankenanstalt (eigenen Einrichtung) in angemessener Entfernung vom Wohnort des (der) Versicherten nicht in geeigneter Weise oder nur unzureichend zur Verfügung stehen.
 Dies gilt nicht, wenn der Ambulanzbesuch durch schuldhafte Beteiligung an einem Raufhandel bedingt ist oder sich als unmittelbare Folge von Trunkenheit oder Missbrauch von Suchtgiften erweist.
 (3) Ein medizinischer Notfall liegt vor, wenn Lebensgefahr besteht oder wenn die ambulante Behandlung unmittelbar eine stationäre Behandlung nach sich zieht.
+(4) Das Nähere über die Fälle, in denen nach den Abs. 2 und 3 kein Behandlungsbeitrag eingehoben werden darf, wird durch Verordnung des Bundesministers für soziale Sicherheit und Generationen geregelt.
 
 ## § 64
 <!-- {"label":"§ 64","id":"NOR40011954","since":"2000-10-01","amended_by":"BGBl. I Nr. 101/2000"} -->
@@ -2358,6 +2359,18 @@ Die Anwartschaft (Pension) darf das im § 132 Abs. 5 und den darauf beruhenden R
 **Schlussbestimmungen zu Art. 69 des Budgetbegleitgesetzes 2001, BGBl. I Nr. 142/2000**
 § 197. (1) Die §§ 17, 20b samt Überschrift, 24a, 24b Abs. 1, 24c samt Überschrift und 104 Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 142/2000 treten mit 1. Jänner 2001 in Kraft.
 (2) § 195 Abs. 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 142/2000 tritt rückwirkend mit 1. Juli 2000 in Kraft.
+
+## § 198
+<!-- {"label":"§ 198","id":"NOR40016219","since":"2001-01-10","amended_by":"BGBl. I Nr. 5/2001"} -->
+
+**Schlussbestimmungen zu Art. 6 des Bundesgesetzes BGBl. I Nr. 5/2001**
+§ 198. (1) Die §§ 68 Abs. 3 in der Fassung der Z 1b und 118a in der Fassung des Bundesgesetzes BGBl. I Nr. 5/2001 treten mit 1. Jänner 2001 in Kraft.
+(1a) Die §§ 68 Abs. 3 in der Fassung der Z 1c und 68a in der Fassung des Bundesgesetzes BGBl. I Nr. 5/2001 treten mit 1. Jänner 2002 in Kraft.
+(2) § 184 Abs. 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 5/2001 tritt rückwirkend mit 1. Oktober 2000 in Kraft.
+(3) Die §§ 24a und 184 Abs. 3 treten mit Ablauf des 31. Dezember 2000 außer Kraft.
+(4) Mit Ablauf des 31. Dezember 2004 treten § 118a und die in § 184 Abs. 2 genannten Bestimmungen in der am 31. Dezember 2004 geltenden Fassung außer Kraft und in der am 31. Dezember 1996 in Geltung gestandenen Fassung – mit Ausnahme der lit. c des § 68 Z 3 und des § 118a – wieder in Kraft.
+(5) Der Behandlungsbeitrag-Ambulanz nach § 63a ist für das Jahr 2001 erst für Behandlungsfälle ab dem 1. März 2001 einzuheben. Bis zu diesem Zeitpunkt ist § 63 Abs. 4 in der am 31. Dezember 2000 geltenden Fassung weiterhin anzuwenden.
+(6) Am 31. Dezember 2000 geltende, nach § 68 Abs. 3 vertraglich festgelegte Verpflegskosten pro Tag – ausgenommen Leistungen im Sinne des § 59 Abs. 1 zweiter Satz – für Privatkrankenanstalten, die vom Vertrag zwischen Hauptverband und Wirtschaftskammer Österreich erfasst sind, sind für das Jahr 2001 um 3,3% zu erhöhen.
 
 ## Art. 2
 <!-- {"label":"Art. 2","id":"NOR12161195","since":"1990-07-01"} -->
