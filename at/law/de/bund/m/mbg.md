@@ -806,7 +806,7 @@ Die Bestellung erlischt bei Verzicht oder im Todesfall oder mit Ende der Bestell
 Eine Beschwerde nach Z 2 ist nur zulässig, wenn das Wissen des Betroffenen um die Existenz oder den Inhalt des Datensatzes die nachrichtendienstliche Aufklärung oder Abwehr gefährden oder erheblich behindern würde und eine Information nach Z 1 daher nicht erfolgen kann. In einem Verfahren vor der Datenschutzkommission nach Z 2 ist auf § 26 Abs. 2 DSG 2000 über die Beschränkung des Auskunftsrechtes Bedacht zu nehmen.
 
 ## § 58
-<!-- {"label":"§ 58","id":"NOR40010979","since":"2001-07-01"} -->
+<!-- {"label":"§ 58","id":"NOR40010980","since":"2002-01-01"} -->
 
 **5. Teil**
 **Straf- und Schlussbestimmungen**
@@ -818,7 +818,7 @@ Eine Beschwerde nach Z 2 ist nur zulässig, wenn das Wissen des Betroffenen um d
 - 4. als Leistungspflichtiger einer Verpflichtung nach § 38 Abs. 1 zuwiderhandelt oder
 - 5. vorsätzlich oder grob fahrlässig eine Inanspruchnahme von Leistungen erschwert oder unmöglich macht oder
 - 6. der Mitteilungspflicht nach § 45 Abs. 2 nicht oder nicht rechtzeitig nachkommt,
-begeht eine Verwaltungsübertretung. Diese Person ist zu bestrafen im Fall der Z 1 mit Geldstrafe bis zu 3 000 S, in den Fällen der Z 2, 3 und 6 mit Geldstrafe bis zu 30 000 S und in den Fällen der Z 4 und 5 mit Geldstrafe bis zu 100 000 S. In den Fällen der Z 4 und 5 ist auch die Verhängung einer Freiheitsstrafe bis zu sechs Wochen zulässig. Überwiegen bei diesen Delikten erschwerende Umstände, so dürfen Geld- und Freiheitsstrafen auch nebeneinander verhängt werden.
+begeht eine Verwaltungsübertretung. Diese Person ist zu bestrafen im Fall der Z 1 mit Geldstrafe bis zu 210 €, in den Fällen der Z 2, 3 und 6 mit Geldstrafe bis zu 2 180 € und in den Fällen der Z 4 und 5 mit Geldstrafe bis zu 7 260 €. In den Fällen der Z 4 und 5 ist auch die Verhängung einer Freiheitsstrafe bis zu sechs Wochen zulässig. Überwiegen bei diesen Delikten erschwerende Umstände, so dürfen Geld- und Freiheitsstrafen auch nebeneinander verhängt werden.
 (2) Eine Verwaltungsübertretung liegt nicht vor, wenn eine Tat nach Abs. 1 einen gerichtlich strafbaren Tatbestand darstellt.
 (3) Die Zuständigkeit zur Durchführung der Verwaltungsstrafverfahren obliegt in erster Instanz den Bezirksverwaltungsbehörden, im örtlichen Wirkungsbereich einer Bundespolizeibehörde jedoch dieser Behörde.
 
@@ -846,16 +846,13 @@ begeht eine Verwaltungsübertretung. Diese Person ist zu bestrafen im Fall der Z
 (4) Vollziehungsmaßnahmen auf Grund dieses Bundesgesetzes in seiner jeweiligen Fassung dürfen bereits von dem Tag an gesetzt werden, der der Kundmachung der durchzuführenden Gesetzesbestimmung folgt. Verordnungen und Bescheide dürfen jedoch frühestens mit dem Inkrafttreten der durchzuführenden Gesetzesbestimmung in Kraft gesetzt werden.
 
 ## § 62
-<!-- {"label":"§ 62","id":"NOR40010985","since":"2001-07-01"} -->
+<!-- {"label":"§ 62","id":"NOR40010986","since":"2002-01-01"} -->
 
 **Übergangsbestimmungen**
 § 62. (1) Verfahren nach dem Militärleistungsgesetz, die bis zum Ablauf des 30. Juni 2001 noch nicht rechtskräftig abgeschlossen wurden, sind nach der ab diesem Zeitpunkt geltenden Rechtslage fortzuführen.
 (2) Bescheide nach dem Militärleistungsgesetz, die vor Ablauf des 30. Juni 2001 erlassen wurden, gelten als Bescheide nach diesem Bundesgesetz.
 (3) Ein Ersatz von Schäden nach § 43 gebührt nur für solche Fälle, in denen die Befugnisausübung nach Ablauf des 30. Juni 2001 erfolgte.
-(4) Bis zum Ablauf des 31. Dezember 2001 lauten im § 58 Abs. 1 die Betragsangaben wie folgt:
-statt 210 Euro 3 000 S,
-statt 2 180 Euro 30 000 S,
-statt 7 260 Euro 100 000 S.
+(4) (Anm.: mit Ablauf des 31. 12. 2001 außer Kraft getreten)
 
 ## § 63
 <!-- {"label":"§ 63","id":"NOR40010987","since":"2001-07-01"} -->
