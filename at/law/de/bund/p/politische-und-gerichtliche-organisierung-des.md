@@ -12,13 +12,6 @@ language_status: "official"
 
 # Politische und gerichtliche Organisierung des Erzherzogtumes Österreich ob der Enns
 
-## Art. 1
-<!-- {"label":"Art. 1","id":"NOR12000024","since":"1853-12-04"} -->
-
-**I.**
-Das Erzherzogthum Oesterreich ob der Enns wird in vier Kreise, mit dem Sitze der Kreisbehörden in Linz, Ried, Steyer und Wels, eingetheilt.
-Die Landeshauptstadt Linz bleibt unmittelbar der Statthalterei untergeordnet.
-
 ## Art. 2
 <!-- {"label":"Art. 2","id":"NOR12000025","since":"1853-12-04"} -->
 
