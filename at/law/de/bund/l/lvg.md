@@ -63,7 +63,7 @@ language_status: "official"
 (2) Verordnungen auf Grund dieses Bundesgesetzes sind vom Bundesministerium für Unterricht im Einvernehmen mit dem Bundeskanzleramt, soweit ihre Bestimmungen finanzielle Auswirkungen für den Bund nach sich ziehen, außerdem im Einvernehmen mit dem Bundesministerium für Finanzen zu erlassen. Sofern für die Erlassung von Verordnungen auf Grund von Bundesgesetzen, die gemäß §2 auf Landesvertragslehrer anwendbar sind, die Bundesregierung oder die Bundesregierung im Einvernehmen mit dem Hauptausschuß des Nationalrates zuständig ist, gilt dies auch im Anwendungsbereich dieses Bundesgesetzes.
 
 ## Art. 6
-<!-- {"label":"Art. 6","id":"NOR12161349","since":"1984-01-01"} -->
+<!-- {"label":"Art. 6","id":"NOR12161598","since":"1995-01-01"} -->
 
 **ArtikelVI**
 (1) (Anm.: Insbesondere zur Bundesbahn-Besoldungsordnung1963,
@@ -72,4 +72,4 @@ Nr.201/1969)
 (2) (Anm.: Zum Landesvertragslehrergesetz1966, BGBl. Nr.172)
 Auf ... Landesvertragslehrer (§1 des Landesvertragslehrergesetzes
 1966, BGBl. Nr.172) ... sind die §§17 bis 19 BDG1979 und §13
-Abs.5 bis 9 des Gehaltsgesetzes1956 sinngemäß mit der Maßgabe anzuwenden, daß der Bemessung der Dienstbezüge nach §13 Abs.6 des Gehaltsgesetzes1956 das Ausmaß der Ruhebezüge zugrunde zu legen ist, das sich für sie bei Anwendung des Pensionsgesetzes, BGBl. Nr.340/1965, und des Nebengebührenzulagengesetzes ergäbe. Bei der Anwendung aller sozialversicherungsrechtlichen Vorschriften ist von jener Bezugshöhe auszugehen, die sich ohne die Anwendung des §13 Abs.5 und 6 des Gehaltsgesetzes1956 oder ohne die Anwendung gleichartiger landesgesetzlicher Regelungen ergeben hätte.
+Abs.5 bis 9b des Gehaltsgesetzes1956 sinngemäß mit der Maßgabe anzuwenden, daß der Bemessung der Dienstbezüge nach §13 Abs.6 des Gehaltsgesetzes1956 das Ausmaß der Ruhebezüge zugrunde zu legen ist, das sich für sie bei Anwendung des Pensionsgesetzes, BGBl. Nr.340/1965, und des Nebengebührenzulagengesetzes ergäbe. Bei der Anwendung aller sozialversicherungsrechtlichen Vorschriften ist von jener Bezugshöhe auszugehen, die sich ohne die Anwendung des §13 Abs.5 und 6 des Gehaltsgesetzes1956 oder ohne die Anwendung gleichartiger landesgesetzlicher Regelungen ergeben hätte.
