@@ -13,17 +13,17 @@ language_status: "official"
 # Österreichische Arzneitaxe 1962
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR40040107","since":"1962-07-01","amended_by":"BGBl. II Nr. 210/2000"} -->
+<!-- {"label":"§ 1","id":"NOR40040692","since":"2003-05-01","amended_by":"BGBl. II Nr. 235/2003"} -->
 
-Erstellung der Arzneitaxe
-§ 1. (1) Der Bundesminister für soziale Sicherheit und Generationen hat die Preise für die an den Verbraucher abzugebenden Arzneimittel und Behältnisse sowie die Vergütungssätze für die bei der Herstellung der Arzneimittel in den Apotheken aufgewendeten Arbeiten nach den Bestimmungen der in Anlage A dieser Verordnung enthaltenen Grundsätze zu errechnen und als Anlage B zu dieser Verordnung mit der Bezeichnung "Österreichische Arzneitaxe" kundzumachen.
+**Erstellung der Arzneitaxe**
+§ 1. (1) Die Bundesministerin/Der Bundesminister für Gesundheit und Frauen hat die Preise für die an den Verbraucher abzugebenden Arzneimittel und Behältnisse sowie die Vergütungssätze für die bei der Herstellung der Arzneimittel in den Apotheken aufgewendeten Arbeiten nach den Bestimmungen der in Anlage A dieser Verordnung enthaltenen Grundsätze zu errechnen und als Anlage B zu dieser Verordnung mit der Bezeichnung „Österreichische Arzneitaxe“ kundzumachen.
 (2) Die Preise der Österreichischen Arzneitaxe sind Höchstpreise.
-(3) Während des Übergangszeitraumes für die Währungsumstellung von Schilling auf Euro vom 1. Jänner 1999 bis 31. Dezember 2001 sind alle Berechnungen und Rundungen in österreichischen Schilling durchzuführen. Einkaufspreise sind gegebenenfalls in Schilling umzurechnen. Die gemäß der Arzneitaxe ermittelten gerundeten Schillingbeträge können allenfalls (wieder) in Euro umgerechnet werden.
+(3) (Anm.: aufgehoben durch BGBl. II Nr. 235/2003)
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR40040108","since":"1962-07-01","amended_by":"BGBl. II Nr. 210/2000"} -->
+<!-- {"label":"§ 2","id":"NOR40040693","since":"2003-05-01","amended_by":"BGBl. II Nr. 235/2003"} -->
 
-§ 2. (1) Der Bundesminister für soziale Sicherheit und Generationen hat die Taxansätze von Amts wegen oder auf Antrag einer der in der Taxkommission (§ 8) vertretenen Körperschaften neu zu berechnen, wenn sich eine Änderung des der Berechnung der Taxansätze zu Grunde gelegten Durchschnittspreises von mehr als 10 vH zufolge Schwankungen der Einkaufspreise ergibt.
+§ 2. (1) Die Bundesministerin/Der Bundesminister für Gesundheit und Frauen hat die Taxansätze von Amts wegen oder auf Antrag einer der in der Taxkommission (§ 8) vertretenen Körperschaften neu zu berechnen, wenn sich eine Änderung des der Berechnung der Taxansätze zu Grunde gelegten Durchschnittspreises von mehr als 10 vH zufolge Schwankungen der Einkaufspreise ergibt.
 (2) Die gemäß Abs. 1 geänderten Taxansätze sind im Bedarfsfalle zu jedem Kalendervierteljahr kundzumachen. Die geänderten Taxansätze dürfen erst mit dem der Verlautbarung folgenden Monatsersten angewendet werden.
 
 ## § 3
@@ -95,22 +95,23 @@ Rechnungslegung
 (4) Ergibt die Überprüfung der Rechnungen durch den Zahlungspflichtigen eine Taxdifferenz, so ist diese dem Rechnungsleger, unbeschadet der gesetzlichen Verjährungsfrist von drei Jahren, unter Abschluss der beanstandeten Verschreibungen innerhalb von sechs Monaten nach Eingang der Rechnungen bekannt zu geben.
 
 ## § 8
-<!-- {"label":"§ 8","id":"NOR40040114","since":"1962-07-01","amended_by":"BGBl. II Nr. 210/2000"} -->
+<!-- {"label":"§ 8","id":"NOR40040694","since":"2003-05-01","amended_by":"BGBl. II Nr. 235/2003"} -->
 
-Taxkommission
-§ 8. (1) Der Bundesminister für soziale Sicherheit und Generationen bestellt für die Behandlung von Taxfragen als beratendes Organ die Taxkommission. Dieser gehören je zwei Vertreter der Österreichischen Apothekerkammer, des Hauptverbandes der österreichischen Sozialversicherungsträger, der Bundeskammer der gewerblichen Wirtschaft (hievon je ein Vertreter der Sektion Handel und der Sektion Industrie), des Österreichischen Arbeiterkammertages und des Österreichischen Gewerkschaftsbundes sowie ein Vertreter der Österreichischen Ärztekammer und ein Vertreter der Präsidentenkonferenz der Landwirtschaftskammern Österreichs als Mitglieder an. Für jedes Mitglied wird ein Vertreter bestellt. Den Vorsitz in der Taxkommission führt der Bundesminister für soziale Sicherheit und Generationen, in seiner Vertretung der jeweilige Leiter der für die Apothekenangelegenheiten zuständigen Abteilung des Bundesministeriums für soziale Sicherheit und Generationen.
-(2) Die Mitglieder und Ersatzmitglieder werden vom Bundesminister für soziale Sicherheit und Generationen nach Anhörung der zuständigen Vertretungskörper bestellt.
+**Taxkommission**
+§ 8. (1) Die Bundesministerin/Der Bundesminister für Gesundheit und Frauen bestellt für die Behandlung von Taxfragen als beratendes Organ die Taxkommission. Dieser gehören je zwei Vertreter der Österreichischen Apothekerkammer, des Hauptverbandes der österreichischen Sozialversicherungsträger, der Wirtschaftskammer Österreich (hievon je ein Vertreter der Sparte Handel und der Sparte Industrie), der Bundesarbeitskammer und des Österreichischen Gewerkschaftsbundes sowie ein Vertreter der Österreichischen Ärztekammer und ein Vertreter der Präsidentenkonferenz der Landwirtschaftskammern Österreichs als Mitglieder an. Für jedes Mitglied wird ein Vertreter bestellt. Den Vorsitz in der Taxkommission führt die Bundesministerin/der Bundesminister für Gesundheit und Frauen, in ihrer Vertretung ein fachkundiger Bediensteter des Bundesministeriums für Gesundheit und Frauen.
+(2) Die Mitglieder und Ersatzmitglieder werden von der Bundesministerin/dem Bundesminister für Gesundheit und Frauen nach Anhörung der zuständigen Vertretungskörper bestellt.
 
 ## § 9
-<!-- {"label":"§ 9","id":"NOR40040115","since":"1962-07-01","amended_by":"BGBl. II Nr. 210/2000"} -->
+<!-- {"label":"§ 9","id":"NOR40040695","since":"2003-05-01","amended_by":"BGBl. II Nr. 235/2003"} -->
 
-§ 9. Die Taxkommission kann für die Errechnung aller nach den Bestimmungen der Anlage (Grundsätze) festzusetzenden Preise einen Unterausschuss (Taxausschuss) bilden, dem je zwei Mitglieder und Ersatzmitglieder der Österreichischen Apothekerkammer und des Hauptverbandes der österreichischen Sozialversicherungsträger anzugehören haben. Den Vorsitz führt ein Beamter des Bundesministeriums für soziale Sicherheit und Generationen. Der Taxausschuss kann auf Antrag eines Mitgliedes zu den Beratungen Experten beiziehen, wenn die Beiziehung zur Behandlung besonderer fachlicher Angelegenheiten erforderlich ist. Der Taxausschuss kann von der Taxkommission ermächtigt werden, einstimmig gefasste Beschlüsse, welche die Berechnung der Taxansätze betreffen, unmittelbar dem Bundesminister für soziale Sicherheit und Generationen vorzulegen. Fragen, über die keine Einigung erzielt werden konnte, oder Fragen von allgemeiner grundsätzlicher Bedeutung sind der Taxkommission zur Beratung vorzulegen.
+§ 9. Die Taxkommission kann für die Errechnung aller nach den Bestimmungen der Anlage (Grundsätze) festzusetzenden Preise einen Unterausschuss (Taxausschuss) bilden, dem je zwei Mitglieder und Ersatzmitglieder der Österreichischen Apothekerkammer und des Hauptverbandes der österreichischen Sozialversicherungsträger anzugehören haben. Den Vorsitz führt ein Bediensteter des Bundesministeriums für Gesundheit und Frauen. Der Taxausschuss kann auf Antrag eines Mitgliedes zu den Beratungen Experten beiziehen, wenn die Beiziehung zur Behandlung besonderer fachlicher Angelegenheiten erforderlich ist. Der Taxausschuss kann von der Taxkommission ermächtigt werden, einstimmig gefasste Beschlüsse, welche die Berechnung der Taxansätze betreffen, unmittelbar der Bundesministerin/dem Bundesminister für Gesundheit und Frauen vorzulegen. Fragen, über die keine Einigung erzielt werden konnte, oder Fragen von allgemeiner grundsätzlicher Bedeutung sind der Taxkommission zur Beratung vorzulegen.
 
 ## § 10
-<!-- {"label":"§ 10","id":"NOR40040116","since":"1962-07-01","amended_by":"BGBl. II Nr. 210/2000"} -->
+<!-- {"label":"§ 10","id":"NOR40040696","since":"2003-05-01","amended_by":"BGBl. II Nr. 235/2003"} -->
 
 Übergangs- und Schlussbestimmungen
 § 10. Diese Verordnung tritt mit 1. Juli 1962 in Kraft.
+(2) § 1 Abs. 1 und 2 (Anm.: richtig: § 1 Abs. 1 und § 2 Abs. 1), der Entfall des § 1 Abs. 3, § 8 und § 9 in der Fassung der Verordnung BGBl. II Nr. 235/2003 tritt mit 1. Mai 2003 in Kraft.
 
 ## § 11
 <!-- {"label":"§ 11","id":"NOR40040117","since":"2002-12-21","amended_by":"BGBl. II Nr. 493/2002"} -->
