@@ -999,7 +999,7 @@ Erlernen der Ganzmassage durch Aneinanderreihen der Griffe; Kurzmassage, Teilmas
 *1) wird in Kursform durchgeführt
 
 ## Anl. 1/4
-<!-- {"label":"Anl. 1/4","id":"NOR12124251","since":"1992-09-01"} -->
+<!-- {"label":"Anl. 1/4","id":"NOR12124657","since":"1993-03-06","amended_by":"BGBl. Nr. 163/1993"} -->
 
 Anlage A.4
 --------------
@@ -1073,7 +1073,7 @@ II. Praxis
 26. Konditionsschulung ... - - - -
 27. Voltigieren .......... - - - -
 -------------------------------------------
-21,0 (105,0) 21,0 (105,0)
+22,5 (112,5) 20,0 (100,0)
 ===========================================
 ---------------------------------------------------------------------
 3. Semester 4. Semester
@@ -1146,7 +1146,7 @@ methodische Übungen 5,0 (25,0) 7,0 (35,0) 17,0 (85,0)
 26. Konditionsschulung 2,0 (10,0) - - 2,0 (10,0)
 27. Voltigieren ..... - - 3,0 (15,0) 3,0 (15,0)
 ------------------------------------------------
-24,0 (120,0) 21,5 (107,5) 87,5 (437,5)
+23,5 (117,5) 22,5 (112,5) 88,5 (442,5)
 ================================================
 B. Unterrichtspraxis
 Zwischen den einzelnen Semestern ist eine achtmonatige Praxis an
@@ -4006,7 +4006,7 @@ Lehrstoff:
 Trainingsgestaltung; Organisation des Trainings; Lehrproben; Tests und Leistungskontrollen; Fehlerkorrektur.
 
 ## Anl. 2/3
-<!-- {"label":"Anl. 2/3","id":"NOR12124258","since":"1992-09-01"} -->
+<!-- {"label":"Anl. 2/3","id":"NOR12124658","since":"1993-03-06","amended_by":"BGBl. Nr. 163/1993"} -->
 
 Anlage B.3
 --------------
@@ -4067,7 +4067,7 @@ II. Praxis
 18. Praktisch-methodische
 Übungen .............. 7,0 (35,0) 7,0 (35,0
 -------------------------------------------
-29,5 (97,5) 20,5 (102,5)
+19,5 (97,5) 20,5 (102,5)
 ===========================================
 ---------------------------------------------------------------------
 3. Semester 4. Semester
@@ -4296,7 +4296,7 @@ Das Trainieren steht im Vordergrund; Umsetzung der Stoffansammlung im Modelltrai
 Trainingsgestaltung in den Wettkampfperioden - Spezialtraining, Individualtraining, Training zur Heranbildung von Universalspielern; Verwendung von trainingsfördernden Hilfsmitteln.
 
 ## Anl. 2/4
-<!-- {"label":"Anl. 2/4","id":"NOR12124259","since":"1992-09-01"} -->
+<!-- {"label":"Anl. 2/4","id":"NOR12124659","since":"1993-03-06","amended_by":"BGBl. Nr. 163/1993"} -->
 
 Anlage B.4
 --------------
@@ -4369,7 +4369,7 @@ praktisch-methodische
 Übungen ............ - - - -
 24. Massage *1) ........ - - 3,0 (15,0)
 ---------------------------------------------
-22,5 (112,5) 23,0 (115,0)
+22,5 (112,5) 23,0 (120,0)
 =============================================
 B. Unterrichtspraxis
 Nachweise einer einschlägigen Praxiszeit bei ÖSV- oder
@@ -4437,7 +4437,7 @@ praktisch-methodische
 Übungen ............ 16,0 (80,0) 16,0 (80,0)
 24. Massage *1) ........ 1,0 (5,0) 3,0 (15,0)
 ---------------------------------------------
-46,5 (232,5) 92,0 (460,0)
+45,5 (227,5) 91,0 (460,0)
 =============================================
 B. Unterrichtspraxis
 Nachweise einer einschlägigen Praxiszeit bei ÖSV- oder
@@ -4675,7 +4675,7 @@ Massagemäßige Betreuung des Skisportlers zur Vermeidung von Unterkühlung der 
 *1) Wird in Kursform durchgeführt.
 
 ## Anl. 2/5
-<!-- {"label":"Anl. 2/5","id":"NOR12124260","since":"1992-09-01"} -->
+<!-- {"label":"Anl. 2/5","id":"NOR12124660","since":"1993-03-06","amended_by":"BGBl. Nr. 163/1993"} -->
 
 Anlage B.5
 --------------
@@ -4749,7 +4749,7 @@ Praktisch-)
 Übungen .............. - - 5,0 (25,0)
 26. Konditionsschulung ... - - - -
 -------------------------------------------
-21,0 (105,0) 21,0 (105,0)
+22,5 (112,5) 20,0 (100,0)
 ===========================================
 ---------------------------------------------------------------------
 3. Semester
@@ -4818,7 +4818,7 @@ Praktisch-)
 Übungen ............ 5,0 (25,0) 10,0 (50,0)
 26. Konditionsschulung 2,0 (10,0) 2,0 (10,0)
 ---------------------------------------------
-25,0 (125,0) 67,0 (335,0)
+25,5 (127,5) 68,0 (340,0)
 =============================================
 B. Unterrichtspraxis
 Zwischen den einzelnen Semestern ist eine achtmonatige Praxis an
@@ -6008,7 +6008,7 @@ Lehrstoff:
 Übungen zur Verbesserung des Eigenkönnens in der Sparte.
 
 ## Anl. 3/02
-<!-- {"label":"Anl. 3/02","id":"NOR12124264","since":"1992-09-01"} -->
+<!-- {"label":"Anl. 3/02","id":"NOR12124661","since":"1993-03-06"} -->
 
 Anlage C.2
 --------------
@@ -6084,7 +6084,7 @@ methodische
 Übungen ......... 2,0 (10,0) 3,0 (15,0) 5,0 (25,0)
 22. Bergrettungsübungen 1,0 (5,0) 3,0 (15,0) 4,0 (20,0)
 ------------------------------------------------
-29,0 (145,0) 29,0 (145,0) 58,0 (290,0)
+29,0 (145,0) 28,5 (142,5) 57,5 (287,5)
 ================================================
 B. Unterrichtspraxis
 Nachweis über 5 geführte Skitouren unter Aufsicht eines staatlich
