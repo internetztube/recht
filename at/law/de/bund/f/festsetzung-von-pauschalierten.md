@@ -13,9 +13,9 @@ language_status: "official"
 # Festsetzung von pauschalierten Aufwandsentschädigungen für Beamte im Gefangenenaufsichtsdienst an Justizanstalten
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR12107123","since":"1992-12-01","amended_by":"BGBl. Nr. 209/1993"} -->
+<!-- {"label":"§ 1","id":"NOR12112843","since":"1997-12-17","amended_by":"BGBl. II Nr. 393/1997"} -->
 
-§ 1. Den Beamten der Justizwache und den Erziehern an Justizanstalten sowie den Beamten des Dienstzweiges “Höherer Dienst an Justizanstalten”, soweit sie im Vollzugsdienst stehen, gebührt eine pauschalierte monatliche Aufwandsentschädigung.
+§ 1. Den Beamten der Justizwache sowie den Beamten des Dienstzweiges „Höherer Dienst an Justizanstalten“, soweit sie im Vollzugsdienst stehen, gebührt eine pauschalierte monatliche Aufwandsentschädigung.
 
 ## § 2
 <!-- {"label":"§ 2","id":"NOR12096477","since":"1973-05-01"} -->
@@ -44,6 +44,7 @@ gruppe W 3 ......................................... 120 S
 § 4. Die Aufwandsentschädigung nach § 3 beträgt für jede Stunde der Dienstleistung 20,- S. Für Bruchteile einer Stunde gebührt der verhältnismäßige Teil des vollen Stundensatzes.
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR12096479","since":"1973-05-01"} -->
+<!-- {"label":"§ 5","id":"NOR12112845","since":"1997-12-17","amended_by":"BGBl. II Nr. 393/1997"} -->
 
-§ 5. Diese Verordnung tritt mit 1. Mai 1973 in Kraft.
+§ 5. (1) Diese Verordnung tritt mit 1. Mai 1973 in Kraft.
+(2) § 4 in der Fassung der Verordnung BGBl. II Nr. 393/1997 tritt mit 1. Jänner 1998 in Kraft.
