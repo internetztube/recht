@@ -380,14 +380,14 @@ Der Erstattung eines Besetzungsvorschlages gemäß lit. a hat eine Ausschreibung
 § 33. (Entfällt; Abschnitt A Art. III Abs. 1 und Abs. 2 Z 2 der Kundmachung, BGBl. Nr. 379/1984)
 
 ## Art. 1 § 1
-<!-- {"label":"Art. 1 § 1","id":"NOR40272201","since":"1984-09-29"} -->
+<!-- {"label":"Art. 1 § 1","id":"NOR12010928","since":"1984-12-22","amended_by":"BGBl. Nr. 531/1984"} -->
 
 **Artikel I**
 **ABSCHNITT I**
 **Aufgaben und Einrichtung des Österreichischen Rundfunks**
 § 1. (1) Zur Besorgung der in diesem Bundesgesetz angeführten Aufgaben wird unter der Bezeichnung „Österreichischer Rundfunk“ ein eigener Wirtschaftskörper gebildet. Er hat seinen Sitz in Wien und besitzt Rechtspersönlichkeit. (BGBl. Nr. 80/1975, Art. I Z 1)
 (2) Der Österreichische Rundfunk ist nicht auf Gewinn gerichtet; er ist in der Abteilung A des Handelsregisters beim Handelsgericht Wien zu protokollieren und gilt als Kaufmann im Sinne des Handelsgesetzbuches.
-(3) Der Österreichische Rundfunk ist von der Körperschaftsteuer sowie der Gewerbesteuer nach dem Gewerbeertrag und dem Gewerbekapital befreit.
+(3) Der Österreichische Rundfunk ist von der Körperschaftsteuer, von der Gewerbesteuer und Bundesgewerbesteuer nach dem Gewerbeertrag und nach dem Gewerbekapital sowie von der Lohnsummensteuer befreit.
 (4) Der Österreichische Rundfunk ist als Arbeitgeber kollektivvertragsfähig.
 
 ## Art. 2 § 34
