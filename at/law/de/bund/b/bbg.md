@@ -464,7 +464,7 @@ Bedacht zu nehmen. Die Höhe von teilweisen Abgeltungen nach § 33 Abs. 5 kann a
 (2) Das Bundesamt für Soziales und Behindertenwesen ist ermächtigt, zur Feststellung von Grund und Höhe der Zuwendungen im Sinne des Abschnitts IVa dieses Bundesgesetzes die in § 52 Abs. 2 angeführten Daten von Beziehern einer Dauerleistung aus der gesetzlichen Unfallversicherung oder aus einer gesetzlichen Unfallversorgung zu ermitteln und zu verarbeiten. Diejenigen Daten, die zur Feststellung von Grund und Höhe einer Zuwendung nicht benötigt werden, sind nach Durchführung des Datenabgleichs zu löschen.
 
 ## § 54
-<!-- {"label":"§ 54","id":"NOR40035683","since":"2002-08-24","amended_by":"BGBl. I Nr. 150/2002"} -->
+<!-- {"label":"§ 54","id":"NOR40059752","since":"2004-12-11","amended_by":"BGBl. I Nr. 136/2004"} -->
 
 **Inkrafttreten**
 § 54. (1) Dieses Bundesgesetz tritt mit 1. Juli 1990 in Kraft.
@@ -475,11 +475,14 @@ Bedacht zu nehmen. Die Höhe von teilweisen Abgeltungen nach § 33 Abs. 5 kann a
 (6) § 3 Abs. 1 Z 10, § 9 Abs. 1 Z 3, § 11 Abs. 2, Abschnitt IIa, die Bezeichnung des Abschnittes IV, § 22 Abs. 1 und 2, § 24, § 27, § 30, § 31 samt Überschrift, § 32 samt Überschrift, Abschnitt IVa, § 36 samt Überschrift, § 50 Abs. 2, § 52 Abs. 2, § 53, § 55 und § 56 in der Fassung des Bundesgesetzes BGBl. I Nr. 60/2001 sowie die Aufhebung des § 8 Abs. 4 und des § 23 treten mit 1. Juli 2001 in Kraft.
 (7) 1. (Verfassungsbestimmung) § 45 Abs. 3 tritt mit 1. Jänner 2003 in Kraft.
 2. Artikel 8 Z 1, § 9 Abs. 2, § 14 Abs. 3, § 24 Abs. 1, § 34 Abs. 1, § 36 Abs. 2 Z 3, § 38, § 40 Abs. 1, § 41 Abs. 1, § 42 Abs. 1, § 45 Abs. 1, 3 und 4, § 49, § 51, § 55 Abs. 3, § 56 Z 6 und 7 sowie die Aufhebung des § 29 Abs. 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 150/2002 treten mit 1. Jänner 2003 in Kraft.
+(8) 1. § 55 Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 136/2004 tritt mit dem auf die Kundmachung folgenden Tag in Kraft.
+- 2. § 35 tritt mit 1. Jänner 2004 in Kraft.
+- 3. § 1a, § 27, Abschnitt V samt Überschrift, § 41 Abs. 1 Z 2 und Z 3, § 41 Abs. 3, § 46, § 56 Z 6 in der Fassung des Bundesgesetzes BGBl. I Nr. 136/2004 sowie die Aufhebung des § 49 treten mit 1. Jänner 2005 in Kraft.
 
 ## § 55
-<!-- {"label":"§ 55","id":"NOR40035684","since":"2003-01-01","amended_by":"BGBl. I Nr. 150/2002"} -->
+<!-- {"label":"§ 55","id":"NOR40059753","since":"2004-12-11","amended_by":"BGBl. I Nr. 136/2004"} -->
 
-§ 55. (1) Abschnitt IVa dieses Bundesgesetzes gilt für Personen, die einen Rentenanspruch aus der gesetzlichen Unfallversicherung oder einer gesetzlichen Unfallversorgung aus einem spätestens am 30. Juni 2001 eingetretenen Versicherungsfall haben.
+§ 55. (1) Abschnitt IVa dieses Bundesgesetzes gilt für Personen, die einen Rentenanspruch aus der gesetzlichen Unfallversicherung oder einer gesetzlichen Unfallversorgung aus einem spätestens am 31. Dezember 2003 eingetretenen Versicherungsfall haben.
 (2) Ansuchen an den Nationalfonds, die vor dem Inkrafttreten des Bundesgesetzes BGBl. I Nr. 60/2001 beim Bundesamt für Soziales und Behindertenwesen eingelangt sind, gelten nach Inkrafttreten dieses Bundesgesetzes als Ansuchen an den Unterstützungsfonds für Menschen mit Behinderung.
 (3) Die Bestimmung des § 45 Abs. 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 150/2002 ist auf zum Zeitpunkt des In-Kraft-Tretens dieses Bundesgesetzes anhängige Berufungsverfahren nicht anzuwenden. Diese Verfahren sind vom zuständigen Landeshauptmann unter Zugrundelegung der bis zum 31. Dezember 2002 geltenden Vorschriften zu Ende zu führen.
 
