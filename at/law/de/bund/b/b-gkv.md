@@ -13,10 +13,10 @@ language_status: "official"
 # Bundes-Grenzwerteverordnung
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR40051351","since":"2004-04-23","amended_by":"BGBl. II Nr. 180/2004"} -->
+<!-- {"label":"§ 1","id":"NOR40051353","since":"2004-05-01","amended_by":"BGBl. II Nr. 180/2004"} -->
 
 Anwendung von Bestimmungen der GKV 2003
-§ 1. (1) Die Bestimmungen des § 1 Abs. 2 bis 5, der Abschnitte 1 bis 3 sowie der Anhänge der Verordnung des Bundesministers für Wirtschaft und Arbeit über Grenzwerte für Arbeitsstoffe und über krebserzeugende Arbeitsstoffe (Grenzwerteverordnung 2003 - GKV 2003), BGBl. II Nr. 253/2001 in der Fassung BGBl. II Nr. 184/2003, sind in den Dienststellen des Bundes mit Ausnahme von Betrieben des Bundes mit der Maßgabe anzuwenden, dass
+§ 1. (1) Die Bestimmungen des § 1 Abs. 2 bis 5, der Abschnitte 1 bis 3 sowie der Anhänge der Verordnung des Bundesministers für Wirtschaft und Arbeit über Grenzwerte für Arbeitsstoffe und über krebserzeugende Arbeitsstoffe (Grenzwerteverordnung 2003 - GKV 2003), BGBl. II Nr. 253/2001 in der jeweiligen Fassung, sind in den Dienststellen des Bundes mit Ausnahme von Betrieben des Bundes mit der Maßgabe anzuwenden, dass
 - 1. in allen Zitaten an die Stelle des Ausdruckes "ASchG" der Ausdruck "B-BSG",
 - 2. an die Stelle der Begriffe "Arbeitnehmerin" oder "Arbeitnehmer" der Begriff "Bedienstete" oder "Bediensteter" und
 - 3. an die Stelle des Begriffes "Arbeitgeber" oder "Arbeitgeberin" der Begriff "Dienstgeber"
