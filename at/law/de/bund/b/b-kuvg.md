@@ -224,7 +224,8 @@ zu errichten, zu erwerben und zu betreiben oder sich an solchen Einrichtungen zu
 <!-- {"label":"§ 17","id":"NOR40016201","since":"2001-01-01","amended_by":"BGBl. I Nr. 142/2000"} -->
 
 **Auskunftspflicht der Versicherten und der Zahlungs(Leistungs)empfänger**
-§ 17. Die Versicherten sowie die Zahlungs(Leistungs)empfänger sind verpflichtet, der Versicherungsanstalt über alle für das Versicherungsverhältnis und für die Prüfung bzw. Durchsetzung von Ansprüchen nach den §§ 125ff. maßgebenden Umstände längstens binnen 14 Tagen wahrheitsgemäß Auskunft zu erteilen.
+§ 17. (1) Die Versicherten sowie die Zahlungs(Leistungs)empfänger sind verpflichtet, der Versicherungsanstalt über alle für das Versicherungsverhältnis und für die Prüfung bzw. Durchsetzung von Ansprüchen nach den §§ 125ff. maßgebenden Umstände längstens binnen 14 Tagen wahrheitsgemäß Auskunft zu erteilen.
+(2) Die Versicherten sind verpflichtet, der Versicherungsanstalt über alle für die Einhebung des Zusatzbeitrages für Angehörige (§ 56) maßgebenden Umstände Auskunft zu erteilen.
 
 ## § 18
 <!-- {"label":"§ 18","id":"NOR12095480","since":"1967-07-01"} -->
@@ -314,6 +315,19 @@ Ab 1.1.2000 beträgt die monatliche Höchstbeitragsgrundlage 43200 S und die mon
 der Beitragsgrundlage.
 (2) Alle für die Beiträge zur Pflichtversicherung in der Krankenversicherung geltenden Rechtsvorschriften sind, soweit nichts anderes bestimmt wird, auf den Zusatzbeitrag nach Abs. 1 anzuwenden.
 
+## § 20b
+<!-- {"label":"§ 20b","id":"NOR40016202","since":"2001-01-01","amended_by":"BGBl. I Nr. 142/2000"} -->
+
+**Zusatzbeitrag für Angehörige**
+§ 20b. (1) Für Angehörige (§ 56) ist ein Zusatzbeitrag im Ausmaß von 3,4% der für den Versicherten (die Versicherte) heranzuziehenden Beitragsgrundlage (des Ruhegenusses) zu leisten, für deren Ermittlung § 21 AlVG sinngemäß anzuwenden ist. Der Zusatzbeitrag entfällt zur Gänze auf den (die) Versicherte(n).
+(2) Alle für die Beiträge zur Pflichtversicherung in der Krankenversicherung geltenden Rechtsvorschriften sind, sofern nichts anderes bestimmt wird, auf den Zusatzbeitrag nach Abs. 1 anzuwenden. Der (die) Versicherte schuldet jedoch den Zusatzbeitrag selbst und hat ihn auf seine (ihre) Gefahr und Kosten selbst einzuzahlen.
+(3) Kein Zusatzbeitrag nach Abs. 1 ist einzuheben
+- 1. für Personen nach § 56 Abs. 2 Z 2 bis 6 und Abs. 3;
+- 2. wenn und solange sich der (die) Angehörige der Erziehung eines oder mehrerer im gemeinsamen Haushalt lebender Kinder nach § 56 Abs. 3 erster Satz widmet oder durch mindestens vier Jahre hindurch gewidmet hat;
+- 3. wenn und solange der (die) Angehörige Anspruch auf Pflegegeld zumindest in Höhe der Stufe 4 nach § 5 des Bundespflegegeldgesetzes oder nach den Bestimmungen der Landespflegegeldgesetze hat;
+- 4. wenn und solange der (die) Angehörige den Versicherten (die Versicherte) mit Anspruch auf Pflegegeld zumindest in Höhe der Stufe 4 nach dem Bundespflegegeldgesetz oder nach den Bestimmungen der Landespflegegeldgesetze pflegt.
+(4) Die Versicherungsanstalt hat bei Vorliegen einer besonderen sozialen Schutzbedürftigkeit des (der) Versicherten nach Maßgabe der vom Hauptverband hiezu erlassenen Richtlinien (§ 31 Abs. 5 Z 16a ASVG) von der Einhebung des Zusatzbeitrages nach Abs. 1 abzusehen oder diesen herabzusetzen. Eine besondere soziale Schutzbedürftigkeit liegt jedenfalls dann vor, wenn das Nettoeinkommen im Sinne des § 292 ASVG des (der) Versicherten den Richtsatz nach § 293 Abs. 1 lit. a aa ASVG nicht übersteigt.
+
 ## § 21
 <!-- {"label":"§ 21","id":"NOR12095484","since":"1996-08-01","amended_by":"BGBl. Nr. 414/1996"} -->
 
@@ -361,7 +375,7 @@ der Beitragsgrundlage.
 <!-- {"label":"§ 24b","id":"NOR40016204","since":"2001-01-01","amended_by":"BGBl. I Nr. 142/2000"} -->
 
 **Erstattung von Beiträgen in der Krankenversicherung**
-§ 24b. (1) Überschreitet bei in der Krankenversicherung Pflichtversicherten nach diesem oder einem anderen Bundesgesetz in einem Kalenderjahr die Summe aller Beitragsgrundlagen der Pflichtversicherung, einschließlich der Sonderzahlungen, die Summe der Beträge des 35fachen der Höchstbeitragsgrundlagen gemäß § 45 des Allgemeinen Sozialversicherungsgesetzes für die im Kalenderjahr liegenden Monate der Pflichtversicherung in der Krankenversicherung (Abs. 2), wobei sich deckende Monate der Pflichtversicherung in der Krankenversicherung nur einmal zu zählen sind, so ist der Beitrag zur Krankenversicherung, der auf den Überschreitungsbetrag entfällt, dem Versicherten vom leistungszuständigen Versicherungsträger mit 4% zu erstatten.
+§ 24b. (1) Überschreitet bei in der Krankenversicherung Pflichtversicherten nach diesem oder einem anderen Bundesgesetz in einem Kalenderjahr die Summe aller Beitragsgrundlagen der Pflichtversicherung, einschließlich der Sonderzahlungen, die Summe der Beträge des 35fachen der Höchstbeitragsgrundlagen gemäß § 45 des Allgemeinen Sozialversicherungsgesetzes für die im Kalenderjahr liegenden Monate der Pflichtversicherung in der Krankenversicherung (Abs. 2), wobei sich deckende Monate der Pflichtversicherung in der Krankenversicherung nur einmal zu zählen sind, so ist der Beitrag zur Krankenversicherung, der auf den Überschreitungsbetrag entfällt, dem Versicherten vom leistungszuständigen Versicherungsträger mit 4%, soweit jedoch ein Zusatzbeitrag nach § 20b geleistet wurde, mit 7,4% zu erstatten.
 (2) Als Monate der Pflichtversicherung in der Krankenversicherung gemäß Abs. 1 sind alle Kalendermonate zu zählen, in denen der (die) Versicherte zumindest für einen Tag in der Krankenversicherung pflichtversichert war.
 (3) Der (die) Versicherte kann bei sonstigem Ausschluß bis zum Ablauf des dem Beitragsjahr drittfolgenden Kalenderjahres für die im Beitragsjahr fällig gewordenen Beiträge bei der Versicherungsanstalt öffentlich Bediensteter den Antrag auf Erstattung stellen. Ein Antrag kann auch für die folgenden Beitragsjahre gestellt werden.
 (4) Der dem Versicherten zu erstattende Betrag ist nach dem Verhältnis der Summen aller Beitragsgrundlagen der Pflichtversicherung einschließlich der Sonderzahlungen nach diesem Bundesgesetz bzw. nach dem Allgemeinen Sozialversicherungsgesetz aufzuteilen. Die Versicherungsanstalt öffentlich Bediensteter hat Anspruch auf Ersatz des Anteils des Krankenversicherungsträgers nach dem Allgemeinen Sozialversicherungsgesetz.
@@ -1328,7 +1342,10 @@ In den Fällen der Z 1 bis 4 sowie im Zusammenhang mit der körpergerechten Anpa
 <!-- {"label":"§ 104","id":"NOR40016206","since":"2001-01-01","amended_by":"BGBl. I Nr. 142/2000"} -->
 
 **Zusatzrente für Schwerversehrte**
-§ 104. (1) Schwerversehrten (§ 103 Abs. 3) gebührt eine Zusatzrente in der Höhe von 20 v. H. ihrer Versehrtenrente beziehungsweise der Summe ihrer Versehrtenrenten.
+§ 104. (1) Schwerversehrten (§ 103 Abs. 3) gebührt eine Zusatzrente
+- 1. bei einer unter 70% verminderten Erwerbsfähigkeit in der Höhe von 20%,
+- 2. bei einer um zumindest 70% verminderten Erwerbsfähigkeit in der Höhe von 50%
+ihrer Versehrtenrente oder der Summe ihrer Versehrtenrenten.
 (2) Auf die Zusatzrente sind die Bestimmungen über die Versehrtenrenten nach diesem Bundesgesetz entsprechend anzuwenden.
 
 ## § 105
