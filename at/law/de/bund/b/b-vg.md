@@ -906,9 +906,9 @@ Artikel 125. (1) Den Vizepräsidenten sowie die übrigen Beamten des Rechnungsho
 Artikel 126. Kein Mitglied des Rechnungshofes darf an der Leitung und Verwaltung von Unternehmungen beteiligt sein, die der Kontrolle durch den Rechnungshof unterliegen. Ebensowenig darf ein Mitglied des Rechnungshofes an der Leitung und Verwaltung sonstiger auf Gewinn gerichteter Unternehmungen teilnehmen.
 
 ## Art. 126a
-<!-- {"label":"Art. 126a","id":"NOR12003723","since":"1948-08-14","amended_by":"BGBl. Nr. 143/1948"} -->
+<!-- {"label":"Art. 126a","id":"NOR12005813","since":"1958-02-07","amended_by":"BGBl. Nr. 12/1958"} -->
 
-Artikel 126a. Entstehen zwischen dem Rechnungshof und der Bundesregierung oder einem Bundesminister oder einer Landesregierung Meinungsverschiedenheiten über die Auslegung der gesetzlichen Bestimmungen, die die Zuständigkeit des Rechnungshofes regeln, so entscheidet auf Anrufung durch die Bundes(Landes)regierung oder den Rechnungshof der Verfassungsgerichtshof in nichtöffentlicher Verhandlung. Das Verfahren wird durch Verordnung geregelt.
+Artikel 126a. Entstehen zwischen dem Rechnungshof und der Bundesregierung oder einem Bundesminister oder einer Landesregierung Meinungsverschiedenheiten über die Auslegung der gesetzlichen Bestimmungen, die die Zuständigkeit des Rechnungshofes regeln, so entscheidet auf Anrufung durch die Bundes(Landes)regierung oder den Rechnungshof der Verfassungsgerichtshof in nichtöffentlicher Verhandlung. Das Verfahren wird durch Bundesgesetz geregelt.
 
 ## Art. 126b
 <!-- {"label":"Art. 126b","id":"NOR12003724","since":"1948-08-14","amended_by":"BGBl. Nr. 143/1948"} -->
@@ -1055,9 +1055,15 @@ er ist vom Antragsteller sofort der zuständigen Landesregierung oder der Bundes
 (6) Die Bestimmung des Artikels 89 Absatz 1 gilt nicht für die Prüfung der Verfassungsmäßigkeit von Gesetzen durch den Verfassungsgerichtshof.
 
 ## Art. 141
-<!-- {"label":"Art. 141","id":"NOR12002820","since":"1945-12-19","amended_by":"StGBl. Nr. 4/1945"} -->
+<!-- {"label":"Art. 141","id":"NOR12005859","since":"1958-02-07","amended_by":"BGBl. Nr. 12/1958"} -->
 
-Artikel 141. (1) Der Verfassungsgerichtshof erkennt über Anfechtungen der Wahl des Bundespräsidenten, von Wahlen zum Nationalrat, zum Bundesrat und zu den Landtagen sowie auf Antrag eines dieser gesetzgebenden Vertretungskörper auf Erklärung des Mandatsverlustes eines seiner Mitglieder. Er erkennt auch über Anfechtungen von Wahlen zu allen anderen allgemeinen Vertretungskörpern, ferner auf Antrag eines dieser Vertretungskörper auf Erklärung des Mandatsverlustes eines seiner Mitglieder, schließlich über Anfechtung von Bescheiden der Verwaltungsbehörden, durch die der Verlust der Mitgliedschaft zu diesen Vertretungskörpern ausgesprochen wurde, nach Erschöpfung des administrativen Instanzenzuges. In dem Verfahren vor den Verwaltungsbehörden hat der Vertretungskörper Parteistellung.
+Artikel 141. (1) Der Verfassungsgerichtshof erkennt
+- a) über Anfechtungen der Wahl des Bundespräsidenten, von Wahlen zu den allgemeinen Vertretungskörpern und zu den gesetzgebenden Organen (Vertretungskörpern) der gesetzlichen beruflichen Vertretungen;
+- b) über Anfechtungen von Wahlen in die Landesregierung und in die mit der Vollziehung betrauten Organe einer Gemeinde;
+- c) auf Antrag eines allgemeinen Vertretungskörpers auf Mandatsverlust eines seiner Mitglieder;
+- d) auf Antrag eines satzungsgebenden Organs (Vertretungskörpers) einer gesetzlichen beruflichen Vertretung auf Mandatsverlust eines der Mitglieder eines solchen Organs;
+- e) soweit in den die Wahlen regelnden Bundes- oder Landesgesetzen die Erklärung des Mandatsverlustes durch Bescheid einer Verwaltungsbehörde vorgesehen ist, über die Anfechtung solcher Bescheide, durch die der Verlust des Mandats in einem allgemeinen Vertretungskörper, in einem mit der Vollziehung betrauten Organ einer Gemeinde oder in einem satzungsgebenden Organ (Vertretungskörper) einer gesetzlichen beruflichen Vertretung ausgesprochen wurde, nach Erschöpfung des Instanzenzuges.
+Die Anfechtung (der Antrag) kann auf die behauptete Rechtswidrigkeit des Wahlverfahrens beziehungsweise auf einen gesetzlich vorgesehenen Grund für den Verlust der Mitgliedschaft in einem allgemeinen Vertretungskörper, in einem mit der Vollziehung betrauten Organ einer Gemeinde oder in einem satzungsgebenden Organ (Vertretungskörper) einer gesetzlich beruflichen Vertretung begründet werden. Der Verfassungsgerichtshof hat einer Wahlanfechtung stattzugeben, wenn die behauptete Rechtswidrigkeit eines Wahlverfahrens erwiesen wurde und auf das Wahlergebnis von Einfluß war. In dem Verfahren vor den Verwaltungsbehörden hat auch der allgemeine Vertretungskörper und die gesetzliche berufliche Vertretung Parteistellung.
 (2) Unter welchen Voraussetzungen der Verfassungsgerichtshof über Anfechtungen des Ergebnisses von Volksbegehren oder Volksabstimmungen zu entscheiden hat, wird durch Bundesgesetz geregelt. Bundesgesetzlich kann auch angeordnet werden, wie lang im Hinblick auf eine solche Anfechtungsmöglichkeit mit der Kundmachung des Bundesgesetzes, über das eine Volksabstimmung erfolgte, zugewartet werden muß.
 
 ## Art. 142
