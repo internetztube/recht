@@ -91,6 +91,11 @@ des Bezuges, auf den jeweils ein Mitglied des Nationalrates Anspruch hätte, wen
 
 § 5g. Die Bestimmungen der §§ 5b bis 5f finden auch auf ehemalige Mitglieder des Verfassungsgerichtshofes und auf deren Hinterbliebene Anwendung.
 
+## § 5h
+<!-- {"label":"§ 5h","id":"NOR12014555","since":"1993-07-01","amended_by":"BGBl. Nr. 334/1993"} -->
+
+§ 5h. Auf die Ruhe(Versorgungs)bezüge nach den §§ 5b bis 5g sind die Bestimmungen des Pensionsgesetzes 1965, BGBl. Nr. 340, über die Festsetzung, die Höhe und die Entrichtung des Pensionssicherungsbeitrages in der jeweils geltenden Fassung anzuwenden.
+
 ## § 6
 <!-- {"label":"§ 6","id":"NOR12004560","since":"1976-07-01","amended_by":"BGBl. Nr. 311/1976"} -->
 
