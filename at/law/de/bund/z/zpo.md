@@ -2638,6 +2638,11 @@ Kann dem in der Klage gestellten Antrage auf Erlassung eines Zahlungsauftrages n
 §. 556.
 In Rechtsstreitigkeiten aus Wechseln findet die Wiedereinsetzung in den vorigen Stand und die Wiederaufnahme des Verfahrens zum Nachtheile einer Partei, die in dem Hauptprocesse in gutem Glauben gehandelt hat, nicht statt, wenn diese Partei in der Zwischenzeit ihre wechselmäßigen Ansprüche an Dritte durch Ablauf der Zeit ganz oder zum Theile verloren hat oder doch wegen Kürze der noch übrigen Zeit nicht mehr geltend machen kann.
 
+## § 559
+<!-- {"label":"§ 559","id":"NOR12020705","since":"1934-01-01","amended_by":"BGBl. Nr. 291/1932"} -->
+
+§ 559. Wenn in der Klage der Antrag auf Erlassung eines Zahlungsauftrages gestellt wird, haben auf das weitere Verfahren die Bestimmungen des ersten Abschnittes (§§ 550 bis 554) entsprechende Anwendung zu finden.
+
 ## § 563
 <!-- {"label":"§ 563","id":"NOR12020709","since":"1898-01-01"} -->
 
