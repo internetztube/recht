@@ -1321,10 +1321,10 @@ Dauer der Ausschließung von der Vorrückung.
 § 105. Auf Ausschließung von der Vorrückung kann nicht für mehr als drei Jahre erkannt werden.
 
 ## § 106
-<!-- {"label":"§ 106","id":"NOR12094667","since":"1968-03-01","amended_by":"BGBl. Nr. 68/1968"} -->
+<!-- {"label":"§ 106","id":"NOR12110394","since":"1995-05-01","amended_by":"BGBl. Nr. 297/1995"} -->
 
 Dauer der Minderung der Bezüge.
-§ 106. (1) Auf Minderung der Bezüge kann nicht für mehr als drei Jahre erkannt werden. Sie ist mit höchstens 25 v.H. festzusetzen. Von der Minderung der Bezüge ist die Haushaltszulage ausgenommen.
+§ 106. (1) Auf Minderung der Bezüge kann nicht für mehr als drei Jahre erkannt werden. Sie ist mit höchstens 25 v.H. festzusetzen. Von der Minderung der Bezüge ist die Kinderzulage ausgenommen.
 (2) Tritt der Richter vor Ende der Strafdauer in den Ruhestand, so vermindert sich der Ruhegenuß für den Rest der Strafdauer in dem durch das Erkenntnis festgesetzten Ausmaß.
 
 ## § 107
@@ -1641,10 +1641,10 @@ Rechtsmittel gegen den Beschluß über die Suspendierung.
 (2) Die Beschwerde hat keine aufschiebende Wirkung.
 
 ## § 150
-<!-- {"label":"§ 150","id":"NOR12104885","since":"1990-06-01","amended_by":"BGBl. Nr. 259/1990"} -->
+<!-- {"label":"§ 150","id":"NOR12110395","since":"1995-05-01","amended_by":"BGBl. Nr. 297/1995"} -->
 
 Kürzung der Bezüge für die Dauer der Suspendierung
-§ 150. (1) Die durch Beschluß des Disziplinargerichtes verfügte Suspendierung hat für deren Dauer die Kürzung der Bezüge - mit Ausnahme der Haushaltszulage - auf zwei Drittel zur Folge. Das Disziplinargericht kann jedoch auf Antrag des Richters oder von Amts wegen die Kürzung der Bezüge mindern oder aufheben, wenn und soweit dies für den notwendigen Lebensunterhalt des Richters und seiner unterhaltsberechtigten Angehörigen unbedingt erforderlich ist.
+§ 150. (1) Die durch Beschluß des Disziplinargerichtes verfügte Suspendierung hat für deren Dauer die Kürzung der Bezüge - mit Ausnahme der Kinderzulage - auf zwei Drittel zur Folge. Das Disziplinargericht kann jedoch auf Antrag des Richters oder von Amts wegen die Kürzung der Bezüge mindern oder aufheben, wenn und soweit dies für den notwendigen Lebensunterhalt des Richters und seiner unterhaltsberechtigten Angehörigen unbedingt erforderlich ist.
 (2) Die infolge der Kürzung gemäß Abs. 1 einbehaltenen Beträge sind dem Richter nachzuzahlen, wenn das Disziplinarverfahren
 - 1. durch gänzlichen Freispruch oder durch Verhängung einer Ordnungsstrafe endet oder
 - 2. eingestellt wird, es sei denn, daß der Richter während des Disziplinarverfahrens aus dem Dienstverhältnis ausgetreten ist.
