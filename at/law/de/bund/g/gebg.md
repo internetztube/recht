@@ -72,11 +72,10 @@ language_status: "official"
 (2) Die Veranlassung einer amtlichen einfachen oder vidimierten Abschrift oder die Vidimierung einer von der Partei selbst verfaßten Abschrift oder die Überreichung einer Schrift zur amtlichen Aufbewahrung ist kein amtlicher Gebrauch im Sinne des Abs. 1.
 
 ## § 9
-<!-- {"label":"§ 9","id":"NOR12042954","since":"1987-03-01","amended_by":"BGBl. Nr. 290/1986"} -->
+<!-- {"label":"§ 9","id":"NOR12048936","since":"1987-03-13","amended_by":"BGBl. Nr. 80/1987"} -->
 
-§ 9. (1) (Anm.: Aufgehoben durch VfGH, BGBl. Nr. 290/1986.)
-(2) (Anm.: Aufgehoben durch VfGH, BGBl. Nr. 315/1985 und BGBl. Nr. 491/1985.)
-(3) Das Finanzamt kann zur Sicherung der Einhaltung der Gebührenvorschriften bei Nichtentrichtung oder nicht ordnungsgemäßer Entrichtung der Gebühr unabhängig von einer nach Abs. 1 oder Abs. 2 zu erhebenden Gebührenerhöhung eine Erhöhung bis zum Zweifachen der verkürzten (gesetzmäßigen) Gebühr erheben. Bei Festsetzung dieser Gebührenerhöhung ist ausschließlich zu berücksichtigen, inwieweit dem Gebührenschuldner bei Beachtung der Bestimmungen dieses Bundesgesetzes das Erkennen der Gebührenpflicht einer Schrift oder eines Rechtsgeschäftes zugemutet werden konnte sowie ob eine Gebührenverkürzung (verspätete Anzeige, verspätete Entrichtung) erstmalig oder wiederholt erfolgt ist.
+§ 9. (1) Wird eine Gebühr, die nicht vorschriftsmäßig in Stempelmarken entrichtet wurde, ausgenommen die Gebühr für Wechsel (§ 33 TP 22), mit Bescheid festgesetzt, so ist eine Gebührenerhöhung im Ausmaß von 50 vH der verkürzten Gebühr zu erheben. Diese Gebührenerhöhung ist nicht zu erheben, wenn eine Gebühr im Ausland in Stempelmarken zu entrichten gewesen wäre.
+(2) Das Finanzamt kann zur Sicherung der Einhaltung der Gebührenvorschriften bei nicht ordnungsgemäßer Entrichtung oder nicht ordnungsgemäßer Gebührenanzeige bei den im Abs. 1 genannten Gebühren zusätzlich eine Erhöhung bis zu 50 vH, bei den anderen Gebühren eine Erhöhung bis zum Ausmaß der verkürzten (gesetzmäßigen) Gebühr erheben. Bei Festsetzung dieser Gebührenerhöhung ist insbesondere zu berücksichtigen, inwieweit dem Gebührenschuldner bei Beachtung dieses Bundesgesetzes das Erkennen der Gebührenpflicht einer Schrift oder eines Rechtsgeschäftes zugemutet werden konnte, ob eine Gebührenanzeige geringfügig oder beträchtlich verspätet erstattet wurde sowie, ob eine Verletzung der Gebührenbestimmungen erstmalig oder wiederholt erfolgt ist.
 
 ## § 10
 <!-- {"label":"§ 10","id":"NOR12042955","since":"1957-12-20"} -->
