@@ -2440,7 +2440,7 @@ S. 489;
 § 322. (Anm.: Änderung des Bundesgesetzes betreffend das Finanzstrafrecht und das Finanzstrafverfahrensrecht, BGBl. Nr. 129/1958.)
 
 ## § 323
-<!-- {"label":"§ 323","id":"NOR40047433","since":"2003-12-20","amended_by":"BGBl. I Nr. 124/2003"} -->
+<!-- {"label":"§ 323","id":"NOR40051974","since":"2004-06-05","amended_by":"BGBl. I Nr. 57/2004"} -->
 
 § 323. (1) Dieses Bundesgesetz tritt am 1. Jänner 1962 in Kraft.
 (2) § 44 Abs. 2 und die Bezeichnung des früheren § 323 Abs. 2 als § 324 in der Fassung des Bundesgesetzes BGBl. Nr. 257/1993 treten mit 1. Juli 1993 in Kraft. Auf zu diesem Zeitpunkt anhängige Verfahren sind sie jedoch noch nicht anzuwenden.
@@ -2459,6 +2459,7 @@ S. 489;
 (13) Die Maßnahmen, die für eine unverzügliche Aufnahme der Tätigkeit des unabhängigen Finanzsenates erforderlich sind, dürfen bereits ab dem der Kundmachung des Bundesgesetzes BGBl. I Nr. 97/2002 folgenden Tag getroffen werden. Entsendungen nach den §§ 263 ff in der Fassung vor dem Bundesgesetz BGBl. I Nr. 97/2002, gelten als für den unabhängigen Finanzsenat bis 1. Jänner 2005 erfolgt; dies gilt nicht für von den Berufsvertretungen der Notare, Rechtsanwälte und Wirtschaftstreuhänder entsendete Mitglieder sowie für entsendete Notare, Rechtsanwälte und Wirtschaftstreuhänder.
 (14) (Verfassungsbestimmung) § 271 in der Fassung des Bundesgesetzes BGBl. I Nr. 97/2002 tritt mit 1. Jänner 2003 in Kraft.
 (15) Die §§ 59, 61, 148, 149, 150, 151 und 240 in der Fassung des Bundesgesetzes BGBl. I Nr. 124/2003 treten mit 1. März 2004 in Kraft. Von sich aus der Neufassung der §§ 59 und 61 ergebenden Übergängen der Zuständigkeit ist der Abgabepflichtige in Kenntnis zu setzen. Solange eine solche Verständigung nicht erfolgt ist, können Anbringen auch noch bei der vor dem In-Kraft-Treten der Neufassungen zuständig gewesenen Abgabenbehörde eingebracht werden. Delegierungsbescheide (§ 71), die den §§ 59 oder 61 in der Fassung der Neufassung entgegenstehen, verlieren insoweit mit 1. März 2004 ihre Wirkung.
+(16) Die §§ 207, 209, 209a und 304 in der Fassung des Bundesgesetzes BGBl. I Nr. 57/2004 treten mit 1. Jänner 2005 in Kraft. § 209 Abs. 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 57/2004 tritt für Nachforderungen auf Grund einer Außenprüfung (§ 147 Abs. 1), wenn der Beginn der Amtshandlung vor dem 1. Jänner 2005 gelegen ist, erst mit 1. Jänner 2006 in Kraft.
 
 ## § 324
 <!-- {"label":"§ 324","id":"NOR40032057","since":"2002-06-26","amended_by":"BGBl. I Nr. 97/2002"} -->
