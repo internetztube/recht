@@ -8055,6 +8055,12 @@ für jeden Versicherungsmonat für Zeiten der Kindererziehung erhöht. Abs. 12 z
 (16) § 278 in der bis zum Ablauf des 31. Juli 1998 geltenden Fassung ist auf jene Personen weiter anzuwenden, die zum Zeitpunkt der Antragstellung der knappschaftlichen Pensionsversicherung zugehörig sind.
 (17) § 447f Abs. 6 Z 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 138/1998 ist bis zum Ablauf des 31. Dezember 1999 mit der Maßgabe anzuwenden, daß vom Kostenbeitrag auch dann abzusehen ist, wenn von einem solchen nach § 447f Abs. 6 Z 1 in der bis zum Ablauf des 31. Dezember 1998 geltenden Fassung abzusehen gewesen wäre.
 
+## § 579
+<!-- {"label":"§ 579","id":"NOR12116959","since":"1999-01-09","amended_by":"BGBl. I Nr. 10/1999"} -->
+
+**Schlußbestimmung zu Art. X des Vertragsbedienstetenreformgesetzes, BGBl. I Nr. 10/1999**
+§ 579. Die §§ 5 Abs. 1 Z 3a, 7 Z 4, 8 Abs. 1 Z 1 lit. a, 14 Abs. 1 Z 2, 73 Abs. 1 und 2 und 447i samt Überschrift in der Fassung des Bundesgesetzes BGBl. I Nr. 10/1999 treten mit 1. Jänner 1999 in Kraft.
+
 ## Art. 2
 <!-- {"label":"Art. 2","id":"NOR12161101","since":"1989-01-01"} -->
 
