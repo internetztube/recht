@@ -13,7 +13,7 @@ language_status: "official"
 # Burgenländisches Naturschutz- und Landschaftspflegegesetz
 
 ## § 1
-<!-- {"label":"§ 1","id":"LBG12003948","since":"1991-03-01"} -->
+<!-- {"label":"§ 1","id":"LBG40001538","since":"2001-09-07","amended_by":"LGBl. Nr. 31/2001"} -->
 
 **I. Abschnitt**
 **Allgemeine Bestimmungen**
@@ -36,7 +36,7 @@ language_status: "official"
 - b) als Träger von Privatrechten den Schutz und die Pflege der Natur und die hiefür notwendige Forschung im Rahmen ihrer Möglichkeit zu fördern sowie das Bewußtsein in der Bevölkerung entsprechend den Zielen dieses Gesetzes zu entwickeln.
 
 ## § 3
-<!-- {"label":"§ 3","id":"LBG12006140","since":"1996-07-03","amended_by":"LGBl. Nr. 66/1996"} -->
+<!-- {"label":"§ 3","id":"LBG40001539","since":"2001-09-07","amended_by":"LGBl. Nr. 31/2001"} -->
 
 **§ 3**
 **Ausnahmen vom Geltungsbereich**
@@ -58,7 +58,7 @@ Diesem Gesetz unterliegen nicht
 (3) Unbeschadet der in diesem Gesetz festgelegten hoheitlichen Maßnahmen kann die Landesregierung zur Erreichung der in diesem Gesetz angestrebten Schutzziele Vereinbarungen abschließen und Förderungen gewähren.
 
 ## § 5
-<!-- {"label":"§ 5","id":"LBG12006142","since":"1996-07-03","amended_by":"LGBl. Nr. 66/1996"} -->
+<!-- {"label":"§ 5","id":"LBG40001540","since":"2001-09-07","amended_by":"LGBl. Nr. 31/2001"} -->
 
 **§ 5**
 **Bewilligungspflichtige Vorhaben zum Schutze der freien Natur und Landschaft**
@@ -74,7 +74,7 @@ Folgende Vorhaben bedürfen auf Flächen, die im rechtswirksamen Flächenwidmung
 - g) die Anlage von Flug-, Modellflug-, Golf- und Minigolfplätzen.
 
 ## § 6
-<!-- {"label":"§ 6","id":"LBG12006143","since":"1996-07-03","amended_by":"LGBl. Nr. 66/1996"} -->
+<!-- {"label":"§ 6","id":"LBG40001541","since":"2001-09-07","amended_by":"LGBl. Nr. 31/2001"} -->
 
 **§ 6**
 **Voraussetzung für Bewilligungen**
@@ -98,7 +98,7 @@ nachteilig beeinträchtigt wird oder dies zu erwarten ist oder
 (6) In jenen Fällen, in denen eine Bewilligung unter Heranziehung des Abs. 5 erteilt wird, ist bei Vorliegen der Voraussetzungen durch Auflagen zu bewirken, daß die nachteiligen Wirkungen eines Vorhabens möglichst gering gehalten werden.
 
 ## § 7
-<!-- {"label":"§ 7","id":"LBG12006144","since":"1996-07-03","amended_by":"LGBl. Nr. 66/1996"} -->
+<!-- {"label":"§ 7","id":"LBG40001542","since":"2001-09-07","amended_by":"LGBl. Nr. 31/2001"} -->
 
 **§ 7**
 **Schutz von Feuchtgebieten**
@@ -109,7 +109,7 @@ nachteilig beeinträchtigt wird oder dies zu erwarten ist oder
 (5) Der Landesregierung ist die geplante Maßnahme zeitgerecht anzuzeigen. Soferne nicht § 50 Abs. 4 Anwendung findet, hat diese innerhalb einer Frist von 6 Wochen bescheidmäßig festzustellen, ob die Maßnahme im Sinne des Abs. 2 verboten ist.
 
 ## § 8
-<!-- {"label":"§ 8","id":"LBG12006145","since":"1996-07-03","amended_by":"LGBl. Nr. 66/1996"} -->
+<!-- {"label":"§ 8","id":"LBG40001543","since":"2001-09-07","amended_by":"LGBl. Nr. 31/2001"} -->
 
 **§ 8**
 **Sonderbestimmungen in Feuchtgebieten**
@@ -129,7 +129,7 @@ nachteilig beeinträchtigt wird oder dies zu erwarten ist oder
 (2) Die Instandsetzung von Anlagen, die im Sinne dieses Gesetzes oder der auf Grund dieses Gesetzes erlassenen Verordnungen bewilligt worden sind, ist vor Beginn der Instandsetzungsarbeiten der Behörde anzuzeigen.
 
 ## § 10
-<!-- {"label":"§ 10","id":"LBG40014714","since":"1995-09-05","amended_by":"LGBl. Nr. 54/1995"} -->
+<!-- {"label":"§ 10","id":"LBG40001544","since":"2001-09-07","amended_by":"LGBl. Nr. 31/2001"} -->
 
 **§ 10**
 **Ausgleich ökologischer Nachteile**
@@ -141,7 +141,7 @@ so kann dem Bewilligungswerber im Falle des lit. a die Bereitstellung eines geei
 (3) Der Geldbetrag ist von der für die Erteilung der Bewilligung zuständigen Behörde vorzuschreiben oder in einer Vereinbarung zwischen dem Land Burgenland und dem Bewilligungswerber festzulegen und in beiden Fällen von dieser Behörde einzuheben. Er bildet eine Einnahme des Landes und ist im Falle des Abs. 1 lit. a für die Erreichung der Ziele dieses Gesetzes, im Falle des Abs. 1 lit. b für Projekte der betroffenen Gemeinde zur Verbesserung der ökologischen Infrastruktur oder im Zusammenhang mit naturnahen Erholungsformen, der Bildung oder der Umwelterziehung zu verwenden. § 48 Abs. 6 ist sinngemäß anzuwenden.
 
 ## § 11
-<!-- {"label":"§ 11","id":"LBG12003951","since":"1991-03-01"} -->
+<!-- {"label":"§ 11","id":"LBG40001545","since":"2001-09-07","amended_by":"LGBl. Nr. 31/2001"} -->
 
 **III. Abschnitt**
 **Verbote zum Schutz des Erholungsraumes**
@@ -159,7 +159,7 @@ die Errichtung, Aufstellung oder Anbringung von Werbeanlagen, Anlagen zur Anbrin
 (2) Das Verbot des Abs. 1 gilt nicht für das kurzzeitige Abstellen von Wohnwagen oder Wohnmobilen auf Flächen, die dem ruhenden Verkehr dienen sowie für Baustelleneinrichtungen und Zeltlager im Sinne des § 18 des Camping- und Mobilheimplatzgesetzes, LGBl. Nr. 44/1982.
 
 ## § 13
-<!-- {"label":"§ 13","id":"LBG12006147","since":"1996-07-03","amended_by":"LGBl. Nr. 66/1996"} -->
+<!-- {"label":"§ 13","id":"LBG40001546","since":"2001-09-07","amended_by":"LGBl. Nr. 31/2001"} -->
 
 **IV. Abschnitt**
 **Schutz von Pflanzen und Tieren**
@@ -201,7 +201,7 @@ verboten ist.
 (2) Die Rote Liste gliedert sich in die Gefährdungskategorien 0 (ausgestorben, ausgerottet oder verschollen, sporadisches Wiederauftreten möglich), 1 (vom Aussterben bedroht), 2 (stark gefährdet), 3 (gefährdet) und 4 (potentiell gefährdet).
 
 ## § 15a
-<!-- {"label":"§ 15a","id":"LBG12006167","since":"1996-07-03","amended_by":"LGBl. Nr. 66/1996"} -->
+<!-- {"label":"§ 15a","id":"LBG40001547","since":"2001-09-07","amended_by":"LGBl. Nr. 31/2001"} -->
 
 **§ 15a**
 **Besonderer Pflanzenartenschutz**
@@ -216,7 +216,7 @@ verboten ist.
 (5) Wer Pflanzen der geschützten Arten (Entwicklungsformen oder Teile) besitzt oder innehat, hat deren Herkunft der Behörde auf Verlangen nachzuweisen.
 
 ## § 16
-<!-- {"label":"§ 16","id":"LBG12006168","since":"1996-07-03","amended_by":"LGBl. Nr. 66/1996"} -->
+<!-- {"label":"§ 16","id":"LBG40001548","since":"2001-09-07","amended_by":"LGBl. Nr. 31/2001"} -->
 
 **§ 16**
 **Besonderer Tierartenschutz**
@@ -237,7 +237,7 @@ werden;
 (7) Maßnahmen im Sinne des Abs. 6 lit. d und e können von der Landesregierung im Einzelfall durch Bescheid verfügt werden, wenn es zum Schutze von Tierarten im Sinne des Abs. 1 erforderlich ist.
 
 ## § 16a
-<!-- {"label":"§ 16a","id":"LBG12007439","since":"1996-07-03","amended_by":"LGBl. Nr. 66/1996"} -->
+<!-- {"label":"§ 16a","id":"LBG40001549","since":"2001-09-07","amended_by":"LGBl. Nr. 31/2001"} -->
 
 **§ 16a**
 **Artenschutz nach den Richtlinien 92/43/EWG und 79/409/EWG**
@@ -254,14 +254,14 @@ werden;
 (4) Die Begriffsbestimmungen des Art. 1 der Richtlinie 92/43/EWG finden auf die Bestimmungen der §§ 16 a und 16 c Anwendung.
 
 ## § 16b
-<!-- {"label":"§ 16b","id":"LBG12007440","since":"1996-07-03","amended_by":"LGBl. Nr. 66/1996"} -->
+<!-- {"label":"§ 16b","id":"LBG40001579","since":"2001-09-07","amended_by":"LGBl. Nr. 31/2001"} -->
 
 **§ 16b**
 **Besonderer Schutz der Zugvögel**
 Die Landesregierung hat unter Berücksichtigung der jeweiligen Schutzerfordernisse für die regelmäßig auftretenden Zugvogelarten nach Maßgabe der finanziellen Mittel besondere Schutzmaßnahmen hinsichtlich ihrer Fortpflanzungs-, Mauser- und Überwinterungsgebiete sowie der Rastplätze in ihren Wanderungsgebieten und deren unmittelbarer Umgebung zu treffen. Zu diesem Zweck ist dem Schutz von Feuchtgebieten, vor allem von international bedeutsamen Feuchtgebieten, besondere Bedeutung beizumessen.
 
 ## § 16c
-<!-- {"label":"§ 16c","id":"LBG12007441","since":"1996-07-03","amended_by":"LGBl. Nr. 66/1996"} -->
+<!-- {"label":"§ 16c","id":"LBG40001550","since":"2001-09-07","amended_by":"LGBl. Nr. 31/2001"} -->
 
 **§ 16c**
 **Arten- und Lebensraumschutzprogramme**
@@ -306,7 +306,7 @@ Die Landesregierung hat unter Berücksichtigung der jeweiligen Schutzerfordernis
 (4) § 6 Abs. 6 gilt in jenen Fällen, in denen Bewilligungen im Sinne des Abs. 3 lit. c erteilt werden, sinngemäß.
 
 ## § 19
-<!-- {"label":"§ 19","id":"LBG12006151","since":"1996-07-03","amended_by":"LGBl. Nr. 66/1996"} -->
+<!-- {"label":"§ 19","id":"LBG40001551","since":"2001-09-07","amended_by":"LGBl. Nr. 31/2001"} -->
 
 **§ 19**
 **Sonderbestimmungen für die Land- und Forstwirtschaft**
@@ -365,7 +365,7 @@ können durch Verordnung der Landesregierung zu Naturschutzgebieten erklärt wer
 (4) Die Begriffsbestimmungen des Art. 1 der Richtlinie 92/43/EWG finden auf die Bestimmungen der §§ 22 bis 22 e Anwendung.
 
 ## § 22a
-<!-- {"label":"§ 22a","id":"LBG12007444","since":"1996-07-03","amended_by":"LGBl. Nr. 66/1996"} -->
+<!-- {"label":"§ 22a","id":"LBG40001552","since":"2001-09-07","amended_by":"LGBl. Nr. 31/2001"} -->
 
 **§ 22a**
 **Geschützte Lebensräume**
@@ -378,7 +378,7 @@ Lebensraum finden die Bestimmungen der §§ 28, 29 und 34 lit. a sinngemäß Anw
 (4) Die Landesregierung hat den Erhaltungszustand der natürlichen Lebensräume zu überwachen und zu dokumentieren. Natürliche Lebensräume, die nach der Richtlinie 92/43/EWG von prioritärer Bedeutung sind, sind besonders zu berücksichtigen.
 
 ## § 22b
-<!-- {"label":"§ 22b","id":"LBG12007445","since":"1996-07-03","amended_by":"LGBl. Nr. 66/1996"} -->
+<!-- {"label":"§ 22b","id":"LBG40001553","since":"2001-09-07","amended_by":"LGBl. Nr. 31/2001"} -->
 
 **§ 22b**
 **Europaschutzgebiete**
@@ -390,7 +390,7 @@ geeignet sind, können unter Berücksichtigung der Kriterien des Anhanges III de
 (3) Zu Europaschutzgebieten können auch bereits bestehende Naturschutzgebiete, Landschaftsschutzgebiete und geschützte Landschaftsteile erklärt werden, soferne sie die Voraussetzungen des Abs. 1 erfüllen.
 
 ## § 22c
-<!-- {"label":"§ 22c","id":"LBG12007446","since":"1996-07-03","amended_by":"LGBl. Nr. 66/1996"} -->
+<!-- {"label":"§ 22c","id":"LBG40001554","since":"2001-09-07","amended_by":"LGBl. Nr. 31/2001"} -->
 
 **§ 22c**
 **Schutzbestimmungen**
@@ -399,7 +399,7 @@ geeignet sind, können unter Berücksichtigung der Kriterien des Anhanges III de
 (3) Für jedes Gebiet ist ein Entwicklungs- und Pflegeplan zu erstellen.
 
 ## § 22d
-<!-- {"label":"§ 22d","id":"LBG12007447","since":"1996-07-03","amended_by":"LGBl. Nr. 66/1996"} -->
+<!-- {"label":"§ 22d","id":"LBG40001555","since":"2001-09-07","amended_by":"LGBl. Nr. 31/2001"} -->
 
 **§ 22d**
 **Ausnahmen**
@@ -412,7 +412,7 @@ geeignet sind, können unter Berücksichtigung der Kriterien des Anhanges III de
 (7) Auf Maßnahmen, die mit dem Schutz, der Pflege und der Entwicklung des Europaschutzgebietes im Sinne des Entwicklungs- und Pflegeplanes des § 22 c Abs. 3 unmittelbar in Verbindung stehen oder hierfür erforderlich sind, finden Einschränkungen der Verordnungen gemäß § 22 b keine Anwendung.
 
 ## § 22e
-<!-- {"label":"§ 22e","id":"LBG12007448","since":"1996-07-03","amended_by":"LGBl. Nr. 66/1996"} -->
+<!-- {"label":"§ 22e","id":"LBG40001556","since":"2001-09-07","amended_by":"LGBl. Nr. 31/2001"} -->
 
 **§ 22e**
 **Prüfung auf Verträglichkeit**
@@ -445,14 +445,14 @@ Sämtliche Planungen inner- und außerhalb eines Europaschutzgebietes, durch die
 (2) In Verordnungen nach Abs. 1 sind jene Maßnahmen einer Bewilligungspflicht durch die Landesregierung zu unterwerfen, von denen eine Gefährdung der mit der Unterschutzstellung verfolgten Ziele ausgehen kann. Eine Bewilligung ist zu erteilen, wenn eine Beeinträchtigung der mit der Unterschutzstellung verfolgten Ziele nicht zu erwarten ist. § 6 Abs. 1 lit. b und c findet ebenfalls Anwendung, § 6 Abs. 5 und 6 gilt sinngemäß.
 
 ## § 25
-<!-- {"label":"§ 25","id":"LBG12003956","since":"1991-03-01"} -->
+<!-- {"label":"§ 25","id":"LBG40001557","since":"2001-09-07","amended_by":"LGBl. Nr. 31/2001"} -->
 
 **§ 25**
 **Naturpark**
 Landschaftsschutzgebiete oder Teile derselben sowie geschützte Landschaftsteile, die sich in hervorragendem Maße für die Erholung und Vermittlung von Wissen über die Natur oder die historische Bedeutung eines Gebietes eignen und in denen die Voraussetzungen für eine fachliche Information und Betreuung gegeben sind, können durch Verordnung der Landesregierung die Bezeichnung Naturpark erhalten.
 
 ## § 26
-<!-- {"label":"§ 26","id":"LBG12006153","since":"1996-07-03","amended_by":"LGBl. Nr. 66/1996"} -->
+<!-- {"label":"§ 26","id":"LBG40001558","since":"2001-09-07","amended_by":"LGBl. Nr. 31/2001"} -->
 
 **§ 26**
 **Verfahren und Rechtswirkung**
@@ -683,7 +683,7 @@ schwer und nachhaltig beeinträchtigt, ohne daß eine Beseitigung oder Beendigun
 - b) eine Interessenabwägung erfolgt ist und dabei festgestellt wurde, daß das öffentliche Interesse am unbeeinträchtigten Lebensraum höher zu bewerten ist als das Interesse an der ordnungsgemäßen Bewirtschaftung.
 
 ## § 48
-<!-- {"label":"§ 48","id":"LBG12006154","since":"1996-07-03","amended_by":"LGBl. Nr. 66/1996"} -->
+<!-- {"label":"§ 48","id":"LBG40001559","since":"2001-09-07","amended_by":"LGBl. Nr. 31/2001"} -->
 
 **XI. Abschnitt**
 **Entschädigung, Einlösung und Sicherheitsleistung**
@@ -712,7 +712,7 @@ Bei der Bemessung der Höhe der Entschädigung sind wirtschaftliche Vorteile, di
 (2) Bar erlegte Sicherheitsleistungen sind zur Deckung der Kosten einer allfälligen Ersatzvornahme im Verwaltungsvollstreckungsverfahren zu verwenden. Fällt der Zweck der Sicherstellung weg, ist die Sicherheitsleistung samt aufgelaufener Zinserträge zurückzuerstatten.
 
 ## § 50
-<!-- {"label":"§ 50","id":"LBG40018879","since":"1996-12-24","amended_by":"LGBl. Nr. 86/1996"} -->
+<!-- {"label":"§ 50","id":"LBG40001560","since":"2001-09-07","amended_by":"LGBl. Nr. 31/2001"} -->
 
 **XII. Abschnitt**
 **Verfahren**
@@ -737,14 +737,14 @@ Bei der Bemessung der Höhe der Entschädigung sind wirtschaftliche Vorteile, di
 (4) Ergibt sich nach Rechtskraft einer Bewilligung, daß die jeweils wahrzunehmenden Schutzziele oder das öffentliche Interesse im Sinne des § 6 Abs. 5 oder die Voraussetzungen, die der Behörde als Grundlage für eine Ausnahmebewilligung gedient haben, durch die im Bewilligungsbescheid vorgeschriebenen Auflagen nicht hinreichend geschützt sind, kann die Behörde andere oder zusätzliche Auflagen unter Berücksichtigung der für die Bewilligung maßgeblichen Interessen vorschreiben.
 
 ## § 52
-<!-- {"label":"§ 52","id":"LBG12006156","since":"1996-07-03","amended_by":"LGBl. Nr. 66/1996"} -->
+<!-- {"label":"§ 52","id":"LBG40001561","since":"2001-09-07","amended_by":"LGBl. Nr. 31/2001"} -->
 
 **§ 52**
 **Parteien**
 In Verfahren nach § 5 lit. a bis g kommt den Gemeinden, in deren Gebiet das Vorhaben vorgesehen ist, zum Schutz der öffentlichen Interessen im Sinne des § 1 die Stellung von Parteien zu (§ 8 Allgemeines Verwaltungsverfahrensgesetz 1991 - AVG, BGBl. Nr. 51, zuletzt geändert durch das Bundesgesetz BGBl. Nr. 471/1995). Dies gilt auch für solche Verfahren in Landschaftsschutzgebieten (§ 23).
 
 ## § 53
-<!-- {"label":"§ 53","id":"LBG12003979","since":"1991-03-01"} -->
+<!-- {"label":"§ 53","id":"LBG40001562","since":"2001-09-07","amended_by":"LGBl. Nr. 31/2001"} -->
 
 **§ 53**
 **Erlöschen von Bewilligungen**
@@ -763,7 +763,7 @@ In Verfahren nach § 5 lit. a bis g kommt den Gemeinden, in deren Gebiet das Vor
 (2) Stellen Naturschutzorgane (§ 61) an Ort und Stelle fest, daß die Voraussetzungen des Abs. 1 gegeben sind, haben sie nach unverzüglicher Verständigung und über Anordnung der Behörde ohne weiteres Verfahren die Weiterführung der Arbeiten zu untersagen (vorläufige Arbeitseinstellung). Diese Anordnung tritt außer Kraft, wenn die Behörde nicht binnen einer Woche die Einstellung nach Abs. 1 verfügt. Einer Berufung kommt keine aufschiebende Wirkung zu.
 
 ## § 55
-<!-- {"label":"§ 55","id":"LBG12006157","since":"1996-07-03","amended_by":"LGBl. Nr. 66/1996"} -->
+<!-- {"label":"§ 55","id":"LBG40001563","since":"2001-09-07","amended_by":"LGBl. Nr. 31/2001"} -->
 
 **§ 55**
 **Gefahr im Verzug und Wiederherstellung**
@@ -793,7 +793,7 @@ In Verfahren nach § 5 lit. a bis g kommt den Gemeinden, in deren Gebiet das Vor
 (2) Der Naturschutzbeirat kann von sich aus Vorschläge und Anregungen an die Landesregierung erstatten. Ersuchen der Landesregierung um Stellungnahme oder um sonstige Meinungsäußerung sind jedoch bevorzugt zu beraten.
 
 ## § 58
-<!-- {"label":"§ 58","id":"LBG12003982","since":"1991-03-01"} -->
+<!-- {"label":"§ 58","id":"LBG40001564","since":"2001-09-07","amended_by":"LGBl. Nr. 31/2001"} -->
 
 **§ 58**
 **Mitglieder**
@@ -805,14 +805,14 @@ In Verfahren nach § 5 lit. a bis g kommt den Gemeinden, in deren Gebiet das Vor
 (6) Die Mitgliedschaft zum Naturschutzbeirat ist ein unbesoldetes Ehrenamt. Die Mitglieder (Ersatzmitglieder) haben jedoch Anspruch auf Ersatz der notwendigen Reisekosten.
 
 ## § 59
-<!-- {"label":"§ 59","id":"LBG12003983","since":"1991-03-01"} -->
+<!-- {"label":"§ 59","id":"LBG40001566","since":"2001-09-07","amended_by":"LGBl. Nr. 31/2001"} -->
 
 **§ 59**
 **Geschäftsordnung**
 Das Nähere über die Geschäftsordnung des Naturschutzbeirates, insbesondere über die Einberufung und Beschlußfassung, ist durch Verordnung der Landesregierung zu regeln.
 
 ## § 60
-<!-- {"label":"§ 60","id":"LBG12003984","since":"1991-03-01"} -->
+<!-- {"label":"§ 60","id":"LBG40001565","since":"2001-09-07","amended_by":"LGBl. Nr. 31/2001"} -->
 
 **§ 60**
 **Ehrenamtlicher Konsulent**
@@ -828,7 +828,7 @@ Das Nähere über die Geschäftsordnung des Naturschutzbeirates, insbesondere ü
 (2) Die Landesregierung hat Sorge zu tragen, daß zur Erfüllung der Aufgaben nach Abs. 1 eine entsprechende Anzahl von Naturschutzorganen, im Bereich einer jeden Bezirkshauptmannschaft zumindest ein Naturschutzorgan, hauptamtlich zur Verfügung steht.
 
 ## § 62
-<!-- {"label":"§ 62","id":"LBG12003985","since":"1991-03-01"} -->
+<!-- {"label":"§ 62","id":"LBG40001567","since":"2001-09-07","amended_by":"LGBl. Nr. 31/2001"} -->
 
 **§ 62**
 **Voraussetzungen**
@@ -840,7 +840,7 @@ Die Voraussetzungen zur Bestellung als Naturschutzorgan sind:
 die einschlägigen Bestimmungen des Naturschutzes, der Jagd und Fischerei und des Forstwesens sowie über Pflanzen und Tiere nach Maßgabe naturschutzrechtlicher Bestimmungen unter Einbeziehung gesamtökologischer Zusammenhänge.
 
 ## § 63
-<!-- {"label":"§ 63","id":"LBG12006160","since":"1996-07-03","amended_by":"LGBl. Nr. 66/1996"} -->
+<!-- {"label":"§ 63","id":"LBG40001568","since":"2001-09-07","amended_by":"LGBl. Nr. 31/2001"} -->
 
 **§ 63**
 **Prüfung**
@@ -875,21 +875,21 @@ die einschlägigen Bestimmungen des Naturschutzes, der Jagd und Fischerei und de
 (2) Die Naturschutzorgane haben Übertretungen nach anderen landesrechtlichen Vorschriften, die sie im Rahmen ihres Wirkungsbereiches wahrnehmen, der zuständigen Behörde anzuzeigen. Den Naturschutzorganen können durch Gesetz weitere, die Erhaltung, Verbesserung oder Wiederherstellung der Lebensbedingungen für Menschen, Tiere und Pflanzen betreffende über dieses Gesetz hinausgehende Aufgaben zugeordnet werden.
 
 ## § 66
-<!-- {"label":"§ 66","id":"LBG12003988","since":"1991-03-01"} -->
+<!-- {"label":"§ 66","id":"LBG40001569","since":"2001-09-07","amended_by":"LGBl. Nr. 31/2001"} -->
 
 **§ 66**
 **Organisation der Naturschutzorgane**
 Die Organisation der Naturschutzorgane ist von der Landesregierung wahrzunehmen. Bei der für Naturschutz beim Amte der Landesregierung zuständigen Abteilung ist ein ständiger Ausschuß zwecks Information und Beratung in allen mit den Aufgaben der Naturschutzorgane zusammenhängenden Fragen einzurichten. Diesem Ausschuß gehören Vertreter der Abteilung sowie Vertreter der bestellten und beeideten Naturschutzorgane an. Wird über die Entsendung dieser Vertreter kein Einverständnis erzielt, entscheidet die Landesregierung. Dieser Ausschuß ist von der Landesregierung zumindest vierteljährlich zu solchen Informations- und Beratungsgesprächen einzuberufen.
 
 ## § 67
-<!-- {"label":"§ 67","id":"LBG12003989","since":"1991-03-01"} -->
+<!-- {"label":"§ 67","id":"LBG40001570","since":"2001-09-07","amended_by":"LGBl. Nr. 31/2001"} -->
 
 **§ 67**
 **Widerruf der Bestellung**
 Die Landesregierung kann die Bestellung zum Naturschutzorgan und ehrenamtlichen Konsulenten (§ 60) jederzeit widerrufen.
 
 ## § 68
-<!-- {"label":"§ 68","id":"LBG12003990","since":"1991-03-01"} -->
+<!-- {"label":"§ 68","id":"LBG40001571","since":"2001-09-07","amended_by":"LGBl. Nr. 31/2001"} -->
 
 **§ 68**
 **Kostenersatz**
@@ -927,7 +927,7 @@ Alle mit Agenden des Naturschutzes befaßten Personen (§§ 4 Abs. 1, 56, 60, 61
 (2) Jedermann ist berechtigt, sofern nicht Rechtsvorschriften dagegen stehen, ein Gutachten über die Beurteilung der Auswirkungen auf die Natur im Sinne des § 50 Abs. 4 gegen Ersatz der Entstehungskosten zu erwerben. Ebenso ist jedermann Auskunft über die Bewertung des öffentlichen Interesses an einer Maßnahme unter dem Gesichtspunkt des Gemeinwohles zu geben, soferne diese die Grundlage für eine Bewilligung nach den §§ 6 Abs. 5, 8 Abs. 1 lit. b und 18 Abs. 3 lit. c ist.
 
 ## § 73
-<!-- {"label":"§ 73","id":"LBG12006162","since":"1996-07-03","amended_by":"LGBl. Nr. 66/1996"} -->
+<!-- {"label":"§ 73","id":"LBG40001572","since":"2001-09-07","amended_by":"LGBl. Nr. 31/2001"} -->
 
 **§ 73**
 **Kennzeichnung**
@@ -942,7 +942,7 @@ Alle mit Agenden des Naturschutzes befaßten Personen (§§ 4 Abs. 1, 56, 60, 61
 Die Verwendung der Bezeichnung Verbotszone am Neusiedler See, Naturschutzgebiet, geschützte Lebensräume, Europaschutzgebiete, Landschaftsschutzgebiet, Geschützter Landschaftsteil, Nationalpark, Naturpark, Naturdenkmal, Geschützte Naturhöhle für Gebiete oder Naturgebilde, die nicht auf Grund dieses Gesetzes zu solchen erklärt wurden, ist verboten.
 
 ## § 75
-<!-- {"label":"§ 75","id":"LBG12006164","since":"1996-07-03","amended_by":"LGBl. Nr. 66/1996"} -->
+<!-- {"label":"§ 75","id":"LBG40001573","since":"2001-09-07","amended_by":"LGBl. Nr. 31/2001"} -->
 
 **§ 75**
 **Landschaftspflegefonds**
@@ -1027,14 +1027,21 @@ Voraussetzungen erfüllt sind, bzw. zu kontrollieren, ob sie erfüllt sind, und 
 - e) die angewandten Kontrollmaßnahmen und die erzielten Ergebnisse.
 
 ## § 77
-<!-- {"label":"§ 77","id":"LBG12003995","since":"1991-03-01"} -->
+<!-- {"label":"§ 77","id":"LBG40001574","since":"2001-09-07","amended_by":"LGBl. Nr. 31/2001"} -->
 
 **§ 77**
 **Eigener Wirkungsbereich der Gemeinde**
 Die Aufgaben nach § 2 Abs. 2, die Ausübung der Parteistellung (§ 52) und des Vorschlagsrechtes (§ 60 Abs. 1) sowie die Aufgaben nach § 55 Abs. 4 und § 81 Abs. 11 sind von den Gemeinden im eigenen Wirkungsbereich zu besorgen.
 
+## § 77a
+<!-- {"label":"§ 77a","id":"LBG40004591","since":"2001-09-07"} -->
+
+**§ 77 a**
+**Sprachliche Gleichbehandlung**
+Soweit in diesem Gesetz bei personenbezogenen Bezeichnungen nur die männlichen Formen angeführt sind, beziehen sie sich auf Frauen und Männer in gleicher Weise. Bei Anwendung auf bestimmte Personen ist die jeweils geschlechtsspezifische Form zu verwenden.
+
 ## § 78
-<!-- {"label":"§ 78","id":"LBG12006165","since":"1996-07-03","amended_by":"LGBl. Nr. 66/1996"} -->
+<!-- {"label":"§ 78","id":"LBG40001576","since":"2001-09-07","amended_by":"LGBl. Nr. 31/2001"} -->
 
 **§ 78**
 **Strafbestimmungen**
@@ -1057,7 +1064,7 @@ Die Aufgaben nach § 2 Abs. 2, die Ausübung der Parteistellung (§ 52) und des 
 Werden durch die Einleitung eines Verfahrens nach landesrechtlichen Vorschriften die in diesem Gesetz geregelten Interessen des Natur- und Landschaftsschutzes berührt, ist der Naturschutzbehörde vor der Entscheidung Gelegenheit zur Stellungnahme zu geben.
 
 ## § 79a
-<!-- {"label":"§ 79a","id":"LBG12007454","since":"1996-07-03","amended_by":"LGBl. Nr. 66/1996"} -->
+<!-- {"label":"§ 79a","id":"LBG40001577","since":"2001-09-07","amended_by":"LGBl. Nr. 31/2001"} -->
 
 **§ 79a**
 **Verweis auf landesgesetzliche Vorschriften**
@@ -1075,7 +1082,7 @@ Soweit in diesem Gesetz auf landesgesetzliche Vorschriften verwiesen wird, sind 
 (3) Verordnungen auf Grund dieses Gesetzes können bereits ab dem der Kundmachung dieses Gesetzes folgenden Tag erlassen werden. Sie dürfen frühestens gleichzeitig mit diesem Gesetz in Kraft gesetzt werden.
 
 ## § 81
-<!-- {"label":"§ 81","id":"LBG12006166","since":"1996-07-03","amended_by":"LGBl. Nr. 66/1996"} -->
+<!-- {"label":"§ 81","id":"LBG40001578","since":"2001-09-07","amended_by":"LGBl. Nr. 31/2001"} -->
 
 **§ 81**
 **Übergangsbestimmungen**
