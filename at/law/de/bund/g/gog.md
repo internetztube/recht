@@ -95,6 +95,14 @@ Als Vorsteher der Bezirksgerichte können aus dem Status der Bezirksrichter, und
 (1) Dem Vorsteher des Bezirksgerichtes steht die Ausübung der dem Bezirksgerichte zukommenden Gerichtsbarkeit zu; außerdem obliegt ihm die allgemeine Dienstaufsicht. Die Einzelrichter werden auf Vorschlag des Präsidenten des Oberlandesgerichtes vom Justizminister aus der Zahl der für das Richteramt befähigten und für das betreffende Bezirksgericht ernannten richterlichen Beamten (Rathssecretäre, Adjuncten) bestellt.
 (Anm.: Aufgehoben durch § 173 Abs. 2 Z 3 BG, BGBl. Nr. 305/1961)
 
+## § 26
+<!-- {"label":"§ 26","id":"NOR12000101","since":"1965-09-01","amended_by":"BGBl. Nr. 197/1965"} -->
+
+§. 26.
+(Anm.: Aufgehoben durch Art. II BG, BGBl. Nr. 197/1965)
+(Anm.: Aufgehoben durch Art. II BG, BGBl. Nr. 197/1965)
+(3) Die Gültigkeit der Amtshandlungen eines Einzelrichters wird dadurch nicht berührt, dass dieser Act nach der Geschäftsvertheilung von einem der anderen Einzelrichter desselben Bezirksgerichtes vorzunehmen gewesen wäre.
+
 ## § 27
 <!-- {"label":"§ 27","id":"NOR12000102","since":"1962-05-01","amended_by":"BGBl. Nr. 305/1961"} -->
 
