@@ -13,7 +13,7 @@ language_status: "official"
 # Arbeitslosenversicherungsgesetz 1977
 
 ## Art. 1 § 1
-<!-- {"label":"Art. 1 § 1","id":"NOR12098163","since":"1992-07-01","amended_by":"BGBl. Nr. 416/1992"} -->
+<!-- {"label":"Art. 1 § 1","id":"NOR12107765","since":"1995-01-01","amended_by":"BGBl. Nr. 817/1993"} -->
 
 **Artikel I**
 **Umfang der Versicherung**
@@ -27,13 +27,12 @@ language_status: "official"
 - g) Personen, die an einer Eignungsausbildung im Sinne der §§ 2b bis 2d des Vertragsbedienstetengesetzes 1948, BGBl. Nr. 86, teilnehmen,
 - h) Zeitsoldaten, soweit sie Anspruch auf berufliche Bildung haben (§§ 33 bzw. 41 Abs. 4 des Wehrgesetzes 1978, BGBl. Nr. 150), im letzten Jahr ihres Wehrdienstes als Zeitsoldaten,
 - i) Personen, denen im Rahmen beruflicher Maßnahmen der Rehabilitation nach den §§ 198 oder 303 des Allgemeinen Sozialversicherungsgesetzes berufliche Ausbildung gewährt wird, wenn die Ausbildung nicht auf Grund eines Dienst- oder Lehrverhältnisses erfolgt,
-soweit sie in der Krankenversicherung auf Grund gesetzlicher Vorschriften pflichtversichert oder selbstversichert (§ 19a des Allgemeinen Sozialversicherungsgesetzes, BGBl. Nr. 189/1955) und nicht nach Maßgabe der folgenden Bestimmungen versicherungsfrei sind.
+soweit sie in der Krankenversicherung auf Grund gesetzlicher Vorschriften pflichtversichert oder selbstversichert (§ 19a des Allgemeinen Sozialversicherungsgesetzes, BGBl. Nr. 189/1955) oder Anspruch auf Leistungen einer Krankenfürsorgeanstalt haben und nicht nach Maßgabe der folgenden Bestimmungen versicherungsfrei sind.
 (2) Ausgenommen von der Arbeitslosenversicherungspflicht sind
 - a) Personen, die die allgemeine Schulpflicht noch nicht beendet haben, sowie Personen, die der allgemeinen Schulpflicht nicht unterliegen oder von ihr befreit sind, bis zum 1. Juli des Kalenderjahres, in dem sie das 15. Lebensjahr vollenden;
 - b) Dienstnehmer, die in einem öffentlich-rechtlichen Dienstverhältnis zum Bund, zu einem Land, einem Gemeindeverband oder einer Gemeinde sowie zu einem von diesen Körperschaften verwalteten Betrieb, einer solchen Unternehmung, Anstalt, Stiftung oder einem solchen Fonds stehen, sofern sie gemäß § 5 Abs. 1 Z 3, 4 und 12 des Allgemeinen Sozialversicherungsgesetzes von der Vollversicherung nach § 4 des Allgemeinen Sozialversicherungsgesetzes ausgenommen sind.
-- c) Dienstnehmer, die in einem unkündbaren privatrechtlichen Dienstverhältnis zum Bund, zu einem Bundesland, einem Bezirk oder einer Gemeinde sowie zu einem von diesen Körperschaften verwalteten Betrieb, einer solchen Unternehmung, Anstalt, Stiftung oder einem solchen Fonds stehen, wenn ihnen aus diesem Dienstverhältnis Anwartschaft auf Ruhegenuß (Provision) zusteht, sowie Dienstnehmer, die in einem unkündbaren privatrechtlichen Dienstverhältnis zu einer Körperschaft des öffentlichen Rechts stehen, wenn ihnen aus diesem Dienstverhältnis Anwartschaft auf Ruhegenuß (Provision) zusteht, sofern in gesetzlichen Vorschriften oder in den dienstrechtlichen Vorschriften ein Anspruch auf eine Ersatzleistung für den Fall der Arbeitslosigkeit und ein Anspruch auf eine Ersatzleistung für Karenzurlaubsgeld (§§ 26 bis 31) in einem diesem Bundesgesetz gleichwertigen Ausmaß vorgesehen sind;
-- d) Personen, die nach § 2 Abs. 1 Z 2 des Bauern-Sozialversicherungsgesetzes, BGBl. Nr. 559/1978, pflichtversichert sind.
-- e) Dienstnehmer, Heimarbeiter und selbständige Pecher, die nach der Höhe des Entgelts geringfügig beschäftigt sind, soweit es sich nicht um Selbstversicherte nach den Bestimmungen des Allgemeinen Sozialversicherungsgesetzes handelt.
+- c) Personen, die nach § 2 Abs. 1 Z 2 des Bauern-Sozialversicherungsgesetzes, BGBl. Nr. 559/1978, pflichtversichert sind.
+- d) Dienstnehmer, Heimarbeiter und selbständige Pecher, die nach der Höhe des Entgelts geringfügig beschäftigt sind, soweit es sich nicht um Selbstversicherte nach den Bestimmungen des Allgemeinen Sozialversicherungsgesetzes handelt.
 (3) Die Versicherungsfreiheit nach Abs. 2 ist bei Dienstnehmern, die bei demselben Dienstgeber zu versicherungspflichtiger und versicherungsfreier Beschäftigung herangezogen werden, nur dann gegeben, wenn sie überwiegend in versicherungsfreier Beschäftigung tätig sind.
 (4) Bei der Beurteilung der Frage, ob eine Beschäftigung als geringfügig gilt, ist § 5 Abs. 2 ASVG sinngemäß anzuwenden. Eine Beschäftigung als Hausbesorger im Sinne des Hausbesorgergesetzes, BGBl. Nr. 16/1970, gilt jedoch dann als geringfügig, wenn das Entgelt die im § 5 Abs. 2 lit. a bis c ASVG angeführten Beträge nicht überschreitet.
 (5) Abs. 4 erster Satz gilt sinngemäß für Heimarbeiter und selbständige Pecher.
@@ -319,7 +318,7 @@ Der Familienzuschlag gebührt nicht, wenn den zuschlagsberechtigten Personen zug
 (4) Der Familienzuschlag beträgt für jede zuschlagsberechtigte Person 20,30 S täglich. Dieser Betrag ist mit Wirkung vom 1. Jänner eines jeden Jahres mit dem Anpassungsfaktor des Kalenderjahres (§ 108f ASVG) zu vervielfachen. Der vervielfachte Betrag ist auf volle zehn Groschen zu runden; hiebei sind Beträge unter fünf Groschen zu vernachlässigen und Beträge von fünf Groschen und mehr auf volle zehn Groschen zu ergänzen.
 
 ## Art. 2 § 21
-<!-- {"label":"Art. 2 § 21","id":"NOR12109087","since":"1994-07-01","amended_by":"BGBl. Nr. 314/1994"} -->
+<!-- {"label":"Art. 2 § 21","id":"NOR12108023","since":"1995-01-01","amended_by":"BGBl. Nr. 977/1994"} -->
 
 § 21. (1) Der Grundbetrag des Arbeitslosengeldes wird nach Lohnklassen bemessen. Für die Festsetzung der Lohnklasse ist das Entgelt im Sinne der gesetzlichen Sozialversicherung (§ 49 ASVG) der letzten 26 Kalenderwochen (182 Kalendertage) bzw. bei monatlicher Auszahlung das Entgelt der letzten 6 Kalendermonate vor dem ersten Tag der zuletzt eingetretenen Arbeitslosigkeit bzw. vor dem Ende der Versicherungspflicht maßgebend. Sonderzahlungen im Sinne der gesetzlichen Sozialversicherung (§ 49 ASVG) sind anteilsmäßig zu berücksichtigen. Zeiten, in denen der Arbeitslose infolge Kurzarbeit oder Erkrankung (Schwangerschaft) nicht das volle Entgelt oder wegen Beschäftigungslosigkeit kein Entgelt bezogen hat, sowie Zeiten einer Lehrlingsentschädigung, wenn das Lehrverhältnis während des Berechnungszeitraumes geendet hat und es für den Arbeitslosen günstiger ist, bleiben bei der Berechnung des für die Festsetzung der Lohnklasse maßgebenden Entgeltes außer Betracht. In diesem Fall ist das Entgelt durch die Zahl der Versicherungstage zu teilen und mit 30 zu multiplizieren. Dies stellt das Monatsentgelt dar.
 (2) Werden bei der Ermittlung des maßgeblichen Entgeltes im Sinne des Abs. 1 bzw. 8 Verdienste herangezogen, die weiter als drei Jahre vor dem Tag der Geltendmachung zurückliegen, so ist das Entgelt mit dem seiner zeitlichen Lagerung entsprechenden, am Tag der Geltendmachung in Geltung stehenden Aufwertungsfaktor gemäß § 108c ASVG zu vervielfachen.
@@ -1004,7 +1003,7 @@ Kontrollmeldungen
 (BGBl. Nr. 289/1976, Art. I Z. 24 lit. c)
 
 ## Art. 4 § 60
-<!-- {"label":"Art. 4 § 60","id":"NOR12109054","since":"1994-01-01"} -->
+<!-- {"label":"Art. 4 § 60","id":"NOR12098228","since":"1993-01-01","amended_by":"BGBl. Nr. 461/1993"} -->
 
 **ARTIKEL IV**
 **Finanzielle Bestimmungen**
@@ -1074,7 +1073,7 @@ der Sonderzahlungen zu entrichten. Hiebei sind die in einem Kalenderjahr fällig
 (3) Der Bundesminister für soziale Verwaltung kann durch Beauftragte bei den Trägern der Krankenversicherung in alle Aufzeichnungen Einsicht nehmen, die sich auf die Standesführung der Arbeitslosenversicherten und die Gebarung mit den Arbeitslosenversicherungsbeiträgen beziehen.
 
 ## Art. 4 § 64
-<!-- {"label":"Art. 4 § 64","id":"NOR12109056","since":"1994-01-01"} -->
+<!-- {"label":"Art. 4 § 64","id":"NOR12098232","since":"1992-01-01","amended_by":"BGBl. Nr. 681/1991"} -->
 
 **Fonds der Arbeitsmarktverwaltung**
 § 64. (1) Beim Bundesministerium für Arbeit und Soziales wird ein „Fonds der Arbeitsmarktverwaltung“ (im folgenden „Fonds“ genannt) eingerichtet. Dieser Fonds besitzt Rechtspersönlichkeit und hat seinen Sitz in Wien. Der Fonds wird nach außen vom Bundesminister für Arbeit und Soziales, in dessen Vertretung vom Leiter der Sektion Arbeitsmarktpolitik des Bundesministeriums für Arbeit und Soziales, vertreten. Die Verwaltung des Fonds obliegt dem Bundesministerium für Arbeit und Soziales. Dabei ist nach sinngemäßer Maßgabe der Vorschriften des Bundeshaushaltsgesetzes, BGBl. Nr. 213/1986 in der jeweils geltenden Fassung, und der übrigen haushaltsrechtlichen Bestimmungen das Einvernehmen mit dem Bundesministerium für Finanzen herzustellen, soweit sich aus diesem Bundesgesetz nichts anderes ergibt. Dem Fonds kommt hinsichtlich seiner Bediensteten Kollektivvertragsfähigkeit zu.
@@ -1100,7 +1099,7 @@ der Sonderzahlungen zu entrichten. Hiebei sind die in einem Kalenderjahr fällig
 (4) Der Fonds ist berechtigt, in seinem jährlichen Rechnungsabschluß die Ersatzansprüche gegen den Bund aus den Bestimmungen des Abs. 3 in voller Höhe der aushaftenden Kreditschuld auszuweisen.
 
 ## Art. 4 § 65
-<!-- {"label":"Art. 4 § 65","id":"NOR12109059","since":"1994-01-01"} -->
+<!-- {"label":"Art. 4 § 65","id":"NOR12098233","since":"1992-01-01","amended_by":"BGBl. Nr. 681/1991"} -->
 
 **Bildung der Rücklage durch den Fonds**
 § 65. (1) Das durch Zuführung der Überschüsse der Gebarung der Arbeitsmarktverwaltung gemäß § 60 Abs. 5 vom Fonds erworbene Vermögen ist durch Bildung einer Rücklage zu binden und gewinnbringend so anzulegen, daß die dem Fonds zugewiesenen Aufgaben erfüllt werden können. Die Rücklage darf nur für Ausgaben, die aus gesetzlich – insbesondere in diesem Bundesgesetz – festgelegten Aufgaben des Fonds folgen, verkürzt oder aufgelöst werden.
@@ -1116,7 +1115,7 @@ der Sonderzahlungen zu entrichten. Hiebei sind die in einem Kalenderjahr fällig
 § 66. Für den Bereich von Zollausschlußgebieten können durch Verordnung an Stelle der Schillingbeträge, die in diesem Bundesgesetz oder in auf Grund dieses Bundesgesetzes erlassenen Verordnungen enthalten sind, Beträge in der jeweils im Zollausschlußgebiet geltenden Fremdwährung festgesetzt werden, wobei auf das Kursverhältnis und das Verhältnis der Kaufkraft der Fremdwährung zur inländischen Währung Bedacht zu nehmen ist.
 
 ## Art. 5 § 66a
-<!-- {"label":"Art. 5 § 66a","id":"NOR12107763","since":"1994-01-01","amended_by":"BGBl. Nr. 799/1993"} -->
+<!-- {"label":"Art. 5 § 66a","id":"NOR12109101","since":"1995-01-01","amended_by":"BGBl. Nr. 314/1994"} -->
 
 **Sonderbestimmungen für Strafgefangene**
 § 66a. (1) Personen, die sich auf Grund eines gerichtlichen Urteils in Strafhaft oder in einer mit Freiheitsentziehung verbundenen vorbeugenden Maßnahme nach den §§ 21 Abs. 2, 22 und 23 des Strafgesetzbuches befinden und ihrer Arbeitspflicht gemäß § 44 des Strafvollzugsgesetzes, BGBl. Nr. 144/1969, in der jeweils geltenden Fassung nachkommen, sind nach Maßgabe der folgenden Bestimmungen für den Fall der Arbeitslosigkeit versichert.
