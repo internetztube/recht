@@ -1164,6 +1164,13 @@ Handelsgeschäfte.
 
 § 439. Auf die Verjährung der Ansprüche gegen den Frachtführer wegen Verlustes, Minderung, Beschädigung oder verspäteter Ablieferung des Gutes finden die Vorschriften des § 414 entsprechende Anwendung. Dies gilt nicht für die im § 432 Abs. 3 bezeichneten Ansprüche.
 
+## § 439a
+<!-- {"label":"§ 439a","id":"NOR12022004","since":"1990-07-28"} -->
+
+**Anwendung des Beförderungsvertrages im internationalen Straßengüterverkehr (CMR)**
+§ 439a. (1) Auf den Abschluß und die Ausführung des Vertrages über die entgeltliche Beförderung von Gütern auf der Straße ausgenommen Umzugsgut mittels Fahrzeugen, die Haftung des Frachtführers, Reklamationen und das Rechtsverhältnis zwischen aufeinanderfolgenden Frachtführern sind die Art. 2 bis 30 und 32 bis 41 des Übereinkommens vom 19. Mai 1956, BGBl. Nr. 138/1961, über den Beförderungsvertrag im internationalen Straßengüterverkehr (CMR) in der Fassung des Protokolls vom 5. Juli 1978, BGBl. Nr. 192/1981, in der für Österreich jeweils geltenden Fassung auch dann anzuwenden, wenn der vertragliche Ort der Übernahme und der vertragliche Ort der Ablieferung des Gutes im Inland liegen.
+(2) Im Sinne des Abs. 1 sind unter Fahrzeugen Kraftfahrzeuge, Sattelkraftfahrzeuge, Anhänger und Sattelanhänger gemäß Art. I lit. p, q, r und u des Übereinkommens über den Straßenverkehr, BGBl. Nr. 289/1982, zu verstehen.
+
 ## § 440
 <!-- {"label":"§ 440","id":"NOR12021870","since":"1939-03-01"} -->
 
