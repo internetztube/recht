@@ -145,12 +145,12 @@ Mit Pflichtschulen verbundene Schulpatronate sind aufgehoben und können nicht n
 (3) Hiedurch werden die Vorschriften des Lehrerdienstrechtes, bei Religionslehrern auch jene des Religionsunterrichtsrechtes, nicht berührt.
 
 ## § 13
-<!-- {"label":"§ 13","id":"LBG40016056","since":"1995-06-23"} -->
+<!-- {"label":"§ 13","id":"LBG40016080","since":"1996-05-14","amended_by":"LGBl. Nr. 46/1996"} -->
 
 **§ 13**
 **Klassenschülerzahl**
 (1) Die Zahl der Schüler in einer Volksschulklasse - ausgenommen die Vorschulklasse und Klassen, in denen sich Kinder mit sonderpädagogischem Förderbedarf befinden - darf 30 (in einer zweisprachigen Volksschulklasse 20) nicht übersteigen und 10 (in einer zweisprachigen Volksschulklasse 7) nicht unterschreiten. Soferne hievon aus besonderen Gründen (zB zur Erhaltung von Schulstandorten oder der höheren Schulorganisation) ein Abweichen erforderlich ist, hat darüber die Landesregierung nach Anhörung des Schulerhalters, des Bezirksschulrates (Kollegium) und des Landesschulrates (Kollegium) zu entscheiden.
-(2) Die Zahl der Schüler in einer Vorschulklasse darf 10 nicht unterschreiten und 20 nicht übersteigen.
+(2) Die Zahl der Schüler in einer Vorschulklasse darf 10 (in einer zweisprachigen Vorschulklasse 7) nicht unterschreiten und 20 nicht übersteigen.
 (3) In Volksschulklassen können bis zu vier Kinder mit sonderpädagogischem Förderbedarf mitaufgenommen werden. Die Klassenschülerhöchstzahl beträgt bei Mitaufnahme eines Kindes mit sonderpädagogischem Förderbedarf 27 (in zweisprachigen Volksschulklassen 18) und verringert sich bei jeder weiteren solchen Mitaufnahme um 1. Sofern hievon wegen der Art und des Ausmaßes der Behinderung sowie des Ausmaßes des zusätzlichen Lehrereinsatzes ein Abweichen erforderlich ist, gilt Abs. 1 zweiter Satz sinngemäß.
 (4) Der Unterricht in Werkerziehung ist ab der Schülerzahl 20 und in Leibesübungen ab der Schülerzahl 30 statt für die gesamte Klasse in Schülergruppen zu erteilen.
 (5) In den Pflichtgegenständen Werkerziehung und Leibesübungen können Schüler mehrerer Klassen einer oder mehrerer Schulen zusammengefaßt werden, soweit die auf Grund der Abs. 1, 3 und 4 bestimmte Schülerzahl nicht überschritten wird.
@@ -343,11 +343,11 @@ Die Vorschriften der §§ 12 und 16 finden unter Bedachtnahme auf die Organisati
 (3) Wenn für die Errichtung einer öffentlichen Pflichtschule zwei oder mehrere Gemeinden in Betracht kommen und diese sich über die örtliche Lage der Schule nicht einigen können, so hat nach den örtlichen Erfordernissen die Landesregierung zu entscheiden, welche Gemeinde die öffentliche Pflichtschule zu errichten hat.
 
 ## § 31
-<!-- {"label":"§ 31","id":"LBG40016076","since":"1995-06-23"} -->
+<!-- {"label":"§ 31","id":"LBG12006063","since":"1996-05-14","amended_by":"LGBl. Nr. 46/1996"} -->
 
 **§ 31**
 **Errichtungsbewilligung**
-Die Errichtung einer öffentlichen Pflichtschule sowie die Bestimmung einer öffentlichen Schule als ganztägige Schulform bedarf der Bewilligung der Landesregierung nach Anhörung des Landesschulrates (Kollegium). Im Verfahren zur Bestimmung einer öffentlichen Schule als ganztägige Schulform sind die betroffenen Erziehungsberechtigten und Lehrer zu hören.
+Die Errichtung einer öffentlichen Pflichtschule sowie die Bestimmung einer öffentlichen Schule als ganztägige Schulform bedarf der Bewilligung der Landesregierung nach Anhörung des Landesschulrates (Kollegium). Im Verfahren zur Bestimmung einer öffentlichen Schule als ganztägige Schulform ist überdies das Schulforum (der Schulgemeinschaftsausschuß) zu hören.
 
 ## § 32
 <!-- {"label":"§ 32","id":"LBG12005269","since":"1995-06-23"} -->
@@ -360,13 +360,13 @@ Die Errichtung einer öffentlichen Pflichtschule sowie die Bestimmung einer öff
 (4) Neben den in Abs. 3 genannten Schulen kommen jene Schulen als für die kroatische oder ungarische Volksgruppe in Betracht, bei denen ein nachhaltiger Bedarf zum Gebrauch der kroatischen oder ungarischen Sprache als Unterrichtssprache oder zu deren Erlernen als Pflichtgegenstand besteht. Hiebei genügt für Volksschulen ein nachhaltiger Bedarf an einer Klasse (auch Schulstufen übergreifend). Eine Vorschulklasse und eine Klasse ab der ersten bis zur vierten Schulstufe dürfen jeweils ab sieben Anmeldungen geführt werden.
 
 ## § 33
-<!-- {"label":"§ 33","id":"LBG40016077","since":"1995-06-23"} -->
+<!-- {"label":"§ 33","id":"LBG12006064","since":"1996-05-14","amended_by":"LGBl. Nr. 46/1996"} -->
 
 **§ 33**
 **Errichtung öffentlicher Hauptschulen**
 (1) Öffentliche Hauptschulen haben an solchen Orten zu bestehen, wo in einer Gemeinde oder in mehreren in Nachbarschaft gelegenen Gemeinden oder in Teilen von solchen nach einem fünfjährigen Durchschnitt mindestens 120 hauptschulfähige Kinder wohnen, welche sonst eine mehr als eineinhalb Gehstunden, bei Benützbarkeit von öffentlichen Verkehrsmitteln eine mehr als dreiviertel Fahrstunden entfernte Hauptschule besuchen müßten.
 (2) Hauptschulen mit kroatischer oder ungarischer Unterrichtssprache haben an solchen Orten zu bestehen, daß möglichst alle Kinder österreichischer Staatsbürgerschaft, die der kroatischen oder ungarischen Volksgruppe angehören und zum Besuch einer solchen Schule angemeldet werden, diese besuchen können. Voraussetzung für die Errichtung einer solchen Schule ist das Vorhandensein einer für die Schulführung erforderlichen Mindestschülerzahl von angemeldeten Kindern österreichischer Staatsbürgerschaft, die der kroatischen oder ungarischen Volksgruppe angehören, und der gesicherte Bestand dieser Schule.
-(3) An den im Einzugsbereich der in § 32 Abs. 3 genannten Volksschulen liegenden Hauptschulen sind Abteilungen für den Unterricht in kroatischer oder ungarischer Sprache gemäß § 15 Abs. 2 Z 2 einzurichten.
+(3) An den im Einzugsbereich der in § 32 Abs. 3 genannten Volksschulen liegenden Hauptschulen sind Abteilungen für den Unterricht in kroatischer oder ungarischer Sprache gemäß § 15 Abs. 2 Z 2 einzurichten. Die hiefür in Betracht kommenden Hauptschulen und die Volksschulen nach § 32 Abs. 3 erster Satz sind im Anhang C zu diesem Gesetz aufgezählt. Der Anhang C bildet einen Bestandteil dieses Gesetzes.
 (4) Neben den in Abs. 3 genannten Schulen kommen jene Schulen als für die kroatische oder ungarische Volksgruppe in Betracht, bei denen ein nachhaltiger Bedarf zum Gebrauch der kroatischen oder ungarischen Sprache als Unterrichtssprache oder zu deren Erlernen als Pflichtgegenstand besteht. Hiebei genügt ein Bedarf an einer Klasse auf jeder Schulstufe für Schulen gemäß § 15 Abs. 2 Z 1 und der Bedarf einer Abteilung auf jeder Schulstufe für Schulen gemäß § 15 Abs. 2 Z 2. Ab neun Anmeldungen darf eine Klasse und ab fünf Anmeldungen eine Abteilung geführt werden.
 
 ## § 34
@@ -378,14 +378,14 @@ Die Errichtung einer öffentlichen Pflichtschule sowie die Bestimmung einer öff
 (2) Sofern die Zahl der in Betracht kommenden Kinder zwar nicht 30, aber mindestens 10 erreicht, sind anstelle einer selbständigen Sonderschule den öffentlichen Volks- oder Hauptschulen angeschlossene Sonderschulklassen zu errichten.
 
 ## § 35
-<!-- {"label":"§ 35","id":"LBG40016068","since":"1995-06-23"} -->
+<!-- {"label":"§ 35","id":"LBG40016081","since":"1996-05-14","amended_by":"LGBl. Nr. 46/1996"} -->
 
 **§ 35**
 **Errichtung öffentlicher Polytechnischer Lehrgänge**
 (1) Öffentliche Polytechnische Lehrgänge haben unter Bedachtnahme auf die für die Schulführung erforderliche Mindestanzahl von 30 Schülern in solcher Zahl und an solchen Orten zu bestehen, daß alle schulpflichtigen Kinder im neunten Jahr ihrer allgemeinen Schulpflicht, soweit sie diese nicht anderweitig erfüllen, bei einem ihnen zumutbaren Schulweg den Polytechnischen Lehrgang besuchen können.
 (2) Öffentliche Polytechnische Lehrgänge können sowohl als selbständige Schulen - bei einer voraussichtlich ständigen Mindestzahl von 90 Schülern - als auch im organisatorischen Zusammenhang mit öffentlichen Volks-, Haupt- oder Sonderschulen bestehen.
 (3) Polytechnische Lehrgänge mit kroatischer oder ungarischer Unterrichtssprache haben an solchen Orten zu bestehen, daß möglichst alle Kinder österreichischer Staatsbürgerschaft, die der kroatischen oder ungarischen Volksgruppe angehören und zum Besuch einer solchen Schule angemeldet werden, diese besuchen können. Voraussetzung für die Errichtung einer solchen Schule ist das Vorhandensein einer für die Schulführung erforderlichen Mindestschülerzahl von angemeldeten Kindern österreichischer Staatsbürgerschaft, die der kroatischen oder ungarischen Volksgruppe angehören, und der gesicherte Bestand dieser Schule.
-(4) An den im Einzugsbereich der in § 32 Abs. 3 genannten Volksschulen liegenden Polytechnischen Lehrgänge sind Abteilungen für den Unterricht in kroatischer oder ungarischer Sprache gemäß § 23 Abs. 2 Z 2 einzurichten. Die hiefür in Betracht kommenden Polytechnischen Lehrgängen und die Volksschulen nach § 32 Abs. 3 erster Satz sind in Anhang D zu diesem Gesetz aufgezählt. Der Anhang D bildet einen Bestandteil dieses Gesetzes.
+(4) An den im Einzugsbereich der in § 32 Abs. 3 genannten Volksschulen liegenden Polytechnischen Lehrgängen sind Abteilungen für den Unterricht in kroatischer oder ungarischer Sprache gemäß § 23 Abs. 2 Z 2 einzurichten. Die hiefür in Betracht kommenden Polytechnischen Lehrgänge und die Volksschulen nach § 32 Abs. 3 erster Satz sind in Anhang D zu diesem Gesetz aufgezählt. Der Anhang D bildet einen Bestandteil dieses Gesetzes.
 (5) Neben den in Abs. 4 genannten Schulen kommen jene Schulen als für die kroatische oder ungarische Volksgruppe in Betracht, bei denen ein nachhaltiger Bedarf zum Gebrauch der kroatischen oder ungarischen Sprache als Unterrichtssprache oder zu deren Erlernen als Pflichtgegenstand besteht. Hiebei genügt ein Bedarf an einer Klasse für Schulen gemäß § 23 Abs. 2 Z 1 und der Bedarf einer Abteilung für Schulen gemäß § 23 Abs. 2 Z 2. Ab neun Anmeldungen darf eine Klasse und ab fünf Anmeldungen eine Abteilung geführt werden.
 
 ## § 36
@@ -406,7 +406,7 @@ Die Errichtung einer öffentlichen Pflichtschule sowie die Bestimmung einer öff
 (2) Die Bestimmungen der §§ 2 Abs. 3, 30 Abs. 1 und 39 Abs. 1, 2 und 4 sowie der §§ 40 bis 46 sind auf solche Schülerheime sinngemäß mit der Maßgabe anzuwenden, daß unter Erhaltung eines Schülerheimes auch die Beistellung der erforderlichen Erzieher zu verstehen ist.
 
 ## § 38
-<!-- {"label":"§ 38","id":"LBG40016069","since":"1995-06-23"} -->
+<!-- {"label":"§ 38","id":"LBG40016082","since":"1996-05-14","amended_by":"LGBl. Nr. 46/1996"} -->
 
 **§ 38**
 **Schulsprengel**
@@ -473,7 +473,7 @@ Die Errichtung einer öffentlichen Pflichtschule sowie die Bestimmung einer öff
 (5) Zu den Schulliegenschaften im Sinne dieses Gesetzes zählen insbesondere der Schulgrund, die Schulgebäude und die zur Schule gehörenden Nebengebäude, einzelne Schulräume, Lehrwerkstätten, Schulbauplätze, Turn- und Spielplätze, Pausenhöfe, Schulgärten, die im Schulgebäude oder in einem zur Schule gehörenden Nebengebäude untergebrachten Wohnungen für den Schulleiter, für die Lehrer und für den Schulwart sowie die öffentlichen Schülerheime.
 
 ## § 42
-<!-- {"label":"§ 42","id":"LBG40016072","since":"1995-06-23"} -->
+<!-- {"label":"§ 42","id":"LBG40016083","since":"1996-05-14","amended_by":"LGBl. Nr. 46/1996"} -->
 
 **§ 42**
 **Schulerhaltungsbeiträge**
@@ -535,23 +535,23 @@ Gegen die Vorschreibung (§ 43 Abs. 1) und Abrechnung (§ 43 Abs. 3) der Schuler
 Wenn ein gesetzlicher Schulerhalter oder eine zur Leistung von Schulerhaltungsbeiträgen verpflichtete Gebietskörperschaft den gesetzlichen Verpflichtungen nicht nachkommt, ist nach den Bestimmungen der Gemeindeordnung sowie des Eisenstädter und Ruster Stadtrechtes vorzugehen.
 
 ## § 47
-<!-- {"label":"§ 47","id":"LBG40016078","since":"1995-06-23"} -->
+<!-- {"label":"§ 47","id":"LBG12006065","since":"1996-05-14","amended_by":"LGBl. Nr. 46/1996"} -->
 
 **§ 47**
 **Auflassung**
-(1) Die Auflassung einer öffentlichen Pflichtschule sowie die Aufhebung der Bestimmung einer öffentlichen Schule als ganztägige Schulform bedarf der Bewilligung der Landesregierung nach Anhörung des Landesschulrates (Kollegium). Im Verfahren zur Aufhebung der Bestimmung einer öffentlichen Schule als ganztägige Schulform sind die betroffenen Erziehungsberechtigten und Lehrer zu hören.
+(1) Die Auflassung einer öffentlichen Pflichtschule sowie die Aufhebung der Bestimmung einer öffentlichen Schule als ganztägige Schulform bedarf der Bewilligung der Landesregierung nach Anhörung des Landesschulrates (Kollegium). Im Verfahren zur Aufhebung der Bestimmung einer öffentlichen Schule als ganztägige Schulform ist überdies das Schulforum (der Schulgemeinschaftsausschuß) zu hören.
 (2) Die Landesregierung kann nach Anhörung des Landesschulrates (Kollegium) die Auflassung einer öffentlichen Pflichtschule sowie die Aufhebung der Bestimmung einer öffentlichen Schule als ganztägige Schulform von Amts wegen anordnen, wenn die Voraussetzungen für deren Bestand nicht mehr gegeben sind. Abs. 1 zweiter Satz ist anzuwenden.
 
 ## § 48
-<!-- {"label":"§ 48","id":"LBG40016073","since":"1995-06-23"} -->
+<!-- {"label":"§ 48","id":"LBG40016084","since":"1996-05-14","amended_by":"LGBl. Nr. 46/1996"} -->
 
 **Abschnitt IV**
 **Unterrichtszeit**
 **A. Unterrichtszeit für Volks -, Haupt-, Sonderschulen und Polytechnische Lehrgänge**
 **§ 48**
 **Schuljahr**
-(1) Das Schuljahr beginnt am ersten Montag im September und dauert bis zum Beginn des nächsten Schuljahres. Es besteht aus dem Unterrichtsjahr und den Hauptferien. Das Unterrichtsjahr besteht aus zwei Semestern und den Semsterferien. Das erste Semester beginnt mit dem Schuljahr und endet mit dem Beginn der Semesterferien. Die Semesterferien dauern eine Woche und beginnen am zweiten Montag im Februar. Das zweite Semester beginnt an dem den jeweiligen Semesterferien folgenden Montag und endet mit Beginn der Hauptferien.
-(2) Die Landesregierung kann aus öffentlichen Interesse durch Verordnung den Anfang der Semesterferien um eine Woche verlegen. Verordnungen zur Verlegung der Semesterferien sind spätestens vor Beginn des Kalenderjahres zu erlassen, das den Semesterferien vorangeht.
+(1) Das Schuljahr beginnt am ersten Montag im September und dauert bis zum Beginn des nächsten Schuljahres. Es besteht aus dem Unterrichtsjahr und den Hauptferien.
+(2) Das Unterrichtsjahr besteht aus zwei Semestern und den Semsterferien. Das erste Semester beginnt mit dem Schuljahr und endet mit dem Beginn der Semesterferien. Die Semesterferien dauern eine Woche und beginnen am zweiten Montag im Februar. Das zweite Semester beginnt an dem den jeweiligen Semesterferien folgenden Montag und endet mit Beginn der Hauptferien.
 (3) Die Hauptferien beginnen an dem Samstag, der frühestens am 28. Juni und spätestens am 4. Juli liegt; sie enden mit dem Beginn des nächsten Schuljahres.
 (4) Alle Tage des Unterrichtsjahres, die nicht nach den folgenden Bestimmungen schulfrei sind, sind Schultage.
 (5) Schulfrei sind die folgenden Tage des Unterrichtsjahres:
@@ -561,9 +561,9 @@ Wenn ein gesetzlicher Schulerhalter oder eine zur Leistung von Schulerhaltungsbe
 - d) die Tage von Montag bis einschließlich Samstag der Semesterferien (Abs. 1 und 2);
 - e) die Tage vom Samstag vor dem Palmsonntag bis einschließlich Dienstag nach Ostern (Osterferien);
 - f) die Tage vom Samstag vor bis einschließlich Dienstag nach Pfingsten (Pfingstferien).
-(6) Aus Anlässen des schulischen oder sonstigen öffentlichen Lebens können in jedem Schuljahr der Schulleiter einen Tag, die Bezirksverwaltungsbehörde einen weiteren Tag und die Landesregierung den den Semesterferien unmittelbar vorangehenden Samstag und in besonderen Fällen bis zu zwei Tage durch Verordnung schulfrei erklären.
+(6) Aus Anlässen des schulischen oder sonstigen öffentlichen Lebens kann das Klassen- oder Schulforum (der Schulgemeinschaftsausschuß) in jedem Unterrichtsjahr bis zu vier Tage und in besonderen Fällen bis zu zwei weitere Tage schulfrei erklären. Bei Privatschulen mit Öffentlichkeitsrecht ist hiebei das Einvernehmen mit dem Schulerhalter herzustellen.
 (7) Bei Unbenützbarkeit des Schulgebäudes, in Katastrophenfällen oder aus sonstigen zwingenden oder aus im öffentlichen Interesse gelegenen Gründen ist die unumgänglich notwendige Zeit bis zu drei Tagen von der Bezirksverwaltungsbehörde und darüber hinaus von der Landesregierung durch Verordnung schulfrei zu erklären. Beträgt die Zahl der schulfrei erklärten Tage mehr als sechs, so hat die Landesregierung die Einbringung der hiedurch entfallenden Schultage durch Verringerung der in den Abs. 3, 5, 6, 8 und 9 vorgesehenen schulfreien Tage - mit Ausnahme der im Abs. 5 lit. a genannten Tage, des 24. und 31. Dezembers und der letzten drei Tage der Karwoche - anzuordnen; die Hauptferien dürfen jedoch zu diesem Zweck um nicht mehr als zwei Wochen verkürzt werden. Ist die Zahl der schulfrei erklärten Tage geringer, so kann die Landesregierung eine derartige Anordnung treffen.
-(8) Für Volksschulen, Sonderschulen – mit Ausnahme jener, welche nach dem Lehrplan der Hauptschule geführt werden – und für Polytechnische Lehrgänge kann der Samstag durch Verordnung der Landesregierung schulfrei erklärt werden, wenn sichergestellt ist, daß dadurch keine Nachteile in pädagogisch-didaktischer, gesundheitlicher und organisatorischer Sicht zu befürchten sind. Die Schulfreierklärung kann für den Bereich des Landes, für einzelne Schulen, Schulstufen oder Klassen erfolgen. Dabei sind die betroffenen Erziehungsberechtigten (§ 60 des Schulunterrichtsgesetzes, BGBl. Nr. 472/1986, in der Fassung des Bundesgesetzes BGBl. Nr. 514/1993) und Lehrer zu hören. Nähere Vorschriften über die Durchführung der Befragung (des Abstimmungsverfahrens) erfolgen durch Verordnung der Landesregierung. In dieser Verordnung ist jedenfalls zu bestimmen, daß die Erziehungsberechtigten vor der Befragung über eine solche Maßnahme und deren Folgen, insbesondere in pädagogisch-didaktischer, gesundheitlicher und organisatorischer Sicht zu informieren sind. .
+(8) Das Klassen- oder Schulforum (der Schulgemeinschaftsausschuß) kann den Samstag für die gesamte Schule, einzelne Schulstufen oder einzelne Klassen schulfrei erklären. Abs. 6 zweiter Satz gilt sinngemäß.
 (9) Aus Gründen der Organisation oder der Schüler- beförderung kann für allgemeinbildende Pflichtschulen ein Tag je Unterrichtswoche durch Verordnung der Landesregierung schulfrei erklärt werden, sofern nicht bereits auf Grund des Abs. 8 eine Schulfreierklärung erfolgt ist. Die Schulfreierklärung kann sich auf einzelne Schulen, Schulstufen oder Klassen erstrecken.
 
 ## § 49
@@ -586,13 +586,13 @@ Wenn ein gesetzlicher Schulerhalter oder eine zur Leistung von Schulerhaltungsbe
 (4) In der Vorschulstufe, in der Grundschule sowie in Sonderschulen, die nicht nach dem Lehrplan der Hauptschule oder des Polytechnischen Lehrganges geführt werden, dürfen Unterrichtseinheiten in Abweichung von Abs. 1 festgesetzt werden, wobei die Gesamtdauer der Unterrichtseinheiten für die einzelnen Unterrichtsgegenstände in einer Woche den im Lehrplan jeweils vorgesehenen Wochenstundenausmaß zu entsprechen hat.
 
 ## § 51
-<!-- {"label":"§ 51","id":"LBG40016079","since":"1995-06-23"} -->
+<!-- {"label":"§ 51","id":"LBG12006066","since":"1996-05-14","amended_by":"LGBl. Nr. 46/1996"} -->
 
 **B. Unterrichtszeit für Berufsschulen**
 **§ 51**
 **Schuljahr**
-(1) Das Schuljahr beginnt am ersten Montag im September und dauert bis zum Beginn des nächsten Schuljahres. Es besteht aus dem Unterrichtsjahr und den Hauptferien. Das Unterrichtsjahr beginnt mit dem Schuljahr und endet mit dem Beginn der Hauptferien. Die Semesterferien dauern eine Woche und beginnen am zweiten Montag im Feber.
-(2) Die Bestimmungen des § 48 Abs. 2 bis 5 sind mit der Maßgabe anzuwenden, daß die Schultage (§ 48 Abs. 4) an den Berufsschulen innerhalb der Lehrgangsdauer liegen.
+(1) Das Schuljahr beginnt am ersten Montag im September und dauert bis zum Beginn des nächsten Schuljahres. Es besteht aus dem Unterrichtsjahr und den Hauptferien. Das Unterrichtsjahr beginnt mit dem Schuljahr und endet mit dem Beginn der Hauptferien. Die Semesterferien dauern eine Woche und beginnen am zweiten Montag im Februar.
+(2) Die Bestimmungen des § 48 Abs. 3 bis 5 sind mit der Maßgabe anzuwenden, daß die Schultage (§ 48 Abs. 4) an den Berufsschulen innerhalb der Lehrgangsdauer liegen.
 (3) Aus Anlässen des schulischen oder sonstigen öffentlichen Lebens kann in jedem Unterrichtsjahr die Landesregierung bis zu zwei Tage, in besonderen Fällen bis zu zwei weitere Tage durch Verordnung schulfrei erklären.
 (4) Die Landesregierung hat die Dauer der Lehrgänge zu bestimmen und diese insoweit zu verlängern, als durch Ferien, allenfalls im Zusammenhang mit anderen schulfreien Tagen, die im Lehrplan vorgesehene Zahl an Unterrichtsstunden für die jeweilige Schulstufe um mehr als ein Zehntel unterschritten würde.
 (5) Bei Unbenützbarkeit des Schulgebäudes, in Katastrophenfällen oder aus sonstigen zwingenden oder aus im öffentlichen Interesse gelegenen Gründen ist die unumgänglich notwendige Zeit von der Landesregierung durch Verordnung schulfrei zu erklären. Beträgt die Zahl der schulfrei erklärten Tage mehr als vier, so hat die Landesregierung die Einbringung der hiedurch entfallenden Schulzeit durch Verringerung der in Abs. 6 und in § 48 Abs. 3 und 5 vorgesehenen schulfreien Tage - mit Ausnahme der in § 48 Abs. 5 lit. a genannten Tage, des 24. und 31. Dezembers und der letzten drei Tage der Karwoche - anzuordnen. Ist die Zahl der schulfrei erklärten Tage geringer, so kann die Landesregierung eine derartige Verordnung erlassen. Die Einbringung ist von der Landesregierung jedenfalls zu verordnen, wenn die im Lehrplan vorgesehene Zahl der Unterrichtsstunden für eine Schulstufe um mehr als ein Zehntel unterschritten werden würde. Durch die Anordnung der Einbringung von Schulzeit dürfen die Hauptferien um nicht mehr als zwei Wochen verkürzt werden.
@@ -649,10 +649,10 @@ Die Landesregierung kann zur Erprobung von Schulzeitregelungen Schulversuche dur
 (2) Mit dem Wirksamwerden dieses Gesetzes treten die Bestimmungen des § 7 Abs. 7 des Burgenländischen Landesschulgesetzes 1937 über die Regelung des Volksschulwesens im Burgenland, LGBl. Nr. 40, und das Gesetz vom 14. Juli 1994 über die äußere Organisation der öffentlichen Pflichtschulen und der öffentlichen Schülerheime (Burgenländisches Pflichtschulgesetz - PflSchG), LGBl. Nr. 53, außer Kraft.
 
 ## Anl. 1
-<!-- {"label":"Anl. 1","id":"LBG12005781","since":"1995-06-23"} -->
+<!-- {"label":"Anl. 1","id":"LBG40016085","since":"1996-05-14","amended_by":"LGBl. Nr. 46/1996"} -->
 
 **Anhang A zum Bgld. Pflichtschulgesetz (§ 32 Abs. 3 erster Satz)**
-Gemeinden (Ortsteile), in denen zweisprachige Volksschulen eingerichtet sind:
+**Gemeinden (Ortsteile), in denen zweisprachige Volksschulen eingerichtet sind:**
 mit kroatischer und deutscher Unterrichtssprache
 - 1. im politischen Bezirk Eisenstadt-Umgebung:
 Hornstein,
@@ -667,6 +667,7 @@ Güttenbach,
 Neuberg im Burgenland,
 Stinatz;
 - 3. im politischen Bezirk Mattersburg:
+Antau,
 Draßburg;
 - 4. im politischen Bezirk Neusiedl am See:
 Neudorf,
@@ -696,7 +697,7 @@ Unterwart
 (im Ortsteil Unterwart).
 
 ## Anl. 2
-<!-- {"label":"Anl. 2","id":"LBG12005782","since":"1995-06-23"} -->
+<!-- {"label":"Anl. 2","id":"LBG40016086","since":"1996-05-14","amended_by":"LGBl. Nr. 46/1996"} -->
 
 **Anhang B zum Bgld. Pflichtschulgesetz (§ 32 Abs. 3 zweiter Satz)**
 Gemeinden (Ortsteile), in denen Volksschulen im Falle ihrer Errichtung zweisprachig einzurichten sind:
@@ -710,7 +711,6 @@ Heiligenbrunn,
 (im Ortsteil Reinersdorf),
 Heugraben;
 - 3. im politischen Bezirk Mattersburg:
-Antau;
 Baumgarten;
 - 4. im politischen Bezirk Oberpullendorf:
 Frankenau-Unterpullendorf
@@ -723,10 +723,99 @@ Deutsch-Schützen-Eisenberg
 Markt Neuhodis
 (im Ortsteil Althodis),
 Schachendorf
-(im Ortsteil Schachendorf und Schandorf),
+(im Ortsteil Schachendorf),
+Schandorf
 Weiden bei Rechnitz
 (in den Ortsteilen Mönchmeierhof, Podgoria, Rumpersdorf und Zuberbach);
 mit ungarischer und deutscher Unterrichtssprache
 im politischen Bezirk Oberpullendorf:
 Oberpullendorf
 (im ehem. Gemeinde- bzw. Ortsteil Mitterpullendorf).
+
+## Anl. 3
+<!-- {"label":"Anl. 3","id":"LBG12005225","since":"1996-05-14","amended_by":"LGBl. Nr. 46/1996"} -->
+
+**Anlage C zum Bgld. Pflichtschul- gesetz (§ 33 Abs. 3)**
+**Hauptschulen im Einzugsbereich zweisprachiger Volksschulen:**
+- 1. in den politischen Bezirken Eisenstadt-Stadt, Rust und Eisenstadt-Umgebung:
+Hauptschule Eisenstadt
+mit den Volksschulen
+Hornstein, Trausdorf an der Wulka und Wulkaprodersdorf,
+Hauptschule Rust
+mit der Volksschule Oslip,
+Hauptschule Neufeld an der Leitha
+mit der Volksschule Steinbrunn,
+Hauptschule Siegendorf
+mit den Volksschulen
+Klingenbach und Siegendorf;
+- 2. im politischen Bezirk Güssing:
+Hauptschule Sankt Michael im Burgenland
+mit den Volksschulen
+Güttenbach und Neuberg im Burgenland,
+Hauptschule Stegersbach
+mit der Volksschule Stinatz;
+- 3. im politischen Bezirk Mattersburg:
+Hauptschule Schattendorf
+mit der Volksschule Draßburg,
+Hauptschule Mattersburg
+mit der Volksschule Antau;
+- 4. im politischen Bezirk Neusiedl am See:
+Hauptschule Kittsee
+mit der Volksschule Pama,
+Hauptschule Neusiedl am See
+mit den Volksschulen
+Neudorf und Parndorf;
+- 5. im politischen Bezirk Oberpullendorf:
+Hauptschule Großwarasdorf
+mit den Volksschulen
+Großwarasdorf, Kleinwarasdorf, Nebersdorf, Nikitsch, Kroatisch Geresdorf
+und Kroatisch Minihof,
+Hauptschule Oberpullendorf
+mit den Volksschulen
+Frankenau, Kleinmutschen und Unterpullendorf,
+Hauptschule Stoob
+mit den Volksschulen
+Kaisersdorf und Weingraben;
+- 6. im politischen Bezirk Oberwart:
+Hauptschule Oberwart
+mit den Volksschulen Siget in der Wart, Spitzzicken und Unterwart,
+Hauptschule Rechnitz
+mit den Volksschulen Dürnbach und Weiden bei Rechnitz.
+
+## Anl. 4
+<!-- {"label":"Anl. 4","id":"LBG40016087","since":"1996-05-14","amended_by":"LGBl. Nr. 46/1996"} -->
+
+**Anhang D zum Bgld. Pflichtschul- gesetz (§ 35 Abs. 4)**
+**Polytechnische Lehrgänge im Einzugsgebiet zweisprachiger Volksschulen:**
+- 1. in den politischen Bezirken Eisenstadt-Stadt, Rust und Eisenstadt-Umgebung:
+Polytechnischer Lehrgang Eisenstadt
+mit den Volksschulen
+Hornstein, Klingenbach, Siegendorf, Steinbrunn, Trausdorf an der Wulka
+und Wulkaprodersdorf,
+Polytechnischer Lehrgang Rust
+mit der Volksschule Oslip;
+- 2. im politischen Bezirk Güssing:
+Polytechnischer Lehrgang Güssing
+mit den Volksschulen
+Güttenbach und Neuberg im Burgenland,
+Polytechnischer Lehrgang Stegersbach
+mit der Volksschule Stinatz;
+- 3. im politischen Bezirk Mattersburg:
+Polytechnischer Lehrgang Mattersburg
+mit den Volksschulen Antau und Draßburg;
+- 4. im politischen Bezirk Neusiedl am See:
+Polytechnischer Lehrgang Neusiedl am See
+mit den Volksschulen
+Neudorf, Pama und Parndorf;
+- 5. im politischen Bezirk Oberpullendorf:
+Polytechnischer Lehrgang Großwarasdorf
+mit den Volksschulen
+Großwarasdorf, Kleinwarasdorf, Nebersdorf, Nikitsch, Kroatisch Geresdorf
+und Kroatisch Minihof,
+Polytechnischer Lehrgang Oberpullendorf
+mit den Volksschulen
+Frankenau, Kleinmutschen, Unterpullendorf, Kaisersdorf und Weingraben;
+- 6. im politischen Bezirk Oberwart:
+Polytechnischer Lehrgang Oberwart
+mit den Volksschulen Dürnbach, Siget in der Wart, Spitzzicken, Unterwart und
+Weiden bei Rechnitz.
