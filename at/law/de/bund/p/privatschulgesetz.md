@@ -1,0 +1,203 @@
+---
+title: "Privatschulgesetz"
+short: "Privatschulgesetz"
+type: "bundesgesetze"
+first_published: "BGBl. Nr. 244/1962"
+source_id: "10009266"
+country: "at"
+level: "bund"
+language: "de"
+language_status: "official"
+---
+
+# Privatschulgesetz
+
+## § 1
+<!-- {"label":"§ 1","id":"NOR12118581","since":"1962-11-01"} -->
+
+**§ 1. Geltungsbereich.**
+Dieses Bundesgesetz regelt die Errichtung und Führung von Privatschulen – mit Ausnahme der land- und forstwirtschaftlichen Schulen – sowie die Verleihung des Öffentlichkeitsrechtes und die Gewährung von Subventionen an solche Privatschulen.
+
+## § 3
+<!-- {"label":"§ 3","id":"NOR12118584","since":"1962-11-01"} -->
+
+**ABSCHNITT I.**
+**Errichtung und Führung von Privatschulen.**
+**§ 3. Voraussetzungen für die Errichtung.**
+(1) Die Errichtung von Privatschulen ist im Sinne des Artikels 17 Abs. 2 des Staatsgrundgesetzes vom 21. Dezember 1867, RGBl. Nr. 142, über die allgemeinen Rechte der Staatsbürger, und – soweit es sich um Schulen von gesetzlich anerkannten Kirchen oder Religionsgesellschaften handelt – auch im Sinne des § 4 des Gesetzes vom 25. Mai 1868, RGBl. Nr. 48, wodurch grundsätzliche Bestimmungen über das Verhältnis der Schule zur Kirche erlassen werden, bei Erfüllung der in diesem Bundesgesetz enthaltenen näheren Vorschriften gewährleistet.
+(2) Die Errichtung von Privatschulen setzt voraus, daß die Bedingungen hinsichtlich des Schulerhalters (§ 4), der Leiter und Lehrer (§ 5) und der Schulräume und Lehrmittel (§ 6) erfüllt werden.
+
+## § 6
+<!-- {"label":"§ 6","id":"NOR12118587","since":"1962-11-01"} -->
+
+**§ 6. Schulräume und Lehrmittel.**
+Der Schulerhalter hat nachzuweisen, daß er über Schulräume verfügt, die baulich und einrichtungsmäßig dem Zweck und der Organisation der Privatschule sowie den Grundsätzen der Pädagogik und der Schulhygiene entsprechen. Ferner hat er nachzuweisen, daß die Privatschule die zur Durchführung des Lehrplanes notwendigen Lehrmittel und sonstigen Ausstattungen und Einrichtungen aufweist.
+
+## § 7
+<!-- {"label":"§ 7","id":"NOR12118588","since":"1962-11-01"} -->
+
+**§ 7. Anzeige und Untersagung der Errichtung.**
+(1) Die Errichtung einer Privatschule ist der zuständigen Schulbehörde mindestens drei Monate vor der beabsichtigten Eröffnung der Schule unter Nachweis der Erfüllung der Bestimmungen des § 4 Abs. 1 oder 2, des § 5 Abs. 1 oder 2 und 4 (unbeschadet der Bestimmung des § 5 Abs. 5) sowie des § 6 anzuzeigen.
+(2) Die zuständige Schulbehörde hat die Errichtung der Schule binnen zwei Monaten ab dem Zeitpunkt der Einbringung der Anzeige zu untersagen, wenn die im Abs. 1 angeführten Bestimmungen nicht erfüllt sind. Wird die Errichtung der Schule innerhalb dieser Frist nicht untersagt, so kann sie eröffnet werden.
+
+## § 8
+<!-- {"label":"§ 8","id":"NOR12118589","since":"1962-11-01"} -->
+
+**§ 8. Erlöschen und Entzug des Rechtes zur Schulführung.**
+(1) Das Recht zur Führung einer Schule erlischt
+- a) mit der Auflassung der Schule durch den Schulerhalter,
+- b) mit dem Wegfall einer der im § 4 Abs. 1 oder 2 genannten Bedingungen,
+- c) nach Ablauf eines Jahres, in dem die Schule nicht geführt wurde,
+- d) mit der Überlassung des Schulvermögens an eine andere Person in der Absicht, die Schulerhalterschaft aufzugeben, oder
+- e) mit dem Tode des Schulerhalters (bei juristischen Personen mit deren Auflösung); die Verlassenschaft beziehungsweise die Erben des Schulerhalters können die Schule jedoch bis zum Ende des laufenden Schuljahres weiterführen, wobei sie die Rechte und Pflichten des Schulerhalters übernehmen; sie haben die Weiterführung der Schule der zuständigen Schulbehörde anzuzeigen.
+(2) Werden nach der Eröffnung der Schule die im § 5 Abs. 1, 2 oder 4 (unter allfälliger Bedachtnahme auf § 5 Abs. 5) oder im § 6 genannten Bedingungen nicht mehr erfüllt, so hat die zuständige Schulbehörde dem Schulerhalter eine angemessene Frist zur Beseitigung der Mängel zu setzen. Werden die Mängel innerhalb dieser Frist nicht behoben, so hat die Schulbehörde die weitere Führung der Schule zu untersagen.
+(3) Wenn für die Gesundheit oder Sittlichkeit der Schüler Gefahr im Verzug ist, hat die zuständige Schulbehörde die weitere Führung der Schule ohne Setzung einer Frist zu untersagen.
+
+## § 9
+<!-- {"label":"§ 9","id":"NOR12118590","since":"1962-11-01"} -->
+
+**§ 9. Bezeichnung von Privatschulen.**
+Jede Privatschule hat eine Bezeichnung zu führen, aus der ihr Schulerhalter erkennbar ist und die, auch wenn die Schule das Öffentlichkeitsrecht (Abschnitt III) besitzt, jede Möglichkeit einer Verwechslung mit einer öffentlichen Schule ausschließt. Wenn nicht eine Bewilligung zur Führung einer gesetzlich geregelten Schulartbezeichnung nach Abschnitt II erteilt worden ist, muß ferner jede Verwechslungsmöglichkeit mit einer solchen Bezeichnung ausgeschlossen sein.
+
+## § 10
+<!-- {"label":"§ 10","id":"NOR12118591","since":"1962-11-01"} -->
+
+**§ 10. Schülerheime.**
+(1) Die Errichtung privater Heime, in die Schüler öffentlicher oder privater Schulen zum Zwecke des Schulbesuches oder zur Überwachung ihrer Lerntätigkeit aufgenommen werden (Schülerheime), bedarf keiner Anzeige.
+(2) Die zuständige Schulbehörde hat die Führung eines Schülerheimes zu untersagen, wenn trotz Aufforderung zur Abstellung von Mängeln innerhalb einer angemessenen Frist weiterhin Umstände vorliegen, durch die für die Gesundheit, die Sittlichkeit oder die staatsbürgerliche Gesinnung der Schüler Gefahr besteht. Diese Untersagung gilt für die Dauer des Vorliegens der festgestellten Mängel.
+
+## § 11
+<!-- {"label":"§ 11","id":"NOR12118592","since":"1962-11-01"} -->
+
+**ABSCHNITT II.**
+**Führung einer gesetzlich geregelten Schulartbezeichnung.**
+**§ 11. Bewilligungspflicht.**
+(1) Die Führung einer gesetzlich geregelten Schulartbezeichnung durch Privatschulen ist nur mit Bewilligung der zuständigen Schulbehörde zulässig.
+(2) Die Bewilligung ist auf Ansuchen des Schulerhalters zu erteilen, wenn
+- a) die Organisation einschließlich des Lehrplanes und die Ausstattung der Privatschule im wesentlichen mit gleichartigen öffentlichen Schulen übereinstimmt und an der Schule nur schulbehördlich approbierte Lehrbücher, soweit eine solche Approbation vorgesehen ist, verwendet werden,
+- b) der Leiter und die Lehrer die Lehrbefähigung für die betreffende Schulart besitzen, wobei jedoch die zuständige Schulbehörde vom Nachweis der Lehrbefähigung für Lehrer absehen kann, wenn Mangel an entsprechend lehrbefähigten Lehrern besteht und ein sonstiger ausreichender Befähigungsnachweis erbracht wird, und
+- c) glaubhaft gemacht wird, daß die Führung der Privatschule für mehrere Jahre mit einem hohen Grad der Wahrscheinlichkeit sichergestellt ist.
+(3) Bei Gebietskörperschaften, gesetzlich anerkannten Kirchen und Religionsgesellschaften und sonstigen Körperschaften des öffentlichen Rechts wird die Erfüllung der Voraussetzungen des Abs. 2 lit. c von Gesetzes wegen angenommen.
+(4) Um die Bewilligung zur Führung einer gesetzlich geregelten Schulartbezeichnung kann gleichzeitig mit der Anzeige der Errichtung der Privatschule (§ 7) angesucht werden.
+
+## § 12
+<!-- {"label":"§ 12","id":"NOR12118593","since":"1962-11-01"} -->
+
+**§ 12. Widerruf der Bewilligung.**
+Werden die im § 11 Abs. 2 genannten Voraussetzungen nicht mehr voll erfüllt, so hat die zuständige Schulbehörde dem Schulerhalter eine angemessene Frist zur Beseitigung der Mängel zu setzen. Werden die Mängel innerhalb dieser Frist nicht behoben, so hat die Schulbehörde die Bewilligung zur Führung einer gesetzlich geregelten Schulartbezeichnung zu widerrufen, sofern nicht § 8 anzuwenden ist.
+
+## § 13
+<!-- {"label":"§ 13","id":"NOR12118594","since":"1962-11-01"} -->
+
+**ABSCHNITT III.**
+**Öffentlichkeitsrecht.**
+**§ 13. Rechtswirkungen des Öffentlichkeitsrechtes.**
+(1) Durch die Verleihung des Öffentlichkeitsrechtes wird einer Privatschule das Recht übertragen, Zeugnisse über den Erfolg des Schulbesuches auszustellen, die mit der Beweiskraft öffentlicher Urkunden und mit den gleichen Rechtswirkungen ausgestattet sind wie Zeugnisse gleichartiger öffentlicher Schulen.
+(2) Mit dem Öffentlichkeitsrecht sind weiters folgende Rechtswirkungen verbunden:
+- a) an der Schule können die für die betreffende Schulart vorgesehenen Prüfungen abgehalten werden;
+- b) der Schule können Lehramtsanwärter, die sich damit einverstanden erklären, zur Einführung in die Praxis des Lehramtes mit Zustimmung des Schulerhalters zugewiesen werden;
+- c) auf die Schule finden die für die entsprechenden öffentlichen Schulen geltenden schulrechtlichen Vorschriften Anwendung, soweit gesetzlich nicht anderes bestimmt ist und soweit sie nicht die Errichtung, Erhaltung und Auflassung, die Sprengel und das Schulgeld betreffen. Bei der Anwendung von landesgesetzlichen Vorschriften betreffend die äußere Organisation der öffentlichen Pflichtschulen treten an die Stelle der dort vorgesehenen Behördenzuständigkeiten jene des § 23.
+
+## § 15
+<!-- {"label":"§ 15","id":"NOR12118596","since":"1962-11-01"} -->
+
+**§ 15. Dauer der Verleihung.**
+Das Öffentlichkeitsrecht darf an Privatschulen vor ihrem lehrplanmäßig vollen Ausbau jeweils nur für die bestehenden Klassen (Jahresstufen) und jeweils nur für ein Schuljahr verliehen werden. Nach Erreichung des lehrplanmäßig vollen Ausbaues kann das Öffentlichkeitsrecht nach Maßgabe der Unterrichtserfolge auch auf mehrere Schuljahre verliehen werden. Wenn Gewähr für eine fortdauernde Erfüllung der gesetzlichen Bedingungen besteht, ist das Öffentlichkeitsrecht nach Erreichung des lehrplanmäßig vollen Ausbaues der Schule auf die Dauer der Erfüllung der gesetzlichen Bedingungen zu verleihen.
+
+## § 16
+<!-- {"label":"§ 16","id":"NOR12118597","since":"1962-11-01"} -->
+
+**§ 16. Entzug und Erlöschen des Öffentlichkeitsrechtes.**
+(1) Wenn die im § 14 genannten Voraussetzungen während der Dauer des Öffentlichkeitsrechtes nicht mehr voll erfüllt werden, ist dem Schulerhalter unter Androhung des Entzuges beziehungsweise der Nichtweiterverleihung des Öffentlichkeitsrechtes eine Frist bis längstens zum Ende des darauffolgenden Schuljahres zur Behebung der Mängel zu setzen. Werden die Mängel innerhalb der gesetzten Frist nicht behoben, so ist das Öffentlichkeitsrecht zu entziehen beziehungsweise nicht weiterzuverleihen.
+(2) Mit der Auflassung einer Privatschule erlischt das ihr verliehene Öffentlichkeitsrecht. In diesem Falle sind die an der Schule geführten Amtsschriften und Kataloge der zuständigen Schulbehörde zur Aufbewahrung zu übergeben.
+
+## § 17
+<!-- {"label":"§ 17","id":"NOR12118598","since":"1962-11-01"} -->
+
+**ABSCHNITT IV.**
+**Subventionierung von Privatschulen.**
+**A. Subventionierung konfessioneller Privatschulen.**
+**§ 17. Anspruchsberechtigung.**
+(1) Den gesetzlich anerkannten Kirchen und Religionsgesellschaften sind für die mit dem Öffentlichkeitsrecht ausgestatteten konfessionellen Privatschulen nach Maßgabe der folgenden Bestimmungen Subventionen zum Personalaufwand zu gewähren.
+(2) Unter konfessionellen Privatschulen sind die von den gesetzlich anerkannten Kirchen und Religionsgesellschaften und von ihren Einrichtungen erhaltenen Schulen sowie jene von Vereinen, Stiftungen und Fonds erhaltenen Schulen zu verstehen, die von der zuständigen kirchlichen (religionsgesellschaftlichen) Oberbehörde als konfessionelle Schulen anerkannt werden.
+
+## § 20
+<!-- {"label":"§ 20","id":"NOR12118601","since":"1962-11-01"} -->
+
+**§ 20. Grenzen der Zuweisung lebender Subventionen.**
+(1) Den unter § 17 fallenden Schulen dürfen nur solche Lehrer als lebende Subventionen zugewiesen werden, die sich damit einverstanden erklären und deren Zuweisung an die betreffende Schule die zuständige kirchliche (religionsgesellschaftliche) Oberbehörde beantragt oder gegen deren Zuweisung sie keinen Einwand erhebt.
+(2) Die Zuweisung ist aufzuheben, wenn der Lehrer dies beantragt oder wenn die zuständige kirchliche (religionsgesellschaftliche) Oberbehörde die weitere Verwendung des Lehrers an der betreffenden Schule aus religiösen Gründen für untragbar erklärt und aus diesem Grunde die Aufhebung der Zuweisung bei der zuständigen Dienstbehörde beantragt.
+
+## § 21
+<!-- {"label":"§ 21","id":"NOR12118602","since":"1962-11-01"} -->
+
+**B. Subventionierung sonstiger Privatschulen.**
+**§ 21. Voraussetzungen.**
+(1) Für Privatschulen mit Öffentlichkeitsrecht, die nicht unter § 17 fallen, kann der Bund nach Maßgabe der auf Grund des jeweiligen Bundesfinanzgesetzes zur Verfügung stehenden Mittel Subventionen zum Personalaufwand gewähren, wenn
+- a) die Schule einem Bedarf der Bevölkerung entspricht,
+- b) mit der Führung der Schule nicht die Erzielung eines Gewinnes bezweckt wird,
+- c) für die Aufnahme der Schüler nur die für öffentliche Schulen geltenden Aufnahmsbedingungen maßgebend sind und
+- d) die Schülerzahl in den einzelnen Klassen nicht unter den an öffentlichen Schulen gleicher Art und gleicher örtlicher Lage üblichen Klassenschülerzahlen liegt.
+(2) Ein Bedarf im Sinne des Abs. 1 lit. a ist bei privaten Volks- und Hauptschulen jedenfalls nicht gegeben, wenn dadurch die Organisationshöhe einer öffentlichen Volks- oder Hauptschule, in deren Sprengel die Privatschule liegt, gemindert wird.
+(3) Die Art der Subventionierung für die im Abs. 1 genannten Schulen richtet sich nach § 19 Abs. 1. Vor Zuweisung eines Lehrers als lebende Subvention ist der Schulerhalter zu hören.
+
+## § 22
+<!-- {"label":"§ 22","id":"NOR12118603","since":"1962-11-01"} -->
+
+**ABSCHNITT V.**
+**Gemeinsame Bestimmungen.**
+**§ 22. Aufsicht über die Privatschulen.**
+(1) Die Aufsicht über die Privatschulen erstreckt sich auf die Überwachung der Erfüllung der Bestimmungen des Abschnittes I, bei Privatschulen, die zur Führung einer gesetzlich geregelten Schulartbezeichnung berechtigt sind, auch auf die Überwachung der Erfüllung der Bestimmungen des Abschnittes II und bei Privatschulen mit Öffentlichkeitsrecht überdies auf die Überwachung der Erfüllung der Bestimmungen des Abschnittes III.
+(2) Die Aufsicht über private Schülerheime erstreckt sich auf die im § 10 Abs. 2 vorgesehenen Maßnahmen.
+
+## § 24
+<!-- {"label":"§ 24","id":"NOR12118605","since":"1962-11-01"} -->
+
+§ 24. Strafbestimmungen.
+Wer entgegen den Bestimmungen dieses Bundesgesetzes
+- a) eine Privatschule ohne Anzeige oder nach Untersagung der Errichtung eröffnet; oder nach Entzug oder Erlöschen des Rechtes zur Führung einer Privatschule diese weiterführt;
+- b) für eine Privatschule eine Bezeichnung führt, die mit der Bezeichnung einer öffentlichen Schule verwechslungsfähig ähnlich ist; oder für eine Privatschule ohne Öffentlichkeitsrecht den Anschein erweckt, als ob sie das Öffentlichkeitsrecht besitze; oder ohne Bewilligung eine gesetzlich geregelte Schulartbezeichnung oder eine mit dieser verwechslungsfähig ähnliche Bezeichnung führt;
+- c) Zeugnisse ausstellt, die mit den Zeugnissen einer öffentlichen oder mit dem Öffentlichkeitsrecht ausgestatteten Schule gleich oder verwechslungsfähig ähnlich sind, ohne daß die Schule das Öffentlichkeitsrecht besitzt;
+- d) einen Leiter oder Lehrer nach der Untersagung dessen Verwendung weiter in dieser Eigenschaft an der Schule beschäftigt;
+- e) den Organen der zuständigen Schulbehörden den Zutritt zu den Schulliegenschaften, die Beobachtung des Unterrichtes und die Einsicht in die Schulakten ungerechtfertigterweise verweigert oder die nach den Bestimmungen dieses Bundesgesetzes zu erstattenden Anzeigen oder Auskünfte unterläßt;
+- f) ein privates Schülerheim nach Untersagung der Führung trotz weiteren Vorliegens der beanständeten Mängel weiterführt,
+begeht, wenn die Tat nicht nach anderen gesetzlichen Vorschriften strenger zu bestrafen ist, eine Verwaltungsübertretung und ist von der Bezirksverwaltungsbehörde mit einer Geldstrafe bis zu 30.000 S, im Falle der Uneinbringlichkeit mit Arrest bis zu vier Wochen zu bestrafen.
+
+## § 25
+<!-- {"label":"§ 25","id":"NOR12118606","since":"1962-11-01"} -->
+
+**Übergangsbestimmungen.**
+**§ 25.**
+Im Zeitpunkte des Inkrafttretens dieses Bundesgesetzes bestehende Privatschulen, deren Errichtung vor dem Inkrafttreten dieses Bundesgesetzes von der zuständigen Schulbehörde zur Kenntnis genommen oder genehmigt worden ist, gelten als im Sinne dieses Bundesgesetzes errichtet. Ebenso bleiben die vor dem Inkrafttreten dieses Bundesgesetzes ausgesprochenen Verleihungen des Öffentlichkeitsrechtes aufrecht. Im übrigen finden auf diese Schulen und Schülerheime die Bestimmungen dieses Bundesgesetzes Anwendung.
+
+## § 26
+<!-- {"label":"§ 26","id":"NOR12118607","since":"1962-11-01"} -->
+
+**§ 26.**
+(1) Folgende Schulen sind abweichend von den Bestimmungen des § 9 berechtigt, weiterhin ihre nachstehend angeführte Bezeichnung zu führen:
+- a) Öffentliches Schottengymnasium der Benediktiner in Wien,
+- b) Öffentliches Stiftsgymnasium der Benediktiner in Melk,
+- c) Öffentliches Stiftsgymnasium der Benediktiner in Seitenstetten,
+- d) Öffentliches Stiftsgymnasium der Benediktiner in Kremsmünster,
+- e) Öffentliches Stiftsgymnasium der Benediktiner in St. Paul im Lavanttal,
+- f) Öffentliches Gymnasium der Franziskaner in Solbad Hall/Tirol,
+- g) Öffentliches Gymnasium der Stiftung „Theresianische Akademie“ in Wien.
+(2) Die im Abs. 1 genannten Schulen gelten als mit dem Öffentlichkeitsrecht im Sinne dieses Bundesgesetzes ausgestattet.
+
+## § 27
+<!-- {"label":"§ 27","id":"NOR12118608","since":"1962-11-01"} -->
+
+**§ 27.**
+(1) Bereits vor Inkrafttreten dieses Bundesgesetzes vom Bund an Privatschulen gewährte Subventionen zum Personalaufwand, die in diesem Zeitpunkt noch aufrecht sind, sowie im Zeitpunkt des Inkrafttretens dieses Bundesgesetzes bestehende Verträge über die Subventionierung von Privatschulen werden durch dieses Bundesgesetz nicht berührt. Diese Subventionen sind jedoch auf Subventionen nach diesem Bundesgesetz anzurechnen.
+(2) Für das Öffentliche Gymnasium der Stiftung „Theresianische Akademie“ in Wien hat der Bund als Subvention weiterhin den gesamten Personalaufwand für Lehrer einschließlich des Direktors durch Zuweisung von Bundeslehrern oder Bundesvertragslehrern an diese Schule unter Bedachtnahme auf die Bestimmung des § 21 Abs. 3 zweiter Satz zu gewähren.
+
+## § 28
+<!-- {"label":"§ 28","id":"NOR12118609","since":"1962-11-01"} -->
+
+**Schlußbestimmungen.**
+**§ 28.**
+(1) Mit dem Wirksamwerden dieses Bundesgesetzes treten alle das Privatschulwesen (§ 1) regelnden Vorschriften außer Kraft.
+(2) Im Sinne des Abs. 1 treten insbesondere folgende Vorschriften außer Kraft:
+- a) das Provisorische Gesetz über den Privatunterricht vom 27. Juni 1850, RGBl. Nr. 309,
+- b) die §§ 68 bis 73 des Gesetzes vom 14. Mai 1869, RGBl. Nr. 62 (Reichsvolksschulgesetz), und
+- c) die §§ 187 bis 203 der Verordnung des Ministeriums für Kultus und Unterricht vom 29. September 1905, RGBl. Nr. 159 (Schul- und Unterrichtsordnung für allgemeine Volksschulen und für Bürgerschulen).
