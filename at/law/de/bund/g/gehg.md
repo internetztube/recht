@@ -199,7 +199,7 @@ L 3, E 1, E 2a, E 2b, E 2c, W 1 bis W 3, M BO 1, M BO 2,
 M BUO 1, M B UO 2, M ZO 1, M ZO 2, M ZUO 1, M ZUO 2, M ZCh,
 H 2, PT 1 bis PT 9 und K 1 bis K 6;
 - 2. Verwendungsgruppen L 2a;
-- 3. Verwendungsgruppen A, L PA, L 1 und H 1, Richteramtsanwärter, Richter und Staatsanwälte und Universitäts(Hochschul)assistenten.
+- 3. Verwendungsgruppen A, L PA, L 1 und H 1, Richteramtsanwärter, Richter und Staatsanwälte, Universitäts(Hochschul)dozenten und Universitäts(Hochschul)assistenten.
 (3) Wird ein Beamter aus einer Besoldungs- oder Verwendungsgruppe in eine gleichwertige oder höhere Besoldungs- oder Verwendungsgruppe derselben Ziffer des Abs. 2 überstellt,so gebührt ihm die besoldungsrechtliche Stellung, die sich auf Grund der Vorrückung oder Zeitvorrückung ergeben würde, wenn er die in der Besoldungs- oder Verwendungsgruppe anrechenbare Gesamtdienstzeit als Beamter der neuen Besoldungs- oder Verwendungsgruppe zurückgelegt hätte.
 (4) Wird ein Beamter aus einer Verwendungsgruppe in eine höhere Besoldungs- oder Verwendungsgruppe einer anderen Ziffer des Abs. 2 überstellt, so gebührt ihm die besoldungsrechtliche Stellung, die sich auf Grund der Vorrückung oder Zeitvorrückung ergeben würde, wenn er die in der bisherigen Verwendungsgruppe anrechenbare Gesamtdienstzeit in dem Ausmaß in der neuen Besoldungs- oder Verwendungsgruppe zurückgelegt hätte, um das diese Zeit die in der folgenden Tabelle angeführten Zeiträume übersteigt:
 ------------------+-----------------------------------+--------------
@@ -1326,26 +1326,24 @@ Kollegiengeldabgeltung an Universitäten
 ## § 51a
 <!-- {"label":"§ 51a","id":"NOR12114569","since":"1997-10-01","amended_by":"BGBl. I Nr. 123/1998"} -->
 
-Kollegiengeldabgeltung an Kunsthochschulen und an der Akademie
-der bildenden Künste
-§ 51a. (1) Die Bestimmungen des § 51 sind auf ordentliche Hochschulprofessoren, die mit der Leitung einer Lehrkanzel an Kunsthochschulen oder mit der Leitung eines Institutes an der Akademie der bildenden Künste betraut sind, sowie auf Hochschulassistenten an den genannten Studieneinrichtungen anzuwenden.
-(2) § 51 ist auf ordentliche Hochschulprofessoren, die mit der Leitung einer Meisterklasse oder einer Klasse künstlerischer Ausbildung an Kunsthochschulen oder mit der Leitung einer Meisterschule an der Akademie der bildenden Künste betraut sind, sowie auf Hochschulassistenten an den genannten Studieneinrichtungen mit folgender Maßgabe anzuwenden:
+Kollegiengeldabgeltung an Kunsthochschulen und an der
+Akademie der bildenden Künste
+§ 51a. (1) § 51 ist auf Ordentliche Hochschulprofessoren, die mit der Leitung einer Lehrkanzel an Kunsthochschulen oder mit der Leitung eines Institutes an der Akademie der bildenden Künste betraut sind, sowie auf Hochschuldozenten an den genannten Studieneinrichtungen anzuwenden.
+(2) § 51 in der bis zum Ablauf des 30. September 1997 geltenden Fassung ist auf Ordentliche Hochschulprofessoren, die mit der Leitung einer Meisterklasse oder einer Klasse künstlerischer Ausbildung an Kunsthochschulen oder mit der Leitung einer Meisterschule an der Akademie der bildenden Künste betraut sind, sowie auf Hochschuldozenten und Hochschulassistenten an den genannten Studieneinrichtungen mit folgender Maßgabe anzuwenden:
 1. An die Stelle der im § 51 Abs. 2 lit. a bis d angeführten
 Voraussetzungen tritt
----------+------------------------------------------------
-in I die Erteilung des Einzelunterrichtes an ...
-lit. I Hörer
----------+------------------------------------------------
-a I 10
-b I 12
-c I 15
-d I 20
-- 2. Einem Hochschulassistenten, der an einer Meisterschule, einer Meisterklasse oder an einer Klasse künstlerischer Ausbildung ohne remunerierten Lehrauftrag in der Lehre verantwortlich mitarbeitet, gebührt eine Kollegiengeldabgeltung im Ausmaß von 50 vH der Kollegiengeldabgeltung, die der Leiter der genannten Studieneinrichtung ohne Mitarbeit des Hochschulassistenten erhalten hätte.
-- 3. Bei verantwortlicher Mitarbeit eines Hochschulassistenten im Sinne der Z 2 vermindert sich die Kollegiengeldabgeltung des Leiters der genannten Studieneinrichtung um 50 vH.
-- 4. Die Verminderung gemäß § 51 Abs. 5 beträgt für jeden auf 10 fehlenden Hörer 15 vH des Grundbetrages.
-- 5. Bei Anwendung des § 51 Abs. 9 sind Kunsthochschulen und die Akademie der bildenden Künste wie Hochschulen ohne Fakultätsgliederung zu behandeln; den im § 51 Abs. 9 angeführten 10 Wochenstunden entspricht an den Klassen künstlerischer Ausbildung, Meisterklassen und Meisterschulen die unter Z 1 lit. d angeführte Zahl von Hörern. Für Lehrveranstaltungen, die von ordentlichen Hochschulprofessoren außerhalb ihres Nominalfaches abgehalten werden, sind Lehraufträge (§ 22 AOG, BGBl. Nr. 25/1988 und und § 9 Abs. 1 Z 4 des Kunsthochschul-Organisationsgesetzes, BGBl. Nr. 54/1970) zu erteilen. Diese Lehrveranstaltungen sind bei der Berechnung der Kollegiengeldabgeltung nicht zu berücksichtigen.
-- 6. Wird im Rahmen einer ergänzenden Lehrveranstaltung Ensembleunterricht erteilt, so ist für die Berechnung der Kollegiengeldabgeltung die Zahl der hiefür notwendigen Wochenstunden maßgebend.
-(3) Bei Hochschulprofessoren, bei denen sowohl die Voraussetzungen des Abs. 1 als auch des Abs. 2 zutreffen, ist die Kollegiengeldabgeltung für beide Tätigkeiten gesondert zu ermitteln und zusammenzuzählen; hiedurch darf der Höchstbetrag nicht überschritten werden.
+---------------------------------------------------------------
+in lit. Die Erteilung des Einzelunterrichtes an ... Hörer
+---------------------------------------------------------------
+a 10
+b 12
+c 15
+d 20
+- 2. Bei Mitwirkung eines Hochschulassistenten (§ 52 Abs. 1) vermindert sich die Kollegiengeldabgeltung des Leiters der genannten Studieneinrichtung um 50%.
+- 3. Die Verminderung gemäß § 51 Abs. 5 beträgt für jeden auf zehn fehlenden Hörer 15% des Grundbetrages.
+- 4. Bei Anwendung des § 51 Abs. 9 sind Kunsthochschulen und die Akademie der bildenden Künste in Wien wie Hochschulen ohne Fakultätsgliederung zu behandeln; den im § 51 Abs. 9 angeführten zehn Semesterstunden entspricht an den Klassen künstlerischer Ausbildung, Meisterklassen und Meisterschulen die unter Z 1 lit. d angeführte Zahl von Hörern. Für Lehrveranstaltungen, die von Ordentlichen Hochschulprofessoren außerhalb ihres Nominalfaches abgehalten werden, sind Lehraufträge (§ 22 AOG, BGBl. Nr. 25/1988, und § 9 Abs. 1 Z 4 des Kunsthochschul-Organisationsgesetzes, BGBl. Nr. 54/1970) zu erteilen. Diese Lehrveranstaltungen sind bei der Berechnung der Kollegiengeldabgeltung nicht zu berücksichtigen.
+- 5. Wird im Rahmen einer ergänzenden Lehrveranstaltung Ensembleunterricht erteilt, so ist für die Berechnung der Kollegiengeldabgeltung die Zahl der hiefür notwendigen Semesterstunden maßgebend.
+(3) Bei Hochschulprofessoren, bei denen sowohl die Voraussetzungen des Abs. 1 als auch des Abs. 2 zutreffen, ist die Kollegiengeldabgeltung für beide Tätigkeiten gesondert zu ermitteln und zusammenzuzählen; hiedurch darf der Betrag von 60 741 S nicht überschritten werden.
 
 ## § 51b
 <!-- {"label":"§ 51b","id":"NOR12098083","since":"1977-06-18","amended_by":"BGBl. Nr. 318/1977"} -->
@@ -1393,15 +1391,15 @@ für den Dekan 70 000 60 000 45 000 30 000
 ## § 52
 <!-- {"label":"§ 52","id":"NOR12114570","since":"1997-10-01","amended_by":"BGBl. I Nr. 123/1998"} -->
 
-Besoldungsrechtliche Begünstigungen für ordentliche
-Universitäts(Hochschul)professoren
-§ 52. (1) Soweit es zur Gewinnung eines Wissenschaftlers oder Künstlers aus dem In- oder Ausland notwendig ist, kann der Bundespräsident bei der Ernennung zum ordentlichen Universitäts(Hochschul)professor folgende besoldungsrechtliche Begünstigungen gewähren:
-- 1. ein höheres als das nach § 48 gebührende Gehalt;
-- 2. eine höhere als die nach den §§ 51 und 51a gebührende Kollegiengeldabgeltung;
-- 3. den Ersatz der Reise- und Frachtkosten, die durch die Wohnsitzverlegung aus Anlaß der Ernennung entstehen, und einen Haushaltszuschuß bis zur Höhe der Trennungsgebühr für die Zeit, in der der Universitäts(Hochschul)professor gezwungen ist, einen doppelten Haushalt zu führen.
-(2) Die Begünstigungen nach Abs. 1 Z 1 und 2 kann der Bundespräsident auch gewähren, um die Berufung eines ordentlichen Universitäts(Hochschul)professors in das Ausland oder die Annahme einer Stellung außerhalb des Hochschulwesens im In- oder Ausland abzuwehren.
-(3) Eine Begünstigung nach Abs. 1 darf nur gewährt werden, wenn der Wissenschaftler oder Künstler sich vor seiner Ernennung zum Universitäts(Hochschul)professor schriftlich verpflichtet, innerhalb von drei Jahren nach seinem Dienstantritt seinen Arbeitsplatz nicht aufzugeben.
-(4) Tritt ein Universitäts(Hochschul)professor, dem eine Begünstigung nach Abs. 1 gewährt worden ist, innerhalb der im Abs. 3 genannten Frist aus dem Bundesdienst aus, so sind die Leistungen aus einer nach Abs. 1 Z 3 gewährten Begünstigung dem Bund zu ersetzen.
+Abgeltung der Lehrtätigkeit der Universitäts(Hochschul)assistenten
+§ 52. (1) Dem Universitäts(Hochschul)assistenten, der auf Grund einer Beauftragung gemäß § 180b Abs. 3, 5 und 7 BDG 1979 Lehrveranstaltungen im Ausmaß von mindestens zwei Semesterstunden abhält, gebührt für die Dauer dieses Semesters eine ruhegenußfähige Dienstzulage (Lehrzulage) von monatlich 4 000 S. Für den Anspruch auf diese Dienstzulage gelten sechs Monate als ein Semester. Die Ansprüche nach § 49 Abs. 2 werden hiedurch nicht berührt.
+(2) Mit dieser Dienstzulage sind die ersten beiden Semesterstunden der Lehrtätigkeit gemäß § 180b Abs. 3 und 5 BDG 1979 abgegolten.
+(3) Für jede weitere auf Grund einer Beauftragung gemäß § 180b Abs. 3, 5, 7 und 11 BDG 1979 abgehaltenen Semesterstunde gebührt eine Kollegiengeldabgeltung von 8 700 S je Semester.
+(3a) Hat ein Universitäts(Hochschul)assistent die ihm übertragenen Lehrveranstaltungen - allenfalls in Blockform - zur Gänze abgehalten, jedoch nicht während des gesamten diesem Semester zugeordneten Auszahlungszeitraums (Abs. 1) Anspruch auf Monatsbezüge, sind ausfallende Teile der Lehrzulage durch eine entsprechend höhere Kollegiengeldabgeltung gemäß Abs. 3 auszugleichen.
+(4) Für jede Semesterstunde einer Mitwirkung gemäß § 180b Abs. 2 BDG 1979 gebührt anstelle der Abgeltung gemäß Abs. 1 bis 3 eine Kollegiengeldabgeltung von 4 350 S je Semester.
+(5) Wird die Lehrtätigkeit gemäß § 180b BDG 1979 nicht zur Gänze persönlich ausgeübt, ist die Abgeltung gemäß Abs. 1 bis 4 anteilig zu kürzen.
+(6) Bei ungleicher Verteilung der Lehrtätigkeit auf die beiden Semester eines Studienjahres ist für die Berechnung der Abgeltungen gemäß Abs. 1 bis 4 vom Durchschnitt der anrechenbaren Semesterstunden im Studienjahr auszugehen.
+(7) Werden einem Universitäts(Hochschul)assistenten von einer anderen Fakultät, Universität oder Hochschule künstlerischer Richtung Lehraufträge erteilt, sind diese Lehrauftragsstunden in die Berechnung der Abgeltung der Lehrtätigkeit des Universitäts(Hochschul)assistenten gemäß Abs. 3, 5 und 6 einzubeziehen. In die Berechnung der Abgeltung gemäß Abs. 1 sind solche Lehrauftragsstunden nur im Falle einer Lehrtätigkeit an einer Universität (Hochschule künstlerischer Richtung) des Dienstortes zu berücksichtigen. Eine Lehrveranstaltungs-Abgeltung gemäß § 1 oder eine Remuneration gemäß § 2 des Bundesgesetzes über die Abgeltung von Lehr- und Prüfungstätigkeiten an Hochschulen gebührt nicht.
 
 ## § 52a
 <!-- {"label":"§ 52a","id":"NOR12113292","since":"1997-10-01","amended_by":"BGBl. I Nr. 109/1997"} -->
