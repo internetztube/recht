@@ -102,12 +102,12 @@ language_status: "official"
 (2) Vermächtnisse über einzelne Teile oder Zubehör des Erbhofs hindern die Anwendung dieses Bundesgesetzes nicht, wenn sie die Erbhofeigenschaft nicht beeinträchtigen.
 
 ## § 10
-<!-- {"label":"§ 10","id":"NOR12034843","since":"1990-01-01","amended_by":"BGBl. Nr. 659/1989"} -->
+<!-- {"label":"§ 10","id":"NOR40047049","since":"2005-01-01","amended_by":"BGBl. I Nr. 112/2003"} -->
 
 **III. Abschnitt.**
-Erbteilung.
+**Erbteilung.**
 **Zuweisung des Erbhofs; Abfindungsansprüche.**
-§ 10. (1) Hat nach den Bestimmungen des Abschnitts II der Anerbe unter mehreren Miterben den Erbhof zu übernehmen, so hat das Verlassenschaftsgericht vor der Einantwortung von Amts wegen eine Erbteilung vorzunehmen. Hiebei ist vorerst der Erbhof dem Anerben zuzuweisen. Dieser wird mit dem Übernahmspreis (§ 11) Schuldner der Verlassenschaft. In die Erbteilung selbst ist der Übernahmspreis des Erbhofs als Forderung der Verlassenschaft einzubeziehen; der Erbhof als solcher scheidet aus.
+§ 10. (1) Hat nach den Bestimmungen des Abschnitts II der Anerbe unter mehreren Miterben den Erbhof zu übernehmen, so hat das Verlassenschaftsgericht nach Durchführung einer mündlichen Verhandlung vor der Einantwortung von Amts wegen eine Erbteilung vorzunehmen. Hiebei ist vorerst der Erbhof dem Anerben zuzuweisen. Dieser wird mit dem Übernahmspreis (§ 11) Schuldner der Verlassenschaft. In die Erbteilung selbst ist der Übernahmspreis des Erbhofs als Forderung der Verlassenschaft einzubeziehen; der Erbhof als solcher scheidet aus.
 (2) Stehen den übrigen Miterben gegen den Anerben aus der Erbteilung im Zusammenhang mit der Zuweisung des Erbhofs Ansprüche zu (Abfindungsansprüche), so sind diese in der Regel als Geldforderungen zu behandeln. Das Verlassenschaftsgericht kann jedoch auf Antrag aller Miterben eine anderweitige Befriedigung genehmigen, durch Zuweisung einzelner Grundstücke oder von Zubehör des Erbhofs aber nur, soweit hiedurch die Erbhofeigenschaft nicht beeinträchtigt wird; auch ist einer letztwilligen Verfügung des Erblassers in dieser Hinsicht unter dem gleichen Vorbehalt Rechnung zu tragen.
 (3) Diejenigen übrigen Miterben, die auf dem Erbhof mitgearbeitet haben, haben Anspruch auf angemessene Abgeltung ihrer in den letzten drei Jahren vor dem Tod des Erblassers geleisteten Dienste; dabei ist insbesondere auf Art, Umfang und Dauer der Mitarbeit und auf die örtlichen Verhältnisse Bedacht zu nehmen. Können sich die Miterben nicht einigen, so hat das Verlassenschaftsgericht die Mitarbeit bei der Bestimmung der Abfindungsansprüche nach billigem Ermessen zu berücksichtigen.
 (4) Das Verlassenschaftsgericht hat in der Einantwortungsurkunde die grundbücherliche Eintragung des Eigentumsrechts des Anerben am Erbhof und allfälliger Eigentumsrechte der übrigen Miterben an einzelnen Grundstücken des Erbhofs (Abs. 2) anzuordnen.
@@ -229,3 +229,17 @@ Erbteilung.
 **Artikel XIII**
 **(Anm.: zu § 21, BGBl. Nr. 106/1958)**
 Gleichzeitig mit dem Inkrafttreten eines Bundesgesetzes, das im Sinne des Artikels 10 Absatz 2 des Bundes-Verfassungsgesetzes in der Fassung dieses Bundesverfassungsgesetzes die Länder in Angelegenheiten des bäuerlichen Anerbenrechtes ermächtigt, zu genau zu bezeichnenden einzelnen Bestimmungen Ausführungsbestimmungen zu erlassen, tritt die Bezeichnung „(Verfassungsbestimmung)“ in § 21 des Anerbengesetzes, BGBl. Nr. 106/1958, außer Kraft. Der Erlassung eines solchen Bundesgesetzes steht die Verfassungsbestimmung in § 21 des Anerbengesetzes nicht entgegen.
+
+## Art. 31
+<!-- {"label":"Art. 31","id":"NOR40047050","since":"2005-01-01"} -->
+
+**Artikel XXXI**
+**Justizverwaltungsmaßnahmen**
+**(Anm.: aus BGBl. I Nr. 112/2003, zu § 10, BGBl. Nr. 106/1958)**
+Mit Rücksicht auf dieses Bundesgesetz dürfen bereits von dem seiner Kundmachung folgenden Tag an Verordnungen erlassen sowie sonstige organisatorische und personelle Maßnahmen getroffen werden. Die Verordnungen dürfen frühestens mit dem 1. Jänner 2005 in Wirksamkeit gesetzt werden.
+
+## Art. 32 § 10
+<!-- {"label":"Art. 32 § 10","id":"NOR40047051","since":"2005-01-01"} -->
+
+**(Anm.: aus BGBl. I Nr. 112/2003, zu § 10, BGBl. Nr. 106/1958)**
+§ 10. § 10 Anerbengesetz in der Fassung dieses Bundesgesetzes ist in Verlassenschaftssachen anzuwenden, die nach dem 31. Dezember 2004 erstmals bei Gericht oder beim Gerichtskommissär anhängig gemacht wurden oder werden konnten.
