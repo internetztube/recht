@@ -3036,7 +3036,7 @@ Die Bestimmungen der §§ 31 Abs. 1 und 3 und 32 Abs. 4 in der Fassung des Bunde
 (2) Die Anlage 1 zu § 43 in der Fassung des Bundesgesetzes BGBl. Nr. 532/1993 Art. I tritt mit 31. Dezember 1996 außer Kraft.
 
 ## § 107
-<!-- {"label":"§ 107","id":"NOR40041854","since":"2003-06-14","amended_by":"BGBl. I Nr. 36/2003"} -->
+<!-- {"label":"§ 107","id":"NOR40043675","since":"2003-08-27","amended_by":"BGBl. I Nr. 80/2003"} -->
 
 **Inkrafttreten und Vollziehung**
 § 107. (1) Dieses Bundesgesetz tritt, soweit im folgenden nicht anderes bestimmt ist, mit dem 1. Jänner 1994 in Kraft.
@@ -3081,6 +3081,8 @@ Die Bestimmungen der §§ 31 Abs. 1 und 3 und 32 Abs. 4 in der Fassung des Bunde
 (36) § 40 Abs. 2 und 2a treten in der Fassung des Bundesgesetzes BGBl. I Nr. 35/2003 mit 1. Oktober 2003 in Kraft.
 (37) Das Inhaltsverzeichnis hinsichtlich der folgenden Bestimmungen, § 1 Abs. 1 Z 22 und 23, der Entfall von § 1 Abs. 2 Z 2, § 1 Abs. 3, § 3 Abs. 1 Z 8 und 9 und Abs. 5 Z 2, § 4 Abs. 3 Z 6 und 7, § 35 Abs. 3, § 69 Z 3 bis 5, § 69a Abs. 8, § 70 Abs. 10, § 73 Abs. 1 Z 13 und 14 und Abs. 2, § 94 Abs. 1, § 98 Abs. 3 Z 11a, § 103 Z 1 und der Entfall von § 103 Z 2 bis 4 in der Fassung des Bundesgesetzes BGBl. I Nr. 35/2003 treten mit 1. Jänner 2004 in Kraft.
 (38) Die Abschnittsbezeichnung des XVI. und XVII. Abschnittes und die Bestimmungen der §§ 6 Abs. 2, 7a, 70 Abs. 2b, § 73 Abs. 1 Z 1, §§ 81, 81a bis 81m und § 83 Abs. 4 bis Abs. 9 in der Fassung des Bundesgesetzes BGBl. I Nr. 36/2003 treten mit 5. Mai 2004 in Kraft; § 7 Abs. 1 Z 4 und 5 und die Abschnittsbezeichnung vor § 82 treten mit 5. Mai 2004 außer Kraft.
+(39) § 1 Abs. 1 Z 13a, § 3 Abs. 2 Z 4, § 69 und § 70 Abs. 4 in der Fassung des Bundesgesetzes BGBl. I Nr. 80/2003 treten mit 1. September 2003 in Kraft.
+(40) § 3 Abs. 4 in der Fassung des BGBl. I Nr. 80/2003 tritt mit 13. Februar 2004 in Kraft.
 --------------------------------------------------------------------
 *1) Die Kundmachung des Abkommens und seines Inkrafttretens wird zu einem späteren Zeitpunkt erfolgen.
 *2) Die Kundmachung des Vertrages und seines Inkrafttretens wird zu einem späteren Zeitpunkt erfolgen.
