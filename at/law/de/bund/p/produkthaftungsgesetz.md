@@ -22,11 +22,11 @@ language_status: "official"
 (2) Kann der Hersteller oder – bei eingeführten Produkten – der Importeur (Abs. 1 Z 2) nicht festgestellt werden, so haftet jeder Unternehmer, der das Produkt in den Verkehr gebracht hat, nach Abs. 1, wenn er nicht dem Geschädigten in angemessener Frist den Hersteller beziehungsweise – bei eingeführten Produkten – den Importeur oder denjenigen nennt, der ihm das Produkt geliefert hat.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR12036590","since":"1994-01-01","amended_by":"BGBl. Nr. 95/1993"} -->
+<!-- {"label":"§ 2","id":"NOR40022050","since":"2002-01-01","amended_by":"BGBl. I Nr. 98/2001"} -->
 
 § 2. Der Schaden durch die Beschädigung einer Sache ist nur zu ersetzen,
 - 1. wenn ihn nicht ein Unternehmer erlitten hat, der die Sache überwiegend in seinem Unternehmen verwendet hat, und
-- 2. überdies nur mit dem 7 900 S übersteigenden Teil.
+- 2. überdies nur mit dem 500 Euro übersteigenden Teil.
 
 ## § 3
 <!-- {"label":"§ 3","id":"NOR12034520","since":"1988-07-01"} -->
@@ -140,11 +140,12 @@ language_status: "official"
 § 19. Dieses Bundesgesetz ist auf Schäden durch Produkte, die vor seinem Inkrafttreten in den Verkehr gebracht worden sind, nicht anzuwenden.
 
 ## § 19a
-<!-- {"label":"§ 19a","id":"NOR12041227","since":"1999-08-20","amended_by":"BGBl. I Nr. 185/1999"} -->
+<!-- {"label":"§ 19a","id":"NOR40022052","since":"2002-01-01","amended_by":"BGBl. I Nr. 98/2001"} -->
 
-§ 19a. (1) § 1 Abs. 1 Z 2, § 2, § 9, § 13, § 15 Abs. 2 und § 17 in der Fassung des Bundesgesetzes BGBl. Nr. 95/1993 treten zu demselben Zeitpunkt in Kraft wie das Abkommen über den Europäischen Wirtschaftsraums *).
+§ 19a. (1) § 1 Abs. 1 Z 2, § 2, § 9, § 13, § 15 Abs. 2 und § 17 in der Fassung des Bundesgesetzes BGBl. Nr. 95/1993 treten zu demselben Zeitpunkt in Kraft wie das Abkommen über den Europäischen Wirtschaftsraum *).
 (2) Die Neufassung dieser Bestimmungen ist auf Schäden durch Produkte, die vor dem im Abs. 1 genannten Zeitpunkt in Verkehr gebracht worden sind, nicht anzuwenden.
 (3) Die §§ 4 und 8 in der Fassung des Bundesgesetzes BGBl. I Nr. 185/1999 treten mit 1. Jänner 2000 in Kraft. Die Neufassung dieser Bestimmungen ist auf Produkte, die vor dem 1. Jänner 2000 in Verkehr gebracht worden sind, nicht anzuwenden.
+(3) Die §§ 2 und 19a in der Fassung des Bundesgesetzes BGBl. I Nr. 98/2001 treten mit 1. Jänner 2002 in Kraft. § 2 ist in dieser Fassung auf Schäden durch Produkte, die vor diesem Tag in Verkehr gebracht worden sind, nicht anzuwenden.
 ---------------------------------------------------------------------
 *) Die Kundmachung des Abkommens und seines Inkrafttretens wird zu einem späteren Zeitpunkt erfolgen.
 
