@@ -25,10 +25,10 @@ Dienstnehmer
 § 2. Dienstnehmer sind Personen, die in einem Dienstverhältnis im Sinne des § 47 Abs. 2 des Einkommensteuergesetzes 1988 stehen, sowie an Kapitalgesellschaften beteiligte Personen im Sinne des § 22 Z 2 des Einkommensteuergesetzes 1988.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR12052699","since":"1993-12-01"} -->
+<!-- {"label":"§ 3","id":"NOR12053979","since":"1994-08-27","amended_by":"BGBl. Nr. 680/1994"} -->
 
 Unternehmen, Unternehmer
-§ 3. (1) Das Unternehmen umfaßt die gesamte gewerbliche oder berufliche Tätigkeit des Unternehmers. Gewerblich oder beruflich ist jede nachhaltige Tätigkeit zur Erzielung von Einnahmen, auch wenn die Absicht, Gewinn (Überschuß) zu erzielen, fehlt oder eine Personenvereinigung nur gegenüber ihren Mitgliedern tätig wird. Holdinggesellschaften und Mitunternehmerschaften im Sinne des Einkommensteuergesetzes 1988 gelten stets als Unternehmen.
+§ 3. (1) Das Unternehmen umfaßt die gesamte gewerbliche oder berufliche Tätigkeit des Unternehmers. Gewerblich oder beruflich ist jede nachhaltige Tätigkeit zur Erzielung von Einnahmen, auch wenn die Absicht, Gewinn (Überschuß) zu erzielen, fehlt oder eine Personenvereinigung nur gegenüber ihren Mitgliedern tätig wird. Als Unternehmer und Unternehmen gelten stets und in vollem Umfang Körperschaften im Sinne des § 7 Abs. 3 des Körperschaftsteuergesetzes 1988, Stiftungen sowie Mitunternehmerschaften im Sinne des Einkommensteuergesetzes 1988 und sonstige Personengesellschaften.
 (2) Unternehmer ist, wer eine gewerbliche oder berufliche Tätigkeit selbständig ausübt. Die gewerbliche oder berufliche Tätigkeit wird nicht selbständig ausgeübt, soweit natürliche Personen, einzeln oder zusammengeschlossen, einem Unternehmen derart eingegliedert sind, daß sie den Weisungen des Unternehmers zu folgen verpflichtet sind.
 (3) Die Körperschaften des öffentlichen Rechts sind nur im Rahmen ihrer Betriebe gewerblicher Art (§ 2 des Körperschaftsteuergesetzes 1988) und ihrer land- oder forstwirtschaftlichen Betriebe gewerblich oder beruflich tätig. Als Betriebe gewerblicher Art im Sinne dieses Bundesgesetzes gelten jedoch stets Wasserwerke, Schlachthöfe, Anstalten zur Müllbeseitigung, zur Tierkörpervernichtung und zur Abfuhr von Spülwasser sowie die Vermietung und Verpachtung von Grundstücken durch öffentlich-rechtliche Körperschaften.
 
@@ -68,12 +68,12 @@ Erhebungsberechtigte Gemeinde
 (4) Schiffahrtsunternehmen, die im Inland eine feste örtliche Anlage oder Einrichtung zur Ausübung des Unternehmens nicht unterhalten, unterliegen der Kommunalsteuer in der Gemeinde, in der die inländischen Heimathäfen der Schiffe gelegen sind, oder, wenn kein inländischer Heimathafen vorhanden ist, in der Gemeinde, in der die Schiffe in einem inländischen Schiffsregister eingetragen sind; gleiches gilt für auf solchen Schiffen unterhaltene Betriebsstätten. Dies gilt nicht für Schiffe, die im regelmäßigen Liniendienst ausschließlich zwischen ausländischen Häfen verkehren.
 
 ## § 8
-<!-- {"label":"§ 8","id":"NOR12052704","since":"1993-12-01"} -->
+<!-- {"label":"§ 8","id":"NOR12053980","since":"1994-08-27","amended_by":"BGBl. Nr. 680/1994"} -->
 
 Steuerbefreiungen
 § 8. Von der Kommunalsteuer sind befreit:
 - 1. Die österreichischen Bundesbahnen;
-- 2. Körperschaften, Personenvereinigungen oder Vermögensmassen, soweit sie mildtätigen Zwecken und/oder gemeinnützigen Zwecken auf dem Gebiet der Gesundheitspflege, Kinder-, Jugend-, Familien-, Kranken-, Behinderten-, Blinden- und Altenfürsorge dienen (§§ 34 bis 37, §§ 39 bis 47 der Bundesabgabenordnung).
+- 2. Körperschaften, Personenvereinigungen oder Vermögensmassen, soweit sie mildtätigen Zwecken und/oder gemeinnützigen Zwecken auf dem Gebiet der Gesundheitspflege, Kinder-, Jugend-, Familien-, Kranken-, Behinderten-, Blinden- und Altenfürsorge dienen (§§ 34 bis 37, §§ 39 bis 47 der Bundesabgabenordnung). § 5 Abs. 3 letzter Satz ist sinngemäß anzuwenden.
 
 ## § 9
 <!-- {"label":"§ 9","id":"NOR12052705","since":"1993-12-01"} -->
@@ -93,11 +93,11 @@ Zerlegung und Zuteilung der Bemessungsgrundlage
 (6) Ist ein Kommunalsteuerbescheid von einem Zerlegungs- oder Zuteilungsbescheid abzuleiten ist er ohne Rücksicht darauf, ob die Rechtskraft eingetreten ist, im Falle der nachträglichen Abänderung, Aufhebung oder Erlassung des Zerlegungs oder Zuteilungsbescheides von Amts wegen von der Gemeinde durch einen neuen Kommunalsteuerbescheid zu ersetzen, oder, wenn die Voraussetzungen für die Erlassung eines abgeleiteten Kommunalsteuerbescheides nicht mehr vorliegen, aufzuheben.
 
 ## § 11
-<!-- {"label":"§ 11","id":"NOR12052707","since":"1993-12-01"} -->
+<!-- {"label":"§ 11","id":"NOR12053981","since":"1994-08-27","amended_by":"BGBl. Nr. 680/1994"} -->
 
 Entstehung der Steuerschuld, Selbstberechnung, Fälligkeit und
 Steuererklärung
-§ 11. (1) Die Steuerschuld entsteht mit Ablauf des Kalendermonates, in dem Arbeitslöhne gewährt worden sind.
+§ 11. (1) Die Steuerschuld entsteht mit Ablauf des Kalendermonats, in dem Lohnzahlungen gewährt worden sind. Lohnzahlungen, die regelmäßig wiederkehrend bis zum 15. Tag eines Kalendermonats für den vorangegangenen Kalendermonat gewahrt werden, sind dem vorangegangenen Kalendermonat zuzurechnen.
 (2) Die Kommunalsteuer ist vom Unternehmer für jeden Kalendermonat selbst zu berechnen und bis zum 15. des darauffolgenden Monates (Fälligkeitstag) an die Gemeinde zu entrichten.
 (3) Erweist sich die Selbstberechnung des Unternehmers als nicht richtig oder wird die selbstberechnete Kommunalsteuer nicht oder nicht vollständig entrichtet, hat die Gemeinde einen Kommunalsteuerbescheid zu erlassen.
 (4) Für jedes abgelaufene Kalenderjahr ist bis 31. März des darauffolgenden Kalenderjahres der Gemeinde eine nach Kalendermonaten aufgegliederte Steuererklärung über die Berechnungsgrundlagen abzugeben; im Falle der Aufgabe einer Betriebsstätte ist die Steuererklärung binnen einem Monat ab Aufgabe abzugeben.
@@ -142,3 +142,13 @@ Inkrafttreten
 
 **Vollziehung**
 § 17. Mit der Vollziehung dieses Bundesgesetzes ist der Bundesminister für Finanzen betraut.
+
+## Art. 10
+<!-- {"label":"Art. 10","id":"NOR12160701","since":"1994-08-27"} -->
+
+**Artikel X**
+**Kommunalsteuergesetz**
+**(Anm.: aus BGBl. Nr. 680/1994, zu § 11, BGBl. Nr. 819/1993)**
+Das Kommunalsteuergesetz 1993, BGBl. Nr. 819, wird wie folgt geändert:
+(Anm.: Z 1 bis 3 betreffen die Änderungen des Kommunalsteuergesetzes)
+4. Z 3 ist mit der Maßgabe anzuwenden, daß Lohnsummensteuerbeträge und Kommunalsteuerbeträge für Fälligkeitstage vor dem 15. September 1994 insoweit als zum maßgeblichen Fälligkeitstag entrichtet gelten. Wurden Arbeitslöhne abweichend von der Z 3 nicht dem Kalendermonat Dezember 1993, sondern dem Kalendermonat Jänner 1994 zugerechnet, so ist folgendermaßen vorzugehen: Der Unterschiedsbetrag zwischen der für Jänner 1994 berechneten Kommunalsteuer und der sich aus der Anwendung der Z 3 für Dezember 1993 ergebenden Lohnsummensteuer gilt insoweit als Kommunalsteuer mit dem Fälligkeitstag 15. September 1994.
