@@ -174,6 +174,14 @@ ASVG;
 - 2. der zweite Elternteil durch Unterbringung in Anstaltspflege, schwere Erkrankung oder Tod verhindert ist, das Kind zu betreuen;
 - 3. der zweite Elternteil auf Grund einer schweren körperlichen, geistigen, psychischen oder Sinnesbehinderung außerstande ist, das Kind ohne fremde Hilfe zu betreuen.
 
+## § 12
+<!-- {"label":"§ 12","id":"NOR12115533","since":"1997-07-01","amended_by":"BGBl. I Nr. 6/1998"} -->
+
+**Karenzgeld bei Teilzeitbeschäftigung**
+§ 12. (1) Für den Anspruch auf Karenzgeld bei Teilzeitbeschäftigung muß der betreffende Elternteil, wenn er nicht bereits Karenzgeld aus Anlaß der Geburt des Kindes, wegen der die Teilzeitbeschäftigung aufgenommen wird, bezogen hat, die Voraussetzungen gemäß § 2 oder § 5 erfüllen. Der Bezug von Karenzgeld bei Teilzeitbeschäftigung ist ausgeschlossen, wenn ein Elternteil das volle Karenzgeld gemäß § 7 oder nach dem KUG oder nach gleichartigen österreichischen Rechtsvorschriften bezieht.
+(2) Als Teilzeitbeschäftigung im Sinne der nachstehenden Bestimmungen gelten eine Teilzeitbeschäftigung gemäß § 15c MSchG oder § 8 EKUG oder gleichartigen österreichischen Rechtsvorschriften sowie eine Teilzeitbeschäftigung (mehrere Teilzeitbeschäftigungen), deren Arbeitszeit insgesamt drei Fünftel der für die Beschäftigung maßgeblichen gesetzlichen oder in einem Kollektivvertrag festgesetzten wöchentlichen Normalarbeitszeit nicht übersteigt, wenn das Entgelt aus der Teilzeitbeschäftigung (den Teilzeitbeschäftigungen) die Geringfügigkeitsgrenzen (§ 5 Abs. 2 lit. a bis c ASVG) übersteigt. § 2 Abs. 2 Z 1 ist auf diese Teilzeitbeschäftigungen nicht anzuwenden.
+(3) Das Karenzgeld gemäß § 7 vermindert sich, gegebenenfalls für jeden Elternteil, um den Prozentsatz seiner Teilzeitbeschäftigung (der Summe seiner Teilzeitbeschäftigungen), gemessen an der gesetzlichen oder in einem Kollektivvertrag festgesetzten wöchentlichen Normalarbeitszeit. Jedem Elternteil gebühren höchstens 50 vH des Karenzgeldes gemäß § 7.
+
 ## § 14
 <!-- {"label":"§ 14","id":"NOR12113737","since":"1997-07-01"} -->
 
@@ -411,6 +419,12 @@ ASVG;
 § 48. (1) Solange ein zuschlagsberechtigter Angehöriger nicht in die häusliche Gemeinschaft des Karenzgeldbeziehers aufgenommen wird oder wenn ein Karenzgeldbezieher seiner gesetzlichen Unterhaltspflicht gegenüber einem zuschlagsberechtigten Angehörigen nicht nachkommt, kann der Krankenversicherungsträger anordnen, daß ein angemessener Teil des Karenzgeldes dem Angehörigen oder der Person, Anstalt oder Behörde, in deren Obhut er sich befindet, ausgezahlt wird.
 (2) Ist der Bezugsberechtigte handlungsunfähig, so ist die Leistung dessen gesetzlichem Vertreter oder dessen Bevollmächtigtem zur Verwendung für den Bezugsberechtigten auszuzahlen.
 (3) Ist der Bezugsberechtigte trunk- oder rauschgiftsüchtig, so kann die Leistung verläßlichen Familienangehörigen oder der Aufenthaltsgemeinde zur Verwendung für den Bezugsberechtigten ausgezahlt werden.
+
+## § 49
+<!-- {"label":"§ 49","id":"NOR12115478","since":"1997-07-01","amended_by":"BGBl. I Nr. 6/1998"} -->
+
+**Gemeinden Jungholz und Mittelberg**
+§ 49. Für den Bereich der Gemeinden Jungholz und Mittelberg können anstelle der Schillingbeträge, die in diesem Bundesgesetz enthalten sind, jene DM-Beträge herangezogen werden, die sich aus der Anwendung der gemäß § 66 AlVG erlassenen Verordnung des Bundesministers für Arbeit, Gesundheit und Soziales ergeben.
 
 ## § 50
 <!-- {"label":"§ 50","id":"NOR12113773","since":"1997-04-25"} -->
