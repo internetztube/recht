@@ -13,13 +13,13 @@ language_status: "official"
 # Umweltförderungsgesetz
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR40007794","since":"2000-06-01","amended_by":"BGBl. I Nr. 26/2000"} -->
+<!-- {"label":"§ 1","id":"NOR40013638","since":"2000-12-30","amended_by":"BGBl. I Nr. 142/2000"} -->
 
 **1. Abschnitt:**
 **FÖRDERUNGSZIELE**
 § 1. Ziele der Förderung nach diesem Bundesgesetz sind
 - 1. Schutz der Umwelt durch geordnete Abwasserentsorgung einschließlich der betrieblichen Abwässer und Gewährleistung einer ausreichenden Wasserversorgung (Siedlungswasserwirtschaft);
-- 2. Schutz der Umwelt durch Vermeidung oder Verringerung der Belastungen in Form von Luftverunreinigungen, klimarelevanten Schadstoffen (insbesondere Kohlendioxid aus fossilen Brennstoffen und andere zur Umsetzung gemeinschafts- und staatsvertragsrechtlicher Reduktionsziele relevante Gase), Lärm (ausgenommen Verkehrslärm) und Abfällen;
+- 2. Schutz der Umwelt durch Vermeidung oder Verringerung der Belastungen in Form von Luftverunreinigungen, klimarelevanten Schadstoffen (insbesondere Kohlendioxid aus fossilen Brennstoffen und andere zur Umsetzung gemeinschafts- und staatsvertragsrechtlicher Reduktionsziele relevante Gase), Lärm (ausgenommen Verkehrslärm) und Abfällen (Umweltförderung im Inland);
 - 3. Schutz der Umwelt durch materielle und immaterielle Leistungen bei anlagenbezogenen Maßnahmen in der Tschechischen Republik, der Slowakischen Republik, der Republik Slowenien und der Republik Ungarn, die umweltentlastende Auswirkungen auf Österreich haben (Umweltförderung im Ausland);
 - 4. Schutz der Umwelt durch Sicherung und Sanierung von Altlasten (Altlastensanierung).
 
@@ -51,20 +51,23 @@ language_status: "official"
 § 5. Zur Durchführung von Maßnahmen nach diesem Bundesgesetz können entweder Annuitäten- und Zinsenzuschüsse oder Investitionszuschüsse, für laufende Altlastensanierungs- oder -sicherungsmaßnahmen gemäß § 30 Z 1 und 3 auch sonstige Zuschüsse, gewährt werden.
 
 ## § 6
-<!-- {"label":"§ 6","id":"NOR40010426","since":"2000-08-11","amended_by":"BGBl. I Nr. 91/2000"} -->
+<!-- {"label":"§ 6","id":"NOR40013639","since":"2000-12-30","amended_by":"BGBl. I Nr. 142/2000"} -->
 
 **Mittelaufbringung**
 § 6. (1) Die Mittel für Förderungen nach diesem Bundesgesetz werden aufgebracht
 - 1. für Zwecke der Siedlungswasserwirtschaft (§ 16 ff) durch Vorwegabzüge und Kostenbeiträge nach Maßgabe des jeweiligen Finanzausgleichsgesetzes;
 - 2. für Zwecke der Umweltförderung im Inland und der Umweltförderung im Ausland (§ 23 ff) aus Bundesmitteln nach Maßgabe der für diese Zwecke im Rahmen des jeweiligen Bundesfinanzgesetzes verfügbaren Förderungsmittel;
 - 3. für Zwecke der Altlastensanierung (§ 29 ff) durch Altlastenbeiträge (§ 12 des Altlastensanierungsgesetzes, BGBl. Nr. 299/1989 in der jeweils geltenden Fassung).
-(1a) Die Mittel für die Abwicklung der Förderung werden aufgebracht:
-- 1. für Zwecke der Siedlungswirtschaft (§§ 16 ff) im Jahr 2000 aus dem Reinvermögen des Umwelt- und Wasserwirtschaftsfonds (§ 37 Abs. 5a);
+(1a) Die Mittel für die Abwicklung der Förderungen werden aufgebracht:
+- 1. für Zwecke der Siedlungswasserwirtschaft (§§ 16 ff) ab dem Jahr 2000 aus dem Reinvermögen des Umwelt- und Wasserwirtschaftsfonds (§ 37 Abs. 5a);
 - 2. für Zwecke der Umweltförderung im Inland und Umweltförderung im Ausland (§§ 23 ff) aus Bundesmitteln nach Maßgabe der für diese Zwecke im Rahmen des jeweiligen Bundesfinanzgesetzes verfügbaren Mittel;
 - 3. für Zwecke der Altlastensanierung (§§ 29 ff) durch Altlastenbeiträge (§ 12 des Altlastensanierungsgesetzes, BGBl. Nr. 299/1989, in der jeweils geltenden Fassung).
-(2) Der Bundesminister für Umwelt, Jugend und Familie darf in den Jahren 1993 bis 2000 jeweils Förderungen für Zwecke der Siedlungswasserwirtschaft (§§ 16 ff) höchstens in dem Ausmaß zusagen, das insgesamt dem Barwert von jährlich 3 900 Millionen Schilling entspricht. Bis zu 25 vH des jährlichen Höchstbetrages können im jeweiligen Vorjahr als Vorgriff auf das Folgejahr an Förderungen zugesagt werden.
-(2a) Der Bundesminister für Umwelt, Jugend und Familie darf in den Jahren 1993 bis 2000 zusätzlich zu den Förderungen nach Abs. 2 im Rahmen einer Sondertranche für Zwecke der Siedlungswasserwirtschaft (§§ 16 ff.) zusätzliche Förderungen höchstens in einem Ausmaß zusagen, das insgesamt dem Barwert von 2 300 Millionen Schilling entspricht.
-(2b) Der Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft darf in den Jahren 1996 bis 2000 zusätzlich zu den Förderungen nach Abs. 2 und 2a im Rahmen von Sondertranchen für Zwecke der Siedlungswasserwirtschaft (§§ 16 ff) zusätzliche Förderungen höchstens in einem Ausmaß zusagen, das insgesamt dem Barwert von 3 500 Millionen Schilling entspricht.
+(2) Der Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft kann Förderungen für Zwecke der Siedlungswasserwirtschaft (§§ 16 ff) höchstens in einem Ausmaß zusagen, das
+- a) in den Jahren 1993 bis 2000 jeweils einem Barwert von insgesamt 3 900 Millionen Schilling,
+- b) im Jahr 2001 einem Barwert von insgesamt 3 500 Millionen Schilling und in den Jahren 2002 bis 2004 jeweils einem Barwert von insgesamt 3 000 Millionen Schilling entspricht.
+Bis zu 25 vH des jährlichen Höchstbetrages können im jeweiligen Vorjahr als Vorgriff auf das Folgejahr an Förderungen zugesagt werden.
+(2a) Der Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft kann in den Jahren 1993 bis 2000 zusätzlich zu den Förderungen nach Abs. 2 im Rahmen von Sondertranchen für Zwecke der Siedlungswasserwirtschaft (§§ 16 ff) zusätzliche Förderungen höchstens in einem Ausmaß zusagen, das insgesamt dem Barwert von 6 300 Millionen Schilling entspricht. Zugesagte, jedoch nicht in Anspruch genommene Mittel können bis Ende 2004 neuerlich zugesagt werden.
+(2b) (Anm.: aufgehoben durch BGBl. I Nr. 142/2000)
 (2c) Der Bundesminister für Umwelt, Jugend und Familie darf in den Jahren 1996 und 1997 für Zwecke der Altlastensanierung (§§ 29 ff) zu Lasten künftiger Einnahmen aus den Altlastenbeiträgen im Rahmen einer Sondertranche Förderungen in einem Ausmaß zusagen, das insgesamt dem Barwert von 1 000 Millionen Schilling entspricht.
 (3) Der Aufwand für Maßnahmen nach § 17 Abs. 1 Z 6, § 21, § 24 Z 5 und 6 sowie § 30 Z 3 und 4 ist ganz oder teilweise aus Mitteln gemäß Abs. 1 zu tragen.
 (4) Der Bundesminister für Umwelt, Jugend und Familie kann für Förderungen nach diesem Bundesgesetz zusätzlich auch Mittel aus den EU-Strukturfonds heranziehen.
@@ -245,10 +248,10 @@ II. Abschnitt:
 - 6. physische oder juristische Personen für Anlagen gemäß § 17 Abs. 2.
 
 ## § 20
-<!-- {"label":"§ 20","id":"NOR12141267","since":"1997-08-15","amended_by":"BGBl. I Nr. 96/1997"} -->
+<!-- {"label":"§ 20","id":"NOR40013640","since":"2000-12-30","amended_by":"BGBl. I Nr. 142/2000"} -->
 
 **Förderungsausmaß**
-§ 20. (1) Die Höhe der Förderung ist in den Richtlinien unter Bedachtnahme auf die Zielsetzung dieses Bundesgesetzes festzulegen und darf 60 vH der förderbaren Kosten nicht übersteigen. Soweit die Förderobergrenze von 60 vH nicht überschritten wird, sind in diese Berechnung die Mittel aus den EU-Strukturfonds nicht einzubeziehen.
+§ 20. (1) Die Höhe der Förderung ist in den Richtlinien unter Bedachtnahme auf die Zielsetzungen dieses Bundesgesetzes in Fördersätzen bis zu 60 vH der förderbaren Kosten oder pauschaliert festzulegen. Werden Mittel aus den EU-Strukturfonds in Anspruch genommen, können diese auf die festgelegten Förderhöhen dazugeschlagen werden, soweit der Fördersatz von 60 vH beziehungsweise die Pauschalförderung um 25 vH nicht überschritten wird.
 (2) Bei der Abwasserentsorgung ist insbesondere auf die spezifischen Gesamtkosten in einem Entsorgungsgebiet Bedacht zu nehmen.
 (3) Für die betrieblichen Anlagen gemäß § 17 Abs. 2 kann die Höhe der Förderung auch nach dem Wirkungs- und Innovationsgrad der Anlagen festgelegt werden.
 (4) Bei Einzelanlagen kann die Höhe der Förderung mit höchstens 35 vH der förderbaren Kosten oder im Rahmen einer Pauschalierung festgelegt werden, wobei jeweils Voraussetzung ist, daß das Land eine Förderung in mindestens gleicher Höhe leistet.
@@ -456,7 +459,7 @@ VI. Abschnitt:
 § 36. Sofern zur Abwicklung der Aufgaben nach diesem Bundesgesetz Personen, die zum Zeitpunkt des Inkrafttretens dieses Gesetzes dem Personalstand des Bundesministers für Umwelt, Jugend und Familie - Zentralleitung (Umwelt- und Wasserwirtschaftsfonds) angehörten, in einer gemäß § 11 betrauten Abwicklungsstelle tätig werden sollen, kann der Bundesminister für Umwelt, Jugend und Familie auf Wunsch der betroffenen Personen diese für die Dauer von maximal drei Jahren karenzieren.
 
 ## § 37
-<!-- {"label":"§ 37","id":"NOR40010428","since":"2000-08-11","amended_by":"BGBl. I Nr. 91/2000"} -->
+<!-- {"label":"§ 37","id":"NOR40013641","since":"2000-12-30","amended_by":"BGBl. I Nr. 142/2000"} -->
 
 VII. Abschnitt:
 **Übergangsbestimmungen**
@@ -468,11 +471,12 @@ VII. Abschnitt:
 - b) Ansuchen nach § 18 Abs. 1 bis 4 und Art. 11 WBFG erledigen, sofern sie bis 31. Dezember 1992 eingebracht wurden. In diesen Fällen dürfen die Förderungswerber bei wirtschaftlicher Betrachtungsweise nicht besser gestellt werden, als sie bei einer Neuantragstellung nach § 19 dieses Bundesgesetzes zum seinerzeitigen Zeitpunkt der Antragstellung nach § 18 WBFG gestellt gewesen wären;
 - c) Stundungen gewähren, Laufzeiten verlängern, Sicherheiten freigeben und Verzugszinsen nachlassen.
 (5) Die nach § 6 Abs. 1 Z 1 aufgebrachten Mittel sind dem Fonds zur Erfüllung seiner Aufgaben gemäß Abs. 1 und 4 insoweit zur Verfügung zu stellen, als seine eigenen Mittel nicht ausreichen. Soweit der Fonds seine Mittel nicht mehr für die Aufgaben gemäß Abs. 1 und 4 benötigt, sind sie an den Bund zu überweisen und den Mitteln gemäß § 6 Abs. 1 Z 1 zuzuschlagen.
-(5a) Der Fonds hat dem Bund aus seinem Reinvermögen jeweils Mittel in jenem Ausmaß zur Verfügung zu stellen, die erforderlich sind, um die Sondertranchen Siedlungswasserwirtschaft (§ 6 Abs. 2a und 2b) mit einem Barwert von 5 800 Millionen Schilling einschließlich der für die Abgeltung der Abwicklungsstelle gemäß § 11 Abs. 1 für die Abwicklung der Siedlungswasserwirtschaft (§ 6 Abs. 2) im Jahr 2000 sowie für die Abwicklung der Sondertranchen (§ 6 Abs. 2a und 2b) entstehenden Kosten zu bedecken.
+(5a) Der Fonds hat dem Bund aus seinem Reinvermögen jeweils Mittel in jenem Ausmaß zur Verfügung zu stellen, die erforderlich sind, um die Sondertranchen Siedlungswasserwirtschaft (§ 6 Abs. 2a) mit einem Barwert von 6 300 Millionen Schilling einschließlich der für die Abgeltung der Abwicklungsstelle gemäß § 11 Abs. 1 für die Abwicklung der Siedlungswasserwirtschaft (§ 6 Abs. 2) ab dem Jahr 2000 und der Sondertranchen (§ 6 Abs. 2a) entstehenden Kosten zu bedecken.
 (5b) Der Fonds ist ermächtigt, vorbereitende wirtschaftliche Analysen für Maßnahmen anzustellen, welche Auswirkungen auf den Finanzstatus zur Folge haben.
 (5c) Nach Abschluß der vorbereitenden wirtschaftlichen Analysen ist der Fonds im Einvernehmen mit dem Bundesminister für Finanzen ermächtigt, aushaftende Darlehensforderungen gemäß WBFG zu verkaufen. Durch den Verkauf bleibt die Befreiung von den Rechtsgebühren gemäß § 8 Abs. 2 UWFG unberührt.
 (5d) Soweit die Forderungen gemäß Abs. 5c nicht verkauft werden, kann der Fonds Darlehensschuldnern aushaftender Forderungen, soweit diese die noch nicht fällige Darlehensschuld durch Leistung eines einmaligen Tilgungsbetrages vorzeitig zurückzahlen, einen Nachlaß gewähren. Dabei ist der Barwert nach finanzmathematischen Methoden zu berechnen. Der Fonds hat die Vorgangsweise hinsichtlich der Tilgungen im Einvernehmen mit dem Bundesminister für Finanzen festzusetzen. Das Ansuchen auf vorzeitige Rückzahlung ist bei der Geschäftsführung des Fonds einzubringen.
-(5e) Die Erlöse aus der Darlehensverwertung gemäß Abs. 5c und 5d sind im Fonds zu belassen, sofern die Erlöse nicht zur unmittelbaren Abdeckung von fälligen Verbindlichkeiten des Fonds gegenüber dem Bund erforderlich sind. In den Jahren 2000 bis 2003 dürfen dazu vom Fonds dem Bund nicht mehr als das Kapital sowie die in der Zwischenzeit aufgelaufenen rückgestellten Zinsen bezahlt werden.
+(5e) Die Erlöse aus den Darlehensverkäufen gemäß Abs. 5c und 5d sind im Fonds zu belassen, sofern die Erlöse nicht zur unmittelbaren Abdeckung von fälligen Verbindlichkeiten des Fonds erforderlich sind.
+(5f) Der Fonds hat dem Bund aus seinem Reinvermögen in den Jahren 2003 und 2004 jeweils Mittel im Ausmaß von 700 Millionen Schilling zu überweisen, die den Mitteln gemäß § 6 Abs. 1 Z 1 zuzuschlagen sind.
 (6) Der Personal- und Sachaufwand des Fonds im Abwicklungszeitraum ist, sofern seine Einnahmen nicht ausreichen, vom Bund zu ersetzen. Bezüglich dieser Mittel ist die Bestimmung gemäß § 3 Abs. 1 UWFG in bezug auf § 2 Abs. 1 Z 6 und 7 UWFG nicht anzuwenden.
 (7) Alle Rechte und Pflichten des Fonds, die auf Grund des Umweltfondsgesetzes, BGBl. Nr. 567/1983 in der Fassung BGBl. Nr. 325/1990, des § 12a WBFG und der §§ 10 bis 12 des Umwelt- und Wasserwirtschaftsfondsgesetzes, BGBl. Nr. 79/1987 in der Fassung BGBl. Nr. 237/1991 (UWFG), entstanden sind, gehen mit Inkrafttreten dieses Bundesgesetzes auf den Bund über. Die Wahrnehmung dieser Aufgaben ist in dem Vertrag gemäß § 11 entsprechend zu regeln.
 (7a) Die vom Fonds rückgestellten Mittel für zugesagte Zuschüsse für den Zweck der betrieblichen Umweltförderung sind dem Bund zu überweisen.
