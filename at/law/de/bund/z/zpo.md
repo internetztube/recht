@@ -3141,10 +3141,10 @@ Wenn ein nicht ausschließlich zur Ausübung der Gerichtsbarkeit in Handelssache
 In den Ausfertigungen der Urtheile ist insbesondere hervorzuheben, dass für die Ergreifung eines Rechtsmittels gegen das Urtheil, sowie für das Rechtsmittelverfahren überhaupt die Vertretung durch einen Rechtsanwalt erforderlich ist.
 
 ## § 448
-<!-- {"label":"§ 448","id":"NOR12020587","since":"1991-07-01","amended_by":"BGBl. Nr. 343/1989"} -->
+<!-- {"label":"§ 448","id":"NOR12020588","since":"1993-07-01","amended_by":"BGBl. Nr. 343/1989"} -->
 
 Mahnverfahren
-§ 448. (1) In Rechtsstreitigkeiten über Klagen, mit denen ausschließlich die Zahlung eines 75 000 S nicht übersteigenden Geldbetrags begehrt wird, hat das Gericht ohne vorhergehende mündliche Verhandlung und ohne Vernehmung des Beklagten einen durch die Unterlassung des Einspruchs bedingten Zahlungsbefehl zu erlassen, sofern nicht ein Zahlungsauftrag zu erlassen ist (§§ 548 bis 559).
+§ 448. (1) In Rechtsstreitigkeiten über Klagen, mit denen ausschließlich die Zahlung eines 100 000 S nicht übersteigenden Geldbetrags begehrt wird, hat das Gericht ohne vorhergehende mündliche Verhandlung und ohne Vernehmung des Beklagten einen durch die Unterlassung des Einspruchs bedingten Zahlungsbefehl zu erlassen, sofern nicht ein Zahlungsauftrag zu erlassen ist (§§ 548 bis 559).
 (2) Ein Zahlungsbefehl darf nicht erlassen werden, wenn
 - 1. die Klage zurückzuweisen ist;
 - 2. nach den Angaben in der Klage oder offenkundig (§ 269) die Forderung nicht klagbar, noch nicht fällig, von einer Gegenleistung abhängig oder der Beklagte unbekannten Aufenthalts ist.
