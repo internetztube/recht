@@ -198,11 +198,11 @@ Aufnahmsvoraussetzungen
 Aufnahmsbewerber mit dem erfolgreichen Abschluß der 4. Klasse der Hauptschule, die die vorstehenden Voraussetzungen in den leistungsdifferenzierten Pflichtgegenständen nicht erfüllen, haben aus jenen Pflichtgegenständen, in denen die Aufnahmsvoraussetzungen nicht erfüllt werden, eine Aufnahmsprüfung abzulegen. Aufnahmsbewerber mit dem erfolgreichen Abschluß der 8. Stufe der Volksschule haben in Deutsch, Mathematik und Lebender Fremdsprache eine Aufnahmsprüfung abzulegen.
 
 ## § 13
-<!-- {"label":"§ 13","id":"NOR12126157","since":"1997-04-01","amended_by":"BGBl. Nr. 769/1996"} -->
+<!-- {"label":"§ 13","id":"NOR12127816","since":"1998-01-10","amended_by":"BGBl. I Nr. 23/1998"} -->
 
 Reife- und Diplomprüfung
 § 13. (1) Die Ausbildung an den höheren land- und forstwirtschaftlichen Lehranstalten wird durch die Reife- und Diplomprüfung abgeschlossen.
-(2) Die erfolgreiche Ablegung der Reife- und Diplomprüfung an einer höheren land- und forstwirtschaftlichen Lehranstalt berechtigt zum Besuch eine Hochschule, für die die Reifeprüfung Immatrikulationsvoraussetzung ist, wobei nach den Erfordernissen der verschiedenen Studienrichtungen durch Verordnung des Bundesministers für Unterricht und kulturelle Angelegenheiten im Einvernehmen mit dem Bundesminister für Wissenschaft, Verkehr und Kunst zu bestimmen ist, in welchen Fällen Zusatzprüfungen zur Reifeprüfung abzulegen sind.
+(2) Die erfolgreiche Ablegung der Reife- und Diplomprüfung an einer höheren land- und forstwirtschaftlichen Lehranstalt berechtigt zum Besuch eine Hochschule, für die die Reifeprüfung Immatrikulationsvoraussetzung ist, wobei nach den Erfordernissen der verschiedenen Studienrichtungen durch Verordnung des Bundesministers für Unterricht und kulturelle Angelegenheiten im Einvernehmen mit dem Bundesminister für Wissenschaft und Verkehr zu bestimmen ist, in welchen Fällen Zusatzprüfungen zur Reifeprüfung abzulegen sind.
 
 ## § 14
 <!-- {"label":"§ 14","id":"NOR12118765","since":"1989-09-01","amended_by":"BGBl. Nr. 328/1988"} -->
@@ -300,11 +300,11 @@ Aufnahmsvoraussetzungen
 - 2. § 22 Abs. 1 Z 2 die Erwerbung des Diplomgrades gemäß § 35 des Allgemeinen Hochschul-Studiengesetzes an der Universität für Bodenkultur.
 
 ## § 25
-<!-- {"label":"§ 25","id":"NOR12126159","since":"1996-12-31","amended_by":"BGBl. Nr. 769/1996"} -->
+<!-- {"label":"§ 25","id":"NOR12127817","since":"1998-01-10","amended_by":"BGBl. I Nr. 23/1998"} -->
 
 Lehramts- und Befähigungsprüfung
 § 25. (1) Die Ausbildung an Land- und forstwirtschaftlichen berufspädagogischen Akademien schließt mit der Lehramts- und Befähigungsprüfung für den land- und forstwirtschaftlichen Lehr-, Beratungs- und Förderungsdienst ab. Die näheren Vorschriften über die Lehramts- und Befähigungsprüfung werden durch ein gesondertes Bundesgesetz geregelt.
-(2) Die erfolgreiche Ablegung einer Lehramtsprüfung berechtigt Personen, die die Land- und forstwirtschaftliche berufspädagogische Akademie nach einer Studienberechtigungsprüfung (§ 8c) besucht haben, zum Besuch einschlägiger Studienrichtungen an einer Hochschule, für die die Reifeprüfung Immatrikulationsvoraussetzung ist, sowie zum Besuch einer Pädagogischen. Akademie und einer Berufspädagogischen Akademie, sofern die neben der Reifeprüfung erforderlichen Aufnahmsvoraussetzungen erfüllt werden. Welche Studienrichtungen einschlägig und in welchen Fällen Zusatzprüfungen abzulegen sind, ist durch Verordnung des Bundesministers für Unterricht und kulturelle Angelegenheiten im Einvernehmen mit dem Bundesminister für Wissenschaft Verkehr und Kunst zu bestimmen.
+(2) Die erfolgreiche Ablegung einer Lehramtsprüfung berechtigt Personen, die die Land- und forstwirtschaftliche berufspädagogische Akademie nach einer Studienberechtigungsprüfung (§ 8c) besucht haben, zum Besuch einschlägiger Studienrichtungen an einer Hochschule, für die die Reifeprüfung Immatrikulationsvoraussetzung ist, sowie zum Besuch einer Pädagogischen. Akademie und einer Berufspädagogischen Akademie, sofern die neben der Reifeprüfung erforderlichen Aufnahmsvoraussetzungen erfüllt werden. Welche Studienrichtungen einschlägig und in welchen Fällen Zusatzprüfungen abzulegen sind, ist durch Verordnung des Bundesministers für Unterricht und kulturelle Angelegenheiten im Einvernehmen mit dem Bundesminister für Wissenschaft und Verkehr zu bestimmen.
 
 ## § 26
 <!-- {"label":"§ 26","id":"NOR12118777","since":"1989-09-01","amended_by":"BGBl. Nr. 328/1988"} -->
@@ -415,7 +415,7 @@ Bundeslehranstalten
 § 34. Soweit in diesem Bundesgesetz auf Bestimmungen anderer Bundesgesetze verwiesen wird, sind diese in ihrer jeweils geltenden Fassung anzuwenden.
 
 ## § 35
-<!-- {"label":"§ 35","id":"NOR12126160","since":"1996-12-31","amended_by":"BGBl. Nr. 769/1996"} -->
+<!-- {"label":"§ 35","id":"NOR12127820","since":"1998-01-10","amended_by":"BGBl. I Nr. 23/1998"} -->
 
 Inkrafttreten
 § 35. (1) Die folgenden Bestimmungen dieses Bundesgesetzes in der Fassung des Bundesgesetzes BGBl. Nr. 647/1994 treten in Kraft:
@@ -425,16 +425,19 @@ Inkrafttreten
 (3) Die nachstehenden Bestimmungen dieses Bundesgesetzes in der Fassung des Bundesgesetzes BGBl. Nr. 769/1996 treten wie folgt in Kraft:
 - 1. § 5 Abs. 1 und 3, § 6 Abs. 1, 4 und 5, § 8a Abs. 1 und 2, § 8b Abs. 2, § 8c Abs. 4, § 15, § 19 samt Überschrift, § 25 Abs. 2, § 32 Abs. 1 sowie § 36 Z 2, 3, 5 und 6 mit Ablauf des Tages der Kundmachung im Bundesgesetzblatt und
 - 2. § 12 samt Überschrift und § 13 samt Überschrift mit 1. April 1997.
+(3a) Die nachstehend genannten Bestimmungen dieses Bundesgesetzes in der Fassung des Bundesgesetzes BGBl. I Nr. 23/1998 treten wie folgt in Kraft:
+- 1. § 13 Abs. 2, § 25 Abs. 2 sowie § 36 Z 3 treten mit Ablauf des Tages der Kundmachung im Bundesgesetzblatt in Kraft,
+- 2. die Überschrift des IIa. Hauptstückes, § 31a Abs. 1 sowie § 31c samt Überschrift treten mit 1. Jänner 1998 in Kraft.
 (4) Verordnungen auf Grund der Änderungen durch die in den vorstehenden Absätzen genannten Bundesgesetze können bereits von dem ihrer Kundmachung folgenden Tag an erlassen werden. Sie dürfen frühestens mit dem jeweils in den vorstehenden Absätzen genannten Zeitpunkt in Kraft gesetzt werden.
 
 ## § 36
-<!-- {"label":"§ 36","id":"NOR12126154","since":"1996-12-31","amended_by":"BGBl. Nr. 769/1996"} -->
+<!-- {"label":"§ 36","id":"NOR12127821","since":"1998-01-10","amended_by":"BGBl. I Nr. 23/1998"} -->
 
 Vollziehung
 § 36. Mit der Vollziehung dieses Bundesgesetzes ist betraut:
 - 1. hinsichtlich § 4 Abs. 1, 2 und 4, § 7 Z 8 und 9, § 8, § 11 Abs. 2 letzter Satz, § 14, § 16 Abs. 2, § 26, § 30 und § 32 Abs. 2 der Bundesminister für Land- und Forstwirtschaft;
 - 2. hinsichtlich § 6 Abs. 3, § 8a, § 8b Abs. 2 sowie § 15 zweiter Satz der Bundesminister für Unterricht und kulturelle Angelegenheiten im Einvernehmen mit dem Bundesminister für Land- und Forstwirtschaft;
-- 3. hinsichtlich § 13 Abs. 2 und § 25 Abs. 2 der Bundesminister für Unterricht und kulturelle Angelegenheiten im Einvernehmen mit dem Bundesminister für Wissenschaft, Verkehr und Kunst,
+- 3. hinsichtlich § 13 Abs. 2 und § 25 Abs. 2 der Bundesminister für Unterricht und kulturelle Angelegenheiten im Einvernehmen mit dem Bundesminister für Wissenschaft und Verkehr,
 - 4. hinsichtlich § 4 Abs. 3, § 19 Abs. 1 und 2, § 20, § 27 und § 31 der Bundesminister für Land- und Forstwirtschaft im Einvernehmen mit dem Bundesminister für Finanzen;
 - 5. hinsichtlich § 19 Abs. 3 der Bundesminister für Land- und Forstwirtschaft im Einvernehmen mit dem Bundesminister für Unterricht und kulturelle Angelegenheiten und dem Bundesminister für Finanzen;
 - 6. hinsichtlich der übrigen Bestimmungen der Bundesminister für Unterricht und kulturelle Angelegenheiten.
