@@ -814,7 +814,7 @@ Das Körperschaftsteuergesetz 1988, zuletzt geändert durch BGBl. Nr. 699/1991, 
   - b) Eigenkapital im Sinne des § 7 Abs. 6 des Wohnungsgemeinnützigkeitsgesetzes, das zu Beginn des ersten Wirtschaftsjahres, das nach dem 31. Dezember 1992 endet, vorhanden ist, gilt am Schluß des unmittelbar vorangegangenen Wirtschaftsjahres als gebildet.
 
 ## Art. 4
-<!-- {"label":"Art. 4","id":"NOR40039313","since":"2003-02-04","amended_by":"BGBl. I Nr. 5/2003"} -->
+<!-- {"label":"Art. 4","id":"NOR40043023","since":"2003-08-13","amended_by":"BGBl. I Nr. 63/2003"} -->
 
 **ARTIKEL IV**
 **Inkrafttreten und Vollziehung**
@@ -827,7 +827,7 @@ Das Körperschaftsteuergesetz 1988, zuletzt geändert durch BGBl. Nr. 699/1991, 
 - 7. § 20, § 22 Abs. 1 Z 4, 11 bis 13 und Abs. 2, § 23, § 27 Z 1, § 28 Abs. 3, § 39 Abs. 18 und Art. IV Abs. 2 und 3 in der Fassung des Bundesgesetzes BGBl. Nr. 68/1991 treten mit 1. März 1991 in Kraft.
 - 8. § 14 Abs. 1 in der Fassung des Bundesgesetzes BGBl. Nr. 606/1991 tritt mit Ablauf des 30. September 1992 in Kraft.
 - 9. § 14 Abs. 1 in der Fassung des Bundesgesetzes BGBl. Nr. 827/1992 tritt mit 1. Oktober 1992, § 30 Abs. 3 in der Fassung des Bundesgesetzes BGBl. Nr. 827/1992 tritt mit dem Inkrafttreten des Abkommens über den Europäischen Wirtschaftsraum *) in Kraft.
-- 10. § 1, § 7 Abs. 1, Abs. 3 Z 5 und Abs. 6, § 10 Abs. 2 und 3, § 11 Abs. 1 und 3, § 28 Abs. 7 und Abs. 8 Z 6, § 36 Abs. 1, § 36a und § 39 Abs. 3 in der Fassung des Bundesgesetzes BGBl. Nr. 253/1993 treten mit 21. April 1993 in Kraft.
+- 10. § 1, § 7 Abs. 1, Abs. 3 Z 5 und Abs. 6, § 10 Abs. 2 und 3, § 11 Abs. 1 und 3, § 28 Abs. 7 und Abs. 8 Z 6, § 36 Abs. 1, § 36a und § 39 Abs. 3 in der Fassung des Bundesgesetzes BGBl. Nr. 253/1993 sowie § 39 Absatz 17a treten mit 21. April 1993 in Kraft.
 - 11. § 2 Z 1 bis 3, § 3 Abs. 2, § 5 Abs. 2, § 6 Abs. 1 und 2, § 7 Abs. 1 und Abs. 3 Z 4a und Z 9, § 8 Abs. 3, § 9, § 9a, § 9b, § 10 Abs. 1, § 10a, § 11 Abs. 4, § 13 Abs. 2 und Abs. 2a bis 2c, § 13 Abs. 3 und Abs. 5 bis 7, § 14 Abs. 1 bis 3, Abs. 3a und Abs. 5 sowie Abs. 7 bis 9, § 14a Abs. 3, § 14b Abs. 1 und 3, § 14c Abs. 2, § 14d Abs. 1 bis 5 sowie Abs. 7 und 9, § 15a, § 15b, § 15c, § 16, § 17 Abs. 4 und 6, § 18, § 19 Abs. 1, § 20 Abs. 1 Z 1, Abs. 2 Z 1 und 2, Abs. 5 Z 3, § 21 Abs. 1 Z 1 und Abs. 4, § 22 Abs. 1 Z 2a, 6, 6a, 7, 10 und 11a, § 22 Abs. 2 und 3, § 23 Abs. 4a und 5, § 26, § 28 Abs. 8 Z 6, § 29 Abs. 5, § 33 Abs. 2, § 36a, § 39 Abs. 4a, Abs. 8 Z 1, Abs. 9, 10 und 14, § 39 Abs. 18 Z 2 bis 4, § 39 Abs. 19 und 20, § 40, Art. II, III und IV Abs. 2 Z 1 und 2 in der Fassung des Bundesgesetzes BGBl. Nr. 800/1993 treten mit 1. Jänner 1994 in Kraft.
 (1a) § 19 Abs. 3, § 20 Abs. 1 Z 1 lit. a und b, § 22 Abs. 4 Z 2 und 7 in der Fassung des Bundesgesetzes BGBl. I Nr. 22/1997 treten mit 1. März 1997 in Kraft.
 (1b) § 16 Abs. 5a und § 22 Abs. 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 22/1997 sind für Abrechnungsperioden anzuwenden, die nach dem 31. Dezember 1997 beginnen.
