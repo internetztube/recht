@@ -118,7 +118,10 @@ Dienststellenausschüsse
 - d) bei der Einführung neuer Arbeitsmethoden und von Systemen zur automationsunterstützten Ermittlung, Verarbeitung und Übermittlung von personenbezogenen Daten der Bediensteten, die über die Ermittlung von allgemeinen Angaben zur Person oder über die Ermittlung von fachlichen Voraussetzungen hinausgehen.
 (3) Dem Dienststellenausschuß sind schriftlich mitzuteilen:
 - a) die Aufnahme, Dienstzuteilung und Versetzung sowie die Abberufung eines Bediensteten von seiner bisherigen Verwendung (Funktion), und zwar bevor eine solche Verfügung getroffen wird;
-- b) die Absicht, im Sinne des § 6 Abs. 7 des Hochschulassistentengesetzes 1962, BGBl. Nr. 216, einem Weiterbestellungsantrag eines Universitätsassistenten, Vertragsassistenten oder eines Mitarbeiters im Lehrbetrieb an einer Universität nicht stattzugeben (einen Weiterbestellungsantrag eines Hochschulassistenten, Vertragsassistenten oder einer künstlerischen bzw. wissenschaftlichen Hilfskraft an einer Hochschule künstlerischer Richtung nicht zu befürworten) bzw. einen Antrag eines Universitäts- bzw. Hochschulassistenten auf Überleitung in ein dauerndes Dienstverhältnis gemäß § 10 des Hochschulassistentengesetzes 1962 abzulehnen;
+- b) die Absicht
+  - aa) einen Antrag auf Umwandlung des Dienstverhältnisses eines Universitäts(Hochschul)assistenten in ein Dienstverhältnis auf unbestimmte Zeit nicht zu befürworten,
+  - bb) einen Vertragsassistenten nicht mehr weiterzubestellen und
+  - cc) das Dienstverhältnis eines Mitarbeiters im Lehrbetrieb an Universitäten (Hochschulen) nicht zu verlängern;
 - c) die beabsichtigte Erstattung einer Disziplinaranzeige oder die beabsichtigte Erlassung einer Disziplinarverfügung und die Art der Beendigung des Disziplinarverfahrens;
 - d) eine Unfallsanzeige;
 - e) die Versetzung eines Bediensteten in den Ruhestand, sofern sie gesetzlich vorgeschrieben ist;
