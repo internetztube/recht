@@ -123,18 +123,18 @@ language_status: "official"
 (3) Erkennt das Gericht nicht auf Vernichtung oder Unbrauchbarmachung der beschlagnahmten Umgehungsvorrichtungen, so hat der Antragsteller dem von der Beschlagnahme Betroffenen alle dadurch verursachten Vermögensschäden zu ersetzen. Kommt es infolge einer von den Parteien getroffenen Vereinbarung zu keiner Entscheidung über den Antrag auf Vernichtung oder Unbrauchbarmachung, so kann der Betroffene den Ersatzanspruch nur erheben, wenn er sich diesen in der Vereinbarung vorbehalten hat. Der Ersatzanspruch ist im Zivilrechtsweg geltend zu machen.
 
 ## § 13
-<!-- {"label":"§ 13","id":"NOR40009641","since":"2000-07-12"} -->
+<!-- {"label":"§ 13","id":"NOR40017350","since":"2001-04-01","amended_by":"BGBl. I Nr. 32/2001"} -->
 
-5. Abschnitt
-Verwaltungsrechtliche Bestimmungen
-Verwaltungsübertretung
+**5. Abschnitt**
+**Verwaltungsrechtliche Bestimmungen**
+**Verwaltungsübertretung**
 § 13. (1) Eine Verwaltungsübertretung begeht und ist mit Geldstrafe bis zu 15 000 Euro zu bestrafen, wer gewerbsmäßig (§ 70 StGB) und wissentlich
 - 1. Umgehungsvorrichtungen installiert, wartet, instand setzt oder austauscht oder
 - 2. durch Werbung, Direktmarketing, Sponsoring oder andere Öffentlichkeitsarbeit zum Kauf, zur Miete oder zur Pacht von Umgehungsvorrichtungen anregt.
 (2) Ebenso ist zu bestrafen, wer vorsätzlich als Inhaber oder Leiter eines Unternehmens eine im Betrieb des Unternehmens von einem Bediensteten oder Beauftragten begangene Handlung im Sinn des Abs. 1 nicht verhindert.
 (3) Die Bestimmung des § 10 Abs. 4 über die Straflosigkeit eines im Betrieb eines Unternehmens tätigen Bediensteten oder Beauftragten ist anzuwenden.
 (4) Wer Umgehungsvorrichtungen ausschließlich zum privaten Gebrauch verwendet, ist nicht wegen Anstiftung oder Beihilfe (§ 7 VStG) zu bestrafen.
-(5) Eine Verwaltungsübertretung nach Abs. 1 oder 2 liegt nicht vor, wenn die Tat den Tatbestand einer in die Zuständigkeit der Gerichte fallenden strafbaren Handlung bildet oder nach anderen Verwaltungsstrafbestimmungen mit strengerer Strafe bedroht ist.
+(5) Eine Verwaltungsübertretung nach Abs. 1 oder 2 liegt nicht vor, wenn die Tat den Tatbestand einer in die Zuständigkeit der Gerichte fallenden strafbaren Handlung bildet oder nach anderen Verwaltungsstrafbestimmungen mit strengerer Strafe bedroht ist. Verwaltungsstrafen sind von der KommAustria zu verhängen.
 
 ## § 14
 <!-- {"label":"§ 14","id":"NOR40009642","since":"2000-07-12"} -->
@@ -155,3 +155,9 @@ Verwaltungsübertretung
 
 **Hinweis auf Umsetzung**
 § 16. Mit diesem Bundesgesetz wird die Richtlinie 98/84/EG über den rechtlichen Schutz von zugangskontrollierten Diensten und von Zugangskontrolldiensten, ABl. L 320 vom 28. November 1998, S 54, umgesetzt.
+
+## § 17
+<!-- {"label":"§ 17","id":"NOR40017351","since":"2001-04-01","amended_by":"BGBl. I Nr. 32/2001"} -->
+
+**In-Kraft-Treten**
+§ 17. Die Bestimmungen des § 13 Abs. 5 und § 17 in der Fassung des Bundesgesetzes BGBl. I Nr. 32/2001 treten mit 1. April 2001 in Kraft.
