@@ -1,0 +1,60 @@
+---
+title: "Steinmetzmeister-Verordnung"
+short: "Steinmetzmeister-Verordnung"
+type: "verordnungen"
+first_published: "BGBl. II Nr. 86/2003"
+source_id: "20002495"
+country: "at"
+level: "bund"
+language: "de"
+language_status: "official"
+---
+
+# Steinmetzmeister-Verordnung
+
+## § 1
+<!-- {"label":"§ 1","id":"NOR40039020","since":"2003-01-29"} -->
+
+**Zugangsvoraussetzungen**
+§ 1. (1) Durch die im Folgenden angeführten Belege ist die fachliche Qualifikation zum Antritt des Gewerbes der Steinmetzmeister einschließlich Kunststeinerzeuger und Terrazzomacher (§ 94 Z 66 GewO 1994) als erfüllt anzusehen:
+- 1. das Zeugnis über die erfolgreich abgelegte Befähigungsprüfung oder
+- 2. Zeugnisse über eine ununterbrochene sechsjährige einschlägige Tätigkeit als Selbstständiger oder als Betriebsleiter oder
+- 3. Zeugnisse über eine ununterbrochene dreijährige einschlägige Tätigkeit als Selbstständiger oder als Betriebsleiter, wenn der vorherige Abschluss einer mindestens dreijährigen staatlich oder von einer zuständigen Berufs- oder Handelsinstitution anerkannten Ausbildung gemäß Abs. 2 nachgewiesen wird, oder
+- 4. Zeugnisse über eine ununterbrochene dreijährige einschlägige Tätigkeit als Selbstständiger, wenn für die betreffende Tätigkeit eine mindestens fünfjährige einschlägige Tätigkeit als Unselbstständiger nachgewiesen wird, oder
+- 5. Zeugnisse über eine ununterbrochene fünfjährige fachspezifische Tätigkeit in leitender Stellung, davon eine mindestens dreijährige Tätigkeit mit technischen Aufgaben und mit der Verantwortung für mindestens eine Abteilung des Unternehmens, wenn der vorherige erfolgreiche Abschluss einer mindestens dreijährigen staatlich oder von einer zuständigen Berufs- oder Handelsinstitution anerkannten Ausbildung gemäß Abs. 2 nachgewiesen wird.
+(2) Ausbildungen im Sinne von Abs. 1 Z 3 und Z 5 sind die Studienrichtung Architektur oder Bauingenieurwesen oder Wirtschaftsingenieurwesen - Bauwesen oder ein fachlich einschlägiger mindestens dreijähriger Fachhochschul-Studiengang oder eine berufsbildende höhere Schule oder deren Sonderformen, deren Ausbildung im Bereich Bautechnik mit einem für das reglementierte Gewerbe spezifischen Schwerpunkt liegt, oder die erfolgreiche Ablegung der Lehrabschlussprüfung im Lehrberuf Steinmetz oder eine andere mindestens dreijährige staatlich oder von einer zuständigen Berufs- oder Handelsinstitution anerkannte Ausbildung mit vergleichbarer Schwerpunktsetzung.
+
+## § 2
+<!-- {"label":"§ 2","id":"NOR40039021","since":"2003-01-29"} -->
+
+§ 2. (1) Durch die im Folgenden angeführten Belege ist die fachliche Qualifikation für die Tätigkeiten der Kunststeinerzeuger als erfüllt anzusehen:
+- 1. Zeugnisse über eine Ausbildung nach § 1 oder
+- 2. die erfolgreich abgelegte Befähigungsprüfung oder
+- 3. Zeugnisse über den erfolgreichen Abschluss einer mindestens dreijährigen berufsbildenden Schule im Bereich Bautechnik oder Steinmetzerei oder
+- 4. Zeugnisse über eine ununterbrochene sechsjährige einschlägige Tätigkeit als Selbstständiger oder als Betriebsleiter oder
+- 5. Zeugnisse über eine ununterbrochene dreijährige einschlägige Tätigkeit als Selbstständiger oder als Betriebsleiter, wenn der vorherige Abschluss einer mindestens dreijährigen staatlich oder von einer zuständigen Berufs- oder Handelsinstitution anerkannten Ausbildung gemäß Abs. 2 nachgewiesen wird, oder
+- 6. Zeugnisse über eine ununterbrochene dreijährige einschlägige Tätigkeit als Selbstständiger, wenn für die betreffende Tätigkeit eine mindestens fünfjährige einschlägige Tätigkeit als Unselbstständiger nachgewiesen wird, oder
+- 7. Zeugnisse über eine ununterbrochene fünfjährige fachspezifische Tätigkeit in leitender Stellung, davon eine mindestens dreijährige Tätigkeit mit technischen Aufgaben und mit der Verantwortung für mindestens eine Abteilung des Unternehmens, wenn der vorherige erfolgreiche Abschluss einer mindestens dreijährigen staatlich oder von einer zuständigen Berufs- oder Handelsinstitution anerkannten Ausbildung gemäß Abs. 2 nachgewiesen wird.
+(2) Ausbildungen im Sinne von Abs. 1 Z 5 und Z 7 sind die Studienrichtung Architektur oder Bauingenieurwesen oder Wirtschaftsingenieurwesen - Bauwesen oder ein fachlich einschlägiger mindestens dreijähriger Fachhochschul-Studiengang, oder eine berufsbildende höhere Schule oder deren Sonderformen, deren Ausbildung im Bereich Bautechnik mit einem für das reglementierte Gewerbe spezifischen Schwerpunkt liegt, oder die erfolgreiche Ablegung der Lehrabschlussprüfung im Lehrberuf Betonfertiger - Betonwerksteinerzeugung (ehemals Kunststeinerzeuger) oder Betonfertiger - Terrazzoherstellung oder Betonfertiger-Betonwarenerzeugung oder eine andere mindestens dreijährige staatlich oder von einer zuständigen Berufs- oder Handelsinstitution anerkannte Ausbildung mit entsprechender Schwerpunktsetzung.
+
+## § 3
+<!-- {"label":"§ 3","id":"NOR40039022","since":"2003-01-29"} -->
+
+§ 3. (1) Durch die im Folgenden angeführten Belege ist die fachliche Qualifikation für die Tätigkeiten der Terrazzomacher als erfüllt anzusehen:
+- 1. Zeugnisse über eine Ausbildung nach § 1 oder
+  - 2. a) die erfolgreich abgelegte Befähigungsprüfung und
+  - b) eine mindestens einjährige fachliche Tätigkeit oder
+- 3. Zeugnisse über
+  - a) den erfolgreichen Abschluss der Studienrichtung Bauingenieurwesen, Wirtschaftsingenieurwesen - Bauwesen oder Architektur oder einer berufsbildenden höheren Schule oder deren Sonderformen, deren Ausbildung im Bereich Bautechnik mit einem für das sonstige reglementierte Gewerbe spezifischen Schwerpunkt liegt, oder eines fachlich einschlägigen mindestens dreijährigen Fachhochschul Studienganges oder die erfolgreiche Ablegung der Lehrabschlussprüfung im Lehrberuf Betonfertiger Terrazzoherstellung (ehemals Terrazzomacher) oder Betonfertiger - Betonwerksteinerzeugung oder den erfolgreichen Abschluss der Baufachschule oder der Fachschule für Steinmetzerei und
+  - b) eine mindestens sechsmonatige fachliche Tätigkeit oder
+- 4. Zeugnisse über eine ununterbrochene sechsjährige einschlägige Tätigkeit als Selbstständiger oder als Betriebsleiter oder
+- 5. Zeugnisse über eine ununterbrochene dreijährige einschlägige Tätigkeit als Selbstständiger oder als Betriebsleiter, wenn der vorherige Abschluss einer mindestens dreijährigen staatlich oder von einer zuständigen Berufs- oder Handelsinstitution anerkannten Ausbildung gemäß Abs. 2 nachgewiesen wird, oder
+- 6. Zeugnisse über eine ununterbrochene dreijährige einschlägige Tätigkeit als Selbstständiger, wenn für die betreffende Tätigkeit eine mindestens fünfjährige einschlägige Tätigkeit als Unselbstständiger nachgewiesen wird, oder
+- 7. Zeugnisse über eine ununterbrochene fünfjährige fachspezifische Tätigkeit in leitender Stellung, davon eine mindestens dreijährige Tätigkeit mit technischen Aufgaben und mit der Verantwortung für mindestens eine Abteilung des Unternehmens, wenn der vorherige erfolgreiche Abschluss einer mindestens dreijährigen staatlich oder von einer zuständigen Berufs- oder Handelsinstitution anerkannten Ausbildung gemäß Abs. 2 nachgewiesen wird.
+(2) Ausbildungen im Sinne von Abs. 1 Z 5 und Z 7 sind die Studienrichtung Architektur oder Bauingenieurwesen oder Wirtschaftsingenieurwesen - Bauwesen oder ein fachlich einschlägiger mindestens dreijähriger Fachhochschul-Studiengang oder eine berufsbildende höhere Schule oder deren Sonderformen, deren Ausbildung im Bereich Bautechnik mit einem für das reglementierte Gewerbe spezifischen Schwerpunkt liegt, Baufachschule, Fachschule für Steinmetzerei oder die erfolgreiche Ablegung der Lehrabschlussprüfung im Lehrberuf Betonfertiger-Terrazzoherstellung (ehemals Terrazzomacher) oder Betonfertiger- Betonwerksteinerzeugung oder eine andere mindestens dreijährige staatlich oder von einer zuständigen Berufs- oder Handelsinstitutionen anerkannte Ausbildung mit entsprechender Schwerpunktsetzung.
+
+## § 4
+<!-- {"label":"§ 4","id":"NOR40039023","since":"2003-01-29"} -->
+
+**Übergangsbestimmung**
+§ 4. Zeugnisse über die erfolgreich abgelegte Konzessionsprüfung für das Gewerbe der Steinmetzmeister, die gemäß der Verordnung des Bundesministers für Handel, Gewerbe und Industrie vom 27. Februar 1990, BGBl. Nr. 107, in der Fassung der Kundmachung BGBl. Nr. 37/1996 über den Befähigungsnachweis für die Konzessionierten Baugewerbe erworben worden sind, sowie Zeugnisse über die erfolgreich abgelegte Befähigungsprüfung für das Gewerbe der Steinmetzmeister, die gemäß der Verordnung des Bundesministers für wirtschaftliche Angelegenheiten über den Befähigungsnachweis für die Baugewerbe (Baugewerbe-Befähigungsnachweisverordnung), BGBl. Nr. 294/1996, erworben worden sind, gelten als Zeugnisse über die erfolgreich abgelegte Prüfung gemäß § 1 Abs. 1 Z 1.
