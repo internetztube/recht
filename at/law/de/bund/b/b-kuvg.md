@@ -13,7 +13,7 @@ language_status: "official"
 # Beamten-Kranken- und Unfallversicherungsgesetz
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR12116993","since":"1999-01-01","amended_by":"BGBl. I Nr. 10/1999"} -->
+<!-- {"label":"§ 1","id":"NOR40021428","since":"2001-08-01","amended_by":"BGBl. I Nr. 102/2001"} -->
 
 **ERSTER TEIL**
 **Allgemeine Bestimmungen**
@@ -38,14 +38,17 @@ language_status: "official"
   - b) die Bürgermeister und die übrigen Mitglieder der Gemeindevertretungen sowie die Ortsvorsteher (Ortsvertreter), sofern sie nicht Mitglieder der Gemeindevertretung sind;
 - 11. der Präsident, der Vizepräsident und die übrigen Mitglieder des Verfassungsgerichtshofes;
 - 12. Personen, die auf Grund einer der in Z. 8 bis 11 angeführten Funktionen einen Ruhe(Versorgungs)bezug, eine laufende Zuwendung oder nach landesgesetzlicher Regelung einen außerordentlichen Versorgungsgenuß beziehen, solange sie ihren Wohnsitz im Inland haben;
-- 13. die ehrenamtlich tätigen Bewährungshelfer im Sinne des Bewährungshilfegesetzes, BGBl. Nr. 146/1969;
+- 13. die ehrenamtlich tätigen Bewährungshelfer im Sinne des Bewährungshilfegesetzes, BGBl. Nr. 146/1969, sowie die ehrenamtlich tätigen Sachwalter im Sinne des Vereinssachwalter- und Patientenanwaltsgesetzes, BGBl. Nr. 156/1990;
   - 14. a) die Arbeiter des Bundes, die der Österreichischen Salinen Aktiengesellschaft zur Dienstleistung zugewiesen sind und
   - b) Personen, die Anspruch auf eine Pensionsleistung nach der Salinenarbeiter-Pensionsordnung 1967, BGBl. Nr. 5/1968, haben;
 - 15. Mitglieder der Vollzugskommissionen nach § 18 des Strafvollzugsgesetzes, BGBl. Nr. 144/1969;
 - 16. der Amtsführende Präsident eines Landesschulrates oder des Stadtschulrates für Wien;
-- 17. Bedienstete des Bundes,
-  - a) deren Dienstverhältnis gemäß dem Vertragsbedienstetengesetz 1948, BGBl. Nr. 86, nach Ablauf des 31. Dezember 1998 begründet wird, oder
-  - b) auf deren öffentlich-rechtliches Dienstverhältnis gemäß § 136b Abs. 4 BDG 1979 die für Vertragsbedienstete des Bundes geltenden besoldungs- und sozialversicherungsrechtlichen Vorschriften anzuwenden sind;
+  - 17. a) Bedienstete des Bundes,
+    - aa) deren Dienstverhältnis nach dem Vertragsbedienstetengesetz 1948, BGBl. Nr. 86, nach Ablauf des 31. Dezember 1998 begründet wird oder
+    - bb) auf deren öffentlich-rechtliches Dienstverhältnis nach § 136b Abs. 4 BDG 1979 die für Vertragsbedienstete des Bundes geltenden besoldungs- und sozialversicherungsrechtlichen Vorschriften anzuwenden sind;
+  - b) Bedienstete der Länder, Gemeindeverbände und Gemeinden,
+    - aa) deren Dienstverhältnis auf einer dem Vertragsbedienstetengesetz 1948 gleichartigen landesgesetzlichen Regelung beruht und nach Ablauf des 31. Dezember 2000 begründet wird oder
+    - bb) auf deren öffentlich-rechtliches Dienstverhältnis nach einer dem § 136b Abs. 4 BDG 1979 gleichartigen landesgesetzlichen Regelung die für Vertragsbedienstete geltenden besoldungs- und sozialversicherungsrechtlichen Vorschriften anzuwenden sind;
 - 18. Personen, die auf Grund eines Dienstverhältnisses gemäß Z 17
   - a) eine Pension nach dem Allgemeinen Sozialversicherungsgesetz (ASVG), BGBl. Nr. 189/1955, beziehen oder
   - b) Übergangsgeld gemäß § 306 ASVG beziehen, wenn die Pension gemäß § 86 Abs. 3 Z 2 letzter Satz ASVG nicht angefallen ist und sie nicht gemäß § 4 Abs. 1 Z 8 ASVG versichert sind,
@@ -55,7 +58,7 @@ solange sie ihren Wohnsitz im Inland haben.
 (4) Der Wohnsitz in Grenzorten der benachbarten Staaten ist dem Wohnsitz im Inland gleichzuhalten. Als Grenzort gilt ein im Ausland gelegener Ort, wenn die Ortsgrenze von der österreichischen Staatsgrenze nicht mehr als zehn Kilometer in der Luftlinie entfernt ist.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR12113517","since":"2000-01-01","amended_by":"BGBl. I Nr. 139/1997"} -->
+<!-- {"label":"§ 2","id":"NOR40021430","since":"2001-08-01","amended_by":"BGBl. I Nr. 102/2001"} -->
 
 **Ausnahmen von der Krankenversicherung**
 § 2. (1) Von der Krankenversicherung sind – unbeschadet der Bestimmung des Abs. 2 – ausgenommen:
@@ -83,19 +86,20 @@ Krankenfürsorgeeinrichtung der Beamten der Stadtgemeinde Hallein;
 (Anm.: Z 3 aufgehoben durch BGBl. Nr. 414/1996)
 - 4. die Versicherungsvertreter in den Verwaltungskörpern der Versicherungsanstalt öffentlich Bediensteter sowie die Mitglieder des Beirates gemäß den §§ 149a ff.;
 (Anm.: Z 5 aufgehoben durch BGBl. I Nr. 139/1997)
-- 6. die ehrenamtlich tätigen Bewährungshelfer im Sinne des Bewährungshilfegesetzes;
+- 6. die ehrenamtlich tätigen Bewährungshelfer im Sinne des Bewährungshilfegesetzes sowie die ehrenamtlich tätigen Sachwalter im Sinne des Vereinssachwalter- und Patientenanwaltsgesetzes;
 - 7. die Mitglieder der Vollzugskommissionen nach § 18 des Strafvollzugsgesetzes;
 - 8. die im § 1 Abs. 1 bezeichneten Personen, die Zivildienst im Sinne des Zivildienstgesetzes 1986, BGBl. Nr. 679, leisten.
 (2) Die Versicherung der Lehrer des Bundeslandes Wien und der Bezieher einer im Zusammenhang mit einem solchen Dienstverhältnis gewährten Pensionsleistung der in § 1 Abs. 1 Z. 7 bezeichneten Art wird durch die Bestimmung des Abs. 1 Z. 2 nicht berührt.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR12116994","since":"1999-01-01","amended_by":"BGBl. I Nr. 10/1999"} -->
+<!-- {"label":"§ 3","id":"NOR40021431","since":"2001-08-01","amended_by":"BGBl. I Nr. 102/2001"} -->
 
 **Ausnahmen von der Unfallversicherung**
 § 3. Von der Unfallversicherung sind ausgenommen:
 - 1. Dienstnehmer, die auf Grund der die Unfallversicherung nach diesem Bundesgesetz begründenden Beschäftigung der Pflichtversicherung in der Unfallversicherung nach dem Allgemeinen Sozialversicherungsgesetz unterliegen, für die Dauer dieser Versicherung;
 - 2. Personen, denen bei einem Dienstunfall oder einer Berufskrankheit Anspruch auf Leistungen zusteht, die den Leistungen der Unfallversicherung nach diesem Bundesgesetz mindestens gleichwertig sind, sofern dieser Anspruch auf einem der in § 1 bezeichneten Dienstverhältnisse oder auf einer der dort bezeichneten Funktionen beruht. Die Gleichwertigkeit ist als gegeben anzunehmen, wenn die Leistungsansprüche auf einer landesgesetzlichen Regelung über Unfallfürsorge beruhen. Andernfalls entscheidet das Bundesministerium für soziale Verwaltung über die Gleichwertigkeit, wobei die Gesamtansprüche mit Rücksicht auf den besonderen Personenkreis nach Billigkeit zu veranschlagen sind.
-- 3. Personen, die Anspruch auf eine Pensionsleistung bzw. auf Übergangsgeld der in § 1 Abs. 1 Z. 7, 12, 14 lit. b oder 18 bezeichneten Art haben, es sei denn, daß sie gleichzeitig eine der in § 1 Abs. 1 Z. 8 bis 11 angeführten Funktionen ausüben; sowie die im § 2 Abs. 1 Z 8 bezeichneten Personen.
+- 3. Personen, die Anspruch auf eine Pensionsleistung bzw. auf Übergangsgeld der in § 1 Abs. 1 Z. 7, 12, 14 lit. b oder 18 bezeichneten Art haben, es sei denn, daß sie gleichzeitig eine der in § 1 Abs. 1 Z. 8 bis 11 angeführten Funktionen ausüben; sowie die im § 2 Abs. 1 Z 8 bezeichneten Personen;
+- 4. Personen, die Anspruch auf einen Emeritierungsbezug haben.
 
 ## § 4
 <!-- {"label":"§ 4","id":"NOR12095344","since":"1996-08-01","amended_by":"BGBl. Nr. 414/1996"} -->
@@ -130,13 +134,13 @@ Krankenfürsorgeeinrichtung der Beamten der Stadtgemeinde Hallein;
 (4) Abweichend von Abs. 1 Z 1 endet die Versicherung bei den in § 1 Abs. 1 Z 17 genannten Versicherten erst mit dem Ende des Entgeltanspruches, wenn der Zeitpunkt, in dem der Anspruch auf Entgelt endet, nicht mit dem Zeitpunkt des Endes des Dienstverhältnisses zusammenfällt.
 
 ## § 7
-<!-- {"label":"§ 7","id":"NOR12117794","since":"1999-08-01","amended_by":"BGBl. I Nr. 174/1999"} -->
+<!-- {"label":"§ 7","id":"NOR40021434","since":"2001-08-01","amended_by":"BGBl. I Nr. 102/2001"} -->
 
 **Unterbrechung der Versicherung**
 § 7. (1) Die Versicherung wird für die Zeit eines Urlaubes gegen Einstellung der Bezüge (Karenzurlaub) unterbrochen.
 (2) Die Unterbrechung der Krankenversicherung tritt nicht ein,
 - 1. sofern der Urlaub die Dauer eines Monates nicht überschreitet;
-- 2. während der Dauer des Bezuges von Karenzurlaubsgeld nach den Bestimmungen des Karenzurlaubsgeldgesetzes, BGBl. Nr. 395/1974, oder einer gleichartigen landesgesetzlichen Regelung und eines anschließenden Karenzurlaubes bis zur Vollendung des zweiten Lebensjahres des Kindes;
+- 2. während der Dauer des Bezuges von Karenzurlaubsgeld nach den Bestimmungen des Karenzurlaubsgeldgesetzes, BGBl. Nr. 395/1974, oder einer gleichartigen landesgesetzlichen Regelung und eines anschließenden Karenzurlaubes längstens bis zur Vollendung des zweiten Lebensjahres des Kindes sowie während der Dauer eines aufgeschobenen Karenzurlaubes nach § 15b MSchG (§ 4 EKUG) oder einer gleichartigen landesgesetzlichen Regelung;
 - 3. wenn der Versicherte die Aufrechterhaltung der Krankenversicherung innerhalb von sechs Wochen ab dem Zeitpunkt beantragt, ab dem sonst die Unterbrechung eintreten würde.
 
 ## § 8
@@ -189,7 +193,7 @@ zu errichten, zu erwerben und zu betreiben oder sich an solchen Einrichtungen zu
 § 12a. Die zum Zweck der Ermittlung und Erfassung der zur Durchführung einer Befragung der Kammerzugehörigen im Jahr 1996 notwendigen personenbezogenen Daten (§ 45a des Arbeiterkammergesetzes 1992) sind von den Dienstgebern der Versicherungsanstalt innerhalb der im § 11 genannten Fristen zu melden.
 
 ## § 13
-<!-- {"label":"§ 13","id":"NOR12117795","since":"1999-08-01","amended_by":"BGBl. I Nr. 174/1999"} -->
+<!-- {"label":"§ 13","id":"NOR40021435","since":"2001-08-01","amended_by":"BGBl. I Nr. 102/2001"} -->
 
 **Dienstgeber**
 § 13. (1) Als Dienstgeber im Sinne dieses Bundesgesetzes gilt
@@ -199,7 +203,10 @@ zu errichten, zu erwerben und zu betreiben oder sich an solchen Einrichtungen zu
 - 4. bei den in § 1 Abs. 1 Z. 7, 12 und 14 lit. b genannten Versicherten die Körperschaft beziehungsweise die Einrichtung, die die dort bezeichneten Pensionsleistungen gewährt;
 - 5. bei den nach § 4 durch Verordnung einbezogenen Versicherten die Einrichtung, die mit dem Versicherten den Dienstvertrag abgeschlossen hat, beziehungsweise die Einrichtung, die den Ruhe(Versorgungs)bezug gewährt, soweit es sich jedoch um einen Pensionsbestandteil gemäß § 19 Abs. 2 Z 2 handelt, der Versicherungsträger, der die Pension auszahlt;
 - 6. bei den im § 1 Abs. 1 Z 18 genannten Versicherten der die jeweilige Pension auszahlende Versicherungsträger.
-(2) Die dem Dienstgeber obliegenden Pflichten hat bezüglich der in § 1 Abs. 1 Z 8, 9, 10 lit. a, 11, 15 und 16 genannten Versicherten der Bund bzw. das Land, dessen Landtag, Landesregierung oder Landes(Stadt)schulrat der Versicherte angehört, bezüglich der in § 1 Abs. 1 Z. 10 lit. b genannten Versicherten die Gemeinde, deren Gemeindevertretung der Versicherte angehört bzw. in der er als Ortsvorsteher (Ortsvertreter) tätig ist, und bezüglich der in § 1 Abs. 1 Z. 13 genannten Versicherten die in Betracht kommende Dienststelle für Bewährungshilfe bzw. die in Betracht kommende private Vereinigung, der die Führung der Bewährungshilfe übertragen ist, zu erfüllen.
+(2) Die Erfüllung der Pflichten des Dienstgebers obliegt
+- 1. bezüglich der in § 1 Abs. 1 Z 8, 9, 10 lit. a, 11, 15 und 16 genannten Versicherten dem Bund bzw. dem Land, dessen Landtag, Landesregierung oder Landes-(Stadt)Schulrat der Versicherte angehört;
+- 2. bezüglich der in § 1 Abs. 1 Z 10 lit. b genannten Versicherten der Gemeinde, deren Gemeindevertretung der Versicherte angehört bzw. in der er als Ortsvorsteher (Ortsvertreter) tätig ist;
+- 3. bezüglich der in § 1 Abs. 1 Z 13 genannten Versicherten der in Betracht kommenden Dienststelle für Bewährungshilfe bzw. der in Betracht kommenden privaten Vereinigung, der die Führung der Bewährungshilfe übertragen ist bzw. die den ehrenamtlich tätigen Sachwalter namhaft gemacht hat.
 (3) Abweichend von Abs. 1 hat die dem Dienstgeber obliegenden Pflichten bezüglich der im § 19 Abs. 1 Z 1 lit. g und § 26 Abs. 1 Z 1 lit. e genannten Zuschläge die jeweilige ausgegliederte Einrichtung zu erfüllen.
 
 ## § 14
@@ -238,7 +245,7 @@ zu errichten, zu erwerben und zu betreiben oder sich an solchen Einrichtungen zu
 § 18. Die Mittel zur Bestreitung der Aufwendungen in der Krankenversicherung nach diesem Bundesgesetz werden, soweit sie nicht durch sonstige Einnahmen gedeckt sind, durch Beiträge der Dienstgeber und der Dienstnehmer aufgebracht.
 
 ## § 19
-<!-- {"label":"§ 19","id":"NOR40003714","since":"2000-01-01","amended_by":"BGBl. I Nr. 2/2000"} -->
+<!-- {"label":"§ 19","id":"NOR40021437","since":"2001-08-01","amended_by":"BGBl. I Nr. 102/2001"} -->
 
 **Beitragsgrundlage**
 § 19. (1) Grundlage für die Bemessung der allgemeinen Beiträge ist
@@ -253,7 +260,7 @@ zu errichten, zu erwerben und zu betreiben oder sich an solchen Einrichtungen zu
 - 2. für die in § 1 Abs. 1 Z 7 und 14 lit. b genannten Versicherten die dort bezeichneten Pensionsleistungen, ausgenommen die Nebengebührenzulage im Sinne des Nebengebührenzulagengesetzes;
 - 3. für die in § 1 Abs. 1 Z 8 bis 11 und 16 genannten Versicherten der auf den Kalendermonat entfallende Teil der Entschädigung, die auf Grund der in Betracht kommenden gesetzlichen Vorschrift gebührt;
 - 4. für die in § 1 Abs. 1 Z. 12 genannten Versicherten die dort bezeichneten Leistungen;
-- 5. für die im § 1 Abs. 1 Z 17 genannten Versicherten das Entgelt im Sinne des § 49 ASVG.
+- 5. für die im § 1 Abs. 1 Z 17 genannten Versicherten das Entgelt im Sinne des § 49 ASVG sowie Vergütungen für sonstige Tätigkeiten, zu denen der Versicherte durch den Dienstgeber oder dessen Beauftragten herangezogen wurde.
 (2) Für die nach § 4 durch Verordnung einbezogenen Versicherten gelten, soweit es sich um Dienstnehmer handelt, die Bestimmungen des Abs. 1 Z. 1 entsprechend. Soweit es sich um Empfänger von Pensionsleistungen handelt, ist für die Bemessung der Beiträge
 - 1. Abs. 1 Z 2 sinngemäß anzuwenden, wobei Bestandteile der Pensionsleistung gemäß Z 2 außer Betracht bleiben;
 - 2. § 73 ASVG auf die Pension nach dem ASVG anzuwenden, die einen Bestandteil des von einer im § 4 zweiter Satz genannten Einrichtung gewährten Ruhe(Versorgungs)bezuges bildet.
@@ -263,40 +270,41 @@ zu errichten, zu erwerben und zu betreiben oder sich an solchen Einrichtungen zu
 (6) Die Beitragsgrundlage darf die Mindestbeitragsgrundlage nicht unter- und die Höchstbeitragsgrundlage nicht überschreiten. Als monatliche Höchstbeitragsgrundlage gilt das 30fache des nach § 108 Abs. 3 ASVG festgesetzten Betrages. Als monatliche Mindestbeitragsgrundlage gelten 15% der Höchstbeitragsgrundlage. Die sich hienach ergebenden Beträge sind durch Verordnung des Bundesministers für Arbeit, Gesundheit und Soziales festzustellen. (Anm. 1)
 (7) Ist ein Versicherter in der Krankenversicherung nach diesem Bundesgesetz mehrfach versichert, so ist für die Bemessung der allgemeinen Beiträge jede der jeweils nach den Abs. 1 bis 5 in Frage kommenden Beitragsgrundlagen gesondert und bis zur Höchstbeitragsgrundlage zu berücksichtigen. Abweichend hievon ist die Mindestbeitragsgrundlage nur dann anzuwenden, wenn die Summe der Beitragsgrundlagen nach den Abs. 1 bis 5 die Mindestbeitragsgrundlage nicht übersteigt; in diesen Fällen ist die Mindestbeitragsgrundlage für die Summe der Beitragsgrundlagen nur einmal heranzuziehen; diese sind anteilsmäßig zu berücksichtigen.
 (8) Bei mehrfacher Krankenversicherung nach diesem Bundesgesetz und einem oder mehreren anderen Bundesgesetzen sind bei der Ermittlung der Beitragsgrundlage die Bestimmungen über die Mindestbeitragsgrundlage nicht anzuwenden.
-(________________________
-Anm. 1: Ab 1.1.1969 beträgt die monatliche Höchstbeitragsgrundlage 4800 S und die monatliche Mindestbeitragsgrundlage 1000 S (B-KUVG vom 31.5.1967, BGBl. Nr. 200/1967).
-Ab 1.3.1969 beträgt die monatliche Höchstbeitragsgrundlage 5600 S und die monatliche Mindestbeitragsgrundlage 1200 S (2. Novelle zum B-KUVG vom 11.12.1968, BGBl. Nr. 24/1969).
-Ab 1.1.1970 beträgt die monatliche Höchstbeitragsgrundlage 6200 S und die monatliche Mindestbeitragsgrundlage 1300 S (2. Novelle zum B-KUVG vom 11.12.1968, BGBl. Nr. 24/1969).
-Ab 1.6.1973 beträgt die monatliche Höchstbeitragsgrundlage 7400 S und die monatliche Mindestbeitragsgrundlage 1480 S (Verordnung des Bundesministers für soziale Verwaltung vom 25.1.1973, BGBl. Nr. 72/1973).
-Ab 1.1.1974 beträgt die monatliche Höchstbeitragsgrundlage 7400 S und die monatliche Mindestbeitragsgrundlage 1480 S (Verordnung des Bundesministers für soziale Verwaltung vom 5.6.1973, BGBl. Nr. 349/1973).
-Ab 1.7.1974 beträgt die monatliche Höchstbeitragsgrundlage 8600 S und die monatliche Mindestbeitragsgrundlage 1720 S (Verordnung des Bundesministers für soziale Verwaltung vom 29.4.1974, BGBl. Nr. 259/1974).
-Ab 1.6.1975 beträgt die monatliche Höchstbeitragsgrundlage 9800 S und die monatliche Mindestbeitragsgrundlage 1960 S (Verordnung des Bundesministers für soziale Verwaltung vom 27.6.1975, BGBl. Nr. 379/1975).
-Ab 1.7.1976 beträgt die monatliche Höchstbeitragsgrundlage 10700 S und die monatliche Mindestbeitragsgrundlage 2140 S (Verordnung des Bundesministers für soziale Verwaltung vom 25.6.1976, BGBl. Nr. 321/1976).
-Ab 1.1.1977 beträgt die monatliche Höchstbeitragsgrundlage 10800 S und die monatliche Mindestbeitragsgrundlage 2160 S (in der Fassung der Verordnung vom 23.11.1976, BGBl. Nr. 658/1976).
-Ab 1.3.1977 beträgt die monatliche Höchstbeitragsgrundlage 12600 S und die monatliche Mindestbeitragsgrundlage 2520 S (in der Fassung der Verordnung vom 8.2.1977, BGBl. Nr. 94/1977).
-Ab 1.1.1978 beträgt die monatliche Höchstbeitragsgrundlage 13600 S und die monatliche Mindestbeitragsgrundlage 2720 S (Verordnung des Bundesministers für soziale Verwaltung vom 16.12.1977, BGBl. Nr. 8/1978).
-Ab 1.7.1979 beträgt die monatliche Höchstbeitragsgrundlage 14200 S und die monatliche Mindestbeitragsgrundlage 2840 S (Verordnung des Bundesministers für soziale Verwaltung vom 27.12.1978, BGBl. Nr. 12/1979).
-Ab 1.1.1980 beträgt die monatliche Höchstbeitragsgrundlage 14800 S und die monatliche Mindestbeitragsgrundlage 2960 S (Verordnung des Bundesministers für soziale Verwaltung vom 17.12.1979, BGBl. Nr. 5/1980).
-Ab 1.1.1981 beträgt die monatliche Höchstbeitragsgrundlage 15700 S und die monatliche Mindestbeitragsgrundlage 3140 S (Verordnung des Bundesministers für soziale Verwaltung vom 30.12.1980, BGBl. Nr. 26/1981).
-Ab 1.1.1982 beträgt die monatliche Höchstbeitragsgrundlage 16600 S und die monatliche Mindestbeitragsgrundlage 3320 S (Verordnung des Bundesministers für soziale Verwaltung vom 11.12.1981, BGBl. Nr. 586/1981).
-Ab 1.1.1983 beträgt die monatliche Höchstbeitragsgrundlage 17300 S und die monatliche Mindestbeitragsgrundlage 3460 S (Verordnung des Bundesministers für soziale Verwaltung vom 30.12.1982, BGBl. Nr. 19/1983).
-Ab 1.1.1984 beträgt die monatliche Höchstbeitragsgrundlage 18000 S und die monatliche Mindestbeitragsgrundlage 3600 S (Verordnung des Bundesministers für soziale Verwaltung vom 14.12.1983, BGBl. Nr. 638/1983).
-Ab 1.1.1985 beträgt die monatliche Höchstbeitragsgrundlage 18900 S und die monatliche Mindestbeitragsgrundlage 3780 S (Verordnung des Bundesministers für soziale Verwaltung vom 17.12.1984, BGBl. Nr. 9/1985).
-Ab 1.1.1986 beträgt die monatliche Höchstbeitragsgrundlage 19600 S und die monatliche Mindestbeitragsgrundlage 3920 S (Verordnung des Bundesministers für soziale Verwaltung vom 18.12.1985, BGBl. Nr. 5/1986).
-Ab 1.1.1987 beträgt die monatliche Höchstbeitragsgrundlage 20200 S und die monatliche Mindestbeitragsgrundlage 4040 S (Verordnung des Bundesministers für soziale Verwaltung vom 5.1.1987, BGBl. Nr. 22/1987).
-Für das zweite Halbjahr 1988 beträgt die monatliche Höchstbeitragsgrundlage 27600 S und die monatliche Mindestbeitragsgrundlage 4140 S (Verordnung des Bundesministers für Arbeit und Soziales vom 19.6.1988, BGBl. Nr. 432).
-Ab 1.1.1989 beträgt die monatliche Höchstbeitragsgrundlage 28200 S und die monatliche Mindestbeitragsgrundlage 4230 S (Verordnung des Bundesministers für Arbeit und Soziales vom 20.12.1988, BGBl. Nr. 729).
-Ab 1.1.1990 beträgt die monatliche Höchstbeitragsgrundlage 28800 S und die monatliche Mindestbeitragsgrundlage 4320 S (Verordnung des Bundesministers für Arbeit und Soziales vom 19.12.1989, BGBl. Nr. 653).
-Ab 1.1.1991 beträgt die monatliche Höchstbeitragsgrundlage 30000 S und die monatliche Mindestbeitragsgrundlage 4500 S (Verordnung des Bundesministers für Arbeit und Soziales, BGBl. Nr. 792/1990).
-Ab 1.1.1992 beträgt die monatliche Höchstbeitragsgrundlage 31800 S und die monatliche Mindestbeitragsgrundlage 4770 S (Verordnung des Bundesministers für Arbeit und Soziales, BGBl. Nr. 716/1991).
-Ab 1.1.1993 beträgt die monatliche Höchstbeitragsgrundlage 33600 S und die monatliche Mindestbeitragsgrundlage 5040 S (Verordnung des Bundesministers für Arbeit und Soziales, BGBl. Nr. 854/1992).
-Ab 1.1.1994 beträgt die monatliche Höchstbeitragsgrundlage 36000 S und die monatliche Mindestbeitragsgrundlage 5400 S (Verordnung des Bundesministers für Arbeit und Soziales, BGBl. Nr. 887/1993).
-Ab 1.1.1995 beträgt die monatliche Höchstbeitragsgrundlage 37800 S und die monatliche Mindestbeitragsgrundlage 5670 S (Verordnung des Bundesministers für Arbeit und Soziales, BGBl. Nr. 1025/1994).
-Ab 1.1.1996 beträgt die monatliche Höchstbeitragsgrundlage 39000 S und die monatliche Mindestbeitragsgrundlage 5850 S (Verordnung des Bundesministers für Arbeit und Soziales, BGBl. Nr. 807/1995).
-Ab 1.1.1997 beträgt die monatliche Höchstbeitragsgrundlage 40800 S (Verordnung des Bundesministers für Arbeit und Soziales, BGBl. Nr. 731/1996).
-Ab 1.1.1998 beträgt die monatliche Höchstbeitragsgrundlage 42000 S (Verordnung des Bundesministers für Arbeit, Gesundheit und Soziales, BGBl. II Nr. 432/1997).
-Ab 1.1.1999 beträgt die monatliche Höchstbeitragsgrundlage 42600 S und die monatliche Mindestbeitragsgrundlage 6390 S (Verordnung des Bundesministers für Arbeit, Gesundheit und Soziales, BGBl. II Nr. 454/1998).
-Ab 1.1.2000 beträgt die monatliche Höchstbeitragsgrundlage 43200 S und die monatliche Mindestbeitragsgrundlage 6480 S (Verordnung des Bundesministers für Arbeit, Gesundheit und Soziales, BGBl. II Nr. 512/1999).)
+(______________________
+Anm. 1: Ab 1.1.1969 beträgt die monatliche Höchstbeitragsgrundlage 4.800 S und die monatliche Mindestbeitragsgrundlage 1.000 S (B-KUVG vom 31.5.1967, BGBl. Nr. 200/1967).
+Ab 1.3.1969 beträgt die monatliche Höchstbeitragsgrundlage 5.600 S und die monatliche Mindestbeitragsgrundlage 1.200 S (2. Novelle zum B-KUVG vom 11.12.1968, BGBl. Nr. 24/1969).
+Ab 1.1.1970 beträgt die monatliche Höchstbeitragsgrundlage 6.200 S und die monatliche Mindestbeitragsgrundlage 1.300 S (2. Novelle zum B-KUVG vom 11.12.1968, BGBl. Nr. 24/1969).
+Ab 1.7.1973 beträgt die monatliche Höchstbeitragsgrundlage 7.400 S und die monatliche Mindestbeitragsgrundlage 1.480 S (Verordnung des Bundesministers für soziale Verwaltung vom 25.1.1973, BGBl. Nr. 72/1973).
+Ab 1.1.1974 beträgt die monatliche Höchstbeitragsgrundlage 7.400 S und die monatliche Mindestbeitragsgrundlage 1.480 S (Verordnung des Bundesministers für soziale Verwaltung vom 5.7.1973, BGBl. Nr. 349/1973).
+Ab 1.7.1974 beträgt die monatliche Höchstbeitragsgrundlage 8.600 S und die monatliche Mindestbeitragsgrundlage 1.720 S (Verordnung des Bundesministers für soziale Verwaltung vom 29.4.1974, BGBl. Nr. 259/1974).
+Ab 1.7.1975 beträgt die monatliche Höchstbeitragsgrundlage 9.800 S und die monatliche Mindestbeitragsgrundlage 1.960 S (Verordnung des Bundesministers für soziale Verwaltung vom 27.6.1975, BGBl. Nr.379/1975).
+Ab 1.7.1976 beträgt die monatliche Höchstbeitragsgrundlage 10.700 S und die monatliche Mindestbeitragsgrundlage 2.140 S (Verordnung des Bundesministers für soziale Verwaltung vom 25.6.1976, BGBl. Nr. 321/1976).
+Ab 1.1.1977 beträgt die monatliche Höchstbeitragsgrundlage 10.800 S und die monatliche Mindestbeitragsgrundlage 2.160 S (in der Fassung der Verordnung vom 23.11.1976, BGBl. Nr. 658/1976).
+Ab 1.3.1977 beträgt die monatliche Höchstbeitragsgrundlage 12.600 S und die monatliche Mindestbeitragsgrundlage 2.520 S (in der Fassung der Verordnung vom 8.2.1977, BGBl. Nr. 94/1977).
+Ab 1.1.1978 beträgt die monatliche Höchstbeitragsgrundlage 13.600 S und die monatliche Mindestbeitragsgrundlage 2.720 S (Verordnung des Bundesministers für soziale Verwaltung vom 16.12.1977, BGBl. Nr. 8/1978).
+Ab 1.7.1979 beträgt die monatliche Höchstbeitragsgrundlage 14.200 S und die monatliche Mindestbeitragsgrundlage 2.840 S (Verordnung des Bundesministers für soziale Verwaltung vom 27.12.1978, BGBl. Nr. 12/1979).
+Ab 1.1.1980 beträgt die monatliche Höchstbeitragsgrundlage 14.800 S und die monatliche Mindestbeitragsgrundlage 2.960 S (Verordnung des Bundesministers für soziale Verwaltung vom 17.12.1979, BGBl. Nr. 5/1980).
+Ab 1.1.1981 beträgt die monatliche Höchstbeitragsgrundlage 15.700 S und die monatliche Mindestbeitragsgrundlage 3.140 S (Verordnung des Bundesministers für soziale Verwaltung vom 30.12.1980, BGBl. Nr. 26/1981).
+Ab 1.1.1982 beträgt die monatliche Höchstbeitragsgrundlage 16.600 S und die monatliche Mindestbeitragsgrundlage 3.320 S (Verordnung des Bundesministers für soziale Verwaltung vom 11.12.1981, BGBl. Nr. 586/1981).
+Ab 1.1.1983 beträgt die monatliche Höchstbeitragsgrundlage 17.300 S und die monatliche Mindestbeitragsgrundlage 3.460 S (Verordnung des Bundesministers für soziale Verwaltung vom 30.12.1982, BGBl. Nr. 19/1983).
+Ab 1.1.1984 beträgt die monatliche Höchstbeitragsgrundlage 18.000 S und die monatliche Mindestbeitragsgrundlage 3.600 S (Verordnung des Bundesministers für soziale Verwaltung vom 14.12.1983, BGBl. Nr. 638/1983).
+Ab 1.1.1985 beträgt die monatliche Höchstbeitragsgrundlage 18.900 S und die monatliche Mindestbeitragsgrundlage 3.780 S (Verordnung des Bundesministers für soziale Verwaltung vom 17.12.1984, BGBl. Nr. 9/1985).
+Ab 1.1.1986 beträgt die monatliche Höchstbeitragsgrundlage 19.600 S und die monatliche Mindestbeitragsgrundlage 3.920 S (Verordnung des Bundesministers für soziale Verwaltung vom 18.12.1985, BGBl. Nr. 5/1986).
+Ab 1.1.1987 beträgt die monatliche Höchstbeitragsgrundlage 20.200 S und die monatliche Mindestbeitragsgrundlage 4.040 S (Verordnung des Bundesministers für soziale Verwaltung vom 5.1.1987, BGBl. Nr. 22/1987).
+Für das zweite Halbjahr 1988 beträgt die monatliche Höchstbeitragsgrundlage 27.600 S und die monatliche Mindestbeitragsgrundlage 4.140 S (Verordnung des Bundesministers für Arbeit und Soziales vom 19.7.1988, BGBl. Nr. 432).
+Ab 1.1.1989 beträgt die monatliche Höchstbeitragsgrundlage 28.200 S und die monatliche Mindestbeitragsgrundlage 4.230 S (Verordnung des Bundesministers für Arbeit und Soziales vom 20.12.1988, BGBl. Nr. 729).
+Ab 1.1.1990 beträgt die monatliche Höchstbeitragsgrundlage 28.800 S und die monatliche Mindestbeitragsgrundlage 4.320 S (Verordnung des Bundesministers für Arbeit und Soziales vom 19.12.1989, BGBl. Nr. 653).
+Ab 1.1.1991 beträgt die monatliche Höchstbeitragsgrundlage 30.000 S und die monatliche Mindestbeitragsgrundlage 4.500 S (Verordnung des Bundesministers für Arbeit und Soziales, BGBl. Nr. 792/1990).
+Ab 1.1.1992 beträgt die monatliche Höchstbeitragsgrundlage 31.800 S und die monatliche Mindestbeitragsgrundlage 4.770 S (Verordnung des Bundesministers für Arbeit und Soziales, BGBl. Nr. 716/1991).
+Ab 1.1.1993 beträgt die monatliche Höchstbeitragsgrundlage 33.600 S und die monatliche Mindestbeitragsgrundlage 5.040 S (Verordnung des Bundesministers für Arbeit und Soziales, BGBl. Nr. 854/1992).
+Ab 1.1.1994 beträgt die monatliche Höchstbeitragsgrundlage 36.000 S und die monatliche Mindestbeitragsgrundlage 5.400 S (Verordnung des Bundesministers für Arbeit und Soziales, BGBl. Nr. 887/1993).
+Ab 1.1.1995 beträgt die monatliche Höchstbeitragsgrundlage 37.800 S und die monatliche Mindestbeitragsgrundlage 5.670 S (Verordnung des Bundesministers für Arbeit und Soziales, BGBl. Nr. 1025/1994).
+Ab 1.1.1996 beträgt die monatliche Höchstbeitragsgrundlage 39.000 S und die monatliche Mindestbeitragsgrundlage 5.850 S (Verordnung des Bundesministers für Arbeit und Soziales, BGBl. Nr. 807/1995).
+Ab 1.1.1997 beträgt die monatliche Höchstbeitragsgrundlage 40 800 S (Verordnung des Bundesministers für Arbeit und Soziales, BGBl. Nr. 731/1996).
+Ab 1.1.1998 beträgt die monatliche Höchstbeitragsgrundlage 42 000 S (Verordnung des Bundesministers für Arbeit, Gesundheit und Soziales, BGBl. II Nr. 432/1997).
+Ab 1.1.1999 beträgt die monatliche Höchstbeitragsgrundlage 42 600 S und die monatliche Mindestbeitragsgrundlage 6 390 S (Verordnung des Bundesministers für Arbeit, Gesundheit und Soziales, BGBl. II Nr. 454/1998).
+Ab 1.1.2000 beträgt die monatliche Höchstbeitragsgrundlage 43 200 S und die monatliche Mindestbeitragsgrundlage 6 480 S (Verordnung des Bundesministers für Arbeit, Gesundheit und Soziales, BGBl. II Nr. 512/1999).
+Ab 1.1.2001 beträgt die monatliche Höchstbeitragsgrundlage 44 400 S und die monatliche Mindestbeitragsgrundlage 6 660 S (Verordnung des Bundesministers soziale Sicherheit und Generationen, BGBl. II Nr. 408/2000).)
 
 ## § 20
 <!-- {"label":"§ 20","id":"NOR12095482","since":"1994-11-26","amended_by":"BGBl. Nr. 923/1994"} -->
@@ -316,11 +324,11 @@ der Beitragsgrundlage.
 (2) Alle für die Beiträge zur Pflichtversicherung in der Krankenversicherung geltenden Rechtsvorschriften sind, soweit nichts anderes bestimmt wird, auf den Zusatzbeitrag nach Abs. 1 anzuwenden.
 
 ## § 20b
-<!-- {"label":"§ 20b","id":"NOR40016202","since":"2001-01-01","amended_by":"BGBl. I Nr. 142/2000"} -->
+<!-- {"label":"§ 20b","id":"NOR40021439","since":"2001-08-01","amended_by":"BGBl. I Nr. 102/2001"} -->
 
 **Zusatzbeitrag für Angehörige**
 § 20b. (1) Für Angehörige (§ 56) ist ein Zusatzbeitrag im Ausmaß von 3,4% der für den Versicherten (die Versicherte) heranzuziehenden Beitragsgrundlage (des Ruhegenusses) zu leisten, für deren Ermittlung § 21 AlVG sinngemäß anzuwenden ist. Der Zusatzbeitrag entfällt zur Gänze auf den (die) Versicherte(n).
-(2) Alle für die Beiträge zur Pflichtversicherung in der Krankenversicherung geltenden Rechtsvorschriften sind, sofern nichts anderes bestimmt wird, auf den Zusatzbeitrag nach Abs. 1 anzuwenden. Der (die) Versicherte schuldet jedoch den Zusatzbeitrag selbst und hat ihn auf seine (ihre) Gefahr und Kosten selbst einzuzahlen.
+(2) Alle für die Beiträge zur Pflichtversicherung in der Krankenversicherung geltenden Rechtsvorschriften sind, sofern nichts anderes bestimmt wird, auf den Zusatzbeitrag nach Abs. 1 anzuwenden. Der (die) Versicherte schuldet jedoch den Zusatzbeitrag selbst und hat ihn auf seine (ihre) Gefahr und Kosten selbst einzuzahlen. Für das Verfahren zur Eintreibung des Zusatzbeitrages gilt § 64 ASVG sinngemäß.
 (3) Kein Zusatzbeitrag nach Abs. 1 ist einzuheben
 - 1. für Personen nach § 56 Abs. 2 Z 2 bis 6 und Abs. 3;
 - 2. wenn und solange sich der (die) Angehörige der Erziehung eines oder mehrerer im gemeinsamen Haushalt lebender Kinder nach § 56 Abs. 3 erster Satz widmet oder durch mindestens vier Jahre hindurch gewidmet hat;
@@ -409,7 +417,7 @@ Der Beitrag ist von der die Zusatzpensionsleistung auszahlenden Stelle einzubeha
 (3) Für die nach § 4 durch Verordnung einbezogenen Versicherten gelten die Bestimmungen des Abs. 1 Z. 1 und des Abs. 2 entsprechend.
 
 ## § 26a
-<!-- {"label":"§ 26a","id":"NOR12116104","since":"1998-08-01","amended_by":"BGBl. I Nr. 142/1998"} -->
+<!-- {"label":"§ 26a","id":"NOR40021441","since":"2001-08-01","amended_by":"BGBl. I Nr. 102/2001"} -->
 
 **Beiträge**
 § 26a. (1) Für jeden in § 26 genannten Versicherten ist ein Beitrag zu entrichten, dessen Höhe mit einem Hundertsatz der Beitragsgrundlage (§ 26), höchstens mit 0,5 v. H. dieser Grundlage, durch die Satzung der Versicherungsanstalt öffentlich Bediensteter festzusetzen ist. Der Hundertsatz darf durch die Satzung nicht höher festgesetzt werden, als dies zur Erfüllung der Aufgaben der Unfallversicherung notwendig ist.
@@ -417,14 +425,12 @@ Der Beitrag ist von der die Zusatzpensionsleistung auszahlenden Stelle einzubeha
 - 1. für jeden nach § 1 Abs. 1 Z. 6 versicherten Versicherungsvertreter bzw. jedes nach dieser Bestimmung versicherte Beiratsmitglied die Versicherungsanstalt;
 - 2. für jeden nach § 1 Abs. 1 Z. 10 lit. b versicherten Gemeindevertreter die Gemeinde, deren Gemeindevertretung er angehört;
 - 3. für jeden nach § 1 Abs. 1 Z. 10 lit. b versicherten Ortsvorsteher (Ortsvertreter), sofern er nicht Mitglied der Gemeindevertretung ist, die Gemeinde, in der er tätig ist;
-- 4. für jeden nach § 1 Abs. 1 Z. 13 versicherten ehrenamtlich tätigen Bewährungshelfer die in Betracht kommende Dienststelle für Bewährungshilfe bzw. die in Betracht kommende private Vereinigung, der die Führung der Bewährungshilfe übertragen ist;
+- 4. für jeden nach § 1 Abs. 1 Z. 13 versicherten ehrenamtlich tätigen Bewährungshelfer bzw. Sachwalter die in Betracht kommende Dienststelle für Bewährungshilfe bzw. die in Betracht kommende private Vereinigung, der die Führung der Bewährungshilfe übertragen ist bzw. die den ehrenamtlich tätigen Sachwalter namhaft gemacht hat;
 - 5. für jede nach § 1 Abs. 1 Z. 15 versicherte Person der Bund.
 Die angeführten Stellen haben den Beitrag zur Gänze zu tragen.
-(3) An die Stelle des in Abs. 2 genannten Betrages tritt ab 1. Jänner eines jeden Jahres jener Betrag, der sich durch die Erhöhung um den jeweiligen auf eine Dezimalstelle gerundeten Hundertsatz ergibt, um den sich zu diesem Zeitpunkt das Gehalt der Gehaltsstufe 2 der Dienstklasse V nach dem Gehaltsgesetz 1956 einschließlich einer allfälligen Teuerungszulage gegenüber dem vergleichbaren Gehalt am 1. Jänner des vorangegangenen Jahres ändert oder geändert hat. Tritt eine Änderung des genannten Gehaltes am 1. Jänner des in Betracht kommenden Jahres nicht ein, so gilt der zuletzt festgestellte Betrag als Beitrag. § 19 Abs. 6 letzter Satz und § 22 Abs. 5 erster Satz gelten entsprechend.
+(3) An die Stelle des in Abs. 2 genannten Betrages tritt ab 1. Jänner eines jeden Jahres jener Betrag, der sich durch die Erhöhung um den jeweiligen auf eine Dezimalstelle gerundeten Hundertsatz ergibt, um den sich zu diesem Zeitpunkt das Gehalt der Gehaltsstufe 2 der Dienstklasse V nach dem Gehaltsgesetz 1956 einschließlich einer allfälligen Teuerungszulage gegenüber dem vergleichbaren Gehalt am 1. Jänner des vorangegangenen Jahres ändert oder geändert hat. Tritt eine Änderung des genannten Gehaltes am 1. Jänner des in Betracht kommenden Jahres nicht ein, so gilt der zuletzt festgestellte Betrag als Beitrag. § 19 Abs. 6 letzter Satz und § 22 Abs. 6 erster Satz gelten entsprechend.
 (_____________________
-Anm. 1: gemäß BGBl. II Nr. 454/1998 für 1999: 210 S
-gemäß BGBl. II Nr. 513/1999 für 2000: 213 S
-gemäß BGBl. II Nr. 408/2000 für 2001: 217 S)
+Anm. 1: gemäß BGBl. II Nr. 408/2000 für 2001: 217 S)
 
 ## § 26b
 <!-- {"label":"§ 26b","id":"NOR12095494","since":"1992-01-01","amended_by":"BGBl. Nr. 679/1991"} -->
@@ -439,12 +445,13 @@ gemäß BGBl. II Nr. 408/2000 für 2001: 217 S)
 § 26c. Für die Dauer des Präsenz- oder Ausbildungsdienstes auf Grund der Bestimmungen des Wehrgesetzes 1990 ruht die Beitragspflicht des Dienstgebers in der Unfallversicherung.
 
 ## § 27
-<!-- {"label":"§ 27","id":"NOR12095496","since":"1990-07-01","amended_by":"BGBl. Nr. 297/1990"} -->
+<!-- {"label":"§ 27","id":"NOR40021876","since":"2001-08-01","amended_by":"BGBl. I Nr. 102/2001"} -->
 
 **3. UNTERABSCHNITT**
 **Gemeinsame Bestimmungen**
 **Verwendung der Mittel**
-§ 27. Die Mittel der Kranken- und Unfallversicherung dürfen nur für die gesetzlich vorgeschriebenen oder zulässigen Zwecke verwendet werden. Zu den zulässigen Zwecken gehören im Rahmen der Zuständigkeit der Versicherungsanstalt auch die Aufklärung, Information und sonstige Formen der Öffentlichkeitsarbeit sowie die Mitgliedschaft zu gemeinnützigen Einrichtungen, die der Forschung nach den wirksamsten Methoden und Mitteln zur Erfüllung der Aufgaben der Sozialversicherung dienen.
+§ 27. (1) Die Mittel der Kranken- und Unfallversicherung dürfen nur für die gesetzlich vorgeschriebenen oder zulässigen Zwecke verwendet werden. Zu den zulässigen Zwecken gehören im Rahmen der Zuständigkeit der Versicherungsanstalt auch die Aufklärung, Information und sonstige Formen der Öffentlichkeitsarbeit sowie die Mitgliedschaft zu gemeinnützigen Einrichtungen, die der Forschung nach den wirksamsten Methoden und Mitteln zur Erfüllung der Aufgaben der Sozialversicherung dienen.
+(2) Zulässig ist auch die Errichtung (Gründung) von oder die Beteiligung an Vereinen, Fonds und Gesellschaften mit beschränkter Haftung im Rahmen von Finanzierungs- und Betreibermodellen, wenn sie der Verbesserung der Servicequalität oder der Erzielung von Einsparungen dient; dabei können auch Gebietskörperschaften einbezogen werden. Unter den gleichen Voraussetzungen ist die Beteiligung von natürlichen oder juristischen Personen an Vereinen, Fonds und Gesellschaften mit beschränkter Haftung, die von der Versicherungsanstalt errichtet (gegründet) wurden, zulässig.
 
 ## § 27a
 <!-- {"label":"§ 27a","id":"NOR12095497","since":"1996-01-01","amended_by":"BGBl. Nr. 832/1995"} -->
@@ -477,7 +484,7 @@ gemäß BGBl. II Nr. 408/2000 für 2001: 217 S)
 § 30. Für die Befreiung von Abgaben gelten die Bestimmungen der §§ 109 und 110 des Allgemeinen Sozialversicherungsgesetzes entsprechend.
 
 ## § 30a
-<!-- {"label":"§ 30a","id":"NOR12117799","since":"1999-01-01","amended_by":"BGBl. I Nr. 174/1999"} -->
+<!-- {"label":"§ 30a","id":"NOR40021445","since":"2001-08-01","amended_by":"BGBl. I Nr. 102/2001"} -->
 
 **Abschnitt VI**
 **Sonderbestimmungen über das Versicherungs-, Melde- und Beitragsrecht der Versicherten gemäß § 1 Abs. 1 Z 17 und 18**
@@ -489,6 +496,7 @@ Beitragspflicht während einer Arbeitsunfähigkeit gemäß § 57,
 Fälligkeit und Einzahlung der Beiträge gemäß § 58 Abs. 1, 4 und 6,
 Entrichtung von Verzugszinsen gemäß § 59 Abs. 1,
 Abfuhr der Beiträge an die Träger der Pensionsversicherung gemäß § 63,
+Abfuhr der Zusatzbeiträge an den Ausgleichsfonds der Pensionsversicherungsträger gemäß § 63a,
 Erstattung der Pensionsversicherungsbeiträge gemäß § 70 Abs. 2 bis 4 sowie
 Vergütung für die Mitwirkung an fremden Aufgaben gemäß § 82.
 
@@ -666,7 +674,7 @@ Vergütung für die Mitwirkung an fremden Aufgaben gemäß § 82.
 (2) Der Anspruch auf Kostenersatz gemäß § 59 Abs. 1 und 3 sowie gemäß § 69 Abs. 6 und auf Pflegekostenzuschüsse gemäß § 68a steht nach dem Tode eines Versicherten den im Abs. 1 genannten Personen bzw. denjenigen Personen zu, die die Kosten an Stelle des Versicherten getragen haben.
 
 ## § 51
-<!-- {"label":"§ 51","id":"NOR12095521","since":"1992-01-01","amended_by":"BGBl. Nr. 679/1991"} -->
+<!-- {"label":"§ 51","id":"NOR40021447","since":"2001-08-01","amended_by":"BGBl. I Nr. 102/2001"} -->
 
 **ABSCHNITT II**
 **Leistungen der Krankenversicherung**
@@ -683,7 +691,7 @@ Vergütung für die Mitwirkung an fremden Aufgaben gemäß § 82.
 - 1. Maßnahmen der erweiterten Heilbehandlung (§ 70) und
 - 2. Maßnahmen zur Krankheitsverhütung (§ 72)
 gewährt werden.
-(3) Mittel der Krankenversicherung können auch zur Förderung und Unterstützung von gemeinnützigen Einrichtungen, die der Verhütung oder Früherkennung von Krankheiten, der Verhütung von Unfällen, ausgenommen Dienstunfälle, der Sicherstellung der Leistung ärztlicher Hilfe oder der Betreuung von Kranken dienen, sowie zur Förderung der Niederlassung von Vertragsärzten in medizinisch schlecht versorgten Gebieten und zur Aufrechterhaltung der Praxis in solchen Gebieten verwendet werden, wenn dies der Erfüllung der in den Abs. 1 und 2 genannten Aufgaben dient.
+(3) Mittel der Krankenversicherung können auch zur Förderung und Unterstützung von gemeinnützigen Einrichtungen, die der Verhütung oder Früherkennung von Krankheiten, der Verhütung von Unfällen, ausgenommen Dienstunfälle, der Sicherstellung der Leistung ärztlicher Hilfe oder der Betreuung von Kranken dienen, sowie zur Förderung der Niederlassung von Vertragsärzten (Vertrags-Gruppenpraxen) in medizinisch schlecht versorgten Gebieten und zur Aufrechterhaltung der Praxis in solchen Gebieten verwendet werden, wenn dies der Erfüllung der in den Abs. 1 und 2 genannten Aufgaben dient.
 (4) Mittel der Krankenversicherung können auch zur Erforschung von Krankheits- bzw. Unfallursachen (ausgenommen Dienstunfälle) verwendet werden, wenn dies der Erfüllung der in den Abs. 1 und 2 genannten Aufgaben dient.
 (5) Beim Tod des Versicherten, des sonst nach § 55 Anspruchsberechtigten oder eines Angehörigen (§ 56) kann durch die Satzung nach Maßgabe der finanziellen Leistungsfähigkeit der Versicherungsanstalt ein Zuschuß zu den Bestattungskosten gewährt werden. Dieser Zuschuß kann unter Bedachtnahme auf die wirtschaftlichen Verhältnisse desjenigen, der die Kosten der Bestattung getragen hat, bis zur Höhe von 6 000 S gezahlt werden.
 
@@ -741,7 +749,7 @@ Zur Inanspruchnahme der Leistungen aus den Versicherungsfällen der Krankheit un
 (4) Tritt im Falle des – gemäß § 84 anzuwendenden – § 134 Abs. 2 und 3 ASVG während der Gewährung von Leistungen aus dem Versicherungsfall der Krankheit eine Änderung in der Versicherungszuständigkeit ein, so geht die Leistungszuständigkeit auf den versicherungszuständig gewordenen Träger der Krankenversicherung über. Dies gilt auch, wenn die Versicherungszuständigkeit auf den Träger einer nach einem anderen Bundesgesetz geregelten Krankenversicherung übergeht, mit der Maßgabe, daß die Leistungen vom versicherungszuständig gewordenen Träger der Krankenversicherung nach den für ihn geltenden Vorschriften weiter zu gewähren sind.
 
 ## § 56
-<!-- {"label":"§ 56","id":"NOR40017982","since":"2001-04-18","amended_by":"BGBl. I Nr. 33/2001"} -->
+<!-- {"label":"§ 56","id":"NOR40021449","since":"2001-08-01","amended_by":"BGBl. I Nr. 102/2001"} -->
 
 **Anspruchsberechtigung der Angehörigen**
 § 56. (1) Angehörige haben Anspruch auf die Leistungen, wenn sie ihren gewöhnlichen Aufenthalt im Inland haben und weder nach den Vorschriften dieses Bundesgesetzes noch nach anderer gesetzlicher Vorschrift krankenversichert sind und für sie auch seitens einer Krankenfürsorgeeinrichtung eines öffentlich-rechtlichen Dienstgebers Krankenfürsorge nicht vorgesehen ist. Der gewöhnliche Aufenthalt im Inland ist auch dann anzunehmen, wenn sich der (die) Angehörige
@@ -759,7 +767,8 @@ Die ständige Hausgemeinschaft im Sinne der Z 5 besteht weiter, wenn sich das Ki
 - 1. sich in einer Schul- oder Berufsausbildung befinden, die ihre Arbeitskraft überwiegend beansprucht, längstens bis zur Vollendung des 27. Lebensjahres; die Angehörigeneigenschaft von Kindern, die eine im § 3 des Studienförderungsgesetzes 1992, BGBl. Nr. 305, genannte Einrichtung besuchen, verlängert sich nur dann, wenn sie ein ordentliches Studium ernsthaft und zielstrebig im Sinne des § 2 Abs. 1 lit. b des Familienlastenausgleichsgesetzes 1967, BGBl. Nr. 376, in der Fassung des Bundesgesetzes BGBl. Nr. 311/1992, betreiben;
 - 2. seit der Vollendung des 18. Lebensjahres oder seit dem Ablauf des in Z. 1 genannten Zeitraumes
   - a) infolge Krankheit oder Gebrechens erwerbsunfähig sind oder
-  - b) erwerbslos sind.
+  - b) erwerbslos sind;
+- 3. an einem Programm der Europäischen Gemeinschaften zur Förderung der Mobilität junger Menschen teilnehmen, längstens bis zur Vollendung des 27. Lebensjahres.
 Die Angehörigeneigenschaft bleibt in den Fällen der Z 2 lit. b längstens für die Dauer von 24 Monaten ab den in Z 2 genannten Zeitpunkten gewahrt.
 (4) Kinder und Enkel (Abs. 2 Z 2 bis 6) gelten im Rahmen der Altersgrenzen des Abs. 3 Z 1 auch dann als Angehörige, wenn sie sich im Ausland in einer Schul- oder Berufsausbildung befinden; dies gilt auch bei nur vorübergehendem Aufenthalt im Inland.
 (5) Besteht für anspruchsberechtigte Angehörige nach diesem Bundesgesetz auch ein Leistungsanspruch gegen andere Träger einer gesetzlichen Krankenversicherung, so werden diese Leistungen nur einmal gewährt. Leistungspflichtig ist der Versicherungsträger, der zuerst in Anspruch genommen wird.
@@ -772,7 +781,7 @@ Die Angehörigeneigenschaft bleibt in den Fällen der Z 2 lit. b längstens für
 - c) im § 2 Abs. 1 des Bundesgesetzes über die Sozialversicherung freiberuflich selbständig Erwerbstätiger, BGBl. Nr. 624/1978, in der am 31. Dezember 1997 geltenden Fassung angeführt ist oder
 - d) eine Pension nach dem in lit. c genannten Bundesgesetz bezieht oder
 - e) der Versicherungspflicht gemäß § 3 des Notarversicherungsgesetzes 1972 unterliegt oder eine Pension nach dem Notarversicherungsgesetz 1972 bezieht.
-(10) Eine im Abs. 2 Z 1 sowie Abs. 6 bis 8 genannte Person gilt nicht als Angehöriger, wenn sie im Ausland eine Erwerbstätigkeit ausübt, die, würde sie im Inland ausgeübt werden, nach den Bestimmungen dieses oder eines anderen Bundesgesetzes die Versicherungspflicht in der Krankenversicherung begründet.
+(10) Eine im Abs. 2 Z 1, Abs. 3 Z 3 sowie Abs. 6 bis 8 genannte Person gilt nicht als Angehöriger, wenn sie im Ausland eine Erwerbstätigkeit ausübt, die, würde sie im Inland ausgeübt werden, nach den Bestimmungen dieses oder eines anderen Bundesgesetzes die Versicherungspflicht in der Krankenversicherung begründet.
 (11) Als Pflegekinder gemäß Abs. 2 Z 6 gelten auch Kinder, die von einem (einer) Versicherten gepflegt und erzogen werden, wenn sie mit dem (der) Versicherten
 - 1. bis zum dritten Grad verwandt oder verschwägert sind und
 - 2. ständig in Hausgemeinschaft leben.
@@ -793,19 +802,19 @@ Die Angehörigeneigenschaft bleibt in den Fällen der Z 2 lit. b längstens für
 (4) Zwischen der Versicherungsanstalt und dem Dienstgeber kann, wenn dies der Verwaltungsvereinfachung dient, eine Vereinbarung getroffen werden, wonach der Anspruch des Dienstgebers nach Abs. 3 durch einen von der Versicherungsanstalt zu leistenden Pauschbetrag abgegolten wird. Die Vereinbarung hat auch sonstige die Kostenerstattung betreffende Fragen, wie die Fälligkeit der Pauschbeträge, die Geltungsdauer der Vereinbarung und die Auflösungsgründe zu regeln.
 
 ## § 59
-<!-- {"label":"§ 59","id":"NOR12095531","since":"1997-01-01","amended_by":"BGBl. Nr. 764/1996"} -->
+<!-- {"label":"§ 59","id":"NOR40021450","since":"2001-08-01","amended_by":"BGBl. I Nr. 102/2001"} -->
 
 **Erstattung der Kosten der Krankenbehandlung**
 § 59. (1) Nimmt der Anspruchsberechtigte nicht die Vertragspartner (§ 128) oder die eigenen Einrichtungen (Vertragseinrichtungen) der Versicherungsanstalt zur Erbringung der Sachleistungen der Krankenbehandlung (ärztliche Hilfe, Heilmittel, Heilbehelfe und Hilfsmittel) in Anspruch, so gebührt ihm der Ersatz der Kosten einer anderweitigen Krankenbehandlung in der Höhe des Betrages, der bei Inanspruchnahme der entsprechenden Vertragspartner aufzuwenden gewesen wäre. Die Kosten einer Inanspruchnahme der Anstaltspflege außerhalb der allgemeinen Gebührenklasse sind nach Maßgabe der Bestimmungen der Satzung zu ersetzen. Bei der Festsetzung dieses Ersatzes ist auf die finanzielle Leistungsfähigkeit der Versicherungsanstalt Bedacht zu nehmen. Die Kostenerstattung ist um den Betrag zu vermindern, der vom Versicherten als Behandlungsbeitrag (§ 63 Abs. 4) bzw. als Rezeptgebühr (§ 64 Abs. 3) bei Inanspruchnahme der ärztlichen Hilfe bzw. von Heilmitteln als Sachleistung zu leisten gewesen wäre.
 (2) Die Erstattung von Kosten der Krankenbehandlung ist ausgeschlossen, wenn der Anspruchsberechtigte in demselben Versicherungsfall einen Vertragspartner oder eine eigene Einrichtung (Vertragseinrichtung) der Versicherungsanstalt in Anspruch nimmt.
 (3) Stehen eigene Einrichtungen (Vertragseinrichtungen) der Versicherungsanstalt nicht zur Verfügung, kann die nächstgelegene geeignete Einrichtung in Anspruch genommen werden. Das gleiche gilt bei im Inland eingetretenen Unfällen, plötzlichen Erkrankungen und ähnlichen Ereignissen. Die Versicherungsanstalt hat in solchen Fällen für die dem Versicherten tatsächlich erwachsenen Kosten (Arztkosten, Heilmittelkosten, Kosten der Anstaltspflege und Transportkosten) den in der Satzung festgesetzten Ersatz zu leisten; darüber hinaus können nach Maßgabe der Satzung auch die notwendigen Reise(Fahrt)kosten übernommen werden. Bei der Festsetzung des Ersatzes ist auf die finanzielle Leistungsfähigkeit der Versicherungsanstalt Bedacht zu nehmen. Abs. 1 letzter Satz gilt entsprechend. Für die weitere Behandlung ist, sofern der Versicherte nicht eine anderweitige Krankenbehandlung im Sinne des Abs. 1 in Anspruch nimmt, so bald wie möglich ein Vertragspartner oder eine eigene Einrichtung (Vertragseinrichtung) der Versicherungsanstalt heranzuziehen, wenn der Zustand des Erkrankten (Verletzten) dies ohne Gefahr einer Verschlimmerung zuläßt.
-(4) Für Leistungen eines approbierten Arztes (§ 3c des Ärztegesetzes 1984) besteht nur dann Anspruch auf Kostenerstattung, wenn der Arzt gemäß Artikel 36 Abs. 2 der Richtlinie 93/16/EWG das Recht erworben hat, den ärztlichen Beruf als praktischer Arzt im Rahmen eines Sozialversicherungssystems auszuüben.
+(4) Für Leistungen eines approbierten Arztes (§ 44 Abs. 1 des Ärztegesetzes 1998) besteht nur dann Anspruch auf Kostenerstattung, wenn der Arzt gemäß Artikel 36 Abs. 2 der Richtlinie 93/16/EWG das Recht erworben hat, den ärztlichen Beruf als Arzt für Allgemeinmedizin im Rahmen eines Sozialversicherungssystems auszuüben.
 
 ## § 60
-<!-- {"label":"§ 60","id":"NOR12095532","since":"1967-07-01"} -->
+<!-- {"label":"§ 60","id":"NOR40021501","since":"2001-08-01","amended_by":"BGBl. I Nr. 102/2001"} -->
 
-**Kostenerstattung bei Fehlen vertraglicher Regelungen mit den Ärzten (Dentisten)**
-§ 60. Stehen Vertragsärzte (Vertragsdentisten) infolge des Fehlens einer Regelung durch Verträge nicht zur Verfügung, so hat die Versicherungsanstalt dem Versicherten für die außerhalb einer eigenen Einrichtung in Anspruch genommene Behandlung (den Zahnersatz) die Kostenerstattung in der Höhe des Betrages zu leisten, der vor Eintritt des vertragslosen Zustandes bei Inanspruchnahme eines Wahlarztes (Wahldentisten) zu leisten gewesen wäre. Die Kostenerstattung ist um den Betrag zu vermindern, der vom Versicherten als Behandlungsbeitrag (§ 63 Abs. 4) bei Inanspruchnahme der ärztlichen Hilfe als Sachleistung zu leisten gewesen wäre. Die Versicherungsanstalt kann diese Kostenerstattung durch die Satzung unter Bedachtnahme auf ihre finanzielle Leistungsfähigkeit erhöhen.
+**Kostenerstattung bei Fehlen vertraglicher Regelungen mit den Ärzten (Dentisten) oder mit den Gruppenpraxen**
+§ 60. Stehen Vertragsärzte (Vertragsdentisten) oder Vertrags-Gruppenpraxen infolge des Fehlens einer Regelung durch Verträge nicht zur Verfügung, so hat die Versicherungsanstalt dem Versicherten für die außerhalb einer eigenen Einrichtung in Anspruch genommene Behandlung (den Zahnersatz) die Kostenerstattung in der Höhe des Betrages zu leisten, der vor Eintritt des vertragslosen Zustandes bei Inanspruchnahme eines Wahlarztes (Wahldentisten) oder einer Wahl-Gruppenpraxis zu leisten gewesen wäre. Die Kostenerstattung ist um den Betrag zu vermindern, der vom Versicherten als Behandlungsbeitrag (§ 63 Abs. 4) bei Inanspruchnahme der ärztlichen Hilfe als Sachleistung zu leisten gewesen wäre. Die Versicherungsanstalt kann diese Kostenerstattung durch die Satzung unter Bedachtnahme auf ihre finanzielle Leistungsfähigkeit erhöhen.
 
 ## § 60a
 <!-- {"label":"§ 60a","id":"NOR12095533","since":"1992-01-01","amended_by":"BGBl. Nr. 679/1991"} -->
@@ -849,19 +858,19 @@ Die Angehörigeneigenschaft bleibt in den Fällen der Z 2 lit. b längstens für
 (6) Die Versicherungsanstalt hat die für eine Organtransplantation notwendigen Anmelde- und Registrierungskosten als Leistung der Krankenbehandlung zu übernehmen. Der entsprechende Betrag wird an den gezahlt, der diese Kosten getragen hat. Das Nähere wird unter Bedachtnahme auf die im Einzelfall vorliegenden besonderen Erfordernisse des Anmelde- und Registrierungsverfahrens in der Satzung geregelt; dabei kann die Versicherungsanstalt unter Bedachtnahme auf ihre finanzielle Leistungsfähigkeit auch eine Obergrenze für die Übernahme der Anmelde- und Registrierungskosten vorsehen.
 
 ## § 63
-<!-- {"label":"§ 63","id":"NOR40017984","since":"2001-03-01","amended_by":"BGBl. I Nr. 35/2001"} -->
+<!-- {"label":"§ 63","id":"NOR40021527","since":"2001-08-01","amended_by":"BGBl. I Nr. 102/2001"} -->
 
 **Ärztliche Hilfe**
-§ 63. (1) Die ärztliche Hilfe wird durch Vertragsärzte, durch Wahlärzte (§ 59 Abs. 1) oder durch Ärzte in eigenen hiefür ausgestatteten Einrichtungen der Versicherungsanstalt (Vertragseinrichtungen) gewährt. Im Rahmen der Krankenbehandlung (§ 62 Abs. 2) ist der ärztlichen Hilfe gleichgestellt:
+§ 63. (1) Die ärztliche Hilfe wird durch Vertragsärzte und Vertrags-Gruppenpraxen, durch Wahlärzte und Wahl-Gruppenpraxen (§ 59 Abs. 1) sowie durch Ärzte in eigenen Einrichtungen (oder Vertragseinrichtungen) der Versicherungsanstalt gewährt. Im Rahmen der Krankenbehandlung (§ 62 Abs. 2) ist der ärztlichen Hilfe gleichgestellt:
 - 1. eine auf Grund ärztlicher Verschreibung erforderliche
   - a) physiotherapeutische,
   - b) logopädisch-phoniatrisch-audiologische oder
   - c) ergotherapeutische
 Behandlung durch Personen, die gemäß § 7 des Bundesgesetzes über die Regelung der gehobenen medizinisch-technischen Dienste, BGBl. Nr. 460/1992, zur freiberuflichen Ausübung des physiotherapeutischen Dienstes, des logopädisch-phoniatrisch-audiologischen Dienstes bzw. des ergotherapeutischen Dienstes berechtigt sind;
 - 2. eine auf Grund ärztlicher Verschreibung oder psychotherapeutischer Zuweisung erforderliche diagnostische Leistung eines klinischen Psychologen (einer klinischen Psychologin) gemäß § 12 Abs. 1 Z 2 des Psychologengesetzes, BGBl. Nr. 360/1990, der (die) zur selbständigen Ausübung des psychologischen Berufes gemäß § 10 Abs. 1 des Psychologengesetzes berechtigt ist;
-- 3. eine psychotherapeutische Behandlung durch Personen, die gemäß § 11 des Psychotherapiegesetzes, BGBl. Nr. 361/1990, zur selbständigen Ausübung der Psychotherapie berechtigt sind, wenn nachweislich vor oder nach der ersten, jedenfalls vor der zweiten psychotherapeutischen Behandlung innerhalb desselben Abrechnungszeitraumes eine ärztliche Untersuchung (§ 1 Abs. 2 Z 1 des Ärztegesetzes 1984, BGBl. Nr. 373) stattgefunden hat.
-(2) In der Regel soll die Auswahl zwischen mindestens zwei zur Behandlung berufenen, für den Erkrankten in angemessener Zeit erreichbaren Ärzten freigestellt sein. Bestehen bei der Versicherungsanstalt eigene Einrichtungen für die Gewährung der ärztlichen Hilfe oder wird diese durch Vertragseinrichtungen gewährt, muß die Wahl der Behandlung zwischen einer dieser Einrichtungen und einem oder mehreren Vertragsärzten (Wahlärzten) unter gleichen Bedingungen freigestellt sein. Insoweit Zuzahlungen zu den Leistungen vorgesehen sind, müssen diese in den Ambulatorien und bei den freiberuflich tätigen Vertragsärzten gleich hoch sein.
-(3) Bei Inanspruchnahme ärztlicher Hilfe durch einen Vertragsarzt oder in eigenen Einrichtungen (Vertragseinrichtungen) der Versicherungsanstalt hat der Erkrankte einen Behandlungsschein vorzulegen.
+- 3. eine psychotherapeutische Behandlung durch Personen, die gemäß § 11 des Psychotherapiegesetzes, BGBl. Nr. 361/1990, zur selbständigen Ausübung der Psychotherapie berechtigt sind, wenn nachweislich vor oder nach der ersten, jedenfalls vor der zweiten psychotherapeutischen Behandlung innerhalb desselben Abrechnungszeitraumes eine ärztliche Untersuchung (§ 2 Abs. 2 Z 1 des Ärztegesetzes 1998) stattgefunden hat.
+(2) In der Regel soll die Auswahl zwischen mindestens zwei zur Behandlung berufenen, für den Erkrankten in angemessener Zeit erreichbaren Ärzten oder Gruppenpraxen freigestellt sein. Bestehen bei der Versicherungsanstalt eigene Einrichtungen für die Gewährung der ärztlichen Hilfe oder wird diese durch Vertragseinrichtungen gewährt, muß die Wahl der Behandlung zwischen einer dieser Einrichtungen und einem oder mehreren Vertragsärzten (Wahlärzten) bzw. einer oder mehreren Vertrags-Gruppenpraxen (Wahl-Gruppenpraxen) unter gleichen Bedingungen freigestellt sein. Insoweit Zuzahlungen zu den Leistungen vorgesehen sind, müssen diese in den Ambulatorien, bei den freiberuflich tätigen Vertragsärzten und in den Vertrags-Gruppenpraxen gleich hoch sein.
+(3) Bei Inanspruchnahme ärztlicher Hilfe durch einen Vertragsarzt, in einer Vertrags-Gruppenpraxis oder in einer eigenen Einrichtung (Vertragseinrichtung) der Versicherungsanstalt hat der Erkrankte einen Behandlungsschein vorzulegen.
 (4) In den durch die Satzung unter Bedachtnahme auf eine ökonomische Beistellung der ärztlichen Hilfe und auf die finanzielle Leistungsfähigkeit der Versicherungsanstalt festzusetzenden Fällen der Inanspruchnahme der ärztlichen Hilfe hat der Versicherte einen Behandlungsbeitrag in der Höhe von 20 v. H. des jeweiligen Vertragshonorares zu entrichten. § 22 Abs. 6 erster Satz gilt entsprechend. Für jene Leistungen, die durch Zahlungen der Landesfonds abgegolten werden oder die die Versicherungsanstalt mit einem Pauschale abgilt, kann die Höhe des Behandlungsbeitrages in der Satzung bestimmt werden. Diese Behandlungsbeiträge haben sich an jenen Beträgen zu orientieren, die bei Inanspruchnahme eines Vertragspartners mit Einzelleistungshonorierung vorgeschrieben werden. Der Behandlungsbeitrag ist in der Regel nachträglich vorzuschreiben. Er ist längstens innerhalb eines Monates nach erfolgter Vorschreibung einzuzahlen. Erfolgt die Einzahlung nicht innerhalb dieser Zeit, erhöht sich der Behandlungsbeitrag um 10 v. H. Zur Eintreibung des Behandlungsbeitrages wird der Versicherungsanstalt die Einbringung im Verwaltungswege gewährt (§ 3 Abs. 3 des Verwaltungsvollstreckungsgesetzes 1950). Die Versicherungsanstalt kann bei Vorliegen einer besonderen sozialen Schutzbedürftigkeit des Versicherten von der Einhebung des Behandlungsbeitrages absehen oder einen bereits entrichteten Behandlungsbeitrag rückerstatten.
 
 ## § 64
@@ -958,13 +967,13 @@ gemäß BGBl. II Nr. 421/2000 für 2001: 80 S)
 § 68a. Zu den Kosten einer anderweitigen Inanspruchnahme der Anstaltspflege ist in der Satzung ein Pflegekostenzuschuß in einem Ausmaß festzusetzen, das der Regelung in den Verträgen gemäß § 149 Abs. 3 des Allgemeinen Sozialversicherungsgesetzes entspricht. Kommen keine Verträge zustande, so ist das Ausmaß des Pflegekostenzuschusses unter Bedachtnahme auf die finanzielle Leistungsfähigkeit der Versicherungsanstalt als Krankenversicherungsträger sowie das wirtschaftliche Bedürfnis des Versicherten festzusetzen.
 
 ## § 69
-<!-- {"label":"§ 69","id":"NOR12116106","since":"1999-01-01","amended_by":"BGBl. I Nr. 142/1998"} -->
+<!-- {"label":"§ 69","id":"NOR40021529","since":"2001-08-01","amended_by":"BGBl. I Nr. 102/2001"} -->
 
 **Zahnbehandlung und Zahnersatz**
 § 69. (1) Zahnbehandlung ist nach Maßgabe der Bestimmungen der Satzung zu gewähren. Als Leistungen der Zahnbehandlung kommen chirurgische Zahnbehandlung, konservierende Zahnbehandlung und Kieferregulierungen, letztere soweit sie zur Verhütung von schweren Gesundheitsschädigungen oder zur Beseitigung von berufsstörenden Verunstaltungen notwendig sind, in Betracht.
 (2) Die Versicherungsanstalt hat den unentbehrlichen Zahnersatz zu gewähren.
-(3) Zahnbehandlung und Zahnersatz werden als Sachleistungen durch Vertragsärzte, Wahlärzte, nach den Bestimmungen des Dentistengesetzes, BGBl. Nr. 90/1949, auch durch Vertragsdentisten oder durch Wahldentisten oder durch Ärzte beziehungsweise Dentisten in eigenen hiefür ausgestatteten Einrichtungen der Versicherungsanstalt oder in Vertragseinrichtungen gewährt. § 63 Abs. 2 gilt hiebei entsprechend. Insoweit Zuzahlungen zu den Leistungen der Zahnbehandlung und des Zahnersatzes vorgesehen sind, müssen diese in den Zahnambulatorien und bei den freiberuflich tätigen Vertragsfachärzten und Vertragsdentisten gleich hoch sein. In gesamtvertraglichen Vereinbarungen (§§ 341, 343c Abs. 1 Z 1 ASVG) nicht vorgesehene Leistungen dürfen in den Zahnambulatorien nicht erbracht werden; in den Zahnambulatorien dürfen aber jedenfalls jene Leistungen erbracht werden, die Gegenstand des letztgültigen Vertrages gemäß § 341 bzw. § 343c Abs. 1 Z 1 ASVG sind oder waren.
-(4) Bei der Inanspruchnahme der chirurgischen oder konservierenden Zahnbehandlung durch einen Vertragsarzt oder Vertragsdentisten oder in einer eigenen Einrichtung (Vertragseinrichtung) der Versicherungsanstalt ist ein Zahnbehandlungsschein vorzulegen.
+(3) Zahnbehandlung und Zahnersatz werden als Sachleistungen durch Vertragsärzte oder Vertrags-Gruppenpraxen, Wahlärzte oder Wahl-Gruppenpraxen, Vertragsdentisten, Wahldentisten sowie in eigenen Einrichtungen (Ambulatorien) der Versicherungsanstalt und in Vertragseinrichtungen gewährt. § 63 Abs. 2 gilt hiebei entsprechend. Insoweit Zuzahlungen zu den Leistungen der Zahnbehandlung und des Zahnersatzes vorgesehen sind, müssen diese in den Zahnambulatorien und bei den freiberuflich tätigen Vertragsfachärzten und Vertragsdentisten sowie bei den Vertrags-Gruppenpraxen gleich hoch sein. In gesamtvertraglichen Vereinbarungen (§§ 341, 343c Abs. 1 Z 1 ASVG) nicht vorgesehene Leistungen dürfen in den Zahnambulatorien nicht erbracht werden; in den Zahnambulatorien dürfen aber jedenfalls jene Leistungen erbracht werden, die Gegenstand des letztgültigen Vertrages gemäß § 341 bzw. § 343c Abs. 1 Z 1 ASVG sind oder waren.
+(4) Bei der Inanspruchnahme der chirurgischen oder konservierenden Zahnbehandlung durch einen Vertragsarzt oder Vertragsdentisten oder in einer Vertrags-Gruppenpraxis oder in einer eigenen Einrichtung (Vertragseinrichtung) der Versicherungsanstalt ist ein Zahnbehandlungsschein vorzulegen.
 (5) Bei der Inanspruchnahme der Zahnbehandlung (der Gewährung des Zahnersatzes) als Sachleistung hat der Versicherte einen Behandlungsbeitrag zu entrichten. § 63 Abs. 4 ist entsprechend anzuwenden, wobei im Falle der Inanspruchnahme skelettierter Metallprothesen einschließlich der Klammerzähne sowie von kieferorthopädischen Behandlungen die Satzung auch einen höheren Behandlungsbeitrag vorsehen kann.
 (6) Nimmt der Anspruchsberechtigte nicht die Vertragspartner (§ 128) oder die eigenen Einrichtungen (Vertragseinrichtungen) der Versicherungsanstalt zur Erbringung der Sachleistung der Zahnbehandlung (des Zahnersatzes) in Anspruch, so gebührt ihm der Ersatz der Kosten einer anderweitigen Zahnbehandlung (der anderweitigen Beschaffung eines unentbehrlichen Zahnersatzes) in der Höhe des Betrages, der bei Inanspruchnahme der entsprechenden Vertragspartner aufzuwenden gewesen wäre. § 59 ist entsprechend anzuwenden.
 (7) Für die Übernahme von Reise(Fahrt)- bzw. Transportkosten gilt § 83 entsprechend.
@@ -1072,12 +1081,12 @@ für 2001: 203 S)
 § 82. Zur Inanspruchnahme der Pflichtleistungen der Krankenversicherung, die aus den Versicherungsfällen der Krankheit und der Mutterschaft (§ 52 Z 2 und 3) entstehen, sind im notwendigen Ausmaß die Reise- (Fahrt-) und Transportkosten nach Maßgabe der folgenden Bestimmungen zu übernehmen.
 
 ## § 83
-<!-- {"label":"§ 83","id":"NOR12095563","since":"1996-08-01","amended_by":"BGBl. Nr. 414/1996"} -->
+<!-- {"label":"§ 83","id":"NOR40021530","since":"2001-08-01","amended_by":"BGBl. I Nr. 102/2001"} -->
 
 § 83. (1) Die Reise(Fahrt)kosten, die
 - 1. zur Inanspruchnahme der nächstgelegenen geeigneten Behandlungsstelle durch den Versicherten oder einen Angehörigen (§ 56) oder
 - 2. zur körpergerechten Anpassung von Heilbehelfen und Hilfsmitteln
-notwendig sind und sich nicht aus der Benützung öffentlicher Verkehrsmittel innerhalb des Stadtgebietes (Straßenbahn, Autobus) ergeben, können nach Maßgabe der Bestimmungen der Satzung ersetzt werden, wenn die Entfernung mehr als 5 km beträgt. Das Ausmaß des Kostenersatzes bzw. eines allfälligen Kostenanteiles des Versicherten ist in der Satzung unter Bedachtnahme auf die örtlichen Verhältnisse und auf den dem Versicherten für sich bzw. seinen Angehörigen bei Benutzung des billigsten öffentlichen Verkehrsmittels erwachsenden Reisekostenaufwand festzusetzen; dies gilt auch bei Benützung eines Privatfahrzeuges. Die Satzung kann überdies bestimmen, daß nach diesen Grundsätzen festgestellte Reise(Fahrt)kosten bei Kindern und gebrechlichen Personen auch für eine Begleitperson gewährt werden. Die tatsächliche Inanspruchnahme der Behandlungsstelle ist in jedem Fall nachzuweisen.
+notwendig sind und sich nicht aus der Benützung öffentlicher Verkehrsmittel innerhalb des Stadtgebietes (Straßenbahn, Autobus) ergeben, können nach Maßgabe der Bestimmungen der Satzung ersetzt werden, wenn die Entfernung mehr als 5 km beträgt. Das Ausmaß des Kostenersatzes bzw. eines allfälligen Kostenanteiles des Versicherten ist in der Satzung unter Bedachtnahme auf die örtlichen Verhältnisse und auf den dem Versicherten für sich bzw. seinen Angehörigen bei Benutzung des billigsten öffentlichen Verkehrsmittels erwachsenden Reisekostenaufwand festzusetzen; dies gilt auch bei Benützung eines Privatfahrzeuges. Die Satzung kann überdies bestimmen, daß nach diesen Grundsätzen festgestellte Reise(Fahrt)kosten bei Kindern und gebrechlichen Personen auch für eine Begleitperson gewährt werden. Die tatsächliche Inanspruchnahme der Behandlungsstelle ist in jedem Fall nachzuweisen. Hinsichtlich der Vorschreibung, der Fälligkeit, der Säumnisfolgen und der Eintreibung des Kostenanteiles ist § 63 Abs. 4 anzuwenden.
 (2) Bei Notwendigkeit des Transportes gehunfähig erkrankter Versicherter und Angehöriger (§ 56) zu besonderen Untersuchungen und Behandlungen können über ärztlichen Antrag von der Versicherungsanstalt die Beförderungskosten zur nächstgelegenen geeigneten Behandlungsstelle unter Bedachtnahme auf Abs. 1 nach Maßgabe der Bestimmungen der Satzung übernommen werden.
 (3) Sofern im Falle einer zu gewährenden Anstaltspflege der körperliche Zustand des Erkrankten oder die Entfernung seines Wohnsitzes seine Beförderung in die oder aus der Krankenanstalt erfordern, sind die notwendigen Kosten einer solchen Beförderung zur bzw. von der nächstgelegenen geeigneten Krankenanstalt von der Versicherungsanstalt als Pflichtleistung unter Bedachtnahme auf Abs. 1 zu übernehmen. Bei Unfällen im Inland ist der Transport von der Unfallstelle zur Wohnung ebenfalls als Pflichtleistung zu gewähren.
 (4) Bergungskosten und die Kosten der Beförderung bis ins Tal sind bei Unfällen in Ausübung von Sport und Touristik nicht zu ersetzen.
@@ -1364,21 +1373,22 @@ Die in Z 4 und 5 genannten Personen gelten nur dann als Kinder, wenn sie mit dem
 (2) Ist zu erwarten, daß nur eine vorläufige Versehrtenrente zu gewähren ist, so kann die Versicherungsanstalt den Versehrten durch eine Gesamtvergütung in der Höhe des voraussichtlichen Rentenaufwandes abfinden. Nach Ablauf des dieser Vergütung zugrunde gelegten Zeitraumes ist auf Antrag unter den Voraussetzungen des § 101 die entsprechende Versehrtenrente zu gewähren, und zwar ab dem auf den Ablauf dieses Zeitraumes folgenden Tag, wenn der Antrag innerhalb von zwei Jahren gestellt wird, ansonsten ab dem Tag der Antragstellung.
 
 ## § 108
-<!-- {"label":"§ 108","id":"NOR12116110","since":"1999-01-01","amended_by":"BGBl. I Nr. 142/1998"} -->
+<!-- {"label":"§ 108","id":"NOR40021532","since":"2001-08-01","amended_by":"BGBl. I Nr. 102/2001"} -->
 
 **Entschädigung aus mehreren Versicherungsfällen**
-§ 108. (1) Wird ein Versehrter neuerlich durch einen Dienstunfall oder eine Berufskrankheit geschädigt und beträgt die durch diese neuerliche Schädigung allein verursachte Minderung der Erwerbsfähigkeit mindestens 10 vH, so ist die Entschädigung aus diesen mehreren Versicherungsfällen nach Maßgabe der Abs. 2 bis 4 festzustellen, sofern die Gesamtminderung der Erwerbsfähigkeit 20 vH (bei Mitberücksichtigung einer Berufskrankheit im Sinne des § 92 Abs. 3 50 vH) erreicht. Bei der Feststellung der Gesamtminderung der Erwerbsfähigkeit sind auch zu berücksichtigen:
-- a) ein Arbeitsunfall oder eine Berufskrankheit nach dem Allgemeinen Sozialversicherungsgesetz,
-- b) eine anerkannte Schädigung nach dem Kriegsopferversorgungsgesetz 1957, BGBl. Nr. 152, dem Heeresversorgungsgesetz, BGBl. Nr. 27/1964 bzw. dem Opferfürsorgegesetz, BGBl. Nr. 183/1947,
-- c) eine anerkannte Schädigung nach dem Bundesgesetz über die Gewährung von Hilfeleistungen an Opfer von Verbrechen, BGBl. Nr. 288/1972,
-- d) ein Unfall bzw. eine Krankheit nach § 76 Abs. 2 bis 4 des Strafvollzugsgesetzes, BGBl. Nr. 144/1969,
-- e) Schäden, für die nach Maßgabe des Impfschadengesetzes, BGBl. Nr. 371/1973, Entschädigung zu leisten ist,
-- f) Schädigungen, die von einer auf landesgesetzlichen Vorschriften beruhenden Unfallfürsorgeeinrichtung anerkannt sind,
-- g) ein Arbeitsunfall oder eine Berufskrankheit nach den §§ 148c bis 148e des Bauern-Sozialversicherungsgesetzes, BGBl. Nr. 559/1978.
-(2) Spätestens vom Beginn des dritten Jahres nach dem Eintritt des neuerlichen Versicherungsfalles an ist die Rente nach dem Grad der durch alle Versicherungsfälle – ausgenommen Versicherungsfälle nach den §§ 108c bis 108e BSVG – verursachten Minderung der Erwerbsfähigkeit festzustellen. Eine abgefundene Versehrtenrente ist bei Bildung der Gesamtrente so zu berücksichtigen, daß die Gesamtrente um den Betrag gekürzt wird, der dem Grad der der abgefundenen Rente zugrundegelegten Minderung der Erwerbsfähigkeit entspricht.
-(3) Die Gesamtrente ist nach der höchsten für die einzelnen Versicherungsfälle – ausgenommen Versicherungsfälle nach den §§ 108c bis 108e BSVG – in Betracht kommenden Bemessungsgrundlage zu bestimmen. Sie ist, wenn zur Entschädigung der einzelnen Versicherungsfälle verschiedene Träger der Unfallversicherung zuständig sind, von dem für den letzten Versicherungsfall zuständigen Versicherungsträger zu erbringen. Der für die Leistung der Gesamtrente zuständige Versicherungsträger hat auch alle anderen in Betracht kommenden Leistungen aus der Unfallversicherung zu gewähren.
-(4) Dem für die Erbringung der Gesamtleistung nach Abs. 3 zuständigen Versicherungsträger steht ein Anspruch auf Ersatz gegenüber dem Versicherungsträger zu, der zur Entschädigung des vorangegangenen Versicherungsfalles zuständig war. Für die Höhe des Ersatzanspruches gilt § 184 Abs. 4 und 5 des Allgemeinen Sozialversicherungsgesetzes mit der Maßgabe, daß der Berechnung die Versehrtenrente des zur Entschädigung des vorangegangenen Versicherungsfalles zuständigen Versicherungsträgers zugrunde zu legen ist, die im letzten Monat vor Bildung der Gesamtrente gebührt hat.
-(5) Solange die Gesamtrente nach Abs. 2 nicht festgestellt ist, gebührt dem Versehrten unter den Voraussetzungen des Abs. 1 eine Rente entsprechend dem Grade der durch die neuerliche Schädigung allein verursachten Minderung der Erwerbsfähigkeit; dies gilt auch, wenn nur ein Versicherungsfall (Dienstunfall oder Berufskrankheit) vorliegt und diesem eine anerkannte Schädigung nach einer der in Abs. 1 angeführten gesetzlichen Vorschriften vorangegangen ist.
+§ 108. (1) Wird ein Versehrter neuerlich durch einen Dienstunfall oder eine Berufskrankheit geschädigt und erreicht die Gesamtminderung der Erwerbsfähigkeit aus Versicherungsfällen nach diesem Bundesgesetz – ausgenommen Versicherungsfälle nach den §§ 148c bis 148e BSVG – mindestens 20% (bei Mitberücksichtigung einer Berufskrankheit im Sinne des § 92 Abs. 3 mindestens 50%), so ist spätestens vom Beginn des dritten Jahres nach dem Eintritt des letzten Versicherungsfalles an eine Gesamtrente festzustellen. Eine abgefundene Versehrtenrente ist bei der Bildung der Gesamtrente so zu berücksichtigen, dass die Gesamtrente um den Betrag gekürzt wird, der dem Grad der der abgefundenen Rente zugrunde gelegten Minderung der Erwerbsfähigkeit entspricht.
+(2) Die Gesamtrente ist nach der höchsten für die einzelnen Versicherungsfälle – ausgenommen Versicherungsfälle nach den §§ 148c bis 148e BSVG – in Betracht kommenden Bemessungsgrundlage zu bestimmen. Sie ist, wenn zur Entschädigung der einzelnen Versicherungsfälle verschiedene Träger der Unfallversicherung zuständig sind, von dem für den letzten Versicherungsfall zuständigen Versicherungsträger zu erbringen. Der für die Leistung der Gesamtrente zuständige Versicherungsträger hat auch alle anderen in Betracht kommenden Leistungen aus der Unfallversicherung zu erbringen.
+(3) Wird das rentenbegründende Gesamtausmaß der Minderung der Erwerbsfähigkeit für die erstmalige Feststellung einer Dauerrente oder einer Gesamtrente zwar nicht aus Versicherungsfällen nach diesem Bundesgesetz, aber unter Berücksichtigung
+- a) eines Arbeitsunfalles oder einer Berufskrankheit nach den §§ 175 bis 177 ASVG oder
+- b) eines Arbeitsunfalles oder einer Berufskrankheit nach den §§ 148c bis 148e BSVG oder
+- c) einer anerkannten Schädigung nach dem KOVG 1957 oder nach dem HVG oder nach dem Opferfürsorgegesetz oder
+- d) einer anerkannten Schädigung nach dem Verbrechensopfergesetz oder
+- e) eines Unfalles oder einer Krankheit nach § 76 Abs. 2 bis 4 des Strafvollzugsgesetzes oder
+- f) von Schäden, für die nach Maßgabe des Impfschadengesetzes Entschädigung zu leisten ist, oder
+- g) von Schädigungen, die von einer auf landesgesetzlichen Vorschriften beruhenden Unfallfürsorgeeinrichtung anerkannt sind,
+erreicht, so sind solche Versicherungsfälle nach diesem Bundesgesetz auf Antrag ab dem Zeitpunkt, zu dem eine Dauerrente (Gesamtrente) spätestens festzustellen gewesen wäre, gesondert zu entschädigen.
+(4) Dem für die Erbringung der Gesamtleistung nach Abs. 2 zuständigen Versicherungsträger steht ein Anspruch auf Ersatz gegenüber dem Versicherungsträger zu, der zur Entschädigung des vorangegangenen Versicherungsfalles zuständig war. Für die Höhe des Ersatzanspruches gilt § 184 Abs. 4 und 5 ASVG mit der Maßgabe, dass der Berechnung die Versehrtenrente des zur Entschädigung des vorangegangenen Versicherungsfalles zuständigen Versicherungsträgers zugrunde zu legen ist, die im letzten Monat vor Bildung der Gesamtrente gebührt hat.
+(5) Bis zur Feststellung einer Gesamtrente nach Abs. 1 ist der letzte Versicherungsfall gesondert zu entschädigen, wenn und solange er eine Minderung der Erwerbsfähigkeit im rentenbegründenden Ausmaß (§ 101) verursacht hat. Hat der neuerliche Versicherungsfall für sich allein keine Minderung der Erwerbsfähigkeit im rentenbegründenden Ausmaß verursacht, so ist dieser Versicherungsfall rückwirkend unter Bedachtnahme auf § 102 zu entschädigen, wenn er zum Zeitpunkt der Feststellung der Gesamtrente zu einer Erhöhung der Gesamtminderung der Erwerbsfähigkeit um mindestens 5% geführt hat. Dies gilt jeweils auch, wenn nur ein Versicherungsfall (Arbeitsunfall oder Berufskrankheit) vorliegt und diesem eine anerkannte Schädigung nach einer der im Abs. 3 angeführten gesetzlichen Vorschriften vorangegangen ist.
 
 ## § 109
 <!-- {"label":"§ 109","id":"NOR12095595","since":"1967-07-01"} -->
@@ -1556,12 +1566,12 @@ Die unter lit. c genannte Voraussetzung entfällt, wenn
 § 127. Für die Verjährung der Ersatzansprüche nach diesem Bundesgesetz gelten die Bestimmungen des § 1489 des Allgemeinen Bürgerlichen Gesetzbuches.
 
 ## § 128
-<!-- {"label":"§ 128","id":"NOR12095615","since":"1992-01-01","amended_by":"BGBl. Nr. 679/1991"} -->
+<!-- {"label":"§ 128","id":"NOR40021533","since":"2001-08-01","amended_by":"BGBl. I Nr. 102/2001"} -->
 
 **ABSCHNITT III**
 **Beziehungen zu den Vertragspartnern**
-§ 128. Hinsichtlich der Beziehungen der Versicherungsanstalt zu den Ärzten, Dentisten, Hebammen, Apothekern, freiberuflich tätigen klinischen Psychologen, freiberuflich tätigen Psychotherapeuten, Pflegepersonen, die medizinische Hauskrankenpflege gemäß § 71 erbringen, Krankenanstalten und anderen Vertragspartnern gelten die Bestimmungen des Sechsten Teiles des Allgemeinen Sozialversicherungsgesetzes mit der Maßgabe, daß
-- 1. der gemäß § 340 des Allgemeinen Sozialversicherungsgesetzes eingerichtete Bundesärzteausschuß auch grundsätzliche Fragen, welche die Beziehungen zwischen der Versicherungsanstalt und den freiberuflich tätigen Ärzten betreffen, insbesondere die abzuschließenden Gesamtverträge, zu beraten hat;
+§ 128. Hinsichtlich der Beziehungen der Versicherungsanstalt zu den Ärzten, Dentisten, Hebammen, Apothekern, freiberuflich tätigen klinischen Psychologen, freiberuflich tätigen Psychotherapeuten, Pflegepersonen, die medizinische Hauskrankenpflege gemäß § 71 erbringen, Gruppenpraxen, Krankenanstalten und anderen Vertragspartnern gelten die Bestimmungen des Sechsten Teiles des Allgemeinen Sozialversicherungsgesetzes mit der Maßgabe, daß
+- 1. der gemäß § 340 des Allgemeinen Sozialversicherungsgesetzes eingerichtete Bundesärzteausschuß auch grundsätzliche Fragen, welche die Beziehungen zwischen der Versicherungsanstalt und den freiberuflich tätigen Ärzten und Gruppenpraxen betreffen, insbesondere die jeweils abzuschließenden Gesamtverträge, zu beraten hat;
 - 2. die für jedes Land gemäß den §§ 344, 345 und 345a des Allgemeinen Sozialversicherungsgesetzes errichteten Kommissionen und die gemäß § 346 des Allgemeinen Sozialversicherungsgesetzes errichtete Bundesschiedskommission auch zuständig ist, wenn am Verfahren die Versicherungsanstalt öffentlich Bediensteter beteiligt ist.
 
 ## § 129
@@ -1757,7 +1767,7 @@ Vor der Enthebung eines Versicherungsvertreters (Stellvertreters) gemäß Z 4 od
 (6) Beschließt die Generalversammlung ungeachtet eines Antrages der Kontrollversammlung auf Verfolgung von Ansprüchen gegen Mitglieder des Vorstandes von einer Verfolgung abzusehen, so hat die Kontrollversammlung hievon die Aufsichtsbehörde in Kenntnis zu setzen. Diese kann in einem solchen Falle auf Antrag der Kontrollversammlung deren Vorsitzenden beauftragen, die Verfolgung namens der Versicherungsanstalt einzuleiten.
 
 ## § 147a
-<!-- {"label":"§ 147a","id":"NOR12095636","since":"1994-01-12","amended_by":"BGBl. Nr. 23/1994"} -->
+<!-- {"label":"§ 147a","id":"NOR40021534","since":"2001-08-01","amended_by":"BGBl. I Nr. 102/2001"} -->
 
 **Zustimmung der Kontrollversammlung**
 § 147a. (1) In folgenden Angelegenheiten bedürfen Beschlüsse des Vorstandes zu ihrer Wirksamkeit der Zustimmung der Kontrollversammlung:
@@ -1767,7 +1777,8 @@ Vor der Enthebung eines Versicherungsvertreters (Stellvertreters) gemäß Z 4 od
 - 4. die Beschlußfassung über die Bestellung, Kündigung und Entlassung des leitenden Angestellten und des leitenden Arztes sowie deren ständigen Stellvertreter;
 - 5. die Regelung der dienst-, besoldungs- und pensionsrechtlichen Verhältnisse der Bediensteten und die Erstellung von Dienstpostenplänen;
 - 6. der Abschluß von Verträgen mit den Ärzten, Dentisten, Hebammen, Apothekern, Krankenanstalten und sonstigen Vertragspartnern, wenn diese Verträge eine wesentliche dauernde Belastung der Versicherungsanstalt herbeiführen;
-- 7. die Erlassung von Richtlinien gemäß § 28 Abs. 2 über die Verwendung der Mittel des Unterstützungsfonds.
+- 7. die Erlassung von Richtlinien gemäß § 28 Abs. 2 über die Verwendung der Mittel des Unterstützungsfonds;
+- 8. die Beschlussfassung über die Errichtung (Gründung) von oder die Beteiligung an Vereinen, Fonds und Gesellschaften mit beschränkter Haftung und die Beschlussfassung über die Beteiligung von natürlichen oder juristischen Personen an Vereinen, Fonds und Gesellschaften mit beschränkter Haftung, die von der Versicherungsanstalt errichtet (gegründet) wurden, nach § 27 Abs. 2.
 (2) Stimmt die Kontrollversammlung in den in Abs. 1 bezeichneten Angelegenheiten dem Beschluß des Vorstandes nicht zu, so hat eine außerordentliche Generalversammlung hierüber zu beschließen und diesen Beschluß der Kontrollversammlung zu seiner Wirksamkeit zur Zustimmung vorzulegen. Die außerordentliche Generalversammlung ist innerhalb einer angemessenen Frist vom Obmann einzuberufen.
 (3) Stimmt die Kontrollversammlung auch dem Beschluß der außerordentlichen Generalversammlung gemäß Abs. 2 nicht zu, so hat sie den Obmann unverzüglich in Kenntnis zu setzen und die Angelegenheit dem Bundesminister für Arbeit und Soziales zur Entscheidung vorzulegen. Dieser hat diesen Beschluß der außerordentlichen Generalversammlung entweder zu bestätigen oder aufzuheben. Ein bestätigter Beschluß der außerordentlichen Generalversammlung ist zu vollziehen.
 
@@ -1885,12 +1896,6 @@ Vor der Enthebung eines Versicherungsvertreters (Stellvertreters) gemäß Z 4 od
 (4) Soweit die Einnahmen nach § 22 Abs. 3 die Aufwendungen eines Geschäftsjahres für die erweiterte Heilbehandlung sowie die medizinischen Maßnahmen der Rehabilitation übersteigen, sind sie einer gesonderten Rücklage zuzuführen. Diese Rücklage darf nur zur Anschaffung oder Herstellung abnutzbarer Wirtschaftsgüter für die Zwecke der erweiterten Heilbehandlung verwendet werden.
 (5) Die Versicherungsanstalt hat die von der Generalversammlung beschlossene Erfolgsrechnung binnen vier Monaten nach der Beschlußfassung in der Fachzeitschrift „Soziale Sicherheit“ zu verlautbaren.
 
-## § 151a
-<!-- {"label":"§ 151a","id":"NOR12117812","since":"1999-01-01"} -->
-
-**Gebarungsaufzeichnungen**
-§ 151a. Im Jahresbericht sind die Erfolgsrechnung und die statistischen Nachweisungen für die Krankenversicherung der im § 1 Abs. 1 Z 17 und 18 bezeichneten Versicherten und für die Krankenversicherung der übrigen bei der Anstalt Versicherten getrennt aufzustellen. Die Schlußbilanz ist gemeinsam für beide Krankenversicherungen zu erstellen.
-
 ## § 152
 <!-- {"label":"§ 152","id":"NOR12095648","since":"1994-01-12","amended_by":"BGBl. Nr. 23/1994"} -->
 
@@ -1914,10 +1919,10 @@ Vor der Enthebung eines Versicherungsvertreters (Stellvertreters) gemäß Z 4 od
 (3) Beschlüsse der Verwaltungskörper über Angelegenheiten gemäß Abs. 2 sind binnen einem Monat nach Beschlußfassung dem Bundesminister für Arbeit, Gesundheit und Soziales anzuzeigen.
 
 ## § 153a
-<!-- {"label":"§ 153a","id":"NOR12095650","since":"1992-01-01","amended_by":"BGBl. Nr. 679/1991"} -->
+<!-- {"label":"§ 153a","id":"NOR40021535","since":"2001-08-01","amended_by":"BGBl. I Nr. 102/2001"} -->
 
 **Genehmigung der Beteiligung an fremden Einrichtungen**
-§ 153a. Beschlüsse der Verwaltungskörper über eine Beteiligung an fremden Einrichtungen gemäß § 9 Abs. 3 bedürfen zu ihrer Wirksamkeit der Genehmigung durch den Bundesminister für Arbeit und Soziales im Einvernehmen mit dem Bundesminister für Finanzen.
+§ 153a. Beschlüsse der Verwaltungskörper über eine Beteiligung an fremden Einrichtungen gemäß § 9 Abs. 3 bedürfen zu ihrer Wirksamkeit der Genehmigung durch den Bundesminister für Arbeit und Soziales im Einvernehmen mit dem Bundesminister für Finanzen. Das Gleiche gilt für Beschlüsse der Verwaltungskörper über Finanzierungs- und Betreibermodelle im Sinne des § 27 Abs. 2.
 
 ## § 154
 <!-- {"label":"§ 154","id":"NOR12095651","since":"1994-01-12","amended_by":"BGBl. Nr. 23/1994"} -->
@@ -2257,12 +2262,12 @@ Die Anwartschaft (Pension) darf das im § 132 Abs. 5 und den darauf beruhenden R
 § 186. § 1 Abs. 1 Z 16 in der Fassung des Bundesgesetzes BGBl. I Nr. 61/1997 tritt mit dem Zeitpunkt in Kraft, in dem für das betreffende Land des Amtsführenden Präsidenten und des Vizepräsidenten eines Landesschulrates (des Stadtschulrates für Wien) § 32 des Übergangsgesetzes vom 1. Oktober 1920, in der Fassung BGBl. Nr. 368/1925, gemäß Art. 5 des Bezügebegrenzungsgesetzes, BGBl. I Nr. 64/1997, außer Kraft tritt.
 
 ## § 187
-<!-- {"label":"§ 187","id":"NOR40003715","since":"2000-01-12","amended_by":"BGBl. I Nr. 2/2000"} -->
+<!-- {"label":"§ 187","id":"NOR40021536","since":"2001-08-01","amended_by":"BGBl. I Nr. 102/2001"} -->
 
 **Schlußbestimmungen zu Art. 12 des Arbeits- und Sozialrechts-Änderungsgesetzes 1997, BGBl. I Nr. 139 (25. Novelle)**
 § 187. (1) § 56 Abs. 9 lit. a in der Fassung des Bundesgesetzes BGBl. I Nr. 139/1997 tritt mit 1. Jänner 1998 in Kraft.
 (2) § 24b Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 139/1997 tritt mit 1. Jänner 2000 in Kraft.
-(2a) § 57 in der Fassung des Bundesgesetzes BGBl. I Nr. 139/1997 tritt mit 1. Jänner 2002 in Kraft.
+(2a) § 57 in der Fassung des Bundesgesetzes BGBl. I Nr. 139/1997 tritt mit 1. Jänner 2003 in Kraft.
 (3) § 2 Abs. 1 Z 5 tritt mit Ablauf des 31. Dezember 1999 außer Kraft.
 (4) Bezieher eines Ruhe(Versorgungs)bezuges, die am 31. Dezember 1999 gemäß § 2 Abs. 1 Z 5 von der Krankenversicherung nach diesem Bundesgesetz ausgenommen sind, bleiben ausgenommen, solange jener Sachverhalt unverändert bleibt, der für die Ausnahme von der Krankenversicherung am 31. Dezember 1999 maßgeblich war.
 
@@ -2300,21 +2305,21 @@ Die Anwartschaft (Pension) darf das im § 132 Abs. 5 und den darauf beruhenden R
 (2) § 110 Abs. 1 und 2 ASVG in der am 30. September 1999 geltenden Fassung ist dann weiterhin auf zivilgerichtliche Verfahren oder auf Exekutionsverfahren (§ 10 Abs. 3 des Gerichtsgebührengesetzes) anzuwenden, wenn die Klage, der verfahrenseinleitende Antrag, die Rechtsmittelschrift oder der Exekutionsantrag vor dem 1. Oktober 1999 bei Gericht angebracht wurde.
 
 ## § 193
-<!-- {"label":"§ 193","id":"NOR40003716","since":"2000-01-12","amended_by":"BGBl. I Nr. 2/2000"} -->
+<!-- {"label":"§ 193","id":"NOR40021537","since":"2001-08-01","amended_by":"BGBl. I Nr. 102/2001"} -->
 
 **Schlußbestimmungen zum Bundesgesetz BGBl. I Nr. 174/1999 (27. Novelle)**
 § 193. (1) Es treten in Kraft:
 - 1. mit 1. August 1999 die §§ 7 Abs. 2 Z 2, 13 Abs. 1 Z 5 und Abs. 3, 19 Abs. 1 Z 1 lit. f und g sowie Abs. 2, 26 Abs. 1 Z 1 lit. d und e, 35 Abs. 1, 53 Abs. 1 Z 2 und 3, 55 Abs. 4, 55a, 79 Abs. 1 und 3, 84 in der Fassung der Z 19, 90 Abs. 2 Z 2, 93 Abs. 1 in der Fassung der Z 23 sowie die Überschrift zu § 191 in der Fassung des Bundesgesetzes BGBl. I Nr. 174/1999;
-- 2. mit 1. Jänner 2002 § 57 Abs. 1 und 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 174/1999;
+- 2. mit 1. Jänner 2003 § 57 Abs. 1 und 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 174/1999;
 - 3. rückwirkend mit 1. Jänner 1999 die §§ 6 Abs. 4, 22 Abs. 5 und 6, 30a samt Überschrift, 84 in der Fassung der Z 20, 85 samt Überschrift, 93 Abs. 1 in der Fassung der Z 22, Abs. 3a und 4 sowie 151a und die Überschrift zu Abschnitt VI des Ersten Teiles in der Fassung des Bundesgesetzes BGBl. I Nr. 174/1999.
 (2) § 75 samt Überschrift tritt mit Ablauf des 31. Juli 1999 außer Kraft.
 
 ## § 194
-<!-- {"label":"§ 194","id":"NOR40003717","since":"2000-01-12","amended_by":"BGBl. I Nr. 2/2000"} -->
+<!-- {"label":"§ 194","id":"NOR40021538","since":"2001-08-01","amended_by":"BGBl. I Nr. 102/2001"} -->
 
 **Schlussbestimmungen zu Art. 4 des Sozialversicherungs-Änderungsgesetzes 1999, BGBl. I Nr. 2/2000**
 § 194. (1) § 19 Abs. 7 und 8 in der Fassung des Bundesgesetzes BGBl. I Nr. 2/2000 tritt mit 1. Jänner 2000 in Kraft.
-(2) Bis zum Inkrafttreten des § 57 in der Fassung des Bundesgesetzes BGBl. I Nr. 174/1999 mit 1. Jänner 2002 sind die im § 1 Abs. 1 bezeichneten Personen, die nach einem anderen Bundesgesetz in der Krankenversicherung pflichtversichert sind, in der Krankenversicherung nach diesem Bundesgesetz nur dann versichert, wenn ihre Beitragsgrundlage nach § 19 die Geringfügigkeitsgrenze nach § 5 Abs. 2 Z 2 ASVG übersteigt und das Versicherungsverhältnis nach dem 31. Dezember 1999 begründet wird.
+(2) Bis zum Inkrafttreten des § 57 in der Fassung des Bundesgesetzes BGBl. I Nr. 174/1999 mit 1. Jänner 2003 sind die im § 1 Abs. 1 bezeichneten Personen, die nach einem anderen Bundesgesetz in der Krankenversicherung pflichtversichert oder die Mitglied einer Krankenfürsorgeanstalt (§ 2) sind, in der Krankenversicherung nach diesem Bundesgesetz nur dann versichert, wenn ihre Beitragsgrundlage nach § 19 die Geringfügigkeitsgrenze nach § 5 Abs. 2 Z 2 ASVG übersteigt und das Versicherungsverhältnis nach dem 31. Dezember 1999 begründet wird.
 
 ## § 195
 <!-- {"label":"§ 195","id":"NOR40016207","since":"2000-07-08","amended_by":"BGBl. I Nr. 142/2000"} -->
