@@ -29,9 +29,9 @@ Diese Gesellschaft trägt die Firmenbezeichnung „Bundesimmobiliengesellschaft 
 (4) Der Bundesminister für wirtschaftliche Angelegenheiten hat einen beeideten Wirtschaftsprüfer als Gründungsprüfer zu bestellen.
 
 ## Art. 1 § 3
-<!-- {"label":"Art. 1 § 3","id":"NOR12087588","since":"1996-03-15","amended_by":"BGBl. Nr. 120/1996"} -->
+<!-- {"label":"Art. 1 § 3","id":"NOR12087683","since":"1996-05-01","amended_by":"BGBl. Nr. 201/1996"} -->
 
-§ 3. (1) Der Bundesminister für Finanzen hat im Einvernehmen mit dem Bundesminister für wirtschaftliche Angelegenheiten der Gesellschaft das Recht der Fruchtnießung (§§ 509ff. ABGB) an den in der Anlage A angeführten bundeseigenen Liegenschaften entgeltlich oder im Wege der Sacheinlage zu übertragen. Hinsichtlich der Liegenschaft, 11 East 52nd Street, New York N.Y. 10022, hat der Bundesminister für Finanzen im Einvernehmen mit dem Bundesminister für auswärtige Angelegenheiten analog vorzugehen.
+§ 3. (1) Der Bundesminister für Finanzen hat im Einvernehmen mit dem Bundesminister für wirtschaftliche Angelegenheiten der Gesellschaft das Recht der Fruchtnießung (§§ 509ff. ABGB) an den in der Anlage A angeführten bundeseigenen Liegenschaften entgeltlich oder im Wege der Sacheinlage zu übertragen. Der Bundesminister für Finanzen hat im Einvernehmen mit dem Bundesminister für auswärtige Angelegenheiten der Gesellschaft das Recht der Fruchtnießung (§§ 509 ff. ABGB) an den in der Anlage A, Rubrik Ausland, angeführten bundeseigenen Liegenschaften entgeltlich oder im Wege der Sacheinlage zu übertragen.
 (2) Die Gesellschaft ist berechtigt, dem Bund für Liegenschaften, an denen sie das Recht der Fruchtnießung erworben hat, Angebote auf Erwerb des Eigentums, des Baurechtes oder ähnlicher dinglicher und sonstiger Rechte zu stellen. Das angebotene Entgelt ist auf Grund eines Gutachtens des Bundesministeriums für Finanzen zu bemessen. Der Bundesminister für Finanzen ist ermächtigt, solche Angebote anzunehmen und die entsprechenden Verfügungen zu treffen. Die Ablehnung eines Angebotes ist gegenüber der Gesellschaft zu begründen.
 (3) Die Gesellschaft kann Anbote auf Übertragung weiterer Liegenschaften des Bundes stellen. Solche Anbote sind der Bundesregierung zur Kenntnis zu bringen. Die Ablehnung ist gegenüber der Gesellschaft zu begründen.
 (4) Der Bundesminister für Finanzen hat im Einvernehmen mit dem Bundesminister für wirtschaftliche Angelegenheiten die in der Anlage B angeführten Bundesmietwohngebäude und Wohnungen einer im Alleineigentum der Gesellschaft stehenden Gesellschaft zum Preis von 600 Millionen Schilling zu verkaufen. Der Kaufpreis ist nach Maßgabe der erzielten Weiterveräußerungserlöse in variablen Teilbeträgen fällig zu stellen. Mehrerlöse sind zur Verzinsung des gestundeten Kaufpreises zu verwenden. Die Weiterveräußerung hat mindestens zum Verkehrswert zu erfolgen.
@@ -91,7 +91,7 @@ Mit der Vollziehung ist hinsichtlich
 - 4. im übrigen der Bundesminister für wirtschaftliche Angelegenheiten betraut.
 
 ## Anl. 1
-<!-- {"label":"Anl. 1","id":"NOR12087590","since":"1996-03-15","amended_by":"BGBl. Nr. 120/1996"} -->
+<!-- {"label":"Anl. 1","id":"NOR12087684","since":"1996-05-01","amended_by":"BGBl. Nr. 201/1996"} -->
 
 Anlage A
 --------
@@ -243,6 +243,7 @@ GEMEINDE EZ ANMERKUNG
 4059
 4061
 4070
+4143
 01011 Wieden 7
 206
 211
@@ -488,6 +489,8 @@ Krems 796
 92105 Feldkirch 575
 90002 Bludenz 1885
 Ausland: New York: 11 East 52nd Street, N.Y. 10022
+Berlin: Stauffenbergstraße 1/Tiergartenstraße 12-14,
+Berlin-Tiergarten
 ---------------------------------------------------------------------
 *1) EZ und Gst.-Nr. Grundbuchstand vom 1. März 1993, Bund dzt. außerbücherlicher Erwerber, dzt. Schlußvermessung im Gange, danach sollen diese Flächen ebenfalls der be. EZ 213 zugeschrieben werden.
 
