@@ -19,9 +19,11 @@ language_status: "official"
 (2) Ist zur Durchführung der Überwachung der Einsatz eines Dienstfahrzeuges erforderlich, gebühren pro Fahrzeug zusätzlich 150 Schilling je angefangene halbe Stunde. Die Gebühr für den Einsatz eines Luftfahrzeuges einschließlich des Personalaufwandes beträgt einheitlich 300 Schilling je Minute.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR12065587","since":"1996-08-01"} -->
+<!-- {"label":"§ 2","id":"NOR12067137","since":"1998-07-20","amended_by":"BGBl. II Nr. 230/1998"} -->
 
-§ 2. Bei Sportveranstaltungen und sonstigen Vorhaben, an denen ein öffentliches Interesse im Hinblick auf die Gesundheitsvorsorge besteht und die nicht unmittelbar Erwerbsinteressen dienen, beträgt die Gebühr nach § 1 Abs. 1 jedenfalls 75 Schilling je angefangene halbe Stunde.
+§ 2. (1) Sofern an Sportveranstaltungen und anderen Vorhaben ein öffentliches Interesse im Hinblick auf die Gesundheitsvorsorge besteht, beträgt die Gebühr nach § 1 Abs. 1 je angefangene halbe Stunde 150 S, an Sonn- und Feiertagen sowie in der Zeit zwischen 22.00 und 6.00 Uhr je in dieser Zeit angefangene halbe Stunde 200 S.
+(2) Sofern an Sportveranstaltungen und anderen Vorhaben ein öffentliches Interesse im Hinblick auf die Gesundheitsvorsorge besteht und diese Vorhaben nicht Erwerbsinteressen dessen dienen, der sie durchführt, beträgt die Gebühr nach § 1 Abs. 1 je angefangene halbe Stunde 75 S.
+(3) Ein öffentliches Interesse im Hinblick auf die Gesundheitsvorsorge ist bei Sportveranstaltungen anzunehmen, wenn hiedurch für Zuseher die Anregung zu gleichartiger Betätigung entsteht und diese Betätigung im allgemeinen die Gesundheit der Ausübenden fördert; dies ist insbesondere bei Sportarten anzunehmen, die zuletzt bei Olympischen Spielen ausgeübt wurden.
 
 ## § 3
 <!-- {"label":"§ 3","id":"NOR12065588","since":"1996-08-01"} -->
