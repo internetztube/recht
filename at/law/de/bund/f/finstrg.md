@@ -467,6 +467,13 @@ Herbeiführung unrichtiger Präferenznachweise
 vorsätzlich oder fahrlässig unrichtige oder unvollständige Angaben macht oder unrichtige oder unvollständige Unterlagen vorlegt.
 (2) Die Tat wird mit einer Geldstrafe geahndet, deren Höchstmaß bei vorsätzlicher Begehung 29 000 Euro, bei fahrlässiger Begehung 2 900 Euro beträgt. Die Tat unterliegt nicht der gesonderten Verfolgung nach § 228 StGB.
 
+## Art. 1 § 48b
+<!-- {"label":"Art. 1 § 48b","id":"NOR40051392","since":"2004-05-01","amended_by":"BGBl. I Nr. 26/2004"} -->
+
+Verletzung der Auskunftspflicht im Bargeldverkehr
+§ 48b. (1) Der Verletzung der Auskunftspflicht im Bargeldverkehr macht sich schuldig, wer bei der zollamtlichen Überwachung des Bargeldverkehrs vorsätzlich oder fahrlässig unrichtige oder unvollständige Angaben macht.
+(2) Die Tat wird mit Geldstrafe geahndet, deren Höchstmaß bei vorsätzlicher Begehung 10.000 Euro, bei fahrlässiger Begehung 5.000 Euro beträgt.
+
 ## Art. 1 § 49
 <!-- {"label":"Art. 1 § 49","id":"NOR12043080","since":"1976-01-01","amended_by":"BGBl. Nr. 335/1975"} -->
 
@@ -1286,7 +1293,7 @@ Die Öffentlichkeit ist auszuschließen:
 ## Art. 1 § 146
 <!-- {"label":"Art. 1 § 146","id":"NOR40051393","since":"2004-05-01","amended_by":"BGBl. I Nr. 26/2004"} -->
 
-§ 146. (1) Unter der Voraussetzung des § 58 Abs. 1 lit. g können die Zollämter bei geringfügigen Finanzvergehen auf Grund eines Geständnisses durch Strafverfügung Geldstrafen nach Maßgabe der Strafsätze der §§ 33 bis 37, 44 bis 46 und 51, jedoch nur bis zu einem Höchstausmaß von 1 450 Euro verhängen und, soweit dies in den §§ 35, 37, 44 und 46 vorgesehen ist, den Verfall aussprechen (vereinfachte Strafverfügung). Gegen diese Strafverfügung ist ein Einspruch unzulässig. Eine solche Strafverfügung darf nur erlassen werden, wenn sich der Beschuldigte nach Bekanntgabe der in Aussicht genommenen Strafe und nach Belehrung, daß ein Einspruch unzulässig sei, mit der Erlassung der vereinfachten Strafverfügung einverstanden erklärt. Kosten des Strafverfahrens sind nicht zu ersetzen.
+§ 146. (1) Unter der Voraussetzung des § 58 Abs. 1 lit. g können die Zollämter bei geringfügigen Finanzvergehen auf Grund eines Geständnisses durch Strafverfügung Geldstrafen nach Maßgabe der Strafsätze der §§ 33 bis 37, 44 bis 46 und 51, jedoch nur bis zu einem Höchstausmaß von 1 450 Euro verhängen und, soweit dies in den §§ 33, 35, 37, 44 und 46 vorgesehen ist, den Verfall aussprechen (vereinfachte Strafverfügung). Gegen diese Strafverfügung ist ein Einspruch unzulässig. Eine solche Strafverfügung darf nur erlassen werden, wenn sich der Beschuldigte nach Bekanntgabe der in Aussicht genommenen Strafe und nach Belehrung, daß ein Einspruch unzulässig sei, mit der Erlassung der vereinfachten Strafverfügung einverstanden erklärt. Kosten des Strafverfahrens sind nicht zu ersetzen.
 (2) Als geringfügige Finanzvergehen gelten:
 - a) Finanzordnungswidrigkeiten,
 - b) die Finanzvergehen nach den §§ 33 bis 37, § 44 Abs. 1 lit. b, §§ 45 und 46, wenn der strafbestimmende Wertbetrag oder die Summe der strafbestimmenden Wertbeträge (§ 53 Abs. 1 lit. b) 800 Euro nicht übersteigt;
