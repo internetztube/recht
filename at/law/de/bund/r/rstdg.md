@@ -1198,6 +1198,13 @@ ARTIKEL II.
 Richter.
 Richter im Sinne dieses Bundesgesetzes sind die gemäß Artikel 86 Abs. 1 Bundes-Verfassungsgesetz in der Fassung von 1929 zur Ausübung der Gerichtsbarkeit ernannten Organe.
 
+## Art. 7
+<!-- {"label":"Art. 7","id":"NOR12161136","since":"1979-03-08"} -->
+
+**Artikel VII**
+**(Anm.: aus BGBl. Nr. 136/1979, zu BGBl. Nr. 305/1961)**
+Maßnahmen, die im Hinblick auf die Änderung des Richterdienstgesetzes und des Beamten-Dienstrechtsgesetzes erforderlich sind, können sogleich nach der Kundmachung dieses Gesetzes getroffen werden. Sie werden frühestens mit 1. Juli 1979 wirksam.
+
 ## Anl. 1
 <!-- {"label":"Anl. 1","id":"NOR12094736","since":"1962-05-01"} -->
 
