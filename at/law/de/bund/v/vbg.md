@@ -483,8 +483,8 @@ tritt.
 ## § 22a
 <!-- {"label":"§ 22a","id":"NOR40066758","since":"2005-01-01","amended_by":"BGBl. I Nr. 80/2005"} -->
 
-Im Ausland verwendete Vertragsbedienstete
-§ 22a. Für die Bezüge und Nebengebühren der im Ausland verwendeten Vertragsbediensteten gelten die einschlägigen gesetzlichen Bestimmungen für die Bundesbeamten sinngemäß. Dabei entspricht dem Anspruch auf Gehalt (§ 21 Abs. 1 letzter Satz des Gehaltsgesetzes 1956) der Anspruch auf Monatsentgelt oder laufende Barleistungen des Sozialversicherungsträgers für die Zeit des Beschäftigungsverbotes nach § 3 Abs. 1 bis 3 und § 5 Abs. 1 des Mutterschutzgesetzes 1979.
+**Im Ausland verwendete Vertragsbedienstete**
+§ 22a. Auf den an einen im Ausland gelegenen Dienstort versetzten Vertragsbediensteten sind die §§ 21 bis 21h GehG sowie die zu ihrer Durchführung erlassenen Verordnungen anzuwenden. Dabei entspricht dem Anspruch auf Gehalt (§ 21g Abs. 1 GehG) der Anspruch auf Monatsentgelt oder laufende Barleistungen des Sozialversicherungsträgers für die Zeit des Beschäftigungsverbotes nach § 3 Abs. 1 bis 3 und § 5 Abs. 1 MSchG.
 
 ## § 22b
 <!-- {"label":"§ 22b","id":"NOR40060252","since":"2004-01-01","amended_by":"BGBl. I Nr. 176/2004"} -->
