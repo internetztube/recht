@@ -823,9 +823,9 @@ Tarifpost
 (1) Glücksverträge, wodurch die Hoffnung eines
 noch ungewissen Vorteiles versprochen und
 angenommen wird:
-1. Wetten (mit Ausschluß der unter Z 6
-aufgezählten Wetten) vom Wettpreis und, wenn die
-Wettpreise verschieden sind, vom höheren Wettpreise .... 2 v.H.;
+1. Wetten (soweit nicht Z 6 oder Z 8 anzuwenden
+ist) vom Wettpreis und, wenn die Wettpreise verschieden
+sind, vom höheren Wettpreise ........................... 2 v.H.;
 2. Hoffnungskäufe beweglicher Sachen, vom Kaufpreise . 2 v.H.;
 3. Bodmereiverträge, von dem auf Bodmerei
 aufgenommenen oder dargeliehenen Betrag oder Geldwerte . 2 v.H.;
@@ -853,8 +853,8 @@ vom Wetteinsatz ............................... 3 v.H.,
 bb) wenn das Pferderennen im Ausland stattfindet,
 vom Wetteinsatz ............................... 5.7 v.H.
 II. wenn die Wette auf den Ausgang einer oder mehrerer sportlicher
-Veranstaltungen, außer den in den Punkten I oder III genannten
-Fällen, abgeschlossen wird,
+Veranstaltungen, außer im Rahmen des Totos oder den in Punkt I
+genannten Fällen, abgeschlossen wird,
 a) vom Wetteinsatz ...................................... 1,5 vH,
 b) von dem bei einer Wette erzielten Gewinst nach folgendem Tarif:
 Verhältnis der ermittelten Quote (Gewinst zuzüglich des
@@ -866,13 +866,10 @@ mehr als das 11fache bis zum 15fachen .................... 5 vH,
 mehr als das 15fache bis zum 21fachen .................... 10 vH,
 mehr als das 21fache bis zum 25fachen .................... 20 vH,
 mehr als das 25fache ..................................... 25 vH.
-III. wenn die Wette im Rahmen des Sporttotos nach § 20a des
-Glücksspielgesetzes, BGBl. Nr. 169/1962, abgeschlossen wird,
-vom Wetteinsatz .......................................... 16 vH.
 7. Ausspielungen und sonstige Veranstaltungen,
 die sich an die Öffentlichkeit wenden und bei denen
 den Teilnehmern durch Verlosung Gewinste zukommen
-sollen,
+sollen, ausgenommen Ausspielungen gemäß Z 8,
 a) wenn die Gewinste
 in Waren,
 in geldwerten Leistungen,
@@ -888,17 +885,14 @@ in Geld und in Waren und in geldwerten Leistungen
 bestehen, vom vierfachen Wert der als Gewinste
 bestimmten Waren und geldwerten Leistungen ....... 12 v.H.,
 sowie von den in Geld bestehenden Gewinsten ......... 25 v.H.
-8. Zahlenlotto von den Gewinsten ....................... 25 v.H.
-9. Lotto nach § 20a des Glücksspielgesetzes, BGBl. Nr. 169/1962,
-vom Wetteinsatz .......................................... 16 vH.
-10. Zusatzspiel nach § 20a des Glücksspielgesetzes, BGBl.
-Nr. 169/1962,
-vom Wetteinsatz .......................................... 16 vH.
-(2) Die Gebühren nach Abs. 1 Z 6 bis 10 sind, auch wenn eine Urkunde nicht errichtet wird, ohne amtliche Bemessung unmittelbar zu entrichten.
+8. Ausspielungen, deren Durchführung nach den Bestimmungen des
+Glücksspielgesetzes durch Erteilung einer Konzession
+übertragen werden kann, vom Einsatz................ 16 v.H.
+(2) Die Gebühren nach Abs. 1 Z 6 bis 8 sind, auch wenn eine Urkunde nicht errichtet wird, ohne amtliche Bemessung unmittelbar zu entrichten.
 (3) Die Gewinstgebühren nach Abs. 1 Z 6 II lit. b sind in der Weise zu berechnen, daß von der unter eine höhere Tarifstufe fallenden Quote nach Abzug der Gebühr nicht weniger erübrigt wird als von der höchsten unter die nächstniedrigere Tarifstufe fallenden Quote nach Abzug der dieser Quote entsprechenden Gebühr.
 (4) Werden die in Waren oder in geldwerten Leistungen bestehenden Gewinste in Geld abgelöst, so ist unbeschadet der Gebühr von 12 v.H. nach Abs. 1 Z 7 lit. a oder der Gebühr von 12 v.H. nach Abs. 1 Z 7 lit. c vom Ablösebetrag eine Gebühr von 25 v.H. zu entrichten.
 (5) Die Gebühr nach Abs. 1 Z 7 lit. a und die Gebühr von 12 v.H. nach Abs. I Z 7 lit. c kann auf Antrag bis auf 5 v.H. ermäßigt werden, wenn das gesamte Reinerträgnis der Veranstaltung ausschließlich für gemeinnützige, mildtätige oder kirchliche Zwecke verwendet wird.
-(6) Die Gewinste der Klassenlotterie und die Treffer der von inländischen Gebietskörperschaften begebenen Anleihen, die mit einer Verlosung verbunden sind, sind gebührenfrei.
+(6) Die Treffer der von inländischen Gebietskörperschaften begebenen Anleihen, die mit einer Verlosung verbunden sind, sind gebührenfrei.
 Tarifpost
 18 Hypothekarverschreibungen
 (1) Hypothekarverschreibungen, wodurch zur
@@ -960,17 +954,21 @@ vom Gesamtwerte der von jeder Partei übernommenen Leistungen.
 - 4. Vergleiche mit dem Bundesminister für Finanzen namens des Bundes über Ansprüche aus Haftungen nach dem Ausfuhrförderungsgesetz 1964.
 Tarifpost
 21 Zessionen
-(1) Zessionen oder Abtretungen überhaupt von Schuldforderungen oder
-anderen Rechten nach dem Werte des Entgeltes
-1. im allgemeinen ...................................... 0,8 v.H.;
-2. von Anteilen an einer Gesellschaft mit
-beschränkter Haftung ..................................... 2 v.H.
-(2) Der Gebühr unterliegen nicht:
+(1) Zessionen oder Abtretungen überhaupt von Schuldforderungen
+oder anderen Rechten
+1. im allgemeinen vom Entgelt ........................ 0,8 vH;
+2. von Anteilen an einer Gesellschaft mit beschränkter
+Haftung vom Entgelt, mindestens aber vom Wert der
+Anteile ........................................... 2 vH.
+(2) Wurde über die Abtretung eines Anteiles an einer Gesellschaft mit beschränkter Haftung keine Urkunde in einer für das Entstehen der Gebührenschuld maßgeblichen Weise errichtet, so ist die Mitteilung des Überganges des Geschäftsanteiles an das Handelsgericht, insbesondere auch die beim Handelsgericht eingereichte Liste der Gesellschafter, als Urkunde über das Rechtsgeschäft anzusehen.
+(3) Der Gebühr unterliegen nicht:
 - 1. Zessionen an Gebietskörperschaften zur Sicherung rückständiger öffentlicher Abgaben;
-- 2. Zessionen zwischen Banken, der Oesterreichischen Nationalbank und den Bausparkassen sowie Zessionen von Forderungen gegen Gebietskörperschaften zwischen den genannten Instituten einerseits und Versicherungsunternehmungen andererseits;
+- 2. Zessionen von Forderungen zwischen Banken, der Oesterreichischen Nationalbank und den Bausparkassen sowie Zessionen von Forderungen gegen Gebietskörperschaften zwischen den genannten Instituten einerseits und Versicherungsunternehmen andererseits;
 - 3. Zessionen von Forderungen zur Erfüllung eines Factoringvertrages, in dem eine gemäß § 33 Tarifpost 19 Abs. 3 gebührenpflichtige Rahmenvereinbarung getroffen wurde;
-- 4. Zessionen der Exporteure von Forderungen aus Ausfuhrgeschäften, soweit dafür der Bundesminister für Finanzen namens des Bundes eine Haftung nach dem Ausfuhrförderungsgesetz 1964 übernommen hat;
-- 5. Zessionen von Forderungen, für die der Bundesminister für Finanzen namens des Bundes eine Haftung nach dem Ausfuhrförderungsgesetz 1964 übernommen hat, an den Bund nach Eintritt eines Haftungsfalles.
+- 4. Zessionen der Exporteure von Forderungen aus Ausfuhrgeschäften,
+soweit dafür der Bundesminister für Finanzen namens des Bundes eine Haftung nach dem Ausfuhrförderungsgesetz 1964 übernommen hat;
+- 5. Zessionen von Forderungen, für die der Bundesminister für
+Finanzen namens des Bundes eine Haftung nach dem Ausfuhrförderungsgesetz 1964 übernommen hat, an den Bund nach Eintritt eines Haftungsfalles.
 Tarifpost
 22 Wechsel
 (1) Im Inland oder Ausland ausgestellte, gezogene und eigene Wechsel, sowohl mit bestimmter Zahlungsfrist als auch auf Sicht oder auf eine bestimmte Zeit nach Sicht unterliegen der Gebühr von 1/8 v. H. der Wechselsumme.
