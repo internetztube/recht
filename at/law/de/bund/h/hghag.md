@@ -117,14 +117,13 @@ Das Entgelt der Dienstnehmer darf aus Anlaß der gemäß den vorstehenden Z 1 od
 § 8. Der Dienstgeber hat bei der Regelung der einzelnen Dienstleistungen dafür zu sorgen, daß weder die verlangten Verrichtungen noch die Arbeitsgeräte und Arbeitsräume das Leben, die Gesundheit, die Sittlichkeit und das Eigentum des Dienstnehmers gefährden. Bei Erfüllung dieser Pflicht hat der Dienstgeber auf das Lebensalter, das Geschlecht und den allgemeinen Zustand des Dienstnehmers entsprechend Rücksicht zu nehmen.
 
 ## § 9
-<!-- {"label":"§ 9","id":"NOR40260921","since":"1965-05-12","amended_by":"BGBl. Nr. 104/1965"} -->
+<!-- {"label":"§ 9","id":"NOR40260922","since":"1973-01-01","amended_by":"BGBl. Nr. 317/1971"} -->
 
 **Urlaub.**
-§ 9. (1) Dem Dienstnehmer gebührt in jedem Dienstjahr ein ununterbrochener Urlaub, auf den die Vorschriften des Arbeiterurlaubsgesetzes 1959, BGBl. Nr. 24, in der jeweils geltenden Fassung, soweit im folgenden nichts anderes bestimmt wird, Anwendung finden. Das Urlaubsausmaß beträgt bei einer Dienstzeit von weniger als 15 Dienstjahren 18 Werktage; es erhöht sich auf 24 Werktage, wenn das Dienstverhältnis ohne Unterbrechung 15 Jahre, und auf 30 Werktage, wenn das Dienstverhältnis ohne Unterbrechung 25 Jahre gedauert hat.
+§ 9. (1) Dem Dienstnehmer gebührt in jedem Dienstjahr ein ununterbrochener Urlaub, auf den, soweit im folgenden nicht anderes bestimmt wird, die Vorschriften des Arbeiterurlaubsgesetzes 1959, BGBl. Nr. 24, in der jeweils geltenden Fassung, Anwendung finden.
 (2) Für Dienstnehmer, die Dienste höherer Art leisten (§ 1 Abs. 2), erhöht sich das Ausmaß des jährlichen Urlaubes bereits nach einer ununterbrochenen Dienstzeit von 2 Jahren auf 24 Werktage und auf 30 Werktage, wenn das Dienstverhältnis ununterbrochen 25 Jahre gedauert hat.
-(3) Jugendlichen Dienstnehmern gebührt bis zum Ende des Dienstjahres, in dem sie das 18. Lebensjahr vollenden, in jedem Dienstjahr ein ununterbrochener Urlaub von 24 Werktagen.
-(4) Während des Urlaubes gebührt dem Dienstnehmer neben den auf die Urlaubszeit entfallenden, nach § 3 Abs. 2 abzugeltenden Sachleistungen und auf den gleichen Zeitraum entfallenden Geldbezügen ein Urlaubszuschuß. Dieser Zuschuß beträgt bei einem Urlaubsanspruch von 18 Werktagen das Eineinhalbfache, bei einem Urlaubsanspruch von 24 Werktagen das Zweifache und bei einem Urlaubsanspruch von 30 Werktagen das Zweieinhalbfache der monatlichen Geldbezüge.
-(5) Wird der Urlaub an einem Montag angetreten oder endet er an einem Samstag, so hat dem Urlaubsbeginn oder dem Urlaubsende der arbeitsfreie Sonntag (§ 6 Abs. 1) voranzugehen oder nachzufolgen. An Sonntagen oder gesetzlichen Feiertagen, die in den Urlaub fallen, ist der Dienstnehmer von der Dienstleistung befreit.
+(3) Während des Urlaubes gebührt dem Dienstnehmer neben den auf die Urlaubszeit entfallenden, nach § 3 Abs. 2 abzugeltenden Sachleistungen und auf den gleichen Zeitraum entfallenden Geldbezügen ein Urlaubszuschuß. Dieser Zuschuß beträgt bei einem Urlaubsanspruch von 18 Werktagen das Eineinhalbfache, bei einem Urlaubsanspruch von 24 Werktagen das Zweifache und bei einem Urlaubsanspruch von 30 Werktagen das Zweieinhalbfache der monatlichen Geldbezüge.
+(4) Wird der Urlaub an einem Montag angetreten oder endet er an einem Samstag, so hat dem Urlaubsbeginn oder dem Urlaubsende der arbeitsfreie Sonntag (§ 6 Abs. 1) voranzugehen oder nachzufolgen. An Sonntagen oder gesetzlichen Feiertagen, die in den Urlaub fallen, ist der Dienstnehmer von der Dienstleistung befreit.
 
 ## § 10
 <!-- {"label":"§ 10","id":"NOR40260925","since":"1962-09-01"} -->
@@ -201,11 +200,11 @@ Außerordentliches Entgelt.
 § 20. Die dem Dienstnehmer auf Grund dieses Bundesgesetzes zustehenden Rechte können, soweit es nicht selbst etwas anderes bestimmt, durch Kollektivvertrag, Mindestlohntarif oder Einzeldienstvertrag weder aufgehoben noch beschränkt werden. Eine während des Dienstverhältnisses oder innerhalb einer Woche nach Auflösung des Dienstverhältnisses vom Dienstnehmer abgegebene Erklärung über Entgeltansprüche ist rechtsunwirksam.
 
 ## § 21
-<!-- {"label":"§ 21","id":"NOR40260933","since":"1969-01-01","amended_by":"BGBl. Nr. 94/1969"} -->
+<!-- {"label":"§ 21","id":"NOR40260934","since":"1973-01-01","amended_by":"BGBl. Nr. 317/1971"} -->
 
 ABSCHNITT III.
 Sonderbestimmungen für Dienstnehmer, die in der Regel durch nicht mehr als 24 Stunden wöchentlich beschäftigt sind.
-§ 21. (1) Für die in § 1 Abs. 3 angeführten Dienstnehmer gelten von den Vorschriften des Abschnittes II nur § 2 Abs. 1 und 3, § 3, § 4 Abs. 3, § 5 Abs. 4 bis 6, § 6 Abs. 5, § 7 Abs. 1 und 7, § 8, § 9 Abs. 1 bis 5, § 18, §.19 und § 20.
+§ 21. (1) Für die in § 1 Abs. 3 angeführten Dienstnehmer gelten von den Vorschriften des Abschnittes II nur § 2 Abs. 1 und 3, § 3, § 4 Abs. 3, § 5 Abs. 4 bis 6, § 6 Abs. 5, § 7 Abs. 1 und 7, § 8, § 9 Abs. 1 bis 4, § 18, §.19 und § 20.
 (2) Die tägliche Arbeitszeit ist einvernehmlich zwischen Dienstgeber und Dienstnehmer festzulegen und einzuteilen.
 
 ## § 22
