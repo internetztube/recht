@@ -52,14 +52,14 @@ zuerkannt werden.
 - 2. ordentliche Studierende an österreichischen Universitäten der Künste,
 - 3. Studierende an einer in Österreich gelegenen Theologischen Lehranstalt (Art. V § 1 Abs. 1 des Konkordates, BGBl. II Nr. 2/1934) nach Ablegung einer Reifeprüfung,
 - 4. ordentliche Studierende an öffentlichen oder mit dem Öffentlichkeitsrecht ausgestatteten Pädagogischen Akademien, Berufspädagogischen Akademien oder Akademien für Sozialarbeit (ausgenommen deren Vorbereitungslehrgang),
-- 5. ordentliche Studierende an Privatschulen, wenn diese mit dem Öffentlichkeitsrecht ausgestattet sind, ein eigenes Organisationsstatut haben und ihre Vergleichbarkeit mit den Pädagogischen Akademien oder Berufspädagogischen Akademien oder Akademien für Sozialarbeit auf Grund gleicher Bildungshöhe und gleichen Bildungsumfanges durch Verordnung des Bundesministers für Unterricht und Kunst festgestellt ist,
+- 5. ordentliche Studierende an Privatschulen, wenn diese mit dem Öffentlichkeitsrecht ausgestattet sind, ein eigenes Organisationsstatut haben und ihre Vergleichbarkeit mit den Pädagogischen Akademien oder Berufspädagogischen Akademien oder Akademien für Sozialarbeit auf Grund gleicher Bildungshöhe und gleichen Bildungsumfanges durch Verordnung des Bundesministers für Bildung, Wissenschaft und Kultur festgestellt ist,
 - 6. ordentliche Studierende an öffentlichen oder mit dem Öffentlichkeitsrecht ausgestatteten Land- und forstwirtschaftlichen berufspädagogischen Akademien,
-- 7. ordentliche Studierende an mit dem Öffentlichkeitsrecht ausgestatteten Konservatorien, wenn sie die durch Verordnung des Bundesministers für Unterricht und Kunst bezeichneten Hauptstudiengänge besuchen (§ 5 Abs. 2),
+- 7. ordentliche Studierende an mit dem Öffentlichkeitsrecht ausgestatteten Konservatorien, wenn sie die durch Verordnung des Bundesministers für Bildung, Wissenschaft und Kultur bezeichneten Hauptstudiengänge besuchen (§ 5 Abs. 2),
 - 8. Studierende an medizinisch-technischen Akademien und an Hebammenakademien,
 - 9. Studierende von Fachhochschul-Studiengängen.
 (2) Den im Abs. 1 genannten österreichischen Bildungseinrichtungen sind gleichgestellt:
 - 1. in Österreich gelegene Bildungseinrichtungen, die nach den Bestimmungen des Universitäts-Akkreditierungsgesetzes – UniAkkG, BGBl. I Nr. 168/1999, als Privatuniversitäten akkreditiert sind,
-(Anm.: Z 2 tritt mit 1.9.2001 in Kraft)
+- 2. (Verfassungsbestimmung) in Südtirol gelegene öffentliche Fachhochschulen und Universitäten.
 (3) Der Bundesminister für Bildung, Wissenschaft und Kultur hat durch Verordnung zu bestimmen, für welche Studiengänge an Privatuniversitäten und an Fachhochschulen und Universitäten in Südtirol Förderungen nach diesem Bundesgesetz gewährt werden können. Voraussetzung hiefür ist jedenfalls, dass diese Studiengänge zu einem akademischen Grad führen, welcher nach internationalem Standard für mindestens dreijährige Vollzeitstudien verliehen wird. Die Verordnung hat insbesondere die Anspruchsdauer auf Studienbeihilfe unter Berücksichtigung der vorgesehenen Studiendauer, den Nachweis des günstigen Studienerfolges unter Berücksichtigung der Lehrveranstaltungen und Prüfungen aus Pflicht- und Wahlfächern und die Voraussetzungen für das Erlöschen des Anspruches festzulegen.
 (4) Den im Abs. 1 genannten, mit Öffentlichkeitsrecht ausgestatteten Schulen sind Privatschulen gleichgestellt,
 - 1. die erstmals um das Öffentlichkeitsrecht angesucht haben oder
@@ -706,18 +706,20 @@ Rückzahlung
 ## § 52b
 <!-- {"label":"§ 52b","id":"NOR40013591","since":"2001-09-01","amended_by":"BGBl. I Nr. 142/2000"} -->
 
-Studienabschlussstipendium
-§ 52b. (1) Zur Förderung der Studienabschlussphase haben ordentliche Studierende an Universitäten und Universitäten der Künste Anspruch auf ein Studienabschlussstipendium in der Höhe von monatlich 15 000 S.
-(2) Voraussetzung ist, dass der Studierende
-- 1. sich in der Studienabschlussphase befindet,
+Studienabschluss-Stipendien
+§ 52b. (1) Studienabschluss-Stipendien dienen der Förderung ordentlicher Studierender an Universitäten und Universitäten der Künste, die sich in der Abschlussphase ihres Studiums befinden. Die Höhe der Studienabschluss-Stipendien beträgt zwischen 300 und 1 090 Euro monatlich. Die Auszahlung des Studienabschluss-Stipendiums erfolgt durch höchstens achtzehn Monate.
+(2) Studienabschluss-Stipendien werden vom Bundesminister für Bildung, Wissenschaft und Kultur nach Richtlinien im Rahmen der Privatwirtschaftsverwaltung zuerkannt. Auf die Zuerkennung besteht kein Rechtsanspruch.
+(3) Voraussetzung für die Gewährung ist, dass der Studierende jedenfalls
+- 1. voraussichtlich das Studium längstens innerhalb von achtzehn Monaten ab Zuerkennung des Studienabschluss-Stipendiums abschließen wird,
 - 2. noch kein Studium oder keine andere gleichwertige Ausbildung abgeschlossen hat,
-- 3. zum Zeitpunkt der Zuerkennung des Studienabschlussstipendiums das 38. Lebensjahr noch nicht überschritten hat,
-- 4. in den letzten vollen vier Kalenderjahren vor Zuerkennung des Studienabschlussstipendiums voll erwerbstätig war,
-- 5. ab Zuerkennung des Studienabschlussstipendiums jede Berufstätigkeit aufgibt,
-- 6. bisher noch kein Studienabschlussstipendium erhalten hat.
-(3) In der Studienabschlussphase befindet sich ein Studierender, wenn er das Thema der Diplomarbeit bereits übernommen hat und ihm neben dem Abschluss der Diplomarbeit höchstens Lehrveranstaltungen und Prüfungen aus Pflicht- und Wahlfächern im Umfang von zehn Semesterstunden oder zwei Fachprüfungen zum Abschluss des Studiums fehlen. Ist keine Diplomarbeit anzufertigen, so darf der Umfang der fehlenden Lehrveranstaltungen und Prüfungen höchstens zwanzig Semesterstunden oder vier Fachprüfungen betragen.
-(4) Weist der Studierende nicht innerhalb von sechs Monaten nach der letzten Auszahlung eines Studienabschluss-Stipendiums den Abschluss des geförderten Studiums nach, hat die Studienbeihilfenbehörde den ausbezahlten Betrag mit Bescheid zurückzufordern. Der Antrag kann frühestens drei Monate vor Beginn und muss spätestens drei Monate nach Beginn der beantragten Zuerkennung bei der Studienbeihilfenbehörde eingebracht werden. Die Auszahlung erfolgt durch zwölf Monate.
-(5) Weist der Studierende nicht innerhalb von achtzehn Monaten ab Zuerkennung den Abschluss des Studiums nach, ist das ausbezahlte Studienabschlussstipendium zurückzuzahlen. Für das Erlöschen und für die Rückzahlung des Studienabschlussstipendiums sind § 50 Abs. 1 und § 51 Abs. 1 Z 1 bis 4, Abs. 2, Abs. 3 Z 2 sowie Abs. 4 bis 6 anzuwenden.
+- 3. zum Zeitpunkt der Zuerkennung des Studienabschluss-Stipendiums das 38. Lebensjahr noch nicht überschritten hat,
+- 4. in den letzten vier Jahren vor Gewährung des Studienabschluss-Stipendiums mindestens drei volle Jahre zumindest halbbeschäftigt war oder ein diesem Beschäftigungsausmaß entsprechendes Einkommen erzielt hat, wobei Schutzfristen gemäß den §§ 3 und 5 des Mutterschutzgesetzes 1979 (MSchG), BGBl. Nr. 221/1979, oder gleichartigen österreichischen Rechtsvorschriften sowie Kindererziehungszeiten während eines Karenzurlaubes gemäß den §§ 15 ff. MSchG, §§ 2 ff. des Eltern-Karenzurlaubsgesetzes (EKUG), BGBl. Nr. 651/1989, oder gleichartigen österreichischen Rechtsvorschriften im vollen Ausmaß zu berücksichtigen sind,
+- 5. in den letzten vier Jahren vor Gewährung des Studienabschluss-Stipendiums keine Studienbeihilfe bezogen hat,
+- 6. ab Gewährung des Studienabschluss-Stipendiums jede Berufstätigkeit aufgibt,
+- 7. bisher noch kein Studienabschluss-Stipendium erhalten hat.
+(4) Weist der Studierende nicht innerhalb von sechs Monaten nach der letzten Auszahlung eines Studienabschluss-Stipendiums den Abschluss des geförderten Studiums nach, hat die Studienbeihilfenbehörde den ausbezahlten Betrag mit Bescheid zurückzufordern. Erzielt ein Studierender neben dem Bezug eines Studienabschluss-Stipendiums Einkommen aus Berufstätigkeit, hat die Studienbeihilfenbehörde für den jeweiligen Monat das Studienabschluss-Stipendium mit Bescheid zurückzufordern.
+(5) Gegen einen Bescheid, mit dem die Rückforderung ausgesprochen wurde, ist eine Vorstellung gemäß § 42 zulässig. Über Berufungen gegen Bescheide des Senates entscheiden die unabhängigen Verwaltungssenate in den Ländern.
+(6) Für Studienabschluss-Stipendien ist im Bereich des Bundesministeriums für Bildung, Wissenschaft und Kultur, Vollziehungsbereich Wissenschaft (Budgetkapitel 14) jährlich ein Betrag von 2% der im letzten Kalenderjahr jeweils für die Studienförderung aufgewendeten Mittel zur Verfügung zu stellen.
 
 ## § 52c
 <!-- {"label":"§ 52c","id":"NOR40013592","since":"2001-09-01","amended_by":"BGBl. I Nr. 142/2000"} -->
@@ -765,7 +767,7 @@ Studierende haben
 <!-- {"label":"§ 56","id":"NOR40010165","since":"2001-09-01","amended_by":"BGBl. I Nr. 76/2000"} -->
 
 **Zuerkennung**
-§ 56. (1) Die Höhe der Beihilfen für ein Auslandsstudium beträgt bis zu 8 000 S monatlich. Die Höhe der Beihilfe ist für die einzelnen Staaten vom Bundesminister für Wissenschaft und Verkehr durch Verordnung festzusetzen. Dabei ist auf die durchschnittlichen Mehrkosten Bedacht zu nehmen, die sich aus der Lebensführung und dem Studium im Ausland ergeben.
+§ 56. (1) Die Höhe der Beihilfe für ein Auslandsstudium beträgt bis zu 582 Euro monatlich. Die Höhe der Beihilfe ist für die einzelnen Staaten vom Bundesminister für Bildung, Wissenschaft und Kultur durch Verordnung festzusetzen. Dabei ist auf die durchschnittlichen Mehrkosten Bedacht zu nehmen, die sich aus der Lebensführung und dem Studium im Ausland ergeben.
 (2) Beihilfe für ein Auslandsstudium ist für höchstens insgesamt 20 Monate zu gewähren.
 (3) Die Beihilfe für ein Auslandsstudium wird monatlich ausbezahlt, sobald die Inskriptionsbestätigung für das Auslandsstudium vorgelegt wurde. Dient das Auslandsstudium zur Anfertigung einer Diplomarbeit oder Dissertation, kann an die Stelle der Inskriptionsbestätigung auch eine Bestätigung der ausländischen Forschungseinrichtung treten.
 (4) Innerhalb der nächsten nach Abschluss des Auslandsstudiums beginnenden Antragsfrist ist der Studienbeihilfenbehörde ein Studienerfolgsnachweis über die im Ausland betriebenen Studien vorzulegen. Dieser Nachweis wird erbracht durch Bestätigungen der zuständigen akademischen Behörde über erfolgreich absolvierte Prüfungen und Lehrveranstaltungen oder über erfolgreich durchgeführte Arbeiten im Zusammenhang mit der Anfertigung einer Diplomarbeit oder Dissertation. Das Ausmaß der über Lehrveranstaltungen abgelegten Prüfungen hat bei Auslandsstudien von höchstens fünf Monaten mindestens sechs Semesterstunden zu betragen, für Auslandsstudien von mehr als fünf, aber nicht mehr als zehn Monaten mindestens zwölf Semesterstunden, für Auslandsstudien von mehr als zehn, aber nicht mehr als fünfzehn Monaten 18 Semesterstunden, ansonsten 24 Semesterstunden. Wird dieser Studiennachweis nicht erbracht, ist die Beihilfe für ein Auslandsstudium zurückzuzahlen. Sofern im Sinne des Europäischen Systems zur Anrechnung von Studienleistungen (European Credit Transfer System - ECTS, 87/327/EWG, Amtsblatt Nr. L 166 vom 5. Juni 1987, CELEX-Nr. 387D0327) den im Ausland absolvierten Studien ECTS-Anrechnungspunkte zugeteilt sind, kann der Studienerfolgsnachweis auch dadurch erbracht werden, dass für jeden Monat des Auslandsstudiums mindestens drei ECTS-Anrechnungspunkte nachgewiesen werden.
@@ -899,7 +901,7 @@ Ausschreibung
 <!-- {"label":"§ 67","id":"NOR40010176","since":"2001-09-01","amended_by":"BGBl. I Nr. 76/2000"} -->
 
 Zuerkennung
-§ 67. (1) Ein Förderungsstipendium darf für ein Studienjahr 10 000 S nicht unterschreiten und 50 000 S nicht überschreiten. Die Zuerkennung der Förderungsstipendien erfolgt im Rahmen der Privatwirtschaftsverwaltung. Auf die Zuerkennung besteht kein Rechtsanspruch.
+§ 67. (1) Ein Förderungsstipendium darf für ein Studienjahr 700 Euro nicht unterschreiten und 3 600 Euro nicht überschreiten. Die Zuerkennung der Förderungsstipendien erfolgt im Rahmen der Privatwirtschaftsverwaltung. Auf die Zuerkennung besteht kein Rechtsanspruch.
 (2) Die Zuerkennung der Förderungsstipendien erfolgt
 - 1. an Universitäten durch den Studiendekan,
 - 2. an Universitäten der Künste durch das oberste Kollegialorgan; an Universitäten der Künste, die nach dem KUOG eingerichtet sind, durch den Studiendekan,
