@@ -2318,15 +2318,15 @@ Die Anwartschaft (Pension) darf das im § 132 Abs. 5 und den darauf beruhenden R
 (2) Alle Versicherungsvertreter nach diesem Bundesgesetz sind bis längstens 31. Dezember 2000 neu zu bestellen; mit dem Tag der Neubestellung gilt jedes amtierende Mitglied als seines Amtes enthoben.
 
 ## § 196
-<!-- {"label":"§ 196","id":"NOR40011956","since":"2000-08-25","amended_by":"BGBl. I Nr. 101/2000"} -->
+<!-- {"label":"§ 196","id":"NOR40011957","since":"2000-09-08","amended_by":"BGBl. I Nr. 102/2000"} -->
 
-**Schlussbestimmungen zu Art. 4 des Sozialrechts-Änderungsgesetzes 2000, BGBl. I Nr. 92**
+**Schlussbestimmungen zu Art. 4 des Sozialrechts-Änderungsgesetzes 2000, BGBl. I Nr. 101**
 § 196. (1) Es treten in Kraft:
-- 1. mit 1. Oktober 2000 die §§ 52 Z 3 lit. c und 64 Abs. 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 92/2000;
-- 2. mit 1. Jänner 2001 die §§ 63 Abs. 4 und 63a samt Überschrift in der Fassung des Bundesgesetzes BGBl. I Nr. 92/2000;
-- 3. mit 1. Jänner 2003 § 27 in der Fassung des Bundesgesetzes BGBl. I Nr. 92/2000.
+- 1. mit 1. Oktober 2000 die §§ 52 Z 3 lit. c und 64 Abs. 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 101/2000;
+- 2. mit 1. Jänner 2001 die §§ 63 Abs. 4 und 63a samt Überschrift in der Fassung des Bundesgesetzes BGBl. I Nr. 101/2000;
+- 3. mit 1. Jänner 2003 § 27 in der Fassung des Bundesgesetzes BGBl. I Nr. 101/2000.
 (2) Die §§ 52 Z 3 lit. d, 79 und 81 treten mit Ablauf des 30. September 2000 außer Kraft.
-(2a) Die landesgesetzlichen Ausführungsbestimmungen zu § 68 Abs. 1 Z 4a in der Fassung des Bundesgesetzes BGBl. I Nr. 92/2000 sind innerhalb von sechs Monaten nach dessen Inkrafttreten mit 1. Jänner 2001 (§ 184 Abs. 3) zu erlassen.
+(2a) Die landesgesetzlichen Ausführungsbestimmungen zu § 68 Abs. 1 Z 4a in der Fassung des Bundesgesetzes BGBl. I Nr. 101/2000 sind innerhalb von sechs Monaten nach dessen Inkrafttreten mit 1. Jänner 2001 (§ 184 Abs. 3) zu erlassen.
 (3) Die §§ 79 und 81 in der am 30. September 2000 geltenden Fassung sind für Geburten weiterhin anzuwenden, die vor dem 1. Jänner 2001 erfolgen.
 
 ## Art. 2
