@@ -92,6 +92,16 @@ zu errichten, zu erwerben und zu betreiben oder sich an solchen Einrichtungen zu
 **Beitragspflicht**
 § 18. Die Mittel zur Bestreitung der Aufwendungen in der Krankenversicherung nach diesem Bundesgesetz werden, soweit sie nicht durch sonstige Einnahmen gedeckt sind, durch Beiträge der Dienstgeber und der Dienstnehmer aufgebracht.
 
+## § 20a
+<!-- {"label":"§ 20a","id":"NOR12095483","since":"1992-01-01"} -->
+
+**Zusatzbeitrag in der Krankenversicherung**
+§ 20a. (1) Für in der Krankenversicherung versicherte Personen ist ein Zusatzbeitrag in der Krankenversicherung im Ausmaß von 0,5 vH der Beitragsgrundlage (§ 19) zu leisten. Von diesem Zusatzbeitrag entfallen
+- 1. auf den Versicherten 0,25 vH,
+- 2. auf dessen Dienstgeber 0,25 vH
+der Beitragsgrundlage.
+(2) Alle für die Beiträge zur Pflichtversicherung in der Krankenversicherung geltenden Rechtsvorschriften sind, soweit nichts anderes bestimmt wird, auf den Zusatzbeitrag nach Abs. 1 anzuwenden.
+
 ## § 23
 <!-- {"label":"§ 23","id":"NOR12095487","since":"1983-01-01","amended_by":"BGBl. Nr. 78/1983"} -->
 
@@ -104,6 +114,12 @@ zu errichten, zu erwerben und zu betreiben oder sich an solchen Einrichtungen zu
 **Abzug des Versichertenbeitrages**
 § 24. Der auf den Versicherten entfallende Beitragsteil ist vom Dienstgeber monatlich von den Bezügen des Versicherten abzuziehen. Soweit die Beiträge des Versicherten auf diesem Wege nicht eingebracht werden können, belasten sie den Dienstgeber. Im Falle der nachträglichen Entrichtung der Beiträge ohne Verschulden des Dienstgebers dürfen dem Versicherten bei einer Bezugszahlung nicht mehr Beiträge abgezogen werden, als auf zwei Kalendermonate entfallen.
 
+## § 24a
+<!-- {"label":"§ 24a","id":"NOR12095489","since":"1992-01-01","amended_by":"BGBl. Nr. 679/1991"} -->
+
+**Abfuhr der Zusatzbeiträge an den Ausgleichsfonds für die Krankenanstaltenfinanzierung**
+§ 24a. Die Versicherungsanstalt hat die in einem Kalendermonat bei ihr eingezahlten Zusatzbeiträge in der Krankenversicherung bis zum 20. des folgenden Kalendermonates an den Ausgleichsfonds für die Krankenanstaltenfinanzierung (§ 447f des Allgemeinen Sozialversicherungsgesetzes) abzuführen. Auf die Abfuhr dieser Zusatzbeiträge ist im übrigen § 63 des Allgemeinen Sozialversicherungsgesetzes anzuwenden.
+
 ## § 25
 <!-- {"label":"§ 25","id":"NOR12095491","since":"1971-01-01","amended_by":"BGBl. Nr. 388/1970"} -->
 
@@ -111,6 +127,12 @@ zu errichten, zu erwerben und zu betreiben oder sich an solchen Einrichtungen zu
 **Mittel der Unfallversicherung**
 **Beitragspflicht**
 § 25. Die Mittel zur Bestreitung der Aufwendungen in der Unfallversicherung werden, soweit sie nicht durch sonstige Einnahmen gedeckt sind, durch Beiträge der Dienstgeber aufgebracht.
+
+## § 26b
+<!-- {"label":"§ 26b","id":"NOR12095494","since":"1992-01-01","amended_by":"BGBl. Nr. 679/1991"} -->
+
+**Einzahlung der Beiträge**
+§ 26b. Für die Einzahlung der Beiträge nach § 26a gilt § 23 mit der Maßgabe, daß die Beiträge gemäß § 26a Abs. 2 bei der Versicherungsanstalt bis zum 31. März eines jeden Jahres einzuzahlen sind.
 
 ## § 27
 <!-- {"label":"§ 27","id":"NOR12095496","since":"1990-07-01","amended_by":"BGBl. Nr. 297/1990"} -->
@@ -246,6 +268,44 @@ zu errichten, zu erwerben und zu betreiben oder sich an solchen Einrichtungen zu
 (4) Zur Eintreibung der Forderungen der Versicherungsanstalt auf Grund der Rückforderungsbescheide wird der Versicherungsanstalt die Einbringung im Verwaltungswege gewährt (§ 3 Abs. 3 des Verwaltungsvollstreckungsgesetzes 1950).
 (5) Das Recht auf Rückforderung nach Abs. 1 besteht im Falle des Todes des Anspruchsberechtigten gegenüber allen Personen, die zum Bezug der noch nicht erbrachten Leistungen berechtigt sind, soweit sie eine der im § 50 Abs. 1 bezeichneten Leistungen bezogen haben.
 
+## § 51
+<!-- {"label":"§ 51","id":"NOR12095521","since":"1992-01-01","amended_by":"BGBl. Nr. 679/1991"} -->
+
+**ABSCHNITT II**
+**Leistungen der Krankenversicherung**
+**1. UNTERABSCHNITT**
+**Gemeinsame Bestimmungen**
+**Aufgaben**
+§ 51. (1) Die Krankenversicherung trifft Vorsorge
+- 1. für die Früherkennung von Krankheiten und die Erhaltung der Volksgesundheit;
+- 2. für die Versicherungsfälle der Krankheit und der Mutterschaft;
+- 3. für Zahnbehandlung und Zahnersatz;
+- 4. für medizinische Maßnahmen der Rehabilitation;
+- 5. für die Gesundheitsförderung.
+(2) Überdies können aus Mitteln der Krankenversicherung
+- 1. Maßnahmen der erweiterten Heilbehandlung (§ 70) und
+- 2. Maßnahmen zur Krankheitsverhütung (§ 72)
+gewährt werden.
+(3) Mittel der Krankenversicherung können auch zur Förderung und Unterstützung von gemeinnützigen Einrichtungen, die der Verhütung oder Früherkennung von Krankheiten, der Verhütung von Unfällen, ausgenommen Dienstunfälle, der Sicherstellung der Leistung ärztlicher Hilfe oder der Betreuung von Kranken dienen, sowie zur Förderung der Niederlassung von Vertragsärzten in medizinisch schlecht versorgten Gebieten und zur Aufrechterhaltung der Praxis in solchen Gebieten verwendet werden, wenn dies der Erfüllung der in den Abs. 1 und 2 genannten Aufgaben dient.
+(4) Mittel der Krankenversicherung können auch zur Erforschung von Krankheits- bzw. Unfallursachen (ausgenommen Dienstunfälle) verwendet werden, wenn dies der Erfüllung der in den Abs. 1 und 2 genannten Aufgaben dient.
+(5) Beim Tod des Versicherten, des sonst nach § 55 Anspruchsberechtigten oder eines Angehörigen (§ 56) kann durch die Satzung nach Maßgabe der finanziellen Leistungsfähigkeit der Versicherungsanstalt ein Zuschuß zu den Bestattungskosten gewährt werden. Dieser Zuschuß kann unter Bedachtnahme auf die wirtschaftlichen Verhältnisse desjenigen, der die Kosten der Bestattung getragen hat, bis zur Höhe von 6 000 S gezahlt werden.
+
+## § 52
+<!-- {"label":"§ 52","id":"NOR12095522","since":"1992-01-01","amended_by":"BGBl. Nr. 679/1991"} -->
+
+**Leistungen**
+§ 52. Als Leistungen der Krankenversicherung werden nach Maßgabe der Bestimmungen dieses Bundesgesetzes gewährt:
+- 1. Zur Früherkennung von Krankheiten Vorsorge(Gesunden)untersuchungen (§ 61a);
+- 2. aus dem Versicherungsfall der Krankheit: Krankenbehandlung (§§ 62 bis 65), erforderlichenfalls medizinische Hauskrankenpflege (§ 71) oder Anstaltspflege (§§ 66 bis 68);
+- 3. aus dem Versicherungsfall der Mutterschaft:
+  - a) ärztlicher Beistand, Hebammenbeistand sowie Beistand durch diplomierte Kinderkranken- und Säuglingsschwestern (§ 76);
+  - b) Heilmittel und Heilbehelfe (§ 77);
+  - c) Pflege in einer Krankenanstalt (§ 78);
+  - d) Wochengeld (§ 79).
+(Anm.: lit. e aufgehoben durch BGBl. Nr. 592/1981)
+(Anm.: Z 4 aufgehoben durch BGBl. Nr. 612/1987)
+Zur Inanspruchnahme der Leistungen aus den Versicherungsfällen der Krankheit und der Mutterschaft werden auch die notwendigen Reise(Fahrt)- und Transportkosten (§§ 82 und 83) gewährt.
+
 ## § 53
 <!-- {"label":"§ 53","id":"NOR12095524","since":"1988-01-01","amended_by":"BGBl. Nr. 612/1987"} -->
 
@@ -283,6 +343,12 @@ zu errichten, zu erwerben und zu betreiben oder sich an solchen Einrichtungen zu
 **Kostenerstattung bei Fehlen vertraglicher Regelungen mit den Ärzten (Dentisten)**
 § 60. Stehen Vertragsärzte (Vertragsdentisten) infolge des Fehlens einer Regelung durch Verträge nicht zur Verfügung, so hat die Versicherungsanstalt dem Versicherten für die außerhalb einer eigenen Einrichtung in Anspruch genommene Behandlung (den Zahnersatz) die Kostenerstattung in der Höhe des Betrages zu leisten, der vor Eintritt des vertragslosen Zustandes bei Inanspruchnahme eines Wahlarztes (Wahldentisten) zu leisten gewesen wäre. Die Kostenerstattung ist um den Betrag zu vermindern, der vom Versicherten als Behandlungsbeitrag (§ 63 Abs. 4) bei Inanspruchnahme der ärztlichen Hilfe als Sachleistung zu leisten gewesen wäre. Die Versicherungsanstalt kann diese Kostenerstattung durch die Satzung unter Bedachtnahme auf ihre finanzielle Leistungsfähigkeit erhöhen.
 
+## § 60a
+<!-- {"label":"§ 60a","id":"NOR12095533","since":"1992-01-01","amended_by":"BGBl. Nr. 679/1991"} -->
+
+**Kostenzuschüsse bei Fehlen vertraglicher Regelungen**
+§ 60a. Stehen andere Vertragspartner infolge Fehlens von Verträgen nicht zur Verfügung, so gilt § 60 mit der Maßgabe, daß in jenen Fällen, in denen noch keine Verträge für den Bereich einer Berufsgruppe bestehen, die Versicherungsanstalt den Versicherten die in der Satzung festgesetzten Kostenzuschüsse zu leisten hat. Die Versicherungsanstalt hat das Ausmaß dieser Zuschüsse unter Bedachtnahme auf ihre finanzielle Leistungsfähigkeit festzusetzen.
+
 ## § 61
 <!-- {"label":"§ 61","id":"NOR12095534","since":"1974-01-01","amended_by":"BGBl. Nr. 35/1973"} -->
 
@@ -304,6 +370,27 @@ zu errichten, zu erwerben und zu betreiben oder sich an solchen Einrichtungen zu
 **Sonstige Maßnahmen zur Erhaltung der Volksgesundheit**
 § 61b. Die Versicherungsanstalt hat sonstige Maßnahmen zur Erhaltung der Volksgesundheit durchzuführen. § 132c des Allgemeinen Sozialversicherungsgesetzes gilt entsprechend.
 
+## § 65b
+<!-- {"label":"§ 65b","id":"NOR12095542","since":"1992-01-01","amended_by":"BGBl. Nr. 679/1991"} -->
+
+**Gesundheitsförderung**
+§ 65b. (1) Die Versicherungsanstalt als Träger der Krankenversicherung hat allgemein über Gesundheitsgefährdung und über die Verhütung von Krankheiten und Unfällen – ausgenommen Dienstunfälle – aufzuklären sowie darüber zu beraten, wie Gefährdungen vermieden und Krankheiten sowie Unfälle – ausgenommen Dienstunfälle – verhütet werden können.
+(2) Fallen Maßnahmen gemäß Abs. 1 auch in den sachlichen oder örtlichen Aufgabenbereich anderer Einrichtungen (Behörden, Versicherungsträger, gemeinnützige Einrichtungen und dergleichen), so kann mit diesen eine Vereinbarung über ein planmäßiges Zusammenwirken und eine Beteiligung an den Kosten getroffen werden.
+(3) Die Versicherungsanstalt kann die im Abs. 1 bezeichneten Maßnahmen auch dadurch treffen, daß sie sich an Einrichtungen der Gesundheitsfürsorge, die den gleichen Zwecken dienen, beteiligt. Abs. 2 ist anzuwenden.
+
+## § 66
+<!-- {"label":"§ 66","id":"NOR12095543","since":"1992-01-01","amended_by":"BGBl. Nr. 679/1991"} -->
+
+**Gewährung der Anstaltspflege oder der medizinischen Hauskrankenpflege**
+§ 66. (1) Wenn und solange es die Art der Krankheit erfordert, ist Pflege in einer Krankenanstalt zu gewähren. Wenn und solange es die Art der Krankheit zuläßt, ist anstelle von Anstaltspflege medizinische Hauskrankenpflege zu gewähren. Die Anstaltspflege ist auch zu gewähren, wenn die Möglichkeit einer medizinischen Hauskrankenpflege nicht gegeben ist.
+(2) Der Erkrankte ist verpflichtet, sich einer Anstaltspflege zu unterziehen,
+- 1. wenn die Art der Krankheit eine Behandlung oder Pflege erfordert, die bei häuslicher Pflege nicht gewährleistet ist, oder
+- 2. wenn das Verhalten oder der Zustand des Erkrankten seine fortgesetzte Beobachtung erfordert, oder
+- 3. wenn der Erkrankte wiederholt den Bestimmungen der Krankenordnung zuwidergehandelt hat, oder
+- 4. wenn es sich um eine ansteckende Krankheit handelt.
+(3) Ist die Anstaltspflege oder die medizinische Hauskrankenpflege nicht durch die Notwendigkeit ärztlicher Behandlung bedingt (Asylierung), so wird sie nicht gewährt.
+(4) Als Anstaltspflege gilt nicht die Unterbringung in einem Heim für Genesende, die ärztlicher Behandlung und besonderer Wartung bedürfen (§ 2 Abs. 1 Z. 3 des Krankenanstaltengesetzes, BGBl. Nr. 1/1957), und in einer Pflegeanstalt für chronisch Kranke, die ärztlicher Betreuung und besonderer Pflege bedürfen (§ 2 Abs. 1 Z. 4 des Krankenanstaltengesetzes).
+
 ## § 69
 <!-- {"label":"§ 69","id":"NOR12095547","since":"1973-01-01","amended_by":"BGBl. Nr. 35/1973"} -->
 
@@ -316,17 +403,49 @@ zu errichten, zu erwerben und zu betreiben oder sich an solchen Einrichtungen zu
 (6) Nimmt der Anspruchsberechtigte nicht die Vertragspartner (§ 128) oder die eigenen Einrichtungen (Vertragseinrichtungen) der Versicherungsanstalt zur Erbringung der Sachleistung der Zahnbehandlung (des Zahnersatzes) in Anspruch, so gebührt ihm der Ersatz der Kosten einer anderweitigen Zahnbehandlung (der anderweitigen Beschaffung eines unentbehrlichen Zahnersatzes) in der Höhe des Betrages, der bei Inanspruchnahme der entsprechenden Vertragspartner aufzuwenden gewesen wäre. § 59 ist entsprechend anzuwenden.
 (7) Für die Übernahme von Reise(Fahrt)- bzw. Transportkosten gilt § 83 entsprechend.
 
+## § 70
+<!-- {"label":"§ 70","id":"NOR12095548","since":"1992-01-01","amended_by":"BGBl. Nr. 679/1991"} -->
+
+**Erweiterte Heilbehandlung**
+§ 70. Die Versicherungsanstalt kann unter Bedachtnahme auf ihre finanzielle Leistungsfähigkeit und die ihr im Rahmen der erweiterten Heilbehandlung zur Verfügung stehenden Mittel gemäß den §§ 70a und 70b Maßnahmen zur Festigung der Gesundheit und Maßnahmen der erweiterten Rehabilitation gewähren.
+
+## § 72
+<!-- {"label":"§ 72","id":"NOR12095552","since":"1992-01-01","amended_by":"BGBl. Nr. 679/1991"} -->
+
+**Krankheitsverhütung**
+§ 72. (1) Zur Verhütung des Eintrittes und der Verbreitung von Krankheiten können als freiwillige Leistungen insbesondere gewährt werden:
+- 1. Gesundheitsfürsorge, wie Gesunden- und Schwangerenfürsorge, Säuglings- und Kinderfürsorge, Fürsorge für gesundheitsgefährdete Jugendliche;
+- 2. Maßnahmen zur Bekämpfung der Volkskrankheiten und der Zahnfäule;
+- 3. gesundheitliche Erziehung der Versicherten und ihrer Angehörigen;
+- 4. die Übernahme der Reisekosten in den Fällen der Z 1 bis 3 gemäß § 83 Abs. 5.
+(2) Fallen Maßnahmen gemäß Abs. 1 auch in den sachlichen oder örtlichen Aufgabenbereich anderer Einrichtungen (Behörden, Versicherungsträger und dergleichen), so kann mit diesen eine Vereinbarung über ein planmäßiges Zusammenwirken und eine Beteiligung an den Kosten getroffen werden.
+(3) Die Versicherungsanstalt kann die in Abs. 1 bezeichneten Maßnahmen auch dadurch treffen, daß sie sich an Einrichtungen der Gesundheitsfürsorge, die den gleichen Zwecken dienen, beteiligt. Abs. 2 gilt entsprechend.
+
 ## § 73
 <!-- {"label":"§ 73","id":"NOR12095553","since":"1967-07-01"} -->
 
 **Umfang des Versicherungsschutzes im Versicherungsfall der Mutterschaft**
 § 73. Der Versicherungsfall der Mutterschaft umfaßt die Schwangerschaft, die Entbindung und die sich daraus ergebenden Folgen, soweit diese Folgen nicht als Versicherungsfall der Krankheit anzusehen sind.
 
+## § 74
+<!-- {"label":"§ 74","id":"NOR12095554","since":"1992-01-01","amended_by":"BGBl. Nr. 679/1991"} -->
+
+**Anspruchsberechtigte auf Leistungen aus dem Versicherungsfall der Mutterschaft**
+§ 74. (1) Anspruch auf die Leistungen aus dem Versicherungsfall der Mutterschaft (§ 52 Z 3) haben die Versicherten sowie bei Zutreffen der Voraussetzungen für die Anspruchsberechtigung nach § 56 die dort genannten weiblichen Angehörigen.
+(2) Die Leistungen aus dem Versicherungsfall der Mutterschaft sind der Ehegattin eines Versicherten auch nach der Auflösung der Ehe durch Tod des Versicherten, Aufhebung oder Scheidung zu gewähren, wenn die Entbindung vor dem Ablauf des 302. Tages nach der Auflösung der Ehe stattfindet.
+(3) Ergibt sich bei der Anwendung des Abs. 2, daß ein Anspruch auf die Leistungen im Falle der Mutterschaft gegen die Versicherungsanstalt und einen anderen Versicherungsträger begründet ist, so werden diese Leistungen nur einmal gewährt. Leistungspflichtig ist der Versicherungsträger, der zuerst in Anspruch genommen wird. Das gleiche gilt, wenn bei der Anwendung des Abs. 2 ein Anspruch gegen die Versicherungsanstalt mehrfach begründet ist, mit der Maßgabe, daß bei Geldleistungen die höhere Leistung gebührt.
+
 ## § 75
 <!-- {"label":"§ 75","id":"NOR12095555","since":"1979-01-01"} -->
 
 **Leistungen aus dem Versicherungsfall der Mutterschaft bei Wechsel der Versicherungszuständigkeit**
 § 75. Tritt innerhalb des Zeitraumes zwischen dem Beginn der letzten acht Wochen vor der voraussichtlichen Entbindung und der tatsächlichen Entbindung ein Wechsel in der Versicherungszuständigkeit zwischen der Versicherungsanstalt öffentlicher Bediensteter oder der Versicherungsanstalt der österreichischen Eisenbahnen, soweit diese Träger der Krankenversicherung im Sinne des § 473 des Allgemeinen Sozialversicherungsgesetzes ist, und einem anderen Träger der gesetzlichen Krankenversicherung ein, so hat ab diesem Zeitpunkt der zuständig gewordene Versicherungsträger die Leistungen aus dem Versicherungsfall der Mutterschaft zu erbringen. Dies gilt auch dann, wenn bei diesem Versicherungsträger der Versicherungsfall der Mutterschaft im Sinne des § 120 Abs. 1 Z. 3 des Allgemeinen Sozialversicherungsgesetzes nicht eingetreten ist.
+
+## § 76
+<!-- {"label":"§ 76","id":"NOR12095556","since":"1992-01-01","amended_by":"BGBl. Nr. 679/1991"} -->
+
+**Ärztlicher Beistand, Hebammenbeistand und Beistand durch diplomierte Kinderkranken- und Säuglingsschwestern**
+§ 76. Ärztlicher Beistand, Hebammenbeistand und Beistand durch diplomierte Kinderkranken- und Säuglingsschwestern werden in entsprechender Anwendung der §§ 55 und 63 Abs. 1 bis 3 gewährt. Hat die Anspruchsberechtigte nicht die Vertragspartner (§ 128) oder die eigenen Einrichtungen (Vertragseinrichtungen) der Versicherungsanstalt in Anspruch genommen, so gebührt ihr Kostenersatz gemäß § 59.
 
 ## § 77
 <!-- {"label":"§ 77","id":"NOR12095557","since":"1967-07-01"} -->
@@ -354,6 +473,12 @@ zu errichten, zu erwerben und zu betreiben oder sich an solchen Einrichtungen zu
 
 **Wochengeld beim Tod der Wöchnerin**
 § 81. Stirbt eine Wöchnerin bei der Entbindung oder innerhalb von drei Monaten danach, so wird das gebührende Wochengeld an denjenigen gezahlt, der für den Unterhalt des Kindes sorgt.
+
+## § 82
+<!-- {"label":"§ 82","id":"NOR12095562","since":"1992-01-01","amended_by":"BGBl. Nr. 679/1991"} -->
+
+**Reise- (Fahrt-) und Transportkosten**
+§ 82. Zur Inanspruchnahme der Pflichtleistungen der Krankenversicherung, die aus den Versicherungsfällen der Krankheit und der Mutterschaft (§ 52 Z 2 und 3) entstehen, sind im notwendigen Ausmaß die Reise- (Fahrt-) und Transportkosten nach Maßgabe der folgenden Bestimmungen zu übernehmen.
 
 ## § 87
 <!-- {"label":"§ 87","id":"NOR12095567","since":"1977-01-01","amended_by":"BGBl. Nr. 707/1976"} -->
@@ -390,6 +515,23 @@ zu errichten, zu erwerben und zu betreiben oder sich an solchen Einrichtungen zu
 - 1. bei Dienstunfällen mit dem Unfallereignis;
 - 2. bei Berufskrankheiten mit dem Beginn der Krankheit (§ 53 Abs. 1 Z. 1) oder, wenn dies für den Versicherten günstiger ist, mit dem Beginn der Minderung der Erwerbsfähigkeit (§ 101).
 
+## § 90
+<!-- {"label":"§ 90","id":"NOR12095570","since":"1992-01-01","amended_by":"BGBl. Nr. 679/1991"} -->
+
+**Dienstunfall**
+§ 90. (1) Dienstunfälle sind Unfälle, die sich im örtlichen, zeitlichen und ursächlichen Zusammenhang mit dem die Versicherung begründenden Dienstverhältnis oder mit der die Versicherung begründenden Funktion ereignen.
+(2) Dienstunfälle sind auch Unfälle, die sich ereignen:
+- 1. auf einem mit dem Dienstverhältnis (mit der die Versicherung begründenden Funktion) zusammenhängenden Weg zur oder von der Dienststätte; hat der Versicherte wegen der Entfernung seines ständigen Aufenthaltsortes von der Dienststätte auf dieser oder in ihrer Nähe eine Unterkunft, so wird die Versicherung des Weges von oder nach dem ständigen Aufenthaltsort nicht ausgeschlossen;
+- 2. auf einem Weg von der Dienststätte oder der Wohnung zu einer Untersuchungs- oder Behandlungsstelle (wie freiberuflich tätiger Arzt, Ambulatorium, Krankenanstalt) zur Inanspruchnahme ärztlicher Hilfe (§ 63), Zahnbehandlung (§ 69) oder der Durchführung einer Vorsorge(Gesunden)untersuchung (§ 61a) und anschließend auf dem Weg zurück zur Dienststätte oder zur Wohnung, sofern dem Dienstgeber die Stätte der Untersuchung bzw. Behandlung bekanntgegeben wurde, ferner auf dem Weg von der Dienststätte oder von der Wohnung zu einer Untersuchungsstelle, wenn sich der Versicherte der Untersuchung auf Grund einer gesetzlichen Vorschrift oder einer Anordnung der Versicherungsanstalt oder des Dienstgebers unterziehen muß, und anschließend auf dem Weg zurück zur Dienststätte oder zur Wohnung;
+- 3. bei einer mit dem Dienstverhältnis (mit der die Versicherung begründenden Funktion) zusammenhängenden Verwahrung, Beförderung, Instandhaltung oder Erneuerung des Arbeitsgerätes, auch wenn dieses vom Versicherten beigestellt wird;
+- 4. bei anderen Tätigkeiten, zu denen der Versicherte durch den Dienstgeber oder dessen Beauftragten herangezogen wird;
+- 5. bei einer mit der Beschäftigung zusammenhängenden Inanspruchnahme einer gesetzlichen Vertretung des Personals.
+- 6. auf einem Weg von der Dienststätte, den der Versicherte zurücklegt, um während der Dienstzeit, einschließlich der in der Dienstzeit liegenden gesetzlichen sowie kollektivvertraglich oder betrieblich vereinbarten Arbeitspausen, in der Nähe der Dienststätte oder in seiner Wohnung lebenswichtige persönliche Bedürfnisse zu befriedigen, anschließend auf dem Weg zurück zur Dienststätte sowie bei dieser Befriedigung der lebensnotwendigen Bedürfnisse, sofern sie in der Nähe der Dienststätte, jedoch außerhalb der Wohnung des Versicherten erfolgt;
+- 7. auf einem mit der unbaren Überweisung des Entgelts zusammenhängenden Weg von der Dienststätte oder der Wohnung zu einem Geldinstitut zum Zweck der Behebung des Entgelts und anschließend auf dem Weg zurück zur Dienststätte oder zur Wohnung;
+- 8. auf einem Weg zur oder von der Dienststätte, der im Rahmen einer Fahrgemeinschaft von Dienststättenangehörigen oder Versicherten zurückgelegt worden ist, die sich auf einem in der Z. 1 genannten Weg befinden;
+- 9. auf einem Weg eines (einer) Versicherten zur oder von der Dienststätte (Z 1) zu einem Kindergarten (Kindertagesstätte, fremde Obhut) oder zu einer Schule, um das Kind (§ 105 Abs. 2) oder den Schüler (die Schülerin) (§ 8 Abs. 1 Z 3 lit. h des Allgemeinen Sozialversicherungsgesetzes) eines (einer) Versicherten dorthin zu bringen oder von dort abzuholen, wenn dem (der) Versicherten die gesetzliche Aufsicht obliegt.
+(3) Verbotswidriges Handeln schließt die Annahme eines Dienstunfalles nicht aus.
+
 ## § 91
 <!-- {"label":"§ 91","id":"NOR12095571","since":"1981-01-01","amended_by":"BGBl. Nr. 589/1980"} -->
 
@@ -418,6 +560,13 @@ zu errichten, zu erwerben und zu betreiben oder sich an solchen Einrichtungen zu
 (2) Bemessungsgrundlage für die im § 1 Abs. 1 Z. 3 genannten Versicherten ist ihr Dienstbezug im Zeitpunkt des Eintrittes des Versicherungsfalles, soweit dieser nach den Bestimmungen des Bundestheaterpensionsgesetzes, BGBl. Nr. 159/1958, als Ruhegenußermittlungsgrundlage gilt.
 (3) Bemessungsgrundlage für die in § 1 Abs. 1 Z. 10 lit. b, 13 und 15 genannten Versicherten ist der Betrag von 2600 S.
 (4) Die Bemessungsgrundlage nach Abs. 1 bis 3 ändert sich jeweils um den auf eine Dezimalstelle gerundeten Hundertsatz, um den sich bei Bundesbeamten des Dienststandes das Gehalt der Gehaltsstufe 2 der Dienstklasse V nach dem Gehaltsgesetz 1956 einschließlich einer allfälligen Teuerungszulage ändert. Die Renten sind unter Berücksichtigung der neuen Bemessungsgrundlage von Amts wegen festzustellen.
+
+## § 94
+<!-- {"label":"§ 94","id":"NOR12095574","since":"1992-01-01","amended_by":"BGBl. Nr. 679/1991"} -->
+
+**Neufeststellung der Renten**
+§ 94. (1) Bei einer wesentlichen Änderung der Verhältnisse, die für die Feststellung einer Rente maßgebend waren, hat die Versicherungsanstalt auf Antrag oder von Amts wegen die Rente neu festzustellen. Als wesentlich gilt eine Änderung der Verhältnisse nur, wenn durch sie die Minderung der Erwerbsfähigkeit des Versehrten durch mehr als drei Monate um mindestens 10 vH geändert wird, durch die Änderung ein Rentenanspruch entsteht oder wegfällt (§§ 101, 108 Abs. 1) oder die Schwerversehrtheit entsteht oder wegfällt (§ 103 Abs. 3).
+(2) Sind zwei Jahre nach Eintritt des Versicherungsfalles abgelaufen oder ist innerhalb dieser Frist die Dauerrente (§ 107) festgestellt worden, so kann die Rente immer nur in Zeiträumen von mindestens einem Jahr nach der letzten Feststellung neu festgestellt werden. Diese Frist gilt nicht, wenn in der Zwischenzeit eine Heilbehandlung abgeschlossen oder eine vorübergehende Verschlimmerung der Folgen des Dienstunfalles oder der Berufskrankheit wieder behoben wurde.
 
 ## § 95a
 <!-- {"label":"§ 95a","id":"NOR12095576","since":"1977-01-01","amended_by":"BGBl. Nr. 707/1976"} -->
@@ -606,6 +755,15 @@ zu errichten, zu erwerben und zu betreiben oder sich an solchen Einrichtungen zu
 **Pflichten der Träger der Sozialhilfe**
 § 120. Die gesetzlichen Pflichten der Träger der Sozialhilfe zur Unterstützung Hilfsbedürftiger werden durch dieses Bundesgesetz nicht berührt.
 
+## § 121
+<!-- {"label":"§ 121","id":"NOR12095608","since":"1992-01-01","amended_by":"BGBl. Nr. 679/1991"} -->
+
+**Ersatzanspruch des Trägers der Sozialhilfe**
+§ 121. (1) Unterstützt ein Träger der Sozialhilfe auf Grund einer gesetzlichen Verpflichtung einen Hilfsbedürftigen für eine Zeit, für die er einen Anspruch auf eine Versicherungsleistung nach diesem Bundesgesetz hat, so hat die Versicherungsanstalt dem Träger der Sozialhilfe die von diesem geleisteten Unterstützungen gemäß § 123 zu ersetzen, jedoch bei Geldleistungen nur bis zur Höhe der Versicherungsleistung, auf die der Unterstützte während dieser Zeit Anspruch hat; für Sachleistungen sind dem Träger der Sozialhilfe die erwachsenen Kosten so weit zu ersetzen, als der Versicherungsanstalt selbst Kosten für derartige Sachleistungen erwachsen wären.
+(2) Der Ersatz nach Abs. 1 gebührt sowohl für Sachleistungen als auch für Geldleistungen, für letztere jedoch nur, wenn sie entweder während des Laufes des Verfahrens zur Feststellung der Versicherungsleistung oder bei nachgewiesener nicht rechtzeitiger Auszahlung einer bereits festgestellten Versicherungsleistung gewährt werden.
+(3) Wird ein Rentenberechtigter auf Kosten eines Trägers der Sozialhilfe in einem Alters(Siechen)heim oder Fürsorgeerziehungsheim, einer Trinkerheilstätte oder einer ähnlichen Einrichtung bzw. außerhalb einer dieser Einrichtungen im Rahmen eines Familienverbandes oder auf einer von einem Träger der öffentlichen Wohlfahrtspflege oder von einer kirchlichen oder anderen karitativen Vereinigung geführten Pflegestelle verpflegt, so geht für die Zeit dieser Pflege der Anspruch auf Rente bis zur Höhe der Verpflegskosten, höchstens jedoch bis zu 80 vH der Rente auf den Träger der Sozialhilfe über; das gleiche gilt in Fällen, in denen ein Rentenberechtigter auf Kosten eines Landes im Rahmen der Behindertenhilfe in einer der genannten Einrichtungen oder auf einer der genannten Pflegestellen untergebracht wird, mit der Maßgabe, daß der vom Anspruchsübergang erfaßte Teil der Rente auf das jeweilige Land übergeht. Hat der Rentenberechtigte auf Grund einer gesetzlichen Verpflichtung für den Unterhalt von Angehörigen zu sorgen, so sind ihm 50 v. H. der Rente für den ersten und je 10 v. H. für jeden weiteren unterhaltsberechtigten Angehörigen zu belassen. Der vom Anspruchsübergang erfaßte Betrag vermindert sich in dem Maß, als der dem unterhaltsberechtigten Angehörigen verbleibende Teil der Rente zuzüglich seines sonstigen Nettoeinkommens (§ 292 Abs. 3 des Allgemeinen Sozialversicherungsgesetzes) den jeweils geltenden Richtsatz gemäß § 293 Abs. 1 lit. a bb des Allgemeinen Sozialversicherungsgesetzes nicht erreicht. Die dem Rentenberechtigten für seine Angehörigen zu belassenden Beträge können von der Versicherungsanstalt unmittelbar an die Angehörigen ausgezahlt werden.
+(4) Abs. 3 ist in den Fällen, in denen ein Rentenberechtigter auf Kosten des Bundes in einer Anstalt für geistig abnorme Rechtsbrecher gemäß § 21 Abs. 1 des Strafgesetzbuches untergebracht ist, mit der Maßgabe sinngemäß anzuwenden, daß der vom Anspruchsübergang erfaßte Betrag dem Bund gebührt.
+
 ## § 122
 <!-- {"label":"§ 122","id":"NOR12095609","since":"1988-01-01","amended_by":"BGBl. Nr. 612/1987"} -->
 
@@ -645,6 +803,15 @@ zu errichten, zu erwerben und zu betreiben oder sich an solchen Einrichtungen zu
 **Verjährung der Ersatzansprüche**
 § 127. Für die Verjährung der Ersatzansprüche nach diesem Bundesgesetz gelten die Bestimmungen des § 1489 des Allgemeinen Bürgerlichen Gesetzbuches.
 
+## § 128
+<!-- {"label":"§ 128","id":"NOR12095615","since":"1992-01-01","amended_by":"BGBl. Nr. 679/1991"} -->
+
+**ABSCHNITT III**
+**Beziehungen zu den Vertragspartnern**
+§ 128. Hinsichtlich der Beziehungen der Versicherungsanstalt zu den Ärzten, Dentisten, Hebammen, Apothekern, freiberuflich tätigen klinischen Psychologen, freiberuflich tätigen Psychotherapeuten, Pflegepersonen, die medizinische Hauskrankenpflege gemäß § 71 erbringen, Krankenanstalten und anderen Vertragspartnern gelten die Bestimmungen des Sechsten Teiles des Allgemeinen Sozialversicherungsgesetzes mit der Maßgabe, daß
+- 1. der gemäß § 340 des Allgemeinen Sozialversicherungsgesetzes eingerichtete Bundesärzteausschuß auch grundsätzliche Fragen, welche die Beziehungen zwischen der Versicherungsanstalt und den freiberuflich tätigen Ärzten betreffen, insbesondere die abzuschließenden Gesamtverträge, zu beraten hat;
+- 2. die für jedes Land gemäß den §§ 344, 345 und 345a des Allgemeinen Sozialversicherungsgesetzes errichteten Kommissionen und die gemäß § 346 des Allgemeinen Sozialversicherungsgesetzes errichtete Bundesschiedskommission auch zuständig ist, wenn am Verfahren die Versicherungsanstalt öffentlich Bediensteter beteiligt ist.
+
 ## § 129
 <!-- {"label":"§ 129","id":"NOR12095616","since":"1987-01-01","amended_by":"BGBl. Nr. 104/1985"} -->
 
@@ -660,6 +827,20 @@ zu errichten, zu erwerben und zu betreiben oder sich an solchen Einrichtungen zu
 **Jahresvoranschlag**
 § 150. (1) Die Versicherungsanstalt hat für jedes Geschäftsjahr einen Voranschlag aufzustellen.
 (2) Geschäftsjahr ist das Kalenderjahr.
+
+## § 153a
+<!-- {"label":"§ 153a","id":"NOR12095650","since":"1992-01-01","amended_by":"BGBl. Nr. 679/1991"} -->
+
+**Genehmigung der Beteiligung an fremden Einrichtungen**
+§ 153a. Beschlüsse der Verwaltungskörper über eine Beteiligung an fremden Einrichtungen gemäß § 9 Abs. 3 bedürfen zu ihrer Wirksamkeit der Genehmigung durch den Bundesminister für Arbeit und Soziales im Einvernehmen mit dem Bundesminister für Finanzen.
+
+## § 156
+<!-- {"label":"§ 156","id":"NOR12095653","since":"1992-01-01","amended_by":"BGBl. Nr. 679/1991"} -->
+
+**Vorläufiger Verwalter**
+§ 156. (1) Der Bundesminister für soziale Verwaltung als Aufsichtsbehörde ist berechtigt, die Verwaltungskörper, wenn sie ungeachtet zweimaliger schriftlicher Verwarnung gesetzliche oder satzungsmäßige Bestimmungen außer acht lassen, aufzulösen und die vorläufige Geschäftsführung und Vertretung vorübergehend einem vorläufigen Verwalter zu übertragen. Diesem ist ein Beirat zur Seite zu stellen, der im gleichen Verhältnis wie der aufgelöste Verwaltungskörper aus Vertretern der Dienstnehmer und der Dienstgeber bestehen soll; die Vorschriften der §§ 132 Abs. 2 bis 7 und 143 sind auf die Mitglieder des Beirates entsprechend anzuwenden. Der vorläufige Verwalter hat binnen acht Wochen vom Zeitpunkt seiner Bestellung an die nötigen Verfügungen wegen Neubestellung des Verwaltungskörpers nach den Vorschriften des § 133 zu treffen. Ihm obliegt die erstmalige Einberufung der Verwaltungskörper.
+(2) Die Bestimmungen des Abs. 1 über die Auflösung eines Verwaltungskörpers und die Übertragung der vorläufigen Geschäftsführung und Vertretung auf einen vorläufigen Verwalter sind entsprechend anzuwenden, solange und soweit ein Verwaltungskörper die ihm obliegenden Geschäfte nicht ausführt.
+(3) Die Verfügungen des vorläufigen Verwalters, die über den Rahmen laufender Geschäftsführung hinausgehen, wie insbesondere derartige Verfügungen über die dauernde Anlage von Vermögensbeständen im Werte von mehr als 200.000 S, über den Abschluß von Verträgen, die die Versicherungsanstalt für länger als sechs Monate verpflichten, und über den Abschluß, die Änderung oder Auflösung von Dienstverträgen mit einer Kündigungsfrist von mehr als drei Monaten oder von unkündbaren Dienstverträgen bedürfen der Genehmigung durch den Bundesminister für soziale Verwaltung als Aufsichtsbehörde.
 
 ## § 157
 <!-- {"label":"§ 157","id":"NOR12095654","since":"1979-01-01","amended_by":"BGBl. Nr. 685/1978"} -->
@@ -759,6 +940,11 @@ zu errichten, zu erwerben und zu betreiben oder sich an solchen Einrichtungen zu
 - 8. § 18 Abs. 2 des Bundestheaterpensionsgesetzes, BGBl. Nr. 159/1958;
 - 9. § 12 Abs. 1 zweiter Satz des Bundesgesetzes vom 22. März 1961, BGBl. Nr. 98, über Ersatzleistungen an öffentlich Bedienstete während des Karenzurlaubes aus Anlaß der Mutterschaft;
 - 10. § 14 des Bundesgesetzes vom 15. Dezember 1961, BGBl. Nr. 16/1962, mit dem bestimmten obersten Organen der Vollziehung und des Rechnungshofes Ruhebezüge gewährt werden, und das Bundesgesetz vom 29. Feber 1956, BGBl. Nr. 57, über die Bezüge der Mitglieder des Nationalrates und des Bundesrates, bestimmter oberster Organe der Vollziehung und des Präsidenten des Rechnungshofes abgeändert und ergänzt wird.
+
+## § 170a
+<!-- {"label":"§ 170a","id":"NOR12095673","since":"1992-01-01","amended_by":"BGBl. Nr. 679/1991"} -->
+
+§ 170a. Soweit in diesem Bundesgesetz auf Bestimmungen anderer Bundesgesetze verwiesen wird, sind diese, wenn nicht ausdrücklich anderes bestimmt wird, in ihrer jeweils geltenden Fassung anzuwenden.
 
 ## § 172
 <!-- {"label":"§ 172","id":"NOR12095675","since":"1991-12-28","amended_by":"BGBl. Nr. 679/1991"} -->
