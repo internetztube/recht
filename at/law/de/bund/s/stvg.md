@@ -741,12 +741,12 @@ Der Aufschub darf jedoch in den Fällen der Z. 1 nur für die Dauer von höchste
 (2) Erbringt der Bund Leistungen nach diesem Bundesgesetz, die der Berechtigte auch auf Grund der Vorschriften des Amtshaftungsgesetzes, BGBl. Nr. 20/1949, in der jeweils geltenden Fassung, hätte beanspruchen können, so kann der Bund Rückersatz nach den Vorschriften des Amtshaftungsgesetzes begehren.
 
 ## § 84
-<!-- {"label":"§ 84","id":"NOR12028245","since":"1970-01-01"} -->
+<!-- {"label":"§ 84","id":"NOR12037729","since":"1995-01-01","amended_by":"BGBl. Nr. 624/1994"} -->
 
 **Verfahren**
 § 84. (1) Über die nach diesem Bundesgesetz gebührenden Leistungen entscheidet das Bundesministerium für Justiz.
 (2) Für das Verfahren in Angelegenheiten der Unfallfürsorge und Rentenversorgung gelten die auf die Unfallversicherung anwendbaren Bestimmungen des Siebenten Teiles des Allgemeinen Sozialversicherungsgesetzes, BGBl. Nr. 189/1955, in der jeweils geltenden Fassung, dem Sinne nach.
-(3) Insoweit die Leistung der Unfallfürsorge den Gebietskrankenkassen übertragen ist, sind Streitigkeiten zwischen dem Verletzten und den Gebietskrankenkassen im Leistungsstreitverfahren nach dem Allgemeinen Sozialversicherungsgesetz, BGBl. Nr. 189/1955, in der jeweils geltenden Fassung, zu entscheiden; dieses Verfahren greift nicht Platz, wenn nur die Frage strittig ist, ob ein Unfall (§ 76 Abs. 2 und 3) oder eine Krankheit (§ 76 Abs. 4) mit der dem Verletzten zugewiesenen oder in der Freizeit auf Rechnung des Bundes oder für wohltätige Zwecke geleisteten Arbeit ursächlich zusammenhängt. Die Entscheidung darüber steht dem Bundesministerium für Justiz zu.
+(3) Insoweit die Leistung der Unfallfürsorge den Gebietskrankenkassen übertragen ist, sind Streitigkeiten zwischen dem Verletzten und den Gebietskrankenkassen nach den im Siebenten Teil des Allgemeinen Sozialversicherungsgesetzes, BGBl. Nr. 189/1955, in der jeweils geltenden Fassung für Leistungssachen (§ 354 ASVG) vorgesehenen Verfahrensbestimmungen, zu entscheiden; dieses Verfahren greift nicht Platz, wenn nur die Frage strittig ist, ob ein Unfall (§ 76 Abs. 2 und 3) oder eine Krankheit (§ 76 Abs. 4) mit der dem Verletzten zugewiesenen oder in der Freizeit auf Rechnung des Bundes oder für wohltätige Zwecke geleisteten Arbeit ursächlich zusammenhängt. Die Entscheidung darüber steht dem Bundesministerium für Justiz zu.
 
 ## § 85
 <!-- {"label":"§ 85","id":"NOR12037115","since":"1994-01-01","amended_by":"BGBl. Nr. 799/1993"} -->
