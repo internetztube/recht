@@ -414,6 +414,14 @@ language_status: "official"
 § 169. (1) Beim Tod des Versicherten, des sonst nach § 122 Anspruchsberechtigten oder eines Angehörigen (§ 123) ist ein Bestattungskostenbeitrag zu gewähren. Das gleiche gilt sinngemäß für eine Totgeburt.
 (2) Der Bestattungskostenbeitrag beim Tode des Versicherten oder des sonst nach § 122 Anspruchsberechtigten gebührt auch, wenn der Tod innerhalb eines Jahres nach Erschöpfung des Anspruches auf Krankengeld oder nach dem Ende der Anstaltspflege eingetreten ist und bis zum Zeitpunkt des Todes Arbeitsunfähigkeit bestanden hat.
 
+## § 170
+<!-- {"label":"§ 170","id":"NOR12093657","since":"1983-01-01"} -->
+
+**Anspruchsberechtigte Personen**
+§ 170. (1) Vom Bestattungskostenbeitrag werden die Kosten der Bestattung bestritten. Der entsprechende Betrag wird an den gezahlt, der die Kosten der Bestattung getragen hat. Bleibt ein Überschuß, so sind die im Abs. 2 genannten Personen in der dort angeführten Reihenfolge und unter den dort bezeichneten Voraussetzungen, bezugsberechtigt. Fehlen solche Berechtigte, so verbleibt der Überschuß dem Träger der Krankenversicherung.
+(2) Wurden die Bestattungskosten aufgrund gesetzlicher, satzungsmäßiger oder vertraglicher Verpflichtung von anderen Personen, als dem Ehegatten, den leiblichen Kindern, den Wahlkindern und den Stiefkindern, dem Vater, der Mutter, den Geschwistern bestritten, so gebührt der Bestattungskostenbeitrag zur Gänze diesen Personen in der angeführten Reihenfolge, wenn sie mit dem Verstorbenen zur Zeit seines Todes in häuslicher Gemeinschaft gelebt haben.
+(3) Besteht Anspruch auf einen Bestattungskostenbeitrag aus der Unfallversicherung nach diesem oder einem anderen Bundesgesetz, so gebührt aus der Krankenversicherung kein Bestattungskostenbeitrag.
+
 ## § 171
 <!-- {"label":"§ 171","id":"NOR12093658","since":"1982-01-01"} -->
 
@@ -1308,6 +1316,14 @@ Die Klage muß in den Fällen der lit. a bei sonstigem Verlust des Klagerechtes 
 § 443. (1) Die Versicherungsträger und der Hauptverband haben für jedes Geschäftsjahr einen Voranschlag aufzustellen.
 (2) Geschäftsjahr ist das Kalenderjahr.
 
+## § 444a
+<!-- {"label":"§ 444a","id":"NOR12094006","since":"1983-01-01"} -->
+
+**Liquiditätsreserve**
+§ 444a. (1) Die Träger der Pensionsversicherung haben durch Einlagen im Sinne des § 446 Abs. 1 Z. 4 eine kurzfristig verfügbare Liquiditätsreserve zu bilden. Die Liquiditätsreserve hat am Ende eines Geschäftsjahres ein Vierzehntel des Pensionsaufwandes dieses Jahres zu betragen (Sollbetrag).
+(2) Solange der Sollbetrag nicht erreicht ist, ist jährlich mindestens ein Drittel des im Rechnungsabschluß nachgewiesenen Gebarungsüberschusses der Liquiditätsreserve zuzuführen.
+(3) Bei Bedarf an flüssigen Mitteln zur Behebung einer vorübergehend ungünstigen Kassenlage ist nach Tunlichkeit die Liquiditätsreserve im notwendigen Ausmaß aufzulösen. Jede Verfügung über die Liquiditätsreserve bedarf der vorhergehenden Genehmigung durch den Bundesminister für soziale Verwaltung im Einvernehmen mit dem Bundesminister für Finanzen. Sinkt durch Verfügungen über die Liquiditätsreserve deren Stand unter den Sollbetrag, so ist die Liquiditätsreserve nach Wegfall der vorübergehend ungünstigen Kassenlage in entsprechender Anwendung der Bestimmungen der Abs. 1 und 2 auf das Ausmaß des Sollbetrages zu erhöhen.
+
 ## § 445
 <!-- {"label":"§ 445","id":"NOR12094007","since":"1973-01-01","amended_by":"BGBl. Nr. 31/1973"} -->
 
@@ -1317,6 +1333,23 @@ Die Klage muß in den Fällen der lit. a bei sonstigem Verlust des Klagerechtes 
 - 2. Reichen die Bestände der Betriebskrankenkasse nicht aus, um die laufenden Ausgaben der Krankenkasse zu decken, so hat der Betriebsunternehmer die erforderlichen Vorschüsse zu leisten.
 - 3. Reichen die Beitragseinnahmen selbst unter Heranziehung der Rücklagen zur Deckung der gesetzlichen Mindestleistungen nicht aus, so hat der Betriebsunternehmer die zur Deckung erforderlichen Zuschüsse zu leisten.
 - 4. Ergibt bei Auflösung der Betriebskrankenkasse die Schlußbilanz einen Fehlbetrag, so hat diesen der Betriebsunternehmer zu decken.
+
+## § 447e
+<!-- {"label":"§ 447e","id":"NOR12094015","since":"1983-01-01"} -->
+
+**Zweckzuschüsse aus dem Ausgleichsfonds**
+§ 447e. (1) Um die Errichtung oder Erweiterung der im § 447c Abs. 1 lit. d genannten Einrichtungen zu erleichtern, sind aus dem Ausgleichsfonds Zweckzuschüsse zu leisten. Die Höhe der Zweckzuschüsse beträgt jeweils 25 v. H. des notwendigen Aufwandes für die Errichtung oder Erweiterung dieser Einrichtungen. Darüber hinausgehende Zweckzuschüsse können unter Bedachtnahme auf die Vermögenslage des in Betracht kommenden Krankenversicherungsträgers gewährt werden. Die Leistung von Zweckzuschüssen schließt die Gewährung von Zuwendungen nach § 447c Abs. 1 lit. d nicht aus.
+(2) Zu den Gesamtkosten (Abs. 1) zählen die Bau- und Baunebenkosten (ausgenommen Liegenschaftskosten) und die Kosten für das medizinische und das nichtmedizinische Mobiliar.
+(3) Die Zweckzuschüsse sind von den beitragspflichtigen Krankenversicherungsträgern beim Hauptverband zu beantragen. Dem Antrag sind alle zur Beurteilung erforderlichen Unterlagen anzuschließen. Insbesondere sind vorzulegen:
+- a) Baubescheide, Baubeschreibungen, Baupläne;
+- b) eine gegliederte Darstellung der Gesamtkosten auf Grund von Kostenvoranschlägen oder Rechnungen;
+- c) Nachweise darüber, daß bei der Ermittlung der Gesamtkosten die „Richtlinien über die Vergebung von Leistungen durch Sozialversicherungsträger und den Hauptverband“ eingehalten wurden;
+- d) Nachweise darüber, daß die in den §§ 23 Abs. 6 und 339 geforderten Voraussetzungen für die Errichtung oder Erweiterung der dort genannten Einrichtungen erfüllt sind.
+(4) Der Zweckzuschuß wird in Teilbeträgen ausgezahlt. Der erste Teilbetrag ist frühestens nach Inangriffnahme der Errichtungs- oder Erweiterungsarbeiten fällig. Die weiteren Beträge sind nach Maßgabe des Fortschrittes der Errichtungs- oder Erweiterungsarbeiten anzuweisen.
+(Anm.: Abs. 5 aufgehoben durch BGBl. Nr. 647/1982)
+(6) Die sich aus der Anwendung des Abs. 1 für ein Geschäftsjahr ergebenden Zweckzuschüsse dürfen zusammen höchstens 60 v. H. der am Ende des vorangegangenen Geschäftsjahres frei verfügbaren Mittel des Ausgleichsfonds betragen. Wird diese Grenze überschritten, so sind die Zweckzuschüsse innerhalb des Höchstausmaßes verhältnismäßig zu kürzen.
+(7) Nach Vollendung des Vorhabens ist ohne Verzug, längstens jedoch ein Jahr nach Erteilung der Benützungsbewilligung, eine Endabrechnung über die Gesamtkosten vorzulegen.
+(8) Die Bestimmungen des § 447c Abs. 4 gelten entsprechend.
 
 ## § 457
 <!-- {"label":"§ 457","id":"NOR12094028","since":"1983-01-01","amended_by":"BGBl. Nr. 647/1982"} -->
