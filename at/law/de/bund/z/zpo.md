@@ -1407,12 +1407,6 @@ Beweiskraft der Urkunden.
 §. 294.
 Privaturkunden begründen, sofern sie von den Ausstellern unterschrieben oder mit ihrem gerichtlich oder notariell beglaubigten Handzeichen versehen sind, vollen Beweis dafür, dass die in denselben enthaltenen Erklärungen von den Ausstellern herrühren.
 
-## § 295
-<!-- {"label":"§ 295","id":"NOR12020431","since":"1939-03-01"} -->
-
-§. 295.
-(Anm.: Aufgehoben durch Art. XVIII Z 1, dRGBl. I S 1999/1938)
-
 ## § 296
 <!-- {"label":"§ 296","id":"NOR12020432","since":"1898-01-01"} -->
 
