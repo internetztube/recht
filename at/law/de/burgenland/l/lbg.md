@@ -157,7 +157,7 @@ sind nach den für Landesbeamte der höchsten Gebührenstufe geltenden Bestimmun
 **Pensionsversicherung**
 **§ 11**
 **Pensionsversicherungsbeitrag**
-(1) Das Organ hat für jeden Kalendermonat seiner Funktion oder der Bezugsfortzahlung gemäß § 6 im voraus einen monatlichen Pensionsversicherungsbeitrag in der Höhe von 11,75% des Bezuges (einschließlich der Sonderzahlung) oder einer allfälligen Bezugsfortzahlung an das Land zu leisten. Auf die Beitragsgrundlage sind die §§ 45 und 54 des Allgemeinen Sozialversicherungsgesetzes (ASVG) anzuwenden.
+(1) Das Organ hat für jeden Kalendermonat seiner Funktion oder der Bezugsfortzahlung gemäß § 6 im voraus einen monatlichen Pensionsversicherungsbeitrag in der Höhe von 12,55 % des Bezuges (einschließlich der Sonderzahlung) oder einer allfälligen Bezugsfortzahlung an das Land zu leisten. Auf die Beitragsgrundlage sind die §§ 45 und 54 des Allgemeinen Sozialversicherungsgesetzes (ASVG) anzuwenden.
 (2) Abs. 1 und die §§ 12 und 13 sind nicht auf Organe anzuwenden, die in einem pensionsversicherungsfreien Dienstverhältnis stehen.
 
 ## § 12
@@ -167,7 +167,7 @@ sind nach den für Landesbeamte der höchsten Gebührenstufe geltenden Bestimmun
 **Anrechnungsbetrag**
 (1) Endet der Anspruch auf Bezüge oder auf Bezugsfortzahlung nach diesem Gesetz, so hat das Land an den Pensionsversicherungsträger, der auf Grund der ausgeübten Erwerbstätigkeit zuständig ist oder auf Grund der zuletzt ausgeübten Erwerbstätigkeit zuständig war, einen Anrechnungsbetrag zu leisten.
 (2) War das Organ bis zu dem im Abs. 1 angeführten Zeitpunkt nach keinem anderen Bundesgesetz in der Pensionsversicherung pflichtversichert, so ist der Anrechnungsbetrag an die Pensionsversicherungsanstalt der Angestellten zu leisten.
-(3) Der Anrechnungsbetrag beträgt 22,8% der Beitragsgrundlage gemäß § 11 für jeden Monat des Anspruches auf Bezug oder auf Bezugsfortzahlung. Die Sonderzahlungen sind dabei anteilsmäßig zu berücksichtigen.
+(3) Der Anrechnungsbetrag beträgt 23,6 % der Beitragsgrundlage gemäß § 11 für jeden Monat des Anspruches auf Bezug oder auf Bezugsfortzahlung. Die Sonderzahlungen sind dabei anteilsmäßig zu berücksichtigen. Für jene Kalendermonate, für die von dem Organ ein Pensionsversicherungsbeitrag in der Höhe von 11,75 % des Bezuges oder der Bezugsfortzahlung an das Land geleistet wurde, beträgt der Anrechnungsbetrag 22,8 % der Beitragsgrundlage gemäß § 11.
 (4) Der Anrechnungsbetrag ist binnen sechs Monaten nach dem im Abs. 1 angeführten Zeitpunkt zu leisten.
 
 ## § 13
