@@ -554,12 +554,12 @@ Das Recht des Staates, in dessen Gebiet der Scheck zahlbar ist, bestimmt:
 Die Form des Protestes und die Fristen für die Protesterhebung sowie die Form der übrigen Handlungen, die zur Ausübung oder Erhaltung der Scheckrechte erforderlich sind, bestimmen sich nach dem Recht des Staates, in dessen Gebiet der Protest zu erheben oder die Handlung vorzunehmen ist.
 
 ## Art. 67
-<!-- {"label":"Art. 67","id":"NOR12035042","since":"1989-08-01","amended_by":"BGBl. Nr. 343/1989"} -->
+<!-- {"label":"Art. 67","id":"NOR40022142","since":"2002-01-01","amended_by":"BGBl. I Nr. 98/2001"} -->
 
 **DREIZEHNTER ABSCHNITT.**
 **Strafbestimmung.**
 **Artikel 67.**
-(1) Unterbleibt die Einlösung eines Schecks, weil dem Aussteller zur Zeit der rechtzeitigen Vorlegung des Schecks zur Zahlung bei dem Bezogenen kein zur Scheckeinlösung verwendbares Guthaben zusteht, oder wird der Scheck wegen unzureichender Deckung nicht voll eingelöst, so ist über den Aussteller, sofern er nicht bei der Ausstellung des Schecks mit Grund annehmen konnte, daß zur Zeit der rechtzeitigen Vorlegung genügende Deckung vorhanden sein werde, eine Ordnungsstrafe in der Höhe bis zu zwanzig vom Hundert des nichtgedeckten Scheckbetrages, mindestens aber in der Höhe von 1000 Schilling zu verhängen. Die Strafe fließt der Gemeinde zu, in der der Aussteller seinen Wohnsitz hat; wenn ein solcher im Inland nicht besteht oder nicht bekannt ist, der Gemeinde, in der das Gericht, das die Strafe verhängte, seinen Sitz hat.
+(1) Unterbleibt die Einlösung eines Schecks, weil dem Aussteller zur Zeit der rechtzeitigen Vorlegung des Schecks zur Zahlung bei dem Bezogenen kein zur Scheckeinlösung verwendbares Guthaben zusteht, oder wird der Scheck wegen unzureichender Deckung nicht voll eingelöst, so ist über den Aussteller, sofern er nicht bei der Ausstellung des Schecks mit Grund annehmen konnte, daß zur Zeit der rechtzeitigen Vorlegung genügende Deckung vorhanden sein werde, eine Ordnungsstrafe in der Höhe bis zu zwanzig vom Hundert des nichtgedeckten Scheckbetrages, mindestens aber in der Höhe von 72 Euro zu verhängen. Die Strafe fließt der Gemeinde zu, in der der Aussteller seinen Wohnsitz hat; wenn ein solcher im Inland nicht besteht oder nicht bekannt ist, der Gemeinde, in der das Gericht, das die Strafe verhängte, seinen Sitz hat.
 (2) Bei Zahlungsunfähigkeit ist die Ordnungsstrafe in Haft umzuwandeln. Die Dauer der Haft hat das Gericht zu bestimmen; sie darf zehn Tage nicht überschreiten.
 (3) Die Ordnungsstrafe wird von dem Bezirksgericht verhängt, in dessen Sprengel der Aussteller seinen allgemeinen Gerichtsstand hat; falls ein solcher im Inland nicht besteht, vom Bezirksgericht Innere Stadt Wien. Das der Strafverhängung vorausgehende Verfahren richtet sich nach den Vorschriften des Kaiserlichen Patentes vom 9. August 1854, RGBl. Nr. 208.
 (4) Das Verfahren wird von Amts wegen eingeleitet, wenn ein Gericht durch einen vor ihm durchgeführten Prozeß von der mangelnden Deckung des Schecks Kenntnis erlangt, sonst auf Antrag des Inhabers des Schecks. Das Verfahren kann von Amts wegen nur binnen sechs Monaten seit der Vorlegung des Schecks zur Zahlung eingeleitet werden; die gleiche Frist gilt für den Antrag des Scheckinhabers auf Einleitung des Verfahrens.
@@ -594,3 +594,14 @@ Dieses Bundesgesetz tritt mit 1. Mai 1955 in Kraft. Ist die Kraftloserklärung e
 
 **Artikel 71.**
 Mit der Vollziehung dieses Bundesgesetzes ist das Bundesministerium für Justiz im Einvernehmen mit den Bundesministerien für Handel und Wiederaufbau und für Finanzen, hinsichtlich der Bestimmung des Art. 48 Abs. 6 die Bundesregierung betraut.
+
+## Art. 96
+<!-- {"label":"Art. 96","id":"NOR40022143","since":"2002-01-01"} -->
+
+**Artikel 96**
+**In-Kraft-Treten, Übergangsbestimmungen**
+**(Anm.: aus BGBl. I Nr. 98/2001, zu Art. 67, BGBl. Nr. 50/1955)**
+- 1. Die Bestimmungen dieses Abschnitts treten – soweit im Folgenden nichts anderes bestimmt ist – mit 1. Jänner 2002 in Kraft.
+(Anm.: Z 2 und 3 betreffen andere Rechtsvorschriften)
+- 4. Die Art. 36 Z 2 (§ 258 Abs. 1 AktG), 39 (Ausbeutungsverordnung), 47 (Eisenbahnbuchanlegungsgesetz), 50 (Firmenbuchgesetz), 51 (Fortpflanzungsmedizingesetz), 55 (GmbH-Gesetz), 58 (HGB), 61 Z 4 und 5 (§§ 137 Abs. 1, 142 Kartellgesetz), 69 Z 7 (§ 186 Notariatsordnung), 74 Z 3 und 4 (§§ 20, 21 Produktsicherheitsgesetz 1994), 75 Z 9 (§ 57 Rechtsanwaltsordnung), 80 Z 2 (§ 41 Rohrleitungsgesetz), 81 (Scheckgesetz), 83 Z 2 (§ 11 Abs. 2 Tiroler Grundbuchsanlegungsreichsgesetz), 83 Z 2 (§ 11 Abs. 2 Vorarlberger Grundbuchsanlegungsreichsgesetz) sowie 94 Z 4 bis 6 und 10 (§§ 199 Abs. 1, 200 Abs. 1, 220 Abs. 1, 448a Abs. 1 ZPO) sind auf Handlungen anzuwenden, die nach dem 31. Dezember 2001 gesetzt worden sind.
+(Anm.: Z 5 bis 30 betreffen andere Rechtsvorschriften)
