@@ -133,7 +133,7 @@ bis längstens zum Beginn der Schulpflicht des betreffenden Kindes gewährt word
     - bb) an der Akademie der bildenden Künste oder
     - cc) an einer mit Öffentlichkeitsrecht ausgestatteten inländischen Privatschule
 zurückgelegt worden ist;
-- 2. die Zeit der Ableistung des Präsenzdienstes nach dem Wehrgesetz 1990 und des Zivildienstes nach dem Zivildienstgesetz 1986 sowie die Zeit der Tätigkeit als Fachkraft der Entwicklungshilfe im Sinne des Entwicklungshelfergesetzes, BGBl. Nr. 574/1983;
+- 2. die Zeit der Leistung des Präsenz- oder Ausbildungsdienstes nach dem Wehrgesetz 1990 und des Zivildienstes nach dem Zivildienstgesetz 1986 sowie die Zeit der Tätigkeit als Fachkraft der Entwicklungshilfe im Sinne des Entwicklungshelfergesetzes, BGBl. Nr. 574/1983;
 - 3. die Zeit, in der der Beamte auf Grund des Heeresversorgungsgesetzes, BGBl. Nr. 27/1964, Anspruch auf eine Beschädigtenrente entsprechend einer Minderung der Erwerbsfähigkeit von mindestens 90 vH gehabt hat;
 - 4. die Zeit
   - a) des Unterrichtspraktikums im Sinne des Unterrichtspraktikumsgesetzes, BGBl. Nr. 145/1988, oder der Einführung in das praktische Lehramt,
@@ -571,7 +571,7 @@ umfaßt die Bemessungsgrundlage die in Abs. 2 Z 1 bis 3 angeführten Geldleistun
 (9) Der Pensionsbeitrag ist von den Bezügen des Beamten einzubehalten. Soweit gesetzlich nicht anderes bestimmt ist, hat der Beamte für die Monate der ruhegenußfähigen Bundesdienstzeit, in denen ihm keine Bezüge gebühren, die Pensionsbeiträge einzuzahlen. In diesem Fall kann der zuständige Bundesminister aus besonders berücksichtigungswürdigen Gründen Zahlungserleichterungen (Stundung, Ratenzahlung) gewähren. Bescheide, mit denen Pensionsbeiträge vorgeschrieben werden, sind nach dem VVG zu vollstrecken.
 (10) Für jene Kalendermonate der ruhegenußfähigen Bundesdienstzeit, in denen der Beamte wegen
 - 1. Karenzurlaubes nach den §§ 15 bis 15b und 15d MSchG oder nach den §§ 2 bis 5 und 9 EKUG oder nach § 75c BDG 1979 oder
-- 2. Präsenz- oder Zivildienstes
+- 2. Präsenz- oder Ausbildungsdienstes nach dem Wehrgesetz 1990 oder Zivildienstes nach dem Zivildienstgesetz 1986
 keinen Anspruch auf Bezüge hat, ist kein Pensionsbeitrag zu leisten.
 (11) Rechtmäßig entrichtete Pensionsbeiträge kann der Beamte nicht zurückfordern. Hat der Beamte für die Zeit eines Karenzurlaubes Pensionsbeiträge entrichtet und erhält der Bund für diese Zeit oder einen Teil dieser Zeit einen Überweisungsbetrag nach den sozialversicherungsrechtlichen Bestimmungen, so ist der Überweisungsbetrag auf die in Betracht kommenden Monate gleichmäßig aufzuteilen. Die entrichteten Pensionsbeiträge sind dem Beamten insoweit zu erstatten, als sie durch die Teile des Überweisungsbetrages gedeckt sind.
 
@@ -888,7 +888,7 @@ angehört hat,
 ## § 36
 <!-- {"label":"§ 36","id":"NOR12113900","since":"1998-01-01","amended_by":"BGBl. I Nr. 61/1997"} -->
 
-Ergänzungszulage
+**Ergänzungszulage**
 § 36. (1) Sind für die Abberufung von einem Arbeitsplatz Gründe maßgebend, die vom Beamten nicht zu vertreten sind, gebührt ihm bei Anwendung des § 35 Abs. 1 bis 7 zusätzlich eine ruhegenußfähige Ergänzungszulage. Diese beträgt
 - 1. im ersten Jahr nach der Zuweisung: 90%,
 - 2. im zweiten Jahr nach der Zuweisung: 75%,
@@ -921,7 +921,7 @@ so sind 69,11% der bisherigen Funktionszulage der Bemessung der Ergänzungszulag
 (8) Bestand auf dem bisherigen Arbeitsplatz Anspruch auf ein Fixgehalt und
 - 1. sind durch die neue Funktionszulage die Mehrleistungen des Beamten in zeitlicher und mengenmäßiger Hinsicht nicht abgegolten oder
 - 2. besteht für die neue Verwendung weder Anspruch auf ein Fixgehalt noch auf Funktionszulage,
-so sind 84% des bisherigen Fixgehaltes der Bemessung der Ergänzungszulage nach Abs. 2 zugrunde zu legen.
+so sind 86,35% des bisherigen Fixgehaltes der Bemessung der Ergänzungszulage nach Abs. 2 zugrunde zu legen.
 (9) Die Ergänzungszulagen nach den Abs. 7 und 8 sind der Bemessung von Nebengebühren für zeit- oder mengenmäßige Mehrleistungen abweichend von den §§ 15 bis 19 nicht zugrunde zu legen.
 (10) Eine Ergänzungszulage nach den Abs. 1 bis 9 gebührt nicht, wenn
 - 1. der Beamte in eine andere Besoldungs- oder Verwendungsgruppe überstellt wird oder
@@ -930,7 +930,7 @@ so sind 84% des bisherigen Fixgehaltes der Bemessung der Ergänzungszulage nach 
 ## § 36a
 <!-- {"label":"§ 36a","id":"NOR12113901","since":"1998-01-01","amended_by":"BGBl. I Nr. 61/1997"} -->
 
-§ 36a. Einem Beamten, der dauernd mit einem im § 254 Abs. 16 BDG 1979 angeführten Arbeitsplatz betraut ist, gebührt für jene Zeiträume, in denen der neue Bezug niedriger ist als der alte Bezug, eine ruhegenußfähige Ergänzungszulage in der Höhe des Unterschiedsbetrages zwischen diesen beiden Bezügen. Durch diese Ergänzungszulage gelten alle Mehrleistungen des Beamten in zeit- und mengenmäßiger Hinsicht als abgegolten. 35% dieser Ergänzungszulage gelten als Abgeltung für zeitliche Mehrleistungen. Für die Anwendung dieses Abs. bedeuten
+§ 36a. Einem Beamten, der dauernd mit einem im § 254 Abs. 16 BDG 1979 angeführten Arbeitsplatz betraut ist, gebührt für jene Zeiträume, in denen der neue Bezug niedriger ist als der alte Bezug, eine ruhegenußfähige Ergänzungszulage in der Höhe des Unterschiedsbetrages zwischen diesen beiden Bezügen. Durch diese Ergänzungszulage gelten alle Mehrleistungen des Beamten in zeit- und mengenmäßiger Hinsicht als abgegolten. 30,89% dieser Ergänzungszulage gelten als Abgeltung für zeitliche Mehrleistungen. Für die Anwendung dieses Abs. bedeuten
 - 1. alter Bezug: Gehalt, Verwaltungsdienstzulage, Verwendungszulage und allfällige Dienstalterszulage und Teuerungszulage, die dem Beamten auf seinem Arbeitsplatz als Beamten der Allgemeinen Verwaltung bei Anwendung der am 1. Jänner 1994 für solche Verwendungen im Rechnungshof geltenden Beförderungspraxis gebührt hätten,
 - 2. neuer Bezug: Gehalt, Funktionszulage und allfällige Verwendungszulage, Dienstalterszulage und Teuerungszulage des Beamten in seiner neuen Einstufung.
 
@@ -2707,7 +2707,7 @@ so sind 69,11% der bisherigen Funktionszulage der Bemessung der Ergänzungszulag
 (8) Bestand auf dem bisherigen Arbeitsplatz Anspruch auf ein Fixgehalt und
 - 1. sind durch die neue Funktionszulage die Mehrleistungen der Militärperson in zeitlicher und mengenmäßiger Hinsicht nicht abgegolten oder
 - 2. besteht für die neue Verwendung weder Anspruch auf ein Fixgehalt noch auf eine Funktionszulage,
-so sind 84% des bisherigen Fixgehaltes der Bemessung der Ergänzungszulage nach Abs. 2 zugrunde zu legen.
+so sind 86,35% des bisherigen Fixgehaltes der Bemessung der Ergänzungszulage nach Abs. 2 zugrunde zu legen.
 (9) Die Ergänzungszulagen nach den Abs. 7 und 8 sind der Bemessung von Nebengebühren für zeit- oder mengenmäßige Mehrleistungen abweichend von den §§ 15 bis 19 nicht zugrunde zu legen.
 (10) Eine Ergänzungszulage nach den Abs. 1 bis 9 gebührt nicht, wenn
 - 1. die Militärperson in eine andere Besoldungs oder Verwendungsgruppe überstellt wird oder
