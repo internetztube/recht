@@ -17,6 +17,12 @@ language_status: "official"
 
 §5. Die Verpachtung einer Krankenanstalt, ihre Übertragung auf einen anderen Rechtsträger und jede Änderung ihrer Bezeichnung bedarf gleichfalls der Bewilligung der Landesregierung (§3 Abs.2 lit.d).
 
+## § 7a
+<!-- {"label":"§ 7a","id":"NOR12130348","since":"1989-01-01","amended_by":"BGBl. Nr. 745/1988"} -->
+
+§ 7a. (1) In Abteilungen und sonstigen Organisationseinheiten von Krankenanstalten, die als Universitätskliniken oder als Klinische Institute in Klinische Abteilungen gegliedert sind, kommt die Verantwortung für die zu erfüllenden ärztlichen Aufgaben nicht dem gemäß § 7 Abs. 4 mit der Führung der Abteilung bzw. sonstigen Organisationseinheit betrauten Arzt, sondern dem Leiter der Klinischen Abteilung zu.
+(2) In Gemeinsamen Einrichtungen von Kliniken und Instituten an Medizinischen Fakultäten, zu deren Aufgaben auch die Erbringung ärztlicher Leistungen gehört, kommt die Verantwortung für diese ärztlichen Aufgaben dem Vorstand der Gemeinsamen Einrichtung zu.
+
 ## § 8b
 <!-- {"label":"§ 8b","id":"NOR12130351","since":"1988-06-16","amended_by":"BGBl. Nr. 282/1988"} -->
 
@@ -174,6 +180,17 @@ zum Zwecke der Transplantation
 - 6. das Gesetz vom 15. Juli 1920, StGBl. Nr. 327, über die Errichtung, die Erhaltung und den Betrieb öffentlicher Heil- und Pflegeanstalten (Krankenanstaltengesetz), in der Fassung des Bundesgesetzes vom 3. Februar 1923, BGBl. Nr. 72;
 - 7. das Bundesgesetz vom 18. Juli 1924, BGBl. Nr. 255, betreffend die Verwaltung der Wiener Fondskrankenanstalten (Fondskrankenanstaltengesetz);
 - 8. Abschnitt C der Ersten Ausführungsanordnung zur XVII. Verordnung zur Einführung steuergesetzlicher Vorschriften in Österreich, RMBliV Nr. 34/1939, S. 1727.
+
+## Art. 4
+<!-- {"label":"Art. 4","id":"NOR40011631","since":"1989-01-01"} -->
+
+**Artikel IV**
+**Inkrafttreten und Vollziehung**
+**(aus BGBl. Nr. 745/1998, zu § 7a, BGBl. Nr. 1/1957)**
+(1) Dieses Bundesgesetz tritt mit 1. Jänner 1989 in Kraft.
+(2) Die Länder haben Ausführungsgesetze zu Art. II bis 1. August 1989 zu erlassen.
+(3) Mit der Vollziehung dieses Bundesgesetzes ist hinsichtlich der Art. I und III der Bundesminister für Wissenschaft und Forschung betraut.
+(4) Hinsichtlich Art. II ist mit der Wahrnehmung der Rechte des Bundes gemäß Art. 15 Abs. 8 B-VG der Bundeskanzler betraut.
 
 ## Art. 6
 <!-- {"label":"Art. 6","id":"NOR40011636","since":"1988-06-16"} -->
