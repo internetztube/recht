@@ -82,6 +82,7 @@ im Falle der Ermächtigung zum Bau überdies
 § 8. Mit der Vollziehung dieses Bundesgesetzes sind hinsichtlich § 3, § 3a und § 4 der Bundesminister für Wissenschaft und Verkehr im Einvernehmen mit dem Bundesminister für Finanzen, im übrigen der Bundesminister für Wissenschaft und Verkehr betraut.
 
 ## § 9
-<!-- {"label":"§ 9","id":"NOR12092059","since":"1999-06-01","amended_by":"BGBl. I Nr. 81/1999"} -->
+<!-- {"label":"§ 9","id":"NOR40026657","since":"2002-01-19","amended_by":"BGBl. I Nr. 32/2002"} -->
 
-§ 9. Der Titel, § 1, § 2, § 3, § 3a, § 3b, § 4, § 5 Abs. 2, § 6, § 7, § 7a, § 8 und § 9 in der Fassung des Bundesgesetzes BGBl. I Nr. 81/1999 treten mit dem der Kundmachung des Bundesgesetzes BGBl. I Nr. 81/1999 folgenden Monatsersten in Kraft.
+§ 9. (1) Der Titel, § 1, § 2, § 3, § 3a, § 3b, § 4, § 5 Abs. 2, § 6, § 7, § 7a, § 8 und § 9 in der Fassung des Bundesgesetzes BGBl. I Nr. 81/1999 treten mit dem der Kundmachung des Bundesgesetzes BGBl. I Nr. 81/1999 folgenden Monatsersten in Kraft.
+(2) § 1 Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 32/2002 tritt mit 1. Jänner 2002 in Kraft.
