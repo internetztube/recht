@@ -408,7 +408,7 @@ zu errichten, zu erwerben und zu betreiben oder sich an solchen Einrichtungen zu
 § 24. Die Mittel der Kranken- und Pensionsversicherung sind durch Beiträge der Versicherten, in der Pensionsversicherung auch durch einen Beitrag des Bundes aufzubringen.
 
 ## § 25
-<!-- {"label":"§ 25","id":"NOR40025686","since":"2002-01-01","amended_by":"BGBl. II Nr. 475/2001"} -->
+<!-- {"label":"§ 25","id":"NOR40037500","since":"2003-01-01","amended_by":"BGBl. II Nr. 279/2002"} -->
 
 **Beitragsgrundlage**
 § 25. (1) Für die Ermittlung der Beitragsgrundlage für Pflichtversicherte gemäß § 2 Abs. 1 sind, soweit im folgenden nichts anderes bestimmt wird, die im jeweiligen Kalenderjahr auf einen Kalendermonat der Erwerbstätigkeit im Durchschnitt entfallenden Einkünfte aus einer oder mehreren Erwerbstätigkeiten, die der Pflichtversicherung nach diesem Bundesgesetz, unbeschadet einer Ausnahme gemäß § 4 Abs. 1 Z 5 und 6, unterliegen, heranzuziehen; als Einkünfte gelten die Einkünfte im Sinne des Einkommensteuergesetzes 1988. Als Einkünfte aus einer die Pflichtversicherung begründenden Erwerbstätigkeit gelten auch die Einkünfte als Geschäftsführer und die Einkünfte des zu einem Geschäftsführer bestellten Gesellschafters der Gesellschaft mit beschränkter Haftung.
@@ -418,10 +418,10 @@ zu errichten, zu erwerben und zu betreiben oder sich an solchen Einrichtungen zu
 - 3. vermindert um die auf Veräußerungsgewinne nach den Vorschriften des EStG 1988 entfallenden Beträge im Durchschnitt der Monate der Erwerbstätigkeit; diese Minderung tritt jedoch nur dann ein, wenn der Versicherte es beantragt und nur soweit, als der auf derartige Gewinne entfallende Betrag dem Sachanlagevermögen eines Betriebes des Versicherten oder einer Gesellschaft mit beschränkter Haftung, an der der Versicherte mit mehr als 25% beteiligt ist, zugeführt worden ist; diese Minderung ist bei der Feststellung der Ausnahme von der Pflichtversicherung gemäß § 4 Abs. 1 Z 5 und 6 nicht zu berücksichtigen; ein Antrag auf Minderung ist binnen einem Jahr ab dem Zeitpunkt des Eintritts der Fälligkeit des ersten Teilbetrags (§ 35 Abs. 3) der endgültigen Beiträge für jenen Zeitraum, für den eine Verminderung um den Veräußerungsgewinn begehrt wird, zu stellen.
 (3) Hat der Pflichtversicherte Einkünfte aus mehreren die Pflichtversicherung nach diesem Bundesgesetz begründenden Erwerbstätigkeiten, so ist die Summe der Einkünfte aus diesen Erwerbstätigkeiten für die Ermittlung der Beitragsgrundlage heranzuziehen.
 (4) Die Beitragsgrundlage gemäß Abs. 2 beträgt für jeden Beitragsmonat
-- 1. für Pflichtversicherte gemäß § 2 Abs. 1 Z 1 bis 3 mindestens 1 045,63 €. Im Kalenderjahr des erstmaligen Eintritts einer Pflichtversicherung gemäß § 2 Abs. 1 Z 1 bis 3 und in den darauffolgenden zwei Kalenderjahren tritt an die Stelle des Betrages von 1 045,63 € der in Z 2 lit. a genannte Betrag;
+- 1. für Pflichtversicherte nach § 2 Abs. 1 Z 1 bis 3 in der Krankenversicherung mindestens 551,76 € und in der Pensionsversicherung mindestens 1 072,82 €. In der Krankenversicherung tritt in den ersten beiden Kalenderjahren einer Pflichtversicherung nach § 2 Abs. 1 Z 1 bis 3, sofern innerhalb der letzten 120 Kalendermonate vor Beginn dieser Pflichtversicherung keine solche in der Pensions- und/oder Krankenversicherung nach diesem Bundesgesetz bestanden hat, an die Stelle des Betrages von 551,76 € der in Z 2 lit. a genannte Betrag (Neuzugangsgrundlage in der Krankenversicherung). In der Pensionsversicherung tritt im Kalenderjahr des erstmaligen Eintritts einer Pflichtversicherung nach § 2 Abs. 1 Z 1 bis 3 und den darauf folgenden zwei Kalenderjahren an die Stelle des Betrages von 1 072,82 € der in Z 2 lit. a genannte Betrag. In der Krankenversicherung tritt im dritten Kalenderjahr des erstmaligen Eintrittes einer Pflichtversicherung nach § 2 Abs. 1 Z 1 bis 3 an die Stelle des Betrages von 551,76 € der in Z 2 lit. a genannte Betrag.
 - 2. für Pflichtversicherte gemäß § 2 Abs. 1 Z 4
   - a) sofern sie ausschließlich eine betriebliche Tätigkeit ausüben, mindestens 537,78 €;
-  - b) sofern sie sonstige Erwerbstätigkeiten ausüben oder Leistungen im Sinne des § 4 Abs. 1 Z 6 lit. b beziehen, mindestens 301,54 €;
+  - b) sofern sie sonstige Erwerbstätigkeiten ausüben oder Leistungen im Sinne des § 4 Abs. 1 Z 6 lit. b beziehen, mindestens 309,38 €;
 - 3. für Pflichtversicherte gemäß § 3 Abs. 1 Z 2 mindestens 537,78 €.
 Besteht für einen Beitragsmonat eine Pflichtversicherung gemäß § 2 Abs. 1 Z 1 bis 3 und § 2 Abs. 1 Z 4, gilt die Mindestbeitragsgrundlage eines Pflichtversicherten gemäß § 2 Abs. 1 Z 1 bis 3. An die Stelle der Beträge gemäß Z 1 und Z 2 lit. b treten ab 1. Jänner eines jeden Jahres die unter Bedachtnahme auf § 51 mit der jeweiligen Aufwertungszahl (§ 47) vervielfachten Beträge.
 (5) Die Beitragsgrundlage darf die Höchstbeitragsgrundlage nicht überschreiten. Höchstbeitragsgrundlage für den Beitragsmonat ist der gemäß § 48 jeweils festgesetzte Betrag.
@@ -432,7 +432,7 @@ Besteht für einen Beitragsmonat eine Pflichtversicherung gemäß § 2 Abs. 1 Z 
 (10) Als Beitragsmonat gilt jeweils der Kalendermonat, für den Beiträge zu entrichten sind.
 
 ## § 25a
-<!-- {"label":"§ 25a","id":"NOR40035446","since":"2002-01-01","amended_by":"BGBl. I Nr. 141/2002"} -->
+<!-- {"label":"§ 25a","id":"NOR40035447","since":"2003-01-01","amended_by":"BGBl. I Nr. 141/2002"} -->
 
 **Vorläufige Beitragsgrundlage**
 § 25a. (1) Die vorläufige monatliche Beitragsgrundlage ist
@@ -656,7 +656,7 @@ des jeweiligen Beitrages (Zusatzbeitrages) des Pflichtversicherten. Hiebei sind 
 § 42. Die Bestimmungen über Eintreibung und Sicherung, Verjährung und Rückforderung von Beiträgen gelten entsprechend für Verzugszinsen und Verwaltungskostenersätze.
 
 ## § 43
-<!-- {"label":"§ 43","id":"NOR40022464","since":"2001-08-01","amended_by":"BGBl. I Nr. 100/2001"} -->
+<!-- {"label":"§ 43","id":"NOR40022465","since":"2003-01-01","amended_by":"BGBl. I Nr. 100/2001"} -->
 
 **Verwendung der Mittel**
 § 43. (1) Die Mittel der Versicherung dürfen nur für die gesetzlich vorgeschriebenen oder zulässigen Zwecke verwendet werden. Zu den zulässigen Zwecken gehören im Rahmen der Zuständigkeit des Versicherungsträgers auch die Aufklärung, Information und sonstige Formen der Öffentlichkeitsarbeit sowie die Mitgliedschaft zu gemeinnützigen Einrichtungen, die der Forschung nach den wirksamsten Methoden und Mitteln zur Erfüllung der Aufgaben der Sozialversicherung dienen.
@@ -1372,7 +1372,7 @@ gemäß BGBl. II Nr. 450/2009 für 2010: 7,17 €)
 (3) Der Versicherungsträger als Krankenversicherungsträger kann die im Abs. 1 bezeichneten Maßnahmen auch dadurch treffen, daß er sich an Einrichtungen der Gesundheitsfürsorge, die den gleichen Zwecken dienen, beteiligt. Abs. 2 ist anzuwenden.
 
 ## § 100
-<!-- {"label":"§ 100","id":"NOR40025690","since":"2002-01-01","amended_by":"BGBl. II Nr. 475/2001"} -->
+<!-- {"label":"§ 100","id":"NOR40037503","since":"2003-01-01","amended_by":"BGBl. II Nr. 479/2002"} -->
 
 **Maßnahmen zur Festigung der Gesundheit**
 § 100. (1) Der Versicherungsträger als Krankenversicherungsträger kann unter Berücksichtigung des Fortschrittes der medizinischen Wissenschaft sowie unter Bedachtnahme auf seine finanzielle Leistungsfähigkeit Maßnahmen zur Festigung der Gesundheit gewähren.
@@ -1758,7 +1758,7 @@ hatte, es sei denn, daß der Anspruch gemäß lit. a oder b wegen Verbüßung ei
 - 9. Zeiten einer Untersuchungshaft, wenn das strafgerichtliche Verfahren gemäß § 90 oder § 109 der Strafprozeßordnung eingestellt worden ist oder mit einem Freispruch geendet hat, sowie Zeiten einer Strafhaft, wenn das wiederaufgenommene strafgerichtliche Verfahren eingestellt worden ist oder mit einem Freispruch geendet hat.
 
 ## § 122
-<!-- {"label":"§ 122","id":"NOR40022394","since":"2002-01-01","amended_by":"BGBl. I Nr. 67/2001"} -->
+<!-- {"label":"§ 122","id":"NOR40021938","since":"2003-01-01","amended_by":"BGBl. I Nr. 67/2001"} -->
 
 **Bemessungsgrundlage**
 § 122. (1) Bemessungsgrundlage für die Leistungen aus der Pensionsversicherung ist die Summe der 180 höchsten monatlichen Gesamtbeitragsgrundlagen (§ 127) aus dem Zeitraum vom erstmaligen Eintritt in die Versicherung bis zum Ende des letzten vor dem Stichtag oder dem Bemessungszeitpunkt gemäß § 143 liegenden Kalenderjahres, geteilt durch 210. Liegen weniger als 180 Beitragsmonate vor, so ist die Bemessungsgrundlage die Summe der monatlichen Gesamtbeitragsgrundlagen aus den vorhandenen Beitragsmonaten, geteilt durch die um ein Sechstel erhöhte Zahl dieser Beitragsmonate. Die Bemessungsgrundlage ist auf Cent aufzurunden.
@@ -1931,7 +1931,7 @@ für die weitere Dauer der Arbeitslosigkeit. Bei der Feststellung der Voraussetz
 (5) Ein Antrag auf vorzeitige Alterspension bei Arbeitslosigkeit gemäß Abs. 1 ist nicht zulässig, wenn bereits ein bescheidmäßig zuerkannter Anspruch auf eine Pension aus einer gesetzlichen Pensionsversicherung mit Ausnahme von Pensionen aus dem Versicherungsfall des Todes besteht. Dies gilt nicht für einen Anspruch auf Gleitpension gemäß § 131b Abs. 1 Z 1 lit. b.
 
 ## § 131b
-<!-- {"label":"§ 131b","id":"NOR40025692","since":"2002-01-01","amended_by":"BGBl. II Nr. 475/2001"} -->
+<!-- {"label":"§ 131b","id":"NOR40037505","since":"2003-01-01"} -->
 
 **Gleitpension**
 § 131b. (1) Anspruch auf Gleitpension hat der Versicherte nach Vollendung des 738. Lebensmonates, die Versicherte nach Vollendung des 678. Lebensmonates, wenn
@@ -2274,7 +2274,7 @@ Anm. 2: für 2002: 152,18 €
 für 2003: 156,14 €)
 
 ## § 150
-<!-- {"label":"§ 150","id":"NOR40022026","since":"2002-01-01","amended_by":"BGBl. I Nr. 67/2001"} -->
+<!-- {"label":"§ 150","id":"NOR40038779","since":"2003-01-01","amended_by":"BGBl. I Nr. 8/2003"} -->
 
 **Richtsätze**
 § 150. (1) Der Richtsatz beträgt unbeschadet des Abs. 2
@@ -2391,7 +2391,7 @@ gleichviel ob und in welcher Höhe die Unterhaltsleistung tatsächlich erbracht 
 (2) Als Angehöriger gilt jeweils auch eine Person aus dem Kreis der Eltern, Wahl-, Stief- und Pflegeeltern, der Kinder, Wahl-, Stief- und Pflegekinder, der Enkel oder der Geschwister des (der) Versicherten, die seit mindestens zehn Monaten mit ihm (ihr) in Hausgemeinschaft lebt und ihm (ihr) seit dieser Zeit unentgeltlich den Haushalt führt, wenn ein im gemeinsamen Haushalt lebender arbeitsfähiger Ehegatte nicht vorhanden ist. Angehöriger aus diesem Grund kann nur eine einzige Person sein.
 
 ## § 160
-<!-- {"label":"§ 160","id":"NOR40025697","since":"2002-01-01","amended_by":"BGBl. II Nr. 475/2001"} -->
+<!-- {"label":"§ 160","id":"NOR40037524","since":"2003-01-01","amended_by":"BGBl. II Nr. 479/2002"} -->
 
 **Medizinische Maßnahmen**
 § 160. (1) Die medizinischen Maßnahmen der Rehabilitation umfassen:
@@ -2472,7 +2472,7 @@ In den Fällen der Z 1 bis 3 sowie im Zusammenhang mit der körpergerechten Anpa
 § 168. Der Versicherungsträger hat die von ihm jeweils zu treffenden Maßnahmen der Rehabilitation mit den in Frage kommenden Versicherungsträgern und Einrichtungen zu koordinieren und aufeinander abzustimmen. § 307c des Allgemeinen Sozialversicherungsgesetzes gilt entsprechend.
 
 ## § 169
-<!-- {"label":"§ 169","id":"NOR40025699","since":"2002-01-01","amended_by":"BGBl. II Nr. 475/2001"} -->
+<!-- {"label":"§ 169","id":"NOR40037525","since":"2003-01-01","amended_by":"BGBl. II Nr. 479/2002"} -->
 
 **Gesundheitsvorsorge des Versicherungsträgers**
 § 169. (1) Der Versicherungsträger kann unter Berücksichtigung des Fortschrittes der medizinischen Wissenschaft, unter Bedachtnahme auf seine finanzielle Leistungsfähigkeit und auf die Auslastung der zur Verfügung stehenden Einrichtungen Versicherten und Pensionisten geeignete Maßnahmen der Gesundheitsvorsorge gewähren.
