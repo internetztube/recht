@@ -13,7 +13,7 @@ language_status: "official"
 # Schulfestigkeit von Leiter- und Lehrerstellen an Berufsschulen
 
 ## § 1
-<!-- {"label":"§ 1","id":"LBG12001817","since":"1974-09-21"} -->
+<!-- {"label":"§ 1","id":"LBG40000032","since":"1999-11-27","amended_by":"LGBl. Nr. 62/1999"} -->
 
 Nachstehende Leiter- und Lehrerstellen an Berufsschulen werden als schulfest erklärt:
 | 1. | Eisenstadt |
@@ -28,7 +28,7 @@ Nachstehende Leiter- und Lehrerstellen an Berufsschulen werden als schulfest erk
 | bb) Lehrer | 25 Stellen |
 | 3. | Mattersburg |
 | a) | Leiter | 1 Stelle |
-| b) | Lehrer | 4 Stellen |
+| b) | Lehrer | 6 Stellen |
 | 4. | Oberwart |
 | a) | Leiter | 1 Stelle |
 | b) | Lehrer | 5 Stellen |
