@@ -35,11 +35,6 @@ language_status: "official"
 
 §. 23. Die Rechtsanwaltskammer besorgt ihre Geschäfte theils unmittelbar in Plenarversammlungen, theils mittelbar durch ihren Ausschuß. Sowohl der Kammer als dem Ausschusse obliegt die Wahrung der Ehre, des Ansehens und der Rechte wie auch die Ueberwachung der Pflichten des Rechtsanwaltsstandes.
 
-## § 29
-<!-- {"label":"§ 29","id":"NOR40012468","since":"1933-08-10"} -->
-
-§. 29. (Anm.: Aufgehoben durch Art. X, Z 9, BGBl. Nr. 346/1933)
-
 ## § 31
 <!-- {"label":"§ 31","id":"NOR40012470","since":"1919-02-13","amended_by":"StGBl. Nr. 95/1919"} -->
 
