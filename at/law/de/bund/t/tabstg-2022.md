@@ -32,13 +32,13 @@ language_status: "official"
 - 3. Rauchtabak (Feinschnitt für selbstgedrehte Zigaretten und anderer Rauchtabak).
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR12053448","since":"1995-01-01"} -->
+<!-- {"label":"§ 3","id":"NOR40034479","since":"2002-08-14","amended_by":"BGBl. I Nr. 132/2002"} -->
 
 § 3. (1) Zigarren und Zigarillos sind als solche zum Rauchen geeignete, mit einem Deckblatt oder mit einem Deckblatt und einem Umblatt umhüllte Tabakstränge
 - 1. ganz aus natürlichem Tabak oder
 - 2. mit einem Deckblatt aus natürlichem Tabak oder
-- 3. mit einem zigarrenfarbenen Deckblatt und einem Umblatt, beide aus homogenisiertem oder rekonstituiertem Tabak, wenn mindestens 60 Gewichtsprozent der Tabakteile länger und breiter als 1,75 mm sind und das Deckblatt schraubenförmig mit einem spitzen Winkel zur Längsachse des Tabakstrangs von mindestens 30 aufgelegt ist, oder
-- 4. mit einem zigarrenfarbenen Deckblatt aus homogenisiertem oder rekonstituiertem Tabak, wenn das Gewicht ohne Filter und ohne Mundstück im Zeitpunkt der Steuerschuldentstehung (Stückgewicht) 2,3 g oder mehr beträgt, mindestens 60 Gewichtsprozent der Tabakteile länger und breiter als 1,75 mm sind und der Umfang auf mindestens einem Drittel der Länge des umhüllten Tabakstrangs 34 mm oder mehr beträgt.
+- 3. gefüllt mit entripptem Mischtabak, mit einem zigarrenfarbenen Deckblatt und einem Umblatt, beide aus homogenisiertem oder rekonstituiertem Tabak, wobei das Deckblatt das Erzeugnis vollständig umhüllt, gegebenenfalls auch den Filter, nicht aber das Mundstück bei Zigarren mit Mundstück, wenn ihr Stückgewicht ohne Filter und ohne Mundstück 1,2 g oder mehr beträgt und das Deckblatt schraubenförmig mit einem spitzen Winkel zur Längsachse des Tabakstrangs von mindestens 30° aufgelegt ist, oder
+- 4. gefüllt mit entripptem Mischtabak, mit einem zigarrenfarbenen Deckblatt aus homogenisiertem oder rekonstituiertem Tabak, das das Erzeugnis vollständig umhüllt, gegebenenfalls auch den Filter, nicht aber das Mundstück bei Zigarren mit Mundstück, wenn ihr Stückgewicht ohne Filter und ohne Mundstück 2,3 g oder mehr und ihr Umfang auf mindestens einem Drittel ihrer Länge 34 mm oder mehr beträgt.
 (2) Zigaretten sind Tabakstränge,
 - 1. die sich unmittelbar zum Rauchen eignen und nicht Zigarren oder Zigarillos nach Abs. 1 sind oder
 - 2. die durch einen einfachen nicht industriellen Vorgang in eine Zigarettenpapierhülse geschoben werden oder
@@ -46,23 +46,27 @@ language_status: "official"
 (3) Rauchtabak sind
 - 1. geschnittener oder anders zerkleinerter, gesponnener oder in Platten gepreßter Tabak, der sich ohne weitere industrielle Bearbeitung zum Rauchen eignet, oder
 - 2. zum Rauchen geeignete und für den Einzelverkauf aufgemachte Tabakabfälle, die nicht Tabakwaren nach Abs. 1 oder 2 sind.
-(4) Rauchtabak ist Feinschnitt, wenn mehr als 25 Gewichtsprozent der Tabakteile weniger als 1 mm lang oder breit sind.
+(4) Rauchtabak ist Feinschnitt, wenn mehr als 25 Gewichtsprozent der Tabakteile weniger als 1 mm lang oder breit sind. Anderer Rauchtabak gilt als Feinschnitt, wenn er für die Herstellung selbstgedrehter Zigaretten bestimmt oder aufgemacht ist.
 (5) Als Zigarren oder Zigarillos gelten auch Erzeugnisse, die teilweise aus anderen Stoffen als Tabak bestehen, mit einem Deckblatt aus natürlichem, homogenisiertem oder rekonstituiertem Tabak oder mit einem Umblatt und einem Deckblatt aus homogenisiertem oder rekonstituiertem Tabak versehen sind und die sonstigen Voraussetzungen des Abs. 1 erfüllen.
 (6) Als Zigaretten oder Rauchtabak gelten auch Erzeugnisse, die ganz oder teilweise aus anderen Stoffen als Tabak bestehen und die sonstigen Voraussetzungen des Abs. 2 oder 3 erfüllen. Erzeugnisse, die keinen Tabak enthalten, gelten nicht als Tabakwaren, wenn sie ausschließlich medizinischen Zwecken dienen.
 
 ## § 4
-<!-- {"label":"§ 4","id":"NOR40014115","since":"2002-01-01","amended_by":"BGBl. I Nr. 142/2000"} -->
+<!-- {"label":"§ 4","id":"NOR40034480","since":"2002-08-14","amended_by":"BGBl. I Nr. 132/2002"} -->
 
 **Steuersätze**
 § 4. (1) Die Tabaksteuer beträgt:
-- 1. für Zigaretten,
-  - a) wenn die Tabaksteuerschuld nach dem 31. Mai 2000 und vor dem 1. Jänner 2001 entsteht, 255 S je 1 000 Stück und 42% des Kleinverkaufspreises (§ 5), mindestens aber 825 S je 1 000 Stück;
-  - b) wenn die Tabaksteuerschuld nach dem 31. Dezember 2000 entsteht, 263 S je 1 000 Stück und 42% des Kleinverkaufspreises (§ 5), mindestens aber 896 S je 1 000 Stück;
-  - c) wenn die Tabaksteuerschuld nach dem 31. Dezember 2001 entsteht, 19,11 Euro je 1 000 Stück und 42% des Kleinverkaufspreises (§ 5), mindestens aber 65 Euro je 1 000 Stück;
+- 1. für Zigaretten 42% des Kleinverkaufspreises (§ 5) und einen auf zwei Kommastellen aufgerundeten Betrag je 1 000 Stück in Höhe von 15% des Kleinverkaufspreises der Zigaretten der meistverkauften Preisklasse nach Abs. 3;
 - 2. für Zigarren und Zigarillos 13% des Kleinverkaufspreises, mindestens aber 32,7 Euro je 1 000 Stück;
 - 3. für Feinschnitt 47% des Kleinverkaufspreises;
 - 4. für anderen Rauchtabak 34% des Kleinverkaufspreises.
 (2) Für Zigaretten wird der stückbezogene Steueranteil je begonnene 9 cm Länge, Filter und Mundstück nicht inbegriffen, des Tabakstrangs erhoben.
+(3) Der Bundesminister für Finanzen hat innerhalb von vier Monaten nach Ablauf eines jeden Kalenderjahres die meistverkaufte Preisklasse (Abs. 4) des abgelaufenen Kalenderjahres im Amtsblatt zur Wiener Zeitung kundzumachen. Diese Preisklasse ist jeweils den Berechnungen der Tabaksteuer für Zigaretten, für die die Tabaksteuerschuld im nächstfolgenden Kalenderjahr entsteht, zugrunde zu legen.
+(4) Der Bundesminister für Finanzen hat unter Bedachtnahme auf
+Artikel 2 der Richtlinie 92/79/ EWG des Rates vom 19. Oktober 1992 zur Annäherung der Verbrauchsteuern auf Zigaretten (ABl. EG Nr. L 316, S 8) durch Verordnung festzustellen, nach welchen Kriterien die meistverkaufte Preisklasse (Abs. 3) zu ermitteln ist.
+(5) Abweichend von Abs. 1 Z 1 beträgt die Tabaksteuer für Zigaretten,
+- a) wenn die Tabaksteuerschuld nach dem 31. Dezember 2001 und vor dem 17. August 2002 entsteht, 19,11 € je 1 000 Stück und 42% des Kleinverkaufspreises (§ 5), mindestens aber 65 € je 1 000 Stück;
+- b) wenn die Tabaksteuerschuld nach dem 16. August 2002 und vor dem 1. Jänner 2004 entsteht, 21,38 € je 1 000 Stück und 42% des Kleinverkaufspreises (§ 5) mindestens aber 75 € je 1 000 Stück.
+(6) Liegt die Tabaksteuerbelastung je 1 000 Stück Zigaretten einer Preisklasse unter 90% der gesamten Tabaksteuerbelastung der Zigaretten der meistverkauften Preisklasse, so beträgt die Tabaksteuer für diese Preisklasse 90% der gesamten Tabaksteuerbelastung der Zigaretten der meistverkauften Preisklasse, abgerundet auf volle Beträge. Abs. 3 letzter Satz ist anzuwenden.
 
 ## § 5
 <!-- {"label":"§ 5","id":"NOR40014116","since":"2001-01-01","amended_by":"BGBl. I Nr. 142/2000"} -->
