@@ -180,11 +180,11 @@ Verwenden personenbezogener Daten
 (3) Im übrigen sind die Daten (Abs. 1) zu löschen, sobald sie für Zwecke der Grenzkontrolle nicht mehr benötigt werden.
 
 ## § 16
-<!-- {"label":"§ 16","id":"NOR12065628","since":"1996-09-01"} -->
+<!-- {"label":"§ 16","id":"NOR40021145","since":"2002-01-01","amended_by":"BGBl. I Nr. 98/2001"} -->
 
-5. ABSCHNITT
-Straf-, Übergangs- und Schlußbestimmungen
-Strafbestimmungen
+**5. ABSCHNITT**
+**Straf-, Übergangs- und Schlußbestimmungen**
+**Strafbestimmungen**
 § 16. (1) Wer
 - 1. eine der in § 5 vorgesehenen Tafeln unbefugt entfernt, verhüllt oder verändert oder
 - 2. den Grenzübertritt entgegen der Vorschrift des § 10 vornimmt oder
@@ -192,7 +192,7 @@ Strafbestimmungen
 - 4. einen der Grenzkontrolle unterliegenden Grenzübertritt vornehmen will oder vorgenommen hat und die für den Grenzübertritt vorgesehenen Verkehrswege nicht einhält oder
 - 5. sich trotz Abmahnung weigert, darüber Auskunft zu erteilen, ob er einen Grenzübertritt vorgenommen hat oder vornehmen will oder diese Auskunft wahrheitswidrig erteilt oder
 - 6. eine gemäß § 11 Abs. 2 Z 3 getroffene Anordnung trotz Abmahnung mißachtet und hierdurch eine Störung der Grenzkontrolle oder eine Verspätung eines nach Fahrplan verkehrenden Verkehrsmittels verschuldet,
-begeht, sofern die Tat nicht den Tatbestand einer in die Zuständigkeit der Gerichte fallenden strafbaren Handlung bildet oder nach einer anderen Rechtsvorschrift mit einer strengeren oder gleich strengen Strafe bedroht ist, eine Verwaltungsübertretung und ist von der Bezirksverwaltungsbehörde, im örtlichen Wirkungsbereich einer Bundespolizeibehörde von dieser, mit Geldstrafe bis zu 30 000 S oder mit Freiheitsstrafe bis zu sechs Wochen zu bestrafen. Der Versuch ist außer in den Fällen der Z 5 und 6 strafbar.
+begeht, sofern die Tat nicht den Tatbestand einer in die Zuständigkeit der Gerichte fallenden strafbaren Handlung bildet oder nach einer anderen Rechtsvorschrift mit einer strengeren oder gleich strengen Strafe bedroht ist, eine Verwaltungsübertretung und ist von der Bezirksverwaltungsbehörde, im örtlichen Wirkungsbereich einer Bundespolizeibehörde von dieser, mit Geldstrafe bis zu 2 180 Euro oder mit Freiheitsstrafe bis zu sechs Wochen zu bestrafen. Der Versuch ist außer in den Fällen der Z 5 und 6 strafbar.
 (2) Abs. 1 Z 5 gilt nicht, wenn der Auskunftspflichtige deswegen die Auskunft verweigert oder wahrheitswidrig erteilt, weil er sich sonst selbst einer strafbaren Handlung beschuldigen würde.
 
 ## § 17
