@@ -31,7 +31,7 @@ language_status: "official"
 § 3. Diese Verordnung tritt am 1. Juli 1984 in Kraft.
 
 ## Anl. 1
-<!-- {"label":"Anl. 1","id":"NOR40003882","since":"2000-02-09","amended_by":"BGBl. II Nr. 41/2000"} -->
+<!-- {"label":"Anl. 1","id":"NOR40007481","since":"2000-05-04","amended_by":"BGBl. II Nr. 125/2000"} -->
 
 Anlage
 Ausnahmen von der Wochenend- und Feiertagsruhe (Ausnahmekatalog)
@@ -585,8 +585,8 @@ Erteilung des Fahrunterrichtes an Samstagen bis 16 Uhr.
   - b) bei Doppelfeiertagen ist die ausschließliche Belieferung von Tankstellen am ersten Feiertag zulässig;
   - c) erteilt der Landeshauptmann für Sonderfälle eine Ausnahmebewilligung nach den einschlägigen Bestimmungen der Straßenverkehrsordnung, so ist in diesen Sonderfällen die Beschäftigung von Arbeitnehmern im erforderlichen zeitlichen Ausmaß, längstens jedoch bis 22 Uhr zulässig.
 XII. Fernmeldewesen, Nachrichtenmedien, Datenverarbeitung und Informationstechnik
-- 1. Herstellung und Vertrieb von Tageszeitungen und Montagfrühblättern
-Sämtliche Tätigkeiten, die zur Herstellung und zum Vertrieb von Tageszeitungen und Montagfrühblättern unbedingt notwendig sind, soweit diese nicht außerhalb der Wochenend- und Feiertagsruhe durchgeführt werden können.
+- 1. Herstellung und Vertrieb von Tageszeitungen, tagesaktuellen Sonntagszeitungen und Montagfrühblättern:
+Sämtliche Tätigkeiten, die zur Herstellung und zum Vertrieb von Tageszeitungen, tagesaktuellen Sonntagszeitungen und Montagfrühblättern unbedingt notwendig sind, soweit diese nicht außerhalb der Wochenend- und Feiertagsruhe durchgeführt werden können.
 - 2. Fernmeldewesen, Nachrichtenagenturen, Zeitungs- und Zeitschriftenredaktionen
 Tätigkeiten zur Aufbringung, Verarbeitung und zum Vertrieb von Nachrichten einschließlich der zur Aufrechterhaltung des Betriebes unbedingt erforderlichen Tätigkeiten.
 - 3. Rundfunkwesen
