@@ -23,6 +23,48 @@ language_status: "official"
 **Arten der öffentlichen Apotheken.**
 Die für den allgemeinen Verkehr bestimmten Apotheken (öffentliche Apotheken) sind entweder konzessionierte oder Realapotheken.
 
+## § 2
+<!-- {"label":"§ 2","id":"NOR12128908","since":"1994-01-01","amended_by":"BGBl. Nr. 96/1993"} -->
+
+**Verbot der Kumulierung.**
+§ 2. (1) Von der Erteilung der Konzession zum Betrieb einer öffentlichen Apotheke im Sinne dieses Bundesgesetzes ist ausgeschlossen, wer bereits Inhaber einer Konzession zum Betrieb einer Apotheke im Sinne dieses Bundesgesetzes oder einer Berechtigung zum Betrieb einer Apotheke in einer anderen Vertragspartei des Abkommens über den Europäischen Wirtschaftsraum (EWR-Abkommen) ist.
+(2) Inhaber einer Konzession zum Betrieb einer Apotheke im Sinne dieses Bundesgesetzes oder einer Berechtigung zum Betrieb einer Apotheke in einer anderen Vertragspartei des EWR-Abkommens, Pächter oder Leiter solcher Apotheken dürfen keine andere öffentliche Apotheke im Sinne dieses Bundesgesetzes pachten oder leiten.
+
+## § 3
+<!-- {"label":"§ 3","id":"NOR12128909","since":"1994-01-01","amended_by":"BGBl. Nr. 96/1993"} -->
+
+§ 3.
+Persönliche Eignung
+(1) Zur Erlangung der Berechtigung zum selbständigen Betrieb einer öffentlichen Apotheke im Sinne dieses Bundesgesetzes ist erforderlich:
+- 1. die österreichische Staatsbürgerschaft oder die Staatsbürgerschaft einer anderen Vertragspartei des EWR-Abkommens, sofern Abs. 4 nichts anderes bestimmt.
+- 2. die Vertretungsberechtigung, die durch das österreichische staatliche Apothekerdiplom im Sinne des § 3a oder ein anderes Diplom, Prüfungszeugnis oder sonstigen Befähigungsnachweis im Sinne der im Anhang VII des EWR-Abkommens enthaltenen Richtlinie 85/433/EWG des Rates, geändert durch die Richtlinien 85/584/EWG und 90/658/EWG des Rates, nachgewiesen wird,
+- 3. die Leitungsberechtigung auf Grund einer nach Erfüllung des Erfordernisses gemäß Z 2 zurückgelegten fachlichen Tätigkeit der in Abs. 2 bezeichneten Art und Dauer,
+- 4. die volle Geschäftsfähigkeit,
+- 5. die Verläßlichkeit mit Beziehung auf den Betrieb einer Apotheke,
+- 6. die körperliche und gesundheitliche Eignung, die durch ein amtsärztliches Zeugnis nachzuweisen ist und
+- 7. ausgezeichnete Kenntnisse der deutschen Sprache.
+(2) Fachliche Tätigkeit im Sinne des Abs. 1 Z 3 ist eine fünfjährige pharmazeutische Tätigkeit in einer öffentlichen Apotheke oder Anstaltsapotheke in einer Vertragspartei des EWR-Abkommens.
+(3) Der Berechnung der Dauer der fachlichen Tätigkeit im Sinne des Abs. 1 Z 3 ist eine im Volldienst tatsächlich zurückgelegte Dienstverwendung zu Grunde zu legen. Im Teildienst zurückgelegte Zeiten sind nur mit ihrem verhältnismäßigen Anteil anzurechnen.
+(4) Dem Antragsteller, der nicht österreichischer Staatsbürger, sondern Staatsbürger einer anderen Vertragspartei des EWR-Abkommens ist, ist die Berechtigung nur zu erteilen, wenn sie für eine Apotheke beantragt wird, die seit mindestens drei Jahren betrieben wird.
+(5) Als Nachweis gemäß Abs. 1 Z 2 gilt für Personen im Sinne des § 3a Abs. 3 auch der Nachweis der Ausbildung im Sinne des § 3a Abs. 3.
+(6) Von der Erlangung der Berechtigung zum selbständigen Betrieb einer öffentlichen Apotheke im Sinne dieses Bundesgesetzes ist ausgeschlossen, wer länger als drei Jahre in keiner öffentlichen Apotheke oder Anstaltsapotheke tätig war und nicht seit wenigstens sechs Monaten eine solche Tätigkeit wieder ausübt.
+(7) Von der Erlangung der Berechtigung zum Betrieb einer neu zu errichtenden öffentlichen Apotheke ist ausgeschlossen, wer im Besitz einer konzessionierten Apotheke ist oder war, wenn nach Zurücklegung der Konzession nicht fünf Jahre vergangen sind. Dies gilt nicht, wenn ein Konzessionsinhaber, weil der Bedarf an seiner öffentlichen Apotheke nach behördlicher Feststellung nicht mehr gegeben ist, um die Konzession zum Betrieb einer neu zu errichtenden öffentlichen Apotheke oder um Bewilligung zur Verlegung der öffentlichen Apotheke an einen neuen Standort gemäß § 14 Abs. 2 ansucht.
+
+## § 3a
+<!-- {"label":"§ 3a","id":"NOR12128910","since":"1994-01-01","amended_by":"BGBl. Nr. 96/1993"} -->
+
+**Vertretungsberechtigung**
+§ 3a. (1) Magister der Pharmazie, welche eine Tätigkeit als vertretungsberechtigte Apotheker im Sinne der §§ 3 und 5 Abs. 1 in einer öffentlichen Apotheke oder Anstaltsapotheke antreten wollen, haben in einer öffentlichen Apotheke oder Anstaltsapotheke eine einjährige fachliche Ausbildung zu absolvieren und den Erfolg dieser Ausbildung durch die Prüfung für den Apothekerberuf zu erweisen.
+(2) Nach erfolgreichem Abschluß der Ausbildung gemäß Abs. 1 ist vom Bundesminister für Gesundheit, Sport und Konsumentenschutz das staatliche Apothekerdiplom zu verleihen.
+(3) Personen, die an einer Universität der Republik Österreich den akademischen Grad eines Magisters der Pharmazie oder einen gleichwertigen im Ausland erworbenen und in Österreich nostrifizierten akademischen Grad erworben haben und die Prüfung für den Apothekerberuf im Sinne des § 3 a Abs. 1 vor Inkrafttreten des EWR-Abkommens für Österreich abgelegt haben, ist das staatliche Apothekerdiplom nur dann zu verleihen, wenn sie glaubhaft machen, daß sie beabsichtigen, den Apothekerberuf außerhalb Österreichs in einer Vertragspartei des EWR-Abkommens auszuüben.
+
+## § 4
+<!-- {"label":"§ 4","id":"NOR12128911","since":"1994-01-01","amended_by":"BGBl. Nr. 96/1993"} -->
+
+**Leitung**
+§ 4. (1) Eine öffentliche Apotheke ist durch den Konzessionsinhaber, Pächter oder Leiter (§§ 17a und 17b) zu führen. Die Leitung ist persönlich auszuüben.
+(2) Der Pächter oder Leiter (§§ 17a und 17b) einer öffentlichen Apotheke muß denselben Bedingungen entsprechen, welche für die Erlangung der Berechtigung zum selbständigen Betrieb einer öffentlichen Apotheke vorgesehen sind.
+
 ## § 5
 <!-- {"label":"§ 5","id":"NOR12128912","since":"1985-01-01","amended_by":"BGBl. Nr. 502/1984"} -->
 
@@ -179,6 +221,13 @@ Auf öffentliche Apotheken, welche im Sinne der Vorschriften des § 15, zweiter,
 **Leitung und stellvertretende Leitung**
 § 17a. Eine öffentliche Apotheke, die nicht vom Konzessionsinhaber oder vom Pächter geleitet wird, ist durch einen verantwortlichen Leiter zu führen. Dieser bedarf der behördlichen Genehmigung. Die Genehmigung darf nur erteilt werden, wenn der Konzessionsinhaber oder der Pächter verhindert ist, die Apotheke selbst zu leiten.
 
+## § 17b
+<!-- {"label":"§ 17b","id":"NOR12128927","since":"1994-01-01","amended_by":"BGBl. Nr. 96/1993"} -->
+
+§ 17b. (1) Ist der Konzessionsinhaber, der Pächter oder der verantwortliche Leiter vorübergehend verhindert, den Betrieb der Apotheke selbst zu führen, so hat er einen geeigneten Stellvertreter zu bestellen und gleichzeitig der Behörde namhaft zu machen. Wenn der Konzessionsinhaber, der Pächter oder der verantwortliche Leiter durch mehr als sechs Wochen ununterbrochen an der Führung des Betriebes der Apotheke verhindert ist, so hat er die behördliche Genehmigung des Stellvertreters zu erwirken. Die Behörde hat die Genehmigung zu erteilen, wenn der Stellvertreter den Erfordernissen des § 3 Abs. 1 entspricht.
+(2) Bei vorübergehender Verhinderung des Konzessionsinhabers, des Pächters oder des verantwortlichen Leiters können auch Personen als Stellvertreter mit der Führung des Betriebes für eine nicht länger als sechs Wochen währende Zeit betraut werden, die den Erfordernissen des § 3 Abs. 1 Z 2 bis 7 entsprechen, deren fachliche Tätigkeit jedoch noch nicht fünf Jahre gedauert hat.
+(3) Wenn eine Bestellung nach Abs. 1 unterblieben ist, so hat die Behörde die Leitung bis zur Behebung des vorbezeichneten Mangels für Rechnung des Inhabers der Apotheke von Amts wegen einem Stellvertreter zu übertragen. Dessen Entlohnung ist von der Behörde nach Anhören der Österreichischen Apothekerkammer festzusetzen. Ist die Bestellung eines Stellvertreters nicht möglich, so hat die Behörde die Schließung der Apotheke bis zur Behebung des Mangels anzuordnen. Gegen einen solchen Bescheid ist kein ordentliches Rechtsmittel zulässig.
+
 ## § 18
 <!-- {"label":"§ 18","id":"NOR12128928","since":"1985-01-01","amended_by":"BGBl. Nr. 502/1984"} -->
 
@@ -207,6 +256,13 @@ Die Zurücknahme der Konzession zum Betriebe einer öffentlichen Apotheke kann e
 § 19a. (1) Eine öffentliche Apotheke, die ohne Konzession betrieben wird, ist von der Behörde unverzüglich zu schließen. Gegen einen solchen Bescheid ist kein ordentliches Rechtsmittel zulässig.
 (2) Falls die Aufrechterhaltung des Betriebes einer solchen Apotheke mit Rücksicht auf den Bedarf der Bevölkerung erforderlich ist, so kann die Behörde den Inhaber dieser Apotheke oder auf dessen Rechnung einen verantwortlichen Leiter mit der Fortführung des Betriebes für einen angemessenen Zeitraum betrauen. Die Entlohnung des Leiters ist von der Behörde nach Anhören der Österreichischen Apothekerkammer festzusetzen.
 
+## § 20
+<!-- {"label":"§ 20","id":"NOR12128931","since":"1994-01-01","amended_by":"BGBl. Nr. 96/1993"} -->
+
+**Entfernung des verantwortlichen Leiters oder Stellvertreters.**
+§ 20. (1) Auf die Entfernung des Pächters, des verantwortlichen Leiters oder eines Stellvertreters von der Führung des Betriebes einer Apotheke sind § 18 Abs. 1 und § 19 Abs. 2 Z 1 sinngemäß anzuwenden.
+(2) Der Pächter, verantwortliche Leiter oder Stellvertreter ist von der Führung des Betriebes der Apotheke auch dann zu entfernen, wenn seine Bestellung entgegen § 4 Abs. 2 erfolgte oder wenn er späterhin mit dem Betrieb einer anderen öffentlichen Apotheke für eigene Rechnung beginnt, ohne von der Leitung der ersten Apotheke zurückzutreten.
+
 ## § 20a
 <!-- {"label":"§ 20a","id":"NOR12128932","since":"1985-01-01","amended_by":"BGBl. Nr. 502/1984"} -->
 
@@ -225,6 +281,16 @@ Die Realeigenschaft der zu Recht bestehenden radizierten und verkäuflichen Apot
 Neue Realapotheken dürfen nicht gegründet werden.
 Der Partei obliegt es, die zur Anerkennung der Realeigenschaft einer Apotheke erforderlichen Nachweise selbst beizubringen.
 (4) Für öffentliche Apotheken, deren Betrieb auf einem Realrecht beruht, ist ein Standort in sinngemäßer Anwendung des § 9 Abs. 2 erster Satz festzulegen.
+
+## § 22
+<!-- {"label":"§ 22","id":"NOR12128934","since":"1994-01-01"} -->
+
+**Betrieb der Realapotheken.**
+§ 22. (1) Der Besitzer einer Realapotheke, der diese selbst leiten will, bedarf einer Genehmigung der Behörde. Er hat in seiner Person die Voraussetzungen für den selbständigen Betrieb einer Apotheke nach § 3 zu erfüllen.
+(2) Der Besitzer einer Realapotheke ist von der Leitung der Apotheke ausgeschlossen, wenn er gleichzeitig eine andere Apotheke leitet (§ 2).
+(3) Wenn der Besitzer einer Realapotheke diese nicht selbst leitet, so ist sie gemäß § 17 zu verpachten.
+(4) Ist der Besitzer der Realapotheke eine Gebietskörperschaft oder eine andere Körperschaft öffentlichen Rechtes, so ist ein verantwortlicher Leiter zu bestellen oder die Apotheke zu verpachten.
+(5) Auf Realapotheken sind die §§ 17b, 18, 19 Abs. 2, 19a, 20 und 20a sinngemäß anzuwenden.
 
 ## § 23
 <!-- {"label":"§ 23","id":"NOR12128935","since":"1985-01-01"} -->
@@ -333,6 +399,12 @@ Die Bestimmungen des § 7, erster und zweiter Absatz, finden auf tierärztliche 
 **Verantwortlicher Leiter.**
 Der Betrieb einer Anstaltsapotheke darf nur durch einen verantwortlichen Leiter ausgeübt werden, dessen Bestellung der behördlichen Genehmigung unterliegt.
 Die Verpachtung einer Anstaltsapotheke ist unzulässig.
+
+## § 38
+<!-- {"label":"§ 38","id":"NOR12128950","since":"1994-01-01","amended_by":"BGBl. Nr. 96/1993"} -->
+
+**Sonstige Vorschriften**
+§ 38. Für Anstaltsapotheken gelten § 2 Abs. 2, §§ 4 bis 7, § 9 Abs. 2, § 10 Abs. 2 Z 3, § 14 Abs. 1, § 17b Abs. 1 und 2, § 20 und § 20a sinngemäß.
 
 ## § 39
 <!-- {"label":"§ 39","id":"NOR12128951","since":"1907-01-10"} -->
