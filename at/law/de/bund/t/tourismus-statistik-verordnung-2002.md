@@ -77,28 +77,27 @@ Die Betriebsgruppe gemäß Klassifizierungsrichtlinien des Fachverbandes Hotelle
 - 2. bei Campingplätzen das verantwortliche Aufsichtsorgan, in Ermangelung eines solchen der Inhaber.
 
 ## § 6
-<!-- {"label":"§ 6","id":"NOR40038079","since":"2003-01-01"} -->
+<!-- {"label":"§ 6","id":"NOR40060611","since":"2005-01-01","amended_by":"BGBl. II Nr. 502/2004"} -->
 
-Durchführung der Erhebung der Ankünfte und Übernachtungen der
-Gäste
+**Durchführung der Erhebung der Ankünfte und Übernachtungen der Gäste**
 § 6. (1) Die Gemeinden gemäß § 2 Abs. 1 Z 7 haben die in § 4 Abs.1 angeführten Daten zu erheben. Zu diesem Zweck haben die Auskunftspflichtigen der Erhebungsgemeinde zu übermitteln:
-- 1. unverzüglich, spätestens jedoch innerhalb von 48 Stunden nach der Ankunft und nach der Abreise des jeweiligen Gastes die Meldedaten (§ 10 Meldegesetz 1991) "Ankunft" und "Abreise" jeweils verknüpft mit den Meldedaten des Gastes "Vornamen", "Geburtsjahr" und "Herkunftsland" oder
-- 2. bis zum 5. eines jeden Kalendermonats den an Hand der in Z 1 angeführten Meldedaten "Ankunft", "Abreise" und "Herkunftsland" des jeweiligen Gastes vollständig ausgefüllten und unterfertigten Betriebsbogen gemäß Abs. 3 über das vorangegangene Kalendermonat.
+- 1. unverzüglich, spätestens jedoch innerhalb von 48 Stunden nach der Ankunft und nach der Abreise des jeweiligen Gastes die Meldedaten (§ 10 Meldegesetz 1991) “Ankunft” und “Abreise” jeweils verknüpft mit den Meldedaten des Gastes “Vornamen”, “Geburtsjahr” und “Herkunftsland” oder
+- 2. bis zum 5. eines jeden Kalendermonats den an Hand der in Z 1 angeführten Meldedaten “Ankunft”, “Abreise” und “Herkunftsland” des jeweiligen Gastes vollständig ausgefüllten und unterfertigten Betriebsbogen gemäß Abs. 3 über das vorangegangene Kalendermonat.
 (2) Die Bundesanstalt Statistik Österreich hat nach Anhörung der jeweiligen Erhebungsgemeinde unter Berücksichtigung deren technischen Gegebenheiten festzulegen, welche Art der Datenübermittlung gemäß Abs. 1 in der Gemeinde zur Anwendung kommt.
-(3) Die Bundesanstalt Statistik Österreich hat für die Datenübermittlung gemäß Abs. 1 Z 2 ein Erhebungsformular ("Betriebsbogen") mit folgenden Datenfeldern aufzulegen:
+(3) Die Bundesanstalt Statistik Österreich hat für die Datenübermittlung gemäß Abs. 1 Z 2 ein Erhebungsformular (“Betriebsbogen”) mit folgenden Datenfeldern aufzulegen:
 - 1. Bezeichnung und Anschrift des Beherbergungsbetriebs;
 - 2. Kalendermonat und Jahr der Erhebung;
 - 3. Art des Beherbergungsbetriebs;
 - 4. Zahl der Ankünfte und Übernachtungen gegliedert nach Herkunftsländern der Gäste.
-(4) Die Bundesanstalt Statistik Österreich hat für die Übermittlung der Gemeindeergebnisse ein Erhebungsformular ("Gemeindebogen") mit folgenden Datenfeldern aufzulegen:
+(4) Die Bundesanstalt Statistik Österreich hat für die Übermittlung der Gemeindeergebnisse ein Erhebungsformular (“Gemeindebogen”) mit folgenden Datenfeldern aufzulegen:
 - 1. Bezeichnung der Erhebungsgemeinde, Gemeindekennziffer, politischer Bezirk;
 - 2. Kalendermonat und Jahr, auf das sich die Erhebung bezieht;
 - 3. Gesamtzahl der Ankünfte und Übernachtungen gegliedert nach der Art der Beherbergungsbetriebe und Herkunftsländer der Gäste.
 (5) Die jeweilige Erhebungsgemeinde hat:
 - 1. die Einhaltung der Auskunftspflicht gemäß Abs. 1 zu überwachen;
 - 2. die Angaben der Beherbergungsbetriebe auf Vollständigkeit und Richtigkeit zu überprüfen;
-- 3. an Hand der von den Beherbergungsbetrieben gemäß Abs. 2 übermittelten Daten den "Gemeindebogen" auszufüllen und bis spätestens den 15. des dem Berichtsmonat folgenden Monats der Bundesanstalt Statistik Österreich zu übermitteln, wobei eine Kopie des Gemeindebogens bei der Erhebungsgemeinde verbleibt und eine an das Amt der Landesregierung zu übermitteln ist;
-- 4. die Betriebsbogen bis zum 31. Oktober des folgenden Kalenderjahres aufzubewahren und auf Aufforderung der Bundesanstalt Statistik Österreich jederzeit zu übermitteln.
+- 3. an Hand der von den Beherbergungsbetrieben gemäß Abs. 2 übermittelten Daten den “Gemeindebogen” auszufüllen und bis spätestens den 15. des dem Berichtsmonat folgenden Monats der Bundesanstalt Statistik Österreich zu übermitteln, wobei eine Kopie des Gemeindebogens bei der Erhebungsgemeinde verbleibt und eine an das Amt der Landesregierung zu übermitteln ist;
+- 4. die gemäß § 6 Abs. 1 Z 1 erhobenen Daten („Gästeblatt“) sowie die Betriebsbogen bis zum 31. Oktober des folgenden Kalenderjahres aufzubewahren und für allfällige Datenkorrektur- und Datenabgleichzwecke auf Aufforderung der Bundesanstalt Statistik Österreich jederzeit zu übermitteln.
 
 ## § 7
 <!-- {"label":"§ 7","id":"NOR40038080","since":"2003-01-01"} -->
@@ -131,13 +130,13 @@ politischer Bezirk;
 (3) Die Bundesanstalt Statistik Österreich hat die Gemeindebogen und Gemeindebestandsbogen den Erhebungsgemeinden auch auf elektronischem Wege unentgeltlich zur Verfügung zu stellen.
 
 ## § 9
-<!-- {"label":"§ 9","id":"NOR40047935","since":"2004-01-01","amended_by":"BGBl. II Nr. 564/2003"} -->
+<!-- {"label":"§ 9","id":"NOR40060612","since":"2005-01-01","amended_by":"BGBl. II Nr. 502/2004"} -->
 
-Aufwand- und Kostenersatz
+**Aufwand- und Kostenersatz**
 § 9. (1) Die Bundesanstalt Statistik Österreich hat den Erhebungsgemeinden die bei der Mitwirkung an den Erhebungen entstandenen Kosten wie folgt abzufinden:
 - 1. monatlich mit einem Pauschalbetrag für die Mitwirkung bei den Erhebungen gemäß § 4 Abs. 1, der sich aus dem Grundbetrag in der Höhe von 3,58 Euro zuzüglich 0,42 Euro für jeden Beherbergungsbetrieb gemäß § 2 Abs. 1 Z 4 lit. a und b und 0,12 Euro für jeden Beherbergungsbetrieb gemäß § 2 Abs. 1 Z 4 lit. c bis h, Z 5 und 6, bei denen eine Erhebung durchgeführt worden ist, errechnet;
 - 2. für die Mitwirkung bei der Erhebung gemäß § 4 Abs. 2 zusätzlich ein Monatspauschalbetrag gemäß Z 1.
-(2) Der Bundesminister für Wirtschaft und Arbeit leistet der Bundesanstalt "Statistik Österreich" für die Erhebung im Bereich der privaten Beherbergungsbetriebe jährlich einen Kostenersatz in der Höhe von 112 300 €.
+(2) Der Bundesminister für Wirtschaft und Arbeit leistet der Bundesanstalt Statistik Österreich für die Erhebung im Bereich der privaten Beherbergungsbetriebe im Jahr 2005 einen Kostenersatz in der Höhe von 115 648 Euro. Dieser Betrag ist jährlich mit 3% zu valorisieren und gegebenenfalls auf volle Euro zu runden.
 
 ## § 10
 <!-- {"label":"§ 10","id":"NOR40060613","since":"2004-12-22","amended_by":"BGBl. II Nr. 502/2004"} -->
