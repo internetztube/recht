@@ -379,6 +379,12 @@ Bestreitung der Ehelichkeit
 (2) Die Frist beginnt mit dem Zeitpunkt, in dem der Mann Kenntnis von den Umständen erlangt, die für die Unehelichkeit des Kindes sprechen. Sie beginnt frühestens mit der Geburt des Kindes.
 (3) Der Lauf der Frist ist gehemmt, solange der Mann innerhalb der letzten sechs Monate der Frist durch ein unvorhergesehenes oder unabwendbares Ereignis an der Bestreitung gehindert ist.
 
+## § 157
+<!-- {"label":"§ 157","id":"NOR12017853","since":"1984-07-01"} -->
+
+§ 157. (1) Die Bestreitung der Ehelichkeit durch den Ehemann der Mutter ist, abgesehen vom Fall des Abs. 2, ein höchstpersönliches Recht des Mannes. Ist der Mann minderjährig, so bedarf er nicht der Zustimmung seines gesetzlichen Vertreters.
+(2) Ist dem Mann ein Sachwalter nach § 273 bestellt worden und gehört zu den von ihm zu besorgenden Angelegenheiten die Bestreitung der Ehelichkeit, so steht das Recht der Bestreitung dem Sachwalter allein zu; er bedarf hierzu der gerichtlichen Genehmigung. Ist dem Mann ein solcher Sachwalter nicht bestellt, obwohl die Voraussetzungen vorliegen, so endet die Frist für die Bestreitung nicht vor dem Ablauf von sechs Monaten nach dem Zeitpunkt, von dem ab der Mann die Ehelichkeit selbst bestreiten kann oder in dem ihm ein Sachwalter bestellt wird. Hat der Sachwalter die Ehelichkeit nicht rechtzeitig bestritten, so kann der Mann nach Beendigung der Sachwalterschaft selbst bestreiten; mit dem Zeitpunkt der Beendigung der Sachwalterschaft beginnt die Frist neu zu laufen.
+
 ## § 158
 <!-- {"label":"§ 158","id":"NOR12017854","since":"1978-01-01"} -->
 
@@ -851,6 +857,24 @@ a) für Minderjährige;
 
 § 272. Fallen zwischen zwey oder mehrern Minderjährigen, welche einen und denselben Vormund haben, Rechtsstreitigkeiten vor, so darf dieser Vormund keinen der Minderjährigen vertreten; sondern er muß das Gericht angehen, daß es für jeden insbesondere einen andern Curator ernenne.
 
+## § 273
+<!-- {"label":"§ 273","id":"NOR12017999","since":"1984-07-01","amended_by":"BGBl. Nr. 136/1983"} -->
+
+**b) für behinderte Personen;**
+§273. (1) Vermag eine Person, die an einer psychischen Krankheit leidet oder geistig behindert ist, alle oder einzelne ihrer Angelegenheiten nicht ohne Gefahr eines Nachteils für sich selbst zu besorgen, so ist ihr auf ihren Antrag oder von Amts wegen dazu ein Sachwalter zu bestellen.
+(2) Die Bestellung eines Sachwalters ist unzulässig, wenn der Betreffende durch andere Hilfe, besonders im Rahmen seiner Familie oder von Einrichtungen der öffentlichen oder privaten Behindertenhilfe, in die Lage versetzt werden kann, seine Angelegenheiten im erforderlichen Ausmaß zu besorgen. Ein Sachwalter darf nicht nur deshalb bestellt werden, um einen Dritten vor der Verfolgung eines, wenn auch bloß vermeintlichen, Anspruchs zu schützen.
+(3) Je nach Ausmaß der Behinderung sowie Art und Umfang der zu besorgenden Angelegenheiten ist der Sachwalter zu betrauen
+- 1. mit der Besorgung einzelner Angelegenheiten, etwa der Durchsetzung oder der Abwehr eines Anspruchs oder der Eingehung und der Abwicklung eines Rechtsgeschäfts,
+- 2. mit der Besorgung eines bestimmten Kreises von Angelegenheiten, etwa der Verwaltung eines Teiles oder des gesamten Vermögens, oder
+- 3. mit der Besorgung aller Angelegenheiten der behinderten Person.
+
+## § 273a
+<!-- {"label":"§ 273a","id":"NOR12018000","since":"1984-07-01"} -->
+
+§ 273a. (1) Die behinderte Person kann innerhalb des Wirkungskreises des Sachwalters ohne dessen ausdrückliche oder stillschweigende Einwilligung rechtsgeschäftlich weder verfügen noch sich verpflichten. Sofern dadurch nicht das Wohl der behinderten Person gefährdet wird, kann das Gericht bestimmen, daß die behinderte Person innerhalb des Wirkungskreises des Sachwalters hinsichtlich bestimmter Sachen oder ihres Einkommens oder eines bestimmten Teiles davon frei verfügen und sich verpflichten kann.
+(2) Schließt die behinderte Person im Rahmen des Wirkungskreises des Sachwalters ein Rechtsgeschäft, das eine geringfügige Angelegenheit des täglichen Lebens betrifft, so wird dieses Rechtsgeschäft, auch wenn die Voraussetzungen des Abs. 1 zweiter Satz nicht vorliegen, mit der Erfüllung der die behinderte Person treffenden Pflichten rückwirkend rechtswirksam.
+(3) Die behinderte Person hat das Recht, von beabsichtigten wichtigen Maßnahmen in ihre Person oder ihr Vermögen betreffenden Angelegenheiten vom Sachwalter rechtzeitig verständigt zu werden und sich hierzu, wie auch zu anderen Maßnahmen, in angemessener Frist zu äußern; diese Äußerung ist zu berücksichtigen, wenn der darin ausgedrückte Wunsch dem Wohl der behinderten Person nicht weniger entspricht.
+
 ## § 274
 <!-- {"label":"§ 274","id":"NOR12018001","since":"1812-01-01"} -->
 
@@ -868,6 +892,33 @@ an einem Geschäfte;
 <!-- {"label":"§ 278","id":"NOR12018004","since":"1939-07-15","amended_by":"dRGBl. I S 1186/1939"} -->
 
 § 278. Der Tag, an welchem eine Todeserklärung ihre Rechtskraft erlangt hat, wird für den rechtlichen Sterbetag eines Abwesenden gehalten, doch schließt eine Todeserklärung den Beweis nicht aus, daß der Abwesende früher oder später gestorben; oder, daß er noch am Leben sey. Kommt ein solcher Beweis zu Stande, so ist derjenige, welcher auf den Grund der gerichtlichen Todeserklärung ein Vermögen in Besitz genommen hat, wie ein anderer redlicher Besitzer zu behandeln.
+
+## § 280
+<!-- {"label":"§ 280","id":"NOR12018006","since":"1984-07-01","amended_by":"BGBl. Nr. 136/1983"} -->
+
+Bestellung
+§ 280. Bei der Auswahl des Sachwalters oder Kurators ist auf die Art der Angelegenheiten, die er zu besorgen hat, bei der Auswahl des Sachwalters für eine behinderte Person besonders auch auf deren persönliche Bedürfnisse zu achten.
+
+## § 281
+<!-- {"label":"§ 281","id":"NOR12018007","since":"1984-07-01","amended_by":"BGBl. Nr. 136/1983"} -->
+
+§ 281. (1) Einer behinderten Person ist, wenn ihr Wohl nicht anderes erfordert, eine geeignete, ihr nahestehende Person, ist sie minderjährig, der bisherige gesetzliche Vertreter zum Sachwalter zu bestellen.
+(2) Erfordert es das Wohl der behinderten Person, so ist, soweit verfügbar, ein Sachwalter aus dem Kreis der von einem geeigneten Verein namhaft gemachten Personen zu bestellen.
+(3) Erfordert die Besorgung der Angelegenheit der behinderten Person vorwiegend Rechtkenntnisse, so ist ein Rechtsanwalt (Rechtsanwaltsanwärter) oder Notar (Notariatskandidat) zum Sachwalter zu bestellen.
+
+## § 282
+<!-- {"label":"§ 282","id":"NOR12018008","since":"1984-07-01","amended_by":"BGBl. Nr. 136/1983"} -->
+
+Rechte und Pflichten
+§ 282. Soweit nicht anderes bestimmt ist, sind die Bestimmungen für den Vormund auch für die Rechte und Pflichten des Sachwalters (Kurators) maßgebend. Der Sachwalter einer behinderten Person hat auch die erforderliche Personensorge, besonders auch die ärztliche und soziale Betreuung, sicherzustellen, soweit das Gericht nicht anderes bestimmt.
+
+## § 283
+<!-- {"label":"§ 283","id":"NOR12019250","since":"1984-07-01","amended_by":"BGBl. Nr. 136/1983"} -->
+
+Beendigung der Sachwalterschaft (Kuratel)
+§ 283. (1) Für das Erlöschen der Sachwalterschaft oder Kuratel gilt der § 249.
+(2) Der Sachwalter oder Kurator ist auf Antrag oder von Amts wegen zu entheben, wenn der Pflegebefohlene nicht mehr seiner Hilfe bedarf. Die §§ 254 und 257 sind sinngemäß anzuwenden.
+(3) Das Gericht hat im Rahmen seiner Fürsorgepflicht in angemessenen Zeitabständen zu überprüfen, ob das Wohl des Pflegebefohlenen die Aufhebung oder Änderung der Sachwalterschaft (Kuratel) erfordert.
 
 ## § 285
 <!-- {"label":"§ 285","id":"NOR12018010","since":"1812-01-01"} -->
@@ -2558,6 +2609,17 @@ Ursachen der Unfähigkeit zu testiren:
 
 § 567. Wenn behauptet wird, daß der Erblasser, welcher den Gebrauch des Verstandes verloren hatte, zur Zeit der letzten Anordnung bey voller Besonnenheit gewesen sey: so muß die Behauptung durch Kunstverständige, oder durch obrigkeitliche Personen, die den Gemüthszustand des Erblassers genau erforschten, oder durch andere zuverlässige Beweise außer Zweifel gesetzt werden.
 
+## § 568
+<!-- {"label":"§ 568","id":"NOR12018294","since":"1984-07-01","amended_by":"BGBl. Nr. 136/1983"} -->
+
+§ 568. Personen, denen ein Sachwalter nach § 273 bestellt ist, können nur mündlich vor Gericht oder mündlich notariell testieren.
+
+## § 569
+<!-- {"label":"§ 569","id":"NOR12018295","since":"1984-07-01","amended_by":"BGBl. Nr. 136/1983"} -->
+
+3) unreifes Alter;
+§ 569. Unmündige sind zu testiren unfähig; Minderjährige, die das achtzehnte Jahr noch nicht zurückgelegt haben, könne nur mündlich vor Gericht oder mündlich notariell testiren. Das Gericht muß durch eine angemessene Erforschung sich zu überzeugen suchen, daß die Erklärung des letzten Willens frey und mit Ueberlegung geschehe. Die Erklärung muß in ein Protokoll aufgenommen, und dasjenige, was sich aus der Erforschung ergeben hat, beygerückt werden. Nach zurückgelegtem achzehnten Jahre kann ohne weitere Einschränkung ein letzter Wille erkläret werden.
+
 ## § 570
 <!-- {"label":"§ 570","id":"NOR12018296","since":"1812-01-01"} -->
 
@@ -3218,6 +3280,11 @@ daß jede spätere Anordnung überhaupt, oder, wenn sie nicht mit einem bestimmt
 
 **2) durch Widerruf;**
 § 717. Will der Erblasser seine Anordnung aufheben, ohne eine neue zu errichten; so muß er sie ausdrücklich entweder mündlich, oder schriftlich widerrufen, oder die Urkunde vertilgen.
+
+## § 718
+<!-- {"label":"§ 718","id":"NOR12018443","since":"1984-07-01","amended_by":"BGBl. Nr. 136/1983"} -->
+
+§ 718. Der Widerruf kann nur in einem solchen Zustande gültig geschehen, worin man einen letzten Willen zu erklären fähig ist.
 
 ## § 719
 <!-- {"label":"§ 719","id":"NOR12018444","since":"1812-01-01"} -->
@@ -3938,6 +4005,13 @@ Gemeinschaftliche Rechte der Theilhaber.
 <!-- {"label":"§ 864a","id":"NOR12018587","since":"1979-10-01","amended_by":"BGBl. Nr. 140/1979"} -->
 
 § 864a. Bestimmungen ungewöhnlichen Inhaltes in Allgemeinen Geschäftsbedingungen oder Vertragsformblättern, die ein Vertragsteil verwendet hat, werden nicht Vertragsbestandteil, wenn sie dem anderen Teil nachteilig sind und er mit ihnen auch nach den Umständen, vor allem nach dem äußeren Erscheinungsbild der Urkunde, nicht zu rechnen brauchte; es sei denn, der eine Vertragsteil hat den anderen besonders darauf hingewiesen.
+
+## § 865
+<!-- {"label":"§ 865","id":"NOR12018588","since":"1984-07-01","amended_by":"BGBl. Nr. 136/1983"} -->
+
+Erfordernisse eines gültigen Vertrages:
+1) Fähigkeiten der Personen;
+§ 865. Kinder unter sieben Jahren und Personen über sieben Jahre, die den Gebrauch der Vernunft nicht haben, sind - außer in den Fällen des § 151 Abs. 3 - unfähig, ein Versprechen zu machen oder es anzunehmen. Andere Personen hingegen, die von Eltern, einem Vormund oder einem Sachwalter abhängen, können zwar ein bloß zu ihrem Vorteil gemachtes Versprechen annehmen; wenn sie aber eine damit verknüpfte Last übernehmen oder selbst etwas versprechen, hängt - außer in den Fällen des § 151 Abs. 3 und des § 273a Abs. 2 - die Gültigkeit des Vertrages nach den in dem dritten und vierten Hauptstück des ersten Teiles gegebenen Vorschriften in der Regel von der Einwilligung des Vertreters oder zugleich des Gerichtes ab. Bis diese Einwilligung erfolgt, kann der andere Theil nicht zurücktreten, aber eine angemessene Frist zur Erklärung verlangen.
 
 ## § 866
 <!-- {"label":"§ 866","id":"NOR12018589","since":"1973-01-01"} -->
@@ -5925,6 +5999,11 @@ Gewährleistung für Mängel.
 
 § 1209. Wenn der Erbe die von dem Verstorbenen für die Gesellschaft übernommenen Dienste zu erfüllen nicht im Stande ist; so muß er sich einem verhältnißmäßigen Abzuge an dem ausgemessenen Antheile unterziehen.
 
+## § 1210
+<!-- {"label":"§ 1210","id":"NOR12018952","since":"1984-07-01","amended_by":"BGBl. Nr. 136/1983"} -->
+
+§ 1210. Wenn ein Mitglied die wesentlichen Bedingungen des Vertrages nicht erfüllet; wenn es in Concurs verfällt; wenn es durch eine oder mehrere gerichtlich strafbare Handlungen, die nur vorsätzlich begangen werden können und mit mehr als einjähriger Freiheitsstrafe bedroht sind, das Vertrauen verliert; so kann es vor Verlauf der Zeit von der Gesellschaft ausgeschlossen werden.
+
 ## § 1211
 <!-- {"label":"§ 1211","id":"NOR12018953","since":"1812-01-01"} -->
 
@@ -7539,15 +7618,19 @@ Insonderheit durch Verzögerung der Zahlung.
 § 1502. Der Verjährung kann weder im voraus entsagt, noch kann eine längere Verjährungsfrist, als durch die Gesetze bestimmt ist, bedungen werden.
 
 ## Art. 10
-<!-- {"label":"Art. 10","id":"NOR12160106","since":"1984-01-01"} -->
+<!-- {"label":"Art. 10","id":"NOR12160107","since":"1984-07-01"} -->
 
-**ARTIKEL X**
+**Artikel X**
 **Schluß- und Übergangsbestimmungen**
-**(Anm.: aus BGBl. Nr. 566/1983, zu den §§ 161, 162a bis 162d ABGB, JGS Nr. 946/1811)**
-- 1. Dieses Bundesgesetz tritt mit 1. Jänner 1984 in Kraft.
-- 2. (1) Für die vor dem Inkrafttreten dieses Bundesgesetzes wirksam gewordenen Legitimationen und deren Rechtsfolgen ist das bisher geltende Recht einschließlich des § 31 Abs. 1 des Personenstandsgesetzes vom 3. November 1937, deutsches RGBl. I S 1146, und des § 22 Abs. 2, 5 bis 7 der Ersten Verordnung zur Ausführung des Personenstandsgesetzes vom 19. Mai 1938, deutsches RGBl. I S 533, maßgebend.
-(2) Die bisher geltenden Vorschriften sind in denjenigen gerichtlichen Verfahren weiter anzuwenden, die vor dem Inkrafttreten dieses Bundesgesetzes anhängig gemacht worden sind.
-(3) Auf die vor dem Inkrafttreten dieses Bundesgesetzes anhängig gemachten Verfahren sind die bisher geltenden Bestimmungen des Gerichts- und Justizverwaltungsgebührengesetzes 1962 weiter anzuwenden.
-- 3. – 5. (Anm.: Die Ziffern 3 bis 5 betreffen andere Rechtsvorschriften)
-- 6. (Anm.: Vollziehungsklausel)
-- 7. (Anm.: Vollziehungsklausel)
+**(Anm.: aus BGBl. Nr. 136/1983, zu § 273 ABGB, JGS Nr. 946/1811)**
+1. Dieses Bundesgesetz tritt mit 1. Juli 1984 in Kraft.
+2. Mit dem Inkrafttreten dieses Bundesgesetzes treten außer Kraft
+- a) die §§ 1 bis 3, 5 bis 7, 12 bis 15, 25 bis 55, 57, 60, 61, 64 und 66 bis 72 sowie, soweit sie die Entmündigung betreffen, die §§4, 8 bis 11, 56, 58, 62, 63, 65, 73 und 74 der Entmündigungsordnung vom 28. Juni 1916, RGBl. Nr. 207, zuletzt geändert durch das Bundesgesetz BGBl. Nr. 304/1978;
+- b) die Verordnung vom 14. Juli 1916, JMVBl. Nr. 24, über die Bekanntmachung einer Entmündigung;
+- c) die Verordnung vom 15. August 1916, RGBl. Nr. 265, über das zur Entmündigung eines Inländers, der im Inland keinen Aufenthalt hatte, zuständige Bezirksgericht.
+3. (1) Wer vor dem Inkrafttreten dieses Bundesgesetzes voll oder beschränkt entmündigt worden ist, steht einer Person gleich, der ein Sachwalter nach § 273 Abs. 3 Z 3 ABGB in der Fassung dieses Bundesgesetzes bestellt worden ist; ein beschränkt Entmündigter behält jedoch die Handlungsfähigkeit eines mündigen Minderjährigen. Sachwalter ist, sofern das Gericht nicht anderes bestimmt, der bestellte Kurator oder Beistand.
+(2) Die Bestellung eines Kurators nach einer anderen Rechtsvorschrift als der Entmündigungsordnung bleibt unberührt.
+4. Ein im Zeitpunkt des Inkrafttretens dieses Bundesgesetzes anhängiges Verfahren über eine Entmündigung ist nach den Bestimmungen dieses Bundesgesetzes in erster Instanz fortzusetzen; ein in höherer Instanz anhängiges Verfahren ist dem Erstgericht zu überweisen und von diesem so fortzusetzen, als ob das Rechtsmittelgericht die Entscheidung aufgehoben und das Verfahren an die erste Instanz zurückverwiesen hätte. Ist ein vorläufiger Beistand bestellt, so gilt er als einstweiliger Sachwalter.
+5. Soweit in anderen Bundesgesetzen auf Bestimmungen, besonders auf den Begriff der „Entmündigung“, verwiesen ist, die durch dieses Bundesgesetz geändert oder aufgehoben werden, erhält die Verweisung ihren Sinn aus den entsprechenden Bestimmungen dieses Bundesgesetzes.
+6. (1) Mit der Vollziehung dieses Bundesgesetzes ist, ausgenommen die Art. VII und VIII, der Bundesminister für Justiz betraut; er hat hinsichtlich des Art. IX Z 6 das Einvernehmen mit dem Bundesminister für Finanzen herzustellen.
+(2) Mit der Vollziehung des Art. VII ist die Bundesregierung, mit der Vollziehung des Art. VIII der Bundesminister für Inneres im Einvernehmen mit dem Bundesminister für Justiz betraut.

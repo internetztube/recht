@@ -56,6 +56,11 @@ Soweit dieses Gesetz nicht unterscheidet, sind dessen Bestimmungen über Parteie
 (2) Kann dieser Mangel beseitigt werden, so hat das Gericht die hiezu erforderlichen Aufträge zu ertheilen und zu ihrer Erfüllung von amtswegen eine angemessene Frist zu bestimmen, bis zu deren fruchtlosem Ablaufe der Ausspruch über die Rechtsfolgen des Mangels aufgeschoben bleibt. Ist jedoch mit dem Verzuge für die processunfähige Partei Gefahr verbunden, so kann diese oder die für dieselbe als Vertreter einschreitende Person noch vor Ablauf dieser Frist, vorbehaltlich der Beseitigung des Mangels, zur Vornahme der nothwendigen Proceßhandlungen zugelassen werden.
 (3) Die im Absatz 2 bezeichneten gerichtlichen Verfügungen können durch ein abgesondertes Rechtsmittel nicht angefochten werden. Eine Verlängerung der zur Behebung des Mangels gewährten Frist ist nur dann zulässig, wenn die Behebung des Mangels durch Umstände behindert wird, auf deren Beseitigung die Partei oder deren Vertreter einen Einfluß zu nehmen nicht vermag.
 
+## § 6a
+<!-- {"label":"§ 6a","id":"NOR12020137","since":"1984-07-01","amended_by":"BGBl. Nr. 136/1983"} -->
+
+§ 6a. Ergeben sich bei einer Partei, die der inländischen Pflegschaftsgerichtsbarkeit (§ 110 JN) unterliegt, Anzeichen für das Vorliegen der Voraussetzungen des § 273 ABGB mit Beziehung auf den Rechtsstreit, so ist das Pflegschaftsgericht zu verständigen. Das Pflegschaftsgericht hat dem Prozeßgericht ehestens mitzuteilen, ob ein (einstweiliger) Sachwalter bestellt oder sonst eine entsprechende Maßnahme getroffen wird. An die Entscheidung des Pflegschaftsgerichts ist das Prozeßgericht gebunden. Der § 6 Abs. 2 zweiter Satz und Abs. 3 erster Satz ist sinngemäß anzuwenden.
+
 ## § 7
 <!-- {"label":"§ 7","id":"NOR12020138","since":"1898-01-01"} -->
 
