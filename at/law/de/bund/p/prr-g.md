@@ -390,20 +390,21 @@ zulässig.
 (2) Die Aufgaben der Regulierungsbehörde nach diesem Bundesgesetz werden von der Kommunikationsbehörde Austria (KommAustria) wahrgenommen.
 
 ## § 32
-<!-- {"label":"§ 32","id":"NOR40054421","since":"2004-08-01","amended_by":"BGBl. I Nr. 97/2004"} -->
+<!-- {"label":"§ 32","id":"NOR40059207","since":"2004-12-31","amended_by":"BGBl. I Nr. 169/2004"} -->
 
 **Übergangsbestimmungen**
 §32. (1) Zum Zeitpunkt des Inkrafttretens dieses Bundesgesetzes bestehende rechtskräftige Zulassungen gemäß §17 des Regionalradiogesetzes, BGBl. Nr.506/1993, in der Fassung des Bundesgesetzes BGBl.I Nr.51/2000, bleiben hinsichtlich der Dauer der Zulassung unberührt.
 (2) Zum Zeitpunkt des Inkrafttretens des Bundesgesetzes BGBl.I Nr.20/2001 bestehende fernmelderechtliche Bewilligungen bleiben unberührt, unterliegen jedoch ab Inkrafttreten des Bundesgesetzes BGBl.I Nr.20/2001 der Überprüfung gemäß §11.
-(3) Zum Zeitpunkt des In-Kraft-Tretens des Bundesgesetzes BGBl.I Nr.97/2004 bei der KommAustria aufgrund einer Ausschreibung gemäß §13 oder einer Veröffentlichung gemäß §12 Abs.4 des Privatradiogesetzes, BGBl.I Nr.20/2001 in der Fassung des Bundesgesetzes BGBl.I Nr.136/2001 anhängige Verfahren zur Zuordnung von Übertragungskapazitäten sind nach den Bestimmungen des Privatradiogesetzes, BGBl.I Nr.20/2001 in der Fassung des Bundesgesetzes BGBl.I Nr.136/2001 zuzuordnen.
-(4) Zum Zeitpunkt des In-Kraft-Tretens des Bundesgesetzes BGBl.I Nr.97/2004 beim Bundeskommunikationssenat anhängige Berufungsverfahren sind nach den Bestimmungen des Privatradiogesetzes, BGBl.I Nr.20/2001 in der Fassung des Bundesgesetzes BGBl.I Nr.136/2001 zu behandeln. Gleiches gilt für Berufungsverfahren über Entscheidungen der KommAustria nach dem vorstehenden Absatz.
+(3) Zum Zeitpunkt des In-Kraft-Tretens des Bundesgesetzes BGBl.I Nr.97/2004 bei der KommAustria aufgrund einer Ausschreibung gemäß §13 oder einer Veröffentlichung gemäß §12 Abs.4 des Privatradiogesetzes BGBl.I Nr.20/2001 in der Fassung des Bundesgesetzes BGBl.I Nr.136/2001 anhängige Verfahren zur Zuordnung von Übertragungskapazitäten sind nach den Bestimmungen des Privatradiogesetzes, BGBl.I Nr.20/2001, mit Ausnahme des §7 Abs.4 vierter Satz, in der Fassung des Bundesgesetzes BGBl.I Nr.136/2001 zu behandeln.
+(4) Zum Zeitpunkt des In-Kraft-Tretens des Bundesgesetzes BGBl.I Nr.97/2004 beim Bundeskommunikationssenat anhängige Berufungsverfahren sind nach den Bestimmungen des Privatradiogesetzes, BGBl.I Nr.20/2001, mit Ausnahme des §7 Abs.4 vierter Satz und des §13 Abs.1 Z3, in der Fassung des Bundesgesetzes BGBl.I Nr.136/2001 zu behandeln. Gleiches gilt für Berufungsverfahren über Entscheidungen der KommAustria nach dem vorstehenden Absatz.
 (5) Die Voraussetzung eines mindestens zweijährigen Sendebetriebs (§28b Abs.1 und §28d Abs.4) ist auf vor In-Kraft-Treten des Bundesgesetzes BGBl.I Nr.97/2004 erteilte Zulassungen nicht anzuwenden.
 
 ## § 33
-<!-- {"label":"§ 33","id":"NOR40054422","since":"2004-07-31","amended_by":"BGBl. I Nr. 97/2004"} -->
+<!-- {"label":"§ 33","id":"NOR40059208","since":"2004-12-31","amended_by":"BGBl. I Nr. 169/2004"} -->
 
 Inkrafttreten
 § 33. (1) Dieses Bundesgesetz tritt mit 1. April 2001 in Kraft. Mit dem Inkrafttreten dieses Bundesgesetzes tritt das Bundesgesetz, mit dem Regelungen über regionalen und lokalen Hörfunk erlassen werden, BGBl. Nr. 506/1993, in der Fassung BGBl. I Nr. 51/2000 außer Kraft.
 (2) Der Frequenznutzungsplan, BGBl. II Nr. 112/2000, tritt mit Inkrafttreten dieses Bundesgesetzes außer Kraft.
 (3) § 27 Abs. 1 bis 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 136/2001 treten mit 1. Jänner 2002 in Kraft.
 (4) Die Bestimmungen der §§ 1 Abs. 2 bis 4, 3 Abs. 3, 3 Abs. 6, 3 Abs. 7, 4, 5, 6, 7, 9 Abs. 6, 10, 11, 12 Abs. 2 bis 8, 13, 15, (Anm.: in der Aufzählung fehlt § 16) 17, 20, 21, 22, 23, 24, 25 Abs. 1, 26 Abs. 1, 27, 28 Abs. 2, 28a bis 28d, 29, 31 und 32 in der Fassung des Bundesgesetzes BGBl. I Nr. 97/2004 treten am 1. August 2004 in Kraft.
+(5) § 7 Abs. 4 und § 19 Abs. 5 in der Fassung des Bundesgesetzes BGBl. I Nr. 169/2004 treten mit 1. Jänner 2005 in Kraft.
