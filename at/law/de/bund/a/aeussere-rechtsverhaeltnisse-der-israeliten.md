@@ -19,6 +19,13 @@ language_status: "official"
 Der Regelung der äußeren Rechtsverhältnisse der israelitischen Religionsgesellschaft hat die Cultusgemeinde zur Grundlage zu dienen.
 Aufgabe der Cultusgemeinde ist, innerhalb der durch die Staatsgesetze gezogenen Grenzen für die Befriedigung der religiösen Bedürfnisse ihrer Mitglieder zu sorgen und die durch diesen Zweck gebotenen Anstalten zu erhalten und zu fördern.
 
+## § 2
+<!-- {"label":"§ 2","id":"NOR40007066","since":"1995-01-01","amended_by":"BGBl. Nr. 505/1994"} -->
+
+§ 2. Jede Kultusgemeinde umfaßt ein örtlich begrenztes Gebiet.
+Die Israeliten im Sinne dieses Gesetzes gehören der Kultusgemeinde an, in deren Sprengel sie ihren Hauptwohnsitz haben.
+Wegen bestehender Ritusverschiedenheiten können Israeliten die Anerkennung als Religionsgesellschaft nach den Bestimmungen des Gesetzes vom 20. Mai 1874, RGBl. Nr. 68, betreffend die gesetzliche Anerkennung von Religionsgesellschaften, erwirken.
+
 ## § 3
 <!-- {"label":"§ 3","id":"NOR40007067","since":"1890-04-15"} -->
 
@@ -168,6 +175,13 @@ Gesetz- oder statutenwidriges Vorgehen bei Ausschreibung oder Einhebung von Cult
 
 §. 22.
 Zur Einbringung der statutenmäßig auferlegten Leistungen wird die politische Execution gewährt.
+
+## § 23
+<!-- {"label":"§ 23","id":"NOR40007087","since":"1995-01-01","amended_by":"BGBl. Nr. 505/1994"} -->
+
+§. 23.
+Bei Änderung des Hauptwohnsitzes und dem damit verbundenen Wechsel der Gemeindeangehörigkeit beginnt die Leistungspflicht gegenüber der Cultusgemeinde des neuen Wohnsitzes mit dem nächsten Verwaltungsjahre, während die Beiträge für das laufende Verwaltungsjahr der Cultusgemeinde des früheren Wohnsitzes zu leisten sind.
+Die Leistungspflicht gegenüber der letzteren Gemeinde dauert jedoch fort, wenn es der Betheiligte wenigstens einen Monat vor Ablauf des Verwaltungsjahres unterlassen hat, die Änderung des Wohnsitzes dem Vorstande dieser Gemeinde anzuzeigen.
 
 ## § 24
 <!-- {"label":"§ 24","id":"NOR40007088","since":"1890-04-15"} -->
