@@ -618,7 +618,7 @@ zu errichten, zu erwerben und zu betreiben oder sich an solchen Einrichtungen zu
 (5) Die für das Land Wien bestehende Gebietskrankenkasse ist ausschließliche Trägerin der Krankenversicherung aller im § 3 Abs. 2 lit. f genannten Personen.
 
 ## § 31
-<!-- {"label":"§ 31","id":"NOR40146923","since":"2004-01-01","amended_by":"BGBl. I Nr. 123/2012"} -->
+<!-- {"label":"§ 31","id":"NOR40146924","since":"2004-03-01","amended_by":"BGBl. I Nr. 123/2012"} -->
 
 **3. UNTERABSCHNITT.**
 **Hauptverband der österreichischen Sozialversicherungsträger**
@@ -717,12 +717,12 @@ Die aus der Verlautbarung im Internet zusätzlich entstehenden Kosten sind von j
 (12) Der Hauptverband ist verpflichtet, eine Datenschutzverordnung für alle Sozialversicherungsträger zu erlassen und im Internet zu veröffentlichen.
 
 ## § 31a
-<!-- {"label":"§ 31a","id":"NOR40027855","since":"2002-01-01","amended_by":"BGBl. I Nr. 1/2002"} -->
+<!-- {"label":"§ 31a","id":"NOR40050440","since":"2004-03-01","amended_by":"BGBl. I Nr. 18/2004"} -->
 
 **4. Unterabschnitt**
 **Elektronisches Verwaltungssystem**
 § 31a. (1) Der Hauptverband hat für den gesamten Vollzugsbereich der Sozialversicherung ein elektronisches Verwaltungssystem (im folgenden ELSY genannt) flächendeckend einzuführen und dessen Betrieb sicherzustellen. Das ELSY hat die Verwaltungsabläufe zwischen Versicherten, Dienstgebern, Vertragspartnern und diesen gleichgestellten Personen sowie Sozialversicherungsträgern zu unterstützen und ist so zu gestalten, daß die von den Sozialversicherungsträgern zu vollziehenden Gesetze weitgehend ohne papierschriftliche Unterlagen vollzogen werden können. Seine Bestandteile (Chipkarten, autorisierte Lesegeräte, Programme) sind verbindlich im Rahmen der jeweils vorgesehenen Aufgaben zu verwenden.
-(2) Das ELSY hat Datenschutz und Datensicherheit zu gewährleisten. Auf die im ELSY verwendeten Daten sind die Bestimmungen des Datenschutzgesetzes 2000 anzuwenden. Die innerhalb des ELSY zu verwendenden Chipkarten sind bundesweit einheitlich und als Schlüsselkarten zu gestalten, die auch die Authentifizierung des Karteninhabers (der Karteninhaberin) im elektronischen Verkehr ermöglichen und dem (der) berechtigten Verwender(in) nach Zustimmung des (der) Betroffenen den Zugriff auf persönliche Daten, die bei anderen Stellen gespeichert sind, möglich machen.
+(2) Das ELSY hat Datenschutz und Datensicherheit zu gewährleisten. Auf die im ELSY verwendeten Daten sind die Bestimmungen des Datenschutzgesetzes 2000 anzuwenden. Die innerhalb des ELSY zu verwendenden Chipkarten sind bundesweit einheitlich und als Schlüsselkarten zu gestalten, die auch die Authentifizierung des Karteninhabers (der Karteninhaberin) im elektronischen Verkehr ermöglichen und dem (der) berechtigten Verwender(in) nach Zustimmung des (der) Betroffenen den Zugriff auf persönliche Daten, die bei anderen Stellen gespeichert sind, möglich machen. Die Schlüsselfunktion innerhalb des ELSY darf auch mit Hilfe der Funktion der Bürgerkarte (§ 2 Z 10 des EGovernment-Gesetzes) ausgeführt werden. In diesem Fall wird eine allfällige Verwendungs- oder Vorlagepflicht der innerhalb des ELSY zu verwendenden Chipkarten hinsichtlich dieser Funktion durch die Verwendung der Bürgerkarte erfüllt. Wird die Bürgerkarte auf einer innerhalb des ELSY zu verwendenden Chipkarte aufgebracht, so dürfen die für die Bürgerkartenfunktion notwendigen Daten, insbesondere die Stammzahl des Karteninhabers (der Karteninhaberin), auf dieser Karte gespeichert werden. Die Anwendung einer innerhalb des ELSY zu verwendenden Chipkarte für die Bürgerkartenfunktion ist ein mit dem ELSY vereinbarer Zweck im Sinne des Abs. 4.
 (3) Auf den innerhalb des ELSY zu verwendenden Chipkarten dürfen nur folgende Daten gespeichert werden:
 - 1. Angaben zur Person, für die die Chipkarte ausgestellt wurde:
   - a) Namen, Geburtsdatum, Geschlecht;
@@ -754,14 +754,10 @@ Ebenso kann der Verwaltungsrat mit einer Mehrheit von drei Vierteln seiner Mitgl
 (4) Näheres über die Organisation und Technik des ELSY sowie über seine Verwendung ist durch Verordnung des Hauptverbandes nach Maßgabe der technischen Entwicklung und der volkswirtschaftlichen Zweckmäßigkeit von Chipkartensystemen zu regeln. Diese Verordnung bedarf der Zustimmung des Bundesministers für Arbeit, Gesundheit und Soziales im Einvernehmen mit dem Bundesminister für Finanzen. Sie ist im Internet zu verlautbaren (§ 31 Abs. 9).
 
 ## § 31c
-<!-- {"label":"§ 31c","id":"NOR12117669","since":"1999-08-20","amended_by":"BGBl. I Nr. 172/1999"} -->
+<!-- {"label":"§ 31c","id":"NOR40050442","since":"2004-03-01","amended_by":"BGBl. I Nr. 18/2004"} -->
 
 **Krankenscheinersatz**
-§ 31c. (1) Die innerhalb des ELSY zu verwendenden Chipkarten haben alle Arten des Krankenscheins (Krankenkassenschecks, Behandlungsscheine, Patientenscheine, Arzthilfescheine) zu ersetzen. Sie sind zu diesem Zweck ab dem Zeitpunkt ihrer Einführung bei jeder Inanspruchnahme eines Vertragspartners (§§ 338 ff) vorzulegen. Die Einführung ist bundeseinheitlich zwischen dem Hauptverband und der jeweils in Betracht kommenden Interessenvertretung durch Gesamtvertrag zu vereinbaren. Bei Einzelverträgen ohne Gesamtvertrag ist die Einführung zwischen den Vertragspartnern des Einzelvertrages zu vereinbaren.
-(2) Zum Zweck des Krankenscheinersatzes dürfen auf den Chipkarten unbeschadet des § 31a Abs. 3 folgende Daten gespeichert werden:
-- 1. Angaben betreffend Ansprüche gegenüber dem zuständigen Versicherungsträger;
-- 2. Bezeichnung der in Anspruch genommenen Vertragspartnergruppe;
-- 3. Angaben über Rezeptgebührenbefreiungen auf Dauer.
+§ 31c. Die innerhalb des ELSY zu verwendenden Chipkarten haben alle Arten des Krankenscheins (Krankenkassenschecks, Behandlungsscheine, Patientenscheine, Arzthilfescheine) zu ersetzen. Sie sind zu diesem Zweck ab dem Zeitpunkt ihrer Einführung bei jeder Inanspruchnahme eines Vertragspartners (§§ 338 ff) vorzulegen.
 
 ## § 32
 <!-- {"label":"§ 32","id":"NOR12117670","since":"1999-08-20","amended_by":"BGBl. I Nr. 172/1999"} -->
