@@ -44,7 +44,7 @@ erwächst.
 (5) Dienstort im Sinne dieser Verordnung ist die Ortsgemeinde, in der die Dienststelle liegt, der der Beamte dauernd zur Dienstleistung zugewiesen ist. Bei Ortsgemeinden mit besonders großer räumlicher Ausdehnung kann der Bundesminister für Finanzen festsetzen, daß als Dienstort nur bestimmte Ortsteile der Ortsgemeinde gelten.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR12114732","since":"1997-10-01","amended_by":"BGBl. I Nr. 123/1998"} -->
+<!-- {"label":"§ 3","id":"NOR40010231","since":"1999-01-01","amended_by":"BGBl. I Nr. 94/2000"} -->
 
 §3. (1) Es werden eingereiht:
 - 1. in die Gebührenstufe 1:
@@ -243,7 +243,7 @@ sie umfassen die zusätzlichen Kosten, die über die üblichen, mit der Durchfü
 (4) Der Fahrpreis wird nach den jeweils geltenden Tarifen vergütet. Von bestehenden allgemeinen Tarifermäßigungen ist Gebrauch zu machen. Für Strecken, auf denen der Beamte, aus welchem Titel immer, zur freien Fahrt mit dem benützten Massenbeförderungsmittel berechtigt ist, gebührt keine Vergütung.
 
 ## § 7
-<!-- {"label":"§ 7","id":"NOR12108000","since":"1995-01-01","amended_by":"BGBl. Nr. 665/1994"} -->
+<!-- {"label":"§ 7","id":"NOR40010234","since":"1999-01-01","amended_by":"BGBl. I Nr. 94/2000"} -->
 
 §7. (1) Die Reisekostenvergütung hat für Strecken, die mit der Eisenbahn zurückgelegt werden, sofern in den folgenden Absätzen nicht anderes bestimmt ist, für
 - 1. Beamte, die in die Gebührenstufen 2a bis 3 eingereiht sind, nach der ersten Klasse,
@@ -768,12 +768,12 @@ keinen Anspruch auf Reisezulage.
 der Bundespolizeibehörden anzuwenden.
 
 ## § 45
-<!-- {"label":"§ 45","id":"NOR12107836","since":"1995-01-01","amended_by":"BGBl. Nr. 507/1994"} -->
+<!-- {"label":"§ 45","id":"NOR12116633","since":"1999-01-01","amended_by":"BGBl. I Nr. 5/1999"} -->
 
 **Richter und Staatsanwälte**
 §45. (1) Als Dienstort eines Richters, der auf eine bei zwei Gerichten systemisierte Planstelle ernannt ist, ist vom Bundesminister für Justiz der Sitz desjenigen Gerichtes zu bestimmen, bei dem der Richter überwiegend tätig ist.
 (2) Als Dienstort eines Richteramtsanwärters gilt der Sitz desjenigen Gerichtshofes erster Instanz, in dessen Sprengel der vom Richteramtsanwärter im Sinn des §61 Abs.1 RDG gewählte Wohnsitz liegt. Liegt der Wohnsitz außerhalb des Oberlandesgerichtssprengels, für den der Richteramtsanwärter ernannt ist, gilt als Dienstort der dem Wohnsitz nächstliegende Gerichtshof erster Instanz innerhalb dieses Oberlandesgerichtssprengels.
-(3) Auf Sprengelrichter (§65 Abs.2 RDG) und auf Sprengelstaatsanwälte (§13 Abs.2 StAG) ist Abs.2 sinngemäß mit der Maßgabe anzuwenden, daß bei Sprengelstaatsanwälten anstelle der Verweisung auf §61 Abs.1 RDG die Verweisung auf §55 Abs.1 BDG1979 tritt.
+(3) Auf Sprengelrichter und auf Sprengelstaatsanwälte ist Abs.2 mit der Maßgabe anzuwenden, daß bei Sprengelstaatsanwälten anstelle der Verweisung auf §61 Abs.1 RDG die Verweisung auf §55 Abs.1 BDG1979 tritt.
 
 ## § 46
 <!-- {"label":"§ 46","id":"NOR12103191","since":"1988-05-01","amended_by":"BGBl. Nr. 230/1988"} -->
@@ -987,7 +987,7 @@ in beiden Fällen abzüglich des jeweils geltenden Verpflegssatzes.
 § 73. Die Teilnahme an Lehrveranstaltungen (Kursen) zum Zwecke der eigenen Aus- und Fortbildung begründet nur dann einen Anspruch auf Leistungen nach diesem Bundesgesetz, wenn diese Teilnahme auf Grund eines Dienstauftrages und darüber hinaus außerhalb des Dienst- oder Wohnortes erfolgt. Wird dem Teilnehmer die Verpflegung unentgeltlich beigestellt, ist § 17 Abs. 3 anzuwenden. Wird dem Teilnehmer eine unentgeltliche Nächtigungsmöglichkeit zur Verfügung gestellt, entfällt der Anspruch auf Nächtigungsgebühr.
 
 ## § 74
-<!-- {"label":"§ 74","id":"NOR12114739","since":"1997-10-01","amended_by":"BGBl. I Nr. 123/1998"} -->
+<!-- {"label":"§ 74","id":"NOR12116673","since":"1999-01-01","amended_by":"BGBl. I Nr. 10/1999"} -->
 
 **III. HAUPTSTÜCK**
 **Vertragsbedienstete**
