@@ -1,0 +1,72 @@
+---
+title: "Aufstellung von Durchschnittssätzen für Werbungskosten"
+short: "Aufstellung von Durchschnittssätzen für Werbungskosten"
+type: "verordnungen"
+first_published: "BGBl. II Nr. 382/2001"
+source_id: "20001618"
+country: "at"
+level: "bund"
+language: "de"
+language_status: "official"
+---
+
+# Aufstellung von Durchschnittssätzen für Werbungskosten
+
+## § 1
+<!-- {"label":"§ 1","id":"NOR40024651","since":"2001-11-01"} -->
+
+§ 1. Für nachstehend genannte Gruppen von Steuerpflichtigen werden nach den jeweiligen Erfahrungen der Praxis anstelle des Werbungskostenpauschbetrages gemäß § 16 Abs. 3 EStG 1988 folgende Werbungskosten auf die Dauer des aufrechten Dienstverhältnisses festgelegt:
+**1. Artisten**
+5% der Bemessungsgrundlage, höchstens 2 628 Euro jährlich.
+**2. Bühnenangehörige, soweit sie dem Schauspielergesetz unterliegen, andere auf Bühnen auftretende Personen, Filmschauspieler**
+5% der Bemessungsgrundlage, höchstens 2 628 Euro jährlich.
+**3. Fernsehschaffende, die regelmäßig (mehrmals im Monat) auf dem Bildschirm erscheinen**
+7,5% der Bemessungsgrundlage, höchstens 3 942 Euro jährlich.
+**4. Journalisten**
+7,5% der Bemessungsgrundlage, höchstens 3 942 Euro jährlich.
+**5. Musiker**
+5% der Bemessungsgrundlage, höchstens 2 628 Euro jährlich.
+**6. Forstarbeiter, Förster im Revierdienst und Berufsjäger im Revierdienst**
+Für Forstarbeiter ohne Motorsäge, Förster im Revierdienst und Berufsjäger im Revierdienst:
+5% der Bemessungsgrundlage, höchstens 1 752 Euro jährlich.
+Für Forstarbeiter mit Motorsäge:
+10% der Bemessungsgrundlage, höchstens 2 628 Euro jährlich.
+**7. Hausbesorger**
+15% der Bemessungsgrundlage, höchstens 3 504 Euro jährlich.
+**8. Heimarbeiter**
+10% der Bemessungsgrundlage, höchstens 2 628 Euro jährlich.
+**9. Vertreter**
+5% der Bemessungsgrundlage, höchstens 2 190 Euro jährlich.
+Der Arbeitnehmer muss ausschließlich Vertretertätigkeit ausüben. Zur Vertretertätigkeit gehört sowohl die Tätigkeit im Außendienst als auch die für konkrete Aufträge erforderliche Tätigkeit im Innendienst. Von der Gesamtarbeitszeit muss dabei mehr als die Hälfte im Außendienst verbracht werden.
+**10. Mitglieder einer Stadt-, Gemeinde- oder Ortsvertretung**
+15% der Bemessungsgrundlage, mindestens 438 Euro jährlich, höchstens 2 628 Euro jährlich. Der Mindestbetrag kann nicht zu negativen Einkünften führen.
+
+## § 2
+<!-- {"label":"§ 2","id":"NOR40024652","since":"2001-11-01"} -->
+
+§ 2. Bemessungsgrundlage für die Ermittlung der Pauschbeträge sind die Bruttobezüge abzüglich der steuerfreien Bezüge und abzüglich der sonstigen Bezüge, soweit diese nicht wie ein laufender Bezug nach dem Lohnsteuertarif zu versteuern sind (Bruttobezüge gemäß Kennzahl 210 abzüglich der Bezüge gemäß Kennzahlen 215 und 220 des amtlichen Lohnzettelvordruckes L 16). Bei nicht ganzjähriger Tätigkeit sind die sich aus § 1 ergebenden Beträge anteilig zu berücksichtigen; hiebei gelten angefangene Monate als volle Monate. Die Berücksichtigung der Pauschbeträge erfolgt im Veranlagungsverfahren bzw. im Wege eines Freibetragsbescheides gemäß § 63 EStG 1988.
+
+## § 3
+<!-- {"label":"§ 3","id":"NOR40024653","since":"2001-11-01"} -->
+
+§ 3. Wird eine Tätigkeit teils nichtselbständig, teils selbständig ausgeübt und werden bei der selbständig ausgeübten Tätigkeit Betriebsausgaben geltend gemacht, können Pauschbeträge im Sinne dieser Verordnung nicht in Anspruch genommen werden.
+
+## § 4
+<!-- {"label":"§ 4","id":"NOR40024654","since":"2001-11-01"} -->
+
+§ 4. Kostenersätze gemäß § 26 EStG 1988 kürzen die jeweiligen Pauschbeträge, ausgenommen jene nach § 1 Z 9 (Vertreter) (Anm. 1).
+_____________________
+(Anm. 1: Der Verfassungsgerichtshof hat mit Erkenntnis vom 26. Februar 2018, V 45/2017-6, dem Bundesminister für Finanzen zugestellt am 15. März 2018, zu Recht erkannt:
+Die Wortfolge „,ausgenommen jene nach § 1 Z 9 (Vertreter)“ in § 4 Verordnung der Durchschnittssätze für Werbungskosten, BGBl. II 382,2001, wird als gesetzwidrig aufgehoben.(vgl. BGBl. II Nr. 48/2018)
+
+## § 5
+<!-- {"label":"§ 5","id":"NOR40024655","since":"2001-11-01"} -->
+
+§ 5. Werden die Pauschbeträge in Anspruch genommen, dann können daneben keine anderen Werbungskosten aus dieser Tätigkeit geltend gemacht werden.
+
+## § 6
+<!-- {"label":"§ 6","id":"NOR40024656","since":"2001-11-01"} -->
+
+§ 6. Diese Verordnung ist anzuwenden,
+- 1. wenn die Einkommensteuer im Wege des Abzugs vom Arbeitslohn erhoben wird, erstmalig für Lohnzahlungszeiträume, die nach dem 31. Dezember 2001 enden,
+- 2. wenn die Einkommensteuer veranlagt wird, erstmalig bei der Veranlagung für das Kalenderjahr 2002.
