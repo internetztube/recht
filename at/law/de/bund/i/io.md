@@ -61,3 +61,9 @@ Konkursgläubigern, die erst nach der Konkurseröffnung die Forderung durch Abtr
 (1) Die Schlußverteilung darf nicht deshalb aufgeschoben werden, weil noch nicht feststeht, ob und inwieweit Sicherstellungsbeträge zur Deckung von Forderungen an die Masse zurückfallen werden.
 (2) Ist der Eintritt einer Bedingung so unwahrscheinlich, daß die bedingte Forderung gegenwärtig keinen Vermögenswert hat, so ist von dem gerichtlichen Erlage des auf die Forderung entfallenden Betrages Umgang zu nehmen.
 (3) Gläubiger, die gemäß §132, Absatz 4, nur mit dem Ausfalle ihrer Forderung zu befriedigen sind, werden bei der Schlußverteilung nur dann berücksichtigt, wenn die Höhe ihres Ausfalles dem Masseverwalter vor Ablauf der für die Erinnerungen festgesetzten Frist nachgewiesen und vom Konkursgericht genehmigt worden ist.
+
+## § 148
+<!-- {"label":"§ 148","id":"NOR12023390","since":"1925-03-10","amended_by":"BGBl. Nr. 87/1925"} -->
+
+**§148.**
+Die nahen Angehörigen des Gemeinschuldners (§32) sowie Rechtsnachfolger, die deren Forderungen nicht früher als sechs Monate vor der Konkurseröffnung erworben haben, werden bei Berechnung der Mehrheit der Konkursgläubiger und deren Forderungen bei Berechnung der Gesamtsumme der Forderungen nur mitgezählt, wenn sie gegen den Antrag stimmen. Sofern sie die Forderung nach Eintritt der Zahlungsunfähigkeit des Gemeinschuldners von jemandem erworben haben, der kein naher Angehöriger des Gemeinschuldners ist, findet diese Bestimmung keine Anwendung.
