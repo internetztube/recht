@@ -286,6 +286,16 @@ zu errichten, zu erwerben und zu betreiben oder sich an solchen Einrichtungen zu
 **Kostenersatz bei Organtransplantationen für die Anmelde- und Registrierungskosten**
 § 96a. Der Versicherungsträger hat die für eine Organtransplantation notwendigen Anmelde- und Registrierungskosten zu übernehmen. Der entsprechende Betrag wird an den gezahlt, der diese Kosten getragen hat. Das Nähere wird unter Bedachtnahme auf die im Einzelfall vorliegenden besonderen Erfordernisse des Anmelde- und Registrierungsverfahrens in der Satzung des Trägers der Krankenversicherung geregelt; dabei kann der Versicherungsträger unter Bedachtnahme auf seine finanzielle Leistungsfähigkeit auch eine Obergrenze für die Übernahme der Anmelde- und Registrierungskosten vorsehen.
 
+## § 102
+<!-- {"label":"§ 102","id":"NOR12098584","since":"1990-01-01","amended_by":"BGBl. Nr. 643/1989"} -->
+
+**Leistungen aus dem Versicherungsfall der Mutterschaft**
+§ 102. (1) Der Versicherungsfall der Mutterschaft umfaßt die Schwangerschaft, die Entbindung und die sich daraus ergebenden Folgen, soweit diese Folgen nicht als Versicherungsfall der Krankheit anzusehen sind.
+(2) Ärztlicher Beistand, Hebammenbeistand und Beistand durch diplomierte Kinderkranken- und Säuglingsschwestern sind als Pflichtleistungen in sinngemäßer Anwendung des § 91 zu gewähren.
+(3) Heilmittel und Heilbehelfe sind in sinngemäßer Anwendung der Bestimmungen der §§ 92 und 93 zu gewähren.
+(4) Für die Entbindung ist Pflege in einer Krankenanstalt (auch in einem Entbindungsheim) für längstens zehn Tage in sinngemäßer Anwendung der Bestimmungen der §§ 95 bis 98 zu gewähren.
+(Anm.: Abs. 5 aufgehoben durch BGBl. Nr. 589/1981)
+
 ## § 105
 <!-- {"label":"§ 105","id":"NOR12098587","since":"1983-01-01","amended_by":"BGBl. Nr. 648/1982"} -->
 
@@ -690,25 +700,26 @@ Die Überweisungen nach lit. a sind monatlich in der Höhe eines Zwölftels des 
 § 253. Mit dem Wirksamkeitsbeginn dieses Bundesgesetzes treten, soweit nichts anderes bestimmt wird, alle bis dahin geltenden Bestimmungen über die Gewerbliche Selbständigen-Pensionsversicherung und die Gewerbliche Selbständigen-Krankenversicherung außer Kraft.
 
 ## Art. 2
-<!-- {"label":"Art. 2","id":"NOR12161300","since":"1989-01-01"} -->
+<!-- {"label":"Art. 2","id":"NOR12161303","since":"1990-01-01"} -->
 
 **Artikel II**
 **Übergangsbestimmungen**
-**(Anm.: aus BGBl. Nr. 750/1988, zu BGBl. Nr. 560/1978)**
-(1) § 25 Abs. 2 des Gewerblichen Sozialversicherungsgesetzes in der am 31. Dezember 1988 in Geltung gestandenen Fassung ist weiterhin anzuwenden, soweit der für die Ermittlung der Beitragsgrundlage maßgebende Einkommensteuerbescheid Beträge enthält, die auf eine vorzeitige Abschreibung und auf einen nichtentnommenen Gewinn entfallen. Ist die Rücklage für nichtentnommenen Gewinn gewinnerhöhend aufgelöst oder ist eine Investitionsrücklage gegen den Betrag einer vorzeitigen Abschreibung aufgelöst worden, so ist der darauf entfallende Betrag, der bei Ermittlung einer Beitragsgrundlage nach dem Gewerblichen Sozialversicherungsgesetz schon einmal berücksichtigt wurde, im gleichen Ausmaß bei Ermittlung der Beitragsgrundlage über Antrag außer Ansatz zu lassen. Der Antrag ist bis zum 30. Juni des Kalenderjahres beim Versicherungsträger einzubringen, in dem sich die gewinnerhöhende Auflösung bzw. die Auflösung gegen den Betrag einer vorzeitigen Abschreibung auf die Beitragsgrundlage auswirkt. Kann innerhalb dieser Frist der entsprechende rechtskräftige Einkommensteuerbescheid mangels Vorliegens nicht beigebracht werden, so verlängert sich die Antragsfrist bis zum Ablauf des sechsten auf den Eintritt der Rechtskraft des Einkommensteuerbescheides folgenden Kalendermonates.
-(2) § 26a des Gewerblichen Sozialversicherungsgesetzes in der Fassung des Art. I Z 2 ist zur Feststellung der Beitragsgrundlage des Beitragsjahres 1988 mit der Maßgabe anzuwenden, daß der Antrag bis längstens 30. Juni 1989 einzubringen ist. Die Rechtskraft bereits ergangener Entscheidungen steht einer Anwendung dieser Bestimmung nicht entgegen.
-(3) § 123 des Gewerblichen Sozialversicherungsgesetzes in der am 31. Dezember 1987 in Geltung gestandenen Fassung ist vom Amts wegen weiterhin auf männliche Versicherte der Geburtsjahrgänge bis 1927 und auf weibliche Versicherte der Geburtsjahrgänge bis 1932 anzuwenden, wenn dies für den Versicherten (die Versicherte) günstiger ist; die Rechtskraft bereits ergangener Entscheidungen steht dem nicht entgegen.
+**(Anm.: aus BGBl. Nr. 643/1989, zu BGBl. Nr. 560/1978)**
+(1) Der Anwendung der §§ 4 Abs. 3 Z 3 und 130 Abs. 2 lit. a des Gewerblichen Sozialversicherungsgesetzes in der Fassung des Art. I Z 1 und Z 16 steht die Rechtskraft bisher ergangener Entscheidungen nicht entgegen.
+(2) § 25 Abs. 2 erster und zweiter Satz des Gewerblichen Sozialversicherungsgesetzes in der Fassung des Art. I Z 5 lit. a und b ist für die Kalenderjahre 1988 und 1989 mit der Maßgabe anzuwenden, daß der Antrag auf Ausscheiden des Sanierungsgewinnes bzw. der Veräußerungsgewinne bis 31. Dezember 1990 gestellt wird. Die Rechtskraft bereits ergangener Entscheidungen steht dem nicht entgegen.
+(3) Die Bestimmungen des § 60 Abs. 2 des Gewerblichen Sozialversicherungsgesetzes in der Fassung des Art. I Z 11 lit. a sind für Witwen(Witwer)pensionen, die bis 31. Dezember 1989 anfallen, mit der Maßgabe anzuwenden, daß ein Ruhen höchstens mit dem Betrag eintritt, um den das im Monat gebührende Erwerbseinkommen 7 233 S übersteigt.
+(4) § 149 Abs. 4, 7 und 9 bis 12 des Gewerblichen Sozialversicherungsgesetzes in der Fassung des Art. I Z 18 lit. b und c gilt auch für Versicherungsfälle, in denen der Stichtag der Pension, zu der die Ausgleichszulage gewährt werden soll, vor dem 1. Jänner 1990 liegt.
+(5) § 149 Abs. 8 des Gewerblichen Sozialversicherungsgesetzes in der Fassung des Art. I Z 18 lit. c gilt auch für Versicherungsfälle, in denen der Stichtag der Pension, zu der die Ausgleichszulage gewährt werden soll, vor dem 1. Jänner 1990 liegt. Die Ausgleichszulage bzw. der Mehrbetrag an Ausgleichszulage gebührt ab 1. Jänner 1990, wenn der Antrag bis 31. Dezember 1990 beim Versicherungsträger gestellt wird, sonst ab dem der Antragstellung folgenden Monatsersten.
+(6) § 151 Abs. 3 zweiter Satz des Gewerblichen Sozialversicherungsgesetzes in der Fassung des Art. I Z 20 lit. b ist auf Antrag auch auf Leistungsansprüche anzuwenden, die am 31. Dezember 1989 bereits bestehen. Eine sich daraus ergebende Erhöhung der Leistungsansprüche gebührt ab 1. Jänner 1989, wenn der Antrag bis 31. Dezember 1990 gestellt wird, sonst ab dem der Antragstellung folgenden Monatsersten.
 
 ## Art. 3
-<!-- {"label":"Art. 3","id":"NOR12161301","since":"1989-01-01"} -->
+<!-- {"label":"Art. 3","id":"NOR12161304","since":"1990-01-01"} -->
 
 **Artikel III**
 **Schlußbestimmungen**
-**(Anm.: aus BGBl. Nr. 750/1988, zu BGBl. Nr. 560/1978)**
-(1) Für das Geschäftsjahr 1988 beträgt der Finanzierungsrahmen gemäß § 34 Abs. 3 lit. b des Gewerblichen Sozialversicherungsgesetzes in der Fassung des Art. I Z 3 10 Millionen Schilling.
-(2) Soweit nach sozialversicherungsrechtlichen Vorschriften Einheitswerte land(forst)wirtschaftlicher Betriebe heranzuziehen sind, sind hiebei Änderungen dieser Einheitswerte anläßlich der Hauptfeststellung zum 1. Jänner 1988 für die Zeit vor dem 1. Jänner 1990 nicht zu berücksichtigen.
-(3) Dem Art. II der 13. Novelle zum Gewerblichen Sozialversicherungsgesetz, BGBl. Nr. 610/1987, wird folgender Abs. 10 angefügt:
-„(10) § 23 Abs. 3 dritter Satz des Bauern-Sozialversicherungsgesetzes in der am 31. Dezember 1987 in Geltung gestandenen Fassung ist zur Bildung des Versicherungswertes im Rahmen der Ermittlung des Nettoeinkommens aus einem land(forst)wirtschaftlichen Betrieb gemäß § 149 Abs. 5 des Gewerblichen Sozialversicherungsgesetzes weiterhin anzuwenden, wenn diese Bestimmung bei Ansprüchen auf Ausgleichszulagen, die am 31. Dezember 1987 bereits festgestellt waren, für die Ermittlung des Nettoeinkommens herangezogen worden ist.“
+**(Anm.: aus BGBl. Nr. 643/1989, zu BGBl. Nr. 560/1978)**
+(1) Soweit nach sozialversicherungsrechtlichen Vorschriften Einheitswerte land(forst)wirtschaftlicher Betriebe heranzuziehen sind, sind hiebei Änderungen dieser Einheitswerte anläßlich der Hauptfeststellung zum 1. Jänner 1988 für die Zeit vor dem 1. Jänner 1991 nicht zu berücksichtigen.
+(2) Abweichend von den Bestimmungen des § 47 des Gewerblichen Sozialversicherungsgesetzes beträgt für das Jahr 1990 der Anpassungsfaktor (§ 47 des Gewerblichen Sozialversicherungsgesetzes) 1,030.
 
 ## Art. 4
 <!-- {"label":"Art. 4","id":"NOR12161295","since":"1987-01-01"} -->
