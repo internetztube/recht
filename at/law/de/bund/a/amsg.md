@@ -207,15 +207,15 @@ Die Wiederwahl (Z 5) und die Wiederbestellung (Z 6) erfolgt mit einfacher Stimme
 ## § 13
 <!-- {"label":"§ 13","id":"NOR12108610","since":"1994-07-01"} -->
 
-2. ABSCHNITT
-Landesdirektorium
-Zusammensetzung und Mitgliedschaft
+**2. ABSCHNITT**
+**Landesdirektorium**
+**Zusammensetzung und Mitgliedschaft**
 § 13. (1) Das Landesdirektorium besteht aus dem Landesgeschäftsführer als Vorsitzendem, seinem Stellvertreter und vier weiteren Mitgliedern. Je eines dieser weiteren Mitglieder wird vom Bundesminister für Arbeit und Soziales auf Vorschlag der Kammer der gewerblichen Wirtschaft des jeweiligen Bundeslandes, der Vereinigung Österreichischer Industrieller, der Kammer für Arbeiter und Angestellte des jeweiligen Bundeslandes und des Österreichischen Gewerkschaftsbundes bestellt. Für jedes weitere Mitglied ist ein Stellvertreter zu bestellen, der das Mitglied zu vertreten hat, wenn es an der Ausübung seiner Funktion verhindert ist.
-(2) (Anm.: tritt mit 1. 7. 1994 in Kraft)
-(3) (Anm.: tritt mit 1. 7. 1994 in Kraft)
-(4) (Anm.: tritt mit 1. 7. 1994 in Kraft)
-(5) (Anm.: tritt mit 1. 7. 1994 in Kraft)
-(6) (Anm.: tritt mit 1. 7. 1994 in Kraft)
+(2) Das Landesdirektorium kann einen Vertreter der Landesregierung mit beratender Stimme beiziehen, wenn sich das Land an vom Arbeitsmarktservice geförderten arbeitsmarktpolitischen Vorhaben im Ausmaß von mindestens 10 vH der Ausgaben und an Betriebsförderungen gemäß den §§ 27 ff. und 35 ff. des Arbeitsmarktförderungsgesetzes, BGBl. Nr. 31/1969, im Ausmaß von mindestens einem Drittel der Ausgaben, bezogen auf die entsprechenden Aufwendungen im Bundesland, beteiligt.
+(3) Die Funktionsperiode der weiteren Mitglieder (stellvertretenden Mitglieder) des Landesdirektoriums beträgt sechs Jahre; die Wiederbestellung ist zulässig.
+(4) Die weiteren Mitglieder (stellvertretenden Mitglieder) können jederzeit gegenüber dem Bundesminister für Arbeit und Soziales ihren Rücktritt erklären. Der Rücktritt wird mit der schriftlichen Erklärung gegenüber dem Bundesminister für Arbeit und Soziales wirksam. Die Mitgliedschaft (stellvertretende Mitgliedschaft) erlischt, wenn das Mitglied (stellvertretende Mitglied) Mitglied des Vorstandes, Landesgeschäftsführer (Stellvertreter des Landesgeschäftsführers), Mitglied des Verwaltungsrates oder eines Regionalbeirates oder ein bestelltes Mitglied (stellvertretendes Mitglied) Bediensteter des Arbeitsmarktservice wird.
+(5) Der Bundesminister für Arbeit und Soziales hat die Bestellung eines von ihm bestellten Mitgliedes (stellvertretenden Mitgliedes) zu widerrufen, wenn ein wichtiger Grund vorliegt. Ein wichtiger Grund liegt insbesondere bei grober Pflichtverletzung oder dauernder Unfähigkeit zur Ausübung der Funktion vor.
+(6) Scheidet ein Mitglied (stellvertretendes Mitglied) vor Ablauf der Zeit, für die es bestellt ist, aus, so ist für den Rest der Funktionsperiode ein neues Mitglied (stellvertretendes Mitglied) zu bestellen.
 
 ## § 14
 <!-- {"label":"§ 14","id":"NOR12108611","since":"1994-07-01"} -->
@@ -307,15 +307,15 @@ und Schwerpunktaktivitäten für die Konkretisierung und Umsetzung arbeitsmarktp
 ## § 20
 <!-- {"label":"§ 20","id":"NOR12108619","since":"1994-07-01"} -->
 
-2. ABSCHNITT
-Regionalbeirat
-Zusammensetzung und Mitgliedschaft
-§ 20. (1) (Anm.: tritt mit 1. 7. 1994 in Kraft)
+**2. ABSCHNITT**
+**Regionalbeirat**
+**Zusammensetzung und Mitgliedschaft**
+§ 20. (1) Bei jeder regionalen Organisation ist ein Beirat einzurichten (Regionalbeirat).
 (2) Der Beirat besteht aus dem Leiter der regionalen Geschäftsstelle als Vorsitzendem und vier weiteren Mitgliedern. Diese weiteren Mitglieder bestellt das Landesdirektorium auf Vorschlag der Kammer der gewerblichen Wirtschaft des jeweiligen Bundeslandes, der Vereinigung österreichischer Industrieller, der Kammer für Arbeiter und Angestellte des jeweiligen Bundeslandes und des österreichischen Gewerkschaftsbundes. Für jedes Mitglied ist ein Stellvertreter zu bestellen, der das Mitglied zu vertreten hat, wenn es an der Ausübung seiner Funktion verhindert ist.
-(3) (Anm.: tritt mit 1. 7. 1994 in Kraft)
-(4) (Anm.: tritt mit 1. 7. 1994 in Kraft)
-(5) (Anm.: tritt mit 1. 7. 1994 in Kraft)
-(6) (Anm.: tritt mit 1. 7. 1994 in Kraft)
+(3) Die Funktionsperiode der vier weiteren Mitglieder (stellvertretenden Mitglieder) des Beirates beträgt sechs Jahre; die Wiederbestellung ist zulässig.
+(4) Die weiteren Mitglieder (stellvertretenden Mitglieder) können jederzeit gegenüber dem Landesdirektorium den Rücktritt erklären. Der Rücktritt wird mit der schriftlichen Erklärung gegenüber dem Landesdirektorium wirksam. Die Mitgliedschaft (stellvertretende Mitgliedschaft) erlischt, wenn das Mitglied (stellvertretende Mitglied) Mitglied des Vorstandes, Landesgeschäftsführer (Stellvertreter des Landesgeschäftsführers), Mitglied des Verwaltungsrates oder eines Landesdirektoriums oder das weitere Mitglied (stellvertretende Mitglied) Bediensteter des Arbeitsmarktservice wird.
+(5) Das Landesdirektorium hat die Bestellung eines von ihm bestellten Mitgliedes (stellvertretenden Mitgliedes) des Beirates zu widerrufen, wenn ein wichtiger Grund vorliegt. Ein wichtiger Grund liegt insbesondere bei grober Pflichtverletzung oder dauernder Unfähigkeit zur Ausübung der Funktion vor.
+(6) Scheidet ein Mitglied (stellvertretendes Mitglied) vor Ablauf der Zeit, für die es bestellt ist, aus, so ist für den Rest der Funktionsperiode ein neues Mitglied (stellvertretendes Mitglied) zu bestellen.
 
 ## § 21
 <!-- {"label":"§ 21","id":"NOR12108620","since":"1994-07-01"} -->
