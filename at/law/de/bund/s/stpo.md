@@ -1119,13 +1119,15 @@ Nimmt der Staatsanwalt später die vorbehaltene Verfolgung wieder auf, so ist ei
 (7) Auf Antrag des Staatsanwalts oder des Beschuldigten oder von Amts wegen sind Teile der schriftlichen Aufzeichnungen zu vernichten, wenn diese für ein Strafverfahren nicht von Bedeutung sein können oder als Beweismittel nicht verwendet werden dürfen. Dieses Antragsrecht steht auch den am Fernmeldeverkehr beteiligten Personen zu, insoweit die von ihnen geführten Gespräche betroffen sind.
 
 ## § 149d
-<!-- {"label":"§ 149d","id":"NOR12039664","since":"1998-01-01","amended_by":"BGBl. I Nr. 105/1997"} -->
+<!-- {"label":"§ 149d","id":"NOR12039408","since":"1998-07-01","amended_by":"BGBl. I Nr. 105/1997"} -->
 
 **VI. Optische und akustische Überwachung von Personen unter Verwendung technischer Mittel**
 § 149d. (1) Die Überwachung nichtöffentlichen Verhaltens und nichtöffentlicher Äußerungen von Personen unter Verwendung technischer Mittel zur Bild- oder Tonübertragung und zur Bild- oder Tonaufnahme ohne Kenntnis der Betroffenen ist zulässig,
 - 1. wenn und solange der dringende Verdacht besteht, daß eine von der Überwachung betroffene Person eine andere entführt oder sich ihrer sonst bemächtigt hat, und sich die Überwachung auf Vorgänge und Äußerungen zur Zeit und am Ort der Freiheitsentziehung beschränkt,
 - 2. wenn sie sich auf Vorgänge und Äußerungen beschränkt, die zur Kenntnisnahme einer von der Überwachung informierten Person bestimmt sind, und sie zur Aufklärung eines Verbrechens erforderlich erscheint, oder
-(Anm.: Z 3 tritt mit 1.7.1998 in Kraft)
+- 3. wenn die Aufklärung eines mit mehr als zehn Jahren Freiheitsstrafe bedrohten Verbrechens oder eines Verbrechens nach § 278a StGB oder die Aufklärung oder Verhinderung von im Rahmen einer kriminellen Organisation nach § 278a StGB begangenen oder geplanten strafbaren Handlungen ansonsten aussichtslos oder wesentlich erschwert wäre und
+  - a) eine überwachte Person des mit mehr als zehn Jahren Freiheitsstrafe bedrohten Verbrechens oder des Verbrechens nach § 278a StGB dringend verdächtig ist oder
+  - b) Gründe für die Annahme vorliegen, daß eine dringend verdächtige Person (lit. a) mit einer überwachten Person in Kontakt treten werde, es sei denn, daß die überwachte Person gemäß § 152 Abs. 1 Z 4 oder 5 oder gemäß § 31 Abs. 1 des Mediengesetzes von der Verbindlichkeit zur Ablegung eines Zeugnisses gesetzlich befreit ist (§ 152 Abs. 3, § 31 Abs. 2 des Mediengesetzes).
 (2) Die Überwachung nichtöffentlichen Verhaltens von Personen unter Verwendung technischer Mittel zur Bildübertragung oder -aufnahme ohne Kenntnis der Betroffenen ist zum Zweck der Aufklärung einer strafbaren Handlung überdies zulässig,
 - 1. wenn sie sich auf Vorgänge außerhalb einer Wohnung oder sonstiger zum Hauswesen gehöriger Räumlichkeiten (§ 139) beschränkt und ausschließlich zu dem Zweck erfolgt, Gegenstände oder Örtlichkeiten zu beobachten, um das Verhalten von Personen zu erfassen, die mit den Gegenständen in Kontakt treten oder die Örtlichkeit betreten, oder
 - 2. wenn sie ausschließlich zu dem in Z 1 erwähnten Zweck in einer Wohnung oder sonstigen zum Hauswesen gehörigen Räumlichkeit erfolgt, die Aufklärung einer vorsätzlich begangenen, mit mehr als einjähriger Freiheitsstrafe bedrohten strafbaren Handlung ansonsten aussichtslos oder wesentlich erschwert wäre und der Inhaber der Räumlichkeit in die Überwachung ausdrücklich einwilligt.
