@@ -85,25 +85,25 @@ Ein Familienzuschuß darf nur gewährt werden, wenn
 - 5. sich die Förderungswerber verpflichten den Familienzuschuß rückzuerstatten, wenn die Förderung durch unrichtige oder unvollständige Angaben oder Nachweise erwirkt worden ist.
 
 ## § 8
-<!-- {"label":"§ 8","id":"LBG40012064","since":"1992-01-01"} -->
+<!-- {"label":"§ 8","id":"LBG40012081","since":"1993-07-01","amended_by":"LGBl. Nr. 74/1993"} -->
 
 **§ 8**
 **Familienzuschuß**
 (1) Der Familienzuschuß wird ab Antragstellung längstens auf die Dauer von zwölf aufeinanderfolgenden Monaten und bis zur Vollendung des 3. Lebensjahres gewährt. Er kann ab Antragstellung auch rückwirkend für drei Lebensmonate des Kindes gewährt werden, sofern die Förderungsvoraussetzungen für den gesamten Förderungszeitraum vorliegen.
 (2) Grundsätzlich wird der Familienzuschuß, der aus einer monatlichen finanziellen Zuwendung besteht, für jedes Kind im 3. Lebensjahr gewährt.
 (3) In jenen Fällen, in denen kein Anspruch auf Karenzurlaubsgeld besteht, kann der Familienzuschuß auch im 1. oder 2. Lebensjahr des Kindes beantragt werden.
-(4) Die Höhe des Familienzuschusses richtet sich nach dem gewichteten Pro-Kopf-Einkommen der Familie und wird nur gewährt, wenn dieses den Betrag von S 5.000,-- nicht übersteigt. Er beträgt zwischen S 500,-- und S 1.500,--. Die jeweilige Höhe ist aus der Anlage zu diesem Gesetz, die einen integrierten Bestandteil dieses Gesetzes bildet, zu entnehmen.
+(4) Die Höhe des Familienzuschusses richtet sich nach dem gewichteten Pro-Kopf-Einkommen der Familie und wird nur gewährt, wenn dieses den Betrag von S 7.000,-- nicht übersteigt. Er beträgt zwischen S 750,-- und S 2.500,--. Die jeweilige Höhe ist aus der Anlage zu diesem Gesetz, die einen integrierten Bestandteil dieses Gesetzes bildet, zu entnehmen.
 (5) Das gewichtete Pro-Kopf-Einkommen der Familie ergibt sich aus dem anrechenbaren Familieneinkommen, geteilt durch den Gewichtungsfaktor.
 
 ## § 9
-<!-- {"label":"§ 9","id":"LBG40012065","since":"1992-01-01"} -->
+<!-- {"label":"§ 9","id":"LBG12004564","since":"1993-07-01","amended_by":"LGBl. Nr. 74/1993"} -->
 
 **§ 9**
 **Anrechenbares Familieneinkommen**
-(1) Als Einkommen unselbständig Erwerbstätiger und Pensions-, Renten-, Versorgungs- und Ruhegenußbezieher gilt das Einkommen gemäß § 2 Abs. 3 Z 4 des Einkommensteuergesetzes 1988 (EStG 1988), BGBl. Nr. 400, zuletzt geändert durch das Gesetz, BGBl. Nr. 412/1991, abzüglich der Sozialversicherungsbeiträge und der Lohnsteuer. Dem Einkommen sind die Familienbeihilfen und die für besondere Verwendungszwecke bestimmten Zuwendungen und Beihilfen, die entweder zur Abdeckung des Mehraufwandes wegen körperlicher und geistiger Behinderung oder wegen Vorliegens von Hilflosigkeit und Pflegebedürftigkeit gewährt werden, wie z.B. Hilflosenzuschuß, Blindenbeihilfe oder Pflegegeld nach den Bestimmungen des Bgld. Behindertengesetzes, nicht anzurechnen.
+(1) Als Einkommen unselbständig Erwerbstätiger und Pensions-, Renten-, Versorgungs- und Ruhegenußbezieher gilt das Einkommen gemäß § 2 Abs. 3 Z 4 des Einkommensteuergesetzes 1988 (EStG 1988), BGBl. Nr. 400, zuletzt geändert durch das Gesetz, BGBl. Nr. 412/1991, abzüglich der Sozialversicherungsbeiträge und der Lohnsteuer. Dem Einkommen sind die Familienbeihilfen und die für besondere Verwendungszwecke bestimmten Zuwendungen und Beihilfen, die entweder zur Abdeckung des Mehraufwandes wegen körperlicher und geistiger Behinderung oder wegen Vorliegens von Hilflosigkeit und Pflegebedürftigkeit gewährt werden, nicht anzurechnen.
 (2) Als Einkommen gilt bei den Beziehern sonstiger Einkommen das gemäß § 2 Abs. 4 EStG 1988 zu ermittelnde Einkommen laut Einkommensteuerbescheid - abzüglich der ausgewiesenen Einkommensteuer - des der Antragstellung vorangegangenen Kalenderjahres.
 (3) Als Einkommen sind bei nicht buchführungspflichtigen Land- und Forstwirten 4,16 % des Einheitswertes monatlich, zuzüglich des Monatsanteils von außerlandwirtschaftlichen Einkommen, anzunehmen.
-(4) Bei der Ermittlung des Einkommens gemäß Abs. 1 bis 3 sind das Arbeitslosengeld, die Notstandshilfe, das Karenz- und Teilkarenzurlaubsgeld, Teilzeitbeihilfen, Unterhaltszahlungen, Zuschlag zur Geburtenbeihilfe gemäß §§ 35a bis 35f Familienlastenausgleichsgesetz 1967 sowie Pflegegeld für Pflegekinder einzubeziehen.
+(4) Bei der Ermittlung des Einkommens gemäß Abs. 1 bis 3 sind das Arbeitslosengeld, die Notstandshilfe, das Karenz- und Teilkarenzurlaubsgeld, Teilzeitbeihilfen, Unterhaltszahlungen, Zuschlag zur Geburtenbeihilfe gemäß §§ 35a bis 35f Familienlastenausgleichsgesetz 1967 sowie Pflegegeld für Pflegekinder einzubeziehen. Bei inzwischen eingetretener Einkommensverminderung ist unbeschadet des Abs. 2 das tatsächliche Einkommen zum Zeitpunkt der Antragstellung heranzuziehen.
 
 ## § 10
 <!-- {"label":"§ 10","id":"LBG40012066","since":"1992-01-01"} -->
@@ -196,19 +196,19 @@ Die näheren Bestimmungen über die Geschäftsordnung des Familienbeirates, insb
 (2) Verordnungen auf Grund dieses Gesetzes können bereits ab dem auf seine Kundmachung folgenden Tag erlassen werden. Sie dürfen frühestens gleichzeitig mit diesem Gesetz in Kraft gesetzt werden.
 
 ## Anl. 1
-<!-- {"label":"Anl. 1","id":"LBG40012046","since":"1992-01-01"} -->
+<!-- {"label":"Anl. 1","id":"LBG40012083","since":"1993-07-01","amended_by":"LGBl. Nr. 74/1993"} -->
 
 **Anlage zu § 8**
 **Familienzuschuss nach gewichtetem Pro-Kopf-Einkommen**
 | monatlicher Zuschuß | gewichtetes Pro-Kopf-Einkommen |
-| S 1.500,-- | S 4.300,-- |
-| S 1.400,-- | S 4.400,-- |
-| S 1.300,-- | S 4.450,-- |
-| S 1.200,-- | S 4.500,-- |
-| S 1.100,-- | S 4.600,-- |
-| S 1.000,-- | S 4.650,-- |
-| S 900,-- | S 4.700,-- |
-| S 800,-- | S 4.800,-- |
-| S 700,-- | S 4.850,-- |
-| S 600,-- | S 4.900,-- |
-| S 500,-- | S 5.000,-- |
+| S 2.500,-- | S 6.020,-- |
+| S 2.325,-- | S 6.160,-- |
+| S 2.150,-- | S 6.230,-- |
+| S 1.975,-- | S 6.300,-- |
+| S 1.800,-- | S 6.440,-- |
+| S 1.625,-- | S 6.510,-- |
+| S 1.450,-- | S 6.580,-- |
+| S 1.275,-- | S 6.720,-- |
+| S 1.100,-- | S 6.790,-- |
+| S 925,-- | S 6.860,-- |
+| S 750,-- | S 7.000,-- |
