@@ -88,7 +88,7 @@ language_status: "official"
 - 4. die Stückzahl bei Scheidemünzen aus Edelmetallen oder Edelmetallegierungen.
 
 ## § 10
-<!-- {"label":"§ 10","id":"NOR12050019","since":"1989-01-01"} -->
+<!-- {"label":"§ 10","id":"NOR12055254","since":"1996-08-21","amended_by":"BGBl. Nr. 425/1996"} -->
 
 § 10. (1) Die Münze Österreich Aktiengesellschaft kann ausgegebene Scheidemünzen mit Zustimmung des Bundesministers für Finanzen und der Oesterreichischen Nationalbank einziehen, sofern dies aus münzpolitischen Gründen erforderlich ist.
 (2) Vor der Einziehung von Scheidemünzen hat die Münze Österreich Aktiengesellschaft im Amtsblatt zur Wiener Zeitung kundzumachen:
@@ -96,6 +96,7 @@ language_status: "official"
 - 2. Beginn und Ende der Einlieferungsfrist;
 - 3. die Einlieferungsstellen;
 - 4. das Ende der mit längstens 20 Jahren festzusetzenden Frist, innerhalb derer die einzuziehenden Scheidemünzen auch nach Ablauf der Einlieferungsfrist noch bei der Münze Österreich Aktiengesellschaft und an den Schaltern der Oesterreichischen Nationalbank gegen gesetzliche Zahlungsmittel umgewechselt werden können.
+(3) Ab dem Beitritt Österreichs zur dritten Stufe der Wirtschafts- und Währungsunion ist zur Einziehung von Scheidemünzen keine Zustimmung des Bundesministers für Finanzen mehr erforderlich.
 
 ## § 11
 <!-- {"label":"§ 11","id":"NOR12051532","since":"1989-01-01","amended_by":"BGBl. Nr. 22/1992"} -->
@@ -179,14 +180,14 @@ die Anwendung der für Goldmünzen bestehenden devisenrechtlichen Bestimmungen a
 (2) Die Verweise auf das Österreichische Hauptmünzamt (Hauptmünzamt, Münzamt) im Nationalbankgesetz 1984, BGBl. Nr. 50, im Punzierungsgesetz, BGBl. Nr. 68/1954, in der Strafprozeßordnung 1975, BGBl. Nr. 631, und in den in Abs. 1 genannten Bundesgesetzen gelten sinngemäß als Verweise auf die Münze Österreich Aktiengesellschaft.
 
 ## § 21
-<!-- {"label":"§ 21","id":"NOR12051534","since":"1989-01-01","amended_by":"BGBl. Nr. 22/1992"} -->
+<!-- {"label":"§ 21","id":"NOR12055255","since":"1996-08-21","amended_by":"BGBl. Nr. 425/1996"} -->
 
-§ 21. (1) Sammeln sich in den Kassen der Oesterreichischen Nationalbank Silbermünzen im Nennwert von 25, 50, 100 und 500 S an, die bis zum 31. Dezember 1988 ausgegeben wurden und die nicht nach § 10 eingezogen wurden, so ist die Oesterreichische Nationalbank berechtigt,
+§ 21. (1) Sammeln sich in den Kassen der Oesterreichischen Nationalbank Silbermünzen im Nennwert von 25, 50, 100 und 500 S an, die bis zum 31. Dezember 1988 ausgegeben wurden, so ist die Oesterreichische Nationalbank berechtigt,
 - 1. diese Silbermünzen dem Bund zurückzustellen,
 - 2. die Nennwerte der angesammelten Silbermünzen in eine unverzinste Forderung gegen den Bund einzustellen und
 - 3. diese Forderung als Deckung des Gesamtumlaufes (§ 62 Abs. 1 des Nationalbankgesetzes, BGBl. Nr. 50/1984) in ihre Aktiven einzustellen.
 Die dem Bund zurückgestellten Silbermünzen sind einzuschmelzen, der Einschmelzerlös ist zur Tilgung der nach dem ersten Satz entstandenen Bundesschuld zu verwenden.
-(2) Der Bund hat die nach Abs. 1 entstehende Schuld abzüglich jenes Betrages, der 7,5 vH des Nennwertes des Umlaufs der betroffenen Silbermünzen entspricht und nicht in die Tilgung mit einzubeziehen ist, beginnend ab 1992 in jährlichen Raten zu 80 Millionen Schilling zu tilgen. Zum Zweck dieser Tilgung hat die Oesterreichische Nationalbank die Auszahlung des Reingewinnanteiles des Bundes gemäß § 69 Abs. 3 Nationalbankgesetz entsprechend zu verringern.
+(2) Der Bund hat die nach Abs. 1 entstehende Schuld abzüglich jenes Betrages, der 7,5 vH des Nennwertes des Umlaufs der betroffenen Silbermünzen entspricht und nicht in die Tilgung mit einzubeziehen ist, beginnend ab 1992 in jährlichen Raten zu 80 Millionen Schilling zu tilgen. Der Bund hat die am 31. Dezember 2040 noch bestehende tilgbare Schuld im Jahre 2041 und in den vier Folgejahren in gleichen jährlichen Raten zu tilgen. Sammeln sich in den Kassen der Oesterreichischen Nationalbank nach dem 31. Dezember 2040 weitere Silbermünzen gemäß Abs. 1 an, so ist darauf Abs. 1 mit der Maßgabe anzuwenden, daß die daraus entstehende tilgbare Bundesschuld vom Bund unverzüglich nach Aufforderung durch die Oesterreichische Nationalbank zu tilgen ist. Zum Zweck dieser Tilgung hat die Oesterreichische Nationalbank die Auszahlung des Reingewinnanteiles des Bundes gemäß § 69 Abs. 3 Nationalbankgesetz entsprechend zu verringern.
 (3) Die Münze Österreich Aktiengesellschaft und die Oesterreichische Nationalbank oder ein späterer Erwerber der Aktien der Münze Österreich Aktiengesellschaft haben alles zu unternehmen, um ein Ansammeln von Silbermünzen nach Abs. 1 zu vermeiden.
 
 ## § 22
