@@ -249,7 +249,7 @@ in beiden Fällen innerhalb von drei Monaten nach dem Ende der Beschäftigung od
 (7) Zeiten, die gemäß § 14 anwartschaftsbegründend sind, können zur Rahmenfristerstreckung nicht mehr herangezogen werden.
 
 ## Art. 2 § 16
-<!-- {"label":"Art. 2 § 16","id":"NOR40013497","since":"2001-01-01","amended_by":"BGBl. I Nr. 142/2000"} -->
+<!-- {"label":"Art. 2 § 16","id":"NOR40022442","since":"2001-08-08","amended_by":"BGBl. I Nr. 103/2001"} -->
 
 **Ruhen des Arbeitslosengeldes**
 § 16. (1) Der Anspruch auf Arbeitslosengeld ruht während
@@ -261,7 +261,7 @@ in beiden Fällen innerhalb von drei Monaten nach dem Ende der Beschäftigung od
 - f) des Bezuges von Entgelt gemäß § 5 des Entgeltfortzahlungsgesetzes, BGBl. Nr. 399/1974,
 - g) des Aufenthaltes im Ausland, soweit nicht Abs. 3 oder Regelungen auf Grund internationaler Verträge anzuwenden sind,
 - h) des Präsenz- oder Ausbildungs- oder Zivildienstes,
-- i) des Bezuges von Karenzgeld,
+- i) des Bezuges von Karenzgeld oder Teilzeitbeihilfe,
 - j) des Bezuges von Weiterbildungsgeld,
 - k) des Zeitraumes, für den Kündigungsentschädigung gebührt,
 - l) des Zeitraumes, für den Anspruch auf eine Ersatzleistung für Urlaubsentgelt (Urlaubsabfindung, Urlaubsentschädigung) nach dem Urlaubsgesetz, BGBl. Nr. 390/1976, in der jeweils geltenden Fassung besteht oder eine Urlaubsabfindung nach dem Bauarbeiter-Urlaubs- und Abfertigungsgesetz (BUAG), BGBl. Nr. 414/1972, in der jeweils geltenden Fassung gewährt wird, nach Maßgabe des Abs. 4,
@@ -468,11 +468,11 @@ Voraussetzungen des Anspruches
 - 3. nach Beendigung (Unterbrechung) des Karenzgeldbezuges ein unverbrauchter Restanspruch von nicht mehr als 183 Tagen besteht.
 
 ## Art. 2 § 34
-<!-- {"label":"Art. 2 § 34","id":"NOR40017948","since":"2001-04-18","amended_by":"BGBl. I Nr. 33/2001"} -->
+<!-- {"label":"Art. 2 § 34","id":"NOR40022447","since":"2001-08-08","amended_by":"BGBl. I Nr. 103/2001"} -->
 
-**Sicherung der Ersatzzeiten in der Pensionsversicherung**
+Sicherung der Ersatzzeiten in der Pensionsversicherung
 § 34. (1) Wer wegen der Berücksichtigung des Einkommens des Ehepartners (des Lebensgefährten bzw. der Lebensgefährtin) mangels Notlage keinen Anspruch auf Notstandshilfe hat und als Arbeitsloser im Jahr 2000 dem Jahrgang 1940, im Jahr 2001 dem Jahrgang 1940 oder 1941 und im Jahr 2002 dem Jahrgang 1940, 1941 oder 1942 angehört und als Arbeitslose im Jahr 2000 dem Jahrgang 1945, im Jahr 2001 dem Jahrgang 1945 oder 1946 und im Jahr 2002 dem Jahrgang 1945, 1946 oder 1947 angehört, erwirbt für die Dauer der Erfüllung der übrigen Voraussetzungen für die Notstandshilfe eine Ersatzzeit und eine Anspruchsvoraussetzung für die vorzeitige Alterspension bei Arbeitslosigkeit in der Pensionsversicherung aus dem Titel einer Geldleistung aus der Arbeitslosenversicherung.
-(2) Zur Abgeltung der Wirkung als Ersatzzeit in der Pensionsversicherung ist für jede Arbeitslose bzw. für jeden Arbeitslosen im Wege des zuständigen Krankenversicherungsträgers für jeden Tag eines solchen Anspruches ein Beitrag in der Höhe von 22,8 vH des durchschnittlichen Tagsatzes der Notstandshilfe des Vorjahres zu überweisen.
+(2) Zur Abgeltung der Wirkung als Ersatzzeit in der Pensionsversicherung ist für jede Arbeitslose bzw. für jeden Arbeitslosen an den Ausgleichsfonds der Pensionsversicherungsträger für jeden Tag eines solchen Anspruches ein Beitrag in der Höhe von 22,8 vH des durchschnittlichen Tagsatzes der Notstandshilfe des Vorjahres zu überweisen.
 
 ## Art. 2 § 35
 <!-- {"label":"Art. 2 § 35","id":"NOR12098201","since":"1993-01-01","amended_by":"BGBl. Nr. 18/1993"} -->
@@ -549,25 +549,10 @@ Fortbezug der Notstandshilfe
 **Allgemeine Bestimmungen**
 § 38. Soweit in diesem Abschnitt nichts anderes bestimmt ist, sind auf die Notstandshilfe die Bestimmungen des Abschnittes 1 sinngemäß anzuwenden.
 
-## Art. 2 § 39
-<!-- {"label":"Art. 2 § 39","id":"NOR12117763","since":"2000-01-01"} -->
+## Art. 2 § 40
+<!-- {"label":"Art. 2 § 40","id":"NOR40022455","since":"2001-08-08","amended_by":"BGBl. I Nr. 103/2001"} -->
 
 Abschnitt 4
-Sondernotstandshilfe für Mütter oder Väter
-§ 39. (1) Mütter oder Väter haben Anspruch auf Sondernotstandshilfe für die Dauer von 52 Wochen, längstens jedoch bis zur Vollendung des dritten Lebensjahres des Kindes, wenn
-- 1. der Anspruch auf Karenzgeld nach dem Karenzgeldgesetz, BGBl. I Nr. 47/1997, erschöpft ist;
-- 2. sie wegen Betreuung ihres Kindes, dessen Geburt Anlaß für die Gewährung des Karenzgeldes war, keine Beschäftigung annehmen können, weil für dieses Kind keine Unterbringungsmöglichkeit besteht, und
-- 3. mit Ausnahme der Arbeitswilligkeit und der Arbeitsbereitschaft gemäß § 7 Abs. 3 Z 1 die übrigen Voraussetzungen für die Gewährung der Notstandshilfe erfüllt sind.
-(2) § 33 Abs. 5 ist anzuwenden.
-(3) Der Vater kann nur für jene Zeiträume Sondernotstandshilfe beziehen, für die die Mutter nicht ihren Anspruch geltend macht. Ein Wechsel in der Anspruchsberechtigung kann nur einmal erfolgen, nachdem ein Elternteil mindestens drei Monate lang Sondernotstandshilfe bezogen hat, es sei denn, daß der im Bezug stehende Elternteil durch ein unvorhersehbares und unabwendbares Ereignis für eine nicht bloß verhältnismäßig kurze Zeit verhindert ist, das Kind zu betreuen.
-(4) Im übrigen sind die Bestimmungen über die Notstandshilfe, soweit im folgenden nicht anderes bestimmt ist, anzuwenden. § 16 Abs. 1 lit. a, b, c, e, f und j (Ruhen des Arbeitslosengeldes) ist mit der Maßgabe anzuwenden, daß der Anspruch auf Sondernotstandshilfe während des Aufenthaltes im Ausland ruht, soweit der Auslandsaufenthalt drei Monate während eines Sondernotstandshilfeanspruches überschreitet. Die regionale Geschäftsstelle kann auf Antrag das Ruhen der Sondernotstandshilfe wegen Auslandsaufenthaltes nach Anhörung des zuständigen Regionalbeirates aus berücksichtigungswürdigen Gründen nachsehen.
-(5) Arbeitslosigkeit ist auch während der Zeit eines Urlaubes gegen Entfall der Bezüge anzunehmen.
-(6) Dem Antrag auf Gewährung der Sondernotstandshilfe ist eine Bescheinigung der Hauptwohnsitzgemeinde über das Vorhandensein bzw. Nichtvorhandensein einer geeigneten Unterbringungsmöglichkeit für das Kind beizulegen. Die Hauptwohnsitzgemeinde ist im Hinblick auf den gemäß § 2 Abs. 2 des Finanzausgleichsgesetzes 1993, BGBl. Nr. 30, in der Fassung des Bundesgesetzes BGBl. Nr. 853/1995, zu leistenden Kostenersatz an das Arbeitsmarktservice verpflichtet, eine solche Bescheinigung auszustellen. Sie ist dabei an die Sondernotstandshilfeverordnung, BGBl. Nr. 361/1995, in der jeweils geltenden Fassung gebunden. Die Gewährung der Sondernotstandshilfe durch die regionale Geschäftsstelle ist bei Vorliegen einer solchen Bescheinigung über das Vorhandensein einer geeigneten Unterbringungsmöglichkeit nicht zulässig. Im Berufungsverfahren ist bei Berufungseinwendungen betreffend die Unterbringungsmöglichkeit eine Stellungnahme der Bezirksverwaltungsbehörde einzuholen und in freier Beweiswürdigung zu entscheiden.
-
-## Art. 2 § 40
-<!-- {"label":"Art. 2 § 40","id":"NOR12117825","since":"2000-01-01","amended_by":"BGBl. I Nr. 179/1999"} -->
-
-Abschnitt 5
 Krankenversicherung der Leistungsbezieher
 § 40. (1) Die Bezieher von Leistungen nach § 6 Z 1 bis 5 sind während des Leistungsbezuges bei der Gebietskrankenkasse ihres Wohnortes krankenversichert. Für diese Versicherung gelten die Vorschriften des Allgemeinen Sozialversicherungsgesetzes über die gesetzliche Krankenversicherung für Pflichtversicherte, soweit sich nicht aus den folgenden Bestimmungen Abweichendes ergibt.
 (2) Abweichend von Abs. 1 sind während der Bezugsdauer von Arbeitslosengeld gemäß § 18 Abs. 2 lit. b oder c und eines auf diesem Arbeitslosengeldbezug beruhenden Notstandshilfebezuges sowie während der Bezugsdauer von Arbeitslosengeld gemäß § 18 Abs. 5 Bezieher, die während ihres letzten anspruchsbegründenden Dienstverhältnisses bei der Versicherungsanstalt des österreichischen Bergbaues krankenversichert waren, bei dieser Versicherungsanstalt, Bezieher, die während des letzten anspruchsbegründenden Dienstverhältnisses bei einer Betriebskrankenkasse krankenversichert waren, bei dieser Betriebskrankenkasse krankenversichert.
@@ -864,7 +849,7 @@ Strafbestimmungen
 (2) Mit der Vollziehung des § 60 Abs. 2 lit. b ist der Bundesminister für Familie, Jugend und Konsumentenschutz betraut.
 
 ## Art. 7 § 79
-<!-- {"label":"Art. 7 § 79","id":"NOR40018159","since":"2001-05-09","amended_by":"BGBl. I Nr. 47/2001"} -->
+<!-- {"label":"Art. 7 § 79","id":"NOR40022452","since":"2001-08-08","amended_by":"BGBl. I Nr. 103/2001"} -->
 
 **Inkrafttreten**
 § 79. (1) § 14 Abs. 7, § 18 Abs. 8, § 31a Abs. 10 bis 12, § 40a erster Satz und § 60 Abs. 2 lit. b in der Fassung des Bundesgesetzes BGBl. Nr. 833/1992 treten mit 1. Jänner 1993 in Kraft.
@@ -929,9 +914,10 @@ Strafbestimmungen
 (62) Die §§ 11, 12 Abs. 4, 14 Abs. 1 und 2, 19 Abs. 1 und 2, 20 Abs. 1, 21 und 26 in der Fassung des Bundesgesetzes BGBl. I Nr. 142/2000 treten mit 1. Jänner 2001 in Kraft und gelten für neue Ansprüche auf Arbeitslosengeld oder Weiterbildungsgeld und Zuerkennungen von Notstandshilfe, die nach Ablauf des 31. Dezember 2000 anfallen. § 21 in der Fassung des Bundesgesetzes BGBl. I Nr. 142/2000 gilt überdies bei Geltendmachung eines Anspruches auf Fortbezug von Arbeitslosengeld gemäß § 19 nach einem Unterbrechungs- oder Ruhenszeitraum von mehr als 62 Tagen ab 1. Jänner 2002.
 (63) Die §§ 71, 72 und 73 in der Fassung des Bundesgesetzes BGBl. I Nr. 142/2000 treten mit 1. Jänner 2001 in Kraft und sind auf Sachverhalte anzuwenden, die sich nach Ablauf des 31. Dezember 2000 ereignen.
 (64) Die §§ 18 Abs. 7 lit. b und Abs. 9 sowie 36a Abs. 2 und 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 47/2001 treten mit 1. Jänner 2001 in Kraft.
+(65) Die §§ 6, 7, 9, 12, 14, 15, 18, 21, 33, 36, 42, 52 und 69 in der Fassung des Bundesgesetzes BGBl. I Nr. 103/2001 treten mit 1. Jänner 2002 in Kraft.
 
 ## Art. 7 § 80
-<!-- {"label":"Art. 7 § 80","id":"NOR40017949","since":"2001-04-18","amended_by":"BGBl. I Nr. 33/2001"} -->
+<!-- {"label":"Art. 7 § 80","id":"NOR40022453","since":"2001-08-08","amended_by":"BGBl. I Nr. 103/2001"} -->
 
 **Außerkrafttreten**
 § 80. (1) § 18 Abs. 2 lit. c und Abs. 4 sowie die Verordnung des Bundesministers für Arbeit, Gesundheit und Soziales, mit der Regionen festgelegt werden, in denen ältere Arbeitnehmer einen längeren Arbeitslosengeldbezug haben, BGBl. Nr. 635/1991, treten mit Ablauf des 31. Juli 1993 außer Kraft. Vor dem Außerkrafttreten dieser Bestimmung geltend gemachte Ansprüche (§ 46) werden nicht berührt. Eine Geltendmachung liegt auch vor, wenn der Anspruch ruht.
@@ -944,9 +930,10 @@ Strafbestimmungen
 (8) Die §§ 6, 27, 28, 40 Abs. 1, 44 Abs. 1 Z 3 und 50 Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 139/1997 treten mit Ablauf des 31. Dezember 1999 außer Kraft; sie sind jedoch auf laufende Fälle weiter anzuwenden. Für die Bemessung des Grundbetrages des Arbeitslosengeldes nach dem Bezug einer Solidaritätsprämie gilt § 21 Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 139/1997.
 (9) Die §§ 26a und 27 in der Fassung des Bundesgesetzes BGBl. I Nr. 92/2000 und § 28 in der Fassung des Bundesgesetzes BGBl. I Nr. 179/1999 treten mit Ablauf des 31. Dezember 2003 außer Kraft; sie sind jedoch auf laufende Fälle weiter anzuwenden.
 (10) Die §§ 15 Abs. 5 und 18 Abs. 4 in der Fassung des Bundesgesetzes BGBl. I Nr. 92/2000 treten mit Ablauf des 31. Dezember 2003 außer Kraft; sie sind jedoch auf laufende Fälle weiter anzuwenden.
+(11) Abschnitt 4 in der Fassung des Bundesgesetzes BGBl. I Nr. 142/2000 tritt mit 31. Dezember 2001 außer Kraft; auf Ansprüche auf Sondernotstandshilfe, die bereits vor dem 1. Jänner 2002 zuerkannt wurden oder Elternteile betreffen, deren Kind vor dem 1. Juli 2000 geboren wurde, sind die §§ 6 und 39 in der Fassung des Bundesgesetzes BGBl. I Nr. 142/2000 weiter anzuwenden.
 
 ## Art. 7 § 81
-<!-- {"label":"Art. 7 § 81","id":"NOR40018160","since":"2001-05-09","amended_by":"BGBl. I Nr. 47/2001"} -->
+<!-- {"label":"Art. 7 § 81","id":"NOR40022454","since":"2001-08-08","amended_by":"BGBl. I Nr. 103/2001"} -->
 
 **Übergangsrecht**
 § 81. (1) Dienstnehmer, die ihren Anspruch auf Arbeitslosengeld nach Ablauf des 31. Juli 1993 geltend machen, haben Anspruch auf Arbeitslosengeld gemäß § 18 Abs. 2 lit. c in der Fassung des Bundesgesetzes BGBl. Nr. 682/1991 und der auf Grund des § 18 Abs. 4 in der Fassung des Bundesgesetzes BGBl. Nr. 232/1988 erlassenen Verordnung des Bundesministers für Arbeit und Soziales, mit der Regionen festgelegt werden, in denen ältere Arbeitnehmer einen längeren Arbeitslosengeldbezug haben, BGBl. Nr. 635/1991, wenn
@@ -959,6 +946,11 @@ Strafbestimmungen
 (5) Ansprüche auf Grund des § 36a Abs. 3 in der Fassung vor dem Bundesgesetzblatt BGBl. I Nr. 87/1999 können geltend gemacht werden, wenn dies vor dem 23. April 1999 beantragt und noch nicht rechtskräftig entschieden worden ist.
 (6) Für die Festsetzung der Lohnklasse gemäß § 21 in der Fassung des Bundesgesetzes BGBl. I Nr. 101/2000 vor Ablauf des 31. Dezember 2000 angewendete Bemessungsgrundlagen bleiben für die Festsetzung des Grundbetrages gemäß § 21 in der Fassung des Bundesgesetzes BGBl. I Nr. 142/2000 bis zur Erfüllung einer neuen Anwartschaft gewahrt. Wenn das Zuerkennungsjahr der Notstandshilfe vor dem Jahr 1998 liegt, sind die gewahrten Bemessungsgrundlagen mit Wirkung ab 1. Jänner 2001 mit dem für das Zuerkennungsjahr der Notstandshilfe geltenden Aufwertungsfaktor gemäß § 1 Z 3 der Kundmachung BGBl. II Nr. 513/1999 aufzuwerten und für die Bemessung des Grundbetrages des Arbeitslosengeldes heranzuziehen.
 (7) Im Jahr 2001 sind die Beträge gemäß § 20 Abs. 4 sowie gemäß § 21 Abs. 3, 4 und 5 kaufmännisch nicht auf einen Cent, sondern auf volle zehn Groschen zu runden.
+(8) Bei Geltendmachung von Arbeitslosengeld oder Notstandshilfe nach einem Bezug von Karenzgeld sind § 14 Abs. 7 bis 9, § 18 Abs. 8 und § 33 in der Fassung des Bundesgesetzes BGBl. I Nr. 142/2000 weiterhin anzuwenden.
+(9) Bei der Geltendmachung eines Anspruches auf
+- 1. Fortbezug von Arbeitslosengeld gemäß § 19 nach einem Unterbrechungs- oder Ruhenszeitraum von mehr als 62 Tagen oder
+- 2. Zuerkennung von Notstandshilfe oder Fortbezug von Notstandshilfe gemäß § 37 nach einem Unterbrechungs- oder Ruhenszeitraum von mehr als 62 Tagen
+nach dem 31. Dezember 2001, ist der gemäß § 21 Abs. 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 142/2000 im Jahr 2001 festgesetzte Grundbetrag des Arbeitslosengeldes neu festzusetzen. Dabei ist von dem im Jahr 2001 herangezogenen monatlichen Bruttoeinkommen und den zum Zeitpunkt der Geltendmachung nach dem 31. Dezember 2001 maßgeblichen steuer- und abgabenrechtlichen Bestimmungen auszugehen.
 
 ## Art. 24
 <!-- {"label":"Art. 24","id":"NOR12161615","since":"1997-04-25","amended_by":"BGBl. I Nr. 47/1997"} -->
