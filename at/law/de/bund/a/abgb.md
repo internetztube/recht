@@ -970,9 +970,9 @@ Aufgaben des Jugendwohlfahrtsträgers
 (3) Der Jugendwohlfahrtsträger hat Personen, die ein Kind pflegen und erziehen oder gesetzlich vertreten, über seine Vertretungstätigkeit bezüglich dieses Kindes Auskünfte zu erteilen, soweit das Wohl des Kindes hiedurch nicht gefährdet wird.
 
 ## § 215
-<!-- {"label":"§ 215","id":"NOR12017938","since":"1989-07-01","amended_by":"BGBl. Nr. 162/1989"} -->
+<!-- {"label":"§ 215","id":"NOR12038989","since":"1997-05-01","amended_by":"BGBl. Nr. 759/1996"} -->
 
-§ 215. (1) Der Jugendwohlfahrtsträger hat die zur Wahrung des Wohles eines Minderjährigen erforderlichen gerichtlichen Verfügungen im Bereich der Obsorge zu beantragen. Bei Gefahr im Verzug kann er die erforderlichen Maßnahmen der Pflege und Erziehung als Sachwalter vorläufig mit Wirksamkeit bis zur gerichtlichen Entscheidung selbst treffen, wenn er unverzüglich, jedenfalls aber innerhalb von acht Tagen, die erforderlichen gerichtlichen Verfügungen beantragt.
+§ 215. (1) Der Jugendwohlfahrtsträger hat die zur Wahrung des Wohles eines Minderjährigen erforderlichen gerichtlichen Verfügungen im Bereich der Obsorge zu beantragen. Bei Gefahr im Verzug kann er die erforderlichen Maßnahmen der Pflege und Erziehung als Sachwalter vorläufig mit Wirksamkeit bis zur gerichtlichen Entscheidung selbst treffen, wenn er unverzüglich, jedenfalls aber innerhalb von acht Tagen, die erforderlichen gerichtlichen Verfügungen beantragt. Eine einstweilige Verfügung nach § 382b EO und deren Vollzug nach § 382d EO kann der Jugendwohlfahrtsträger als Sachwalter des Minderjährigen beantragen, wenn der sonstige gesetzliche Vertreter einen erforderlichen Antrag nicht unverzüglich gestellt hat; § 212 Abs. 4 gilt hiefür entsprechend.
 (2) Der Jugendwohlfahrtsträger ist erforderlichenfalls vor Verfügungen, die die Pflege und Erziehung eines Minderjährigen betreffen, zu hören, es sei denn, daß durch den damit verbundenen Aufschub der Verfügung das Wohl des Kindes gefährdet wäre. Auf Ersuchen des Gerichtes hat der Jugendwohlfahrtsträger bei der Befragung eines Kindes mitzuwirken oder eine solche selbst vorzunehmen.
 
 ## § 215a

@@ -210,11 +210,11 @@ Thätigkeit der Vollstreckungsorgane.
 (3) Die Vollstreckungsorgane sind auch berechtigt, Schecks zahlungshalber entgegenzunehmen.
 
 ## § 26
-<!-- {"label":"§ 26","id":"NOR12038078","since":"1996-07-01","amended_by":"BGBl. Nr. 519/1995"} -->
+<!-- {"label":"§ 26","id":"NOR12038991","since":"1997-05-01","amended_by":"BGBl. Nr. 759/1996"} -->
 
 §. 26.
 (1) Die Vollstreckungsorgane sind befugt, soweit es der Zweck der Exekution erfordert, die Wohnung des Verpflichteten, dessen Behältnisse, und wenn nötig, mit entsprechender Schonung der Person, selbst die vom Verpflichteten getragene Kleidung zu durchsuchen. Verschlossene Haus-, Wohnungs- und Zimmertüren sowie verschlossene Behältnisse dürfen sie ungeachtet geringfügiger Beschädigungen zum Zweck der Exekution öffnen lassen; Haus- und Wohnungstüren durch Auswechseln des Schlosses jedoch nur dann, wenn der Schlüssel zum neuen Schloß jederzeit behoben werden kann. Wenn jedoch weder der Verpflichtete noch eine zu seiner Familie gehörende oder von ihm zur Obsorge bestellte volljährige Person anwesend ist, sind den vorerwähnten Exekutionshandlungen zwei vertrauenswürdige, volljährige Personen als Zeugen beizuziehen.
-(2) Die Vollstreckungsorgane können behufs Beseitigung eines ihnen entgegengestellten Widerstandes die Unterstützung der Sicherheitsorgane und erforderlichenfalls auch der Gendarmerie unmittelbar nachsuchen. Wegen Erwirkung militärischer Hilfe haben sie sich an den Vorsteher des Executionsgerichtes zu wenden.
+(2) Die Vollstreckungsorgane können zur Beseitigung eines ihnen entgegengestellten Widerstands die den Sicherheitsbehörden zur Verfügung stehenden Organe des öffentlichen Sicherheitsdienstes unmittelbar um Unterstützung ersuchen. Wegen Erwirkung militärischer Hilfe haben sie sich an den Vorsteher des Executionsgerichtes zu wenden.
 (3) Bei Executionen gegen activ dienende Personen der bewaffneten Macht oder der Gendarmerie ist, wenn nicht Gefahr am Verzuge ist, behufs Beseitigung eines Widerstandes die Unterstützung des militärischen Vorgesetzten des Verpflichteten anzusuchen.
 
 ## § 27
@@ -539,10 +539,10 @@ Mutwillensstrafe
 § 54g. Wurde die Exekutionsbewilligung mutwillig erwirkt, so ist dem betreibenden Gläubiger überdies eine vom Gericht mit Rücksicht auf die besonderen Umstände des Einzelfalls, insbesondere auf die Höhe des zu Unrecht in Exekution gezogenen Betrags, zu bemessende Mutwillensstrafe von mindestens 1 000 S aufzuerlegen.
 
 ## § 55
-<!-- {"label":"§ 55","id":"NOR12020978","since":"1989-08-01","amended_by":"BGBl. Nr. 343/1989"} -->
+<!-- {"label":"§ 55","id":"NOR12038992","since":"1997-05-01","amended_by":"BGBl. Nr. 759/1996"} -->
 
-§. 55.
-(1) Die gerichtlichen Entscheidungen und Verfügungen im Executionsverfahren ergehen, soweit in diesem Gesetze nicht etwas anderes geboten ist, ohne vorherige mündliche Verhandlung. Eine vom Gesetze angeordnete Einvernehmung der Parteien oder sonstigen Betheiligten ist an die für mündliche Verhandlungen geltenden Vorschriften nicht gebunden. Sie kann mündlich oder durch das Abfordern schriftlicher Äußerungen und ersterenfalls ohne gleichzeitige Anwesenheit der übrigen einzuvernehmenden Personen und ohne Aufnahme eines Protokolles geschehen; es genügt ein kurzer schriftlicher Actenvermerk über das Ergebnis der Einvernehmung. Ebensowenig erfordert die Einvernehmung, dass jeder der zu befragenden Personen Gelegenheit gegeben wird, sich über die von den übrigen Personen abgegebenen Erklärungen zu äußern.
+**§. 55.**
+(1) Die gerichtlichen Entscheidungen und Verfügungen im Executionsverfahren ergehen, soweit in diesem Gesetze nicht etwas anderes geboten ist, ohne vorherige mündliche Verhandlung. Eine vom Gesetze angeordnete Einvernehmung der Parteien oder sonstigen Betheiligten ist an die für mündliche Verhandlungen geltenden Vorschriften nicht gebunden. Sie kann mündlich oder durch das Abfordern schriftlicher Äußerungen und ersterenfalls ohne gleichzeitige Anwesenheit der übrigen einzuvernehmenden Personen und ohne Aufnahme eines Protokolles geschehen; es genügt ein kurzer schriftlicher Actenvermerk über das Ergebnis der Einvernehmung. Ebensowenig erfordert die Einvernehmung, dass jeder der zu befragenden Personen Gelegenheit gegeben wird, sich über die von den übrigen Personen abgegebenen Erklärungen zu äußern. Jede Partei kann verlangen, daß außer ihrem Bevollmächtigten einer Person ihres Vertrauens die Anwesenheit bei ihrer mündlichen Einvernahme gestattet werde. Der Vertrauensperson kann die Anwesenheit untersagt werden, wenn begründete Besorgnis besteht, daß die Anwesenheit zur Störung der Einvernahme oder zur Erschwerung der Sachverhaltsfeststellung mißbraucht werde.
 (2) Alle für eine beantragte richterliche Entscheidung oder Verfügung wesentlichen Umstände sind von dem Antragsteller zu beweisen. Ausgenommen den Antrag auf Bewilligung der Execution, kann das Gericht auch vor Beschlussfassungen, für die es das Gesetz nicht verlangt, behufs Feststellung der erheblichen Thatsachen die mündliche oder schriftliche Einvernehmung einer oder beider Parteien oder sonstiger Betheiligter anordnen und diese zur Beibringung der nöthigen Urkunden und anderen Beweise auffordern.
 (3) Das Gericht kann jedoch die ihm nöthig scheinenden Aufklärungen auch ohne Vermittlung der Parteien oder sonstigen Betheiligten einholen und zu diesem Zwecke von amtswegen alle hiezu geeigneten Erhebungen pflegen und nach Maßgabe der Vorschriften der Civilprocessordnung die erforderlichen Bescheinigungen oder Beweisaufnahmen anordnen.
 
@@ -1586,12 +1586,12 @@ Das Gericht hat sich spätestens vierzehn Tage vor dem Versteigerungstermine dur
 (2) Für die Besichtigung sind vom Gerichte auf Antrag unter thunlichster Berücksichtigung der Verhältnisse des Verpflichteten und der Anforderungen des ungestörten Wirtschaftsbetriebes bestimmte Tage und Stunden festzusetzen. Die Besichtigungszeit ist den Personen, welche in die Versteigerungsbedingungen und sonstigen Urkunden (§. 170 Z 3) Einsicht nehmen, bekanntzugeben.
 
 ## § 177
-<!-- {"label":"§ 177","id":"NOR12021100","since":"1989-08-01","amended_by":"BGBl. Nr. 343/1989"} -->
+<!-- {"label":"§ 177","id":"NOR12038993","since":"1997-05-01","amended_by":"BGBl. Nr. 759/1996"} -->
 
-**§. 177.**
+§. 177.
 (1) Der Versteigerungstermin ist öffentlich; er ist in der Regel an der Gerichtsstelle abzuhalten. Aus wichtigen Gründen kann die Versteigerung auf Antrag an dem Orte vorgenommen werden, an dem sich die Liegenschaft befindet.
 (2) Bei dem Termine sind nebst den Versteigerungsbedingungen alle das Versteigerungsverfahren betreffenden Urkunden, insbesondere der Catasterauszug, die Bestätigungen über die Steuerleistung, die Protokolle über die vorgenommenen Beschreibungen und Schätzungen, sowie die zum Nachweise der geschehenen Bekanntmachungen und Zustellungen dienenden Urkunden zur Einsicht aufzulegen.
-(3) Die Leitung des Termins und der Versteigerung obliegt dem Richter. Er ist befugt, alle zur Wahrung der Ruhe und Ordnung, sowie zur Hintanhaltung unerlaubter Verabredungen, Einschüchterungen und sonstiger Verhinderungen von Anboten nöthigen Verfügungen zu treffen und sie zwangsweise, erforderlichenfalls mit Unterstützung der Sicherheitsorgane, durchzuführen. Er hat über alle während der Versteigerung von einzelnen Betheiligten vorgebrachten Einwendungen und Anträge zu entscheiden, unbeschadet der Befugnis dieser Personen, gegen die Ertheilung des Zuschlages später Widerspruch zu erheben.
+(3) Die Leitung des Termins und der Versteigerung obliegt dem Richter. Er ist befugt, alle zur Wahrung der Ruhe und Ordnung, sowie zur Hintanhaltung unerlaubter Verabredungen, Einschüchterungen und sonstiger Verhinderungen von Anboten nöthigen Verfügungen zu treffen und sie zwangsweise, erforderlichenfalls mit Unterstützung der den Sicherheitsbehörden zur Verfügung stehenden Organe des öffentlichen Sicherheitsdienstes, durchzuführen. Er hat über alle während der Versteigerung von einzelnen Betheiligten vorgebrachten Einwendungen und Anträge zu entscheiden, unbeschadet der Befugnis dieser Personen, gegen die Ertheilung des Zuschlages später Widerspruch zu erheben.
 
 ## § 178
 <!-- {"label":"§ 178","id":"NOR12021101","since":"1989-08-01","amended_by":"BGBl. Nr. 343/1989"} -->
@@ -3846,21 +3846,21 @@ Zur Sicherung anderer Ansprüche können einstweilige Verfügungen getroffen wer
 - 2. wenn derartige Verfügungen zur Verhütung drohender Gewalt oder zur Abwendung eines drohenden unwiederbringlichen Schadens nöthig erscheinen.
 
 ## § 382
-<!-- {"label":"§ 382","id":"NOR12021334","since":"1990-03-01","amended_by":"BGBl. Nr. 96/1990"} -->
+<!-- {"label":"§ 382","id":"NOR12038994","since":"1997-05-01","amended_by":"BGBl. Nr. 759/1996"} -->
 
-§. 382.
+**§. 382.**
 (1) Sicherungsmittel, die das Gericht je nach Beschaffenheit des im einzelnen Falle zu erreichenden Zweckes auf Antrag anordnen kann, sind insbesondere:
 - 1. die gerichtliche Hinterlegung der beweglichen, in der Gewahrsame des Gegners der gefährdeten Partei befindlichen Sachen, auf deren Herausgabe oder Leistung der von letzterer behauptete oder ihr bereits zuerkannte Anspruch gerichtet ist, oder wenn sich die Sachen zum gerichtlichen Erlage nicht eignen sollten, die Anordnung einer Verwahrung im Sinne des §. 259;
-- 2. die Verwaltung der in Z. 1 bezeichneten beweglichen Sachen oder derjenigen unbeweglichen Sachen oder Rechte, auf welche sich der von der gefährdeten Partei behauptete oder ihr bereits zuerkannte Anspruch bezieht;
+- 2. die Verwaltung der in Z 1 bezeichneten beweglichen Sachen oder derjenigen unbeweglichen Sachen oder Rechte, auf welche sich der von der gefährdeten Partei behauptete oder ihr bereits zuerkannte Anspruch bezieht;
 - 3. die Ermächtigung der gefährdeten Partei, in ihrer Gewahrsame befindliche Sachen des Gegners, auf welche sich ein von ihr behaupteter oder ihr bereits zuerkannter Anspruch bezieht, bis zur rechtskräftigen Entscheidung über diesen Anspruch zurückbehalten zu dürfen;
-- 4. das an den Gegner der gefährdeten Partei gerichtete Gebot, einzelne Handlungen vorzunehmen, die zur Erhaltung der in Z. 1 und 2 bezeichneten Sachen oder zur Erhaltung des gegenwärtigen Zustandes nothwendig erscheinen;
-- 5. das an den Gegner der gefährdeten Partei gerichtete Verbot einzelner nachtheiliger Handlungen oder der Vornahme bestimmter oder aller Veränderungen an den in Z. 1 und 2 bezeichneten Sachen;
+- 4. das an den Gegner der gefährdeten Partei gerichtete Gebot, einzelne Handlungen vorzunehmen, die zur Erhaltung der in Z 1 und 2 bezeichneten Sachen oder zur Erhaltung des gegenwärtigen Zustandes nothwendig erscheinen;
+- 5. das an den Gegner der gefährdeten Partei gerichtete Verbot einzelner nachtheiliger Handlungen oder der Vornahme bestimmter oder aller Veränderungen an den in Z 1 und 2 bezeichneten Sachen;
 - 6. das gerichtliche Verbot der Veräußerung, Belastung oder Verpfändung von Liegenschaften oder Rechten, die in einem öffentlichen Buche eingetragen sind und auf welche sich der von der gefährdeten Partei behauptete oder ihr bereits zuerkannte Anspruch bezieht;
 - 7. das gerichtliche Drittverbot, wenn der Gegner der gefährdeten Partei an eine dritte Person einen Anspruch auf Leistung oder Herausgabe von Sachen zu stellen hat, auf welche sich der von der gefährdeten Partei behauptete oder ihr bereits zuerkannte Anspruch bezieht. Dieses Verbot wird dadurch vollzogen, dass dem Gegner der gefährdeten Partei jede Verfügung über seinen Anspruch wider den Dritten und insbesondere die Empfangnahme jener Sachen untersagt und an den Dritten der Befehl gerichtet wird, bis auf weitere gerichtliche Anordnung die dem Gegner der gefährdeten Partei gebürenden Sachen weder auszufolgen noch sonst in Ansehung ihrer etwas zu unternehmen, was die Executionsführung darauf vereiteln oder erheblich erschweren könnte;
   - 8. a) die Bestimmung eines einstweilen von einem Ehegatten oder einem geschiedenen Ehegatten dem anderen oder von einem Elternteil seinem Kind zu leistenden Unterhalts, jeweils im Zusammenhang mit einem Verfahren auf Leistung des Unterhalts; handelt es sich um die Unterhaltspflicht des Vaters eines unehelichen Kindes, so gilt dies nur, wenn die Vaterschaft festgestellt ist; im Fall des Unterhalts des Ehegatten oder eines ehelichen Kindes genügt der Zusammenhang mit einem Verfahren auf Scheidung, Aufhebung oder Nichtigerklärung der Ehe;
-  - b) im Zusammenhang mit einem Verfahren auf Scheidung, Aufhebung oder Nichtigerklärung der Ehe der Auftrag an einen Ehegatten zum Verlassen der Wohnung, die der Befriedigung des dringenden Wohnbedürfnisses des anderen Teiles dient, wenn jener diesem das weitere Zusammenleben unerträglich macht, besonders ihn erheblich körperlich bedroht;
+(Anm.: lit. b aufgehoben durch BGBl. Nr. 759/1996)
   - c) die einstweilige Regelung der Benützung oder die einstweilige Sicherung ehelichen Gebrauchsvermögens und ehelicher Ersparnisse im Zusammenhang mit einem Verfahren auf Aufteilung dieses Vermögens oder im Zusammenhang mit einem Verfahren auf Scheidung, Aufhebung oder Nichtigerklärung der Ehe.
-(2) Der Auftrag an einen Ehegatten zum Verlassen der Wohnung nach Abs. 1 Z 8 lit. b kann auch ohne Zusammenhang mit einem Verfahren auf Scheidung, Aufhebung oder Nichtigerklärung der Ehe erteilt werden, doch darf, solange ein solches Verfahren nicht anhängig ist, die Zeit, für welche derartige Verfügungen getroffen werden, insgesamt drei Monate nicht übersteigen.
+(Anm.: Abs. 2 aufgehoben durch BGBl. Nr. 759/1996)
 
 ## § 382a
 <!-- {"label":"§ 382a","id":"NOR12021335","since":"1990-03-01","amended_by":"BGBl. Nr. 96/1990"} -->
@@ -3870,6 +3870,48 @@ Zur Sicherung anderer Ansprüche können einstweilige Verfügungen getroffen wer
 (3) Großeltern können nach Abs.1 nicht zu vorläufigem Unterhalt verpflichtet werden, der Vater eines unehelichen Minderjährigen nur, wenn seine Vaterschaft festgestellt ist.
 (4) Das Vorbringen des Minderjährigen ist für bescheinigt zu halten, soweit sich aus den Pflegschaftsakten, die ihn betreffen, nichts anderes ergibt. Über den Antrag ist ohne Anhörung des Elternteils unverzüglich zu entscheiden.
 (5) Die Möglichkeit der Anordnung einer einstweiligen Verfügung nach §382 Abs.1 Z8 lit.a bleibt unberührt.
+
+## § 382b
+<!-- {"label":"§ 382b","id":"NOR12038995","since":"1997-05-01","amended_by":"BGBl. Nr. 759/1996"} -->
+
+Schutz vor Gewalt in der Familie
+§ 382b. (1) Das Gericht hat einer Person, die einem nahen Angehörigen durch einen körperlichen Angriff, eine Drohung mit einem solchen oder ein die psychische Gesundheit erheblich beeinträchtigendes Verhalten das weitere Zusammenleben unzumutbar macht, auf dessen Antrag
+- 1. das Verlassen der Wohnung und deren unmittelbarer Umgebung aufzutragen und
+- 2. die Rückkehr in die Wohnung und deren unmittelbare Umgebung zu verbieten,
+wenn die Wohnung der Befriedigung des dringenden Wohnbedürfnisses des Antragstellers dient.
+(2) Das Gericht hat einer Person, die einem nahen Angehörigen durch einen körperlichen Angriff, eine Drohung mit einem solchen oder ein die psychische Gesundheit erheblich beeinträchtigendes Verhalten das weitere Zusammentreffen unzumutbar macht, auf dessen Antrag
+- 1. den Aufenthalt an bestimmt zu bezeichnenden Orten zu verbieten und
+- 2. aufzutragen, das Zusammentreffen sowie die Kontaktaufnahme mit dem Antragsteller zu vermeiden,
+soweit dem nicht schwerwiegende Interessen des Antragsgegners zuwiderlaufen.
+(3) Nahe Angehörige im Sinn der Abs. 1 und 2 sind:
+  - 1. a) Ehegatten und Lebensgefährten,
+  - b) Geschwister und Verwandte in gerader Linie, einschließlich der Wahl- und Pflegekinder sowie der Wahl- und Pflegeeltern,
+  - c) die Ehegatten und Lebensgefährten der unter lit. b genannten Personen,
+  - 2. a) Verwandte in gerader Linie, einschließlich der Wahl- und Pflegekinder und der Wahl- und Pflegeeltern, des Ehegatten oder Lebensgefährten, sowie
+  - b) Geschwister des Ehegatten oder Lebensgefährten,
+wenn sie mit dem Antragsgegner in häuslicher Gemeinschaft leben oder innerhalb der letzten drei Monate vor Antragstellung gelebt haben.
+(4) Eine einstweilige Verfügung nach Abs. 1 oder 2 kann unabhängig vom Fortbestehen der häuslichen Gemeinschaft der Parteien und auch ohne Zusammenhang mit einem Verfahren auf Scheidung, Aufhebung oder Nichtigerklärung der Ehe, einem Verfahren über die Aufteilung des ehelichen Gebrauchsvermögens und der ehelichen Ersparnisse oder einem Verfahren zur Klärung der Benützungsberechtigung an der Wohnung erlassen werden, doch darf, solange ein solches Verfahren nicht anhängig ist, die Zeit, für die eine derartige Verfügung getroffen wird, insgesamt drei Monate nicht übersteigen.
+
+## § 382c
+<!-- {"label":"§ 382c","id":"NOR12038996","since":"1997-05-01","amended_by":"BGBl. Nr. 759/1996"} -->
+
+Verfahren und Anordnung
+§ 382c. (1) Von der Anhörung des Antragsgegners vor Erlassung der einstweiligen Verfügung nach § 382b Abs. 1 ist insbesondere abzusehen, wenn eine weitere Gefährdung durch den Antragsgegner unmittelbar droht. Dies kann sich vor allem aus einem Bericht der Sicherheitsbehörde ergeben, den das Gericht von Amts wegen beizuschaffen hat; die Sicherheitsbehörden sind verpflichtet, solche Berichte den Gerichten unverzüglich zu übersenden. Wird jedoch der Antrag ohne unnötigen Aufschub nach einem Rückkehrverbot gestellt (§ 38a Abs. 7 SPG), ist dieser dem Antragsgegner unverzüglich zuzustellen.
+(2) Der Auftrag zum Verlassen der Wohnung ist, wenn der Antragsteller nichts anderes beantragt, dem Antragsgegner durch das Vollstreckungsorgan beim Vollzug zuzustellen. Dieser Zeitpunkt ist dem Antragsteller mitzuteilen.
+(3) Vom Inhalt des Beschlusses, mit dem über einen Antrag auf Erlassung einer einstweiligen Verfügung nach § 382b entschieden wird, und von einem Beschluß, mit dem die einstweilige Verfügung aufgehoben wird, sind auch
+- 1. im örtlichen Wirkungsbereich einer Bundespolizeidirektion diese, sonst die örtlich zuständige Bezirksverwaltungsbehörde als Sicherheitsbehörde,
+- 2. ist eine der Parteien minderjährig, auch der örtlich zuständige Jugendwohlfahrtsträger
+unverzüglich zu verständigen.
+(4) Hat der Antragsgegner gegenüber Organen des öffentlichen Sicherheitsdienstes aus Anlaß einer Wegweisung nach § 38a Abs. 3 SPG eine Abgabestelle bekanntgegeben, so gilt diese als Abgabestelle für das gerichtliche Verfahren. Hat der Antragsgegner eine solche Bekanntgabe trotz Hinweises auf die Rechtsfolgen unterlassen, so können die Zustellungen im Verfahren über die einstweilige Verfügung durch Hinterlegung so lange ohne vorausgehenden Zustellversuch vorgenommen werden (§§ 8 und 23 Zustellgesetz), bis dem Gericht eine Abgabestelle bekanntgegeben wird.
+
+## § 382d
+<!-- {"label":"§ 382d","id":"NOR12038997","since":"1997-05-01","amended_by":"BGBl. Nr. 759/1996"} -->
+
+Vollzug
+§ 382d. (1) Einstweilige Verfügungen nach § 382b Abs. 1 sind sofort von Amts wegen oder auf Antrag zu vollziehen.
+(2) Das Vollstreckungsorgan hat den Antragsgegner aus der Wohnung zu weisen und ihm alle Schlüssel zur Wohnung abzunehmen und bei Gericht zu erlegen. Es hat dem Antragsgegner Gelegenheit zur Mitnahme seiner persönlichen Wertsachen und Dokumente sowie jener Sachen zu gewähren, die seinem alleinigen persönlichen Gebrauch oder der Ausübung seines Berufs dienen.
+(3) Ist der Antragsgegner beim Vollzug nicht anwesend, so hat ihm das Vollstreckungsorgan auf seinen Antrag binnen zweier Tage Gelegenheit zu geben, seine Sachen im Sinn des Abs. 2 aus der Wohnung abzuholen. Auf dieses Recht ist der Antragsgegner vom Vollstreckungsorgan durch Hinterlassung einer Nachricht an der Wohnungstüre hinzuweisen.
+(4) Das Gericht kann auch die Sicherheitsbehörden mit dem Vollzug einer einstweiligen Verfügung nach § 382b Abs. 1 durch die ihnen zur Verfügung stehenden Organe des öffentlichen Sicherheitsdienstes beauftragen. In diesem Fall sind diese Organe als Vollstreckungsorgane jeweils auf Ersuchen des Antragstellers verpflichtet, den einer einstweiligen Verfügung nach § 382b Abs. 1 entsprechenden Zustand durch unmittelbare Befehls- und Zwangsgewalt herzustellen und dem Gericht, das die einstweilige Verfügung erlassen hat, darüber zu berichten.
 
 ## § 383
 <!-- {"label":"§ 383","id":"NOR12021336","since":"1990-03-01","amended_by":"BGBl. Nr. 96/1990"} -->
@@ -3905,13 +3947,13 @@ Zur Sicherung anderer Ansprüche können einstweilige Verfügungen getroffen wer
 (3) Die Kosten einer solchen, nicht im öffentlichen Haftlocale zu vollziehenden Haft und insbesondere die mit der entsprechenden Überwachung des Verhafteten verbundenen Kosten hat dieser selbst zu tragen. Die Bestimmungen des §. 366 finden auf diese Kosten in der Art Anwendung, dass bei nicht rechtzeitigem Vorauserlag der Kosten der Verhaftete in das öffentliche Haftlocal zu bringen ist.
 
 ## § 387
-<!-- {"label":"§ 387","id":"NOR12021340","since":"1990-03-01","amended_by":"BGBl. Nr. 96/1990"} -->
+<!-- {"label":"§ 387","id":"NOR12038998","since":"1997-05-01","amended_by":"BGBl. Nr. 759/1996"} -->
 
 Zuständigkeit.
 §. 387.
 (1) Für die Bewilligung einstweiliger Verfügungen, für die zu deren Durchführung nothwendigen Anordnungen, sowie für die aus Anlass solcher Verfügungen sich ergebenden sonstigen Antragstellungen und Verhandlungen ist, falls in diesem Gesetze nichts anderes bestimmt wird, das Gericht zuständig, vor welchem der Process in der Hauptsache oder das Executionsverfahren, in Ansehung deren eine Verfügung getroffen werden soll, zur Zeit des ersten Antrages anhängig ist.
 (2) Falls solche Verfügungen vor Einleitung eines Rechtsstreites oder nach rechtskräftigem Abschlusse desselben, jedoch vor Beginn der Execution beantragt werden, ist für die bezeichneten Bewilligungen Anordnungen, Antragstellungen und Verhandlungen das Bezirksgericht zuständig, bei dem der Gegner der gefährdeten Partei zur Zeit der ersten Antragstellung seinen allgemeinen Gerichtsstand in Streitsachen hat, wenn aber ein solcher für ihn im Geltungsgebiete dieses Gesetzes nicht begründet ist, das inländische Bezirksgericht, in dessen Sprengel sich die Sache befindet, in Ansehung deren eine Verfügung getroffen werden soll, oder der Drittschuldner seinen Wohnsitz, Sitz oder Aufenthalt hat, oder in dessen Sprengel sonst die dem Vollzuge der einstweiligen Verfügung dienende Handlung vorzunehmen ist.
-(3) Abweichend vom Abs. 2 ist auch in diesen Fällen das Gericht zuständig, das für den Prozeß in der Hauptsache zuständig wäre, wenn es sich um einstweilige Verfügungen nach § 382 Abs. 1 Z 8 oder solche wegen unlauteren Wettbewerbs, nach dem Urheberrechtsgesetz oder nach den §§ 28 bis 30 des Konsumentenschutzgesetzes handelt.
+(3) Abweichend vom Abs. 2 ist auch in diesen Fällen das Gericht zuständig, das für den Prozeß in der Hauptsache zuständig wäre, wenn es sich um einstweilige Verfügungen nach § 382 Abs. 1 Z 8 oder nach § 382b oder solche wegen unlauteren Wettbewerbs, nach dem Urheberrechtsgesetz oder nach den §§ 28 bis 30 des Konsumentenschutzgesetzes handelt. Wird nur eine einstweilige Verfügung nach § 382b Abs. 2 beantragt, so ist das Bezirksgericht zuständig, in dessen Sprengel der Antragsteller seinen gewöhnlichen Aufenthalt hat.
 
 ## § 388
 <!-- {"label":"§ 388","id":"NOR12021341","since":"1983-05-01","amended_by":"BGBl. Nr. 135/1983"} -->
@@ -3929,14 +3971,14 @@ Zuständigkeit.
 (2) Bei Forderungen ist insbesondere der geschuldete Geldbetrag oder der Geldwert des sonst zu leistenden Gegenstandes und, falls die antragstellende Partei statt der beantragten einstweiligen Verfügung mit der Sicherstellung durch gerichtliche Hinterlegung einer bestimmten Geldsumme sich begnügen zu wollen erklärt, diese Geldsumme anzugeben.
 
 ## § 390
-<!-- {"label":"§ 390","id":"NOR12021343","since":"1990-03-01","amended_by":"BGBl. Nr. 96/1990"} -->
+<!-- {"label":"§ 390","id":"NOR12038999","since":"1997-05-01","amended_by":"BGBl. Nr. 759/1996"} -->
 
 Anordnung.
 §. 390.
 (1) Das Gericht kann bei nicht ausreichender Bescheinigung des von der antragstellenden Partei behaupteten Anspruches eine einstweilige Verfügung anordnen, wenn die dem Gegner hieraus drohenden Nachtheile durch Geldersatz ausgeglichen werden können und vom Antragsteller zu diesem Zwecke eine vom Gerichte nach freiem Ermessen zu bestimmende Sicherheit geleistet wird.
 (2) Das Gericht kann die Bewilligung einer einstweiligen Verfügung nach Lage der Umstände von einer solchen Sicherheitsleistung abhängig machen, wenngleich die antragstellende Partei die ihr obliegenden Bescheinigungen in genügender Art beigebracht hat.
 (3) In diesen Fällen darf mit dem Vollzuge der Verfügung nicht vor Nachweis des gerichtlichen Erlages der zu leistenden Sicherheit begonnen werden.
-(4) Die Bewilligung einer einstweiligen Verfügung nach dem § 382 Abs. 1 Z 8 lit. a oder dem § 382a kann nicht von einer Sicherheitsleistung abhängig gemacht werden.
+(4) Die Bewilligung einer einstweiligen Verfügung nach dem § 382 Abs. 1 Z 8 lit. a, § 382a oder § 382b kann nicht von einer Sicherheitsleistung abhängig gemacht werden.
 
 ## § 391
 <!-- {"label":"§ 391","id":"NOR12021344","since":"1989-08-01","amended_by":"BGBl. Nr. 343/1989"} -->
@@ -3953,11 +3995,11 @@ Anordnung.
 (2) Unter mehreren im einzelnen Falle gleich anwendbaren Verfügungen ist diejenige zu bewilligen, die zur Hintanhaltung der nach den besonderen Verhältnissen zu besorgenden Gefährdung am geeignetsten ist, bei gleicher Eignung aber die den Gegner der gefährdeten Partei am wenigsten beschwerende Verfügung.
 
 ## § 393
-<!-- {"label":"§ 393","id":"NOR12021346","since":"1990-03-01","amended_by":"BGBl. Nr. 96/1990"} -->
+<!-- {"label":"§ 393","id":"NOR12039000","since":"1997-05-01","amended_by":"BGBl. Nr. 759/1996"} -->
 
 §. 393.
 (1) Einstweilige Verfügungen werden stets auf Kosten der antragstellenden Partei getroffen, unbeschadet eines ihr zustehenden Anspruches auf Ersatz dieser Kosten. Dies gilt insbesondere auch von den Kosten des Erlages, der Verwahrung oder Verwaltung mit Verbot belegter Sachen (§. 385).
-(2) Im Verfahren über einstweilige Verfügungen nach § 382 Abs. 1 Z 8 lit. b und Abs. 2 richtet sich die Kostenersatzpflicht nach den Bestimmungen der ZPO.
+(2) Im Verfahren über einstweilige Verfügungen nach § 382b richtet sich die Kostenersatzpflicht nach den Bestimmungen der ZPO.
 (3) Bei Bewilligung einer einstweiligen Verfügung kann, auch außer dem Falle der Anordnung einer Haft, der antragstellenden Partei aufgetragen werden, den zur Vollziehung der erlassenen Verfügung erforderlichen Geldbetrag im vorhinein in der Gerichtskanzlei zu erlegen. Vor Nachweis dieses Erlages darf mit der Vollziehung der Verfügung nicht begonnen werden.
 
 ## § 394

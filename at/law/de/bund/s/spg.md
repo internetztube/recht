@@ -401,6 +401,18 @@ Wegweisung
 (2) Besteht an einem bestimmten Ort eine allgemeine Gefahr für Leben oder Gesundheit mehrerer Menschen oder für Eigentum oder Umwelt in großem Ausmaß, so sind die Organe des öffentlichen Sicherheitsdienstes ermächtigt, jedermann aus dem Gefahrenbereich zu weisen, solange die Sicherheitsbehörde nicht selbst gemäß § 36 Abs. 2 einschreiten kann.
 (3) Die Organe des öffentlichen Sicherheitsdienstes sind außerdem ermächtigt, jedermann aus einem Gefahrenbereich zu weisen, dessen Leben und Gesundheit dadurch gefährdet sind, daß einem gefährlichen Angriff ein Ende gesetzt wird.
 
+## § 38a
+<!-- {"label":"§ 38a","id":"NOR12065719","since":"1997-05-01","amended_by":"BGBl. Nr. 759/1996"} -->
+
+Wegweisung und Rückkehrverbot bei Gewalt in Wohnungen
+§ 38a. (1) Ist auf Grund bestimmter Tatsachen, insbesondere wegen eines vorangegangenen gefährlichen Angriffs, anzunehmen, es stehe ein gefährlicher Angriff auf Leben, Gesundheit oder Freiheit bevor, so sind die Organe des öffentlichen Sicherheitsdienstes ermächtigt, einen Menschen, von dem die Gefahr ausgeht, aus einer Wohnung, in der ein Gefährdeter wohnt, und deren unmittelbarer Umgebung wegzuweisen. Sie haben ihm zur Kenntnis zu bringen, auf welchen räumlichen Bereich sich die Wegweisung bezieht; dieser Bereich ist nach Maßgabe der Erfordernisse eines wirkungsvollen vorbeugenden Schutzes zu bestimmen.
+(2) Die Organe des öffentlichen Sicherheitsdienstes sind überdies ermächtigt, dem Betroffenen die Rückkehr in den nach Abs. 1 bestimmten Bereich zu untersagen; die Ausübung von Zwangsgewalt zur Durchsetzung dieses Rückkehrverbotes ist jedoch unzulässig. Bei einem Verbot, in die eigene Wohnung zurückzukehren, ist besonders darauf Bedacht zu nehmen, daß dieser Eingriff in das Privatleben des Betroffenen die Verhältnismäßigkeit (§ 29) wahrt. Die Organe des öffentlichen Sicherheitsdienstes sind ermächtigt, dem Betroffenen alle in seiner Gewahrsame befindlichen Schlüssel zur Wohnung abzunehmen; sie sind verpflichtet, ihm Gelegenheit zu geben, dringend benötigte Gegenstände des persönlichen Bedarfs mitzunehmen und sich darüber zu informieren, welche Möglichkeiten er hat, unterzukommen.
+(3) Im Falle eines Rückkehrverbotes sind die Organe des öffentlichen Sicherheitsdienstes verpflichtet, vom Betroffenen die Bekanntgabe einer Abgabestelle für Zwecke der Zustellung einer Information über die Aufhebung des Rückkehrverbotes oder einer einstweiligen Verfügung nach § 382b EO zu verlangen. Unterläßt er dies, kann die Zustellung solcher Schriftstücke so lange durch Hinterlegung ohne vorausgehenden Zustellversuch erfolgen, bis eine Bekanntgabe erfolgt; darauf ist der Betroffene hinzuweisen.
+(4) Die Organe des öffentlichen Sicherheitsdienstes sind weiters verpflichtet, den Gefährdeten von der Möglichkeit einer einstweiligen Verfügung nach § 382b EO und von geeigneten Opferschutzeinrichtungen (§ 25 Abs. 2) zu informieren.
+(5) Bei der Dokumentation der Anordnung eines Rückkehrverbotes ist nicht bloß auf die für das Einschreiten maßgeblichen Umstände, sondern auch auf jene Bedacht zu nehmen, die für ein Verfahren nach § 382b EO von Bedeutung sein können.
+(6) Die Anordnung eines Rückkehrverbotes ist der Sicherheitsbehörde unverzüglich bekanntzugeben und von dieser binnen 48 Stunden zu überprüfen. Hiezu kann die Sicherheitsbehörde alle Einrichtungen und Stellen beiziehen, die zur Feststellung des maßgeblichen Sachverhaltes beitragen können. Die Bezirksverwaltungsbehörde als Sicherheitsbehörde kann überdies die im öffentlichen Sanitätsdienst stehenden Ärzte heranziehen. Sie hat, sobald sich ergibt, daß die Voraussetzungen für die Anordnung des Rückkehrverbotes nicht mehr bestehen, dieses aufzuheben und hievon den Betroffenen und den Gefährdeten unverzüglich in Kenntnis zu setzen. Die nach Abs. 2 abgenommenen Schlüssel sind mit Aufhebung des Rückkehrverbotes dem Betroffenen auszufolgen, im Falle eines Antrages auf Erlassung einer einstweiligen Verfügung nach § 382b EO bei Gericht zu erlegen.
+(7) Das Rückkehrverbot endet mit Ablauf des siebenten Tages nach seiner Anordnung; es endet in jenen Fällen, in denen das Gericht die Sicherheitsbehörde von einem ohne unnötigen Aufschub eingebrachten Antrag auf Erlassung einer einstweiligen Verfügung nach § 382b EO in Kenntnis gesetzt hat, mit dem vom Gericht bekanntgegebenen Tag der Entscheidung, spätestens jedoch nach 14 Tagen.
+
 ## § 39
 <!-- {"label":"§ 39","id":"NOR12063341","since":"1993-05-01"} -->
 
@@ -586,7 +598,7 @@ personenbezogene Daten verarbeiten, die sie in Vollziehung von Bundes- oder Land
 (3) Außerdem dürfen die Sicherheitsbehörden für Zwecke des vorbeugenden Schutzes von Organwaltern verfassungsmäßiger Einrichtungen (§ 22 Abs. 1 Z 2) und von Vertretern ausländischer Staaten, internationaler Organisationen oder anderer Völkerrechtssubjekte (§ 22 Abs. 1 Z 3) Sicherheitsüberprüfungen von Menschen vornehmen, die sich im räumlichen Umfeld der Geschützten aufhalten.
 
 ## § 56
-<!-- {"label":"§ 56","id":"NOR12063358","since":"1993-05-01"} -->
+<!-- {"label":"§ 56","id":"NOR12065720","since":"1997-05-01","amended_by":"BGBl. Nr. 759/1996"} -->
 
 **Zulässigkeit der Übermittlung**
 § 56. (1) Die Sicherheitsbehörden dürfen – abgesehen von den Fällen des § 7 Abs. 1 Z 3 des Datenschutzgesetzes und des § 57 Abs. 3 – personenbezogene Daten nur übermitteln
@@ -597,6 +609,7 @@ personenbezogene Daten verarbeiten, die sie in Vollziehung von Bundes- oder Land
 - 5. anderen inländischen Behörden, soweit dies ausdrücklich gesetzlich vorgesehen ist oder für den Empfänger eine wesentliche Voraussetzung zur Wahrnehmung der ihm gesetzlich übertragenen Aufgaben bildet;
 - 6. ausländischen Behörden, soweit dies ausdrücklich gesetzlich vorgesehen ist;
 - 7. ausländischen Sicherheitsbehörden außerdem, soweit dies zur Vollziehung der §§ 21 und 22 oder zur Wahrung erheblicher Sicherheitsinteressen des Empfängers erforderlich ist.
+- 8. an geeignete Opferschutzeinrichtungen (§ 25 Abs. 2), soweit dies zum Schutz gefährdeter Menschen erforderlich ist.
 (2) Die Übermittlung personenbezogener Daten ist aktenkundig zu machen. Übermittlungen aus einer automationsunterstützt geführten Evidenz können statt dessen protokolliert werden; die Protokollaufzeichnungen können nach drei Jahren gelöscht werden.
 (3) Die Übermittlung personenbezogener Daten an ausländische Sicherheitsbehörden, die zum Zwecke der Wahrung erheblicher Sicherheitsinteressen des Empfängers erfolgen soll, ist dem Bundesminister für Inneres vorbehalten; sie hat zu unterbleiben, wenn ihr überwiegende schutzwürdige Interessen des Betroffenen entgegenstehen. Der Empfänger ist darauf hinzuweisen, daß die übermittelten Daten nur zu dem Zweck verwendet werden dürfen, zu dem sie ihm übermittelt wurden, und daß der Bundesminister für Inneres sich vorbehält, um Auskunft über die vorgenommene Verwendung zu ersuchen.
 (4) Erweisen sich übermittelte personenbezogene Daten im nachhinein als unvollständig oder unrichtig, so sind sie gegenüber dem Empfänger zu berichtigen, wenn dies zur Wahrung schutzwürdiger Interessen des Betroffenen erforderlich scheint. Dies gilt jedoch nicht für Auskünfte aus der Zentralen Informationssammlung (§ 57); Berichtigungen in Datensätzen der Zentralen Informationssammlung sind aber in allen weiteren Auskünften als solche kenntlich zu machen.
@@ -883,13 +896,14 @@ Störung der öffentlichen Ordnung
 (2) Bei Vorliegen erschwerender Umstände kann anstelle einer Geldstrafe eine Freiheitsstrafe bis zu zwei Wochen verhängt werden. Die Strafe darf jedoch nach Art und Maß nicht strenger sein, als sie das Gesetz für die im Rauschzustand begangene Tat (begangenen Taten) androht.
 
 ## § 84
-<!-- {"label":"§ 84","id":"NOR12063386","since":"1993-05-01"} -->
+<!-- {"label":"§ 84","id":"NOR12065721","since":"1997-05-01","amended_by":"BGBl. Nr. 759/1996"} -->
 
 **Sonstige Verwaltungsübertretungen**
 § 84. (1) Wer
 - 1. einem mit Verordnung gemäß § 36 Abs. 1 erlassenen Verbot zuwider einen Gefahrenbereich betritt oder sich in ihm aufhält oder
-- 2. einer mit Verordnung gemäß § 49 Abs. 1 getroffenen Maßnahme, deren Nichtbefolgung mit Verwaltungsstrafe bedroht ist, zuwiderhandelt,
-begeht eine Verwaltungsübertretung und ist mit Geldstrafe bis zu 3 000 S, im Falle ihrer Uneinbringlichkeit mit Freiheitsstrafe bis zu zwei Wochen, zu bestrafen.
+- 2. ein Rückkehrverbot gemäß § 38a Abs. 2 mißachtet oder
+- 3. einer mit Verordnung gemäß § 49 Abs. 1 getroffenen Maßnahme, deren Nichtbefolgung mit Verwaltungsstrafe bedroht ist, zuwiderhandelt,
+begeht eine Verwaltungsübertretung und ist mit Geldstrafe bis zu 5 000 S, im Falle ihrer Uneinbringlichkeit mit Freiheitsstrafe bis zu zwei Wochen zu bestrafen.
 (2) Von der Festnahme eines Menschen, der bei einer Verwaltungsübertretung gemäß Abs. 1 auf frischer Tat betreten wurde und der trotz Abmahnung in der Fortsetzung der strafbaren Handlung verharrt oder sie zu wiederholen sucht (§ 35 Z 3 VStG), haben die Organe des öffentlichen Sicherheitsdienstes abzusehen, wenn weiteres gleichartiges strafbares Handeln durch Anwendung eines oder beider gelinderer Mittel nach § 81 Abs. 3 verhindert werden kann. In solchen Fällen ist § 81 Abs. 4 bis 6 sinngemäß anzuwenden.
 
 ## § 85
