@@ -75,7 +75,7 @@ Im Falle des Zutreffens dieser Einwendungen ist die Erlassung einer Verordnung u
 (6) Die Gemeinde hat die Unterlagen (Abs. 2) oder das Ergebnis der vorbereitenden Untersuchungen (Abs. 5) über die beabsichtigte Erklärung eines Gebietes zum Assanierungsgebiet durch sechs Wochen zur öffentlichen Einsicht aufzulegen. Zeit und Ort der Auflage sind durch einmalige Veröffentlichung in dem für amtliche Mitteilungen der Gemeinde bestimmten Mitteilungsblatt (Zeitung) und durch Anschlag an den Amtstafeln des Amtshauses (Rathauses) und gegebenenfalls des in Betracht kommenden Bezirkes kundzumachen. Innerhalb dieser Auflagefrist können von den Eigentümern der in dem in Frage kommenden Gebiet gelegenen Grundstücke, den betroffenen Bestandnehmern und Nutzungsberechtigten schriftliche Äußerungen bei der Gemeinde eingebracht werden. Die eingelangten Äußerungen sind gemeinsam mit den Unterlagen oder dem Ergebnis der Untersuchungen (Abs. 5) dem Amt der Landesregierung vorzulegen.
 
 ## Art. 1 § 6
-<!-- {"label":"Art. 1 § 6","id":"NOR12148218","since":"1974-05-29"} -->
+<!-- {"label":"Art. 1 § 6","id":"NOR40023579","since":"2002-01-01","amended_by":"BGBl. I Nr. 136/2001"} -->
 
 § 6. (1) Städtebauliche Mißstände, die nur durch Assanierungsmaßnahmen beseitigt werden können, liegen in einem Gemeindegebiet oder einem Teil desselben vor, wenn das Gebiet nach seiner vorhandenen Bebauung oder nach seiner sonstigen Beschaffenheit den allgemeinen Anforderungen an gesunde Wohnverhältnisse oder an die Sicherheit der in ihm wohnenden Menschen nicht entspricht.
 (2) Für die Beurteilung, ob in einem Gebiet städtebauliche Mißstände vorliegen, sind insbesondere zu berücksichtigen:
@@ -88,7 +88,7 @@ Im Falle des Zutreffens dieser Einwendungen ist die Erlassung einer Verordnung u
 (5) Die in Erfüllung der Auskunftspflicht (Abs. 4) gemachten Angaben dürfen nur im Zusammenhang mit der Assanierung verwendet werden.
 (6) Wer
 - 1. der Auskunftspflicht (Abs. 4) durch Verweigerung der Auskunft nicht nachkommt oder wissentlich unvollständige oder wahrheitswidrige Angaben macht,
-- 2. die Geheimhaltungspflicht (Abs. 5) verletzt, begeht, wenn darin keine strenger zu bestrafende Handlung gelegen ist, eine Verwaltungsübertretung und ist mit einer Geldstrafe bis zu 30.000 S oder mit Arrest bis zu sechs Wochen zu bestrafen. Bei Vorliegen erschwerender Umstände sind beide Strafen nebeneinander zu verhängen. Die Verwaltungsübertretung ist nicht zu verfolgen, wenn die Zuwiderhandlung von Bediensteten einer Gemeinde begangen wurde. Hegt eine Bezirksverwaltungsbehörde den Verdacht, daß ein solches Organ eine Verwaltungsübertretung gemäß den vorstehenden Bestimmungen begangen hat, so hat sie die Anzeige an die Aufsichtsbehörde zu erstatten.
+- 2. die Geheimhaltungspflicht (Abs. 5) verletzt, begeht, wenn darin keine strenger zu bestrafende Handlung gelegen ist, eine Verwaltungsübertretung und ist mit einer Geldstrafe bis zu 2 180 € oder mit Arrest bis zu sechs Wochen zu bestrafen. Bei Vorliegen erschwerender Umstände sind beide Strafen nebeneinander zu verhängen. Die Verwaltungsübertretung ist nicht zu verfolgen, wenn die Zuwiderhandlung von Bediensteten einer Gemeinde begangen wurde. Hegt eine Bezirksverwaltungsbehörde den Verdacht, daß ein solches Organ eine Verwaltungsübertretung gemäß den vorstehenden Bestimmungen begangen hat, so hat sie die Anzeige an die Aufsichtsbehörde zu erstatten.
 
 ## Art. 1 § 7
 <!-- {"label":"Art. 1 § 7","id":"NOR12148219","since":"1992-07-01","amended_by":"BGBl. Nr. 421/1992"} -->
