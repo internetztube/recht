@@ -23,12 +23,12 @@ language_status: "official"
 § 2. Hat der Bestandnehmer sich vertraglich zwar zur Erbringung von Leistungen verpflichtet, die in der Urkunde aber nicht ziffernmäßig angeführt werden, so sind diese Leistungen mit den Beträgen, die im Zeitpunkt des Entstehens der Gebührenschuld (§ 16 GebG) tatsächlich anfallen, anzusetzen.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR12057294","since":"1999-07-22"} -->
+<!-- {"label":"§ 3","id":"NOR40025547","since":"2002-01-01","amended_by":"BGBl. II Nr. 469/2001"} -->
 
 § 3. Ist die Höhe der Leistungen im Zeitpunkt des Entstehens der Gebührenschuld ziffernmäßig unbekannt, so sind folgende Werte exklusive Umsatzsteuer je Monat und je Quadratmeter Nutzfläche anzusetzen:
-a) für Betriebskosten (ohne Heizung und ohne Warmwasser) ... 18 S,
-b) für die Heizkosten ....................................... 8 S,
-c) für die Warmwasserkosten ................................. 4 S.
+  - a) für Betriebskosten (ohne Heizung und ohne Warmwasser) 1,30 Euro,
+  - b) für die Heizkosten 0,58 Euro,
+  - c) für die Warmwasserkosten 0,29 Euro.
 
 ## § 4
 <!-- {"label":"§ 4","id":"NOR12057295","since":"1999-07-22"} -->
