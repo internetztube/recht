@@ -228,12 +228,13 @@ ferner, insoweit nicht die Länder gemäß Art. 21 B VG zur Regelung zuständig 
 Durch Kollektivvertrag kann vorgesehen werden, dass ein Arbeitsverhältnis, welches dem Kollektivvertrag für Arbeiter im Gastgewerbe oder dem Kollektivvertrag für Angestellte im Gastgewerbe unterliegt, durch einen am Ende des Arbeitsverhältnisses zu verbrauchenden Teil des im laufenden Urlaubsjahr erworbenen Urlaubsanspruchs zu verlängern ist. Dieser Teil hat die Hälfte dieses Urlaubsanspruchs, höchstens jedoch sieben Werktage zu betragen.
 
 ## Art. 10
-<!-- {"label":"Art. 10","id":"NOR12097998","since":"1992-08-05","amended_by":"BGBl. Nr. 473/1992"} -->
+<!-- {"label":"Art. 10","id":"NOR40014740","since":"2001-01-10","amended_by":"BGBl. I Nr. 7/2001"} -->
 
 **Artikel X**
 **Wirksamkeitsbeginn und Vollziehung**
 (1) Es treten in Kraft: § 6 des Artikels I mit 1. Jänner 1978; die übrigen Bestimmungen mit 1. Jänner 1977.
 (1a) § 10a des Art. I in der Fassung des Bundesgesetzes BGBl. Nr. 473/1992 tritt mit 1. Jänner 1993 in Kraft. Ansprüche auf Zusatzurlaub können ab Beginn des Urlaubsjahres erworben werden, in das der 1. Jänner 1993 fällt.
+(1b) Artikel IX in der Fassung des Bundesgesetzes BGBl. I Nr. 7/2001 tritt mit 1. Jänner 2001 in Kraft.
 (2) Mit der Vollziehung dieses Bundesgesetzes sind betraut
 - 1. hinsichtlich des § 11 der Bundesminister für Justiz;
 - 2. hinsichtlich der §§ 8 und 13, soweit sie für Arbeitnehmer in Betrieben gelten, welche der bergbehördlichen Aufsicht unterstehen, der Bundesminister für Handel, Gewerbe und Industrie im Einvernehmen mit dem Bundesminister für soziale Verwaltung;
