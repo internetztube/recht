@@ -670,13 +670,13 @@ zu errichten, zu erwerben und zu betreiben oder sich an solchen Einrichtungen zu
 (3) Im Falle des durch eine Krankheit verursachten Todes des Versicherten, die erst auf Grund des § 92 Abs. 1 des Beamten-Kranken- und Unfallversicherungsgesetzes in der Fassung des Art. I Z 7 als Berufskrankheit anerkannt wird, sind die Leistungen der Unfallversicherung an die Hinterbliebenen zu gewähren, wenn der Versicherungsfall vor dem 1. Jänner 1986 eingetreten ist und der Antrag bis 31. Dezember 1986 gestellt wird. Die Leistungen sind frühestens ab 1. Jänner 1986 zu gewähren. Wird der Antrag später gestellt, gebühren die Leistungen ab dem Tag der Antragstellung.
 
 ## Art. 3
-<!-- {"label":"Art. 3","id":"NOR12161190","since":"1986-01-01"} -->
+<!-- {"label":"Art. 3","id":"NOR12161188","since":"1986-05-14","amended_by":"BGBl. Nr. 254/1986"} -->
 
 **Artikel III**
 **Schlußbestimmungen**
-**(Anm.: aus BGBl. Nr. 115/1986, zu BGBl. Nr. 200/1967)**
-(1) Abweichend von den Bestimmungen des § 20 und des § 22 Abs. 1 erster Halbsatz des Beamten-Kranken- und Unfallversicherungsgesetzes beträgt im Kalenderjahr 1986 der auf den Dienstgeber entfallende Beitragsanteil 2,8 vH der Beitragsgrundlage und der auf den Dienstnehmer entfallende Beitragsanteil 3,2 vH der Beitragsgrundlage.
-(2) Abweichend von den Bestimmungen des § 22 Abs. 3 des Beamten-Kranken- und Unfallversicherungsgesetzes ist für das Geschäftsjahr 1986 zur Bestreitung der Auslagen der erweiterten Heilbehandlung (§ 70 des Beamten-Kranken- und Unfallversicherungsgesetzes) vom Dienstgeber kein Zuschlag zu den Beiträgen zu entrichten.
+**(Anm.: aus BGBl. Nr. 593/1983, zu BGBl. Nr. 200/1967)**
+(Anm.: Abs. 1 aufgehoben durch VfGH, BGBl. Nr. 254/1986)
+(2) Abweichend von den Bestimmungen des § 22 Abs. 3 des Beamten-Kranken- und Unfallversicherungsgesetzes ist für die Geschäftsjahre 1984 und 1985 zur Bestreitung der Auslagen der erweiterten Heilbehandlung (§ 70 des Beamten-Kranken- und Unfallversicherungsgesetzes) vom Dienstgeber kein Zuschlag zu den Beiträgen zu entrichten.
 
 ## Art. 4
 <!-- {"label":"Art. 4","id":"NOR12161167","since":"1968-07-01"} -->
