@@ -63,13 +63,13 @@ language_status: "official"
 (3) Für die Berechnung der Gebühr sind die Werte aller unter einer Masse durch die gleiche Zeit verwahrten Gegenstände derselben Gebührenstufe zusammenzurechnen, doch sind mehreren Eigentümern gemeinsam gehörige Gegenstände so zu behandeln, als ob die Anteile gesondert verwahrt würden.
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR12026941","since":"1987-01-01","amended_by":"BGBl. Nr. 325/1986"} -->
+<!-- {"label":"§ 5","id":"NOR12036402","since":"1994-01-01","amended_by":"BGBl. Nr. 532/1993"} -->
 
 **Gebühren für Umsatzgeschäfte.**
 § 5. (1) Für Umsatzgeschäfte, die durch Organe der Verwahrungsabteilungen besorgt werden, sind die folgenden Gebühren zu entrichten:
-- a) für Einlagen und Abhebungen von wenigstens 400 S bei Banken oder dem Österreichischen Postsparkassenamt 1 v. T. des erlegten oder des abgehobenen Betrages;
+- a) für Einlagen und Abhebungen von wenigstens 400 S bei Kreditinstituten oder dem Österreichischen Postsparkassenamt 1 v. T. des erlegten oder des abgehobenen Betrages;
 - b) für An- und Verkäufe von Wertpapieren 1 v. T. des Kurswertes; haben die betreffenden Wertpapiere keinen Kurswert, so ist der tatsächliche Kauf- oder Verkaufspreis zugrunde zu legen;
-- c) für Wertpapiererläge bei Banken oder dem Österreichischen Postsparkassenamt 1 v. T. vom Nennwert; keine Gebühr ist zu entrichten, wenn die Wertpapiere zur Fortsetzung der gerichtlichen Verwahrung von der Verwahrungsabteilung in die Verwahrung einer Bank oder des Postsparkassenamtes übergeben werden oder die Übergabe sich als Ausfolgung an die Partei darstellt;
+- c) für Wertpapiererläge bei Kreditinstituten oder dem Österreichischen Postsparkassenamt 1 v. T. vom Nennwert; keine Gebühr ist zu entrichten, wenn die Wertpapiere zur Fortsetzung der gerichtlichen Verwahrung von der Verwahrungsabteilung in die Verwahrung eines Kreditinstitutes oder des Postsparkassenamtes übergeben werden oder die Übergabe sich als Ausfolgung an die Partei darstellt;
 - d) für Geltendmachung, An- und Verkäufe von Bezugsrechten 1 v. T. der zu beziehenden oder zu leistenden Werte;
 - e) für Sperre und Freischreibung von Wertpapieren 1 v. T. des Nennwertes;
 - f) für Umsetzung von Pfandscheinen 1 v. T. des Wertes nach § 2 Abs. 1 Z. 4;
