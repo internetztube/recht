@@ -20,14 +20,14 @@ language_status: "official"
 (2) Durch die Verordnung werden auf Grund besonderer Vorschriften in das Zeugnis aufzunehmende Vermerke (zB Überbeglaubigungen) nicht berührt.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR12125895","since":"1995-05-06","amended_by":"BGBl. Nr. 303/1995"} -->
+<!-- {"label":"§ 2","id":"NOR12127146","since":"1997-05-22","amended_by":"BGBl. II Nr. 130/1997"} -->
 
-§ 2. (1) Die Zeugnisformulare für Jahreszeugnisse, Lehrgangszeugnisse und Kurszeugnisse, Abschlußzeugnisse, Reifeprüfungszeugnisse, Diplomprüfungszeugnisse, Reife- und Befähigungsprüfungszeugnisse (einschließlich der Zeugnisse für Vorprüfungen und Zusatzprüfungen zur Reifeprüfung bzw. zur Reife- und Befähigungsprüfung), Befähigungsprüfungszeugnisse und Abschlußprüfungszeugnisse sowie für Schulbesuchsbestätigungen sind entsprechend den folgenden Bestimmungen und den einen Bestandteil dieser Verordnung bildenden Anlagen 2 bis 14 zu gestalten (Anm.: Anlagen nicht darstellbar); Anlage 5 (Anm.: Anlage nicht darstellbar) findet auf Diplomprüfungszeugnisse mit der Maßgabe Anwendung, daß an die Stelle der Worte „Reifeprüfungszeugnis'' und „Reifeprüfung'' die Worte „Diplomprüfungszeugnis'' und „Diplomprüfung'' treten.
+§ 2. (1) Die Zeugnisformulare für Jahreszeugnisse, Lehrgangszeugnisse und Kurszeugnisse, Abschlußzeugnisse, Reifeprüfungszeugnisse, Diplomprüfungszeugnisse, Reife- und Diplomprüfungszeugnisse (einschließlich der Zeugnisse für Vorprüfungen und Zusatzprüfungen zur Reifeprüfung) und Abschlußprüfungszeugnisse sowie für Schulbesuchsbestätigungen sind entsprechend den folgenden Bestimmungen und den einen Bestandteil dieser Verordnung bildenden Anlagen 2 bis 14 zu gestalten; Anlage 5 findet auf Diplomprüfungszeugnisse mit der Maßgabe Anwendung, daß an die Stelle der Worte „Reife- und Diplomprüfungszeugnis/Reifeprüfungszeugnis'' und „Reife- und Diplomprüfung/Reifeprüfung'' die Worte „Diplomprüfungszeugnis'' und „Diplomprüfung'' treten.
 (2) Insoweit Zeugnisse für bestimmte Schularten, Schulformen oder Fachrichtungen hergestellt werden, können jene Textstellen der Anlagen 2 bis 14 (Anm.: Anlagen nicht darstellbar) entfallen, die für die betreffende Schulart, Schulform bzw. Fachrichtung nicht in Betracht kommen.
 (3) In dem für die Bezeichnung der Schule und des Standortes vorgesehenen Raum ist bei Privatschulen mit Öffentlichkeitsrecht ein Hinweis auf die Verleihung dieses Rechtes aufzunehmen.
 (4) In dem für die Bezeichnung der Pflichtgegenstände, der Freigegenstände, der verbindlichen Übungen und der unverbindlichen Übungen vorgesehenen Raum sind die betreffenden Unterrichtsgegenstände bzw. Übungen in der Reihenfolge ihrer Nennung in dem in Betracht kommenden Lehrplan anzuführen. Ferner ist in diesem Zusammenhang die Teilnahme an etwaigen lehrplanmäßig vorgesehenen therapeutischen und funktionellen Übungen sowie an Pflicht- und Wahlseminaren zu vermerken.
 (5) Bei den lebenden Fremdsprachen ist die Bezeichnung der Fremdsprache sowie erforderlichenfalls der Vermerk „(Erste lebende Fremdsprache)'', „(Zweite lebende Fremdsprache)'' bzw. „(Dritte lebende Fremdsprache)'' anzuführen.
-(6) Die Beurteilung der Leistungen ist in Abschlußzeugnissen, Reifeprüfungszeugnissen, Diplomprüfungszeugnissen, Reife- und Befähigungsprüfungszeugnissen, Befähigungsprüfungszeugnissen und Abschlußprüfungszeugnissen in Worten, in den übrigen Fällen in Ziffern zu schreiben. Wenn der Unterricht in Leistungsgruppen erfolgt, ist bei der Beurteilung die vom Schüler besuchte Leistungsgruppe anzugeben; an Berufsschulen ist ein diesbezüglicher Vermerk nur beim Besuch von Pflichtgegenständen mit erweitertem oder vertieftem Bildungsangebot aufzunehmen, sofern dieser Vermerk nicht wegen der besonderen Bezeichnung dieser Pflichtgegenstände entbehrlich ist. Die Beurteilung des Verhaltens in der Schule ist jedenfalls in Worten zu schreiben.
+(6) Die Beurteilung der Leistungen ist in Abschlußzeugnissen, Reifeprüfungszeugnissen, Diplomprüfungszeugnissen, Reife- und Diplomprüfungszeugnissen und Abschlußprüfungszeugnissen in Worten, in den übrigen Fällen in Ziffern zu schreiben. Wenn der Unterricht in Leistungsgruppen erfolgt, ist bei der Beurteilung die vom Schüler besuchte Leistungsgruppe anzugeben; an Berufsschulen ist ein diesbezüglicher Vermerk nur beim Besuch von Pflichtgegenständen mit erweitertem oder vertieftem Bildungsangebot aufzunehmen, sofern dieser Vermerk nicht wegen der besonderen Bezeichnung dieser Pflichtgegenstände entbehrlich ist. Die Beurteilung des Verhaltens in der Schule ist jedenfalls in Worten zu schreiben.
 (7) Sofern ein Pflichtgegenstand oder ein Freigegenstand besucht wurde, jedoch nicht beurteilt werden konnte, ist statt der Beurteilung der Vermerk „nicht beurteilt'' aufzunehmen; trifft die Voraussetzung bei mehreren im Zeugnisformular nacheinander stehenden Pflichtgegenständen oder Freigegenständen zu, kann ein Vermerk für diese gemeinsam gesetzt werden.
 (8) Die in den §§ 3 bis 8 vorgesehenen Zeugnisvermerke sind unmittelbar vor dem Ausstellungsdatum einzufügen. Steht hiefür kein Platz zur Verfügung, können sie auch nach den Unterschriften gesetzt werden, sind jedoch ebenfalls mit Datum, Unterschriften und Rundsiegel zu fertigen. Vermerke können auf den Zeugnisformularen vorgedruckt werden, sind jedoch in diesem Falle bei Nichtzutreffen zu streichen.
 (9) Freie Stellen der Zeugnisformulare in dem für die Leistungsbeurteilung, für Teilnahmevermerke und sonstige Vermerke vorgesehenen Raum sind durchzustreichen.
@@ -35,7 +35,7 @@ language_status: "official"
 (11) Anstelle von Zeugnisformularen können dieser Verordnung entsprechende automationsunterstützte Ausfertigungen, unter Verwendung von Papier mit hellgrünem Unterdruck gemäß Anlage 1, (Anm.: Anlage nicht darstellbar) hergestellt werden.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR12125896","since":"1995-06-01","amended_by":"BGBl. Nr. 303/1995"} -->
+<!-- {"label":"§ 3","id":"NOR12127147","since":"1997-05-22","amended_by":"BGBl. II Nr. 130/1997"} -->
 
 **Jahres- und Semesterzeugnis**
 § 3. (1) In das Jahreszeugnis (Anlage 2) (Anm.: Anlage nicht darstellbar) sind folgende Vermerke mit der erforderlichen Ergänzung aufzunehmen:
@@ -126,6 +126,11 @@ Abs. 12 des Schulunterrichtsgesetzes in der Unterrichtssprache
 beurteilt, als wäre diese die lebende Fremdsprache; er/sie
 wurde in seiner/ihrer Muttersprache beurteilt, als wäre diese
 die Unterrichtssprache.“ ;
+11a. wenn eine lebende Fremdsprache als Unterrichtssprache gemäß
+§ 16 Abs. 3 des Schulunterrichtsgesetzes angeordnet wird:
+„Der Pflichtgegenstand/Die Pflichtgegenstände ...............
+wurde/n gemäß § 16 Abs. 3 des Schulunterrichtsgesetzes in der
+lebenden Fremdsprache ..................... unterrichtet.“
 12. wenn sich der Schüler gemäß § 33 Abs. 2 lit. a des
 Schulunterrichtsgesetzes vom Schulbesuch abgemeldet hat:
 „Er/Sie hat sich gemäß § 33 Abs. 2 lit. a des
@@ -154,7 +159,17 @@ dieser Schule zu sein.“ ;
 Schulunterrichtsgesetzes):
 „Er/Sie hat mit Rechtskraft des Ausschlußbescheides gemäß § 49
 des Schulunterrichtsgesetzes mit . . . . . . . . . . . . . . .
-gemäß § 33 Abs. 2 lit. e des Schulunterrichtsgesetzes aufgehört, Schüler/Schülerin dieser Schule zu sein.“;
+gemäß § 33 Abs. 2 lit. e des Schulunterrichtsgesetzes
+aufgehört, Schüler/Schülerin dieser Schule zu sein.“ ;
+15a. wenn ein Schüler die erste Stufe einer berufsbildenden
+mittleren oder höheren Schule oder einer höheren Anstalt
+der Lehrer- und Erzieherbildung mit vier oder mehr „Nicht
+genügend“ in Pflichtgegenständen abgeschlossen hat (§ 33
+Abs. 2 lit. f des Schulunterrichtsgesetzes):
+„Er/Sie hat infolge des Abschlusses in ..............
+Pflichtgegenständen mit „Nicht genügend“ gemäß § 33
+Abs. 2 lit. f des Schulunterrichtsgesetzes aufgehört,
+Schüler/Schülerin dieser Schule zu sein.“ “
 - 16. wenn der Schüler von der Teilnahme an einer verbindlichen Übung gemäß § 11 Abs. 6 des Schulunterrichtsgesetzes befreit wurde:
 „Er/Sie wurde von der Teilnahme an der verbindlichen Übung gemäß § 11 Abs. 6 des Schulunterrichtsgesetzes befreit.“;
 - 17. wenn der Schüler auf Grund der Beurteilung über die zuletzt besuchte Schulstufe im ablaufenden Schuljahr zum Aufsteigen in die nächsthöhere Schulstufe nicht berechtigt wäre, die Berechtigung jedoch gemäß § 27 Abs. 2 letzter Satz des Schulunterrichtsgesetzes gegeben ist:
@@ -250,9 +265,9 @@ Lehrgangs- und Kurszeugnisse
 § 4. Für die Lehrgangs- und Kurszeugnisse sind die Bestimmungen über die Jahreszeugnisse sinngemäß anzuwenden.
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR12125897","since":"1995-06-01","amended_by":"BGBl. Nr. 303/1995"} -->
+<!-- {"label":"§ 5","id":"NOR12127149","since":"1997-05-22","amended_by":"BGBl. II Nr. 130/1997"} -->
 
-Abschlußzeugnis
+**Abschlußzeugnis**
 § 5. (1) Das Abschlußzeugnis ist jeweils mit dem Jahreszeugnis über die letzte Schulstufe zu verbinden.
 (2) In das Abschlußzeugnis sind - ausgenommen das Abschlußzeugnis an Berufsschulen - mit der erforderlichen Ergänzung folgende Vermerke aufzunehmen:
 - 1. bei berufsbildenden mittleren und höheren Schulen sowie bei Werkschulheimen und beim Realgymnasium mit zusätzlicher Ausbildung in Metallurgie am Bundesrealgymnasium in Reutte zutreffendenfalls entsprechende Vermerke über durch den Schulbesuch erworbene Berechtigungen auf Grund von Bestimmungen des Gewerbe- und Berufsausbildungsrechtes. Hiebei ist die Verordnung, auf Grund derer diese Berechtigungen bestehen, zu zitieren. Die Berechtigungen können durch den Hinweis auf die betreffende Verordnung allgemein umschrieben oder auch unter Nennung der Berufe und des Ausmaßes der Berechtigung einzeln angeführt werden;
@@ -260,36 +275,20 @@ Abschlußzeugnis
 - 3. bei berufsbildenden mittleren und höheren Schulen zutreffendenfalls ein Vermerk über die Absolvierung und die Gesamtdauer einer im Lehrplan vorgesehenen freiwilligen praktischen Ausbildung.
 (3) In das Abschlußzeugnis an Berufsschulen sind mit der erforderlichen Ergänzung folgende Vermerke aufzunehmen:
 - 1. wenn ein Lehrling die letzte Schulstufe der Berufsschule vor Beendigung des Lehrverhältnisses erfolgreich abgeschlossen hat:
-„Er/Sie hat das Bildungsziel der Berufsschule für den
-Lehrberuf . . . . . . . . . . . . . . . . . . . erreicht und
-damit die Berufsschulpflicht in diesem Lehrberuf erfüllt.'';
-2. wenn ein Lehrling in zwei Lehrberufen gemäß § 5 Abs. 5 des
-Berufsausbildungsgesetzes gleichzeitig ausgebildet wird und die
-letzte Schulstufe der Berufsschule für einen Lehrberuf
-erfolgreich abgeschlossen hat:
-„Er/Sie hat das Bildungsziel der Berufsschule für den
-Lehrberuf . . . . . . . . . . . . . . . . . . . erreicht und
-damit die Berufsschulpflicht in diesem Lehrberuf erfüllt. Für
-den Lehrberuf . . . . . . . . . . . . . . . . . . besteht
-weiterhin Berufsschulpflicht.'';
-3. wenn ein Lehrling in zwei Lehrberufen gemäß § 5 Abs. 5 des
-Berufsausbildungsgesetzes gleichzeitig ausgebildet wird und die
-letzte Schulstufe in beiden Fachklassen oder die letzte
-Schulstufe der Fachklasse für beide Lehrberufe erfolgreich
-abgeschlossen hat:
-„Er/Sie hat das Bildungsziel der Berufsschule für die
-Lehrberufe. . . . . . . . . . . . . . . . . . . . erreicht und
-damit die Berufsschulpflicht in diesen Lehrberufen erfüllt.''.
+„Er/Sie hat das Bildungsziel der Berufsschule für den Lehrberuf ……………………… erreicht und damit die Berufsschulpflicht in diesem Lehrberuf erfüllt.“ ;
+- 2. wenn ein Lehrling in zwei Lehrberufen gemäß § 5 Abs. 6 des Berufsausbildungsgesetzes gleichzeitig ausgebildet wird und die letzte Schulstufe der Berufsschule für einen Lehrberuf erfolgreich abgeschlossen hat:
+„Er/Sie hat das Bildungsziel der Berufsschule für den Lehrberuf ………………………. erreicht und damit die Berufsschulpflicht in diesem Lehrberuf erfüllt. Für den Lehrberuf ………………………..besteht weiterhin Berufsschulpflicht.“ ;
+- 3. wenn ein Lehrling in zwei Lehrberufen gemäß § 5 Abs. 6 des Berufsausbildungsgesetzes gleichzeitig ausgebildet wird und die letzte Schulstufe in beiden Fachklassen oder die letzte Schulstufe der Fachklasse für beide Lehrberufe erfolgreich abgeschlossen hat:
+„Er/Sie hat das Bildungsziel der Berufsschule für die Lehrberufe …………………..…. erreicht und damit die Berufsschulpflicht in diesen Lehrberufen erfüllt.“ .
 
 ## § 6
-<!-- {"label":"§ 6","id":"NOR12125899","since":"1995-06-01","amended_by":"BGBl. Nr. 303/1995"} -->
+<!-- {"label":"§ 6","id":"NOR12127150","since":"1997-05-22","amended_by":"BGBl. II Nr. 130/1997"} -->
 
-Reifeprüfungszeugnis, Diplomprüfungszeugnis, Reife- und
-Befähigungsprüfungszeugnis, Befähigungsprüfungszeugnis,
-Abschlußprüfungszeugnis
-§ 6. (1) Die Leistungen des Prüfungskandidaten bei einer allfälligen Vorprüfung zu einer Reifeprüfung oder einer Reife- und Befähigungsprüfung sind, mit Ausnahme der Vorprüfung in Form einer Fachbereichsarbeit an allgemeinbildenden höheren Schulen (Abs. 2), in einem Vorprüfungszeugnis (Anlagen 8 und 9) (Anm.: Anlagen nicht darstellbar) zu beurkunden. In das Vorprüfungszeugnis ist gegebenenfalls folgender Vermerk mit der erforderlichen Ergänzung aufzunehmen: „Er/Sie ist berechtigt, die Vorprüfung zur Reifeprüfung/Reife- und Befähigungsprüfung aus dem/den Prüfungsgebiet(en) ...... zum ...... Termin ...... zu wiederholen.''.
+Reifeprüfungszeugnis, Reife- und Diplomprüfungszeugnis,
+Diplomprüfungszeugnis, Abschlußprüfungszeugnis
+§ 6. (1) Die Leistungen des Prüfungskandidaten bei einer allfälligen Vorprüfung zu einer Reifeprüfung oder einer Reife- und Diplomprüfung sind, mit Ausnahme der Vorprüfung in Form einer Fachbereichsarbeit an allgemeinbildenden höheren Schulen (Abs. 2), in einem Vorprüfungszeugnis (Anlagen 8 und 9) (Anm.: Anlagen nicht darstellbar) zu beurkunden. In das Vorprüfungszeugnis ist gegebenenfalls folgender Vermerk mit der erforderlichen Ergänzung aufzunehmen: „Er/Sie ist berechtigt, die Vorprüfung zur Reifeprüfung/Reife- und Diplomprüfung aus dem/den Prüfungsgebiet(en) ...... zum ...... Termin ...... zu wiederholen.''.
 (2) Über die Vorprüfung in Form einer Fachbereichsarbeit im Rahmen der Reifeprüfung an allgemeinbildenden höheren Schulen ist nur dann ein Vorprüfungszeugnis (Anlage 8) (Anm.: Anlage nicht darstellbar) auszustellen, wenn die Beurteilung der Fachbereichsarbeit auf „Nicht genügend'' lautet. In das Vorprüfungszeugnis ist ein Vermerk über die Form der Vorprüfung als Fachbereichsarbeit sowie über das durch die negativ abgeschlossene Fachbereichsarbeit behandelte Thema aufzunehmen.
-(3) In das Reifeprüfungszeugnis bzw. das Diplomprüfungszeugnis (Anlagen 5 und 5a) (Anm.: Anlagen nicht darstellbar), in das Reife- und Befähigungsprüfungszeugnis (Anlagen 6 und 7) (Anm.: Anlagen nicht darstellbar), in das Befähigungsprüfungszeugnis (Anlage 11) (Anm.: Anlage nicht darstellbar) und in das Abschlußprüfungszeugnis (Anlage 12) (Anm.: Anlage nicht darstellbar) sind folgende Vermerke mit der erforderlichen Ergänzung aufzunehmen:
+(3) In das Reifeprüfungszeugnis bzw. das Diplomprüfungszeugnis (Anlagen 5, 5a und 11) (Anm.: Anlagen nicht darstellbar), in das Reife- und Diplomprüfungszeugnis (Anlagen 5, 6 und 7) (Anm.: Anlagen nicht darstellbar) und in das Abschlußprüfungszeugnis (Anlage 12) (Anm.: Anlage nicht darstellbar) sind folgende Vermerke mit der erforderlichen Ergänzung aufzunehmen:
 - 1. für den Fall, daß Vorprüfungen abgelegt wurden, der Vermerk über die Ablegung (allenfalls mit dem Hinweis auf die Form der Vorprüfung als Fachbereichsarbeit sowie das durch die Fachbereichsarbeit behandelte Thema) und die Beurteilung der Vorprüfung; dies gilt nicht, wenn eine Vorprüfung in Form einer Fachbereichsarbeit an allgemeinbildenden höheren Schulen negativ beurteilt und die Reifeprüfung mit geänderter Prüfungsform fortgesetzt wurde;
 - 2. der Vermerk über einen etwaigen Entfall von Prüfungsgebieten;
 - 3. bei der Ablegung einer Schwerpunktprüfung den Pflichtgegenstand/die Pflichtgegenstände, in dem/denen die Schwerpunktprüfung abgelegt wurde;
@@ -302,9 +301,9 @@ besucht.'';
 „Er/Sie ist gemäß § 40 Abs. 2/Abs. 4 des
 Schulunterrichtsgesetzes berechtigt, zum ... Termin ... zur
 Wiederholung der Reifeprüfung/Diplomprüfung/Reife- und
-Befähigungsprüfung/Befähigungsprüfung/Abschlußprüfung aus
-dem/den Prüfungsgebiet(en) ... anzutreten.''.
-(4) Bei erfolgreicher Ablegung der Reifeprüfung in den allgemeinbildenden höheren Schulen oder der Reife- und Befähigungsprüfung ist das Reifeprüfungszeugnis oder das Reife- und Befähigungsprüfungszeugnis mit dem Jahreszeugnis über die letzte Schulstufe zu verbinden. Bei erfolgreicher Ablegung der Befähigungsprüfung oder der Reife- und Befähigungsprüfung am Kolleg für Kindergartenpädagogik und am Kolleg für Sozialpädagogik ist das Befähigungsprüfungszeugnis oder das Reife- und Befähigungsprüfungszeugnis mit dem Semesterzeugnis über das letzte Semester zu verbinden.
+Diplomprüfung/Abschlußprüfung aus dem/den
+Prüfungsgebiet(en) ... anzutreten.''.
+(4) Bei erfolgreicher Ablegung der Reifeprüfung in den allgemeinbildenden höheren Schulen oder der Reife- und Diplomprüfung bzw. der Diplomprüfung an den Bildungsanstalten für Kindergartenpädagogik und an den Bildungsanstalten für Sozialpädagogik ist das Reifeprüfungszeugnis oder das Reife- und Diplomprüfungszeugnis bzw. das Diplomprüfungszeugnis mit dem Jahreszeugnis (Semesterzeugnis) über die letzte Schulstufe (bzw. das letzte Semester) zu verbinden.
 (5) An den berufsbildenden mittleren und höheren Schulen, den Bildungsanstalten für Kindergartenpädagogik und den Bildungsanstalten für Sozialpädagogik sowie an den Werkschulheimen und am Realgymnasium mit zusätzlicher Ausbildung in Metallurgie am Bundesrealgymnasium in Reutte ist in die Zeugnisse (Abs. 1 bis 4) die Angabe des Regellehrplanes aufzunehmen, nach dem unterrichtet worden ist. Hiebei ist die diesbezügliche Nummer des Bundesgesetzblattes zu zitieren, die Stundentafel wiederzugeben und sind allenfalls Hinweise auf Änderungen durch schulautonome Lehrplanbestimmungen aufzunehmen.
 
 ## § 7
@@ -336,23 +335,17 @@ Sonderbestimmungen
 § 10. (1) Bei Besuch eines Unterrichtes, der im Rahmen eines Schulversuches geführt wird, kann ein darauf hinweisender Vermerk in das Zeugnis, gegebenenfalls unter Zitierung des Schulversuchsplanes, aufgenommen werden.
 (2) Bei Schulversuchen gemäß § 131a des Schulorganisationsgesetzes, BGBl. Nr. 242/1962, in der Fassung der Bundesgesetze BGBl. Nr. 327/1988 und BGBl. Nr. 408/1991 ist anstelle des Vermerkes gemäß Abs. 1 im Jahreszeugnis, Abschlußzeugnis sowie in der Schulbesuchsbestätigung jener Schulart, an der der Schulversuch geführt wird, bei den Unterrichtsgegenständen und Unterrichtsveranstaltungen der für das behinderte Kind gewählte Lehrplan (einschließlich der Schulstufe) insoweit zu vermerken, als er vom Lehrplan der Versuchsschule und der Schulstufe der Versuchsklasse abweicht.
 
-## § 11
-<!-- {"label":"§ 11","id":"NOR12124822","since":"1993-04-01"} -->
-
-Übergangsrecht
-§ 11. In folgenden Fällen ist diese Verordnung in der Fassung ihrer Stammfassung, BGBl. Nr. 415/1989, anzuwenden:
-- 1. im Falle des § 56 der Verordnung über die Reifeprüfung in den allgemeinbildenden höheren Schulen, BGBl. Nr. 432/1990 in der Fassung der Verordnung BGBl. Nr. 789/1992, hinsichtlich der Reifeprüfung in allgemeinbildenden höheren Schulen bei vierjähriger Oberstufe bis 31. Dezember 1994 und bei fünfjähriger Oberstufe bis 31. Dezember 1995,
-- 2. im Falle des § 48 Abs. 3 der Verordnung über die Reifeprüfung in den berufsbildenden höheren Schulen, BGBl. Nr. 847/1992, hinsichtlich der Reifeprüfung und der Vorprüfung zur Reifeprüfung in berufsbildenden höheren Schulen bis 31. August 1994 und
-- 3. im Falle des § 33 Abs. 3 der Verordnung über die Abschlußprüfung in den gewerblichen, technischen und kunstgewerblichen Fachschulen, BGBl. Nr. 271/1993, hinsichtlich der Abschlußprüfung in gewerblichen, technischen und kunstgewerblichen Fachschulen bis 31. August 1994.
-
 ## § 12
-<!-- {"label":"§ 12","id":"NOR12125900","since":"1995-05-06","amended_by":"BGBl. Nr. 303/1995"} -->
+<!-- {"label":"§ 12","id":"NOR12127151","since":"1997-05-22","amended_by":"BGBl. II Nr. 130/1997"} -->
 
 Inkrafttreten
 § 12. (1) Diese Verordnung tritt mit dem auf die Kundmachung folgenden Tag in Kraft.
 (2) Mit dem Inkrafttreten dieser Verordnung tritt die Verordnung des Bundesministers für Unterricht und Kunst, BGBl. Nr. 292/1975, in der Fassung der Verordnungen BGBl. Nr. 236/1978, 235/1982 und 239/1984 außer Kraft.
 (3) § 2 Abs. 6, die Überschrift des § 3, § 3 Abs. 1 und 7, § 6 samt Überschrift, § 7 samt Überschrift, § 10 Abs. 2, § 11 samt Überschrift und die Anlagen 2, 4, 5a, 6, 7, 8, 11 (Anm.: wurde mit BGBl. Nr. 272/1993 nicht novelliert) und 13 dieser Verordnung jeweils in der Fassung der Verordnung BGBl. Nr. 272/1993 treten mit 1. April 1993 in Kraft.
 (4) § 3 Abs. 1 Z 4a und Abs. 8, § 5 Abs. 2 Z 2, § 6 Abs. 4 und 5 dieser Verordnung sowie die Anlagen 2, 5, 5a, 6, 7 und 11 dieser Verordnung jeweils in der Fassung der Verordnung BGBl. Nr. 303/1995 treten mit 1. Juni 1995 in Kraft.
+(5) Die nachstehend genannten Bestimmungen dieser Verordnung sowie die Anlagen 2, 5, 6, 7, 8, 10 und 11 zu dieser Verordnung in der Fassung der Verordnung BGBl. II Nr. 130/1997 treten wie folgt in Kraft:
+- 1. § 2 Abs. 1 und 6, § 3 Abs. 1 Z 11a und Z 15a, § 5 Abs. 3 Z 2 und Z 3, die Überschrift des § 6, § 6 Abs. 1, 3 und 4, die Anlagen 5, 6, 7, 8, 10 und 11 sowie der Entfall des § 11 samt Überschrift und der Anlage 9 mit Ablauf des Tages der Kundmachung im Bundesgesetzblatt und
+- 2. die Anlage 2 sowie der Entfall des § 3 Abs. 1 Z 18 mit 1. September 1997.
 
 ## Anl. 1
 <!-- {"label":"Anl. 1","id":"NOR12122678","since":"1989-08-19"} -->
@@ -387,7 +380,7 @@ Es wird auf die gedruckte Form des BGBl. verwiesen.
 (Anm.: Anlage 4 Jahreszeugnis und die Änderung, BGBl. Nr. 272/1993, sind als PDF dokumentiert.)
 
 ## Anl. 5
-<!-- {"label":"Anl. 5","id":"NOR12125901","since":"1995-06-01","amended_by":"BGBl. Nr. 303/1995"} -->
+<!-- {"label":"Anl. 5","id":"NOR12127153","since":"1997-05-22","amended_by":"BGBl. II Nr. 130/1997"} -->
 
 Anlage 5
 ------------
@@ -407,7 +400,7 @@ Es wird auf die gedruckte Form des BGBl. verwiesen.
 ---------------------------------------------------------------------
 
 ## Anl. 6
-<!-- {"label":"Anl. 6","id":"NOR12125903","since":"1995-06-01","amended_by":"BGBl. Nr. 303/1995"} -->
+<!-- {"label":"Anl. 6","id":"NOR12127154","since":"1997-05-22","amended_by":"BGBl. II Nr. 130/1997"} -->
 
 Anlage 6
 ------------
@@ -417,7 +410,7 @@ Es wird auf die gedruckte Form des BGBl. verwiesen.
 ---------------------------------------------------------------------
 
 ## Anl. 7
-<!-- {"label":"Anl. 7","id":"NOR12125904","since":"1995-06-01","amended_by":"BGBl. Nr. 303/1995"} -->
+<!-- {"label":"Anl. 7","id":"NOR12127155","since":"1997-05-22","amended_by":"BGBl. II Nr. 130/1997"} -->
 
 Anlage 7
 ------------
@@ -427,27 +420,13 @@ Es wird auf die gedruckte Form des BGBl. verwiesen.
 ---------------------------------------------------------------------
 
 ## Anl. 8
-<!-- {"label":"Anl. 8","id":"NOR12124829","since":"1993-04-01","amended_by":"BGBl. Nr. 272/1993"} -->
+<!-- {"label":"Anl. 8","id":"NOR12127156","since":"1997-05-22","amended_by":"BGBl. II Nr. 130/1997"} -->
 
-Anlage 8
-------------
----------------------------------------------------------------------
-Anlage nicht darstellbar!
-Es wird auf die gedruckte Form des BGBl. verwiesen.
----------------------------------------------------------------------
-
-## Anl. 9
-<!-- {"label":"Anl. 9","id":"NOR12122692","since":"1989-08-19"} -->
-
-Anlage 9
-------------
----------------------------------------------------------------------
-Anlage nicht darstellbar!
-Es wird auf die gedruckte Form des BGBl. verwiesen.
----------------------------------------------------------------------
+**Anlage 8**
+(Anm.: Anlage 8 ist als PDF dokumentiert.)
 
 ## Anl. 10
-<!-- {"label":"Anl. 10","id":"NOR12122686","since":"1989-08-19"} -->
+<!-- {"label":"Anl. 10","id":"NOR12127157","since":"1997-05-22","amended_by":"BGBl. II Nr. 130/1997"} -->
 
 Anlage 10
 -------------
@@ -457,7 +436,7 @@ Es wird auf die gedruckte Form des BGBl. verwiesen.
 ---------------------------------------------------------------------
 
 ## Anl. 11
-<!-- {"label":"Anl. 11","id":"NOR12125905","since":"1995-06-01","amended_by":"BGBl. Nr. 303/1995"} -->
+<!-- {"label":"Anl. 11","id":"NOR12127158","since":"1997-05-22","amended_by":"BGBl. II Nr. 130/1997"} -->
 
 Anlage 11
 -------------
