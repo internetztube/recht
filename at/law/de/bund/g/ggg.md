@@ -386,7 +386,7 @@ Neufestsetzung von Gebühren und Bemessungsgrundlagen
 (2) Die festen Gebührenbeträge in den Tarifposten 1, 2 und 3 für die Gebührenstufe über 5 Millionen Schilling sind bei der Neufestsetzung der Gebühren - zusätzlich zu den Änderungen nach Abs. 1 - jeweils auch um die Beträge zu erhöhen bzw. zu vermindern, um die die in der vorangehenden Gebührenstufe angeführten Beträge geändert werden.
 
 ## Art. 1 § 32
-<!-- {"label":"Art. 1 § 32","id":"NOR40013901","since":"2001-01-01","amended_by":"BGBl. I Nr. 142/2000"} -->
+<!-- {"label":"Art. 1 § 32","id":"NOR40013904","since":"2001-03-01","amended_by":"BGBl. I Nr. 142/2000"} -->
 
 F. EINBRINGUNG
 § 32. Für die Einbringung der Gerichts- und Justizverwaltungsgebühren gelten die Bestimmungen des Gerichtlichen Einbringungsgesetzes 1962.
@@ -1220,6 +1220,12 @@ Inkrafttreten, Übergangsbestimmungen, Aufhebungen, Vollziehung
 **(Anm.: aus BGBl. I Nr. 106/1999, zu § 10, BGBl. Nr. 501/1984)**
 - 1. Die Z 4, 5 und 11 des Art. XVII treten mit 1. Oktober 1999 in Kraft; im übrigen tritt Art. XVII mit 1. Jänner 2000 in Kraft.
 - 2. Auf die Pauschalgebühren in zivilgerichtlichen Verfahren und Exekutionsverfahren (Tarifposten 1 bis 4), auf die Eintragungsgebühren für bücherliche Eintragungen im Rahmen eines Exekutionsverfahrens (Tarifpost 9 lit. b in Verbindung mit Anmerkung 3 zur Tarifpost 4) sowie auf die Eintragungsgebühren für Vormerkungen von Pfandrechten gemäß § 38 lit. c GBG 1955 ist § 10 GGG, wenn die Klage, der verfahrenseinleitende Antrag, die Rechtsmittelschrift, der Exekutionsantrag oder das Grundbuchsgesuch nach dem 30. September 1999 bei Gericht angebracht wird, in der Fassung dieses Bundesgesetzes, ansonsten aber in der bisher in Geltung gestandenen Fassung anzuwenden.
+
+## Art. 18 § 8
+<!-- {"label":"Art. 18 § 8","id":"NOR40013513","since":"2001-03-01"} -->
+
+**(Anm.: aus BGBl. I Nr. 135/2000, zu § 32, BGBl. Nr. 501/1984)**
+§ 8. (Anm.: Art. XVIII) Tarifpost 14 Z 1 des Bundesgesetzes vom 27. November 1984, BGBl. Nr. 501, zuletzt geändert durch das Bundesgesetz BGBl. I Nr. 26/2000, ist auf Verfahren betreffend die Anerkennung einer ausländischen Entscheidung über den Bestand einer Ehe weiter anzuwenden, die vor dem Inkrafttreten dieses Bundesgesetzes eingeleitet worden sind.
 
 ## Art. 23
 <!-- {"label":"Art. 23","id":"NOR12160272","since":"1991-01-01"} -->
