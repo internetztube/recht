@@ -13,17 +13,17 @@ language_status: "official"
 # Geschäftsordnungsgesetz 1975
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR12008307","since":"1975-10-01"} -->
+<!-- {"label":"§ 1","id":"NOR12017121","since":"1998-10-23","amended_by":"BGBl. I Nr. 163/1998"} -->
 
 **I. Eröffnung und Bildung des Nationalrates**
 **§ 1**
-(1) Jedem Abgeordneten wird nach seiner Wahl oder nach seiner Berufung als Ersatzmann von der Hauptwahlbehörde ein Wahlschein ausgestellt, der in der Parlamentsdirektion zu hinterlegen ist.
+(1) Jedem Abgeordneten wird nach seiner Wahl oder nach seiner Berufung als Ersatzmann von der Bundeswahlbehörde ein Wahlschein ausgestellt, der in der Parlamentsdirektion zu hinterlegen ist.
 (2) Die Parlamentsdirektion stellt jedem Abgeordneten, für den der Wahlschein hinterlegt ist, eine amtliche Legitimation mit seinem Lichtbild aus.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR12012427","since":"1989-01-01","amended_by":"BGBl. Nr. 720/1988"} -->
+<!-- {"label":"§ 2","id":"NOR12017122","since":"1998-10-23","amended_by":"BGBl. I Nr. 163/1998"} -->
 
-§ 2
+**§ 2**
 (1) Ein Abgeordneter wird seines Mandates verlustig:
 - 1. wenn er die Angelobung nicht in der im § 4 vorgeschriebenen Weise oder überhaupt nicht leistet oder sie unter Beschränkungen oder Vorbehalten leisten will;
 - 2. wenn er durch 30 Tage den Eintritt in den Nationalrat verzögert hat oder 30 Tage ohne einen vom Nationalrat anerkannten triftigen Grund (§ 11 Abs. 4) von den Sitzungen des Nationalrates ausgeblieben ist und der nach Ablauf der 30 Tage an ihn öffentlich und im Nationalrat gerichteten Aufforderung des Präsidenten, binnen weiterer 30 Tage zu erscheinen oder seine Abwesenheit zu rechtfertigen, nicht Folge geleistet hat;
@@ -35,7 +35,7 @@ language_status: "official"
 (5) Nach Einlangen eines Erkenntnisses des Verfassungsgerichtshofes beim Präsidenten des Nationalrates, mit dem der Verlust eines Mandates ausgesprochen wird, hat der Präsident jene Person, die durch das Erkenntnis des Verfassungsgerichtshofes ihres Mandates für verlustig erklärt worden ist, hievon zu verständigen. Der Verlust des Mandates tritt ein mit dem auf die Zustellung des diesen Ausspruch enthaltenden Erkenntnisses des Verfassungsgerichtshofes an den Präsidenten des Nationalrates folgenden Tag. Der Präsident hat in der nächsten Sitzung des Nationalrates das Erkenntnis bekanntzugeben.
 (6) Abs. 5 gilt sinngemäß auch für den Fall, daß der Verfassungsgerichtshof einer Wahlanfechtung stattgegeben hat, weil eine nicht wählbare Person für gewählt erklärt oder einer wählbaren Person die Wählbarkeit zu Unrecht aberkannt worden ist.
 (7) Im Falle des Art. 141 Abs. 2 B-VG verlieren die betroffenen Abgeordneten ihr Mandat erst mit dem Zeitpunkt der Hinterlegung der Wahlscheine der bei der Wiederholungswahl gewählten Abgeordneten in der Parlamentsdirektion.
-(8) Verzichtet ein Abgeordneter auf die weitere Ausübung seines Mandates, so wird dieser Verzicht mit dem Einlangen der Mitteilung der Hauptwahlbehörde hierüber beim Präsidenten des Nationalrates rechtswirksam, sofern in der Verzichtserklärung nicht ein späterer Zeitpunkt angeführt ist.
+(8) Verzichtet ein Abgeordneter auf die weitere Ausübung seines Mandates, so wird dieser Verzicht mit dem Einlangen der Mitteilung der Bundeswahlbehörde hierüber beim Präsidenten des Nationalrates rechtswirksam, sofern in der Verzichtserklärung nicht ein späterer Zeitpunkt angeführt ist.
 
 ## § 3
 <!-- {"label":"§ 3","id":"NOR12008309","since":"1975-10-01"} -->
@@ -233,11 +233,11 @@ Berichte der Bundesregierung und ihrer Mitglieder im Sinne des § 28b Abs. 1 bis
 (4) Die schriftlich eingelangten Verhandlungsgegenstände und deren Zuweisungen — mit Ausnahme der Selbständigen Anträge von Ausschüssen sowie der Berichte von Untersuchungsausschüssen und des Hauptausschusses — sind in den Sitzungen des Nationalrates mitzuteilen bzw. vorzunehmen. Dies kann auch durch einen Hinweis auf eine schriftliche, im Sitzungssaal verteilte Unterlage geschehen. Die Mitteilungen über eingelangte Verhandlungsgegenstände (§ 49 Abs. 1 oder 2) haben bei den gemäß Abs. 1 beziehungsweise § 26 Abs. 6 zu vervielfältigenden und zu verteilenden Verhandlungsgegenständen in der auf die Verteilung nächstfolgenden Sitzung, bei den im Abs. 3 aufgezählten Verhandlungsgegenständen in der auf das Einlangen folgenden Sitzung zu erfolgen.
 
 ## § 24
-<!-- {"label":"§ 24","id":"NOR12008323","since":"1975-10-01"} -->
+<!-- {"label":"§ 24","id":"NOR12017123","since":"1998-10-23","amended_by":"BGBl. I Nr. 163/1998"} -->
 
-§ 24
+**§ 24**
 (1) Bei Festlegung der Tagesordnung des Nationalrates haben Volksbegehren den Vorrang vor allen übrigen Gegenständen.
-(2) Die Vorberatung eines Volksbegehrens hat innerhalb eines Monates nach Zuweisung an den Ausschuß zu beginnen; nach weiteren sechs Monaten ist dem Nationalrat jedenfalls ein Bericht zu erstatten.
+(2) Die Vorberatung eines Volksbegehrens hat innerhalb eines Monates nach Zuweisung an den Ausschuß zu beginnen. Nach weiteren vier Monaten ist dem Nationalrat jedenfalls ein Bericht zu erstatten.
 
 ## § 25
 <!-- {"label":"§ 25","id":"NOR12011643","since":"1986-09-01","amended_by":"BGBl. Nr. 353/1986"} -->
@@ -470,11 +470,12 @@ Die Erörterung einer anhängigen Gebarungsüberprüfung im Rechnungshofausschu�
 (3) Das Erlöschen des Ausschußmandates wird außer im Falle des § 32 Abs. 1 mit dem Einlangen der diesbezüglichen Mitteilung beim Präsidenten des Nationalrates wirksam. Dieser hat hievon dem Obmann des Ausschusses Mitteilung zu machen und erforderlichenfalls die Nominierung eines neuen Mitgliedes zu veranlassen.
 
 ## § 37
-<!-- {"label":"§ 37","id":"NOR12015920","since":"1996-09-15","amended_by":"BGBl. Nr. 438/1996"} -->
+<!-- {"label":"§ 37","id":"NOR12017124","since":"1998-10-23","amended_by":"BGBl. I Nr. 163/1998"} -->
 
 § 37. (1) Der Präsident des Nationalrates ist berechtigt, den Verhandlungen auch jener Ausschüsse, denen er nicht als Mitglied angehört, mit beratender Stimme beizuwohnen. Andere Abgeordnete dürfen als Zuhörer anwesend sein.
 (2) Es steht den Ausschüssen frei, auch andere Abgeordnete zur Teilnahme an Sitzungen mit beratender Stimme beizuziehen.
-(3) Die Ausschüsse sind verpflichtet, jenen Teilen ihrer Sitzungen, die der Vorberatung eines Volksbegehrens dienen, den Bevollmächtigten im Sinne des Volksbegehrengesetzes 1973 beizuziehen.
+(3) Die Ausschüsse sind verpflichtet, jenen Teilen ihrer Sitzungen, die der Vorberatung eines Volksbegehrens dienen, den Bevollmächtigten im Sinne des Volksbegehrengesetzes 1973 sowie zwei weitere, von diesem zu nominierende Stellvertreter gemäß § 3 Abs. 3 Z 3 Volksbegehrengesetz 1973 beizuziehen.
+(3a) Sollte ein Ausschuß, dem ein Volksbegehren zugewiesen wurde, eine Generaldebatte oder eine umfangreiche Erörterung des Volksbegehrens unter Beiziehung von Sachverständigen oder Auskunftspersonen abhalten, so finden diese öffentlich im Sinne des § 28b Abs. 2 statt. Ton- und Bildaufnahmen sind zulässig.
 (4) Die Bundesräte sind berechtigt, bei den Verhandlungen der Ausschüsse als Zuhörer anwesend zu sein.
 (5) Personen, die weder gemäß Abs. 1 bis 4 noch nach §§ 18 Abs. 1 oder 20 Abs. 1 und 5 zur Teilnahme an einer Sitzung des Ausschusses berechtigt sind, dürfen nur auf Grund einer Genehmigung (Weisung) des Präsidenten des Nationalrates oder des weisungsberechtigten Mitgliedes der Bundesregierung, Präsidenten des Rechnungshofes oder Vorsitzenden der Volksanwaltschaft anwesend sein.
 (6) Jeder Ausschuß kann von Sitzungen oder Teilen einer Sitzung alle Personen ausschließen, die weder dem Nationalrat angehören noch gemäß den §§ 18 Abs. 1 und 20 Abs. 1 und 5 zur Teilnahme an den Verhandlungen berechtigt sind.
@@ -526,11 +527,12 @@ Die Erörterung einer anhängigen Gebarungsüberprüfung im Rechnungshofausschu�
 (12) Auf die Vertagung der Verhandlung, tatsächliche Berichtigungen, die Debatte und Abstimmung über Anträge zur Geschäftsbehandlung, die Reihenfolge der Abstimmungen sowie den Ruf zur Sache und zur Ordnung finden die für die Sitzungen des Nationalrates geltenden Bestimmungen sinngemäß Anwendung.
 
 ## § 42
-<!-- {"label":"§ 42","id":"NOR12014646","since":"1993-09-15","amended_by":"BGBl. Nr. 569/1993"} -->
+<!-- {"label":"§ 42","id":"NOR12017125","since":"1998-10-23","amended_by":"BGBl. I Nr. 163/1998"} -->
 
 **VII. Berichterstattung der Ausschüsse**
 **§ 42**
 (1) Der Ausschuß wählt am Schluß der Verhandlungen einen Berichterstatter für den Nationalrat, der das Ergebnis derselben, insbesondere hinsichtlich der Beschlüsse des Ausschusses, in einem schriftlichen Bericht zusammenfaßt. Hiebei hat er im Fall der Berichterstattung über ein Volksbegehren eine in knapper Form gehaltene persönliche Stellungnahme des Bevollmächtigten im Sinne des § 37 Abs. 3, soweit sie vom Hauptbericht abweicht, zu berücksichtigen. Der Bericht wird, vom Obmann und vom Berichterstatter unterfertigt, dem Präsidenten des Nationalrates übergeben, der die Vervielfältigung und die Verteilung an die Abgeordneten verfügt.
+(1a) Berichte über ein Volksbegehren sind darüber hinaus dem Bevollmächtigten im Sinne des § 37 Abs. 3 sowie den Stellvertretern gemäß § 3 Abs. 3 Z 3 Volksbegehrengesetz 1973 zuzustellen. Weiters verfügt der Präsident die Veröffentlichung der Berichte über ein Volksbegehren im Amtsblatt der Wiener Zeitung. Schließlich haben Personen, die in der Wählerevidenz eingetragen sind und ihren Hauptwohnsitz im Bundesgebiet haben, das Recht, auf Anforderung umgehend und kostenlos diese Berichte auf dem Postweg zu erhalten.
 (2) Der Ausschuß kann, solange der Bericht an den Nationalrat nicht erstattet ist, seine Beschlüsse jederzeit abändern. Die Stimmenzahl, mit der ein Beschluß geändert werden soll, darf nicht geringer sein als jene, mit welcher der abzuändernde Beschluß gefaßt wurde. Ist die Stimmenzahl, mit welcher der frühere Beschluß gefaßt war, nicht mehr festzustellen, so ist zur Abänderung des Beschlusses Zweidrittelmehrheit der anwesenden Mitglieder nötig.
 (3) Sobald der Bericht an den Nationalrat erstattet ist, kann er nur mit dessen Zustimmung zurückgenommen werden.
 (4) Wenn eine Minderheit von wenigstens drei stimmberechtigten Teilnehmern an den Ausschußverhandlungen (§ 32) ein abgesondertes Gutachten abgeben will, hat sie das Recht, einen besonderen schriftlichen Bericht (Minderheitsbericht) zu erstatten.
@@ -784,14 +786,14 @@ Läßt sich einer der Präsidenten in die Rednerliste eintragen, so übernimmt e
 (9) Es steht dem Präsidenten frei, sofern er es zur Vereinfachung oder Klarstellung der Abstimmung oder zur Beseitigung unnötiger Abstimmungen für zweckmäßig erachtet, vorerst eine grundsätzliche Frage zur Beschlußfassung zu bringen.
 
 ## § 66
-<!-- {"label":"§ 66","id":"NOR12015935","since":"1996-09-15","amended_by":"BGBl. Nr. 438/1996"} -->
+<!-- {"label":"§ 66","id":"NOR12017126","since":"1998-10-23","amended_by":"BGBl. I Nr. 163/1998"} -->
 
 § 66. (1) Die Abstimmung findet in der Regel durch Aufstehen und Sitzenbleiben statt.
 (2) Sofern eine elektronische Abstimmungsanlage zur Verfügung steht, kann sich der Präsident bei Wahlen und Abstimmungen dieser Anlage bedienen und mit ihrer Hilfe das Wahl- oder Abstimmungsergebnis feststellen. Das Abstimmungsverhalten der einzelnen Abgeordneten wird bei der elektronischen Abstimmung ersichtlich gemacht. Jeder Abgeordnete erhält auf Verlangen einen Ausdruck des Abstimmungsprotokolls. Wenn dies vom Präsidenten vor der Abstimmung angeordnet oder von wenigstens 20 Abgeordneten schriftlich bis zum Schluß der Sitzung verlangt wird, werden die Namen der Abgeordneten unter Angabe ihres Abstimmungsverhaltens in das Stenographische Protokoll aufgenommen.
 (3) Jedem Abgeordneten steht es frei, vor jeder Abstimmung zu verlangen, daß der Präsident die Zahl der „für“ und „gegen“ die Frage Stimmenden bekanntgibt. Der Präsident kann jedoch nach eigenem Ermessen von vornherein, oder wenn ihm das Ergebnis der Abstimmung zweifelhaft erscheint, eine namentliche Abstimmung anordnen.
 (4) Wenn wenigstens 20 Abgeordnete vor Eingang in das Abstimmungsverfahren schriftlich die Durchführung einer namentlichen Abstimmung verlangen, ist diesem Verlangen ohne weiteres stattzugeben. Sofern nicht eine namentliche Abstimmung verlangt ist, kann der Nationalrat auf Vorschlag des Präsidenten oder auf Antrag von 20 Abgeordneten eine geheime Abstimmung beschließen.
 (5) Bei der namentlichen und der geheimen Abstimmung hat die Stimmenabgabe ausschließlich durch amtliche Stimmzettel zu erfolgen, die die Bezeichnung „Ja“ oder „Nein“ tragen. Die amtlichen Stimmzettel für die namentliche Abstimmung haben überdies den Namen des Abgeordneten zu tragen und sind, je nachdem sie auf „Ja“ oder „Nein“ lauten, in zwei verschiedenen Farben herzustellen. Bei beiden Abstimmungsformen sind die Abgeordneten namentlich aufzurufen, und jeder hat seinen Stimmzettel in eine gemeinsame Urne zu werfen; hiebei sind die Abstimmenden zu zählen. Wer beim Aufruf seines Namens nicht anwesend ist, darf nachträglich keinen Stimmzettel abgeben. Der Präsident kann eine namentliche Abstimmung auch in der Weise durchführen, daß die Abgeordneten in alphabetischer Reihenfolge aufgerufen werden und die Stimmabgabe mündlich mit „Ja“ oder „Nein“ erfolgt.
-(6) Wenn dies fünf Abgeordnete verlangen, hat die geheime Abstimmung in Wahlzellen zu erfolgen. Die Abstimmung ist in derselben Weise wie nach Abs. 4 durchzuführen, doch hat die Parlamentsdirektion in diesem Fall Vorsorge zu treffen, daß jeder Abgeordnete in der Wahlzelle unbeobachtet den Stimmzettel ausfüllen und in das dafür bestimmte Kuvert geben kann. Der Stimmzettel und dieses Kuvert sind den Abgeordneten von den damit beauftragten Bediensteten der Parlamentsdirektion vor Eintritt in die Wahlzelle zu überreichen; das Kuvert ist unmittelbar nach Verlassen der Wahlzelle in der Urne zu hinterlegen.
+(6) Wenn dies fünf Abgeordnete verlangen, hat die geheime Abstimmung in Wahlzellen zu erfolgen. Die Abstimmung ist in derselben Weise wie nach Abs. 5 durchzuführen, doch hat die Parlamentsdirektion in diesem Fall Vorsorge zu treffen, daß jeder Abgeordnete in der Wahlzelle unbeobachtet den Stimmzettel ausfüllen und in das dafür bestimmte Kuvert geben kann. Der Stimmzettel und dieses Kuvert sind den Abgeordneten von den damit beauftragten Bediensteten der Parlamentsdirektion vor Eintritt in die Wahlzelle zu überreichen; das Kuvert ist unmittelbar nach Verlassen der Wahlzelle in der Urne zu hinterlegen.
 (7) Sobald der Präsident die namentliche oder geheime Abstimmung für beendet erklärt, haben die damit beauftragten Bediensteten der Parlamentsdirektion unter Aufsicht der Schriftführer die Stimmenzählung vorzunehmen und dem Präsidenten das zahlenmäßige Ergebnis mitzuteilen. Stimmt bei der namentlichen Abstimmung die Zahl der Stimmzettel oder bei der geheimen Abstimmung die der Kuverts mit der Anzahl der Abgeordneten, die tatsächlich abgestimmt haben, nicht überein, so ist die Abstimmung zu wiederholen, sofern diese Differenz auf die Mehrheitsbildung von Einfluß sein könnte.
 (8) Der Präsident hat das Ergebnis der Abstimmung zu verkünden. Im Fall der namentlichen Abstimmung sind die Namen der Abgeordneten unter Angabe ihres Abstimmungsverhaltens in das Stenographische Protokoll aufzunehmen.
 
@@ -814,12 +816,12 @@ auf den zweitnächsten Werktag zu vertagen.
 (2) Unbeschadet der Bestimmungen des Abs. 1 ist es keinem in der Sitzung anwesenden Abgeordneten gestattet, sich der Stimme zu enthalten. Dies gilt auch für Abgeordnete, die Mitglieder der Bundesregierung oder Staatssekretäre sind.
 
 ## § 69
-<!-- {"label":"§ 69","id":"NOR12014654","since":"1993-09-15","amended_by":"BGBl. Nr. 569/1993"} -->
+<!-- {"label":"§ 69","id":"NOR12017127","since":"1998-10-23","amended_by":"BGBl. I Nr. 163/1998"} -->
 
 **X. Besondere Bestimmungen über die Behandlung von Gesetzesvorschlägen**
 **§ 69**
 (1) Gesetzesvorschläge gelangen an den Nationalrat als Anträge von Abgeordneten, des Bundesrates oder eines Drittels der Mitglieder des Bundesrates sowie als Vorlagen der Bundesregierung.
-(2) Jeder von 100 000 Stimmberechtigten oder von je einem Sechstel der Stimmberechtigten dreier Länder gestellte Antrag (Volksbegehren) ist von der Hauptwahlbehörde dem Nationalrat zur Behandlung vorzulegen. Das Volksbegehren muß eine durch Bundesgesetz zu regelnde Angelegenheit betreffen und kann in Form eines Gesetzesantrages gestellt werden.
+(2) Jeder von 100 000 Stimmberechtigten oder von je einem Sechstel der Stimmberechtigten dreier Länder gestellte Antrag (Volksbegehren) ist von der Bundeswahlbehörde dem Nationalrat zur Behandlung vorzulegen. Das Volksbegehren muß eine durch Bundesgesetz zu regelnde Angelegenheit betreffen und kann in Form eines Gesetzesantrages gestellt werden.
 (3) Gesetzesvorschläge gemäß Abs. 1 und 2 mit Ausnahme der Anträge von Abgeordneten werden nur auf Beschluß des Nationalrates in erste Lesung genommen. Ein darauf abzielender Antrag kann entweder vor Eingang in die Tagesordnung der auf die Verteilung der Vorlage folgenden Sitzung oder nach Beendigung der Verhandlungen dieser Sitzung gestellt werden.
 (4) Über Gesetzesvorschläge von Abgeordneten (Initiativanträge) ist eine erste Lesung durchzuführen, wenn es im Antrag verlangt wird. Wird verlangt, die erste Lesung innerhalb von drei Monaten durchzuführen, ist dies bei der Erstellung der Tagesordnungen des Nationalrates zu berücksichtigen. Bei der ersten Lesung eines solchen Antrages erhält zunächst der Antragsteller, bei mehreren Antragstellern der von ihnen Bezeichnete, das Wort.
 (5) Die erste Lesung hat sich auf die Besprechung der allgemeinen Grundsätze der Vorlage zu beschränken.
@@ -946,7 +948,7 @@ Im Fall der Z 3 ist die Verhandlung erledigt.
 (3) Werden gegen die sofortige Durchführung der Debatte (Abs. 1) Einwendungen erhoben, entscheidet der Nationalrat. In diesem Fall darf die Debatte jedoch nicht später als am Ende der nächstfolgenden Sitzung — bei Außerachtlassung der Sitzungen gemäß § 94 Abs. 5 dritter und vierter Satz — stattfinden.
 
 ## § 82
-<!-- {"label":"§ 82","id":"NOR12016415","since":"1998-01-01","amended_by":"BGBl. I Nr. 131/1997"} -->
+<!-- {"label":"§ 82","id":"NOR12017128","since":"1998-10-23","amended_by":"BGBl. I Nr. 163/1998"} -->
 
 **XII. Beschlüsse und Wahlen**
 **§ 82**
@@ -959,7 +961,7 @@ Im Fall der Z 3 ist die Verhandlung erledigt.
 - 5. Zu einem Beschluß des Nationalrates, mit dem eine Anklage gegen Mitglieder der Bundesregierung oder ihnen hinsichtlich der Verantwortlichkeit gleichgestellte Organe wegen Gesetzesverletzung erhoben wird, bedarf es der Anwesenheit von mehr als der Hälfte der Abgeordneten.
 - 6. Zu einem Beschluß des Nationalrates auf Einberufung der Bundesversammlung durch den Bundeskanzler gemäß Art. 60 Abs. 6 B-VG ist die Anwesenheit von mindestens der Hälfte der Abgeordneten und eine Mehrheit von zwei Dritteln der abgegebenen Stimmen erforderlich.
 - 7. Zu einem Gesetzesbeschluß des Nationalrates betreffend eine der im Art. 14 Abs. 10 und im Art. 14a Abs. 8 B-VG aufgezählten Angelegenheiten ist die Anwesenheit von mindestens der Hälfte der Abgeordneten und eine Mehrheit von zwei Dritteln der abgegebenen Stimmen notwendig. Das gleiche gilt für die Genehmigung des Abschlusses der die im Art. 14 Abs. 10 B-VG aufgezählten Angelegenheiten betreffenden Staatsverträge.
-- 7a. Zu einem Gesetzesbeschluß des Nationalrates, mit dem nähere Bestimmungen über die Stimmabgabe im Ausland bei Wahlen zum Nationalrat, der Wahl des Bundespräsidenten sowie bei Volksabstimmungen getroffen werden, ist die Anwesenheit von mindestens der Hälfte der Abgeordneten und eine Mehrheit von zwei Dritteln der abgegebenen Stimmen erforderlich (Art. 26 Abs. 6 B-VG).
+- 7a. Zu einem Gesetzesbeschluß des Nationalrates, mit dem nähere Bestimmungen über die Stimmabgabe im Ausland bei Wahlen zum Nationalrat oder zum Europäischen Parlament„ der Wahl des Bundespräsidenten sowie bei Volksabstimmungen getroffen werden, ist die Anwesenheit von mindestens der Hälfte der Abgeordneten und eine Mehrheit von zwei Dritteln der abgegebenen Stimmen erforderlich (Art. 23a Abs. 5 und 26 Abs. 6 B-VG).
 - 8. Ferner bedarf es in den Fällen der §§ 44 Abs. 2, 49 Abs. 5 und 6, 53 Abs. 7 und 57 Abs. 5 dieses Bundesgesetzes einer Mehrheit von zwei Dritteln der abgegebenen Stimmen.
 (3) Bei Wahlen sind die Bestimmungen des Abs. 1 sowie des § 87 anzuwenden.
 (4) Verfassungsgesetze und in einfachen Gesetzen enthaltene Verfassungsbestimmungen sowie Grundsatzgesetze und Grundsatzbestimmungen in Bundesgesetzen sind ausdrücklich als solche zu bezeichnen.
@@ -1060,13 +1062,13 @@ Der Nationalrat ist befugt, die Geschäftsführung der Bundesregierung zu überp
 (6) In dieser Debatte dürfen nur Entschließungsanträge gestellt werden. Der Präsident kann die Abstimmung über sie an den Beginn der nächsten Sitzung verlegen.
 
 ## § 94
-<!-- {"label":"§ 94","id":"NOR12014660","since":"1993-09-15","amended_by":"BGBl. Nr. 569/1993"} -->
+<!-- {"label":"§ 94","id":"NOR12017129","since":"1998-10-23","amended_by":"BGBl. I Nr. 163/1998"} -->
 
 § 94. (1) Jeder Abgeordnete kann in den Sitzungen des Nationalrates kurze mündliche Anfragen an die Mitglieder der Bundesregierung richten.
 (2) Das befragte Mitglied der Bundesregierung oder der im Sinne des § 19 Abs. 1 zum Wort gemeldete Staatssekretär ist verpflichtet, die Anfragen mündlich in derselben Sitzung, in der sie aufgerufen werden, zu beantworten. Ist den Genannten die Erteilung der gewünschten Auskunft nicht möglich, so haben sie dies in der Beantwortung zu begründen.
 (3) Ein Abgeordneter darf zu den Fragestunden eines Monats nicht mehr als vier Anfragen einbringen. Die Zurückziehung mündlicher Anfragen ist jederzeit möglich.
 (4) Sofern keine Aktuelle Stunde stattfindet, beginnt in der Regel jede Sitzung des Nationalrates mit einer Fragestunde; Ausnahmen bestimmt der Präsident nach Beratung in der Präsidialkonferenz. Die Fragestunde soll 60 Minuten nicht überschreiten, doch kann der Präsident ausnahmsweise die Dauer der Fragestunde verlängern.
-(5) Häufen sich die Anfragen, so kann zu deren Behandlung eine eigene Sitzung des Nationalrates angesetzt werden. In einer solchen Sitzung sind — sofern für denselben Tag eine weitere Sitzung des Nationalrates in Aussicht genommen ist — Debatten über Anträge auf Einsetzung eines Untersuchungsausschusses, kurze Debatten gemäß § 57a, Besprechungen von Anfragebeantwortungen sowie die dringliche Behandlung von Anfragen nicht zulässig.
+(5) Häufen sich die Anfragen, so kann zu deren Behandlung eine eigene Sitzung des Nationalrates angesetzt werden. In einer solchen Sitzung sind, sofern für denselben Tag eine weitere Sitzung des Nationalrates in Aussicht genommen ist, kurze Debatten gemäß § 57a sowie die Behandlung einer Dringlichen Anfrage oder eines Dringlichen Antrages nicht zulässig.
 (6) Kann eine Sitzung, die mit einer Fragestunde eingeleitet werden soll, nicht zur vorgesehenen Zeit beginnen, so kann der Präsident für den Beginn der Fragestunde eine bestimmte Uhrzeit festlegen, die auch dann einzuhalten ist, wenn allenfalls die vorhergehende Sitzung noch nicht beendet ist.
 
 ## § 95
