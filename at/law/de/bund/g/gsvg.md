@@ -4080,17 +4080,17 @@ gebührt zu der für Februar 2001 auszuzahlenden Pension eine zusätzliche Ausgl
 (2) § 46 Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 131/2001 ist auf alle Schriften und Amtshandlungen anzuwenden, bezüglich deren der Anspruch auf die Gebühr nach dem 31. Dezember 2001 begründet wird.
 
 ## § 294
-<!-- {"label":"§ 294","id":"NOR40027150","since":"2002-01-05","amended_by":"BGBl. I Nr. 2/2002"} -->
+<!-- {"label":"§ 294","id":"NOR40055177","since":"2004-08-10","amended_by":"BGBl. I Nr. 105/2004"} -->
 
 **Schlussbestimmungen zum Bundesgesetz BGBl. I Nr. 2/2002 (26. Novelle)**
 § 294. (1) Es treten in Kraft:
 - 1. mit 1. Jänner 2002 die §§ 27c Abs. 2, 30 Abs. 3, 43a, 55 Abs. 2 Z 1, 72 Abs. 5, 75 Abs. 2, 83 Abs. 2, 85a samt Überschrift, 86 Abs. 1, 93 Abs. 2, 95 Abs. 2, 128 Abs. 1, 149 Abs. 7, 151 Abs. 3, 172 Abs. 3 und 5 bis 7, 173, 174, 183 Abs. 1, 195 Abs. 8, 215 samt Überschrift, 216 Abs. 5, 229c Abs. 1 Z 1, 231a, 259 Abs. 11, 274 Abs. 1a und 281 Abs. 1 Z 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 2/2002;
-- 2. mit 1. Jänner 2005 § 25a Abs. 4 in der Fassung des Bundesgesetzes BGBl. I Nr. 103/2001;
+(Anm.: Z 2 aufgehoben durch BGBl. I Nr. 105/2004)
 - 3. rückwirkend mit 8. August 2001 § 292 Abs. 6 in der Fassung des Bundesgesetzes BGBl. I Nr. 2/2002;
 - 4. rückwirkend mit 1. Jänner 2000 § 276 Abs. 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 2/2002.
 (2) Es treten außer Kraft:
 - 1. mit Ablauf des 31. Dezember 2001 § 25a Abs. 4 in der Fassung des Bundesgesetzes BGBl. I Nr. 2/2002;
-- 2. mit Ablauf des 31. Dezember 2004 § 85a in der Fassung des Bundesgesetzes BGBl. I Nr. 2/2002.
+(Anm.: Z 2 aufgehoben durch BGBl. I Nr. 105/2004)
 (3) Als ausdrücklich verlangte Barzahlungen im Sinne des § 72 Abs. 5 erster Satz in der Fassung des Bundesgesetzes BGBl. I Nr. 2/2002 gelten auch Barzahlungen von Leistungen, die bereits vor dem 1. Jänner 2002 im Wege der Barzahlung erbracht wurden und nach diesem Zeitpunkt weiter zu erbringen sind.
 (4) § 172 Abs. 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 2/2002 gilt auch für Personen, die vor dem 1. Jänner 2002 in ein pensionsversicherungsfreies Dienstverhältnis aufgenommen wurden. Die Rechtskraft bereits ergangener Entscheidungen steht dem nicht entgegen.
 (5) Durch die Erstellung eines Psychotherapiekonzeptes nach § 597 Abs. 5 ASVG wird die Gültigkeit bereits bestehender Verträge über die Erbringung psychotherapeutischer Leistungen nicht berührt.
@@ -4367,6 +4367,12 @@ Die Rechtskraft bereits ergangener Entscheidungen steht dem nicht entgegen. Pers
 
 **Schlussbestimmung zu Art. 2 des 2. Sozialversicherungs-Änderungsgesetzes 2004, BGBl. I Nr. 78**
 § 304. § 145 Abs. 2 bis 6a in der Fassung des Bundesgesetzes BGBl. I Nr. 78/2004 tritt mit 1. Juli 2004 in Kraft und ist auf Versicherungsfälle des Todes anzuwenden, die nach dem 1. Juni 2004 eingetreten sind.
+
+## § 305
+<!-- {"label":"§ 305","id":"NOR40055179","since":"2004-08-10","amended_by":"BGBl. I Nr. 105/2004"} -->
+
+**Schlussbestimmung zu Art. 2 des Sozialrechts-Änderungsgesetzes 2004, BGBl. I Nr. 105**
+§ 305. Die §§ 4 Abs. 1 Z 7 lit. b, 5 Abs. 2, 25 Abs. 6a, 145 Abs. 1 Z 1, 229d sowie 298 Abs. 2 Z 2 und Abs. 9a in der Fassung des Bundesgesetzes BGBl. I Nr. 105/2004 treten mit 1. Juli 2004 in Kraft.
 
 ## Art. 2
 <!-- {"label":"Art. 2","id":"NOR12161291","since":"1993-07-01","amended_by":"BGBl. Nr. 336/1993"} -->
