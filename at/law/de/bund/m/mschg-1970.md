@@ -32,7 +32,7 @@ Allgemeine Bestimmungen
 § 3. Das Markenrecht kann nur insoweit erworben werden, als die im Waren- und Dienstleistungsverzeichnis enthaltenen Waren und Dienstleistungen aus dem Unternehmen des Anmelders oder des Erwerbers hervorgehen können; es erlischt, soweit diese Voraussetzung wegfällt.
 
 ## § 4
-<!-- {"label":"§ 4","id":"NOR12028524","since":"1977-08-01","amended_by":"BGBl. Nr. 350/1977"} -->
+<!-- {"label":"§ 4","id":"NOR12036634","since":"1993-03-01","amended_by":"BGBl. Nr. 109/1993"} -->
 
 § 4. (1) Von der Registrierung ausgeschlossen sind Zeichen, die
 - 1. ausschließlich bestehen
@@ -41,7 +41,8 @@ Allgemeine Bestimmungen
   - c) aus Zeichen internationaler Organisationen, denen ein Mitgliedsland des Pariser Verbandes zum Schutz des gewerblichen Eigentums als Mitglied angehört, sofern die Zeichen im Bundesgesetzblatt kundgemacht worden sind. Für die Kundmachung gilt § 6 Abs. 2 letzter Satz;
 - 2. bloß aus Worten bestehen, die ausschließlich Angaben über Ort, Zeit oder Art der Herstellung, über die Beschaffenheit, über die Bestimmung, über Preis-, Mengen- oder Gewichtsverhältnisse der Ware oder über Ort, Zeit oder Art der Erbringung, über die Beschaffenheit, über die Bestimmung, über Preisverhältnisse oder Umfang der Dienstleistung enthalten;
 - 3. zur Bezeichnung bestimmter Gattungen von Waren oder Dienstleistungen im Verkehr allgemein gebräuchlich sind;
-- 4. ärgerniserregende oder sonst gegen die öffentliche Ordnung verstoßende Darstellungen, Aufschriften oder solche Angaben enthalten, die den tatsächlichen Verhältnissen nicht entsprechen und zur Täuschung des Publikums geeignet sind.
+- 4. ärgerniserregende oder sonst gegen die öffentliche Ordnung verstoßende Darstellungen, Aufschriften oder solche Angaben enthalten, die den tatsächlichen Verhältnissen nicht entsprechen und zur Täuschung des Publikums geeignet sind;
+- 5. nach dem Sortenschutzgesetz, BGBl. Nr. 108/1993, als Sortenbezeichnung für gleichartige Waren registriert sind.
 (2) Die Registrierung wird jedoch im Fall des Abs. 1 Z 2 zugelassen, wenn das Zeichen in den beteiligten Verkehrskreisen als Kennzeichen der Waren oder Dienstleistungen des Unternehmens des Anmelders gilt.
 
 ## § 5
