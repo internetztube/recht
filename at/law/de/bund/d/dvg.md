@@ -22,17 +22,17 @@ language_status: "official"
 (4) Das Recht des Vorgesetzten, dienstliche Anweisungen (Dienstaufträge) zu erteilen, wird durch dieses Bundesgesetz nicht berührt.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR40010303","since":"2000-04-01","amended_by":"BGBl. I Nr. 94/2000"} -->
+<!-- {"label":"§ 2","id":"NOR40035442","since":"2003-01-01","amended_by":"BGBl. I Nr. 119/2002"} -->
 
 **Zu den §§ 2 bis 6 AVG**
 § 2. (1) Die Zuständigkeit in Dienstrechtsangelegenheiten richtet sich nach den einschlägigen Gesetzen und Verordnungen. Soweit in diesen Rechtsvorschriften keine Bestimmungen über die Zuständigkeit enthalten sind, gelten die folgenden Absätze.
-(2) Die obersten Verwaltungsorgane sind innerhalb ihres Wirkungsbereiches als oberste Dienstbehörde in erster Instanz zuständig. Solche Zuständigkeiten können mit Verordnung ganz oder zum Teil einer unmittelbar nachgeordneten Dienststelle als nachgeordneter Dienstbehörde übertragen werden, sofern dies im Interesse der Zweckmäßigkeit, Raschheit, Einfachheit und Kostenersparnis gelegen ist und die Dienststelle nach ihrer Organisation und personellen Besetzung zur Durchführung der zu übertragenden Aufgaben geeignet ist. Im Fall einer solchen Übertragung ist die nachgeordnete Dienstbehörde in erster Instanz und die oberste Dienstbehörde in zweiter Instanz zuständig.
-(3) Eine Übertragung im Sinne des Abs. 2 ist im Wirkungsbereich des Bundesministers für Landesverteidigung auch an eine nicht unmittelbar nachgeordnete Dienststelle als nachgeordnete Dienstbehörde zulässig. In diesem Fall ist diese Dienstbehörde in erster Instanz und der Bundesminister für Landesverteidigung in zweiter Instanz zuständig.
+(2) Die obersten Verwaltungsorgane des Bundes sind für die Dienstrechtsangelegenheiten der der Zentralstelle angehörenden Beamten als Dienstbehörde in erster Instanz zuständig. Die den obersten Verwaltungsorganen nachgeordneten, vom jeweiligen Bundesminister durch Verordnung bezeichneten Dienststellen, die nach ihrer Organisation und personellen Besetzung zur Durchführung der Dienstrechtsangelegenheiten geeignet sind, sind innerhalb ihres Wirkungsbereiches als Dienstbehörden erster Instanz zuständig. In zweiter Instanz sind die obersten Verwaltungsorgane innerhalb ihres Wirkungsbereiches als oberste Dienstbehörde zuständig. In Dienstrechtsangelegenheiten eines Beamten, der eine unmittelbar nachgeordnete Dienstbehörde leitet oder der der obersten Dienstbehörde ununterbrochen mehr als zwei Monate zur Dienstleistung zugeteilt ist, ist jedoch die oberste Dienstbehörde in erster Instanz zuständig.
+(Anm.: Abs. 3 aufgehoben durch BGBl. I Nr. 119/2002)
 (4) Die Durchführung von Dienstrechtsangelegenheiten, die ihrer Natur nach einer sofortigen Erledigung bedürfen oder von untergeordneter Bedeutung sind, obliegt dem Leiter der Dienststelle; welche Angelegenheiten dies sind, wird durch Verordnung festgestellt. Das Recht des Leiters der Dienststelle zur Durchführung der Dienstrechtsangelegenheiten erstreckt sich in diesem Falle auf alle bei der Dienststelle in Verwendung stehenden Bediensteten, unabhängig davon, ob diese der Dienststelle angehören oder nur zur Dienstleistung zugewiesen sind; diese Bestimmung ist insoweit nicht anzuwenden, als verfassungsrechtliche Vorschriften über die Ausübung der Diensthoheit entgegenstehen.
 (5) Welche Dienstbehörde im einzelnen Fall zuständig ist, richtet sich bei Bediensteten des Dienststandes nach der Dienststelle, der der Bedienstete angehört. Sofern es sich um die Begründung eines Dienstverhältnisses handelt, ist für die Zuständigkeit jene Dienststelle maßgebend, bei der er die Anstellung anstrebt. Ist die Dienststelle nicht gleichzeitig Dienstbehörde, so ist jene Dienstbehörde zuständig, zu der die Dienststelle auf Grund der Organisationsvorschriften gehört.
 (6) Bei Personen, die aus dem Dienstverhältnis oder aus dem Dienststand ausgeschieden sind, und bei versorgungsberechtigten Hinterbliebenen und Angehörigen ist zur Entscheidung in Dienstrechtsangelegenheiten, die aus Tatsachen herrühren, die vor dem Ausscheiden aus dem Dienstverhältnis oder aus dem Dienststand eingetreten sind, die Dienstbehörde berufen, die im Zeitpunkt des Ausscheidens des Bediensteten aus dem Dienstverhältnis oder aus dem Dienststand zuständig gewesen ist. In allen übrigen pensionsrechtlichen Angelegenheiten ist die Dienststelle Dienstbehörde, die über den Pensionsaufwand verfügt. § 135 des Beamten-Dienstrechtsgesetzes 1979, BGBl. Nr. 333, bleibt unberührt.
 (6a) Für Bundesbedienstete, für deren Pensionsaufwand ein Land aufzukommen hat, ist in allen Dienstrechtsangelegenheiten die Dienstbehörde im Sinne des Abs. 6 erster Satz zuständig.
-(7) Wird ein Bediensteter während eines laufenden Dienstrechtsverfahrens in den Personalstand eines anderen Ressorts übernommen, so hat die oberste Dienstbehörde jenes Ressorts das Verfahren fortzuführen, in deren Personalstand der Bedienstete übernommen wird.
+(7) Wird ein Bediensteter während eines laufenden Dienstrechtsverfahrens in den Personalstand eines anderen Ressorts übernommen, so hat die gemäß Abs. 2 zuständige Dienstbehörde jenes Ressorts das Verfahren fortzuführen, in deren Personalstand der Bedienstete übernommen wird.
 (8) Die Abs. 2 und 3 sind auch in den Fällen der Abs. 6 und 7 anwendbar.
 (9) Läßt sich nach den Vorschriften der Abs. 1 bis 7 eine zuständige Dienstbehörde nicht ermitteln, so ist in Dienstrechtsangelegenheiten des Bundes der Bundesminister für öffentliche Leistung und Sport in erster und letzter Instanz zuständig.
 (BGBl Nr. 116/1978, Art. I Z 2)
@@ -157,10 +157,10 @@ Zu den §§ 77 bis 80 AVG
 § 17. Soweit in den §§ 1 bis 16 auf andere Bundesgesetze verwiesen wird, sind diese in der jeweils geltenden Fassung anzuwenden.
 
 ## § 18
-<!-- {"label":"§ 18","id":"NOR12105330","since":"1991-07-11","amended_by":"BGBl. Nr. 362/1991"} -->
+<!-- {"label":"§ 18","id":"NOR40035443","since":"2003-01-01","amended_by":"BGBl. I Nr. 119/2002"} -->
 
-Übergangsbestimmung
-§ 18. Die Zuständigkeit zur Durchführung des Beamten-Überleitungsgesetzes, StGBl. Nr. 134/1945, und der ihm entsprechenden Vorschriften der Länder wird durch dieses Bundesgesetz nicht berührt.
+**Übergangsbestimmungen**
+§18. §2 Z1, 2 und 4 bis 9 der Dienstrechtsverfahrensverordnung1981, BGBl. Nr.162, zuletzt geändert durch die Verordnung BGBl.II Nr.460/2001, gilt für den Wirkungsbereich des jeweiligen Bundesministers so lange als Bundesgesetz weiter, bis eine gemäß §2 Abs.2 erster Satz in der Fassung des Bundesgesetzes BGBl.I Nr.119/2002 erlassene Verordnung des jeweiligen Bundesministers in Kraft tritt.
 
 ## § 19
 <!-- {"label":"§ 19","id":"NOR40035444","since":"2002-08-10","amended_by":"BGBl. I Nr. 119/2002"} -->
