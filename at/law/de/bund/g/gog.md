@@ -579,6 +579,15 @@ Amtshilfe der Sozialversicherungsträger
 (Anm.: aufgehoben durch Art. VI Z 7 BG, BGBl. Nr. 135/1983)
 Wenn eine Verfahrenshilfe genießende Partei in einem nicht dem Anwaltszwange unterliegenden streitigen oder in einem außerstreitigen Verfahren bei einem Gerichte außerhalb ihres Wohnsitzes oder ständigen Aufenthaltes Anträge zu stellen oder Erklärungen abzugeben hat, sind die Bestimmungen des § 64 Z 4, Z P. O. sinngemäß anzuwenden.
 
+## § 90a
+<!-- {"label":"§ 90a","id":"NOR12014339","since":"1994-01-01","amended_by":"BGBl. Nr. 92/1993"} -->
+
+Einholung eines Gutachtens des
+EFTA-Gerichtshofs
+§ 90a. (1) Erachtet ein verfassungsgesetzlich hiezu befugtes Gericht die Einholung eines Gutachtens des EFTA-Gerichtshofs über die Auslegung des Abkommens über den Europäischen Wirtschaftsraum für erforderlich, so kann es anordnen, daß das Verfahren bis zum Einlangen des Gutachtens unterbrochen ist.
+(2) Das Gericht kann jederzeit die von ihm angeordnete Unterbrechung auf Antrag oder von Amts wegen wieder aufheben.
+(3) Eine Anordnung, mit der die Unterbrechung des Verfahrens verfügt oder aufrecht erhalten wird, kann nur dann angefochten werden, wenn das Gericht zur Einholung eines solchen Gutachtens nicht befugt ist; die Aufhebung einer Unterbrechungsanordnung ist unanfechtbar.
+
 ## § 91
 <!-- {"label":"§ 91","id":"NOR12012887","since":"1990-01-01","amended_by":"BGBl. Nr. 343/1989"} -->
 
