@@ -3213,7 +3213,7 @@ BESONDERE AUSSERBILANZMÄSSIGE FINANZGESCHÄFTE
 - 6. Sonstige Termingeschäfte, Terminkontrakte, gekaufte Optionen und vergleichbare Geschäfte, die nicht den Z 1 bis 5 zuzuordnen sind.
 
 ## Anl. 3
-<!-- {"label":"Anl. 3","id":"NOR40050312","since":"1996-06-12","amended_by":"BGBl. Nr. 255/1996"} -->
+<!-- {"label":"Anl. 3","id":"NOR40050313","since":"2004-02-28"} -->
 
 Anlage 3
 ---------------
@@ -3229,7 +3229,8 @@ MULTILATERALE ENTWICKLUNGSBANKEN
 - 8. Karibische Entwicklungsbank;
 - 9. Europäische Bank für Wiederaufbau und Entwicklung;
 - 10. der Europäische Investitionsfonds;
-- 11. Interamerikanische Investitionsgesellschaft.
+- 11. Interamerikanische Investitionsgesellschaft;
+- 12. Multilateral Investment Guarantee Agency (MIGA).
 
 ## Anl. 5
 <!-- {"label":"Anl. 5","id":"NOR40021251","since":"2002-04-01","amended_by":"BGBl. I Nr. 97/2001"} -->
