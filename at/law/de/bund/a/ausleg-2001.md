@@ -12,8 +12,107 @@ language_status: "official"
 
 # Auslandseinsatzgesetz 2001
 
+## § 1
+<!-- {"label":"§ 1","id":"NOR40018663","since":"2001-07-01"} -->
+
+Anwendungsbereich
+§ 1. (1) Dieses Bundesgesetz ist, sofern nicht ausdrücklich anderes bestimmt wird, auf Soldaten anzuwenden, die in das Ausland entsendet werden nach § 1 Z 1 lit. a bis c des Bundesverfassungsgesetzes über Kooperation und Solidarität bei der Entsendung von Einheiten und Einzelpersonen in das Ausland (KSE-BVG), BGBl. I Nr. 38/1997. Ein solcher Auslandseinsatz ist nur zulässig im Rahmen eines
+- 1. Dienstverhältnisses oder
+- 2. Auslandseinsatzpräsenzdienstes.
+(2) Die in diesem Bundesgesetz verwendeten personenbezogenen Ausdrücke betreffen, soweit dies inhaltlich in Betracht kommt, Frauen und Männer gleichermaßen.
+
+## § 2
+<!-- {"label":"§ 2","id":"NOR40018664","since":"2001-07-01"} -->
+
+Auslandseinsatzpräsenzdienst
+§ 2. (1) Auf den Auslandseinsatzpräsenzdienst sind, sofern nicht ausdrücklich anderes bestimmt ist, die Bestimmungen des Wehrgesetzes 1990 (WG), BGBl. Nr. 305, betreffend den Präsenzdienst anzuwenden.
+(2) Zum Auslandseinsatzpräsenzdienst dürfen auf Grund schriftlicher freiwilliger Meldung und nach Maßgabe militärischer Interessen herangezogen werden
+- 1. Wehrpflichtige und
+- 2. Frauen, die Ausbildungsdienst leisten oder geleistet haben,
+  - a) bis zur Vollendung des 50. Lebensjahres oder
+  - b) bis zum Ablauf des Jahres, in dem sie das 65. Lebensjahr vollenden, sofern sie Offiziere oder Unteroffiziere oder Spezialkräfte auf den Gebieten der Technik, des Sanitätswesens, des Seelsorgedienstes und der Fremdsprachen sind.
+Eine freiwillige Meldung darf erst nach Vollendung des 18. Lebensjahres eingebracht werden.
+(3) Die freiwillige Meldung kann ohne Angabe von Gründen schriftlich zurückgezogen werden. Diese Zurückziehung ist beim Bundesministerium für Landesverteidigung einzubringen und wird wirksam, wenn sie spätestens bis zum Ablauf des dem Einberufungstermin vorangehenden Tages eingelangt ist. Mit ihrem rechtzeitigen Einlangen tritt eine bereits rechtswirksam verfügte Einberufung außer Kraft.
+(4) Die Eignung von Personen nach Abs. 2 zum Auslandseinsatzpräsenzdienst darf auch außerhalb eines solchen Wehrdienstes auf Grund einer entsprechenden Untersuchung festgestellt werden.
+
+## § 3
+<!-- {"label":"§ 3","id":"NOR40018665","since":"2001-07-01"} -->
+
+Sonderbestimmungen für den Auslandseinsatzpräsenzdienst
+§ 3. (1) Werden Soldaten während des Auslandseinsatzpräsenzdienstes in einer Funktion verwendet, die im Rahmen dieses Auslandseinsatzes nach der internationalen Übung das Führen eines anderen als jenes Dienstgrades erfordert, den sie unmittelbar vor dieser Verwendung geführt haben, so kann ihnen für die Dauer dieser Verwendung der erforderliche andere Dienstgrad zuerkannt werden. Die Höhe der Besoldung wird von dieser Zuerkennung jedoch nicht berührt.
+(2) Präsenz- oder Ausbildungsdienst leistende Soldaten, die zum Auslandseinsatzpräsenzdienst einberufen werden, gelten mit Ablauf des dem Einberufungstermin vorangehenden Tages als vorzeitig aus dem bis zu diesem Zeitpunkt geleisteten Wehrdienst entlassen.
+(3) Gilt ein Soldat aus dem
+- 1. Grundwehrdienst oder
+- 2. Wehrdienst als Zeitsoldat oder
+- 3. Ausbildungsdienst
+als nach Abs. 2 vorzeitig entlassen, so ist die Dauer des Auslandseinsatzpräsenzdienstes auf die Dauer des jeweiligen Wehrdienstes anzurechnen, aus dem der Soldat als vorzeitig entlassen gilt. Sofern die Dauer eines solchen Wehrdienstes nach Beendigung des Auslandseinsatzpräsenzdienstes noch nicht abgelaufen ist, wird dieser Wehrdienst unmittelbar im Anschluss an den Auslandseinsatzpräsenzdienst fortgesetzt. In diesem Fall gelten die Soldaten mit diesem Tag als zu einem solchen Wehrdienst einberufen.
+(4) Soldaten, denen nach Abs. 3 die Dauer des Auslandseinsatzpräsenzdienstes auf den Grundwehrdienst oder auf Verpflichtungszeiträume als Zeitsoldat angerechnet wird, können während des Auslandseinsatzpräsenzdienstes auf Grund freiwilliger Meldung zum Wehrdienst als Zeitsoldat verpflichtet werden. Im Falle einer Anrechnung nach Abs. 3 darf auch eine Verlängerung des Ausbildungsdienstes während des Auslandseinsatzpräsenzdienstes verfügt werden.
+(5) Die Bestätigung einer Feststellung der Dienstunfähigkeit nach § 40 Abs. 1 WG obliegt hinsichtlich des Auslandseinsatzpräsenzdienstes dem zuständigen Militärarzt beim Bundesministerium für Landesverteidigung.
+(6) Soldaten, die Auslandseinsatzpräsenzdienst leisten, haben Anspruch auf Dienstfreistellung nach § 53 Abs. 1 und 2 WG.
+
+## § 4
+<!-- {"label":"§ 4","id":"NOR40018666","since":"2001-07-01"} -->
+
+Besoldung
+§ 4. (1) Auf Soldaten, die Auslandseinsatzpräsenzdienst leisten, sind ausschließlich folgende Bestimmungen des Heeresgebührengesetzes 2001 (HGG 2001), BGBl. I Nr. 31/2001, anzuwenden:
+- 1. § 2 Abs. 1 und 2 über die Dauer der Ansprüche,
+- 2. § 7 betreffend die Fahrtkostenvergütung bei Antritt und Beendigung des Präsenzdienstes,
+- 3. das 3. Hauptstück betreffend Sachleistungen und Aufwandsersatz, mit Ausnahme des § 15 betreffend das Verlassen des Garnisonsortes,
+- 4. das 4. Hauptstück betreffend Leistungen bei Erkrankung oder Verletzung sowie im Falle des Todes und
+- 5. § 55 betreffend den Übergenuss.
+(2) Soldaten, die Auslandseinsatzpräsenzdienst leisten, gebührt für die Dauer dieses Präsenzdienstes eine Geldleistung, die gebildet wird aus
+- 1. dem Grundbetrag und
+- 2. der Auslandseinsatzzulage.
+(3) Der Bundesminister für Landesverteidigung hat die Höhe des für einen Kalendermonat gebührenden Grundbetrages für die einzelnen Dienstgrade in Hundertsätzen des Gehaltes vergleichbarer Militärpersonen nach dem Gehaltsgesetz 1956, BGBl. Nr. 54, nach den jeweiligen militärischen Erfordernissen durch Verordnung festzusetzen.
+(4) Die Auslandseinsatzzulage gebührt nach dem Auslandszulagengesetz (AuslZG), BGBl. I Nr. 66/1999, mit der Maßgabe, dass Anspruchsberechtigte mit dem Dienstgrad Rekrut oder Gefreiter in die Zulagengruppe 1 nach § 3 Abs. 2 AuslZG einzureihen sind.
+
+## § 5
+<!-- {"label":"§ 5","id":"NOR40018667","since":"2001-07-01"} -->
+
+Gemeinsame Bestimmungen über die Besoldung
+§ 5. (1) Soldaten, die während des Auslandseinsatzpräsenzdienstes dauernd in erheblichem Ausmaß Dienste leisten, die einer bestimmten Funktion zuzuordnen sind, gebührt für die Dauer dieser Dienstleistung an Stelle der durch ihren Dienstgrad bestimmten Besoldung jene Geldleistung, die einem dieser Funktion zugeordneten Dienstgrad entspricht. Der Bundesminister für Landesverteidigung hat nach den militärischen Erfordernissen durch Verordnung zu bestimmen, welcher Dienst einer bestimmten Funktion und welcher Dienstgrad der jeweiligen Funktion zuzuordnen ist.
+(2) Erstreckt sich ein Anspruch auf die Geldleistung nur auf einen Teil des Kalendermonates oder ändert sich im Laufe des Kalendermonates die Höhe dieser Geldleistung, so gebührt für jeden Kalendertag ein Dreißigstel dieser Geldleistung.
+(3) (Anm.: Tritt mit 1. 1. 2002 in Kraft)
+(4) Die Geldleistung ist monatlich im Nachhinein auf ein vom Anspruchsberechtigten angegebenes Konto im Inland zu überweisen. Der Anspruchsberechtigte hat die hiefür erforderlichen Angaben spätestens bei Antritt des Auslandseinsatzpräsenzdienstes seiner militärischen Dienststelle bekannt zu geben. Auf Verlangen ist ein Vorschuss auf die monatlich gebührende Auslandseinsatzzulage bis zu ihrer halben Höhe auszuzahlen. Der jeweilige Vorschuss ist bei der nächsten Auszahlung dieser Zulage entsprechend abzuziehen.
+(5) Die Pfändbarkeit des Grundbetrages richtet sich nach der Exekutionsordnung, RGBl. Nr. 79/1896, jene der Auslandseinsatzzulage nach dem Auslandszulagengesetz.
+
+## § 6
+<!-- {"label":"§ 6","id":"NOR40018669","since":"2001-07-01"} -->
+
+Disziplinarrecht
+§ 6. Pflichtverletzungen, die von Soldaten in unmittelbarem Zusammenhang mit einer Dienstverwendung nach § 1 Z 1 lit. a bis c KSE-BVG begangen werden, sind nach dem Heeresdisziplinargesetz 1994 (HDG 1994), BGBl. Nr. 522, zu ahnden. Dabei gelten folgende Maßgaben:
+- 1. Das 1. Hauptstück des Schlussteiles des Heeresdisziplinargesetzes 1994 betreffend das Disziplinarrecht im Einsatz ist anzuwenden. § 81 Abs. 5 Z 6 HDG 1994 betreffend das Ruhen der Funktion als Einsatzstraforgan während einer Dienstleistung im Ausland gilt nicht für solche Organe, die für die Ahndung von Pflichtverletzungen im Zusammenhang mit einem Auslandseinsatz bestellt sind. Der Antrag auf Überprüfung einer Entscheidung nach § 84 Abs. 5 HDG 1994 ist auch nach rechtskräftiger Verhängung einer Geldbuße und eines Ausgangsverbotes zulässig. Die Antragsfrist für die nachträgliche Überprüfung einer Entscheidung nach § 84 Abs. 6 beträgt vier Wochen.
+- 2. Dem Vorgesetzten einer entsendeten Einheit nach § 4 Abs. 5 KSE-BVG kommt, sofern er kein Soldat ist, eine Funktion als Disziplinarbehörde jedenfalls nicht zu.
+- 3. Bei Soldaten, die Auslandseinsatzpräsenzdienst leisten, ist als Bemessungsgrundlage für die Geldbuße und die Ersatzgeldstrafe an Stelle der Geldleistungen nach § 51 Abs. 2 Z 3 HDG 1994 der Grundbetrag heranzuziehen. Auf die Auslandseinsatzzulage ist § 51 Abs. 4 HDG 1994 betreffend die Einbeziehung in die Bemessungsgrundlage anzuwenden.
+- 4. Die Geldbuße und die Ersatzgeldstrafe sind bei Bedarf auch durch Abzug vom Grundbetrag und der Auslandseinsatzzulage zu vollstrecken. Beim Grundbetrag darf dabei der Abzug 15 vH des für den jeweiligen Kalendermonat gebührenden Betrages nicht übersteigen.
+
+## § 7
+<!-- {"label":"§ 7","id":"NOR40018670","since":"2001-07-01"} -->
+
+Zuständigkeit
+§ 7. (1) Die Zuständigkeit zur Erlassung von Bescheiden nach diesem Bundesgesetz sowie nach dem Wehrgesetz 1990 und dem Heeresgebührengesetz 2001, jeweils im Zusammenhang mit dem Auslandseinsatzpräsenzdienst, obliegt, sofern nicht ausdrücklich anderes bestimmt ist, dem Bundesminister für Landesverteidigung.
+(2) Die mit der Vollziehung dieses Bundesgesetzes betrauten Behörden dürfen zur Wahrnehmung der ihnen jeweils übertragenen Aufgaben Daten verarbeiten.
+
+## § 8
+<!-- {"label":"§ 8","id":"NOR40018671","since":"2001-07-01"} -->
+
+**Abgabenfreiheit**
+§ 8. Die durch dieses Bundesgesetz unmittelbar veranlassten Schriften und Amtshandlungen sind von der Entrichtung bundesgesetzlich geregelter Abgaben befreit.
+
+## § 9
+<!-- {"label":"§ 9","id":"NOR40018672","since":"2001-07-01"} -->
+
+**Handlungsfähigkeit minderjähriger Personen**
+§ 9. Die Handlungsfähigkeit einer Person ist in allen Angelegenheiten dieses Bundesgesetzes durch ihre Minderjährigkeit nicht beschränkt.
+
+## § 10
+<!-- {"label":"§ 10","id":"NOR40018673","since":"2001-07-01"} -->
+
+**Verweisungen auf andere Bundesgesetze**
+§ 10. Soweit in diesem Bundesgesetz auf Bestimmungen anderer Bundesgesetze verwiesen wird, sind diese Gesetze, sofern nicht ausdrücklich anderes bestimmt wird, in ihrer jeweils geltenden Fassung zu verstehen.
+
 ## § 11
-<!-- {"label":"§ 11","id":"NOR40018674","since":"2001-06-13"} -->
+<!-- {"label":"§ 11","id":"NOR40018675","since":"2001-07-01"} -->
 
 In- und Außerkrafttreten
 § 11. (1) (Anm.: Tritt mit 1. 7. 2001 in Kraft)
@@ -21,3 +120,27 @@ In- und Außerkrafttreten
 (3) (Anm.: Tritt mit 1. 7. 2001 in Kraft)
 (4) (Anm.: Tritt mit 1. 7. 2001 in Kraft)
 (5) Vollziehungsmaßnahmen auf Grund dieses Bundesgesetzes in seiner jeweiligen Fassung dürfen bereits von dem Tag an gesetzt werden, der der Kundmachung der durchzuführenden Gesetzesbestimmung folgt. Außenwirksame Vollziehungsmaßnahmen dürfen jedoch frühestens mit dem In-Kraft-Treten der durchzuführenden Gesetzesbestimmung in Kraft gesetzt werden.
+
+## § 12
+<!-- {"label":"§ 12","id":"NOR40018676","since":"2001-07-01"} -->
+
+Übergangsbestimmungen
+§ 12. (1) Wird ein Wehrdienst als Zeitsoldat durch einen Auslandseinsatzpräsenzdienst unterbrochen, so hat die Zeit des Auslandseinsatzpräsenzdienstes außer Betracht zu bleiben bei der Bemessung des maßgeblichen Zeitraumes für den Anspruch auf
+- 1. berufliche Bildung und
+- 2. Treueprämie.
+Der Auslandseinsatzpräsenzdienst gilt jedoch hinsichtlich des Anspruches auf berufliche Bildung nicht als Unterbrechung des Wehrdienstes als Zeitsoldat.
+(2) Wurden Soldaten auf Grund der besonderen Dringlichkeit der Lage unverzüglich in das Ausland entsendet, so ist jenen Soldaten, die nach § 3 Abs. 2 aus dem Wehrdienst als Zeitsoldat als vorzeitig entlassen gelten, die Zeit des Auslandseinsatzpräsenzdienstes auf Bemessungszeiträume nach Abs. 1 anzurechnen. Weiters kann eine solche Anrechnung verfügt werden, wenn für einen Auslandseinsatz die Heranziehung von Spezialkräften erforderlich ist und dieser Bedarf rechtzeitig und vollständig nur durch die Entsendung von Zeitsoldaten gedeckt werden kann.
+(3) Gilt ein Soldat aus dem Wehrdienst als Zeitsoldat als nach § 3 Abs. 2 vorzeitig entlassen, so entfällt die Verpflichtung zur Leistung eines Erstattungsbetrages nach § 45 Abs. 5 HGG 2001. Außerdem gebührt ihm zum Zeitpunkt dieser Entlassung keine Treueprämie. Läuft ein Verpflichtungszeitraum zum Wehrdienst als Zeitsoldat während des Auslandseinsatzpräsenzdienstes ab, so gebührt dem Soldaten zu diesem Zeitpunkt eine allfällige Treueprämie nach § 46 HGG 2001. Zur Ermittlung der Höhe der Treueprämie sind die zu diesem Zeitpunkt für Zeitsoldaten normierten Geldleistungen heranzuziehen.
+(4) Sofern ein Betrag nach diesem Bundesgesetz nicht auf einen vollen Schillingbetrag lautet, sind Bruchteile des jeweiligen Schillingbetrages auf den nächsten vollen Schillingbetrag aufzurunden.
+(5) Auf Soldaten, die einen vor dem 1. Juli 2001 angetretenen Auslandseinsatzpräsenzdienst über diesen Zeitpunkt hinaus leisten, ist an Stelle des § 4 auch nach Ablauf des 30. Juni 2001 bis zur Entlassung aus diesem Präsenzdienst § 3 Abs. 3 AuslEG betreffend den Grundbetrag anzuwenden.
+(6) Auf Pflichtverletzungen, die vor dem 1. Juli 2001 begangen worden sind, ist an Stelle des § 6 auch nach Ablauf des 30. Juni 2001 § 4 AuslEG betreffend disziplinarrechtliche Sonderbestimmungen anzuwenden.
+
+## § 13
+<!-- {"label":"§ 13","id":"NOR40018678","since":"2001-07-01"} -->
+
+**Vollziehung**
+§ 13. Mit der Vollziehung dieses Bundesgesetzes sind betraut:
+- 1. hinsichtlich des § 8,
+  - a) soweit sich dieser auf Stempel- und Rechtsgebühren sowie auf Bundesverwaltungsabgaben bezieht, der Bundesminister für Finanzen,
+  - b) soweit sich dieser auf Gerichts- und Justizverwaltungsabgaben bezieht, der Bundesminister für Justiz im Einvernehmen mit dem Bundesminister für Finanzen,
+- 2. hinsichtlich der übrigen Bestimmungen der Bundesminister für Landesverteidigung.
