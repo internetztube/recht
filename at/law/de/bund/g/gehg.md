@@ -54,7 +54,7 @@ language_status: "official"
 <!-- {"label":"§ 4","id":"NOR40010616","since":"2000-09-01","amended_by":"BGBl. I Nr. 94/2000"} -->
 
 Kinderzulage
-§ 4. (1) Eine Kinderzulage von 200 S monatlich gebührt - soweit im Abs. 3 nicht anderes bestimmt ist - für jedes der folgenden Kinder, für das Familienbeihilfe nach dem Familienlastenausgleichsgesetz, BGBl. Nr. 376/1967, bezogen wird:
+§ 4. (1) Eine Kinderzulage von 200 S monatlich gebührt - soweit im Abs. 3 nicht anderes bestimmt ist - für jedes der folgenden Kinder, für das Familienbeihilfe nach dem Familienlastenausgleichsgesetz, BGBl. Nr. 376/1967, bezogen wird oder für das nur deshalb keine Familienbeihilfe bezogen wird, weil für dieses Kind eine gleichartige ausländische Beihilfe bezogen wird:
 - 1. eheliche Kinder,
 - 2. legitimierte Kinder,
 - 3. Wahlkinder,
@@ -187,6 +187,10 @@ Die Einschränkung der Z 2 gilt nicht für Zeiten, die nur deshalb nicht voll f�
 (8) Die mehrfache Berücksichtigung ein und desselben Zeitraumes ist - abgesehen von den Fällen des § 114 Abs. 1 - unzulässig. Nicht voranzusetzen sind ferner die in Abs. 2 Z 2 und 3 angeführten Zeiten, soweit sie in einen gemäß Abs. 2 Z 7 oder 8 zu berücksichtigenden Zeitraum fallen.
 (9) Der Vorrückungsstichtag ist mit Bescheid festzustellen. Die Feststellung soll möglichst gleichzeitig mit der Ernennung des Beamten vorgenommen werden.
 (10) Wird ein Beamter in eine der im Abs. 2 Z 6 angeführten Verwendungsgruppen oder in die Verwendungsgruppe E 1 oder W 1 überstellt, so ist sein Vorrückungsstichtag mit Wirkung vom Tag der Überstellung insoweit zu verbessern, als sich aus der Anwendung des Abs. 2 Z 5 bis 8 eine Verbesserung für seine neue Verwendungsgruppe ergibt. Soweit sie in Betracht kommen, sind hiebei die Abs. 4, 5, 7 und 8 anzuwenden.
+(11) Vollendet ein Beamter der Verwendungsgruppe A 1 oder einer anderen Verwendungsgruppe, für das eine der Verwendung entsprechende abgeschlossene Hochschulbildung Ernennungserfordernis ist,
+- 1. das Studium, mit dem er dieses Erfordernis erfüllt, oder
+- 2. das Doktoratsstudium zu einem solchen Studium
+erst nach seiner Einstufung in diese Verwendungsgruppe, ist sein Vorrückungsstichtag mit Wirkung vom Tag des Abschlusses des betreffenden Studiums insoweit zu verbessern, als sich aus der Anwendung des Abs. 2 Z 8 oder der Abs. 2a bis 2e, 6 oder 7 ein günstigerer Vorrückungsstichtag ergeben hätte, wenn dieses Studium bereits am Beginn des Dienstverhältnisses abgeschlossen gewesen wäre.
 
 ## § 12a
 <!-- {"label":"§ 12a","id":"NOR40010648","since":"2000-08-12","amended_by":"BGBl. I Nr. 94/2000"} -->
@@ -2898,19 +2902,16 @@ Funktionsabgeltung
 (3) Es gebühren bei einem Unterschied von
 - 1. zwei Funktionsgruppen ein halber Vorrückungsbetrag und
 - 2. je einer weiteren Funktionsgruppe je ein weiterer halber Vorrückungsbetrag.
-(4) Für die Ermittlung des Unterschiedes gelten die Funktionsgruppen 1a und 1b der Verwendungsgruppen M BO 2 und M ZO 2 gemeinsam als eine Funktionsgruppe.
+(4) (Anm.: aufgehoben durch BGBl. I Nr. 94/2000)
 (5) Ist der Arbeitsplatz der vorübergehenden Verwendung einer höheren Verwendungsgruppe zugeordnet als jener, in die die Militärperson eingestuft ist, ist die Anzahl der Vorrückungsbeträge der Funktionsabgeltung nach Abs. 3 so zu ermitteln, als ob die Militärperson jener Funktionsgruppe oder jener Grundlaufbahn der betreffenden höheren Verwendungsgruppe angehörte, die in der nachstehenden Tabelle in derselben Zeile wie die Funktionsgruppe oder die Grundlaufbahn ihrer Einstufung angeführt ist:
----------------------------------------------------------------------
-Funktionsgruppe oder Grundlaufbahn (GL)
-in der Verwendungsgruppe
----------------------------------------------------------------------
-M BUO 2 M BUO 1 M BO 2 M BO 1
-M ZCh und und und und
-M ZUO 2 M ZUO 1 M ZO 2 M ZO 1
----------------------------------------------------------------------
+____________________________________________________________________
+Funktionsgruppe oder Grundlaufbahn (GL) in der Verwendungsgruppe
+____________________________________________________________________
+M Z Ch M BUO 2 und M BUO 1 und M BO 2 und M BO 1 und M ZO 1
+M ZUO 2 M ZUO 1 M ZO 2
+____________________________________________________________________
 GL GL GL GL GL
-1 1 1a GL
-1b GL
+1 1 1 GL
 2 2 2 1
 3 - 6 3 2
 7 4 2
