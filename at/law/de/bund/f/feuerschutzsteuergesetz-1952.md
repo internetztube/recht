@@ -19,6 +19,7 @@ Gegenstand der Steuer.
 § 1. (1) Der Steuer unterliegt die Entgegennahme von Versicherungsentgelten aus Feuerversicherungen, wenn die versicherten Gegenstände bei der Entgegennahme des Versicherungsentgeltes im Inland sind. Als Feuerversicherungen gelten auch Versicherungen, wenn das Versicherungsentgelt teilweise auf Gefahren entfällt, die Gegenstand einer Feuerversicherung sein können, unabhängig davon, ob das Versicherungsentgelt dem Versicherungsnehmer in einem Gesamtbetrag oder in Teilbeträgen in Rechnung gestellt wird.
 (2) Eine Feuerversicherung wird auch begründet, wenn zwischen mehreren Personen oder Personenvereinigungen vereinbart wird, solche Schäden gemeinsam zu tragen, die den Gegenstand einer Feuerversicherung bilden können.
 (3) Der Steuer unterliegt nicht die Entgegennahme von Versicherungsentgelten aus Feuerversicherungen bei bäuerlichen Brandschadenversicherungsvereinen, die vorwiegend die Gewährung von Sachleistungen (Hand- und Spanndienste) zum Gegenstand haben.
+(4) Für die Steuerpflicht gelten die Vorschriften des § 1 Abs. 2 Versicherungssteuergesetz 1953 in der jeweils geltenden Fassung.
 
 ## § 2
 <!-- {"label":"§ 2","id":"NOR12052207","since":"1993-01-13","amended_by":"BGBl. Nr. 13/1993"} -->
