@@ -373,12 +373,12 @@ hiebei darf die Gesamtanzahl der Beurteilungen mit „Nicht genügend'' gemäß 
 (2) Wenn nicht schulpflichtige außerordentliche Schüler innerhalb der ersten beiden Monate beantragen, daß ihre Leistungen in den von ihnen besuchten Unterrichtsgegenständen beurteilt werden, sind die §§ 17 bis 21 und § 23 sinngemäß anzuwenden. In diesem Fall hat die Schulbesuchsbestätigung auch die Beurteilung der Leistungen in den Unterrichtsgegenständen zu enthalten.
 
 ## § 25
-<!-- {"label":"§ 25","id":"NOR12127795","since":"1997-09-01","amended_by":"BGBl. I Nr. 22/1998"} -->
+<!-- {"label":"§ 25","id":"NOR12128668","since":"1999-06-26","amended_by":"BGBl. I Nr. 98/1999"} -->
 
 6. ABSCHNITT
 AUFSTEIGEN, WIEDERHOLEN VON SCHULSTUFEN
 Aufsteigen
-§ 25. (1) Ein Schüler ist zum Aufsteigen in die nächsthöhere Schulstufe berechtigt, wenn er die Schulstufe erfolgreich abgeschlossen hat. Eine Schulstufe ist erfolgreich abgeschlossen, wenn das Jahreszeugnis in allen Pflichtgegenständen eine Beurteilung aufweist und in keinem Pflichtgegenstand die Note „Nicht genügend'' enthält. Eine Schulstufe gilt auch dann als erfolgreich abgeschlossen, wenn bei Wiederholen von Schulstufen das Jahreszeugnis in einem Pflichtgegenstand die Note „Nicht genügend'' enthält und dieser Pflichtgegenstand vor der Wiederholung der Schulstufe zumindest mit „Befriedigend'' beurteilt wurde.
+§ 25. (1) Ein Schüler ist zum Aufsteigen in die nächsthöhere Schulstufe berechtigt, wenn er die Schulstufe erfolgreich abgeschlossen hat. Eine Schulstufe ist erfolgreich abgeschlossen, wenn das Jahreszeugnis in allen Pflichtgegenständen eine Beurteilung aufweist und in keinem Pflichtgegenstand die Note „Nicht genügend'' enthält. Eine Schulstufe gilt auch dann als erfolgreich abgeschlossen, wenn bei Wiederholen von Schulstufen das Jahreszeugnis in höchstens einem Pflichtgegenstand die Note „Nicht genügend'' enthält und dieser Pflichtgegenstand vor der Wiederholung der Schulstufe zumindest mit „Befriedigend'' beurteilt wurde.
 (2) Ein Schüler ist ferner zum Aufsteigen in die nächsthöhere Schulstufe berechtigt, wenn das Jahreszeugnis zwar in einem Pflichtgegenstand die Note „Nicht genügend'' enthält, aber
 - a) der Schüler nicht auch schon im Jahreszeugnis des vorhergegangenen Schuljahres in demselben Pflichtgegenstand die Note „Nicht genügend'' erhalten hat,
 - b) der betreffende Pflichtgegenstand - ausgenommen an Berufsschulen - in einer höheren Schulstufe lehrplanmäßig vorgesehen ist und
@@ -424,12 +424,12 @@ Ferner ist der erfolgreiche Abschluß der 8. Schulstufe bzw. die Erfüllung der 
 (6) Für die Aufnahme in die erste Stufe einer Hauptschule, einer mittleren oder einer höheren Schule findet § 25 Abs. 1 letzter Satz Anwendung.
 
 ## § 29
-<!-- {"label":"§ 29","id":"NOR12126583","since":"1997-09-01","amended_by":"BGBl. Nr. 767/1996"} -->
+<!-- {"label":"§ 29","id":"NOR12128670","since":"1999-06-26","amended_by":"BGBl. I Nr. 98/1999"} -->
 
 Übertritt in eine andere Schulart oder eine andere Form oder
 Fachrichtung einer Schulart
 § 29. (1) Für den Übertritt in eine höhere, gleiche oder niedrigere Schulstufe einer anderen Schulart oder eine andere Form oder Fachrichtung einer Schulart gelten, soweit es sich nicht um die Polytechnische Schule oder um die 1. Stufe einer Hauptschule, einer mittleren oder einer höheren Schule oder um den Übertritt von Hauptschülern in allgemeinbildende höhere Schulen im Sinne des § 30 handelt, die folgenden Absätze.
-(2) Für den Übertritt von einer Schulstufe in eine höhere Schulstufe einer anderen Schulart (Fachrichtung) ist Voraussetzung, daß das Jahreszeugnis der zuletzt besuchten Schulstufe in keinem Pflichtgegenstand, der in den vorhergehenden Schulstufen der angestrebten Schulart lehrplanmäßig vorgesehen ist, ein „Nicht genügend'' enthält oder der Schüler eine Prüfung im Sinne des § 23 Abs. 2 oder 3 erfolgreich abgelegt hat; dies gilt nicht für den Übertritt in eine Allgemeine Sonderschule. Ein „Nicht genügend'' in einer anderen als der niedrigsten Leistungsgruppe steht dem Übertritt nicht entgegen. Ein Schüler einer allgemeinbildenden höheren Schule, der in eine Hauptschule übertritt, ist hinsichtlich der Einstufung in die Leistungsgruppe so zu behandeln, wie wenn er bisher in der jeweils höchsten Leistungsgruppe eingestuft gewesen wäre.
+(2) Für den Übertritt von einer Schulstufe in eine höhere Schulstufe einer anderen Schulart (Fachrichtung) ist Voraussetzung, dass das Jahreszeugnis der zuletzt besuchten Schulstufe - allenfalls neben einer Beurteilung mit „Nicht genügend'' im Sinne des § 25 Abs. 1 letzter Satz - in keinem Pflichtgegenstand, der in den vorhergehenden Schulstufen der angestrebten Schulart lehrplanmäßig vorgesehen ist, ein „Nicht genügend'' enthält oder der Schüler eine Prüfung im Sinne des § 23 Abs. 2 oder 3 erfolgreich abgelegt hat; dies gilt nicht für den Übertritt in eine Allgemeine Sonderschule. Ein „Nicht genügend'' in einer anderen als der niedrigsten Leistungsgruppe steht dem Übertritt nicht entgegen. Ein Schüler einer allgemeinbildenden höheren Schule, der in eine Hauptschule übertritt, ist hinsichtlich der Einstufung in die Leistungsgruppe so zu behandeln, wie wenn er bisher in der jeweils höchsten Leistungsgruppe eingestuft gewesen wäre.
 (3) Für den Übertritt von einer Schulstufe in die gleiche Schulstufe einer anderen Schulart (Fachrichtung) ist Voraussetzung, daß der Schüler mit einem gleichartigen Jahreszeugnis der angestrebten Schulart berechtigt wäre, die betreffende Schulstufe zu wiederholen.
 (4) Für den Übertritt von einer Schulstufe in eine niedrigere Schulstufe einer anderen Schulart (Fachrichtung) gilt § 27 Abs. 2 sinngemäß.
 (5) Für den Übertritt ist außer der Erfüllung der Voraussetzungen gemäß den Abs. 2 bis 4 eine weitere Voraussetzung die erfolgreiche Ablegung einer Aufnahmsprüfung aus jenen Unterrichtsgegenständen, die in einer der vorhergehenden Schulstufen der angestrebten Schulart oder der angestrebten Form oder Fachrichtung einer Schulart Pflichtgegenstand waren und die der Schüler noch nicht oder nicht in annähernd gleichem Umfang besucht hat. Die Aufnahmsprüfung ist vom Schulleiter auf Ansuchen des Schülers bei gleichzeitiger Aufnahme als außerordentlicher Schüler (§ 4) aufzuschieben, wenn in dessen Person rücksichtswürdige Gründe vorliegen. Die Frist zur Ablegung ist mit höchstens einem halben Unterrichtsjahr je nachzuholender Schulstufe zu bemessen. Die Aufnahmsprüfung kann insoweit entfallen, als der Schüler durch die Mitarbeit im Unterricht sowie durch in die Unterrichtsarbeit sonst eingeordnete Leistungsfeststellung (§ 18 Abs. 1) zu erkennen gibt, daß er das Bildungsziel des betreffenden Pflichtgegenstandes in den vorangegangenen Schulstufen in den wesentlichen Bereichen überwiegend erfüllt. Die diesbezügliche Feststellung trifft der den Pflichtgegenstand unterrichtende Lehrer und ist dem Schüler unverzüglich bekanntzugeben. Auf eine derartige Feststellung besteht kein Rechtsanspruch.
@@ -767,12 +767,13 @@ Lehrer
 (4) An den berufsbildenden höheren Schulen tritt an die Stelle der Bezeichnung Klassenvorstand die Bezeichnung Jahrgangsvorstand.
 
 ## § 54a
-<!-- {"label":"§ 54a","id":"NOR12126574","since":"1996-12-31","amended_by":"BGBl. Nr. 767/1996"} -->
+<!-- {"label":"§ 54a","id":"NOR12128681","since":"1999-06-26","amended_by":"BGBl. I Nr. 98/1999"} -->
 
 Fachkoordinator
 § 54a. (1) Der Schulleiter hat Fachkoordinatoren zu bestellen:
 - a) an Schulen mit Leistungsgruppen für die einzelnen leistungsdifferenzierten Pflichtgegenstände je einen den betreffenden Pflichtgegenstand unterrichtenden Lehrer;
 - b) an Schulen unter besonderer Berücksichtigung der musischen oder sportlichen Ausbildung je einen Lehrer.
+Vor der Bestellung der Fachkoordinatoren ist die Schulkonferenz anzuhören.
 (2) Den Fachkoordinatoren obliegen:
 - a) an Schulen mit Leistungsgruppen die Koordination der Unterrichtstätigkeit der den betreffenden Pflichtgegenstand unterrichtenden Lehrer im Hinblick auf die Erleichterung der Umstufung in andere Leistungsgruppen und die Durchführung des Förderunterrichtes in Unterordnung unter den Schulleiter;
 - b) an Schulen unter besonderer Berücksichtigung der musischen oder sportlichen Ausbildung die Koordinierung der Unterrichtstätigkeit jener Lehrer, die im musischen bzw. sportlichen Bereich unterrichten.
@@ -948,7 +949,7 @@ Wahl und Abwahl der Schülervertreter
 (4) Die Rechte gemäß den Abs. 1 und 2 stehen nur zu, wenn an einer Schule nur ein Elternverein errichtet werden soll oder besteht und sich dessen Wirkungsbereich nur auf diese Schule bezieht; sie stehen ferner zu, wenn sich der Wirkungsbereich des Elternvereines auf mehrere in einem engen örtlichen Zusammenhang stehende Schulen oder der Wirkungsbereich des Elternvereines einer Volks-, Haupt- oder Sonderschule auch auf eine Polytechnische Schule bezieht.
 
 ## § 63a
-<!-- {"label":"§ 63a","id":"NOR12127423","since":"1998-09-01","amended_by":"BGBl. I Nr. 133/1998"} -->
+<!-- {"label":"§ 63a","id":"NOR12128683","since":"1999-06-26","amended_by":"BGBl. I Nr. 98/1999"} -->
 
 13. ABSCHNITT
 LEHRER, SCHÜLER UND ERZIEHUNGSBERECHTIGTE
@@ -989,13 +990,13 @@ Klassen- und Schulforum
 (12) Das Schulforum und der Ausschuß sind beschlußfähig, wenn mehr als die Hälfte der Mitglieder mit beschließender Stimme anwesend ist. Für einen Beschluß ist die unbedingte Mehrheit der abgegebenen Stimmen erforderlich. Bei Stimmengleichheit in den Fällen des Abs. 2 Z 1 entscheidet der Schulleiter; in den Fällen des Abs. 2 Z 2 gilt der Antrag als abgelehnt. Für einen Beschluß sind in den Fällen des Abs. 2 Z 1 lit. h bis j und m die Anwesenheit von mindestens zwei Dritteln der Mitglieder jeweils in der Gruppe der Klassenlehrer oder Klassenvorstände einerseits und der Klassenelternvertreter andererseits sowie eine Mehrheit von mindestens zwei Dritteln der in jeder Gruppe abgegebenen Stimmen erforderlich.
 (13) Kann das Schulforum in den Fällen des Abs. 2 Z 1 lit. a und c bis g keine Entscheidung treffen, weil die Beschlußfähigkeit nicht gegeben ist, hat der Schulleiter das Schulforum unverzüglich zu einer neuerlichen Sitzung einzuladen; das Schulforum ist in der neuen Sitzung jedenfalls beschlußfähig, sofern die Einladung ordnungsgemäß ergangen und seit dem vorgesehenen Beginn der Sitzung eine halbe Stunde vergangen ist und zumindest ein Klassenlehrer oder Klassenvorstand und mindestens ein Klassenelternvertreter anwesend sind. Dies gilt sinngemäß für den Ausschuß.
 (14) Zu den Sitzungen des Schulforums, ausgenommen Sitzungen auf Grund des § 26a des Landeslehrer-Dienstrechtsgesetzes, BGBl. Nr. 302/1984, in der Fassung des Bundesgesetzes BGBl. Nr. 329/1996, ist der Vertreter der Klassensprecher (§ 59 Abs. 2 Z 2) mit beratender Stimme einzuladen. Sofern Tagesordnungspunkte Angelegenheiten betreffen, die die Beteiligung anderer Personen (zB andere Lehrer, Klassensprecher, Obmann des Elternvereines, Bildungsberater, Schularzt, Leiter des Schülerheimes, Schulerhalter ua.) zweckmäßig erscheinen läßt, hat der Schulleiter (Klassenlehrer, Klassenvorstand) diese Personen einzuladen. Die Einladung von Klassensprechern ist nur zulässig, wenn dies auf Grund der besonderen Verhältnisse, insbesondere der Zeit der Sitzung, möglich ist. An Privatschulen ist in Angelegenheiten des Abs. 2 Z 1 lit. h bis j jedenfalls der Schulerhalter einzuladen. Den nach diesem Absatz Eingeladenen kommt beratende Stimme zu.
-(15) Über den Verlauf der Sitzungen ist eine schriftliche Aufzeichnung zu führen.
+(15) Über den Verlauf der Sitzungen ist eine schriftliche Aufzeichnung zu führen, die den jeweiligen Mitgliedern zugänglich zu machen ist.
 (16) Das Schulforum kann für sich, den Ausschuß und die Klassenforen bei Bedarf eine Geschäftsordnung beschließen. Diese ist der Schulbehörde erster Instanz zur Kenntnis zu bringen.
 (17) Der Schulleiter hat für die Durchführung der nach Abs. 2 gefaßten Beschlüsse des Klassenforums, des Schulforums und des Ausschusses des Schulforums (Abs. 9) zu sorgen; hält er einen derartigen Beschluß für rechtswidrig oder aus organisatorischen Gründen für nicht durchführbar, hat er diesen auszusetzen und die Weisung der Schulbehörde erster Instanz einzuholen. Sofern ein Beschluß in den Fällen des Abs. 2 Z 2 nicht an den Schulleiter gerichtet ist, hat er diesen Beschluß an die zuständige Stelle weiterzuleiten.
 (18) In den Angelegenheiten der Klassenforen, des Schulforums sowie des Ausschusses obliegt die Vertretung des Klassenlehrers oder Klassenvorstandes bei dessen Verhinderung einem für ihn vom Schulleiter zu bestellenden Lehrer und die Vertretung des Schulleiters bei dessen Verhinderung einem von ihm namhaft gemachten Lehrer. Bei Verhinderung eines Klassenelternvertreters ist dieser von seinem Stellvertreter zu vertreten. Ein Mitglied, das im Sinne des § 7 AVG befangen ist, gilt als verhindert. Ein Klassenlehrer (Klassenvorstand), der gleichzeitig Klassenelternvertreter ist, gilt in seiner Funktion als Klassenelternvertreter bei Sitzungen des Schulforums als verhindert. Erziehungsberechtigte, die für mehr als eine Klasse Klassenelternvertreter sind, dürfen in den Sitzungen des Schulforums diese Funktion nur bezüglich einer Klasse ausüben. Hinsichtlich der anderen zu vertretenden Klasse(n) gilt der Klassenelternvertreter als verhindert.
 
 ## § 64
-<!-- {"label":"§ 64","id":"NOR12127807","since":"1998-09-01","amended_by":"BGBl. I Nr. 22/1998"} -->
+<!-- {"label":"§ 64","id":"NOR12128684","since":"1999-06-26","amended_by":"BGBl. I Nr. 98/1999"} -->
 
 Schulgemeinschaftsausschuß
 § 64. (1) In den Polytechnischen Schulen, in den Sonderschulen, die nach dem Lehrplan der Polytechnischen Schule geführt werden, in den Berufsschulen und in den mittleren und höheren Schulen ist zur Förderung und Festigung der Schulgemeinschaft (§ 2) ein Schulgemeinschaftsausschuß zu bilden.
@@ -1033,7 +1034,7 @@ Schulgemeinschaftsausschuß
 (11) Der Schulgemeinschaftsausschuß ist beschlußfähig, wenn mehr als die Hälfte der Mitglieder mit beschließender Stimme und mindestens je ein Mitglied der im Ausschuß vertretenen Gruppen (Lehrer, Schüler, Erziehungsberechtigte) anwesend sind; an lehrgangsmäßigen und saisonmäßigen Berufsschulen ist der Schulgemeinschaftsausschuß bei ordnungsgemäßer Einladung jedenfalls eine halbe Stunde nach dem ursprünglich vorgesehenen Beginn beschlußfähig. Für einen Beschluß ist die unbedingte Mehrheit der abgegebenen Stimmen erforderlich. Bei Stimmengleichheit in den Fällen des Abs. 2 Z 1 entscheidet der Schulleiter; in den Fällen des Abs. 2 Z 2 gilt der Antrag als abgelehnt. Für einen Beschluß in den Fällen des Abs. 2 Z 1 lit. j bis m sind die Anwesenheit von mindestens je zwei Dritteln der Vertreter der Lehrer, der Schüler und der Erziehungsberechtigten sowie eine Mehrheit von mindestens zwei Dritteln der in jeder Gruppe abgegebenen Stimmen erforderlich.
 (12) Für die Vorberatung einzelner der im Abs. 2 genannten Angelegenheiten kann der Schulgemeinschaftsausschuß Unterausschüsse einsetzen. Die Einsetzung eines Unterausschusses unterliegt den Beschlußerfordernissen des Abs. 11.
 (13) An allgemeinbildenden höheren Schulen mit Unter- und Oberstufe ist zu den Sitzungen des Schulgemeinschaftsausschusses der Vertreter der Klassensprecher (§ 59 Abs. 2 Z 2) mit beratender Stimme einzuladen. Sofern Tagesordnungspunkte Angelegenheiten betreffen, die die Beteiligung anderer Personen (zB andere Lehrer, Klassensprecher, Obmann des Elternvereines, Bildungsberater, Schularzt, Leiter des Schülerheimes, Schulerhalter ua.) zweckmäßig erscheinen läßt, hat der Schulleiter diese Personen einzuladen; bis einschließlich zur 8. Schulstufe darf die Einladung eines Klassensprechers nur erfolgen, wenn dies auf Grund der besonderen Verhältnisse, insbesondere der Zeit der Sitzung, möglich ist. Bei Behandlung von Angelegenheiten der Bildungsberatung ist ein entsprechend befähigter Lehrer, bei der Behandlung von Angelegenheiten der Schulgesundheitspflege der Schularzt einzuladen. Der Schulleiter hat weiters den pädagogischen Leiter eines Schülerheimes einzuladen, sofern das Schülerheim überwiegend von Schülern der betreffenden Schule besucht wird und Angelegenheiten beraten werden, die die Anwesenheit dieses pädagogischen Leiters zweckmäßig erscheinen lassen. An Privatschulen ist in Angelegenheiten des Abs. 2 Z 1 lit. j bis l jedenfalls der Schulerhalter einzuladen. Den nach diesem Absatz Eingeladenen kommt nur beratende Stimme zu.
-(14) Über den Verlauf der Sitzungen ist eine schriftliche Aufzeichnung zu führen.
+(14) Über den Verlauf der Sitzungen ist eine schriftliche Aufzeichnung zu führen, die den jeweiligen Mitgliedern zugänglich zu machen ist.
 (15) Der Schulgemeinschaftsausschuß kann bei Bedarf eine Geschäftsordnung beschließen. Diese ist der Schulbehörde erster Instanz zur Kenntnis zu bringen.
 (16) Der Schulleiter hat für die Durchführung der nach Abs. 2 Z 1 gefaßten Beschlüsse des Schulgemeinschaftsausschusses und des Unterausschusses (Abs. 12) zu sorgen; hält er einen derartigen Beschluß für rechtswidrig oder aus organisatorischen Gründen nicht durchführbar, hat er diesen auszusetzen und die Weisung der Schulbehörde erster Instanz einzuholen. Sofern ein Beschluß in den Fällen des Abs. 2 Z 2 nicht an den Schulleiter gerichtet ist, hat er diesen Beschluß an die zuständige Stelle weiterzuleiten.
 (17) Kann der Schulgemeinschaftsausschuß in den Fällen des Abs. 2 Z 1 lit. a und c bis i keine Entscheidung treffen, weil die Beschlußfähigkeit nicht gegeben ist, hat der Schulleiter den Schulgemeinschaftsausschuß unverzüglich zu einer neuerlichen Sitzung einzuladen; der Schulgemeinschaftsausschuß ist in der neuen Sitzung jedenfalls beschlußfähig, sofern die Einladung ordnungsgemäß ergangen und seit dem vorgesehenen Beginn der Sitzung eine halbe Stunde vergangen ist und zumindest je ein Mitglied der im Ausschuß vertretenen Gruppen anwesend ist.
@@ -1069,7 +1070,7 @@ Schulgesundheitspflege
 § 67. In den Angelegenheiten dieses Bundesgesetzes werden Schüler (Prüfungskandidaten), die nicht eigenberechtigt sind, soweit im folgenden nicht anderes bestimmt ist, von den Erziehungsberechtigten vertreten.
 
 ## § 68
-<!-- {"label":"§ 68","id":"NOR12127810","since":"1998-09-01","amended_by":"BGBl. I Nr. 22/1998"} -->
+<!-- {"label":"§ 68","id":"NOR12128685","since":"1999-06-26","amended_by":"BGBl. I Nr. 98/1999"} -->
 
 Handlungsfähigkeit des nichteigenberechtigten Schülers
 § 68. Ab der 9. Schulstufe ist der nichteigenberechtigte Schüler (Prüfungskandidat) zum selbständigen Handeln in nachstehenden Angelegenheiten befugt, sofern die Kenntnisnahme durch die Erziehungsberechtigten nachgewiesen wird. Die Kenntnisnahme hat an lehrgangsmäßigen Berufsschulen zu entfallen. Die Erziehungsberechtigten können durch Erklärung dem Klassenvorstand gegenüber auf die Kenntnisnahme in allen oder einzelnen in lit. a bis w genannten Angelegenheiten schriftlich verzichten, diesen Verzicht jedoch jederzeit schriftlich widerrufen.
@@ -1088,15 +1089,15 @@ Handlungsfähigkeit des nichteigenberechtigten Schülers
 - m) Ansuchen um Aufnahme in die übernächste Schulstufe (§ 26 Abs. 1),
 - n) Ansuchen um Bewilligung zur Wiederholung einer Schulstufe (§ 27 Abs. 2),
 - o) Ansuchen um Aufschub der Aufnahmsprüfung anläßlich des Übertrittes in eine andere Schulart oder eine andere Form oder Fachrichtung einer Schulart (§ 29 Abs. 5, auch im Zusammenhalt mit § 30),
-- p) Ansuchen um Verlängerung der Höchstdauer für den Abschluß einer höheren Schule (§ 32 Abs. 8),
+- p) Ansuchen um Verlängerung der Höchstdauer für den Abschluss einer mindestens dreistufigen mittleren oder höheren Schule (§ 32 Abs. 8),
 - q) Ansuchen um Bewilligung zur Ablegung der Reifeprüfung, der Reife- und Diplomprüfung, der Diplomprüfung oder der Abschlußprüfung im ersten Nebentermin (§ 36 Abs. 7),
 - r) Ansuchen um Zulassung zur Wiederholung der Reifeprüfung, der Reife- und Diplomprüfung, der Diplomprüfung oder der Abschlußprüfung oder eines Teiles der genannten Prüfungen (§ 40),
-- s) Anmeldung zur Ablegung von Zusatzprüfungen zur Reifeprüfung oder zur Reife- und Diplomprüfung (§ 41 Abs. 1) und Ansuchen gemäß § 41 Abs. 2,
+- s) Anmeldung zur Ablegung von Zusatzprüfungen zur Reifeprüfung (§ 41 Abs. 1) und Ansuchen gemäß § 41 Abs. 2,
 - t) Ansuchen um Zulassung zur Ablegung einer Externistenprüfung (§ 42 Abs. 5), Ansuchen um Zulassung zur Wiederholung der im § 42 Abs. 12 genannten Prüfungen,
 - u) Benachrichtigung von einer Verhinderung am Schulbesuch, Ansuchen um Erteilung der Erlaubnis zum Fernbleiben von der Schule (§ 45 Abs. 3 und 4),
 - v) Ansuchen um Nostrifikation ausländischer Zeugnisse (§ 75 Abs. 1),
 - w) Antrag auf Ausstellung einer Ersatzbestätigung für ein verlorenes Zeugnis (§ 76 Abs. 1),
-- x) Zustimmung zur Umstufung in die niedrigere Leistungsgruppe gemäß § 31c Abs. 3 letzter Satz.
+- x) Zustimmung zur Umstufung in die niedrigere Leistungsgruppe gemäß § 31c Abs. 2 letzter Satz.
 
 ## § 69
 <!-- {"label":"§ 69","id":"NOR12121796","since":"1986-09-06"} -->
@@ -1130,23 +1131,27 @@ Verfahren
 - f) die Rechtsmittelbelehrung, wenn dem Ansuchen nicht vollinhaltlich stattgegeben wird.
 
 ## § 71
-<!-- {"label":"§ 71","id":"NOR12127812","since":"1998-01-10","amended_by":"BGBl. I Nr. 22/1998"} -->
+<!-- {"label":"§ 71","id":"NOR12128688","since":"1999-06-26","amended_by":"BGBl. I Nr. 98/1999"} -->
 
 Berufung
 § 71. (1) Gegen Entscheidungen in den Angelegenheiten des § 70 Abs. 1 ist die Berufung an die Schulbehörde erster Instanz zulässig. Die Berufung ist schriftlich, telegraphisch oder mittels Telekopie innerhalb von fünf Tagen bei der Schule, im Falle der Externistenprüfungen bei der Prüfungskommission, einzubringen.
 (2) Gegen die Entscheidung,
 - a) daß die Einstufungs-, Aufnahms- oder Eignungsprüfung nicht bestanden worden ist (§§ 3, 8, 28 bis 31),
-- b) daß der Schüler zum Aufsteigen nicht berechtigt ist oder die letzte Stufe der besuchten Schulart nicht erfolgreich abgeschlossen hat (Entscheidung gemäß § 20 Abs. 6, Entscheidung nach Ablegung von einer oder zwei Wiederholungsprüfungen, jeweils in Verbindung mit § 25),
-- c) daß die Aufnahmsprüfung gemäß § 31b Abs. 4 nicht bestanden worden ist,
-- d) daß der Schüler auf der nächsten Schulstufe eine niedrigere Leistungsgruppe zu besuchen hat oder daß sein Antrag auf Umstufung in die höhere Leistungsgruppe für die nächste Schulstufe abgelehnt wird (§ 31c Abs. 7),
-- e) daß eine Reifeprüfung, eine Reife- und Diplomprüfung, eine Diplomprüfung, eine Abschlußprüfung, eine Zusatzprüfung oder eine Externistenprüfung nicht bestanden worden ist (§§ 38, 41, 42),
+- b) betreffend den Wechsel von Schulstufen in der Grundstufe I der Volksschule (§ 17 Abs. 5),
+- c) daß der Schüler zum Aufsteigen nicht berechtigt ist oder die letzte Stufe der besuchten Schulart nicht erfolgreich abgeschlossen hat (Entscheidung gemäß § 20 Abs. 6, Entscheidung nach Ablegung von einer oder zwei Wiederholungsprüfungen, jeweils in Verbindung mit § 25),
+- d) daß die Aufnahmsprüfung gemäß § 31b Abs. 4 nicht bestanden worden ist,
+- e) daß der Schüler auf der nächsten Schulstufe eine niedrigere Leistungsgruppe zu besuchen hat oder daß sein Antrag auf Umstufung in die höhere Leistungsgruppe für die nächste Schulstufe abgelehnt wird (§ 31c Abs. 7),
+- f) daß eine Reifeprüfung, eine Reife- und Diplomprüfung, eine Diplomprüfung, eine Abschlußprüfung, eine Zusatzprüfung oder eine Externistenprüfung nicht bestanden worden ist (§§ 38, 41, 42),
 ist die Berufung an die Schulbehörde erster Instanz zulässig. Die Berufung ist schriftlich, telegraphisch oder mittels Telekopie innerhalb von fünf Tagen bei der Schule, im Falle der Externistenprüfungen bei der Prüfungskommission, einzubringen. Der Schulleiter (der Vorsitzende der Prüfungskommission) hat die Berufung unter Anschluß einer Stellungnahme der Lehrer (Prüfer), auf deren Beurteilungen sich die Entscheidung gründet, sowie unter Anschluß aller sonstigen Beweismittel unverzüglich der Schulbehörde erster Instanz vorzulegen.
 (3) Die Frist für die Einbringung der Berufung beginnt im Falle der mündlichen Verkündung der Entscheidung mit dieser, im Falle der schriftlichen Ausfertigung der Entscheidung jedoch mit der Zustellung.
 (4) Die Schulbehörde erster Instanz hat in den Fällen des Abs. 2, insoweit sich die Berufung auf behauptete unrichtige Beurteilungen mit „Nicht genügend'' stützt, diese zu überprüfen. Wenn die Unterlagen nicht zur Feststellung, daß eine auf „Nicht genügend'' lautende Beurteilung unrichtig oder richtig war, ausreichen, ist das Verfahren zu unterbrechen und der Berufungswerber zu einer kommissionellen Prüfung (Abs. 5) zuzulassen. Die Überprüfung der Beurteilungen bzw. die Zulassung zur kommissionellen Prüfung hat auch dann zu erfolgen, wenn deren Ergebnis keine Grundlage für eine Änderung der angefochtenen Entscheidung gibt.
-(5) Für die Durchführung der kommissionellen Prüfung gelten die Bestimmungen über die Wiederholungsprüfung (§ 23 Abs. 6) mit der Maßgabe, daß die Prüfung unter dem Vorsitz eines Schulaufsichtsbeamten oder eines von diesem bestimmten Vertreters stattzufinden hat und für den Fall, daß eine rechtzeitige ordnungsgemäße Zusammensetzung der Prüfungskommission nicht möglich ist, der Vorsitzende einen für den betreffenden Unterrichtsgegenstand (das Prüfungsgebiet) lehrbefähigten Lehrer als Prüfer und einen weiteren Lehrer als Beisitzer zu bestellen hat. Wenn eine Einigung über die Beurteilung des Ergebnisses dieser Prüfung nicht zustande kommt, entscheidet der Vorsitzende.
+(5) Für die Durchführung der kommissionellen Prüfung gelten die Bestimmungen über die Wiederholungsprüfung (§ 23 Abs. 6) mit der Maßgabe, dass
+- 1. die Prüfung unter dem Vorsitz eines Schulaufsichtsbeamten oder eines von diesem bestimmten Vertreters stattzufinden hat und
+- 2. der Vorsitzende den Lehrer, der den betreffenden Unterrichtsgegenstand in der betreffenden Klasse unterrichtet hat, oder einen anderen für den betreffenden Unterrichtsgegenstand (das Prüfungsgebiet) lehrbefähigten Lehrer als Prüfer und einen weiteren Lehrer als Beisitzer zu bestellen hat.
+Wenn eine Einigung über die Beurteilung des Ergebnisses dieser Prüfung nicht zu Stande kommt, entscheidet der Vorsitzende.
 (6) Der der Berufung stattgebenden oder diese abweisenden Entscheidung ist die Beurteilung zugrunde zu legen, die die Behörde nach der Überprüfung bzw. die Prüfungskommission nach der Durchführung der Prüfung für richtig hält. Sofern diese Beurteilung nicht auf „Nicht genügend'' lautet, ist ein Zeugnis auszustellen, das diese Beurteilung enthält.
 (7) Im Berufungsverfahren gegen die Entscheidung der Schulbehörde erster Instanz darf eine kommissionelle Prüfung im Sinne der Abs. 4 und 5 nicht wiederholt werden.
-(8) In den Fällen des § 70 Abs. 1 und des § 71 Abs. 2 lit. a, lit. b nach Ablegung von einer oder zwei Wiederholungsprüfungen oder nach Ablegung einer Nachtragsprüfung, lit. c und lit. d ist gegen die Entscheidung der Schulbehörde erster Instanz ein ordentliches Rechtsmittel nicht zulässig. In den Fällen des § 71 Abs. 2 lit. b (sofern nicht der erste Satz Anwendung findet) und lit. e sowie in den Fällen der Beendigung des Schulbesuches (§ 33) geht der Instanzenzug der Verwaltung bis zur Schulbehörde zweiter Instanz, gegen deren Entscheidung kein ordentliches Rechtsmittel zulässig ist.
+(8) In den Fällen des § 70 Abs. 1 und des § 71 Abs. 2 lit. a, lit. b, lit. c nach Ablegung von einer oder zwei Wiederholungsprüfung(en) oder nach Ablegung einer Nachtragsprüfung, lit. d und lit. e ist gegen die Entscheidung der Schulbehörde erster Instanz ein ordentliches Rechtsmittel nicht zulässig. In den Fällen des § 71 Abs. 2 lit. c (sofern nicht der erste Satz Anwendung findet) und lit. f sowie in den Fällen der Beendigung des Schulbesuches (§ 33) geht der Instanzenzug der Verwaltung bis zur Schulbehörde zweiter Instanz, gegen deren Entscheidung kein ordentliches Rechtsmittel zulässig ist.
 (9) Gegen Entscheidungen, die weder im Abs. 1 noch im Abs. 2 genannt werden, noch in erster Instanz von einer Schulbehörde zu treffen sind, ist eine Berufung nicht zulässig.
 
 ## § 72
@@ -1250,6 +1255,12 @@ Schulverzeichnisse, Protokolle, Formblätter
 § 80. Ansuchen, Bestätigungen, Bescheide und Zeugnisse auf Grund dieses Bundesgesetzes oder der auf Grund dieses Bundesgesetzes erlassenen Verordnungen sind ausgenommen im Verfahren nach § 14 Abs. 5, § 15, sowie den §§ 42, 75 und 76 von allen Stempelgebühren und Verwaltungsabgaben des Bundes befreit. (BGBl. Nr. 231/1977, Art. I Z 31)
 (BGBl. Nr. 231/1977, Art. I Z 33)
 
+## § 80a
+<!-- {"label":"§ 80a","id":"NOR12128689","since":"1999-06-26","amended_by":"BGBl. I Nr. 98/1999"} -->
+
+**Geltung und Wirksamkeit anderer Rechtsvorschriften**
+§ 80a. Soweit in diesem Bundesgesetz auf andere Bundesgesetze verwiesen wird, sind diese in ihrer jeweils geltenden Fassung anzuwenden.
+
 ## § 81
 <!-- {"label":"§ 81","id":"NOR12121801","since":"1986-09-06"} -->
 
@@ -1265,7 +1276,7 @@ Schulverzeichnisse, Protokolle, Formblätter
 (BGBl. Nr. 231/1977, Art. I Z 33)
 
 ## § 82
-<!-- {"label":"§ 82","id":"NOR12127426","since":"1998-08-19","amended_by":"BGBl. I Nr. 133/1998"} -->
+<!-- {"label":"§ 82","id":"NOR12128690","since":"1999-06-26","amended_by":"BGBl. I Nr. 98/1999"} -->
 
 **Inkrafttreten**
 § 82. (1) Dieses Bundesgesetz tritt mit 1. September 1974 in Kraft.
@@ -1299,6 +1310,11 @@ Schulverzeichnisse, Protokolle, Formblätter
 - 3. § 17 Abs. 5 sowie § 71 Abs. 2 und 8 treten mit 1. September 1999 in Kraft,
 - 4. § 32 Abs. 2a tritt mit Ablauf des 31. August 2000 außer Kraft,
 - 5. § 82a samt Überschrift tritt mit Ablauf des 31. August 2001 außer Kraft.
+(5f) Die nachstehend genannten Bestimmungen dieses Bundesgesetzes in der Fassung des Bundesgesetzes BGBl. I Nr. 98/1999 treten wie folgt in Kraft:
+- 1. § 25 Abs. 1, § 29 Abs. 2, § 54a Abs. 1, § 63a Abs. 15, § 64 Abs. 14, § 68 lit. s und x, § 71 Abs. 5, sowie § 80a samt Überschrift treten mit Ablauf des Tages der Kundmachung im Bundesgesetzblatt in Kraft,
+- 2. § 38 samt Überschrift sowie § 82b Abs. 3 treten mit 1. Mai 1999 in Kraft,
+- 3. § 23 Abs. 1, § 27 Abs. 1 und 4 sowie § 59 Abs. 1 treten mit 1. September 1999 in Kraft,
+- 4. § 2b samt Überschrift, § 22 Abs. 8, die Überschrift des 8. Abschnittes, §§ 34 bis 36 jeweils samt Überschrift, § 36a samt Überschrift, § 37 samt Überschrift, §§ 39 bis 41 jeweils samt Überschrift, § 42 Abs. 9, § 68 lit. q und r, § 70 Abs. 1 lit. h, die Überschrift des § 82a und des § 82b sowie § 82b Abs. 1 und 2 treten mit 1. April 2000 in Kraft.
 (6) Verordnungen auf Grund der Änderungen durch die in den vorstehenden Absätzen genannten Bundesgesetze können bereits von dem ihrer Kundmachung folgenden Tag an erlassen werden. Sie treten frühestens mit dem jeweils in den vorstehenden Absätzen genannten Zeitpunkt in Kraft.
 
 ## § 82a
