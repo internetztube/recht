@@ -1498,11 +1498,11 @@ C. Steuermeßbeträge.
 - c) wenn in einer Mehrheit von gleichgelagerten Fällen der behördliche Verwaltungsaufwand außer Verhältnis zur Höhe der festzusetzenden Abgabe steht.
 
 ## § 207
-<!-- {"label":"§ 207","id":"NOR40013955","since":"2000-12-30","amended_by":"BGBl. I Nr. 142/2000"} -->
+<!-- {"label":"§ 207","id":"NOR40051969","since":"2005-01-01","amended_by":"BGBl. I Nr. 57/2004"} -->
 
 **E. Verjährung.**
 §207. (1) Das Recht, eine Abgabe festzusetzen, unterliegt nach Maßgabe der nachstehenden Bestimmungen der Verjährung.
-(2) Die Verjährungsfrist beträgt bei den Verbrauchsteuern, bei den festen Stempelgebühren nach dem II. Abschnitt des Gebührengesetzes1957, weiters bei den Gebühren gemäß §17a des Verfassungsgerichtshofgesetzes1953 und §24 des Verwaltungsgerichtshofgesetzes1985 drei Jahre, bei allen übrigen Abgaben fünf Jahre. Bei hinterzogenen Abgaben beträgt die Verjährungsfrist zehn Jahre. Das Recht, einen Verspätungszuschlag, Anspruchszinsen oder Abgabenerhöhungen festzusetzen, verjährt gleichzeitig mit dem Recht auf Festsetzung der Abgabe.
+(2) Die Verjährungsfrist beträgt bei den Verbrauchsteuern, bei den festen Stempelgebühren nach dem II. Abschnitt des Gebührengesetzes1957, weiters bei den Gebühren gemäß §17a des Verfassungsgerichtshofgesetzes1953 und §24 des Verwaltungsgerichtshofgesetzes1985 drei Jahre, bei allen übrigen Abgaben fünf Jahre. Soweit eine Abgabe hinterzogen ist, beträgt die Verjährungsfrist sieben Jahre. Das Recht, einen Verspätungszuschlag, Anspruchszinsen oder Abgabenerhöhungen festzusetzen, verjährt gleichzeitig mit dem Recht auf Festsetzung der Abgabe.
 (3) Das Recht zur Verhängung von Zwangs-, Ordnungs- und Mutwillensstrafen sowie zur Anforderung von Kostenersätzen im Abgabenverfahren verjährt in einem Jahr.
 (4) Das Recht, den Ersatz zu Unrecht geleisteter oder die Rückzahlung zu Unrecht bezogener Beihilfen zu fordern, sowie das Recht auf Rückforderung zu Unrecht zuerkannter Erstattungen, Vergütungen oder Abgeltungen von Abgaben verjährt in fünf Jahren.
 
@@ -1518,14 +1518,14 @@ C. Steuermeßbeträge.
 (2) Bei der Erbschafts- und Schenkungssteuer unterliegenden Erwerben von Todes wegen oder Zweckzuwendungen von Todes wegen beginnt die Verjährung frühestens mit Ablauf des Jahres, in dem die Abgabenbehörde vom Erwerb oder von der Zweckzuwendung Kenntnis erlangt.
 
 ## § 209
-<!-- {"label":"§ 209","id":"NOR40062324","since":"2004-12-31","amended_by":"BGBl. I Nr. 180/2004"} -->
+<!-- {"label":"§ 209","id":"NOR40062325","since":"2005-01-01","amended_by":"BGBl. I Nr. 180/2004"} -->
 
 §209. (1) Werden innerhalb der Verjährungsfrist (§207) nach außen erkennbare Amtshandlungen zur Geltendmachung des Abgabenanspruches oder zur Feststellung des Abgabepflichtigen (§77) von der Abgabenbehörde unternommen, so verlängert sich die Verjährungsfrist um ein Jahr. Die Verjährungsfrist verlängert sich jeweils um ein weiteres Jahr, wenn solche Amtshandlungen in einem Jahr unternommen werden, bis zu dessen Ablauf die Verjährungsfrist verlängert ist.
 (2) Die Verjährung ist gehemmt, solange die Geltendmachung des Anspruches innerhalb der letzten sechs Monate der Verjährungsfrist wegen höherer Gewalt nicht möglich ist.
 (3) Das Recht auf Festsetzung einer Abgabe verjährt spätestens fünfzehn Jahre nach Entstehung des Abgabenanspruches (§4). In den Fällen eines Erwerbes von Todes wegen oder einer Zweckzuwendung von Todes wegen verjährt das Recht auf Festsetzung der Erbschafts- und Schenkungssteuer jedoch spätestens fünfzehn Jahre nach dem Zeitpunkt der Anzeige.
 
 ## § 209a
-<!-- {"label":"§ 209a","id":"NOR40062326","since":"2004-12-31","amended_by":"BGBl. I Nr. 180/2004"} -->
+<!-- {"label":"§ 209a","id":"NOR40062327","since":"2005-01-01","amended_by":"BGBl. I Nr. 180/2004"} -->
 
 §209a. (1) Einer Abgabenfestsetzung, die in einer Berufungsentscheidung zu erfolgen hat, steht der Eintritt der Verjährung nicht entgegen.
 (2) Hängt eine Abgabenfestsetzung unmittelbar oder mittelbar von der Erledigung einer Berufung oder eines in Abgabenvorschriften vorgesehenen Antrages (§85) ab, so steht der Abgabenfestsetzung der Eintritt der Verjährung nicht entgegen, wenn die Berufung oder der Antrag vor diesem Zeitpunkt, wenn ein Antrag auf Aufhebung gemäß §299 Abs.1 vor Ablauf der Jahresfrist des §302 Abs.1 oder wenn ein Antrag auf Wiederaufnahme des Verfahrens rechtzeitig im Sinn des §304 eingebracht wurde.
@@ -2278,12 +2278,12 @@ und die Kenntnis dieser Umstände allein oder in Verbindung mit dem sonstigen Er
 (2) Entspricht der Wiederaufnahmsantrag nicht den im Abs.1 umschriebenen Erfordernissen, so hat die Abgabenbehörde dem Antragsteller die Behebung dieser inhaltlichen Mängel mit dem Hinweis aufzutragen, daß der Antrag nach fruchtlosem Ablauf einer gleichzeitig zu bestimmenden angemessenen Frist als zurückgenommen gilt.
 
 ## § 304
-<!-- {"label":"§ 304","id":"NOR12054075","since":"1994-08-27","amended_by":"BGBl. Nr. 681/1994"} -->
+<!-- {"label":"§ 304","id":"NOR40051973","since":"2005-01-01","amended_by":"BGBl. I Nr. 57/2004"} -->
 
-§304. Nach Eintritt der Verjährung ist eine Wiederaufnahme des Verfahrens ausgeschlossen, sofern ihr nicht ein
-- a) innerhalb des Zeitraumes, bis zu dessen Ablauf die Wiederaufnahme von Amts wegen unter der Annahme einer Verjährungsfrist (§§207 bis 209 Abs.2) von zehn Jahren zulässig wäre, oder
+§ 304. Nach Eintritt der Verjährung ist eine Wiederaufnahme des Verfahrens ausgeschlossen, sofern ihr nicht ein
+- a) innerhalb des Zeitraumes, bis zu dessen Ablauf die Wiederaufnahme von Amts wegen unter der Annahme einer Verjährungsfrist (§§ 207 bis 209 Abs. 2) von sieben Jahren zulässig wäre, oder
 - b) vor dem Ablauf einer Frist von fünf Jahren nach Eintritt der Rechtskraft des das Verfahren abschließenden Bescheides
-eingebrachter Antrag gemäß §303 Abs.1 zugrunde liegt.
+eingebrachter Antrag gemäß § 303 Abs. 1 zugrunde liegt.
 
 ## § 305
 <!-- {"label":"§ 305","id":"NOR40032051","since":"2003-01-01","amended_by":"BGBl. I Nr. 97/2002"} -->
