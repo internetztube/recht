@@ -24,9 +24,9 @@ language_status: "official"
 (4) Die Ansprüche sind bis längstens 31. März 1958 bei der im Aufruf genannten Stelle anzumelden. Nicht rechtzeitig angemeldete Ansprüche erlöschen, soweit sie nicht grundbücherlich sichergestellt sind.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR40268441","since":"1957-06-30"} -->
+<!-- {"label":"§ 2","id":"NOR12005617","since":"1957-11-01","amended_by":"BGBl. Nr. 16/1958"} -->
 
-§ 2. (1) Personen (Personengesellschaften) mit dem Wohnsitz (Sitz) in Österreich, die auf Grund einer vor dem 8. Mai 1945 begründeten Verbindlichkeit Schuldner einer deutschen physischen oder juristischen Person, des Deutschen Reiches, einer deutschen Gebietskörperschaft oder einer Einrichtung des Deutschen Reiches waren, haben eine solche Verbindlichkeit bis längstens 31. Oktober 1957 dem Bundesministerium für Finanzen in Wien zu melden.
+§ 2. (1) Physische und juristische Personen sowie Personengesellschaften mit dem Wohnsitz (Sitz) in Österreich, die auf Grund einer vor dem 8. Mai 1945 begründeten Verbindlichkeit Schuldner einer deutschen physischen oder juristischen Person (§ 2 des 1. Staatsvertragsdurchführungsgesetzes), des Deutschen Reiches, einer deutschen Gebietskörperschaft oder einer Einrichtung des Deutschen Reiches waren, haben eine solche Verbindlichkeit bis längstens 30. April 1958 dem Bundesministerium für Finanzen in Wien zu melden.
 (2) Die Meldung hat den Rechtsgrund der Verbindlichkeit sowie die wesentlichen Nebenbedingungen und Name und Anschrift des ehemaligen deutschen Gläubigers, bei Geldverbindlichkeiten die ursprüngliche Höhe der Verbindlichkeit und den noch aushaftenden Betrag zu enthalten.
 
 ## § 3
@@ -38,9 +38,9 @@ language_status: "official"
 - c) wenn sie von der Republik Österreich (von dem öffentlichen Verwalter) bereits gerichtlich geltend gemacht wurde.
 
 ## § 4
-<!-- {"label":"§ 4","id":"NOR40268444","since":"1957-06-30"} -->
+<!-- {"label":"§ 4","id":"NOR12005619","since":"1957-11-01","amended_by":"BGBl. Nr. 16/1958"} -->
 
-§ 4. Wird eine Person (Personengesellschaft) mit dem Wohnsitz (Sitz) in Österreich wegen einer im § 2 bezeichneten Verbindlichkeit von der Republik Österreich oder vom öffentlichen Verwalter beim Gericht ihres Wohnsitzes oder Sitzes geklagt, so kann sie die Unzuständigkeit des Gerichtes nicht unter Berufung auf die Vereinbarung eines anderen Gerichtsstandes einwenden. Ist durch Vereinbarung eine in Österreich nicht bestehende Stelle zur Entscheidung über bestimmte Umstände, betreffend eine im § 2 genannte Verbindlichkeit, berufen, so steht die Entscheidung hierüber ausschließlich dem Gericht zu, bei dem der Anspruch geltend gemacht wird.
+§ 4. Wird eine physische oder juristische Person oder eine Personengesellschaft mit dem Wohnsitz (Sitz) in Österreich wegen einer in § 2 bezeichneten Verbindlichkeit von der Republik Österreich oder vom öffentlichen Verwalter beim Gericht ihres Wohnsitzes (Sitzes) geklagt, so kann sie die Unzuständigkeit des Gerichtes nicht unter Berufung auf die Vereinbarung eines anderen Gerichtsstandes einwenden. Ist durch Vereinbarung eine in Österreich nicht bestehende Stelle zur Entscheidung über bestimmte Umstände, betreffend eine im § 2 genannte Verbindlichkeit, berufen, so steht die Entscheidung hierüber ausschließlich dem Gericht zu, bei dem der Anspruch geltend gemacht wird.
 
 ## § 5
 <!-- {"label":"§ 5","id":"NOR12005620","since":"1957-06-30"} -->
