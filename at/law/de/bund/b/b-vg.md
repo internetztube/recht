@@ -1117,10 +1117,10 @@ Artikel 87, Absätze 1 und 2, und Artikel 88, Absatz 2, Anwendung; die näheren 
 Artikel 148. Die nähere Organisation und das Verfahren des Verfassungsgerichtshofes werden durch Bundesgesetz geregelt.
 
 ## Art. 149
-<!-- {"label":"Art. 149","id":"NOR12002828","since":"1945-12-19","amended_by":"StGBl. Nr. 4/1945"} -->
+<!-- {"label":"Art. 149","id":"NOR12003366","since":"1946-01-11","amended_by":"BGBl. Nr. 6/1946"} -->
 
-**Siebentes Hauptstück.**
-**Schlußbestimmungen.**
+Siebentes Hauptstück.
+Schlußbestimmungen.
 Artikel 149. (1) Neben diesem Gesetz haben im Sinne des Artikels 44, Absatz 1, unter Berücksichtigung der durch dieses Gesetz bedingten Änderungen als Verfassungsgesetze zu gelten:
 Staatsgrundgesetz vom 21. Dezember 1867, R. G. Bl. Nr. 142, über die allgemeinen Rechte der Staatsbürger für die im Reichsrate vertretenen Königreiche und Länder;
 Gesetz vom 27. Oktober 1862, R. G. Bl. Nr. 87, zum Schutze der persönlichen Freiheit;
@@ -1130,6 +1130,7 @@ Gesetz vom 3. April 1919, St. G. Bl. Nr. 209, betreffend die Landesverweisung un
 Gesetz vom 3. April 1919, St. G. Bl. Nr. 211, über die Aufhebung des Adels, der weltlichen Ritter- und Damenorden und gewisser Titel und Würden;
 Gesetz vom 8. Mai 1919, St. G. Bl. Nr. 257, über das Staatswappen und das Staatssiegel der Republik Deutschösterreich mit den durch die Art. 2, 5 und 6 des Gesetzes vom 21. Oktober 1919, St. G. Bl. Nr. 484, bewirkten Änderungen;
 Abschnitt V des III. Teiles des Staatsvertrages von Saint-Germain vom 10. September 1919, St. G. Bl. Nr. 303 aus 1920.
+Verfassungsgesetz vom 30. November 1945, betreffend die Anwendung des Gesetzes zum Schutze der persönlichen Freiheit vom 27. Oktober 1862, R. G. Bl. Nr. 87, in dem Verfahren vor dem Volksgericht, BGBl. Nr. 6/1946.
 (2) Artikel 20 des Staatsgrundgesetzes vom 21. Dezember 1867, R. G. Bl. Nr. 142, sowie das auf Grund dieses Artikels erlassene Gesetz vom 5. Mai 1869, R. G. Bl. Nr. 66, treten außer Kraft.
 
 ## Art. 150
