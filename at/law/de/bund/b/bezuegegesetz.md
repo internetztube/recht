@@ -433,11 +433,10 @@ des Ruhebezuges, der der ruhegenußfähigen Gesamtzeit des Mitgliedes des Nation
 ## Art. 5 § 34
 <!-- {"label":"Art. 5 § 34","id":"NOR40089068","since":"2004-07-01","amended_by":"BGBl. I Nr. 53/2007"} -->
 
-Artikel V
+**Artikel V**
 § 34. (1) Dem Bundespräsidenten gebührt nach Beendigung seiner Amtstätigkeit, solange er weder eine öffentliche Amtstätigkeit ausübt noch einer Erwerbstätigkeit nachgeht, ein Ruhebezug im Ausmaß von 80 v. H. seines Bezuges.
-(2) Die Hinterbliebenen des Bundespräsidenten haben nach Maßgabe der Bestimmungen des § 28 Abs. 2 Anspruch auf Versorgungsbezüge.
-(3) Auf das Ausmaß des Witwen- und Witwerversorgungsbezuges und des Waisenversorgungsbezuges sind die §§ 29 bis 29c mit folgenden Maßgaben anzuwenden:
-1. Als Berechnungsgrundlage des verstorbenen Bundespräsidenten gilt der Bezug nach § 5. 2. Als Ruhebezug gilt der Ruhebezug nach Abs. 1.
+(2) Die Hinterbliebenen des Bundespräsidenten haben nach Maßgabe der Bestimmungen des § 28 Abs. 2 und 3 und des § 29c Anspruch auf Versorgungsbezüge.
+(3) Bei der Bemessung des Witwen- und Witwerversorgungsbezuges nach Abs. 2 sind die §§ 15 bis 15c des Pensionsgesetzes 1965 mit der Maßgabe anzuwenden, dass der verstorbene Bundespräsident oder die verstorbene Bundespräsidentin an die Stelle des verstorbenen Beamten oder der verstorbenen Beamtin tritt.
 (4) Die Bestimmungen der §§ 11, 13, 16 Abs. 1, 21, 23, 27, 28, 33 bis 40, 41 Abs. 1 bis 3 und 42 bis 45 des Pensionsgesetzes 1965 sind sinngemäß anzuwenden.
 (5) Auf die nach Abs. 1 bis 4 zustehenden Ansprüche sind § 38 und § 43 Abs. 2 sinngemäß anzuwenden.
 
@@ -530,7 +529,7 @@ so ist der Ruhebezug nur in dem Ausmaß auszuzahlen, um das die Summe der in lit
 <!-- {"label":"Art. 6 § 42","id":"NOR40089069","since":"2004-07-01","amended_by":"BGBl. I Nr. 53/2007"} -->
 
 § 42. (1) Den Hinterbliebenen eines obersten Organs im Sinne des § 35 Abs. 1 gebühren auf Antrag monatliche Versorgungsbezüge, wenn das oberste Organ am Sterbetag Anspruch auf Ruhebezug gehabt hat oder im Falle der mit Ablauf dieses Tages eingetretenen Unfähigkeit zur weiteren Funktionsausübung gehabt hätte.
-(2) Die Bestimmungen des § 28 Abs. 2 und 3 gelten entsprechend.
+(2) Die Bestimmungen des § 28 Abs. 2 und 3 und des § 29c gelten entsprechend.
 
 ## Art. 6 § 43
 <!-- {"label":"Art. 6 § 43","id":"NOR40058638","since":"2004-07-01","amended_by":"BGBl. I Nr. 134/2004"} -->
