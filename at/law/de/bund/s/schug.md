@@ -1313,7 +1313,7 @@ Staatsbürgern mit Hauptwohnsitz im Ausland sind auf deren Ansuchen vom zuständ
 (BGBl. Nr. 231/1977, Art. I Z 33)
 
 ## § 82
-<!-- {"label":"§ 82","id":"NOR40042638","since":"2003-08-13","amended_by":"BGBl. I Nr. 56/2003"} -->
+<!-- {"label":"§ 82","id":"NOR40059768","since":"2004-12-31","amended_by":"BGBl. I Nr. 172/2004"} -->
 
 **Inkrafttreten**
 § 82. (1) Dieses Bundesgesetz tritt mit 1. September 1974 in Kraft.
@@ -1357,6 +1357,7 @@ Staatsbürgern mit Hauptwohnsitz im Ausland sind auf deren Ansuchen vom zuständ
 - 2. § 13 Abs. 3 und 4, § 13a Abs. 2, § 19 Abs. 4, § 21 Abs. 3, § 32 Abs. 3a, § 43 Abs. 1, § 49 Abs. 1, § 57 Abs. 11, § 58 Abs. 5, § 59b samt Überschrift, § 70 Abs. 2a, § 71 Abs. 1 und 2 sowie § 73 Abs. 3a treten mit 1. September 2001 in Kraft;
 - 3. § 82a samt Überschrift tritt mit 1. September 2002 in Kraft.
 (5h) § 32 Abs. 2a dieses Bundesgesetzes in der Fassung des Bundesgesetzes BGBl. I Nr. 56/2003 tritt mit 1. September 2003 in Kraft.
+(5i) § 13b samt Überschrift, § 19 Abs. 3a und 4 sowie § 44a dieses Bundesgesetzes in der Fassung des Bundesgesetzes BGBl. I Nr. 172/2004 treten mit 1. Jänner 2005 in Kraft.
 (6) Verordnungen auf Grund der Änderungen durch die in den vorstehenden Absätzen genannten Bundesgesetze können bereits von dem ihrer Kundmachung folgenden Tag an erlassen werden. Sie treten frühestens mit dem jeweils in den vorstehenden Absätzen genannten Zeitpunkt in Kraft.
 
 ## § 82a
