@@ -13,7 +13,7 @@ language_status: "official"
 # Arbeitsmarktpolitik-Finanzierungsgesetz
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR12111493","since":"1996-04-01","amended_by":"BGBl. Nr. 201/1996"} -->
+<!-- {"label":"§ 1","id":"NOR12112112","since":"1996-07-01","amended_by":"BGBl. Nr. 417/1996"} -->
 
 Gebarung Arbeitsmarktpolitik
 § 1. (1) Durch die Einnahmen aus
@@ -81,25 +81,28 @@ Einhebung des Arbeitslosenversicherungsbeitrages
 (4) Der Bundesminister für Arbeit und Soziales kann durch Beauftragte bei den Trägern der Krankenversicherung in alle Aufzeichnungen Einsicht nehmen, die sich auf die Standesführung der Arbeitslosenversicherten und die Gebarung mit den Arbeitslosenversicherungsbeiträgen beziehen.
 
 ## § 5a
-<!-- {"label":"§ 5a","id":"NOR12111386","since":"1996-04-01","amended_by":"BGBl. Nr. 153/1996"} -->
+<!-- {"label":"§ 5a","id":"NOR12112108","since":"1996-07-01","amended_by":"BGBl. Nr. 411/1996"} -->
 
 Arbeitslosenversicherungsbeitrag bei Einstellung Älterer
-§ 5a. (1) Für Dienstgeber, die Personen, die das 50. Lebensjahr erreicht oder überschritten haben, einstellen, vermindert sich der Dienstgeberanteil am Arbeitslosenversicherungsbeitrag (§ 2 Abs. 1 bis 3) für eine solche Person. Die Verminderung beträgt bei Dienstnehmern bis zur Vollendung des 55. Lebensjahres die Hälfte des Dienstgeberanteils am Arbeitslosenversicherungsbeitrag; ab Vollendung des 55. Lebensjahres des Dienstnehmers entfällt der Dienstgeberanteil zur Gänze. Der Entfall tritt auch bei Erreichen des 55. Lebensjahres eines Dienstnehmers ein, wenn der Dienstgeber den Dienstnehmer nach dessen 50. Lebensjahr eingestellt hat.
-(2) Eine Verminderung oder ein Entfall gemäß Abs. 1 tritt nicht ein, wenn der eingestellte Dienstnehmer bereits beim selben Dienstgeber beschäftigt war, es sei denn, der Auflösungszeitpunkt des vorangegangenen Dienstverhältnisses liegt mehr als drei Jahre vor der Einstellung zurück. Weiters tritt der Entfall nicht ein, wenn innerhalb eines Konzernes (§ 15 Aktiengesetz 1965, BGBl. Nr. 98, § 115 GmbH-Gesetz, RGBl. Nr. 58/1906) ein Dienstnehmer von einem rechtlich selbständigen Unternehmen zu einem anderen rechtlich selbständigen Unternehmen wechselt.
+§ 5a. (1) Für Dienstgeber, die Personen, die das 50. Lebensjahr vollendet oder überschritten haben, einstellen, vermindert sich der Dienstgeberanteil am Arbeitslosenversicherungsbeitrag (§ 2 Abs. 1 bis 3) für eine solche Person. Die Verminderung beträgt bei Dienstnehmern bis zur Vollendung des 55. Lebensjahres die Hälfte des Dienstgeberanteils am Arbeitslosenversicherungsbeitrag; ab Vollendung des 55. Lebensjahres des Dienstnehmers entfällt der Dienstgeberanteil zur Gänze. Der Entfall tritt auch bei Vollendung des 55. Lebensjahres eines Dienstnehmers ein, wenn der Dienstgeber den Dienstnehmer nach dessen 50. Lebensjahr eingestellt hat.
+(2) Eine Verminderung oder ein Entfall gemäß Abs. 1 tritt nicht ein, wenn
+- 1. der eingestellte Dienstnehmer bereits beim selben Dienstgeber beschäftigt war, es sei denn, der Zeitpunkt der Beendigung des vorangegangenen Dienstverhältnisses im Sinne des § 11 ASVG liegt mehr als drei Jahre vor der Einstellung zurück, oder
+- 2. ein Dienstnehmer innerhalb eines Konzernes (§ 15 des Aktiengesetzes 1965, BGBl. Nr. 98, § 115 des GmbH-Gesetzes, RGBl. Nr. 58/1906) oder innerhalb einer Gesellschaft nach bürgerlichem Recht (zB ARGE) von einem Unternehmen zu einem anderen Unternehmen wechselt oder
+- 3. das Dienstverhältnis nicht für die Dauer von mindestens einem Monat vereinbart wird oder der Dienstnehmer nicht mindestens einen Monat lang durchlaufend arbeitslosenversicherungspflichtig beschäftigt war.
 
 ## § 5b
-<!-- {"label":"§ 5b","id":"NOR12111387","since":"1996-04-01","amended_by":"BGBl. Nr. 153/1996"} -->
+<!-- {"label":"§ 5b","id":"NOR12112109","since":"1996-07-01","amended_by":"BGBl. Nr. 411/1996"} -->
 
 Arbeitslosenversicherungsbeitrag bei Freisetzung Älterer
 § 5b. (1) Dienstgeber, die das Dienstverhältnis eines Dienstnehmers, der zum Beendigungszeitpunkt das 50. Lebensjahr vollendet oder überschritten hat, auflösen, haben einen Beitrag zu entrichten.
 (2) Der Beitrag ist in einem Betrag zu entrichten und ist wie folgt zu bemessen:
-- 1. Beitragsgrundlage ist die gemäß § 2 Abs. 1 und 2 letzte Beitragsgrundlage des gelösten Dienstverhältnisses.
+- 1. Beitragsgrundlage ist die gemäß § 2 Abs. 1 und 2 letzte volle Beitragsgrundlage inklusive anteilsmäßiger Sonderzahlungen des gelösten Dienstverhältnisses.
 - 2. Ab Vollendung des 50. Lebensjahres beträgt der Grundbetrag 0,1 vH der Beitragsgrundlage. Dieser Grundbetrag erhöht sich für je drei weitere vollendete Lebensmonate über dem 50. Lebensjahr des ehemaligen Dienstnehmers um 0,1 vH maximal bis zur Höhe des jeweils geltenden Arbeitgeberbeitrages zur Arbeitslosenversicherung.
-- 3. Der Grundbetrag ist mit der Anzahl der Monate, die vom Zeitpunkt der Beendigung des Dienstverhältnisses bis zum Erreichen der gesetzlichen Altersgrenze für die vorzeitige Alterspension bei langer Versicherungsdauer liegen, zu vervielfachen.
-(3) Die Beitragspflicht besteht in jedem Auflösungsfall, außer der Dienstnehmer hat gekündigt, er ist ohne wichtigen Grund vorzeitig ausgetreten, oder es hat ihn ein Verschulden an der Entlassung getroffen. Weiters ist Voraussetzung, daß der Dienstnehmer mindestens zehn Jahre im Unternehmen beschäftigt war, wobei Unterbrechungen der Beschäftigung bis zu einem Jahr eingerechnet werden. Die Beitragspflicht entfällt bei Betriebsstillegung bzw. Teilstillegung. Sie entfällt weiters dann, wenn der Arbeitnehmer im Zeitpunkt der Auflösung des Dienstverhältnisses die gesetzliche Altersgrenze für die vorzeitige Alterspension bei langer Versicherungsdauer erreicht hat oder der Dienstnehmer in diesem Zeitpunkt bereits einen Anspruch auf eine Invaliditäts- oder Berufsunfähigkeitspension hat. Ferner entfällt sie, wenn der Arbeitnehmer aus gesundheitlichen Gründen vorzeitig ausgetreten ist. Sie entfällt auch, wenn im Zusammenhang mit der Auflösung ein Wiedereinstellungsvertrag oder eine Wiedereinstellungszusage (§ 9 Abs. 7 AlVG) vorliegt.
+- 3. Der Grundbetrag ist mit der Anzahl der vollen Monate, die vom Zeitpunkt der Beendigung des Dienstverhältnisses bis zum Erreichen der gesetzlichen Altersgrenze für die vorzeitige Alterspension bei langer Versicherungsdauer liegen, zu vervielfachen.
+(3) Die Beitragspflicht besteht in jedem Auflösungsfall, außer der Dienstnehmer hat gekündigt, er ist ohne wichtigen Grund vorzeitig ausgetreten, oder es hat ihn ein Verschulden an der Entlassung getroffen. Weiters ist Voraussetzung, daß der Dienstnehmer mindestens zehn Jahre im Unternehmen beschäftigt war, wobei Unterbrechungen der Beschäftigung bis zu einem Jahr eingerechnet werden. Die Beitragspflicht entfällt bei Betriebsstillegung bzw. Teilstillegung. Sie entfällt weiters dann, wenn der Arbeitnehmer im Zeitpunkt der Auflösung des Dienstverhältnisses die gesetzliche Altersgrenze für die vorzeitige Alterspension bei langer Versicherungsdauer erreicht hat oder der Dienstnehmer in diesem Zeitpunkt bereits einen Anspruch auf eine Invaliditäts- oder Berufsunfähigkeitspension hat. Ferner entfällt sie, wenn der Arbeitnehmer aus gesundheitlichen Gründen vorzeitig ausgetreten ist. Sie entfällt auch, wenn im Zusammenhang mit der Auflösung ein Wiedereinstellungsvertrag oder eine Wiedereinstellungszusage (§ 9 Abs. 7 AlVG) vorliegt. Die Beitragspflicht entfällt weiters, wenn innerhalb eines Konzernes (§ 15 des Aktiengesetzes 1965, § 115 des GmbH-Gesetzes) das Dienstverhältnis eines Dienstnehmers beendet wird und im unmittelbaren Anschluß ein neues Dienstverhältnis innerhalb des Konzernes begründet wird. Löst jedoch der neue Dienstgeber dieses Dienstverhältnis auf, so ist die Zeit der Beschäftigung beim anderen Konzernunternehmen in die Mindestbeschäftigungszeit von zehn Jahren (zweiter Satz) einzurechnen.
 
 ## § 5c
-<!-- {"label":"§ 5c","id":"NOR12111388","since":"1996-04-01","amended_by":"BGBl. Nr. 153/1996"} -->
+<!-- {"label":"§ 5c","id":"NOR12112110","since":"1996-07-01"} -->
 
 Zuständigkeit, Verfahren
 § 5c. (1) Die Vorschreibung, Einhebung der Beiträge und Feststellung der Beitragspflicht gemäß § 5b obliegt dem örtlich zuständigen Krankenversicherungsträger nach dem für die Feststellung der Versicherungspflicht und für die Abfuhr der Dienstgeberbeiträge zur Krankenversicherung maßgebenden Verfahren. Im Berufungsverfahren entscheidet der Landeshauptmann endgültig. § 5 Abs. 3 (Einhebungsvergütung) ist anzuwenden.
