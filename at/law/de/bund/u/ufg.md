@@ -53,7 +53,7 @@ language_status: "official"
 - 2. Ansprüche auf Emissionsreduktionseinheiten gemäß § 35ff angekauft werden.
 
 ## § 6
-<!-- {"label":"§ 6","id":"NOR40043854","since":"2003-08-21","amended_by":"BGBl. I Nr. 71/2003"} -->
+<!-- {"label":"§ 6","id":"NOR40058502","since":"2005-01-01","amended_by":"BGBl. I Nr. 136/2004"} -->
 
 **Mittelaufbringung**
 § 6. (1) Die Mittel für Förderungen und Ankäufe von Ansprüchen auf Emissionsreduktionseinheiten werden aufgebracht:
@@ -67,10 +67,11 @@ language_status: "official"
 - 3. für Zwecke der Altlastensanierung (§ 29ff) durch Altlastenbeiträge (§ 12 des Altlastensanierungsgesetzes, BGBl. Nr. 299/1989 in der jeweils geltenden Fassung);
 - 4. für Zwecke des österreichischen JI/CDM-Programms (§ 35ff), einschließlich der Kosten der Registerstelle (§ 47), aus den für diese Zwecke im Rahmen des jeweiligen Bundesfinanzgesetzes verfügbaren Mitteln.
 (2) Der Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft kann für Zwecke der Siedlungswasserwirtschaft (§§ 16 ff) Förderungen zusagen und Aufträge gemäß Abs. 1 erteilen, deren Ausmaß
-- 1. in den Jahren 1993 bis 2000 jeweils einem Barwert von insgesamt höchstens 283,424 Millionen €,
-- 2. im Jahr 2001 einem Barwert von insgesamt höchstens 254,355 Millionen € und in den Jahren 2002 bis 2004 jeweils einem Barwert von insgesamt höchstens 218,019 Millionen €
-entspricht. Bis zu 25 vH des jährlichen Höchstbetrages können im jeweiligen Vorjahr als Vorgriff auf das Folgejahr an Förderungen zugesagt oder an Aufträgen gemäß Abs. 1 erteilt werden.
-(2a) Der Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft kann in den Jahren 1993 bis 2000 zusätzlich zu Abs. 2 im Rahmen von Sondertranchen für Zwecke der Siedlungswasserwirtschaft (§§ 16 ff) zusätzliche Förderungen zusagen und Aufträge gemäß Abs. 1 erteilen, deren Ausmaß insgesamt dem Barwert von höchstens 457,839 Millionen € entspricht. Zugesagte oder durch Auftragerteilungen gebundene, jedoch nicht in Anspruch genommene Mittel können bis Ende 2004 neuerlich zugesagt werden.
+- 1. in den Jahren 1993 bis 2000 jeweils einem Barwert von insgesamt 283,424 Millionen Euro,
+- 2. im Jahr 2001 einem Barwert von insgesamt 254,355 Millionen Euro und
+- 3. in den Jahren 2002 bis 2008 jeweils einem Barwert von insgesamt 218,019 Millionen Euro
+entspricht. Bis zu 25 vH des jährlichen Höchstbetrages können als Vorgriff auf das jeweilige Folgejahr an Förderungen zugesagt oder an Aufträgen gemäß Abs. 1 erteilt werden. Zugesagte oder durch Auftragserteilungen gebundene, jedoch nicht in Anspruch genommene Mittel können bis Ende 2008 neuerlich zugesagt oder vergeben werden.
+(2a) Der Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft kann in den Jahren 1993 bis 2000 zusätzlich zu Abs. 2 im Rahmen von Sondertranchen für Zwecke der Siedlungswasserwirtschaft (§§ 16 ff) zusätzliche Förderungen zusagen und Aufträge gemäß Abs. 1 erteilen, deren Ausmaß insgesamt dem Barwert von höchstens 457,839 Millionen € entspricht. Zugesagte oder durch Auftragserteilungen gebundene, jedoch nicht in Anspruch genommene Mittel können bis Ende 2008 neuerlich zugesagt oder vergeben werden.
 (2b) Der Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft kann auf Grund von Hochwasserschäden im Jahre 2002 in den Jahren 2002 bis 2004 zusätzlich zu Abs. 2 und 2a im Rahmen einer Sondertranche für Zwecke der Siedlungswasserwirtschaft (§§ 16 ff) zusätzliche Förderungen zusagen und Aufträge gemäß Abs. 1 erteilen, deren Ausmaß insgesamt einem Barwert von 50 Millionen Euro entspricht.
 (2c) Der Bundesminister für Umwelt, Jugend und Familie darf in den Jahren 1996 und 1997 für Zwecke der Altlastensanierung (§§ 29 ff) zu Lasten künftiger Einnahmen aus den Altlastenbeiträgen im Rahmen einer Sondertranche Förderungen in einem Ausmaß zusagen, das insgesamt dem Barwert von 1 000 Millionen Schilling entspricht.
 (2d) Der Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft kann ab dem Jahr 2003 für Zwecke des österreichischen JI/CDM-Programms (§ 35ff) für Ankäufe von Ansprüchen auf Reduktionseinheiten Verpflichtungen eingehen. Im Jahr 2003 stehen mindestens 1 Million Euro, im Jahr 2004 12 Millionen Euro, im Jahr 2005 24 Millionen Euro und ab dem Jahr 2006 36 Millionen Euro zur Verfügung. Soweit Verpflichtungen bis zu diesem Ausmaß nicht eingegangen oder diese Mittel nicht in vollem Ausmaß in Anspruch genommen werden, können diese Verpflichtungen in den Folgejahren zusätzlich eingegangen werden bzw. stehen diese Mittel in den Folgejahren zusätzlich zur Verfügung.
@@ -217,12 +218,13 @@ II. Abschnitt:
 - 4. die Berücksichtigung der künftigen Bedarfsentwicklung neben dem bestehenden Ver- und Entsorgungsbedarf.
 
 ## § 17
-<!-- {"label":"§ 17","id":"NOR12136486","since":"1993-04-01"} -->
+<!-- {"label":"§ 17","id":"NOR40058511","since":"2005-01-01","amended_by":"BGBl. I Nr. 136/2004"} -->
 
 **Förderungsgegenstand**
 § 17. (1) Im Rahmen der Siedlungswasserwirtschaft können gefördert werden
 - 1. Maßnahmen zur Versorgung mit Trink- und Nutzwasser einschließlich der künftigen Wasserversorgung;
 - 2. Maßnahmen zum Schutz des ober- und unterirdischen Wassers durch Ableitung und Behandlung von Abwässern und Behandlung der Rückstände aus Abwasserbehandlungsanlagen;
+- 2a. Maßnahmen zur Strukturverbesserung im Bereich der Wasserver- und Abwasserentsorgung, die zu Effizienzsteigerungen führen;
 - 3. Maßnahmen zur Verwertung oder Nutzung der in Anlagen anfallenden und dort benötigten Energie;
 - 4. Maßnahmen zur Erneuerung und Sanierung von
   - a) Wasserversorgungsanlagen, deren Baubeginn vor mehr als 30 Jahren erfolgte;
@@ -447,12 +449,13 @@ einer Liegenschaft, auf der sich eine Altlast befindet;
 (2) Die Kommission berät den Bundesminister für Umwelt, Jugend und Familie auch in Angelegenheiten der Erstellung der Prioritätenklassifizierung sowie der Errichtung, Erweiterung oder Verbesserung von Abfallbehandlungsanlagen.
 
 ## § 35
-<!-- {"label":"§ 35","id":"NOR40043866","since":"2003-08-21","amended_by":"BGBl. I Nr. 71/2003"} -->
+<!-- {"label":"§ 35","id":"NOR40058512","since":"2005-01-01","amended_by":"BGBl. I Nr. 136/2004"} -->
 
 **V. Abschnitt**
 **Österreichisches JI/CDM-Programm**
 **Ziel**
-§ 35. Ziel dieses Programms ist es, mit der Anwendung der im Protokoll von Kyoto zum Rahmenübereinkommen der Vereinten Nationen über Klimaänderungen vorgesehenen projektbezogenen flexiblen Mechanismen “Gemeinsame Umsetzung - Joint Implementation” und “Mechanismus für umweltverträgliche Entwicklung - Clean Development Mechanism” (JI- und CDM-Programm) im Rahmen der nationalen Ziele des Klimaschutzes und im Einklang mit den Zielen der Nachhaltigkeit einen Beitrag zur Erreichung des österreichischen Reduktionsziels von 13% der Emissionen von Treibhausgasen gemäß Anhang II der Entscheidung des Rates der Europäischen Gemeinschaft vom 25. April 2002 über die Ratifikation des Kyoto-Protokolls durch die Gemeinschaft zu leisten. Soweit Projekte in Entwicklungsländern durchgeführt werden, sind die Ziele und Prinzipien der österreichischen Entwicklungspolitik gemäß § 1 des Bundesgesetzes über die Entwicklungszusammenarbeit, BGBl. I Nr. 49/2002, zu berücksichtigen.
+§ 35. Ziel dieses Programms ist es, mit der Anwendung der im Protokoll von Kyoto zum Rahmenübereinkommen der Vereinten Nationen über Klimaänderungen vorgesehenen flexiblen Mechanismen, insbesondere der projektbezogenen Mechanismen „Gemeinsame Umsetzung –
+Joint Implementation“ und „Mechanismus für umweltverträgliche Entwicklung – Clean Development Mechanism“ (JI- und CDMProgramm) im Rahmen der nationalen Ziele des Klimaschutzes und im Einklang mit den Zielen der Nachhaltigkeit einen Beitrag zur Erreichung des österreichischen Reduktionsziels von 13 % der Emissionen von Treibhausgasen gemäß Anhang II der Entscheidung über die Genehmigung des Protokolls von Kyoto zum Rahmenübereinkommen der Vereinten Nationen über Klimaänderungen im Namen der Europäischen Gemeinschaft sowie die gemeinsame Erfüllung der daraus erwachsenden Verpflichtungen (2002/358/EG), ABl. Nr. L 130 vom 15.05.2001 S 1, zu leisten. Hievon ausgenommen sind solche Transaktionen gemäß Art. 17 des Protokolls von Kyoto, welche nicht projektunterstützt sind. Soweit Projekte in Entwicklungsländern durchgeführt werden, sind die Ziele und Prinzipien der österreichischen Entwicklungspolitik gemäß § 1 des Bundesgesetzes über die Entwicklungszusammenarbeit, BGBl. I Nr. 49/2002, zu berücksichtigen.
 
 ## § 36
 <!-- {"label":"§ 36","id":"NOR40043867","since":"2003-08-21","amended_by":"BGBl. I Nr. 71/2003"} -->
@@ -479,19 +482,20 @@ einer Liegenschaft, auf der sich eine Altlast befindet;
 § 38. Die Anerkennung eines Projekts als JI- oder CDM-Projekt erfolgt durch den Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft. Sie setzt jedenfalls voraus, dass das Projekt die in den relevanten völkerrechtlich verbindlichen Übereinkünften und in den Richtlinien gemäß § 43 festgelegten Kriterien erfüllt.
 
 ## § 39
-<!-- {"label":"§ 39","id":"NOR40043870","since":"2003-08-21","amended_by":"BGBl. I Nr. 71/2003"} -->
+<!-- {"label":"§ 39","id":"NOR40058513","since":"2005-01-01","amended_by":"BGBl. I Nr. 136/2004"} -->
 
-**Voraussetzungen für den Ankauf von Ansprüchen auf**
-**Emissionsreduktionseinheiten**
-§ 39. (1) Die Zustimmung des Bundesministers für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft zum Ankauf von Ansprüchen auf Emissionsreduktionseinheiten aus einem Projekt gemäß § 37 Abs. 1 setzt zusätzlich zu den in § 38 genannten Erfordernissen voraus, dass
-- 1. das Gastland dem Projekt und im Fall von JI dem Transfer von Emissionsreduktionseinheiten verbindlich zustimmt;
-- 2. die Reduktionseinheiten für Österreich anrechenbar sind;
-- 3. die Maßnahme den Anforderungen der Richtlinien (§ 43) entspricht;
-- 4. die Finanzierung der Maßnahme unter Berücksichtigung des Ankaufs der Ansprüche auf Emissionsreduktionseinheiten sichergestellt ist;
-- 5. die Ziele und Prinzipien der österreichischen Entwicklungspolitik berücksichtigt werden, sofern das Projekt in einem Entwicklungsland durchgeführt wird.
+**Voraussetzungen für den Ankauf von Ansprüchen auf Emissionsreduktionseinheiten**
+§ 39. (1) Die Zustimmung des Bundesministers für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft zum Ankauf von Ansprüchen auf Emissionsreduktionseinheiten aus einem Projekt gemäß § 37 Abs. 1 setzt voraus, dass
+- 1. das Projekt die in den Richtlinien gemäß § 43 festgelegten Kriterien erfüllt;
+- 2. im Fall von JI- oder CDM-Projekten die in den relevanten völkerrechtlich verbindlichen Übereinkünften festgelegten Kriterien erfüllt sind;
+- 3. das Gastland dem Projekt und im Fall eines Projekts in einer Vertragspartei der Anlage 1 des Klimarahmenübereinkommens dem Transfer von Emissionsreduktionseinheiten verbindlich zustimmt;
+- 4. die Emissionsreduktionseinheiten für Österreich anrechenbar sind;
+- 5. die Finanzierung der Maßnahme unter Berücksichtigung des Ankaufs der Ansprüche auf Emissionsreduktionseinheiten sichergestellt ist und
+- 6. die Ziele und Prinzipien der österreichischen Entwicklungspolitik berücksichtigt werden, sofern das Projekt in einem Entwicklungsland durchgeführt wird.
 (2) Nähere Bestimmungen insbesondere betreffend die Projektkriterien und die bevorzugten Projekttypen sind in den Richtlinien gemäß § 43 zu regeln.
-(3) Der Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft kann mit Mitteln des Programms Beteiligungen an Fonds (wie zB Kohlenstofffonds, Kohlenstofffazilitäten bei internationalen Finanzierungsinstitutionen wie EBRD, Weltbank ua.) zum Ankauf von Emissionsreduktionen aus JI- und CDM-Projekten eingehen. Die näheren Bedingungen für die Beteiligung an derartigen Fonds sind in den Richtlinien gemäß § 43 zu regeln.
-(4) Die Zustimmung des Bundesministers für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft zum Ankauf von Ansprüchen auf Reduktionseinheiten aus einem Projekt gemäß § 37 Abs. 1 bedeutet gleichzeitig die Anerkennung des Projekts als JIoder CDM-Projekt durch die Republik Österreich.
+(3) Der Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft kann mit Mitteln des Programms Beteiligungen an Fonds (wie zB Kohlenstofffonds, Kohlenstofffazilitäten bei internationalen Finanzierungsinstitutionen wie EBRD, Weltbank ua.) zum Ankauf von Emissionsreduktionen aus Projekten gemäß § 37 Abs. 1 eingehen. Die näheren Bedingungen für die Beteiligung an derartigen Fonds sind in den Richtlinien gemäß § 43 zu regeln.
+(4) Die Zustimmung des Bundesministers für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft zum Ankauf von Ansprüchen auf Reduktionseinheiten aus einem Projekt gemäß § 37 Abs. 1 bedeutet gleichzeitig die Anerkennung des Projekts als JIoder CDM-Projekt durch die Republik Österreich, sofern diese Anerkennung vom Anbieter beantragt wurde.
+(5) Wird ein Projekt gemäß § 37 Abs. 1 von zwei Vertragsparteien der Anlage 1 des Klimarahmenübereinkommens als JI-Projekt anerkannt oder vom Exekutivrat des CDM als CDM-Projekt registriert, kann der Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft Emissionsreduktionseinheiten aus einem solchen Projekt ankaufen, sofern das Projekt nicht den Kriterien der Richtlinien gemäß § 43 widerspricht oder einem Projekttyp angehört, der gemäß den Richtlinien ausgeschlossen ist.
 
 ## § 40
 <!-- {"label":"§ 40","id":"NOR40043871","since":"2003-08-21","amended_by":"BGBl. I Nr. 71/2003"} -->
@@ -504,15 +508,15 @@ einer Liegenschaft, auf der sich eine Altlast befindet;
 § 41. Ein Rechtsanspruch des Anbieters auf den Ankauf von Ansprüchen auf Emissionsreduktionseinheiten aus Mitteln des JI/CDM-Programms besteht nicht.
 
 ## § 42
-<!-- {"label":"§ 42","id":"NOR40043873","since":"2003-08-21","amended_by":"BGBl. I Nr. 71/2003"} -->
+<!-- {"label":"§ 42","id":"NOR40058514","since":"2005-01-01","amended_by":"BGBl. I Nr. 136/2004"} -->
 
 **Verfahren**
-§ 42. (1) Anbote für den Verkauf von Ansprüchen auf Emissionsreduktionseinheiten können von jeder natürlichen oder juristischen Person, die Projekte gemäß § 37 Abs. 1 durchführt oder an solchen Projekten beteiligt ist, unter Anschluss der erforderlichen Unterlagen bei der Abwicklungsstelle vorgelegt werden.
+§ 42. (1) Anbote für den Verkauf von Ansprüchen auf Emissionsreduktionseinheiten können von jeder natürlichen oder juristischen Person, die Projekte gemäß § 37 Abs. 1 durchführt oder die glaubhaft machen kann, dass sie berechtigt ist, über die Emissionsreduktionseinheiten zu verfügen, unter Anschluss der erforderlichen Unterlagen bei der Abwicklungsstelle vorgelegt werden.
 (2) Die Bestimmungen des § 12 Abs. 2 bis 8 sind unbeschadet des Abs. 3 sinngemäß anzuwenden.
 (3) Soweit der Anbieter für das Projekt gleichzeitig ein Ansuchen auf eine staatliche Garantie bei der Austria Wirtschaftsservice GmbH oder im Wege der Oesterreichischen Kontrollbank AG stellt, können die Unterlagen auch bei diesen Stellen eingereicht werden. In diesen Fällen übermittelt die Einreichstelle die Anbote gemäß diesem Programm an die Abwicklungsstelle. Diese bezieht die Prüfergebnisse der Einreichstellen hinsichtlich jener Aspekte des Anbots, die im Rahmen der Bearbeitung des Garantieansuchens von der Einreichstelle geprüft werden, in die Bewertung des Anbots ein.
 
 ## § 43
-<!-- {"label":"§ 43","id":"NOR40058538","since":"2003-08-21","amended_by":"BGBl. I Nr. 136/2004"} -->
+<!-- {"label":"§ 43","id":"NOR40058515","since":"2005-01-01","amended_by":"BGBl. I Nr. 136/2004"} -->
 
 **Richtlinien**
 § 43. (1) Der Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft hat Richtlinien zu erlassen über die Anerkennung von Projekten als JI oder CDM-Projekte und über den Ankauf von Emissionsreduktionseinheiten aus solchen Projekten. Die Richtlinien haben insbesondere Bestimmungen zu enthalten über
@@ -595,7 +599,7 @@ einer Liegenschaft, auf der sich eine Altlast befindet;
 § 50. Sofern zur Abwicklung der Aufgaben nach diesem Bundesgesetz Personen, die zum Zeitpunkt des Inkrafttretens dieses Gesetzes dem Personalstand des Bundesministers für Umwelt, Jugend und Familie - Zentralleitung (Umwelt- und Wasserwirtschaftsfonds) angehörten, in einer gemäß § 11 betrauten Abwicklungsstelle tätig werden sollen, kann der Bundesminister für Umwelt, Jugend und Familie auf Wunsch der betroffenen Personen diese für die Dauer von maximal drei Jahren karenzieren.
 
 ## § 51
-<!-- {"label":"§ 51","id":"NOR40043882","since":"2003-08-21","amended_by":"BGBl. I Nr. 71/2003"} -->
+<!-- {"label":"§ 51","id":"NOR40058517","since":"2005-01-01","amended_by":"BGBl. I Nr. 136/2004"} -->
 
 VII. Abschnitt:
 **Übergangsbestimmungen**
@@ -612,7 +616,10 @@ VII. Abschnitt:
 (5c) Nach Abschluß der vorbereitenden wirtschaftlichen Analysen ist der Fonds im Einvernehmen mit dem Bundesminister für Finanzen ermächtigt, aushaftende Darlehensforderungen gemäß WBFG zu verkaufen. Durch den Verkauf bleibt die Befreiung von den Rechtsgebühren gemäß § 8 Abs. 2 UWFG unberührt.
 (5d) Soweit die Forderungen gemäß Abs. 5c nicht verkauft werden, kann der Fonds Darlehensschuldnern aushaftender Forderungen, soweit diese die noch nicht fällige Darlehensschuld durch Leistung eines einmaligen Tilgungsbetrages vorzeitig zurückzahlen, einen Nachlaß gewähren. Dabei ist der Barwert nach finanzmathematischen Methoden zu berechnen. Der Fonds hat die Vorgangsweise hinsichtlich der Tilgungen im Einvernehmen mit dem Bundesminister für Finanzen festzusetzen. Das Ansuchen auf vorzeitige Rückzahlung ist bei der Geschäftsführung des Fonds einzubringen.
 (5e) Die Erlöse aus den Darlehensverkäufen gemäß Abs. 5c und 5d sind im Fonds zu belassen, sofern die Erlöse nicht zur unmittelbaren Abdeckung von fälligen Verbindlichkeiten des Fonds erforderlich sind.
-(5f) Der Fonds hat dem Bund aus seinem Reinvermögen in den Jahren 2003 und 2004 jeweils Mittel im Ausmaß von 50,871 Millionen Euro zu überweisen, die den Mitteln gemäß § 6 Abs. 1 Z 1 zuzuschlagen sind.
+(5f) Der Fonds hat dem Bund aus seinem Reinvermögen
+- 1. in den Jahren 2003 bis 2004 jeweils Mittel im Ausmaß von 50,871 Millionen Euro und
+- 2. in den Jahren 2005 und 2006 jeweils Mittel im Ausmaß von 100 Millionen Euro
+zu überweisen, die den Mitteln gemäß § 6 Abs. 1 Z 1 zuzuschlagen sind.
 (6) Der Personal- und Sachaufwand des Fonds im Abwicklungszeitraum ist, sofern seine Einnahmen nicht ausreichen, vom Bund zu ersetzen. Bezüglich dieser Mittel ist die Bestimmung gemäß § 3 Abs. 1 UWFG in bezug auf § 2 Abs. 1 Z 6 und 7 UWFG nicht anzuwenden.
 (7) Alle Rechte und Pflichten des Fonds, die auf Grund des Umweltfondsgesetzes, BGBl. Nr. 567/1983 in der Fassung BGBl. Nr. 325/1990, des § 12a WBFG und der §§ 10 bis 12 des Umwelt- und Wasserwirtschaftsfondsgesetzes, BGBl. Nr. 79/1987 in der Fassung BGBl. Nr. 237/1991 (UWFG), entstanden sind, gehen mit Inkrafttreten dieses Bundesgesetzes auf den Bund über. Die Wahrnehmung dieser Aufgaben ist in dem Vertrag gemäß § 11 entsprechend zu regeln.
 (7a) Die vom Fonds rückgestellten Mittel für zugesagte Zuschüsse für den Zweck der betrieblichen Umweltförderung sind dem Bund zu überweisen.
@@ -622,10 +629,11 @@ VII. Abschnitt:
 (11) Für Anträge gemäß § 12 WBFG, die vor dem 31. Dezember 1992 beim Fonds eingelangt sind, ist in den Richtlinien gemäß § 13 dieses Bundesgesetzes ein vereinfachtes Verfahren vorzusehen. Die Höhe der Förderung ist dafür zunächst in dem voraussichtlich zu erwartenden Ausmaß abzuschätzen, sie hat jedoch mindestens 20% der förderbaren Investitionskosten zu betragen. Stellt sich bei der endgültigen Festlegung heraus, daß die vorläufig geschätzte Förderungshöhe über oder unter der endgültigen Förderungshöhe liegt, so sind die Annuitätenzuschüsse entsprechend anzupassen und bereits ausbezahlte zu hohe Förderungsbeträge zurückzubezahlen. Werden die auf Grund dieser Richtlinie erforderlichen Unterlagen nicht bis zum 31. Dezember 1995 vorgelegt, so ist nach Setzung einer angemessenen Nachfrist das Förderungsausmaß in diesen Fällen endgültig auf 20% der förderbaren Investitionskosten festzulegen.
 
 ## § 52
-<!-- {"label":"§ 52","id":"NOR40043883","since":"2003-08-21","amended_by":"BGBl. I Nr. 71/2003"} -->
+<!-- {"label":"§ 52","id":"NOR40058518","since":"2005-01-01","amended_by":"BGBl. I Nr. 136/2004"} -->
 
-**Geschlechtsneutrale Funktionsbezeichnungen**
-§ 52. Die in diesem Bundesgesetz verwendeten Funktionsbezeichnungen sind geschlechtsneutral zu verstehen.
+**Verweisungen, geschlechtsneutrale Bezeichnungen**
+§ 52. (1) Soweit in diesem Bundesgesetz auf Bestimmungen anderer Bundesgesetze verwiesen wird, ist dies als Verweisung auf die jeweils geltende Fassung zu verstehen.
+(2) Die in diesem Bundesgesetz verwendeten Funktionsbezeichnungen sind geschlechtsneutral zu verstehen.
 
 ## § 53
 <!-- {"label":"§ 53","id":"NOR40058519","since":"2004-12-11","amended_by":"BGBl. I Nr. 136/2004"} -->
