@@ -29,7 +29,7 @@ Begriffsbestimmungen, Inhalt und Umfang der Berechtigungen
 (4) Die Berechtigung zur Personenbeförderung gemäß Abs. 3 (Konzession, Genehmigung) umfaßt auch die Verpflichtung zur unentgeltlichen Beförderung des Handgepäcks und zur Beförderung des Reisegepäcks der Fahrgäste und der Gegenstände des täglichen Bedarfs, letztere jedoch nur, soweit sie mit den für die Personenbeförderung eingesetzten Kraftfahrzeugen vorgenommen werden kann. Ausgenommen von der Verpflichtung zur Beförderung von Gegenständen des täglichen Bedarfs ist der Kraftfahrlinienverkehr innerhalb von Gemeinden mit mehr als 5 000 Einwohnern.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR40000899","since":"2000-01-01"} -->
+<!-- {"label":"§ 2","id":"NOR40030071","since":"2002-05-01","amended_by":"BGBl. I Nr. 77/2002"} -->
 
 Antragspflicht für Konzessionen und Genehmigungen, Inhalt des
 Konzessionsantrages
@@ -47,15 +47,15 @@ Konzessionsantrages
 - 10. die Angabe, ob die Kraftfahrlinie während des ganzen Jahres oder nur während eines Teiles desselben betrieben werden soll (jährliche Betriebsdauer);
 - 11. einen Fahrplanentwurf und ein Verzeichnis der vorgesehenen Haltestellen;
 - 12. die Art und erforderlichenfalls die Höhe der Beförderungspreise (Beförderungspreise eines bestimmten Verkehrsverbundes, Regelbeförderungspreise oder Besondere Beförderungspreise);
-- 13. die Beförderungsbedingungen, sofern sie von den vom Bundesministerium für Wissenschaft und Verkehr genehmigten Allgemeinen Beförderungsbedingungen für Kraftfahrlinien abweichen (Besondere Beförderungsbedingungen);
+- 13. die Beförderungsbedingungen, sofern sie von den Allgemeinen Beförderungsbedingungen für den Kraftfahrlinienverkehr abweichen (Besondere Beförderungsbedingungen);
 - 14. Angaben über Bauart, Ausstattung und Beschaffenheit (insbesondere Abmessungen, höchstes zulässiges Gesamtgewicht, Anzahl der Achsen und Achsabstände) der Fahrzeuge, die verwendet werden sollen.
 (3) Wenn der Konzessionswerber bereits eine Kraftfahrlinie betreibt, kann die Aufsichtsbehörde vom Nachweis der Erfordernisse des Abs. 2 Z 2, 4 und 5 Abstand nehmen. Die Zuverlässigkeit des Konzessionswerbers ist in jedem Fall zu prüfen. Der Bund, die Länder und die Gemeinden sind vom Nachweis des rechtlichen Bestandes befreit.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR40000900","since":"2000-01-01"} -->
+<!-- {"label":"§ 3","id":"NOR40030073","since":"2002-05-01","amended_by":"BGBl. I Nr. 77/2002"} -->
 
 Aufsichtsbehörden
-§ 3. (1) Zur Erteilung der in § 1 vorgesehenen Konzession ist der Landeshauptmann, hinsichtlich grenzüberschreitender Kraftfahrlinien und Kraftfahrlinien, die sich über zwei oder mehrere Bundesländer erstrecken, der Bundesminister für Wissenschaft und Verkehr zuständig.
+§ 3. (1) Zur Erteilung der in § 1 vorgesehenen Konzession ist der Landeshauptmann, hinsichtlich grenzüberschreitender Kraftfahrlinien und Kraftfahrlinien, die sich über zwei oder mehrere Bundesländer erstrecken, der Bundesminister für Verkehr, Innovation und Technologie zuständig.
 (2) In jedem Fall ist der Landeshauptmann für die Feststellung, ob die Straßen, über die eine Kraftfahrlinie geführt werden soll, sich aus Gründen der Verkehrssicherheit oder wegen ihres Bauzustandes für diesen Verkehr eignen (§ 7 Abs. 1 Z 4 lit. a) und zur Erteilung der Genehmigung zur Festsetzung, Verlegung und Auflassung der Haltestellen zuständig.
 
 ## § 4
@@ -70,21 +70,21 @@ Aufsichtsbehörden
 - 3. der wechselseitige Entfall nationaler Gebühren und Abgaben für die Erteilung von Konzessionen und mit diesen in Zusammenhang stehenden Bewilligungen.
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR40000902","since":"2000-01-01"} -->
+<!-- {"label":"§ 5","id":"NOR40030076","since":"2002-05-01","amended_by":"BGBl. I Nr. 77/2002"} -->
 
 Abschnitt II
 Bestimmungen über Berechtigungen
 Verfahrensvorschriften für die Erteilung einer Berechtigung
 § 5. (1) Vor der Entscheidung über die Erteilung einer Berechtigung (Konzession oder Genehmigung) sind bei sonstiger Nichtigkeit (§ 68 Abs. 4 Z 4 Allgemeines Verwaltungsverfahrensgesetz 1991 - AVG, BGBl. Nr. 51) zu hören:
 - 1. jene Unternehmen des öffentlichen Eisenbahnverkehrs und jene Kraftfahrlinienunternehmen, in deren Verkehrsbereich (§ 14) die beantragte Kraftfahrlinie ganz oder teilweise fällt,
-- 2. die Landeshauptmänner, wenn der Bundesminister für Wissenschaft und Verkehr zur Erteilung der Berechtigung zuständig ist (§ 3) und es sich nicht um eine grenzüberschreitende Kraftfahrlinie handelt, für die im betreffenden Bundesland keine Haltestelle vorgesehen ist,
+- 2. die Landeshauptmänner, wenn der Bundesminister für Verkehr, Innovation und Technologie zur Erteilung der Berechtigung zuständig ist (§ 3) und es sich nicht um eine grenzüberschreitende Kraftfahrlinie handelt, für die im betreffenden Bundesland keine Haltestelle vorgesehen ist,
 - 3. die Gemeinden, in deren Gebiet einer der beiden Endpunkte der beantragten Kraftfahrlinie liegt,
 - 4. die Gemeinden, über deren Gebiet die Linie geführt wird, sofern es sich nicht um eine grenzüberschreitende Kraftfahrlinie handelt, für die auf dem Gemeindegebiet keine Haltestelle vorgesehen ist,
 - 5. die Wirtschaftskammern,
 - 6. die Landwirtschaftskammern,
 - 7. die Kammern für Arbeiter und Angestellte,
 - 8. die Landarbeiterkammern und
-- 9. die Verkehrsverbundorganisationsgesellschaften (§ 17 ÖPNRVG 1999, BGBl. I Nr. 204/1999), in deren Verbundraum die beantragte Kraftfahrlinie ganz oder teilweise fällt, sofern es sich nicht um eine grenzüberschreitende Kraftfahrlinie handelt, für die im Verbundraum keine Haltestelle vorgesehen ist.
+- 9. die Verkehrsverbundorganisationsgesellschaften (§ 17 ÖPNRV-G 1999, BGBl. I Nr. 204/1999), in deren Verbundraum die beantragte Kraftfahrlinie ganz oder teilweise fällt, sofern es sich nicht um eine grenzüberschreitende Kraftfahrlinie handelt, für die im Verbundraum keine Haltestelle vorgesehen ist.
 (2) Von den in Abs. 1 Z 2 und 5 bis 8 genannten Stellen sind jene zu hören, die nach der Linienführung örtlich in Betracht kommen. Bei grenzüberschreitenden Kraftfahrlinien und bei Kraftfahrlinien, die sich über zwei oder mehrere Bundesländer erstrecken, sind die für das gesamte Bundesgebiet zuständigen Bundesorganisationen der unter Abs. 1 Z 5 bis 8 genannten Kammern zu hören.
 (3) Das Recht auf Anhörung gemäß Abs. 1 Z 3 und 4 wird von den Gemeinden im eigenen Wirkungsbereich wahrgenommen.
 (4) Den in Abs. 1 genannten Stellen ist im Konzessionsverfahren eine Frist von mindestens 30 und höchstens 60 Tagen, im Genehmigungsverfahren eine nicht erstreckbare Frist von 30 Tagen zur Abgabe ihrer Äußerung einzuräumen.
@@ -97,10 +97,9 @@ Weitere Verfahrensvorschriften
 (2) Sofern sich ein Antrag auf Änderung einer Konzession oder Genehmigung nur auf eine bloß in einer einzigen Gemeinde gelegenen Strecke bezieht, ist im Verfahren nach § 5 Abs. 1 Z 3 und 4 nur die betroffene Gemeinde zu hören.
 
 ## § 7
-<!-- {"label":"§ 7","id":"NOR40000904","since":"2000-01-01"} -->
+<!-- {"label":"§ 7","id":"NOR40030077","since":"2002-05-01","amended_by":"BGBl. I Nr. 77/2002"} -->
 
-Voraussetzungen und Ausschließungsgründe für die Erteilung von
-Berechtigungen
+**Voraussetzungen und Ausschließungsgründe für die Erteilung von Berechtigungen**
 § 7. (1) Die Konzession ist zu erteilen, wenn:
 - 1. der Konzessionswerber oder erforderlichenfalls der nach § 10 Abs. 5 vorgesehene Betriebsleiter zuverlässig und fachlich geeignet ist und der Konzessionswerber überdies die entsprechende finanzielle Leistungsfähigkeit besitzt,
 - 2. der Konzessionswerber als natürliche Person die österreichische Staatsbürgerschaft besitzt und das Unternehmen (§ 1 Abs. 2 Z 2) seinen Sitz im Inland hat. Staatsangehörige anderer Mitgliedstaaten der Europäischen Union oder einer sonstigen Vertragspartei des Abkommens über den Europäischen Wirtschaftsraum und Unternehmen aus solchen Staaten, die auch einen Sitz oder eine ständige geschäftliche Niederlassung im Inland haben, sind österreichischen Konzessionswerbern gleichgestellt;
@@ -109,7 +108,7 @@ Berechtigungen
   - a) die Kraftfahrlinie auf Straßen geführt werden soll, die sich aus Gründen der Verkehrssicherheit oder wegen ihres Bauzustandes für diesen Verkehr nicht eignen, oder
   - b) der beantragte Kraftfahrlinienverkehr die Erfüllung der Verkehrsaufgaben durch die Verkehrsunternehmen, in deren Verkehrsbereich (§ 14 Abs. 1 bis 3) die beantragte Linie ganz oder teilweise fällt, zu gefährden geeignet ist, oder
   - c) der beantragte Kraftfahrlinienverkehr einer dem öffentlichen Bedürfnis mehr entsprechenden Ausgestaltung des Verkehrs durch die Verkehrsunternehmen, in deren Verkehrsbereich (§ 14 Abs. 4) die beantragte Linie ganz oder teilweise fällt, vorgriffe, und eines von diesen die notwendige Verbesserung der Verkehrsbedienung innerhalb einer von der Aufsichtsbehörde festzusetzenden angemessenen Frist von höchstens sechs Monaten vornimmt.
-(2) Für den Fall der Erteilung einer Genehmigung nach § 4 Abs. 1 haben die Voraussetzungen des Abs. 1 Z 1 und 2 vorzuliegen und darf der Ausschließungsgrund des Abs. 1 Z 4 lit. a nicht gegeben sein.
+(2) Für den Fall der Erteilung einer Genehmigung nach § 1 Abs. 3 haben die Voraussetzungen des Abs. 1 Z 1 und 2 vorzuliegen, und darf der Ausschließungsgrund des Abs. 1 Z 4 lit. a nicht gegeben sein.
 
 ## § 8
 <!-- {"label":"§ 8","id":"NOR40000905","since":"2000-01-01"} -->
@@ -167,13 +166,13 @@ Prüfungskommissionen, Betriebsleiter
 § 12. Die Aufsichtsbehörde kann von den Erfordernissen des § 7 Abs. 1 Z 2 erster Satz aus Gründen des öffentlichen Interesses befreien. Staatsangehörige einer Nichtvertragspartei des Europäischen Wirtschaftsraumes sind gegen Nachweis der formellen Reziprozität seitens der zuständigen Behörden ihres Heimatstaates in bezug auf die Einrichtung und den Betrieb eines Kraftfahrlinienunternehmens Inländern gleichgestellt.
 
 ## § 13
-<!-- {"label":"§ 13","id":"NOR40000910","since":"2000-01-01"} -->
+<!-- {"label":"§ 13","id":"NOR40030078","since":"2002-05-01","amended_by":"BGBl. I Nr. 77/2002"} -->
 
 Straßeneignung
 § 13. (1) Die Straßeneignung von Bundesautobahnen, Bundesschnellstraßen und Bundesstraßen B (§ 2 Abs. 1 BStG 1971, BGBl. Nr. 286) für den Kraftfahrlinienbetrieb wird unter Berücksichtigung etwaiger Einschränkungen durch die StVO 1960, BGBl. Nr. 159, und durch das KFG 1967, BGBl. Nr. 267, angenommen. Die Feststellung, ob sich andere Straßen aus Gründen der Verkehrssicherheit oder wegen ihres Bauzustandes für die Befahrung durch eine Kraftfahrlinie eignen (§ 7 Abs. 1 Z 4 lit. a), ist vom Landeshauptmann unter Einhaltung der Fristen des § 5 Abs. 4 zu treffen.
 (2) Die Straßeneignung hat während der gesamten Berechtigungsdauer vorzuliegen. Der Landeshauptmann kann jederzeit von Amts wegen prüfen, ob sich eine von einer Kraftfahrlinie befahrene Straße auch weiterhin aus Gründen der Verkehrssicherheit oder wegen ihres Bauzustandes für die Befahrung durch die Kraftfahrlinie eignet.
-(3) Hat der Berechtigungsinhaber insbesondere nach Straßenrückbauten oder Straßenumbauten Zweifel, ob die Straßeneignung weiterhin vorliegt, so hat er hievon den Landeshauptmann sowie, wenn der Bundesminister für Wissenschaft und Verkehr seine Aufsichtsbehörde ist, auch diesen zu verständigen. Der Landeshauptmann hat unverzüglich zu prüfen, ob die Straßeneignung weiter vorliegt.
-(4) Stellt der Landeshauptmann anläßlich der Prüfung nach Abs. 2 oder 3 fest, daß sich die Straße für die Befahrung durch eine Kraftfahrlinie nicht mehr eignet, so hat er dies bescheidmäßig festzustellen und die Einstellung des Betriebes aller diese Straße benützenden Kraftfahrlinien auf der gesamten Strecke oder für ein Teilstück zu verfügen. Dieser Bescheid ist auch dem Bundesminister für Wissenschaft und Verkehr, wenn er Aufsichtsbehörde ist, dem Straßenerhalter und der Straßenaufsichtsbehörde zuzustellen.
+(3) Hat der Berechtigungsinhaber insbesondere nach Straßenrückbauten oder Straßenumbauten Zweifel, ob die Straßeneignung weiterhin vorliegt, so hat er hievon den Landeshauptmann sowie, wenn der Bundesminister für Verkehr, Innovation und Technologie seine Aufsichtsbehörde ist, auch diesen zu verständigen. Der Landeshauptmann hat unverzüglich zu prüfen, ob die Straßeneignung weiter vorliegt.
+(4) Stellt der Landeshauptmann anläßlich der Prüfung nach Abs. 2 oder 3 fest, daß sich die Straße für die Befahrung durch eine Kraftfahrlinie nicht mehr eignet, so hat er dies bescheidmäßig festzustellen und die Einstellung des Betriebes aller diese Straße benützenden Kraftfahrlinien auf der gesamten Strecke oder für ein Teilstück zu verfügen. Dieser Bescheid ist auch dem Bundesminister für Verkehr, Innovation und Technologie, wenn er Aufsichtsbehörde ist, dem Straßenerhalter und der Straßenaufsichtsbehörde zuzustellen.
 
 ## § 14
 <!-- {"label":"§ 14","id":"NOR40000911","since":"2000-01-01"} -->
@@ -240,7 +239,7 @@ Die derart sistierten Auflagen leben wieder auf:
 (3) Ist eine Konzession anders als durch Ablauf der Konzessionsdauer ungültig geworden, sind alle Gleichschriften der Konzessionsurkunde unverzüglich einzuziehen. Ist dies nicht möglich, sind sie auf Kosten des Unternehmens für ungültig zu erklären.
 
 ## § 20
-<!-- {"label":"§ 20","id":"NOR40000917","since":"2000-01-01"} -->
+<!-- {"label":"§ 20","id":"NOR40030080","since":"2002-05-01","amended_by":"BGBl. I Nr. 77/2002"} -->
 
 Pflichten des Berechtigungsinhabers
 § 20. Die Berechtigung verpflichtet deren Inhaber:
@@ -249,7 +248,7 @@ Pflichten des Berechtigungsinhabers
 - 3. die Beförderungspreise und die Beförderungsbedingungen in gleicher Weise gegenüber allen Benützern seiner Kraftfahrlinie zur Anwendung zu bringen; vom Berechtigungsinhaber gewährte Begünstigungen, die nicht unter den gleichen Bedingungen jedermann zugute kommen, sind unzulässig [Anwendungszwang von Beförderungspreisen (Tarifpflicht) und -bedingungen];
 - 4. die Besonderen Beförderungspreise und die Besonderen Beförderungsbedingungen einschließlich allfälliger vom Berechtigungsinhaber gewährten Begünstigungen nach Z 3 zeitgerecht der Aufsichtsbehörde zur Genehmigung vorzulegen (Genehmigungspflicht für Besondere Beförderungspreise und -bedingungen);
 - 5. zur Einhaltung der Vorschriften der §§ 33 bis 35 über Haltestellen (Haltestellenpflicht);
-- 6. die Fahrpläne, sofern in den Linienfahrzeugen keine Abfertigungsgeräte zum Einsatz gelangen auch eine Aufstellung der Fahrpreise (Tarifdreieck), sowie die Beförderungsbedingungen in den Linienfahrzeugen mitzuführen und den Fahrgästen auf Verlangen vorzulegen. Außer bei Verwendung einer Haltestellenanzeige im Linienfahrzeug hat dieser Fahrplan sämtliche Haltestellen der Kraftfahrlinie anzuführen. An den Haltestellen sind gut lesbare Fahrpläne oder Auszüge aus diesen (Durchfahrtszeiten) unter Angabe der die Kraftfahrlinien betreibenden Unternehmen anzuschlagen und zu erhalten. Die Beförderungspreise und die Fahrpläne sind im Österreichischen Kraftfahrlinienkursbuch auf Kosten des Berechtigungsinhabers amtlich zu veröffentlichen. In den Linienfahrzeugen ist die Betriebsführung sowie die Durchführung von Auftragsfahrten in der in § 22 Abs. 4 angeführten Weise kenntlich zu machen (Publizitätspflichten). Die Fahrplandaten sind überdies an die Verkehrsverbundorganisationsgesellschaften (§ 17 ÖPNRVG 1999) für eine Veröffentlichung in einem Verbundkursbuch sowie für die Veröffentlichung über elektronische Medien zur Verfügung zu stellen. Bei Veröffentlichung in einem Verbundkursbuch, das zumindest alle Kraftfahrlinien des betreffenden Bundeslandes erfaßt, kann die amtliche Veröffentlichung der Fahrpläne im Österreichischen Kraftfahrlinienkursbuch unterbleiben;
+- 6. die Fahrpläne, sofern in den Linienfahrzeugen keine Abfertigungsgeräte zum Einsatz gelangen auch eine Aufstellung der Fahrpreise (Tarifdreieck), sowie die Beförderungsbedingungen in den Linienfahrzeugen mitzuführen und den Fahrgästen auf Verlangen vorzulegen. Außer bei Verwendung einer Haltestellenanzeige im Linienfahrzeug hat dieser Fahrplan sämtliche Haltestellen der Kraftfahrlinie anzuführen. An den Haltestellen sind gut lesbare Fahrpläne oder Auszüge aus diesen (Durchfahrtszeiten) unter Angabe der die Kraftfahrlinien betreibenden Unternehmen anzuschlagen und zu erhalten. Die Beförderungspreise und die Fahrpläne sind im Österreichischen Kraftfahrlinienkursbuch auf Kosten des Berechtigungsinhabers amtlich zu veröffentlichen. In den Linienfahrzeugen ist die Betriebsführung sowie die Durchführung von Auftragsfahrten in der in § 22 Abs. 4 angeführten Weise kenntlich zu machen (Publizitätspflichten). Die Fahrplandaten sind überdies an die Verkehrsverbundorganisationsgesellschaften (§ 17 ÖPNRV-G 1999) für eine Veröffentlichung in einem Verbundkursbuch sowie für die Veröffentlichung über elektronische Medien zur Verfügung zu stellen. Bei Veröffentlichung in einem Verbundkursbuch, das zumindest alle Kraftfahrlinien des betreffenden Bundeslandes erfaßt, kann die amtliche Veröffentlichung der Fahrpläne im Österreichischen Kraftfahrlinienkursbuch unterbleiben;
 - 7. jedem Fahrgast einen Fahrausweis auszufolgen, aus dem der Abfahrts- und Zielort oder die Gültigkeitszonen und der Fahrpreis und bei Zeitkarten überdies die Gültigkeitsdauer hervorgehen. Für entgeltlich befördertes Gepäck ist ein Gepäckschein auszugeben (Fahrscheinpflicht);
 - 8. zur Einhaltung der Vorschriften der §§ 13 Abs. 3, 22 Abs. 2 und 3, 31 Abs. 5, 35 Abs. 1 und 5 sowie 42 Abs. 1 und 3 (Anzeige- und Meldepflichten);
 - 9. zur Einhaltung der Vorschriften des § 45 Abs. 2 hinsichtlich der Organe der Aufsicht (Duldungspflichten);
@@ -267,7 +266,7 @@ Pflichten des Berechtigungsinhabers
 - 4. in den Fällen des Widerrufes der Berechtigung (§§ 8, 18 und 25) dem bisherigen Konzessionsinhaber.
 
 ## § 22
-<!-- {"label":"§ 22","id":"NOR40000919","since":"2000-01-01"} -->
+<!-- {"label":"§ 22","id":"NOR40030082","since":"2002-05-01","amended_by":"BGBl. I Nr. 77/2002"} -->
 
 Abschnitt III
 Bestimmungen über den Kraftfahrlinienbetrieb Betriebsführerübertragung und Auftragsfahrten
@@ -275,14 +274,14 @@ Bestimmungen über den Kraftfahrlinienbetrieb Betriebsführerübertragung und Au
 (2) Die Übertragung der Führung des Betriebes einer Kraftfahrlinie an einen anderen Personenkraftverkehrsunternehmer ist über Antrag des Konzessionsinhabers nur mit Genehmigung der Aufsichtsbehörde zulässig. Die Genehmigung ist zu verweigern, wenn der in Aussicht genommene Betriebsführer den in § 7 Abs. 1 Z 1 und 2 angeführten Voraussetzungen nicht entspricht, oder wenn der Konzessionsinhaber bereits für ein Drittel der ihm konzessionierten Kraftfahrlinien die Führung des Betriebes übertragen hat oder zur Gänze im Auftragsverkehr führen läßt. Der Betriebsführer ist der Aufsichtsbehörde in gleicher Weise wie der Konzessionsinhaber verantwortlich; doch tritt an Stelle des Widerrufs der Berechtigung nach § 25 der Entzug der Genehmigung.
 (3) Der Konzessionsinhaber kann andere Personenkraftverkehrsunternehmer sowohl mit der Durchführung einzelner als auch aller zum Betrieb der Kraftfahrlinie erforderlichen Fahrten beauftragen. Die Durchführung von Fahrten im Auftrag des Konzessionsinhabers bedarf der Genehmigung der Konzessionsbehörde, wenn sie alle Kurse betrifft. Umfaßt die Beauftragung nur einzelne Kurse regelmäßig, sind solche Fahrten der Aufsichtsbehörde vom Konzessionsinhaber lediglich anzuzeigen.
 (4) Die Betriebsführung sowie die Durchführung von Auftragsfahrten ist in den Linienfahrzeugen auf einem Schild kenntlich zu machen, welches entweder hinter der Windschutzscheibe oder an der rechten Seitenfront hinter der ersten Fensterscheibe nach der Vordertüre anzubringen ist.
-(5) Der Betriebsführer nach Abs. 2 und der Antragnehmer nach Abs. 3 sind ohne Zustimmung des Konzessionsinhabers nicht berechtigt, andere Personenkraftverkehrsunternehmer mit der Durchführung der ihnen vom Konzessionsinhaber übertragenen Fahrten zu beauftragen.
+(5) Der Betriebsführer nach Abs. 2 und der Auftragnehmer nach Abs. 3 sind ohne Zustimmung des Konzessionsinhabers nicht berechtigt, andere Personenkraftverkehrsunternehmer mit der Durchführung der ihnen vom Konzessionsinhaber übertragenen Fahrten zu beauftragen.
 
 ## § 23
-<!-- {"label":"§ 23","id":"NOR40000920","since":"2000-01-01"} -->
+<!-- {"label":"§ 23","id":"NOR40030083","since":"2002-05-01","amended_by":"BGBl. I Nr. 77/2002"} -->
 
 Bestellung von Kursen, gemeinwirtschaftlicher Betrieb von
 Kraftfahrlinien
-§ 23. (1) Werden beim Konzessionsinhaber oder bei einer Verkehrsverbundorganisationsgesellschaft (§ 17 ÖPNRVG 1999) über das vorgesehene Fahrplanangebot einer Kraftfahrlinie hinaus Kurse zu einem wirtschaftlich zumutbaren Entgelt bestellt, und ist der Konzessionsinhaber der Kraftfahrlinie, auf der diese Kurse geführt werden sollen, nicht bereit, diese Bestellfahrten auszuführen, so kann der Besteller selbst oder für diesen die Verkehrsverbundorganisationsgesellschaft diese Fahrten ausschreiben und einen geeigneten Personenkraftverkehrsunternehmer für den gemeinwirtschaftlichen Betrieb namhaft machen, den der Konzessionsinhaber sodann mit der Durchführung dieser Kurse zu beauftragen hat (§ 22 Abs. 3).
+§ 23. (1) Werden beim Konzessionsinhaber oder bei einer Verkehrsverbundorganisationsgesellschaft (§ 17 ÖPNRV-G 1999) über das vorgesehene Fahrplanangebot einer Kraftfahrlinie hinaus Kurse zu einem wirtschaftlich zumutbaren Entgelt bestellt, und ist der Konzessionsinhaber der Kraftfahrlinie, auf der diese Kurse geführt werden sollen, nicht bereit, diese Bestellfahrten auszuführen, so kann der Besteller selbst oder für diesen die Verkehrsverbundorganisationsgesellschaft diese Fahrten ausschreiben und einen geeigneten Personenkraftverkehrsunternehmer für den gemeinwirtschaftlichen Betrieb namhaft machen, den der Konzessionsinhaber sodann mit der Durchführung dieser Kurse zu beauftragen hat (§ 22 Abs. 3).
 (2) Wird die Bedienung von Strecken bestellt, die bisher mangels Eigenwirtschaftlichkeit nicht von einer Kraftfahrlinie bedient wurden oder zum Zeitpunkt der Bestellung nicht mehr eigenwirtschaftlich bedient werden können, so kann der Besteller selbst oder für diesen die Verkehrsverbundorganisationsgesellschaft die Durchführung dieser Fahrten ausschreiben und einen geeigneten Personenkraftverkehrsunternehmer namhaft machen, sofern während der Ausschreibungsfrist bei der Aufsichtsbehörde kein Antrag auf Erteilung einer Konzession zum eigenwirtschaftlichen Betrieb der Kraftfahrlinie gestellt wird, der in der Folge zur Konzessionserteilung führt.
 (3) Der Konzessionsinhaber führt in den Fällen des Absatzes 1 die Kraftfahrlinie eigenwirtschaftlich und in den Fällen des Absatzes 2 gemeinwirtschaftlich. In diesem Sinne gilt als
 - 1. eigenwirtschaftlicher Betrieb ein solcher, dessen Kosten ausschließlich aus den Erlösen des Beförderungsentgeltes gedeckt werden. Unter solchen Erlösen sind auch Zahlungen von Teilbeträgen des Beförderungsentgeltes durch Dritte, wie verbundbedingte Fahrpreisersätze sowie Fahrpreisersätze zur Gewährung von Sondertarifen für bestimmte Fahrgastgruppen oder zum Ersatz von Fahrpreisen auf Basis sonstiger privatrechtlicher Verträge zu verstehen,
@@ -367,10 +366,10 @@ Beförderungspreise
 (6) Beabsichtigt der Konzessionsinhaber die Anwendung von Beförderungspreisen, die von den in einzelnen Verbundräumen geltenden Beförderungspreisen oder von den Regelbeförderungspreisen abweichen, so hat er diese Beförderungspreise (Besondere Beförderungspreise) vor ihrer Anwendung der Aufsichtsbehörde zur Genehmigung vorzulegen. Die Aufsichtsbehörde hat diese Beförderungspreise insbesondere darauf zu prüfen, ob sie unter Berücksichtigung der wirtschaftlichen Lage des Unternehmens angemessen sind und mit den öffentlichen Verkehrsinteressen und dem Gemeinwohl in Einklang stehen.
 
 ## § 32
-<!-- {"label":"§ 32","id":"NOR40000929","since":"2000-01-01"} -->
+<!-- {"label":"§ 32","id":"NOR40030085","since":"2002-05-01","amended_by":"BGBl. I Nr. 77/2002"} -->
 
 Beförderungsbedingungen
-§ 32. Die Beförderungsbedingungen sind vor ihrer Anwendung der Aufsichtsbehörde zur Genehmigung vorzulegen, soweit sie für das Unternehmen im Einzelfalle von den Allgemeinen Beförderungsbedingungen (§ 46 Z 4) abweichen (Besondere Beförderungsbedingungen). Diese hat vor ihrer Entscheidung über das betreffende Ansuchen den Bundesminister für Umwelt, Jugend und Familie, die zuständige Wirtschaftskammer und die Kammer für Arbeiter und Angestellte sowie allenfalls von den Besonderen Beförderungsbedingungen betroffene in § 5 Abs. 1 Z 1 bezeichnete Verkehrsunternehmen zu hören. Gleiches gilt für Änderungen der Besonderen Beförderungsbedingungen. Die Aufsichtsbehörde kann überdies eine Änderung der Besonderen Beförderungsbedingungen verlangen, wenn sich die für ihre Genehmigung maßgeblichen Umstände wesentlich geändert haben.
+§ 32. Die Beförderungsbedingungen sind vor ihrer Anwendung der Aufsichtsbehörde zur Genehmigung vorzulegen, soweit sie für das Unternehmen im Einzelfalle von den Allgemeinen Beförderungsbedingungen (§ 46 Z 4) abweichen (Besondere Beförderungsbedingungen). Diese hat vor ihrer Entscheidung über das betreffende Ansuchen den Bundesminister für soziale Sicherheit und Generationen, die zuständige Wirtschaftskammer und die Kammer für Arbeiter und Angestellte sowie allenfalls von den Besonderen Beförderungsbedingungen betroffene in § 5 Abs. 1 Z 1 bezeichnete Verkehrsunternehmen zu hören. Gleiches gilt für Änderungen der Besonderen Beförderungsbedingungen. Die Aufsichtsbehörde kann überdies eine Änderung der Besonderen Beförderungsbedingungen verlangen, wenn sich die für ihre Genehmigung maßgeblichen Umstände wesentlich geändert haben.
 
 ## § 33
 <!-- {"label":"§ 33","id":"NOR40000930","since":"2000-01-01"} -->
@@ -391,20 +390,20 @@ Beförderungsbedingungen
 (4) Der Unternehmer hat nach Erlöschen der Berechtigung sowie an aufgelassenen Haltestellen die Haltestellenzeichen zu entfernen, oder sie bei vorübergehender Betriebseinstellung als ungültig zu kennzeichnen.
 
 ## § 35
-<!-- {"label":"§ 35","id":"NOR40000932","since":"2000-01-01"} -->
+<!-- {"label":"§ 35","id":"NOR40030086","since":"2002-05-01","amended_by":"BGBl. I Nr. 77/2002"} -->
 
-Übergangsbestimmungen für bestehende Haltestellenzeichen
-§ 35. (1) Innerhalb von zwei Jahren ab Inkrafttreten dieses Bundesgesetzes haben die Haltestellen für mehrere Linien oder mehrere Unternehmen, die sich in unmittelbarer Nähe voneinander befinden, den Bestimmungen des § 33 Abs. 3 zu entsprechen. Die Einhaltung dieser Vorschriften ist vom Berechtigungsinhaber dem Landeshauptmann sowie, wenn dieser Aufsichtsbehörde ist, dem Bundesminister für Wissenschaft und Verkehr zu melden.
+**Übergangsbestimmungen für bestehende Haltestellenzeichen**
+§ 35. (1) Innerhalb von zwei Jahren ab Inkrafttreten dieses Bundesgesetzes haben die Haltestellen für mehrere Linien oder mehrere Unternehmen, die sich in unmittelbarer Nähe voneinander befinden, den Bestimmungen des § 33 Abs. 3 zu entsprechen. Die Einhaltung dieser Vorschriften ist vom Berechtigungsinhaber dem Landeshauptmann sowie, wenn dieser Aufsichtsbehörde ist, dem Bundesminister für Verkehr, Innovation und Technologie zu melden.
 (2) Zum Zeitpunkt des Inkrafttretens dieses Gesetzes in Verwendung stehende Haltestellenzeichen haben spätestens zehn Jahre nach Inkrafttreten dieses Gesetzes den Bestimmungen des § 34 zu entsprechen.
 (3) Spätestens zum letztgenannten Termin erlöschen auch alle bis zum Inkrafttreten dieses Bundesgesetzes gemäß § 31 Abs. 2 der 1. Durchführungsverordnung zum Kraftfahrliniengesetz 1952, BGBl. Nr. 206/1954, für Form, Farbe und Art der Anbringung erteilten Ausnahmegenehmigungen für Haltestellen.
-(4) Spätestens ein Jahr nach Wiedererteilung der Konzession, Verlängerung der Konzessionsdauer oder Erneuerung einer Genehmigung sind alle Haltestellen der Kraftfahrlinie in einer diesem Bundesgesetz entsprechenden Weise zu erneuern und anzubringen. Die Einhaltung dieser Vorschriften ist vom Berechtigungsinhaber dem Landeshauptmann sowie, wenn er Aufsichtsbehörde ist, dem Bundesminister für Wissenschaft und Verkehr zu melden.
-(5) Sobald unabhängig von den Fällen des Abs. 4 für eine Kraftfahrlinie alle Haltestellen diesem Bundesgesetz entsprechen, ist dies vom Berechtigungsinhaber dem Landeshauptmann sowie, wenn dieser Aufsichtsbehörde ist, dem Bundesminister für Wissenschaft und Verkehr zu melden.
+(4) Spätestens ein Jahr nach Wiedererteilung der Konzession, Verlängerung der Konzessionsdauer oder Erneuerung einer Genehmigung sind alle Haltestellen der Kraftfahrlinie in einer diesem Bundesgesetz entsprechenden Weise zu erneuern und anzubringen. Die Einhaltung dieser Vorschriften ist vom Berechtigungsinhaber dem Landeshauptmann sowie, wenn er Aufsichtsbehörde ist, dem Bundesminister für Verkehr, Innovation und Technologie zu melden.
+(5) Sobald unabhängig von den Fällen des Abs. 4 für eine Kraftfahrlinie alle Haltestellen diesem Bundesgesetz entsprechen, ist dies vom Berechtigungsinhaber dem Landeshauptmann sowie, wenn dieser Aufsichtsbehörde ist, dem Bundesminister für Verkehr, Innovation und Technologie zu melden.
 
 ## § 36
-<!-- {"label":"§ 36","id":"NOR40000933","since":"2000-01-01"} -->
+<!-- {"label":"§ 36","id":"NOR40030087","since":"2002-05-01","amended_by":"BGBl. I Nr. 77/2002"} -->
 
 Fahrpläne
-§ 36. (1) Die Fahrpläne für die Kraftfahrlinien gelten für jeweils eine Jahresfahrplanperiode. Sofern vom Bundesminister für Wissenschaft und Verkehr aus Zweckmäßigkeitsgründen nicht anderes bestimmt wird, fällt die Jahresfahrplanperiode mit jener des Eisenbahnbetriebes der Österreichischen Bundesbahnen zusammen.
+§ 36. (1) Die Fahrpläne für die Kraftfahrlinien gelten für jeweils eine Jahresfahrplanperiode. Sofern vom Bundesminister für Verkehr, Innovation und Technologie aus Zweckmäßigkeitsgründen nicht anderes bestimmt wird, fällt die Jahresfahrplanperiode mit jener des Eisenbahnbetriebes der Österreichischen Bundesbahnen zusammen.
 (2) Die Fahrplanentwürfe sind der Aufsichtsbehörde für jede Fahrplanperiode so rechtzeitig vor ihrem Inkrafttreten vorzulegen, daß ihre Übersendung an den Herausgeber des Österreichischen Kraftfahrlinienkursbuches oder den Herausgeber des Verbundkursbuches (§ 20 Z 6) zur Veröffentlichung zeitgerecht veranlaßt werden kann.
 (3) Die Fahrplanentwürfe müssen den Vorschreibungen der Berechtigungen entsprechen. Sie haben neben dem Namen und der Anschrift des Unternehmens zu enthalten:
 - 1. Die Angabe des Zeitraumes, für den sie gelten sollen, soweit dieser von der unter Abs. 1 bestimmten Fahrplanperiode abweicht;
@@ -507,19 +506,20 @@ In Verkehrsverbünden kann diese Meldung auch von den Verkehrsverbundorganisatio
 § 44. Fahrgäste haben bei Benützung der Linienfahrzeuge die behördlich genehmigten Beförderungsbedingungen zu beachten und den sich darauf beziehenden Anordnungen des Unternehmers und der im Fahrdienst tätigen Personen Folge zu leisten, widrigenfalls sie von der Fahrt ausgeschlossen werden können.
 
 ## § 45
-<!-- {"label":"§ 45","id":"NOR40000942","since":"2000-01-01"} -->
+<!-- {"label":"§ 45","id":"NOR40030089","since":"2002-05-01","amended_by":"BGBl. I Nr. 77/2002"} -->
 
-Abschnitt V
-Übergangs- und Schlußbestimmungen
-Aufsicht
+**Abschnitt V**
+**(Anm.: richtig: Abschnitt VI)**
+**Übergangs- und Schlußbestimmungen**
+**Aufsicht**
 § 45. (1) Die Aufsicht über die Kraftfahrlinienunternehmen kommt den Aufsichtsbehörden (§ 3) zu.
-(2) Die mit der Durchführung der Aufsicht beauftragten Organe weisen sich mit vom Bundesminister für Wissenschaft und Verkehr ausgestellten Legitimationen aus, die zum Betreten sämtlicher Betriebsanlagen und zur Kontrolle aller Linienfahrzeuge berechtigen. Diese Organe haben in Ausübung des Aufsichtsrechtes weiters Anspruch auf freie Fahrt mit den Linienfahrzeugen.
+(2) Die mit der Durchführung der Aufsicht beauftragten Organe weisen sich mit vom Bundesminister für Verkehr, Innovation und Technologie ausgestellten Legitimationen aus, die zum Betreten sämtlicher Betriebsanlagen und zur Kontrolle aller Linienfahrzeuge berechtigen. Diese Organe haben in Ausübung des Aufsichtsrechtes weiters Anspruch auf freie Fahrt mit den Linienfahrzeugen.
 
 ## § 46
-<!-- {"label":"§ 46","id":"NOR40000943","since":"2000-01-01"} -->
+<!-- {"label":"§ 46","id":"NOR40030090","since":"2002-05-01","amended_by":"BGBl. I Nr. 77/2002"} -->
 
 Verordnungen
-§ 46. Durch Verordnung des Bundesministers für Wissenschaft und Verkehr können insbesondere erlassen werden:
+§ 46. Durch Verordnung des Bundesministers für Verkehr, Innovation und Technologie können insbesondere erlassen werden:
 - 1. die näheren Vorschriften über
   - a) ein Muster des Konzessionsantrages (§ 2 Abs. 2);
   - b) die Gestaltung, den Farbton und die Anbringung der Haltestellenzeichen (§ 34);
@@ -559,10 +559,13 @@ bis 7 267 € zu bestrafen.
 (4) Als vorläufige Sicherheit gemäß § 37a VStG kann bei Verdacht einer Übertretung nach Abs. 3 ein Betrag bis zu 7 267 € festgesetzt werden.
 
 ## § 48
-<!-- {"label":"§ 48","id":"NOR40000945","since":"2000-01-01"} -->
+<!-- {"label":"§ 48","id":"NOR40030092","since":"2002-05-01","amended_by":"BGBl. I Nr. 77/2002"} -->
 
 Mitwirkung
-§ 48. An der Vollziehung dieses Bundesgesetzes, hiezu ergangener Verordnungen und unmittelbar anwendbarer Rechtsakte der Europäischen Union haben die Organe der Straßenaufsicht (§ 97 StVO 1960, BGBl. Nr. 159) sowie die Grenzorgane, sofern deren Aufgaben Zollorganen übertragen sind, diese Organe mitzuwirken.
+§ 48. (1) An der Vollziehung der §§ 46 Z 1 lit. c und 47 Abs. 2 und 3 dieses Bundesgesetzes, hiezu ergangener Verordnungen und unmittelbar anwendbarer Rechtsakte der Europäischen Union haben die Organe der Bundessicherheitswache und der Bundesgendarmerie sowie die Grenzorgane und die Zollorgane bei der Wahrnehmung der ihnen sonst obliegenden Aufgaben mitzuwirken durch
+- a) Maßnahmen zur Vorbeugung gegen drohende Verwaltungsübertretungen und
+- b) Maßnahmen, die für die Einleitung von Verwaltungsstrafverfahren erforderlich sind.
+(2) Die Organe der Bundessicherheitswache und der Bundesgendarmerie haben den nach diesem Bundesgesetz zuständigen Organen der Aufsichtsbehörden über deren Ersuchen zur Sicherung der Ausübung des Aufsichtsrechtes gemäß § 45 Abs. 1 im Rahmen ihres gesetzmäßigen Wirkungsbereiches Hilfe zu leisten.
 
 ## § 49
 <!-- {"label":"§ 49","id":"NOR40000946","since":"2000-01-01"} -->
@@ -571,19 +574,19 @@ Verweisungen
 § 49. Soweit in diesem Bundesgesetz auf Bestimmungen anderer Bundesgesetze verwiesen wird, sind diese, sofern nichts anderes ausdrücklich angeordnet ist, in ihrer jeweils geltenden Fassung anzuwenden.
 
 ## § 50
-<!-- {"label":"§ 50","id":"NOR40000947","since":"2000-01-01"} -->
+<!-- {"label":"§ 50","id":"NOR40030093","since":"2002-05-01","amended_by":"BGBl. I Nr. 77/2002"} -->
 
-Amtsbeschwerden
-§ 50. Der Bundesminister für Wissenschaft und Verkehr kann gegen Bescheide der Unabhängigen Verwaltungssenate Beschwerde wegen Rechtswidrigkeit an den Verwaltungsgerichtshof erheben.
+**Amtsbeschwerden**
+§ 50. Der Bundesminister für Verkehr, Innovation und Technologie kann gegen Bescheide der Unabhängigen Verwaltungssenate Beschwerde wegen Rechtswidrigkeit an den Verwaltungsgerichtshof erheben.
 
 ## § 51
-<!-- {"label":"§ 51","id":"NOR40000948","since":"2000-01-01"} -->
+<!-- {"label":"§ 51","id":"NOR40030094","since":"2002-05-01","amended_by":"BGBl. I Nr. 77/2002"} -->
 
-Inkrafttreten
+**Inkrafttreten**
 § 51. (1) Dieses Bundesgesetz tritt mit 1. Jänner 2000 in Kraft.
 (2) Das Kraftfahrliniengesetz 1952, BGBl. Nr. 84, und die
 1. Durchführungsverordnung zum Kraftfahrliniengesetz 1952, BGBl. Nr. 206/1954, treten mit Inkrafttreten dieses Bundesgesetzes außer Kraft.
-(3) Verordnungen auf Grund dieses Bundesgesetzes können bereits von dem seiner Kundmachung folgenden Tag an erlassen werden. Sie dürfen jedoch frühestens mit dem Inkrafttreten dieses Bundesgesetzes in Kraft treten.
+(3) § 47 in der Fassung des Bundesgesetzes BGBl. I Nr. 77/2002 tritt mit 1. Jänner 2002 in Kraft.
 
 ## § 52
 <!-- {"label":"§ 52","id":"NOR40000949","since":"2000-01-01"} -->
@@ -599,29 +602,26 @@ Anhängige Verfahren
 § 53. Die Bestimmungen dieses Bundesgesetzes sind auch auf strafbare Handlungen anzuwenden, die vor seinem Wirksamkeitsbeginn begangen worden sind, sofern diese schon zur Zeit ihrer Begehung mit Strafe bedroht waren und nicht einer strengeren Behandlung unterliegen als nach den bisher in Geltung gestandenen Vorschriften. Im übrigen sind noch nicht abgeschlossene Verfahren nach den Vorschriften dieses Bundesgesetzes und nach den gemäß diesem Bundesgesetz anzuwendenden Rechtsvorschriften zu beurteilen.
 
 ## § 54
-<!-- {"label":"§ 54","id":"NOR40000951","since":"2000-01-01"} -->
+<!-- {"label":"§ 54","id":"NOR40030095","since":"2002-05-01","amended_by":"BGBl. I Nr. 77/2002"} -->
 
-Vollziehung
-§ 54. Mit der Vollziehung dieses Bundesgesetzes ist der Bundesminister für Wissenschaft und Verkehr betraut.
+**Vollziehung**
+§ 54. Mit der Vollziehung dieses Bundesgesetzes ist der Bundesminister für Verkehr, Innovation und Technologie betraut.
 
 ## Anl. 1
-<!-- {"label":"Anl. 1","id":"NOR40000952","since":"2000-01-01"} -->
+<!-- {"label":"Anl. 1","id":"NOR40030096","since":"2002-05-01","amended_by":"BGBl. I Nr. 77/2002"} -->
 
-Anlage 1
-[Papierfarbe blau]
-REPUBLIK ÖSTERREICH
-Bundesministerium für Wissenschaft
-und Verkehr
+**Anlage 1**
+| [Papierfarbe blau] |
+| REPUBLIK ÖSTERREICH Bundesministerium für Verkehr, Innovation und Technologie |
 Zl.
-(Bundeswappen)
-KONZESSIONSURKUNDE
-Das Bundesministerium für Wissenschaft und Verkehr bescheinigt hiemit gemäß § 19 Abs. 2 Kraftfahrliniengesetz, BGBl. I Nr. 203/1999, daß (Name und Vorname, Geburtsdatum und Wohnadresse oder Firmenbezeichnung sowie Betriebssitz des Konzessionsinhabers)
+| (Bundeswappen) |
+**KONZESSIONSURKUNDE**
+Das Bundesministerium für Verkehr, Innovation und Technologie bescheinigt hiemit gemäß § 19 Abs. 2 Kraftfahrliniengesetz, BGBl. I Nr. 203/1999, daß (Name und Vorname, Geburtsdatum und Wohnadresse oder Firmenbezeichnung sowie Betriebssitz des Konzessionsinhabers)
 die Konzession zum Betrieb der Kraftfahrlinie auf der Strecke
 bis zum besitzt.
 Für die Ausübung der Konzession bestehen die nachstehenden Auflagen:
-Wien, am
-L. S. Für den Bundesminister:
-(Trockenstempel)
+| Wien, am |
+| L. S. (Trockenstempel) | Für den Bundesminister: |
 
 ## Anl. 2
 <!-- {"label":"Anl. 2","id":"NOR40000953","since":"2000-01-01"} -->
