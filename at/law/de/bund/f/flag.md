@@ -884,6 +884,11 @@ im Ausmaß von 125 v. H. der Beitragsgrundlage zu entrichten. Die Beitragsgrundl
 
 § 50d. § 8 Abs. 5 und 6 in der Fassung des Bundesgesetzes BGBl. Nr. 531/1993 tritt mit 1. Jänner 1994 in Kraft.
 
+## § 50e
+<!-- {"label":"§ 50e","id":"NOR12109675","since":"1994-04-29","amended_by":"BGBl. Nr. 314/1994"} -->
+
+§ 50e. Die §§ 2 Abs. 1 lit. f sublit. bb, 6 Abs. 1 (Anm.: richtig: Abs. 2) lit. e sublit. bb, 35b Abs. 2 Z 4 und 39a Abs. 3 in der Fassung des Bundesgesetzes BGBl. Nr. 314/1994 treten mit 1. Juli 1994 in Kraft.
+
 ## § 51
 <!-- {"label":"§ 51","id":"NOR12109692","since":"1994-01-01","amended_by":"BGBl. Nr. 511/1994"} -->
 
