@@ -190,6 +190,12 @@ des jeweiligen Beitrages (Zusatzbeitrages) des Pflichtversicherten. Hiebei sind 
 (7) Für die Höherversicherung sind Beiträge in einer vom Versicherten gewählten Höhe zu entrichten; der jährliche Beitrag darf sechs Siebentel der doppelten Höchstbeitragsgrundlage gemäß § 48 Abs. 3 nicht übersteigen.
 (8) Die Beiträge gemäß Abs. 6 und 7 sind vom Versicherten selbst zu tragen. Die Beiträge zur Weiterversicherung sind zu Beginn eines jeden Kalendermonates fällig. Die Beiträge zur Höherversicherung sind spätestens am 31. Dezember des Jahres einzuzahlen, für das sie gelten.
 
+## § 34a
+<!-- {"label":"§ 34a","id":"NOR12098507","since":"1995-01-01"} -->
+
+§ 34a. (1) Abweichend von § 34 Abs. 2 leistet der Bund für das Geschäftsjahr 1992 einen Beitrag, der sich aus dem nach § 34 Abs. 2 zu ermittelnden Betrag vermindert um 300 Millionen Schilling ergibt.
+(2) Abweichend von § 34 Abs. 2 leistet der Bund für die Geschäftsjahre 1994 und 1995 einen Beitrag in der Höhe des Betrages, um den die Aufwendungen die Erträge übersteigen. Hiebei sind bei den Aufwendungen die Ausgleichszulagen, bei den Erträgen der Bundesbeitrag gemäß § 34a Abs. 2 und die Ersätze für Ausgleichszulagen außer Betracht zu lassen.
+
 ## § 35a
 <!-- {"label":"§ 35a","id":"NOR12098510","since":"1993-01-01","amended_by":"BGBl. Nr. 21/1994"} -->
 
@@ -1490,6 +1496,12 @@ Name (Familienname und Vorname), Versicherungsnummer und Anschrift
 - 2. des Anspruchsberechtigten gemäß § 2 Abs. 2 des Familienlastenausgleichsgesetzes 1967.
 (2) Die übermittelten Daten dürfen nur zur Feststellung des Bestandes und des Umfanges von Leistungen nach diesem Bundesgesetz verwendet werden.
 (3) Das Verfahren der Übermittlung und der Zeitpunkt der erstmaligen Übermittlung von den in Abs. 1 genannten Daten sind vom Bundesminister für Finanzen im Einvernehmen mit dem Bundesminister für Umwelt, Jugend und Familie und dem Bundesminister für Arbeit und Soziales nach Maßgabe der technisch-organisatorischen Möglichkeiten zu bestimmen.
+
+## § 229c
+<!-- {"label":"§ 229c","id":"NOR12098737","since":"1995-01-01","amended_by":"BGBl. Nr. 132/1995"} -->
+
+**Mitwirkung für Zwecke der Ermittlung der Höhe der Witwen(Witwer)pension**
+§ 229c. Die zur Durchführung der im § 145 Abs. 5 genannten Rechtsvorschriften zuständigen Stellen gelten für Zwecke der Ermittlung der Höhe der Witwen(Witwer)pension als Versicherungsträger im Sinne des § 183.
 
 ## § 230
 <!-- {"label":"§ 230","id":"NOR12098738","since":"1994-01-01","amended_by":"BGBl. Nr. 21/1994"} -->
