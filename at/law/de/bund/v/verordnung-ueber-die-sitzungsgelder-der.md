@@ -21,3 +21,8 @@ language_status: "official"
 <!-- {"label":"§ 2","id":"NOR12009356","since":"1979-07-25"} -->
 
 § 2. Die Sitzungsgelder sind zu jedem Vierteljahr auf der Grundlage einer Aufstellung der Sitzungen und der Teilnehmer an diesen Sitzungen im vorausgegangenen Vierteljahr abzurechnen, die der Vorsitzende des Volksgruppenbeirates dem Bundeskanzleramt zur Verfügung zu stellen hat.
+
+## § 3
+<!-- {"label":"§ 3","id":"NOR40025540","since":"2001-12-22","amended_by":"BGBl. II Nr. 467/2001"} -->
+
+§ 3. § 1 in der Fassung der Verordnung BGBl. II Nr. 467/2001 tritt mit 1. Jänner 2002 in Kraft.
