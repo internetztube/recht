@@ -996,10 +996,10 @@ Subsidiaritätsklausel
 (5) (Verfassungsbestimmung) § 5 Abs. 6 und § 43 Abs. 4 in der vor dem 1. Jänner geltenden Fassung treten mit Ablauf des 31. Dezember 1991 außer Kraft.
 
 ## § 76a
-<!-- {"label":"§ 76a","id":"NOR12063528","since":"1991-12-28","amended_by":"BGBl. Nr. 675/1991"} -->
+<!-- {"label":"§ 76a","id":"NOR12063928","since":"1992-10-29","amended_by":"BGBl. Nr. 662/1992"} -->
 
-§ 76a. (1) Mit 1. Jänner 1994 tritt das ZDG 1986, BGBl. Nr. 679/1986, in der vor dem 1. Jänner 1992 geltenden Fassung der Bundesgesetze BGBl. Nr. 336/1987 und BGBl. Nr. 589/1988 (Anm.: richtig: BGBl. Nr. 598/1988) wieder in Kraft. Ausgenommen davon sind § 3 Abs. 2 und 3, § 8a Abs. 1, § 25, § 25a, § 26, § 26a, § 27, § 28, § 29, § 30, § 31 Abs. 1 Z 4, 6 und 7, § 32 Abs. 2, § 34 Abs. 1, § 34a, § 37c Abs. 6 letzter Satz, § 39 Abs. 3, § 41 Abs. 2, § 65, § 74 und § 77 Abs. 1 Z 5 und 5a.
-(2) (Verfassungsbestimmung) Mit 1. Jänner 1994 treten § 2 Abs. 1, § 5 Abs. 6 und § 43 Abs. 4 in der vor dem 1. Jänner 1992 geltenden Fassung der Bundesgesetze BGBl. Nr. 336/1987 und BGBl. Nr. 589/1988 (Anm.: richtig: BGBl. Nr. 598/1988) wieder in Kraft.
+§ 76a. (1) Mit 1. Jänner 1994 tritt das ZDG 1986, BGBl. Nr. 679/1986, in der vor dem 1. Jänner 1992 geltenden Fassung der Bundesgesetze BGBl. Nr. 336/1987 und BGBl. Nr. 598/1988 wieder in Kraft. Ausgenommen davon sind § 3 Abs. 2 und 3, § 8a Abs. 1, § 25, § 25a, § 26, § 26a, § 27, § 28, § 29, § 30, § 31 Abs. 1 Z 4, 6 und 7, § 32 Abs. 2, § 34 Abs. 1, § 34a, § 37c Abs. 6 letzter Satz, § 39 Abs. 3, § 41 Abs. 2, § 65, § 74 und § 77 Abs. 1 Z 5 und 5a.
+(2) (Verfassungsbestimmung) Mit 1. Jänner 1994 treten § 2 Abs. 1, § 5 Abs. 6 und § 43 Abs. 4 in der vor dem 1. Jänner 1992 geltenden Fassung der Bundesgesetze BGBl. Nr. 336/1987 und BGBl. Nr. 598/1988 wieder in Kraft.
 
 ## § 76b
 <!-- {"label":"§ 76b","id":"NOR12063529","since":"1992-01-01","amended_by":"BGBl. Nr. 675/1991"} -->
