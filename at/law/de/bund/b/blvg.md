@@ -134,9 +134,13 @@ Bei ganzjährigen Unterrichtsveranstaltungen, die nach dem in der Verordnung BGB
 - 2. lehrgangs-, kurs- oder seminarmäßig geführten Schulen mit monatlich unterschiedlichem Beschäftigungsausmaß der Lehrer mit der Maßgabe anzuwenden, daß die Gesamtzahl der Jahresstunden jener eines vergleichbaren Lehrers an den von Z 1 und Z 2 nicht erfaßten Schulen entspricht.
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR12095174","since":"1964-09-01"} -->
+<!-- {"label":"§ 5","id":"NOR12111461","since":"1996-09-01","amended_by":"BGBl. Nr. 201/1996"} -->
 
-§ 5. Bei Unterrichtserteilung an allgemeinbildenden höheren Schulen für Berufstätige und an berufsbildenden mittleren und höheren Schulen für Berufstätige, die als Abendschulen geführt werden, sind drei gehaltene Unterrichtsstunden als fünf Wochenstunden zu werten.
+§ 5. Bei Unterrichtserteilung an
+- 1. allgemeinbildenden höheren Schulen für Berufstätige,
+- 2. berufsbildenden mittleren und höheren Schulen für Berufstätige und an
+- 3. als Schulen für Berufstätige geführten Lehrgängen und Kollegs an Bildungsanstalten
+sind drei gehaltene Unterrichtsstunden als vier Wochenstunden zu werten. Diese Umrechnung gilt nicht für an Samstag-Vormittagen gehaltene Unterrichtsstunden.
 
 ## § 6
 <!-- {"label":"§ 6","id":"NOR12107148","since":"1993-07-01","amended_by":"BGBl. Nr. 256/1993"} -->
@@ -147,9 +151,9 @@ Bei ganzjährigen Unterrichtsveranstaltungen, die nach dem in der Verordnung BGB
 vorgesehen ist, hat der zuständige Bundesminister im Einvernehmen mit dem Bundesminister für Finanzen unter Bedachtnahme auf die Inanspruchnahme des Lehrers bei diesen Lehrveranstaltungen das Ausmaß der Anrechnung auf die Lehrverpflichtung allgemein durch Verordnung oder im Einzelfall zu bestimmen.
 
 ## § 7
-<!-- {"label":"§ 7","id":"NOR12108338","since":"1994-01-01","amended_by":"BGBl. Nr. 16/1994"} -->
+<!-- {"label":"§ 7","id":"NOR12111462","since":"1996-09-01","amended_by":"BGBl. Nr. 201/1996"} -->
 
-§ 7. (1) Der zuständige Bundesminister hat im Einvernehmen mit dem Bundeskanzler für Unterrichtsgegenstände, die
+§ 7. (1) Der zuständige Bundesminister hat für Unterrichtsgegenstände, die
 - 1. vom § 2 nicht erfaßt sind oder
 - 2. neu eingeführt werden,
 das Ausmaß der Lehrverpflichtung durch Verordnung festzusetzen. Maßgebend hiefür ist die Belastung des Lehrers im Vergleich zur Belastung mit den im § 2 Abs. 1 genannten Unterrichtsgegenständen.
@@ -157,10 +161,10 @@ das Ausmaß der Lehrverpflichtung durch Verordnung festzusetzen. Maßgebend hief
 - 1. im Rahmen schulautonomer Lehrplanbestimmungen oder zusätzlicher Lehrplanbestimmungen der Landesschulräte (§ 6 Abs. 1 des Schulorganisationsgesetzes, BGBl. Nr. 242/1962) vorgesehen oder
 - 2. im Rahmen von Schulversuchen oder Organisationsstatuten (§ 14 Abs. 2 des Privatschulgesetzes, BGBl. Nr. 244/1962) nur an einzelnen Schulen geführt
 werden. In diesen Fällen sind solche Verordnungen durch Anschlag in den betreffenden Schulen kundzumachen. Sie treten, soweit darin nicht anderes bestimmt ist, mit Ablauf des Tages des Anschlages in der Schule in Kraft. Eine Abschrift einer solchen Verordnung ist, sofern die Schule einem Landesschulrat untersteht, überdies im betreffenden Landesschulrat zur Einsicht aufzulegen.
-(3) Die Einreihung des Unterrichtsgegenstandes "Aktuelle Fachgebiete" an berufsbildenden Lehranstalten sowie die Einreihung der Freigegenstände (Vorlesungen und Seminare) und unverbindlichen Übungen an Pädagogischen Akademien in eine der Lehrverpflichtungsgruppen I bis VI hat im Einzelfall durch das zuständige Bundesministerium nach Maßgabe der Belastung des Lehrers im Vergleich zu den im § 2 Abs. 1 geregelten Unterrichtsgegenständen zu erfolgen.
+(3) (Anm.: aufgehoben durch BGBl. Nr. 201/1996)
 
 ## § 8
-<!-- {"label":"§ 8","id":"NOR12110392","since":"1995-09-01","amended_by":"BGBl. Nr. 297/1995"} -->
+<!-- {"label":"§ 8","id":"NOR12111464","since":"1996-09-01","amended_by":"BGBl. Nr. 201/1996"} -->
 
 § 8. (1) Über das Ausmaß der Lehrverpflichtung hinaus kann ein Lehrer nur aus zwingenden Gründen zu Mehrdienstleistungen bis zu einem Viertel des Ausmaßes seiner Lehrverpflichtung verhalten werden.
 (2) Die Lehrverpflichtung kann auf Ansuchen des Lehrers herabgesetzt werden (Lehrpflichtermäßigung). Eine Lehrpflichtermäßigung ist nur zulässig:
@@ -170,8 +174,8 @@ werden. In diesen Fällen sind solche Verordnungen durch Anschlag in den betreff
 (3) Eine Lehrpflichtermäßigung nach Abs. 2 Z 2 oder 3 darf nur dann eingeräumt werden, wenn
 - 1. dies unter Bedachtnahme auf die Erfordernisse des Unterrichtes möglich ist und
 - 2. die Ausübung der Tätigkeit, für die die Lehrpflichtermäßigung beantragt ist, nicht neben den lehramtlichen Pflichten ausgeübt werden kann.
-(4) Das Ausmaß der Lehrpflichtermäßigung beträgt in den Fällen des Abs. 2 Z 1 50%. Lehrpflichtermäßigungen gemäß Abs. 2 Z 2 und 3 dürfen nur bis zu jenem Ausmaß gewährt werden, das sicherstellt, daß mit der verbleibenden Unterrichtsverpflichtung eine dauernde Unterrichtserteilung in zumindest einem Unterrichtsgegenstand erfolgt.
-(5) Lehrpflichtermäßigungen nach Abs. 2 Z 2 sind nur im Gesamtausmaß von höchstens fünf Jahren, Lehrpflichtermäßigungen nach Abs. 2 Z 3 nur im Gesamtausmaß von höchstens zehn Jahren zulässig. Lehrpflichtermäßigungen nach Abs. 2 Z 2 und nach Abs. 2 Z 3 dürfen zusammen ein Gesamtausmaß von zehn Jahren nicht übersteigen.
+(4) Das Ausmaß der Lehrpflichtermäßigung beträgt in den Fällen des Abs. 2 Z 1 bis zu 50%. Lehrpflichtermäßigungen gemäß Abs. 2 Z 2 und 3 dürfen nur bis zu jenem Ausmaß gewährt werden, das sicherstellt, daß mit der verbleibenden Unterrichtsverpflichtung eine dauernde Unterrichtserteilung in zumindest einem Unterrichtsgegenstand erfolgt.
+(5) Lehrpflichtermäßigungen nach Abs. 2 Z 1 sind nur im Gesamtausmaß von höchstens zwei Jahren, Lehrpflichtermäßigungen nach Abs. 2 Z 2 sind nur im Gesamtausmaß von höchstens fünf Jahren, Lehrpflichtermäßigungen nach Abs. 2 Z 3 sind nur im Gesamtausmaß von höchstens zehn Jahren zulässig. Lehrpflichtermäßigungen nach Abs. 2 Z 2 und nach Abs. 2 Z 3 dürfen zusammen ein Gesamtausmaß von zehn Jahren nicht übersteigen.
 (6) Eine Lehrpflichtermäßigung nach Abs. 2 Z 2 hat eine anteilige Minderung der Bezüge zur Folge. Davon kann der zuständige Bundesminister im Einvernehmen mit dem Bundesminister für Finanzen aus wichtigen öffentlichen Interessen abgehen. Die anteilige Minderung der Bezüge tritt nicht ein, wenn dem Bund die dem Ausmaß der Lehrpflichtermäßigung entsprechenden anteiligen Bezüge ersetzt werden.
 (7) Der Ersatz gemäß Abs. 2 Z 3 hat zu umfassen:
 - 1. den dem Ausmaß der Lehrpflichtermäßigung entsprechenden Aktivitätsaufwand für den Lehrer und
