@@ -647,11 +647,11 @@ Zur Entgegennahme mündlicher Anbringen ist die Abgabenbehörde nur während der
 ## § 86a
 <!-- {"label":"§ 86a","id":"NOR12054058","since":"1994-08-27","amended_by":"BGBl. Nr. 681/1994"} -->
 
-§86a. (1) Anbringen, für die Abgabenvorschriften Schriftlichkeit vorsehen oder gestatten, können auch telegraphisch, fernschriftlich oder, soweit es durch Verordnung des Bundesministers für Finanzen zugelassen wird, im Wege automationsunterstützter Datenübertragung eingereicht werden. Die für schriftliche Anbringen geltenden Bestimmungen sind auch in diesen Fällen mit der Maßgabe anzuwenden, daß das Fehlen einer Unterschrift keinen Mangel darstellt. Die Abgabenbehörde kann jedoch, wenn es die Wichtigkeit des Anbringens zweckmäßig erscheinen läßt, dem Einschreiter die unterschriebene Bestätigung des Anbringens mit dem Hinweis auftragen, daß dieses nach fruchtlosem Ablauf einer gleichzeitig zu bestimmenden angemessenen Frist als zurückgenommen gilt.
-(2) Der Bundesminister für Finanzen kann durch Verordnung bestimmen,
-- a) unter welchen Voraussetzungen welche Arten automationsunterstützter Datenübertragung an Abgabenbehörden zugelassen sind,
-- b) daß für bestimmte Arten von Anbringen bestimmte Arten automationsunterstützter Datenübertragung ausgeschlossen sind und
-- c) welche Unterlagen wie lange vom Einschreiter im Zusammenhang mit bestimmten Arten automationsunterstützter Datenübertragung aufzubewahren sind.
+§ 86a. (1) Anbringen, für die Abgabenvorschriften Schriftlichkeit vorsehen oder gestatten, können auch telegraphisch, fernschriftlich oder, soweit es durch Verordnung des Bundesministers für Finanzen zugelassen wird, im Wege automationsunterstützter Datenübertragung oder in jeder anderen technisch möglichen Weise eingereicht werden. Durch Verordnung des Bundesministers für Finanzen kann zugelassen werden, daß sich der Einschreiter einer bestimmten geeigneten öffentlich-rechtlichen oder privatrechtlichen Übermittlungsstelle bedienen darf. Die für schriftliche Anbringen geltenden Bestimmungen sind auch in diesen Fällen mit der Maßgabe anzuwenden, daß das Fehlen einer Unterschrift keinen Mangel darstellt. Die Abgabenbehörde kann jedoch, wenn es die Wichtigkeit des Anbringens zweckmäßig erscheinen läßt, dem Einschreiter die unterschriebene Bestätigung des Anbringens mit dem Hinweis auftragen, daß dieses nach fruchtlosem Ablauf einer gleichzeitig zu bestimmenden angemessenen Frist als zurückgenommen gilt.
+(2) Der Bundesminister für Finanzen kann durch Verordnung im Sinn des Abs. 1 erster Satz bestimmen,
+- a) unter welchen Voraussetzungen welche Arten der Datenübertragung an Abgabenbehörden zugelassen sind,
+- b) daß für bestimmte Arten von Anbringen bestimmte Arten der Datenübertragung ausgeschlossen sind und
+- c) welche Unterlagen wie lange vom Einschreiter im Zusammenhang mit bestimmten Arten der Datenübertragung aufzubewahren sind.
 
 ## § 87
 <!-- {"label":"§ 87","id":"NOR12050426","since":"1989-12-30","amended_by":"BGBl. Nr. 660/1989"} -->
@@ -815,7 +815,7 @@ Zur Entgegennahme mündlicher Anbringen ist die Abgabenbehörde nur während der
 **J. Zwangs- und Ordnungsstrafen.**
 §111. (1) Die Abgabenbehörden sind berechtigt, die Befolgung ihrer auf Grund gesetzlicher Befugnisse getroffenen Anordnungen zur Erbringung von Leistungen, die sich wegen ihrer besonderen Beschaffenheit durch einen Dritten nicht bewerkstelligen lassen, durch Verhängung einer Zwangsstrafe zu erzwingen.
 (2) Bevor eine Zwangsstrafe festgesetzt wird, muß der Verpflichtete unter Androhung der Zwangsstrafe mit Setzung einer angemessenen Frist zur Erbringung der von ihm verlangten Leistung aufgefordert werden. Die Aufforderung und die Androhung müssen schriftlich erfolgen, außer wenn Gefahr im Verzug ist.
-(3) Die einzelne Zwangsstrafe darf den Betrag von 20000S nicht übersteigen.
+(3) Die einzelne Zwangsstrafe darf den Betrag von 30000S nicht übersteigen.
 (4) Gegen die Androhung einer Zwangsstrafe ist ein abgesondertes Rechtsmittel nicht zulässig.
 
 ## § 112
@@ -1481,7 +1481,7 @@ C. Steuermeßbeträge.
 
 **E. Verjährung.**
 §207. (1) Das Recht, eine Abgabe festzusetzen, unterliegt nach Maßgabe der nachstehenden Bestimmungen der Verjährung.
-(2) Die Verjährungsfrist beträgt bei Zöllen und sonstigen Eingangs- und Ausgangsabgaben, soweit die Abgabenschuld nicht kraft Gesetzes entstanden ist, ein Jahr, bei den Verbrauchsteuern drei Jahre, bei allen übrigen Abgaben (einschließlich der Zölle und sonstigen Eingangs- und Ausgangsabgaben, soweit die Abgabenschuld kraft Gesetzes entstanden ist) und bei Beiträgen fünf Jahre. Bei hinterzogenen Abgaben und Beiträgen beträgt die Verjährungsfrist zehn Jahre. Das Recht, einen Verspätungszuschlag oder Abgabenerhöhungen anzufordern, verjährt gleichzeitig mit dem Recht auf Festsetzung der Abgabe.
+(2) Die Verjährungsfrist beträgt bei Verbrauchsteuern drei Jahre, bei allen übrigen Abgaben und bei Beiträgen fünf Jahre. Bei hinterzogenen Abgaben und Beiträgen beträgt die Verjährungsfrist zehn Jahre. Das Recht, einen Verspätungszuschlag oder Abgabenerhöhungen anzufordern, verjährt gleichzeitig mit dem Recht auf Festsetzung der Abgabe.
 (3) Das Recht zur Verhängung von Zwangsstrafen und Ordnungsstrafen sowie zur Anforderung von Kostenersätzen im Abgabenverfahren verjährt in einem Jahr.
 (4) Das Recht, den Ersatz zu Unrecht geleisteter oder die Rückzahlung zu Unrecht bezogener Beihilfen zu fordern, sowie das Recht auf Rückforderung zu Unrecht zuerkannter Erstattungen, Vergütungen oder Abgeltungen von Abgaben und Beiträgen verjährt in fünf Jahren.
 
@@ -1506,7 +1506,7 @@ C. Steuermeßbeträge.
 <!-- {"label":"§ 209a","id":"NOR12054067","since":"1994-08-27","amended_by":"BGBl. Nr. 681/1994"} -->
 
 §209a. (1) Einer Abgabenfestsetzung, die in einer Berufungsentscheidung zu erfolgen hat, steht der Eintritt der Verjährung nicht entgegen.
-(2) Hängt eine Abgabenfestsetzung unmittelbar oder mittelbar von der Erledigung einer Berufung oder eines in Abgabenvorschriften vorgesehenen Antrages (§85) ab, so steht der Abgabenfestsetzung der Eintritt der Verjährung nicht entgegen, wenn die Berufung oder der Antrag vor diesem Zeitpunkt oder vor Ablauf der Frist des §304 eingebracht wurde.
+(2) Hängt eine Abgabenfestsetzung unmittelbar oder mittelbar von der Erledigung einer Berufung oder eines in Abgabenvorschriften vorgesehenen Antrages (§85) ab, so steht der Abgabenfestsetzung der Eintritt der Verjährung nicht entgegen, wenn die Berufung oder der Antrag vor diesem Zeitpunkt oder wenn ein Antrag auf Wiederaufnahme des Verfahrens rechtzeitig im Sinn des §304 eingebracht wurde.
 
 ## § 210
 <!-- {"label":"§ 210","id":"NOR12043985","since":"1986-01-01","amended_by":"BGBl. Nr. 557/1985"} -->
@@ -1743,7 +1743,7 @@ D. Allgemeine Bestimmungen über die Einbringung und Sicherstellung.
 
 2. Hemmung der Einbringung.
 §230. (1) Wenn eine vollstreckbar gewordene Abgabenschuldigkeit gemäß §227 eingemahnt werden muß, dürfen Einbringungsmaßnahmen erst nach ungenütztem Ablauf der Mahnfrist, bei Einziehung durch Postauftrag erst zwei Wochen nach Absendung des Postauftrages oder bei früherem Rücklangen des nicht eingelösten Postauftrages eingeleitet werden. Ferner dürfen, wenn die Abgabenbehörde eine Abgabenschuldigkeit einmahnt, ohne daß dies erforderlich gewesen wäre, innerhalb der Mahnfrist Einbringungsmaßnahmen weder eingeleitet noch fortgesetzt werden.
-(2) Während einer gesetzlich zustehenden oder durch Bescheid zuerkannten Zahlungsfrist dürfen Einbringungsmaßnahmen nicht eingeleitet oder fortgesetzt werden.
+(2) Während einer gesetzlich zustehenden oder durch Bescheid zuerkannten Zahlungsfrist dürfen Einbringungsmaßnahmen nicht eingeleitet oder fortgesetzt werden. Dies gilt auch für Zeiträume, in denen gemäß §217 Abs.2 oder gemäß §218 Abs.5 der Eintritt der Verpflichtung zur Entrichtung eines Säumniszuschlages hinausgeschoben ist.
 (3) Wurde ein Ansuchen um Zahlungserleichterungen (§212 Abs.1) vor dem Ablauf der für die Entrichtung einer Abgabe zur Verfügung stehenden Frist oder während der Dauer eines diese Abgabe betreffenden Zahlungsaufschubes im Sinn des §212 Abs.2 zweiter Satz eingebracht, so dürfen Einbringungsmaßnahmen bis zur Erledigung des Ansuchens nicht eingeleitet werden; dies gilt nicht, wenn es sich bei der Zahlungsfrist um eine Nachfrist gemäß §§212 Abs.3 oder 218 Abs.2 handelt.
 (4) Wurde ein Ansuchen um Zahlungserleichterungen nach dem im Abs.3 bezeichneten Zeitpunkt eingebracht, so kann die Abgabenbehörde dem Ansuchen aufschiebende Wirkung hinsichtlich der Maßnahmen zur Einbringung zuerkennen; das gleiche gilt für einen Antrag gemäß §214 Abs.5.
 (5) Wurden Zahlungserleichterungen bewilligt, so dürfen Einbringungsmaßnahmen während der Dauer des Zahlungsaufschubes weder eingeleitet noch fortgesetzt werden. Erlischt eine gewährte Zahlungserleichterung infolge Nichteinhaltung eines Zahlungstermines oder infolge Nichterfüllung einer in den Bewilligungsbescheid aufgenommenen Bedingung (Terminverlust), so sind Einbringungsmaßnahmen hinsichtlich der gesamten vom Terminverlust betroffenen Abgabenschuld zulässig.
@@ -1859,10 +1859,10 @@ A. Ordentliche Rechtsmittel.
 <!-- {"label":"§ 245","id":"NOR12054074","since":"1994-08-27","amended_by":"BGBl. Nr. 681/1994"} -->
 
 **2. Einbringung.**
-§245. (1) Die Berufungsfrist beträgt einen Monat, bei zollamtlichen Bestätigungen (§59 Zollgesetz1955, BGBl. Nr.129), die als Bescheide gelten, zwei Monate. Enthält ein Bescheid die Ankündigung, daß noch eine Begründung zum Bescheid ergehen wird, so wird die Berufungsfrist nicht vor Bekanntgabe der fehlenden Begründung oder der Mitteilung, daß die Ankündigung als gegenstandslos zu betrachten ist, in Lauf gesetzt.
-(2) Durch einen Antrag auf Mitteilung der einem Bescheid ganz oder teilweise fehlenden Begründung (§93 Abs.3 lit.a) wird der Lauf der Berufungsfrist gehemmt.
+§ 245. (1) Die Berufungsfrist beträgt einen Monat. Enthält ein Bescheid die Ankündigung, daß noch eine Begründung zum Bescheid ergehen wird, so wird die Berufungsfrist nicht vor Bekanntgabe der fehlenden Begründung oder der Mitteilung, daß die Ankündigung als gegenstandslos zu betrachten ist, in Lauf gesetzt.
+(2) Durch einen Antrag auf Mitteilung der einem Bescheid ganz oder teilweise fehlenden Begründung (§ 93 Abs. 3 lit. a) wird der Lauf der Berufungsfrist gehemmt.
 (3) Die Berufungsfrist kann aus berücksichtigungswürdigen Gründen, erforderlichenfalls auch wiederholt, verlängert werden. Durch einen Antrag auf Fristverlängerung wird der Lauf der Berufungsfrist gehemmt.
-(4) Die Hemmung des Fristenlaufes beginnt mit dem Tag der Einbringung des Antrages (Abs.2 oder 3) und endet mit dem Tag, an dem die Mitteilung (Abs.2) oder die Entscheidung (Abs.3) über den Antrag dem Antragsteller zugestellt wird. In den Fällen des Abs.3 kann jedoch die Hemmung nicht dazu führen, daß die Berufungsfrist erst nach dem Zeitpunkt, bis zu dem letztmals ihre Verlängerung beantragt wurde, abläuft.
+(4) Die Hemmung des Fristenlaufes beginnt mit dem Tag der Einbringung des Antrages (Abs. 2 oder 3) und endet mit dem Tag, an dem die Mitteilung (Abs. 2) oder die Entscheidung (Abs. 3) über den Antrag dem Antragsteller zugestellt wird. In den Fällen des Abs. 3 kann jedoch die Hemmung nicht dazu führen, daß die Berufungsfrist erst nach dem Zeitpunkt, bis zu dem letztmals ihre Verlängerung beantragt wurde, abläuft.
 
 ## § 246
 <!-- {"label":"§ 246","id":"NOR12044022","since":"1980-04-19","amended_by":"BGBl. Nr. 151/1980"} -->
@@ -2263,7 +2263,10 @@ und die Kenntnis dieser Umstände allein oder in Verbindung mit dem sonstigen Er
 ## § 304
 <!-- {"label":"§ 304","id":"NOR12054075","since":"1994-08-27","amended_by":"BGBl. Nr. 681/1994"} -->
 
-§304. Nach Eintritt der Verjährung ist eine Wiederaufnahme des Verfahrens ausgeschlossen sofern ihr nicht ein vor diesem Zeitpunkt oder vor Ablauf einer Frist von zehn Jahren ab dem Zeitpunkt des Entstehens des Abgabenanspruches (§4) eingebrachter Antrag gemäß §303 Abs.1 zugrunde liegt.
+§304. Nach Eintritt der Verjährung ist eine Wiederaufnahme des Verfahrens ausgeschlossen, sofern ihr nicht ein
+- a) innerhalb des Zeitraumes, bis zu dessen Ablauf die Wiederaufnahme von Amts wegen unter der Annahme einer Verjährungsfrist (§§207 bis 209 Abs.2) von zehn Jahren zulässig wäre, oder
+- b) vor dem Ablauf einer Frist von fünf Jahren nach Eintritt der Rechtskraft des das Verfahren abschließenden Bescheides
+eingebrachter Antrag gemäß §303 Abs.1 zugrunde liegt.
 
 ## § 305
 <!-- {"label":"§ 305","id":"NOR12044080","since":"1962-01-01"} -->
@@ -2470,6 +2473,21 @@ Die Bestimmungen des Art. I sind ab 1. Jänner 1977 anzuwenden.
 - 21. § 315 Abs. 2 BAO in der Fassung vor diesem Bundesgesetz ist noch auf alle Fälle weiterhin anzuwenden, in denen der für die Untersuchung Anlaß gebende Antrag (§ 314 Z 5 BAO) vor dem Inkrafttreten des Art. I Z 141 eingebracht wurde.
 - 22. Wird eine Vormerkung zum Erwerb des Eigentums, deren Eintragung vor dem Inkrafttreten des Art. IV beantragt worden ist, in der Folge gerechtfertigt, so ist hiefür die Gebühr nach Tarifpost 11 lit. b
 Z. 1b Gerichts- und Justizverwaltungsgebührengesetz 1962 nicht zu entrichten.
+
+## Art. 8
+<!-- {"label":"Art. 8","id":"NOR12160711","since":"1994-08-27"} -->
+
+**Artikel VIII**
+**Bundesabgabenordnung**
+**(Anm.: aus BGBl. Nr. 681/1994, zu den §§ 1, 2, 4, 45a, 68, 69, 78, 122, 125, 145, 154, 155, 156, 207, 210, 245, 314, 315 und 316, BGBl. Nr. 194/1961)**
+Die Bundesabgabenordnung, BGBl. Nr. 194/1961 zuletzt geändert durch BGBl. Nr. 818/1993, wird wie folgt geändert:
+(Anm.: Z 1 bis 27 betreffen die Änderungen der Bundesabgabenordnung)
+- 28. Z 1, 2, 3, 4, 5, 6, 7, 11, 12, 13, 14, 17 23, 24, 25, 26 und 27 treten gleichzeitig mit dem Vertrag über den Beitritt der Republik Österreich zur Europäischen Union in Kraft *).
+- 29. § 207 Abs. 2 in der Fassung der Z 15 ist auf Abgabenansprüche anzuwenden, die nach dem Inkrafttreten des Vertrages über den Beitritt der Republik Österreich zur Europäischen Union entstanden sind.
+- 30. Z 18 und 19 treten mit 1. Jänner 1995 in Kraft.
+- 31. Auf zollrechtliche Bescheide ist § 245 Abs. 1 erster Satz in der Fassung der Z 21 anzuwenden, wenn sie nach dem Inkrafttreten des Vertrages über den Beitritt der Republik Österreich zur Europäischen Union bekanntgegeben werden und auf Grund des gemeinschaftlichen Zollrechts ergehen.
+__________________
+*) Die Kundmachung des Vertrages und seines Inkrafttretens wird zu einem späteren Zeitpunkt erfolgen.
 
 ## Art. 12
 <!-- {"label":"Art. 12","id":"NOR12160646","since":"1991-12-31"} -->
