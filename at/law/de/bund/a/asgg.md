@@ -396,11 +396,11 @@ oder
 - 2. die Hälfte des im § 18 Abs. 1 Z 1 GebAG 1975 jeweils genannten Betrags als Entschädigung für Zeitversäumnis unabhängig vom Vorliegen eines Vermögensnachteils.
 
 ## § 33
-<!-- {"label":"§ 33","id":"NOR12011293","since":"1987-01-01"} -->
+<!-- {"label":"§ 33","id":"NOR12015034","since":"1997-01-01","amended_by":"BGBl. Nr. 624/1994"} -->
 
-Listen der fachkundigen Laienrichter - Einsichtsrecht
-§ 33. (1) Die fachkundigen Laienrichter sind mit ihren Vor- und Familiennamen, ihren Geburtsdaten, den Zeitpunkten ihrer Wahl (Entsendung), ihren Berufen und Anschriften in Listen getrennt nach ihrer Zugehörigkeit zum Kreis der Arbeitgeber und zu dem der Arbeitnehmer zu erfassen, und zwar innerhalb der jeweiligen Liste getrennt nach den sich aus der Anlage 1 ergebenden Berufsgruppen.
-(2) Jedem, der ein rechtliches Interesse an der Kenntnis der gewählten (entsandten) fachkundigen Laienrichter glaubhaft macht, ist Einsicht in Listen zu gewähren, die die Angaben nach Abs. 1, jedoch nicht die Anschriften der fachkundigen Laienrichter enthalten.
+**Listen der fachkundigen Laienrichter – Einsichtsrecht**
+§ 33. (1) Die fachkundigen Laienrichter sind mit ihren Vor- und Familiennamen, ihren Geburtsdaten, den Zeitpunkten ihrer Wahl (Entsendung), ihren Berufen, Anschriften und nach Möglichkeit ihren Fernsprechnummern sowie den Vorsitzenden, denen sie zugeordnet sind, in Listen getrennt nach ihrer Zugehörigkeit zum Kreis der Arbeitgeber und zu dem der Arbeitnehmer zu erfassen, und zwar innerhalb der jeweiligen Liste getrennt nach den sich aus der Anlage ./1 ergebenden Berufsgruppen.
+(2) Jedem, der ein rechtliches Interesse an der Kenntnis der gewählten (entsandten) fachkundigen Laienrichter glaubhaft macht, ist Einsicht in Listen zu gewähren, die die Angaben nach Abs. 1, jedoch nicht die Anschriften und Fernsprechnummern der fachkundigen Laienrichter enthalten.
 (3) Die Listen sind vom Präsidenten des jeweiligen Gerichtshofs zu führen; er hat, sofern ein rechtliches Interesse nicht ausreichend glaubhaft gemacht wird, durch unanfechtbaren Beschluß die Einsichtnahme abzulehnen.
 
 ## § 34
@@ -964,7 +964,7 @@ Klagebeantwortung
 (3) In Angelegenheiten nach Abs. 1 sind die Schriften und Amtshandlungen von den Gerichts-, Justizverwaltungs- und Stempelgebühren befreit.
 
 ## § 93
-<!-- {"label":"§ 93","id":"NOR12015844","since":"1996-01-01","amended_by":"BGBl. Nr. 201/1996"} -->
+<!-- {"label":"§ 93","id":"NOR12016652","since":"1997-01-01","amended_by":"BGBl. I Nr. 70/1997"} -->
 
 Ersatz des Aufwandes für Verfahren in Sozialrechtssachen
 § 93. (1) Die bei den ordentlichen Gerichten im Rahmen ihrer Tätigkeit in Verfahren in Sozialrechtssachen erwachsenden Kosten, in denen ein Träger der Sozialversicherung Partei ist, sind von den Trägern der Sozialversicherung zu tragen; diese Kosten umfassen die den Zeugen, Sachverständigen und Parteien sowie den fachkundigen Laienrichtern zu leistenden Gebühren beziehungsweise Entschädigungen (§ 32).
