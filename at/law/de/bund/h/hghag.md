@@ -13,13 +13,13 @@ language_status: "official"
 # Hausgehilfen- und Hausangestelltengesetz
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR40260916","since":"1962-09-01"} -->
+<!-- {"label":"§ 1","id":"NOR40260917","since":"1978-07-01","amended_by":"BGBl. Nr. 342/1978"} -->
 
 **Abschnitt I.**
 **Geltungsbereich.**
 § 1. (1) Die Bestimmungen dieses Bundesgesetzes gelten für das Dienstverhältnis von Dienstnehmern, die Dienste für die Hauswirtschaft des Dienstgebers oder für Mitglieder seines Hausstandes zu leisten haben, gleichgültig, ob sie in die Hausgemeinschaft aufgenommen sind oder nicht.
 (2) Dienstnehmer im Sinne des Abs. 1 sind auch solche Personen, die Dienste höherer Art zu leisten haben (Hausangestellte).
-(3) Für das Dienstverhältnis von Dienstnehmern, die mit Leistungen von Diensten für die Hauswirtschaft des Dienstgebers oder für Mitglieder seines Hausstandes in der Regel durch nicht mehr als 24 Stunden wöchentlich beschäftigt sind, gelten die Vorschriften des Abschnittes II nach Maßgabe der Änderungen, die sich aus Abschnitt III ergeben.
+(3) Für das Dienstverhältnis von Dienstnehmern, die mit Leistungen von Diensten für die Hauswirtschaft des Dienstgebers oder für Mitglieder seines Hausstandes in der Regel durch nicht mehr als 20 Stunden wöchentlich beschäftigt sind, gelten die Vorschriften des Abschnittes II nach Maßgabe der Änderungen, die sich aus Abschnitt III ergeben.
 (4) Bei Anwendung des Gesetzes macht es keinen Unterschied, ob die Hauswirtschaft von einer physischen Person oder von einer juristischen Person für deren Mitglieder oder dritte Personen geführt wird. Das Gesetz findet jedoch keine Anwendung auf das Dienstverhältnis von Dienstnehmern juristischer Personen, wenn dieses durch Kollektivvertrag geregelt ist.
 (5) Die Bestimmungen dieses Bundesgesetzes gelten nicht für
   - a) Dienstverhältnisse von Dienstnehmern, die neben den im Abs. 1 angeführten Dienstleistungen regelmäßig, wenn auch geringfügig, Dienstleistungen für eine gewerblichen, land- und forstwirtschaftlichen oder sonstigen Erwerbszwecken dienende Tätigkeit des Dienstgebers leisten und ihr Dienstverhältnis auf Grund dieser Dienstleistung bereits durch ein arbeitsrechtliches Sondergesetz geregelt ist;
@@ -210,10 +210,10 @@ Außerordentliches Entgelt.
 § 20. Die dem Dienstnehmer auf Grund dieses Bundesgesetzes zustehenden Rechte können, soweit es nicht selbst etwas anderes bestimmt, durch Kollektivvertrag, Mindestlohntarif oder Einzeldienstvertrag weder aufgehoben noch beschränkt werden. Eine während des Dienstverhältnisses oder innerhalb einer Woche nach Auflösung des Dienstverhältnisses vom Dienstnehmer abgegebene Erklärung über Entgeltansprüche ist rechtsunwirksam.
 
 ## § 21
-<!-- {"label":"§ 21","id":"NOR40260935","since":"1977-01-01","amended_by":"BGBl. Nr. 390/1976"} -->
+<!-- {"label":"§ 21","id":"NOR40260936","since":"1978-07-01"} -->
 
 ABSCHNITT III.
-Sonderbestimmungen für Dienstnehmer, die in der Regel durch nicht mehr als 24 Stunden wöchentlich beschäftigt sind.
+**Sonderbestimmungen für Dienstnehmer, die in der Regel durch nicht mehr als 20 Stunden wöchentlich beschäftigt sind.**
 § 21. (1) Für die in § 1 Abs. 3 angeführten Dienstverhältnisse gelten von den Vorschriften des Abschnittes II nur § 2 Abs. 1 und 3, § 3, § 4 Abs. 3, § 5 Abs. 4 bis 6, § 6 Abs. 5, § 7 Abs. 1 und 7, §§ 8, 9, 18, 19 und 20.
 (2) Die tägliche Arbeitszeit ist einvernehmlich zwischen Dienstgeber und Dienstnehmer festzulegen und einzuteilen.
 
