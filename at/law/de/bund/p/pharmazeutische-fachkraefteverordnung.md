@@ -32,17 +32,3 @@ language_status: "official"
 **Muster C**
 | (§ 14, Absatz 3.) |
 (Anm.: Muster C wird nicht dargestellt, es wird auf das BGBl. Nr. 380/1936 verwiesen.)
-
-## Anl. 5
-<!-- {"label":"Anl. 5","id":"NOR12129304","since":"1937-01-01"} -->
-
-Muster D
-----------
-(Anm.: aufgehoben durch BGBl. Nr. 380/1936)
-
-## Anl. 6
-<!-- {"label":"Anl. 6","id":"NOR12129305","since":"1937-01-01"} -->
-
-Muster E
-----------
-(Anm.: aufgehoben durch BGBl. Nr. 380/1936)
