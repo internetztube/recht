@@ -21,6 +21,17 @@ language_status: "official"
 **Geltungsbereich**
 § 1. Dieses Bundesgesetz regelt die Kranken- und die Pensionsversicherung der im Inland in der gewerblichen Wirtschaft selbständig Erwerbstätigen, die Pensionsversicherung sonstiger im Inland freiberuflich selbständig Erwerbstätiger sowie die Krankenversicherung der Bezieher einer Pension (Übergangspension) aus der Pensionsversicherung nach diesem Bundesgesetz.
 
+## § 9
+<!-- {"label":"§ 9","id":"NOR12098476","since":"1986-01-01","amended_by":"BGBl. Nr. 112/1986"} -->
+
+**Zusatzversicherung**
+§ 9. (1) Die gemäß § 2 Abs. 1 Pflichtversicherten können bis zur Vollendung des 60. Lebensjahres für ihre Person eine Zusatzversicherung auf Kranken- und Taggeld abschließen.
+(2) Die Zusatzversicherung gemäß Abs. 1 beginnt mit dem auf den Antrag folgenden Monatsersten. Wird jedoch der Antrag innerhalb von vier Wochen nach Zustellung der Verständigung über den Eintritt der Pflichtversicherung gestellt, so beginnt die Zusatzversicherung, sofern dies ausdrücklich beantragt wird, mit dem Tag des Eintrittes der Pflichtversicherung.
+(3) Die Zusatzversicherung endet, außer mit dem Wegfall der Voraussetzungen,
+- 1. mit dem Ende des Kalendermonates, in dem der Versicherte seinen Austritt erklärt hat,
+- 2. durch Ausschluß gemäß § 11,
+in allen Fällen jedoch spätestens mit dem Ausscheiden aus der Pflichtversicherung gemäß § 7 Abs. 1 Z. 1 bis 5 und 7.
+
 ## § 11
 <!-- {"label":"§ 11","id":"NOR12098478","since":"1979-01-01"} -->
 
@@ -171,6 +182,19 @@ zu errichten, zu erwerben und zu betreiben oder sich an solchen Einrichtungen zu
 **Rückwirkende Herstellung des gesetzlichen Zustandes bei Geldleistungen**
 § 69. Ergibt sich nachträglich, daß eine Geldleistung bescheidmäßig infolge eines wesentlichen Irrtums über den Sachverhalt oder eines offenkundigen Versehens zu Unrecht abgelehnt, entzogen, eingestellt, zu niedrig bemessen oder zum Ruhen gebracht wurde, so ist mit Wirkung vom Tag der Auswirkung des Irrtums oder Versehens der gesetzliche Zustand herzustellen.
 
+## § 71
+<!-- {"label":"§ 71","id":"NOR12098548","since":"1986-01-01","amended_by":"BGBl. Nr. 112/1986"} -->
+
+**Aufrechnung**
+§ 71. (1) Der Versicherungsträger darf auf die von ihm zu erbringenden Geldleistungen aufrechnen:
+- 1. vom Anspruchsberechtigten dem Versicherungsträger geschuldete fällige Beiträge, soweit das Recht auf Einforderung nicht verjährt ist;
+- 2. von Versicherungsträgern zu Unrecht erbrachte, vom Anspruchsberechtigten rückzuerstattende Leistungen, soweit das Recht auf Rückforderung nicht verjährt ist;
+- 3. von Versicherungsträgern gewährte Vorschüsse (§ 368 Abs. 2 des Allgemeinen Sozialversicherungsgesetzes);
+- 4. vom Versicherten zu entrichtende Kostenanteile gemäß § 86.
+(2) Die Aufrechnung gemäß Abs. 1 Z. 1, 2 und 4 ist in der Pensionsversicherung nur bis zur Hälfte der zu erbringenden Geldleistung zulässig.
+(3) Ist im Zeitpunkt des Todes des Anspruchsberechtigten eine fällige Geldleistung aus der Pensionsversicherung noch nicht ausgezahlt, ist die Aufrechnung nach Abs. 1 Z. 1, 2 und 4 ohne Begrenzung bis zur vollen Höhe der noch nicht ausgezahlten Geldleistung zulässig.
+(Anm.: Abs. 4 aufgehoben durch BGBl. Nr. 591/1983)
+
 ## § 74
 <!-- {"label":"§ 74","id":"NOR12098551","since":"1979-01-01"} -->
 
@@ -207,6 +231,13 @@ zu errichten, zu erwerben und zu betreiben oder sich an solchen Einrichtungen zu
 (2) Als Jugendliche im Sinne des Abs. 1 gelten Personen nach Vollendung des 15. Lebensjahres, soweit sie aber das 15. Lebensjahr vor Beendigung der allgemeinen Schulpflicht vollendet haben, nach dem Ablauf des letzten Schuljahres, alle diese, solange sie das 19. Lebensjahr noch nicht vollendet haben.
 (3) Der Versicherungsträger hat dem Jugendlichen die im Zusammenhang mit der Untersuchung entstehenden Fahrtkosten nach Maßgabe der Bestimmungen des § 103 zu ersetzen.
 (4) Der Bund ersetzt dem Versicherungsträger 50 v. H. der tatsächlich entstandenen, nachgewiesenen Untersuchungskosten gemäß Abs. 1 sowie 60 v. H. des Aufwandes gemäß Abs. 3. Wenn dies der Verwaltungsvereinfachung dient, kann der Ersatz des Bundes durch einen Pauschbetrag abgegolten werden, der vom Bundesminister für soziale Verwaltung unter Bedachtnahme auf die Zahl der vom Versicherungsträger vorzunehmenden Untersuchungen, die durchschnittlichen Kosten der Untersuchungen und die durchschnittliche Höhe der entstehenden Fahrtkosten festzusetzen ist.
+
+## § 89a
+<!-- {"label":"§ 89a","id":"NOR12098567","since":"1986-01-01","amended_by":"BGBl. Nr. 112/1986"} -->
+
+**Sonstige Maßnahmen zur Erhaltung der Volksgesundheit**
+§ 89a. (1) Der Versicherungsträger hat unbeschadet seiner anderweitigen gesetzlichen Aufgaben sonstige Maßnahmen zur Erhaltung der Volksgesundheit durchzuführen. § 132c des Allgemeinen Sozialversicherungsgesetzes gilt, soweit im folgenden nichts anderes bestimmt wird, entsprechend.
+(2) Die im Zusammenhang mit den Maßnahmen zur Erhaltung der Volksgesundheit entstehenden Fahrtkosten sind nach Maßgabe der Bestimmungen des § 103 Abs. 6 zu ersetzen.
 
 ## § 104
 <!-- {"label":"§ 104","id":"NOR12098586","since":"1983-01-01"} -->
@@ -294,6 +325,13 @@ zu errichten, zu erwerben und zu betreiben oder sich an solchen Einrichtungen zu
 **Maßnahmen der Rehabilitation**
 § 158. (1) Zur Erreichung des im § 157 Abs. 3 angestrebten Zieles dienen die Maßnahmen gemäß den §§ 160 bis 162. Der Versicherungsträger gewährt diese Maßnahmen nach pflichtgemäßem Ermessen unter Berücksichtigung der Neigung, Eignung und der bisherigen Tätigkeit des Behinderten, bei den im § 157 Abs. 1 bezeichneten Pensionsbeziehern auch unter Berücksichtigung des Alters, des Zustandes des Leidens oder Gebrechens sowie der Dauer des Pensionsbezuges, sofern und solange die Erreichung dieses Zieles zu erwarten ist.
 (2) Unter Berücksichtigung der Auslastung der eigenen Einrichtungen kann der Versicherungsträger auch Angehörigen (§ 159) eines Versicherten oder eines Pensionisten oder Beziehern von Waisenpensionen (§ 138), die an einer körperlichen, geistigen oder psychischen Behinderung leiden, Maßnahmen der Rehabilitation gemäß § 160 Abs. 1 Z. 1 und 4 und § 162 gewähren; ihre Gewährung ist an die Voraussetzung geknüpft, daß ohne diese Maßnahmen dem Versicherten (Pensionisten) Auslagen erwachsen würden, die seine wirtschaftlichen Verhältnisse übersteigen.
+
+## § 159
+<!-- {"label":"§ 159","id":"NOR12098656","since":"1986-01-01","amended_by":"BGBl. Nr. 112/1986"} -->
+
+**Angehörige**
+§ 159. (1) Als Angehörige gelten der Ehegatte und die Kinder im Sinne des § 83.
+(2) Als Angehöriger gilt jeweils auch eine Person aus dem Kreis der Eltern, Wahl-, Stief- und Pflegeeltern, der Kinder, Wahl-, Stief- und Pflegekinder, der Enkel oder der Geschwister des (der) Versicherten, die seit mindestens zehn Monaten mit ihm (ihr) in Hausgemeinschaft lebt und ihm (ihr) seit dieser Zeit unentgeltlich den Haushalt führt, wenn ein im gemeinsamen Haushalt lebender arbeitsfähiger Ehegatte nicht vorhanden ist. Angehöriger aus diesem Grund kann nur eine einzige Person sein.
 
 ## § 161
 <!-- {"label":"§ 161","id":"NOR12098658","since":"1979-01-01"} -->
