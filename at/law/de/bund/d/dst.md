@@ -600,6 +600,17 @@ Mit der Vollziehung dieses Bundesgesetzes sind betraut
 3. hinsichtlich des Art. II Z 5, 16 bis 19 der Bundeskanzler im Einvernehmen mit dem Bundesminister für Justiz,
 4. hinsichtlich des Art. II Z 5, 17 bis 19 der Bundeskanzler im Einvernehmen mit dem Bundesminister für Justiz und mit dem Bundesminister für Finanzen.
 
+## Art. 16
+<!-- {"label":"Art. 16","id":"NOR40058267","since":"2005-01-01"} -->
+
+**Artikel XVI**
+**In-Kraft-Treten und Vollziehung**
+**(Anm.: aus BGBl. I Nr. 128/2004, zu § 44, BGBl. Nr. 474/1990)**
+(1) Dieses Bundesgesetz tritt, sofern nicht anderes angeordnet ist, mit 1. Jänner 2005 in Kraft.
+(Anm.: Abs. 2 bis 4 betreffen andere Rechtscorschriften)
+(5) Art. XII Z 2 (§ 23 Abs. 6 RATG) und Art. XIV (§ 44 DSt) treten mit 1. Dezember 2004 in Kraft. § 44 DSt in der Fassung dieses Bundesgesetzes gilt für alle Zustellungen, die nach dem In-Kraft-Treten bewirkt werden.
+(6) Mit der Vollziehung dieses Bundesgesetzes ist der Bundesminister für Justiz betraut.
+
 ## Art. 96
 <!-- {"label":"Art. 96","id":"NOR40021401","since":"2002-01-01"} -->
 
