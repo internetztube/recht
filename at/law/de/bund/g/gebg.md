@@ -116,7 +116,7 @@ language_status: "official"
 (3) Mit den im Abs. 1 genannten Personen ist zur Entrichtung der Stempelgebühren zur ungeteilten Hand verpflichtet, wer im Namen eines anderen eine Eingabe oder Beilage überreicht oder eine gebührenpflichtige amtliche Ausfertigung oder ein Protokoll oder eine Amtshandlung veranlaßt.
 
 ## § 14
-<!-- {"label":"§ 14","id":"NOR40013788","since":"2000-12-30","amended_by":"BGBl. I Nr. 142/2000"} -->
+<!-- {"label":"§ 14","id":"NOR40017729","since":"2001-05-01","amended_by":"BGBl. I Nr. 44/2001"} -->
 
 § 14. Tarife der festen Stempelgebühren für Schriften und Amtshandlungen.
 Tarifpost
@@ -443,7 +443,7 @@ Person,
 mindestens
 jedoch
 450 S.
-In den Fällen des Abs. 2 Z 3 steht der Gebietskörperschaft der gesamte Betrag zu.
+In den Fällen des Abs. 2 Z 3 steht der Gebietskörperschaft der gesamte Betrag zu. Wird durch Verordnung des Bundesministers für Inneres im Einvernehmen mit dem Hauptausschuss des Nationalrates gemäß § 3 Abs. 2 Passgesetz 1992 festgelegt, dass der Personalausweis im Format ID-1 gemäß ISO-Norm 7810 Stand 1995 zu gestalten ist, steht der Gebietskörperschaft mit Inkrafttreten der Verordnung ein Pauschalbetrag von 420 S je Personalausweis zu.
 Tarifpost
 10 Übersetzungen,
 die von beeideten Übersetzern beglaubigt sind, von
