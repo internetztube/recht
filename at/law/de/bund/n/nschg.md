@@ -126,7 +126,7 @@ gebührt ab diesem Monatsersten anstelle des Sonderruhegeldes die Alterspension 
 - 6. Die allgemeinen Voraussetzungen für den Anspruch auf Hinterbliebenenpension gelten auch dann als erfüllt, wenn das Sonderruhegeld bei Eintritt des Versicherungsfalles des Todes weggefallen ist.
 
 ## Art. 11
-<!-- {"label":"Art. 11","id":"NOR12099780","since":"1993-01-01","amended_by":"BGBl. Nr. 473/1992"} -->
+<!-- {"label":"Art. 11","id":"NOR12116508","since":"1999-01-01","amended_by":"BGBl. I Nr. 181/1999"} -->
 
 **ARTIKEL XI**
 **Finanzielle Maßnahmen**
@@ -137,7 +137,7 @@ gebührt ab diesem Monatsersten anstelle des Sonderruhegeldes die Alterspension 
 - 1. die Beiträge an den Bund abzuführen sind und
 - 2. die Krankenversicherungsträger eine Vergütung erhalten, deren Höhe in sinngemäßer Anwendung des § 82 des Allgemeinen Sozialversicherungsgesetzes festzusetzen ist.
 (5) Der Bundesminister für soziale Verwaltung hat im Einvernehmen mit dem Bundesminister für Finanzen den im Abs. 3 genannten Hundertsatz unter Bedachtnahme auf die Ergebnisse der gesonderten Erfolgsrechnungen gemäß Abs. 1 – ausgenommen die für das Geschäftsjahr 1981 – durch Verordnung so zu ändern, daß der Nachtschwerarbeits-Beitrag 75 vH der Ersatzleistung des Bundes voraussichtlich deckt. Änderungen dieses Hundertsatzes um weniger als fünf Prozentpunkte bleiben hiebei außer Betracht. Eine Änderung des Beitragssatzes wird erst mit dem ersten Beitragszeitraum des folgenden Geschäftsjahres wirksam.
-(6) Ein Nachtschwerarbeitsmonat liegt vor, wenn ein in der Pensionsversicherung nach dem Allgemeinen Sozialversicherungsgesetz pflichtversicherter Dienstnehmer innerhalb eines Kalendermonates an mindestens sechs Arbeitstagen Nachtschwerarbeit im Sinne des Art. VII Abs. 2 oder einer Verordnung nach Art. VII Abs. 3 und 4 oder eines Kollektivvertrages gemäß Art. VII Abs. 6 erbringt; erbringt der Dienstnehmer innerhalb eines Kalendermonates an weniger als sechs Arbeitstagen Nachtschwerarbeit, gilt dieser Kalendermonat als Nachtschwerarbeitsmonat, wenn der Dienstnehmer in diesem Kalendermonat und in dem unmittelbar vorangegangenen Kalendermonat wenigstens an zwölf Arbeitstagen bzw. in diesem Kalendermonat und in den zwei unmittelbar vorangegangenen Kalendermonaten wenigstens an 18 Arbeitstagen Nachtschwerarbeit erbracht hat. Arbeitsunterbrechungen bleiben hiebei außer Betracht, solange die Pflichtversicherung in der Pensionsversicherung weiterbesteht. Ein Nachtschwerarbeitsmonat liegt auch dann vor, wenn die im Kalendermonat erforderlichen und sich aus der für den Dienstnehmer maßgeblichen Arbeitszeiteinteilung ergebenden sechs Nachtschwerarbeitstage nur deswegen nicht erreicht werden, weil diese Arbeit nicht am Ersten des Kalendermonates begonnen bzw. am Letzten des Kalendermonates geendet hat.
+(6) Ein Nachtschwerarbeitsmonat liegt vor, wenn ein in der Pensionsversicherung nach dem Allgemeinen Sozialversicherungsgesetz pflichtversicherter Dienstnehmer innerhalb eines Kalendermonates an mindestens sechs Arbeitstagen Nachtschwerarbeit im Sinne des Art. VII Abs. 2 oder einer Verordnung nach Art. VII Abs. 3 oder 4 oder eines Kollektivvertrages gemäß Art. VII Abs. 6 erbringt; erbringt der Dienstnehmer innerhalb eines Kalendermonates an weniger als sechs Arbeitstagen Nachtschwerarbeit, so gilt dieser Kalendermonat als Nachtschwerarbeitsmonat, wenn der Dienstnehmer in diesem Kalendermonat und in dem unmittelbar vorangegangenen Kalendermonat wenigstens an zwölf Arbeitstagen bzw. in diesem Kalendermonat und in den zwei unmittelbar vorangegangenen Kalendermonaten wenigstens an 18 Arbeitstagen bzw. bei Durchrechnung der Normalarbeitszeit im Rahmen eines Durchrechnungszeitraumes von mehr als drei Monaten in diesem Kalendermonat und in den fünf unmittelbar vorangegangenen Kalendermonaten wenigstens an 36 Arbeitstagen Nachtschwerarbeit erbracht hat. Arbeitsunterbrechungen bleiben hiebei außer Betracht, solange die Pflichtversicherung in der Pensionsversicherung weiterbesteht. Ein Nachtschwerarbeitsmonat liegt auch dann vor, wenn die im Kalendermonat erforderlichen und sich aus der für den Dienstnehmer maßgeblichen Arbeitszeiteinteilung ergebenden sechs Nachtschwerarbeitstage nur deswegen nicht erreicht werden, weil diese Arbeit nicht am Ersten des Kalendermonates begonnen bzw. am Letzten des Kalendermonates geendet hat.
 
 ## Art. 12
 <!-- {"label":"Art. 12","id":"NOR12099781","since":"1993-01-01","amended_by":"BGBl. Nr. 473/1992"} -->
@@ -156,7 +156,7 @@ gebührt ab diesem Monatsersten anstelle des Sonderruhegeldes die Alterspension 
 Wird für Arbeitnehmer, die dem Bauarbeiter-Urlaubs- und Abfertigungsgesetz (BUAG), BGBl. Nr. 414/1972, in der jeweils geltenden Fassung unterliegen, ein Kollektivvertrag über einen Zusatzurlaub im Sinne des Art. I geschlossen und ist darin die Abwicklung dieses Anspruches über die Bauarbeiter-Urlaubs- und Abfertigungskasse vorgesehen, so kann im Kollektivvertrag der Arbeitgeber zur Leistung von Zuschlägen an die Bauarbeiter-Urlaubs- und Abfertigungskasse verpflichtet werden, die der Deckung dieses Aufwandes dienen. Für die Entrichtung solcher Zuschläge gelten die §§ 25 ff BUAG.
 
 ## Art. 13
-<!-- {"label":"Art. 13","id":"NOR12115376","since":"1998-01-09","amended_by":"BGBl. I Nr. 7/1998"} -->
+<!-- {"label":"Art. 13","id":"NOR12116509","since":"1999-01-01","amended_by":"BGBl. I Nr. 181/1999"} -->
 
 **ARTIKEL XIII**
 **Übergangsbestimmungen**
@@ -174,7 +174,7 @@ zu eröffnen. Der Bundesminister für Finanzen ist ermächtigt, die bei den Ans�
 (8) Sind zur Begründung des Anspruches auf Sonderruhegeld für Arbeitnehmer, die durch die Erweiterungen des Art. VII auf Grund des Bundesgesetzes BGBl. Nr. 473/1992 neu einbezogen werden, auch vor dem 1. Jänner 1993 liegende Beitragsmonate im Sinne der §§ 225 und 226 des Allgemeinen Sozialversicherungsgesetzes heranzuziehen, so gelten nur jene Beitragsmonate als Beitragsmonate im Sinne des Art. XI Abs. 3, für die bei früherem Inkrafttreten des Bundesgesetzes BGBl. Nr. 473/1992 der Nachtschwerarbeiter-Beitrag zu entrichten gewesen wäre. Abs. 6 Satz 2 ist anzuwenden.
 (9) Die erstmalige Meldung von Personen, die am 1. Jänner 1993 als Versicherte gemeldet sind und Tätigkeiten im Sinne des Art. VII Abs. 2, einer Verordnung nach Art. VII Abs. 3 und 4 oder eines Kollektivvertrages gemäß Art. VII Abs. 6 sowie des Art. XI Abs. 6 ausüben, die durch Art. I des Bundesgesetzes BGBl. Nr. 473/1992 neu einbezogen wurden, ist bis 30. April 1993 zu erstatten.
 (10) Verordnungen auf Grund der Änderungen durch das Bundesgesetz BGBl. Nr. 473/1992 können vor Inkrafttreten dieses Bundesgesetzes erlassen werden. Sie treten jedoch erst mit Inkrafttreten dieses Bundesgesetzes in Kraft.
-(11) Art. XI Abs. 5 ist im Kalenderjahr 1997 nicht anzuwenden.
+(11) Art. XI Abs. 5 ist in den Kalenderjahren 1997, 1998 und 1999 nicht anzuwenden.
 
 ## Art. 14
 <!-- {"label":"Art. 14","id":"NOR12099784","since":"1992-08-05","amended_by":"BGBl. Nr. 473/1992"} -->
