@@ -18,7 +18,7 @@ language_status: "official"
 § 1. Diese Verordnung gilt für die der Aufsicht des Bundesministers für Unterricht und Kunst unterstehenden Schulen.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR12109601","since":"1994-09-01","amended_by":"BGBl. Nr. 746/1994"} -->
+<!-- {"label":"§ 2","id":"NOR12110849","since":"1995-09-01","amended_by":"BGBl. Nr. 719/1995"} -->
 
 § 2. (1) Gemäß § 57 Abs. 1 des Gehaltsgesetzes 1956 werden zugewiesen:
 ---------------------------------------------------------------------
@@ -156,7 +156,7 @@ für Salzburg ! I ! II ! V ! IV ! IV
 ---------------------------------------------------------------------
 Pädagogisches ! ! ! ! !
 Institut des Bundes ! ! ! ! !
-für Steiermark ! I ! I ! I 1) ! II ! - 1)
+für Steiermark ! I ! I ! IV ! II ! I
 ---------------------------------------------------------------------
 Pädagogisches ! ! ! ! !
 Institut des Landes ! ! ! ! !
