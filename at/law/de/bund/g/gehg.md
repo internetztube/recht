@@ -54,6 +54,11 @@ ABSCHNITT X
 
 § 85. Zulagen, auf die ein Beamter am 13. März 1938 auf Grund des § 14 des Gehaltsgesetzes 1927, BGBl. Nr. 105/1928, Anspruch hatte, gebühren ihm neben dem Monatsbezug in gleicher Höhe mit der Maßgabe weiter, daß die Schillingbeträge als Schillingbeträge im Sinne des Schillinggesetzes, StGBl. Nr. 231/1945, zu gelten haben. Die Bestimmungen der §§ 6, 7, 13, 14, 21, 22, 23 und 27 sind sinngemäß anzuwenden.
 
+## § 85c
+<!-- {"label":"§ 85c","id":"NOR12094483","since":"1959-01-01"} -->
+
+§ 85c. (Anm.: Gegenstandslos)
+
 ## § 87
 <!-- {"label":"§ 87","id":"NOR12094262","since":"1956-02-01"} -->
 
