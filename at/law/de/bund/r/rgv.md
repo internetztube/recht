@@ -44,7 +44,7 @@ erwächst.
 (5) Dienstort im Sinne dieser Verordnung ist die Ortsgemeinde, in der die Dienststelle liegt, der der Beamte dauernd zur Dienstleistung zugewiesen ist. Bei Ortsgemeinden mit besonders großer räumlicher Ausdehnung kann der Bundesminister für Finanzen festsetzen, daß als Dienstort nur bestimmte Ortsteile der Ortsgemeinde gelten.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR40010231","since":"1999-01-01","amended_by":"BGBl. I Nr. 94/2000"} -->
+<!-- {"label":"§ 3","id":"NOR40010232","since":"1999-09-01","amended_by":"BGBl. I Nr. 94/2000"} -->
 
 §3. (1) Es werden eingereiht:
 - 1. in die Gebührenstufe 1:
@@ -71,10 +71,10 @@ ausgenommen die Leiter der Verwendungsgruppen L 2b 2, L 2b 3 und L 2a 2,
     - cc) der Verwendungsgruppen M BUO 2 und M ZUO 2 der Funktionsgruppe 2 bis Gehaltsstufe 17,
     - dd) der Verwendungsgruppen M BUO 1 und M ZUO 1 bis Gehaltsstufe 12,
     - ee) der Verwendungsgruppen M BO 2 und M ZO 2 bis Gehaltsstufe 7,
-  - e) Beamte des Post- und Fernmeldewesens
-    - aa) der Verwendungsgruppen PT 9, PT 8 und PT 7,
-    - bb) der Verwendungsgruppen PT 6 und PT 5 bis Gehaltsstufe 12,
-    - cc) der Verwendungsgruppen PT 4, PT 3 und PT 2 (ohne Hochschulbildung) bis Gehaltsstufe 7,
+  - e) Beamte des Post- und Fernmeldewesens und Beamte der Post- und Fernmeldehoheitsverwaltung
+    - aa) der Verwendungsgruppen PT 9, PT 8, PT 7, PF 9, PF 8 und PF 7,
+    - bb) der Verwendungsgruppen PT 6, PT 5, PF 6 und PF 5 bis Gehaltsstufe 12,
+    - cc) der Verwendungsgruppen PT 4, PT 3, PT 2 (ohne Hochschulbildung), PF 4, PF 3 und PF 2 (ohne Hochschulbildung) bis Gehaltsstufe 7,
   - f) Beamte des Krankenpflegedienstes
     - aa) der Verwendungsgruppe K 6 bis Gehaltsstufe 16,
     - bb) der Verwendungsgruppen K 5, K 4 und K 3 bis Gehaltsstufe 12,
@@ -115,12 +115,12 @@ ausgenommen die Leiter der Verwendungsgruppen L 2b 2, L 2b 3 und L 2a 2,
     - cc) der Verwendungsgruppen M BO 2 und M ZO 2 der Grundlaufbahn und der Funktionsgruppen 1 und 2 in den Gehaltsstufen 8 bis 17,
     - dd) der Verwendungsgruppen M BO 2 und M ZO 2 der Funktionsgruppen 3 bis 9 in den Gehaltsstufen 8 bis 15,
     - ee) der Verwendungsgruppen M BO 1 und M ZO 1 bis Gehaltsstufe 10,
-  - i) Beamte des Post- und Fernmeldewesens
-    - aa) der Verwendungsgruppen PT 6 und PT 5 ab der Gehaltsstufe 13,
-    - bb) der Verwendungsgruppe PT 4 ab der Gehaltsstufe 8,
-    - cc) der Verwendungsgruppe PT 3 in den Gehaltsstufen 8 bis 17 (erstes und zweites Jahr),
-    - dd) in der Verwendungsgruppe PT 2 (ohne Hochschulbildung) in den Gehaltsstufen 8 bis 15,
-    - ee) der Verwendungsgruppen PT 2 (mit Hochschulbildung) und PT 1 bis Gehaltsstufe 10,
+  - i) Beamte des Post- und Fernmeldewesens und Beamte der Post- und Fernmeldehoheitsverwaltung
+    - aa) der Verwendungsgruppen PT 6, PT 5, PF 6 und PF 5 ab der Gehaltsstufe 13,
+    - bb) der Verwendungsgruppen PT 4 und PF 4 ab der Gehaltsstufe 8,
+    - cc) der Verwendungsgruppen PT 3 und PF 3 in den Gehaltsstufen 8 bis 17 (erstes und zweites Jahr),
+    - dd) in den Verwendungsgruppen PT 2 (ohne Hochschulbildung) und PF 2 (ohne Hochschulbildung) in den Gehaltsstufen 8 bis 15,
+    - ee) der Verwendungsgruppen PT 2 (mit Hochschulbildung), PT 1, PF 2 (mit Hochschulbildung) und PF 1 bis Gehaltsstufe 10,
   - j) Beamte des Krankenpflegedienstes
     - aa) der Verwendungsgruppe K 6 ab der Gehaltsstufe 17,
     - bb) der Verwendungsgruppen K 5, K 4 und K 3 ab der Gehaltsstufe 13,
@@ -157,9 +157,10 @@ ausgenommen die Leiter der Verwendungsgruppen L 2b 2, L 2b 3 und L 2a 2,
     - bb) der Verwendungsgruppe L 2a 2 ab der Gehaltsstufe 11,
     - cc) der Verwendungsgruppe L 1 bis Gehaltsstufe 17,
     - dd) der Verwendungsgruppe L PA bis Gehaltsstufe 14,
-  - f) Beamte des Schulaufsichtsdienstes
+  - f) Schulaufsichtsbeamte und Beamte des Schulaufsichtsdienstes
     - aa) der VerwendungsgruppeS 2 in den Gehaltsstufen 3 bis 8 (erstes Jahr),
     - bb) der VerwendungsgruppeS 1 bis Gehaltsstufe 3,
+    - cc) der Verwendungsgruppen SI 1, FI 1, SI 2 und FI 2 in der Fixgehaltsstufe 1,
   - g) Beamte des Exekutivdienstes
     - aa) der Verwendungsgruppe E 1 der Grundlaufbahn und der Funktionsgruppen 1 und 2 ab der Gehaltsstufe 18,
     - bb) der Verwendungsgruppe E 1 der Funktionsgruppen 3 bis 8 in den Gehaltsstufen 16 bis 19 (erstes bis viertes Jahr),
@@ -167,10 +168,10 @@ ausgenommen die Leiter der Verwendungsgruppen L 2b 2, L 2b 3 und L 2a 2,
   - h) Militärpersonen
     - aa) der Verwendungsgruppen M BO 2 und M ZO 2 der Grundlaufbahn und der Funktionsgruppen 1 und 2 ab der Gehaltsstufe 18, der Funktionsgruppen 3 bis 8 in den Gehaltsstufen 16 bis 19 (erstes bis viertes Jahr), der Funktionsgruppe 9 in den Gehaltsstufen 16 bis 18,
     - bb) der Verwendungsgruppen M BO 1 und M ZO 1 der Grundlaufbahn und der Funktionsgruppe 1 in den Gehaltsstufen 11 bis 16 und der Funktionsgruppen 2 bis 7 in den Gehaltsstufen 11 und 12,
-  - i) Beamte des Post- und Fernmeldewesens
-    - aa) der Verwendungsgruppe PT 3 ab der Gehaltsstufe 17 (drittes Jahr),
-    - bb) der Verwendungsgruppe PT 2 (ohne Hochschulbildung) in den Gehaltsstufen 16 und 17 und in der außerordentlichen Vorrückung (erstes bis drittes Jahr),
-    - cc) der Verwendungsgruppen PT 2 (mit Hochschulbildung) und PT 1 in den Gehaltsstufen 11 und 12,
+  - i) Beamte des Post- und Fernmeldewesens und Beamte der Post- und Fernmeldehoheitsverwaltung
+    - aa) der Verwendungsgruppen PT 3 und PF 3 ab der Gehaltsstufe 17 (drittes Jahr),
+    - bb) der Verwendungsgruppen PT 2 (ohne Hochschulbildung) und PF 2 (ohne Hochschulbildung) in den Gehaltsstufen 16 und 17 und in der außerordentlichen Vorrückung (erstes bis drittes Jahr),
+    - cc) der Verwendungsgruppen PT 2 (mit Hochschulbildung), PT 1, PF 2 (mit Hochschulbildung) und PF 1 in den Gehaltsstufen 11 und 12,
   - j) Beamte des Krankenpflegedienstes der Verwendungsgruppen K 2 und K 1 ab der Gehaltsstufe 18,
   - k) Beamte der Allgemeinen Verwaltung der Dienstklasse VI ab der Gehaltsstufe 6 und der Dienstklasse VII bis Gehaltsstufe 6,
   - l) Wachebeamte der Verwendungsgruppe W 1 der Dienstklasse VI ab der Gehaltsstufe 6 und der Dienstklasse VII bis Gehaltsstufe 6,
@@ -191,9 +192,10 @@ ausgenommen die Leiter der Verwendungsgruppen L 2b 2, L 2b 3 und L 2a 2,
   - d) Leiter
     - aa) der Verwendungsgruppe L 1 ab der Gehaltsstufe 18,
     - bb) der Verwendungsgruppe L PA ab der Gehaltsstufe 15,
-  - e) Beamte des Schulaufsichtsdienstes
+  - e) Schulaufsichtsbeamte und Beamte des Schulaufsichtsdienstes
     - aa) der VerwendungsgruppeS 2 ab der Gehaltsstufe 8 (zweites Jahr),
     - bb) der VerwendungsgruppeS 1 ab der Gehaltsstufe 4,
+    - cc) der Verwendungsgruppen SI 1, FI 1, SI 2 und FI 2 ab der Fixgehaltsstufe 2,
   - f) Beamte des Exekutivdienstes der Verwendungsgruppe E 1
     - aa) der Funktionsgruppen 3 bis 8 ab der Gehaltsstufe 19 (fünftes Jahr) und
     - bb) der Funktionsgruppen 9 bis 11 in der Gehaltsstufe 19,
@@ -202,8 +204,8 @@ ausgenommen die Leiter der Verwendungsgruppen L 2b 2, L 2b 3 und L 2a 2,
     - bb) der Verwendungsgruppen M BO 1 und M ZO 1 der Grundlaufbahn und der Funktionsgruppe 1 ab der Gehaltsstufe 17,
     - cc) der Verwendungsgruppen M BO 1 und M ZO 1 der Funktionsgruppen 2 bis 7 ab der Gehaltsstufe 13 und der Funktionsgruppen 8 und 9,
   - h) Beamte des Post- und Fernmeldewesens
-    - aa) der Verwendungsgruppe PT 2 (ohne Hochschulbildung) ab der außerordentlichen Vorrückung (viertes Jahr)
-    - bb) der Verwendungsgruppen PT 2 (mit Hochschulbildung) und PT 1 ab der Gehaltsstufe 13,
+    - aa) der Verwendungsgruppen PT 2 (ohne Hochschulbildung) und PF 2 (ohne Hochschulbildung) ab der außerordentlichen Vorrückung (viertes Jahr),
+    - bb) der Verwendungsgruppen PT 2 (mit Hochschulbildung), PT 1, PF 2 (mit Hochschulbildung) und PF 1 ab der Gehaltsstufe 13,
   - i) Beamte der Allgemeinen Verwaltung der Dienstklasse VII ab der Gehaltsstufe 7 und der Dienstklassen VIII und IX,
   - j) Wachebeamte der Verwendungsgruppe W 1 der Dienstklasse VII ab der Gehaltsstufe 7 und der Dienstklasse VIII,
   - k) Berufsoffiziere der Dienstklasse VII ab der Gehaltsstufe 7 und der Dienstklassen VIII und IX.
