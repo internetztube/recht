@@ -635,11 +635,12 @@ Soll gleichzeitig mit der Eröffnung des Konkurses über das Vermögen einer Han
 §68. Nach der Auflösung einer juristischen Person oder einer Handelsgesellschaft ist die Eröffnung eines Konkurses zulässig, solange das Vermögen nicht verteilt ist.
 
 ## § 69
-<!-- {"label":"§ 69","id":"NOR40030113","since":"2002-07-01","amended_by":"BGBl. I Nr. 75/2002"} -->
+<!-- {"label":"§ 69","id":"NOR40036025","since":"2002-10-05","amended_by":"BGBl. I Nr. 156/2002"} -->
 
 Antrag des Schuldners §69.
 (1) Auf Antrag des Schuldners ist der Konkurs sofort zu eröffnen. Die vom Schuldner an das Gericht erstattete Anzeige von der Zahlungseinstellung gilt als Antrag. Im Beschluss auf Eröffnung des Konkurses ist jedenfalls das Vorliegen der Voraussetzungen für die örtliche Zuständigkeit zu begründen.
 (2) Liegen die Voraussetzungen für die Konkurseröffnung (§§66 und 67) vor, so ist diese ohne schuldhaftes Zögern, spätestens aber sechzig Tage nach dem Eintritt der Zahlungsunfähigkeit zu beantragen. Schuldhaft verzögert ist der Antrag nicht, wenn die Eröffnung eines Ausgleichsverfahrens sorgfältig betrieben worden ist.
+(2a) Bei einer durch eine Naturkatastrophe (Hochwasser, Lawine, Schneedruck, Erdrutsch, Bergsturz, Orkan, Erdbeben oder ähnliche Katastrophe vergleichbarer Tragweite) eingetretenen Zahlungsunfähigkeit verlängert sich die Frist des Abs.2 auf 120 Tage.
 (3) Die Verpflichtung nach Abs.2 trifft natürliche Personen, die persönlich haftenden Gesellschafter und Liquidatoren einer Handelsgesellschaft und die organschaftlichen Vertreter juristischer Personen. Ist eine solche Person nicht voll handlungsfähig, so trifft diese Verpflichtung ihre gesetzlichen Vertreter. Ist ein zur Vertretung Berufener seinerseits Handelsgesellschaft oder juristische Person oder setzt sich die Verbindung in dieser Art fort, so gilt der erste Satz entsprechend.
 (4) Geht der Antrag nicht von allen natürlichen Personen aus, deren Antragspflicht sich aus Abs.3 ergibt, so sind die übrigen über den Antrag zu vernehmen. Ist ein Einverständnis über den Antrag nicht zu erzielen oder die rechtzeitige Vernehmung nicht möglich, so ist der Konkurs nur dann zu eröffnen, wenn die Zahlungsunfähigkeit glaubhaft gemacht wird. Gleiches gilt, wenn die Eröffnung des Konkurses über eine Verlassenschaft nicht von allen Erben beantragt wird.
 
