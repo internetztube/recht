@@ -4406,6 +4406,14 @@ Die Rechtskraft bereits ergangener Entscheidungen steht dem nicht entgegen. Pers
   - – 1. Jänner 1958 bis 31. Dezember 1958 58. Lebensjahr;
   - – 1. Jänner 1959 bis 31. Dezember 1959 59. Lebensjahr.
 
+## § 308
+<!-- {"label":"§ 308","id":"NOR40061371","since":"2004-12-31","amended_by":"BGBl. I Nr. 156/2004"} -->
+
+**Schlussbestimmungen zu Art. 4 des Bundesgesetzes BGBl. I Nr. 156/2004**
+§ 308. (1) § 93 Abs. 2a, 4 und 9 in der Fassung des Bundesgesetzes BGBl. I Nr. 156/2004 tritt mit 1. Jänner 2005 in Kraft.
+(2) Die §§ 14f Abs. 1 Z 1 bis 3, 27 Abs. 1 Z 1, 29 Abs. 1 und 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 156/2004 treten mit 1. Jänner 2005 in Kraft und mit Ablauf des 31. Dezember 2008 außer Kraft. Mit Ablauf des 31. Dezember 2008 treten die genannten Bestimmungen in der am 31. Dezember 2004 in Geltung gestandenen Fassung wieder in Kraft.
+(3) § 92 Abs. 3 vierter und fünfter Satz treten mit Ablauf des 31. Dezember 2004 außer Kraft.
+
 ## Art. 2
 <!-- {"label":"Art. 2","id":"NOR12161291","since":"1993-07-01","amended_by":"BGBl. Nr. 336/1993"} -->
 
