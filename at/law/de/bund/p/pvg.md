@@ -99,7 +99,7 @@ Wer im Sinne dieses Bundesgesetzes als Leiter der zusammengefaßten Dienststelle
 (4) Ein Bundesbediensteter (ausgenommen Lehrling des Bundes) gehört im Sinne dieses Bundesgesetzes jener Dienststelle an, der er zur dauernden Dienstleistung zugewiesen ist. Der vom Dienst befreite, enthobene, vorübergehend einer anderen Dienststelle zur Dienstleistung zugewiesene oder sonst abwesende Bundesbedienstete bleibt Angehöriger dieser Dienststelle. Ein Lehrling gehört jener Dienststelle an, in der er überwiegend ausgebildet wird.
 
 ## § 9
-<!-- {"label":"§ 9","id":"NOR12117571","since":"1999-07-01","amended_by":"BGBl. I Nr. 127/1999"} -->
+<!-- {"label":"§ 9","id":"NOR40048687","since":"2004-01-01","amended_by":"BGBl. I Nr. 130/2003"} -->
 
 § 9. (1) Der Dienststellenausschuß ist zur Erfüllung aller jener im § 2 umschriebenen Aufgaben berufen, die nicht ausdrücklich anderen Einrichtungen der Personalvertretung vorbehalten sind. Dabei sind beabsichtigte Maßnahmen vor ihrer Durchführung mit dem Ziel einer Verständigung gemäß § 10 rechtzeitig und eingehend mit dem Dienststellenausschuß zu verhandeln. In diesem Sinne obliegt dem Dienststellenausschuß insbesondere die Mitwirkung:
 - a) bei der Durchführung und Überwachung der Einhaltung von Vorschriften und Anordnungen über den Dienstnehmerschutz und die Sozialversicherung; in diesen Belangen kann erforderlichenfalls die zuständige Aufsichtsbehörde angerufen werden;
@@ -137,9 +137,7 @@ bei der Anordnung von mehr als zwölf Überstunden für einen Bediensteten, wenn
 - m) bei der Bestellung und Abberufung von Sicherheitsfachkräften (sicherheitstechnischen Zentren), Arbeitsmedizinern (arbeitsmedizinischen Zentren) sowie von Personen, die für die Erste Hilfe, die Brandbekämpfung und Evakuierung zuständig sind.
 (3) Dem Dienststellenausschuß sind schriftlich mitzuteilen:
 - a) die Aufnahme und die Angabe, ob diese zur Vertretung erfolgt, die Dienstzuteilung, die Versetzung, die Betrauung eines Bediensteten mit einer Vorgesetztenfunktion und die Abberufung von der bisherigen Verwendung (Funktion), und zwar bevor eine solche Verfügung getroffen wird, sowie die vorübergehende, mindestens 29 aufeinanderfolgende Kalendertage dauernde vertretungsweise oder provisorische Verwendung in einer Vorgesetztenfunktion nach Ablauf dieser Frist, soweit diese Verwendung nicht auf Grund einer ständigen Vertretungsregelung erfolgt;
-- b) die Absicht
-  - aa) einen Antrag auf Umwandlung des Dienstverhältnisses eines Universitäts(Hochschul)assistenten in ein Dienstverhältnis auf unbestimmte Zeit nicht zu befürworten,
-  - bb) einen Vertragsassistenten nicht mehr weiterzubestellen;
+- b) Anträge auf Zuordnung von Arbeitsplätzen zu den Grundlaufbahnen und Funktionsgruppen der einzelnen Verwendungsgruppen;
 - c) die beabsichtigte Erstattung einer Disziplinaranzeige oder die beabsichtigte Erlassung einer Disziplinarverfügung und die Art der Beendigung des Disziplinarverfahrens;
 - d) eine Unfallsanzeige;
 - e) die Versetzung eines Bediensteten in den Ruhestand, sofern sie gesetzlich vorgeschrieben ist;
@@ -149,7 +147,7 @@ bei der Anordnung von mehr als zwölf Überstunden für einen Bediensteten, wenn
 - i) in jedem Kalenderjahr einmal das Personalverzeichnis oder die automationsunterstützt aufgezeichneten Dienstnehmerdaten im Umfang der im Personalverzeichnis enthaltenen Daten;
 - j) die Bediensteten, die sich zur Leistung von über die zulässige Wochendienstzeit hinausgehenden längeren Diensten bereit erklärt haben;
 - k) die Verständigung vom Angebot eines Ersatzarbeitsplatzes bei einer wegen Bedarfsmangels möglichen Kündigung;
-- l) die beabsichtigte Ausgliederung, Auflassung oder Zusammenlegung von Dienststellen.
+- l) die beabsichtigte Ausgliederung, Auflassung oder Zusammenlegung von Dienststellen oder die beabsichtigte Auflassung von Arbeitsplätzen.
 Die Mitteilung einer beabsichtigten Aufnahme, Versetzung oder Betrauung mit einer Vorgesetztenfunktion hat spätestens zwei Wochen vor ihrer Durchführung zu erfolgen; in den übrigen Fällen der lit. a sowie in den Fällen der lit. b und e hat die Mitteilung spätestens zwei Wochen vor ihrer Durchführung, in Dringlichkeitsfällen jedoch spätestens am Tage ihres Wirksamkeitsbeginns zu erfolgen. Im Fall der lit. l hat die Mitteilung ehestmöglich, jedenfalls aber so rechtzeitig vor der Maßnahme zu erfolgen, daß eine Beratung über deren Gestaltung noch durchgeführt werden kann.
 (4) Weiters obliegt es dem Dienststellenausschuß:
 - a) Anregungen zu geben und Vorschläge zu erstatten, mit dem Ziele, zum allgemeinen Nutzen und im Interesse der Bediensteten den Dienstbetrieb zu fördern;
@@ -532,17 +530,6 @@ Sonderbestimmungen für Bundeslehrer
 § 36. (1) Der Wirkungsbereich des Zentralausschusses beim Bundesministerium für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft erstreckt sich hinsichtlich jener Bundeslehrer an den diesem Bundesministerium unterstellten Schulen insoweit auf das Bundesministerium für Bildung, Wissenschaft und Kultur, als letzteres Bundesministerium für Angelegenheiten dieser Bundeslehrer zuständig ist.
 (2) § 9 Abs. 1 lit. h findet auf Lehrer keine Anwendung, wenn es sich um Mehrdienstleistungen handelt, zu deren Übernahme sie auf Grund dienstrechtlicher Vorschriften verpflichtet sind.
 
-## § 36a
-<!-- {"label":"§ 36a","id":"NOR40019965","since":"2001-09-30"} -->
-
-**ABSCHNITT IIa**
-**Sonderbestimmungen für Universitäten und für Universitäten der Künste**
-§ 36a. (1) An Universitäten (Universitäten der Künste), deren Organe nach den Bestimmungen des Bundesgesetzes über die Organisation der Universitäten, BGBl. Nr. 805/1993, (Bundesgesetz über die Organisation der Universitäten der Künste, BGBl. I Nr. 130/1998), eingerichtet sind,
-- 1. sind Anträge und Maßnahmen eines Dekans oder Studiendekans sowie Stellungnahmen des Fakultäts(Universitäts)kollegiums gemäß den §§ 176 und 178 BDG 1979 den Anträgen und Maßnahmen des Dienststellenleiters gleichzuhalten,
-- 2. gilt § 41 für Angelegenheiten im Sinne des § 9, die von den Universitäten (Universitäten der Künste) weisungsfrei (autonom) zu besorgen sind, mit der Maßgabe, daß in Abs. 4 an die Stelle des Leiters der Zentralstelle der Rektor tritt, Abs. 6 nicht anzuwenden ist und in den Abs. 8 und 9 an die Stelle des Zentralausschusses der zuständige Dienststellenausschuß tritt.
-(2) An Universitäten der Künste, deren Organe nach den Bestimmungen des Kunsthochschul-Organisationsgesetzes, BGBl. Nr. 54/1970, eingerichtet sind, sind Anträge und Maßnahmen des zuständigen Kollegialorgans (der zuständigen akademischen Behörde) den Anträgen und Maßnahmen des Dienststellenleiters gleichzuhalten.
-(3) Auf Wissenschaftliche (Künstlerische) Mitarbeiter (§ 6 des Bundesgesetzes über die Abgeltung von wissenschaftlichen und künstlerischen Tätigkeiten an Universitäten und Universitäten der Künste) sind die Bestimmungen dieses Bundesgesetzes sinngemäß anzuwenden. Deren Vertretung ist von den für die Universitätslehrer zuständigen Organen der Personalvertretung wahrzunehmen.
-
 ## § 37
 <!-- {"label":"§ 37","id":"NOR12108836","since":"1994-01-01","amended_by":"BGBl. Nr. 389/1994"} -->
 
@@ -715,21 +702,6 @@ Der nach § 11 Abs. 1 Z 4 lit. b in der bisherigen Fassung eingerichtete Fachaus
 (1) (Anm.: Vollziehungsklausel; lautet wie §44 Abs.1 PVG)
 (2) (Anm.: Zu den §§42 und 44 PVG BGBl. Nr.133/1967)
 Mit der Vollziehung des Artikels I Z44 (Anm.: das ist §42 PVG) sind, soweit sie nicht den Ländern obliegt, der Bundesminister für Unterricht und Kunst, sofern aber Landeslehrer an land- und forstwirtschaftlichen Berufs- und Fachschulen betroffen sind, der Bundesminister für Land- und Forstwirtschaft betraut.
-
-## Art. 11
-<!-- {"label":"Art. 11","id":"NOR12161454","since":"1988-10-01"} -->
-
-Artikel XI
-Übergangsbestimmungen
-zum Bundes-Personalvertretungsgesetz
-(zu § 9 PVG)
-Dem Dienststellenausschuß ist schriftlich mitzuteilen, wenn beabsichtigt ist,
-- 1. einem Antrag eines Universitäts(Hochschul)assistenten gemäß Art. VI auf
-  - a) Überleitung,
-  - b) Verlängerung des Dienstverhältnisses oder
-  - c) Weiterbestellung
-nicht stattzugeben oder
-- 2. im Falle des Art. VI Abs. 12 die dort vorgesehene Feststellung nicht zu treffen.
 
 ## Art. 13
 <!-- {"label":"Art. 13","id":"NOR12161630","since":"1999-07-01","amended_by":"BGBl. I Nr. 127/1999"} -->
