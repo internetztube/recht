@@ -1,0 +1,128 @@
+---
+title: "Rechtsanwaltstarifgesetz"
+short: "RATG"
+type: "bundesgesetze"
+first_published: "BGBl. Nr. 189/1969"
+source_id: "10002143"
+country: "at"
+level: "bund"
+language: "de"
+language_status: "official"
+---
+
+# Rechtsanwaltstarifgesetz
+
+## § 1
+<!-- {"label":"§ 1","id":"NOR40016640","since":"1969-07-01"} -->
+
+Gegenstand des Tarifs
+§ 1. (1) Die Rechtsanwälte haben im zivilgerichtlichen Verfahren und im schiedsrichterlichen Verfahren nach den §§ 577 ff. der Zivilprozeßordnung sowie in Strafverfahren über eine Privatanklage und für die Vertretung von Privatbeteiligten Anspruch auf Entlohnung nach Maßgabe der folgenden Bestimmungen und des angeschlossenen, einen Bestandteil dieses Bundesgesetzes bildenden Tarifs.
+(2) Die Vorschriften dieses Bundesgesetzes gelten, soweit im folgenden nicht anderes bestimmt wird, sowohl im Verhältnis zwischen dem Rechtsanwalt und der von ihm vertretenen Partei als auch bei Bestimmung der Kosten, die der Gegner zu ersetzen hat, und zwar auch dann, wenn dem Rechtsanwalt in eigener Sache Kosten vom Gegner zu ersetzen sind. Sie gelten auch dann, wenn die darin bezeichneten Leistungen von Notaren verrichtet werden, sofern der Notar zu einer solchen Leistung befugt und die Entlohnung nicht im Notariatstarif oder im Tarif über die Entlohnung der Notare als Beauftragte des Gerichtes geregelt ist.
+
+## § 2
+<!-- {"label":"§ 2","id":"NOR40016641","since":"1969-07-01"} -->
+
+**Einschränkung der Geltung des Tarifs**
+§ 2. (1) Durch den Tarif wird das Recht der freien Vereinbarung nicht berührt.
+(2) Auch wenn eine Entlohnung nicht vereinbart wurde, kann der Rechtsanwalt einen durch besondere Umstände oder durch eine von seiner Partei veranlaßte besondere Inanspruchnahme gerechtfertigten höheren Anspruch als im Tarif vorgesehen gegen diese Partei geltend machen.
+
+## § 4
+<!-- {"label":"§ 4","id":"NOR40016643","since":"1969-07-01"} -->
+
+§ 4. Die Bemessungsgrundlage (§ 3) richtet sich, soweit im folgenden nicht anderes bestimmt wird, nach den Vorschriften der §§ 54 bis 59 der Jurisdiktionsnorm.
+
+## § 5
+<!-- {"label":"§ 5","id":"NOR40016644","since":"1969-07-01"} -->
+
+§ 5. (1) Wird nur ein Teil einer Kapitalsforderung begehrt, so ist nur der eingeklagte Teil maßgebend. Wird der Überschuß in Anspruch genommen, der sich aus der Vergleichung der Forderungen ergibt, die beiden Parteien gegeneinander zustehen, so ist der Betrag des eingeklagten Überschusses maßgebend.
+(2) Streitigkeiten nach § 37 der Exekutionsordnung sind nach dem Wert des Anspruches (§ 13) zu bewerten, wegen dessen Exekution geführt wird, wenn aber die in Exekution gezogenen Sachen einen geringeren Wert haben, nach diesem. Richtet sich die Klage gegen mehrere Beklagte und wird über die Verpflichtung zum Kostenersatz in einer Entscheidung erkannt, so hat für gemeinschaftliche Leistungen als Bemessungsgrundlage der höchste der Ansprüche, wenn aber der Wert der in Exekution gezogenen Sachen geringer ist, dieser zu gelten. Die Kosten sind nach dem Verhältnis der für die einzelnen Beklagten maßgebenden Streitwerte aufzuteilen.
+
+## § 6
+<!-- {"label":"§ 6","id":"NOR40016645","since":"1969-07-01"} -->
+
+§ 6. Ansprüche in ausländischer Währung sind nach dem Kurs im Zeitpunkt der Entscheidung oder des Vergleiches über die Verpflichtung zum Kostenersatz zu bewerten.
+
+## § 7
+<!-- {"label":"§ 7","id":"NOR40016646","since":"1969-07-01"} -->
+
+§ 7. Findet der Beklagte die Bewertung des Streitgegenstandes nach den §§ 56 oder 59 der Jurisdiktionsnorm durch den Kläger zu hoch oder zu niedrig, so kann er spätestens bei der ersten zu mündlichen Streitverhandlung bestimmten Tagsatzung die Bewertung bemängeln. Das Gericht hat mangels einer Einigung der Parteien, möglichst ohne weitere Erhebungen und ohne die Erledigung wesentlich zu verzögern oder Kosten zu verursachen, den Streitgegenstand für die Anwendung dieses Bundesgesetzes im Rahmen der von den Parteien behaupteten Beträge zu bewerten. Dieser Beschluß kann durch ein Rechtsmittel nicht angefochten werden.
+
+## § 8
+<!-- {"label":"§ 8","id":"NOR40016647","since":"1969-07-01"} -->
+
+§ 8. (1) Ändert sich im Lauf eines Prozesses der Wert eines nicht in Geld bestehenden Streitgegenstandes derart, daß die vom Kläger nach den §§ 56 oder 59 der Jurisdiktionsnorm vorgenommene Bewertung den gegenwärtigen Wertverhältnissen offenbar nicht mehr entspricht, so ist mangels einer Einigung der Parteien die Bemessungsgrundlage auf Antrag einer Partei vom Gericht nach § 7 neu festzusetzen. Im Verfahren vor dem Revisionsgericht kann dieser Antrag in der Revisionsschrift oder in der Revisionsbeantwortung gestellt werden; wenn der Antrag in der Revisionsbeantwortung gestellt wird, kann das Revisionsgericht eine Äußerung des Revisionswerbers einholen.
+(2) Wurde im Lauf eines Prozesses die Bemessungsgrundlage nach Abs. 1 geändert, so ist bei Bestimmung der Kosten des gesamten dieser Kostenbestimmung vorangegangenen Verfahrens der im Zeitpunkt der Entscheidung oder des Vergleiches über die Verpflichtung zum Kostenersatz geltende Streitwert maßgebend.
+(3) Abs. 2 gilt auch im Rechtsmittelverfahren, für die Kosten der im Instanzenzug untergeordneten Gerichte jedoch nur dann, wenn diese Kosten von dem Gericht höherer Instanz bestimmt werden. Wurden die Entscheidungen untergeordneter Gerichte im Instanzenzug ganz oder teilweise aufgehoben, so ist der neuen Entscheidung über die Hauptsache auch bei der Bestimmung der Kosten jener Gerichte, deren Entscheidungen aufgehoben worden sind, der zuletzt festgesetzte Streitwert zugrunde zu legen.
+(4) Abs. 3 gilt auch dann, wenn der nach § 6 für die Bewertung maßgebende Umrechnungskurs sich während des Instanzenzuges geändert hat.
+
+## § 15
+<!-- {"label":"§ 15","id":"NOR40016654","since":"1969-07-01"} -->
+
+**Erhöhung der Entlohnung bei mehreren Personen**
+§ 15. Dem Rechtsanwalt gebührt eine Erhöhung seiner Entlohnung, wenn er in einer Rechtssache (§ 1) mehrere Personen vertritt oder mehreren Personen gegenübersteht. Die Erhöhung beträgt:
+- a) wenn nur auf einer Seite zwei vom Rechtsanwalt vertretene oder ihm gegenüberstehende Personen vorhanden sind 10 v. H.,
+- b) für jede weitere von ihm vertretene und für jede weitere ihm gegenüberstehende Person je 5 v. H.,
+jedoch nie mehr als insgesamt 50 v. H. der Verdienstsumme einschließlich des Einheitssatzes; Reisekosten, Entschädigung für Zeitversäumnis und sonstige Auslagen zählen hiebei nicht zur Verdienstsumme.
+
+## § 17
+<!-- {"label":"§ 17","id":"NOR40016656","since":"1969-07-01"} -->
+
+**Besorgung mehrerer Geschäfte während einer Reise**
+§ 17. Bei Besorgung mehrerer Geschäfte während einer Reise sind die Reisekosten auf die einzelnen Geschäfte im Verhältnis der Bemessungsgrundlagen zu verteilen.
+
+## § 18
+<!-- {"label":"§ 18","id":"NOR40016657","since":"1969-07-01"} -->
+
+**Kostenverzeichnisse**
+§ 18. Der Rechtsanwalt hat für die Verfassung des Kostenverzeichnisses oder der Honorarnote an die von ihm vertretene Partei keinen Anspruch auf Entlohnung.
+
+## § 19
+<!-- {"label":"§ 19","id":"NOR40016658","since":"1969-07-01"} -->
+
+**Entlohnung bei gemeinschaftlicher Tätigkeit mehrerer Rechtsanwälte**
+§ 19. Für Leistungen, die von einer Partei mehreren Rechtsanwälten gemeinschaftlich übertragen werden, hat jeder Rechtsanwalt gegenüber der von ihm vertretenen Partei für seine Leistungen den vollen Anspruch nach dem Tarif.
+
+## § 20
+<!-- {"label":"§ 20","id":"NOR40016659","since":"1969-07-01"} -->
+
+**Zustellungsbevollmächtigter**
+§ 20. Der Rechtsanwalt, der zum Zustellungsbevollmächtigten bestellt worden ist, hat bloß Anspruch auf Vergütung der Auslagen für die Übersendung von Schriftstücken und auf die Entlohnung für die Verfassung und Abfertigung von Briefen.
+
+## § 21
+<!-- {"label":"§ 21","id":"NOR40016660","since":"1969-07-01"} -->
+
+**Prüfung durch das Gericht; Entlohnung über das Maß des Tarifs**
+§ 21. (1) Die richterliche Befugnis, die Notwendigkeit und Zweckmäßigkeit der einzelnen Leistungen zu prüfen, bleibt unberührt. Wenn im einzelnen Falle die Leistung des Rechtsanwaltes nach Umfang oder Art den Durchschnitt erheblich übersteigt, ist die Entlohnung dafür unabhängig vom Tarif, insbesondere unter Berücksichtigung der aufgewendeten Zeit und Mühe, angemessen festzusetzen.
+(2) Unter die Ansätze des Tarifs darf, auch bei gerichtlicher Bestimmung der Entlohnung für Leistungen gleicher oder ähnlicher Art, die dem Tarif nicht unterliegen, nur heruntergegangen werden, wenn der Rechtsanwalt keine höhere Entlohnung verlangt.
+
+## § 22
+<!-- {"label":"§ 22","id":"NOR40016661","since":"1969-07-01"} -->
+
+**Abgesonderte Schriftsätze**
+§ 22. Im Zivilprozeß und im Exekutions(Sicherungs)verfahren werden Schriftsätze nur dann abgesondert entlohnt, wenn sie mit anderen Schriftsätzen nicht verbunden werden können oder das Gericht ihre abgesonderte Anbringung als notwendig oder als zweckmäßig erkennt.
+
+## § 24
+<!-- {"label":"§ 24","id":"NOR40016664","since":"1969-07-01"} -->
+
+**Abgekürzte Verzeichnung der Kosten**
+**(Normalkostentarif)**
+§ 24. (1) Der Bundesminister für Justiz wird ermächtigt, durch Verordnung eine Berechnung der Entlohnung, die dem Rechtsanwalt für regelmäßig vorkommende Leistungen in einfachen und häufig wiederkehrenden Fällen gebührt, zusammenzustellen (Normalkostentarif). Dieser Tarif darf sich nur erstrecken
+- a) im Zivilprozeß auf Versäumungsurteile,
+- b) im Exekutionsverfahren auf Tagsatzungen zur Ablegung des Offenbarungseides,
+- c) im Zivilprozeß und im Exekutionsverfahren auf Anträge, über die ohne mündliche Verhandlung vom Gericht entschieden wird, mit Ausnahme von Rechtsmitteln.
+(2) In den im Abs. 1 genannten Fällen können die Kosten in der Weise verzeichnet werden, daß der Ersatz der Kosten nach dem Normalkostentarif verlangt wird.
+
+## § 26
+<!-- {"label":"§ 26","id":"NOR40016666","since":"1969-07-01"} -->
+
+Schluß- und Übergangsbestimmungen
+§ 26. (1) Dieses Bundesgesetz tritt mit dem 1. Juli 1969 in Kraft.
+(2) Es ist auf Leistungen der Rechtsanwälte anzuwenden, die nach dem 30. Juni 1969 bewirkt werden, es sei denn, daß die Höhe der Entlohnung mit der Partei vereinbart worden ist.
+(3) Mit dem Inkrafttreten dieses Bundesgesetzes werden aufgehoben:
+- 1. das Bundesgesetz vom 4. Juni 1923, BGBl. Nr. 305, über den Rechtsanwaltstarif,
+- 2. die Verordnung des Bundesministeriums für Justiz vom 14. Jänner 1954, BGBl. Nr. 33, über den Rechtsanwaltstarif, in der Fassung der Verordnung vom 23. August 1961, BGBl. Nr. 218, der Kundmachung vom 30. August 1963, BGBl. Nr. 232, und der Verordnung vom 20. Juli 1964, BGBl. Nr. 177.
+
+## § 27
+<!-- {"label":"§ 27","id":"NOR40016667","since":"1969-07-01"} -->
+
+§ 27. Mit der Vollziehung dieses Bundesgesetzes ist der Bundesminister für Justiz betraut.
