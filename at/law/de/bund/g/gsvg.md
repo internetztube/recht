@@ -4373,6 +4373,23 @@ Die Rechtskraft bereits ergangener Entscheidungen steht dem nicht entgegen. Pers
 (4) § 230 Abs. 3a in der Fassung des Bundesgesetzes BGBl. I Nr. 145/2003 gilt nur für Bestellungen, die nach dem 31. Dezember 2003 erfolgen.
 (5) § 230 Abs. 4a in der Fassung des Bundesgesetzes BGBl. I Nr. 145/2003 gilt nur für Bestellungen, die nach dem 31. Dezember 2003 erfolgen; eine solche Neubestellung darf erst dann vorgenommen werden, wenn die bereits vor dem 1. Jänner 2004 bestellten ständigen StellvertreterInnen des (der) leitenden Angestellten und des leitenden Arztes (der leitenden Ärztin) aus ihrer Funktion ausgeschieden sind.
 
+## § 302
+<!-- {"label":"§ 302","id":"NOR40050455","since":"2004-03-24","amended_by":"BGBl. I Nr. 18/2004"} -->
+
+**Einmalzahlung für das Jahr 2004**
+§ 302. (1) Der Versicherungsträger wird im Jahr 2004 ermächtigt, in den Richtlinien nach § 44 Abs. 4 zum Ausgleich der Auswirkungen nach § 29 Abs. 1 erster Satz in Verbindung mit § 297 Abs. 3 sowie für BezieherInnen von Waisenpensionen Folgendes vorzusehen: Den im § 29 Abs. 1 erster Satz genannten Personen, auf die § 297 Abs. 3 anzuwenden ist, sowie den Beziehern und Bezieherinnen von Waisenpensionen ist ohne Antragstellung eine Einmalzahlung zuzuerkennen, wenn ihr Gesamtpensionseinkommen im Jänner 2004 nach Anwendung des § 3 der Verordnung BGBl. II Nr. 598/2003 den Betrag von 780 € nicht übersteigt. Die Einmalzahlung ist mit 0,6 % des vierzehnfachen Gesamtpensionseinkommens nach Abs. 4 begrenzt; sie ist ehestmöglich, spätestens jedoch zum 1. Juni 2004 auszuzahlen.
+(2) Ergibt sich trotz Anwendung des Abs. 1 ein Unterschiedsbetrag zwischen der Jahresnettopension 2003 einschließlich des Wertausgleiches und der Jahresnettopension 2004, so erhöht sich die Einmalzahlung um diesen Unterschiedsbetrag.
+(3) Abweichend von § 44 Abs. 2 sind im Jahr 2004 die für Einmalzahlungen notwendigen zusätzlichen Mittel an den Unterstützungsfonds bundesbeitragswirksam zu überweisen.
+(4) Gesamtpensionseinkommen im Sinne des Abs. 1 ist die Summe aller Pensionen aus der gesetzlichen Pensionsversicherung, auf die im Jänner 2004 Anspruch besteht.
+(5) Die Einmalzahlung gilt als Nettoeinkommen im Sinne des § 149 Abs. 3. Von der Einmalzahlung sind keine Beiträge zur Krankenversicherung zu entrichten.
+
+## § 303
+<!-- {"label":"§ 303","id":"NOR40050456","since":"2004-03-24","amended_by":"BGBl. I Nr. 18/2004"} -->
+
+**Ersatzanspruch des Landes**
+§ 303. (1) Hat der Versicherungsträger von der Ermächtigung nach § 302 Gebrauch gemacht, so hat er der Dienststelle eines Landes, die eine der Einmalzahlung vergleichbare Leistung erbracht hat, die erbrachte Leistung bis zur Höhe des nach § 302 Abs. 1 vorgesehenen Betrages zu ersetzen, wenn dies die Dienststelle eines Landes beim Versicherungsträger unter Angabe der Höhe der erbrachten Leistung samt Namen und Versicherungsnummer des Leistungsbeziehers (der Leistungsbezieherin) bis längstens 1. April 2004 geltend macht.
+(2) Der Versicherungsträger hat die Beträge, die er zur Befriedigung des Ersatzanspruches nach Abs. 1 aufgewendet hat, von der Einmalzahlung nach § 302 abzuziehen. Die Zustimmung des Leistungsbeziehers (der Leistungsbezieherin) ist hiefür nicht erforderlich.
+
 ## Art. 2
 <!-- {"label":"Art. 2","id":"NOR12161291","since":"1993-07-01","amended_by":"BGBl. Nr. 336/1993"} -->
 
