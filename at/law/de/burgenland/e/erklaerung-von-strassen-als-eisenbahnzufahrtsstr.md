@@ -13,7 +13,7 @@ language_status: "official"
 # Erklärung von Straßen als Eisenbahnzufahrtsstraßen
 
 ## § 1
-<!-- {"label":"§ 1","id":"LBG40010395","since":"1988-03-02","amended_by":"LGBl. Nr. 13/1988"} -->
+<!-- {"label":"§ 1","id":"LBG40010396","since":"1988-12-22","amended_by":"LGBl. Nr. 67/1988"} -->
 
 A. Im Bezirk Neusiedl am See
 Bahnhöfe
@@ -33,7 +33,7 @@ Von der Pama - Deutsch Jahrndorf Bezirksstraße (Bahn-km. 56,235), bis zur Einfa
 Von der Kittseer Bundesstraße (Bahn-km. 61,340) bis zu Einfahrt zu den Güterdienstanlagen des Bahnhofes Kittsee (Bahn-km. 61.058), 291 Meter.
 - 9. Neusiedl am See:
 Von der Neusiedler Landesstraße km. 36,727 bis zum Aufnahmsgebäude des Bahnhofes Neusiedl am See, 322 Meter.
-- 10. Weiden am See: Von der Hauptstraße in Weiden am See bis zum Bahnhof Weiden am See, 71 Meter.
+- 10. (aufgelassen gem. der Verordnung LGBl. Nr. 67/1988 und außer Kraft mit LGBl. Nr. 67/1988)
 - 11. (aufgelassen gem. der Verordnung LGBl. Nr. 13/1988 und außer Kraft mit LGBl. Nr. 13/1988)
 - 12. (aufgelassen gem. der Verordnung LGBl. Nr. 13/1988 und außer Kraft mit LGBl. Nr. 13/1988)
 - 13. (aufgelassen gem. der Verordnung LGBl. Nr. 13/1988 und außer Kraft mit LGBl. Nr. 13/1988)
@@ -60,8 +60,7 @@ Von der Eisenstädter Bundesstraße in Breitenbrunn bis zum Magazinsplatz des Ba
 - 8. (aufgelassen gem. der Verordnung LGBl. Nr. 12/1960)
 - 9. Neufeld:
 Von der Neufelder Landesstraße bis zum Bahnhof Neufeld, 300 Meter.
-- 10. Müllendorf:
-Von der Zillingtaler Bezirksstraße km. 0,409 bis zum Bahnhofvorplatz, 6. Meter.
+- 10. (aufgelassen gem. der Verordnung LGBl. Nr. 67/1988 und außer Kraft mit LGBl. Nr. 67/1988)
 - 11. Wulkaprodersdorf: Von der Mattersburger Bundesstraße bis zum Bahnhof Wulkaprodersdorf, 430 Meter.)
 C. Im Bezirk Mattersburg
 (Tritt lt. LGBl. Nr. 50/1979 außer Kraft)
@@ -94,8 +93,7 @@ Bahnhöfe
 Von der Rechnitzer Landesstraße bei km. 16,3 bis zum Bahnhofvorplatz, 60 Meter, um 75 m vom Bahnhofsvorplatz bis zum Güterschuppen am Bahnhofsgelände Rechnitz verlängert. Die Länge der Eisenbahnzufahrtsstraße Rechnitz beträgt 135 m.
 - 2. Schachendorf
 Von der Steinamangerer Bundesstraße bei km. 16,1 bis zum Bahnhofvorplatz, 23 Meter
-- 3. Burg:
-Von der Abzweigung des Schandorfer Gemeindeweges bis 8 Meter östlich des Aufnahmsgebäudes des Bahnhofes Burg, 310 Meter.
+- 3. (aufgelassen gem. der Verordnung LGBl. Nr. 67/1988 und außer Kraft mit LGBl. Nr. 67/1988)
 - 4. Hannersdorf:
 Von der Niveaukreuzung bei km. 27,1 bis zum Magazinsplatz des Bahnhofes Hannersdorf, 116 Meter.
 - 5. Großpetersdorf:
