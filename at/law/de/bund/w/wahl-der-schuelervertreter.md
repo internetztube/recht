@@ -13,16 +13,21 @@ language_status: "official"
 # Wahl der Schülervertreter
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR12124903","since":"1993-09-01"} -->
+<!-- {"label":"§ 1","id":"NOR12127291","since":"1997-09-01","amended_by":"BGBl. II Nr. 142/1997"} -->
 
-1. Abschnitt
-Arten der Wahlen und Wahlberechtigte
-Klassensprecher, Jahrgangssprecher
+**1. Abschnitt**
+**Arten der Wahlen und Wahlberechtigte**
+**Klassensprecher, Jahrgangssprecher**
 § 1. (1) Für jede Klasse ab der 5. Schulstufe sind ein Klassensprecher, der an Schulen mit Jahrgangseinteilung als Jahrgangssprecher zu bezeichnen ist, und ein Stellvertreter zu wählen.
 (2) Aktiv und passiv wahlberechtigt sind alle Schüler der betreffenden Klasse oder des betreffenden Jahrganges.
-(3) Abs. 1 gilt nicht:
-- 1. an Schulen mit nur einer Klasse oder einem Jahrgang und
-- 2. an Fachabteilungen mit nur einer Klasse oder einem Jahrgang.
+(Anm.: Abs. 3 aufgehoben durch BGBl. II Nr. 142/1997)
+
+## § 1a
+<!-- {"label":"§ 1a","id":"NOR12127292","since":"1997-09-01","amended_by":"BGBl. II Nr. 142/1997"} -->
+
+**Vertreter der Klassensprecher**
+§ 1a. (1) Für Volksschuloberstufen, für Hauptschulen, für die 5. bis 8. Schulstufen der nach dem Lehrplan der Hauptschulen geführten Sonderschulen und für die Unterstufen der allgemeinbildenden höheren Schulen sind je ein Vertreter der Klassensprecher und ein Stellvertreter zu wählen.
+(2) Aktiv und passiv wahlberechtigt sind die Klassensprecher der betreffenden Schule, an allgemeinbildenden höheren Schulen die Klassensprecher der Unterstufe.
 
 ## § 2
 <!-- {"label":"§ 2","id":"NOR12124904","since":"1993-09-01"} -->
@@ -120,9 +125,9 @@ Klassensprecher, Jahrgangssprecher
 (5) Die Stimme ist gültig abgegeben, wenn der Wählerwille aus dem Stimmzettel eindeutig hervorgeht.
 
 ## § 12
-<!-- {"label":"§ 12","id":"NOR12124914","since":"1993-09-01"} -->
+<!-- {"label":"§ 12","id":"NOR12127293","since":"1997-09-01","amended_by":"BGBl. II Nr. 142/1997"} -->
 
-Wahlergebnis
+**Wahlergebnis**
 § 12. (1) Unmittelbar nach Beendigung der Stimmabgabe hat der Wahlvorsitzende gemeinsam mit zwei von ihm aus dem Kreis der Wahlberechtigten als Wahlzeugen zu bestimmenden Schülern die Gültigkeit der Stimmzettel zu prüfen sowie die Zahl der gültigen und der ungültigen Stimmen, die Reihung der einzelnen Kandidaten und die auf die einzelnen Kandidaten entfallende Zahl an Wahlpunkten festzustellen.
 (2) Erfolgen die Wahlen in den einzelnen Klassen (§ 9 Abs. 3), so obliegen die Aufgaben des Wahlvorsitzenden gemäß Abs. 1 dem Wahlleiter. Dieser hat, sofern es sich nicht um die Wahl des Klassensprechers handelt, gemeinsam mit den Wahlzeugen die Klassenwahlergebnisse dem Wahlvorsitzenden zu übermitteln. Der Wahlvorsitzende hat nach Erhalt sämtlicher Klassenwahlergebnisse gemeinsam mit zwei von ihm aus dem Kreis der Wahlberechtigten als Wahlzeugen zu bestimmenden Schülern die Reihung der einzelnen Kandidaten und die auf die auf die einzelnen Kandidaten entfallende Zahl an Wahlpunkten festzustellen.
 (3) Zum Schülervertreter ist gewählt, wer auf mehr als der Hälfte der Stimmzettel durch die Vergabe der jeweils höchstmöglichen Zahl an Wahlpunkten an erster Stelle gereiht wurde. Erreicht keiner der Kandidaten diese Mehrheit, so ist eine Stichwahl zwischen jenen beiden Kandidaten durchzuführen, die am häufigsten an erster Stelle gereiht wurden. Wäre danach die Stichwahl zwischen mehr als zwei Kandidaten durchzuführen, so entscheidet die Zahl an Wahlpunkten oder, wenn auch danach die Stichwahl zwischen mehr als zwei Kandidaten durchzuführen wäre, das Los, zwischen welchen beiden Kandidaten die Stichwahl durchzuführen ist.
@@ -130,7 +135,7 @@ Wahlergebnis
 (5) Zu den Stellvertretern eines Schulsprechers (§ 4) sind gewählt, wer im ersten Wahlgang die höchste und die zweithöchste Zahl an Wahlpunkten (unter Außerachtlassung der Punktezahl des gemäß Abs. 3 gewählten Schulsprechers) auf sich vereinigt. Bei gleicher Punktezahl entscheidet das Los.
 (6) Zu den Stellvertretern der Vertreter der Schüler im Schulgemeinschaftsausschuß (§ 5) sind gewählt, wer im ersten Wahlgang die dritt- bis fünfthöchste Zahl an Wahlpunkten (unter Außerachtlassung der Punktezahl des gemäß Abs. 3 gewählten Schulsprechers) auf sich vereinigt. Bei gleicher Punktezahl entscheidet das Los.
 (7) Die Feststellungen gemäß Abs. 1 und 2 sowie das Wahlergebnis gemäß Abs. 3 bis 6 sind im Wahlprotokoll festzuhalten und vom Wahlvorsitzenden, von den Wahlzeugen und, im Falle des Abs. 2, vom Wahlleiter zu unterfertigen.
-(8) Das Wahlergebnis ist unverzüglich und auf geeignete Weise in der Schule kundzumachen.
+(8) Das Wahlergebnis ist unverzüglich und auf geeignete Weise in der Schule kundzumachen. Der Schulleiter hat dem gewählten Schülervertreter auf sein Verlangen eine Bestätigung über die Wahl zum Schülervertreter auszustellen.
 (9) Die Wahlakten sind unter Verschluß bis zur nächsten Wahl aufzubewahren.
 
 ## § 13
@@ -142,12 +147,12 @@ Wahlergebnis
 (3) Auf Grund der Anfechtung ist die Wahl so weit für ungültig zu erklären, als durch Rechtswidrigkeiten das Wahlergebnis beeinflußt werden konnte.
 
 ## § 14
-<!-- {"label":"§ 14","id":"NOR12124916","since":"1993-09-01"} -->
+<!-- {"label":"§ 14","id":"NOR12127294","since":"1997-09-01","amended_by":"BGBl. II Nr. 142/1997"} -->
 
-3. Abschnitt
-Besondere Bestimmungen
-§ 14. (1) An Schulen mit nur einer Klasse oder einem Jahrgang (§ 1 Abs. 3 Z 1) haben die gemäß § 4 gewählten Schulsprecher und deren Stellvertreter auch die Funktionen der Klassensprecher oder Jahrgangssprecher und deren Stellvertreter auszuüben.
-(2) An berufsbildenden Schulen, an denen Fachabteilungen mit nur einer Klasse oder einem Jahrgang geführt werden (§ 1 Abs. 3 Z 2), haben die gewählten Abteilungssprecher und deren Stellvertreter auch die Funktionen der Klassensprecher oder Jahrgangssprecher und deren Stellvertreter auszuüben.
+**3. Abschnitt**
+**Besondere Bestimmungen**
+§ 14. (1) An Schulen mit nur einer Klasse oder einem Jahrgang haben die gemäß § 4 gewählten Schulsprecher und deren Stellvertreter abweichend von § 1 auch die Funktionen der Klassensprecher oder Jahrgangssprecher und deren Stellvertreter auszuüben bzw. haben die gemäß § 1 gewählten Klassensprecher und deren Stellvertreter auch die Funktionen der Vertreter der Klassensprecher und deren Stellvertreter auszuüben.
+(2) An berufsbildenden Schulen, an denen Fachabteilungen mit nur einer Klasse oder einem Jahrgang geführt werden, haben die gewählten Abteilungssprecher und deren Stellvertreter abweichend von § 1 auch die Funktion der Klassensprecher oder Jahrgangssprecher und deren Stellvertreter auszuüben.
 (3) An berufsbildenden Schulen, an denen nur eine Fachabteilung geführt wird (§ 2 Abs. 3), haben die gewählten Schulsprecher und deren Stellvertreter auch die Funktionen der Abteilungssprecher und deren Stellvertreter auszuüben.
 
 ## § 15
@@ -211,15 +216,17 @@ Besondere Bestimmungen
 (3) Der Entfall des § 1 Abs. 3, § 1a samt Überschrift, § 12 Abs. 8, § 14 Abs. 1 und 2 sowie Anlage 1 dieser Verordnung in der Fassung der Verordnung BGBl. II Nr. 142/1997 treten mit 1. September 1997 in Kraft.
 
 ## Anl. 1
-<!-- {"label":"Anl. 1","id":"NOR12124925","since":"1993-09-01"} -->
+<!-- {"label":"Anl. 1","id":"NOR12127296","since":"1997-09-01","amended_by":"BGBl. II Nr. 142/1997"} -->
 
-Anlage 1
-------------
+**Anlage 1**
 Stimmzettel für die Wahl der
-- - Klassensprecher/Jahrgangssprecher und deren Stellvertreter
-- - Abteilungssprecher und deren Stellvertreter
-- - Tagessprecher und deren Stellvertreter
-(Anm.: Anlage 1 nicht darstellbar, es wird daher auf die gedruckte Form des BGBl. verwiesen.)
+- – Klassensprecher/Jahrgangssprecher und deren Stellvertreter
+- – Vertreter der Klassensprecher und deren Stellvertreter
+- – Abteilungssprecher und deren Stellvertreter
+- – Tagessprecher und deren Stellvertreter
+| Name des Kandidaten/der Kandidatin | Wahlpunkte |
+| 2 |
+| 1 |
 
 ## Anl. 2
 <!-- {"label":"Anl. 2","id":"NOR12124926","since":"1993-09-01"} -->
