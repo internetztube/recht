@@ -417,11 +417,11 @@ hat es der Bundesminister für Justiz nach Anhörung des Präsidenten des Oberla
 (5) Ist der Leiter der Anstalt, in der an dem Verurteilten zuletzt die Strafe vollzogen worden ist, der Ansicht, daß die Verpflichtung des Verurteilten zur Leistung eines Kostenbeitrages nach Abs. 2 zweiter Fall nicht gemäß Abs. 4 entfällt, so hat er binnen acht Tagen nach der Entlassung beim Vollzugsgericht den Antrag auf Festsetzung eines Kostenbeitrages zu stellen. Das Vollzugsgericht hat über diesen Antrag binnen einem Monat zu entscheiden (§ 16 Abs. 2 Z 1).
 
 ## § 32a
-<!-- {"label":"§ 32a","id":"NOR40023074","since":"2002-01-01","amended_by":"BGBl. I Nr. 130/2001"} -->
+<!-- {"label":"§ 32a","id":"NOR40059308","since":"2005-01-01","amended_by":"BGBl. I Nr. 136/2004"} -->
 
 **Ersatz für besondere Aufwendungen und Schäden am Anstaltsgut**
 § 32a. (1) Führt ein Strafgefangener durch eine Flucht oder vorsätzliche Selbstbeschädigung besondere Aufwendungen herbei, so hat er diese zu ersetzen.
-(2) Würde durch den Ersatz für besondere Aufwendungen (Abs. 1) oder für Schäden, die ein Strafgefangener am Anstaltsgut herbeigeführt und nach den Bestimmungen des bürgerlichen Rechtes zu ersetzen hat, der Unterhalt des Ersatzpflichtigen oder der ihm gegenüber Unterhaltsberechtigten oder sein Fortkommen gefährdet, so ist auf die Geltendmachung von Ersatzansprüchen bis zu einem Betrag von 2 181 Euro ganz oder teilweise zu verzichten. Der Verzicht steht dem Anstaltsleiter zu.
+(2) Würde durch den Ersatz für besondere Aufwendungen (Abs. 1) oder für Schäden, die ein Strafgefangener am Anstaltsgut herbeigeführt und nach den Bestimmungen des bürgerlichen Rechtes zu ersetzen hat, der Unterhalt des Ersatzpflichtigen oder der ihm gegenüber Unterhaltsberechtigten oder sein Fortkommen gefährdet, so ist auf die Geltendmachung von Ersatzansprüchen bis zu einem Betrag von 3 000 Euro ganz oder teilweise zu verzichten. Der Verzicht steht dem Anstaltsleiter zu.
 (3) Zur Sicherung des Ersatzanspruches steht dem Bund schon vor der Entscheidung über den Anspruch ein Zurückbehaltungsrecht an den Verwahrnissen des Strafgefangenen zu. Das Zurückbehaltungsrecht unterliegt den gleichen Beschränkungen, die bei der Eintreibung der zu sichernden Beträge zu beachten sind.
 
 ## § 33
@@ -608,11 +608,11 @@ Höhe der Arbeitsvergütung
 (6) Die Exekutionsordnung regelt, inwieweit der Anspruch auf Arbeitsvergütung sowie daraus herrührende Beträge übertragen, gepfändet oder verpfändet werden dürfen. Der Abs. 2 sowie die §§ 54a und 113 bleiben unberührt.
 
 ## § 54a
-<!-- {"label":"§ 54a","id":"NOR40023080","since":"2002-01-01","amended_by":"BGBl. I Nr. 130/2001"} -->
+<!-- {"label":"§ 54a","id":"NOR40059309","since":"2005-01-01","amended_by":"BGBl. I Nr. 136/2004"} -->
 
-§ 54a. (1) Dem Strafgefangenen stehen das Hausgeld sowie die Hälfte der Rücklage auch für Leistungen an unterhaltsberechtigte Angehörige oder an Personen, die durch die strafbare Handlung in ihren Rechten verletzt worden sind, sowie zur Schuldentilgung zur Verfügung.
-(2) Strafgefangene, die eine Freiheitsstrafe mit einer Strafzeit von mehr als einem Jahr zu verbüßen haben, sind bei Strafantritt und sobald die Rücklage 726 Euro übersteigt, über die nach Abs. 1 bestehenden Verwendungsmöglichkeiten von Hausgeld und Rücklage zu informieren sowie nach Maßgabe der bestehenden Einrichtungen zu einer sinnvollen Verwendung anzuleiten und dabei zu unterstützen.
-(3) Außer den Fällen des Abs. 1 sowie des § 54 Abs. 2 dürfen die Strafgefangenen Hausgeld und Rücklage im Vollzug auch für Anschaffungen verwenden, die ihr Fortkommen nach der Entlassung fördern. Die Entscheidung darüber steht dem Anstaltsleiter zu.
+§54a. (1) Dem Strafgefangenen stehen das Hausgeld sowie die Hälfte der Rücklage auch für Leistungen an unterhaltsberechtigte Angehörige oder an Personen, die durch die strafbare Handlung in ihren Rechten verletzt worden sind, sowie zur Schuldentilgung zur Verfügung.
+(2) Strafgefangene, die eine Freiheitsstrafe mit einer Strafzeit von mehr als einem Jahr zu verbüßen haben, sind bei Strafantritt und sobald die Rücklage 1000Euro übersteigt, über die nach Abs.1 bestehenden Verwendungsmöglichkeiten von Hausgeld und Rücklage zu informieren sowie nach Maßgabe der bestehenden Einrichtungen zu einer sinnvollen Verwendung anzuleiten und dabei zu unterstützen.
+(3) Außer den Fällen des Abs.1 sowie des §54 Abs.2 dürfen die Strafgefangenen Hausgeld und Rücklage im Vollzug auch für Anschaffungen verwenden, die ihr Fortkommen nach der Entlassung fördern. Die Entscheidung darüber steht dem Anstaltsleiter zu.
 
 ## § 55
 <!-- {"label":"§ 55","id":"NOR12037104","since":"1994-01-01","amended_by":"BGBl. Nr. 799/1993"} -->
@@ -1174,10 +1174,10 @@ Die Unterbrechung darf nur gewährt werden, wenn eine Unterkunft und der Unterha
 (4) Das Recht auf schriftlichen Verkehr mit den im § 90b Abs. 4 bis 6 genannten Personen und Stellen sowie das Recht, von diesen Personen und von Vertretern der im § 90b Abs. 4 bis 6 genannten Stellen Besuche zu empfangen, bleiben von jeder Beschränkung oder Entziehung des Rechtes auf Briefverkehr oder Besuchsempfang unberührt.
 
 ## § 113
-<!-- {"label":"§ 113","id":"NOR40023083","since":"2002-01-01","amended_by":"BGBl. I Nr. 130/2001"} -->
+<!-- {"label":"§ 113","id":"NOR40059310","since":"2005-01-01","amended_by":"BGBl. I Nr. 136/2004"} -->
 
 **Geldbuße**
-§ 113. Die Geldbuße darf den Betrag von 145 Euro nicht übersteigen. Sie ist vom Hausgeld in angemessenen Teilbeträgen einzubehalten.
+§ 113. Die Geldbuße darf den Betrag von 200 Euro nicht übersteigen. Sie ist vom Hausgeld in angemessenen Teilbeträgen einzubehalten.
 
 ## § 114
 <!-- {"label":"§ 114","id":"NOR12037136","since":"1994-01-01","amended_by":"BGBl. Nr. 799/1993"} -->
