@@ -28,19 +28,25 @@ language_status: "official"
 ## § 3
 <!-- {"label":"§ 3","id":"NOR40018718","since":"2001-07-01","amended_by":"BGBl. I Nr. 57/2001"} -->
 
-§ 3. (1) Die Bewilligung nach § 1 wird vom Bundesminister für Inneres im Einvernehmen mit dem Bundesminister für Auswärtige Angelegenheiten und dem Bundesminister für Landesverteidigung nach Anhörung des Bundeskanzlers, soweit keine anderen gesetzlichen oder völkerrechtlichen Verpflichtungen entgegenstehen, unter Anwendung von Artikel 130 Abs. 2 B-VG erteilt. Hiebei ist darauf Bedacht zu nehmen, daß
-- 1. die Ein-, Aus- oder Durchfuhr völkerrechtlichen Verpflichtungen oder außenpolitischen Interessen der Republik Österreich unter besonderer Berücksichtigung der immerwährenden Neutralität nicht zuwiderläuft;
+§ 3. (1) Die Bewilligung nach § 1 wird vom Bundesminister für Inneres im Einvernehmen mit dem Bundesminister für Auswärtige Angelegenheiten nach Anhörung des Bundesministers für Landesverteidigung, soweit keine anderen gesetzlichen oder völkerrechtlichen Verpflichtungen entgegenstehen, unter Anwendung von Artikel 130 Abs. 2 B-VG erteilt. Hiebei ist darauf Bedacht zu nehmen, daß
+- 1. die Ein-, Aus- oder Durchfuhr völkerrechtlichen Verpflichtungen oder außenpolitischen Interessen der Republik Österreich nicht zuwiderläuft;
 - 2. die Aus- oder Durchfuhr nicht in ein Gebiet erfolgen soll, in dem ein bewaffneter Konflikt herrscht, ein solcher auszubrechen droht oder sonstige gefährliche Spannungen bestehen;
 - 3. die Aus- oder Durchfuhr nicht in ein Bestimmungsland erfolgen soll, in dem auf Grund schwerer und wiederholter Menschenrechtsverletzungen die Gefahr besteht, daß das gelieferte Kriegsmaterial zur Unterdrückung von Menschenrechten verwendet wird;
-- 4. Embargobeschlüsse des Sicherheitsrates der Vereinten Nationen unter Bedachtnahme auf die immerwährende Neutralität Österreichs entsprechend berücksichtigt werden;
+- 4. Embargobeschlüsse des Sicherheitsrates der Vereinten Nationen entsprechend berücksichtigt werden;
 - 5. der Ein-, Aus- oder Durchfuhr sicherheitspolizeiliche oder militärische Bedenken nicht entgegenstehen;
 - 6. keine sonstigen vergleichbaren gewichtigen Bedenken bestehen.
-(1a) Abs. 1 steht einer Bewilligung nicht entgegen, wenn diese eine Maßnahme zur Durchführung eines Beschlusses des Sicherheitsrates der Vereinten Nationen nach Kapitel VII der Satzung der Vereinten Nationen darstellt. Der Bundesminister für Inneres kann eine diesbezügliche Feststellung der Bundesregierung einholen.
+(1a) Abs. 1 steht einer Bewilligung nicht entgegen, wenn die Ein-, Aus- oder Durchfuhr von Kriegsmaterial eine Maßnahme darstellt, um
+- 1. einen Beschluss des Sicherheitsrates der Vereinten Nationen oder
+- 2. einen Beschluss auf Grund des Titels V des Vertrages über die Europäische Union oder
+- 3. einen Beschluss im Rahmen der Organisation für Sicherheit und Zusammenarbeit in Europa (OSZE) oder
+- 4. sonstige Friedensoperationen entsprechend den Grundsätzen der Satzung der Vereinten Nationen, wie etwa Maßnahmen zur Abwendung einer humanitären Katastrophe oder zur Unterbindung schwerer und systematischer Menschenrechtsverletzungen, im Rahmen einer internationalen Organisation,
+durchzuführen, soweit dem keine völkerrechtlichen Verpflichtungen oder überwiegende außenpolitische Interessen der Republik Österreich entgegenstehen.
+(1b) Der Bundesminister für Inneres kann über das Vorliegen einer Voraussetzung nach Abs. 1a eine Feststellung der Bundesregierung einholen.
 (2) Die Erteilung der Bewilligung kann von der Vorlage einer sogenannten „Endverbrauchsbescheinigung“ abhängig gemacht werden.
 (3) Die Bewilligung kann angemessen befristet werden; sie ist zu widerrufen, wenn die Voraussetzungen für ihre Erteilung weggefallen sind. Abs. 1a ist sinngemäß anzuwenden.
 (4) Die Bewilligung kann aus den im Abs. 1 angeführten Gründen an Auflagen hinsichtlich des Transportmittels, des Transportweges, der Grenzübertrittsstelle(n) und der Transportsicherheit geknüpft werden.
 (5) Jede Bewilligung der Ausfuhr von Kriegsmaterial ist mit der Auflage zu versehen, daß dem Bundesministerium für Inneres unverzüglich die erfolgte Ausfuhr zu melden ist.
-(Anm.: Abs. 6 tritt mit 1.7.2001 in Kraft)
+(6) Die Bewilligung darf für Kriegsmaterial, dessen Entwicklung oder Herstellung oder Einsatz nach österreichischer Rechtsordnung unzulässig ist, nicht erteilt werden.
 (7) Soweit dies sicherheitspolizeiliche Interessen erfordern, kann der Bundesminister für Inneres im Bescheid eine besondere Überwachung des Transportes im Bundesgebiet durch Organe des öffentlichen Sicherheitsdienstes anordnen; § 27a des Sicherheitspolizeigesetzes, BGBl. Nr. 566/1991, in der jeweils geltenden Fassung bleibt unberührt.
 
 ## § 3a
@@ -48,6 +54,9 @@ language_status: "official"
 
 § 3a. (1) In den ersten sechs Monaten jeden Jahres hat die Bundesregierung dem Rat für auswärtige Angelegenheiten eine Übersicht der im vorangegangenen Jahr gemäß Abs. 3 übermittelten Übersichten und gemäß Abs. 4 und 5 ergangenen Mitteilungen zu erstatten.
 (2) Der Rat für Auswärtige Angelegenheiten kann im Rahmen eines Bewilligungsverfahrens nach § 1 zu Fragen gemäß § 3 Abs. 1 Z 1 bis 4 gehört werden; in diesen Fällen steht auch dem Bundesminister für Inneres die Befugnis zu, die Einberufung dieses Rates zu verlangen.
+(3) Der Bundesminister für Inneres kann im Wege des Bundesministers für auswärtige Angelegenheiten eine Übersicht der nach diesem Bundesgesetz erteilten Einfuhrbewilligungen, gegliedert nach Kriegsmaterialien und unter Angabe des Herkunftslandes, und der gemäß § 3 Abs. 5 gemeldeten Ausfuhren von Kriegsmaterial, gegliedert nach Kriegsmaterialarten und unter Angabe des Bestimmungslandes sowie unter Angabe des jährlichen Gesamtwertes aller Ausfuhren, zum Zweck der zwischenstaatlichen Zusammenarbeit an den Generalsekretär der Vereinten Nationen, an das Sekretariat des Wassenaar Arrangements und an die anderen Mitgliedstaaten der Europäischen Union übermitteln.
+(4) Überdies kann der Bundesminister für Inneres im Wege des Bundesministers für auswärtige Angelegenheiten den anderen Mitgliedstaaten der Europäischen Union jede Verweigerung einer Bewilligung zur Ausfuhr von Kriegsmaterial unter Angabe des Bestimmungslandes, des vorgesehenen Empfängers sowie der Art und Menge des Kriegsmaterials und der für die Verweigerung maßgeblichen Umstände mitteilen.
+(5) Bevor eine Bewilligung nach § 3 erteilt wird, kann der Bundesminister für Inneres, sofern von einem Mitgliedstaat der Europäischen Union innerhalb der letzten drei Jahre für eine im Wesentlichen gleichartige Transaktion eine Bewilligung verweigert worden ist und ihm diese Verweigerung zur Kenntnis gebracht wurde, im Wege des Bundesministers für auswärtige Angelegenheiten den Mitgliedstaat, der die Bewilligung verweigert hat, konsultieren. Sofern hierauf dennoch eine Bewilligung erteilt wird, ist dies den Mitgliedstaaten samt den dafür maßgeblichen Umständen mitzuteilen.
 
 ## § 5
 <!-- {"label":"§ 5","id":"NOR40018721","since":"2001-07-01","amended_by":"BGBl. I Nr. 57/2001"} -->
@@ -69,8 +78,8 @@ language_status: "official"
 <!-- {"label":"§ 7","id":"NOR40018723","since":"2001-07-01","amended_by":"BGBl. I Nr. 57/2001"} -->
 
 § 7. (1) Wer, wenn auch nur fahrlässig, Kriegsmaterial ohne die hiefür nach diesem Bundesgesetz erforderliche Bewilligung ein-, aus- oder durchführt oder vermittelt, ist, sofern die Tat nicht nach anderen Bestimmungen mit strengerer Strafe bedroht ist, vom Gericht mit Freiheitsstrafe bis zu zwei Jahren oder mit Geldstrafe bis zu 360 Tagessätzen zu bestrafen.
-(2) Ebenso ist zu bestrafen, wer, wenn auch nur fahrlässig, einem aufgrund des § 4 erlassenen Verbot zuwiderhandelt.
-(3) Wird Kriegsmaterial entsprechend den zollrechtlichen Vorschriften zum Grenzzollamt verbracht und diesem ordnungsgemäß gestellt und erklärt, so tritt die Strafbarkeit nach Abs. 1 oder 2 erst ein, wenn das Kriegsmaterial trotz Fehlens der erforderlichen Bewilligung oder entgegen einer Untersagung nach § 4 in einer für die Ein-, Aus- oder Durchfuhr vorgesehenen Art des Zollverfahrens abgefertigt worden ist.
+(2) Ebenso ist zu bestrafen, wer, wenn auch nur fahrlässig, Kriegsmaterial entgegen unmittelbar anwendbarem Recht der Europäischen Union ein-, aus- oder durchführt oder vermittelt.
+(3) Wird Kriegsmaterial entsprechend den zollrechtlichen Vorschriften zum Grenzzollamt verbracht und diesem ordnungsgemäß gestellt und erklärt, so tritt die Strafbarkeit nach Abs. 1 oder 2 erst ein, wenn das Kriegsmaterial trotz Fehlens der erforderlichen Bewilligung in einer für die Ein-, Aus- oder Durchfuhr vorgesehenen Art des Zollverfahrens abgefertigt worden ist.
 
 ## § 8
 <!-- {"label":"§ 8","id":"NOR12008909","since":"1978-01-01"} -->
@@ -89,6 +98,7 @@ language_status: "official"
 
 § 10. (1) Dieses Bundesgesetz tritt mit 1. Jänner 1978 in Kraft.
 (2) Die §§ 1 Abs. 1 und 4, 3 Abs. 1, 1a, 1b und 6, 3a Abs. 3 bis 5, 5, 7 Abs. 2 und 3, 9, 10 Abs. 3 und 11 in der Fassung des Bundesgesetzes BGBl. I Nr. 57/2001 treten mit 1. Juli 2001 in Kraft.
+(3) Verordnungen aufgrund der Vorschriften dieses Bundesgesetzes können bereits von dem seiner Kundmachung folgenden Tag an erlassen werden. Diese Verordnungen dürfen frühestens mit dem in diesem Paragraphen bezeichneten Zeitpunkt in Kraft gesetzt werden.
 
 ## § 11
 <!-- {"label":"§ 11","id":"NOR40018727","since":"2001-07-01","amended_by":"BGBl. I Nr. 57/2001"} -->
