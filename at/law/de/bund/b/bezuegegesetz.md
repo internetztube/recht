@@ -13,7 +13,7 @@ language_status: "official"
 # Bezügegesetz
 
 ## Art. 1 § 1
-<!-- {"label":"Art. 1 § 1","id":"NOR12007548","since":"1981-08-01","amended_by":"BGBl. Nr. 351/1981"} -->
+<!-- {"label":"Art. 1 § 1","id":"NOR12015302","since":"1995-01-01","amended_by":"BGBl. Nr. 19/1995"} -->
 
 ABSCHNITT I
 Artikel I
@@ -53,12 +53,12 @@ Auf ehemalige Mitglieder des Nationalrates und des Bundesrates, die vor dem 1. F
 § 5. Der Bezug des Bundespräsidenten entspricht 400 vH des jeweiligen Gehaltes eines Bundesbeamten des Dienststandes der Allgemeinen Verwaltung, Dienstklasse IX, Gehaltsstufe 6, zuzüglich allfälliger Teuerungszulagen.
 
 ## Art. 2 § 6
-<!-- {"label":"Art. 2 § 6","id":"NOR12007553","since":"1981-08-01","amended_by":"BGBl. Nr. 351/1981"} -->
+<!-- {"label":"Art. 2 § 6","id":"NOR12015303","since":"1995-01-01","amended_by":"BGBl. Nr. 19/1995"} -->
 
 § 6. Der Anfangsbezug des Bundeskanzlers, des Vizekanzlers, eines Bundesministers, eines Landeshauptmannes und des Präsidenten des Rechnungshofes beträgt 200 vH, der eines Staatssekretärs, eines Mitgliedes der Volksanwaltschaft und des Vizepräsidenten des Rechnungshofes 180 vH des Anfangsbezuges eines Mitgliedes des Nationalrates.
 
 ## Art. 2 § 7
-<!-- {"label":"Art. 2 § 7","id":"NOR12013328","since":"1990-12-01","amended_by":"BGBl. Nr. 731/1990"} -->
+<!-- {"label":"Art. 2 § 7","id":"NOR12015404","since":"1995-01-01","amended_by":"BGBl. Nr. 297/1995"} -->
 
 § 7. (1) Die Mitglieder des Nationalrates rücken nach jeweils zwei Jahren in die nächsthöhere Gehaltsstufe der Dienstklasse IX vor. Ebenso erhöhen sich auch die Bezüge der anderen im § 1 Abs. 1 erwähnten obersten Organe - mit Ausnahme des Bundespräsidenten - entsprechend.
 (2) Zeiten, die als Bundespräsident, als Mitglied der Bundesregierung, als Staatssekretär, als Mitglied der Volksanwaltschaft, als Landeshauptmann, als Mitglied einer Landesregierung, als Präsident oder Vizepräsident des Rechnungshofes zurückgelegt wurden, sind zur Gänze für die Vorrückung in höhere Bezüge anzurechnen.
@@ -73,13 +73,13 @@ Auf ehemalige Mitglieder des Nationalrates und des Bundesrates, die vor dem 1. F
 (2) Die Amtszulage gebührt den Präsidenten des Nationalrates, dem Vorsitzenden des Bundesrates und seinen Stellvertretern sowie den Obmännern der Klubs von dem Tag an, an dem ihre Funktion beginnt. Der Anspruch auf Amtszulage endet mit dem Tag des Ausscheidens aus der betreffenden Funktion.
 
 ## Art. 2 § 9
-<!-- {"label":"Art. 2 § 9","id":"NOR12007556","since":"1981-08-01","amended_by":"BGBl. Nr. 351/1981"} -->
+<!-- {"label":"Art. 2 § 9","id":"NOR12015305","since":"1995-01-01","amended_by":"BGBl. Nr. 19/1995"} -->
 
 § 9. (1) Den obersten Organen im Sinne des § 1 Abs. 1 gebührt neben ihren Bezügen ein monatlicher Auslagenersatz, bei dessen Ermittlung von dem Bezug auszugehen ist, der sich nach den Vorschriften dieses Bundesgesetzes unter Zugrundelegung des Gehaltes eines Bundesbeamten der Allgemeinen Verwaltung, Dienstklasse IX, Gehaltsstufe 6, zuzüglich allfälliger Teuerungszulagen sowie einer allfälligen Amtszulage ergeben würde.
 (2) Der Auslagenersatz des Bundespräsidenten und des Bundeskanzlers beträgt 30 vH, der Auslagenersatz der übrigen Mitglieder der Bundesregierung, der Landeshauptmänner, des Präsidenten des Rechnungshofes, der Staatssekretäre, der Mitglieder der Volksanwaltschaft, der Präsidenten des Nationalrates, des Vorsitzenden des Bundesrates und seiner Stellvertreter und des Vizepräsidenten des Rechnungshofes beträgt 40 vH, der Auslagenersatz der übrigen Mitglieder des Nationalrates und des Bundesrates beträgt 25 vH des nach Abs. 1 zu ermittelnden Bezuges.
 
 ## Art. 2 § 10
-<!-- {"label":"Art. 2 § 10","id":"NOR12007557","since":"1984-01-01","amended_by":"BGBl. Nr. 612/1983"} -->
+<!-- {"label":"Art. 2 § 10","id":"NOR12015405","since":"1995-01-01","amended_by":"BGBl. Nr. 297/1995"} -->
 
 § 10. (1) Der Bundespräsident, Mitglieder der Bundesregierung, Staatssekretäre, Mitglieder der Volksanwaltschaft, Landeshauptmänner und der Präsident sowie der Vizepräsident des Rechnungshofes erleiden, wenn sie Bedienstete einer öffentlich-rechtlichen Körperschaft, einer solchen Stiftung, Anstalt oder eines solchen Fonds sind, deren Dienstrecht hinsichtlich Gesetzgebung in die Kompetenz des Bundes fällt, als solche in ihrer dienst- und besoldungsrechtlichen Stellung keine Einbuße. Ihr Diensteinkommen, ihre Ruhe- oder Versorgungsgenüsse werden jedoch, solange sie einen im § 5 oder § 6 bezeichneten Bezug erhalten, so weit stillgelegt, als sie nicht einen Bezug auf Grund dieses Gesetzes übersteigen. Die Zeit der Stillegung ist für die Bemessung des Ruhe- oder Versorgungsgenusses ohne Leistung eines Pensionsbeitrages anrechenbar. Eine bestehende Sozialversicherung wird durch die Stillegung nicht berührt.
 (2) Beim Bundespräsidenten, bei Mitgliedern der Bundesregierung, bei Staatssekretären, bei Mitgliedern der Volksanwaltschaft, bei Landeshauptmännern und beim Präsidenten sowie beim Vizepräsidenten des Rechnungshofes, die Bedienstete (Empfänger eines Ruhe- oder Versorgungsgenusses) einer öffentlich-rechtlichen Körperschaft, einer solchen Stiftung, Anstalt oder eines solchen Fonds sind, deren Dienstrecht hinsichtlich Gesetzgebung nicht in die Kompetenz des Bundes fällt, verringert sich der im § 5 oder § 6 genannte Bezug um ihr Nettodiensteinkommen (um ihren Nettoruhe- oder Nettoversorgungsgenuß), soweit nicht in den für sie geltenden Dienstrechtsvorschriften die Stillegung des Diensteinkommens (Ruhe- bzw. Versorgungsgenusses) für den Fall vorgesehen ist, daß sie einen im § 5 oder § 6 genannten Bezug erhalten. Unter dem Nettodiensteinkommen (Nettoruhe-, Nettoversorgungsgenuß) sind die steuerpflichtigen Einkünfte aus Dienstverhältnissen im Sinne des ersten Satzes (der steuerpflichtige Ruhe-, Versorgungsgenuß), vermindert um die darauf entfallende Lohnsteuer, zu verstehen.
@@ -111,7 +111,7 @@ der während dieser Zeiten als Mitglied des Landtages erhaltenen Entschädigung 
 § 13. Der Beitrag, den der Bund nach den bestehenden Bestimmungen den einzelnen Ländern als Entschädigung für die Stellvertreter des Landeshauptmannes zu leisten hat, beträgt 80 v. H. des einem Landeshauptmann nach § 6 zukommenden Anfangsbezuges.
 
 ## Art. 2 § 14
-<!-- {"label":"Art. 2 § 14","id":"NOR12013286","since":"1990-09-01","amended_by":"BGBl. Nr. 446/1990"} -->
+<!-- {"label":"Art. 2 § 14","id":"NOR12015407","since":"1995-01-01","amended_by":"BGBl. Nr. 297/1995"} -->
 
 § 14. (1) Die Mitglieder der Bundesregierung, die Staatssekretäre, die Mitglieder der Volksanwaltschaft, die Landeshauptmänner und der Präsident sowie der Vizepräsident des Rechnungshofes erhalten, wenn sie ununterbrochen mindestens sechs Monate im Amt waren, für die Dauer von drei Monaten, wenn sie ununterbrochen mindestens ein Jahr im Amt waren, für die Dauer von sechs Monaten, wenn sie aber ununterbrochen mindestens drei Jahre im Amt waren, für die Dauer eines Jahres nach Beendigung ihrer Amtstätigkeit den ihnen im Monat des Ausscheidens gebührenden Bezug unter anteilsmäßiger Berücksichtigung von Sonderzahlungen. Der Anspruch auf Fortzahlung besteht nur solange, als nicht auf Grund eines Antrages ein Anspruch auf Ruhebezug bestehen würde (§ 35 Abs. 1 und § 39). Ein Ausscheiden aus dem Amt unter Betrauung mit der Fortführung der Verwaltung (Art. 71 B-VG) gilt nicht als Unterbrechung der Amtstätigkeit. § 10 Abs. 1 bis 3 und § 16 Abs. 1 sind sinngemäß anzuwenden.
 (2) Die Mitglieder des Nationalrates erhalten, wenn sie diese Funktion ununterbrochen mindestens drei Jahre ausgeübt haben, nach Beendigung dieser Funktionsausübung eine einmalige Entschädigung. Diese Entschädigung beträgt das Dreifache und erhöht sich nach 15 Jahren auf das Zwölffache des ihnen im Monat des Ausscheidens gebührenden Bezuges unter anteilsmäßiger Berücksichtigung von Sonderzahlungen. Für Zeiträume zwischen drei und 15 Jahren gebührt die dem Zeitausmaß entsprechende Entschädigung; hiebei sind Zeiträume von mindestens einem halben Jahr als ganzes Jahr zu zählen. Die Entschädigung gebührt nicht, wenn ein Mitglied des Nationalrates deshalb von dieser Funktion ausscheidet, weil es zum Bundespräsidenten gewählt, zum Mitglied der Bundesregierung, zum Staatssekretär ernannt oder zum Mitglied der Volksanwaltschaft, zum Landeshauptmann, zum Mitglied einer Landesregierung, zum Präsidenten oder Vizepräsidenten des Rechnungshofes gewählt wird. Der Anspruch auf Entschädigung lebt wieder auf, wenn die Amtstätigkeit in den genannten Funktionen beendet wird, ohne daß ein Anspruch nach Abs. 1 entstanden ist. Die Entschädigung gebührt ferner nicht, wenn zwischen der Funktionsbeendigung im Nationalrat und der neuerlichen Ausübung eines Mandates im Nationalrat ein Zeitraum von nicht mehr als drei Monaten liegt. In diesem Fall sind für eine spätere Berechnung der einmaligen Entschädigung alle jene Funktionsperioden im Nationalrat heranzuziehen, für die keine einmalige Entschädigung ausbezahlt wurde. Bei Mitgliedern einer Landesregierung treten an die Stelle des Anspruches nach Abs. 1 gleichartige Ansprüche nach den jeweiligen Landesgesetzen.
@@ -134,13 +134,13 @@ Artikel III
 § 15. Für die in diesem Bundesgesetz geregelten Bezüge gilt auch der Monat als ganzer, in den der Beginn oder das Ende der Amtswirksamkeit fällt. Dies gilt jedoch nicht für die Anwendung des § 2 (ausgenommen Abs. 3) und des § 8 Abs. 2.
 
 ## Art. 3 § 16
-<!-- {"label":"Art. 3 § 16","id":"NOR12013287","since":"1990-09-01","amended_by":"BGBl. Nr. 446/1990"} -->
+<!-- {"label":"Art. 3 § 16","id":"NOR12015409","since":"1995-01-01","amended_by":"BGBl. Nr. 297/1995"} -->
 
 § 16. (1) Gebühren nach diesem Bundesgesetz für denselben kalendermäßigen Zeitraum mehrere Bezüge, so wird nur einer, und zwar der jeweils höhere Bezug, ausgezahlt.
 (2) Entstehen innerhalb eines Jahres Ansprüche auf Fortzahlung des Bezuges nach § 14 Abs. 1 und auf eine einmalige Entschädigung nach § 14 Abs. 2 oder Abs. 3, so gebührt lediglich der sich aus dem höheren Anspruch ergebende Betrag. Bereits ausbezahlte Beträge sind aufzurechnen. § 14 Abs. 6 bleibt unberührt.
 
 ## Art. 3 § 16a
-<!-- {"label":"Art. 3 § 16a","id":"NOR12013288","since":"1990-09-01","amended_by":"BGBl. Nr. 446/1990"} -->
+<!-- {"label":"Art. 3 § 16a","id":"NOR12015309","since":"1995-01-01","amended_by":"BGBl. Nr. 19/1995"} -->
 
 § 16a. (Verfassungsbestimmung) (1) Die Summe von
 - 1. Bezügen,
@@ -174,13 +174,13 @@ auf Grund der nachfolgend aufgezählten Tätigkeiten, früheren Tätigkeiten, Fu
 (11) Ist gemäß § 49a die bis zum Ablauf des 31. August 1990 geltende Fassung des § 38 anzuwenden, so gilt Abs. 10 mit der Maßgabe, daß an die Stelle des geltenden § 38 die bis zum Ablauf des 31. August 1990 geltende Fassung des § 38 tritt.
 
 ## Art. 3 § 17
-<!-- {"label":"Art. 3 § 17","id":"NOR12007564","since":"1981-01-01","amended_by":"BGBl. Nr. 545/1980"} -->
+<!-- {"label":"Art. 3 § 17","id":"NOR12015310","since":"1995-01-01","amended_by":"BGBl. Nr. 19/1995"} -->
 
 § 17. (1) Dem Bundespräsidenten und dem Bundeskanzler gebührt eine Amtswohnung. Wird eine Amtswohnung nicht in Anspruch genommen, so sind die nachgewiesenen Miet- und Betriebskosten für die Haltung einer angemessenen Wohnung zu ersetzen.
 (2) Dem Bundespräsidenten, den Mitgliedern der Bundesregierung, den Präsidenten des Nationalrates, dem Vorsitzenden des Bundesrates, dem Präsidenten und dem Vizepräsidenten des Rechnungshofes, den Landeshauptmännern sowie den Staatssekretären gebührt ein Dienstwagen. Wird ein solcher nicht zur Verfügung gestellt, so ist eine Entschädigung zu gewähren, deren Höhe unter Berücksichtigung der mit der Beistellung eines Dienstwagens verbundenen Betriebskosten vom Bundesminister für Finanzen zu bestimmen ist. Ferner ist mit Einverständnis des Vorsitzenden des Bundesrates dessen Dienstwagen auch seinen Stellvertretern in der Bundeshauptstadt für Dienstfahrten zur Verfügung zu stellen.
 
 ## Art. 3 § 18
-<!-- {"label":"Art. 3 § 18","id":"NOR12007565","since":"1981-08-01","amended_by":"BGBl. Nr. 351/1981"} -->
+<!-- {"label":"Art. 3 § 18","id":"NOR12015311","since":"1995-01-01","amended_by":"BGBl. Nr. 19/1995"} -->
 
 § 18. (1) Der Bundespräsident, die Mitglieder des Nationalrates und die Mitglieder des Bundesrates, die Mitglieder der Bundesregierung, die Staatssekretäre, die Mitglieder der Volksanwaltschaft, der Präsident sowie der Vizepräsident des Rechnungshofes sowie die Landeshauptmänner haben Anspruch auf unentgeltliche Beförderung innerhalb des Gebietes der Republik Österreich auf Grund einer vom Bundesminister für Verkehr abgaben- und gebührenfrei auszustellenden, für alle Wagenklassen gültigen Fahrkarte:
 - 1. auf sämtlichen Eisenbahnlinien der Österreichischen Bundesbahnen und der dem öffentlichen Personenverkehr dienenden Privatbahnen, mit Ausnahme der Straßenbahnen, Seilschwebebahnen und Standseilbahnen;
@@ -191,14 +191,14 @@ auf Grund der nachfolgend aufgezählten Tätigkeiten, früheren Tätigkeiten, Fu
 (4) Den Mitgliedern des Nationalrates und des Bundesrates, die ihren ordentlichen Wohnsitz außerhalb Wiens haben, gebührt als Ersatz für den zusätzlichen Aufwand, der ihnen aus dem entfernten Wohnsitz entsteht, eine für die Bemessung des Ruhebezuges nicht anrechenbare Entfernungszulage. Diese beträgt bei einem Wohnsitz in den Bundesländern Burgenland, Niederösterreich, Oberösterreich und Steiermark 10 v. H., in den Bundesländern Salzburg und Kärnten 15 v. H. und in den Bundesländern Tirol und Vorarlberg 20 v. H. des Bezuges eines Bundesbeamten der Allgemeinen Verwaltung, Dienstklasse IX, Gehaltsstufe 6. Die Entfernungszulage gebührt zwölfmal jährlich.
 
 ## Art. 3 § 19
-<!-- {"label":"Art. 3 § 19","id":"NOR12007566","since":"1981-08-01","amended_by":"BGBl. Nr. 351/1981"} -->
+<!-- {"label":"Art. 3 § 19","id":"NOR12015312","since":"1995-01-01","amended_by":"BGBl. Nr. 19/1995"} -->
 
 § 19. (1) Das Ausmaß der Vergütungen für Dienstreisen der Mitglieder der Bundesregierung, der Staatssekretäre, der Mitglieder der Volksanwaltschaft, und des Präsidenten sowie des Vizepräsidenten des Rechnungshofes richtet sich nach den Vorschriften für die Bundesbeamten der Allgemeinen Verwaltung, Dienstklasse IX, mit der Maßgabe, daß die Nächtigungsgebühr in Höhe der tatsächlich anfallenden Kosten festzusetzen ist. Der Bundeskanzler erhält einen Zuschlag in Höhe von 30 vH der Tagesgebühr.
 (2) Den Landeshauptmännern gebühren die im Abs. 1 erster Satz genannten Vergütungen, wenn die Dienstreise in Angelegenheiten der mittelbaren Bundesverwaltung unternommen worden ist.
 (3) Die Abs. 1 und 2 finden auf Dienstreisen insoweit keine Anwendung, als ihre Kosten vom Bund unmittelbar getragen werden (Staatsreisen).
 
 ## Art. 3 § 19a
-<!-- {"label":"Art. 3 § 19a","id":"NOR12014906","since":"1994-01-01","amended_by":"BGBl. Nr. 16/1994"} -->
+<!-- {"label":"Art. 3 § 19a","id":"NOR12015313","since":"1995-01-01","amended_by":"BGBl. Nr. 19/1995"} -->
 
 § 19a. (1) Die Bezüge, die den im § 1 Abs. 1 genannten obersten Organen gebühren, sind für die Zeit vom 1. Jänner 1994 bis zum 31. Dezember 1994 auf der Bemessungsgrundlage des Gehaltes eines Beamten der Allgemeinen Verwaltung der jeweiligen Gehaltsstufe der Dienstklasse IX in der am 31. Dezember 1993 geltenden Höhe zu ermitteln.
 (2) Abs. 1 ist auf die Bemessung der nach § 8 Abs. 1 gebührenden Amtszulage, des nach § 9 Abs. 1 gebührenden Auslagenersatzes und der nach § 18 Abs. 4 gebührenden Entfernungszulage sowie bei der Ermittlung der Ruhe- und Versorgungsbezüge, die gemäß Abschnitt II und III gebühren, anzuwenden.
@@ -228,7 +228,7 @@ Artikel IV
 (2) Der § 8 des Pensionsgesetzes 1965, BGBl. Nr. 340, ist mit der Maßgabe sinngemäß anzuwenden, daß an die Stelle der Dienstunfähigkeit die Unfähigkeit zur weiteren Funktionsausübung und an die Stelle der ruhegenußfähigen Gesamtdienstzeit die ruhebezugsfähige Gesamtzeit zu treten hat.
 
 ## Art. 4 § 25
-<!-- {"label":"Art. 4 § 25","id":"NOR12007572","since":"1983-02-01","amended_by":"BGBl. Nr. 51/1983"} -->
+<!-- {"label":"Art. 4 § 25","id":"NOR12015413","since":"1995-01-01","amended_by":"BGBl. Nr. 297/1995"} -->
 
 § 25. (1) Der Ruhebezug wird auf der Grundlage des nachstehend festgelegten Bezuges und der ruhebezugsfähigen Gesamtdienstzeit ermittelt. Bei der Ermittlung ist von dem Bezug auszugehen, der sich unter Zugrundelegung des Gehaltes eines Bundesbeamten der Allgemeinen Verwaltung, Dienstklasse IX, Gehaltsstufe 6, zuzüglich allfälliger Teuerungszulagen sowie einer allfälligen Amtszulage (§§ 3, 4 und 8 Abs. 1) ergibt. Eine Amtszulage ist bei der Ermittlung des Ruhebezuges zu berücksichtigen, wenn sie bei Mitgliedern des Bundesrates mindestens ein Jahr, bei Mitgliedern des Nationalrates mindestens drei Jahre während der ruhebezugsfähigen Gesamtdienstzeit gebührt hat. Haben mehrere Amtszulagen gebührt, so ist die höhere Amtszulage bei der Ermittlung des Ruhebezuges zu berücksichtigen. Hat ein Mitglied des Bundesrates früher auch dem Nationalrat angehört, dann bildet der Bezug eines Mitgliedes des Nationalrates die Ermittlungsgrundlage, jedoch ohne Hinzurechnung einer allfälligen Amtszulage.
 (2) Die ruhebezugsfähige Gesamtzeit setzt sich zusammen aus
@@ -265,12 +265,20 @@ Mitglied des Nationalrates, des Bundesrates oder eines Landtages war und bei den
 (3) Der Versorgungsbezug eines Hinterbliebenen gebührt von dem dem Ableben des Mitgliedes des Nationalrates oder des Bundesrates folgenden Monatsersten an. Wird der Antrag nicht binnen drei Monaten nach diesem Tag gestellt, gebührt der Versorgungsbezug von dem der Einbringung des Antrages folgenden Monatsersten an.
 
 ## Art. 4 § 29
-<!-- {"label":"Art. 4 § 29","id":"NOR12007576","since":"1972-07-01"} -->
+<!-- {"label":"Art. 4 § 29","id":"NOR12015325","since":"1995-01-01","amended_by":"BGBl. Nr. 19/1995"} -->
 
 § 29. (1) Der Witwenversorgungsbezug beträgt 60 v. H. des Ruhebezuges, der der ruhebezugsfähigen Gesamtzeit des Mitgliedes des Nationalrates oder des Bundesrates und dem Bezug nach § 25 Abs. 1 entspricht, mindestens aber 42 v. H. der Bemessungsgrundlage nach § 26 Abs. 1.
 (2) Der Waisenversorgungsbezug beträgt
 - a) für jede Halbwaise 12 v. H. des Ruhebezuges, der der ruhebezugsfähigen Gesamtzeit des Mitgliedes des Nationalrates oder des Bundesrates und dem Bezug nach § 25 Abs. 1 entspricht, mindestens aber 8.4 v. H. der Bemessungsgrundlage nach § 26 Abs. 1,
 - b) für jede Vollwaise 30 v. H. des Ruhebezuges, der der ruhebezugsfähigen Gesamtzeit des Mitgliedes des Nationalrates oder des Bundesrates und dem Bezug nach § 25 Abs. 1 entspricht, mindestens aber 21 v. H. der Bemessungsgrundlage nach § 26 Abs. 1.
+
+## Art. 4 § 29b
+<!-- {"label":"Art. 4 § 29b","id":"NOR12014547","since":"1995-01-01","amended_by":"BGBl. Nr. 334/1993"} -->
+
+§ 29b. Der Waisenversorgungsbezug beträgt
+- 1. für jede Halbwaise 24%,
+- 2. für jede Vollwaise 36%
+des Ruhebezuges, der der ruhegenußfähigen Gesamtzeit des Mitgliedes des Nationalrates oder des Bundesrates und dem Bezug nach § 25 Abs. 1 entspricht.
 
 ## Art. 4 § 30
 <!-- {"label":"Art. 4 § 30","id":"NOR12007577","since":"1972-07-01"} -->
@@ -299,7 +307,7 @@ Mitglied des Nationalrates, des Bundesrates oder eines Landtages war und bei den
 (2) Zeiträume der früheren Funktionsausübung als Mitglied des Nationalrates oder des Bundesrates, für die Beiträge einem Land überwiesen worden sind, sind nach Beendigung einer neuerlichen Funktionsausübung als Mitglied des Nationalrates oder des Bundesrates nur dann bei der Ermittlung des Ruhe-(Versorgungs-)bezuges zu berücksichtigen, wenn die überwiesenen Beiträge dem Bund vom Land rückerstattet werden.
 
 ## Art. 5 § 34
-<!-- {"label":"Art. 5 § 34","id":"NOR12015085","since":"1994-07-01","amended_by":"BGBl. Nr. 665/1994"} -->
+<!-- {"label":"Art. 5 § 34","id":"NOR12015086","since":"1995-01-01","amended_by":"BGBl. Nr. 665/1994"} -->
 
 Artikel V
 § 34. (1) Dem Bundespräsidenten gebührt nach Beendigung seiner Amtstätigkeit, solange er weder eine öffentliche Amtstätigkeit ausübt noch einer Erwerbstätigkeit nachgeht, ein Ruhebezug im Ausmaß von 80 v. H. seines Bezuges.
@@ -317,7 +325,7 @@ Das Bezügegesetz, BGBl. Nr. 273/1972, zuletzt geändert durch das Bundesgesetz 
 (2) Abs. 1 ist bei der Ermittlung der Ruhe- und Versorgungsbezüge, die gemäß Abschnitt II und III des Bezügegesetzes gebühren, sinngemäß anzuwenden.
 
 ## Art. 6 § 35
-<!-- {"label":"Art. 6 § 35","id":"NOR12007583","since":"1981-08-01","amended_by":"BGBl. Nr. 351/1981"} -->
+<!-- {"label":"Art. 6 § 35","id":"NOR12015416","since":"1995-01-01","amended_by":"BGBl. Nr. 297/1995"} -->
 
 Artikel VI
 § 35. (1) Den Mitgliedern der Bundesregierung, den Staatssekretären, den Mitgliedern der Volksanwaltschaft, dem Präsidenten und dem Vizepräsidenten des Rechnungshofes sowie den Landeshauptmännern gebühren nach Maßgabe der folgenden Bestimmungen auf Antrag monatliche Ruhebezüge, wenn ihre Funktionsdauer in einer oder in mehreren der angeführten Funktionen zusammen wenigstens vier Jahre betragen hat.
@@ -340,7 +348,7 @@ Artikel VI
 § 37. Der Ruhebezug beträgt nach Vollendung des vierten Jahres der Funktionsdauer 50 v. H. des Bezuges nach § 35 Abs. 2 und erhöht sich für jedes weitere Jahr der Funktionsdauer um 6 v. H. dieses Bezuges. Der Ruhebezug darf 80 v. H. des Bezuges nach § 35 Abs. 2 nicht übersteigen.
 
 ## Art. 6 § 38
-<!-- {"label":"Art. 6 § 38","id":"NOR12014373","since":"1993-07-01","amended_by":"BGBl. Nr. 110/1993"} -->
+<!-- {"label":"Art. 6 § 38","id":"NOR12015328","since":"1995-01-01","amended_by":"BGBl. Nr. 19/1995"} -->
 
 § 38. Besteht neben dem Anspruch auf Ruhebezug nach § 35 ein Anspruch auf
 - a) einen Bezug nach den §§ 3 und 4 in Verbindung mit den §§ 7 und 8 Abs. 1,
@@ -368,7 +376,7 @@ so ist der Ruhebezug nur in dem Ausmaß auszuzahlen, um das die Summe der in lit
 § 40. Zeiten, während welcher eine im Art. 71 des Bundes-Verfassungsgesetzes in der Fassung von 1929 genannte Person mit der Fortführung der Verwaltung betraut war, sind wie Zeiten der Ausübung der entsprechenden Funktion zu behandeln.
 
 ## Art. 6 § 41
-<!-- {"label":"Art. 6 § 41","id":"NOR12007589","since":"1981-08-01","amended_by":"BGBl. Nr. 351/1981"} -->
+<!-- {"label":"Art. 6 § 41","id":"NOR12015418","since":"1995-01-01","amended_by":"BGBl. Nr. 297/1995"} -->
 
 § 41. (1) Wird der Empfänger eines Ruhebezuges neuerlich zum obersten Organ im Sinne des § 35 Abs. 1 bestellt oder gewählt, so erlischt der Ruhebezug mit Ablauf des Monates, der dem Beginn des Anspruches auf den Bezug vorangeht.
 (2) Scheidet ein oberstes Organ aus seiner Funktion aus, so ist der Ruhebezug im Sinne des § 37 neu zu bemessen.
@@ -382,10 +390,11 @@ so ist der Ruhebezug nur in dem Ausmaß auszuzahlen, um das die Summe der in lit
 (2) Die Bestimmungen des § 28 Abs. 2 und 3 gelten entsprechend.
 
 ## Art. 6 § 43
-<!-- {"label":"Art. 6 § 43","id":"NOR12007591","since":"1972-07-01"} -->
+<!-- {"label":"Art. 6 § 43","id":"NOR12014549","since":"1995-01-01","amended_by":"BGBl. Nr. 334/1993"} -->
 
-§ 43. (1) Der Witwenversorgungsbezug beträgt 60 v. H., der Waisenversorgungsbezug für eine Halbwaise 12 v. H. und der Waisenversorgungsbezug für eine Vollwaise 30 v. H. des Ruhebezuges des obersten Organs.
-(2) Auf die Versorgungsbezüge der Witwe und der Waisen sind die Bestimmungen des § 38 sinngemäß mit der Maßgabe anzuwenden, daß der im § 38 vorgesehenen Vergleichsberechnung bei der Witwe 60 v. H., bei einer Vollwaise 30 v. H. und bei einer Halbwaise 12 v. H. des Bezuges nach § 35 Abs. 2 zugrunde zu legen sind.
+§ 43. (1) Auf das Ausmaß des Witwen- und Witwerversorgungsbezuges und des Waisenversorgungsbezuges sind die §§ 29 bis 29b mit folgenden Maßgaben anzuwenden:
+1. Als Berechnungsgrundlage des verstorbenen obersten Organs gilt der Bezug nach § 35 Abs. 2. 2. Als Ruhebezug gilt der Ruhebezug des obersten Organs.
+(2) Auf die Versorgungsbezüge des überlebenden Ehegatten und der Waisen ist § 38 mit der Maßgabe anzuwenden, daß bei der im § 38 vorgesehenen Vergleichsberechnung jener Hundertsatz des Bezuges nach § 35 Abs. 2 zugrunde zu legen ist, der dem Hundertsatz des nach Abs. 1 bemessenen Versorgungsbezuges entspricht.
 
 ## Art. 6 § 44
 <!-- {"label":"Art. 6 § 44","id":"NOR12015088","since":"1994-07-01","amended_by":"BGBl. Nr. 665/1994"} -->
@@ -394,7 +403,7 @@ so ist der Ruhebezug nur in dem Ausmaß auszuzahlen, um das die Summe der in lit
 (2) Die sinngemäße Anwendung des im Abs. 1 angeführten § 20 Abs. 2 des Pensionsgesetzes 1965 hat mit der Maßgabe zu erfolgen, daß das Erfordernis des Vorliegens einer Mindestdauer der Funktionsausübung zu entfallen hat. Die sinngemäße Anwendung des § 43 Abs. 2 des Pensionsgesetzes 1965 hat mit der Maßgabe zu erfolgen, daß die Bemessungsgrundlage des Todesfallbeitrages der nach den Bestimmungen des § 38 auszuzahlende Ruhebezug zu bilden hat.
 
 ## Art. 6 § 44a
-<!-- {"label":"Art. 6 § 44a","id":"NOR12014550","since":"1993-07-01","amended_by":"BGBl. Nr. 334/1993"} -->
+<!-- {"label":"Art. 6 § 44a","id":"NOR12015331","since":"1995-01-01","amended_by":"BGBl. Nr. 19/1995"} -->
 
 Artikel VIa
 § 44a. Die Bestimmungen über die Festsetzung, die Höhe und die Entrichtung des Pensionssicherungsbeitrages gemäß den §§ 13a bis 13d des Pensionsgesetzes 1965, BGBl. Nr. 340/1965, sind mit folgenden Maßgaben anzuwenden:
@@ -453,8 +462,13 @@ Für diese obersten Organe gelten aber folgende Bestimmungen:
 
 § 49a. Auf Ruhe- und Versorgungsbezüge nach diesem Bundesgesetz, die vor dem 1. Jänner 1990 entstanden sind, ist § 38 in der bis zum Ablauf des 31. August 1990 geltenden Fassung weiterhin anzuwenden.
 
+## Art. 7 § 49b
+<!-- {"label":"Art. 7 § 49b","id":"NOR12014554","since":"1995-01-01","amended_by":"BGBl. Nr. 334/1993"} -->
+
+§ 49b. Auf Versorgungsbezüge für Hinterbliebene, die schon vor dem 1. Jänner 1995 Anspruch auf Versorgungsbezug erworben haben, sind die am 31. Dezember 1994 geltenden Bestimmungen über die Versorgungsbezüge weiterhin und § 62a Abs. 2 des Pensionsgesetzes 1965 anzuwenden.
+
 ## Art. 7 § 50
-<!-- {"label":"Art. 7 § 50","id":"NOR12007599","since":"1981-08-01","amended_by":"BGBl. Nr. 351/1981"} -->
+<!-- {"label":"Art. 7 § 50","id":"NOR12015347","since":"1995-01-01","amended_by":"BGBl. Nr. 19/1995"} -->
 
 § 50. (Verfassungsbestimmung) Soweit sich die Bestimmungen dieses Bundesgesetzes auf Mitglieder des Nationalrates, des Bundesrates und der Volksanwaltschaft sowie auf den Präsidenten und den Vizepräsidenten des Rechnungshofes beziehen, obliegen die zu treffenden Maßnahmen dem Präsidenten des Nationalrates. Auf das Verfahren ist das Allgemeine Verwaltungsverfahrensgesetz 1950, BGBl. Nr. 172, anzuwenden.
 
