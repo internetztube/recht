@@ -625,11 +625,11 @@ Die Durchführung des Rechtsmittelverfahrens vor der mündlichen Verhandlung obl
 (3) Wenn zwei Spruch- oder Berufungssenate die Zuständigkeit zur Durchführung der mündlichen Verhandlung und zur Entscheidung in demselben Strafverfahren in Anspruch nehmen oder ablehnen, so hat jener Senat das Verfahren weiterzuführen, der zuerst mit der Sache befaßt wurde.
 
 ## Art. 1 § 65
-<!-- {"label":"Art. 1 § 65","id":"NOR40047373","since":"2004-01-01","amended_by":"BGBl. I Nr. 124/2003"} -->
+<!-- {"label":"Art. 1 § 65","id":"NOR40062367","since":"2005-01-01","amended_by":"BGBl. I Nr. 180/2004"} -->
 
 B. Spruchsenate und Berufungssenate.
 § 65. (1) Spruchsenate haben bei folgenden Finanzämtern und Zollämtern zu bestehen:
-- a) beim Finanzamt Wien 1 als Organ sämtlicher Finanzämter der Länder Wien, Niederösterreich und Burgenland,
+- a) beim Finanzamt Wien 1/23 als Organ sämtlicher Finanzämter der Länder Wien, Niederösterreich und Burgenland,
 beim Finanzamt Linz als Organ sämtlicher Finanzämter des Landes Oberösterreich,
 beim Finanzamt Salzburg-Stadt als Organ sämtlicher Finanzämter des Landes Salzburg,
 beim Finanzamt Graz-Stadt als Organ sämtlicher Finanzämter des Landes Steiermark,
@@ -1703,11 +1703,11 @@ Die Kosten für die Beiziehung eines Dolmetschers sind nicht zu berücksichtigen
 (2) Nach Rechtskraft der Entscheidung im wiederaufgenommenen Strafverfahren sind die nach Abs. 1 aufgeschobenen Rechtshandlungen nachzuholen, das unterbrochene Gerichtsverfahren aufzunehmen oder bereits geleistete Entschädigungsbeträge zurückzufordern, es sei denn, daß der Geschädigte diese Beträge gutgläubig verbraucht hat.
 
 ## Art. 1 § 194a
-<!-- {"label":"Art. 1 § 194a","id":"NOR12055229","since":"1996-08-21","amended_by":"BGBl. Nr. 421/1996"} -->
+<!-- {"label":"Art. 1 § 194a","id":"NOR40062368","since":"2005-01-01","amended_by":"BGBl. I Nr. 180/2004"} -->
 
-XV. Hauptstück
-Finanzstrafregister
-§ 194a. Zum Zweck der Evidenthaltung der verwaltungsbehördlichen Finanzstrafverfahren hat das Finanzamt für den 1. Bezirk in Wien als Finanzstrafbehörde erster Instanz für das gesamte Bundesgebiet ein Finanzstrafregister zu führen.
+**XV. Hauptstück**
+**Finanzstrafregister**
+§ 194a. Zum Zweck der Evidenthaltung der verwaltungsbehördlichen Finanzstrafverfahren hat das Finanzamt Wien 1/23 als Finanzstrafbehörde erster Instanz für das gesamte Bundesgebiet ein Finanzstrafregister zu führen.
 
 ## Art. 1 § 194b
 <!-- {"label":"Art. 1 § 194b","id":"NOR12055230","since":"1996-08-21","amended_by":"BGBl. Nr. 421/1996"} -->
