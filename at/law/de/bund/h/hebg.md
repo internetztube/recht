@@ -123,14 +123,14 @@ Verschwiegenheitspflicht
 (3) Außer im Falle einer behördlichen Anfrage nach Abs. 2 Z 2 kann die Hebamme eine Erklärung darüber, ob ein Interesse der öffentlichen Gesundheitspflege an der Offenbarung des Geheimnisses vorliegt, von der Bezirksverwaltungsbehörde verlangen.
 
 ## § 8
-<!-- {"label":"§ 8","id":"NOR12137381","since":"1994-04-29"} -->
+<!-- {"label":"§ 8","id":"NOR12143557","since":"1999-07-23","amended_by":"BGBl. I Nr. 116/1999"} -->
 
-Personenstandsrechtliche Pflichten
+**Personenstandsrechtliche Pflichten**
 § 8. (1) Hebammen haben jede Lebend- und Totgeburt innerhalb einer Woche der zuständigen Personenstandsbehörde anzuzeigen. Fehlgeburten sind nicht anzuzeigen. Die Anzeige hat neben den von der Personenstandsbehörde benötigten Daten auch jene medizinischen und sozialmedizinischen Daten zu enthalten, die der Personenstandsbehörde ausschließlich zum Zweck der Übermittlung an das Österreichische Statistische Zentralamt bekanntgegeben werden. Bei der Anzeige sind folgende Geburtsfälle zu unterscheiden:
 - 1. Lebendgeburt: als lebendgeboren gilt unabhängig von der Schwangerschaftsdauer eine Leibesfrucht dann, wenn nach dem vollständigen Austritt aus dem Mutterleib entweder die Atmung eingesetzt hat oder irgendein anderes Lebenszeichen erkennbar ist, wie Herzschlag, Pulsation der Nabelschnur oder deutliche Bewegung willkürlicher Muskeln, gleichgültig, ob die Nabelschnur durchgeschnitten ist oder nicht oder ob die Plazenta ausgestoßen ist oder nicht;
 - 2. Totgeburt: als totgeboren oder in der Geburt verstorben gilt eine Leibesfrucht dann, wenn keines der unter Z 1 angeführten Zeichen erkennbar ist und sie ein Geburtsgewicht von mindestens 500 Gramm aufweist;
 - 3. Fehlgeburt: diese liegt vor, wenn bei einer Leibesfrucht keines der unter Z 1 angeführten Zeichen vorhanden ist und die Leibesfrucht ein Geburtsgewicht von weniger als 500 Gramm aufweist.
-(2) Bei der Erstattung der Anzeige gemäß Abs. 1 haben sich die Hebammen der dafür amtlich aufgelegten Drucksorten zu bedienen. Die Anzeige hat alle Angaben zu enthalten, die gemäß Personenstandsgesetz, BGBl. Nr. 60/1983, in der jeweils geltenden Fassung, für die Eintragung in das Geburtenbuch benötigt werden.
+(2) Bei der Erstattung der Anzeige gemäß Abs. 1 haben sich die Hebammen der dafür amtlich aufgelegten Drucksorten zu bedienen. Die Anzeige hat alle Angaben zu enthalten, die gemäß Personenstandsgesetz, BGBl. Nr. 60/1983, in der jeweils geltenden Fassung, für die Eintragung in das Geburtenbuch oder Sterbebuch benötigt werden.
 (3) Hebammen sind bei der Erstattung der Anzeige gemäß Abs. 1 von der Entrichtung der Portogebühren befreit, sofern die Postbeförderung nicht eingeschrieben und nicht mit Zustellnachweis erfolgt. Die Kosten der betreffenden Beförderung werden, sofern diese nicht nach Maßgabe der bestehenden Gesetze Portofreiheit genießt, vom Bundesministerium für Gesundheit, Sport und Konsumentenschutz vergütet.
 
 ## § 9
@@ -252,16 +252,15 @@ Ergänzungsausbildung und -prüfung
 erfolgen.
 
 ## § 19
-<!-- {"label":"§ 19","id":"NOR12137392","since":"1994-04-29"} -->
+<!-- {"label":"§ 19","id":"NOR12143558","since":"1999-07-23","amended_by":"BGBl. I Nr. 116/1999"} -->
 
 Freiberufliche Berufsausübung
 § 19. (1) Für die freiberufliche Berufsausübung gemäß § 18 Z 1 ist ein Berufssitz in Österreich erforderlich.
-(2) Die freiberufliche Ausübung bedarf einer Bewilligung des auf Grund des Berufssitzes zuständigen Landeshauptmannes. Voraussetzung für die Erteilung einer Bewilligung ist
+(2) Die freiberufliche Berufsausübung bedarf einer Bewilligung des auf Grund eines Berufssitzes zuständigen Landeshauptmannes. Voraussetzung für die Erteilung einer Bewilligung ist
 - 1. die Eigenberechtigung,
 - 2. ein Qualifikationsnachweis (§§ 11 bis 13),
-- 3. die für die Ausübung des Berufes notwendige Vertrauenswürdigkeit, über die ein polizeiliches Führungszeugnis oder bei Staatsangehörigen einer Vertragspartei des EWR-Abkommens ein gleichwertiger Nachweis des Heimat- oder Herkunftsstaates ausgestellt worden ist,
-- 4. die für die Ausübung des Berufes notwendige gesundheitliche Eignung, über die ein amtsärztliches Zeugnis oder bei Staatsangehörigen einer Vertragspartei des EWR-Abkommens ein gleichwertiger Nachweis des Heimat- oder Herkunftsstaates ausgestellt worden ist und
-- 5. der Nachweis einer einjährigen vollbeschäftigten Berufsausübung als Hebamme oder entsprechend länger bei Teilzeitbeschäftigung in einem Dienstverhältnis gemäß § 18 Z 2.
+- 3. die für die Ausübung des Berufes notwendige Vertrauenswürdigkeit, über die eine Strafregisterbescheinigung oder bei Staatsangehörigen einer Vertragspartei des EWR-Abkommens ein gleichwertiger Nachweis des Heimat- oder Herkunftsstaates ausgestellt worden ist, und
+- 4. die für die Ausübung des Berufes notwendige gesundheitliche Eignung, über die ein ärztliches Zeugnis oder bei Staatsangehörigen einer Vertragspartei des EWR-Abkommens ein gleichwertiger Nachweis des Heimat- oder Herkunftsstaates ausgestellt worden ist.
 (3) Die in Abs. 2 Z 3 und 4 geforderten Nachweise dürfen bei Vorlage nicht älter als drei Monate sein.
 (4) Der Landeshauptmann hat über den Antrag auf Erteilung einer Bewilligung zur freiberuflichen Berufsausübung ohne unnötigen Aufschub, jedoch spätestens drei Monate nach Einreichung der vollständigen Unterlagen zu entscheiden.
 (5) Der Landeshauptmann hat eine Abschrift der erteilten Bewilligung dem Österreichischen Hebammengremium zu übermitteln.
@@ -398,18 +397,18 @@ Zurücknahme der Berufsberechtigung
 (8) Die Funktionen gemäß Abs. 6 und 7 enden durch Zeitablauf, Ausscheiden aus dem Jahrgang oder der Akademie, Rücktritt oder Abwahl. Die jeweilige Wahlleitung hat die Wahlberechtigten zur Abwahl und Neuwahl einzuberufen, wenn ein Drittel der Wahlberechtigten dies verlangt.
 
 ## § 29
-<!-- {"label":"§ 29","id":"NOR12137403","since":"1997-01-01"} -->
+<!-- {"label":"§ 29","id":"NOR12143559","since":"1999-07-23"} -->
 
-Aufnahme in eine Hebammenakademie
+**Aufnahme in eine Hebammenakademie**
 § 29. (1) Personen, die sich um die Aufnahme in eine Hebammenakademie bewerben, haben nachzuweisen:
 - 1. die Vollendung des 18. Lebensjahres,
 - 2. die zur Erfüllung der Berufspflichten erforderliche gesundheitliche Eignung,
 - 3. die Unbescholtenheit,
-- 4. die Reifeprüfung an einer allgemeinbildenden oder berufsbildenden höheren Schule,
+- 4. die Reifeprüfung einer allgemeinbildenden höheren Schule, oder die Reife- und Diplomprüfung an einer berufsbildenden höheren Schule, einer Bildungsanstalt für Kindergartenpädagogik oder einer Bildungsanstalt für Sozialpädagogik oder die vor dem Wirksamwerden der diesbezüglichen Bestimmungen des Schulorganisationsgesetzes, BGBl. Nr. 242/1962, an einer Mittelschule oder einer anderen mittleren Lehranstalt abgelegte Reifeprüfung oder die Berufsreifeprüfung, oder
 - 5. einen in Österreich nostrifizierten, der Reifeprüfung gleichwertigen Abschluß im Ausland, oder
 - 6. ein Diplom im Krankenpflegefachdienst gemäß dem Krankenpflegegesetz, oder
 - 7. die Studienberechtigungsprüfung für das Studium der Medizin.
-(2) (Anm.: tritt mit 31. 12. 1996 außer Kraft)
+(2) Im Rahmen eines Vermittlungs- oder Austauschprogrammes können Studierende einer anderen österreichischen oder ausländischen Ausbildungseinrichtung für Hebammen für die Dauer des Programmes in eine Hebammenakademie aufgenommen werden, sofern die erforderliche Sach- und Personalausstattung gegeben und die Erreichung des Ausbildungszieles gewährleistet ist. Über die Aufnahme entscheidet die Direktorin/der Direktor der Hebammenakademie.
 
 ## § 30
 <!-- {"label":"§ 30","id":"NOR12137404","since":"1994-04-29"} -->
@@ -611,10 +610,10 @@ Mitgliedschaft
 (4) In der Satzung ist die Bildung eines geschäftsführenden Ausschusses des Gremialvorstandes und dessen Wirkungskreis zu regeln.
 
 ## § 48
-<!-- {"label":"§ 48","id":"NOR12137422","since":"1994-04-29"} -->
+<!-- {"label":"§ 48","id":"NOR12143560","since":"1999-07-23","amended_by":"BGBl. I Nr. 116/1999"} -->
 
-Wahlbestimmungen
-§ 48. (1) Die Vorstandsmitglieder werden auf Grund des gleichen, unmittelbaren, geheimen und persönlichen Wahlrechts der Wahlberechtigten für die Dauer von fünf Jahren gewählt. Das Wahlrecht ist persönlich auszuüben.
+**Wahlbestimmungen**
+§ 48. (1) Die Vorstandsmitglieder werden auf Grund des gleichen, unmittelbaren, geheimen und persönlichen Wahlrechts der Wahlberechtigten für die Dauer von fünf Jahren gewählt. Das Wahlrecht ist persönlich auszuüben. Die Abgabe der Stimme mittels eingeschriebenen Briefes ist möglich.
 (2) Gewählt wird nach den Grundsätzen der Verhältniswahl. Auf hundert Wahlberechtigte entfällt ein Vorstandsmandat, doch hat jedes Bundesland mindestens ein Vorstandsmitglied zu entsenden. Auf Reste über fünfzig Wahlberechtigte innerhalb eines Bundeslandes entfällt gleichfalls ein Mandat.
 (3) Hebammen sind in dem Bundesland wahlberechtigt, in dem sie ihren Beruf ausüben.
 (4) Wählbar sind alle wahlberechtigten Mitglieder.
@@ -665,15 +664,17 @@ Aufsicht
 (3) Der Bundesminister für Gesundheit, Sport und Konsumentenschutz kann gesetzwidrige Beschlüsse der Organe des Österreichischen Hebammengremiums aufheben.
 
 ## § 54
-<!-- {"label":"§ 54","id":"NOR12137428","since":"1994-04-29"} -->
+<!-- {"label":"§ 54","id":"NOR12143561","since":"1999-07-23","amended_by":"BGBl. I Nr. 116/1999"} -->
 
 7. Abschnitt
 Strafbestimmungen
 § 54. (1) Sofern die Tat nicht den Tatbestand einer in die Zuständigkeit der Gerichte fallenden strafbaren Handlung bildet, begeht eine Verwaltungsübertretung und ist mit einer Geldstrafe bis zu 50 000 S zu bestrafen, wer
-- 1. gewerbsmäßig eine Tätigkeit als Hebamme ausübt, ohne hiezu berechtigt zu sein, oder jemanden, der die Tätigkeit als Hebamme gewerbsmäßig ausübt, ohne hiezu berechtigt zu sein, zu einer derartigen Tätigkeit heranzieht;
-- 2. eine Tätigkeit unter der in diesem Bundesgesetz festgelegten Berufsbezeichnung (§ 1) ausübt oder eine solche Berufsbezeichnung führt, ohne hiezu berechtigt zu sein;
-- 3. wer durch Handlungen oder Unterlassungen den im § 4 Abs. 1, § 5, § 6, § 7 Abs. 1, § 8 Abs. 1, § 9, § 10, § 17 Abs. 1, § 18, § 19 Abs. 2, 6 und 8, § 20, § 21 Abs. 1, § 42 Abs. 2 oder § 51 enthaltenen Anordnungen und Verboten zuwiderhandelt;
-- 4. Anordnungen zuwiderhandelt, die in den auf Grund dieses Bundesgesetzes erlassenen Verordnungen enthalten sind.
+- 1. eine Tätigkeit als Hebamme ausübt, ohne hiezu nach diesem Bundesgesetz oder nach anderen gesetzlichen Vorschriften berechtigt zu sein, oder
+- 2. jemanden, der eine Tätigkeit als Hebamme ausübt, ohne nach diesem Bundesgesetz oder nach anderen gesetzlichen Vorschriften hiezu berechtigt zu sein, zu einer derartigen Tätigkeit heranzieht, oder
+- 3. eine Tätigkeit unter der in diesem Bundesgesetz festgelegten Berufsbezeichnung (§ 1) ausübt oder eine solche Berufsbezeichnung führt, ohne hiezu berechtigt zu sein, oder
+- 4. durch Handlungen oder Unterlassungen den im § 4 Abs. 1, § 5, § 6, § 7 Abs. 1, § 8 Abs. 1, § 9, § 10, § 17 Abs. 1, § 18, § 19 Abs. 2, 6 und 8, § 20, § 21 Abs. 1, § 42 Abs. 2 oder § 51
+enthaltenen Anordnungen oder Verboten zuwiderhandelt, oder
+- 5. Anordnungen oder Verboten zuwiderhandelt, die in den auf Grund dieses Bundesgesetzes erlassenen Verordnungen enthalten sind.
 (2) Der Versuch ist strafbar.
 (3) Die Geldstrafen fließen dem Österreichischen Hebammengremium zu.
 
@@ -718,11 +719,13 @@ Strafbestimmungen
 (2) Die Gremialbeiträge sind bis zur Festlegung der Beitragsordnung durch die Hauptversammlung (§ 46) in der Höhe einzuheben, die in den Satzungen der Landeshebammengremien auf Grund des Hebammengesetzes 1963 vor Inkrafttreten dieses Gesetzes festgelegt worden sind.
 
 ## § 62
-<!-- {"label":"§ 62","id":"NOR12137436","since":"1994-04-29"} -->
+<!-- {"label":"§ 62","id":"NOR12143563","since":"1999-07-23","amended_by":"BGBl. I Nr. 116/1999"} -->
 
 Inkrafttreten
 § 62. (1) Das Hebammengesetz 1963 tritt mit Inkrafttreten dieses Bundesgesetzes außer Kraft.
 (2) § 29 Abs. 2 tritt mit Ablauf des 31. Dezember 1996 außer Kraft.
+(3) § 54 tritt mit Ablauf des 31. Dezember 2001 außer Kraft.
+(4) § 54a in der Fassung des Bundesgesetzes BGBl. I Nr. 116/1999 tritt mit 1. Jänner 2002 in Kraft.
 
 ## § 63
 <!-- {"label":"§ 63","id":"NOR12137437","since":"1994-04-29"} -->
