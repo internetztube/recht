@@ -90,6 +90,57 @@ Dienstreisen
 
 § 9. Bei Benützung eines Flugzeuges wird der Flugpreis für das zur Benützung vorgeschriebene Flugzeug vergütet.
 
+## § 11
+<!-- {"label":"§ 11","id":"NOR12100067","since":"1983-01-01","amended_by":"BGBl. Nr. 177/1983"} -->
+
+§11. (1) Wenn bei einer Dienstreise mangels eines Massenbeförderungsmittels oder anderer Beförderungsmittel Wegstrecken von mehr als zwei Kilometern zu Fuß zurückgelegt werden müssen, gebührt dem Beamten ein Kilometergeld. Das Kilometergeld beträgt für die auf solche Art innerhalb von 24 Stunden zurückgelegten Wegstrecken
+- a) für den ersten bis fünften Kilometer je 2,10S,
+- b) ab dem sechsten Kilometer 4,20S.
+Für die Ermittlung der Länge der Wegstrecken, für die das Kilometergeld gebührt, ist die kürzeste gangbare Verbindung maßgebend. Ist die Länge der zurückgelegten Wegstrecken, für die das Kilometergeld gebührt, nicht feststellbar, so ist für jede Viertelstunde der Bewegung eine Vergütung in der Höhe des Kilometergeldes für einen Kilometer zu leisten.
+(2) Das Kilometergeld gebührt auch dann, wenn ein Massenbeförderungsmittel zwar vorhanden ist, aber nach Lage der Verhältnisse nicht benützt werden kann oder durch die Zurücklegung der betreffenden Wegstrecke ohne Benützung eines Massenbeförderungsmittels die Dauer der Dienstreise wesentlich abgekürzt wird.
+(3) Die Bestimmungen des §10 Abs.8 finden auf das Kilometergeld sinngemäß Anwendung.
+(4) Bei Bergbesteigungen entspricht der Strecke von einem Kilometer ein Höhenunterschied von 75 Metern im An- oder Abstieg.
+(5) Ist im Zuge einer Amtshandlung eine Begehung im Gelände erforderlich, so gebührt für jede halbe Stunde der Bewegung eine Vergütung in der Höhe des Kilometergeldes nach Abs.1 lit.a.
+(6) Ist im Zuge einer Amtshandlung die Befahrung von Gruben erforderlich, so gebührt für jeden Tag und jeden Betrieb an Stelle des Kilometergeldes eine Vergütung in der Höhe von 15S.
+
+## § 12
+<!-- {"label":"§ 12","id":"NOR12100068","since":"1983-01-01","amended_by":"BGBl. Nr. 177/1983"} -->
+
+§12. (1) Die Kosten der Beförderung für Reisegepäck werden vergütet bei Dienstreisen in der Dauer von
+mehr als 30 Tagen für 30 kg,
+mehr als 14 Tagen für 20 kg,
+mehr als 7 Tagen für 10 kg.
+Richten sich die Beförderungskosten nach der Stückzahl, so gelten 30 kg als zwei Gepäcksstücke, 20 kg und 10 kg als ein Gepäckstück.
+(2) Bei Dienstreisen, die nicht länger als sieben Tage dauern, jedoch wenigstens zwei Nächtigungen einschließen, werden nur die Kosten der Beförderung für ein Gepäckstück auf Straßenbahnen (Stadtbahn) und Autobussen (Obus) vergütet.
+(3) Für die Beförderung des nach Abs.1 zulässigen Reisegepäcks auf Wegstrecken, für die Kilometergeld gebührt, erhält der Beamte einen Zuschlag zum Kilometergeld in der Höhe von 20vH des Kilometergeldes. Die bei der Berechnung des Zuschlages sich ergebenden Beträge werden auf durchS 0,10 teilbare Beträge aufgerundet.
+(4) Als Vergütung für die Beförderung des nach Abs.1 zulässigen Reisegepäcks zum und vom Bahnhof gebührt dem Beamten ein Bauschbetrag von je 20S.
+(5) Dienstgepäck im Umfang eines Handgepäcks ist kostenlos fortzubringen. Ist die Mitnahme eines Dienstgepäcks größeren Umfanges erforderlich, so werden ohne Rücksicht auf die Dauer der Reise und auf die Entfernung die für seine Fortbringung tatsächlich erwachsenen Auslagen vergütet; werden für Strecken, für die das Kilometergeld gebührt, keine Auslagen verrechnet, so gebührt die Vergütung nach Abs.3. Das Gewicht oder die Stückzahl des Dienstgepäcks ist amtlich zu bestätigen.
+
+## § 13
+<!-- {"label":"§ 13","id":"NOR12100069","since":"1983-01-01","amended_by":"BGBl. Nr. 177/1983"} -->
+
+**UNTERABSCHNITT B**
+**Reisezulage**
+§13. (1) Die Reisezulage beträgt:
+In der Tagesgebühr Nächtigungs-
+Gebühren- in Schilling gebühr
+stufe Tarif I Tarif II in Schilling
+1 201 159 112
+2 231 186 112
+3 264 201 154
+4 300 231 196
+5 384 294 196
+(2) Die Tagesgebühr wird nach Tarif I berechnet:
+- a) für die Dauer der Reisebewegung (Hinreise, Weiterreise, Rückreise), ausgenommen die Reisebewegung gemäß Abs.3 lit.a;
+- b) für die ersten 30 Tage des Aufenthaltes in derselben Ortsgemeinde; bei Dienstreisen innerhalb des politischen Bezirkes, in dessen Gebiet der Dienstort oder der Ort der Dienstzuteilung des Beamten liegt (Bezirksreisen), jedoch nur dann, wenn hiebei ein Anspruch auf Nächtigungsgebühr erwächst.
+(3) Die Tagesgebühr wird nach Tarif II berechnet:
+- a) für die Dauer der Reisebewegung (Hinreise, Weiterreise, Rückreise) bei Bezirksreisen, bei denen kein Anspruch auf Nächtigungsgebühr erwächst;
+- b) für die Zeit ab dem 31. Tag des Aufenthaltes in derselben Ortsgemeinde; ferner für die Dauer des Aufenthaltes bei Bezirksreisen dann, wenn kein Anspruch auf Nächtigungsgebühr erwächst.
+(4) Landeshauptstädte und Städte mit eigenem Statut gelten nicht als politischer Bezirk im Sinne dieser Verordnung, so daß Dienstreisen in die angrenzenden politischen Bezirke oder umgekehrt als Bezirksreisen gelten. Dagegen gilt das Gebiet der Bundeshauptstadt Wien als ein politischer Bezirk. Wenn eine in der Bundeshauptstadt Wien gelegene Dienststelle ausschließlich für einen an Wien angrenzenden politischen Bezirk zuständig ist, gelten Dienstreisen von der Dienststelle in diesen politischen Bezirk und Dienstreisen eines Beamten aus diesem politischen Bezirk zu der in Wien gelegenen Dienststelle als Bezirksreisen.
+(5) Führt eine Dienstreise innerhalb eines Zeitraumes von vierzehn Tagen seit Beendigung eines Aufenthaltes in einer Ortsgemeinde in dieselbe Ortsgemeinde, so gilt für die Feststellung, nach welchem Tarif die Tagesgebühr zu berechnen ist, der neuerliche Aufenthalt als Fortsetzung des früheren Aufenthaltes.
+(6) Bei Schiffs- und Flugreisen gebührt, wenn die Verpflegung im Fahrpreis enthalten ist, ein Drittel der Tagesgebühr.
+(7) Wenn der Beamte nachweist, daß die tatsächlichen unvermeidbaren Auslagen für die in Anspruch genommene Nachtunterkunft die ihm zustehende Nächtigungsgebühr übersteigen, kann ihm ein Zuschuß zur Nächtigungsgebühr bis zur Höhe der tatsächlich nachgewiesenen Auslagen, höchstens aber bis zu 200vH der Nächtigungsgebühr gewährt werden. Jahreszeitlich bedingte Beheizungszuschläge dürfen hiebei, soweit sie in dem Zuschuß nicht Deckung finden, gesondert in Rechnung gestellt werden.
+
 ## § 14
 <!-- {"label":"§ 14","id":"NOR12093279","since":"1956-02-01","amended_by":"BGBl. Nr. 54/1956"} -->
 
@@ -160,6 +211,24 @@ Dienstverrichtungen im Dienstort
 (3) Neben der Bauschvergütung erhalten die Beamten die nach dieser Verordnung zustehenden Gebühren, wenn sie Dienstreisen oder Dienstverrichtungen im Dienstort ausführen, für die die Bauschvergütung nicht bestimmt ist.
 (4) Wird der Beamte bei Dienstreisen oder bei Dienstverrichtungen im Dienstort, für die er eine Bauschvergütung bezieht, wegen Verhinderung - abgesehen von dem Falle des normalmäßigen Erholungsurlaubes - vertreten, so wird die Bauschvergütung verhältnismäßig gekürzt.
 
+## § 22
+<!-- {"label":"§ 22","id":"NOR12100070","since":"1983-01-01","amended_by":"BGBl. Nr. 177/1983"} -->
+
+**ABSCHNITT V**
+**Dienstzuteilung**
+§22. (1) Bei einer Dienstzuteilung erhält der Beamte eine Zuteilungsgebühr; sie umfaßt die Tagesgebühr und die Nächtigungsgebühr. Der Anspruch auf die Zuteilungsgebühr beginnt mit der Ankunft im Zuteilungsort und endet mit der Abreise vom Zuteilungsort oder, wenn der Beamte in den Zuteilungsort versetzt wird, mit dem Ablauf des letzten Tages der Dienstzuteilung. §17 findet sinngemäß Anwendung.
+(2) Die Zuteilungsgebühr beträgt:
+- 1. für die ersten 30 Tage der Dienstzuteilung 100vH der Tagesgebühr nach Tarif I und der Nächtigungsgebühr nach §13;
+- 2. ab dem 31. Tag der Dienstzuteilung
+  - a) für Beamte, wenn ihnen oder ihrem Ehegatten gemäß §4 des Gehaltsgesetzes1956 ein Steigerungsbetrag für zumindest ein Kind gebührt, 75vH der Tagesgebühr nach Tarif I und der Nächtigungsgebühr nach §13,
+  - b) für Beamte, wenn ihnen oder ihrem Ehegatten gemäß §4 des Gehaltsgesetzes1956 der Grundbetrag gebührt, 50vH der Tagesgebühr nach Tarif I und der Nächtigungsgebühr nach §13,
+  - c) für die übrigen Beamten 25vH der Tagesgebühr nach Tarif I und der Nächtigungsgebühr nach §13.
+(3) Beträgt die fahrplanmäßige Fahrzeit für die Strecke von dem der Wohnung nächstgelegenen für die Fahrt in Betracht kommenden Bahnhof zum Zuteilungsort und zurück zusammen nicht mehr als zwei Stunden, ohne daß durch die Rückfahrt eine ununterbrochene elfstündige Ruhezeit verhindert wird, so erhält der Beamte an Stelle der Zuteilungsgebühr
+- a) den Ersatz der Fahrtauslagen für die Fahrtstrecke und für die notwendige Benützung eines innerstädtischen Massenbeförderungsmittels im Zuteilungsort, höchstens aber die nach Abs.2 zustehende Nächtigungsgebühr;
+- b) die Tagesgebühr nach Abs.2, wenn die Dauer der Abwesenheit vom Wohnort zwölf Stunden übersteigt; übersteigt die Dauer der Abwesenheit acht Stunden, so gebühren zwei Drittel dieser Tagesgebühr, übersteigt die Dauer der Abwesenheit fünf Stunden, so gebührt ein Drittel dieser Tagesgebühr. Die sich bei der Teilung ergebenden Beträge werden auf durchS 0,10 teilbare Beträge aufgerundet. Als Abwesenheit vom Wohnort gilt die Zeit zwischen der fahrplanmäßigen Abfahrt des Massenbeförderungsmittels im Wohnort und der tatsächlichen Ankunft des Massenbeförderungsmittels im Wohnort.
+(4) Erkrankt oder stirbt der Beamte während der Dienstzuteilung, so finden sinngemäß die Bestimmungen des §14 Abs.2 und 3 Anwendung.
+(5) Wird der Beamte einer in seinem Wohnort gelegenen Dienststelle zugeteilt, so hat er weder auf eine Reisekostenvergütung noch auf die in den Abs.1 und 2 angeführten Gebühren einen Anspruch.
+
 ## § 23
 <!-- {"label":"§ 23","id":"NOR12095290","since":"1967-04-01","amended_by":"BGBl. Nr. 158/1967"} -->
 
@@ -185,6 +254,13 @@ Dienstverrichtungen im Dienstort
 - c) die Kosten medizinischer Untersuchungen und gesundheitspolizeilich vorgeschriebener Impfungen;
 - d) die Kosten der Lichtbilder für die Reisedokumente mit dem Betrag von 30S je Lichtbild.
 (2) Der Ersatz der im Abs.1 aufgezählten Nebenkosten gebührt dem Beamten auch für die Familienmitglieder, für die er nach §29 Abs.1 lit.b, §35b oder §35c Anspruch auf Reisekostenersatz hat.
+
+## § 25b
+<!-- {"label":"§ 25b","id":"NOR12100071","since":"1983-01-01","amended_by":"BGBl. Nr. 177/1983"} -->
+
+§25b. (1) Wenn die Besonderheit des Dienstauftrages oder die Verhältnisse des Landes, in das die Dienstreise führt oder das bei der Dienstreise durchfahren wird, es erfordern, hat das zuständige Bundesministerium Beamten, die Anspruch auf Ersatz des Fahrpreises der zweiten Wagenklasse der Eisenbahnen oder der niedrigeren Schiffsklasse haben (§7 Abs.1 lit.b und §8), den Anspruch auf Ersatz des Fahrpreises der höheren Wagen- oder Schiffsklasse zuzuerkennen. Die Benützung der höheren Wagen- oder Schiffsklasse ist in diesem Fall nachzuweisen.
+(2) Bei Auslandsreisen nach §25 Abs.1 lit.a und b gebührt dem Beamten an Stelle der in §5 Abs.3 und in §12 Abs.4 vorgesehenen Vergütungen ungeachtet der Dauer der Dienstreise für den Weg vom und zum Bahnhof im Ausland sowie für die Beförderung des Reisegepäcks auf dieser Wegstrecke ein Bauschbetrag von je 75S und für den Weg vom und zum Flugplatz im Ausland sowie für die Beförderung des Reisegepäcks auf dieser Wegstrecke ein Bauschbetrag von je 150S.
+(3) Muß der Ehegatte eines Beamten aus dienstlichen Gründen an einer Dienstreise nach §25 Abs.1 lit.a oder b teilnehmen, so gebührt dem Beamten die Reisekostenvergütung auch für den mitreisenden Ehegatten.
 
 ## § 25c
 <!-- {"label":"§ 25c","id":"NOR12096232","since":"1971-05-01","amended_by":"BGBl. Nr. 192/1971"} -->
@@ -255,6 +331,18 @@ nicht übersteigt. Zu den Frachtkosten gehören auch die Kosten der üblichen Ve
 (3) Der Frachtkostenersatz wird auch hinterbliebenen Familienmitgliedern eines Beamten, der eine Dienstwohnung innehatte, gewährt, wenn sie innerhalb von sechs Monaten nach dessen Ableben im Dienstort übersiedeln.
 (4) Abs.2 findet auch auf versorgungsberechtigte Familienmitglieder nach einem im Dienststand oder im Ruhestand verstorbenen Beamten sinngemäß Anwendung, wenn die Übersiedlung binnen sechs Monaten nach dem Tode erfolgt.
 (5) Die in den Abs.1 bis 4 vorgesehenen Fristen können in berücksichtigungswürdigen Fällen vom zuständigen Bundesministerium verlängert werden.
+
+## § 32
+<!-- {"label":"§ 32","id":"NOR12100072","since":"1983-01-01","amended_by":"BGBl. Nr. 177/1983"} -->
+
+§32. (1) Zur Bestreitung sonstiger mit der Übersiedlung verbundener Auslagen, für die in diesem Abschnitt keine besondere Vergütung festgesetzt ist, gebührt dem Beamten eine Umzugsvergütung.
+(2) Die Umzugsvergütung beträgt:
+- a) für ledige Beamte 20vH,
+- b) für Beamte, wenn ihnen oder ihrem Ehegatten gemäß §4 des Gehaltsgesetzes1956 der Grundbetrag gebührt, sowie für verwitwete und geschiedene Beamte, die keinen Anspruch auf den Grundbetrag haben, 50vH,
+- c) für Beamte, wenn ihnen oder ihrem Ehegatten gemäß §4 des Gehaltsgesetzes1956 der Grundbetrag und ein Steigerungsbetrag für ein Kind gebühren, 80vH und
+- d) für Beamte, wenn ihnen oder ihrem Ehegatten gemäß §4 des Gehaltsgesetzes1956 der Grundbetrag und Steigerungsbeträge für zwei und mehr Kinder gebühren, 100vH
+des Monatsbezuges, der für den Monat gebührt, in dem die Übersiedlung stattfindet.
+(3) Übersiedelt ein Beamter, dem die Umzugsvergütung in dem Ausmaß gebührt, das in Abs.2 lit.b bis d festgesetzt ist, allein und verlegt er nicht gleichzeitig den Familienhaushalt in den neuen Dienstort oder in den anläßlich der Versetzung gewählten neuen Wohnort, so gebührt ihm vorerst eine Teil-Umzugsvergütung im Ausmaß von 20vH des Monatsbezuges, der für den Monat gebührt, in dem er allein übersiedelt. Der Unterschied auf das in Abs.2 lit.b bis d festgesetzte Ausmaß der Umzugsvergütung gebührt nach Durchführung der Übersiedlung des Familienhaushaltes und ist von dem Monatsbezug zu berechnen, der für den Monat gebührt, in dem die Übersiedlung des Haushaltes stattfindet.
 
 ## § 33
 <!-- {"label":"§ 33","id":"NOR12099633","since":"1981-09-01","amended_by":"BGBl. Nr. 482/1981"} -->
@@ -488,6 +576,18 @@ Spielbankaufsicht
 
 **Eichdienst**
 § 63. Die für die Vornahme eichtechnischer Amtshandlungen und für die Durchführung eichpolizeilicher Überprüfungen im Dienstort außerhalb der Dienststelle anfallenden Gebühren sind in besonderen Vorschriften geregelt.
+
+## § 64
+<!-- {"label":"§ 64","id":"NOR12100073","since":"1983-01-01","amended_by":"BGBl. Nr. 177/1983"} -->
+
+**Vermessungsdienst**
+§64. (1) Den Beamten des Vermessungsdienstes und Beamten, die in gleichartiger Verwendung stehen, gebührt bei der Durchführung vermessungstechnischer Feldarbeiten für die bei diesem Anlasse zurückzulegenden Wegstrecken einschließlich der technischen Begehungen im Gelände an Stelle des Kilometergeldes eine tägliche Pauschalvergütung von 38S.
+(2) Zur Bauschvergütung nach Abs.1 tritt ein Zuschlag, wenn bei Zurücklegung der Wegstrecke erreicht wurde
+Seehöhe Zuschlag
+1601 m bis 2600 m . . . . . . . . . . . . 50vH
+2601 m bis 3000 m . . . . . . . . . . . . 75vH
+über 3000 m . . . . . . . . . . . . . . 100vH
+(3) Zu der sich nach den Bestimmungen der Abs.1 und 2 ergebenden Bauschvergütung tritt ein besonderer Zuschlag in der Höhe von 25vH, wenn der Beamte in mehr als 1000 m Seehöhe arbeitet oder täglich einen Höhenunterschied von mehr als 300 m zwischen der jeweiligen Ausgangsstelle (Nächtigungsstelle, Bahnhof u. dgl.) und der Arbeitsstelle zurücklegen muß.
 
 ## § 65
 <!-- {"label":"§ 65","id":"NOR12099384","since":"1980-11-01","amended_by":"BGBl. Nr. 595/1980"} -->
