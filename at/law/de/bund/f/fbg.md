@@ -389,6 +389,14 @@ bleiben unberührt.
 **(Anm.: aus BGBl. I Nr. 10/1997, zu § 13, BGBl. Nr. 10/1991)**
 § 13 Abs. 2 des Firmenbuchgesetzes in der Fassung des Art. II Z 1 dieses Bundesgesetzes ist erst nach Errichtung des zentralen Gewerberegisters anzuwenden.
 
+## Art. 8 § 1
+<!-- {"label":"Art. 8 § 1","id":"NOR40061657","since":"2004-12-31"} -->
+
+**Artikel VIII**
+**Hinweis auf Umsetzung**
+**(Anm.: aus BGBl. I Nr. 161/2004, zu den §§ 3, 10, 16, 18, 20, 21 und 41, BGBl. Nr. 10/1991)**
+§ 1. Durch dieses Bundesgesetz werden Art. 5 lit. b) und Art. 9 der Verordnung (EG) Nr. 1606/2002 betreffend die Anwendung internationaler Rechnungslegungsstandards („IAS-Verordnung“), Abl. Nr. L 243 vom 11.9.2002 S.1, die Richtlinie 2003/51/EG zur Änderung der Richtlinien 78/660/EWG, 83/349/EWG, 86/635/EWG und 91/674/EWG über den Jahresabschluss und den konsolidierten Abschluss von Gesellschaften bestimmter Rechtsformen, von Banken und anderen Finanzinstituten sowie von Versicherungsunternehmen („Modernisierungsrichtlinie“), ABl. Nr. L 178 S. 16 vom 17.7.2003, sowie die Richtlinie 2003/38/EG zur Änderung der Richtlinie 78/660/EWG über den Jahresabschluss von Gesellschaften bestimmter Rechtsformen hinsichtlich der in Euro ausgedrückten Beträge („Schwellenwertrichtlinie“), ABl. Nr. L 120 S. 22 vom 15.5.2003, umgesetzt.
+
 ## Art. 10 § 3
 <!-- {"label":"Art. 10 § 3","id":"NOR40161191","since":"1999-01-01"} -->
 
@@ -504,7 +512,7 @@ bleiben unberührt.
 (16) Der Bundesminister für Justiz hat nach Anhörung der Österreichischen Notariatskammer unter Bedachtnahme auf den Fortschritt der Umstellung des Firmenbuchs auf automationsunterstützte Datenverarbeitung und die technischen Möglichkeiten für die einzelnen Amtsstellen von Amts wegen mit Bescheid den Zeitpunkt festzusetzen, bis zu dem die technischen Voraussetzungen für die Firmenbuchabfrage in der Amtsstelle geschaffen werden müssen.
 
 ## Art. 24
-<!-- {"label":"Art. 24","id":"NOR40053038","since":"2004-06-25","amended_by":"BGBl. I Nr. 67/2004"} -->
+<!-- {"label":"Art. 24","id":"NOR40061656","since":"2004-12-31","amended_by":"BGBl. I Nr. 161/2004"} -->
 
 **Artikel XXIV**
 **Inkrafttreten, Aufhebung von Rechtsvorschriften,**
@@ -512,6 +520,7 @@ Vollziehungsklausel
 (1) Dieses Bundesgesetz tritt, soweit Art. XXIII Abs. 11 bis 14 nichts anderes anordnet, mit 1. Jänner 1991 in Kraft.
 (1a) § 24 Abs. 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 142/2000 tritt mit 1. Jänner 2002 in Kraft.
 (1b) Art. I § 2 Z 12, Art. I § 5 Z 2, 4a und 6, Art. I § 5a, Art. I § 22 Abs. 2a, Art. I § 33 Abs. 5 und Art. I § 41 Abs. 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 67/2004 treten am 8. Oktober 2004 in Kraft. Die nach Art. I § 5 Z 2 geforderten Angaben sind mit der nächsten Anmeldung zum Firmenbuch nachzuholen.
+(1c) § 3 Z 4a und Z 14a, § 10 Abs. 4, § 16 Abs. 1, § 18, § 20 Abs. 1, § 21 Abs. 2 bis 5 und § 41 in der Fassung des Bundesgesetzes BGBl. I Nr. 161/2004 treten mit 1. Jänner 2005 in Kraft.
 (2) Mit Ablauf des 31. Dezember 1990 treten folgende bundesgesetzliche Rechtsvorschriften außer Kraft:
 - 1. die Verordnung, RGBl. Nr. 71/1873, in betreff der Anlegung und Führung des Genossenschaftsregisters, zuletzt geändert durch das Bundesgesetz BGBl. Nr. 91/1976;
 - 2. die §§ 125a bis 130, 132 bis 146 und 148 Abs. 1 des Siebenten Abschnitts „Handelssachen des Gesetzes über die Angelegenheiten der freiwilligen Gerichtsbarkeit, dRGBl. 1898 S 189;
