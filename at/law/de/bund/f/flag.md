@@ -860,6 +860,11 @@ im Ausmaß von 125 v. H. der Beitragsgrundlage zu entrichten. Die Beitragsgrundl
 (2) Die §§ 30j Abs. 3 und 30k Abs. 4 in der Fassung des Bundesgesetzes BGBl. I Nr. 23/1999 treten mit 15. November 1998 in Kraft und mit 31. Dezember 2001 außer Kraft.
 (3) § 2 Abs. 1 lit. b in der Fassung des Bundesgesetzes BGBl. I Nr. 23/1999 tritt mit dem Sommersemester 1999 in Kraft. Die entsprechende Verordnung kann bereits vor dem Sommersemester 1999 erlassen werden; sie darf jedoch frühestens mit dem Sommersemester 1999 in Kraft gesetzt werden.
 
+## § 50m
+<!-- {"label":"§ 50m","id":"NOR12117661","since":"1999-07-24","amended_by":"BGBl. I Nr. 136/1999"} -->
+
+§ 50m. Die §§ 39c und 40 Abs. 9 in der Fassung des Bundesgesetzes BGBl. I Nr. 136/1999 treten mit 1. Jänner 2000 in Kraft.
+
 ## § 51
 <!-- {"label":"§ 51","id":"NOR12113206","since":"1997-01-11","amended_by":"BGBl. I Nr. 14/1997"} -->
 
