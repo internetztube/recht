@@ -19,10 +19,10 @@ language_status: "official"
 Von den Gemeinden (einschließlich der Städte mit eigenem Statut) des Landes Burgenland ist an das Land eine Umlage (Landesumlage) zu entrichten.
 
 ## § 2
-<!-- {"label":"§ 2","id":"LBG40003445","since":"2003-01-01","amended_by":"LGBl. Nr. 15/2003"} -->
+<!-- {"label":"§ 2","id":"LBG40003996","since":"2004-01-01","amended_by":"LGBl. Nr. 24/2004"} -->
 
 **§ 2**
-Die Höhe der Landesumlage wird für das Jahr 2003 mit 7,8 % der ungekürzten rechnungsmäßigen Ertragsanteile der Gemeinden an den gemeinschaftlichen Bundesabgaben mit Ausnahme der Werbeabgabe festgesetzt.
+Die Höhe der Landesumlage wird für das Jahr 2004 mit 7,8 % der ungekürzten rechnungsmäßigen Ertragsanteile der Gemeinden an den gemeinschaftlichen Bundesabgaben mit Ausnahme der Werbeabgabe festgesetzt.
 
 ## § 3
 <!-- {"label":"§ 3","id":"LBG40001274","since":"2001-01-01","amended_by":"LGBl. Nr. 13/2001"} -->
