@@ -51,20 +51,20 @@ Teilpension bei Zusammentreffen von Pension und Erwerbseinkommen
 3. Vom Gesamteinkommen ruhen,
 a) wenn die Versetzung in den Ruhestand vor dem vollendeten
 738. Lebensmonat wirksam geworden ist,
-von den ersten 12 000 S ............................... 0%,
-von den weiteren 6 000 S .............................. 30%,
-von den weiteren 6 000 S .............................. 40%,
+von den ersten 872,1 Euro ............................. 0%,
+von den weiteren 436,0 Euro ........................... 30%,
+von den weiteren 436,0 Euro ........................... 40%,
 von allen weiteren Beträgen ........................... 50%;
 b) wenn die Versetzung in den Ruhestand zum oder nach dem
-vollendeten 738. Lebensmonat, aber vor dem vollendeten 65.
-Lebensjahr wirksam geworden oder nach § 15 oder § 15a,
-jeweils in Verbindung mit § 236b oder § 236c des Beamten-
-Dienstrechtsgesetzes 1979 (BDG 1979), BGBl. Nr. 333, oder
-nach entsprechenden bundesgesetzlichen Bestimmungen
+vollendeten 738. Lebensmonat, aber vor dem vollendeten
+65. Lebensjahr wirksam geworden oder nach § 15 oder § 15a,
+jeweils in Verbindung mit § 236b oder § 236c des
+Beamten-Dienstrechtsgesetzes 1979 (BDG 1979), BGBl. Nr. 333,
+oder nach entsprechenden bundesgesetzlichen Bestimmungen
 erfolgt ist,
-von den ersten 18 000 S ............................... 0%,
-von den weiteren 6 000 S .............................. 30%,
-von den weiteren 6 000 S .............................. 40%,
+von den ersten 1 308,1 Euro ........................... 0%,
+von den weiteren 436,0 Euro ........................... 30%,
+von den weiteren 436,0 Euro ........................... 40%,
 von allen weiteren Beträgen ........................... 50%.
 - 4. Der Ruhensbetrag darf
   - a) weder 50% der Vollpension
