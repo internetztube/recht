@@ -13,12 +13,12 @@ language_status: "official"
 # Bundeslehrer-Lehrverpflichtungsgesetz
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR12095170","since":"1982-02-01","amended_by":"BGBl. Nr. 567/1981"} -->
+<!-- {"label":"§ 1","id":"NOR40010294","since":"2000-09-01","amended_by":"BGBl. I Nr. 94/2000"} -->
 
 Anwendungsbereich
-§ 1. (1) Dieses Bundesgesetz findet auf die in einem öffentlich-rechtlichen Dienstverhältnis zum Bund stehenden Lehrer (Bundeslehrer) an Schulen, mit Ausnahme der Hochschulen, Kunsthochschulen und der Akademie der bildenden Künste, sowie an Schülerheimen Anwendung.
+§ 1. (1) Dieses Bundesgesetz findet auf die in einem öffentlich-rechtlichen Dienstverhältnis zum Bund stehenden Lehrer (Bundeslehrer) an Schulen, mit Ausnahme der Universitäten und Universitäten der Künste, sowie an Schülerheimen Anwendung.
 (2) Die Bestimmungen dieses Bundesgesetzes sind ferner über die im Abs. 1 genannten Bundeslehrer hinaus auf Personen anzuwenden, die an den unter Abs. 1 fallenden Schulen im Unterricht verwendet werden.
-(3) Dieses Bundesgesetz findet überdies auf die in einem öffentlich-rechtlichen Dienstverhältnis zum Bund stehenden Lehrer (Bundeslehrer), die an Schulen im Ausland - mit Ausnahme der Hochschulen - sowie an Schülerheimen im Ausland verwendet werden, Anwendung.
+(3) Dieses Bundesgesetz findet überdies auf die in einem öffentlich-rechtlichen Dienstverhältnis zum Bund stehenden Lehrer (Bundeslehrer), die an Schulen im Ausland - mit Ausnahme der Universitäten - sowie an Schülerheimen im Ausland verwendet werden, Anwendung.
 
 ## § 2
 <!-- {"label":"§ 2","id":"NOR12114701","since":"1998-09-01","amended_by":"BGBl. I Nr. 123/1998"} -->
@@ -154,7 +154,7 @@ sind drei gehaltene Unterrichtsstunden als vier Wochenstunden zu werten. Diese U
 vorgesehen ist, hat der zuständige Bundesminister im Einvernehmen mit dem Bundesminister für öffentliche Leistung und Sport unter Bedachtnahme auf die Inanspruchnahme des Lehrers bei diesen Lehrveranstaltungen das Ausmaß der Anrechnung auf die Lehrverpflichtung allgemein durch Verordnung oder im Einzelfall zu bestimmen.
 
 ## § 7
-<!-- {"label":"§ 7","id":"NOR12114702","since":"1998-09-01","amended_by":"BGBl. I Nr. 123/1998"} -->
+<!-- {"label":"§ 7","id":"NOR40010296","since":"2000-09-01","amended_by":"BGBl. I Nr. 94/2000"} -->
 
 § 7. (1) Der zuständige Bundesminister hat für Unterrichtsgegenstände, die
 - 1. vom § 2 nicht erfaßt sind oder
@@ -164,7 +164,7 @@ das Ausmaß der Lehrverpflichtung durch Verordnung festzusetzen. Maßgebend hief
 - 1. im Rahmen schulautonomer Lehrplanbestimmungen oder zusätzlicher Lehrplanbestimmungen der Landesschulräte (§ 6 Abs. 1 des Schulorganisationsgesetzes, BGBl. Nr. 242/1962) vorgesehen oder
 - 2. im Rahmen von Schulversuchen oder Organisationsstatuten (§ 14 Abs. 2 des Privatschulgesetzes, BGBl. Nr. 244/1962) nur an einzelnen Schulen geführt
 werden. In diesen Fällen sind solche Verordnungen durch Anschlag in den betreffenden Schulen kundzumachen. Sie treten, soweit darin nicht anderes bestimmt ist, mit Ablauf des Tages des Anschlages in der Schule in Kraft. Eine Abschrift einer solchen Verordnung ist, sofern die Schule einem Landesschulrat untersteht, überdies im betreffenden Landesschulrat zur Einsicht aufzulegen.
-(3) (Anm.: aufgehoben durch BGBl. I Nr. 123/1998)
+(3) Bei Verordnungen gemäß Abs. 1 kann von einer Kundmachung im Bundesgesetzblatt abgesehen werden, wenn es sich um Unterrichtsgegenstände handelt, die im Rahmen der Studienpläne als nicht verpflichtend zu inskribierende Lehrveranstaltungen an einzelnen Akademien geführt werden. In diesen Fällen sind solche Verordnungen durch Anschlag in der betreffenden Akademie kundzumachen. Sie treten, soweit darin nicht anderes bestimmt ist, mit Ablauf des Tages des Anschlages in der Akademie in Kraft.
 
 ## § 8
 <!-- {"label":"§ 8","id":"NOR40010297","since":"2000-04-01","amended_by":"BGBl. I Nr. 94/2000"} -->
@@ -187,7 +187,7 @@ werden. In diesen Fällen sind solche Verordnungen durch Anschlag in den betreff
 (9) (Anm.: aufgehoben durch BGBl. I Nr. 61/1997)
 
 ## § 9
-<!-- {"label":"§ 9","id":"NOR40010298","since":"2000-04-01","amended_by":"BGBl. I Nr. 94/2000"} -->
+<!-- {"label":"§ 9","id":"NOR40010299","since":"2000-09-01","amended_by":"BGBl. I Nr. 94/2000"} -->
 
 Einrechnung von Nebenleistungen
 § 9. (1) Die mit der Führung der Klassenvorstandsgeschäfte (Ordinariat) verbundene zusätzliche Belastung des Lehrers wird in die Lehrverpflichtung als eine Wochenstunde der Lehrverpflichtungsgruppe II eingerechnet.
@@ -290,10 +290,13 @@ Mitverwendung an einer Schule im Ausland
 (5) Die Beschäftigung von Lehrern in der Betreuung der individuellen Lernzeit und in der Betreuung der Freizeit im Betreuungsteil ganztägiger Schulformen ist - ausgenommen die vertretungsweise Betreuung - nur mit Zustimmung des Lehrers zulässig.
 
 ## § 13
-<!-- {"label":"§ 13","id":"NOR12117543","since":"1999-08-01","amended_by":"BGBl. I Nr. 127/1999"} -->
+<!-- {"label":"§ 13","id":"NOR40010301","since":"2000-09-01","amended_by":"BGBl. I Nr. 94/2000"} -->
 
 Übergangs- und Schlußbestimmungen
-§ 13. (1) (Anm.: aufgehoben durch BGBl. I Nr. 127/1999)
+§ 13. (1) An mittleren und höheren Schulen können für Lehrer, die mit der Implementierung der Software-Komponenten des UPIS-RAP-Programms an den Schulen betraut sind, im Unterrichtsjahr 2000/2001 je Schule in die Lehrverpflichtung eingerechnet werden:
+- 1. bis zu eine Wochenstunde der Lehrverpflichtungsgruppe II bei bis zu zehn Klassen,
+- 2. bis zu zwei Wochenstunden der Lehrverpflichtungsgruppe II bei elf bis 19 Klassen,
+- 3. bis zu drei Wochenstunden der Lehrverpflichtungsgruppe II ab 20 Klassen.
 (2) (Anm.: aufgehoben durch BGBl. I Nr. 127/1999)
 (3) Lehrpflichtermäßigungen im öffentlichen Interesse, die nach § 8 in der bis 31. August 1993 geltenden Fassung gewährt wurden, sind auf das Gesamtausmaß von zehn Jahren gemäß § 8 Abs. 5 in der ab 1. September 1993 geltenden Fassung, höchstens jedoch mit fünf Jahren anzurechnen.
 
