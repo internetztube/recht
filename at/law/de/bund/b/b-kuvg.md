@@ -2132,7 +2132,7 @@ Name (Familienname und Vorname), Versicherungsnummer und Anschrift
 (2) Die §§ 63 Abs. 1 Z 1 und 71 Abs. 2 treten mit 1. Juli 1993 in Kraft.
 
 ## § 176
-<!-- {"label":"§ 176","id":"NOR12116116","since":"1998-08-01","amended_by":"BGBl. I Nr. 142/1998"} -->
+<!-- {"label":"§ 176","id":"NOR40043433","since":"2003-08-21","amended_by":"BGBl. I Nr. 71/2003"} -->
 
 **Schlußbestimmungen zum Bundesgesetz BGBl. Nr. 23/1994 (23. Novelle)**
 § 176. (1) Es treten in Kraft:
@@ -2146,6 +2146,7 @@ Name (Familienname und Vorname), Versicherungsnummer und Anschrift
 - 2. vor dem Beginn der neuen Amtsdauer mindestens während einer vollen Amtsdauer die Funktion eines Stellvertreters des Vorsitzenden eines Landesvorstandes ausgeübt haben.
 Die Anwartschaft (Pension) darf das im § 132 Abs. 5 und den darauf beruhenden Rechtsvorschriften in der am 31. Dezember 1993 in Geltung gestandenen Fassung festgesetzte Mindestausmaß nicht übersteigen.
 (6) Die Bestimmungen des § 132 Abs. 5 in der am 31. Dezember 1993 in Geltung gestandenen Fassung und die darauf beruhenden Rechtsvorschriften sind, soweit sie sich auf Entschädigungsleistungen an ausgeschiedene Funktionäre und deren Hinterbliebene beziehen, auf die im Abs. 3 angeführten, aber aus ihrer Funktion bis spätestens zum Ende der Amtsdauer der alten Verwaltungskörper ausgeschiedenen Personen sowie deren Hinterbliebene weiterhin anzuwenden.
+(6a) Bezieher von Pensionen (Hinterbliebenenpensionen) nach § 132 Abs. 5 in der am 31. Dezember 1993 in Geltung gestandenen Fassung haben ab 1. Jänner 2004 von dieser Leistung einen Pensionssicherungsbeitrag in der Höhe von 3,3% zu leisten. Die im Abs. 3 genannten Personen haben ab 1. Jänner 2004 einen Beitrag in der Höhe von 8% der Funktionsgebühr zu zahlen; macht der Versicherungsträger (Hauptverband) von der Ermächtigung, eine Entschädigung nach § 132 Abs. 5 in der am 31. Dezember 1993 in Geltung gestandenen Fassung zu leisten, nicht Gebrauch, so sind die dafür entrichteten Beiträge auf Antrag zu erstatten.
 
 ## § 177
 <!-- {"label":"§ 177","id":"NOR12116117","since":"1998-08-01","amended_by":"BGBl. I Nr. 142/1998"} -->
@@ -2390,6 +2391,12 @@ Die Anwartschaft (Pension) darf das im § 132 Abs. 5 und den darauf beruhenden R
 
 **Schlussbestimmung zu Art. X des Bundesgesetzes BGBl. I Nr. 169/2002**
 § 206. Die §§ 63 Abs. 1 und 128 in der Fassung des Bundesgesetzes BGBl. I Nr. 169/2002 treten mit 1. März 2003, jedoch nicht vor dem vierten der Kundmachung des Bundesgesetzes BGBl. I Nr. 169/2002 folgenden Monatsersten, in Kraft.
+
+## § 207
+<!-- {"label":"§ 207","id":"NOR40043435","since":"2003-08-21","amended_by":"BGBl. I Nr. 71/2003"} -->
+
+**Schlussbestimmung zu Art. 76 Teil 2 des Budgetbegleitgesetzes 2003, BGBl. I Nr. 71**
+§ 207. Die §§ 27a, 132 Abs. 5 Z 2 und 3, 151 Abs. 3, 152 Abs. 3, 153 Abs. 1, 153a, 154 Abs. 1 und 3, 157, 158 sowie 159 in der Fassung des Bundesgesetzes BGBl. I Nr. 71/2003 treten rückwirkend mit 1. Mai 2003 in Kraft.
 
 ## Art. 2
 <!-- {"label":"Art. 2","id":"NOR12161195","since":"1990-07-01"} -->
