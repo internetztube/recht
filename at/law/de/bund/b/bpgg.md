@@ -209,6 +209,12 @@ stationär gepflegt, so geht für die Zeit dieser Pflege der Anspruch auf Pflege
 (3) Abs. 1 ist nur anzuwenden, wenn und insoweit die Verpflegskosten nicht auf Grund anderer bundesgesetzlicher Ersatzansprüche der Kostenträger gedeckt sind.
 (4) Hat der Entscheidungsträger Pflegegelder angewiesen, die gemäß Abs. 1 und 2 nicht mehr auszuzahlen waren, so sind diese Pflegegelder auf das Taschengeld oder auf künftig auszuzahlendes Pflegegeld anzurechnen.
 
+## § 14
+<!-- {"label":"§ 14","id":"NOR12107009","since":"1993-07-01"} -->
+
+§ 14. (1) Erbringt ein Träger der Sozialhilfe auf Grund einer gesetzlichen Verpflichtung eine dem Pflegegeld gleichartige Geldleistung für einen Zeitraum, in dem der Pflegebedürftige Anspruch auf Pflegegeld nach diesem Bundesgesetz hat, so hat der Entscheidungsträger dem Träger der Sozialhilfe die von diesem erbrachte Leistung bis zur Höhe des nach diesem Bundesgesetz nachzuzahlenden Pflegegeldes zu ersetzen, sofern die Voraussetzungen des Abs. 2 erfüllt sind.
+(2) Der Anspruch des Pflegebedürftigen auf das Pflegegeld nach Abs. 1 geht auf den Träger der Sozialhilfe über, wenn dem Entscheidungsträger die Erbringung der dem Pflegegeld gleichartigen Geldleistung vor Abschluß des Verfahrens nach diesem Bundesgesetz angezeigt und der Anspruch auf Ersatz innerhalb von vier Wochen nach dem Tag geltend gemacht wird, an dem der Träger der Sozialhilfe vom Entscheidungsträger von der Gewährung des Pflegegeldes benachrichtigt worden ist.
+
 ## § 15
 <!-- {"label":"§ 15","id":"NOR12107010","since":"1993-07-01"} -->
 
@@ -340,6 +346,14 @@ Für Personen nach
 § 28. (1) Bescheide über Anträge auf Zuerkennung des Pflegegeldes sind binnen sechs Monaten nach dem Einlangen des Antrages zu erlassen. Zeiten, während derer das Verfahren gemäß § 38 zweiter Satz AVG ausgesetzt ist, sind in diese Frist nicht einzurechnen.
 (2) Hat der Entscheidungsträger einen Bescheid zu erlassen, kann er dies aber innerhalb der Frist nach Abs. 1 nicht, weil der Sachverhalt noch nicht genügend geklärt ist, so hat er, wenn seine Leistungspflicht dem Grunde nach feststeht, die Leistung zu bevorschussen; § 8 Abs. 2 und 3 sind anzuwenden.
 
+## § 29
+<!-- {"label":"§ 29","id":"NOR12107024","since":"1993-07-01"} -->
+
+**Information und Kontrolle**
+§ 29. (1) Die Entscheidungsträger haben den Anspruchsberechtigten, seinen gesetzlichen oder bevollmächtigten Vertreter bzw. den Sachwalter über den Zweck des Pflegegeldes (§ 1) zu informieren.
+(2) Die Entscheidungsträger sind berechtigt, die zweckgemäße Verwendung des Pflegegeldes zu kontrollieren; die im Abs. 1 genannten Personen haben die dazu erforderlichen Auskünfte zu erteilen. Wenn Hinweise auf eine drohende Unterversorgung vorliegen, ist auch der Zutritt zu den Wohnräumen des Pflegebedürftigen zu gewähren.
+(3) Wenn die im Abs. 1 genannten Personen ihren Verpflichtungen gemäß Abs. 2 nicht oder nicht ausreichend nachkommen, kann das Pflegegeld für die Dauer der Weigerung gemindert, entzogen oder durch Sachleistungen ersetzt werden (§ 20).
+
 ## § 30
 <!-- {"label":"§ 30","id":"NOR12107025","since":"1993-07-01"} -->
 
@@ -450,6 +464,15 @@ Der Ausgleich nach Z 1 und 2 ist in Höhe des Unterschiedsbetrages zwischen dem 
 
 § 46. (1) Personen, denen zum 30. Juni 1993 eine bisherige pflegebezogene Leistung rechtskräftig zuerkannt ist und die am 1. Juli 1993 ihren gewöhnlichen Aufenthalt im Ausland haben, sind diese Leistungen für die Dauer dieses Aufenthaltes im bisherigen Ausmaß weiterhin zu erbringen; diese Leistungen gelten als rechtskräftig zuerkannt. Die Beträge sind mit Wirkung vom 1. Jänner 1994 und in der Folge mit Wirkung vom 1. Jänner jeden Jahres mit dem Anpassungsfaktor des § 108f ASVG zu vervielfachen und gemäß § 18 Abs. 3 auf volle Schillingbeträge zu runden. Der Vervielfachung sind die für das jeweils vorangegangene Jahr ermittelten und gerundeten Beträge zugrunde zu legen. Im übrigen gelten die jeweiligen Bestimmungen der im § 3 genannten Normen in der bis zum 30. Juni 1993 geltenden Fassung.
 (2) Allen am 1. Juli 1993 noch nicht rechtskräftig abgeschlossenen Verfahren auf bisherige pflegebezogene Leistungen jener Personen, die am 1. Juli 1993 ihren gewöhnlichen Aufenthalt im Ausland haben, sind für die Zeit bis zum 30. Juni 1993 die bis zu diesem Zeitpunkt jeweils geltenden Bestimmungen der im § 3 genannten Normen zugrunde zu legen. Wird festgestellt, daß zum 30. Juni 1993 eine bisherige pflegebezogene Leistung gebührt, gilt Abs. 1 sinngemäß.
+
+## Art. 1
+<!-- {"label":"Art. 1","id":"NOR12106995","since":"1993-07-01"} -->
+
+**1. TEIL**
+**Bundesgesetz, mit dem ein Pflegegeld eingeführt wird (Bundespflegegeldgesetz – BPGG)**
+**Artikel I**
+**(Verfassungsbestimmung)**
+Die Erlassung, Änderung und Aufhebung von Vorschriften, wie sie im Artikel II des Bundespflegegeldgesetzes enthalten sind, sowie die Vollziehung dieser Vorschriften sind auch in jenen Belangen Bundessache, hinsichtlich derer das Bundes-Verfassungsgesetz in der Fassung von 1929 etwas anderes vorsieht. Die Angelegenheiten des Artikels II können im Sinne des Artikels 102 Abs. 2 B-VG unmittelbar von Bundesbehörden versehen werden.
 
 ## Art. 3
 <!-- {"label":"Art. 3","id":"NOR12107058","since":"1993-07-01"} -->
