@@ -38,9 +38,9 @@ language_status: "official"
 - 5. in § 21 Abs. 8 und § 30a Abs. 2 geht das Informationsrecht des Betriebsrats auf die Personalvertretung über.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR40043819","since":"2003-08-21","amended_by":"BGBl. I Nr. 71/2003"} -->
+<!-- {"label":"§ 2","id":"NOR40062570","since":"2005-02-16","amended_by":"BGBl. I Nr. 8/2005"} -->
 
-§ 2. (1) Die Pensionskasse hat die Pensionskassengeschäfte im Interesse der Anwartschafts- und Leistungsberechtigten zu führen und hiebei insbesondere auf die Sicherheit, Rentabilität und auf den Bedarf an flüssigen Mitteln sowie auf eine angemessene Mischung und Streuung der Vermögenswerte Bedacht zu nehmen.
+§ 2. (1) Die Pensionskasse hat die Pensionskassengeschäfte im Interesse der Anwartschafts- und Leistungsberechtigten zu führen und hiebei insbesondere auf die Sicherheit, Rentabilität und auf den Bedarf an flüssigen Mitteln sowie auf eine angemessene Mischung und Streuung der Vermögenswerte Bedacht zu nehmen. Die Pensionskasse hat für jede Veranlagungs- und Risikogemeinschaft einen Mindestertrag gemäß Abs. 2 bis 4 zu garantieren (Pensionskassenzusage mit Mindestertragsgarantie). Im Pensionskassenvertrag kann die Garantie des Mindestertrages durch die Pensionskasse ausgeschlossen werden (Pensionskassenzusage ohne Mindestertragsgarantie). Der Ausschluss des Mindestertrages muss im Kollektivvertrag, in der Betriebsvereinbarung oder in der Vereinbarung gemäß Vertragsmuster nach dem Betriebspensionsgesetz sowie in der Erklärung gemäß § 3 Abs. 2 PKVG oder einer gleichartigen landesgesetzlichen Vorschrift vereinbart werden. Bei leistungsorientierten Pensionskassenzusagen mit unbeschränkter Nachschusspflicht des Arbeitgebers kann die Vereinbarung des Ausschlusses des Mindestertrages im Kollektivvertrag, in der Betriebsvereinbarung oder in der Vereinbarung gemäß Vertragsmuster nach dem Betriebspensionsgesetz unterbleiben; kommt ein Arbeitgeber seiner Nachschussverpflichtung nicht nach, hat die Pensionskasse den Mindestertrag ab diesem Zeitpunkt wieder zu garantieren. Pensionskassenzusagen mit Mindestertragsgarantie und Pensionskassenzusagen ohne Mindestertragsgarantie dürfen nur dann in einer Veranlagungs- und Risikogemeinschaft gemeinsam verwaltet werden, wenn eine Verwaltung in getrennten Veranlagungs- und Risikogemeinschaften nach den Bestimmungen des § 12 Abs. 2 bis 5 nicht möglich ist oder der FMA nachgewiesen wird, dass dadurch die Belange der Anwartschafts- und Leistungsberechtigten nicht beeinträchtigt werden und die Verpflichtungen aus den Pensionskassenverträgen weiterhin als dauernd erfüllbar anzusehen sind.
 (2) Wenn die jährlichen Veranlagungserträge abzüglich der Zinsenerträge gemäß § 48 (Anlage 2 zu § 30, Formblatt B, Pos. A. I. abzüglich der Zinsenerträge gemäß § 48) bezogen auf das für die Berechnung des Mindestertrages maßgebliche Vermögen (Anlage 2 zu § 30, Formblatt A, Summe der Aktivposten I. - X. und XI. Z 2 lit. a abzüglich des Passivpostens III. Z 1) einer Veranlagungs- und Risikogemeinschaft im Durchschnitt der letzten 60 Monate nicht mindestens die Hälfte der durchschnittlichen monatlichen Sekundärmarktrendite der Bundesanleihen oder eines an seine Stelle tretenden Indexes der vorangegangen 60 Monate abzüglich 0,75 Prozentpunkte erreichen, so ist ein Fehlbetrag zu ermitteln. Bei der erstmaligen Feststellung des Fehlbetrages ist die Pension, die sich aus der Verrentung des Fehlbetrages ergibt, dem Leistungsberechtigten im Folgejahr aus den Eigenmitteln der Pensionskasse gutzuschreiben.
 (3) Nach der erstmaligen Feststellung eines Fehlbetrages ist in Folgejahren zusätzlich zur Berechnung gemäß Abs. 2 ein Vergleichswert zu ermitteln und jeweils dem Fehlbetrag gegenüber zu stellen, wobei die Berechnung gemäß Abs. 2 zu erfolgen hat. Der Durchrechnungszeitraum für die Ermittlung des Vergleichswertes verlängert sich dabei von 60 Monaten um jeweils zwölf Monate pro Folgejahr. Die Pension, die sich aus der Verrentung des höheren der beiden Werte ergibt, ist dem Leistungsberechtigten im Folgejahr aus den Eigenmitteln der Pensionskasse gutzuschreiben. Diese zusätzliche Berechnung ist jährlich solange weiter zu führen, bis aus ihr erstmals kein positiver Vergleichswert mehr entsteht. Ist in weiteren Folgejahren erneut ein Fehlbetrag gemäß Abs. 2 zu ermitteln, so ist der Abs. 3 sinngemäß anzuwenden.
 (4) Bei Ermittlung des Mindestertrages ist das für den Anwartschafts- und Leistungsberechtigten am jeweiligen Bilanzstichtag zugeordnete Vermögen heranzuziehen. Die FMA kann die für die Vollziehung der Abs. 2 und 3 notwendigen Berechnungsmodalitäten, insbesondere auch hinsichtlich des Soll- und Istwertes, der Ermittlung der Differenz gemäß Abs. 2, der Vergleichsrechnung gemäß Abs. 3 sowie der Gutschrift auf die Konten der Leistungsberechtigten durch Verordnung festsetzen, wobei sie dabei die anerkannten Regeln der Versicherungsmathematik, das volkswirtschaftliche Interesse an der Funktionsfähigkeit der Pensionskassen und die Interessen der Anwartschafts- und Leistungsberechtigten zu beachten hat.
@@ -59,7 +59,7 @@ language_status: "official"
 § 4. Überbetriebliche Pensionskassen sind berechtigt, Pensionskassengeschäfte für Anwartschafts- und Leistungsberechtigte mehrerer Arbeitgeber durchzuführen.
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR40014391","since":"2001-01-01","amended_by":"BGBl. I Nr. 142/2000"} -->
+<!-- {"label":"§ 5","id":"NOR40062571","since":"2005-02-16","amended_by":"BGBl. I Nr. 8/2005"} -->
 
 **Begriffsbestimmungen**
 § 5. Im Sinne dieses Bundesgesetzes sind:
@@ -77,9 +77,10 @@ in Folge von Beiträgen des Arbeitgebers und allenfalls auch eigener Beiträge e
 - 2. Leistungsberechtigte: diejenigen natürlichen Personen, denen die Pensionskasse entsprechend dem Pensionskassenvertrag bereits folgende Pensionen zu erbringen hat:
   - a) Eigenpensionen (insbesonders Alters- und Invaliditätspension) oder
   - b) Hinterbliebenenpensionen (Witwer-, Witwen- und Waisenpension) nach dem Ableben eines Anwartschaftsberechtigten oder Berechtigten aus einer Eigenpension;
-- 3. Nachschußpflicht: die Verpflichtung des Arbeitgebers
+- 3. Nachschusspflicht: die Verpflichtung des Arbeitgebers
   - a) unvorhergesehene Deckungslücken, die auf Grund unzutreffender Annahmen in den Rechnungsgrundlagen (§ 20 Abs. 2 Z 3) entstanden sind, binnen längstens zehn Jahren zu schließen; die Überweisung der Beiträge hat jährlich mit mindestens je einem Zehntel der ursprünglichen Deckungslücke zu erfolgen,
-  - b) andere Deckungslücken unverzüglich durch Leistung von Einmalbeiträgen zu schließen.
+  - b) andere Deckungslücken unverzüglich durch Leistung von Einmalbeiträgen zu schließen;
+Eine unbeschränkte Nachschusspflicht liegt vor, wenn jede Deckungslücke gemäß lit. a und b geschlossen wird;
 
 ## § 6
 <!-- {"label":"§ 6","id":"NOR12088329","since":"1997-01-01","amended_by":"BGBl. Nr. 755/1996"} -->
@@ -110,30 +111,30 @@ der Gerichtshof entscheidet im Verfahren außer Streitsachen.
 (8) Bei der Feststellung der Stimmrechte gemäß Abs. 1, 2 und 4 ist § 92 Börsegesetz anzuwenden.
 
 ## § 7
-<!-- {"label":"§ 7","id":"NOR40043820","since":"2003-08-21","amended_by":"BGBl. I Nr. 71/2003"} -->
+<!-- {"label":"§ 7","id":"NOR40062573","since":"2005-02-16","amended_by":"BGBl. I Nr. 8/2005"} -->
 
 **Eigenmittel**
-§ 7. (1) Jede Pensionskasse muss im Interesse der Erhaltung ihrer Funktionsfähigkeit jederzeit ihrem Risiko entsprechende Eigenmittel halten. Diese haben jederzeit zumindest 1 vH des Gesamtwertes der sich aus dem Formblatt A, Passiva, Pos. I ergebenden Deckungsrückstellung aller Veranlagungs- und Risikogemeinschaften zum letzten Bilanzstichtag abzüglich der durch Versicherungen gemäß § 20 Abs. 1 gedeckten Teile der Verpflichtung zu betragen.
-(1a) Eigenmittel im Sinne des Abs. 1 sind
+§ 7. (1) Jede Pensionskasse muss im Interesse der Erhaltung ihrer Funktionsfähigkeit jederzeit ihrem Risiko entsprechende Eigenmittel halten. Diese haben jederzeit zumindest 1 vH des Gesamtwertes der Deckungsrückstellung aller Veranlagungs- und Risikogemeinschaften zum letzten Bilanzstichtag (Anlage 1 zu § 30, Formblatt A - Bilanz der Pensionskasse, Passiva Pos. G. I. Z 1 und 2) abzüglich der durch Versicherungen gemäß § 20 Abs. 1 gedeckten Teile der Verpflichtung zu betragen.
+(2) Eigenmittel im Sinne des Abs. 1 sind
 - 1. das eingezahlte Grundkapital,
 - 2. die Kapitalrücklagen,
 - 3. die Gewinnrücklagen,
 - 4. der nicht zur Ausschüttung bestimmte Bilanzgewinn,
 - 5. die unversteuerten Rücklagen und
-- 6. Ergänzungskapital gemäß Abs. 4.
+- 6. das Ergänzungskapital gemäß Abs. 5.
 Ein Bilanzverlust ist von den Eigenmitteln in Abzug zu bringen.
-(2) Das eingezahlte Grundkapital einer überbetrieblichen Pensionskasse hat mindestens 5 Millionen Euro zu betragen.
-(3) Abs. 1 ist auf Veranlagungs- und Risikogemeinschaften mit Nachschußpflicht nicht anzuwenden.
-(4) Ergänzungskapital sind jene eingezahlten Eigenmittel,
+(3) Zur Absicherung der Verpflichtungen aus dem Mindestertrag gemäß § 2 Abs. 2 und 3 hat jede Pensionskasse zusätzlich zu den in Abs. 1 angeführten Eigenmitteln eine Rücklage (Mindestertragsrücklage) zu bilden, der jährlich mindestens 0,45 vH des Gesamtwertes der Deckungsrückstellung mit Mindestertragsgarantie aller Veranlagungs- und Risikogemeinschaften zum letzten Bilanzstichtag (Anlage 1 zu § 30, Formblatt A - Bilanz der Pensionskasse, Passiva Pos. G. I. Z 1) zuzuführen sind, bis 3 vH des Gesamtwertes der Deckungsrückstellung mit Mindestertragsgarantie aller Veranlagungs- und Risikogemeinschaften zum letzten Bilanzstichtag (Anlage 1 zu § 30, Formblatt A - Bilanz der Pensionskasse, Passiva Pos. G. I. Z 1) erreicht sind. Jene Betragsteile einer Rückstellung, die aus der Mindestertragsrücklage dotiert wurden und nicht für Verpflichtungen aus dem Mindestertrag verwendet werden, sind wieder der Mindestertragsrücklage zuzuführen. Insoweit die Mindestertragsrücklage das gesetzliche Erfordernis nicht überschreitet, darf sie nur für Verpflichtungen aus dem Mindestertrag gemäß § 2 Abs. 2 und 3 herangezogen werden.
+(4) Das eingezahlte Grundkapital einer überbetrieblichen Pensionskasse hat mindestens 5 Millionen Euro zu betragen.
+(5) Ergänzungskapital sind jene eingezahlten Eigenmittel,
 - 1. die vereinbarungsgemäß der Pensionskasse auf mindestens acht Jahre zur Verfügung gestellt werden und die seitens des Gläubigers nicht vor Ablauf dieser Frist gekündigt werden können; seitens der Pensionskasse ist eine vorzeitige Kündigung nur nach Maßgabe der Z 5 zulässig;
 - 2. für die Zinsen ausbezahlt werden dürfen, soweit sie im Jahresüberschuss (vor Rücklagenbewegung) gedeckt sind,
 - 3. die vor Liquidation nur unter anteiligem Abzug der während ihrer Laufzeit angefallenen Nettoverluste zurückgezahlt werden dürfen,
 - 4. die nachrangig gemäß § 45 Abs. 4 BWG sind,
-- 5. deren Restlaufzeit noch mindestens drei Jahre beträgt; die Pensionskasse kann mit Wirksamkeit vor Ablauf der Restlaufzeit von drei Jahren ohne Kündigungsfrist kündigen, wenn dies vertraglich zulässig ist und die Pensionskasse zuvor Kapital in gleicher Höhe und zumindest gleicher Eigenmittelqualität beschafft und der Abschlussprüfer dies bestätigt hat,
-- 6. das bis zu 100 vH der Eigenmittel gemäß Abs. 1a Z 1 bis 5 anrechenbar ist.
-(5) Zur Absicherung der Verpflichtungen aus dem Mindestertrag gemäß § 2 Abs. 2 und 3 hat jede Pensionskasse eine Rücklage (Mindestertragsrücklage) zu bilden, der jährlich mindestens 0,3 vH des Gesamtwertes der sich aus dem Formblatt A, Passiva, Pos. I ergebenden Deckungsrückstellung aller Veranlagungs- und Risikogemeinschaften zum letzten Bilanzstichtag zuzuführen sind, bis jeweils 3 vH des Gesamtwertes der sich aus dem Formblatt A, Passiva, Pos. I ergebenden Deckungsrückstellung aller Veranlagungs- und Risikogemeinschaften zum letzten Bilanzstichtag erreicht sind. Die Mindestertragsrücklage darf nur für Verpflichtungen aus dem Mindestertrag gemäß § 2 Abs. 2 und 3 herangezogen werden. Jene Betragsteile einer Rückstellung, die aus der Mindestertragsrücklage dotiert wurden und nicht für Verpflichtungen aus dem Mindestertrag verwendet werden, sind wieder der Mindestertragsrücklage zuzuführen.
-(6) Wenn die Aufwendungen für Verpflichtungen aus dem Mindestertrag gemäß § 2 Abs. 2 und 3 höher sind als die nach Zuweisung im Geschäftsjahr bilanzierte Mindestertragsrücklage, so darf bis zu einer Höhe von 2 vH des Gesamtwertes der sich aus dem Formblatt A, Passiva, Pos. I ergebenden Deckungsrückstellung aller Veranlagungs- und Risikogemeinschaften zum letzten Bilanzstichtag ein gesonderter Aktivposten unter der Bezeichnung “Unterschiedsbetrag nach § 7 Abs. 6 PKG” gebildet werden. Der Aktivposten ist jährlich in Höhe des in Abs. 5 erster Satz angeführten Betrages aufzulösen; erst nach vollständiger Auflösung des Aktivpostens ist die Zuführung zur Mindestertragsrücklage nach Abs. 5 erster Satz vorzunehmen.
-(7) Abs. 5 und 6 sind auf Veranlagungs- und Risikogemeinschaften mit Nachschusspflicht von betrieblichen Pensionskassen nicht anzuwenden, sofern die Nachschusspflicht auch die Verpflichtung gemäß § 2 Abs. 2 und 3 umfasst und die betroffene betriebliche Pensionskasse der FMA das Vorliegen dieser Nachschusspflicht unter Anschluss aussagekräftiger Unterlagen anzeigt. Kommt ein Arbeitgeber seiner Nachschussverpflichtung nicht nach, so trifft die Pensionskasse ab diesem Zeitpunkt wieder die Verpflichtung der Einhaltung der Bestimmungen des Abs. 5 und 6.
+- 5. deren Restlaufzeit noch mindestens drei Jahre beträgt; die Pensionskasse kann mit Wirksamkeit vor Ablauf der Restlaufzeit von drei Jahren ohne Kündigungsfrist kündigen, wenn dies vertraglich zulässig ist und die Pensionskasse zuvor Kapital in gleicher Höhe und zumindest gleicher Eigenmittelqualität beschafft, und der Abschlussprüfer dies bestätigt hat;
+- 6. das bis zu 100 vH der Eigenmittel gemäß Abs. 2 Z 1 bis 5 anrechenbar ist.
+(6) Abs. 1 ist auf jene Teile der Deckungsrückstellung ohne Mindestertragsgarantie aller Veranlagungs- und Risikogemeinschaften zum letzten Bilanzstichtag (Anlage 1 zu § 30, Formblatt A - Bilanz der Pensionskasse, Passiva Pos. G. I. Z 2 erster Anstrich) nicht anzuwenden, die für Pensionskassenzusagen mit unbeschränkter Nachschusspflicht des Arbeitgebers gebildet wurden. Kommt ein Arbeitgeber seiner Nachschussverpflichtung nicht nach, so trifft die Pensionskasse ab diesem Zeitpunkt wieder die Verpflichtung der Einhaltung der Bestimmungen des Abs. 1.
+(7) Abs. 1, 3 und 9 sind auf jene Teile der Deckungsrückstellung mit Mindestertragsgarantie aller Veranlagungs- und Risikogemeinschaften zum letzten Bilanzstichtag (Anlage 1 zu § 30, Formblatt A - Bilanz der Pensionskasse, Passiva Pos. G. I. Z 1 erster Anstrich) nicht anzuwenden, die für Pensionskassenzusagen mit unbeschränkter Nachschusspflicht des Arbeitgebers gebildet wurden, sofern die Nachschusspflicht auch die Verpflichtung gemäß § 2 Abs. 2 und 3 umfasst und die betroffene Pensionskasse der FMA das Vorliegen dieser Nachschusspflicht unter Anschluss aussagekräftiger Unterlagen anzeigt. Kommt ein Arbeitgeber seiner Nachschussverpflichtung nicht nach, so trifft die Pensionskasse ab diesem Zeitpunkt wieder die Verpflichtung der Einhaltung der Bestimmungen der Abs. 1, 3 und 9.
+(8) Übersteigen die Eigenmittel gemäß Abs. 2 das Erfordernis gemäß Abs. 1, so kann der das Erfordernis übersteigende Teil der Eigenmittel auf die gemäß Abs. 3 und 9 erforderliche Mindestertragsrücklage angerechnet werden.
 
 ## § 8
 <!-- {"label":"§ 8","id":"NOR40026600","since":"2002-04-01","amended_by":"BGBl. I Nr. 9/2002"} -->
@@ -404,17 +405,17 @@ so hat er diese Tatsachen mit den erforderlichen Erläuterungen der FMA unverzü
 (4) Die Ansprüche aus diesen Vorschriften verjähren in fünf Jahren.
 
 ## § 23
-<!-- {"label":"§ 23","id":"NOR40043825","since":"2003-09-01","amended_by":"BGBl. I Nr. 80/2003"} -->
+<!-- {"label":"§ 23","id":"NOR40062586","since":"2005-02-16","amended_by":"BGBl. I Nr. 8/2005"} -->
 
 **Bewertungsregeln**
 § 23. (1) Die den Veranlagungs- und Risikogemeinschaften zugeordneten Vermögenswerte sind mit folgenden Werten anzusetzen:
 - 1. Auf einen festen Geldbetrag lautende Forderungen dürfen, soweit in Z 3 nichts anderes bestimmt ist, höchstens zum Nennwert angesetzt werden;
 - 2. Aktiva in fremder Währung sind mit dem Devisen-Mittelkurs anzusetzen;
 - 3. auf den Inhaber lautende Schuldverschreibungen, in denen die Zahlung einer bestimmten Geldsumme versprochen wird (Teilschuldverschreibungen, Pfandbriefe, Kommunalschuldverschreibungen und fundierte Bankschuldverschreibungen), Aktien, Wertpapiere über Partizipationskapital im Sinne des § 23 Abs. 4 BWG oder § 73c Abs. 1 VAG, über Ergänzungskapital im Sinne des § 23 Abs. 7 BWG oder § 73c Abs. 2 VAG, über Genußrechte und über Optionsrechte und Genußscheine gemäß § 6 Beteiligungsfondsgesetz sind mit dem jeweiligen Börsenkurs oder dem jeweiligen Preis am anerkannten Wertpapiermarkt anzusetzen;
-- 3a. Abweichend von Z 3 sind direkt veranlagte
+- 3a. Abweichend von Z 3 sind direkt oder über Spezialfonds gemäß § 1 Abs. 2 InvFG oder vergleichbare ausländische Spezialfonds, bei denen die Pensionskasse einziger Anteilinhaber ist, veranlagte
   - a) Schuldverschreibungen des Bundes, eines Bundeslandes oder eines anderen Staates, der Vertragspartei des Abkommens über den Europäischen Wirtschaftsraum ist (Vertragsstaat), eines Gliedstaates eines anderen Vertragsstaates oder eines sonstigen Vollmitgliedstaates der Organisation für wirtschaftliche Zusammenarbeit und Entwicklung (OECD) und Wertpapiere, für deren Rückzahlung und Verzinsung der Bund, ein Bundesland, ein anderer Vertragsstaat, ein Gliedstaat eines anderen Vertragsstaates oder ein sonstiger Vollmitgliedstaat der OECD haftet,
   - b) Schuldverschreibungen von Kreditinstituten der Zone A (§ 2 Z 18 und 20 BWG) und Wertpapiere, für deren Rückzahlung und Verzinsung ein Kreditinstitut der Zone A haftet,
-mit einer festen Laufzeit, wenn sie auf Grund einer gesonderten Widmung dazu bestimmt sind, bis zur Endfälligkeit gehalten zu werden, mit ihren fortgeführten Anschaffungskosten oder ihrem fortgeführten Tageswert zum Zeitpunkt der Widmung unter Verwendung der Effektivzinsmethode zu bewerten, wenn dies im Geschäftsplan für zulässig erklärt wurde. Für die gewidmeten Wertpapiere ist anhand eines vorsichtigen Liquiditätsplans die Fähigkeit als Daueranlage darzulegen; es dürfen aber höchstens 60 vH des einer Veranlagungs- und Risikogemeinschaft zugeordneten Vermögens gewidmet werden. Über ein als Daueranlage gewidmetes Wertpapier darf vor Endfälligkeit nur bei Vorliegen besonderer Umstände und mit Bewilligung der FMA verfügt werden.
+mit einer festen Laufzeit, wenn sie auf Grund einer gesonderten Widmung dazu bestimmt sind bis zur Endfälligkeit gehalten zu werden, mit ihren fortgeführten Anschaffungskosten oder ihrem fortgeführten Tageswert zum Zeitpunkt der Widmung unter Verwendung der Effektivzinsmethode zu bewerten, wenn dies im Geschäftsplan für zulässig erklärt wurde. Für die direkt oder indirekt über Spezialfonds gewidmeten Wertpapiere ist anhand eines vorsichtigen Liquiditätsplans die Fähigkeit als Daueranlage darzulegen; es dürfen aber insgesamt höchstens 60 vH des einer Veranlagungs- und Risikogemeinschaft zugeordneten Vermögens gewidmet werden. Die Fondsbestimmungen von Spezialfonds haben Regelungen über die gesonderte Widmung von bestimmten Schuldverschreibungen und über den laufenden Ausweis eines weiteren Rechenwertes unter Berücksichtigung der besonderen Bewertung zu enthalten. Diese Fondsbestimmungen sind der FMA bei Widmung vorzulegen. Über ein von der Pensionskasse als Daueranlage gewidmetes Wertpapier darf vor Endfälligkeit nur bei Vorliegen besonderer Umstände und mit Bewilligung der FMA verfügt werden. Eine Veräußerung von über Spezialfonds gesondert gewidmeten Schuldverschreibungen ist nur bei Rückgabe von Anteilscheinen durch die Pensionskasse, die nur bei Vorliegen besonderer Umstände und mit Bewilligung der FMA erfolgen darf, zulässig;
 - 4. Anteilsscheine von Kapitalanlagefonds sind mit dem Rückgabepreis im Sinne des § 10 Abs. 2 InvFG 1993 oder vergleichbarer Regelungen in den OECD-Mitgliedstaaten anzusetzen;
 - 4a. Anteilscheine von Immobilienfonds gemäß § 1 Abs. 1 und Immobilienspezialfonds gemäß § 1 Abs. 3 Immobilien-Investmentfondsgesetz, BGBl. I Nr. 80/2003 (ImmoInvFG) sowie von Immobilienfonds, die von einer Kapitalanlagegesellschaft mit Sitz im EWR verwaltet werden, sind mit dem Rückgabepreis im Sinne des § 11 Abs. 1 ImmoInvFG anzusetzen;
 - 5. andere Sachwerte, insbesondere Liegenschaften, sind mit dem Verkehrswert anzusetzen; die Feststellung der Verkehrswerte ist mindestens alle drei Jahre durch geeignete Prüfer vorzunehmen;
@@ -423,7 +424,7 @@ insbesondere Auf- und Abwertungen sind zu begründen;
 (2) Bei Ermittlung des Gesamtwertes der den Veranlagungs- und Risikogemeinschaften zugeordneten Vermögenswerte zum Abschlußstichtag sind erkennbare Risiken und drohende Verluste, die in dem Geschäftsjahr oder in einem früheren Geschäftsjahr entstanden sind, zu berücksichtigen, selbst wenn diese Umstände erst zwischen dem Abschlußstichtag und dem Tag der Aufstellung des Jahresabschlusses bekanntgeworden sind. Notwendige Wertberichtigungen sind bei der Bewertung der einzelnen Vermögensgegenstände selbst zu berücksichtigen.
 
 ## § 24
-<!-- {"label":"§ 24","id":"NOR12088345","since":"1997-01-01","amended_by":"BGBl. Nr. 755/1996"} -->
+<!-- {"label":"§ 24","id":"NOR40062588","since":"2005-02-16","amended_by":"BGBl. I Nr. 8/2005"} -->
 
 **Schwankungsrückstellung - allgemeine Bestimmungen**
 § 24. (1) Zum Ausgleich von Gewinnen und Verlusten aus der Veranlagung des Vermögens und aus dem versicherungstechnischen Ergebnis ist in jeder Veranlagungs- und Risikogemeinschaft eine Schwankungsrückstellung zu bilden. Die Dotierung oder Auflösung der Schwankungsrückstellung hat auf dem Wert der Schwankungsrückstellung zum Bilanzstichtag des letzten Geschäftsjahres aufzusetzen und hat in der durch § 24a vorgeschriebenen Reihenfolge zu erfolgen.
@@ -437,13 +438,14 @@ insbesondere Auf- und Abwertungen sind zu begründen;
   - a) bei unbeschränkter Nachschußpflicht eines Arbeitgebers global für alle Anwartschafts- und Leistungsberechtigten dieses Arbeitgebers oder global für alle Anwartschaftsberechtigten dieses Arbeitgebers und global für alle Leistungsberechtigten dieses Arbeitgebers,
   - b) für Leistungsberechtigte eines Arbeitgebers oder einer Gruppe von Arbeitgebern global für alle Leistungsberechtigte dieses Arbeitgebers oder der Gruppe von Arbeitgebern, sofern es sich um eine Veranlagungs- und Risikogemeinschaft gemäß Z 1 lit. b oder c handelt,
   - c) für Anwartschafts- und Leistungsberechtigte eines Arbeitgebers global für diese Anwartschaftsberechtigte und global für diese Leistungsberechtigte, sofern es sich um eine Veranlagungs- und Risikogemeinschaft gemäß Z 1 lit. b oder c handelt.
+Sofern Pensionskassenzusagen mit Mindestertragsgarantie und Pensionskassenzusagen ohne Mindestertragsgarantie in einer Veranlagungs- und Risikogemeinschaft gemeinsam verwaltet werden, ist bei Führung der Schwankungsrückstellung gemäß Z 1 lit. b oder c unbeschadet der Z 2 die Schwankungsrückstellung jedenfalls getrennt nach Pensionskassenzusagen mit Mindestertragsgarantie und Pensionskassenzusagen ohne Mindestertragsgarantie zu führen.
 (3) Das für die Führung der Schwankungsrückstellung maßgebliche Vermögen entspricht der Summe der Aktivposten I. - X. und XI. Z 2 lit. a abzüglich des Passivposten III. Z 1 gemäß Anlage 2 zu § 30, Formblatt A, bewertet gemäß § 23 zum jeweiligen Stichtag.
 (4) Der Sollwert der Schwankungsrückstellung ist vom Vorstand festzulegen, wobei er nicht weniger als 10 vH und nicht mehr als 15 vH des Vermögens gemäß Abs. 3 zum jeweiligen Bilanzstichtag betragen darf.
 (5) Sofern in einer Veranlagungs- und Risikogemeinschaft der Unverfallbarkeitsbetrag sowohl gemäß § 5 Abs. 1a Z 1 BPG als auch gemäß § 5 Abs. 1a Z 2 BPG berechnet wird, ist das durch die Beendigung des Arbeitsverhältnisses vor Eintritt des Leistungsfalles entstehende versicherungstechnische Ergebnis (§ 24a Abs. 4) für die zwei Gruppen der Anwartschaftsberechtigten getrennt zu berechnen und entsprechend zuzuordnen.
 (6) Ist bei Beendigung eines Arbeitsverhältnisses die Unverfallbarkeit der Arbeitgeberbeiträge noch nicht eingetreten (§ 5 Abs. 1 BPG), so können diese Arbeitgeberbeiträge bei Zusagen mit unbeschränkter Nachschußpflicht des Arbeitgebers mit künftigen Arbeitgeberbeiträgen gegenverrechnet werden, ansonsten sind sie dem versicherungstechnischen Ergebnis hinzuzurechnen.
 
 ## § 24a
-<!-- {"label":"§ 24a","id":"NOR40020990","since":"2001-08-08","amended_by":"BGBl. I Nr. 97/2001"} -->
+<!-- {"label":"§ 24a","id":"NOR40062590","since":"2005-02-16","amended_by":"BGBl. I Nr. 8/2005"} -->
 
 **Aufbau der Schwankungsrückstellung**
 § 24a. (1) Sofern in den Beiträgen des Arbeitgebers Beträge enthalten sind, die für die Schwankungsrückstellung bestimmt sind, so sind sie in die Schwankungsrückstellung einzustellen. Wird die Schwankungsrückstellung für Anwartschafts- und Leistungsberechtigte getrennt und für Leistungsberechtigte global geführt, ist bei Wechsel eines Anwartschaftsberechtigten in die Gruppe der Leistungsberechtigten dessen anteilige Schwankungsrückstellung rückwirkend zum 1. Jänner des Jahres, in dem der Wechsel wirksam wird, auf die Schwankungsrückstellung der Leistungsberechtigten umzubuchen.
@@ -456,12 +458,14 @@ insbesondere Auf- und Abwertungen sind zu begründen;
   - c) deren Schwankungsrückstellung global geführt wird, wenn der Unverfallbarkeitsbetrag mindestens das Maximum aus der Deckungsrückstellung abzüglich der Verwaltungskosten für die Leistung des Unverfallbarkeitsbetrages und 95 vH der dem Anwartschaftsberechtigten zugeordneten Deckungsrückstellung zuzüglich 95 vH des Anteils an der Schwankungsrückstellung beträgt,
 eine zusätzliche Zuweisung zur Schwankungsrückstellung zu beschließen.
 (4) Versicherungstechnische Gewinne sind der Schwankungsrückstellung zuzuführen, versicherungstechnische Verluste sind aus der Schwankungsrückstellung zu decken.
-(5) Übersteigt die gebildete Schwankungsrückstellung 20 vH des zugeordneten Vermögens (§ 20 Abs. 2 Z 5), so ist sie im Ausmaß des Unterschiedsbetrages sofort aufzulösen. Auf Beschluß des Vorstandes kann die Auflösung für Anwartschafts- und/oder Leistungsberechtigte eines oder mehrerer Arbeitgeber ganz oder teilweise unterbleiben, solange die gebildete Schwankungsrückstellung zum Bilanzstichtag 20 vH des zugeordneten Vermögens (§ 20 Abs. 2 Z 5) zuzüglich der Forderungen gemäß § 48 nicht übersteigt.
-(6) Übersteigt die gebildete Schwankungsrückstellung den durch Beschluß des Vorstandes festgelegten Sollwert, so sind 10 vH der Schwankungsrückstellung sofort aufzulösen. Auf Beschluß des Vorstandes kann die Auflösung für Anwartschafts- und/oder Leistungsberechtigte eines oder mehrerer Arbeitgeber ganz oder teilweise unterbleiben, solange die gebildete Schwankungsrückstellung zum Bilanzstichtag 20 vH des zugeordneten Vermögens (§ 20 Abs. 2 Z 5) zuzüglich der Forderungen gemäß § 48 nicht übersteigt.
-(7) Entsteht nach Anwendung der Abs. 1 bis 4 eine negative Schwankungsrückstellung, so ist
-- 1. für Anwartschaftsberechtigte die negative Schwankungsrückstellung sofort aufzulösen und
-- 2. für Leistungsberechtigte der 5 vH des zugeordneten Vermögens übersteigende Teil der negativen Schwankungsrückstellung sofort aufzulösen.
-Abweichend von Z 1 kann bei unbeschränkter Nachschusspflicht des Arbeitgebers und globaler Führung der Schwankungsrückstellung für alle Anwartschafts- und Leistungsberechtigten dieses Arbeitgebers auch für Anwartschaftsberechtigte Z 2 angewendet werden.
+(5) Übersteigt die gebildete Schwankungsrückstellung 25 vH des zugeordneten Vermögens (§ 20 Abs. 2 Z 5), so ist sie im Ausmaß des Unterschiedsbetrages sofort aufzulösen. Auf Beschluß des Vorstandes kann die Auflösung für Anwartschafts- und/oder Leistungsberechtigte eines oder mehrerer Arbeitgeber ganz oder teilweise unterbleiben, solange die gebildete Schwankungsrückstellung zum Bilanzstichtag 25 vH des zugeordneten Vermögens (§ 20 Abs. 2 Z 5) zuzüglich der Forderungen gemäß § 48 nicht übersteigt.
+(6) Übersteigt die gebildete Schwankungsrückstellung den durch Beschluß des Vorstandes festgelegten Sollwert, so sind 10 vH der Schwankungsrückstellung sofort aufzulösen. Auf Beschluß des Vorstandes kann die Auflösung für Anwartschafts- und/oder Leistungsberechtigte eines oder mehrerer Arbeitgeber ganz oder teilweise unterbleiben, solange die gebildete Schwankungsrückstellung zum Bilanzstichtag 25 vH des zugeordneten Vermögens (§ 20 Abs. 2 Z 5) zuzüglich der Forderungen gemäß § 48 nicht übersteigt.
+(7) Entsteht nach Anwendung der Abs. 1 bis 4 eine negative Schwankungsrückstellung, so ist die negative Schwankungsrückstellung sofort aufzulösen.
+(8) Die FMA kann auf Antrag der Pensionskasse in einer Veranlagungs- und Risikogemeinschaft abweichend von Abs. 7 die Bildung einer negativen Schwankungsrückstellung bis höchstens 5 vH des zugeordneten Vermögens bewilligen. Dem Antrag der Pensionskasse ist ein Finanzierungsplan anzuschließen, aus dem hervorgeht, wie und in welchem Zeitraum die negative Schwankungsrückstellung wieder aufgelöst werden kann. Bei Erstellung des Finanzierungsplanes ist insbesondere auf die Rechnungsgrundlagen gemäß § 20 Abs. 2 Z 3, eine Nachschussverpflichtung des Arbeitgebers gemäß § 5 Z 3, die Risikostruktur, die Struktur der Aktiva und Passiva und die Struktur der Anwartschafts- und Leistungsberechtigten Bedacht zu nehmen.
+(9) Die Bildung einer negativen Schwankungsrückstellung gemäß Abs. 8 ist
+- 1. für Anwartschaftsberechtigte ohne Nachschussverpflichtung des Arbeitgebers gemäß § 5 Z 3 und
+- 2. in Veranlagungs- und Risikogemeinschaften, in denen Pensionskassenzusagen aus einer Tätigkeit gemäß § 11a Abs. 1 verwaltet werden
+nicht zulässig.
 
 ## § 25
 <!-- {"label":"§ 25","id":"NOR40048235","since":"2004-02-13","amended_by":"BGBl. I Nr. 135/2003"} -->
@@ -633,7 +637,7 @@ Die Satzung kann darüber hinaus weitere Geschäfte der Zustimmung des Aufsichts
 (3) Die interne Revision betreffende Verfügungen müssen von mindestens zwei Mitgliedern des Vorstandes gemeinsam getroffen werden. Die interne Revision hat allen Mitgliedern des Vorstandes zu berichten.
 
 ## § 33
-<!-- {"label":"§ 33","id":"NOR40020996","since":"2002-04-01","amended_by":"BGBl. I Nr. 97/2001"} -->
+<!-- {"label":"§ 33","id":"NOR40062626","since":"2005-02-16","amended_by":"BGBl. I Nr. 8/2005"} -->
 
 **Aufsicht**
 § 33. (1) Die Pensionskassen unterliegen der Aufsicht der FMA.
@@ -642,6 +646,7 @@ Die Satzung kann darüber hinaus weitere Geschäfte der Zustimmung des Aufsichts
 - 1. von den Pensionskassen die Vorlage von Zwischenabschlüssen, von Ausweisen in bestimmter Form und Gliederung und von Prüfungsberichten verlangen, ferner von den Pensionskassen und ihren Organen Auskünfte über alle Geschäftsangelegenheiten fordern, in die Bücher, Schriftstücke und Datenträger der Pensionskassen Einsicht nehmen und durch Abschlussprüfer, Prüfaktuare sowie sonstige Sachverständige alle erforderlichen Prüfungen vornehmen lassen;
 - 2. von den Abschlussprüfern und von den Prüfaktuaren Prüfungsberichte und Auskünfte einholen und diesen die erforderlichen Auskünfte erteilen; weiters kann sie von dem gemäß Abs. 4 Z 2 bestellten Regierungskommissär alle erforderlichen Auskünfte einholen und diesem erteilen;
 - 3. eigene Prüfer beauftragen;
+- 3a. zur Prüfung von Zweigstellen in Mitgliedstaaten auch die zuständigen Behörden des Tätigkeitsmitgliedstaates um die Vornahme der Prüfung ersuchen, wenn dies gegenüber einer Prüfung gemäß Z 3 das Verfahren vereinfacht oder beschleunigt oder wenn dies im Interesse der Zweckmäßigkeit, Einfachheit, Raschheit oder Kostenersparnis gelegen ist;
 - 4. einen Prüfaktuar bestellen, wenn die Pensionskasse ihrer Verpflichtung zur Bestellung eines Prüfaktuars nicht nachkommt.
 (4) Bei Gefahr für die Erfüllung der Verpflichtungen der Pensionskasse kann die FMA zur Abwendung dieser Gefahr befristete Maßnahmen durch Bescheid anordnen, die spätestens 18 Monate nach Wirksamkeitsbeginn außer Kraft treten. Sie kann durch Bescheid insbesondere
 - 1. den Mitgliedern des Vorstands der Pensionskasse unter gleichzeitiger Verständigung des zur Bestellung des Vorstands zuständigen Organs die Geschäftsführung ganz oder teilweise untersagen; das zuständige Organ hat binnen eines Monats die entsprechende Anzahl von Vorstandsmitgliedern neu zu bestellen; die Bestellung bedarf zu ihrer Rechtswirksamkeit der Zustimmung der FMA, die zu versagen ist, wenn die neu bestellten Vorstände nicht geeignet scheinen, eine Abwendung der obigen Gefahr herbeiführen zu können;
@@ -859,7 +864,7 @@ so hat die Pensionskasse die betroffenen Anwartschaften und Leistungsverpflichtu
 - 5. Durch die Überleitung werden die bisherigen Arbeitgeberbeiträge in Arbeitnehmerbeiträge (§ 25 Abs. 1 Z 2 lit. a EStG 1988) umgewandelt. Übergeleitete Arbeitgeberbeiträge unterliegen einer pauschalen Einkommensteuer von 25 vH. Die Pensionskasse hat die Steuer im Zuge der Überleitung einzubehalten und spätestens am 15. Tag nach Ablauf des Kalendermonats, in dem die Überleitung durchgeführt wurde, an das Finanzamt der Betriebsstätte abzuführen. Diese Umwandlung von Arbeitgeberbeiträgen in Arbeitnehmerbeiträge gilt als Zufluss eines Ruhe- und Versorgungsbezuges.
 
 ## § 49
-<!-- {"label":"§ 49","id":"NOR40050309","since":"2004-01-01","amended_by":"BGBl. I Nr. 13/2004"} -->
+<!-- {"label":"§ 49","id":"NOR40062639","since":"2005-02-16","amended_by":"BGBl. I Nr. 8/2005"} -->
 
 **Übergangsbestimmungen**
 § 49. Nach Inkrafttreten dieses Bundesgesetzes gelten folgende Übergangsbestimmungen:
@@ -878,6 +883,19 @@ Veranlagungen in nationale Währungseinheiten jener Mitgliedstaaten, die an der 
 - 11. Die bis zum 31. März 2002 entstandenen und bis zu diesem Zeitpunkt noch nicht eingehobenen Kosten für die im § 33 Abs. 8 in der Fassung BGBl. I Nr. 142/2000 genannten Maßnahmen sind von der FMA den betroffenen Rechtsträgern zum Kostenersatz vorzuschreiben und an den Bund abzuführen.
 - 12. Soweit in den in § 51 Abs. 1k genannten Bestimmungen auf die FMA Bezug genommen wird, tritt bis zum 31. März 2002 an die Stelle der FMA der Bundesminister für Finanzen.
 - 13. Der Ausschließungsgrund gemäß § 31 Abs. 1 ist auf jene Abschlussprüfer, Prüfungsleiter und Personen, die den Bestätigungsvermerk unterfertigt haben, erstmals in jenem Geschäftsjahr anzuwenden, das nach dem 31. Dezember 2005 beginnt.
+- 14. Zu § 2 Abs. 1:
+Der Ausschluss des Mindestertrages für Fünfjahreszeiträume (§ 2 Abs. 2), die vor dem 1. Jänner 2005 enden, ist nicht zulässig.
+- 15. Zu § 7:
+Der Bezugswert für die Mindestertragsrücklage zum Bilanzstichtag 31. Dezember 2005 ist der Gesamtwert der Deckungsrückstellung aller Veranlagungs- und Risikogemeinschaften zum Bilanzstichtag 31. Dezember 2004 abzüglich jener Teile der Deckungsrückstellung, für die mit Wirksamkeit vom 1. Jänner 2005 auf die Garantie des Mindestertrages durch die Pensionskasse verzichtet wurde. Wird im Pensionskassenvertrag die Garantie des Mindestertrages durch die Pensionskasse mit Wirksamkeit ab dem 1. Jänner 2005 ausgeschlossen (§ 2 Abs. 1) und diese Vertragsanpassung bis spätestens 30. November 2005 vereinbart, ist eine in der Bilanz der Pensionskasse zum 31. Dezember 2004 gebildete und nicht für Verpflichtungen aus dem Mindestertrag verwendete Mindestertragsrücklage in jenem Ausmaß aufzulösen, in dem die Mindestertragsrücklage in Bezug auf diesen Pensionskassenvertrag gebildet wurde. Die aufgelöste Mindestertragsrücklage ist den Anwartschafts- und Leistungsberechtigten und den Arbeitgebern insoweit gutzuschreiben, als diese zu ihrer Bildung beigetragen haben. Erfolgt der Verzicht bis zur Feststellung der Bilanz für das Geschäftsjahr 2004 und wird die Dotierung der Mindestertragsrücklage für das Geschäftsjahr 2004 nicht für die Erfüllung von Mindestertragsverpflichtungen für die vom Verzicht betroffenen Anwartschafts- und Leistungsberechtigten für den nicht vom Verzicht erfassten Zeitraum bis 31. Dezember 2004 benötigt, so kann die Dotierung der Mindestertragsrücklage in diesen Fällen für das Geschäftsjahr 2004 unterbleiben.
+§ 7 Abs. 6 in Verbindung mit § 20 Abs. 2 Z 7 in der Fassung des Bundesgesetzes BGBl. I Nr. 97/2003 kann letztmalig in der Bilanz zum Stichtag 31. Dezember 2005 angewendet werden. Wird zum 31. Dezember 2005 in der Bilanz der Pensionskasse ein “Unterschiedsbetrag nach § 7 Abs. 6 PKG” ausgewiesen, so ist dieser bis längstens 31. Dezember 2009 aufzulösen.
+- 16. (Anm.: Tritt mit 23.9.2005 in Kraft.)
+- 17. Zu § 24a Abs. 7:
+Wird zum 31. Dezember 2004 im Rechenschaftsbericht einer Veranlagungs- und Risikogemeinschaft eine negative Schwankungsrückstellung ausgewiesen, so ist diese binnen längstens zehn Jahren und jährlich mindestens mit je einem Zehntel aufzulösen; vorzeitige Auflösungen sind zulässig. Wird in einer Veranlagungs- und Risikogemeinschaft Pensionskassengeschäft aus grenzüberschreitender Mitgliedschaft verwaltet, so ist die in Bezug auf diese Veranlagungs- und Risikogemeinschaft gebildete negative Schwankungsrückstellung sofort aufzulösen.
+Die FMA kann durch Verordnung festlegen, dass die Auflösung der negativen Schwankungsrückstellung in einem Geschäftsjahr unterbleiben kann, wenn
+  - a) die Ertragslage auf den Kapitalmärkten erheblich vom Durchschnitt der Vorjahre abweicht und
+  - b) zumindest ein Teil der Leistungsberechtigten in diesem Geschäftsjahr durch geringe oder negative Erträge vor Auflösung der negativen Schwankungsrückstellung von Leistungskürzungen betroffen ist.
+- 18. (Anm.: Tritt mit 23.9.2005 in Kraft.)
+- 19. (Anm.: Tritt mit 23.9.2005 in Kraft.)
 
 ## § 50
 <!-- {"label":"§ 50","id":"NOR12088364","since":"1997-01-01","amended_by":"BGBl. Nr. 755/1996"} -->
@@ -890,35 +908,38 @@ Veranlagungen in nationale Währungseinheiten jener Mitgliedstaaten, die an der 
 - 4. hinsichtlich aller übrigen Bestimmungen der Bundesminister für Finanzen.
 
 ## § 51
-<!-- {"label":"§ 51","id":"NOR40053537","since":"2004-07-15","amended_by":"BGBl. I Nr. 70/2004"} -->
+<!-- {"label":"§ 51","id":"NOR40062644","since":"2005-02-16","amended_by":"BGBl. I Nr. 8/2005"} -->
 
 § 51. (1) Dieses Bundesgesetz tritt mit 1. Juli 1990 in Kraft, die §§ 2 Abs. 2, 24 Abs. 1, 3, 4, 6 und 7 sowie 48 in der Fassung des Bundesgesetzes BGBl. Nr. 20/1992 treten mit 1. Jänner 1991 in Kraft.
-(1a) § 1 Abs. 2 und 2a, § 2 Abs. 2, § 5 samt Überschrift, § 6 Abs. 1, § 6a samt Überschrift, § 7 Abs. 2, der Entfall des § 8 Abs. 2 Z 7, § 8 Abs. 2 Z 8, § 8 Abs. 3, § 9, § 10 Abs. 1 Z 5, § 10 Abs. 3, § 11 Abs. 1 Z 5, § 11 Abs. 3, § 12 Abs. 2 bis 5, § 15 Abs. 1, § 15 Abs. 3 Z 9, § 15 Abs. 3a, § 15a, § 17, § 18 Abs. 1, § 18 Abs. 2, § 20 Abs. 2 und 4, der Entfall des § 20 Abs. 5, § 20a samt Überschrift, § 21, § 23, § 24 samt Überschrift, § 24a samt Überschrift, § 25, § 26, § 27 Abs. 2 und 4 bis 6, der Entfall des § 27 Abs. 3, § 28 Abs. 3, § 29 Abs. 1 und 3, § 30, § 30a, § 31 Abs. 2 bis 4, § 32 samt Überschrift, § 33 Abs. 3 bis 8, § 33a, der Entfall des § 35, § 36, § 41 Abs. 1 Z 1, § 46 Abs. 1, § 46a, § 48 Abs. 1, § 48 Abs. 6 bis 8, § 49, § 50 Z 1 und 2, § 51 Abs. 1a und 1b und die Anlagen 1 und 2 zu § 30 dieses Bundesgesetzes in der Fassung des Bundesgesetzes BGBl. Nr. 755/1996 treten mit 1. Jänner 1997 in Kraft.
-(1b) Die Verordnung des Bundesministers für Justiz über die von den Pensionskassen zu verwendenden Formblätter für die Gliederung der Bilanz und der Gewinn- und Verlustrechnung, BGBl. Nr. 198/1991, und die Verordnung des Bundesministers für Finanzen betreffend die Änderung von Formblättern für Pensionskassen, BGBl. Nr. 93/1991, treten mit Ablauf des 31. Dezember 1996 außer Kraft.
-(1c) § 1 Abs. 5, § 5 Z 1 lit. d, § 15b, § 25 Abs. 2 Z 10 und § 48 Abs. 1 erster Satz dieses Bundesgesetzes in der Fassung des Bundesgesetzes BGBl. I Nr. 64/1997 treten mit 1. August 1997 in Kraft.
-(1d) Der Entfall des § 9 Z 8, § 25 Abs. 2 Z 1, § 25 Abs. 2 Z 12, § 25 Abs. 4, § 25 Abs. 5 Z 2, § 25 Abs. 5a und § 49 Z 4 dieses Bundesgesetzes in der Fassung des Bundesgesetzes BGBl. I Nr. 126/1998 treten mit 1. August 1998, § 2 Abs. 2, § 23 Abs. 1 Z 2, § 25 Abs. 1 Z 1 lit. b sublit. aa und bb, § 25 Abs. 2 Z 2, § 25 Abs. 2 Z 6, § 25 Abs. 7 und § 49 Z 5 dieses Bundesgesetzes in der Fassung des Bundesgesetzes BGBl. I Nr. 126/1998 treten mit 1. Jänner 1999 in Kraft.
-(1e) § 1 Abs. 6 und 7, § 3 Abs. 4, § 5 Z 1 lit. a sublit. bb und cc und § 25 Abs. 5a in der Fassung des Bundesgesetzes BGBl. I Nr. 127/1999 treten mit 1. August 1999 in Kraft.
-(1f) § 1 Abs. 2a, § 1 Abs. 8 und § 5 Z 1 lit. a sublit. cc und dd dieses Bundesgesetzes in der Fassung des Bundesgesetzes BGBl. I Nr. 73/2000 treten mit 1. Jänner 2000 in Kraft.
-(1g) § 19a, § 20 Abs. 5, § 24a Abs. 7, § 25 Abs. 1 Z 2, § 25 Abs. 2 Z 2, 3, 5, 6, 6a, 7, 12 und 13, § 25 Abs. 5 Z 1 und § 25 Abs. 5a dieses Bundesgesetzes in der Fassung des Bundesgesetzes BGBl. I Nr. 73/2000 treten mit 1. September 2000 in Kraft.
-(1h) § 5 Z 1 lit. e und § 15a Abs. 3 dieses Bundesgesetzes in der Fassung des Bundesgesetzes BGBl. I Nr. 142/2000 treten mit 1. Jänner 2001 in Kraft.
-(1i) § 24a Abs. 3 dieses Bundesgesetzes in der Fassung des Bundesgesetzes BGBl. I Nr. 97/2001 ist erstmals auf Geschäftsjahre anzuwenden, die nach dem 31. Dezember 2000 beginnen.
-(1j) § 23 Abs. 1 Z 6 und § 25 Abs. 2 Z 12 in der Fassung des Bundesgesetzes BGBl. I Nr. 97/2001 treten mit 1. September 2001 in Kraft.
-(1k) § 1 Abs. 2 Z 1 und Abs. 2a, § 7 Abs. 2, § 21 Abs. 8, § 22 Abs. 2, § 31 Abs. 1 und § 45 in der Fassung des Bundesgesetzes BGBl. I Nr. 97/2001 treten mit 1. Jänner 2002 in Kraft.
-(1l) § 6a Abs. 1, 2, 3, 5, 6 und 7, § 8 Abs. 1 (Anm.: § 8 von Novelle nicht betroffen), § 10 Abs. 1, 2 und 3, § 11 Abs. 2, § 12 Abs. 5, § 15 Abs. 4, § 20 Abs. 4 und 5, § 20a Abs. 3 und 4, § 21 Abs. 3, 4, 5, 9 und 10, § 30 Abs. 4, § 30a Abs. 1 und 4, § 31 Abs. 2 und 3, § 33 Abs. 1, 2, 3, 4, 4a, 5, 6, 7, 8 und 9, § 35, § 36 Abs. 1 und 2, § 37 Abs. 3, § 40, § 41 Abs. 1 und 4, § 42, § 46 Abs. 1, § 46a, § 47 Abs. 2 und § 49 Z 6 bis 11 in der Fassung des Bundesgesetzes BGBl. I Nr. 97/2001 treten mit 1. April 2002 in Kraft.
-(1m) § 3 Abs. 4 Z 1 lit. a in der Fassung des Bundesgesetzes BGBl. I Nr. 9/2002 tritt mit 1. Dezember 2001 in Kraft.
-(1n) § 6a Abs. 2, § 8 Abs. 1 und § 36 Abs. 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 9/2002 treten mit 1. April 2002 in Kraft.
-(1o) § 2 Abs. 2, 3 und 4, die Überschrift vor § 7, § 7 Abs. 1, 1a und 4 bis 7, § 20 Abs. 2 Z 7, § 35 Abs. 2 und die Anlage 1 zu Art. I, § 30 in der Fassung des Bundesgesetzes BGBl. I Nr. 71/2003 sind erstmals auf Geschäftsjahre anzuwenden, die nach dem 31. Dezember 2002 beginnen.
-(1p) § 23 Abs. 1 Z 4a und § 25 Abs. 5a und 6 in der Fassung des Bundesgesetzes BGBl. I Nr. 80/2003 treten mit 1. September 2003 in Kraft.
-(1q) § 25 Abs. 5 Z 1 lit. b und Abs. 5a in der Fassung des Bundesgesetzes BGBl. I Nr. 135/2003 tritt mit 13. Februar 2004 in Kraft.
-(1r) § 34 in der Fassung des Bundesgesetzes BGBl. I Nr. 70/2004 tritt mit 1. August 2004 in Kraft.
-(2) Soweit durch dieses Bundesgesetz auf andere Bundesgesetze verwiesen wird, sind diese in ihrer geltenden Fassung anzuwenden.
+(2) § 1 Abs. 2 und 2a, § 2 Abs. 2, § 5 samt Überschrift, § 6 Abs. 1, § 6a samt Überschrift, § 7 Abs. 2, der Entfall des § 8 Abs. 2 Z 7, § 8 Abs. 2 Z 8, § 8 Abs. 3, § 9, § 10 Abs. 1 Z 5, § 10 Abs. 3, § 11 Abs. 1 Z 5, § 11 Abs. 3, § 12 Abs. 2 bis 5, § 15 Abs. 1, § 15 Abs. 3 Z 9, § 15 Abs. 3a, § 15a, § 17, § 18 Abs. 1, § 18 Abs. 2, § 20 Abs. 2 und 4, der Entfall des § 20 Abs. 5, § 20a samt Überschrift, § 21, § 23, § 24 samt Überschrift, § 24a samt Überschrift, § 25, § 26, § 27 Abs. 2 und 4 bis 6, der Entfall des § 27 Abs. 3, § 28 Abs. 3, § 29 Abs. 1 und 3, § 30, § 30a, § 31 Abs. 2 bis 4, § 32 samt Überschrift, § 33 Abs. 3 bis 8, § 33a, der Entfall des § 35, § 36, § 41 Abs. 1 Z 1, § 46 Abs. 1, § 46a, § 48 Abs. 1, § 48 Abs. 6 bis 8, § 49, § 50 Z 1 und 2, § 51 Abs. 1a und 1b und die Anlagen 1 und 2 zu § 30 dieses Bundesgesetzes in der Fassung des Bundesgesetzes BGBl. Nr. 755/1996 treten mit 1. Jänner 1997 in Kraft.
+(3) Die Verordnung des Bundesministers für Justiz über die von den Pensionskassen zu verwendenden Formblätter für die Gliederung der Bilanz und der Gewinn- und Verlustrechnung, BGBl. Nr. 198/1991, und die Verordnung des Bundesministers für Finanzen betreffend die Änderung von Formblättern für Pensionskassen, BGBl. Nr. 93/1991, treten mit Ablauf des 31. Dezember 1996 außer Kraft.
+(4) § 1 Abs. 5, § 5 Z 1 lit. d, § 15b, § 25 Abs. 2 Z 10 und § 48 Abs. 1 erster Satz dieses Bundesgesetzes in der Fassung des Bundesgesetzes BGBl. I Nr. 64/1997 treten mit 1. August 1997 in Kraft.
+(5) Der Entfall des § 9 Z 8, § 25 Abs. 2 Z 1, § 25 Abs. 2 Z 12, § 25 Abs. 4, § 25 Abs. 5 Z 2, § 25 Abs. 5a und § 49 Z 4 dieses Bundesgesetzes in der Fassung des Bundesgesetzes BGBl. I Nr. 126/1998 treten mit 1. August 1998, § 2 Abs. 2, § 23 Abs. 1 Z 2, § 25 Abs. 1 Z 1 lit. b sublit. aa und bb, § 25 Abs. 2 Z 2, § 25 Abs. 2 Z 6, § 25 Abs. 7 und § 49 Z 5 dieses Bundesgesetzes in der Fassung des Bundesgesetzes BGBl. I Nr. 126/1998 treten mit 1. Jänner 1999 in Kraft.
+(6) § 1 Abs. 6 und 7, § 3 Abs. 4, § 5 Z 1 lit. a sublit. bb und cc und § 25 Abs. 5a in der Fassung des Bundesgesetzes BGBl. I Nr. 127/1999 treten mit 1. August 1999 in Kraft.
+(7) § 1 Abs. 2a, § 1 Abs. 8 und § 5 Z 1 lit. a sublit. cc und dd dieses Bundesgesetzes in der Fassung des Bundesgesetzes BGBl. I Nr. 73/2000 treten mit 1. Jänner 2000 in Kraft.
+(8) § 19a, § 20 Abs. 5, § 24a Abs. 7, § 25 Abs. 1 Z 2, § 25 Abs. 2 Z 2, 3, 5, 6, 6a, 7, 12 und 13, § 25 Abs. 5 Z 1 und § 25 Abs. 5a dieses Bundesgesetzes in der Fassung des Bundesgesetzes BGBl. I Nr. 73/2000 treten mit 1. September 2000 in Kraft.
+(9) § 5 Z 1 lit. e und § 15a Abs. 3 dieses Bundesgesetzes in der Fassung des Bundesgesetzes BGBl. I Nr. 142/2000 treten mit 1. Jänner 2001 in Kraft.
+(10) § 24a Abs. 3 dieses Bundesgesetzes in der Fassung des Bundesgesetzes BGBl. I Nr. 97/2001 ist erstmals auf Geschäftsjahre anzuwenden, die nach dem 31. Dezember 2000 beginnen.
+(11) § 23 Abs. 1 Z 6 und § 25 Abs. 2 Z 12 in der Fassung des Bundesgesetzes BGBl. I Nr. 97/2001 treten mit 1. September 2001 in Kraft.
+(12) § 1 Abs. 2 Z 1 und Abs. 2a, § 7 Abs. 2, § 21 Abs. 8, § 22 Abs. 2, § 31 Abs. 1 und § 45 in der Fassung des Bundesgesetzes BGBl. I Nr. 97/2001 treten mit 1. Jänner 2002 in Kraft.
+(13) § 6a Abs. 1, 2, 3, 5, 6 und 7, § 8 Abs. 1 (Anm.: § 8 von Novelle nicht betroffen), § 10 Abs. 1, 2 und 3, § 11 Abs. 2, § 12 Abs. 5, § 15 Abs. 4, § 20 Abs. 4 und 5, § 20a Abs. 3 und 4, § 21 Abs. 3, 4, 5, 9 und 10, § 30 Abs. 4, § 30a Abs. 1 und 4, § 31 Abs. 2 und 3, § 33 Abs. 1, 2, 3, 4, 4a, 5, 6, 7, 8 und 9, § 35, § 36 Abs. 1 und 2, § 37 Abs. 3, § 40, § 41 Abs. 1 und 4, § 42, § 46 Abs. 1, § 46a, § 47 Abs. 2 und § 49 Z 6 bis 11 in der Fassung des Bundesgesetzes BGBl. I Nr. 97/2001 treten mit 1. April 2002 in Kraft.
+(14) § 3 Abs. 4 Z 1 lit. a in der Fassung des Bundesgesetzes BGBl. I Nr. 9/2002 tritt mit 1. Dezember 2001 in Kraft.
+(15) § 6a Abs. 2, § 8 Abs. 1 und § 36 Abs. 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 9/2002 treten mit 1. April 2002 in Kraft.
+(16) § 2 Abs. 2, 3 und 4, die Überschrift vor § 7, § 7 Abs. 1, 1a und 4 bis 7, § 20 Abs. 2 Z 7, § 35 Abs. 2 und die Anlage 1 zu Art. I, § 30 in der Fassung des Bundesgesetzes BGBl. I Nr. 71/2003 sind erstmals auf Geschäftsjahre anzuwenden, die nach dem 31. Dezember 2002 beginnen.
+(17) § 23 Abs. 1 Z 4a und § 25 Abs. 5a und 6 in der Fassung des Bundesgesetzes BGBl. I Nr. 80/2003 treten mit 1. September 2003 in Kraft.
+(18) § 25 Abs. 5 Z 1 lit. b und Abs. 5a in der Fassung des Bundesgesetzes BGBl. I Nr. 135/2003 tritt mit 13. Februar 2004 in Kraft.
+(19) § 34 in der Fassung des Bundesgesetzes BGBl. I Nr. 70/2004 tritt mit 1. August 2004 in Kraft.
+(20) § 2 Abs. 1, § 5 Z 3, § 7 Abs. 1 bis 8, § 24 Abs. 2, § 24a Abs. 5 bis 9, § 49 Z 14, 15 und 17, die Pos. G. I. der Anlage 1 zu Artikel I, § 30 Formblatt A - Bilanz der Pensionskasse, Passiva und die Pos. I. der Anlage 2 zu Artikel I, § 30 Formblatt A - Vermögensaufstellung einer Veranlagungs- und Risikogemeinschaft, Passiva in der Fassung des Bundesgesetzes BGBl. I Nr. 8/2005 sind erstmals auf Geschäftsjahre anzuwenden, die nach dem 31. Dezember 2004 beginnen.
+(21) § 1 Abs. 1 Z 1 und 2 (Anm.: richtig: § 1 Abs. 2 Z 1 und 2), § 5 Z 4 bis 6, § 7 Abs. 9, § 9 Z 5, § 11a samt Überschrift, § 11b samt Überschrift, § 15 Abs. 1, 2 und 3 Z 7 bis 9 und 14, § 16a samt Überschrift, § 17 Abs. 1 bis 3, § 18, § 19, § 20 Abs. 2 Z 7, Abs. 3, 3a, 3b und 4, § 23 Abs. 1 Z 3 und 6, § 24 Abs. 4, § 25, § 25a samt Überschrift, § 26 Abs. 1 und 3, § 27 Abs. 2 und 6, § 30a Abs. 1 und 2, § 32 Abs. 3, § 33b samt Überschrift, § 33c samt Überschrift, § 33d, § 33e samt Überschrift, § 33f samt Überschrift, § 36 Abs. 1 Z 8 und 9, Abs. 2 und 4, § 43 Abs. 1 und 2, § 46a Abs. 1 und 5, § 47, § 47a, § 49 Z 16, 18 und 19, § 49a samt Überschrift, § 49b samt Überschrift, § 50 Z 3, die Pos. E. der Anlage 1 zu Artikel I, § 30 Formblatt A - Bilanz der Pensionskasse, Aktiva, die Anlage 2 zu Artikel I, § 30 Formblatt A - Vermögensaufstellung einer Veranlagungs- und Risikogemeinschaft, Aktiva und die Pos. IIa. der Anlage 2 zu Artikel I, § 30 Formblatt A - Vermögensaufstellung einer Veranlagungs- und Risikogemeinschaft und die Pos. B. IIa. und C. VIa. der Anlage 2 zu Artikel I, § 30 Formblatt B - Ertragsrechnung einer Veranlagungs- und Risikogemeinschaft in der Fassung des Bundesgesetzes BGBl. I Nr. 8/2005 treten mit 23. September 2005 in Kraft.
+(22) Die Wortfolge in § 20 Abs. 2 Z 3, § 46 Abs. 3 und die Pos. A. II. der Anlage 2 zu Artikel I, § 30 Formblatt B - Ertragsrechnung einer Veranlagungs- und Risikogemeinschaft treten mit Ablauf des 22. September 2005 außer Kraft.
+(23) Die Quartalsmeldungsverordnung BGBl. II Nr. 75/1997 in der Fassung BGBl. II Nr. 444/1998 tritt mit Ablauf des 30. Dezember 2005 außer Kraft.
 
 ## Art. 1
-<!-- {"label":"Art. 1","id":"NOR40053538","since":"2004-07-15"} -->
+<!-- {"label":"Art. 1","id":"NOR40062649","since":"2005-02-16"} -->
 
 **Artikel 1**
-**(Anm.: aus BGBl. I Nr. 70/2004, zu § 34, BGBl. Nr. 281/1990)**
-Durch dieses Bundesgesetz wird die Richtlinie 2002/87/EG des Europäischen Parlaments und des Rates vom 16. Dezember 2002 über die zusätzliche Beaufsichtigung der Kreditinstitute, Versicherungsunternehmen und Wertpapierfirmen eines Finanzkonglomerats und zur Änderung der Richtlinien 73/239/EWG, 79/267/EWG, 92/49/EWG, 92/96/EWG, 93/6/EWG und 93/22/EWG des Rates und der Richtlinien 98/78/EG und 2000/12/EG des Europäischen Parlaments und des Rates (ABl. Nr. L 035 vom 11. 2. 2003, S. 1) in österreichisches Recht umgesetzt.
+**(Anm.: aus BGBl. I Nr. 8/2005, zu den §§ 1, 2, 5, 7, 9, 11a, 11b, 15, 16a bis 19, 20, 23 bis 27, 30a, 32, 33, 33b bis 33f, 36, 43, 46 bis 47a, 49 bis 50, Anlagen 1 und 2, BGBl. Nr. 281/1990)**
+Durch dieses Bundesgesetz wird die Richtlinie 2003/41/EG des Europäischen Parlaments und des Rates vom 3. Juni 2003 über die Tätigkeiten und die Beaufsichtigung von Einrichtungen der betrieblichen Altersversorgung (ABl. Nr. L 235 vom 23. September 2003, S 10) in Österreichisches Recht umgesetzt.
 
 ## Art. 8 § 1
 <!-- {"label":"Art. 8 § 1","id":"NOR40061643","since":"2004-12-31"} -->
@@ -960,7 +981,7 @@ Körperschaften öffentlichen Rechts sind berechtigt, Pensionskassen im Sinne de
 - 6. hinsichtlich aller übrigen Bestimmungen der Bundesminister für Finanzen.
 
 ## Anl. 1
-<!-- {"label":"Anl. 1","id":"NOR40061642","since":"2004-12-31","amended_by":"BGBl. I Nr. 161/2004"} -->
+<!-- {"label":"Anl. 1","id":"NOR40062645","since":"2005-02-16","amended_by":"BGBl. I Nr. 8/2005"} -->
 
 Anlage 1
 --------------------
@@ -1008,6 +1029,10 @@ E. Verbindlichkeiten *1)
 F. Rechnungsabgrenzungsposten
 G. Passiva der Veranlagungs- und Risikogemeinschaften
 I. Deckungsrückstellung
+- 1. Deckungsrückstellung mit Mindestertragsgarantie
+  - - Anteil der Deckungsrückstellung mit unbeschränkter Nachschusspflicht des Arbeitgebers und Übernahme der Verpflichtung gem. § 2 Abs. 2 und 3
+- 2. Deckungsrückstellung ohne Mindestertragsgarantie
+  - - Anteil der Deckungsrückstellung mit unbeschränkter Nachschusspflicht des Arbeitgebers
 II. Schwankungsrückstellung
 III. Verbindlichkeiten
 IV. Passive Rechnungsabgrenzungsposten
@@ -1112,7 +1137,7 @@ b) Auflösungen
 *1) Die mit Fußnote “1)” gekennzeichneten, mit Buchstaben oder römischen Zahlen bezeichneten Hauptposten sind in die im HGB mit arabischen Zahlen bezeichneten Einzelposten zu untergliedern.
 
 ## Anl. 2
-<!-- {"label":"Anl. 2","id":"NOR40043835","since":"2003-08-21","amended_by":"BGBl. I Nr. 71/2003"} -->
+<!-- {"label":"Anl. 2","id":"NOR40062647","since":"2005-02-16","amended_by":"BGBl. I Nr. 8/2005"} -->
 
 Anlage 2
 ------------------
@@ -1185,12 +1210,28 @@ XII. Aktive Rechnungsabgrenzungsposten
 XIII. Sonstige Aktiva
 PASSIVA
 I. Deckungsrückstellung
-- 1. für Anwartschaften
-  - a) Arbeitgeberanteil
-  - b) Arbeitnehmeranteil
-- 2. für laufende Leistungen
-  - a) Arbeitgeberanteil
-  - b) Arbeitnehmeranteil
+- 1. mit Mindestertragsgarantie
+  - a) für Anwartschaften
+    - aa) Arbeitgeberanteil ohne Übernahme der Verpflichtung gemäß § 2 Abs. 2 und 3
+    - bb) Arbeitgeberanteil mit unbeschränkter Nachschusspflicht und Übernahme der Verpflichtung gemäß § 2 Abs. 2 und 3
+    - cc) Arbeitnehmeranteil ohne Übernahme der Verpflichtung gemäß § 2 Abs. 2 und 3 durch den Arbeitgeber
+    - dd) Arbeitnehmeranteil mit unbeschränkter Nachschusspflicht des Arbeitgebers und Übernahme der Verpflichtung gemäß § 2 Abs. 2 und 3 durch den Arbeitgeber
+  - b) für laufende Leistungen
+    - aa) Arbeitgeberanteil ohne Übernahme der Verpflichtung gemäß § 2 Abs. 2 und 3
+    - bb) Arbeitgeberanteil mit unbeschränkter Nachschusspflicht und Übernahme der Verpflichtung gemäß § 2 Abs. 2 und 3
+    - cc) Arbeitnehmeranteil ohne Übernahme der Verpflichtung gemäß § 2 Abs. 2 und 3 durch den Arbeitgeber
+    - dd) Arbeitnehmeranteil mit unbeschränkter Nachschusspflicht des Arbeitgebers und Übernahme der Verpflichtung gemäß § 2 Abs. 2 und 3 durch den Arbeitgeber
+- 2. ohne Mindestertragsgarantie
+  - a) für Anwartschaften
+    - aa) Arbeitgeberanteil ohne unbeschränkte Nachschusspflicht
+    - bb) Arbeitgeberanteil mit unbeschränkter Nachschusspflicht
+    - cc) Arbeitnehmeranteil ohne unbeschränkte Nachschusspflicht des Arbeitgebers
+    - dd) Arbeitnehmeranteil mit unbeschränkter Nachschusspflicht des Arbeitgebers
+  - b) für laufende Leistungen
+    - aa) Arbeitgeberanteil ohne unbeschränkte Nachschusspflicht
+    - bb) Arbeitgeberanteil mit unbeschränkter Nachschusspflicht
+    - cc) Arbeitnehmeranteil ohne unbeschränkte Nachschusspflicht des Arbeitgebers
+    - dd) Arbeitnehmeranteil mit unbeschränkter Nachschusspflicht des Arbeitgebers
 II. Schwankungsrückstellung
 III. Verbindlichkeiten
 - 1. aus dem Ankauf von Vermögenswerten
