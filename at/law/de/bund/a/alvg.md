@@ -908,7 +908,7 @@ Strafbestimmungen
 (2) Mit der Vollziehung des § 60 Abs. 2 lit. b ist der Bundesminister für Familie, Jugend und Konsumentenschutz betraut.
 
 ## Art. 7 § 79
-<!-- {"label":"Art. 7 § 79","id":"NOR40059667","since":"2004-12-16","amended_by":"BGBl. I Nr. 142/2004"} -->
+<!-- {"label":"Art. 7 § 79","id":"NOR40059668","since":"2004-12-31","amended_by":"BGBl. I Nr. 156/2004"} -->
 
 **Inkrafttreten**
 § 79. (1) § 14 Abs. 7, § 18 Abs. 8, § 31a Abs. 10 bis 12, § 40a erster Satz und § 60 Abs. 2 lit. b in der Fassung des Bundesgesetzes BGBl. Nr. 833/1992 treten mit 1. Jänner 1993 in Kraft.
@@ -991,9 +991,10 @@ Strafbestimmungen
 (80) § 1 Abs. 1 lit. g in der Fassung des Bundesgesetzes BGBl. I Nr. 142/2004 tritt mit 1. Jänner 2004 in Kraft.
 (81) Die §§ 6, 16 Abs. 1, 22 Abs. 1, 23 Abs. 1 Z 2, 27 Abs. 2, 29 Abs. 2 und 5, 32 Abs. 1 und 4, 36 Abs. 2 und 8, 82 Abs. 4 und 5 sowie 83 in der Fassung des Bundesgesetzes BGBl. I Nr. 142/2004 treten mit 1. Jänner 2005 in Kraft.
 (82) § 26 in der Fassung des Bundesgesetzes BGBl. I Nr. 142/2004 tritt mit 1. Jänner 2005 in Kraft und gilt für Geltendmachungen nach dem 31. Dezember 2004. § 34 in der Fassung des Bundesgesetzes BGBl. I Nr. 142/2004 tritt mit 1. Jänner 2005 in Kraft und gilt für Geltendmachungen von Personen, auf die § 8 Abs. 1 Z 2 lit. b ASVG in der Fassung des Bundesgesetzes BGBl. I Nr. 142/2004 anzuwenden ist, nach dem 31. Dezember 2004. Für die übrigen Fälle gelten diese Bestimmungen weiterhin in der Fassung des Bundesgesetzes BGBl. I Nr. 77/2004.
+(83) § 32 Abs. 6 und § 42 Abs. 5 in der Fassung des Bundesgesetzes BGBl. I Nr. 156/2004 treten mit 1. Jänner 2005 in Kraft.
 
 ## Art. 7 § 80
-<!-- {"label":"Art. 7 § 80","id":"NOR40059669","since":"2004-12-11","amended_by":"BGBl. I Nr. 136/2004"} -->
+<!-- {"label":"Art. 7 § 80","id":"NOR40059670","since":"2004-12-31","amended_by":"BGBl. I Nr. 156/2004"} -->
 
 **Außerkrafttreten**
 § 80. (1) § 18 Abs. 2 lit. c und Abs. 4 sowie die Verordnung des Bundesministers für Arbeit, Gesundheit und Soziales, mit der Regionen festgelegt werden, in denen ältere Arbeitnehmer einen längeren Arbeitslosengeldbezug haben, BGBl. Nr. 635/1991, treten mit Ablauf des 31. Juli 1993 außer Kraft. Vor dem Außerkrafttreten dieser Bestimmung geltend gemachte Ansprüche (§ 46) werden nicht berührt. Eine Geltendmachung liegt auch vor, wenn der Anspruch ruht.
@@ -1007,6 +1008,7 @@ Strafbestimmungen
 (Anm.: Abs. 9 aufgehoben durch BGBl. I Nr. 71/2003)
 (10) § 15 Abs. 5 in der Fassung des Bundesgesetzes BGBl. I Nr. 92/2000 tritt mit Ablauf des 31. Dezember 2005 außer Kraft; er ist jedoch auf laufende Fälle weiter anzuwenden.
 (11) Abschnitt 4 in der Fassung des Bundesgesetzes BGBl. I Nr. 142/2000 tritt mit 31. Dezember 2001 außer Kraft; auf Ansprüche auf Sondernotstandshilfe, die bereits vor dem 1. Jänner 2002 zuerkannt wurden oder Elternteile betreffen, deren Kind vor dem 1. Juli 2000 geboren wurde, sind die §§ 6 und 39 in der Fassung des Bundesgesetzes BGBl. I Nr. 142/2000 weiter anzuwenden.
+(12) § 32 Abs. 6 und § 42 Abs. 5 in der Fassung des Bundesgesetzes BGBl. I Nr. 156/2004 treten mit Ablauf des 31. Dezember 2008 außer Kraft.
 
 ## Art. 7 § 81
 <!-- {"label":"Art. 7 § 81","id":"NOR40022454","since":"2001-08-08","amended_by":"BGBl. I Nr. 103/2001"} -->
