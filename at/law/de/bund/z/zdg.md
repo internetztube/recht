@@ -113,12 +113,15 @@ Zivildienst
 - 2. als Einsatz gemäß § 8a Abs. 6.
 
 ## § 7
-<!-- {"label":"§ 7","id":"NOR12061621","since":"1986-12-24"} -->
+<!-- {"label":"§ 7","id":"NOR12062038","since":"1989-10-01","amended_by":"BGBl. Nr. 598/1988"} -->
 
 **Abschnitt III**
 **Ordentlicher Zivildienst**
-§ 7. (1) Zum ordentlichen Zivildienst sind alle Zivildienstpflichtigen verpflichtet, die das 35. Lebensjahr noch nicht vollendet haben.
-(2) Der ordentliche Zivildienst dauert unbeschadet des § 5 Abs. 6 acht Monate und ist, von den im § 12 Abs. 2, § 13 Abs. 1 bis 3, § 16, § 19 Abs. 3 und § 19a Abs. 3 geregelten Ausnahmefällen abgesehen, ohne Unterbrechung zu leisten. (BGBl. Nr. 496/1980, Art. II Z 11)
+§ 7. (1) Der Grundzivildienst dauert, unbeschadet des § 5 Abs. 6, sechs Monate. Er ist, von den in den §§ 12 Abs. 2, 13 Abs. 1 bis 3, 19 Abs. 3 und 19a Abs. 5 geregelten Ausnahmefällen abgesehen, ohne Unterbrechung zu leisten. Zum Grundzivildienst sind alle Zivildienstpflichtigen verpflichtet, die das 35. Lebensjahr noch nicht vollendet haben. Zivildienstpflichtige, bei denen sich die Dauer des Grundzivildienstes vom Tag der Zuweisung an über die Vollendung des 35. Lebensjahres hinaus erstreckt, sind verpflichtet, diesen Grundzivildienst noch zur Gänze zu leisten.
+(2) Zivildienstübungen sind Einsätze im Rahmen des ordentlichen Zivildienstes, die von Zivildienstpflichtigen zur Erhaltung des Ausbildungsstandes zu leisten sind. Die Dauer der Zivildienstübungen soll im Kalenderjahr 15 Tage nicht überschreiten. Die Gesamtdauer aller Zivildienstübungen, zu denen ein Zivildienstpflichtiger einberufen wird, darf 60 Tage nicht überschreiten.
+Zivildienstpflichtige dürfen bis zur Vollendung des 40. Lebensjahres zu Zivildienstübungen einberufen werden. Wurde der Zivildienstpflichtige aber aus besonders rücksichtswürdigen, in seiner Person gelegenen Gründen oder aus öffentlichen Interessen erst nach Ablauf des fünften Jahres ab seiner Befreiung von der Wehrpflicht zur Leistung des Grundzivildienstes herangezogen oder aus dem Grundzivildienst vorzeitig entlassen, so darf er zu Zivildienstübungen bis zum Ablauf von 15 Jahren nach der vollständigen Leistung des Grundzivildienstes (Abs. 1), längstens jedoch bis zur Vollendung des 50. Lebensjahres einberufen werden.
+(3) Sofern der Rechtsträger bei der Bedarfsanmeldung nach § 8 Abs. 3 dies im Interesse der Einrichtung begehrt, können Zivildienstpflichtige durch den Bundesminister für Inneres zur Leistung eines Grundzivildienstes in der Dauer von acht Monaten herangezogen werden, der an die Stelle des Grundzivildienstes nach Abs. 1 tritt.
+(4) Zivildienstpflichtige, die den Grundzivildienst in der Dauer von acht Monaten geleistet haben, sind von der Verpflichtung zur Leistung von Zivildienstübungen nach Abs. 2 befreit.
 
 ## § 8
 <!-- {"label":"§ 8","id":"NOR12062039","since":"1988-12-01","amended_by":"BGBl. Nr. 598/1988"} -->
@@ -245,7 +248,7 @@ ist - sofern Erfordernisse des Zivildienstes nicht entgegenstehen - auf deren An
 - 5. den Interessen des Zivildienstes durch die Dienstleistung bei einer anderen Einrichtung besser entsprochen wird.
 
 ## § 18a
-<!-- {"label":"§ 18a","id":"NOR12062117","since":"1988-12-01","amended_by":"BGBl. Nr. 598/1988"} -->
+<!-- {"label":"§ 18a","id":"NOR12062045","since":"1989-10-01","amended_by":"BGBl. Nr. 598/1988"} -->
 
 § 18a. (1) Der Zivildienstleistende ist während des ordentlichen Zivildienstes vom Bundesminister für Inneres einem Grundlehrgang zu unterziehen, soweit dies für die Leistung eines außerordentlichen Zivildienstes nach § 21 Abs. 1 erforderlich ist.
 (2) Der Bundesminister für Inneres hat die Durchführung des Grundlehrganges (Abs. 1) den Ländern zu übertragen. Stimmen diese einer Übertragung nicht zu, sind andere hiezu bereite und geeignete Rechtsträger von im § 21 Abs. 1 zweiter Satz genannten Einrichtungen mit der Durchführung des Grundlehrganges ganz oder zum Teil zu betrauen.
@@ -410,7 +413,7 @@ Außerordentlicher Zivildienst
 (2) Das um dieses Geld angeschaffte Wasch- und Putzzeug verbleibt im Eigentum des Zivildienstpflichtigen.
 
 ## § 31
-<!-- {"label":"§ 31","id":"NOR12062058","since":"1988-12-01","amended_by":"BGBl. Nr. 598/1988"} -->
+<!-- {"label":"§ 31","id":"NOR12062119","since":"1989-10-01","amended_by":"BGBl. Nr. 598/1988"} -->
 
 § 31. (1) Dem Zivildienstpflichtigen sind die notwendigen Fahrtkosten für folgende Reisen zu ersetzen:
 - 1. Bei Antritt des Zivildienstes die Anreise von der Wohnung oder Arbeitsstelle des Zivildienstpflichtigen im Inland, sofern aber diese im Ausland gelegen sind, von der Staatsgrenze zur Einrichtung (Dienstverrichtungsstelle).
@@ -431,7 +434,7 @@ Außerordentlicher Zivildienst
 (7) Dem Zivildienstleistenden, der in Gebieten eingesetzt ist, die nicht oder nur ungenügend mit öffentlichen Verkehrsmitteln versorgt werden, ist ein Fahrtkostenersatz für die nach Abs. 1 Z 1, 2, 3 und 4 durchgeführten Reisen in jener Höhe zu gewähren, wie sie bei Benützung eines Massenbeförderungsmittels (Abs. 2) gebühren würden. Die Frist für die Geltendmachung eines derartigen Anspruches richtet sich nach den Bestimmungen des Abs. 5.
 
 ## § 32
-<!-- {"label":"§ 32","id":"NOR12062121","since":"1988-12-01","amended_by":"BGBl. Nr. 598/1988"} -->
+<!-- {"label":"§ 32","id":"NOR12062059","since":"1989-10-01","amended_by":"BGBl. Nr. 598/1988"} -->
 
 § 32. (1) Die nach den §§ 26 bis 30 und nach § 31 Abs. 1 Z 1 bis 7 gebührenden Beträge sind vom Bund zu tragen. Das Bundesministerium für Inneres hat sie zu berechnen, zahlbar zu stellen, auszuzahlen und zu verrechnen. Auf Verlangen des Bundesministeriums für Inneres ist der Rechtsträger der Einrichtung verpflichtet, die Auszahlung durchzuführen.
 (2) Das Taggeld, die Monatsprämie, das Quartiergeld (soweit es die normale Nächtigungsgebühr nicht übersteigt) und das Kostgeld sind am Dienstantrittstag für den laufenden Monat, für die übrige Zeit jeweils am 1. jeden Monats im voraus auszuzahlen. § 44 Abs. 1 und 2 HGG ist sinngemäß anzuwenden.
@@ -514,6 +517,60 @@ leistet, hat für die Dauer eines solchen Zivildienstes Anspruch auf Entschädig
 (3) Die Bundesregierung hat durch Verordnung im Einvernehmen mit dem Hauptausschuß des Nationalrates nähere Bestimmungen vor allem über die Einbringung, Behandlung und Erledigung von Wünschen und Beschwerden zu erlassen. Hiebei ist auf die für Wehrpflichtige geltenden diesbezüglichen Bestimmungen und die Besonderheiten des Zivildienstes Bedacht zu nehmen.
 (BGBl. Nr. 496/1980, Art. II Z 45)
 
+## § 37b
+<!-- {"label":"§ 37b","id":"NOR12062063","since":"1989-10-01","amended_by":"BGBl. Nr. 598/1988"} -->
+
+§ 37b. (1) Zivildienstpflichtige, die einen Grundzivildienst leisten, haben aus ihren Reihen
+- 1. in Einrichtungen mit drei bis neunzehn Zivildienstleistenden einen Vertrauensmann und einen Stellvertreter,
+- 2. in Einrichtungen mit zwanzig und mehr Zivildienstleistenden einen Vertrauensmann und zwei Stellvertreter
+zu wählen.
+(2) Sind bei einer Einrichtung eine oder mehrere Einsatzstellen anerkannt, so sind in diesen Vertrauensmänner (Stellvertreter) nach den Bestimmungen des Abs. 1 zu wählen. In diesem Fall gilt für die bei der Einrichtung direkt eingesetzten Zivildienstleistenden die Einrichtung als Einsatzstelle. Eine gemeinsame Vertretung für die der Einrichtung insgesamt zugewiesenen Zivildienstleistenden (Zentralvertretung) ist nicht durchzuführen.
+(3) Der Vertretungsbereich des Vertrauensmannes erstreckt sich auf alle der Einrichtung (Einsatzstelle) zugewiesenen Zivildienstleistenden.
+(4) Der Stellvertreter hat bei der Besorgung der Aufgaben des Vertrauensmannes mitzuwirken. Er vertritt diesen in dessen Abwesenheit und nimmt die Aufgaben des Vertrauensmannes in den Fällen des Erlöschens dieser Funktion (§ 37d Abs. 4) wahr.
+
+## § 37c
+<!-- {"label":"§ 37c","id":"NOR12062064","since":"1989-10-01","amended_by":"BGBl. Nr. 598/1988"} -->
+
+§ 37c. (1) Der Vertrauensmann hat die Interessen der von ihm vertretenen Zivildienstleistenden gegenüber der Einrichtung (Einsatzstelle) und deren Rechtsträger, soweit sie den Dienstbetrieb betreffen, zu wahren und zu fördern. Er hat insbesondere das Recht, mitzuwirken:
+- 1. In Angelegenheiten der Erbringung der im § 25 Abs. 2 genannten Naturalleistungen,
+- 2. in Angelegenheiten der dem Rechtsträger der Einrichtung gegenüber dem Zivildienstleistenden obliegenden Pflichten nach § 38,
+- 3. in Angelegenheiten der Dienstfreistellung,
+- 4. bei Vorbringen von Wünschen und Beschwerden.
+(2) Der Vertrauensmann hat das Recht, in Angelegenheiten nach Abs. 1 vom Vorgesetzten gehört zu werden sowie Vorschläge zu erstatten. Er kann, wenn er einer Einrichtung mit einer oder mehreren Einsatzstellen zugewiesen ist, vom Rechtsträger der Einrichtung nur mit Zustimmung des Bundesministers für Inneres zu einer anderen Einsatzstelle, zur Einrichtung selbst oder von dieser zu einer Einsatzstelle zugeteilt werden.
+(3) 1. Der Rechtsträger der Einrichtung (Einsatzstelle) hat dem Vertrauensmann insbesondere
+- a) die für die Wahrnehmung seiner Aufgaben (Abs. 1 und 2) notwendigen Informationen zu erteilen, soweit Interessen der Einrichtung (Einsatzstelle) oder gesetzliche Verpflichtungen zur Verschwiegenheit nicht entgegenstehen,
+- b) die für die Ausübung seiner Funktion notwendige freie Zeit zu gewähren,
+- c) beabsichtigte Mitteilungen des Rechtsträgers nach § 39 Abs. 1 Z 1 zur Kenntnis zu bringen und Gelegenheit zur Stellungnahme zu geben sowie
+- d) die zur ordnungsgemäßen Wahrnehmung seiner Aufgaben notwendigen Sacherfordernisse im angemessenen Ausmaß zur Verfügung zu stellen.
+- 2. Der Vertrauensmann ist bei der Wahrnehmung seiner Aufgaben an keine Weisungen gebunden und darf wegen dieser Tätigkeit nicht benachteiligt werden. Er hat hiebei auf die Erfordernisse des Dienstbetriebes Rücksicht zu nehmen.
+(4) Sofern es auf anderem Wege nicht möglich und die Angelegenheit wegen Gefährdung wesentlicher Interessen des Vertretenen unaufschiebbar ist, kann der Vertrauensmann von der Einrichtung (Einsatzstelle) zum Ort seines funktionsbedingt notwendigen Einschreitens (Abs. 1, 2 und 6) reisen. § 31 Abs. 8 ist anzuwenden.
+(5) Den Zivildienstleistenden bleibt es unbenommen, Wünsche und Beschwerden auch ohne Beiziehung des Vertrauensmannes vorzubringen.
+(6) Die Zivildienstleistenden können sich im Verfahren vor den mit Angelegenheiten des Zivildienstes betrauten Behörden durch den Vertrauensmann vertreten lassen, soweit diese Angelegenheiten mit dem Zivildienst in direktem Zusammenhang stehen. § 10 AVG 1950 und § 72 sind anzuwenden.
+
+## § 37d
+<!-- {"label":"§ 37d","id":"NOR12062115","since":"1989-10-01","amended_by":"BGBl. Nr. 598/1988"} -->
+
+§ 37d. (1) Die Wahl zum Vertrauensmann (Stellvertreter) ist auf der Grundlage des unmittelbaren, gleichen, geheimen und persönlichen Wahlrechtes durchzuführen. Der Bundesminister für Inneres kann, sofern es im Interesse der Zweckmäßigkeit, Einfachheit und Kostenersparnis gelegen ist, anordnen, daß das Wahlrecht durch Abgabe der Stimme im Wege der Post (Briefwahl) ausgeübt wird.
+(2) Zivildienstpflichtige, die Grundzivildienst leisten, haben den Vertrauensmann (Stellvertreter) jeweils sobald als möglich, spätestens jedoch innerhalb von fünf Wochen nach den vom Bundesministerium für Inneres festgelegten allgemeinen Zuweisungsterminen zu wählen.
+(3) Verlangt mehr als die Hälfte der Wahlberechtigten die Abberufung des Vertrauensmannes (des Stellvertreters), so ist darüber abzustimmen und - falls erforderlich - für den Rest der Funktionsperiode eine Neuwahl nach den Grundsätzen der Abs. 1, 5 und 7 durchzuführen. Dasselbe gilt, wenn sowohl die Funktion des Vertrauensmannes als auch die der Stellvertreter aus den in Abs. 4 Z 1 und 3 bis 5 genannten Gründen erloschen ist.
+(4) Die Funktion des Vertrauensmannes (Stellvertreters) erlischt mit
+- 1. dem Ausscheiden des Zivildienstpflichtigen aus dem Grundzivildienst,
+- 2. der Wahl eines neuen Vertrauensmannes (Stellvertreters),
+- 3. dem gegenüber der Bezirksverwaltungsbehörde (Abs. 5) schriftlich erklärten Verzicht auf diese Funktion,
+- 4. der Abberufung (Abs. 3),
+- 5. der Versetzung zu einer anderen Einrichtung oder
+- 6. der Zuteilung zu einer anderen Einsatzstelle, zur Einrichtung selbst oder von dieser zu einer Einsatzstelle.
+(5) Die Wahl zum Vertrauensmann (Stellvertreter) ist von der nach dem Sitz der Einrichtung (Einsatzstelle) zuständigen Bezirksverwaltungsbehörde durchzuführen. Bei Einrichtungen (Einsatzstellen), die ihren Sitz in Wien, ihren örtlichen Wirkungsbereich jedoch außerhalb dieses Bundeslandes haben, ist für die Wahl des Vertrauensmannes (Stellvertreters) die Bezirkshauptmannschaft Wien-Umgebung zuständig.
+(6) Zum Vertrauensmann ist gewählt, wer die meisten der abgegebenen gültigen Stimmen auf sich vereinigt. Zum Stellvertreter ist jener Zivildienstleistende gewählt, der die nächstniedrigere Zahl der gültigen abgegebenen Stimmen erhalten hat. Dies gilt sinngemäß für die Wahl eines weiteren Stellvertreters. Bei Stimmengleichheit entscheidet das Los.
+(7) Der Rechtsträger der Einrichtung hat bei der Vollziehung des § 37d mitzuwirken, und zwar insbesondere bei der Festsetzung des Wahltermines, der Erstellung der Wählerliste und des Wahlvorschlages und der Bekanntgabe des Wahlergebnisses.
+(8) Der Bundesminister für Inneres hat durch Verordnung nähere Bestimmungen über die Durchführung der Wahl, insbesondere über die Mitwirkung des Rechtsträgers bei dieser (Abs. 7), sowie über die Vorgangsweise und die Abstimmung im Falle einer Abberufung des Vertrauensmannes (Stellvertreters) zu erlassen.
+
+## § 37e
+<!-- {"label":"§ 37e","id":"NOR12062065","since":"1989-10-01"} -->
+
+§37e. (1) Dem Zivildienstleistenden ist auf Antrag von der nach dem Sitz der Einrichtung örtlich zuständigen Bezirksverwaltungsbehörde zum Zwecke der Legitimation ein Lichtbildausweis auszustellen. Dem Antrag sind die zum Nachweis der in den Ausweis aufzunehmenden Daten erforderlichen Unterlagen sowie zwei Lichtbilder des Zivildienstleistenden anzuschließen. Bei Einrichtungen, die ihren Sitz in Wien, ihren örtlichen Wirkungsbereich jedoch außerhalb dieses Bundeslandes haben, ist für die Ausstellung dieses Ausweises die Bezirkshauptmannschaft Wien-Umgebung zuständig. In diesem Ausweis sind insbesondere die Identität des Inhabers und dessen Eigenschaft als Zivildienstleistender anzuführen.
+(2) Nähere Bestimmungen über den Lichtbildausweis, insbesondere über äußere Form, aufzunehmende Daten und Gültigkeitsdauer, sind durch Verordnung des Bundesministers für Inneres zu erlassen.
+
 ## § 38
 <!-- {"label":"§ 38","id":"NOR12062066","since":"1988-12-01","amended_by":"BGBl. Nr. 598/1988"} -->
 
@@ -533,7 +590,7 @@ Beziehungen zum Bund sowie Pflichten des Vorgesetzten
 (7) Der Bundesminister für Inneres kann die Art, den Umfang und die Dauer der Belehrung und der Einschulung nach Abs. 1 Z 1 und 2 durch Verordnung näher bestimmen.
 
 ## § 39
-<!-- {"label":"§ 39","id":"NOR12062067","since":"1988-12-01","amended_by":"BGBl. Nr. 598/1988"} -->
+<!-- {"label":"§ 39","id":"NOR12062130","since":"1989-10-01","amended_by":"BGBl. Nr. 598/1988"} -->
 
 § 39. (1) Der Rechtsträger der Einrichtung ist - unbeschadet der Bestimmungen des § 65 - verpflichtet,
 - 1. unverzüglich das Bundesministerium für Inneres zu verständigen, wenn der Zivildienstleistende die ihm nach den §§ 22 und 23 obliegenden Pflichten vernachlässigt oder wenn die Voraussetzungen für eine Änderung des Zuweisungsbescheides nach den §§ 17 und 18 eintreten,
