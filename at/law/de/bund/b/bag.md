@@ -448,7 +448,7 @@ Arbeitsverhinderung
 (9) Die Lehrlingsstellen haben die Mitglieder der von ihnen errichteten Prüfungskommission bei der Durchführung der Prüfungen, insbesondere auch hinsichtlich einer einheitlichen Handhabung der Prüfungsbestimmungen, zu unterstützen.
 
 ## § 23
-<!-- {"label":"§ 23","id":"NOR40044502","since":"2003-08-27","amended_by":"BGBl. I Nr. 79/2003"} -->
+<!-- {"label":"§ 23","id":"NOR40044503","since":"2004-01-01","amended_by":"BGBl. I Nr. 79/2003"} -->
 
 Zulassung zur Lehrabschlußprüfung
 § 23. (1) Zur Lehrabschlußprüfung im erlernten oder in einem verwandten Lehrberuf sind unter der Voraussetzung, daß die im Abs. 3 geforderten Nachweise erbracht werden, zuzulassen:
@@ -482,27 +482,27 @@ Prüfungsordnungen
 (5) In der Prüfungsordnung kann der Bundesminister für Wirtschaft und Arbeit auch bestimmen, unter welchen Voraussetzungen Personen, die eine Lehrabschlussprüfung in einem Lehrberuf abgelegt haben, jedenfalls unmittelbar zur Führung der Bezeichnung des Nachfolgelehrberufes berechtigt sind.
 
 ## § 25
-<!-- {"label":"§ 25","id":"NOR12071868","since":"1978-08-01","amended_by":"BGBl. Nr. 232/1978"} -->
+<!-- {"label":"§ 25","id":"NOR40044505","since":"2004-01-01","amended_by":"BGBl. I Nr. 79/2003"} -->
 
-Befangenheit der Mitglieder der Prüfungskommission und
-Prüfungsvorgang
-§ 25. (1) Vom Amt als Mitglied der Prüfungskommission sind im einzelnen Fall der Lehrberechtigte, der Ausbilder, der Ausbildungsleiter, der gewerberechtliche Geschäftsführer, der Filialgeschäftsführer und, sofern die Prüfung nach Zurücklegung der Lehrzeit abgelegt wird, die Arbeitgeber des Prüflings sowie Personen ausgeschlossen, bei denen sonstige wichtige Gründe, insbesondere Verwandtschaft oder Schwägerschaft vorliegen, die geeignet sind, ihre volle Unbefangenheit in Zweifel zu ziehen. Ob Ausschließungsgründe vorliegen, ist nach Tunlichkeit schon von der Lehrlingsstelle, in jedem Falle aber auch vom Vorsitzenden der Prüfungskommission, zu prüfen.
+**Befangenheit der Mitglieder der Prüfungskommission und Prüfungsvorgang**
+§25. (1) Vom Amt als Mitglied der Prüfungskommission sind im einzelnen Fall der Lehrberechtigte, der Ausbilder, der Ausbildungsleiter, der gewerberechtliche Geschäftsführer, der Filialgeschäftsführer und, sofern die Prüfung nach Zurücklegung der Lehrzeit abgelegt wird, die Arbeitgeber des Prüflings sowie Personen ausgeschlossen, bei denen sonstige wichtige Gründe, insbesondere Verwandtschaft oder Schwägerschaft vorliegen, die geeignet sind, ihre volle Unbefangenheit in Zweifel zu ziehen. Ob Ausschließungsgründe vorliegen, ist nach Tunlichkeit schon von der Lehrlingsstelle, in jedem Falle aber auch vom Vorsitzenden der Prüfungskommission, zu prüfen.
 (2) Die Prüfung ist nicht öffentlich; ausnahmsweise hat jedoch der Vorsitzende der Prüfungskommission einzelne Zuhörer zuzulassen, sofern diese ein berufliches Interesse glaubhaft machen und die räumlichen Verhältnisse die Anwesenheit der Zuhörer ohne Beeinträchtigung des Prüfungsablaufes gestatten. Ein vom Landesschulrat namhaft gemachter Berufsschullehrer ist jedenfalls zur Lehrabschlußprüfung als Zuhörer zuzulassen.
-(3) Umfang und Niveau der Prüfungsaufgaben und -fragen haben dem im § 21 Abs. 1 festgelegten Zweck der Lehrabschlußprüfung und den Anforderungen der Berufspraxis zu entsprechen. Der mündliche Teil der Prüfung ist vor der gesamten Prüfungskommission abzulegen.
+(3) Umfang und Niveau der Prüfungsaufgaben und -fragen haben dem im §21 Abs.1 festgelegten Zweck der Lehrabschlußprüfung und den Anforderungen der Berufspraxis zu entsprechen. Der mündliche Teil der Prüfung ist vor der gesamten Prüfungskommission abzulegen.
 (4) Die Prüfungskommission hat die Leistungen des Prüflings in den einzelnen Prüfungsgegenständen mit folgenden Noten zu bewerten:
-- a) "sehr gut" (1), wenn die Leistungen erheblich über dem Durchschnitt liegen und alle gestellten Aufgaben einwandfrei gelöst wurden;
-- b) "gut" (2), wenn die Leistungen über dem Durchschnitt liegen und die gestellten Aufgaben in den wichtigeren Punkten gelöst wurden;
-- c) "befriedigend" (3), wenn die Leistungen dem Durchschnitt entsprechen und die gestellten Aufgaben im wesentlichen gelöst wurden;
-- d) "genügend" (4), wenn die Leistungen unter dem Durchschnitt liegen, die gestellten Aufgaben aber wenigstens teilweise gelöst wurden und erwartet werden kann, daß der Prüfling trotz der aufgetretenen Mängel den im erlernten Beruf gestellten Anforderungen entsprechen wird;
-- e) "nichtgenügend" (5), wenn die gestellten Aufgaben nicht gelöst wurden und nicht erwartet werden kann, daß der Prüfling den im erlernten Beruf gestellten Anforderungen entsprechen wird.
+- a) “sehr gut” (1), wenn die Leistungen erheblich über dem Durchschnitt liegen und alle gestellten Aufgaben einwandfrei gelöst wurden;
+- b) “gut” (2), wenn die Leistungen über dem Durchschnitt liegen und die gestellten Aufgaben in den wichtigeren Punkten gelöst wurden;
+- c) “befriedigend” (3), wenn die Leistungen dem Durchschnitt entsprechen und die gestellten Aufgaben im wesentlichen gelöst wurden;
+- d) “genügend” (4), wenn die Leistungen unter dem Durchschnitt liegen, die gestellten Aufgaben aber wenigstens teilweise gelöst wurden und erwartet werden kann, daß der Prüfling trotz der aufgetretenen Mängel den im erlernten Beruf gestellten Anforderungen entsprechen wird;
+- e) “nichtgenügend” (5), wenn die gestellten Aufgaben nicht gelöst wurden und nicht erwartet werden kann, daß der Prüfling den im erlernten Beruf gestellten Anforderungen entsprechen wird.
 Wenn in einem Prüfungsgegenstand die Prüfung aus einem schriftlichen und einem mündlichen Teil besteht, so hat die Prüfungskommission die Leistungen in beiden Teilen mit einer gemeinsamen Note zu bewerten.
-(5) Auf Grund der gemäß Abs. 4 ermittelten Noten hat die Prüfungskommission festzustellen, ob die Lehrabschlußprüfung mit Auszeichnung bestanden, bestanden oder nicht bestanden wurde. Die Lehrabschlußprüfung ist
-- a) mit Auszeichnung bestanden, wenn wenigstens die Hälfte der Prüfungsgegenstände, worunter auch die der praktischen Prüfung zu fallen haben, mit "sehr gut" bewertet wurden und in den übrigen Prüfungsgegenständen keine schlechtere Bewertung als "gut" erfolgte;
-- b) bestanden, wenn kein Prüfungsgegenstand mit "nichtgenügend" bewertet wurde;
-- c) nicht bestanden, wenn ein oder mehrere Prüfungsgegenstände mit "nichtgenügend" bewertet wurden.
-(6) Die Lehrabschlußprüfung kann im Falle des Nichtbestehens frühestens nach einem halben Jahr wiedeholt werden. Wenn auf Grund der gemäß § 24 Abs. 2 erlassenen Bestimmungen der Prüfungsordnung die Wiederholung der Prüfung auf die mit "nichtgenügend" bewerteten Prüfungsgegenstände oder auf die praktische oder theoretische Prüfung einzuschränken ist, so hat die Prüfungskommission unter Berücksichtigung der festgestellten Mängel an Fertigkeiten und Kenntnissen die Zulässigkeit eines früheren Termines der Wiederholungsprüfung festzusetzen, der frühestens drei, spätestens sechs Monate nach der nicht bestandenen Lehrabschlußprüfung zu liegen hat.
-(7) Für die Beschlüsse der Prüfungskommission ist Stimmenmehrheit erforderlich. Bei der Abstimmung hat der Vorsitzende sein Stimmrecht zuletzt auszuüben. Der Beschluß der Prüfungskommission gemäß Abs. 5 und 6 ist dem Prüfling vom Vorsitzenden nach Abschluß der Prüfung mündlich zu verkünden.
-(8) Die Bestimmungen des § 9 Abs. 7 zweiter Satz und der §§ 21 bis 26 finden auf Teilprüfungen sinngemäß Anwendung.
+(5) Auf Grund der gemäß Abs.4 ermittelten Noten hat die Prüfungskommission festzustellen, ob die Lehrabschlußprüfung mit Auszeichnung bestanden, bestanden oder nicht bestanden wurde. Die Lehrabschlußprüfung ist
+- a) mit Auszeichnung bestanden, wenn wenigstens die Hälfte der Prüfungsgegenstände, worunter auch die der praktischen Prüfung zu fallen haben, mit “sehr gut” bewertet wurden und in den übrigen Prüfungsgegenständen keine schlechtere Bewertung als “gut” erfolgte;
+- b) mit gutem Erfolg bestanden, wenn wenigstens die Hälfte der Prüfungsgegenstände, worunter auch die Gegenstände der praktischen Prüfung zu fallen haben, mit gut oder sehr gut bewertet wurden und in den übrigen Prüfungsgegenständen keine schlechtere Bewertung als befriedigend erfolgte;
+- c) bestanden, wenn kein Prüfungsgegenstand mit “nichtgenügend” bewertet wurde;
+- d) nicht bestanden, wenn ein oder mehrere Prüfungsgegenstände mit “nichtgenügend” bewertet wurden.
+(6) Die Lehrabschlussprüfung kann wiederholt werden.
+(7) Für die Beschlüsse der Prüfungskommission ist Stimmenmehrheit erforderlich. Bei der Abstimmung hat der Vorsitzende sein Stimmrecht zuletzt auszuüben. Der Beschluß der Prüfungskommission gemäß Abs.5 und 6 ist dem Prüfling vom Vorsitzenden nach Abschluß der Prüfung mündlich zu verkünden.
+(8) Die Bestimmungen des §9 Abs.7 zweiter Satz und der §§21 bis 26 finden auf Teilprüfungen sinngemäß Anwendung.
 
 ## § 26
 <!-- {"label":"§ 26","id":"NOR12071869","since":"1978-08-01","amended_by":"BGBl. Nr. 232/1978"} -->
@@ -761,7 +761,7 @@ begeht eine Verwaltungsübertretung und ist von der Bezirksverwaltungsbehörde m
 sind Geld- und Ersatzfreiheitsstrafen gegen diese Personen zu verhängen. Der Gewerbetreibende ist neben dem gewerberechtlichen Geschäftsführer oder Filialgeschäftsführer strafbar, wenn er die Verwaltungsübertretung wissentlich duldet oder wenn er bei der Auswahl des gewerberechtlichen Geschäftsführers oder Filialgeschäftsführers es an der erforderlichen Sorgfalt hat fehlen lassen.
 
 ## § 33
-<!-- {"label":"§ 33","id":"NOR40044552","since":"2003-08-27","amended_by":"BGBl. I Nr. 79/2003"} -->
+<!-- {"label":"§ 33","id":"NOR40044553","since":"2004-01-01","amended_by":"BGBl. I Nr. 79/2003"} -->
 
 Übergangsbestimmungen
 § 33. (1) Die Verordnung des Bundesministers für wirtschaftliche Angelegenheiten über den Ersatz der Lehrabschlußprüfung und der Lehrzeit auf Grund schulmäßiger Ausbildung, BGBl. Nr. 356/1985, in der Fassung der Verordnungen BGBl. Nr. 101/1988, BGBl. Nr. 95/1989, BGBl. Nr. 214/1989, BGBl. Nr. 535/1990, BGBl. Nr. 88/1991, BGBl. Nr. 154/1992 und BGBl. Nr. 533/1992 sowie die Verordnung des Bundesministers für wirtschaftliche Angelegenheiten über den Ersatz der Lehrabschlußprüfung und der Lehrzeit auf Grund schulmäßiger Ausbildung in land- und forstwirtschaftlichen Fachschulen, BGBl. Nr. 462/1986, in der Fassung der Verordnungen BGBl. Nr. 448/1988, BGBl. Nr. 89/1991, BGBl. Nr. 526/1991, BGBl. Nr. 574/1991 und BGBl. Nr. 281/1992 bleiben hinsichtlich des Ersatzes der Lehrzeit solange als Bundesgesetz aufrecht, bis sie durch eine Verordnung auf Grund des § 28 Abs. 2 ersetzt werden.
