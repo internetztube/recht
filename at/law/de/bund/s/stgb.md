@@ -1478,11 +1478,67 @@ Tätige Reue
 **Fahrlässige Gefährdung von Menschen durch übertragbare Krankheiten**
 § 179. Wer die im § 178 mit Strafe bedrohte Handlung fahrlässig begeht, ist mit Freiheitsstrafe bis zu einem Jahr oder mit Geldstrafe bis zu 360 Tagessätzen zu bestrafen.
 
+## § 180
+<!-- {"label":"§ 180","id":"NOR12029725","since":"1989-01-01","amended_by":"BGBl. Nr. 605/1987"} -->
+
+Vorsätzliche Beeinträchtigung der Umwelt
+§ 180. (1) Wer entgegen einer Rechtsvorschrift oder einem behördlichen Auftrag ein Gewässer so verunreinigt oder sonst beeinträchtigt oder den Boden oder die Luft so verunreinigt, daß dadurch
+- 1. eine Gefahr für Leib oder Leben (§ 89) einer größeren Zahl von Menschen oder
+- 2. eine Gefahr für den Tier- oder Pflanzenbestand in einem größeren Gebiet
+entstehen kann, ist mit Freiheitsstrafe bis zu drei Jahren oder mit Geldstrafe bis zu 360 Tagessätzen zu bestrafen.
+(2) Ebenso ist zu bestrafen, wer entgegen einer Rechtsvorschrift oder einem behördlichen Auftrag nachhaltig, schwer und in großem Ausmaß ein Gewässer verunreinigt oder sonst beeinträchtigt oder den Boden verunreinigt und dadurch bewirkt, daß entweder
+- 1. die Verunreinigung oder Beeinträchtigung für immer oder für lange Zeit anhält, sofern die Beseitigung der Verunreinigung oder Beeinträchtigung unmöglich oder wirtschaftlich unvertretbar ist oder
+- 2. der zur Beseitigung der Verunreinigung oder Beeinträchtigung erforderliche Aufwand 500 000 S übersteigt.
+
+## § 181
+<!-- {"label":"§ 181","id":"NOR12029726","since":"1989-01-01","amended_by":"BGBl. Nr. 605/1987"} -->
+
+Fahrlässige Beeinträchtigung der Umwelt
+§ 181. Wer fahrlässig entgegen einer Rechtsvorschrift oder einem behördlichen Auftrag eine der im § 180 mit Strafe bedrohten Handlungen begeht, ist mit Freiheitsstrafe bis zu einem Jahr oder mit Geldstrafe bis zu 360 Tagessätzen zu bestrafen.
+
+## § 181a
+<!-- {"label":"§ 181a","id":"NOR12029727","since":"1989-01-01","amended_by":"BGBl. Nr. 605/1987"} -->
+
+**Schwere Beeinträchtigung durch Lärm**
+§ 181a. Wer entgegen einer Rechtsvorschrift oder einem behördlichen Auftrag Lärm in einem solchen Ausmaß oder unter solchen Umständen erzeugt, daß die Tat eine nachhaltige und schwere Beeinträchtigung des körperlichen Befindens vieler Menschen nach sich zieht, ist mit Freiheitsstrafe bis zu sechs Monaten oder mit Geldstrafe bis zu 360 Tagessätzen zu bestrafen.
+
+## § 181b
+<!-- {"label":"§ 181b","id":"NOR12029728","since":"1989-01-01","amended_by":"BGBl. Nr. 605/1987"} -->
+
+Umweltgefährdendes Beseitigen von Abfällen und Betreiben von Anlagen
+§ 181b. Wer entgegen einer Rechtsvorschrift oder einem behördlichen Auftrag
+- 1. Abfälle so behandelt, lagert oder ablagert, abläßt oder sonst beseitigt oder
+- 2. eine Anlage, die Schadstoffe freisetzt, so betreibt, daß die Gefahr einer Verunreinigung oder Beeinträchtigung nach Art und Umfang des § 180 Abs. 2 entstehen kann, ist mit Freiheitsstrafe bis zu einem Jahr oder mit Geldstrafe bis zu 360 Tagessätzen zu bestrafen.
+
+## § 182
+<!-- {"label":"§ 182","id":"NOR12029729","since":"1989-01-01","amended_by":"BGBl. Nr. 605/1987"} -->
+
+Andere Gefährdungen des Tier- oder Pflanzenbestandes
+§ 182. (1) Wer eine Handlung begeht, die geeignet ist,
+- 1. die Gefahr der Verbreitung einer Seuche unter Tieren herbeizuführen oder
+- 2. die Gefahr der Verbreitung eines für den Tier- oder Pflanzenbestand gefährlichen Krankheitserregers oder Schädlings herbeizuführen,
+ist mit Freiheitsstrafe bis zu zwei Jahren oder mit Geldstrafe bis zu 360 Tagessätzen zu bestrafen.
+(2) Ebenso ist zu bestrafen, wer entgegen einer Rechtsvorschrift oder einem behördlichen Auftrag auf andere als die im § 180 bezeichnete Weise eine Gefahr für den Tier- oder Pflanzenbestand in einem größeren Gebiet herbeiführt.
+
 ## § 183
 <!-- {"label":"§ 183","id":"NOR12029730","since":"1975-01-01"} -->
 
 **Fahrlässige Gefährdung des Tier- oder Pflanzenbestandes**
 § 183. Wer eine der im § 182 mit Strafe bedrohten Handlungen fahrlässig begeht, ist mit Freiheitsstrafe bis zu sechs Monaten oder mit Geldstrafe bis zu 360 Tagessätzen zu bestrafen.
+
+## § 183a
+<!-- {"label":"§ 183a","id":"NOR12029731","since":"1989-01-01","amended_by":"BGBl. Nr. 605/1987"} -->
+
+Irrtum über Rechtsvorschriften und behördliche Aufträge
+§ 183a. (1) Hat sich der Täter in den Fällen der §§ 180, 181a, 181b und 182 mit einer Rechtsvorschrift oder einem behördlichen Auftrag nicht bekannt gemacht, obwohl er seinem Beruf, seiner Beschäftigung oder sonst den Umständen nach dazu verpflichtet gewesen wäre, oder ist ihm ein Irrtum über die Rechtsvorschrift oder den behördlichen Auftrag sonst vorzuwerfen, so ist er, wenn er im übrigen vorsätzlich handelt, gleichwohl nach diesen Bestimmungen zu bestrafen.
+(2) Abs. 1 gilt in den Fällen der §§ 181 und 183 entsprechend, wenn der Täter fahrlässig handelt.
+
+## § 183b
+<!-- {"label":"§ 183b","id":"NOR12029732","since":"1989-01-01","amended_by":"BGBl. Nr. 605/1987"} -->
+
+**Tätige Reue**
+§ 183b. (1) Wegen einer der in den §§ 180, 181 und 181b bis 183 mit Strafe bedrohten Handlungen ist nicht zu bestrafen, wer freiwillig und bevor die Behörde (§ 151 Abs. 3) von seinem Verschulden erfahren hat, die von ihm herbeigeführten Gefahren, Verunreinigungen und sonstigen Beeinträchtigungen beseitigt, sofern es nicht schon zu einer Schädigung eines Menschen oder des Tier- oder Pflanzenbestandes gekommen ist.
+(2) § 167 Abs. 4 ist dem Sinne nach anzuwenden.
 
 ## § 184
 <!-- {"label":"§ 184","id":"NOR12029733","since":"1975-01-01"} -->
