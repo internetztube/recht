@@ -32,6 +32,21 @@ Begriffsbestimmungen
 - 2. ein Gesellschafter einer Gesellschaft mit beschränkter Haftung mit einem Geschäftsanteil von weniger als 25%
 Arbeitsleistungen für die Gesellschaft erbringt, die typischerweise in einem Arbeitsverhältnis geleistet werden, es sei denn, das Arbeitsamt stellt auf Antrag fest, daß ein wesentlicher Einfluß auf die Geschäftsführung der Gesellschaft durch den Gesellschafter tatsächlich persönlich ausgeübt wird. Den Nachweis hiefür hat der Antragsteller zu erbringen.
 
+## § 3
+<!-- {"label":"§ 3","id":"NOR12097731","since":"1994-01-01","amended_by":"BGBl. Nr. 475/1992"} -->
+
+Voraussetzungen für die Beschäftigung von Ausländern
+§ 3. (1) Ein Arbeitgeber darf, soweit in diesem Bundesgesetz nicht anderes bestimmt ist, einen Ausländer nur beschäftigen, wenn ihm für diesen eine Beschäftigungsbewilligung erteilt wurde oder wenn der Ausländer eine für diese Beschäftigung gültige Arbeitserlaubnis oder einen Befreiungsschein besitzt.
+(2) Ein Ausländer darf, soweit in diesem Bundesgesetz nicht anderes bestimmt ist, eine Beschäftigung nur antreten und ausüben, wenn für ihn eine Beschäftigungsbewilligung erteilt wurde oder wenn er eine für diese Beschäftigung gültige Arbeitserlaubnis oder einen Befreiungsschein besitzt.
+(3) Bei Eintritt eines anderen Arbeitgebers in das Rechtsverhältnis nach § 2 Abs. 2 durch Übergang des Betriebes oder Änderung der Rechtsform gilt bei sonst unverändertem Fortbestand der Voraussetzungen die Beschäftigungsbewilligung als dem neuen Arbeitgeber erteilt, sofern der Eintritt von diesem innerhalb von zwei Wochen dem zuständigen Arbeitsamt angezeigt wurde.
+(4) Ausländer, die Konzert- oder Bühnenkünstler oder Angehörige der Berufsgruppen Artisten, Film-, Rundfunk- und Fernsehschaffende oder Musiker sind, dürfen
+- a) einen Tag oder
+- b) zur Sicherung eines Konzerts, einer Veranstaltung, einer Vorstellung, einer laufenden Filmproduktion, einer Rundfunk- oder Fernsehlifesendung drei Tage
+ohne Beschäftigungsbewilligung beschäftigt werden. Die Beschäftigung ist vom Veranstalter bzw. Produzenten am Tag der Arbeitsaufnahme dem zuständigen Arbeitsamt anzuzeigen.
+(5) Ausländer, die ausschließlich zum Zwecke der Erweiterung und Anwendung von Kenntnissen zum Erwerb von Fertigkeiten für die Praxis ohne Arbeitspflicht und ohne Entgeltanspruch (Volontäre) bis drei Monate beschäftigt werden, bedürfen keiner Beschäftigungsbewilligung. Die Beschäftigung ist vom Inhaber des Betriebes, in dem der Ausländer beschäftigt wird, spätestens am Tag der Arbeitsaufnahme dem zuständigen Arbeitsamt anzuzeigen.
+(6) Die Beschäftigungsbewilligung ist vom Arbeitgeber im Betrieb, eine Ausfertigung der Beschäftigungsbewilligung, der Arbeitserlaubnis oder des Befreiungsscheines vom Ausländer an der jeweiligen Arbeitsstelle zur Einsichtnahme bereitzuhalten.
+(7) Ein Arbeitgeber darf einen Ausländer, auf den zum Zeitpunkt der Beschäftigungsaufnahme die Bestimmungen dieses Bundesgesetzes nicht anzuwenden waren, auch nach dem Wegfall der dafür maßgeblichen persönlichen Umstände des Ausländers bis zum Ende des Beschäftigungsverhältnisses weiter beschäftigen.
+
 ## § 4
 <!-- {"label":"§ 4","id":"NOR12097732","since":"1993-08-01","amended_by":"BGBl. Nr. 502/1993"} -->
 
@@ -234,6 +249,17 @@ durch Verordnung festlegen, daß die Erteilung von Beschäftigungsbewilligungen 
   - bb) in den Fällen des Abs. 1 lit. b oder d oberhalb der Kontingente,
 - c) gleichgültig ob Kontingente festgesetzt sind, in den Fällen des Abs. 1 lit. a oder e für bestimmte fachliche Bereiche.
 
+## § 14a
+<!-- {"label":"§ 14a","id":"NOR12097748","since":"1994-01-01","amended_by":"BGBl. Nr. 475/1992"} -->
+
+Abschnitt IIa
+Arbeitserlaubnis
+Voraussetzungen und Geltungsbereich
+§ 14a. (1) Einem Ausländer ist auf Antrag eine Arbeitserlaubnis auszustellen, wenn der Ausländer in den letzten 14 Monaten insgesamt 52 Wochen im Bundesgebiet im Sinne des § 2 Abs. 2 mit einer dem Geltungsbereich dieses Bundesgesetzes unterliegenden Tätigkeit erlaubt beschäftigt war.
+(2) Die Arbeitserlaubnis berechtigt den Ausländer zur Aufnahme einer Beschäftigung im Sinne des § 2 Abs. 2 in jenem Bundesland, für welches die Arbeitserlaubnis ausgestellt wurde, es sei denn, der Geltungsbereich ist durch eine Verordnung gemäß § 14b eingeschränkt.
+(3) Die Arbeitserlaubnis ist für den Bereich jenes Bundeslandes auszustellen, in welchem die letzte Beschäftigungsbewilligung erteilt oder die erlaubte Beschäftigung zuletzt ausgeübt wurde. Der örtliche Geltungsbereich kann bei wechselnden Beschäftigungsorten bei einem Arbeitgeber oder bei saisonell bedingten unterschiedlichen Beschäftigungsorten auf den Bereich mehrerer Bundesländer ausgedehnt werden.
+(4) Die Arbeitserlaubnis darf für höchstens zwei Jahre ausgestellt werden. Der Ablauf der Arbeitserlaubnis wird während der Dauer eines Lehrverhältnisses und der gesetzlichen oder kollektivvertraglichen Verpflichtung zur Weiterverwendung gehemmt. § 7 Abs. 5 gilt entsprechend.
+
 ## § 14b
 <!-- {"label":"§ 14b","id":"NOR12097749","since":"1990-10-01"} -->
 
@@ -291,6 +317,43 @@ Widerruf der Arbeitserlaubnis
 - 2. wenn der Betrieb einem örtlichen oder fachlichen Bereich zuzuordnen ist, für den die Arbeitserlaubnis nicht gilt.
 (2) § 7 Abs. 8 gilt entsprechend.
 (3) Der Ausländer, dessen Arbeitsverhältnis wegen Untersagung der Beschäftigung gemäß Abs. 1 endet, hat Anspruch auf Schadenersatz wie auf Grund eines berechtigten vorzeitigen Austritts.
+
+## § 15
+<!-- {"label":"§ 15","id":"NOR12097755","since":"1994-01-01","amended_by":"BGBl. Nr. 475/1992"} -->
+
+Abschnitt III
+Befreiungsschein
+Voraussetzungen
+§ 15. (1) Einem Ausländer ist auf Antrag ein Befreiungsschein auszustellen, wenn
+- 1. der Ausländer während der letzten acht Jahre mindestens fünf Jahre im Bundesgebiet im Sinne des § 2 Abs. 2 mit einer dem Geltungsbereich dieses Bundesgesetzes unterliegenden Tätigkeit erlaubt beschäftigt war, oder
+- 2. der Ausländer mindestens fünf Jahre mit einem österreichischen Staatsbürger verheiratet war und seinen Wohnsitz im Bundesgebiet hat, oder
+- 3. der Ausländer das 19. Lebensjahr noch nicht vollendet hat (jugendlicher Ausländer) und sich wenigstens ein Elternteil mindestens fünf Jahre rechtmäßig im Bundesgebiet aufgehalten hat, wenn
+  - a) er sich mehr als die halbe Lebenszeit rechtmäßig im Bundesgebiet aufgehalten hat oder
+  - b) er seine Schulpflicht zumindest zur Hälfte im Bundesgebiet erfüllt und auch beendet hat, oder
+- 4. der Ausländer das 19. Lebensjahr vollendet hat, die Voraussetzungen der Z 3 bei Vollendung des 19. Lebensjahres erfüllt waren und er sich während der letzten fünf Jahre mindestens zweieinhalb Jahre im Bundesgebiet aufgehalten hat, oder
+- 5. der Ausländer das 21. Lebensjahr vollendet hat und bis zur Erreichung des 21. Lebensjahres oder darüber hinaus bis zur Beendigung der Unterhaltsgewährung wegen der Staatsbürgerschaft eines Elternteiles nicht dem Geltungsbereich dieses Bundesgesetzes unterlegen ist, wenn er sich während der letzten fünf Jahre mindestens zweieinhalb Jahre im Bundesgebiet aufgehalten hat.
+(2) Der Lauf der Fristen nach Abs. 1 wird durch Zeiten, während derer der Ausländer in seinem Heimatstaat den Wehrdienst oder den Wehrersatzdienst abgeleistet hat, gehemmt.
+(3) Ist der österreichische Staatsbürger verstorben, so entfällt die im Abs. 1 Z 2 normierte Voraussetzung der fünfjährigen Ehedauer. Ist ein Elternteil, der in Österreich gelebt hat, verstorben, so entfällt die im Abs. 1 Z 3 normierte Voraussetzung des fünfjährigen Aufenthaltes wenigstens eines Elternteiles.
+(4) Das Arbeitsamt kann nach Anhörung des gemäß § 44a des Arbeitsmarktförderungsgesetzes eingerichteten Vermittlungsausschusses bei der Anwendung des § 15 Abs. 1 Z 4 und 5 eine zweieinhalb Jahre übersteigende Abwesenheit vom Bundesgebiet nachsehen, wenn sie durch Studienaufenthalt oder sonstige wichtige soziale, familiäre oder gesundheitliche Gründe bedingt ist.
+(5) Der Befreiungsschein ist jeweils für fünf Jahre auszustellen.
+(6) Der Ablauf des Befreiungsscheines wird während der Dauer eines Lehrverhältnisses und der gesetzlichen oder kollektivvertraglichen Verpflichtung zur Weiterverwendung gehemmt.
+
+## § 15a
+<!-- {"label":"§ 15a","id":"NOR12097756","since":"1994-01-01","amended_by":"BGBl. Nr. 475/1992"} -->
+
+Verlängerung
+§ 15a. (1) Der Befreiungsschein gemäß § 15 Abs. 1 Z 1 ist zu verlängern, wenn der Ausländer während der letzten fünf Jahre mindestens zweieinhalb Jahre im Bundesgebiet gemäß diesem Bundesgesetz beschäftigt (§ 2 Abs. 2) war. Die Hemmungsgründe gemäß § 15 Abs. 2 sind anzuwenden.
+(2) Der Befreiungsschein nach § 15 Abs. 1 Z 2 ist zu verlängern, wenn der Ausländer mindestens fünf Jahre mit einem österreichischen Staatsbürger verheiratet war und seinen Wohnsitz im Bundesgebiet hat.
+(3) Der Befreiungsschein nach § 15 Abs. 1 Z 3, 4 und 5 ist zu verlängern, wenn sich der Ausländer abgesehen von Zeiten gemäß § 15 Abs. 2 und 4 während der letzten fünf Jahre mindestens zweieinhalb Jahre rechtmäßig im Bundesgebiet aufgehalten hat.
+(4) § 7 Abs. 7 und 8 gilt entsprechend.
+
+## § 16
+<!-- {"label":"§ 16","id":"NOR12097757","since":"1994-01-01","amended_by":"BGBl. Nr. 475/1992"} -->
+
+Widerruf
+§ 16. (1) Der Befreiungsschein ist zu widerrufen, wenn der Ausländer im Antrag auf Ausstellung eines Befreiungsscheines über wesentliche Tatsachen wissentlich falsche Angaben gemacht oder solche Tatsachen verschwiegen hat.
+(2) § 7 Abs. 8 gilt sinngemäß.
+(3) Der widerrufene Befreiungsschein ist dem zuständigen Arbeitsamt unverzüglich zurückzustellen.
 
 ## § 17
 <!-- {"label":"§ 17","id":"NOR12097758","since":"1988-07-01","amended_by":"BGBl. Nr. 231/1988"} -->
