@@ -139,12 +139,12 @@ Rechtshilfeersuchen
 (2) Das Gebührenanspruchsgesetz 1975, BGBl. Nr. 136, in der jeweils geltenden Fassung ist anzuwenden.
 
 ## § 15
-<!-- {"label":"§ 15","id":"NOR12036139","since":"1992-11-01","amended_by":"BGBl. Nr. 418/1992"} -->
+<!-- {"label":"§ 15","id":"NOR12040291","since":"1998-07-01","amended_by":"BGBl. I Nr. 175/1998"} -->
 
 Anmeldungen auf Grund des PCT
 Anmeldeamt
 § 15. (1) Für Anmelder, die österreichische Staatsbürger sind oder ihren Wohnsitz (Sitz) in der Republik Österreich haben, ist das Österreichische Patentamt Anmeldeamt im Sinne des Art. 10 PCT. Die Anmeldungen sind in deutscher Sprache einzureichen. Prioritäten können auch auf Grund von Anmeldungen nach dem PatG beansprucht werden.
-(2) Für jede Anmeldung gemäß Abs. 1 ist spätestens am Tag ihrer Einreichung eine Übermittlungsgebühr in der Höhe der Anmeldegebühr (§ 166 Abs. 1 PatG) zu zahlen. Die Zahlung der Gebühr ist ordnungsgemäß nachzuweisen (§ 169 PatG).
+(2) Für jede Anmeldung gemäß Abs. 1 ist eine Übermittlungsgebühr in der Höhe der Anmeldegebühr (§ 166 Abs. 1 PatG) zu zahlen. Die Zahlung der Gebühr ist ordnungsgemäß nachzuweisen (§ 169 PatG).
 
 ## § 16
 <!-- {"label":"§ 16","id":"NOR12036140","since":"1992-11-01","amended_by":"BGBl. Nr. 418/1992"} -->
