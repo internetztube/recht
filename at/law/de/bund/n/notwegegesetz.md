@@ -65,6 +65,15 @@ Wenn es auf die Herstellung einer Weganlage ankommt, ist der Eigenthümer der zu
 **§. 8.**
 Der Anspruch auf Einräumung eines Nothweges unterliegt nicht der Verjährung.
 
+## § 9
+<!-- {"label":"§ 9","id":"NOR12021367","since":"1985-12-01","amended_by":"BGBl. Nr. 81/1985"} -->
+
+§. 9.
+Die Verhandlung über den Anspruch auf Einräumung eines Nothweges findet auf Einschreiten des Eigenthümers der nothleidenden Liegenschaft statt.
+Zur Verhandlung ist das Bezirksgericht (auch das städtisch-delegirte Bezirksgericht) berufen, in dessen Sprengel sich die nothleidende Liegenschaft befindet.
+Hiebei finden, sofern in diesem Gesetze nichts anderes angeordnet ist, die Grundsätze des Verfahrens außer Streitsachen Anwendung.
+In Bezug auf die Frage, ob und inwieweit öffentliche Rücksichten der Benützung eines bestimmten Grundstückes als Nothweg entgegenstehen (§. 4, Alinea 3), ist von dem Gerichte in jedem betreffenden Falle die Erklärung der zuständigen Verwaltungsbehörde einzuholen.
+
 ## § 10
 <!-- {"label":"§ 10","id":"NOR12021368","since":"1896-08-04"} -->
 
@@ -113,6 +122,19 @@ Die Darstellung des eingeräumten Nothweges hat möglichst genau, nöthigenfalls
 Erstreckt sich der Nothweg über mehrere Parcellen, welche im Eigenthume verschiedener Personen stehen, beziehungsweise zu verschiedenen Grundbuchskörpern gehören, so ist die Entschädigung für jeden Eigenthümer, beziehungsweise für jede Gruppe der betreffenden, nach Grundbuchskörpern zu scheidenden Parcellen insbesondere festzustellen.
 Die Frist zur Bezahlung des Entschädigungsbetrages beträgt vier Wochen nach Eintritt der Rechtskraft der Entscheidung. Auf Ansuchen des Verpflichteten ist jedoch demselben von dem Gerichte eine weitere Frist, und zwar bis zu drei Jahren nach Eintritt der Rechtskraft der Entscheidung, gegen mittlerweilige Verzinsung des Entschädigungsbetrages festzusetzen.
 Die Entscheidung ist den Parteien mit Beobachtung der Vorschriften, welche über die Zustellung zu eigenen Handen bestehen, zuzustellen.
+
+## § 16
+<!-- {"label":"§ 16","id":"NOR12021374","since":"1985-12-01","amended_by":"BGBl. Nr. 81/1985"} -->
+
+§. 16.
+Die Entscheidung des Gerichtes kann nur mittels des Rechtsmittels des Recurses angefochten werden.
+Die Recursfrist beträgt 14 Tage.
+Der Recurs ist in so vielen Ausfertigungen anzubringen, dass ein Exemplar bei Gericht zurückbehalten und je ein Exemplar denjenigen Gegnern des Beschwerdeführers, deren Interesse durch die Beschwerde berührt erscheint, zugestellt werden kann. Den letzteren bleibt freigestellt, ihre Äußerung über den Recurs binnen 14 Tagen zu überreichen.
+Nach Einlangen dieser Äußerungen, beziehungsweise nach fruchtlosem Ablaufe der hiefür bestimmten vierzehntägigen Frist, sind die Acten dem Gerichte zweiter Instanz von amtswegen vorzulegen.
+Die vorstehenden Bestimmungen gelten auch für die Anfechtung der Entscheidung des Gerichtes zweiter Instanz.
+(Anm.: Abs. 6 wurde aufgehoben durch VfGH, BGBl. Nr. 81/1985.) Insoweit einem gerichtlichen Erkenntnisse die Erklärung des
+zuständigen Ministeriums über jene Frage zugrundeliegt, findet ein Recurs dagegen nicht statt.
+Das Betreten des ordentlichen Rechtweges zur Geltendmachung von Ansprüchen, über welche in dem durch dieses Gesetz geregelten Verfahren zu entscheiden ist, ist unzulässig.
 
 ## § 17
 <!-- {"label":"§ 17","id":"NOR12021375","since":"1896-08-04"} -->
