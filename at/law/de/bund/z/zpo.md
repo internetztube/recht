@@ -73,6 +73,11 @@ Soweit dieses Gesetz nicht unterscheidet, sind dessen Bestimmungen über Parteie
 (2) Im Verfahren vor Gerichtshöfen hat über den Antrag, wenn derselbe nicht während einer mündlichen Verhandlung gestellt wird, der Vorsitzende des Senates zu entscheiden, dem die Rechtssache zugewiesen ist.
 (3) Das Gleiche gilt in allen anderen Fällen, in welchen nach den Bestimmungen des bürgerlichen Rechtes oder nach diesem Gesetze durch das Processgericht für eine Partei in bürgerlichen Streitsachen ein Curator zu bestellen ist.
 
+## § 10
+<!-- {"label":"§ 10","id":"NOR12020141","since":"1956-03-01","amended_by":"BGBl. Nr. 282/1955"} -->
+
+§ 10. Die durch die Prozeßführung verursachten, zur zweckentsprechenden Rechtsverfolgung oder Rechtsverteidigung notwendigen Kosten (§ 41) eines vom Prozeßgericht oder von einem anderen Gerichte bestellten Kurators hat die Partei, durch deren Prozeßhandlung die Bestellung oder Mitwirkung des Kurators veranlaßt wurde, unbeschadet eines ihr etwa zustehenden Ersatzanspruches zu bestreiten.
+
 ## § 12
 <!-- {"label":"§ 12","id":"NOR12020143","since":"1898-01-01"} -->
 
@@ -670,6 +675,18 @@ Gegen die Entscheidung, wodurch die Wiedereinsetzung in den vorigen Stand bewill
 
 **§. 154.**
 Der Partei, welche die Wiedereinsetzung beantragt hat, ist ohne Rücksicht darauf, ob dem Antrage stattgegeben wurde oder nicht, der Ersatz aller Kosten, welche dem Gegner durch die Versäumung und durch die Verhandlung über den Wiedereinsetzungsantrag verursacht sind, sowie der Ersatz der Kosten des infolge der Wiedereinsetzung unwirksam gewordenen Verfahrens aufzuerlegen.
+
+## § 155
+<!-- {"label":"§ 155","id":"NOR12020288","since":"1956-03-01","amended_by":"BGBl. Nr. 282/1955"} -->
+
+**Fünfter Titel.**
+**Unterbrechung und Ruhen des Verfahrens.**
+**Tod einer Partei.**
+**§. 155.**
+(1) Durch den Tod einer Partei wird das Verfahren nur dann unterbrochen, wenn die verstorbene Partei weder durch einen Rechtsanwalt, noch durch eine andere von ihr mit Processvollmacht ausgestattete Person vertreten war.
+(2) Die Unterbrechung dauert bis zur Aufnahme des Verfahrens durch die Rechtsnachfolger der verstorbenen Partei, oder wenn der Gegner früher die Bestellung eines Curators beantragt (§. 811 a. b. G. B.), um wider diesen das Verfahren fortzusetzen, bis zur Aufnahme des Verfahrens durch den Curator.
+(3) Um die Aufnahme des Verfahrens durch die Rechtsnachfolger der verstorbenen Partei zu bewirken, kann der Gegner bei dem Gerichte, bei welchem die Rechtssache zur Zeit des Todes der verstorbenen Partei anhängig war, auch die Ladung dieser Rechtsnachfolger beantragen. Zufolge eines solchen Antrages sind dieselben zur Aufnahme des Verfahrens und zugleich zur Verhandlung der Hauptsache oder zur Fortführung dieser Verhandlung zu laden.
+(4) Diese Ladung ist nach den für Klagen geltenden Bestimmungen zuzustellen.
 
 ## § 156
 <!-- {"label":"§ 156","id":"NOR12020289","since":"1898-01-01"} -->
