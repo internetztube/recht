@@ -177,15 +177,14 @@ Akteneinsicht
 
 Fachausschüsse
 § 11. (1) Am Sitz folgender Dienststellen sind Fachausschüsse einzurichten:
-- 1. beim Bundesministerium für Gesundheit, Sport und Konsumentenschutz zwei, und zwar je einer für
-  - a) die Bediensteten der Untersuchungsanstalten der Bundesstaatlichen Gesundheitsverwaltung und
-  - b) für die Bediensteten der Bundessportheime und Sporteinrichtungen,
+- 1. beim Bundeskanzleramt für die Bediensteten der Sportheime und Sporteinrichtungen,
+- 1a. beim Bundesministerium für Gesundheit und Konsumentenschutz für die Bediensteten der Untersuchungsanstalten der Bundesstaatlichen Gesundheitsverwaltung,
 - 2. bei den Landesgendarmeriekommanden für die Bediensteten der Bundesgendarmerie,
 - 3. bei der Bundespolizeidirektion Wien drei, und zwar je einer für
   - a) die Bediensteten der Sicherheitswache,
   - b) die Bediensteten des Kriminaldienstes und
   - c) die Bediensteten der Sicherheitsverwaltung,
-  - 4. a) bei den Oberlandesgerichten für die Beamten der Allgemeinen Verwaltung und in handwerklicher Verwendung und für die Vertragsbediensteten der Gerichte und Staatsanwaltschaften,
+  - 4. a) bei den Oberlandesgerichten für die Beamten des Allgemeinen Verwaltungsdienstes und für die Vertragsbediensteten der Gerichte und Staatsanwaltschaften,
   - b) beim Bundesministerium für Justiz für die Bediensteten der Bewährungshilfe und des Sozialen Dienstes an Justizanstalten sowie für die Bediensteten der Wiener Jugendgerichtshilfe,
 - 5. bei den Landesschulräten je drei, und zwar je einer für
   - a) die beim Landesschulrat und den nachgeordneten Dienststellen verwendeten Bundesbediensteten, ausgenommen die an Schulen und Schülerheimen verwendeten Bundeslehrer und Bundeserzieher,
