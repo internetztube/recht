@@ -13,11 +13,11 @@ language_status: "official"
 # Erdgasabgabegesetz
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR40018116","since":"2001-05-09","amended_by":"BGBl. I Nr. 47/2001"} -->
+<!-- {"label":"§ 1","id":"NOR40043841","since":"2003-08-21","amended_by":"BGBl. I Nr. 71/2003"} -->
 
 **Steuerbare Vorgänge, Steuergebiet**
 § 1. (1) Der Erdgasabgabe unterliegen
-- 1. Die Lieferung von Erdgas im Steuergebiet, ausgenommen an Erdgasunternehmen im Sinne des § 6 Z 6 des Gaswirtschaftsgesetzes (GWG) und an sonstige Wiederverkäufer, soweit das Erdgas zur Weiterlieferung bestimmt ist.
+- 1. Die Lieferung von Erdgas im Steuergebiet, ausgenommen an Erdgasunternehmen im Sinne des § 6 Z 13 des Gaswirtschaftsgesetzes (GWG) und an sonstige Wiederverkäufer, soweit das Erdgas zur Weiterlieferung bestimmt ist.
 - 2. Der Verbrauch von Erdgas durch Erdgasunternehmen sowie der Verbrauch von selbst hergestelltem oder in das Steuergebiet verbrachtem Erdgas im Steuergebiet.
 (2) Die Lieferung im Sinne des Abs. 1 Z 1 erfolgt an dem Ort, an dem der Empfänger über das Erdgas verfügen kann.
 (3) Steuergebiet im Sinne dieses Bundesgesetzes ist das Bundesgebiet, ausgenommen das Gebiet der Ortsgemeinden Jungholz (Tirol) und Mittelberg (Vorarlberg).
@@ -42,22 +42,22 @@ language_status: "official"
 Für das Vergütungsverfahren sind die Regelungen des Energieabgabenvergütungsgesetzes sinngemäß anzuwenden, wobei die Vergütung auch monatlich erfolgen kann.
 
 ## § 4
-<!-- {"label":"§ 4","id":"NOR40018117","since":"2001-05-09","amended_by":"BGBl. I Nr. 47/2001"} -->
+<!-- {"label":"§ 4","id":"NOR40043842","since":"2003-08-21","amended_by":"BGBl. I Nr. 71/2003"} -->
 
 **Abgabenschuldner**
 § 4. (1) Abgabenschuldner ist
 - 1. im Falle des § 1 Abs. 1 Z 1 der Lieferer des Erdgases,
 - 2. im Falle des § 1 Abs. 1 Z 2 derjenige, der das Erdgas verbraucht.
-(2) Wird bei der Lieferung von Erdgas im Steuergebiet (§ 1 Abs. 1 Z 1) oder der Verbringung von Erdgas in das Steuergebiet (§ 1 Abs. 1 Z 2) das Leitungsnetz eines oder mehrerer Netzbetreiber im Sinne des § 6 Z 18 des Gaswirtschaftsgesetzes (GWG) gegen Entgelt verwendet, so hat jener Netzbetreiber, aus dessen Leitungsnetz das Erdgas vom Empfänger der Lieferung oder vom Verbraucher entnommen wird, die auf diese Lieferung bzw. den Verbrauch entfallende Erdgasabgabe als Haftender für Rechnung des Abgabenschuldners zu entrichten.
+(2) Wird bei der Lieferung von Erdgas im Steuergebiet (§ 1 Abs. 1 Z 1) oder der Verbringung von Erdgas in das Steuergebiet (§ 1 Abs. 1 Z 2) das Leitungsnetz eines oder mehrerer Netzbetreiber im Sinne des § 6 Z 33 des Gaswirtschaftsgesetzes (GWG) gegen Entgelt verwendet, so hat jener Netzbetreiber, aus dessen Leitungsnetz das Erdgas vom Empfänger der Lieferung oder vom Verbraucher entnommen wird, die auf diese Lieferung bzw. den Verbrauch entfallende Erdgasabgabe als Haftender für Rechnung des Abgabenschuldners zu entrichten.
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR40018883","since":"2001-06-27","amended_by":"BGBl. I Nr. 59/2001"} -->
+<!-- {"label":"§ 5","id":"NOR40043843","since":"2003-08-21","amended_by":"BGBl. I Nr. 71/2003"} -->
 
 **Bemessungsgrundlage und Höhe der Abgabe**
 § 5. (1) Bemessungsgrundlage der Erdgasabgabe ist
 - 1. im Falle des § 1 Abs. 1 Z 1 die gelieferte Menge Erdgas in m3,
 - 2. im Falle des § 1 Abs. 1 Z 2 die verbrauchte Menge Erdgas in m3.
-(2) Die Abgabe beträgt 0,0436 Euro je m3.
+(2) Die Abgabe beträgt 0,066 Euro je m3.
 (3) Kubikmeter (m3) im Sinne dieses Bundesgesetzes ist der Kubikmeter (m3) bei einer Temperatur von 0 ºC und einem Druck von 1,01325 bar.
 
 ## § 6
@@ -80,12 +80,14 @@ Für das Vergütungsverfahren sind die Regelungen des Energieabgabenvergütungsg
 (4) Völkerrechtlich privilegierte Personen und Einrichtungen sind von der Erdgasabgabe befreit.
 
 ## § 8
-<!-- {"label":"§ 8","id":"NOR40018884","since":"2001-06-27","amended_by":"BGBl. I Nr. 59/2001"} -->
+<!-- {"label":"§ 8","id":"NOR40043845","since":"2003-08-21","amended_by":"BGBl. I Nr. 71/2003"} -->
 
 **Inkrafttreten**
 § 8. (1) Dieses Bundesgesetz ist auf Vorgänge nach dem 31. Mai 1996 anzuwenden.
 (2) § 6 Abs. 1 in der Fassung des Bundesgesetzes BGBl. Nr. 797/1996 ist auf Fälligkeiten nach dem 31. Dezember 1996 anzuwenden.
 (3) § 5 Abs. 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 59/2001 ist auf Vorgänge nach dem 31. Dezember 2001 anzuwenden.
+(4) § 5 Abs. 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 71/2003 ist auf Vorgänge nach dem 31. Dezember 2003 anzuwenden.
+§ 7 in der Fassung des Bundesgesetzes BGBl. I Nr. 71/2003 tritt mit Ablauf des 31. Dezember 2003 in Kraft.
 
 ## § 9
 <!-- {"label":"§ 9","id":"NOR12055006","since":"1996-06-01"} -->

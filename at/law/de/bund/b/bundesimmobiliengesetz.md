@@ -42,7 +42,7 @@ language_status: "official"
 (2) Der Gesellschaftsvertrag kann die Bindung bestimmter Rechtsgeschäfte an die Zustimmung des Aufsichtsrates vorsehen. Eine solche Zustimmungsbindung ist jedenfalls für Immobilienverkäufe vorzusehen, die nach Wert oder nach dem kulturellen oder sicherheitspolitischen Stellenwert der zu veräußernden Immobilie als bedeutend anzusehen sind; von derartigen beabsichtigten Veräußerungen ist der Eigentümer im Vorhinein zu informieren.
 
 ## § 4
-<!-- {"label":"§ 4","id":"NOR40044017","since":"2003-01-01","amended_by":"BGBl. I Nr. 71/2003"} -->
+<!-- {"label":"§ 4","id":"NOR40044018","since":"2003-08-21","amended_by":"BGBl. I Nr. 71/2003"} -->
 
 **Aufgaben**
 § 4. (1) Die Bundesimmobiliengesellschaft mbH hat die ihr auf Grund dieses Bundesgesetzes und des Gesellschaftsvertrages zukommenden Aufgaben vorrangig durch eigenes Personal oder durch Personal der von ihr beherrschten Tochtergesellschaften zu erfüllen. Die Bundesimmobiliengesellschaft mbH wird dabei die Immobilienmanagementgesellschaft des Bundes mbH (§ 6) insbesondere bei der Liegenschaftsverwaltung und bautechnischen Betreuung im Rahmen ihrer qualitativen und quantitativen Ressourcen in Abhängigkeit von den jeweiligen Leistungsanforderungen auslasten. Zur Erfüllung der Aufgaben der Bundesimmobiliengesellschaft mbH sind Dritte - soweit es sich nicht um Liefer-, Bau- und Baukonzessionsaufträge handelt - nur nach Maßgabe der Nutzung, Ergänzung oder des Fehlens eigener Ressourcen bzw. der Ressourcen von ihr beherrschter Tochtergesellschaften heranzuziehen.
@@ -188,17 +188,17 @@ Bei Veräußerungen ist darüber hinaus § 47 des 1. Staatsvertragsdurchführung
 § 22. Die „Burghauptmannschaft Österreich“ ist eine nachgeordnete Dienststelle des Bundesministers für Wirtschaft und Arbeit im Sinne des § 2 der Dienstrechtsverfahrensverordnung, BGBl. Nr. 162/1981. Sie ist Dienstbehörde erster Instanz, gegen deren Entscheidungen der Rechtszug an den Bundesminister für Wirtschaft und Arbeit offen steht. Der Umfang ihrer Befugnisse richtet sich nach § 1 der Dienstrechtsverfahrensverordnung, BGBl. Nr. 162/1981, in der jeweils geltenden Fassung. Der Burghauptmannschaft Österreich obliegt spätestens ab 1. Jänner 2001 die Verwaltung und bautechnische Betreuung aller bundeseigenen Liegenschaften – insbesondere der historischen Objekte gemäß Anlage B (§ 1 Abs. 2) – die in die Zuständigkeit des Bundesministers für Wirtschaft und Arbeit fallen, soweit nicht Sonderregelungen getroffen wurden bzw. werden.
 
 ## § 23
-<!-- {"label":"§ 23","id":"NOR40014518","since":"2000-12-30"} -->
+<!-- {"label":"§ 23","id":"NOR40044022","since":"2003-08-21","amended_by":"BGBl. I Nr. 71/2003"} -->
 
 **Bundesminister für Wirtschaft und Arbeit**
 § 23. (1) Die strategischen ministeriellen Kompetenzen des Bundesministers für Wirtschaft und Arbeit für die Bau- und Liegenschaftsverwaltung, die im Abschnitt L Z 21 des Teiles 2 der Anlage zu § 2 Bundesministeriengesetz 1986 idF BGBl. I Nr. 16/2000 beispielhaft aufgezählt sind, bleiben auch nach der Neuorganisation und den Eigentumsübertragungen aufrecht. Zu diesen Aufgaben zählen weiters insbesondere
 - 1. die Errichtung und Wartung einer raumgenauen, bundesweiten, ressortübergreifenden Immobiliendatenbank zum Zweck der Erstellung eines jährlichen Bedarfsplanes für die Raumnutzungen auf Grundlage der Planungen der jeweiligen Nutzerressorts, wobei von der Bundesimmobiliengesellschaft mbH und den raumnutzenden Organisationen die erforderlichen Daten zur Verfügung zu stellen sind, und die Kompatibilität zu bestehenden und künftig Bezug habenden Datenbanken (Facility Management-Programme) von den jeweiligen Nutzerressorts zu gewährleisten ist;
-- 2. die Koordination des gesamten Raummanagements des Bundes im In- und Ausland, einschließlich in Bestand genommener Objekte und solcher, die ansonsten in die Verwaltung eines anderen Ressorts fallen, weshalb die haushaltsleitenden Organe dem Bundesminister für Wirtschaft und Arbeit, der hiezu binnen zwei Monaten Stellung nimmt, vor beabsichtigten Neubauvorhaben ihre Raum- und Funktionsprogramme zu übermitteln, und vor beabsichtigter gänzlicher oder teilweiser Rückgabe von Bestandobjekten Mitteilung zu machen haben;
+- 2. die Koordination des gesamten Raummanagements des Bundes im In- und Ausland, einschließlich in Bestand genommener Objekte und solcher, die ansonsten in die Verwaltung eines anderen Ressorts fallen, weshalb die haushaltsleitenden Organe dem Bundesminister für Wirtschaft und Arbeit, der hiezu binnen angemessener Frist zwischen zwei und sechs Monaten Stellung nimmt, vor beabsichtigten Neubauvorhaben über 500 m2, unabhängig davon, bei welchem Bauträger diese bestellt und in welcher Form die Errichtungskosten finanziert werden, sowie bei Neuanmietungen im Ausmaß einer Nutzfläche von mehr als 500 m2 und einer Mietdauer von mehr als drei Jahren, ihre Raum- und Funktionsprogramme zu übermitteln, und vor beabsichtigter gänzlicher oder teilweiser Rückgabe von Bestandsobjekten Mitteilung zu machen haben;
 - 3. die Darstellung der Kennzahlen der Raumkosten verknüpft mit den Personaldaten für jede raumnutzende Organisation und deren jährliche Bekanntgabe an Nationalrat, Rechnungshof und Bundesregierung;
 - 4. die Überwachung des Controlling-Instrumentariums der Bundesimmobiliengesellschaft mbH, insbesondere durch nachträgliche Revision sowie stichprobenartige Ermittlungen;
 - 5. die Wahrnehmung der Eigentümerrechte und der Bauherren- und Betreuungsaufgaben hinsichtlich der nicht übertragenen Liegenschaften (§ 22 letzter Satz) sowie
 - 6. die Koordination der Initiative Kunst und Bau.
-(2) Die in Absatz 1 dem Bundesminister für Wirtschaft und Arbeit zugewiesenen Kompetenzen beziehen sich nicht auf jene Liegenschaften, die als unmittelbare militärische Liegenschaften im Sinne des Punktes I des Teiles 2 der Anlage zu § 2 des Bundesministeriengesetzes 1986, BGBl. Nr. 76/1986 idF BGBl. I Nr. 10/1999, anzusehen sind. Hinsichtlich der übrigen militärischen und sicherheitsbehördlichen Liegenschaften gilt die Einschränkung, dass die Zuordnung von Belegungsdaten zu Raumdaten nur in generalisierender Form zu erfolgen hat, soweit militärische bzw. sicherheitsbehördliche Geheimhaltungsinteressen dies erfordern.
+(2) Daten, deren Geheimhaltung aus Gründen der umfassenden Landesverteidigung geboten ist, werden nicht in die bundesweite Immobiliendatenbank aufgenommen und nicht dem Bundesministerium für Wirtschaft und Arbeit übermittelt. Hinsichtlich sicherheitsbehördlicher Liegenschaften gilt die Einschränkung, dass die Zuordnung von Belegungsdaten zu Raumdaten nur in generalisierender Form zu erfolgen hat, soweit sicherheitsbehördliche Geheimhaltungsinteressen dies erfordern.
 
 ## § 24
 <!-- {"label":"§ 24","id":"NOR40014519","since":"2000-12-30"} -->
@@ -316,13 +316,12 @@ Konkordatskirchen
 § 39. Die Bundesimmobiliengesellschaft mbH sowie die Gesellschaften, deren Geschäftsanteile die Bundesimmobiliengesellschaft mbH mittelbar oder unmittelbar zu mehr als 50 vH hält, können sich von der Finanzprokuratur gemäß dem Prokuraturgesetz, StGBl. Nr. 172/1945, gegen Entgelt rechtlich beraten und vertreten lassen.
 
 ## § 40
-<!-- {"label":"§ 40","id":"NOR40014535","since":"2000-12-30"} -->
+<!-- {"label":"§ 40","id":"NOR40044023","since":"2003-08-21","amended_by":"BGBl. I Nr. 71/2003"} -->
 
-**7. Abschnitt**
+**7. Abschnitt (Anm.: richtig: 9. Abschnitt)**
 **Übergangs- und Schlussbestimmungen, Vollziehung**
 **Anhängige Gerichts- und Verwaltungsverfahren**
-§ 40. Sind hinsichtlich einzelner Objekte gemäß Anlage A zum Zeitpunkt der Einräumung des Eigentumsrechtes (§ 13) noch gerichtliche oder verwaltungsbehördliche Verfahren anhängig, so gilt Folgendes: Soweit das jeweils anwendbare Verfahrensrecht einen Parteiwechsel ohne Zustimmung der übrigen Verfahrensbeteiligten zulässt, tritt die Gesellschaft anstelle des Bundes in das jeweilige Verfahren ein. Soweit die Verfahrensgesetze keinen Parteiwechsel zulassen (zB § 234 ZPO), führt der Bund die Verfahren im eigenen Namen, jedoch auf Rechnung der Bundesimmobiliengesellschaft mbH zu Ende. Die Gesellschaft ist über wichtige Verfahrensstadien zu informieren und hat ihrerseits den Bund mit allen Informationen zu unterstützen, die zur Fortführung des Verfahrens nötig sind. Vor dem rechtswirksamen Abschluss von Vergleichen hat der Bund die Zustimmung der Gesellschaft insoweit einzuholen, als der beabsichtigte Vergleich finanzielle Auswirkungen auf sie hat. Ersiegte Beträge (Hauptforderung und Zinsen, nicht jedoch Verfahrenskosten) fließen an die Gesellschaft;
-Zahlungsverpflichtungen des Bundes auf Grund eines Urteiles, Vergleiches oder Bescheides sind von der Gesellschaft zu tragen.
+§ 40. Sind hinsichtlich einzelner Objekte gemäß Anlage A zum Zeitpunkt der Einräumung des Eigentumsrechtes (§ 13) noch gerichtliche oder verwaltungsbehördliche Verfahren anhängig, so gilt Folgendes: Soweit das jeweils anwendbare Verfahrensrecht einen Parteiwechsel ohne Zustimmung der übrigen Verfahrensbeteiligten zulässt, tritt die Gesellschaft anstelle des Bundes in das jeweilige Verfahren ein. Soweit die Verfahrensgesetze keinen Parteiwechsel zulassen (zB § 234 ZPO), führt der Bund die Verfahren im eigenen Namen, jedoch auf Rechnung der Bundesimmobiliengesellschaft mbH zu Ende. Der Bundesminister für Wirtschaft und Arbeit hat erforderlichenfalls für Gerichts- oder Verwaltungsverfahren Amtsbestätigungen über den erfolgten Rechtsübergang auszustellen. Die Gesellschaft ist über wichtige Verfahrensstadien zu informieren und hat ihrerseits den Bund mit allen Informationen zu unterstützen, die zur Fortführung des Verfahrens nötig sind. Vor dem rechtswirksamen Abschluss von Vergleichen hat der Bund die Zustimmung der Gesellschaft insoweit einzuholen, als der beabsichtigte Vergleich finanzielle Auswirkungen auf sie hat. Ersiegte Beträge (Hauptforderung und Zinsen, nicht jedoch Verfahrenskosten) fließen an die Gesellschaft; Zahlungsverpflichtungen des Bundes auf Grund eines Urteiles, Vergleiches oder Bescheides sind von der Gesellschaft zu tragen.
 
 ## § 41
 <!-- {"label":"§ 41","id":"NOR40014536","since":"2000-12-30"} -->
@@ -360,13 +359,14 @@ Zahlungsverpflichtungen des Bundes auf Grund eines Urteiles, Vergleiches oder Be
 § 45. Die Verfügungen über Bundesvermögen nach diesem Bundesgesetz, darunter insbesondere auch der Abschluss der Mietverträge gemäß §§ 19 und 20, nicht jedoch künftige Mietvertragsabschlüsse und Veräußerungsmaßnahmen der Bundesimmobiliengesellschaft mbH, sind von sämtlichen Bundesabgaben, insbesondere von sämtlichen Kapitalverkehrsteuern, der Grunderwerbsteuer, den Stempel- und Rechtsgebühren sowie den Gerichtsgebühren, befreit.
 
 ## § 46
-<!-- {"label":"§ 46","id":"NOR40014541","since":"2000-12-30"} -->
+<!-- {"label":"§ 46","id":"NOR40044024","since":"2003-08-21","amended_by":"BGBl. I Nr. 71/2003"} -->
 
 **Außerkrafttreten von Rechtsvorschriften**
-§ 46. Folgende Rechtsvorschriften treten mit 1. Jänner 2001 außer Kraft:
+§ 46. (1) Folgende Rechtsvorschriften treten mit 1. Jänner 2001 außer Kraft:
 - 1. das Bundesgesetz über die Errichtung einer Bundesimmobiliengesellschaft mbH (BIG-Gesetz), BGBl. Nr. 419/1992, mit folgenden Ausnahmen:
 § 3 Abs. 1 ist auf die Objekte der Anlage A.2 bis zum Zeitpunkt des jeweiligen Rechtsüberganges gemäß § 13 anzuwenden, § 3 Abs. 4 ist auf die nach dem BIG-Gesetz übertragenen, zum Zeitpunkt des Inkrafttretens dieses Bundesgesetzes noch nicht verwerteten Bundesmietwohngebäude und Wohnungen weiter anzuwenden, § 3a in der Fassung BGBl. I Nr. 113/1997 bleibt in Kraft;
 - 2. § 62 Abs. 4 des Arbeitsmarktservicegesetzes, BGBl. Nr. 313/1994.
+(2) Mit 1. Jänner 2005 treten die vom seinerzeitigen Bundesministerium für Handel und Verkehr erlassenen „Grundzüge der Bundesgebäudeverwaltung“, Zl. 121.185/R-1932, und die „Dienstvorschrift für Gebäudeverwalter“, Zl. 121.185/R-1932, soweit diese noch im Range eines Bundesgesetzes in Geltung stehen, außer Kraft.
 
 ## § 47
 <!-- {"label":"§ 47","id":"NOR40014542","since":"2000-12-30"} -->
@@ -385,6 +385,12 @@ Zahlungsverpflichtungen des Bundes auf Grund eines Urteiles, Vergleiches oder Be
 - 10. des § 13 Abs. 4 der Bundesminister für Finanzen im Einvernehmen mit dem Bundesminister für Verkehr, Innovation und Technologie;
 - 11. aller übrigen Bestimmungen der Bundesminister für Wirtschaft und Arbeit
 betraut.
+
+## § 48
+<!-- {"label":"§ 48","id":"NOR40044025","since":"2003-08-21","amended_by":"BGBl. I Nr. 71/2003"} -->
+
+**In-Kraft-Treten**
+§ 48. Die §§ 4 Abs. 4, 16, 17, 19 Abs. 1 und 22 samt Anlagen in der Fassung des Bundesgesetzes BGBl. I Nr. 71/2003 treten mit Ablauf des 31. Dezember 2002 in Kraft.
 
 ## Anl. 1/1
 <!-- {"label":"Anl. 1/1","id":"NOR40044026","since":"2003-01-01","amended_by":"BGBl. I Nr. 71/2003"} -->
