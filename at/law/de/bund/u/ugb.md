@@ -5557,7 +5557,7 @@ bei der Versicherung der Fracht die Chartepartien und Konnossomente;
 (2) Die Verjährung beginnt mit dem Ablaufe des Jahres, in welchem die versicherte Reise beendigt ist, und bei der Versicherung auf Zeit mit dem Ablaufe des Tages, an welchem die Versicherungszeit endet. Sie beginnt, wenn das Schiff verschollen ist, mit dem Ablaufe des Tages, an welchem die Verschollenheitsfrist endet.
 
 ## § 906
-<!-- {"label":"§ 906","id":"NOR40021027","since":"2001-08-08","amended_by":"BGBl. I Nr. 97/2001"} -->
+<!-- {"label":"§ 906","id":"NOR40032811","since":"2002-07-17","amended_by":"BGBl. I Nr. 108/2002"} -->
 
 **Inkrafttreten**
 § 906. (1) § 17 Abs. 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 158/1998 tritt mit 1. Jänner 1999 in Kraft.
@@ -5565,7 +5565,7 @@ bei der Versicherung der Fracht die Chartepartien und Konnossomente;
 (3) Die §§ 10, 15 Abs. 2, 32 Abs. 1, 162 und 283 Abs. 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 142/2000 treten mit 1. Jänner 2002 in Kraft.
 (4) § 223 Abs. 2 sowie § 277 Abs. 3, 4, 7 und 8 in der Fassung des Bundesgesetzes BGBl. I Nr. 41/2001 treten mit 1. Mai 2001 in Kraft. Werden Einreichungen gemäß §§ 277 bis 281 für Geschäftsjahre, die spätestens am 31. Dezember 2002 enden, im Weg des elektronischen Rechtsverkehrs vorgenommen, so verlängert sich die Frist des § 277 Abs. 1 auf zwölf Monate.
 (5) § 239 Abs. 1 Z 5 in der Fassung des Bundesgesetzes BGBl. I Nr. 42/2001 tritt am 1. Mai 2001 in Kraft und ist auf danach endende Geschäftsjahre anzuwenden.
-(6) § 271 Abs. 2 Z 9 und Abs. 4 Z 2 sowie § 275 Abs. 1 und 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 97/2001 treten am 1. Jänner 2002 in Kraft. § 271 Abs. 2 Z 9 und Abs. 4 Z 2 ist auf Prüfungen von Geschäftsjahren anzuwenden, die nach dem 31. Dezember 2003 beginnen und § 275 Abs. 1 und Abs. 2 auf Prüfungen von Geschäftsjahren, die nach dem 31. Dezember 2001 beginnen.
+(6) § 271 Abs. 2 Z 9 und Abs. 4 Z 2 sowie § 275 Abs. 1 und 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 97/2001 treten am 1. Jänner 2002 in Kraft. § 271 Abs. 2 Z 9 und Abs. 4 Z 2 ist auf Prüfungen von Geschäftsjahren anzuwenden, die nach dem 31. Dezember 2003 beginnen und § 275 Abs. 1 und Abs. 2 auf Prüfungen von Geschäftsjahren, die nach dem 31. Dezember 2001 beginnen. Bis zur Prüfung von Geschäftsjahren, die nach dem 31. Dezember 2003 beginnen, ist § 275 Abs. 2 mit der Maßgabe anzuwenden, dass im vierten Satz der Betrag von zwei Millionen Euro durch den Betrag von einer Million Euro zu ersetzen ist. Sofern in den Bestimmungen über andere Prüfungen auf § 275 verwiesen wird, ist § 275 Abs. 1 und 2 in der Fassung des BGBl. I Nr. 97/2001 anzuwenden, wenn der Prüfungsbericht nach dem 31. Dezember 2002 erstattet wird; für Berichte, die bis zum 31. Dezember 2004 erstattet werden, gilt dies mit der Maßgabe, dass im vierten Satz des Abs. 2 der Betrag von zwei Millionen Euro durch den Betrag von einer Million Euro zu ersetzen ist.
 
 ## Art. 6 § 1
 <!-- {"label":"Art. 6 § 1","id":"NOR12160376","since":"1999-03-27"} -->
