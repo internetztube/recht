@@ -230,7 +230,7 @@ ein Pensionsgeschäft des Wertpapier-Handelsbuches aus Sicht des die Wertpapiere
 - 59. Abfertigungsbeiträge: die Beiträge gemäß §§ 6 und 7 des Betrieblichen Mitarbeitervorsorgegesetzes - BMVG, BGBl. I Nr. 100/2002, die der Mitarbeitervorsorgekasse (MV-Kasse) tatsächlich zugeflossen sind, einschließlich allfälliger Verzugszinsen.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR40043669","since":"2004-02-13","amended_by":"BGBl. I Nr. 80/2003"} -->
+<!-- {"label":"§ 3","id":"NOR40053541","since":"2004-09-01","amended_by":"BGBl. I Nr. 70/2004"} -->
 
 **Ausnahmen**
 § 3. (1) Die Bestimmungen dieses Bundesgesetzes finden keine Anwendung auf
@@ -241,7 +241,7 @@ ein Pensionsgeschäft des Wertpapier-Handelsbuches aus Sicht des die Wertpapiere
 - 5. Börsesensale, soweit sie die ihnen gemäß § 35 BörseG erlaubten Geschäfte betreiben;
 - 6. Unternehmen, die Förderungsgesellschaften sind, keine Gelder vom Publikum aufnehmen und zu mindestens 51 vH im Eigentum von öffentlich-rechtlichen Körperschaften stehen, hinsichtlich des Kapitalfinanzierungsgeschäftes;
 - 7. die Oesterreichische Kontrollbank Aktiengesellschaft in bezug auf Rechtsgeschäfte im Rahmen der Ausfuhrförderung gemäß dem Ausfuhrförderungsgesetz 1981 und dem Ausfuhrfinanzierungsförderungsgesetz 1981 hinsichtlich der §§ 22 und 25 bis 27;
-- 8. der Fonds zur Förderung der wissenschaftlichen Forschung gemäß § 2 Abs. 1 Forschungsförderungsgesetz 1982 - FFG, BGBl. Nr. 434/1982, und der Forschungsförderungsfonds für die gewerbliche Wirtschaft gemäß § 2 Abs. 2 FFG hinsichtlich der von diesen Fonds vergebenen Förderdarlehen;
+- 8. den Fonds zur Förderung der wissenschaftlichen Forschung gemäß § 2 Forschungs- und Technologieförderungsgesetz – FTFG, BGBl. Nr. 434/1982, sowie die Österreichische Forschungsförderungsgesellschaft mbH hinsichtlich der vom Fonds bzw. der Gesellschaft vergebenen Förderdarlehen;
 - 9. den Betrieb des Wechselstubengeschäfts (§ 1 Abs. 1 Z 22) und des Finanztransfergeschäfts (§ 1 Abs. 1 Z 23) hinsichtlich § 5 Abs. 1 Z 5, 12 und 13, §§ 22 bis 23, § 24, soweit es sich um ein übergeordnetes Kreditinstitut handeln würde, §§ 25 bis 29, § 30, soweit es sich um ein übergeordnetes Kreditinstitut handeln würde, §§ 31 bis 34, §§ 36 und 37, §§ 42 bis 65, soweit nicht die Mitwirkung an der Erstellung des Konzernabschlusses des übergeordneten Kreditinstitutes erforderlich ist, §§ 66 bis 68, § 73 Abs. 1 Z 1, §§ 74 bis 76, § 78 Abs. 1 bis 7 und des XIX. Abschnitts.
 (2) Die Bestimmungen des § 25 Abs. 2 bis 14 finden keine Anwendung auf
 - 1. Kreditinstitute, die keine Konzession für das Spareinlagengeschäft (§ 1 Abs. 1 Z 1) haben und auf Grund ihrer Satzung ausschließlich oder überwiegend Geldmarkt-, Konsortial-, Treuhand- oder Auftragsgeschäfte, insbesondere für den Bund oder andere Gebietskörperschaften und die Finanzierung von Ausfuhrgeschäften betreiben;
