@@ -3667,7 +3667,7 @@ gebührt zu der im Jänner 1997 bzw. Juli 1997 auszuzahlenden Pension eine zusä
 (15) Bei der Ermittlung des Nettoeinkommens (§ 149 Abs. 3) haben die Beträge gemäß Abs. 13 und die Vorschußzahlungen gemäß Abs. 2 und 3 außer Betracht zu bleiben.
 (Anm.: Abs. 16 wurde nicht vergeben)
 (17) § 156 ist für die zusätzliche Ausgleichszulage nicht anzuwenden. Der Aufwand ist vom Bund zu tragen.
-(18) Für Personen, die am 1. September 1996 das 60. Lebensjahr (bei Männern) bzw. das 55. Lebensjahr (bei Frauen) bereits vollendet haben, sind die Bestimmungen über die Pensionsberechnung nach der am 31. August 1996 geltenden Rechtslage weiterhin anzuwenden.
+(18) Für Personen, die am 1. September 1996 das 60. Lebensjahr (bei Männern) bzw. das 55. Lebensjahr (bei Frauen) bereits vollendet haben, sind die Bestimmungen über die Pensionsberechnung nach der am 31. August 1996 geltenden Rechtslage weiterhin anzuwenden, sofern dies für den Versicherten (die Versicherte) günstiger ist.
 (19) Bei Versicherungsfällen mit einem Stichtag vom 1. September 1996 bis zum 1. Dezember 1996 ist § 259 Abs. 6 in der Fassung des Bundesgesetzes BGBl. Nr. 336/1993 mit der Maßgabe anzuwenden, daß an die Stelle der für die Bemessung der Pension maßgeblichen Bestimmungen, die ab 1. Juli 1993 gegolten haben, jene Bestimmungen treten, die am 1. September 1996 gemäß dem Bundesgesetz BGBl. Nr. 201/1996 in Kraft treten; § 259 Abs. 7 in der Fassung des Bundesgesetzes BGBl. Nr. 336/1993 ist mit der Maßgabe anzuwenden, daß anstelle der Pension, die auf Grund der ab 1. Juli 1993 geltenden Rechtslage gebühren würde, jene Pension tritt, die ab 1. September 1996 gebühren würde.
 (20) Für weibliche Versicherte, die am 1. September 1996 das 55. Lebensjahr bereits vollendet haben, ist § 131c in Verbindung mit § 120 in der am 31. August 1996 geltenden Fassung weiterhin anzuwenden.
 (21) Für Personen, denen vor dem 1. Jänner 1996 ein Arbeitslosengeld gemäß § 18 Abs. 2 lit. c des Arbeitslosenversicherungsgesetzes 1977 in der am 31. Juli 1993 geltenden Fassung zuerkannt wurde, ist § 131c Abs. 1 in der am 31. August 1996 geltenden Fassung weiterhin anzuwenden.
@@ -3812,7 +3812,8 @@ der gemäß § 139 ohne den besonderen Steigerungsbetrag (§ 141) ermittelten Pe
 <!-- {"label":"§ 274","id":"NOR40003696","since":"2000-01-12","amended_by":"BGBl. I Nr. 2/2000"} -->
 
 **Schlußbestimmungen zu Art. 8, Abschnitt II des Arbeits- und Sozialrechts-Änderungsgesetzes 1997, BGBl. I Nr. 139 (Abschnitt II der 22. Novelle)**
-§ 274. (1) Die §§ 4 Abs. 2 Z 6, 6 Abs. 1 Z 5, 35b, 36 Abs. 1, 87 und 102 Abs. 5 treten mit 1. Jänner 2000 in Kraft.
+§ 274. (1) Die §§ 4 Abs. 2 Z 6, 6 Abs. 1 Z 5, 35b, 36 Abs. 1 und 102 Abs. 5 treten mit 1. Jänner 2000 in Kraft.
+(1a) § 87 in der Fassung des Bundesgesetzes BGBl. I Nr. 139/1997 tritt mit 1. Jänner 2002 in Kraft.
 (2) Der § 4 Abs. 2 Z 1, 3 bis 5, 7 und 8 tritt mit Ablauf des 31. Dezember 1999 außer Kraft.
 (3) Bezieher einer Pension (Übergangspension) nach diesem Bundesgesetz, die am 31. Dezember 1999 gemäß § 4 Abs. 2 Z 1 oder 3 bis 5 von der Krankenversicherung nach diesem Bundesgesetz ausgenommen sind, bleiben ausgenommen, solange jener Sachverhalt unverändert bleibt, der für die Ausnahme von der Krankenversicherung am 31. Dezember 1999 maßgeblich war. Für die Dauer der Ausnahme ist § 102 Abs. 5 in der am 31. Dezember 1999 geltenden Fassung weiter anzuwenden.
 (4) Versicherte gemäß § 2 Abs. 1, die ab 1. Jänner 2000 durch die Aufhebung des § 4 Abs. 2 Z 1, 3 bis 5, 7 und 8 der Pflichtversicherung in der Krankenversicherung nach diesem Bundesgesetz unterliegen, haben in der Krankenversicherung im Jahre
@@ -3920,7 +3921,8 @@ der Beitragsgrundlage zu leisten.
 **Schlußbestimmungen zum Bundesgesetz BGBl. I Nr. 175/1999 (24. Novelle)**
 § 281. (1) Es treten in Kraft:
 - 1. mit 1. Juli 1999 der 5. Unterabschnitt des Abschnittes II des Ersten Teiles und § 229e in der Fassung des Bundesgesetzes BGBl. I Nr. 175/1999;
-- 2. mit 1. Jänner 2000 die §§ 26 Überschrift, Abs. 3 und 5, 85 Abs. 3, 86 Abs. 5 lit. d und e sowie 87 Abs. 1 und 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 175/1999.
+- 2. mit 1. Jänner 2000 die §§ 26 Überschrift, Abs. 3 und 5, 85 Abs. 3 sowie 86 Abs. 5 lit. d und e in der Fassung des Bundesgesetzes BGBl. I Nr. 175/1999;
+- 3. mit 1. Jänner 2002 § 87 Abs. 1 und 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 175/1999.
 (2) Für den Fall, daß
 - 1. die Mitglieder einer der im § 3 Abs. 3 Z 1 und Z 3 genannten Berufsgruppen,
 - 2. die Mitglieder einer der im § 2 des Bundesgesetzes über die Sozialversicherung freiberuflich selbständig Erwerbstätiger, BGBl. Nr. 624/1978, genannten Berufsgruppen und
