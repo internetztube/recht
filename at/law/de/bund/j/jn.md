@@ -278,11 +278,6 @@ Alle Klagen, für welche nicht ein besonderer Gerichtsstand bei einem anderen Ge
 **§. 69.**
 Österreichische Staatsangehörige, welche sich in ständiger amtlicher Stellung als Beamte oder Diener des österreichischen Staates oder der österreichisch-ungarischen Monarchie außerhalb des Geltungsgebietes dieses Gesetzes aufhalten, behalten den allgemeinen Gerichtsstand, den sie im Geltungsgebiete dieses Gesetzes hatten. Ist ein solcher nicht begründet oder doch nicht zu ermitteln, so ist für sie der allgemeine Gerichtsstand in Wien, und zwar im Sprengel desjenigen Bezirksgerichtes begründet, in welchem das k. und k. Ministerium des Äußeren seinen Sitz hat.
 
-## § 70
-<!-- {"label":"§ 70","id":"NOR12020849","since":"1976-01-01"} -->
-
-§ 70. (Anm.: Aufgehoben durch Art. III Z 2, BGBl. Nr. 412/1975)
-
 ## § 74
 <!-- {"label":"§ 74","id":"NOR12020853","since":"1898-01-01"} -->
 

@@ -268,31 +268,6 @@ in ihrer Handlungsfähigkeit Beeinträchtigten
 
 § 97. Ist ein Ehegatte über die Wohnung, die der Befriedigung des dringenden Wohnbedürfnisses des anderen Ehegatten dient, verfügungsberechtigt, so hat dieser einen Anspruch darauf, daß der verfügungsberechtigte Ehegatte alles unterlasse und vorkehre, damit der auf die Wohnung angewiesene Ehegatte diese nicht verliere. Dies gilt nicht, wenn das Handeln oder Unterlassen des verfügungsberechtigten Ehegatten durch die Umstände erzwungen wird.
 
-## § 107
-<!-- {"label":"§ 107","id":"NOR12017796","since":"1976-01-01"} -->
-
-§ 107. (Anm.: Aufgehoben durch Art. I Z 2, BGBl. Nr. 412/1975.)
-
-## § 110
-<!-- {"label":"§ 110","id":"NOR12017799","since":"1976-01-01"} -->
-
-§ 110. (Anm.: Aufgehoben durch Art. I Z 2, BGBl. Nr. 412/1975.)
-
-## § 117
-<!-- {"label":"§ 117","id":"NOR12017806","since":"1976-01-01"} -->
-
-§ 117. (Anm.: Aufgehoben durch Art. I Z 2, BGBl. Nr. 412/1975.)
-
-## § 118
-<!-- {"label":"§ 118","id":"NOR12017807","since":"1976-01-01"} -->
-
-§ 118. (Anm.: Aufgehoben durch Art. I Z 2, BGBl. Nr. 412/1975.)
-
-## § 121
-<!-- {"label":"§ 121","id":"NOR12017810","since":"1976-01-01"} -->
-
-§ 121. (Anm.: Aufgehoben durch Art. I Z 2, BGBl. Nr. 412/1975.)
-
 ## § 162
 <!-- {"label":"§ 162","id":"NOR12017860","since":"1812-01-01"} -->
 
@@ -5693,11 +5668,6 @@ Von den Ehe-Pacten.
 
 **6) Witwengehalt.**
 §1242. Das, was einer Gattinn auf den Fall des Witwenstandes zum Unterhalte bestimmt wird, heißt Witwengehalt. Dieser gebührt der Witwe gleich nach dem Tode des Mannes, und soll immer auf drey Monathe vorhinein entrichtet werden.
-
-## § 1243
-<!-- {"label":"§ 1243","id":"NOR12018985","since":"1976-01-01"} -->
-
-§1243. (Anm.: Aufgehoben durch Art.I Z4, BGBl. Nr.412/1975.)
 
 ## § 1244
 <!-- {"label":"§ 1244","id":"NOR12018986","since":"1812-01-01"} -->
