@@ -345,7 +345,7 @@ E. FEHLBETRÄGE UND HAFTUNG
 (4) Der Kostenbeamte kann von der Vorschreibung des Mehrbetrages nach Abs. 1 absehen, wenn dem Zahlungspflichtigen nicht zugemutet werden konnte, mit der Überreichung des Schriftsatzes bis zur Entscheidung über seinen in der Folge abgewiesenen Antrag auf Bewilligung der Verfahrenshilfe (§ 64 Abs. 1 Z 1 lit. a ZPO) zuzuwarten, und dieser Antrag bei Würdigung der Umstände des Einzelfalles - insbesondere im Hinblick auf den Inhalt des vorgelegten Vermögensbekenntnisses (§ 66 Abs. 1 ZPO) - nicht von vornherein als unberechtigt anzusehen war.
 
 ## Art. 1 § 32
-<!-- {"label":"Art. 1 § 32","id":"NOR12035602","since":"1991-01-01","amended_by":"BGBl. Nr. 20/1991"} -->
+<!-- {"label":"Art. 1 § 32","id":"NOR12035603","since":"1991-07-01","amended_by":"BGBl. Nr. 20/1991"} -->
 
 F. EINBRINGUNG
 § 32. Für die Einbringung der Gerichts- und Justizverwaltungsgebühren gelten die Bestimmungen des Gerichtlichen Einbringungsgesetzes 1962.
@@ -374,6 +374,9 @@ I I
 Anmerkungen
 - 1. Der Pauschalgebühr nach Tarifpost 1 unterliegen alle mittels Klage einzuleitenden gerichtlichen Verfahren in bürgerlichen Rechtssachen, Verfahren über Nichtigkeitsbeschwerden gegen Erkenntnisse der Börsenschiedsgerichte, Bestandverfahren und Verfahren über Beweissicherungsanträge. Die Pauschalgebühr ist ohne Rücksicht darauf zu entrichten, ob das Verfahren bis zum Ende durchgeführt wird.
 - 2. Die Pauschalgebühr nach Tarifpost 1 ist auch für prätorische Vergleiche (§ 433 ZPO) sowie für Verfahren zur Erlassung einstweiliger Verfügungen außerhalb eines Zivilprozesses zu entrichten; in diesen Fällen ermäßigt sich die Pauschalgebühr nach Tarifpost 1 auf die Hälfte.
+- 2a. Wird eine Klage im Weg des elektronischen Rechtsverkehrs eingebracht (§§ 89 a bis 89e GOG), so verringern sich die Pauschalgebühren nach Tarifpost 1 bei einem Streitwert
+  - a) bis 2 000 S von 180 S auf 150 S;
+  - b) bis 5 000 S von 350 S auf 300 S.
 - 3. Wird die Klage oder ein in den Anmerkungen 1 oder 2 zur Tarifpost 1 angeführter Antrag vor Zustellung an den Verfahrensgegner zurückgezogen, so ermäßigen sich die Pauschalgebühren auf ein Viertel. Das gleiche gilt auch, wenn die Klage oder der Antrag - ausgenommen den Fall einer Überweisung nach § 230a ZPO - von vornherein zurückgewiesen wird. Bereits entrichtete Mehrbeträge sind zurückzuzahlen.
 - 4. Neben der Pauschalgebühr nach Tarifpost 1 sind in Verfahren erster Instanz keine weiteren Gerichtsgebühren zu entrichten; dies gilt auch für Anträge auf Erlassung einstweiliger Verfügungen, die in einem zivilgerichtlichen Verfahren gestellt werden. In den Fällen, in denen eine Partei mehr als zwei Protokollabschriften begehrt, sind für die weiteren Protokollabschriften Gerichtsgebühren nach Tarifpost 15 zu entrichten.
 - 5. Die Pflicht zur Entrichtung der Pauschalgebühr nach Tarifpost 1 wird dadurch nicht berührt, daß eine im Verfahren erster Instanz ergangene Entscheidung aufgehoben oder abgeändert wird.
@@ -1004,8 +1007,8 @@ I Urkundensammlung des I I
 I Firmenbuchs sowie aus den I I
 I Firmenbuch- und I I
 I Schiffsregisterakten), I I
-I die einer Partei I I
-I ausgestellt werden, I I
+I die einer I I
+I Partei ausgestellt werden, I I
 I b) für Amtsbestätigungen I für jede I 20 S
 I (Zeugnisse), die einer Partei I angefangene I
 I ausgestellt werden. I Seite I
