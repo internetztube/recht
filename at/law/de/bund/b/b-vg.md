@@ -15,8 +15,9 @@ language_status: "official"
 ## Art. 1
 <!-- {"label":"Art. 1","id":"NOR12015119","since":"1995-01-01","amended_by":"BGBl. Nr. 1013/1994"} -->
 
-**Erstes Hauptstück.**
-**Allgemeine Bestimmungen.**
+**Erstes Hauptstück**
+**Allgemeine Bestimmungen. Europäische Union**
+**A. Allgemeine Bestimmungen**
 Artikel 1. Österreich ist eine demokratische Republik. Ihr Recht geht vom Volk aus.
 
 ## Art. 2
@@ -117,12 +118,13 @@ Stiftungs- und Fondswesen, soweit es sich um Stiftungen und Fonds handelt, die n
 - 15. militärische Angelegenheiten; Kriegsschadenangelegenheiten und Fürsorge für Kriegsteilnehmer und deren Hinterbliebene; Fürsorge für Kriegsgräber; aus Anlaß eines Krieges oder im Gefolge eines solchen zur Sicherung der einheitlichen Führung der Wirtschaft notwendig erscheinende Maßnahmen, insbesondere auch hinsichtlich der Versorgung der Bevölkerung mit Bedarfsgegenständen;
 - 16. Einrichtung der Bundesbehörden und sonstigen Bundesämter;
 Dienstrecht und Personalvertretungsrecht der Bundesbediensteten;
-- 17. Bevölkerungspolitik, soweit sie die Gewährung von Kinderbeihilfen und die Schaffung eines Lastenausgleiches im Interesse der Familie zum Gegenstand hat.
-(2) In Bundesgesetzen über das bäuerliche Anerbenrecht sowie in den nach Absatz 1 Z. 10 ergehenden Bundesgesetzen kann die Landesgesetzgebung ermächtigt werden, zu genau zu bezeichnenden einzelnen Bestimmungen Ausführungsbestimmungen zu erlassen. Für diese Landesgesetze sind die Bestimmungen des Artikels 15, Absatz 6, sinngemäß anzuwenden. Die Vollziehung der in solchen Fällen ergehenden Ausführungsgesetze steht dem Bund zu, doch bedürfen die Durchführungsverordnungen, soweit sie sich auf die Ausführungsbestimmungen des Landesgesetzes beziehen, des vorherigen Einvernehmens mit der betreffenden Landesregierung.
+- 17. Bevölkerungspolitik, soweit sie die Gewährung von Kinderbeihilfen und die Schaffung eines Lastenausgleiches im Interesse der Familie zum Gegenstand hat;
+- 18. Wahlen zum Europäischen Parlament.
+(2) In Bundesgesetzen über das bäuerliche Anerbenrecht sowie in den nach Absatz 1 Z 10 ergehenden Bundesgesetzen kann die Landesgesetzgebung ermächtigt werden, zu genau zu bezeichnenden einzelnen Bestimmungen Ausführungsbestimmungen zu erlassen. Für diese Landesgesetze sind die Bestimmungen des Artikels 15, Absatz 6, sinngemäß anzuwenden. Die Vollziehung der in solchen Fällen ergehenden Ausführungsgesetze steht dem Bund zu, doch bedürfen die Durchführungsverordnungen, soweit sie sich auf die Ausführungsbestimmungen des Landesgesetzes beziehen, des vorherigen Einvernehmens mit der betreffenden Landesregierung.
 (3) Bevor der Bund Staatsverträge, die Durchführungsmaßnahmen im Sinne des Artikels 16 erforderlich machen oder die den selbständigen Wirkungsbereich der Länder in anderer Weise berühren, abschließt, hat er den Ländern Gelegenheit zur Stellungnahme zu geben.
-(4) Der Bund hat die Länder unverzüglich über alle Vorhaben im Rahmen der europäischen Integration, die den selbständigen Wirkungsbereich der Länder berühren oder sonst für sie von Interesse sein könnten, zu unterrichten und ihnen binnen einer von ihm zu setzenden, angemessenen Frist Gelegenheit zur Stellungnahme zu geben. Solche Stellungnahmen sind an das Bundeskanzleramt zu richten. Gleiches gilt für die Gemeinden, soweit der eigene Wirkungsbereich oder sonstige wichtige Interessen der Gemeinden berührt werden. Die Vertretung der Gemeinden obliegt in diesen Angelegenheiten dem Österreichischen Städtebund und dem Österreichischen Gemeindebund (Artikel 115 Abs. 3).
-(5) Liegt dem Bund fristgerecht eine einheitliche Stellungnahme der Länder zu einem Vorhaben im Rahmen der europäischen Integration vor, das Angelegenheiten betrifft, in denen die Gesetzgebung Landessache ist, so ist der Bund bei zwischenstaatlichen Verhandlungen und Abstimmungen an diese Stellungnahme gebunden. Er darf davon nur aus zwingenden außen- und integrationspolitischen Gründen abweichen. Der Bund hat diese Gründe binnen acht Wochen nach Kundmachung des betreffenden Rechtsaktes im Rahmen der europäischen Integration mitzuteilen.
-(6) Die näheren Bestimmungen über das Verfahren gemäß den Abs. 4 und 5 sind in einer Vereinbarung zwischen dem Bund und den Ländern (Artikel 15a) festzulegen.
+(4) (Anm.: aufgehoben durch BGBl. Nr. 1013/1994)
+(5) (Anm.: aufgehoben durch BGBl. Nr. 1013/1994)
+(6) (Anm.: aufgehoben durch BGBl. Nr. 1013/1994)
 
 ## Art. 11
 <!-- {"label":"Art. 11","id":"NOR12014181","since":"1994-07-01","amended_by":"BGBl. Nr. 508/1993"} -->
@@ -246,9 +248,9 @@ Artikel 15a. (1) Bund und Länder können untereinander Vereinbarungen über Ang
 Artikel 16. (1) Die Länder können in Angelegenheiten, die in ihren selbständigen Wirkungsbereich fallen, Staatsverträge mit an Österreich angrenzenden Staaten oder deren Teilstaaten abschließen.
 (2) Der Landeshauptmann hat die Bundesregierung vor der Aufnahme von Verhandlungen über einen solchen Staatsvertrag zu unterrichten. Vor dessen Abschluß ist vom Landeshauptmann die Zustimmung der Bundesregierung einzuholen. Die Zustimmung gilt als erteilt, wenn die Bundesregierung nicht binnen acht Wochen von dem Tage, an dem das Ersuchen um Zustimmung beim Bundeskanzleramt eingelangt ist, dem Landeshauptmann mitgeteilt hat, daß die Zustimmung verweigert wird. Die Bevollmächtigung zur Aufnahme von Verhandlungen und der Abschluß des Staatsvertrages obliegen dem Bundespräsidenten auf Vorschlag der Landesregierung und mit Gegenzeichnung des Landeshauptmannes.
 (3) Auf Verlangen der Bundesregierung sind Staatsverträge nach Abs. 1 vom Land zu kündigen. Kommt ein Land dieser Verpflichtung nicht rechtzeitig nach, so geht die Zuständigkeit dazu auf den Bund über.
-(4) Die Länder sind verpflichtet, Maßnahmen zu treffen, die in ihrem selbständigen Wirkungsbereich zur Durchführung von Staatsverträgen erforderlich werden; kommt ein Land dieser Verpflichtung nicht rechtzeitig nach, so geht, unbeschadet des Abs. 6, die Zuständigkeit zu solchen Maßnahmen, insbesondere zur Erlassung der notwendigen Gesetze, auf den Bund über. Eine gemäß dieser Bestimmung vom Bund getroffene Maßnahme, insbesondere ein solcherart erlassenes Gesetz oder eine solcherart erlassene Verordnung, tritt außer Kraft, sobald das Land die erforderlichen Maßnahmen getroffen hat.
+(4) Die Länder sind verpflichtet, Maßnahmen zu treffen, die in ihrem selbständigen Wirkungsbereich zur Durchführung von Staatsverträgen erforderlich werden; kommt ein Land dieser Verpflichtung nicht rechtzeitig nach, so geht die Zuständigkeit zu solchen Maßnahmen, insbesondere zur Erlassung der notwendigen Gesetze, auf den Bund über. Eine gemäß dieser Bestimmung vom Bund getroffene Maßnahme, insbesondere ein solcherart erlassenes Gesetz oder eine solcherart erlassene Verordnung, tritt außer Kraft, sobald das Land die erforderlichen Maßnahmen getroffen hat.
 (5) Ebenso hat der Bund bei Durchführung völkerrechtlicher Verträge das Überwachungsrecht auch in solchen Angelegenheiten, die zum selbständigen Wirkungsbereich der Länder gehören. Hiebei stehen dem Bund die gleichen Rechte gegenüber den Ländern zu wie bei den Angelegenheiten der mittelbaren Bundesverwaltung (Art. 102).
-(6) Die Länder sind verpflichtet, Maßnahmen zu treffen, die in ihrem selbständigen Wirkungsbereich zur Durchführung von Rechtsakten im Rahmen der europäischen Integration erforderlich werden; kommt ein Land dieser Verpflichtung nicht rechtzeitig nach und wird dies von einem Gericht im Rahmen der europäischen Integration gegenüber Österreich festgestellt, so geht die Zuständigkeit zu solchen Maßnahmen, insbesondere zur Erlassung der notwendigen Gesetze, auf den Bund über. Eine gemäß dieser Bestimmung vom Bund getroffene Maßnahme, insbesondere ein solcherart erlassenes Gesetz oder eine solcherart erlassene Verordnung, tritt außer Kraft, sobald das Land die erforderlichen Maßnahmen getroffen hat.
+(6) (Anm.: aufgehoben durch BGBl. Nr. 1013/1994)
 
 ## Art. 17
 <!-- {"label":"Art. 17","id":"NOR12007823","since":"1975-01-01","amended_by":"BGBl. Nr. 444/1974"} -->
@@ -286,6 +288,11 @@ Artikel 21. (1) Den Ländern obliegt die Gesetzgebung und Vollziehung in den Ang
 (3) Die Diensthoheit gegenüber den Bediensteten des Bundes wird von den obersten Organen des Bundes, die Diensthoheit gegenüber den Bediensteten der Länder von den obersten Organen der Länder ausgeübt. Gegenüber den beim Rechnungshof Bediensteten wird die Diensthoheit des Bundes vom Präsidenten des Rechnungshofes ausgeübt.
 (4) Die Möglichkeit des Wechsels zwischen dem Dienst beim Bund, den Ländern, den Gemeinden und Gemeindeverbänden bleibt den öffentlichen Bediensteten jederzeit gewahrt. Der Dienstwechsel wird im Einvernehmen der zur Ausübung der Diensthoheit berufenen Stellen vollzogen. Durch Bundesgesetz können besondere Einrichtungen zur Erleichterung des Dienstwechsels geschaffen werden.
 (5) Amtstitel für die Organe des Bundes, der Länder, der Gemeinden und Gemeindeverbände können durch Bundesgesetz einheitlich festgesetzt werden. Sie sind gesetzlich geschützt.
+(6) Durch Gesetz kann vorgesehen werden, daß
+- 1. Beamte zur Ausübung bestimmter Leitungsfunktionen oder in den Fällen, in denen dies auf Grund der Natur des Dienstes erforderlich ist, befristet ernannt werden;
+- 2. nach Ablauf der Befristung oder bei Änderung der Organisation der Behörden oder der dienstrechtlichen Gliederungen durch Gesetz keine Ernennung erforderlich ist;
+- 3. es, soweit die Zuständigkeit zur Ernennung gemäß Art. 66 Abs. 1 übertragen ist, in den Fällen einer Versetzung oder einer Änderung der Verwendung keiner Ernennung bedarf.
+(7) In den Fällen des Abs. 6 besteht kein Anspruch auf eine gleichwertige Verwendung.
 
 ## Art. 22
 <!-- {"label":"Art. 22","id":"NOR12002696","since":"1945-12-19","amended_by":"StGBl. Nr. 4/1945"} -->
@@ -300,6 +307,49 @@ Artikel 23. (1) Der Bund, die Länder, die Bezirke, die Gemeinden und die sonsti
 (3) Personen, die als Organe eines im Absatz 1 bezeichneten Rechtsträgers handeln, haften für den Schaden, den sie in Vollziehung der Gesetze dem Rechtsträger durch ein rechtswidriges Verhalten unmittelbar zugefügt haben.
 (4) Die näheren Bestimmungen zu den Absätzen 1 bis 3 werden durch Bundesgesetz getroffen.
 (5) Ein Bundesgesetz kann auch bestimmen, inwieweit auf dem Gebiete des Post- und Fernmeldewesens von den in den Absätzen 1 bis 3 festgelegten Grundsätzen abweichende Sonderbestimmungen gelten.
+
+## Art. 23a
+<!-- {"label":"Art. 23a","id":"NOR12015123","since":"1995-01-01","amended_by":"BGBl. Nr. 1013/1994"} -->
+
+B. Europäische Union
+Artikel 23a. (1) Die von der Republik Österreich zu entsendenden Abgeordneten zum Europäischen Parlament werden auf Grund des gleichen, unmittelbaren, geheimen und persönlichen Wahlrechtes der Männer und Frauen, die vor dem 1. Jänner des Jahres der Wahl das 18. Lebensjahr vollendet haben und am Stichtag der Wahl entweder die österreichische Staatsbürgerschaft besitzen und nicht nach Maßgabe des Rechts der Europäischen Union vom Wahlrecht ausgeschlossen sind oder die Staatsangehörigkeit eines anderen Mitgliedstaates der Europäischen Union besitzen und nach Maßgabe des Rechts der Europäischen Union wahlberechtigt sind, nach den Grundsätzen der Verhältniswahl gewählt. Durch Bundesgesetz werden die näheren Bestimmungen über das Wahlverfahren getroffen.
+(2) Das Bundesgebiet bildet für die Wahlen zum Europäischen Parlament einen einheitlichen Wahlkörper.
+(3) Wählbar sind alle Männer und Frauen, die vor dem 1. Jänner des Jahres der Wahl das 19. Lebensjahr vollendet haben und am Stichtag der Wahl entweder die österreichische Staatsbürgerschaft besitzen und nicht nach Maßgabe des Rechts der Europäischen Union vom Wahlrecht ausgeschlossen sind oder die Staatsangehörigkeit eines anderen Mitgliedstaates der Europäischen Union besitzen und nach Maßgabe des Rechts der Europäischen Union wahlberechtigt sind.
+(4) Die Ausschließung vom Wahlrecht und von der Wählbarkeit kann nur die Folge einer gerichtlichen Verurteilung sein.
+(5) Die Durchführung und Leitung der Wahlen zum Europäischen Parlament obliegt den für die Wahlen zum Nationalrat bestellten Wahlbehörden. Die Stimmabgabe im Ausland muß nicht vor einer Wahlbehörde erfolgen. Die näheren Bestimmungen über die Stimmabgabe im Ausland können vom Nationalrat nur in Anwesenheit von mindestens der Hälfte der Mitglieder und mit einer Mehrheit von zwei Dritteln der abgegebenen Stimmen beschlossen werden.
+(6) Die Wählerverzeichnisse werden von den Gemeinden im übertragenen Wirkungsbereich angelegt.
+
+## Art. 23b
+<!-- {"label":"Art. 23b","id":"NOR12015124","since":"1995-01-01","amended_by":"BGBl. Nr. 1013/1994"} -->
+
+Artikel 23b. (1) Öffentlich Bediensteten ist, wenn sie sich um ein Mandat im Europäischen Parlament bewerben, die für die Bewerbung um das Mandat erforderliche freie Zeit zu gewähren. Öffentlich Bedienstete, die zu Mitgliedern des Europäischen Parlaments gewählt wurden, sind für die Dauer der Mandatsausübung unter Entfall der Dienstbezüge außer Dienst zu stellen. Das Nähere wird durch Gesetz geregelt.
+(2) Hochschullehrer können eine Tätigkeit in Forschung und Lehre und die Prüfungstätigkeit auch während der Zugehörigkeit zum Europäischen Parlament fortsetzen. Die Dienstbezüge für diese Tätigkeit sind entsprechend den tatsächlich erbrachten Leistungen zu bemessen, dürfen aber 25% der Bezüge eines Hochschullehrers nicht übersteigen.
+(3) Insoweit dieses Bundesverfassungsgesetz die Unvereinbarkeit von Funktionen mit der Zugehörigkeit oder mit der ehemaligen Zugehörigkeit zum Nationalrat vorsieht, sind diese Funktionen auch mit der Zugehörigkeit oder mit der ehemaligen Zugehörigkeit zum Europäischen Parlament unvereinbar.
+
+## Art. 23c
+<!-- {"label":"Art. 23c","id":"NOR12015125","since":"1995-01-01","amended_by":"BGBl. Nr. 1013/1994"} -->
+
+Artikel 23c. (1) Die österreichische Mitwirkung an der Ernennung von Mitgliedern der Kommission, des Gerichtshofes, des Gerichtes erster Instanz, des Rechnungshofes, des Verwaltungsrates der Europäischen Investitionsbank, des Wirtschafts- und Sozialausschusses sowie des Ausschusses der Regionen im Rahmen der Europäischen Union obliegt der Bundesregierung.
+(2) Für die Mitglieder der Kommission, des Gerichtshofes, des Gerichtes erster Instanz, des Rechnungshofes und des Verwaltungsrates der Europäischen Investitionsbank hat die Bundesregierung dabei das Einvernehmen mit dem Hauptausschuß des Nationalrates herzustellen. Die Bundesregierung hat den Hauptausschuß des Nationalrates und den Bundespräsidenten gleichzeitig von der von ihr beabsichtigten Entscheidung zu unterrichten.
+(3) Für die Mitglieder des Wirtschafts- und Sozialausschusses sind von der Bundesregierung Vorschläge der gesetzlichen und sonstigen beruflichen Vertretungen der verschiedenen Gruppen des wirtschaftlichen und sozialen Lebens einzuholen.
+(4) Die österreichische Mitwirkung an der Ernennung von Mitgliedern des Ausschusses der Regionen und deren Stellvertretern hat auf Grund von Vorschlägen der Länder sowie des Österreichischen Städtebundes und des Österreichischen Gemeindebundes zu erfolgen. Hiebei haben die Länder je einen, der Österreichische Städtebund und der Österreichische Gemeindebund gemeinsam drei Vertreter vorzuschlagen.
+(5) Von den gemäß Abs. 3 und 4 namhaft gemachten Mitgliedern hat die Bundesregierung den Nationalrat zu unterrichten. Von den gemäß Abs. 2, 3 und 4 namhaft gemachten Mitgliedern hat die Bundesregierung den Bundesrat zu unterrichten.
+
+## Art. 23e
+<!-- {"label":"Art. 23e","id":"NOR12015127","since":"1995-01-01","amended_by":"BGBl. Nr. 1013/1994"} -->
+
+Artikel 23e. (1) Das zuständige Mitglied der Bundesregierung hat den Nationalrat und den Bundesrat unverzüglich über alle Vorhaben im Rahmen der Europäischen Union zu unterrichten und ihnen Gelegenheit zur Stellungnahme zu geben.
+(2) Liegt dem zuständigen Mitglied der Bundesregierung eine Stellungnahme des Nationalrates zu einem Vorhaben im Rahmen der Europäischen Union vor, das durch Bundesgesetz umzusetzen ist oder das auf die Erlassung eines unmittelbar anwendbaren Rechtsaktes gerichtet ist, der Angelegenheiten betrifft, die bundesgesetzlich zu regeln wären, so ist es bei Verhandlungen und Abstimmungen in der Europäischen Union an diese Stellungnahme gebunden. Es darf davon nur aus zwingenden außen- und integrationspolitischen Gründen abweichen.
+(3) Wenn das zuständige Mitglied der Bundesregierung von einer Stellungnahme des Nationalrates gemäß Abs. 2 abweichen will, so hat es den Nationalrat neuerlich zu befassen. Soweit der in Vorbereitung befindliche Rechtsakt der Europäischen Union eine Änderung des geltenden Bundesverfassungsrechts bedeuten würde, ist eine Abweichung jedenfalls nur zulässig, wenn ihr der Nationalrat innerhalb angemessener Frist nicht widerspricht.
+(4) Wenn der Nationalrat eine Stellungnahme gemäß Abs. 2 abgegeben hat, so hat das zuständige Mitglied der Bundesregierung dem Nationalrat nach der Abstimmung in der Europäischen Union Bericht zu erstatten. Insbesondere hat das zuständige Mitglied der Bundesregierung, wenn es von einer Stellungnahme des Nationalrates abgewichen ist, die Gründe hiefür dem Nationalrat unverzüglich mitzuteilen.
+(5) Die Wahrnehmung der Zuständigkeiten des Nationalrates gemäß den Abs. 1 bis 4 obliegt grundsätzlich dessen Hauptausschuß. Die näheren Bestimmungen hiezu werden durch das Bundesgesetz über die Geschäftsordnung des Nationalrates getroffen. Dabei kann inbesondere (Anm.: richtig: insbesondere) geregelt werden, inwieweit für die Behandlung von Vorhaben im Rahmen der Europäischen Union anstelle des Hauptausschusses ein eigener ständiger Unterausschuß des Hauptausschusses zuständig ist und die Wahrnehmung der Zuständigkeiten gemäß den Abs. 1 bis 4 dem Nationalrat selbst vorbehalten ist. Für den ständigen Unterausschuß gilt Art. 55 Abs. 2.
+(6) Liegt dem zuständigen Mitglied der Bundesregierung eine Stellungnahme des Bundesrates zu einem Vorhaben im Rahmen der Europäischen Union vor, das zwingend durch ein Bundesverfassungsgesetz umzusetzen ist, das nach Art. 44 Abs. 2 der Zustimmung des Bundesrates bedürfte, so ist es bei Verhandlungen und Abstimmungen in der Europäischen Union an diese Stellungnahme gebunden. Es darf davon nur aus zwingenden außen- und integrationspolitischen Gründen abweichen. Die Wahrnehmung der Zuständigkeiten des Bundesrates gemäß Abs. 1 und diesem Absatz wird durch die Geschäftsordnung des Bundesrates näher geregelt.
+
+## Art. 23f
+<!-- {"label":"Art. 23f","id":"NOR12015128","since":"1995-01-01","amended_by":"BGBl. Nr. 1013/1994"} -->
+
+Artikel 23f. (1) Österreich wirkt an der Gemeinsamen Außen- und Sicherheitspolitik der Europäischen Union auf Grund des Titels V des Vertrages über die Europäische Union mit. Dies schließt die Mitwirkung an Maßnahmen ein, mit denen die Wirtschaftsbeziehungen zu einem oder mehreren dritten Ländern ausgesetzt, eingeschränkt oder vollständig eingestellt werden.
+(2) Für Beschlüsse im Rahmen der Gemeinsamen Außen- und Sicherheitspolitik der Europäischen Union auf Grund des Titels V sowie für Beschlüsse im Rahmen der Zusammenarbeit in den Bereichen Justiz und Inneres auf Grund des Titels VI des Vertrages über die Europäische Union gilt Art. 23e Abs. 2 bis 5.
 
 ## Art. 24
 <!-- {"label":"Art. 24","id":"NOR12002698","since":"1945-12-19","amended_by":"StGBl. Nr. 232/1945"} -->
@@ -354,7 +404,7 @@ Artikel 29. (1) Der Bundespräsident kann den Nationalrat auflösen, er darf die
 
 Artikel 30. (1) Der Nationalrat wählt aus seiner Mitte den Präsidenten, den zweiten und dritten Präsidenten.
 (2) Die Geschäfte des Nationalrates werden auf Grund eines besonderen Bundesgesetzes geführt. Das Bundesgesetz, betreffend die Geschäftsordnung des Nationalrates, kann nur bei Anwesenheit von mindestens der Hälfte der Mitglieder und mit einer Mehrheit von zwei Dritteln der abgegebenen Stimmen beschlossen werden.
-(3) Zur Besorgung der parlamentarischen Hilfsdienste und der Verwaltungsangelegenheiten im Bereich der Organe der Gesetzgebung des Bundes ist die Parlamentsdirektion berufen, die dem Präsidenten des Nationalrates untersteht. Für den Bereich des Bundesrates ist die innere Organisation der Parlamentsdirektion im Einvernehmen mit dem Vorsitzenden des Bundesrates zu regeln, dem bei Besorgung der auf Grund dieses Gesetzes dem Bundesrat übertragenen Aufgaben auch das Weisungsrecht zukommmt.
+(3) Zur Besorgung der parlamentarischen Hilfsdienste und der Verwaltungsangelegenheiten im Bereich der Organe der Gesetzgebung des Bundes sowie zur Besorgung gleichartiger Hilfsdienste und Verwaltungsangelegenheiten, die die von der Republik Österreich entsendeten Abgeordneten zum Europäischen Parlament betreffen, ist die Parlamentsdirektion berufen, die dem Präsidenten des Nationalrates untersteht. Für den Bereich des Bundesrates ist die innere Organisation der Parlamentsdirektion im Einvernehmen mit dem Vorsitzenden des Bundesrates zu regeln, dem bei Besorgung der auf Grund dieses Gesetzes dem Bundesrat übertragenen Aufgaben auch das Weisungsrecht zukommt.
 (4) Dem Präsidenten des Nationalrates stehen insbesondere auch die Ernennung der Bediensteten der Parlamentsdirektion und alle übrigen Befugnisse in Personalangelegenheiten dieser Bediensteten zu.
 (5) Der Präsident des Nationalrates kann den parlamentarischen Klubs zur Erfüllung parlamentarischer Aufgaben Bedienstete der Parlamentsdirektion zur Dienstleistung zuweisen.
 (6) Bei der Vollziehung der nach diesem Artikel dem Präsidenten des Nationalrates zustehenden Verwaltungsangelegenheiten ist dieser oberstes Verwaltungsorgan und übt diese Befugnisse allein aus. Die Erlassung von Verordnungen steht dem Präsidenten des Nationalrates insoweit zu, als diese ausschließlich in diesem Artikel geregelte Verwaltungsangelegenheiten betreffen.
@@ -608,9 +658,9 @@ Artikel 55. (1) Der Nationalrat wählt aus seiner Mitte nach dem Grundsatz der V
 F. Stellung der Mitglieder des Nationalrates
 und des Bundesrates.
 Artikel 56. (1) Die Mitglieder des Nationalrates und die Mitglieder des Bundesrates sind bei der Ausübung dieses Berufes an keinen Auftrag gebunden.
-(2) Hat ein Mitglied des Nationalrates aus Anlaß seiner Ernennung zum Mitglied der Bundesregierung oder zum Staatssekretär auf sein Mandat verzichtet, so ist ihm nach dem Ausscheiden aus diesem Amt, in den Fällen des Art. 71 nach der Enthebung von der Betrauung mit der Fortführung der Verwaltung, von der zuständigen Wahlbehörde das Mandat erneut zuzuweisen, wenn es nicht gegenüber der Wahlbehörde binnen acht Tagen auf die Wiederausübung des Mandates verzichtet hat.
+(2) Hat ein Mitglied der Bundesregierung oder ein Staatssekretär auf sein Mandat als Mitglied des Nationalrates verzichtet, so ist ihm nach dem Ausscheiden aus diesem Amt, in den Fällen des Art. 71 nach der Enthebung von der Betrauung mit der Fortführung der Verwaltung, von der zuständigen Wahlbehörde das Mandat erneut zuzuweisen, wenn der Betreffende nicht gegenüber der Wahlbehörde binnen acht Tagen auf die Wiederausübung des Mandates verzichtet hat.
 (3) Durch diese erneute Zuweisung endet das Mandat jenes Mitgliedes des Nationalrates, welches das Mandat des vorübergehend ausgeschiedenen Mitgliedes innegehabt hat, sofern nicht ein anderes Mitglied des Nationalrates, das später in den Nationalrat eingetreten ist, bei seiner Berufung auf sein Mandat desselben Wahlkreises gegenüber der Wahlbehörde die Erklärung abgegeben hat, das Mandat vertretungsweise für das vorübergehend ausgeschiedene Mitglied des Nationalrates ausüben zu wollen.
-(4) Abs. 2 und 3 gelten auch, wenn ein Bewerber die auf ihn gefallene Wahl zum Mitglied des Nationalrates aus Anlaß seiner Ernennung zum Mitglied der Bundesregierung oder zum Staatssekretär nicht angenommen hat.
+(4) Abs. 2 und 3 gelten auch, wenn ein Mitglied der Bundesregierung oder ein Staatssekretär die Wahl zum Mitglied des Nationalrates nicht angenommen hat.
 
 ## Art. 57
 <!-- {"label":"Art. 57","id":"NOR12009291","since":"1979-10-01","amended_by":"BGBl. Nr. 134/1979"} -->
@@ -631,7 +681,7 @@ Artikel 58. Die Mitglieder des Bundesrates genießen während der ganzen Dauer i
 ## Art. 59
 <!-- {"label":"Art. 59","id":"NOR12015131","since":"1995-01-01","amended_by":"BGBl. Nr. 1013/1994"} -->
 
-Artikel 59. Niemand kann gleichzeitig dem Nationalrat und dem Bundesrat angehören.
+Artikel 59. Kein Mitglied des Nationalrates, des Bundesrates oder des Europäischen Parlamentes kann gleichzeitig einem der beiden anderen Vertretungskörper angehören.
 
 ## Art. 59a
 <!-- {"label":"Art. 59a","id":"NOR12010779","since":"1984-05-26","amended_by":"BGBl. Nr. 203/1984"} -->
@@ -742,7 +792,8 @@ Artikel 72. (1) Die Mitglieder der Bundesregierung werden vor Antritt ihres Amte
 ## Art. 73
 <!-- {"label":"Art. 73","id":"NOR12015132","since":"1995-01-01","amended_by":"BGBl. Nr. 1013/1994"} -->
 
-Art. 73. Im Falle der zeitweiligen Verhinderung eines Bundesministers betraut der Bundespräsident einen der Bundesminister, einen dem verhinderten Bundesminister beigegebenen Staatssekretär oder einen leitenden Beamten des betreffenden Bundesministeriums mit der Vertretung. Dieser Vertreter trägt die gleiche Verantwortung wie ein Bundesminister (Art. 76).
+Art. 73. (1) Im Falle der zeitweiligen Verhinderung eines Bundesministers betraut der Bundespräsident einen der Bundesminister, einen dem verhinderten Bundesminister beigegebenen Staatssekretär oder einen leitenden Beamten des betreffenden Bundesministeriums mit der Vertretung. Dieser Vertreter trägt die gleiche Verantwortung wie ein Bundesminister (Art. 76).
+(2) Der jeweils zuständige Bundesminister kann die Befugnis, an den Tagungen des Rates der Europäischen Union teilzunehmen und in diesem Rahmen zu einem bestimmten Vorhaben die Verhandlungen zu führen und die Stimme abzugeben, einem anderen Bundesminister oder einem Staatssekretär übertragen.
 
 ## Art. 74
 <!-- {"label":"Art. 74","id":"NOR12012630","since":"1989-01-01","amended_by":"BGBl. Nr. 685/1988"} -->
@@ -1059,6 +1110,12 @@ Artikel 109. In den Angelegenheiten der mittelbaren Bundesverwaltung geht der In
 
 Artikel 111. In den Angelegenheiten des Bauwesens und des Abgabenwesens steht die Entscheidung in oberster Instanz besonderen Kollegialbehörden zu. Die Zusammensetzung und Bestellung dieser Kollegialbehörden wird landesgesetzlich geregelt.
 
+## Art. 112
+<!-- {"label":"Art. 112","id":"NOR12015134","since":"1995-01-01","amended_by":"BGBl. Nr. 1013/1994"} -->
+
+Artikel 112.
+Nach Maßgabe der Art. 108 bis 111 gelten für die Bundeshauptstadt Wien im übrigen die Bestimmungen des Abschnittes C dieses Hauptstückes mit Ausnahme des Art. 117 Abs. 6 zweiter Satz, des Art. 119 Abs. 4 und des Art. 119a. Art. 142 Abs. 2 lit. e findet auch auf die Führung des vom Bund der Bundeshauptstadt Wien übertragenen Wirkungsbereiches Anwendung.
+
 ## Art. 115
 <!-- {"label":"Art. 115","id":"NOR12012633","since":"1989-01-01","amended_by":"BGBl. Nr. 685/1988"} -->
 
@@ -1096,7 +1153,7 @@ Art. 116a. (1) Zur Besorgung einzelner Aufgaben des eigenen Wirkungsbereiches k�
 - a) der Gemeinderat, das ist ein von den Wahlberechtigten der Gemeinde zu wählender allgemeiner Vertretungskörper;
 - b) der Gemeindevorstand (Stadtrat), bei Städten mit eigenem Statut der Stadtsenat;
 - c) der Bürgermeister.
-(2) Die Wahlen in den Gemeinderat finden auf Grund des gleichen, unmittelbaren, geheimen und persönlichen Verhältniswahlrechtes aller Staatsbürger statt, die in der Gemeinde ihren ordentlichen Wohnsitz haben. In der Wahlordnung dürfen die Bedingungen des aktiven und passiven Wahlrechtes nicht enger gezogen sein als in der Wahlordnung zum Landtag. Es kann jedoch bestimmt werden, daß das aktive und passive Wahlrecht in den Gemeinderat Personen, die sich noch nicht ein Jahr in der Gemeinde aufhalten dann nicht zukommt, wenn ihr Aufenthalt in der Gemeinde offensichtlich nur vorübergehend ist. Die Bestimmungen über die Wahlpflicht bei den Wahlen zum Landtag (Art.95 Abs.1 letzter Satz) finden für die Wahlen in den Gemeinderat sinngemäß Anwendung. Die Wahlordnung kann bestimmen, daß die Wähler ihr Wahlrecht in Wahlkreisen ausüben, von denen jeder ein geschlossenes Gebiet umfassen muß. Eine Gliederung der Wählerschaft in andere Wahlkörper ist nicht zulässig. Für den Fall, daß keine Wahlvorschläge eingebracht werden, kann in der Wahlordnung bestimmt werden, daß Personen als gewählt gelten, deren Namen auf den Stimmzetteln am häufigsten genannt werden.
+(2) Die Wahlen in den Gemeinderat finden auf Grund des gleichen, unmittelbaren, geheimen und persönlichen Verhältniswahlrechts aller Staatsbürger statt, die in der Gemeinde den Hauptwohnsitz haben; die Landesgesetze können jedoch vorsehen, daß auch Staatsbürger, die in der Gemeinde einen Wohnsitz, nicht aber den Hauptwohnsitz haben, wahlberechtigt sind. In der Wahlordnung dürfen die Bedingungen des aktiven und passiven Wahlrechtes nicht enger gezogen sein als in der Wahlordnung zum Landtag. Es kann jedoch bestimmt werden, daß das aktive und passive Wahlrecht in den Gemeinderat Personen, die sich noch nicht ein Jahr in der Gemeinde aufhalten, dann nicht zukommt, wenn ihr Aufenthalt in der Gemeinde offensichtlich nur vorübergehend ist. Unter den von den Ländern festzulegenden Bedingungen steht das aktive und passive Wahlrecht auch den Staatsbürgern anderer Mitgliedstaaten der Europäischen Union zu. Die Bestimmungen über die Wahlpflicht bei den Wahlen zum Landtag (Art.95 Abs.1 letzter Satz) finden für die Wahlen in den Gemeinderat sinngemäß Anwendung. Die Wahlordnung kann bestimmen, daß die Wähler ihr Wahlrecht in Wahlkreisen ausüben, von denen jeder ein geschlossenes Gebiet umfassen muß. Eine Gliederung der Wählerschaft in andere Wahlkörper ist nicht zulässig. Für den Fall, daß keine Wahlvorschläge eingebracht werden, kann in der Wahlordnung bestimmt werden, daß Personen als gewählt gelten, deren Namen auf den Stimmzetteln am häufigsten genannt werden.
 (3) Zu einem Beschluß des Gemeinderates ist die einfache Mehrheit der in beschlußfähiger Anzahl anwesenden Mitglieder desselben erforderlich; es können jedoch für bestimmte Angelegenheiten andere Beschlußfassungserfordernisse vorgesehen werden.
 (4) Die Sitzungen des Gemeinderates sind öffentlich, es können jedoch Ausnahmen vorgesehen werden. Wenn der Gemeindevoranschlag oder der Gemeinderechnungsabschluß behandelt wird, darf die Öffentlichkeit nicht ausgeschlossen werden.
 (5) Im Gemeinderat vertretene Wahlparteien haben nach Maßgabe ihrer Stärke Anspruch auf Vertretung im Gemeindevorstand.
@@ -1173,28 +1230,27 @@ Artikel 121. (1) Zur Überprüfung der Gebarung des Bundes, der Länder, der Gem
 
 Artikel 122. (1) Der Rechnungshof untersteht unmittelbar dem Nationalrat. Er ist in Angelegenheiten der Bundesgebarung als Organ des Nationalrates, in Angelegenheiten der Länder-, Gemeindeverbände- und Gemeindegebarung als Organ des betreffenden Landtages tätig.
 (2) Der Rechnungshof ist von der Bundesregierung und den Landesregierungen unabhängig und nur den Bestimmungen des Gesetzes unterworfen.
-(3) Der Rechnungshof besteht aus einem Präsidenten, einem Vizepräsidenten und den erforderlichen Beamten und Hilfskräften.
-(4) Der Präsident und der Vizepräsident des Rechnungshofes werden auf Vorschlag des Hauptausschusses vom Nationalrat für eine Funktionsperiode von zwölf Jahren gewählt; eine Wiederwahl ist unzulässig. Sie leisten vor Antritt ihres Amtes dem Bundespräsidenten die Angelobung.
-(5) Der Präsident und der Vizepräsident des Rechnungshofes dürfen keinem allgemeinen Vertretungskörper angehören und in den letzten vier Jahren nicht Mitglied der Bundesregierung oder einer Landesregierung gewesen sein.
+(3) Der Rechnungshof besteht aus einem Präsidenten und den erforderlichen Beamten und Hilfskräften.
+(4) Der Präsident des Rechnungshofes wird auf Vorschlag des Hauptausschusses vom Nationalrat für eine Funktionsperiode von zwölf Jahren gewählt; eine Wiederwahl ist unzulässig. Er leistet vor Antritt seines Amtes dem Bundespräsidenten die Angelobung.
+(5) Der Präsident des Rechnungshofes darf keinem allgemeinen Vertretungskörper angehören und in den letzten vier Jahren nicht Mitglied der Bundesregierung oder einer Landesregierung gewesen sein.
 
 ## Art. 123
 <!-- {"label":"Art. 123","id":"NOR12015137","since":"1995-01-01","amended_by":"BGBl. Nr. 1013/1994"} -->
 
 Artikel 123. (1) Der Präsident des Rechnungshofes ist hinsichtlich der Verantwortlichkeit den Mitgliedern der Bundesregierung oder den Mitgliedern der in Betracht kommenden Landesregierung gleichgestellt, je nachdem der Rechnungshof als Organ des Nationalrates oder eines Landtages tätig ist.
-(2) Der Präsident und der Vizepräsident des Rechnungshofes können durch Beschluß des Nationalrates abberufen werden.
+(2) Er kann durch Beschluß des Nationalrates abberufen werden.
 
 ## Art. 123a
 <!-- {"label":"Art. 123a","id":"NOR12015138","since":"1995-01-01","amended_by":"BGBl. Nr. 1013/1994"} -->
 
-Artikel 123a. (1) Der Präsident und der Vizepräsident des Rechnungshofes sind berechtigt, an den Verhandlungen über die Berichte des Rechnungshofes, die Bundesrechnungsabschlüsse, Anträge betreffend die Durchführung besonderer Akte der Gebarungsüberprüfung durch den Rechnungshof und die den Rechnungshof betreffenden Kapitel des Entwurfes des Bundesfinanzgesetzes im Nationalrat sowie in seinen Ausschüssen (Unterausschüssen) teilzunehmen.
+Artikel 123a. (1) Der Präsident des Rechnungshofes ist berechtigt, an den Verhandlungen über die Berichte des Rechnungshofes, die Bundesrechnungsabschlüsse, Anträge betreffend die Durchführung besonderer Akte der Gebarungsüberprüfung durch den Rechnungshof und die den Rechnungshof betreffenden Kapitel des Entwurfes des Bundesfinanzgesetzes im Nationalrat sowie in seinen Ausschüssen (Unterausschüssen) teilzunehmen.
 (2) Der Präsident des Rechnungshofes hat nach den näheren Bestimmungen des Bundesgesetzes über die Geschäftsordnung des Nationalrates das Recht, auf sein Verlangen in den Verhandlungen zu den in Absatz 1 angeführten Gegenständen jedesmal gehört zu werden.
 
 ## Art. 124
 <!-- {"label":"Art. 124","id":"NOR12015139","since":"1995-01-01","amended_by":"BGBl. Nr. 1013/1994"} -->
 
-Artikel 124. (1) Der Präsident des Rechnungshofes wird im Falle seiner Verhinderung vom Vizepräsidenten und, wenn auch dieser verhindert ist, von dem rangältesten Beamten des Rechnungshofes vertreten. Dies gilt auch, wenn das Amt des Präsidenten erledigt ist. Die Stellvertretung des Präsidenten des Rechnungshofes im Nationalrat wird durch das Bundesgesetz über die Geschäftsordnung des Nationalrates bestimmt.
-(2) Im Falle der Stellvertretung des Präsidenten gelten für den Stellvertreter die Bestimmungen des Artikels 123, Absatz 1.
-(3) Der Präsident kann den Vizepräsidenten mit dessen Zustimmung mit der Besorgung bestimmter Geschäfte betrauen; der Vizepräsident ist hiebei dem Präsidenten unterstellt und an dessen Weisungen gebunden.
+Artikel 124. (1) Der Präsident des Rechnungshofes wird im Falle seiner Verhinderung vom rangältesten Beamten des Rechungshofes (Anm.: richtig: Rechnungshofes) vertreten. Dies gilt auch, wenn das Amt des Präsidenten erledigt ist. Die Stellvertretung des Präsidenten des Rechnungshofes im Nationalrat wird durch das Bundesgesetz über die Geschäftsordnung des Nationalrates bestimmt.
+(2) Im Falle der Stellvertretung des Präsidenten gelten für den Stellvertreter die Bestimmungen des Art. 123 Abs. 1.
 
 ## Art. 125
 <!-- {"label":"Art. 125","id":"NOR12005894","since":"1959-07-29","amended_by":"BGBl. Nr. 171/1959"} -->
@@ -1409,13 +1465,13 @@ Artikel 140a. (1) Der Verfassungsgerichtshof erkennt über die Rechtswidrigkeit 
 <!-- {"label":"Art. 141","id":"NOR12015141","since":"1995-01-01","amended_by":"BGBl. Nr. 1013/1994"} -->
 
 Artikel 141. (1) Der Verfassungsgerichtshof erkennt
-- a) über Anfechtungen der Wahl des Bundespräsidenten, von Wahlen zu den allgemeinen Vertretungskörpern und zu den gesetzgebenden Organen (Vertretungskörpern) der gesetzlichen beruflichen Vertretungen;
+- a) über die Anfechtung der Wahl des Bundespräsidenten, von Wahlen zu den allgemeinen Vertretungskörpern, zum Europäischen Parlament und zu den satzungsgebenden Organen (Vertretungskörpern) der gesetzlichen beruflichen Vertretungen;
 - b) über Anfechtungen von Wahlen in die Landesregierung und in die mit der Vollziehung betrauten Organe einer Gemeinde;
-- c) auf Antrag eines allgemeinen Vertretungskörpers auf Mandatsverlust eines seiner Mitglieder;
-- d) auf Antrag eines satzungsgebenden Organs (Vertretungskörpers) einer gesetzlichen beruflichen Vertretung auf Mandatsverlust eines der Mitglieder eines solchen Organs;
-- e) soweit in den die Wahlen regelnden Bundes- oder Landesgesetzen die Erklärung des Mandatsverlustes durch Bescheid einer Verwaltungsbehörde vorgesehen ist, über die Anfechtung solcher Bescheide, durch die der Verlust des Mandats in einem allgemeinen Vertretungskörper, in einem mit der Vollziehung betrauten Organ einer Gemeinde oder in einem satzungsgebenden Organ (Vertretungskörper) einer gesetzlichen beruflichen Vertretung ausgesprochen wurde, nach Erschöpfung des Instanzenzuges.
-Die Anfechtung (der Antrag) kann auf die behauptete Rechtswidrigkeit des Wahlverfahrens beziehungsweise auf einen gesetzlich vorgesehenen Grund für den Verlust der Mitgliedschaft in einem allgemeinen Vertretungskörper, in einem mit der Vollziehung betrauten Organ einer Gemeinde oder in einem satzungsgebenden Organ (Vertretungskörper) einer gesetzlich beruflichen Vertretung begründet werden. Der Verfassungsgerichtshof hat einer Wahlanfechtung stattzugeben, wenn die behauptete Rechtswidrigkeit eines Wahlverfahrens erwiesen wurde und auf das Wahlergebnis von Einfluß war. In dem Verfahren vor den Verwaltungsbehörden hat auch der allgemeine Vertretungskörper und die gesetzliche berufliche Vertretung Parteistellung.
-(2) Wird einer Anfechtung gemäß Abs. 1 lit. a stattgegeben und dadurch die teilweise oder gänzliche Wiederholung der Wahl zu einem allgemeinen Vertretungskörper oder zu einem satzungsgebenden Organ der gesetzlichen beruflichen Vertretungen erforderlich, so verlieren die betroffenen Mitglieder dieses Vertretungskörpers ihr Mandat im Zeitpunkt der Übernahme desselben durch jene Mitglieder, die bei der innerhalb von 100 Tagen nach der Zustellung des Erkenntnisses des Verfassungsgerichtshofes durchzuführenden Wiederholungswahl gewählt wurden.
+- c) auf Antrag eines allgemeinen Vertretungskörpers auf Mandatsverlust eines seiner Mitglieder; auf Antrag von wenigstens elf Abgeordneten des Europäischen Parlamentes aus der Republik Österreich auf Mandatsverlust eines Abgeordneten des Europäischen Parlamentes aus der Republik Österreich;
+- d) auf Antrag eines satzungsgebenden Organes (Vertretungskörpers) einer gesetzlichen beruflichen Vertretung auf Mandatsverlust eines der Mitglieder eines solchen Organes;
+- e) soweit in den die Wahlen regelnden Bundes- oder Landesgesetzen die Erklärung des Mandatsverlustes durch Bescheid einer Verwaltungsbehörde vorgesehen ist, über die Anfechtung solcher Bescheide, durch die der Verlust des Mandates in einem allgemeinen Vertretungskörper, in einem mit der Vollziehung betrauten Organ einer Gemeinde oder in einem satzungsgebenden Organ (Vertretungskörper) einer gesetzlichen beruflichen Vertretung ausgesprochen wurde, nach Erschöpfung des Instanzenzuges.
+Die Anfechtung (der Antrag) kann auf die behauptete Rechtswidrigkeit des Wahlverfahrens beziehungsweise auf einen gesetzlich vorgesehenen Grund für den Verlust der Mitgliedschaft in einem allgemeinen Vertretungskörper, im Europäischen Parlament, in einem mit der Vollziehung betrauten Organ einer Gemeinde oder in einem satzungsgebenden Organ (Vertretungskörper) einer gesetzlichen beruflichen Vertretung gegründet werden. Der Verfassungsgerichtshof hat einer Wahlanfechtung stattzugeben, wenn die behauptete Rechtswidrigkeit eines Wahlverfahrens erwiesen wurde und auf das Wahlergebnis von Einfluß war. In dem Verfahren vor den Verwaltungsbehörden hat auch der allgemeine Vertretungskörper und die gesetzliche berufliche Vertretung Parteistellung.
+(2) Wird einer Anfechtung gemäß Abs. 1 lit. a stattgegeben und dadurch die teilweise oder gänzliche Wiederholung der Wahl zu einem allgemeinen Vertretungskörper, zum Europäischen Parlament oder zu einem satzungsgebenden Organ der gesetzlichen beruflichen Vertretungen erforderlich, so verlieren die betroffenen Mitglieder dieses Vertretungskörpers ihr Mandat im Zeitpunkt der Übernahme desselben durch jene Mitglieder, die bei der innerhalb von 100 Tagen nach der Zustellung des Erkenntnisses des Verfassungsgerichtshofes durchzuführenden Wiederholungswahl gewählt wurden.
 (3) Unter welchen Voraussetzungen der Verfassungsgerichtshof über Anfechtungen des Ergebnisses von Volksbegehren, Volksbefragungen oder Volksabstimmungen zu entscheiden hat, wird durch Bundesgesetz geregelt. Bundesgesetzlich kann auch angeordnet werden, wie lang im Hinblick auf eine solche Anfechtungsmöglichkeit mit der Kundmachung des Bundesgesetzes, über das eine Volksabstimmung erfolgte, zugewartet werden muß.
 
 ## Art. 142
@@ -1425,14 +1481,17 @@ Artikel 142. (1) Der Verfassungsgerichtshof erkennt über die Anklage, mit der d
 (2) Die Anklage kann erhoben werden:
 - a) gegen den Bundespräsidenten wegen Verletzung der Bundesverfassung: durch Beschluß der Bundesversammlung;
 - b) gegen die Mitglieder der Bundesregierung und die ihnen hinsichtlich der Verantwortlichkeit gleichgestellten Organe wegen Gesetzesverletzung: durch Beschluß des Nationalrates;
-- c) gegen die Mitglieder einer Landesregierung und die ihnen hinsichtlich der Verantwortlichkeit durch dieses Gesetz oder durch die Landesverfassung gleichgestellten Organe wegen Gesetzesverletzung: durch Beschluß des zuständigen Landtages;
-- d) gegen einen Landeshauptmann, dessen Stellvertreter (Artikel 105, Absatz 1) oder ein Mitglied der Landesregierung (Artikel 103, Absatz 2 und 3) wegen Gesetzesverletzung sowie wegen Nichtbefolgung der Verordnungen oder sonstigen Anordnungen (Weisungen) des Bundes in Angelegenheiten der mittelbaren Bundesverwaltung, wenn es sich um ein Mitglied der Landesregierung handelt, auch der Weisungen des Landeshauptmannes in diesen Angelegenheiten: durch Beschluß der Bundesregierung;
-- e) gegen Organe der Bundeshauptstadt Wien, soweit sie Aufgaben aus dem Bereich der Bundesvollziehung im eigenen Wirkungsbereich besorgen, wegen Gesetzesverletzung: durch Beschluß der Bundesregierung;
-- f) gegen einen Landeshauptmann wegen Nichtbefolgung einer Weisung gemäß Artikel 14 Abs. 8: durch Beschluß der Bundesregierung;
-- g) gegen einen Präsidenten oder Amtsführenden Präsidenten des Landesschulrates wegen Gesetzesverletzung sowie wegen Nichtbefolgung der Verordnungen oder sonstigen Anordnungen (Weisungen) des Bundes: durch Beschluß der Bundesregierung.
-(3) Wird von der Bundesregierung gemäß Absatz 2, lit. d, die Anklage nur gegen einen Landeshauptmann oder dessen Stellvertreter erhoben, und erweist es sich, daß einem nach Artikel 103, Absatz 2, mit Angelegenheiten der mittelbaren Bundesverwaltung befaßten anderen Mitglied der Landesregierung ein Verschulden im Sinne des Absatzes 2, lit. d, zur Last fällt, so kann die Bundesregierung jederzeit bis zur Fällung des Erkenntnisses ihre Anklage auch auf dieses Mitglied der Landesregierung ausdehnen.
-(4) Das verurteilende Erkenntnis des Verfassungsgerichtshofes hat auf Verlust des Amtes, unter besonders erschwerenden Umständen auch auf zeitlichen Verlust der politischen Rechte, zu lauten; bei geringfügigen Rechtsverletzungen in den in Absatz 2 unter d, f und g erwähnten Fällen kann sich der Verfassungsgerichtshof auf die Feststellung beschränken, daß eine Rechtsverletzung vorliegt. Der Verlust des Amtes des Präsidenten des Landesschulrates hat auch den Verlust jenes Amtes zur Folge, mit dem das Amt des Präsidenten gemäß Artikel 81a Abs. 3 lit. b verbunden ist.
-(5) Der Bundespräsident kann von dem ihm nach Artikel 65, Absatz 2, lit. c zustehenden Recht in den Fällen der lit. a, b und c des zweiten Absatzes dieses Artikels nur auf Antrag des Vertretungskörpers, der die Anklage beschlossen hat, im Falle der lit. d, f und g nur auf Antrag der Bundesregierung Gebrauch machen, und zwar in allen Fällen nur mit Zustimmung des Angeklagten.
+- c) gegen einen österreichischen Vertreter im Rat wegen Gesetzesverletzung in Angelegenheiten, in denen die Gesetzgebung
+Bundessache wäre: durch Beschluß des Nationalrates, wegen Gesetzesverletzung in Angelegenheiten, in denen die Gesetzgebung
+Landessache wäre: durch gleichlautende Beschlüsse aller Landtage;
+- d) gegen die Mitglieder einer Landesregierung und die ihnen hinsichtlich der Verantwortlichkeit durch dieses Gesetz oder durch die Landesverfassung gleichgestellten Organe wegen Gesetzesverletzung: durch Beschluß des zuständigen Landtages;
+- e) gegen einen Landeshauptmann, dessen Stellvertreter (Artikel 105, Absatz 1) oder ein Mitglied der Landesregierung (Artikel 103, Absatz 2 und 3) wegen Gesetzesverletzung sowie wegen Nichtbefolgung der Verordnungen oder sonstigen Anordnungen (Weisungen) des Bundes in Angelegenheiten der mittelbaren Bundesverwaltung, wenn es sich um ein Mitglied der Landesregierung handelt, auch der Weisungen des Landeshauptmannes in diesen Angelegenheiten: durch Beschluß der Bundesregierung;
+- f) gegen Organe der Bundeshauptstadt Wien, soweit sie Aufgaben aus dem Bereich der Bundesvollziehung im eigenen Wirkungsbereich besorgen, wegen Gesetzesverletzung: durch Beschluß der Bundesregierung;
+- g) gegen einen Landeshauptmann wegen Nichtbefolgung einer Weisung gemäß Artikel 14 Abs. 8: durch Beschluß der Bundesregierung;
+- h) gegen einen Präsidenten oder Amtsführenden Präsidenten des Landesschulrates wegen Gesetzesverletzung sowie wegen Nichtbefolgung der Verordnungen oder sonstigen Anordnungen (Weisungen) des Bundes: durch Beschluß der Bundesregierung.
+(3) Wird von der Bundesregierung gemäß Abs. 2 lit. e die Anklage nur gegen einen Landeshauptmann oder dessen Stellvertreter erhoben, und erweist es sich, daß einem nach Artikel 103, Absatz 2, mit Angelegenheiten der mittelbaren Bundesverwaltung befaßten anderen Mitglied der Landesregierung ein Verschulden im Sinne des Abs. 2 lit. e zur Last fällt, so kann die Bundesregierung jederzeit bis zur Fällung des Erkenntnisses ihre Anklage auch auf dieses Mitglied der Landesregierung ausdehnen.
+(4) Das verurteilende Erkenntnis des Verfassungsgerichtshofes hat auf Verlust des Amtes, unter besonders erschwerenden Umständen auch auf zeitlichen Verlust der politischen Rechte, zu lauten; bei geringfügigen Rechtsverletzungen in den in Abs. 2 unter c, e, g und h erwähnten Fällen kann sich der Verfassungsgerichtshof auf die Feststellung beschränken, daß eine Rechtsverletzung vorliegt. Der Verlust des Amtes des Präsidenten des Landesschulrates hat auch den Verlust jenes Amtes zur Folge, mit dem das Amt des Präsidenten gemäß Artikel 81a Abs. 3 lit. b verbunden ist.
+(5) Der Bundespräsident kann von dem ihm nach Art. 65 Abs. 2 lit. c zustehenden Recht nur auf Antrag des Vertretungskörpers oder der Vertretungskörper, von dem oder von denen die Anklage beschlossen worden ist, wenn aber die Bundesregierung die Anklage beschlossen hat, nur auf deren Antrag Gebrauch machen, und zwar in allen Fällen nur mit Zustimmung des Angeklagten.
 
 ## Art. 143
 <!-- {"label":"Art. 143","id":"NOR12002822","since":"1945-12-19","amended_by":"StGBl. Nr. 4/1945"} -->
@@ -1461,7 +1520,7 @@ Artikel 146. (1) Die Exekution der Erkenntnisse des Verfassungsgerichtshofes üb
 <!-- {"label":"Art. 147","id":"NOR12015144","since":"1995-01-01","amended_by":"BGBl. Nr. 1013/1994"} -->
 
 Artikel 147. (1) Der Verfassungsgerichtshof besteht aus einem Präsidenten, einem Vizepräsidenten, zwölf weiteren Mitgliedern und sechs Ersatzmitgliedern.
-(2) Den Präsidenten, den Vizepräsidenten, sechs weitere Mitglieder und drei Ersatzmitglieder ernennt der Bundespräsident auf Vorschlag der Bundesregierung; diese Mitglieder sind aus dem Kreis der Richter, Verwaltungsbeamten und Professoren eines rechtswissenschaftlichen Faches an einer Universität zu entnehmen. Die übrigen sechs Mitglieder und drei Ersatzmitglieder ernennt der Bundespräsident auf Grund von Dreiervorschlägen, die für drei Mitglieder und zwei Ersatzmitglieder der Nationalrat und für drei Mitglieder und ein Ersatzmitglied der Bundesrat erstatten. Drei Mitglieder und zwei Ersatzmitglieder müssen ihren ständigen Wohnsitz außerhalb der Bundeshauptstadt Wien haben. Verwaltungsbeamte, die zu Mitgliedern des Verfassungsgerichtshofes ernannt werden, sind, soweit und solange sie nicht im Ruhestandsverhältnis sind, außer Dienst zu stellen.
+(2) Den Präsidenten, den Vizepräsidenten, sechs weitere Mitglieder und drei Ersatzmitglieder ernennt der Bundespräsident auf Vorschlag der Bundesregierung; diese Mitglieder sind aus dem Kreis der Richter, Verwaltungsbeamten und Professoren eines rechtswissenschaftlichen Faches an einer Universität zu entnehmen. Die übrigen sechs Mitglieder und drei Ersatzmitglieder ernennt der Bundespräsident auf Grund von Vorschlägen, die für drei Mitglieder und zwei Ersatzmitglieder der Nationalrat und für drei Mitglieder und ein Ersatzmitglied der Bundesrat erstatten. Drei Mitglieder und zwei Ersatzmitglieder müssen ihren ständigen Wohnsitz außerhalb der Bundeshauptstadt Wien haben. Verwaltungsbeamte, die zu Mitgliedern des Verfassungsgerichtshofes ernannt werden, sind, soweit und solange sie nicht im Ruhestandsverhältnis sind, außer Dienst zu stellen.
 (3) Der Präsident, der Vizepräsident sowie die übrigen Mitglieder und die Ersatzmitglieder müssen die rechts- und staatswissenschaftlichen Studien vollendet und bereits durch mindestens zehn Jahre eine Berufsstellung bekleidet haben, für die die Vollendung dieser Studien vorgeschrieben ist.
 (4) Dem Verfassungsgerichtshof können nicht angehören: Mitglieder der Bundesregierung oder einer Landesregierung, ferner Mitglieder des Nationalrates, des Bundesrates oder sonst eines allgemeinen Vertretungskörpers; für Mitglieder dieser Vertretungskörper, die auf eine bestimmte Gesetzgebungs- oder Funktionsperiode gewählt wurden, dauert die Unvereinbarkeit auch bei vorzeitigem Verzicht auf das Mandat bis zum Ablauf der Gesetzgebungs- oder Funktionsperiode fort. Endlich können dem Verfassungsgerichtshof Personen nicht angehören, die Angestellte oder sonstige Funktionäre einer politischen Partei sind.
 (5) Zum Präsidenten oder Vizepräsidenten des Verfassungsgerichtshofes kann nicht bestellt werden, wer eine der im Absatz 4 bezeichneten Funktionen in den letzten vier Jahren bekleidet hat.
@@ -1554,7 +1613,8 @@ Abschnitt V des III. Teiles des Staatsvertrages von Saint-Germain vom 10. Septem
 ## Art. 150
 <!-- {"label":"Art. 150","id":"NOR12015145","since":"1995-01-01","amended_by":"BGBl. Nr. 1013/1994"} -->
 
-Artikel 150. Der Übergang zu der durch dieses Gesetz eingeführten bundesstaatlichen Verfassung wird durch ein eigenes, zugleich mit diesem Gesetz in Kraft tretendes Verfassungsgesetz geregelt.
+Artikel 150. (1) Der Übergang zu der durch dieses Gesetz eingeführten bundesstaatlichen Verfassung wird durch ein eigenes, zugleich mit diesem Gesetz in Kraft tretendes Verfassungsgesetz geregelt.
+(2) Gesetze, die erst einer neuen Fassung bundesverfassungsgesetzlicher Bestimmungen entsprechen, dürfen von der Kundmachung des die Änderung bewirkenden Bundesverfassungsgesetzes an erlassen werden. Sie dürfen jedoch nicht vor dem Inkrafttreten der neuen bundesverfassungsgesetzlichen Bestimmungen in Kraft treten, soweit sie nicht lediglich Maßnahmen vorsehen, die für ihre mit dem Inkrafttreten der neuen bundesverfassungsgesetzlichen Bestimmungen beginnende Vollziehung erforderlich sind.
 
 ## Art. 151
 <!-- {"label":"Art. 151","id":"NOR12017367","since":"1995-01-01","amended_by":"BGBl. I Nr. 8/1999"} -->
