@@ -47,7 +47,7 @@ wenn das Erwerbseinkommen die jeweils geltende Geringfügigkeitsgrenze gemäß �
 (3) Das Verfahren der Übermittlung und der Zeitpunkt der erstmaligen Übermittlung der in Abs. 1 genannten Daten sind vom Bundesminister für Finanzen nach Maßgabe der technisch-organisatorischen Möglichkeiten mit Verordnung zu bestimmen.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR40020841","since":"2002-01-01","amended_by":"BGBl. I Nr. 86/2001"} -->
+<!-- {"label":"§ 2","id":"NOR40043124","since":"2003-12-31","amended_by":"BGBl. I Nr. 71/2003"} -->
 
 **2. Abschnitt**
 **Zusammentreffen von Pension und Erwerbseinkommen**
@@ -56,24 +56,22 @@ Teilpension bei Zusammentreffen von Pension und Erwerbseinkommen
 (2) Die Höhe der Teilpension wird wie folgt ermittelt:
 - 1. Das Erwerbseinkommen ist mit der Vollpension zusammenzurechnen. Die Summe bildet das Gesamteinkommen.
 - 2. Bei Zusammentreffen mehrerer Ansprüche auf Pensionen gilt die Summe dieser Ansprüche als Vollpension; der sich ergebende Ruhensbetrag ist in diesem Fall zunächst von der höchsten, übersteigt jedoch der Ruhensbetrag diese, von der jeweils nächsthöheren Pension in Abzug zu bringen. Nur teilweise zahlbare Pensionen sind dabei nur im tatsächlich gebührenden Ausmaß und nicht zahlbare Pensionen nicht zu berücksichtigen.
-3. Vom Gesamteinkommen ruhen,
-a) wenn die Versetzung in den Ruhestand vor dem vollendeten
-738. Lebensmonat wirksam geworden ist,
-von den ersten 872,1 Euro ............................. 0%,
-von den weiteren 436,0 Euro ........................... 30%,
-von den weiteren 436,0 Euro ........................... 40%,
-von allen weiteren Beträgen ........................... 50%;
-b) wenn die Versetzung in den Ruhestand zum oder nach dem
-vollendeten 738. Lebensmonat, aber vor dem vollendeten
-65. Lebensjahr wirksam geworden oder nach § 15 oder § 15a,
-jeweils in Verbindung mit § 236b oder § 236c des
-Beamten-Dienstrechtsgesetzes 1979 (BDG 1979), BGBl. Nr. 333,
-oder nach entsprechenden bundesgesetzlichen Bestimmungen
-erfolgt ist,
-von den ersten 1 308,1 Euro ........................... 0%,
-von den weiteren 436,0 Euro ........................... 30%,
-von den weiteren 436,0 Euro ........................... 40%,
-von allen weiteren Beträgen ........................... 50%.
+3. Vom Gesamteinkommen ruhen
+a) wenn die Versetzung in den Ruhestand gemäß § 14 oder § 207n
+des Beamten-Dienstrechtsgesetzes 1979 (BDG 1979), BGBl.
+Nr. 333, oder entsprechenden bundesgesetzlichen
+Bestimmungen erfolgt ist,
+von den ersten 886,1 € ..................... 0%,
+von den weiteren 443 € ..................... 30%,
+von den weiteren 443 € ..................... 40%,
+von allen weiteren Beträgen ................ 50%;
+b) wenn die Versetzung in den Ruhestand gemäß § 15 oder § 15a
+BDG 1979 oder entsprechenden bundesgesetzlichen
+Bestimmungen erfolgt ist,
+von den ersten 1 329,1 € ................... 0%,
+von den weiteren 443 € ..................... 30%,
+von den weiteren 443 € ..................... 40%,
+von allen weiteren Beträgen ................ 50%.
 - 4. Der Ruhensbetrag darf
   - a) weder 50% der Vollpension
   - b) noch das Erwerbseinkommen
@@ -102,7 +100,7 @@ von allen weiteren Beträgen ........................... 50%.
 § 5. Die im § 2 genannten Beträge sind mit Wirkung vom 1. Jänner eines jeden Jahres mit dem jeweiligen Anpassungsfaktor nach § 108f ASVG zu vervielfachen.
 
 ## § 6
-<!-- {"label":"§ 6","id":"NOR40031425","since":"2003-01-01","amended_by":"BGBl. I Nr. 87/2002"} -->
+<!-- {"label":"§ 6","id":"NOR40043125","since":"2003-12-31","amended_by":"BGBl. I Nr. 71/2003"} -->
 
 **3. Abschnitt**
 **Übergangs- und Schlußbestimmungen**
@@ -115,17 +113,7 @@ von allen weiteren Beträgen ........................... 50%.
 - 3. im Jahr 2003 30% und
 - 4. im Jahr 2004 40%
 der Vollpension nicht überschreiten.
-(4) Für Pensionistinnen oder Pensionisten, die in den in der folgenden Tabelle angegebenen Zeiträumen geboren sind, tritt an die Stelle des in § 2 Abs. 2 Z 3 lit. a und lit. b jeweils angeführten
-- 738. Lebensmonats der jeweils in der rechten Tabellenspalte angeführte Lebensmonat:
-bis einschließlich 1. Oktober 1940 ............... 720.
-2. Oktober 1940 bis 1. Jänner 1941 ............... 722.
-2. Jänner 1941 bis 1. April 1941 ................. 724.
-2. April 1941 bis 1. Juli 1941 ................... 726.
-2. Juli 1941 bis 1. Oktober 1941 ................. 728.
-2. Oktober 1941 bis 1. Jänner 1942 ............... 730.
-2. Jänner 1942 bis 1. April 1942 ................. 732.
-2. April 1942 bis 1. Juli 1942 ................... 734.
-2. Juli 1942 bis 1. Oktober 1942 ................. 736.
+(Anm.: Abs. 4 aufgehoben durch BGBl. I Nr. 71/2003)
 (5) Auf Pensionen, die vor dem 1. Jänner 2003 neu angefallen sind, ist § 1 Z 4 lit. b in der bis zum Ablauf des 31. Dezember 2002 geltenden Fassung weiterhin anzuwenden.
 
 ## § 7
@@ -141,7 +129,7 @@ bis einschließlich 1. Oktober 1940 ............... 720.
 § 8. Mit der Vollziehung dieses Bundesgesetzes ist die Bundesregierung, in Angelegenheiten jedoch, die nur den Wirkungsbereich einer Bundesministerin oder eines Bundesministers betreffen, diese Bundesministerin oder dieser Bundesminister betraut.
 
 ## § 9
-<!-- {"label":"§ 9","id":"NOR40043126","since":"2003-08-21","amended_by":"BGBl. I Nr. 71/2003"} -->
+<!-- {"label":"§ 9","id":"NOR40048640","since":"2003-12-31","amended_by":"BGBl. I Nr. 130/2003"} -->
 
 **Inkrafttreten**
 § 9. (1) Dieses Bundesgesetz tritt mit 1. Jänner 2001 in Kraft.
