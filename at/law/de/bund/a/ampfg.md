@@ -22,8 +22,9 @@ Gebarung Arbeitsmarktpolitik
 - 3. einem Beitrag aus Mitteln des Ausgleichsfonds für Familienbeihilfen gemäß § 6 Abs. 2,
 - 4. einem Beitrag des Arbeitsmarktservice an den Bund gemäß § 6 Abs. 3,
 - 5. einem Beitrag aus Rückflüssen nach dem Karenzurlaubszuschußgesetz, BGBl. Nr. 297/1995, gemäß § 6 Abs. 5,
-- 6. einem Beitrag der Gemeinden zur Sondernotstandshilfe (§ 39 des Arbeitslosenversicherungsgesetzes 1977, BGBl. Nr. 609) gemäß § 6 Abs. 6 und
-- 7. vom Bundesminister für Arbeit und Soziales bereitgestellten Mitteln des Europäischen Sozialfonds für Maßnahmen gemäß der Verordnung (EWG) Nr. 4255/88 des Rates
+- 6. einem Beitrag der Gemeinden zur Sondernotstandshilfe (§ 39 des Arbeitslosenversicherungsgesetzes 1977, BGBl. Nr. 609) gemäß § 6 Abs. 6,
+- 7. vom Bundesminister für Arbeit und Soziales bereitgestellten Mitteln des Europäischen Sozialfonds für Maßnahmen gemäß der Verordnung (EWG) Nr. 4255/88 des Rates und
+- 8. den Beiträgen der Dienstgeber gemäß den §§ 5b und 5c
 sind die Ausgaben gemäß Abs. 2 zu bestreiten.
 (2) Die Einnahmen gemäß Abs. 1 sind für folgende Ausgaben zu verwenden:
 - 1. für die Abgeltung der Personal- und Sachausgaben des Arbeitsmarktservice (§ 41 Abs. 1 des Arbeitsmarktservicegesetzes, BGBl. Nr. 313/1994),
