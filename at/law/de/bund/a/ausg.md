@@ -91,7 +91,7 @@ Leitung von nachgeordneten Dienststellen
 Leitung einer in den Z 1 bis 11 nicht angeführten Dienststelle mit mehr als 50 Beschäftigten, soweit nicht eigene Ausschreibungsverfahren im Sinne des § 82 bestehen. Dies gilt nicht für die Dienststellen im Bereich des Bundesministeriums für Landesverteidigung, durch deren Ausschreibung militärische Geheimnisse verletzt werden könnten.
 
 ## § 4
-<!-- {"label":"§ 4","id":"NOR12113959","since":"1997-07-01","amended_by":"BGBl. I Nr. 61/1997"} -->
+<!-- {"label":"§ 4","id":"NOR40061693","since":"2004-01-01","amended_by":"BGBl. I Nr. 176/2004"} -->
 
 **Sonstige auszuschreibende Arbeitsplätze**
 §4. (1) Vor der Betrauung einer Person mit einem Arbeitsplatz bei einer nachgeordneten Dienststelle, der nicht unter §3 fällt, ist dieser auszuschreiben, wenn dieser Arbeitsplatz
@@ -102,6 +102,12 @@ oder einer höheren Funktionsgruppe der betreffenden Verwendungsgruppe zugeordne
 - 1. ihnen zumindest gleiche dienstliche Bedeutung zukommt und
 - 2. die mit ihrer Ausübung verbundene Verantwortung zumindest jenes Maß an Verantwortung erreicht, das für die Ausübung eines entsprechenden Arbeitsplatzes nach Abs.1 erforderlich ist.
 (3) (Anm.: aufgehoben durch BGBl.I Nr.61/1997)
+
+## § 4a
+<!-- {"label":"§ 4a","id":"NOR40048697","since":"2004-01-01","amended_by":"BGBl. I Nr. 130/2003"} -->
+
+**Ausschreibungspflicht bei Organisationsänderung**
+§ 4a. Eine Ausschreibung nach den §§ 2 bis 4 hat auch dann stattzufinden, wenn sich mehr als die Hälfte der Aufgaben des von einer Organisationsänderung betroffenen Arbeitsplatzes (Funktion) ändert.
 
 ## § 5
 <!-- {"label":"§ 5","id":"NOR40031490","since":"2002-01-01","amended_by":"BGBl. I Nr. 87/2002"} -->
@@ -130,7 +136,7 @@ Ausschreibung
 (3) Die in diesem Bundesgesetz verwendeten personenbezogenen Ausdrücke, wie zB „Bewerber“, „Beamter“, „Inhaber der Funktion“, „Leiter“, „Vorsitzender“, umfassen Frauen und Männer gleichermaßen.
 
 ## § 7
-<!-- {"label":"§ 7","id":"NOR40031491","since":"2002-01-01","amended_by":"BGBl. I Nr. 87/2002"} -->
+<!-- {"label":"§ 7","id":"NOR40048699","since":"2004-01-01","amended_by":"BGBl. I Nr. 130/2003"} -->
 
 **Abschnitt IV**
 **Arten und Zusammensetzung der Begutachtungskommissionen**
@@ -140,6 +146,7 @@ Ausschreibung
 - 2. für Ausschreibungen gemäß § 4 ständige Begutachtungskommissionen,
 einzurichten.
 (2) Die Begutachtungskommissionen haben aus vier Mitgliedern zu bestehen. Zwei Mitglieder sind vom Leiter der zuständigen Zentralstelle zu bestellen, je eines ist von der in Betracht kommenden Gewerkschaft des öffentlichen Dienstes und eines vom zuständigen Zentralausschuß zu entsenden.
+(2a) Wird eine Funktion oder eine Arbeitsplatz in einer Dienststelle mit mehreren Dienststellenausschüssen ausgeschrieben und ist die Bewerbung von Personen unterschiedlicher Besoldungsgruppen zulässig, so ist von mehreren zuständigen Zentralausschüssen jener Zentralausschuss zur Entsendung eines Mitgliedes nach Abs. 2 berufen, zu dessen Vertretungsbereich der Dienststellenausschuss gehört, der am Tag der Ausschreibung der letzten Wahl die größte Zahl der wahlberechtigten Bediensteten aufgewiesen hat.
 (3) Jeder Bundesbedienstete hat einer Bestellung zum Mitglied einer Begutachtungskommission Folge zu leisten.
 (4) Der Leiter der zuständigen Zentralstelle hat eines der von ihm bestellten Mitglieder mit dem Vorsitz der Begutachtungskommission zu betrauen.
 (5) Bedienstete, die außer Dienst gestellt wurden, und Bedienstete, gegen die ein Disziplinarverfahren eingeleitet wurde, dürfen einer Begutachtungskommission nicht angehören.
@@ -333,7 +340,7 @@ Rechtsstellung der Bewerber und Bewerberinnen
 (3) Jede Ausschreibung ist gleichzeitig der zuständigen Landesgeschäftsstelle des Arbeitsmarktservice und dem Bundeskanzleramt mitzuteilen. Nach Möglichkeit ist sicherzustellen, daß den Arbeitsuchenden der gesamte Ausschreibungstext bekanntgegeben werden kann.
 
 ## § 24
-<!-- {"label":"§ 24","id":"NOR40048702","since":"2003-12-31","amended_by":"BGBl. I Nr. 130/2003"} -->
+<!-- {"label":"§ 24","id":"NOR40048703","since":"2004-01-01","amended_by":"BGBl. I Nr. 130/2003"} -->
 
 Ausnahmen von der Ausschreibungspflicht
 § 24. Von einer Ausschreibung kann abgesehen werden:
