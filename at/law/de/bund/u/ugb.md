@@ -1211,6 +1211,11 @@ Handelsgeschäfte.
 
 § 452. Auf die Beförderung von Gütern durch die Postverwaltungen des Reichs und der Bundesstaaten finden die Vorschriften dieses Abschnitts keine Anwendung. Die bezeichneten Postverwaltungen gelten nicht als Kaufleute im Sinne dieses Gesetzbuchs.
 
+## § 475
+<!-- {"label":"§ 475","id":"NOR12022006","since":"1941-01-01"} -->
+
+§ 475. (Anm.: Aufgehoben durch Art. 1 Z 2, dRGBl. I S 1609/1940)
+
 ## § 476
 <!-- {"label":"§ 476","id":"NOR12022007","since":"1939-03-01"} -->
 
@@ -1286,6 +1291,12 @@ Handelsgeschäfte.
 
 § 490. Das Rechtsverhältnis der Mitreeder untereinander bestimmt sich zunächst nach dem zwischen ihnen geschlossenen Vertrage. Soweit eine Vereinbarung nicht getroffen ist, finden die nachstehenden Vorschriften Anwendung.
 
+## § 491
+<!-- {"label":"§ 491","id":"NOR12022022","since":"1941-01-01"} -->
+
+§ 491. (1) Für die Angelegenheiten der Reederei sind die Beschlüsse der Mitreeder maßgebend. Bei der Beschlußfassung entscheidet die Mehrheit der Stimmen. Die Stimmen werden nach der Größe der Anteile der Mitreeder (Schiffsparten) berechnet; die Stimmenmehrheit für einen Beschluß ist vorhanden, wenn der Person oder den Personen, die für den Beschluß gestimmt haben, zusammen mehr als die Hälfte der Gesamtheit der Anteile, nach der Größe berechnet, zusteht.
+(2) Einstimmigkeit sämtlicher Mitreeder ist erforderlich zu Beschlüssen, die eine Abänderung des Reedereivertrags bezwecken oder die den Bestimmungen des Reedereivertrags entgegen oder dem Zwecke der Reederei fremd sind.
+
 ## § 492
 <!-- {"label":"§ 492","id":"NOR12022023","since":"1939-03-01"} -->
 
@@ -1352,6 +1363,13 @@ Handelsgeschäfte.
 § 502. (1) Die Verteilung des Gewinns und Verlustes geschieht nach der Größe der Schiffsparten.
 (2) Die Berechnung des Gewinns und Verlustes und die Auszahlung des etwaigen Gewinns erfolgt jedesmal nachdem das Schiff in den Heimatshafen zurückgekehrt ist oder nachdem es in einem anderen Hafen seine Reise beendigt hat und die Schiffsmannschaft entlassen ist.
 (3) Außerdem muß auch vor dem erwähnten Zeitpunkte das eingehende Geld, soweit es nicht zu späteren Ausgaben oder zur Deckung von Ansprüchen einzelner Mitreeder an die Reederei erforderlich ist, unter die einzelnen Mitreeder nach dem Verhältnisse der Größe ihrer Schiffsparten vorläufig verteilt und ausgezahlt werden.
+
+## § 503
+<!-- {"label":"§ 503","id":"NOR12022034","since":"1941-01-01"} -->
+
+§ 503. (1) Jeder Mitreeder kann seine Schiffspart jederzeit und ohne Einwilligung der übrigen Mitreeder ganz oder teilweise veräußern. Die Veräußerung bedarf der Eintragung in das Schiffsregister.
+(2) Die Veräußerung einer Schiffspart, infolge deren das Schiff das Recht, die Reichsflagge zu führen, verlieren würde, kann nur mit Zustimmung aller Mitreeder erfolgen.
+(3) Für die Belastung einer Schiffspart gelten die Vorschriften über die Belastung von Rechten.
 
 ## § 504
 <!-- {"label":"§ 504","id":"NOR12022035","since":"1939-03-01"} -->
