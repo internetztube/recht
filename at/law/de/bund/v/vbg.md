@@ -1740,9 +1740,8 @@ Kinderheilkunde, Gynäkologie und Geburtshilfe, Geriatrische Pflege, Haut- und G
 (3) Anspruchsbegründende Tätigkeiten im Sinne des Abs. 1 sind:
 - 1. Tätigkeiten des gehobenen medizinisch-technischen Dienstes und des medizinisch-technischen Fachdienstes,
 - 2. Tätigkeiten im Heeresspital, in einem Militärspital, in einer Sanitätsanstalt, in einer Feldambulanz und bei einer Stellungskommission
-  - a) im Krankenpflegefachdienst,
-  - b) als Pflegehelfer oder
-  - c) als Sanitäts-, Stations- oder Prosekturgehilfe.
+  - a) in einem Gesundheits- und Krankenpflegeberuf nach dem GuKG oder
+  - b) als Sanitäts-, Stations- oder Prosektursgehilfe.
 (4) Ist das jeweilige Monatsentgelt (einschließlich der im Abs. 5 Z 1 angeführten Zulagen) eines im Abs. 1 angeführten Vertragsbediensteten niedriger als das Monatsentgelt (einschließlich der im Abs. 5 Z 2 angeführten Zulagen), das einem Vertragsbediensteten mit gleich langer, für die Vorrückung maßgebender Gesamtdienstzeit in der vergleichbaren Entlohnungsgruppe des Entlohnungsschemas K zukommen würde, so gebührt dem Vertragsbediensteten eine Ergänzungszulage auf dieses Monatsentgelt (einschließlich der im Abs. 5 Z 2 angeführten Zulagen).
 (5) Für die Ermittlung der Ergänzungszulage sind zu berücksichtigen:
 - 1. beim jeweiligen Monatsentgelt des im Abs. 1 angeführten Vertragsbediensteten: Pflegedienstzulage, Pflegedienst-Chargenzulage, Heeresdienstzulage, Truppendienstzulage und allfällige Teuerungszulagen,
