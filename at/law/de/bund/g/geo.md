@@ -12,6 +12,16 @@ language_status: "official"
 
 # Geschäftsordnung für die Gerichte I. und II. Instanz
 
+## § 2
+<!-- {"label":"§ 2","id":"NOR12003846","since":"1959-06-05","amended_by":"BGBl. Nr. 130/1959"} -->
+
+**§ 2. Geschäftsstelle - Geschäftsabteilungen.**
+(1) Zur Besorgung der im Gerichtsorganisationsgesetz und in anderen Vorschriften der Gerichtskanzlei zugewiesenen Geschäfte besteht bei jedem Gericht eine Geschäftsstelle.
+(2) Bei Gerichten, die aus mehreren Gerichtsabteilungen bestehen, ist die Geschäftsstelle nach Tunlichkeit in Geschäftsabteilungen zu zerlegen (§ 60 GOG.). Der Dienst der Geschäftsstelle ist so zu teilen, daß zu einer Gerichtsabteilung oder zu einer Gruppe von Gerichtsabteilungen je eine Geschäftsabteilung gehört. Der Einlaufdienst, der Zustelldienst sowie die Rechnungsführung über Amts- und Parteiengelder müssen für das ganze Gericht ungeteilt besorgt werden.
+(3) Die Geschäftsabteilungen, die zu einer oder zu mehreren Gerichtsabteilungen gehören, werden nach den Zahlen dieser Gerichtsabteilungen genannt, die anderen Abteilungen nach dem Gegenstand ihrer Tätigkeit, zum Beispiel Geschäftsabteilung 1, Geschäftsabteilung 3 bis 5, Vollzugsabteilung.
+(4) An der Spitze der Geschäftsstelle steht der Vorsteher der Geschäftsstelle; ihm sind die Leiter der Geschäftsabteilungen und die übrigen in der Geschäftsstelle verwendeten Personen unterstellt, ausgenommen die Rechtspfleger, soweit sie als solche tätig sind.
+(5) Die Bestimmungen, welche die Geschäftsordnung für Geschäftsabteilungen und ihre Leiter trifft, sind bei Gerichten mit ungeteilter Geschäftsstelle auf die Geschäftsstelle und deren Vorsteher zu beziehen.
+
 ## § 3
 <!-- {"label":"§ 3","id":"NOR12003847","since":"1953-01-01"} -->
 
@@ -27,6 +37,19 @@ language_status: "official"
 (1) Am Amtsgebäude jedes Gerichtes ist die Bezeichnung des Gerichtes anzubringen
 (2) Bei jedem Gerichte muß durch Anschlag der Geschäftsverteilungsübersicht (§ 22) dafür gesorgt sein, daß sich jedermann über die Besetzung des Gerichtes und die Verteilung der Geschäfte unterrichten kann. Alle Räume des Gerichtes sind mit der Aufschrift ihrer Bestimmung zu versehen. An den Türen der Amtszimmer sind auch die Namen der dort beschäftigten Richter und sonstigen Bediensteten sowie die Stunden, die für den Parteienverkehr bestimmt sind (§ 24), anzugeben. Bei größeren Gerichten ist durch Anschlag kundzumachen, wo Zeugen ihre Gebühren anzusprechen haben, wo Gerichtskostenmarken zu erhalten sind, weiters, wann und wo Beglaubigungen vorgenommen werden.
 (3) Die Gerichtsabteilungen sollen neben den zugehörigen Geschäftsabteilungen und in der Nähe der ihnen zugewiesenen Verhandlungsräume untergebracht werden. Die Einlaufstelle und die Gerichtstafel sind tunlichst beim Eingang in das Gerichtsgebäude unterzubringen.
+
+## § 5
+<!-- {"label":"§ 5","id":"NOR12003849","since":"1959-06-05","amended_by":"BGBl. Nr. 130/1959"} -->
+
+**2. Kapitel.**
+**Leitung der Gerichte.**
+**§ 5. Allgemeiner Wirkungskreis des Gerichtsvorstehers.**
+(1) Der Gerichtsvorsteher (§ 1 Abs. 2) hat für die gesetzmäßige und schnelle Führung der richterlichen und sonstigen Geschäfte zu sorgen. Er hat sich durch zeitweilige Anwesenheit bei Verhandlungen, durch Einsicht in Akten und Geschäftsbehelfe, nötigenfalls durch die Abforderung von Berichten beständige Übersicht über den Geschäftsgang zu verschaffen, Verzögerungen und Weitläufigkeiten abzustellen und in allen Geschäftszweigen auf Ordnung und Genauigkeit zu dringen.
+(2) Der Gerichtsvorsteher hat über sämtliche bei Gericht bediensteten und verwendeten Personen die Aufsicht zu führen (§§ 25, 31, 41 GOG.), Beschwerden, die gegen diese Personen oder ihre Geschäftsführung erhoben werden, zu untersuchen und ihnen, soweit dies nicht anderen Stellen vorbehalten ist, abzuhelfen.
+(3) Wo die Geschäftsordnung verschiedene Möglichkeiten für die Geschäftsbehandlung zur Wahl stellt, hat der Gerichtsvorsteher die erforderlichen Anordnungen für eine zweckmäßige und tunlichst einheitliche Übung zu treffen.
+(4) Ausnahmsweise kann auf Antrag oder nach Anhörung des Gerichtsvorstehers der Oberlandesgerichtspräsident anordnen, daß außer den im V. Hauptstück vorgesehenen Vormerken den besonderen Bedürfnissen eines Gerichtes entsprechend besondere Geschäftsbehelfe geführt werden.
+(5) Der Gerichtsvorsteher hat ein Beeidigungsbuch, nach Bedarf mehrere solche Bücher zu führen, in die die Formeln für den Eid oder das Gelöbnis einzutragen sind, den Richter, Beamte im richterlichen Vorbereitungsdienst, nichtrichterliche Bedienstete, Schriftführer, Sachverständige, Dolmetsche usw. bei ihrer Ernennung oder Bestellung abzulegen haben. In dem Buche sind nach jeder Formel einige Blätter für die Unterschriften freizulassen. Nach der Beeidigung oder Angelobung hat der Beeidete (Angelobte) die Formel zu unterschreiben und der Gerichtsvorsteher die Beeidigung (Angelobung) durch einen Vermerk zu bestätigen. Wurde eine Ernennungs- oder Bestellungsurkunde ausgestellt, so hat der Gerichtsvorsteher auch darauf die Ablegung des Eides oder des Gelöbnisses zu beurkunden. Eine gesonderte Niederschrift ist nur über die Pflichtenangelobung der Vertragsbediensteten (§ 5 Abs. 3 Vertragsbedienstetengesetz 1948, BGBl. Nr. 86) aufzunehmen.
+(6) Der Präsident des Gerichtshofes hat die Wahlen in den Personalsenat zu leiten, die Sitzungen des Personalsenates einzuberufen und hier den Vorsitz zu führen.
 
 ## § 6
 <!-- {"label":"§ 6","id":"NOR12003850","since":"1953-01-01"} -->
@@ -63,6 +86,15 @@ language_status: "official"
 (3) Zu diesem Zwecke sind die Entscheidungen der Rechtsmittelgerichte dem Gerichtsvorsteher, und zwar, sofern er nicht für Haftsachen oder andere dringliche Sachen eine gegenteilige Anordnung trifft, unmittelbar von der Einlaufstelle vorzulegen. Gelangt eine Mitteilung von allgemeiner Bedeutung nicht an den Gerichtsvorsteher, sondern an eine andere bei Gericht bedienstete Person, so ist darüber dem Gerichtsvorsteher zu berichten.
 (4) Ausstellungen, Weisungen und Belehrungen höherer Dienststellen, die nur für einzelne Richter oder sonstige Bedienstete bestimmt sind, hat der Gerichtsvorsteher diesen vertraulich zur Kenntnis zu bringen.
 
+## § 10
+<!-- {"label":"§ 10","id":"NOR12003854","since":"1959-06-05","amended_by":"BGBl. Nr. 130/1959"} -->
+
+**§ 10. Besorgung der Justizverwaltungsgeschäfte.**
+(1) Die Justizverwaltungssachen werden vom Gerichtsvorsteher nach den Weisungen der vorgesetzten Justizverwaltungsbehörden besorgt (§ 73 Abs. 1 GOG.), soweit sie nicht nach dem Gesetz durch Senate oder Kommissionen zu erledigen sind (Art. 87 Abs. 2 Bundes-Verfassungsgesetz in der Fassung von 1929). Über die Befreiung vom Erfordernis der Ehemündigkeit hat jedoch der nach §§ 1 und 61 der ersten Durchführungsverordnung zum Ehegesetz zuständige Richter zu entscheiden.
+(2) Bei der Besorgung der Justizverwaltungsgeschäfte kann der Gerichtsvorsteher erforderlichenfalls die Mitwirkung der seiner Aufsicht unterstellten Richter und sonstigen Beamten in Anspruch nehmen. Sie sind in dieser Verwendung an seine Weisungen gebunden, haben die ihnen aufgetragenen Erhebungen zu führen und seine Entscheidung vorzubereiten.
+(3) Nach Erfordernis können sich die Präsidenten der Gerichtshöfe bei der Bearbeitung von Verwaltungsgeschäften auch der Hilfe von Richtern bedienen, die ausschließlich oder vorwiegend in Verwaltungssachen verwendet werden.
+(4) Die Justizverwaltungssachen sind in der Geschäftsabteilung des Gerichtsvorstehers zu bearbeiten, auch wenn sie durch Senate oder Kommissionen zu erledigen sind. Auch in diesen Fällen hat der Gerichtsvorsteher die Verfügungen zu treffen, die zur Vorbereitung der Beschlußfassung oder zur Durchführung der gefaßten Beschlüsse nötig sind.
+
 ## § 12
 <!-- {"label":"§ 12","id":"NOR12003856","since":"1953-01-01"} -->
 
@@ -80,6 +112,14 @@ language_status: "official"
 (6) Die Vorsteher der Justizanstalten (Präsidien der Gerichtshöfe I. Instanz) haben monatlich bis zum 15. des folgenden Monates dem Bundesministerium für Justiz einen Veränderungsausweis vorzulegen.
 (7) In der Geschäftsabteilung der Präsidenten der Gerichtshöfe I. und II. Instanz ist als Beilage zum Standesausweis eine Beschreibungsübersicht nach GeoForm. Nr. 1 zu führen. Hier sind die im § 13 Abs. 7 genannten Ausfertigungen der Dienstbeschreibung und die Abschriften der bei Amtsuntersuchungen nach § 97 Abs. 1 abgegebenen Äußerungen einzulegen sowie die zu Bewerbungsgesuchen abgegebenen Gutachten der Gerichtsvorsteher und Äußerungen der Präsidenten abschriftlich vorzumerken.
 (8) Der Standesausweis und die angeschlossenen Dienstbeschreibungen sind vertraulich zu behandeln. Der Bedienstete hat das Recht, seinen Standesausweis einzusehen und abzuschreiben.
+
+## § 14
+<!-- {"label":"§ 14","id":"NOR12003858","since":"1959-06-05","amended_by":"BGBl. Nr. 130/1959"} -->
+
+**§ 14. Ausschreibung der Richterposten, Bewerbungsgesuche.**
+(1) Jeder Bewerber um einen Richterposten hat seinem Gesuch die Nachweise über die Erfüllung der gesetzlichen Erfordernisse in Urschrift oder beglaubigter Abschrift anzuschließen. Ein Bewerber, der Hilfsrichter, Richter oder staatsanwaltschaftlicher Beamter ist, hat lediglich einen Standesbogen nach GeoForm. Nr. 3 anzuschließen, diesen in den Spalten 1 bis 4 auszufüllen und zu unterschreiben und das Gesuch im Dienstwege zu überreichen (§ 51 Abs. 2). Der Gerichtsvorsteher hat dem Standesbogen eine beglaubigte Abschrift der letzten Dienstbeschreibung anzuschließen und ein mit Gründen versehenes Gutachten über die Eignung des Bewerbers für die angesuchte Stelle abzugeben. Strebt der Bewerber die Versetzung zu einem anderen Gericht an, so hat sich der Gerichtsvorsteher auch über die Beweggründe dieser Bewerbung zu äußern. Der dem Bewerber vorgesetzte Präsident hat das Bewerbungsgesuch samt der Dienstbeschreibung und einer Abschrift der letzten bei einer Amtsuntersuchung nach § 97 Abs. 1 abgegebenen Äußerung an die zuständige Stelle zu leiten, wobei er sich über das Gutachten des Gerichtsvorstehers kurz zu äußern hat. Bei Bewerbung um einen Posten in einem anderen Oberlandesgerichtssprengel hat der Präsident des Gerichtshofes I. Instanz den Oberlandesgerichtspräsidenten zu verständigen.
+(2) Beim zuständigen Präsidium ist über die gesammelten Bewerbungsgesuche eine Übersicht nach GeoForm Nr. 4 anzulegen. Nach Beschlußfassung des Personalsenates sind die Bewerbungsgesuche mit einer Ausfertigung dieser Übersicht, mit dem Besetzungsvorschlag des Personalsenates und unter Anschluß von Belegen über die Bekanntmachung der Ausschreibung des Dienstpostens in den öffentlichen Blättern dem Präsidenten des übergeordneten Gerichtshofes und von diesem dem Bundesministerium für Justiz vorzulegen.
+(3) Der Personalsenat, dem ein Bewerbungsgesuch vorliegt, kann beschließen, eine neue Dienstbeschreibung zu verfassen oder beim zuständigen Personalsenat einzuholen.
 
 ## § 15
 <!-- {"label":"§ 15","id":"NOR12003859","since":"1953-01-01"} -->
@@ -112,6 +152,43 @@ Verwendung der Richter und Geschäftsverteilung.
 (5) Wegen Veränderungen im Personalstand (Wechsel von Richtern, längere Beurlaubung oder Erkrankung), wegen Überlastung oder zu geringer Beschäftigung einzelner Richter oder Senate oder aus anderen wichtigen Gründen kann die Geschäftsverteilung auch während des Jahres geändert werden.
 (6) Wird die Geschäftsverteilung geändert, so sollen Sachen, in denen bereits mündliche Verhandlungen stattfanden, tunlichst von dem bisherigen Vorsitzenden oder Einzelrichter zu Ende geführt werden. Wenn möglich, haben die Senate hiezu in derselben Zusammensetzung wie früher zusammenzutreten.
 (7) Ergibt sich, daß eine Sache, deren Bearbeitung in einer Abteilung begonnen wurde, nach der Geschäftsverteilung in eine andere gleichartige Abteilung gehört, so ist sie an diese Abteilung nur abzutreten, wenn es die Geschäftsbehandlung erleichtert. Sachen, in denen bereits mündliche Verhandlungen stattfanden, sollen von den bisherigen Vorsitzenden oder Einzelrichtern zu Ende geführt werden. Wenn eine Partei einen Antrag an eine bestimmte Gerichtsabteilung richtet, während die Erledigung offenbar einer anderen Abteilung zusteht, ist der Antrag schon von der Einlaufstelle an die nach der Geschäftsverteilung berufene Abteilung zu leiten.
+
+## § 18
+<!-- {"label":"§ 18","id":"NOR12003862","since":"1959-06-05","amended_by":"BGBl. Nr. 130/1959"} -->
+
+**§ 18. Geschäftsverteilung bei den Bezirksgerichten.**
+- 1. Streitsachen, auch Mandatssachen, Mahnklagen und Mahngesuche sind nach den Anfangsbuchstaben des Namens des Beklagten (des Erstbeklagten) oder, wenn es besondere Verhältnisse des Sprengels verlangen, mit Rücksicht auf den Wohnsitz des Beklagten nach örtlich abgegrenzten Gebieten zu verteilen. Doch können Rechtsachen bestimmter Art, wenn es für die Rechtsprechung förderlich ist, ohne Rücksicht auf die sonst maßgebenden Grundsätze der Geschäftsverteilung in einer Gerichtsabteilung (Fachabteilung) vereinigt werden. Die in den §§ 390 und 473 lit. a genannten Sachen sowie Anträge nach § 433 ZPO. sind wie Streitsachen zu verteilen. Nichtigkeitsklagen, Wiederaufnahmsklagen, Widerklagen, Klagen nach § 94 Abs. 1 und 2 JN., dann Klagen nach §§ 35 und 36 EO., sofern sie beim Titelgericht angebracht werden, das nicht zugleich Exekutionsgericht ist, gehören in die Abteilung des Haupt- oder Vorprozesses.
+- 2. Rechtstreitigkeiten aus Bestandsachen und wegen Räumung sind nach örtlich abgegrenzten Gebieten (Gemeinden, Stadtbezirken, Ortschaften, Straßenzügen u. dgl.) zu verteilen. Gerichtliche Aufkündigungen von Bestandverträgen und Anträge auf Erlassung von Aufträgen zur Übergabe oder Übernahme des Bestandgegenstandes können einem Richter übertragen oder denselben Richtern wie die Rechtstreitigkeiten aus Bestandsachen zugeteilt werden.
+- 3. Die richterlichen Geschäfte des Exekutionsvollzuges sollen womöglich nicht geteilt werden. Wenn eine Teilung unvermeidlich ist, hat sie bei Exekutionen auf das bewegliche Vermögen entweder mit Rücksicht auf den Wohnsitz des Verpflichteten nach örtlich abgegrenzten Gebieten oder nach dem Anfangsbuchstaben des Namens des Verpflichteten zu geschehen; Exekutionen auf das unbewegliche Vermögen sind mit Rücksicht auf die Lage der unbeweglichen Sache nach örtlich abgegrenzten Gebieten zu verteilen. Anträge auf Exekutionsbewilligung gehören beim Exekutionsgericht in die Exekutionsabteilung, wenn aber zum Vollzug ein anderes Gericht zuständig ist oder wenn ein Antrag auf zwangsweise Räumung von unbeweglichen und diesen gleichzuhaltenden Sachen gestellt wird, in die Gerichtsabteilung, in der der Exekutionstitel entstanden ist. Rechtsstreitigkeiten nach §§ 17 und 37 EO. und, wenn das Prozeßzugleich das Exekutionsgericht ist, Rechtsstreitigkeiten nach §§ 35 und 36 EO. sind von dem mit der Exekutionssache befaßten Richter zu bearbeiten, ebenso Anträge auf Ablegung des Offenbarungseides.
+- 4. Wenn ausnahmsweise eine Aufteilung der Grundbuchssachen nötig sein sollte, ist sie nach örtlich abgegrenzten Gebieten (Ortsgemeinden) vorzunehmen. Die Geschäfte, die mit der Urkundenhinterlegung, mit der Anlegung und Ergänzung des Grundbuches, mit agrarischen Operationen verbunden sind oder die Übereinstimmung zwischen Grundbuch und Kataster betreffen, sind in der Verteilung der Grundbuchssachen inbegriffen.
+- 5. Die übrigen Angelegenheiten der Gerichtsbarkeit außer Streitsachen sind nach örtlich abgegrenzten Gebieten oder nach dem Anfangsbuchstaben der Namen der Erblasser, Pflegebefohlenen, Wahlkinder oder der sonst vom Verfahren betroffenen Parteien zu verteilen. Diese Verteilung erstreckt sich auch auf alle in § 473 lit. b genannten Sachen. Erforderlichenfalls können Fachabteilungen gebildet werden. Die außerstreitigen Sachen nach dem Mietengesetz sind den mit Bestandstreitigkeiten befaßten Richtern zuzuteilen und nach den gleichen Grundsätzen wie die Rechtsstreitigkeiten aus Bestandsachen (Z. 2) zu verteilen. Der für Angelegenheiten in Außerstreitsachen einmal angenommene Verteilungsgrund soll tunlichst beibehalten werden.
+- 6. Strafsachen sind nach dem Anfangsbuchstaben des Namens des Beschuldigten (Erstbeschuldigten) oder mit Rücksicht auf den Tatort nach örtlich abgegrenzten Gebieten zu verteilen. Strafsachen bestimmter Art können in einer Fachabteilung vereinigt werden.
+- 7. Rechtshilfesachen sind in der Regel zu vereinigen, nötigenfalls nach den gleichen Grundsätzen wie Zivil- und Strafsachen zu verteilen.
+- 8. Justizverwaltungssachen dürfen, soweit sich aus § 10 Abs. 1 nicht etwas anderes ergibt, nicht geteilt werden.
+- 9. Die besonderen Vorschriften über die Verteilung der Jugend-, Jugendschutz- und der damit im Zusammenhang stehenden Vormundschaftssachen sowie der Geschäfte der Arbeitsgerichte bleiben unberührt.
+
+## § 19
+<!-- {"label":"§ 19","id":"NOR12003863","since":"1959-06-05","amended_by":"BGBl. Nr. 130/1959"} -->
+
+§ 19. Geschäftsverteilung bei den Gerichtshöfen I. Instanz.
+- 1. Für die Verteilung der Streitsachen, auch der Wechselsachen und der Nichtigkeitsbeschwerden gegen Erkenntnisse der Börsenschiedsgerichte gelten die Grundsätze des § 18 Z 1. Streitsachen nach dem Amtshaftungsgesetz sind stets einem Senat zuzuteilen. Doch können bei sehr großen Gerichtshöfen die Sachen der allgemeinen und der besonderen Gerichtsbarkeit (Handels- und Berggerichtsbarkeit) getrennt werden. Bei kleinen Gerichtshöfen sind Senats- und Einzelrichtersachen in einer Abteilung zu vereinigen.
+- 2. Anträge auf Exekutionsbewilligung gehören in die Gerichtsabteilung, in der der Exekutionstitel entstanden ist. Die Anträge auf Bewilligung der Exekution auf Grund ausländischer Exekutionstitel sind einer Streitabteilung zuzuweisen.
+- 3. Konkurse, Ausgleiche sowie Anträge auf Konkurseröffnung nach § 71 KO., dann Geschäftsaufsichten sind einem Senate zuzuweisen, dem im Falle der Zuständigkeit des Handelssenates (§ 64 KO., § 63 AusglO.) der Vorsitzende oder ein Mitglied des mit der Ausübung der Handelsgerichtsbarkeit betrauten Senates angehören soll.
+- 4. Die Geschäfte des Handels- und Genossenschaftsregisters sind in der Regel nicht zu teilen; wenn eine Teilung unvermeidlich ist, hat sie der Teilung des Handels(Genossenschafts)registers zu folgen.
+- 5. Für die Verteilung der Angelegenheiten der Gerichtsbarkeit außer Streitsachen und der Rechtshilfesachen gelten die Grundsätze des § 18 Z 5 und 7. Die Erledigung der außerstreitigen Rechtsachen ist einem Senate zuzuweisen, der aus den Berichterstattern (§ 38 GOG.), allenfalls unter Heranziehung anderer Mitglieder des Gerichtshofes gebildet wird. Bei großen Gerichten können auch Fachabteilungen (Fachrichter) für außerstreitige Sachen gewisser Art, zum Beispiel für Aufgebotsachen (§ 425) bestellt werden.
+- 6. Die Geschäfte des Gerichtshofes in Sachen der Arbeitsgerichte sollen womöglich nicht geteilt werden.
+- 7. Für die Verteilung der Strafsachen einschließlich der Vorerhebungen und Voruntersuchungen gelten die Grundsätze des § 18 Z 6. Alle Tilgungssachen sind in einer Abteilung zu vereinigen.
+- 8. Berufungen und Rekurse in bürgerlichen Rechtssachen und Berufungen und Beschwerden in Strafsachen sind, soweit nicht Fachabteilungen gebildet werden, nach den Gerichten I. Instanz, deren Entscheidung angefochten wird, zu verteilen. Die für die Berufungen getroffene Geschäftsverteilung gilt auch für die Entscheidung über die Ablehnung von Richtern der Bezirksgerichte und von Zuständigkeitsstreitigkeiten zwischen Bezirksgerichten in bürgerlichen Rechtssachen (§§ 23 und 47 JN.). Entscheidend für die Zuteilung ist das Gericht, das den Akt vorlegt. Widersprüche und Rekurse im Entmündigungsverfahren sind stets demselben Senat zuzuweisen. Ebenso ist mit der Entscheidung über Kostenbeschwerden in Strafsachen ein einziger Senat zu betrauen.
+- 9. Die besonderen Vorschriften über die Verteilung der Jugend-, Jugendschutz- und der damit im Zusammenhang stehenden Vormundschaftssachen bleiben unberührt.
+- 10. Ein oder mehrere Senate sind mit der Entscheidung über die Ablehnung von Richtern des Gerichtshofes nach § 23 JN. zu betrauen.
+- 11. Justizverwaltungssachen dürfen, sofern § 10 Abs. 1 nichts anderes bestimmt, nicht geteilt werden; doch kann der Präsident für Sachen, die nicht kraft besonderer Vorschrift vor besondere Senate und Kommissionen gehören, eine feste Einteilung für die vom Vizepräsidenten und von anderen Richtern des Gerichtshofes zu leistende Mitwirkung (§ 10 Abs. 2) treffen.
+
+## § 20
+<!-- {"label":"§ 20","id":"NOR12003864","since":"1959-06-05","amended_by":"BGBl. Nr. 130/1959"} -->
+
+§ 20. Geschäftsverteilung bei den Oberlandesgerichten.
+(1) Bei den Gerichtshöfen II. Instanz sind die Geschäfte nach denselben Grundsätzen wie bei den Gerichtshöfen I. Instanz zu verteilen.
+(2) Rechtsmittel in Amtshaftungssachen sind stets einem Senate zuzuteilen.
 
 ## § 21
 <!-- {"label":"§ 21","id":"NOR12003865","since":"1953-01-01"} -->
@@ -199,6 +276,23 @@ Die Nachtzeit (§ 100 ZPO., § 30 EO.) umfaßt die Stunden von 22 bis 6 Uhr.
 (3) Der Bedienstete der Geschäftsstelle hat in schwierigen Fällen sowie dann, wenn er ein Anbringen wegen Unzuständigkeit des Gerichtes oder mangels anderer gesetzlicher Voraussetzungen für unzulässig oder für unbegründet hält, die Weisung des Richters einzuholen. Der Richter kann das Anbringen selbst entgegennehmen, wobei der Bedienstete als Schriftführer verwendet werden kann; er kann auch anordnen, daß die Geschäftsstelle das Protokoll aufnimmt.
 (4) Über mündlich angebrachte Anträge, die die Geschäftsstelle selbständig erledigen kann (zum Beispiel § 56 Abs. 2 und 4 GOG.), ist kein Protokoll aufzunehmen; es genügt ein kurzer Vermerk in den Akten oder Geschäftsbehelfen.
 
+## § 35
+<!-- {"label":"§ 35","id":"NOR12003879","since":"1959-06-05","amended_by":"BGBl. Nr. 130/1959"} -->
+
+§ 35. Besondere Dienste der Geschäftsstelle.
+(1) Bei jedem Gericht ist auch für folgende Dienste vorzusorgen:
+- 1. Einlaufdienst (§ 37),
+- 2. Zustell- und Vollstreckungsdienst (§§ 39 ff.),
+- 3. Verwahrung der abgelegten Akten (Aktenlager, § 171),
+- 4. Verwahrung wichtiger Urkunden (Urkundenkasten, § 168),
+- 5. Geschäfte des Kostenbeamten, falls dieser nicht zugleich Leiter der Geschäftsabteilung ist (§ 209 Abs. 2),
+- 6. Geschäfte des Rechnungsführers,
+- 7. Verwaltung der Gerichtskostenmarken,
+- 8. Inventar- und Materialverrechnung.
+(2) Ob für diese Dienste eigene Geschäftsabteilungen gebildet werden oder ob ihre Besorgung (Beaufsichtigung) dem Leiter einer auch mit anderen Sachen befaßten Geschäftsabteilung anvertraut wird, hängt vom Umfange der zu besorgenden Geschäfte ab.
+(3) Die Grundbuchsführung wird mit den übrigen Geschäften für den Grundbuchsrichter in einer Geschäftsabteilung vereinigt. Der Leiter dieser Geschäftsabteilung ist der Grundbuchsführer im Sinne des § 7 GBG. und der §§ 135, 450 ff., 571 ff. In stark beschäftigten Grundbuchsabteilungen können die Geschäfte des Grundbuchsführers, unbeschadet der Dienstaufsicht des Leiters der Geschäftsabteilung (§ 49 Abs. 2), auf mehrere Beamte (§ 30 Abs. 4) zur selbständigen Besorgung aufgeteilt werden.
+(4) Die Führung des Handels- und Genossenschaftsregisters wird mit den übrigen Geschäften für den Registerrichter in einer Geschäftsabteilung vereinigt. Dieser Geschäftsabteilung liegt auch die Sammlung und Einreihung der Urkunden (Belege), die Führung der Beilagenbücher und Namenverzeichnisse (Nachschlageregister) und die Überwachung des Vollzuges der Verlautbarungen in den öffentlichen Blättern ob. Die Bestimmungen des Abs. 3 sind sinngemäß anzuwenden. Desgleichen wird die Führung des Schiffsregisters mit den übrigen Geschäften des Registerrichters in einer Geschäftsabteilung vereinigt.
+
 ## § 36
 <!-- {"label":"§ 36","id":"NOR12003880","since":"1953-01-01"} -->
 
@@ -235,6 +329,16 @@ Die Nachtzeit (§ 100 ZPO., § 30 EO.) umfaßt die Stunden von 22 bis 6 Uhr.
 (3) Die Vollzugsabteilung hat bei größeren Gerichten nach den Anordnungen des Gerichtsvorstehers auch den Verkehr zwischen den einzelnen Stellen des Gerichtes sowie zwischen dem Gericht und der Staatsanwaltschaft durch Abholen, Abtragen und Überbringen der Geschäftsstücke zu besorgen. Sie nimmt ferner die Verlautbarungen an der Gerichtstafel vor.
 (4) Der Präsident des Oberlandesgerichtes kann anordnen, daß der Vollstreckungs- und Zustelldienst für mehrere in demselben Gebäude untergebrachte Gerichte gemeinsam versehen wird (gemeinsame Vollzugsabteilung).
 
+## § 40
+<!-- {"label":"§ 40","id":"NOR12003884","since":"1959-06-05","amended_by":"BGBl. Nr. 130/1959"} -->
+
+**§ 40. Verwendung der Bediensteten im Vollstreckungs- und Zustelldienst.**
+(1) Der Vollzugsabteilung ist die erforderliche Anzahl von Kanzleibeamten, Vollstreckungsbeamten, Hilfsbeamten und Vertragsbediensteten zuzuteilen. Unter diese Kräfte sind die Geschäfte vom Leiter der Vollzugsabteilung (§ 39 Abs. 2) nach festem Plan zu verteilen. Im Bedarfsfalle kann die Vornahme schwierigerer Exekutionshandlungen ohne Rücksicht auf diese Verteilung den hiezu besonders geeigneten Beamten der Vollzugsabteilung, allenfalls Beamten auch anderer Abteilungen aufgetragen werden. Die Anordnung hiezu trifft der Gerichtsvorsteher oder der von ihm hiezu bestimmte Beamte.
+(2) Die Beschreibung und Schätzung von Liegenschaften und ihrem Zubehör ist von Beamten des gehobenen Fachdienstes oder Beamten des Fachdienstes vorzunehmen.
+(3) Alle übrigen Vollstreckungshandlungen sind von Vollstreckungsbeamten vorzunehmen. Kanzleibeamten dürfen sie nur übertragen werden, wenn Beamte des Vollstreckungsdienstes oder des Gefangenenaufsichtsdienstes bei Bezirksgerichten nicht zur Verfügung stehen, Hilfsbeamten oder Vertragsbediensteten nur aushilfsweise und nur, wenn sie vollkommen verläßlich und geeignet sind. Wenn es im Einzelfalle die Schwierigkeit der Vollstreckungshandlung erheischt, kann der Gerichtsvorsteher ihre Vornahme auch einem Beamten des gehobenen Fachdienstes oder des Fachdienstes (§ 29 Abs. 8) auftragen.
+(4) Die zwangsweise Veräußerung von Wertpapieren, die bei einer Verwahrungsabteilung erliegen, ist durch diese zu veranlassen.
+(5) Die dem Gericht obliegenden Zustelldienste sind durch Vollstreckungsbeamte, Hilfsbeamte und Vertragsbedienstete zu besorgen. Zu dringenden Zustellungen muß sich jeder Bedienstete der Geschäftsstelle verwenden lassen.
+
 ## § 41
 <!-- {"label":"§ 41","id":"NOR12003885","since":"1953-01-01"} -->
 
@@ -245,6 +349,32 @@ Die Nachtzeit (§ 100 ZPO., § 30 EO.) umfaßt die Stunden von 22 bis 6 Uhr.
 (4) Überdies ist jeder ständige Vollstrecker mit einem Abzeichen zu beteilen, das für gewöhnlich verdeckt, bei Vornahme der Vollstreckungshandlung aber sichtbar zu tragen ist. Wenn ein Bediensteter auf dem Vollstreckungsdienste scheidet, sind der Ausweis und das Abzeichen einzuziehen. Im Bedarfsfalle sind Ausweise und Abzeichen beim Oberlandesgerichtspräsidenten anzusprechen.
 (5) Den Vollstreckern ist das Dienstbuch für Vollstrecker zur Verfügung zu stellen. Sie haben, wenn sie sich zur Ausführung von Vollstreckungshandlungen begeben, das Dienstbuch mitzunehmen.
 
+## § 41a
+<!-- {"label":"§ 41a","id":"NOR12003886","since":"1959-06-05","amended_by":"BGBl. Nr. 130/1959"} -->
+
+§ 41a. Quittungshefte.
+(1) Über die Zahlungen, die ein Vollstrecker oder Zusteller in Empfang nimmt, sowie über Beträge und Gegenstände, die der Vollstrecker dem Verpflichteten abnimmt, ist eine amtliche Empfangsbestätigung auszustellen. Zu diesem Zwecke sind die Vollstrecker und Zusteller mit Quittungsheften nach GeoForm. Nr. 6 auszustatten. Jedes Heft enthält einen Umschlag und den Vordruck für 100 Empfangsbestätigungen und 100 abtrennbare Durchschriften. Für die Herstellung der Durchschriften ist doppelseitig eingefärbtes Farbpapier zu verwenden.
+(2) Die noch nicht verwendeten Quittungshefte hat der Gerichtsvorsteher zu verwahren und nach Bedarf dem Vollstrecker auszufolgen. Über die Verwendung hat der Gerichtsvorsteher einen Vormerk nach GeoForm. Nr. 6a zu führen; der Vormerk hat die Spalten:
+Jährlich fortlaufende Zahl, Tag der Gebarung, Gegenstand (Bezeichnung des Einlieferers oder Empfängers), Anzahl und Heftnummern der bezogenen, abgegebenen und vorhandenen Quittungshefte und die Empfangsbestätigung des Empfängers zu enthalten.
+(3) Jedes Quittungsheft ist bei der Abgabe an den Vollstrecker (Zusteller) mit der fortlaufenden Zahl des Vormerkes (zum Beispiel 116/57), dem Tag der Ausfolgung und bei dem hiefür auf dem Umschlag vorgesehenen Vordruck mit dem Namen des Vollstreckers (Zustellers) und der Zahl zu versehen, die angibt, wieviele Hefte der Vollstrecker (Zusteller) in diesem Jahre schon erhalten hat. Diese Zahl ist auch im Vormerk in der Gegenstandsspalte neben dem Namen des Empfängers ersichtlich zu machen. Bei der Ausfolgung eines Quittungsheftes ist festzustellen, ob alle Blätter vorhanden sind; dies ist auf dem Umschlag des Quittungsheftes zu vermerken. Quittungshefte dürfen nur durch den Gerichtsvorsteher bei der Buchhaltung des Oberlandesgerichtes angefordert werden. Der Vormerk über die Quittungshefte ist vom Gerichtsvorsteher durch zehn Jahre zu verwahren. Für die Verwahrung des Vorrates an Quittungsheften ist § 270 Abs. 1 sinngemäß anzuwenden.
+(4) Wurde eine Empfangsbestätigung verdorben, so sind die beiden zusammengehörigen Blätter zu durchkreuzen und im Quittungsheft zu belassen.
+(5) Weisen die Quittungshefte im Druck Mangel auf, so ist folgendes zu beachten:
+- a) Tragen nicht immer zwei aufeinanderfolgende Blätter die gleiche Blattzahl (ein Blatt fehlt), so ist das vorhandene Blatt mit dem Vermerk “ungültig” zu versehen und verbleibt im Quittungsheft;
+- b) fehlen Blattnummern überhaupt (beide Blätter einer Nummer), so ist dies durch einen vom Gerichtsvorsteher zu bestätigenden Vermerk auf dem Umschlag des Quittungsheftes festzustellen,
+- c) kommen die Blattnummern doppelt vor (zwei aufeinanderfolgende Blätter tragen mehrmals die gleiche Blattnummer), so sind die zweite und allenfalls folgenden weiteren Serien zu zwei Blättern der gleichen Blattnummer mit dem Vermerk “ungültig” zu versehen und im Quittungsheft zu belassen.
+(6) Ausgeschriebene Quittungshefte sind vom Leiter der Vollzugsabteilung einzuziehen. Er hat zu prüfen, ob das Quittungsheft vollständig ist, das heißt, ob alle Durchschriften der Empfangsbestätigungen einschließlich der mit ungültig bezeichneten oder verdorbenen Blätter vorhanden sind. Die Prüfung ist auf dem Umschlag des Quittungsheftes zu vermerken; dieser Vermerk ist vom Prüfer zu unterfertigen. Die ausgeschriebenen Quittungshefte sind vom Leiter der Vollzugsabteilung durch zehn Jahre zu verwahren.
+(7) Die Vornahme von Ausbesserungen im Quittungsheft ist unzulässig. Ergibt sich die Notwendigkeit hiezu, so ist eine neue Empfangsbestätigung auszustellen und die ursprüngliche als verdorben, wie oben ausgeführt, zu behandeln.
+(8) Das Abhandenkommen eines Quittungsheftes oder einzelner Blätter daraus ist sofort dem Präsidenten des Oberlandesgerichtes anzuzeigen.”
+
+## § 42
+<!-- {"label":"§ 42","id":"NOR12003887","since":"1959-06-05","amended_by":"BGBl. Nr. 130/1959"} -->
+
+§ 42. Ordnung des Vollstreckungs- und Zustelldienstes.
+(1) Stehen bei einem Gericht für den Außendienst mehrere Personen zur Verfügung, so sollen die Geschäfte unter sie nach örtlichen Gebieten aufgeteilt werden. Innerhalb des ihnen zugewiesenen örtlichen Gebietes sind die zur Verfügung stehenden Bediensteten sowohl als Vollstrecker als auch als Zusteller zu verwenden. Dies gilt auch dann, wenn der Vollstreckungsdienst von der Geschäftsabteilung des Exekutionsrichters besorgt wird.
+(2) Vollstreckungshandlungen und Zustellungen sind ohne Verzug, und zwar in der Regel nach der zeitlichen Reihenfolge ihrer Zuteilung an den Vollstrecker (Zusteller) vorzunehmen. Ein Abgehen von dieser Reihenfolge ergibt sich aus der Dringlichkeit einzelner Sachen oder aus der zweckdienlichen Verbindung mehrerer Amtshandlungen auf einem Gange.
+(3) Vollstrecker und Zusteller sind vom Leiter der Vollzugsabteilung (§ 39 Abs. 2), die Vollstrecker überdies vom Exekutionsrichter ständig zu überwachen und nötigenfalls zur Ausführung der einzelnen Aufträge gehörig anzuleiten. Der Leiter der Vollzugsabteilung hat insbesondere jeweils nach der Rückkehr eines Vollstreckers von einer Amtshandlung zu prüfen, ob das Quittungsheft ordentlich geführt und vollständig ist, ob die Angaben über die abgenommenen und übernommenen Beträge und Gegenstände im Bericht über die Amtshandlung und im Quittungsheft übereinstimmen und ob der Vollstrecker die Beträge und Gegenstände richtig und rechtzeitig erlegt oder an den betreibenden Gläubiger ausgefolgt, etwa noch nicht erlegte oder ausgefolgte aber bei sich hat. Mit dieser Prüfung ist die Prüfung der Gebühren des Vollstreckers (§§ 75 Abs. 4, 76 Abs. 2) zu verbinden. Um die Prüfung jeder Eintragung in den Quittungsheften zu sichern, hat sich der Leiter der Vollzugsabteilung jeweils die Nummer der letzten geprüften Empfangsbestätigung jedes Quittungsheftes vorzumerken.
+(4) Die für den Vollstreckungsdienst bestimmten Bediensteten sind, bevor sie selbständig verwendet werden, in diesen Dienst dadurch einzuführen, daß sie anderen Bediensteten bei der Vornahme solcher Amtshandlungen beigegeben werden. Die Bediensteten der Vollzugsabteilung haben sich mit den für ihren Dienst wichtigen Postvorschriften vertraut zu machen.
+
 ## § 43
 <!-- {"label":"§ 43","id":"NOR12003888","since":"1953-01-01"} -->
 
@@ -252,6 +382,16 @@ Die Nachtzeit (§ 100 ZPO., § 30 EO.) umfaßt die Stunden von 22 bis 6 Uhr.
 (1) Die für Verlautbarungen des Gerichtes bestimmte Tafel ist in der Nähe des Einganges in das Gerichtsgebäude derart anzubringen, daß die angeschlagenen Geschäftsstücke leicht gelesen werden können.
 (2) Der mit dem Anschlagdienst betraute Bedienstete hat auf dem zum Anschlag bestimmten Geschäftsstück und im Akt bei der Zustellverfügung den Tag zu beurkunden, an dem der Anschlag stattfindet, und den Tag zu vermerken, an dem die Anschlagefrist endet. Nach Ablauf der Anschlagefrist hat er das Geschäftsstück abzunehmen, den Tag der Abnahme darauf zu beurkunden und das Stück der Geschäftsabteilung zum Anschluß an den Akt zu übergeben.
 (3) Gegenstandslos gewordene Verlautbarungen sind von der Amtstafel zu entfernen.
+
+## § 44
+<!-- {"label":"§ 44","id":"NOR12003889","since":"1959-06-05","amended_by":"BGBl. Nr. 130/1959"} -->
+
+**7. Kapitel.**
+**Der besondere Schreibdienst.**
+**§ 44. Einrichtung eines besonderen Schreibdienstes.**
+(1) Bei allen Gerichten mit größerem Geschäftsumfang ist mit Genehmigung des Oberlandesgerichtspräsidenten ein besonderer Schreibdienst einzurichten. In diesem Dienste dürfen nur Bedienstete verwendet werden, die imstande sind, in sieben Stunden mindestens 23 Maschinschreibseiten samt Durchschlägen in befriedigender Form herzustellen. Ob diese Bediensteten sämtlich in gemeinsamen Schreibstuben vereinigt werden oder nicht, ist nach den besonderen Verhältnissen des Gerichtes zu bestimmen. Die Leitung des Schreibdienstes ist einem Beamten des Gerichtes zu übertragen.
+(2) Wo ein besonderer Schreibdienst besteht, sind alle Ausfertigungen, die in Maschinschrift mehr als zehn Zeilen erfordern oder die mit Durchschlägen herzustellen sind, vom Schreibdienste anzufertigen soweit nicht der Gerichtsvorsteher aus Gründen der Zweckmäßigkeit anderes anordnet. Mit Rücksicht auf eine zweckmäßige Geschäftsverteilung hat der Gerichtsvorsteher zu bestimmen, ob auch Ladungen und sonstige kurze Ausfertigungen vom Schreibdienste herzustellen sind. Gekürzte Ausfertigungen dürfen niemals, Briefumschläge und Zustellausweise nur ausnahmsweise und nur dann vom Schreibdienste hergestellt werden, wenn er auch die dazugehörigen Ausfertigungen besorgt.
+(3) Der Präsident des Oberlandesgerichtes kann anordnen, daß der Schreibdienst mehrerer in einem Gebäude untergebrachter Gerichte vereinigt wird. Ebenso kann im Einvernehmen zwischen dem Präsidenten des Oberlandesgerichtes und dem Oberstaatsanwalt der Schreibdienst eines Gerichtshofes mit der Staatsanwaltschaft vereinigt werden.
 
 ## § 45
 <!-- {"label":"§ 45","id":"NOR12003890","since":"1953-01-01"} -->
@@ -299,6 +439,25 @@ Die Nachtzeit (§ 100 ZPO., § 30 EO.) umfaßt die Stunden von 22 bis 6 Uhr.
 (2) Wer eine leitende oder beaufsichtigende Stelle innehat, ist verpflichtet, in seinem Wirkungskreise auf eine gesetz- und vorschriftsmäßige, möglichst rasche, zweckmäßige, tunlichst einfache und gleichmäßige Geschäftsführung zu dringen, den seiner Leitung und Aufsicht unterstellten Personen erforderlichenfalls die nötigen Weisungen und Belehrungen zu erteilen, Verstöße abzustellen und Übelstände, die er nicht abzustellen vermag, der zuständigen Stelle anzuzeigen.
 (3) Bei allen Geschäften ist größte Einfachheit, Einschränkung des Schreibwerkes und tunlichste Abkürzung des Verfahrens anzustreben.
 
+## § 50
+<!-- {"label":"§ 50","id":"NOR12003895","since":"1959-06-05","amended_by":"BGBl. Nr. 130/1959"} -->
+
+§ 50. Dienstverkehr innerhalb des Gerichtes.
+(1) Weisungen über die Ausführung einzelner Geschäfte und Belehrungen allgemeiner Art sind mündlich einzuholen und womöglich mündlich, allenfalls schriftlich in Schlagworten zu erteilen.
+(2) Die Richter und sonstigen Bediensteten eines Gerichtes verkehren untereinander und mit dem Gerichtsvorsteher urschriftlich ohne Vermittlung der Einlaufstelle (Ausnahmen §§ 71, 100, 135, 192, 449, 450, 617). Die Ausfertigung von Schreiben innerhalb des Gerichtes ist, abgesehen von Vorstandsverfügungen, Aufträgen an den Rechnungsführer u. dgl., unstatthaft. Die Übermittlung eines Aktes an eine Stelle innerhalb desselben Gerichtes wird dadurch angeordnet, daß die Bezeichnung dieser Stelle in den Akt gesetzt wird, zum Beispiel “Gerichtsvorsteher”, “Grundbuch”, “Pfändungsregister”, “staF.”. Hiedurch wird die benannte Stelle ersucht oder beauftragt, das nach der Sach- und Aktenlage Erforderliche vorzunehmen, oder zur Einsichtnahme aufgefordert (Einsichtsstück). Nötigenfalls ist der Zweck der Übersendung durch Schlagworte zu bezeichnen, zum Beispiel “staF. zur Antragsstellung”.
+(3) Der Richter oder sonstige Bedienstete, dem ein solches Einsichtsstück (Ersuchen oder Auftrag) zukommt, hat seine Einsichtnahme durch Tagesangabe und sein Namenszeichen, allenfalls durch Beifügen der Postzahl des Verzeichnisses, Registers usw. zu bestätigen, unter der dem Ersuchen (dem Auftrag) entsprochen, das weitere Verfahren eingeleitet wurde usw.
+
+## § 51
+<!-- {"label":"§ 51","id":"NOR12003896","since":"1959-06-05","amended_by":"BGBl. Nr. 130/1959"} -->
+
+**§ 51. Verkehr mit anderen Gerichten und sonstigen Dienststellen.**
+(1) Im Verkehr der Gerichte mit inländischen Behörden, Ämtern und Anstalten haben überflüssige Höflichkeitsausdrücke, wie “löblich”, “diensthöflich” usw., wegzubleiben. Im Verkehr mit kirchlichen Stellen sind die üblichen Formen zu beachten.
+(2) Berichte, Anfragen und Ersuchschreiben an den Obersten Gerichtshof und an das Bundesministerium für Justiz sind von den Gerichten, soweit nicht für einzelne Fälle anderes angeordnet ist, unmittelbar, also nicht im Wege der Zwischenstellen, vorzulegen; dies gilt insbesondere für die Vorlage von Anträgen auf Bestimmung oder Delegierung eines Gerichtes zur Durchführung eines Verfahrens in bürgerlichen Rechtssachen (§§ 28, 31, 111 JN.) an den Obersten Gerichtshof. In Justizverwaltungssachen ist, sofern im einzelnen Falle nicht anderes angeordnet wird, der Dienstweg einzuhalten.
+(3) In bürgerlichen Rechtssachen und in Strafsachen können die Gerichte mit den inländischen Zentralstellen und sonstigen Behörden unmittelbar in Verkehr treten; bei Beschwerden gegen andere Amtsstellen und, wenn sich das Gericht in Justizverwaltungssachen an eine Zentralstelle wenden will, ist der Dienstweg einzuhalten; für den Verkehr mit österreichischen Vertretungsbehörden im Ausland, mit fremden Vertretungsbehörden im Inland, mit exterritorialen Personen und mit ausländischen Behörden gelten die Bestimmungen der Rechtshilfe-Erlässe.
+(4) Bei Antwortschreiben an eine andere Dienststelle ist deren Geschäftszahl, bei Schreiben größeren Umfanges eine schlagwortartige Bezeichnung des Inhaltes (Betreff) an die Spitze zu setzen. Die Gerichtshofpräsidenten haben ihren Erlässen ein Schlagwort voranzustellen, unter dem sie bei den unterstehenden Gerichten in das Sachverzeichnis zum Jv-Register einzutragen sind (§ 517). Bei Ersuchschreiben um Vornahme von Erhebungen ist der Zweck des Ersuchens mitzuteilen, wenn dieser für die Art der Erhebungen von Wichtigkeit ist. An Gendarmerieposten sind nicht Ersuchschreiben, sondern dienstliche Aufforderungen zu richten.
+(5) Wenn zivilgerichtliche Akten zum Zwecke der Verfolgung einer strafbaren Handlung an die Staatsanwaltschaft abgetreten werden, ist im Übersendungsvermerk der Name der der strafbaren Handlung verdächtigen Person und des Geschädigten sowie die vermutete strafbare Handlung selbst anzugeben. Letzteres kann auch durch Verweisung auf die maßgebende Stelle des Aktes, die mit Farbstift bezeichnet wird, geschehen. Anzeigen, die zweifellos eine Übertretung betreffen, sind nicht an die Staatsanwaltschaft, sondern an das in Frage kommende Bezirksgericht zu richten.
+(6) Wird um die Übersendung von Akten der Verwaltungsbehörden ersucht, so ist das Beweisthema in Schlagworten anzuführen.
+
 ## § 52
 <!-- {"label":"§ 52","id":"NOR12003897","since":"1953-01-01"} -->
 
@@ -308,6 +467,16 @@ Die Nachtzeit (§ 100 ZPO., § 30 EO.) umfaßt die Stunden von 22 bis 6 Uhr.
 (3) Notwendige Zurechtweisungen sind ohne Heftigkeit und unter Vermeidung jeder verletzenden Äußerung zu erteilen. Gegen unbotmäßige Personen sind die gesetzlichen Zwangs- und Strafmittel zur Herstellung der Ordnung anzuwenden.
 (4) Die Anredeworte “Herr”, “Frau” und “Fräulein” sind sowohl im mündlichen Verkehr als auch in der Anschrift auf dem Umschlage der Gerichtsbriefe und im Eingang von Schreiben, die an einzelne Personen gerichtet sind, zu verwenden, soweit hievon nicht gegenüber Jugendlichen nach der Landessitte abzusehen ist. Bei der Anrede und in der Anschrift ist jeder Person der ihr gesetzlich zukommende Titel oder die ihr nach Beruf und Lebensstellung zukommende oder verkehrsübliche Bezeichnung zu geben. Im Spruche der richterlichen Urteile und Beschlüsse sind Anredeworte und Titel mit Ausnahme der akademischen Grade nicht zu gebrauchen.
 (5) Ehemalige Richter oder Staatsanwälte, die als Parteienvertreter (Verteidiger) vor Gericht erscheinen, sind nicht mit ihrem früheren Amtstitel, Rechtsanwälte in Ausübung ihres Berufes nicht mit besonderen Titeln (Professor usw.) anzusprechen.
+
+## § 53
+<!-- {"label":"§ 53","id":"NOR12003898","since":"1959-06-05","amended_by":"BGBl. Nr. 130/1959"} -->
+
+**§ 53. Gerichtssprache und Schreibweise.**
+(1) Die Gerichtssprache ist deutsch. Besondere Bestimmungen über die Zulassung einer anderen Sprache als zusätzlicher Amtssprache bleiben unberührt.
+(2) Die Ausdrucksweise des Gerichtes sei kurz und klar. Bei der mündlichen Verkündung von gerichtlichen Verfügungen und von Entscheidungsgründen, dann bei der Erteilung von Rechtsmittelbelehrungen ist darauf Bedacht zu nehmen, daß das Verkündete von den Beteiligten verstanden wird.
+(3) In der schriftlichen Erledigung sind entbehrliche Fremdwörter und eine von der Umgangssprache abweichende Amtssprache zu vermeiden; die Erledigung muß verständlich, die Ausdrucksweise richtig und der Würde des Gerichtes angepaßt sein. Ausführungen, die nicht zur Sache gehören oder jemanden ohne Not verletzen könnten, sind unzulässig.
+(4) Im schriftlichen Verkehr dürfen nur übliche und allgemein verständliche Abkürzungen angewendet werden. Gesetze und Verordnungen sind mit den amtlich festgesetzten oder in der Wissenschaft anerkannten Abkürzungen zu bezeichnen. Gerichtliche und behördliche Entscheidungen, Zuschriften usw. sind durch Angabe der Geschäftszahl zu bezeichnen; ihre Tagesangabe ist nur beizusetzen, wo sie wichtig ist.
+(5) Bei Anführung der Namen ist auf richtig Schreibweise zu achten; in Strafsachen ist die Schreibweise des Namens der Beschuldigten im Zweifel durch Standesurkunden festzustellen.
 
 ## § 54
 <!-- {"label":"§ 54","id":"NOR12003899","since":"1953-01-01"} -->
@@ -370,6 +539,18 @@ Die Nachtzeit (§ 100 ZPO., § 30 EO.) umfaßt die Stunden von 22 bis 6 Uhr.
 (2) (Anm.: Aufgehoben durch VfGH, BGBl. Nr. 95/1954)
 (3) (Anm.: Aufgehoben durch VfGH, BGBl. Nr. 95/1954)
 
+## § 61
+<!-- {"label":"§ 61","id":"NOR12003906","since":"1959-06-05","amended_by":"BGBl. Nr. 130/1959"} -->
+
+**§ 61. Benützung des Telegraphen, des Fernsprechers, des Fernschreibers und des Rundfunks durch das Gericht.**
+(1) Vom Gericht ist der Telegraph zu benützen, wenn dringende Dienstesrücksichten es erfordern oder wenn eine Schädigung von Parteien anders nicht abgewendet werden kann. Unter dieser Voraussetzung kann die Anordnung einer Verhaftung oder Enthaftung, die Zustimmung zu einer Beerdigung, die Anordnung, Verlegung oder Abberufung einer Tagsatzung, der Widerruf einer Ladung usw. im telegraphischen Weg erfolgen. Im Exekutionsverfahren kann eine telegraphische Benachrichtigung stattfinden, wenn infolge von Einstellungs- oder Aufschiebungsanträgen oder gerichtlichen Entscheidungen die Ausführung unmittelbar bevorstehender Exekutionsschritte unterbleiben soll oder wenn unter den Parteien des Exekutionsverfahrens Veränderungen stattfinden, deren sofortige Berücksichtigung für die Gültigkeit von Exekutionsschritten oder zur Verhütung von Verwicklungen und Erschwerungen des Verfahrens notwendig ist.
+(2) Auf Antrag einer Partei, welche die Kosten unter Verzicht auf einen Ersatzanspruch auf sich nimmt, können auch andere gerichtliche Mitteilungen telegraphisch erfolgen. In Telegrammen ist das absendende Gericht nur in der Unterschrift zu nennen; Ort und Zeit der Aufgabe sind vom Gerichte nicht anzuführen.
+(3) Dem Fernsprechverkehr dürfen sich die Gerichte nur mit Zustimmung des Präsidenten des Oberlandesgerichtes anschließen. Der Fernsprechweg ist innerhalb des Ortsnetzes zur Ersparung von Schreibwerk und von Botengängen so oft als tunlich zu benützen. Unter den Voraussetzungen der Abs. 1 und 2 sind aber auch Ferngespräche mit anderen Orten zulässig.
+(4) Die Parteien können sich des Fernsprechers zu Mitteilungen an die Geschäftsstelle oder zu Anfragen im Sinne des § 55 Abs. 5 bedienen. Anträge, über die das Gericht zu entscheiden hat, dürfen durch den Fernsprecher nicht gestellt werden; Auskünfte über den Grundbuchsstand sowie aus den öffentlichen Registern werden fernmündlich nicht erteilt.
+(5) Der Gerichtsvorsteher hat einen Bediensteten zu bestimmen, der von fernmündlichen Mitteilungen die in Betracht kommende Stelle verständigt, so daß während der Geschäftsstunden alle Gerichts- und Geschäftsabteilungen im Fernsprechweg erreichbar sind.
+(6) Die Gerichte, die dem Fernschreibverkehr angeschlossen sind, haben sich in dringenden Fällen, vor allem wenn hiedurch höhere Telegraphen- oder Fernsprechgebühren erspart werden, des Fernschreibers zu bedienen.
+(7) Mitteilungen, denen allgemeine Verbreitung zu geben ist, zum Beispiel in Verbrechenssachen, in denen die Unterstützung durch alle von der Sache Unterrichteten erwünscht ist, können durch den Rundfunk verlautbart werden. Zu diesem Zwecke hat das Gericht den Wortlaut der Verlautbarung dem Präsidenten des Gerichtshofes I. Instanz - nötigenfalls auf dem kürzesten Wege - zur Genehmigung vorzulegen. Solche Verlautbarungen müssen in volkstümlicher Form, in kurzen Sätzen, unter Vermeidung jedes Amtsstils, ohne Anführung von Geschäftszahlen, Paragraphen usw. abgefaßt sein.
+
 ## § 62
 <!-- {"label":"§ 62","id":"NOR12003907","since":"1953-01-01"} -->
 
@@ -388,6 +569,35 @@ Die Nachtzeit (§ 100 ZPO., § 30 EO.) umfaßt die Stunden von 22 bis 6 Uhr.
 (5) Bei der handschriftlichen Unterfertigung muß der Name des Unterfertigenden erkennbar sein. Wo handschriftliche Fertigung vorgeschrieben ist, ist der Gebrauch von Stampiglien unzulässig. Im inneren Gerichtsverkehr genügt statt der Unterschrift das Namenszeichen (gekürzte Unterschrift). Wenn eine Partei, die nicht schreiben kann, ein Protokoll gar nicht oder nur mit ihrem Handzeichen unterfertigt (§ 213 ZPO., § 105 StPO.), hat der Schriftführer ihren Namen beizufügen.
 (6) Alle Ausfertigungen müssen deutlich und leserlich sein. Ihre äußere Form muß ihrer Wichtigkeit entsprechen und der Würde des Gerichtes angemessen sein. Wenn eine Ausfertigung unleserlich, lückenhaft oder mit wesentlichen Fehlern behaftet war, ist sie auf Antrag oder von Amts wegen, allenfalls auf Anordnung der höheren Instanz, gegen eine verbesserte Ausfertigung umzutauschen.
 (7) Ausfertigungen sind auf der Schreibmaschine mit schwarzem Farbband und Farbpapier, wenn Schreibmaschinen nicht zur Verfügung stehen, mit Tinte, nötigenfalls (besonders bei Verwendung von Formblättern) im Durchdruckverfahren mit Tintenstift und Farbpapier herzustellen; sie können auf mechanischem oder chemischem Wege oder durch Druck vervielfältigt werden. Auf den Schreibmaschinen dürfen nicht mehr Durchschläge hergestellt werden, als sich in leserlicher Art herstellen lassen. Farbbänder und Farbpapier sind rechtzeitig zu erneuern. Wenn Formblätter im Durchdruckverfahren ausgefüllt werden, ist darauf zu achten, daß der Vordruck der einzelnen Blätter genau übereinander liegt. Ausfertigungen sind nicht mit engem, sondern mit vollem Zeilenabstand zu schreiben, wenn nicht bei Ausfüllung von Formblättern die Einhaltung des vollen Zeilenabstandes unmöglich ist. Durchscheinendes Papier ist nur auf einer Seite zu beschreiben.
+
+## § 64
+<!-- {"label":"§ 64","id":"NOR12003909","since":"1959-06-05","amended_by":"BGBl. Nr. 130/1959"} -->
+
+**9. Kapitel.**
+**Formblätter, Stampiglien, Gerichtssiegel.**
+**§ 64. Formblätter.**
+(1) Für Geschäfte oft vorkommender Art sind die von der Justizverwaltung aufgelegten und von der Strafanstalt Stein hergestellten Formblätter zu verwenden.
+(2) Den Gerichten ist gestattet, auf dem Wege chemischer Vervielfältigung nach ihren Bedürfnissen amtliche Formblätter durch die Anführung des Gerichtes oder ähnliche kleine Zusätze zu ergänzen oder Formblätter nach den in den amtlichen Formbüchern enthaltenen Mustern selbst herzustellen.
+(3) Mit Zustimmung des Präsidenten des Gerichtshofes I. Instanz können die Gerichte auf gleichem Wege auch andere, ihren besonderen Bedürfnissen entsprechende Formblätter selbst herstellen. Der Präsident hat dafür zu sorgen, daß derlei Formblätter, wenn sie den Bedürfnissen oder den Dienstvorschriften nicht mehr entsprechen, außer Gebrauch gesetzt werden.
+(4) Zur Herstellung anderer als der amtlich aufgelegten Formblätter durch den Druck ist die Genehmigung des Bundesministeriums für Justiz erforderlich.
+(5) Gerichte mit starkem Geschäftsgange können bei der Bestellung (§ 65) beantragen, daß auf Briefumschlägen, Rückscheinen, Ladungen und anderen viel gebrauchten Formblättern die Anschrift des Gerichtes gedruckt wird.
+(6) Die Gebarung mit den Formblättern obliegt den mit der Führung der Materialverwaltung betrauten Bediensteten nach den hiefür geltenden besonderen Bestimmungen.
+(7) (Anm.: Aufgehoben durch Z 36, BGBl. Nr. 130/1959)
+
+## § 65
+<!-- {"label":"§ 65","id":"NOR12003910","since":"1959-06-05","amended_by":"BGBl. Nr. 130/1959"} -->
+
+**§ 65. Bestellung der Formblätter.**
+(1) Jedes Gericht muß mit den jeweils geltenden Verzeichnissen der Formblätter versehen sein.
+(2) Im April jedes Jahres haben die Gerichte ihren Bedarf an Formblättern für das nächste Kalenderjahr unter sorgfältiger Berücksichtigung der Vorräte und des zu erwartenden Verbrauches zu ermitteln und im Wege des Oberlandesgerichtspräsidenten bis 20. April bei der Strafanstalt Stein anzusprechen; für die Bestellung von Briefumschlägen, von Aktensäcken, von Umschlägen für Beilagen und Beratungsprotokolle und von Rückscheinbriefumschlägen ist das GeoForm. Nr. 10a, für die Bestellung der sonstigen Formblätter das GeoForm. Nr. 10 zu verwenden. Die Bestellungen sind auf das unbedingt erforderliche Maß einzuschränken; Formblätter, die voraussichtlich nicht oder nur in vereinzelten Fällen verwendet werden, sind nicht zu bestellen. Der Bestellschein ist mit zwei Durchschriften auszufertigen; Urschrift und Durchschriften sind dem Oberlandesgerichtspräsidenten vorzulegen. Dieser prüft die Notwendigkeit des Bedarfes, ändert erforderlichenfalls die Bestellung, sendet die Urschrift an das Gericht zurück und leitet eine Durchschrift an die Strafanstalt Stein weiter. Die zweite Durchschrift behält der Oberlandesgerichtspräsident zurück; sie dient der Prüfung der von der Strafanstalt Stein vorzulegenden Rechnung.
+(3) Die GeoForm. Nr. 6, 62 und 64 sind bei der Buchhaltung des Oberlandesgerichtes anzufordern; das GeoForm. Nr. 5 ist beim Präsidenten des Oberlandesgerichtes anzusprechen
+(4) Der Bestellschein hat zu enthalten:
+- 1. die Bezeichnung der Formblätter mit den Nummern des amtlichen Verzeichnisses,
+- 2. den vorhandenen Vorrat,
+- 3. die Höhe der Bestellung beides nach Stück,
+- 4. die Gesamtmenge der bestellten Stücke und die Unterschrift des Gerichtsvorstehers; hiebei ist anzugeben: bei GeoForm. Nr. 13, ob gewöhnlich oder als Kartenbrief, bei den GeoForm. Nr. 78 und 82, in welcher Farbe (§ 381 Abs. 3), bei den GeoForm. Nr. 62 und 63, ob Groß- oder Kleinformat, bei GeoForm. Nr. 50, ob mit oder ohne Rückschein. Wenn ein Formblatt mit der Anschrift des Gerichtes oder mit einem anderen Zusatz versehen werden soll, sind der Wortlaut und die Stelle des Zusatzes am Formblatt genau zu bezeichnen.
+(5) Wenn bei einem Gericht im Laufe des Jahres ein unvorhergesehener Bedarf an Formblättern eintritt, kann im Wege des Oberlandesgerichtes (Abs. 2) an die Strafanstalt Stein eine Nachbestellung gerichtet werden.
+(6) Die Strafanstalt Stein übermittelt zu jeder Lieferung einen Lieferschein und einen Empfangschein. Nach Eintreffen der Lieferung ist ihre Vollständigkeit an der Hand der Urschrift des Bestellscheines zu prüfen. Die Formblätter sind in die Vorräte einzureihen, der bestätigte Empfangschein ist der Strafanstalt einzusenden. Der Lieferschein ist aufzubewahren. Die Strafanstalt legt die mit den Empfangscheinen belegte Rechnung der Buchhaltung des Oberlandesgerichtes zur Zahlung vor.
 
 ## § 66
 <!-- {"label":"§ 66","id":"NOR12003911","since":"1953-01-01"} -->
@@ -472,6 +682,21 @@ Für die Richtigkeit der Ausfertigung der Leiter der Geschäftsabteilung:
 (2) Von auswärtigen Amtshandlungen mit Ausnahme der zehr- oder ganggeldpflichtigen Amtshandlungen ist, wenn es die Umstände nicht unmöglich machen, dem Gerichtsvorsteher vorher Anzeige zu erstatten.
 (3) Amtshandlungen außerhalb des Gerichtshauses sind in der Regel von dem nach der Geschäftsverteilung sonst zu diesen Geschäften berufenen Richter vorzunehmen. Geschäfte, die am Gerichtsorte regelmäßig durch Beamte des gehobenen Fachdienstes, des Fachdienstes oder des Kanzleidienstes besorgt werden, sind ihnen, auch wenn sie außerhalb des Gerichtsortes vorgenommen werden müssen, zu übertragen, soweit nicht etwas anderes nach § 33 Abs. 5 geboten ist.
 
+## § 73
+<!-- {"label":"§ 73","id":"NOR12003918","since":"1959-06-05","amended_by":"BGBl. Nr. 130/1959"} -->
+
+**A. Gebühren für auswärtige Amtshandlungen nach der Reisegebührenvorschrift.**
+**§ 73. Geltendmachung und Bestimmung der Gebühr.**
+(1) Wenn aus Anlaß einer auswärtigen Amtshandlung Gebühren nach der Reisegebührenvorschrift (RGV.) erwachsen, ist zu unterscheiden, ob die Gebühren
+- a) vom Bundesschatz, sei es von der Justizverwaltung, sei es von einer anderen Dienststelle des Bundes endgültig oder vorschußweise für eigene oder fremde Rechnung oder
+- b) aus einem Kostenvorschuß zu zahlen sind.
+(2) Im Falle des Abs. 1 lit. a hat der Bedienstete längstens bis zum Ende des der Beendigung der auswärtigen Amtshandlung folgenden Monates eine eigenhändig gefertigte Reiserechnung nach GeoForm. Nr. 11 zu legen; wird eine gemeinsame Reiserechnung für mehrere auswärtige Amtshandlungen gelegt (Abs. 3), so beginnt die Frist mit der Beendigung der letzten auswärtigen Amtshandlung. Die Rechnung ist vom Gerichtsvorsteher mit dem Vermerk zu versehen, ob die auswärtige Dienstverrichtung nach den bestehenden Vorschriften notwendig war und im Sinne der Bestimmungen der RGV. durchgeführt wurde. Die Rechnung ist unverzüglich der Buchhaltung des Oberlandesgerichtes zu übersenden. Die erforderlichen Verfügungen zur Auszahlung erläßt der Oberlandesgerichtspräsident. Gegen seine Entscheidung kann binnen 14 Tagen nach der Verständigung im Dienstwege die Berufung eingebracht werden, über die das Bundesministerium für Justiz entscheidet. Die Auszahlung obliegt dem Gericht, von dem die Amtshandlung vorgenommen wurde.
+(3) Eine gemeinsame Reiserechnung kann erstattet werden,
+- a) wenn an einer Amtshandlung mehrere Personen (Richter und Schriftführer) teilnehmen oder
+- b) wenn ein Richter oder sonstiger Bediensteter innerhalb eines Kalendermonates mehrere auswärtige Amtshandlungen vornimmt, auch wenn die letzte auswärtige Amtshandlung erst im nächsten Kalendermonat endet.
+(4) Wenn für Dienstverrichtungen im Dienstort außerhalb des Amtsgebäudes nur der tarifmäßige Fahrpreis eines Massenbeförderungsmittels vergütet oder das Kilometergeld bezahlt werden soll, entfällt die Vorlage einer Reiserechnung. In diesem Falle bestimmt der Gerichtsvorsteher die Gebühr und erteilt die erforderlichen Aufträge zu ihrer Berichtigung.
+(5) Im Falle des Abs. 1 lit. b ist die Reisegebühr in den Bericht über den Vollzug der Amtshandlung, am Schlusse des Protokolls oder in einer besonderen beim Akte verbleibenden Rechnung (allenfalls nach GeoForm. Nr. 11) zu verrechnen. Die Gebühr ist vom Gerichtsvorsteher zu bestimmen (auch wenn er selbst empfangsberechtigt ist) und aus dem Kostenvorschuß anzuweisen. Gegen den Bestimmungsbeschluß können binnen 14 Tagen nach der Verständigung die Parteien und die Bediensteten Berufung ergreifen, worüber der Oberlandesgerichtspräsident entscheidet.
+
 ## § 74
 <!-- {"label":"§ 74","id":"NOR12003919","since":"1953-01-01"} -->
 
@@ -517,6 +742,18 @@ Ausweise, wiederkehrende Berichte, statistischer Dienst.
 § 90. Geschäftsausweise der Oberlandesgerichte.
 (1) Die Oberlandesgerichte haben jährlich bis 15. April einen Ausweis über ihre Tätigkeit in Zivil- und Justizverwaltungssachen nach GeoForm. Nr. 17 und 20, ferner einen Ausweis über ihre Tätigkeit in Strafsachen nach GeoForm. Nr. 21 in einfacher Ausfertigung, je eine Ausfertigung der von den Gerichtshöfen I. Instanz vorgelegten Übersichten über die Tätigkeit der Bezirksgerichte (§ 89 Abs. 1), endlich je eine Ausfertigung der von ihnen selbst hergestellten Gesamtübersichten über die Tätigkeit der Gerichtshöfe I. Instanz (§ 89 Abs. 2) dem Bundesministerium für Justiz vorzulegen. Hiezu hat der Präsident des Oberlandesgerichtes den Beschluß des Gerichtshofes über den nach § 82 GOG. zu erstattenden Bericht und über die allenfalls vom Oberlandesgericht aus Anlaß der Vorlage der Geschäftsausweise zu treffenden Verfügungen einzuholen. Dieser Beschluß ist in einem nach § 36 GOG. zusammengesetzten Senate zu fassen.
 (2) Je eine Ausfertigung seiner eigenen Ausweise hat das Oberlandesgericht dem Österreichischen statistischen Zentralamt bis 15. April zu übersenden.
+
+## § 91
+<!-- {"label":"§ 91","id":"NOR12003936","since":"1959-06-05","amended_by":"BGBl. Nr. 130/1959"} -->
+
+**§ 91. Sonstige wiederkehrende Ausweise und Berichte.**
+(1) Außer den Geschäftsausweisen und den an anderen Stellen dieser Geschäftsordnung oder in anderweitigen Vorschriften vorgesehenen wiederkehrenden Berichten sind folgende Ausweise in wiederkehrenden Zeiträumen zu erstatten:
+- a) Die Vorsteher der Gerichtshofgefängnisse (§ 621) haben am ersten Werktag jedes Monates eine Übersicht über den Belag des Gefangenhauses am letzten Tag des Vormonates unmittelbar dem Bundesministerium für Justiz vorzulegen.
+- b) Die Vorsteher der mit Strafsachen befaßten Gerichte haben jährlich bis 31. Jänner einen Ausweis über die im abgelaufenen Jahr im Gefangenhaus angehaltenen Personen nach dem Muster Geo. Nr. 23 in einer Ausfertigung unmittelbar dem Oberlandesgerichtspräsidenten vorzulegen. Bei den Gerichtshöfen hat dieser Ausweis auch die Gefangenen der Bezirksgerichte am Gerichtshoforte zu umfassen. Nur in Wien haben die Vorsteher der Bezirksgerichte mit eigenem Gefangenhaus selbständige Ausweise zu verfassen, die durch den vorgesetzten Präsidenten vorzulegen sind.
+- c) Die Arbeitsgerichte und die Schiedsgerichte der Sozialversicherung haben jährlich bis 31. Jänner Geschäftsausweise nach GeoForm. Nr. 24 und 25 in einfacher Ausfertigung dem Präsidenten des Gerichtshofes I. Instanz vorzulegen. Der Präsident hat die Ausweise zu prüfen, über die Tätigkeit der Arbeitsgerichte und der Schiedsgerichte besondere Gesamtübersichten herstellen zu lassen und bis 15. März zwei Ausfertigungen dem Oberlandesgericht und die Ausweise der Arbeitsgerichte und Schiedsgerichte an das Österreichische statistische Zentralamt zu übersenden. Das Oberlandesgericht hat eine Ausfertigung der Übersicht seinem Bericht an das Bundesministerium für Justiz (§ 90 Abs. 1) anzuschließen.
+- d) Die Präsidenten der Gerichtshöfe I. Instanz haben nach Feststellung der Geschäftsverteilung für das kommende Jahr den Entwurf der Geschäftsverteilungsübersicht (§ 22) dem Oberlandesgerichtspräsidenten vorzulegen. In gleicher Weise haben die Oberlandesgerichtspräsidenten den Entwurf der Geschäftsverteilungsübersicht für das Oberlandesgericht dem Bundesministerium für Justiz vorzulegen. Die Vorsteher der Bezirksgerichte haben jährlich bis 28. Dezember eine Ausfertigung der Geschäftsverteilungsübersicht für das kommende Jahr dem Präsidenten des übergeordneten Gerichtshofes vorzulegen.
+(2) Außerdem haben die Gerichtsvorsteher die Ausweise vorzulegen, deren Erstattung ihnen für Zwecke der Justizverwaltung in besonderen Erlässen vom Bundesministerium für Justiz oder vom Oberlandesgerichtspräsidenten aufgetragen wurde.
+(3) Die im § 84 Abs. 2 AusstreitG. angeordnete Übersendung halbjährlicher Verzeichnisse frommer Vermächtnisse hat im Hinblick auf die Vorschrift des § 132 Abs. 2 lit. c zu entfallen.
 
 ## § 92
 <!-- {"label":"§ 92","id":"NOR12003937","since":"1953-01-01"} -->
