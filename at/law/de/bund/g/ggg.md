@@ -362,14 +362,14 @@ E. FEHLBETRÄGE UND HAFTUNG
 (5) Wurde in den Fällen der Selbstberechnung (§ 11 Grunderwerbsteuergesetz 1987) die gerichtliche Eintragungsgebühr bei dem für die Erhebung der Grunderwerbsteuer zuständigen Finanzamt nicht oder in zu geringer Höhe entrichtet, so ist von den zur Zahlung verpflichteten Personen neben der fehlenden Gebühr ein Mehrbetrag von 50% des ausstehenden Betrages zu erheben; der Mehrbetrag darf jedoch 3 000 S nicht übersteigen. Für den Fehlbetrag sowie den Mehrbetrag haftet als Bürge und Zahler mit den zur Zahlung der Gebühr verpflichteten Personen der im § 11 Abs. 1 des Grunderwerbsteuergesetzes 1987 angeführte Parteienvertreter, der den Schriftsatz, durch dessen Überreichung der Anspruch des Bundes auf die Eintragungsgebühr begründet wurde, verfaßt oder überreicht hat.
 
 ## Art. 1 § 31a
-<!-- {"label":"Art. 1 § 31a","id":"NOR12035853","since":"1992-01-01","amended_by":"BGBl. Nr. 694/1991"} -->
+<!-- {"label":"Art. 1 § 31a","id":"NOR12038183","since":"1995-10-01","amended_by":"BGBl. Nr. 521/1995"} -->
 
-Neufestsetzung von Gebühren und
-Bemessungsgrundlagen
-§ 31a. Der Bundesminister für Justiz hat durch Verordnung die in diesem Bundesgesetz und dessen Tarif angeführten festen Gebühren sowie die in den §§ 16, 17 und 19 Abs. 3 angeführten Bemessungsgrundlagen neu festzusetzen, sobald und soweit sich der vom Österreichischen Statistischen Zentralamt verlautbarte Verbraucherpreisindex 1986 oder der an seine Stelle tretende Index gegenüber der für Jänner 1992 verlautbarten und in der Folge gegenüber der der letzten Festsetzung zugrunde gelegten Indexzahl um mehr als 10 vH geändert hat. Die neuen Beträge sind aus den Beträgen dieses Bundesgesetzes und dessen Tarifs im Verhältnis der Veränderung der für Jänner 1992 verlautbarten Indexzahl zu der für die Neufestsetzung maßgebenden Indexzahl zu berechnen, jedoch auf volle zehn Schilling abzurunden.
+Neufestsetzung von Gebühren und Bemessungsgrundlagen
+§ 31a. (1) Der Bundesminister für Justiz hat durch Verordnung die in diesem Bundesgesetz und dessen Tarif angeführten festen Gebühren sowie die in den §§ 16, 17 und 19 Abs. 3 angeführten Bemessungsgrundlagen neu festzusetzen, sobald und soweit sich der vom Österreichischen Statistischen Zentralamt verlautbarte Verbraucherpreisindex 1986 oder der an seine Stelle tretende Index gegenüber der für Jänner 1992 verlautbarten und in der Folge gegenüber der der letzten Festsetzung zugrunde gelegten Indexzahl um mehr als 10 vH geändert hat. Die neuen Beträge sind aus den Beträgen dieses Bundesgesetzes und dessen Tarifs im Verhältnis der Veränderung der für Jänner 1992 verlautbarten Indexzahl zu der für die Neufestsetzung maßgebenden Indexzahl zu berechnen, jedoch auf volle zehn Schilling abzurunden; sie gelten ab dem der Verlautbarung durch das Österreichische Statistische Zentralamt folgenden übernächsten Monatsersten.
+(2) Die festen Gebührenbeträge in den Tarifposten 1, 2 und 3 für die Gebührenstufe über 5 Millionen Schilling sind bei der Neufestsetzung der Gebühren - zusätzlich zu den Änderungen nach Abs. 1 - jeweils auch um die Beträge zu erhöhen bzw. zu vermindern, um die die in der vorangehenden Gebührenstufe angeführten Beträge geändert werden.
 
 ## Art. 1 § 32
-<!-- {"label":"Art. 1 § 32","id":"NOR12037932","since":"1995-05-01","amended_by":"BGBl. Nr. 25/1995"} -->
+<!-- {"label":"Art. 1 § 32","id":"NOR12038194","since":"1995-10-01","amended_by":"BGBl. Nr. 600/1995"} -->
 
 F. EINBRINGUNG
 § 32. Für die Einbringung der Gerichts- und Justizverwaltungsgebühren gelten die Bestimmungen des Gerichtlichen Einbringungsgesetzes 1962.
@@ -1096,6 +1096,18 @@ Dieses Bundesgesetz tritt mit dem 1. Jänner 1992 in Kraft. Es ist auf alle Schr
 
 **(Anm.: aus BGBl. Nr. 20/1991, zu § 32, BGBl. Nr. 501/1984)**
 § 2. Soweit in diesem Bundesgesetz auf Bestimmungen anderer Bundesgesetze verwiesen wird, sind diese in ihrer jeweils geltenden Fassung anzuwenden.
+
+## Art. 5
+<!-- {"label":"Art. 5","id":"NOR12160315","since":"1995-10-01"} -->
+
+**Artikel V**
+**Inkrafttreten, Übergangsbestimmungen, Verweisungen, Vollziehungsklausel**
+**(Anm.: aus BGBl. Nr. 521/1995, zu § 31a, BGBl. Nr. 501/1984)**
+(Anm.: Abs. 1 Inkrafttretensbestimmung)
+(2) Die Regelung des § 31a Abs. 2 GGG gilt auch für die mit Wirkung vom 1. Dezember 1994 festgesetzten Gebührenbeträge der Gebührenstufe über 5 Millionen Schilling, jedoch nicht für Eingaben und Amtshandlungen, bezüglich deren der Anspruch auf die Gebühr vor dem Inkrafttreten der ersten in Durchführung des § 31a Abs. 2 GGG ergehenden Verordnung begründet worden ist. Diese Durchführungsverordnung kann bereits vor dem Inkrafttreten dieses Bundesgesetzes erlassen werden; sie darf jedoch frühestens mit 1. Oktober 1995 in Kraft treten.
+(3) § 31a GGG ist für den in Artikel IV Z 2 lit. c dieses Bundesgesetzes zahlenmäßig angeführten Betrag mit der Maßgabe anzuwenden, daß Ausgangsgrundlage für die Neufestsetzung der in dieser Gesetzesstelle angeführten Gebühr die für August 1994 verlautbarte Indexzahl des vom Österreichischen Statistischen Zentralamt veröffentlichten Verbraucherpreisindex 1986 ist.
+(4) Soweit in diesem Bundesgesetz auf Bestimmungen anderer Bundesgesetze verwiesen wird, sind diese in ihrer jeweils geltenden Fassung anzuwenden.
+(Anm.: Abs. 5 Vollziehungsklausel)
 
 ## Art. 6
 <!-- {"label":"Art. 6","id":"NOR12033572","since":"1985-01-01"} -->
