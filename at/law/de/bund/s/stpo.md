@@ -929,6 +929,16 @@ Nimmt der Staatsanwalt später die vorbehaltene Verfolgung wieder auf, so ist ei
 **IV. Prüfung von Handschriften**
 § 135. Entstehen Zweifel über die Echtheit einer Urkunde oder soll ermittelt werden, von wessen Hand eine bestimmte Schrift herrührt, so kann eine Vergleichung mit unzweifelhaft echten Schriftstücken durch einen oder zwei Sachverständige vorgenommen werden.
 
+## § 136
+<!-- {"label":"§ 136","id":"NOR12030435","since":"1989-01-01","amended_by":"BGBl. Nr. 597/1988"} -->
+
+**V. Verfahren bei Untersuchungen wegen strafbarer Handlungen gegen die Sicherheit des Verkehrs mit Geld, Wertpapieren und Wertzeichen**
+**(BGBl. Nr. 423/1974, Art. I Z. 38)**
+§ 136. (1) In Fällen strafbarer Handlungen gegen die Sicherheit des Verkehrs mit Geld, Wertpapieren und Wertzeichen hat der Untersuchungsrichter die Stücke, die den Gegenstand der Untersuchung bilden, in der Regel an das Bundesministerium für Finanzen zu senden, um den Befund über ihre Echtheit oder Unechtheit und die weitere Auskunft zu erhalten, in welcher Art die Fälschung geschehen ist, ob vorbereitete Werkzeuge benützt worden sind, die die Vervielfältigung erleichtern, endlich ob und wo solche gefälschte Stücke bereits vorgekommen sind. (BGBl. Nr. 423/1974, Art. I Z. 39)
+(2) Ebendahin sind auch nach gänzlich beendigtem strafgerichtlichen Verfahren die Falsifikate samt allen von der strafbaren Handlung herrührenden Werkzeugen, Materialien und anderen dazugehörigen Gegenständen einzuschicken. Sobald diese Gegenstände zu einer neuerlichen strafgerichtlichen Amtshandlung nötig werden, sind sie zurückzuverlangen.
+(3) Bei Fälschungen von Noten oder Kreditpapieren der Oesterreichischen Nationalbank haben sich die Untersuchungsrichter unmittelbar an diese Bank, bei Fälschungen von inländischem Metallgeld an die Münze Österreich Aktiengesellschaft zu wenden und ebendahin nach beendigtem Verfahren auch die Falsifikate einzusenden.
+(4) Wegen Erlangung des Befundes über gefälschtes ausländisches Geld oder solche Kreditpapiere hat sich der Untersuchungsrichter unmittelbar an das Bundesministerium für Justiz zu wenden.
+
 ## § 137
 <!-- {"label":"§ 137","id":"NOR12030436","since":"1975-12-31"} -->
 
