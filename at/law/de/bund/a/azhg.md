@@ -220,7 +220,7 @@ der für sie jeweils nach Abs. 3 in Betracht kommenden Entlohnungsgruppe.
 § 15a. Die Vollziehung dieses Teiles obliegt, soweit der Zuständigkeitsbereich des Bundesministers für Landesverteidigung betroffen ist, dem Heerespersonalamt. Die Entscheidung über Berufungen obliegt dem Bundesminister für Landesverteidigung.
 
 ## § 16
-<!-- {"label":"§ 16","id":"NOR40031470","since":"2002-07-01","amended_by":"BGBl. I Nr. 87/2002"} -->
+<!-- {"label":"§ 16","id":"NOR40048825","since":"2003-12-31","amended_by":"BGBl. I Nr. 130/2003"} -->
 
 **2. TEIL**
 BESONDERE HILFELEISTUNGEN AN HINTERBLIEBENE
@@ -229,7 +229,7 @@ BESONDERE HILFELEISTUNGEN AN HINTERBLIEBENE
 **Auslobung**
 § 16. (1) Der zuständige Bundesminister hat den Bund durch Auslobung (§ 860 ABGB) zu verpflichten, nach diesem Bundesgesetz Hinterbliebenen nach entsendeten Personen eine besondere Hilfeleistung zu erbringen. Diese Auslobung ist durch Kundmachung im Bundesgesetzblatt II zu verlautbaren.
 (2) Zuständiger Bundesminister nach Abs. 1 ist der zur Durchführung einer Entsendung nach § 3 KSE-BVG zuständige Bundesminister.
-(3) Entsendete Personen im Sinne des 2. Teiles dieses Bundesgesetzes sind Personen, die zur Teilnahme an Maßnahmen gemäß § 1 Z 1 lit. a bis c KSE-BVG in das Ausland entsendet sind.
+(3) Entsendete Personen im Sinne des 2. Teiles dieses Bundesgesetzes sind Personen, die zur Teilnahme an Maßnahmen gemäß § 1 lit. a bis d KSE-BVG in das Ausland entsendet sind.
 (4) Hinterbliebene im Sinne dieses Bundesgesetzes sind Ehegatten und Kinder, für die die entsendete Person zu sorgen hatte, wenn ihnen durch deren Tod der Unterhalt entgangen ist.
 
 ## § 17
@@ -239,12 +239,12 @@ BESONDERE HILFELEISTUNGEN AN HINTERBLIEBENE
 § 17. Als besondere Hilfeleistung ist eine einmalige Geldleistung an Hinterbliebene der entsendeten Person vorgesehen.
 
 ## § 18
-<!-- {"label":"§ 18","id":"NOR40031472","since":"2002-07-01","amended_by":"BGBl. I Nr. 87/2002"} -->
+<!-- {"label":"§ 18","id":"NOR40048826","since":"2003-12-31","amended_by":"BGBl. I Nr. 130/2003"} -->
 
 **Voraussetzungen für die Hilfeleistung**
-§ 18. (1) Der Bund hat die besondere Hilfeleistung an Hinterbliebene zu erbringen, wenn die entsendete Person im Auslandseinsatz
-- 1. in unmittelbarer Ausübung ihrer Pflichten im Auslandseinsatz oder
-- 2. durch ein Ereignis, das in einem örtlichen, zeitlichen und ursächlichen Zusammenhang mit den für den Auslandseinsatz maßgebenden gefährlichen Verhältnissen steht,
+§ 18. (1) Der Bund hat die besondere Hilfeleistung an Hinterbliebene zu erbringen, wenn die entsendete Person
+- 1. in unmittelbarer Ausübung ihrer Pflichten im Auslandseinsatz oder bei einer im Ausland stattfindenden Übung oder Ausbildungsmaßnahme nach § 1 Z 1 lit. d KSE-BVG oder
+- 2. durch ein Ereignis, das in einem örtlichen, zeitlichen oder ursächlichen Zusammenhang mit den für den Auslandseinsatz maßgebenden gefährlichen Verhältnissen steht,
 zu Tode kommt.
 (2) Wenn der Tod der entsendeten Person durch Selbstmord eingetreten ist, besteht kein Anspruch auf die besondere Hilfeleistung.
 
@@ -371,7 +371,7 @@ bezogenen Bereitstellungsprämien rückzuerstatten.
 § 31. Soweit in diesem Bundesgesetz auf andere Bundesgesetze verwiesen wird, sind diese in der jeweils geltenden Fassung anzuwenden.
 
 ## § 32
-<!-- {"label":"§ 32","id":"NOR40048836","since":"2003-12-01","amended_by":"BGBl. I Nr. 130/2003"} -->
+<!-- {"label":"§ 32","id":"NOR40049143","since":"2003-12-31","amended_by":"BGBl. I Nr. 130/2003"} -->
 
 **Inkrafttreten**
 § 32. (1) Dieses Bundesgesetz tritt mit Ausnahme von § 12 Abs. 4 mit 1. April 1999 in Kraft.
@@ -383,7 +383,7 @@ und § 15 in der Fassung des Bundesgesetzes BGBl. I Nr. 30/2001 treten mit 1. Ap
 (6) Der Titel, die Überschriften vor § 1, die §§ 16 bis 24 samt Überschriften, die §§ 25 bis 29 sowie die Überschrift des 3. Teiles in der Fassung des Bundesgesetzes BGBl. I Nr. 87/2002 treten mit 1. Juli 2002 in Kraft.
 
 ## § 33
-<!-- {"label":"§ 33","id":"NOR40048837","since":"2003-12-01","amended_by":"BGBl. I Nr. 130/2003"} -->
+<!-- {"label":"§ 33","id":"NOR40049144","since":"2003-12-31","amended_by":"BGBl. I Nr. 130/2003"} -->
 
 **Außerkrafttreten von Rechtsvorschriften**
 § 33. (1) Mit Inkrafttreten dieses Bundesgesetzes tritt das Bundesgesetz über Auslandseinsatzzulagen für Angehörige österreichischer Einheiten, die auf Ersuchen internationaler Organisationen zur Hilfeleistung in das Ausland entsandt werden, BGBl. Nr. 365/1991, in der Fassung des Bundesgesetzes BGBl. Nr. 43/1995, außer Kraft.
