@@ -2284,6 +2284,16 @@ Die Anwartschaft (Pension) darf das im § 132 Abs. 5 und den darauf beruhenden R
 § 192. (1) Die §§ 23 und 44 Abs. 1 Z 1 bis 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 106/1999 treten mit 1. Oktober 1999 in Kraft.
 (2) § 110 Abs. 1 und 2 ASVG in der am 30. September 1999 geltenden Fassung ist dann weiterhin auf zivilgerichtliche Verfahren oder auf Exekutionsverfahren (§ 10 Abs. 3 des Gerichtsgebührengesetzes) anzuwenden, wenn die Klage, der verfahrenseinleitende Antrag, die Rechtsmittelschrift oder der Exekutionsantrag vor dem 1. Oktober 1999 bei Gericht angebracht wurde.
 
+## § 193
+<!-- {"label":"§ 193","id":"NOR12117814","since":"1999-08-20","amended_by":"BGBl. I Nr. 174/1999"} -->
+
+**Schlußbestimmungen zum Bundesgesetz BGBl. I Nr. 174/1999 (27. Novelle)**
+§ 193. (1) Es treten in Kraft:
+- 1. mit 1. August 1999 die §§ 7 Abs. 2 Z 2, 13 Abs. 1 Z 5 und Abs. 3, 19 Abs. 1 Z 1 lit. f und g sowie Abs. 2, 26 Abs. 1 Z 1 lit. d und e, 35 Abs. 1, 53 Abs. 1 Z 2 und 3, 55 Abs. 4, 55a, 79 Abs. 1 und 3, 84 in der Fassung der Z 19, 90 Abs. 2 Z 2, 93 Abs. 1 in der Fassung der Z 23 sowie die Überschrift zu § 191 in der Fassung des Bundesgesetzes BGBl. I Nr. 174/1999;
+- 2. mit 1. Jänner 2000 § 57 Abs. 1 und 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 174/1999;
+- 3. rückwirkend mit 1. Jänner 1999 die §§ 6 Abs. 4, 22 Abs. 5 und 6, 30a samt Überschrift, 84 in der Fassung der Z 20, 85 samt Überschrift, 93 Abs. 1 in der Fassung der Z 22, Abs. 3a und 4 sowie 151a und die Überschrift zu Abschnitt VI des Ersten Teiles in der Fassung des Bundesgesetzes BGBl. I Nr. 174/1999.
+(2) § 75 samt Überschrift tritt mit Ablauf des 31. Juli 1999 außer Kraft.
+
 ## Art. 2
 <!-- {"label":"Art. 2","id":"NOR12161195","since":"1990-07-01"} -->
 
