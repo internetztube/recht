@@ -861,7 +861,7 @@ Die Anwendung gelinderer Mittel ist aufzuheben, sobald ihre Voraussetzungen nich
 - d) wenn der Vollzug einer verhängten Freiheitsstrafe begonnen hat.
 
 ## Art. 1 § 89
-<!-- {"label":"Art. 1 § 89","id":"NOR12048852","since":"1987-01-01","amended_by":"BGBl. Nr. 325/1986"} -->
+<!-- {"label":"Art. 1 § 89","id":"NOR12052114","since":"1994-01-01","amended_by":"BGBl. Nr. 532/1993"} -->
 
 C. Beschlagnahme.
 § 89. (1) Die Finanzstrafbehörde hat mit Bescheid die Beschlagnahme von verfallsbedrohten Gegenständen und von Gegenständen, die als Beweismittel in Betracht kommen, anzuordnen, wenn dies zur Sicherung des Verfalls oder zur Beweissicherung geboten ist. Der Bescheid ist dem anwesenden Inhaber des in Beschlag zu nehmenden Gegenstandes bei der Beschlagnahme zuzustellen; ist der Inhaber nicht anwesend, so ist der Bescheid nach § 23 des Zustellgesetzes zu hinterlegen.
@@ -1547,7 +1547,7 @@ C. Besondere Bestimmungen.
 (2) Im Zollgrenzbezirk für verfallen erklärte Sachen, die raschem Verderben unterliegen, sind von Organen der Zollgrenzdienststellen auf kurzem Weg bestmöglich zu verwerten.
 
 ## Art. 1 § 175
-<!-- {"label":"Art. 1 § 175","id":"NOR12050707","since":"1991-01-01","amended_by":"BGBl. Nr. 465/1990"} -->
+<!-- {"label":"Art. 1 § 175","id":"NOR12052695","since":"1994-01-01","amended_by":"BGBl. Nr. 799/1993"} -->
 
 IX. Hauptstück.
 Vollzug der Freiheitsstrafen (Ersatzfreiheitsstrafen).
@@ -1624,7 +1624,7 @@ Vollzug der Freiheitsstrafen (Ersatzfreiheitsstrafen).
 § 184. Für Personen, die zum Zeitpunkt des Antrittes einer Ersatzfreiheitsstrafe das 19. Lebensjahr noch nicht vollendet haben, gelten die Bestimmungen des Jugendgerichtsgesetzes 1988 über den Jugendstrafvollzug sinngemäß.
 
 ## Art. 1 § 185
-<!-- {"label":"Art. 1 § 185","id":"NOR12049675","since":"1989-01-01","amended_by":"BGBl. Nr. 599/1988"} -->
+<!-- {"label":"Art. 1 § 185","id":"NOR12052696","since":"1994-01-01","amended_by":"BGBl. Nr. 799/1993"} -->
 
 XI. Hauptstück.
 Kosten des Strafverfahrens und des Strafvollzuges.
@@ -1754,11 +1754,11 @@ Zu den §§ 24 und 26.
 (4) Das Ablehnungsschreiben ist nicht zum Strafakt zu nehmen, sondern daraus ein neuer Akt zu bilden; das Recht zur Einsicht in diesen Akt steht nur dem Staatsanwalt und der Finanzstrafbehörde zu.
 
 ## Art. 1 § 199
-<!-- {"label":"Art. 1 § 199","id":"NOR12043230","since":"1959-01-01"} -->
+<!-- {"label":"Art. 1 § 199","id":"NOR12052362","since":"1994-01-01","amended_by":"BGBl. Nr. 526/1993"} -->
 
 Zum IV. Hauptstück.
 § 199. (1) Der Beschuldigte kann zur Unterstützung seines Verteidigers einen Wirtschaftstreuhänder beiziehen.
-(2) Für den Wirtschaftreuhänder (Anm.: richtig: Wirtschaftstreuhänder) gelten § 39 Abs. 2, § 40, § 41 Abs. 1, § 44 Abs. 2 und § 45 StPO. sinngemäß. Er kann gleich einem Verteidiger an mündlichen Verhandlungen teilnehmen. Zu Anträgen und Willenserklärungen für den Vertretenen und zur Ausführung von Rechtsmitteln ist er nicht berechtigt.
+(2) Für den Wirtschaftstreuhänder gelten § 39 Abs. 1 und 2, § 40, § 44 Abs. 2 und § 45 StPO sinngemäß. Er kann gleich einem Verteidiger an mündlichen Verhandlungen teilnehmen. Zu Anträgen und Willenserklärungen für den Vertretenen und zur Ausführung von Rechtsmitteln ist er nicht berechtigt.
 
 ## Art. 1 § 200
 <!-- {"label":"Art. 1 § 200","id":"NOR12043231","since":"1976-01-01","amended_by":"BGBl. Nr. 335/1975"} -->
@@ -2147,6 +2147,17 @@ ARTIKEL III.
 **Bestimmungen für den Bereich des landesgesetzlichen Abgabenstrafrechtes.**
 § 254. (1) Für den Bereich des landesgesetzlichen Abgabenstrafrechtes gilt das VStG. 1950. Die Verjährungsfrist des ersten Satzes des § 31 Abs. 2 des VStG. 1950 gilt jedoch nur insoweit, als durch Landesgesetz nicht anderes bestimmt ist. Die §§ 37, 39 und 50 des VStG. 1950 sind von den Organen der Gemeinden ohne eigenes Statut nicht anzuwenden.
 (2) Die Regelung des Abs. 1 gilt nicht für jene Fälle, in denen zur Durchführung des Strafverfahrens in erster Instanz gemäß Artikel 97 Abs. 2 des B.-VG. eine Finanzstrafbehörde des Bundes zuständig ist. In diesen Fällen gelten für das Verfahren in allen Instanzen die verfahrensrechtlichen Bestimmungen des Artikels I dieses Bundesgesetzes.
+
+## Art. 4
+<!-- {"label":"Art. 4","id":"NOR12160676","since":"1994-01-01"} -->
+
+**Artikel IV**
+**Inkrafttreten und Schlußbestimmungen (Anm.: zu § 199, BGBl. Nr. 129/1958)**
+(Anm.: Abs. 1 Inkrafttretensbestimmung)
+(Anm.: Abs. 2 bis 4 betrifft StPO)
+(Anm.: Abs. 5 betrifft StPO und JGG)
+(Anm.: Abs. 6 bis 8 betrifft StPO)
+(9) Verweisungen in diesem Bundesgesetz auf andere Rechtsvorschriften des Bundes sind als Verweisungen auf die jeweils geltende Fassung zu verstehen. Wird in anderen Bundesgesetzen auf Bestimmungen verwiesen, an deren Stelle mit dem Inkrafttreten dieses Bundesgesetzes neue Bestimmungen wirksam werden, so sind diese Verweisungen auf die entsprechenden neuen Bestimmungen zu beziehen.
 
 ## Art. 4 § 256
 <!-- {"label":"Art. 4 § 256","id":"NOR12050408","since":"1989-10-01","amended_by":"BGBl. Nr. 375/1989"} -->
