@@ -44,14 +44,14 @@ language_status: "official"
 §5. Für den Ehegatten eines Staatsbürgers, der in einem Dienstverhältnis zu einer inländischen Gebietskörperschaft steht und seinen Dienstort im Ausland hat (Auslandsbeamter), gilt unbeschadet der §§22 Abs.2 und 3, 37 Abs.2 und 41 Abs.2 für Belange dieses Bundesgesetzes Wien als Hauptwohnsitz, sofern er Fremder ist, mit dem Auslandsbeamten in dauernder Haushaltsgemeinschaft lebt und keinen Hauptwohnsitz im Inland hat. Das gleiche gilt sinngemäß für den Ehegatten eines Staatsbürgers, der in einem Dienstverhältnis zur Bundeskammer der gewerblichen Wirtschaft steht und seinen Dienstort im Ausland hat.
 
 ## § 6
-<!-- {"label":"§ 6","id":"NOR12064224","since":"1993-07-31","amended_by":"BGBl. Nr. 521/1993"} -->
+<!-- {"label":"§ 6","id":"NOR12066730","since":"1998-08-15","amended_by":"BGBl. I Nr. 123/1998"} -->
 
 **ABSCHNITT II**
 **ERWERB DER STAATSBÜRGERSCHAFT**
 §6. Die Staatsbürgerschaft wird erworben durch
 - 1. Abstammung (Legitimation) (§§7, 7a und 8); (BGBl. Nr.202/1985, Art.I Z2)
 - 2. Verleihung (Erstreckung der Verleihung) (§§10 bis 24);
-- 3. Dienstantritt als Ordentlicher Universitätsprofessor oder als Ordentlicher Hochschulprofessor (§25 Abs.1); (BGBl. Nr.202/1985, Art.I Z3)
+- 3. Dienstantritt als Universitäts(Hochschul)professor (§25 Abs.1);
 - 4. Erklärung (§25 Abs.2);
 - 5. Anzeige (§58c).
 
@@ -248,10 +248,10 @@ sofern die Kinder minderjährig, ledig und nicht infolge der Entziehung der Staa
 §24. Die Wiederaufnahme eines Verleihungsverfahrens darf aus den im §69 Abs.1 lit.b und c AVG1950, BGBl. Nr.172, genannten Gründen nur bewilligt oder verfügt werden, wenn der Betroffene hiedurch nicht staatenlos wird.
 
 ## § 25
-<!-- {"label":"§ 25","id":"NOR12066118","since":"1997-08-20","amended_by":"BGBl. I Nr. 109/1997"} -->
+<!-- {"label":"§ 25","id":"NOR12066731","since":"1998-08-15","amended_by":"BGBl. I Nr. 123/1998"} -->
 
-**Dienstantritt als Universitätsprofessor, als Ordentlicher Universitätsprofessor oder als Ordentlicher Hochschulprofessor**
-§ 25. (1) (Verfassungsbestimmung) Ein Fremder, der nicht die Staatsangehörigkeit eines Landes besitzt, dessen Angehörigen Österreich auf Grund eines Staatsvertrages im Rahmen der europäischen Integration dieselben Rechte für den Berufszugang zu gewähren hat wie österreichischen Staatsbürgern, erwirbt die Staatsbürgerschaft durch den Eintritt in ein öffentlich-rechtliches Dienstverhältnis als Universitätsprofessor (§ 21 des Bundesgesetzes über die Organisation der Universitäten, BGBl. Nr. 805/1993) oder als Ordentlicher Universitätsprofessor (§ 26 des Universitäts-Organisationsgesetzes, BGBl. Nr. 258/1975) an einer inländischen Universität oder als Ordentlicher Hochschulprofessor an der Akademie der bildenden Künste in Wien oder an einer inländischen Kunsthochschule.
+**Dienstantritt als Universitäts(Hochschul)professor**
+§ 25. (1) (Verfassungsbestimmung) Ein Fremder, der nicht die Staatsangehörigkeit eines Landes besitzt, dessen Angehörigen Österreich auf Grund eines Staatsvertrages im Rahmen der europäischen Integration dieselben Rechte für den Berufszugang zu gewähren hat wie österreichischen Staatsbürgern, erwirbt die Staatsbürgerschaft durch den Eintritt in ein öffentlich-rechtliches Dienstverhältnis als Universitäts(Hochschul)professor (§ 154 Z 1 lit. a und Z 2 lit. a des Beamten-Dienstrechtsgesetzes 1979, BGBl. Nr. 333) an einer inländischen Universität, an der Akademie der bildenden Künste in Wien oder an einer inländischen Kunsthochschule.
 (2) Unter den Voraussetzungen des § 10 Abs. 1 Z 2 bis 8 erwerben durch die Erklärung, der Republik als getreue Staatsbürger angehören zu wollen, vom Dienstantritt des Universitäts-(Hochschul)Professors an die Staatsbürgerschaft
 - 1. sein Ehegatte, wenn die Ehe weder von Tisch und Bett noch sonst ohne Auflösung des Ehebandes gerichtlich geschieden ist und dieser nicht infolge der Entziehung der Staatsbürgerschaft nach § 33 Fremder ist;
 - 2. seine Kinder, wenn im Falle einer Verleihung der Staatsbürgerschaft diese nach § 17 auf sie hätte erstreckt werden können.
@@ -538,7 +538,7 @@ der Dienstantritt eines Fremden als Ordentlicher Universitätsprofessor oder als
 (BGBl. Nr.703/1974, Art.I Z8)
 
 ## § 64a
-<!-- {"label":"§ 64a","id":"NOR12067048","since":"1998-01-15","amended_by":"BGBl. I Nr. 30/1998"} -->
+<!-- {"label":"§ 64a","id":"NOR12066965","since":"1998-08-15","amended_by":"BGBl. I Nr. 124/1998"} -->
 
 § 64a. § 37 Abs. 1 Z 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 30/1998 tritt mit 1. Jänner 1998 in Kraft.
 
