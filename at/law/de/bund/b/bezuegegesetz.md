@@ -197,6 +197,12 @@ auf Grund der nachfolgend aufgezählten Tätigkeiten, früheren Tätigkeiten, Fu
 (2) Den Landeshauptmännern gebühren die im Abs. 1 erster Satz genannten Vergütungen, wenn die Dienstreise in Angelegenheiten der mittelbaren Bundesverwaltung unternommen worden ist.
 (3) Die Abs. 1 und 2 finden auf Dienstreisen insoweit keine Anwendung, als ihre Kosten vom Bund unmittelbar getragen werden (Staatsreisen).
 
+## Art. 3 § 19a
+<!-- {"label":"Art. 3 § 19a","id":"NOR12014906","since":"1994-01-01","amended_by":"BGBl. Nr. 16/1994"} -->
+
+§ 19a. (1) Die Bezüge, die den im § 1 Abs. 1 genannten obersten Organen gebühren, sind für die Zeit vom 1. Jänner 1994 bis zum 31. Dezember 1994 auf der Bemessungsgrundlage des Gehaltes eines Beamten der Allgemeinen Verwaltung der jeweiligen Gehaltsstufe der Dienstklasse IX in der am 31. Dezember 1993 geltenden Höhe zu ermitteln.
+(2) Abs. 1 ist auf die Bemessung der nach § 8 Abs. 1 gebührenden Amtszulage, des nach § 9 Abs. 1 gebührenden Auslagenersatzes und der nach § 18 Abs. 4 gebührenden Entfernungszulage sowie bei der Ermittlung der Ruhe- und Versorgungsbezüge, die gemäß Abschnitt II und III gebühren, anzuwenden.
+
 ## Art. 3 § 20
 <!-- {"label":"Art. 3 § 20","id":"NOR12007567","since":"1972-07-01"} -->
 
@@ -252,7 +258,7 @@ Mitglied des Nationalrates, des Bundesrates oder eines Landtages war und bei den
 (2) Wird der Antrag später als drei Monate nach dem sich aus Abs. 1 ergebenden Anfallstag gestellt, so gebührt der Ruhebezug von dem der Einbringung des Antrages folgenden Monatsersten an.
 
 ## Art. 4 § 28
-<!-- {"label":"Art. 4 § 28","id":"NOR12007575","since":"1972-07-01"} -->
+<!-- {"label":"Art. 4 § 28","id":"NOR12015081","since":"1994-01-01","amended_by":"BGBl. Nr. 665/1994"} -->
 
 § 28. (1) Den Hinterbliebenen eines Mitgliedes des Nationalrates oder des Bundesrates gebühren auf Antrag monatliche Versorgungsbezüge, wenn das Mitglied des Nationalrates oder des Bundesrates am Sterbetag Anspruch auf Ruhebezug gehabt hat oder im Falle der mit Ablauf dieses Tages eingetretenen Unfähigkeit zur weiteren Funktionsausübung gehabt hätte.
 (2) Für die Beurteilung des Anspruches der Hinterbliebenen auf Versorgungsbezüge gelten im übrigen die Bestimmungen der §§ 14 Abs. 2 bis 4, 17 Abs. 1 bis 7, 18 Abs. 2 bis 4 und 19 des Pensionsgesetzes 1965 sinngemäß.
@@ -277,7 +283,7 @@ Mitglied des Nationalrates, des Bundesrates oder eines Landtages war und bei den
 § 30a. Auf die nach diesem Artikel zustehenden Ansprüche sind § 38 und § 43 Abs. 2 sinngemäß mit der Maßgabe anzuwenden, daß der im § 38 vorgesehenen Vergleichsberechnung die Ermittlungsgrundlage für den Ruhebezug eines Mitgliedes der Bundesregierung gemäß § 35 Abs. 2 zugrunde zu legen ist.
 
 ## Art. 4 § 31
-<!-- {"label":"Art. 4 § 31","id":"NOR12014371","since":"1993-07-01","amended_by":"BGBl. Nr. 110/1993"} -->
+<!-- {"label":"Art. 4 § 31","id":"NOR12015083","since":"1994-01-01","amended_by":"BGBl. Nr. 665/1994"} -->
 
 § 31. Die Bestimmungen der §§ 11, 13, 16 Abs. 1, 20 Abs. 1, 2, 5 und 6, 21, 23, 28, 32 bis 40, 41 Abs. 1 bis 3 und 42 bis 45 des Pensionsgesetzes 1965 sind sinngemäß anzuwenden. Die sinngemäße Anwendung des § 43 Abs. 2 des Pensionsgesetzes 1965 hat mit der Maßgabe zu erfolgen, daß die Bemessungsgrundlage des Todesfallbeitrages der nach den Bestimmungen des § 32 auszuzahlende Ruhebezug zu bilden hat.
 
@@ -382,7 +388,7 @@ so ist der Ruhebezug nur in dem Ausmaß auszuzahlen, um das die Summe der in lit
 (2) Auf die Versorgungsbezüge der Witwe und der Waisen sind die Bestimmungen des § 38 sinngemäß mit der Maßgabe anzuwenden, daß der im § 38 vorgesehenen Vergleichsberechnung bei der Witwe 60 v. H., bei einer Vollwaise 30 v. H. und bei einer Halbwaise 12 v. H. des Bezuges nach § 35 Abs. 2 zugrunde zu legen sind.
 
 ## Art. 6 § 44
-<!-- {"label":"Art. 6 § 44","id":"NOR12014374","since":"1993-07-01","amended_by":"BGBl. Nr. 110/1993"} -->
+<!-- {"label":"Art. 6 § 44","id":"NOR12015087","since":"1994-01-01","amended_by":"BGBl. Nr. 665/1994"} -->
 
 § 44. (1) Bei der in diesem Artikel geregelten Versorgung sind die Bestimmungen der §§ 11, 13, 16 Abs. 1, 20 Abs. 2, 5 und 6, 21, 23, 28, 32 bis 40, 41 Abs. 1 bis 3 und 42 bis 45 des Pensionsgesetzes 1965 sinngemäß anzuwenden.
 (2) Die sinngemäße Anwendung des im Abs. 1 angeführten § 20 Abs. 2 des Pensionsgesetzes 1965 hat mit der Maßgabe zu erfolgen, daß das Erfordernis des Vorliegens einer Mindestdauer der Funktionsausübung zu entfallen hat. Die sinngemäße Anwendung des § 43 Abs. 2 des Pensionsgesetzes 1965 hat mit der Maßgabe zu erfolgen, daß die Bemessungsgrundlage des Todesfallbeitrages der nach den Bestimmungen des § 38 auszuzahlende Ruhebezug zu bilden hat.
