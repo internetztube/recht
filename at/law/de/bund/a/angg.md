@@ -54,10 +54,10 @@ Wird eine Unternehmung der in den §§ 1 oder 2 bezeichneten Art von einem öffe
 Das Dienstverhältnis der als Beamte oder Bedienstete des Bundes, einer Bundesanstalt oder eines vom Bund verwalteten Fonds angestellten Personen wird durch die Bestimmungen dieses Gesetzes nicht berührt.
 
 ## Art. 1 § 5
-<!-- {"label":"Art. 1 § 5","id":"NOR12092374","since":"1921-07-01"} -->
+<!-- {"label":"Art. 1 § 5","id":"NOR40047756","since":"2004-01-01","amended_by":"BGBl. I Nr. 138/2003"} -->
 
 **§ 5.**
-Die Bestimmungen dieses Gesetzes finden keine Anwendung auf Lehrlinge im Sinne der Gewerbeordnung, ferner auf Angestellte der Seeschiffahrt und der Eisenbahnen sowie auf Angestellte in land- und forstwirtschaftlichen Betrieben, sofern letztere nicht Handlungsgehilfen sind.
+Die Bestimmungen dieses Gesetzes finden keine Anwendung auf Lehrlinge im Sinne der Gewerbeordnung, ferner auf Angestellte der Seeschiffahrt sowie auf Angestellte in land- und forstwirtschaftlichen Betrieben, sofern letztere nicht Handlungsgehilfen sind.
 
 ## Art. 1 § 6
 <!-- {"label":"Art. 1 § 6","id":"NOR12092375","since":"1994-01-01","amended_by":"BGBl. Nr. 459/1993"} -->
