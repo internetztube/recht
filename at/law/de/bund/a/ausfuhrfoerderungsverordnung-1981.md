@@ -23,9 +23,9 @@ language_status: "official"
 (3) Den Garantien, die gemäß § 2 Abs. 1 Z 1 bis 7 und 9 übernommen werden, sind Allgemeine Geschäftsbedingungen zugrunde zu legen, die zusammen mit dem Inhalt der bezüglichen Garantien deren Vertragsinhalt bilden.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR12073187","since":"1995-12-15","amended_by":"BGBl. Nr. 816/1995"} -->
+<!-- {"label":"§ 2","id":"NOR12090588","since":"1998-07-01","amended_by":"BGBl. II Nr. 212/1998"} -->
 
-Haftungsarten
+**Haftungsarten**
 § 2. (1)
 - 1. Garantien zur Deckung von Risken aus
   - a) Verträgen über die Lieferung und die Herstellung von Gütern und die Erbringung von Leistungen durch Exportunternehmen an ausländische Vertragspartner (Garantien für direkte Lieferungen und Leistungen);
@@ -40,22 +40,23 @@ Haftungsarten
 - 4. Garantien zur Deckung von Risken aus Beteiligungen oder beteiligungsähnlichen Rechtsgeschäften von Exportunternehmen an Unternehmen mit Sitz im Ausland (Beteiligungsgarantien).
 - 5. Garantien zur Deckung von Risken aus einen Saldorahmen für Verträge über die Lieferung und die Herstellung von Gütern und die Erbringung von Leistungen durch Exportunternehmen an ein bestimmtes Unternehmen mit Sitz im Ausland (Rahmengarantien).
 - 6. Garantien zur Deckung von Risken aus Saldorahmen für sämtliche Verträge von Exportunternehmen über die Lieferung und die Herstellung von Gütern und die Erbringung von Leistungen an Unternehmen mit Sitz im Ausland, und zwar entweder in einem oder in mehreren Abnehmerländern (Länderrahmen- oder Pauschalgarantien).
-- 7. Garantien zur Deckung politischer Risken aus
-  - a) der Errichtung von Warenlagern durch Exportunternehmen im Ausland, und zwar für die Unversehrtheit der sich in diesen Warenlagern befindlichen Güter (Konsignationslagergarantien);
-  - b) der Verwendung von Maschinen und Anlagen durch Exportunternehmen zur Erfüllung von Rechtsgeschäften im Ausland, und zwar für die Unversehrtheit solcher Maschinen und Anlagen (Maschineneinsatzgarantien);
-  - c) Vorleistungen von Exportunternehmen (Bietgarantien und Bardepots), die im Ausland im Zusammenhang mit Rechtsgeschäften erbracht werden (Vorleistungsgarantien).
+- 7. Garantien zur Deckung von
+  - a) politischen Risken aus der Errichtung von Warenlagern durch Exportunternehmen im Ausland, und zwar für die Unversehrtheit der sich in diesen Warenlagern befindlichen Güter (Konsignationslagergarantien);
+  - b) politischen Risken aus der Verwendung von Maschinen und Anlagen durch Exportunternehmen zur Erfüllung von Rechtsgeschäften im Ausland, und zwar für die Unversehrtheit solcher Maschinen und Anlagen (Maschineneinsatzgarantien);
+  - c) Risken aus Bardepots, Kautionen und anderen Vorleistungen von Exportunternehmen, die im Ausland im Zusammenhang mit Rechtsgeschäften erbracht werden (Vorleistungsgarantien).
 - 8. Garantien zur Deckung von Risken aus Garantie- oder Versicherungsverträgen, die Exportkredit- oder Exportkreditversicherungsinstitutionen abschließen (Rückgarantien).
 - 9. Garantien zur Deckung von Risken aus Forderungsankäufen:
   - a) Garantien zur Deckung von Risken aus Verträgen von Kreditunternehmungen mit Sitz im In- oder Ausland, welche den Erwerb von Forderungen aus Rechtsgeschäften zum Gegenstand haben.
   - b) Garantien zur Deckung von Risken aus von der Oesterreichischen Kontrollbank Aktiengesellschaft erworbenen Forderungen, sofern für diese Forderungen bereits Haftungen übernommen wurden.
 - 10. Garantien zur Deckung des Bestandes eines bestimmten Austauschverhältnisses zwischen Schilling und der vertraglich vereinbarten frei konvertierbaren, nicht frei konvertierbaren Währung oder Verrechnungswährung (Kursrisikogarantien).
+- 11. Garantien zur Deckung von Risken im Zusammenhang mit Anbahnung von Rechtsgeschäften gemäß § 1 Ausfuhrförderungsgesetz (Markterschließungsgarantien).
 (2) Wechselbürgschaften: Bürgschaften für den Aussteller oder für den Akzeptanten auf Wechseln, die von Kreditunternehmungen oder von Exportunternehmen zur Finanzierung von Rechtsgeschäften ausgestellt werden.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR12073188","since":"1994-02-23","amended_by":"BGBl. Nr. 130/1994"} -->
+<!-- {"label":"§ 3","id":"NOR12090589","since":"1998-07-01","amended_by":"BGBl. II Nr. 212/1998"} -->
 
-Übernahme der Haftung
-§ 3. (1) Die Anträge auf Erteilung einer Garantie oder Wechselbürgschaftszusage sind in schriftlicher Form bei der Oesterreichischen Kontrollbank Aktiengesellschaft einzureichen.
+**Übernahme der Haftung**
+§ 3. (1) Die Anträge auf Erteilung einer Garantie oder Wechselbürgschaftszusage sind in schriftlicher oder elektronischer Form bei der Oesterreichischen Kontrollbank Aktiengesellschaft einzureichen.
 (2) Die den Garantien oder Wechselbürgschaftszusagen zugrunde liegenden Rechtsgeschäfte können auf Schilling, auf eine frei konvertierbare, nicht frei konvertierbare Währung oder auf eine Verrechnungswährung lauten.
 (3) Die Garantien oder Wechselbürgschaftszusagen können auf Schilling, auf eine im Zeitpunkt des Vertragsabschlusses frei konvertierbare Währung oder auf eine Verrechnungswährung lauten.
 (4) Die Garantien oder Wechselbürgschaftszusagen können für das gesamte zugrunde liegende Rechtsgeschäft oder Recht oder für einen Teil desselben erteilt werden (Teildeckung).
@@ -63,18 +64,17 @@ Haftungsarten
 (6) Garantien gemäß § 2 Abs. 1 Z 8 können unbedingt übernommen werden.
 
 ## § 4
-<!-- {"label":"§ 4","id":"NOR12073189","since":"1995-12-15","amended_by":"BGBl. Nr. 816/1995"} -->
+<!-- {"label":"§ 4","id":"NOR12090590","since":"1998-07-01","amended_by":"BGBl. II Nr. 212/1998"} -->
 
-Selbstbehalt
+**Selbstbehalt**
 § 4. (1) Bei Erteilung von Garantien gemäß § 2 Abs. 1 Z 1 bis 9 kann ein Selbstbehalt des Garantienehmers für den Eintritt eines wirtschaftlichen und/oder politischen Tatbestandes festgesetzt werden.
-(2) Bei Erteilung von Garantien gemäß § 2 Abs. 1 Z 10 kann ein Selbstbehalt des Garantienehmers festgesetzt werden.
+(2) Bei Erteilung von Garantien gemäß § 2 Abs. 1 Z 10 und 11 kann ein Selbstbehalt des Garantienehmers festgesetzt werden.
 (3) Wird ein Selbstbehalt festgesetzt, hat dieser mindestens 5%, höchstens 50% von dem in der Garantieerklärung festgesetzten Höchstbetrag zu betragen.
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR12073190","since":"1996-07-01","amended_by":"BGBl. Nr. 816/1995"} -->
+<!-- {"label":"§ 5","id":"NOR12090591","since":"1998-07-01","amended_by":"BGBl. II Nr. 212/1998"} -->
 
-Besondere Verpflichtungen des Garantie- und
-Wechselbürgschaftsnehmers
+**Besondere Verpflichtungen des Garantie- und Wechselbürgschaftsnehmers**
 § 5. (1) Es ist in den abzuschließenden Haftungsverträgen insbesondere vorzusehen, daß
 - 1. der Garantienehmer über Einzelheiten und Stand des der Garantie zugrunde liegenden Rechtsgeschäftes oder Rechtes über Anfrage dem Bund jederzeit Auskunft zu erteilen und Einsicht in seine Bücher und Unterlagen in dem für die Beurteilung des Geschäftsfalles notwendigen Umfang zu gewähren hat;
 - 2. der Garantienehmer vor einer wesentlichen Änderung der vertraglichen Grundlagen des der Garantie zugrunde liegenden Rechtsgeschäftes oder Rechtes die Zustimmung des Bundes einzuholen hat; als wesentliche Änderung ist insbesondere die Erstreckung des Zahlungs-/Gesamtzahlungszieles oder die Änderung von Sicherheiten anzusehen;
@@ -87,10 +87,10 @@ Ferner ist vorzusehen, daß bei Garantien gemäß § 2 Abs. 1 Z 5 und 6 der Bund
 - 7. der Garantienehmer verpflichtet ist, vom Bund in einer Umschuldung vereinbarte Konditionen für den Selbstbehalt zu übernehmen, es sei denn der Bund stimmt einer anderen Vorgangsweise zu.
 - 8. Kosten oder Verluste, welche im Zusammenhang mit Maßnahmen gemäß Z 4, 5 und 7 entstehen, dem Garantienehmer anteilig ersetzt werden.
 (2) Der Garantienehmer ist zu verpflichten, alles vorzukehren, um den Bund vor Schaden zu bewahren. Der Garantienehmer hat alle ihm zur Kenntnis gelangten Umstände, die die ordnungsgemäße Erfüllung des zugrunde liegenden Rechtsgeschäftes gefährden, unverzüglich, längstens jedoch innerhalb von 14 Tagen ab Kenntnis, zu berichten.
-(3) Es ist vorzusehen, daß der Begünstigte aus einer Wechselbürgschaftszusage (Aussteller oder Akzeptant) seinen Finanzierungsbedarf bei Antragstellung auf Erteilung der Wechselbürgschaftszusage und in der Folge jeweils zu Beginn eines jeden Kalenderquartals für dieses Quartal dem Bund schriftlich bekannt gibt. Eine Erhöhung des bekanntgegebenen Finanzierungsbedarfes während des Kalenderquartals ist möglich. Der gemeldete Finanzierungsbedarf ist mit dem in der Wechselbürgschaftszusage genannten Höchstbetrag begrenzt. Wird kein Finanzierungsbedarf bekanntgegeben, gilt der in der Wechselbürgschaftszusage genannte Höchstbetrag als Finanzierungsbedarf.
+(3) Es ist vorzusehen, daß der Begünstigte aus einer Wechselbürgschaftszusage (Aussteller oder Akzeptant) seinen Finanzierungsbedarf bei Antragstellung auf Erteilung der Wechselbürgschaftszusage und in der Folge jeweils zu Beginn eines jeden Verrechnungszeitraumes für diesen Zeitraum dem Bund schriftlich bekanntgibt. Eine Erhöhung des bekanntgegebenen Finanzierungsbedarfes während des Verrechnungszeitraumes ist möglich. Der gemeldete Finanzierungsbedarf ist mit dem in der Wechselbürgschaftszusage genannten Höchstbetrag begrenzt. Wird kein Finanzierungsbedarf bekanntgegeben, gilt der in der Wechselbürgschaftszusage genannte Höchstbetrag als Finanzierungsbedarf.
 
 ## § 6
-<!-- {"label":"§ 6","id":"NOR12073191","since":"1995-12-15","amended_by":"BGBl. Nr. 816/1995"} -->
+<!-- {"label":"§ 6","id":"NOR12090592","since":"1998-07-01","amended_by":"BGBl. II Nr. 212/1998"} -->
 
 Haftungsfälle
 § 6. (1) Als Voraussetzung für den Eintritt des Haftungsfalles aus Garantien gemäß § 2 Abs. 1 Z 1 bis 3, 5, 6 und 9 ist vorzusehen, daß
@@ -110,14 +110,18 @@ Haftungsfälle
 - 1. Ein wirtschaftlicher Tatbestand liegt vor, wenn über das Unternehmen, an welchem Beteiligungsrechte oder Rechte aus beteiligungsähnlichen Rechtsgeschäften erworben wurden, das Ausgleichs- oder Konkursverfahren oder ein diesen gleichzuhaltendes Verfahren eröffnet wird.
 - 2. Ein politischer Tatbestand liegt vor, wenn
   - a) Beteiligungsrechte oder Rechte aus beteiligungsähnlichen Rechtsgeschäften direkt oder indirekt, ganz oder teilweise entzogen werden,
-  - b) Vermögenswerte des ausländischen Unternehmens zerstört oder entzogen werden; einer solchen Zerstörung oder Entziehung ist gleichzusetzen, wenn ein so wesentlicher Teil der Vermögenswerte zerstört oder entzogen wird, daß das Unternehmen ohne Verlust nicht mehr weitergeführt werden kann, oder
+  - b) ein so wesentlicher Teil der Vermögenswerte zerstört oder entzogen wird, daß das Unternehmen ohne Verlust nicht mehr weitergeführt werden kann, oder
   - c) der Transfer des Erlöses aus dem Verkauf oder der Abwicklung von Beteiligungsrechten, der Kapitalrückzahlungen und Zinsenzahlungen aus beteiligungsähnlichen Rechtsgeschäften, der Transfer einer Entschädigung oder die freie Verfügung über solche Vermögenswerte beschränkt oder gehindert wird.
-(5) Als Voraussetzung für den Eintritt des Haftungsfalles aus Garantien gemäß § 2 Abs. 1 Z 7 ist vorzusehen, daß die in einem Konsignationslager im Ausland gehaltenen Güter oder die im Ausland befindlichen Maschinen und Anlagen oder die im Hinblick auf Rechtsgeschäfte von Exportunternehmen im Ausland erbrachten Vorleistungen des Garantienehmers aus direktem oder indirektem politischen Anlaß zerstört oder entzogen werden.
+(5) 1. Als Voraussetzung für den Eintritt des Haftungsfalles aus Garantien gemäß § 2 Abs. 1 Z 7 lit. a und lit. b ist vorzusehen, daß die in einem Konsignationslager im Ausland gehaltenen Güter oder die im Ausland befindlichen Maschinen und Anlagen aus direktem oder indirektem politischen Anlaß zerstört oder entzogen werden.
+- 2. Als Voraussetzung für den Eintritt des Haftungsfalles aus Garantien gemäß § 2 Abs. 1 Z 7 lit. c ist vorzusehen, daß ein wirtschaftlicher oder politischer Tatbestand gemäß lit. a oder lit. b nachgewiesen oder eingetreten ist:
+  - a) Ein wirtschaftlicher Tatbestand liegt vor, wenn eine Vorleistung auf Grund einer widerrechtlichen Handlung oder Unterlassung oder auf Grund der Zahlungsunfähigkeit des ausländischen Vertragspartners nicht zurückgezahlt oder entzogen wird.
+  - b) Ein politischer Tatbestand liegt vor, wenn eine Vorleistung aus direktem oder indirektem politischen Anlaß nicht zurückgezahlt oder entzogen wird.
 
 ## § 7
-<!-- {"label":"§ 7","id":"NOR12073192","since":"1981-05-30"} -->
+<!-- {"label":"§ 7","id":"NOR12090593","since":"1998-07-01","amended_by":"BGBl. II Nr. 212/1998"} -->
 
-§ 7. Bei Garantien gemäß § 2 Abs. 1 Z 10 ist vorzusehen, daß der Eintritt des Haftungsfalles gegeben ist, wenn sich der Kurs der bankmäßigen Berechnung am Zahlungstag gegenüber dem in der Garantieerklärung oder im Nachhang dazu schriftlich festgelegten Umrechnungskurs zum Nachteiles Garantienehmers verändert hat.
+§ 7. (1) Bei Garantien gemäß § 2 Abs. 1 Z 10 ist vorzusehen, daß der Eintritt des Haftungsfalles gegeben ist, wenn sich der Kurs der bankmäßigen Berechnung am Zahlungstag gegenüber dem in der Garantieerklärung oder im Nachhang dazu schriftlich festgelegten Umrechnungskurs zum Nachteil des Garantienehmers verändert hat.
+(2) Bei Garantien gemäß § 2 Abs. 1 Z 11 ist vorzusehen, daß der Eintritt des Haftungsfalles gegeben ist, wenn das in der Garantieerklärung festgelegte Marktziel nicht erreicht wurde.
 
 ## § 8
 <!-- {"label":"§ 8","id":"NOR12073193","since":"1994-02-23","amended_by":"BGBl. Nr. 130/1994"} -->
@@ -143,18 +147,15 @@ Ausschluß der Haftung
 (2) Es ist vorzusehen, daß der Garantienehmer die bereits empfangenen Beträge samt Zinsen zurückzuzahlen hat, wenn sich der Haftungsausschluß auf Umstände gründet, die erst nach Anerkennung des Haftungsfalles eingetreten oder hervorgekommen sind. In diesem Fall beginnt der Zinsenlauf mit Erhalt der Zahlung durch den Garantienehmer; der Zinssatz liegt 3% über dem jeweiligen Diskontsatz der Oesterreichischen Nationalbank.
 
 ## § 10
-<!-- {"label":"§ 10","id":"NOR12073195","since":"1994-02-23","amended_by":"BGBl. Nr. 130/1994"} -->
+<!-- {"label":"§ 10","id":"NOR12090594","since":"1998-07-01","amended_by":"BGBl. II Nr. 212/1998"} -->
 
-Fälligkeit des Garantiebetrages
-§ 10. (1) Die Fälligkeit des dem Garantienehmer für Garantien gemäß § 2 Abs. 1 Z 1 bis 7 und 9 im Haftungsfall zustehenden Betrages ist wie folgt vorzusehen:
-- 1. für garantierte Forderungen des Garantienehmers, die vor Anerkennung des Haftungsfalles vertragsgemäß fällig waren oder für die keine Fälligkeit besteht, gleichzeitig mit der Anerkennung des Haftungsfalles;
-- 2. für garantierte Forderungen des Garantienehmers, die nach Anerkennung des Haftungsfalles vertragsgemäß fällig gewesen wären, zu den vereinbarten Fälligkeitsterminen, zu welchem sie ordnungsgemäß hätten erfüllt werden sollen; ein zwischen dem Garantienehmer und dem ausländischen Vertragspartner vereinbarter Terminverlust kann dem Bund gegenüber nicht geltend gemacht werden.
-(2) Bei Vereinbarungen über die Neufestsetzung der vertraglichen Fälligkeitstermine, die der Bund genehmigt oder geschlossen hat, kann der Bund erklären, daß für die Auszahlung des Garantiebetrages die ursprünglichen vertraglichen Fälligkeitstermine maßgeblich sind.
+**Fälligkeit des Garantiebetrages**
+§ 10. Die Fälligkeit des dem Garantienehmer für Garantien gemäß § 2 Abs. 1 Z 1 bis 7 und 9 im Haftungsfall zustehenden Betrages ist mit Anerkennung des Haftungsfalles, keinesfalls jedoch vor vertraglicher Fälligkeit der garantierten Forderungen vorzusehen; ein zwischen dem Garantienehmer und dem ausländischen Vertragspartner vereinbarter Terminverlust kann dem Bund gegenüber nicht geltend gemacht werden.
 
 ## § 11
-<!-- {"label":"§ 11","id":"NOR12073196","since":"1981-05-30"} -->
+<!-- {"label":"§ 11","id":"NOR12090595","since":"1998-07-01","amended_by":"BGBl. II Nr. 212/1998"} -->
 
-§ 11. Die Fälligkeit des dem Garantienehmer für Garantien gemäß § 2 Abs. 1 Z 10 im Haftungsfall zustehenden Betrages ist gleichzeitig mit Anerkennung des Haftungsfalles vorzusehen.
+§ 11. Die Fälligkeit des dem Garantienehmer für Garantien gemäß § 2 Abs. 1 Z 10 und 11 im Haftungsfall zustehenden Betrages ist gleichzeitig mit Anerkennung des Haftungsfalles vorzusehen.
 
 ## § 12
 <!-- {"label":"§ 12","id":"NOR12073197","since":"1994-02-23","amended_by":"BGBl. Nr. 130/1994"} -->
@@ -172,27 +173,19 @@ Fälligkeit des Garantiebetrages
 (5) Entstehen im Zusammenhang mit Maßnahmen gemäß Abs. 2 Kosten, sind diese dem Garantienehmer anteilig zu ersetzen.
 
 ## § 14
-<!-- {"label":"§ 14","id":"NOR12089904","since":"1998-03-21","amended_by":"BGBl. II Nr. 88/1998"} -->
+<!-- {"label":"§ 14","id":"NOR12090596","since":"1998-07-01","amended_by":"BGBl. II Nr. 212/1998"} -->
 
 Bearbeitungs-, Garantie- und Wechselbürgschaftsentgelt
 § 14. (1) Für die Bearbeitung von Anträgen ist ein Bearbeitungsentgelt, das auch bei Ablehnung eines Antrages zu entrichten ist, vorzusehen. Für die Übernahme einer Haftung gemäß § 1 Abs. 1 ist ein Entgelt zu vereinbaren. Für den Teil einer Garantie, für welchen eine unwiderrufliche Rückgarantie einer ausländischen Exportkredit- oder Exportkreditversicherungsinstitution vorliegt, ist kein Entgelt für den Bund vorzusehen.
-(2) Das Bearbeitungsentgelt hat 1 Promille vom Wert des Geschäftsfalles, mindestens 150 S, höchstens aber 10 000 S, zu betragen und ist nach Erhalt der Vorschreibung zur Zahlung fällig.
+(2) Das Bearbeitungsentgelt hat ein Promille vom Wert des Geschäftsfalles, mindestens 150 S, höchstens aber 10 000 S zu betragen und ist nach Erhalt der Vorschreibung zur Zahlung fällig.
 (3) Für Garantien ist ein angemessenes, von Art und Umfang des gedeckten Risikos abhängiges Entgelt vorzusehen.
-(4) Der Berechnung des Garantieentgeltes ist bei Garantien gemäß § 2 Abs. 1 Z 1, 2, 3 lit. a und b, 4, 7, 8, 9 lit. a und 10 der gedeckte Grundbetrag der Haftung (Höchstbetrag abzüglich Selbstbehalt) zugrunde zu legen, wobei Zinsen mitzuberücksichtigen sind.
-(5) Der Berechnung des Garantieentgeltes ist:
-- a) bei Garantien gemäß § 2 Abs. 1 Z 5 und 6 der gedeckte Forderungssaldo zugrunde zu legen; wird dieser nicht rechtzeitig bekanntgegeben, ist der Höchstbetrag der Garantie abzüglich Selbstbehalt zugrunde zu legen.
-Werden Zinsen und/oder das Produktionsrisiko mitgedeckt, ist das Garantieentgelt um einen angemessenen Aufschlag zu erhöhen;
-- b) bei Garantien gemäß § 2 Abs. 1 Z 3 lit. c und Z 9 lit. b der gedeckte Ausnützungsstand zuzüglich Zinsen zugrunde zu legen.
-Werden bei Anerkennung eines Haftungsfalles auch noch nicht fällige Forderungen einbezogen, ist das bis zum Ende des Quartals der letzten Fälligkeit zu berechnende Garantieentgelt für die Forderungen umgehend nach Erhalt der Vorschreibung zur Zahlung fällig.
-(6) Sofern nichts anderes bestimmt wird, ist das Garantieentgelt für die in Abs. 4 genannten Garantien mit Annahme der Garantie in einem zur Zahlung fällig.
-Das Garantieentgelt für die in Abs. 5 genannten Garantien ist quartalsweise im nachhinein vorzuschreiben und zur Zahlung fällig.
-(7) Wurde der Berechnung des Garantieentgeltes der Grundbetrag der Haftung zugrunde gelegt und stimmt der Bund einer Änderung des Inhalts oder des Umfangs einer Garantie zu, ist eine Neuberechnung des Entgeltes vorzusehen; resultiert daraus eine Entgeltnachforderung, ist der Differenzbetrag mit Vorschreibung zur Zahlung fällig; resultiert daraus ein Guthaben für den Garantienehmer, kann eine Rückerstattung des sich ergebenden Guthabens abzüglich einer Aufwandspauschale vorgesehen werden.
-(8) Das Entgelt für Wechselbürgschaftszusagen hat 1/8% für jedes begonnene Kalenderquartal der Laufzeit der Wechselbürgschaftszusage zu betragen. Die Berechnung hat vom Höchstbetrag der Wechselbürgschaftszusage oder vom gemeldeten Finanzierungsbedarf für das jeweilige Kalenderquartal zu erfolgen. Am Beginn der Laufzeit der Wechselbürgschaftszusage ist der Entgeltberechnung der Zeitraum ab Gültigkeit der Wechselbürgschaftszusage bis zum Beginn des nächsten Kalenderquartals zugrunde zu legen und das Entgelt anteilig zu berechnen. Dies gilt auch für die Nachmeldung eines höheren Finanzierungsbedarfes während des Kalenderquartals. Das erste Entgelt wird umgehend nach Erhalt der Wechselbürgschaftszusage, die Folgeentgelte werden umgehend nach Erhalt der Vorschreibung zur Zahlung fällig.
-- a) Für Wechselbürgschaften ist ein dem Risiko entsprechendes Entgelt zu verrechnen. Dieses hat mindestes 0,05% für jedes begonnene Kalenderquartal der Laufzeit der Wechselbürgschaftszusage zu betragen. Die Berechnung hat vom Höchstbetrag der Wechselbürgschaftszusage oder vom gemeldeten Finanzierungsbedarf für das jeweilige Kalenderquartal zu erfolgen. Am Beginn der Laufzeit der Wechselbürgschaftszusage ist der Entgeltberechnung der Zeitraum ab Gültigkeit der Wechselbürgschaftszusage bis zum Beginn des nächsten Kalenderquartals zugrunde zu legen und das Entgelt anteilig zu berechnen. Dies gilt auch für die Nachmeldung eines höheren Finanzierungsbedarfes während des Kalenderquartals. Das erste Entgelt wird umgehend nach Erhalt der Wechselbürgschaftszusage, die Folgeentgelte werden umgehend nach Erhalt der Vorschreibung zur Zahlung fällig.
-- b) Für längerfristige Wechselbürgschaften kann das Entgelt für die gesamte Vertragslaufzeit in einem verrechnet werden.
-(9) Wird bei Abwicklung eines bestimmten Rechtsgeschäftes ein garantiegedecktes Risiko durch Überleitung in einer anderen Garantie gedeckt, ist das bereits entrichtete Entgelt über Antrag vom Tage der Überleitung an anzurechnen oder rückzuvergüten.
-(10) Kann der Garantie- oder Wechselbürgschaftsnehmer eine bei Haftungsübernahme gesetzte Bedingung des Bundes nicht erfüllen, ist das bereits entrichtete Garantie- oder Wechselbürgschaftsentgelt über Antrag, bei Garantien abzüglich einer Aufwandspauschale, rückzuvergüten.
-(11) Wird das Bearbeitungs-, Garantie- oder Wechselbürgschaftsentgelt nicht umgehend nach Vorschreibung bezahlt, können für den Zeitraum ab Vorschreibung bis zum Einlangen des Entgeltes Verzugszinsen in der Höhe von 3% über dem jeweiligen Diskontsatz der Oesterreichischen Nationalbank vorgeschrieben werden.
+(4) Sofern nichts anderes bestimmt wird, ist das Garantieentgelt für Garantien gemäß § 2 Abs. 1 Z 1, Z 2, Z 3 lit. a und b, Z 4, Z 7, Z 8, Z 9 lit. a, Z 10 und Z 11 mit Annahme der Garantie in einem zur Zahlung fällig. Das Garantieentgelt für Garantien gemäß § 2 Abs. 1 Z 3 lit. c, Z 5, Z 6 und Z 9 lit. b ist quartalsweise im nachhinein vorzuschreiben und zur Zahlung fällig.
+(5) Stimmt der Bund einer Änderung des Inhalts oder des Umfangs einer Garantie zu, ist eine Neuberechnung des Entgelts sowie entweder eine Entgeltnachforderung oder eine Entgeltrückerstattung vorzusehen. Bei der Rückerstattung eines Guthabens kann eine Aufwandspauschale in Abzug gebracht werden.
+(6) a) Für Wechselbürgschaften ist ein dem Risiko entsprechendes Entgelt zu verrechnen. Dieses hat mindestens 0,05% für jedes begonnene Kalenderquartal der Laufzeit der Wechselbürgschaftszusage zu betragen.
+b) Die Berechnung hat vom Höchstbetrag der Wechselbürgschaftszusage oder vom gemeldeten Finanzierungsbedarf für den jeweiligen Verrechnungszeitraum zu erfolgen. Sofern in der jeweiligen Wechselbürgschaftszusage nichts anderes bestimmt ist, entspricht der Verrechnungszeitraum einem Kalenderquartal. Bei längerfristigen Zusagen kann er ein Jahr oder länger betragen. Am Beginn der Laufzeit der Wechselbürgschaftszusage ist der Entgeltberechnung der Zeitraum ab Gültigkeit der Wechselbürgschaftszusage bis zum Beginn des nächsten Verrechnungszeitraumes zugrunde zu legen und das Entgelt anteilig zu berechnen. Dies gilt auch für die Nachmeldung eines höheren Finanzierungsbedarfes während des Verrechnungszeitraumes. Das erste Entgelt wird umgehend nach Erhalt der Wechselbürgschaftszusage, die Folgeentgelte werden umgehend nach Erhalt der Vorschreibung zur Zahlung fällig.
+(7) Wird bei Abwicklung eines bestimmten Rechtsgeschäftes ein garantiegedecktes Risiko durch Überleitung in einer anderen Garantie gedeckt, ist das bereits entrichtete Entgelt über Antrag vom Tage der Überleitung an anzurechnen oder rückzuvergüten.
+(8) Kann der Garantie- oder Wechselbürgschaftsnehmer eine bei Haftungsübernahme gesetzte Bedingung des Bundes nicht erfüllen, ist das bereits entrichtete Garantie- oder Wechselbürgschaftsentgelt über Antrag, bei Garantien abzüglich einer Aufwandspauschale, rückzuvergüten.
+(9) Wird das Bearbeitungs-, Garantie- oder Wechselbürgschaftsentgelt nicht umgehend nach Vorschreibung bezahlt, können für den Zeitraum ab Vorschreibung bis zum Einlangen des Entgelts Verzugszinsen in der Höhe von 3% über dem jeweiligen Diskontsatz der Oesterreichischen Nationalbank vorgeschrieben werden.
 
 ## § 15
 <!-- {"label":"§ 15","id":"NOR12073200","since":"1981-05-30"} -->
@@ -208,6 +201,6 @@ Das Garantieentgelt für die in Abs. 5 genannten Garantien ist quartalsweise im 
 § 16. Die Ausfuhrförderungsverordnung 1977, BGBl. Nr. 282, tritt außer Kraft.
 
 ## § 17
-<!-- {"label":"§ 17","id":"NOR12073202","since":"1995-12-15","amended_by":"BGBl. Nr. 816/1995"} -->
+<!-- {"label":"§ 17","id":"NOR12090597","since":"1998-07-01","amended_by":"BGBl. II Nr. 212/1998"} -->
 
-§ 17. Diese Änderungen der Verordnung (Anm.: BGBl. Nr. 816/1995) treten mit Ausnahme der in den Paragraphen 5 und 14 vorgesehenen Änderungen mit Kundmachung in Kraft. Die Paragraphen 5 und 14 treten mit 1. Juli 1996 in Kraft.
+§ 17. Diese Änderungen der Verordnung (Anm.: BGBl. II Nr. 212/1998) treten mit 1. Juli 1998 in Kraft.
