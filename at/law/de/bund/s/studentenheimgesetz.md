@@ -31,10 +31,10 @@ Studentenheime
 § 3. Als Studentenheimträger gelten juristische Personen, insbesondere öffentlich-rechtliche Körperschaften, die nach ihrer Satzung oder ihrer sonstigen Rechtsgrundlage Heimplätze für Studierende zur Verfügung stellen.
 
 ## § 4
-<!-- {"label":"§ 4","id":"NOR12121589","since":"1986-09-01"} -->
+<!-- {"label":"§ 4","id":"NOR12124882","since":"1993-10-01","amended_by":"BGBl. Nr. 342/1993"} -->
 
 Studenten
-§ 4. Als Student im Sinn dieses Bundesgesetzes gilt jeder an einer österreichischen Universität, einer Kunsthochschule oder der Akademie der bildenden Künste in Wien aufgenommene ordentliche Hörer. Den Studenten sind Studierende einer Pädagogischen Akademie, einer Berufspädagogischen Akademie, einer Akademie für Sozialarbeit oder einer ähnlichen Einrichtung gleichgestellt, ebenso außerordentliche Hörer, die sich durch Absolvierung eines Vorstudienlehrganges bzw. eines Vorbereitungslehrganges für die Studienberechtigungsprüfung auf ein ordentliches Studium vorbereiten sowie Empfänger von Stipendien öffentlich-rechtlicher Körperschaften.
+§ 4. Als Student im Sinne dieses Bundesgesetzes gilt jeder an einer österreichischen Universität, einer Kunsthochschule oder der Akademie der bildenden Künste in Wien aufgenommene ordentliche Hörer sowie jeder Studierende eines Fachhochschul-Studienganges. Den Studenten sind Studierende einer Pädagogischen Akademie, einer Berufspädagogischen Akademie, einer Akademie für Sozialarbeit oder einer ähnlichen Einrichtung gleichgestellt, ebenso außerordentliche Hörer, die sich durch Absolvierung eines Vorstudienlehrganges bzw. eines Vorbereitungslehrganges für die Studienberechtigungsprüfung auf ein ordentliches Studium vorbereiten sowie Empfänger von Stipendien öffentlich-rechtlicher Körperschaften.
 
 ## § 5
 <!-- {"label":"§ 5","id":"NOR12121590","since":"1986-09-01"} -->
@@ -206,10 +206,11 @@ Schlichtungsausschuß
 § 20. Sofern der Heimträger eine gesetzlich anerkannte Kirche oder Religionsgesellschaft oder eine deren Einrichtungen ist, gelten § 6 Abs. 1 sowie die §§ 7 bis 12 mit der Maßgabe, daß dadurch nicht in die gemäß Art. 15 des Staatsgrundgesetzes über die allgemeinen Rechte der Staatsbürger, RGBl. Nr. 142/1867, bzw. gemäß dem Konkordat zwischen dem Heiligen Stuhl und der Republik Österreich vom 5. Juni 1933, BGBl. II Nr. 2/1934, in der jeweils geltenden Fassung, eingeräumten Rechte eingegriffen wird.
 
 ## § 21
-<!-- {"label":"§ 21","id":"NOR12121606","since":"1986-09-01"} -->
+<!-- {"label":"§ 21","id":"NOR12124883","since":"1993-10-01","amended_by":"BGBl. Nr. 342/1993"} -->
 
 Inkrafttreten
-§ 21. Dieses Bundesgesetz tritt mit 1. September 1986 in Kraft.
+§ 21. (1) Dieses Bundesgesetz tritt mit 1. September 1986 in Kraft.
+(2) Der § 4 erster Satz und der § 21 in der Fassung des Bundesgesetzes BGBl. Nr. 342/1993 tritt mit 1. Oktober 1993 in Kraft.
 
 ## § 22
 <!-- {"label":"§ 22","id":"NOR12121607","since":"1986-09-01"} -->
