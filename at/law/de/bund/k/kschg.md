@@ -227,6 +227,15 @@ Unzulässige Vertragsbestandteile
 
 § 9a. War der Unternehmer nach dem Vertrag zur Montage verpflichtet, so haftet er auch für einen dabei durch sein unsachgemäßes Verhalten an der Sache verursachten Mangel. Dasselbe gilt, wenn die Sache zur Montage durch den Verbraucher bestimmt war und die unsachgemäße Montage auf einem Fehler der Montageanleitung beruht.
 
+## § 9b
+<!-- {"label":"§ 9b","id":"NOR40018139","since":"2002-01-01"} -->
+
+**Vertragliche Garantie**
+§ 9b. (1) Verpflichtet sich ein Unternehmer gegenüber einem Verbraucher, für den Fall der Mangelhaftigkeit der Sache diese zu verbessern, auszutauschen, den Kaufpreis zu erstatten oder sonst Abhilfe zu schaffen (Garantie), so hat er auch auf die gesetzliche Gewährleistungspflicht des Übergebers und darauf hinzuweisen, dass sie durch die Garantie nicht eingeschränkt wird. Der Unternehmer ist an die Zusagen in der Garantieerklärung und an den in der Werbung bekannt gemachten Inhalt der Garantie gebunden.
+(2) Die Garantieerklärung hat den Namen und die Anschrift des Garanten sowie in einfacher und verständlicher Form den Inhalt der Garantie, vor allem ihre Dauer und ihre räumliche Geltung, und die sonstigen für ihre Inanspruchnahme nötigen Angaben zu enthalten. Gehen aus der Erklärung die garantierten Eigenschaften nicht hervor, so haftet der Garant dafür, dass die Sache die gewöhnlich vorausgesetzten Eigenschaften hat.
+(3) Die Garantie ist dem Verbraucher auf sein Verlangen schriftlich oder auf einem anderen für ihn verfügbaren dauerhaften Datenträger bekannt zu geben.
+(4) Verstößt der Garant gegen die Abs. 1 bis 3, so berührt dies die Gültigkeit der Garantie nicht. Der Garant haftet überdies dem Verbraucher für den durch den Verstoß verschuldeten Schaden.
+
 ## § 10
 <!-- {"label":"§ 10","id":"NOR12031492","since":"1979-10-01"} -->
 
@@ -252,13 +261,13 @@ Unzulässige Vertragsbestandteile
 ## § 12a
 <!-- {"label":"§ 12a","id":"NOR40021818","since":"2002-01-01"} -->
 
-Vorzeitige Rückzahlung
-§ 12a. (1) Der Verbraucher ist berechtigt, seine Verbindlichkeiten aus einem Kreditvertrag vorzeitig zu erfüllen. In diesem Fall hat er Anspruch auf Ermäßigung der Kreditkosten um jenen Betrag an Zinsen und laufzeitabhängigen Kosten, der bei kontokorrentmäßiger Abrechnung des vorzeitig zurückgezahlten Betrags nicht anfällt. Die Vereinbarung oder Verrechnung darüber hinausgehender Entgelte ist nicht zulässig.
-(2) Abs. 1 gilt nicht für
+**Vorzeitige Rückzahlung**
+§12a. (1) Der Verbraucher ist berechtigt, seine Verbindlichkeiten aus einem Kreditvertrag vorzeitig zu erfüllen. In diesem Fall hat er Anspruch auf Ermäßigung der Kreditkosten um jenen Betrag an Zinsen und laufzeitabhängigen Kosten, der bei kontokorrentmäßiger Abrechnung des vorzeitig zurückgezahlten Betrags nicht anfällt. Die Vereinbarung oder Verrechnung darüber hinausgehender Entgelte ist nicht zulässig.
+(2) Abs.1 gilt nicht für
 - 1. Kredite,
   - a) die zur Schaffung oder Sanierung von Gebäuden bestimmt sind und eine Laufzeit von mindestens 10 Jahren haben oder
   - b) die durch eine Hypothek gesichert sind oder
-  - c) die 310 000 S übersteigen, und
+  - c) die 25000Euro übersteigen, und
 - 2. Leasingverträge, die nicht den Übergang des Eigentums am Leasinggegenstand auf den Leasingnehmer vorsehen.
 
 ## § 13
@@ -302,9 +311,9 @@ insoweit unbeachtlich, als das gewählte Recht für den Verbraucher nachteiliger
 ## § 16
 <!-- {"label":"§ 16","id":"NOR40021819","since":"2002-01-01"} -->
 
-Abzahlungsgeschäfte
-§ 16. (1) Die §§ 18 bis 25 gelten für Abzahlungsgeschäfte, bei denen
-- 1. der Barzahlungspreis 310 000 S nicht übersteigt oder bei der Vertragsschließung nicht feststeht, daß er 310 000 S übersteigen wird, und
+**Abzahlungsgeschäfte**
+§16. (1) Die §§18 bis 25 gelten für Abzahlungsgeschäfte, bei denen
+- 1. der Barzahlungspreis 25000Euro nicht übersteigt oder bei der Vertragsschließung nicht feststeht, daß er 25000Euro übersteigen wird, und
 - 2. nach der Erbringung der Leistung des Unternehmers - abgesehen von einer Anzahlung - mindestens zwei Teilzahlungen zu entrichten sind.
 (2) Ein Abzahlungsgeschäft im Sinn dieser Bestimmungen ist ein Kaufvertrag über eine bewegliche körperliche Sache, auf Grund dessen der Unternehmer die Sache vor vollständiger Bezahlung dem Verbraucher zu übergeben und dieser das Entgelt in Teilzahlungen zu entrichten hat.
 (3) Als Barzahlungspreis im Sinn dieser Bestimmungen gilt das Entgelt, das bei sofortiger Barzahlung zu entrichten wäre, als Gesamtentgelt der Barzahlungspreis samt allen Zinsen und sonstigen Zuschlägen.
@@ -331,9 +340,9 @@ Abzahlungsgeschäfte
 ## § 20
 <!-- {"label":"§ 20","id":"NOR40021820","since":"2002-01-01"} -->
 
-Anzahlung
-§ 20. (1) Der Verbraucher hat einen Teil des Barzahlungspreises spätestens bei der Übergabe der Sache anzuzahlen; die Anzahlung muß mindestens zehn vom Hundert des Barzahlungspreises oder, wenn dieser 3 000 S übersteigt, mindestens zwanzig vom Hundert des Barzahlungspreises betragen. Wird als Anzahlung eine bewegliche körperliche Sache gegeben, so ist ihr gemeiner Wert anzurechnen. In den Fällen der §§ 18 und 19 kann der Verbraucher die Anzahlung entweder dem Unternehmer oder dem Geldgeber leisten.
-(2) Übergibt der Unternehmer dem Verbraucher die Sache, ohne die Mindestanzahlung (Abs. 1) erhalten zu haben, so hat er keinen Anspruch auf den der nicht geleisteten Anzahlung entsprechenden Teil des Kaufpreises.
+**Anzahlung**
+§20. (1) Der Verbraucher hat einen Teil des Barzahlungspreises spätestens bei der Übergabe der Sache anzuzahlen; die Anzahlung muß mindestens zehn vom Hundert des Barzahlungspreises oder, wenn dieser 220Euro übersteigt, mindestens zwanzig vom Hundert des Barzahlungspreises betragen. Wird als Anzahlung eine bewegliche körperliche Sache gegeben, so ist ihr gemeiner Wert anzurechnen. In den Fällen der §§18 und 19 kann der Verbraucher die Anzahlung entweder dem Unternehmer oder dem Geldgeber leisten.
+(2) Übergibt der Unternehmer dem Verbraucher die Sache, ohne die Mindestanzahlung (Abs.1) erhalten zu haben, so hat er keinen Anspruch auf den der nicht geleisteten Anzahlung entsprechenden Teil des Kaufpreises.
 
 ## § 21
 <!-- {"label":"§ 21","id":"NOR12031503","since":"1979-10-01"} -->
@@ -436,7 +445,7 @@ Anzahlung
 ## § 26b
 <!-- {"label":"§ 26b","id":"NOR40021821","since":"2002-01-01"} -->
 
-§ 26b. Die §§ 26 und 26a gelten nicht für Verträge, in denen der Gesamtpreis oder, wenn ein solcher noch nicht errechenbar ist, der innerhalb eines Jahres zu leistende Kaufpreis mit mehr als 310 000 S zahlenmäßig bestimmt ist.
+§ 26b. Die §§ 26 und 26a gelten nicht für Verträge, in denen der Gesamtpreis oder, wenn ein solcher noch nicht errechenbar ist, der innerhalb eines Jahres zu leistende Kaufpreis mit mehr als 25 000 Euro zahlenmäßig bestimmt ist.
 
 ## § 26c
 <!-- {"label":"§ 26c","id":"NOR12039279","since":"1997-01-01"} -->
