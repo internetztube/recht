@@ -103,11 +103,11 @@ zukommen.
 (2) Die Gesellschaften (§§ 1 und 3) sind berechtigt, nicht rückzahlbare Zuschüsse, die für die Zwecke des Baues und der Erhaltung der durch dieses Bundesgesetz betroffenen Bundesstraßen von wem immer gewährt werden, entgegenzunehmen.
 
 ## § 13
-<!-- {"label":"§ 13","id":"NOR12154565","since":"1993-01-01","amended_by":"BGBl. Nr. 818/1993"} -->
+<!-- {"label":"§ 13","id":"NOR12156072","since":"1995-05-05","amended_by":"BGBl. Nr. 297/1995"} -->
 
 § 13. (1) Die auf Grund der Verschmelzung nach den §§ 1 und 3 verwirklichten Erwerbsvorgänge sind von der Grunderwerbsteuer befreit. Die Verschmelzung nach den §§ 1 und 3 gilt nicht als steuerbarer Umsatz im Sinne des Umsatzsteuergesetzes 1972.
 (2) Die Gesellschaften (§§ 1 und 3) sind von den bundesgesetzlich geregelten Abgaben vom Einkommen, vom Vermögen und von der Gewerbesteuer nach dem Gewerbeertrag befreit, soweit sich ihre Tätigkeit auf die Durchführung der ihnen gesetzlich zugewiesenen Aufgaben beschränkt. Die Umsätze der Gesellschaften sind, soweit sie mit der Errichtung, Verwaltung und Erhaltung von Bundesstraßen im Zusammenhang stehen, für deren Benützung kein Entgelt (Maut) zu entrichten ist, von der Umsatzsteuer befreit.
-(3) (Grundsatzbestimmung) Auf Grund von bundesgesetzlichen Bestimmungen eingehobene Entgelte oder Abgaben für die Benützung von Bundesstraßen dürfen nicht mit landesgesetzlich geregelten Abgaben belastet werden.
+(3) (Grundsatzbestimmung) Auf Grund von bundesgesetzlichen Bestimmungen eingehobene Entgelte oder Abgaben für die Benützung von Bundesstraßen dürfen nicht mit landesgesetzlich geregelten Abgaben belastet werden. Die Ausführungsgesetze der Länder sind binnen sechs Monaten vom Tag des Inkrafttretens des Bundesfinanzgesetzes 1995, BGBl. Nr. 283, zu erlassen.
 
 ## § 14
 <!-- {"label":"§ 14","id":"NOR12153355","since":"1992-12-30"} -->
