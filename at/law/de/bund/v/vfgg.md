@@ -57,10 +57,10 @@ language_status: "official"
 <!-- {"label":"§ 5b","id":"NOR40020550","since":"2000-10-01","amended_by":"BGBl. I Nr. 86/2001"} -->
 
 § 5b. (1) Den Mitgliedern des Verfassungsgerichtshofes ist auf ihren Antrag nach Beendigung ihrer Amtstätigkeit ein monatlicher Ruhebezug zuzuerkennen. Der Ruhebezug gebührt von dem auf den Antrag folgenden Monatsersten an, frühestens jedoch nach Ablauf der Zeit, für die nach § 5 Abs. 1 die Geldentschädigung weiterbezogen wird.
-(2) Für den Ruhebezug gelten die pensionsrechtlichen Bestimmungen für öffentlich-rechtliche Bundesbedienstete mit der Maßgabe sinngemäß, daß kein Anspruch auf Ruhebezug besteht, wenn die Amtstätigkeit infolge eines der im § 10 Abs. 1 lit. b und c genannten Gründe endet, daß die Ruhegenußbemessungsgrundlage 80 v.H. der im § 4 Abs. 1 Z 3 festgesetzten Geldentschädigung beträgt, daß nach Vollendung von acht Jahren der Amtstätigkeit 50 v.H. der Ruhegenußbemessungsgrundlage gebühren und daß sich der Ruhebezug für jedes weitere volle Jahr der Amtstätigkeit um 6 v.H. der Ruhegenußbemessungsgrundlage erhöht. § 4 Abs. 3 bis 5 des Pensionsgesetzes 1965 ist mit den Maßgaben anzuwenden, daß
-- 1. anstelle der Versetzung in den Ruhestand die Amtsenthebung vor dem vollendeten 60. Lebensjahr nach § 10 Abs. 1 lit. a oder d dieses Bundesgesetzes zu treten hat und
-- 2. die Ruhegenußbemessungsgrundlage für jeden Monat, der zwischen dem Zeitpunkt der Amtsenthebung und dem Ablauf des Monates liegt, in dem das Mitglied sein 60. Lebensjahr vollendet haben wird, um 0,1667 Prozentpunkte zu kürzen ist.
-Der Ruhebezug darf 50% der Ruhegenußbemessungsgrundlage nicht unterschreiten.
+(2) Für den Ruhebezug gelten die pensionsrechtlichen Bestimmungen für öffentlich-rechtliche Bundesbedienstete mit der Maßgabe sinngemäß, daß kein Anspruch auf Ruhebezug besteht, wenn die Amtstätigkeit infolge eines der im § 10 Abs. 1 lit. b und c genannten Gründe endet, daß die Ruhegenußbemessungsgrundlage 80 v.H. der im § 4 Abs. 1 Z 3 festgesetzten Geldentschädigung beträgt, daß nach Vollendung von acht Jahren der Amtstätigkeit 50 v.H. der Ruhegenußbemessungsgrundlage gebühren und daß sich der Ruhebezug für jedes weitere volle Jahr der Amtstätigkeit um 6 v.H. der Ruhegenußbemessungsgrundlage erhöht. § 4 Abs. 3 bis 5 des Pensionsgesetzes 1965, BGBl. Nr. 340, ist mit den Maßgaben anzuwenden, dass
+- 1. anstelle der Versetzung in den Ruhestand die Amtsenthebung vor dem vollendeten 738. Lebensmonat nach § 10 Abs. 1 lit. a oder d dieses Bundesgesetzes zu treten hat und
+- 2. die Ruhegenussbemessungsgrundlage von 80% für jeden Monat, der zwischen dem Zeitpunkt der Amtsenthebung und dem Ablauf des Monats liegt, in dem das Mitglied seinen 738. Lebensmonat vollendet haben wird, um 0,25 Prozentpunkte zu kürzen ist.
+Der Ruhebezug darf 50% der Ruhegenussbemessungsgrundlage nicht unterschreiten. Auf das nach Z 1 und 2 jeweils in Betracht kommende Lebensmonat ist § 236c Abs. 1 des Beamten-Dienstrechtsgesetzes 1979, BGBl. Nr. 333, und auf das Ausmaß der Kürzung § 62j Abs. 1 des Pensionsgesetzes 1965 anzuwenden.
 
 ## § 5c
 <!-- {"label":"§ 5c","id":"NOR12016252","since":"1997-08-01","amended_by":"BGBl. I Nr. 64/1997"} -->
@@ -77,7 +77,7 @@ Der Ruhebezug darf 50% der Ruhegenußbemessungsgrundlage nicht unterschreiten.
 ## § 5f
 <!-- {"label":"§ 5f","id":"NOR40020551","since":"2000-10-01","amended_by":"BGBl. I Nr. 86/2001"} -->
 
-§ 5f. Stirbt ein Mitglied des Verfassungsgerichtshofes während der Amtstätigkeit oder stirbt der Empfänger eines Ruhebezuges gemäß § 5b, so erhalten seine Hinterbliebenen einen Todfallsbeitrag sowie eine Versorgung. Auf den Todfallsbeitrag finden die für öffentlich-rechtliche Bundesbedienstete geltenden gleichartigen Bestimmungen und auf die Versorgung die Bestimmungen der §§ 5b bis 5d sinngemäß mit der Maßgabe Anwendung, daß bei der Begrenzung des Versorungsbezuges im Sinne von § 5d der Witwe nach dem Präsidenten 75 vH und der Witwe nach dem Vizepräsidenten oder ständigen Referenten 82,5 vH der Geldentschädigung zugrundezulegen ist.
+§ 5f. Stirbt ein Mitglied des Verfassungsgerichtshofes während der Amtstätigkeit oder stirbt der Empfänger eines Ruhebezuges gemäß § 5b, so erhalten seine Hinterbliebenen einen Todfallsbeitrag sowie eine Versorgung. Auf den Todfallsbeitrag und die Versorgung sind die für Bundesbeamte und ihre Hinterbliebenen geltenden gleichartigen Bestimmungen anzuwenden. Der Bemessung der Versorgungsleistungen sind der Ruhebezug nach § 5b und die Zulage nach § 5c zugrunde zu legen.
 
 ## § 5g
 <!-- {"label":"§ 5g","id":"NOR12004558","since":"1965-01-01","amended_by":"BGBl. Nr. 297/1964"} -->
