@@ -431,7 +431,7 @@ Pensionsgesetzes 1965 .................... 3 736,6 Euro.
 (7) Auf Antrag des vor dem 2. Juli 1949 geborenen Bundestheaterbediensteten des Dienststandes sind Ruhegenussvordienstzeiten nachträglich anzurechnen, die er gemäß § 54 Abs. 3 des Pensionsgesetzes 1965 von der Anrechnung ausgeschlossen hat. Der für die Anrechnung dieser Zeiten zu entrichtende besondere Pensionsbeitrag ist mit jenem auf drei Kommastellen gerundeten Faktor zu vervielfachen, um den sich das Gehalt der Gehaltsstufe 2 der Dienstklasse V eines Beamten der Allgemeinen Verwaltung einschließlich einer allfälligen Teuerungszulage seit dem Tag, an dem das Dienstverhältnis des Bundestheaterbediensteten begonnen hat, bis zum Tag der Rechtskraft des Bemessungsbescheides erhöht hat.
 
 ## § 18h
-<!-- {"label":"§ 18h","id":"NOR40048590","since":"2004-01-01","amended_by":"BGBl. I Nr. 130/2003"} -->
+<!-- {"label":"§ 18h","id":"NOR40160098","since":"2004-08-02"} -->
 
 § 18h. (1) Für Bundestheaterbedienstete, die in den in der folgenden Tabelle angegebenen Zeiträumen geboren sind, tritt an die Stelle des in § 2b Abs. 1 und Abs. 2 Z 1 und 3 bis 5 angeführten
 - 738. Lebensmonats und an die Stelle des in § 4 Abs. 3 angeführten
@@ -486,14 +486,15 @@ Pensionsgesetzes 1965 .................... 3 736,6 Euro.
 | 2. April 1952 bis 1. Juli 1952 | 778. |
 | 2. Juli 1952 bis 1. Oktober 1952 | 779. |
 | ab 2. Oktober 1952 | 780. |
-(2) (Anm.: aufgehoben durch BGBl. I Nr. 71/2003)
+Das in der Tabelle angeführte Mindestalter ist das gesetzliche Pensionsalter der Bundestheaterbediensteten.
+(Anm.: Abs. 2 aufgehoben durch BGBl. I Nr. 71/2003)
 (3) Bläsern bleibt die Höhe ihrer bis zum 30. September 2000 erworbenen Anwartschaften auf Pensionsversorgung gewahrt.
 (4) Auf Bundestheaterbedienstete, die bis spätestens 30. Juni 2000 einen Antrag nach § 2a Abs. 1 gestellt haben und zu diesem Zeitpunkt bereits ihr 59. Lebensjahr vollendet haben, ist § 2a Abs. 1 in der am 30. September 2000 geltenden Fassung weiterhin anzuwenden.
 
 ## § 18i
-<!-- {"label":"§ 18i","id":"NOR40043479","since":"2003-08-21","amended_by":"BGBl. I Nr. 71/2003"} -->
+<!-- {"label":"§ 18i","id":"NOR40160117","since":"2004-08-02","amended_by":"BGBl. I Nr. 210/2013"} -->
 
-§ 18i. (1) Für zum Zeitpunkt der Versetzung oder des Übertrittes in den Ruhestand nicht verbrauchten Urlaub gebührt Bundestheaterbediensteten oder ihren Hinterbliebenen, die Anspruch auf Pensionsversorgung nach diesem Bundesgesetz haben, keine Ersatzleistung nach § 10 des Urlaubsgesetzes, BGBl. Nr. 390/1976.
+§ 18i. (1) Für zum Zeitpunkt der Versetzung oder des Übertrittes in den Ruhestand nicht verbrauchten Urlaub gebührt Bundestheaterbediensteten oder ihren Hinterbliebenen, die Anspruch auf Pensionsversorgung nach diesem Bundesgesetz haben, eine Ersatzleistung in sinngemäßer Anwendung von § 13e des Gehaltsgesetzes, BGBl. Nr. 54/1956.
 (2) § 5b Abs. 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 87/2001 ist
 - 1. von Amts wegen auf Ruhegenüsse anzuwenden, die erstmals ab 1. Jänner 2002 gebühren, und
 - 2. auf Antrag auf Ruhegenüsse anzuwenden, die erstmals im Zeitraum zwischen 1. Oktober 2000 bis einschließlich 1. Dezember 2001 gebührten.
