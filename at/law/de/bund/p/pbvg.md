@@ -228,13 +228,13 @@ beschäftigt sind.
 - 3. Wahl und Enthebung der Rechnungsprüfer für den Personalvertretungsfonds.
 
 ## § 24
-<!-- {"label":"§ 24","id":"NOR12111788","since":"1996-07-01"} -->
+<!-- {"label":"§ 24","id":"NOR12112261","since":"1996-10-01","amended_by":"BGBl. Nr. 601/1996"} -->
 
 **ABSCHNITT 2**
 **Gemeinsame Bestimmungen über die Personalvertretungsorgane gemäß § 9 Abs. 1 Z 2 bis 4**
 **Wahlgrundsätze**
 § 24. (1) Die Mitglieder der Personalvertretungsorgane werden auf Grund des gleichen, unmittelbaren und geheimen Wahlrechtes gewählt. Die Wahl hat durch persönliche Stimmabgabe oder in den Fällen des § 29 Abs. 3 durch briefliche Stimmabgabe im Postwege zu erfolgen.
-(2) Die Wahlen sind nach den Grundsätzen des Verhältniswahlrechtes durchzuführen. Die Berechnung der auf die zugelassenen Wahlvorschläge entfallenden Mandate der Personalvertretungsorgane hat nach dem System von d’Hondt zu erfolgen. Die Wahlzahl ist in Dezimalzahlen zu errechnen. Haben nach dieser Berechnung mehrere Wahlvorschläge den gleichen Anspruch auf ein Mandat, so entscheidet das Los. Erfüllt ein Wahlvorschlag nicht die Voraussetzung des § 20 Abs. 2 bzw. § 22 Abs. 2, hat die Berechnung der Mandate nach Ausscheiden dieses Wahlvorschlages zu erfolgen.
+(2) Die Wahlen sind nach den Grundsätzen des Verhältniswahlrechtes durchzuführen. Die Berechnung der auf die zugelassenen Wahlvorschläge entfallenden Mandate der Personalvertretungsorgane hat nach dem System von d’Hondt zu erfolgen. Die Wahlzahl ist in Dezimalzahlen zu errechnen. Haben nach dieser Berechnung mehrere Wahlvorschläge den gleichen Anspruch auf ein Mandat, so entscheidet das Los. Erfüllt ein Wahlvorschlag nicht die Voraussetzung des § 20 Abs. 3 bzw. § 22 Abs. 2, hat die Berechnung der Mandate nach Ausscheiden dieses Wahlvorschlages zu erfolgen.
 (3) Wird nur ein Wahlvorschlag eingebracht, so sind die Mitglieder des Personalvertretungsorgans mit einfacher Mehrheit der abgegebenen Stimmen zu wählen.
 
 ## § 25
@@ -275,14 +275,14 @@ beschäftigt sind.
 (9) Wahlwerbende Gruppen, die in einem Wahlausschuß nicht vertreten sind, haben das Recht, je einen Zeugen in diesen Wahlausschuß zu entsenden. Wahlzeugen müssen wählbare Arbeitnehmer des Unternehmens sein. Sie sind berechtigt, an den Sitzungen des Wahlausschusses ohne Stimmrecht teilzunehmen.
 
 ## § 28
-<!-- {"label":"§ 28","id":"NOR12111792","since":"1996-07-01"} -->
+<!-- {"label":"§ 28","id":"NOR12112262","since":"1996-10-01","amended_by":"BGBl. Nr. 601/1996"} -->
 
 **Vorbereitung der Wahl**
 § 28. (1) Die Wahlausschüsse haben nach ihrer Bestellung die Wahl unverzüglich vorzubereiten und innerhalb von acht Wochen durchzuführen. Für die Mitglieder der Wahlausschüsse und die Wahlwerber der wahlwerbenden Gruppen gelten die §§ 65, 66 sinngemäß vom Zeitpunkt ihrer Bestellung bzw. Bewerbung bis zum Ablauf der Frist für die Anfechtung der Wahl.
 (2) Der Zentralwahlausschuß hat die Wahl zu den Personalvertretungsorganen in Form einer Wahlkundmachung für einen einheitlichen Zeitraum auszuschreiben. Die übrigen Wahlausschüsse sind an diese Kundmachung gebunden. Ist kein Zentralausschuß zu errichten, hat der Vertrauenspersonenwahlausschuß die Wahl auszuschreiben. Die Wahlausschüsse haben die Wählerlisten zu verfassen und sie zur Einsicht der Wahlberechtigten im Betrieb aufzulegen. Sie haben ferner über die gegen die Wählerliste vorgebrachten Einwendungen und darüber zu entscheiden, welche Wahlberechtigten zur brieflichen Stimmabgabe berechtigt sind. Sie haben die Wahlvorschläge entgegenzunehmen und über ihre Zulassung zu entscheiden.
 (3) Der Betriebsinhaber hat dem Zentralwahlausschuß (dem zuständigen Wahlausschuß) die zur Durchführung der Wahl erforderlichen Verzeichnisse der Arbeitnehmer rechtzeitig zur Verfügung zu stellen.
 (4) Die Wahlvorschläge sind schriftlich bei den Wahlausschüssen einzubringen. Sie sind für den Vertrauenspersonenausschuß nur dann gültig eingebracht, wenn sie von mehr als 1% der wahlberechtigten Arbeitnehmer, mindestens aber von drei Arbeitnehmern durch Unterschrift unterstützt werden. Für den Personalausschuß und den Zentralausschuß sind sie nur dann gültig eingebracht, wenn sie von mindestens so vielen wahlberechtigten Arbeitnehmern unterstützt werden wie der doppelten Anzahl der zu vergebenden Mandate entspricht. Unterschriften unter Wahlvorschlägen können nach Überreichung nicht mehr zurückgezogen werden. Die Wahlausschüsse haben die zugelassenen Wahlvorschläge zur Einsicht im Betrieb aufzulegen. Bei der Erstellung der Wahlvorschläge soll auf eine angemessene Vertretung der Arbeitnehmerinnen und Arbeitnehmer Bedacht genommen werden.
-(5) Kommt ein Wahlausschuß den im Abs. X genannten Verpflichtungen nicht oder nur unzureichend nach, so kann er vom für die Bestellung zuständigen Personalvertretungsorgan enthoben werden. In diesem Fall ist gleichzeitig ein neuer Wahlausschuß zu bestellen.
+(5) Kommt ein Wahlausschuß den in Abs. 1 und 2 genannten Verpflichtungen nicht oder nur unzureichend nach, so kann er vom für die Bestellung zuständigen Personalvertretungsorgan enthoben werden. In diesem Fall ist gleichzeitig ein neuer Wahlausschuß zu bestellen.
 
 ## § 29
 <!-- {"label":"§ 29","id":"NOR12111793","since":"1996-07-01"} -->
@@ -457,7 +457,7 @@ Der Beschluß bedarf im Fall der Z 1 der Mehrheit der Stimmen aller Mitglieder d
 (3) Die Umlagen sind vom Arbeitgeber vom Arbeitsentgelt einzubehalten und bei jeder Lohn(Gehalts)auszahlung an den Personalvertretungsfonds abzuführen.
 
 ## § 49
-<!-- {"label":"§ 49","id":"NOR12111813","since":"1996-07-01"} -->
+<!-- {"label":"§ 49","id":"NOR12112263","since":"1996-10-01","amended_by":"BGBl. Nr. 601/1996"} -->
 
 **Personalvertretungsfonds**
 § 49. (1) Die Eingänge aus der Personalvertretungsumlage sowie sonstige für die im § 48 Abs. 1 bezeichneten Zwecke bestimmten Vermögenschaften bilden den mit Rechtspersönlichkeit ausgestatteten Personalvertretungsfonds.
@@ -468,9 +468,9 @@ Der Beschluß bedarf im Fall der Z 1 der Mehrheit der Stimmen aller Mitglieder d
 (6) Wird ein Personalvertretungsfonds errichtet, hat die Personalvertreterversammlung eine Regelung über die Verwaltung und Vertretung des Personalvertretungsfonds bei zeitweiligem Fehlen eines ordentlichen Verwaltungs- und Vertretungsorgans zu beschließen. Ein solcher Beschluß hat die notwendige Verwaltungstätigkeit zu umschreiben, die Höchstdauer der vertretungsweisen Verwaltung und das vorgesehene Vertretungs- und Verwaltungsorgan zu bestimmen. Im Falle des § 48 Abs. 2 zweiter Satz haben die Betriebsversammlungen auch die Regelung über die Verwaltung und Vertretung des Personalvertretungsfonds bei zeitweiligem Fehlen eines ordentlichen Verwaltungs- und Vertretungsorgans zu beschließen; im Falle des § 48 Abs. 2 vierter Satz obliegt diese Beschlußfassung der Betriebsversammlung.
 (7) Haben weder die Personalvertreterversammlung noch die Betriebsversammlungen einen Beschluß im Sinne des Abs. 6 gefaßt, so obliegt die interimistische Vertretung und Verwaltung des Personalvertretungsfonds für die Dauer der Funktionsunfähigkeit eines nachgeordneten Personalvertretungsorgans dem Zentralausschuß, für die Dauer der Funktionsunfähigkeit des Zentralausschusses dem ältesten Rechnungsprüfer, bei Fehlen funktionsfähiger Rechnungsprüfer der zuständigen gesetzlichen Interessenvertretung der Arbeitnehmer. Die interimistische Vertretung und Verwaltung hat sich auf die Besorgung laufender Angelegenheiten zu beschränken. Der rechtlich verselbständigte Teil des Personalvertretungsfonds ist vom Zentralausschuß wieder einzugliedern, wenn sich nicht innerhalb eines Jahres ein funktionsfähiges Personalvertretungsorgan konstituiert. Der Personalvertretungsfonds ist von der zuständigen gesetzlichen Interessenvertretung der Arbeitnehmer aufzulösen, wenn sich nicht innerhalb eines Jahres ein funktionsfähiger Zentralausschuß konstituiert.
 (8) Die Revision der Rechtmäßigkeit der Gebarung und der Verwendung der Mittel des Personalvertretungsfonds sowie der rechtlich verselbständigten Fonds obliegt der zuständigen gesetzlichen Interessenvertretung der Arbeitnehmer.
-(9) Der Personalvertretungsfonds ist aufzulösen, wenn das Unternehmen dauernd eingestellt wird. Der rechtlich verselbständigte Teil des Personalvertretungsfonds ist wieder einzugliedern, wenn der oder die Betriebe im Wirkungsbereich des Personalvertretungsorgans dauernd eingestellt werden. Die nähere Regelung ist durch Beschluß der Personalvertreterversammlung bei Errichtung des Personalvertretungsfonds oder anläßlich der rechtlichen Verselbständigung zu treffen. Der Beschluß hat im Fall einer Abstimmung gemäß § 48 Abs. 2 dritter Satz durch die Betriebsversammlungen zu erfolgen. Spätere Beschlüsse sind gültig, wenn sie mindestens ein Jahr vor der dauernden Betriebs- oder Unternehmenseinstellung gefaßt wurden oder in angemessener Weise bei der Verwendung des Fondsvermögens auch jene Arbeitnehmer berücksichtigen, die innerhalb eines Jahres vor der Betriebs- oder Unternehmenseinstellung ausgeschieden sind.
-(10) Werden Betriebs- oder Unternehmensteile rechtlich verselbständigt, so ist das Fondsvermögen auf die jener Personalvertretungsorgane bzw. Betriebsräte, die nach Abschluß dieser Maßnahmen in den Teilen des früher zusammengehörigen Betriebes oder Unternehmens errichtet sind, verhältnismäßig aufzuteilen, wobei das Verhältnis der Beschäftigtenzahl vor der Verselbständigung zu den Beschäftigtenzahlen am Tag der handelsrechtlichen Wirksamkeit der Maßnahmen zu beachten ist. Erfolgt die Konstituierung von Personalvertretungsorganen bzw. eines Betriebsrates nicht spätestens sechs Monate nach Ablauf der Fristen gemäß § 36, so erlischt der Anspruch der Belegschaft in diesem Betriebs- oder Unternehmensteil auf einen Anteil der Mittel des Personalvertretungsfonds zugunsten der Belegschaften, die Personalvertretungsorgane bzw. einen Betriebsrat errichtet haben.
-(11) Die zuständige gesetzliche Interessenvertretung der Arbeitnehmer ist von einem Beschluß gemäß Abs. 9 und Maßnahmen gemäß Abs. 10 zu verständigen. Sie hat die Durchführung der Auflösung von Personalvertretungsfonds, die interimistische Verwaltung (Abs. 7) - soweit sie nicht von der zuständigen gesetzlichen Interessenvertretung der Arbeitnehmer selbst durchgeführt wird - sowie die Vermögensteilung gemäß Abs. 10 zu überwachen.
+(9) Der Personalvertretungsfonds ist aufzulösen, wenn das Unternehmen dauernd eingestellt wird. Der rechtlich verselbständigte Teil des Personalvertretungsfonds ist wieder einzugliedern, wenn der oder die Betriebe im Wirkungsbereich des Personalvertretungsorgans dauernd eingestellt werden. Die nähere Regelung ist durch Beschluß der Personalvertreterversammlung bei Errichtung des Personalvertretungsfonds oder anläßlich der rechtlichen Verselbständigung zu treffen. Der Beschluß hat im Fall einer Abstimmung gemäß § 48 Abs. 2 zweiter Satz durch die Betriebsversammlungen zu erfolgen. Spätere Beschlüsse sind gültig, wenn sie mindestens ein Jahr vor der dauernden Betriebs- oder Unternehmenseinstellung gefaßt wurden oder in angemessener Weise bei der Verwendung des Fondsvermögens auch jene Arbeitnehmer berücksichtigen, die innerhalb eines Jahres vor der Betriebs- oder Unternehmenseinstellung ausgeschieden sind.
+(10) Werden Betriebs- oder Unternehmensteile rechtlich verselbständigt, so ist das Fondsvermögen auf die Fonds jener Personalvertretungsorgane bzw. Betriebsräte, die nach Abschluß dieser Maßnahmen in den Teilen des früher zusammengehörigen Betriebes oder Unternehmens errichtet sind, verhältnismäßig aufzuteilen, wobei das Verhältnis der Beschäftigtenzahl vor der Verselbständigung zu den Beschäftigtenzahlen am Tag der handelsrechtlichen Wirksamkeit der Maßnahmen zu beachten ist. Erfolgt die Konstituierung von Personalvertretungsorganen bzw. eines Betriebsrates nicht spätestens sechs Monate nach Ablauf der Fristen gemäß § 36, so erlischt der Anspruch der Belegschaft in diesem Betriebs- oder Unternehmensteil auf einen Anteil der Mittel des Personalvertretungsfonds zugunsten der Belegschaften, die Personalvertretungsorgane bzw. einen Betriebsrat errichtet haben.
+(11) Die zuständige gesetzliche Interessenvertretung der Arbeitnehmer ist von einem Beschluß gemäß Abs. 9 und Maßnahmen gemäß Abs. 10 zu verständigen. Sie hat die Durchführung der Auflösung von Personalvertretungsfonds, die interimistische Verwaltung (Abs. 7) – soweit sie nicht von der zuständigen gesetzlichen Interessenvertretung der Arbeitnehmer selbst durchgeführt wird – sowie die Vermögensteilung gemäß Abs. 10 zu überwachen.
 (12) Die Durchführung der Auflösung und der Vermögensübertragung bei Trennung obliegt der zuständigen gesetzlichen Interessenvertretung der Arbeitnehmer, wenn
 - 1. ein Beschluß der zuständigen Organe fehlt;
 - 2. der Beschluß nicht den im § 48 Abs. 1 geforderten Verwendungszweck vorsieht oder
@@ -486,12 +486,12 @@ Der Beschluß bedarf im Fall der Z 1 der Mehrheit der Stimmen aller Mitglieder d
 (3) Die Rechnungsprüfer haben sich bei ihrer Tätigkeit eines oder mehrerer sachverständiger Abschlußprüfer zu bedienen. Die Prüfung der Abschlußprüfer hat die rechnerische Richtigkeit und die ordnungsgemäße Buchführung zu umfassen. Den Abschlußprüfern sind alle zur Durchführung der Prüfung erforderlichen Unterlagen vorzulegen und die entsprechenden Auskünfte zu erteilen.
 
 ## § 51
-<!-- {"label":"§ 51","id":"NOR12111815","since":"1996-07-01"} -->
+<!-- {"label":"§ 51","id":"NOR12112264","since":"1996-10-01","amended_by":"BGBl. Nr. 601/1996"} -->
 
 **ABSCHNITT 4**
 **Konzernvertretung**
 **Errichtung**
-§ 51. (1) In einem Konzern im Sinne des § 15 des Aktiengesetzes 1965 oder des § 115 des Gesetzes über Gesellschaften mit beschränkter Haftung, in dem in mehr als einem Unternehmen Personalvertretungsorgane gemäß § 9 Abs. 1 Z 2 bis 4 oder Personalvertretungsorgane gemäß § 9 Abs. 1 Z 2 bis 4 und Betriebsräte bestehen, kann keine Konzernvertretung zur Vertretung der gemeinsamen Interessen der in diesem Konzern beschäftigten Arbeitnehmer errichtet werden. Die Konzernvertretung wird mit Zustimmung von mindestens zwei Dritteln der Zentralausschußmitglieder (und Zentralbetriebsräte) errichtet, die zusammen mehr als die Hälfte der im Konzern beschäftigten Arbeitnehmer repräsentieren. Bei der Ermittlung der Zahl der im Konzern beschäftigten Arbeitnehmer sind jeweils die Zahlen der bei den letzten Zentralausschußwahlen (und Zentralbetriebsratswahlen) im Unternehmen beschäftigten Arbeitnehmer (§ 80 ArbVG, § 22 Abs. 1) zugrunde zu legen.
+§ 51. (1) In einem Konzern im Sinne des § 15 des Aktiengesetzes 1965 oder des § 115 des Gesetzes über Gesellschaften mit beschränkter Haftung, in dem in mehr als einem Unternehmen Personalvertretungsorgane gemäß § 9 Abs. 1 Z 2 bis 4 oder Personalvertretungsorgane gemäß § 9 Abs. 1 Z 2 bis 4 und Betriebsräte bestehen, kann eine Konzernvertretung zur Vertretung der gemeinsamen Interessen der in diesem Konzern beschäftigten Arbeitnehmer errichtet werden. Die Konzernvertretung wird mit Zustimmung von mindestens zwei Dritteln der Zentralausschußmitglieder (und Zentralbetriebsräte) errichtet, die zusammen mehr als die Hälfte der im Konzern beschäftigten Arbeitnehmer repräsentieren. Bei der Ermittlung der Zahl der im Konzern beschäftigten Arbeitnehmer sind jeweils die Zahlen der bei den letzten Zentralausschußwahlen (und Zentralbetriebsratswahlen) im Unternehmen beschäftigten Arbeitnehmer (§ 80 ArbVG, § 22 Abs. 1) zugrunde zu legen.
 (2) Die Versammlung der Zentralausschußvorsitzenden (und Zentralbetriebsratsvorsitzenden) im Konzern hat durch Beschluß festzustellen, daß die gemäß Abs. 1 erforderliche Zustimmung zur Errichtung der Konzernvertretung erteilt wurde.
 (3) Die Versammlung der Zentralausschußvorsitzenden (und Zentralbetriebsratsvorsitzenden) wird von einem Vorsitzenden einberufen. Diesem obliegt die Leitung der Versammlung.
 (4) Sodann hat sie nach Maßgabe des Abs. 6 die Zahl der jeweiligen Delegierten und Ersatzdelegierten durch Beschluß festzustellen. Die Zentralausschußvorsitzenden (und Zentralbetriebsratsvorsitzenden) haben bis zu einem vom Einberufer festgesetzten Termin die Delegierten (Ersatzdelegierten) bekanntzugeben.
@@ -530,11 +530,11 @@ Der Beschluß bedarf im Fall der Z 1 der Mehrheit der Stimmen aller Mitglieder d
 (9) Im übrigen gelten für die Konzernvertretung die §§ 35, 40 Abs. 1, 43 und 47 sinngemäß.
 
 ## § 53
-<!-- {"label":"§ 53","id":"NOR12111817","since":"1996-07-01"} -->
+<!-- {"label":"§ 53","id":"NOR12112265","since":"1996-10-01","amended_by":"BGBl. Nr. 601/1996"} -->
 
 **ABSCHNITT 5**
 **Behindertenvertrauenspersonen**
-§ 53. (1) Sind in einem Betrieb dauernd mindestens fünf begünstigte Behinderte (§ 2 Abs. 1 und 3 Behinderteneinstellungsgesetz - BEinstG, BGBl. Nr. 22/1970) beschäftigt, so sind von diesen eine Behindertenvertrauensperson und deren Stellvertreter zu wählen, die die Vertrauensperson im Fall der Verhinderung vertreten. Sind dauernd mindestens 15 begünstigte Behinderte beschäftigt, so sind für jede Behindertenvertrauensperson zwei Stellvertreter zu wählen.
+§ 53. (1) Sind in einem Betrieb dauernd mindestens fünf begünstigte Behinderte (§ 2 Abs. 1 und 3 Behinderteneinstellungsgesetz - BEinstG, BGBl. Nr. 22/1970) beschäftigt, so sind von diesen eine Behindertenvertrauensperson und deren Stellvertreter zu wählen, die die Vertrauensperson im Fall der Verhinderung vertritt. Sind dauernd mindestens 15 begünstigte Behinderte beschäftigt, so sind für jede Behindertenvertrauensperson zwei Stellvertreter zu wählen.
 (2) Die Wahl der Behindertenvertrauensperson und deren Stellvertreter ist tunlichst gemeinsam mit der Wahl des Vertrauenspersonenausschusses durchzuführen.
 (3) § 22a Abs. 3 bis 10 und 13 BEinstG gilt nach Maßgabe der folgenden Bestimmungen:
 - 1. Auf die Durchführung und Anfechtung der Wahl sind die Bestimmungen der §§ 24 Abs. 1, 26 Abs. 2 und 28 bis 32 sinngemäß anzuwenden.
@@ -824,10 +824,10 @@ Dabei sind beabsichtigte Maßnahmen vor ihrer Durchführung rechtzeitig und eing
 § 76a. Die Bestimmungen des 3. und 4. Teiles des Bundes-Gleichbehandlungsgesetzes, BGBl. Nr. 100/1993, gelten auch für alle in einem privatrechtlichen Dienstverhältnis zur Post und Telekom Austria Aktiengesellschaft stehenden Bediensteten.
 
 ## § 77
-<!-- {"label":"§ 77","id":"NOR12111842","since":"1996-07-01"} -->
+<!-- {"label":"§ 77","id":"NOR12112267","since":"1996-10-01","amended_by":"BGBl. Nr. 601/1996"} -->
 
 **Weitergelten sonstiger Vorschriften**
-§ 77. Bis zum Inkrafttreten von Verordnungen gemäß § 81 Abs. 2 und 3 gelten die Verordnung des Bundesministers für öffentliche Wirtschaft und Verkehr vom 18. Juni 1974, BGBl. Nr. 357/1974, über die Staatliche Wirtschaftskommission beim Bundesministerium für öffentliche Wirtschaft und Verkehr und die Verordnung des Bundesministers für wirtschaftliche Angelegenheiten vom 14. Juni 1974, BGBl. Nr. 356/1974, über die Staatliche Wirtschaftskommission beim Bundesministerium für wirtschaftliche Angelegenheiten als Verordnungen nach diesem Bundesgesetz.
+§ 77. Bis zum Inkrafttreten von Verordnungen gemäß § 81 Abs. 2 und 3 gelten die Verordnung des Bundesministers für Wissenschaft, Verkehr und Kunst vom 18. Juni 1974, BGBl. Nr. 357/1974, über die Staatliche Wirtschaftskommission beim Bundesministerium für öffentliche Wirtschaft und Verkehr und die Verordnung des Bundesministers für wirtschaftliche Angelegenheiten vom 14. Juni 1974, BGBl. Nr. 356/1974, über die Staatliche Wirtschaftskommission beim Bundesministerium für wirtschaftliche Angelegenheiten als Verordnungen nach diesem Bundesgesetz.
 
 ## § 78
 <!-- {"label":"§ 78","id":"NOR12111843","since":"1996-07-01"} -->
@@ -842,17 +842,16 @@ Dabei sind beabsichtigte Maßnahmen vor ihrer Durchführung rechtzeitig und eing
 § 79. Verweisungen in diesem Bundesgesetz auf andere Bundesgesetze sind als Verweisungen auf die jeweils geltende Fassung zu verstehen, soweit in den einzelnen Verweisen nicht auf eine bestimmte Fassung verwiesen wird.
 
 ## § 80
-<!-- {"label":"§ 80","id":"NOR12111845","since":"1996-07-01"} -->
+<!-- {"label":"§ 80","id":"NOR12112268","since":"1996-10-01","amended_by":"BGBl. Nr. 601/1996"} -->
 
 **Strafbestimmungen**
-§ 80. (1) Sofern die Tat nicht den Tatbestand einer in die Zuständigkeit der Gerichte fallenden strafbaren Handlung bildet oder nach anderen Verwaltungsstrafbestimmungen mit strengerer Strafe bedroht ist, begeht eine Verwaltungsübertretung, wer den Bestimmungen der §§ 28 Abs. 3, 65 Abs. 4, 67 Abs. 1, 72 Abs. 1 in Verbindung jeweils mit §§ 89 Abs. 3, 99 Abs. 3, 4 oder 5, §§ 103, 104 Abs. 1, 108 Abs. 3, 109 Abs. 1 Z 1a und Abs. 1a ArbVG, §§ 72 Abs. 2, 72 Abs. 4 Z 2, 4 oder 5 und der hiezu erlassenen Durchführungsbestimmungen zuwiderhandelt, und ist von der Bezirksverwaltungsbehörde mit Geldstrafe bis zu 30 000 S zu bestrafen.
+§ 80. (1) Sofern die Tat nicht den Tatbestand einer in die Zuständigkeit der Gerichte fallenden strafbaren Handlung bildet oder nach anderen Verwaltungsstrafbestimmungen mit strengerer Strafe bedroht ist, begeht eine Verwaltungsübertretung, wer den Bestimmungen der §§ 28 Abs. 3, 65 Abs. 4, 67 Abs. 1, 72 Abs. 1 - in Verbindung jeweils mit §§ 89 Z 3, 99 Abs. 3, 4 und 5, 103, 104 Abs. 1, 108 Abs. 3, 109 Abs. 1 Z 1a und Abs. 1a ArbVG -, Abs. 2 und 4 Z 2, 4 und 5 zuwiderhandelt, und ist von der Bezirksverwaltungsbehörde mit Geldstrafe bis zu 30 000 S zu bestrafen.
 (2) Verwaltungsübertretungen nach Abs. 1 sind nur zu verfolgen und zu bestrafen, wenn im Falle
 - 1. des § 28 Abs. 3 der Wahlausschuß,
-- 2. der §§ 72 Abs. 1 iVm §§ 89 Z 3, 99 Abs. 3, 4, 5, 103, 104 Abs. 1 ArbVG, § 67 Abs. 1 das gemäß §§ 73 und 74 zuständige Personalvertretungsorgan,
-- 3. des § 72 Abs. 1 iVm §§ 108 Abs. 3, 109 Abs. 1 Z 1a und Abs. 1a ArbVG das gemäß §§ 73 und 74 zuständige Personalvertretungsorgan und
-- 4. des § 65 Abs. 4 der Betriebsinhaber
+- 2. des § 65 Abs. 4 der Betriebsinhaber und,
+- 3. der übrigen Bestimmungen das gemäß §§ 73 und 74 zuständige Personalvertretungsorgan
 binnen sechs Wochen ab Kenntnis von der Übertretung und der Person des Täters bei der zuständigen Bezirksverwaltungsbehörde einen Strafantrag stellt (Privatankläger).
-(3) Auf das Strafverfahren ist § 56 Abs. 2 bis 4 des Verwaltungsstrafgesetzes, BGBl. Nr. 172/1950, anzuwenden.
+(3) Auf das Strafverfahren ist § 56 Abs. 2 bis 4 des Verwaltungsstrafgesetzes 1991, BGBl. Nr. 52, anzuwenden.
 
 ## § 81
 <!-- {"label":"§ 81","id":"NOR12111846","since":"1996-07-01"} -->
@@ -862,14 +861,14 @@ binnen sechs Wochen ab Kenntnis von der Übertretung und der Person des Täters 
 (2) Verordnungen auf Grund dieses Bundesgesetzes können bereits vor dem in Abs. 1 genannten Zeitpunkt erlassen werden, sie treten aber frühestens mit diesem Zeitpunkt in Kraft.
 
 ## § 82
-<!-- {"label":"§ 82","id":"NOR12111847","since":"1996-07-01"} -->
+<!-- {"label":"§ 82","id":"NOR12112270","since":"1996-10-01","amended_by":"BGBl. Nr. 601/1996"} -->
 
 **Vollziehung**
 § 82. (1) Der Bundesminister für Arbeit und Soziales hat durch Verordnung insbesondere näher zu regeln:
 - 1. die Vorbereitung und Durchführung der Wahl zu den Personalvertretungsorganen (§ 9 Abs. 1 Z 2 bis 4), den Behindertenvertrauenspersonen (§ 53) und den Organen der Jugendvertretung (§ 54 Abs. 1 Z 2 bis 4);
-- 2. die Bestellung und Tätigkeit von Wahlkommissionen und Wahlzeugen;
+- 2. die Bestellung und Tätigkeit von Wahlausschüsse und Wahlzeugen;
 - 3. die Geschäftsführung der Betriebsversammlung, des Vertrauenspersonenausschusses, des Personalausschusses, des Zentralausschusses, der Personalvertreterversammlung, der Jugendversammlung, des Jugendvertrauensrates, des Personaljugendvertrauensrates und des Zentraljugendvertrauensrates;
 - 4. die Errichtung, Verschmelzung, Trennung, Auflösung und Verwaltung des Personalvertretungsfonds, die Revision seiner Gebarung sowie die Rechte und Pflichten der Revisionsorgane;
 - 5. die Wahl der Rechnungsprüfer und ihre Geschäftsführung.
-(2) Der Bundesminister für öffentliche Wirtschaft und Verkehr hat im Einvernehmen mit dem Bundesminister für Arbeit und Soziales die Berufung der Mitglieder, die Zusammensetzung und die Geschäftsführung der Staatlichen Wirtschaftskommission beim Bundesministerium für öffentliche Wirtschaft und Verkehr durch Verordnung näher zu regeln.
+(2) Der Bundesminister für Wissenschaft, Verkehr und Kunst hat im Einvernehmen mit dem Bundesminister für Arbeit und Soziales die Berufung der Mitglieder, die Zusammensetzung und die Geschäftsführung der Staatlichen Wirtschaftskommission beim Bundesministerium für Wissenschaft, Verkehr und Kunst durch Verordnung näher zu regeln.
 (3) Im übrigen ist mit der Vollziehung dieses Bundesgesetzes der Bundesminister für Arbeit und Soziales betraut.
