@@ -80,6 +80,11 @@ Es sind dies die Vereinbarungen mit dem Bundesland
 
 § 7. (Anm.: Art. II) Für die Übernahme der Haftung durch den Bund ist kein Entgelt zu entrichten.
 
+## Art. 2 § 8
+<!-- {"label":"Art. 2 § 8","id":"NOR40028919","since":"2002-03-30","amended_by":"BGBl. I Nr. 50/2002"} -->
+
+§ 8. Die Autobahnen- und Schnellstraßen-Finanzierungs-Aktiengesellschaft wird ermächtigt, im Bereich der Gemeinde Erl Kosten für die Errichtung einer Lärmschutzwand entlang der Autobahn Rosenheim Kiefersfelden auf deutschem Staatsgebiet zu übernehmen.
+
 ## Art. 2 § 9
 <!-- {"label":"Art. 2 § 9","id":"NOR12149201","since":"1988-07-01","amended_by":"BGBl. Nr. 325/1988"} -->
 
@@ -114,9 +119,9 @@ Es sind dies die Vereinbarungen mit dem Bundesland
 § 15. Die Autobahnen- und Schnellstraßen-Finanzierungs-Aktiengesellschaft sowie die Gesellschaften, an denen die Autobahnen- und Schnellstraßen-Finanzierungs-Aktiengesellschaft beteiligt ist und auf die sie einen bestimmenden Einfluß hat, können sich von der Finanzprokuratur gemäß Prokuraturgesetz, StGBl. Nr. 172/1945, unbeschadet der Rechte und Pflichten der Gesellschaftsorgane, rechtlich beraten und vertreten lassen.
 
 ## Art. 2 § 16
-<!-- {"label":"Art. 2 § 16","id":"NOR12158034","since":"1997-11-29","amended_by":"BGBl. I Nr. 130/1997"} -->
+<!-- {"label":"Art. 2 § 16","id":"NOR40028920","since":"2002-03-30","amended_by":"BGBl. I Nr. 50/2002"} -->
 
-§ 16. (Anm.: Art. II) Art. II §§ 6, 8 und 11, Art. III, Art. VI und Art. VII treten mit Kundmachung des Infrastrukturfinanzierungsgesetzes außer Kraft.
+§ 16. Art. II § 11, Art. III, Art. VI und Art. VII treten mit Kundmachung des Infrastrukturfinanzierungsgesetzes außer Kraft.
 
 ## Art. 4 § 1
 <!-- {"label":"Art. 4 § 1","id":"NOR12149209","since":"1991-08-03"} -->
@@ -229,57 +234,6 @@ Mauteinhebung an sonstigen Bundesstraßen
 
 § 4. (Anm.: Art. VIII) Der Bundesminister für wirtschaftliche Angelegenheiten ist im Einvernehmen mit dem Bundesminister für Finanzen ermächtigt, einem Dritten die Errichtung und Erhaltung einzelner Bundesstraßenstrecken gemäß § 1 zu übertragen. Hiefür kann dem Dritten ein von diesem zu erhebendes Benützungsentgelt überlassen werden, soweit dies zur Abdeckung der von diesem getragenen Ausgaben der Errichtung und Erhaltung dieser Bundesstraßenstrecken, einschließlich einer angemessenen Verzinsung, sowie eines angemessenen Zuschlages für Wagnis und Gewinn erforderlich ist.
 
-## Art. 9 § 1
-<!-- {"label":"Art. 9 § 1","id":"NOR40013702","since":"2000-12-30"} -->
-
-Artikel IX
-Herstellung, Erweiterung und Erhaltung von Bundesstraßen
-§ 1. Der Bundesminister für Verkehr, Innovation und Technologie wird ermächtigt, zur Gewährleistung einer einheitlichen Besorgung der Aufgaben hinsichtlich des hochrangigen Bundesstraßennetzes mit der Autobahnen- und Schnellstraßen-Finanzierungs-Aktiengesellschaft (ASFINAG) Verträge über die Herstellung, Erweiterung und Erhaltung folgender Bundesstraßen im Umfang ihrer Beschreibung in den Verzeichnissen des Bundesstraßengesetzes 1971, BGBl. Nr. 286, in der jeweils geltenden Fassung abzuschließen, sofern diese Bundesstraßen nicht nach den Bestimmungen des Bundesstraßenfinanzierungsgesetzes 1996, BGBl. Nr. 201, in der jeweils geltenden Fassung für die Bemautung vorgesehen sind:
-- a) A 5 Nord Autobahn,
-- b) B 61 Günser Straße,
-- c) B 108 Felbertauern Straße,
-- d) B 161 Paß Thurn Straße,
-- e) B 178 Loferer Straße,
-- f) B 179 Fernpass Straße,
-- g) B 180 Reschen Straße,
-- h) B 191 Liechtensteiner Straße,
-- i) B 302 Wiener Nordrand Straße,
-- j) B 303 Weinviertler Straße,
-- k) B 304 Stockerauer Straße,
-- l) B 305 Wiener Nordostrand Straße,
-- m) B 307 Parndorfer Straße,
-- n) B 308 Klingenbacher Straße,
-- o) B 309 Steyrer Straße,
-- p) B 310 Mühlviertler Straße,
-- q) B 311 Pinzgauer Straße,
-- r) B 317 Friesacher Straße,
-- s) B 319 Fürstenfelder Straße,
-- t) B 320 Ennstal Straße.
-
-## Art. 9 § 2
-<!-- {"label":"Art. 9 § 2","id":"NOR40013703","since":"2000-12-30"} -->
-
-§ 2. Der Vertrag hat
-- a) vorzusehen, dass die ASFINAG die Verpflichtung des Bundes gemäß §§ 7 und 7a des Bundesstraßengesetzes 1971, BGBl. Nr. 286, in der jeweils geltenden Fassung zu übernehmen hat und den Bund diesbezüglich schad- und klaglos zu halten hat,
-- b) dem Bundesminister für Verkehr, Innovation und Technologie das Recht einzuräumen, der ASFINAG Zielvorgaben zu setzen und eine Kontrolle hinsichtlich der Maßnahmen der Gesellschaft einschließlich der Planungsmaßnahmen durchzuführen, wobei insbesondere vorzusorgen ist, dass dem Bundesminister für Verkehr, Innovation und Technologie die Erlassung der für die technische Durchführung anzuwendenden Vorschriften vorbehalten bleibt und ihm zur Abstimmung rechtzeitig im vorhinein Finanzpläne zur Ermittlung des Finanzbedarfs gemäß § 3 vorgelegt werden,
-- c) die ASFINAG zu verpflichten, die Bundesländer nach den Erfordernissen einer wirtschaftlichen, zweckmäßigen und sparsamen Gebarung mit der Erfüllung von im Vertrag übertragenen Aufgaben zu betrauen, und
-- d) die ASFINAG zu verpflichten, die im Vertrag übertragenen Aufgaben von jenen gemäß § 2 des ASFINAG-Ermächtigungsgesetzes 1997, BGBl. I Nr. 113, in der jeweils geltenden Fassung mit der Einräumung des Fruchtgenussrechtes verbundenen Aufgaben gesondert zu verrechnen.
-
-## Art. 9 § 3
-<!-- {"label":"Art. 9 § 3","id":"NOR40013704","since":"2000-12-30"} -->
-
-§ 3. Der Bund hat die Tätigkeiten der ASFINAG im Zusammenhang mit der Erfüllung der im Vertrag übertragenen Aufgaben abzugelten.
-
-## Art. 9 § 4
-<!-- {"label":"Art. 9 § 4","id":"NOR40013705","since":"2000-12-30"} -->
-
-§ 4. Auf Aufträge gemäß §§ 1 und 2 lit. c ist das Bundesvergabegesetz 1997 nicht anzuwenden.
-
-## Art. 9 § 5
-<!-- {"label":"Art. 9 § 5","id":"NOR40013706","since":"2000-12-30"} -->
-
-§ 5. Die ASFINAG und die gemäß § 2 lit. c betrauten Bundesländer müssen die zur Durchführung ihrer Aufgaben nach der Gewerbeordnung 1994, BGBl. Nr. 194/1994, und dem Ziviltechnikergesetz 1993, BGBl. Nr. 156/1994, jeweils in der geltenden Fassung, erforderlichen Befähigungen, Berechtigungen und Nachweise bis zum Ablauf der Frist gemäß § 12 des ASFINAG-Ermächtigungsgesetzes 1997, BGBl. I Nr. 113, in der jeweils geltenden Fassung nicht erbringen.
-
 ## Art. 10
 <!-- {"label":"Art. 10","id":"NOR40013708","since":"2000-12-30","amended_by":"BGBl. I Nr. 142/2000"} -->
 
@@ -296,6 +250,6 @@ Vollziehung
 § 1. Dieses Bundesgesetz tritt mit 1. November 1982 in Kraft. Die mit dem Infrastrukturfinanzierungsgesetz 1997 bewirkten Änderungen dieses Bundesgesetzes treten mit 1. Jänner 1997 in Kraft.
 
 ## Art. 11 § 2
-<!-- {"label":"Art. 11 § 2","id":"NOR40013701","since":"2000-12-30","amended_by":"BGBl. I Nr. 142/2000"} -->
+<!-- {"label":"Art. 11 § 2","id":"NOR40028921","since":"2002-03-30","amended_by":"BGBl. I Nr. 50/2002"} -->
 
-§ 2. Mit der Vollziehung sind betraut: Hinsichtlich des Art. II §§ 14, 15 und 16 der Bundesminister für wirtschaftliche Angelegenheiten, hinsichtlich des Art. II §§ 2 Abs. 2, 9 und 10 der Bundesminister für wirtschaftliche Angelegenheiten im Einvernehmen mit dem Bundesminister für Finanzen, hinsichtlich der übrigen Bestimmungen des Art. II der Bundesminister für Finanzen, hinsichtlich des Art. IV der Bundesminister für wirtschaftliche Angelegenheiten im Einvernehmen mit dem Bundesminister für Finanzen, hinsichtlich des Art. V § 1 der Bundesminister für Finanzen, hinsichtlich des Art. V § 2 der Bundesminister für wirtschaftliche Angelegenheiten, hinsichtlich des Art. VIII der Bundesminister für wirtschaftliche Angelegenheiten, hinsichtlich des Art. IX §§ 1 bis 3 der Bundesminister für Verkehr, Innovation und Technologie im Einvernehmen mit dem Bundesminister für Finanzen, hinsichtlich des Art. IX § 4 der Bundesminister für Verkehr, Innovation und Technologie, hinsichtlich des Art. IX § 5 der Bundesminister für Wirtschaft und Arbeit, hinsichtlich des Art. X der Bundesminister für Finanzen im Einvernehmen mit dem Bundesminister für Verkehr, Innovation und Technologie, im übrigen der Bundesminister für Finanzen.
+§ 2. Mit der Vollziehung sind betraut: Hinsichtlich des Art. II §§ 6, 14, 15 und 16 der Bundesminister für wirtschaftliche Angelegenheiten, hinsichtlich des Art. II §§ 2 Abs. 2, 8, 9 und 10 der Bundesminister für wirtschaftliche Angelegenheiten im Einvernehmen mit dem Bundesminister für Finanzen, hinsichtlich der übrigen Bestimmungen des Art. II der Bundesminister für Finanzen, hinsichtlich des Art. IV der Bundesminister für wirtschaftliche Angelegenheiten im Einvernehmen mit dem Bundesminister für Finanzen, hinsichtlich des Art. V § 1 der Bundesminister für Finanzen, hinsichtlich des Art. V § 2 der Bundesminister für wirtschaftliche Angelegenheiten, hinsichtlich des Art. VIII der Bundesminister für wirtschaftliche Angelegenheiten, hinsichtlich des Art. X der Bundesminister für Finanzen im Einvernehmen mit dem Bundesminister für Verkehr, Innovation und Technologie, im übrigen der Bundesminister für Finanzen.
