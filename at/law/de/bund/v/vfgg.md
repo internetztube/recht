@@ -105,6 +105,16 @@ Zweiter Abschnitt Verfahren vor dem Verfassungsgerichtshof.
 
 § 18. Eingaben, die den Anforderungen der §§ 15 und 17 oder anderen durch dieses Gesetz aufgestellten Formerfordernissen nicht entsprechen, sind, sofern die Mängel voraussichtlich zu beheben sind, vom Referenten dem Einbringer zur Verbesserung innerhalb einer Frist zurückzustellen.
 
+## § 20
+<!-- {"label":"§ 20","id":"NOR12004574","since":"1958-02-08","amended_by":"BGBl. Nr. 18/1958"} -->
+
+§ 20. (1) Erledigungen bloß prozeßleitender Natur im Vorverfahren sowie Verfügungen, die lediglich zur Vorbereitung der Verhandlung dienen, werden vom Referenten ohne Einholung eines Gerichtsbeschlusses getroffen.
+(2) Insbesondere kann der Referent zur Vorbereitung der Verhandlung die Vernehmung von Beteiligten, Zeugen, Sachverständigen und Auskunftspersonen, die Vornahme eines Augenscheines, die Herbeischaffung von Urkunden oder Amtsakten verfügen sowie Auskünfte von Behörden einholen. Hat die Behörde die Akten nicht vorgelegt, eine Äußerung (Gegenschrift) nicht erstattet oder eine Äußerung (Gegenschrift) zwar erstattet, die Akten des Verwaltungsverfahrens aber nicht vorgelegt, so kann der Verfassungsgerichtshof, wenn er die Behörde auf diese Säumnisfolge vorher ausdrücklich hingewiesen hat, auf Grund der Behauptungen des Antragstellers (Beschwerdeführers) erkennen.
+(3) Die Behörden können bei Vorlage von Akten an den Verfassungsgerichtshof bekanntgeben, ob und welche Akten oder Aktenteile im öffentlichen Interesse von der sonst den Beteiligten zustehenden Einsicht auszuschließen sind. Erachtet der Referent, daß die von der Behörde mitgeteilte Ausschließung von Akten oder Aktenteilen zu weit geht, so hat er die Behörde über seine Bedenken einzuvernehmen und kann allenfalls einen in nichtöffentlicher Sitzung zu fassenden Beschluß des Gerichtshofes darüber einholen.
+(4) Der Referent kann die vorbereitenden Erhebungen selbst durchführen oder darum die zuständige Behörde ersuchen.
+(5) Ersuchschreiben an Behörden gehen vom Präsidenten aus.
+(6) Die schriftlichen Ausfertigungen der Erkenntnisse, Beschlüsse und sonstigen Erledigungen des Verfassungsgerichtshofes werden unter Wiedergabe der auf der Urschrift beigesetzten Fertigungen von der Kanzlei mit dem Vermerk “Für die Richtigkeit der Ausfertigung” beglaubigt.
+
 ## § 21
 <!-- {"label":"§ 21","id":"NOR12004575","since":"1953-07-05"} -->
 
@@ -141,6 +151,14 @@ Zweiter Abschnitt Verfahren vor dem Verfassungsgerichtshof.
 
 § 26. (1) Das Erkenntnis ist, wenn möglich, sogleich nach Schluß der mündlichen Verhandlung zu fällen und mit den wesentlichen Entscheidungsgründen sofort mündlich zu verkünden. Die Verkündung des Erkenntnisses ist von der Anwesenheit der Parteien nicht abhängig.
 (2) Wenn das Erkenntnis nicht sofort nach Schluß der mündlichen Verhandlung gefällt werden kann, so wird es entweder mündlich in einer besonderen, den Beteiligten nach Schluß der Verhandlung sofort bekanntzugebenden öffentlichen Tagsatzung verkündet oder nach Ermessen des Gerichtshofes auf schriftlichem Wege durch Zustellung einer Ausfertigung bekanntgemacht.
+
+## § 28
+<!-- {"label":"§ 28","id":"NOR12004582","since":"1958-02-08","amended_by":"BGBl. Nr. 18/1958"} -->
+
+§ 28. (1) Über Personen, die die Amtshandlung des Verfassungsgerichtshofes stören oder durch ungeziemendes Benehmen den Anstand verletzen, kann der Vorsitzende, wenn Ermahnung erfolglos geblieben ist, eine Ordnungsstrafe bis zur Höhe von 500 S und, falls diese uneinbringlich ist, Haft bis zu drei Tagen verhängen. Bei erschwerenden Umständen ist die selbständige oder gleichzeitige Verhängung einer Haftstrafe bis zur angegebenen Dauer zulässig. Die gleichen Ordnungsstrafen kann der Verfassungsgerichtshof über Personen verhängen, die sich in schriftlichen Eingaben einer beleidigenden Schreibweise bedienen. Die Verhängung einer Ordnungsstrafe schließt die strafgerichtliche Verfolgung wegen derselben Handlung nicht aus.
+(2) Gegen Personen, die die Tätigkeit des Verfassungsgerichtshofes offenbar mutwillig in Anspruch nehmen oder in der Absicht einer Verschleppung der Angelegenheit unrichtige Angaben machen, kann der Verfassungsgerichtshof eine Mutwillensstrafe bis 1 500 S und im Falle der Uneinbringlichkeit Haft bis zu neun Tagen verhängen.
+(3) Die Ordnungs- und Mutwillensstrafen fließen dem Bunde zu.
+(4) Die Verfügungen des Präsidenten des Verfassungsgerichtshofes und die Beschlüsse des Verfassungsgerichtshofes, mit denen Ordnungs- oder Mutwillensstrafen verhängt werden, sind Exekutionstitel. Die Exekution wird von den ordentlichen Gerichten bewilligt und durchgeführt.
 
 ## § 29
 <!-- {"label":"§ 29","id":"NOR12004583","since":"1953-07-05"} -->
@@ -183,6 +201,41 @@ Zweiter Abschnitt Verfahren vor dem Verfassungsgerichtshof.
 
 § 36. Für Exekutionen, die auf Grund des Art. 146 Abs. 1 des Bundes-Verfassungsgesetzes durchzuführen sind, bildet das Erkenntnis des Verfassungsgerichtshofes den Exekutionstitel.
 
+## § 36b
+<!-- {"label":"§ 36b","id":"NOR12004541","since":"1958-02-08","amended_by":"BGBl. Nr. 18/1958"} -->
+
+§ 36b. Die Anrufung des Verfassungsgerichtshofes hat den Aufschub oder die Unterbrechung der bezüglichen Amtshandlung des Rechnungshofes bis zur Entscheidung durch den Verfassungsgerichtshof zur Folge.
+
+## § 36c
+<!-- {"label":"§ 36c","id":"NOR12004542","since":"1958-02-08","amended_by":"BGBl. Nr. 18/1958"} -->
+
+§ 36c. Zur Verhandlung, die nicht öffentlich ist, sind die Bundesregierung und der Rechnungshof zu laden.
+
+## § 36d
+<!-- {"label":"§ 36d","id":"NOR12004543","since":"1958-02-08","amended_by":"BGBl. Nr. 18/1958"} -->
+
+§ 36d. Das Erkenntnis des Verfassungsgerichtshofes ist tunlichst binnen einem Monat nach Einlangen des Antrages zu fällen und sowohl der Bundesregierung als auch dem Rechnungshof zuzustellen.
+
+## § 36e
+<!-- {"label":"§ 36e","id":"NOR12004544","since":"1958-02-08","amended_by":"BGBl. Nr. 18/1958"} -->
+
+§ 36e. Die vorstehenden Bestimmungen gelten auch bei Meinungsverschiedenheiten zwischen dem Rechnungshof und einer Landesregierung über die Auslegung der gesetzlichen Bestimmungen, die die Zuständigkeit des Rechnungshofes bezüglich der Gebarungskontrolle gegenüber den Ländern regeln, mit der Maßgabe, daß in diesen Fällen jene Stellung im Verfahren, die in den vorstehenden Bestimmungen der Bundesregierung eingeräumt ist, der Landesregierung zukommt.
+
+## § 36f
+<!-- {"label":"§ 36f","id":"NOR12004545","since":"1958-02-08","amended_by":"BGBl. Nr. 18/1958"} -->
+
+§ 36f. (1) Bei den Verhandlungen vor dem Verfassungsgerichtshof in den Fällen des Art. 126a des Bundes-Verfassungsgesetzes ist zur Beschlußfähigkeit die Anwesenheit des Vorsitzenden und von wenigstens acht Stimmführern erforderlich.
+(2) Die Bestimmungen des § 12 dieses Bundesgesetzes sind sinngemäß anzuwenden.
+(3) Im übrigen finden die allgemeinen Vorschriften des Zweiten Abschnittes dieses Bundesgesetzes sinngemäß Anwendung. Ein Kostenzuspruch findet nicht statt.
+
+## § 37
+<!-- {"label":"§ 37","id":"NOR12004591","since":"1958-02-08","amended_by":"BGBl. Nr. 18/1958"} -->
+
+B. Bei vermögensrechtlichen Ansprüchen gegen den Bund, die Länder, Bezirke, Gemeinden und Gemeindeverbände, die weder im ordentlichen Rechtsweg auszutragen, noch durch Bescheid einer Verwaltungsbehörde zu erledigen sind (Art. 137 des Bundes-Verfassungsgesetzes in der Fassung der Verfassungs- und Verwaltungsgerichtsbarkeits-Novelle 1946
+vom 9. Oktober 1946, BGBl. Nr. 211).
+(BGBl. Nr. 132/1947, Art. I Z 4.)
+§ 37. Das Begehren ist in einer Klage zu stellen, die gegen den Bund, gegen ein Land, gegen einen Bezirk oder gegen eine Gemeinde als beklagte Partei gerichtet wird.
+
 ## § 38
 <!-- {"label":"§ 38","id":"NOR12004592","since":"1953-07-05"} -->
 
@@ -199,6 +252,23 @@ Zweiter Abschnitt Verfahren vor dem Verfassungsgerichtshof.
 <!-- {"label":"§ 40","id":"NOR12004594","since":"1953-07-05"} -->
 
 § 40. Nach Einlangen der Gegenschrift und weiterer etwa verlangter Äußerungen oder nach Ablauf der Fristen beraumt der Präsident die Verhandlung an.
+
+## § 41
+<!-- {"label":"§ 41","id":"NOR12004595","since":"1958-02-08","amended_by":"BGBl. Nr. 18/1958"} -->
+
+§ 41. Dem unterliegenden Teil kann auf Antrag der Ersatz der Prozeßkosten auferlegt werden. Der Ersatz von Kosten kann auf Antrag auch der klagenden Partei auferlegt werden, wenn sie die von ihr eingebrachte Klage vor Beginn der öffentlichen mündlichen Verhandlung zurückzieht und der beklagten Partei bereits Kosten erwachsen sind.
+
+## § 42
+<!-- {"label":"§ 42","id":"NOR12004596","since":"1958-02-08","amended_by":"BGBl. Nr. 18/1958"} -->
+
+C. Bei Entscheidungen in Kompetenzfragen
+(Art. 138 des Bundes-Verfassungsgesetzes)
+a) In den Fällen des Art. 138 Abs. 1 des Bundes-Verfassungsgesetzes (Kompetenzkonflikte).
+§ 42. (1) Der Antrag auf Entscheidung eines Kompetenzkonfliktes, der dadurch entstand, daß ein Gericht und eine Verwaltungsbehörde (Art. 138 Abs. 1 lit. a des Bundes-Verfassungsgesetzes) die Entscheidung derselben Sache in Anspruch genommen oder in der Sache selbst entschieden haben (bejahender Kompetenzkonflikt), kann nur so lange gestellt werden, als nicht in der Hauptsache ein rechtskräftiger Spruch gefällt ist.
+(2) Der Antrag ist von der zuständigen obersten Verwaltungsbehörde des Bundes oder eines Landes binnen der Frist von vier Wochen nach Ablauf des Tages zu stellen, an dem diese Behörde von dem Kompetenzkonflikt amtlich Kenntnis erlangt hat.
+(3) Die Versäumung dieser Frist hat die Zuständigkeit des Gerichtes zur Entscheidung der Rechtssache zur Folge.
+(4) Die antragstellende Behörde hat sofort dem betreffenden Gerichte mitzuteilen, daß sie den Antrag gestellt hat.
+(5) Das Einlangen dieser Mitteilung unterbricht das anhängige Verfahren bis zur Entscheidung des Verfassungsgerichtshofes.
 
 ## § 43
 <!-- {"label":"§ 43","id":"NOR12004597","since":"1953-07-05"} -->
@@ -254,6 +324,11 @@ Zweiter Abschnitt Verfahren vor dem Verfassungsgerichtshof.
 
 § 51. Das Erkenntnis des Verfassungsgerichtshofes über die Kompetenz hat auch die Aufhebung der diesem Erkenntnis entgegenstehenden behördlichen Akte auszusprechen.
 
+## § 52
+<!-- {"label":"§ 52","id":"NOR12004606","since":"1958-02-08","amended_by":"BGBl. Nr. 18/1958"} -->
+
+§ 52. Im Fall eines im Sinne der §§ 46, 48 und 50 durch die Partei anhängig gemachten Kompetenzkonfliktes kann der Verfassungsgerichtshof der Gebietskörperschaft, deren Behörde die Kompetenz mit Unrecht abgelehnt oder mit Unrecht in Anspruch genommen hat, den Ersatz der der Partei erwachsenen Prozeßkosten auferlegen. Der Ersatz von Kosten kann der Partei auch dann auferlegt werden, wenn sie ihren Antrag vor Beginn der mündlichen öffentlichen Verhandlung zurückzieht und anderen Beteiligten bereits Kosten erwachsen sind.
+
 ## § 53
 <!-- {"label":"§ 53","id":"NOR12004607","since":"1953-07-05"} -->
 
@@ -307,6 +382,14 @@ b) In den Fällen des Art. 138 Abs. 2 des Bundes-Verfassungsgesetzes.
 
 § 69. (1) Zur öffentlichen mündlichen Verhandlung vor dem Verfassungsgerichtshofe sind außer der anfechtenden Partei alle Wählergruppen (Parteien) zu laden, die an der Bewerbung zu der angefochtenen Wahl teilgenommen haben, oder die sonst nach der betreffenden Wahlordnung zur Anfechtung der Wahl berechtigten Parteien. Der im § 68 Abs. 2 bezeichneten Wahlbehörde ist die Entsendung eines Vertreters freizustellen.
 (2) Besteht die in der Wahlanfechtung behauptete Rechtswidrigkeit des Wahlverfahrens darin, daß eine nicht wählbare Person für gewählt erklärt oder einer wählbaren Person die Wählbarkeit zu Unrecht aberkannt worden ist, ist auch diese Person zu laden.
+
+## § 71
+<!-- {"label":"§ 71","id":"NOR12004625","since":"1958-02-08","amended_by":"BGBl. Nr. 18/1958"} -->
+
+§ 71. (1) Die allgemeinen Vertretungskörper können jederzeit beim Verfassungsgerichtshof den Antrag stellen, ein Mitglied des Vertretungskörpers aus einem gesetzlich vorgesehenen Grund seines Mandates für verlustig zu erklären. Dies gilt entsprechend für die Gemeindevertretungen gegenüber den Mitgliedern des Gemeindevorstandes hinsichtlich dieser Funktion und für die in den Wahlordnungen der gesetzlichen beruflichen Vertretungen hiezu bestimmten Organe gegenüber den satzungsgebenden Organen (Vertretungskörpern) einer gesetzlichen beruflichen Vertretung. Wird ein solcher Beschluß von einem dieser Vertretungskörper gefaßt, so hat dessen Vorsitzender, wenn es sich aber um ihn selbst handelt, sein Stellvertreter den Antrag namens des Vertretungskörpers beim Verfassungsgerichtshof einzubringen.
+(2) Tritt der Verlust der Wählbarkeit infolge strafgerichtlicher Verurteilung ein, ist der Verfassungsgerichtshof an das rechtskräftige Strafurteil gebunden.
+(3) Auf das Verfahren finden die Bestimmungen über Wahlanfechtungen sinngemäß Anwendung. Zur öffentlichen mündlichen Verhandlung ist auch diejenige Person, die ihres Mandates verlustig erklärt werden soll, zu laden.
+(4) Die Bestimmungen der Abs. 1 bis 3 sind sinngemäß anzuwenden, wenn der Antrag auf Mandatsverlust gemäß §§ 7 und 8 des Unvereinbarkeitsgesetzes vom 30. Juli 1925, BGBl. Nr. 294, in der Fassung BGBl. Nr. 100/1931 gestellt wird. (BGBl. Nr. 100/1931.)
 
 ## § 73
 <!-- {"label":"§ 73","id":"NOR12004627","since":"1953-07-05"} -->
