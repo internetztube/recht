@@ -12,21 +12,6 @@ language_status: "official"
 
 # Mühlenstrukturverbesserungsgesetz
 
-## § 2
-<!-- {"label":"§ 2","id":"NOR12073158","since":"1995-01-01"} -->
-
-§ 2. (Anm.: aufgehoben durch BGBl. Nr. 299/1995)
-
-## § 2c
-<!-- {"label":"§ 2c","id":"NOR12072848","since":"1995-01-01"} -->
-
-§ 2c. (Anm.: aufgehoben durch BGBl. Nr. 299/1995)
-
-## § 2d
-<!-- {"label":"§ 2d","id":"NOR12072849","since":"1995-01-01"} -->
-
-§ 2d. (Anm.: aufgehoben durch BGBl. Nr. 299/1995)
-
 ## § 12
 <!-- {"label":"§ 12","id":"NOR12073168","since":"1981-05-01"} -->
 
