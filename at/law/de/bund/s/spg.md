@@ -987,7 +987,7 @@ Sicherheitsbericht
 (2) Der Sicherheitsbericht enthält einen Bericht über die Vollziehung dieses Bundesgesetzes im abgelaufenen Jahre, der über die Schwerpunkte der Tätigkeit der Sicherheitsbehörden und der Organe des öffentlichen Sicherheitsdienstes Aufschluß gibt. Darüber hinaus enthält der Sicherheitsbericht die Kriminal- und die Verurteiltenstatistik dieses Jahres, Angaben über kriminalpolitisch wesentliche Entwicklungen aus der Sicht der Bundesminister für Inneres und für Justiz, statistische Angaben über die in diesem Jahre gemäß den §§ 88 bis 90 geführten Verfahren sowie über die gegen Organe des öffentlichen Sicherheitsdienstes erhobenen Vorwürfe aus disziplinar- und strafrechtlicher Sicht.
 
 ## § 94
-<!-- {"label":"§ 94","id":"NOR12066885","since":"1998-10-01","amended_by":"BGBl. I Nr. 158/1998"} -->
+<!-- {"label":"§ 94","id":"NOR12067222","since":"1999-08-14","amended_by":"BGBl. I Nr. 146/1999"} -->
 
 **8. Teil**
 **Schlußbestimmungen**
@@ -1000,6 +1000,9 @@ Sicherheitsbericht
 (6) Mit 1. Oktober 1997 treten die §§ 14a, 35 Abs. 1 Z 6, 56 Abs. 1 Z 6 sowie Abs. 3, 57 Abs. 1 Z 10 bis 12, 58 Abs. 2, 71 Abs. 3 bis 5 und 76 Abs. 3 in der Fassung BGBl. I Nr. 104/1997 in Kraft sowie die §§ 56 Abs. 1 Z 6 und 7 sowie Abs. 3 und 5, 67 und 71 Abs. 3 außer Kraft.
 (7) Die §§ 6 Abs. 3, 22 Abs. 1 Z 5, 54a, 62 Abs. 1 und 92 Z 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 105/1997 treten mit 1. Jänner 1998 in Kraft.
 (8) Die neue Absatzbezeichnung des bisherigen § 88 Abs. 6 in der Fassung des Bundesgesetzes BGBl. I Nr. 158/1998 tritt mit 1. Jänner 1999 in Kraft. § 88 Abs. 5 tritt mit Ablauf des 31. Dezember 1998 außer Kraft.
+(9) (Verfassungsbestimmung) § 15a tritt mit 1. September 1999 in Kraft.
+(10) Die §§ 9 Abs. 3 und 4, 10a, 14 Abs. 3 und 4, 15b und 15c, 55 bis 55c, 64 Abs. 2, 65 Abs. 1, 5 und 6, 67, 70 Abs. 3, 78 sowie 96 Abs. 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 146/1999 treten mit 1. September 1999 in Kraft.
+(11) Die §§ 25 Abs. 3, 35 Abs. 1 Z 6 und 7, 35a, 38 Abs. 4, 38a, 39, 47 Abs. 3, 53 Abs. 1 und 3a, 56 Abs. 1 Z 6 und 7, 84 Abs. 1 Z 2, 86, 89 Abs. 3, 90 Abs. 1, 93, 93a sowie 98 Abs. 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 146/1999 treten mit 1. Jänner 2000 in Kraft.
 
 ## § 95
 <!-- {"label":"§ 95","id":"NOR12063397","since":"1993-05-01"} -->

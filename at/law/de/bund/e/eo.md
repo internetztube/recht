@@ -4094,10 +4094,11 @@ Eine zur Deckung der Kosten oder der Schadenersatzansprüche von der gefährdete
 (4) Im übrigen sind die Bestimmungen über das Exekutionsverfahren sinngemäß anzuwenden, sofern nicht in diesem Teil etwas anderes bestimmt ist.
 
 ## § 403
-<!-- {"label":"§ 403","id":"NOR12037590","since":"1994-04-29","amended_by":"BGBl. Nr. 314/1994"} -->
+<!-- {"label":"§ 403","id":"NOR12040737","since":"1999-08-14","amended_by":"BGBl. I Nr. 146/1999"} -->
 
 Inkrafttreten
-§ 403. Die §§ 290 Abs. 1 Z 3 und 290a Abs. 1 Z 8 in der Fassung des Bundesgesetzes BGBl. Nr. 314/1994 treten mit 1. Juli 1994 in Kraft.
+§ 403. (1) Die §§ 290 Abs. 1 Z 3 und 290a Abs. 1 Z 8 in der Fassung des Bundesgesetzes BGBl. Nr. 314/1994 treten mit 1. Juli 1994 in Kraft.
+(2) § 382c Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 146/1999 tritt mit 1. Jänner 2000 in Kraft.
 
 ## § 404
 <!-- {"label":"§ 404","id":"NOR12160369","since":"1998-01-15","amended_by":"BGBl. I Nr. 30/1998"} -->
