@@ -256,6 +256,12 @@ nicht übersteigt. Zu den Frachtkosten gehören auch die Kosten der üblichen Ve
 (4) Abs.2 findet auch auf versorgungsberechtigte Familienmitglieder nach einem im Dienststand oder im Ruhestand verstorbenen Beamten sinngemäß Anwendung, wenn die Übersiedlung binnen sechs Monaten nach dem Tode erfolgt.
 (5) Die in den Abs.1 bis 4 vorgesehenen Fristen können in berücksichtigungswürdigen Fällen vom zuständigen Bundesministerium verlängert werden.
 
+## § 33
+<!-- {"label":"§ 33","id":"NOR12099633","since":"1981-09-01","amended_by":"BGBl. Nr. 482/1981"} -->
+
+§33. (1) Die Mietzinsentschädigung gebührt dem Beamten, wenn er wegen seiner Übersiedlung in den neuen Dienstort seine bisherige Wohnung nicht rechtzeitig kündigen konnte und deshalb den Mietzins für eine über den Tag der vollständigen Räumung der Wohnung hinausreichende Zeit entrichten muß. Die Entschädigung umfaßt den Mietzins (einschließlich der Betriebskosten und sonstiger vom Mieter zu entrichtenden Abgaben), der für den 14 Tage nach der vollständigen Räumung der Wohnung beginnenden Zeitraum zu entrichten ist. Sie gebührt nicht, wenn sich der Beamte durch Weitervermietung schadlos halten konnte.
+(2) In Ausnahmefällen kann der Bundeskanzler im Einvernehmen mit dem Bundesminister für Finanzen den Ersatz der Kosten einer Einlagerung von Übersiedlungsgut, soweit diese nicht mehr als vier Jahre dauert, ganz oder zum Teil bewilligen. Einlagerungskosten, die den Wert des eingelagerten Übersiedlungsgutes übersteigen, dürfen nicht ersetzt werden.
+
 ## § 34
 <!-- {"label":"§ 34","id":"NOR12095291","since":"1967-04-01","amended_by":"BGBl. Nr. 158/1967"} -->
 
@@ -301,6 +307,16 @@ nicht übersteigt. Zu den Frachtkosten gehören auch die Kosten der üblichen Ve
 (2) Wird der Beamte, dessen Familienmitglieder den Dienstort (Wohnort) verlassen mußten, vor Antritt der Rückreise der Familienmitglieder an einen anderen Dienstort versetzt, so tritt an die Stelle des Kostenersatzes nach Abs.1 der Reisekostenersatz nach §29 Abs.1 lit.b für die Strecke vom Aufenthaltsort der Familienmitglieder an den neuen Dienstort.
 (3) Hält sich ein Kind eines Beamten, der seinen Dienstort im Ausland hat und dem für dieses Kind gemäß §4 des Gehaltsgesetzes1956 ein Steigerungsbetrag gebührt, aus Gründen der Erziehung, Ausbildung, einer Krankheit oder eines Gebrechens im Inland auf, so gebührt dem Beamten für den Besuch des Kindes oder für die Reise des Kindes zum Beamten einmal in jedem Kalenderjahr eine Entschädigung. Die Entschädigung umfaßt den Ersatz der tatsächlichen Reisekosten, höchstens jedoch der billigsten Flugklasse auf der kürzesten Strecke zwischen dem gewöhnlichen Aufenthaltsort des Kindes und dem Dienstort des Beamten.
 (4) Der Anspruch auf die Entschädigung nach Abs.3 entfällt für das Kalenderjahr, in dem der Beamte einen Heimaturlaub antritt.
+
+## § 35d
+<!-- {"label":"§ 35d","id":"NOR12099634","since":"1981-09-01","amended_by":"BGBl. Nr. 482/1981"} -->
+
+§35d. (1) Die in §30 Abs.1 und 2 vorgesehenen Höchstansätze des Gewichtes oder der Ladefläche des Übersiedlungsgutes können, wenn die Verhältnisse im neuen Dienstort es erfordern, bis zu 50vH erhöht werden.
+(2) Soweit es die Wohnungs-, Sicherheits- oder klimatischen Verhältnisse am neuen ausländischen Dienstort oder die dort geltende Rechtsordnung erfordern, kann auf vorherigen Antrag des Beamten abweichend vom §27 der Frachtkostenersatz auch für den Transport von Übersiedlungsgut, mit Ausnahme von Kraftfahrzeugen,
+- 1. vom bisherigen ausländischen Dienstort an einen Ort im Inland beziehungsweise
+- 2. von einem Ort im Inland an den neuen ausländischen Dienstort
+zuerkannt werden. Das Gewicht oder die Ladefläche der anläßlich der Übersiedlung durchgeführten Transporte dürfen die in Abs.1 festgesetzten Höchstsätze nicht übersteigen.
+(3) §35b lit.b ist auch hinsichtlich des Frachtkostenersatzes für das Übersiedlungsgut der Ehefrau anzuwenden. Hiebei darf jedoch der gesamte ausgezahlte Frachtkostenersatz den Betrag nicht übersteigen, der verheirateten Beamten als Frachtkostenersatz für die Strecke vom letzten Dienstort in den neuen Dienstort gebühren würde.
 
 ## § 35e
 <!-- {"label":"§ 35e","id":"NOR12096239","since":"1971-04-01","amended_by":"BGBl. Nr. 192/1971"} -->
