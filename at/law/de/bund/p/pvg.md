@@ -194,11 +194,11 @@ hinsichtlich derer der Dienststellenausschuß Einwendungen oder Gegenvorschläge
 (3) Die Einsichtnahme in einen Personalakt und in automationsunterstützt aufgezeichnete Dienstnehmerdaten, die über die im Personalverzeichnis enthaltenen Daten hinausgehen, ist nur mit Zustimmung des betroffenen Bediensteten zulässig.
 
 ## § 11
-<!-- {"label":"§ 11","id":"NOR40054310","since":"2004-09-01","amended_by":"BGBl. I Nr. 76/2004"} -->
+<!-- {"label":"§ 11","id":"NOR40053719","since":"2004-11-26","amended_by":"BGBl. I Nr. 76/2004"} -->
 
 Fachausschüsse
 § 11. (1) Am Sitz folgender Dienststellen sind Fachausschüsse einzurichten:
-- 1. beim Bundeskanzleramt für die Bediensteten der Lebensmitteluntersuchungsanstalten und der Bundesanstalten für Veterinärmedizin,
+- 1. beim Bundesasylamt,
 - 1a. (Anm.: aufgehoben durch BGBl. I Nr. 127/1999)
 - 2. bei den Landesgendarmeriekommanden für die Bediensteten der Bundesgendarmerie,
 - 3. bei der Bundespolizeidirektion Wien drei, und zwar je einer für
@@ -212,24 +212,22 @@ Fachausschüsse
   - a) die beim Landesschulrat und den nachgeordneten Dienststellen verwendeten Bundesbediensteten, ausgenommen die an Schulen und Schülerheimen verwendeten Bundeslehrer und Bundeserzieher,
   - b) die Bundeslehrer an den dem Landesschulrat unterstehenden allgemeinbildenden Schulen und Pädagogischen Instituten sowie die Bundeserzieher an Schülerheimen, die ausschließlich oder vorwiegend für Schüler dieser Schulen bestimmt sind,
   - c) die Bundeslehrer an den dem Landesschulrat unterstehenden berufsbildenden Schulen und Anstalten der Lehrerbildung und der Erzieherbildung (mit Ausnahme der Pädagogischen Institute) sowie die Bundeserzieher an Schülerheimen, die ausschließlich oder vorwiegend für Schüler dieser Schulen bestimmt sind,
-- 6. beim Bundesministerium für Arbeit, Gesundheit und Soziales zwei, und zwar je einer für
-  - a) die Bediensteten des Zentralarbeitsinspektorates und der Arbeitsinspektorate und
-  - b) die Bediensteten der Bundesstaatlichen bakteriologisch-serologischen Untersuchungsanstalten und des Bundesinstitutes für Arzneimittel,
+- 6. beim Bundesministerium für Gesundheit und Frauen für die der Österreichischen Agentur für Gesundheit und Ernährungssicherheit GmbH zur dauernden Dienstleistung zugewiesenen Bundesbediensteten und die Bediensteten des Bundesinstitutes für Arzneimittel.
 - 7. beim Bundesministerium für Finanzen fünf, und zwar je einer für die Bediensteten der der Steuer- und Zollkoordination unterstehenden Dienststellen in der
   - a) Region Wien,
   - b) Region Ost (Burgenland und Niederösterreich),
   - c) Region Süd (Kärnten und Steiermark),
   - d) Region Mitte (Salzburg und Oberösterreich),
   - e) Region West (Vorarlberg und Tirol).
-- 8. beim Bundesministerium für wirtschaftliche Angelegenheiten zwei, und zwar je einer für
-  - a) die Bediensteten der Bundesbaudirektion Wien für Wien, Niederösterreich und Burgenland, der Burghauptmannschaft und Schloßverwaltungen samt Tiergarten und
-  - b) die Bediensteten der Bundesgebäudeverwaltungen II,
+- 8. beim Bundesministerium für Wirtschaft und Arbeit zwei, und zwar für
+  - a) die Bediensteten des Amtes der Bundesimmobilien, der Burghauptmannschaft Österreich und der Bundesmobilienverwaltung und
+  - b) die Bediensteten der Arbeitsinspektorate.
 - 9. beim Bundesamt für Eich- und Vermessungswesen,
-- 10. bei den Korpskommanden des Bundesheeres, und zwar je einer für alle Bediensteten im örtlichen Wirkungsbereich eines jeden Militärkommandos, das im örtlichen Befehlsbereich des jeweiligen Korpskommandos gelegen ist; ausgenommen die Bediensteten im Befehlsbereich des Kommandos der Fliegerdivision, die Bediensteten des Heeres-Materialamtes und seiner nachgeordneten Dienststellen, die Bediensteten der Akademien und Schulen sowie der dem Bundesministerium für Landesverteidigung unmittelbar unterstellten Anstalten,
-- 11. beim Kommando der Fliegerdivision,
-- 12. beim Heeres-Materialamt,
-- 13. beim Militärkommando Wien,
-- 14. beim Bundesasylamt.
+- 10. beim Kommando Landstreitkräfte, und zwar je einer für alle Bediensteten im örtlichen Wirkungsbereich eines jeden Militärkommandos, ausgenommen die Bediensteten des Kommandos Luftstreitkräfte und seiner nachgeordneten Dienststellen, des Kommandos Einsatzunterstützung und seiner nachgeordneten Dienststellen, des Heeres-Bau- und Vermessungsamtes und seiner nachgeordneten Dienststellen sowie der dem Bundesministerium für Landesverteidigung unmittelbar nachgeordneten Dienststellen,
+- 11. beim Kommando Luftstreitkräfte,
+- 12. beim Kommando Einsatzunterstützung,
+- 13. beim Heeres-Bau- und Vermessungsamt,
+- 14. beim Bundesamt für Soziales und Behindertenwesen.
 (2) Der Fachausschuß wird von der Gesamtheit der wahlberechtigten Dienstnehmer der im Abs. 1 genannten Dienststelle sowie der dieser Dienststelle nachgeordneten Dienststellen jeweils gemeinsam mit den Vertrauenspersonen und den Dienststellenausschüssen gewählt. Soweit der Fachausschuß für einzelne Dienstnehmergruppen errichtet ist, steht das Wahlrecht jenen wahlberechtigten Dienstnehmern der im Abs. 1 genannten Dienststelle sowie der dieser Dienststelle nachgeordneten Dienststellen zu, die den Dienstnehmergruppen angehören, für die der Fachausschuß errichtet ist.
 (3) Gehören am Tag der Ausschreibung der Wahl des Fachausschusses dem Fachausschußbereich weniger als 500 Bedienstete an, so besteht der Fachausschuß aus vier Mitgliedern. Die Zahl der Mitglieder des Fachausschusses erhöht sich für je 500 Bedienstete um je ein Mitglied, höchstens jedoch auf acht Mitglieder. § 8 Abs. 2 letzter Satz, Abs. 3 und Abs. 4 ist anzuwenden.
 (4) Auf die Berufung der Mitglieder des Fachausschusses sind die Bestimmungen des § 15 mit der Maßgabe sinngemäß anzuwenden, daß ein Bediensteter, der zu mehreren Dienststellenausschüssen wahlberechtigt ist, bei der Wahl des Fachausschusses nur ein Stimmrecht besitzt; auf die Geschäftsführung des Fachausschusses sind die Bestimmungen des § 22 sinngemäß anzuwenden.
@@ -246,7 +244,7 @@ Fachausschüsse
 (2) Im Falle des Abs. 1 lit. a und e ist § 10 anzuwenden.
 
 ## § 13
-<!-- {"label":"§ 13","id":"NOR40054313","since":"2004-09-01","amended_by":"BGBl. I Nr. 76/2004"} -->
+<!-- {"label":"§ 13","id":"NOR40053722","since":"2004-11-26","amended_by":"BGBl. I Nr. 76/2004"} -->
 
 Zentralausschüsse
 § 13. (1) Am Sitz der Zentralstellen sind folgende Zentralausschüsse einzurichten:
@@ -260,22 +258,20 @@ Zentralausschüsse
   - b) die Beamten des Allgemeinen Verwaltungsdienstes und die Vertragsbediensteten der Planstellenbereiche Justizbehörden in den Ländern und Zentralleitung,
   - c) die Bediensteten des Exekutivdienstes der Justizanstalten,
   - d) die nicht dem Exekutivdienst zugeordneten Bediensteten des Planstellenbereiches Justizanstalten und die Beamten der Bewährungshilfe,
-- 3. beim Bundesministerium für Unterricht und kulturelle Angelegenheiten vier, und zwar je einer für
+- 3. beim Bundesministerium für Bildung, Wissenschaft und Kultur sechs, und zwar je einer für
   - a) die Bundeslehrer an allgemeinbildenden Schulen und die Bundeserzieher an Schülerheimen, die ausschließlich oder vorwiegend für Schüler dieser Schulen bestimmt sind,
   - b) die Bundeslehrer an berufsbildenden Schulen und Anstalten der Lehrerbildung und der Erzieherbildung mit Ausnahme der lit. c und die Bundeserzieher an Schülerheimen, die ausschließlich oder vorwiegend für Schüler dieser Schulen bestimmt sind,
   - c) die Bundeslehrer an Pädagogischen Akademien, Berufspädagogischen Akademien, Pädagogischen Instituten, land- und forstwirtschaftlichen Berufspädagogischen Akademien und Berufspädagogischen Instituten nach dem Land- und forstwirtschaftlichen Bundesschulgesetz, BGBl. Nr. 175/1966, sowie an Religionspädagogischen Akademien und Religionspädagogischen Instituten im Sinne des § 14 Abs. 2 des Privatschulgesetzes, BGBl. Nr. 244/1962,
   - d) die beim Bundesministerium für Bildung, Wissenschaft und Kultur und den nachgeordneten Dienststellen im Bereich Bildung und Kultur verwendeten Bundesbediensteten, ausgenommen die an Schulen und Schülerheimen verwendeten Bundeslehrer und Bundeserzieher, sowie Beamte an den Bundesmuseen und der Nationalbibliothek
-  - e) (Anm.: Tritt mit 26. 11. 2004 in Kraft)
+  - e) die Universitätslehrerinnen und Universitätslehrer der Ämter der Universitäten,
   - f) Bedienstete der Ämter der Universitäten mit Ausnahme der Universitätslehrerinnen und Universitätslehrer, Bedienstete an den nachgeordneten Dienststellen im Bereich Wissenschaft sowie Bundesbedienstete an den wissenschaftlichen Anstalten (mit Ausnahme der Bundesmuseen und der Österreichischen Nationalbibliothek).
 - 4. (Anm.: aufgehoben durch BGBl. I Nr. 76/2004)
-- 5. beim Bundesministerium für Wissenschaft und Verkehr vier, und zwar einer für
-  - a) die Universitätslehrer (Bedienstete gemäß § 154 BDG 1979 und Abschnitte IIa und III Vertragsbedienstetengesetz 1948),
-  - b) die Bediensteten des Verkehrswesens,
-  - c) die Bediensteten der Post- und Fernmeldehoheitsverwaltung und
-  - d) die Bediensteten mit Ausnahme der Universitätslehrer, der Bediensteten des Verkehrswesens und der Post- und Fernmeldehoheitsverwaltung,
-- 6. beim Bundesministerium für Umwelt, Jugend und Familie zwei, und zwar einer für
-  - a) die Bediensteten im Bereich der Angelegenheiten der Umwelt und
-  - b) die Bediensteten im Bereich der Angelegenheiten von Jugend und Familie,
+- 5. beim Bundesministerium für Verkehr, Innovation und Technologie zwei, und zwar je einer für
+  - a) die Bediensteten mit Ausnahme der Post- und Fernmeldehoheitsverwaltung und
+  - b) die Bediensteten der Post- und Fernmeldehoheitsverwaltung,
+- 6. beim Bundesministerium für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft zwei, und zwar je einer für
+  - a) die Bediensteten mit Ausnahme des Umweltbereiches und
+  - b) die Bediensteten im Bereich der Angelegenheiten der Umwelt,
 - 7. bei den übrigen Bundesministerien je einer.
 (2) Bei der Präsidentschaftskanzlei, bei der Parlamentsdirektion, bei der Volksanwaltschaft, beim Rechnungshof, beim Verfassungsgerichtshof, beim Verwaltungsgerichtshof und beim Obersten Gerichtshof sind lediglich Dienststellenvertretungen mit der Maßgabe zu bilden, daß dem Dienststellenausschuß auch die Aufgaben des Zentralausschusses und dem Dienststellenwahlausschuß auch die Aufgaben des Zentralwahlausschusses zukommen.
 (3) Der Zentralausschuß wird von der Gesamtheit der wahlberechtigten Dienstnehmer des Ressorts, für die der Zentralausschuß errichtet ist, jeweils gemeinsam mit den Vertrauenspersonen und den Dienststellenausschüssen gewählt.
@@ -344,7 +340,7 @@ Wahlausschüsse
 § 19. § 21 ist auf den Dienststellen(Fach-, Zentral)wahlausschuß sinngemäß mit der Maßgabe anzuwenden, daß im Falle des Ruhens oder Erlöschens der Mitgliedschaft zum Wahlausschuß an die Stelle des ausscheidenden Mitgliedes das Ersatzmitglied und, wenn ein solches nicht vorhanden ist, der von der Wählergruppe, die das ausscheidende Mitglied entsandt hat, namhaft zu machende Bedienstete tritt sowie daß das Ruhen oder Erlöschen der Mitgliedschaft zum Dienststellen(Fach-, Zentral)wahlausschuß vom Zentralwahlausschuß auch von Amts wegen festgestellt werden kann. § 26 Abs. 5 ist sinngemäß anzuwenden.
 
 ## § 20
-<!-- {"label":"§ 20","id":"NOR40054314","since":"2004-07-15","amended_by":"BGBl. I Nr. 76/2004"} -->
+<!-- {"label":"§ 20","id":"NOR40053724","since":"2004-11-26","amended_by":"BGBl. I Nr. 76/2004"} -->
 
 Durchführung der Wahl der Personalvertreter
 § 20. (1) Der Tag der Wahl für die vor Ablauf der gesetzlichen Tätigkeitsdauer der Personalvertretungsorgane durchzuführenden Wahlen zu den Dienststellen(Fach- und Zentral)ausschüssen ist von der Gewerkschaft Öffentlicher Dienst festzusetzen und spätestens acht Wochen vor dem in Aussicht genommenen Tag der Wahl im „Amtsblatt zur Wiener Zeitung” kundzumachen. Die Wahl der Dienststellen(Fach- und Zentral)ausschüsse ist vom Zentralwahlausschuß spätestens sechs Wochen vor dem Wahltermin - im Falle von Neuwahlen gemäß den §§ 24 und 24a unter Bekanntgabe des vom Zentralwahlausschuß festzulegenden Tages der Wahl - auszuschreiben. Die Ausschreibung ist öffentlich, jedenfalls aber durch Anschlag an der Amtstafel jener Dienststellen, deren Personalvertreter gewählt werden, kundzumachen.
@@ -353,7 +349,7 @@ Durchführung der Wahl der Personalvertreter
 (4) Die Dienststellenwahlausschüsse haben die zugelassenen Wahlvorschläge spätestens ab dem siebenten Tage vor dem Wahltage öffentlich, jedenfalls aber durch Anschlag an der Amtstafel der Dienststelle, kundzumachen. Die Dienststellenwahlausschüsse haben ferner spätestens am siebenten Tage vor dem (ersten) Wahltage Zeit und Ort der Wahl zu bestimmen und kundzumachen sowie die Wahlhandlungen zu leiten.
 (5) Die Bediensteten, deren Wahlvorschlag zugelassen wurde, bilden eine Wählergruppe.
 (6) Jeder Wahlberechtigte hat je eine Stimme für die Wahl des Dienststellen- und des Zentralausschusses. Soweit Fachausschüsse zu wählen sind, hat jeder Wahlberechtigte überdies eine Stimme für den Fachausschuß. Die Wahl hat mittels amtlich aufzulegender Stimmzettel zu erfolgen, wobei für die Wahl des Dienststellen-, Fach- und Zentralausschusses eigene Stimmzettel vorzusehen sind.
-(7) Das Wahlrecht ist grundsätzlich persönlich auszuüben. Die Stimmabgabe auf dem Wege durch die Post ist jedoch zulässig, wenn der Wahlberechtigte am Wahltage nicht an dem Ort, an dem er sein Stimmrecht auszuüben hat, anwesend sein kann. In diesem Falle sind die in das Wahlkuvert zu legenden Stimmzettel unter Verwendung eines für diesen Zweck aufzulegenden Briefumschlages so zeitgerecht an den Dienststellenwahlausschuß einzusenden, daß sie vor der Stimmenzählung bei diesem Ausschusse einlangen; später einlangende Stimmzettel sind bei der Stimmenauszählung nicht mehr zu berücksichtigen.
+(7) Das Wahlrecht ist grundsätzlich persönlich auszuüben. Die Stimmabgabe auf dem Wege durch die Post ist jedoch zulässig, wenn der Wahlberechtigte am Wahltage nicht an dem Ort, an dem er sein Stimmrecht auszuüben hat, anwesend sein kann. In diesem Falle sind die in das Wahlkuvert zu legenden Stimmzettel unter Verwendung eines für diesen Zweck aufzulegenden Briefumschlages so zeitgerecht an den Dienststellenwahlausschuß einzusenden, daß sie vor der Stimmenzählung bei diesem Ausschusse einlangen; später einlangende Stimmzettel sind bei der Stimmenauszählung nicht mehr zu berücksichtigen. Die Zustellung der Wahlbehelfe an zur Briefwahl Wahlberechtigte und deren Stimmabgabe ist auch auf dem Wege der Dienstpost oder Kurierpost zulässig.
 (8) Die Anzahl der auf die einzelnen Wählergruppen entfallenden Mandate ist mittels der Wahlzahl zu ermitteln. Die Wahlzahl ist wie folgt zu berechnen:
 - a) Die Zahlen der für jede Wählergruppe abgegebenen gültigen Stimmen werden, nach ihrer Größe geordnet, nebeneinander geschrieben; unter jede dieser Zahlen wird die Hälfte, unter diese ihr Drittel, Viertel und nach Bedarf auch ihr Fünftel, Sechstel usw. geschrieben. Als Wahlzahl gilt, wenn drei Mitglieder des Dienststellenausschusses zu wählen sind, die drittgrößte, bei vier Mitgliedern des Dienststellenausschusses die viertgrößte usw. der angeschriebenen Zahlen. Die Wahlzahl ist in Dezimalzahlen zu errechnen.
 - b) Jeder Wählergruppe werden so viele Mandate zugeschrieben, als die Wahlzahl in der Zahl der für sie gültig abgegebenen Stimmen enthalten ist.
