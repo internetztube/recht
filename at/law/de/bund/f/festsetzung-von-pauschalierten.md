@@ -34,7 +34,8 @@ gruppe W 3 ......................................... 120 S
 - 2. Beamte, die den Lehrgang zur Vorbereitung auf die Dienstprüfung an der Justizwachschule besuchen.
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR12112845","since":"1997-12-17","amended_by":"BGBl. II Nr. 393/1997"} -->
+<!-- {"label":"§ 5","id":"NOR40021696","since":"2001-08-25","amended_by":"BGBl. II Nr. 312/2001"} -->
 
 § 5. (1) Diese Verordnung tritt mit 1. Mai 1973 in Kraft.
 (2) § 4 in der Fassung der Verordnung BGBl. II Nr. 393/1997 tritt mit 1. Jänner 1998 in Kraft.
+(3) § 2 Abs. 1 in der Fassung der Verordnung BGBl. II Nr. 312/2001 tritt mit 1. Jänner 2002 in Kraft.
