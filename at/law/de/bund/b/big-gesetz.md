@@ -70,16 +70,6 @@ Diese Gesellschaft trägt die Firmenbezeichnung „Bundesimmobiliengesellschaft 
 
 § 7. Die Gesellschaft sowie die Gesellschaften, die mittelbar oder unmittelbar im Mehrheitseigentum der Gesellschaft stehen, können sich von der Finanzprokuratur gemäß dem Prokuraturgesetz, StGBl. Nr. 172/1945, unbeschadet der Rechte und Pflichten der Gesellschaftsorgane rechtlich beraten und vertreten lassen.
 
-## Art. 2
-<!-- {"label":"Art. 2","id":"NOR12078649","since":"1992-07-18"} -->
-
-Artikel II
-Zu den Aufgaben des staatlichen Hochbaues gemäß Abschnitt C Z 21 des Teiles 2 der Anlage zu § 2 des Bundesministeriengesetzes 1986 in der Fassung BGBl. Nr. 45/1991 gehört, unbeschadet der Bestimmungen dieses Bundesgesetzes, insbesondere:
-- a) Koordination der hochbaulichen Bedarfs- und Beschaffungsplanung (Standorte, Objekte, Nutzungen, Ausstattung, Kostenrahmen) auf Basis der mittel- und langfristigen Ziel- und Infrastrukturplanungen der Ressorts.
-- b) Erarbeitung von bauwirtschaftlichen Prioritäten und Investitionsplänen für die Erhaltung bzw. den Ausbau jener bundeseigenen Liegenschaften, die nicht der Gesellschaft oder deren Tochtergesellschaften übertragen wurde.
-- c) Erarbeitung technischer und technisch-wirtschaftlicher Leitlinien.
-- d) Koordinierte Begutachtung von Projekten zur Wahrung bundeseinheitlicher Standards der Raumerfordernisse, der Umweltgerechtigkeit (Schadstoffbelastung, Energieeinsparung) sowie der architektonischen und funktionellen Gestaltung; dies im Rahmen des jeweiligen Termin- und Kostenplanes.
-
 ## Art. 3
 <!-- {"label":"Art. 3","id":"NOR12078650","since":"1992-07-18"} -->
 
