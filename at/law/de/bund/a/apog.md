@@ -576,6 +576,17 @@ Nähere Bestimmungen über die Handhabung des staatlichen Aufsichtsrechtes könn
 **Aufrechterhaltung erworbener Rechte.**
 Die auf Grund der früheren Vorschriften erworbenen Rechte zum Betriebe von Apotheken für eigene oder fremde Rechnung bleiben aufrecht.
 
+## § 62
+<!-- {"label":"§ 62","id":"NOR12161723","since":"1998-08-15","amended_by":"BGBl. I Nr. 120/1998"} -->
+
+**Übergangsvorschrift für den Betrieb von Hausapotheken**
+§ 62. (1) § 29 Abs. 4 und 5 gelten unter den Voraussetzungen, daß
+- 1. die Hausapotheke vor dem 1. Juni 1998 in Betrieb genommen worden ist,
+- 2. die Hausapotheke vom selben Arzt ununterbrochen betrieben wird, und
+- 3. die öffentliche Apotheke, die auf Grund eines Bescheides in Betrieb genommen wird, der nach dem 31. Mai 1998 in Rechtskraft erwachsen ist,
+mit der Wirkung, daß die Zurücknahme der Hausapothekenbewilligung nicht vor dem 31. Mai 2008 erfolgt.
+(2) § 30 Abs. 1 gilt für ärztliche Hausapotheken, die gemäß Abs. 1 in Betrieb bleiben dürfen, mit der Maßgabe, daß der zu ihrem Betrieb berechtigte Arzt auch zur Verabreichung von Arzneimitteln an die in seiner Behandlung stehenden Personen berechtigt ist, wenn sich der Sitz der Hausapotheke an einem Ort befindet, an dem eine öffentliche Apotheke vorhanden ist.
+
 ## § 66
 <!-- {"label":"§ 66","id":"NOR12128979","since":"1985-01-01","amended_by":"BGBl. Nr. 502/1984"} -->
 
