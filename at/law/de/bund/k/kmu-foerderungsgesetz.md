@@ -20,14 +20,14 @@ language_status: "official"
 (2) Die Förderungsmaßnahmen haben mit dem Ziel, durch eine verstärkte Förderung der KMU das Beschäftigungsvolumen, die Innovationskraft und die Dynamik der Wirtschaft zu erhöhen der Sicherung oder Hebung der Ertragsfähigkeit (Strukturverbesserung) von bestehenden KMU durch Erleichterung von Marktanpassungsmaßnahmen und von Maßnahmen zur Verbesserung der Wettbewerbsfähigkeit sowie der Gründung von wettbewerbsfähigen KMU zu dienen.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR40010419","since":"2000-09-01","amended_by":"BGBl. I Nr. 82/2000"} -->
+<!-- {"label":"§ 2","id":"NOR40034403","since":"2002-10-01","amended_by":"BGBl. I Nr. 130/2002"} -->
 
-Förderungsarten
+**Förderungsarten**
 § 2. (1) Die Förderung kann gewährt werden durch:
 - 1. Annuitäten-, Zinsen- und Kreditkostenzuschüsse;
 - 2. sonstige Geldzuwendungen;
 - 3. sonstige geldwerte Leistungen, wie Beratungen oder Serviceleistungen.
-(2) Als weitere Förderungsmaßnahme stehen die Übernahme von Haftungen (Bürgschaften, Garantien) durch die im Bundeseigentum stehende BÜRGES Förderungsbank Gesellschaft mit beschränkter Haftung, im Folgenden kurz BÜRGES genannt, und die Übernahme von Haftungen und die Einräumung von Darlehen durch die Österreichische Hotel- und Tourismusbank Gesellschaft m.b.H., im Folgenden kurz ÖHT genannt, nach Maßgabe ihrer rechtlichen und finanziellen Möglichkeiten zur Verfügung.
+(2) Als weitere Förderungsmaßnahme stehen die Übernahme von Haftungen (Bürgschaften, Garantien) durch die im Bundeseigentum stehende Austria Wirtschaftsservice Gesellschaft mit beschränkter Haftung, im Folgenden AWS genannt, und die Übernahme von Haftungen und die Einräumung von Darlehen durch die Österreichische Hotel- und Tourismusbank Gesellschaft m.b.H., im Folgenden kurz ÖHT genannt, nach Maßgabe ihrer rechtlichen und finanziellen Möglichkeiten zur Verfügung.
 (3) Die Gewährung einer Förderung durch mehr als eine der Maßnahmen nach Abs. 1 und Abs. 2 für dasselbe Vorhaben sowie durch gemeinsame, den Zielsetzungen dieses Gesetzes entsprechende Förderungsmaßnahmen mit anderen Rechtsträgern ist zulässig.
 (4) Ein Rechtsanspruch des Förderungswerbers auf Gewährung einer Förderung wird durch dieses Bundesgesetz unmittelbar nicht begründet.
 
@@ -69,10 +69,10 @@ Förderungsarten
 (3) Diese Richtlinien sind im „Amtsblatt zur Wiener Zeitung“ kundzumachen. Aus besonderen in der Eigenart der betreffenden Förderung gelegenen Gründen, insbesondere wegen des Umfanges solcher Richtlinien, kann die Kundmachung auf den Hinweis beschränkt werden, daß Richtlinien erlassen wurden und wo in diese Einsicht genommen werden kann oder wo solche erhältlich sind.
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR40010421","since":"2000-09-01","amended_by":"BGBl. I Nr. 82/2000"} -->
+<!-- {"label":"§ 5","id":"NOR40034425","since":"2002-10-01","amended_by":"BGBl. I Nr. 130/2002"} -->
 
-Förderungsentscheidung
-§ 5. (1) Die Entscheidungsbefugnis steht dem Bundesminister für wirtschaftliche Angelegenheiten zu, der diese Befugnis in Fällen geringer finanzieller oder sachlicher Bedeutung an die jeweilige Abwicklungsstelle delegieren kann. In diesem Fall entscheidet die Abwicklungsstelle im Namen und auf Rechnung des Bundes. Die Förderungsentscheidung ist vom Bundesminister für wirtschaftliche Angelegenheiten oder im Beauftragungsfall von der jeweiligen Abwicklungsstelle dem Förderungswerber in Form eines schriftlichen Förderungsanbotes zu übermitteln. Bietet die BÜRGES eine Haftungsübernahme oder die ÖHT eine Haftungsübernahme und/oder eine Darlehenseinräumung an, so erfolgt dies im eigenen Namen und auf eigene Rechnung.
+**Förderungsentscheidung**
+§ 5. (1) Die Entscheidungsbefugnis steht dem Bundesminister für wirtschaftliche Angelegenheiten zu, der diese Befugnis in Fällen geringer finanzieller oder sachlicher Bedeutung an die jeweilige Abwicklungsstelle delegieren kann. In diesem Fall entscheidet die Abwicklungsstelle im Namen und auf Rechnung des Bundes. Die Förderungsentscheidung ist vom Bundesminister für wirtschaftliche Angelegenheiten oder im Beauftragungsfall von der jeweiligen Abwicklungsstelle dem Förderungswerber in Form eines schriftlichen Förderungsanbotes zu übermitteln. Bietet die AWS eine Haftungsübernahme oder die ÖHT eine Haftungsübernahme und/oder eine Darlehenseinräumung an, so erfolgt dies im eigenen Namen und auf eigene Rechnung.
 (2) Zur Sicherung des durch die Förderungsmaßnahme angestrebten Erfolges sind die erforderlichen Auflagen und Bedingungen in das Förderungsanbot aufzunehmen.
 
 ## § 6
@@ -82,28 +82,30 @@ Förderungsentscheidung
 § 6. Die Mittel für Förderungen nach diesem Bundesgesetz werden nach Maßgabe der jeweiligen bundesfinanzgesetzlichen Ermächtigung aufgebracht.
 
 ## § 7
-<!-- {"label":"§ 7","id":"NOR40010422","since":"2000-09-01","amended_by":"BGBl. I Nr. 82/2000"} -->
+<!-- {"label":"§ 7","id":"NOR40034431","since":"2002-10-01","amended_by":"BGBl. I Nr. 130/2002"} -->
 
 **Haftungen**
-§ 7. (1) Der Bundesminister für Finanzen wird ermächtigt, sich namens des Bundes vertraglich zu verpflichten, die BÜRGES und die ÖHT schadlos zu halten, wenn diese auf Grund von Förderungsmaßnahmen gemäß § 2 Abs. 2 entweder Ausfälle wegen Uneinbringlichkeit von durch sie selbst eingeräumten Darlehen erleiden oder Zahlungen aus von ihnen übernommenen Haftungen zu leisten haben, soweit diese Ausfälle und Zahlungen nicht im Rahmen jener Mittel Bedeckung finden, die der BÜRGES und der ÖHT für die Abdeckung derartiger Ausfälle oder für die Zahlungen zur Erfüllung von Leistungen aus übernommenen Haftungen zur Verfügung stehen. In dem jeweiligen Vertrag ist jedenfalls auf die Absätze 2 bis 5 Bedacht zu nehmen sowie Aufbau und Verwendung einer Rücklage für Schadensfälle zu regeln.
-(2) Der Bundesminister für Finanzen darf Verpflichtungen gemäß Abs. 1 nur bis zu einem Gesamtobligo von 10,5 Milliarden Schilling, ab 1. Jänner 2002 jedoch 750 Millionen Euro, an Kapital zuzüglich Zinsen und Kosten einerseits für die BÜRGES und 3,5 Milliarden Schilling, ab 1. Jänner 2002 jedoch 250 Millionen Euro, an Kapital zuzüglich Zinsen und Kosten andererseits für die ÖHT übernehmen.
+§ 7. (1) Der Bundesminister für Finanzen wird ermächtigt, sich namens des Bundes vertraglich zu verpflichten, die AWS und die ÖHT schadlos zu halten, wenn diese auf Grund von Förderungsmaßnahmen gemäß § 2 Abs. 2 entweder Ausfälle wegen Uneinbringlichkeit von durch sie selbst eingeräumten Darlehen erleiden oder Zahlungen aus von ihnen übernommenen Haftungen zu leisten haben, soweit diese Ausfälle und Zahlungen nicht im Rahmen jener Mittel Bedeckung finden, die der AWS und der ÖHT für die Abdeckung derartiger Ausfälle oder für die Zahlungen zur Erfüllung von Leistungen aus übernommenen Haftungen zur Verfügung stehen. In dem jeweiligen Vertrag ist jedenfalls auf die Abs. 2 bis 7 Bedacht zu nehmen sowie Aufbau und Verwendung einer Rücklage für Schadensfälle (in der AWS sind dies die Rücklagen gemäß § 1 Abs. 9 des Austria Wirtschaftsservice-Gesetzes) zu regeln.
+(2) Der Bundesminister für Finanzen darf Verpflichtungen gemäß Abs. 1 nur bis zu einem Gesamtobligo von 10,5 Milliarden Schilling, ab 1. Jänner 2002 jedoch 750 Millionen Euro, an Kapital zuzüglich Zinsen und Kosten einerseits für die AWS und 3,5 Milliarden Schilling, ab 1. Jänner 2002 jedoch 250 Millionen Euro, an Kapital zuzüglich Zinsen und Kosten andererseits für die ÖHT übernehmen.
 (3) Weiters darf der Bundesminister für Finanzen Verpflichtungen im Einzelfall nur bis zu einem Obligo von 25 Millionen Schilling, ab 1. Jänner 2002 jedoch 2 Millionen Euro, an Kapital zuzüglich Zinsen und Kosten und für eine maximale Laufzeit von 20 Jahren übernehmen.
-(4) Der Bundesminister für Finanzen hat zur Wahrung der Rechte und Interessen des Bundes je Abwicklungsstelle einen Beauftragten und einen Stellvertreter des Beauftragten zu bestellen. Der Beauftragte (Stellvertreter) hat die Voraussetzungen zur Übernahme der Verpflichtung des Bundes gemäß Abs. 1 bis 3 zu prüfen. Voraussetzung für die Übernahme der Verpflichtung des Bundes ist die Zustimmung des Beauftragten (Stellvertreters). Verweigert der Beauftragte (Stellvertreter) die Zustimmung, so kann die BÜRGES oder die ÖHT binnen acht Tagen, gerechnet vom Zeitpunkt der Verweigerung der Zustimmung an, beim Bundesminister für Finanzen die Erteilung der Zustimmung beantragen. Gleiches gilt, wenn der Beauftragte (Stellvertreter) nicht binnen zwei Wochen ab Kenntnis des Förderungsfalles entscheidet. Wird ein solcher Antrag nicht fristgerecht gestellt oder verweigert der Bundesminister für Finanzen die Zustimmung oder bestätigt er die Verweigerung der Zustimmung, so darf die BÜRGES oder die ÖHT eine solche Haftung nicht übernehmen. Die Zustimmung gilt als erteilt, wenn der Bundesminister für Finanzen nicht binnen zwei Wochen nach Einlangen des Antrages der BÜRGES oder der ÖHT eine Entscheidung trifft.
-(5) Dem Beauftragten und seinem Stellvertreter steht das Recht zu, in die Schriftstücke und Datenträger der BÜRGES und der ÖHT Einsicht zu nehmen, soweit es für die Erfüllung ihrer Aufgaben gemäß Abs. 4 erforderlich ist. § 76 Abs. 9 BWG in der jeweils geltenden Fassung ist auf den Beauftragten (Stellvertreter) sinngemäß anzuwenden.
+(4) Der Bundesminister für Finanzen hat zur Wahrung der Rechte und Interessen des Bundes je Abwicklungsstelle einen Beauftragten und einen Stellvertreter des Beauftragten zu bestellen, wobei der Beauftragte (Stellvertreter) gemäß § 5 Garantiegesetz 1977 jeweils der Beauftragte (Stellvertreter) des KMU-Förderungsgesetzes hinsichtlich der AWS ist. § 76 Abs. 9 BWG in der jeweils geltenden Fassung ist auf den Beauftragten (Stellvertreter) sinngemäß anzuwenden.
+(5) Voraussetzung für die Übernahme der Verpflichtung des Bundes ist die Zustimmung des Beauftragten (Stellvertreters).
+(6) Die Gesellschaft hat die Zustimmung des Beauftragten (Stellvertreters) zu beantragen und anzugeben, ob die gesetzlichen, satzungsmäßigen und sonstigen Voraussetzungen für die Übernahme der Verpflichtung des Bundes vorliegen. Der Beauftragte (Stellvertreter) hat die Plausibilität der Angaben der Gesellschaft zu prüfen und kann sich hiebei, sofern dies auf Grund der Vielzahl oder des Umfanges der Fälle erforderlich ist, auf die Vornahme von Stichproben beschränken. Verweigert der Beauftragte (Stellvertreter) die Zustimmung, so kann die Abwicklungsstelle binnen acht Tagen, gerechnet vom Zeitpunkt der Verweigerung der Zustimmung an, beim Bundesminister für Finanzen die Erteilung der Zustimmung beantragen. Wird ein solcher Antrag nicht fristgerecht gestellt oder bestätigt der Bundesminister für Finanzen die Verweigerung der Zustimmung, so darf die Abwicklungsstelle eine solche Haftung nicht übernehmen. Die Zustimmung gilt als erteilt, wenn der Bundesminister für Finanzen nicht binnen zwei Wochen nach Einlangen des Antrages der Gesellschaft eine Entscheidung trifft.
+(7) Dem Beauftragten und seinem Stellvertreter steht das Recht zu, in die Schriftstücke und Datenträger der Gesellschaft Einsicht zu nehmen, soweit es für die Erfüllung ihrer Aufgaben gemäß Abs. 5 und 6 erforderlich ist.
 (6) Auf Haftungen gemäß Abs. 1 ist § 66 Abs. 2 BHG nicht anzuwenden.
 
 ## § 8
-<!-- {"label":"§ 8","id":"NOR12091105","since":"1999-01-01","amended_by":"BGBl. I Nr. 34/1999"} -->
+<!-- {"label":"§ 8","id":"NOR40034441","since":"2002-10-01","amended_by":"BGBl. I Nr. 130/2002"} -->
 
-Abgaben- und Gebührenbefreiungen
-§ 8. (1) Die gemäß § 7 Abs. 1 erforderlichen Rechtsgeschäfte sind von den Rechtsgebühren befreit. Die durch dieses Bundesgesetz unmittelbar veranlaßten Eingaben sind von den Stempelgebühren befreit.
-(2) Grundbücherliche Eingaben und grundbücherliche Eintragungen zur pfandrechtlichen Sicherstellung der von der BÜRGES oder ÖHT verbürgten oder garantierten Finanzierungen sind von den Gerichtsgebühren befreit.
+**Abgaben- und Gebührenbefreiungen**
+§ 8. (1) Die gemäß § 7 Abs. 1 erforderlichen Rechtsgeschäfte der ÖHT sind von den Rechtsgebühren befreit. Die durch dieses Bundesgesetz unmittelbar veranlaßten Eingaben sind von den Stempelgebühren befreit.
+(2) (Anm.: aufgehoben durch BGBl. I Nr. 130/2002)
 
 ## § 9
-<!-- {"label":"§ 9","id":"NOR12087869","since":"1995-01-01"} -->
+<!-- {"label":"§ 9","id":"NOR40034442","since":"2002-10-01","amended_by":"BGBl. I Nr. 130/2002"} -->
 
-Übergangsbestimmung
-§ 9. Die Verpflichtung zur Schadloshaltung gemäß § 7 Abs. 1 gilt im Rahmen des in § 7 Abs. 2 vorgesehenen Gesamtobligos für Haftungen, die die BÜRGES vor dem Inkrafttreten dieses Bundesgesetzes übernommen hat, kraft Gesetzes als übernommen.
+**Übergangsbestimmung**
+§ 9. Die Verpflichtung zur Schadloshaltung gemäß § 7 Abs. 1 gilt im Rahmen des in § 7 Abs. 2 vorgesehenen Gesamtobligos für Haftungen, die die AWS vor dem Inkrafttreten dieses Bundesgesetzes übernommen hat, kraft Gesetzes als übernommen.
 
 ## § 10
 <!-- {"label":"§ 10","id":"NOR40034443","since":"2002-08-14","amended_by":"BGBl. I Nr. 130/2002"} -->
