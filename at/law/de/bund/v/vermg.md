@@ -513,7 +513,7 @@ Hiebei ist darauf Bedacht zu nehmen, daß dadurch die Erfüllung der übrigen ge
 § 56. (Anm.: Änderung des Allgemeinen Grundbuchsanlegungsgesetzes, BGBl. Nr. 2/1930)
 
 ## § 57
-<!-- {"label":"§ 57","id":"NOR40023563","since":"2001-11-28","amended_by":"BGBl. I Nr. 136/2001"} -->
+<!-- {"label":"§ 57","id":"NOR40050147","since":"2004-02-28","amended_by":"BGBl. I Nr. 9/2004"} -->
 
 **ABSCHNITT XIII**
 **Schlußbestimmungen**
@@ -542,8 +542,8 @@ Hiebei ist darauf Bedacht zu nehmen, daß dadurch die Erfüllung der übrigen ge
 - 20. die Ersten Durchführungsbestimmungen zur Verordnung über die Veröffentlichung kartographischer Darstellungen vom 6. Februar 1940, DRGBl. I S. 295;
 - 21. die Zweiten Durchführungsbestimmungen zur Verordnung über die Veröffentlichung kartographischer Darstellungen vom 19. August 1942, DRGBl. I S. 527;
 - 22. die Verordnung zur Änderung der Verordnung über die Veröffentlichung kartographischer Darstellungen vom 20. Februar 1944, DRGBl. I S. 57;
-- 23. die Dritten Durchführungsbestimmungen zur Verordnung über die Veröffenlichung kartographischer Darstellungen vom 21. Februar 1944, DRGBl. I S. 58.
-(4) § 51 Abs. 1 und 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 136/2001 tritt mit 1. Jänner 2002 in Kraft.
+23. die Dritten Durchführungsbestimmungen zur Verordnung über die Veröffenlichung kartographischer Darstellungen vom 21. Februar 1944, DRGBl. I S. 58.(4) § 51 Abs. 1 und 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 136/2001 tritt mit 1. Jänner 2002 in Kraft.
+(5) § 8, § 9 Abs. 1, 4 und 6, die §§ 9a und 10, § 13 Abs. 4 und 5, § 14 Abs. 1, § 44 Abs. 3, § 46, § 47 Abs. 1 erster Satz, 47a Abs. 2 und 4, in der Fassung des Bundesgesetzes BGBl. I Nr. 9/2004, treten am 1. März 2004 in Kraft. Zugleich tritt der Anhang in der zu diesem Zeitpunkt geltenden Fassung außer Kraft. § 47a Abs. 1 und 3, in der Fassung des Bundesgesetzes BGBl. I Nr. 9/2004, tritt am 1. Jänner 2005 in Kraft. § 47a Abs. 4 in der Fassung des Bundesgesetzes BGBl. I Nr. 9/2004 tritt am 31. Dezember 2007 außer Kraft. Der Bundesminister für Wirtschaft und Arbeit ist ermächtigt, von dem der Kundmachung des Bundesgesetzes BGBl. I Nr. 9/2004 folgenden Tag an alle erforderlichen Maßnahmen zu treffen, damit der Zugang zum Adressregister gemäß § 47a gegeben ist. Dies umfasst auch die Erlassung der Verordnung gemäß § 47a Abs. 2.
 
 ## § 58
 <!-- {"label":"§ 58","id":"NOR12147488","since":"1969-01-01"} -->
@@ -551,9 +551,9 @@ Hiebei ist darauf Bedacht zu nehmen, daß dadurch die Erfüllung der übrigen ge
 § 58. (Anm.: Änderung des Gebührengesetzes 1957, BGBl. Nr. 267/1957)
 
 ## § 59
-<!-- {"label":"§ 59","id":"NOR12147489","since":"1980-12-01","amended_by":"BGBl. Nr. 480/1980"} -->
+<!-- {"label":"§ 59","id":"NOR40050148","since":"2004-02-28","amended_by":"BGBl. I Nr. 9/2004"} -->
 
-§ 59. (1) Mit der Vollziehung dieses Bundesgesetzes mit Ausnahme der §§ 12 Abs. 3, 25 Abs. 4, 49, 50, 53 bis 56 und 58 ist der Bundesminister für Bauten und Technik, hinsichtlich des § 1 Z 10 im Einvernehmen mit dem Bundesminister für Inneres, hinsichtlich der §§ 46 bis 48 im Einvernehmen mit dem Bundesminister für Finanzen, hinsichtlich der §§ 5 Abs. 1, 3 und 4, 7, 39, 43 Abs. 3, 44 Abs. 2, 45, 47 Abs. 3 und 52 im Einvernehmen mit dem Bundesminister für Justiz und hinsichtlich der §§ 14 und 48 Abs. 1 im Einvernehmen mit dem Bundesminister für Landesverteidigung betraut.
+§ 59. (1) Mit der Vollziehung dieses Bundesgesetzes mit Ausnahme der §§ 12 Abs. 3, 25 Abs. 4, 49, 50, 53 bis 56 und 58 ist der Bundesminister für Wirtschaft und Arbeit, hinsichtlich des § 9a Abs. 3 Z 4 und des § 44 Abs. 3 im Einvernehmen mit dem Bundeskanzler, hinsichtlich des § 1 Z 10 und des § 9a Abs. 2 Z 8 und Abs. 3 Z 8 und 9 im Einvernehmen mit dem Bundesminister für Inneres, hinsichtlich der §§ 46 bis 48 im Einvernehmen mit dem Bundesminister für Finanzen, hinsichtlich der §§ 5 Abs. 1, 3 und 4, 7, 9 Abs. 6 und 7, 39, 43 Abs. 3, 44 Abs. 2, 45, 47 Abs. 3 und 52 im Einvernehmen mit dem Bundesminister für Justiz und hinsichtlich der §§ 14 und 48 Abs. 1 im Einvernehmen mit dem Bundesminister für Landesverteidigung betraut.
 (2) Mit der Vollziehung der §§ 12 Abs. 3, 25 Abs. 4, 49, 50 und 53 bis 56 ist der Bundesminister für Justiz, hinsichtlich des § 53 Z 2, soweit es sich um die Gebührenbefreiung handelt, im Einvernehmen mit dem Bundesminister für Finanzen betraut.
 (3) Mit der Vollziehung des § 58 ist der Bundesminister für Finanzen betraut.
 
