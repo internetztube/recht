@@ -126,12 +126,33 @@ Meldepflicht; Vorschreibung der Zuschlagsleistungen
 (5) Die Urlaubs- und Abfertigungskasse hat für den Zuschlagszeitraum die Zuschlagsleistungen auf Grund der Meldung des Arbeitgebers zu errechnen. Bei Nichteinhaltung der Meldepflicht kann die Urlaubs- und Abfertigungskasse die Zuschlagsleistungen des Arbeitgebers unter Zugrundelegung der letzten erstatteten Meldung oder auf Grund eigener Ermittlungen errechnen.
 (6) Der Arbeitgeber ist verpflichtet, anläßlich der auf die Zusendung der Vorschreibung über die Zuschlagsleistungen folgenden Lohnauszahlung dem Arbeitnehmer den für ihn bestimmten Abschnitt der Vorschreibung auszufolgen. Diese Verpflichtung gilt bei einem Arbeitgeber, der sich bei der Lohnverrechnung einer Datenverarbeitungsanlage bedient, als erfüllt, wenn die in diesem Abschnitt vorgesehenen Daten dem Arbeitnehmer auf andere geeignete Weise laufend zur Kenntnis gebracht werden. Scheidet der Arbeitnehmer vor der Zusendung der Vorschreibung an den Arbeitgeber aus dem Arbeitsverhältnis aus, so hat der Arbeitgeber diesen Abschnitt drei Monate vom Zusendungstermin an aufzubewahren und auf Verlangen des Arbeitnehmers diesem auszufolgen.
 
+## § 23
+<!-- {"label":"§ 23","id":"NOR40040290","since":"1989-08-01","amended_by":"BGBl. Nr. 363/1989"} -->
+
+**Lohnaufzeichnungen**
+§ 23. Dem Arbeitnehmer, dem Betriebsrat, der Urlaubs- und Abfertigungskasse und der Aufsichtsbehörde sind auf Verlangen Einsicht in die für die Berechnung der Zuschlagsleistung maßgebenden Lohnaufzeichnungen (Lohnkontoblätter, Lohnlisten, Lohnsteuerkarten, An- und Abmeldungen zur Krankenversicherung, Urlaubs- und Abfertigungskarten, Melde- und Zuschlagsverrechnungslisten und dergleichen) zu gewähren. Der Urlaubs- und Abfertigungskasse ist vom Arbeitgeber überdies die Einsicht in sämtliche Unterlagen betreffend das besondere Konto für Urlaubsentgelte gemäß § 8 Abs. 3 zu gewähren.
+
 ## § 24
 <!-- {"label":"§ 24","id":"NOR40040291","since":"1987-10-01","amended_by":"BGBl. Nr. 618/1987"} -->
 
 Urlaubs- und Abfertigungskarte
 § 24. (1) Die Urlaubs- und Abfertigungskasse hat für jeden Arbeitnehmer eine Urlaubs- und Abfertigungskarte auszustellen. Diese hat außer dem Namen und Geburtsdatum insbesondere das für jeden Arbeitnehmer vorbehaltende Kennzeichnen und das Ausstellungsdatum zu enthalten. Der Arbeitgeber ist verpflichtet, bei der Erstattung der Meldung gemäß § 22 Abs. 2 sich dieser Angaben zu bedienen.
 (2) Die Urlaubs- und Abfertigungskarte ist für die Dauer des Arbeitsverhältnisses vom Arbeitgeber zu verwahren. Bei Beendigung des Arbeitsverhältnisses ist die Urlaubs- und Abfertigungskarte nach Eintragung der Dauer des Arbeitsverhältnisses dem Arbeitnehmer gegen Bestätigung mit den Arbeitspapieren auszufolgen. Der Arbeitnehmer hat die Urlaubs- und Abfertigungskarte dem neuen Arbeitgeber zu übergeben.
+
+## § 26
+<!-- {"label":"§ 26","id":"NOR40040294","since":"1989-08-01","amended_by":"BGBl. Nr. 363/1989"} -->
+
+**Nebenleistungen**
+§26. (1) Dem Arbeitgeber steht als Vergütung für die im Zusammenhang mit der Urlaubsgewährung zu leistenden Sozialversicherungsbeiträge und gesetzlichen Abgaben (Nebenleistungen) von der Urlaubs- und Abfertigungskasse ein Pauschbetrag von 17v.H. des überwiesenen Urlaubsentgeltes zu. Die Auszahlung dieses Pauschbetrages, der bei gleichzeitiger Überweisung mit dem Urlaubsentgelt getrennt auszuweisen ist, hat zur Voraussetzung, daß der Arbeitgeber alle fälligen Zuschläge entrichtet hat.
+(2) Im Falle der Rückzahlung eines Urlaubsentgeltes gemäß §8 Abs.6 und 7 hat der Arbeitgeber gleichzeitig auch die darauf entfallenden und von der Urlaubs- und Abfertigungskasse erhaltenen Nebenleistungen rückzuerstatten.
+
+## § 27
+<!-- {"label":"§ 27","id":"NOR40040295","since":"1989-08-01"} -->
+
+**Berichtigung der Zuschlagsvorschreibung**
+§ 27. (1) Beruht die Vorschreibung der Zuschlagsleistung auf einer fehlerhaften Meldung des Arbeitgebers oder erfolgte die Vorschreibung gemäß § 22 Abs. 5, so kann der Arbeitgeber bei der Urlaubs- und Abfertigungskasse die Berichtigung der Vorschreibung zu seinen Gunsten beantragen. Diese Berichtigung ist von der Urlaubs- und Abfertigungskasse nur unter der Voraussetzung vorzunehmen, daß sie die Richtigkeit der Einwendungen festgestellt hat und die zu berichtigende Zuschlagsleistung vor Einlangen des Antrages bei der Urlaubs- und Abfertigungskasse noch nicht einer Berechnung des Urlaubsentgeltes, der Abfindung oder der Abfertigung zugrunde gelegt wurde.
+(2) Der Differenzbetrag im Falle einer Berichtigung wird auf die Zuschlagsvorschreibung angerechnet, die zum Zeitpunkt der Durchführung der Berichtigung von der Urlaubs- und Abfertigungskasse berechnet wird.
+(3) Lehnt die Urlaubs- und Abfertigungskasse den Antrag ab oder erledigt sie den Antrag nicht binnen sechs Wochen, so kann der Arbeitgeber binnen zwei Wochen bei der zuständigen Bezirksverwaltungsbehörde die bescheidmäßige Erledigung seines Antrages binnen Monatsfrist begehren. Im übrigen ist § 25 Abs. 7 sinngemäß anzuwenden.
 
 ## § 28
 <!-- {"label":"§ 28","id":"NOR40040296","since":"1987-10-01","amended_by":"BGBl. Nr. 618/1987"} -->
