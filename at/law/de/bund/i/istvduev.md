@@ -1,0 +1,62 @@
+---
+title: "Internationale Steuervergütung-Datenübermittlungsverordnung"
+short: "IStVDÜV"
+type: "verordnungen"
+first_published: "BGBl. II Nr. 613/2003"
+source_id: "20003113"
+country: "at"
+level: "bund"
+language: "de"
+language_status: "official"
+---
+
+# Internationale Steuervergütung-Datenübermittlungsverordnung
+
+## § 1
+<!-- {"label":"§ 1","id":"NOR40048583","since":"2002-07-01"} -->
+
+§ 1. Die gemäß § 7 IStVG angeordnete Übermittlung der für die Vollziehung des IStVG erforderlichen Daten vom Bundesministerium für auswärtige Angelegenheiten an das Bundesministerium für Finanzen erfolgt bis zum 15. Tag nach Ablauf jedes Kalendervierteljahres. Die zu übermittelnden Daten haben dem Stand zum Ende des Kalendermonats zu entsprechen.
+
+## § 2
+<!-- {"label":"§ 2","id":"NOR40048584","since":"2002-07-01"} -->
+
+§ 2. Die nach § 1 zu übertragenden Daten sind:
+- 1. Hinsichtlich der Vergütungsberechtigten im Sinn des § 1 Z 1 IStVG
+  - - Laufende Nummer
+  - - Organisationsnummer
+  - - Bezeichnung der Einrichtung
+  - - Kurzbezeichnung der Einrichtung
+  - - Unterabteilung
+  - - Staatszugehörigkeit
+  - - Art - PLZ
+  - - Ort
+  - - Straße
+  - - Land
+  - - Telefon
+  - - FAX
+  - - Email
+  - - Gültig bis
+- 2. Hinsichtlich der Vergütungsberechtigten im Sinn des § 1 Z 2 IStVG
+  - - Laufende Nummer
+  - - Legitimationskartennummer
+  - - Nachname
+  - - Vorname
+  - - Geschlecht
+  - - Geburtsdatum
+  - - In Österreich
+  - - In Österreich seit
+  - - Adresse geheim
+  - - PLZ
+  - - Ort
+  - - Land
+  - - Telefon
+  - - FAX
+  - - Email
+  - - Gültig ab
+  - - Gültig bis
+  - - Abmeldedatum
+
+## § 3
+<!-- {"label":"§ 3","id":"NOR40048585","since":"2002-07-01"} -->
+
+§ 3. Die Verordnung tritt mit 1. Juli 2002 in Kraft.
