@@ -12,6 +12,11 @@ language_status: "official"
 
 # Liegenschaftsteilungsgesetz
 
+## § 2
+<!-- {"label":"§ 2","id":"NOR12023808","since":"1969-01-01","amended_by":"BGBl. Nr. 306/1968"} -->
+
+§ 2. Nebst der Urschrift des Planes ist eine vom Verfasser desselben oder von einer der in § 1 bezeichneten Person oder Stelle beglaubigte gebührenfreie Kopie für die Urkundensammlung und die Bescheinigung des Vermessungsamtes gemäß § 39 Vermessungsgesetz beizulegen. Die für die Urkundensammlung bestimmte Kopie kann durch die Urschrift ersetzt werden.
+
 ## § 3
 <!-- {"label":"§ 3","id":"NOR12023809","since":"1955-06-11","amended_by":"BGBl. Nr. 39/1955"} -->
 
@@ -155,6 +160,13 @@ Die Bestimmungen der §§ 15 bis 22a des Liegenschaftsteilungsgesetzes sind auf 
 
 **IV. Übereinstimmung des Grundbuches und der Grundbuchsmappe mit dem Grundkataster.**
 § 26. Soweit die Eintragungen im Gutsbestandsblatte des Grundbuches sich auf Tatsachen beziehen, die aus dem Grundkataster ersichtlich sind, hat das Gericht Veränderungen auf Grund des Anmeldungsbogens ohne Einvernehmung der Parteien von Amts wegen durchzuführen, wenn sich aus dem Grundbuchsstande keine Hindernisse ergeben.
+
+## § 28a
+<!-- {"label":"§ 28a","id":"NOR12023835","since":"1969-01-01"} -->
+
+§ 28a. (1) Betreffen die angezeigten Veränderungen Grundstücke, bezüglich deren das Grundbuch bei mehreren Gerichten geführt wird, so haben diese Gerichte miteinander das Einvernehmen zu pflegen. Das Gericht, bei dem der Anmeldungsbogen eingebracht wurde, hat bei seinen Erhebungen (Vernehmungen) auch auf die bei dem anderen Gericht vorzunehmenden Amtshandlungen Bedacht zu nehmen, dem anderen Gerichte den zweiten Durchschlag oder eine Abschrift des Anmeldungsbogens und der aufgenommenen, zur Erledigung notwendigen Protokolle zu übersenden und hiebei mitzuteilen, welche Erledigung es beabsichtigt.
+(2) Sind die beiden Gerichte einig, so erlassen sie entsprechende Beschlüsse. Ist nach Ansicht beider Gerichte ein Auftrag zur Herstellung der Grundbuchsordnung zu erteilen, so obliegt das weitere Verfahren ausschließlich dem Gerichte, dessen Grundstück verkleinert werden soll.
+(3) Sind die beiden Gerichte verschiedener Meinung, so ist zunächst die Ansicht des Gerichtes maßgebend, das eine weitergehende Veränderung annimmt, zum Beispiel nicht eine Mappenberechtigung, sondern die Erteilung eines Auftrages zur Herstellung der Grundbuchsordnung beabsichtigt. Erwächst dieser Beschluß in Rechtskraft, so sind beide Gerichte an diese Entscheidung gebunden.
 
 ## § 29
 <!-- {"label":"§ 29","id":"NOR12023836","since":"1930-04-07"} -->
