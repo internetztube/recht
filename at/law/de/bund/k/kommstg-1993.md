@@ -25,12 +25,12 @@ Dienstnehmer
 § 2. Dienstnehmer sind Personen, die in einem Dienstverhältnis im Sinne des § 47 Abs. 2 des Einkommensteuergesetzes 1988 stehen, sowie an Kapitalgesellschaften beteiligte Personen im Sinne des § 22 Z 2 des Einkommensteuergesetzes 1988.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR12053979","since":"1994-08-27","amended_by":"BGBl. Nr. 680/1994"} -->
+<!-- {"label":"§ 3","id":"NOR12056470","since":"1998-01-10","amended_by":"BGBl. I Nr. 10/1998"} -->
 
 Unternehmen, Unternehmer
 § 3. (1) Das Unternehmen umfaßt die gesamte gewerbliche oder berufliche Tätigkeit des Unternehmers. Gewerblich oder beruflich ist jede nachhaltige Tätigkeit zur Erzielung von Einnahmen, auch wenn die Absicht, Gewinn (Überschuß) zu erzielen, fehlt oder eine Personenvereinigung nur gegenüber ihren Mitgliedern tätig wird. Als Unternehmer und Unternehmen gelten stets und in vollem Umfang Körperschaften im Sinne des § 7 Abs. 3 des Körperschaftsteuergesetzes 1988, Stiftungen sowie Mitunternehmerschaften im Sinne des Einkommensteuergesetzes 1988 und sonstige Personengesellschaften.
 (2) Unternehmer ist, wer eine gewerbliche oder berufliche Tätigkeit selbständig ausübt. Die gewerbliche oder berufliche Tätigkeit wird nicht selbständig ausgeübt, soweit natürliche Personen, einzeln oder zusammengeschlossen, einem Unternehmen derart eingegliedert sind, daß sie den Weisungen des Unternehmers zu folgen verpflichtet sind.
-(3) Die Körperschaften des öffentlichen Rechts sind nur im Rahmen ihrer Betriebe gewerblicher Art (§ 2 des Körperschaftsteuergesetzes 1988) und ihrer land- oder forstwirtschaftlichen Betriebe gewerblich oder beruflich tätig. Als Betriebe gewerblicher Art im Sinne dieses Bundesgesetzes gelten jedoch stets Wasserwerke, Schlachthöfe, Anstalten zur Müllbeseitigung, zur Tierkörpervernichtung und zur Abfuhr von Spülwasser sowie die Vermietung und Verpachtung von Grundstücken durch öffentlich-rechtliche Körperschaften.
+(3) Die Körperschaften des öffentlichen Rechts sind nur im Rahmen ihrer Betriebe gewerblicher Art (§ 2 des Körperschaftsteuergesetzes 1988) und ihrer land- oder forstwirtschaftlichen Betriebe gewerblich oder beruflich tätig. Als Betriebe gewerblicher Art im Sinne dieses Bundesgesetzes gelten jedoch stets Wasserwerke, Schlachthöfe, Anstalten zur Müllbeseitigung, zur Tierkörpervernichtung und zur Abfuhr von Spülwasser und Abfällen sowie die Vermietung und Verpachtung von Grundstücken durch öffentlich-rechtliche Körperschaften.
 
 ## § 4
 <!-- {"label":"§ 4","id":"NOR12052700","since":"1993-12-01"} -->
@@ -59,20 +59,20 @@ Steuerschuldner
 § 6. Steuerschuldner ist der Unternehmer. Wird das Unternehmen für Rechnung mehrerer Personen betrieben, sind diese Personen und der Unternehmer Gesamtschuldner; dies gilt auch für Mitunternehmer im Sinne des Einkommensteuergesetzes 1988.
 
 ## § 7
-<!-- {"label":"§ 7","id":"NOR12052703","since":"1993-12-01"} -->
+<!-- {"label":"§ 7","id":"NOR12056472","since":"1998-01-10","amended_by":"BGBl. I Nr. 10/1998"} -->
 
 Erhebungsberechtigte Gemeinde
 § 7. (1) Das Unternehmen unterliegt der Kommunalsteuer in der Gemeinde, in der eine Betriebsstätte (§ 4) unterhalten wird.
-(2) Erstreckt sich eine Betriebsstätte über mehrere Gemeinden (mehrgemeindliche Betriebsstätte), wird die Kommunalsteuer von jeder Gemeinde nach Maßgabe des § 10 erhoben.
+(2) Erstreckt sich eine Betriebsstätte über mehrere Gemeinden (mehrgemeindliche Betriebsstätte), wird die Kommunalsteuer von jeder Gemeinde nach Maßgabe des § 10 erhoben. Bei den Österreichischen Bundesbahnen begründen Verbindungen durch Gleisanlagen für sich allein keine mehrgemeindliche Betriebsstätte.
 (3) Wanderunternehmen unterliegen der Kommunalsteuer in den Gemeinden, in denen das Unternehmen ausgeübt wird. Unter Wanderunternehmen wird eine ohne örtlich feste Betriebsstätte im Inland im Umherziehen ausgeübte unternehmerische Tätigkeit verstanden.
 (4) Schiffahrtsunternehmen, die im Inland eine feste örtliche Anlage oder Einrichtung zur Ausübung des Unternehmens nicht unterhalten, unterliegen der Kommunalsteuer in der Gemeinde, in der die inländischen Heimathäfen der Schiffe gelegen sind, oder, wenn kein inländischer Heimathafen vorhanden ist, in der Gemeinde, in der die Schiffe in einem inländischen Schiffsregister eingetragen sind; gleiches gilt für auf solchen Schiffen unterhaltene Betriebsstätten. Dies gilt nicht für Schiffe, die im regelmäßigen Liniendienst ausschließlich zwischen ausländischen Häfen verkehren.
 
 ## § 8
-<!-- {"label":"§ 8","id":"NOR12055816","since":"1998-01-01","amended_by":"BGBl. I Nr. 52/1997"} -->
+<!-- {"label":"§ 8","id":"NOR12056474","since":"1998-01-10","amended_by":"BGBl. I Nr. 10/1998"} -->
 
 Steuerbefreiungen
 § 8. Von der Kommunalsteuer sind befreit:
-- 1. (Anm.: aufgehoben durch BGBl. I Nr. 52/1997)
+- 1. Die Österreichischen Bundesbahnen mit 66% der Bemessungsgrundlage;
 - 2. Körperschaften, Personenvereinigungen oder Vermögensmassen, soweit sie mildtätigen Zwecken und/oder gemeinnützigen Zwecken auf dem Gebiet der Gesundheitspflege, Kinder-, Jugend-, Familien-, Kranken-, Behinderten-, Blinden- und Altenfürsorge dienen (§§ 34 bis 37, §§ 39 bis 47 der Bundesabgabenordnung). § 5 Abs. 3 letzter Satz ist sinngemäß anzuwenden.
 
 ## § 9
@@ -131,11 +131,12 @@ Strafbestimmungen
 (3) Die Ahndung der Verwaltungsübertretungen richtet sich nach dem Verwaltungsstrafgesetz 1991.
 
 ## § 16
-<!-- {"label":"§ 16","id":"NOR12052712","since":"1993-12-01"} -->
+<!-- {"label":"§ 16","id":"NOR12056476","since":"1998-01-10","amended_by":"BGBl. I Nr. 10/1998"} -->
 
 Inkrafttreten
 § 16. (1) Die Bestimmungen dieses Bundesgesetzes sind erstmals für den Monat Jänner 1994 anzuwenden.
 (2) In anderen Bundesgesetzen vorgesehene Befreiungen von bundesgesetzlich geregelten Abgaben gelten nicht für die Kommunalsteuer mit der Maßgabe, daß die auf völkerrechtlichen Verträgen beruhenden sowie internationalen Organisationen eingeräumten Begünstigungen unberührt bleiben.
+(3) § 7 Abs. 2 und § 8 Z 1, jeweils in der Fassung BGBl. I Nr. 10/1998, sind erstmals für den Monat Jänner 1998 anzuwenden.
 
 ## § 17
 <!-- {"label":"§ 17","id":"NOR12052713","since":"1993-12-01"} -->
