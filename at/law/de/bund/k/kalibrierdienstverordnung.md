@@ -147,6 +147,11 @@ Meßgröße ...................................... 4 000 S
 
 § 11. Diese Verordnung wurde unter Einhaltung der Bestimmungen der Richtlinie 83/189/EWG des Rates vom 28. März 1983 über ein Informationsverfahren auf dem Gebiet der Normen und technischen Vorschriften in der Fassung der Richtlinie 88/182/EWG und 94/10/EWG der Europäischen Kommission notifiziert (Notifikationsnummer 97/0402/A).
 
+## § 12
+<!-- {"label":"§ 12","id":"NOR40025186","since":"2001-12-29"} -->
+
+§ 12. § 9 Abs. 1 Z 1 und 2 und Abs. 3 Z 1 und 2 in der Fassung der Verordnung BGBl. II Nr. 490/2001 tritt mit 1. Jänner 2002 in Kraft.
+
 ## Anl. 1
 <!-- {"label":"Anl. 1","id":"NOR12158588","since":"1998-05-09"} -->
 
