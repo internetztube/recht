@@ -63,6 +63,23 @@ Die jungen Menschen sollen zu gesunden, arbeitstüchtigen, pflichttreuen und ver
 (1) Außer der durch andere gesetzliche Vorschriften vorgesehenen Schulgeldfreiheit an öffentlichen Pflichtschulen ist auch der Besuch der sonstigen unter dieses Bundesgesetz fallenden öffentlichen Schulen unentgeltlich.
 (2) Die durch gesonderte Vorschriften geregelte oder zu regelnde Einhebung von Lern- und Arbeitsmittelbeiträgen, Unfallversicherungsprämien und eines höchstens kostendeckenden Beitrages für die Unterbringung, Verpflegung und Betreuung in öffentlichen Schülerheimen wird hiedurch nicht berührt. Sonstige Schulgebühren dürfen nicht eingehoben werden.
 
+## § 8
+<!-- {"label":"§ 8","id":"NOR12118412","since":"1983-09-01","amended_by":"BGBl. Nr. 365/1982"} -->
+
+§ 8. Begriffsbestimmungen.
+Im Sinne dieses Bundesgesetzes sind zu verstehen:
+- a) Unter öffentlichen Schulen jene Schulen, die von gesetzlichen Schulerhaltern (Artikel 14 Abs. 6 des Bundes-Verfassungsgesetzes in der Fassung von 1929 und in der Fassung des Bundesverfassungsgesetzes vom 18. Juli 1962, BGBl. Nr. 215) errichtet und erhalten werden;
+- b) unter Privatschulen jene Schulen, die von anderen als den gesetzlichen Schulerhaltern errichtet und erhalten werden und gemäß den Bestimmungen des Privatschulgesetzes, BGBl. Nr. 244/1962, zur Führung einer gesetzlich geregelten Schulartbezeichnung berechtigt sind;
+- c) unter Pflichtgegenständen jene Unterrichtsgegenstände, deren Besuch für alle in die betreffende Schule aufgenommenen Schüler verpflichtend ist, sofern sie nicht vom Besuch befreit oder im Falle des Religionsunterrichtes auf Grund der Bestimmungen des Religionsunterrichtsgesetzes vom Besuch abgemeldet worden sind;
+- d) unter alternativen Pflichtgegenständen jene Unterrichtsgegenstände, deren Besuch zur Wahl gestellt wird, wobei einer von mehreren Unterrichtsgegenständen gewählt werden kann und der gewählte Unterrichtsgegenstand wie ein Pflichtgegenstand gewertet wird;
+- e) unter verbindlichen Übungen jene Unterrichtsveranstaltungen, deren Besuch für alle in die betreffende Schule aufgenommenen Schüler verpflichtend ist, sofern sie nicht vom Besuch befreit sind, und die nicht beurteilt werden;
+- f) unter Förderunterricht nicht zu beurteilende Unterrichtsveranstaltungen
+  - aa) für Schüler, die in Pflichtgegenständen eines zusätzlichen Lernangebotes bedürfen, weil sie die Anforderungen in wesentlichen Bereichen nur mangelhaft erfüllen oder wegen eines Schulwechsels Umstellungsschwierigkeiten haben,
+  - bb) in Sonderschulen auch für Schüler, die auf den Übertritt in eine Schule, die keine Sonderschule ist, vorbereitet werden sollen,
+  - cc) in Pflichtgegenständen, die leistungsdifferenziert geführt werden, für Schüler, die auf den Übertritt in eine höhere Leistungsgruppe vorbereitet werden sollen und für Schüler, deren Übertritt in eine niedrigere Leistungsgruppe verhindert werden soll;
+- g) unter Freigegenständen jene Unterrichtsgegenstände, zu deren Besuch eine Anmeldung für jedes Unterrichtsjahr erforderlich ist, die beurteilt werden und deren Beurteilung keinen Einfluß auf den erfolgreichen Abschluß einer Schulstufe hat;
+- h) unter unverbindlichen Übungen jene Unterrichtsveranstaltungen, zu deren Besuch eine Anmeldung für jedes Unterrichtsjahr erforderlich ist und die nicht beurteilt werden.
+
 ## § 12
 <!-- {"label":"§ 12","id":"NOR12118420","since":"1982-07-23","amended_by":"BGBl. Nr. 365/1982"} -->
 
@@ -80,6 +97,14 @@ zu führen.
 
 **Sonderformen der Hauptschule**
 § 19. Als Sonderformen können Hauptschulen oder einzelne ihrer Klassen unter besonderer Berücksichtigung der musischen oder der sportlichen Ausbildung geführt werden.
+
+## § 22
+<!-- {"label":"§ 22","id":"NOR12118430","since":"1983-09-01","amended_by":"BGBl. Nr. 365/1982"} -->
+
+**3. Sonderschulen.**
+**a) Unmittelbar anzuwendendes Bundesrecht.**
+**Aufgabe der Sonderschule**
+§ 22. Die Sonderschule in ihren verschiedenen Arten hat physisch oder psychisch behinderte Kinder in einer ihrer Behinderungsart entsprechenden Weise zu fördern, ihnen nach Möglichkeit eine den Volksschulen oder Hauptschulen oder Polytechnischen Lehrgängen entsprechende Bildung zu vermitteln und ihre Eingliederung in das Arbeits- und Berufsleben vorzubereiten. Sonderschulen, die unter Bedachtnahme auf den Lehrplan der Hauptschule geführt werden, haben den Schüler je nach Interesse, Neigung, Begabung und Fähigkeit auch zum Übertritt in mittlere oder in höhere Schulen zu befähigen.
 
 ## § 26
 <!-- {"label":"§ 26","id":"NOR12118434","since":"1962-08-09"} -->
@@ -141,6 +166,14 @@ Die allgemeinbildenden höheren Schulen haben die Aufgabe, den Schülern eine um
 (2) Für jede berufsbildende mittlere Schule sind, sofern sie nicht nach § 54 Abs. 2 einer berufsbildenden höheren Schule eingegliedert ist, ein Leiter sowie die erforderlichen Lehrer, im Falle der Gliederung in Fachabteilungen auch Abteilungsvorstände zu bestellen.
 (3) Die Bestimmung des § 42 Abs. 3 findet Anwendung.
 
+## § 66
+<!-- {"label":"§ 66","id":"NOR12118477","since":"1983-09-01","amended_by":"BGBl. Nr. 365/1982"} -->
+
+**§ 66. Aufbau der berufsbildenden höheren Schulen.**
+(1) Die berufsbildenden höheren Schulen schließen an die 8. Schulstufe an und umfassen fünf Schulstufen (9. bis 13. Schulstufe).
+(2) Jeder Schulstufe hat ein Jahrgang, sofern die Schulstufe ein Semester umfaßt, eine Klasse zu entsprechen.
+(3) Die Bestimmung des Abs. 1 gilt nicht für die berufsbildenden höheren Schulen für Berufstätige, Kollegs und Speziallehrgänge.
+
 ## § 70
 <!-- {"label":"§ 70","id":"NOR12118481","since":"1976-09-01","amended_by":"BGBl. Nr. 323/1975"} -->
 
@@ -177,6 +210,12 @@ Die öffentlichen Akademien für Sozialarbeit sind als „Bundesakademien für S
 (1) Für jede Berufspädagogische Akademie sind ein Direktor, die erforderlichen Abteilungsvorstände und die erforderlichen Lehrer zu bestellen. Für die Bestellung von Lehrbeauftragten sind die Bestimmungen des § 123 Abs. 2 anzuwenden.
 (2) Die Bestimmung des § 42 Abs. 3 findet Anwendung.
 
+## § 116
+<!-- {"label":"§ 116","id":"NOR12118527","since":"1983-09-01"} -->
+
+**§ 116. Berufspädagogische Akademien des Bundes**
+Die öffentlichen Berufspädagogischen Akademien führen die Bezeichnung „Berufspädagogische Akademien des Bundes“. Zur näheren Kennzeichnung kann neben dieser Bezeichnung die Abteilung angeführt werden.
+
 ## § 118
 <!-- {"label":"§ 118","id":"NOR12118529","since":"1978-09-01","amended_by":"BGBl. Nr. 323/1975"} -->
 
@@ -191,6 +230,44 @@ Die Pädagogischen Akademien haben die Aufgabe, aufbauend auf dem Bildungsgut ei
 § 121. Aufnahmsvoraussetzungen
 Voraussetzung für die Aufnahme in eine Pädagogische Akademie ist die erfolgreiche Ablegung der Reifeprüfung einer höheren Schule. Ferner ist die körperliche Eignung für die Ausbildung an der Pädagogischen Akademie nachzuweisen.
 
+## § 126a
+<!-- {"label":"§ 126a","id":"NOR12118538","since":"1983-09-01"} -->
+
+**Lehrpläne**
+§ 126a. (1) Für Lehrgänge, die im Hinblick auf das Dienstrecht oder sonst wegen des Erreichens einer Befähigung mit einer Prüfung abschließen, ist ein Lehrplan (§ 6) zu erlassen. Dieser hat als Pflichtgegenstände jene Gebiete zu erfassen, die Gegenstand der Prüfung sind, sowie ergänzende Unterrichtsveranstaltungen vorzusehen, die für die Tätigkeit als Lehrer erforderlich sind.
+(2) Für Lehrgänge, die mindestens ein Semester dauern, kann ein Lehrplan erlassen werden, der Unterrichtsveranstaltungen in Gebieten zu enthalten hat, die für die Tätigkeit als Lehrer förderlich sind.
+
+## § 127
+<!-- {"label":"§ 127","id":"NOR12118539","since":"1983-09-01"} -->
+
+**Lehrer**
+§ 127. (1) Für jede Abteilung ist ein Leiter zu bestellen. In begründeten Fällen kann ein Leiter mit der Leitung einer weiteren Abteilung betraut werden.
+(2) Die Leitung des Pädagogischen Institutes obliegt abwechselnd jeweils einem Leiter einer Abteilung für die Höchstdauer von drei Jahren in der im § 126 Abs. 1 genannten Reihenfolge der Abteilungen; ist der Leiter einer Abteilung mit der Leitung einer weiteren Abteilung betraut, bleibt in der Reihenfolge die weitere Abteilung außer Betracht.
+(3) Für jedes Pädagogische Institut sind die erforderlichen Lehrer bzw. Lehrbeauftragten zu bestellen. Für die Bestellung von Lehrbeauftragten sind die Bestimmungen des § 123 Abs. 2 anzuwenden.
+(4) Die Bestimmung des § 42 Abs. 3 findet Anwendung.
+
+## § 128
+<!-- {"label":"§ 128","id":"NOR12118540","since":"1983-09-01"} -->
+
+**Pädagogische Institute des Bundes**
+§ 128. Die vom Bund erhaltenen Pädagogischen Institute haben die Bezeichnung „Pädagogische Institute des Bundes“ unter Anführung des Bundeslandes, in dem sie errichtet sind, zu führen.
+
+## § 129
+<!-- {"label":"§ 129","id":"NOR12118541","since":"1983-09-01","amended_by":"BGBl. Nr. 365/1982"} -->
+
+**III. HAUPTSTÜCK.**
+**Übergangs- und Schlußbestimmungen.**
+**§ 129.**
+(1) Bis zu einer anderweitigen Regelung durch Bundesgesetz gelten für hauswirtschaftliche Berufsschulen folgende Bestimmungen.
+(2) Die hauswirtschaftliche Berufsschule hat die Aufgabe, Mädchen, die zum Besuch der hauswirtschaftlichen Berufsschule verpflichtet sind oder sie freiwillig besuchen, in die hauswirtschaftliche Tätigkeit einzuführen und die erworbene Allgemeinbildung zu festigen.
+(3) Im Lehrplan (§ 6) der hauswirtschaftlichen Berufsschule sind als Pflichtgegenstände vorzusehen:
+- a) Religion, Deutsch, Rechnen;
+- b) Mädchenhandarbeit, Hauswirtschaft, Lebenskunde, Gesundheitslehre, Kinderpflege.
+(4) (Grundsatzbestimmung.) Die hauswirtschaftliche Berufsschule umfaßt zwei Schulstufen (Schuljahre).
+(5) (Grundsatzbestimmung.) Die Bestimmungen des § 49 Abs. 2 sind sinngemäß anzuwenden.
+(6) (Grundsatzbestimmung.) Die Bestimmungen der §§ 50 und 51 sind sinngemäß anzuwenden.
+(7) Bis zu einer anderweitigen Regelung durch Bundesgesetz hat die Lehramtsausbildung für hauswirtschaftliche Berufsschulen am Pädagogischen Institut des Bundes in Vorarlberg zu erfolgen.
+
 ## § 130
 <!-- {"label":"§ 130","id":"NOR12118542","since":"1962-08-09"} -->
 
@@ -204,15 +281,18 @@ Durch die Bestimmungen dieses Bundesgesetzes über die Bezeichnung von Schulen w
 (1) Mit dem jeweiligen Wirksamwerden der Bestimmungen dieses Bundesgesetzes (§ 131) treten die entsprechenden bisherigen gesetzlichen Vorschriften über die Organisation der in diesem Bundesgesetz geregelten Schularten außer Kraft.
 (2) Die Bestimmungen des Minderheiten-Schulgesetzes für Kärnten, BGBl. Nr. 101/1959, werden durch dieses Bundesgesetz nur insoweit berührt, als die Vorschriften dieses Bundesgesetzes über die Organisation der entsprechenden Schularten auch für die für die Minderheit in Betracht kommenden Schulen und Einrichtungen gelten.
 
+## Art. 6
+<!-- {"label":"Art. 6","id":"NOR12161641","since":"1983-09-01"} -->
+
+**Artikel VI**
+**(Anm.: aus BGBl. Nr. 365/1982, zu BGBl. Nr. 242/1962)**
+Für die verbindliche Übung Religion auf der Vorschulstufe sind die den Pflichtgegenstand Religion in der Volksschule betreffenden Bestimmungen des Religionsunterrichtsgesetzes, BGBl. Nr. 190§1949 (Anm.: richtig: BGBl. Nr. 190/1949), anzuwenden.
+
 ## Art. 7
-<!-- {"label":"Art. 7","id":"NOR40212067","since":"1976-09-01"} -->
+<!-- {"label":"Art. 7","id":"NOR12161642","since":"1983-09-01"} -->
 
 **Artikel VII**
-**(Anm.: aus BGBl. Nr. 323/1975 zu BGBl. Nr. 242/1962)**
-(1) Dieses Bundesgesetz tritt nach Maßgabe der folgenden Bestimmungen in Kraft:
-  - a) Gegenüber den Ländern tritt dieses Bundesgesetz für die Ausführungsgesetzgebung mit dem Tage der Kundmachung in Kraft; die Ausführungsgesetze sind innerhalb von einem Jahr, vom Tage der Kundmachung dieses Bundesgesetzes an gerechnet, zu erlassen und mit 1. September 1976 in Kraft zu setzen;
-  - b) für die Erlassung von Verordnungen auf Grund der Bestimmungen dieses Bundesgesetzes mit dem Tage der Kundmachung, wobei diese Verordnungen frühestens gleichzeitig mit dem Inkrafttreten der entsprechenden Bestimmungen dieses Bundesgesetzes in Kraft gesetzt werden dürfen;
-  - c) Artikel I Z. 71, soweit sie die Regelung der Studiengänge für das Lehramt an Hauptschulen, für das Lehramt an Sonderschulen und für das Lehramt an Polytechnischen Lehrgängen zum Gegenstand hat, hinsichtlich des dritten und vierten Semesters mit 1. September 1977, hinsichtlich des fünften und sechsten Semesters mit 1. September 1978;
-  - d) im übrigen mit 1. September 1976.
-(2) Mit der Vollziehung dieses Bundesgesetzes, soweit sie in die Zuständigkeit des Bundes fällt, sowie mit der Wahrnehmung der dem Bund gemäß Artikel 14 Abs. 8 des Bundes-Verfassungsgesetzes in der Fassung von 1929 zustehenden Rechte auf dem durch dieses Bundesgesetz geregelten Gebiet ist der Bundesminister für Unterricht und Kunst betraut, soweit Abs. 3 nicht anderes bestimmt.
-(3) Mit der Vollziehung des Art. I Z. 23 und 41, soweit diese die Vorbereitung und Erlassung von Verordnungen auf Grund der §§ 41 Abs. 2 und 69 Abs. 2 betreffen, ist der Bundesminister für Unterricht und Kunst im Einvernehmen mit dem Bundesminister für Wissenschaft und Forschung betraut.
+**(Anm.: aus BGBl. Nr. 365/1982, zu BGBl. Nr. 242/1962)**
+(1) Im Zeitpunkt des Inkrafttretens des Art. I Z 66 dieses Bundesgesetzes ernannte Direktoren von öffentlichen Pädagogischen Instituten oder öffentlichen Berufspädagogischen Instituten sowie im Hinblick auf den zweiten Halbsatz des ersten Satzes des § 127 Abs. 1 des Schulorganisationsgesetzes in der vor dem Inkrafttreten des Art. I Z 66 geltenden Fassung ernannte Abteilungsvorstände an öffentlichen Instituten sind mit Wirkung vom 1. September 1983 zu Leitern einer Abteilung des öffentlichen Pädagogischen Institutes des betreffenden Bundeslandes gemäß § 126 Abs. 1 des Schulorganisationsgesetzes in der Fassung des Art. I Z 66 zu bestellen. Hiebei ist auf ihre bisherige Verwendung und auf ihre Ausbildung Bedacht zu nehmen.
+(2) Den gem. Abs. 1 bestellten Abteilungsvorständen gebührt eine für die Bemessung des Ruhegenusses anrechenbare Ergänzungszulage, solange das Gehalt einschließlich aller Dienstzulagen unter Ausschluß der Haushaltszulage niedriger ist als das bis zum 31. August 1983 gebührende Gehalt einschließlich aller Dienstzulagen unter Ausschluß der Haushaltszulage in der Höhe des entsprechenden Unterschiedsbetrages; sie ist nach Maßgabe des Erreichens der Höhe des bisherigen Gehalts einschließlich aller Dienstzulagen unter Ausschluß der Haushaltszulage einzuziehen. Bei der Ermittlung des Unterschiedsbetrages ist beim bisherigen Gehalt und den zu berücksichtigenden Zulagen die Erhöhung um jenen Hundertsatz zu berücksichtigen, um den sich das geltende Gehalt der Gehaltsstufe 2 der Dienstklasse V erhöht.
+(3) Das Pädagogische Institut der Stadt Wien und das Pädagogische Institut des Landes Tirol gelten als mit dem Öffentlichkeitsrecht ausgestattete Schulen im Sinne des Privatschulgesetzes, BGBl. Nr. 244/1962.
