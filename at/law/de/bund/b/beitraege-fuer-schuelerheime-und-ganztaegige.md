@@ -13,7 +13,7 @@ language_status: "official"
 # Beiträge für Schülerheime und ganztägige Schulformen
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR12125436","since":"1994-09-01"} -->
+<!-- {"label":"§ 1","id":"NOR40021592","since":"2001-09-01","amended_by":"BGBl. II Nr. 301/2001"} -->
 
 **1. ABSCHNITT**
 **Allgemeine Bestimmungen**
@@ -24,7 +24,7 @@ language_status: "official"
 (2) Zu den Schülerheimen im Sinne des Abs. 1 Z 1 zählen insbesondere Bundeskonvikte, Schülerheime im Rahmen von Höheren Internatsschulen des Bundes, Tagesschulheime und offene Studiersäle (letztere jedoch nur, wenn die Betreuung der Schüler durch Bundeslehrer oder Bundeserzieher erfolgt).
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR12125437","since":"1994-09-01"} -->
+<!-- {"label":"§ 2","id":"NOR40021593","since":"2001-09-01","amended_by":"BGBl. II Nr. 301/2001"} -->
 
 **Beiträge**
 § 2. Die Beiträge bestehen aus
@@ -38,7 +38,7 @@ language_status: "official"
 § 3. Die gemäß den folgenden Bestimmungen festgelegten Beiträge sind durch Anschlag in der Schule (Schülerheim) bekannt zu machen.
 
 ## § 4
-<!-- {"label":"§ 4","id":"NOR12125439","since":"1994-09-01"} -->
+<!-- {"label":"§ 4","id":"NOR40021596","since":"2001-09-01","amended_by":"BGBl. II Nr. 301/2001"} -->
 
 **Entrichtung der Beiträge**
 § 4. (1) Die Beiträge sind je Unterrichtsjahr zehnmal, und zwar jeweils innerhalb der ersten zehn Tage des Monats zu entrichten.
@@ -49,7 +49,7 @@ language_status: "official"
 (6) Für Verpflegungsbeiträge können aus Gründen der Zweckmäßigkeit von Abs. 1 bis 5 abweichende Entrichtungstermine vorgesehen werden.
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR12125440","since":"1994-09-01"} -->
+<!-- {"label":"§ 5","id":"NOR40021597","since":"2001-09-01","amended_by":"BGBl. II Nr. 301/2001"} -->
 
 **2. ABSCHNITT**
 **Betreuungsbeitrag**
@@ -73,7 +73,7 @@ von 196 500 bis 202 999 800
 von 203 000 bis 208 499 900
 
 ## § 6
-<!-- {"label":"§ 6","id":"NOR12125441","since":"1994-09-01"} -->
+<!-- {"label":"§ 6","id":"NOR40021598","since":"2001-09-01","amended_by":"BGBl. II Nr. 301/2001"} -->
 
 **Ermäßigung des Betreuungsbeitrages**
 § 6. (1) Ein Antrag auf Ermäßigung des Betreuungsbeitrages ist bei der Leitung des Schülerheimes oder der ganztägig geführten Schule innerhalb eines Monats nach Aufnahme einzubringen. Sofern eine Anmeldung für einen Weiterbesuch im folgenden Schuljahr nicht erforderlich ist, ist der Antrag auf Ermäßigung vor Beginn dieses Schuljahres zu stellen.
@@ -95,7 +95,7 @@ Bei einer Anmeldung für Betreuungsbeitrages gemäß § 5
 4 Tage 80 vH
 
 ## § 8
-<!-- {"label":"§ 8","id":"NOR12125443","since":"1994-09-01"} -->
+<!-- {"label":"§ 8","id":"NOR40021601","since":"2001-09-01","amended_by":"BGBl. II Nr. 301/2001"} -->
 
 **3. ABSCHNITT**
 **Verpflegungsbeitrag**
@@ -103,10 +103,10 @@ Bei einer Anmeldung für Betreuungsbeitrages gemäß § 5
 (2) Der Verpflegungsbeitrag hat die Kosten der Verpflegung einschließlich der Verabreichung zu umfassen.
 
 ## § 9
-<!-- {"label":"§ 9","id":"NOR40021603","since":"2001-08-15","amended_by":"BGBl. II Nr. 301/2001"} -->
+<!-- {"label":"§ 9","id":"NOR40023268","since":"2001-09-01"} -->
 
 4. ABSCHNITT
-Inkrafttreten
+Schlussbestimmungen
 § 9. (1) Diese Verordnung tritt
 - 1. hinsichtlich der Vorschulstufe sowie der 1., 5. und 9. Schulstufe mit 1. September 1994,
 - 2. hinsichtlich der 2., 6. und 10. Schulstufe mit 1. September 1995,
