@@ -241,6 +241,23 @@ Nostrifikation ausländischer Urkunden
 (3) Die erfolgreiche Absolvierung der ergänzenden theoretischen und/oder praktischen Ausbildung ist vom Landeshauptmann im Anerkennungsbescheid oder in der Bestätigung gemäß § 52c Abs. 2 einzutragen. Die Berechtigung zur Ausübung der entsprechenden beruflichen Tätigkeit entsteht erst mit Eintragung.
 (4) Personen, deren ausländische Urkunde über eine erfolgreich abgeschlossene Ausbildung im Krankenpflegefachdienst gemäß § 52b Abs. 2 unter Bedingungen bescheidmäßig nostrifiziert wurde, oder denen eine Bestätigung gemäß § 52c Abs. 2 ausgestellt wurde, können innerhalb von zwei Jahren ab Erlassung des Nostrifikationsbescheides oder ab Ausstellung der Bestätigung im Rahmen eines Dienstverhältnisses als Pflegehelfer(in) die erforderliche Ergänzungsausbildung machen. Diese Frist ist nicht verlängerbar.
 
+## § 52e
+<!-- {"label":"§ 52e","id":"NOR40049879","since":"2004-02-17","amended_by":"BGBl. I Nr. 6/2004"} -->
+
+Zulassung zur Berufsausübung - EWR
+§ 52e. (1) Staatsangehörigen eines Vertragsstaates des EWR-Abkommens, denen von einem Vertragsstaat des EWR-Abkommens ein Diplom, Prüfungszeugnis oder sonstiger Befähigungsnachweis im Sinne der
+- 1. Richtlinie des Rates vom 21. Dezember über eine allgemeine Regelung zur Anerkennung der Hochschuldiplome, die eine mindestens dreijährige Berufsausbildung abschließen (89/48/EWG), CELEX-Nr.: 31989L0048, oder
+- 2. Richtlinie 92/51/EWG des Rates vom 18. Juni 1992 über eine zweite allgemeine Regelung zur Anerkennung beruflicher Befähigungsnachweise in Ergänzung zur Richtlinie 89/48/EWG, CELEX-Nr.: 31992L0051,
+ausgestellt wurde, mit dem eine Ausbildung im medizinisch-technischen Fachdienst oder in einem Sanitätshilfsdienst mit Erfolg abgeschlossen wurde, ist vom Bundesminister für Gesundheit und Frauen die Zulassung zur Berufsausübung im medizinisch-technischen Fachdienst oder in dem entsprechenden Sanitätshilfsdienst zu erteilen, sofern die Voraussetzungen gemäß § 9 Abs. 1 lit. c und d erfüllt sind.
+(2) Die Zulassung zur Berufsausübung ist an die Bedingung
+- 1. der erfolgreichen Absolvierung wahlweise eines Anpassungslehrganges oder einer Eignungsprüfung oder
+- 2. des Nachweises von Berufserfahrung
+zu knüpfen, wenn sich die absolvierte Ausbildung unter Berücksichtigung der im Rahmen der Berufserfahrung erworbenen Kenntnisse wesentlich von der entsprechenden österreichischen Ausbildung unterscheidet. Zur Beurteilung der ausländischen Ausbildung kann erforderlichenfalls ein Sachverständigengutachten eingeholt werden.
+(3) Ein Anpassungslehrgang ist die Ausübung des entsprechenden Berufes in Österreich unter der Verantwortung eines qualifizierten Berufsangehörigen. Der Anpassungslehrgang hat mit einer Zusatzschulung einherzugehen, sofern diese fachlich erforderlich ist. Der Anpassungslehrgang ist zu bewerten.
+(4) Eine Eignungsprüfung ist eine ausschließlich die beruflichen Kenntnisse und Fertigkeiten des Antragstellers betreffende Prüfung, mit der die Fähigkeit des Antragstellers, in Österreich den medizinisch-technischen Fachdienst oder den entsprechenden Sanitätshilfsdienst auszuüben, beurteilt wird.
+(5) Der Antragsteller hat neben dem Diplom, Prüfungszeugnis oder sonstigen Befähigungsnachweis insbesondere den Nachweis der für die Erfüllung der Berufspflichten notwendigen körperlichen und geistigen Eignung sowie der Unbescholtenheit vorzulegen.
+(6) Die Entscheidung über die Zulassung zur Berufsausübung hat innerhalb von vier Monaten ab vollständiger Vorlage der erforderlichen Unterlagen zu erfolgen.
+
 ## § 53
 <!-- {"label":"§ 53","id":"NOR12130886","since":"1993-01-01","amended_by":"BGBl. Nr. 872/1992"} -->
 
@@ -361,7 +378,7 @@ Zurücknahme der Berufsberechtigung
 (2) Dieses Bundesgesetz tritt am 1. September 1961 in Kraft. Die Durchführungsverordnungen können bereits von dem seiner Kundmachung nachfolgenden Tag an erlassen werden; sie treten frühestens zugleich mit diesem Bundesgesetz in Kraft.
 
 ## § 68
-<!-- {"label":"§ 68","id":"NOR40037541","since":"2002-12-24","amended_by":"BGBl. I Nr. 169/2002"} -->
+<!-- {"label":"§ 68","id":"NOR40049880","since":"2004-02-17","amended_by":"BGBl. I Nr. 6/2004"} -->
 
 § 68. (1) Die Änderung des Titels, § 1, § 3, § 7 Abs. 5 und 6, § 12 Abs. 1, § 12a, § 14 Abs. 2 und 5, § 18 Abs. 3, § 19a, § 21, § 37 Abs. 1, § 41 Abs. 1 lit. h, § 42, § 43, § 43f Abs. 1 und 4, § 43i Abs. 1, § 45 Abs. 5, § 49 Abs. 1, § 51 lit. i, § 52 Abs. 1 Z 1, 2, 3 und 6 samt Überschrift, § 52 Abs. 2 bis 9, § 52a Abs. 1 bis 5 samt Überschrift, § 52b Abs. 1 und 2 samt Überschrift, § 52c samt Überschrift, § 52d samt Überschrift, § 53 Abs. 2, § 54 Abs. 1 und 4 samt Überschrift, § 56 samt Überschrift, die Überschrift des 2. Hauptstückes des V. Teiles, § 57a samt Überschrift, § 57b Abs. 1, 2, 5 und 6 samt Überschrift, § 58, § 60 und § 68 in der Fassung des Bundesgesetzes BGBl. Nr. 872/1992 treten mit 1. Jänner 1993 in Kraft.
 (2) § 7 Abs. 3, § 8 Abs. 1, § 14 Abs. 3, § 39 und § 43e in der Fassung des Bundesgesetzes BGBl. Nr. 872/1992 treten mit 1. September 1993 in Kraft.
@@ -375,7 +392,7 @@ Zurücknahme der Berufsberechtigung
 (9) Der II. Teil, das 1. Hauptstück des IV. Teiles, der I. und V. Teil, soweit sie den Krankenpflegefachdienst und den Pflegehelfer betreffen, sowie die Anlage, in der Fassung des Bundesgesetzes BGBl. I Nr. 108/1997, treten mit Ablauf des 31. August 1997 außer Kraft. Sie sind jedoch insofern weiterhin anzuwenden, als auf sie in den übrigen Bestimmungen dieses Bundesgesetzes verwiesen wird.
 (10) Die Änderung des Titels und § 68 Abs. 9 und 10 in der Fassung des Bundesgesetzes BGBl. I Nr. 108/1997 treten mit 1. September 1997 in Kraft.
 (11) § 44a tritt mit dem der Kundmachung des Bundesgesetzes BGBl. I Nr. 46/1999 folgenden Tag in Kraft.
-(Anm.: Abs. 12 wurde nicht vergeben)
+(12) § 52b Abs. 3, in der Fassung des Bundesgesetzes, BGBl. I Nr. 6/2004, tritt mit 1. Juni 2002 in Kraft.
 (13) § 52 Abs. 10 in der Fassung des Bundesgesetzes BGBl. I Nr. 30/2002 tritt mit dem der Kundmachung folgenden Tag in Kraft und mit 1. Juli 2002 außer Kraft.
 (14) Der Entfall der §§ 44 lit. a, 44a und 51 lit. a sowie § 45 Abs. 2, § 47 Abs. 2, § 49 Abs. 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 30/2002, treten mit 1. Juli 2002 in Kraft.
 (15) Der Entfall der §§ 44 lit. h, 45 Abs. 6 letzter Satz, 47 Abs. 5, 51 lit. h sowie §§ 49, 52 Abs. 7 und 8 in der Fassung des Bundesgesetzes, BGBl. I Nr. 169/2002 treten mit 1. März 2003, jedoch nicht vor dem vierten der Kundmachung folgenden Monatsersten, in Kraft.
