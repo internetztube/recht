@@ -342,7 +342,7 @@ Beurkundung, Gegenzeichnung
 (2) Auf gemeinsamen Beschluß der Präsidenten des Landtages können Änderungen im Text des Gesetzesbeschlusses zur Behebung von Formfehlern, stilistischen oder sinnstörenden Fehlern vorgenommen werden.
 
 ## Art. 35
-<!-- {"label":"Art. 35","id":"LBG12003730","since":"1990-06-09","amended_by":"LGBl. Nr. 36/1990"} -->
+<!-- {"label":"Art. 35","id":"LBG40002479","since":"2002-02-07","amended_by":"LGBl. Nr. 22/2002"} -->
 
 **Artikel 35**
 **Kundmachung und Inkrafttreten**
@@ -429,7 +429,7 @@ Landesausschüsse
 (4) Die näheren Bestimmungen sind durch die Geschäftsordnung des Landtages zu treffen. Darin ist insbesondere vorzusorgen, daß der Hauptausschuß jederzeit einberufen werden und zusammentreten kann.
 
 ## Art. 42b
-<!-- {"label":"Art. 42b","id":"LBG12005908","since":"1996-01-26"} -->
+<!-- {"label":"Art. 42b","id":"LBG40002480","since":"2002-02-07","amended_by":"LGBl. Nr. 22/2002"} -->
 
 Artikel 42b
 Ausschuß für europäische Integration und grenzüberschreitende Zusammenarbeit
@@ -472,7 +472,7 @@ Jedes Mitglied des Landtages hat das Recht, an die Mitglieder der Landesregierun
 (2) Darüber hinaus hat die Landesregierung den Landtag über alle geplanten bedeutsamen Regierungsakte frühzeitig zu informieren.
 
 ## Art. 46
-<!-- {"label":"Art. 46","id":"LBG12002385","since":"1982-10-04"} -->
+<!-- {"label":"Art. 46","id":"LBG40002481","since":"2002-02-07","amended_by":"LGBl. Nr. 22/2002"} -->
 
 Artikel 46
 Entschließungen und Einsetzung von Untersuchungsausschüssen
@@ -684,7 +684,7 @@ Der Landeshauptmann wird durch den Landeshauptmann-Stellvertreter vertreten.
 (3) Die näheren Bestimmungen sind durch Landesgesetz zu treffen.
 
 ## Art. 68
-<!-- {"label":"Art. 68","id":"LBG12005914","since":"1996-01-26","amended_by":"LGBl. Nr. 3/1996"} -->
+<!-- {"label":"Art. 68","id":"LBG40002482","since":"2002-02-07","amended_by":"LGBl. Nr. 22/2002"} -->
 
 **Artikel 68**
 **Bürgerinitiative und Bürgerbegutachtung**
@@ -737,13 +737,50 @@ Die Zuständigkeit der bundesgesetzlich eingerichteten Volksanwaltschaft erstrec
 (4) Der Landesamtsdirektor hat für einen gesetzmäßigen, einheitlichen und geregelten Geschäftsgang in sämtlichen Geschäften des Amtes der Landesregierung zu sorgen. Er ist auch in den Angelegenheiten der mittelbaren Bundesverwaltung das Hilfsorgan des Landeshauptmannes.
 
 ## Art. 74
-<!-- {"label":"Art. 74","id":"LBG12002407","since":"1982-10-29"} -->
+<!-- {"label":"Art. 74","id":"LBG40002483","since":"2002-02-07","amended_by":"LGBl. Nr. 22/2002"} -->
 
 **E. GEBARUNGSKONTROLLE**
 **Artikel 74**
 **Gegenstand der Kontrolle**
 (1) Die gesamte Gebarungskontrolle des Landes sowie der der Landesregierung unterstellten öffentlichen Ämter, Anstalten, Stiftungen und Fonds besorgt laufend, jedoch ohne Einflußnahme auf die Verwaltungstätigkeit der Landesregierung, ein Kontrollausschuß. Unternehmungen, die das Land allein betreibt oder an denen ihm die finanziellen Anteile zu mehr als 50 von Hundert zustehen, unterliegen der Überprüfung wie die übrige Gebarung des Landes. Das gilt auch für Unternehmungen, an denen, außer dem Land, Gemeinden oder Gemeindeverbände zu insgesamt mehr als 50 von Hundert finanziell beteiligt sind. Der Kontrolle unterliegt auch die Gebarung jener Unternehmungen, an denen das Land bis zu 50 von Hundert finanziell beteiligt ist oder für die es eine Ausfallshaftung trägt, für den Bereich der Beteiligung oder der Haftung, sofern sich die Unternehmungen der Kontrolle unterworfen haben.
 (2) Die Finanzkontrolle hat sich nicht nur auf den Rechnungsabschluß und dessen ziffernmäßige Richtigkeit und darauf zu beschränken, ob die Gebarung und die Rechnungsergebnisse in Übereinstimmung mit den bestehenden Vorschriften stehen, sondern hat auch die Zweckmäßigkeit, Sparsamkeit und Wirtschaftlichkeit der gesamten Gebarung zu überprüfen.
+
+## Art. 74a
+<!-- {"label":"Art. 74a","id":"LBG40002485","since":"2002-02-07"} -->
+
+Artikel 74a
+Verfahren des Landes-Rechnungshofes
+(1) Der Landes-Rechnungshof hat Prüfungen im Sinne des Artikels 74 Absatz 2 Z 1 bis 5 von Amts wegen oder auf Verlangen
+- 1. des Landtages;
+- 2. eines Drittels der Mitglieder des Landtages;
+- 3. eines Landtagsklubs, dessen Mitgliederanzahl ein Drittel der Anzahl der Mitglieder des Landtages nicht erreicht (einmal je Kalenderjahr);
+- 4. des Landeskontrollausschusses;
+- 5. dreier Mitglieder des Landeskontrollausschusses;
+- 6. der Landesregierung oder
+- 7. eines Mitgliedes der Landesregierung im Rahmen des den Mitgliedern der Landesregierung in der Geschäftsordnung der Landesregierung (Referatseinteilung) zugewiesenen sachlichen Aufgabenbereichs (einmal je Kalenderjahr)
+durchzuführen.
+(2) Der Landes-Rechnungshof hat dem Landtag das Ergebnis einer von Amts wegen eingeleiteten Prüfung (Absatz 1) unverzüglich nach Abschluss der Prüfung in einem schriftlichen Bericht mitzuteilen. Gleichzeitig ist ein solcher Bericht vom Landes-Rechnungshof der geprüften Stelle sowie der Landesregierung zur Kenntnis zu bringen. Im Falle einer Befassung des Landes-Rechnungshofes gemäß Artikel 74 Absatz 2 Z 8 hat der Landes-Rechnungshof den demgemäß erstatteten schriftlichen Bericht unverzüglich nach Abschluss der Prüfung der antragstellenden und der geprüften Stelle, dem Landtag und der Landesregierung zur Kenntnis zu bringen. Nach Durchführung dieser Maßnahmen hat der Landes-Rechnungshof derartige Berichte in geeigneter Weise zu veröffentlichen.
+(3) Der Landes-Rechnungshof hat der Stelle, die das Verlangen auf die entsprechende Prüfung gestellt hat, das Ergebnis einer auf Verlangen eingeleiteten Prüfung (Absatz 1 Z 1 bis 7) unverzüglich nach Abschluss der Prüfung in einem schriftlichen Bericht mitzuteilen. Gleichzeitig ist ein solcher Bericht vom Landes-Rechnungshof
+- 1. der geprüften Stelle,
+- 2. dem Landtag und
+- 3. im Fall einer Prüfung gemäß Absatz 1 Z 1 bis 5 und 7 der Landesregierung
+zur Kenntnis zu bringen. Danach hat der Landes-Rechnungshof derartige Berichte in geeigneter Weise zu veröffentlichen.
+(4) Der Landes-Rechnungshof hat Gutachten gemäß Artikel 74 Absatz 2 Z 6 der Landesregierung sowie Stellungnahmen gemäß Artikel 74 Absatz 2 Z 7 dem Präsidenten des Landtages unverzüglich nach Abschluss der Prüfung schriftlich zu übermitteln.
+(5) Der Landes-Rechnungshof hat dem Landtag jeweils bis spätestens 31. März einen zusammenfassenden schriftlichen Bericht über seine Tätigkeit im vorangegangenen Kalenderjahr (Tätigkeitsbericht) zu übermitteln.
+
+## Art. 74b
+<!-- {"label":"Art. 74b","id":"LBG40002486","since":"2002-02-07"} -->
+
+Artikel 74b
+Organisation des Landes-Rechnungshofes
+(1) Der Landes-Rechnungshof besteht aus dem Direktor des Landes-Rechnungshofes und den sonstigen Bediensteten.
+(2) Der Direktor des Landes-Rechnungshofes wird - nach öffentlicher Ausschreibung und Durchführung einer Anhörung vor dem Landeskontrollausschuss - vom Landtag bei Anwesenheit von mindestens der Hälfte der Mitglieder mit einer Mehrheit von zwei Dritteln der abgegebenen Stimmen bestellt.
+(3) Der Direktor des Landes-Rechnungshofes - und im Vertretungsfall sein Vertreter - sind hinsichtlich ihrer rechtlichen Verantwortlichkeit den Mitgliedern der Landesregierung gleichgestellt (Artikel 57).
+(4) Die Amtsperiode des Direktors des Landes-Rechnungshofes beträgt zehn Jahre; eine Wiederbestellung ist unzulässig. Die Amtsperiode des Direktors endet vor ihrem Ablauf im Sinne des ersten Satzes durch
+- 1. einen gegenüber dem Präsidenten des Landtages erklärten schriftlichen, unwiderruflichen Verzicht auf die weitere Amtsausübung;
+- 2. den Wegfall einer Bestellungsvoraussetzung;
+- 3. ein auf Verlust des Amts lautendes Erkenntnis des Verfassungsgerichtshofes gemäß Artikel 142 B-VG oder
+- 4. die Abberufung durch Beschluss des Landtages, für den die gleichen Anwesenheits- und Zustimmungserfordernisse wie bei der Bestellung (Absatz 2) gelten.
 
 ## Art. 75
 <!-- {"label":"Art. 75","id":"LBG12005915","since":"1996-01-26","amended_by":"LGBl. Nr. 3/1996"} -->
@@ -760,7 +797,7 @@ Landeskontrollausschuß
 (5) Die Mitglieder des Kontrollausschusses behalten ihre Funktion, bis ein neugewählter Landtag den Kontrollausschuß gewählt hat. Der Kontrollausschuß ist in der ersten Sitzung des Landtages zu wählen.
 
 ## Art. 76
-<!-- {"label":"Art. 76","id":"LBG40010636","since":"1996-01-26","amended_by":"LGBl. Nr. 3/1996"} -->
+<!-- {"label":"Art. 76","id":"LBG40002488","since":"2002-02-07","amended_by":"LGBl. Nr. 22/2002"} -->
 
 Artikel 76
 Landeskontrollamt
@@ -771,7 +808,7 @@ Landeskontrollamt
 (5) Das Kontrollamt hat dem Kontrollausschuß regelmäßig über seine Tätigkeit zu berichten. Über besondere Wahrnehmungen hat das Kontrollamt dem Kontrollausschuß unverzüglich Bericht zu erstatten. Die Geschäftsordnung des Kontrollamtes wird vom Kontrollausschuß mit einer Mehrheit von mindestens zwei Dritteln beschlossen.
 
 ## Art. 77
-<!-- {"label":"Art. 77","id":"LBG40010632","since":"1982-10-04"} -->
+<!-- {"label":"Art. 77","id":"LBG40002489","since":"2002-02-07","amended_by":"LGBl. Nr. 22/2002"} -->
 
 Artikel 77
 Berichtspflichten
@@ -779,7 +816,7 @@ Berichtspflichten
 (2) Wird ein Beschluß über einen derartigen Bericht an den Landtag im Kontrollausschuß stimmenmehrheitlich gefaßt, haben mindestens zwei Mitglieder das Recht, einen Minderheitsbericht dem Landtag zur weiteren Behandlung vorzulegen. Dieser Minderheitsbericht ist spätestens eine Stunde vor Beginn der Sitzung des Landtages, in der der Ausschußbericht behandelt werden soll, der Landtagsdirektion zuzustellen.
 
 ## Art. 78
-<!-- {"label":"Art. 78","id":"LBG12004216","since":"1992-03-03","amended_by":"LGBl. Nr. 19/1992"} -->
+<!-- {"label":"Art. 78","id":"LBG40002490","since":"2002-02-07","amended_by":"LGBl. Nr. 22/2002"} -->
 
 Artikel 78
 Einberufung und Beschlußfähigkeit
@@ -788,28 +825,28 @@ Einberufung und Beschlußfähigkeit
 (3) Die Tagesordnung wird vom Obmann festgelegt.
 
 ## Art. 79
-<!-- {"label":"Art. 79","id":"LBG12002410","since":"1982-10-29"} -->
+<!-- {"label":"Art. 79","id":"LBG40002491","since":"2002-02-07","amended_by":"LGBl. Nr. 22/2002"} -->
 
 Artikel 79
 Auskunfts- und Befragungsrechte
 Die Mitglieder der Landesregierung und die Präsidenten des Landtages sind verpflichtet, über Einladung des Obmannes (Obmann-Stellvertreters) des Kontrollausschusses an den Sitzungen des Kontrollausschusses zur Erteilung von Auskünften und Aufklärungen teilzunehmen. Der Kontrollausschuß hat das Recht, Landesbedienstete zur Erteilung von Auskünften und Aufklärungen den Sitzungen des Kontrollausschusses beizuziehen.
 
 ## Art. 80
-<!-- {"label":"Art. 80","id":"LBG12002411","since":"1982-10-29"} -->
+<!-- {"label":"Art. 80","id":"LBG40002492","since":"2002-02-07","amended_by":"LGBl. Nr. 22/2002"} -->
 
 Artikel 80
 Geschäftsordnung
 Für die Geschäftsordnung des Kontrollausschusses sind die Bestimmungen der Geschäftsordnung des Landtages sinngemäß anzuwenden. Der Kontrollausschuß kann mit einer Mehrheit von mindestens zwei Dritteln eine Geschäftsordnung selbst beschließen.
 
 ## Art. 81
-<!-- {"label":"Art. 81","id":"LBG12002412","since":"1982-10-04"} -->
+<!-- {"label":"Art. 81","id":"LBG40002493","since":"2002-02-07","amended_by":"LGBl. Nr. 22/2002"} -->
 
 **Artikel 81**
 **Prüfungsaufträge an den Rechnungshof**
 Der Landtag hat auf Beschluß oder auf Verlangen von mindestens einem Drittel seiner Mitglieder den Rechnungshof mit der Durchführung besonderer Akte der Gebarungsüberprüfung des Landes zu beauftragen.
 
 ## Art. 82
-<!-- {"label":"Art. 82","id":"LBG12003736","since":"1990-06-09","amended_by":"LGBl. Nr. 36/1990"} -->
+<!-- {"label":"Art. 82","id":"LBG40002494","since":"2002-02-07","amended_by":"LGBl. Nr. 22/2002"} -->
 
 IV. STAATSVERTRÄGE UND VEREINBARUNGEN
 Artikel 82
@@ -819,7 +856,7 @@ Gegenstand der Staatsverträge und Vereinbarungen
 (3) Das Land Burgenland kann in Angelegenheiten seines selbständigen Wirkungsbereiches mit den anderen Bundesländern Vereinbarungen schließen; sie sind der Bundesregierung unverzüglich zur Kenntnis zu bringen.
 
 ## Art. 83
-<!-- {"label":"Art. 83","id":"LBG12003737","since":"1990-06-09","amended_by":"LGBl. Nr. 36/1990"} -->
+<!-- {"label":"Art. 83","id":"LBG40002503","since":"2002-02-07","amended_by":"LGBl. Nr. 22/2002"} -->
 
 **Artikel 83**
 **Genehmigungserfordernisse**
@@ -829,7 +866,7 @@ Gegenstand der Staatsverträge und Vereinbarungen
 (4) Für Staatsverträge und Vereinbarungen im Sinne der Absätze 1 bis 3 gelten die Bestimmungen der Artikel 31 und 34 sinngemäß.
 
 ## Art. 84
-<!-- {"label":"Art. 84","id":"LBG12004217","since":"1992-03-03","amended_by":"LGBl. Nr. 19/1992"} -->
+<!-- {"label":"Art. 84","id":"LBG40002495","since":"2002-02-07","amended_by":"LGBl. Nr. 22/2002"} -->
 
 Artikel 84
 Anwendung völkerrechtlichen Vertragsrechtes
@@ -849,7 +886,7 @@ umgehend zur Kenntnis zu bringen. Die Landesregierung hat dem Landtag dabei die 
 (4) Der Landtag kann sich bei der Erfüllung der ihm nach diesem Artikel zukommenden Aufgaben des Ausschusses für europäische Integration und grenzüberschreitende Zusammenarbeit (Artikel 42b) bedienen.
 
 ## Art. 85
-<!-- {"label":"Art. 85","id":"LBG40002504","since":"1982-10-04"} -->
+<!-- {"label":"Art. 85","id":"LBG40002496","since":"2002-02-07","amended_by":"LGBl. Nr. 22/2002"} -->
 
 V. GEMEINDEN
 Artikel 85
@@ -859,7 +896,7 @@ Begriff und rechtliche Stellung
 (3) Die Gemeinde ist selbständiger Wirtschaftskörper. Sie hat das Recht, innerhalb der Schranken der allgemeinen Bundes- und Landesgesetze Vermögen aller Art zu besitzen, zu erwerben und darüber zu verfügen, wirtschaftliche Unternehmungen zu betreiben, sowie im Rahmen der Finanzverfassung ihren Haushalt selbständig zu führen und Abgaben auszuschreiben.
 
 ## Art. 86
-<!-- {"label":"Art. 86","id":"LBG12002417","since":"1982-10-04"} -->
+<!-- {"label":"Art. 86","id":"LBG40002498","since":"2002-02-07","amended_by":"LGBl. Nr. 22/2002"} -->
 
 Artikel 86
 Wirkungsbereich
@@ -869,7 +906,7 @@ Wirkungsbereich
 (4) Die Angelegenheiten des übertragenen Wirkungsbereichs hat die Gemeinde nach Maßgabe der Gesetze im Auftrag und nach den Weisungen des Landes zu besorgen.
 
 ## Art. 87
-<!-- {"label":"Art. 87","id":"LBG12002418","since":"1982-10-04"} -->
+<!-- {"label":"Art. 87","id":"LBG40002499","since":"2002-02-07","amended_by":"LGBl. Nr. 22/2002"} -->
 
 Artikel 87
 Unvereinbarkeiten
@@ -877,14 +914,14 @@ Unvereinbarkeiten
 (2) Für die Bürgermeister, ihre Stellvertreter und die Mitglieder des Stadtsenates in den Städten mit eigenem Statut gelten weiters die in bundesgesetzlichen Vorschriften geregelten Unvereinbarkeiten.
 
 ## Art. 88
-<!-- {"label":"Art. 88","id":"LBG12002419","since":"1982-10-04"} -->
+<!-- {"label":"Art. 88","id":"LBG40002500","since":"2002-02-07","amended_by":"LGBl. Nr. 22/2002"} -->
 
 **Artikel 88**
 **Organisation**
 Die Organisation der Gemeindeverwaltung wird durch Landesverfassungsgesetz geregelt.
 
 ## Art. 89
-<!-- {"label":"Art. 89","id":"LBG12002420","since":"1982-10-04"} -->
+<!-- {"label":"Art. 89","id":"LBG40002502","since":"2002-02-07","amended_by":"LGBl. Nr. 22/2002"} -->
 
 VI. ÜBERGANGS- UND SCHLUSSBESTIMMUNGEN
 Artikel 89
@@ -892,7 +929,7 @@ Artikel 89
 Akte der Vollziehung und sonstige Rechtsakte auf Grund des Landes-Verfassungsgesetzes vom 15. Jänner 1926 über die Verfassung des Burgenlandes, LGBl. Nr. 3, zuletzt geändert durch die Landes-Verfassungsgesetznovelle 1979, LGBl. Nr. 32, werden durch dieses Landes-Verfassungsgesetz nicht berührt; dies gilt auch für Wahlen und Bestellungen von Organen des Landes.
 
 ## Art. 90
-<!-- {"label":"Art. 90","id":"LBG12002421","since":"1982-10-04"} -->
+<!-- {"label":"Art. 90","id":"LBG40002506","since":"2002-02-07","amended_by":"LGBl. Nr. 22/2002"} -->
 
 Artikel 90
 Abgabenfreiheit
