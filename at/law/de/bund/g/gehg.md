@@ -1376,7 +1376,7 @@ Die im zweiten Satz angeführten Klassenzahlen erhöhen sich bei der Anwendung a
 (11) Verringert sich die Dienstzulage nach Abs. 10, ohne daß bis zur Versetzung oder den Übertritt in den Ruhestand neuerlich ein Anspruch auf eine solche Dienstzulage entsteht, ist bei der Ermittlung des ruhegenußfähigen Monatsbezuges die Dienstzulage in jenem Ausmaß zu berücksichtigen, in dem sie unmittelbar vor der Anwendung des Abs. 10 gebührt hat.
 
 ## § 58
-<!-- {"label":"§ 58","id":"NOR12108249","since":"1994-01-01","amended_by":"BGBl. Nr. 16/1994"} -->
+<!-- {"label":"§ 58","id":"NOR12109522","since":"1994-09-01","amended_by":"BGBl. Nr. 665/1994"} -->
 
 § 58. (1) Eine Dienstzulage gebührt
 - 1. den Direktorstellvertretern an Höheren Internatsschulen des Bundes,
@@ -1542,7 +1542,7 @@ L 2a 2 L 1
 Die Dienstzulage nach Abs. 1 ist für den Ruhegenuß auch dann anrechenbar, wenn der Lehrer ununterbrochen durch mindestens zehn Jahre in einer den Anspruch auf diese Dienstzulage begründenden Verwendung gestanden ist und der Anspruch erst in den letzten zwei Jahren vor seiner Versetzung oder seinem Übertritt in den Ruhestand weggefallen ist.
 
 ## § 59b
-<!-- {"label":"§ 59b","id":"NOR12108252","since":"1994-01-01","amended_by":"BGBl. Nr. 16/1994"} -->
+<!-- {"label":"§ 59b","id":"NOR12109523","since":"1994-09-01","amended_by":"BGBl. Nr. 665/1994"} -->
 
 § 59b. (1) An Hauptschulen, an Sonderschulen, die nach dem Lehrplan einer Hauptschule geführt werden, und in Polytechnischen Lehrgängen gebührt den Lehrern für die Dauer einer der
 nachstehenden Verwendungen eine Dienstzulage. Die Dienstzulage beträgt für
@@ -1714,16 +1714,24 @@ L 3 2 879 3 019 3 292 3 589 3 888
 (12) Von der Erzieherzulage und dem der Erzieherzulage entsprechenden Teil der Sonderzahlung ist der Pensionsbeitrag zu entrichten.
 
 ## § 61
-<!-- {"label":"§ 61","id":"NOR12106708","since":"1992-09-01","amended_by":"BGBl. Nr. 873/1992"} -->
+<!-- {"label":"§ 61","id":"NOR12108255","since":"1994-09-01","amended_by":"BGBl. Nr. 16/1994"} -->
 
 Vergütung für Mehrdienstleistung
-§ 61. (1) Wird durch dauernde Unterrichtserteilung sowie Einrechnung von Nebenleistungen nach § 9 BLVG und Einrechnung von Erziehertätigkeiten und Aufsichtsführung nach § 10 BLVG das Ausmaß der Lehrverpflichtung überschritten, so gebührt hiefür dem Lehrer an Stelle der in den §§ 16 bis 18 angeführten Nebengebühren eine besondere Vergütung.
+§ 61. (1) Wird durch
+- 1. dauernde Unterrichtserteilung,
+- 2. Einrechnung von Nebenleistungen nach § 9 BLVG,
+- 3. Einrechnung von Erziehertätigkeiten und Aufsichtsführung nach § 10 BLVG sowie
+- 4. Einrechnung von Tätigkeiten in ganztägigen Schulformen nach § 12
+BLVG
+das Ausmaß der Lehrverpflichtung überschritten, so gebührt hiefür dem Lehrer an Stelle der in den §§ 16 bis 18 angeführten Nebengebühren eine besondere Vergütung.
 (2) Bei Lehrern, auf die das BLVG oder § 194 des BDG 1979 anzuwenden ist, sind der Bemessung der Vergütung die Werteinheiten zugrunde zu legen, um die das Ausmaß der Lehrverpflichtung überschritten wird.
 (3) Bei Lehrern, auf die Abs. 2 nicht anzuwenden ist, sind für die Bemessung der Vergütung Mehrleistungswochenstunden nach dem für sie geltenden Höchstausmaß der Lehrverpflichtung mit den Werteinheiten zu berücksichtigen, die sich aus der Teilung der Zahl 21 durch die um 1 erhöhte Wochenstundenzahl des Höchstausmaßes der betreffenden Lehrverpflichtung ergeben.
 (4) Die Vergütung beträgt für jede volle Werteinheit im Monat 6,8 vH des Gehaltes des Lehrers; für die Berechnung dieser Vergütung sind Ergänzungszulagen, Teuerungszulagen, die Dienstalterszulage und die Dienstzulage nach § 58 Abs. 4 bis 8, § 59 Abs. 3 bis 12, § 59a Abs. 1 bis 5a, § 60 und § 85b dem Gehalt zuzurechnen.
 (5) Die Vergütung nach Abs. 1 gebührt auch den Lehrern, die zur Vertretung eines vorübergehend an der Erfüllung seiner lehramtlichen Pflichten oder seiner Erziehertätigkeit gehinderten Lehrers herangezogen werden, wenn der Grund oder unmittelbar aufeinanderfolgende Gründe der Verhinderung länger als drei aufeinanderfolgende Kalendertage besteht beziehungsweise bestehen. Die Vergütung gebührt in diesem Fall ab dem ersten Tag der Vertretung und beträgt für jede Unterrichtsstunde 25 vH der gemäß Abs. 1 bis 4 für den Monat gebührenden Vergütung.
 (6) Abs. 5 gilt für Lehrer, die an Internatsschulen oder Schülerheimen des Bundes oder an gleichartigen Anstalten verwendet werden und die zur Vertretung eines vorübergehend an der Erfüllung seiner Erziehertätigkeit gehinderten Lehrers herangezogen werden, mit der Maßgabe, daß an die Stelle der mehr als dreitägigen Dauer des Grundes oder der Gründe der Verhinderung das Erfordernis mindestens einer vollen Vertretung durch den vertretenden Lehrer während der Dauer dieser Verhinderung tritt. Eine volle Vertretung liegt dann vor, wenn der Lehrer die Vertretung zumindest vom Ende des Vormittagsunterrichtes bis zum Beginn des Nachtdienstes übernimmt.
-(7) Die Vergütung für dauernde Mehrdienstleistungen nach Abs. 1 ist für die Zeit einer nach Abs. 5 oder 6 zu vergütenden Vertretung einzustellen. Dies gilt nicht, soweit die Verhinderung in der Teilnahme an Schulveranstaltungen (§ 13 des Schulunterrichtsgesetzes, BGBl. Nr. 472/1986) oder in der von der Dienstbehörde genehmigten Teilnahme an Fortbildungs- oder Schulungsveranstaltungen begründet ist.
+(6a) Wird ein Lehrer im Betreuungsteil an ganztägigen Schulformen (ausgenommen in der gegenstandsbezogenen Lernzeit) zur Vertretung eines vorübergehend an der Erfüllung seiner Betreuungstätigkeit gehinderten Lehrers herangezogen, so gilt hiefür Abs. 5 mit der Maßgabe, daß an die Stelle der mehr als dreitägigen Dauer des Grundes oder der Gründe der Verhinderung das Erfordernis von mindestens einer vollen Vertretung durch den vertretenden Lehrer während der Dauer dieser Verhinderung tritt. Eine volle Vertretung liegt dann vor, wenn der Lehrer die Vertretung für einen ganzen Nachmittag (ausgenommen die gegenstandsbezogene Lernzeit), mindestens jedoch im Ausmaß von drei Betreuungsstunden, übernimmt.
+(6b) Abs. 6a ist auf Lehrer nicht anzuwenden, denen auf Grund gesetzlicher Bestimmungen solche Vertretungen nur mit Zustimmung des betreffenden Lehrers übertragen werden können.
+(7) Die Vergütung für dauernde Mehrdienstleistungen nach Abs. 1 ist für die Zeit einer nach Abs. 5, 6 oder 6a zu vergütenden Vertretung einzustellen. Dies gilt nicht, soweit die Verhinderung in der Teilnahme an Schulveranstaltungen (§ 13 des Schulunterrichtsgesetzes, BGBl. Nr. 472/1986) oder in der von der Dienstbehörde genehmigten Teilnahme an Fortbildungs- oder Schulungsveranstaltungen begründet ist.
 (8) Die Vergütung nach Abs. 1 gebührt auch Lehrern, die an Internatsschulen oder Schülerheimen des Bundes oder an gleichartigen Anstalten verwendet werden und die vorübergehend - aber nicht zu Vertretungszwecken - zu Mehrdienstleistungen herangezogen werden. Auf das Ausmaß der Vergütung ist Abs. 5 letzter Satz anzuwenden.
 (9) Die Abs. 1 bis 8 sind auf Zeiten, mit denen ein Lehrer, dessen Lehrverpflichtung nach den §§ 50a oder 50b auf die Hälfte herabgesetzt worden ist oder der eine Teilzeitbeschäftigung nach § 15c MSchG oder nach § 8 EKUG in Anspruch nimmt, lediglich das Ausmaß einer auf die Hälfte herabgesetzten - und nicht einer vollen - Lehrverpflichtung überschreitet, mit der Abweichung anzuwenden, daß
 - 1. an die Stelle der im Abs. 4 angeführten Vergütung von 6,8 vH eine Vergütung von 5 vH und
