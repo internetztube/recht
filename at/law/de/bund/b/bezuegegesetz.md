@@ -657,14 +657,12 @@ des Ruhebezuges, der der ruhegenußfähigen Gesamtzeit des Mitgliedes des Europ�
 (2) Zeiträume der früheren Funktionsausübung als Mitglied des Europäischen Parlaments, für die Beiträge einem Land überwiesen worden sind, sind nach Beendigung einer neuerlichen Funktionsausübung als Mitglied des Europäischen Parlaments nur dann bei der Ermittlung des Ruhe(Versorgungs)bezuges zu berücksichtigen, wenn die überwiesenen Beiträge dem Bund vom Land rückerstattet werden.
 
 ## Art. 6 § 44m
-<!-- {"label":"Art. 6 § 44m","id":"NOR12015542","since":"1996-01-01","amended_by":"BGBl. Nr. 820/1995"} -->
+<!-- {"label":"Art. 6 § 44m","id":"NOR12015862","since":"1996-06-01","amended_by":"BGBl. Nr. 201/1996"} -->
 
 Artikel VIb
-§ 44m. Die Bestimmungen über die Festsetzung, die Höhe und die Entrichtung des Pensionssicherungsbeitrages gemäß den §§ 13a bis 13d des Pensionsgesetzes 1965, BGBl. Nr. 340/1965, sind mit folgenden Maßgaben anzuwenden:
-- 1. An die Stelle des Ausdrucks ,monatlich wiederkehrende Geldleistungen nach diesem Bundesgesetz' tritt der Ausdruck „monatlich wiederkehrende Geldleistungen nach den Art. IV bis VIa dieses Bundesgesetzes''.
-- 2. Der für Ansprüche nach Z 1 zu leistende Pensionssicherungsbeitrag erhöht sich für die Zeit
-  - a) vom 1. Jänner 1995 bis zum 31. Dezember 1995 um 5,49%,
-  - b) vom 1. Jänner 1996 bis zum 31. Dezember 1996 um 3,99% der Bemessungsgrundlage.
+§ 44m. Die Bestimmungen über den Beitrag gemäß § 13a des Pensionsgesetzes 1965, BGBl. Nr. 340/1965, sind mit folgenden Maßgaben anzuwenden:
+- 1. An die Stelle des Ausdrucks „monatlich wiederkehrende Geldleistungen nach diesem Bundesgesetz'' tritt der Ausdruck „monatlich wiederkehrende Geldleistungen nach den Art. IV bis VIa dieses Bundesgesetzes''.
+- 2. Der für Ansprüche nach Z 1 zu leistende Beitrag erhöht sich für die Zeit vom 1. Jänner 1996 bis zum 31. Dezember 1996 um 3,99% der Bemessungsgrundlage.
 
 ## Art. 7 § 45
 <!-- {"label":"Art. 7 § 45","id":"NOR12015863","since":"1996-05-01","amended_by":"BGBl. Nr. 201/1996"} -->
