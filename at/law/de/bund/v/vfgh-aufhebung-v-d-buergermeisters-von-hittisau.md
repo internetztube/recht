@@ -1,0 +1,18 @@
+---
+title: "VfGH-Aufhebung V d. Bürgermeisters von Hittisau"
+short: "VfGH-Aufhebung V d. Bürgermeisters von Hittisau"
+type: "kundmachungen"
+first_published: "BGBl. Nr. 659/1986"
+source_id: "10000837"
+country: "at"
+level: "bund"
+language: "de"
+language_status: "official"
+---
+
+# VfGH-Aufhebung V d. Bürgermeisters von Hittisau
+
+## Art. 1
+<!-- {"label":"Art. 1","id":"NOR12011450","since":"1986-12-13"} -->
+
+Der Verfassungsgerichtshof hat mit Erkenntnis vom 27. September 1986, V 13/86-8, dem Bundesminister für Handel, Gewerbe und Industrie zugestellt am 13. November 1986, die Verordnung des Bürgermeisters der Gemeinde Hittisau vom 7. Oktober 1982, mit welcher, gestützt auf § 52 Abs. 4 der Gewerbeordnung 1973 in der Fassung der Gewerbeordnungs-Novelle 1981, BGBl. Nr. 619, die Ausübung gewerblicher Tätigkeiten mittels Automaten, die erfahrungsgemäß besonders auf die Inanspruchnahme durch unmündige Minderjährige ausgerichtet sind, untersagt wird, als gesetzwidrig aufgehoben.
