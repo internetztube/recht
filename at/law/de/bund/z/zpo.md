@@ -1585,15 +1585,15 @@ Sonntagsruhe und verhandlungsfreie Zeit
 ## § 224
 <!-- {"label":"§ 224","id":"NOR40057883","since":"2005-01-01"} -->
 
-§ 224. (1) Ferialsachen sind:
+§224. (1) Ferialsachen sind:
 - 1. Wechselstreitigkeiten;
 - 2. Streitigkeiten über die Fortsetzung eines angefangenen Baues;
 - 3. Streitigkeiten wegen Störung des Besitzstandes bei Sachen und bei Rechten, wenn das Klagebegehren nur auf den Schutz und die Wiederherstellung des letzten Besitzstandes gerichtet ist;
-- 4. Streitigkeiten über die Vaterschaft zu einem unehelichen Kind und über die dessen Vater der Mutter und dem Kind gegenüber gesetzlich obliegenden Pflichten und sonstige Streitigkeiten über den aus dem Gesetz gebührenden Unterhalt;
-- 5. die in den §§ 35 bis 37 EO bezeichneten Streitigkeiten;
+- 4. Streitigkeiten über die dem Vater eines unehelichen Kindes gegenüber der Mutter des Kindes gesetzlich obliegenden Pflichten und Streitigkeiten über den aus dem Gesetz gebührenden Unterhalt;
+- 5. die in den §§35 bis 37 EO bezeichneten Streitigkeiten;
 - 6. Anträge auf Bewilligung, Einschränkung oder Aufhebung von einstweiligen Verfügungen;
 - 7. Verfahrenshilfesachen.
-(2) Der Vorsitzende des Senates oder der Einzelrichter, dem eine Rechtssache zugewiesen ist, kann andere als die im Abs. 1 genannten Sachen auf Antrag einer Partei zur Ferialsache erklären, wenn es ihre Dringlichkeit erfordert. Der Ausspruch, durch den eine Sache zur Ferialsache erklärt wird, bezieht sich immer nur auf die schon laufende, wenn er jedoch außerhalb der verhandlungsfreien Zeit gefasst wird, auf die nächstfolgende verhandlungsfreie Zeit. Der Beschluß, mit dem eine Sache zur Ferialsache erklärt oder mit dem ein darauf hinzielender Antrag abgewiesen wird, kann durch ein Rechtsmittel nicht angefochten werden.
+(2) Der Vorsitzende des Senates oder der Einzelrichter, dem eine Rechtssache zugewiesen ist, kann andere als die im Abs.1 genannten Sachen auf Antrag einer Partei zur Ferialsache erklären, wenn es ihre Dringlichkeit erfordert. Der Ausspruch, durch den eine Sache zur Ferialsache erklärt wird, bezieht sich immer nur auf die schon laufende, wenn er jedoch außerhalb der verhandlungsfreien Zeit gefasst wird, auf die nächstfolgende verhandlungsfreie Zeit. Der Beschluß, mit dem eine Sache zur Ferialsache erklärt oder mit dem ein darauf hinzielender Antrag abgewiesen wird, kann durch ein Rechtsmittel nicht angefochten werden.
 
 ## § 225
 <!-- {"label":"§ 225","id":"NOR40030207","since":"2003-01-01"} -->
