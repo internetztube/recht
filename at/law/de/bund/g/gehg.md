@@ -88,8 +88,8 @@ Auszahlung
 <!-- {"label":"§ 8","id":"NOR40120942","since":"2004-01-01","amended_by":"BGBl. I Nr. 82/2010"} -->
 
 **Vorrückung**
-§ 8. (1) Der Beamte rückt nach jeweils zwei Jahren in die nächsthöhere für ihn vorgesehene Gehaltsstufe vor. Für die Vorrückung ist, soweit im folgenden nichts anderes bestimmt ist, der Vorrückungsstichtag maßgebend.
-(2) Die Vorrückung findet an dem auf die Vollendung des zweijährigen Zeitraumes folgenden 1. Jänner oder 1. Juli statt (Vorrückungstermin), sofern sie nicht an diesem Tage aufgeschoben oder gehemmt ist. Die zweijährige Frist gilt auch dann als am Vorrückungstermin vollstreckt, wenn sie vor dem Ablauf des dem Vorrückungstermin folgenden 31. März beziehungsweise 30. September endet.
+§ 8. (1) Für die Vorrückung ist der Vorrückungsstichtag maßgebend. Soweit im Folgenden nichts anderes bestimmt ist, beträgt der für die Vorrückung in die zweite in jeder Verwendungsgruppe in Betracht kommende Gehaltsstufe erforderliche Zeitraum fünf Jahre, ansonsten zwei Jahre.
+(2) Die Vorrückung findet an dem auf die Vollendung des zwei- oder fünfjährigen Zeitraumes folgenden 1. Jänner oder 1. Juli statt (Vorrückungstermin), sofern sie nicht an diesem Tage aufgeschoben oder gehemmt ist. Die zwei- oder fünfjährige Frist gilt auch dann als am Vorrückungstermin vollstreckt, wenn sie vor dem Ablauf des dem Vorrückungstermin folgenden 31. März beziehungsweise 30. September endet.
 (3) Der Beamte, dessen Übertritt in den Ruhestand durch die Bundesregierung aufgeschoben worden ist, rückt nach dem Ablauf des Jahres, in dem er das 65. Lebensjahr vollendet hat, nicht mehr vor, wenn er die Anwartschaft auf den vollen Ruhegenuß bereits erlangt hat.
 
 ## § 10
@@ -117,11 +117,16 @@ bis längstens zum Beginn der Schulpflicht des betreffenden Kindes gewährt word
 <!-- {"label":"§ 12","id":"NOR40120950","since":"2004-01-01","amended_by":"BGBl. I Nr. 82/2010"} -->
 
 **Vorrückungsstichtag**
-§ 12. (1) Der Vorrückungsstichtag ist dadurch zu ermitteln, daß - unter Ausschluß der vor der Vollendung des 18. Lebensjahres liegenden Zeiten und unter Beachtung der einschränkenden Bestimmungen der Abs. 4 bis 8 - dem Tag der Anstellung vorangesetzt werden:
+§ 12. (1) Der Vorrückungsstichtag ist dadurch zu ermitteln, dass Zeiten nach dem 30. Juni des Jahres, in dem nach der Aufnahme in die erste Schulstufe neun Schuljahre absolviert worden sind oder worden wären, unter Beachtung der einschränkenden Bestimmungen der Abs. 4 bis 8 dem Tag der Anstellung vorangesetzt werden:
 - 1. die im Abs. 2 angeführten Zeiten zur Gänze,
-- 2. sonstige Zeiten,
-  - a) die die Erfordernisse der Abs. 3 oder 3a erfüllen, zur Gänze,
-  - b) die die Erfordernisse der Abs. 3 oder 3a nicht erfüllen, soweit sie insgesamt drei Jahre nicht übersteigen, zur Hälfte.
+- 2. sonstige Zeiten, die
+  - a) die Erfordernisse der Abs. 3 oder 3a erfüllen, zur Gänze,
+  - b) die die Erfordernisse der Abs. 3 oder 3a nicht erfüllen,
+    - aa) bis zu 3 Jahren zur Gänze und
+    - bb) bis zu weiteren 3 Jahren zur Hälfte.
+(1a) Das Ausmaß der gemäß Abs. 1 Z 2 lit. b sublit. aa und Abs. 2 Z 6 voran gesetzten Zeiten und der gemäß Abs. 2 Z 4 lit. d voran gesetzten Lehrzeiten darf insgesamt drei Jahre nicht übersteigen. Wurde jedoch
+- 1. eine Ausbildung gemäß Abs. 2 Z 6 abgeschlossen, die auf Grund der jeweiligen schulrechtlichen Vorschriften mehr als zwölf Schulstufen erforderte, so verlängert sich dieser Zeitraum um ein Jahr für jede über zwölf hinaus gehende Schulstufe;
+- 2. eine Lehre gemäß Abs. 2 Z 4 lit. d abgeschlossen, die auf Grund der jeweiligen Vorschriften eine Lehrzeit von mehr als 36 Monaten erforderte, so verlängert sich dieser Zeitraum um einen Monat für jeden über 36 Monate hinaus gehenden Monat der Lehrzeit.
 (2) Gemäß Abs. 1 Z 1 sind voranzusetzen:
 - 1. die Zeit, die
   - a) in einem Dienstverhältnis zu einer inländischen Gebietskörperschaft oder zu einem inländischen Gemeindeverband oder
@@ -136,7 +141,7 @@ zurückgelegt worden ist;
   - a) des Unterrichtspraktikums im Sinne des Unterrichtspraktikumsgesetzes, BGBl. Nr. 145/1988, oder der Einführung in das praktische Lehramt,
   - b) der Gerichtspraxis (Rechtspraktikantenzeit),
   - c) der nach dem Ärztegesetz 1998, BGBl. I Nr. 169, zur ärztlichen Berufsausübung vorgeschriebenen praktischen Tätigkeit an einer zugelassenen Ausbildungsstätte,
-  - d) der Eignungsausbildung nach den §§ 2b bis 2d des Vertragsbedienstetengesetzes 1948, BGBl. Nr. 86, oder in einem Ausbildungsverhältnis zu einer inländischen Gebietskörperschaft als Lehrling,
+  - d) der Eignungsausbildung nach den §§ 2b bis 2d VBG in der bis zum Ablauf des 31. Dezember 2003 geltenden Fassung, des Verwaltungspraktikums gemäß Abschnitt Ia VBG, oder in einem Ausbildungsverhältnis zu einer inländischen Gebietskörperschaft als Lehrling,
   - e) einer Tätigkeit oder Ausbildung bei einer inländischen Gebietskörperschaft, soweit auf sie die arbeitsmarktpolitischen Förderungsmaßnahmen des Arbeitsmarktförderungsgesetzes, BGBl. Nr. 31/1969, anzuwenden waren,
   - f) einer Tätigkeit als Wissenschaftlicher (Künstlerischer) Mitarbeiter (in Ausbildung) gemäß § 6 des Bundesgesetzes über die Abgeltung von wissenschaftlichen und künstlerischen Tätigkeiten an Universitäten und Universitäten der Künste, BGBl. Nr. 463/1974,
   - g) in einem Dienstverhältnis, das im Rahmen der Rechtsfähigkeit einer inländischen öffentlichen Universität oder inländischen öffentlichen Universität der Künste, der Akademie der Wissenschaften, der Österreichischen Nationalbibliothek oder einer sonstigen wissenschaftlichen Einrichtung gemäß Forschungsorganisationsgesetz, BGBl. Nr. 341/1981, oder eines Bundesmuseums oder des Österreichischen Patentamtes eingegangen worden ist;
@@ -155,22 +160,26 @@ bis zu dem Zeitpunkt, an dem der Beamte den Abschluß dieser Ausbildung auf Grun
   - b) eines abgeschlossenen Studiums an einer Universität oder Hochschule bis zum Ausmaß der in lit. a vorgesehenen Zeit, wenn der Beamte der Verwendungsgruppe L 2a 2 oder L 2a 1 angehört und das Hochschulstudium gemäß Anlage 1 zum BDG 1979 als alternatives Ernennungserfordernis zum Studium an einer Akademie vorgesehen ist;
 - 8. die Zeit eines abgeschlossenen Studiums an einer Universität (wissenschaftlichen Hochschule), Universität der Künste, Kunsthochschule oder einer staatlichen Kunstakademie, das für den Beamten in einer der Verwendungsgruppen A 1, A, L PA, L 1,
 M BO 1, M ZO 1, H 1, PT 1 oder PT 2 (mit Hochschulbildung) oder für einen Richteramtsanwärter, Richter, Staatsanwalt oder Universitätsassistenten Ernennungserfordernis gewesen ist.
-(2a) Die Anrechnung eines Studiums gemäß Abs. 2 Z 8 umfaßt
-- 1. bei Studien, auf die ausschließlich das Universitäts-Studiengesetz (UniStG), BGBl. I Nr. 48/1997, und die auf Grund des UniStG zu beschließenden Studienpläne anzuwenden sind, höchstens die in der Anlage 1 UniStG für die betreffende Studienrichtung vorgesehene Studiendauer,
-- 2. bei Studien, auf die das Allgemeine Hochschul-Studiengesetz, BGBl. Nr. 177/1966, und die nach ihm erlassenen besonderen Studiengesetze anzuwenden sind, und bei Studien, auf die die nach dem Allgemeinen Hochschul-Studiengesetz erlassenen besonderen Studiengesetze auf Grund des § 77 Abs. 2 UniStG anzuwenden sind, höchstens die in den besonderen Studiengesetzen und Studienordnungen für die betreffende Studienrichtung oder den betreffenden Studienzweig vorgesehene Studiendauer,
-- 3. bei Studien, auf die weder Z 1 noch Z 2 zutrifft, höchstens das in der Anlage 1 festgesetzte Ausmaß.
-(2b) Hat der Beamte nach einem Diplomstudium, auf das das UniStG oder das Allgemeine Hochschul-Studiengesetz anzuwenden war, das zugehörige Doktoratsstudium erfolgreich abgeschlossen und
-  - 1. a) war auf dieses Doktoratsstudium weder das UniStG noch das Allgemeine Hochschul-Studiengesetz anzuwenden oder
+(2a) Die Anrechnung eines Studiums gemäß Abs. 2 Z 8 umfasst
+- 1. bei Bakkalaureats- und Magisterstudien, auf die ausschließlich das Universitätsgesetz 2002, BGBl. I Nr. 120/2002, anzuwenden ist, höchstens die Studiendauer, die sich bei Teilung der in den für die betreffenden Bakkalaureats- und Magisterstudien erlassenen Curricula insgesamt vorgesehenen ECTS-Anrechnungspunkte durch 60 ergibt. Sollten Curricula einer inländischen Universität für die Bakkalaureats- und Magisterstudien der entsprechenden Studienrichtung insgesamt eine geringere Anzahl an ECTS-Anrechnungspunkten vorsehen, so sind diese durch 60 zu teilen;
+- 2. bei Diplomstudien gemäß § 54 Abs. 2 des Universitätsgesetzes 2002, die in der Anlage 1 des Universitäts-Studiengesetzes (UniStG), BGBl. I Nr. 48/1997, für die betreffende Studienrichtung vorgesehene Studiendauer;
+- 3. bei Studien, auf die ausschließlich das Universitäts-Studiengesetz (UniStG) und die auf Grund des UniStG zu beschließenden Studienpläne anzuwenden sind, höchstens die in der Anlage 1 UniStG für die betreffende Studienrichtung vorgesehene Studiendauer;
+- 4. bei Studien, auf die das Allgemeine Hochschul-Studiengesetz, BGBl. Nr. 177/1966, und die nach ihm erlassenen besonderen Studiengesetze anzuwenden sind, und bei Studien, auf die die nach dem Allgemeinen Hochschul-Studiengesetz erlassenen besonderen Studiengesetze auf Grund des § 77 Abs. 2 UniStG anzuwenden sind, höchstens die in den besonderen Studiengesetzen und Studienordnungen für die betreffende Studienrichtung oder den betreffenden Studienzweig vorgesehene Studiendauer;
+- 5. bei Doktoratsstudien, für die die Zulassung aufgrund eines fachlich in Frage kommenden Fachhochschul-Diplomstudienganges oder Fachhochschul-Magisterstudienganges oder eines anderen gleichwertigen Studiums an einer anerkannten inländischen oder ausländischen postsekundären Bildungseinrichtung erfolgte, höchstens die Studiendauer, die sich aufgrund der Z 1 bis Z 4 ergeben würde;
+- 6. bei Studien, auf die keine der Z 1 bis Z 5 zutrifft, höchstens das in der Anlage 1 festgesetzte Ausmaß.
+(2b) Hat der Beamte nach einem Diplomstudium, auf das das Universitätsgesetz 2002, das UniStG oder das Allgemeine Hochschul-Studiengesetz anzuwenden war, das zugehörige Doktoratsstudium erfolgreich abgeschlossen und
+  - 1. a) war auf dieses Doktoratsstudium weder das Universitätsgesetz 2002, das UniStG noch das Allgemeine Hochschul-Studiengesetz anzuwenden oder
   - b) wird die Dauer des Doktoratsstudiums in den Studienvorschriften nicht genau festgelegt,
 ist gemäß Abs. 2 Z 8 die tatsächliche Dauer des Doktoratsstudiums bis zum Höchstausmaß von einem Jahr,
 - 2. wird die Dauer des Doktoratsstudiums in den Studienvorschriften genau festgelegt, ist gemäß Abs. 2 Z 8 die tatsächliche Dauer des Doktoratsstudiums bis zu der in den Studienvorschriften festgelegten Dauer
 für die Ermittlung des Vorrückungsstichtages zu berücksichtigen.
-(2c) Hat der Beamte nach einem Diplomstudium, auf das weder das UniStG noch das Allgemeine Hochschul-Studiengesetz anzuwenden war, das zugehörige Doktoratsstudium erfolgreich abgeschlossen, zählen beide Studien gemeinsam auf das in der Anlage zu Abs. 2a Z 3 vorgesehene Höchstausmaß.
-(2d) Das Doktoratsstudium ist gemäß Abs. 2 Z 8 in der nach den Abs. 2b oder 2c maßgebenden Dauer auch dann zu berücksichtigen, wenn die Ernennungserfordernisse lediglich den Abschluß des entsprechenden Diplomstudiums vorschreiben.
+(2c) Hat der Beamte nach einem Diplomstudium, auf das weder das Universitätsgesetz 2002, das UniStG noch das Allgemeine Hochschul-Studiengesetz anzuwenden war, das zugehörige Doktoratsstudium erfolgreich abgeschlossen, zählen beide Studien gemeinsam auf das in der Anlage zu Abs. 2a Z 3 vorgesehene Höchstausmaß.
+(2d) Das Doktoratsstudium ist gemäß Abs. 2 Z 8 in der nach den Abs. 2b oder 2c maßgebenden Dauer auch dann zu berücksichtigen, wenn die Ernennungserfordernisse lediglich den Abschluß des entsprechenden Diplom- oder Magisterstudiums vorschreiben.
 (2e) Bei der Berücksichtigung von Studienzeiten nach Abs. 2 Z 8 gilt als Laufzeit des Sommersemesters die Zeit vom 1. Jänner bis zum 30. Juni, als Laufzeit des Wintersemesters die Zeit vom 1. Juli bis zum 31. Dezember. Hat das Studium mit einem Trimester begonnen, so ist als Beginn des Studiums, wenn das erste Trimester ein Sommer- oder Herbsttrimester war, der 1. Juli, wenn das erste Trimester ein Wintertrimester war, der 1. Jänner des betreffenden Jahres anzusehen.
 (2f) Soweit Abs. 2 die Berücksichtigung von Dienstzeiten oder Zeiten im Lehrberuf von der Zurücklegung bei einer inländischen Gebietskörperschaft, einer inländischen Schule oder sonst genannten inländischen Einrichtung abhängig macht, sind diese Zeiten auch dann zur Gänze für den Vorrückungsstichtag zu berücksichtigen, wenn sie
 - 1. nach dem 7. November 1968 bei einer vergleichbaren Einrichtung eines Staates zurückgelegt worden sind, der oder dessen Rechtsnachfolger nunmehr Mitgliedstaat des Europäischen Wirtschaftsraumes ist, oder
-- 2. nach dem 31. Dezember 1979 bei einer vergleichbaren Einrichtung des Staates zurückgelegt worden sind, mit dem das Assoziierungsabkommen vom 29. 12. 1964, 1229/1964, geschlossen worden ist.
+- 2. nach dem 31. Dezember 1979 bei einer vergleichbaren Einrichtung des Staates zurückgelegt worden sind, mit dem das Assoziierungsabkommen vom 29. 12. 1964, 1229/1964, geschlossen worden ist, oder
+- 3. nach dem 1. Juni 2002 bei einer vergleichbaren Einrichtung der Schweiz (Abkommen zwischen der Europäischen Gemeinschaft und ihren Mitgliedstaaten einerseits und der Schweizerischen Eidgenossenschaft andererseits über die Freizügigkeit, BGBl. III Nr. 133/2002) zurückgelegt worden sind.
 (3) Zeiten gemäß Abs. 1 Z 2, in denen der Beamte eine Tätigkeit ausgeübt oder ein Studium betrieben hat, können im öffentlichen Interesse insoweit zur Gänze berücksichtigt werden, als die Tätigkeit oder das Studium für die erfolgreiche Verwendung des Beamten von besonderer Bedeutung ist. Solche Zeiten können jedoch höchstens in folgendem Ausmaß zur Gänze berücksichtigt werden:
 - 1. in den Verwendungsgruppen A 1, A 2 oder in gleichwertigen Verwendungsgruppen fünf Jahre,
 - 2. in den Verwendungsgruppen A 3 oder in gleichwertigen Verwendungsgruppen drei Jahre und
@@ -1157,27 +1166,26 @@ Richteramtsanwärter und Richter
 ## § 42
 <!-- {"label":"§ 42","id":"NOR40120954","since":"2004-01-01","amended_by":"BGBl. I Nr. 82/2010"} -->
 
-UNTERABSCHNITT B
-Staatsanwälte
--------------
-Gehalt des Staatsanwaltes
-§ 42. (1) Das Gehalt des Staatsanwaltes wird durch die Gehaltsgruppe und in ihr durch die Gehaltsstufe bestimmt. Es beträgt:
-__________________________________________________
-in der Gehaltsgruppe
-in der __________________________________
-Gehaltsstufe St 1 St 2 St 3
-__________________________________
+**UNTERABSCHNITT B**
+**Staatsanwälte**
+**Gehalt des Staatsanwaltes**
+§42. (1) Das Gehalt des Staatsanwaltes wird durch die Gehaltsgruppe und in ihr durch die Gehaltsstufe bestimmt. Es beträgt:
+_____________________________________________________
+In der Gehaltsgruppe
+in der __________________________________________
+Gehalts- St 1 St 2 St 3
+stufe __________________________________________
 Euro
-__________________________________________________
-1 3075,5 - -
-2 3503,5 - -
-3 3892,5 - -
-4 4281,6 4569,5 -
-5 4670,7 5036,3 6125,6
-6 5020,7 5503,2 6670,3
-7 5293,1 5970,1 7215,1
-8 5526,6 6398,0 8091,9
-Ein festes Gehalt gebührt dem Leiter der Generalprokuratur im Ausmaß von 9 104,4 €.
+_____________________________________________________
+1 3132,4 - -
+2 3568,3 - -
+3 3964,5 - -
+4 4360,8 4654,0 -
+5 4757,1 5129,5 6238,9
+6 5113,6 5605,0 6793,7
+7 5391,0 6080,5 7348,6
+8 5628,8 6516,4 8241,6
+Ein festes Gehalt gebührt dem Leiter der Generalprokuratur im Ausmaß von 9 272,8€.
 (2) Es haben Anspruch auf ein Gehalt der
 - 1. Gehaltsgruppe St 1:
   - a) Staatsanwälte für den Sprengel der Oberstaatsanwaltschaft (Sprengelstaatsanwälte),
@@ -1192,11 +1200,11 @@ Ein festes Gehalt gebührt dem Leiter der Generalprokuratur im Ausmaß von 9 104
 - 3. Gehaltsgruppe St 3:
   - a) Stellvertreter des Leiters der Generalprokuratur,
   - b) Erste Stellvertreter des Leiters der Generalprokuratur.
-(3) Die Gehaltsstufe und der Vorrückungstermin bestimmen sich nach der für die Vorrückung in höhere Bezüge maßgebenden Dienstzeit; die Gehaltsstufe 2 fällt nach einer gemäß § 8 Abs. 2 gerundeten Dienstzeit von acht Jahren an. Für die weiteren Vorrückungen ist § 8 Abs. 1 und 2 mit der Maßgabe anzuwenden, daß anstelle eines zweijährigen Zeitraumes ein vierjähriger Zeitraum erforderlich ist.
+(3) Die Gehaltsstufe und der Vorrückungstermin bestimmen sich nach der für die Vorrückung in höhere Bezüge maßgebenden Dienstzeit; die Gehaltsstufe 2 fällt nach einer gemäß §8 Abs.2 gerundeten Dienstzeit von elf Jahren an. Für die weiteren Vorrückungen ist §8 Abs.1 und 2 mit der Maßgabe anzuwenden, daß anstelle eines zweijährigen Zeitraumes ein vierjähriger Zeitraum erforderlich ist.
 (4) Mit dem Gehalt sind alle mengenmäßigen und zeitlichen Mehrleistungen abgegolten. Ausgenommen sind bei Staatsanwälten der Gehaltsgruppe St 1 Nebengebühren für Journaldienste, für Rufbereitschaft und für die Dienstleistungen auf Grund einer Inanspruchnahme im Rahmen der Rufbereitschaft.
-(5) Durch die Ernennung eines Staatsanwaltes zum Staatsanwalt einer anderen Gehaltsgruppe ändern sich, sofern sich nicht aus Abs. 6 oder 7 anderes ergibt, die Gehaltsstufe und der Vorrückungstermin nicht.
-(6) Abweichend vom Abs. 5 gebührt dem Staatsanwalt, der in eine höhere Gehaltsgruppe ernannt wird und die in dieser Gehaltsgruppe vorgesehene Anfangsgehaltsstufe noch nicht erreicht hat, die Anfangsgehaltsstufe der neuen Gehaltsgruppe. Eine Vorrückung in die nächsthöhere Gehaltsstufe erfolgt in der Gehaltsgruppe St 2 nach Maßgabe des Abs. 3, in der Gehaltsgruppe St 3 nach Maßgabe des § 8 Abs. 2 vier Jahre nach der Ernennung. Bei späterer Ernennung auf eine Planstelle der Gehaltsgruppe St 1 oder St 2 gebühren die Gehaltsstufe und der Vorrückungstermin, die sich aus Abs. 3 ergeben.
-(7) Dem Leiter der Oberstaatsanwaltschaft, dem Ersten Stellvertreter des Leiters der Oberstaatsanwaltschaft und dem Leiter der Staatsanwaltschaft gebührt zumindest das Gehalt der Gehaltsstufe 7. Die Vorrückung in die Gehaltsstufe 8 erfolgt nach Maßgabe des Abs. 3. Bei einer Ernennung auf eine nicht in diesem Absatz genannte Planstelle der Gehaltsgruppen I bis III gebühren ihm die Gehaltsstufe und der Vorrückungstermin, die sich aus Abs. 3 ergeben.
+(5) Durch die Ernennung eines Staatsanwaltes zum Staatsanwalt einer anderen Gehaltsgruppe ändern sich, sofern sich nicht aus Abs.6 oder 7 anderes ergibt, die Gehaltsstufe und der Vorrückungstermin nicht.
+(6) Abweichend vom Abs.5 gebührt dem Staatsanwalt, der in eine höhere Gehaltsgruppe ernannt wird und die in dieser Gehaltsgruppe vorgesehene Anfangsgehaltsstufe noch nicht erreicht hat, die Anfangsgehaltsstufe der neuen Gehaltsgruppe. Eine Vorrückung in die nächsthöhere Gehaltsstufe erfolgt in der Gehaltsgruppe St 2 nach Maßgabe des Abs.3, in der Gehaltsgruppe St 3 nach Maßgabe des §8 Abs.2 vier Jahre nach der Ernennung. Bei späterer Ernennung auf eine Planstelle der Gehaltsgruppe St 1 oder St 2 gebühren die Gehaltsstufe und der Vorrückungstermin, die sich aus Abs.3 ergeben.
+(7) Dem Leiter der Oberstaatsanwaltschaft, dem Ersten Stellvertreter des Leiters der Oberstaatsanwaltschaft und dem Leiter der Staatsanwaltschaft gebührt zumindest das Gehalt der Gehaltsstufe 7. Die Vorrückung in die Gehaltsstufe 8 erfolgt nach Maßgabe des Abs.3. Bei einer Ernennung auf eine nicht in diesem Absatz genannte Planstelle der Gehaltsgruppen I bis III gebühren ihm die Gehaltsstufe und der Vorrückungstermin, die sich aus Abs.3 ergeben.
 
 ## § 43
 <!-- {"label":"§ 43","id":"NOR12116550","since":"1999-01-01"} -->
@@ -3442,46 +3450,54 @@ vorgesehene Wertsicherung.
 ## § 113
 <!-- {"label":"§ 113","id":"NOR40121817","since":"2004-01-01","amended_by":"BGBl. I Nr. 82/2010"} -->
 
-Vorrückungsstichtag
-§ 113. (1) Ist ein früheres Bundesdienstverhältnis des Beamten beendet worden, weil die Einrichtung, in der er tätig war, aus dem Bund ausgegliedert worden ist, und hat der Beamte im Rahmen eines Dienstverhältnisses weiterhin an derselben Einrichtung Dienst versehen, so ist die Zeit dieses späteren Dienstverhältnisses bei der Festsetzung des Vorrückungsstichtages bis zum Höchstausmaß von drei Jahren wie eine Dienstzeit zu einer inländischen Gebietskörperschaft zu behandeln.
-(2) Eine Berücksichtigung nach Abs. 1 ist ausgeschlossen, wenn
+**Vorrückungsstichtag**
+§113. (1) Ist ein früheres Bundesdienstverhältnis des Beamten beendet worden, weil die Einrichtung, in der er tätig war, aus dem Bund ausgegliedert worden ist, und hat der Beamte im Rahmen eines Dienstverhältnisses weiterhin an derselben Einrichtung Dienst versehen, so ist die Zeit dieses späteren Dienstverhältnisses bei der Festsetzung des Vorrückungsstichtages bis zum Höchstausmaß von drei Jahren wie eine Dienstzeit zu einer inländischen Gebietskörperschaft zu behandeln.
+(2) Eine Berücksichtigung nach Abs.1 ist ausgeschlossen, wenn
 - 1. dem Beamten aus Anlaß der Ausgliederung die Möglichkeit eingeräumt worden ist, seinen Dienst in der ausgegliederten Einrichtung weiterhin im Rahmen eines Bundesdienstverhältnisses auszuüben, und er sich für die Beendigung des Bundesdienstverhältnisses entschieden hat oder
 - 2. der Beamte beim Ausscheiden aus dem Bundesdienst eine Abfertigung erhalten und diese dem Bund nicht zurückgezahlt hat.
-(3) Sofern in diesem Bundesgesetz von höheren Lehranstalten gesprochen wird, sind darunter für die Zeit vor dem Wirksamwerden des Schulorganisationsgesetzes, BGBl. Nr. 242/1962, mittlere Lehranstalten bzw. Mittelschulen, wie Gymnasien, Realgymnasien, Realschulen, Frauenoberschulen, Arbeitermittelschulen, Aufbaumittelschulen, Bundeserziehungsanstalten, Lehrer- und Lehrerinnenbildungsanstalten, Bildungsanstalten für Lehrer für den hauswirtschaftlichen oder für den gewerblichen Fachunterricht, Handelsakademien, höhere Abteilungen an den technischen und gewerblichen Lehranstalten, Lehranstalten für Frauenberufe und höhere land- und forstwirtschaftliche Lehranstalten zu verstehen.
-(4) (Anm.: aufgehoben durch BGBl. I Nr 119/2002)
+(3) Sofern in diesem Bundesgesetz von höheren Lehranstalten gesprochen wird, sind darunter für die Zeit vor dem Wirksamwerden des Schulorganisationsgesetzes, BGBl. Nr.242/1962, mittlere Lehranstalten bzw. Mittelschulen, wie Gymnasien, Realgymnasien, Realschulen, Frauenoberschulen, Arbeitermittelschulen, Aufbaumittelschulen, Bundeserziehungsanstalten, Lehrer- und Lehrerinnenbildungsanstalten, Bildungsanstalten für Lehrer für den hauswirtschaftlichen oder für den gewerblichen Fachunterricht, Handelsakademien, höhere Abteilungen an den technischen und gewerblichen Lehranstalten, Lehranstalten für Frauenberufe und höhere land- und forstwirtschaftliche Lehranstalten zu verstehen.
+(4) (Anm.: aufgehoben durch BGBl.I Nr 119/2002)
 (5) Auf Beamte, die
-- 1. vor dem 1. Mai 1995 in ein Dienstverhältnis zu einer inländischen Gebietskörperschaft eingetreten sind und
+- 1. vor dem 1.Mai 1995 in ein Dienstverhältnis zu einer inländischen Gebietskörperschaft eingetreten sind und
 - 2. seither ohne Unterbrechung in einem Dienstverhältnis oder in mehreren Dienstverhältnissen zu einer inländischen Gebietskörperschaft oder zu einer ausgegliederten Einrichtung des Bundes gestanden sind,
-sind die Regelungen des § 12 über die Berücksichtigung sonstiger Zeiten in der bis zum Ablauf des 30. April 1995 geltenden Fassung weiterhin anzuwenden. Ausschließlich durch arbeitsfreie Tage bewirkte Unterbrechungen gelten nicht als Unterbrechung im Sinne der Z 2.
-(6) Für die Anwendung des Abs. 5 sind folgende Beschäftigungs- und Ausbildungsverhältnisse zum Bund einem Dienstverhältnis zu einer inländischen Gebietskörperschaft gleichgestellt:
-- 1. Wehrdienst als Zeitsoldat nach § 23 WG 2001,
-- 2. Teilnahme an der Eignungsausbildung nach § 2b des Vertragsbedienstetengesetzes 1948,
+sind die Regelungen des §12 über die Berücksichtigung sonstiger Zeiten in der bis zum Ablauf des 30.April 1995 geltenden Fassung weiterhin anzuwenden. Ausschließlich durch arbeitsfreie Tage bewirkte Unterbrechungen gelten nicht als Unterbrechung im Sinne der Z2.
+(6) Für die Anwendung des Abs.5 sind folgende Beschäftigungs- und Ausbildungsverhältnisse zum Bund einem Dienstverhältnis zu einer inländischen Gebietskörperschaft gleichgestellt:
+- 1. Wehrdienst als Zeitsoldat nach §23 WG2001,
+- 2. Teilnahme an der Eignungsausbildung nach §2b VBG in der bis zum Ablauf des 31.Dezember 2003 geltenden Fassung,
 - 3. Verwendung im Unterrichtspraktikum im Sinne des Unterrichtspraktikumsgesetzes,
-- 4. Tätigkeit als Lehrbeauftragter im Sinne des § 2a Abs. 1 des Bundesgesetzes über die Abgeltung von Lehr- und Prüfungstätigkeiten an Hochschulen, wenn
-  - a) diesen Lektoren und Lehrbeauftragten bereits seit dem 1. Jänner 1991 ununterbrochen remunerierte Lehraufträge erteilt worden sind, die das im § 2a Abs. 1 und 2 des Bundesgesetzes über die Abgeltung von Lehr- und Prüfungstätigkeiten an Hochschulen genannte Stundenausmaß in den darauffolgenden Semestern im Durchschnitt jeweils insgesamt überschritten haben und
+- 4. Tätigkeit als Lehrbeauftragter im Sinne des §2a Abs.1 des Bundesgesetzes über die Abgeltung von Lehr- und Prüfungstätigkeiten an Hochschulen, wenn
+  - a) diesen Lektoren und Lehrbeauftragten bereits seit dem 1.Jänner 1991 ununterbrochen remunerierte Lehraufträge erteilt worden sind, die das im §2a Abs.1 und 2 des Bundesgesetzes über die Abgeltung von Lehr- und Prüfungstätigkeiten an Hochschulen genannte Stundenausmaß in den darauffolgenden Semestern im Durchschnitt jeweils insgesamt überschritten haben und
   - b) diese Lektoren und Lehrbeauftragten während dieses Zeitraumes in keinem anderen sozialversicherungspflichtigen Dienstverhältnis gestanden sind.
-(7) Für Zeiten einer Verwendung als Vertragslehrer des Entlohnungsschemas II L gilt bei der Anwendung des Abs. 5 das Erfordernis des Abs. 5 Z 2 auch dann als erfüllt, wenn der Vertragslehrer
-- 1. sowohl am 1. Mai 1995
-- 2. als auch danach bis zum allfälligen Beginn einer anderen Verwendung nach den Abs. 5 oder 6 in jedem Schuljahr als Vertragslehrer des Entlohnungsschemas II L
+(7) Für Zeiten einer Verwendung als Vertragslehrer des Entlohnungsschemas II L gilt bei der Anwendung des Abs.5 das Erfordernis des Abs.5 Z2 auch dann als erfüllt, wenn der Vertragslehrer
+- 1. sowohl am 1.Mai 1995
+- 2. als auch danach bis zum allfälligen Beginn einer anderen Verwendung nach den Abs.5 oder 6 in jedem Schuljahr als Vertragslehrer des Entlohnungsschemas II L
 in einem Dienstverhältnis zu einer inländischen Gebietskörperschaft gestanden ist.
-(8) Für die Anwendung des Abs. 5 ist die Tätigkeit als kirchlich bestellter Religionslehrer einem Dienstverhältnis zu einer inländischen Gebietskörperschaft gleichgestellt.
-(9) Weist ein Beamter des Dienststandes oder des Ruhestandes Vordienstzeiten gemäß § 12 Abs. 2 Z 1 oder Z 4 lit. d, e oder f in der Fassung des Bundesgesetzes BGBl. I Nr. 127/1999 auf, die er in einem Beschäftigungsausmaß von weniger als der Hälfte des für Vollbeschäftigung vorgeschriebenen Beschäftigungsausmaßes zurückgelegt hat und die noch nicht zur Gänze für die Ermittlung des Vorrückungsstichtages berücksichtigt worden sind, ist auf seinen Antrag der Vorrückungsstichtag unter Zugrundelegung des § 12 in der geltenden Fassung entsprechend zu verbessern. Antragsberechtigt sind weiters bei Zutreffen der Voraussetzungen auch ehemalige Beamte, zuständig ist in diesem Fall jene Dienstbehörde, die zuletzt für sie zuständig war. Antragsberechtigt sind auch Personen, denen als Angehörige oder Hinterbliebene ein Versorgungsanspruch nach einem vom ersten oder zweiten Satz erfassten Beamten oder ehemaligen Beamten zusteht.
-(9a) Eine Verbesserung des Vorrückungsstichtages nach Abs. 9 wird rückwirkend mit Beginn des Dienstverhältnisses, frühestens jedoch mit 1. Jänner 1994 wirksam.
-(10) Weist ein Beamter des Dienststandes oder des Ruhestandes Vordienstzeiten gemäß § 12 Abs. 2 Z 1 lit. a oder Abs. 2f in der Fassung des Bundesgesetzes BGBl. I Nr. 87/2001 auf, die noch nicht nach einer anderen Bestimmung zur Gänze für die Ermittlung des Vorrückungsstichtages berücksichtigt worden sind und die nun auf Grund des angeführten Bundesgesetzes zur Gänze zu berücksichtigen sind, ist auf seinen Antrag der Vorrückungsstichtag entsprechend zu verbessern. Antragsberechtigt sind weiters bei Zutreffen der Voraussetzungen auch ehemalige Beamte; zuständig ist in diesem Fall jene Dienstbehörde, die zuletzt für sie zuständig war. Antragsberechtigt sind auch Personen, denen als Angehörige oder Hinterbliebene ein Versorgungsanspruch nach einem vom ersten oder zweiten Satz erfassten Beamten oder ehemaligen Beamten zusteht.
+(8) Für die Anwendung des Abs.5 ist die Tätigkeit als kirchlich bestellter Religionslehrer einem Dienstverhältnis zu einer inländischen Gebietskörperschaft gleichgestellt.
+(9) Weist ein Beamter des Dienststandes oder des Ruhestandes Vordienstzeiten gemäß §12 Abs.2 Z1 oder Z4 lit.d, e oder f in der Fassung des Bundesgesetzes BGBl.I Nr.127/1999 auf, die er in einem Beschäftigungsausmaß von weniger als der Hälfte des für Vollbeschäftigung vorgeschriebenen Beschäftigungsausmaßes zurückgelegt hat und die noch nicht zur Gänze für die Ermittlung des Vorrückungsstichtages berücksichtigt worden sind, ist auf seinen Antrag der Vorrückungsstichtag unter Zugrundelegung des §12 in der geltenden Fassung entsprechend zu verbessern. Antragsberechtigt sind weiters bei Zutreffen der Voraussetzungen auch ehemalige Beamte, zuständig ist in diesem Fall jene Dienstbehörde, die zuletzt für sie zuständig war. Antragsberechtigt sind auch Personen, denen als Angehörige oder Hinterbliebene ein Versorgungsanspruch nach einem vom ersten oder zweiten Satz erfassten Beamten oder ehemaligen Beamten zusteht.
+(9a) Eine Verbesserung des Vorrückungsstichtages nach Abs.9 wird rückwirkend mit Beginn des Dienstverhältnisses, frühestens jedoch mit 1.Jänner 1994 wirksam.
+(10) Weist ein Beamter des Dienststandes oder des Ruhestandes Vordienstzeiten gemäß §12 Abs.2 Z1 lit.a oder Abs.2f in der Fassung des Bundesgesetzes BGBl.I Nr.87/2001 auf, die noch nicht nach einer anderen Bestimmung zur Gänze für die Ermittlung des Vorrückungsstichtages berücksichtigt worden sind und die nun auf Grund des angeführten Bundesgesetzes zur Gänze zu berücksichtigen sind, ist auf seinen Antrag der Vorrückungsstichtag entsprechend zu verbessern. Antragsberechtigt sind weiters bei Zutreffen der Voraussetzungen auch ehemalige Beamte; zuständig ist in diesem Fall jene Dienstbehörde, die zuletzt für sie zuständig war. Antragsberechtigt sind auch Personen, denen als Angehörige oder Hinterbliebene ein Versorgungsanspruch nach einem vom ersten oder zweiten Satz erfassten Beamten oder ehemaligen Beamten zusteht.
 (11) Rechtswirksam sind Anträge
-- 1. gemäß Abs. 9, wenn sie vor Ablauf des 31. Juli 2003,
-- 2. gemäß Abs. 10, wenn sie vor Ablauf des 31. Juli 2002
+- 1. gemäß Abs.9, wenn sie vor Ablauf des 31.Juli 2003,
+- 2. gemäß Abs.10, wenn sie vor Ablauf des 31.Juli 2002
 gestellt werden.
-(12) Eine Verbesserung des Vorrückungsstichtages nach Abs. 10 wird rückwirkend mit Beginn des Dienstverhältnisses, frühestens jedoch mit nachstehendem Datum wirksam:
-- 1. soweit die Verbesserung auf einer Anrechnung von Zeiten eines Dienstverhältnisses zu einem inländischen Gemeindeverband oder einer nach § 12 Abs. 2f vergleichbaren Einrichtung beruht, mit 1. Jänner 1999,
-- 2. soweit die Verbesserung auf einer Anrechnung anderer von § 12 Abs. 2f erfasster Zeiten beruht, mit 1. Jänner 1994.
-(13) Führt eine rückwirkende Verbesserung des Vorrückungsstichtages nach den Abs. 9 bis 12 zu einer Verbesserung der besoldungsrechtlichen Stellung, ist diese an Stelle der nach dem bisherigen Recht maßgebenden besoldungsrechtlichen Stellung für allfällige Überleitungsmaßnahmen und Bemessungen von Abfertigungen oder von Pensionsleistungen maßgebend. Bereits durchgeführte derartige Maßnahmen sind von Amts wegen unter Berücksichtigung der geänderten besoldungsrechtlichen Stellung mit Rückwirkung auf den Tag ihrer seinerzeitigen Wirksamkeit entsprechend zu verbessern.
-(14) Führen die Maßnahmen nach den Abs. 9 bis 13 zu einer Änderung des Anfallsdatums und/oder der Höhe einer Jubiläumszuwendung, ist sie, wenn die Auszahlung bereits fällig ist, von Amts wegen auszuzahlen. Hat der Beamte aus Anlass des betreffenden 25- oder 40-jährigen Dienstjubiläums bereits eine Jubiläumszuwendung erhalten, ist sie in diesem Fall auf den Auszahlungsbetrag anzurechnen.
+(12) Eine Verbesserung des Vorrückungsstichtages nach Abs.10 wird rückwirkend mit Beginn des Dienstverhältnisses, frühestens jedoch mit nachstehendem Datum wirksam:
+- 1. soweit die Verbesserung auf einer Anrechnung von Zeiten eines Dienstverhältnisses zu einem inländischen Gemeindeverband oder einer nach §12 Abs.2f vergleichbaren Einrichtung beruht, mit 1.Jänner 1999,
+- 2. soweit die Verbesserung auf einer Anrechnung anderer von §12 Abs.2f erfasster Zeiten beruht, mit 1.Jänner 1994.
+(12a) Weist ein Beamter des Dienststandes oder des Ruhestandes Vordienstzeiten gemäß §12 Abs.2f Z3 in der Fassung des Bundesgesetzes BGBl.I Nr.130/2003 auf, die noch nicht nach einer anderen Bestimmung zur Gänze für die Ermittlung des Vorrückungsstichtages berücksichtigt worden sind und die nun auf Grund des angeführten Bundesgesetzes zur Gänze zu berücksichtigen sind, ist auf seinen Antrag der Vorrückungsstichtag entsprechend zu verbessern. Antragsberechtigt sind weiters bei Zutreffen der Voraussetzungen auch ehemalige Beamte, zuständig ist in diesem Fall jene Dienstbehörde, die zuletzt für sie zuständig war. Antragsberechtigt sind auch Personen, denen als Angehörige oder Hinterbliebene ein Versorgungsanspruch nach einem vom ersten oder zweiten Satz erfassten Beamten oder ehemaligen Beamten zusteht. Rechtswirksam sind Anträge, wenn sie vor Ablauf des 31.Dezember 2004 gestellt werden. Eine Verbesserung des Vorrückungsstichtages wird rückwirkend mit Beginn des Dienstverhältnisses, frühestens jedoch mit 1.Juni 2002 wirksam.
+(13) Führt eine rückwirkende Verbesserung des Vorrückungsstichtages nach den Abs.9 bis 12a zu einer Verbesserung der besoldungsrechtlichen Stellung, ist diese an Stelle der nach dem bisherigen Recht maßgebenden besoldungsrechtlichen Stellung für allfällige Überleitungsmaßnahmen und Bemessungen von Abfertigungen oder von Pensionsleistungen maßgebend. Bereits durchgeführte derartige Maßnahmen sind von Amts wegen unter Berücksichtigung der geänderten besoldungsrechtlichen Stellung mit Rückwirkung auf den Tag ihrer seinerzeitigen Wirksamkeit entsprechend zu verbessern.
+(14) Führen die Maßnahmen nach den Abs.9 bis 13 zu einer Änderung des Anfallsdatums und/oder der Höhe einer Jubiläumszuwendung, ist sie, wenn die Auszahlung bereits fällig ist, von Amts wegen auszuzahlen. Hat der Beamte aus Anlass des betreffenden 25- oder 40-jährigen Dienstjubiläums bereits eine Jubiläumszuwendung erhalten, ist sie in diesem Fall auf den Auszahlungsbetrag anzurechnen.
 (15) Für besoldungs- und pensionsrechtliche Ansprüche, die aus der Anwendung
-- 1. der Abs. 9 und 9a für Zeiten entstehen, die vor dem 1. August 2003 liegen, ist der Zeitraum vom 17. Juni 1998 bis zum 31. Juli 2003,
-- 2. des Abs. 10 für Zeiten entstehen, die vor dem 1. August 2002 liegen, ist der Zeitraum vom 14. Juli 1997 bis zum 31. Juli 2002
-nicht auf die dreijährige Verjährungsfrist des § 13b dieses Bundesgesetzes und des § 40 des Pensionsgesetzes 1965 anzurechnen.
-(16) Auf Aufnahmen in das öffentlich-rechtliche Dienstverhältnis, die vor dem 1. September 2002 erfolgen, ist anstelle des § 12 Abs. 3 und 3a in der Fassung des Bundesgesetzes BGBl. I Nr. 119/2002 § 12 Abs. 3 in der bis zum 31. August 2002 geltenden Fassung weiterhin anzuwenden.
+- 1. der Abs.9 und 9a für Zeiten entstehen, die vor dem 1.August 2003 liegen, ist der Zeitraum vom 17.Juni 1998 bis zum 31.Juli 2003,
+- 2. des Abs.10 für Zeiten entstehen, die vor dem 1.August 2002 liegen, ist der Zeitraum vom 14.Juli 1997 bis zum 31.Juli 2002,
+- 3. des Abs.12a für Zeiten entstehen, die vor dem 1.Jänner 2004 liegen, ist der Zeitraum vom 1.Juni 2002 bis 31.März 2004
+nicht auf die dreijährige Verjährungsfrist des §13b dieses Bundesgesetzes und des §40 des Pensionsgesetzes1965 anzurechnen.
+(16) Auf Aufnahmen in das öffentlich-rechtliche Dienstverhältnis, die vor dem 1.September 2002 erfolgen, ist anstelle des §12 Abs.3 und 3a in der Fassung des Bundesgesetzes BGBl.I Nr.119/2002 §12 Abs.3 in der bis zum 31.August 2002 geltenden Fassung weiterhin anzuwenden.
+(10) Eine Neufestsetzung des Vorrückungsstichtages und der daraus resultierenden besoldungsrechtlichen Stellung aufgrund der §§8 und 12 in der Fassung des Bundesgesetzes BGBl.I Nr.82/2010 erfolgt nur auf Antrag und nur in denjenigen Fällen, in denen die bestehende besoldungsrechtliche Stellung durch den Vorrückungsstichtag bestimmt wird. Antragsberechtigt sind auch Empfängerinnen und Empfänger von wiederkehrenden Leistungen nach dem Pensionsgesetz1965.
+(12) Anträge gemäß Abs.10 sind unter Verwendung eines vom Bundeskanzler mit Verordnung festzulegenden Formulars zu stellen. Antragsberechtigte, die vor dem Tag der Kundmachung des Bundesgesetzes BGBl.INr.82/2010 die Neufestsetzung ihres Vorrückungsstichtages oder ihrer besoldungsrechtlichen Stellung aufgrund von Vordienstzeiten vor dem Tag der Vollendung des 18.Lebensjahrs oder die Nachzahlung von Bezügen aus diesem Anlass beantragt haben, ist aufzutragen, den Antrag unter Verwendung des Formulars erneut einzubringen. Wird ein Antrag ohne Verwendung des Formulars gestellt oder nicht unter Verwendung des Formulars neu eingebracht, ist §13 Abs.3 AVG sinngemäß anzuwenden. Bei korrekter Antragstellung gilt der Antrag als ursprünglich richtig eingebracht.
+(13) Für besoldungs- und pensionsrechtliche Ansprüche, die sich aus einer Neufestsetzung des Vorrückungsstichtages ergeben, ist der Zeitraum vom 18.Juni2009 bis zum Tag der Kundmachung des Bundesgesetzes BGBl.I Nr.82/2010 nicht auf die dreijährige Verjährungsfrist gemäß §13b dieses Bundesgesetzes oder gemäß §40 des Pensionsgesetzes1965 anzurechnen.
+(14) Auf Personen, deren Vorrückungsstichtag gemäß Abs.5 weiterhin nach §12 in der am 30.April 1995 geltenden Fassung festgesetzt ist oder deren Pensionsansprüche auf einer aus einem derart festgesetzten Vorrückungsstichtag resultierenden besoldungsrechtlichen Stellung beruhen, ist im Fall korrekter Antragstellung nach Abs.10 und 12
+- 1. §12 Abs.1 in der Fassung des Bundesgesetzes BGBl.I Nr.82/2010 mit der Maßgabe anzuwenden, dass bei der Anwendung der lit.b sublit.bb die Obergrenze von drei Jahren entfällt, und
+- 2. ist §12 Abs.1a anzuwenden.
 
 ## § 113a
 <!-- {"label":"§ 113a","id":"NOR40034646","since":"2004-01-01","amended_by":"BGBl. I Nr. 119/2002"} -->
@@ -5047,8 +5063,8 @@ Staatsanwälte der Gehaltsgruppen I bis III
 ## § 158
 <!-- {"label":"§ 158","id":"NOR40120972","since":"2004-01-01","amended_by":"BGBl. I Nr. 82/2010"} -->
 
-Planstellen für Staatsanwälte der Gehaltsgruppen I bis III
-§ 158. (1) Für die in den Gehaltsgruppen I bis III ernannten Staatsanwälte sind folgende Planstellen vorgesehen:
+**Planstellen für Staatsanwälte der Gehaltsgruppen I bis III**
+§158. (1) Für die in den Gehaltsgruppen I bis III ernannten Staatsanwälte sind folgende Planstellen vorgesehen:
 --------------------------------------------------------------------
 Gehaltsgruppe Planstelle
 --------------------------------------------------------------------
@@ -5072,33 +5088,33 @@ Erster Stellvertreter des Leiters der
 Generalprokuratur
 (2) Das Gehalt der Staatsanwälte der Gehaltsgruppen I bis III wird durch die Gehaltsgruppe und in ihr durch die Gehaltsstufe bestimmt.
 Es beträgt:
-__________________________________________________
+_________________________________________________
 in der Gehaltsgruppe
-in der __________________________________
-Gehaltsstufe I II III
-__________________________________
+in der ____________________________________
+Gehalts- I II III
+stufe ____________________________________
 Euro
-__________________________________________________
-1 1991,1 - -
-2 2199,7 - -
-3 2408,7 - -
-4 2617,4 - -
-5 2826,2 - -
-6 3035,2 - -
-7 3244,3 - -
-8 3381,3 3556,5 -
-9 3579,7 3765,3 3814,1
-10 3778,4 3974,2 4022,9
-11 3977,3 4183,0 4440,9
-12 4175,8 4392,0 5067,5
-13 4374,3 4600,6 5276,3
-14 4583,2 5018,3 5485,3
-15 4792,1 5436,0 5694,0
-16 5001,1 5645,1 5902,9
-(3) Die Gehaltsstufe und der Vorrückungstermin bestimmen sich nach der für die Vorrückung in höhere Bezüge maßgebenden Dienstzeit; die Gehaltsstufe 2 fällt nach einer gemäß § 8 Abs. 2 gerundeten Dienstzeit von sechs Jahren an. Für die weiteren Vorrückungen ist § 8 Abs. 1 und 2 anzuwenden.
-(4) Durch die Ernennung eines Staatsanwalts zum Staatsanwalt einer anderen Gehaltsgruppe ändern sich, sofern sich nicht aus Abs. 5 oder 6 anderes ergibt, die Gehaltsstufe und der Vorrückungstermin nicht.
-(5) Abweichend vom Abs. 4 gebührt dem Staatsanwalt, der in eine höhere Gehaltsgruppe ernannt wird und die in dieser Gehaltsgruppe vorgesehene Anfangsgehaltsstufe noch nicht erreicht hat, die Anfangsgehaltsstufe der neuen Gehaltsgruppe. Eine Vorrückung in die nächsthöhere Gehaltsstufe erfolgt in der Gehaltsgruppe II nach Maßgabe der gemäß Abs. 3 für die Vorrückung ermittelten Dienstzeit, in der Gehaltsgruppe III nach Maßgabe des § 8 Abs. 2 zwei Jahre nach der Ernennung. Bei späterer Ernennung auf eine Planstelle der Gehaltsgruppe I oder II gebühren die Gehaltsstufe und der Vorrückungstermin, die sich aus Abs. 3 ergeben.
-(6) Dem Leiter der Oberstaatsanwaltschaft, dem Ersten Stellvertreter des Leiters der Oberstaatsanwaltschaft und dem Leiter der Staatsanwaltschaft gebührt zumindest das Gehalt der Gehaltsstufe 13. Die Vorrückung in die Gehaltsstufe 14 erfolgt nach Maßgabe des Abs. 3. Bei einer Ernennung auf eine nicht in diesem Absatz genannte Staatsanwaltsplanstelle gebühren ihm die Gehaltsstufe und der Vorrückungstermin, die sich aus Abs. 3 ergeben.
+_________________________________________________
+1 2027,9 - -
+2 2240,4 - -
+3 2453,3 - -
+4 2665,8 - -
+5 2878,5 - -
+6 3091,4 - -
+7 3304,3 - -
+8 3443,9 3622,3 -
+9 3645,9 3835,0 3884,7
+10 3848,3 4047,7 4097,3
+11 4050,9 4260,4 4523,1
+12 4253,1 4473,3 5161,2
+13 4455,2 4685,7 5373,9
+14 4668,0 5111,1 5586,8
+15 4880,8 5536,6 5799,3
+16 5093,6 5749,5 6012,1
+(3) Die Gehaltsstufe und der Vorrückungstermin bestimmen sich nach der für die Vorrückung in höhere Bezüge maßgebenden Dienstzeit; die Gehaltsstufe 2 fällt nach einer gemäß §8 Abs.2 gerundeten Dienstzeit von neun Jahren an. Für die weiteren Vorrückungen ist §8 Abs.1 und 2 anzuwenden.
+(4) Durch die Ernennung eines Staatsanwalts zum Staatsanwalt einer anderen Gehaltsgruppe ändern sich, sofern sich nicht aus Abs.5 oder 6 anderes ergibt, die Gehaltsstufe und der Vorrückungstermin nicht.
+(5) Abweichend vom Abs.4 gebührt dem Staatsanwalt, der in eine höhere Gehaltsgruppe ernannt wird und die in dieser Gehaltsgruppe vorgesehene Anfangsgehaltsstufe noch nicht erreicht hat, die Anfangsgehaltsstufe der neuen Gehaltsgruppe. Eine Vorrückung in die nächsthöhere Gehaltsstufe erfolgt in der Gehaltsgruppe II nach Maßgabe der gemäß Abs.3 für die Vorrückung ermittelten Dienstzeit, in der Gehaltsgruppe III nach Maßgabe des §8 Abs.2 zwei Jahre nach der Ernennung. Bei späterer Ernennung auf eine Planstelle der Gehaltsgruppe I oder II gebühren die Gehaltsstufe und der Vorrückungstermin, die sich aus Abs.3 ergeben.
+(6) Dem Leiter der Oberstaatsanwaltschaft, dem Ersten Stellvertreter des Leiters der Oberstaatsanwaltschaft und dem Leiter der Staatsanwaltschaft gebührt zumindest das Gehalt der Gehaltsstufe 13. Die Vorrückung in die Gehaltsstufe 14 erfolgt nach Maßgabe des Abs.3. Bei einer Ernennung auf eine nicht in diesem Absatz genannte Staatsanwaltsplanstelle gebühren ihm die Gehaltsstufe und der Vorrückungstermin, die sich aus Abs.3 ergeben.
 (7) Dem Leiter der Staatsanwaltschaft gebührt eine ruhegenußfähige Ergänzungszulage im Ausmaß des Unterschiedsbetrages zwischen seinem Gehalt und dem Gehalt der gleichen Gehaltsstufe der Gehaltsgruppe II.
 (8) Dem Leiter der Oberstaatsanwaltschaft gebührt eine ruhegenußfähige Ergänzungszulage im Ausmaß des Unterschiedsbetrages zwischen seinem Gehalt und dem Gehalt der gleichen Gehaltsstufe der Gehaltsgruppe III.
 
