@@ -13,7 +13,7 @@ language_status: "official"
 # Burgenländisches Gemeinde - Personalvertretungsgesetz
 
 ## § 1
-<!-- {"label":"§ 1","id":"LBG40002907","since":"2000-01-01"} -->
+<!-- {"label":"§ 1","id":"LBG40003167","since":"2002-11-01","amended_by":"LGBl. Nr. 102/2002"} -->
 
 **1. Abschnitt**
 **Allgemeine Bestimmungen**
@@ -21,20 +21,16 @@ language_status: "official"
 **Geltungsbereich**
 (1) In jeder Gemeinde, in der mindestens fünf Bedienstete beschäftigt sind, wird für die Bediensteten der Gemeinde eine Personalvertretung eingerichtet. Dies gilt in gleicher Weise für Gemeindeverbände.
 (2) Bedienstete im Sinne dieses Gesetzes sind Personen, die
-- 1. in einem öffentlich-rechtlichen Dienstverhältnis zu einer Gemeinde stehen und dem Dienststand
-angehören;
+- 1. in einem öffentlich-rechtlichen Dienstverhältnis zu einer Gemeinde stehen und dem Dienststand angehören;
 - 2. in einem privatrechtlichen Dienstverhältnis zu einer Gemeinde stehen.
 (3) Nicht als Bedienstete im Sinne dieses Gesetzes gelten
-- 1. Personen, deren Dienstverhältnis auf nicht mehr als sechs Monate eingegangen worden ist;
-- 2. Personen, die weniger als durchschnittlich 5 Stunden pro Woche beschäftigt sind;
-- 3. Personen, auf die das Hausbesorgergesetz Anwendung findet;
-- 4. Gemeinde- und Kreisärzte im Sinne des Gemeindesanitätsgesetzes
-1971, LGBl. Nr. 14/1972, in der
-jeweils geltenden Fassung;
-- 5. Bedienstete in jenen Betrieben der Gemeinden und der Gemeindeverbände, in denen beim Inkrafttreten
-dieses Gesetzes betriebliche Vertretungen auf Grund bundesgesetzlicher Vorschriften bestehen.
+- 1. Personen, die weniger als durchschnittlich 5 Stunden pro Woche beschäftigt sind;
+- 2. Personen, auf die das Hausbesorgergesetz Anwendung findet;
+- 3. Gemeinde- und Kreisärzte im Sinne des Gemeindesanitätsgesetzes 1971, LGBl. Nr. 14/1972, in der jeweils geltenden Fassung;
+- 4. Bedienstete in jenen Betrieben der Gemeinden und der Gemeindeverbände, in denen beim Inkrafttreten dieses Gesetzes betriebliche Vertretungen auf Grund bundesgesetzlicher Vorschriften bestehen.
 (4) Die Bestimmungen dieses Gesetzes über die Personalvertretung in den Gemeinden gelten sinngemäß für die gemäß Abs. 1 bei den Gemeindeverbänden einzurichtende Personalvertretung.
 (5) Die in diesem Gesetz dem Gemeindevorstand obliegenden Aufgaben obliegen in den Freistädten Eisenstadt und Rust dem Stadtsenat. In den Gemeindeverbänden tritt an die Stelle des Gemeinderates und des Gemeindevorstandes der Gemeindeverbandsausschuss und an die Stelle des Bürgermeisters der Obmann des Gemeindeverbandsausschusses.
+(6) Bei Anwendung des Abs. 1 ist die Anzahl der Bediensteten am Tag der Kundmachung der Ausschreibung der Wahl maßgebend. Eine Änderung der Zahl der Bediensteten der Gemeinde ist auf die Personalvertretung während ihrer Tätigkeitsdauer ohne Einfluss. Sind in einer Gemeinde am Tag der Kundmachung der Wahlausschreibung nicht mindestens fünf Bedienstete beschäftigt, ist eine neuerliche Wahl binnen sechs Wochen nach Erreichen dieser Bedienstetenzahl für den Rest des fünfjährigen Zeitraumes (§ 14 Abs. 1) auszuschreiben und durchzuführen. Wurde kein Wahlvorschlag eingebracht oder zugelassen, gilt der vorangegangene Satz mit der Maßgabe, dass eine neuerliche Wahl binnen sechs Wochen nach einem entsprechenden Beschluss der Bedienstetenversammlung auszuschreiben ist.
 
 ## § 2
 <!-- {"label":"§ 2","id":"LBG40002908","since":"2000-01-01"} -->
@@ -70,7 +66,7 @@ dieses Gesetzes betriebliche Vertretungen auf Grund bundesgesetzlicher Vorschrif
 Dienststellen im Sinne dieses Gesetzes sind die Behörden, Ämter, anderen Verwaltungsstellen, Anstalten und Betriebe der Gemeinden, die nach ihrem organisatorischen Aufbau eine verwaltungsmäßige oder betriebstechnische Einheit darstellen.
 
 ## § 5
-<!-- {"label":"§ 5","id":"LBG40002911","since":"2000-01-01"} -->
+<!-- {"label":"§ 5","id":"LBG40003168","since":"2002-11-01","amended_by":"LGBl. Nr. 102/2002"} -->
 
 **§ 5**
 **Zusammenfassung von Dienststellen**
@@ -78,10 +74,11 @@ Dienststellen im Sinne dieses Gesetzes sind die Behörden, Ämter, anderen Verwa
 (2) Für welche Dienststellen gemeinsame Organe gebildet werden, hat, soweit im Folgenden nicht anderes bestimmt ist, der Personalvertreterausschuss, wenn ein Zentralausschuss besteht, dieser, nach Anhörung der betroffenen Personalvertreterausschüsse, zu entscheiden. Dieser Beschluss bedarf zu seiner Wirksamkeit der Zustimmung des Gemeindevorstandes; diese Zustimmung ist zu erteilen, wenn die Errichtung gemeinsamer Organe den Erfordernissen des Abs. 1 entspricht. In Gemeinden mit weniger als 20 Bediensteten obliegt die Zusammenfassung der Dienststellen dem Gemeindevorstand. Gegen die Entscheidungen des Gemeindevorstandes ist kein ordentliches Rechtsmittel zulässig.
 (3) Werden für zwei oder mehrere Dienststellen gemeinsame Organe gebildet, so gelten die zusammengefassten Dienststellen als eine Dienststelle. Wer im Sinne dieses Gesetzes als Leiter der zusammengefassten Dienststelle gilt, hat der Personalvertreterausschuss (die Vertrauensperson), wenn ein Zentralausschuss besteht, dieser, nach Anhörung der betroffenen Personalvertreterausschüsse, im Einvernehmen mit dem Gemeindevorstand zu entscheiden.
 (4) Die Zusammenfassung von Dienststellen ist an der Amtstafel der Gemeinde kundzumachen und an sonstigen für die Information von Bediensteten vorgesehenen Anschlagtafeln anzubringen.
+(4a) Beschlüsse nach den Abs. 2 und 3 werden erst für die nächste Personalvertretungswahl (§§ 23 und 24) wirksam. Sie sind vor dem Tag der Kundmachung der Wahlausschreibung so rechtzeitig zu fassen und kundzumachen, dass die für die neu gebildeten Dienststellen zu bestellenden Wahlausschüsse fristgerecht zusammentreten und die Wahl ausschreiben können. Eine später erlassene Verordnung wird für das laufende Wahlverfahren nur wirksam, wenn auf Grund der Zahl der Bediensteten am Tag der Kundmachung der Wahlausschreibung Dienststellen nach den Grundsätzen des Abs. 1 zwingend zusammenzufassen sind.
 (5) § 7 Abs. 3 ist sinngemäß anzuwenden.
 
 ## § 6
-<!-- {"label":"§ 6","id":"LBG40002912","since":"2000-01-01"} -->
+<!-- {"label":"§ 6","id":"LBG40003169","since":"2002-11-01","amended_by":"LGBl. Nr. 102/2002"} -->
 
 **§ 6**
 **Bedienstetenversammlung**
@@ -103,7 +100,8 @@ Dienststellen im Sinne dieses Gesetzes sind die Behörden, Ämter, anderen Verwa
 (8) Die Bedienstetenversammlung ist nicht öffentlich. Der Personalvertreterausschuss (die Vertrauensperson) kann zur Auskunftserteilung sowohl Vertreter der Berufsvereinigungen im Sinne des § 2 Abs. 3 als auch Vertreter der Verwaltung zur Bedienstetenversammlung einladen.
 (9) In der Bedienstetenversammlung ist jeder wahlberechtigte Bedienstete stimmberechtigt.
 (10) Bei zusammengefassten Dienststellen (§ 5) oder bei Dienststellen, deren Angehörige nicht gleichzeitig Dienst versehen (Schicht- oder Wechseldienst), kann zur Behandlung von Berichten des Personalvertreterausschusses (der Vertrauensperson) gemäß Abs. 2 Z 1 die Bedienstetenversammlung auch geteilt durchgeführt werden (Teilbedienstetenversammlung). Bei der Einberufung von Teilbedienstetenversammlungen ist vorzusorgen, dass allen Bediensteten der Dienststelle die Teilnahme an einer Teilbedienstetenversammlung möglich ist. Wird die Bedienstetenversammlung geteilt durchgeführt, so sind die Bediensteten nur zur Teilnahme an einer Teilbedienstetenversammlung berechtigt.
-(11) Zur Beschlussfassung in der Bedienstetenversammlung ist, soweit im Folgenden nicht anderes bestimmt wird, die Anwesenheit von mindestens der Hälfte der stimmberechtigten Bediensteten erforderlich. Die Beschlüsse der Bedienstetenversammlung werden, soweit im Folgenden nicht anderes bestimmt wird, mit einfacher Mehrheit der abgegebenen Stimmen gefasst. Im Falle des Abs. 2 Z 3 bedarf der Beschluss der Zweidrittelmehrheit der abgegebenen Stimmen, mindestens jedoch der Hälfte der Stimmen der stimmberechtigten Bediensteten. Wird die Bedienstetenversammlung geteilt durchgeführt, so sind zur Feststellung, ob ein Beschluss zustande gekommen ist, die bei den einzelnen Teilbedienstetenversammlungen anwesenden Bediensteten und abgegebenen Stimmen jeweils zusammenzuzählen.
+(11) Zur Beschlussfassung in der Bedienstetenversammlung ist, soweit im Folgenden nicht anderes bestimmt wird, die Anwesenheit von mindestens der Hälfte der stimmberechtigten Bediensteten erforderlich.
+Die Beschlüsse der Bedienstetenversammlung werden, soweit im Folgenden nicht anderes bestimmt wird, mit einfacher Mehrheit der abgegebenen Stimmen gefasst. Im Falle des Abs. 2 Z 4 bedarf der Beschluss der Zweidrittelmehrheit der abgegebenen Stimmen, mindestens jedoch der Hälfte der Stimmen der stimmberechtigten Bediensteten. Wird die Bedienstetenversammlung geteilt durchgeführt, so sind zur Feststellung, ob ein Beschluss zustande gekommen ist, die bei den einzelnen Teilbedienstetenversammlungen anwesenden Bediensteten und abgegebenen Stimmen jeweils zusammenzuzählen.
 (12) Ist bei Beginn der Bedienstetenversammlung weniger als die Hälfte der stimmberechtigten Bediensteten anwesend, so ist eine halbe Stunde zuzuwarten; danach ist die Bedienstetenversammlung ohne Rücksicht auf die Zahl der anwesenden Stimmberechtigten beschlussfähig. Dies gilt nicht für die Enthebung des Personalvertreterausschusses (der Vertrauensperson).
 (13) Die näheren Bestimmungen über die Geschäftsführung einer Bedienstetenversammlung (Geschäftsordnung) sind vom Personalvertreterausschuss (von der Vertrauensperson) - wenn ein Zentralausschuss besteht, von diesem - zu erlassen.
 
@@ -231,13 +229,13 @@ Gleichzeitig kann das zuständige Organ der Personalvertretung verlangen, dass d
 (3) Die Mitglieder des Zentralausschusses werden von den Mitgliedern und derselben Anzahl von Ersatzmitgliedern der Mitglieder des Personalvertreterausschusses aus ihrer Mitte nach den Grundsätzen des Verhältniswahlrechts gewählt. Für die Heranziehung der Ersatzmitglieder gilt § 13 Abs. 3 sinngemäß.
 
 ## § 15
-<!-- {"label":"§ 15","id":"LBG40002921","since":"2000-01-01"} -->
+<!-- {"label":"§ 15","id":"LBG40003170","since":"2002-11-01","amended_by":"LGBl. Nr. 102/2002"} -->
 
 **§ 15**
 **Wahlrecht und Wählbarkeit**
-(1) Wahlberechtigt sind, sofern nicht ein Ausschließungsgrund nach Abs. 2 vorliegt, jene Bediensteten, die am Tag der Kundmachung der Wahlausschreibung mindestens einen Monat dem Dienststand der Gemeinde angehören.
+(1) Wahlberechtigt sind, sofern nicht ein Ausschließungsgrund nach Abs. 2 vorliegt, jene Bediensteten, die am Tag der Kundmachung der Wahlausschreibung mindestens einen Monat dem Dienststand der Gemeinde angehören und am Wahltag in einem aktiven Gemeindedienstverhältnis stehen.
 (2) Vom Wahlrecht sind Bedienstete ausgeschlossen, die zur Wahl des Gemeinderates nicht wahlberechtigt sind, wobei der Nichtbesitz der österreichischen Staatsbürgerschaft, ein außerhalb der Gemeinde gelegener Wohnsitz und das Alter unerheblich sind.
-(3) Zur Wahl des Personalvertreterausschusses sind jene Bediensteten berechtigt, die am Tage der Kundmachung der Wahlausschreibung der Dienststelle angehören, für die ein Personalvertreterausschuss gewählt wird.
+(3) Zur Wahl des Personalvertreterausschusses sind jene nach den Abs. 1 und 2 wahlberechtigten Bediensteten berechtigt, die am Tag der Kundmachung der Wahlausschreibung der Dienststelle angehören, für die ein Personalvertreterausschuss gewählt wird.
 (4) Wählbar sind alle wahlberechtigten Bediensteten, die am Tag der Kundmachung der Wahlausschreibung volljährig und an diesem Tag seit mindestens sechs Monaten Bedienstete der Gemeinde sind.
 (5) Von der Wählbarkeit sind ausgeschlossen:
 - 1. Bedienstete, die Mitglieder des Gemeinderates der Gemeinde sind;
@@ -246,17 +244,23 @@ Gleichzeitig kann das zuständige Organ der Personalvertretung verlangen, dass d
 Diese Ausschließungsgründe sind nach dem Stand am Tag der Kundmachung der Wahlausschreibung zu beurteilen.
 
 ## § 16
-<!-- {"label":"§ 16","id":"LBG40002922","since":"2000-01-01"} -->
+<!-- {"label":"§ 16","id":"LBG40003171","since":"2002-11-01","amended_by":"LGBl. Nr. 102/2002"} -->
 
 **§ 16**
 **Personalvertreterwahlausschuss**
-(1) Vor jeder Wahl der Mitglieder eines Personalvertreterausschusses ist bei der Dienststelle ein Personalvertreterwahlausschuss zu bilden.
+(1) Vor jeder Wahl der Mitglieder eines Personalvertreterausschusses ist bei der Dienststelle ein Personalvertreterwahlausschuss zu bilden. Die Bildung eines Personalvertreterwahlausschusses nach der Ausschreibung der Wahl ist nur in den Fällen des Abs. 3 zweiter Satz und des Abs. 10 zulässig.
 (2) Der Personalvertreterwahlausschuss besteht aus drei Mitgliedern. Für jedes Mitglied ist ein Ersatzmitglied zu bestellen, das das Mitglied im Verhinderungsfall vertritt. Die folgenden Absätze sind auf die Ersatzmitglieder sinngemäß anzuwenden.
 (3) Die Mitglieder des Personalvertreterwahlausschusses sind vom Personalvertreterausschuss - wenn ein Zentralausschuss besteht, von diesem - zu bestellen. Wenn in einer Gemeinde noch kein Personalvertreterausschuss besteht, ein solcher aber aufgrund der Bedienstetenzahl erstmals zu wählen ist, sind die Mitglieder des Personalvertreterwahlausschusses von der Bedienstetenversammlung zu bestellen.
 (4) Bei der Bestellung der Mitglieder des Personalvertreterwahlausschusses ist das Stärkeverhältnis der im Personalvertreterausschuss vertretenen Wählergruppen zu berücksichtigen. Die Auswahl der zu bestellenden Bediensteten obliegt jeweils jenen Mitgliedern des Personalvertreterausschusses, deren Wählergruppe zu berücksichtigen ist. Bei der Bestellung der Mitglieder des Personalvertreterwahlausschusses durch die Bedienstetenversammlung ist § 37 Abs. 3 zweiter Satz sinngemäß anzuwenden.
-(5) Die Mitglieder des Personalvertreterwahlausschusses müssen zum Personalvertreterausschuss wählbar sein. Ein Bediensteter darf nur einem Wahlausschuss angehören. Die Tätigkeit des Personalvertreterwahlausschusses endet im Zeitpunkt des ersten Zusammentrittes des an seine Stelle tretenden neu bestellten Personalvertreterwahlausschusses.
-(6) Jede für die Wahl des Personalvertreterausschusses kandidierende Wählergruppe hat das Recht auf Entsendung eines Wahlzeugen in den Personalvertreterwahlausschuss. Die Wahlzeugen müssen zur Wahl des Personalvertreterausschusses berechtigt sein. Sie sind berechtigt an den Sitzungen des Personalvertreterwahlausschusses ohne Stimmrecht teilzunehmen.
-(7) Die Namen der Mitglieder des Personalvertreterwahlausschusses sind öffentlich jedenfalls aber durch Anschlag an der Amtstafel jener Dienststelle, bei der die Wahl stattfindet, kundzumachen.
+(5) Scheidet eine Dienststelle im Sinne des § 4 aus einer Dienststelle im Sinne des § 5 Abs. 3 aus und wird mit einer anderen Dienststelle, für die ein Personalvertreterausschuss besteht, zusammengefasst, ist bei der Bestellung der Mitglieder des Personalvertreterwahlausschusses durch den Zentralausschuss das Stärkeverhältnis der im Personalvertreterausschuss der aufnehmenden Dienststelle vertretenen Wählergruppen zu berücksichtigen. Die Auswahl der zu bestellenden Bediensteten obliegt jeweils jenen Mitgliedern des Personalvertreterausschusses der aufnehmenden Dienststelle, deren Wählergruppe zu berücksichtigen ist. Dies gilt sinngemäß im Falle des § 24, wenn die neu geschaffene Dienststelle gemäß § 5 mit einer anderen Dienststelle, für die ein Personalvertreterausschuss besteht, zusammengefasst wird.
+(6) Werden zwei Dienststellen im Sinne des § 4, die aus Dienststellen im Sinne des § 5 Abs. 3 ausgeschieden sind, miteinander zu einer Dienststelle im Sinne des § 5 Abs. 3 zusammengefasst, sind die Mitglieder des Personalvertreterwahlausschusses für die neu gebildete Dienststelle von der Bedienstetenversammlung zu bestellen. § 16 Abs. 4 letzter Satz ist anzuwenden. Dies gilt sinngemäß im Falle des § 24, wenn die neu geschaffene Dienststelle mit einer anderen Dienststelle im Sinne des § 4, die aus einer Dienststelle im Sinne des § 5 Abs. 3 ausgeschieden ist, zusammengefasst wird.
+(7) Wird eine Dienststelle, für die ein Personalvertreterausschuss besteht, mit einer anderen Dienststelle, für die ebenfalls ein Personalvertreterausschuss besteht, gemäß § 5 zusammengefasst, ist bei der Bestellung der Mitglieder des Personalvertreterwahlausschusses durch den Zentralausschuss das Stärkeverhältnis der in beiden Personalvertreterausschüssen vertretenen Wählergruppen zu berücksichtigen. Die Auswahl der zu bestellenden Bediensteten obliegt jeweils jenen Mitgliedern der beiden Personalvertreterausschüsse, deren Wählergruppe zu berücksichtigen ist.
+(8) Wenn in einer Gemeinde noch kein Zentralausschuss besteht, ein solcher aber erstmals zu wählen ist, sind die Mitglieder der Personalvertreterwahlausschüsse vom Personalvertreterausschuss zu bestellen. Bei der Bestellung der Mitglieder der Personalvertreterwahlausschüsse ist das Stärkeverhältnis der im Personalvertreterausschuss vertretenen Wählergruppen zu berücksichtigen. Die Auswahl der zu bestellenden Bediensteten obliegt jeweils jenen Mitgliedern des Personalvertreterausschusses, deren Wählergruppe zu berücksichtigen ist.
+(9) Die Mitglieder des Personalvertreterwahlausschusses müssen zum Personalvertreterausschuss wählbar sein. Ein Bediensteter darf nur einem Wahlausschuss angehören. Die Tätigkeit des Personalvertreterwahlausschusses endet im Zeitpunkt des ersten Zusammentrittes des an seine Stelle tretenden neu bestellten Personalvertreterwahlausschusses.
+(10) Wird ein Beschluss gemäß § 5 Abs. 2 erst nach der Bestellung der Wahlausschüsse gefasst (§ 5 Abs. 4a), ist für die neu gebildete Dienststelle unverzüglich ein neuer Personalvertreterwahlausschuss zu bestellen. Die Tätigkeit der vor der Zusammenfassung bestellten Wahlausschüsse endet im Zeitpunkt des ersten Zusammentrittes des neu bestellten Personalvertreterwahlausschusses.
+(11) Jede für die Wahl des Personalvertreterausschusses kandidierende Wählergruppe hat das Recht auf Entsendung eines Wahlzeugen in den Personalvertreterwahlausschuss. Die Wahlzeugen müssen zur Wahl des Personalvertreterausschusses berechtigt sein. Sie sind berechtigt an den Sitzungen des Personalvertreterwahlausschusses ohne Stimmrecht teilzunehmen.
+(12) Die Namen der Mitglieder des Personalvertreterwahlausschusses sind öffentlich, jedenfalls aber durch Anschlag an der Amtstafel jener Dienststelle, bei der die Wahl stattfindet, kundzumachen.
+(13) In Dienststellen, in denen ein Personalvertreterausschuss eingerichtet ist, obliegt die Ausschreibung der Wahl auch dann dem Personalvertreterwahlausschuss, wenn infolge Änderung der Bedienstetenzahl eine Vertrauensperson zu wählen ist. Mit Ablauf des Tages der Kundmachung der Wahlausschreibung endet die Tätigkeit des Personalvertreterwahlausschusses.
 
 ## § 17
 <!-- {"label":"§ 17","id":"LBG40002923","since":"2000-01-01"} -->
@@ -306,25 +310,27 @@ Der Vorsitzende des Personalvertreterwahlausschusses ist verpflichtet, die Wahle
 Auf die Wahl der Vertrauenspersonen sind die §§ 15 und 19 sinngemäß mit der Maßgabe anzuwenden, dass keine eigenen Personalvertreterwahlausschüsse zu bilden sind und die Aufgaben dieser vom Bürgermeister wahrzunehmen sind. In Dienststellen, in denen eine Vertrauensperson eingerichtet ist, obliegt die Ausschreibung der Wahl auch dann dem Bürgermeister, wenn infolge Änderung der Bedienstetenzahl ein Personalvertreterausschuss zu wählen ist.
 
 ## § 21
-<!-- {"label":"§ 21","id":"LBG40002927","since":"2000-01-01"} -->
+<!-- {"label":"§ 21","id":"LBG40003172","since":"2002-11-01","amended_by":"LGBl. Nr. 102/2002"} -->
 
 **§ 21**
 **Zentralwahlausschuss**
 (1) Vor jeder Wahl der Mitglieder des Zentralausschusses ist ein Zentralwahlausschuss zu bilden.
 (2) Der Zentralwahlausschuss besteht aus fünf Mitgliedern. § 16 Abs. 2 gilt sinngemäß.
-(3) Die Mitglieder des Zentralwahlausschusses sind vom Zentralausschuss zu bestellen. § 16 Abs. 3 und 4 gilt sinngemäß.
+(3) Die Mitglieder des Zentralwahlausschusses sind vom Zentralausschuss zu bestellen. § 16 Abs. 4 gilt sinngemäß.
+(3a) Wenn in einer Gemeinde noch kein Zentralausschuss besteht, ein solcher aber erstmals zu wählen ist, sind die Mitglieder des Zentralwahlausschusses vom Personalvertreterausschuss zu bestellen. Bei der Bestellung der Mitglieder des Zentralwahlausschusses ist das Stärkeverhältnis der im Personalvertreterausschuss vertretenen Wählergruppen zu berücksichtigen. Die Auswahl der zu bestellenden Bediensteten obliegt jeweils jenen Mitgliedern des Personalvertreterausschusses, deren Wählergruppe zu berücksichtigen ist.
 (4) § 16 Abs. 5 bis 7, § 17 und § 18 gelten sinngemäß für den Zentralwahlausschuss.
 
 ## § 22
-<!-- {"label":"§ 22","id":"LBG40002928","since":"2000-01-01"} -->
+<!-- {"label":"§ 22","id":"LBG40003173","since":"2002-11-01","amended_by":"LGBl. Nr. 102/2002"} -->
 
 **§ 22**
 **Durchführung der Wahl des Zentralausschusses**
 (1) Nach der Mitteilung der Wahlergebnisse zu den Personalvertreterausschüssen (§ 19 Abs. 11) hat der Zentralwahlausschuss die Mitglieder und Ersatzmitglieder (Abs. 2) der Personalvertreterausschüsse zur Wahl des Zentralausschusses einzuladen; er hat die Wahlhandlung zu leiten.
 (2) Die Wahl erfolgt auf Grund von Wahlvorschlägen, die beim Vorsitzenden des Zentralwahlausschusses einzubringen sind. Ein Wahlvorschlag ist gültig eingebracht, wenn er von mindestens zwei Wahlberechtigten unterschrieben ist. Die Wahlvorschläge dürfen nicht mehr Bewerber (Kandidaten) als die doppelte Anzahl der bei der Wahl zu vergebenden Mandate enthalten; enthält der Wahlvorschlag mehr Kandidaten, so gelten jene, die die doppelte Zahl der zu vergebenden Mandate überschreiten, als nicht angeführt. Bewerber, die auf mehreren Wahlvorschlägen enthalten sind, sind vom Zentralwahlausschuss aufzufordern sich für einen Wahlvorschlag zu entscheiden. Wird innerhalb einer Woche ab Aufforderung eine diesbezügliche Erklärung nicht abgegeben, so wird der Name nur auf dem ersten beim Zentralwahlausschuss eingereichten Wahlvorschlag belassen. Bei gleichzeitig eingebrachten Wahlvorschlägen entscheidet das Los. Auf den anderen Wahlvorschlägen wird der Name gestrichen. Der Zentralwahlausschuss hat über die Zulassung der Wahlvorschläge zur Wahl des Zentralausschusses zu entscheiden.
-(3) Die Wahl der Mitglieder des Zentralausschusses hat durch Stimmzettel zu erfolgen, die vom Zentralwahlausschuss aufzulegen sind. Das Wahlrecht ist persönlich auszuüben.
+(3) Die Wahl der Mitglieder des Zentralausschusses hat durch Stimmzettel zu erfolgen, die vom Zentralwahlausschuss aufzulegen sind.
+Das Wahlrecht ist persönlich auszuüben.
 (4) Jene Wahlberechtigte, deren Wahlvorschlag zugelassen wurde, bilden eine Wählergruppe.
-(5) § 19 Abs. 8 bis 10, 14 und 15 gelten sinngemäß für die Wahl des Zentralausschusses.
+(5) § 19 Abs. 4 erster Satz, Abs. 8 bis 10, 14 und 15 gelten sinngemäß für die Wahl des Zentralausschusses.
 (6) Der Zentralwahlausschuss hat das Ergebnis der Wahl zum Zentralausschuss festzustellen.
 
 ## § 23
@@ -541,3 +547,11 @@ Soweit in diesem Gesetz auf andere Gesetze verwiesen wird und nicht ausdrücklic
 **Wirksamkeitsbeginn**
 (1) Dieses Gesetz tritt mit 1. Jänner 2000 in Kraft.
 (2) Verordnungen auf Grund dieses Gesetzes können bereits ab dem auf seine Kundmachung folgenden Tag erlassen werden. Sie dürfen jedoch frühestens mit dem in Abs. 1 bezeichneten Zeitpunkt in Kraft gesetzt werden.
+
+## Art. 2
+<!-- {"label":"Art. 2","id":"LBG40003174","since":"2002-11-01","amended_by":"LGBl. Nr. 102/2002"} -->
+
+**Artikel 2**
+**(laut LGBl. Nr. 102/2002)**
+(1) Dieses Gesetz tritt mit dem auf die Verlautbarung folgenden Monatsersten in Kraft.
+(2) Mit diesem Gesetz wird die Richtlinie 1999/70/EG des Rates vom 28. Juni 1999 zu der EGB-UNICE-CEEP-Rahmenvereinbarung über befristete Arbeitsverträge (ABl.Nr. L 175 vom 10.7.1999, S. 43) umgesetzt.
