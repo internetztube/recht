@@ -214,11 +214,12 @@ S 372/1933.
 S 285/1932.
 
 ## § 18
-<!-- {"label":"§ 18","id":"NOR12056106","since":"1997-12-05","amended_by":"BGBl. I Nr. 132/1997"} -->
+<!-- {"label":"§ 18","id":"NOR12056744","since":"1998-08-15","amended_by":"BGBl. I Nr. 126/1998"} -->
 
 **Inkrafttreten**
 § 18. (1) Dieses Bundesgesetz tritt mit dem 1. Jänner 1994 in Kraft.
 (1a) § 2 Abs. 1 Z 4 und 5, § 3 Abs. 2 Z 2 und 4, § 4 Abs. 1 Z 4 und Abs. 2 und 3, § 7 Abs. 1, § 10 Abs. 1, Abs. 3 Z 6 bis 9, Abs. 4 und 5, § 11 Abs. 2 Z 5 und 8 in der Fassung des Bundesgesetzes BGBl. I Nr. 132/1997 treten mit dem Tag nach der Verlautbarung im Bundesgesetzblatt in Kraft.
+(1b) § 9 Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 126/1998 tritt mit 1. Jänner 1999 in Kraft.
 (2) Verordnungen auf Grund dieses Bundesgesetzes können bereits ab dem auf seine Kundmachung folgenden Tag erlassen werden; sie dürfen jedoch frühestens mit dem Inkrafttreten dieses Bundesgesetzes in Kraft gesetzt werden.
 (3) Soweit in diesem Bundesgesetz auf das Bankwesengesetz verwiesen wird, ist dieses in seiner jeweils geltenden Fassung anzuwenden.
 
