@@ -1969,26 +1969,6 @@ Fernsprechverbindung.
 
 § 308. In allen Dampfkessel- und Maschinenräumen sind die geltenden Dienstvorschriften für Kesselwärter (Heizer) und die Betriebsvorschriften für Kessel und Maschinen an einer in die Augen fallenden Stelle auszuhängen.
 
-## § 309
-<!-- {"label":"§ 309","id":"NOR40008907","since":"1984-07-01"} -->
-
-§ 309. (Anm.: aufgehoben durch BGBl. Nr. 12/1984)
-
-## § 310
-<!-- {"label":"§ 310","id":"NOR40008908","since":"1984-07-01"} -->
-
-§ 310. (Anm.: aufgehoben durch BGBl. Nr. 12/1984)
-
-## § 311
-<!-- {"label":"§ 311","id":"NOR40008909","since":"1984-07-01"} -->
-
-§ 311. (Anm.: aufgehoben durch BGBl. Nr. 12/1984)
-
-## § 312
-<!-- {"label":"§ 312","id":"NOR40008910","since":"1984-07-01"} -->
-
-§ 312. (Anm.: aufgehoben durch BGBl. Nr. 12/1984)
-
 ## § 314
 <!-- {"label":"§ 314","id":"NOR40008912","since":"1975-10-01"} -->
 
