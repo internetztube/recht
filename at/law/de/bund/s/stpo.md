@@ -599,24 +599,25 @@ Nimmt der Staatsanwalt später die vorbehaltene Verfolgung wieder auf, so ist ei
 § 76. Jedes Mitglied der Staatsanwaltschaft ist verpflichtet, sich von dem Zeitpunkt, in dem ihm ein Ausschließungsgrund bekanntgeworden ist, des Einschreitens in der Sache zu enthalten, für die es ausgeschlossen erscheint, sie seinem Stellvertreter zu überlassen und davon seinem unmittelbaren Vorgesetzten die Anzeige zu erstatten. Durch Beschwerden von Parteien gegen das Einschreiten eines Staatsanwaltes, der sich nach dem Gesetze des Einschreitens hätte enthalten sollen, darf das Verfahren nicht aufgehalten werden.
 
 ## § 77
-<!-- {"label":"§ 77","id":"NOR12030376","since":"1975-12-31"} -->
+<!-- {"label":"§ 77","id":"NOR40007689","since":"2000-06-01","amended_by":"BGBl. I Nr. 26/2000"} -->
 
 **VIII. Hauptstück**
 **Von der Bekanntmachung der gerichtlichen Verfügungen und von der Gestattung der Akteneinsicht**
-§ 77. (1) Die Bekanntmachung gerichtlicher Verfügungen geschieht entweder durch mündliche Verkündung vor Gericht oder durch Zustellung der Urschrift oder einer amtlich beglaubigten Abschrift.
-(2) Die mündliche Verkündung muß durch ein Protokoll beurkundet werden. Auf Verlangen ist jedem, dem eine Verfügung mündlich verkündet wird, eine Abschrift der Verfügung zu erteilen.
+§ 77. (1) Die Bekanntmachung gerichtlicher Erledigungen erfolgt durch mündliche Verkündung, durch Zustellung einer Ausfertigung (§ 79 GOG), durch Telefax oder im elektronischen Rechtsverkehr nach Maßgabe des § 89a GOG.
+(2) Mündliche Verkündungen sind zu protokollieren. Jeder Person, der mündlich verkündet wird, ist der Inhalt der gerichtlichen Erledigung auf Verlangen schriftlich oder elektronisch zu übermitteln.
 
 ## § 78
-<!-- {"label":"§ 78","id":"NOR12030377","since":"1975-12-31"} -->
+<!-- {"label":"§ 78","id":"NOR40007690","since":"2000-06-01","amended_by":"BGBl. I Nr. 26/2000"} -->
 
-§ 78. Die Zustellung der gerichtlichen Verfügungen an die Staatsanwaltschaft geschieht durch Mitteilung der Urschrift. Der Beamte der Staatsanwaltschaft setzt auf die Urschrift die Bestätigung der Einsichtnahme unter Beifügung des Datums. Auf Verlangen ist ihm eine Abschrift zu erteilen.
+§ 78. Der Staatsanwaltschaft kann auch durch Übermittlung der gerichtlichen Akten zugestellt werden. In diesem Fall hat die Staatsanwaltschaft den Tag des Einlangens und den Tag der Einsichtnahme auf der Urschrift zu beurkunden. Auf ihr Verlangen ist ihr eine Ausfertigung zu überlassen.
 
 ## § 79
-<!-- {"label":"§ 79","id":"NOR12030378","since":"1975-12-31"} -->
+<!-- {"label":"§ 79","id":"NOR40007691","since":"2000-06-01","amended_by":"BGBl. I Nr. 26/2000"} -->
 
-§ 79. (1) Die Vorladung zur Hauptverhandlung in erster Instanz muß dem Beschuldigten selbst zugestellt werden.
-(2) Diese Vorladung des Privatanklägers und Privatbeteiligten sowie alle Aktenstücke, von deren Behändigung für einen Beteiligten die Frist zur Ergreifung eines Rechtsmittels oder des Einspruches gegen die Versetzung in den Anklagestand läuft, müssen entweder der Partei selbst oder ihrem bestellten Vertreter zugestellt werden.
-(3) In den in den ersten beiden Absätzen bezeichneten Fällen hat die Zustellung zu eigenen Handen des Empfängers zu geschehen. In allen anderen Fällen ist Ersatzzustellung zulässig.
+§ 79. (1) Vorladungen der Parteien zur Hauptverhandlung, andere Ladungen und Aufforderungen, deren Befolgung durch Beugestrafe oder andere Zwangsmittel durchgesetzt werden kann, sowie Erledigungen und andere Schriftstücke, deren Zustellung die Frist zur Ergreifung eines Rechtsmittels oder eines Rechtsbehelfs auslöst, sind dem Empfänger zu eigenen Handen (§ 21 des Zustellgesetzes) zuzustellen. Einer in die Verteidigerliste eingetragenen Person kann jedoch auch in diesen Fällen mit Zustellnachweis (§§ 13 bis 20 des Zustellgesetzes) zugestellt werden. Ladungen der Staatsanwaltschaft und von Zeugen können ohne Zustellnachweis erfolgen.
+(2) Der Zustellung mit Zustellnachweis gleichzuhalten ist eine Übermittlung durch Telefax oder im elektronischen Rechtsverkehr nach Maßgabe des § 89a GOG.
+(3) Im Übrigen kann ohne Zustellnachweis zugestellt werden, soweit im Einzelnen nichts Anderes bestimmt wird.
+(4) Soweit eine Partei durch einen Verteidiger oder eine andere Person vertreten wird, ist diesem Verteidiger oder Vertreter zuzustellen. Die Vorladung und das Abwesenheitsurteil sind in jedem Fall auch an den Beschuldigten selbst zu richten.
 
 ## § 80
 <!-- {"label":"§ 80","id":"NOR12039098","since":"1997-03-01","amended_by":"BGBl. Nr. 762/1996"} -->

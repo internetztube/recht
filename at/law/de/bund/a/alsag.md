@@ -189,7 +189,7 @@ ab 1. Jänner 2001 300 S.
 (3) Dem Bund, vertreten durch das Hauptzollamt, wird das Recht eingeräumt, Beschwerde gemäß Art. 131 Abs. 2 B-VG an den Verwaltungsgerichtshof zu erheben.
 
 ## § 11
-<!-- {"label":"§ 11","id":"NOR12136053","since":"1992-12-05","amended_by":"BGBl. Nr. 760/1992"} -->
+<!-- {"label":"§ 11","id":"NOR40007784","since":"2000-06-01","amended_by":"BGBl. I Nr. 26/2000"} -->
 
 **Zweckbindung**
 § 11. (1) Der Beitrag ist eine ausschließliche Bundesabgabe.
@@ -198,14 +198,15 @@ ab 1. Jänner 2001 300 S.
 - 2. zur Erstellung eines Verdachtsflächenkatasters, eines Altlastenatlasses und der Prioritätenklassifizierung,
 - 3. zur teilweisen oder gänzlichen Finanzierung der Maßnahmen zur Altlastensicherung und sanierung, einschließlich der erforderlichen Vorleistungen,
 - 4. zur Errichtung, Erweiterung oder Verbesserung von Abfallbehandlungsanlagen, soweit diese zur Sanierung von Altlasten erforderlich sind,
-- 5. für Studien und Projekte, einschließlich solcher zur Entwicklung von Sicherungs- und Sanierungstechnologien.
+- 5. für Studien und Projekte, einschließlich solcher zur Entwicklung von Sicherungs- und Sanierungstechnologien,
+- 6. zur Finanzierung der für die Abgeltung der Abwicklungsstelle gemäß § 11 Abs. 1 Umweltförderungsgesetz, BGBl. Nr. 185/1993, in der jeweils geltenden Fassung für die Abwicklung der Altlastenförderung (§§ 29 ff UFG) entstehenden Kosten.
 
 ## § 12
-<!-- {"label":"§ 12","id":"NOR12139565","since":"1996-01-01","amended_by":"BGBl. Nr. 201/1996"} -->
+<!-- {"label":"§ 12","id":"NOR40007785","since":"2000-06-01","amended_by":"BGBl. I Nr. 26/2000"} -->
 
 **Überweisung der Altlastenbeiträge**
 § 12. (1) Die ab dem 1. Jänner 1993 eingehenden Mittel an Altlastenbeiträgen kommen zur Gänze dem Bundesminister für Umwelt, Jugend und Familie zugute.
-(2) 15 vH des Aufkommens von Altlastenbeiträgen ist vom Bundesminister für Umwelt, Jugend und Familie zur Erfüllung der Aufgaben gemäß §§ 13 und 14, mit Ausnahme des Personal- und Amtssachaufwandes, sowie für Studien und Projekte zur Erfassung, Abschätzung und Bewertung von Verdachtsflächen und zur Erfassung von Altlasten zu verwenden. Die für die Erfüllung dieser Aufgaben nicht ausgeschöpften Mittel sind für die Förderung nach § 30 ff. des Umweltförderungsgesetzes, BGBl. Nr. 185/1993, in der geltenden Fassung zu verwenden.
+(2) 15 vH des Aufkommens von Altlastenbeiträgen ist vom Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft zur Erfüllung der Aufgaben gemäß den §§ 13 und 14, mit Ausnahme des Personal- und Amtssachaufwandes, sowie für Studien und Projekte zur Erfassung, Abschätzung und Bewertung von Verdachtsflächen und zur Erfassung von Altlasten sowie zur Abgeltung der gemäß § 11 Abs. 2 Z 6 anfallenden Abwicklungskosten zu verwenden. Die für die Erfüllung dieser Aufgaben nicht ausgeschöpften Mittel sind für die Förderung nach §§ 30 ff UFG zu verwenden.
 (3) Der Bundesminister für Umwelt, Jugend und Familie hat aus Mitteln gemäß Abs. 2 den Aufwand, der mit der Besorgung der Aufgaben des Landeshauptmannes gemäß dem § 13 verbunden ist, und den Aufwand für Planungsaufträge des Bundes zu tragen; für Personal- und Amtssachaufwand besteht keine Kostentragungspflicht.
 (4) Vom Aufkommen an Altlastenbeiträgen gemäß Abs. 2, wovon in Verbindung mit § 53 Abs. 2 des Bundeshaushaltsgesetzes, BGBl. Nr. 213/1986, in der Fassung des Bundesgesetzes BGBl. Nr. 297/1995, Rücklagen gebildet wurden, können zur Abdeckung des Liquiditätsbedarfes in den Jahren 1996 und 1997 insgesamt höchstens 100 Millionen Schilling für Zwecke der Förderung nach § 30 ff. des Umweltförderungsgesetzes, BGBl. Nr. 185/1993, in der geltenden Fassung verwendet werden.
 

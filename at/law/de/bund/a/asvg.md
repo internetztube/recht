@@ -1507,7 +1507,7 @@ Anm. 5: für 2000: 1 571 S)
 (2) Der den einzelnen Trägern der Pensionsversicherung nach Abs. 1 gebührende Beitrag des Bundes ist monatlich im erforderlichen Ausmaß unter Bedachtnahme auf die Kassenlage des Bundes zu bevorschussen.
 
 ## § 80a
-<!-- {"label":"§ 80a","id":"NOR12093540","since":"1996-01-01","amended_by":"BGBl. Nr. 201/1996"} -->
+<!-- {"label":"§ 80a","id":"NOR40007897","since":"2000-06-01","amended_by":"BGBl. I Nr. 26/2000"} -->
 
 § 80a. (1) Die Allgemeine Unfallversicherungsanstalt hat an den Ausgleichsfonds der Pensionsversicherungsträger (§ 447g) 1,5 Milliarden Schilling am 20. November 1992 zu überweisen.
 (2) Abweichend von § 80 Abs. 1 leistet der Bund für das Geschäftsjahr 1992 einen Beitrag, der sich gegenüber dem nach § 80 Abs. 1 zu ermittelnden Betrag vermindert:
@@ -1522,6 +1522,7 @@ Anm. 5: für 2000: 1 571 S)
 - 2. 400 Millionen Schilling am 15. April 1997,
 - 3. 400 Millionen Schilling am 15. Oktober 1997
 zu überweisen.
+(6) Die Allgemeine Unfallversicherungsanstalt hat am 16. Oktober 2000 an den beim Hauptverband eingerichteten Ausgleichsfonds der Träger der Pensionsversicherung (§ 447g) 1 000 Millionen Schilling zu überweisen.
 
 ## § 80b
 <!-- {"label":"§ 80b","id":"NOR12093541","since":"1996-01-01","amended_by":"BGBl. Nr. 201/1996"} -->

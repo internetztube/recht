@@ -753,16 +753,9 @@ Zustellung von Klagen
 § 106. Klagen und Schriftstücke, die wie Klagen zuzustellen sind, können nur zu eigenen Handen des Empfängers oder seines zur Übernahme von Klagen oder anderen wie solche zuzustellenden Schriftstücken ermächtigten Vertreters oder in Rechtssachen, die sich auf den Betrieb eines Handelsgewerbes beziehen, zu Handen eines Prokuristen (Gesamtprokuristen) des Empfängers zugestellt werden.
 
 ## § 112
-<!-- {"label":"§ 112","id":"NOR12020245","since":"1983-03-01","amended_by":"BGBl. Nr. 201/1982"} -->
+<!-- {"label":"§ 112","id":"NOR40007669","since":"2000-06-01","amended_by":"BGBl. I Nr. 26/2000"} -->
 
-§ 112. Sind beide Parteien durch Rechtsanwälte vertreten, so kann jeder dieser Rechtsanwälte, der einen Schriftsatz einbringt, die für den Gegner bestimmte Gleichschrift dessen Rechtsanwalt durch einen Boten oder durch die Post direkt übersenden; diese Übersendung ist auf dem dem Gericht überreichten Stück des Schriftsatzes zu vermerken. Dies gilt nicht für Schriftsätze, die dem Empfänger zu eigenen Handen zuzustellen sind oder durch deren Zustellung eine Notfrist in Lauf gesetzt wird.
-
-## § 113
-<!-- {"label":"§ 113","id":"NOR12020246","since":"1919-03-01"} -->
-
-§. 113.
-(1) So lange sich ein Rechtsanwalt nicht mit Zustimmung des gegnerischen Rechtsanwalts zur Besorgung der Zustellung bei Gericht bereit erklärt hat, sind die in der betreffenden Streitsache vorkommenden Zustellungen von amtswegen zu vollziehen.
-(2) Die durch Zustellung zwischen Rechtsanwälten im Vergleiche zur sonstigen Zustellung von amtswegen etwa erwachsenden Mehrkosten hat die Partei, deren Rechtsanwalt sich zur Besorgung der Zustellung erboten hat, und zwar ohne Anspruch auf Rückersatz zu tragen.
+§ 112. Sind beide Parteien durch Rechtsanwälte vertreten, so hat jeder dieser Rechtsanwälte, der einen Schriftsatz einbringt, die für den Gegner bestimmte Gleichschrift dessen Rechtsanwalt durch einen Boten, die Post oder mittels Telefax oder elektronischer Post direkt zu übersenden; diese Übersendung ist auf dem dem Gericht überreichten Stück des Schriftsatzes zu vermerken. Dies gilt nicht für Schriftsätze, die dem Empfänger zu eigenen Handen zuzustellen sind oder durch deren Zustellung eine Notfrist in Lauf gesetzt wird.
 
 ## § 115
 <!-- {"label":"§ 115","id":"NOR12020248","since":"1983-03-01","amended_by":"BGBl. Nr. 201/1982"} -->
@@ -2293,11 +2286,11 @@ Alle Umstände, welche auf die Unbefangenheit des Zeugen und die Glaubwürdigkei
 (4) Ungeachtet der im Absatze 1, Z 3, bezeichneten Umstände sind Zeugen auf Antrag zur Vernehmung vor das erkennende Gericht zu laden, wenn sich eine Partei bereit erklärt, den damit verbundenen Aufwand, soweit derselbe die Kosten der Beweisaufnahme durch den ersuchten Richter übersteigt, ohne Anspruch auf Ersatz zu bestreiten. Der Vorsitzende kann anordnen, dass die antragstellende Partei innerhalb einer bestimmten Frist einen von ihm zu bestimmenden Betrag zur Deckung dieses Aufwandes vorschussweise erlege (§. 332, Absatz 2).
 
 ## § 329
-<!-- {"label":"§ 329","id":"NOR12020465","since":"1898-01-01"} -->
+<!-- {"label":"§ 329","id":"NOR40007670","since":"2000-06-01","amended_by":"BGBl. I Nr. 26/2000"} -->
 
-Ladung.
-§. 329.
-(1) Die Ladung eines Zeugen ist vom Gerichte auszufertigen.
+**Ladung.**
+**§. 329.**
+(1) Die Ladung eines Zeugen ist vom Gerichte auszufertigen. Die erstmalige Ladung hat ohne Zustellnachweis zu erfolgen.
 (2) Die Ladung hat nebst der Benennung der Parteien und einer kurzen Bezeichnung des Gegenstandes der Vernehmung die Aufforderung zu enthalten, zur Ablegung eines Zeugnisses bei der gleichzeitig nach Ort und Zeit bestimmten Tagsatzung zu erscheinen. In der Ladungsurkunde sind die gesetzlichen Bestimmungen über die Zeugengebüren sowie die gesetzlichen Folgen des Ausbleibens bekannt zu geben.
 
 ## § 330
