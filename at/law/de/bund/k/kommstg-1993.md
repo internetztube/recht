@@ -28,12 +28,13 @@ Dienstnehmer
 - c) Personen, die seitens einer Körperschaft des öffentlichen Rechts zur Dienstleistung zugewiesen werden.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR12056470","since":"1998-01-10","amended_by":"BGBl. I Nr. 10/1998"} -->
+<!-- {"label":"§ 3","id":"NOR40062125","since":"2004-12-31","amended_by":"BGBl. I Nr. 180/2004"} -->
 
-Unternehmen, Unternehmer
+**Unternehmen, Unternehmer**
 § 3. (1) Das Unternehmen umfaßt die gesamte gewerbliche oder berufliche Tätigkeit des Unternehmers. Gewerblich oder beruflich ist jede nachhaltige Tätigkeit zur Erzielung von Einnahmen, auch wenn die Absicht, Gewinn (Überschuß) zu erzielen, fehlt oder eine Personenvereinigung nur gegenüber ihren Mitgliedern tätig wird. Als Unternehmer und Unternehmen gelten stets und in vollem Umfang Körperschaften im Sinne des § 7 Abs. 3 des Körperschaftsteuergesetzes 1988, Stiftungen sowie Mitunternehmerschaften im Sinne des Einkommensteuergesetzes 1988 und sonstige Personengesellschaften.
 (2) Unternehmer ist, wer eine gewerbliche oder berufliche Tätigkeit selbständig ausübt. Die gewerbliche oder berufliche Tätigkeit wird nicht selbständig ausgeübt, soweit natürliche Personen, einzeln oder zusammengeschlossen, einem Unternehmen derart eingegliedert sind, daß sie den Weisungen des Unternehmers zu folgen verpflichtet sind.
 (3) Die Körperschaften des öffentlichen Rechts sind nur im Rahmen ihrer Betriebe gewerblicher Art (§ 2 des Körperschaftsteuergesetzes 1988) und ihrer land- oder forstwirtschaftlichen Betriebe gewerblich oder beruflich tätig. Als Betriebe gewerblicher Art im Sinne dieses Bundesgesetzes gelten jedoch stets Wasserwerke, Schlachthöfe, Anstalten zur Müllbeseitigung, zur Tierkörpervernichtung und zur Abfuhr von Spülwasser und Abfällen sowie die Vermietung und Verpachtung von Grundstücken durch öffentlich-rechtliche Körperschaften.
+(4) Die ÖBB-Holding AG und ihre im Bundesbahngesetz, BGBl. Nr. 825/1992 in der Fassung des Bundesgesetzes BGBl. I Nr. 142/2004, namentlich angeführten Tochter- und Enkelgesellschaften gelten als ein Unternehmen (ÖBB-Gesellschaften).
 
 ## § 4
 <!-- {"label":"§ 4","id":"NOR12052700","since":"1993-12-01"} -->
@@ -59,29 +60,29 @@ Bemessungsgrundlage
 (3) Die Arbeitslöhne sind nur insoweit steuerpflichtig, als sie mit der unternehmerischen Tätigkeit zusammenhängen. Ist die Feststellung der mit der unternehmerischen Tätigkeit zusammenhängenden Arbeitslöhne mit einem unverhältnismäßigen Aufwand verbunden, können die erhebungsberechtigten Gemeinden mit dem Steuerschuldner eine Vereinbarung über die Höhe der Bemessungsgrundlage treffen.
 
 ## § 6
-<!-- {"label":"§ 6","id":"NOR40025063","since":"2001-12-19","amended_by":"BGBl. I Nr. 144/2001"} -->
+<!-- {"label":"§ 6","id":"NOR40062126","since":"2004-12-31","amended_by":"BGBl. I Nr. 180/2004"} -->
 
-Steuerschuldner
-§ 6. Steuerschuldner ist der Unternehmer, in dessen Unternehmen die Dienstnehmer beschäftigt werden. Werden Personen von einer inländischen Betriebsstätte eines Unternehmens zur Arbeitsleistung überlassen, ist der überlassende Unternehmer Steuerschuldner. Wird das Unternehmen für Rechnung mehrerer Personen betrieben, sind diese Personen und der Unternehmer Gesamtschuldner; dies gilt auch für Mitunternehmer im Sinne des Einkommensteuergesetzes 1988.
+**Steuerschuldner**
+§ 6. Steuerschuldner ist der Unternehmer, in dessen Unternehmen die Dienstnehmer beschäftigt werden. Werden Personen von einer inländischen Betriebsstätte eines Unternehmens zur Arbeitsleistung überlassen, ist der überlassende Unternehmer Steuerschuldner. Wird das Unternehmen für Rechnung mehrerer Personen betrieben, sind diese Personen und der Unternehmer Gesamtschuldner; dies gilt auch für Mitunternehmer im Sinne des Einkommensteuergesetzes 1988. Als Steuerschuldner des Unternehmens ÖBB-Gesellschaften (§ 3 Abs. 4) gilt die ÖBB-Holding AG.
 
 ## § 7
-<!-- {"label":"§ 7","id":"NOR40025064","since":"2001-12-19","amended_by":"BGBl. I Nr. 144/2001"} -->
+<!-- {"label":"§ 7","id":"NOR40062127","since":"2004-12-31","amended_by":"BGBl. I Nr. 180/2004"} -->
 
-Erhebungsberechtigte Gemeinde
+**Erhebungsberechtigte Gemeinde**
 § 7. (1) Das Unternehmen unterliegt der Kommunalsteuer in der Gemeinde, in der eine Betriebsstätte unterhalten wird. Werden Personen von einer inländischen Betriebsstätte eines Unternehmens einem Beschäftiger länger als sechs Kalendermonate zur Arbeitsleistung überlassen, so ist die Gemeinde, in der sich die Unternehmensleitung des Beschäftigers befindet, für Zeiträume nach Ablauf des sechsten Kalendermonates erhebungsberechtigt. Im Falle einer Arbeitsunterbrechung, die länger als einen Kalendermonat dauert, beginnt die Frist nach Ablauf des Kalendermonates der Beendigung der Arbeitsunterbrechung neu zu laufen. Wird eine neue Sechsmonatsfrist in Gang gesetzt, bleibt die bisherige Gemeinde
-- - bei Beschäftigerwechsel für den Kalendermonat des Beschäftigerwechsels,
-- - bei mehr als einmonatiger Arbeitsunterbrechung für die Kalendermonate, in denen die Arbeit unterbrochen ist,
+- – bei Beschäftigerwechsel für den Kalendermonat des Beschäftigerwechsels,
+- – bei mehr als einmonatiger Arbeitsunterbrechung für die Kalendermonate, in denen die Arbeit unterbrochen ist,
 noch erhebungsberechtigt.
-(2) Erstreckt sich eine Betriebsstätte über mehrere Gemeinden (mehrgemeindliche Betriebsstätte), wird die Kommunalsteuer von jeder Gemeinde nach Maßgabe des § 10 erhoben. Bei den Österreichischen Bundesbahnen begründen Verbindungen durch Gleisanlagen für sich allein keine mehrgemeindliche Betriebsstätte.
+(2) Erstreckt sich eine Betriebsstätte über mehrere Gemeinden (mehrgemeindliche Betriebsstätte), wird die Kommunalsteuer von jeder Gemeinde nach Maßgabe des § 10 erhoben. Beim Unternehmen ÖBB-Gesellschaften (§ 3 Abs. 4) und bei den Österreichischen Bundesbahnen begründen Verbindungen durch Gleisanlagen für sich allein keine mehrgemeindliche Betriebsstätte.
 (3) Wanderunternehmen unterliegen der Kommunalsteuer in den Gemeinden, in denen das Unternehmen ausgeübt wird. Unter Wanderunternehmen wird eine ohne örtlich feste Betriebsstätte im Inland im Umherziehen ausgeübte unternehmerische Tätigkeit verstanden.
 (4) Schiffahrtsunternehmen, die im Inland eine feste örtliche Anlage oder Einrichtung zur Ausübung des Unternehmens nicht unterhalten, unterliegen der Kommunalsteuer in der Gemeinde, in der die inländischen Heimathäfen der Schiffe gelegen sind, oder, wenn kein inländischer Heimathafen vorhanden ist, in der Gemeinde, in der die Schiffe in einem inländischen Schiffsregister eingetragen sind; gleiches gilt für auf solchen Schiffen unterhaltene Betriebsstätten. Dies gilt nicht für Schiffe, die im regelmäßigen Liniendienst ausschließlich zwischen ausländischen Häfen verkehren.
 
 ## § 8
-<!-- {"label":"§ 8","id":"NOR12056474","since":"1998-01-10","amended_by":"BGBl. I Nr. 10/1998"} -->
+<!-- {"label":"§ 8","id":"NOR40062128","since":"2004-12-31","amended_by":"BGBl. I Nr. 180/2004"} -->
 
-Steuerbefreiungen
+**Steuerbefreiungen**
 § 8. Von der Kommunalsteuer sind befreit:
-- 1. Die Österreichischen Bundesbahnen mit 66% der Bemessungsgrundlage;
+- 1. Das Unternehmen ÖBB-Gesellschaften (§ 3 Abs. 4) und die Österreichischen Bundesbahnen mit 66% der Bemessungsgrundlage;
 - 2. Körperschaften, Personenvereinigungen oder Vermögensmassen, soweit sie mildtätigen Zwecken und/oder gemeinnützigen Zwecken auf dem Gebiet der Gesundheitspflege, Kinder-, Jugend-, Familien-, Kranken-, Behinderten-, Blinden- und Altenfürsorge dienen (§§ 34 bis 37, §§ 39 bis 47 der Bundesabgabenordnung). § 5 Abs. 3 letzter Satz ist sinngemäß anzuwenden.
 
 ## § 9
@@ -102,14 +103,15 @@ Zerlegung und Zuteilung der Bemessungsgrundlage
 (6) Ist ein Kommunalsteuerbescheid von einem Zerlegungs- oder Zuteilungsbescheid abzuleiten ist er ohne Rücksicht darauf, ob die Rechtskraft eingetreten ist, im Falle der nachträglichen Abänderung, Aufhebung oder Erlassung des Zerlegungs oder Zuteilungsbescheides von Amts wegen von der Gemeinde durch einen neuen Kommunalsteuerbescheid zu ersetzen, oder, wenn die Voraussetzungen für die Erlassung eines abgeleiteten Kommunalsteuerbescheides nicht mehr vorliegen, aufzuheben.
 
 ## § 11
-<!-- {"label":"§ 11","id":"NOR40034459","since":"2002-08-14","amended_by":"BGBl. I Nr. 132/2002"} -->
+<!-- {"label":"§ 11","id":"NOR40062129","since":"2004-12-31","amended_by":"BGBl. I Nr. 180/2004"} -->
 
 Entstehung der Steuerschuld, Selbstberechnung, Fälligkeit und
 Steuererklärung
 § 11. (1) Die Steuerschuld entsteht mit Ablauf des Kalendermonates, in dem Lohnzahlungen gewährt, Gestellungsentgelte gezahlt (§ 2 lit. b) oder Aktivbezüge ersetzt (§ 2 lit. c) worden sind. Lohnzahlungen, die regelmäßig wiederkehrend bis zum 15. Tag eines Kalendermonats für den vorangegangenen Kalendermonat gewahrt werden, sind dem vorangegangenen Kalendermonat zuzurechnen.
 (2) Die Kommunalsteuer ist vom Unternehmer für jeden Kalendermonat selbst zu berechnen und bis zum 15. des darauffolgenden Monates (Fälligkeitstag) an die Gemeinde zu entrichten.
 (3) Erweist sich die Selbstberechnung des Unternehmers als nicht richtig oder wird die selbstberechnete Kommunalsteuer nicht oder nicht vollständig entrichtet, hat die Gemeinde einen Kommunalsteuerbescheid zu erlassen.
-(4) Für jedes abgelaufene Kalenderjahr ist bis 31. März des darauffolgenden Kalenderjahres der Gemeinde eine nach Kalendermonaten aufgegliederte Steuererklärung über die Berechnungsgrundlagen abzugeben; im Falle der Aufgabe einer Betriebsstätte ist die Steuererklärung binnen einem Monat ab Aufgabe abzugeben.
+(4) Für jedes abgelaufene Kalenderjahr hat der Unternehmer bis Ende März des folgenden Kalenderjahres der Gemeinde eine Steuererklärung abzugeben. Die Steuererklärung hat die gesamte auf das Unternehmen entfallende Bemessungsgrundlage aufgeteilt auf die beteiligten Gemeinden zu enthalten. Im Falle der Schließung der einzigen Betriebsstätte in der Gemeinde ist zusätzlich binnen einem Monat ab Schließung an diese Gemeinde eine Steuererklärung mit der Bemessungsgrundlage dieser Gemeinde abzugeben. Die Übermittlung der Steuererklärung hat elektronisch im Wege von FinanzOnline zu erfolgen. Der Bundesminister für Finanzen wird ermächtigt, den Inhalt und das Verfahren der elektronischen Übermittlung mit Verordnung festzulegen. Ist dem Unternehmer die elektronische Übermittlung mangels technischer Voraussetzungen unzumutbar, ist der Gemeinde die Steuerklärung unter Verwendung eines amtlichen Vordruckes zu übermitteln. Die Gemeinden haben die Daten der Steuererklärung hinsichtlich der jeweils auf sie entfallenden Bemessungsgrundlagen der Finanzverwaltung des Bundes im Wege des FinanzOnline zu übermitteln.
+Die Abgabenbehörden des Bundes sind berechtigt, die Daten der Steuererklärung nach Maßgabe des § 14 Abs. 2 zu verwenden.
 (5) Der Unternehmer hat jene Aufzeichnungen zu führen, die zur Erfassung der abgabepflichtigen Tatbestände dienen.
 
 ## § 12
@@ -134,7 +136,7 @@ Kommunalsteuerprüfung
 (3) Der Aufwand für die Kommunalsteuerprüfung ist bei Prüfungen durch das Finanzamt vom Bund, bei Prüfungen durch den Krankenversicherungsträger vom Krankenversicherungsträger zu tragen.
 
 ## § 16
-<!-- {"label":"§ 16","id":"NOR40034462","since":"2002-08-14","amended_by":"BGBl. I Nr. 132/2002"} -->
+<!-- {"label":"§ 16","id":"NOR40062130","since":"2004-12-31","amended_by":"BGBl. I Nr. 180/2004"} -->
 
 Inkrafttreten
 § 16. (1) Die Bestimmungen dieses Bundesgesetzes sind erstmals für den Monat Jänner 1994 anzuwenden.
@@ -144,6 +146,7 @@ Inkrafttreten
 (5) § 9 sowie § 15 Abs. 1 und 2, jeweils in der Fassung des Bundesgesetzes BGBl. I Nr. 59/2001, sind erstmals für den Monat Jänner 2002 anzuwenden.
 (6) § 2 lit. b, § 5 Abs. 1, § 6, § 7 Abs. 1, § 9, § 15 Abs. 1 und 2, jeweils in der Fassung des Bundesgesetzes BGBl. I Nr. 144/2001 sind erstmals für den Monat Jänner 2002 anzuwenden.
 (7) § 11 Abs. 5 und § 12, jeweils in der Fassung des Bundesgesetzes BGBl. I Nr. 132/2002, sind erstmals für den Monat Jänner 2003 anzuwenden. § 14 in der Fassung des Bundesgesetzes BGBl. I Nr. 132/2002 ist erstmals auf Kommunalsteuerprüfungen anzuwenden, die nach dem 31. Dezember 2002 begonnen werden. § 14 in der Fassung vor dem Bundesgesetz BGBl. I Nr. 132/2002 ist letztmals für Dienstgeberbeiträge anzuwenden, für die der Anspruch vor dem 1. Jänner 2003 entsteht.
+(8) § 3 Abs. 4, § 6, § 7 Abs. 2 und § 8 Z 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 180/2004 sind erstmals für den Monat Oktober 2004 anzuwenden. § 11 Abs. 4 in der Fassung des Bundesgesetzes BGBl. I Nr. 180/2004 ist erstmals auf Steuererklärungen für das Kalenderjahr 2005 anzuwenden.
 
 ## § 17
 <!-- {"label":"§ 17","id":"NOR12052713","since":"1993-12-01"} -->
