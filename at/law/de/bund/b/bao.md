@@ -13,22 +13,22 @@ language_status: "official"
 # Bundesabgabenordnung
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR12043772","since":"1980-04-19","amended_by":"BGBl. Nr. 151/1980"} -->
+<!-- {"label":"§ 1","id":"NOR12054051","since":"1995-01-01","amended_by":"BGBl. Nr. 681/1994"} -->
 
 **Anwendungsbereich des Gesetzes.**
 §1. Die Bestimmungen dieses Bundesgesetzes gelten in Angelegenheiten
-- a) der bundesrechtlich geregelten öffentlichen Abgaben (mit Ausnahme der im §78 des Allgemeinen Verwaltungsverfahrensgesetzes1950, BGBl. Nr.172, vorgesehenen Verwaltungsabgaben), in Angelegenheiten der Zölle und sonstigen Eingangs- und Ausgangsabgaben jedoch nur insoweit, als in den zollgesetzlichen Vorschriften nicht anderes bestimmt ist;
+- a) der bundesrechtlich geregelten öffentlichen Abgaben (mit Ausnahme der im §78 des Allgemeinen Verwaltungsverfahrensgesetzes1991, BGBl. Nr.51, vorgesehenen Verwaltungsabgaben) sowie der auf Grund unmittelbar wirksamer Rechtsvorschriften der Europäischen Union zu erhebenden öffentlichen Abgaben, in Angelegenheiten der Eingangs- und Ausgangsabgaben jedoch nur insoweit, als in den zollrechtlichen Vorschriften nicht anderes bestimmt ist;
 - b) der bundesrechtlich geregelten Beiträge an öffentliche Fonds oder an Körperschaften des öffentlichen Rechtes, die nicht Gebietskörperschaften sind,
 soweit diese Abgaben und Beiträge durch Abgabenbehörden des Bundes (§49 Abs.1) zu erheben sind.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR12043773","since":"1980-04-19","amended_by":"BGBl. Nr. 151/1980"} -->
+<!-- {"label":"§ 2","id":"NOR12054052","since":"1995-01-01","amended_by":"BGBl. Nr. 681/1994"} -->
 
 §2. Die Bestimmungen dieses Bundesgesetzes gelten, soweit sie hierauf nicht unmittelbar anwendbar sind und nicht anderes bestimmt ist, sinngemäß in Angelegenheiten
 - a) der von den Abgabenbehörden des Bundes zuzuerkennenden oder rückzufordernden bundesrechtlich geregelten
   - 1. Beihilfen aller Art und
   - 2. Erstattungen, Vergütungen und Abgeltungen von Abgaben und Beiträgen;
-- b) des Tabak-, Branntwein- und Salzmonopols, soweit die Abgabenbehörden des Bundes nach den diese Monopole regelnden Vorschriften behördliche Aufgaben zu besorgen haben.
+- b) des Tabak-, Salz- und Alkoholmonopols, soweit die Abgabenbehörden des Bundes nach den diese Monopole regelnden Vorschriften behördliche Aufgaben zu besorgen haben.
 
 ## § 3
 <!-- {"label":"§ 3","id":"NOR12043722","since":"1987-12-01","amended_by":"BGBl. Nr. 312/1987"} -->
@@ -43,7 +43,7 @@ soweit diese Abgaben und Beiträge durch Abgabenbehörden des Bundes (§49 Abs.1
 (5) Soweit in diesem Bundesgesetz auf Bestimmungen anderer Bundesgesetze verwiesen wird, sind diese Bestimmungen in ihrer jeweils geltenden Fassung anzuwenden.
 
 ## § 4
-<!-- {"label":"§ 4","id":"NOR12043775","since":"1980-04-19","amended_by":"BGBl. Nr. 151/1980"} -->
+<!-- {"label":"§ 4","id":"NOR12054053","since":"1995-01-01","amended_by":"BGBl. Nr. 681/1994"} -->
 
 1. ABSCHNITT.
 Allgemeine Bestimmungen.
@@ -55,10 +55,7 @@ Allgemeine Bestimmungen.
   - 2. für die zu veranlagende Abgabe mit Ablauf des Kalenderjahres, für das die Veranlagung vorgenommen wird, soweit nicht der Abgabenanspruch nach Z1 schon früher entstanden ist, oder wenn die Abgabepflicht im Lauf eines Veranlagungszeitraumes erlischt, mit dem Zeitpunkt des Erlöschens der Abgabepflicht;
   - 3. für Steuerabzugsbeträge im Zeitpunkt des Zufließens der steuerabzugspflichtigen Einkünfte;
 - b) bei der Gewerbesteuer nach dem Gewerbeertrag und dem Gewerbekapital hinsichtlich der Vorauszahlungen und der zu veranlagenden Abgabe gemäß lit.a Z1 und 2;
-- c) bei der Vermögensteuer und bei sonstigen jährlich wiederkehrend zu entrichtenden Abgaben und Beiträgen mit dem Beginn des Kalenderjahres, für das die Abgabe (der Beitrag) erhoben wird;
-- d) bei den Verbrauchsteuern
-  - 1. im Zeitpunkt, in dem verbrauchsteuerpflichtige Gegenstände aus dem Herstellungsbetrieb weggebracht oder in diesem verbraucht werden;
-  - 2. wenn im Zug einer Bestandsaufnahme verbrauchsteuerpflichtiger Gegenstände in einem Betrieb, in dem solche Gegenstände gewonnen, hergestellt oder unversteuert gelagert werden oder einer begünstigten Verwendung dienen, Fehlmengen festgestellt worden sind, im Zeitpunkt der Bestandsaufnahme, soweit nicht ein früherer Zeitpunkt der Entstehung des Abgabenanspruches festgestellt werden kann; für diese Fehlmengen entsteht gegen den Betriebsinhaber der Abgabenanspruch insoweit, als sie auf Umstände zurückzuführen sind, die nach den Verbrauchsteuervorschriften einen Abgabenanspruch gegen ihn begründen.
+- c) bei der Vermögensteuer und bei sonstigen jährlich wiederkehrend zu entrichtenden Abgaben und Beiträgen mit dem Beginn des Kalenderjahres, für das die Abgabe (der Beitrag) erhoben wird.
 (3) In Abgabenvorschriften enthaltene Bestimmungen über den Zeitpunkt der Entstehung des Abgabenanspruches (der Steuerschuld) bleiben unberührt.
 (4) Der Zeitpunkt der Festsetzung und der Fälligkeit einer Abgabe ist ohne Einfluß auf die Entstehung des Abgabenanspruches.
 
@@ -334,9 +331,9 @@ Nebenzwecken, keine anderen als gemeinnützige, mildtätige oder kirchliche Zwec
 (3) Unterhält eine Körperschaft einen wirtschaftlichen Geschäftsbetrieb, auf den weder die Voraussetzungen des Abs. 1 noch jene des Abs. 2 zutreffen, so findet § 44 Anwendung.
 
 ## § 45a
-<!-- {"label":"§ 45a","id":"NOR12043817","since":"1983-12-14","amended_by":"BGBl. Nr. 587/1983"} -->
+<!-- {"label":"§ 45a","id":"NOR12054054","since":"1995-01-01","amended_by":"BGBl. Nr. 681/1994"} -->
 
-§45a. Übersteigen Umsätze gemäß §1 Abs.1 Z1 und 2 des Umsatzsteuergesetzes1972, BGBl. Nr.223, die von einer Körperschaft im Rahmen von land- und forstwirtschaftlichen Betrieben, Gewerbebetrieben und wirtschaftlichen Geschäftsbetrieben gemäß §45 Abs.3 ausgeführt werden, im Veranlagungszeitraum insgesamt nicht den Betrag von 500000S, so gilt unbeschadet der Ermächtigung des §44 Abs.2 eine Bewilligung im Sinne der letztgenannten Bestimmung insoweit als erteilt, als die Abgabepflicht hinsichtlich dieser Betriebe zwar bestehen bleibt, die Begünstigungen der Körperschaft auf abgabenrechtlichem Gebiet jedoch nicht berührt werden. Voraussetzung dafür ist, daß erzielte Überschüsse dieser Betriebe zur Förderung gemeinnütziger, mildtätiger oder kirchlicher Zwecke der Körperschaft dienen.
+§45a. Übersteigen Umsätze gemäß §1 Abs.1 Z1 und 2 des Umsatzsteuergesetzes1994, die von einer Körperschaft im Rahmen von land- und forstwirtschaftlichen Betrieben, Gewerbebetrieben und wirtschaftlichen Geschäftsbetrieben gemäß §45 Abs.3 ausgeführt werden, im Veranlagungszeitraum insgesamt nicht den Betrag von 500000S, so gilt unbeschadet der Ermächtigung des §44 Abs.2 eine Bewilligung im Sinne der letztgenannten Bestimmung insoweit als erteilt, als die Abgabepflicht hinsichtlich dieser Betriebe zwar bestehen bleibt, die Begünstigungen der Körperschaft auf abgabenrechtlichem Gebiet jedoch nicht berührt werden. Voraussetzung dafür ist, daß erzielte Überschüsse dieser Betriebe zur Förderung gemeinnütziger, mildtätiger oder kirchlicher Zwecke der Körperschaft dienen.
 
 ## § 46
 <!-- {"label":"§ 46","id":"NOR12043818","since":"1962-01-01"} -->
@@ -502,14 +499,14 @@ A. Abgabenbehörden.
 §67. Für die Erhebung der Versicherungssteuer und der Feuerschutzsteuer ist das Finanzamt örtlich zuständig, in dessen Bereich sich der Ort der Geschäftsleitung, des Sitzes (Wohnsitzes) oder der wirtschaftlich bedeutendsten inländischen Betriebsstätte des Versicherers oder seines zur Entgegennahme des Versicherungsentgeltes Bevollmächtigten befindet.
 
 ## § 68
-<!-- {"label":"§ 68","id":"NOR12043841","since":"1962-01-01"} -->
+<!-- {"label":"§ 68","id":"NOR12054055","since":"1995-01-01","amended_by":"BGBl. Nr. 681/1994"} -->
 
-§68. Für die Erhebung der Verbrauchsteuern, soweit diese nicht anläßlich der Einfuhr zu erheben sind, ist das Finanzamt örtlich zuständig, in dessen Bereich der Tatbestand verwirklicht wird, an den die Abgabepflicht geknüpft ist. Kann nicht festgestellt werden, wo dieser verwirklicht wurde, so ist jenes Finanzamt örtlich zuständig, das zuerst vom abgabepflichtigen Tatbestand Kenntnis erlangt.
+§68. Für die Erhebung der Verbrauchsteuern, soweit diese nicht anläßlich der Einfuhr zu erheben sind, ist, wenn nicht anderes bestimmt wird, das Hauptzollamt örtlich zuständig, in dessen Bereich der Tatbestand verwirklicht wird, an den die Abgabepflicht geknüpft ist. Kann nicht festgestellt werden, wo dieser verwirklicht wurde, so ist jenes Hauptzollamt örtlich zuständig, das zuerst vom abgabepflichtigen Tatbestand Kenntnis erlangt.
 
 ## § 69
-<!-- {"label":"§ 69","id":"NOR12043842","since":"1980-04-19","amended_by":"BGBl. Nr. 151/1980"} -->
+<!-- {"label":"§ 69","id":"NOR12054056","since":"1995-01-01"} -->
 
-§69. Für die Erhebung von Zöllen und sonstigen Eingangs- und Ausgangsabgaben ist das Zollamt örtlich zuständig, das auf Antrag mit der Sache befaßt wird oder von Amts wegen als erstes einschreitet.
+§69. Für die Erhebung von Eingangs- und Ausgangsabgaben ist das Zollamt örtlich zuständig, das auf Antrag mit der Sache befaßt wird oder von Amts wegen als erstes einschreitet.
 
 ## § 70
 <!-- {"label":"§ 70","id":"NOR12043843","since":"1980-04-19","amended_by":"BGBl. Nr. 151/1980"} -->
@@ -567,13 +564,13 @@ Bei mehrfachem Wohnsitz im Bereich verschiedener Finanzämter ist §55 Abs.2 sin
 (2) Die für die Abgabepflichtigen getroffenen Anordnungen gelten, soweit nicht anderes bestimmt ist, sinngemäß auch für die kraft abgabenrechtlicher Vorschriften persönlich für eine Abgabe Haftenden.
 
 ## § 78
-<!-- {"label":"§ 78","id":"NOR12043721","since":"1988-01-01","amended_by":"BGBl. Nr. 663/1987"} -->
+<!-- {"label":"§ 78","id":"NOR12054057","since":"1995-01-01","amended_by":"BGBl. Nr. 681/1994"} -->
 
-§78. (1) Partei im Abgabenverfahren ist der Abgabepflichtige (§77), im Berufungsverfahren auch jeder, der eine Berufung einbringt (Berufungswerber), einem Berufungsverfahren beigetreten ist (§§257 bis 259) oder, ohne Berufungswerber zu sein, einen Antrag auf Entscheidung der Abgabenbehörde zweiter Instanz gemäß §276 Abs.1 gestellt hat.
+§ 78. (1) Partei im Abgabenverfahren ist der Abgabepflichtige (§ 77), im Berufungsverfahren auch jeder, der eine Berufung einbringt (Berufungswerber), einem Berufungsverfahren beigetreten ist (§§ 257 bis 259) oder, ohne Berufungswerber zu sein, einen Antrag auf Entscheidung der Abgabenbehörde zweiter Instanz gemäß § 276 Abs. 1 gestellt hat.
 (2) Parteien des Abgabenverfahrens sind ferner,
-- a) wenn die Erlassung von Feststellungsbescheiden vorgesehen ist, diejenigen, an die diese Bescheide ergehen (§191 Abs.1 und 2);
+- a) wenn die Erlassung von Feststellungsbescheiden vorgesehen ist, diejenigen, an die diese Bescheide ergehen (§ 191 Abs. 1 und 2);
 - b) wenn nach den Abgabenvorschriften Steuermeßbeträge oder Einheitswerte zu zerlegen oder zuzuteilen sind, die Körperschaften, denen ein Zerlegungsanteil zugeteilt worden ist oder die auf eine Zuteilung Anspruch erheben;
-- c) wenn sich ihre Parteistellung nicht aus Abs.1 ergibt, die Verfügungsberechtigten und die Empfänger im Zollverfahren;
+- c) (Anm.: aufgehoben durch BGBl. Nr. 681/1994)
 - d) im Verfahren über eine Zwangs- oder Ordnungsstrafe die Personen, gegen die eine solche Strafe verhängt wird;
 - e) im Verfahren über einen Kostenersatz die Personen, denen die Verpflichtung zum Kostenersatz auferlegt wird.
 (3) Andere als die genannten Personen haben die Rechtsstellung einer Partei dann und insoweit, als sie auf Grund abgabenrechtlicher Vorschriften die Tätigkeit einer Abgabenbehörde in Anspruch nehmen oder als sich die Tätigkeit einer Abgabenbehörde auf sie bezieht.
@@ -892,9 +889,9 @@ Allgemeine Bestimmungen über die Erhebung der Abgaben.
 §121. Die Anzeigen gemäß §120 sind binnen einem Monat, gerechnet vom Eintritt des anmeldungspflichtigen Ereignisses, zu erstatten.
 
 ## § 122
-<!-- {"label":"§ 122","id":"NOR12043895","since":"1962-01-01"} -->
+<!-- {"label":"§ 122","id":"NOR12054060","since":"1995-01-01","amended_by":"BGBl. Nr. 681/1994"} -->
 
-§122. (1) Wer Gegenstände herstellen oder gewinnen will, an deren Herstellung, Gewinnung, Wegbringung oder Verbrauch eine Abgabepflicht geknüpft ist, hat dies dem zuständigen Finanzamt vor Eröffnung des Betriebes anzuzeigen.
+§ 122. (1) Wer Gegenstände herstellen oder gewinnen will, an deren Herstellung, Gewinnung, Wegbringung oder Verbrauch eine Abgabepflicht geknüpft ist, hat dies der Abgabenbehörde erster Instanz vor Eröffnung des Betriebes anzuzeigen.
 (2) Wer Erzeugnisse oder Waren, für die eine Abgabenbegünstigung unter einer Bedingung gewährt worden ist, in einer Weise verwenden will, die der Bedingung nicht entspricht, hat dies vorher der Abgabenbehörde anzuzeigen.
 
 ## § 123
@@ -909,17 +906,17 @@ Allgemeine Bestimmungen über die Erhebung der Abgaben.
 §124. Wer nach Handelsrecht oder anderen gesetzlichen Vorschriften zur Führung und Aufbewahrung von Büchern oder Aufzeichnungen verpflichtet ist, hat diese Verpflichtungen auch im Interesse der Abgabenerhebung zu erfüllen.
 
 ## § 125
-<!-- {"label":"§ 125","id":"NOR12052919","since":"1993-12-01","amended_by":"BGBl. Nr. 818/1993"} -->
+<!-- {"label":"§ 125","id":"NOR12054061","since":"1995-01-01","amended_by":"BGBl. Nr. 681/1994"} -->
 
-§125. (1) Soweit sich eine Verpflichtung zur Buchführung nicht schon aus §124 ergibt, sind Unternehmer
-- a) für einen Betrieb oder wirtschaftlichen Geschäftsbetrieb (§31), dessen Umsatz in zwei aufeinanderfolgenden Kalenderjahren jeweils fünf Millionen Schilling, bei Lebensmitteleinzelhändlern und Gemischtwarenhändlern jeweils acht Millionen Schilling, überstiegen hat, oder
-- b) für einen land- und forstwirtschaftlichen Betrieb, dessen Wert zum 1.Jänner eines Jahres zwei Millionen Schilling überstiegen hat,
-verpflichtet, für Zwecke der Erhebung der Abgaben vom Einkommen Bücher zu führen und auf Grund jährlicher Bestandsaufnahmen regelmäßig Abschlüsse zu machen. Als Unternehmer im Sinn dieser Bestimmung gilt jedenfalls eine Gesellschaft, bei der die Gesellschafter als Mitunternehmer im Sinn der einkommensteuerrechtlichen Vorschriften anzusehen sind; diesfalls sind die Umsätze des Gesellschafters maßgeblich, dem die Unternehmerstellung im Sinn der umsatzsteuerrechtlichen Vorschriften zukommt. Umsätze im Sinn der lit.a sind Umsätze gemäß §1 Abs.1 Z1 und 2 Umsatzsteuergesetz1972 zuzüglich der Umsätze aus im Ausland ausgeführten Leistungen. Keine Umsätze im Sinn der lit.a sind jedoch Umsätze gemäß §6 Z8 und 9 und §10 Abs.2 Z5 Umsatzsteuergesetz1972, Umsätze, die - wären sie im Inland ausgeführt worden - unter §6 Z8 und 9 und §10 Abs.2 Z5 Umsatzsteuergesetz1972 fallen würden, Umsätze aus selbständiger Arbeit im Sinn der einkommensteuerrechtlichen Vorschriften, Umsätze aus Geschäftsveräußerungen im Sinn des §4 Abs.7 Umsatzsteuergesetz1972 sowie bei der Erzielung von Entschädigungen im Sinn des §32 Z1 Einkommensteuergesetz1988 und aus besonderen Waldnutzungen im Sinn der einkommensteuerrechtlichen Vorschriften ausgeführte Umsätze. Als Wert im Sinn der lit.b ist der um den Wert der Zupachtungen erhöhte und um den Wert der Verpachtungen verminderte Einheitswert in seiner zuletzt maßgeblichen Höhe anzusetzen, wobei der Ermittlung des Wertes der Zupachtungen und Verpachtungen der nach der Art der Nutzung der betroffenen Flächen maßgebliche, bei der Feststellung des Einheitswertes des Betriebes angewendete Hektarsatz und in Ermangelung eines solchen der bei der Feststellung des Einheitswertes des Verpächterbetriebes für die verpachteten Flächen angewendete Hektarsatz, den das Finanzamt auf Anfrage dem Pächter mitzuteilen hat, zugrunde zu legen ist. Im Einheitswertbescheid ausgewiesene Abschläge und Zuschläge (§40 Bewertungsgesetz1955) sind entsprechend zu berücksichtigen. Ist auf den Pachtgegenstand ein Hektarsatz nicht anzuwenden, so ist insoweit der darauf entfallende Ertragswert zugrunde zu legen. Eine Berücksichtigung der Abschläge und Zuschläge sowie des Ertragswertes hat bei der Wertermittlung nur insoweit zu erfolgen als das Finanzamt diese Werte auf Antrag, erforderlichenfalls von Amts wegen festgestellt hat.
-(2) Sind die Voraussetzungen des Abs.1 lit.a erfüllt, so tritt die Verpflichtung nach Abs.1 mit Beginn des darauf zweitfolgenden Kalenderjahres ein, sofern sie nicht gemäß Abs.4 aufgehoben wird. Eine nach Abs.1 lit.a eingetretene Verpflichtung erlischt, wenn die dort genannte Grenze in zwei aufeinanderfolgenden Kalenderjahren nicht überschritten wird, mit Beginn des darauffolgenden Kalenderjahres.
-(3) Wird die Grenze des Abs.1 lit.b am 1.Jänner eines Jahres überschritten, so tritt die Verpflichtung nach Abs.1, sofern sie nicht gemäß Abs.4 aufgehoben wird, mit Beginn des darauf zweitfolgenden Kalenderjahres ein, wobei für die Wertermittlung im Sinn des Abs.1 nur solche Bescheide maßgeblich sind, die vor dem genannten 1.Jänner ergangen sind. Dies gilt entsprechend bei Nichtüberschreiten der Grenze des Abs.1 lit.b am 1.Jänner eines Jahres für das Erlöschen der Verpflichtung nach Abs.1 mit der Maßgabe, daß die Verpflichtung bereits mit Beginn dieses Kalenderjahres erlischt.
-(4) Macht der Unternehmer glaubhaft, daß die Grenzen des Abs.1 lit.a oder lit.b nur vorübergehend und auf Grund besonderer Umstände überschritten worden sind, so hat das Finanzamt auf Antrag eine nach Abs.2 oder 3 eingetretene Verpflichtung aufzuheben.
+§ 125. (1) Soweit sich eine Verpflichtung zur Buchführung nicht schon aus § 124 ergibt, sind Unternehmer
+- a) für einen Betrieb oder wirtschaftlichen Geschäftsbetrieb (§ 31), dessen Umsatz in zwei aufeinanderfolgenden Kalenderjahren jeweils fünf Millionen Schilling, bei Lebensmitteleinzelhändlern und Gemischtwarenhändlern jeweils acht Millionen Schilling, überstiegen hat, oder
+- b) für einen land- und forstwirtschaftlichen Betrieb, dessen Wert zum 1. Jänner eines Jahres zwei Millionen Schilling überstiegen hat,
+verpflichtet, für Zwecke der Erhebung der Abgaben vom Einkommen Bücher zu führen und auf Grund jährlicher Bestandsaufnahmen regelmäßig Abschlüsse zu machen. Als Unternehmer im Sinn dieser Bestimmung gilt jedenfalls eine Gesellschaft, bei der die Gesellschafter als Mitunternehmer im Sinn der einkommensteuerrechtlichen Vorschriften anzusehen sind; diesfalls sind die Umsätze des Gesellschafters maßgeblich, dem die Unternehmerstellung im Sinn der umsatzsteuerrechtlichen Vorschriften zukommt. Umsätze im Sinn der lit. a sind Umsätze gemäß § 1 Abs. 1 Z 1 und 2 Umsatzsteuergesetz 1994 zuzüglich der Umsätze aus im Ausland ausgeführten Leistungen. Keine Umsätze im Sinn der lit. a sind jedoch Umsätze gemäß § 6 Abs. 1 Z 8 und 9 Umsatzsteuergesetz 1994, nicht unmittelbar dem Betriebszweck oder dem Zweck des wirtschaftlichen Geschäftsbetriebes dienende Umsätze gemäß § 10 Abs. 2 Z 4 Umsatzsteuergesetz 1994, Umsätze, die - wären sie im Inland ausgeführt worden - unter § 6 Abs. 1 Z 8 und 9 Umsatzsteuergesetz 1994 und, wenn sie nicht unmittelbar dem Betriebszweck oder dem Zweck des wirtschaftlichen Geschäftsbetriebes dienen, unter § 10 Abs. 2 Z 4 Umsatzsteuergesetz 1994 fallen würden, Umsätze aus selbständiger Arbeit im Sinn der einkommensteuerrechtlichen Vorschriften, Umsätze aus Geschäftsveräußerungen im Sinn des § 4 Abs. 7 Umsatzsteuergesetz 1994 sowie bei der Erzielung von Entschädigungen im Sinn des § 32 Z 1 Einkommensteuergesetz 1988 und aus besonderen Waldnutzungen im Sinn der einkommensteuerrechtlichen Vorschriften ausgeführte Umsätze. Als Wert im Sinn der lit. b ist der um den Wert der Zupachtungen erhöhte und um den Wert der Verpachtungen verminderte Einheitswert in seiner zuletzt maßgeblichen Höhe anzusetzen, wobei der Ermittlung des Wertes der Zupachtungen und Verpachtungen der nach der Art der Nutzung der betroffenen Flächen maßgebliche, bei der Feststellung des Einheitswertes des Betriebes angewendete Hektarsatz und in Ermangelung eines solchen der bei der Feststellung des Einheitswertes des Verpächterbetriebes für die verpachteten Flächen angewendete Hektarsatz, den das Finanzamt auf Anfrage dem Pächter mitzuteilen hat, zugrunde zu legen ist. Im Einheitswertbescheid ausgewiesene Abschläge und Zuschläge (§ 40 Bewertungsgesetz 1955) sind entsprechend zu berücksichtigen. Ist auf den Pachtgegenstand ein Hektarsatz nicht anzuwenden, so ist insoweit der darauf entfallende Ertragswert zugrunde zu legen. Eine Berücksichtigung der Abschläge und Zuschläge sowie des Ertragswertes hat bei der Wertermittlung nur insoweit zu erfolgen als das Finanzamt diese Werte auf Antrag, erforderlichenfalls von Amts wegen festgestellt hat.
+(2) Sind die Voraussetzungen des Abs. 1 lit. a erfüllt, so tritt die Verpflichtung nach Abs. 1 mit Beginn des darauf zweitfolgenden Kalenderjahres ein, sofern sie nicht gemäß Abs. 4 aufgehoben wird. Eine nach Abs. 1 lit. a eingetretene Verpflichtung erlischt, wenn die dort genannte Grenze in zwei aufeinanderfolgenden Kalenderjahren nicht überschritten wird, mit Beginn des darauffolgenden Kalenderjahres.
+(3) Wird die Grenze des Abs. 1 lit. b am 1. Jänner eines Jahres überschritten, so tritt die Verpflichtung nach Abs. 1, sofern sie nicht gemäß Abs. 4 aufgehoben wird, mit Beginn des darauf zweitfolgenden Kalenderjahres ein, wobei für die Wertermittlung im Sinn des Abs. 1 nur solche Bescheide maßgeblich sind, die vor dem genannten 1. Jänner ergangen sind. Dies gilt entsprechend bei Nichtüberschreiten der Grenze des Abs. 1 lit. b am 1. Jänner eines Jahres für das Erlöschen der Verpflichtung nach Abs. 1 mit der Maßgabe, daß die Verpflichtung bereits mit Beginn dieses Kalenderjahres erlischt.
+(4) Macht der Unternehmer glaubhaft, daß die Grenzen des Abs. 1 lit. a oder lit. b nur vorübergehend und auf Grund besonderer Umstände überschritten worden sind, so hat das Finanzamt auf Antrag eine nach Abs. 2 oder 3 eingetretene Verpflichtung aufzuheben.
 (5) Bei einem land- und forstwirtschaftlichen Betrieb braucht sich die jährliche Bestandsaufnahme nicht auf das stehende Holz zu erstrecken. Der Bundesminister für Finanzen kann durch Verordnung bestimmen, welche besonderen Zusammenstellungen, Verzeichnisse und Register von buchführenden Land- und Forstwirten für steuerliche Zwecke zu führen sind.
-(6) Zuständig für Bescheide gemäß Abs.1 letzter Satz und Abs.4 ist das für die Erhebung der Abgaben vom Einkommen des Unternehmers oder in den Fällen der Feststellung der Einkünfte (§187 oder §188) des Unternehmers das zur Feststellung berufene Finanzamt.
+(6) Zuständig für Bescheide gemäß Abs. 1 letzter Satz und Abs. 4 ist das für die Erhebung der Abgaben vom Einkommen des Unternehmers oder in den Fällen der Feststellung der Einkünfte (§ 187 oder § 188) des Unternehmers das zur Feststellung berufene Finanzamt.
 
 ## § 126
 <!-- {"label":"§ 126","id":"NOR12050427","since":"1989-12-30","amended_by":"BGBl. Nr. 660/1989"} -->
@@ -1050,9 +1047,9 @@ verpflichtet, für Zwecke der Erhebung der Abgaben vom Einkommen Bücher zu füh
 (2) In Ausübung der Nachschau (Abs. 1) dürfen Organe der Abgabenbehörde Gebäude, Grundstücke und Betriebe betreten und besichtigen, die Vorlage der nach den Abgabenvorschriften zu führenden Bücher und Aufzeichnungen sowie sonstiger für die Abgabenerhebung maßgeblicher Unterlagen verlangen und in diese Einsicht nehmen.
 
 ## § 145
-<!-- {"label":"§ 145","id":"NOR12043919","since":"1980-04-19","amended_by":"BGBl. Nr. 151/1980"} -->
+<!-- {"label":"§ 145","id":"NOR12054062","since":"1995-01-01","amended_by":"BGBl. Nr. 681/1994"} -->
 
-§145. (1) Für Zwecke der Erhebung der Verbrauchsteuern, der Zölle und sonstigen Eingangs- und Ausgangsabgaben unterliegen Gebäude, Grundstücke, Betriebe, Transportmittel und Transportbehältnisse auch dann der Nachschau, wenn die Vermutung besteht, daß sich dort verbrauchsteuerpflichtige, eingangs- oder ausgangsabgabepflichtige, aber diesen Abgaben nicht unterzogene Gegenstände oder daraus hergestellte Waren befinden.
+§ 145. (1) Für Zwecke der Erhebung der Verbrauchsteuern sowie der Eingangs- und Ausgangsabgaben unterliegen Gebäude, Grundstücke, Betriebe, Transportmittel und Transportbehältnisse auch dann der Nachschau, wenn die Vermutung besteht, daß sich dort verbrauchsteuerpflichtige, eingangs- oder ausgangsabgabepflichtige, aber diesen Abgaben nicht unterzogene Gegenstände oder daraus hergestellte Waren befinden.
 (2) Eine Nachschau ist ferner in allen Fällen zulässig, in denen durch die Verbrauchsteuervorschriften Gegenstände unter amtliche Aufsicht gestellt sind.
 
 ## § 146
@@ -1104,24 +1101,24 @@ verpflichtet, für Zwecke der Erhebung der Abgaben vom Einkommen Bücher zu füh
 § 153. In Abgabenvorschriften geregelte Befugnisse zu besonderen Prüfungsmaßnahmen bleiben unberührt.
 
 ## § 154
-<!-- {"label":"§ 154","id":"NOR12043928","since":"1962-01-01"} -->
+<!-- {"label":"§ 154","id":"NOR12054063","since":"1995-01-01","amended_by":"BGBl. Nr. 681/1994"} -->
 
 3. Besondere Überwachungsmaßnahmen.
-§154. In den im §122 Abs.1 bezeichneten Betrieben können verbrauchsteuerpflichtige Gegenstände und deren Umschließungen sowie Geräte, die zur Herstellung verbrauchsteuerpflichtiger Gegenstände dienen, vom Finanzamt für die Dauer einer in Ausübung der amtlichen Aufsicht vorgenommenen Amtshandlung unter Verschluß gelegt werden. Hiedurch dürfen notwendige Maßnahmen zur Sicherung der Gegenstände vor Verderb nicht behindert werden.
+§154. In den im §122 Abs.1 bezeichneten Betrieben können verbrauchsteuerpflichtige Gegenstände und deren Umschließungen sowie Geräte, die zur Herstellung verbrauchsteuerpflichtiger Gegenstände dienen, vom Zollamt für die Dauer einer in Ausübung der amtlichen Aufsicht vorgenommenen Amtshandlung unter Verschluß gelegt werden. Hiedurch dürfen notwendige Maßnahmen zur Sicherung der Gegenstände vor Verderb nicht behindert werden.
 
 ## § 155
-<!-- {"label":"§ 155","id":"NOR12043929","since":"1962-01-01"} -->
+<!-- {"label":"§ 155","id":"NOR12054064","since":"1995-01-01","amended_by":"BGBl. Nr. 681/1994"} -->
 
-§155. (1) Die im §122 Abs.1 bezeichneten Betriebe können vom Finanzamt besonderen Überwachungsmaßnahmen unterworfen werden,
+§155. (1) Die im §122 Abs.1 bezeichneten Betriebe können vom Zollamt besonderen Überwachungsmaßnahmen unterworfen werden,
 - a) wenn Tatsachen vorliegen, die die verbrauchsteuerrechtliche Unzuverlässigkeit des Inhabers des Betriebes oder des verantwortlichen Betriebsleiters dartun, oder
 - b) wenn im Betrieb ein Verstoß gegen die Verbrauchsteuervorschriften begangen wurde, der strafrechtlich als Finanzvergehen (mit Ausnahme einer Finanzordnungswidrigkeit) festgestellt worden ist.
 (2) Die besonderen Überwachungsmaßnahmen (Abs.1) können darin bestehen, daß der Betrieb oder ein Teil des Betriebes unter ständige Überwachung gestellt oder angeordnet wird, daß Wegbringungen verbrauchsteuerpflichtiger Gegenstände erst nach vorheriger Anmeldung bei der zuständigen Abgabenbehörde oder nach abgabenbehördlicher Behandlung oder nach Sicherheitsleistung für die entfallenden Abgaben erfolgen dürfen.
 (3) Die Anordnung besonderer Überwachungsmaßnahmen ist aufzuheben, sobald die Umstände weggefallen sind, die für die Anordnung maßgebend waren, in den Fällen des Abs.1 lit.b, sobald ausreichende Gewähr gegeben ist, daß Zuwiderhandlungen gegen die Verbrauchsteuervorschriften nicht mehr vorkommen.
 
 ## § 156
-<!-- {"label":"§ 156","id":"NOR12043930","since":"1962-01-01"} -->
+<!-- {"label":"§ 156","id":"NOR12054065","since":"1995-01-01","amended_by":"BGBl. Nr. 681/1994"} -->
 
-§156. (1) Das Finanzamt kann verbrauchsteuerpflichtige Gegenstände, deren Herkunft oder Erwerb ungeklärt ist, samt ihren Umschließungen in amtliche Verwahrung nehmen. Befinden sich diese Gegenstände in der Gewahrsame einer Person, so ist die Übernahme in amtliche Verwahrung durch einen dieser Person zuzustellenden Bescheid anzuordnen.
+§156. (1) Das Zollamt kann verbrauchsteuerpflichtige Gegenstände, deren Herkunft oder Erwerb ungeklärt ist, samt ihren Umschließungen in amtliche Verwahrung nehmen. Befinden sich diese Gegenstände in der Gewahrsame einer Person, so ist die Übernahme in amtliche Verwahrung durch einen dieser Person zuzustellenden Bescheid anzuordnen.
 (2) Würde die amtliche Verwahrung unverhältnismäßige Kosten verursachen, ist demjenigen, der die im Abs.1 bezeichneten Gegenstände in seiner Gewahrsame hat, ein Bescheid zuzustellen, durch den das Verbot erlassen wird, über diese Gegenstände zu verfügen.
 (3) Die gemäß Abs.1 und 2 angeordneten Maßnahmen sind aufzuheben, wenn die Entrichtung der Verbrauchsteuern nachgewiesen oder nicht binnen zwei Wochen die Beschlagnahme der Gegenstände angeordnet wird.
 (4) Gegen die nach Abs.1 oder 2 erlassenen Bescheide ist ein abgesondertes Rechtsmittel nicht zulässig.
@@ -1509,18 +1506,18 @@ C. Steuermeßbeträge.
 (2) Hängt eine Abgabenfestsetzung unmittelbar oder mittelbar von der Erledigung einer Berufung oder eines in Abgabenvorschriften vorgesehenen Antrages (§85) ab, so steht der Abgabenfestsetzung der Eintritt der Verjährung nicht entgegen, wenn die Berufung oder der Antrag vor diesem Zeitpunkt oder wenn ein Antrag auf Wiederaufnahme des Verfahrens rechtzeitig im Sinn des §304 eingebracht wurde.
 
 ## § 210
-<!-- {"label":"§ 210","id":"NOR12043985","since":"1986-01-01","amended_by":"BGBl. Nr. 557/1985"} -->
+<!-- {"label":"§ 210","id":"NOR12054069","since":"1995-01-01","amended_by":"BGBl. Nr. 681/1994"} -->
 
 6. ABSCHNITT.
 Einhebung der Abgaben.
 A. Fälligkeit, Entrichtung und Nebengebühren im Einhebungsverfahren.
 1. Fälligkeit und Entrichtung.
-§ 210. (1) Abgaben werden unbeschadet der in Abgabenvorschriften getroffenen besonderen Regelungen mit Ablauf eines Monates nach Bekanntgabe (§ 97) des Abgabenbescheides fällig. Wenn bei mündlicher Verkündung eines Bescheides auch eine schriftliche Ausfertigung zuzustellen ist, wird die Monatsfrist erst mit der Zustellung der schriftlichen Ausfertigung in Lauf gesetzt.
-(2) Wird ein Bescheid, der eine sonstige Gutschrift (§ 213 Abs. 1) zur Folge hatte, ohne gleichzeitige Neufestsetzung der Abgabe aufgehoben, so ist die sich hiedurch ergebende, dem Gegenstand des aufgehobenen Bescheides zuzuordnende Abgabenschuldigkeit am Tag der Aufhebung fällig. Für die Entrichtung einer solchen Abgabenschuldigkeit steht jedoch eine Nachfrist von einem Monat zu.
-(3) Werden Abgaben, ausgenommen Zölle und sonstige Eingangs- oder Ausgangsabgaben, an einem Samstag, Sonntag, gesetzlichen Feiertag, Karfreitag oder 24. Dezember fällig, so gilt als Fälligkeitstag der nächste Tag, der nicht einer der vorgenannten Tage ist.
+§210. (1) Abgaben werden unbeschadet der in Abgabenvorschriften getroffenen besonderen Regelungen mit Ablauf eines Monates nach Bekanntgabe (§97) des Abgabenbescheides fällig. Wenn bei mündlicher Verkündung eines Bescheides auch eine schriftliche Ausfertigung zuzustellen ist, wird die Monatsfrist erst mit der Zustellung der schriftlichen Ausfertigung in Lauf gesetzt.
+(2) Wird ein Bescheid, der eine sonstige Gutschrift (§213 Abs.1) zur Folge hatte, ohne gleichzeitige Neufestsetzung der Abgabe aufgehoben, so ist die sich hiedurch ergebende, dem Gegenstand des aufgehobenen Bescheides zuzuordnende Abgabenschuldigkeit am Tag der Aufhebung fällig. Für die Entrichtung einer solchen Abgabenschuldigkeit steht jedoch eine Nachfrist von einem Monat zu.
+(3) Werden Abgaben, ausgenommen Eingangs- oder Ausgangsabgaben, an einem Samstag, Sonntag, gesetzlichen Feiertag, Karfreitag oder 24.Dezember fällig, so gilt als Fälligkeitstag der nächste Tag, der nicht einer der vorgenannten Tage ist.
 (4) Werden Abgaben, ausgenommen Nebenansprüche, später als einen Monat vor ihrer Fälligkeit festgesetzt, so steht dem Abgabepflichtigen für die Entrichtung der Abgabennachforderung eine Nachfrist von einem Monat ab der Bekanntgabe des maßgeblichen Bescheides zu.
-(5) In den im § 228 angeführten Fällen des Wiederauflebens einer Abgabenschuldigkeit steht dem Abgabepflichtigen für deren Entrichtung eine Nachfrist von einem Monat ab Bekanntgabe der Umbuchung, Rückzahlung oder Richtigstellung der Gebarung zu.
-(6) Tritt eine vom Zeitpunkt der Bekanntgabe eines Abgabenbescheides abgeleitete Fälligkeit einer Abgabe zwischen dem 15. Juli und dem 25. August eines Kalenderjahres ein, so steht dem Abgabepflichtigen für die Entrichtung der Abgabe eine Nachfrist von einer Woche zu; dies gilt sinngemäß in jenen Fällen, in denen eine Nachfrist gemäß Abs. 2, 4 oder 5 innerhalb des angeführten Zeitraumes endet.
+(5) In den im §228 angeführten Fällen des Wiederauflebens einer Abgabenschuldigkeit steht dem Abgabepflichtigen für deren Entrichtung eine Nachfrist von einem Monat ab Bekanntgabe der Umbuchung, Rückzahlung oder Richtigstellung der Gebarung zu.
+(6) (Anm.: aufgehoben durch BGBl. Nr.681/1994)
 
 ## § 211
 <!-- {"label":"§ 211","id":"NOR12043986","since":"1980-04-19","amended_by":"BGBl. Nr. 151/1980"} -->
@@ -1555,7 +1552,7 @@ Abgabenbetrages eine Nachfrist von zwei Wochen zu setzen.
 (4) Die für Ansuchen um Zahlungserleichterungen geltenden Vorschriften sind auf Berufungen gegen die Abweisung derartiger Ansuchen und auf Anträge auf Entscheidung über solche Berufungen durch die Abgabenbehörde zweiter Instanz (§276) sinngemäß anzuwenden.
 
 ## § 212a
-<!-- {"label":"§ 212a","id":"NOR12053988","since":"1994-08-27","amended_by":"BGBl. Nr. 680/1994"} -->
+<!-- {"label":"§ 212a","id":"NOR12054070","since":"1995-01-01","amended_by":"BGBl. Nr. 681/1994"} -->
 
 §212a. (1) Die Einhebung einer Abgabe, deren Höhe unmittelbar oder mittelbar von der Erledigung einer Berufung abhängt, ist auf Antrag des Abgabepflichtigen insoweit auszusetzen, als eine Nachforderung unmittelbar oder mittelbar auf einen Bescheid, der von einem Anbringen abweicht, oder auf einen Bescheid, dem kein Anbringen zugrunde liegt, zurückzuführen ist, höchstens jedoch im Ausmaß der sich bei einer dem Begehren des Abgabepflichtigen Rechnung tragenden Berufungserledigung ergebenden Herabsetzung der Abgabenschuld. Dies gilt sinngemäß, wenn mit einer Berufung die Inanspruchnahme für eine Abgabe angefochten wird.
 (2) Die Aussetzung der Einhebung ist nicht zu bewilligen,
@@ -1571,7 +1568,7 @@ Abgabenbetrages eine Nachfrist von zwei Wochen zu setzen.
 Wurden dem Abgabepflichtigen für einen Abgabenbetrag sowohl Zahlungserleichterungen als auch eine Aussetzung der Einhebung bewilligt, so tritt bis zum Ablauf der Aussetzung oder ihrem Widerruf der Zahlungsaufschub auf Grund der Aussetzung ein.
 (6) Wurde eine Abgabenschuldigkeit durch die Verwendung von sonstigen Gutschriften (§213 Abs.1) oder Guthaben (§215 Abs.4) gänzlich oder teilweise getilgt, so sind, falls dies beantragt wurde, die getilgten Beträge in die Bewilligung der Aussetzung der Einhebung einzubeziehen, wenn die Tilgung
 - a) vor Fälligkeit der Abgabenschuldigkeit oder
-- b) vor Ablauf einer sonst für ihre Entrichtung gemäß §210 Abs.2 oder 6 zustehenden Frist oder
+- b) vor Ablauf einer sonst für ihre Entrichtung gemäß §210 Abs.2 zustehenden Frist oder
 - c) bei später als einen Monat vor ihrer Fälligkeit festgesetzten Abgaben vor Ablauf eines Monats ab Bekanntgabe des maßgeblichen Bescheides oder
 - d) nach Einbringen des Antrages auf Aussetzung oder
 - e) innerhalb eines Monats vor Ablauf der Frist des Abs.7
@@ -1581,7 +1578,7 @@ erfolgte.
 (9) Für Abgabenschuldigkeiten sind
 - a) solange auf Grund eines Antrages auf Aussetzung der Einhebung, über den noch nicht entschieden wurde, Einbringungsmaßnahmen weder eingeleitet noch fortgesetzt werden (§230 Abs.6) oder
 - b) soweit infolge einer Aussetzung der Einhebung ein Zahlungsaufschub eintritt,
-Aussetzungszinsen in Höhe von einem Prozent über dem jeweils geltenden Zinsfuß für Eskontierungen der Oesterreichischen Nationalbank pro Jahr zu entrichten. Im Fall der nachträglichen Herabsetzung einer Abgabenschuld hat die Berechnung der Aussetzungszinsen unter rückwirkender Berücksichtigung des Herabsetzungsbetrages zu erfolgen. Wird einem Antrag auf Aussetzung der Einhebung nicht stattgegeben, so sind Aussetzungszinsen vor der Erlassung des diesen Antrag erledigenden Bescheides nicht festzusetzen. Im Fall der Bewilligung der Aussetzung der Einhebung sind Aussetzungszinsen vor der Verfügung des Ablaufes (Abs.5) oder des Widerrufes der Aussetzung nicht festzusetzen.
+Aussetzungszinsen in Höhe von einem Prozent über dem jeweils geltenden Zinsfuß für Eskontierungen der Oesterreichischen Nationalbank (Anm.: Basiszinssatz) pro Jahr zu entrichten. Im Fall der nachträglichen Herabsetzung einer Abgabenschuld hat die Berechnung der Aussetzungszinsen unter rückwirkender Berücksichtigung des Herabsetzungsbetrages zu erfolgen. Wird einem Antrag auf Aussetzung der Einhebung nicht stattgegeben, so sind Aussetzungszinsen vor der Erlassung des diesen Antrag erledigenden Bescheides nicht festzusetzen. Im Fall der Bewilligung der Aussetzung der Einhebung sind Aussetzungszinsen vor der Verfügung des Ablaufes (Abs.5) oder des Widerrufes der Aussetzung nicht festzusetzen.
 
 ## § 213
 <!-- {"label":"§ 213","id":"NOR12043988","since":"1980-04-19","amended_by":"BGBl. Nr. 151/1980"} -->
@@ -1624,15 +1621,15 @@ Dies gilt sinngemäß für die Verwendung sonstiger Gutschriften, soweit sie im 
 §216. Bestehen zwischen einem Abgabepflichtigen und der Abgabenbehörde Meinungsverschiedenheiten, ob und inwieweit eine Zahlungsverpflichtung durch Erfüllung eines bestimmten Tilgungstatbestandes erloschen ist, so hat die Abgabenbehörde darüber auf Antrag zu entscheiden (Abrechnungsbescheid).
 
 ## § 217
-<!-- {"label":"§ 217","id":"NOR12043992","since":"1986-01-01","amended_by":"BGBl. Nr. 557/1985"} -->
+<!-- {"label":"§ 217","id":"NOR12054071","since":"1995-01-01","amended_by":"BGBl. Nr. 681/1994"} -->
 
 **2. Säumniszuschlag.**
-§ 217. (1) Wird eine Abgabe nicht spätestens am Fälligkeitstag entrichtet, so tritt mit Ablauf dieses Tages die Verpflichtung zur Entrichtung eines Säumniszuschlages ein, soweit der Eintritt dieser Verpflichtung nicht gemäß Abs. 2 bis 6 oder § 218 hinausgeschoben wird. Auf Nebengebühren der Abgaben (§ 3 Abs. 2 lit. d) finden die Bestimmungen über den Säumniszuschlag keine Anwendung.
-(2) Soweit eine Abgabe nur deswegen als nicht entrichtet anzusehen ist, weil vor dem Ablauf einer zur Entrichtung einer anderen Abgabenschuldigkeit zur Verfügung stehenden Zahlungsfrist eine Verrechnung gemäß § 214 auf diese andere Abgabenschuldigkeit erfolgte, tritt die Verpflichtung zur Entrichtung des Säumniszuschlages hinsichtlich der erstgenannten Abgabe erst mit Ablauf der später endenden Zahlungsfrist für eine der genannten Abgaben ein.
+§217. (1) Wird eine Abgabe nicht spätestens am Fälligkeitstag entrichtet, so tritt mit Ablauf dieses Tages die Verpflichtung zur Entrichtung eines Säumniszuschlages ein, soweit der Eintritt dieser Verpflichtung nicht gemäß Abs.2 bis 6 oder §218 hinausgeschoben wird. Auf Nebengebühren der Abgaben (§3 Abs.2 lit.d) finden die Bestimmungen über den Säumniszuschlag keine Anwendung.
+(2) Soweit eine Abgabe nur deswegen als nicht entrichtet anzusehen ist, weil vor dem Ablauf einer zur Entrichtung einer anderen Abgabenschuldigkeit zur Verfügung stehenden Zahlungsfrist eine Verrechnung gemäß §214 auf diese andere Abgabenschuldigkeit erfolgte, tritt die Verpflichtung zur Entrichtung des Säumniszuschlages hinsichtlich der erstgenannten Abgabe erst mit Ablauf der später endenden Zahlungsfrist für eine der genannten Abgaben ein.
 (3) Beginnt eine gesetzlich zustehende oder durch Bescheid zuerkannte Zahlungsfrist spätestens mit Ablauf des Fälligkeitstages oder einer sonst für die Entrichtung einer Abgabe zustehenden Frist, so tritt die Verpflichtung zur Entrichtung des Säumniszuschlages erst mit dem ungenützten Ablauf der zuletzt endenden Zahlungsfrist ein.
-(4) Wird ein Bescheid, der eine sonstige Gutschrift zur Folge hatte, abgeändert oder in Verbindung mit einer gleichzeitigen Neufestsetzung der Abgabe aufgehoben und ist für die Entrichtung einer allfällig sich daraus ergebenden Abgabennachforderung eine Nachfrist gemäß § 210 Abs. 4 oder 6 zuzuerkennen, so tritt hinsichtlich dieser Abgabennachforderung die Verpflichtung zur Entrichtung des Säumniszuschlages erst mit dem ungenützten Ablauf dieser Nachfrist ein.
-(5) Bei Abgaben, deren Entrichtung nach den Abgabenvorschriften in Wertzeichen (Stempelmarken) vorgesehen ist, tritt die Verpflichtung zur Entrichtung des Säumniszuschlages nur insoweit ein, als die Abgabe nach ihrer Festsetzung (§ 203) nicht innerhalb der gemäß § 210 Abs. 4 oder 6 zustehenden Nachfrist entrichtet wird.
-(6) In den im § 228 angeführten Fällen des Wiederauflebens einer Abgabenschuldigkeit tritt die Verpflichtung zur Entrichtung des Säumniszuschlages erst mit dem ungenützten Ablauf der Nachfrist gemäß § 210 Abs. 5 oder 6 ein.
+(4) Wird ein Bescheid, der eine sonstige Gutschrift zur Folge hatte, abgeändert oder in Verbindung mit einer gleichzeitigen Neufestsetzung der Abgabe aufgehoben und ist für die Entrichtung einer allfällig sich daraus ergebenden Abgabennachforderung eine Nachfrist gemäß §210 Abs.4 zuzuerkennen, so tritt hinsichtlich dieser Abgabennachforderung die Verpflichtung zur Entrichtung des Säumniszuschlages erst mit dem ungenützten Ablauf dieser Nachfrist ein.
+(5) Bei Abgaben, deren Entrichtung nach den Abgabenvorschriften in Wertzeichen (Stempelmarken) vorgesehen ist, tritt die Verpflichtung zur Entrichtung des Säumniszuschlages nur insoweit ein, als die Abgabe nach ihrer Festsetzung (§203) nicht innerhalb der gemäß §210 Abs.4 zustehenden Nachfrist entrichtet wird.
+(6) In den im §228 angeführten Fällen des Wiederauflebens einer Abgabenschuldigkeit tritt die Verpflichtung zur Entrichtung des Säumniszuschlages erst mit dem ungenützten Ablauf der Nachfrist gemäß §210 Abs.5 ein.
 
 ## § 218
 <!-- {"label":"§ 218","id":"NOR12050432","since":"1989-12-30"} -->
@@ -1727,9 +1724,9 @@ Dies gilt sinngemäß für die Verwendung sonstiger Gutschriften, soweit sie im 
 - g) bei Nebenansprüchen.
 
 ## § 228
-<!-- {"label":"§ 228","id":"NOR12044004","since":"1986-01-01","amended_by":"BGBl. Nr. 557/1985"} -->
+<!-- {"label":"§ 228","id":"NOR12054072","since":"1995-01-01","amended_by":"BGBl. Nr. 681/1994"} -->
 
-§ 228. Auf Abgabenschuldigkeiten, die infolge einer Umbuchung gemäß § 214 Abs. 7, einer Rückzahlung gemäß § 241 Abs. 1 oder deswegen wiederaufleben, weil eine unrichtige oder nachträglich unrichtig gewordene Verbuchung der Gebarung rückgängig gemacht wird, ist § 227 mit Ausnahme des Abs. 4 anzuwenden. Eine Mahnung ist jedoch nicht erforderlich, wenn dem Abgabepflichtigen spätestens eine Woche vor dem Ablauf der Nachfrist gemäß § 210 Abs. 5 oder 6 eine Verständigung (Lastschriftanzeige) zugesendet wurde, die ihn über Art, Höhe und Zeitpunkt der Zahlungsverpflichtung unterrichtet.
+§228. Auf Abgabenschuldigkeiten, die infolge einer Umbuchung gemäß §214 Abs.7, einer Rückzahlung gemäß §241 Abs.1 oder deswegen wiederaufleben, weil eine unrichtige oder nachträglich unrichtig gewordene Verbuchung der Gebarung rückgängig gemacht wird, ist §227 mit Ausnahme des Abs.4 anzuwenden. Eine Mahnung ist jedoch nicht erforderlich, wenn dem Abgabepflichtigen spätestens eine Woche vor dem Ablauf der Nachfrist gemäß §210 Abs.5 eine Verständigung (Lastschriftanzeige) zugesendet wurde, die ihn über Art, Höhe und Zeitpunkt der Zahlungsverpflichtung unterrichtet.
 
 ## § 229
 <!-- {"label":"§ 229","id":"NOR12044005","since":"1980-04-19","amended_by":"BGBl. Nr. 151/1980"} -->
@@ -2334,29 +2331,23 @@ Kosten.
 § 313. Die Parteien haben die ihnen im Abgabenverfahren erwachsenden Kosten selbst zu bestreiten.
 
 ## § 314
-<!-- {"label":"§ 314","id":"NOR12044089","since":"1980-04-19","amended_by":"BGBl. Nr. 151/1980"} -->
+<!-- {"label":"§ 314","id":"NOR12054076","since":"1995-01-01","amended_by":"BGBl. Nr. 681/1994"} -->
 
 **B. Kosten im Verbrauchsteuer- und Monopolverfahren.**
-§314. Im Verbrauchsteuer- und Monopolverfahren besteht Kostenpflicht
+§ 314. Im Verbrauchsteuer- und Monopolverfahren besteht Kostenpflicht
 - 1. für alle Amtshandlungen, die auf Antrag zu einer vom Antragsteller gewünschten bestimmten Zeit vorgenommen werden;
-- 2. für besondere Überwachungsmaßnahmen im Sinn des §155;
-- 3. für die vierte und jede weitere Branntweinabnahme innerhalb eines Kalendermonats in derselben Brennerei, wenn sie im Interesse des Brennereibesitzers vorgenommen wird;
-- 4. für die unvollständige Vergällung von Branntwein, soweit sie nicht für Zwecke der Monopolverwaltung vorgenommen wird;
-- 5. für Sachverständigengutachten und für chemische oder technische Untersuchungen von Waren anläßlich der Prüfung von Anträgen auf Gewährung von Begünstigungen;
-- 6. für die Überwachung der Herstellung von monopolabgabenfreiem Branntwein für den Hausbedarf.
+- 2. für besondere Überwachungsmaßnahmen im Sinn des § 155;
+- 3. für die vierte und jede weitere Alkoholfeststellung innerhalb eines Kalendermonats in derselben Verschlußbrennerei, wenn sie im Interesse des Inhabers der Brennerei vorgenommen wird;
+- 4. für die Vergällung von Alkohol, soweit sie nicht für Zwecke der Monopolverwaltung vorgenommen wird;
+- 5. für Sachverständigengutachten und für chemische oder technische Untersuchungen von Waren anläßlich der Prüfung von Anträgen auf Gewährung von Begünstigungen.
+(Anm.: Z 6 aufgehoben durch BGBl. Nr. 681/1994)
 
 ## § 315
-<!-- {"label":"§ 315","id":"NOR12044090","since":"1980-04-19","amended_by":"BGBl. Nr. 151/1980"} -->
+<!-- {"label":"§ 315","id":"NOR12054077","since":"1995-01-01","amended_by":"BGBl. Nr. 681/1994"} -->
 
-§315. (1) Soweit nach §314 Z1 bis 5 Kostenpflicht besteht oder in Verbrauchsteuervorschriften oder Monopolvorschriften die Auferlegung von Kosten vorgesehen ist, hat die Partei (§78) die der Abgabenbehörde erwachsenen Barauslagen zu ersetzen und für Amtshandlungen außerhalb des Amtes Kommissionsgebühren zu entrichten. Die Kommissionsgebühren sind in dem Ausmaß zu entrichten, in dem sie auf Grund der §§188 oder 189 des Zollgesetzes1955 für durch Zollwachebeamte vorgenommene Hausbeschauabfertigungen zu leisten wären.
-(2) Für eine chemische oder technische Untersuchung (§314 Z5), die von der Abgabenbehörde vorgenommen wurde, hat die Partei außer den im Abs.1 angeführten Kosten eine Untersuchungsgebühr zu entrichten. Die Untersuchungsgebühr beträgt für jede volle Arbeitsstunde 50S. Teile einer Arbeitsstunde, die eine halbe Stunde übersteigen, gelten als volle Arbeitsstunde.
-(3) Für die Überwachung der Herstellung von monopolabgabefreiem Branntwein für den Hausbedarf hat die Partei eine Überwachungsgebühr von 3S je Raumliter Branntwein in einer Weingeiststärke von höchstens 50 Raumhundertteilen zu entrichten.
-
-## § 316
-<!-- {"label":"§ 316","id":"NOR12044091","since":"1980-04-19"} -->
-
-§316. (1) Die nach §315 Abs.1 und 2 zu entrichtenden Kostenbeträge werden eine Woche nach Zustellung des Kostenbescheides fällig.
-(2) Die nach §315 Abs.3 zu entrichtende Überwachungsgebühr wird am Tage der Zustellung des Bescheides fällig, durch den sie festgesetzt wird.
+§ 315. (1) Soweit nach § 314 Kostenpflicht besteht oder in Verbrauchsteuervorschriften oder Monopolvorschriften die Auferlegung von Kosten vorgesehen ist, hat die Partei (§ 78) die der Abgabenbehörde erwachsenen Barauslagen zu ersetzen und für Amtshandlungen außerhalb des Amtes Kommissionsgebühren zu entrichten. Die Kommissionsgebühren sind in dem Ausmaß zu entrichten, in dem sie auf Grund der §§ 101 oder 102 des Zollrechts-Durchführungsgesetzes für Amtshandlungen außerhalb des Amtsplatzes zu leisten wären.
+(2) Für eine chemische oder technische Untersuchung (§ 314 Z 5), die von der Abgabenbehörde vorgenommen wurde, hat die Partei außer den im Abs. 1 angeführten Kosten eine Untersuchungsgebühr zu entrichten. Die Untersuchungsgebühr beträgt für jede volle Arbeitsstunde 50 S. Teile einer Arbeitsstunde, die eine halbe Stunde übersteigen, gelten als volle Arbeitsstunde.
+(Anm.: Abs. 3 aufgehoben durch BGBl. Nr. 681/1994)
 
 ## § 317
 <!-- {"label":"§ 317","id":"NOR12044092","since":"1962-01-01"} -->
