@@ -1523,11 +1523,11 @@ C. Besondere Bestimmungen.
 (2) In Grenznähe für verfallen erklärte Sachen, die raschem Verderben unterliegen, sind von Organen der Zollgrenzdienststellen auf kurzem Weg bestmöglich zu verwerten.
 
 ## Art. 1 § 175
-<!-- {"label":"Art. 1 § 175","id":"NOR12052695","since":"1994-01-01","amended_by":"BGBl. Nr. 799/1993"} -->
+<!-- {"label":"Art. 1 § 175","id":"NOR40014493","since":"2001-01-01","amended_by":"BGBl. I Nr. 138/2000"} -->
 
-IX. Hauptstück.
-Vollzug der Freiheitsstrafen (Ersatzfreiheitsstrafen).
-§ 175. (1) Die Freiheitsstrafen sind in den gerichtlichen Gefangenenhäusern und in den Strafvollzugsanstalten zu vollziehen. Der Vollzug in einer Strafvollzugsanstalt ist jedoch nur in unmittelbarem Anschluß an eine gerichtliche Freiheitsstrafe und mit Zustimmung des Bestraften zulässig. Soweit dieses Bundesgesetz nicht besondere Bestimmungen enthält, sind für den Vollzug die Bestimmungen des Strafvollzugsgesetzes über den Vollzug von Freiheitsstrafen, deren Strafzeit ein Jahr nicht übersteigt, mit folgender Maßgabe sinngemäß anzuwenden, soweit dies nicht zu Anlaß und Dauer der Freiheitsstrafe außer Verhältnis steht:
+**IX. Hauptstück.**
+**Vollzug der Freiheitsstrafen (Ersatzfreiheitsstrafen).**
+§ 175. (1) Die Freiheitsstrafen sind in den gerichtlichen Gefangenenhäusern und in den Strafvollzugsanstalten zu vollziehen. Der Vollzug in einer Strafvollzugsanstalt ist jedoch nur in unmittelbarem Anschluß an eine gerichtliche Freiheitsstrafe und mit Zustimmung des Bestraften zulässig. Soweit dieses Bundesgesetz nicht besondere Bestimmungen enthält, sind für den Vollzug die Bestimmungen des Strafvollzugsgesetzes über den Vollzug von Freiheitsstrafen, deren Strafzeit achtzehn Monate nicht übersteigt, mit folgender Maßgabe sinngemäß anzuwenden, soweit dies nicht zu Anlaß und Dauer der Freiheitsstrafe außer Verhältnis steht:
 - a) §§ 31 Abs. 2, 32, 45 Abs. 1, 54 Abs. 3, 115, 127, 128, 132 Abs.4 und 149 Abs. 1 und 4 des Strafvollzugsgesetzes sind nicht anzuwenden;
 - b) soweit Häftlinge eine Arbeitsvergütung zu erhalten haben, ist ihnen diese nach Abzug des Vollzugskostenbeitrages (§ 32 Abs. 2 erster Fall und Abs. 3 des Strafvollzugsgesetzes) zur Gänze als Hausgeld gutzuschreiben;
 - c) wird eine Freiheitsstrafe in einer Strafvollzugsanstalt vollzogen, so bleiben die im Strafvollzug gewährten Vergünstigungen und Lockerungen auch für den Vollzug der Freiheitsstrafe aufrecht.
