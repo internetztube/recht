@@ -156,12 +156,6 @@ language_status: "official"
 **V. Aus dem Verhältnisse eines Staatsbürgers.**
 § 28. Den vollen Genuß der bürgerlichen Rechte erwirbt man durch die Staatsbürgerschaft. Die Staatsbürgerschaft in diesen Erbstaaten ist Kindern eines Oesterreichischen Staatsbürgers durch die Geburt eigen.
 
-## § 29
-<!-- {"label":"§ 29","id":"NOR12017719","since":"1860-05-01"} -->
-
-Wie die Staatsbürgerschaft erworben;
-§ 29. (Anm.: Aufgehoben durch § 1, RGBl. Nr. 108/1860.)
-
 ## § 30
 <!-- {"label":"§ 30","id":"NOR12017720","since":"1812-01-01"} -->
 
