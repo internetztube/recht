@@ -1210,6 +1210,26 @@ Inkrafttreten, Übergangsbestimmungen, Aufhebungen, Vollziehung
 § 2. Es sind anzuwenden 1. die Art. I Z 1 (§ 5a ASGG), 2 (§ 7 ASGG), 16 lit. a (§ 39 Abs. 5 ASGG), 17 lit. a (§ 40 Abs. 2 ASGG), 18 (hinsichtlich des § 44 Abs. 2 ASGG), 26 (§ 72 ASGG) und 28 lit. a (§ 75 Abs. 1 ASGG), III Z 3 (§ 35 EO) und 4 (§ 36 EO), IV Z 1 (§ 111 KO), 3 (§ 178 KO) und 4 (§ 179 KO) und IX (GGG) auf Verfahren, in denen die Klage nach dem 31. Dezember 1994 bei Gericht eingelangt ist;
 (Anm.: Z 2 bis Z 21 betreffen andere Rechtsvorschriften)
 
+## Art. 12
+<!-- {"label":"Art. 12","id":"NOR12160336","since":"1997-09-13"} -->
+
+Artikel XII
+Inkrafttreten, Übergangsbestimmungen
+(Anm.: zu den §§ 2, 6b, 22 und 32, BGBl. Nr. 501/1984)
+(1) (Anm.: Inkrafttretensbestimmung)
+(2) (Anm.: ÜR zu einem anderen Artikel der Sammelnovelle BGBl. I Nr. 114/1997)
+(3) (Anm.: ÜR zu anderen Artikel der Sammelnovelle BGBl. I Nr. 114/1997)
+(4) (Anm.: ÜR zu anderen Artikel der Sammelnovelle BGBl. I Nr. 114/1997)
+(5) (Anm.: ÜR zu anderen Artikel der Sammelnovelle BGBl. I Nr. 114/1997)
+(6) (Anm.: ÜR zu anderen Artikel der Sammelnovelle BGBl. I Nr. 114/1997)
+(7) (Anm.: ÜR zu einem anderen Artikel der Sammelnovelle BGBl. I Nr. 114/1997)
+(8) (Anm.: ÜR zu einem anderen Artikel der Sammelnovelle BGBl. I Nr. 114/1997)
+(9) (Anm.: ÜR zu einem anderen Artikel der Sammelnovelle BGBl. I Nr. 114/1997)
+(10) (Anm.: ÜR zu einem anderen Artikel der Sammelnovelle BGBl. I Nr. 114/1997)
+(11) (Anm.: ÜR zu anderen Artikel der Sammelnovelle BGBl. I Nr. 114/1997)
+(12) Art. VIII Z 1 bis 5 (Anm.: richtig: Z 1 bis 6) (§ 2 Z 1 lit. f, § 6b Abs. 1 und 4, § 22, Tarifpost 5 und Tarifpost 6 lit. a bis c GGG) und Z 7 (Anm.: richtig: Z 8) (Anmerkung 6a zu Tarifpost 15 GGG) ist auf alle Schriften und Amtshandlungen anzuwenden, bei denen der Anspruch auf die Gebühr nach dem 30. September 1997 begründet wird. Art. VIII Z 6 (Anm.: richtig: Z 7) (Tarifpost 10 GGG) ist anzuwenden, wenn der Antrag auf Vornahme der Amtshandlung nach dem 30. September 1997 beim Firmenbuchgericht eingelangt ist. Rechtsmittel in Firmenbuchsachen unterliegen nicht der Eingabengebühr nach Tarifpost 10 I lit. a GGG in der Fassung des Art. VIII Z 6 (Anm.: richtig: Z 7), wenn die angefochtene Entscheidung auf Grund eines vor dem 1. Oktober 1997 beim Firmenbuchgericht eingebrachten Antrags ergangen ist.
+(13) § 31a GGG ist für die in Art. VIII zahlenmäßig angeführten Beträge mit der Maßgabe anzuwenden, daß Ausgangsgrundlage für die Neufestsetzung der in dieser Gesetzesstelle angeführten Gebühren die für August 1994 verlautbarte Indexzahl des vom Österreichischen Statistischen Zentralamt verlautbarten Verbraucherpreisindex 1986 ist.
+
 ## Art. 23
 <!-- {"label":"Art. 23","id":"NOR12160272","since":"1991-01-01"} -->
 
