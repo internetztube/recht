@@ -569,7 +569,7 @@ Anspruch auf Erholungsurlaub
 ## § 43
 <!-- {"label":"§ 43","id":"NOR12104692","since":"1990-07-01"} -->
 
-Ausmaß des Erholungsurlaubes
+**Ausmaß des Erholungsurlaubes**
 § 43. (1) Das Urlaubsausmaß beträgt in jedem Kalenderjahr
 - 1. 30 Werktage bei einer Dienstzeit von weniger als 25 Jahren,
 - 2. 36 Werktage
@@ -579,7 +579,7 @@ Ausmaß des Erholungsurlaubes
     - bb) ab der Gehaltsstufe 11 in der Verwendungsstufe A 1.
 (BGBl. Nr. 573/1985, Art. II Z 15)
 (2) In dem Kalenderjahr, in dem das Dienstverhältnis begründet wurde, beträgt das Urlaubsausmaß für jeden begonnenen Monat des Dienstverhältnisses ein Zwölftel des jährlichen Ausmaßes. Hat das Dienstverhältnis in diesem Kalenderjahr ununterbrochen sechs Monate gedauert, so gebührt der volle Erholungsurlaub.
-(3) Fallen in ein Kalenderjahr Zeiten eines Karenzurlaubes (§ 56), so gebührt ein Erholungsurlaub, soweit er noch nicht verbraucht worden ist, in dem Ausmaß, das dem um die Dauer des Karenzurlaubes verkürzten Kalenderjahr entspricht.
+(3) Fallen in ein Kalenderjahr Zeiten eines Karenzurlaubes oder einer ungerechtfertigten Abwesenheit vom Dienst, so gebührt ein Erholungsurlaub, soweit er noch nicht verbraucht worden ist, in dem Ausmaß, das dem um diese Zeiten verkürzten Kalenderjahr entspricht.“
 (4) Ergeben sich bei der Ermittlung des Urlaubsausmaßes Teile von Tagen, so sind sie auf ganze Tage aufzurunden.
 (5) Stichtag für die Ermittlung des Urlaubsausmaßes ist jeweils der 1. Juli. Die für das höhere Urlaubsausmaß maßgebende Dienstzeit gilt auch dann als am 1. Juli erreicht, wenn sie vor Ablauf des dem Stichtag folgenden 30. September vollendet wird.
 (6) Unter Dienstzeit im Sinne der Abs. 1 bis 5 ist die Zeit zu verstehen, die für die Vorrückung in höhere Bezüge maßgebend ist; zur Dienstzeit zählt für die Ermittlung des Urlaubsausmaßes auch eine vor dem 18. Lebensjahr in einem Dienstverhältnis zum Bund zurückgelegte Zeit. Zeiten, die dem Bediensteten wegen der Überstellung in eine höhere Verwendungsgruppe nicht angerechnet wurden, sind für den Urlaub in dem Ausmaß anzurechnen, in dem sie in einer niedrigeren Verwendungsgruppe anrechenbar wären. Dem Bediensteten, der ein abgeschlossenes Hochschulstudium aufweist und der Verwendungsgruppe A angehört, ist die Zeit des Studiums für die Bemessung des Urlaubsausmaßes bis zu einem Höchstausmaß von fünf Jahren anzurechnen. Der für das Studium angerechnete Zeitraum vermindert sich insoweit, als dem Bediensteten die Zeit des Studiums für die Bemessung des Urlaubsausmaßes bereits berücksichtigt wurde.
@@ -647,9 +647,8 @@ Erkrankung während des Erholungsurlaubes
 ## § 50
 <!-- {"label":"§ 50","id":"NOR12104653","since":"1990-07-01"} -->
 
-Verfall des Erholungsurlaubes
-§ 50. Der Anspruch auf Erholungsurlaub verfällt, wenn der Bedienstete den Erholungsurlaub nicht bis zum 31. Dezember des dem Urlaubsjahr folgenden Kalenderjahres verbraucht hat. Ist der Verbrauch bis zu diesem Zeitpunkt aus dienstlichen Gründen nicht möglich, so tritt der Verfall erst mit Ablauf des folgenden Kalenderjahres ein.
-(BGBl. Nr. 384/1977, Art. I Z 3)
+**Verfall des Erholungsurlaubes**
+§ 50. Der Anspruch auf Erholungsurlaub verfällt, wenn der Bedienstete den Erholungsurlaub nicht bis zum 31. Dezember des dem Urlaubsjahr folgenden Kalenderjahres verbraucht hat. Ist der Verbrauch bis zu diesem Zeitpunkt aus dienstlichen Gründen nicht möglich, so tritt der Verfall erst mit Ablauf des folgenden Kalenderjahres ein. Hat der Bedienstete einen Karenzurlaub nach den §§ 15 bis 15b und 15d des Mutterschutzgesetzes 1979, BGBl. Nr. 221 (MSchG), oder nach den §§ 2 bis 5 und 9 des Eltern-Karenzurlaubsgesetzes, BGBl. Nr. 651/1989 (EKUG), in Anspruch genommen, so wird der Verfallstermin um jenen Zeitraum hinausgeschoben, um den dieser Karenzurlaub das Ausmaß von zehn Monaten übersteigt.
 
 ## § 51
 <!-- {"label":"§ 51","id":"NOR12102121","since":"1986-06-12"} -->
@@ -719,6 +718,22 @@ Karenzurlaub
 bis längstens zum Beginn der Schulpflicht des betreffenden Kindes gewährt werden soll.
 (6) Die Zeit des Karenzurlaubes wird, soweit nicht gemäß Abs. 3 Günstigeres verfügt wurde, mit dem Tag des Wiederantrittes des Dienstes zur Hälfte für die Vorrückung wirksam.
 (7) Soweit dieses Bundesgesetz nicht anderes bestimmt, bleibt die Zeit eines Karenzurlaubes nach den §§ 15 bis 15b und 15d MSchG oder nach den §§ 2 bis 5 und 9 EKUG, für Rechte, die sich nach der Dauer der Dienstzeit richten, wirksam.
+
+## § 56a
+<!-- {"label":"§ 56a","id":"NOR12104696","since":"1990-07-01"} -->
+
+§ 56a. (1) Dem Bediensteten ist auf sein Ansuchen ein Urlaub unter Entfall der Bezüge zu gewähren (Karenzurlaub), wenn er sich der Pflege eines im gemeinsamen Haushalt lebenden behinderten Kindes widmet, für das erhöhte Familienbeihilfe im Sinne des § 8 Abs. 4 des Familienlastenausgleichsgesetzes 1967, BGBl. Nr. 376, gewährt wird, und seine Arbeitskraft aus diesem Grund gänzlich beansprucht wird (Abs. 2), solange er während dieses Zeitraumes seinen Wohnsitz im Inland hat, längstens jedoch bis zur Vollendung des 30. Lebensjahres des Kindes. Der gemeinsame Haushalt besteht weiter, wenn sich das behinderte Kind nur zeitweilig wegen Heilbehandlung außerhalb der Hausgemeinschaft aufhält.
+(2) Eine gänzliche Beanspruchung der Arbeitskraft im Sinne des Abs. 1 liegt vor, solange das behinderte Kind
+- 1. das Alter für den Beginn der allgemeinen Schulpflicht (§ 2 des Schulpflichtgesetzes 1985, BGBl. Nr. 76) noch nicht erreicht hat und ständiger persönlicher Hilfe und Pflegebedarf,
+- 2. während der Dauer der allgemeinen Schulpflicht wegen Schulunfähigkeit (§ 15 des Schulpflichtgesetzes 1985) entweder von der allgemeinen Schulpflicht befreit ist oder ständiger persönlicher Hilfe und Pflege bedarf,
+- 3. nach Vollendung der allgemeinen Schulpflicht und vor Vollendung des 30. Lebensjahres dauernd bettlägerig ist oder ständiger persönlicher Hilfe und Pflege bedarf.
+(3) Der Bedienstete hat den Antrag auf Gewährung des Karenzurlaubes spätestens zwei Monate vor dem gewollten Wirksamkeitsbeginn zu stellen.
+(4) Der Bedienstete hat den Wegfall einer der Voraussetzungen für die Karenzierung (Abs. 1 und 2) innerhalb von zwei Wochen zu melden.
+(5) Soweit dieses Bundesgesetz nicht anderes bestimmt, ist die Zeit des Karenzurlaubes für Rechte, die von der Dauer des Dienstverhältnisses abhängen, nicht zu berücksichtigen. Sie wird aber mit dem Tag des Wiederantrittes des Dienstes zur Hälfte für die Vorrückung wirksam.
+(6) Auf Antrag des Bediensteten kann der Karenzurlaub vorzeitig beendet werden, wenn
+- 1. der Grund für die Karenzierung weggefallen ist,
+- 2. das Ausschöpfen der ursprünglich verfügten Dauer des Karenzurlaubes für den Bediensteten eine Härte bedeuten würde und
+- 3. keine wichtigen dienstlichen Interessen entgegenstehen.
 
 ## § 57
 <!-- {"label":"§ 57","id":"NOR12102127","since":"1986-06-12"} -->
