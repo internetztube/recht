@@ -1224,11 +1224,13 @@ Außerkrafttreten von Vorschriften
 (4) Auf bestehende Betriebe, für die auf Grund einer bundesgesetzlichen Vorschrift eine Bewilligung erteilt wurde, finden die im Abs. 3 angeführten Bestimmungen dieser Verordnung insofern Anwendung, als die dadurch bedingten Änderungen ohne wesentliche Beeinträchtigung der durch den Bewilligungsbescheid erworbenen Rechte durchführbar sind, es sei denn, daß es sich um Beseitigung von das Leben, die Gesundheit oder die Sittlichkeit der Arbeitnehmer offenbar gefährdenden Mißständen handelt oder daß die gestellten Anforderungen ohne unverhältnismäßigen Kostenaufwand und ohne größere Betriebsstörung durchführbar sind. Das gleiche gilt für sonstige Betriebe, insoweit für diese aus Gründen des Dienstnehmerschutzes von der Behörde bestimmte Anordnungen getroffen worden sind.
 
 ## § 103
-<!-- {"label":"§ 103","id":"NOR12100296","since":"1984-01-01"} -->
+<!-- {"label":"§ 103","id":"NOR12108686","since":"1994-05-06"} -->
 
 Inkrafttreten
 § 103. (1) Diese Verordnung tritt mit Ausnahme des § 37 mit 1. Jänner 1984 in Kraft.
 (2) § 37 tritt im Zeitpunkt des Inkrafttretens der Allgemeinen Maschinen- und Geräte-Sicherheitsverordnung in Kraft.
+(3) § 4 Abs. 3 und § 46 in der Fassung der Verordnung BGBl. Nr. 341/1994 treten mit 1. Jänner 1995 in Kraft.
+(4) Die Aufhebung des § 61 durch die Verordnung BGBl. Nr. 341/1994 tritt mit 1. Jänner 1995 in Kraft.
 
 ## Anl. 1
 <!-- {"label":"Anl. 1","id":"NOR12100297","since":"1984-01-01"} -->
