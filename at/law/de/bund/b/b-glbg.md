@@ -27,12 +27,13 @@ Anwendungsbereich
 (3) Der 3. Teil dieses Bundesgesetzes gilt nur für die Dienststellen des Bundes, der 6. Abschnitt des 3. Teiles nur für die im Inland gelegenen Dienststellen des Bundes.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR12106930","since":"1993-02-13"} -->
+<!-- {"label":"§ 2","id":"NOR12108297","since":"1994-01-01","amended_by":"BGBl. Nr. 16/1994"} -->
 
 Begriffsbestimmungen
 § 2. (1) Dienststellen im Sinne dieses Bundesgesetzes sind die Behörden, Ämter und anderen Verwaltungsstellen sowie die Anstalten und Betriebe des Bundes, die nach ihrem organisatorischen Aufbau eine verwaltungs- oder betriebstechnische Einheit darstellen.
 (2) Zentralstellen im Sinne dieses Bundesgesetzes sind das Bundeskanzleramt, die übrigen Bundesministerien sowie jene Dienststellen, die keinem Bundesministerium nachgeordnet sind.
 (3) Ressorts im Sinne dieses Bundesgesetzes sind die Zentralstellen mit den ihnen nachgeordneten Dienststellen und die Dienststellen, die keinem Bundesministerium nachgeordnet sind.
+(3a) Die Generaldirektion der Post- und Telegraphenverwaltung und die Generaldirektion der österreichischen Bundesforste gelten als Zentralstellen. Sie gelten mit den ihnen nachgeordneten Dienststellen jeweils als Ressort.
 (4) Vertreterin oder Vertreter des Dienstgebers im Sinne dieses Bundesgesetzes ist jede Bundesministerin, jeder Bundesminister, jede Dienststellenleiterin, jeder Dienststellenleiter, jede und jeder Vorgesetzte sowie jede und jeder Bedienstete, soweit die betreffende Person auf seiten des Dienstgebers maßgebenden Einfluß auf Personalangelegenheiten oder Regelungen gegenüber den Bediensteten hat.
 (5) Dienstnehmerin oder Dienstnehmer im Sinne dieses Bundesgesetzes sind Bedienstete, Lehrlinge des Bundes sowie Teilnehmerinnen und Teilnehmer an der Eignungsausbildung des Bundes.
 (6) Diskriminierung ist jede benachteiligende Differenzierung, die ohne sachliche Rechtfertigung vorgenommen wird.
@@ -55,10 +56,10 @@ Allgemeine Bestimmungen
 - 7. bei der Beendigung des Dienst- oder Ausbildungsverhältnisses.
 
 ## § 4
-<!-- {"label":"§ 4","id":"NOR12106932","since":"1993-02-13"} -->
+<!-- {"label":"§ 4","id":"NOR12108298","since":"1994-01-01","amended_by":"BGBl. Nr. 16/1994"} -->
 
 Auswahlkriterien
-§ 4. Bei der Auswahlentscheidung zwischen Bewerberinnen und Bewerbern dürfen insbesondere folgende Kriterien nicht herangezogen werden:
+§ 4. Bei der Auswahlentscheidung zwischen Bewerberinnen und Bewerbern dürfen insbesondere folgende Kriterien nicht diskriminierend herangezogen werden:
 - 1. bestehende oder frühere
   - a) Unterbrechung der Erwerbstätigkeit,
   - b) Teilbeschäftigung oder
@@ -163,25 +164,25 @@ Beendigung des Dienst- und Ausbildungsverhältnisses
 § 17. Ist das Dienst- oder Ausbildungsverhältnis wegen des Geschlechtes der Dienstnehmerin oder des Dienstnehmers gekündigt oder vorzeitig beendet worden (§ 3 Z 7), so ist die Kündigung oder Entlassung auf Grund eines Antrages oder einer Klage der betroffenen Dienstnehmerin oder des betroffenen Dienstnehmers nach den für das betreffende Dienst- oder Ausbildungsverhältnis geltenden Verfahrensvorschriften für rechtsunwirksam zu erklären.
 
 ## § 18
-<!-- {"label":"§ 18","id":"NOR12106946","since":"1993-02-13"} -->
+<!-- {"label":"§ 18","id":"NOR12108299","since":"1994-01-01","amended_by":"BGBl. Nr. 16/1994"} -->
 
 Sexuelle Belästigung
-§ 18. (1) Eine Dienstnehmerin oder ein Dienstnehmer hat gegenüber dem Belästiger Anspruch auf Ersatz des erlittenen Schadens, wenn sie oder er infolge sexueller Belästigung im Zusammenhang mit ihrem oder seinem Dienst- oder Ausbildungsverhältnis diskriminiert worden ist.
+§ 18. (1) Eine Dienstnehmerin oder ein Dienstnehmer hat gegenüber der Belästigerin oder dem Belästiger Anspruch auf Ersatz des erlittenen Schadens, wenn sie oder er infolge sexueller Belästigung im Zusammenhang mit ihrem oder seinem Dienst- oder Ausbildungsverhältnis diskriminiert worden ist.
 (2) Eine Dienstnehmerin oder ein Dienstnehmer hat im Fall des § 7 Abs. 1 Z 2 auch gegenüber dem Bund Anspruch auf Ersatz des erlittenen Schadens.
 (3) Soweit der Nachteil nicht in einer Vermögenseinbuße besteht, hat die Dienstnehmerin oder der Dienstnehmer zum Ausgleich des durch die Verletzung der Würde entstandenen Nachteils Anspruch auf angemessenen Schadenersatz, mindestens jedoch auf einen Schadenersatz von 5 000 S.
 
 ## § 19
-<!-- {"label":"§ 19","id":"NOR12106947","since":"1993-02-13"} -->
+<!-- {"label":"§ 19","id":"NOR12108300","since":"1994-01-01","amended_by":"BGBl. Nr. 16/1994"} -->
 
 Fristen für die Geltendmachung von Ansprüchen
-§ 19. (1) Ansprüche von Bewerberinnen oder Bewerbern nach § 11 und von vertraglichen Dienstnehmerinnen oder Dienstnehmern nach den §§ 14 und 18 sind binnen sechs Monaten gerichtlich geltend zu machen. Die Frist für die Geltendmachung der Ansprüche nach den §§ 10 und 14 beginnt mit Ablauf des Tages, an dem die Bewerberin, der Bewerber, die Dienstnehmerin oder der Dienstnehmer Kenntnis von der Ablehnung der Bewerbung oder Beförderung erlangt hat. Eine Kündigung oder Entlassung der vertraglichen Dienstnehmerin oder des vertraglichen Dienstnehmers nach § 17 ist binnen 14 Tagen ab ihrem Zugang bei Gericht anzufechten. Für Ansprüche nach § 11 gilt die dreijährige Verjährungsfrist gemäß § 1486 des Allgemeinen Bürgerlichen Gesetzbuches.
+§ 19. (1) Ansprüche von Bewerberinnen oder Bewerbern nach § 10 und von vertraglichen Dienstnehmerinnen oder Dienstnehmern nach den §§ 14 und 18 sind binnen sechs Monaten gerichtlich geltend zu machen. Die Frist für die Geltendmachung der Ansprüche nach den §§ 10 und 14 beginnt mit Ablauf des Tages, an dem die Bewerberin, der Bewerber, die Dienstnehmerin oder der Dienstnehmer Kenntnis von der Ablehnung der Bewerbung oder Beförderung erlangt hat. Eine Kündigung oder Entlassung der vertraglichen Dienstnehmerin oder des vertraglichen Dienstnehmers nach § 17 ist binnen 14 Tagen ab ihrem Zugang bei Gericht anzufechten. Für Ansprüche nach § 11 gilt die dreijährige Verjährungsfrist gemäß § 1486 des Allgemeinen Bürgerlichen Gesetzbuches.
 (2) Ansprüche von Beamtinnen oder Beamten nach § 15 und nach § 18 gegenüber dem Bund sind binnen sechs Monaten mit Antrag bei der für sie zuständigen Dienstbehörde geltend zu machen. Ansprüche von Beamtinnen oder Beamten gegenüber der Belästigerin oder dem Belästiger nach § 18 sind binnen sechs Monaten gerichtlich geltend zu machen. Die Frist für die Geltendmachung des Anspruches nach § 15 beginnt mit Ablauf des Tages, an dem die Beamtin oder der Beamte Kenntnis von der Ablehnung der Bewerbung oder Beförderung erlangt hat.
 (3) Der Antrag auf Erklärung der Rechtsunwirksamkeit der Kündigung einer provisorischen Beamtin oder eines provisorischen Beamten gemäß § 17 ist binnen 14 Tagen bei der für sie oder ihn zuständigen Dienstbehörde zu stellen. Die Frist beginnt mit Ablauf des Tages, an dem die Beamtin oder der Beamte von der Kündigung Kenntnis erlangt hat.
 (4) Das Dienstrechtsverfahrensgesetz 1984, BGBl. Nr. 29, und die dazu ergangenen Verordnungen sind auf die Zuständigkeit der Dienstbehörden zur Geltendmachung von Ersatzansprüchen durch Beamtinnen oder Beamte anzuwenden.
 (5) Die Einbringung des Antrages auf Prüfung der Verletzung des Gleichbehandlungsgebotes bei der Gleichbehandlungskommission bewirkt die Hemmung der Fristen nach Abs. 1 bis 3.
 
 ## § 20
-<!-- {"label":"§ 20","id":"NOR12106948","since":"1993-02-13"} -->
+<!-- {"label":"§ 20","id":"NOR12108301","since":"1994-01-01","amended_by":"BGBl. Nr. 16/1994"} -->
 
 3. TEIL
 MIT DER GLEICHBEHANDLUNG UND FRAUENFÖRDERUNG BEFASSTE PERSONEN UND
@@ -194,10 +195,10 @@ Einteilung
 - 3. die Arbeitsgruppen für Gleichbehandlungsfragen (§§ 28 bis 31),
 - 4. die Interministerielle Arbeitsgruppe für Gleichbehandlungsfragen (§§ 32 bis 34),
 - 5. die Kontaktfrauen (§§ 35 und 36) und
-- 6. die Arbeitskreise für Gleichbehandlungsfragen gemäß § 106a des Universitäts-Organisationsgesetzes, BGBl. Nr. 258/1975, § 14b des Kunsthochschul-Organisationsgesetzes, BGBl. Nr. 54/1979, und § 25a des Akademie-Organisationsgesetzes, BGBl. Nr. 25/1987.
+- 6. die Arbeitskreise für Gleichbehandlungsfragen gemäß § 106a des Universitäts-Organisationsgesetzes, BGBl. Nr. 258/1975, § 14b des Kunsthochschul-Organisationsgesetzes, BGBl. Nr. 54/1970, und § 25a des Akademie-Organisationsgesetzes, BGBl. Nr. 25/1988.
 
 ## § 21
-<!-- {"label":"§ 21","id":"NOR12106949","since":"1993-03-01"} -->
+<!-- {"label":"§ 21","id":"NOR12108302","since":"1994-01-01","amended_by":"BGBl. Nr. 16/1994"} -->
 
 2. Abschnitt
 Gleichbehandlungskommission
@@ -209,8 +210,7 @@ Einrichtung und Mitgliedschaft
 - 3. eine Vertreterin oder ein Vertreter der Interministeriellen Arbeitsgruppe für Gleichbehandlungsfragen,
 - 4. zwei Vertreterinnen oder Vertreter der
   - a) Gewerkschaft Öffentlicher Dienst oder
-  - b) in Angelegenheiten von ÖBB-Bediensteten der Gewerkschaft der Eisenbahner oder
-  - c) in Angelegenheiten von Post- und Fernmeldebediensteten der Gewerkschaft der Post- und Telegraphenbediensteten.
+  - b) in Angelegenheiten von Post- und Fernmeldebediensteten der Gewerkschaft der Post- und Fernmeldebediensteten.
 (3) Für jedes der in Abs. 2 Z 1 bis 4 genannten Mitglieder ist mindestens ein Ersatzmitglied zu bestellen.
 (4) Die in Abs. 2 Z 1 und 2 genannten Mitglieder (Ersatzmitglieder) werden von der Bundeskanzlerin oder vom Bundeskanzler, die weiteren Mitglieder (Ersatzmitglieder) von den in Abs. 2 Z 3 und 4 genannten Institutionen für eine Funktionsdauer von fünf Jahren bestellt. Vor der Bestellung von Bediensteten anderer Ressorts (Zentralstellen) ist das Einvernehmen mit der Leiterin oder dem Leiter der betreffenden Zentralstelle herzustellen.
 (5) Die Bundeskanzlerin oder der Bundeskanzler hat je ein Mitglied der Kommission
@@ -227,7 +227,7 @@ Aufgaben der Gleichbehandlungskommission
 (2) Entwürfe von Gesetzen und Verordnungen einer Zentralstelle des Bundes, die Angelegenheiten der Gleichbehandlung und Frauenförderung im Bundesdienst unmittelbar berühren, sind der Kommission im Begutachtungsverfahren zur Erstellung eines Gutachtens zuzuleiten.
 
 ## § 23
-<!-- {"label":"§ 23","id":"NOR12106951","since":"1993-02-13"} -->
+<!-- {"label":"§ 23","id":"NOR12108303","since":"1994-01-01","amended_by":"BGBl. Nr. 16/1994"} -->
 
 Gutachten der Gleichbehandlungskommission
 § 23. (1) Auf Antrag einer der in Abs. 2 genannten Personen oder Institutionen oder von Amts wegen hat die Kommission ein Gutachten zu erstatten,
@@ -242,7 +242,7 @@ Gutachten der Gleichbehandlungskommission
 - 4. jede und jeder Gleichbehandlungsbeauftragte für ihren oder seinen Vertretungsbereich,
 - 5. die Arbeitskreise für Gleichbehandlungsfragen gemäß § 106a des Universitäts-Organisationsgesetzes, § 14b des Kunsthochschul-Organisationsgesetzes, und § 25a des Akademie-Organisationsgesetzes für ihre Dienststelle.
 (3) Betrifft ein Antrag gemäß Abs. 2 Z 3, 4 oder 5 nicht eine Personengruppe, sondern eine Einzelperson, bedarf der Antrag der nachweislichen Zustimmung der betroffenen Bewerberin oder Dienstnehmerin oder des betroffenen Bewerbers oder Dienstnehmers.
-(4) Ein Antrag an die Kommission ist nur binnen sechs Monaten ab Kenntnis der behaupteten Diskriminierung zulässig.
+(4) Ein Antrag an die Kommission ist nur binnen sechs Monaten ab Kenntnis der behaupteten Diskriminierung oder Verletzung des Frauenförderungsgebotes zulässig.
 (5) Sobald ein Verfahren bei der Kommission anhängig ist, hat die oder der Vorsitzende der Kommission hievon binnen zwei Wochen zu benachrichtigen:
 - 1. die Antragstellerin oder den Antragsteller,
 - 2. die Vertreterin oder den Vertreter des Dienstgebers, der der Diskriminierung beschuldigt wird.
@@ -354,7 +354,7 @@ Tätigkeit der Arbeitsgruppen
 (2) Jede Vertreterin und jeder Vertreter des Dienstgebers im Ressort ist verpflichtet, soweit keine Verpflichtung zur Amtsverschwiegenheit entgegensteht, der Arbeitsgruppe die für die Durchführung ihrer Aufgaben erforderlichen Auskünfte zu erteilen.
 
 ## § 32
-<!-- {"label":"§ 32","id":"NOR12106960","since":"1993-02-13"} -->
+<!-- {"label":"§ 32","id":"NOR12108304","since":"1994-01-01","amended_by":"BGBl. Nr. 16/1994"} -->
 
 5. Abschnitt
 Interministerielle Arbeitsgruppe für Gleichbehandlungsfragen
@@ -362,7 +362,7 @@ Einrichtung und Mitgliedschaft
 § 32. (1) Beim Bundeskanzleramt ist eine Interministerielle Arbeitsgruppe für Gleichbehandlungsfragen (in der Folge „Interministerielle Arbeitsgruppe'' genannt) einzurichten.
 (2) Der Interministeriellen Arbeitsgruppe gehören als Mitglieder an:
 - 1. die Vorsitzenden der bei den Zentralstellen eingerichteten Arbeitsgruppen,
-- 2. je zwei Vertreterinnen oder Vertreter der Gewerkschaft Öffentlicher Dienst, der Gewerkschaft der Post- und Fernmeldebediensteten und der Gewerkschaft der Eisenbahner,
+- 2. je zwei Vertreterinnen oder Vertreter der Gewerkschaft Öffentlicher Dienst und der Gewerkschaft der Post- und Fernmeldebediensteten,
 - 3. eine Vertreterin oder ein Vertreter der Verwaltungsakademie des Bundes.
 (3) Die im Abs. 2 Z 2 und 3 genannten Mitglieder werden von den genannten Institutionen für die Dauer von fünf Jahren bestellt. Wiederbestellungen sind zulässig.
 (4) Den Vorsitz in der Interministeriellen Arbeitsgruppe hat die Bundeskanzlerin oder der Bundeskanzler zu führen.
@@ -467,11 +467,11 @@ im Wirkungsbereich der jeweiligen Dienstbehörde weniger als 40 beträgt. Steht 
 (3) Die Abs. 1 und 2 sind nicht auf die in § 1 Abs. 2 genannten Verwendungen anzuwenden.
 
 ## § 41
-<!-- {"label":"§ 41","id":"NOR12106969","since":"1993-02-13"} -->
+<!-- {"label":"§ 41","id":"NOR12108305","since":"1994-01-01","amended_by":"BGBl. Nr. 16/1994"} -->
 
 Frauenförderungspläne
 § 41. (1) Nach Einholung eines Vorschlages der Arbeitsgruppe für Gleichbehandlungsfragen haben die Leiterin und der Leiter einer Zentralstelle einen Frauenförderungsplan für das Ressort zu erlassen.
-(2) Der Frauenförderungsplan ist auf der Grundlage des zum 1. Jänner jedes zweiten Jahres zu ermittelnden Anteiles der Frauen an der Gesamtzahl der dauernd Beschäftigten sowie der zu erwartenden Fluktuation für einen Zeitraum von sechs Jahren zu erstellen und fortzuschreiben. Nach jeweils zwei Jahren ist er an die aktuelle Entwicklung anzupassen.
+(2) Der Frauenförderungsplan ist auf der Grundlage des zum 1. Juli jedes zweiten Jahres zu ermittelnden Anteiles der Frauen an der Gesamtzahl der dauernd Beschäftigten sowie der zu erwartenden Fluktuation für einen Zeitraum von sechs Jahren zu erstellen und fortzuschreiben. Nach jeweils zwei Jahren ist er an die aktuelle Entwicklung anzupassen.
 (3) Im Frauenförderungsplan ist jedenfalls festzulegen, in welcher Zeit und mit welchen personellen, organisatorischen sowie aus- und weiterbildenden Maßnahmen in welchen Verwendungen eine bestehende Unterrepräsentation sowie bestehende Benachteiligungen von Frauen beseitigt werden können. Dabei sind jeweils für zwei Jahre verbindliche Vorgaben zur Erhöhung des Frauenanteils in jeder Verwendungsgruppe im Wirkungsbereich jeder Dienstbehörde festzulegen. Steht einer Verwendungsgruppe eine entsprechende Entlohnungsgruppe gegenüber, ist diese mit der Verwendungsgruppe gemeinsam zu behandeln.
 
 ## § 42
@@ -550,20 +550,13 @@ Verweisung auf andere Bundesgesetze
 § 52. Soweit in diesem Bundesgesetz auf andere Bundesgesetze verwiesen wird und nicht ausdrücklich anderes bestimmt ist, sind diese Bundesgesetze in der jeweils geltenden Fassung anzuwenden.
 
 ## § 53
-<!-- {"label":"§ 53","id":"NOR12106981","since":"1993-02-13"} -->
+<!-- {"label":"§ 53","id":"NOR12108306","since":"1994-01-01"} -->
 
 Berichtswesen
-§ 53. (1) Jede Leiterin und jeder Leiter einer Zentralstelle hat bis zum 31. Jänner jedes zweiten Jahres, erstmals bis zum 31. Jänner 1996, der Bundeskanzlerin oder dem Bundeskanzler über den Stand der Verwirklichung der Gleichbehandlung und Frauenförderung in den beiden jeweils vorangegangenen Kalenderjahren in ihrem oder seinem Ressort zu berichten.
+§ 53. (1) Jede Leiterin oder jeder Leiter einer Zentralstelle hat bis zum 31. März des auf den Ablauf jedes zweijährigen Geltungszeitraumes der Frauenförderungspläne folgenden Jahres, erstmals bis zum 31. März 1996, der Bundeskanzlerin oder dem Bundeskanzler über den Stand der Verwirklichung der Gleichbehandlung und Frauenförderung in ihrem oder seinem Ressort im jeweils letzten Geltungszeitraum des Frauenförderungsplanes für das Ressort zu berichten.
 (2) Diese Berichte haben nach dienst- und besoldungsrechtlichen Kriterien gegliederte statistische und anonymisierte Daten sowie Vorschläge zum Abbau der Benachteiligungen von Frauen im Ressort zu enthalten. Die Bundeskanzlerin oder der Bundeskanzler hat durch Verordnung festzulegen, welche statistische und anonymisierte Daten in diese Berichte aufzunehmen sind und welche dieser Daten automationsunterstützt ermittelt, verarbeitet, übermittelt sowie veröffentlicht werden dürfen.
 (3) Der von der Bundeskanzlerin oder vom Bundeskanzler der Bundesregierung vorzulegende Bericht hat auch anonymisierte Angaben über die Tätigkeit der Gleichbehandlungskommission, insbesondere über die Verfahren vor der Kommission und die sonstige Tätigkeit der Kommission, gegliedert nach Ressorts, sowie Vorschläge zur Verwirklichung der Gleichbehandlung im Bundesdienst zu enthalten.
-(4) Die Bundesregierung hat dem Nationalrat bis zum 1. Mai jedes zweiten Jahres, erstmalig zum 1. Mai 1996, unter Bedachtnahme auf die Berichte nach Abs. 1 einen umfassenden Bericht über den Stand der Verwirklichung der Gleichbehandlung und Frauenförderung im Bundesdienst (Gleichbehandlungsbericht) vorzulegen.
-
-## § 54
-<!-- {"label":"§ 54","id":"NOR12106982","since":"1993-02-13"} -->
-
-Inkrafttreten
-§ 54. (1) Dieses Bundesgesetz tritt mit dem der Kundmachung im Bundesgesetzblatt folgenden Tag, § 21 mit 1. März 1993 in Kraft.
-(2) Dieses Bundesgesetz ist auf Sachverhalte anzuwenden, die nach dem der Kundmachung im Bundesgesetzblatt folgenden Tag verwirklicht wurden.
+(4) Die Bundesregierung hat dem Nationalrat bis zum 1. Oktober jedes zweiten Jahres, erstmalig zum 1. Oktober 1996, unter Bedachtnahme auf die Berichte nach Abs. 1 einen umfassenden Bericht über den Stand der Verwirklichung der Gleichbehandlung und Frauenförderung im Bundesdienst (Gleichbehandlungsbericht) vorzulegen.
 
 ## § 55
 <!-- {"label":"§ 55","id":"NOR12106983","since":"1993-02-13"} -->
