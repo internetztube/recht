@@ -664,11 +664,24 @@ Aufsicht
 (3) Der Bundesminister für Gesundheit, Sport und Konsumentenschutz kann gesetzwidrige Beschlüsse der Organe des Österreichischen Hebammengremiums aufheben.
 
 ## § 54
-<!-- {"label":"§ 54","id":"NOR12143561","since":"1999-07-23","amended_by":"BGBl. I Nr. 116/1999"} -->
+<!-- {"label":"§ 54","id":"NOR12143759","since":"2002-01-01","amended_by":"BGBl. I Nr. 116/1999"} -->
 
 7. Abschnitt
 Strafbestimmungen
 § 54. (1) Sofern die Tat nicht den Tatbestand einer in die Zuständigkeit der Gerichte fallenden strafbaren Handlung bildet, begeht eine Verwaltungsübertretung und ist mit einer Geldstrafe bis zu 50 000 S zu bestrafen, wer
+- 1. eine Tätigkeit als Hebamme ausübt, ohne hiezu nach diesem Bundesgesetz oder nach anderen gesetzlichen Vorschriften berechtigt zu sein, oder
+- 2. jemanden, der eine Tätigkeit als Hebamme ausübt, ohne nach diesem Bundesgesetz oder nach anderen gesetzlichen Vorschriften hiezu berechtigt zu sein, zu einer derartigen Tätigkeit heranzieht, oder
+- 3. eine Tätigkeit unter der in diesem Bundesgesetz festgelegten Berufsbezeichnung (§ 1) ausübt oder eine solche Berufsbezeichnung führt, ohne hiezu berechtigt zu sein, oder
+- 4. durch Handlungen oder Unterlassungen den im § 4 Abs. 1, § 5, § 6, § 7 Abs. 1, § 8 Abs. 1, § 9, § 10, § 17 Abs. 1, § 18, § 19 Abs. 2, 6 und 8, § 20, § 21 Abs. 1, § 42 Abs. 2 oder § 51
+enthaltenen Anordnungen oder Verboten zuwiderhandelt, oder
+- 5. Anordnungen oder Verboten zuwiderhandelt, die in den auf Grund dieses Bundesgesetzes erlassenen Verordnungen enthalten sind.
+(2) Der Versuch ist strafbar.
+(3) Die Geldstrafen fließen dem Österreichischen Hebammengremium zu.
+
+## § 54a
+<!-- {"label":"§ 54a","id":"NOR12143562","since":"2002-01-01","amended_by":"BGBl. I Nr. 116/1999"} -->
+
+§ 54a. (1) Sofern die Tat nicht den Tatbestand einer in die Zuständigkeit der Gerichte fallenden strafbaren Handlung bildet, begeht eine Verwaltungsübertretung und ist mit einer Geldstrafe bis zu 3 600 Euro zu bestrafen, wer
 - 1. eine Tätigkeit als Hebamme ausübt, ohne hiezu nach diesem Bundesgesetz oder nach anderen gesetzlichen Vorschriften berechtigt zu sein, oder
 - 2. jemanden, der eine Tätigkeit als Hebamme ausübt, ohne nach diesem Bundesgesetz oder nach anderen gesetzlichen Vorschriften hiezu berechtigt zu sein, zu einer derartigen Tätigkeit heranzieht, oder
 - 3. eine Tätigkeit unter der in diesem Bundesgesetz festgelegten Berufsbezeichnung (§ 1) ausübt oder eine solche Berufsbezeichnung führt, ohne hiezu berechtigt zu sein, oder
