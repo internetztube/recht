@@ -797,6 +797,17 @@ Beschlagnahme.
 § 98. (1) Für die Anwendbarkeit der Vorschriften zum Schutze von Lichtbildern (§§ 73 bis 74) gelten die Vorschriften der §§ 94 bis 96 entsprechend.
 (2) Ist der Hersteller eine juristische Person, so ist dem Erfordernis der österreichischen Staatsbürgerschaft genügt, wenn die juristische Person ihren Sitz im Inland hat.
 
+## § 99
+<!-- {"label":"§ 99","id":"NOR12024507","since":"1982-08-21","amended_by":"BGBl. Nr. 295/1982"} -->
+
+**4. Schallträger und Rundfunksendungen**
+**Schallträger**
+§ 99. (1) Schallträger werden nach § 76 ohne Rücksicht darauf geschützt, ob und wie sie erschienen sind, wenn der Hersteller österreichischer Staatsbürger ist. § 98 Abs. 2 gilt entsprechend.
+(2) Andere Schallträger werden nach § 76 Abs. 1, 2 und 4 bis 6 geschützt, wenn sie im Inland erschienen sind.
+(3) Schallträger ausländischer Hersteller, die nicht im Inland erschienen sind, werden nach § 76 Abs. 1, 2 und 4 bis 6 unbeschadet von Staatsverträgen unter der Voraussetzung geschützt, daß Schallträger österreichischer Hersteller auch in dem Staat, dem der ausländische Hersteller angehört, in annähernd gleicher Weise geschützt sind, jedenfalls aber im selben Ausmaß wie die Schallträger der Angehörigen dieses Staates. Diese Gegenseitigkeit ist dann anzunehmen, wenn sie in einer Kundmachung des Bundesministers für Justiz im Hinblick auf die in dem betreffenden Staat bestehende Rechtslage festgestellt worden ist. Darüber hinaus können die zuständigen Behörden die Gegenseitigkeit mit einem anderen Staat vertraglich vereinbaren, wenn dies zur Wahrung der Interessen österreichischer Hersteller von Schallträgern geboten erscheint.
+(4) Nicht im Inland erschienene Schallträger ausländischer Hersteller werden ferner nach § 76 Abs. 1, 2 und 4 bis 6 geschützt, wenn der Hersteller einem Vertragsstaat des Übereinkommens vom 29. Oktober 1971, BGBl. Nr. 294/1982, zum Schutz der Hersteller von Tonträgern gegen die unerlaubte Vervielfältigung ihrer Tonträger angehört.
+(5) Auf den Schutz nach § 76 Abs. 3 haben Ausländer jedenfalls nur nach Maßgabe von Staatsverträgen Anspruch.
+
 ## § 99a
 <!-- {"label":"§ 99a","id":"NOR12024508","since":"1982-07-01","amended_by":"BGBl. Nr. 295/1982"} -->
 
