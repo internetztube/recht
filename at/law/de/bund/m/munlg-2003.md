@@ -95,23 +95,21 @@ Einer derartigen Änderung des Verwendungszweckes bedarf es nicht hinsichtlich s
 (4) Befindet sich im voraussichtlichen engeren Gefährdungsbereich Kulturgut nach Art. 1 der Konvention zum Schutz von Kulturgut bei bewaffneten Konflikten, BGBl. Nr. 58/1964, so ist die Errichtung des Munitionslagers nicht zulässig. Befindet sich ein solches Kulturgut im voraussichtlichen weiteren Gefährdungsbereich, so darf das Munitionslager nur errichtet werden, wenn durch die Lage dieses Gutes eine Gefährdung von Menschen oder Sachen oder der Umwelt entsprechend dem jeweiligen Stand der technischen und militärischen Erkenntnisse in Wissenschaft und Praxis nach Möglichkeit ausgeschlossen ist.
 
 ## § 6
-<!-- {"label":"§ 6","id":"NOR40039951","since":"2003-03-12"} -->
+<!-- {"label":"§ 6","id":"NOR40047397","since":"2004-01-01","amended_by":"BGBl. I Nr. 137/2003"} -->
 
-Bestimmung des Gefährdungsbereiches
+**Bestimmung des Gefährdungsbereiches**
 § 6. (1) Vor der Errichtung eines Munitionslagers mit einem Gefährdungsbereich hat der Bundesminister für Landesverteidigung durch Verordnung diesen Bereich und innerhalb dieses Bereiches den engeren Gefährdungsbereich zu bestimmen. Dabei ist insbesondere Bedacht zu nehmen auf
 - 1. die Lage und die Beschaffenheit der Lagerräume,
 - 2. die Art und die Menge der zu lagernden militärischen Munition und
 - 3. die Geländeverhältnisse.
-(2) Die Verordnung nach Abs. 1 ist für die Dauer von vier Wochen anzuschlagen
+(2) Die Verordnung nach Abs. 1 ist unverzüglich nach ihrer Kundmachung im Bundesgesetzblatt für die Dauer von sechs Monaten anzuschlagen
 - 1. an der Amtstafel des Bundesministeriums für Landesverteidigung und
-- 2. an den Amtstafeln der Ämter der Landesregierung und der Gemeinden, deren Gebiet jeweils durch den Gefährdungsbereich berührt wird.
-Nach Ablauf dieses Zeitraumes ist die Verordnung im Bundesministerium für Landesverteidigung zur Einsichtnahme aufzulegen. Die Verordnung gilt als kundgemacht mit Ablauf des Tages, an dem sie an der Amtstafel des Bundesministeriums für Landesverteidigung angeschlagen wird. Dieser Tag ist den Ländern und Gemeinden nach Z 2 bekannt zu geben und auf den Anschlägen zu vermerken. Einer Kundmachung im Bundesgesetzblatt bedarf es nicht. Die Verordnung tritt, sofern nicht ein späterer Zeitpunkt bestimmt ist, vier Wochen nach Ablauf des Tages in Kraft, an dem sie an der Amtstafel des Bundesministeriums für Landesverteidigung angeschlagen wurde.
-(3) Der Bundesminister für Landesverteidigung hat die Verordnung nach Abs. 1 und den Tag ihres Anschlages an der Amtstafel des Bundesministeriums für Landesverteidigung unverzüglich nach diesem Anschlag bekannt zu geben
-- 1. den Bezirksverwaltungsbehörden,
-- 2. den Bundespolizeibehörden und
-- 3. den Grundbuchsgerichten,
-deren Zuständigkeitsbereich sich jeweils auf die vom Gefährdungsbereich umfassten Gebiete erstreckt. Die Grundbuchsgerichte nach Z 3 haben den Umstand, dass eine Liegenschaft ganz oder teilweise im Gefährdungsbereich liegt, von Amts wegen im Grundbuch ersichtlich zu machen.
-(4) Die Verordnung nach Abs. 1 ist aufzuheben, wenn das Munitionslager endgültig aufgelassen wird. Sie ist abzuändern, wenn die für die Bestimmung des Gefährdungsbereiches maßgeblichen Voraussetzungen nach Abs. 1 eine dauernde Änderung erfahren. Auf diese Abänderung sind die Abs. 1 bis 3 anzuwenden.
+- 2. an der Amtstafel der Ämter der Landesregierungen und der Gemeinden, deren Gebiet jeweils durch den Gefährdungsbereich berührt wird.
+(3) In einer Verordnung nach Abs. 1 sind die Gemeinden anzuführen, die vom Gefährdungsbereich berührt werden. Hinsichtlich der Abgrenzung des jeweiligen Gefährdungsbereiches ist auf Planunterlagen zu verweisen, sofern der Grenzverlauf nicht auf andere Weise einfacher dargestellt werden kann. Diese Planunterlagen sind zur Einsicht aufzulegen
+- 1. beim Bundesministerium für Landesverteidigung und
+- 2. bei den Ämtern der Landesregierungen und den Gemeinden, deren Gebiet jeweils durch den Gefährdungsbereich berührt wird.
+(4) Der Bundesminister für Landesverteidigung hat die Verordnung nach Abs. 1 nach ihrer Kundmachung unverzüglich den Grundbuchsgerichten bekannt zu geben, deren Zuständigkeitsbereich sich jeweils auf die vom Gefährdungsbereich berührten Gebiete erstreckt. Diese Gerichte haben den Umstand, dass eine Liegenschaft ganz oder teilweise im Gefährdungsbereich liegt, von Amts wegen im Grundbuch ersichtlich zu machen.
+(5) Die Verordnung nach Abs. 1 ist aufzuheben, wenn das Munitionslager endgültig aufgelassen wird. Sie ist abzuändern, wenn die für die Bestimmung des Gefährdungsbereiches maßgeblichen Voraussetzungen nach Abs. 1 eine dauernde Änderung erfahren. Auf diese Abänderung sind die Abs. 1 bis 4 anzuwenden.
 
 ## § 7
 <!-- {"label":"§ 7","id":"NOR40039952","since":"2003-03-12"} -->
@@ -246,10 +244,11 @@ In- und Außer-Kraft-Treten
 (2) Die §§ 6 und 19, jeweils in der Fassung des Bundesgesetzes BGBl. I Nr. 137/2003, treten mit 1. Jänner 2004 in Kraft.
 
 ## § 19
-<!-- {"label":"§ 19","id":"NOR40039964","since":"2003-03-12"} -->
+<!-- {"label":"§ 19","id":"NOR40047411","since":"2004-01-01","amended_by":"BGBl. I Nr. 137/2003"} -->
 
-Übergangsrecht
-§ 19. Verordnungen und Bescheide auf Grund des Bundesgesetzes vom 31. Mai 1967 über militärische Munitionslager, BGBl. Nr. 197, und des Munitionslagergesetzes, BGBl. Nr. 736/1995, gelten als auf Grund dieses Bundesgesetzes erlassen.
+**Übergangsrecht**
+§ 19. (1) Verordnungen und Bescheide auf Grund des Bundesgesetzes vom 31. Mai 1967 über militärische Munitionslager, BGBl. Nr. 197, und des Munitionslagergesetzes, BGBl. Nr. 736/1995, gelten als auf Grund dieses Bundesgesetzes erlassen.
+(2) Verordnungen über die Bestimmung von Gefährdungsbereichen, die vor dem 1. Jänner 2004 kundgemacht wurden, bleiben auch nach diesem Zeitpunkt in ihrer rechtlichen Geltung unverändert.
 
 ## § 20
 <!-- {"label":"§ 20","id":"NOR40039965","since":"2003-03-12"} -->

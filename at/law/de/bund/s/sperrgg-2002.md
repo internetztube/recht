@@ -79,6 +79,11 @@ begeht eine Verwaltungsübertretung und ist von der Bezirksverwaltungsbehörde, 
 
 § 6. Soweit in diesem Bundesgesetz auf Bestimmungen anderer Bundesgesetze verwiesen wird, sind diese in ihrer jeweils geltenden Fassung zu verstehen.
 
+## § 6a
+<!-- {"label":"§ 6a","id":"NOR40047386","since":"2004-01-01","amended_by":"BGBl. I Nr. 137/2003"} -->
+
+§ 6a. Auf Verfahren nach diesem Bundesgesetz ist das Allgemeine Verwaltungsverfahrensgesetz 1991 (AVG), BGBl. Nr. 51, anzuwenden.
+
 ## § 7
 <!-- {"label":"§ 7","id":"NOR40047388","since":"2003-12-31","amended_by":"BGBl. I Nr. 137/2003"} -->
 
