@@ -58,6 +58,7 @@ wobei je Lehrbesuch, Lehrübung oder Lehrbesprechung die Einrechnung nur einem L
 - 1. 7% der an der Übungsvolksschule oder 6% der an der Übungshauptschule für die Unterrichtserteilung vorgesehenen Werteinheiten und
 - 2. 2,00 Werteinheiten bei bis zu 50 Studierenden, 2,75 Werteinheiten bei 51 bis 100 Studierenden, 3,50 Werteinheiten bei 101 bis 150 Studierenden, 4,25 Werteinheiten bei 151 bis 200 Studierenden, 5,00 Werteinheiten bei 201 bis 250 Studierenden, 5,75 Werteinheiten bei 251 bis 300 Studierenden und 6,50 Werteinheiten bei über 300 Studierenden des betreffenden Studienganges, die im jeweiligen Studienjahr eine schulpraktische Ausbildung absolvieren.
 (11) Die Bildung der Supplierreserve an Übungsschulen hat in der Weise zu erfolgen, daß jeweils ein Prozentsatz der Lehrverpflichtung eines Lehrers oder mehrerer Lehrer der Supplierreserve zugewiesen wird. Werteinheiten gemäß Abs. 10 Z 1 sind, sofern nicht § 3 Abs. 7 zweiter Satz anzuwenden ist, vorrangig für Supplierungen an der Übungsschule zu verwenden.
+(12) Wenn das in der Stundentafel vorgesehene Stundenausmaß dem Lehrplan entsprechend ganz oder teilweise in Form eines Blockunterrichtes erfüllt wird, reduziert oder erhöht sich die gesetzlich vorgeschriebene wöchentliche Lehrverpflichtung um das Ausmaß von Wochenstunden, das der durch die Blockung bedingten Verschiebung der jeweiligen Wochenstunden in die andere Unterrichtswoche (in die anderen Unterrichtswochen) entspricht. Das gleiche gilt bei einem nicht in vollem Beschäftigungsausmaß verwendeten Lehrer hinsichtlich seiner Wochenlehrverpflichtung.
 
 ## § 3
 <!-- {"label":"§ 3","id":"NOR12109581","since":"1994-09-01","amended_by":"BGBl. Nr. 665/1994"} -->
@@ -163,7 +164,7 @@ das Ausmaß der Lehrverpflichtung durch Verordnung festzusetzen. Maßgebend hief
 - 1. im Rahmen schulautonomer Lehrplanbestimmungen oder zusätzlicher Lehrplanbestimmungen der Landesschulräte (§ 6 Abs. 1 des Schulorganisationsgesetzes, BGBl. Nr. 242/1962) vorgesehen oder
 - 2. im Rahmen von Schulversuchen oder Organisationsstatuten (§ 14 Abs. 2 des Privatschulgesetzes, BGBl. Nr. 244/1962) nur an einzelnen Schulen geführt
 werden. In diesen Fällen sind solche Verordnungen durch Anschlag in den betreffenden Schulen kundzumachen. Sie treten, soweit darin nicht anderes bestimmt ist, mit Ablauf des Tages des Anschlages in der Schule in Kraft. Eine Abschrift einer solchen Verordnung ist, sofern die Schule einem Landesschulrat untersteht, überdies im betreffenden Landesschulrat zur Einsicht aufzulegen.
-(3) (Anm.: aufgehoben durch BGBl. Nr. 201/1996)
+(3) (Anm.: aufgehoben durch BGBl. I Nr. 123/1998)
 
 ## § 8
 <!-- {"label":"§ 8","id":"NOR12114703","since":"1998-07-01","amended_by":"BGBl. I Nr. 123/1998"} -->
@@ -188,7 +189,7 @@ werden. In diesen Fällen sind solche Verordnungen durch Anschlag in den betreff
 ## § 9
 <!-- {"label":"§ 9","id":"NOR12114704","since":"1998-09-01","amended_by":"BGBl. I Nr. 123/1998"} -->
 
-**Einrechnung von Nebenleistungen**
+Einrechnung von Nebenleistungen
 § 9. (1) Die mit der Führung der Klassenvorstandsgeschäfte (Ordinariat) verbundene zusätzliche Belastung des Lehrers wird in die Lehrverpflichtung als eine Wochenstunde der Lehrverpflichtungsgruppe II eingerechnet.
 (2) Die Verwaltung einer organisationsmäßig vorgesehenen und tatsächlich bestehenden Lehrmittelsammlung (Kustodiat) sowie folgende von einem Lehrer auftragsgemäß erbrachte Nebenleistungen werden im nachstehenden Ausmaß in die Lehrverpflichtung eingerechnet:
 - a) als eine Wochenstunde der Lehrverpflichtungsgruppe II die in der Anlage 7 angeführten Nebenleistungen;
@@ -197,18 +198,36 @@ werden. In diesen Fällen sind solche Verordnungen durch Anschlag in den betreff
 - d) als eine halbe Wochenstunde der Lehrverpflichtungsgruppe III je Klasse der Schule die Tätigkeit des Lehrers, der mit der verwaltungsmäßigen Unterstützung des Direktors betraut ist;
 - e) als eine Wochenstunde der Lehrverpflichtungsgruppe V die Tätigkeit als Sicherheitstechniker an technischen und gewerblichen mitleren und höheren Schulen;
 - f) für Lehrer an allgemeinbildenden Übungsschulen abweichend von lit. a und b als eine Wochenstunde der Lehrverpflichtungsgruppe VI die in der Anlage 9 angeführten Nebenleistungen.
-(2a) Die Betreuung einer nach dem Modell „Schulbibliothek an höheren Schulen unter Mitarbeit von Schülern“ eingerichteten Schulbibliothek an allgemeinbildenden höheren Schulen oder (gemeinsam für mehr als eine Schule) an Schulzentren, denen eine allgemeinbildende höhere Schule angehört, wird in nachstehendem
+(2a) Die Betreuung einer nach dem Modell „Schulbibliothek an höheren Schulen unter Mitarbeit von Schülern'' eingerichteten Schulbibliothek an allgemeinbildenden höheren Schulen oder (gemeinsam für mehr als eine Schule) an Schulzentren, denen eine allgemeinbildende höhere Schule angehört, wird in nachstehendem
 Ausmaß in die Lehrverpflichtung eingerechnet:
 - 1. als sechs Wochenstunden der Lehrverpflichtungsgruppe II die Betreuung einer Schulbibliothek der Größenklasse I (bis 600
 Schüler, rund 5000 Bände, wöchentliche Öffnungszeit: neun Stunden),
 - 2. als siebeneinhalb Wochenstunden der Lehrverpflichtungsgruppe II die Betreuung einer Schulbibliothek der Größenklasse II (über 600 Schüler, rund 7500 Bände, wöchentliche Öffnungszeit: elf Stunden),
 - 3. als neun Wochenstunden der Lehrverpflichtungsgruppe II die Betreuung einer Schulbibliothek der Größenklasse III (über 1000 Schüler, rund 10000 Bände, wöchentliche Öffnungszeit: 13,5 Stunden).
 An Schulen, an denen einem Lehrer eine Einrechnung nach diesem Absatz gebührt, ist eine Einrechnung gemäß Abs. 2 lit. a in Verbindung mit Anlage 7 Abschnitt A Z 1,2 oder 3 unzulässig.
-(2b) Eine Bestellung zur Unterstützung des Schulleiters (Abs. 2 lit. d) ist nur an höheren oder selbständig geführten mittleren Schulen zulässig, die mindestens acht Klassen aufweisen und an denen weder Direktor-Stellvertreter noch Abteilungsvorstande vorgesehen sind. Eine solche Bestellung ist weiters zulässig an Bildungsanstalten für Kindergartenpädagogik und für Sozialpädagogik, wenn diese Anstalten mindestens acht Klassen aufweisen. Die Bestellung mehrerer Lehrer an einer Schule ist unzulässig. Gruppen im Rahmen des Betreuungsteiles ganztägiger Schulformen und vergleichbarer Betreuungsteile sind bei der Ermittlung der Zahl der Klassen gemäß Satz 1 und Abs. 2 lit. d nicht zu berücksichtigen.
+(2b) Die Betreuung einer nach dem Modell „Schulbibliothek an Bildungsanstalten für Kindergartenpädagogik/Bildungsanstalten für Sozialpädagogik unter Mitarbeit von Schülern'' eingerichteten Schulbibliothek an Bildungsanstalten für Kindergartenpädagogik oder Bildungsanstalten für Sozialpädagogik wird, soweit die Betreuung nicht von anderen Bediensteten besorgt wird und die Schule mehr als 300 Schüler aufweist, nach Abs. 2a Z 1 bis 3 in die Lehrverpflichtung eingerechnet. An Schulen, an denen einem Lehrer eine Einrechnung nach diesem Absatz gebührt, ist eine Einrechnung gemäß Abs. 2 lit. a in Verbindung mit Anlage 7 Abschnitt A Z 1, 2 oder 3 unzulässig.
+(2c) Die Betreuung einer nach dem Modell „Schulbibliothek an berufsbildenden mittleren und höheren Schulen'' eingerichteten Schulbibliothek an einer berufsbildenden mittleren oder höheren Schule oder (gemeinsam für mehr als eine Schule) an Schulzentren, denen nur berufsbildende mittlere oder höhere Schulen angehören, wird, soweit die Betreuung nicht von anderen Bediensteten besorgt wird und die Schule (das Schulzentrum) mehr als 300 Schüler aufweist, nach Abs. 2a Z 1 bis 3 in die Lehrverpflichtung eingerechnet. An Schulen, an denen einem Lehrer eine Einrechnung nach diesem Absatz gebührt, ist eine Einrechnung gemäß Abs. 2 lit. a in Verbindung mit Anlage 7 Abschnitt A Z 1, 2 oder 3 unzulässig.
+(2d) Das in den Abs. 2b und 2c für die jeweilige Größenklasse festgelegte Einrechnungsausmaß erhöht sich für die Betreuung von Bibliotheken, zu deren Betreuungsbereich neben anderen Schülern zusätzlich Abendschüler (Schüler an mittleren und höheren Schulen für Berufstätige, § 5 des Schulzeitgesetzes 1985) gehören, sodaß neben den Öffnungszeiten der Schulbibliothek tagsüber auch Öffnungszeiten an bestimmten Abenden erforderlich sind, in folgendem Ausmaß:
+- 1. bei bis zu 100 Abendschülern um eine halbe Wochenstunde der Lehrverpflichtungsgruppe II (zusätzliche wöchentliche Öffnungszeit: eine Stunde),
+- 2. bei 101 bis 200 Abendschülern um eine Wochenstunde der Lehrverpflichtungsgruppe II (zusätzliche wöchentliche Öffnungszeit: zwei Stunden),
+- 3. bei 201 bis 300 Abendschülern um eineinhalb Wochenstunden der Lehrverpflichtungsgruppe II (zusätzliche wöchentliche Öffnungszeit: drei Stunden),
+- 4. bei 301 und mehr Abendschülern um zwei Wochenstunden der Lehrverpflichtungsgruppe II (zusätzliche wöchentliche Öffnungszeit: vier Stunden).
+(2e) Die Betreuung einer nach dem Modell „Schulbibliothek an Übungshauptschulen'' eingerichteten Bibliothek an Übungshauptschulen wird, soweit die Betreuung nicht von anderen Bediensteten besorgt wird, in nachstehendem Ausmaß in die Lehrverpflichtung eingerechnet:
+- 1. an Übungshauptschulen bis zu elf Klassen als vier Wochenstunden der Lehrverpflichtungsgruppe III,
+- 2. an Übungshauptschulen ab zwölf Klassen als fünf Wochenstunden der Lehrverpflichtungsgruppe III.
+An Übungshauptschulen, an denen einem Lehrer eine Einrechnung nach diesem Absatz gebührt, ist eine Einrechnung gemäß Abs. 2 lit. f in Verbindung mit Anlage 9 Abschnitt B Z 4 unzulässig.
+(2f) Gehört die Schule einem Schulzentrum an, für das eine gemeinsame Schulbibliothek (Bibliothek) eingerichtet ist, ist eine gesonderte Einrechnung für die Betreuung einer Schulbibliothek (Bibliothek) an dieser Schule unzulässig.
+(2g) Eine Bestellung zur Unterstützung des Schulleiters (Abs. 2 lit. d) ist nur an höheren oder selbständig geführten mittleren Schulen zulässig, die mindestens acht Klassen aufweisen und an denen weder Direktor-Stellvertreter noch Abteilungsvorstande vorgesehen sind. Eine solche Bestellung ist weiters zulässig an Bildungsanstalten für Kindergartenpädagogik und für Sozialpädagogik, wenn diese Anstalten mindestens acht Klassen aufweisen. Die Bestellung mehrerer Lehrer an einer Schule ist unzulässig. Gruppen im Rahmen des Betreuungsteiles ganztägiger Schulformen und vergleichbarer Betreuungsteile sind bei der Ermittlung der Zahl der Klassen gemäß Satz 1 und Abs. 2 lit. d nicht zu berücksichtigen.
 (3) Inwieweit Nebenleistungen, die
 - 1. vom Lehrer außerhalb der mit dem Unterricht verbundenen Pflichten erbracht werden und
 - 2. durch die Abs. 1 und 2 nicht erfaßt sind,
 in die Lehrverpflichtung eingerechnet werden, hat der zuständige Bundesminister im Einvernehmen mit dem Bundesminister für Finanzen entweder allgemein durch Verordnung oder im Einzelfall zu bestimmen. Maßgebend hiefür ist die aus der Nebenleistung erwachsende zusätzliche Belastung des Lehrers im Vergleich zu den in den Abs. 1 und 2 angeführten Leistungen.
+(3a) Zusätzlich zu den in Abs. 2 bis 2e sowie auf Grund einer Verordnung gemäß Abs. 3 an einer Schule zustehenden Einrechnung kann der Schulleiter für besondere Nebenleistungen an mittleren und höheren Schulen
+- 1. mit mindestens 11 Klassen eine Einrechnung von einer Wochenstunde,
+- 2. mit mindestens 20 Klassen eine Einrechnung von zwei Wochenstunden,
+- 3. mit mindestens 30 Klassen eine Einrechnung von drei Wochenstunden,
+- 4. mit mindestens 40 Klassen eine Einrechnung von vier Wochenstunden
+der Lehrverpflichtungsgruppe II je Schule in die Lehrverpflichtung eines Lehrers oder mehrerer Lehrer geben. Ferner kann der Schulleiter unter Berücksichtigung der unterschiedlichen Belastung der Lehrer durch die Nebenleistungen eine andere Verteilung der für die betreffende Schule nach den vorstehenden Bestimmungen vorgesehenen Einrechnungen vornehmen. Der Schulleiter hat hiebei im Einvernehmen mit dem Dienststellenausschuß vorzugehen.
 (4) Für Lehrer der Verwendungsgruppe L PA finden die Abs. 1 bis 3 keine Anwendung.
 (5) Auf Klassenlehrer an allgemeinbildenden Übungsschulen findet Abs. 1 keine Anwendung.
 
