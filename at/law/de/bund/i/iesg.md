@@ -124,13 +124,13 @@ Für weitere Ansprüche
 - 5. für Kosten gemäß § 1 Abs. 2 Z 4.
 
 ## § 3c
-<!-- {"label":"§ 3c","id":"NOR12112724","since":"1997-10-01","amended_by":"BGBl. I Nr. 107/1997"} -->
+<!-- {"label":"§ 3c","id":"NOR12115402","since":"1998-01-01","amended_by":"BGBl. I Nr. 30/1998"} -->
 
 Bei besonderem Kündigungs- und Entlassungsschutz
 § 3c. Arbeitnehmern mit besonderem Kündigungs- und Entlassungsschutz nach dem Mutterschutzgesetz, BGBl. Nr. 221/1979, dem Eltern-Karenzurlaubsgesetz, BGBl. Nr. 651/1989, oder dem Arbeitsplatzsicherungsgesetz, BGBl. Nr. 683/1991, oder gleichartigen österreichischen Rechtsvorschriften, gebührt Insolvenz-Ausfallgeld für gesicherte Ansprüche (§ 1 Abs. 2), wenn
 - 1. der Arbeitnehmer den berechtigten vorzeitigen Austritt nach § 23a Abs. 3 und 4 AngG oder nach § 22a Abs. 3 und 4 des Gutsangestelltengesetzes oder gleichartigen österreichischen Rechtsvorschriften erklärt hat oder
 - 2. das Arbeitsverhältnis bis unmittelbar nach Ablauf des jeweiligen besonderen Kündigungsschutzes gelöst wurde oder
-- 3. infolge Betriebsstillegung der Arbeitnehmer zum Zeitpunkt des Wiederantritts nach Beendigung des Karenzurlaubs oder Präsenz- oder Zivildienstes nicht beschäftigt wird,
+- 3. infolge Betriebsstillegung der Arbeitnehmer zum Zeitpunkt des Wiederantritts nach Beendigung des Karenzurlaubs oder Präsenz- oder Ausbildungs- oder Zivildienstes nicht beschäftigt wird,
 auch nach dem Stichtag (§ 3 Abs. 1). Insolvenz-Ausfallgeld gebührt im Fall des aufrechten Konkurses oder Ausgleichsverfahrens nur unter den Voraussetzungen für die Ausfallshaftung nach § 3a Abs. 4.
 
 ## § 3d
