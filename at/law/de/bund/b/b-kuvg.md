@@ -52,7 +52,8 @@ language_status: "official"
 - 18. Personen, die auf Grund eines Dienstverhältnisses gemäß Z 17
   - a) eine Pension nach dem Allgemeinen Sozialversicherungsgesetz (ASVG), BGBl. Nr. 189/1955, beziehen oder
   - b) Übergangsgeld gemäß § 306 ASVG beziehen, wenn die Pension gemäß § 86 Abs. 3 Z 2 letzter Satz ASVG nicht angefallen ist und sie nicht gemäß § 4 Abs. 1 Z 8 ASVG versichert sind,
-solange sie ihren Wohnsitz im Inland haben.
+solange sie ihren Wohnsitz im Inland haben;
+- 19. Wissenschaftliche (Künstlerische) MitarbeiterInnen (in Ausbildung) nach § 6 des Bundesgesetzes über die Abgeltung von wissenschaftlichen und künstlerischen Tätigkeiten an Universitäten und Universitäten der Künste, BGBl. Nr. 463/1974.
 (2) Die Unfallversicherung erstreckt sich bei den in Abs. 1 Z 1 bis 5 und 17 genannten Personen auf ihr Dienstverhältnis zu den dort bezeichneten Dienstgebern, bei den in Abs. 1 Z. 6, 8 bis 11, 13 und 15 bezeichneten Personen auf die Tätigkeiten, die sie auf Grund der dort bezeichneten Funktionen ausüben und bei den in Abs. 1 Z. 14 lit. a genannten Personen auf ihre Dienstleistung bei dem dort bezeichneten Betrieb.
 (3) Durch das Ruhen der in Abs. 1 Z 7, 14 lit. b und 18 angeführten Pensionsleistungen bzw. durch das Ruhen des Übergangsgeldes gemäß Abs. 1 Z 18 lit. b wird die Versicherung in der Krankenversicherung nicht berührt.
 (4) Der Wohnsitz in Grenzorten der benachbarten Staaten ist dem Wohnsitz im Inland gleichzuhalten. Als Grenzort gilt ein im Ausland gelegener Ort, wenn die Ortsgrenze von der österreichischen Staatsgrenze nicht mehr als zehn Kilometer in der Luftlinie entfernt ist.
@@ -202,7 +203,8 @@ zu errichten, zu erwerben und zu betreiben oder sich an solchen Einrichtungen zu
 - 3. bei den in § 1 Abs. 1 Z. 3 genannten Versicherten der Bund;
 - 4. bei den in § 1 Abs. 1 Z. 7, 12 und 14 lit. b genannten Versicherten die Körperschaft beziehungsweise die Einrichtung, die die dort bezeichneten Pensionsleistungen gewährt;
 - 5. bei den nach § 4 durch Verordnung einbezogenen Versicherten die Einrichtung, die mit dem Versicherten den Dienstvertrag abgeschlossen hat, beziehungsweise die Einrichtung, die den Ruhe(Versorgungs)bezug gewährt, soweit es sich jedoch um einen Pensionsbestandteil gemäß § 19 Abs. 2 Z 2 handelt, der Versicherungsträger, der die Pension auszahlt;
-- 6. bei den im § 1 Abs. 1 Z 18 genannten Versicherten der die jeweilige Pension auszahlende Versicherungsträger.
+- 6. bei den im § 1 Abs. 1 Z 18 genannten Versicherten der die jeweilige Pension auszahlende Versicherungsträger;
+- 7. bei den in § 1 Abs. 1 Z 19 genannten Versicherten die Universität (Universität der Künste) der der (die) Versicherte angehört.
 (2) Die Erfüllung der Pflichten des Dienstgebers obliegt
 - 1. bezüglich der in § 1 Abs. 1 Z 8, 9, 10 lit. a, 11, 15 und 16 genannten Versicherten dem Bund bzw. dem Land, dessen Landtag, Landesregierung oder Landes-(Stadt)Schulrat der Versicherte angehört;
 - 2. bezüglich der in § 1 Abs. 1 Z 10 lit. b genannten Versicherten der Gemeinde, deren Gemeindevertretung der Versicherte angehört bzw. in der er als Ortsvorsteher (Ortsvertreter) tätig ist;
@@ -260,20 +262,21 @@ zu errichten, zu erwerben und zu betreiben oder sich an solchen Einrichtungen zu
 - 2. für die in § 1 Abs. 1 Z 7 und 14 lit. b genannten Versicherten die dort bezeichneten Pensionsleistungen, ausgenommen die Nebengebührenzulage im Sinne des Nebengebührenzulagengesetzes;
 - 3. für die in § 1 Abs. 1 Z 8 bis 11 und 16 genannten Versicherten der auf den Kalendermonat entfallende Teil der Entschädigung, die auf Grund der in Betracht kommenden gesetzlichen Vorschrift gebührt;
 - 4. für die in § 1 Abs. 1 Z. 12 genannten Versicherten die dort bezeichneten Leistungen;
-- 5. für die im § 1 Abs. 1 Z 17 genannten Versicherten das Entgelt im Sinne des § 49 ASVG sowie Vergütungen für sonstige Tätigkeiten, zu denen der Versicherte durch den Dienstgeber oder dessen Beauftragten herangezogen wurde.
+- 5. für die im § 1 Abs. 1 Z 17 genannten Versicherten das Entgelt im Sinne des § 49 ASVG sowie Vergütungen für sonstige Tätigkeiten, zu denen der Versicherte durch den Dienstgeber oder dessen Beauftragten herangezogen wurde;
+- 6. für die im § 1 Abs. 1 Z 19 genannten Versicherten der Ausbildungsbeitrag nach § 6f des Bundesgesetzes über die Abgeltung von wissenschaftlichen und künstlerischen Tätigkeiten an Universitäten und Universitäten der Künste einschließlich einer gesonderten Abgeltung für die Mitwirkung an der Durchführung der Aufgaben der Universität (Universität der Künste) im Rahmen der Teilrechtsfähigkeit.
 (2) Für die nach § 4 durch Verordnung einbezogenen Versicherten gelten, soweit es sich um Dienstnehmer handelt, die Bestimmungen des Abs. 1 Z. 1 entsprechend. Soweit es sich um Empfänger von Pensionsleistungen handelt, ist für die Bemessung der Beiträge
 - 1. Abs. 1 Z 2 sinngemäß anzuwenden, wobei Bestandteile der Pensionsleistung gemäß Z 2 außer Betracht bleiben;
 - 2. § 73 ASVG auf die Pension nach dem ASVG anzuwenden, die einen Bestandteil des von einer im § 4 zweiter Satz genannten Einrichtung gewährten Ruhe(Versorgungs)bezuges bildet.
 (3) Für Versicherte, deren Gehalt nicht in Monatsbeträgen festgesetzt ist, gilt als Beitragsgrundlage ein Zwölftel des Jahresbezuges.
 (4) Grundlage für die Bemessung der Beiträge bildet in den Fällen des § 7 Abs. 2 Z 1 und 3 die letzte unmittelbar vor der Beurlaubung bestandene Beitragsgrundlage, wobei sich diese jeweils um den auf eine Dezimalstelle gerundeten Hundertsatz erhöht, um den sich bei Bundesbeamten des Dienststandes das Gehalt der Gehaltsstufe 2 der Dienstklasse V nach dem Gehaltsgesetz 1956 einschließlich einer allfälligen Teuerungszulage ändert. In Fällen des § 7 Abs. 2 Z 2 bildet der doppelte Betrag des monatlichen Karenzurlaubsgeldes die Grundlage für die Bemessung der Beiträge.
 (5) Grundlage für die Bemessung der Beiträge bei Kürzung, teilweisem oder gänzlichem Entfall der Bezüge sowie teilweisem oder gänzlichem Verzicht auf die Bezüge bildet die letzte vor der Herabsetzung der Bezüge bestandene Beitragsgrundlage im Sinne des Abs. 1.
-(6) Die Beitragsgrundlage darf die Mindestbeitragsgrundlage nicht unter- und die Höchstbeitragsgrundlage nicht überschreiten. Als monatliche Höchstbeitragsgrundlage gilt das 30fache des nach § 108 Abs. 3 ASVG festgesetzten Betrages. Als monatliche Mindestbeitragsgrundlage gelten 15% der Höchstbeitragsgrundlage. Die sich hienach ergebenden Beträge sind durch Verordnung des Bundesministers für Arbeit, Gesundheit und Soziales festzustellen. (Anm. 1)
+(6) Die Beitragsgrundlage darf die Mindestbeitragsgrundlage nicht unter- und die Höchstbeitragsgrundlage nicht überschreiten. Als monatliche Höchstbeitragsgrundlage gilt das 30fache des nach § 108 Abs. 3 ASVG festgesetzten Betrages. Als monatliche Mindestbeitragsgrundlage gelten 15% der Höchstbeitragsgrundlage. Die sich hienach ergebenden Beträge sind durch Verordnung des Bundesministers für Arbeit, Gesundheit und Soziales festzustellen.(Anm. 1)
 (7) Ist ein Versicherter in der Krankenversicherung nach diesem Bundesgesetz mehrfach versichert, so ist für die Bemessung der allgemeinen Beiträge jede der jeweils nach den Abs. 1 bis 5 in Frage kommenden Beitragsgrundlagen gesondert und bis zur Höchstbeitragsgrundlage zu berücksichtigen. Abweichend hievon ist die Mindestbeitragsgrundlage nur dann anzuwenden, wenn die Summe der Beitragsgrundlagen nach den Abs. 1 bis 5 die Mindestbeitragsgrundlage nicht übersteigt; in diesen Fällen ist die Mindestbeitragsgrundlage für die Summe der Beitragsgrundlagen nur einmal heranzuziehen; diese sind anteilsmäßig zu berücksichtigen.
 (8) Bei mehrfacher Krankenversicherung nach diesem Bundesgesetz und einem oder mehreren anderen Bundesgesetzen sind bei der Ermittlung der Beitragsgrundlage die Bestimmungen über die Mindestbeitragsgrundlage nicht anzuwenden.
-(______________________
+(________________________
 Anm. 1: Ab 1.1.1969 beträgt die monatliche Höchstbeitragsgrundlage 4.800 S und die monatliche Mindestbeitragsgrundlage 1.000 S (B-KUVG vom 31.5.1967, BGBl. Nr. 200/1967).
 Ab 1.3.1969 beträgt die monatliche Höchstbeitragsgrundlage 5.600 S und die monatliche Mindestbeitragsgrundlage 1.200 S (2. Novelle zum B-KUVG vom 11.12.1968, BGBl. Nr. 24/1969).
-Ab 1.1.1970 beträgt die monatliche Höchstbeitragsgrundlage 6.200 S und die monatliche Mindestbeitragsgrundlage 1.300 S (2. Novelle zum B-KUVG vom 11.12.1968, BGBl. Nr. 24/1969).
+Ab 1.1.Jänner 1970 beträgt die monatliche Höchstbeitragsgrundlage 6.200 S und die monatliche Mindestbeitragsgrundlage 1.300 S (2. Novelle zum B-KUVG vom 11.12.1968, BGBl. Nr. 24/1969).
 Ab 1.7.1973 beträgt die monatliche Höchstbeitragsgrundlage 7.400 S und die monatliche Mindestbeitragsgrundlage 1.480 S (Verordnung des Bundesministers für soziale Verwaltung vom 25.1.1973, BGBl. Nr. 72/1973).
 Ab 1.1.1974 beträgt die monatliche Höchstbeitragsgrundlage 7.400 S und die monatliche Mindestbeitragsgrundlage 1.480 S (Verordnung des Bundesministers für soziale Verwaltung vom 5.7.1973, BGBl. Nr. 349/1973).
 Ab 1.7.1974 beträgt die monatliche Höchstbeitragsgrundlage 8.600 S und die monatliche Mindestbeitragsgrundlage 1.720 S (Verordnung des Bundesministers für soziale Verwaltung vom 29.4.1974, BGBl. Nr. 259/1974).
@@ -488,9 +491,9 @@ Anm. 1: gemäß BGBl. II Nr. 408/2000 für 2001: 217 S)
 <!-- {"label":"§ 30a","id":"NOR40021446","since":"2001-10-01","amended_by":"BGBl. I Nr. 102/2001"} -->
 
 **Abschnitt VI**
-**Sonderbestimmungen über das Versicherungs-, Melde- und Beitragsrecht der Versicherten gemäß § 1 Abs. 1 Z 17 und 18**
+**Sonderbestimmungen über das Versicherungs-, Melde- und Beitragsrecht der Versicherten gemäß § 1 Abs. 1 Z 17 und 18 (Anm.: richtig: Z 17 bis 19)**
 **Anwendung von Bestimmungen der Abschnitte II, IV und V des Ersten Teiles des Allgemeinen Sozialversicherungsgesetzes**
-§ 30a. Unbeschadet der Geltung der Bestimmungen des Ersten Teiles für die gemäß § 1 Abs. 1 Z 17 und 18 Versicherten sind für diesen Personenkreis folgende Bestimmungen des Allgemeinen Sozialversicherungsgesetzes anzuwenden:
+§ 30a. Unbeschadet der Geltung der Bestimmungen des Ersten Teiles für die gemäß § 1 Abs. 1 Z 17 bis 19 Versicherten sind für diesen Personenkreis folgende Bestimmungen des Allgemeinen Sozialversicherungsgesetzes anzuwenden:
 Verlängerung bzw. Weiterbestand der Pflichtversicherung gemäß § 11 Abs. 2,
 Wirkung der An- und Abmeldung der Pflichtversicherten gemäß § 33 Abs. 1 zweiter Satz,
 Beitragspflicht während einer Arbeitsunfähigkeit gemäß § 57,
