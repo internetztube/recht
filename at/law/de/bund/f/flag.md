@@ -1003,6 +1003,11 @@ im Ausmaß von 125 v. H. der Beitragsgrundlage zu entrichten. Die Beitragsgrundl
 
 § 50t. § 39l in der Fassung des Bundesgesetzes BGBl. I Nr. 106/2002 tritt mit 1. Juli 2002 in Kraft.
 
+## § 50u
+<!-- {"label":"§ 50u","id":"NOR40036154","since":"2002-10-09","amended_by":"BGBl. I Nr. 158/2002"} -->
+
+§ 50u. Die §§ 30a Abs. 1 letzter Absatz, 30a Abs. 2 letzter Absatz, 30b Abs. 1, 30c Abs. 4, 30d Abs. 2 zweiter Satz, 30m Abs. 3, 30m Abs. 5, 30n Abs. 2, 30o Abs. 2 zweiter Satz, 30o Abs. 3, 39 Abs. 5 lit. f und 51 Abs. 2 Z 4 in der Fassung des Bundesgesetzes BGBl. I Nr. 158/2002 treten mit 1. September 2002 in Kraft.
+
 ## § 51
 <!-- {"label":"§ 51","id":"NOR40036155","since":"2002-09-01","amended_by":"BGBl. I Nr. 158/2002"} -->
 
