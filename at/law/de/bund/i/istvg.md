@@ -23,19 +23,18 @@ language_status: "official"
 (3) Die Umsatzsteuervergütung wird den Vergütungsberechtigten aller Staaten unter der Voraussetzung gewährt, dass österreichischen Vertretungsbehörden und ihren im diplomatischen oder berufskonsularischen Rang stehenden Mitgliedern in diesen Staaten eine mit dem Grundsatz der Gleichbehandlung vereinbare abgabenrechtliche Stellung zukommt. Liegt diese mit dem Grundsatz der Gleichbehandlung vereinbare abgabenrechtliche Stellung insgesamt nicht vor, so besteht kein Anspruch auf Umsatzsteuervergütung; eine reziprozitätsbedingt bloß eingeschränkte Umsatzsteuervergütung erfolgt nicht.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR40043736","since":"2003-08-21"} -->
+<!-- {"label":"§ 2","id":"NOR40062060","since":"2004-12-31","amended_by":"BGBl. I Nr. 180/2004"} -->
 
 § 2. (1) Vergütbar sind jene Umsatzsteuerbeträge, die in einer an den Vergütungsberechtigten ausgestellten Rechnung eines Unternehmers gesondert ausgewiesen sind und vom Vergütungsberechtigten getragen werden. Zu diesem Zweck sind die Vergütungsberechtigten berechtigt, vom leistenden Unternehmer die Ausstellung einer Rechnung mit gesondertem Steuerausweis zu verlangen. § 11 UStG 1994 gilt sinngemäß.
 (2) Ein Anspruch auf Umsatzsteuervergütung besteht nur hinsichtlich jener Lieferungen und sonstigen Leistungen, deren Entgelt zuzüglich der Umsatzsteuer mindestens 73 Euro beträgt. Werden von einem Unternehmer mehrere Leistungen gemeinsam erbracht und wird hierüber nach den üblichen Regeln des Geschäftsverkehrs eine einheitliche Rechnung im Sinne des § 11 UStG 1994 ausgestellt, so ist das Gesamtentgelt der Rechnung zuzüglich Umsatzsteuer maßgebend. In den Fällen des § 6 Abs. 1 Z 6 lit. d UStG 1994 besteht kein Anspruch auf Umsatzsteuervergütung.
 (3) Der Vergütungsberechtigte ist verpflichtet, jene Rechnungen, hinsichtlich derer er Umsatzsteuervergütung geltend macht, samt Zahlungsbeleg sieben Jahre ab dem Ablauf des Kalenderjahres, in dem die Umsatzsteuervergütung geltend gemacht wurde, aufzubewahren und der zuständigen Behörde über deren Ersuchen zur Einsichtnahme in geordneter Form vorzulegen.
+(4) Hinsichtlich der Vergütungsberechtigten im Sinne des § 1 Abs. 1 Z 2 gilt weiters, dass die Vergütung für den einzelnen Vergütungsberechtigten den Gesamtbetrag von 2 900 Euro pro Kalenderjahr nicht übersteigen darf.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR40043737","since":"2003-08-21"} -->
+<!-- {"label":"§ 3","id":"NOR40062061","since":"2004-12-31","amended_by":"BGBl. I Nr. 180/2004"} -->
 
-§ 3. Hinsichtlich der Vergütungsberechtigten im Sinn des § 1 Abs. 1 Z 2 gilt weiters:
-- 1. Die Vergütung darf für den einzelnen Vergütungsberechtigten den Gesamtbetrag von 2 900 Euro pro Kalenderjahr nicht übersteigen.
-- 2. Anstelle einer Vergütung für die Umsatzsteuer aus den einzelnen Lieferungen und sonstigen Leistungen können Vergütungsberechtigte eine pauschale Vergütung in Höhe von 100 Euro je angefangenem oder vollem Kalendermonat, in dem die Voraussetzungen für die Vergütung der Umsatzsteuer erfüllt sind, in Anspruch nehmen. Die Vergütungsberechtigten haben in diesem Fall die Inanspruchnahme der Pauschalvergütung jeweils in ihrem ersten für ein Kalenderjahr eingereichten Vergütungsantrag zu erklären und sind daran für dieses Kalenderjahr gebunden.
-- 3. Personen, die im Sinne des Artikels 38 des Wiener Übereinkommens über diplomatische Beziehungen, BGBl. Nr. 66/1966, Angehörige der Republik Österreich oder in ihr ständig ansässig sind, haben keinen Vergütungsanspruch.
+§ 3. (1) Anstelle einer Steuervergütung auf Basis der einzelnen Lieferungen und sonstigen Leistungen gemäß der §§ 2, 10 und 11 können Vergütungsberechtigte im Sinne des § 1 Abs. 1 Z 2 eine einheitliche pauschale Vergütung in Höhe von 110 Euro je angefangenem oder vollem Kalendermonat, in dem die Voraussetzungen für die Vergütung der Umsatzsteuer erfüllt sind, in Anspruch nehmen. Die Vergütungsberechtigten haben in diesem Fall die Inanspruchnahme der Pauschalvergütung jeweils in ihrem ersten für ein Kalenderjahr eingereichten Vergütungsantrag zu erklären und sind daran für dieses Kalenderjahr gebunden. Eine gesonderte Inanspruchnahme der pauschalen Vergütung für Umsatzsteuer, Elektrizitätsabgabe oder Erdgasabgabe ist nicht zulässig.
+(2) Personen, die im Sinn des Artikels 38 des Wiener Übereinkommens über diplomatische Beziehungen, BGBl. Nr. 66/1966, Angehörige der Republik Österreich oder in ihr ständig ansässig sind, haben keinen Vergütungsanspruch.
 
 ## § 4
 <!-- {"label":"§ 4","id":"NOR40043738","since":"2003-08-21"} -->
@@ -78,28 +77,24 @@ language_status: "official"
 (2) Soweit in diesem Bundesgesetz auf Bestimmungen anderer Bundesgesetze verwiesen wird, sind diese Bestimmungen in ihrer jeweils geltenden Fassung anzuwenden.
 
 ## § 10
-<!-- {"label":"§ 10","id":"NOR40043744","since":"2003-08-21"} -->
+<!-- {"label":"§ 10","id":"NOR40062062","since":"2004-12-31","amended_by":"BGBl. I Nr. 180/2004"} -->
 
 **Elektrizitätsabgabe**
 § 10. (1) Vergütungsberechtigte im Sinne des § 1 Abs. 1 Z 1 haben in sinngemäßer Anwendung der für die Vergütung der Umsatzsteuer nach diesem Bundesgesetz maßgebenden Bestimmungen Anspruch auf Vergütung der Elektrizitätsabgabe.
 (2) Vergütungsberechtigte im Sinne des § 1 Abs. 1 Z 2 haben in sinngemäßer Anwendung der für die Vergütung der Umsatzsteuer nach diesem Bundesgesetz maßgebenden Bestimmungen und nach Maßgabe der folgenden Bestimmungen Anspruch auf Vergütung der Elektrizitätsabgabe:
 - 1. Die Vergütung darf für den einzelnen Vergütungsberechtigten den Gesamtbetrag von 180 Euro pro Kalenderjahr nicht übersteigen.
-- 2. Anstelle einer Vergütung gemäß Z 1 können Vergütungsberechtigte eine pauschale Vergütung in Höhe von 5 Euro je angefangenem oder vollem Kalendermonat, in dem die Voraussetzungen für die Vergütung der Elektrizitätsabgabe erfüllt sind, in Anspruch nehmen. Die pauschale Vergütung ist überdies nur zulässig, wenn
-  - - die ausländische Vertretungsbehörde (die internationale Organisation), durch welche gemäß § 4 Abs. 2 die Einreichung des Vergütungsantrages zu erfolgen hat, auf dem Vergütungsantrag bestätigt, dass sie selbst für das betreffende Kalenderjahr keine Vergütung der solcherart pauschal vergüteten Elektrizitätsabgabe beantragt, und
-  - - der Vergütungsberechtigte für das betreffende Kalenderjahr keine Vergütung der Umsatzsteuer oder bloß eine pauschale Vergütung der Umsatzsteuer nach § 3 Z 2 in Anspruch nimmt.
-- 3. Die in Z 1 und 2 genannten Beträge verdoppeln sich bei Vergütungsberechtigten, die für das betreffende Kalenderjahr keine Vergütung von Erdgasabgabe in Anspruch nehmen. Voraussetzung ist weiters, dass die ausländische Vertretungsbehörde (die internationale Organisation), durch welche gemäß § 4 Abs. 2 die Einreichung des Vergütungsantrages zu erfolgen hat, auf dem Vergütungsantrag bestätigt, dass sie selbst für das betreffende Kalenderjahr keine Vergütung der diesbezüglichen Erdgasabgabe beantragt.
+- 2. Voraussetzung ist weiters, dass die ausländische Vertretungsbehörde (die internationale Organisation), durch welche gemäß § 4 Abs. 2 die Einreichung des Vergütungsantrages zu erfolgen hat, auf dem Vergütungsantrag bestätigt, dass sie selbst für das betreffende Kalenderjahr keine Vergütung der diesbezüglichen Elektrizitätsabgabe beantragt.
+- 3. Der in Z 1 genannte Betrag verdoppelt sich bei Vergütungsberechtigten, die für das betreffende Kalenderjahr keine Vergütung von Erdgasabgabe in Anspruch nehmen.
 
 ## § 11
-<!-- {"label":"§ 11","id":"NOR40043745","since":"2003-08-21"} -->
+<!-- {"label":"§ 11","id":"NOR40062063","since":"2004-12-31","amended_by":"BGBl. I Nr. 180/2004"} -->
 
 **Erdgasabgabe**
 § 11. (1) Vergütungsberechtigte im Sinne des § 1 Abs. 1 Z 1 haben in sinngemäßer Anwendung der für die Vergütung der Umsatzsteuer nach diesem Bundesgesetz maßgebenden Bestimmungen Anspruch auf Vergütung der Erdgasabgabe.
 (2) Vergütungsberechtigte im Sinne des § 1 Abs. 1 Z 2 haben in sinngemäßer Anwendung der für die Vergütung der Umsatzsteuer nach diesem Bundesgesetz maßgebenden Bestimmungen und nach Maßgabe der folgenden Bestimmungen Anspruch auf Vergütung der Erdgasabgabe:
 - 1. Die Vergütung darf für den einzelnen Vergütungsberechtigten den Gesamtbetrag von 180 Euro pro Kalenderjahr nicht übersteigen.
-- 2. Anstelle einer Vergütung gemäß Z 1 können Vergütungsberechtigte eine pauschale Vergütung in Höhe von 5 Euro je angefangenem oder vollem Kalendermonat, in dem die Voraussetzungen für die Vergütung der Elektrizitätsabgabe erfüllt sind, in Anspruch nehmen. Die pauschale Vergütung ist überdies nur zulässig, wenn
-  - - die ausländische Vertretungsbehörde (die internationale Organisation), durch welche gemäß § 4 Abs. 2 die Einreichung des Vergütungsantrages zu erfolgen hat, auf dem Vergütungsantrag bestätigt, dass sie selbst für das betreffende Kalenderjahr keine Vergütung der solcherart pauschal vergüteten Elektrizitätsabgabe beantragt, und
-  - - der Vergütungsberechtigte für das betreffende Kalenderjahr keine Vergütung der Umsatzsteuer oder bloß eine pauschale Vergütung der Umsatzsteuer nach § 3 Z 2 in Anspruch nimmt.
-- 3. Die in Z 1 und 2 genannten Beträge verdoppeln sich bei Vergütungsberechtigten, die für das betreffende Kalenderjahr keine Vergütung von Elektrizitätsabgabe in Anspruch nehmen. Voraussetzung ist weiters, dass die ausländische Vertretungsbehörde (die internationale Organisation), durch welche gemäß § 4 Abs. 2 die Einreichung des Vergütungsantrages zu erfolgen hat, auf dem Vergütungsantrag bestätigt, dass sie selbst für das betreffende Kalenderjahr keine Vergütung der diesbezüglichen Elektrizitätsabgabe beantragt.
+- 2. Voraussetzung ist weiters, dass die ausländische Vertretungsbehörde (die internationale Organisation), durch welche gemäß § 4 Abs. 2 die Einreichung des Vergütungsantrages zu erfolgen hat, auf dem Vergütungsantrag bestätigt, dass sie selbst für das betreffende Kalenderjahr keine Vergütung der diesbezüglichen Erdgasabgabe beantragt.
+- 3. Der in Z 1 genannte Betrag verdoppelt sich bei Vergütungsberechtigten, die für das betreffende Kalenderjahr keine Vergütung von Elektrizitätsabgabe in Anspruch nehmen.
 
 ## § 12
 <!-- {"label":"§ 12","id":"NOR40043746","since":"2003-08-21"} -->
@@ -107,11 +102,12 @@ language_status: "official"
 § 12. Die verwendeten personenbezogenen Bezeichnungen gelten für Frauen und Männer in gleicher Weise. Bei der Anwendung auf bestimmte Personen ist die jeweils geschlechtsspezifische Form zu verwenden.
 
 ## § 13
-<!-- {"label":"§ 13","id":"NOR40043747","since":"2003-08-21"} -->
+<!-- {"label":"§ 13","id":"NOR40062064","since":"2004-12-31","amended_by":"BGBl. I Nr. 180/2004"} -->
 
 § 13. (1) Dieses Bundesgesetz ist auf Vergütungszeiträume ab dem 1. Jänner 2004 anzuwenden.
 (2) Umsatzsteuervergütungen nach dem Bundesgesetz vom 19. Mai 1976 über die Umsatzsteuervergütung an ausländische Vertretungsbehörden und ihre im diplomatischen und berufskonsularischen Rang stehenden Mitglieder (BGBl. Nr. 257/1976, zuletzt geändert durch BGBl. I Nr. 59/2001), Vergütungen von Elektrizitätsabgabe nach § 6 Abs. 4 Elektrizitätsabgabegesetz und Vergütungen von Erdgasabgabe nach § 7 Abs. 4 Erdgasabgabegesetz haben letztmalig für den Abrechnungszeitraum zweites Halbjahr 2003 zu erfolgen. Käme es auf Grund des Übergangs von der Anwendung der genannten Gesetze zu diesem Bundesgesetz zu einer doppelten Vergütung oder zu keiner Vergütung, so steht der Anspruch auf Vergütung insgesamt einmal zu.
 (3) § 7 tritt mit 1. Juli 2002 in Kraft. Mit diesem Tag kann auch die Verordnung des Bundesministers für Finanzen im Einvernehmen mit dem Bundesminister für auswärtige Angelegenheiten zur näheren Regelung der Übermittlung der Daten in Kraft gesetzt werden.
+(4) § 2 Abs. 4, § 3, § 10 Abs. 2 und § 11 Abs. 2, jeweils in der Fassung des Bundesgesetzes BGBl. I Nr. 180/2004, sind erstmalig auf Vergütungszeiträume ab dem 1. Jänner 2005 anzuwenden.
 
 ## § 14
 <!-- {"label":"§ 14","id":"NOR40043748","since":"2003-08-21"} -->
