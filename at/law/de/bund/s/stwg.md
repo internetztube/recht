@@ -215,16 +215,16 @@ Der zur Vornahme von Vorarbeiten Berechtigte (§ 5) sowie der zum Bau und zum Be
 (2) Die auf Grund dieses Bundesgesetzes vorgenommenen Beurkundungen (Abs. 1) und erlassenen Bescheide sind Urkunden im Sinne des § 33 Abs. 1 lit. d des Allgemeinen Grundbuchgesetzes 1955, BGBl. Nr. 39. Hängt nach einem solchen Bescheid die Erwerbung oder die Belastung, Beschränkung oder Aufhebung eines bücherlichen Rechtes von dem Eintritt bestimmter Voraussetzungen ab, so hat die Behörde auf Antrag auszusprechen, ob diese Voraussetzungen gegeben sind. Der Ausspruch ist für das Gericht bindend.
 
 ## § 24
-<!-- {"label":"§ 24","id":"NOR12069375","since":"1968-03-01"} -->
+<!-- {"label":"§ 24","id":"NOR12090720","since":"1998-08-19","amended_by":"BGBl. I Nr. 144/1998"} -->
 
-§ 24. Behörde
-Behörde im Sinne dieses Bundesgesetzes ist – soweit § 25 nichts anderes bestimmt – das Bundesministerium für Bauten und Technik.
+**§ 24. Behörde**
+Behörde im Sinne dieses Bundesgesetzes ist soweit § 25 nichts anderes bestimmt der Bundesminister für wirtschaftliche Angelegenheiten.
 
 ## § 25
-<!-- {"label":"§ 25","id":"NOR12069376","since":"1968-03-01"} -->
+<!-- {"label":"§ 25","id":"NOR12090721","since":"1998-08-19","amended_by":"BGBl. I Nr. 144/1998"} -->
 
-§ 25. Delegierung
-Das Bundesministerium für Bauten und Technik kann im Einzelfall die örtlich zuständigen Landeshauptmänner zur Vornahme von Amtshandlungen, insbesondere auch zur Erlassung von Bescheiden, ganz oder zum Teil ermächtigen, sofern dies im Interesse der Zweckmäßigkeit, Raschheit, Einfachheit und Kostenersparnis gelegen ist. Die Landeshauptmänner treten für den betreffenden Fall vollständig an die Stelle des Bundesministeriums für Bauten und Technik.
+**§ 25. Delegierung**
+Der Bundesminister für wirtschaftliche Angelegenheiten kann im Einzelfall die örtlich zuständigen Landeshauptmänner zur Vornahme von Amtshandlungen, insbesondere auch zur Erlassung von Bescheiden, ganz oder zum Teil ermächtigen, sofern dies im Interesse der Zweckmäßigkeit, Raschheit, Einfachheit und Kostenersparnis gelegen ist. Die Landeshauptmänner treten für den betreffenden Fall vollständig an die Stelle des Bundesministers für wirtschaftliche Angelegenheiten.
 
 ## § 26
 <!-- {"label":"§ 26","id":"NOR12069377","since":"1968-03-01"} -->
@@ -250,7 +250,7 @@ Unabhängig von Bestrafung und Schadenersatzpflicht ist derjenige, der die Besti
 (4) § 22 gilt auch für bei Inkrafttreten dieses Bundesgesetzes bereits bestehende elektrische Leitungsanlagen und bereits eingeräumte Leitungsrechte und verbücherte Dienstbarkeiten.
 
 ## § 29
-<!-- {"label":"§ 29","id":"NOR12069380","since":"1968-03-01"} -->
+<!-- {"label":"§ 29","id":"NOR12090722","since":"1998-08-19","amended_by":"BGBl. I Nr. 144/1998"} -->
 
 § 29. Schlußbestimmungen
 (1) Die Bestimmungen dieses Bundesgesetzes treten am 1. März 1968 in Kraft. Gleichzeitig damit treten unbeschadet des § 28 alle bisherigen Bestimmungen, welche in diesem Bundesgesetz behandelte Angelegenheiten des Starkstromwegerechtes regeln, außer Kraft, und zwar insbesondere
@@ -263,6 +263,7 @@ Unabhängig von Bestrafung und Schadenersatzpflicht ist derjenige, der die Besti
 - g) die Anordnung des Reichswirtschaftsministers betreffend die Mitteilungspflicht der Energieversorgungsunternehmen in den Reichsgauen der Ostmark vom 17. Juni 1940, Reichsanzeiger Nr. 143,
 soweit sie elektrische Leitungsanlagen für Starkstrom betreffen.
 (2) Soweit § 1a des Reichshaftpflichtgesetzes vom 7. Juni 1871, (deutsches) RGBl. S. 207, in der Fassung des Eisenbahn- und Kraftfahrzeughaftpflichtgesetzes, BGBl. Nr. 48/1959, die Haftung anders als § 21 regelt, gelten die Bestimmungen des Reichshaftpflichtgesetzes.
+(3) § 3 Abs. 2 und § 30 in der Fassung des Bundesgesetzes BGBl. I Nr. 144/1998 tritt mit 19. Februar 1999 in Kraft.
 
 ## § 30
 <!-- {"label":"§ 30","id":"NOR12069381","since":"1968-03-01"} -->

@@ -29,11 +29,13 @@ language_status: "official"
 (2) Starkstrom im Sinne dieses Bundesgesetzes ist elektrischer Strom mit einer Spannung über 42 Volt oder einer Leistung von mehr als 100 Watt.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR12069170","since":"1968-03-01"} -->
+<!-- {"label":"§ 3","id":"NOR12090724","since":"1998-08-19","amended_by":"BGBl. I Nr. 144/1998"} -->
 
-§ 3. Bewilligung elektrischer Leitungsanlagen
+**§ 3. Bewilligung elektrischer Leitungsanlagen**
 (1) Die Errichtung und Inbetriebnahme von elektrischen Leitungsanlagen bedarf der Bewilligung durch die Behörde. Das gleiche gilt für Änderungen und Erweiterungen, soweit diese über den Rahmen der hiefür erteilten Bewilligung hinausgehen.
-(2) Ausgenommen von dieser Bewilligungspflicht sind elektrische Leitungsanlagen bis 1000 Volt und unabhängig von der Betriebsspannung zu Eigenkraftanlagen gehörige Leitungsanlagen, sofern hiefür kein Zwangsrecht im Sinne der §§ 9 und 10 in Anspruch genommen wird.
+(2) Ausgenommen von der Bewilligungspflicht sind elektrische Leitungsanlagen bis 1 000 V und, unabhängig von der Betriebsspannung,
+- 1. zu Eigenkraftanlagen gehörige elektrische Leitungsanlagen, sofern hiefür keine Zwangsrechte gemäß §§ 9 oder 10 in Anspruch genommen werden;
+- 2. Leitungsanlagen, die ausschließlich zur Ableitung der gemäß § 31 Abs. 3 Elektrizitätswirtschafts- und organisationsgesetz, BGBl. I Nr. 143/1998, erzeugten Elektrizität dienen.
 
 ## § 4
 <!-- {"label":"§ 4","id":"NOR12069171","since":"1968-03-01"} -->
@@ -163,18 +165,19 @@ Die Verjährung und Ersitzung von Leitungsrechten ist ausgeschlossen.
 (3) Leitungsrechte und verbücherte Dienstbarkeiten sind im Falle einer Zwangsversteigerung des belasteten Gutes vom Ersteher ohne Anrechnung auf das Meistbot zu übernehmen.
 
 ## § 21
-<!-- {"label":"§ 21","id":"NOR12069188","since":"1968-03-01"} -->
+<!-- {"label":"§ 21","id":"NOR12090725","since":"1998-08-19","amended_by":"BGBl. I Nr. 144/1998"} -->
 
 **TEIL III**
 **Schlußbestimmungen**
-§ 21. Erlassung der Ausführungsgesetze
-Die Ausführungsgesetze der Bundesländer sind innerhalb eines Jahres ab Inkrafttreten dieses Bundesgesetzes zu erlassen (Art. 15 Abs. 6 des Bundes-Verfassungsgesetzes in der Fassung von 1929).
+**§ 21. Erlassung der Ausführungsgesetze**
+(1) Die Ausführungsgesetze der Bundesländer sind innerhalb eines Jahres ab Inkrafttreten dieses Bundesgesetzes zu erlassen (Art. 15 Abs. 6 des Bundes-Verfassungsgesetzes in der Fassung von 1929).
+(2) Die Länder haben die Ausführungsgesetze zu § 3 Abs. 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 144/1998 innerhalb von sechs Monaten vom Tag der Kundmachung dieses Bundesgesetzes an zu erlassen und spätestens mit 19. Februar 1999 in Kraft zu setzen. Diese Ausführungsgesetze finden auf Anlagen, die vor Inkrafttreten der jeweiligen Ausführungsgesetze der Länder bereits bestanden haben, keine Anwendung.
 
 ## § 22
-<!-- {"label":"§ 22","id":"NOR12069189","since":"1968-03-01"} -->
+<!-- {"label":"§ 22","id":"NOR12090726","since":"1998-08-19","amended_by":"BGBl. I Nr. 144/1998"} -->
 
-§ 22. Wahrnehmung der Rechte des Bundes
-Mit der Wahrnehmung der Rechte des Bundes gemäß Art. 15 Abs. 8 des Bundes-Verfassungsgesetzes in der Fassung von 1929 hinsichtlich der im Teil I dieses Bundesgesetzes enthaltenen Angelegenheiten ist das Bundesministerium für Bauten und Technik betraut.
+**§ 22. Wahrnehmung der Rechte des Bundes**
+§ 22. Mit der Wahrnehmung der Rechte des Bundes gemäß Art. 15 Abs. 8 B-VG ist hinsichtlich der im Teil I dieses Bundesgesetzes enthaltenen Grundsatzbestimmungen der Bundesminister für wirtschaftliche Angelegenheiten betraut.
 
 ## § 23
 <!-- {"label":"§ 23","id":"NOR12069190","since":"1968-03-01"} -->
@@ -183,10 +186,9 @@ Mit der Wahrnehmung der Rechte des Bundes gemäß Art. 15 Abs. 8 des Bundes-Verf
 Soweit § 1a des Reichshaftpflichtgesetzes vom 7. Juli 1871 (deutsches) RGBl. S. 207, in der Fassung des Eisenbahn- und Kraftfahrzeughaftpflichtgesetzes, BGBl. Nr. 48/1959, die Haftung anders als § 17 regelt, gelten die Bestimmungen des Reichshaftpflichtgesetzes.
 
 ## § 24
-<!-- {"label":"§ 24","id":"NOR12069191","since":"1968-03-01"} -->
+<!-- {"label":"§ 24","id":"NOR12090727","since":"1998-08-19","amended_by":"BGBl. I Nr. 144/1998"} -->
 
-§ 24. Vollzugsklausel.
-Es sind betraut:
-- a) mit der Vollziehung der Bestimmungen der §§ 17, 18, 19, 20 und 23 das Bundesministerium für Justiz,
-- b) mit der Vollziehung des § 22 das Bundesministerium für Bauten und Technik und
-- c) mit der Vollziehung der Angelegenheiten, die gemäß Art. 12 Abs. 1 Z 7 des Bundes-Verfassungsgesetzes in der Fassung von 1929 in die Kompetenz der Länder fallen, die Landesregierungen.
+**§ 24. Vollzugsklausel.**
+§ 24. Mit der Vollziehung sind betraut:
+- 1. hinsichtlich der §§ 17, 18, 19, 20 und 23 der Bundesminister für Justiz;
+- 2. hinsichtlich des § 22 der Bundesminister für wirtschaftliche Angelegenheiten.
