@@ -686,32 +686,32 @@ ABSCHNITT II
 ALLGEMEINER VERWALTUNGSDIENST
 Gehalt
 § 28. (1) Das Gehalt des Beamten des Allgemeinen Verwaltungsdienstes wird durch die Verwendungsgruppe und in ihr durch die Gehaltsstufe bestimmt und beträgt
----------------------------------------------------------------------
-in der Verwendungsgruppe
-in der ------------------------------------------------------------
-Gehalts- A 1 A 2 A 3 A 4 A 5 A 6 A 7
-stufe ------------------------------------------------------------
-Schilling
----------------------------------------------------------------------
-1 21 549 16 644 14 820 14 517 14 213 13 912 13 606
-2 21 549 17 137 15 226 14 824 14 486 14 132 13 773
-3 21 549 17 631 15 632 15 131 14 761 14 351 13 941
-4 22 332 18 125 16 038 15 438 15 034 14 571 14 109
-5 23 111 18 618 16 443 15 745 15 308 14 791 14 276
-6 24 239 19 111 16 849 16 052 15 583 15 010 14 444
-7 26 137 19 605 17 255 16 358 15 879 15 229 14 612
-8 28 040 21 053 17 781 16 666 16 175 15 447 14 779
-9 29 942 22 503 18 308 16 973 16 471 15 667 14 947
-10 31 839 23 951 18 833 17 300 16 767 15 898 15 115
-11 33 738 25 400 19 360 17 627 17 063 16 128 15 283
-12 35 639 26 848 19 887 17 954 17 359 16 357 15 463
-13 37 540 28 457 20 507 18 280 17 656 16 589 15 642
-14 39 440 30 066 21 126 18 607 18 006 16 819 15 822
-15 41 340 31 072 21 893 18 934 18 357 17 049 16 002
-16 43 242 32 078 22 659 19 654 19 137 17 290 16 182
-17 45 140 33 086 23 462 20 375 19 916 17 531 16 363
-18 47 050 34 092 24 265 21 096 20 695 17 773 16 543
-19 49 687 36 297 25 067 21 383 20 985 18 014 16 722
+--------------------------------------------------------------------
+in in der Verwendungsgruppe
+der ----------------------------------------------------------
+Ge- A 1 A 2 A 3 A 4 A 5 A 6 A 7
+halts- ----------------------------------------------------------
+stufe Schilling
+--------------------------------------------------------------------
+1 22 015 17 110 15 286 14 983 14 679 14 378 14 072
+2 22 015 17 603 15 692 15 290 14 952 14 598 14 239
+3 22 015 18 097 16 098 15 597 15 227 14 817 14 407
+4 22 798 18 591 16 504 15 904 15 500 15 037 14 575
+5 23 577 19 084 16 909 16 211 15 774 15 257 14 742
+6 24 705 19 577 17 315 16 518 16 049 15 476 14 910
+7 26 603 20 071 17 721 16 824 16 345 15 695 15 078
+8 28 506 21 519 18 247 17 132 16 641 15 913 15 245
+9 30 408 22 969 18 774 17 439 16 937 16 133 15 413
+10 32 305 24 417 19 299 17 766 17 233 16 364 15 581
+11 34 204 25 866 19 826 18 093 17 529 16 594 15 749
+12 36 105 27 314 20 353 18 420 17 825 16 823 15 929
+13 38 006 28 923 20 973 18 746 18 122 17 055 16 108
+14 39 906 30 532 21 592 19 073 18 472 17 285 16 288
+15 41 806 31 538 22 359 19 400 18 823 17 515 16 468
+16 43 708 32 544 23 125 20 120 19 603 17 756 16 648
+17 45 606 33 552 23 928 20 841 20 382 17 997 16 829
+18 47 516 34 558 24 731 21 562 21 161 18 239 17 009
+19 50 153 36 763 25 533 21 849 21 451 18 480 17 188
 (2) Das Gehalt beginnt mit der Gehaltsstufe 1.
 
 ## § 29
@@ -1089,31 +1089,32 @@ UNTERABSCHNITT B
 Staatsanwälte
 -------------
 Gehalt
-§ 42. (1) Das Gehalt des Staatsanwaltes wird durch die Gehaltsgruppe und in ihr durch die Gehaltsstufe bestimmt und beträgt
----------------------------------------------------------------------
-in der Gehaltsgruppe
-in der -------------------------------------------------------
-Gehaltsstufe I II III
--------------------------------------------------------
-Schilling
----------------------------------------------------------------------
-1 24 398 - -
-2 27 079 - -
-3 29 764 - -
-4 32 449 - -
-5 35 133 - -
-6 37 817 - -
-7 40 505 - -
-8 42 265 44 515 -
-9 44 816 47 198 47 827
-10 47 369 49 884 50 511
-11 49 924 52 570 55 882
-12 52 475 55 254 63 936
-13 55 026 57 935 66 620
-14 57 712 63 304 69 305
-15 60 394 68 672 71 987
-16 63 081 71 358 74 673
-Das Gehalt des Leiters der Generalprokuratur beträgt 81 761 S.
+§ 42. (1) Das Gehalt des Staatsanwaltes wird durch die
+Gehaltsgruppe und in ihr durch die Gehaltsstufe bestimmt und beträgt
+--------------------------------------------------------------------
+in in der Gehaltsgruppe
+der -----------------------------------------------------------
+Ge- I II III
+halts- -----------------------------------------------------------
+stufe Schilling
+--------------------------------------------------------------------
+1 24 864 - -
+2 27 545 - -
+3 30 230 - -
+4 32 915 - -
+5 35 599 - -
+6 38 283 - -
+7 40 971 - -
+8 42 731 44 981 -
+9 45 282 47 664 48 293
+10 47 835 50 350 50 977
+11 50 390 53 036 56 348
+12 52 941 55 720 64 402
+13 55 492 58 401 67 086
+14 58 178 63 770 69 771
+15 60 860 69 138 72 453
+16 63 547 71 824 75 139
+Das Gehalt des Leiters der Generalprokuratur beträgt 82 227 S.
 (2) Es haben Anspruch auf ein Gehalt der
 - 1. Gehaltsgruppe 1: Staatsanwälte für den Sprengel der Oberstaatsanwaltschaft (Sprengelstaatsanwälte), Staatsanwälte, Erste Stellvertreter des Leiters einer Staatsanwaltschaft, Leiter einer Staatsanwaltschaft;
 - 2. Gehaltsgruppe II: Stellvertreter des Leiters einer Oberstaatsanwaltschaft, Erste Stellvertreter des Leiters einer Oberstaatsanwaltschaft, Leiter einer Oberstaatsanwaltschaft;
@@ -1190,69 +1191,73 @@ Hundertsatz
 ## § 48
 <!-- {"label":"§ 48","id":"NOR12112942","since":"1998-01-01","amended_by":"BGBl. I Nr. 138/1997"} -->
 
-ABSCHNITT IV
+Abschnitt IV
 Hochschullehrer
----------------
-Gehalt
-§ 48. (1) Auf den Gehalt des Universitäts(Hochschul)assistenten sind die Bestimmungen über den Gehalt der Lehrer der Verwendungsgruppe L 1 anzuwenden.
-(2) Dem Universitäts(Hochschul)assistenten, der eine tatsächliche Verwendungsdauer von mehr als sechs Jahren als Universitäts(Hochschul)assistent aufweist, gebührt eine ruhegenußfähige Dienstzulage im Ausmaß eines Vorrückungsbetrages. Diese Dienstzulage erhöht sich auf zweieinhalb Vorrückungsbeträge ab dem der Erlangung der Lehrbefugnis als Universitäts(Hochschul)dozent (an künstlerischen Hochschulen und in jenen Fächern, in denen eine Habilitation nicht möglich ist, ab der Erlangung einer gleichzuwertenden Befähigung) folgenden Monatsersten.
-(3) Der Gehalt der Universitäts(Hochschul)professoren beträgt:
----------------------------------------------------------------------
-für
-----------------------------------------------------
-in der Außerordentliche Ordentliche
-Gehaltsstufe Universitätsprofessoren Universitäts(Hoch-
-schul)professoren
-----------------------------------------------------
+Gehalt der Universitäts(Hochschul)professoren
+§ 48. (1) Das Gehalt der Universitäts(Hochschul)professoren (§ 154 Z 1 lit. a und Z 2 lit. a BDG 1979) beträgt:
+--------------------------------------------------------------------
+in für
+der -----------------------------------------------------------
+Ge- Universitäts- Außerordentliche Ordentliche
+halts- professoren Universitäts- Universitäts-
+stufe (§ 21 UOG 1993) professoren (Hochschul)-
+professoren
+-----------------------------------------------------------
 Schilling
----------------------------------------------------------------------
-1 32 087 42 276
-2 33 128 44 365
-3 34 166 46 453
-4 35 207 48 540
-5 36 250 51 317
-6 38 104 54 119
-7 40 187 57 756
-8 42 276 61 402
-9 44 365 65 043
-10 46 453 68 688
-11 48 540 -
-12 51 317 -
-13 54 119 -
-14 57 756 -
-15 61 402 -
-(4) Der Gehalt des Universitäts(Hochschul)professors beginnt, soweit im folgenden nichts anderes bestimmt wird, mit der Gehaltsstufe 1.
-(5) Wird ein Universitätsassistent zum außerordentlichen Universitätsprofessor ernannt, so gebühren ihm die Gehaltsstufe und der Vorrückungstermin, die sich ergeben würden, wenn er die Zeit, die für das Erreichen seiner bisherigen Gehaltsstufe notwendig war, in dem vier Jahre übersteigenden Ausmaß als außerordentlicher Universitätsprofessor zurückgelegt hätte.
-(6) Bei einer Ernennung zum außerordentlichen Universitätsprofessor gebührt dem Beamten, der vorher nicht Universitätsassistent war, die Gehaltsstufe und der Vorrückungstermin, die sich ergeben würden, wenn er zum Universitätsassistenten ernannt und zum außerordentlichen Universitätsprofessor überstellt worden wäre.
-(7) Wird ein außerordentlicher Universitätsprofessor zum ordentlichen Universitäts(Hochschul)professor ernannt, so gebühren ihm die Gehaltsstufe und der Vorrückungstermin, die sich ergeben würden, wenn er die Zeit, die für das Erreichen seiner bisherigen Gehaltsstufe notwendig war, in dem 12 Jahre übersteigenden Ausmaß als ordentlicher Universitäts(Hochschul)professor zurückgelegt hätte. Die in der höchsten Gehaltsstufe der außerordentlichen Universitätsprofessoren verbrachte Zeit ist bis zum Ausmaß von vier Jahren anzurechnen. Die §§ 8 und 10 sind sinngemäß anzuwenden.
-(8) § 12 ist auf Ordentliche Universitäts(Hochschul)professoren nicht anzuwenden; diese Bestimmungen sind jedoch bei Ordentlichen Universitäts(Hochschul)professoren, die aus einem anderen Dienstverhältnis als Bundesbeamter zum Ordentlichen Universitäts(Hochschul)professor überstellt wurden, hinsichtlich der Festsetzung der besoldungsrechtlichen Stellung im früheren Dienstverhältnis anzuwenden.
+--------------------------------------------------------------------
+1 36 716 32 553 42 742
+2 38 570 33 594 44 831
+3 40 653 34 632 46 919
+4 42 742 35 673 49 006
+5 44 831 36 716 51 783
+--------------------
+6 46 919 38 570 54 585
+7 49 006 40 653 58 222
+8 51 783 42 742 61 868
+9 54 585 44 831 65 509
+10 58 222 46 919 69 154
+11 61 868 49 006 -
+12 65 509 51 783 -
+13 69 154 54 585 -
+14 - 58 222 -
+15 - 61 868 -
+(2) Das Gehalt des Universitäts(Hochschul)professors beginnt, soweit im folgenden nicht anderes bestimmt wird, mit der Gehaltsstufe 1.
+(3) Soweit es zur Gewinnung eines Wissenschafters oder Künstlers aus dem In- oder Ausland notwendig ist, kann der Bundespräsident bei der Ernennung zum Universitätsprofessor (§ 21 des Bundesgesetzes über die Organisation der Universitäten, BGBl. Nr. 805/1993 - UOG 1993) oder zum Ordentlichen Universitäts(Hochschul)professor ein höheres als das nach § 48 Abs. 2 gebührende Gehalt gewähren.
+(4) In der Verwendungsgruppe der Universitätsprofessoren (§ 21 UOG 1993) ist Abs. 3 bezüglich der zweiten besoldungsrechtlichen Kategorie (§ 21 Abs. 4 und § 22 Abs. 1 Z 3 UOG 1993) mit der Maßgabe anzuwenden, daß anläßlich der Ernennung eine Einstufung nur in die Gehaltsstufen 1 bis 5 zulässig ist.
+(5) Die Begünstigungen nach Abs. 3 kann der Bundespräsident auch gewähren, um die Berufung eines Universitätsprofessors (§ 21 UOG 1993) oder eines Ordentlichen Universitäts(Hochschul)professors in das Ausland oder die Annahme einer Stellung außerhalb des Hochschulwesens im In- oder Ausland abzuwehren. Abs. 4 ist sinngemäß anzuwenden.
+(6) Die Begünstigung nach Abs. 3 und 5 darf nur gewährt werden, wenn der Wissenschafter oder Künstler sich vor seiner Ernennung oder vor einer Maßnahme nach Abs. 5 schriftlich verpflichtet, innerhalb von drei Jahren nach seinem Dienstantritt oder einer Maßnahme nach Abs. 5 seinen Arbeitsplatz nicht aufzugeben.
+(7) § 12 ist auf Universitätsprofessoren (§ 21 UOG 1993) und auf Ordentliche Universitäts(Hochschul)professoren nicht anzuwenden.
+(8) Wird ein Universitätsassistent zum Außerordentlichen Universitätsprofessor ernannt, so gebühren ihm die Gehaltsstufe und der Vorrückungstermin, die sich ergeben würden, wenn er die Zeit, die für das Erreichen seiner bisherigen Gehaltsstufe notwendig war, in dem vier Jahre übersteigenden Ausmaß als Außerordentlicher Universitätsprofessor zurückgelegt hätte.
+(9) Bei einer Ernennung zum Außerordentlichen Universitätsprofessor gebühren dem Beamten, der vorher nicht Universitätsassistent war, die Gehaltsstufe und der Vorrückungstermin, die sich ergeben würden, wenn er zum Universitätsassistenten ernannt und zum Außerordentlichen Universitätsprofessor überstellt worden wäre.
+(10) Wird ein Außerordentlicher Universitätsprofessor zum Ordentlichen Universitäts(Hochschul)professor ernannt, so gebühren ihm die Gehaltsstufe und der Vorrückungstermin, die sich ergeben würden, wenn er die Zeit, die für das Erreichen seiner bisherigen Gehaltsstufe notwendig war, in dem zwölf Jahre übersteigenden Ausmaß als Ordentlicher Universitäts(Hochschul)professor zurückgelegt hätte. Die in der höchsten Gehaltsstufe der Außerordentlichen Universitätsprofessoren verbrachte Zeit ist bis zum Ausmaß von vier Jahren anzurechnen. Die §§ 8 und 10 sind auf diese Zeiten anzuwenden.
+(11) Auf den Ordentlichen und Außerordentlichen Universitätsprofessor ist mit dem Zeitpunkt des vollständigen Wirksamwerdens der Bestimmungen des UOG 1993 an der betreffenden Universität, frühestens jedoch mit 1. März 1998, das Gehalt der Verwendungsgruppe „Universitätsprofessoren (§ 21 UOG 1993)'' anzuwenden. Dem Ordentlichen oder Außerordentlichen Universitätsprofessor gebührt ab diesem Zeitpunkt die Gehaltsstufe, die betragsmäßig der zu diesem Zeitpunkt gebührenden Gehaltsstufe der bisherigen Verwendungsgruppe entspricht. Der Vorrückungstermin bleibt unverändert. Zeiten, die ein Außerordentlicher Universitätsprofessor in der Gehaltsstufe 15 oder im Bezug der Dienstalterszulage zurückgelegt hat, sind auf das Erreichen der Gehaltsstufen 12 und 13 sowie der Dienstalterszulage in der neuen Verwendungsgruppe anzurechnen. Bezüglich der besoldungsrechtlichen Stellung ist ein Feststellungsbescheid zu erlassen.
 
 ## § 48a
 <!-- {"label":"§ 48a","id":"NOR12112943","since":"1998-01-01","amended_by":"BGBl. I Nr. 138/1997"} -->
 
 Gehalt der Universitäts(Hochschul)dozenten
 § 48a. (1) Das Gehalt des Universitäts(Hochschul)dozenten (§ 154 Z 1 lit. b und Z 2 lit. b BDG 1979) beträgt:
---------------------------------------------------------------
+--------------------------------------------------------------------
 in der Gehaltsstufe Schilling
---------------------------------------------------------------
+--------------------------------------------------------------------
 1 -
-2 23 583
-3 24 366
-4 25 145
-5 31 025
-6 32 925
-7 34 823
-8 36 723
-9 38 624
-10 40 524
-11 42 424
-12 44 325
-13 46 225
-14 48 129
-15 50 403
-16 53 040
-17 55 677
-18 58 314
+2 24 049
+3 24 832
+4 25 611
+5 31 491
+6 33 391
+7 35 289
+8 37 189
+9 39 090
+10 40 990
+11 42 890
+12 44 791
+13 46 691
+14 48 595
+15 50 869
+16 53 506
+17 56 143
+18 58 780
 (2) Das Gehalt des Universitäts(Hochschul)dozenten beginnt, soweit im folgenden nichts anderes bestimmt wird, mit der Gehaltsstufe 2.
 (3) Bei der Überstellung eines Universitäts(Hochschul)assistenten mit der Lehrbefugnis als Universitäts(Hochschul)dozent zum Universitäts(Hochschul)dozenten gebühren ihm die Gehaltsstufe und der Vorrückungstermin, die sich ergeben würden, wenn er die Zeit, die für das Erreichen seiner bisherigen Gehaltsstufe notwendig war, als Universitäts(Hochschul)dozent zurückgelegt hätte.
 (4) Wird ein Bundeslehrer oder ein Beamter des höheren Dienstes in wissenschaftlicher Verwendung mit der Lehrbefugnis als Universitäts(Hochschul)dozent zum Universitäts(Hochschul)dozenten überstellt, gebühren ihm die Gehaltsstufe und der Vorrückungstermin, die sich ergeben würden, wenn er vor seiner Überstellung zum Universitäts(Hochschul)dozenten zunächst zum Universitäts(Hochschul)assistenten ernannt worden wäre.
@@ -1440,31 +1445,31 @@ Lehrer
 ------
 Gehalt
 § 55. (1) Das Gehalt des Lehrers wird durch die Verwendungsgruppe und durch die Gehaltsstufe bestimmt und beträgt:
----------------------------------------------------------------------
-in der Verwendungsgruppe
-in der ---------------------------------------------------------
-Gehalts- L 3 L 2b 1 L 2b 2 L 2b 3 L 2a 1 L 2a 2 L 1 L PA
-stufe ---------------------------------------------------------
-Schilling
----------------------------------------------------------------------
-1 14559 16258 17376 17994 17820 19143 - 23484
-2 14818 16578 17645 18275 18396 19751 21549 23484
-3 15073 16894 17910 18556 18964 20366 22332 23484
-4 15330 17222 18192 18838 19543 20973 23111 25571
-5 15587 17569 18469 19118 20112 21583 24239 27659
-6 15991 18478 19590 20241 21263 22811 26137 29748
-7 16615 19397 20714 21362 22457 24299 28040 31836
-8 17266 20323 21836 22486 23645 25787 29942 33920
-9 17957 21246 22961 23610 25021 27511 31839 36011
-10 18665 22167 24087 24734 26395 29233 33738 38104
-11 19379 23089 25209 25853 27772 30954 35639 40187
-12 20089 24365 26552 27202 29144 32677 37540 42276
-13 20796 25635 27895 28543 30527 34398 39440 44365
-14 21508 26912 29239 29884 31899 36123 41340 46453
-15 22495 28182 30586 31233 33275 37844 43242 48540
-16 23478 29316 31776 32421 34485 39376 45140 51317
-17 24465 30493 33013 33655 35753 40975 47050 54097
-18 - - - - - - 49687 56874
+--------------------------------------------------------------------
+in in der Verwendungsgruppe
+der -----------------------------------------------------------
+Ge- L 3 L 2b 1 L 2b 2 L 2b 3 L 2a 1 L 2a 2 L 1 L PA
+halts- -----------------------------------------------------------
+stufe Schilling
+--------------------------------------------------------------------
+1 15025 16724 17842 18460 18286 19609 - 23950
+2 15284 17044 18111 18741 18862 20217 22015 23950
+3 15539 17360 18376 19022 19430 20832 22798 23950
+4 15796 17688 18658 19304 20009 21439 23577 26037
+5 16053 18035 18935 19584 20578 22049 24705 28125
+6 16457 18944 20056 20707 21729 23277 26603 30214
+7 17081 19863 21180 21828 22923 24765 28506 32302
+8 17732 20789 22302 22952 24111 26253 30408 34386
+9 18423 21712 23427 24076 25487 27977 32305 36477
+10 19131 22633 24553 25200 26861 29699 34204 38570
+11 19845 23555 25675 26319 28238 31420 36105 40653
+12 20555 24831 27018 27668 29610 33143 38006 42742
+13 21262 26101 28361 29009 30993 34864 39906 44831
+14 21974 27378 29705 30350 32365 36589 41806 46919
+15 22961 28648 31052 31699 33741 38310 43708 49006
+16 23944 29782 32242 32887 34951 39842 45606 51783
+17 24931 30959 33479 34121 36219 41441 47516 54563
+18 - - - - - - 50153 57340
 (2) Das Gehalt des Lehrers beginnt, soweit im folgenden nicht anderes bestimmt wird, mit der Gehaltsstufe 1, in der Verwendungsgruppe L 1 jedoch mit der Gehaltsstufe 2.
 (3) § 10 Abs. 1 Z 1 und § 10 Abs. 3 sind auf Lehrer mit der Abweichung anzuwenden, daß an die Stelle des Kalenderjahres das Schuljahr tritt. Als Schuljahr gilt der Zeitraum vom 1. September bis zum 31. August.
 
@@ -2030,23 +2035,24 @@ Beamte des Schulaufsichtsdienstes
 ---------------------------------
 Gehalt
 § 65. (1) Das Gehalt des Beamten des Schulaufsichtsdienstes wird durch die Verwendungsgruppe und durch die Gehaltsstufe bestimmt und beträgt:
----------------------------------------------------------------------
-in der Verwendungsgruppe
-in der Gehaltsstufe -----------------------------------------
+--------------------------------------------------------------------
+in der Verwendungssgruppe (Anm.: richtig:
+in der Verwendungsgruppe)
+Gehaltsstufe --------------------------------------------------
 S 2 S 1
------------------------------------------
+--------------------------------------------------
 Schilling
----------------------------------------------------------------------
-1 32 412 41 809
-2 33 975 43 989
-3 35 537 46 169
-4 37 097 48 350
-5 38 658 50 529
-6 41 274 52 711
-7 43 887 54 890
-8 46 500 57 553
-9 49 118 60 611
-10 51 732 63 677
+--------------------------------------------------------------------
+1 32 878 42 275
+2 34 441 44 455
+3 36 003 46 635
+4 37 563 48 816
+5 39 124 50 995
+6 41 740 53 177
+7 44 353 55 356
+8 46 966 58 019
+9 49 584 61 077
+10 52 198 64 143
 (2) Das Gehalt des Beamten beginnt, soweit im folgenden nicht anderes bestimmt wird, mit der Gehaltsstufe 1. Wird ein Landeslehrer zum Beamten des Schulaufsichtsdienstes ernannt, so gebührt ihm die Gehaltsstufe, die ihm zukäme, wenn er vor seiner Anstellung als Beamter des Schulaufsichtsdienstes Bundeslehrer gewesen wäre.
 (3) Beamten der Verwendungsgruppe S 1, die durch sechs Jahre dieser Verwendungsgruppe angehören, gebührt eine ruhegenußfähige Dienstzulage in der Höhe von 1 501 S. Diese Zulage erhöht sich auf 3 004 S, wenn diese Beamten der Verwendungsgruppe S 1 durch zwölf Jahre angehören. In die Zeiträume von sechs und zwölf Jahren sind einzurechnen:
 - 1. Zeiten, in denen der Beamte mit der Funktion eines Landesschulinspektors betraut war (§ 71),
@@ -2122,32 +2128,32 @@ ABSCHNITT VII
 EXEKUTIVDIENST
 Gehalt
 § 72. (1) Das Gehalt des Beamten des Exekutivdienstes wird durch die Verwendungsgruppe und in ihr durch die Gehaltsstufe bestimmt und beträgt
----------------------------------------------------------------------
+--------------------------------------------------------------------
 in der Verwendungsgruppe
-in der -----------------------------------------------------
+in der ------------------------------------------------------
 Gehalts- E 1 E 2a E 2b E 2c
-stufe -----------------------------------------------------
+stufe ------------------------------------------------------
 Schilling
----------------------------------------------------------------------
-1 - - - 14 112
-2 - - 15 387 14 331
-3 - - 15 761 14 551
-4 20 097 17 656 16 499 14 825
-5 20 996 18 096 16 873 15 099
-6 21 895 19 171 17 245 15 402
-7 22 794 19 566 17 619 15 705
-8 23 693 19 960 17 991 16 008
-9 24 592 20 355 18 363 -
-10 26 523 20 750 18 737 -
-11 28 455 21 145 19 641 -
-12 29 444 21 662 20 546 -
-13 30 864 23 039 21 350 -
-14 32 284 23 812 21 732 -
-15 33 273 24 585 22 637 -
-16 34 262 25 413 23 542 -
-17 35 251 26 242 24 447 -
-18 36 240 27 071 25 351 -
-19 38 534 27 578 25 857 -
+--------------------------------------------------------------------
+1 - - - 14 578
+2 - - 15 853 14 797
+3 - - 16 227 15 017
+4 20 563 18 122 16 965 15 291
+5 21 462 18 562 17 339 15 565
+6 22 361 19 637 17 711 15 868
+7 23 260 20 032 18 085 16 171
+8 24 159 20 426 18 457 16 474
+9 25 058 20 821 18 829 -
+10 26 989 21 216 19 203 -
+11 28 921 21 611 20 107 -
+12 29 910 22 128 21 012 -
+13 31 330 23 505 21 816 -
+14 32 750 24 278 22 198 -
+15 33 739 25 051 23 103 -
+16 34 728 25 879 24 008 -
+17 35 717 26 708 24 913 -
+18 36 706 27 537 25 817 -
+19 39 000 28 044 26 323 -
 (2) Das Gehalt beginnt mit der Gehaltsstufe 1.
 
 ## § 73
@@ -2407,32 +2413,32 @@ UNTERABSCHNITT A
 Berufsmilitärpersonen
 Gehalt
 § 85. (1) Das Gehalt der Berufsmilitärpersonen wird durch die Verwendungsgruppe und in ihr durch die Gehaltsstufe bestimmt und beträgt
----------------------------------------------------------------------
+--------------------------------------------------------------------
 in der Verwendungsgruppe
-in der --------------------------------------------------
-Gehalts- M BO 1 M BO 2 M BUO 1 M BUO 2
-stufe --------------------------------------------------
+in der ---------------------------------------------------
+Gehaltsstufe M BO 1 M BO 2 M BUO 1 M BUO 2
+---------------------------------------------------
 Schilling
----------------------------------------------------------------------
-1 21 549 - - 14 941
-2 21 549 - - 15 216
-3 21 549 19 219 16 913 15 489
-4 22 332 19 219 16 913 15 764
-5 23 111 19 657 17 263 16 037
-6 24 239 20 097 17 613 16 311
-7 26 137 21 099 17 963 16 607
-8 28 040 22 101 18 489 16 905
-9 29 942 23 103 19 016 17 200
-10 31 839 24 686 19 541 17 496
-11 33 738 26 268 20 068 17 792
-12 35 639 26 996 20 595 18 088
-13 37 540 28 067 21 215 18 384
-14 39 440 29 504 21 834 18 736
-15 41 340 30 349 22 601 19 085
-16 43 242 31 282 23 367 19 865
-17 45 140 32 280 24 169 20 645
-18 47 050 33 277 24 974 21 428
-19 49 687 35 669 25 782 21 717
+--------------------------------------------------------------------
+1 22 015 - - 15 407
+2 22 015 - - 15 682
+3 22 015 19 685 17 379 15 955
+4 22 798 19 685 17 379 16 230
+5 23 577 20 123 17 729 16 503
+6 24 705 20 563 18 079 16 777
+7 26 603 21 565 18 429 17 073
+8 28 506 22 567 18 955 17 371
+9 30 408 23 569 19 482 17 666
+10 32 305 25 152 20 007 17 962
+11 34 204 26 734 20 534 18 258
+12 36 105 27 462 21 061 18 554
+13 38 006 28 533 21 681 18 850
+14 39 906 29 970 22 300 19 202
+15 41 806 30 815 23 067 19 551
+16 43 708 31 748 23 833 20 331
+17 45 606 32 746 24 635 21 111
+18 47 516 33 743 25 440 21 894
+19 50 153 36 135 26 248 22 183
 (2) Das Gehalt beginnt mit der Gehaltsstufe 1.
 (3) § 13 Abs. 1 ist auf Berufsmilitärpersonen mit der Abweichung anzuwenden, daß im Anwendungsbereich der §§ 80 bis 84 des Heeresdisziplinargesetzes 1994, BGBl. Nr. 522, an die Stelle der in der Z 2 genannten Disziplinarstrafen die Disziplinarstrafen des Disziplinararrestes und der Degradierung treten.
 
@@ -2495,25 +2501,25 @@ UNTERABSCHNITT B
 Militärpersonen auf Zeit
 Gehalt
 § 89. (1) Das Gehalt der Militärpersonen auf Zeit wird durch die Verwendungsgruppe und in ihr durch die Gehaltsstufe bestimmt und beträgt
----------------------------------------------------------------------
+--------------------------------------------------------------------
 in der Verwendungsgruppe
-in der ------------------------------------------------------
+in der ---------------------------------------------------
 Gehaltsstufe M ZO 1 M ZO 2 M ZUO 1 M ZUO 2 M ZCh
-------------------------------------------------------
+---------------------------------------------------
 Schilling
----------------------------------------------------------------------
-1 21 549 - - 14 941 13 606
-2 21 549 18 781 - 15 216 13 781
-3 21 549 19 219 16 913 15 489 13 957
-4 22 332 19 219 16 913 15 764 14 134
-5 23 111 19 657 17 263 16 037 14 310
-6 24 239 20 097 17 613 16 311 14 486
-7 26 137 21 099 17 963 16 607 14 662
-8 28 040 22 101 18 489 16 905 14 839
-9 29 942 23 103 19 016 17 200 15 015
-10 31 839 24 686 19 541 17 496 15 191
-11 33 738 26 268 20 068 17 792 15 367
-12 35 639 26 996 20 595 18 088 15 544
+--------------------------------------------------------------------
+1 22 015 - - 15 407 14 072
+2 22 015 19 247 - 15 682 14 247
+3 22 015 19 685 17 379 15 955 14 423
+4 22 798 19 685 17 379 16 230 14 600
+5 23 577 20 123 17 729 16 503 14 776
+6 24 705 20 563 18 079 16 777 14 952
+7 26 603 21 565 18 429 17 073 15 128
+8 28 506 22 567 18 955 17 371 15 305
+9 30 408 23 569 19 482 17 666 15 481
+10 32 305 25 152 20 007 17 962 15 657
+11 34 204 26 734 20 534 18 258 15 833
+12 36 105 27 462 21 061 18 554 16 010
 (2) Das Gehalt beginnt mit der Gehaltsstufe 1.
 (3) § 13 Abs. 1 ist auf Militärpersonen auf Zeit mit der Abweichung anzuwenden, daß im Anwendungsbereich der §§ 80 bis 84 des Heeresdisziplinargesetzes 1994 an die Stelle der in der Z 2 genannten Disziplinarstrafen die Disziplinarstrafen des Disziplinararrestes und der Degradierung treten.
 
@@ -3019,33 +3025,33 @@ Verwendungszulage, Verwendungsabgeltung und Ergänzungszulage
 
 Gehalt
 § 109. (1) Das Gehalt des Beamten des Krankenpflegedienstes wird durch die Verwendungsgruppe und in ihr durch die Gehaltsstufe bestimmt und beträgt:
----------------------------------------------------------------------
+--------------------------------------------------------------------
 in der Verwendungsgruppe
-in der ---------------------------------------------------------
+in der -------------------------------------------------------
 Gehalts- K 6 K 5 K 4 K 3 K 2 K 1
-stufe ---------------------------------------------------------
+stufe -------------------------------------------------------
 Schilling
----------------------------------------------------------------------
-1 15 447 16 868 17 374 20 342 18 478 20 642
-2 15 740 17 325 17 848 20 898 19 019 21 251
-3 16 030 17 787 18 324 21 457 19 561 21 858
-4 16 325 18 247 18 798 22 013 20 104 22 465
-5 16 619 18 707 19 274 22 572 20 647 23 073
-6 16 917 19 168 19 747 23 129 21 764 24 326
-7 17 221 19 628 20 222 23 688 22 883 25 578
-8 17 611 20 220 20 832 24 404 24 003 26 832
-9 18 001 20 812 21 441 25 121 25 121 28 086
-10 18 391 21 404 22 052 25 838 26 240 29 337
-11 18 782 21 996 22 662 26 556 27 358 30 590
-12 19 172 22 588 23 274 27 271 28 478 31 843
-13 19 561 23 179 23 882 27 988 29 597 33 095
-14 19 951 23 919 24 648 28 884 30 714 34 348
-15 20 342 24 659 25 408 29 783 31 835 35 603
-16 20 730 25 400 26 172 30 678 32 952 36 856
-17 21 122 26 139 26 934 31 574 34 072 38 109
-18 21 511 26 880 27 698 32 472 35 191 39 361
-19 21 900 27 620 28 459 33 366 36 309 40 614
-20 22 291 28 357 29 222 34 262 37 427 41 866
+--------------------------------------------------------------------
+1 15 913 17 334 17 840 20 808 18 944 21 108
+2 16 206 17 791 18 314 21 364 19 485 21 717
+3 16 496 18 253 18 790 21 923 20 027 22 324
+4 16 791 18 713 19 264 22 479 20 570 22 931
+5 17 085 19 173 19 740 23 038 21 113 23 539
+6 17 383 19 634 20 213 23 595 22 230 24 792
+7 17 687 20 094 20 688 24 154 23 349 26 044
+8 18 077 20 686 21 298 24 870 24 469 27 298
+9 18 467 21 278 21 907 25 587 25 587 28 552
+10 18 857 21 870 22 518 26 304 26 706 29 803
+11 19 248 22 462 23 128 27 022 27 824 31 056
+12 19 638 23 054 23 740 27 737 28 944 32 309
+13 20 027 23 645 24 348 28 454 30 063 33 561
+14 20 417 24 385 25 114 29 350 31 180 34 814
+15 20 808 25 125 25 874 30 249 32 301 36 069
+16 21 196 25 866 26 638 31 144 33 418 37 322
+17 21 588 26 605 27 400 32 040 34 538 38 575
+18 21 977 27 346 28 164 32 938 35 657 39 827
+19 22 366 28 086 28 925 33 832 36 775 41 080
+20 22 757 28 823 29 688 34 728 37 893 42 332
 (2) Das Gehalt beginnt mit der Gehaltsstufe 1.
 
 ## § 110
@@ -3240,91 +3246,94 @@ Außerdienststellung
 
 Maßnahmen für ehemals politisch Verfolgte
 § 114. (1) Die Zeit, die ein Beamter in den Jahren 1938 bis 1945 wegen seiner politischen Gesinnung oder wegen tatsächlicher oder angeblicher Betätigung gegen die nationalsozialistische Gewaltherrschaft oder in den Jahren 1933 bis 1938 wegen Betätigung für eine aufgelöste Partei, ausgenommen die NSDAP und den Heimatschutz (Richtung Kammerhofer), in gerichtlicher oder polizeilicher Haft zugebracht hat, ist, wenn die Zeit nach den geltenden Vorschriften für die Vorrückung anrechenbar ist und wenn die Haft nicht auf Handlungen zurückgeht, die den Betroffenen der Begünstigung unwürdig erscheinen lassen, in doppeltem Ausmaß anzurechnen.
-(2) Ein Beamter, der dem im Abs. 1 umschriebenen
-Personenkreis angehört, kann durch Vorrückung die nachstehenden weiteren Gehaltsstufen erreichen:
+(2) Ein Beamter, der dem im Abs. 1 umschriebenen Personenkreis angehört, kann durch Vorrückung die nachstehenden weiteren Gehaltsstufen erreichen:
 1. Beamte der Allgemeinen Verwaltung, Wachebeamte und
 Berufsoffiziere
 a) in den Verwendungsgruppen E und D
----------------------------------------------------------------------
+----------------------------------------------------------
 in der in der
 Verwendungsgruppe E, Verwendungsgruppe D,
 Dienstklasse III Dienstklasse III
----------------------------------------------------------------------
+----------------------------------------------------------
 die Gehalts- Schilling die Gehalts- Schilling
 stufe stufe
----------------------------------------------------------------------
-19 14 986 18 18 259
-20 15 153 19 19 107
+----------------------------------------------------------
+19 15 452 18 18 725
+20 15 619 19 19 573
 b) in den Verwendungsgruppen A, H 1, B, W 1, H 2, C und W 2
----------------------------------------------------------------------
+----------------------------------------------------------
 die Gehaltsstufe
-in der --------------------------------------------------
+in der -------------------------------------------
 Dienst- 10 9 7
-klasse --------------------------------------------------
+klasse -------------------------------------------
 Schilling
----------------------------------------------------------------------
-IV 25 028 - -
-V 30 367 - -
-VI 38 311 - -
-VII 54 120 - -
-VIII - 72 451 -
-IX - - 87 121
+----------------------------------------------------------
+IV 25 494 - -
+V 30 833 - -
+VI 38 777 - -
+VII 54 586 - -
+VIII - 72 917 -
+IX - - 87 587
 2. Beamte in handwerklicher Verwendung
----------------------------------------------------------------------
+--------------------------------------------------------------------
 in der Dienstklasse
-die -----------------------------------------------------
-Gehalts- IV III
-stufe -----------------------------------------------------
-P 1 P 2 P 3 P 4 P 5
----------------------------------------------------------------------
-Schilling
----------------------------------------------------------------------
-10 25 028 - - - -
-18 - 18 793 18 259 - -
-19 - 19 454 19 107 16 108 14 986
-20 - - - 16 324 15 153
-3. Universitäts(Hochschul)professoren
----------------------------------------------------------------------
-für
-----------------------------------------------
-in der Außerordentliche Ordentliche
-Gehalts- Universitätsprofessoren Universitäts(Hoch-
-stufe schul)professoren
-----------------------------------------------
-Schilling
----------------------------------------------------------------------
-11 - 72 327
-16 65 043 -
-4. Lehrer
----------------------------------------------------------------------
+--------------------------------------------------
+die IV III
+Gehaltsstufe --------------------------------------------------
 in der Verwendungsgruppe
-die -----------------------------------------------------------
-Gehalts- L 3 L 2b 1 L 2b 2 L 2b 3 L 2a 1 L 2a 2 L 1 L PA
+--------------------------------------------------
+P 1 P 2 P 3 P 4 P 5
+--------------------------------------------------
+Schilling
+--------------------------------------------------------------------
+10 25 494 - - - -
+18 - 19 259 18 725 - -
+19 - 19 920 19 573 16 574 15 452
+20 - - - 16 790 15 619
+3. Universitäts(Hochschul)professoren
+--------------------------------------------------------------------
+für
+in der ---------------------------------------------------
+Gehaltsstufe Außerordentliche Ordentliche
+Universitätsprofessoren Universitäts(Hochschul)-
+professoren
+---------------------------------------------------
+Schilling
+--------------------------------------------------------------------
+11 - 72 793
+16 65 509 -
+4. Lehrer
+--------------------------------------------------------------------
+in der Verwendungsgruppe
+in der ------------------------------------------------------
+Gehaltsstufe L 3 L 2b 1 L 2b 2 L 2b 3 L 2a 1 L 2a 2 L 1 L PA
+------------------------------------------------------
+Schilling
+--------------------------------------------------------------------
+18 25916 32103 34685 35327 37444 42990 - -
+19 26899 33359 36013 36656 38803 44692 52793 60118
+20 - - - - - - 55428 62894
+5. Beamte des Schulaufsichtsdienstes
+--------------------------------------------------------------------
+in der Verwendungssgruppe (Anm.: richtig:
+in der Verwendungsgruppe)
+Gehaltsstufe --------------------------------------------------
+S 2 S 1
+--------------------------------------------------
+Schilling
+--------------------------------------------------------------------
+1 32 878 42 275
+11 54 816 67 203
+6. Beamte der Post- und Telegraphenverwaltung
+--------------------------------------------------------------------
+in der Verwendungsgruppe
+in der -----------------------------------------------------------
+Gehalts- PT 9 PT 8 PT 7 PT 6 PT 5 PT 4 PT 3 PT 2 PT 1
 stufe -----------------------------------------------------------
 Schilling
----------------------------------------------------------------------
-18 25450 31637 34219 34861 36978 42524 - -
-19 26433 32893 35547 36190 38337 44226 52327 59652
-20 - - - - - - 54962 62428
-5. Beamte des Schulaufsichtsdienstes
----------------------------------------------------------------------
-in der Verwendungsgruppe
-die ----------------------------------------------------
-Gehaltsstufe S 2 S 1
-----------------------------------------------------
-Schilling
----------------------------------------------------------------------
-11 54 350 66 737
-6. Beamte des Post- und Fernmeldewesens
----------------------------------------------------------------------
-in der Verwendungsgruppe
-in der -------------------------------------------------------------
-Gehalts- PT 9 PT 8 PT 7 PT 6 PT 5 PT 4 PT 3 PT 2 PT 1
-stufe -------------------------------------------------------------
-Schilling
----------------------------------------------------------------------
-18 16920 20683 21571 25776 28022 32560 34655 37074 43953
-19 17158 21246 22175 - - - - - -
+--------------------------------------------------------------------
+18 17386 21149 22037 26242 28488 33026 35121 37540 44419
+19 17624 21712 22641 - - - - - -
 Diese weiteren Gehaltsstufen sind bei der Beurteilung des Anspruches auf eine Dienstalterszulage außer Betracht zu lassen.
 (3) Staatsanwälten, die dem im Abs. 1 umschriebenen Personenkreis angehören, gebührt nach zwei in der Gehaltsstufe 16 verbrachten Jahren eine Erhöhung des Gehaltes um 3 724 S. Die §§ 8 und 10 sind sinngemäß anzuwenden.
 (4) Abs. 3 ist auch auf die im § 43 Abs. 2 genannten Staatsanwälte anzuwenden, wenn ihre gemäß § 42 Abs. 6 für die Vorrückung anrechenbare Dienstzeit die für den Anfall der Erhöhung des Gehaltes gemäß Abs. 3 erforderliche Dauer erreicht.
@@ -4148,6 +4157,12 @@ W 1 1 043
 **Vergütung für Wachebeamte**
 § 145. § 83 ist auf die Vergütung für Wachebeamte anzuwenden.
 
+## § 145a
+<!-- {"label":"§ 145a","id":"NOR12112971","since":"1998-01-01","amended_by":"BGBl. I Nr. 138/1997"} -->
+
+**Besondere Bestimmungen für Wachebeamte mit langer Exekutivdienstzeit**
+§ 145a. § 83a ist auch auf Wachebeamte anzuwenden.
+
 ## § 146
 <!-- {"label":"§ 146","id":"NOR12110223","since":"1995-01-01","amended_by":"BGBl. Nr. 43/1995"} -->
 
@@ -4747,31 +4762,32 @@ Artikel IV
 (1) Einem Universitäts(Hochschul)assistenten, der sich vor dem 1. Jänner 1978 im Dienststand befunden hat, gebührt zu seinem Gehalt gemäß § 48 Abs. 1 des Gehaltsgesetzes 1956 eine ruhegnußfähige Ergänzungszulage auf den jeweiligen Gehalt der entsprechenden Gehaltsstufe des Gehaltes gemäß Abs. 3.
 (2) Einem Universitäts(Hochschul)assistenten, der vor dem 1. Jänner 1978 im Bezug einer Verwendungszulage gemäß § 30a Abs. 1 Z 2 des Gehaltsgesetzes 1956 im Zusammenhang mit § 48 Abs. 8 des Gehaltsgesetzes 1956 in der bis zum 31. Dezember 1977 geltenden Fassung stand, gebührt ab 1. Jänner 1978 zu seinem Gehalt und einer allfälligen ruhegenußfähigen Ergänzungszulage gemäß Abs. 1 eine weitere ruhegenußfähige Ergänzungszulage im Ausmaß des Unterschiedsbetrages zwischen der jeweiligen Dienstzulage gemäß § 48 Abs. 2 des Gehaltsgesetzes 1956 und der ihm vor dem 1. Jänner 1978 zuerkannten Verwendungszulage. Bei der Ermittlung der vor dem 1. Jänner 1978 zuerkannten Verwendungszulage ist der auf volle Schillingbeträge gerundete durchschnittliche Vorrückungsbetrag zwischen den Gehaltsstufen 8 und 13 aus dem Gehalt gemäß Abs. 3 heranzuziehen.
 (3) Der Berechnung der Ergänzungszulage ist folgender Gehalt zugrunde zu legen:
----------------------------------------------------------------------
+--------------------------------------------------------------------
 Gehalt
 Gehaltsstufe Schilling
----------------------------------------------------------------------
-2 21 062
-3 21 062
-4 21 062
-5 21 062
-6 22 581
-7 25 606
-8 27 126
-9 28 643
-10 30 155
-11 31 676
-12 33 190
-13 34 707
-14 36 223
-15 37 737
-16 38 401
-17 39 058
-18 1. und 2. Jahr 39 713
-18 ab 3. Jahr 40 374
+--------------------------------------------------------------------
+2 21 528
+3 21 528
+4 21 528
+5 21 528
+6 23 047
+7 26 072
+8 27 592
+9 29 109
+10 30 621
+11 32 142
+12 33 656
+13 35 173
+14 36 689
+15 38 203
+16 38 867
+17 39 524
+18 1. und 2. Jahr 40 179
+18 ab 3. Jahr 40 840
 (4) Abs. 3 in der Fassung des Bundesgesetzes BGBl. Nr. 873/1992 tritt mit 1. Jänner 1993 in Kraft.
 (5) Abs. 3 in der Fassung des Bundesgesetzes BGBl. Nr. 16/1994 tritt mit 1. Jänner 1994 in Kraft.
 (6) Abs. 3 in der Fassung des Bundesgesetzes BGBl. Nr. 43/1995 tritt mit 1. Jänner 1995 in Kraft.
+(7) Abs. 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 138/1997 tritt mit 1. Jänner 1998 in Kraft.
 
 ## Art. 6
 <!-- {"label":"Art. 6","id":"NOR12161468","since":"1988-05-01"} -->
