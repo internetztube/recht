@@ -60,19 +60,20 @@ erteilt werden.
 (2) Abs. 1 ist sinngemäß auf Versicherungsanstalten auf Gegenseitigkeit mit Ausnahme der Landesversicherungsanstalten anzuwenden.
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR12010555","since":"1983-06-24"} -->
+<!-- {"label":"§ 5","id":"NOR12012235","since":"1988-10-01","amended_by":"BGBl. Nr. 263/1988"} -->
 
 § 5. (1) Die im § 1 Z 1 und 2 bezeichneten Personen können jedoch eine der im § 4 angeführten Stellen unter folgenden Voraussetzungen bekleiden:
 - 1. Wenn der Bund an dem betreffenden Unternehmen beteiligt ist und die Bundesregierung erklärt, es sei im Interesse des Bundes gelegen, daß sich die in Betracht kommende Person in der Leitung des Unternehmens betätige, oder
-- 2. wenn das Land oder die Gemeinde, deren Funktionär die in Betracht kommende Person ist, an dem betreffenden Unternehmen beteiligt ist und die Landesregierung oder der Stadtsenat erklärt, es sei im Interesse des Landes oder der Gemeinde gelegen, daß sich die in Betracht kommende Person in der Leitung des Unternehmens betätigt. (BGBl. Nr. 545/1980, Art. I Z 5)
-(2) Jede Betätigung gemäß Abs. 1 bedarf überdies für die Bundesminister und Staatssekretäre der nachträglichen Genehmigung des Nationalrates und für die Mitglieder der Landesregierungen der nachträglichen Genehmigung des Landtages, von dem sie gewählt wurden. Dem zur Erteilung dieser Genehmigung berufenen Vertretungskörper ist die Höhe der aus dieser Betätigung sich ergebenden Bezüge bekanntzugeben; er kann über die Verwendung Verfügungen treffen. (BGBl. Nr. 100/1931, Art. I Abs. 2)
+- 2. wenn das Land oder die Gemeinde, deren Funktionär die in Betracht kommende Person ist, an dem betreffenden Unternehmen beteiligt ist und die Landesregierung oder der Stadtsenat erklärt, es sei im Interesse des Landes oder der Gemeinde gelegen, daß sich die in Betracht kommende Person in der Leitung des Unternehmens betätige. (BGBl. Nr. 545/1980, Art. I Z 5)
+(2) Jede Betätigung gemäß Abs. 1 bedarf überdies für die Bundesminister und Staatssekretäre der nachträglichen Genehmigung des Nationalrates und für die Mitglieder der Landesregierungen der nachträglichen Genehmigung des Landtages, von dem sie gewählt wurden. Eine solche Betätigung von Bundesministern, Staatssekretären, Mitgliedern der Landesregierungen erfolgt ehrenamtlich.
 
 ## § 6
-<!-- {"label":"§ 6","id":"NOR12010556","since":"1983-06-24"} -->
+<!-- {"label":"§ 6","id":"NOR12012236","since":"1988-10-01","amended_by":"BGBl. Nr. 263/1988"} -->
 
 § 6. (1) Der Nationalrat und der Bundesrat wählen aus ihrer Mitte nach dem Grundsatze der Verhältniswahl je einen eigenen Ausschuß (Unvereinbarkeitsausschuß), der über die Zulässigkeit der Beteiligung der Mitglieder des Nationalrates und des Bundesrates an den im § 4 aufgezählten Unternehmen zu entscheiden hat.
 (2) Die Mitglieder des Nationalrates oder Bundesrates, die eine der im § 4 bezeichneten Stellen bekleiden, haben innerhalb eines Monats nach erfolgtem Eintritt in diesen Vertretungskörper, und wenn die Bestellung zu einer solchen Stelle erst nach erfolgter Wahl geschah, innerhalb eines Monats nach der Bestellung dem Präsidenten oder Vorsitzenden des Vertretungskörpers hievon die Anzeige unter Angabe der Bezüge zu erstatten.
-(3) über die Zulässigkeit der Beteiligungen entscheidet der Unvereinbarkeitsausschuß mit einfacher Stimmenmehrheit; bei Stimmengleichheit, oder wenn sich die Vertreter der Partei, der das betreffende Mitglied des Nationalrates oder Bundesrates angehört, in ihrer Mehrheit gegen die Zulässigkeit der Beteiligung aussprechen, ist die Beteiligung unzulässig.
+(3) Über die Zulässigkeit der Beteiligung entscheidet der Unvereinbarkeitsausschuß mit einfacher Stimmenmehrheit; bei Stimmengleichheit, oder wenn sich die Vertreter der Partei, der das betreffende Mitglied des Nationalrates oder Bundesrates angehört, in ihrer Mehrheit gegen die Zulässigkeit der Beteiligung aussprechen, ist die Beteiligung unzulässig.
+(4) Mitglieder des Nationalrates oder Bundesrates üben die Funktion eines Mitgliedes des Aufsichtsrates in einer im § 4 aufgezählten Unternehmung, die gemäß Art. 126b Abs. 2 B-VG der Kontrolle des Rechnungshofes unterliegen, ehrenamtlich aus.
 
 ## § 7
 <!-- {"label":"§ 7","id":"NOR12010557","since":"1983-06-24"} -->
