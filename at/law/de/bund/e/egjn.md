@@ -71,6 +71,24 @@ Als Inland im Sinne der Jurisdictionsnorm gilt das Gebiet der im Reichsrathe ver
 **Artikel XI.**
 Der Oberste Gerichtshof hat bis zum Inkrafttreten neuer gesetzlicher Bestimmungen über seinen Wirkungskreis, über die Bildung der Senate und über die innere Geschäftsbehandlung die Gerichtsbarkeit in bürgerlichen Rechtssachen, sofern nicht in der Jurisdictionsnorm, in der Civilprocessordnung und in der Executionsordnung etwas anderes angeordnet ist, nach den Vorschriften des kaiserlichen Patentes vom 7. August 1850, R. G. Bl. Nr. 325, auszuüben.
 
+## Art. 13
+<!-- {"label":"Art. 13","id":"NOR12020764","since":"1898-01-01"} -->
+
+**Artikel XIII.**
+Die ordentlichen Gerichte haben den Gewerbe- und den Schiedsgerichten, sowie den zur Entscheidung eines einzelnen Rechtsstreites bestellten Schiedsrichtern auf Ersuchen Rechtshilfe zu leisten, insofern das Ersuchen im Gesetze begründet, die vorzunehmende Amtshandlung gesetzlich zulässig und das ersuchte Gericht zu derselben zuständig ist (§. 37, Absatz 2 und 3 der Jurisdictionsnorm). Auf solche Ersuchen um Rechtshilfe haben überdies die Bestimmungen des §. 40 der Jurisdictionsnorm sinngemäß Anwendung zu finden.
+
+## Art. 15
+<!-- {"label":"Art. 15","id":"NOR12020766","since":"1898-01-01"} -->
+
+**Artikel XV.**
+Wenn in Gesetzen und Verordnungen, die durch das Inkrafttreten der Jurisdictionsnorm nicht berührt werden, auf Rechtssachen der Realgerichtsbarkeit Bezug genommen wird, so ist dies auf die in den §§. 81, 83 und 117 der Jurisdictionsnorm bezeichneten Angelegenheiten zu beziehen.
+
+## Art. 18
+<!-- {"label":"Art. 18","id":"NOR12020769","since":"1898-01-01"} -->
+
+**Artikel XVIII.**
+Die Empfangnahme eines nach den Bestimmungen des bürgerlichen Rechtes gemachten gerichtlichen Erlages kann von keinem ordentlichen Gerichte aus dem Grunde der Unzuständigkeit zurückgewiesen werden.
+
 ## Art. 19
 <!-- {"label":"Art. 19","id":"NOR12020770","since":"1895-09-23"} -->
 
