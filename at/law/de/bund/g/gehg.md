@@ -1294,12 +1294,20 @@ Die Dienstzulage nach Abs. 1 ist für den Ruhegenuß auch dann anrechenbar, wenn
 ## § 59b
 <!-- {"label":"§ 59b","id":"NOR12102465","since":"1985-09-01","amended_by":"BGBl. Nr. 387/1986"} -->
 
-§ 59b. (1) Im Polytechnischen Lehrgang gebührt den Lehrern für die Dauer einer der nachstehenden Verwendungen eine Dienstzulage. Die Dienstzulage beträgt für
-- 1. Lehrer in den Unterrichtsgegenständen Deutsch bzw. Mathematik
+§ 59b. (1) An Hauptschulen, an Sonderschulen, die nach dem Lehrplan einer Hauptschule geführt werden, und in Polytechnischen Lehrgängen gebührt den Lehrern für die Dauer einer der
+nachstehenden Verwendungen eine Dienstzulage. Die Dienstzulage beträgt für
+- 1. Lehrer in den Unterrichtsgegenständen Deutsch, Mathematik bzw. Lebende Fremdsprache
   - a) 449 S, wenn sie in einer Schülergruppe oder Klasse leistungsdifferenzierten Unterricht erteilen,
-  - b) 561 S, wenn sie in zwei oder mehr Schülergruppen oder Klassen leistungsdifferenzierten Unterricht erteilen,
-- 2. Fachkoordinatoren für die Unterrichtsgegenstände Deutsch bzw. Mathematik 449 S, sofern an der betreffenden Schule der Unterricht in Deutsch bzw. Mathematik in mindestens fünf Schülergruppen erfolgt,
-- 3. Leiter eines Polytechnischen Lehrganges als selbständige Schule und Lehrer, die mit der Leitung einer solchen Schule betraut sind, 449 S,
+  - b) 561 S, wenn sie in zwei oder mehr Schülergruppen oder Klassen im selben Unterrichtsgegenstand leistungsdifferenzierten Unterricht erteilen,
+  - c) 674 S, wenn sie in zwei oder mehr Schülergruppen oder Klassen in verschiedenen Unterrichtsgegenständen leistungsdifferenzierten Unterricht erteilen,
+- 2. Fachkoordinatoren für die Unterrichtsgegenstände Deutsch, Mathematik bzw. Lebende Fremdsprache
+  - a) 449 S, wenn sie an der betreffenden Schule die Unterrichtstätigkeit der Lehrer für insgesamt fünf bis elf,
+  - b) 561 S, wenn sie an der betreffenden Schule die Unterrichtstätigkeit der Lehrer insgesamt für mindestens zwölf
+Schülergruppen zu koordinieren haben,
+- 3. Leiter einer Hauptschule, einer Sonderschule, die nach dem Lehrplan einer Hauptschule geführt wird, und eines als selbständige Schule geführten Polytechnischen Lehrganges sowie Lehrer, die mit der Leitung einer solchen Schule betraut sind,
+  - a) 449 S, wenn an der betreffenden Schule in weniger als 60 Schülergruppen,
+  - b) 561 S, wenn an der betreffenden Schule in mindestens 60 Schülergruppen
+leistungsdifferenzierter Unterricht erteilt wird,
 - 4. Leiter einer sonstigen allgemeinbildenden Pflichtschule mit angeschlossenem Polytechnischen Lehrgang und Lehrer, die mit der Leitung einer solchen Schule betraut sind, 225 S.
 Der Anspruch nach den Z 1 bis 4 besteht auch während des Beobachtungszeitraumes, der am Beginn des Schuljahres der Einstufung in die einzelnen Leistungsgruppen vorangeht.
 (2) An Berufsschulen gebührt den Lehrern für die Dauer einer der nachstehenden Verwendungen eine Dienstzulage. Die Dienstzulage beträgt für
@@ -1319,6 +1327,10 @@ Schülergruppen zu koordinieren haben,
 - 4. Leiter einer Berufsschule, an der leistungsdifferenzierter Unterricht erteilt wird, 443 S,
 - 5. Direktorstellvertreter einer Berufsschule, an der leistungsdifferenzierter Unterricht erteilt wird, 222 S.
 Der Anspruch nach den Z 1 bis 5 besteht auch während des Beobachtungszeitraumes, der am Beginn des Schuljahres der Einstufung in die einzelnen Leistungsgruppen vorangeht. Abweichend vom ersten Satz gebührt die Dienstzulage an lehrgangsmäßigen Berufsschulen für die Dauer des betreffenden Schuljahres.
+(3) An Schulen mit besonderer Berücksichtigung der musischen oder sportlichen Ausbildung gebührt den nach § 2 der Verordnung BGBl. Nr. 135/1985 bestellten Fachkoordinatoren für die Dauer dieser Verwendung eine Dienstzulage. Die Dienstzulage beträgt für Fachkoordinatoren, die den Unterricht an der betreffenden Schule in den den Schwerpunkt betreffenden Gegenständen in 4 bis 8 Klassen zu koordinieren haben,
+- 1. 674 S in einer der Verwendungsgruppen L 2 oder L 3,
+- 2. 790 S in der Verwendungsgruppe L 1.
+Diese Dienstzulage erhöht sich in der jeweiligen Verwendungsgruppe um 40 vH, wenn der Fachkoordinator den Unterricht an der betreffenden Schule in den den Schwerpunkt betreffenden Gegenständen in 9 bis 12 Klassen zu koordinieren hat. Sie erhöht sich in der jeweiligen Verwendungsgruppe um 80 vH, wenn der Fachkoordinator den Unterricht an der betreffenden Schule in den den Schwerpunkt betreffenden Gegenständen in 13 oder mehr Klassen zu koordinieren hat. Ergeben sich bei der Erhöhung um die angeführten Hundertsätze Restbeträge von 50 g und mehr, so sind diese auf volle Schillingbeträge aufzurunden, ergeben sich Restbeträge von weniger als 50 g, so sind diese zu vernachlässigen.
 
 ## § 59c
 <!-- {"label":"§ 59c","id":"NOR12101782","since":"1985-01-01","amended_by":"BGBl. Nr. 268/1985"} -->
@@ -1457,6 +1469,30 @@ je Studenten, um den die Zahl vier unterschritten wird. Auf die für die Höhe d
 - 3. das Schulpraktikum nur zum Teil im betreffenden Semester liegt bzw.
 - 4. der Lehrer nur zum Teil im Schulpraktikum verwendet wird.
 (5) Die Vergütungen für Schulpraktika sind semesterweise im nachhinein abzurechnen.
+
+## § 62a
+<!-- {"label":"§ 62a","id":"NOR12102463","since":"1985-09-01","amended_by":"BGBl. Nr. 387/1986"} -->
+
+§ 62a. (1) Dem Lehrer der Verwendungsgruppe L 1, der mit der Betreuung von Studenten im Rahmen der Einführungsphase des Schulpraktikums betraut ist, gebührt für diese Tätigkeit eine Vergütung im Ausmaß von 5 vH des Unterschiedsbetrages zwischen dem Gehalt der Gehaltsstufe 12 der Verwendungsgruppe L 1 und dem Gehalt der Gehaltsstufe 11 der Verwendungsgruppe L PA.
+(2) Für die Mitwirkung an den im Rahmen der Einführungsphase des Schulpraktikums gemäß dem Studienplan von Universitätslehrern durchzuführenden Seminarstunden gebührt dem Lehrer der Verwendungsgruppe L 1 eine Vergütung. Die Vergütung beträgt 3 800 S, wenn auf jeden mitwirkenden Lehrer im Durchschnitt wenigstens 10 teilnehmende Studenten entfallen. Diese Vergütung vermindert sich um 5 vH je Studenten, um den die Verhältniszahl 10 unterschritten wird. Bei der Berechnung der Verhältniszahl sind Bruchteile des Berechnungsergebnisses von weniger als 0,5 zu vernachlässigen und Bruchteile von 0,5 und mehr als ganze Zahl zu werten.
+(3) Für die im Zusammenhang mit den Unterrichtsstunden im Rahmen der Einführungsphase des Schulpraktikums gemäß dem Studienplan durchzuführenden Vor- und Nachbesprechungen gebührt eine Vergütung im Ausmaß von 560 S.
+(4) Dem Lehrer der Verwendungsgruppe L 1, der mit der Betreuung von Studenten im Rahmen der Übungsphase des Schulpraktikums betraut ist, gebührt für die Betreuung einer Gruppe von Studenten im Ausmaß von 3 Semesterwochenstunden eine Vergütung in der Höhe des Unterschiedsbetrages zwischen dem Gehalt der Gehaltsstufe 12 der Verwendungsgruppe L 1 und dem Gehalt der Gehaltsstufe 11 der Verwendungsgruppe L PA.
+(5) Für die im Zusammenhang mit den Unterrichtsstunden in der Übungsphase des Schulpraktikums gemäß dem Studienplan durchzuführenden Vor- und Nachbesprechungen gebührt eine Vergütung im Ausmaß von 5 600 S.
+(6) 33 vH der in den Abs. 2, 3 und 5 angeführten Vergütung gelten als Überstundenzuschlag.
+(7) Die Vergütung nach
+- 1. Abs. 4 gebührt für die Betreuung einer Studentengruppe von mindestens vier Studenten. Umfaßt die Gruppe weniger Studenten, so vermindert sich der Vergütungsbetrag um 10 vH je Studenten, um den die Zahl vier unterschritten wird.
+- 2. Abs. 3 und 5 gebührt für die Betreuung einer Studentengruppe von mindestens drei Studenten. Umfaßt die Gruppe weniger Studenten, so vermindert sich der Vergütungsbetrag um 15 vH je Studenten, um den die Zahl drei unterschritten wird.
+Auf die für die Höhe der Vergütung nach den Abs. 4 und 5 maßgebende Zahl der Studenten sind alle Studenten der Gruppe anzurechnen, die zumindest während des gesamten ersten Viertels der Übungsphase des Schulpraktikums tatsächlich an der Übungsphase teilnehmen.
+(8) Die Vergütung nach Abs. 1 gebührt im Verhältnis des Ausmaßes, in dem der Lehrer in der Einführungsphase des Schulpraktikums verwendet wird, zum Gesamtausmaß der Einführungsphase, wenn
+- 1. der Lehrer nicht zur Gänze in der Einführungsphase verwendet wird bzw.
+- 2. die Einführungsphase nur zum Teil im betreffenden Semester liegt.
+Diese Bestimmung ist auf die Vergütungen nach den Abs. 2 und 3 mit der Maßgabe anzuwenden, daß an die Stelle der Einführungsphase der dort umschriebene Teil der Einführungsphase tritt.
+(9) Die Vergütungen nach den Abs. 4, 5 und 7 gebühren im Verhältnis des Ausmaßes, in dem der Lehrer in der Übungsphase des Schulpraktikums verwendet wird, zum Gesamtausmaß der Übungsphase des Schulpraktikums, wenn
+- 1. die Übungsphase des Schulpraktikums weniger als 3 Semesterwochenstunden umfaßt,
+- 2. der Lehrer nur in einem Teil der 3 Semesterwochenstunden in der Übungsphase des Schulpraktikums verwendet wird,
+- 3. die Übungsphase des Schulpraktikums nur zum Teil im betreffenden Semester liegt bzw.
+- 4. der Lehrer nur zum Teil in der Übungsphase des Schulpraktikums verwendet wird.
+(10) Die Vergütungen für Schulpraktika sind semesterweise im nachhinein abzurechnen.
 
 ## § 63
 <!-- {"label":"§ 63","id":"NOR12101774","since":"1985-02-01","amended_by":"BGBl. Nr. 268/1985"} -->
@@ -2458,9 +2494,9 @@ lit. a und Z 3 lit. a des Gehaltsgesetzes 1956 auch dann anzuwenden, wenn der Fa
 ## Art. 7
 <!-- {"label":"Art. 7","id":"NOR12161431","since":"1985-09-01"} -->
 
-Artikel VII
-(Anm.: Zu den §§ 55 und 56 des Gehaltsgesetzes 1956, BGBl. Nr. 54)
-Sind die Beträge, die sich gemäß Art. V Abs. 2 ... für die monatlichen Bezüge ergeben, nicht durch volle Schillingbeträge teilbar, so sind Restbeträge von weniger als 50 g zu vernachlässigen und Restbeträge von 50 g und mehr auf volle Schillingbeträge aufzurunden.
+**Artikel VII**
+**(Anm.: aus BGBl. Nr. 387/1986, zu § 62a Abs. 2, 3 und 5, BGBl. Nr. 54/1956)**
+Auf die Vergütung nach § 62a Abs. 2, 3 und 5 des Gehaltsgesetzes 1956 sind die für die nebengebührenzulagenrechtliche Behandlung der Mehrdienstleistungsvergütung gemäß § 61 des Gehaltsgesetzes 1956 maßgebenden Bestimmungen des Nebengebührenzulagengesetzes, BGBl. Nr. 485/1971, sinngemäß anzuwenden.
 
 ## Art. 8
 <!-- {"label":"Art. 8","id":"NOR12161416","since":"1985-09-01"} -->
