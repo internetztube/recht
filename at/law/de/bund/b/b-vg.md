@@ -399,17 +399,18 @@ Artikel 47. (1) Das verfassungsmäßige Zustandekommen der Bundesgesetze wird du
 Artikel 48. Bundesgesetze und die in Artikel 50 bezeichneten Staatsverträge werden mit Berufung auf den Beschluß des Nationalrates, Bundesgesetze, die auf einer Volksabstimmung beruhen, mit Berufung auf das Ergebnis der Volksabstimmung kundgemacht.
 
 ## Art. 49
-<!-- {"label":"Art. 49","id":"NOR12002723","since":"1945-12-19","amended_by":"StGBl. Nr. 4/1945"} -->
+<!-- {"label":"Art. 49","id":"NOR12006362","since":"1964-04-07","amended_by":"BGBl. Nr. 59/1964"} -->
 
-Artikel 49. (1) Die Bundesgesetze und die in Artikel 50 bezeichneten Staatsverträge sind vom Bundeskanzler im Bundesgesetzblatt kundzumachen. Ihre verbindende Kraft beginnt, wenn nicht ausdrücklich anderes bestimmt ist, nach Ablauf des Tages, an dem das Stück des Bundesgesetzblattes, das die Kundmachung enthält, herausgegeben und versendet wird, und erstreckt sich, wenn nicht ausdrücklich anderes bestimmt ist, auf das gesamte Bundesgebiet.
+Artikel 49. (1) Die Bundesgesetze und die in Artikel 50 bezeichneten Staatsverträge sind vom Bundeskanzler im Bundesgesetzblatt kundzumachen. Ihre verbindende Kraft beginnt, wenn nicht ausdrücklich anderes bestimmt ist, nach Ablauf des Tages, an dem das Stück des Bundesgesetzblattes, das die Kundmachung enthält, herausgegeben und versendet wird, und erstreckt sich, wenn nicht ausdrücklich anderes bestimmt ist, auf das gesamte Bundesgebiet; dies gilt jedoch nicht für Staatsverträge, die durch Erlassung von Gesetzen zu erfüllen sind (Artikel 50 Absatz 2).
 (2) Über das Bundesgesetzblatt ergeht ein besonderes Bundesgesetz.
 
 ## Art. 50
-<!-- {"label":"Art. 50","id":"NOR12002724","since":"1945-12-19","amended_by":"StGBl. Nr. 4/1945"} -->
+<!-- {"label":"Art. 50","id":"NOR12006363","since":"1964-04-07","amended_by":"BGBl. Nr. 59/1964"} -->
 
 **E. Mitwirkung des Nationalrates und des Bundesrates an der Vollziehung des Bundes.**
-Artikel 50. (1) Alle politischen Staatsverträge, andere nur, sofern sie gesetzändernden Inhalt haben, bedürfen zu ihrer Gültigkeit der Genehmigung durch den Nationalrat.
-(2) Auf Beschlüsse des Nationalrates über die Genehmigung von Staatsverträgen werden die Bestimmungen des Artikels 42, Absatz 1 bis 4, und, wenn durch den Staatsvertrag ein Verfassungsgesetz geändert wird, die Bestimmungen des Artikels 44, Absatz 1 sinngemäß angewendet.
+Artikel 50. (1) Politische Staatsverträge, andere nur, sofern sie gesetzändernden oder gesetzesergänzenden Inhalt haben, dürfen nur mit Genehmigung des Nationalrates abgeschlossen werden.
+(2) Anläßlich der Genehmigung eines unter Absatz 1 fallenden Staatsvertrages kann der Nationalrat beschließen, daß dieser Staatsvertrag durch Erlassung von Gesetzen zu erfüllen ist.
+(3) Auf Beschlüsse des Nationalrates nach Absatz 1 und Absatz 2 sind die Bestimmungen des Artikels 42 Absatz 1 bis 4 und, wenn durch den Staatsvertrag Verfassungsrecht geändert oder ergänzt wird, die Bestimmungen des Artikels 44 Absatz 1 sinngemäß anzuwenden; in einem gemäß Absatz 1 gefaßten Genehmigungsbeschluß sind solche Staatsverträge oder solche in Staatsverträgen enthaltene Bestimmungen ausdrücklich als “verfassungsändernd” zu bezeichnen.
 
 ## Art. 51
 <!-- {"label":"Art. 51","id":"NOR12006073","since":"1961-07-01","amended_by":"BGBl. Nr. 155/1961"} -->
@@ -509,9 +510,9 @@ Artikel 64. (1) Wenn der Bundespräsident verhindert oder wenn seine Stelle daue
 (2) Im Fall der dauernden Erledigung der Stelle des Bundespräsidenten hat die Bundesregierung sofort die Wahl des neuen Bundespräsidenten anzuordnen und der Bundeskanzler nach erfolgter Wahl die Bundesversammlung unverzüglich zur Angelobung des Bundespräsidenten einzuberufen.
 
 ## Art. 65
-<!-- {"label":"Art. 65","id":"NOR12002739","since":"1945-12-19","amended_by":"StGBl. Nr. 4/1945"} -->
+<!-- {"label":"Art. 65","id":"NOR12006364","since":"1964-04-07","amended_by":"BGBl. Nr. 59/1964"} -->
 
-Artikel 65. (1) Der Bundespräsident vertritt die Republik nach außen, empfängt und beglaubigt die Gesandten, genehmigt die Bestellung der fremden Konsuln, bestellt die konsularischen Vertreter der Republik im Ausland und schließt die Staatsverträge ab.
+Artikel 65. (1) Der Bundespräsident vertritt die Republik nach außen, empfängt und beglaubigt die Gesandten, genehmigt die Bestellung der fremden Konsuln, bestellt die konsularischen Vertreter der Republik im Ausland und schließt die Staatsverträge ab. Er kann anläßlich des Abschlusses eines nicht unter Artikel 50 fallenden Staatsvertrages anordnen, daß dieser Staatsvertrag durch Erlassung von Verordnungen zu erfüllen ist.
 (2) Weiter stehen ihm - außer den ihm nach anderen Bestimmungen dieser Verfassung übertragenen Befugnissen - zu:
 - a) die Ernennung der Bundesangestellten, einschließlich der Offiziere, und der sonstigen Bundesfunktionäre, die Verleihung von Amtstiteln an solche;
 - b) die Schaffung und Verleihung von Berufstiteln;
@@ -520,10 +521,10 @@ Artikel 65. (1) Der Bundespräsident vertritt die Republik nach außen, empfäng
 (3) Inwieweit dem Bundespräsidenten außerdem noch Befugnisse hinsichtlich Gewährung von Ehrenrechten, außerordentlichen Zuwendungen, Zulagen und Versorgungsgenüssen, Ernennungs- oder Bestätigungsrechten und sonstigen Befugnissen in Personalangelegenheiten zustehen, bestimmen besondere Gesetze.
 
 ## Art. 66
-<!-- {"label":"Art. 66","id":"NOR12002740","since":"1945-12-19","amended_by":"StGBl. Nr. 4/1945"} -->
+<!-- {"label":"Art. 66","id":"NOR12006365","since":"1964-04-07","amended_by":"BGBl. Nr. 59/1964"} -->
 
 Artikel 66. (1) Der Bundespräsident kann das ihm zustehende Recht der Ernennung von Bundesangestellten bestimmter Kategorien den zuständigen Mitgliedern der Bundesregierung übertragen.
-(2) Der Bundespräsident kann zum Abschluß bestimmter Kategorien von Staatsverträgen, die nicht unter die Bestimmung des Artikels 50 fallen, die Bundesregierung oder die zuständigen Mitglieder der Bundesregierung ermächtigen.
+(2) Der Bundespräsident kann zum Abschluß bestimmter Kategorien von Staatsverträgen, die nicht unter die Bestimmung des Artikels 50 fallen, die Bundesregierung oder die zuständigen Mitglieder der Bundesregierung ermächtigen; eine solche Ermächtigung erstreckt sich auch auf die Befugnis zu Anordnungen nach Artikel 65 Absatz 1 zweiter Satz.
 
 ## Art. 67
 <!-- {"label":"Art. 67","id":"NOR12002741","since":"1945-12-19","amended_by":"StGBl. Nr. 4/1945"} -->
@@ -701,12 +702,13 @@ Artikel 88. (1) In der Gerichtsverfassung wird eine Altersgrenze bestimmt, nach 
 (3) Die zeitweise Enthebung der Richter vom Amt darf nur durch Verfügung des Gerichtsvorstandes oder der höheren Gerichtsbehörde bei gleichzeitiger Verweisung der Sache an das zuständige Gericht stattfinden.
 
 ## Art. 89
-<!-- {"label":"Art. 89","id":"NOR12002763","since":"1945-12-19","amended_by":"StGBl. Nr. 4/1945"} -->
+<!-- {"label":"Art. 89","id":"NOR12006366","since":"1964-04-07","amended_by":"BGBl. Nr. 59/1964"} -->
 
 Artikel 89. (1) Die Prüfung der Gültigkeit gehörig kundgemachter Gesetze steht den Gerichten nicht zu.
 (2) Hat ein Gericht gegen die Anwendung einer Verordnung aus dem Grund der Gesetzwidrigkeit Bedenken, so hat es das Verfahren zu unterbrechen und den Antrag auf Aufhebung dieser Verordnung beim Verfassungsgerichtshof zu stellen.
 (3) Ist die vom Gericht anzuwendende Verordnung bereits außer Kraft getreten, so hat der Antrag des Gerichtes die Entscheidung zu begehren, daß die Verordnung gesetzwidrig war.
 (4) Ist die vom Gericht anzuwendende Verordnung durch ein Erkenntnis des Verfassungsgerichtshofes aus dem Grunde der Gesetzwidrigkeit aufgehoben worden, so ist das Gericht, ohne den im Absatz 3 bezeichneten Antrag zu stellen, an die Rechtsanschauung des Verfassungsgerichtshofes gebunden.
+(5) Die Absätze 2 bis 4 sind auf Staatsverträge, die ohne Genehmigung des Nationalrates gemäß Artikel 50 abgeschlossen worden sind, nach Maßgabe des Artikels 140a sinngemäß anzuwenden.
 
 ## Art. 90
 <!-- {"label":"Art. 90","id":"NOR12002764","since":"1945-12-19","amended_by":"StGBl. Nr. 4/1945"} -->
@@ -1139,6 +1141,13 @@ er ist vom Antragsteller sofort der zuständigen Landesregierung oder der Bundes
 (4) Wird durch ein Erkenntnis des Verfassungsgerichtshofes ein Gesetz oder ein Teil eines solchen als verfassungswidrig aufgehoben, so treten mit dem Tag des Inkrafttretens der Aufhebung, falls das Erkenntnis nicht anderes ausspricht, die gesetzlichen Bestimmungen wieder in Wirksamkeit, die durch das vom Verfassungsgerichtshof als verfassungswidrig erkannte Gesetz aufgehoben worden waren. In der Kundmachung über die Aufhebung des Gesetzes ist auch zu verlautbaren, ob und welche gesetzlichen Bestimmungen wieder in Kraft treten.
 (5) Das Finanz-Verfassungsgesetz bestimmt, inwiefern Landtagsbeschlüsse über Landeszuschläge zu den Bundessteuern beim Verfassungsgerichtshof angefochten werden können und welche rechtlichen Wirkungen mit einem Erkenntnis des Verfassungsgerichtshofes, das die Aufhebung eines solchen Landtagsbeschlusses oder eines Landesgesetzes über Landes- oder Gemeindeabgaben ausspricht, verbunden sind.
 (6) Die Bestimmung des Artikels 89 Absatz 1 gilt nicht für die Prüfung der Verfassungsmäßigkeit von Gesetzen durch den Verfassungsgerichtshof.
+
+## Art. 140a
+<!-- {"label":"Art. 140a","id":"NOR12006428","since":"1964-04-07","amended_by":"BGBl. Nr. 59/1964"} -->
+
+Artikel 140a. (1) Der Verfassungsgerichtshof erkennt über die Rechtswidrigkeit von Staatsverträgen. Dabei ist auf die mit Genehmigung des Nationalrates gemäß Artikel 50 abgeschlossenen Staatsverträge Artikel 140, auf alle anderen Staatsverträge
+Artikel 139 entsprechend mit der Maßgabe anzuwenden, daß Staatsverträge, deren Gesetz- oder Verfassungswidrigkeit der Verfassungsgerichtshof feststellt, vom Tage der Kundmachung des Erkenntnisses an von den zu ihrer Vollziehung berufenen Organen nicht anzuwenden sind, wenn der Verfassungsgerichtshof nicht eine Frist bestimmt, innerhalb welcher ein solcher Staatsvertrag weiter anzuwenden ist. Diese Frist darf bei den im Artikel 50 bezeichneten Staatsverträgen zwei Jahre, bei allen anderen Staatsverträgen ein Jahr nicht überschreiten.
+(2) Stellt der Verfassungsgerichtshof die Gesetz- oder Verfassungswidrigkeit eines Staatsvertrages fest, der durch Erlassung von Gesetzen oder Verordnungen zu erfüllen ist, so erlischt die Wirksamkeit des Beschlusses nach Artikel 50 Absatz 2 oder der Anordnung nach Artikel 65 Absatz 1 zweiter Satz.
 
 ## Art. 141
 <!-- {"label":"Art. 141","id":"NOR12005859","since":"1958-02-07","amended_by":"BGBl. Nr. 12/1958"} -->
