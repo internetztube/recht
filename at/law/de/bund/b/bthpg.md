@@ -413,7 +413,7 @@ erforderliche Zeitraum bereits verstrichen, so sind der Bundestheaterbedienstete
 - 2. 40% der Ruhegenußermittlungsgrundlage nach Abs. 3 nicht unterschreiten.
 
 ## § 18f
-<!-- {"label":"§ 18f","id":"NOR40043476","since":"2003-08-21","amended_by":"BGBl. I Nr. 71/2003"} -->
+<!-- {"label":"§ 18f","id":"NOR40049077","since":"2003-12-01","amended_by":"BGBl. I Nr. 130/2003"} -->
 
 § 18f. (1) Ist der Ruhegenuß höher als der Vergleichsruhegenuß, gebührt keine Erhöhung des Ruhegenusses nach den Abs. 3 oder 4.
 (2) Ist der Vergleichsruhegenuß höher als der Ruhegenuß, ist die in den Abs. 3 oder 4 vorgesehene Vergleichsberechnung durchzuführen. Ergibt diese Vergleichsberechnung einen Erhöhungsbetrag, ist der Ruhegenuß um diesen Erhöhungsbetrag zu erhöhen.
@@ -426,7 +426,7 @@ erforderliche Zeitraum bereits verstrichen, so sind der Bundestheaterbedienstete
 - 1. Vom Vergleichsruhegenuß ist zunächst der Betrag von 508,7 Euro abzuziehen und das Resultat durch die Zahl 21 802 zu dividieren.
 - 2. Das Ergebnis dieser Division ist auf drei Stellen zu runden und von der Zahl 1 abzuziehen.
 - 3. Ist der Ruhegenuß niedriger als das Produkt des Vergleichsruhegenusses mit der sich aus Z 2 ergebenden Zahl, so entspricht der Erhöhungsbetrag dieser Differenz. Andernfalls gebührt kein Erhöhungsbetrag.
-(5) Die Bundesregierung hat zur Vermeidung unverhältnismäßiger Härten jedes Jahr für das folgende Kalenderjahr mit Verordnung einen Anpassungsfaktor festzusetzen, um den die Beträge für die Grenzen gemäß Abs. 3 und 4 und der Divisor in Abs. 4 Z 1 anzupassen sind. Die Höhe des Anpassungsfaktors hat sich am Anpassungsfaktor gemäß § 108f ASVG zu orientieren. Der Anpassungsfaktor ist erstmals für das Jahr 2004 festzusetzen.
+(5) Die in den Abs. 3 und 4 genannten Beträge sowie der Divisor in Abs. 4 Z 1 sind mit dem jeweiligen Anpassungsfaktor gemäß § 108 Abs. 5 und § 108f ASVG zu vervielfachen.
 
 ## § 18g
 <!-- {"label":"§ 18g","id":"NOR40035034","since":"2002-08-10","amended_by":"BGBl. I Nr. 119/2002"} -->
