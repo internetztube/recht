@@ -269,10 +269,11 @@ Zuständigkeit
 § 21. Verweise in diesem Bundesgesetz auf andere Rechtsvorschriften sind als Verweis auf die jeweils geltende Fassung zu verstehen.
 
 ## § 22
-<!-- {"label":"§ 22","id":"NOR12139746","since":"1996-08-21"} -->
+<!-- {"label":"§ 22","id":"NOR40022985","since":"2001-08-11","amended_by":"BGBl. I Nr. 108/2001"} -->
 
-Aufhebung von Rechtsvorschriften
-§ 22. Mit dem Inkrafttreten dieses Bundesgesetzes wird das Rebenverkehrsgesetz, BGBl. Nr. 108/1948, zuletzt geändert durch das Bundesgesetz BGBl. Nr. 502/1974, aufgehoben.
+**In-Kraft-Treten und Außer-Kraft-Treten von Rechtsvorschriften**
+§ 22. (1) Mit dem Inkrafttreten dieses Bundesgesetzes wird das Rebenverkehrsgesetz, BGBl. Nr. 108/1948, zuletzt geändert durch das Bundesgesetz BGBl. Nr. 502/1974, aufgehoben.
+(2) § 19 Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 108/2001 tritt mit 1. Jänner 2002 in Kraft.
 
 ## § 23
 <!-- {"label":"§ 23","id":"NOR12139747","since":"1996-08-21"} -->
