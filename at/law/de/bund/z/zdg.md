@@ -401,10 +401,10 @@ Soweit nicht ausdrücklich anderes bestimmt ist, sind Geldleistungen an den Zivi
 (3) Erstreckt sich der Anspruch nach Abs. 2 nur auf Bruchteile eines Monats, so steht er dem Zivildienstleistenden für jeden Kalendertag mit je einem Dreißigstel dieser Bruchteile zu. Das gilt jedoch nicht, wenn der Zivildienst bis längstens zum 5. des Monats angetreten wird, für die zwischen dem ersten und dem fünften liegenden Tage. In diesem Fall gebührt der Anspruch auch für diese Tage.
 
 ## § 26
-<!-- {"label":"§ 26","id":"NOR12064616","since":"1994-06-01","amended_by":"BGBl. Nr. 187/1994"} -->
+<!-- {"label":"§ 26","id":"NOR40021220","since":"2002-01-01","amended_by":"BGBl. I Nr. 98/2001"} -->
 
 § 26. (1) Die jeweilige Höhe und der Zeitpunkt des Wirksamwerdens einer durch die Bindung an das Gehalt eines Beamten eingetretenen Änderungen der in § 25a Abs. 2 festgelegten Vergütungen sind durch Verordnung des Bundesministers für Inneres festzustellen.
-(2) Sofern bei der Berechnung nach Abs. 1 ein Betrag nicht auf einen vollen Schillingbetrag lautet, sind Bruchteile dieses Betrages auf den nächsten vollen Schillingbetrag aufzurunden.
+(2) Sofern bei der Berechnung nach Abs. 1 ein Betrag nicht auf einen vollen 10-Cent-Betrag lautet, sind Bruchteile dieses Betrages auf den nächsten vollen 10-Cent-Betrag aufzurunden.
 
 ## § 27
 <!-- {"label":"§ 27","id":"NOR40014282","since":"2001-01-01","amended_by":"BGBl. I Nr. 133/2000"} -->
@@ -415,14 +415,14 @@ Soweit nicht ausdrücklich anderes bestimmt ist, sind Geldleistungen an den Zivi
 (2) Dauern die täglichen Fahrten des Zivildienstleistenden nach Abs.1 Z1 nicht mehr als zwei Stunden, so hat der Zivildienstleistende die eigene Wohnung zu benützen. In diesem Falle gebührt ihm eine Fahrtkostenvergütung nach §31 Abs.1 Z7.
 
 ## § 28
-<!-- {"label":"§ 28","id":"NOR40014285","since":"2001-01-01","amended_by":"BGBl. I Nr. 133/2000"} -->
+<!-- {"label":"§ 28","id":"NOR40021221","since":"2002-01-01","amended_by":"BGBl. I Nr. 98/2001"} -->
 
 § 28. (1) Die Rechtsträger der Einrichtungen haben dafür Sorge zu tragen, dass die Zivildienstleistenden angemessen verpflegt werden, sie die für die Leistung des Zivildienstes erforderliche Ausbildung, Bekleidung samt deren Reinigung erhalten, die Beiträge für Kranken- und Unfallversicherung im Umfang der nach dem Allgemeinen Sozialversicherungsgesetz - ASVG, BGBl. Nr. 189/1955, vorgesehenen Leistungen entrichtet werden und ihnen die Pauschalvergütung gemäß § 25a geleistet wird.
-(2) Die Rechtsträger der Einrichtungen haben dem Bund eine monatliche Vergütung von 3 000 S je Zivildienstleistendem zu leisten.
+(2) Die Rechtsträger der Einrichtungen haben dem Bund eine monatliche Vergütung von 218 Euro je Zivildienstleistendem zu leisten.
 (3) Rechtsträger von Einrichtungen, die Dienstleistungen im Rettungswesen, in der Katastrophenhilfe, in der Sozial- und Behindertenhilfe, in der Altenbetreuung, in der Krankenbetreuung, in der Betreuung von Drogenabhängigen, Vertriebenen, Asylwerbern und Flüchtlingen sowie von Menschen in Schubhaft erbringen, sind von der Vergütungsleistung nach Abs. 2 ausgenommen, es sei denn, es handelt sich um eine Einrichtung einer Gebietskörperschaft oder eines Rechtsträgers, den eine Gebietskörperschaft durch finanzielle oder sonstige wirtschaftliche oder organisatorische Maßnahmen beherrscht. Als solche Beherrschung gilt nicht, wenn der Rechtsträger die Dienstleistung - ohne sonst an die Gebietskörperschaft gebunden zu sein - für diese auf Grund eines Vertrages erbringt.
 (4) Der Bund hat den nach Abs. 3 begünstigten Rechtsträgern ein Zivildienstgeld auszuzahlen. Dieses beträgt je Zivildienstleistendem und Monat für Dienst
-- 1. im Rettungswesen und in der Katastrophenhilfe 6 000 S und
-- 2. in der Sozial- und Behindertenhilfe, in der Altenbetreuung, in der Krankenbetreuung, in der Betreuung von Drogenabhängigen, von Vertriebenen, Asylwerbern und Flüchtlingen sowie von Menschen in Schubhaft 3 000 S.
+- 1. im Rettungswesen und in der Katastrophenhilfe 436 Euro und
+- 2. in der Sozial- und Behindertenhilfe, in der Altenbetreuung, in der Krankenbetreuung, in der Betreuung von Drogenabhängigen, von Vertriebenen, Asylwerbern und Flüchtlingen sowie von Menschen in Schubhaft 218 Euro.
 (5) Wird der Zivildienst nur während Bruchteilen eines Monats geleistet, so gebührt für jeden Kalendertag ein Dreißigstel der in Abs. 2 und 4 genannten Beträge. Keine Verpflichtungen bestehen für Zeiten, die in den Zivildienst nicht eingerechnet werden. Vom Bund gemäß Abs. 4 geleistete Beträge sind entsprechend zurückzuzahlen.
 
 ## § 28a
@@ -790,27 +790,27 @@ Name, Geburtsdatum, Sozialversicherungsnummer, Geburtsort und Adresse des Zivild
 §60. Wer der Zuweisung zu einer Einrichtung im Rahmen des ordentlichen Zivildienstes länger als 30 Tage oder der Zuweisung im Rahmen des außerordentlichen Zivildienstes länger als acht Tage nicht Folge leistet, ist, sofern nicht der Tatbestand des §58 Abs.1 vorliegt, mit Freiheitsstrafe bis zu sechs Monaten oder Geldstrafe bis zu 360 Tagsätzen zu bestrafen.
 
 ## § 61
-<!-- {"label":"§ 61","id":"NOR12064631","since":"1994-03-11","amended_by":"BGBl. Nr. 187/1994"} -->
+<!-- {"label":"§ 61","id":"NOR40021222","since":"2002-01-01","amended_by":"BGBl. I Nr. 98/2001"} -->
 
-Verwaltungsübertretungen
-§ 61. Wer vorsätzlich den ihm zugewiesenen Dienst verläßt oder ihm fernbleibt und sich dadurch wenigstens fahrlässig dem Dienst für länger als 30 Tage entzieht, begeht, sofern nicht der Tatbestand des § 58 Abs. 2 vorliegt, eine Verwaltungsübertretung und ist hiefür von der Bezirksverwaltungsbehörde mit Geldstrafe bis zu 30 000 S, im Falle der Uneinbringlichkeit mit Ersatzfreiheitsstrafe bis zu sechs Wochen, oder mit Freiheitsstrafe bis zu sechs Wochen zu bestrafen. Überwiegen erschwerende Umstände beträchtlich, so kann auch neben einer Freiheitsstrafe eine Geldstrafe verhängt werden.
+**Verwaltungsübertretungen**
+§61. Wer vorsätzlich den ihm zugewiesenen Dienst verläßt oder ihm fernbleibt und sich dadurch wenigstens fahrlässig dem Dienst für länger als 30 Tage entzieht, begeht, sofern nicht der Tatbestand des §58 Abs.2 vorliegt, eine Verwaltungsübertretung und ist hiefür von der Bezirksverwaltungsbehörde mit Geldstrafe bis zu 2 180 Euro, im Falle der Uneinbringlichkeit mit Ersatzfreiheitsstrafe bis zu sechs Wochen, oder mit Freiheitsstrafe bis zu sechs Wochen zu bestrafen. Überwiegen erschwerende Umstände beträchtlich, so kann auch neben einer Freiheitsstrafe eine Geldstrafe verhängt werden.
 
 ## § 62
-<!-- {"label":"§ 62","id":"NOR12062079","since":"1988-12-01","amended_by":"BGBl. Nr. 598/1988"} -->
+<!-- {"label":"§ 62","id":"NOR40021223","since":"2002-01-01","amended_by":"BGBl. I Nr. 98/2001"} -->
 
-§ 62. (1) Wer in der Absicht, sich dem Zivildienst zu entziehen, vorsätzlich seine gänzliche oder teilweise Dienstuntauglichkeit herbeiführt, begeht, wenn er sich dadurch wenigstens fahrlässig seinem Dienst für länger als 30 Tage entzieht und sofern nicht der Tatbestand des § 59 Abs. 1 vorliegt, eine Verwaltungsübertretung und ist hiefür von der Bezirksverwaltungsbehörde mit Geldstrafe bis zu 30 000 S, im Falle der Uneinbringlichkeit mit Ersatzfreiheitsstrafe bis zu sechs Wochen, oder mit Freiheitsstrafe bis zu sechs Wochen zu bestrafen. Überwiegen erschwerende Umstände beträchtlich, so kann auch neben einer Freiheitsstrafe eine Geldstrafe verhängt werden.
-(2) Wer sich durch grobe Täuschung über Tatsachen, insbesondere durch Vortäuschen gänzlicher oder teilweiser Dienstuntauglichkeit, wenigstens fahrlässig seinem Zivildienst für länger als 30 Tage entzieht, begeht, sofern nicht der Tatbestand des § 59 Abs. 2 vorliegt, eine Verwaltungsübertretung und ist hiefür von der Bezirksverwaltungsbehörde mit Geldstrafe bis zu 30 000 S, im Falle der Uneinbringlichkeit mit Ersatzfreiheitsstrafe bis zu sechs Wochen, oder mit Freiheitsstrafe bis zu sechs Wochen zu bestrafen. Überwiegen erschwerende Umstände beträchtlich, so kann auch neben einer Freiheitsstrafe eine Geldstrafe verhängt werden.
+§ 62. (1) Wer in der Absicht, sich dem Zivildienst zu entziehen, vorsätzlich seine gänzliche oder teilweise Dienstuntauglichkeit herbeiführt, begeht, wenn er sich dadurch wenigstens fahrlässig seinem Dienst für länger als 30 Tage entzieht und sofern nicht der Tatbestand des § 59 Abs. 1 vorliegt, eine Verwaltungsübertretung und ist hiefür von der Bezirksverwaltungsbehörde mit Geldstrafe bis zu 2 180 Euro, im Falle der Uneinbringlichkeit mit Ersatzfreiheitsstrafe bis zu sechs Wochen, oder mit Freiheitsstrafe bis zu sechs Wochen zu bestrafen. Überwiegen erschwerende Umstände beträchtlich, so kann auch neben einer Freiheitsstrafe eine Geldstrafe verhängt werden.
+(2) Wer sich durch grobe Täuschung über Tatsachen, insbesondere durch Vortäuschen gänzlicher oder teilweiser Dienstuntauglichkeit, wenigstens fahrlässig seinem Zivildienst für länger als 30 Tage entzieht, begeht, sofern nicht der Tatbestand des § 59 Abs. 2 vorliegt, eine Verwaltungsübertretung und ist hiefür von der Bezirksverwaltungsbehörde mit Geldstrafe bis zu 2 180 Euro, im Falle der Uneinbringlichkeit mit Ersatzfreiheitsstrafe bis zu sechs Wochen, oder mit Freiheitsstrafe bis zu sechs Wochen zu bestrafen. Überwiegen erschwerende Umstände beträchtlich, so kann auch neben einer Freiheitsstrafe eine Geldstrafe verhängt werden.
 
 ## § 63
-<!-- {"label":"§ 63","id":"NOR12062080","since":"1988-12-01","amended_by":"BGBl. Nr. 598/1988"} -->
+<!-- {"label":"§ 63","id":"NOR40021224","since":"2002-01-01","amended_by":"BGBl. I Nr. 98/2001"} -->
 
-§ 63. Wer vorsätzlich der Zuweisung zu einer Einrichtung nicht Folge leistet, den ihm zugewiesenen Dienst verläßt oder ihm fernbleibt oder sich auf die in den §§ 61 oder 62 angeführte Weise dem Zivildienst zu entziehen sucht, begeht, sofern nicht die Tatbestände der §§ 58 bis 62 vorliegen, eine Verwaltungsübertretung und ist hiefür von der Bezirksverwaltungsbehörde mit Geldstrafe bis zu 20 000 S, im Falle der Uneinbringlichkeit mit Ersatzfreiheitsstrafe bis zu vier Wochen zu bestrafen.
+§ 63. Wer vorsätzlich der Zuweisung zu einer Einrichtung nicht Folge leistet, den ihm zugewiesenen Dienst verläßt oder ihm fernbleibt oder sich auf die in den §§ 61 oder 62 angeführte Weise dem Zivildienst zu entziehen sucht, begeht, sofern nicht die Tatbestände der §§ 58 bis 62 vorliegen, eine Verwaltungsübertretung und ist hiefür von der Bezirksverwaltungsbehörde mit Geldstrafe bis zu 1 450 Euro, im Falle der Uneinbringlichkeit mit Ersatzfreiheitsstrafe bis zu vier Wochen zu bestrafen.
 
 ## § 64
-<!-- {"label":"§ 64","id":"NOR12062102","since":"1988-12-01","amended_by":"BGBl. Nr. 598/1988"} -->
+<!-- {"label":"§ 64","id":"NOR40021229","since":"2002-01-01","amended_by":"BGBl. I Nr. 98/2001"} -->
 
-Nichtbefolgen einer Weisung
-§ 64. (1) Wer als Zivildienstleistender vorsätzlich eine dienstliche Weisung seines Vorgesetzten nicht befolgt, begeht eine Verwaltungsübertretung und ist hiefür von der Bezirksverwaltungsbehörde mit Geldstrafe bis zu 20 000 S, im Falle der Uneinbringlichkeit mit Ersatzfreiheitsstrafe bis zu vier Wochen zu bestrafen.
+**Nichtbefolgen einer Weisung**
+§ 64. (1) Wer als Zivildienstleistender vorsätzlich eine dienstliche Weisung seines Vorgesetzten nicht befolgt, begeht eine Verwaltungsübertretung und ist hiefür von der Bezirksverwaltungsbehörde mit Geldstrafe bis zu 1 450 Euro, im Falle der Uneinbringlichkeit mit Ersatzfreiheitsstrafe bis zu vier Wochen zu bestrafen.
 (2) Eine Handlung nach Abs. 1 bleibt straflos, wenn die Weisung
 - 1. die Menschenwürde verletzt,
 - 2. von einer unzuständigen Person oder Stelle ausgegangen ist,
@@ -820,36 +820,36 @@ Nichtbefolgen einer Weisung
 - 6. die Begehung einer gerichtlich strafbaren Handlung anordnet.
 
 ## § 65
-<!-- {"label":"§ 65","id":"NOR40014322","since":"2001-01-01","amended_by":"BGBl. I Nr. 133/2000"} -->
+<!-- {"label":"§ 65","id":"NOR40021231","since":"2002-01-01","amended_by":"BGBl. I Nr. 98/2001"} -->
 
-§ 65. Ein Zivildienstleistender, der sonst eine der in den §§ 8a Abs. 4, 22, 23 und 23c festgelegten Dienstpflichten verletzt, begeht eine Verwaltungsübertretung und ist hiefür von der Bezirksverwaltungsbehörde mit Geldstrafe bis zu 5 000 S, im Falle der Uneinbringlichkeit mit Ersatzfreiheitsstrafe bis zu zwei Wochen zu bestrafen.
+§ 65. Ein Zivildienstleistender, der sonst eine der in den §§ 8a Abs. 4, 22, 23 und 23c festgelegten Dienstpflichten verletzt, begeht eine Verwaltungsübertretung und ist hiefür von der Bezirksverwaltungsbehörde mit Geldstrafe bis zu 360 Euro, im Falle der Uneinbringlichkeit mit Ersatzfreiheitsstrafe bis zu zwei Wochen zu bestrafen.
 
 ## § 66
-<!-- {"label":"§ 66","id":"NOR12065706","since":"1997-01-01","amended_by":"BGBl. Nr. 788/1996"} -->
+<!-- {"label":"§ 66","id":"NOR40021232","since":"2002-01-01","amended_by":"BGBl. I Nr. 98/2001"} -->
 
-§ 66. Ein Zivildienstpflichtiger, der eine Meldung nach den §§ 13 Abs. 4, 13a Abs. 2, 19a Abs. 5 oder 56 unterläßt, begeht eine Verwaltungsübertretung und ist hiefür von der Bezirksverwaltungsbehörde mit Geldstrafe bis zu 5 000 S, im Falle der Uneinbringlichkeit mit Ersatzfreiheitsstrafe bis zu zwei Wochen zu bestrafen.
+§66. Ein Zivildienstpflichtiger, der eine Meldung nach den §§13 Abs.4, 13a Abs.2, 19a Abs.5 oder 56 unterläßt, begeht eine Verwaltungsübertretung und ist hiefür von der Bezirksverwaltungsbehörde mit Geldstrafe bis zu 360 Euro, im Falle der Uneinbringlichkeit mit Ersatzfreiheitsstrafe bis zu zwei Wochen zu bestrafen.
 
 ## § 67
-<!-- {"label":"§ 67","id":"NOR40014323","since":"2001-01-01","amended_by":"BGBl. I Nr. 133/2000"} -->
+<!-- {"label":"§ 67","id":"NOR40021233","since":"2002-01-01","amended_by":"BGBl. I Nr. 98/2001"} -->
 
-§ 67. Die Verletzung der den Rechtsträgern der Einrichtungen in den §§ 8a Abs. 3, 28 Abs. 1 und 32 Abs. 1 sowie in den §§ 38 bis 40 auferlegten Pflichten bildet eine Verwaltungsübertretung, die von der Bezirksverwaltungsbehörde mit Geldstrafe bis zu 15 000 S, im Falle der Uneinbringlichkeit mit Ersatzfreiheitsstrafe bis zu vier Wochen zu ahnden ist.
+§ 67. Die Verletzung der den Rechtsträgern der Einrichtungen in den §§ 8a Abs. 3, 28 Abs. 1 und 32 Abs. 1 sowie in den §§ 38 bis 40 auferlegten Pflichten bildet eine Verwaltungsübertretung, die von der Bezirksverwaltungsbehörde mit Geldstrafe bis zu 1 090 Euro, im Falle der Uneinbringlichkeit mit Ersatzfreiheitsstrafe bis zu vier Wochen zu ahnden ist.
 
 ## § 68
-<!-- {"label":"§ 68","id":"NOR12062106","since":"1988-12-01","amended_by":"BGBl. Nr. 598/1988"} -->
+<!-- {"label":"§ 68","id":"NOR40021234","since":"2002-01-01","amended_by":"BGBl. I Nr. 98/2001"} -->
 
-§ 68. (1) Der Vorgesetzte des Zivildienstleistenden, der die ihm nach § 38 Abs. 6 obliegenden Pflichten verletzt, begeht eine Verwaltungsübertretung und ist hiefür von der Bezirksverwaltungsbehörde mit Geldstrafe bis zu 20 000 S, im Falle der Uneinbringlichkeit mit Ersatzfreiheitsstrafe bis zu vier Wochen zu bestrafen.
-(2) Der Vorgesetzte des Zivildienstleistenden, der die Meldung nach § 39 Abs. 2 unterläßt, begeht eine Verwaltungsübertretung und ist hiefür von der Bezirksverwaltungsbehörde mit Geldstrafe bis zu 5 000 S, im Falle der Uneinbringlichkeit mit Ersatzfreiheitsstrafe bis zu zwei Wochen zu bestrafen.
+§ 68. (1) Der Vorgesetzte des Zivildienstleistenden, der die ihm nach § 38 Abs. 6 obliegenden Pflichten verletzt, begeht eine Verwaltungsübertretung und ist hiefür von der Bezirksverwaltungsbehörde mit Geldstrafe bis zu 1 450 Euro, im Falle der Uneinbringlichkeit mit Ersatzfreiheitsstrafe bis zu vier Wochen zu bestrafen.
+(2) Der Vorgesetzte des Zivildienstleistenden, der die Meldung nach § 39 Abs. 2 unterläßt, begeht eine Verwaltungsübertretung und ist hiefür von der Bezirksverwaltungsbehörde mit Geldstrafe bis zu 360 Euro, im Falle der Uneinbringlichkeit mit Ersatzfreiheitsstrafe bis zu zwei Wochen zu bestrafen.
 (3) Abs. 1 und 2 sind nicht anzuwenden, wenn die Zuwiderhandlung von einem Organ des Bundes, eines Landes, einer Gemeinde oder eines Gemeindeverbandes begangen wurde. Besteht der Verdacht einer Zuwiderhandlung durch ein solches Organ, so hat die Bezirksverwaltungsbehörde, wenn es sich um ein Organ des Bundes oder eines Landes handelt, eine Anzeige an das oberste Organ, dem das der Zuwiderhandlung verdächtigte Organ untersteht (Art. 20 Abs. 1 erster Satz des B-VG), in allen anderen Fällen aber eine Anzeige an die Aufsichtsbehörde zu erstatten.
 
 ## § 69
-<!-- {"label":"§ 69","id":"NOR12062107","since":"1988-12-01","amended_by":"BGBl. Nr. 598/1988"} -->
+<!-- {"label":"§ 69","id":"NOR40021235","since":"2002-01-01"} -->
 
-§ 69. Ein Dienstgeber, der die Meldung nach § 13 Abs. 5 unterläßt, begeht eine Verwaltungsübertretung und ist hiefür von der Bezirksverwaltungsbehörde mit Geldstrafe bis zu 5 000 S, im Falle der Uneinbringlichkeit mit Ersatzfreiheitsstrafe bis zu zwei Wochen zu bestrafen.
+§69. Ein Dienstgeber, der die Meldung nach §13 Abs.5 unterläßt, begeht eine Verwaltungsübertretung und ist hiefür von der Bezirksverwaltungsbehörde mit Geldstrafe bis zu 360 Euro, im Falle der Uneinbringlichkeit mit Ersatzfreiheitsstrafe bis zu zwei Wochen zu bestrafen.
 
 ## § 69a
-<!-- {"label":"§ 69a","id":"NOR12064632","since":"1994-03-11","amended_by":"BGBl. Nr. 187/1994"} -->
+<!-- {"label":"§ 69a","id":"NOR40021236","since":"2002-01-01"} -->
 
-§ 69a. Wer als Meldepflichtiger die Meldung nach § 56 Abs. 1 unterläßt, begeht eine Verwaltungsübertretung und ist hiefür von der Bezirksverwaltungsbehörde mit Geldstrafe bis zu 3 000 S, im Falle der Uneinbringlichkeit mit Ersatzfreiheitsstrafe bis zu zwei Wochen zu bestrafen.
+§ 69a. Wer als Meldepflichtiger die Meldung nach § 56 Abs. 1 unterläßt, begeht eine Verwaltungsübertretung und ist hiefür von der Bezirksverwaltungsbehörde mit Geldstrafe bis zu 218 Euro, im Falle der Uneinbringlichkeit mit Ersatzfreiheitsstrafe bis zu zwei Wochen zu bestrafen.
 
 ## § 70
 <!-- {"label":"§ 70","id":"NOR12064633","since":"1994-03-11","amended_by":"BGBl. Nr. 187/1994"} -->
