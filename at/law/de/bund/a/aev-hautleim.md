@@ -63,10 +63,16 @@ Herstellen von Hautleim, Gelatine oder Knochenleim aus tierischen Nebenprodukten
 (4) Probenahme und Analyse für einen Abwasserparameter der Anlage A sind bei der Eigenüberwachung und bei der Fremdüberwachung gemäß § 7 Abs. 4 AAEV sowie gemäß den in Anlage B enthaltenen Methodenvorschriften durchzuführen.
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR12139139","since":"1996-12-29"} -->
+<!-- {"label":"§ 5","id":"NOR40013213","since":"2000-12-15","amended_by":"BGBl. II Nr. 395/2000"} -->
 
 § 5. (1) Eine bei Inkrafttreten dieser Verordnung rechtmäßig bestehende Abwassereinleitung gemäß § 1 Abs. 1 hat innerhalb von fünf Jahren den Emissionsbegrenzungen gem. Anlage A (für einen sonstigen Abwasserparameter gemäß § 4 Abs. 3 AAEV der entsprechenden Emissionsbegrenzung der Anlage A der AAEV) zu entsprechen.
+(1a) Eine am 29. Dezember 1996 rechtmäßig bestehende Abwassereinleitung in ein Gewässer gemäß § 1 Abs. 1 über 4 000 EW60 hat bis zum 31. Dezember 2000 den Emissionsbegrenzungen gemäß Anlage A (für einen sonstigen Abwasserparameter gemäß § 4 Abs. 3 AAEV der entsprechenden Emissionsbegrenzung der Anlage A der AAEV) zu entsprechen.
 (2) Diese Verordnung tritt ein Jahr nach ihrer Kundmachung in Kraft.
+
+## § 6
+<!-- {"label":"§ 6","id":"NOR40013221","since":"2000-12-15","amended_by":"BGBl. II Nr. 395/2000"} -->
+
+§ 6. Durch diese Verordnung wird die Richtlinie 91/271/EWG über die Behandlung von kommunalem Abwasser, ABl. Nr. L 135 vom 30. Mai 1991, S. 40, in der Fassung der Richtlinie 98/15/EG, ABl. Nr. L 067 vom 7. März 1998, S. 29, umgesetzt.
 
 ## Anl. 1
 <!-- {"label":"Anl. 1","id":"NOR12139140","since":"1996-12-29"} -->
