@@ -2588,7 +2588,7 @@ In den Fällen des Abs. 1 Z. 3 hat eine Erhöhung der Geld- und Sachbezüge, die
 in allen diesen Fällen, wenn der Versicherte vorher auf die Folgen seines Verhaltens schriftlich hingewiesen worden ist.
 
 ## § 144
-<!-- {"label":"§ 144","id":"NOR40121099","since":"2003-08-21","amended_by":"BGBl. I Nr. 61/2010"} -->
+<!-- {"label":"§ 144","id":"NOR40121098","since":"2003-12-31","amended_by":"BGBl. I Nr. 61/2010"} -->
 
 **4. UNTERABSCHNITT.**
 **Anstaltspflege, medizinische Hauskrankenpflege**
@@ -4332,7 +4332,7 @@ zu vervielfachen. War ein Jahresausgleich durchzuführen, so ist die gemäß § 
 (2) Der Kinderzuschuß beträgt 29,07 € monatlich.
 
 ## § 264
-<!-- {"label":"§ 264","id":"NOR40037396","since":"2003-01-01","amended_by":"BGBl. II Nr. 479/2002"} -->
+<!-- {"label":"§ 264","id":"NOR40049744","since":"2003-12-31","amended_by":"BGBl. I Nr. 145/2003"} -->
 
 **Witwen(Witwer)pension, Ausmaß**
 § 264. (1) Das Ausmaß der Witwen(Witwer)pension ergibt sich aus einem Hundertsatz der Pension des (der) Versicherten. Als Pension gilt, wenn der (die) Versicherte im Zeitpunkt des Todes
@@ -4360,7 +4360,7 @@ Abs. 3 vorletzter und letzter Satz sind anzuwenden.
 - 6. auf Grund des Verfassungsgerichtshofgesetzes, BGBl. Nr. 85/1953,
 - 7. auf Grund des Bundestheaterpensionsgesetzes, BGBl. Nr. 159/1958,
 - 8. auf Grund des § 163 des Beamten-Dienstrechtsgesetzes 1979, BGBl. Nr. 333,
-- 9. auf Grund der Bundesbahn-Pensionsordnung 1966, BGBl. Nr. 313,
+- 9. auf Grund des Bundesbahn-Pensionsgesetzes,
 - 10. auf Grund von Dienst(Pensions)ordnungen für Dienstnehmer und ehemalige Dienstnehmer von
   - a) öffentlich-rechtlichen Körperschaften, Fonds, Stiftungen, Anstalten und Betrieben, die von den Organen einer Gebietskörperschaft verwaltet werden, und
   - b) sonstigen öffentlich-rechtlichen Körperschaften,
@@ -5421,7 +5421,7 @@ sind beendet, wenn der Hauptverband innerhalb von sechs Monaten ab der Übernahm
 § 349a. Die Vertragspartner nach diesem Abschnitt sind verpflichtet, spätestens ab 1. Jänner 2004 die für die Versicherten (Angehörigen) erbrachten Leistungen mit den Versicherungsträgern nach einheitlichen Grundsätzen elektronisch abzurechnen. Diese Grundsätze sind bis 31. Dezember 2002 vom Hauptverband festzulegen.
 
 ## § 350
-<!-- {"label":"§ 350","id":"NOR40034277","since":"2002-09-01","amended_by":"BGBl. I Nr. 140/2002"} -->
+<!-- {"label":"§ 350","id":"NOR40049788","since":"2003-12-31","amended_by":"BGBl. I Nr. 145/2003"} -->
 
 **Abgabe von Heilmitteln.**
 § 350. (1) Heilmittel (§ 136) und Heilbehelfe (§ 137) usw. dürfen für Rechnung der Krankenversicherungsträger von Apothekern und Hausapotheken führenden Ärzten nur unter folgenden Voraussetzungen abgegeben werden:
@@ -5433,6 +5433,8 @@ sind beendet, wenn der Hauptverband innerhalb von sechs Monaten ab der Übernahm
     - – während der Nachtstunden, an Wochenenden oder Feiertagen, wenn die Verordnung wegen Unaufschiebbarkeit der ärztlichen Handlung erforderlich ist, und
 - 3. freie Verschreibbarkeit nach dem vom Hauptverband herausgegebenen Heilmittelverzeichnis (§ 31 Abs. 3 Z 12) bzw. nach den Richtlinien über die ökonomische Verschreibweise (§ 31 Abs. 5 Z 13) oder bei Vorliegen einer chef- oder kontrollärztlichen Bewilligung.
 (2) Verschreibungen von Heilmitteln durch Wahlärzte oder Wahl-Gruppenpraxen (§ 131 Abs. 1) sind, wenn die Anspruchsberechtigung gegeben und die Verordnung nach den Richtlinien über die ökonomische Verschreibweise zugelassen ist, im Falle der Bestätigung durch den Versicherungsträger den von den Vertragsärzten (Vertrags-Gruppenpraxen) ausgestellten Rezepten gleichzustellen.
+(Anm.: Abs. 3 tritt mit 1.1.2004 in Kraft)
+(4) Die Wahl der Apotheke nach Abs. 1 obliegt dem (der) Anspruchsberechtigten; die Zuweisung an eine bestimmte Apotheke ist unzulässig.
 
 ## § 351
 <!-- {"label":"§ 351","id":"NOR12093898","since":"1986-01-01","amended_by":"BGBl. Nr. 111/1986"} -->
@@ -6936,7 +6938,7 @@ der Pensionsversicherung der Angestellten oder der knappschaftlichen Pensionsver
 (2) Der Anspruch auf Krankengeld ruht, solange der Versicherte auf Grund gesetzlicher oder vertraglicher Bestimmungen Anspruch auf Weiterleistung von mehr als 50% der Bemessungsgrundlage im Sinne des Abs. 1 vor dem Eintritt der Arbeitsunfähigkeit hat; besteht Anspruch auf Weiterleistung von 50% dieser Bemessungsgrundlage, so ruht das Krankengeld zur Hälfte.
 
 ## § 472
-<!-- {"label":"§ 472","id":"NOR12115958","since":"1998-08-01","amended_by":"BGBl. I Nr. 138/1998"} -->
+<!-- {"label":"§ 472","id":"NOR40049875","since":"2003-12-31","amended_by":"BGBl. I Nr. 145/2003"} -->
 
 **ABSCHNITT II.**
 **Versicherung der Bediensteten der dem öffentlichen Verkehr dienenden Eisenbahnen.**
@@ -6944,9 +6946,12 @@ der Pensionsversicherung der Angestellten oder der knappschaftlichen Pensionsver
 **Krankenversicherung.**
 **Krankenversicherung der unkündbaren Bediensteten der Österreichischen Bundesbahnen und der ihnen gleichgestellten Personen**
 § 472. (1) Nach den gesetzlichen Vorschriften über die Krankenversicherung öffentlich Bediensteter sind versichert:
-- 1. Bedienstete der Österreichischen Bundesbahnen mit Anwartschaft auf Ruhe- und Versorgungsgenüsse nach der Bundesbahn-Pensionsordnung 1966, Bedienstete, denen von den Österreichischen Bundesbahnen ein besonderer Kündigungsschutz gewährt wird, sowie Personen, die von den Österreichischen Bundesbahnen eine Pensionsleistung nach der Bundesbahn-Pensionsordnung 1966 oder eine gleichartige Pensionsleistung erhalten;
-- 2. die Sondervertragsangestellten der Österreichischen Bundesbahnen, die im Erkrankungsfall Anspruch auf Weiterzahlung ihrer Dienstbezüge durch mindestens sechs Monate haben und denen aus ihrem Dienstverhältnis die Anwartschaft auf eine Pensionsleistung zusteht, sowie Personen, die aus einem solchen Dienstverhältnis eine Pensionsleistung erhalten;
-- 3. Personen, die von den Österreichischen Bundesbahnen einen außerordentlichen Versorgungsgenuß beziehen;
+- 1. Bedienstete der Österreichischen Bundesbahnen oder von Nachfolgeunternehmen
+  - – mit Anwartschaft auf Ruhe- und Versorgungsgenüsse nach dem Bundesbahn-Pensionsgesetz,
+  - – denen von den Österreichischen Bundesbahnen oder von Nachfolgeunternehmen ein besonderer Kündigungsschutz gewährt wird sowie
+  - – Personen, die von den Österreichischen Bundesbahnen oder von Nachfolgeunternehmen eine Pensionsleistung nach dem Bundesbahn-Pensionsgesetz oder eine gleichartige Pensionsleistung erhalten;
+- 2. die Sondervertragsangestellten der Österreichischen Bundesbahnen oder der Nachfolgeunternehmen, die im Erkrankungsfall Anspruch auf Weiterzahlung ihrer Dienstbezüge durch mindestens sechs Monate haben und denen aus ihrem Dienstverhältnis die Anwartschaft auf eine Pensionsleistung zusteht, sowie Personen, die aus einem solchen Dienstverhältnis eine Pensionsleistung erhalten;
+- 3. Personen, die von den Österreichischen Bundesbahnen oder von Nachfolgeunternehmen einen außerordentlichen Versorgungsgenuß beziehen;
 - 4. die Bediensteten der Versicherungsanstalt der österreichischen Eisenbahnen, sofern sie im Erkrankungsfall Anspruch auf Fortzahlung ihrer Dienstbezüge durch mindestens zwölf Monate haben, sowie Personen, die aus einem solchen Dienstverhältnis eine Pensionsleistung erhalten.
 (2) In der Krankenversicherung nach Abs. 1 sind, soweit im folgenden nichts anderes bestimmt wird, die gesetzlichen Bestimmungen über die Krankenversicherung öffentlich Bediensteter mit der Maßgabe entsprechend anzuwenden, daß
 - 1. der Wohnsitz eines Ruhegenußempfängers im Ausland dem Wohnsitz im Inland gleichzusetzen ist, wenn er mit einer früheren Verwendung des Versicherten auf Anschlußstrecken oder in Grenzbahnhöfen des Auslandes in Zusammenhang steht; das gleiche gilt auch für Empfänger von Versorgungsgenüssen, Unterhaltsbeiträgen und gleichartigen Leistungen, wenn der Wohnort im Ausland mit einer früheren Verwendung jener Personen, von denen der Versorgungsgenuß, der Unterhaltsbeitrag oder die gleichartige Leistung abgeleitet wird, auf Anschlußstrecken oder Grenzbahnhöfen des Auslandes in Zusammenhang steht;
@@ -8861,6 +8866,19 @@ des jeweiligen Richtsatzes.
 
 **Schlussbestimmung zu Art. 73 Teil 3 des Budgetbegleitgesetzes 2003, BGBl. I Nr. 71**
 § 608. Die §§ 31 Abs. 3 Z 13 und 4 Z 2, 32a Abs. 3, 32b Abs. 2 Z 2 und 4 sowie Abs. 3, 32d Abs. 1 bis 3, 81 Abs. 3, 81a, 108e Abs. 2, 415 Abs. 1 und 3, 416 samt Überschrift, 420 Abs. 5 Z 2 und 3, 421 Abs. 1 und 4 Z 2, 423 Abs. 5, 441b Abs. 1 und 7, 441d Abs. 1 und 2, 442a Abs. 2 Z 1, 3 und 8 sowie Abs. 9, 442c, 444 Abs. 1 und 6, 446 Abs. 3, 446a, 447 Abs. 1 und 3, 448 Abs. 1 bis 5, 449 Abs. 2 und 5, 450 Abs. 1, 452, 455 Abs. 1 und 2, 456 Abs. 1, 456a Abs. 2 bis 4 und 460 Abs. 4 in der Fassung des Bundesgesetzes BGBl. I Nr. 71/2003 treten rückwirkend mit 1. Mai 2003 in Kraft.
+
+## § 610
+<!-- {"label":"§ 610","id":"NOR40049924","since":"2003-12-31","amended_by":"BGBl. I Nr. 145/2003"} -->
+
+**Schlussbestimmungen zu Art. 1 Teil 2 des Bundesgesetzes BGBl. I Nr. 145/2003 (61. Novelle)**
+§ 610. (1) Es treten in Kraft:
+- 1. mit 1. Jänner 2004 die §§ 8 Abs. 1 Z 3 lit. c, 31 Abs. 5 Z 31, 70b Abs. 1 und 2, 81 Abs. 2a, 86 Abs. 4, 91 Abs. 1, 103 Abs. 2, 113 Abs. 2, 201 Abs. 4, 225 Abs. 1 Z 7 und 8 sowie Abs. 5, 227 Abs. 1 Z 1 und 5, 235 Abs. 3 lit. a, 247, 254 Abs. 6, 255 Abs. 7, 261 Abs. 7, 273 Abs. 2, 284c, 288 Abs. 1, 308 Abs. 5, 324 Abs. 1, 363 samt Überschrift, 364, 368 Abs. 1, 415, 418 Abs. 6, 443 Abs. 1, 447g Abs. 3 Z 1 und 2, 460 Abs. 3a und 4a, 460b, 603 Überschrift, 605 Überschrift sowie 607 Abs. 3b, 7, 8a, 9, 11 bis 13, 14a, 17a, 18 und 23 in der Fassung des Bundesgesetzes BGBl. I Nr. 145/2003;
+- 2. rückwirkend mit 1. November 2003 die §§ 227a Abs. 6 und 228a Abs. 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 145/2003.
+(2) Es treten außer Kraft:
+- 1. mit Ablauf des 31. Dezember 2003 § 261c Abs. 2;
+- 2. mit Ablauf des 31. Oktober 2003 die §§ 227a Abs. 7 und 228a Abs. 4.
+(3) § 460 Abs. 3a in der Fassung des Bundesgesetzes BGBl. I Nr. 145/2003 gilt nur für Bestellungen, die nach dem 31. Dezember 2003 erfolgen.
+(4) § 460 Abs. 4a in der Fassung des Bundesgesetzes BGBl. I Nr. 145/2003 gilt nur für Bestellungen, die nach dem 31. Dezember 2003 erfolgen; solche Neubestellungen dürfen erst dann vorgenommen werden, wenn die bereits vor dem 1. Jänner 2004 bestellten ständigen StellvertreterInnen der leitenden Angestellten und der leitenden Ärzte (Ärztinnen) aus ihrer Funktion ausgeschieden sind oder – soweit es sich um einen der im § 427 Abs. 1 Z 1 und 2 genannten Versicherungsträger handelt – nur mehr eine(r) dieser ständigen Stellvertreter(innen) seine (ihre) Funktion ausübt.
 
 ## Art. 2
 <!-- {"label":"Art. 2","id":"NOR12161101","since":"1989-01-01"} -->
