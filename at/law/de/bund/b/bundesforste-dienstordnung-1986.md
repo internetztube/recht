@@ -33,7 +33,7 @@ beschäftigt werden, ist dieses Bundesgesetz nicht anzuwenden. Als Ferialangeste
 § 2. Der Bund als Dienstgeber wird durch die Generaldirektion der Österreichischen Bundesforste, im folgenden kurz „Generaldirektion“ genannt, vertreten.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR12104688","since":"1990-07-01","amended_by":"BGBl. Nr. 447/1990"} -->
+<!-- {"label":"§ 3","id":"NOR12108719","since":"1994-01-01"} -->
 
 Aufnahme
 § 3. (1) Als Bedienstete der Österreichischen Bundesforste, im folgenden kurz Bedienstete genannt, dürfen nur Personen aufgenommen werden, bei denen nachstehende Voraussetzungen zutreffen:
@@ -178,7 +178,7 @@ darf eine erwerbsmäßige Nebenbeschäftigung nur ausüben, wenn und insoweit di
 (BGBl. Nr. 594/1980, Art. I Z 6)
 
 ## § 18a
-<!-- {"label":"§ 18a","id":"NOR12104256","since":"1989-10-21","amended_by":"BGBl. Nr. 500/1989"} -->
+<!-- {"label":"§ 18a","id":"NOR12108346","since":"1994-01-01"} -->
 
 Meldepflicht
 § 18a. Der Bedienstete hat der Generaldirektion den Besitz eines Bescheides nach § 14 Abs. 1 oder 2 des Behinderteneinstellungsgesetzes, BGBl. Nr. 22/1970, zu melden.
@@ -208,7 +208,7 @@ Bezüge
 (4) Außer den Monatsbezügen gebührt dem Bediensteten für jedes Kalendervierteljahr eine Sonderzahlung in der Höhe von 50 vH des Monatsbezuges, der ihm für den Monat der Auszahlung zusteht. Steht ein Bediensteter während des Kalendervierteljahres, für das die Sonderzahlung gebührt, nicht ununterbrochen im Genuß des vollen Monatsbezuges, so gebührt ihm als Sonderzahlung nur der entsprechende Teil. Als Monat der Auszahlung gilt bei Ausscheiden aus dem Dienstverhältnis jedenfalls der Monat des Ausscheidens.
 
 ## § 21
-<!-- {"label":"§ 21","id":"NOR12106594","since":"1993-01-01","amended_by":"BGBl. Nr. 873/1992"} -->
+<!-- {"label":"§ 21","id":"NOR12108347","since":"1994-01-01","amended_by":"BGBl. Nr. 16/1994"} -->
 
 Gehalt
 § 21. (1) Das Gehalt des Bediensteten wird durch die Verwendungsgruppe und in ihr durch die Gehaltsstufe bestimmt.
@@ -263,14 +263,14 @@ Schilling
 (BGBl. Nr. 384/1977, Art. I Z 2)
 
 ## § 24
-<!-- {"label":"§ 24","id":"NOR12106595","since":"1993-01-01","amended_by":"BGBl. Nr. 873/1992"} -->
+<!-- {"label":"§ 24","id":"NOR12108348","since":"1994-01-01","amended_by":"BGBl. Nr. 16/1994"} -->
 
 Dienstalterszulage
 § 24. (1) Den Bediensteten gebührt nach zwei in der höchsten Gehaltsstufe ihrer Verwendungsgruppe verbrachten Jahren eine Dienstalterszulage.
 (2) Die Dienstalterszulage beträgt in der Verwendungsgruppe A 1 835 S, in der Verwendungsgruppe B 1 584 S, in der Verwendungsgruppe C 1 084 S und in der Verwendungsgruppe D 915 S. Sie erhöht sich nach vier in der höchsten Gehaltsstufe verbrachten Jahren auf das doppelte Ausmaß der vorgenannten Beträge.
 
 ## § 25
-<!-- {"label":"§ 25","id":"NOR12106596","since":"1993-01-01","amended_by":"BGBl. Nr. 873/1992"} -->
+<!-- {"label":"§ 25","id":"NOR12108349","since":"1994-01-01","amended_by":"BGBl. Nr. 16/1994"} -->
 
 Verwendungszulagen
 § 25. (1) Bediensteten, die durch schriftliche Verfügung der Generaldirektion mit einem der im Abs. 3 genannten Arbeitsplätze definitiv betraut werden, gebührt für die Dauer der Betrauung mit dem Arbeitsplatz eine Verwendungszulage.
@@ -351,7 +351,7 @@ erhöht sich um 50 vH.
 (7) Die für die Vertragsbediensteten des Bundes geltenden gesetzlichen Bestimmungen über den Zeitpunkt der Vorrückung sind auf die Vorrückung in höhere Zulagenstufen sinngemäß anzuwenden.
 
 ## § 28
-<!-- {"label":"§ 28","id":"NOR12106597","since":"1993-01-01","amended_by":"BGBl. Nr. 873/1992"} -->
+<!-- {"label":"§ 28","id":"NOR12108361","since":"1994-01-01","amended_by":"BGBl. Nr. 16/1994"} -->
 
 **Zuschläge zu den Verwendungszulagen**
 § 28. (1) Den Bediensteten, auf die § 14 Abs. 1 anzuwenden ist, gebührt nach Maßgabe der folgenden Bestimmungen ein Zuschlag zur Verwendungszulage. Die Höhe dieses Zuschlages richtet sich nach dem Grad der Arbeitsbelastung.
@@ -410,7 +410,7 @@ für jeden vollen Punkt;
 (15) Übt ein Bediensteter eine Tätigkeit auf einem anderen Arbeitsplatz vorübergehend, jedoch nicht vertretungsweise, aber zur Unterstützung des Bediensteten, der mit der Wahrnehmung der Aufgaben dieses Arbeitsplatzes betraut ist, aus, so tritt aus diesem Anlaß in den Zuschlägen zur Verwendungszulage beider Bediensteter keine Änderung ein.
 
 ## § 29
-<!-- {"label":"§ 29","id":"NOR12106598","since":"1993-01-01","amended_by":"BGBl. Nr. 873/1992"} -->
+<!-- {"label":"§ 29","id":"NOR12108351","since":"1994-01-01","amended_by":"BGBl. Nr. 16/1994"} -->
 
 Dienstzulage
 § 29. (1) Den Bediensteten des gehobenen Forstdienstes, die mit der hauptverantwortlichen Leitung der Kanzlei einer Dienststelle betraut sind und die hiefür erforderlichen Kenntnisse durch Absolvierung eines Ausbildungslehrganges erworben haben, gebührt eine Dienstzulage.
@@ -430,7 +430,7 @@ IX
 im § 30 Abs. 1 des Gehaltsgesetzes 1956 vorgesehene Betrag.
 
 ## § 29a
-<!-- {"label":"§ 29a","id":"NOR12106599","since":"1993-01-01","amended_by":"BGBl. Nr. 873/1992"} -->
+<!-- {"label":"§ 29a","id":"NOR12108352","since":"1994-01-01","amended_by":"BGBl. Nr. 16/1994"} -->
 
 § 29a. Für die Zeit ab 1. Juli 1992 gebührt den Oberforstmeistern, deren Inspektionsbereiche territorial gegliederte Dienststellen umfassen, ab der Gehaltsstufe 14 eine Dienstzulage im Ausmaß von 3 445 S. Auf die Einstellung der Dienstzulage ist § 28 Abs. 13 anzuwenden.
 
@@ -558,7 +558,7 @@ Dienstbefreiung aus Anlaß eines Kurgebrauches
 (3) Eine Dienstbefreiung nach Abs. 1 und 2 gilt als eine durch Krankheit verursachte Abwesenheit vom Dienst.
 
 ## § 42
-<!-- {"label":"§ 42","id":"NOR12102112","since":"1986-06-12"} -->
+<!-- {"label":"§ 42","id":"NOR12108353","since":"1994-01-01"} -->
 
 Anspruch auf Erholungsurlaub
 § 42. (1) Der Bedienstete hat in jedem Kalenderjahr Anspruch auf Erholungsurlaub.
@@ -620,7 +620,7 @@ Anspruch auf Erholungsurlaub
 (BGBl. Nr. 384/1977, Art. I Z 3)
 
 ## § 47
-<!-- {"label":"§ 47","id":"NOR12102117","since":"1986-06-12"} -->
+<!-- {"label":"§ 47","id":"NOR12108354","since":"1994-01-01"} -->
 
 Verbrauch des Erholungsurlaubes
 § 47. Über den Verbrauch des Erholungsurlaubes ist rechtzeitig vor jedem Urlaubsantritt unter Berücksichtigung der dienstlichen Interessen eine Vereinbarung zu treffen, wobei auf die persönlichen Verhältnisse des Bediensteten angemessen Rücksicht zu nehmen ist. Der Bedienstete hat Anspruch, soweit nicht zwingende dienstliche Gründe entgegenstehen, die Hälfte des Erholungsurlaubes ungeteilt zu verbrauchen.
@@ -634,7 +634,7 @@ Verbrauch des Erholungsurlaubes
 (BGBl. Nr. 384/1977, Art. I Z 3)
 
 ## § 49
-<!-- {"label":"§ 49","id":"NOR12102119","since":"1986-06-12"} -->
+<!-- {"label":"§ 49","id":"NOR12108355","since":"1994-01-01"} -->
 
 Erkrankung während des Erholungsurlaubes
 § 49. (1) Erkrankt ein Bediensteter während des Erholungsurlaubes, ohne dies vorsätzlich oder grob fahrlässig herbeigeführt zu haben, so sind auf Werk(Arbeits)tage fallende Tage der Erkrankung, an denen der Bedienstete durch die Erkrankung dienstunfähig war, auf das Urlaubsausmaß nicht anzurechnen, wenn die Erkrankung länger als drei Kalendertage gedauert hat. Ist das Urlaubsausmaß des Bediensteten in Stunden ausgedrückt (§ 46), so sind so viele Stunden auf das Urlaubsausmaß nicht anzurechnen, wie der Bedienstete während der Tage seiner Erkrankung nach dem Dienstplan Dienst zu leisten hätte.
@@ -650,7 +650,7 @@ Erkrankung während des Erholungsurlaubes
 § 50. Der Anspruch auf Erholungsurlaub verfällt, wenn der Bedienstete den Erholungsurlaub nicht bis zum 31. Dezember des dem Urlaubsjahr folgenden Kalenderjahres verbraucht hat. Ist der Verbrauch bis zu diesem Zeitpunkt aus dienstlichen Gründen nicht möglich, so tritt der Verfall erst mit Ablauf des folgenden Kalenderjahres ein. Hat der Bedienstete einen Karenzurlaub nach den §§ 15 bis 15b und 15d des Mutterschutzgesetzes 1979, BGBl. Nr. 221 (MSchG), oder nach den §§ 2 bis 5 und 9 des Eltern-Karenzurlaubsgesetzes, BGBl. Nr. 651/1989 (EKUG), in Anspruch genommen, so wird der Verfallstermin um jenen Zeitraum hinausgeschoben, um den dieser Karenzurlaub das Ausmaß von zehn Monaten übersteigt.
 
 ## § 51
-<!-- {"label":"§ 51","id":"NOR12106600","since":"1993-01-01","amended_by":"BGBl. Nr. 873/1992"} -->
+<!-- {"label":"§ 51","id":"NOR12108356","since":"1994-01-01"} -->
 
 Unterbrechung des Erholungsurlaubes und Verhinderung des
 Urlaubsantrittes
@@ -658,7 +658,7 @@ Urlaubsantrittes
 (2) Konnte ein Bediensteter wegen einer solchen abändernden Verfügung den Erholungsurlaub nicht zum festgesetzten Tag antreten oder ist der Bedienstete aus dem Urlaub zurückberufen worden, sind ihm die hiedurch entstandenen unvermeidlichen Mehrauslagen zu ersetzen, soweit sie nicht gemäß § 15 der Reisegebührenvorschrift 1955, BGBl. Nr. 133, zu ersetzen sind. Die Ersatzpflicht umfaßt auch die entstandenen unvermeidlichen Mehrauslagen für die mit ihm im gemeinsamen Haushalt lebenden nahen Angehörigen im Sinne des § 57 Abs. 2, wenn ihnen ein Urlaubsantritt oder eine Fortsetzung des Urlaubes ohne den Bediensteten nicht zumutbar ist.
 
 ## § 52
-<!-- {"label":"§ 52","id":"NOR12104655","since":"1990-07-01","amended_by":"BGBl. Nr. 408/1990"} -->
+<!-- {"label":"§ 52","id":"NOR12108350","since":"1994-01-01","amended_by":"BGBl. Nr. 16/1994"} -->
 
 Entschädigung für den Erholungsurlaub
 § 52. (1) Der Bedienstete hat Anspruch auf eine Entschädigung, wenn das Dienstverhältnis nach dem Entstehen des Urlaubsanspruches, jedoch vor Verbrauch des Erholungsurlaubes endet (Urlaubsentschädigung).
@@ -856,14 +856,14 @@ nicht das Auslangen gefunden werden kann. Eine Maßnahme nach Z 2 ist nur zuläs
 (5) Hinsichtlich der Kündigungsbeschränkungen bei weiblichen Bediensteten vor und nach ihrer Niederkunft gelten die allgemeinen gesetzlichen Vorschriften.
 
 ## § 65
-<!-- {"label":"§ 65","id":"NOR12102135","since":"1986-06-12"} -->
+<!-- {"label":"§ 65","id":"NOR12108357","since":"1994-01-01"} -->
 
 Kündigungsfristen
 § 65. (1) Die Kündigungsfrist beträgt, sofern nicht § 63 anzuwenden ist, für beide Teile im ersten Jahr des Dienstverhältnisses drei Monate und steigt mit jedem folgenden Dienstjahr um eine Woche. Nach vollendetem zehnten Dienstjahr erhöht sich die Kündigungsfrist mit jedem folgenden Dienstjahr um einen Monat bis zum Höchstausmaß von zwölf Monaten. Die Kündigungsfrist hat mit Ablauf eines Kalendermonates zu enden. Bei der Berechnung der Kündigungsfrist ist § 40 Abs. 11 sinngemäß anzuwenden. (BGBl. Nr. 169/1972, Art. I Z 16)
 (2) Der Bedienstete hat das Recht, in allen Fällen der Kündigung - mit Ausnahme des im § 64 Abs. 2 Z 8 angeführten Grundes - während der Kündigungsfrist ohne Schmälerung des Monatsbezuges die Freigabe von wöchentlich zwei, im ganzen jedoch höchstens 21 Werktagen zwecks Aufsuchens eines neuen Arbeitsplatzes zu begehren. Es steht dem Bediensteten frei, die freizugebenden Tage einzeln oder bis zum Ausmaß von sechs Werktagen innerhalb eines Monats in unmittelbarer Aufeinanderfolge zu wählen.
 
 ## § 66
-<!-- {"label":"§ 66","id":"NOR12102136","since":"1986-06-12"} -->
+<!-- {"label":"§ 66","id":"NOR12108721","since":"1994-01-01"} -->
 
 Vorzeitige Auflösung des Dienstverhältnisses
 § 66. (1) Das Dienstverhältnis kann, wenn es für bestimmte Zeit eingegangen wurde (§ 6 Abs. 4), vor Ablauf dieser Zeit, sonst aber ohne Einhaltung einer Kündigungsfrist, von jedem Teil aus wichtigen Gründen gelöst werden.
@@ -881,7 +881,7 @@ Vorzeitige Auflösung des Dienstverhältnisses
 (5) Ein wichtiger Grund, der den Bediensteten zur vorzeitigen Auflösung des Dienstverhältnisses (Austritt) berechtigt, liegt insbesondere vor, wenn der Bedienstete zur Dienstleistung unfähig wird oder die Dienstleistung ohne Schaden für seine Gesundheit nicht mehr fortsetzen kann.
 
 ## § 67
-<!-- {"label":"§ 67","id":"NOR12107448","since":"1993-07-01","amended_by":"BGBl. Nr. 518/1993"} -->
+<!-- {"label":"§ 67","id":"NOR12108722","since":"1994-01-01"} -->
 
 Abfertigung
 § 67. (1) Dem Bediensteten gebührt beim Enden des Dienstverhältnisses nach Maßgabe der folgenden Bestimmungen eine Abfertigung.
@@ -984,7 +984,7 @@ hat, innerhalb von sechs Monaten nach Beendigung dieses Dienstverhältnisses in 
 - 4. Bedienstete, die im § 2 Abs. 1 des Bundesgesetzes BGBl. Nr. 202/1949 oder im § 93 dieses Bundesgesetzes angeführt sind, wenn ihnen eine Pensionsanwartschaft vertraglich zusteht.
 
 ## § 72
-<!-- {"label":"§ 72","id":"NOR12102142","since":"1986-06-12"} -->
+<!-- {"label":"§ 72","id":"NOR12108723","since":"1994-01-01"} -->
 
 Anwartschaft
 § 72. (1) Der Bedienstete erwirbt mit dem Tag des Dienstantrittes, frühestens jedoch mit dem Tag der Vollendung des 18. Lebensjahres, für sich und seine Angehörigen Anwartschaft auf Leistungen nach diesem Abschnitt, es sei denn, daß er vorher auf diese Leistungen verzichtet.
@@ -1073,12 +1073,15 @@ Todesfallbeitrag, Bestattungskostenbeitrag und Pflegekostenbeitrag
 (BGBl. Nr. 426/1985, Art. IV Z 6)
 
 ## § 81
-<!-- {"label":"§ 81","id":"NOR12104663","since":"1990-07-01","amended_by":"BGBl. Nr. 408/1990"} -->
+<!-- {"label":"§ 81","id":"NOR12107220","since":"1994-01-01","amended_by":"BGBl. Nr. 334/1993"} -->
 
 Beitrag
 § 81. (1) Der Bedienstete hat vom Tage des Dienstantrittes, frühestens jedoch vom Tage der Vollendung des 18. Lebensjahres an, neben seinem Beitrag zur gesetzlichen Pensionsversicherung einen zusätzlichen Beitrag sowie einen Beitrag von jeder Sonderzahlung zu entrichten. Hat der Bedienstete auf Grund eines Verzichtes keine Anwartschaft auf Leistungen nach diesem Abschnitt, so hat er keine Beiträge zu leisten.
 (2) Die Beitragsgrundlage bildet das Gehalt zuzüglich Dienstalterszulage, Verwendungszulage mit allfälligem Zuschlag, Dienstzulage, Leistungszulage, Ergänzungszulage, Teuerungszulage und allfällige im Sinne des Nebengebührenzulagengesetzes anspruchsbegründende Nebengebühren.
-(3) Der monatliche Beitrag beträgt 0,40 vH der Beitragsgrundlage nach Abs. 2 bis zur Höhe der jeweiligen Höchstbeitragsgrundlage in der gesetzlichen Pensionsversicherung und 10,0 vH des diese Höchstbeitragsgrundlage übersteigenden Teiles. Der Beitrag von der Sonderzahlung beträgt die Hälfte des sich unter Außerachtlassung der Nebengebühren ergebenden monatlichen Beitrages.
+(3) Der monatliche Beitrag beträgt
+- 1. bis zur Höhe der jeweiligen Höchstbeitragsgrundlage in der gesetzlichen Pensionsversicherung 0,41% der Beitragsgrundlage nach Abs. 2 und
+- 2. für den diese Höchstbeitragsgrundlage übersteigenden Teil der Beitragsgrundlage 10,25%.
+Der Beitrag von der Sonderzahlung beträgt die Hälfte des sich unter Außerachtlassung der Nebengebühren ergebenden monatlichen Beitrages.
 (4) Eine Minderung auf Grund des § 40 wirkt sich auf die Höhe der Beitragsleistung nicht aus.
 (5) Die Beiträge sind im Abzugswege einzubehalten. Die Art der Beitragsentrichtung in den Fällen des § 76 Abs. 4 und 6 kann mit den Bediensteten vereinbart werden.
 (6) Für Zeiten, in denen der Bedienstete wegen
@@ -1306,7 +1309,7 @@ I Schilling
 § 93. Bedienstete, die am 13. März 1938 in einem Vertragsverhältnis bei einem Betrieb gestanden sind, der über den Eigentumsstand der Österreichischen Bundesforste am 13. März 1938 hinaus im Zuge der Liquidierung der Reichsforstverwaltung oder durch besondere Verfügung in das Eigentum oder in die Verwaltung der Österreichischen Bundesforste übernommen werden, sind auf ihr Verlangen so zu behandeln, als ob sie während ihrer gesamten Beschäftigung in diesem Betrieb in einem Dienstverhältnis zu den Österreichischen Bundesforsten gestanden wären. Stellen sie dieses Verlangen nicht, so können mit ihnen unter Berücksichtigung der bisherigen Vertragsbestimmungen von diesem Bundesgesetz abweichende Sondervereinbarungen getroffen werden.
 
 ## § 93a
-<!-- {"label":"§ 93a","id":"NOR12106603","since":"1993-01-01","amended_by":"BGBl. Nr. 873/1992"} -->
+<!-- {"label":"§ 93a","id":"NOR12108359","since":"1994-01-01","amended_by":"BGBl. Nr. 16/1994"} -->
 
 § 93a. (1) Das monatliche Sonderentgelt (mit Ausnahme der Haushaltszulage) jener Bediensteten, mit denen vor dem 1. Jänner 1993 gemäß § 70 ein Sondervertrag abgeschlossen worden ist, wird ab 1. Jänner 1993 um 3,95% erhöht.
 (2) Ergeben sich bei Anwendung des Abs. 1 im Endergebnis Restbeträge von 50 g und mehr, so sind diese auf volle Schillingbeträge aufzurunden. Ergeben sich jedoch Restbeträge von weniger als 50 g, so sind diese zu vernachlässigen. Die nach Abs. 1 erforderlichen Maßnahmen bedürfen nicht der im § 70 vorgesehenen Genehmigung des Bundeskanzlers und des Bundesministers für Finanzen.
