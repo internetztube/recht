@@ -693,11 +693,11 @@ Zur Entgegennahme mündlicher Anbringen ist die Abgabenbehörde nur während der
 (3) Gegen die Verweigerung der Akteneinsicht ist ein abgesondertes Rechtsmittel nicht zulässig.
 
 ## § 90a
-<!-- {"label":"§ 90a","id":"NOR12053986","since":"1994-08-27","amended_by":"BGBl. Nr. 680/1994"} -->
+<!-- {"label":"§ 90a","id":"NOR12057372","since":"1999-01-13","amended_by":"BGBl. I Nr. 28/1999"} -->
 
-§90a. (1) Soweit durch Verordnung zugelassen, kann die Abgabenbehörde Akteneinsicht (§90) auch in automationsunterstützter Form gestatten. Diese Akteneinsicht ist gegen Kostenersatz so zu ermöglichen, daß die Partei sowie der von der Partei bevollmächtigte Notar, Rechtsanwalt oder Wirtschaftstreuhänder auf Antrag der Partei berechtigt werden, Daten dieser Partei im Wege einer automationsunterstützten Datenübertragung mit einem Datenendgerät abzufragen und auszugeben.
+§90a. (1) Soweit durch Verordnung zugelassen, kann die Abgabenbehörde Akteneinsicht (§90) auch in automationsunterstützter Form gestatten. Diese Akteneinsicht ist so zu ermöglichen, daß die Partei sowie der von der Partei bevollmächtigte Notar, Rechtsanwalt oder Wirtschaftstreuhänder auf Antrag der Partei berechtigt werden, Daten dieser Partei im Wege einer automationsunterstützten Datenübertragung mit einem Datenendgerät abzufragen und auszugeben.
 (2) Die Bewilligung zur Abfrage darf nur unter dem Vorbehalt des Widerrufs erteilt werden und kann mit Bedingungen und Auflagen, die der Datensicherheit dienen, verbunden werden. Die Bewilligung ist zu widerrufen, wenn sich die tatsächlichen oder rechtlichen Verhältnisse geändert haben, die für die Erteilung der Bewilligung maßgebend gewesen sind, oder wenn das Vorhandensein dieser Verhältnisse zu Unrecht angenommen worden ist.
-(3) Der technische und organisatorische Ablauf des dabei anzuwendenden Verfahrens sowie die Höhe des Kostenersatzes sind durch Verordnung zu bestimmen. In der Verordnung kann vorgesehen werden, daß sich die Abgabenbehörde einer bestimmten geeigneten öffentlich-rechtlichen oder privatrechtlichen Übermittlungsstelle bedienen kann.
+(3) Der technische und organisatorische Ablauf des dabei anzuwendenden Verfahrens ist durch Verordnung zu bestimmen. In der Verordnung kann vorgesehen werden, daß sich die Abgabenbehörde einer bestimmten geeigneten öffentlich-rechtlichen oder privatrechtlichen Übermittlungsstelle bedienen kann.
 (4) Der Bund leistet keine Gewähr für die Richtigkeit der abgefragten Daten.
 
 ## § 91
@@ -961,7 +961,7 @@ verpflichtet, für Zwecke der Erhebung der Abgaben vom Einkommen Bücher zu füh
 § 130. Sonstige Buchführungs- und Aufzeichnungspflichten werden durch die Bestimmungen der §§ 127 bis 129 nicht berührt.
 
 ## § 131
-<!-- {"label":"§ 131","id":"NOR12052920","since":"1993-12-01","amended_by":"BGBl. Nr. 818/1993"} -->
+<!-- {"label":"§ 131","id":"NOR12057373","since":"1999-01-13","amended_by":"BGBl. I Nr. 28/1999"} -->
 
 §131. (1) Unbeschadet anderer gesetzlicher Anordnungen sind Bücher, die gemäß den §§124 oder 125 zu führen sind oder ohne gesetzliche Verpflichtung geführt werden, und Aufzeichnungen der in den §§126 bis 130 bezeichneten Art im Inland zu führen. Eine danach gegebene Verpflichtung zur Führung von Büchern oder Aufzeichnungen im Inland entfällt hinsichtlich jener Vorgänge, die einem im Ausland gelegenen Betrieb oder einer im Ausland gelegenen Betriebsstätte zuzuordnen sind, wenn hierüber im Ausland entsprechende Bücher oder Aufzeichnungen geführt werden und durch allenfalls notwendige Anpassungsmaßnahmen die Einhaltung der für die Erhebung von Abgaben bedeutsamen Vorschriften gewährleistet ist; soweit eine Verpflichtung zur Einsichtgewährung besteht, sind derartige Bücher oder Aufzeichnungen über Verlangen der Abgabenbehörde innerhalb angemessen festzusetzender Frist in das Inland zu bringen. Falls dies nach dem Recht des Staates, in dem diese Bücher oder Aufzeichnungen geführt werden, nicht zulässig ist, genügt die Beibringung urschriftgetreuer Wiedergaben. Bücher oder Aufzeichnungen brauchen ferner insoweit nicht im Inland geführt zu werden, als das für die Erhebung der Umsatzsteuer zuständige Finanzamt für den Einzelfall über Antrag die Führung im Ausland bewilligt hat. Die Bewilligung darf sich nur auf solche Bücher oder Aufzeichnungen erstrecken, die im Anschluß an im Inland geführte Grundaufzeichnungen geführt werden. Dabei muß gewährleistet sein, daß die Erforschung der für die Erhebung der Abgaben wesentlichen tatsächlichen und rechtlichen Verhältnisse ohne Erschwernisse möglich ist. Für alle auf Grund von Abgabenvorschriften zu führenden Bücher und Aufzeichnungen sowie für die ohne gesetzliche Verpflichtung geführten Bücher gelten insbesondere die folgenden Vorschriften:
 - 1. Sie sollen in einer lebenden Sprache und mit den Schriftzeichen einer solchen geführt werden. Soweit Bücher und Aufzeichnungen nicht in einer für den Abgabepflichtigen im Abgabenverfahren zugelassenen Amtssprache geführt werden, hat der Abgabepflichtige auf Verlangen der Abgabenbehörde eine beglaubigte Übersetzung der vorgelegten Kontoauszüge, Bilanzabschriften oder Belege beizubringen. Soweit es für die Durchführung einer abgabenbehördlichen Prüfung (§§147 bis 153) erforderlich ist, hat der Abgabepflichtige auf seine Kosten für die Übersetzung der eingesehenen Bücher und Aufzeichnungen in eine für ihn zugelassene Amtssprache Sorge zu tragen; hiebei genügt die Beistellung eines geeigneten Dolmetschers.
@@ -971,14 +971,14 @@ verpflichtet, für Zwecke der Erhebung der Abgaben vom Einkommen Bücher zu füh
 - 5. Die zu Büchern oder Aufzeichnungen gehörigen Belege sollen derart geordnet aufbewahrt werden, daß die Überprüfung der Eintragungen jederzeit möglich ist.
 - 6. Die Eintragungen sollen nicht mit leicht entfernbaren Schreibmitteln erfolgen. An Stellen, die der Regel nach zu beschreiben sind, sollen keine leeren Zwischenräume gelassen werden. Der ursprüngliche Inhalt einer Eintragung soll nicht mittels Durchstreichens oder auf andere Weise unleserlich gemacht werden. Es soll nicht radiert und es sollen auch solche Veränderungen nicht vorgenommen werden, deren Beschaffenheit ungewiß läßt, ob sie bei der ursprünglichen Eintragung oder erst später vorgenommen worden sind.
 (2) Werden die Geschäftsvorfälle maschinell festgehalten, gelten die Bestimmungen des Abs.1 sinngemäß mit der Maßgabe, daß durch gegenseitige Verweisungen oder Buchungszeichen der Zusammenhang zwischen den einzelnen Buchungen sowie der Zusammenhang zwischen den Buchungen und den Belegen klar nachgewiesen werden sollen; durch entsprechende Einrichtungen soll der Nachweis der vollständigen und richtigen Erfassung aller Geschäftsvorfälle leicht und sicher geführt werden können.
-(3) Zur Führung von Büchern und Aufzeichnungen können Datenträger verwendet werden, wenn die inhaltsgleiche, vollständige und geordnete Wiedergabe bis zum Ablauf der gesetzlichen Aufbewahrungsfrist jederzeit gewährleistet ist; die vollständige und richtige Erfassung aller Geschäftsvorfälle soll durch entsprechende Einrichtungen gesichert werden. Wer Eintragungen in dieser Form vorgenommen hat, muß, soweit er zur Einsichtgewährung verpflichtet ist, auf seine Kosten innerhalb angemessener Frist diejenigen Hilfsmittel zur Verfügung stellen, die notwendig sind, um die Unterlagen lesbar zu machen, und, soweit erforderlich, ohne Hilfsmittel lesbare, dauerhafte Wiedergaben beibringen.
+(3) Zur Führung von Büchern und Aufzeichnungen können Datenträger verwendet werden, wenn die inhaltsgleiche, vollständige und geordnete Wiedergabe bis zum Ablauf der gesetzlichen Aufbewahrungsfrist jederzeit gewährleistet ist; die vollständige und richtige Erfassung aller Geschäftsvorfälle soll durch entsprechende Einrichtungen gesichert werden. Wer Eintragungen in dieser Form vorgenommen hat, muß, soweit er zur Einsichtgewährung verpflichtet ist, auf seine Kosten innerhalb angemessener Frist diejenigen Hilfsmittel zur Verfügung stellen, die notwendig sind, um die Unterlagen lesbar zu machen, und, soweit erforderlich, ohne Hilfsmittel lesbare, dauerhafte Wiedergaben beibringen. Werden dauerhafte Wiedergaben erstellt, so sind diese auf Datenträgern zur Verfügung zu stellen.
 
 ## § 132
-<!-- {"label":"§ 132","id":"NOR12056847","since":"1998-01-10","amended_by":"BGBl. I Nr. 9/1998"} -->
+<!-- {"label":"§ 132","id":"NOR12057374","since":"1999-01-13","amended_by":"BGBl. I Nr. 28/1999"} -->
 
-§132. (1) Bücher und Aufzeichnungen sowie die zu den Büchern und Aufzeichnungen gehörigen Belege sind sieben Jahre aufzubewahren; darüber hinaus sind sie noch so lange aufzubewahren, als sie für die Abgabenerhebung betreffende anhängige Verfahren von Bedeutung sind, in denen diejenigen Parteistellung haben, für die auf Grund von Abgabenvorschriften die Bücher und Aufzeichnungen zu führen waren oder für die ohne gesetzliche Verpflichtung Bücher geführt wurden. Soweit Geschäftspapiere und sonstige Unterlagen für die Abgabenerhebung von Bedeutung sind, sollen sie sieben Jahre aufbewahrt werden. Diese Fristen laufen für die Bücher und die Aufzeichnungen vom Schluß des Kalenderjahres, für das die Eintragungen in die Bücher oder Aufzeichnungen vorgenommen worden sind, und für die Belege, Geschäftspapiere und sonstigen Unterlagen vom Schluß des Kalenderjahres, auf das sie sich beziehen; bei einem vom Kalenderjahr abweichenden Wirtschaftsjahr laufen die Fristen vom Schluß des Kalenderjahres, in dem das Wirtschaftsjahr endet.
-(2) Hinsichtlich der in Abs.1 genannten Belege, Geschäftspapiere und sonstigen Unterlagen kann die Aufbewahrung auf Datenträgern geschehen, wenn die vollständige, geordnete, inhaltsgleiche und urschriftgetreue Wiedergabe bis zum Ablauf der gesetzlichen Aufbewahrungsfrist jederzeit gewährleistet ist. Soweit solche Unterlagen nur auf Datenträgern vorliegen, entfällt das Erfordernis der urschriftgetreuen Wiedergabe.
-(3) Wer Aufbewahrungen in Form des Abs.2 vorgenommen hat, muß, soweit er zur Einsichtgewährung verpflichtet ist, auf seine Kosten innerhalb angemessener Frist diejenigen Hilfsmittel zur Verfügung stellen, die notwendig sind, um die Unterlagen lesbar zu machen, und, soweit erforderlich, ohne Hilfsmittel lesbare, dauerhafte Wiedergaben beibringen.
+§ 132. (1) Bücher und Aufzeichnungen sowie die zu den Büchern und Aufzeichnungen gehörigen Belege sind sieben Jahre aufzubewahren; darüber hinaus sind sie noch so lange aufzubewahren, als sie für die Abgabenerhebung betreffende anhängige Verfahren von Bedeutung sind, in denen diejenigen Parteistellung haben, für die auf Grund von Abgabenvorschriften die Bücher und Aufzeichnungen zu führen waren oder für die ohne gesetzliche Verpflichtung Bücher geführt wurden. Soweit Geschäftspapiere und sonstige Unterlagen für die Abgabenerhebung von Bedeutung sind, sollen sie sieben Jahre aufbewahrt werden. Diese Fristen laufen für die Bücher und die Aufzeichnungen vom Schluß des Kalenderjahres, für das die Eintragungen in die Bücher oder Aufzeichnungen vorgenommen worden sind, und für die Belege, Geschäftspapiere und sonstigen Unterlagen vom Schluß des Kalenderjahres, auf das sie sich beziehen; bei einem vom Kalenderjahr abweichenden Wirtschaftsjahr laufen die Fristen vom Schluß des Kalenderjahres, in dem das Wirtschaftsjahr endet.
+(2) Hinsichtlich der in Abs. 1 genannten Belege, Geschäftspapiere und sonstigen Unterlagen kann die Aufbewahrung auf Datenträgern geschehen, wenn die vollständige, geordnete, inhaltsgleiche und urschriftgetreue Wiedergabe bis zum Ablauf der gesetzlichen Aufbewahrungsfrist jederzeit gewährleistet ist. Soweit solche Unterlagen nur auf Datenträgern vorliegen, entfällt das Erfordernis der urschriftgetreuen Wiedergabe.
+(3) Wer Aufbewahrungen in Form des Abs. 2 vorgenommen hat, muß, soweit er zur Einsichtgewährung verpflichtet ist, auf seine Kosten innerhalb angemessener Frist diejenigen Hilfsmittel zur Verfügung stellen, die notwendig sind, um die Unterlagen lesbar zu machen, und, soweit erforderlich, ohne Hilfsmittel lesbare, dauerhafte Wiedergaben beibringen. Werden dauerhafte Wiedergaben erstellt, so sind diese auf Datenträgern zur Verfügung zu stellen.
 
 ## § 133
 <!-- {"label":"§ 133","id":"NOR12043907","since":"1962-01-01"} -->
@@ -1153,10 +1153,10 @@ automationsunterstützt geführte zentrale Gewerberegister zu nehmen. Die Berech
 § 159. § 158 Abs. 1 gilt auch für Ersuchschreiben an Notare, soweit sich das Ersuchen auf die Tätigkeit der Notare im Rahmen ihres gesetzlichen Wirkungskreises als Gerichtskommissäre oder auf Notariatsakte mit Ausnahme der noch nicht kundgemachten letztwilligen Anordnungen bezieht. Die Beantwortung solcher Ersuchschreiben darf nicht mit dem Hinweis auf gesetzliche Verpflichtungen zur Verschwiegenheit abgelehnt werden.
 
 ## § 160
-<!-- {"label":"§ 160","id":"NOR12054078","since":"1994-08-27","amended_by":"BGBl. Nr. 682/1994"} -->
+<!-- {"label":"§ 160","id":"NOR12057375","since":"1999-01-13","amended_by":"BGBl. I Nr. 28/1999"} -->
 
 §160. (1) Eintragungen in das Grundbuch, denen Rechtsvorgänge über den Erwerb von Grundstücken zugrunde liegen, mit Ausnahme von Vormerkungen sowie von Eintragungen gemäß §13 und §18 Abs.1 und 3 Liegenschaftsteilungsgesetz, dürfen erst dann vorgenommen werden, wenn eine Bescheinigung des Finanzamtes vorliegt, daß der Eintragung hinsichtlich der Grunderwerbsteuer und der Erbschafts- und Schenkungssteuer Bedenken nicht entgegenstehen. Solche Eintragungen dürfen auch vorgenommen werden, wenn eine Erklärung gemäß §12 Grunderwerbsteuergesetz1987 vorliegt.
-(2) Eintragungen von Vorgängen in das Firmenbuch, die Gegenstand der Gesellschaftsteuer sind, dürfen erst dann vorgenommen werden, wenn eine Bescheinigung des Finanzamtes vorgelegt wird, daß der Eintragung hinsichtlich der Gesellschaftsteuer Bedenken nicht entgegenstehen. Eintragungen in das Firmenbuch über geleistete Einzahlungen auf das Gesellschaftskapital einer Kapitalgesellschaft sind hievon ausgenommen.
+(2) Eintragungen von Vorgängen in das Firmenbuch, die Gegenstand der Gesellschaftsteuer sind, dürfen erst dann vorgenommen werden, wenn eine Bescheinigung des Finanzamtes vorgelegt wird, daß der Eintragung hinsichtlich der Gesellschaftsteuer Bedenken nicht entgegenstehen, oder wenn eine Selbstberechnungserklärung gemäß §10a Abs.6 Kapitalverkehrsteuergesetz vorliegt. Eintragungen in das Firmenbuch über geleistete Einzahlungen auf das Gesellschaftskapital einer Kapitalgesellschaft sind hievon ausgenommen.
 (3) Löschungen von Aktiengesellschaften, Gesellschaften mit beschränkter Haftung, Erwerbs- und Wirtschaftsgenossenschaften und Privatstiftungen dürfen im Firmenbuch erst vorgenommen werden, wenn eine Bescheinigung des für die Erhebung der Abgaben vom Einkommen und Vermögen juristischer Personen zuständigen Finanzamtes (§58) vorliegt, daß der Löschung steuerliche Bedenken nicht entgegenstehen.
 (4) Das Finanzamt hat die Bescheinigung gemäß Abs.1 bis 3 zu erteilen, wenn die maßgebenden Abgaben entrichtet worden sind, wenn Sicherheit geleistet oder wenn Abgabenfreiheit gegeben ist. Es kann die Bescheinigung auch in anderen Fällen erteilen, wenn die Abgabenforderung nicht gefährdet ist.
 
@@ -1835,10 +1835,10 @@ D. Allgemeine Bestimmungen über die Einbringung und Sicherstellung.
 (3) Anträge nach Abs. 1 und 2 können bis zum Ablauf des dritten Kalenderjahres gestellt werden, das auf das Jahr folgt, in dem der Betrag zu Unrecht entrichtet wurde.
 
 ## § 242
-<!-- {"label":"§ 242","id":"NOR12050434","since":"1989-12-30","amended_by":"BGBl. Nr. 660/1989"} -->
+<!-- {"label":"§ 242","id":"NOR12057376","since":"1999-01-13","amended_by":"BGBl. I Nr. 28/1999"} -->
 
 **H. Behandlung von Kleinbeträgen.**
-§242. Abgabenbeträge unter 100S sind nicht zu vollstrecken. Dies gilt nicht für Abgaben, die in Wertzeichen (Stempelmarken) zu entrichten sind, und für die zu diesen zu erhebenden Nebenansprüche.
+§242. Abgabenbeträge unter 200S sind nicht zu vollstrecken. Dies gilt nicht für Abgaben, die in Wertzeichen (Stempelmarken) zu entrichten sind, und für die zu diesen zu erhebenden Nebenansprüche.
 
 ## § 243
 <!-- {"label":"§ 243","id":"NOR12044019","since":"1962-01-01"} -->
@@ -2258,6 +2258,16 @@ und die Kenntnis dieser Umstände allein oder in Verbindung mit dem sonstigen Er
 (3) Wenn die örtliche Zuständigkeit zur Abgabenerhebung auf eine andere Abgabenbehörde übergegangen ist, kann der Antrag auf Wiederaufnahme des Verfahrens auch bei der Abgabenbehörde erster Instanz eingebracht werden, die im Zeitpunkt der Antragstellung zur Abgabenerhebung örtlich zuständig ist.
 (4) Eine Wiederaufnahme des Verfahrens von Amts wegen ist unter den Voraussetzungen des Abs.1 lit.a und c und in allen Fällen zulässig, in denen Tatsachen oder Beweismittel neu hervorkommen, die im Verfahren nicht geltend gemacht worden sind, und die Kenntnis dieser Umstände allein oder in Verbindung mit dem sonstigen Ergebnis des Verfahrens einen im Spruch anders lautenden Bescheid herbeigeführt hätte.
 
+## § 303a
+<!-- {"label":"§ 303a","id":"NOR12057377","since":"1999-01-13","amended_by":"BGBl. I Nr. 28/1999"} -->
+
+§303a. (1) Der Wiederaufnahmsantrag hat zu enthalten:
+- a) die Bezeichnung des Verfahrens, dessen Wiederaufnahme beantragt wird;
+- b) die Bezeichnung der Umstände (§303 Abs.1), auf die der Antrag gestützt wird;
+- c) die Angaben, die zur Beurteilung der Rechtzeitigkeit des Antrags notwendig sind;
+- d) bei einem auf §303 Abs.1 lit.b gestützten Antrag weiters Angaben, die zur Beurteilung des fehlenden Verschuldens an der Nichtgeltendmachung im abgeschlossenen Verfahren notwendig sind.
+(2) Entspricht der Wiederaufnahmsantrag nicht den im Abs.1 umschriebenen Erfordernissen, so hat die Abgabenbehörde dem Antragsteller die Behebung dieser inhaltlichen Mängel mit dem Hinweis aufzutragen, daß der Antrag nach fruchtlosem Ablauf einer gleichzeitig zu bestimmenden angemessenen Frist als zurückgenommen gilt.
+
 ## § 304
 <!-- {"label":"§ 304","id":"NOR12054075","since":"1994-08-27","amended_by":"BGBl. Nr. 681/1994"} -->
 
@@ -2285,12 +2295,12 @@ eingebrachter Antrag gemäß §303 Abs.1 zugrunde liegt.
 (3) Durch die Aufhebung des die Wiederaufnahme des Verfahrens bewilligenden oder verfügenden Bescheides tritt das Verfahren in die Lage zurück, in der es sich vor seiner Wiederaufnahme befunden hat.
 
 ## § 308
-<!-- {"label":"§ 308","id":"NOR12055715","since":"1996-12-31","amended_by":"BGBl. Nr. 797/1996"} -->
+<!-- {"label":"§ 308","id":"NOR12057378","since":"1999-01-13","amended_by":"BGBl. I Nr. 28/1999"} -->
 
 3. Wiedereinsetzung in den vorigen Stand.
 §308. (1) Gegen die Versäumung einer Frist (§§108 bis 110) ist auf Antrag der Partei, die durch die Versäumung einen Rechtsnachteil erleidet, die Wiedereinsetzung in den vorigen Stand zu bewilligen, wenn die Partei glaubhaft macht, daß sie durch ein unvorhergesehenes oder unabwendbares Ereignis verhindert war, die Frist einzuhalten. Daß der Partei ein Verschulden an der Versäumung zur Last liegt, hindert die Bewilligung der Wiedereinsetzung nicht, wenn es sich nur um einen minderen Grad des Versehens handelt.
 (2) Der Wiedereinsetzungsantrag kann nicht auf Umstände gestützt werden, die die Abgabenbehörde schon früher für unzureichend befunden hat, um die Verlängerung der versäumten Frist zu bewilligen.
-(3) Der Antrag auf Wiedereinsetzung muß binnen Monatsfrist nach Aufhören des Hindernisses bei der Abgabenbehörde, bei der die Frist wahrzunehmen war, bei Versäumung einer Berufungsfrist oder einer Frist zur Stellung eines Antrages auf Entscheidung über die Berufung durch die Abgabenbehörde zweiter Instanz (§276 Abs.1) bei der Abgabenbehörde erster oder zweiter Instanz eingebracht werden. Spätestens gleichzeitig mit dem Wiedereinsetzungsantrag hat der Antragsteller die versäumte Handlung nachzuholen.
+(3) Der Antrag auf Wiedereinsetzung muß binnen einer Frist von drei Monaten nach Aufhören des Hindernisses bei der Abgabenbehörde, bei der die Frist wahrzunehmen war, bei Versäumung einer Berufungsfrist oder einer Frist zur Stellung eines Antrages auf Entscheidung über die Berufung durch die Abgabenbehörde zweiter Instanz (§276 Abs.1) bei der Abgabenbehörde erster oder zweiter Instanz eingebracht werden. Spätestens gleichzeitig mit dem Wiedereinsetzungsantrag hat der Antragsteller die versäumte Handlung nachzuholen.
 (4) Wenn die örtliche Zuständigkeit zur Abgabenerhebung auf eine andere Abgabenbehörde übergegangen ist, kann der Antrag (Abs.2) unter gleichzeitiger Nachholung der versäumten Handlung auch bei der Abgabenbehörde erster Instanz eingebracht werden, die im Zeitpunkt der Antragstellung zur Abgabenerhebung örtlich zuständig ist.
 (5) (Anm.: aufgehoben durch BGBl. Nr.680/1994)
 
@@ -2298,6 +2308,16 @@ eingebrachter Antrag gemäß §303 Abs.1 zugrunde liegt.
 <!-- {"label":"§ 309","id":"NOR12055716","since":"1996-12-31","amended_by":"BGBl. Nr. 797/1996"} -->
 
 § 309. Nach Ablauf von fünf Jahren, vom Ende der versäumten Frist an gerechnet, ist ein Antrag auf Wiedereinsetzung in den vorigen Stand nicht mehr zulässig.
+
+## § 309a
+<!-- {"label":"§ 309a","id":"NOR12057379","since":"1999-01-13","amended_by":"BGBl. I Nr. 28/1999"} -->
+
+§309a. (1) Der Wiedereinsetzungsantrag hat zu enthalten:
+- a) die Bezeichnung der versäumten Frist;
+- b) die Bezeichnung des unvorhergesehenen oder unabwendbaren Ereignisses (§308 Abs.1);
+- c) die Angaben, die zur Beurteilung des fehlenden groben Verschuldens an der Fristversäumung notwendig sind;
+- d) die Angaben, die zur Beurteilung der Rechtzeitigkeit des Antrags notwendig sind.
+(2) Entspricht der Wiedereinsetzungsantrag nicht den im Abs.1 umschriebenen Erfordernissen, so hat die Abgabenbehörde dem Antragsteller die Behebung dieser inhaltlichen Mängel mit dem Hinweis aufzutragen, daß der Antrag nach fruchtlosem Ablauf einer gleichzeitig zu bestimmenden angemessenen Frist als zurückgenommen gilt.
 
 ## § 310
 <!-- {"label":"§ 310","id":"NOR12055717","since":"1996-12-31","amended_by":"BGBl. Nr. 797/1996"} -->
@@ -2328,6 +2348,11 @@ Kosten.
 <!-- {"label":"§ 313","id":"NOR12044088","since":"1962-01-01"} -->
 
 § 313. Die Parteien haben die ihnen im Abgabenverfahren erwachsenden Kosten selbst zu bestreiten.
+
+## § 313a
+<!-- {"label":"§ 313a","id":"NOR12057380","since":"1999-01-13","amended_by":"BGBl. I Nr. 28/1999"} -->
+
+§ 313a. Ist eine Partei gehörlos oder hörbehindert, so ist erforderlichenfalls ein Dolmetscher beizustellen. § 181 gilt sinngemäß; die Gebühr für die Mühewaltung richtet sich nach § 54 Gebührenanspruchsgesetz 1975.
 
 ## § 314
 <!-- {"label":"§ 314","id":"NOR12056854","since":"1998-01-10","amended_by":"BGBl. I Nr. 9/1998"} -->
