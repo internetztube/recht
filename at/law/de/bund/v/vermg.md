@@ -367,11 +367,6 @@ Hiebei ist darauf Bedacht zu nehmen, daß dadurch die Erfüllung der übrigen ge
 (2) Der Vermessung hat eine Grenzverhandlung gemäß §§ 24, 25 Abs. 1 und § 26 vorauszugehen.
 (3) Bei Grenzvermessungen gemäß Abs. 1 Z. 1 ist hinsichtlich der Grundstücke, deren Grenzen zur Gänze von der Grenzvermessung erfaßt worden sind, der Grundsteuerkataster von Amts wegen in den Grenzkataster umzuwandeln.
 
-## § 42
-<!-- {"label":"§ 42","id":"NOR12147472","since":"1975-07-01"} -->
-
-§ 42. (Anm.: aufgehoben durch Art. I Z 15, BG, BGBl. Nr. 238/1975)
-
 ## § 43
 <!-- {"label":"§ 43","id":"NOR12147473","since":"1975-07-01","amended_by":"BGBl. Nr. 238/1975"} -->
 
