@@ -285,7 +285,7 @@ Beantragen sie neuerlich die Eintragung in die Liste der Patentanwälte, so sind
 - c) die Hauptversammlung.
 
 ## § 34
-<!-- {"label":"§ 34","id":"NOR12027655","since":"1983-03-23","amended_by":"BGBl. Nr. 172/1983"} -->
+<!-- {"label":"§ 34","id":"NOR12040709","since":"1999-07-23","amended_by":"BGBl. I Nr. 112/1999"} -->
 
 § 34. (1) Die Hauptversammlung ist die Versammlung der Kammermitglieder. Sie ist vom Präsidenten, so oft dieser es für nötig findet, jedoch mindestens einmal jährlich, mittels eingeschriebenen Briefes oder in sonst nachweisbarer Weise einzuberufen. Auf Verlangen des Vorstandes oder eines Fünftels der Kammermitglieder muß die Hauptversammlung einberufen werden. Sie ist innerhalb von vier Wochen nach Stellung dieses Verlangens abzuhalten.
 (2) Die Hauptversammlung ist zur Wahrung der der Patentanwaltskammer zustehenden Rechte berufen. Sie ist insbesondere zuständig für
@@ -298,7 +298,8 @@ Beantragen sie neuerlich die Eintragung in die Liste der Patentanwälte, so sind
 - g) die Abberufung eines Funktionärs;
 - h) die Errichtung und Führung eines Versorgungsfonds und eines Unterstützungsfonds für die Kammerangehörigen und deren Hinterbliebene. Diese Fonds besitzen keine Rechtspersönlichkeit;
 sie bilden ein zweckgebundenes Sondervermögen der Patentanwaltskammer;
-- i) die Erlassung einer Dienstordnung für das Kammeramt (§ 38), die den öffentlichen Interessen vom Gesichtspunkt der durch die Patentanwaltskammer zu besorgenden Aufgaben nicht entgegenstehen darf.
+- i) die Erlassung einer Dienstordnung für das Kammeramt (§ 38), die den öffentlichen Interessen vom Gesichtspunkt der durch die Patentanwaltskammer zu besorgenden Aufgaben nicht entgegenstehen darf,
+- j) die Schaffung von Einrichtungen zur Versorgung ihrer Mitglieder und deren Angehörigen für den Fall der Krankheit, die die Voraussetzungen des § 5 GSVG, BGBl. Nr. 560/1978, erfüllen. Diese Einrichtungen können auch in einer von der Patentanwaltskammer abgeschlossenen vertraglichen Gruppenversicherung bestehen.
 (3) Die gemäß Abs. 2 lit. e zu bestellenden Rechnungsprüfer werden für die Dauer von drei Jahren gewählt. Sie dürfen weder Mitglieder noch Ersatzmitglieder des Vorstandes sein.
 (4) Die Geschäftsordnungen der Kammer und des Vorstandes sowie die Umlagenordnung, der Jahresvoranschlag und der Rechnungsabschluß bedürfen der Genehmigung des Bundesministers für Handel, Gewerbe und Industrie; die Genehmigung ist zu erteilen, wenn die zu genehmigenden Akte nicht gesetzwidrig sind.
 Die genehmigten Geschäftsordnungen und die Umlagenordnung sind auf Kosten der Patentanwaltskammer im Patentblatt kundzumachen.
