@@ -49,6 +49,7 @@ language_status: "official"
   - b) Bedienstete der Länder, Gemeindeverbände und Gemeinden,
     - aa) deren Dienstverhältnis auf einer dem Vertragsbedienstetengesetz 1948 gleichartigen landesgesetzlichen Regelung beruht und nach Ablauf des 31. Dezember 2000 begründet wird oder
     - bb) auf deren öffentlich-rechtliches Dienstverhältnis nach einer dem § 136b Abs. 4 BDG 1979 gleichartigen landesgesetzlichen Regelung die für Vertragsbedienstete geltenden besoldungs- und sozialversicherungsrechtlichen Vorschriften anzuwenden sind;
+    - cc) deren Dienstverhältnis auf dem Landesvertragslehrergesetz 1966, BGBl. Nr. 172, beruht und nach Ablauf des 31. Dezember 2000 begründet wird;
 - 18. Personen, die auf Grund eines Dienstverhältnisses nach Z 17 oder Z 22, einer Tätigkeit nach Z 19 oder einem Arbeitsverhältnis nach Z 21
   - a) eine Pension nach dem Allgemeinen Sozialversicherungsgesetz (ASVG), BGBl. Nr. 189/1955, beziehen oder
   - b) Übergangsgeld gemäß § 306 ASVG beziehen, wenn die Pension gemäß § 86 Abs. 3 Z 2 letzter Satz ASVG nicht angefallen ist und sie nicht gemäß § 4 Abs. 1 Z 8 ASVG versichert sind,
@@ -793,7 +794,7 @@ Die Angehörigeneigenschaft bleibt in den Fällen der Z 2 lit. b längstens für
 <!-- {"label":"§ 57","id":"NOR40062246","since":"2005-01-01","amended_by":"BGBl. I Nr. 171/2004"} -->
 
 **Leistungen bei mehrfacher Versicherung**
-§ 57. Bei mehrfacher Krankenversicherung nach den Bestimmungen dieses oder eines anderen Bundesgesetzes sind die Sachleistungen (die Erstattung von Kosten anstelle von Sachleistungen) für ein und denselben Versicherungsfall nur einmal zu gewähren, und zwar von dem Versicherungsträger, den der Versicherte zuerst in Anspruch nimmt. Die Barleistungen gebühren aus jeder der in Betracht kommenden Versicherungen.
+§ 57. Bei mehrfacher Krankenversicherung nach den Bestimmungen dieses oder eines anderen Bundesgesetzes sind die Sachleistungen (die Erstattung von Kosten anstelle von Sachleistungen) für ein und denselben Versicherungsfall nur einmal zu gewähren, und zwar von dem Versicherungsträger, den die/der Versicherte zuerst in Anspruch nimmt. Die Barleistungen gebühren aus jeder der in Betracht kommenden Versicherungen.
 
 ## § 58
 <!-- {"label":"§ 58","id":"NOR40027223","since":"2002-01-01","amended_by":"BGBl. I Nr. 4/2002"} -->
@@ -2312,7 +2313,7 @@ Die Anwartschaft (Pension) darf das im § 132 Abs. 5 und den darauf beruhenden R
 
 **Schlussbestimmungen zu Art. 4 des Sozialversicherungs-Änderungsgesetzes 1999, BGBl. I Nr. 2/2000**
 § 194. (1) § 19 Abs. 7 und 8 in der Fassung des Bundesgesetzes BGBl. I Nr. 2/2000 tritt mit 1. Jänner 2000 in Kraft.
-(2) Bis zum Inkrafttreten des § 57 in der Fassung des Bundesgesetzes BGBl. I Nr. 174/1999 mit 1. Jänner 2005 sind die im § 1 Abs. 1 bezeichneten Personen, die nach einem anderen Bundesgesetz in der Krankenversicherung pflichtversichert oder die Mitglied einer Krankenfürsorgeanstalt (§ 2) sind, in der Krankenversicherung nach diesem Bundesgesetz nur dann versichert, wenn ihre Beitragsgrundlage nach § 19 die Geringfügigkeitsgrenze nach § 5 Abs. 2 Z 2 ASVG übersteigt und das Versicherungsverhältnis nach dem 31. Dezember 1999 begründet wird.
+(2) Bis 1. Jänner 2006 sind die im § 1 Abs. 1 bezeichneten Personen, die nach einem anderen Bundesgesetz in der Krankenversicherung pflichtversichert oder die Mitglied einer Krankenfürsorgeanstalt (§ 2) sind, in der Krankenversicherung nach diesem Bundesgesetz nur dann versichert, wenn ihre Beitragsgrundlage nach § 19 die Geringfügigkeitsgrenze nach § 5 Abs. 2 Z 2 ASVG übersteigt und das Versicherungsverhältnis nach dem 31. Dezember 1999 begründet wird.
 
 ## § 195
 <!-- {"label":"§ 195","id":"NOR40016207","since":"2000-07-08","amended_by":"BGBl. I Nr. 142/2000"} -->
@@ -2397,7 +2398,7 @@ Die Anwartschaft (Pension) darf das im § 132 Abs. 5 und den darauf beruhenden R
 
 **Schlussbestimmungen zum Bundesgesetz BGBl. I Nr. 4/2002 (29. Novelle)**
 § 203. (1) Die §§ 1 Abs. 1 Z 18 bis 20 und Abs. 2, 3 Z 4 und 5, 5 Abs. 1 Z 6, 6 Abs. 1 Z 5, 19 Abs. 1 Z 1 lit. g, 20b Abs. 2, 26 Abs. 1 Z 1 lit. e, 27a, 27b, 30a, 45 Abs. 5, 56 Abs. 2, 58 Abs. 1, 66 Abs. 4, 93 Abs. 1, 3b und 4, 119, 131 Abs. 4, 150 samt Überschrift, 151 Abs. 5, 159a, 159b, 159d Abs. 1 Z 1, 187 Abs. 2a, 193 Abs. 1 Z 2, 194 Abs. 2 und 201 in der Fassung des Bundesgesetzes BGBl. I Nr. 4/2002 treten mit 1. Jänner 2002 in Kraft.
-(2) Die im § 1 Abs. 1 Z 17, 21 und 22 bezeichneten Personen sind bis zum Ablauf des 31. Dezember 2004 von der Kranken- und Unfallversicherung nach diesem Bundesgesetz ausgenommen, wenn das ihnen aus einem oder mehreren Dienstverhältnissen (Funktionen) im Kalendermonat gebührende Entgelt den im § 5 Abs. 2 Z 2 ASVG genannten Betrag nicht übersteigt.
+(2) Die im § 1 Abs. 1 Z 17, 21 und 22 bezeichneten Personen sind bis zum Ablauf des 31. Dezember 2005 von der Kranken- und Unfallversicherung nach diesem Bundesgesetz ausgenommen, wenn das ihnen aus einem oder mehreren Dienstverhältnissen (Funktionen) im Kalendermonat gebührende Entgelt den im § 5 Abs. 2 Z 2 ASVG genannten Betrag nicht übersteigt.
 (3) Als ausdrücklich verlangte Barzahlungen im Sinne des § 45 Abs. 5 erster Satz in der Fassung des Bundesgesetzes BGBl. I Nr. 4/2002 gelten auch Barzahlungen von Leistungen, die bereits vor dem 1. Jänner 2002 im Wege der Barzahlung erbracht wurden und nach diesem Zeitpunkt weiter zu erbringen sind.
 (4) Durch die Erstellung eines Psychotherapiekonzeptes nach § 597 Abs. 5 ASVG wird die Gültigkeit bereits bestehender Verträge über die Erbringung psychotherapeutischer Leistungen nicht berührt.
 
