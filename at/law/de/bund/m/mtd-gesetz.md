@@ -186,7 +186,7 @@ Berufsbezeichnung
 - 6. „Diplomierte Logopädin” - „Diplomierter Logopäde” (§ 1 Abs. 6);
 - 7. „Diplomierte Orthoptistin” - „Diplomierter Orthoptist” (§ 1 Abs. 7)
 zu führen.
-(2) Staatsangehörige eines EWR-Vertragsstaates, die gemäß § 6b zur Berufsausübung zugelassen sind, sind berechtigt, ihre im Heimat- oder Herkunftsmitgliedstaat gültige rechtmäßige Ausbildungsbezeichnung und deren Abkürzung in der Sprache dieses Staates zu führen, sofern diese
+(2) Staatsangehörige eines EWR-Vertragsstaates oder der Schweizerischen Eidgenossenschaft, die gemäß § 6b zur Berufsausübung zugelassen sind, sind berechtigt, ihre im Heimat- oder Herkunftsmitgliedstaat gültige rechtmäßige Ausbildungsbezeichnung und deren Abkürzung in der Sprache dieses Staates zu führen, sofern diese
 - 1. nicht mit einer Berufsbezeichnung gemäß § 2 ident sind und nicht mit einer Bezeichnung verwechselt werden können, die in Österreich eine zusätzliche Ausbildung voraussetzt, und
 - 2. neben der Ausbildungsbezeichnung Name und Ort der Lehranstalt oder des Prüfungsausschusses, die (der) diese Ausbildungsbezeichnung verliehen hat, angeführt werden.
 (3) Personen, die eine Sonderausbildung für Spezialaufgaben gemäß § 32 absolviert haben, dürfen neben der Berufsbezeichnung gemäß Abs. 1 eine zusätzliche Bezeichnung, die auf die absolvierte Sonderausbildung hinweist, führen.
