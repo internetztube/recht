@@ -422,6 +422,17 @@ Bei der Festsetzung des Beitragszuschlages hat der Versicherungsträger insbeson
 (4) Die gemäß Abs. 1 vorgeschriebenen Beitragszuschläge sind auf die beteiligten Versicherungsträger und sonstigen Stellen schlüsselmäßig nach Maßgabe des auf den einzelnen Versicherungsträger entfallenden Gesamtbeitragsrückstandes am Ende des Vormonates aufzuteilen. Die gemäß Abs. 2 vorgeschriebenen Beitragszuschläge fließen dem einhebenden Versicherungsträger zu.
 (5) § 83 und § 112 Abs. 3 gelten entsprechend.
 
+## § 114
+<!-- {"label":"§ 114","id":"NOR12093592","since":"1991-01-01"} -->
+
+**Verstöße gegen die Vorschriften über die Einbehaltung und Einzahlung der Beiträge eines Dienstnehmers durch den Dienstgeber**
+§ 114. (1) Ein Dienstgeber, der Beiträge eines Dienstnehmers zur Sozialversicherung einbehalten oder von ihm übernommen und dem berechtigten Versicherungsträger vorenthalten hat, ist vom Gericht mit Freiheitsstrafe bis zu zwei Jahren zu bestrafen; neben der Freiheitsstrafe kann eine Geldstrafe bis zu 360 Tagessätzen verhängt werden.
+(2) Trifft die Pflicht zur Einzahlung der Beiträge eines Dienstnehmers zur Sozialversicherung eine juristische Person, eine Personengesellschaft des Handelsrechtes oder eine Erwerbsgesellschaft, so ist Abs. 1 auf alle natürlichen Personen anzuwenden, die dem zur Vertretung befugten Organ angehören. Dieses Organ ist berechtigt, die Verantwortung für die Einzahlung dieser Beiträge einzelnen oder mehreren Organmitgliedern aufzuerlegen; ist dies der Fall, findet Abs. 1 nur auf sie Anwendung.
+(3) Der nach Abs. 1 oder 2 Verantwortliche ist nicht zu bestrafen, wenn er bis zum Schluß der Verhandlung
+- 1. die ausstehenden Beiträge zur Gänze einzahlt oder
+- 2. sich dem berechtigten Sozialversicherungsträger gegenüber vertraglich zur Nachentrichtung der ausstehenden Beiträge binnen einer bestimmten Zeit verpflichtet.
+(4) Die Strafbarkeit lebt wieder auf, wenn der Zahlungsverpflichtete seine nach Abs. 3 Z. 2 eingegangene Verpflichtung nicht einhält.
+
 ## § 119
 <!-- {"label":"§ 119","id":"NOR12093598","since":"1956-01-01"} -->
 
@@ -2280,21 +2291,6 @@ Bei Beziehern von Arbeitslosengeld muß der Anfallstag der Leistung vor dem 2. S
 
 § 2. (1) Alle von den Krankenversicherungsträgern an den Ausgleichsfonds der Krankenversicherungsträger zu überweisenden Beträge sind so zu überweisen, daß die betreffenden Beträge beim Hauptverband am jeweils letzten Bankarbeitstag vor dem Fälligkeitstermin bereits eingetroffen sind. Der Hauptverband hat diese Beträge innerhalb von sieben Tagen an den Krankenanstalten-Zusammenarbeitsfonds zu überweisen.
 (2) Der Bundesminister für Arbeit und Soziales hat nach Anhörung des Hauptverbandes Weisungen für die Erfassung und Aufbewahrung der vom Hauptverband bei der Berechnung der Überweisungen benötigten Daten zu erlassen.
-
-## Art. 8 § 3
-<!-- {"label":"Art. 8 § 3","id":"NOR40266717","since":"1988-01-01"} -->
-
-**Stützbeträge aus dem Ausgleichsfonds der Krankenversicherungsträger**
-§ 3. (1) Die Gebietskrankenkassen, die Versicherungsanstalt des österreichischen Bergbaues und die Sozialversicherungsanstalt der gewerblichen Wirtschaft als Träger der Krankenversicherung erhalten aus der gesonderten Rücklage des Ausgleichsfonds der Krankenversicherungsträger gemäß Abs. 3 für das Geschäftsjahr 1990 Stützbeträge von insgesamt 300 Millionen Schilling.
-(2) Der jedem Träger der Krankenversicherung gemäß Abs. 1 gebührende Anteil an den Stützbeträgen richtet sich nach dem Verhältnis seiner Überweisungen gemäß § 1 Abs. 2 an den Ausgleichsfonds der Krankenversicherungsträger zur Gesamtüberweisung aller im Abs. 1 bezeichneten Träger der Krankenversicherung in den Jahren 1988 bis 1990. Der Stützbetrag ist bis Ende Oktober 1990 auf der Basis der Überweisungen in den Jahren 1988 und 1989 zu bevorschussen, die endgültige Abrechnung ist bis Ende Oktober 1991 vorzunehmen.
-(3) Aus der Rücklage gemäß § 447a Abs. 4 des Allgemeinen Sozialversicherungsgesetzes sind jeweils am 1. April der Jahre 1988 bis 1990 je 100 Millionen Schilling einer gesonderten Rücklage zuzuführen. Diese Rücklage ist ausschließlich für die Stützbeträge gemäß Abs. 1 zu verwenden.
-
-## Art. 8 § 4
-<!-- {"label":"Art. 8 § 4","id":"NOR40266718","since":"1988-01-01"} -->
-
-**Jahresausgleichszahlung an Rechtsträger von Krankenanstalten**
-§ 4. (1) Wenn in einem Finanzjahr die Zahl jener in den Krankenanstalten im Sinne des § 1 Abs. 1 des Bundesgesetzes über die Errichtung eines Krankenanstalten-Zusammenarbeitsfonds, BGBl. Nr. 281/1988, auf Rechnung eines Krankenversicherungsträgers geleisteten Pflegetage unter die Anzahl der entsprechenden Pflegetage des Jahres 1987 sinkt, hat der Hauptverband den Rechtsträgern der Krankenanstalten, bei denen ein solches Sinken der Zahl der genannten Pflegetage eingetreten ist, eine Jahresausgleichszahlung in der Höhe der Differenz zwischen den von allen Krankenanstalten tatsächlich geleisteten Pflegetagen und der Zahl der entsprechenden Pflegetage des Jahres 1987 zu leisten. Diese Jahresausgleichszahlung ist aber um die Aufwendungen der Krankenversicherungsträger für solche Pflegetage zu vermindern, die dadurch entstanden sind, daß in einer Krankenanstalt die Anzahl der Betten nach dem 31. Dezember 1984 erhöht wurde, obwohl diesbezüglich kein einstimmiger Beschluß in der Fondsversammlung des Krankenanstalten-Zusammenarbeitsfonds zustande gekommen ist. Die Jahresausgleichszahlung ist an den Krankenanstalten-Zusammenarbeitsfonds zu überweisen.
-(2) Die Aufteilung dieser Jahresausgleichszahlung hat auf die Rechtsträger der genannten Krankenanstalten im Verhältnis ihrer Pflegetageverminderung und entsprechend den für sie gültigen Pflegegebührenersätzen zu erfolgen. Die Abwicklung der Jahresausgleichszahlung hat durch die Geschäftsstelle des Krankenanstalten-Zusammenarbeitsfonds zu erfolgen, und zwar auch für das Jahr vor dem Außerkrafttreten dieser Vereinbarung. Der für die Jahresausgleichszahlung erforderliche Betrag ist von allen Krankenversicherungsträgern im Verhältnis des Schlüssels gemäß § 1 Abs. 2 aufzubringen. Den dem Ausgleichsfonds der Krankenversicherungsträger angehörenden Krankenversicherungsträgern ist ihr Aufwand für die Jahresausgleichszahlung aus Mitteln der Rücklage gemäß § 447a Abs. 4 des Allgemeinen Sozialversicherungsgesetzes zu ersetzen.
 
 ## Art. 9
 <!-- {"label":"Art. 9","id":"NOR12161086","since":"1985-01-01"} -->
