@@ -115,7 +115,7 @@ Die Vereinbarung bedarf der Zustimmung des Bundesministers für Finanzen.
 (4) Scheidet ein Bundestheaterbediensteter aus dem Dienstverhältnis aus, ohne daß ein Anspruch auf einen laufenden Ruhe(Versorgungs)genuß erwachsen ist, so hat der Dienstgeber keinen Überweisungsbetrag nach § 311 des Allgemeinen Sozialversicherungsgesetzes, BGBl. Nr. 189/1955, zu leisten, wenn die Anwartschaft auf einen Ruhe(Versorgungs)genuß gewahrt bleibt (§ 4 Abs. 1). Der Dienstgeber hat binnen 18 Monaten nach Feststellung des Verlustes der Anwartschaft dem Pensionsversicherungsträger, der aus dem die Anwartschaft begründenden Dienstverhältnis zuletzt zuständig gewesen wäre, einen Überweisungsbetrag in der Höhe zu leisten, in der der Überweisungsbetrag zu leisten gewesen wäre, wenn der Dienstnehmer aus dem pensionsversicherungsfreien Dienstverhältnis ohne Wahrung der Anwartschaft auf einen laufenden Ruhe(Versorgungs)genuß ausgeschieden wäre.
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR12114026","since":"1997-07-01","amended_by":"BGBl. I Nr. 61/1997"} -->
+<!-- {"label":"§ 5","id":"NOR12113085","since":"1997-08-01","amended_by":"BGBl. I Nr. 64/1997"} -->
 
 **Ruhegenußbemessungsgrundlage**
 § 5. (1) Die Ruhegenußbemessungsgrundlage beträgt 80 v. H. der Ruhegenußermittlungsgrundlage.
@@ -125,15 +125,6 @@ Die Vereinbarung bedarf der Zustimmung des Bundesministers für Finanzen.
 - 2. wenn die Ruhestandsversetzung wegen vorübergehender oder dauernder Dienstunfähigkeit auf einen Dienstunfall oder eine Berufskrankheit zurückzuführen ist und dem Bundestheaterbediensteten aus diesem Grund eine Versehrtenrente aus der Unfallversicherung der öffentlich Bediensteten gebührt.
 (1c) Die Ruhegenußbemessungsgrundlage darf 62% der Ruhegenußermittlungsgrundlage nicht unterschreiten.
 (2) Als Ruhegenußermittlungsgrundlage gilt, abgesehen von den Bestimmungen der Abs. 4 bis 8, der letzte vertragsmäßig monatlich im voraus gebührende volle Dienstbezug bis zum Höchstausmaß von monatlich 31 900,– S. Der Betrag von 31 900,– S ändert sich jeweils um den gleichen Hundertsatz, um den der Gehalt eines Beamten des Dienststandes der Allgemeinen Verwaltung in der Dienstklasse VIII, Gehaltsstufe 7 zuzüglich allfälliger Teuerungszulagen geändert wird. Sonderzulagen, die Kinderzulage, Pauschalien aller Art, Zulagen für besonders bezeichnete Dienstleistungen, insbesondere die den Nebengebühren nach § 15 des Gehaltsgesetzes 1956, BGBl. Nr. 54, entsprechen, bleiben außer Betracht.
-(2a) Fallen in die ruhegenußfähige Gesamtdienstzeit Zeiten, in denen der Bundestheaterbedienstete eine Dienstfreistellung nach § 29h des Vertragsbedienstetengesetzes 1948 in Verbindung mit § 17 Abs. 1 BDG 1979 in Anspruch genommen und sich nicht gemäß § 29h des Vertragsbedienstetengesetzes 1948 in Verbindung mit § 13 Abs. 8a GG 1956 zur Zahlung des Pensionsbeitrages auch von den entfallenen Bezügen verpflichtet hat, ist die Ruhegenußermittlungsgrundlage mit jenem Faktor zu vervielfachen, der sich aus Abs. 2b ergibt.
-(2b) Der nach Abs. 2a anzuwendende Faktor ist wie folgt zu ermitteln:
-- 1. Die Monate der ruhegenußfähigen Gesamtdienstzeit, in denen der Bundestheaterbedienstete eine Dienstfreistellung nach § 29h des Vertragsbedienstetengesetzes 1948 in Verbindung mit § 17 Abs. 1 BDG 1979 in Anspruch genommen und sich nicht gemäß § 29h des Vertragsbedienstetengesetzes 1948 in Verbindung mit § 13 Abs. 8a GG 1956 zur Zahlung des Pensionsbeitrages auch von den entfallenen Bezügen verpflichtet hat, sind in dem Prozentausmaß zu zählen, auf das der Monatsbezug für den betreffenden Monat aus diesem Anlaß herabgesetzt war.
-- 2. Die übrigen Monate der ruhegenußfähigen Gesamtdienstzeit sind in vollem Ausmaß zu zählen.
-- 3. Die Summe der Monate nach den Z 1 und 2 ist durch die Anzahl dieser Monate zu teilen. Der Quotient ist der Faktor.
-(2c) Die Abs. 2a und 2b sind nicht anzuwenden, wenn die ruhegenußfähige Gesamtdienstzeit eines Bundestheaterbediensteten, der eine Dienstfreistellung nach § 29h des Vertragsbedienstetengesetzes 1948 in Verbindung mit § 17 Abs. 1 BDG 1979 in Anspruch genommen und sich nicht gemäß § 29h des Vertragsbedienstetengesetzes 1948 in Verbindung mit § 13 Abs. 8a GG 1956 zur Zahlung des Pensionsbeitrages auch von den entfallenen Bezügen verpflichtet hat, unter Außerachtlassung
-- 1. der Zeiten der Dienstfreistellung und
-- 2. zugerechneter Zeiträume
-für die Erlangung des Ruhegenusses im Ausmaß der Ruhegenußbemessungsgrundlage ausreicht.
 (3) Ist zum Zeitpunkt des Ausscheidens eines Bundestheaterbediensteten aus dem Dienststand der
 - 1. für die nächste Vorrückung oder
 - 2. für das Erreichen der Dienstalterszulage erforderliche Zeitraum bereits verstrichen, so sind der Bundestheaterbedienstete, seine Hinterbliebenen und Angehörigen so zu behandeln, als ob die Vorrückung im Zeitpunkt des Ausscheidens aus dem Dienststand bereits eingetreten wäre oder der Bundestheaterbedienstete in diesem Zeitpunkt bereits Anspruch auf die Dienstalterszulage gehabt hätte.
@@ -211,7 +202,7 @@ der Nebengebührenzulage zum Ruhegenuß.
 § 9. Die für Bundesbeamte jeweils geltenden bundesgesetzlichen Vorschriften über den Todesfallbeitrag, den Bestattungskostenbeitrag und den Pflegekostenbeitrag sind sinngemäß anzuwenden.
 
 ## § 10
-<!-- {"label":"§ 10","id":"NOR12114028","since":"1997-07-01","amended_by":"BGBl. I Nr. 61/1997"} -->
+<!-- {"label":"§ 10","id":"NOR12114768","since":"1997-08-01","amended_by":"BGBl. I Nr. 123/1998"} -->
 
 **Pensionsbeitrag**
 § 10. (1) Bundestheaterbedienstete des Dienststandes, auf die dieses Bundesgesetz anzuwenden ist, haben von ihren Dienstbezügen (§ 5 Abs. 2 und 3), von den Sonderzahlungen und vom Nebengebührendurchschnittssatz Pensionsbeiträge im Ausmaß der nachstehenden Prozentsätze zu entrichten.
