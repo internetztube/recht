@@ -116,7 +116,7 @@ Auf Grund der Zahlung von Beiträgen, die gemäß der Beitragsberechnung geleist
 
 § 15.
 (1) Die Bestimmungen dieser Verordnung finden sinngemäß Anwendung, wenn die Konkurseröffnung mangels einer Mehrheit von Gläubigern oder eines hinreichenden Vermögens unterbleibt oder der Konkurs aus einem dieser Gründe aufgehoben wird. In diesem Falle haben die Liquidatoren oder der Vorstand die sonst dem Masseverwalter obliegenden Aufgaben zu erfüllen. Das Registergericht kann an ihrer Stelle von Amts wegen oder auf Antrag andere Personen mit diesen Obliegenheiten betrauen.
-(2) Wegen nicht ausreichender Deckung der Kosten des Konkursverfahrens (§§ 73, Absatz 2, und 166 Absatz 2, K. O.) darf der Konkurs nur dann unterbleiben oder aufgehoben werden, wenn die Kosten voraussichtlich auch in den Nachschüssen der Genossenschafter (§ 2) keine Deckung finden.
+(2) Wegen nicht ausreichender Deckung der Kosten des Konkursverfahrens (§ 72 Abs. 2 und § 166 Abs. 2 KO) darf der Konkurs nur dann unterbleiben oder aufgehoben werden, wenn die Kosten voraussichtlich auch in den Nachschüssen der Genossenschafter (§ 2) keine Deckung finden.
 
 ## § 16
 <!-- {"label":"§ 16","id":"NOR12023456","since":"1918-04-01"} -->
@@ -136,4 +136,4 @@ Ein Ausgleichsverfahren ist auch bei Erwerbs- und Wirtschaftsgenossenschaften zu
 § 18.
 (1) Diese Verordnung tritt am ersten Tage des auf ihre Kundmachung folgenden Monates in Wirksamkeit.
 (2) Sie findet auch auf bereits eröffnete, am Tage der Kundmachung der Verordnung aber noch nicht beendete Konkurse von Genossenschaften Anwendung; doch gelten die Bestimmungen des § 3, Absatz 3, für Genossenschafter nicht, deren Haftung an diesem Tage bereits erloschen war.
-(3) Die Bestimmungen des § 1, Absatz 5, Ausgl. O., ferner die Bestimmungen der §§ 60 bis 75, 85 und 86 Gen. G., soweit sie Gegenstände betreffen, die in dieser Verordnung geregelt sind, finden während der Dauer der Geltung dieser Verordnung keine Anwendung.
+(Anm.: Abs. 3 aufgehoben durch Art. IV Z 2, BGBl. Nr. 371/1982)
