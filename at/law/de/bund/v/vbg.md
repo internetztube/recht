@@ -169,6 +169,28 @@ Dienstpflichten des Vorgesetzten und des Dienststellenleiters
 - 1. wenn die Meldung eine amtliche Tätigkeit beeinträchtigen würde, deren Wirksamkeit eines persönlichen Vertrauensverhältnisses bedarf, oder
 - 2. wenn und solange hinreichende Gründe für die Annahme vorliegen, die Strafbarkeit der Tat werde binnen kurzem durch schadenbereinigende Maßnahmen entfallen.
 
+## § 5c
+<!-- {"label":"§ 5c","id":"NOR40060247","since":"2005-01-01","amended_by":"BGBl. I Nr. 176/2004"} -->
+
+**Telearbeit**
+§ 5c. (1) Soweit nicht dienstliche oder sonstige öffentliche Interessen entgegenstehen, kann mit einem Vertragsbediensteten vereinbart werden, dass er regelmäßig bestimmte dienstliche Aufgaben in seiner Wohnung oder einer von ihm selbst gewählten, nicht zu seiner Dienststelle gehörigen Örtlichkeit unter Einsatz der dafür erforderlichen Informations- und Kommunikationstechnik verrichtet (Telearbeit), wenn
+- 1. sich der Vertragsbedienstete hinsichtlich Arbeitserfolg, Einsatzbereitschaft und der Fähigkeit zum selbständigen Arbeiten bewährt hat,
+- 2. die Erreichung des vom Vertragsbediensteten zu erwartenden Arbeitserfolges durch ergebnisorientierte Kontrollen festgestellt werden kann und
+- 3. der Vertragsbedienstete sich verpflichtet, die für die Wahrung der Datensicherheit, Amtsverschwiegenheit und anderer Geheimhaltungspflichten erforderlichen Vorkehrungen zu treffen.
+(2) In der Vereinbarung nach Abs. 1 sind insbesondere zu regeln:
+- 1. Art, Umfang und Qualität der in Form von Telearbeit zu erledigenden dienstlichen Aufgaben,
+- 2. die dienstlichen Abläufe und die Formen der Kommunikation zwischen Vorgesetzten und Mitarbeitern der Dienststelle und dem Telearbeit verrichtenden Vertragsbediensteten,
+- 3. die Zeiten, in denen der Telearbeit verrichtende Vertragsbedienstete sich dienstlich erreichbar zu halten hat und
+- 4. die Anlassfälle und Zeiten, in denen der Telearbeit verrichtende Vertragsbedienstete verpflichtet ist, an der Dienststelle anwesend zu sein.
+(3) Telearbeit kann höchstens für die Dauer eines Jahres vereinbart werden. Verlängerungen um jeweils höchstens ein Jahr sind zulässig.
+(4) Die Vereinbarung von Telearbeit endet
+- 1. durch Erklärung des Dienstgebers, wenn
+  - a) eine der Voraussetzungen nach Abs. 1 entfällt,
+  - b) der Vertragsbedienstete einer sich aus Abs. 1 Z 3 oder Abs. 2 Z 2 bis 4 ergebenden Verpflichtung wiederholt nicht nachkommt oder
+  - c) der Vertragsbedienstete wiederholt den in der regelmäßigen Wochendienstzeit zu erwartenden Arbeitserfolg nicht erbringt oder
+- 2. durch Erklärung des Vertragsbediensteten.
+(5) Vom Bund sind dem Vertragsbediensteten die zur Verrichtung von Telearbeit erforderliche technische Ausstattung sowie die dafür notwendigen Arbeitsmittel zur Verfügung zu stellen.
+
 ## § 6
 <!-- {"label":"§ 6","id":"NOR12116807","since":"1999-01-01","amended_by":"BGBl. I Nr. 10/1999"} -->
 
@@ -446,10 +468,10 @@ beträgt
 in der Entlohnungsgruppe I Entlohnungsstufe I Euro
 ---------------------------I----------------------I---------------
 p 1 bis p 5, e, d, c, b I I
----------------------------I----------------------I 129,0
+---------------------------I----------------------I 132,0 Euro
 a I 1 bis 8 I
 ---------------------------I----------------------I----------------
-a I ab 9 I 163,9
+a I ab 9 I 167,7 Euro
 (3) Ein Anspruch auf Verwaltungsdienstzulage besteht nicht für Zeiträume, für die ein Anspruch auf die Heeresdienstzulage nach § 85 besteht.
 (4) Für den Anspruch auf Omnibuslenkerzulage, Pflegedienstzulage und Pflegedienst-Chargenzulage gelten die einschlägigen gesetzlichen Bestimmungen für die Bundesbeamten sinngemäß mit der Maßgabe, daß Vertragsbediensteten des Krankenpflegefachdienstes und Hebammen bis zur Entlohnungsstufe 10 die niedrigere und ab der Entlohnungsstufe 11 die höhere Pflegedienstzulage gebührt.
 (5) (Anm.: mit Ablauf des 31. 12. 2003 außer Kraft getreten)
@@ -649,7 +671,7 @@ bei einer Minderung der Erwerbsfähigkeit von mindestens
 
 Änderung des Urlaubsausmaßes
 § 27c. (1) Das in den §§ 27a und 27b ausgedrückte Urlaubsausmaß ändert sich entsprechend, wenn der Vertragsbedienstete nicht vollbeschäftigt ist.
-(2) Anlässlich jeder Verfügung einer Änderung des Beschäftigungsausmaßes im Sinne des Abs. 1 Z 1 und 2 und des § 27a Abs. 8 ist das gemäß §§ 27a und 27b ausgedrückte Urlaubsausmaß für das jeweilige Kalenderjahr entsprechend dem über das gesamte Kalenderjahr gemessenen durchschnittlichen Beschäftigungsausmaß neu zu berechnen. Nicht verfallene Ansprüche auf Erholungsurlaub aus vorangegangenen Kalenderjahren bleiben davon unberührt.
+(2) Anlässlich jeder Verfügung einer Änderung des Beschäftigungsausmaßes im Sinne des Abs. 1 und des § 27a Abs. 8 ist das gemäß §§ 27a und 27b ausgedrückte Urlaubsausmaß für das jeweilige Kalenderjahr entsprechend dem über das gesamte Kalenderjahr gemessenen durchschnittlichen Beschäftigungsausmaß neu zu berechnen. Nicht verfallene Ansprüche auf Erholungsurlaub aus vorangegangenen Kalenderjahren bleiben davon unberührt.
 
 ## § 27e
 <!-- {"label":"§ 27e","id":"NOR12108368","since":"1994-01-01","amended_by":"BGBl. Nr. 16/1994"} -->
@@ -774,7 +796,8 @@ zeitabhängige Rechte
   - a) zur Ausbildung des Vertragsbediensteten für seine dienstliche Verwendung oder
   - b) zur Begründung eines Dienstverhältnisses zu einer Einrichtung der Europäischen Union oder zu einer sonstigen zwischenstaatlichen Einrichtung, der Österreich angehört, oder
   - c) zur Begründung eines Dienstverhältnisses gemäß §§ 3 oder 4 des Entwicklungshelfergesetzes, BGBl. Nr. 574/1983, oder
-  - d) zur Teilnahme an Partnerschaftsprojekten im Rahmen von Außenhilfsprogrammen der Europäischen Union (insbesondere so genannten Twinning-Projekten)
+  - d) zur Teilnahme an Partnerschaftsprojekten im Rahmen von Außenhilfsprogrammen der Europäischen Union (insbesondere so genannten Twinning-Projekten) oder
+  - e) zur Begründung eines Dienstverhältnisses zu einer anderen inländischen Gebietskörperschaft, zu einem inländischen Gemeindeverband oder zu einer vergleichbaren Einrichtung eines Staates, der oder dessen Rechtsnachfolger nunmehr Mitgliedstaat des Europäischen Wirtschaftsraumes oder der Europäischen Union ist,
 gewährt worden ist: für alle von Z 2 erfassten Karenzurlaube insgesamt fünf Jahre, davon für allfällige von lit. a erfasste Karenzurlaube insgesamt höchstens drei Jahre.
 (5) In den Fällen des Abs. 4 Z 2 bedarf die Berücksichtigung für zeitabhängige Rechte eines Antrages. Ein solcher Antrag ist bei sonstiger Unwirksamkeit spätestens ein Jahr nach Beendigung des Karenzurlaubes zu stellen.
 (6) Zeiten eines früheren Karenzurlaubes, die für Rechte, die von der Dauer des Dienstverhältnisses abhängen, berücksichtigt worden sind, sind auf die Höchstdauer nach Abs. 4 Z 2 anzurechnen. Dies gilt nicht für berücksichtigte Zeiten eines Karenzurlaubes, der kraft Gesetzes eingetreten ist oder auf dessen Gewährung ein Rechtsanspruch bestanden hat.
@@ -814,7 +837,7 @@ Pflegefreistellung
 § 29f. (1) Der Vertragsbedienstete hat - unbeschadet des § 29a - Anspruch auf Pflegefreistellung, wenn er aus einem der folgenden Gründe nachweislich an der Dienstleistung verhindert ist:
 - 1. wegen der notwendigen Pflege eines im gemeinsamen Haushalt lebenden erkrankten oder verunglückten nahen Angehörigen oder
 - 2. wegen der notwendigen Betreuung seines Kindes, Wahl- oder Pflegekindes, wenn die Person, die das Kind ständig betreut hat, aus den Gründen des § 15d Abs. 2 Z 1 bis 4 MSchG für diese Pflege ausfällt.
-(2) Als nahe Angehörige sind der Ehegatte und Personen anzusehen, die mit dem Beamten in gerader Linie verwandt sind, ferner Geschwister, Stief-, Wahl- und Pflegekinder sowie die Person, mit der der Vertragsbedienstete in Lebensgemeinschaft lebt.
+(2) Als nahe Angehörige sind der Ehegatte und Personen anzusehen, die mit dem Vertragsbediensteten in gerader Linie verwandt sind, ferner Geschwister, Stief-, Wahl- und Pflegekinder sowie die Person, mit der der Vertragsbedienstete in Lebensgemeinschaft lebt.
 (3) Die Pflegefreistellung nach Abs. 1 darf im Kalenderjahr das Ausmaß der regelmäßigen Wochendienstzeit des Vertragsbediensteten nach § 48 Abs. 2 oder 6 BDG 1979 nicht übersteigen. Sie vermindert sich entsprechend, wenn der Bedienstete teilbeschäftigt ist.
 (4) Darüber hinaus besteht - unbeschadet des § 29a - Anspruch auf Pflegefreistellung bis zum Höchstausmaß einer weiteren Woche der im Abs. 3 angeführten Dienstzeit im Kalenderjahr, wenn der Vertragsbedienstete
 - 1. den Anspruch auf Pflegefreistellung nach Abs. 1 verbraucht hat und
@@ -888,7 +911,7 @@ Familienhospizfreistellung
 - 1. Dienstplanerleichterung (zB Diensttausch, Einarbeitung),
 - 2. Herabsetzung der regelmäßigen Wochendienstzeit in dem von ihm beantragten prozentuellen Ausmaß unter anteiliger Kürzung seiner Bezüge oder
 - 3. gänzliche Dienstfreistellung gegen Entfall der Bezüge
-zu gewähren. Eine solche Maßnahme ist auch für die Sterbebegleitung von Geschwistern, Schwiegereltern und Schwiegerkindern zu gewähren. Dienstplanerleichterungen dürfen nicht zu einer erheblichen Beeinträchtigung des Dienstbetriebes führen. Auf die Herabsetzung der regelmäßigen Wochendienstzeit sind die §§ 50c und 50d Abs. 1 und 2 BDG 1979 anzuwenden. Dem Vertragsbediensteten ist auf sein Ansuchen eine Verlängerung der Maßnahme zu gewähren, wobei die Gesamtdauer der Maßnahmen pro Anlassfall sechs Monate nicht überschreiten darf.
+zu gewähren. Eine solche Maßnahme ist auch für die Sterbebegleitung von Schwiegereltern und Schwiegerkindern zu gewähren. Dienstplanerleichterungen dürfen nicht zu einer erheblichen Beeinträchtigung des Dienstbetriebes führen. Auf die Herabsetzung der regelmäßigen Wochendienstzeit sind die §§ 50c und 50d Abs. 1 und 2 BDG 1979 anzuwenden. Dem Vertragsbediensteten ist auf sein Ansuchen eine Verlängerung der Maßnahme zu gewähren, wobei die Gesamtdauer der Maßnahmen pro Anlassfall sechs Monate nicht überschreiten darf.
 (2) Der Vertragsbedienstete hat sowohl den Grund für die Maßnahme und deren Verlängerung als auch das Angehörigenverhältnis glaubhaft zu machen. Auf Verlangen der Personalstelle ist eine schriftliche Bescheinigung über das Angehörigenverhältnis vorzulegen.
 (3) Die Personalstelle hat über die vom Vertragsbediensteten beantragte Maßnahme innerhalb von fünf Arbeitstagen, über die Verlängerung innerhalb von zehn Arbeitstagen ab Einlangen des Ansuchens zu entscheiden.
 (4) Die Abs. 1 bis 3 sind auch bei der Betreuung von im gemeinsamen Haushalt lebenden, schwerst erkrankten Kindern (Wahl- oder Pflegekindern) des Vertragsbediensteten anzuwenden.
@@ -1181,31 +1204,33 @@ Monatsentgelt, Dienstzulagen, Erzieherzulage und Vergütungen für
 Schul- und Unterrichtspraktika im Entlohnungsschema I L
 § 41. (1) Das Monatsentgelt der Vertragslehrer des Entlohnungsschemas I L beträgt:
 __________________________________________________________
-in der in der Entlohnungsgruppe
+in der in der
 Entloh- _______________________________________________
-nungs- l pa l 1 l 2a 2 l 2a l l 2b l l 3
+nungs- Entlohnungsgruppe
 stufe _______________________________________________
+l pa l 1 l 2a 2 l 2a 1 l 2b 1 l 3
+__________________________________________________________
 Euro
 __________________________________________________________
-1 2039,5 1843,4 1676,2 1566,8 1431,4 1286,0
-2 2039,5 1903,4 1727,0 1613,6 1457,6 1308,0
-3 2039,5 1963,6 1777,4 1660,6 1485,2 1329,5
-4 2211,3 2030,4 1828,2 1707,7 1513,2 1351,4
-5 2383,7 2174,7 1878,6 1754,8 1542,5 1373,4
-6 2555,9 2326,4 1981,9 1850,9 1618,7 1407,3
-7 2727,7 2478,1 2105,3 1950,2 1696,3 1460,1
-8 2899,8 2624,5 2228,2 2048,6 1773,7 1516,4
-9 3072,6 2776,0 2370,0 2161,7 1850,6 1574,8
-10 3245,9 2931,7 2511,8 2275,2 1927,8 1634,2
-11 3419,3 3069,4 2655,3 2390,0 2004,2 1694,2
-12 3593,5 3220,0 2798,6 2504,0 2109,8 1753,1
-13 3766,9 3370,5 2941,4 2619,1 2215,5 1813,2
-14 3940,5 3521,3 3084,6 2733,8 2320,8 1873,5
-15 4114,4 3671,8 3227,8 2848,1 2426,2 1955,5
-16 4356,3 3817,8 3354,8 2948,0 2519,4 2037,4
-17 4586,7 4008,3 3488,7 3054,3 2616,7 2118,5
-18 4817,1 4008,3 3631,0 3167,6 2720,8 2199,9
-19 5046,7 4293,5 3761,1 3270,5 2815,6 2281,2
+1 2086,4 1885,8 1714,8 1602,8 1464,3 1315,6
+2 2086,4 1947,2 1766,7 1650,7 1491,1 1338,1
+3 2086,4 2008,8 1818,3 1698,8 1519,4 1360,1
+4 2262,2 2077,1 1870,2 1747,0 1548,0 1382,5
+5 2438,5 2224,7 1921,8 1795,2 1578,0 1405,0
+6 2614,7 2379,9 2027,5 1893,5 1655,9 1439,7
+7 2790,4 2535,1 2153,7 1995,1 1735,3 1493,7
+8 2966,5 2684,9 2279,4 2095,7 1814,5 1551,3
+9 3143,3 2839,8 2424,5 2211,4 1893,2 1611,0
+10 3320,6 2999,1 2569,6 2327,5 1972,1 1671,8
+11 3497,9 3140,0 2716,4 2445,0 2050,3 1733,2
+12 3676,2 3294,1 2863,0 2561,6 2158,3 1793,4
+13 3853,5 3448,0 3009,1 2679,3 2266,5 1854,9
+14 4031,1 3602,3 3155,5 2796,7 2374,2 1916,6
+15 4209,0 3756,3 3302,0 2913,6 2482,0 2000,5
+16 4456,5 3905,6 3432,0 3015,8 2577,3 2084,3
+17 4692,2 4100,5 3568,9 3124,5 2676,9 2167,2
+18 4927,9 4100,5 3714,5 3240,5 2783,4 2250,5
+19 5162,8 4392,3 3847,6 3345,7 2880,4 2333,7
 (2) Den Vertragslehrern des Entlohnungsschemas I L gebühren Dienstzulagen und die Erzieherzulage im Ausmaß der um 5 vH erhöhten Dienstzulagen bzw. Erzieherzulage, auf die die vergleichbaren Lehrer, die im öffentlich-rechtlichen Dienstverhältnis stehen, nach den §§ 57 bis 60a des Gehaltsgesetzes 1956, BGBl. Nr. 54, Anspruch haben. Hiebei ist § 60a Abs. 1 Z 2 und Abs. 5 des Gehaltsgesetzes 1956 mit der Maßgabe anzuwenden, daß die dort angeführte Erziehertätigkeit nicht neben einer unterrichtlichen Verwendung ausgeübt werden muß.
 § 17 bleibt unberührt. Die Dienstzulagen, auf die § 58 Abs. 7, § 59a Abs. 5 oder 5a, § 59b oder § 60 Abs. 6 bis 8 des Gehaltsgesetzes 1956 anzuwenden sind, und die Erzieherzulage bleiben vom § 21 unberührt.
 (3) Vertragslehrer des Entlohnungsschemas I L, die an land- und forstwirtschaftlichen Lehranstalten zwar für eine dauernde Beschäftigung aufgenommen werden, aber nur während eines Teiles des Schuljahres zur Unterrichtserteilung herangezogen werden oder deren Beschäftigungsausmaß sich während des Schuljahres ändert, gebührt während der Zeit der Unterrichtserteilung das Monatsentgelt nach dem tatsächlichen Beschäftigungsausmaß. In den Monaten Juli und August gebührt ein Monatsentgelt in der Höhe von je einem Zehntel der Summe der während der Unterrichtserteilung im betreffenden Schuljahr bezogenen Monatsentgelte und der Kinderzulage.
@@ -1323,11 +1348,11 @@ gesicherter Verwendung
 ## § 42g
 <!-- {"label":"§ 42g","id":"NOR40060266","since":"2005-01-01","amended_by":"BGBl. I Nr. 176/2004"} -->
 
-Einreihung von Vertragslehrern des Entlohnungsschemas II L in das
-Entlohnungsschema I L
+**Einreihung von Vertragslehrern des Entlohnungsschemas II L in das Entlohnungsschema I L**
 § 42g. (1) Nach Ablauf der Gesamtverwendungsdauer nach § 42e Abs. 1 ist der Vertragslehrer in das Entlohnungsschema I L einzureihen wenn er
 - 1. innerhalb des Landesschulratsbereiches beschäftigt werden kann, wobei auf eine möglichst geringe Wegstrecke zum künftigen Dienstort Bedacht zu nehmen ist, und
 - 2. mit dieser Beschäftigung einverstanden ist und sie auch tatsächlich ausübt.
+(1a) Die Verwendung, mit der eine Einreihung gemäß Abs. 1 erfolgt, gilt in dem im Zeitpunkt dieser Einreihung gegebenen Ausmaß als gesicherte Verwendung gemäß § 39 Abs. 2 Z 1.
 (2) Eine Einreihung in das Entlohnungsschema I L vor Ablauf der Gesamtverwendungsdauer nach § 42e Abs. 1 ist zulässig.
 (3) Die Einreihung eines Vertragslehrers des Entlohnungsschemas II L in das Entlohnungsschema I L bedarf keiner Ausschreibung, wenn der Vertragslehrer bereits auf Grund eines Ausschreibungsverfahrens mit einer Tätigkeit im Entlohnungsschema II L betraut worden ist.
 (4) Stehen mehrere Vertragslehrer des Entlohnungsschemas II L gleichzeitig zur Einreihung in das Entlohnungsschema I L heran und können nicht alle verwendet werden, so sind zunächst jene in das Entlohnungsschema I L einzureihen, die die längere Verwendungsdauer als Lehrer aufweisen.
@@ -1345,25 +1370,24 @@ Entlohnungsgruppen des Entlohnungsschemas II L
 Jahresentlohnung des Entlohnungsschemas II L
 § 44. Die Jahresentlohnung der Vertragslehrer des Entlohnungsschemas II L beträgt:
 ________________________________________________
-in der für Unterrichts- für jede
-Entloh- gegenstände der Jahreswochen-
-nungs- Lehrverpflich- stunde
-gruppe tungsgruppe __________________
-Euro
-________________________________________________
-l pa 1856,4
-________________________________________________
-I 1422,0
-II 1346,4
-III 1279,2
-l 1 IV 1112,4
-IVa 1164,0
-IVb 1190,4
-V 1065,6
-________________________________________________
-l 2a 2 939,6
-l 2a 1 877,2
-l 2b 1 771,6
+in der Entloh- für Unterrichts- für jede Jahres-
+nungsgruppe gegenstände der wochenstunde
+Lehrverpflich- Euro
+tungsgruppe
+_______________________________________________________
+l pa 1899,6
+_______________________________________________________
+l 1 I 1454,4
+II 1377,6
+III 1308,0
+IV 1137,6
+IVa 1190,4
+IVb 1218,0
+V 1090,8
+_______________________________________________________
+l 2a 2 961,2
+l 2a 1 897,6
+l 2b 1 789,6
 l 3 729,6
 
 ## § 44a
@@ -1402,25 +1426,25 @@ jährlich.
 <!-- {"label":"§ 44b","id":"NOR40060270","since":"2005-01-01","amended_by":"BGBl. I Nr. 176/2004"} -->
 
 § 44b. (1) An Hauptschulen, an Sonderschulen, die nach dem Lehrplan einer Hauptschule geführt werden, und in Polytechnischen Schulen gebührt Vertragslehrern des Entlohnungsschemas II L, die in den Unterrichtsgegenständen Deutsch, Mathematik bzw. Lebende Fremdsprache leistungsdifferenzierten Unterricht erteilen, für die Dauer dieser Verwendung eine Dienstzulage. Diese Dienstzulage beträgt jährlich
-- 1. 594,4 €, wenn sie in einer Schülergruppe oder Klasse,
-- 2. 742,9 €, wenn sie in zwei oder mehr Schülergruppen oder Klassen
+- 1. 608,1 Euro, wenn sie in einer Schülergruppe oder Klasse,
+- 2. 760,0 Euro, wenn sie in zwei oder mehr Schülergruppen oder Klassen
 im selben Unterrichtsgegenstand,
-- 3. 892,5 €, wenn sie in zwei oder mehr Schülergruppen oder Klassen in verschiedenen Unterrichtsgegenständen
+- 3. 913,0 Euro, wenn sie in zwei oder mehr Schülergruppen oder Klassen in verschiedenen Unterrichtsgegenständen
 leistungsdifferenzierten Unterricht erteilen.
 (2) Vertragslehrern des Entlohnungsschemas II L, die an Berufsschulen in den leistungsdifferenzierten Pflichtgegenständen im Bereich des betriebswirtschaftlichen und fachtheoretischen Unterrichts unterrichten, gebührt für die Dauer der Verwendung eine Dienstzulage. Diese Dienstzulage beträgt jährlich
-- 1. 594,4 €, wenn sie in einer oder zwei,
-- 2. 742,9 €, wenn sie in drei oder vier,
-- 3. 820,9 €, wenn sie in fünf oder mehr
+- 1. 608,1 Euro, wenn sie in einer oder zwei,
+- 2. 760,0 Euro, wenn sie in drei oder vier,
+- 3. 839,8 Euro, wenn sie in fünf oder mehr
 Schülergruppen je Schuljahr leistungsdifferenzierten Unterricht erteilen. Abweichend vom ersten Satz gebührt die Dienstzulage an lehrgangsmäßigen Berufsschulen für die Dauer des betreffenden Schuljahres.
 
 ## § 44c
 <!-- {"label":"§ 44c","id":"NOR40060271","since":"2005-01-01","amended_by":"BGBl. I Nr. 176/2004"} -->
 
 § 44c. (1) Vertragslehrern (Vertragserziehern) des Entlohnungsschemas II L, die im Ausmaß von mindestens drei Viertel ihrer Lehrverpflichtung als Erzieher an Internatsschulen oder Schülerheimen des Bundes oder an gleichartigen Anstalten verwendet werden, gebührt - sofern nicht § 10 Abs. 9 BLVG anzuwenden ist - für die Dauer der Verwendung eine Erzieherzulage. Die Erzieherzulage beträgt jährlich
-in der Entlohnungsgruppe l 1 ....................... 3 559,9 €,
-in den Entlohnungsgruppen l 2a ...................... 3 144,5 €,
-in den Entlohnungsgruppen l 2b ...................... 2 614,1 €,
-in der Entlohnungsgruppe l 3 ....................... 1 963,4 €.
+in der Entlohnungsgruppe l 1 ....................... 3 641,8 Euro,
+in den Entlohnungsgruppen l 2a ...................... 3 216,8 Euro,
+in den Entlohnungsgruppen l 2b ...................... 2 674,2 Euro,
+in der Entlohnungsgruppe l 3 ....................... 2 008,6 Euro.
 § 60a Abs. 3, 4, 8 und 9 des Gehaltsgesetzes 1956 ist sinngemäß
 anzuwenden.
 (2) Vertragslehrern des Entlohnungsschemas II L, die zwar nicht in
@@ -2010,28 +2034,29 @@ beträgt; eine darüber hinausgehende Beauftragung bis zu insgesamt acht Semeste
 Monatsentgelt
 § 54. Das Monatsentgelt des vollbeschäftigten Vertragsassistenten beträgt:
 _________________________________
-in der Euro
-Entlohnungsstufe
-_________________________________
-1 1843,4
-2 1903,4
-3 1963,6
-4 2030,4
-5 2174,7
-6 2326,4
-7 2478,1
-8 2624,5
-9 2776,0
-10 2931,7
-11 3069,4
-12 3220,0
-13 3370,5
-14 3521,3
-15 3671,8
-16 3817,8
-17 4008,3
-18 4008,3
-19 4293,5
+in der Ent- Euro
+lohnungs-
+stufe
+___________________________
+1 1885,8
+2 1947,2
+3 2008,8
+4 2077,1
+5 2224,7
+6 2379,9
+7 2535,1
+8 2684,9
+9 2839,8
+10 2999,1
+11 3140,0
+12 3294,1
+13 3448,0
+14 3602,3
+15 3756,3
+16 3905,6
+17 4100,5
+18 4100,5
+19 4392,3
 
 ## § 54a
 <!-- {"label":"§ 54a","id":"NOR40019868","since":"1999-10-01","amended_by":"BGBl. I Nr. 87/2001"} -->
@@ -2065,7 +2090,7 @@ gebührt eine Dienstzulage im Ausmaß eines Vorrückungsbetrages. Diese Dienstzu
 Vergütung für die Erfüllung von ärztlichen oder
 zahnärztlichen Aufgaben im Rahmen einer öffentlichen
 Krankenanstalt
-§ 54e. (1) Den an der Universität in ärztlicher oder zahnärztlicher Verwendung stehenden Vertragsassistenten gebührt für ihre Mitwirkung gemäß § 155 Abs. 5 BDG 1979 eine monatliche Vergütung. Die Vergütung beträgt 309,2 €. Diese Vergütung erhöht sich für die Dauer der Wirksamkeit einer Vereinbarung gemäß § 3 Abs. 4 und § 4 KA-AZG, die die nach diesen Bestimmungen zulässigen Arbeitszeitgrenzen voll ausschöpft, auf 422,6 €.
+§ 54e. (1) Den an der Universität in ärztlicher oder zahnärztlicher Verwendung stehenden Vertragsassistenten gebührt für ihre Mitwirkung gemäß § 155 Abs. 5 BDG 1979 eine monatliche Vergütung. Die Vergütung beträgt 316,3 Euro. Diese Vergütung erhöht sich für die Dauer der Wirksamkeit einer Vereinbarung gemäß § 3 Abs. 4 und § 4 KA-AZG, die die nach diesen Bestimmungen zulässigen Arbeitszeitgrenzen voll ausschöpft, auf 432,3 Euro.
 (2) Der Anspruch auf die Vergütung nach Abs. 1 wird durch einen Urlaub oder eine Freistellung gemäß § 160 BDG 1979, während dessen (derer) der Vertragsassistent den Anspruch auf Monatsentgelt behält, oder eine Dienstverhinderung auf Grund eines Dienstunfalles nicht berührt. Unterbleibt die Mitwirkung an den im Abs. 1 genannten Aufgaben aus einem anderen Grund für länger als einen Monat, ruht die Vergütung von dem auf den Ablauf dieser Frist folgenden Monatsersten bis zum Letzten des Monates, in dem der Vertragsassistent die Mitwirkung wieder aufnimmt. Anspruch auf die Vergütung nach Abs. 1 kann jedoch immer nur für Zeiträume bestehen, für die auch ein Anspruch auf Monatsentgelt besteht.
 (3) Nicht vollbeschäftigte Vertragsassistenten erhalten den ihrer Arbeitszeit entsprechenden Teil der Vergütung nach Abs. 1.
 (4) Personen, deren Dienstverhältnis am 1. Jänner 2000 nicht mehr bestanden hat, gebührt für Zeiträume im Kalenderjahr 1999, während derer sie die Anspruchsvoraussetzungen erfüllt haben, die Vergütung nach Abs. 1 nur auf Antrag.
@@ -2103,28 +2128,29 @@ Vertragsdozenten
 Monatsentgelt
 § 56. Das Monatsentgelt des vollbeschäftigten Vertragsdozenten beträgt:
 _________________________________
-in der Euro
-Entlohnungsstufe
-_________________________________
-1 2005,6
-2 2065,0
-3 2124,8
-4 2563,5
-5 2712,6
-6 2861,5
-7 3015,2
-8 3161,8
-9 3305,9
-10 3456,5
-11 3607,3
-12 3757,8
-13 3906,0
-14 4074,4
-15 4312,2
-16 4597,5
-17 4882,7
-18 4882,7
-19 5167,9
+in der Ent- Euro
+lohnungs-
+stufe
+___________________________
+1 2051,7
+2 2112,5
+3 2173,7
+4 2622,5
+5 2775,0
+6 2927,3
+7 3084,5
+8 3234,5
+9 3381,9
+10 3536,0
+11 3690,3
+12 3844,2
+13 3995,8
+14 4168,1
+15 4411,4
+16 4703,2
+17 4995,0
+18 4995,0
+19 5286,8
 
 ## § 56a
 <!-- {"label":"§ 56a","id":"NOR40019875","since":"1999-01-01","amended_by":"BGBl. I Nr. 87/2001"} -->
@@ -2154,7 +2180,7 @@ _________________________________
 Vergütung für die Erfüllung von ärztlichen oder
 zahnärztlichen Aufgaben im Rahmen einer öffentlichen
 Krankenanstalt
-§ 56e. (1) Den an der Universität in ärztlicher oder zahnärztlicher Verwendung stehenden Vertragsdozenten gebührt für ihre Mitwirkung gemäß § 155 Abs. 5 BDG 1979 eine monatliche Vergütung. Die Vergütung beträgt 309,2 €. Diese Vergütung erhöht sich für die Dauer der Wirksamkeit einer Vereinbarung gemäß § 3 Abs. 4 und § 4 KA-AZG, die die nach diesen Bestimmungen zulässigen Arbeitszeitgrenzen voll ausschöpft, auf 422,6 €.
+§ 56e. (1) Den an der Medizinischen Universität in ärztlicher oder zahnärztlicher Verwendung stehenden Vertragsdozenten gebührt für ihre Mitwirkung gemäß § 155 Abs. 5 BDG 1979 eine monatliche Vergütung. Die Vergütung beträgt 316,3 Euro. Diese Vergütung erhöht sich für die Dauer der Wirksamkeit einer Vereinbarung gemäß § 3 Abs. 4 und § 4 KA-AZG, die die nach diesen Bestimmungen zulässigen Arbeitszeitgrenzen voll ausschöpft, auf 432,3 Euro.
 (2) § 54e Abs. 2 bis 4 ist anzuwenden.
 
 ## § 57
@@ -2515,58 +2541,58 @@ lohnungs- v1 v2 v3 v4
 stufe ______________________________________
 Euro
 ____________________________________________________
-1 1879,5 1453,8 1301,9 1210,2
-2 1879,5 1486,0 1316,5 1231,5
-3 1879,5 1522,4 1353,3 1252,3
-4 1983,1 1597,3 1378,9 1273,2
-5 2090,1 1673,5 1404,6 1294,1
-6 2233,2 1749,5 1430,3 1314,9
-7 2346,1 1824,0 1456,0 1335,9
-8 2466,5 1903,8 1481,7 1356,7
-9 2592,3 1944,5 1507,5 1377,5
-10 2669,8 1985,0 1533,8 1398,4
-11 2741,5 2025,4 1559,9 1419,3
-12 2782,1 2065,8 1586,1 1440,2
-13 2822,7 2106,3 1612,6 1460,9
-14 2863,3 2146,7 1639,1 1481,9
-15 2904,0 2187,2 1665,8 1502,8
-16 2944,7 2227,6 1692,4 1524,1
-17 2985,4 2268,0 1719,0 1545,4
-18 3026,0 2308,4 1745,7 1566,8
-19 3066,6 2349,0 1772,2 1590,0
-20 3107,3 2389,4 1799,0 1612,6
-21 3148,1 2391,3 1825,4 1658,1
+1 1922,7 1487,2 1331,8 1238,0
+2 1922,7 1520,2 1346,8 1259,8
+3 1922,7 1557,4 1384,4 1281,1
+4 2028,7 1634,0 1410,6 1302,5
+5 2138,2 1712,0 1436,9 1323,9
+6 2284,6 1789,7 1463,2 1345,1
+7 2400,1 1866,0 1489,5 1366,6
+8 2523,2 1947,6 1515,8 1387,9
+9 2651,9 1989,2 1542,2 1409,2
+10 2731,2 2030,7 1569,1 1430,6
+11 2804,6 2072,0 1595,8 1451,9
+12 2846,1 2113,3 1622,6 1473,3
+13 2887,6 2154,7 1649,7 1494,5
+14 2929,2 2196,1 1676,8 1516,0
+15 2970,8 2237,5 1704,1 1537,4
+16 3012,4 2278,8 1731,3 1559,2
+17 3054,1 2320,2 1758,5 1580,9
+18 3095,6 2361,5 1785,9 1602,8
+19 3137,1 2403,0 1813,0 1626,6
+20 3178,8 2444,4 1840,4 1649,7
+21 3220,5 2446,3 1867,4 1696,2
 (2) Während der Ausbildungsphase gebührt das Monatsentgelt des
 vollbeschäftigten Vertragsbediensteten der Entlohnungsgruppen h1, h2
 und h3 abweichend vom § 71 Abs. 2 in folgender Höhe:
 __________________________________________________
 in der Entlohnungsgruppe
-in der Ent- ____________________________________
+in der Ent- ________________________________________
 lohnungs- h1 h2 h3
-stufe ____________________________________
+stufe ________________________________________
 Euro
-__________________________________________________
-1 1310,4 1247,6 1217,9
-2 1325,1 1268,8 1239,3
-3 1361,9 1289,9 1260,5
-4 1387,9 1310,9 1281,5
-5 1413,8 1332,0 1302,6
-6 1439,6 1353,0 1323,5
-7 1465,5 1374,2 1344,5
-8 1491,4 1395,1 1365,5
-9 1517,7 1416,1 1386,5
-10 1544,0 1437,1 1407,6
-11 1570,4 1458,2 1428,5
-12 1596,8 1479,2 1449,6
-13 1623,6 1500,1 1470,7
-14 1650,3 1525,0 1491,6
-15 1677,1 1550,2 1512,8
-16 1704,0 1576,6 1534,4
-17 1730,7 1603,6 1555,9
-18 1757,5 1630,2 1577,2
-19 1784,3 1657,2 1600,6
-20 1811,2 1684,2 1623,6
-21 1838,1 1711,2 1669,5
+_____________________________________________________
+1 1340,5 1276,3 1245,9
+2 1355,6 1298,0 1267,8
+3 1393,2 1319,6 1289,5
+4 1419,8 1341,1 1311,0
+5 1446,3 1362,6 1332,6
+6 1472,7 1384,1 1353,9
+7 1499,2 1405,8 1375,4
+8 1525,7 1427,2 1396,9
+9 1552,6 1448,7 1418,4
+10 1579,5 1470,2 1440,0
+11 1606,5 1491,7 1461,4
+12 1633,5 1513,2 1482,9
+13 1660,9 1534,6 1504,5
+14 1688,3 1560,1 1525,9
+15 1715,7 1585,9 1547,6
+16 1743,2 1612,9 1569,7
+17 1770,5 1640,5 1591,7
+18 1797,9 1667,7 1613,5
+19 1825,3 1695,3 1637,4
+20 1852,9 1722,9 1660,9
+21 1880,4 1750,6 1707,9
 
 ## § 73
 <!-- {"label":"§ 73","id":"NOR40060295","since":"2005-01-01","amended_by":"BGBl. I Nr. 176/2004"} -->
@@ -2575,27 +2601,27 @@ Funktionszulage
 § 73. (1) Dem Vertragsbediensteten der Entlohnungsschemata v und h gebührt eine Funktionszulage, wenn er dauernd mit einem Arbeitsplatz betraut ist, der nach § 65 Abs. 4 oder 5 in Verbindung mit § 137 BDG 1979 einer der nachstehend angeführten Bewertungsgruppen zugeordnet ist. Eine solche dauernde Betrauung ist auch in befristeten Dienstverhältnissen und bei Ersatzkräften zulässig. Eine dauernde Betrauung mit einem Arbeitsplatz ist jedoch immer nur dann möglich, wenn keine andere Person mit diesem Arbeitsplatz dauernd betraut ist.
 (2) Die Funktionszulage beträgt für Vertragsbedienstete
 _________________________________
-in der
-Bewertungs- Euro
+in der Euro
+Bewertungs-
 gruppe
-_________________________________
-v1/2 367,0
-v1/3 459,6
-v1/4 1109,6
-_________________________________
-v2/2 39,7
-v2/3 206,1
-v2/4 301,2
-v2/5 396,3
-v2/6 768,8
-_________________________________
-v3/2, h1/2 29,3
-v3/3, h1/3 103,1
-v3/4, h1/4 182,3
-v3/5 269,4
-_________________________________
-v4/2, h2/2 31,6
-v4/3, h2/3 75,4
+_____________________________
+v1/2 375,4
+v1/3 470,2
+v1/4 1135,1
+_____________________________
+v2/2 40,6
+v2/3 210,8
+v2/4 308,1
+v2/5 405,4
+v2/6 786,5
+_____________________________
+v3/2, h1/2 30,0
+v3/3, h1/3 105,5
+v3/4, h1/4 186,5
+v3/5 275,6
+_____________________________
+v4/2, h2/2 32,3
+v4/3, h2/3 77,1
 (3) Durch die für die Bewertungsgruppen v1/4 und v2/6 vorgesehene Funktionszulage gelten alle Mehrleistungen des Vertragsbediensteten in zeitlicher und mengenmäßiger Hinsicht als abgegolten. 30,89% dieser Funktionszulage gelten als Abgeltung für zeitliche Mehrleistungen.
 (4) Ist ein Vertragsbediensteter des Entlohnungsschemas h einer niedrigeren Entlohnungsgruppe dauernd mit der Ausübung einer Funktion einer höheren Entlohnungsgruppe betraut, gebührt ihm die für diese Funktion in der höheren Entlohnungsgruppe vorgesehene Funktionszulage anstelle der in seiner Entlohnungsgruppe vorgesehenen Funktionszulage. Ist jedoch letztere höher, gebührt sie anstelle der in der höheren Entlohnungsgruppe vorgesehenen Funktionszulage.
 (5) In Dienstbereichen, bei denen es nach der Natur des Dienstes notwendig ist, die Vertragsbediensteten nach einiger Zeit zu einer anderen Dienststelle zu versetzen, tritt bei der Anwendung der Abs. 1 bis 4 an die Stelle der dauernden Betrauung einer Funktion die Übertragung einer Funktion für einen Zeitraum, der nach Bestätigung der gemäß § 2e zuständigen Personalstelle ein Jahr übersteigen soll.
@@ -2608,14 +2634,14 @@ Fixes Monatsentgelt
 § 74. (1) Dem Vertragsbediensteten der Bewertungsgruppen v1/5, v1/6 und v1/7 gebührt anstelle des Monatsentgelts nach den §§ 71 oder 72 und einer Funktionszulage ein fixes Monatsentgelt nach Abs. 2.
 (2) Das fixe Monatsentgelt beträgt für Vertragsbedienstete
 1. in der Bewertungsgruppe v1/5
-a) für die ersten fünf Jahre ...................... 6 419,7 €,
-b) ab dem sechsten Jahr ........................... 6 778,5 €,
+a) für die ersten fünf Jahre ................. 6 567,4 Euro,
+b) ab dem sechsten Jahr ...................... 6 934,4 Euro,
 2. in der Bewertungsgruppe v1/6
-a) für die ersten fünf Jahre ...................... 6 845,1 €,
-b) ab dem sechsten Jahr ........................... 7 204,1 €,
+a) für die ersten fünf Jahre ................. 7 002,5 Euro,
+b) ab dem sechsten Jahr ...................... 7 369,8 Euro,
 3. in der Bewertungsgruppe v1/7
-a) für die ersten fünf Jahre ...................... 7 204,1 €,
-b) ab dem sechsten Jahr ........................... 7 702,7 €.
+a) für die ersten fünf Jahre ................. 7 369,8 Euro,
+b) ab dem sechsten Jahr ...................... 7 879,9 Euro.
 (3) Auf die Vorrückung in das höhere Fixgehalt der betreffenden Bewertungsgruppe sind
 - 1. § 29c, § 29e Abs. 5 und § 29h Abs. 2 anzuwenden und
 - 2. Zeiten einzurechnen, die
@@ -2636,7 +2662,8 @@ Spätere Vorrückungen sind nur bei dem in Z 1 angeführten Monatsentgelt zu ber
 (3) Der Anspruch auf Ergänzungszulage nach Abs. 1 erlischt, wenn
 - 1. die Höhe des jeweiligen Monatsentgeltes, das dem Vertragsbediensteten in der neuen Verwendung gebührt, die Höhe des Betrages erreicht, der dem Monatsentgelt, auf das der Vertragsbedienstete unmittelbar vor der Abberufung Anspruch gehabt hat, entspricht, oder
 - 2. der Vertragsbedienstete neuerlich in dieselbe oder in eine höhere Bewertungsgruppe eingestuft wird als jene, der er vor der Abberufung, die den Anspruch auf Ergänzungszulage begründete, angehörte, oder
-- 3. der Vertragsbedienstete der Aufforderung des Dienstgebers, sich um eine bestimmte ausgeschriebene Funktion zu bewerben, nicht nachkommt.
+- 3. der Vertragsbedienstete der Aufforderung des Dienstgebers, sich um eine bestimmte ausgeschriebene Funktion zu bewerben, nicht nachkommt, oder
+- 4. der fünfjährige Zeitraum der befristeten Bestellung des Vertragsbediensteten gemäß § 68 bei Beibehalten des Arbeitsplatzes enden würde.
 (4) Voraussetzung für das Erlöschen nach Abs. 3 Z 3 ist, daß
 - 1. die ausgeschriebene Funktion derselben Bewertungsgruppe zugeordnet ist wie die Funktion, von der der Vertragsbedienstete abberufen worden ist,
 - 2. der Vertragsbedienstete die Ernennungserfordernisse und sonstigen ausbildungsbezogenen Ausschreibungsbedingungen für den ausgeschriebenen Arbeitsplatz erfüllt, und
@@ -2841,6 +2868,12 @@ Erholungsurlaub
 
 Sonderurlaub
 § 83a. Im Zeitpunkt des In-Kraft-Tretens dieser Bestimmung aufrechte Sonderurlaube, welche nach § 29a für eine drei Monate übersteigende Dauer gewährt wurden, enden spätestens mit Ablauf des 31. August 2002. Danach wirksam werdende, nach § 29a für eine drei Monate übersteigende Dauer gewährte Sonderurlaube enden jedenfalls mit Ablauf der Dauer von drei Monaten.
+
+## § 83b
+<!-- {"label":"§ 83b","id":"NOR40060302","since":"2005-01-01","amended_by":"BGBl. I Nr. 176/2004"} -->
+
+**Übergangsbestimmung zur Dienstrechts-Novelle 2004**
+§ 83b. § 29c Abs. 4 Z 2 lit. e gilt nur für am 1. Jänner 2005 noch nicht beendete und nach dem 31. Dezember 2004 neu angetretene Karenzurlaube.
 
 ## § 84
 <!-- {"label":"§ 84","id":"NOR40074831","since":"2005-01-01","amended_by":"BGBl. I Nr. 165/2005"} -->
@@ -3147,8 +3180,8 @@ Die Voranstellung nach Abs. 1 ist ferner nicht zulässig, soweit diese Zeiten na
 Abschnitt IX
 Schlußbestimmungen
 Sonderverträge und Teuerungszulage
-§ 95. (1) Das monatliche Sonderentgelt (mit Ausnahme der Kinderzulage) jener Vertragsbediensteten, mit denen vor dem 1. Jänner 2004 gemäß § 36 ein Sondervertrag abgeschlossen worden ist, wird ab 1. Jänner 2004 um 1,85% erhöht.
-(1a) Bei teilbeschäftigten Vertragsbediensteten, mit denen vor dem 1. Jänner 2004 gemäß § 36 ein Sondervertrag abgeschlossen worden ist, ist zunächst jenes Sonderentgelt zu ermitteln, das ihnen im Falle der Vollbeschäftigung gebühren würde. Auf dieses Sonderentgelt sind hierauf die im Abs. 1 vorgesehenen Berechnungsvorschriften anzuwenden. Von dem auf diese Weise errechneten Betrag ist schließlich jener Teil zu ermitteln, der sich unter Berücksichtigung des Beschäftigungsausmaßes ergibt. Dieser Teil gilt ab 1. Jänner 2004 als neues Sonderentgelt des teilbeschäftigten Vertragsbediensteten.
+§ 95. (1) Das monatliche Sonderentgelt (mit Ausnahme der Kinderzulage) jener Vertragsbediensteten, mit denen vor dem 1. Jänner 2005 gemäß § 36 ein Sondervertrag abgeschlossen worden ist, wird ab 1. Jänner 2005 um 2,3% erhöht.
+(1a) Bei teilbeschäftigten Vertragsbediensteten, mit denen vor dem 1. Jänner 2005 gemäß § 36 ein Sondervertrag abgeschlossen worden ist, ist zunächst jenes Sonderentgelt zu ermitteln, das ihnen im Falle der Vollbeschäftigung gebühren würde. Auf dieses Sonderentgelt sind hierauf die im Abs. 1 vorgesehenen Berechnungsvorschriften anzuwenden. Von dem auf diese Weise errechneten Betrag ist schließlich jener Teil zu ermitteln, der sich unter Berücksichtigung des Beschäftigungsausmaßes ergibt. Dieser Teil gilt ab 1. Jänner 2005 als neues Sonderentgelt des teilbeschäftigten Vertragsbediensteten.
 (2) Endergebnisse, die sich bei der Anwendung der Abs. 1 und 1a ergeben sind gemäß § 18 Abs. 3 zu runden. Die nach Abs. 1 erforderlichen Maßnahmen bedürfen nicht der im § 36 vorgesehenen Genehmigung des Bundeskanzlers.
 (3) Eine Erhöhung nach den Abs. 1 bis 2 ist jedoch nur dann vorzunehmen, wenn
 - 1. sich diese Erhöhung nicht bereits aus dem Sondervertrag ergibt oder
