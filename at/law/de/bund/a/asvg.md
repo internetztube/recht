@@ -41,6 +41,18 @@ language_status: "official"
 **a) Pensionsversicherung der Arbeiter.**
 § 13. Zur Pensionsversicherung der Arbeiter gehören die in der Pensionsversicherung pflichtversicherten Personen hinsichtlich jener Beschäftigungen, die nicht die Zugehörigkeit zur Pensionsversicherung der Angestellten nach § 14 oder zur knappschaftlichen Pensionsversicherung nach § 15 begründen.
 
+## § 15
+<!-- {"label":"§ 15","id":"NOR12093451","since":"1993-07-01","amended_by":"BGBl. Nr. 335/1993"} -->
+
+**c) Knappschaftliche Pensionsversicherung.**
+§ 15. (1) Zur knappschaftlichen Pensionsversicherung gehören die in der Pensionsversicherung pflichtversicherten Personen, die in knappschaftlichen Betrieben mit wesentlich bergmännischen oder diesen gleichgestellten Arbeiten im Sinne der Anlagen 9 und 10 zu diesem Bundesgesetz beschäftigt sind.
+(2) Knappschaftliche Betriebe sind jene Betriebe, die gemäß § 2 des Berggesetzes 1975 in dessen Anwendungsbereich fallen sowie jene, in denen Tätigkeiten im Sinne des § 132 des Berggesetzes 1975 von einem Bergbauberechtigten durchgeführt werden, ausgenommen gewerbliche und industrielle Betriebe, die solche grundeigene mineralische Rohstoffe obertägig gewinnen, die durch die Berggesetznovelle 1990, BGBl. Nr. 355, in § 5 des Berggesetzes aufgenommen worden sind.
+(3) Den knappschaftlichen Betrieben werden gleichgestellt:
+- 1. Nebenbetriebe, die mit einem knappschaftlichen Betrieb im Sinne des Abs. 2 räumlich und betrieblich zusammenhängen;
+- 2. gefristete (zeitweilig eingestellte) Betriebe der im Abs. 2 bezeichneten Art;
+- 3. die Versicherungsanstalt des österreichischen Bergbaues in Graz mit ihren Einrichtungen der Krankenbehandlung.
+(4) Zur knappschaftlichen Pensionsversicherung gehören ferner Personen, die in nichtknappschaftlichen Betrieben tätig sind, hinsichtlich einer Beschäftigung mit Arbeiten im Bereich eines knappschaftlichen oder gleichgestellten Betriebes, die dem Aufschluß, der Gewinnung oder der Förderung von Bodenschätzen, dem Schutze der Belegschaft oder der Erhaltung des Bergwerks oder gefristeter (zeitweilig eingestellter) Bergbauanlagen dienen, sofern es sich nicht um einmalige kurzfristige Arbeiten dieser Art, wie insbesondere Reparatur- oder Montagearbeiten, handelt.
+
 ## § 16a
 <!-- {"label":"§ 16a","id":"NOR12093453","since":"1992-01-01","amended_by":"BGBl. Nr. 676/1991"} -->
 
@@ -56,23 +68,6 @@ language_status: "official"
 (4) Der Träger der Pensionsversicherung, bei dem nach Abs. 3 der Antrag auf Selbstversicherung in der Pensionsversicherung einzubringen ist, ist zur Durchführung dieser Versicherung zuständig.
 (5) Die Selbstversicherung endet, außer mit dem Wegfall der Voraussetzungen, mit dem Ende des Kalendermonates, in dem der (die) Versicherte seinen (ihren) Austritt erklärt hat.
 
-## § 18
-<!-- {"label":"§ 18","id":"NOR40060005","since":"2005-01-01","amended_by":"BGBl. I Nr. 142/2004"} -->
-
-**Selbstversicherung in der Pensionsversicherung für Zeiten der Kindererziehung (-pflege)**
-§ 18. (1) Die im Abs. 2 genannten Personen, die sich der Pflege und Erziehung eines im gemeinsamen Haushalt lebenden Kindes widmen und deren Arbeitskraft aus diesem Grund überwiegend beansprucht wird, können sich, solange sie während dieses Zeitraumes ihren Wohnsitz im Inland haben, längstens jedoch bis zur Vollendung des 3. Lebensjahres des Kindes, in der Pensionsversicherung selbstversichern, soweit sie nicht zur Weiterversicherung in der Pensionsversicherung berechtigt sind. Der gemeinsame Haushalt besteht weiter, wenn sich das Kind nur zeitweilig wegen Heilbehandlung außerhalb der Hausgemeinschaft aufhält. Die Selbstversicherung ist für eine Zeit ausgeschlossen,
-- a) während der eine Pflichtversicherung oder Weiterversicherung in einer gesetzlichen Pensionsversicherung oder
-- b) ein bescheidmäßig zuerkannter Anspruch auf eine laufende Leistung aus einer eigenen gesetzlichen Pensionsversicherung besteht oder
-- c) die gemäß § 227 Abs. 1 Z 4 für die betreffende Person als Ersatzzeit gilt.
-(2) Zur Selbstversicherung im Sinne des Abs. 1 sind nacheinander die leiblichen Eltern, die Wahl-, Stiefeltern oder die Pflegeeltern berechtigt. Eine Selbstversicherung im Sinne des Abs. 1 für ein und dasselbe Kind kann jeweils nur für eine Person bestehen.
-(3) Die Selbstversicherung ist in dem Zweig der Pensionsversicherung nach diesem Bundesgesetz zulässig, in dem die (der) Versicherungsberechtigte zuletzt Versicherungszeiten erworben hat. Werden keine Versicherungszeiten in der Pensionsversicherung nach diesem Bundesgesetz nachgewiesen oder richtet sich deren Zuordnung nach der ersten nachfolgenden Versicherungszeit, so ist die Selbstversicherung in der Pensionsversicherung der Angestellten zulässig.
-(4) Das Recht auf Selbstversicherung ist jeweils bis zur Vollendung des 3. Lebensjahres des Kindes geltend zu machen.
-(5) Die Selbstversicherung beginnt mit dem Zeitpunkt, den die (der) Versicherte wählt, frühestens mit dem Monatsersten, der auf die Entbindung folgt, spätestens jedoch mit dem Monatsersten, der auf die Antragstellung folgt.
-(6) Die Selbstversicherung endet mit dem Ende des Kalendermonates,
-- a) in dem die Voraussetzungen weggefallen sind;
-- b) in dem die (der) Versicherte ihren (seinen) Austritt erklärt hat.
-(7) Das Ende der Selbstversicherung steht hinsichtlich der Berechtigung zur Weiterversicherung in der Pensionsversicherung dem Ausscheiden aus der Pflichtversicherung im Sinne des § 17 Abs. 1 Z 1 lit. a gleich.
-
 ## § 19a
 <!-- {"label":"§ 19a","id":"NOR12093458","since":"1980-01-01","amended_by":"BGBl. Nr. 530/1979"} -->
 
@@ -86,6 +81,16 @@ language_status: "official"
 (4) Der Antrag auf Selbstversicherung ist unter Bedachtnahme auf § 26 bei jenem Krankenversicherungsträger zu stellen, der nach dem Wohnsitz des Antragstellers für die Pflichtversicherung zuständig wäre. Dieser Versicherungsträger ist auch zur Durchführung der Krankenversicherung zuständig. Ist der Antragsteller bereits bei einem anderen Krankenversicherungsträger pflichtversichert, so ist dieser Versicherungsträger zur Entgegennahme des Antrages und zur Durchführung der Versicherung zuständig.
 (5) Die nach Abs. 1 Selbstversicherten sind der Pensionsversicherung der Arbeiter zugehörig, es sei denn, daß sie bereits in der Pensionsversicherung der Angestellten oder in der knappschaftlichen Pensionsversicherung pflichtversichert sind. In diesem Falle sind sie auch in Ansehung der Selbstversicherung dem Versicherungszweig zugehörig, in dem die Pflichtversicherung besteht.
 (6) Bezüglich der Gewährung von Leistungen sowohl nach diesem Bundesgesetz als auch nach dem Mutterschutzgesetz 1979, BGBl. Nr. 221 hat die Selbstversicherung nach Abs. 1 die gleichen Rechtswirkungen wie eine Pflichtversicherung in der Kranken- und in der Pensionsversicherung. Dies gilt auch in Ansehung der Berechtigung zur Weiterversicherung in der Pensionsversicherung.
+
+## § 21
+<!-- {"label":"§ 21","id":"NOR12093460","since":"1993-07-01","amended_by":"BGBl. Nr. 335/1993"} -->
+
+**4. UNTERABSCHNITT.**
+**Formalversicherung**
+**a) in der Pflichtversicherung.**
+§ 21. (1) Hat ein Versicherungsträger bei einer nicht der Pflichtversicherung nach diesem oder einem anderen Bundesgesetz unterliegenden Person auf Grund der bei ihm vorbehaltlos erstatteten, nicht vorsätzlich unrichtigen Anmeldung den Bestand der Pflichtversicherung als gegeben angesehen und für den vermeintlich Pflichtversicherten drei Monate ununterbrochen die Beiträge unbeanstandet angenommen, so besteht ab dem Zeitpunkt, für den erstmals die Beiträge entrichtet worden sind, eine Formalversicherung.
+(2) Die Formalversicherung endet, wenn nicht eine frühere Beendigung gemäß § 11 oder § 12 eintritt, mit dem Tage der Zustellung des Bescheides des Versicherungsträgers über das Ausscheiden aus der Versicherung. Die Formalversicherung in der Pensionsversicherung endet jedoch spätestens mit dem Tag vor dem Stichtag (§ 223 Abs. 2).
+(3) Die Formalversicherung hat in allen in Betracht kommenden Versicherungen die gleichen Rechtswirkungen wie die Pflichtversicherung.
 
 ## § 22
 <!-- {"label":"§ 22","id":"NOR12093461","since":"1981-01-01","amended_by":"BGBl. Nr. 585/1980"} -->
@@ -159,6 +164,18 @@ language_status: "official"
 
 **Meldung der freiwillig Versicherten.**
 § 39. Die nach den §§ 16 bis 20 freiwillig Versicherten haben alle für die Versicherung bedeutsamen Änderungen dem zuständigen Versicherungsträger binnen einer Woche zu melden. Die gemäß § 19a Selbstversicherten haben die Meldungen dem zuständigen Krankenversicherungsträger zu erstatten. Diese Meldungen wirken auch für den Bereich der Pensionsversicherung.
+
+## § 40
+<!-- {"label":"§ 40","id":"NOR12093486","since":"1993-07-01","amended_by":"BGBl. Nr. 335/1993"} -->
+
+**Meldung der Zahlungsempfänger (Leistungswerber)**
+§ 40. (1) Die Zahlungsempfänger (§ 106) sind verpflichtet, jede Änderung in den für den Fortbestand der Bezugsberechtigung maßgebenden Verhältnissen sowie jede Änderung ihres Wohnsitzes bzw. des Wohnsitzes des Anspruchsberechtigten, soweit im folgenden nichts anderes bestimmt wird, binnen zwei Wochen dem zuständigen Versicherungsträger anzuzeigen. Personen, die Anspruch haben
+- 1. auf Geldleistungen aus den Versicherungsfällen der Arbeitsunfähigkeit infolge Krankheit oder der Mutterschaft,
+- 2. auf Pensionen aus der Pensionsversicherung mit Ausnahme der Ansprüche auf Knappschaftspensionen und Knappschaftssold sowie Waisenpensionen,
+haben während des Leistungsbezuges jede Aufnahme einer Erwerbstätigkeit sowie die Höhe des Erwerbseinkommens und jede Änderung der Höhe des Erwerbseinkommens binnen sieben Tagen zu melden, soweit dies für den Fortbestand und das Ausmaß der Bezugsberechtigung maßgebend ist. Einkommensänderungen, die auf Grund der alljährlichen Rentenanpassung in der Kriegsopfer- und Heeresversorgung bewirkt werden, unterliegen nicht der Anzeigeverpflichtung.
+(2) Abs. 1 gilt auch für Personen,
+- 1. die eine Leistung aus einem Versicherungsfall des Alters, der geminderten Arbeitsfähigkeit oder des Todes beantragt haben, wenn sie vom Versicherungsträger nachweislich über den Umfang ihrer Meldeverpflichtung belehrt wurden;
+- 2. die eine Gleitpension (§ 253c) beziehen, mit der Maßgabe, daß auch das jeweilige Ausmaß der wöchentlichen Arbeitszeit zu melden ist.
 
 ## § 42a
 <!-- {"label":"§ 42a","id":"NOR12093489","since":"1969-01-01","amended_by":"BGBl. Nr. 17/1969"} -->
@@ -305,6 +322,88 @@ language_status: "official"
 **Aufbringung der Mittel im Falle der Einbeziehung in die Teilversicherung durch Verordnung.**
 § 75. Die Aufbringung der Mittel in der Krankenversicherung der nach § 9 in diese Versicherung einbezogenen Personen wird durch Verordnung in der Weise geregelt, daß die Aufwendungen des Versicherungsträgers unter Berücksichtigung eines angemessenen Anteiles an den Verwaltungskosten durch Beiträge der Körperschaften, auf deren Antrag die Einbeziehung in die Versicherung vorgenommen wurde, oder durch Beiträge der Körperschaften privaten Rechtes, der die einbezogenen Versicherten angehören, voraussichtlich gedeckt werden. Die in die Versicherung einbezogenen Personen selbst können, soweit ein ihnen gewährtes Entgelt eine ausreichende Beitragsgrundlage abgibt, gleichfalls zur Beitragsleistung herangezogen werden.
 
+## § 76a
+<!-- {"label":"§ 76a","id":"NOR12093533","since":"1993-07-01","amended_by":"BGBl. Nr. 335/1993"} -->
+
+**Beitragsgrundlage für Weiterversicherte in der Pensionsversicherung**
+§ 76a. (1) Beitragsgrundlage für den Kalendertag ist für in der Pensionsversicherung Weiterversicherte die um ein Sechstel ihres Betrages erhöhte Tagesbeitragsgrundlage der Pflichtversicherung (§ 242 Abs. 1 Z 1) des dem Ausscheiden aus der Pflichtversicherung vorangegangenen letzten Beitragsjahres (§ 242 Abs. 6); in den Fällen des § 17 Abs. 3 letzter Satz ist die Beitragsgrundlage für den Kalendertag ein Dreißigstel der sich gemäß § 244a ergebenden Gesamtbeitragsgrundlage des dem Ausscheiden aus der Pflichtversicherung vorangegangenen letzten Kalenderjahres. Hat der Versicherte Beitragszeiten der Pflichtversicherung nur im Beitragsjahr des Ausscheidens aus der Pflichtversicherung erworben, so ist dieses Beitragsjahr heranzuziehen. Die demnach in Betracht kommende Beitragsgrundlage ist mit dem sich gemäß Abs. 2 ergebenden Faktor zu vervielfachen. Hat der (die) Versicherte vor der Weiterversicherung Beitragszeiten einer Selbstversicherung gemäß § 16a erworben, gilt als Beitragsgrundlage für die Weiterversicherung die Beitragsgrundlage gemäß § 76b Abs. 5; hat der (die) Versicherte vor der Weiterversicherung Beitragszeiten einer Selbstversicherung gemäß § 18a erworben, gilt als Beitragsgrundlage für die Weiterversicherung die Beitragsgrundlage gemäß § 76b Abs. 4.
+(2) Der nach Abs. 1 anzuwendende Faktor ergibt sich aus der Teilung der Höchstbeitragsgrundlage des Jahres, für das die Beiträge entrichtet werden, durch die Höchstbeitragsgrundlage des Jahres, aus dem die nach Abs. 1 heranzuziehende Beitragsgrundlage stammt.
+(3) Die sich nach Abs. 1 und 2 ergebende Beitragsgrundlage darf den Betrag von 138 S (Anm. 1) nicht unterschreiten. An die Stelle des Betrages von 138 S (Anm. 1) tritt ab 1. Jänner eines jeden Jahres der unter Bedachtnahme auf § 108 Abs. 9 mit der jeweiligen Aufwertungszahl (§ 108a Abs. 1) vervielfachte Betrag.
+(4) Die Weiterversicherung ist auf Antrag des Versicherten, soweit dies nach seinen wirtschaftlichen Verhältnissen gerechtfertigt erscheint, auf einer niedrigeren als der nach Abs. 1 bis 3 in Betracht kommenden Beitragsgrundlage, jedoch nicht unter den dort angeführten Mindestbeträgen zuzulassen. Eine solche Änderung der Beitragsgrundlage gilt jeweils bis zum Ablauf des nächstfolgenden Kalenderjahres. Wurde die Weiterversicherung auf einer niedrigeren als der nach Abs. 1 bis 3 in Betracht kommenden Beitragsgrundlage zugelassen, so hat der Versicherungsträger bei einer Änderung in den wirtschaftlichen Verhältnissen des Versicherten auf dessen Antrag eine Erhöhung der Beitragsgrundlage bis auf das nach Abs. 1 bis 3 in Betracht kommende Ausmaß vorzunehmen. Eine solche Erhöhung hat der Versicherungsträger auch von Amts wegen vorzunehmen, wenn ihm eine entsprechende Änderung in den wirtschaftlichen Verhältnissen des Versicherten bekannt wird. Solche Festsetzungen wirken in allen diesen Fällen nur für die Zukunft.
+(5) Bei Prüfung der wirtschaftlichen Verhältnisse nach Abs. 4 ist § 76 Abs. 3 mit der Maßgabe entsprechend anzuwenden, daß an die Stelle der Beitragsgrundlage nach § 76 Abs. 1 das Dreißigfache der Höchstbeitragsgrundlage in der Pensionsversicherung (§ 45 Abs. 1) tritt.
+(6) Die Beitragsgrundlage ist ab 1. Jänner eines jeden Jahres mit dem Faktor zu vervielfachen, der sich aus der Teilung der Höchstbeitragsgrundlage dieses Jahres durch die Höchstbeitragsgrundlage des vorangegangenen Jahres ergibt, jedoch höchstens bis zu dem Betrag der um ein Sechstel ihres Betrages erhöhten Höchstbeitragsgrundlage in der Pensionsversicherung. Der vervielfachte Betrag ist auf volle Schilling zu runden.
+(7) Beitragszeitraum ist der Kalendermonat, er ist einheitlich mit 30 Kalendertagen anzunehmen.
+(_______________
+Anm. 1: gemäß BGBl. Nr. 854/1992 für 1993: 190 S
+gemäß BGBl. Nr. 889/1993 für 1994: 201 S
+gemäß BGBl. Nr. 1026/1994 für 1995: 211 S
+gemäß BGBl. Nr. 808/1995 für 1996: 220 S
+gemäß BGBl. Nr. 732/1996 für 1997: 229 S
+gemäß BGBl. II Nr. 431/1997 für 1998: 234 S
+gemäß BGBl. II Nr. 455/1998 für 1999: 238 S)
+
+## § 76b
+<!-- {"label":"§ 76b","id":"NOR12093534","since":"1993-07-01","amended_by":"BGBl. Nr. 335/1993"} -->
+
+**Beitragsgrundlage für Selbstversicherte**
+§ 76b. (1) Beitragsgrundlage für den Kalendertag ist für in der Unfallversicherung Selbstversicherte der durch die Satzung des Versicherungsträgers festgesetzte Betrag, der nicht niedriger als 93 S (Anm. 1) täglich und nicht höher als die Höchstbeitragsgrundlage sein darf; an die Stelle des Betrages von 93 S (Anm. 1) tritt ab 1. Jänner eines jeden Jahres der unter Bedachtnahme auf § 108 Abs. 9 mit der jeweiligen Aufwertungszahl (§ 108a Abs. 1) vervielfachte Betrag.
+(2) Beitragsgrundlage für den Kalendertag ist für in der Kranken- und Pensionsversicherung gemäß § 19a Selbstversicherte der Tageswert der Lohnstufe, in die das durchschnittliche Einkommen des Versicherten aus den Beschäftigungen fällt, die seine Berechtigung zur Selbstversicherung begründen; dieser Betrag darf nicht niedriger als der Tageswert der Lohnstufe (§ 46 Abs. 4), in die der für die im § 44 Abs. 6 lit. b genannten Personen als täglicher Arbeitsverdienst in Betracht kommende Betrag fällt, und nicht höher als die Höchstbeitragsgrundlage in der in Betracht kommenden Versicherung sein.
+(Anm.: Abs. 3 aufgehoben durch BGBl. Nr. 335/1993)
+(4) Beitragsgrundlage für den Kalendertag ist für in der Pensionsversicherung gemäß § 18a Selbstversicherte der Tageswert der Lohnstufe, in die das 1,5fache des für die im § 44 Abs. 6 lit. b genannten Personen als täglicher Arbeitsverdienst in Betracht kommenden Betrages fällt.
+(5) Beitragsgrundlage für den Kalendertag ist für in der Pensionsversicherung gemäß § 16a Selbstversicherte die um ein Sechstel ihres Betrages erhöhte halbe Höchstbeitragsgrundlage (§ 45 Abs. 1). Geht der Selbstversicherung gemäß § 16a eine Pflichtversicherung voran, so ist die Beitragsgrundlage für den Kalendertag gemäß § 76a Abs. 1 zu ermitteln. § 76a Abs. 4 und 5 ist anzuwenden.
+(6) Beitragszeitraum ist der Kalendermonat; er ist einheitlich mit 30 Kalendertagen anzunehmen.
+(___________________
+Anm. 1: gemäß BGBl. Nr. 854/1992 für 1993: 128 S
+gemäß BGBl. Nr. 889/1993 für 1994: 136 S
+gemäß BGBl. Nr. 1026/1994 für 1995: 143 S
+gemäß BGBl. Nr. 808/1995 für 1996: 149 S
+gemäß BGBl. Nr. 732/1996 für 1997: 155 S)
+
+## § 77
+<!-- {"label":"§ 77","id":"NOR12093535","since":"1993-07-01","amended_by":"BGBl. Nr. 335/1993"} -->
+
+**Ausmaß und Entrichtung.**
+§ 77. (1) In der Krankenversicherung ist für Selbstversicherte, ausgenommen für Selbstversicherte nach § 19a, als Beitragssatz der gleiche Hundertsatz der Beitragsgrundlage wie im § 51 Abs. 1 Z 1 lit. a heranzuziehen. Zahlungen, die für Gruppen von Selbstversicherten von einer Einrichtung zur wirtschaftlichen Selbsthilfe auf Grund einer Vereinbarung mit dem den Beitrag einziehenden Versicherungsträger geleistet werden, sind auf den Beitrag anzurechnen. Für die nach § 19a Selbstversicherten ist als Beitragssatz ein Hundertsatz der Beitragsgrundlage wie im § 51 Abs. 1 Z 1 lit. a bzw. lit. d heranzuziehen, je nachdem, ob sie der Pensionsversicherung der Arbeiter oder einer anderen Pensionsversicherung zugehören (§ 19a Abs. 5).
+(2) In der Pensionsversicherung ist der Beitragssatz für alle Weiter- und Selbstversicherten die Summe der jeweils geltenden Beitragssätze gemäß den §§ 51 Abs. 1 Z 3 lit. a und 51a. Für die Höherversicherung in der Pensionsversicherung sind Beiträge in einer vom Versicherten gewählten Höhe zu entrichten; der jährliche Beitrag darf das Sechzigfache der Höchstbeitragsgrundlage nach § 45 Abs. 1 nicht übersteigen.
+(3) Der Beitragssatz für Selbstversicherte in der Unfallversicherung (§ 19) wird durch die Satzung des Versicherungsträgers im Rahmen des Erforderlichen festgesetzt.
+(4) Die Beiträge für die Höherversicherung in der Unfallversicherung gemäß § 20 Abs. 1 betragen unter Zugrundelegung der zusätzlichen Bemessungsgrundlage (§ 181 Abs. 1 letzter Satz) von
+88 177 S (Anm. 1) für das Kalenderjahr 595 S (Anm. 3),
+132 917 S (Anm. 2) für das Kalenderjahr 893 S (Anm. 4).
+An die Stelle der Beträge von 88 177 S (Anm. 1) und 132 917 S (Anm. 2) treten ab 1. Jänner eines jeden Jahres die unter Bedachtnahme auf § 108 Abs. 9 mit dem jeweiligen Anpassungsfaktor (§ 108f) vervielfachten Beträge. An die Stelle der Beträge von 595 S (Anm. 3) und 893 S (Anm. 4) treten ab 1. Jänner eines jeden Jahres die unter Bedachtnahme auf § 108 Abs. 9 mit der jeweiligen Aufwertungszahl (§ 108a Abs. 1) vervielfachten Beträge.
+(5) Die Beiträge nach den Abs. 1 bis 4, ausgenommen für Selbstversicherte nach § 18a, sind vom Versicherten zu tragen. Für die nach § 18a Selbstversicherten sind die Beiträge aus Mitteln des Ausgleichsfonds für Familienbeihilfen zu tragen.
+(__________________
+Anm. 1: gemäß BGBl. Nr. 854/1992 für 1993: 116 898 S
+gemäß BGBl. Nr. 889/1993 für 1994: 119 820 S
+gemäß BGBl. Nr. 1026/1994 für 1995: 123 175 S
+gemäß BGBl. Nr. 808/1995 für 1996: 126 008 S
+gemäß BGBl. Nr. 732/1996 für 1997: 126 008 S
+Anm. 2: für 1993: 176 211 S
+für 1994: 180 616 S
+für 1995: 185 673 S
+für 1996: 189 943 S
+für 1997: 189 943 S
+Anm. 3: für 1993: 815 S
+für 1994: 864 S
+für 1995: 907 S
+für 1996: 946 S
+für 1997: 983 S
+Anm. 4: für 1993: 1 225 S
+für 1994: 1 299 S
+für 1995: 1 364 S
+für 1996: 1 423 S
+für 1997: 1 478 S)
+
+## § 78
+<!-- {"label":"§ 78","id":"NOR12093536","since":"1993-07-01","amended_by":"BGBl. Nr. 335/1993"} -->
+
+**Fälligkeit, Einzahlung und Haftung.**
+§ 78. (1) Die Beiträge für Weiterversicherte in der Pensionsversicherung und für Selbstversicherte in der Krankenversicherung sind zu Beginn des Kalendermonates fällig. Die Fälligkeit der Beiträge für die übrigen Selbstversicherten ist durch die Satzung des den Beitrag einziehenden Versicherungsträgers zu regeln.
+(2) Beiträge zur Höherversicherung in der Unfallversicherung sind gleichzeitig mit jenen Beiträgen fällig, zu denen sie hinzutreten, sofern nicht aus Gründen der Verwaltungsvereinfachung in der Satzung des Versicherungsträgers anderes bestimmt wird oder eine andere Vereinbarung mit dem Versicherungsträger zustande kommt. Die Beiträge zur Höherversicherung in der Pensionsversicherung sind spätestens am 31. Dezember des Jahres einzuzahlen, für das sie gelten.
+(3) Die Beiträge zur freiwilligen Versicherung sind zum Fälligkeitstermin unmittelbar an den für die Versicherung zuständigen Versicherungsträger einzuzahlen. Die gemäß § 19a Selbstversicherten haben die Beiträge zur Kranken- und Pensionsversicherung an den zuständigen Krankenversicherungsträger einzuzahlen.
+(4) In der Selbstversicherung nach § 19a hat jeder Dienstgeber dem Selbstversicherten gegen Nachweis der bestehenden Selbstversicherung die Hälfte des Beitrages zu ersetzen, der auf das von ihm ausgezahlte Entgelt (§ 49) entfällt; der Ersatzanspruch ist bei sonstigem Verlust spätestens innerhalb von zwei Monaten nach Zahlung des jeweiligen Entgeltes vom Selbstversicherten geltend zu machen.
+(5) Für die Beiträge der Familienangehörigen in der Selbstversicherung in der Unfallversicherung (§ 19 Abs. 1 Z. 2) haftet der selbständig Erwerbstätige zur ungeteilten Hand mit dem Versicherten.
+(Anm.: Abs. 6 aufgehoben durch BGBl. Nr. 585/1980)
+
 ## § 79
 <!-- {"label":"§ 79","id":"NOR12093537","since":"1977-01-01","amended_by":"BGBl. Nr. 704/1976"} -->
 
@@ -407,6 +506,17 @@ language_status: "official"
 **Pfändung von Leistungsansprüchen**
 § 98a. Die Exekutionsordnung regelt, inwieweit Leistungsansprüche nach diesem Bundesgesetz pfändbar sind.
 
+## § 99
+<!-- {"label":"§ 99","id":"NOR12093563","since":"1993-07-01","amended_by":"BGBl. Nr. 335/1993"} -->
+
+**Entziehung von Leistungsansprüchen.**
+§ 99. (1) Sind die Voraussetzungen des Anspruches auf eine laufende Leistung nicht mehr vorhanden, so ist die Leistung zu entziehen, sofern nicht der Anspruch gemäß § 100 Abs. 1 ohne weiteres Verfahren erlischt.
+(2) Die Leistung kann ferner auf Zeit ganz oder teilweise entzogen werden, wenn sich der Anspruchsberechtigte nach Hinweis auf diese Folge einer Nachuntersuchung oder Beobachtung entzieht.
+(3) Die Entziehung einer Leistung wird wirksam,
+- 1. wenn der Entziehungsgrund in der Wiederherstellung oder Besserung des körperlichen oder geistigen Zustandes des Anspruchsberechtigten gelegen ist, mit dem Ablauf des Kalendermonates, der auf die Zustellung des Bescheides folgt;
+- 2. in allen anderen Fällen mit dem Ende des Kalendermonates, in dem der Entziehungsgrund eingetreten ist.
+(4) Die Entziehung einer Leistung aus einem Versicherungsfall der geminderten Arbeitsfähigkeit ist nach der Erreichung des Anfallsalters für die Alterspension bzw. Knappschaftsalterspension (§§ 253 bzw. 276) nicht mehr zulässig.
+
 ## § 101
 <!-- {"label":"§ 101","id":"NOR12093565","since":"1962-01-01","amended_by":"BGBl. Nr. 13/1962"} -->
 
@@ -431,11 +541,137 @@ language_status: "official"
 § 106. (1) Leistungen werden an den Anspruchsberechtigten ausgezahlt. Ist der Anspruchsberechtigte minderjährig, so ist die Leistung dem gesetzlichen Vertreter auszuzahlen. Mündige Minderjährige sind jedoch für Leistungen, die ihnen auf Grund ihrer eigenen Versicherung zustehen, selbst empfangsberechtigt. In den Fällen des § 361 Abs. 2 dritter Satz ist die Leistung unmittelbar an den Antragsteller auszuzahlen. Ist für einen Anspruchsberechtigten ein Sachwalter bestellt, so ist diesem die Leistung auszuzahlen, wenn die Angelegenheiten, mit deren Besorgung er betraut worden ist, die Empfangnahme der Leistung umfassen.
 (2) Wird wahrgenommen, daß Waisenrenten oder Kinderzuschüsse vom Zahlungsempfänger nicht zugunsten des Kindes verwendet werden, so kann der Versicherungsträger mit Zustimmung des Pflegschafts(Vormundschafts)gerichtes einen anderen Zahlungsempfänger bestellen.
 
-## § 108i
-<!-- {"label":"§ 108i","id":"NOR40248133","since":"2022-10-01","amended_by":"BGBl. I Nr. 174/2022"} -->
+## § 107
+<!-- {"label":"§ 107","id":"NOR12093572","since":"1993-07-01","amended_by":"BGBl. Nr. 335/1993"} -->
 
-**Anpassung fester Beträge**
-§ 108i. Sind nach den Bestimmungen dieses Bundesgesetzes feste Beträge mit der Aufwertungszahl beziehungsweise mit dem Anpassungsfaktor zu vervielfachen, ist diese Vervielfachung mit Wirksamkeit ab 1. Jänner eines jeden Jahres in der Weise vorzunehmen, daß der Vervielfachung mit der Aufwertungszahl beziehungsweise mit dem Anpassungsfaktor der am 31. Dezember des vorangegangenen Jahres in Geltung gestandene Betrag zugrunde zu legen ist. Die vervielfachten Beträge – ausgenommen der Meßbetrag nach § 108b Abs. 2 – sind auf volle Schillinge zu runden. Die sich hienach ergebenden Beträge sind durch Verordnung des Bundesministers für soziale Verwaltung festzustellen.
+**Rückforderung zu Unrecht erbrachter Leistungen.**
+§ 107. (1) Der Versicherungsträger hat zu Unrecht erbrachte Geldleistungen sowie Aufwendungen für Heilbehelfe und Anstaltspflege und an Stelle von Sachleistungen erbrachte Kostenersätze beziehungsweise bare Leistungen (§§ 131, 131a, 132 und 150) zurückzufordern, wenn der Zahlungsempfänger (§ 106) beziehungsweise der Leistungsempfänger den Bezug durch bewußt unwahre Angaben, bewußte Verschweigung maßgebender Tatsachen oder Verletzung der Meldevorschriften (§ 40) herbeigeführt hat oder wenn der Zahlungsempfänger (§ 106) beziehungsweise der Leistungsempfänger erkennen mußte, daß die Leistung nicht oder nicht in dieser Höhe gebührte. Geldleistungen sind ferner zurückzufordern, wenn und soweit sich wegen eines nachträglich festgestellten Anspruches auf Weiterleistung der Geld- und Sachbezüge herausstellt, daß sie zu Unrecht erbracht wurden.
+(2) Das Recht auf Rückforderung nach Abs. 1
+- a) besteht nicht, wenn der Versicherungsträger zum Zeitpunkt, in dem er erkennen mußte, daß die Leistung zu Unrecht erbracht worden ist, die für eine bescheidmäßige Feststellung erforderlichen Maßnahmen innerhalb einer angemessenen Frist unterlassen hat;
+- b) verjährt binnen drei Jahren nach dem Zeitpunkt, in dem dem Versicherungsträger bekannt geworden ist, daß die Leistung zu Unrecht erbracht worden ist.
+(3) Der Versicherungsträger kann bei Vorliegen berücksichtigungswürdiger Umstände, insbesondere in Berücksichtigung der Familien-, Einkommens- und Vermögensverhältnisse des Empfängers,
+- 1. auf die Rückforderung nach Abs. 1 verzichten;
+- 2. die Erstattung des zu Unrecht gezahlten Betrages in Teilbeträgen zulassen.
+(4) Zur Eintreibung der Forderungen der Versicherungsträger auf Grund der Rückforderungsbescheide ist den Versicherungsträgern die Einbringung im Verwaltungswege gewährt (§ 3 Abs. 3 Verwaltungsvollstreckungsgesetz 1950).
+(5) Das Recht auf Rückforderung nach Abs. 1 besteht im Falle des Todes des Anspruchsberechtigten gegenüber allen Personen, die zum Bezug der noch nicht erbrachten Leistungen berechtigt sind, soweit sie eine der im § 107a Abs. 1 bezeichneten Leistungen bezogen haben.
+
+## § 108
+<!-- {"label":"§ 108","id":"NOR12093574","since":"1993-07-01","amended_by":"BGBl. Nr. 335/1993"} -->
+
+**Abschnitt VIa**
+**Aufwertung und Anpassung in der Sozialversicherung**
+**1. Unterabschnitt: Grundlagen**
+§ 108. (1) Der Bundesminister für Arbeit und Soziales hat jedes Jahr für das folgende Kalenderjahr eine Aufwertungszahl (Abs. 2), eine Höchstbeitragsgrundlage (Abs. 3), Aufwertungsfaktoren (Abs. 4) und die festen Beträge nach diesem Bundesgesetz (Abs. 9), im Dezember jeden Jahres einen Beitragsbelastungsfaktor (Abs. 8) für das laufende Kalenderjahr und jedes Jahr für das vorangegangene Kalenderjahr einen endgültigen Anpassungsrichtwert (Abs. 6) zu ermitteln und kundzumachen.
+(2) Aufwertungszahl: Die Aufwertungszahl beruht auf der Veränderung der durchschnittlichen Beitragsgrundlage in der Pensionsversicherung nach diesem Bundesgesetz vom jeweils drittvorangegangenen Kalenderjahr zum jeweils zweitvorangegangenen Kalenderjahr. Veränderungen von Beitragssätzen bleiben unberücksichtigt. Die Aufwertungszahl ist, soweit im einzelnen nichts anderes angeordnet wird, für die Erhöhung der Höchstbeitragsgrundlage und der festen Beträge, die der Beitragsberechnung dienen, heranzuziehen.
+(3) Höchstbeitragsgrundlage: Höchstbeitragsgrundlage für die Beitragszeiträume eines Jahres ist der Meßbetrag (§ 108b) dieses Kalenderjahres, wenn er ganzzahlig durch 20 teilbar ist, ansonsten der nächsthöhere ganzzahlig durch 20 teilbare Betrag.
+(4) Aufwertungsfaktoren: Die Aufwertungsfaktoren eines Kalenderjahres errechnen sich durch Vervielfachung der zuletzt in Geltung gestandenen Aufwertungsfaktoren mit dem Anpassungsfaktor des Vorjahres. Sie sind auf 3 Dezimalstellen zu runden. Der Reihe dieser Aufwertungsfaktoren ist der Anpassungsfaktor des Vorjahres als Aufwertungsfaktor für die Beitragsgrundlagen des zweitvorangegangenen Kalenderjahres anzufügen. Die Aufwertungsfaktoren sind für die Aufwertung von Beitragsgrundlagen, die zur Bildung der Bemessungsgrundlage verwendet werden, heranzuziehen.
+(5) Anpassungsfaktor: Der Bundesminister für Arbeit und Soziales hat jedes Jahr für das folgende Kalenderjahr einen Anpassungsfaktor unter Berücksichtigung des vorläufigen Anpassungsrichtwertes für das Anpassungsjahr (Abs. 6), der Anpassungsbandbreite (Abs. 7) und des Gutachtens des Beirates für die Renten- und Pensionsanpassung (§ 108e) durch Verordnung festzusetzen. Die Verordnung ist nach Zustimmung durch die Bundesregierung vom Bundesminister für Arbeit und Soziales dem Hauptausschuß des Nationalrates zur Zustimmung vorzulegen. Die Zustimmung der Bundesregierung ist bis spätestens 10. November eines jeden Jahres zu beantragen. Der Anpassungsfaktor ist, soweit im einzelnen nichts anderes angeordnet wird, für die Erhöhung der Renten und Pensionen und der leistungsbezogenen festen Beträge in der Sozialversicherung heranzuziehen.
+(6) Anpassungsrichtwert: Jedes Jahr sind für das Anpassungsjahr (das ist jenes Kalenderjahr, für das der Anpassungsfaktor festzusetzen ist) und das diesem vorangehende Jahr je ein vorläufiger Anpassungsrichtwert und für das diesem zweitvorangehende Jahr der endgültige Anpassungsrichtwert zu ermitteln. Die Berechnung der vorläufigen Anpassungsrichtwerte ist, soweit die erforderlichen statistischen Werte noch nicht vorliegen, auf Schätzungen aufzubauen. Der Anpassungsrichtwert ist so zu ermitteln, daß seine Anwendung als Anpassungsfaktor bewirken würde, daß sich die durchschnittliche Höhe der Pensionen aus den Versicherungsfällen des Alters und der geminderten Arbeitsfähigkeit im Anpassungsjahr gegenüber dem Vorjahr mit dem gleichen Hundertsatz verändert wie die durchschnittliche Beitragsgrundlage. Dabei sind nur Werte aus der Pensionsversicherung nach diesem Bundesgesetz heranzuziehen. Änderungen von Beitragssätzen für Versicherte und/oder Pensionisten in diesen beiden Jahren sind zu berücksichtigen (besondere Nettoanpassung).
+(7) Anpassungsbandbreite: Die Anpassungsbandbreite (§ 108f Abs. 3, 4 und 5) ergibt sich aus einer Gegenüberstellung der längerfristigen Entwicklung der Anpassungsfaktoren und der Anpassungsrichtwerte bis zum Anpassungsjahr. Sie darf bei der Festsetzung des Anpassungsfaktors nicht unterschritten werden. Eine Überschreitung ist nur bei gleichzeitiger Vorsorge für zusätzliche Einnahmen der Pensionsversicherung zulässig.
+(8) Beitragsbelastungsfaktor: Für Kalenderjahre vor dem Jahr 1993 beträgt der Beitragsbelastungsfaktor 1,00000. Für jedes weitere Kalenderjahr ergibt sich der Beitragsbelastungsfaktor aus der Vervielfachung der Beitragsbelastungsmeßzahl (§ 108d Abs. 4) dieses Kalenderjahres mit der Pensionsbelastungsmeßzahl des Jahres 1992 (§ 108d Abs. 7), geteilt durch die Beitragsbelastungsmeßzahl des Jahres 1992 und die Pensionsbelastungsmeßzahl dieses Kalenderjahres. Der Beitragsbelastungsfaktor ist bei der Bildung der Bemessungsgrundlage aus den jeweiligen Beitragsgrundlagen heranzuziehen.
+(9) Anpassung fester Beträge: Sind nach den Bestimmungen dieses Bundesgesetzes feste Beträge mit der Aufwertungszahl beziehungsweise mit dem Anpassungsfaktor zu vervielfachen, ist diese Vervielfachung mit Wirksamkeit ab 1. Jänner eines jeden Jahres in der Weise vorzunehmen, daß der Vervielfachung mit der Aufwertungszahl beziehungsweise mit dem Anpassungsfaktor der am 31. Dezember des vorangegangenen Jahres in Geltung gestandene Betrag zugrunde zu legen ist. Die vervielfachten Beträge sind auf volle Schilling zu runden.
+
+## § 108b
+<!-- {"label":"§ 108b","id":"NOR12093576","since":"1993-07-01","amended_by":"BGBl. Nr. 335/1993"} -->
+
+**Meßbetrag für die Höchstbeitragsgrundlage**
+§ 108b. Für das Kalenderjahr 1992 beträgt der Meßbetrag 1 050,17 S. Der Meßbetrag für jedes weitere Kalenderjahr ergibt sich aus der Vervielfachung des letzten Meßbetrages mit der Aufwertungszahl (§ 108 Abs. 2) des Kalenderjahres, für das der Meßbetrag neu festzusetzen ist. Der Meßbetrag ist auf Groschen zu runden. (Anm. 1)
+(_____________
+Anm. 1: Messbetrag
+gemäß BGBl. Nr. 854/1992 für 1993: 1 114,23 S
+gemäß BGBl. Nr. 889/1993 für 1994: 1 181,08 S
+gemäß BGBl. Nr. 1026/1994 für 1995: 1 240,13 S
+gemäß BGBl. Nr. 808/1995 für 1996: 1 293,46 S
+gemäß BGBl. Nr. 732/1996 für 1997: 1 343,90 S)
+
+## § 108c
+<!-- {"label":"§ 108c","id":"NOR12093577","since":"1993-07-01","amended_by":"BGBl. Nr. 335/1993"} -->
+
+**Aufwertungsfaktoren**
+§ 108c. Die Aufwertungsfaktoren für das Kalenderjahr 1993 betragen:
+| für die Jahre | Faktor | für die Jahre | Faktor |
+| 1938 und früher | 65,170 | 1969 | 3,239 |
+| 1939 bis 1946 | 57,929 | 1970 | 3,016 |
+| 1947 | 32,580 | 1971 | 2,767 |
+| 1948 | 19,556 | 1972 | 2,506 |
+| 1949 | 16,406 | 1973 | 2,284 |
+| 1950 | 13,021 | 1974 | 2,058 |
+| 1951 | 9,645 | 1975 | 1,932 |
+| 1952 | 8,681 | 1976 | 1,817 |
+| 1953 | 8,205 | 1977 | 1,713 |
+| 1954 | 7,719 | 1978 | 1,630 |
+| 1955 | 7,472 | 1979 | 1,558 |
+| 1956 | 7,137 | 1980 | 1,489 |
+| 1957 | 6,842 | 1981 | 1,418 |
+| 1958 | 6,656 | 1982 | 1,370 |
+| 1959 | 6,514 | 1983 | 1,332 |
+| 1960 | 6,031 | 1984 | 1,288 |
+| 1961 | 5,594 | 1985 | 1,240 |
+| 1962 | 5,161 | 1986 | 1,213 |
+| 1963 | 4,819 | 1987 | 1,187 |
+| 1964 | 4,503 | 1988 | 1,165 |
+| 1965 | 4,166 | 1989 | 1,135 |
+| 1966 | 3,915 | 1990 | 1,089 |
+| 1967 | 3,656 | 1991 | 1,041. |
+| 1968 | 3,469 |
+
+## § 108d
+<!-- {"label":"§ 108d","id":"NOR12093578","since":"1993-07-01","amended_by":"BGBl. Nr. 335/1993"} -->
+
+**Anpassungsrichtwert**
+§ 108d. (1) Der Anpassungsrichtwert für ein Kalenderjahr ist durch Teilung des Nettosteigerungsfaktors der durchschnittlichen Beitragsgrundlage (Abs. 2) durch den Nettosteigerungsfaktor der durchschnittlichen Pensionsleistung (Abs. 5), vervielfacht mit dem Anpassungsfaktor (§ 108 Abs. 5) des Kalenderjahres, für das der Anpassungsrichtwert berechnet wird, zu ermitteln. Der Anpassungsrichtwert ist auf drei Dezimalstellen zu runden. Ist die dem Anpassungsrichtwert entsprechende prozentuelle Erhöhung niedriger als die vom Österreichischen Statistischen Zentralamt für dieses Kalenderjahr bekanntgegebene Erhöhung der Verbraucherpreise im Jahresdurchschnitt, ist der Anpassungsrichtwert entsprechend dieser Erhöhung festzusetzen. Entspricht der Bruttosteigerungsfaktor der durchschnittlichen Beitragsgrundlage (Abs. 3) jedoch einer geringeren Erhöhung als der Erhöhung auf Grund des Verbraucherpreisindex, ist der Anpassungsrichtwert in der Höhe des Bruttosteigerungsfaktors der durchschnittlichen Beitragsgrundlage (Abs. 3) festzusetzen.
+(2) Nettosteigerungsfaktor der durchschnittlichen Beitragsgrundlage: Der Nettosteigerungsfaktor der durchschnittlichen Beitragsgrundlage eines Kalenderjahres ist aus der Vervielfachung des Bruttosteigerungsfaktors der durchschnittlichen Beitragsgrundlage (Abs. 3) mit der Beitragsbelastungsmeßzahl (Abs. 4), geteilt durch die Beitragsbelastungsmeßzahl des Vorjahres zu ermitteln. Der Faktor ist auf vier Dezimalstellen zu runden.
+(3) Bruttosteigerungsfaktor der durchschnittlichen Beitragsgrundlage: Der Bruttosteigerungsfaktor der durchschnittlichen Beitragsgrundlage eines Kalenderjahres ist nach den Grundsätzen der Ermittlung für die Aufwertungszahl (§ 108a) mit der Maßgabe zu berechnen, daß als Ausgangsjahr das Kalenderjahr, für das dieser Faktor berechnet wird, bzw. als Vergleichsjahr das vorangegangene Kalenderjahr heranzuziehen ist. Der Faktor ist auf vier Dezimalstellen zu runden.
+(4) Beitragsbelastungsmeßzahl: Zur Ermittlung der Beitragsbelastungsmeßzahl eines Kalenderjahres ist auf der Grundlage der vom Hauptverband durchgeführten Einreihung der Versicherungstage von Pflichtversicherten des Vorjahres (§ 108a Abs. 2) jeweils eine durchschnittliche Beitragsgrundlage für Arbeiter und für Angestellte zu berechnen. § 108a Abs. 3 und 4 sind dabei anzuwenden. Unter Bedachtnahme auf den (die)
+- 1. Beitrag zur Krankenversicherung inklusive Zusatzbeitrag,
+- 2. Beitrag zur Pensionsversicherung inklusive Zusatzbeitrag,
+- 3. Beitrag zur Arbeitslosenversicherung,
+- 4. Arbeiterkammerumlage und
+- 5. Wohnbauförderungsbeitrag
+sind aus den durchschnittlichen Beitragsgrundlagen für Arbeiter bzw. für Angestellte durchschnittliche Beitragsgrundlagen für Arbeiter bzw. für Angestellte unter Berücksichtigung der den Dienstnehmer belastenden Beiträge zu berechnen. Dabei sind die Beitragssätze des Jahres, für das die Beitragsbelastungsmeßzahl zu ermitteln ist, heranzuziehen. Beitragssatzänderungen während des Jahres sind im Mittel aller Monate des Jahres ohne Bedachtnahme auf Sonderzahlungen zu berücksichtigen. Die Beitragsbelastungsmeßzahl ergibt sich aus der Teilung des gewogenen Mittels der durchschnittlichen Beitragsgrundlagen für Arbeiter bzw. für Angestellte unter Berücksichtigung der Beitragsbelastung durch das gewogene Mittel der durchschnittlichen Beitragsgrundlagen für Arbeiter bzw. für Angestellte ohne Berücksichtigung der Beitragsbelastung. Die Beitragsbelastungsmeßzahl ist auf fünf Dezimalstellen zu runden.
+(5) Nettosteigerungsfaktor der durchschnittlichen Pensionsleistung: Der Nettosteigerungsfaktor der durchschnittlichen Pensionsleistung eines Kalenderjahres ist aus der Vervielfachung des Bruttosteigerungsfaktors der durchschnittlichen Pensionsleistung (Abs. 6) mit der Pensionsbelastungsmeßzahl (Abs. 7), geteilt durch die Pensionsbelastungsmeßzahl des Vorjahres zu ermitteln. Der Faktor ist auf vier Dezimalstellen zu runden.
+(6) Bruttosteigerungsfaktor der durchschnittlichen Pensionsleistung: Der Bruttosteigerungsfaktor der durchschnittlichen Pensionsleistung eines Kalenderjahres ist durch Teilung der durchschnittlichen Pensionsleistung dieses Kalenderjahres durch die durchschnittliche Pensionsleistung des vorangegangenen Kalenderjahres zu ermitteln. Die durchschnittliche Pensionsleistung ist gemäß Abs. 8, 9, 10 und 11 zu errechnen. Dabei sind nur Pensionen aus den Versicherungsfällen des Alters und der geminderten Arbeitsfähigkeit in der Pensionsversicherung nach diesem Bundesgesetz heranzuziehen. Der Faktor ist auf vier Dezimalstellen zu runden.
+(7) Pensionsbelastungsmeßzahl: Die Pensionsbelastungsmeßzahl eines Kalenderjahres ist der Betrag, der sich aus der Verminderung der Zahl 100 um den Beitragssatz des Einbehalts von jeder Pension in der Krankenversicherung der Pensionisten, geteilt durch 100, ergibt. Beitragssatzänderungen beim Einbehalt während des Jahres sind im Mittel aller Monate des Jahres ohne Bedachtnahme auf Sonderzahlungen zu berücksichtigen.
+(8) Zur Ermittlung der durchschnittlichen Pensionsleistung eines Jahres ist die Gliederung des Pensionsstandes für Pensionen ohne Zulagen und Zuschüsse nach der Höhe des Monatsbetrages auf Grund der Weisungen für die statistischen Nachweisungen heranzuziehen.
+(9) Zur Feststellung der durchschnittlichen Pensionsleistung ist die Zahl der in jede Monatsbetragsstufe eingereihten Pensionen mit dem Mittelwert dieser Monatsbetragsstufe zu vervielfachen. Dabei ist als unterste Monatsbetragsstufe jene anzunehmen, in die der Grenzbetrag gemäß Abs. 11 fällt. Berücksichtigt wird für die unterste Monatsbetragsstufe der Bereich zwischen dem Grenzwert und der nächsthöheren Monatsbetragsstufengrenze. Die Zahl der in die unterste Monatsbetragsstufe eingereihten Pensionen ist entsprechend der Verkürzung des Monatsbetragsstufenbereiches zu vermindern und die so verminderte Zahl mit dem Mittelwert aus dem Grenzbetrag und der nächsthöheren Monatsbetragsstufengrenze, gerundet auf volle Schilling, zu vervielfachen.
+(10) Die durchschnittliche Pensionsleistung ist der Betrag, der sich aus der Summe der nach Abs. 9 errechneten Beträge für alle Monatsbetragsstufen, geteilt durch die Summe der in diese Monatsbetragsstufen eingereihten Pensionen ergibt. Die durchschnittliche Pensionsleistung ist auf Schilling zu runden.
+(11) Der Grenzbetrag beträgt 4 245 S für das Kalenderjahr 1991. Für jedes weitere Kalenderjahr ist der Grenzbetrag mit dem Produkt der Bruttosteigerungsfaktoren der durchschnittlichen Beitragsgrundlage (Abs. 3) für das Kalenderjahr 1992 bis zum Kalenderjahr, für das der Grenzbetrag gilt, zu vervielfachen und auf volle Schilling zu runden.
+
+## § 108f
+<!-- {"label":"§ 108f","id":"NOR12093580","since":"1993-07-01","amended_by":"BGBl. Nr. 335/1993"} -->
+
+**Festsetzung des Anpassungsfaktors**
+§ 108f. (1) Der Bundesminister für Arbeit und Soziales hat für jedes Jahr den Anpassungsfaktor unter Bedachtnahme auf das Gutachten des Beirates für die Renten- und Pensionsanpassung sowie auf die im Abs. 3, 4 und 5 genannten Grundsätze (Anpassungsbandbreite) festzusetzen.
+(2) Kommt ein Gutachten des Beirates gemäß § 108e Abs. 10 nicht zustande oder legt der Beirat das Gutachten nicht rechtzeitig vor, hat der Bundesminister für Arbeit und Soziales den Anpassungsfaktor unter Bedachtnahme auf die im Abs. 3, 4 und 5 genannten Grundsätze festzusetzen.
+(3) Der Anpassungsfaktor ist unter Bedachtnahme auf den Anpassungsrichtwert für das Anpassungsjahr (§ 108 Abs. 6) so festzusetzen, daß die Anpassungsfaktormeßzahl (Abs. 4) für das Anpassungsjahr die Anpassungsrichtwertmeßzahl (Abs. 5) für das Anpassungsjahr um nicht mehr als 1% unter- bzw. überschreitet. Daß die Anpassungsfaktormeßzahl die Anpassungsrichtwertmeßzahl um mehr als 1% unterschreitet, ist unzulässig. Wird ein Anpassungsfaktor in einer Höhe festgesetzt, daß die Anpassungsfaktormeßzahl die Anpassungsrichtwertmeßzahl um mehr als 1% überschreitet, ist dies nur dann zulässig, wenn gleichzeitig mit der Verordnung (§ 108 Abs. 5) in einem eigenen Bundesgesetz für den 1% überschreitenden Unterschiedsbetrag zwischen Anpassungsfaktormeßzahl und Anpassungsrichtwertmeßzahl eine finanzielle Bedeckung durch eine Erhöhung der Beitragssätze in der Pensionsversicherung oder eine Erhöhung des Anteiles der Summe der Bundesbeiträge an den Gesamtaufwendungen der Pensionsversicherung (§ 79a) vorgesehen wird.
+(4) Für das Kalenderjahr 1992 beträgt die Anpassungsfaktormeßzahl 100,00. Für jedes weitere Kalenderjahr ist die Anpassungsfaktormeßzahl in der Verordnung nach § 108 Abs. 5 festzusetzen. Die Anpassungsfaktormeßzahl ergibt sich aus der Vervielfachung der letzten Anpassungsfaktormeßzahl mit dem Anpassungsfaktor. Die Anpassungsfaktormeßzahl ist auf zwei Dezimalstellen zu runden.
+(5) Für das Kalenderjahr 1992 beträgt die Anpassungsrichtwertmeßzahl 100,00. Für jedes weitere Kalenderjahr ist die Anpassungsrichtwertmeßzahl in der Verordnung nach § 108 Abs. 5 festzusetzen. Die Anpassungsrichtwertmeßzahl ergibt sich aus der Vervielfachung der Anpassungsrichtwertmeßzahl für das Jahr 1992 mit dem Produkt der Anpassungsrichtwerte für das Kalenderjahr 1993 und die folgenden Jahre bis einschließlich das Anpassungsjahr. Wurde in einem Kalenderjahr von der Möglichkeit der Festsetzung eines höheren Anpassungsfaktors gemäß Abs. 3 dritter Satz Gebrauch gemacht, ist bei der Berechnung der Anpassungsrichtwertmeßzahl das Produkt der Anpassungsrichtwerte zusätzlich mit dem Faktor zu vervielfachen, der sich durch Teilung der Anpassungsfaktormeßzahl für dieses Jahr durch die um 1% erhöhte für dieses Jahr zugrunde gelegte Anpassungsrichtwertmeßzahl ergibt. Die Anpassungsrichtwertmeßzahl ist auf zwei Dezimalstellen zu runden.
+
+## § 108h
+<!-- {"label":"§ 108h","id":"NOR12093582","since":"1993-07-01","amended_by":"BGBl. Nr. 335/1993"} -->
+
+**Anpassung der Pensionen aus der Pensionsversicherung**
+§ 108h. (1) Mit Wirksamkeit ab 1. Jänner eines jeden Jahres sind
+- a) alle Pensionen aus der Pensionsversicherung, für die der Stichtag (§ 223 Abs. 2) vor dem 1. Jänner dieses Jahres liegt,
+- b) alle Hinterbliebenenpensionen, für die der Stichtag (§ 223 Abs. 2) am 1. Jänner dieses Jahres liegt, wenn diese Pensionen von der Pension bemessen wurden, auf die der Verstorbene am Todestag Anspruch hatte,
+mit dem Anpassungsfaktor zu vervielfachen. Lit. b ist nicht anzuwenden, wenn der Stichtag für die Pension des Verstorbenen gleichfalls am 1. Jänner dieses Jahres liegt.
+(2) Der Anpassung nach Abs. 1 ist die Pension zugrunde zu legen, auf die nach den am 31. Dezember des vorangegangenen Jahres in Geltung gestandenen Vorschriften Anspruch bestand, jedoch mit Ausnahme der Kinderzuschüsse und der Ausgleichszulage und vor Anwendung von Ruhensbestimmungen. Sie erfaßt im gleichen Ausmaß alle Pensionsbestandteile.
+(3) Zu der nach Abs. 1 und 2 gebührenden Pension treten die Kinderzuschüsse und die Ausgleichszulage nach den hiefür geltenden Vorschriften.
+(4) An die Stelle des Betrages der Bemessungsgrundlage aus einem früheren Versicherungsfall tritt der Betrag, der sich aus der Vervielfachung dieser Bemessungsgrundlage mit dem Anpassungsfaktor ergibt, der auf die entzogene (erloschene) Pension im Falle ihrer Weitergewährung anzuwenden gewesen wäre. Sind in zeitlicher Folge mehrere Anpassungsfaktoren anzuwenden, ist die Vervielfachung in der Weise vorzunehmen, daß ihr jeweils der für das vorangegangene Jahr ermittelte Betrag zugrunde zu legen ist. Als Anpassungsfaktor für das Jahr 1990 ist das Produkt der Faktoren 1,030 und 1,010 heranzuziehen.
+(5) Abs. 4 gilt entsprechend bei der Anwendung des § 267.
+
+## § 108k
+<!-- {"label":"§ 108k","id":"NOR12093585","since":"1993-07-01","amended_by":"BGBl. Nr. 335/1993"} -->
+
+**Anpassung der Leistungen von Amts wegen**
+§ 108k. Die Anpassung der Leistungen gemäß den Bestimmungen der §§ 108g und 108h ist von Amts wegen vorzunehmen.
+
+## § 108l
+<!-- {"label":"§ 108l","id":"NOR12093586","since":"1993-07-01","amended_by":"BGBl. Nr. 335/1993"} -->
+
+§ 108l. (1) Die Aufwertungszahl (§ 108a in der Fassung der 50. Novelle, BGBl. Nr. 676/1991) beträgt für das Jahr 1992 1,055.
+(2) Der Richtwert (§ 108d in der Fassung der 50. Novelle, BGBl. Nr. 676/1991) beträgt für das Jahr 1992 1,045.
+(3) Die Höchstbeitragsgrundlage (§ 108b Abs. 1 in der Fassung der 50. Novelle, BGBl. Nr. 676/1991) beträgt für das Jahr 1992 1 060 S für den Kalendertag.
 
 ## § 109
 <!-- {"label":"§ 109","id":"NOR12093587","since":"1990-07-01","amended_by":"BGBl. Nr. 294/1990"} -->
@@ -650,6 +886,37 @@ gewährt werden.
 (4) Für Angehörige, die sonst einen gesetzlichen Anspruch auf Krankenbehandlung haben, besteht kein Anspruch auf die Leistungen der Krankenbehandlung nach diesem Bundesgesetz.
 (5) Befindet sich ein Versicherter (Angehöriger) in Anstaltspflege, so besteht für diese Zeit kein Anspruch auf Leistungen der Krankenbehandlung, soweit die entsprechenden Leistungen nach dem Krankenanstaltengesetz, BGBl. Nr. 1/1957, im Rahmen der Anstaltspflege zu gewähren sind.
 
+## § 137
+<!-- {"label":"§ 137","id":"NOR12093621","since":"1993-07-01","amended_by":"BGBl. Nr. 335/1993"} -->
+
+**Heilbehelfe**
+§ 137. (1) Brillen, orthopädische Schuheinlagen, Bruchbänder und sonstige notwendige Heilbehelfe sind dem Versicherten für sich und seine Angehörigen in einfacher und zweckentsprechender Ausführung nach Maßgabe der folgenden Bestimmungen zu gewähren.
+(2) Die Kosten von Heilbehelfen werden vom Versicherungsträger nur übernommen, wenn sie höher sind als 20 vH des Meßbetrages (§ 108b), gerundet auf volle Schilling. 10 vH der Kosten, mindestens 20 vH des Meßbetrages, gerundet auf volle Schilling, sind vom Versicherten zu tragen.
+(3) Abs. 2 gilt nicht für ständig benötigte Heilbehelfe, die nur einmal oder nur kurzfristig verwendet werden können und daher in der Regel mindestens einmal im Monat erneuert werden müssen. 10 vH der Kosten für solche Heilbehelfe sind vom Versicherten zu tragen.
+(4) Der Versicherungsträger hat auch die sonst vom Versicherten gemäß Abs. 2 erster Satz zu tragenden Kosten bzw. den sonst vom Versicherten gemäß Abs. 2 zweiter Satz oder Abs. 3 zweiter Satz zu tragenden Kostenanteil zu übernehmen:
+- a) bei Versicherten (Angehörigen), die das 15. Lebensjahr noch nicht vollendet haben bzw. für die ohne Rücksicht auf das Lebensalter Anspruch auf die erhöhte Familienbeihilfe im Sinne des § 8 Abs. 4 bis 7 des Familienlastenausgleichsgesetzes 1967, BGBl. Nr. 376, besteht und
+- b) bei Vorliegen einer besonderen sozialen Schutzbedürftigkeit des Versicherten im Sinne des § 136 Abs. 5.
+(5) Das Ausmaß der vom Versicherungsträger zu übernehmenden Kosten darf einen durch die Satzung festzusetzenden Höchstbetrag nicht übersteigen; die Satzung kann diesen Höchstbetrag einheitlich oder für bestimmte Arten von Heilbehelfen in unterschiedlicher Höhe, höchstens jedoch mit dem 10fachen des Meßbetrages, gerundet auf volle Schilling, festsetzen. In den Fällen des Abs. 3 gilt der Höchstbetrag für den Monatsbedarf.
+(6) Die Krankenordnung kann eine Gebrauchsdauer für Heilbehelfe festsetzen.
+(7) Der Versicherungsträger hat auch die Kosten der Instandsetzung notwendiger Heilbehelfe zu übernehmen, wenn eine Instandsetzung zweckentsprechend ist. Die Abs. 2, 4 und 5 gelten entsprechend.
+(8) Heilbehelfe, die nur vorübergehend gebraucht werden und die nach ihrer Art ohne gesundheitliche Gefahr von mehreren Personen benützt werden können, können auch leihweise entweder vom Versicherungsträger selbst oder durch Vertragspartner für Rechnung des Versicherungsträgers durch Übernahme der Leihgebühr zur Verfügung gestellt werden. Wird ein solcher Heilbehelf nicht vom Versicherungsträger oder von einem Vertragspartner entliehen, kann für die angefallenen Leihgebühren ein Kostenersatz bis zur Höhe des mit den Vertragspartnern vereinbarten Tarifes geleistet werden. Abs. 2 gilt in diesen Fällen nicht.
+(9) Für die Übernahme von Reise(Fahrt)- bzw. Transportkosten, die im Zusammenhang mit der körpergerechten Anpassung von Heilbehelfen erwachsen, gilt § 135 Abs. 4 und 5 entsprechend.
+
+## § 141
+<!-- {"label":"§ 141","id":"NOR12093625","since":"1993-07-01","amended_by":"BGBl. Nr. 335/1993"} -->
+
+**Höhe des Krankengeldes.**
+§ 141. (1) Als gesetzliche Mindestleistung wird das Krankengeld im Ausmaß von 50 v. H. der Bemessungsgrundlage für den Kalendertag gewährt.
+(2) Ab dem 43. Tag einer mit Arbeitsunfähigkeit verbundenen Erkrankung erhöht sich das Krankengeld auf 60 v. H. der Bemessungsgrundlage für den Kalendertag.
+(3) Als satzungsmäßige Mehrleistung kann das Krankengeld von einem durch die Satzung zu bestimmenden Zeitpunkt an erhöht werden, wenn der Versicherte Angehörige im Sinne des § 123 Abs. 2, 4, 7 oder 8 hat, die sich gewöhnlich im Inland aufhalten; eine Erhöhung gebührt nicht für einen Angehörigen, der aus selbständiger oder unselbständiger Erwerbstätigkeit, aus einem Lehr- oder Ausbildungsverhältnis oder auf Grund des Bezuges von Geldleistungen aus der Sozialversicherung ausgenommen von Einkünften, die wegen des besonderen körperlichen Zustandes gewährt werden, ein Einkommen von mehr als 3 319 S (Anm. 1) monatlich bezieht. An die Stelle dieses Betrages tritt ab 1. Jänner eines jeden Jahres der unter Bedachtnahme auf § 108 Abs. 9 mit der jeweiligen Aufwertungszahl (§ 108a Abs. 1) vervielfachte Betrag.
+(4) Das Gesamtausmaß des erhöhten Krankengeldes darf 75 v. H. der Bemessungsgrundlage nicht übersteigen.
+(_______________
+Anm. 1: gemäß BGBl. Nr. 854/1992 für 1993: 3 716 S
+gemäß BGBl. Nr. 889/1993 für 1994: 3 939 S
+gemäß BGBl. Nr. 1026/1994 für 1995: 4 136 S
+gemäß BGBl. Nr. 808/1995 für 1996: 4 314 S
+gemäß BGBl. Nr. 732/1996 für 1997: 4 482 S)
+
 ## § 142
 <!-- {"label":"§ 142","id":"NOR12093626","since":"1969-01-01","amended_by":"BGBl. Nr. 17/1969"} -->
 
@@ -662,6 +929,29 @@ gewährt werden.
 
 **Kostenersatz bei Organtransplantationen für die Anmelde- und Registrierungskosten**
 § 150a. Der Versicherungsträger hat die für eine Organtransplantation notwendigen Anmelde- und Registrierungskosten zu übernehmen. Der entsprechende Betrag wird an den gezahlt, der diese Kosten getragen hat. Das Nähere wird unter Bedachtnahme auf die im Einzelfall vorliegenden besonderen Erfordernisse des Anmelde- und Registrierungsverfahrens in der Satzung des Trägers der Krankenversicherung geregelt; dabei kann der Träger der Krankenversicherung unter Bedachtnahme auf seine finanzielle Leistungsfähigkeit auch eine Obergrenze für die Übernahme der Anmelde- und Registrierungskosten vorsehen.
+
+## § 151
+<!-- {"label":"§ 151","id":"NOR12093636","since":"1993-07-01","amended_by":"BGBl. Nr. 335/1993"} -->
+
+**Medizinische Hauskrankenpflege**
+§ 151. (1) Wenn und solange es die Art der Krankheit erfordert, ist medizinische Hauskrankenpflege zu gewähren.
+(2) Die medizinische Hauskrankenpflege wird erbracht durch diplomierte Krankenschwestern bzw. diplomierte Krankenpfleger (§ 23 des Krankenpflegegesetzes, BGBl. Nr. 102/1961), die vom Krankenversicherungsträger beigestellt werden oder die mit dem Krankenversicherungsträger in einem Vertragsverhältnis im Sinne des Sechsten Teiles dieses Bundesgesetzes stehen oder die im Rahmen von Vertragseinrichtungen tätig sind, die medizinische Hauskrankenpflege betreiben.
+(3) Die Tätigkeit der diplomierten Krankenschwester bzw. des diplomierten Krankenpflegers kann nur auf ärztliche Anordnung erfolgen. Die Tätigkeit umfaßt medizinische Leistungen und qualifizierte Pflegeleistungen, wie die Verabreichung von Injektionen, Sondenernährung, Dekubitusversorgung. Zur medizinischen Hauskrankenpflege gehören nicht die Grundpflege und die hauswirtschaftliche Versorgung des Kranken.
+(4) Hat der (die) Anspruchsberechtigte nicht die Vertragspartner (§ 338) oder die eigenen Einrichtungen (Vertragseinrichtungen) des Versicherungsträgers in Anspruch genommen, so gebührt ihm Kostenersatz gemäß § 131.
+(5) Die medizinische Hauskrankenpflege wird für ein und denselben Versicherungsfall für die Dauer von längstens vier Wochen gewährt. Darüber hinaus wird sie nach Vorliegen einer chef- oder kontrollärztlichen Bewilligung weitergewährt.
+(6) Medizinische Hauskrankenpflege wird nicht gewährt, wenn der (die) Anspruchsberechtigte in einer der im § 144 Abs. 4 bezeichneten Einrichtungen untergebracht ist.
+
+## § 154
+<!-- {"label":"§ 154","id":"NOR12093639","since":"1993-07-01","amended_by":"BGBl. Nr. 335/1993"} -->
+
+**Hilfe bei körperlichen Gebrechen**
+§ 154. (1) Bei Verstümmelungen, Verunstaltungen und körperlichen Gebrechen, welche die Gesundheit, die Arbeitsfähigkeit oder die Fähigkeit, für die lebenswichtigen persönlichen Bedürfnisse zu sorgen, wesentlich beeinträchtigen, kann die Satzung Zuschüsse für die Anschaffung der notwendigen Hilfsmittel sowie für deren Instandsetzung vorsehen, soweit nicht ein Anspruch aus der gesetzlichen Unfallversicherung nach diesem oder einem anderen Bundesgesetz, eine Leistungsverpflichtung im Rahmen der medizinischen Maßnahmen der Rehabilitation nach diesem oder einem anderen Bundesgesetz oder ein gleichartiger Anspruch nach dem Kriegsopferversorgungsgesetz 1957, nach dem Heeresversorgungsgesetz, nach dem Opferfürsorgegesetz, nach dem Bundesgesetz über die Gewährung von Hilfeleistungen an Opfer von Verbrechen, nach dem Impfschadengesetz oder nach dem Strafvollzugsgesetz besteht. Bei der Festsetzung der Höhe der Zuschüsse ist auf § 137 Abs. 2, 4 und 5 sinngemäß mit der Maßgabe Bedacht zu nehmen, daß der durch die Satzung des Versicherungsträgers für den Kostenzuschuß festzusetzende Höchstbetrag bei Hilfsmitteln, die geeignet sind, die Funktion fehlender oder unzulänglicher Körperteile zu übernehmen und bei Krankenfahrstühlen höchstens das 25fache des Meßbetrages (§ 108b), gerundet auf volle Schilling, betragen darf. Die Krankenordnung kann eine Gebrauchsdauer für Hilfsmittel vorsehen. Als Hilfsmittel sind hiebei solche Gegenstände oder Vorrichtungen anzusehen, die geeignet sind,
+- a) die Funktion fehlender oder unzulänglicher Körperteile zu übernehmen oder
+- b) die mit einer Verstümmelung, Verunstaltung oder einem Gebrechen verbundene körperliche oder psychische Beeinträchtigung zu mildern oder zu beseitigen.
+Als freiwillige Leistung kann der Versicherungsträger in solchen Fällen überdies, sofern dies notwendig und zweckmäßig ist, Krankenbehandlung und Anstaltspflege gewähren, soweit auf diese Leistungen nicht schon ein Anspruch aus dem Versicherungsfall der Krankheit besteht.
+(2) Bei der Festsetzung der Höhe der Zuschüsse nach Abs. 1 für ständig benötigte Hilfsmittel, die nur einmal oder nur kurzfristig verwendet werden können und daher in der Regel mindestens einmal im Monat erneuert werden müssen, ist auf § 137 Abs. 3 entsprechend Bedacht zu nehmen.
+(3) § 137 Abs. 8 gilt entsprechend.
+(4) Für die Übernahme von Reise(Fahrt)- bzw. Transportkosten, die im Zusammenhang mit der körpergerechten Anpassung von Hilfsmitteln erwachsen, gilt § 135 Abs. 4 und 5 entsprechend.
 
 ## § 154b
 <!-- {"label":"§ 154b","id":"NOR12093641","since":"1992-01-01","amended_by":"BGBl. Nr. 676/1991"} -->
@@ -726,6 +1016,17 @@ gewährt werden.
 
 **Zusammentreffen von Ansprüchen auf Wochengeld und Krankengeld**
 § 165. Treffen Ansprüche auf Wochengeld und Krankengeld zusammen, so gebührt nur das Wochengeld. Die Dauer des Wochengeldanspruches wird auf die Höchstdauer des Krankengeldanspruches nicht angerechnet.
+
+## § 166
+<!-- {"label":"§ 166","id":"NOR12093653","since":"1993-07-01","amended_by":"BGBl. Nr. 335/1993"} -->
+
+**Ruhen des Wochengeldes.**
+§ 166. (1) Der Anspruch auf Wochengeld ruht,
+(Anm.: Z 1 aufgehoben durch BGBl. Nr. 676/1991)
+- 2. solange die Versicherte auf Grund gesetzlicher oder vertraglicher Bestimmungen Anspruch auf Fortbezug von mehr als 50 v. H. der vollen Geld- und Sachbezüge (§ 49 Abs. 1) hat; besteht ein Anspruch auf Weiterleistung von 50 v. H. dieser Bezüge, so ruht das Wochengeld zur Hälfte. § 143 Abs. 1 Z 3 letzter Satz und Abs. 5 gelten entsprechend.
+- 3. solange die Versicherte während des Anspruches auf Wochengeld eine Erwerbstätigkeit ausübt, in der Höhe des aus dieser Erwerbstätigkeit erzielten Einkommens.
+(2) Zeiten, für die der Anspruch auf Wochengeld gemäß Abs. 1 Z. 2 zur Gänze ruht, werden auf die Höchstdauer des Anspruches auf Wochengeld nicht angerechnet.
+(Anm.: Abs. 3 aufgehoben durch BGBl. Nr. 676/1991)
 
 ## § 167
 <!-- {"label":"§ 167","id":"NOR12093654","since":"1982-01-01","amended_by":"BGBl. Nr. 588/1981"} -->
@@ -816,6 +1117,45 @@ gewährt werden.
 **Besondere Bemessungsgrundlage für Personen unter 30 Jahren.**
 § 180. (1) Befand sich der Versicherte zur Zeit des Eintrittes des Versicherungsfalles noch in einer Berufs- oder Schulausbildung, so wird von dem Zeitpunkt ab, in dem die begonnene Ausbildung voraussichtlich abgeschlossen gewesen wäre, die Bemessungsgrundlage jeweils nach der Beitragsgrundlage errechnet, die für Personen gleicher Ausbildung durch Kollektivvertrag festgesetzt ist oder sonst von ihnen in der Regel erreicht wird; hiebei sind solche Erhöhungen der Beitragsgrundlage nicht zu berücksichtigen, die der Versicherte erst nach Vollendung seines 30. Lebensjahres erreicht hätte.
 (2) Die Bestimmung des Abs. 1 ist entsprechend für Versicherte anzuwenden, die zur Zeit des Eintrittes des Versicherungsfalles noch nicht 30 Jahre alt waren, sofern die Errechnung der Bemessungsgrundlage auf diese Art für den Versicherten günstiger ist.
+
+## § 181b
+<!-- {"label":"§ 181b","id":"NOR12093670","since":"1993-07-01","amended_by":"BGBl. Nr. 335/1993"} -->
+
+**Bemessungsgrundlage in der Unfallversicherung gemäß § 8 Abs. 1 Z. 3 lit. h und i**
+§ 181b. Für die gemäß § 8 Abs. 1 Z. 3 lit. h und i in der Unfallversicherung Teilversicherten gilt als Bemessungsgrundlage für Barleistungen,
+- a) die nach Vollendung des 15., aber vor Vollendung des 18. Lebensjahres gebühren, ein Betrag von S 27 349,– (Anm. 1);
+- b) die nach Vollendung des 18., aber vor Vollendung des 24. Lebensjahres gebühren, ein Betrag von S 36 466,– (Anm. 2);
+- c) die nach Vollendung des 24. Lebensjahres gebühren, ein Betrag von S 54 698,– (Anm. 3).
+An die Stelle dieser Beträge treten ab 1. Jänner eines jeden Jahres die unter Bedachtnahme auf § 108 Abs. 9 mit dem jeweiligen Anpassungsfaktor (§ 108f) vervielfachten Beträge. Die Bemessungsgrundlage nach § 180 hat für die gemäß § 8 Abs. 1 Z. 3 lit. h und i in der Unfallversicherung Teilversicherten außer Betracht zu bleiben.
+(__________________
+Anm. 1: gemäß BGBl. Nr. 854/1992 für 1993: 58 445 S
+gemäß BGBl. Nr. 889/1993 für 1994: 59 906 S
+gemäß BGBl. Nr. 1026/1994 für 1995: 61 583 S
+gemäß BGBl. Nr. 808/1995 für 1996: 62 999 S
+gemäß BGBl. Nr. 732/1996 für 1997: 62 999 S
+gemäß BGBl. II Nr. 431/1997 für 1998: 63 837 S
+gemäß BGBl. II Nr. 455/1998 für 1999: 64 795 S
+gemäß BGBl. II Nr. 513/1999 für 2000: 65 184 S
+gemäß BGBl. II Nr. 421/2000 für 2001: 65 705 S
+Anm. 2: für 1993: 77 934 S
+für 1994: 79 882 S
+für 1995: 82 119 S
+für 1996: 84 008 S
+für 1997: 84 008 S
+für 1998: 85 125 S
+für 1999: 86 402 S
+für 2000: 86 920 S
+für 2001: 87 615 S
+Anm. 3: für 1993: 116 898 S
+für 1994: 119 820 S
+für 1995: 123 175 S
+für 1996: 126 008 S
+für 1997: 126 008 S
+für 1998: 127 684 S
+für 1999: 129 599 S
+für 1999: 129 599 S
+für 2000: 130 377 S
+für 2001: 131 420 S)
 
 ## § 182
 <!-- {"label":"§ 182","id":"NOR12093671","since":"1977-01-01","amended_by":"BGBl. Nr. 704/1976"} -->
@@ -1008,6 +1348,56 @@ gewährt werden.
 (2) Eine allfällige Versehrtenrente gebührt neben der Übergangsrente.
 (3) In den Fällen des Abs. 1 können außerdem berufliche und soziale Maßnahmen der Rehabilitation gewährt werden. Die §§ 198 bis 201a sind entsprechend anzuwenden.
 
+## § 212
+<!-- {"label":"§ 212","id":"NOR12093706","since":"1993-07-01","amended_by":"BGBl. Nr. 335/1993"} -->
+
+**Versehrtengeld aus der Unfallversicherung.**
+§ 212. (1) Der Träger der Unfallversicherung kann bis zum Ablauf eines Jahres nach dem Eintritt des Versicherungsfalles an Stelle der Versehrtenrente Versehrtengeld gewähren, wenn zu erwarten ist, daß über diese Zeit hinaus eine Versehrtenrente nicht gebührt. Besteht kein Anspruch auf Versehrtenrente, kann der Träger der Unfallversicherung für die Dauer der durch den Arbeitsunfall oder die Berufskrankheit verursachten Arbeitsunfähigkeit Versehrtengeld gewähren, wenn und solange der Versehrte keinen Anspruch auf Krankengeld aus der Krankenversicherung hat und keinen Arbeitsverdienst oder keine Einkünfte aus der die Versicherung begründenden Beschäftigung bezieht.
+(2) Das Versehrtengeld wird für Personen, die nach diesem Bundesgesetz krankenversichert sind, in der Höhe des sonst dem Versicherten in der Krankenversicherung gemäß § 141 gebührenden Krankengeldes gewährt; das Versehrtengeld ist auf Ersuchen des Unfallversicherungsträgers vom zuständigen Krankenversicherungsträger gegen Ersatz auszuzahlen. Für andere Versehrte beträgt das tägliche Versehrtengeld den 60. Teil eines Zwölftels der Bemessungsgrundlage in der Unfallversicherung. § 208 gilt entsprechend.
+(3) Die nach § 8 Abs. 1 Z. 3 lit. h und i teilversicherten Schüler und Studenten erhalten als einmalige Leistung ein Versehrtengeld, wenn die Folgen eines Arbeitsunfalles oder einer Berufskrankheit über drei Monate nach dem Eintritt des Versicherungsfalles hinaus eine Minderung der Erwerbsfähigkeit von mindestens 20 v. H. verursachen. Dieses Versehrtengeld wird nach dem Grad der nach Abschluß der Heilbehandlung bestehenden Minderung der Erwerbsfähigkeit bemessen und beträgt bei einer Minderung der Erwerbsfähigkeit von
+20 vH bis unter 30 vH 4 484 S (Anm. 1),
+30 vH bis unter 40 vH 9 753 S (Anm. 2),
+40 vH 18 006 S (Anm. 3),
+und für je weitere 10 vH 4 501 S (Anm. 4).
+An die Stelle dieser Beträge treten ab 1. Jänner eines jeden Jahres, erstmals ab 1. Jänner 1984, die unter Bedachtnahme auf § 108 Abs. 9 mit dem jeweiligen Anpassungsfaktor (§ 108f) vervielfachten Beträge. Auf eine aus demselben Versicherungsfall anfallende Versehrtenrente ist das Versehrtengeld insoweit anzurechnen, als es den Betrag übersteigt, der bei früherem Anfall dieser Rente für die Zeit bis zu dem im § 204 Abs. 4 bestimmten Zeitpunkt gebührt hätte.
+(____________________
+Anm. 1: gemäß BGBl. Nr. 854/1992 für 1993: 6 386 S
+gemäß BGBl. Nr. 889/1993 für 1994: 6 546 S
+gemäß BGBl. Nr. 1026/1994 für 1995: 6 729 S
+gemäß BGBl. Nr. 808/1995 für 1996: 6 884 S
+gemäß BGBl. Nr. 732/1996 für 1997: 6 884 S
+gemäß BGBl. II Nr. 431/1997 für 1998: 6 976 S
+gemäß BGBl. II Nr. 455/1998 für 1999: 7 081 S
+gemäß BGBl. II Nr. 513/1999 für 2000: 7 123 S
+gemäß BGBl. II Nr. 421/2000 für 2001: 7 180 S
+Anm. 2: für 1993: 13 892 S
+für 1994: 14 239 S
+für 1995: 14 638 S
+für 1996: 14 975 S
+für 1997: 14 975 S
+für 1998: 15 174 S
+für 1999: 15 402 S
+für 2000: 15 494 S
+für 2001: 15 618 S
+Anm. 3: für 1993: 25 644 S
+für 1994: 26 285 S
+für 1995: 27 021 S
+für 1996: 27 642 S
+für 1997: 27 642 S
+für 1998: 28 010 S
+für 1999: 28 430 S
+für 2000: 28 601 S
+für 2001: 28 830 S
+Anm. 4: für 1993: 6 410 S
+für 1994: 6 570 S
+für 1995: 6 754 S
+für 1996: 6 909 S
+für 1997: 6 909 S
+für 1998: 7 001 S
+für 1999: 7 106 S
+für 2000: 7 149 S
+für 2001: 7 206 S)
+
 ## § 213
 <!-- {"label":"§ 213","id":"NOR12093707","since":"1981-06-01","amended_by":"BGBl. Nr. 282/1981"} -->
 
@@ -1027,6 +1417,30 @@ gewährt werden.
 (3) Der Betrag nach Abs. 2 wird an den gezahlt, der die Kosten der Bestattung getragen hat. Bleibt ein Überschuß, so sind die in Abs. 4 genannten Personen in der dort angeführten Reihenfolge unter den dort bezeichneten Voraussetzungen bezugsberechtigt. Fehlen solche Berechtigte, so verbleibt der Überschuß dem Träger der Unfallversicherung.
 (4) Wurden die Bestattungskosten auf Grund gesetzlicher, satzungsmäßiger oder vertraglicher Verpflichtungen von anderen Personen als dem Ehegatten, den leiblichen Kindern, den Wahlkindern, den Stiefkindern, dem Vater, der Mutter, den Geschwistern bestritten, so gebührt der Teilersatz der Bestattungskosten zur Gänze diesen Personen in der angeführten Reihenfolge, wenn sie mit dem Verstorbenen zur Zeit seines Todes in häuslicher Gemeinschaft gelebt haben.
 (5) In den Fällen des Abs. 1 kann der Versicherungsträger unter Bedachtnahme auf die Familienverhältnisse des Verstorbenen und die wirtschaftliche Lage der Hinterbliebenen einen Zuschuß zu den Kosten der Überführung des Leichnams an den Ort des Wohnsitzes des Verstorbenen gewähren oder die Überführungskosten in voller Höhe übernehmen.
+
+## § 215
+<!-- {"label":"§ 215","id":"NOR12093710","since":"1993-07-01","amended_by":"BGBl. Nr. 335/1993"} -->
+
+**Witwen(Witwer)rente**
+§ 215. (1) Wurde der Tod des (der) Versicherten durch einen Arbeitsunfall oder eine Berufskrankheit verursacht, so gebührt der Witwe (dem Witwer) bis zu ihrem (seinem) Tod oder ihrer (seiner) Wiederverheiratung eine Witwen(Witwer)rente von jährlich 20 vH der Bemessungsgrundlage.
+(2) Solange die im Abs. 1 genannte anspruchsberechtigte Person durch Krankheit oder andere Gebrechen wenigstens die Hälfte ihrer Erwerbsfähigkeit verloren oder wenn die Witwe das 60., der Witwer das 65. Lebensjahr vollendet hat, beträgt die Witwen(Witwer)rente jährlich 40 vH der Bemessungsgrundlage. Die Erhöhung der Witwen(Witwer)rente wegen Minderung der Erwerbsfähigkeit wird nur gewährt, wenn diese länger als drei Monate bestanden hat.
+(3) Die Rente nach Abs. 1 gebührt auch
+- 1. der Frau,
+- 2. dem Mann,
+deren (dessen) Ehe mit dem (der) Versicherten für nichtig erklärt, aufgehoben oder geschieden worden ist, wenn ihr (ihm) der (die) Versicherte zur Zeit seines (ihres) Todes Unterhalt (einen Unterhaltsbeitrag) zu leisten hatte bzw. Unterhalt geleistet hat, und zwar
+  - a) auf Grund eines gerichtlichen Urteiles,
+  - b) auf Grund eines gerichtlichen Vergleiches,
+  - c) auf Grund einer vor Auflösung (Nichtigerklärung) der Ehe eingegangenen vertraglichen Verpflichtung,
+  - d) regelmäßig zur Deckung des Unterhaltsbedarfs ab einem Zeitpunkt nach der Rechtskraft der Scheidung bis zu seinem (ihrem) Tod, mindestens während der Dauer des letzten Jahres vor seinem (ihrem) Tod, wenn die Ehe mindestens zehn Jahre gedauert hat,
+sofern und solange die Frau (der Mann) nicht eine neue Ehe geschlossen hat. Die Witwen(Witwer)rente nach lit. a bis c wird mit dem Betrag gewährt, der dem gegen den Versicherten (die Versicherte) zur Zeit seines (ihres) Todes bestehenden Anspruch auf Unterhalt (Unterhaltsbeitrag) entspricht; die Witwen(Witwer)rente nach lit. d wird mit dem Betrag gewährt, der dem vom Versicherten bzw. von der Versicherten in dem dort genannten Zeitraum, längstens jedoch während der letzten drei Jahre vor seinem (ihrem) Tod geleisteten durchschnittlichen monatlichen Unterhalt entspricht; die Witwen(Witwer)rente darf 20 vH der Bemessungsgrundlage des (der) Versicherten nicht übersteigen. In den Fällen der lit. a bis c bleibt eine vertraglich oder durch gerichtlichen Vergleich übernommene Erhöhung des Unterhaltes (Unterhaltsbeitrages) außer Betracht, wenn seit dem Abschluß des Vertrages (Vergleiches) bis zum Tod nicht mindestens ein Jahr vergangen ist, in den Fällen der lit. d bleibt eine Erhöhung des Unterhaltes außer Betracht, wenn seit dem Zeitpunkt der Erhöhung bis zum Tod nicht mindestens ein Jahr vergangen ist.
+(4) Abs. 3 vorletzter und letzter Satz sind nicht anzuwenden, wenn
+- a) das auf Scheidung lautende Urteil den Ausspruch nach § 61 Abs. 3 des Ehegesetzes enthält,
+- b) die Ehe mindestens fünfzehn Jahre gedauert hat,
+- c) die Frau (der Mann) im Zeitpunkt des Eintrittes der Rechtskraft des Scheidungsurteiles das 40. Lebensjahr vollendet hat und
+- d) der Arbeitsunfall (die Berufskrankheit), durch den (die) der Tod des (der) Versicherten verursacht wurde, im Zeitpunkt der Rechtskraft des Scheidungsurteiles bereits eingetreten war.
+Die unter lit. c genannte Voraussetzung entfällt, wenn
+  - aa) die Frau (der Mann) seit dem Zeitpunkt des Eintrittes der Rechtskraft des Scheidungsurteiles erwerbsunfähig ist oder
+  - bb) nach dem Tod des Mannes (der Frau) eine Waisenrente für ein Kind im Sinne des § 252 Abs. 1 Z 1 und Abs. 2 anfällt, sofern dieses Kind aus der geschiedenen Ehe stammt oder von den Ehegatten gemeinsam an Kindes Statt angenommen worden ist und das Kind in allen diesen Fällen im Zeitpunkt des Todes des in Betracht kommenden Elternteiles ständig in Hausgemeinschaft (§ 252 Abs. 1 letzter Satz) mit dem anderen Elternteil lebt. Das Erfordernis der ständigen Hausgemeinschaft entfällt bei nachgeborenen Kindern.
 
 ## § 217
 <!-- {"label":"§ 217","id":"NOR12093713","since":"1956-01-01"} -->
@@ -1066,6 +1480,42 @@ gewährt werden.
 **Gemeinsame Bestimmungen.**
 **Aufgaben**
 § 221. Die Pensionsversicherung trifft Vorsorge für die Versicherungsfälle des Alters, der geminderten Arbeitsfähigkeit (Invalidität, Berufsunfähigkeit, Dienstunfähigkeit) und des Todes sowie für die Rehabilitation und für Maßnahmen der Gesundheitsvorsorge.
+
+## § 222
+<!-- {"label":"§ 222","id":"NOR12093719","since":"1993-07-01","amended_by":"BGBl. Nr. 335/1993"} -->
+
+**Leistungen der Pensionsversicherung.**
+§ 222. (1) In der Pensionsversicherung der Arbeiter und in der Pensionsversicherung der Angestellten sind zu gewähren:
+- 1. aus den Versicherungsfällen des Alters
+  - a) die Altersrente (§§ 253, 270),
+  - b) die vorzeitige Altersrente bei Arbeitslosigkeit (§§ 253a, 270),
+  - c) die vorzeitige Altersrente bei langer Versicherungsdauer (§§ 253b, 270),
+  - d) die Gleitpension (§§ 253c, 270),
+  - e) die vorzeitige Alterspension wegen geminderter Arbeitsfähigkeit (§§ 253d, 270);
+- 2. aus den Versicherungsfällen der geminderten Arbeitsfähigkeit
+  - a) bei Invalidität die Invaliditätsrente aus der Pensionsversicherung der Arbeiter (§ 254),
+  - b) bei Berufsunfähigkeit die Berufsunfähigkeitsrente aus der Pensionsversicherung der Angestellten (§ 271);
+- 3. aus dem Versicherungsfall des Todes
+  - a) die Hinterbliebenenrenten (§§ 257, 270),
+  - b) die Abfindung (§§ 269, 270).
+(Anm.: Z 4 aufgehoben durch BGBl. Nr. 17/1969)
+(2) In der knappschaftlichen Pensionsversicherung sind zu gewähren:
+- 1. aus den Versicherungsfällen des Alters
+  - a) der Knappschaftssold (§ 275),
+  - b) die Knappschaftsaltersrente (§ 276),
+  - c) die vorzeitige Knappschaftsaltersrente bei Arbeitslosigkeit (§ 276a),
+  - d) die vorzeitige Knappschaftsaltersrente bei langer Versicherungsdauer (§ 276b),
+  - e) die Knappschaftsgleitpension (§ 276c),
+  - f) die vorzeitige Knappschaftsalterspension wegen geminderter Arbeitsfähigkeit (§ 276d).
+- 2. aus den Versicherungsfällen der geminderten Arbeitsfähigkeit
+  - a) bei Dienstunfähigkeit die Knappschaftsrente (§ 277),
+  - b) bei Invalidität die Knappschaftsvollrente (§ 279);
+- 3. aus dem Versicherungsfall des Todes
+  - a) die Hinterbliebenenrenten (§ 282),
+  - b) die Abfindung (§ 291);
+(Anm.: Z 4 aufgehoben durch BGBl. Nr. 17/1969)
+- 5. aus einem der Versicherungsfälle nach Z. 1 bis 3 auch das Bergmannstreuegeld (§ 281).
+(3) Die Pensionsversicherungsträger treffen überdies Maßnahmen der Rehabilitation (§ 301); sie können Maßnahmen der Gesundheitsvorsorge treffen. Nach Maßgabe des § 73 haben sie Beiträge zur Krankenversicherung der Pensionisten zu entrichten bzw. den Aufwand für diese Krankenversicherung zu tragen.
 
 ## § 224
 <!-- {"label":"§ 224","id":"NOR12093721","since":"1956-01-01"} -->
@@ -1113,19 +1563,56 @@ an Ersatzzeit als erworben. Ein Rest von weniger als 12 Kalendermonaten der Aus�
 (2) Sind unter den im Abs. 1 genannten Versicherungszeiten, auf Grund deren § 229 Abs. 3, 4 oder 5 anzuwenden ist, auch Versicherungszeiten, die nicht in einem Ruhe(Versorgungs)genuß auf Grund eines öffentlich-rechtlichen oder diesem gleichgestellten Dienstverhältnisses (Anlage 11) zu berücksichtigen sind oder berücksichtigt wurden, so vermindert sich die sich nach § 229 Abs. 3 ergebende Versicherungszeit um acht bzw. sieben bzw. sechs Zwölftel der im Ruhe(Versorgungs)genuß für den Zeitraum bis zum 31. Dezember 1938 zu berücksichtigenden oder berücksichtigten Zeiten.
 (3) Abs. 1 gilt nicht bei Anwendung der §§ 308 und 529.
 
-## § 238a
-<!-- {"label":"§ 238a","id":"NOR12093740","since":"1990-07-01"} -->
+## § 232
+<!-- {"label":"§ 232","id":"NOR12093732","since":"1993-07-01","amended_by":"BGBl. Nr. 335/1993"} -->
 
-§ 238a. (1) Für männliche Versicherte, die nach Vollendung des 50. Lebensjahres, und für weibliche Versicherte, die nach Vollendung des 45. Lebensjahres aus einem Dienstverhältnis ausscheiden und ein anderes Dienstverhältnis erstmalig mit einer geringeren Entlohnung aufnehmen (Abs. 3), tritt, wenn es für sie günstiger ist, die nach Abs. 4 ermittelte Bemessungsgrundlage an die Stelle der Bemessungsgrundlage nach § 238.
-(2) Abs. 1 gilt entsprechend, wenn nach dem Ausscheiden aus einem Dienstverhältnis eine selbständige Erwerbstätigkeit, die die Pflichtversicherung nach diesem Bundesgesetz begründet bzw., wenn für den Versicherten die Leistungen aus der Pensionsversicherung nach diesem Bundesgesetz gemäß § 251a in Betracht kommen und nach dem Ausscheiden aus einem Dienstverhältnis eine selbständige Erwerbstätigkeit, die die Pflichtversicherung nach dem Gewerblichen Sozialversicherungsgesetz bzw. nach dem Bauern-Sozialversicherungsgesetz begründet, mit geringeren Einkünften aufgenommen worden ist, sofern diese selbständige Erwerbstätigkeit nicht schon während des Bestandes des Dienstverhältnisses ausgeübt worden ist.
-(3) Die Aufnahme eines Dienstverhältnisses mit geringerer Entlohnung bzw. die Aufnahme einer selbständigen Erwerbstätigkeit mit geringeren Einkünften ist dann anzunehmen, wenn die durchschnittlichen monatlichen Beitragsgrundlagen von Beitragsmonaten der Pflichtversicherung des Jahres, das auf das Jahr der Aufnahme des neuen Dienstverhältnisses bzw. der selbständigen Erwerbstätigkeit folgt, kleiner sind als die durchschnittlichen monatlichen Beitragsgrundlagen von Beitragsmonaten der Pflichtversicherung des Jahres, das vor dem Jahr des Ausscheidens aus dem Dienstverhältnis liegt. Die Bestimmungen der §§ 242 Abs. 4 und 5 und 244a dieses Bundesgesetzes, 127 Abs. 4 des Gewerblichen Sozialversicherungsgesetzes und 118 Abs. 5 des Bauern-Sozialversicherungsgesetzes sind entsprechend anzuwenden.
-(4) Die Bemessungsgrundlage ist unter entsprechender Anwendung des § 238 mit der Maßgabe zu ermitteln, daß als Bemessungszeitpunkt der 1. Jänner des Jahres herangezogen wird, in dem der Versicherte aus dem Dienstverhältnis im Sinne des Abs. 1 ausgeschieden ist.
+**Versicherungsmonate, Arten.**
+§ 232. (1) Der einzelne Versicherungsmonat gemäß § 231 Z 1 gilt als Beitragsmonat der Pflichtversicherung, als Beitragsmonat der freiwilligen Versicherung oder als Ersatzmonat, je nachdem Beitragszeiten der Pflichtversicherung, Beitragszeiten der freiwilligen Versicherung oder Ersatzzeiten in dem betreffenden Monat das zeitliche Übergewicht haben. Hat keine der in dem Versicherungsmonat liegenden Arten von Versicherungszeiten das zeitliche Übergewicht, so bestimmt sich die Art des Versicherungsmonates nach der im § 231 Z 1 drittletzter und vorletzter Satz angegebenen Reihenfolge. Ein Versicherungsmonat gemäß § 231 Z 2 gilt als Ersatzmonat.
+(2) Abs. 1 erster Satz ist entsprechend bei der Feststellung anzuwenden, welchem Zweige der Pensionsversicherung ein Versicherungsmonat zugehört. Haben die Versicherungszeiten keines beteiligten Zweiges der Pensionsversicherung das zeitliche Übergewicht, so bestimmt sich die Zugehörigkeit des Versicherungsmonates zu einem Zweige der Pensionsversicherung nach folgender Reihenfolge: knappschaftliche Pensionsversicherung, Pensionsversicherung der Angestellten, Pensionsversicherung der Arbeiter.
+(3) Abs. 1 erster Satz ist auch entsprechend anzuwenden, wenn festzustellen ist, bei welchem der mehreren Träger der Pensionsversicherung der Arbeiter ein Versicherungsmonat erworben ist. Hiebei gelten als erworben
+- a) Beitragszeiten vor dem 1. Jänner 1948 bei dem Träger der Pensionsversicherung der Arbeiter, der für die damals ausgeübte Beschäftigung nach den Vorschriften dieses Bundesgesetzes zuständig gewesen wäre,
+- b) Ersatzzeiten nach § 229 Abs. 1 Z. 1 bei dem Träger der Pensionsversicherung, der für die während der Ersatzzeit ausgeübte Beschäftigung nach den Vorschriften dieses Bundesgesetzes zuständig gewesen wäre,
+- c) Ersatzzeiten nach § 228 Abs. 1 Z. 1 bei dem Träger der Pensionsversicherung der Arbeiter, bei dem die letzte vorangegangene beziehungsweise die erste nachfolgende Versicherungszeit erworben worden ist,
+- d) Ersatzzeiten nach § 228 Abs. 1 Z. 3 bei dem Träger der Pensionsversicherung der Arbeiter, bei dem die erste nachfolgende Beitragszeit erworben worden ist oder als erworben gilt.
+Haben die bei keinem der beteiligten Träger der Pensionsversicherung der Arbeiter erworbenen Versicherungszeiten das zeitliche Übergewicht, so ist der Monat in folgender Reihenfolge zuzuweisen: Pensionsversicherungsanstalt der Arbeiter, Versicherungsanstalt der österreichischen Eisenbahnen.
 
-## § 241a
-<!-- {"label":"§ 241a","id":"NOR12093744","since":"1991-04-01"} -->
+## § 235
+<!-- {"label":"§ 235","id":"NOR12093736","since":"1993-07-01","amended_by":"BGBl. Nr. 335/1993"} -->
 
-**Bemessungsgrundlage für die erhöhte Alterspension (Knappschaftsalterspension)**
-§ 241a. Hat der Versicherte einen Anspruch auf die erhöhte Alterspension gemäß § 261b oder auf die erhöhte Knappschaftsalterspension gemäß § 284b erworben, so gebühren, wenn es für ihn günstiger ist, die auf die Zeit bis zum Beginn des Pensionsaufschubes entfallenden Steigerungsbeträge und der Leistungszuschlag von der Bemessungsgrundlage, die sich bei Beginn des Pensionsaufschubes nach den am Stichtag der erhöhten Alterspension (Knappschaftsalterspension) in Geltung gestandenen Rechtsvorschriften ergeben hätte.
+**Wartezeit als allgemeine Voraussetzung der Leistungsansprüche**
+§ 235. (1) Der Anspruch auf jede der im § 222 Abs. 1 und 2 angeführten Leistungen mit Ausnahme der Abfindung nach § 269 Abs. 1 Z 1 ist – abgesehen von den in den Abschnitten II bis IV festgesetzten besonderen Voraussetzungen – an die allgemeine Voraussetzung geknüpft, daß die Wartezeit durch Versicherungsmonate im Sinne des Abs. 2 erfüllt ist (§ 236).
+(2) Für die Wartezeit sind die Versicherungsmonate aller Zweige der Pensionsversicherung, ausgenommen Zeiten einer Selbstversicherung nach § 16a, soweit sie zwölf Versicherungsmonate überschreiten, bei der Knappschaftspension und dem Knappschaftssold jedoch nur die Versicherungsmonate der knappschaftlichen Pensionsversicherung zu berücksichtigen.
+(3) Die Wartezeit entfällt für eine Leistung aus dem Versicherungsfall der geminderten Arbeitsfähigkeit oder aus dem Versicherungsfall des Todes, wenn
+- a) der Versicherungsfall die Folge eines Arbeitsunfalles (§§ 175 und 176) oder einer Berufskrankheit (§ 177) ist, der (die) bei einem in der Pensionsversicherung nach diesem oder einem anderen Bundesgesetz Pflichtversicherten oder bei einem nach § 19a Selbstversicherten eingetreten ist, oder
+- b) der Stichtag (§ 223 Abs. 2) vor dem vollendeten 27. Lebensjahr des (der) Versicherten liegt und der (die) Versicherte mindestens sechs Versicherungsmonate, die nicht auf einer Selbstversicherung gemäß § 16a beruhen, erworben hat;
+- c) der Versicherungsfall die Folge einer anerkannten Dienstbeschädigung im Sinne der für Wehrpflichtige geltenden versorgungsrechtlichen Vorschriften ist.
+
+## § 243
+<!-- {"label":"§ 243","id":"NOR12093746","since":"1993-07-01","amended_by":"BGBl. Nr. 335/1993"} -->
+
+**Beitragsgrundlage in normalen Fällen**
+§ 243. (1) Beitragsgrundlage ist
+- 1. für Beitragszeiten nach § 225 Abs. 1 Z. 1 und 2 die allgemeine Beitragsgrundlage nach den §§ 44 bis 47, für Beitragszeiten nach § 225 Abs. 1 Z 3 die Beitragsgrundlage nach § 76a oder § 76b, für die Beitragszeiten nach § 225 Abs. 1 Z. 4 das Entgelt, auf das der Dienstnehmer im pensionsversicherungsfreien Dienstverhältnis jeweils Anspruch hatte, für die Beitragszeiten nach § 225 Abs. 1 Z 6 in den Fällen des § 314 Abs. 4 ein Betrag in der Höhe des in der betreffenden Zeit üblichen Arbeitsverdienstes eines körperlich und geistig gesunden Versicherten von ähnlicher Ausbildung und gleichwertigen Kenntnissen und Fähigkeiten, in den Fällen des § 314a Abs. 5 der danach als Entgelt geltende Betrag, für Beitragszeiten in der Versicherung der unständig beschäftigten Arbeiter in der Land- und Forstwirtschaft die Beitragsgrundlage nach § 470 Abs. 3, für gemäß § 96 des Notarversicherungsgesetzes 1972 als Beitragszeiten nach § 225 geltende Zeiten die für die Ermittlung des Überweisungsbetrages nach dem Notarversicherungsgesetz 1972 maßgebende Beitragsgrundlage;
+- 2. für vor dem 1. Jänner 1956 gelegene Beitragszeiten
+  - a) wenn in den Unterlagen für die Bemessung der Steigerungsbeträge nach den vor dem 1. Jänner 1956 in Geltung gestandenen Rechtsvorschriften ein Arbeitsverdienst vorgemerkt ist, dieser Arbeitsverdienst;
+  - b) wenn in den Unterlagen für die Bemessung der Steigerungsbeträge nach den vor dem 1. Jänner 1956 in Geltung gestandenen Rechtsvorschriften eine Beitrags(Gehalts)klasse vorgemerkt ist, der in der Anlage 2 angegebene Betrag;
+  - c) abweichend von lit. a in der Pensionsversicherung der Angestellten für Beitragszeiten vor dem 1. Juli 1927 allgemein bei männlichen Versicherten 8,33 S, bei weiblichen Versicherten 6,66 S für den Kalendertag (250 S bzw. 200 S für den Kalendermonat);
+  - d) ebenfalls abweichend von lit. a in der knappschaftlichen Pensionsversicherung für Beitragszeiten der Arbeiter vor dem 1. April 1939 der in Anlage 2 angegebene Betrag, und zwar für Vollhauer der Beitragsklasse IX, sonstige Arbeiter unter Tag der Beitragsklasse VII, Arbeiter ober Tag der Beitragsklasse VI, weibliche Versicherte der Beitragsklasse IV;
+  - e) gleichfalls abweichend von lit. a in der Pensionsversicherung der Arbeiter für Beitragszeiten, für die nach den Bestimmungen des § 80a SV-ÜG. 1953, BGBl. Nr. 99, ein Mindestbeitrag zu leisten war, das Zehnfache des Mindestbeitrages;
+  - f) nach § 226 Abs. 2 lit. a und e das Entgelt, auf das der Dienstnehmer im pensionsversicherungsfreien Dienstverhältnis jeweils Anspruch hatte;
+  - g) nach § 226 Abs. 2 lit. d der nach § 314 Abs. 4 bzw. nach § 314a Abs. 5 als Entgelt geltende Betrag;
+  - h) für gemäß § 96 des Notarversicherungsgesetzes 1972 als Beitragszeiten nach § 226 geltende Zeiten die für die Ermittlung des Überweisungsbetrages nach dem Notarversicherungsgesetz 1972 maßgebende Beitragsgrundlage;
+(Anm.: Z 3 aufgehoben durch BGBl. Nr. 335/1993)
+(2) Für Beitragszeiten nach den §§ 225 Abs. 1 Z 5 zweiter Halbsatz und 226 Abs. 2 lit. c zweiter Halbsatz ist eine Beitragsgrundlage nicht festzustellen.
+
+## § 244
+<!-- {"label":"§ 244","id":"NOR12093747","since":"1993-07-01","amended_by":"BGBl. Nr. 335/1993"} -->
+
+**Beitragsgrundlage in besonderen Fällen.**
+§ 244. (1) Falls für eine vor dem 1. Jänner 1956 gelegene Versicherungszeit die Unterlagen für die Bemessung der Steigerungsbeträge nach bisherigem Recht nicht vorhanden sind, hat der Versicherungsträger die Beitragsgrundlagen für Zeiten der Pflichtversicherung nach § 243 Abs. 1 Z 2 lit. a unter Bedachtnahme auf die damals übliche Höhe der Arbeitsverdienste gleichartig Beschäftigter festzusetzen. Für Zeiten freiwilliger Versicherung gilt in solchen Fällen als Beitragsgrundlage für den Kalendertag 7 S.
+(2) Wurde für vor dem 1. Jänner 1956 gelegene Beitragszeiten der Beitrag zur Höherversicherung gemeinsam mit dem Beitrag für die Pflichtversicherung oder für die freiwillige Versicherung in einer Beitrags(Gehalts)klasse entrichtet, so gilt als Beitragsgrundlage der in der Anlage 2 angegebene Betrag, wenn jedoch eine höhere Beitragsklasse vorgemerkt ist, der in dieser Anlage für die höchste Beitrags(Gehalts)klasse angegebene Betrag.
+(3) Alle in ein Kalenderjahr fallenden Sonderzahlungen, von denen nach § 54 dieses Bundesgesetzes oder nach § 12 Abs. 1 des Rentenbemessungsgesetzes, BGBl. Nr. 151/1954, Beiträge zu entrichten waren, werden zusammengerechnet und bis zu dem im § 242 Abs. 3 bezeichneten Höchstausmaß berücksichtigt.
+(Anm.: Abs. 4 und 5 aufgehoben durch BGBl. Nr. 162/1972)
 
 ## § 244a
 <!-- {"label":"§ 244a","id":"NOR12093748","since":"1993-01-01"} -->
@@ -1157,6 +1644,49 @@ an Ersatzzeit als erworben. Ein Rest von weniger als 12 Kalendermonaten der Aus�
 **Rückwirkende Herstellung des gesetzlichen Zustandes bei der Feststellung von Versicherungszeiten der Pensionsversicherung**
 § 247a. Ergibt sich nachträglich, daß die Feststellung von Versicherungszeiten gemäß § 247 bescheidmäßig infolge eines wesentlichen Irrtums über den Sachverhalt oder eines offenkundigen Versehens zum Nachteil des Versicherten unrichtig war, so ist mit Wirkung vom Tage der Auswirkung des Irrtums oder Versehens der gesetzliche Zustand herzustellen.
 
+## § 248
+<!-- {"label":"§ 248","id":"NOR12093753","since":"1993-07-01","amended_by":"BGBl. Nr. 335/1993"} -->
+
+**Höherversicherung, Berücksichtigung in der Leistung**
+§ 248. (1) Für Beiträge zur Höherversicherung, die für Versicherungszeiten geleistet wurden oder nach den §§ 70, 248a, 248b, 249 und 250 als geleistet gelten, ist ein besonderer Steigerungsbetrag zu gewähren. Die Höhe des besonderen Steigerungsbetrages errechnet sich bei der Pension aus eigener Pensionsversicherung mit Ausnahme der Knappschaftspension nach Maßgabe der Abs. 2 bis 5. Bei der Knappschaftspension gebührt der besondere Steigerungsbetrag in halber Höhe.
+(2) Für die Bemessung des besonderen Steigerungsbetrages sind Beiträge zur Höherversicherung, die für vor dem 1. Jänner 1956 gelegene Versicherungszeiten geleistet wurden oder als geleistet gelten, mit folgenden Beträgen anzusetzen:
+- a) bei gesonderter Beitragsleistung zur Höherversicherung mit dem in der Anlage 3 angegebenen Betrag;
+- b) bei Beitragsleistung zur Höherversicherung gemeinsam mit dem Beitrag für die Pflicht- oder freiwillige Versicherung in einer der in Anlage 4 angeführten Beitragsklassen mit dem in dieser Anlage angegebenen Betrag.
+Die Beträge der Anlagen 3 und 4 sind, soweit sie die Zeiten vor dem 1. Jänner 1951 betreffen, mit dem für das Jahr 1951 geltenden Aufwertungsfaktor (§ 108c), soweit sie die Zeit ab 1. Jänner 1951 betreffen, mit dem für das Jahr 1954 geltenden Aufwertungsfaktor (§ 108c) aufzuwerten. Der besondere Steigerungsbetrag beträgt für Beiträge zur Höherversicherung für Versicherungszeiten aus der Zeit vor dem 1. Jänner 1956 monatlich 1 vH der Beiträge zur Höherversicherung.
+(3) Für die Bemessung des besonderen Steigerungsbetrages sind Beiträge zur Höherversicherung, die für nach dem 31. Dezember 1955, aber vor dem 1. Jänner 1986 gelegene Versicherungszeiten geleistet wurden oder als geleistet gelten, mit den ihrer zeitlichen Lagerung entsprechenden Aufwertungsfaktoren (§ 108c) aufzuwerten. Der besondere Steigerungsbetrag beträgt für Beiträge zur Höherversicherung für Versicherungszeiten aus der Zeit nach dem 31. Dezember 1955 aber vor dem 1. Jänner 1986 monatlich 1 vH der Beiträge zur Höherversicherung.
+(4) Für die Bemessung des besonderen Steigerungsbetrages sind Beiträge zur Höherversicherung, die für nach dem 31. Dezember 1985 gelegene Versicherungszeiten geleistet wurden oder als geleistet gelten, mit dem ihrer zeitlichen Lagerung entsprechenden Aufwertungsfaktor (§ 108c) aufzuwerten und mit einem Faktor zu vervielfachen. Dieser Faktor ist durch Verordnung des Bundesministers für soziale Verwaltung nach versicherungsmathematischen Grundsätzen festzusetzen. Die Verordnung bedarf der Zustimmung des Hauptausschusses des Nationalrates.
+(5) Der monatlich gebührende besondere Steigerungsbetrag für nach dem 31. Dezember 1985 gelegene Versicherungszeiten ist die Summe der nach Maßgabe des Abs. 4 berechneten Beträge für die jeweiligen Kalenderjahre, in denen Beiträge zur Höherversicherung geleistet wurden oder als geleistet gelten.
+
+## § 248b
+<!-- {"label":"§ 248b","id":"NOR12093755","since":"1993-07-01","amended_by":"BGBl. Nr. 335/1993"} -->
+
+**Anrechnung von Beiträgen zur knappschaftlichen Pensionsversicherung für die Höherversicherung**
+§ 248b. Für Versicherte, die am Stichtag (§ 223 Abs. 2) auch unter Bedachtnahme auf § 245 Abs. 7 nicht der knappschaftlichen Pensionsversicherung leistungszugehörig sind und die Beiträge auf Grund von wesentlich bergmännischen oder ihnen gleichgestellten Arbeiten (§ 236 Abs. 6) entrichtet haben, gelten diese Beiträge im Ausmaß von 5,5 vH der allgemeinen Beitragsgrundlage auf Antrag als zur Höherversicherung entrichtet.
+
+## § 249
+<!-- {"label":"§ 249","id":"NOR12093756","since":"1993-07-01","amended_by":"BGBl. Nr. 335/1993"} -->
+
+**Annahme der Höherversicherung bei Versicherungszeiten vor dem 1. Jänner 1956.**
+§ 249. (1) Eine Höherversicherung ist anzunehmen, wenn Versicherungszeiten aus den Jahren 1939 bis 1946 oder aus der Zeit ab dem 1. Jänner 1951 bis zum 31. Dezember 1955 oder wenn Versicherungszeiten der Pensionsversicherung der Angestellten und der knappschaftlichen Pensionsversicherung aus der Zeit vom 1. Juli 1927 bis 31. Dezember 1938 sich zeitlich decken und die Tagesbeitragsgrundlage (§ 242 Abs. 1 Z 1) die jeweils geltende Höchstbeitragsgrundlage in der Pensionsversicherung übersteigt. Hiebei gilt für jeden Beitragstag folgender Hundertsatz des Überschreitungsbetrages als zur Höherversicherung geleisteter Beitrag:
+- a) 10 v. H., wenn sich Versicherungszeiten der Pensionsversicherung der Arbeiter oder der Pensionsversicherung der Angestellten decken,
+- b) 18,5 v. H., bei Angestellten 21,5 v. H., wenn sich Versicherungszeiten der knappschaftlichen Pensionsversicherung decken.
+Wenn sich Versicherungszeiten der knappschaftlichen Pensionsversicherung mit Versicherungszeiten einer anderen Pensionsversicherung decken, ist der Hundertsatz nach lit. a oder nach lit. b anzuwenden, je nachdem, welche Versicherungszeit bei entsprechender Anwendung des § 232 vorangeht.
+(2) Abs. 1 ist auf sich deckende Beitragszeiten der Pensionsversicherung der Arbeiter und der knappschaftlichen Pensionsversicherung aus den Jahren 1939 bis 1942, die auf derselben Beschäftigung (Dienstverpflichtung) beruhen, nicht anzuwenden.
+(3) Soweit in einem Kalenderjahr Beiträge von Sonderzahlungen entrichtet wurden, die 2400 S oder zwei Montasbezüge (acht Wochenbezüge) überschreiten, ist Abs. 1 entsprechend anzuwenden.
+
+## § 250
+<!-- {"label":"§ 250","id":"NOR12093757","since":"1993-07-01","amended_by":"BGBl. Nr. 335/1993"} -->
+
+**Sonderbestimmungen für ehemalige Versicherte der Sonderversicherungsanstalten und der Pensionsinstitute für Verkehr und öffentliche Einrichtungen**
+§ 250. (1) Für Versicherte, die am 31. Dezember 1938 mindestens 60 Beitragsmonate bei ehemaligen Sonderversicherungsanstalten (§ 264 Abs. 1 Z. 1 und 2 GSVG. 1938 und § 54 AngVG. 1928) erworben hatten, sowie für Versicherte, die am 31. Dezember 1939 mindestens 60 Monate an Mitgliedszeiten bei dem Pensionsinstitut für Verkehr und öffentliche Einrichtungen, dem Pensionsinstitut der Linzer Elektrizitäts- und Straßenbahn-Aktiengesellschaft oder dem Pensionsinstitut der Grazer Tramwaygesellschaft in Graz zurückgelegt hatten, gelten die sich aus den Abs. 2 bis 4 ergebenden Besonderheiten.
+(2) Wenn es für den Leistungswerber günstiger ist, tritt an Stelle der Bemessungsgrundlage nach § 238 die im Bescheid zur Feststellung der Anwartschaft zum 31. Dezember 1938 beziehungsweise zum 31. Dezember 1939 festgestellte Bemessungsgrundlage; sie ist mit dem ihrer zeitlichen Lagerung entsprechenden, am Stichtag in Geltung stehenden Aufwertungsfaktor (§ 108c) aufzuwerten. Die so ermittelte Bemessungsgrundlage ist nur auf den auf die Zeit bis zum 31. Dezember 1938 beziehungsweise 31. Dezember 1939 entfallenden Steigerungsbetrag anzuwenden.
+(3) Für Beitragsmonate der Pflichtversicherung in der Beitragsklasse J gilt als Beitragsgrundlage nach § 243 Abs. 1 Z 2 lit. b der Betrag von 1800 S.
+(4) Für Beitragsmonate der Pflichtversicherung, für die der Beitrag in der Beitragsklasse J oder ein Zusatzbeitrag neben dem Beitrag zur Pflichtversicherung entrichtet wurde, wird eine Höherversicherung angenommen; hiebei gilt als zur Höherversicherung geleisteter Beitrag:
+- a) 60 S für jeden Beitrag in der Beitragsklasse J,
+- b) 120 S für jeden Zusatzbeitrag vor dem 1. Jänner 1947,
+- c) 80 S für jeden Zusatzbeitrag nach dem 31. Dezember 1946.
+Für die Aufwertung dieser Beiträge ist § 248 Abs. 2 vorletzter Satz entsprechend anzuwenden.
+
 ## § 251
 <!-- {"label":"§ 251","id":"NOR12093758","since":"1990-01-01","amended_by":"BGBl. Nr. 642/1989"} -->
 
@@ -1164,12 +1694,6 @@ an Ersatzzeit als erworben. Ein Rest von weniger als 12 Kalendermonaten der Aus�
 § 251. (Anm.: Abs. 1 bis 3 aufgehoben durch BGBl. Nr. 775/1974)
 (4) Zeiten, für die nach § 114 Abs. 4 des Sozialversicherungs-Überleitungsgesetzes 1953 in der Fassung der 3. Novelle, BGBl. Nr. 165/1954, oder nach § 502 Abs. 4 oder 5 Beiträge entrichtet oder die auf Grund dieser Bestimmungen beitragsfrei berücksichtigt wurden, gelten als Beitragszeiten der Pflichtversicherung in dem Zweig der Pensionsversicherung, in dem der Versicherte vor der Auswanderung zuletzt Beitrags- oder Ersatzzeiten nachweist; lassen sich auf Grund dieser Bestimmung die Beitragszeiten keinem Zweig der Pensionsversicherung zuordnen, gelten sie als Beitragszeiten der Pensionsversicherung der Angestellten. Als Beitragsgrundlage gilt in jedem Fall 7 S für den Kalendertag (210 S für den Kalendermonat).
 (5) Die Vorschriften des Abs. 4 gelten auch, wenn der Versicherungsfall schon vor dem 1. Jänner 1956 eingetreten ist.
-
-## § 255a
-<!-- {"label":"§ 255a","id":"NOR40167630","since":"2014-01-01","amended_by":"BGBl. I Nr. 2/2015"} -->
-
-**Feststellung der Invalidität**
-§ 255a. Insoweit in einem Verfahren auf Zuerkennung einer Invaliditätspension nicht entschieden worden ist, weil der (die) Versicherte am Stichtag (§ 223 Abs. 2) entweder in der Pensionsversicherung nach diesem Bundesgesetz oder in der Pensionsversicherung nach dem Gewerblichen Sozialversicherungsgesetz oder in der Pensionsversicherung nach dem Bauern-Sozialversicherungsgesetz pflichtversichert ist oder Anspruch auf einen der im § 23 Abs. 2 des Bezügegesetzes bezeichneten Bezüge hat, ist er (sie) berechtigt, einen Antrag auf Feststellung der Invalidität zu stellen, über den der Versicherungsträger in einem gesonderten Verfahren (§ 354 Z 4) zu entscheiden hat.
 
 ## § 257
 <!-- {"label":"§ 257","id":"NOR12093770","since":"1985-01-01","amended_by":"BGBl. Nr. 484/1984"} -->
@@ -1183,11 +1707,53 @@ an Ersatzzeit als erworben. Ein Rest von weniger als 12 Kalendermonaten der Aus�
 **Waisenrente.**
 § 260. Anspruch auf Waisenrente haben nach dem Tode des (der) Versicherten die Kinder im Sinne des § 252 Abs. 1 Z. 1 bis 4 und Abs. 2. Über das vollendete 18. Lebensjahr hinaus wird Waisenrente nur auf besonderen Antrag gewährt.
 
-## § 273a
-<!-- {"label":"§ 273a","id":"NOR40167632","since":"2014-01-01","amended_by":"BGBl. I Nr. 2/2015"} -->
+## § 261c
+<!-- {"label":"§ 261c","id":"NOR12093777","since":"1993-07-01","amended_by":"BGBl. Nr. 335/1993"} -->
 
-**Feststellung der Berufsunfähigkeit**
-§ 273a. Insoweit in einem Verfahren auf Zuerkennung einer Berufsunfähigkeitspension nicht entschieden worden ist, weil der (die) Versicherte am Stichtag (§ 223 Abs. 2) entweder in der Pensionsversicherung nach diesem Bundesgesetz oder in der Pensionsversicherung nach dem Gewerblichen Sozialversicherungsgesetz oder in der Pensionsversicherung nach dem Bauern-Sozialversicherungsgesetz pflichtversichert ist oder Anspruch auf einen der im § 23 Abs. 2 des Bezügegesetzes bezeichneten Bezüge hat, ist er (sie) berechtigt, einen Antrag auf Feststellung der Berufsunfähigkeit zu stellen, über den der Versicherungsträger in einem gesonderten Verfahren (§ 354 Z 4) zu entscheiden hat.
+Erhöhung der Alterspension bei Aufschub der Geltendmachung des Anspruches
+§ 261c. (1) Anspruch auf die erhöhte Alterspension hat der (die) Versicherte, der (die) die Alterspension gemäß § 253 Abs. 1 erst nach Erreichung des Anfallsalters in Anspruch nimmt, wenn er (sie) die Wartezeit (§ 236) nach den am Stichtag der erhöhten Alterspension in Geltung gestandenen Rechtsvorschriften erfüllt hat und vor diesem Zeitpunkt nicht bereits ein bescheidmäßig zuerkannter Anspruch auf Pension aus einer gesetzlichen Pensionsversicherung mit Ausnahme von Pensionen des Versicherungsfalles des Todes besteht bzw. bestanden hat. Die Erhöhung beträgt für je weitere zwölf Versicherungsmonate des Pensionsaufschubes
+vom 61. bis zum 65. Lebensjahr 2 vH,
+vom 66. bis zum 70. Lebensjahr 3 vH,
+vom 71. Lebensjahr an 5 vH
+der Alterspension gemäß § 253, die nach den am Stichtag der erhöhten Alterspension in Geltung gestandenen Rechtsvorschriften mit Beginn des Pensionsaufschubes gebührt hätte.
+(2) Für die Berechnung der Alterspension gemäß § 261 sind auch die nach der Erreichung des Anfallsalters erworbenen Versicherungszeiten heranzuziehen.
+
+## § 262
+<!-- {"label":"§ 262","id":"NOR12093778","since":"1993-07-01","amended_by":"BGBl. Nr. 335/1993"} -->
+
+**Kinderzuschüsse**
+§ 262. (1) Zu den Leistungen aus den Versicherungsfällen des Alters und zur Invaliditätspension gebührt für jedes Kind (§ 252) ein Kinderzuschuß. Für die Dauer des Anspruches auf Kinderzuschuß gebührt für ein und dasselbe Kind kein weiterer Kinderzuschuß. Über das vollendete 18. Lebensjahr wird der Kinderzuschuß nur auf besonderen Antrag gewährt.
+(2) Der Kinderzuschuß beträgt 300 S monatlich.
+
+## § 266
+<!-- {"label":"§ 266","id":"NOR12093783","since":"1993-07-01","amended_by":"BGBl. Nr. 335/1993"} -->
+
+**Waisenpension, Ausmaß**
+§ 266. Die Waisenpension beträgt für jedes einfach verwaiste Kind 40 vH, für jedes doppelt verwaiste Kind 60 vH einer nach dem verstorbenen Elternteil mit dem Hundertsatz 60 ermittelten Witwen(Witwer)pension nach § 264 Abs. 1.
+
+## § 269
+<!-- {"label":"§ 269","id":"NOR12093786","since":"1993-07-01","amended_by":"BGBl. Nr. 335/1993"} -->
+
+**Abfindung.**
+§ 269. (1) Anspruch auf Abfindung haben im Falle des Todes des (der) Versicherten
+- 1. sofern Hinterbliebenenpensionen nur mangels Erfüllung der Wartezeit (§ 236) nicht gebühren, jedoch mindestens ein Beitragsmonat vorliegt, die Witwe (der Witwer) und zu gleichen Teilen die Kinder (§ 252);
+- 2. wenn die Wartezeit für den Anspruch auf Hinterbliebenenpensionen erfüllt ist, aber anspruchsberechtigte Hinterbliebene nicht vorhanden sind, der Reihe nach die Kinder, die Mutter, der Vater, die Geschwister des oder der Versicherten, wenn sie mit dem (der) Versicherten zur Zeit seines (ihres) Todes ständig in Hausgemeinschaft gelebt haben, unversorgt sind und überwiegend von ihm (ihr) erhalten worden sind. Eine vorübergehende Unterbrechung der Hausgemeinschaft oder deren Unterbrechung wegen schulmäßiger (beruflicher) Ausbildung oder wegen Heilbehandlung bleibt außer Betracht. Kindern und Geschwistern gebührt die Abfindung zu gleichen Teilen.
+(2) Die Abfindung beträgt im Falle des Abs. 1 Z. 1 das Sechsfache der Bemessungsgrundlage (§ 238), wenn aber weniger als sechs Versicherungsmonate vorliegen, die Summe der Monatsbeitragsgrundlagen (§ 242 Abs. 1) in diesen Versicherungsmonaten. Im Falle des Abs. 1 Z. 2 beträgt die Abfindung das Dreifache der Bemessungsgrundlage (§ 238).
+(3) Die Witwe (Der Witwer) hat keinen Anspruch auf Abfindung, wenn für sie (ihn) ein Witwen(Witwer)pensionsanspruch aus früherer Ehe nach § 265 Abs. 2 wieder auflebt.
+
+## § 270
+<!-- {"label":"§ 270","id":"NOR12093787","since":"1993-07-01","amended_by":"BGBl. Nr. 335/1993"} -->
+
+**ABSCHNITT III.**
+**Pensionsversicherung der Angestellten.**
+**Leistungen mit Ausnahme der Berufsunfähigkeitspension**
+§ 270. In der Pensionsversicherung der Angestellten gelten für die Begründung der Ansprüche auf die Alterspension, die erhöhte Alterspension, die vorzeitige Alterspension bei Arbeitslosigkeit, die vorzeitige Alterspension bei langer Versicherungsdauer, die Gleitpension, die vorzeitige Alterspension wegen geminderter Arbeitsfähigkeit, die Hinterbliebenenpensionen und die Abfindung sowie für die Bemessung dieser Leistungen, für die Gewährung von Zuschüssen zu diesen und für die Abfertigung der Witwen(Witwer)pension die in Abschnitt II für die bezüglichen Leistungen aus der Pensionsversicherung der Arbeiter getroffenen Bestimmungen entsprechend.
+
+## § 274
+<!-- {"label":"§ 274","id":"NOR12093792","since":"1993-07-01","amended_by":"BGBl. Nr. 335/1993"} -->
+
+**Berufsunfähigkeitspension, Ausmaß**
+§ 274. Für die Bemessung der Berufsunfähigkeitspension und die Gewährung von Zuschüssen zu dieser gelten die §§ 261, 261a und 262 entsprechend.
 
 ## § 275
 <!-- {"label":"§ 275","id":"NOR12093793","since":"1985-01-01","amended_by":"BGBl. Nr. 484/1984"} -->
@@ -1203,6 +1769,12 @@ an Ersatzzeit als erworben. Ein Rest von weniger als 12 Kalendermonaten der Aus�
 
 **Begriff der Dienstunfähigkeit.**
 § 278. Als dienstunfähig gilt der Versicherte, der infolge seines körperlichen oder geistigen Zustandes weder imstande ist, die von ihm bisher verrichtete Tätigkeit noch andere im wesentlichen gleichartige und nicht erheblich geringer entlohnte Tätigkeiten von Personen mit ähnlicher Ausbildung sowie gleichwertigen Kenntnissen und Fähigkeiten in knappschaftlichen Betrieben auszuüben.
+
+## § 280
+<!-- {"label":"§ 280","id":"NOR12093802","since":"1993-07-01","amended_by":"BGBl. Nr. 335/1993"} -->
+
+**Begriff der Invalidität.**
+§ 280. Als invalid gilt der Versicherte, der die im § 255 angeführten Voraussetzungen erfüllt.
 
 ## § 281
 <!-- {"label":"§ 281","id":"NOR12093803","since":"1962-01-01","amended_by":"BGBl. Nr. 13/1962"} -->
@@ -1220,17 +1792,107 @@ an Ersatzzeit als erworben. Ein Rest von weniger als 12 Kalendermonaten der Aus�
 **Hinterbliebenenrenten.**
 § 282. Anspruch auf Hinterbliebenenrenten besteht nach Maßgabe der entsprechend anzuwendenden §§ 257 bis 260.
 
+## § 283
+<!-- {"label":"§ 283","id":"NOR12093805","since":"1993-07-01","amended_by":"BGBl. Nr. 335/1993"} -->
+
+**Knappschaftssold, Ausmaß**
+§ 283. Der Knappschaftssold beträgt monatlich 460 S (Anm. 1). An die Stelle dieses Betrages tritt ab 1. Jänner eines jeden Jahres der unter Bedachtnahme auf § 108 Abs. 9 mit dem jeweiligen Anpassungsfaktor (§ 108f) vervielfachte Betrag.
+(___________________
+Anm. 1: gemäß BGBl. Nr. 94/1977 für 1977: 492 S
+gemäß BGBl. Nr. 8/1978 für 1978: 526 S
+gemäß BGBl. Nr. 12/1979 für 1979: 560 S
+gemäß BGBl. Nr. 5/1980 für 1980: 591 S
+gemäß BGBl. Nr. 26/1981 für 1981: 621 S
+gemäß BGBl. Nr. 586/1981 für 1982: 653 S
+gemäß BGBl. Nr. 19/1983 für 1983: 689 S
+gemäß BGBl. Nr. 638/1983 für 1984: 717 S
+gemäß BGBl. Nr. 9/1985 für 1985: 741 S
+gemäß BGBl. Nr. 5/1986 für 1986: 767 S
+gemäß BGBl. Nr. 633/1986 für 1987: 796 S
+gemäß BGBl. Nr. 691/1987 für 1988 ab 1. Juli: 814 S
+gemäß BGBl. Nr. 729/1988 für 1989: 831 S
+gemäß BGBl. Nr. 653/1989 für 1990: 856 S
+gemäß BGBl. Nr. 333/1990 für 1990 ab 1. Juli: 865 S
+gemäß BGBl. Nr. 792/1990 für 1991: 908 S
+gemäß BGBl. Nr. 716/1991 für 1992: 944 S
+gemäß BGBl. Nr. 854/1992 für 1993: 982 S
+gemäß BGBl. Nr. 889/1993 für 1994: 1 007 S
+gemäß BGBl. Nr. 1026/1994 für 1995: 1 035 S
+gemäß BGBl. Nr. 808/1995 für 1996: 1 059 S
+gemäß BGBl. Nr. 732/1996 für 1997: 1 059 S
+gemäß BGBl. II Nr. 431/1997 für 1998: 1 073 S
+gemäß BGBl. II Nr. 455/1998 für 1999: 1 089 S
+gemäß BGBl. II Nr. 513/1999 für 2000: 1 096 S
+gemäß BGBl. II Nr. 421/2000 für 2001: 1 105 S)
+
+## § 284c
+<!-- {"label":"§ 284c","id":"NOR12093809","since":"1993-07-01","amended_by":"BGBl. Nr. 335/1993"} -->
+
+**Erhöhung der Knappschaftsalterspension bei Aufschub der Geltendmachung des Anspruches**
+§ 284c. (1) Anspruch auf die erhöhte Knappschaftsalterspension hat der (die) Versicherte, der (die) die Knappschaftsalterspension gemäß § 276 Abs. 1 erst nach Erreichung des Anfallsalters in Anspruch nimmt, wenn er (sie) die Wartezeit (§ 236) nach den am Stichtag der erhöhten Knappschaftsalterspension in Geltung gestandenen Rechtsvorschriften erfüllt hat und vor diesem Zeitpunkt nicht bereits ein bescheidmäßig zuerkannter Anspruch auf Pension aus einer gesetzlichen Pensionsversicherung mit Ausnahme von Pensionen des Versicherungsfalles des Todes besteht bzw. bestanden hat. Die Erhöhung beträgt für je weitere zwölf Versicherungsmonate des Pensionsaufschubes
+vom 61. bis zum 65. Lebensjahr 2 vH,
+vom 66. bis zum 70. Lebensjahr 3 vH,
+vom 71. Lebensjahr an 5 vH
+der Knappschaftsalterspension gemäß § 276, die nach den am Stichtag der erhöhten Knappschaftsalterspension in Geltung gestandenen Rechtsvorschriften mit Beginn des Pensionsaufschubes gebührt hätte.
+(2) Für die Berechnung der Knappschaftsalterspension gemäß § 284 sind auch die nach der Erreichung des Anfallsalters erworbenen Versicherungszeiten heranzuziehen.
+
 ## § 286
 <!-- {"label":"§ 286","id":"NOR12093811","since":"1961-01-01","amended_by":"BGBl. Nr. 294/1960"} -->
 
 **Kinderzuschüsse.**
 § 286. Zu den Leistungen aus den Versicherungsfällen des Alters, ausgenommen den Knappschaftssold, und zur Knappschaftsvollrente werden Kinderzuschüsse gewährt. Für sie gilt § 262 entsprechend.
 
+## § 288
+<!-- {"label":"§ 288","id":"NOR12093813","since":"1993-07-01","amended_by":"BGBl. Nr. 335/1993"} -->
+
+**Bergmannstreuegeld, Ausmaß.**
+§ 288. (1) Das Bergmannstreuegeld beträgt für jedes volle Jahr einer Gewinnungshauertätigkeit oder ihr gleichgestellten Tätigkeit (§ 281 Abs. 3), während dessen Knappschaftssold bezogen wurde oder hätte bezogen werden können, S 6 900,– (Anm. 1), insgesamt jedoch höchstens S 69 000,– (Anm. 2). An die Stelle dieser Beträge treten ab 1. Jänner eines jeden Jahres die unter Bedachtnahme auf § 108 Abs. 9 mit dem jeweiligen Anpassungsfaktor (§ 108f) vervielfachten Beträge.
+(2) Auf das Bergmannstreuegeld kann dem Versicherten vor dessen Anfall eine Vorauszahlung einmalig gewährt werden. Diese darf die Hälfte des im Zeitpunkt der Vorauszahlung erworbenen Ausmaßes nicht übersteigen.
+(_________________
+Anm. 1: gemäß BGBl. Nr. 854/1992 für 1993: 14 745 S
+gemäß BGBl. Nr. 889/1993 für 1994: 15 114 S
+gemäß BGBl. Nr. 1026/1994 für 1995: 15 537 S
+gemäß BGBl. Nr. 808/1995 für 1996: 15 894 S
+gemäß BGBl. Nr. 732/1996 für 1997: 15 894 S
+gemäß BGBl. II Nr. 431/1997 für 1998: 16 105 S
+gemäß BGBl. II Nr. 455/1998 für 1999: 16 347 S
+gemäß BGBl. II Nr. 513/1999 für 2000: 16 445 S
+gemäß BGBl. II Nr. 421/2000 für 2001: 16 577 S
+Anm. 2: für 1993: 147 461 S
+für 1994: 151 148 S
+für 1995: 155 380 S
+für 1996: 158 954 S
+für 1997: 158 954 S
+für 1998: 161 068 S
+für 1999: 163 484 S
+für 2000: 164 465 S
+für 2001: 165 781 S)
+
+## § 289
+<!-- {"label":"§ 289","id":"NOR12093814","since":"1993-07-01","amended_by":"BGBl. Nr. 335/1993"} -->
+
+**Hinterbliebenenpensionen, Ausmaß**
+§ 289. Für das Ausmaß der Hinterbliebenenpensionen und für die Abfertigung der Witwen(Witwer)pension gelten die §§ 264 bis 267 mit der Maßgabe, daß im § 264 Abs. 1 Z 3 das Gesamtausmaß der Pension 87 vH der Bemessungsgrundlage nicht übersteigen darf und an die Stelle der Invaliditätspension die Knappschaftsvollpension, an die Stelle der Alterspension die Knappschaftsalterspension und an die Stelle der Gleitpension die Knappschaftsgleitpension tritt.
+
 ## § 291
 <!-- {"label":"§ 291","id":"NOR12093816","since":"1956-01-01"} -->
 
 **Abfindung.**
 § 291. § 269 ist entsprechend anzuwenden.
+
+## § 294
+<!-- {"label":"§ 294","id":"NOR12093819","since":"1993-07-01","amended_by":"BGBl. Nr. 335/1993"} -->
+
+**Unterhaltsansprüche und Nettoeinkommen**
+§ 294. (1) Bei Anwendung des § 292 sind Unterhaltsansprüche des Pensionsberechtigten gegen
+- a) den Ehegatten (die Ehegattin), sofern er (sie) mit dem Pensionsberechtigten nicht im gemeinsamen Haushalt lebt,
+- b) den geschiedenen Ehegatten (die geschiedene Ehegattin)
+- c) die Eltern, sofern sie mit dem Pensionsberechtigten im gemeinsamen Haushalt leben,
+gleichviel ob und in welcher Höhe die Unterhaltsleistung tatsächlich erbracht wird, dadurch zu berücksichtigen, daß dem Nettoeinkommen des Pensionsberechtigten in den Fällen der lit. a 25 vH und in den Fällen der lit. b und c 12,5 vH des monatlichen Nettoeinkommens der dort genannten Personen zuzurechnen sind. Der so festgestellte Betrag vermindert sich jedoch in dem Ausmaß, in dem das dem Verpflichteten verbleibende Nettoeinkommen den Richtsatz gemäß § 293 Abs. 1 lit. b unterschreitet.
+(2) Ist eine der im Abs. 1 angeführten Personen auch gegenüber anderen Angehörigen als dem Pensionsberechtigten unterhaltspflichtig, so ist der nach Abs. 1 in Betracht kommende Hundertsatz des monatlichen Nettoeinkommens für jeden dieser Unterhaltsberechtigten um 2 v. H. zu vermindern.
+(3) Wenn und solange das Nettoeinkommen des Unterhaltspflichtigen in den Fällen des Abs. 1 lit. a und b nicht nachgewiesen wird, ist anzunehmen, daß die Höhe der monatlichen Unterhaltsverpflichtung 25 vH des Dreißigfachen der Höchstbeitragsgrundlage in der Pensionsversicherung (§ 45 Abs. 1) beträgt. Eine Zurechnung zum Nettoeinkommen erfolgt nur in der Höhe eines Vierzehntels der jährlich tatsächlich zufließenden Unterhaltsleistung, wenn die nach Abs. 1 und 2 berechnete Unterhaltsforderung der Höhe nach trotz durchgeführter Zwangsmaßnahmen einschließlich gerichtlicher Exekutionsführung uneinbringlich oder die Verfolgung eines Unterhaltsanspruches in dieser Höhe offenbar aussichtslos oder offenbar unzumutbar ist.
+(4) Wenn und solange das Nettoeinkommen des (der) im gemeinsamen Haushalt lebenden Ehegatten (Ehegattin) (§ 292 Abs. 2) nicht nachgewiesen wird, ist es in der Höhe des Dreißigfachen der Höchstbeitragsgrundlage in der Pensionsversicherung (§ 45 Abs. 1) anzunehmen.
+(5) Eine Anrechnung nach Abs. 1 erfolgt nicht, wenn die Ehe aus dem Verschulden des anderen Ehegatten geschieden wurde, eine Unterhaltsleistung aus dieser Scheidung auf Grund eines Unterhaltsverzichtes nicht erbracht wird und dieser Verzicht spätestens 10 Jahre vor dem Stichtag abgegeben wurde.
 
 ## § 295
 <!-- {"label":"§ 295","id":"NOR12093820","since":"1991-04-01","amended_by":"BGBl. Nr. 157/1991"} -->
@@ -1314,6 +1976,14 @@ an Ersatzzeit als erworben. Ein Rest von weniger als 12 Kalendermonaten der Aus�
 
 **Anspruch auf Pension während der Rehabilitation**
 § 307. Für die Dauer der Gewährung von Maßnahmen der Rehabilitation besteht kein Anspruch auf eine Leistung aus einem Versicherungsfall der geminderten Arbeitsfähigkeit, ausgenommen der Anspruch auf Knappschaftspension. Der Anspruch auf eine solche vor der Gewährung von Maßnahmen der Rehabilitation angefallene Leistung wird hiedurch nicht berührt.
+
+## § 307e
+<!-- {"label":"§ 307e","id":"NOR12093837","since":"1993-07-01","amended_by":"BGBl. Nr. 335/1993"} -->
+
+**Geldleistungen während der Gewährung von Maßnahmen der Gesundheitsvorsorge durch den Pensionsversicherungsträger**
+§ 307e. (1) Für die Dauer der Unterbringung eines Versicherten in einer der im § 307d Abs. 2 genannten Einrichtungen hat der Pensionsversicherungsträger dem Versicherten Familiengeld für seine Angehörigen (§ 123) bzw. Taggeld zu gewähren, wenn ein Krankengeldanspruch gemäß § 139 Abs. 1 bis 4 weggefallen ist. Das Familiengeld kann unmittelbar den Angehörigen ausbezahlt werden.
+(2) Die Höhe des Familiengeldes bzw. des Taggeldes ist gemäß § 195 Abs. 2 bis 6 entsprechend zu ermitteln. Bei in der Pensionsversicherung Weiterversicherten sowie bei Personen, die aus der Weiterversicherung gemäß § 17 ausgeschieden sind, bzw. bei gemäß den §§ 16a und 18a Selbstversicherten ist hiebei das Dreißigfache der Beitragsgrundlage (§ 76a Abs. 1 bzw. Abs. 5) als Bemessungsgrundlage heranzuziehen, jedoch höchstens im Ausmaß des Dreißigfachen des Tageswertes der Lohnstufe (§ 46 Abs. 4), in welche die um ein Sechstel ihres Betrages erhöhte Höchstbeitragsgrundlage (§ 45 Abs. 1) fällt.
+(3) § 143 Abs. 1 Z. 3 erster Halbsatz ist entsprechend anzuwenden.
 
 ## § 307f
 <!-- {"label":"§ 307f","id":"NOR12093838","since":"1991-04-01","amended_by":"BGBl. Nr. 157/1991"} -->
@@ -1419,6 +2089,15 @@ an Ersatzzeit als erworben. Ein Rest von weniger als 12 Kalendermonaten der Aus�
 **Beziehungen der Versicherungsträger zu den Trägern der Sozialhilfe**
 **Pflichten der Träger der Sozialhilfe**
 § 323. Die gesetzlichen Pflichten der Träger der Sozialhilfe zur Unterstützung Hilfsbedürftiger werden durch dieses Bundesgesetz nicht berührt.
+
+## § 324
+<!-- {"label":"§ 324","id":"NOR12093862","since":"1993-07-01","amended_by":"BGBl. Nr. 335/1993"} -->
+
+**Ersatzanspruch des Trägers der Sozialhilfe**
+§ 324. (1) Unterstützt ein Träger der Sozialhilfe auf Grund einer gesetzlichen Verpflichtung einen Hilfsbedürftigen für eine Zeit, für die er einen Anspruch auf eine Versicherungsleistung nach diesem Bundesgesetz hat, so hat der Versicherungsträger dem Träger der Sozialhilfe die von diesem geleisteten Unterstützungen gemäß den Bestimmungen der §§ 325 bis 328 zu ersetzen, jedoch bei Geldleistungen nur bis zur Höhe der Versicherungsleistung, auf die der Unterstützte während dieser Zeit Anspruch hat; für Sachleistungen sind, soweit nicht eine Abgeltung nach § 328 Platz greift, dem Träger der Sozialhilfe die erwachsenen Kosten soweit zu ersetzen, als dem Versicherungsträger selbst Kosten für derartige Sachleistungen erwachsen wären. Das gleiche gilt, wenn Angehörige des Berechtigten unterstützt werden, für solche Ansprüche, die dem Berechtigten mit Rücksicht auf diese Angehörigen zustehen.
+(2) Der Ersatz nach Abs. 1 gebührt sowohl für Sachleistungen als auch für Geldleistungen, für letztere jedoch nur, wenn sie entweder während des Laufes des Verfahrens zur Feststellung der Versicherungsleistung oder bei nachgewiesener nicht rechtzeitiger Auszahlung einer bereits festgestellten Versicherungsleistung gewährt werden.
+(3) Wird ein Renten(Pensions)berechtigter auf Kosten eines Trägers der Sozialhilfe oder auf Kosten eines Trägers der Jugendwohlfahrt in einem Alters(Siechen)heim oder Fürsorgeerziehungsheim, einer Heil- und Pflegeanstalt für Nerven- und Geisteskranke, einer Trinkerheilstätte oder einer ähnlichen Einrichtung bzw. außerhalb einer dieser Einrichtungen im Rahmen eines Familienverbandes oder auf einer von einem Träger der öffentlichen Wohlfahrtspflege oder von einer kirchlichen oder anderen karitativen Vereinigung geführten Pflegestelle verpflegt, so geht für die Zeit dieser Pflege der Anspruch auf Rente bzw. Pension (einschließlich allfälliger Zulagen und Zuschläge) bis zur Höhe der Verpflegskosten, höchstens jedoch bis zu 80 vH, wenn der Renten(Pensions)berechtigte aufgrund einer gesetzlichen Verpflichtung für den Unterhalt eines Angehörigen zu sorgen hat, bis zu 50 vH dieses Anspruches auf den Träger der Sozialhilfe oder auf den Träger der Jugendwohlfahrt über; das gleiche gilt in Fällen, in denen ein Renten(Pensions)berechtigter auf Kosten eines Landes im Rahmen der Behindertenhilfe in einer der genannten Einrichtungen oder auf einer der genannten Pflegestellen untergebracht wird, mit der Maßgabe, daß der vom Anspruchsübergang erfaßte Teil der Rente (Pension) auf das jeweilige Land übergeht. Der vom Anspruchsübergang erfaßte Betrag vermindert sich für jeden weiteren unterhaltsberechtigten Angehörigen um je 10 v. H. dieses Anspruches. Der vom Anspruchsübergang erfaßte Betrag vermindert sich in dem Maß, als der dem unterhaltsberechtigten Angehörigen verbleibende Teil der Pension (Rente) zuzüglich seines sonstigen Nettoeinkommens (§ 292 Abs. 3) den jeweils geltenden Richtsatz gemäß § 293 Abs. 1 lit. a sublit. bb nicht erreicht. Die dem Renten(Pensions)berechtigten für seine Angehörigen zu belassenden Beträge können vom Versicherungsträger unmittelbar an die Angehörigen ausgezahlt werden.
+(4) Abs. 3 ist in den Fällen, in denen ein Renten(Pensions)berechtigter auf Kosten des Bundes in einer Anstalt für geistig abnorme Rechtsbrecher gemäß § 21 Abs. 1 des Strafgesetzbuches untergebracht ist, mit der Maßgabe sinngemäß anzuwenden, daß der vom Anspruchsübergang erfaßte Betrag dem Bund gebührt.
 
 ## § 325
 <!-- {"label":"§ 325","id":"NOR12093863","since":"1988-01-01","amended_by":"BGBl. Nr. 609/1987"} -->
@@ -1713,6 +2392,16 @@ sind beendet, wenn der Hauptverband innerhalb von sechs Monaten ab der Übernahm
 **Verfahrensarten.**
 § 353. Das in diesem Teil geregelte Verfahren gliedert sich in das Verfahren in Leistungssachen (§ 354) und das Verfahren in Verwaltungssachen (§ 355).
 
+## § 354
+<!-- {"label":"§ 354","id":"NOR12093903","since":"1993-07-01","amended_by":"BGBl. Nr. 335/1993"} -->
+
+**Leistungssachen.**
+§ 354. Leistungssachen sind die Angelegenheiten, in denen es sich handelt um
+- 1. die Feststellung des Bestandes, des Umfanges oder des Ruhens eines Anspruches auf eine Versicherungsleistung einschließlich einer Feststellung nach § 367 Abs. 1, soweit nicht hiebei die Versicherungszugehörigkeit (§§ 13 bis 15), die Versicherungszuständigkeit (§§ 26 bis 30), die Leistungszugehörigkeit (§ 245) oder die Leistungszuständigkeit (§ 246) in Frage steht;
+- 2. Feststellung der Verpflichtung zum Rückersatz einer zu Unrecht empfangenen Versicherungsleistung,
+- 3. Streitigkeiten über Ersatzansprüche der Träger der Sozialhilfe gemäß Abschnitt II des Fünften Teiles,
+- 4. Feststellung von Versicherungszeiten der Pensionsversicherung außerhalb des Leistungsfeststellungsverfahrens auf Antrag des Versicherten (§ 247).
+
 ## § 355
 <!-- {"label":"§ 355","id":"NOR12093904","since":"1983-01-01","amended_by":"BGBl. Nr. 647/1982"} -->
 
@@ -1999,6 +2688,14 @@ Name (Familienname und Vorname), Versicherungsnummer und Anschrift
 **Leistungen aus der Unfallversicherung.**
 § 469. Bei der Ermittlung der Bemessungsgrundlage nach der Beitragsgrundlage in der Unfallversicherung sind für pflichtversicherte unständig Beschäftigte die Beitragsgrundlagen gemäß § 466 zu berücksichtigen. Im übrigen sind die Bestimmungen der §§ 178 bis 180 und 182 entsprechend anzuwenden.
 
+## § 470
+<!-- {"label":"§ 470","id":"NOR12094048","since":"1993-07-01","amended_by":"BGBl. Nr. 335/1993"} -->
+
+**Leistungen aus der Pensionsversicherung.**
+§ 470. (1) Jeder Kalendermonat, für den im Ausweis mindestens 15 Arbeitstage (§ 462 Abs. 3) eingetragen sind, zählt als Beitragsmonat der Pflichtversicherung. Sind in einem Kalendermonat weniger als 15 Arbeitstage im Ausweis eingetragen, so werden diese Arbeitstage den Arbeitstagen in einem nachfolgenden Kalendermonat desselben Kalenderjahres zugeschlagen, wenn in diesem Kalendermonat ebenfalls weniger als 15 Arbeitstage eingetragen sind. Dieser Kalendermonat zählt sodann als Beitragsmonat. Der letzte in diesem Kalenderjahr liegende Kalendermonat, in dem auch nach dem Zuzählen von Arbeitstagen aus vorangegangenen Kalendermonaten weniger als 15 Arbeitstage vorliegen, zählt jedenfalls als Beitragsmonat.
+(2) Kalendermonate, für welche die Beiträge nach § 467 Abs. 1 berechnet werden, zählen jedenfalls als Beitragsmonate der Pflichtversicherung.
+(3) Bei der Ermittlung der Beitragsgrundlagen zur Bildung der Bemessungsgrundlage sind die Bestimmungen des § 242 mit der Maßgabe anzuwenden, daß die Summe der Beitragsgrundlagen der Pflichtversicherung (§ 242 Abs. 1 Z 1) aus den in Betracht kommenden Tagesarbeitsverdiensten (§ 466 Abs. 2) gebildet wird.
+
 ## § 471
 <!-- {"label":"§ 471","id":"NOR12094049","since":"1974-01-01"} -->
 
@@ -2164,6 +2861,14 @@ Name (Familienname und Vorname), Versicherungsnummer und Anschrift
 (2) Bei Anträgen auf die Begünstigung nach § 503 beginnt die Leistung mit dem Ablauf des Monates, in dem der Versicherungsfall eingetreten und die Leistungsvoraussetzungen erfüllt sind, frühestens jedoch ab 1. Mai 1945, auch wenn erst durch eine Begünstigung nach § 502 die Leistungsvoraussetzungen erfüllt sind.
 (3) Wer Begünstigungen nach den §§ 501, 502 Abs. 1 bis 3 und 5 beantragt, hat glaubhaft darzutun, daß ihm aus einem der im § 500 bezeichneten Gründe in seinen sozialversicherungsrechtlichen Verhältnissen ein Nachteil im Sinne der §§ 501 bis 504 erwachsen ist. Zu diesem Zwecke hat er eine Bescheinigung der für seinen Wohnort zuständigen Bezirksverwaltungsbehörde darüber beizubringen, daß der Nachteil durch einen der im § 500 bezeichneten Gründe veranlaßt worden ist. Personen, die nach dem Opferfürsorgegesetz anspruchsberechtigt sind, erbringen den Nachweis durch Vorlage einer Amtsbescheinigung oder eines Opferausweises nach § 4 des Opferfürsorgegesetzes, BGBl. Nr. 183/1947, in der letztgeltenden Fassung. Die Bescheinigungen des Landeshauptmannes (Amtsbescheinigungen oder Opferausweise nach § 4 des Opferfürsorgegesetzes) sind für die Versicherungsträger bindend.
 
+## § 506a
+<!-- {"label":"§ 506a","id":"NOR12094105","since":"1993-07-01","amended_by":"BGBl. Nr. 335/1993"} -->
+
+**ABSCHNITT V.**
+**Erwerbung von Versicherungszeiten**
+**Erwerbung von Versicherungszeiten bei Gewährung von strafrechtlichen Entschädigungen**
+§ 506a. Zeiten einer Anhaltung, in Ansehung derer ein österreichisches Gericht rechtskräftig einen Entschädigungsanspruch für strafgerichtliche Anhaltung oder Verurteilung zuerkannt hat, gelten, sofern der Versicherte vor der Anhaltung Beitragszeiten oder Ersatzzeiten in der Pensionsversicherung nach diesem Bundesgesetz erworben hat, als Versicherungszeiten, und zwar die vor dem Zeitpunkt, ab dem von der betreffenden Versichertengruppe erstmals Beiträge entrichtet werden konnten, gelegenen Anhaltungszeiten als Ersatzzeiten und die nach diesem Zeitpunkt gelegenen Anhaltungszeiten als Beitragszeiten der Pflichtversicherung. Die auf diese Beitragszeiten entfallenden Beiträge hat der Bund an den zuständigen Versicherungsträger nach den jeweils in Geltung gestandenen Vorschriften nachzuentrichten. Die Beitragszeiten gelten in dem Zweig der Pensionsversicherung als erworben, in dem der Versicherte zuletzt vor der Anhaltungszeit Beitrags- oder Ersatzzeiten zurückgelegt hat. Als Beitragsgrundlage für die Bemessung der Beiträge und für die Leistungen der Pensionsversicherung gilt das 30fache der Tagesbeitragsgrundlage der Pflichtversicherung (§ 242 Abs. 1 Z 1) des dem Ausscheiden aus der Pflichtversicherung vorangegangenen letzten Beitragsjahres (§ 242 Abs. 6); hat der Versicherte Beitragszeiten der Pflichtversicherung nur im Beitragsjahr des Beginnes der Anhaltung erworben, dann ist dieses Beitragsjahr heranzuziehen.
+
 ## § 506b
 <!-- {"label":"§ 506b","id":"NOR12094106","since":"1992-01-01","amended_by":"BGBl. Nr. 676/1991"} -->
 
@@ -2304,6 +3009,28 @@ Die örtliche Zuständigkeit der Gebietskrankenkassen richtet sich nach dem Wohn
 **Beitragsgrundlage bei bisheriger freiwilliger Rentenversicherung.**
 § 521. Für Personen, die nach den bisherigen Bestimmungen in einer Rentenversicherung selbst- oder weiterversichert waren und gemäß § 515 Abs. 1 Z. 2 als Weiterversicherte gelten, ist die Beitragsgrundlage – unbeschadet des § 76 Abs. 2 – der Betrag, der der Höhe des im letzten Beitragszeitraum vor dem 1. Jänner 1956 entrichteten Beitrages unter Berücksichtigung der Beitragssätze nach § 77 entspricht.
 
+## § 522
+<!-- {"label":"§ 522","id":"NOR12094125","since":"1993-07-01","amended_by":"BGBl. Nr. 335/1993"} -->
+
+**2. UNTERABSCHNITT.**
+**Übergangsbestimmungen zum Abschnitt VI des Ersten Teiles, zum Zweiten bis Vierten und Neunten Teil (Leistungen).**
+**Anwendung des Leistungsrechtes.**
+§ 522. (1) Die Bestimmungen dieses Bundesgesetzes über die Leistungen gelten, soweit in den folgenden Vorschriften nichts anderes bestimmt ist, nur
+- a) für Leistungen aus der Kranken- und Unfallversicherung, wenn der Versicherungsfall nach dem 31. Dezember 1955 eingetreten ist,
+- b) für Leistungen aus der Pensionsversicherung, wenn der Stichtag (§ 223 Abs. 2) nach dem 31. Dezember 1955 liegt.
+Wann der Versicherungsfall als eingetreten anzusehen ist, ist nach den Bestimmungen dieses Bundesgesetzes zu beurteilen.
+(2) Die Bestimmungen dieses Bundesgesetzes über die Leistungen aus der Pensionsversicherung gelten nicht für Renten aus dem Versicherungsfall des Todes, wenn der Stichtag (§ 223 Abs. 2) zwar nach dem 31. Dezember 1955 liegt, aber im Zeitpunkt des Todes ein Anspruch auf eine Rente aus dem Versicherungsfall der geminderten Arbeitsfähigkeit oder des Alters mit Ausnahme des Knappschaftssoldes und der Knappschaftspension aus der Zeit vor dem 1. Jänner 1956 bestand oder ein solcher Anspruch auf Grund eines vor dem 1. Jänner 1956 eingeleiteten Verfahrens nachträglich für die Zeit bis zum Tode anerkannt wurde.
+(3) Folgende Bestimmungen dieses Bundesgesetzes gelten ab 1. Jänner 1957 entsprechend auch für Leistungen, auf die im übrigen nach den Abs. 1 und 2 noch die bisherigen Vorschriften anzuwenden sind:
+  - 1. a) im Bereich der Kranken-, Unfall- und Pensionsversicherung die Bestimmungen dieses Bundesgesetzes über das Ruhen von Leistungen,
+  - b) im Bereich der in Betracht kommenden Versicherung die §§ 86 Abs. 4, 97 bis 101, 102 Abs. 3, 103 bis 107a, 110 Abs. 1 Z. 2 lit. a und Abs. 2, 112 Abs. 2;
+- 2. im Bereich der Krankenversicherung die Bestimmungen dieses Bundesgesetzes über die Sachleistungen, ferner die §§ 126 bis 131;
+- 3. im Bereich der Unfallversicherung die Bestimmungen der §§ 180, 183, 184, 189 bis 191, 193 bis 202, 207 Abs. 2, 211, 215 Abs. 2, 215a, 218 Abs. 1 zweiter Satz, 252;
+- 4. im Bereich der Pensionsversicherung die Bestimmungen der §§ 86 Abs. 3, 87, 88, 222 Abs. 3, 252, 255, 260, 262, 264 Abs. 1, in den Fällen des § 522f jedoch nur der erste Satz, 264 Abs. 2 und 3, 265 bis 267 sowie die diesen Bestimmungen entsprechenden Bestimmungen im Abschnitt III und IV des Vierten Teiles, außerdem die §§ 292 bis 307.
+(4) Die Bestimmungen der §§ 215a Abs. 1 und 265 Abs. 1 sind nur anzuwenden, wenn die Wiederverheiratung nach dem 31. Dezember 1955 erfolgt ist.
+(5) In der Unfallversicherung ist, wenn der Versicherungsfall vor dem 1. Jänner 1956 eingetreten ist, die Waisenrente für ein doppelt verwaistes Kind im einundeinhalbfachen Betrag der nach bisheriger Vorschrift gebührenden Waisenrente zu bemessen. Die erhöhte Waisenrente ist nur auf Antrag zu gewähren, und zwar ab 1. Jänner 1956, wenn die Voraussetzung für die erhöhte Rente vor dem 1. Jänner 1956 eingetreten ist und der Antrag bis 30. Juni 1956 gestellt wird, sonst mit dem Ersten des Kalendermonates, der auf die Erfüllung dieser Voraussetzung folgt.
+(Anm.: Abs. 6 aufgehoben durch BGBl. Nr. 31/1973)
+(7) Die Versicherungsanstalt des Österreichischen Bergbaues kann unter Bedachtnahme auf die Vorschriften des § 121 Abs. 3 durch die Satzung bestimmen, daß Mehrleistungen, die schon bisher in der Satzung vorgesehen waren, weiterhin beibehalten werden.
+
 ## § 522a
 <!-- {"label":"§ 522a","id":"NOR12094126","since":"1958-01-01","amended_by":"BGBl. Nr. 294/1957"} -->
 
@@ -2432,6 +3159,24 @@ Witwenprovisionen sind, wenn ihnen weniger als 25 Versicherungsjahre zugrunde li
 (5) Die Höhe des Hilflosenzuschusses zu Renten aus der Pensionsversicherung bestimmt sich nach dem gemäß Abs. 2 jeweils gebührenden Rentenbetrag.
 (6) Auf Grund der Neubemessung beziehungsweise Neuberechnung der Renten aus der Pensionsversicherung gemäß den §§ 522f und 522g sowie der Neubemessung von Renten aus der Unfallversicherung gemäß § 522h ist eine Neufeststellung der Ausgleichszulage im Sinne des § 296 nicht vorzunehmen. Die sich gemäß Abs. 2 und § 522h ergebenden Mehrbeträge vermindern jedoch eine zu der Rente aus der Pensionsversicherung gebührende Ausgleichszulage.
 
+## § 522k
+<!-- {"label":"§ 522k","id":"NOR12094136","since":"1993-07-01","amended_by":"BGBl. Nr. 335/1993"} -->
+
+**Witwenrente aus der Pensionsversicherung bei Eintritt des Versicherungsfalles vor dem 1. Jänner 1939.**
+§ 522k. (1) Anspruch auf Witwenrente aus der Pensionsversicherung hat auch die Witwe, deren Ehegatte vor dem 1. Jänner 1939 verstorben ist und die nicht schon nach den bisher in Geltung gestandenen Bestimmungen Anspruch auf Witwenrente hat, wenn für den Verstorbenen Beitragszeiten im Sinne des § 226 Abs. 1 oder Ersatzzeiten im Sinne des § 229 in der Mindestdauer von 60 Monaten nachgewiesen werden; hiebei sind die vor dem 1. Juli 1927 liegenden Zeiten mit der vollen zurückgelegten Dauer zu zählen.
+(2) Die Witwenpension nach Abs. 1 beträgt 536 S (Anm. 1) monatlich. An die Stelle dieses Betrages tritt ab 1. Jänner eines jeden Jahres der unter Bedachtnahme auf § 108 Abs. 9 mit dem jeweiligen Anpassungsfaktor (§ 108f) vervielfachte Betrag.
+(3) Die Leistungszugehörigkeit und Leistungszuständigkeit richten sich nach der Art der letzten Versicherungszeit. Der Aufwand gilt zur Gänze als Rentenaufwand des hienach leistungszuständigen Versicherungsträgers.
+(___________________
+Anm. 1: gemäß BGBl. Nr. 854/1992 für 1993: 1 932 S
+gemäß BGBl. Nr. 889/1993 für 1994: 1 980 S
+gemäß BGBl. Nr. 1026/1994 für 1995: 2 035 S
+gemäß BGBl. Nr. 808/1995 für 1996: 2 082 S
+gemäß BGBl. Nr. 732/1996 für 1997: 2 082 S
+gemäß BGBl. II Nr. 431/1997 für 1998: 2 110 S
+gemäß BGBl. II Nr. 455/1998 für 1999: 2 142 S
+gemäß BGBl. II Nr. 513/1999 für 2000: 2 155 S
+gemäß BGBl. II Nr. 421/2000 für 2001: 2 172 S)
+
 ## § 522l
 <!-- {"label":"§ 522l","id":"NOR12094137","since":"1970-07-01","amended_by":"BGBl. Nr. 446/1969"} -->
 
@@ -2462,6 +3207,41 @@ Witwenprovisionen sind, wenn ihnen weniger als 25 Versicherungsjahre zugrunde li
 
 **Ruhen von Leistungsansprüchen bei Auslandsaufenthalt.**
 § 528a. Werden Renten aus der Pensionsversicherung auf Grund zwischenstaatlicher Übereinkommen nach dem Stande vom 1. Jänner 1956 für Zeiten des Auslandsaufenthaltes des Berechtigten gezahlt, so wird dazu die Ausgleichszulage nicht gewährt, solange nicht durch spätere zwischenstaatliche Übereinkommen anderes bestimmt wird.
+
+## § 529
+<!-- {"label":"§ 529","id":"NOR12094145","since":"1993-07-01","amended_by":"BGBl. Nr. 335/1993"} -->
+
+**Öffentlich-rechtliche Dienstverhältnisse.**
+§ 529. (1) Der im Zeitpunkt der Aufnahme in ein öffentlich-rechtliches oder diesem gleichgestelltes Dienstverhältnis leistungszuständige Versicherungsträger (§§ 245 und 246) hat an den Dienstgeber auf Antrag für jeden Monat (§ 231) einer angerechneten Beitrags- beziehungsweise Ersatzzeit einen Überweisungsbetrag zu leisten, wenn
+- a) der Dienstnehmer vor dem 1. April 1952 in ein öffentlich-rechtliches oder diesem gleichgestelltes Dienstverhältnis als Angehöriger des Dienststandes aufgenommen worden ist (§ 11 Abs. 5) oder nach dem 31. März 1952 in ein solches Dienstverhältnis aufgenommen worden ist und eine Leistung aus der Pensions(Renten)versicherung vor dem 30. September 1955 angefallen ist,
+- b) der Dienstgeber nach den für ihn geltenden dienstrechtlichen Vorschriften bereits erworbene Beitrags- beziehungsweise Ersatzzeiten des Dienstnehmers für die Begründung des Anspruches auf einen Ruhe(Versorgungs)genuß und dessen Ausmaß ganz oder teilweise angerechnet hat oder anrechnet,
+- c) der Dienstnehmer aus dem Dienststand des Dienstgebers mit dem Anspruch auf Ruhe(Versorgungs)genuß nach dem 9. April 1945 ausgeschieden ist oder ausscheidet und
+- d) ein Anspruch auf eine Leistung nach Abs. 7 beziehungsweise nach Abs. 8 oder nach Abs. 9 nicht besteht.
+Zur Stellung des Antrages ist sowohl der Dienstgeber als auch der Dienstnehmer berechtigt.
+(2) Als einem öffentlich-rechtlichen Dienstverhältnis nach Abs. 1 gleichgestellte Dienstverhältnisse gelten die in der Anlage 11 zu diesem Bundesgesetz genannten Dienstverhältnisse.
+(3) Der Überweisungsbetrag beträgt für jeden zur Gänze bedingt oder unbedingt angerechneten Monat einer Beitragszeit 7 v. H., für jeden zur Gänze bedingt oder unbedingt angerechneten Monat einer Ersatzzeit 1 v. H. einer Bemessungsgrundlage von 1000 S. Für nur teilweise angerechnete Monate beträgt der Überweisungsbetrag den entsprechenden Teil. Die Bemessungsgrundlage von 1000 S ist aufzuwerten:
+- a) wenn der Versorgungsfall vor dem 1. Jänner 1962 eingetreten ist, mit dem Faktor 1,100;
+- b) wenn der Versorgungsfall nach dem 31. Dezember 1961 eintritt, mit dem im Zeitpunkt des Eintrittes des Versorgungsfalles für das Jahr 1956 geltenden Aufwertungsfaktor (§ 108c).
+(4) Der Antrag auf Leistung eines Überweisungsbetrages nach Abs. 1 ist frühestens anläßlich des Eintrittes des Versorgungsfalles bzw. der Entziehung einer Leistung nach Abs. 7 oder nach Abs. 9 zu stellen.
+(5) Ist nach Abs. 1 ein Überweisungsbetrag zu leisten, so hat der leistungszuständige Versicherungsträger dem Versicherten
+- a) für jeden vor der Aufnahme in das Dienstverhältnis nach Abs. 1 liegenden Monat einer Beitragszeit der Pflichtversicherung, der nicht in der Pensionsversorgung angerechnet worden ist, 7 v. H. einer Bemessungsgrundlage von 1000 S, soweit aber eine Teilanrechnung stattgefunden hat, nur den im Überweisungsbetrag nicht berücksichtigten Teilbetrag,
+- b) die Beiträge zur Höherversicherung, soweit sie nicht nur als entrichtet gelten, aufgewertet mit dem für das Jahr ihrer Entrichtung geltenden Aufwertungsfaktor (§ 108c), und
+- c) die vor der Aufnahme in das Dienstverhältnis nach Abs. 1 entrichteten Beiträge zur Weiterversicherung, soweit die durch ihre Entrichtung erworbenen Beitragszeiten nicht nach Abs. 1 lit. b angerechnet worden sind, aufgewertet mit dem für das Jahr ihrer Entrichtung geltenden Aufwertungsfaktor (§ 108c),
+zu erstatten. Abs. 3 letzter Satz und § 107a sind anzuwenden. Unabhängig davon, ob ein Überweisungsbetrag nach Abs. 1 zu leisten ist, sind auf Antrag des Versicherten sämtliche nach der Aufnahme in das Dienstverhältnis nach Abs. 1 entrichteten Beiträge zur Weiterversicherung jederzeit, sonst gleichzeitig mit der Leistung des Überweisungsbetrages – es sei denn, diese Beiträge wurden nach einer pensions(renten)versicherungspflichtigen Nebenbeschäftigung entrichtet – aufgewertet mit dem für das Jahr ihrer Entrichtung geltenden Aufwertungsfaktor (§ 108c) zu erstatten.
+(6) Der Überweisungsbetrag nach Abs. 1 und die Erstattungsbeträge nach Abs. 5 sind binnen 18 Monaten nach Einlangen des Antrages des Dienstgebers vom leistungszuständigen Versicherungsträger zu bezahlen. § 309 letzter Satz gilt entsprechend.
+(7) Leistungsansprüche aus der Pensions(Renten)versicherung, die nach den vor dem 1. Jänner 1961 in Geltung gestandenen Vorschriften in Verbindung mit § 6 beziehungsweise mit § 6 und § 7 des Bundesgesetzes vom 8. Juli 1948, BGBl. Nr. 177, zuerkannt worden sind oder nach dem 31. Dezember 1960 für einen vorher gelegenen Zeitraum noch zuerkannt werden, sind, wenn sie für den Monat Dezember 1960 noch gebühren, mit folgender Maßgabe neu zu bemessen:
+- a) Die nach § 6 des Bundesgesetzes vom 8. Juli 1948, BGBl. Nr. 177, zuerkannten Leistungen sind auf das 1,3fache des im Monat Dezember 1960 ausgezahlten Betrages zu erhöhen,
+- b) die nach § 7 des Bundesgesetzes vom 8. Juli 1948, BGBl. Nr. 177, zuerkannten Leistungen sind auf das 1,3fache des nach Aufhebung der Ruhensbestimmungen im Monat Dezember 1960 gebührenden Betrages zu erhöhen.
+Die sich ergebenden Mehrbeträge gebühren zu einem Drittel ab 1. Jänner 1961, zu zwei Dritteln ab 1. Jänner 1962 und ab 1. Jänner 1963 in voller Höhe. Rentenberechtigten der Geburtsjahrgänge 1876 und früher gebührt jedoch schon ab 1. Jänner 1961, Rentenberechtigten des Geburtsjahrganges 1877 ab 1. Jänner 1962 der volle Mehrbetrag.
+(8) Für das Ausmaß der Hinterbliebenenpensionen nach Beziehern von Pensionen nach Abs. 7 gelten die Vorschriften des Vierten Teiles dieses Bundesgesetzes über das Ausmaß der Hinterbliebenenpensionen mit der Maßgabe, daß
+- a) als Invaliditäts(Alters)pension die nach Abs. 7 im Zeitpunkt des Todes gebührenden Leistungen gelten,
+- b) wenn keine Bemessungsgrundlage vorhanden ist, zehn Sechstel der Invaliditätspension nach lit. a als Bemessungsgrundlage gelten und von dieser Bemessungsgrundlage für die während des Pensionsbezuges erworbenen Beitragszeiten ein Steigerungsbetrag von 15 v.T. für je zwölf Beitragsmonate zu gewähren ist; ein Rest von weniger als zwölf Beitragsmonaten ist in sinngemäßer Anwendung der Bestimmung des § 261 Abs. 3 letzter Satz bzw. § 284 Abs. 3 letzter Satz zu berücksichtigen.
+Hinterbliebenenrenten nach Rentenberechtigten sind, wenn der Tod des Rentenberechtigten in den Jahren 1961 oder 1962 eintritt, von der Rente zu berechnen, die dem Rentenberechtigten am 1. Jänner 1963 gebührt hätte.
+(9) In den Fällen, in denen für eine Leistung nach § 6 beziehungsweise nach § 6 und § 7 des Bundesgesetzes vom 8. Juli 1948, BGBl. Nr. 177, der Stichtag (§ 223 Abs. 2) nach dem 31. Dezember 1960, aber vor dem 1. Februar 1962 liegt, sind diese Leistungen nach den vor dem 1. Jänner 1961 in Geltung gestandenen Vorschriften festzustellen und nach Abs. 7 beziehungsweise nach Abs. 8 mit der Maßgabe neu zu bemessen, daß die sich ergebenden Mehrbeträge in voller Höhe gebühren.
+(10) Bei Anwendung des § 95 gilt als Grundbetrag die Hälfte der nach Abs. 7 lit. b, Abs. 8 und Abs. 9 dem Rentner beziehungsweise seinen Hinterbliebenen gebührenden Leistung.
+(11) Auf den Überweisungsbetrag nach Abs. 1 und die Beitragserstattung nach Abs. 5 ist § 310 anzuwenden.
+(12) Die Bestimmungen des Abs. 1 lit. a, b und d, der Abs. 2 bis 6 und des Abs. 11 sind auch auf Personen anzuwenden, die sich am 12. März 1938 als Angehörige des Dienststandes in einem öffentlich-rechtlichen oder diesem gleichgestellten Dienstverhältnis befunden haben und bei denen der Versorgungsfall nach dem 9. April 1945 eingetreten ist.
+(13) Eine nach § 6 des Bundesgesetzes vom 8. Juni 1948, BGBl. Nr. 177, zuerkannte und nach Abs. 7 erhöhte Leistung steht der den Ruhe(Versorgungs)genuß anweisenden Stelle so lange zu, als der Ruhe(Versorgungs)genuß läuft; um den Betrag dieser Leistung verringert sich eine dem Pensionisten bzw. seinen Hinterbliebenen gebührende Pension.
 
 ## § 529a
 <!-- {"label":"§ 529a","id":"NOR12094146","since":"1962-01-01","amended_by":"BGBl. Nr. 13/1962"} -->
@@ -3025,6 +3805,21 @@ Der Aufwertungsfaktor beträgt, wenn der Versicherungsfall eingetreten ist
 | 1957 | 1,075 |
 | 1958 | 1,038 |
 | 1959 | 1,013 |
+
+## Anl. 9
+<!-- {"label":"Anl. 9","id":"NOR12094195","since":"1993-07-01","amended_by":"BGBl. Nr. 335/1993"} -->
+
+**Anlage 9**
+**Liste der Arbeiten, die als wesentlich bergmännische oder ihnen gleichgestellte Arbeiten anzusehen sind (§ 236 Abs. 3).**
+Wesentlich bergmännische oder ihnen gleichgestellte Arbeiten sind folgende in knappschaftlichen Betrieben ständig verrichtete Arbeiten:
+- 1. die Tätigkeit aller in Grubenbetrieben ausschließlich oder überwiegend unter Tage beschäftigten Arbeiter;
+- 2. die Tätigkeit aller in Tagbaubetrieben ausschließlich oder überwiegend in Betriebspunkten unter Tage (Entwässerungsstrecken, Stollen, Sturzschächten) beschäftigten Arbeiter, wobei das Begehen und Durchfahren von Untertagebauen nicht als Arbeit unter Tage zählt;
+- 3. die Tätigkeit aller in Tagbaubetrieben in Gebirgslagen mit dem Aufschluß oder der Gewinnung von Bergbauprodukten oder mit deren Förderung bis zu den Verlade-Verarbeitungspunkten oder mit dem Stürzen ausschließlich oder überwiegend befaßten Arbeiter; ferner die Arbeiten an Förderwegen sowie die Bedienung, Wartung und Instandsetzung der im Freien gelegenen maschinellen Gewinnungs- und Fördereinrichtungen. Die ausschließlich oder überwiegend in geschützten Räumen (festen Gebäuden) verrichteten Tätigkeiten bleiben hiebei außer Betracht;
+- 4. die Tätigkeit aller ausschließlich oder überwiegend mit der Beaufsichtigung der in den Ziffern 1 bis 3, 7 und 8 genannten Personen beauftragten technischen Aufsichtspersonen.
+- 5. die Tätigkeit aller technischen Angestellten, die zwecks Leitung, Planung und Vermessung regelmäßig Befahrungen im Arbeitsbereiche der in den Z. 1 bis 4 genannten Personen durchzuführen haben, wenn sie damit die überwiegende Zahl der Arbeitstage innerhalb eines Kalendermonates befaßt sind;
+- 6. in Grubenbetrieben die Tätigkeit der Anschläger über Tage bei Hauptförderschächten-, Wetter- bzw. Lieferschächten mit täglicher Mannsfahrt;
+- 7. in Tagbaubetrieben die Tätigkeit der Hauer im engeren Sinne, soweit sie ausschließlich oder überwiegend mit Bohren, Schießen, Abräumen, Ablauten und Sichern befaßt sind, wobei in Betrieben, in denen der Hauerschein noch nicht eingeführt ist, die Anerkennung als Hauer durch den Betrieb maßgebend ist;
+- 8. in Betrieben der Erdöl- und Erdgasgewinnung die Tätigkeit der unmittelbar mit dem Aufschluß und der Gewinnung beschäftigten Personen.
 
 ## Anl. 10
 <!-- {"label":"Anl. 10","id":"NOR12094196","since":"1973-01-01","amended_by":"BGBl. Nr. 31/1973"} -->
