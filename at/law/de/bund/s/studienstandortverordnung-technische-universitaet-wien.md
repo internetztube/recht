@@ -13,7 +13,7 @@ language_status: "official"
 # Studienstandortverordnung Technische Universität Wien
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR40020167","since":"2001-09-01"} -->
+<!-- {"label":"§ 1","id":"NOR40024269","since":"2001-10-01","amended_by":"BGBl. II Nr. 347/2001"} -->
 
 §1. An der Technischen Universität Wien werden eingerichtet:
 An der Fakultät für Technische Naturwissenschaften und Informatik:
@@ -60,7 +60,37 @@ Technische Informatik; 4
 Magisterstudium Wirt-
 schaftsingenieurwesen
 Informatik. 4
-___________________________________________________________________
+____________________________________________________________________
+Studien-
+Studienrichtung Art des Studiums dauer akademischer
+in Grad
+Seme-
+stern
+____________________________________________________________________
+Wirtschafts- Bakkalaureatsstudium 6 “Bakkalaurea der
+informatik Wirtschaftsinformatik Sozial- und
+(gemeinsam mit Wirtschafts-
+der Fakultät für wissenschaften”
+Wirtschafts- bzw.
+wissenschaften “Bakkalaureus
+der Sozial- und
+Wirtschafts-
+wissenschaften”,
+abgekürzt “Bakk.
+rer. soc. oec.”
+___________________________________________________
+und Informatik Magisterstudium 3 “Magistra der
+der Universität Wirtschaftsinformatik Sozial- und
+Wien ) Wirtschafts-
+wissenschaften”
+bzw. “Magister
+der Sozial- und
+Wirtschafts-
+wissenschaften”,
+abgekürzt “Mag.
+rer. soc.
+oec.”
+____________________________________________________________________
 
 ## § 2
 <!-- {"label":"§ 2","id":"NOR40020168","since":"2001-09-01"} -->
@@ -68,6 +98,7 @@ ___________________________________________________________________
 § 2. Die Bestimmungen der Verordnung über die befristete Einrichtung von Diplom- und Doktoratsstudien an den Universitäten, BGBl. II Nr. 212/1997, bleiben unberührt.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR40020169","since":"2001-09-01"} -->
+<!-- {"label":"§ 3","id":"NOR40024270","since":"2001-10-01","amended_by":"BGBl. II Nr. 347/2001"} -->
 
-§3. Diese Verordnung tritt mit 1.September 2001 in Kraft.
+§3. (1) Diese Verordnung tritt mit 1.September 2001 in Kraft.
+(2) §1 und §3 in der Fassung der Verordnung BGBl.II Nr.347/2001 tritt mit 1.Oktober 2001 in Kraft.
