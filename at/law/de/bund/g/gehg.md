@@ -1251,8 +1251,8 @@ Generalprokuratur .................................. 236,3 Euro.
 Aufwandsentschädigung
 § 45. Den Staatsanwälten gebührt eine Aufwandsentschädigung. Sie
 beträgt für
-1. Staatsanwälte der Gehaltsgruppe St 1 ................ 500 S,
-2. alle übrigen Staatsanwälte .......................... 620 S.
+1. Staatsanwälte der Gehaltsgruppe St 1 .............. 36,3 Euro,
+2. alle übrigen Staatsanwälte ........................ 45,1 Euro.
 
 ## § 46
 <!-- {"label":"§ 46","id":"NOR12116553","since":"1999-01-01"} -->
@@ -5655,9 +5655,11 @@ Ab 1. 1. 1999: Zu § 156b, BGBl. Nr. 54/1956)
 ## Art. 10
 <!-- {"label":"Art. 10","id":"NOR12161627","since":"2002-01-01"} -->
 
-**Artikel X**
-**(Anm.: aus BGBl. Nr. 372/1989, zu § 55 Abs. 1, BGBl. Nr. 54/1956)**
-Ergänzungszulagen gemäß Artikel VII, VIII und IX treten an die Stelle allfälliger Dienstzulagen, die in einem Unterschiedsbetrag zwischen dem Gehalt (Monatsentgelt) der Verwendungs(Entlohnungs)gruppe L 2a 1 (l 2a 1) und dem Gehalt (Monatsentgelt) der Verwendungs(Entlohnungs)gruppe L 2a 2 (l 2a 2) bemessen sind.
+Artikel X
+(1) (Anm.: aufgehoben durch BGBl. I Nr. 6/1999)
+(2) (Anm.: Zu den §§ 55, 59 und 60 des Gehaltsgesetzes 1956, BGBl. Nr. 54) Auf Überstellungen gemäß Art. V Abs. 2 der 39. Gehaltsgesetz-Novelle und auf Überstellungen gemäß Art. IX Abs. 2 dieses Bundesgesetzes ist § 12a Abs. 9 des Gehaltsgesetzes 1956 mit der Maßgabe anzuwenden, daß auch die im § 59 Abs. 7 und § 60 Abs. 3 des Gehaltsgesetzes 1956 angeführten Dienstzulagen bei der Ermittlung der Ergänzungszulage dem Gehalt zuzurechnen sind.
+(3) (Anm.: Zu § 59 Abs. 13 des Gehaltsgesetzes 1956, BGBl. Nr. 54) Auf die Berechnung einer allfälligen Dienstzulage nach § 59 Abs. 13 des Gehaltsgesetzes 1956 ist die im Art. V der 39. Gehaltsgesetz-Novelle oder im Art. IX dieses Bundesgesetzes vorgesehene Verminderung des Gehaltes und einer allfälligen Dienstalterszulage nicht anzuwenden.
+(4) (Anm.: Zur Anlage 1 Z 26.2 lit. b BDG 1979, BGBl. Nr. 333)
 
 ## Art. 12
 <!-- {"label":"Art. 12","id":"NOR40013977","since":"2000-12-30"} -->
