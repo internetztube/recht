@@ -12,40 +12,6 @@ language_status: "official"
 
 # Stiftungs- und Fondsreorganisationsgesetz
 
-## § 1
-<!-- {"label":"§ 1","id":"NOR12058608","since":"1975-01-01"} -->
-
-Abschnitt I.
-Stiftungen.
-§ 1. (Anm.: Aufgehoben durch § 42 BG, BGBl. Nr. 11/1975.)
-
-## § 2
-<!-- {"label":"§ 2","id":"NOR12058609","since":"1975-01-01"} -->
-
-§ 2. (Anm.: Aufgehoben durch § 42 BG, BGBl. Nr. 11/1975.)
-
-## § 3
-<!-- {"label":"§ 3","id":"NOR12058610","since":"1975-01-01"} -->
-
-§ 3. (Anm.: Aufgehoben durch § 42 BG, BGBl. Nr. 11/1975.)
-
-## § 4
-<!-- {"label":"§ 4","id":"NOR12058611","since":"1975-01-01"} -->
-
-§ 4. (Anm.: Aufgehoben durch § 42 BG, BGBl. Nr. 11/1975.)
-
-## § 5
-<!-- {"label":"§ 5","id":"NOR12058612","since":"1975-01-01"} -->
-
-§ 5. (Anm.: Aufgehoben durch § 42 BG, BGBl. Nr. 11/1975.)
-
-## § 6
-<!-- {"label":"§ 6","id":"NOR12058613","since":"1975-01-01"} -->
-
-Abschnitt II.
-Fonds.
-§ 6. (Anm.: Aufgehoben durch § 42 BG, BGBl. Nr. 11/1975.)
-
 ## § 7
 <!-- {"label":"§ 7","id":"NOR12058614","since":"1954-08-28"} -->
 
