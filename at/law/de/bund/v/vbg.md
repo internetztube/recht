@@ -63,7 +63,7 @@ Eignungsausbildung
 (4) Der zuständige Bundesminister kann den Teilnehmer jederzeit ohne Begründung von der weiteren Teilnahme an der Eignungsausbildung ausschließen.
 
 ## § 2c
-<!-- {"label":"§ 2c","id":"NOR12105401","since":"1991-01-01","amended_by":"BGBl. Nr. 23/1991"} -->
+<!-- {"label":"§ 2c","id":"NOR12106229","since":"1992-01-01","amended_by":"BGBl. Nr. 12/1992"} -->
 
 § 2c. (1) Durch die Teilnahme an der Eignungsausbildung wird kein Dienstverhältnis begründet.
 (2) Dem Teilnehmer an der Eignungsausbildung gebührt für die Dauer der ordnungsgemäßen Teilnahme ein Ausbildungsbeitrag. Dieser Ausbildungsbeitrag beträgt monatlich in der Ausbildung
@@ -194,7 +194,7 @@ Entlohnungsgruppe d = mittlerer Dienst,
 Entlohnungsgruppe e = Hilfsdienst.
 
 ## § 11
-<!-- {"label":"§ 11","id":"NOR12103019","since":"1991-07-01","amended_by":"BGBl. Nr. 238/1987"} -->
+<!-- {"label":"§ 11","id":"NOR12106230","since":"1992-01-01","amended_by":"BGBl. Nr. 12/1992"} -->
 
 Monatsentgelt des Entlohnungsschemas I
 § 11. (1) Das Monatsentgelt des vollbeschäftigten Vertragsbediensteten des Entlohnungsschemas I beträgt:
@@ -248,7 +248,7 @@ der Verwendungsgruppe P 5 die Entlohnungsgruppe p 5.
 § 4 Abs. 4 des Beamten-Dienstrechtsgesetzes 1979 gilt sinngemäß.
 
 ## § 14
-<!-- {"label":"§ 14","id":"NOR12103021","since":"1991-07-01","amended_by":"BGBl. Nr. 238/1987"} -->
+<!-- {"label":"§ 14","id":"NOR12106231","since":"1992-01-01","amended_by":"BGBl. Nr. 12/1992"} -->
 
 Monatsentgelt des Entlohnungsschemas II
 § 14. (1) Das Monatsentgelt des vollbeschäftigten Vertragsbediensteten des Entlohnungsschemas II beträgt:
@@ -372,7 +372,7 @@ Entlohnung der nicht vollbeschäftigten Vertragsbediensteten
 § 21. Nicht vollbeschäftigte Vertragsbedienstete erhalten den ihrer Arbeitszeit entsprechenden Teil des Monatsentgeltes und der Haushaltszulage.
 
 ## § 22
-<!-- {"label":"§ 22","id":"NOR12105567","since":"1991-01-01","amended_by":"BGBl. Nr. 277/1991"} -->
+<!-- {"label":"§ 22","id":"NOR12106232","since":"1992-01-01","amended_by":"BGBl. Nr. 12/1992"} -->
 
 Nebengebühren und Zulagen
 § 22. (1) Für die Nebengebühren gelten die einschlägigen Bestimmungen für die Bundesbeamten sinngemäß. Die Jubiläumszuwendung für den teilbeschäftigten Vertragsbediensteten ist jedoch nach jenem Teil des seiner Einstufung entsprechenden Monatsentgeltes (und der Haushaltszulage) zu bemessen, der seinem durchschnittlichen Beschäftigungsausmaß in seinem bisherigen Dienstverhältnis entspricht.
@@ -855,7 +855,7 @@ der Verwendungsgruppe L 3 die Entlohnungsgruppe l 3.
 (4) § 4 Abs. 4 und 5 des Beamten-Dienstrechtsgesetzes 1979 gilt sinngemäß.
 
 ## § 41
-<!-- {"label":"§ 41","id":"NOR12105405","since":"1991-01-01","amended_by":"BGBl. Nr. 23/1991"} -->
+<!-- {"label":"§ 41","id":"NOR12106233","since":"1992-01-01","amended_by":"BGBl. Nr. 12/1992"} -->
 
 Monatsentgelt, Dienstzulagen, Erzieherzulage und Vergütungen für
 Schul- und Unterrichtspraktika im Entlohnungsschema I L
@@ -898,6 +898,11 @@ stufe Schilling
 § 42. (1) Wird ein Vertragslehrer aus dem Entlohnungsschema II L in ein anderes Entlohnungsschema überstellt, so ist der für die neue Entlohnungsgruppe geltende Vorrückungsstichtag so zu ermitteln, als ob der Vertragsbedienstete bzw. Vertragslehrer in diesem Zeitpunkt in die neue Entlohnungsgruppe aufgenommen worden wäre.
 (2) Wird aus Anlaß der Überstellung das Beschäftigungsausmaß herabgesetzt oder lag das bisherige Beschäftigungsausmaß über der für Vollbeschäftigung im Entlohnungsschema I L vorgeschriebenen Höchstwochenstundenzahl, ist bei Anwendung des § 15 Abs. 8 die Ergänzungszulage von dem Monatsentgelt zu berechnen, das dem Vertragslehrer im Entlohnungsschema II L unter Zugrundelegung des neuen Beschäftigungsausmaßes, höchstens jedoch des für Vollbeschäftigung vorgeschriebenen Beschäftigungsausmaßes gebührt hätte.
 
+## § 42a
+<!-- {"label":"§ 42a","id":"NOR12104120","since":"1992-01-01","amended_by":"BGBl. Nr. 372/1989"} -->
+
+§ 42a. § 64a des Gehaltsgesetzes ist auf Lehrer an Volksschulen und Religionslehrer an Volksschulen des Entlohnungsschemas I L der Entlohnungsgruppe l 2a 2 mit der Maßgabe anzuwenden, daß an die Stelle der angeführten Verwendungsgruppen die gemäß § 40 Abs. 2 entsprechenden Entlohnungsgruppen treten.
+
 ## § 43
 <!-- {"label":"§ 43","id":"NOR12099610","since":"1981-07-01","amended_by":"BGBl. Nr. 307/1981"} -->
 
@@ -906,7 +911,7 @@ Entlohnungsgruppen des Entlohnungsschemas II L
 (2) Für die Einreihung in die Entlohnungsgruppen des Entlohnungsschemas II L sind die Bestimmungen des § 40 Abs. 2 bis 4 anzuwenden.
 
 ## § 44
-<!-- {"label":"§ 44","id":"NOR12105406","since":"1991-01-01","amended_by":"BGBl. Nr. 23/1991"} -->
+<!-- {"label":"§ 44","id":"NOR12106234","since":"1992-01-01","amended_by":"BGBl. Nr. 12/1992"} -->
 
 Jahresentlohnung des Entlohnungsschemas II L
 § 44. Die Jahresentlohnung der Vertragslehrer des Entlohnungsschemas II L beträgt:
@@ -934,7 +939,7 @@ l 2b 1 7 908
 l 3 7 548
 
 ## § 44a
-<!-- {"label":"§ 44a","id":"NOR12105407","since":"1991-01-01","amended_by":"BGBl. Nr. 23/1991"} -->
+<!-- {"label":"§ 44a","id":"NOR12106235","since":"1992-01-01","amended_by":"BGBl. Nr. 12/1992"} -->
 
 **Dienstzulagen und Erzieherzulage der Vertragslehrer des Entlohnungsschemas II L**
 §44a. (1) Den nachstehend angeführten Gruppen von Vertragslehrern der Entlohnungsgruppe l 3 des Entlohnungsschemas II L gebührt für jede Jahreswochenstunde eine Dienstzulage:
@@ -964,7 +969,7 @@ jährlich.
 (9) Vertragslehrern des Entlohnungsschemas II L an der Höheren technischen Bundeslehranstalt, Bundes-Handelsakademie und Bundes-Handelsschule Wien III, an Blindeninstituten und an Instituten für Gehörlosenbildung, die in Klassen zu unterrichten oder als Erzieher oder Sonderkindergärtnerinnen Gruppen zu betreuen haben, in denen sich Schüler mit verschiedenen Arten von Behinderungen befinden, gebührt für die Dauer einer solchen Verwendung für jede Jahreswochenstunde eine Dienstzulage von 701,50S jährlich.
 
 ## § 44b
-<!-- {"label":"§ 44b","id":"NOR12105408","since":"1991-01-01","amended_by":"BGBl. Nr. 23/1991"} -->
+<!-- {"label":"§ 44b","id":"NOR12106236","since":"1992-01-01","amended_by":"BGBl. Nr. 12/1992"} -->
 
 § 44b. (1) An Hauptschulen, an Sonderschulen, die nach dem Lehrplan einer Hauptschule geführt werden, und in Polytechnischen Lehrgängen gebührt Vertragslehrern des Entlohnungsschemas II L, die in den Unterrichtsgegenständen Deutsch, Mathematik bzw. Lebende Fremdsprache leistungsdifferenzierten Unterricht erteilen, für die Dauer dieser Verwendung eine Dienstzulage. Diese Dienstzulage beträgt jährlich
 - 1. 6 559 S, wenn sie in einer Schülergruppe oder Klasse,
@@ -978,7 +983,7 @@ leistungsdifferenzierten Unterricht erteilen.
 Schülergruppen je Schuljahr leistungsdifferenzierten Unterricht erteilen. Abweichend vom ersten Satz gebührt die Dienstzulage an lehrgangsmäßigen Berufsschulen für die Dauer des betreffenden Schuljahres.
 
 ## § 44c
-<!-- {"label":"§ 44c","id":"NOR12105409","since":"1991-01-01","amended_by":"BGBl. Nr. 23/1991"} -->
+<!-- {"label":"§ 44c","id":"NOR12106237","since":"1992-01-01","amended_by":"BGBl. Nr. 12/1992"} -->
 
 § 44c. (1) Vertragslehrern (Vertragserziehern) des Entlohnungsschemas II L, die im Ausmaß von mindestens drei Viertel ihrer Lehrverpflichtung als Erzieher an Internatsschulen oder Schülerheimen des Bundes oder an gleichartigen Anstalten verwendet werden, gebührt - sofern nicht § 10 Abs. 9 BLVG anzuwenden ist - für die Dauer der Verwendung eine Erzieherzulage. Die Erzieherzulage beträgt jährlich
 in der Entlohnungsgruppe l 1 ........................... 39 272 S,
@@ -1099,7 +1104,7 @@ Anwendung von Bestimmungen des BDG 1979
 - 3. § 186 Abs. 2 mit der Erweiterung, daß auch Planstellen für Universitäts(Hochschul)assistenten und für Bundeslehrer an Universitäten (Hochschulen) in Betracht kommen.
 
 ## § 54
-<!-- {"label":"§ 54","id":"NOR12105410","since":"1991-01-01","amended_by":"BGBl. Nr. 23/1991"} -->
+<!-- {"label":"§ 54","id":"NOR12106238","since":"1992-01-01","amended_by":"BGBl. Nr. 12/1992"} -->
 
 Monatsentgelt
 § 54. (1) Das Monatsentgelt des vollbeschäftigten Vertragsassistenten beträgt:
@@ -1166,7 +1171,7 @@ nicht einzurechnen.
 nicht übersteigen. Das Beschäftigungsausmaß der Studienassistenten (wissenschaftlichen oder künstlerischen Hilfskräfte) hat mindestens ein Viertel des für Vollbeschäftigte vorgeschriebenen Beschäftigungsausmaßes zu betragen.
 
 ## § 58
-<!-- {"label":"§ 58","id":"NOR12103208","since":"1988-10-01","amended_by":"BGBl. Nr. 148/1988"} -->
+<!-- {"label":"§ 58","id":"NOR12106239","since":"1992-01-01","amended_by":"BGBl. Nr. 12/1992"} -->
 
 Monatsentgelt
 § 58. (1) Das Monatsentgelt der Mitarbeiter im Lehrbetrieb ist unter Anwendung des § 21 von dem Betrag zu ermitteln, der bei Vollbeschäftigung 67,69 vH des Gehaltes eines Beamten der Allgemeinen Verwaltung der Gehaltsstufe 2 der Dienstklasse V zuzüglich allfälliger Teuerungszulagen entspricht.
@@ -1209,7 +1214,7 @@ der Verwendungsgruppe K 6 die Entlohnungsgruppe k 6.
 (2) § 4 Abs. 4 BDG 1979 ist anzuwenden.
 
 ## § 61
-<!-- {"label":"§ 61","id":"NOR12105572","since":"1991-01-01","amended_by":"BGBl. Nr. 277/1991"} -->
+<!-- {"label":"§ 61","id":"NOR12106240","since":"1992-01-01","amended_by":"BGBl. Nr. 12/1992"} -->
 
 Monatsentgelt des Entlohnungsschemas K
 § 61. (1) Das Monatsentgelt des vollbeschäftigten Vertragsbediensteten des Entlohnungsschemas K beträgt:
@@ -1316,7 +1321,7 @@ gebühren für die Dauer einer im Abs. 3 umschriebenen Verwendung eine Ergänzun
 (7) Ist das jeweilige Monatsentgelt (einschließlich der im Abs. 5 Z 1 angeführten Zulagen) des im Abs. 1 angeführten Vertragsbediensteten höher als das Monatsentgelt (einschließlich der im Abs. 5 Z 2 angeführten Zulagen), das einem Vertragsbediensteten mit gleich langer, für die Vorrückung maßgebender Gesamtdienstzeit in der vergleichbaren Entlohnungsgruppe des Entlohnungsschemas K zukommen würde, so vermindert sich die im Abs. 6 angeführte Vergütung um 116,7% des übersteigenden Betrages.
 
 ## § 70
-<!-- {"label":"§ 70","id":"NOR12105581","since":"1991-01-01","amended_by":"BGBl. Nr. 277/1991"} -->
+<!-- {"label":"§ 70","id":"NOR12106241","since":"1992-01-01","amended_by":"BGBl. Nr. 12/1992"} -->
 
 § 70. (1) Das monatliche Sonderentgelt (mit Ausnahme der Haushaltszulage) jener Vertragsbediensteten, mit denen vor dem 1. Jänner 1991 gemäß § 36 ein Sondervertrag abgeschlossen worden ist, wird ab 1. Jänner 1991 um 5,9% erhöht.
 (2) Ergeben sich bei Anwendung des Abs. 1 im Endergebnis Restbeträge von 50 g und mehr, so sind diese auf volle Schillingbeträge aufzurunden. Ergeben sich jedoch Restbeträge von weniger als 50 g, so sind diese zu vernachlässigen. Die nach den Abs. 1 erforderlichen Maßnahmen bedürfen nicht der im § 36 vorgesehenen Genehmigung des Bundeskanzlers und des Bundesministers für Finanzen.
