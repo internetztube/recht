@@ -803,13 +803,14 @@ Beihilfe für ein Auslandsstudium an Akademien
 (2) Sprachstipendien werden vom zuständigen Bundesminister im Rahmen der Privatwirtschaftsverwaltung in pauschalierter Form zuerkannt.
 
 ## § 57
-<!-- {"label":"§ 57","id":"NOR40013593","since":"2001-09-01","amended_by":"BGBl. I Nr. 142/2000"} -->
+<!-- {"label":"§ 57","id":"NOR40044399","since":"2004-01-01","amended_by":"BGBl. I Nr. 75/2003"} -->
 
 3. Abschnitt
 Leistungsstipendien an Universitäten, Universitäten der Künste,
 Theologischen Lehranstalten und Fachhochschul-Studiengängen
 Förderungsziel
-§ 57. Leistungsstipendien an Universitäten, Universitäten der Künste, Theologischen Lehranstalten und für Studierende an Fachhochschul-Studiengängen dienen zur Anerkennung hervorragender Studienleistungen.
+§ 57. (1) Leistungsstipendien an Universitäten, Universitäten der Künste und Theologischen Lehranstalten dienen zur Anerkennung hervorragender Studienleistungen.
+(2) Leistungsstipendien für Studierende an Fachhochschul-Studiengängen (Fachhochschulen), dienen zur Anerkennung hervorragender Studienleistungen und zur Unterstützung bei der Anfertigung wissenschaftlicher Arbeiten.
 
 ## § 58
 <!-- {"label":"§ 58","id":"NOR40013594","since":"2001-09-01","amended_by":"BGBl. I Nr. 142/2000"} -->
@@ -819,14 +820,10 @@ Zuweisung der Förderungsmittel
 (2) Der Bundesminister für Bildung, Wissenschaft und Kultur hat durch Verordnung diese Budgetmittel auf die einzelnen Universitäten, Fakultäten, Universitäten der Künste, Theologischen Lehranstalten und Fachhochschul-Studiengänge nach der Zahl der im abgelaufenen Studienjahr erfolgten Studienabschlüsse österreichischer Studierender aufzuteilen. Bei im Aufbau befindlichen Ausbildungen ist die voraussichtliche Zahl von Absolventen zu berücksichtigen. Der Betrag darf je Zuweisung 700 Euro nicht unterschreiten.
 
 ## § 59
-<!-- {"label":"§ 59","id":"NOR40010170","since":"2000-09-01","amended_by":"BGBl. I Nr. 76/2000"} -->
+<!-- {"label":"§ 59","id":"NOR40044401","since":"2004-01-01","amended_by":"BGBl. I Nr. 75/2003"} -->
 
-Ausschreibung
-§ 59. (1) Leistungsstipendien sind für jedes Studienjahr auszuschreiben:
-- 1. an Universitäten durch den Studiendekan,
-- 2. an Universitäten der Künste durch das oberste Kollegialorgan; an Universitäten der Künste, die nach dem KUOG eingerichtet sind, durch den Studiendekan,
-- 3. an Theologischen Lehranstalten durch den Leiter und
-- 4. an Fachhochschul-Studiengängen durch den Studiengangsleiter.
+**Ausschreibung**
+§ 59. (1) Leistungsstipendien sind für jedes Studienjahr durch das für studienrechtliche Angelegenheiten zuständige Organ der Universität, sonst durch den Leiter der Bildungseinrichtung auszuschreiben.
 (2) In der Ausschreibung sind die Bewerbungsfristen, die zu erbringenden Studiennachweise und die Kriterien für die Auswahl der Stipendiaten genau anzuführen.
 (3) An Universitäten und Universitäten der Künste erfolgt die Ausschreibung im selbständigen Wirkungsbereich.
 (4) Die Ausschreibung ist dem Bundesministerium für Bildung, Wissenschaft und Kultur zu übermitteln.
@@ -842,13 +839,14 @@ Ausschreibung
 (2) Das Vorliegen der Voraussetzungen ist vom zuerkennenden Organ zu beurteilen.
 
 ## § 61
-<!-- {"label":"§ 61","id":"NOR40013596","since":"2001-09-01","amended_by":"BGBl. I Nr. 142/2000"} -->
+<!-- {"label":"§ 61","id":"NOR40044404","since":"2004-01-01","amended_by":"BGBl. I Nr. 75/2003"} -->
 
 Zuerkennung
 § 61. (1) Ein Leistungsstipendium darf die Höhe des allgemeinen Studienbeitrages nach dem Hochschul-Taxengesetz 1972 für zwei Semester nicht unterschreiten und 1 500 Euro nicht überschreiten.
 (2) Die Zuerkennung der Leistungsstipendien erfolgt im Rahmen der Privatwirtschaftsverwaltung auf Grund von Bewerbungen der Studierenden. Auf die Zuerkennung besteht kein Rechtsanspruch.
-(3) An Universitäten und Universitäten der Künste erfolgt die Zuerkennung im selbständigen Wirkungsbereich durch das oberste akademische Kollegialorgan, an in Fakultäten gegliederten Universitäten durch das Fakultätskollegium; an Universitäten, die nach dem Universitätsorganisationsgesetz 1993 - UOG 1993, BGBl. Nr. 805, und an Universitäten der Künste, die nach dem KUOG eingerichtet sind, durch den Studiendekan; an Theologischen Lehranstalten und an Fachhochschul-Studiengängen durch den Leiter der Einrichtung nach Anhörung der an der Einrichtung bestehenden Vertretung der Studierenden.
+(3) Die Zuerkennung der Leistungsstipendien erfolgt durch das für studienrechtliche Angelegenheiten zuständige Organ der Universität, sonst durch den Leiter der Bildungseinrichtung nach Anhörung der an der Einrichtung bestehenden Vertretung der Studierenden. Bei Förderung wissenschaftlicher Arbeiten ist § 66 sinngemäß anzuwenden.
 (4) Die Bewerber sind von der Entscheidung über ihre Bewerbung unverzüglich zu verständigen.
+(5) Die Bildungseinrichtungen haben dem Bundesministerium für Bildung, Wissenschaft und Kultur jährlich einen Bericht über ihre Strategie bei der Leistungsförderung, die Auswahlkriterien sowie über die Zahl und Höhe der vergebenen Leistungsstipendien zu übermitteln.
 
 ## § 62
 <!-- {"label":"§ 62","id":"NOR40010172","since":"2001-09-01","amended_by":"BGBl. I Nr. 76/2000"} -->
@@ -879,13 +877,10 @@ Zuweisung der Förderungsmittel
 (2) Der Bundesminister für Bildung, Wissenschaft und Kultur hat durch Verordnung diese Budgetmittel auf die einzelnen Universitäten, Fakultäten, Universitäten der Künste und Theologischen Lehranstalten nach der Zahl der im abgelaufenen Studienjahr erfolgten Studienabschlüsse österreichischer Studierender aufzuteilen.
 
 ## § 65
-<!-- {"label":"§ 65","id":"NOR40010174","since":"2000-09-01","amended_by":"BGBl. I Nr. 76/2000"} -->
+<!-- {"label":"§ 65","id":"NOR40044407","since":"2004-01-01","amended_by":"BGBl. I Nr. 75/2003"} -->
 
-Ausschreibung
-§ 65. (1) Förderungsstipendien sind auszuschreiben
-- 1. an Universitäten durch den Studiendekan,
-- 2. an Universitäten der Künste durch das oberste Kollegialorgan; an Universitäten der Künste, die nach dem KUOG eingerichtet sind, durch den Studiendekan,
-- 3. an Theologischen Lehranstalten durch den Leiter.
+**Ausschreibung**
+§ 65. (1) Förderungsstipendien sind für jedes Studienjahr durch das für studienrechtliche Angelegenheiten zuständige Organ der Universität, sonst durch den Leiter der Bildungseinrichtung auszuschreiben.
 (2) In der Ausschreibung sind die Studienleistungen, die mindestens erbracht werden müssen, und zumindest ein Termin pro Semester, bis zu dem Bewerbungen um ein Förderungsstipendium abgegeben werden können, anzuführen.
 
 ## § 66
@@ -899,16 +894,14 @@ Ausschreibung
 - 4. die Erfüllung der Ausschreibungsbedingungen.
 
 ## § 67
-<!-- {"label":"§ 67","id":"NOR40010176","since":"2001-09-01","amended_by":"BGBl. I Nr. 76/2000"} -->
+<!-- {"label":"§ 67","id":"NOR40044408","since":"2004-01-01","amended_by":"BGBl. I Nr. 75/2003"} -->
 
-Zuerkennung
+**Zuerkennung**
 § 67. (1) Ein Förderungsstipendium darf für ein Studienjahr 700 Euro nicht unterschreiten und 3 600 Euro nicht überschreiten. Die Zuerkennung der Förderungsstipendien erfolgt im Rahmen der Privatwirtschaftsverwaltung. Auf die Zuerkennung besteht kein Rechtsanspruch.
-(2) Die Zuerkennung der Förderungsstipendien erfolgt
-- 1. an Universitäten durch den Studiendekan,
-- 2. an Universitäten der Künste durch das oberste Kollegialorgan; an Universitäten der Künste, die nach dem KUOG eingerichtet sind, durch den Studiendekan,
-- 3. an Theologischen Lehranstalten durch den Leiter.
+(2) Die Zuerkennung der Förderungsstipendien erfolgt durch das für studienrechtliche Angelegenheiten zuständige Organ der Universität, sonst durch den Leiter der Bildungseinrichtung nach Anhörung der an der Einrichtung bestehenden Vertretung der Studierenden.
 (3) Den Studierenden ist bei Zuerkennung des Förderungsstipendiums aufzutragen, nach Abschluß der geförderten Arbeit dem zuerkennenden Kollegialorgan einen Bericht über die widmungsgemäße Verwendung des Förderungsstipendiums vorzulegen. In der Ausschreibung (§ 65) kann vorgesehen werden, daß bis zu 25% des Förderungsstipendiums erst nach Vorlage des Berichts ausbezahlt werden.
 (4) Die Bewerber sind von der Entscheidung über ihre Bewerbung unverzüglich zu verständigen.
+(5) Die Bildungseinrichtungen haben dem Bundesministerium für Bildung, Wissenschaft und Kultur die Ausschreibung der Förderungsstipendien sowie jährlich einen Bericht über ihre Förderungsstrategie, die Auswahlkriterien sowie über die Zahl und Höhe der vergebenen Förderungsstipendien zu übermitteln.
 
 ## § 68
 <!-- {"label":"§ 68","id":"NOR40010177","since":"2001-09-01","amended_by":"BGBl. I Nr. 76/2000"} -->
@@ -1026,7 +1019,7 @@ Vollziehung
 (2) Die Verordnungen des Bundesministers für Wissenschaft, Forschung und Kunst, BGBl. Nr. 686/1995, und der Bundesministerin für Unterricht und kulturelle Angelegenheiten, BGBl. Nr. 810/1995, treten mit Ablauf des 31. August 1996 außer Kraft.
 
 ## § 78
-<!-- {"label":"§ 78","id":"NOR40044415","since":"2003-09-01","amended_by":"BGBl. I Nr. 75/2003"} -->
+<!-- {"label":"§ 78","id":"NOR40044417","since":"2004-01-01","amended_by":"BGBl. I Nr. 75/2003"} -->
 
 **Inkrafttreten**
 § 78. (1) Dieses Bundesgesetz tritt mit 1. September 1992 in Kraft.
