@@ -397,7 +397,7 @@ Der Beitrag ist von der die Zusatzpensionsleistung auszahlenden Stelle einzubeha
 
 **Beiträge**
 § 26a. (1) Für jeden in § 26 genannten Versicherten ist ein Beitrag zu entrichten, dessen Höhe mit einem Hundertsatz der Beitragsgrundlage (§ 26), höchstens mit 0,5 v. H. dieser Grundlage, durch die Satzung der Versicherungsanstalt öffentlich Bediensteter festzusetzen ist. Der Hundertsatz darf durch die Satzung nicht höher festgesetzt werden, als dies zur Erfüllung der Aufgaben der Unfallversicherung notwendig ist.
-(2) Einen Beitrag in der Höhe von 175 S (Anm. 1) jährlich haben zu entrichten:
+(2) Einen Beitrag in der Höhe von 15,77 € (Anm. 1) jährlich haben zu entrichten:
 - 1. für jeden nach § 1 Abs. 1 Z. 6 versicherten Versicherungsvertreter bzw. jedes nach dieser Bestimmung versicherte Beiratsmitglied die Versicherungsanstalt;
 - 2. für jeden nach § 1 Abs. 1 Z. 10 lit. b versicherten Gemeindevertreter die Gemeinde, deren Gemeindevertretung er angehört;
 - 3. für jeden nach § 1 Abs. 1 Z. 10 lit. b versicherten Ortsvorsteher (Ortsvertreter), sofern er nicht Mitglied der Gemeindevertretung ist, die Gemeinde, in der er tätig ist;
@@ -406,7 +406,19 @@ Der Beitrag ist von der die Zusatzpensionsleistung auszahlenden Stelle einzubeha
 Die angeführten Stellen haben den Beitrag zur Gänze zu tragen.
 (3) An die Stelle des in Abs. 2 genannten Betrages tritt ab 1. Jänner eines jeden Jahres jener Betrag, der sich durch die Erhöhung um den jeweiligen auf eine Dezimalstelle gerundeten Hundertsatz ergibt, um den sich zu diesem Zeitpunkt das Gehalt der Gehaltsstufe 2 der Dienstklasse V nach dem Gehaltsgesetz 1956 einschließlich einer allfälligen Teuerungszulage gegenüber dem vergleichbaren Gehalt am 1. Jänner des vorangegangenen Jahres ändert oder geändert hat. Tritt eine Änderung des genannten Gehaltes am 1. Jänner des in Betracht kommenden Jahres nicht ein, so gilt der zuletzt festgestellte Betrag als Beitrag. § 19 Abs. 6 letzter Satz und § 22 Abs. 6 erster Satz gelten entsprechend.
 (_____________________
-Anm. 1: gemäß BGBl. II Nr. 408/2000 für 2001: 217 S)
+Anm. 1: gemäß BGBl. II Nr. 474/2001 für 2002: 15,90 €
+gemäß BGBl. II Nr. 456/2002 für 2003: 16,23 €
+gemäß BGBl. II Nr. 612/2003 für 2004: 16,70 €
+gemäß BGBl. II Nr. 531/2004 für 2005: 17,08 €
+gemäß BGBl. II Nr. 447/2005 für 2006: 17,54 €
+gemäß BGBl. II Nr. 531/2006 für 2007: 17,96 €
+gemäß BGBl. II Nr. 360/2007 für 2008: 18,44 €
+gemäß BGBl. II Nr. 10/2009 für 2009: 19,09 €
+gemäß BGBl. II Nr. 449/2009 für 2010: 19,30 €
+gemäß BGBl. II Nr. 398/2010 für 2011: 19,51 €
+gemäß BGBl. II Nr. 421/2011 für 2012, mit Ausnahme des Jänners: 20,10 €
+gemäß BGBl. II Nr. 392/2012 für 2013: 20,10 €
+gemäß BGBl. II Nr. 289/2014 für 2015: 20,50 €)
 
 ## § 26b
 <!-- {"label":"§ 26b","id":"NOR12095494","since":"1992-01-01","amended_by":"BGBl. Nr. 679/1991"} -->
@@ -676,7 +688,7 @@ Vergütung für die Mitwirkung an fremden Aufgaben gemäß § 82.
 gewährt werden.
 (3) Mittel der Krankenversicherung können auch zur Förderung und Unterstützung von gemeinnützigen Einrichtungen, die der Verhütung oder Früherkennung von Krankheiten, der Verhütung von Unfällen, ausgenommen Dienstunfälle, der Sicherstellung der Leistung ärztlicher Hilfe oder der Betreuung von Kranken dienen, sowie zur Förderung der Niederlassung von Vertragsärzten (Vertrags-Gruppenpraxen) in medizinisch schlecht versorgten Gebieten und zur Aufrechterhaltung der Praxis in solchen Gebieten verwendet werden, wenn dies der Erfüllung der in den Abs. 1 und 2 genannten Aufgaben dient.
 (4) Mittel der Krankenversicherung können auch zur Erforschung von Krankheits- bzw. Unfallursachen (ausgenommen Dienstunfälle) verwendet werden, wenn dies der Erfüllung der in den Abs. 1 und 2 genannten Aufgaben dient.
-(5) Beim Tod des Versicherten, des sonst nach § 55 Anspruchsberechtigten oder eines Angehörigen (§ 56) kann durch die Satzung nach Maßgabe der finanziellen Leistungsfähigkeit der Versicherungsanstalt ein Zuschuß zu den Bestattungskosten gewährt werden. Dieser Zuschuß kann unter Bedachtnahme auf die wirtschaftlichen Verhältnisse desjenigen, der die Kosten der Bestattung getragen hat, bis zur Höhe von 6 000 S gezahlt werden.
+(5) Beim Tod des Versicherten, des sonst nach § 55 Anspruchsberechtigten oder eines Angehörigen (§ 56) kann durch die Satzung nach Maßgabe der finanziellen Leistungsfähigkeit der Versicherungsanstalt ein Zuschuß zu den Bestattungskosten gewährt werden. Dieser Zuschuß kann unter Bedachtnahme auf die wirtschaftlichen Verhältnisse desjenigen, der die Kosten der Bestattung getragen hat, bis zur Höhe von 436,04 € gezahlt werden.
 
 ## § 52
 <!-- {"label":"§ 52","id":"NOR40017981","since":"2001-04-18","amended_by":"BGBl. I Nr. 33/2001"} -->
@@ -933,7 +945,7 @@ Behandlung durch Personen, die gemäß § 7 des Bundesgesetzes über die Regelun
 **Beziehungen zu den Krankenanstalten**
 § 68. (1) (Grundsatzbestimmung) Für die Regelung der Beziehungen der Versicherungsanstalt zu den landesfondsfinanzierten Krankenanstalten sind die Bestimmungen des § 148 des Allgemeinen Sozialversicherungsgesetzes mit der Maßgabe anzuwenden, daß die Krankenanstalten verpflichtet sind, die gemäß § 66 anspruchsberechtigten Erkrankten in die allgemeine Gebührenklasse aufzunehmen und die Versicherungsanstalt abweichend von § 148 Z 10 dritter Satz des Allgemeinen Sozialversicherungsgesetzes berechtigt ist, vertragliche Vereinbarungen über Leistungen im Sinne des § 59 Abs. 1 zweiter Satz zu treffen.
 (2) (Grundsatzbestimmung) Die Verträge mit anderen als in Abs. 1 genannten Krankenanstalten bedürfen zu ihrer Rechtsgültigkeit der schriftlichen Form und haben insbesondere nähere Bestimmungen über die Einweisung, die Einsichtnahme in alle Unterlagen für die Beurteilung des Krankheitsfalles, wie zB in die Krankengeschichte, Röntgenaufnahmen, Laboratoriumsbefunde, ferner über die ärztliche Untersuchung durch einen von der Versicherungsanstalt beauftragten Facharzt in der Anstalt im Einvernehmen mit dieser zu enthalten.
-(3) Für Verträge gemäß Abs. 2 ist § 149 Abs. 3, 4 und 6 des Allgemeinen Sozialversicherungsgesetzes mit der Maßgabe anzuwenden, daß die Versicherungsanstalt berechtigt ist, vertragliche Vereinbarungen über Leistungen im Sinne des § 59 Abs. 1 zweiter Satz zu treffen und die Höhe der Zahlungen und die Zahlungsbedingungen hiefür festzulegen.
+(3) Für Krankenanstalten nach Abs. 2 ist § 149 Abs. 3, 3a, 3b, 4 und 6 ASVG mit der Maßgabe anzuwenden, dass die Versicherungsanstalt berechtigt ist, vertragliche Vereinbarungen über Leistungen im Sinne des § 59 Abs. 1 zweiter Satz zu treffen und die Höhe der Zahlungen und die Zahlungsbedingungen hiefür festzulegen.
 
 ## § 68a
 <!-- {"label":"§ 68a","id":"NOR40016212","since":"2002-01-01","amended_by":"BGBl. I Nr. 5/2001"} -->
