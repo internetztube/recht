@@ -7673,6 +7673,11 @@ nicht anzuwenden.
 (2) Die §§ 331 Abs. 2 und 554 Abs. 2 treten mit Ablauf des 30. Juni 1997 außer Kraft.
 (3) Für Ansprüche auf Grund von Geburten vor dem 1. Juli 1997 sind die §§ 2 Abs. 2 Z 11, 5 Abs. 2, 122 Abs. 2 Z 3 und 4 und Abs. 3, 176 Abs. 1 Z 8, 227a Abs. 5 Z 1 und Abs. 6, 238 Abs. 2 Z 2 und 447g Abs. 3 Z 1 lit. b weiterhin in der am 30. Juni 1997 geltenden Fassung anzuwenden.
 
+## § 569
+<!-- {"label":"§ 569","id":"NOR12113117","since":"1997-07-04","amended_by":"BGBl. I Nr. 64/1997"} -->
+
+§ 569. Die §§ 70 Abs. 4, 225 Abs. 1 Z 6 und 7, 230 Abs. 2 lit. d, 243 Abs. 1 Z 1 und 420 Abs. 5 Z 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 64/1997 treten mit 1. August 1997 in Kraft.
+
 ## § 570
 <!-- {"label":"§ 570","id":"NOR12113111","since":"1997-07-01","amended_by":"BGBl. I Nr. 61/1997"} -->
 
