@@ -196,16 +196,18 @@ Eine mehrfache Berücksichtigung ein und denselben Zeitraumes ist unzulässig.
 Hat ein Mitglied des Landtages, das im Jahre 1934 dieser Körperschaft angehört hat, infolge politischer oder rassischer Verfolgung (§ 1 des Opferfürsorgegesetzes) den Tod gefunden, so gebühren seinen Hinterbliebenen Versorgungsbezüge unter voller Anrechnung der Zeit vom Ausscheiden aus der Körperschaft im Jahre 1934 bis zum 26. April 1945.
 
 ## § 25
-<!-- {"label":"§ 25","id":"LBG40012423","since":"1972-07-01"} -->
+<!-- {"label":"§ 25","id":"LBG40012427","since":"1977-04-01","amended_by":"LGBl. Nr. 21/1979"} -->
 
 **§ 25**
-Die Bestimmungen der §§ 11, 13, 16 Abs1, 20 Abs. 1, 2, 5 und 6, 21, 23, 27, 28, 32 bis 40, 41 Abs. 1 bis 3 und 42 bis 45 des Pensionsgesetzes 1965 in der für die Landesbeamten jeweils geltenden Fassung sind sinngemäß anzuwenden.
+Die Bestimmungen der §§ 11, 13, 16 Abs. 1, 20 Abs. , 2, 5 und 6, 21, 23, 27, 28, 32 bis 40, 41 Abs. 1 bis 3 und 42 bis 45 des Pensionsgesetzes 1965 in der für die Landesbeamten jeweils geltenden Fassung sind sinngemäß anzuwenden. Sie sinngemäße Anwendung des § 43 Abs. 2 des Pensionsgesetzes 1965 hat mit der Maßgabe zu erfolgen, daß die Bemessungsgrundlage des Todesfallbeitrages der nach den Bestimmungen des § 26 auszuzahlende Ruhebezug zu bilden hat.
 
 ## § 26
-<!-- {"label":"§ 26","id":"LBG40012424","since":"1972-07-01"} -->
+<!-- {"label":"§ 26","id":"LBG40012428","since":"1977-04-01","amended_by":"LGBl. Nr. 21/1979"} -->
 
 **§ 26**
-Auf den Ruhe-(Versorgungs-)bezug nach diesem Artikel sind gleichartige Leistungen des Bundes oder eines Landes, die auf die gleichen Zeiten entfallen, die bei der Ermittlung des Ruhe-(Versorgungs-)bezuges berücksichtigt worden sind, anzurechnen.
+(1) Sind in der nach § 19 Abs. 2 zu berücksichtigenden ruhebezugsfähigen Gesamtzeit Zeiträume enthalten, die auch der Ermittlung von gleichartigen Leistungen nach Vorschriften des Bundes oder eines anderen Bundeslandes (das sind sämtliche pensionsrechtlichen Ansprüche, die auf Grund einer Funktionsausübung als Mitglied des Nationalrates, des Bundesrates, eines anderen Landtages, eines Gemeinderates, eines Gemeindevorstandes oder als Bürgermeister erwachsen sind) zugrunde zu legen sind, so gebühren die nach diesem Artikel in Betracht kommenden Leistungen nur unter der Voraussetzung, daß sie höher sind als die gebührenden (ungekürzten) gleichartigen Leistungen anderer Rechträger.
+(2) Ist eine dem Abs 1 entsprechende Einschränkung in den in Betracht kommenden bundes- oder landesgesetzlichen Vorschriften nicht vorgesehen, so gebühren unter den im Abs. 1 normierten Voraussetzungen die nach diesem Artikel in Betracht kommenden Leistungen nur in dem Ausmaß, um das sie höher sind als die seitens anderer Rechtsträger gebührenden (ungekürzten) gleichartigen Leistungen.
+(3) In Fällen, in denen die sonstigen Voraussetzungen des Abs. 1 zutreffen, jedoch die Leistungen des Landes Burgenland und eines anderen Rechtsträgers in gleicher Höhe gebühren, gebühren die nach diesem Artikel in Betracht kommenden Leistungen nur dann, wenn die zuletzt ausgeübte Funktion die eines Mitgliedes des Burgenländischen Landtages war. Ist eine dieser Bestimmung entsprechende Einschränkung in den in Betracht kommenden bundes- oder landesgesetzlichen Vorschriften nicht vorgesehen, so gebühren in solchen Fällen nach diesem Artikel keine Leistungen.
 
 ## § 27
 <!-- {"label":"§ 27","id":"LBG40012425","since":"1972-07-01"} -->
@@ -239,17 +241,17 @@ Auf den Ruhe-(Versorgungs-)bezug nach diesem Artikel sind gleichartige Leistunge
 Der Ruhebezug beträgt nach Vollendung des siebenten Jahres der Funktionsdauer 50 v.H. des Bezuges nach § 28 Abs. 2 und erhöht sich für jedes weitere Jahr der Funktionsdauer um 5 v.H. dieses Bezuges. Der Ruhebezug darf 80 v.H. des Bezuges nach § 28 Abs. 2 nicht übersteigen.
 
 ## § 31
-<!-- {"label":"§ 31","id":"LBG40012401","since":"1972-07-01"} -->
+<!-- {"label":"§ 31","id":"LBG40012415","since":"1977-04-01","amended_by":"LGBl. Nr. 21/1979"} -->
 
 **§ 31**
 Besteht neben dem Anspruch auf Ruhebezug nach § 28 ein Anspruch auf
 - a) einen Bezug nach § 3 in Verbindung mit § 5 Abs. 1,
 - b) einen Ruhebezug nach § 18,
-- c) Zuwendungen, die für die Tätigkeit als Mitglied der Bundesregierung, als Landeshauptmann oder als Mitglied einer anderen Landesregierung, aus Bundes- oder Landesmitteln gewährt werden,
+- c) Zuwendungen, die für die Tätigkeit als Mitglied des Nationalrates, des bundesrates, eines anderen Landtages, al Mitglied der Bundesregierung, als Landeshauptmann, als Mitglied einer anderen Landesregierung, als Bürgermeister oder als Mitglied eines Gemeinderates oder eines Gemeindevorstandes gewährt werden,
 - d) ein Diensteinkommen oder einen Ruhe-(Versorgungs-)bezug (ausgenommen eine Hilflosenzulage) aus einem Dienstverhältnis zu einer Gebietskörperschaft, zu einem Fonds, zu einer Stiftung oder zu einer Anstalt, die von Organen einer Gebietskörperschaft oder von Personen (Personengemeinschaften) verwaltet werden, die hiezu von Organen dieser Körperschaft bestellt sind,
 - e) ein Einkommen oder einen Ruhegenuß aus der Tätigkeit als Mitglied des Vorstandes oder als Geschäftsführer von Unternehmungen, die Gesellschaften, Unternehmungen oder Betriebe zum Gegenstand haben, die vom Verstaatlichungsgesetz, BGBl. Nr. 168/1946, oder vom zweiten Verstaatlichungsgesetz, BGBl. Nr. 81/1947, erfaßt sind, oder von sonstigen Unternehmungen, bei denen oberste Organe der Vollziehung des Bundes einschließlich der Bundesregierung bzw. oberste Organe der Vollziehung des Landes einschließlich der Landesregierung hinsichtlich von Gesellschaftsorganen ein Bestellungs- oder Bestätigungsrecht ausüben oder an denen der Bund oder das Land Burgenland mit wenigstens 50 v.H. beteiligt ist, sowie aus der Tätigkeit als Mitglied des Generalrates der Österreichischen Nationalbank,
 - f) Vergütungen aus der Tätigkeit als Mitglied des Aufsichtsrates von Unternehmungen der in lit. e) genannten Art, wobei jedoch die Mitgliedschaft zu zwei Aufsichtsräten außer Betracht bleibt,
-- g) wiederkehrende Geldleistungen aus der gesetzlichen Pensions- und Unfallversicherung (ausgenommen ein Hilflosenzuschuß und Pensionsleistungen auf Grund einer freiwilligen Höherversicherung),
+- g) wiederkehrende Geldleistungen aus der gesetzlichen Pensions- und Unfallversicherung (ausgenommen ein Hilflosenzuschuß und Pensionsleistungen auf Grund einer freiwilligen Weiter- oder Höherversicherung),
 - h) einen außerordentlichen Versorgungsgenuß, der im Hinblick auf die Ausübung einer der im § 28 Abs. 1 und 3 genannten Funktionen gewährt wurde,
 so ist der Ruhegenuß nur in dem Ausmaß auszuzahlen, um das die Summe der in lit. a) bis h) genannten Beträge hinter dem Bezug zurückbleibt, der der Bemessung des Ruhebezuges zugrunde gelegt wurde. Für die erforderliche Vergleichsberechnung sind die Bruttobeträge heranzuziehen.
 
@@ -290,11 +292,11 @@ Zeiten, während welcher eine im Artikel 38 L.-VG., LGBl. Nr. 3/1926, genannte P
 (2) Auf die Versorgungsbezüge der Witwe und der Waisen sind die Bestimmungen des § 31 sinngemäß mit der Maßgabe anzuwenden, daß der im § 31 vorgesehenen Vergleichsberechnung bei der Witwe 60 v.H., bei einer Vollwaise 30 v.H. und bei einer Halbwaise 12 v.H. des Bezuges nach § 28 Abs. 2 zugrunde zu legen sind.
 
 ## § 37
-<!-- {"label":"§ 37","id":"LBG40012407","since":"1972-07-01"} -->
+<!-- {"label":"§ 37","id":"LBG40012416","since":"1977-04-01","amended_by":"LGBl. Nr. 21/1979"} -->
 
 **§ 37**
 (1) Bei der in diesem Artikel geregelten Versorgung sind die Bestimmungen der §§ 11, 13, 16 Abs. 1, 20 Abs. 2, 5 und 6, 21, 23, 27, 28, 32 bis 40, 41 Abs. 1 bis 3 und 42 bis 45 des Pensionsgesetzes 1965 in der für die Landesbeamten jeweils geltenden Fassung sinngemäß anzuwenden.
-(2) Die sinngemäße Anwendung des im Abs. 1 angeführten § 20 Abs. 2 des Pensionsgesetzes 1965 hat mit der Maßgabe zu erfolgen, daß das Erfordernis des Vorliegens einer Mindestdauer der Funktionsausübung zu entfallen hat.
+(2) Die sinngemäße Anwendung des im Abs. 1 angeführten § 20 Abs. 2 des Pensionsgesetzes 1965 hat mit der Maßgabe zu erfolgen, daß das Erfordernis des Vorliegens einer Mindestdauer der Funktionsausübung zu entfallen hat. Die sinngemäße Anwendung des § 43 Abs. 2 des Pensionsgesetzes 1965 hat mit der Maßgabe zu erfolgen, daß die Bemessungsgrundlage des Todesfallbeitrages der nach den Bestimmungen des § 31 auszuzahlende Ruhebezug zu bilden hat.
 
 ## § 38
 <!-- {"label":"§ 38","id":"LBG40012408","since":"1972-07-01"} -->
