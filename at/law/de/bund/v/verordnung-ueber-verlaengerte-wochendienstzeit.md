@@ -17,16 +17,6 @@ language_status: "official"
 
 § 1. Die Wochendienstzeit der Beamten des rechtskundigen Dienstes bei den Bundespolizeibehörden und des Dienstzweiges höherer Dienst in Justizanstalten und in der Bewährungshilfe, soweit sie in Justizanstalten im Vollzugsdienst stehen, beträgt 41 Stunden.
 
-## § 2
-<!-- {"label":"§ 2","id":"NOR12096848","since":"1975-01-01"} -->
-
-§ 2. Die Wochendienstzeit der
-- a) zeitverpflichteten Soldaten,
-- b) Berufsoffiziere,
-- c) Beamten und Vertragsbediensteten, die gemäß § 11 des Wehrgesetzes, BGBl. Nr. 181/1955, in der Fassung des Bundesgesetzes BGBl. Nr. 185/1966 zur Ausübung einer Unteroffiziersfunktion herangezogen sind, und
-- d) Personen, die nach § 11a des Wehrgesetzes in der Fassung des Bundesgesetzes BGBl. Nr. 96/1969 in einer Offiziersfunktion verwendet werden,
-beträgt 41 Stunden.
-
 ## § 6
 <!-- {"label":"§ 6","id":"NOR12096849","since":"1975-01-01"} -->
 
