@@ -392,33 +392,9 @@ Mitglied des Nationalrates, des Bundesrates oder eines Landtages war und bei den
 (3) Der Versorgungsbezug eines Hinterbliebenen gebührt von dem dem Ableben des Mitgliedes des Nationalrates oder des Bundesrates folgenden Monatsersten an. Wird der Antrag nicht binnen drei Monaten nach diesem Tag gestellt, gebührt der Versorgungsbezug von dem der Einbringung des Antrages folgenden Monatsersten an.
 
 ## Art. 4 § 29
-<!-- {"label":"Art. 4 § 29","id":"NOR12015325","since":"1995-01-01","amended_by":"BGBl. Nr. 19/1995"} -->
+<!-- {"label":"Art. 4 § 29","id":"NOR40058634","since":"2004-07-01","amended_by":"BGBl. I Nr. 134/2004"} -->
 
-§ 29. (1) Für die Ermittlung der Berechnungsgrundlage des überlebenden Ehegatten gilt § 15 Abs. 1 bis 4 des Pensionsgesetzes 1965 mit der Maßgabe, daß an die Stelle des Ausdrucks „Sterbetag des Beamten'' der Ausdruck „Sterbetag des Mitgliedes des Nationalrates oder des Bundesrates'' tritt.
-(2) Als Berechnungsgrundlage des verstorbenen Mitgliedes des Nationalrates oder des Bundesrates, die der Ermittlung des Versorgungsbezuges des überlebenden Ehegatten zugrunde zu legen ist, gilt der Bezug nach § 25 Abs. 1.
-
-## Art. 4 § 29a
-<!-- {"label":"Art. 4 § 29a","id":"NOR40011005","since":"2000-10-01"} -->
-
-§ 29a. (1) Das Ausmaß des Witwen- und Witwerversorgungsbezuges ergibt sich aus einem Hundertsatz des Ruhebezuges, auf den das Mitglied des Nationalrates oder des Bundesrates am Sterbetag Anspruch gehabt hat oder im Fall der mit Ablauf dieses Tages eingetretenen Unfähigkeit zur weiteren Funktionsausübung gehabt hätte.
-(2) Eine allfällige Kürzung des Ruhebezuges nach § 26 Abs. 1 letzter Satz ist bei der Bemessung des Witwen(Witwer)versorgungsbezuges zu berücksichtigen.
-(3) Zur Ermittlung des Hundertsatzes wird vorerst der Anteil der Berechnungsgrundlage des überlebenden Ehegatten in Prozent an der Berechnungsgrundlage des verstorbenen Mitgliedes des Nationalrates oder des Bundesrates errechnet. Bei einem Anteil von 100% beträgt der Hundertsatz 40. Er erhöht oder vermindert sich für jeden vollen Prozentpunkt des Anteils, der 100 unterschreitet oder übersteigt, um 0,3. Er ist jedoch nach oben hin und mit 60 und nach unten hin mit Null begrenzt.
-(4) § 15b des Pensionsgesetzes 1965 ist anzuwenden.
-(5) Kommen mehrere Berechnungsgrundlagen in Betracht, ist die Summe dieser Berechnungsgrundlagen für die Ermittlung nach Abs. 3 heranzuziehen.
-(6) Abweichend vom Abs. 5 ist in den Fällen, in denen zusätzlich zur Pension aus der gesetzlichen Sozialversicherung eine um diese Pension gekürzte Versorgungsleistung zur Auszahlung gelangt, nur die höhere Berechnungsgrundlage für die Ermittlung nach Abs. 3 heranzuziehen.
-
-## Art. 4 § 29b
-<!-- {"label":"Art. 4 § 29b","id":"NOR40011008","since":"2000-10-01"} -->
-
-§ 29b. (1) Überschreitet in einem Kalendermonat die Summe aus
-- 1. dem eigenen Erwerbseinkommen,
-- 2. einer wiederkehrenden Geldleistung aus der gesetzlichen Pensionsversicherung,
-- 3. einer wiederkehrenden Geldleistung auf Grund der im § 15 Abs. 2 des Pensionsgesetzes 1965 genannten Vorschriften und
-- 4. dem Witwen-(Witwer)Versorgungsbezug
-des überlebenden Ehegatten das 60fache der jeweiligen Höchstbeitragsgrundlage nach § 45 ASVG, so ist - solange diese Voraussetzung zutrifft - der Hundertsatz des Witwen-(Witwer)Versorgungsgenusses so weit zu vermindern, dass die Summe der in Z 1 bis 4 genannten Einkünfte das 60fache der jeweiligen Höchstbeitragsgrundlage nicht überschreitet. Der so ermittelte Hundertsatz ist nach unten hin mit Null begrenzt.
-(2) Die Verminderung des Witwen-(Witwer)Versorgungsgenusses nach Abs. 1 erfolgt ab dem Beginn des Monats, in dem die Voraussetzungen für die Verminderung vorliegen. Ändert sich die Höhe der in Abs. 1 Z 1 bis 3 genannten Einkünfte, so ist diese Änderung bereits in dem Monat, in dem die Änderung eingetreten ist, zu berücksichtigen.
-(3) Wären nach den Abs. 1 und 2 zwei oder mehrere Witwen-(Witwer)Versorgungsbezüge oder solchen Bezügen entsprechende Leistungen zu vermindern, so ist mit der Verminderung immer beim betraglich geringsten Witwen-(Witwer)Versorgungsbezug zu beginnen.
-(4) Als Erwerbseinkommen im Sinne des Abs. 1 Z 1 gelten die in § 1 Z 4 lit. a bis c des Teilpensionsgesetzes, BGBl. I Nr. 138/1997, genannten Einkünfte.
+§ 29. Bei der Bemessung des Witwen- und Witwerversorgungsbezuges nach § 28 sind die §§ 15 bis 15c des Pensionsgesetzes 1965 mit der Maßgabe anzuwenden, dass das verstorbene Mitglied des Nationalrates oder des Bundesrates an die Stelle des verstorbenen Beamten oder der verstorbenen Beamtin tritt.
 
 ## Art. 4 § 29c
 <!-- {"label":"Art. 4 § 29c","id":"NOR40011006","since":"2000-10-01","amended_by":"BGBl. I Nr. 97/2000"} -->
@@ -455,7 +431,7 @@ des Ruhebezuges, der der ruhegenußfähigen Gesamtzeit des Mitgliedes des Nation
 (2) Zeiträume der früheren Funktionsausübung als Mitglied des Nationalrates oder des Bundesrates, für die Beiträge einem Land überwiesen worden sind, sind nach Beendigung einer neuerlichen Funktionsausübung als Mitglied des Nationalrates oder des Bundesrates nur dann bei der Ermittlung des Ruhe-(Versorgungs-)bezuges zu berücksichtigen, wenn die überwiesenen Beiträge dem Bund vom Land rückerstattet werden.
 
 ## Art. 5 § 34
-<!-- {"label":"Art. 5 § 34","id":"NOR40011010","since":"2000-10-01","amended_by":"BGBl. I Nr. 97/2000"} -->
+<!-- {"label":"Art. 5 § 34","id":"NOR40089068","since":"2004-07-01","amended_by":"BGBl. I Nr. 53/2007"} -->
 
 Artikel V
 § 34. (1) Dem Bundespräsidenten gebührt nach Beendigung seiner Amtstätigkeit, solange er weder eine öffentliche Amtstätigkeit ausübt noch einer Erwerbstätigkeit nachgeht, ein Ruhebezug im Ausmaß von 80 v. H. seines Bezuges.
@@ -551,16 +527,15 @@ so ist der Ruhebezug nur in dem Ausmaß auszuzahlen, um das die Summe der in lit
 (Anm.: Abs. 4 aufgehoben durch Art. I Z 12 BG BGBl. Nr. 351/1981)
 
 ## Art. 6 § 42
-<!-- {"label":"Art. 6 § 42","id":"NOR12007590","since":"1972-07-01"} -->
+<!-- {"label":"Art. 6 § 42","id":"NOR40089069","since":"2004-07-01","amended_by":"BGBl. I Nr. 53/2007"} -->
 
 § 42. (1) Den Hinterbliebenen eines obersten Organs im Sinne des § 35 Abs. 1 gebühren auf Antrag monatliche Versorgungsbezüge, wenn das oberste Organ am Sterbetag Anspruch auf Ruhebezug gehabt hat oder im Falle der mit Ablauf dieses Tages eingetretenen Unfähigkeit zur weiteren Funktionsausübung gehabt hätte.
 (2) Die Bestimmungen des § 28 Abs. 2 und 3 gelten entsprechend.
 
 ## Art. 6 § 43
-<!-- {"label":"Art. 6 § 43","id":"NOR40011014","since":"2000-10-01","amended_by":"BGBl. I Nr. 97/2000"} -->
+<!-- {"label":"Art. 6 § 43","id":"NOR40058638","since":"2004-07-01","amended_by":"BGBl. I Nr. 134/2004"} -->
 
-§ 43. (1) Auf das Ausmaß des Witwen- und Witwerversorgungsbezuges und des Waisenversorgungsbezuges sind die §§ 29 bis 29c mit folgenden Maßgaben anzuwenden:
-1. Als Berechnungsgrundlage des verstorbenen obersten Organs gilt der Bezug nach § 35 Abs. 2. 2. Als Ruhebezug gilt der Ruhebezug des obersten Organs.
+§ 43. (1) Bei der Bemessung des Witwen- und Witwerversorgungsbezuges nach § 42 sind die §§ 15 bis 15c des Pensionsgesetzes 1965 mit der Maßgabe anzuwenden, dass das verstorbene oberste Organ an die Stelle des verstorbenen Beamten oder der verstorbenen Beamtin tritt.
 (2) Auf die Versorgungsbezüge des überlebenden Ehegatten und der Waisen ist § 38 mit der Maßgabe anzuwenden, daß bei der im § 38 vorgesehenen Vergleichsberechnung jener Hundertsatz des Bezuges nach § 35 Abs. 2 zugrunde zu legen ist, der dem Hundertsatz des nach Abs. 1 bemessenen Versorgungsbezuges entspricht.
 
 ## Art. 6 § 44
@@ -627,33 +602,9 @@ der Bemessungsgrundlage.
 (3) Der Versorgungsbezug eines Hinterbliebenen gebührt ab dem dem Ableben des Mitgliedes des Europäischen Parlaments folgenden Monatsersten. Wird der Antrag nicht binnen drei Monaten nach diesem Tag gestellt, gebührt der Versorgungsbezug ab dem der Einbringung des Antrages folgenden Monatsersten.
 
 ## Art. 6 § 44f
-<!-- {"label":"Art. 6 § 44f","id":"NOR12015337","since":"1995-01-01","amended_by":"BGBl. Nr. 19/1995"} -->
+<!-- {"label":"Art. 6 § 44f","id":"NOR40058641","since":"2004-07-01","amended_by":"BGBl. I Nr. 134/2004"} -->
 
-§ 44f. (1) Für die Ermittlung der Berechnungsgrundlage des überlebenden Ehegatten gilt § 15 Abs. 1 bis 4 des Pensionsgesetzes 1965 mit der Maßgabe, daß an die Stelle des Ausdrucks „Sterbetag des Beamten” der Ausdruck „Sterbetag des Mitgliedes des Europäischen Parlaments” tritt.
-(2) Als Berechnungsgrundlage des verstorbenen Mitgliedes des Europäischen Parlaments, die der Ermittlung des Versorgungsbezuges des überlebenden Ehegatten zugrunde zu legen ist, gilt der Bezug nach § 44b Abs. 1.
-
-## Art. 6 § 44g
-<!-- {"label":"Art. 6 § 44g","id":"NOR40011023","since":"2000-10-01"} -->
-
-§ 44g. (1) Das Ausmaß des Witwen- und Witwerversorgungsbezuges ergibt sich aus einem Hundertsatz des Ruhebezuges, auf den das Mitglied des Europäischen Parlaments am Sterbetag Anspruch gehabt hat oder im Fall der mit Ablauf dieses Tages eingetretenen Unfähigkeit zur weiteren Funktionsausübung gehabt hätte.
-(2) Eine allfällige Kürzung des Ruhebezuges nach § 44c Abs. 1 letzter Satz ist bei der Bemessung des Witwen(Witwer)versorgungsbezuges zu berücksichtigen.
-(3) Zur Ermittlung des Hundertsatzes wird vorerst der Anteil der Berechnungsgrundlage des überlebenden Ehegatten in Prozent an der Berechnungsgrundlage des verstorbenen Mitgliedes des Europäischen Parlaments errechnet. Bei einem Anteil von 100% beträgt der Hundertsatz 40. Er erhöht oder vermindert sich für jeden vollen Prozentpunkt des Anteils, der 100 unterschreitet oder übersteigt, um 0,3. Er ist jedoch nach oben hin mit 60 und nach unten hin mit Null begrenzt.
-(4) § 15b des Pensionsgesetzes 1965 ist anzuwenden.
-(5) Kommen mehrere Berechnungsgrundlagen in Betracht, ist die Summe dieser Berechnungsgrundlagen für die Ermittlung nach Abs. 3 heranzuziehen.
-(6) Abweichend vom Abs. 5 ist in den Fällen, in denen zusätzlich zur Pension aus der gesetzlichen Sozialversicherung eine um diese Pension gekürzte Versorgungsleistung zur Auszahlung gelangt, nur die höhere Berechnungsgrundlage für die Ermittlung nach Abs. 3 heranzuziehen.
-
-## Art. 6 § 44h
-<!-- {"label":"Art. 6 § 44h","id":"NOR40011031","since":"2000-10-01"} -->
-
-§ 44h. (1) Überschreitet in einem Kalendermonat die Summe aus
-- 1. dem eigenen Erwerbseinkommen,
-- 2. einer wiederkehrenden Geldleistung aus der gesetzlichen Pensionsversicherung,
-- 3. einer wiederkehrenden Geldleistung auf Grund der im § 15 Abs. 2 des Pensionsgesetzes 1965 genannten Vorschriften und
-- 4. dem Witwen-(Witwer)Versorgungsbezug
-des überlebenden Ehegatten das 60fache der jeweiligen Höchstbeitragsgrundlage nach § 45 ASVG, so ist - solange diese Voraussetzung zutrifft - der Hundertsatz des Witwen-(Witwer)Versorgungsgenusses so weit zu vermindern, dass die Summe der in Z 1 bis 4 genannten Einkünfte das 60fache der jeweiligen Höchstbeitragsgrundlage nicht überschreitet. Der so ermittelte Hundertsatz ist nach unten hin mit Null begrenzt.
-(2) Die Verminderung des Witwen-(Witwer)Versorgungsgenusses nach Abs. 1 erfolgt ab dem Beginn des Monats, in dem die Voraussetzungen für die Verminderung vorliegen. Ändert sich die Höhe der in Abs. 1 Z 1 bis 3 genannten Einkünfte, so ist diese Änderung bereits in dem Monat, in dem die Änderung eingetreten ist, zu berücksichtigen.
-(3) Wären nach den Abs. 1 und 2 zwei oder mehrere Witwen-(Witwer)Versorgungsbezüge oder solchen Bezügen entsprechende Leistungen zu vermindern, so ist mit der Verminderung immer beim betraglich geringsten Witwen-(Witwer)Versorgungsbezug zu beginnen.
-(4) Als Erwerbseinkommen im Sinne des Abs. 1 Z 1 gelten die in § 1 Z 4 lit. a bis c des Teilpensionsgesetzes genannten Einkünfte.
+§ 44f. Bei der Bemessung des Witwen- und Witwerversorgungsbezuges nach § 44e sind die §§ 15 bis 15c des Pensionsgesetzes 1965 mit der Maßgabe anzuwenden, dass das verstorbene Mitglied des Europäischen Parlaments an die Stelle des verstorbenen Beamten oder der verstorbenen Beamtin tritt.
 
 ## Art. 6 § 44i
 <!-- {"label":"Art. 6 § 44i","id":"NOR40011025","since":"2000-10-01","amended_by":"BGBl. I Nr. 97/2000"} -->
@@ -808,9 +759,13 @@ Für diese obersten Organe gelten aber folgende Bestimmungen:
 § 49b. Auf Versorgungsbezüge für Hinterbliebene, die schon vor dem 1. Jänner 1995 Anspruch auf Versorgungsbezug erworben haben, sind die am 31. Dezember 1994 geltenden Bestimmungen über die Versorgungsbezüge weiterhin und § 62a Abs. 2 des Pensionsgesetzes 1965 anzuwenden.
 
 ## Art. 7 § 49c
-<!-- {"label":"Art. 7 § 49c","id":"NOR12015580","since":"1997-01-01","amended_by":"BGBl. Nr. 392/1996"} -->
+<!-- {"label":"Art. 7 § 49c","id":"NOR40058644","since":"2004-07-01","amended_by":"BGBl. I Nr. 134/2004"} -->
 
-§ 49c. § 23j ist nur auf Personen anzuwenden, die am 31. Dezember 1996 noch keine Anwartschaft auf Pensionsversorgung nach Art. IV bis VIa dieses Bundesgesetzes erworben haben.
+§ 49c. (1) § 23j ist nur auf Personen anzuwenden, die am 31. Dezember 1996 noch keine Anwartschaft auf Pensionsversorgung nach Art. IV bis VIa dieses Bundesgesetzes erworben haben.
+(2) Die §§ 29, 34 Abs. 3, 43 Abs. 1 und 44f in der Fassung des Bundesgesetzes BGBl. I Nr. 134/2004 sind bei der Bemessung von Witwen- und Witwerversorgungsbezügen, die ab 1. Juli 2004 gebühren, anzuwenden.
+(3) Bei der Bemessung von Witwen- und Witwerversorgungsbezügen nach Todesfällen, die im Zeitraum von 1. Juni 2004 bis 30. November 2004 eintreten, sind die §§ 29 bis 29b, 34 Abs. 3, 43 Abs. 1 und 44f bis 44h, jeweils in der bis zum 30. Juni 2004 geltenden Fassung, weiter anzuwenden, sofern
+- 1. bei der Bemessung des Witwen- und Witwerversorgungsbezuges ausschließlich Berechnungsgrundlagen nach § 29 Abs. 2, § 34 Abs. 3 Z 1, § 43 Abs. 1 Z 1 oder § 44f Abs. 2 dieses Bundesgesetzes oder nach § 15 Abs. 1 Z 2, Abs. 1a Z 2 oder Abs. 2 des Pensionsgesetzes 1965, jeweils in der bis zum 30. Juni 2004 geltenden Fassung, heranzuziehen sind, und
+- 2. der Witwen- und Witwerversorgungsbezug erstmals vor dem 1. Jänner 2005 gebührt.
 
 ## Art. 8 § 49d
 <!-- {"label":"Art. 8 § 49d","id":"NOR12016238","since":"1997-08-01","amended_by":"BGBl. I Nr. 64/1997"} -->
