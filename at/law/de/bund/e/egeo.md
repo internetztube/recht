@@ -211,12 +211,6 @@ Sofern sich anläßlich einer Exekutionsführung die Bestellung eines gemeinsame
 **Artikel XXV.**
 Die Exekution auf Anteile an dem Vermögen einer zum Bergbaubetriebe gegründeten Gewerkschaft (Kuxe) ist nach den Vorschriften über die Exekution auf körperliche bewegliche Sachen durchzuführen.
 
-## Art. 26
-<!-- {"label":"Art. 26","id":"NOR12025280","since":"1955-06-11"} -->
-
-**Artikel XXVI.**
-(Anm.: Aufgehoben durch § 137 Abs. 2 Z 11 des Allgemeinen Grundbuchsgesetzes 1955, BGBl. Nr. 39/1955)
-
 ## Art. 27
 <!-- {"label":"Art. 27","id":"NOR12025281","since":"1953-01-18"} -->
 
