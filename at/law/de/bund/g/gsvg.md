@@ -854,7 +854,7 @@ Die im § 1 Z 4 lit. c des Teilpensionsgesetzes, BGBl. I Nr. 138/1997, genannten
 <!-- {"label":"§ 61a","id":"NOR40022467","since":"2000-10-01","amended_by":"BGBl. I Nr. 100/2001"} -->
 
 **Zusammentreffen eines Pensionsanspruches aus eigener Pensionsversicherung mit einem Anspruch auf Krankengeld aus der Allgemeinen Sozialversicherung**
-§ 61a. Trifft ein Pensionsanspruch aus eigener Pensionsversicherung, ausgenommen ein Anspruch auf Teilpension, mit einem Anspruch auf Krankengeld zusammen, so ruht der Pensionsanspruch für die weitere Dauer des Krankengeldanspruches mit dem Betrag des Krankengeldes. Das Ruhen des Pensionsanspruches tritt auch dann ein, wenn während der Dauer der Verwirkung (§ 88 Abs. 1 des Allgemeinen Sozialversicherungsgesetzes) oder Versagung (§ 142 des Allgemeinen Sozialversicherungsgesetzes) des Krankengeldanspruches die Pension anfällt oder wieder auflebt.
+§ 61a. Trifft ein Pensionsanspruch aus eigener Pensionsversicherung, ausgenommen ein Anspruch auf Teilpension oder auf Alterspension, mit einem Anspruch auf Krankengeld zusammen, so ruht der Pensionsanspruch für die weitere Dauer des Krankengeldanspruches mit dem Betrag des Krankengeldes. Das Ruhen des Pensionsanspruches tritt auch dann ein, wenn während der Dauer der Verwirkung (§ 88 Abs. 1 des Allgemeinen Sozialversicherungsgesetzes) oder Versagung (§ 142 des Allgemeinen Sozialversicherungsgesetzes) des Krankengeldanspruches die Pension anfällt oder wieder auflebt.
 
 ## § 62
 <!-- {"label":"§ 62","id":"NOR12113563","since":"2000-01-01","amended_by":"BGBl. I Nr. 139/1997"} -->
