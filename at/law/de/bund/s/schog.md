@@ -151,6 +151,20 @@ Die öffentlichen Akademien für Sozialarbeit sind als „Bundesakademien für S
 (1) Für jede Berufspädagogische Akademie sind ein Direktor, die erforderlichen Abteilungsvorstände und die erforderlichen Lehrer zu bestellen. Für die Bestellung von Lehrbeauftragten sind die Bestimmungen des § 123 Abs. 2 anzuwenden.
 (2) Die Bestimmung des § 42 Abs. 3 findet Anwendung.
 
+## § 118
+<!-- {"label":"§ 118","id":"NOR12118529","since":"1978-09-01","amended_by":"BGBl. Nr. 323/1975"} -->
+
+**Abschnitt IV.**
+**Pädagogische Akademien.**
+**§ 118. Aufgabe der Pädagogischen Akademien**
+Die Pädagogischen Akademien haben die Aufgabe, aufbauend auf dem Bildungsgut einer höheren Schule, Volksschullehrer, Hauptschullehrer, Sonderschullehrer und Lehrer für Polytechnische Lehrgänge heranzubilden, die nach Berufsgesinnung, Berufswissen und Berufskönnen geeignet sind, die Aufgaben des Lehrberufes zu erfüllen. Ferner können die Pädagogischen Akademien entsprechend den unterrichtlichen Erfordernissen pädagogische Tatsachenforschung betreiben.
+
+## § 121
+<!-- {"label":"§ 121","id":"NOR12118532","since":"1978-09-01"} -->
+
+§ 121. Aufnahmsvoraussetzungen
+Voraussetzung für die Aufnahme in eine Pädagogische Akademie ist die erfolgreiche Ablegung der Reifeprüfung einer höheren Schule. Ferner ist die körperliche Eignung für die Ausbildung an der Pädagogischen Akademie nachzuweisen.
+
 ## § 130
 <!-- {"label":"§ 130","id":"NOR12118542","since":"1962-08-09"} -->
 
