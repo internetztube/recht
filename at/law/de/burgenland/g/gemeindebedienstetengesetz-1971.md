@@ -36,7 +36,7 @@ Die Gemeinden und Gemeindeverbände (III. Teil) haben ihre in diesem Gesetz gere
 
 **§ 3**
 **Anwendung anderer landesgesetzlicher Vorschriften**
-Soweit dieser Teil des Gesetzes nicht anderes bestimmt, sind auf die Gemeindebeamten die für das Dienstrecht, einschließlich des Besoldungs- und Pensionsrechtes der Landesbeamten maßgebenden Gesetze in der jeweils geltenden Fassung sinngemäß anzuwenden. Die Bestimmungen über die Dienstbeurteilung sind nicht anzuwenden.
+Soweit dieser Teil des Gesetzes nicht anderes bestimmt, sind auf die Gemeindebeamten die für das Dienstrecht, einschließlich des Besoldungs- und Pensionsrechtes der Landesbeamten maßgebenden Gesetze in der jeweils geltenden Fassung sinngemäß anzuwenden. Die Bestimmungen über die Leistungsfeststellung sind nicht anzuwenden.
 
 ## § 4
 <!-- {"label":"§ 4","id":"LBG12006042","since":"1972-01-01"} -->
