@@ -195,7 +195,7 @@ nachweislich verhindert, so hat er Anspruch auf Fortzahlung des Entgelts bis zum
 § 18. Gesetzliche Vorschriften, Kollektivverträge, Arbeits- (Dienst)ordnungen, Betriebsvereinbarungen oder Arbeitsverträge, die den Anspruch auf Pflegefreistellung im Sinne des § 16 günstiger regeln, bleiben insoweit unberührt.
 
 ## § 19
-<!-- {"label":"§ 19","id":"NOR40009489","since":"2000-07-08","amended_by":"BGBl. I Nr. 44/2000"} -->
+<!-- {"label":"§ 19","id":"NOR40022537","since":"2001-08-08","amended_by":"BGBl. I Nr. 98/2001"} -->
 
 **Inkrafttreten**
 § 19. (1) § 16 dieses Bundesgesetzes in der Fassung des Bundesgesetzes BGBl. Nr. 833/1992 tritt mit 1. Jänner 1993 in Kraft.
@@ -205,6 +205,7 @@ nachweislich verhindert, so hat er Anspruch auf Fortzahlung des Entgelts bis zum
 (5) § 10 samt Überschrift in der Fassung des Bundesgesetzes BGBl. I Nr. 44/2000 tritt mit 1. Jänner 2001 in Kraft und gilt ab dem Urlaubsjahr, das nach dem 31. Dezember 2000 beginnt.
 (6) § 9 samt Überschrift tritt mit Ablauf des 31. Dezember 2000 außer Kraft, ausgenommen für jenes Urlaubsjahr, das vor dem 1. Jänner 2001 begonnen hat.
 (7) § 16 Abs. 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 44/2000 tritt mit 1. Oktober 2000 in Kraft. Bis zum 30. September 2000 entstandene Erstattungsansprüche nach § 16 Abs. 2 letzter Satz richten sich nach den Bestimmungen des Abschnittes 2 des Entgeltfortzahlungsgesetzes, BGBl. Nr. 399/ 1974, in der Fassung BGBl. I Nr. 44/2000.
+(8) § 13 in der Fassung des Bundesgesetzes BGBl. I Nr. 98/2001 tritt mit 1. Jänner 2002 in Kraft und ist auf Sachverhalte anzuwenden, die sich nach dem 31. Dezember 2001 ereignen.
 
 ## Art. 8
 <!-- {"label":"Art. 8","id":"NOR12097996","since":"1976-08-04"} -->
@@ -228,15 +229,12 @@ ferner, insoweit nicht die Länder gemäß Art. 21 B VG zur Regelung zuständig 
 Durch Kollektivvertrag kann vorgesehen werden, dass ein Arbeitsverhältnis, welches dem Kollektivvertrag für Arbeiter im Gastgewerbe oder dem Kollektivvertrag für Angestellte im Gastgewerbe unterliegt, durch einen am Ende des Arbeitsverhältnisses zu verbrauchenden Teil des im laufenden Urlaubsjahr erworbenen Urlaubsanspruchs zu verlängern ist. Dieser Teil hat die Hälfte dieses Urlaubsanspruchs, höchstens jedoch sieben Werktage zu betragen.
 
 ## Art. 10
-<!-- {"label":"Art. 10","id":"NOR40014740","since":"2001-01-10","amended_by":"BGBl. I Nr. 7/2001"} -->
+<!-- {"label":"Art. 10","id":"NOR40022538","since":"2001-08-08","amended_by":"BGBl. I Nr. 98/2001"} -->
 
 **Artikel X**
 **Wirksamkeitsbeginn und Vollziehung**
 (1) Es treten in Kraft: § 6 des Artikels I mit 1. Jänner 1978; die übrigen Bestimmungen mit 1. Jänner 1977.
 (1a) § 10a des Art. I in der Fassung des Bundesgesetzes BGBl. Nr. 473/1992 tritt mit 1. Jänner 1993 in Kraft. Ansprüche auf Zusatzurlaub können ab Beginn des Urlaubsjahres erworben werden, in das der 1. Jänner 1993 fällt.
 (1b) Artikel IX in der Fassung des Bundesgesetzes BGBl. I Nr. 7/2001 tritt mit 1. Jänner 2001 in Kraft.
-(2) Mit der Vollziehung dieses Bundesgesetzes sind betraut
-- 1. hinsichtlich des § 11 der Bundesminister für Justiz;
-- 2. hinsichtlich der §§ 8 und 13, soweit sie für Arbeitnehmer in Betrieben gelten, welche der bergbehördlichen Aufsicht unterstehen, der Bundesminister für Handel, Gewerbe und Industrie im Einvernehmen mit dem Bundesminister für soziale Verwaltung;
-- 3. hinsichtlich aller anderen Bestimmungen und bezüglich aller anderen Arbeitnehmer der Bundesminister für soziale Verwaltung.
+(2) Mit der Vollziehung dieses Bundesgesetzes ist der Bundesminister für Wirtschaft und Arbeit betraut.
 (3) Verordnungen auf Grund der Bestimmungen dieses Bundesgesetzes können bereits von dem seiner Kundmachung folgenden Tag an erlassen werden. Diese Verordnungen dürfen frühestens mit dem in Abs. 1 bezeichneten Zeitpunkt in Kraft gesetzt werden.

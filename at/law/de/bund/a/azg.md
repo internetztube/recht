@@ -543,13 +543,13 @@ Aufzeichnungs- und Auskunftspflicht
 (7) In der Abrechnung gemäß § 78 Abs. 5 EStG 1988 sind die geleisteten Überstunden auszuweisen.
 
 ## § 27
-<!-- {"label":"§ 27","id":"NOR12117224","since":"2000-01-01","amended_by":"BGBl. I Nr. 88/1999"} -->
+<!-- {"label":"§ 27","id":"NOR40022272","since":"2001-08-08","amended_by":"BGBl. I Nr. 98/2001"} -->
 
-Behördenzuständigkeit und Verfahrensvorschriften
-§ 27. (1) Die nach den Bestimmungen dieses Bundesgesetzes den Arbeitsinspektoraten zustehenden Aufgaben und Befugnisse sind in den vom Wirkungsbereich der Arbeitsinspektion ausgenommenen Betrieben von den zur Wahrung des Arbeitnehmerschutzes sonst berufenen Behörden wahrzunehmen.
+**Behördenzuständigkeit und Verfahrensvorschriften**
+§27. (1) Die nach den Bestimmungen dieses Bundesgesetzes den Arbeitsinspektoraten zustehenden Aufgaben und Befugnisse sind in den vom Wirkungsbereich der Arbeitsinspektion ausgenommenen Betrieben von den zur Wahrung des Arbeitnehmerschutzes sonst berufenen Behörden wahrzunehmen.
 (2) Bescheide nach den Bestimmungen dieses Bundesgesetzes sind zu widerrufen, wenn die entsprechenden Voraussetzungen weggefallen sind.
-(3) Über Berufungen gegen Bescheide der Arbeitsinspektorate entscheidet der Bundesminister für Arbeit, Gesundheit und Soziales, gegen Bescheide einer Berghauptmannschaft der Bundesminister für wirtschaftliche Angelegenheiten.
-(4) Meldungen nach §§ 7 Abs. 4, 11 Abs. 8, 17 Abs. 4 und § 20 Abs. 2 sind von Stempel- und Rechtsgebühren des Bundes befreit.
+(3) Über Berufungen gegen Bescheide der Arbeitsinspektorate entscheidet der Bundesminister für Arbeit, Gesundheit und Soziales.
+(4) Meldungen nach §§7 Abs.4, 11 Abs.8, 17 Abs.4 und §20 Abs.2 sind von Stempel- und Rechtsgebühren des Bundes befreit.
 
 ## § 28
 <!-- {"label":"§ 28","id":"NOR12117225","since":"2000-01-01","amended_by":"BGBl. I Nr. 88/1999"} -->
@@ -657,7 +657,7 @@ S. 415/1944.
 - 3. Die durch Bescheid des Bundesministers für Arbeit, Gesundheit und Soziales gemäß § 17 Abs. 4 in der Fassung vor den Änderungen durch das Bundesgesetz BGBl. I Nr. 46/1997 zugelassenen Nachweise gelten als geeigneter Nachweis im Sinne des § 17 Abs. 4. Eine Übermittlung an das Arbeitsinspektorat gemäß § 17 Abs. 4 vierter Satz kann entfallen.
 
 ## § 33
-<!-- {"label":"§ 33","id":"NOR40008475","since":"2000-07-01","amended_by":"BGBl. I Nr. 37/2000"} -->
+<!-- {"label":"§ 33","id":"NOR40022276","since":"2001-08-08","amended_by":"BGBl. I Nr. 98/2001"} -->
 
 Inkrafttreten und Vollziehung
 § 33. (1) Dieses Bundesgesetz tritt, soweit im folgenden nicht anderes bestimmt wird, am 5. Jänner 1970 in Kraft.
@@ -672,14 +672,14 @@ Inkrafttreten und Vollziehung
 (1i) § 9 Abs. 4 und 5, in der Fassung des Bundesgesetzes BGBl. I Nr. 46/1997, treten mit 1. Jänner 1998 in Kraft.
 (1j) § 9 Abs. 2, 3 und 5, § 19a, § 20 Abs. 1, § 27 Abs. 4 und § 28 Abs. 1 Z 1 bis 8, in der Fassung des Bundesgesetzes BGBl. I Nr. 88/1999 treten mit 1. Jänner 2000 in Kraft.
 (1k) § 1 Abs. 2 Z 5 und § 19 in der Fassung des Bundesgesetzes BGBl. I Nr. 37/2000 treten mit 1. Juli 2000 in Kraft.
+(1l) § 28 Abs. 1 bis 1b in der Fassung des Bundesgesetzes BGBl. I Nr. 98/2001 tritt mit 1. Jänner 2002 in Kraft.
 (2) Die Bestimmung des § 12 Abs. 3 betreffend die ununterbrochene Wochenruhe tritt mit der gemäß § 12 Abs. 4 zu erlassenden Verordnung in Kraft.
 (3) (Anm.: aufgehoben durch BGBl. I Nr. 46/1997)
 (4) Mit der Vollziehung dieses Bundesgesetzes sind betraut:
-- a) hinsichtlich der Arbeitnehmer in Betrieben, die der bergbehördlichen Aufsicht unterstehen, der Bundesminister für wirtschaftliche Angelegenheiten im Einvernehmen mit dem Bundesminister für Arbeit, Gesundheit und Soziales;
-- b) hinsichtlich der Arbeitnehmer in Betrieben, die dem Verkehrs-Arbeitsinspektionsgesetz unterliegen, der Bundesminister für Wissenschaft und Verkehr im Einvernehmen mit dem Bundesminister für Arbeit, Gesundheit und Soziales;
-- c) hinsichtlich aller anderen Arbeitnehmer der Bundesminister für Arbeit, Gesundheit und Soziales;
-- d) hinsichtlich § 26 Abs. 7 und § 27 Abs. 4 der Bundesminister für Finanzen;
-- e) Hinsichtlich des Abschnittes 6a der Bundesminister für Arbeit, Gesundheit und Soziales;
-- f) hinsichtlich des § 15c Abs. 2 der Bundesminister für Justiz;
-- g) hinsichtlich des § 15e Abs. 2 die Bundesregierung.
-(5) Die in Abs. 4 lit. a bis c genannten Bundesminister sind auch mit der Vollziehung der Verordnung (EWG) Nr. 3820/85 und der Verordnung (EWG) Nr. 3821/85 betraut.
+- a) hinsichtlich der Arbeitnehmer in Betrieben, die dem Verkehrs-Arbeitsinspektionsgesetz unterliegen, der Bundesminister für Wissenschaft und Verkehr im Einvernehmen mit dem Bundesminister für Arbeit, Gesundheit und Soziales;
+- b) hinsichtlich aller anderen Arbeitnehmer der Bundesminister für Arbeit, Gesundheit und Soziales;
+- c) hinsichtlich § 26 Abs. 7 und § 27 Abs. 4 der Bundesminister für Finanzen;
+- d) Hinsichtlich des Abschnittes 6a der Bundesminister für Arbeit, Gesundheit und Soziales;
+- e) hinsichtlich des § 15c Abs. 2 der Bundesminister für Justiz;
+- f) hinsichtlich des § 15e Abs. 2 die Bundesregierung.
+(5) Die in Abs. 4 lit. a und b genannten Bundesminister sind auch mit der Vollziehung der Verordnung (EWG) Nr. 3820/85 und der Verordnung (EWG) Nr. 3821/85 betraut.

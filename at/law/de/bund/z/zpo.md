@@ -546,9 +546,9 @@ geboten ist oder es nach der Lage des Falles erforderlich erscheint, die vorläu
 (4) Erklärt das Gericht die Verfahrenshilfe für erloschen oder entzieht es sie, so bleibt der bestellte Rechtsanwalt noch bis zum Eintritt der Rechtskraft des Beschlusses berechtigt und verpflichtet, für die Partei zu handeln, soweit dies nötig ist, um sie vor Rechtsnachteilen zu schützen. Die Zustellung des Beschlusses, womit das Gericht die Verfahrenshilfe für erloschen erklärt oder entzieht, an den Rechtsanwalt unterbricht den Lauf der Frist zur Beantwortung der Klage bzw. Erhebung von Rechtsmitteln gegen andere Entscheidungen des Gerichtes bis zum Eintritt der Rechtskraft des genannten Beschlusses. Mit dem Eintritt der Rechtskraft beginnt die volle Frist von neuem zu laufen.
 
 ## § 69
-<!-- {"label":"§ 69","id":"NOR12020202","since":"1973-12-01","amended_by":"BGBl. Nr. 569/1973"} -->
+<!-- {"label":"§ 69","id":"NOR40022187","since":"2001-08-08","amended_by":"BGBl. I Nr. 98/2001"} -->
 
-§ 69. Gegen denjenigen, der durch unrichtige oder unvollständige Angaben im Vermögensbekenntnis (§ 66) die Verfahrenshilfe erschleicht, hat das Prozeßgericht erster Instanz eine Mutwillensstrafe (Ersatzfreiheitsstrafe) bis zum Zehnfachen des im § 220 Abs. 1 genannten Ausmaßes zu verhängen. Derjenige, gegen den eine solche Mutwillensstrafe rechtskräftig verhängt worden ist, schuldet überdies - vorbehaltlich der Nachzahlungspflicht der Partei (§ 68 Abs. 2) - die Gerichtsgebühren in zweifacher Höhe. Schließlich hat das Prozeßgericht den Sachverhalt in jedem Fall der Staatsanwaltschaft anzuzeigen.
+§ 69. Gegen denjenigen, der durch unrichtige oder unvollständige Angaben im Vermögensbekenntnis (§ 66) die Verfahrenshilfe erschleicht, hat das Prozeßgericht erster Instanz eine Mutwillensstrafe zu verhängen. Derjenige, gegen den eine solche Mutwillensstrafe rechtskräftig verhängt worden ist, schuldet überdies vorbehaltlich der Nachzahlungspflicht der Partei (§ 68 Abs. 2) die Gerichtsgebühren in zweifacher Höhe. Schließlich hat das Prozeßgericht den Sachverhalt in jedem Fall der Staatsanwaltschaft anzuzeigen.
 
 ## § 70
 <!-- {"label":"§ 70","id":"NOR12020203","since":"1973-12-01","amended_by":"BGBl. Nr. 569/1973"} -->
@@ -1534,14 +1534,14 @@ Jede Partei kann zur Begründung ihrer Anträge auch auf die ihr auf Veranlassun
 (3) Die von einer Partei dem Gerichte übergebenen Schriftstücke sind dieser Partei auf ihr Begehren wieder auszufolgen, wenn der Zweck der Aufbewahrung entfallen ist.
 
 ## § 220
-<!-- {"label":"§ 220","id":"NOR12020354","since":"1989-08-01","amended_by":"BGBl. Nr. 343/1989"} -->
+<!-- {"label":"§ 220","id":"NOR40022190","since":"2001-08-08","amended_by":"BGBl. I Nr. 98/2001"} -->
 
 Siebenter Titel.
 Strafen.
 §. 220.
 (1) Eine Ordnungsstrafe darf den Betrag von 20 000 S, eine Mutwillensstrafe den Betrag von 40 000 S nicht übersteigen.
 (2) Die nach den Bestimmungen dieses Gesetzes gegen eine Person verhängten Geldstrafen fließen dem Armenfonde des Ortes zu, in welchem diese Person ihren Wohnsitz hat; wenn aber ein solcher Wohnsitz im Geltungsgebiete dieses Gesetzes nicht begründet oder nicht bekannt ist, dem Armenfonde des Ortes, in welchem das Gericht seinen Sitz hat, das die Strafe verhängt.
-(3) Im Falle der Zahlungsunfähigkeit ist die Geldstrafe in Haft umzuwandeln. Die Dauer der Haft hat das Gericht zu bestimmen; die Haft darf jedoch zehn Tage nicht überschreiten.
+(3) (Anm.: aufgehoben durch BGBl. I Nr. 98/2001)
 (4) Strafverfügungen sind von amtswegen zu vollziehen.
 
 ## § 221
@@ -3823,20 +3823,21 @@ Erhebung des Recurses.
 (2) Wenn ein Beschluß wegen der ihm zugrunde liegenden unrichtigen rechtlichen Beurteilung mit Rekurs angefochten wird, ist der §506 Abs.2 entsprechend anzuwenden.
 
 ## § 521
-<!-- {"label":"§ 521","id":"NOR12020665","since":"1986-03-01","amended_by":"BGBl. Nr. 71/1986"} -->
+<!-- {"label":"§ 521","id":"NOR40022203","since":"2001-08-08","amended_by":"BGBl. I Nr. 98/2001"} -->
 
-§ 521. (1) Die Rekursfrist beträgt vierzehn Tage, wenn jedoch das Rekursverfahren zweiseitig ist (§ 521a), vier Wochen; sie kann nicht verlängert werden.
+§ 521. (1) Die Rekursfrist beträgt 14 Tage, in den Fällen des § 521a Abs. 1 Z 1 bis 3 jedoch vier Wochen; sie kann nicht verlängert werden.
 (2) Die Frist beginnt mit der Zustellung der schriftlichen Ausfertigung des anzufechtenden Beschlusses oder der Rekursentscheidung.
 (3) Der § 464 Abs. 3 ist sinngemäß anzuwenden.
 
 ## § 521a
-<!-- {"label":"§ 521a","id":"NOR12039831","since":"1998-01-01","amended_by":"BGBl. I Nr. 140/1997"} -->
+<!-- {"label":"§ 521a","id":"NOR40022204","since":"2001-08-08","amended_by":"BGBl. I Nr. 98/2001"} -->
 
 § 521a. (1) Richtet sich ein rechtzeitig erhobener Rekurs gegen
 - 1. einen Endbeschluß,
-- 2. einen Aufhebungsbeschluß nach § 519 Abs. 1 Z 2 oder
-- 3. einen Beschluß, mit dem eine Klage nach Eintritt der Streitanhängigkeit zurückgewiesen oder ein Antrag auf Zurückweisung der Klage verworfen worden ist,
-so ist die Rekursschrift oder eine Abschrift des sie ersetzenden Protokolls dem Gegner des Rekurswerbers durch das Prozeßgericht erster Instanz zuzustellen. Der Rekursgegner kann in diesen Fällen binnen der Notfrist von vier Wochen ab der Zustellung des Rekurses bei dem Prozeßgericht erster Instanz eine Rekursbeantwortung anbringen. Der § 520 Abs. 1 letzter Satz und der § 464 Abs. 3 gelten sinngemäß.
+- 2. einen Aufhebungsbeschluß nach § 519 Abs. 1 Z 2,
+- 3. einen Beschluß, mit dem eine Klage nach Eintritt der Streitanhängigkeit zurückgewiesen oder ein Antrag auf Zurückweisung der Klage verworfen worden ist oder
+- 4. eine Entscheidung über die Prozesskosten,
+so ist die Rekursschrift oder eine Abschrift des sie ersetzenden Protokolls dem Gegner des Rekurswerbers durch das Prozeßgericht erster Instanz zuzustellen. Der Rekursgegner kann in den Fällen der Z 1 bis 3 binnen der Notfrist von vier Wochen, im Fall der Z 4 binnen der Notfrist von 14 Tagen ab der Zustellung des Rekurses bei dem Prozessgericht erster Instanz eine Rekursbeantwortung anbringen. Der § 520 Abs. 1 letzter Satz und der § 464 Abs. 3 gelten sinngemäß.
 (2) Der Abs. 1 gilt im Fall des Abs. 1 Z 3 auch für Rekurse gegen Entscheidungen des Rekursgerichts, für außerordentliche Revisionsrekurse jedoch mit den Maßgaben, die sich aus der sinngemäßen Anwendung der §§ 507, 507a, 507b und 508a ergeben.
 
 ## § 522

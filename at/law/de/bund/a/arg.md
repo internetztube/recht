@@ -13,7 +13,7 @@ language_status: "official"
 # Arbeitsruhegesetz
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR12112097","since":"1996-07-01","amended_by":"BGBl. Nr. 410/1996"} -->
+<!-- {"label":"§ 1","id":"NOR40022358","since":"2001-08-08","amended_by":"BGBl. I Nr. 98/2001"} -->
 
 1. ABSCHNITT
 Geltungsbereich
@@ -22,15 +22,15 @@ Geltungsbereich
 - 1. Arbeitnehmer, die in einem Arbeitsverhältnis zu einer Gebietskörperschaft oder zu einem Gemeindeverband stehen, soweit sie nicht
   - a) in Betrieben eines Landes, einer Gemeinde oder eines Gemeindeverbandes beschäftigt sind,
   - b) in Betrieben des Bundes beschäftigt sind;
-- 2. Arbeitnehmer der Post- und Telegraphenverwaltung und des Wirtschaftskörpers Österreichische Bundesbahnen, von weiteren Haupt- und Nebenbahnen im Sinne des § 1 I Z 1 Eisenbahngesetz 1957, BGBl. Nr. 60, und von Kraftfahrlinienunternehmungen im Sinne des Kraftfahrliniengesetzes 1952, BGBl. Nr. 84, soweit für diese Arbeitnehmer zwingende dienstrechtliche Vorschriften über die wöchentliche Ruhezeit gelten;
-- 3. Arbeitnehmer von Schiffahrtsunternehmungen im Sinne des § 1 Abs. 1 Z 1 Binnen-Schiffahrts-Konzessionsgesetz 1978, BGBl. Nr. 533, sowie Arbeitnehmer von Luftverkehrsunternehmungen im Sinne des § 101 lit. a Luftfahrtgesetz 1957, BGBl. Nr. 253, soweit diese Unternehmungen im internationalen Verkehr tätig sind und für die in diesen Unternehmungen beschäftigten Arbeitnehmer kollektivvertragliche Regelungen über die wöchentliche Ruhezeit gelten;
+- 2. Arbeitnehmer der Post- und Telegraphenverwaltung und des Wirtschaftskörpers Österreichische Bundesbahnen, von weiteren Haupt- und Nebenbahnen im Sinne des § 1 I Z 1 Eisenbahngesetz 1957, BGBl. Nr. 60, und von Kraftfahrlinienunternehmungen im Sinne des Kraftfahrliniengesetzes (KfLG), BGBl. I Nr. 203/1999, soweit für diese Arbeitnehmer zwingende dienstrechtliche Vorschriften über die wöchentliche Ruhezeit gelten;
+- 3. Arbeitnehmer von Schifffahrtsunternehmungen im Sinne des § 75 Schifffahrtsgesetz, BGBl. I Nr. 62/1997, sowie Arbeitnehmer von Luftverkehrsunternehmungen im Sinne des § 101 Luftfahrtgesetz, BGBl. Nr. 253/1957, soweit diese Unternehmungen im internationalen Verkehr tätig sind und für die in diesen Unternehmungen beschäftigten Arbeitnehmer kollektivvertragliche Regelungen über die wöchentliche Ruhezeit gelten;
 - 4. Lehr- und Erziehungskräfte an Unterrichts- und Erziehungsanstalten, soweit sie nicht bereits unter Z 1 fallen;
 - 5. leitende Angestellte, denen maßgebliche Führungsaufgaben selbstverantwortlich übertragen sind;
 - 6. Arbeitnehmer, für die folgende Vorschriften gelten:
   - a) das Hausbesorgergesetz, BGBl. Nr. 16/1970;
   - b) das Hausgehilfen- und Hausangestelltengesetz, BGBl. Nr. 235/1962;
-  - c) das Bundesgesetz über die Beschäftigung von Kindern und Jugendlichen, BGBl. Nr. 146/1948;
-  - d) das Landarbeitsgesetz, BGBl. Nr. 140/1948;
+  - c) das Bundesgesetz über die Beschäftigung von Kindern und Jugendlichen 1987, BGBl. Nr. 599;
+  - d) das Landarbeitsgesetz 1984, BGBl. Nr. 287;
   - e) das Seeschiffahrtsgesetz, BGBl. Nr. 174/1981;
 - 7. Arbeitnehmer, die dem Bäckereiarbeiter/innengesetz 1996, BGBl. Nr. 410/1996, unterliegen;
 - 8. Arbeitnehmer, die in Theaterbetrieben im Sinne des § 1 Abs. 2 Schauspielergesetz, BGBl. Nr. 441/1922, beschäftigt sind;
@@ -67,15 +67,15 @@ Wochenendruhe
 § 4. Der Arbeitnehmer, der nach der für ihn geltenden Arbeitszeiteinteilung während der Zeit der Wochenendruhe beschäftigt wird, hat in jeder Kalenderwoche an Stelle der Wochenendruhe Anspruch auf eine ununterbrochene Ruhezeit von 36 Stunden (Wochenruhe). Die Wochenruhe hat einen ganzen Wochentag einzuschließen.
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR12113684","since":"1997-04-25","amended_by":"BGBl. I Nr. 46/1997"} -->
+<!-- {"label":"§ 5","id":"NOR40022360","since":"2001-08-08","amended_by":"BGBl. I Nr. 98/2001"} -->
 
-Abweichende Regelung der wöchentlichen Ruhezeit
-§ 5. (1) Zur Ermöglichung der Schichtarbeit kann im Schichtplan die wöchentliche Ruhezeit abweichend von den §§ 3 und 4 geregelt werden.
-(2) Das Ausmaß der wöchentlichen Ruhezeit kann in den Fällen des Abs. 1 bis auf 24 Stunden gekürzt werden. In einem Durchrechnungszeitraum von vier Wochen muß dem Arbeitnehmer jedoch eine durchschnittliche wöchentliche Ruhezeit von 36 Stunden gesichert sein. Zur Berechnung dürfen nur mindestens 24stündige Ruhezeiten herangezogen werden.
-(3) Der Bundesminister für Arbeit, Gesundheit und Soziales - für Betriebe, die der bergbehördlichen Aufsicht unterliegen, der Bundesminister für wirtschaftliche Angelegenheiten - kann auf Antrag des Arbeitgebers nach Anhörung der gesetzlichen Interessenvertretungen der Arbeitgeber und Arbeitnehmer abweichend von Abs. 2 Schichtpläne zulassen. Sie können die wöchentliche Ruhezeit von mindestens 24 Stunden unterschreiten oder den vierwöchigen Durchrechnungszeitraum überschreiten, wenn dies aus wichtigen Gründen erforderlich und mit den Interessen der Arbeitnehmer vereinbar ist. Solche Schichtpläne können befristet werden.
-(4) Der Bundesminister für Arbeit, Gesundheit und Soziales - für Betriebe, die der bergbehördlichen Aufsicht unterliegen, der Bundesminister für wirtschaftliche Angelegenheiten - hat Ausnahmen gemäß Abs. 3 von Amts wegen oder auf Antrag einer der gesetzlichen Interessenvertretungen der Arbeitgeber oder Arbeitnehmer, des Arbeitgebers oder von Organen der Arbeitnehmerschaft des Betriebes abzuändern oder zu widerrufen, wenn die Voraussetzungen des Abs. 3 nicht mehr vorliegen.
-(5) Für Arbeitnehmer, die auf im öffentlichen Interesse betriebenen Großbaustellen oder auf Baustellen der Wildbach- und Lawinenverbauung in Gebirgsregionen beschäftigt sind, kann durch Kollektivvertrag die wöchentliche Ruhezeit abweichend von den §§ 3 und 4 geregelt werden. Die wöchentliche Ruhezeit kann für einzelne Wochen gekürzt werden oder zur Gänze entfallen, wenn in einem vierwöchigen Durchrechnungszeitraum eine durchschnittliche wöchentliche Ruhezeit von 36 Stunden gesichert ist. Abs. 2 dritter Satz gilt sinngemäß.
-(6) Für Arbeitnehmer, die bei der Herstellung oder beim Vertrieb von Tageszeitungen und Montagfrühblättern beschäftigt sind, kann durch Kollektivvertrag die wöchentliche Ruhezeit abweichend von den §§ 3 und 4 geregelt werden. Die wöchentliche Ruhezeit kann bis auf 24 Stunden gekürzt werden, wenn in einem vierwöchigen Durchrechnungszeitraum eine durchschnittliche wöchentliche Ruhezeit von 36 Stunden gesichert ist. Abs. 2 dritter Satz gilt sinngemäß.
+**Abweichende Regelung der wöchentlichen Ruhezeit**
+§5. (1) Zur Ermöglichung der Schichtarbeit kann im Schichtplan die wöchentliche Ruhezeit abweichend von den §§3 und 4 geregelt werden.
+(2) Das Ausmaß der wöchentlichen Ruhezeit kann in den Fällen des Abs.1 bis auf 24 Stunden gekürzt werden. In einem Durchrechnungszeitraum von vier Wochen muß dem Arbeitnehmer jedoch eine durchschnittliche wöchentliche Ruhezeit von 36 Stunden gesichert sein. Zur Berechnung dürfen nur mindestens 24stündige Ruhezeiten herangezogen werden.
+(3) Der Bundesminister für Arbeit, Gesundheit und Soziales kann auf Antrag des Arbeitgebers nach Anhörung der gesetzlichen Interessenvertretungen der Arbeitgeber und Arbeitnehmer abweichend von Abs.2 Schichtpläne zulassen. Sie können die wöchentliche Ruhezeit von mindestens 24 Stunden unterschreiten oder den vierwöchigen Durchrechnungszeitraum überschreiten, wenn dies aus wichtigen Gründen erforderlich und mit den Interessen der Arbeitnehmer vereinbar ist. Solche Schichtpläne können befristet werden.
+(4) Der Bundesminister für Arbeit, Gesundheit und Soziales hat Ausnahmen gemäß Abs.3 von Amts wegen oder auf Antrag einer der gesetzlichen Interessenvertretungen der Arbeitgeber oder Arbeitnehmer, des Arbeitgebers oder von Organen der Arbeitnehmerschaft des Betriebes abzuändern oder zu widerrufen, wenn die Voraussetzungen des Abs.3 nicht mehr vorliegen.
+(5) Für Arbeitnehmer, die auf im öffentlichen Interesse betriebenen Großbaustellen oder auf Baustellen der Wildbach- und Lawinenverbauung in Gebirgsregionen beschäftigt sind, kann durch Kollektivvertrag die wöchentliche Ruhezeit abweichend von den §§3 und 4 geregelt werden. Die wöchentliche Ruhezeit kann für einzelne Wochen gekürzt werden oder zur Gänze entfallen, wenn in einem vierwöchigen Durchrechnungszeitraum eine durchschnittliche wöchentliche Ruhezeit von 36 Stunden gesichert ist. Abs.2 dritter Satz gilt sinngemäß.
+(6) Für Arbeitnehmer, die bei der Herstellung oder beim Vertrieb von Tageszeitungen und Montagfrühblättern beschäftigt sind, kann durch Kollektivvertrag die wöchentliche Ruhezeit abweichend von den §§3 und 4 geregelt werden. Die wöchentliche Ruhezeit kann bis auf 24 Stunden gekürzt werden, wenn in einem vierwöchigen Durchrechnungszeitraum eine durchschnittliche wöchentliche Ruhezeit von 36 Stunden gesichert ist. Abs.2 dritter Satz gilt sinngemäß.
 
 ## § 6
 <!-- {"label":"§ 6","id":"NOR12099993","since":"1984-07-01"} -->
@@ -215,12 +215,12 @@ Sonderregelung für den 8. Dezember
 erforderlich ist.
 
 ## § 16
-<!-- {"label":"§ 16","id":"NOR12100004","since":"1984-07-01"} -->
+<!-- {"label":"§ 16","id":"NOR40022361","since":"2001-08-08","amended_by":"BGBl. I Nr. 98/2001"} -->
 
 **4. ABSCHNITT**
 **Sonderbestimmungen für Märkte und Messen**
 **Märkte und marktähnliche Veranstaltungen**
-§ 16. Finden Märkte oder marktähnliche Veranstaltungen (§§ 324 bis 332 GewO 1973) auf Grund gewerberechtlicher Bewilligung während der Wochenend- oder Feiertagsruhe statt, so ist die Beschäftigung von Arbeitnehmern nur im örtlich und zeitlich bewilligten Rahmen dieser Veranstaltung und im unbedingt notwendigen Ausmaß zulässig.
+§ 16. Finden Märkte oder marktähnliche Veranstaltungen [§§ 286 bis 294 der Gewerbeordnung 1994 (GewO 1994), BGBl. Nr. 194] auf Grund gewerberechtlicher Bewilligung während der Wochenend- oder Feiertagsruhe statt, so ist die Beschäftigung von Arbeitnehmern nur im örtlich und zeitlich bewilligten Rahmen dieser Veranstaltung und im unbedingt notwendigen Ausmaß zulässig.
 
 ## § 17
 <!-- {"label":"§ 17","id":"NOR12100005","since":"1991-03-31","amended_by":"BGBl. Nr. 158/1991"} -->
@@ -250,20 +250,19 @@ und Schiffslandeplätzen, Zollfreiläden
 (2) Für den Verkauf des Sortiments von Zollfreiläden auf Flughäfen dürfen Arbeitnehmer auch während der Wochenend- und Feiertagsruhe beschäftigt werden.
 
 ## § 19
-<!-- {"label":"§ 19","id":"NOR12100007","since":"1984-07-01"} -->
+<!-- {"label":"§ 19","id":"NOR40022362","since":"2001-08-08","amended_by":"BGBl. I Nr. 98/2001"} -->
 
 5. ABSCHNITT
 Sonderbestimmungen
 Sonderbestimmungen für Arbeitnehmer in Verkehrsbetrieben
 § 19. (1) Für Arbeitnehmer
 - 1. in Verkehrsbetrieben im Sinne des
-  - a) Eisenbahngesetzes 1957, BGBl. Nr. 60,
-  - b) Kraftfahrliniengesetzes 1952, BGBl. Nr. 84,
-  - c) Luftfahrtgesetzes, BGBl. Nr. 253/1957,
-  - d) Binnenschiffahrts-Konzessionsgesetzes, BGBl. Nr. 533/1978,
-  - e) Schiffahrtsanlagengesetzes, BGBl. Nr. 12/1973,
-  - f) Gelegenheitsverkehrsgesetzes, BGBl. Nr. 85/1952,
-  - g) § 179 Gewerbeordnung 1973 (Schlepplifte), BGBl. Nr. 50/1974, sowie
+  - a) Eisenbahngesetzes 1957,
+  - b) Kraftfahrliniengesetzes (KfLG),
+  - c) Luftfahrtgesetzes,
+  - d) Schifffahrtsgesetzes,
+  - e) Gelegenheitsverkehrsgesetzes 1996, BGBl. Nr. 112,
+  - f) § 276 GewO 1994 (Schlepplifte), sowie
 - 2. in Schlaf-, Liege- und Speisewagenunternehmungen im Rahmen des fahrenden Betriebes der Eisenbahnen
 kann durch Kollektivvertrag die wöchentliche Ruhezeit und die Ruhezeit an Feiertagen abweichend von den §§ 3, 4 und 7 geregelt werden, soweit diese Arbeitnehmer nicht gemäß § 1 Abs. 2 Z 2 und 3 vom Geltungsbereich ausgenommen sind.
 (2)
@@ -299,11 +298,11 @@ kann durch Kollektivvertrag die wöchentliche Ruhezeit und die Ruhezeit an Feier
 (4) In Betrieben von Gebietskörperschaften können dienstrechtliche Vorschriften, die den wesentlichen Inhalt des Arbeitsverhältnisses zwingend regeln, Regelungen im Sinne der Abs. 1 bis 3 treffen.
 
 ## § 22
-<!-- {"label":"§ 22","id":"NOR12100010","since":"1984-07-01"} -->
+<!-- {"label":"§ 22","id":"NOR40022363","since":"2001-08-08","amended_by":"BGBl. I Nr. 98/2001"} -->
 
 Sonderbestimmungen für Arbeitnehmer in Betrieben des
 Bewachungsgewerbes
-§ 22. (1) Für Arbeitnehmer in Betrieben des Bewachungsgewerbes im Sinne des § 318 Gewerbeordnung 1973 kann durch Kollektivvertrag die wöchentliche Ruhezeit und die Ruhezeit an Feiertagen abweichend von den §§ 3, 4 und 7 geregelt werden.
+§ 22. (1) Für Arbeitnehmer in Betrieben des Bewachungsgewerbes im Sinne des § 254 GewO 1994 kann durch Kollektivvertrag die wöchentliche Ruhezeit und die Ruhezeit an Feiertagen abweichend von den §§ 3, 4 und 7 geregelt werden.
 (2)
 - 1. Die wöchentliche Ruhezeit darf in einzelnen Wochen 36 Stunden unterschreiten oder ganz unterbleiben, wenn in einem kollektivvertraglich festgelegten Zeitraum eine durchschnittliche Ruhezeit von 36 Stunden erreicht wird. Zur Berechnung dürfen nur mindestens 24stündige Ruhezeiten herangezogen werden.
 - 2. Die Lage der Ersatzruhe kann abweichend von § 6 festgelegt werden.
@@ -378,21 +377,21 @@ Aushang der Ruhezeitenregelung
 (2) Der Arbeitgeber hat der Arbeitsinspektion und ihren Organen die erforderlichen Auskünfte zu erteilen und auf Verlangen die gemäß Abs. 1 zu führenden Aufzeichnungen zur Einsicht vorzulegen.
 
 ## § 26
-<!-- {"label":"§ 26","id":"NOR12113687","since":"1997-04-25","amended_by":"BGBl. I Nr. 46/1997"} -->
+<!-- {"label":"§ 26","id":"NOR40022365","since":"2001-08-08","amended_by":"BGBl. I Nr. 98/2001"} -->
 
-Behördenzuständigkeit und Verfahrensvorschriften
-§ 26. (1) Die nach diesem Bundesgesetz den Arbeitsinspektoraten zustehenden Aufgaben und Befugnisse sind in den vom Wirkungsbereich der Arbeitsinspektion ausgenommenen Betrieben von den zur Wahrung des Arbeitnehmerschutzes sonst berufenen Behörden wahrzunehmen.
-(2) über Berufungen gegen Bescheide der Arbeitsinspektorate entscheidet der Bundesminister für Arbeit, Gesundheit und Soziales, soweit es sich um Bescheide einer Berghauptmannschaft handelt, der Bundesminister für wirtschaftliche Angelegenheiten.
-(3) Die den Arbeitsinspektoraten nach diesem Bundesgesetz zustehenden Aufgaben und Befugnisse, die sich über den Wirkungsbereich eines Arbeitsinspektorates hinaus erstrecken, sind vom Bundesminister für Arbeit, Gesundheit und Soziales, die sich über den Wirkungsbereich einer Berghauptmannschaft hinaus erstrecken, vom Bundesminister für wirtschaftliche Angelegenheiten wahrzunehmen.
-(4) Anzeigen gemäß § 10 Abs. 2, § 11 Abs. 2 und 4 und § 12 Abs. 3 sind von Stempel- und Rechtsgebühren des Bundes befreit.
+**Behördenzuständigkeit und Verfahrensvorschriften**
+§26. (1) Die nach diesem Bundesgesetz den Arbeitsinspektoraten zustehenden Aufgaben und Befugnisse sind in den vom Wirkungsbereich der Arbeitsinspektion ausgenommenen Betrieben von den zur Wahrung des Arbeitnehmerschutzes sonst berufenen Behörden wahrzunehmen.
+(2) über Berufungen gegen Bescheide der Arbeitsinspektorate entscheidet der Bundesminister für Arbeit, Gesundheit und Soziales.
+(3) Die den Arbeitsinspektoraten nach diesem Bundesgesetz zustehenden Aufgaben und Befugnisse, die sich über den Wirkungsbereich eines Arbeitsinspektorates hinaus erstrecken, sind vom Bundesminister für Arbeit, Gesundheit und Soziales wahrzunehmen.
+(4) Anzeigen gemäß §10 Abs.2, §11 Abs.2 und 4 und §12 Abs.3 sind von Stempel- und Rechtsgebühren des Bundes befreit.
 
 ## § 27
-<!-- {"label":"§ 27","id":"NOR12117228","since":"2000-01-01","amended_by":"BGBl. I Nr. 88/1999"} -->
+<!-- {"label":"§ 27","id":"NOR40022366","since":"2001-08-08","amended_by":"BGBl. I Nr. 98/2001"} -->
 
 Strafbestimmungen
 § 27. (1) Arbeitgeber und deren Bevollmächtigte, die den §§ 3, 4, 5 Abs. 1 und 2, §§ 6, 6a, 7, 8 und 9 Abs. 1 bis 3 und 5 und den §§ 10 bis 22b, 22c Satz 2, 22d und 23 bis 25 zuwiderhandeln, sind, sofern die Tat nicht nach anderen Vorschriften einer strengeren Strafe unterliegt, von der Bezirksverwaltungsbehörde, soweit es sich um Betriebe handelt, die der bergbehördlichen Aufsicht unterstehen, von der Berghauptmannschaft mit einer Geldstrafe von 500 S bis 30 000 S zu bestrafen.
 (1a) Ebenso sind Arbeitgeber und deren Bevollmächtigte zu bestrafen, die die wöchentliche Ruhezeit gemäß Art. 6 Abs. 1 Unterabsatz 2 bis 4, Art. 8 Abs. 3 bis 6 oder Art. 12 Satz 2 der Verordnung (EWG) Nr. 3820/85 nicht gewähren.
-(2) Besteht bei einer Bezirksverwaltungsbehörde (Berghauptmannschaft) der Verdacht einer Zuwiderhandlung durch ein Organ einer Gebietskörperschaft, so hat die Behörde, wenn es sich um ein Organ des Bundes oder eines Landes handelt, eine Anzeige an das oberste Organ, welchem das der Zuwiderhandlung verdächtigte Organ untersteht, in allen anderen Fällen aber eine Anzeige an die Aufsichtsbehörde zu erstatten.
+(2) Besteht bei einer Bezirksverwaltungsbehörde der Verdacht einer Zuwiderhandlung durch ein Organ einer Gebietskörperschaft, so hat die Behörde, wenn es sich um ein Organ des Bundes oder eines Landes handelt, eine Anzeige an das oberste Organ, welchem das der Zuwiderhandlung verdächtigte Organ untersteht, in allen anderen Fällen aber eine Anzeige an die Aufsichtsbehörde zu erstatten.
 (3) Kommt im internationalen Straßenverkehr als verletzte Verwaltungsvorschrift je nach der Fahrtstrecke entweder eine Bestimmung dieses Bundesgesetzes oder die entsprechende Vorschrift der Verordnung (EWG) Nr. 3820/85 in Frage, genügt abweichend von § 44a Z 2 des Verwaltungsstrafgesetzes 1991 (VStG), BGBl. Nr. 52, als Angabe der verletzten Verwaltungsvorschrift die Angabe des entsprechenden Gebotes oder Verbotes der Verordnung (EWG) Nr. 3820/85.
 (4) Für Verstöße gegen die in Abs. 3 genannten Rechtsvorschriften im internationalen Straßenverkehr beträgt die Verjährungsfrist abweichend von § 31 Abs. 2 VStG ein Jahr.
 
@@ -460,7 +459,7 @@ Weitergelten von Rechtsvorschriften
 § 32a. Soweit in diesem Bundesgesetz auf andere Bundesgesetze verwiesen wird, sind diese in ihrer jeweils geltenden Fassung anzuwenden.
 
 ## § 33
-<!-- {"label":"§ 33","id":"NOR12117229","since":"1999-06-25","amended_by":"BGBl. I Nr. 88/1999"} -->
+<!-- {"label":"§ 33","id":"NOR40022372","since":"2001-08-08","amended_by":"BGBl. I Nr. 98/2001"} -->
 
 Inkrafttreten
 § 33. (1) Dieses Bundesgesetz tritt mit 1. Juli 1984 in Kraft.
@@ -470,20 +469,17 @@ Inkrafttreten
 (1d) § 1 Abs. 2 Z 7 in der Fassung des Bundesgesetzes BGBl. Nr. 410/1996 tritt mit 1. Juli 1996 in Kraft.
 (1e) § 3 Abs. 4, § 6a, § 10a, § 12a, § 22a Abs. 1a, § 27 Abs. 1 und § 32a in der Fassung des Bundesgesetzes, BGBl. I Nr. 46/1997, treten mit 1. Mai 1997 in Kraft.
 (1f) § 21 Abs. 1, 3 und 4 und § 27 Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 88/1999 treten mit 1. Jänner 2000 in Kraft.
+(1g) § 27 Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 98/2001 tritt mit 1. Jänner 2002 in Kraft.
 (2) Verordnungen auf Grund dieses Bundesgesetzes können bereits von dem seiner Kundmachung folgenden Tag an erlassen werden. Diese Verordnungen dürfen frühestens mit dem im Abs. 1 bezeichneten Tag in Kraft gesetzt werden.
 
 ## § 34
-<!-- {"label":"§ 34","id":"NOR12113688","since":"1997-04-25","amended_by":"BGBl. I Nr. 46/1997"} -->
+<!-- {"label":"§ 34","id":"NOR40022374","since":"2001-08-08","amended_by":"BGBl. I Nr. 98/2001"} -->
 
 Vollziehung
 § 34. (1) Mit der Vollziehung dieses Bundesgesetzes sind betraut:
 - 1. der Bundeskanzler im Einvernehmen mit dem Bundesminister für Arbeit, Gesundheit und Soziales hinsichtlich der Arbeitnehmer in Betrieben des Bundes; soweit finanzielle Angelegenheiten berührt sind, auch im Einvernehmen mit dem Bundesminister für Finanzen;
-- 2. der Bundesminister für wirtschaftliche Angelegenheiten im Einvernehmen mit dem Bundesminister für Arbeit, Gesundheit und Soziales hinsichtlich der Arbeitnehmer in Betrieben, die der bergbehördlichen Aufsicht unterstehen;
-- 3. der Bundesminister für Wissenschaft und Verkehr im Einvernehmen mit dem Bundesminister für Arbeit, Gesundheit und Soziales hinsichtlich der Arbeitnehmer in Betrieben, die dem Verkehrs-Arbeitsinspektorat unterstehen;
-- 4. der Bundesminister für Finanzen hinsichtlich des § 26 Abs. 4;
-- 5. der Bundesminister für wirtschaftliche Angelegenheiten für Arbeitnehmer in Betrieben, die der bergbehördlichen Aufsicht unterliegen hinsichtlich der §§ 5 Abs. 3 und 4, 15 Abs. 2, 26 Abs. 2 und 3 und 27;
-- 6. im übrigen der Bundesminister für Arbeit, Gesundheit und Soziales
-  - a) im Einvernehmen mit dem Bundeskanzler hinsichtlich der Arbeitnehmer in Betrieben der Länder, Gemeinden und Gemeindeverbände, soweit finanzielle Angelegenheiten berührt sind auch im Einvernehmen mit dem Bundesminister für Finanzen;
-  - b) im Einvernehmen mit dem Bundesminister für wirtschaftliche Angelegenheiten hinsichtlich der §§ 12, 14 bis 17;
-- 7. der Bundesminister für Arbeit, Gesundheit und Soziales hinsichtlich aller anderen Arbeitnehmer.
-(2) Die in Abs. 1 Z 1 bis 3 und 7 genannten Bundesminister sind auch mit der Vollziehung der Verordnung (EWG) Nr. 3820/85 und der Verordnung (EWG) Nr. 3821/85 betraut.
+- 2. der Bundesminister für Wissenschaft und Verkehr im Einvernehmen mit dem Bundesminister für Arbeit, Gesundheit und Soziales hinsichtlich der Arbeitnehmer in Betrieben, die dem Verkehrs-Arbeitsinspektorat unterstehen;
+- 3. der Bundesminister für Finanzen hinsichtlich des § 26 Abs. 4;
+- 4. im übrigen der Bundesminister für Arbeit, Gesundheit und Soziales im Einvernehmen mit dem Bundeskanzler hinsichtlich der Arbeitnehmer in Betrieben der Länder, Gemeinden und Gemeindeverbände, soweit finanzielle Angelegenheiten berührt sind auch im Einvernehmen mit dem Bundesminister für Finanzen;
+- 5. der Bundesminister für Arbeit, Gesundheit und Soziales hinsichtlich aller anderen Arbeitnehmer.
+(2) Die in Abs. 1 Z 1, 2 und 5 genannten Bundesminister sind auch mit der Vollziehung der Verordnung (EWG) Nr. 3820/85 und der Verordnung (EWG) Nr. 3821/85 betraut.

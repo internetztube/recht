@@ -648,13 +648,14 @@ Der Versuch ist strafbar.
   - f) des § 47 Abs. 2 und 3 im Einvernehmen mit den Bundesministern für wirtschaftliche Angelegenheiten und für auswärtige Angelegenheiten.
 
 ## § 62
-<!-- {"label":"§ 62","id":"NOR40018715","since":"2001-06-13","amended_by":"BGBl. I Nr. 57/2001"} -->
+<!-- {"label":"§ 62","id":"NOR40021214","since":"2001-08-08","amended_by":"BGBl. I Nr. 98/2001"} -->
 
 **Inkrafttreten und Außerkrafttreten**
 § 62. (1) Dieses Bundesgesetz tritt am 1. Juli 1997 in Kraft. Gleichzeitig treten das Waffengesetz 1986, BGBl. Nr. 443, sowie das Waffengesetz-Übergangsrecht 1986, BGBl. Nr. 443, und Artikel II der 2. Waffengesetznovelle 1994, BGBl. Nr. 1107, außer Kraft.
 (2) Auf vor diesem Zeitpunkt verwirklichte Straftatbestände bleibt das Waffengesetz 1986 weiterhin anwendbar. Ebenso bleibt Artikel II der 2. Waffengesetznovelle 1994 auf anhängige Verfahren über Entschädigungen für auf Grund dieser Bestimmung abgelieferte Waffen weiterhin anwendbar.
 (3) § 42 Abs. 5 letzter Satz in der Fassung des Bundesgesetzes BGBl. I Nr. 142/2000 tritt mit 1. Jänner 2001 in Kraft.
 (3) §§ 2 Abs. 2, 42a und 61 Z 3a in der Fassung des Bundesgesetzes BGBl. I Nr. 57/2001 treten mit 1. Juli 2001 in Kraft.
+(4) § 51 Abs. 1 und 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 98/2001 tritt mit 1. Jänner 2002 in Kraft.
 
 ## Anl. 1
 <!-- {"label":"Anl. 1","id":"NOR12066029","since":"1997-07-01"} -->

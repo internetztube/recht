@@ -1926,7 +1926,7 @@ zu enthalten.
 (3) Der Bundesminister für wirtschaftliche Angelegenheiten hat erstmals bis zum 1. Juli 2000 und in der Folge in Abständen von zwei Jahren dem Nationalrat einen Bericht über den bundesweiten Vollzug dieses Gesetzes vorzulegen. Dieser Bericht hat die in den Absätzen 1 und 2 genannten Daten sowie die Daten der vom Bundesminister für wirtschaftliche Angelegenheiten geführten Verfahren zu enthalten.
 
 ## § 223
-<!-- {"label":"§ 223","id":"NOR12091536","since":"1999-01-01"} -->
+<!-- {"label":"§ 223","id":"NOR40022217","since":"2001-08-08","amended_by":"BGBl. I Nr. 98/2001"} -->
 
 **Inkrafttreten**
 § 223. (1) Dieses Bundesgesetz tritt, soweit im folgenden nichts anderes bestimmt wird, mit 1. Jänner 1999 in Kraft.
@@ -1936,6 +1936,7 @@ zu enthalten.
 (5) Für die in den Abs. 3 und 4 nicht genannten Bestimmungen dieses Bundesgesetzes sind für deren Vollziehung die im § 171 Abs. 1 und 2 genannten Behörden ab 1. Jänner 2001 zuständig, soweit in diesem Bundesgesetz nicht eine Zuständigkeit für die in den §§ 170 und 171 Abs. 3 genannte Behörde vorgesehen ist.
 (6) § 182 tritt mit 1. März 1999 in Kraft.
 (7) § 217 Abs. 6 tritt mit Ablauf des 31. Dezember 2000 außer Kraft. Die zu diesem Zeitpunkt nicht rechtskräftig abgeschlossenen Verfahren sind an die nach §§ 170 und 171 zuständigen Behörden abzutreten.
+(8) § 191 Abs. 2, § 193 Abs. 1, 2, 3, 4, 5 und 7 sowie § 217 Abs. 1a (Anm.: von Novelle nicht betroffen) in der Fassung des Bundesgesetzes BGBl. I Nr. 98/2001 treten am 1. Jänner 2002 in Kraft. § 197 (Anm.: richtig: § 196) Abs. 1 Z 6 sowie die Verordnung über die Festsetzung eines Zuschlages zu den im Berggesetz 1975 als Freischurf- und Maßengebühr angeführten Beträgen, BGBl. Nr. 106/1988, in der Fassung des Bundesgesetzes BGBl. I Nr. 38/1999, treten mit Ablauf des 31. Dezember 2001 außer Kraft.
 
 ## § 224
 <!-- {"label":"§ 224","id":"NOR12091537","since":"1999-01-01"} -->
