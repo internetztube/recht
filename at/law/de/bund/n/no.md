@@ -318,12 +318,52 @@ Zeiten eines freiwillig geleisteten Wehrdienstes bis zu einem Höchstausmaß von
 
 § 36. Findet der Notar wegen Mangels der nöthigen Vollmacht oder aus anderen Gründen Bedenken gegen die Berechtigung der Partei zu dem in Frage stehenden Geschäfte, so hat er seine Bedenken zu äußern, übrigens aber, wenn die Partei darauf besteht, die Notariatsurkunde aufzunehmen und die von ihm gemachten Vorstellungen darin ausdrücklich anzuführen.
 
+## § 36a
+<!-- {"label":"§ 36a","id":"NOR40045491","since":"2003-10-29","amended_by":"BGBl. I Nr. 93/2003"} -->
+
+§ 36a. (1) Der Notar ist verpflichtet, alle Geschäfte besonders sorgfältig zu prüfen, deren Art es besonders nahe legt, dass sie mit Geldwäscherei (§ 165 StGB) oder Terrorismusfinanzierung (§ 278d StGB) zusammenhängen könnten, und bei denen er
+- 1. für seine Partei an der Planung oder Durchführung mitwirkt und die Folgendes betreffen:
+  - a) den Kauf oder den Verkauf von Immobilien oder Unternehmen;
+  - b) die Verwaltung von Geld, Wertpapieren oder sonstigen Vermögenswerten, die Eröffnung oder Verwaltung von Bank-, Spar- oder Wertpapierkonten;
+  - c) die Gründung, den Betrieb oder die Verwaltung von Treuhandgesellschaften, Gesellschaften oder ähnlichen Strukturen einschließlich der Beschaffung der zur Gründung, zum Betrieb oder zur Verwaltung von Gesellschaften erforderlichen Mittel; oder
+- 2. in Vertretung seiner Partei Finanz- oder Immobilientransaktionen durchführt.
+(2) Der Notar hat geeignete Kontroll- und Mitteilungsverfahren innerhalb seiner Kanzlei einzuführen, um in den Fällen des Abs. 1 Z 1 und 2 der Durchführung von Geschäften vorzubeugen, die mit Geldwäscherei (§ 165 StGB) oder Terrorismusfinanzierung (§ 278d StGB) zusammenhängen könnten.
+
+## § 36b
+<!-- {"label":"§ 36b","id":"NOR40045492","since":"2003-10-29","amended_by":"BGBl. I Nr. 93/2003"} -->
+
+§ 36b. (1) Bei Vorliegen eines der in § 36a Abs. 1 Z 1 und 2 angeführten Geschäfte ist der Notar verpflichtet, die Identität seiner Partei jedenfalls festzustellen
+- 1. bei Anknüpfung eines auf Dauer angelegten Auftragsverhältnisses;
+- 2. bei allen sonstigen Geschäften, bei denen die Auftragssumme (die Bemessungsgrundlage nach dem NTG) mindestens 15 000 Euro beträgt, und zwar unabhängig davon, ob das Geschäft in einem einzigen Vorgang oder in mehreren Vorgängen, zwischen denen eine Verbindung zu bestehen scheint, getätigt wird; ist die Auftragssumme (die Höhe der Bemessungsgrundlage) zunächst nicht bekannt, so ist die Identität festzustellen, sobald absehbar ist oder fest steht, dass die Auftragssumme (die Höhe der Bemessungsgrundlage) voraussichtlich mindestens 15 000 Euro beträgt; oder
+- 3. wenn er den begründeten Verdacht hat, dass das Geschäft der Geldwäscherei (§ 165 StGB) oder der Terrorismusfinanzierung (§ 278d StGB) dient.
+Hegt der Notar Zweifel, ob die Partei auf eigene Rechnung handelt, oder hat er Gewissheit, dass sie nicht auf eigene Rechnung handelt, so hat er angemessene Maßnahmen zur Einholung von Informationen über die tatsächliche Identität der Personen zu setzen, für deren Rechnung die Partei handelt. Kommt die Partei einem Auskunftsverlangen des Notars im Rahmen seiner Identifizierungsverpflichtung nicht nach, so ist der Bundesminister für Inneres (Bundeskriminalamt) zu verständigen.
+(2) Die Identität einer Partei oder eines Treugebers ist durch persönliche Vorlage eines amtlichen Lichtbildausweises oder - wo dies nicht möglich ist - einen amtlich dokumentierten, in gleicher Weise beweiskräftigen Vorgang festzustellen. Als amtlicher Lichtbildausweis in diesem Sinne gelten von einer staatlichen Behörde ausgestellte Dokumente, die mit einem nicht austauschbaren erkennbaren Kopfbild der betreffenden Person versehen sind und den Namen, die Unterschrift und - soweit dies nach dem Recht des ausstellenden Staates vorgesehen ist - auch das Geburtsdatum der Person sowie die ausstellende Behörde enthalten. Schreitet für die Partei ein Vertreter ein, so ist dessen Identität in gleicher Weise festzustellen. Die Vertretungsbefugnis ist anhand geeigneter Bescheinigungen zu überprüfen. Ist die Partei in den Fällen des § 36a Abs. 1 Z 1 und 2 bei Anknüpfung eines auf Dauer angelegten Auftragsverhältnisses oder bei der Durchführung eines Geschäfts nicht physisch anwesend (Ferngeschäft), so hat der Notar geeignete und beweiskräftige Maßnahmen zu ergreifen, um die Identität der Partei verlässlich festzustellen.
+(3) Die Feststellung der Identität kann unterbleiben, wenn die Partei ein Kredit- oder Finanzinstitut ist, das den Vorschriften der Richtlinie 91/308/EWG in der Fassung der Richtlinie 2001/97/EG unterliegt, oder welches in einem Drittland ansässig ist, das den Anforderungen dieser Richtlinie gleichwertige Anforderungen stellt.
+(4) Der Notar hat die nach Abs. 2 zur Feststellung der Identität vorgelegten Unterlagen soweit als möglich im Original aufzubewahren. Bei amtlichen Lichtbildausweisen und anderen Unterlagen, deren Aufbewahrung im Original nicht möglich oder nicht tunlich ist, sind Kopien anzufertigen und aufzubewahren.
+
+## § 36c
+<!-- {"label":"§ 36c","id":"NOR40045493","since":"2003-10-29","amended_by":"BGBl. I Nr. 93/2003"} -->
+
+§ 36c. (1) Besteht in den Fällen des § 36a Abs. 1 Z 1 und 2 der begründete Verdacht, dass das Geschäft der Geldwäscherei (§ 165 StGB) oder der Terrorismusfinanzierung (§ 278d StGB) dient, so hat der Notar hievon unverzüglich den Bundesminister für Inneres (Bundeskriminalamt) in Kenntnis zu setzen (Verdachtsmeldung). Der Notar ist aber nicht zur Verdachtsmeldung hinsichtlich solcher Tatsachen verpflichtet, die er von einer oder über eine Partei im Rahmen der Rechtsberatung oder im Zusammenhang mit ihrer Vertretung vor einem Gericht oder einer diesem vorgeschalteten Behörde oder Staatsanwaltschaft erfahren hat, es sei denn, dass die Partei für den Notar erkennbar die Rechtsberatung offenkundig zum Zweck der Geldwäscherei (§ 165 StGB) oder der Terrorismusfinanzierung (§ 278d StGB) in Anspruch nimmt. Von einer Verdachtsmeldung oder einer Meldung an den Bundesminister für Inneres (Bundeskriminalamt) nach § 36b darf der Notar seine Partei in Kenntnis setzen, soweit dies notwendig ist, um die Partei von der Vornahme verbotener Handlungen und Unterlassungen abzuhalten, die mit Geldwäscherei (§ 165 StGB) oder Terrorismusfinanzierung (§ 278d StGB) zusammenhängen könnten.
+(2) Hat der Notar eine Verdachtsmeldung nach Abs. 1 zu erstatten, so darf er das Geschäft nicht vornehmen, bevor er den Bundesminister für Inneres (Bundeskriminalamt) benachrichtigt hat. Der Notar ist berechtigt, vom Bundesminister für Inneres (Bundeskriminalamt) zu verlangen, dass dieser entscheidet, ob gegen die unverzügliche Durchführung des Geschäfts Bedenken bestehen; äußert sich der Bundesminister für Inneres (Bundeskriminalamt) nicht bis zum Ende des folgenden Werktags, so darf das Geschäft unverzüglich durchgeführt werden. Falls der Verzicht auf die Durchführung des Geschäfts aber nicht möglich ist oder durch einen solchen Verzicht die Ermittlung des Sachverhalts oder die Sicherstellung der Vermögenswerte erschwert oder verhindert würde, so hat der Notar der Behörde unmittelbar danach die nötige Information zu erteilen.
+(3) Der Bundesminister für Inneres (Bundeskriminalamt) ist ermächtigt, anzuordnen, dass die Durchführung eines solchen Geschäfts zu unterbleiben hat oder vorläufig aufzuschieben ist. Der Bundesminister für Inneres (Bundeskriminalamt) hat den Notar, die Partei und die Staatsanwaltschaft ohne unnötigen Aufschub von der Anordnung zu verständigen. Mit der Verständigung des Notars gilt diese Anordnung als erlassen. Die Verständigung der Partei hat den Hinweis zu enthalten, dass sie oder ein sonst Betroffener berechtigt sei, Beschwerde wegen Verletzung ihrer Rechte an den unabhängigen Verwaltungssenat zu erheben; auf die in § 67c AVG enthaltenen Bestimmungen für solche Beschwerden ist hinzuweisen. Sobald die Partei von einer solchen Anordnung zu verständigen wäre, darf der Notar seine Partei jedenfalls davon in Kenntnis setzen.
+(4) Der Bundesminister für Inneres (Bundeskriminalamt) hat die Anordnung nach Abs. 3 aufzuheben, sobald die Voraussetzungen für die Erlassung weggefallen sind oder die Staatsanwaltschaft erklärt, dass die Voraussetzungen für die Erlassung einer einstweiligen Verfügung nach § 144a StPO nicht bestehen. Die Anordnung tritt im Übrigen außer Kraft,
+- 1. wenn seit ihrer Erlassung sechs Monate vergangen sind, oder
+- 2. sobald das Gericht über einen Antrag auf Erlassung einer einstweiligen Verfügung nach § 144a StPO rechtskräftig entschieden hat.
+
 ## § 37
-<!-- {"label":"§ 37","id":"NOR40015686","since":"1989-08-01","amended_by":"BGBl. Nr. 343/1989"} -->
+<!-- {"label":"§ 37","id":"NOR40045494","since":"2003-10-29","amended_by":"BGBl. I Nr. 93/2003"} -->
 
 §. 37. (1) Soweit der Notar nicht nach diesem Gesetze Mittheilungen aus seinen Acten zu machen hat, ist er den Betheiligten zur Verschwiegenheit über die vor ihm stattgehabten Verhandlungen verpflichtet.
 (2) Der Notar hat auch die bei ihm Beschäftigten zur Geheimhaltung dieser Angelegenheiten zu verpflichten und die Einhaltung dieser Pflicht nach seinen Möglichkeiten zu beobachten.
 (3) Der Notar hat in gerichtlichen und sonstigen behördlichen Verfahren nach Maßgabe der verfahrensrechtlichen Vorschriften das Recht auf Verschwiegenheit im Sinn des Abs. 1. Dieses Recht darf durch gerichtliche oder sonstige behördliche Maßnahmen, insbesondere durch Vernehmung von Hilfskräften des Notars oder dadurch, daß die Herausgabe von Schriftstücken, Bild-, Ton- oder Datenträgern aufgetragen wird oder diese beschlagnahmt werden, nicht umgangen werden; besondere Regelungen zur Abgrenzung dieses Verbots bleiben unberührt.
+(4) Bei Vorliegen eines der in § 36a Abs. 1 Z 1 und 2 angeführten Geschäfte hat der Notar dem Bundesminister für Inneres (Bundeskriminalamt) auf Anfrage über alle ihm bekannten Umstände Auskunft zu erteilen, soweit dies zur Klärung eines gegen die Partei gerichteten Verdachts auf Geldwäscherei (§ 165 StGB) oder Terrorismusfinanzierung (§ 278d StGB) erforderlich ist. Diese Verpflichtung entfällt unter den im § 36c Abs. 1 zweiter Satz genannten Voraussetzungen.
+(5) Die gutgläubige Mitteilung an den Bundesminister für Inneres (Bundeskriminalamt) gemäß §§ 36b und 36c gilt nicht als Verletzung der Verschwiegenheitspflicht sowie anderer vertraglicher oder durch Rechts- und Verwaltungsvorschriften geregelter Bekanntmachungsbeschränkungen (Geheimhaltungspflichten) und zieht für den Notar keinerlei nachteilige Rechtsfolgen nach sich.
+
+## § 37a
+<!-- {"label":"§ 37a","id":"NOR40045495","since":"2003-10-29","amended_by":"BGBl. I Nr. 93/2003"} -->
+
+§ 37a. Abweichend von § 40 Abs. 2 BWG gilt bei Anderkonten von Notaren, dass die Identität der Personen, auf deren Rechnung die Gelder erliegen, vom Notar festzustellen ist (§ 36b Abs. 2). Informationen über die tatsächliche Identität dieser Personen sind dem Kreditinstitut auf Anforderung bekannt zu geben. Die Unterlagen zum Nachweis von deren Identität sind vom Notar aufzubewahren (§ 36b Abs. 4).
 
 ## § 38
 <!-- {"label":"§ 38","id":"NOR40015687","since":"1871-09-14"} -->
@@ -393,10 +433,12 @@ Zeiten eines freiwillig geleisteten Wehrdienstes bis zu einem Höchstausmaß von
 (2) Auf gleiche Weise sind, wenn thunlich, Vollmachten oder andere Beilagen mit der Urkunde zu verbinden. Eignen sich derlei Beilagen nicht zur Anheftung, so sind dieselben mit dem Beilagenzeichen und mit der Geschäftszahl der Notariatsurkunde zu versehen.
 
 ## § 49
-<!-- {"label":"§ 49","id":"NOR40015698","since":"1989-08-01","amended_by":"BGBl. Nr. 343/1989"} -->
+<!-- {"label":"§ 49","id":"NOR40045496","since":"2003-10-29","amended_by":"BGBl. I Nr. 93/2003"} -->
 
 §. 49. (1) In der Regel werden die Notariatsurkunden in Urschrift, und zwar von demjenigen Notare aufbewahrt, der sie aufgenommen hat. Statt der Urschriften erhalten die Parteien Ausfertigungen.
 (2) Die Fälle, in welchen die Herausgabe der Urschrift einer Notariatsurkunde stattfindet, sind in diesem Gesetze bestimmt.
+(3) Die Verpflichtung zur Aufbewahrung von Unterlagen nach § 36b Abs. 4 endet frühestens nach fünf Jahren von dem Zeitpunkt an gerechnet, an dem das Auftragsverhältnis mit der Partei beendet worden ist.
+(4) Belege und Aufzeichnungen über eines der in § 36a Abs. 1 Z 1 und 2 angeführten Geschäfte sind mindestens fünf Jahre ab Abschluss des betreffenden Geschäfts aufzubewahren.
 
 ## § 50
 <!-- {"label":"§ 50","id":"NOR40015699","since":"1989-08-01","amended_by":"BGBl. Nr. 343/1989"} -->
@@ -436,11 +478,11 @@ Zeiten eines freiwillig geleisteten Wehrdienstes bis zu einem Höchstausmaß von
 (3) Die Urkunde ist sohin dem nach den allgemeinen Vorschriften aufzunehmenden Notariatsacte beizuheften und bildet mit ihrem Inhalte einen ergänzenden Bestandtheil desselben.
 
 ## § 55
-<!-- {"label":"§ 55","id":"NOR40015704","since":"1999-06-01","amended_by":"BGBl. I Nr. 72/1999"} -->
+<!-- {"label":"§ 55","id":"NOR40045497","since":"2003-10-29","amended_by":"BGBl. I Nr. 93/2003"} -->
 
 §. 55. (1) Sofern der Notar die Partei nicht persönlich und dem Namen nach selbst kennt, ist ihm ihre Identität zu bestätigen
-- 1. durch einen amtlichen, mit eigenhändiger Unterschrift oder einem Abbild der eigenhändigen Unterschrift versehenen Lichtbildausweis,
-- 2. durch zwei ihm persönlich und dem Namen nach bekannte oder durch amtliche, mit eigenhändigen Unterschriften versehene Lichtbildausweise ausgewiesene Zeugen,
+- 1. durch einen amtlichen Lichtbildausweis (§ 36b Abs. 2 zweiter Satz),
+- 2. durch zwei ihm persönlich und dem Namen nach bekannte oder durch amtlichen Lichtbildausweis (§ 36b Abs. 2 zweiter Satz) ausgewiesene Zeugen,
 - 3. durch einen solcherart bekannten oder ausgewiesenen Zeugen und eine von der Partei vorgewiesene andere Urkunde als einen amtlichen Lichtbildausweis, deren Besitz für die Annahme der Identität des Vorweisenden mit demjenigen, für den die Urkunde bestimmt ist, spricht, sofern sich gegen diese Annahme keine Bedenken ergeben, oder
 - 4. durch einen zugezogenen zweiten Notar.
 (2) Als Identitätszeugen sind Personen ausgeschlossen, die
@@ -534,12 +576,12 @@ Zeiten eines freiwillig geleisteten Wehrdienstes bis zu einem Höchstausmaß von
 (2) Der Notar und die zugezogenen Actszeugen können, wenn sie die Eignung dazu besitzen, auch Zeugen des letzten Willens sein, und es entfällt die Nothwendigkeit der Zuziehung eines dritten Zeugen, wenn im Falle der Zuziehung zweier Notare beide die gesetzliche Eignung als Zeugen des letzten Willens besitzen.
 
 ## § 68
-<!-- {"label":"§ 68","id":"NOR40015717","since":"1989-08-01","amended_by":"BGBl. Nr. 343/1989"} -->
+<!-- {"label":"§ 68","id":"NOR40045522","since":"2003-10-29","amended_by":"BGBl. I Nr. 93/2003"} -->
 
 §. 68. (1) Jeder Notariatsact muß bei Verlust der Kraft einer öffentlichen Urkunde enthalten:
 - a) den Ort, dann Jahr, Monat und Tag der stattgehabten Verhandlung;
-- b) den Vor- und Zunamen, sowie den Amtssitz des Notars, und falls ein zweiter Notar zugegen war (§. 56, zweiter Absatz), auch des letzteren;
-- c) den Vor- und Zunamen der Parteien und der etwa beigezogenen Acts- und Identitätszeugen, Vertrauenspersonen und Dolmetsche;
+- b) den Vor- und Familiennamen, sowie den Amtssitz des Notars, und falls ein zweiter Notar zugegen war (§. 56, zweiter Absatz), auch des letzteren;
+- c) den Vor- und Familiennamen der Parteien und der etwa beigezogenen Acts- und Identitätszeugen, Vertrauenspersonen und Dolmetsche;
 (Anm.: lit. d aufgehoben durch dRGBl. I S 87/1942)
 - e) den Inhalt des Geschäftes unter Hinweis auf die allfälligen Vollmachten oder andere Beilagen, sofern diese nicht angeheftet sind (§ 48 Abs. 2);
 - f) am Schlusse die Anführung, daß der Act den Parteien vorgelesen worden, oder die Bezeichnung derjenigen Förmlichkeiten, durch welche nach den Bestimmungen dieses Gesetzes die Vorlesung ersetzt wurde und die Anführung der Genehmigung des Actes durch die Parteien;
@@ -551,7 +593,7 @@ sie ihr Handzeichen beifügen, und es muß im ersten Falle der Name der Partei v
 Kann eine Partei auch ein Handzeichen nicht beifügen, so muß
 das entgegenstehende Hinderniß ausdrücklich angeführt und von den Actszeugen besonders bestätigt werden.
 - h) Die Unterschrift des Notars unter Beidrückung seines Amtssiegels, und im Falle des zweiten Absatzes des §. 56 beider Notare.
-(2) Der Notar hat außerdem im Akt Beruf und Anschrift der Parteien, Akts- und Identitätszeugen, Vertrauenspersonen und Dolmetscher nach Angabe oder eigener Kenntnis anzuführen und ferner anzugeben, ob er diese Personen kennt oder auf welche Art ihm ihre Identität bestätigt worden ist. Wird im Notariatsakt auch das Geburtsdatum der Partei beurkundet, so hat der Notar anzugeben, ob ihm dieses bekannt oder auf welche Art es ihm bestätigt worden ist. Ein Verstoß gegen diese Bestimmungen benimmt jedoch dem Akt nicht die Eigenschaft einer öffentlichen Urkunde.
+(2) Der Notar hat außerdem im Akt die Anschrift der Parteien, Akts- und Identitätszeugen, Vertrauenspersonen und Dolmetscher nach Angabe oder eigener Kenntnis anzuführen und ferner anzugeben, ob er diese Personen kennt oder auf welche Art ihm ihre Identität bestätigt worden ist. Wird im Notariatsakt auch das Geburtsdatum der Partei beurkundet, so hat der Notar anzugeben, ob ihm dieses bekannt oder auf welche Art es ihm bestätigt worden ist. Ein Verstoß gegen diese Bestimmungen benimmt jedoch dem Akt nicht die Eigenschaft einer öffentlichen Urkunde.
 
 ## § 69
 <!-- {"label":"§ 69","id":"NOR40015718","since":"1993-11-01","amended_by":"BGBl. Nr. 692/1993"} -->
@@ -655,24 +697,24 @@ b) Beglaubigung von Uebersetzungen.
 (4) Die Eintragung in das Geschäftsregister und die Einlegung einer Urschrift in die Acten des Notars ist nicht erforderlich.
 
 ## § 79
-<!-- {"label":"§ 79","id":"NOR40015729","since":"1993-11-01","amended_by":"BGBl. Nr. 692/1993"} -->
+<!-- {"label":"§ 79","id":"NOR40045523","since":"2003-10-29","amended_by":"BGBl. I Nr. 93/2003"} -->
 
 c) Beglaubigung von Unterschriften und Handzeichen sowie der Echtheit der Schrift
 §. 79. (1) Der Notar kann die Echtheit einer Unterschrift (Firmazeichnung) oder eines Handzeichens beurkunden, wenn die Partei in seiner Gegenwart eigenhändig unterschrieben oder das Handzeichen gesetzt oder vor ihm eine Unterzeichnung als die ihre anerkannt hat.
 (2) Die Echtheit der Unterschrift (Firmazeichnung) von gesetzlichen Vertretern oder Prokuristen von Gebietskörperschaften, verstaatlichten Unternehmen oder sonstigen unter öffentlicher Aufsicht stehenden juristischen Personen kann der Notar auch dann beurkunden, wenn die betreffende Person die Echtheit dem Notar gegenüber schriftlich anerkennt und von ihr bei dem Notar eine für künftige Beglaubigungen abgegebene, von ihm beglaubigte und entgegengenommene Musterunterschrift aufliegt. Dies gilt auch für Handlungsbevollmächtigte der im ersten Satz angeführten Rechtsträger, sofern diese durch eine beim Notar aufliegende beglaubigte Vollmacht ausgewiesen sind.
 (3) Für die Feststellung der Identität der Partei, gegebenenfalls auch deren Geburtsdatum, gilt der § 55.
 (4) Ein Verstoß gegen die Bestimmungen der Abs. 1 bis 3 benimmt der Beglaubigung nicht deren Kraft als öffentliche Urkunde, wenn die beglaubigte Unterschrift echt ist.
-(5) Die Beurkundung geschieht durch einen Vermerk, der die Geschäftszahl des Beurkundungsregisters, Vor- und Familiennamen der Partei gegebenenfalls auch deren Geburtsdatum, und die Bestätigung der Echtheit der Unterschrift (Firmazeichnung) oder des Handzeichens zu enthalten hat. Beruf und Anschrift der Partei sind nach deren Angaben beizufügen. Ist die Urkunde für das Ausland bestimmt, so kann der Notar auch die eingehaltenen Förmlichkeiten sowie hiezu von der Partei abgegebene kurze Erklärungen in den Vermerk aufnehmen.
+(5) Die Beurkundung geschieht durch einen Vermerk, der die Geschäftszahl des Beurkundungsregisters, Vor- und Familiennamen der Partei gegebenenfalls auch deren Geburtsdatum, und die Bestätigung der Echtheit der Unterschrift (Firmazeichnung) oder des Handzeichens zu enthalten hat. Die Anschrift der Partei ist nach deren Angaben beizufügen. Ist die Urkunde für das Ausland bestimmt, so kann der Notar auch die eingehaltenen Förmlichkeiten sowie hiezu von der Partei abgegebene kurze Erklärungen in den Vermerk aufnehmen.
 (6) Der Notar hat von dem Inhalte der Urkunde nur soweit Kenntnis zu nehmen, als dies zur Eintragung in das Beurkundungsregister notwendig ist. Für den Inhalt der Urkunde oder die Berechtigung der Partei ist der Notar nicht verantwortlich. Die Vorschrift des § 34 findet keine Anwendung.
 (7) Ist der Beteiligte blind oder des Lesens unkundig, so soll ihm vor der Beglaubigung der Unterschrift oder des Handzeichens die Urkunde vorgelesen werden.
 (8) Der Notar kann auch die Echtheit der Schrift der Partei beurkunden, wenn die Partei die Schrift vor dem Notar eigenhändig gesetzt oder als eigenhändig von ihr stammend anerkannt hat. Die Abs. 3 bis 7 gelten sinngemäß.
 
 ## § 80
-<!-- {"label":"§ 80","id":"NOR40015730","since":"1989-08-01","amended_by":"BGBl. Nr. 343/1989"} -->
+<!-- {"label":"§ 80","id":"NOR40045524","since":"2003-10-29","amended_by":"BGBl. I Nr. 93/2003"} -->
 
 d) Beurkundung über den Zeitpunct der Vorweisung
 einer Urkunde.
-§. 80. (1) Die Beurkundung über den Zeitpunkt, in dem eine Urkunde dem Notar vorgewiesen wird, geschieht durch einen Vermerk auf der Urkunde selbst, in dem der Tag, der Monat und das Jahr und, wenn nötig, auch die Stunde der Vorweisung, die Geschäftszahl des Beurkundungsregisters, Vor- und Zuname, Beschäftigung und Wohnort der vorweisenden Partei angegeben sind.
+§. 80. (1) Die Beurkundung über den Zeitpunkt, in dem eine Urkunde dem Notar vorgewiesen wird, geschieht durch einen Vermerk auf der Urkunde selbst, in dem der Tag, der Monat und das Jahr und, wenn nötig, auch die Stunde der Vorweisung, die Geschäftszahl des Beurkundungsregisters, Vor- und Familiennamen und der Anschrift der vorweisenden Partei angegeben sind.
 (2) Auf Verlangen ist auch die Identität der Person des Vorweisenden festzustellen und in der Beurkundung anzugeben, auf welcher Grundlage die Identität als festgestellt angenommen worden ist. Für die Feststellung der Identität gilt der § 55. Außer diesem Fall haftet der Notar nicht für die Identität der vorweisenden Partei.
 
 ## § 81
@@ -683,9 +725,9 @@ einer Urkunde.
 (2) Die Beurkundung ist in Urschrift auszustellen. In der Beurkundung ist zu bestätigen, daß die Person, deren Leben bezeugt wird, persönlich vor dem Notar erschienen ist. Hiebei sind Tag, Monat und Jahr sowie auf Verlangen die Stunde des Vorganges und ferner anzugeben, auf welcher Grundlage die Identität als festgestellt angenommen worden ist.
 
 ## § 82
-<!-- {"label":"§ 82","id":"NOR40015732","since":"1993-11-01","amended_by":"BGBl. Nr. 692/1993"} -->
+<!-- {"label":"§ 82","id":"NOR40045525","since":"2003-10-29","amended_by":"BGBl. I Nr. 93/2003"} -->
 
-§. 82. (1) Die in den Beurkundungen nach den §§ 79 bis 81 bestätigten Tatsachen sind in ein Beurkundungsregister einzutragen. Das Beurkundungsregister hat Spalten für die fortlaufende Beurkundungsregisterzahl, für Vor- und Zunamen, Beruf, Anschrift und Unterschrift der Parteien, für Eintragungen über Art, Gegenstand und Tag der Beurkundung sowie über die Art der Feststellung der Identität der Parteien, für die Unterschrift allfälliger Identitätszeugen sowie für Anmerkungen zu enthalten. Näheres ist durch Richtlinien der Österreichischen Notariatskammer zu regeln.
+§. 82. (1) Die in den Beurkundungen nach den §§ 79 bis 81 bestätigten Tatsachen sind in ein Beurkundungsregister einzutragen. Das Beurkundungsregister hat Spalten für die fortlaufende Beurkundungsregisterzahl, für Vor- und Familiennamen, Anschrift und Unterschrift der Parteien, für Eintragungen über Art, Gegenstand und Tag der Beurkundung sowie über die Art der Feststellung der Identität der Parteien, für die Unterschrift allfälliger Identitätszeugen sowie für Anmerkungen zu enthalten. Näheres ist durch Richtlinien der Österreichischen Notariatskammer zu regeln.
 (2) Die Eintragung in das Register ist von den Beteiligten und den Zeugen zu unterfertigen. Kann eine Partei nicht schreiben, so hat sie ihr Handzeichen beizusetzen und es sind zwei Zeugen zuzuziehen, deren einer den Namen des Unterzeichneten beizusetzen hat. Kann ein Zeuge nicht schreiben, so ist sein Handzeichen durch den zweiten Zeugen zu bestätigen. Wird das Beurkundungsregister durch automationsunterstützte Datenverarbeitung geführt, so sind die Unterschriften oder Handzeichen in einem gesonderten Unterschriftenregister zu leisten, dessen Form und Inhalt durch Richtlinien der Österreichischen Notariatskammer geregelt werden. Für die Führung des Beurkundungsregisters durch automationsunterstützte Datenverarbeitung sind in den Richtlinien auch Datenschutzmaßnahmen, insbesondere hinsichtlich Datensicherung, Zugangskontrolle undManipulationssicherheit, vorzusehen.
 (3) Die Beurkundung kann auch auf einem gesonderten Blatt vermerkt werden; dieser Vermerk ist von den Beteiligten und den Zeugen zu unterfertigen und nachträglich im Beurkundungsregister ersichtlich zu machen. In diesem Fall ist der erste Satz des Abs. 2 nicht anzuwenden.
 (4) Beglaubigt der Notar die Echtheit der Unterschrift (Firmazeichnung) auf Grund schriftlicher Anerkennung nach § 79 Abs. 2, so ersetzt die Anerkennungserklärung die nach den Abs. 2 oder 3 vorzunehmende Unterfertigung der Partei. Die Anerkennungserklärungen sind zusammen mit den Vermerkblättern geordnet aufzubewahren.
@@ -736,12 +778,12 @@ g) Beurkundung von Beratungen und Beschlüssen.
 (4) Die in Urschrift zu erteilende Beurkundung kann sich auf einzelne Teile des Protokolles beschränken; dies ist in der Beurkundung ersichtlich zu machen.
 
 ## § 88
-<!-- {"label":"§ 88","id":"NOR40015739","since":"1993-11-01","amended_by":"BGBl. Nr. 692/1993"} -->
+<!-- {"label":"§ 88","id":"NOR40045526","since":"2003-10-29","amended_by":"BGBl. I Nr. 93/2003"} -->
 
 h) Beurkundung thatsächlicher Vorgänge.
 §. 88. (1) Zur Beurkundung anderer thatsächlicher Vorgänge, wie insbesondere von Offertverhandlungen, Auslosungen oder der Vorweisung von Gegenständen ist der Notar berufen, wenn dadurch rechtliche Wirkungen begründet werden sollen, und wenn der thatsächliche Vorgang in Gegenwart des Notars stattgehabt hat.
-(2) Zu der im Abs. 1 genannten Beurkundung hat der Notar unter Zuziehung zweier Zeugen, deren Identität ihm auf die im § 55 vorgesehene Art bestätigt worden ist, ein Protokoll aufzunehmen. Dieses hat die genaue Beschreibung des vor ihm und den beiden Zeugen stattgehabten Vorganges unter Angabe des Ortes und der Zeit, Vor- und Familiennamen der ersuchenden Partei und der sonst an dem Vorgang beteiligten Personen zu enthalten. Sofern die Voraussetzungen hiezu vorliegen (§ 55), ist auf Verlangen der ersuchenden Partei in dem Protokoll auch anzugeben, ob der Notar die ersuchende Partei oder andere am Vorgang beteiligte Personen kennt oder auf welche Art ihm die Identität bestätigt worden ist. Außer diesem Fall haftet der Notar nicht für die Identität der in dem Protokoll genannten Personen.
-(3) Das Protokoll muß von den beiden Zeugen und von der ersuchenden Partei unterzeichnet werden. (§. 82, Absatz 2.)
+(2) Zu der im Abs. 1 genannten Beurkundung hat der Notar ein Protokoll aufzunehmen. Dieses hat die genaue Beschreibung des vor ihm stattgehabten Vorganges unter Angabe des Ortes und der Zeit, Vor- und Familiennamen der ersuchenden Partei und der sonst an dem Vorgang beteiligten Personen zu enthalten. Sofern die Voraussetzungen hiezu vorliegen (§ 55), ist auf Verlangen der ersuchenden Partei in dem Protokoll auch anzugeben, ob der Notar die ersuchende Partei oder andere am Vorgang beteiligte Personen kennt oder auf welche Art ihm die Identität bestätigt worden ist. Außer diesem Fall haftet der Notar nicht für die Identität der in dem Protokoll genannten Personen.
+(3) Das Protokoll muß von der ersuchenden Partei unterzeichnet werden. (§. 82, Absatz 2.)
 (4) Die in Urschrift zu ertheilende Beurkundung muß den ganzen Inhalt des Protokolles umfassen.
 (5) Beurkundet der Notar die Aufnahme eines tatsächlichen Vorganges auf einen Informationsträger, wie Mikrofilm, Schallträger, Magnetband oder sonstige Datenträger, und nimmt er hiebei diesen Informationsträger in seine Verwahrung, so kann er bei der Wiedergabe der Aufnahme beglaubigen, daß diese Wiedergabe mit dem aufgenommenen tatsächlichen Vorgang und mit dem Gegenstand der Aufnahme übereinstimmt; für den letztgenannten Fall ist der § 77 sinngemäß anzuwenden. Nimmt der Notar einen ihm von der Partei übergebenen Informationsträger in seine Verwahrung, so kann er auf Ersuchen der Partei bestätigen, daß ein von ihm auf seiner Anlage davon hergestellter Ausdruck von diesem Informationsträger stammt oder daß der Inhalt des verwahrten Informationsträgers auf einen weiteren Informationsträger unter seiner Aufsicht auf seiner Anlage überspielt oder kopiert worden ist.
 (6) Wird dem Notar ein Schriftstück im Weg einer Telekopie übermittelt, so kann der Notar auf einer beglaubigten Abschrift oder Kopie der Telekopie einen Vermerk über Tag und Uhrzeit des Einlangens der Telekopie bei ihm setzen. Der Zuziehung von Zeugen bedarf es nicht. Die Eintragung in das Geschäftsregister und die Einlegung einer Urschrift in die Akten des Notars ist nicht erforderlich.
@@ -884,9 +926,9 @@ Uebernahme von Urkunden zur Verwahrung, und von Geldern und Werthpapieren zur Au
 (2) Bares Geld jedoch, öffentliche Schuldverschreibungen und andere im gemeinen Verkehre stehende Werthpapiere ist der Notar kraft seines Amtes nur in einstweilige Verwahrung gemäß den Bestimmungen der §§. 107 bis 109 zu übernehmen berufen.
 
 ## § 105
-<!-- {"label":"§ 105","id":"NOR40015759","since":"1989-08-01","amended_by":"BGBl. Nr. 343/1989"} -->
+<!-- {"label":"§ 105","id":"NOR40045527","since":"2003-10-29","amended_by":"BGBl. I Nr. 93/2003"} -->
 
-§. 105. (1) Bei der Uebernahme von Urkunden hat der Notar ein Protokoll aufzunehmen, in welchem Ort und Zeit der Hinterlegung, Vor- und Zuname, Stand und Wohnort des Uebergebers, die Bezeichnung der hinterlegten Urkunden und die Personen, an welche etwa der Uebergeber die Urkunden ausgefolgt haben will, anzuführen sind. Das Protokoll ist von der Partei und dem Notare zu unterschreiben und mit dem Amtssiegel des letzteren zu versehen.
+§ 105. (1) Bei der Uebernahme von Urkunden hat der Notar ein Protokoll aufzunehmen, in welchem Ort und Zeit der Hinterlegung, Vor- und Familienname und Anschrift des Uebergebers, die Bezeichnung der hinterlegten Urkunden und die Personen, an welche etwa der Uebergeber die Urkunden ausgefolgt haben will, anzuführen sind. Das Protokoll ist von der Partei und dem Notare zu unterschreiben und mit dem Amtssiegel des letzteren zu versehen.
 (2) Werden die Urkunden dem Notare brieflich übersandt, so vertritt der Brief die Stelle des Protokolles.
 (3) Der Partei ist ein Empfangsschein auszufertigen.
 
@@ -959,12 +1001,12 @@ Behandlung der aufzubewahrenden Acten und Führung der Verzeichnisse.
 (4) Das Geschäftsregister kann auch durch automationsunterstützte, fortlaufende Aufzeichnungen geführt werden. In diesem Fall ist zum 31. Dezember eines jeden Jahres ein vom Notar unterfertigter Ausdruck des Registers herzustellen, zu binden, zu siegeln und dem Präsidenten der Notariatskammer zu übergeben, der in sinngemäßer Anwendung des § 115 zweiter und dritter Satz vorzugehen hat. § 82 Abs. 2 letzter Satz gilt sinngemäß.
 
 ## § 113
-<!-- {"label":"§ 113","id":"NOR40015769","since":"1977-05-01","amended_by":"BGBl. Nr. 162/1977"} -->
+<!-- {"label":"§ 113","id":"NOR40045528","since":"2003-10-29","amended_by":"BGBl. I Nr. 93/2003"} -->
 
 §. 113. Das Geschäftsregister muß folgende Rubriken enthalten:
 - a) für die fortlaufende Geschäftszahl;
 - b) für das Datum des Actes;
-- c) für Vor- und Zunamen, Stand und Wohnort der Parteien;
+- c) für Vor- und Familiennamen sowie Wohnort der Parteien;
 - d) für den Gegenstand des Vertrages oder Geschäftes mit Angabe des Wertes, wenn dieser in der Urkunde bestimmt ist;
 - e) (Anm.: aufgehoben durch BGBl. Nr. 162/1977)
 - f) für allfällige Anmerkungen.
@@ -995,11 +1037,11 @@ Das Tagebuch und das Kassabuch können auch in Karteiform geführt werden.
 (3) Protestvermerke sind für die Dauer von 10 Jahren aufzubewahren.
 
 ## § 117
-<!-- {"label":"§ 117","id":"NOR40015773","since":"1993-11-01","amended_by":"BGBl. Nr. 692/1993"} -->
+<!-- {"label":"§ 117","id":"NOR40045529","since":"2003-10-29","amended_by":"BGBl. I Nr. 93/2003"} -->
 
 **VII. Hauptstück.**
 **Notariatscandidaten und Notariatssubstituten.**
-§ 117. (1) Der Notar kann in seiner Kanzlei Angestellte unter seiner Leitung und Aufsicht zum Notariat heranbilden.
+§ 117. (1) Der Notar kann in seiner Kanzlei Angestellte unter seiner Leitung und Aufsicht zum Notariat heranbilden. Er hat diese Angestellten sowie die sonstigen bei ihm Beschäftigten durch geeignete Maßnahmen mit den Bestimmungen, die der Verhinderung oder der Bekämpfung der Geldwäscherei (§ 165 StGB) oder der Terrorismusfinanzierung (§ 278d StGB) dienen, vertraut zu machen. Diese Maßnahmen schließen unter anderem die Teilnahme des Notars und des Notariatskandidaten an besonderen Fortbildungsprogrammen (§ 134 NO) zur Erkennung mit Geldwäscherei (§ 165 StGB) oder Terrorismusfinanzierung (§ 278d StGB) zusammenhängender Geschäfte und richtigem Verhalten in solchen Fällen ein.
 (2) Notariatskandidaten sind diese Angestellten nur, wenn sie in das bei der Notariatskammer geführte Verzeichnis der Notariatskandidaten eingetragen sind. Die Eintragung ist auf Anzeige des Notars vorzunehmen, wenn die Voraussetzungen hiefür gegeben sind.
 (3) Der Eingetragene ist vom Tag des Einlangens der Anzeige über den Eintritt, frühestens jedoch vom Tag des Beginns seiner Tätigkeit an Notariatskandidat.
 (4) Der Notar hat den Austritt des Notariatskandidaten aus seiner Kanzlei und eine Unterbrechung der praktischen Verwendung unverzüglich der Notariatskammer anzuzeigen.
@@ -1203,7 +1245,7 @@ des Standes und seiner Angestellten und die Schaffung und Regelung der solchen Z
 (4) Für ein Mitglied aus dem Kandidatenstande, das durch Unterbrechung der Praxis ausscheidet, ist eine Ergänzungswahl vorzunehmen. Vor Ablauf der im § 130, Absatz 3, genannten Frist kann eine Ergänzungswahl nur vorgenommen werden, wenn dieses Mitglied sich einem anderen Berufe zuwendet.
 
 ## § 134
-<!-- {"label":"§ 134","id":"NOR40015794","since":"1999-06-01","amended_by":"BGBl. I Nr. 72/1999"} -->
+<!-- {"label":"§ 134","id":"NOR40045530","since":"2003-10-29","amended_by":"BGBl. I Nr. 93/2003"} -->
 
 § 134.
 (1) Der Notariatskammer obliegt die Wahrung der Ehre und Würde des Standes und die Vertretung der Standesinteressen.
@@ -1225,6 +1267,7 @@ Rückstandsausweise und rechtskräftige Beschlüsse der Kammer über die an die 
 - 13. die Entscheidung über die Teilnahme der Kandidaten am Notariatskollegium (§ 124) und über ihre Wählbarkeit (§ 130, Absatz 1);
 - 14. die Vorbereitung von Kollektivverträgen;
 - 15. die Durchführung und die Anerkennung der für Notariatskandidaten verbindlichen Ausbildungsveranstaltungen gemäß den von der Österreichischen Notariatskammer erlassenen Richtlinien (§ 140a Abs. 2 Z 8);
+- 15a. die Förderung der wirtschaftlichen Interessen des Notariats, seiner Standesmitglieder und ehemaligen Standesmitglieder;
 - 16. die Schaffung von und die Beteiligung an Instituten, Einrichtungen, Fonds, Stiftungen, Unternehmen oder Pensionskassen, die geeignet sind, die sozialen, wirtschaftlichen, organisatorischen, ausbildungsmäßigen oder standespolitischen Interessen des Notariats, seiner Standesmitglieder und ehemaligen Standesmitglieder sowie deren Angehörigen und Hinterbliebenen zu fördern, und die Festsetzung der zur Erfüllung dieser Aufgaben erforderlichen Beiträge sowie der Grundsätze, nach denen diese durch die Kammer oder durch die Versicherungsanstalt des österreichischen Notariates nach § 87 Abs. 3 Notarversicherungsgesetz 1972 eingehoben werden; im Einzelfall kann die Kammer auch beschließen, daß die Beiträge von den jeweiligen Rechtsträgern im Umfang der von ihnen erbrachten Leistungen unmittelbar vorgeschrieben und eingehoben werden.
 
 ## § 135
@@ -1275,13 +1318,14 @@ Rückstandsausweise und rechtskräftige Beschlüsse der Kammer über die an die 
 (2) Die Österreichische Notariatskammer ist berechtigt, das Staatswappen zu führen; ihr Amtssiegel hat das Staatswappen und die Umschrift “Österreichische Notariatskammer” zu enthalten.
 
 ## § 140a
-<!-- {"label":"§ 140a","id":"NOR40015801","since":"1999-06-01","amended_by":"BGBl. I Nr. 72/1999"} -->
+<!-- {"label":"§ 140a","id":"NOR40045531","since":"2003-10-29","amended_by":"BGBl. I Nr. 93/2003"} -->
 
 § 140a. (1) Die Österreichische Notariatskammer ist, soweit es das österreichische Notariat in seiner Gesamtheit oder über den Bereich einer einzelnen Notariatskammer hinaus betrifft, zur Wahrung seiner Rechte und Angelegenheiten sowie zu seiner Vertretung berufen.
 (2) Zu ihrem Wirkungsbereich gehören besonders
-- 1. die Erstattung von Gesetzesvorschlägen und Gutachten zu Gesetzentwürfen sowie von Vorschlägen auf Änderungen in der Organisation des Notariats und auf Änderungen in den Tarifen, ferner die Erstellung von Gutachten über Verminderung oder Vermehrung von Notarstellen und über die Verlegung von Amtssitzen der Notare;
+- 1. die Erstattung von Gesetzesvorschlägen und Gutachten zu Gesetzentwürfen, die Anzeige von Mängeln der Rechtspflege und Verwaltung bei der zuständigen Stelle und die Erstattung von Vorschlägen zur Verbesserung von Rechtspflege und Verwaltung sowie von Vorschlägen auf Änderungen in der Organisation des Notariats und auf Änderungen in den Tarifen, ferner die Erstellung von Gutachten über Verminderung oder Vermehrung von Notarstellen und über die Verlegung von Amtssitzen der Notare;
 - 2. die Festsetzung der Beiträge der Notariatskammern zur Deckung ihres Aufwandes;
 - 3. die Pflege der Beziehungen zu anderen Berufsorganisationen des In- und Auslandes mit gleichem oder ähnlichem Aufgabenbereich;
+- 3a. die Förderung der wirtschaftlichen Interessen des Notariats, seiner Standesmitglieder und ehemaligen Standesmitglieder,
 - 4. die Schaffung von und die Beteiligung an Instituten, Einrichtungen, Fonds, Stiftungen, Unternehmen oder Pensionskassen, die geeignet sind, die sozialen, wirtschaftlichen, organisatorischen, ausbildungsmäßigen oder standespolitischen Interessen des Notariats, seiner Standesmitglieder und ehemaligen Standesmitglieder sowie deren Angehörigen und Hinterbliebenen zu fördern, und die Festsetzung der zur Erfüllung dieser Aufgaben erforderlichen Beiträge sowie der Grundsätze, nach denen diese durch die Notariatskammern oder durch die Versicherungsanstalt des österreichischen Notariates gemäß § 87 Abs. 3 Notarversicherungsgesetz 1972 eingehoben werden; im Einzelfall kann die Österreichische Notariatskammer auch beschließen, daß die Beiträge von den jeweiligen Rechtsträgern im Umfang der von ihnen erbrachten Leistungen unmittelbar vorgeschrieben und eingehoben werden;
 - 5. die Schaffung von Einrichtungen der Personenversicherung zur Versorgung ihrer Mitglieder und deren Angehörigen sowie sonstiger Personen, die Leistungen von der Versicherungsanstalt des österreichischen Notariates beziehen, insbesondere solcher Einrichtungen, die den Leistungen nach dem Gewerblichen Sozialversicherungsgesetz gleichartige oder zumindest annähernd gleichwertige Leistungen gewähren; diese Einrichtungen können auch in Form einer von der Österreichischen Notariatskammer abgeschlossenen vertraglichen Gruppenversicherung bestehen;
 - 6. auf Ansuchen die Vermittlung bei Meinungsverschiedenheiten und Streitigkeiten im Sinn des § 134 Abs. 2 Z 3, wenn es sich um Standesangehörige verschiedener Kammersprengel handelt;
@@ -1327,13 +1371,13 @@ zu übermitteln.
 (3) In den von der Österreichischen Notariatskammer nach § 140b Abs. 4 zu erlassenden Richtlinien sind unter Bedachtnahme auf die technischen und personellen Möglichkeiten auch die Art der speicherbaren Privaturkunden und der Zeitpunkt der Aufnahme des Betriebs des Urkundenarchivs und der Speicherungspflicht zu regeln.
 
 ## § 140f
-<!-- {"label":"§ 140f","id":"NOR40015806","since":"1999-06-01","amended_by":"BGBl. I Nr. 72/1999"} -->
+<!-- {"label":"§ 140f","id":"NOR40045532","since":"2003-10-29","amended_by":"BGBl. I Nr. 93/2003"} -->
 
-§ 140f. (1) Das „Teilzeitnutzungsregister des österreichischen Notariats” dient der Registrierung der von den Notaren übernommenen Treuhandschaften nach § 10 des Teilzeitnutzungsgesetzes, BGBl. I Nr. 32/1997. Einzutragen sind der Notar, der Eigentümer der Liegenschaft, an der Teilzeitnutzungsrechte bestehen, der Betreiber der Teilzeitnutzungsanlage, das Datum der Nutzungsverträge, die Erwerber der Teilzeitnutzungsrechte, das Ausmaß der Nutzungsrechte (§ 4 Abs. 3 Z 1 lit. a TNG), die Dauer der Nutzungsrechte (§ 4 Abs. 3 Z 1 lit. c TNG) und der Hinweis auf die Reallast des Betreibens der Teilzeitnutzungsanlage nach § 10 Abs. 1 oder die Treuhänderhypothek nach § 10 Abs. 2 TNG.
+§ 140f. (1) Das “Teilzeitnutzungsregister des österreichischen Notariats” dient der Registrierung der von den Notaren übernommenen Treuhandschaften nach § 10 des Teilzeitnutzungsgesetzes, BGBl. I Nr. 32/1997. Einzutragen sind der Notar, der Eigentümer der Liegenschaft, an der Teilzeitnutzungsrechte bestehen, der Betreiber der Teilzeitnutzungsanlage, das Datum der Nutzungsverträge, die Erwerber der Teilzeitnutzungsrechte, das Ausmaß der Nutzungsrechte (§ 4 Abs. 3 Z 1 lit. a TNG), die Dauer der Nutzungsrechte (§ 4 Abs. 3 Z 1 lit. c TNG) und der Hinweis auf die Reallast des Betreibens der Teilzeitnutzungsanlage nach § 10 Abs. 1 oder die Treuhänderhypothek nach § 10 Abs. 2 TNG.
 (2) Jeder Notar ist bei Übernahme einer Treuhandschaft gemäß § 10 TNG nach Maßgabe der von der Österreichischen Notariatskammer hiezu erlassenen Richtlinie zur Eintragung der im Abs. 1 genannten Daten, insbesondere unter Angabe des Namens und Geburtsdatums der am Nutzungsvertrag beteiligten natürlichen Personen bzw. des Firmenwortlauts der beteiligten juristischen Personen, im Teilzeitnutzungsregister verpflichtet.
 (3) Der Notar hat den Eigentümer der Liegenschaft und den Betreiber der Teilzeitnutzungsanlage von der Eintragung zu verständigen und jedem Erwerber eine Bestätigung über die Eintragung seines Nutzungsrechts auszufolgen. Die Österreichische Notariatskammer hat jedem der Genannten die Einsichtnahme in das für die jeweilige Teilzeitnutzungsanlage geführte Verzeichnis zu ermöglichen.
 (4) Die Österreichische Notariatskammer hat die registrierten Daten
-- a) bei Anfragen von Verlassenschaftsgerichten und öffentlichen Notaren als Gerichtskommissär in Verlassenschaften an diese und
+- a) bei Anfragen von Verlassenschafts-, Pflegschafts- und Konkursgerichten sowie öffentlichen Notaren als Gerichtskommissär an diese und
 - b) zu Kontrollzwecken an Notare auf deren Verlangen hinsichtlich der von ihnen eingetragenen Daten zu übermitteln.
 (5) Nach Maßgabe der technischen und personellen Möglichkeiten ist jedermann zur Abfrage des Teilzeitnutzungsregisters (Abfrage nach eingetragenen Objekten, nach Betreibern und Treuhändern), mit Ausnahme des Verzeichnisses der Nutzungsberechtigten, im automationsunterstützten Datenverkehr befugt.
 (6) In den von der Österreichischen Notariatskammer nach § 140b Abs. 4 zu erlassenden Richtlinien ist auch der nach Maßgabe der technischen und personellen Möglichkeiten festzusetzende Zeitpunkt der Aufnahme des Betriebs des Teilzeitnutzungsregisters und der Eintragungspflicht zu regeln.
@@ -1853,10 +1897,12 @@ Die beiliegende Notariatsordnung hat mit Ablauf von drei Monaten vom Tage der Ku
 - 6. Verweisungen in diesem Bundesgesetz auf andere Rechtsvorschriften des Bundes sind als Verweisungen auf die jeweils geltende Fassung zu verstehen. Wird in anderen Bundesgesetzen auf Bestimmungen verwiesen, an deren Stelle mit dem Inkrafttreten dieses Bundesgesetzes neue Bestimmungen wirksam werden, so sind diese Verweisungen auf die entsprechenden neuen Bestimmungen zu beziehen.
 
 ## Art. 6
-<!-- {"label":"Art. 6","id":"NOR40015645","since":"1871-09-14"} -->
+<!-- {"label":"Art. 6","id":"NOR40045876","since":"2003-10-29"} -->
 
-**Artikel VI.**
-Der Justizminister wird für die Dauer von drei Jahren, vom Beginne der Wirksamkeit dieses Gesetzes, ermächtigt, bei Vorhandensein der übrigen gesetzlichen Erfordernisse (§. 6 der Notariatsordnung) nach Maßgabe des Bedarfes Bewerber, welche eine im Ganzen vierjährige Verwendung im praktischen Justizdienste nachweisen, zu Notaren zu ernennen, wenn sie auch eine durch zwei Jahre bei einem Notare genommene Praxis (§. 6, lit. d) auszuweisen nicht vermögen, dieß jedoch nur für den Fall, wenn um die zu besetzende Notarstelle kein mit allen gesetzlichen Erfordernissen versehener, für die betreffende Stelle geeigneter Bewerber einschreitet.
+**Artikel VI**
+**Umsetzung von Gemeinschaftsrecht**
+**(Anm.: aus BGBl. I Nr. 93/2003, zu den §§ 36a, 36b, 36c, 37, 37a, 49 und 117, RGBl. Nr. 75/1871)**
+Durch Art. I (§§ 8a, 8b, 8c, 9 Abs. 4 und 5, 9a, 12 Abs. 3 und 4 sowie 21b Abs. 2 RAO) dieses Bundesgesetzes im Verein mit dem geltenden § 23 RAO und dem Bundesgesetz vom 28. Juni 1990, BGBl. Nr. 474, über das Disziplinarrecht der Rechtsanwälte und Rechtsanwaltsanwärter (Disziplinarstatut für Rechtsanwälte und Rechtsanwaltsanwärter) sowie durch Art. V (§§ 36a, 36b, 36c, 37 Abs. 4 und 5, 37a, 49 Abs. 3 und 4 sowie 117 Abs. 1 NO) dieses Bundesgesetzes im Verein mit den geltenden Bestimmungen des X. Hauptstücks der NO wird die Richtlinie 91/308/EWG des Rates, ABl. Nr. L 166 vom 28. Juni 1991, in der Fassung der Richtlinie 2001/97/EG des Europäischen Parlaments und des Rates vom 4. Dezember 2001 zur Verhinderung der Nutzung des Finanzsystems zum Zwecke der Geldwäsche, ABl. Nr. L 344 vom 28. Dezember 2001, für den Bereich der Notare und Rechtsanwälte umgesetzt.
 
 ## Art. 7
 <!-- {"label":"Art. 7","id":"NOR40015646","since":"1989-08-01","amended_by":"BGBl. Nr. 343/1989"} -->
