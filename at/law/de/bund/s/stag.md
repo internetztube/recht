@@ -110,6 +110,19 @@ Monats- und Jahresberichte
 (4) Alljährlich haben die Staatsanwaltschaften den Oberstaatsanwaltschaften und diese sowie die Generalprokuratur dem Bundesministerium für Justiz ihre Wahrnehmungen über Zustand und Gang der Rechtspflege sowie über Mängel der Gesetzgebung oder des Geschäftsganges zu berichten und gegebenenfalls geeignete Änderungsvorschläge zu unterbreiten.
 (5) Die Staatsanwaltschaften und die Oberstaatsanwaltschaften haben unbeschadet der Verpflichtung nach Abs. 2 an Statistiken und automationsunterstützten Informationssystemen im Justizbereich durch Beistellung von Daten und Unterlagen mitzuwirken. Auch die Generalprokuratur hat gegebenenfalls einen Beitrag zu Statistiken und Informationssystemen zu leisten.
 
+## § 10a
+<!-- {"label":"§ 10a","id":"NOR12016283","since":"1998-01-01","amended_by":"BGBl. I Nr. 105/1997"} -->
+
+Berichte über besondere Ermittlungsmaßnahmen
+§ 10a. (1) Über beabsichtigte Anträge auf optische oder akustische Überwachung von Personen unter Verwendung technischer Mittel nach § 149d Abs. 1 Z 2 und 3 StPO oder auf Durchführung eines automationsunterstützten Datenabgleichs haben die Staatsanwaltschaften den Oberstaatsanwaltschaften zu berichten; § 8 Abs. 4 letzter Satz gilt entsprechend.
+(2) Über Strafsachen, in denen ein Antrag auf Überwachung nach § 149d StPO oder auf Durchführung eines automationsunterstützten Datenabgleichs gestellt oder in denen die Überwachung eines Fernmeldeverkehrs beantragt oder angeordnet wurde, haben die Staatsanwaltschaften, nachdem sie dem Untersuchungsrichter und - soweit diese befaßt war - der Ratskammer Gelegenheit zur Stellungnahme eingeräumt haben, den Oberstaatsanwaltschaften alljährlich gesonderte Berichte vorzulegen und in den Fällen des Abs. 1 Ausfertigungen der betreffenden gerichtlichen Beschlüsse anzuschließen. Die Berichte haben insbesondere zu enthalten:
+- 1. die Anzahl der Fälle, in denen die Überwachung eines Fernmeldeverkehrs, die optische oder akustische Überwachung von Personen unter Verwendung technischer Mittel oder ein automationsunterstützter Datenabgleich angeordnet wurde, sowie die Anzahl der von einer Überwachung betroffenen und der durch einen Datenabgleich ausgeforschten Personen,
+- 2. den Zeitraum der einzelnen Überwachungsmaßnahmen,
+- 3. die Anzahl der Fälle, in denen besondere Ermittlungsmaßnahmen mit Erfolg durchgeführt wurden,
+- 4. allfällige Stellungnahmen der Gerichte.
+(3) Die Oberstaatsanwaltschaften haben diese Berichte zu prüfen, sie gegebenenfalls richtigstellen zu lassen oder sonst erforderliche Verfügungen zu treffen. Sie haben dem Bundesministerium für Justiz eine Gesamtübersicht samt den Ausfertigungen der gerichtlichen Beschlüsse über besondere Ermittlungsmaßnahmen zu übermitteln.
+(4) Der Bundesminister für Justiz hat auf Grundlage der Berichte der staatsanwaltschaftlichen Behörden und des Berichtes des Rechtsschutzbeauftragten alljährlich dem Nationalrat, dem Datenschutzrat und der Datenschutzkommission einen Gesamtbericht über den Einsatz besonderer Ermittlungsmaßnahmen zu erstatten, soweit diese auf Grund gerichtlicher Entscheidungen durchgeführt wurden.
+
 ## § 11
 <!-- {"label":"§ 11","id":"NOR12011467","since":"1986-07-01"} -->
 
@@ -240,10 +253,10 @@ Personalkommissionen
 - 3. von dem bei der Oberstaatsanwaltschaft errichteten Organ der gesetzlichen Personalvertretung der Staatsanwälte in die Personalkommission bei der Oberstaatsanwaltschaft.
 
 ## § 22
-<!-- {"label":"§ 22","id":"NOR12011478","since":"1986-07-01"} -->
+<!-- {"label":"§ 22","id":"NOR12016986","since":"1998-01-01"} -->
 
 § 22. (1) Bedienstete, die außer Dienst gestellt wurden, ferner Bedienstete, gegen die ein Disziplinarverfahren eingeleitet wurde oder in deren Standesausweis eine nicht gelöschte Disziplinarstrafe eingetragen ist, dürfen nicht in die Personalkommission entsendet werden. Die Entsendung eines Mitgliedes in mehr als eine Personalkommission ist zulässig.
-(2) Die Mitgliedschaft zur Personalkommission ruht vom Zeitpunkt der Einleitung eines Disziplinarverfahrens bis zu dessen rechtskräftigem Abschluß, während der Zeit der Suspendierung, der Außerdienststellung, der Erteilung eines Urlaubes von mehr als drei Monaten und der Ableistung des Präsenzdienstes oder des Zivildienstes.
+(2) Die Mitgliedschaft zur Personalkommission ruht vom Zeitpunkt der Einleitung eines Disziplinarverfahrens bis zu dessen rechtskräftigem Abschluß, während der Zeit der Suspendierung, der Außerdienststellung, der Erteilung eines Urlaubes von mehr als drei Monaten und der Leistung des Präsenz- oder Ausbildungs- oder Zivildienstes.
 (3) Die Mitgliedschaft zur Personalkommission endet mit dem Ablauf der im § 20 Abs. 1 erster Satz festgesetzten Funktionsdauer, ferner mit der rechtskräftigen Verhängung einer Disziplinarstrafe, mit dem Ausscheiden aus dem Dienststand sowie mit dem Ablauf der Funktionsdauer jenes Vertretungskörpers, der das Mitglied in die Personalkommission entsendet hat; die Mitgliedschaft eines von der Gewerkschaft öffentlicher Dienst oder von der gesetzlichen Personalvertretung der Staatsanwälte entsendeten Mitgliedes endet überdies, sobald dieses Mitglied nicht mehr Staatsanwalt ist oder sich im Ruhestand befindet.
 (4) Ein Mitglied der Personalkommission kann vom entsendenden Organ nur dann vorzeitig abberufen werden, wenn sich in der Person oder in der Zusammensetzung dieses Organs seit der Entsendung eine Änderung ergeben hat.
 
