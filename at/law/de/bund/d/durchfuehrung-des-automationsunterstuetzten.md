@@ -48,7 +48,8 @@ language_status: "official"
 § 5. Datenübermittlungen nach dieser Verordnung sind ab Inkrafttreten der Verordnung aufzunehmen. Es ist vorzukehren, daß Datenübermittlungen mindestens einmal wöchentlich erfolgen können.
 
 ## § 6
-<!-- {"label":"§ 6","id":"NOR40040810","since":"2003-05-10","amended_by":"BGBl. II Nr. 239/2003"} -->
+<!-- {"label":"§ 6","id":"NOR40045174","since":"2003-09-27","amended_by":"BGBl. II Nr. 452/2003"} -->
 
 § 6. (1) Diese Verordnung tritt zwei Wochen nach Kundmachung in Kraft.
 (2) § 2 in der Fassung der Verordnung BGBl. II Nr. 239/2003 ist auf Anträge auf Studienbeihilfe ab dem Sommersemester 2003 anzuwenden.
+(3) Die §§ 1, 2, 3, 4a, 4b und 4c in der Fassung der Verordnung BGBl. II Nr. 452/2003 treten mit 1. Oktober 2003 in Kraft.
