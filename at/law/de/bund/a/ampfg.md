@@ -24,8 +24,9 @@ Gebarung Arbeitsmarktpolitik
 - 5. einem Beitrag aus Rückflüssen nach dem Karenzgeldgesetz, BGBl. I Nr. 47/1997, gemäß § 6 Abs. 5,
 - 6. einem Beitrag der Gemeinden zur Sondernotstandshilfe (§ 39 des Arbeitslosenversicherungsgesetzes 1977, BGBl. Nr. 609) gemäß § 6 Abs. 6,
 - 7. vom Bundesminister für Arbeit und Soziales bereitgestellten Mitteln des Europäischen Sozialfonds für Maßnahmen gemäß der Verordnung (EWG) Nr. 4255/88 des Rates,
-- 8. den Beiträgen der Dienstgeber gemäß den §§ 5b und 5c und
-- 9. einem Beitrag der Bauarbeiter-Urlaubs- und Abfertigungskasse gemäß § 13j Abs. 3 des Bauarbeiter-Urlaubs- und Abfertigungsgesetzes, BGBl. Nr. 414/1972,
+- 8. den Beiträgen der Dienstgeber gemäß den §§ 5b und 5c,
+- 9. einem Beitrag der Bauarbeiter-Urlaubs- und Abfertigungskasse gemäß § 13j Abs. 3 des Bauarbeiter-Urlaubs- und Abfertigungsgesetzes, BGBl. Nr. 414/1972 und
+- 10. einem jährlich zu überweisenden Beitrag des Bundes zur Abgeltung der Aufwendungen für Frauen im Ausbildungsdienst gemäß § 50 Abs. 3 des Karenzgeldgesetzes
 sind die Ausgaben gemäß Abs. 2 zu bestreiten.
 (2) Die Einnahmen gemäß Abs. 1 sind für folgende Ausgaben zu verwenden:
 - 1. für die Abgeltung der Personal- und Sachausgaben des Arbeitsmarktservice (§ 41 Abs. 1 des Arbeitsmarktservicegesetzes, BGBl. Nr. 313/1994),
@@ -71,7 +72,7 @@ Arbeitslosenversicherungsbeitrag
 Einhebung des Arbeitslosenversicherungsbeitrages
 § 4. (1) Für den Arbeitslosenversicherungsbeitrag (§ 2 Abs. 1) und für den Sonderbeitrag (§ 2 Abs. 2) gelten die Vorschriften der gesetzlichen Krankenversicherung über den Abzug des Versicherungsbeitrages vom Entgelt.
 (2) Selbstversicherte nach den Vorschriften des Allgemeinen Sozialversicherungsgesetzes haben den Arbeitslosenversicherungsbeitrag (Sonderbeitrag) dem zuständigen Krankenversicherungsträger einzuzahlen. Dem Selbstversicherten hat jeder Dienstgeber gegen Nachweis der bestehenden Selbstversicherung die Hälfte des Arbeitslosenversicherungsbeitrages (Sonderbeitrages) zu ersetzen, der auf das von ihm ausgezahlte Entgelt (§ 49 ASVG) entfällt; der Ersatzanspruch ist bei sonstigem Verlust spätestens innerhalb von zwei Monaten nach Zahlung des jeweiligen Entgeltes vom Selbstversicherten geltend zu machen. Diese Vorschriften gelten für die Entrichtung eines Beitrages gemäß § 2 Abs. 6 sinngemäß.
-(3) Für die Zeit des Präsenz- oder Zivildienstes ist kein Beitrag zur Arbeitslosenversicherung zu leisten.
+(3) Für die Zeit des Präsenz- oder Ausbildungs- oder Zivildienstes ist kein Beitrag zur Arbeitslosenversicherung zu leisten.
 
 ## § 5
 <!-- {"label":"§ 5","id":"NOR12112689","since":"1998-01-01","amended_by":"BGBl. I Nr. 139/1997"} -->
