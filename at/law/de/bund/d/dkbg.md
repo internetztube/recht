@@ -113,12 +113,12 @@ Geltungsbereich
 (4) In begründeten Ausnahmefällen können vom Bundesminister für wirtschaftliche Angelegenheiten und vom Bundesminister für öffentliche Wirtschaft und Verkehr jeweils im eigenen Bereich nach Maßgabe des § 4 mit Bescheid weitergehende Erleichterungen bewilligt werden.
 
 ## § 11
-<!-- {"label":"§ 11","id":"NOR12153031","since":"1993-01-01"} -->
+<!-- {"label":"§ 11","id":"NOR40023843","since":"2002-01-01","amended_by":"BGBl. I Nr. 136/2001"} -->
 
-Strafbestimmungen
+**Strafbestimmungen**
 § 11. Eine Verwaltungsübertretung begeht und ist dafür, sofern die Tat nicht den Tatbestand einer in die Zuständigkeit der Gerichte fallenden Handlung bildet oder nach anderen Verwaltungsstrafbestimmungen mit strengerer Strafe bedroht ist, von der Behörde mit Geldstrafe
-- a) bis zu 100 000 S zu bestrafen, wer gegen die Bestimmungen des § 3 Abs. 1, des § 4 oder des § 5 Abs. 1 verstößt;
-- b) bis zu 30 000 S zu bestrafen, wer als Prüfungskommissär (§ 7) Personen zur Prüfung zuläßt, die nicht die Voraussetzungen des § 6 Abs. 2 oder des § 10 Abs. 3 und 4 erfüllen, oder ein Zeugnis ausstellt, obwohl die geprüfte Person bei der Prüfung keine ausreichenden Fachkenntnisse nachgewiesen hat.
+- a) bis zu 7 260 € zu bestrafen, wer gegen die Bestimmungen des § 3 Abs. 1, des § 4 oder des § 5 Abs. 1 verstößt;
+- b) bis zu 2 180 € zu bestrafen, wer als Prüfungskommissär (§ 7) Personen zur Prüfung zuläßt, die nicht die Voraussetzungen des § 6 Abs. 2 oder des § 10 Abs. 3 und 4 erfüllen, oder ein Zeugnis ausstellt, obwohl die geprüfte Person bei der Prüfung keine ausreichenden Fachkenntnisse nachgewiesen hat.
 
 ## § 12
 <!-- {"label":"§ 12","id":"NOR12153032","since":"1993-01-01"} -->
