@@ -111,13 +111,13 @@ von mehr als 3 500 Kilogramm ............. 450 S.
 (5) Der Bundesminister für Finanzen ist ermächtigt, für bestimmte Gruppen von Kraftfahrzeugen mit ausländischem Kennzeichen die gemäß Abs. 4 anzuwendenden Steuersätze mit Verordnung zu erhöhen, um diese Kraftfahrzeuge einer Steuerbelastung zu unterwerfen, die der Belastung entspricht, welcher Kraftfahrzeuge mit inländischem Kennzeichen im Heimatstaat der Kraftfahrzeuge mit ausländischem Kennzeichen unterliegen. Hiebei ist auf alle Abgaben Bedacht zu nehmen, die in dem betreffenden Staat für die Benützung oder das Halten von Kraftfahrzeugen erhoben werden.
 
 ## § 6
-<!-- {"label":"§ 6","id":"NOR12051645","since":"1992-07-31"} -->
+<!-- {"label":"§ 6","id":"NOR12052913","since":"1993-12-01","amended_by":"BGBl. Nr. 818/1993"} -->
 
 Anzeige-, Aufzeichnungs- und Erklärungspflicht,
 Entrichtung der Steuer
 § 6. (1) Der Steuerschuldner hat dem Finanzamt (§ 7) die Umstände anzuzeigen, die die Abgabepflicht nach diesem Bundesgesetz begründen; diese Anzeige ist binnen einem Monat, gerechnet vom Eintritt des anzeigepflichtigen Ereignisses, zu erstatten.
 (2) Aus im Inland vom Steuerschuldner fortlaufend zu führenden Aufzeichnungen muß sich für nach diesem Bundesgesetz steuerpflichtige Kraftfahrzeuge deren Art und Kennzeichen, die Dauer der Steuerpflicht und die Steuerbemessungsgrundlage ergeben.
-(3) Der Steuerschuldner hat jeweils für ein Kalendervierteljahr die Steuer selbst zu berechnen und bis zum zehnten Tag (Fälligkeitstag) des auf das Kalendervierteljahr zweitfolgenden Kalendermonats an das Finanzamt zu entrichten.
+(3) Der Steuerschuldner hat jeweils für ein Kalendervierteljahr die Steuer selbst zu berechnen und bis zum 15. Tag (Fälligkeitstag) des auf das Kalendervierteljahr zweitfolgenden Kalendermonats an das Finanzamt zu entrichten.
 (4) Der Steuerschuldner hat für jedes abgelaufene Kalenderjahr bis zum 31. März des darauffolgenden Kalenderjahres dem Finanzamt eine Steuererklärung über die steuerpflichtigen Kraftfahrzeuge abzugeben. Ein gemäß § 201 BAO festgesetzter Abgabenbetrag hat den im Abs. 3 genannten Fälligkeitstag`
 (5) Für ein in einem ausländischen Zulassungsverfahren zugelassenes Kraftfahrzeug ist die Steuer vom Grenzzollamt nach den für den Zoll geltenden Rechtsvorschriften zu erheben. Der Steuerschuldner hat die zollamtliche Bestätigung (§ 59 des Zollgesetzes 1988, BGBl. Nr. 644/1988) über die Festsetzung der Steuer im Inland mitzuführen und den Organen der Zollwache oder der Abgabenbehörden sowie dem Austrittszollamt auf Verlangen zur Überprüfung vorzuweisen. Das Austrittszollamt hat, soweit erforderlich, eine Neufestsetzung unter Anrechnung der vom Eintrittszollamt festgesetzten Steuer vorzunehmen.
 
@@ -158,3 +158,13 @@ Zuständigkeit zur Erhebung
 Inkrafttreten und Vollziehung
 § 11. (1) Die §§ 1 bis 9 sind unter Berücksichtigung der durch das Bundesgesetz BGBl. Nr. 254/1993 getroffenen Änderungen (§ 2 Abs. 1 Z 12 und § 5 Abs. 1 Z 2) für die Besteuerung von Kraftfahrzeugen für Zeiträume nach dem 30. April 1993 anzuwenden.
 (2) Mit der Vollziehung dieses Bundesgesetzes ist der Bundesminister für Finanzen, hinsichtlich des § 8 der Bundesminister für öffentliche Wirtschaft und Verkehr im Einvernehmen mit dem Bundesminister für Finanzen, betraut.
+
+## Art. 18
+<!-- {"label":"Art. 18","id":"NOR12160687","since":"1993-12-01"} -->
+
+**Artikel XVIII**
+**Kraftfahrzeugsteuergesetz 1992**
+**(Anm.: aus BGBl. Nr. 818/1993, zu § 6, BGBl. Nr. 449/1992)**
+Das Kraftfahrzeugsteuergesetz 1992, BGBl. Nr. 449/1992, zuletzt geändert durch BGBl. Nr. 254/1993, wird wie folgt geändert:
+(Anm.: Z 1 betrifft die Änderung des Kraftfahrzeugsteuergesetzes 1992)
+- 2. Z 1 ist erstmals für Fälligkeiten des Kalenderjahres 1994 anzuwenden.
