@@ -7647,6 +7647,13 @@ nicht anzuwenden.
 (8) Unterschiedliche Belastungen einzelner Versicherungsträger auf Grund der ab 1. Jänner 1997 geltenden Bestimmungen über die Gewährung von Anstaltspflege können bei der Aufteilung gemäß § 447f Abs. 9 in der Fassung des Bundesgesetzes BGBl. Nr. 764/1996 vorübergehend berücksichtigt werden.
 (9) § 63b ist für Zusatzbeiträge in der Krankenversicherung (§ 51b), die für die Jahre 1997 bis 2000 geleistet werden, nicht anzuwenden.
 
+## § 568
+<!-- {"label":"§ 568","id":"NOR12113230","since":"1997-04-25","amended_by":"BGBl. I Nr. 47/1997"} -->
+
+§ 568. (1) Die §§ 2 Abs. 2 Z 11, 5 Abs. 2, 122 Abs. 2 Z 3 und 4 und Abs. 3, 166 Abs. 1 Z 2, 176 Abs. 1 Z 8, 227a Abs. 5 Z 1 und Abs. 6, 238 Abs. 2 Z 2, 331 Abs. 1, 447g Abs. 3 Z 1 lit. b und 554 Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 47/1997 treten mit 1. Juli 1997 in Kraft.
+(2) Die §§ 331 Abs. 2 und 554 Abs. 2 treten mit Ablauf des 30. Juni 1997 außer Kraft.
+(3) Für Ansprüche auf Grund von Geburten vor dem 1. Juli 1997 sind die §§ 2 Abs. 2 Z 11, 5 Abs. 2, 122 Abs. 2 Z 3 und 4 und Abs. 3, 176 Abs. 1 Z 8, 227a Abs. 5 Z 1 und Abs. 6, 238 Abs. 2 Z 2 und 447g Abs. 3 Z 1 lit. b weiterhin in der am 30. Juni 1997 geltenden Fassung anzuwenden.
+
 ## Art. 2
 <!-- {"label":"Art. 2","id":"NOR12161101","since":"1989-01-01"} -->
 

@@ -1517,7 +1517,7 @@ Dem Arbeitnehmerschutzbeirat gehört weiters ein Vertreter des Verbandes der Ele
 - 9. die Verordnung über die Aufstellung und den Betrieb von Dampfkesseln - ABV, BGBl. Nr. 353/1995.
 
 ## § 110
-<!-- {"label":"§ 110","id":"NOR12113644","since":"1997-01-01","amended_by":"BGBl. I Nr. 9/1997"} -->
+<!-- {"label":"§ 110","id":"NOR12113818","since":"1997-04-25","amended_by":"BGBl. I Nr. 47/1997"} -->
 
 **Allgemeine Übergangsbestimmungen betreffend Arbeitsstoffe**
 § 110. (1) § 41 Abs. 2 bis 6 tritt für Arbeitgeber, die regelmäßig mehr als 250 Arbeitnehmer beschäftigen, mit 1. Juli 1995, im übrigen mit 1. Jänner 1996 in Kraft.
@@ -1526,11 +1526,11 @@ Dem Arbeitnehmerschutzbeirat gehört weiters ein Vertreter des Verbandes der Ele
 - 2. für Arbeitsstätten, in denen regelmäßig 51 bis 100 Arbeitnehmer beschäftigt werden, mit 1. Juli 1998,
 - 3. für Arbeitsstätten, in denen regelmäßig elf bis 50 Arbeitnehmer beschäftigt werden, mit 1. Juli 1999,
 - 4. für Arbeitsstätten, in denen regelmäßig bis zu zehn Arbeitnehmer beschäftigt werden, mit 1. Juli 2000.
-(3) (Anm.: richtig: (1b)) Arbeitnehmer, die auf Baustellen oder auswärtigen Arbeitsstellen beschäftigt werden, sind bei der Ermittlung der Beschäftigtenzahl nach Abs. 1 und 2 jener Arbeitsstätte zuzurechnen, der sie organisatorisch zugehören, im Zweifel dem Unternehmenssitz.
+(1b) Arbeitnehmer, die auf Baustellen oder auswärtigen Arbeitsstellen beschäftigt werden, sind bei der Ermittlung der Beschäftigtenzahl nach Abs. 1 und 1a jener Arbeitsstätte zuzurechnen, der sie organisatorisch zugehören, im Zweifel dem Unternehmenssitz.
 (2) § 42 Abs. 6 tritt erst mit Inkrafttreten einer Verordnung nach diesem Bundesgesetz, die die Meldung von biologischen Arbeitsstoffen regelt, in Kraft.
 (3) § 42 Abs. 7 tritt hinsichtlich jener Arbeitsstoffe, die bei Inkrafttreten dieses Gesetzes bereits in Verwendung stehen, mit 1. Juli 1995 in Kraft.
 (4) § 44 Abs. 2 und 5 tritt erst mit Inkrafttreten einer Verordnung nach diesem Bundesgesetz, die die Kennzeichnung von gefährlichen Arbeitsstoffen regelt, in Kraft.
-(5) Bis zum Inkrafttreten einer Verordnung nach diesem Bundesgesetz über Grenzwerte gelten die gemäß § 16 Abs. 2 der Allgemeinen Arbeitnehmerschutzverordnung in den Amtlichen Nachrichten des Bundesministeriums für Arbeit und Soziales „Arbeit-Gesundheit-Soziales“, Sondernummer 2/1993 vom 28. Dezember 1994, verlautbarten Grenzwerte als Grenzwerte im Sinne des § 45.
+(5) Bis zum Inkrafttreten einer Verordnung nach diesem Bundesgesetz über Grenzwerte gelten die gemäß § 16 Abs. 2 der Allgemeinen Arbeitnehmerschutzverordnung in den Amtlichen Nachrichten des Bundesministeriums für Arbeit und Soziales „Arbeit-Gesundheit-Soziales”, Sondernummer 2/1993 vom 28. Dezember 1994, verlautbarten Grenzwerte als Grenzwerte im Sinne des § 45.
 (6) § 46 tritt erst mit Inkrafttreten einer Verordnung nach diesem Bundesgesetz, die Messungen gemäß § 48 Abs. 1 Z 4 regelt, in Kraft.
 (7) § 47 tritt für Arbeitgeber, die regelmäßig mehr als 250 Arbeitnehmer beschäftigen, mit 1. Juli 1995, im übrigen mit 1. Jänner 1996 in Kraft.
 (8) Bis zum Inkrafttreten einer Verordnung nach diesem Bundesgesetz zur Durchführung des 4. Abschnittes gelten die nachstehend angeführten Bestimmungen der Allgemeinen Arbeitnehmerschutzverordnung (AAV) als Bundesgesetz: Für Schutzmaßnahmen gegen Gase, Dämpfe, Schwebstoffe und sonstige Beeinträchtigungen gilt § 16 Abs. 3 bis 11, für Arbeiten mit gesundheitsgefährdenden Arbeitsstoffen § 52 Abs. 3 bis Abs. 6, für Arbeiten mit infektiösen Arbeitsstoffen § 53 Abs. 1 bis Abs. 8, für Arbeiten mit brandgefährlichen und explosionsgefährlichen Arbeitsstoffen § 54 Abs. 2 bis Abs. 9, für den Ersatz und das Verbot von Arbeitsstoffen und Arbeitsverfahren und die Verwendungsbeschränkungen § 55 Abs. 2 bis Abs. 10 und für die Lagerung von besonderen Arbeitsstoffen § 65 AAV.
@@ -1853,7 +1853,7 @@ Der 4. Teil der Schiffahrtsanlagenverordnung, BGBl. Nr. 334/1991, gilt bis zum I
 (3) § 8 Abs. 2 Z 1, § 10 Abs. 1, § 25 Abs. 4, § 28 Abs. 2, § 32 Abs. 2, § 47 Abs. 4, § 57 Abs. 3 bis 8, § 58 Abs. 7, § 61 Abs. 6, § 63 Abs. 3, § 67 Abs. 6, § 68 Abs. 7, § 77 Abs. 2 und Abs. 6 Z 4a, § 79 Abs. 2, § 82 Abs. 2 und Abs. 6 Z 4a, § 84 Abs. 4 Z 2 und 3, § 92 Abs. 7, § 93 Abs. 2 und 5, § 94 Abs. 7, § 99 Abs. 3 Z 3a und Abs. 4, § 101 Abs. 1, § 102 Abs. 2 und 3, § 103 Abs. 3, § 106 Abs. 3 Z 1, Abs. 4 Z 2 und Abs. 6, § 109 Abs. 7, § 110 Abs. 1a, 1b und 5, § 112 Abs. 1a, § 113 Abs. 3 und 4a, § 115 Abs. 2 Z 1 und Abs. 4, § 116 Abs. 5, § 117 Abs. 2 erster Satz, § 118 Abs. 1, § 122 Abs. 3 Z 1 und 2, § 124 Abs. 3 Z 1, 5 und 14, § 130 Abs. 6, sowie § 132 Abs. 3 Z 3 und 6, jeweils in der Fassung BGBl. I Nr. 9/1997, treten mit 1. Jänner 1997 in Kraft.
 
 ## § 132
-<!-- {"label":"§ 132","id":"NOR12113655","since":"1997-01-01","amended_by":"BGBl. I Nr. 9/1997"} -->
+<!-- {"label":"§ 132","id":"NOR12113819","since":"1997-04-25","amended_by":"BGBl. I Nr. 47/1997"} -->
 
 **Vollziehung**
 § 132. (1) Der Bundesminister für wirtschaftliche Angelegenheiten hat in Durchführung dieses Bundesgesetzes durch Verordnung besondere Regelungen für Tätigkeiten zu erlassen, auf die das Berggesetz 1975 anzuwenden ist, soweit Abweichungen von den nach diesem Bundesgesetz erlassenen Verordnungen des Bundesministers für Arbeit und Soziales oder spezifische Regelungen erforderlich sind.
@@ -1864,7 +1864,7 @@ Der 4. Teil der Schiffahrtsanlagenverordnung, BGBl. Nr. 334/1991, gilt bis zum I
 - 3. zur Vollziehung des § 123 Abs. 1 Z 3, § 123 Abs. 2 Z 2 und § 124 Abs. 4 und 6, soweit gewerberechtliche Vorschriften geregelt werden, der Bundesminister für wirtschaftliche Angelegenheiten,
 - 4. zur Vollziehung des § 123 Abs. 4 der Bundesminister für Umwelt, Jugend und Familie,
 - 5. zur Vollziehung des § 63 Abs. 3, soweit er sich auf Bescheinigung über die Verläßlichkeit bezieht, und des § 63 Abs. 5 der Bundesminister für Inneres,
-- 6. soweit es sich um Betriebe oder Tätigkeiten handelt, die der Gewerbeordnung 1994 unterliegen, hat der Bundesminister für Arbeit und Soziales Verordnungen nach den § 39 Abs. 1 und 2 im Einvernehmen mit dem Bundesminister für wirtschaftliche Angelegenheiten zu erlassen,
+- 6. soweit es sich um Betriebe oder Tätigkeiten handelt, die der Gewerbeordnung 1994 unterliegen, hat der Bundesminister für Arbeit und Soziales Verordnungen nach den § 39 Abs. 1 und 2 sowie § 72 Abs. 1 Z 5 im Einvernehmen mit dem Bundesminister für wirtschaftliche Angelegenheiten zu erlassen,
 - 7. im übrigen der Bundesminister für Arbeit und Soziales.
 
 ## Art. 6
