@@ -2044,7 +2044,7 @@ in der Gehaltsstufe 16 ............................. 624 S.
 § 172. Soweit in anderen gesetzlichen Vorschriften auf Vorschriften des Gesetzes vom 21. Mai 1868, RGBl. Nr. 46, verwiesen wird, treten an deren Stelle die entsprechenden Vorschriften dieses Bundesgesetzes.
 
 ## § 173
-<!-- {"label":"§ 173","id":"NOR40010336","since":"2000-08-12","amended_by":"BGBl. I Nr. 95/2000"} -->
+<!-- {"label":"§ 173","id":"NOR40014205","since":"2000-12-30","amended_by":"BGBl. I Nr. 142/2000"} -->
 
 § 173. (1) Dieses Bundesgesetz tritt am 1. Mai 1962 in Kraft.
 (2) Mit dem Inkrafttreten dieses Bundesgesetzes werden alle älteren gesetzlichen Vorschriften über Gegenstände, die in diesem Bundesgesetz geregelt sind, aufgehoben. Insbesondere werden aufgehoben:
@@ -2110,6 +2110,12 @@ des Bundesgesetzes BGBl. Nr. 201/1996 mit 1. Jänner 1997.
 (25) Art. VI Abs. 1, § 9a Abs. 8, § 66 Abs. 1, § 67 Z 1 und 2, § 68, § 75c Abs. 1 Z 2, § 76c Abs. 3, § 76d Abs. 1 Z 2, § 168 Abs. 2, § 168a Abs. 2, § 169a und § 170 Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 6/2000 treten mit 1. Jänner 2000 in Kraft.
 (26) Art. VI Abs. 2 und 3, § 74 Abs. 4 und § 75 Abs. 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 94/2000 treten mit 1. April 2000 in Kraft.
 (27) § 83 Abs. 1, § 87, § 88 Z 1, § 166c samt Überschriften und § 166d in der Fassung des Bundesgesetzes BGBl. I Nr. 95/2000 treten mit 1. Oktober 2000 in Kraft.
+(28) In der Fassung des Bundesgesetzes BGBl. I Nr. 142/2000 treten in Kraft:
+- 1. § 166c Abs. 1, Abs. 2 Z 3 und 4, Abs. 3, Abs. 6 und Abs. 7 sowie § 166d mit 1. Oktober 2000,
+- 2. § 66 Abs. 1, § 67 und § 168 Abs. 2 in der Fassung des Art. 57 Abschnitt 57.1 des in der Einleitung angeführten Bundesgesetzes mit 1. Jänner 2001,
+  - 3. a) § 66 Abs. 1, § 67 und § 168 Abs. 2 in der Fassung des Art. 57 Abschnitt 57.2 des in der Einleitung angeführten Bundesgesetzes,
+  - b) § 68, § 166c Abs. 4, § 168a Abs. 2, § 169a und § 170 Abs. 1
+mit 1. Jänner 2002.
 
 ## § 174
 <!-- {"label":"§ 174","id":"NOR12116631","since":"1999-01-01","amended_by":"BGBl. I Nr. 5/1999"} -->
