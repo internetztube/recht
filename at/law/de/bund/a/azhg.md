@@ -13,14 +13,14 @@ language_status: "official"
 # Auslandszulagen- und -hilfeleistungsgesetz
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR12017509","since":"1999-04-01"} -->
+<!-- {"label":"§ 1","id":"NOR40017120","since":"2001-04-01","amended_by":"BGBl. I Nr. 30/2001"} -->
 
 **1. Abschnitt**
 **Auslandszulage**
 **Anspruch auf Auslandszulage**
 § 1. (1) Bediensteten des Bundes gebührt eine Auslandszulage für die Dauer
 - 1. ihrer Entsendung zu einem Einsatz gemäß § 1 Z 1 lit. a bis c des Bundesverfassungsgesetzes über Kooperation und Solidarität bei der Entsendung von Einheiten und Einzelpersonen in das Ausland (KSE-BVG), BGBl. I Nr. 38/1997,
-- 2. der inländischen Vorbereitung ihrer Entsendung zu einem Einsatz nach Z 1,
+- 2. der inländischen Vor- und Nachbereitung ihrer Entsendung zu einem Einsatz nach Z 1,
 - 3. ihrer Entsendung zu Übungen und Ausbildungsmaßnahmen gemäß § 1 Z 1 lit. d KSE-BVG,
 - 4. ihrer Entsendung zu Übungen und Ausbildungsmaßnahmen gemäß § 1 Z 2 KSE-BVG.
 (2) Auf Bedienstete, denen eine Auslandszulage auf Grund des Abs. 1 Z 1 bis 3 gebührt, sind während der Dauer dieses Anspruches
@@ -94,22 +94,14 @@ nicht anzuwenden.
 § 6. Der Klimazuschlag beträgt bei einem Einsatz überwiegend in einem Wüstengebiet oder Steppengebiet oder Gebiet mit tropischem Regenwaldklima 2 Werteinheiten.
 
 ## § 7
-<!-- {"label":"§ 7","id":"NOR12017515","since":"1999-04-01"} -->
+<!-- {"label":"§ 7","id":"NOR40017122","since":"2001-04-01","amended_by":"BGBl. I Nr. 30/2001"} -->
 
-Krisenzuschlag
+**Krisenzuschlag**
 § 7. (1) Der Krisenzuschlag beträgt
-1. bei einem Einsatz in Krisengebieten mit
-anhaltenden oder wiederholt aufflammenden
-bewaffneten Konflikten ..................... 8 Werteinheiten,
-2. bei einem Einsatz auf ehemals von einem
-bewaffneten Konflikt erfaßten Gebiet und
-einer damit verbundenen Gefährdung durch
-zurückgebliebene, verborgene oder nicht
-erkennbare Kampfmittel ..................... 6 Werteinheiten,
-3. bei einem Katastropheneinsatz .............. 5 Werteinheiten,
-4. im Falle eines Seuchenbekämpfungseinsatzes,
-der nicht im Zuge eines Einsatzes gemäß Z 3
-erfolgt, ................................... 6 Werteinheiten.
+- 1. bei einem Einsatz in Krisengebieten mit anhaltenden oder wiederholt aufflammenden bewaffneten Konflikten 9 Werteinheiten,
+- 2. bei einem Einsatz auf ehemals von einem bewaffneten Konflikt erfaßten Gebiet und einer damit verbundenen Gefährdung durch zurückgebliebene, verborgene oder nicht erkennbare Kampfmittel 6 Werteinheiten,
+- 3. bei einem Katastropheneinsatz 5 Werteinheiten,
+- 4. im Falle eines Seuchenbekämpfungseinsatzes, der nicht im Zuge eines Einsatzes gemäß Z 3 erfolgt, 6 Werteinheiten.
 (2) Treffen bei einem Einsatz mehrere Voraussetzungen nach Abs. 1 Z 1 bis 4 zusammen, so gebührt der Krisenzuschlag für die jeweils am höchsten abzugeltende Voraussetzung.
 
 ## § 8
@@ -125,22 +117,34 @@ erfolgt, ................................... 6 Werteinheiten.
 anzusetzen.
 
 ## § 9
-<!-- {"label":"§ 9","id":"NOR12017517","since":"1999-04-01"} -->
+<!-- {"label":"§ 9","id":"NOR40017125","since":"2001-04-01","amended_by":"BGBl. I Nr. 30/2001"} -->
 
 Funktionszuschlag
 § 9. (1) Der Funktionszuschlag beträgt für eine dauernde Tätigkeit
 als
-1. Vorgesetzter und/oder Kommandant der in das
-Ausland entsandten Einheit ................. 4 Werteinheiten,
-2. Stellvertreter des Vorgesetzten und/oder
-Stellvertreter des Kommandanten der in das
-Ausland entsandten Einheit ................. 2 Werteinheiten,
-3. Kompaniekommandant, sofern nicht eine
-Funktion gemäß Z 1 oder 2 ausgeübt wird .... 1 Werteinheit,
-4. Dienstführender Unteroffizier .............. 0,5 Werteinheiten,
-5. Administrator einer Einheit ................ 0,5 Werteinheiten,
-6. Arzt ....................................... 3 Werteinheiten.
-(2) Bei Entsendung gemäß § 1 Abs. 1 Z 3 und 4 gebührt der Funktionszuschlag in halber Höhe.
+1. Vorgesetzter und/oder Kommandant der
+entsandten Einheit ....................... 10 Werteinheiten,
+2. Bataillonskommandant ..................... 8 Werteinheiten,
+3. Kompaniekommandant ....................... 6 Werteinheiten,
+4. Zugskommandant ........................... 4 Werteinheiten,
+5. Gruppenkommandant ........................ 2 Werteinheiten,
+6. Arzt ..................................... 6 Werteinheiten,
+7. Dienstführender Unteroffizier ............ 3 Werteinheiten,
+8. Kommandogruppenkommandant ................ 3 Werteinheiten,
+9. Stellvertreter des Vorgesetzen und/oder
+Stellvertreter des Kommandanten der
+entsandten Einheit ....................... 6 Werteinheiten,
+10. Stellvertreter des Bataillonskommandanten 5 Werteinheiten,
+11. Stellvertreter des Kompaniekommandanten .. 4 Werteinheiten,
+12. Stellvertreter des Zugskommandanten ...... 3 Werteinheiten,
+13. Truppenpsychologe ........................ 6 Werteinheiten,
+14. leitender Offizier des Sachbereiches
+Logistik (S 4) ........................... 3 Werteinheiten,
+15. Karteimittelführer ....................... 2 Werteinheiten,
+16. Personalbearbeiter ....................... 2 Werteinheiten,
+17. Administrator einer Einheit .............. 3 Werteinheiten.
+(2) Bei der Ausübung von mehr als einer Funktion gemäß Abs. 1 gebührt der Funktionszuschlag für die jeweils am höchsten abzugeltende Funktion.
+(3) Bei Entsendung gemäß § 1 Abs. 1 Z 3 und 4 gebührt der Funktionszuschlag in halber Höhe.
 
 ## § 10
 <!-- {"label":"§ 10","id":"NOR12017518","since":"1999-04-01"} -->
@@ -179,17 +183,17 @@ Beginn, Enden und Änderungen des Anspruches
 nicht für einen vollen Kalendermonat, so gebühren diese mit je einem Dreißigstel für jeden Tag dieses Kalendermonats, an dem ein solcher Anspruch besteht.
 
 ## § 14
-<!-- {"label":"§ 14","id":"NOR12017522","since":"1999-04-01"} -->
+<!-- {"label":"§ 14","id":"NOR40017127","since":"2001-04-01","amended_by":"BGBl. I Nr. 30/2001"} -->
 
-**Vorschuß**
-§ 14. Dem Bediensteten ist auf Verlangen ein Vorschuß auf die monatlich gebührende Auslandszulage bis zur halben Höhe der Zulage zu gewähren. Der Vorschuß ist bei der nächsten Auszahlung durch Abzug hereinzubringen.
+**Vorschuss**
+§ 14. Bei berücksichtigungswürdigen Gründen, oder wenn es die Verhältnisse erfordern, ist dem Bediensteten auf Verlangen ein Vorschuss auf die monatlich gebührende Auslandszulage bis zu zwei Drittel der Zulage zu gewähren. Der Vorschuss ist bei der nächsten Auszahlung durch Abzug hereinzubringen.
 
 ## § 15
-<!-- {"label":"§ 15","id":"NOR12017523","since":"1999-04-01"} -->
+<!-- {"label":"§ 15","id":"NOR40017129","since":"2001-04-01","amended_by":"BGBl. I Nr. 30/2001"} -->
 
 **2. Abschnitt**
 **Dienstverhältnis aus Anlaß der Entsendung**
-§ 15. (1) Mit Personen, die nicht in einem aktiven Dienstverhältnis zum Bund stehen und keine Angehörigen des Bundesheeres sind, ist für die Dauer ihrer Entsendung nach § 1 KSE-BVG, einschließlich einer allfälligen inländischen Vorbereitung, ein befristeter Dienstvertrag nach dem Vertragsbedienstetengesetzes 1948 abzuschließen.
+§ 15. (1) Mit Personen, die nicht in einem aktiven Dienstverhältnis zum Bund stehen und keine Angehörigen des Bundesheeres sind, ist für die Dauer ihrer Entsendung nach § 1 KSE-BVG, einschließlich einer allfälligen inländischen Vor- und Nachbereitung, ein befristeter Dienstvertrag nach dem Vertragsbedienstetengesetz 1948 abzuschließen.
 (2) Auf dieses Dienstverhältnis ist § 4a Abs. 4 des Vertragsbedienstetengesetzes 1948 nicht anzuwenden.
 (3) Das nicht steigerungsfähige vertragliche Monatsentgelt beträgt für
 - 1. höhere Dienste: die Entlohnungsstufe 1 der Entlohnungsgruppe v1,
