@@ -307,7 +307,7 @@ Wertberechnung für die Eintragungsgebühr
 § 27. Zahlungspflichtig sind der Antragsteller sowie jede Person, deren Unterschrift beglaubigt oder deren Erklärung beurkundet wird.
 
 ## Art. 1 § 28
-<!-- {"label":"Art. 1 § 28","id":"NOR12033564","since":"1985-01-01"} -->
+<!-- {"label":"Art. 1 § 28","id":"NOR12037060","since":"1993-09-01","amended_by":"BGBl. Nr. 694/1993"} -->
 
 VI. Pauschalgebühren für sonstige Geschäfte des außerstreitigen
 Verfahrens
@@ -318,6 +318,7 @@ Verfahrens
 - 4. bei Schätzungen derjenige, der die Schätzung beantragt hat;
 - 5. bei Ermittlung der Entschädigung in Enteignungsfällen derjenige, zu dessen Gunsten die Enteignung stattfindet;
 - 6. bei freiwilligen gerichtlichen Feilbietungen der bisherige Eigentümer und der Ersteher;
+- 6a. bei Verfahren nach dem Privatstiftungsgesetz der Antragsteller, bei amtswegig eingeleiteten Verfahren derjenige, der die Amtshandlung veranlaßt hat oder in dessen Interesse sie stattfindet;
 - 7. in allen übrigen Fällen die Antragsteller.
 
 ## Art. 1 § 29
@@ -358,7 +359,7 @@ Bemessungsgrundlagen
 § 31a. Der Bundesminister für Justiz hat durch Verordnung die in diesem Bundesgesetz und dessen Tarif angeführten festen Gebühren sowie die in den §§ 16, 17 und 19 Abs. 3 angeführten Bemessungsgrundlagen neu festzusetzen, sobald und soweit sich der vom Österreichischen Statistischen Zentralamt verlautbarte Verbraucherpreisindex 1986 oder der an seine Stelle tretende Index gegenüber der für Jänner 1992 verlautbarten und in der Folge gegenüber der der letzten Festsetzung zugrunde gelegten Indexzahl um mehr als 10 vH geändert hat. Die neuen Beträge sind aus den Beträgen dieses Bundesgesetzes und dessen Tarifs im Verhältnis der Veränderung der für Jänner 1992 verlautbarten Indexzahl zu der für die Neufestsetzung maßgebenden Indexzahl zu berechnen, jedoch auf volle zehn Schilling abzurunden.
 
 ## Art. 1 § 32
-<!-- {"label":"Art. 1 § 32","id":"NOR12035854","since":"1992-01-01","amended_by":"BGBl. Nr. 694/1991"} -->
+<!-- {"label":"Art. 1 § 32","id":"NOR12037061","since":"1993-09-01","amended_by":"BGBl. Nr. 694/1993"} -->
 
 F. EINBRINGUNG
 § 32. Für die Einbringung der Gerichts- und Justizverwaltungsgebühren gelten die Bestimmungen des Gerichtlichen Einbringungsgesetzes 1962.
@@ -678,7 +679,8 @@ I I I
 I I. Firmenbuch. I I
 I Pauschalgebühren für I I
 I folgende Eintragungen: I I
-I a) Eintragungen der Firma: I I
+I a) Eintragungen des I I
+I Rechtsträgers: I I
 I 1. bei Einzelkaufleuten, I I 580 S
 I 2. bei offenen I I 1 060 S
 I Handelsgesellschaften, I I
@@ -692,6 +694,7 @@ I Gesellschaften mit I Gründungsfonds I
 I beschränkter Haftung, I I
 I Versicherungsvereinen I I
 I auf Gegenseitigkeit, I I
+I 3a. bei Privatstiftungen, I I 8 600 S
 I 4. in den Fällen, bei I I 1 300 S
 I denen auf Grund I I
 I gesetzlicher I I
@@ -726,12 +729,14 @@ I sowie des Gründungsfonds I I
 I bei Versicherungsvereinen I I
 I auf Gegenseitigkeit; I I
 I d) Änderungen des I I
-I Gesellschaftsvertrages, I I
-I soweit sie nicht unter I I
-I lit. c fallen, sowie I I
-I Änderungen der Firma oder I I
-I jeder Personenwechsel bei I I
-I den I I
+I Gesellschaftsvertrages I I
+I oder der I I
+I Stiftungsurkunde, soweit I I
+I sie nicht unter lit. c I I
+I fallen, und Änderungen I I
+I der Firma oder des Namens I I
+I sowie jeder I I
+I Personenwechsel bei den I I
 I Vertretungsberechtigten I I
 I oder Inhabern: I I
 I 1. bei Einzelkaufleuten, I I 340 S
@@ -754,6 +759,7 @@ I bei denen die I I
 I Hauptniederlassung I I
 I ihren Sitz im Ausland I I
 I hat, I I
+I 3a. bei Privatstiftungen I I 680 S
 I 4. bei den nach lit. a I I 700 S
 I Z 4 eingetragenen I I
 I Firmen; I I
@@ -799,9 +805,9 @@ oder im Schiffsregister verschiedener Gerichte begehrt, so ist die Pauschalgebü
 - 3b. Bei Eintragungen, die sich auf Anmeldungen über Änderungen
 beziehen, die nicht der beglaubigten Form bedürfen (§ 11 FBG), ermäßigt sich die Gebühr (einschließlich der zusätzlichen Pauschalgebühr nach Anmerkung 1) auf die Hälfte.
 - 4. In der Pauschalgebühr für die Eintragung der Gesellschaft oder
-Genossenschaft ist auch die Gebühr für die gleichzeitige Eintragung aller vertretungsberechtigten Personen enthalten. Spätere Eintragungen unterliegen dagegen der Pauschalgebühr nach Tarifpost 10 I lit. d oder g.
+Genossenschaft oder Privatstiftung ist auch die Gebühr für die gleichzeitige Eintragung aller vertretungsberechtigten Personen enthalten. Spätere Eintragungen unterliegen dagegen der Pauschalgebühr nach Tarifpost 10 I lit. d oder g.
 - 5. Bei gleichzeitiger Eintragung oder Löschung von mehreren
-Mitgliedern des Vorstandes oder von Geschäftsführern oder von persönlich haftenden Gesellschaftern oder von Liquidatoren oder von Geschäftsleitern oder von Prokuristen ist die Gebühr nach Tarifpost 10 I lit. d oder g nur einmal zu entrichten.
+Mitgliedern des Vorstandes oder von Geschäftsführern oder von persönlich haftenden Gesellschaftern oder von Liquidatoren oder von Geschäftsleitern oder von Prokuristen oder von mehreren Mitgliedern des Stiftungsvorstands ist die Gebühr nach Tarifpost 10 I lit. d oder g nur einmal zu entrichten.
 - 6. Formwechselnde Umwandlungen bei Aktiengesellschaften und Gesellschaften mit beschränkter Haftung (§§ 239 bis 244, 245 bis 253 AktG 1965), Umwandlungen nach dem Umwandlungsgesetz 1954, BGBl. Nr. 187/1954, und Umwandlungen nach Art. III § 10 der GmbHNov. 1980, BGBl. Nr. 320/1980, unterliegen der Pauschalgebühr nach Tarifpost 10 I lit. e.
 - 7. Anmerkung 7 zur Tarifpost 9 gilt sinngemäß, wenn Pfandrechte für
 dieselbe Forderung an mehreren Schiffen erworben werden.
@@ -951,7 +957,9 @@ I Enteignungsfällen I betrag I
 I 4. Verfahren vor dem I vom Nennbetrag I 1,5 vH
 I Handelsgericht Wien gemäß I des Wertpapiers I
 I § 20 des Wertpapier- I I
-I bereinigungsgesetzes. I I
+I bereinigungsgesetzes; I I
+I e) Verfahren nach dem I I
+I Privatstiftungsgesetz I I 2 500 S
 I I I
 Anmerkungen
   - 1. Die Pauschalgebühren nach Tarifpost 12 sind ohne Rücksicht
@@ -959,6 +967,8 @@ darauf zu entrichten, ob der Antrag bewilligt, abgewiesen oder zurückgezogen wi
   - 2. Wird eine der in lit. d angeführten Amtshandlungen nicht bis zum Ende durchgeführt, so ist eine Gebühr von 300 S zu entrichten.
   - 3. In den Fällen einer Vereinbarung nach § 55a Abs. 2 EheG ist
 hiefür neben der Gebühr nach Tarifpost 12 lit. a Z 2 eine weitere Pauschalgebühr von 900 S zu entrichten. Ansonsten fallen in allen in der Tarifpost 12 angeführten außerstreitigen Verfahren keine weiteren Gebühren an; dies gilt auch dann, wenn ein Rechtsmittel erhoben wird.
+  - 4. Mit der Pauschalgebühr nach TP 12 lit. e sind
+Eintragungsgebühren nach TP 10 nicht abgegolten.
 V. Strafverfahren auf Grund von Privatanklagen
 ---------------------------------------------------------------------
 Tarif-I Gegenstand I Höhe der
