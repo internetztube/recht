@@ -487,11 +487,15 @@ zu tragen und jährlich im Nachhinein abzurechnen.
 <!-- {"label":"Art. 2 § 32","id":"NOR40059659","since":"2005-01-01","amended_by":"BGBl. I Nr. 156/2004"} -->
 
 Kranken- und Pensionsversicherung für Arbeitslose
-§ 32. (1) Arbeitslose, die der zuständigen regionalen Geschäftsstelle schriftlich bekannt geben, dass sie sich vom Bezug von Arbeitslosengeld oder Notstandshilfe abmelden, um sich der Sterbebegleitung eines nahen Verwandten im Sinne des § 14a Abs. 1 AVRAG oder der Begleitung eines schwersterkrankten Kindes im Sinne des § 14b AVRAG zu widmen, sind für längstens sechs Monate kranken- und pensionsversichert, wenn und so lange kein Leistungsbezug nach diesem Bundesgesetz erfolgt und keine anderweitige Pflichtversicherung in der Kranken- und Pensionsversicherung vorliegt. Der Beitrag zur Krankenversicherung beträgt 6,8%, der Beitrag zur Pensionsversicherung 22,8% des Richtsatzes gemäß § 293 Abs. 1 lit. a sublit. bb ASVG; wenn jedoch die letzte Beitragsgrundlage auf Grund des Leistungsbezuges niedriger war, so gilt diese. In der Krankenversicherung besteht nur Anspruch auf Sachleistungen, in der Pensionsversicherung werden Beitragszeiten der Pflichtversicherung erworben.
+§ 32. (1) Arbeitslose, die der zuständigen regionalen Geschäftsstelle schriftlich bekannt geben, dass sie sich vom Bezug von Arbeitslosengeld oder Notstandshilfe abmelden, um sich der Sterbebegleitung eines nahen Verwandten im Sinne des § 14a Abs. 1 AVRAG oder der Begleitung eines schwersterkrankten Kindes im Sinne des § 14b AVRAG zu widmen, sind für längstens sechs Monate kranken- und pensionsversichert, wenn und so lange kein Leistungsbezug nach diesem Bundesgesetz erfolgt und keine anderweitige Pflichtversicherung in der Kranken- und Pensionsversicherung vorliegt. Der Beitrag zur Krankenversicherung beträgt 7,4 vH des Richtsatzes gemäß § 293 Abs. 1 lit. a sublit. bb ASVG, der Beitrag zur Pensionsversicherung 22,8 vH des im § 44 Abs. 1 Z 18 ASVG genannten Betrages. In der Krankenversicherung besteht nur Anspruch auf Sachleistungen, in der Pensionsversicherung werden Beitragszeiten der Pflichtversicherung erworben.
 (2) Die Arbeitslosen haben der zuständigen regionalen Geschäftsstelle den Grund für die Abmeldung gemäß Abs. 1 glaubhaft zu machen; auf Verlangen der regionalen Geschäftsstelle ist eine entsprechende Bescheinigung vorzulegen.
 (3) Zuständig für die Durchführung der Versicherung ist entsprechend der Meldung des Arbeitsmarktservice der auf Grund des Leistungsbezuges zuständige Kranken- bzw. Pensionsversicherungsträger.
-(4) Die Beiträge zur Kranken- und Pensionsversicherung gemäß Abs. 1 sind aus Mitteln der Arbeitslosenversicherung zu tragen und jährlich im Nachhinein abzurechnen.
+(4) Die Beiträge zur Kranken- und Pensionsversicherung gemäß Abs. 1 sind,
+- 1. soweit es sich um Krankenversicherungsbeiträge handelt, aus Mitteln der Arbeitslosenversicherung und,
+- 2. soweit es sich um Pensionsversicherungsbeiträge handelt, vom Bund
+zu tragen und jährlich im Nachhinein abzurechnen.
 (5) Das Arbeitsmarktservice, der Hauptverband der österreichischen Sozialversicherungsträger und die anderen betroffenen Rechtsträger sind berechtigt, geeignete Vereinbarungen zur Durchführung dieser Bestimmungen zu treffen.
+(6) Abweichend von Abs. 1 beträgt der Beitrag zur Krankenversicherung in den Jahren 2005 bis 2008 7,5 vH des Richtsatzes gemäß § 293 Abs. 1 lit. a sublit. bb ASVG.
 
 ## Art. 2 § 33
 <!-- {"label":"Art. 2 § 33","id":"NOR40053742","since":"2004-08-01","amended_by":"BGBl. I Nr. 77/2004"} -->
@@ -643,10 +647,11 @@ Die Entscheidung darüber trifft die zuständige Landesgeschäftsstelle. Antrags
 ## Art. 2 § 42
 <!-- {"label":"Art. 2 § 42","id":"NOR40059664","since":"2005-01-01","amended_by":"BGBl. I Nr. 156/2004"} -->
 
-§ 42. (1) Zur Abgeltung der Aufwendungen der Träger der Krankenversicherung für Leistungsbezieher nach diesem Bundesgesetz ist in den Jahren 2002 bis 2004 jeweils ein Pauschalbetrag in der Höhe der Summe der im Jahr 2001 für Bezieher von Arbeitslosengeld, Notstandshilfe und Weiterbildungsgeld entrichteten Krankenversicherungsbeiträge einschließlich der für das Jahr 2001 zu entrichtenden Beträge gemäß § 43a Abs. 1 und 2 zu leisten. § 43a ist für diesen Zeitraum nicht anzuwenden.
-(2) Die Aufwendungen der Träger der Krankenversicherung für Leistungsbezieher nach diesem Bundesgesetz sind ab dem Jahr 2005 durch einen Krankenversicherungsbeitrag in der Höhe von 7,3 vH der bezogenen Leistung abzugelten.
+§ 42. (1) Die Aufwendungen der Träger der Krankenversicherung für an Leistungsbezieher nach diesem Bundesgesetz zu erbringende Leistungen sind durch einen Krankenversicherungsbeitrag in der Höhe von 7,4 vH der bezogenen Leistung abzugelten.
+(2) Überdies sind die Aufwendungen der Träger der Krankenversicherung für an Leistungsbezieher nach diesem Bundesgesetz zu erbringende Leistungen für Krankengeld vom 4. bis 56. Krankenstandstag pro Krankenstandsfall abzugelten. Die Abgeltung hat monatlich gemeinsam mit dem Krankenversicherungsbeitrag auf der Grundlage der Anzahl der entsprechenden Krankenstandstage und der durchschnittlichen Höhe der Leistungen des zweitvorangegangenen Jahres in der Höhe eines Zwölftels der entsprechenden Jahresaufwendungen zu erfolgen. Nach Vorliegen der Anzahl der entsprechenden Krankenstandstage und der durchschnittlichen Höhe der Leistungen des jeweiligen Vorjahres ist der Differenzbetrag zwischen geleisteter und auf Grund der Jahresdaten ermittelter Höhe der Abgeltung im zweiten Quartal des laufenden Jahres auszugleichen.
 (3) Die Beiträge zur Krankenversicherung werden aus den Mitteln der Arbeitslosenversicherung bestritten.
 (4) Meldungen, die nach den Vorschriften der gesetzlichen Krankenversicherung dem Dienstgeber obliegen, hat die regionale Geschäftsstelle zu erstatten. Der Bundesminister für Wirtschaft und Arbeit kann durch Verordnung Bestimmungen über die Vereinfachung des Meldewesens und über die Art der Entrichtung der Beiträge erlassen.
+(5) Abweichend von Abs. 1 beträgt der Krankenversicherungbeitrag in den Jahren 2005 bis 2008 7,5 vH der bezogenen Leistung.
 
 ## Art. 2 § 43
 <!-- {"label":"Art. 2 § 43","id":"NOR12112134","since":"1996-05-01","amended_by":"BGBl. Nr. 411/1996"} -->
