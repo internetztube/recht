@@ -555,11 +555,6 @@ tätig werden, kann eine Beihilfe gewährt werden.
 (2) Über Begehren um Gewährung von Beihilfen befindet nach Anhörung des Verwaltungsausschusses, sofern die Gesamtsumme im Einzelfall den Betrag von 1 000 000 S nicht übersteigt, das Landesarbeitsamt. In allen anderen Fällen befindet der Bundesminister für soziale Verwaltung nach Anhörung des Beirates für Arbeitsmarktpolitik im Einvernehmen mit den Bundesministern für Finanzen und für Handel, Gewerbe und Industrie, deren Äußerungen zur Herstellung des Einvernehmens bei Vorliegen von konjunkturellen oder betrieblichen Schwierigkeiten innerhalb von vier Wochen zu erfolgen haben, andernfalls die Zustimmung als gegeben anzunehmen ist. Wenn es besondere öffentliche Interessen wegen Gefahr im Verzuge erfordern, daß über Begehren unverzüglich befunden wird, können das Einvernehmen mit den Bundesministern für Finanzen und für Handel, Gewerbe und Industrie und die Anhörung des Verwaltungsausschusses entfallen. Über die getroffenen Maßnahmen ist dem Verwaltungsausschuß jedoch ehestmöglich zu berichten. Der Beirat für Arbeitsmarktpolitik ist in solchen Fällen im Wege des ständigen Ausschusses gemäß § 43 Abs. 2 anzuhören.
 (3) Die Vorschriften des § 24 Abs. 3 finden sinngemäß Anwendung.
 
-## § 39a
-<!-- {"label":"§ 39a","id":"NOR12095893","since":"1992-01-01"} -->
-
-§ 39a. (Anm.: aufgehoben durch Art. III Abs. 2, BGBl. Nr. 638/1982 idF BGBl. Nr. 753/1988 und BGBl. Nr. 71/1991)
-
 ## § 40
 <!-- {"label":"§ 40","id":"NOR12095895","since":"1973-05-01"} -->
 
