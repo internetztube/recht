@@ -304,6 +304,12 @@ bleiben unberührt.
 **Haftung des Bundes**
 § 37. Für die durch den Einsatz der automationsunterstützten Datenverarbeitung verursachten Schäden aus Fehlern bei der Führung des Firmenbuchs haftet der Bund. Die Haftung ist ausgeschlossen, wenn der Schaden durch ein unabwendbares Ereignis verursacht wird, das weder auf einem Fehler in der Beschaffenheit noch auf einem Versagen der Mittel der automationsunterstützten Datenverarbeitung beruht. Im übrigen ist das Amtshaftungsgesetz, BGBl. Nr. 20/1949, anzuwenden.
 
+## § 38
+<!-- {"label":"§ 38","id":"NOR12036751","since":"1993-07-01"} -->
+
+**Anwendung des Datenschutzgesetzes**
+§ 38. Die §§ 8 Abs. 5, 11, 12, 25 und 32 bis 34 des Datenschutzgesetzes, BGBl. Nr. 565/1978, in der jeweils geltenden Fassung, sind auf das Firmenbuch nicht anzuwenden.
+
 ## Art. 22
 <!-- {"label":"Art. 22","id":"NOR12035684","since":"1991-01-01"} -->
 
