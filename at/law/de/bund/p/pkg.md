@@ -305,8 +305,13 @@ das Ausscheiden aus der Funktion im Sinne des § 5 Z 1 lit. b oder c ist einer B
 **Informationspflichten**
 § 19. Der Arbeitgeber, die Anwartschafts- und die Leistungsberechtigten haben der Pensionskasse sämtliche für die Beiträge, Anwartschaften und Pensionsleistungen und deren Änderung maßgeblichen Umstände in dem im Pensionskassenvertrag festgelegten Ausmaß unverzüglich schriftlich mitzuteilen. Erfolgt diese Mitteilung nicht oder nicht zeitgerecht, so haben sie allfällige Nachteile daraus selbst zu tragen. Einzelheiten sind im Pensionskassenvertrag festzulegen.
 
+## § 19a
+<!-- {"label":"§ 19a","id":"NOR40010117","since":"2000-09-01","amended_by":"BGBl. I Nr. 73/2000"} -->
+
+§ 19a. Die Gebietskrankenkassen sind verpflichtet, die Todesmeldungen gemäß § 360 Abs. 5 ASVG in automationsunterstützter Form im Wege des Hauptverbandes der Sozialversicherungsträger gegen Ersatz der Kosten an die Pensionskassen weiterzuleiten.
+
 ## § 20
-<!-- {"label":"§ 20","id":"NOR12088341","since":"1997-01-01","amended_by":"BGBl. Nr. 755/1996"} -->
+<!-- {"label":"§ 20","id":"NOR40010118","since":"2000-09-01","amended_by":"BGBl. I Nr. 73/2000"} -->
 
 **Geschäftsplan**
 § 20. (1) Die Pensionskasse hat einen Geschäftsplan zu erstellen. Versicherungstechnische Risiken, die die Pensionskasse auf Grund des Geschäftsplanes nicht selbst tragen kann, sind über Versicherungsunternehmen abzudecken.
@@ -321,7 +326,11 @@ das Ausscheiden aus der Funktion im Sinne des § 5 Z 1 lit. b oder c ist einer B
 - 8. die Formeln für die Berechnung der zugeordneten Vermögensteile gemäß § 17 Abs. 4.
 (3) Die Kostenzuschläge im Sinne des Abs. 2 Z 3 haben angemessen und marktüblich zu sein.
 (4) Der Geschäftsplan sowie jede Änderung des Geschäftsplanes bedürfen der Bestätigung durch den Prüfaktuar und der Bewilligung des Bundesministers für Finanzen. Der Prüfaktuar darf den Geschäftsplan nur bestätigen, wenn dieser den anerkannten Regeln der Versicherungsmathematik entspricht. Die Bewilligung des Bundesministers für Finanzen ist zu versagen, wenn die Belange der Anwartschafts- und Leistungsberechtigten nicht ausreichend gewahrt, insbesondere die Verpflichtungen aus den Pensionskassenverträgen nicht als dauernd erfüllbar anzusehen sind.
-(5) (Anm.: aufgehoben durch BGBl. Nr. 755/1996)
+(5) Der Bundesminister für Finanzen kann unter Beachtung der anerkannten Regeln der Versicherungsmathematik Kriterien für die Führung der geschäftsplanmäßigen Rückstellung für die nach Pensionsbeginn anfallenden Verwaltungskosten durch Verordnung festsetzen. Bei Erlassung dieser Verordnung hat er
+- 1. auf das Erfordernis einer ausreichenden Dotierung dieser Rückstellung, durch die eine kostenfreie Auszahlung der Leistungen gewährleistet sein wird,
+- 2. auf das volkswirtschaftliche Interesse an der Funktionsfähigkeit der Pensionskassen und
+- 3. auf das Interesse der Anwartschafts- und Leistungsberechtigten
+Bedacht zu nehmen.
 
 ## § 20a
 <!-- {"label":"§ 20a","id":"NOR12088342","since":"1997-01-01","amended_by":"BGBl. Nr. 755/1996"} -->
@@ -408,7 +417,7 @@ insbesondere Auf- und Abwertungen sind zu begründen;
 (6) Ist bei Beendigung eines Arbeitsverhältnisses die Unverfallbarkeit der Arbeitgeberbeiträge noch nicht eingetreten (§ 5 Abs. 1 BPG), so können diese Arbeitgeberbeiträge bei Zusagen mit unbeschränkter Nachschußpflicht des Arbeitgebers mit künftigen Arbeitgeberbeiträgen gegenverrechnet werden, ansonsten sind sie dem versicherungstechnischen Ergebnis hinzuzurechnen.
 
 ## § 24a
-<!-- {"label":"§ 24a","id":"NOR12088346","since":"1997-01-01","amended_by":"BGBl. Nr. 755/1996"} -->
+<!-- {"label":"§ 24a","id":"NOR40010119","since":"2000-09-01","amended_by":"BGBl. I Nr. 73/2000"} -->
 
 **Aufbau der Schwankungsrückstellung**
 § 24a. (1) Sofern in den Beiträgen des Arbeitgebers Beträge enthalten sind, die für die Schwankungsrückstellung bestimmt sind, so sind sie in die Schwankungsrückstellung einzustellen. Wird die Schwankungsrückstellung für Anwartschafts- und Leistungsberechtigte getrennt und für Leistungsberechtigte global geführt, ist bei Wechsel eines Anwartschaftsberechtigten in die Gruppe der Leistungsberechtigten dessen anteilige Schwankungsrückstellung rückwirkend zum 1. Jänner des Jahres, in dem der Wechsel wirksam wird, auf die Schwankungsrückstellung der Leistungsberechtigten umzubuchen.
@@ -425,10 +434,10 @@ eine zusätzliche Zuweisung zur Schwankungsrückstellung zu beschließen.
 (7) Entsteht nach Anwendung der Abs. 1 bis 4 eine negative Schwankungsrückstellung, so ist
 - 1. für Anwartschaftsberechtigte die negative Schwankungsrückstellung sofort aufzulösen und
 - 2. für Leistungsberechtigte der 5 vH des zugeordneten Vermögens übersteigende Teil der negativen Schwankungsrückstellung sofort aufzulösen.
-Abweichend von Z 1 kann in einer Veranlagungs- und Risikogemeinschaft gemäß § 24 Abs. 2 Z 1 lit. d auch für Anwartschaftsberechtigte Z 2 angewendet werden.
+Abweichend von Z 1 kann bei unbeschränkter Nachschusspflicht des Arbeitgebers und globaler Führung der Schwankungsrückstellung für alle Anwartschafts- und Leistungsberechtigten dieses Arbeitgebers auch für Anwartschaftsberechtigte Z 2 angewendet werden.
 
 ## § 25
-<!-- {"label":"§ 25","id":"NOR12092148","since":"1999-08-01","amended_by":"BGBl. I Nr. 127/1999"} -->
+<!-- {"label":"§ 25","id":"NOR40010120","since":"2000-09-01","amended_by":"BGBl. I Nr. 73/2000"} -->
 
 **Veranlagungsvorschriften**
 § 25. (1) Die Veranlagung des einer Veranlagungs- und Risikogemeinschaft zugeordneten Vermögens darf nur in folgenden Vermögensgegenständen erfolgen:
@@ -441,20 +450,22 @@ Abweichend von Z 1 kann in einer Veranlagungs- und Risikogemeinschaft gemäß §
     - dd) Hypothekardarlehen;
     - ee) an beitragleistende Arbeitgeber im Rahmen eines Konzernclearings;
   - c) Guthaben bei Zentralbanken eines OECD-Mitgliedstaates und Postgiroämtern, Forderungen an Kreditinstitute im Sinne von § 2 Z 20 lit. a. und b BWG und Barreserve;
-- 2. Aktien, Wertpapiere über Partizipationskapital im Sinne des § 23 Abs. 4 BWG oder § 73c Abs. 1 VAG und Ergänzungskapital im Sinne des § 23 Abs. 7 BWG oder § 73c Abs. 2 VAG, Genußscheine gemäß § 6 Beteiligungsfondsgesetz, Wertpapiere über sonstige Genußrechte, Wertpapiere über Optionsrechte und
+- 2. Aktien, Wertpapiere über Partizipationskapital im Sinne des § 23 Abs. 4 BWG oder § 73c Abs. 1 VAG und Ergänzungskapital im Sinne des § 23 Abs. 7 BWG oder § 73c Abs. 2 VAG, Genussscheine gemäß § 6 Beteiligungsfondsgesetz, Wertpapiere über sonstige Genussrechte, Wertpapiere über Optionsrechte, Schuldverschreibungen, in denen anstelle oder zusätzlich zu einem bestimmten Geldbetrag eine vom jeweiligen Wert eines bestimmten Aktienindex abhängige Geldleistung versprochen wird (Indexzertifikate) und
 - 3. in einem OECD-Mitgliedstaat gelegene ertragbringende Grundstücke und Gebäude.
 (2) Die Veranlagungen des Abs. 1 dürfen nur unter den folgenden Voraussetzungen und Beschränkungen erfolgen:
 - 1. Wertpapiere gemäß Abs. 1 Z 1 und 2, ausgenommen Kassenobligationen, commercial papers und Wertpapiere des Bundes, eines Bundeslandes, eines anderen EWR-Mitgliedstaates oder eines Gliedstaates eines anderen EWR-Mitgliedstaates,
   - a) müssen an einer Wertpapierbörse im Inland, in einem Mitgliedstaat oder sonstigen Vollmitgliedstaat der OECD amtlich notiert oder an einem anderen anerkannten, geregelten, für das Publikum offenen und ordnungsgemäß funktionierenden Wertpapiermarkt in einem dieser Staaten gehandelt werden und
   - b) dürfen im ersten Jahr seit Beginn ihrer Ausgabe erworben werden, wenn die Ausgabebedingungen die Verpflichtung enthalten, daß die Zulassung zur amtlichen Notierung oder zum Handel an einem der unter lit. a angeführten Märkte beantragt wird;
-- 2. Veranlagungen in auf Euro lautenden Vermögenswerten gemäß Abs. 1 Z 1 müssen mindestens 40 vH des der Veranlagungs- und Risikogemeinschaft zugeordneten Vermögens betragen;
-- 3. Veranlagungen in Vermögenswerten gemäß Abs. 1 Z 2 sind mit höchstens 40 vH des der Veranlagungs- und Risikogemeinschaft zugeordneten Vermögens begrenzt;
+- 2. Veranlagungen in auf Euro lautenden Vermögenswerten gemäß Abs. 1 Z 1 müssen mindestens 35 vH des der Veranlagungs- und Risikogemeinschaft zugeordneten Vermögens betragen;
+- 3. Veranlagungen in Vermögenswerten gemäß Abs. 1 Z 2 sind mit höchstens 50 vH des der Veranlagungs- und Risikogemeinschaft zugeordneten Vermögens begrenzt;
 - 4. Veranlagungen in Vermögenswerten gemäß Abs. 1 Z 3 sind mit höchstens 20 vH des der Veranlagungs- und Risikogemeinschaft zugeordneten Vermögens begrenzt;
-- 5. Veranlagungen in auf ausländische Währung lautenden Vermögenswerten gemäß Abs. 1 Z 1 und 2 sowie in Vermögenswerten gemäß Abs. 1 Z 3, die sich im Ausland befinden, sind mit insgesamt höchstens 45 vH des der Veranlagungs- und Risikogemeinschaft zugeordneten Vermögens begrenzt; unbeschadet dieser Grenze sowie der Grenzen gemäß Z 3 und 4 sind Veranlagungen in
-  - a) auf ausländische Währung lautenden Vermögenswerten gemäß Abs. 1 Z 2 mit höchstens 25 vH des der Veranlagungs- und Risikogemeinschaft zugeordneten Vermögens und
+- 5. Veranlagungen in auf ausländische Währung lautenden Vermögenswerten gemäß Abs. 1 Z 1 und 2 sowie in Vermögenswerten gemäß Abs. 1 Z 3, die sich im Ausland befinden, sind mit insgesamt höchstens 50 vH des der Veranlagungs- und Risikogemeinschaft zugeordneten Vermögens begrenzt; unbeschadet dieser Grenze sowie der Grenzen gemäß Z 3 und 4 sind Veranlagungen in
+  - a) auf ausländische Währung lautenden Vermögenswerten gemäß Abs. 1 Z 2 mit höchstens 30 vH des der Veranlagungs- und Risikogemeinschaft zugeordneten Vermögens und
   - b) Vermögenswerten gemäß Abs. 1 Z 3, die sich im Ausland befinden, mit höchstens 10 vH des der Veranlagungs- und Risikogemeinschaft zugeordneten Vermögens begrenzt;
-- 6. Veranlagungen in Vermögenswerten gemäß Abs. 1 Z 1 desselben Ausstellers mit Ausnahme von Veranlagungen in Vermögenswerten des Bundes, eines Bundeslandes, eines anderen EWR-Mitgliedstaates oder eines Gliedstaates eines anderen EWR-Mitgliedstaates sind mit höchstens 10 vH des der Veranlagungs- und Risikogemeinschaft zugeordneten Vermögens begrenzt; Veranlagungen in Vermögenswerten von zwei Ausstellern, von denen der eine am Grundkapital (Stammkapital) des anderen unmittelbar oder mittelbar mit mehr als 50 vH beteiligt ist, gelten als Veranlagungen in Vermögenswerten desselben Ausstellers; Wertpapiere über Optionsrechte sind dem Aussteller des Wertpapieres zuzurechnen, auf das die Option ausgeübt werden kann; bei indirekten Veranlagungen in Indices muß nicht durchgerechnet werden;
-- 7. Veranlagungen in Vermögenswerten gemäß Abs. 1 Z 2, die einem Aussteller im Sinne der Z 6 zuzuordnen sind, sind mit höchstens 4 vH des der Veranlagungs- und Risikogemeinschaft zugeordneten Vermögens begrenzt;
+- 6. Veranlagungen in Vermögenswerten gemäß Abs. 1 Z 1 desselben Ausstellers mit Ausnahme von Veranlagungen in Vermögenswerten des Bundes, eines Bundeslandes, eines anderen Mitgliedstaates oder eines Gliedstaates eines anderen Mitgliedstaates sind mit höchstens 10 vH des der Veranlagungs- und Risikogemeinschaft zugeordneten Vermögens begrenzt; Veranlagungen in Vermögenswerten von zwei Ausstellern, von denen der eine am Grundkapital (Stammkapital) des anderen unmittelbar oder mittelbar mit mehr als 50 vH beteiligt ist, gelten als Veranlagungen in Vermögenswerten desselben Ausstellers; Wertpapiere über Optionsrechte sind dem Aussteller des Wertpapieres zuzurechnen, auf das die Option ausgeübt werden kann; bei indirekten Veranlagungen in Indices oder Indexzertifikate muss nicht durchgerechnet werden;
+Indexzertifikate sind dem Aussteller des Indexzertifikates zuzurechnen;
+- 6a. bei Veranlagungen gemäß Abs. 1 Z 1 lit. c ist eine Überschreitung der in Z 6 normierten Grenze bis zu einem Monat zulässig, wenn die veranlagten Gelder aus substanziellen Zuflüssen in eine Veranlagungs- und Risikogemeinschaft oder aus Zuflüssen im Rahmen einer Neugründung einer Veranlagungs- und Risikogemeinschaft stammen;
+- 7. Veranlagungen in Vermögenswerten gemäß Abs. 1 Z 2, die einem Aussteller im Sinne der Z 6 zuzuordnen sind, sind mit höchstens 5 vH des der Veranlagungs- und Risikogemeinschaft zugeordneten Vermögens begrenzt;
 - 8. Veranlagungen in Wertpapieren über Optionsrechte sind mit insgesamt 3 vH des der Veranlagungs- und Risikogemeinschaft zugeordneten Vermögens begrenzt;
 - 9. Veranlagungen in Aktien einer Aktiengesellschaft sind mit höchstens 5 vH des Grundkapitals dieser Aktiengesellschaft begrenzt;
 - 10. mit Ausnahme von Veranlagungen in Vermögenswerten des Bundes und der Länder ist die Rückveranlagung bei Arbeitgebern, die Beiträge zur Veranlagungs- und Risikogemeinschaft leisten, mit insgesamt höchstens 10 vH des der Veranlagungs- und Risikogemeinschaft zugeordneten Vermögens begrenzt und darf nur
@@ -468,7 +479,8 @@ erfolgen;
   - b) auf inländische Währung lauten,
   - c) eine Laufzeit von maximal einem Jahr haben und
   - d) ihr Handel im Interbankenmarkt vorgesehen ist;
-- 12. abweichend von Z 1 dürfen Veranlagungen in Vermögenswerten gemäß Abs. 1 Z 1 oder 2, die von Unternehmen mit Sitz im Inland, in einem Mitgliedstaat oder sonstigen Vollmitgliedstaat der OECD begeben werden, bis höchstens 10 vH des der Veranlagungs- und Risikogemeinschaft zugeordneten Vermögens erworben werden, wenn deren Wert jederzeit oder zumindest in den in § 7 Abs. 3 InvFG 1993 vorgesehenen Zeitabständen genau bestimmt werden kann.
+- 12. abweichend von Z 1 dürfen Veranlagungen in Vermögenswerten gemäß Abs. 1 Z 1 oder 2, die von Unternehmen mit Sitz im Inland, in einem Mitgliedstaat oder sonstigen Vollmitgliedstaat der OECD begeben werden, bis höchstens 10 vH des der Veranlagungs- und Risikogemeinschaft zugeordneten Vermögens erworben werden, wenn deren Wert jederzeit oder zumindest in den in § 7 Abs. 3 InvFG 1993 vorgesehenen Zeitabständen genau bestimmt werden kann;
+- 13. Veranlagungen in Indexzertifikate dürfen nur erfolgen, wenn sie von einem Kreditinstitut, Finanzinstitut oder einer Wertpapierfirma mit Sitz oder Hauptverwaltung in einem Zone-A-Staat (§ 2 Abs. 18 BWG) ausgestellt werden.
 (3) Veranlagungen in Anteilscheinen von Kapitalanlagefonds sind insoweit zulässig, als
 - 1. das der Veranlagungs- und Risikogemeinschaft zugeordnete Vermögen insgesamt bei Hinzurechnung der im Kapitalanlagefonds enthaltenen, durchgerechneten anteiligen Vermögenswerte den Bestimmungen der Abs. 1 und 2 entspricht,
 - 2. die Anteilscheine von einer Kapitalanlagegesellschaft begeben werden, die ihren Sitz in einem OECD-Mitgliedstaat hat und
@@ -479,14 +491,11 @@ erfolgen;
 - 3. für Kapitalanlagefonds, die der Richtlinie 85/611/EWG unterliegen und Spezialfonds gemäß § 1 Abs. 2 InvFG 1993 ist eine Durchrechnung in bezug auf Abs. 2 Z 6 bis 10 nicht erforderlich.
 (5) Kapitalanlagefonds dürfen abweichend von
 - 1. Abs. 3 Z 1
-  - a) derivative Produkte gemäß § 21 InvFG 1993, die nicht zur Absicherung von Kursrisiken erworben wurden, und
-  - b) Anteile an anderen Kapitalanlagefonds oder Investmentgesellschaften des offenen Typs entsprechend den Bestimmungen des § 20 Abs. 3 Z 9 InvFG 1993 bis zu jeweils 5 vH des Fondsvermögens enthalten;
+  - a) derivative Produkte gemäß § 21 InvFG 1993, die nicht zur Absicherung von Kursrisiken erworben wurden, bis zu 10 vH des der Veranlagungs- und Risikogemeinschaft zugeordneten Vermögens enthalten und
+  - b) Anteile an anderen Kapitalanlagefonds oder Investmentgesellschaften des offenen Typs entsprechend den Bestimmungen des § 20 Abs. 3 Z 9 InvFG 1993 bis zu 5 vH des Fondsvermögens enthalten;
 - 2. Abs. 2 Z 1 lit. a Wertpapiere, die an einem in Abs. 2 Z 1 lit. a angeführten Markt außerhalb der OECD-Mitgliedstaaten zum Handel zugelassen sind oder gehandelt werden, enthalten;
 der Gesamtwert solcher Wertpapiere darf durchgerechnet jedoch nur bis zu 5 vH des der Veranlagungs- und Risikogemeinschaft zugeordneten Vermögens betragen und zusammen mit Veranlagungen gemäß Abs. 2 Z 12 die dort genannte Grenze nicht übersteigen.
-(5a) Veranlagungen in Anteilscheinen von Dachfonds im Sinne des § 20a InvFG 1993 sind abweichend von Abs. 3 Z 1 und Abs. 5 Z 1 lit. b insoweit zulässig, als
-- 1. deren Subfonds der Richtlinie 85/611/EWG unterliegen oder
-- 2. andere Subfonds insgesamt bis höchstens 20 vH des der Veranlagungs- und Risikogemeinschaft zugeordneten Vermögens erworben werden.
-Die Vereinfachungen des Abs. 4 können entweder für den gesamten Dachfonds oder für dessen Subfonds, die der Richtlinie 85/611/EWG unterliegen, angewendet werden; eine Anwendung auf den Dachfonds und dessen Subfonds ist jedenfalls ausgeschlossen.
+(5a) Veranlagungen in Anteilscheinen von Dachfonds im Sinne des § 20a InvFG 1993 sind abweichend von Abs. 3 Z 1 und Abs. 5 Z 1 lit. b insoweit zulässig, als deren Subfonds der Richtlinie 85/611/EWG unterliegen. Die Vereinfachungen des Abs. 4 können entweder für den gesamten Dachfonds oder für dessen Subfonds, die der Richtlinie 85/611/EWG unterliegen, angewendet werden; eine Anwendung auf den Dachfonds und dessen Subfonds ist jedenfalls ausgeschlossen.
 (6) Veranlagungen in Aktien oder Geschäftsanteilen (§§ 75 ff. des Gesetzes über Gesellschaften mit beschränkter Haftung) von Kapitalgesellschaften, die in einem OECD-Mitgliedstaat ihren Sitz haben und deren ausschließlicher Unternehmenszweck in dem Erwerb und der Verwaltung von ertragbringenden Grundstücken und Gebäuden liegt, gelten als Veranlagungen nach Abs. 1 Z 3.
 (7) Wird bei Veranlagungen gemäß Abs. 1 Z 1 und 2, die auf ausländische Währung lauten, durch Kurssicherungsgeschäfte das Währungsrisiko beseitigt, so können diese Veranlagungen den auf Euro lautenden Veranlagungen zugeordnet werden.
 
