@@ -34,6 +34,30 @@ verursacht worden sind, nach Maßgabe dieses Bundesgesetzes Entschädigung zu le
 (2) Der Bundesminister für Gesundheit, Sport und Konsumentenschutz hat durch Verordnung jene Impfungen zu bezeichnen, die nach dem jeweiligen Stand der medizinischen Wissenschaft zur Abwehr einer Gefahr für den allgemeinen Gesundheitszustand der Bevölkerung im Interesse der Volksgesundheit empfohlen sind.
 (3) Nach Maßgabe dieses Bundesgesetzes ist Entschädigung jedenfalls für Schäden zu leisten, die durch im jeweils ausgestellten Mutter-Kind-Paß genannte Impfungen verursacht worden sind.
 
+## § 2
+<!-- {"label":"§ 2","id":"NOR12131777","since":"1992-01-01","amended_by":"BGBl. Nr. 278/1991"} -->
+
+§ 2. (1) Als Entschädigung sind zu leisten:
+- a) Übernahme der Kosten für die Behandlung zur Besserung oder Heilung des Impfschadens:
+  - 1. ärztliche Hilfe;
+  - 2. Versorgung mit den notwendigen Arznei-, Verband- und Heilmitteln;
+  - 3. Versorgung mit orthopädischen Behelfen;
+  - 4. Pflege und Behandlung in Krankenanstalten und Kuranstalten in der allgemeinen Pflegegebührenklasse;
+  - 5. die mit der Behandlung verbundenen unvermeidlichen Reise- und Transportkosten, erforderlichenfalls auch für eine Begleitperson;
+- b) Übernahme der Kosten für Maßnahmen zur Rehabilitation unter sinngemäßer Anwendung der lit. a Z 1 bis 5;
+- c) wiederkehrende Geldleistungen im gleichen Ausmaß wie die entsprechenden Geldleistungen nach dem Heeresversorgungsgesetz (HVG), BGBl. Nr. 27/1964 in der geltenden Fassung:
+  - 1. Beschädigtenrente gemäß §§ 23, 24, 24a, 24b und 25 HVG;
+  - 2. Pflegezulage gemäß § 27 HVG;
+- d) im Falle des Todes des Impfgeschädigten infolge des Impfschadens Hinterbliebenenversorgung im gleichen Ausmaß wie die entsprechenden Leistungen nach dem Heeresversorgungsgesetz:
+  - 1. Sterbegeld gemäß § 30 HVG;
+  - 2. Witwenrente gemäß §§ 32 bis 34, 36 und 37 Abs. 1 HVG;
+  - 3. Waisenrente gemäß §§ 32, 38 bis 41 HVG.
+(2) Abweichend von den in Abs. 1 lit. c und d angeführten Bestimmungen des Heeresversorgungsgesetzes ist
+- a) Beschädigtenrente und Pflegezulage erst nach Vollendung des 15. Lebensjahres des Impfgeschädigten,
+- b) für Impfgeschädigte vor Vollendung des 15. Lebensjahres an Stelle von Beschädigtenrente und Pflegezulage ein Pflegebeitrag in der Höhe von zwei Dritteln der sonst gebührenden Pflegezulage,
+- c) für die Dauer einer zwei Monate überschreitenden Unterbringung in einer Krankenanstalt, einem Pflegeheim oder einer ähnlichen Anstalt, die mit der Gewährung der vollen Verpflegung verbunden ist, die Pflegezulage nicht und die Beschädigtenrente nur zu einem Viertel
+zu leisten.
+
 ## § 2a
 <!-- {"label":"§ 2a","id":"NOR12131778","since":"1991-08-01","amended_by":"BGBl. Nr. 278/1991"} -->
 
@@ -74,10 +98,36 @@ verursacht worden sind, nach Maßgabe dieses Bundesgesetzes Entschädigung zu le
 
 (Anm.: § 8 Änderung des BG, BGBl. Nr. 156/1948)
 
+## § 8a
+<!-- {"label":"§ 8a","id":"NOR12131785","since":"1992-01-01","amended_by":"BGBl. Nr. 278/1991"} -->
+
+§ 8a. Soweit in diesem Bundesgesetz auf Bestimmungen anderer Bundesgesetze verwiesen wird, sind diese in ihrer jeweils geltenden Fassung anzuwenden.
+
 ## § 9
 <!-- {"label":"§ 9","id":"NOR12131786","since":"1973-08-01"} -->
 
 § 9. Dieses Bundesgesetz tritt mit 1. August 1973 in Kraft.
+
+## § 10
+<!-- {"label":"§ 10","id":"NOR12131787","since":"1992-01-01","amended_by":"BGBl. Nr. 278/1991"} -->
+
+§ 10. Mit der Vollziehung dieses Bundesgesetzes ist hinsichtlich
+- 1. § 1b Abs. 2 der Bundesminister für Gesundheit, Sport und Konsumentenschutz,
+- 2. § 6 der Bundesminister für Finanzen im Einvernehmen mit dem Bundesminister für Arbeit und Soziales, und
+- 3. der übrigen Bestimmungen der Bundesminister für Arbeit und Soziales,
+betraut.
+
+## Art. 2
+<!-- {"label":"Art. 2","id":"NOR12161699","since":"1992-01-01"} -->
+
+**Artikel II**
+**(Anm.: aus BGBl. Nr. 278/1991, zu den §§ 1b, 2a, 3 und 4, BGBl. Nr. 371/1973)**
+(1) Dieses Bundesgesetz tritt hinsichtlich Art. I Z 1 (§ 1b) in Verbindung mit Art. I Z 4 (§ 2a) mit 1. August 1991, im übrigen mit 1. Jänner 1992 in Kraft.
+(2) Ansprüche gemäß Art. I Z 1 (§ 1b) in Verbindung mit Art. I Z 4 (§ 2a) sind dann gegeben, wenn die den Schaden verursachende Impfung nach dem 31. Juli 1981 durchgeführt wurde.
+(3) Sofern die den Schaden verursachende Impfung vor dem 1. August 1991 durchgeführt wurde, gilt § 4 Impfschadengesetz mit der Maßgabe, daß die Dreijahresfrist zur Geltendmachung des Anspruches auf Entschädigung mit Ablauf des 31. Juli 1994 endet.
+(4) Verfahren nach dem Impfschadengesetz, die am 31. Dezember 1991 beim Bundesminister für Gesundheit, Sport und Konsumentenschutz anhängig sind, sind ab 1. Jänner 1992 durch das örtlich zuständige Landesinvalidenamt fortzusetzen. Gleiches gilt für die Gewährung von Leistungen bereits anerkannter Impfschäden.
+(5) Verordnungen auf Grund dieses Bundesgesetzes können bereits ab dem auf seine Kundmachung folgenden Tag erlassen werden; sie dürfen frühestens mit dem Tag des Inkrafttretens dieses Bundesgesetzes in Kraft gesetzt werden.
+(6) Anträge nach diesem Bundesgesetz können bereits ab dem auf seine Kundmachung folgenden Tag eingebracht werden.
 
 ## Art. 5a
 <!-- {"label":"Art. 5a","id":"NOR40161330","since":"1990-07-01"} -->
