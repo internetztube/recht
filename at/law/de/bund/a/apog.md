@@ -58,6 +58,11 @@ Persönliche Eignung
 (2) Nach erfolgreichem Abschluß der Ausbildung gemäß Abs. 1 ist vom Bundesminister für Gesundheit, Sport und Konsumentenschutz das staatliche Apothekerdiplom zu verleihen.
 (3) Personen, die an einer Universität der Republik Österreich den akademischen Grad eines Magisters der Pharmazie oder einen gleichwertigen im Ausland erworbenen und in Österreich nostrifizierten akademischen Grad erworben haben und die Prüfung für den Apothekerberuf im Sinne des § 3 a Abs. 1 vor Inkrafttreten des EWR-Abkommens für Österreich abgelegt haben, ist das staatliche Apothekerdiplom nur dann zu verleihen, wenn sie glaubhaft machen, daß sie beabsichtigen, den Apothekerberuf außerhalb Österreichs in einer Vertragspartei des EWR-Abkommens auszuüben.
 
+## § 3b
+<!-- {"label":"§ 3b","id":"NOR40049839","since":"2003-01-01","amended_by":"BGBl. I Nr. 5/2004"} -->
+
+§ 3b. Über Anträge auf Anerkennung der Diplome, Prüfungszeugnisse und sonstigen Befähigungsnachweise, die andere Vertragsparteien des EWR-Abkommens oder die Schweizerische Eidgenossenschaft zur Ausübung des Apothekerberufes ausstellen, entscheidet die Österreichische Apothekerkammer. Der Bescheid ist spätestens drei Monate ab dem Zeitpunkt, zu dem der Antragsteller den Antrag und die Unterlagen vollständig vorgelegt hat, zu erlassen.
+
 ## § 4
 <!-- {"label":"§ 4","id":"NOR12128911","since":"1994-01-01","amended_by":"BGBl. Nr. 96/1993"} -->
 
