@@ -413,7 +413,7 @@ Anm. 1: Der Verfassungsgerichtshof hat mit Erkenntnis vom 28. September 2026, G 
 vgl. BGBl. I Nr. 90/2026).
 
 ## § 42
-<!-- {"label":"§ 42","id":"NOR12066079","since":"1997-07-01"} -->
+<!-- {"label":"§ 42","id":"NOR40013466","since":"2001-01-01","amended_by":"BGBl. I Nr. 142/2000"} -->
 
 **Finden von Waffen oder Kriegsmaterial**
 § 42. (1) Bestimmungen anderer Bundesgesetze über das Finden sind auf das Finden von Waffen oder Kriegsmaterial nur insoweit anzuwenden, als sich aus den nachfolgenden Bestimmungen nichts anderes ergibt.
@@ -422,7 +422,7 @@ vgl. BGBl. I Nr. 90/2026).
 - 1. so darf die Behörde auch nach Ablauf der im § 392 ABGB vorgesehenen Jahresfrist die Waffe dem Finder oder einer von diesem namhaft gemachten Person nur dann überlassen, wenn diese zu ihrem Besitz berechtigt sind;
 - 2. so hat die Behörde, falls der Finder die Waffe nicht besitzen darf und keine andere Verfügung getroffen hat, diese der öffentlichen Versteigerung oder der Veräußerung durch eine zum Handel mit Waffen befugte Person zuzuführen und den Erlös dem Finder auszufolgen.
 (4) Wer wahrnimmt, daß sich Kriegsmaterial offenbar in niemandes Obhut befindet, hat dies ohne unnötigen Aufschub einer Sicherheits- oder Militärdienststelle zu melden, die die unverzügliche Sicherstellung der Gegenstände durch die Behörde zu veranlassen hat.
-(5) Handelt es sich bei gemäß Abs. 4 sichergestellten Gegenständen um sprengkräftige Kriegsrelikte, die aus der Zeit vor dem Jahre 1955 stammen, oder stehen die Gegenstände im Zusammenhang mit einer gerichtlich strafbaren Handlung, so obliegt die weitere Sicherung und allfällige Vernichtung dem Bundesminister für Inneres, in allen übrigen Fällen dem Bundesminister für Landesverteidigung. Der Bund haftet für Schäden, die Dritten bei der Sicherung oder Vernichtung dieses Kriegsmaterials entstehen; auf das Verfahren ist das Polizeibefugnis-Entschädigungsgesetz, BGBl. Nr. 735/1988, anzuwenden.
+(5) Handelt es sich bei gemäß Abs. 4 sichergestellten Gegenständen um sprengkräftige Kriegsrelikte, die aus der Zeit vor dem Jahre 1955 stammen, oder stehen die Gegenstände im Zusammenhang mit einer gerichtlich strafbaren Handlung, so obliegt die weitere Sicherung und allfällige Vernichtung dem Bundesminister für Inneres, in allen übrigen Fällen dem Bundesminister für Landesverteidigung. Der Bund haftet für Schäden, die Dritten bei der Sicherung oder Vernichtung dieses Kriegsmaterials entstehen, bis zu einer Höhe von einer Million Schilling; auf das Verfahren ist das Polizeibefugnis-Entschädigungsgesetz, BGBl. Nr. 735/1988, anzuwenden.
 (6) Organe, die gemäß Abs. 5 einschreiten, dürfen zu den dort genannten Zwecken Grundstücke und Räume betreten. § 50 SPG gilt.
 (7) War das verbliebene Kriegsmaterial nicht zu vernichten und keinem Berechtigten auszufolgen, so geht es nach Ablauf von drei Jahren ab der Sicherstellung in das Eigentum des Bundes über.
 (8) Den Finder meldepflichtiger Waffen trifft die Meldepflicht gemäß § 30 Abs. 1 mit dem Erwerb des Nutzungsrechtes (§ 392 ABGB).

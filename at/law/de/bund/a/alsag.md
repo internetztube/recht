@@ -21,7 +21,7 @@ language_status: "official"
 § 1. Ziel dieses Gesetzes ist die Finanzierung der Sicherung und Sanierung von Altlasten im Sinne dieses Gesetzes.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR12142502","since":"1999-01-01","amended_by":"BGBl. I Nr. 151/1998"} -->
+<!-- {"label":"§ 2","id":"NOR40016892","since":"2001-01-01","amended_by":"BGBl. I Nr. 27/2001"} -->
 
 **Begriffsbestimmungen**
 § 2. (1) Altlasten sind Altablagerungen und Altstandorte sowie durch diese kontaminierte Böden und Grundwasserkörper, von denen – nach den Ergebnissen einer Gefährdungsabschätzung – erhebliche Gefahren für die Gesundheit des Menschen oder die Umwelt ausgehen. Kontaminationen, die durch Emissionen in die Luft verursacht werden, unterliegen nicht dem Geltungsbereich des Gesetzes.
@@ -52,17 +52,20 @@ language_status: "official"
 (14) Sanierung im Sinne dieses Bundesgesetzes ist die Beseitigung der Ursache der Gefährdung sowie die Beseitigung der Kontamination im Umfeld.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR12139556","since":"1996-05-01","amended_by":"BGBl. Nr. 201/1996"} -->
+<!-- {"label":"§ 3","id":"NOR40013627","since":"2001-01-01","amended_by":"BGBl. I Nr. 142/2000"} -->
 
 **II. ABSCHNITT**
 **Altlastenbeitrag**
 **Gegenstand des Beitrags**
 § 3. (1) Dem Altlastenbeitrag unterliegen:
-- 1. das langfristige Ablagern von Abfällen;
+- 1. das langfristige Ablagern von Abfällen einschließlich des Einbringens von Abfällen in einen Deponiekörper, auch wenn damit deponiebautechnische oder andere Zwecke verbunden sind;
 - 2. das Verfüllen von Geländeunebenheiten oder das Vornehmen von Geländeanpassungen mit Abfällen einschließlich deren Einbringung in geologische Strukturen, ausgenommen jene Geländeverfüllungen oder -anpassungen, die im Zusammenhang mit einer übergeordneten Baumaßnahme eine konkrete bautechnische Funktion erfüllen (zB Dämme und Unterbauten für Straßen, Gleisanlagen oder Fundamente, Baugruben- oder Künettenverfüllungen);
 - 3. das Lagern von Abfällen;
 - 4. das Befördern von Abfällen zur langfristigen Ablagerung außerhalb des Bundesgebietes.
 (2) Von der Beitragspflicht ausgenommen ist das Ablagern, Lagern und Befördern von Abfällen, die im Zuge der Sicherung oder Sanierung von Altlasten anfallen, sowie das Umlagern von Abfällen, soweit bereits ein Altlastenbeitrag entrichtet wurde.
+(3) Von der Beitragspflicht ausgenommen ist eine Rekultivierungsschicht von maximal 2 m Dicke für Deponien, für Verfüllungen oder im Rahmen von Geländeanpassungen, wenn der Nachweis der Einhaltung folgender Voraussetzungen erbracht wird:
+- 1. Die Rekultivierungsschicht wird aus kulturfähiger Erde (§ 2 Abs. 15) hergestellt, wobei Hausmüll oder hausmüllähnliche Abfälle (einschließlich Abfälle aus der mechanisch-biologischen Behandlung) nicht als Ausgangsmaterial verwendet werden, und
+- 2. die Herstellung erfolgt nach detaillierten Plänen eines konkreten Projekts, wobei die relevanten Bodenfunktionen (zB Lebensraum-, Filter-, Puffer- und Transformatorfunktion) gewährleistet und die Anforderungen der Anlage 1 eingehalten werden.
 
 ## § 4
 <!-- {"label":"§ 4","id":"NOR12139557","since":"1996-05-01","amended_by":"BGBl. Nr. 201/1996"} -->
@@ -81,63 +84,39 @@ language_status: "official"
 § 5. Die Bemessungsgrundlage ist die Masse des Abfalls entsprechend dem Rohgewicht. Als Rohgewicht gilt das Gewicht des Abfalls mit seinen Verpackungen.
 
 ## § 6
-<!-- {"label":"§ 6","id":"NOR12139559","since":"1997-01-01","amended_by":"BGBl. Nr. 201/1996"} -->
+<!-- {"label":"§ 6","id":"NOR40015411","since":"2001-01-01","amended_by":"BGBl. I Nr. 142/2000"} -->
 
 **Höhe des Beitrags**
-§ 6. (1) Der Altlastenbeitrag beträgt für das langfristige Ablagern oder das Befördern von Abfällen zur langfristigen Ablagerung außerhalb des Bundesgebietes je angefangene Tonne für
-- 1. Baurestmassen
-ab 1. Jänner 1997 60 S
-ab 1. Jänner 1998 80 S
-ab 1. Jänner 2001 100 S
-- 2. Erdaushub
-ab 1. Jänner 1998 80 S
-ab 1. Jänner 2001 100 S
-- 3. Abfälle, soweit sie den Kriterien für Baurestmassendeponien der Deponieverordnung (Anlage 1, Tabellen 3 und 4), BGBl. Nr. 164/1996, entsprechen, und ein diesbezüglicher Nachweis durch eine Gesamtbeurteilung gemäß § 6 Deponieverordnung, BGBl. Nr. 164/1996, erbracht sowie eine Eingangskontrolle gemäß § 8 Deponieverordnung, BGBl. Nr. 164/1996, vorgenommen wird
-ab 1. Jänner 1997 120 S
-ab 1. Jänner 1998 150 S
-ab 1. Jänner 1999 300 S
+§ 6. (1) Der Altlastenbeitrag beträgt für gemäß § 3 beitragspflichtige Tätigkeiten je angefangene Tonne für
+  - 1. a) Baurestmassen oder
+  - b) Erdaushub, welcher im Rahmen von Aushub- oder Abraumtätigkeiten von Boden anfällt, den Kriterien der Baurestmassendeponie der Deponieverordnung (Anlage 1 Tabelle 3 und 4), BGBl. Nr. 164/1996, entspricht, aber den Anteil an bodenfremden Bestandteilen von fünf Volumsprozent überschreitet,
+ab 1. Jänner 2001 100 S,
+- 2. Erdaushub, welcher im Rahmen von Aushub- oder Abraumtätigkeiten von Boden anfällt und nicht den Kriterien der Baurestmassendeponie der Deponieverordnung (Anlage 1 Tabelle 3 und 4), BGBl. Nr. 164/1996, entspricht,
+ab 1. Jänner 2001 200 S
+ab 1. Jänner 2004 300 S,
+- 3. alle übrigen Abfälle
 ab 1. Jänner 2001 600 S
-- 4. alle übrigen Abfälle
-ab 1. Jänner 1997 150 S
-ab 1. Jänner 1998 200 S
-ab 1. Jänner 1999 400 S
-ab 1. Jänner 2001 600 S
-sofern die Abs. 2 bis 4 nicht anderes bestimmen.
+ab 1. Jänner 2004 900 S
+ab 1. Jänner 2006 1 200 S.
 (2) Werden Abfälle auf einer Deponie abgelagert und verfügt die Deponie weder über ein Deponiebasisdichtungssystem noch über eine vertikale Umschließung, erhöht sich der Beitrag je angefangene Tonne für
-- 1. Abfälle gemäß Abs. 1 Z 1 und 2 um 30 S,
-- 2. Abfälle gemäß Abs. 1 Z 3 um 200 S,
-- 3. Abfälle gemäß Abs. 1 Z 4 um 400 S.
+- 1. Abfälle gemäß Abs. 1 Z 1 um 30 S,
+- 2. Abfälle gemäß Abs. 1 Z 2 um 200 S,
+- 3. Abfälle gemäß Abs. 1 Z 3 um 400 S.
 Im Falle der Einbringung in geologische Strukturen (Untertagedeponien) ist der Zuschlag nicht abzuführen, wenn das anstehende Gestein einen Wassereintritt dauerhaft verhindert.
-(3) Verfügt eine Deponie mit der Bewilligung zur Ablagerung von Hausmüll und hausmüllähnlichen Gewerbeabfällen über keine dem Stand der Technik entsprechende Deponiegaserfassung und behandlung, erhöht sich der Beitrag je angefangene Tonne für alle übrigen Abfälle (Abs. 1 Z 4) zusätzlich um 400 S.
-(4) Werden Abfälle auf einer Deponie abgelagert, die nach dem in der Deponieverordnung, BGBl. Nr. 164/1996, festgelegten Stand der Technik genehmigt wurde (Neuanlage) oder deren Anpassung an den für den jeweiligen Deponietyp in der Deponieverordnung, BGBl. Nr. 164/1996, festgelegten Stand der Technik, mit Ausnahme der Anforderungen an den Deponiestandort und das Deponiebasisdichtungssystem abgeschlossen wurde (Altanlage), beträgt der Altlastenbeitrag je angefangene Tonne für
+(3) Wird eine Deponie mit der Bewilligung zur Ablagerung von Hausmüll und hausmüllähnlichen Gewerbeabfällen ohne eine dem Stand der Technik entsprechende Deponiegaserfassung und -behandlung betrieben, erhöht sich der Beitrag je angefangene Tonne für alle übrigen Abfälle (Abs. 1 Z 3) zusätzlich um 400 S.
+(4) Werden Abfälle auf einer Deponie abgelagert, die nach dem in der Deponieverordnung, BGBl. Nr. 164/1996, festgelegten Stand der Technik genehmigt wurde (Neuanlage) oder deren Anpassung an den für den jeweiligen Deponietyp in der Deponieverordnung, BGBl. Nr. 164/1996, festgelegten Stand der Technik, mit Ausnahme der Anforderungen an den Deponiestandort und das Deponiebasisdichtungssystem, abgeschlossen wurde (Altanlage), beträgt der Altlastenbeitrag je angefangene Tonne für
 - 1. Baurestmassendeponien
-ab 1. Jänner 1997 60 S
 ab 1. Jänner 2001 80 S
-ab 1. Jänner 2004 100 S
+ab 1. Jänner 2004 100 S,
 - 2. Reststoffdeponien
-ab 1. Jänner 1998 150 S
-ab 1. Jänner 2004 200 S
+ab 1. Jänner 2001 150 S
+ab 1. Jänner 2004 200 S,
 - 3. Massenabfalldeponien
-ab 1. Jänner 1998 200 S
-ab 1. Jänner 2004 300 S
-Baurestmassen-, Reststoff- oder Massenabfalldeponien im Sinne dieses Bundesgesetzes haben zumindest über ein Deponiebasisdichtungssystem, welches jedenfalls den Anforderungen des § 2 Abs. 8a entspricht, oder über eine vertikale Umschließung, welche jedenfalls den Anforderungen des § 2 Abs. 10 entspricht, zu verfügen.
-(5) Der Altlastenbeitrag beträgt für das Verfüllen oder Lagern gemäß § 3 je angefangene Tonne für
-- 1. Baurestmassen
-ab 1. Jänner 1997 60 S
-ab 1. Jänner 1998 80 S
-ab 1. Jänner 2001 100 S
-- 2. Erdaushub
-ab 1. Jänner 1998 80 S
-ab 1. Jänner 2001 100 S
-- 3. Abfälle gemäß Abs. 1 Z 3
-ab 1. Jänner 1997 120 S
-ab 1. Jänner 1998 150 S
-ab 1. Jänner 2001 300 S
-- 4. alle übrigen Abfälle
-ab 1. Jänner 1997 150 S
-ab 1. Jänner 1998 200 S
-ab 1. Jänner 2001 300 S.
-(6) Der Beitragsschuldner hat nachzuweisen, welche Beitragssätze gemäß Abs. 1, 4 und 5 zur Anwendung kommen sowie daß die Zuschläge gemäß Abs. 2 und 3 nicht zur Anwendung kommen.
+ab 1. Jänner 2001 200 S
+ab 1. Jänner 2004 300 S.
+Als Baurestmassen-, Reststoff- oder Massenabfalldeponien im Sinne dieses Bundesgesetzes gelten Altanlagen im Sinne des ersten Satzes nur, wenn sie zumindest über ein Deponiebasisdichtungssystem, welches jedenfalls den Anforderungen des § 2 Abs. 8a entspricht, oder über eine vertikale Umschließung, welche jedenfalls den Anforderungen des § 2 Abs. 10 entspricht, verfügen.
+(Anm.: Abs. 5 aufgehoben durch BGBl. I Nr. 142/2000)
+(6) Der Beitragsschuldner hat nachzuweisen, welche Beitragssätze gemäß Abs. 1 und 4 zur Anwendung kommen und dass die Zuschläge gemäß Abs. 2 und 3 nicht zur Anwendung kommen.
 (7) Altlastenbeiträge, die vom Beitragsschuldner seinen Kunden gesondert ausgewiesen weiterverrechnet werden, sind in der Höhe des verrechneten Betrages abzuführen.
 
 ## § 7
@@ -152,36 +131,37 @@ ab 1. Jänner 2001 300 S.
 (2) Ein Antrag auf Feststellungsbescheid gemäß § 10 zieht für das Entstehen der Beitragsschuld keine aufschiebende Wirkung nach sich.
 
 ## § 8
-<!-- {"label":"§ 8","id":"NOR12139561","since":"1996-05-01","amended_by":"BGBl. Nr. 201/1996"} -->
+<!-- {"label":"§ 8","id":"NOR40013629","since":"2001-01-01","amended_by":"BGBl. I Nr. 142/2000"} -->
 
 **Aufzeichnungs- und Nachweispflichten**
-§ 8. Der Beitragsschuldner hat fortlaufend Aufzeichnungen zu führen, aus denen die Bemessungsgrundlage, getrennt nach den Beitragssätzen gemäß § 6 Abs. 1 bis 5, sowie Umfang und Zeitpunkt des Entstehens der Beitragsschuld zu ersehen sind. Weiters hat der Beitragsschuldner bei der erstmaligen Anmeldung des Beitrags geeignete Unterlagen insbesondere Bewilligungs- oder Kollaudierungsbescheide zum Nachweis, daß die Zuschläge gemäß § 6 Abs. 2 und 3 nicht zur Anwendung kommen, anzuschließen. Die Aufzeichnungen und Belege, die für die Beitragserhebung von Bedeutung sind, wie insbesondere die Wiegebelege (§ 20 Abs. 1), müssen sieben Jahre aufbewahrt werden.
+§ 8. Der Beitragsschuldner hat fortlaufend Aufzeichnungen zu führen, aus denen die Bemessungsgrundlage, getrennt nach den Beitragssätzen gemäß § 6 Abs. 1 bis 4, sowie Umfang und Zeitpunkt des Entstehens der Beitragsschuld zu ersehen sind. Weiters hat der Beitragsschuldner bei der erstmaligen Anmeldung des Beitrags geeignete Unterlagen insbesondere Bewilligungs- oder Kollaudierungsbescheide zum Nachweis, daß die Zuschläge gemäß § 6 Abs. 2 und 3 nicht zur Anwendung kommen, anzuschließen. Die Aufzeichnungen und Belege, die für die Beitragserhebung von Bedeutung sind, wie insbesondere die Wiegebelege (§ 20 Abs. 1), müssen sieben Jahre aufbewahrt werden.
 
 ## § 9
-<!-- {"label":"§ 9","id":"NOR12139562","since":"1996-05-01","amended_by":"BGBl. Nr. 201/1996"} -->
+<!-- {"label":"§ 9","id":"NOR40013630","since":"2001-01-01","amended_by":"BGBl. I Nr. 142/2000"} -->
 
 **Erhebung des Beitrags**
 § 9. (1) Die Erhebung des Beitrages obliegt dem Hauptzollamt der Finanzlandesdirektion, in deren Bereich der Beitragsschuldner seinen Sitz oder Wohnsitz hat. Hat der Beitragsschuldner seinen Sitz oder Wohnsitz im Ausland, so ist das Hauptzollamt Innsbruck zuständig.
 (2) Der Beitragschuldner hat spätestens am 15. Tag (Fälligkeitstag) des auf das Kalendervierteljahr (Anmeldungszeitraum) zweitfolgenden Kalendermonates eine Anmeldung bei dem für die Einhebung zuständigen Hauptzollamt einzureichen, in der er den für den Anmeldungszeitraum zu entrichtenden Beitrag selbst zu berechnen hat. Die Anmeldung gilt als Abgabenerklärung. Der Beitragschuldner hat den Beitrag spätestens am Fälligkeitstag zu entrichten.
+(2a) Ein Bescheid nach § 201 BAO ist nicht zu erlassen, wenn der Beitragsschuldner vor Erlassung eines derartigen Bescheides von sich aus die Unrichtigkeit oder Unvollständigkeit durch eine neue Selbstberechnung beseitigt und diese Berichtigung oder Ergänzung spätestens bis zum Ablauf des dem im Abs. 2 genannten Zeitpunkt zweitfolgenden Kalendermonats vornimmt.
 (3) Ein gemäß § 201 BAO, in der jeweils geltenden Fassung, festgesetzter Beitrag hat den in Abs. 2 genannten Fälligkeitstag.
 
 ## § 9a
-<!-- {"label":"§ 9a","id":"NOR12139563","since":"1996-05-01","amended_by":"BGBl. Nr. 201/1996"} -->
+<!-- {"label":"§ 9a","id":"NOR40013631","since":"2001-01-01","amended_by":"BGBl. I Nr. 142/2000"} -->
 
 **Datenübermittlung**
-§ 9a. (1) Wenn die übrigen mit der Vollziehung dieses Bundesgesetzes betrauten Behörden Verdachtsmomente betreffend die nicht ordnungsgemäße Abgabenführung wahrnehmen, haben sie diese Wahrnehmungen und nach Möglichkeit die entsprechenden Daten betreffend die beitragspflichtigen Mengen, aufgeschlüsselt nach den Beitragssätzen gemäß § 6 Abs. 1 bis 5, und unter Angabe des Bemessungszeitraumes zum Zweck der Erhebung des Altlastenbeitrages an die zuständigen Hauptzollämter zu übermitteln.
+§ 9a. (1) Wenn die übrigen mit der Vollziehung dieses Bundesgesetzes betrauten Behörden Verdachtsmomente betreffend die nicht ordnungsgemäße Abgabenführung wahrnehmen, haben sie diese Wahrnehmungen und nach Möglichkeit die entsprechenden Daten betreffend die beitragspflichtigen Mengen, aufgeschlüsselt nach den Beitragssätzen gemäß § 6 Abs. 1 bis 4, und unter Angabe des Bemessungszeitraumes zum Zweck der Erhebung des Altlastenbeitrages an die zuständigen Hauptzollämter zu übermitteln.
 (2) Die Behörden, die das langfristige Ablagern, das Verfüllen oder das Lagern von Abfällen bewilligen, haben dem zuständigen Hauptzollamt eine Kopie des Bewilligungs- sowie des Kollaudierungsbescheides zu übermitteln. Die für die Aufsicht von Deponien zuständigen Behörden haben jeweils spätestens bis zum 1. Juli jeden Jahres Daten über die im vorangegangenen Kalenderjahr insgesamt abgelagerten Abfallmengen, gegliedert nach Abfallbesitzer und Abfallart (Bezeichnung, Abfall-Schlüsselnummer), dem zuständigen Hauptzollamt zu übermitteln. Erstmals sind diese Daten für das Jahr 1997 zu übermitteln.
 (3) Das Bundesministerium für Umwelt, Jugend und Familie hat dem Bundesministerium für Finanzen die zum Zwecke der Erhebung der Altlastenbeiträge notwendigen Daten gemäß dem VIII. Abschnitt des Abfallwirtschaftsgesetzes, BGBl. Nr. 325/1990, in der geltenden Fassung betreffend die Beförderung von Abfällen zu einer Deponie außerhalb des Bundesgebietes zu übermitteln.
 (4) Die Zollbehörden haben den übrigen mit dem Vollzug dieses Bundesgesetzes betrauten Behörden die für diese Zwecke erforderlichen Daten zu übermitteln, sofern der Verdacht einer Verwaltungsübertretung besteht.
 
 ## § 10
-<!-- {"label":"§ 10","id":"NOR12142503","since":"1999-01-01","amended_by":"BGBl. I Nr. 151/1998"} -->
+<!-- {"label":"§ 10","id":"NOR40013632","since":"2001-01-01","amended_by":"BGBl. I Nr. 142/2000"} -->
 
 **Feststellungsbescheid**
 § 10. (1) Die Behörde (§ 21) hat in begründeten Zweifelsfällen auf Antrag des in Betracht kommenden Beitragsschuldners oder des Hauptzollamtes des Bundes durch Bescheid festzustellen,
 - 1. ob eine Sache Abfall ist,
 - 2. ob ein Abfall dem Altlastenbeitrag unterliegt,
-- 3. welche Abfallkategorie gemäß § 6 Abs. 1 oder 5 oder welcher Deponietyp gemäß § 5 Abs. 4 vorliegt,
+- 3. welche Abfallkategorie gemäß § 6 Abs. 1 oder welcher Deponietyp gemäß § 6 Abs. 4 vorliegt,
 - 4. ob die Voraussetzungen vorliegen, die Zuschläge gemäß § 6 Abs. 2 oder 3 nicht anzuwenden.
 (2) Der Bescheid ist unverzüglich an den Bundesminister für Umwelt, Jugend und Familie zu übermitteln. Unbeschadet des § 68 Allgemeines Verfahrensgesetz 1991 (AVG), BGBl. Nr. 51/1991, kann ein Bescheid gemäß Abs. 1 vom Bundesminister für Umwelt, Jugend und Familie innerhalb von sechs Wochen nach Einlangen abgeändert oder aufgehoben werden, wenn
 - 1. der dem Bescheid zugrunde liegende Sachverhalt unrichtig festgestellt oder aktenwidrig angenommen wurde oder
@@ -202,7 +182,7 @@ ab 1. Jänner 2001 300 S.
 - 6. zur Finanzierung der für die Abgeltung der Abwicklungsstelle gemäß § 11 Abs. 1 Umweltförderungsgesetz, BGBl. Nr. 185/1993, in der jeweils geltenden Fassung für die Abwicklung der Altlastenförderung (§§ 29 ff UFG) entstehenden Kosten.
 
 ## § 12
-<!-- {"label":"§ 12","id":"NOR40007785","since":"2000-06-01","amended_by":"BGBl. I Nr. 26/2000"} -->
+<!-- {"label":"§ 12","id":"NOR40019235","since":"2001-01-01","amended_by":"BGBl. I Nr. 63/2001"} -->
 
 **Überweisung der Altlastenbeiträge**
 § 12. (1) Die ab dem 1. Jänner 1993 eingehenden Mittel an Altlastenbeiträgen kommen zur Gänze dem Bundesminister für Umwelt, Jugend und Familie zugute.
@@ -297,7 +277,7 @@ Anm. 1: Die Novellierungsanweisung in Art. V Z 2, BGBl. Nr. 325/1990 lautet: „
 § 21. Sofern nicht anderes bestimmt ist, ist Behörde im Sinne dieses Bundesgesetzes die Bezirksverwaltungsbehörde.
 
 ## § 22
-<!-- {"label":"§ 22","id":"NOR12136517","since":"1993-03-17","amended_by":"BGBl. Nr. 185/1993"} -->
+<!-- {"label":"§ 22","id":"NOR40015409","since":"2001-01-01","amended_by":"BGBl. I Nr. 142/2000"} -->
 
 **Strafbestimmungen**
 § 22. (1) Wer gegen eine nach §§ 16 Abs. 1 oder 17 Abs. 3 begründeten Duldungspflicht oder wer gegen § 20 verstößt, begeht eine Verwaltungsübertretung und ist von der Behörde mit Geldstrafe bis zu 300 000 S, im Wiederholungsfall mit Geldstrafe bis zu 500 000 S zu bestrafen.
@@ -310,7 +290,7 @@ Anm. 1: Die Novellierungsanweisung in Art. V Z 2, BGBl. Nr. 325/1990 lautet: „
 (2) Bis zum Inkrafttreten einer ergänzenden oder verändernden Verordnung gemäß § 2 Abs. 6 gelten als gefährliche Abfälle im Sinne dieses Bundesgesetzes jene Abfälle, die in der Verordnung, BGBl. Nr. 49/1991, angeführt sind.
 
 ## § 24
-<!-- {"label":"§ 24","id":"NOR12134734","since":"1990-07-01","amended_by":"BGBl. Nr. 325/1990"} -->
+<!-- {"label":"§ 24","id":"NOR40019237","since":"2001-01-01","amended_by":"BGBl. I Nr. 63/2001"} -->
 
 **Vollziehung**
 § 24. (1) Mit der Vollziehung dieses Bundesgesetzes ist der Bundesminister für Umwelt, Jugend und Familie betraut, soweit die Abs. 2 bis 5 nicht anderes bestimmen.

@@ -656,6 +656,7 @@ zu errichten, zu erwerben und zu betreiben oder sich an solchen Einrichtungen zu
 - 14. für das Zusammenwirken der Versicherungsträger untereinander und mit dem Hauptverband auf dem Gebiet der maschinellen (automationsunterstützten) Heilmittelabrechnung einschließlich Retaxierung und bei der Auswertung der Ergebnisse dieser Abrechnung mit dem Ziel der Vereinfachung des Abrechnungsvorganges und der Verbesserung der Überprüfungsmöglichkeiten;
 - 15. für das Zusammenwirken der Versicherungsträger untereinander und mit dem Hauptverband im Bereich des Vertragspartnerrechtes, der Leistungserbringung und Leistungsverrechnung;
 - 16. für die Befreiung von der Rezeptgebühr (Herabsetzung der Rezeptgebühr) sowie für die Befreiung von der Krankenscheingebühr bei Vorliegen einer besonderen sozialen Schutzbedürftigkeit des (der) Versicherten; in diesen Richtlinien ist der für die Befreiung (Herabsetzung) in Betracht kommende Personenkreis nach allgemeinen Gruppenmerkmalen zu umschreiben; darüber hinaus ist eine Befreiungs-(Herabsetzungs-)Möglichkeit im Einzelfall in Berücksichtigung der Familien-, Einkommens- und Vermögensverhältnisse des (der) Versicherten sowie der Art und Dauer der Erkrankung vorzusehen;
+- 16a. für die Befreiung vom Zusatzbeitrag (Herabsetzung des Zusatzbeitrages) für Angehörige nach § 51d bei Vorliegen einer besonderen sozialen Schutzbedürftigkeit des (der) Versicherten; in diesen Richtlinien ist der für die Befreiung (Herabsetzung) in Betracht kommende Personenkreis nach allgemeinen Gruppenmerkmalen zu umschreiben; darüber hinaus ist eine Befreiungs-(Herabsetzungs-)Möglichkeit im Einzelfall in Berücksichtigung der Familien-, Einkommens- und Vermögensverhältnisse des (der) Versicherten vorzusehen;
 - 17. für die Durchführung und Auswertung der Ergebnisse der Jugendlichenuntersuchungen (§ 132a);
 - 18. für die Durchführung und Auswertung der Ergebnisse der Vorsorge(Gesunden)untersuchungen (§ 132b);
 - 19. für die Koordinierung der Aufgaben der Kranken-, Unfall- und Pensionsversicherungsträger bei der Gewährung freiwilliger Leistungen, insbesondere für das koordinierte Zusammenwirken bei der Behandlung von Anträgen;
@@ -948,6 +949,7 @@ längstens binnen 14 Tagen wahrheitsgemäß Auskunft über alle für das Versich
 **Auskunftspflicht der Versicherten und der Zahlungs(Leistungs)empfänger**
 § 43. (1) Die Versicherten sowie die Zahlungs(Leistungs)empfänger sind verpflichtet, den Versicherungsträgern über alle für das Versicherungsverhältnis und für die Prüfung bzw. Durchsetzung von Ansprüchen nach den §§ 332 ff. maßgebenden Umstände längstens binnen 14 Tagen wahrheitsgemäß Auskunft zu erteilen.
 (2) Die gemäß § 4 Abs. 4 versicherten Personen sind verpflichtet, dem Dienstgeber im Sinne des § 4 Abs. 4 Z 1 und 2 Auskunft über das Bestehen einer die Pflichtversicherung gemäß § 4 Abs. 4 ausschließenden anderen Pflichtversicherung auf Grund ein und derselben Tätigkeit zu erteilen. Die §§ 111 bis 113 sind anzuwenden.
+(3) Die Versicherten sind verpflichtet, dem Krankenversicherungsträger über alle für die Einhebung des Zusatzbeitrages für Angehörige (§ 51d) maßgebenden Umstände Auskunft zu erteilen.
 
 ## § 44
 <!-- {"label":"§ 44","id":"NOR40016384","since":"2001-01-01","amended_by":"BGBl. I Nr. 142/2000"} -->
@@ -973,14 +975,16 @@ längstens binnen 14 Tagen wahrheitsgemäß Auskunft über alle für das Versich
 (4) Zur allgemeinen Beitragsgrundlage gehören bei den in einem Ausbildungsverhältnis stehenden Pflichtversicherten (§ 4 Abs. 1 Z 4 und 5) nicht Bezüge im Sinne des § 49 Abs. 3 und 4.
 (5) Die allgemeine Beitragsgrundlage erhöht sich um den Betrag der auf den Versicherten entfallenden Beiträge zu einer nach diesem Bundesgesetz geregelten Versicherung sowie der auf den Versicherten entfallenden Abgaben, soweit diese vom Dienstgeber zur Zahlung übernommen werden.
 (6) Als täglicher Arbeitsverdienst ist anzunehmen:
-- a) bei Pflichtversicherten nach § 4 Abs. 1 Z. 8 und nach § 8 Abs. 1 Z. 4 der Betrag von 382 S (Anm. 1);
-- b) bei Pflichtversicherten, die kein Entgelt oder keine Bezüge der im Abs. 1 Z. 2 bezeichneten Art erhalten, der Betrag von 142 S (Anm. 2).
+- a) bei Pflichtversicherten nach § 4 Abs. 1 Z. 8 der Betrag von 382 S (Anm. 1);
+- b) bei Pflichtversicherten nach § 8 Abs. 1 Z 4 der Betrag von 351 S (Anm. 2);
+- c) bei Pflichtversicherten, die kein Entgelt oder keine Bezüge der im Abs. 1 Z. 2 bezeichneten Art erhalten, der Betrag von 142 S (Anm. 3).
 An die Stelle dieser Beträge treten ab Beginn eines jeden Beitragsjahres (§ 242 Abs. 10) die unter Bedachtnahme auf § 108 Abs. 9 mit der jeweiligen Aufwertungszahl (§ 108a Abs. 1) vervielfachten Beträge.
 (7) Im Falle einer abweichenden Vereinbarung der Arbeitszeit gilt das Entgelt für jene Zeiträume als erworben, die der Versicherte eingearbeitet hat. Dies gilt auch dann, wenn bei Durchrechnung der Normalarbeitszeit gemäß § 4 Abs. 4 und 6 des Arbeitszeitgesetzes festgelegt ist, daß der Dienstnehmer nach der jeweils tatsächlich geleisteten Arbeitszeit entlohnt wird.
 (8) Gebührt Versicherten gemäß § 4 Abs. 4 der Arbeitsverdienst für längere Zeiträume als einen Kalendermonat, so ist der im Beitragszeitraum gebührende Arbeitsverdienst durch Teilung des gesamten Arbeitsverdienstes durch die Anzahl der Kalendermonate der Pflichtversicherung auf Grund der Tätigkeit (Leistungserbringung) zu ermitteln. Dabei sind Kalendermonate, die nur zum Teil von der vereinbarten Tätigkeit (Leistung) ausgefüllt werden, als volle Kalendermonate zu zählen.
 (_______________
-Anm. 1: gemäß BGBl. II Nr. 513/1999 für 2000: 672 S
-Anm. 2: gemäß BGBl. II Nr. 513/1999 für 2000: 250 S)
+Anm. 1: gemäß BGBl. II Nr. 421/2000 für 2001: 689 S
+Anm. 2: gemäß BGBl. II Nr. 421/2000 für 2001: 360 S
+Anm. 3: gemäß BGBl. II Nr. 421/2000 für 2001: 256 S)
 
 ## § 44a
 <!-- {"label":"§ 44a","id":"NOR12115848","since":"1998-01-01"} -->
@@ -1136,6 +1140,19 @@ der allgemeinen Beitragsgrundlage.
 
 **Ergänzungsbeitrag zur Finanzierung der Krankenversicherung der Lehrlinge**
 § 51c. Für Personen gemäß § 51 Abs. 1 Z 1 lit. a ist ein Ergänzungsbeitrag im Ausmaß von 0,1 vH der allgemeinen Beitragsgrundlage zur Finanzierung der Krankenversicherung der Lehrlinge zu leisten. Dieser Beitrag entfällt zur Gänze auf den Dienstgeber.
+
+## § 51d
+<!-- {"label":"§ 51d","id":"NOR40016386","since":"2001-01-01","amended_by":"BGBl. I Nr. 142/2000"} -->
+
+**Zusatzbeitrag für Angehörige**
+§ 51d. (1) Für Angehörige (§ 123) ist ein Zusatzbeitrag im Ausmaß von 3,4% der für den Versicherten (die Versicherte) heranzuziehenden Beitragsgrundlage (Pension) zu leisten, für deren Ermittlung § 21 AlVG sinngemäß anzuwenden ist. Der Zusatzbetrag entfällt zur Gänze auf den (die) Versicherte(n).
+(2) Alle für die Beiträge zur Pflichtversicherung in der Krankenversicherung geltenden Rechtsvorschriften sind, sofern nichts anderes bestimmt wird, auf den Zusatzbeitrag nach Abs. 1 anzuwenden. Der (die) Versicherte schuldet jedoch den Zusatzbeitrag selbst und hat ihn auf seine (ihre) Gefahr und Kosten selbst einzuzahlen.
+(3) Kein Zusatzbeitrag nach Abs. 1 ist einzuheben
+- 1. für Personen nach § 123 Abs. 2 Z 2 bis 6 und Abs. 4;
+- 2. wenn und solange sich der (die) Angehörige der Erziehung eines oder mehrerer im gemeinsamen Haushalt lebender Kinder nach § 123 Abs. 4 erster Satz widmet oder durch mindestens vier Jahre hindurch gewidmet hat;
+- 3. wenn und solange der (die) Angehörige Anspruch auf Pflegegeld zumindest in Höhe der Stufe 4 nach § 5 des Bundespflegegeldgesetzes oder nach den Bestimmungen der Landespflegegeldgesetze hat;
+- 4. wenn und solange der (die) Angehörige den Versicherten (die Versicherte) mit Anspruch auf Pflegegeld zumindest in Höhe der Stufe 4 nach dem Bundespflegegeldgesetz oder nach den Bestimmungen der Landespflegegeldgesetze pflegt.
+(4) Der Versicherungsträger hat bei Vorliegen einer besonderen sozialen Schutzbedürftigkeit des (der) Versicherten nach Maßgabe der vom Hauptverband hiezu erlassenen Richtlinien (§ 31 Abs. 5 Z 16a) von der Einhebung des Zusatzbeitrages nach Abs. 1 abzusehen oder diesen herabzusetzen. Eine besondere soziale Schutzbedürftigkeit liegt jedenfalls dann vor, wenn das Nettoeinkommen im Sinne des § 292 des (der) Versicherten den Richtsatz nach § 293 Abs. 1 lit. a sublit. aa nicht übersteigt.
 
 ## § 52
 <!-- {"label":"§ 52","id":"NOR40011860","since":"2001-01-01","amended_by":"BGBl. I Nr. 44/2000"} -->
@@ -1395,7 +1412,7 @@ eingezahlt, so sind von diesen rückständigen Beiträgen, wenn nicht gemäß §
 <!-- {"label":"§ 70a","id":"NOR40016387","since":"2001-01-01","amended_by":"BGBl. I Nr. 142/2000"} -->
 
 **Erstattung von Beiträgen in der Krankenversicherung**
-§ 70a. (1) Überschreitet bei in der Krankenversicherung Pflichtversicherten nach diesem oder einem anderen Bundesgesetz in einem Kalenderjahr die Summe aller Beitragsgrundlagen der Pflichtversicherung einschließlich der Sonderzahlungen die Summe der Beträge des 35fachen der Höchstbeitragsgrundlage gemäß § 45 Abs. 1 für die im Kalenderjahr liegenden Monate der Pflichtversicherung in der Krankenversicherung (Abs. 2), wobei sich deckende Monate der Pflichtversicherung in der Krankenversicherung nur einmal zu zählen sind, so ist der Beitrag zur Krankenversicherung, der auf den Überschreitungsbetrag entfällt, dem Versicherten vom leistungszuständigen Versicherungsträger mit 4% zu erstatten.
+§ 70a. (1) Überschreitet bei in der Krankenversicherung Pflichtversicherten nach diesem oder einem anderen Bundesgesetz in einem Kalenderjahr die Summe aller Beitragsgrundlagen der Pflichtversicherung einschließlich der Sonderzahlungen die Summe der Beträge des 35fachen der Höchstbeitragsgrundlage gemäß § 45 Abs. 1 für die im Kalenderjahr liegenden Monate der Pflichtversicherung in der Krankenversicherung (Abs. 2), wobei sich deckende Monate der Pflichtversicherung in der Krankenversicherung nur einmal zu zählen sind, so ist der Beitrag zur Krankenversicherung, der auf den Überschreitungsbetrag entfällt, dem Versicherten vom leistungszuständigen Versicherungsträger mit 4%, soweit jedoch ein Zusatzbeitrag nach § 51d geleistet wurde, mit 7,4% zu erstatten.
 (2) Als Monate der Pflichtversicherung in der Krankenversicherung gemäß Abs. 1 sind alle Kalendermonate zu zählen, in denen der (die) Versicherte zumindest für einen Tag in der Krankenversicherung pflichtversichert war.
 (3) Der (die) Versicherte kann bei sonstigem Ausschluß bis zum Ablauf des dem Beitragsjahr drittfolgenden Kalenderjahres für die im Beitragsjahr fällig gewordenen Beiträge bei einem der beteiligten Versicherungsträger den Antrag auf Erstattung stellen. Ein Antrag kann auch für die folgenden Beitragsjahre gestellt werden. Er gilt so lange, als der (die) Versicherte bei dem Versicherungsträger versichert ist, bei welchem der Antrag gestellt wurde.
 
@@ -1418,9 +1435,13 @@ eingezahlt, so sind von diesen rückständigen Beiträgen, wenn nicht gemäß §
 - 1. bei Personen gemäß § 8 Abs. 1 Z 1 lit. a oder d in der Höhe von 3,75%,
 - 2. bei Personen gemäß § 1 Abs. 1 Z 18 B-KUVG oder § 19 Abs. 2 Z 2 B-KUVG in der Höhe von 3,95%
 der auszuzahlenden Leistung. Zu den Pensionen sowie zu den Pensionssonderzahlungen zählen auch die Kinderzuschüsse und die Ausgleichszulagen. Der Einbehalt ist auch vorzunehmen, wenn sich der Pensionist (Übergangsgeldbezieher) ständig in einem Staat aufhält, mit dem ein zwischenstaatliches Übereinkommen besteht, auf Grund dessen Anspruch auf Sachleistungen bei Krankheit und Mutterschaft zu Lasten der österreichischen Sozialversicherung besteht, es sei denn, daß das Übereinkommen Gegenteiliges bestimmt.
-(2) Als Beitrag für die Pensionisten (Übergangsgeldbezieher), mit Ausnahme der im § 1 Abs. 1 Z 18 B-KUVG oder § 19 Abs. 2 Z 2 B-KUVG genannten Personen, haben die Pensionsversicherungsanstalt der Arbeiter, die Pensionsversicherungsanstalt der Angestellten und die Sozialversicherungsanstalt der gewerblichen Wirtschaft hinsichtlich der gemäß § 8 Abs. 1 Z 1 lit. d krankenversicherten Personen 203 vH der gemäß Abs. 1 einbehaltenen Beträge an den Hauptverband der österreichischen Sozialversicherungsträger zu überweisen. Als Beitrag für die im § 1 Abs. 1 Z 18 B-KUVG oder § 19 Abs. 2 Z 2 B-KUVG genannten Personen haben die Pensionsversicherungsanstalt der Arbeiter und die Pensionsversicherungsanstalt der Angestellten 190% der gemäß Abs. 1 einbehaltenen Beträge an die Versicherungsanstalt öffentlich Bediensteter zu überweisen. Die Versicherungsanstalt der österreichischen Eisenbahnen hat in der Pensionsversicherung der Arbeiter 485 vH, in der Pensionsversicherung der Angestellten 203 vH der nach Abs. 1 einbehaltenen Beträge an die von ihr durchgeführte Krankenversicherung zu überweisen. Die Versicherungsanstalt des österreichischen Bergbaues hat 375 vH der nach Abs. 1 einbehaltenen Beträge an die von ihr durchgeführte Krankenversicherung zu überweisen.
+(1a) Personen nach Abs. 1, die Zusatzpensionsleistungen von regelmäßig aus öffentlichen Mitteln finanzierten Rechtsträgern beziehen, haben von diesen Zusatzpensionsleistungen einen Beitrag zu entrichten. Dabei ist
+- 1. der jeweilige Beitragssatz nach Abs. 1 Z 1 oder 2 anzuwenden und
+- 2. die Zusatzpension nur in dem Ausmaß heranzuziehen, als sie zusammen mit der gesetzlichen Pension die monatliche Höchstbeitragsgrundlage nach § 45 Abs. 3 nicht übersteigt.
+Der Beitrag ist von der die Zusatzpensionsleistung auszahlenden Stelle einzubehalten und am Ende eines jeden Kalenderjahres an den jeweils zuständigen Krankenversicherungsträger zu überweisen. Als öffentliche Mittel im Sinne des ersten Satzes gelten insbesondere Steuern, Abgaben, Pflichtbeiträge und Umlagen.
+(2) Als Beitrag für die Pensionisten (Übergangsgeldbezieher), mit Ausnahme der im § 1 Abs. 1 Z 18 B-KUVG oder § 19 Abs. 2 Z 2 B-KUVG genannten Personen, haben die Pensionsversicherungsanstalt der Arbeiter, die Pensionsversicherungsanstalt der Angestellten und die Sozialversicherungsanstalt der gewerblichen Wirtschaft hinsichtlich der gemäß § 8 Abs. 1 Z 1 lit. d krankenversicherten Personen 202% der gemäß Abs. 1 einbehaltenen Beträge an den Hauptverband der österreichischen Sozialversicherungsträger zu überweisen. Als Beitrag für die im § 1 Abs. 1 Z 18 B-KUVG oder § 19 Abs. 2 Z 2 B-KUVG genannten Personen haben die Pensionsversicherungsanstalt der Arbeiter und die Pensionsversicherungsanstalt der Angestellten 189% der gemäß Abs. 1 einbehaltenen Beträge an die Versicherungsanstalt öffentlich Bediensteter zu überweisen. Die Versicherungsanstalt der österreichischen Eisenbahnen hat in der Pensionsversicherung der Arbeiter 484%, in der Pensionsversicherung der Angestellten 202% der nach Abs. 1 einbehaltenen Beträge an die von ihr durchgeführte Krankenversicherung zu überweisen. Die Versicherungsanstalt des österreichischen Bergbaues hat 374% der nach Abs. 1 einbehaltenen Beträge an die von ihr durchgeführte Krankenversicherung zu überweisen.
 (3) Die Träger der zusätzlichen Pensionsversicherung nach § 479 haben von jeder von ihnen zur Auszahlung gelangenden laufenden Geldleistung und Sonderzahlung, durch die eine Teilversicherung nach § 8 Abs. 1 Z 1 lit. b begründet wird, einen Betrag in der gleichen Höhe einzubehalten, wie er bei den im Abs. 1 genannten Pensionen einzubehalten ist.
-(4) In der Krankenversicherung der nach § 8 Abs. 1 Z 1 lit. b teilversicherten Bezieher einer laufenden Geldleistung aus der zusätzlichen Pensionsversicherung nach § 479 haben die Träger der zusätzlichen Pensionsversicherung 203 vH der nach Abs. 3 einbehaltenen Beträge an die Versicherungsanstalt der österreichischen Eisenbahnen zu überweisen.
+(4) In der Krankenversicherung der nach § 8 Abs. 1 Z 1 lit. b teilversicherten Bezieher einer laufenden Geldleistung aus der zusätzlichen Pensionsversicherung nach § 479 haben die Träger der zusätzlichen Pensionsversicherung 202% der nach Abs. 3 einbehaltenen Beträge an die Versicherungsanstalt der österreichischen Eisenbahnen zu überweisen.
 (5) Die Beiträge gemäß Abs. 2 erster Satz sind vorschußweise in monatlichen Raten auf Grund der im vorangegangenen Kalendermonat gemäß Abs. 1 einbehaltenen Beträge dem Hauptverband zu überweisen. Der Ausgleich zu den gemäß Abs. 2 erster Satz in einem Kalenderjahr zu überweisenden Beiträgen ist innerhalb der ersten sechs Monate des folgenden Kalenderjahres vorzunehmen. Der Hauptverband teilt die einlangenden Beiträge auf die zuständigen Träger der Krankenversicherung nach einem Schlüssel auf, der vom Bundesminister für Arbeit und Soziales bis 31. Oktober des folgenden Kalenderjahres mit Verordnung festzusetzen ist. Der Schlüssel ist für jedes Geschäftsjahr wie folgt zu berechnen:
 - 1. Die Beiträge sind zunächst unter Berücksichtigung des Verhältnisses, in welchem der Pensionsaufwand einschließlich des Aufwandes für Ausgleichszulagen aller nach Abs. 2 erster Satz beitragspflichtigen Träger der Pensionsversicherung auf die bei den einzelnen Trägern der Krankenversicherung gemäß § 8 Abs. 1 Z 1 lit. a oder d krankenversicherten Personen entfällt, aufzuteilen.
 - 2. Für jede einzelne Gebiets- und Betriebskrankenkasse (ausgenommen die Betriebskrankenkasse der Wiener Verkehrsbetriebe) ist das Beitragsaufkommen für pflichtversicherte Erwerbstätige, das einem Beitragssatz von 0,8 vH entspricht, zu ermitteln.
@@ -1511,13 +1532,11 @@ gemäß BGBl. II Nr. 421/2000 für 2001: 249 S)
 § 76b. (1) Beitragsgrundlage für den Kalendertag ist für in der Unfallversicherung Selbstversicherte der durch die Satzung des Versicherungsträgers festgesetzte Betrag, der nicht niedriger als 93 S (Anm. 1) täglich und nicht höher als die Höchstbeitragsgrundlage sein darf; an die Stelle des Betrages von 93 S (Anm. 1) tritt ab 1. Jänner eines jeden Jahres der unter Bedachtnahme auf § 108 Abs. 9 mit der jeweiligen Aufwertungszahl (§ 108a Abs. 1) vervielfachte Betrag.
 (2) Monatliche Beitragsgrundlage für die in der Kranken- und Pensionsversicherung gemäß § 19a Selbstversicherten ist der Betrag gemäß § 5 Abs. 2 Z 2.
 (Anm.: Abs. 3 aufgehoben durch BGBl. Nr. 335/1993)
-(4) Beitragsgrundlage für den Kalendertag ist für in der Pensionsversicherung gemäß § 18a Selbstversicherte der Tageswert der Lohnstufe, in die das 1,5fache des für die im § 44 Abs. 6 lit. b genannten Personen als täglicher Arbeitsverdienst in Betracht kommenden Betrages fällt.
+(4) Beitragsgrundlage für den Kalendertag ist für in der Pensionsversicherung gemäß § 18a Selbstversicherte der Tageswert der Lohnstufe, in die das 1,5fache des für die im § 44 Abs. 6 lit. c genannten Personen als täglicher Arbeitsverdienst in Betracht kommenden Betrages fällt.
 (5) Beitragsgrundlage für den Kalendertag ist für in der Pensionsversicherung gemäß § 16a Selbstversicherte die um ein Sechstel ihres Betrages erhöhte halbe Höchstbeitragsgrundlage (§ 45 Abs. 1). Geht der Selbstversicherung gemäß § 16a eine Pflichtversicherung voran, so ist die Beitragsgrundlage für den Kalendertag gemäß § 76a Abs. 1 zu ermitteln. § 76a Abs. 4 und 5 ist anzuwenden.
 (6) Beitragszeitraum ist der Kalendermonat; er ist einheitlich mit 30 Kalendertagen anzunehmen.
 (_______________
-Anm. 1: gemäß BGBl. II Nr. 431/1997 für 1998: 159 S
-gemäß BGBl. II Nr. 455/1998 für 1999: 162 S
-gemäß BGBl. II Nr. 513/1999 für 2000: 165 S)
+Anm. 1: gemäß BGBl. II Nr. 421/2000 für 2001: 169 S)
 
 ## § 77
 <!-- {"label":"§ 77","id":"NOR40066284","since":"2001-01-01","amended_by":"BGBl. I Nr. 71/2005"} -->
@@ -3154,7 +3173,7 @@ In den Fällen der Z 1 bis 4 sowie im Zusammenhang mit der körpergerechten Anpa
 § 195. (1) Gewährt der Träger der Unfallversicherung als Unfallheilbehandlung Pflege in einer Kranken-, Kur- oder sonstigen Anstalt oder gewährt ein Träger der Krankenversicherung Anstaltspflege wegen der Folgen eines Arbeitsunfalles oder wegen einer Berufskrankheit, so gebührt dem Versehrten Familiengeld für seine Angehörigen (§ 123 Abs. 2, 4 und 7) bzw. Taggeld nach Maßgabe der Abs. 2 bis 6. Das Familiengeld kann unmittelbar den Angehörigen ausgezahlt werden.
 (2) Das tägliche Familiengeld beträgt für einen Angehörigen 1,6 v. H., für jeden weiteren Angehörigen 0,4 v. H., zusammen jedoch nicht mehr als 2,8 v. H. eines Zwölftels der Bemessungsgrundlage.
 (3) Besteht wegen Fehlens von in Betracht kommenden Familienangehörigen kein Anspruch auf Familiengeld, so gebührt Taggeld in der Höhe von 1 v. H. eines Zwölftels der Bemessungsgrundlage.
-(4) Familiengeld bzw. Taggeld gebühren nicht, wenn und solange der Versehrte mehr als 50 v. H. der vollen Geld- und Sachbezüge (§ 49 Abs. 1) vor dem Eintritt der Arbeitsunfähigkeit weiter bezieht. Bezieht der Versehrte 50 v. H. der vollen Geld- und Sachbezüge weiter, gebührt Familiengeld bzw. Taggeld zur Hälfte. Eine Erhöhung der Geld- und Sachbezüge, die nach dem Beginn der Arbeitsunfähigkeit auf Grund gesetzlicher oder kollektivvertraglicher Regelungen eintritt, hat außer Betracht zu bleiben.
+(4) Familiengeld und Taggeld gebühren nicht, wenn und solange der (die) Versehrte eine Pension aus der gesetzlichen Pensionsversicherung oder mehr als 50% der vollen Geld- und Sachbezüge (§ 49 Abs. 1) vor dem Eintritt der Arbeitsunfähigkeit (weiter) bezieht. Bezieht der Versehrte 50 v. H. der vollen Geld- und Sachbezüge weiter, gebührt Familiengeld bzw. Taggeld zur Hälfte. Eine Erhöhung der Geld- und Sachbezüge, die nach dem Beginn der Arbeitsunfähigkeit auf Grund gesetzlicher oder kollektivvertraglicher Regelungen eintritt, hat außer Betracht zu bleiben.
 (5) Bei Versehrten, die nach den Bestimmungen dieses Bundesgesetzes krankenversichert und vom Anspruch auf Krankengeld nicht ausgeschlossen (§ 138 Abs. 2) sind, fällt das Familiengeld bzw. das Taggeld mit Beginn der 27. Woche nach Eintritt des Versicherungsfalles an.
 (6) Trifft der Bezug von Krankengeld aus einer gesetzlichen Krankenversicherung mit einem Anspruch auf Familiengeld bzw. Taggeld zusammen, so ruht dieser Anspruch in der Höhe des Bezuges von Krankengeld aus der Krankenversicherung; hiebei ist einem solchen Bezug die Zeit, für die gemäß § 138 Abs. 1 Anspruch auf Krankengeld nicht besteht, sowie die Zeit, für die ein Anspruch auf Krankengeld ruht, gleichzuhalten.
 (7) Die in der Unfallversicherung gemäß § 8 Abs. 1 Z. 3 lit. h und i Teilversicherten sind vom Anspruch auf Familien- und Taggeld ausgeschlossen.
@@ -3264,7 +3283,10 @@ In den Fällen der Z 1 bis 4 sowie im Zusammenhang mit der körpergerechten Anpa
 <!-- {"label":"§ 205a","id":"NOR40016392","since":"2001-01-01","amended_by":"BGBl. I Nr. 142/2000"} -->
 
 **Zusatzrente für Schwerversehrte.**
-§ 205a. (1) Schwerversehrten (§ 205 Abs. 4) gebührt eine Zusatzrente in der Höhe von 20 v. H. ihrer Versehrtenrente beziehungsweise der Summe ihrer Versehrtenrenten.
+§ 205a. (1) Schwerversehrten (§ 205 Abs. 4) gebührt eine Zusatzrente
+- 1. bei einer unter 70% verminderten Erwerbsfähigkeit in der Höhe von 20%,
+- 2. bei einer um zumindest 70% verminderten Erwerbsfähigkeit in der Höhe von 50%
+ihrer Versehrtenrente oder der Summe ihrer Versehrtenrenten.
 (2) Auf die Zusatzrente sind die Bestimmungen über die Versehrtenrenten entsprechend anzuwenden.
 
 ## § 207
@@ -3617,7 +3639,7 @@ besteht die Vermutung, daß er das Kind tatsächlich und überwiegend erzogen ha
 Hinsichtlich der in Z 2 genannten Personen kann der Elternteil, der im maßgeblichen Zeitraum der Pflichtversicherung in der Pensionsversicherung unterlegen ist, diese Vermutung widerlegen.
 (6) Waren beide Elternteile in der Pensionsversicherung pflichtversichert oder lag bei keinem der Elternteile eine Pflichtversicherung in der Pensionsversicherung bzw. ein Karenzgeldbezug vor oder bezogen beide Elternteile Karenzgeld (Karenzgeld bei Teilzeitbeschäftigung), besteht die Vermutung, daß die weibliche Versicherte das Kind tatsächlich und überwiegend erzogen hat. Der männliche Versicherte kann diese Vermutung widerlegen.
 (7) Im Falle der Abs. 5 und 6 ist die Widerlegung der Vermutung bis spätestens zu dem Zeitpunkt zulässig, zu dem der Pensionsantrag eines der beiden Elternteile bescheidmäßig erledigt ist.
-(8) Für jeden Ersatzmonat auf Grund der Erziehung eines Wahl- oder Pflegekindes (Abs. 2 Z 5 und 6) ist aus Mitteln des Ausgleichsfonds für Familienbeihilfen ein Beitrag in der Höhe von 22,8 vH zu entrichten. Als Beitragsgrundlage für den Kalendertag gilt der Tageswert der Lohnstufe, in die das 1,5fache des für die im § 44 Abs. 6 lit. b genannten Personen als täglicher Arbeitsverdienst in Betracht kommenden Betrages fällt.
+(8) Für jeden Ersatzmonat auf Grund der Erziehung eines Wahl- oder Pflegekindes (Abs. 2 Z 5 und 6) ist aus Mitteln des Ausgleichsfonds für Familienbeihilfen ein Beitrag in der Höhe von 22,8 vH zu entrichten. Als Beitragsgrundlage für den Kalendertag gilt der Tageswert der Lohnstufe, in die das 1,5fache des für die im § 44 Abs. 6 lit. c genannten Personen als täglicher Arbeitsverdienst in Betracht kommenden Betrages fällt.
 
 ## § 228
 <!-- {"label":"§ 228","id":"NOR12093726","since":"1993-07-01","amended_by":"BGBl. Nr. 20/1994"} -->
@@ -4270,7 +4292,7 @@ zu vervielfachen. War ein Jahresausgleich durchzuführen, so ist die gemäß § 
 
 **Kinderzuschüsse**
 § 262. (1) Zu den Leistungen aus den Versicherungsfällen des Alters und zur Invaliditätspension gebührt für jedes Kind (§ 252) ein Kinderzuschuß. Für die Dauer des Anspruches auf Kinderzuschuß gebührt für ein und dasselbe Kind kein weiterer Kinderzuschuß. Über das vollendete 18. Lebensjahr wird der Kinderzuschuß nur auf besonderen Antrag gewährt.
-(2) Der Kinderzuschuß beträgt 300 S monatlich.
+(2) Der Kinderzuschuß beträgt 400 S monatlich.
 
 ## § 264
 <!-- {"label":"§ 264","id":"NOR40011915","since":"2001-01-01","amended_by":"BGBl. I Nr. 101/2000"} -->
@@ -5528,7 +5550,7 @@ sind beendet, wenn der Hauptverband innerhalb von sechs Monaten ab der Übernahm
 - 2. in der Unfallversicherung von Amts wegen oder, sofern das Verfahren nicht auf diese Weise eingeleitet wurde, auf Antrag.
 Ein Antrag auf eine Pension aus den Versicherungsfällen der geminderten Arbeitsfähigkeit gilt auch als Antrag auf Leistungen der Rehabilitation.
 (2) Zur Stellung eines Antrages nach Abs. 1 ist der Anspruchswerber selbst oder sein gesetzlicher Vertreter berechtigt. Minderjährige, die das 14. Lebensjahr vollendet haben, können auch selbst den Antrag stellen. Der Anspruch auf die Leistungen der Krankenversicherung für Angehörige (§ 123) kann in den Fällen des § 89 Abs. 4 oder wenn der Versicherte die Antragstellung ohne triftigen Grund verweigert, auch vom Angehörigen selbst oder von dessen gesetzlichem Vertreter unmittelbar geltend gemacht werden. Der Kostenersatz nach § 131 Abs. 1 und 3 sowie der Pflegekostenzuschuß nach § 150 kann, wenn der Anspruchsberechtigte vor der Antragstellung verstorben ist, auch von den nach § 107a bezugsberechtigten Personen beantragt werden. Hinsichtlich eines Leistungsanspruches, aus dem ein auf Grund der Bestimmungen des Abschnittes II des Fünften Teiles vom Träger der Sozialhilfe geltend gemachter Ersatzanspruch zu befriedigen ist, ist auch der Träger der Sozialhilfe antragsberechtigt.
-(3) Der Antragsteller hat die zur Feststellung des geltend gemachten Anspruches erforderlichen Urkunden und in seinen Händen befindlichen Unterlagen über den Versicherungsverlauf beizubringen. Bei einem Antrag auf eine Leistung der Krankenversicherung, die von der Höhe einer Bemessungsgrundlage abhängig ist, hat der Antragsteller eine Bestätigung des Dienstgebers über die Höhe des Entgeltes beizubringen. Das Nähere über Form und Inhalt der Bestätigung bestimmt die Satzung. Der Dienstgeber ist zur Ausstellung solcher Bestätigungen sowie zur Ausstellung von Krankenscheinen (§ 135 Abs. 3) und Zahnbehandlungsscheinen (§ 153 Abs. 4) für die bei ihm beschäftigten Versicherten und für Angehörige im Sinne des § 123 Abs. 2 Z. 1 bis 4 dieser Versicherten verpflichtet. Das Nähere über die Ausstellung der Krankenscheine und der Zahnbehandlungsscheine für sonstige Angehörige des Versicherten bestimmt die Krankenordnung.
+(3) Der Antragsteller hat die zur Feststellung des geltend gemachten Anspruches erforderlichen Urkunden und in seinen Händen befindlichen Unterlagen über den Versicherungsverlauf beizubringen. Bei einem Antrag auf eine Leistung der Krankenversicherung, die von der Höhe einer Bemessungsgrundlage abhängig ist, hat der Antragsteller eine Bestätigung des Dienstgebers über die Höhe des Entgeltes beizubringen. Das Nähere über Form und Inhalt der Bestätigung bestimmt die Satzung. Der Dienstgeber ist zur Ausstellung solcher Bestätigungen sowie zur Ausstellung von Krankenscheinen (§ 135 Abs. 3) und Zahnbehandlungsscheinen (§ 153 Abs. 4) für die bei ihm beschäftigten Versicherten und für Angehörige im Sinne des § 123 Abs. 2 Z 2 bis 4 dieser Versicherten verpflichtet. Das Nähere über die Ausstellung der Krankenscheine und der Zahnbehandlungsscheine für sonstige Angehörige des Versicherten bestimmt die Krankenordnung.
 (4) Anträge auf Leistungen sind bei dem örtlich und sachlich zuständigen Versicherungsträger einzubringen. Wird der Antrag
 - a) bei einem anderen Versicherungsträger oder
 - b) bei einer Behörde der allgemeinen staatlichen Verwaltung

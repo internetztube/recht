@@ -70,22 +70,22 @@ Der Ruhebezug darf 50% der Ruhegenussbemessungsgrundlage nicht unterschreiten. A
 (2) Hat das Mitglied noch keinen Anspruch auf Ruhebezug im Sinne des § 5b erworben, jedoch zumindest drei Jahre Funktionen nach Abs. 1 innegehabt, so ist ihm auf Antrag ein monatlicher Ruhebezug in Höhe der Zulage zuzuerkennen.
 
 ## § 5e
-<!-- {"label":"§ 5e","id":"NOR40010854","since":"2000-10-01","amended_by":"BGBl. I Nr. 95/2000"} -->
+<!-- {"label":"§ 5e","id":"NOR40014184","since":"2001-01-01","amended_by":"BGBl. I Nr. 142/2000"} -->
 
-§ 5e. Das Mitglied kann auf die Anwartschaft auf Ruhebezug (Zulage) nach den §§ 5b und 5c oder auf einen von beiden verzichten. Soweit ein solcher Verzicht nicht ausgesprochen wurde, hat das Mitglied 19,29% der jeweils gebührenden Geldentschädigung oder im Falle des Teilverzichtes von dem entsprechenden Teil der Geldentschädigung sowie von den Sonderzahlungen im Abzugswege zu entrichten. Ein Widerruf des Verzichts ist unzulässig.
+§ 5e. Das Mitglied kann auf die Anwartschaft auf Ruhebezug (Zulage) nach den §§ 5b und 5c oder auf einen von beiden verzichten. Soweit ein solcher Verzicht nicht ausgesprochen wurde, hat das Mitglied 22,79% der jeweils gebührenden Geldentschädigung oder im Falle des Teilverzichtes von dem entsprechenden Teil der Geldentschädigung sowie von den Sonderzahlungen im Abzugswege zu entrichten. Ein Widerruf des Verzichts ist unzulässig.
 
 ## § 5f
-<!-- {"label":"§ 5f","id":"NOR40020551","since":"2000-10-01","amended_by":"BGBl. I Nr. 86/2001"} -->
+<!-- {"label":"§ 5f","id":"NOR40020552","since":"2001-01-01","amended_by":"BGBl. I Nr. 86/2001"} -->
 
 § 5f. Stirbt ein Mitglied des Verfassungsgerichtshofes während der Amtstätigkeit oder stirbt der Empfänger eines Ruhebezuges gemäß § 5b, so erhalten seine Hinterbliebenen einen Todfallsbeitrag sowie eine Versorgung. Auf den Todfallsbeitrag und die Versorgung sind die für Bundesbeamte und ihre Hinterbliebenen geltenden gleichartigen Bestimmungen anzuwenden. Der Bemessung der Versorgungsleistungen sind der Ruhebezug nach § 5b und die Zulage nach § 5c zugrunde zu legen.
 
 ## § 5g
-<!-- {"label":"§ 5g","id":"NOR12004558","since":"1965-01-01","amended_by":"BGBl. Nr. 297/1964"} -->
+<!-- {"label":"§ 5g","id":"NOR40014186","since":"2001-01-01","amended_by":"BGBl. I Nr. 142/2000"} -->
 
-§ 5g. Die Bestimmungen der §§ 5b bis 5f finden auch auf ehemalige Mitglieder des Verfassungsgerichtshofes und auf deren Hinterbliebene Anwendung.
+§ 5g. Die §§ 5b bis 5e und § 5f erster und letzter Satz sind auch auf ehemalige Mitglieder des Verfassungsgerichtshofes und auf deren Hinterbliebene anzuwenden.
 
 ## § 5h
-<!-- {"label":"§ 5h","id":"NOR40014187","since":"2000-10-01","amended_by":"BGBl. I Nr. 142/2000"} -->
+<!-- {"label":"§ 5h","id":"NOR40014188","since":"2001-01-01","amended_by":"BGBl. I Nr. 142/2000"} -->
 
 § 5h. Die Bestimmungen über den Beitrag gemäß § 13a des Pensionsgesetzes 1965, BGBl. Nr. 340/1965, sind mit folgenden Maßgaben anzuwenden:
 - 1. An die Stelle des Ausdrucks „monatlich wiederkehrende Geldleistungen nach diesem Bundesgesetz” tritt der Ausdruck „Ruhe(Versorgungs)bezüge nach den §§ 5b bis 5g dieses Bundesgesetzes”.
