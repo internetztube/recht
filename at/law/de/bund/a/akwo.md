@@ -591,11 +591,12 @@ Strafbestimmungen
 (4) Wer entgegen § 45 Abs. 3 letzter Satz AKG entgeltlich oder unentgeltlich Daten an Datenverarbeitungsinstitute, Adreßbüros oder sonst an Dritte weitergibt, begeht eine Verwaltungsübertretung und ist, wenn die Handlung nicht nach anderen Bestimmungen einer strengeren Strafe unterliegt, von der Bezirksverwaltungsbehörde mit Geldstrafe bis zu 30.000 S zu bestrafen.
 
 ## § 61
-<!-- {"label":"§ 61","id":"NOR12115068","since":"1998-09-25"} -->
+<!-- {"label":"§ 61","id":"NOR40025165","since":"2001-12-29","amended_by":"BGBl. II Nr. 490/2001"} -->
 
-Inkrafttreten
+**Inkrafttreten**
 § 61. (1) Die Verordnung des Bundesministers für Arbeit und Soziales über die Durchführung der Wahl der Vollversammlung der Kammern für Arbeiter und Angestellte, BGBl. Nr. 383/1993, tritt mit Ablauf des Tages der Kundmachung der gegenständlichen Verordnung außer Kraft.
 (2) Abweichend von § 1 Abs. 1 kann die Wahl des Wahljahres 1999 so terminisiert werden, daß sie bis spätestens 30. Juni 2000 abgeschlossen ist.
+(3) Die §§ 30 Abs. 3 sowie 60 Abs. 1, 2 und 4 in der Fassung der Verordnung BGBl. II Nr. 490/2001 treten mit 1. Jänner 2002 in Kraft.
 
 ## Anl. 1
 <!-- {"label":"Anl. 1","id":"NOR12115069","since":"1998-09-25"} -->
