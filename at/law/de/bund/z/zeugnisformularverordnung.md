@@ -366,7 +366,7 @@ einmaligen Wiederholen der 1. Klasse/des I. Jahrganges/des
 (2) Zeugnisformulare gemäß § 2 sind spätestens ab dem Schuljahr 2005/06 unter Zugrundelegung der Neuregelung der deutschen Rechtschreibung abzufassen. Zeugnisformulare, die in der alten Rechtschreibung abgefasst sind, können bis zum Ablauf des 31. August 2005 verwendet werden.
 
 ## § 12
-<!-- {"label":"§ 12","id":"NOR12126912","since":"1997-12-19","amended_by":"BGBl. II Nr. 401/1997"} -->
+<!-- {"label":"§ 12","id":"NOR40000151","since":"1999-09-15","amended_by":"BGBl. II Nr. 320/1999"} -->
 
 Inkrafttreten
 § 12. (1) Diese Verordnung tritt mit dem auf die Kundmachung folgenden Tag in Kraft.
@@ -377,6 +377,7 @@ Inkrafttreten
 - 1. § 2 Abs. 1 und 6, § 3 Abs. 1 Z 11a und Z 15a, § 5 Abs. 3 Z 2 und Z 3, die Überschrift des § 6, § 6 Abs. 1, 3 und 4, die Anlagen 5, 6, 7, 8, 10 und 11 sowie der Entfall des § 11 samt Überschrift und der Anlage 9 mit Ablauf des Tages der Kundmachung im Bundesgesetzblatt und
 - 2. die Anlage 2 sowie der Entfall des § 3 Abs. 1 Z 18 mit 1. September 1997.
 (6) § 2 Abs. 4, § 3 Abs. 1 Z 1b, § 3 Abs. 6a und § 6 Abs. 3 Z 7 dieser Verordnung sowie die Anlagen 6 und 7 zu dieser Verordnung in der Fassung der Verordnung BGBl. II Nr. 401/1997 treten mit Ablauf des Tages der Kundmachung im Bundesgesetzblatt in Kraft.
+(7) § 2 Abs. 1, 6 und 10, § 3 Abs. 1 Z 3a, 8a, 8b, 8c und 21, § 3 Abs. 2, § 4 samt Überschrift, § 6 Abs. 3 Z 3a, 4, 5 und 6, § 11 samt Überschrift sowie die Anlagen 2, 3, 5, 5a, 6, 7, 10, 11 und 12 dieser Verordnung in der Fassung der Verordnung BGBl. II Nr. 320/1999 treten mit 1. September 1999 in Kraft.
 
 ## Anl. 1
 <!-- {"label":"Anl. 1","id":"NOR12122678","since":"1989-08-19"} -->
