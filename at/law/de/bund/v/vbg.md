@@ -1642,7 +1642,7 @@ Voraussetzungen dafür sind:
   - a) der wissenschaftlichen, künstlerischen oder künstlerisch-wissenschaftlichen Tätigkeit (Forschung bzw. Entwicklung und Erschließung der Künste),
   - b) im Lehrbetrieb unter Bedachtnahme auf die pädagogische und didaktische Befähigung sowie
   - c) bei der mit der Erfüllung der wissenschaftlichen, künstlerischen oder künstlerisch-wissenschaftlichen Aufgaben der betreffenden Universität oder Universität der Künste verbundenen Verwaltungstätigkeit im erforderlichen Ausmaß erbracht hat.
-(2) § 178 Abs. 2 und 3 BDG 1979 ist bezüglich des Nachweises der in Abs. 1 genannten Erfordernisse sinngemäß anzuwenden.
+(2) § 178 Abs. 2 und 3 BDG 1979 ist bezüglich des Nachweises der in Abs. 1 genannten Erfordernisse sinngemäß anzuwenden. Weiters ist eine allfällige Tätigkeit als Mitglied eines Arbeitskreises für Gleichbehandlungsfragen zu berücksichtigen.
 (3) Eine Verlängerung gemäß Abs. 1 ist frühestens nach einer insgesamt sechsjährigen Dienstzeit als Vertragsassistent, hievon mindestens vier Jahre nach Erfüllung der Erfordernisse des § 52a Abs. 2 Z 2 lit. a oder b zulässig.
 
 ## § 53
