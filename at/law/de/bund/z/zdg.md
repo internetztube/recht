@@ -908,7 +908,7 @@ Nichtbefolgen einer Weisung
 (5) Die mit Rechtsträgern gemäß § 41 Abs. 3 abgeschlossenen Verträge verlieren mit dem Ablauf des 31. Mai 2000 insoweit ihre Gültigkeit, als sie § 41 Abs. 2 nicht entsprechen.
 
 ## § 76c
-<!-- {"label":"§ 76c","id":"NOR40007668","since":"2000-05-24","amended_by":"BGBl. I Nr. 28/2000"} -->
+<!-- {"label":"§ 76c","id":"NOR40014325","since":"2000-12-30","amended_by":"BGBl. I Nr. 133/2000"} -->
 
 § 76c. (1) (Verfassungsbestimmung) § 1, § 2, § 5 Abs. 5, § 12b Abs. 1 und § 75b in der Fassung des Bundesgesetzes, BGBl. Nr. 187/1994, treten rückwirkend mit 1. Jänner 1994 in Kraft.
 (2) § 3, § 4 Abs. 1, § 4 Abs. 5 und 5a, § 5 Abs. 1 bis 4 und 6, § 5a, § 6 Abs. 1 bis 4, § 7 Abs. 2 bis 5, § 14 Z 3, § 21 Abs. 1, 4 und 5, § 23a Abs. 1 Z 2, § 34b, § 43 Abs. 2 Z 4, § 51 Abs. 1, § 56 Abs. 1, Abschnitt IXa und § 76 in der Fassung des Bundesgesetzes, BGBl. Nr. 187/1994, treten rückwirkend mit 1. Jänner 1994 in Kraft.
@@ -924,6 +924,9 @@ Nichtbefolgen einer Weisung
 (12) Die §§ 12b Abs. 2 und 4 bis 8, 41 Abs. 3 sowie 76b Abs. 3 und 4 in der Fassung des Bundesgesetzes BGBl. I Nr. 29/1998 treten mit 1. Jänner 1998 in Kraft.
 (13) § 41 Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 29/1998 tritt mit 1. Jänner 1999 in Kraft.
 (14) Die §§ 8 Abs. 1, 25a Abs. 2, 27 Abs. 1 Z 2, 31 Abs. 5, 38 Abs. 1 Z 2, 41 Abs. 1, Abs. 2 Z 1 und Abs. 3, 57a Abs. 2, 65, sowie 76b Abs. 5 in der Fassung des Bundesgesetzes BGBl. I Nr. 28/2000 sowie der Entfall der §§ 10 Abs. 1 und 2, 18a, 25 Abs. 2 Z 2, 28, 31 Abs. 1 Z 1a und 1b, 38 Abs. 1 Z 3 und 4 sowie Abs. 2 und 41 Abs. 2 Z 2 treten mit 1. Juni 2000 in Kraft.
+(15) Die §§ 3 Abs. 2, 5 Abs. 2, 8 Abs. 3 und 3a, 8 Abs. 6 Z 2, 9 Abs. 2, 12b Abs. 8 bis 12, 21 Abs. 2, 25 Abs. 1, Abs. 1a und Abs. 2 Z 3 und 4, 25a, 27 Abs. 1, 28, 28a, 32 Abs. 1 und 4, 32a Abs. 1, 34 Abs. 2 Z 4, 34 Abs. 3, 37b Abs. 1 Z 1, 37d Abs. 1, 42, 43 Abs. 2 Z 1, 54a, 55 Abs. 1 und 3, 56 Abs. 2, 57 Abs. 2, 57a Abs. 2, 65, 67 sowie 76b Abs. 6 und Abs. 7 in der Fassung des Bundesgesetzes BGBl. I Nr. 133/2000 treten mit 1. Jänner 2001 in Kraft.
+(16) Die §§ 9 Abs. 3, 29, 30 und 41 treten mit 31. Dezember 2000 außer Kraft. Mit Ablauf des 31. Dezember 2004 treten der Abschnitt VIIa sowie in § 3 Abs. 2 die Worte “und Dienst in den Bereichen Umweltschutz und Jugendarbeit” außer Kraft und wird der Beistrich durch einen Punkt ersetzt.
+(17) Mit Ablauf des 31. Dezember 2004 tritt § 12b Abs. 8 bis 12 außer Kraft und tritt § 12b Abs. 8 in der Fassung vor Inkrafttreten des Bundesgesetzes BGBl. I Nr. 133/2000 wieder in Kraft.
 
 ## § 76d
 <!-- {"label":"§ 76d","id":"NOR12065711","since":"1997-01-01","amended_by":"BGBl. Nr. 788/1996"} -->
