@@ -17,6 +17,13 @@ language_status: "official"
 
 § 1. Die am 30. Juni 1979 in Höhe von S 18 835 975,31 bestehende Verbindlichkeit der indischen Regierung gegenüber dem ERP-Fonds aus einem als Nahrungsmittelhilfe gewährten Kredit geht mit Inkrafttreten dieses Bundesgesetzes auf den Bund als Alleinschuldner über. Dem Bund erwachsen daraus keine Ansprüche gegenüber dem bisherigen Schuldner.
 
+## § 2
+<!-- {"label":"§ 2","id":"NOR12046962","since":"1981-03-18","amended_by":"BGBl. Nr. 131/1981"} -->
+
+§ 2. (1) Der Betrag von S 18 835 975,31 ist vom Bund in 26 gleichen aufeinanderfolgenden Halbjahresraten a S 720 000,-- und einer Rate von S 115 975,31 in den Jahren 1979 bis 1992, beginnend am 1. Juli 1979 an den ERP-Fonds zurückzuzahlen.
+(2) Die auf den jeweils aushaftenden Kreditbetrag entfallenden Zinsen in Höhe von 3% p. a. werden zu den gleichen Terminen wie die Kapitalraten halbjährlich im nachhinein beglichen.
+(3) Die Gesamtbelastung für den Bund in den Jahren 1979 bis 1992 wird insgesamt S 22 728 772,15 betragen.
+
 ## § 3
 <!-- {"label":"§ 3","id":"NOR12046963","since":"1979-07-21"} -->
 
