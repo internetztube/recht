@@ -95,11 +95,12 @@ Ausstellung von Meßbriefen
 (5) Die wegen Verwaltungsübertretungen nach diesem Bundesgesetz eingehobenen Strafgelder fließen dem Bund zu und sind zur Fürsorge für Seeleute zu verwenden.
 
 ## § 12
-<!-- {"label":"§ 12","id":"NOR12149190","since":"1982-07-18"} -->
+<!-- {"label":"§ 12","id":"NOR40026725","since":"2002-01-19","amended_by":"BGBl. I Nr. 32/2002"} -->
 
-Inkrafttreten
+**Inkrafttreten**
 § 12. (1) Dieses Bundesgesetz tritt mit 18. Juli 1982 in Kraft.
 (2) Verordnungen auf Grund dieses Bundesgesetzes können bereits von dem seiner Kundmachung folgenden Tag an erlassen werden. Diese Verordnungen dürfen frühestens mit dem in Abs. 1 bezeichneten Zeitpunkt in Kraft gesetzt werden.
+(3) § 11 Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 32/2002 tritt mit 1. Jänner 2002 in Kraft.
 
 ## § 13
 <!-- {"label":"§ 13","id":"NOR12149191","since":"1982-07-18"} -->

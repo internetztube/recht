@@ -175,10 +175,10 @@ behandelt, so kann Österreich, unbeschadet der internationalen Verpflichtungen 
 (2) Die Genehmigungsbehörde stellt diese Daten der Kommission der Europäischen Gemeinschaften zur Erstellung eines Berichts über die Anwendung der Richtlinie 96/67/EG des Rates zur Verfügung.
 
 ## § 15
-<!-- {"label":"§ 15","id":"NOR12158617","since":"1998-01-01"} -->
+<!-- {"label":"§ 15","id":"NOR40026655","since":"2002-01-19","amended_by":"BGBl. I Nr. 32/2002"} -->
 
 Inkrafttreten
-§ 15. Die Bestimmungen dieses Bundesgesetzes treten für
+§ 15. (1) Die Bestimmungen dieses Bundesgesetzes treten für
 - 1. Flughäfen, die jährlich weniger als zwei Millionen Fluggäste oder 50 000 t Fracht zu verzeichnen haben, mit Ausnahme des § 3 Abs. 1 Z 2, mit 1. Jänner 1998 in Kraft;
 - 2. Flughäfen, die jährlich mindestens zwei Millionen Fluggäste oder 50 000 t Fracht zu verzeichnen haben, mit Ausnahme des § 3 Abs. 1 Z 2, mit 1. Jänner 1998 in Kraft. § 3 Abs. 1 Z 2 tritt für diese Flughäfen mit 1. Jänner 2001 in Kraft;
 - 3. Flughäfen, die
@@ -186,6 +186,7 @@ Inkrafttreten
   - b) in dem dem 1. April oder dem 1. Oktober des Vorjahres vorausgehenden Sechsmonatszeitraum mindestens zwei Millionen Fluggäste oder 50 000 t Fracht zu verzeichnen hatten,
 mit Ausnahme des § 3 Abs. 1 Z 2, mit 1. Jänner 1998 in Kraft.
 § 3 Abs. 1 Z 2 tritt für diese Flughäfen mit 1. Jänner 1999 in Kraft.
+(2) § 7 Abs. 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 32/2002 tritt mit 1. Jänner 2002 in Kraft.
 
 ## § 16
 <!-- {"label":"§ 16","id":"NOR12158618","since":"1998-01-01"} -->
