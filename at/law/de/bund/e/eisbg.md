@@ -36,6 +36,23 @@ II. Nicht-öffentliche Eisenbahnen, und zwar:
 
 § 3. Nicht-öffentliche Eisenbahnen sind Eisenbahnen, die ein Unternehmen vornehmlich für eigene Zwecke betreibt (nicht-öffentlicher Verkehr).
 
+## § 5
+<!-- {"label":"§ 5","id":"NOR12146249","since":"1992-08-01","amended_by":"BGBl. Nr. 452/1992"} -->
+
+§ 5. (1) Straßenbahnen sind für den öffentlichen Verkehr innerhalb eines Ortes bestimmte Eisenbahnen (Ortsstraßenbahnen), und zwar:
+- 1. straßenabhängige Bahnen, die zumindest teilweise den Verkehrsraum öffentlicher Straßen benützen und sich mit ihren baulichen und betrieblichen Einrichtungen sowie in ihrer Betriebsweise der Eigenart des Straßenverkehrs anpassen,
+- 2. straßenunabhängige Bahnen, die ausschließlich auf einem eigenen Bahnkörper verkehren, wie Hoch- und Untergrundbahnen, Schwebebahnen oder ähnliche Bahnen besonderer Bauart.
+(2) Für den öffentlichen Verkehr zwischen mehreren benachbarten Orten bestimmte Eisenbahnen gelten als Straßenbahnen, wenn sie infolge ihrer baulichen oder betrieblichen Einrichtungen oder nach der Art des von ihnen abzuwickelnden Verkehrs im wesentlichen den Ortsstraßenbahnen entsprechen.
+(3) Oberleitungs-Omnibusse gelten als Straßenbahnen, sofern es sich nicht um die Haftung für Schäden beim Betrieb eines Oberleitungs-Kraftfahrzeuges, wenn auch in Verbindung mit ortsfesten eisenbahntechnischen Einrichtungen, handelt.
+
+## § 7
+<!-- {"label":"§ 7","id":"NOR12146251","since":"1992-08-01","amended_by":"BGBl. Nr. 452/1992"} -->
+
+§ 7. Anschlußbahnen sind Schienenbahnen, die den Verkehr eines einzelnen oder mehrerer Unternehmen mit Haupt- oder Nebenbahnen oder Straßenbahnen vermitteln und mit ihnen derart in unmittelbarer oder mittelbarer Verbindung stehen, daß ein Übergang von Fahrbetriebsmitteln stattfinden kann. Anschlußbahnen werden hinsichtlich ihrer Betriebsführung unterschieden in
+- 1. Anschlußbahnen mit Eigenbetrieb mittels Triebfahrzeugen oder Zweiwegefahrzeugen;
+- 2. Anschlußbahnen mit Eigenbetrieb mittels sonstiger Verschubeinrichtungen;
+- 3. Anschlußbahnen ohne Eigenbetrieb.
+
 ## § 8
 <!-- {"label":"§ 8","id":"NOR12146252","since":"1957-03-08"} -->
 
@@ -51,11 +68,36 @@ II. Nicht-öffentliche Eisenbahnen, und zwar:
 
 § 10. Eisenbahnanlagen sind Bauten, ortsfeste eisenbahntechnische Einrichtungen und Grundstücke einer Eisenbahn, die ganz oder teilweise, unmittelbar oder mittelbar der Abwicklung oder Sicherung des Eisenbahnbetriebes oder Eisenbahnverkehrs dienen. Ein räumlicher Zusammenhang mit der Fahrbahn ist nicht erforderlich.
 
+## § 11
+<!-- {"label":"§ 11","id":"NOR12146255","since":"1992-08-01","amended_by":"BGBl. Nr. 452/1992"} -->
+
+**ABSCHNITT II.**
+**Für alle Eisenbahnen geltende Bestimmungen.**
+**Entscheidung über Vorfragen.**
+§ 11. Ist die Entscheidung eines Gerichtes oder einer Verwaltungsbehörde von der Klärung der Vorfrage abhängig,
+- a) ob eine Beförderungseinrichtung als Eisenbahn (§ 1) oder
+- b) als welche der im § 1 angeführten Eisenbahnen eine Eisenbahn oder
+- c) ob ein Verkehr als Werksverkehr (§ 51 Abs. 3) oder beschränkt-öffentlicher Verkehr (§ 51 Abs. 4) oder
+- d) ob eine Anlage als Eisenbahnanlage (§ 10) zu gelten hat oder
+- e) ob eine erhebliche Beeinträchtigung der bestimmungsgemäßen Benützung eines Grundes oder Gebäudes im Sinne des § 18 Abs. 4 erfolgen würde,
+so ist vorher die Entscheidung des Bundesministeriums für Verkehr und Elektrizitätswirtschaft einzuholen.
+
 ## § 13a
 <!-- {"label":"§ 13a","id":"NOR12146258","since":"1969-12-31","amended_by":"BGBl. Nr. 20/1970"} -->
 
 Eigener Wirkungsbereich der Gemeinde
 § 13a. Das den Gemeinden gemäß § 17 Abs. 3 und § 34 Abs. 3 zustehende Recht auf Stellungnahme wird von den Gemeinden im eigenen Wirkungsbereich wahrgenommen.
+
+## § 16
+<!-- {"label":"§ 16","id":"NOR12146261","since":"1992-08-01","amended_by":"BGBl. Nr. 452/1992"} -->
+
+Vorarbeiten.
+§ 16. (1) Die zum Bau einer Eisenbahn erforderlichen Vorarbeiten bedürfen, wenn hiedurch Rechte Dritter berührt werden, der Bewilligung der Behörde. Dem Antrag ist ein Plan des Bauvorhabens, aus dem die Linienführung der geplanten Eisenbahn zu ersehen ist, beizugeben; ferner ist anzugeben, innerhalb welcher Zeit die Vorarbeiten begonnen und vollendet werden sollen.
+(2) Die Bewilligung darf nur erteilt werden, wenn der Antragsteller verläßlich und das Bauvorhaben wirtschaftlich und technisch durchführbar ist. Sie kann für dieselbe Linie verschiedenen Personen erteilt werden. Von der erteilten Bewilligung ist dem Landeshauptmann, sofern dieser nicht selbst zuständig ist, Kenntnis zu geben. Dieser hat die Bezirksverwaltungsbehörden und Gemeinden zu verständigen, deren örtlicher Wirkungsbereich durch die geplante Eisenbahn berührt wird.
+(3) Die Bewilligung ist je nach Umfang der Vorarbeiten für eine bestimmte Dauer, zumindest jedoch für ein Jahr zu erteilen und erlischt sodann. Sie ist auf Antrag zu erneuern, wenn die Voraussetzungen für die Erteilung der Bewilligung gegeben sind.
+(4) Durch die Bewilligung erhält der Antragsteller das Recht, auf fremden Liegenschaften die zur Vorbereitung des Bauvorhabens erforderlichen Arbeiten unter möglichster Schonung fremder Rechte und Interessen vorzunehmen. Er hat den hiedurch verursachten Schaden zu ersetzen.
+(5) Wird dem Antragsteller das Betreten von Liegenschaften, einschließlich der Gebäude und eingefriedeten Grundstücke, oder die Beseitigung von Hindernissen verwehrt, so entscheidet auf Antrag eines Beteiligten die Bezirksverwaltungsbehörde über die Zulässigkeit der beabsichtigten Handlung.
+(6) Durch die Bewilligung erhält der Antragsteller weder einen Anspruch auf die Verleihung der Konzession noch ein sonstiges ausschließliches Recht.
 
 ## § 18
 <!-- {"label":"§ 18","id":"NOR12146263","since":"1957-03-08"} -->
@@ -88,6 +130,11 @@ Rechte des Eisenbahnunternehmens.
 <!-- {"label":"§ 27","id":"NOR12146272","since":"1957-03-08"} -->
 
 § 27. Das Eisenbahnunternehmen hat über seinen Geschäftsbetrieb so Buch zu führen, daß die Behörde jederzeit die für die Wahrnehmung des Aufsichtsrechtes erforderlichen Feststellungen treffen kann; es hat der Behörde alle hiefür erforderlichen Auskünfte zu erteilen; es hat insbesondere auch die für die Eisenbahnstatistik nötigen Angaben rechtzeitig und vollständig zu liefern und den sich ausweisenden Aufsichtsorganen alle geschäftlichen Aufzeichnungen, Bücher und sonstigen Belege zur Einsicht und Prüfung vorzulegen.
+
+## § 28
+<!-- {"label":"§ 28","id":"NOR12146273","since":"1992-08-01","amended_by":"BGBl. Nr. 452/1992"} -->
+
+§ 28. Die Behörde hat Nebenbahnen, Straßenbahnen und Seilbahnen Erleichterungen von den ihnen nach den §§ 19 bis 27 und 45 obliegenden Verpflichtungen zu gewähren, soweit hiedurch die Sicherheit der Betriebsführung nicht gefährdet ist und private Rechte oder öffentliche Interessen nicht entgegenstehen.
 
 ## § 31
 <!-- {"label":"§ 31","id":"NOR12146276","since":"1957-03-08"} -->
@@ -134,6 +181,30 @@ Betriebsbewilligung.
 (2) Sofern nicht schon eine Betriebsbewilligung gemäß Abs. 1 erteilt wurde oder die Erteilung der Betriebsbewilligung nach § 14 Abs. 3 überhaupt entfällt, hat das Eisenbahnunternehmen die Erteilung der Betriebsbewilligung zu beantragen.
 (3) Die Behörde kann die nach Abs. 2 beantragte Betriebsbewilligung ohne weiteres erteilen, wenn die Eisenbahnanlagen, eisenbahntechnischen Einrichtungen oder Fahrbetriebsmittel unter der Leitung von im § 15 bezeichneten Personen ausgeführt wurden und keine Bedenken dagegen bestehen, daß ein sicherer Eisenbahnbetrieb gewährleistet ist. Ansonsten ist nach Lage des Falles insbesondere zu prüfen, ob die Eisenbahnanlagen, eisenbahntechnischen Einrichtungen oder Fahrbetriebsmittel der eisenbahnrechtlichen Baugenehmigung oder der Genehmigung gemäß § 36 entsprechend ausgeführt sind, die Sicherung gegen Zündung durch Funken (§ 40 Abs. 1) und die Übergabe der wiederhergestellten Verkehrsanlagen, Wasserläufe und Leitungsanlagen ordnungsgemäß stattgefunden hat, die Betriebsmittel betriebssicher beschaffen, die im Betriebsdienst zu verwendenden Bediensteten zuverlässig und geeignet, die Tarife ordnungsgemäß veröffentlicht und die in Anspruch genommenen Liegenschaften in den Besitz des Eisenbahnunternehmens übergegangen sind.
 
+## § 38
+<!-- {"label":"§ 38","id":"NOR12146283","since":"1992-08-01","amended_by":"BGBl. Nr. 452/1992"} -->
+
+Anrainerbestimmungen.
+§ 38. (1) Bei Haupt- und Nebenbahnen ist die Errichtung bahnfremder Anlagen jeder Art in einer Entfernung bis zu zwölf Meter von der Mitte des äußersten Gleises, bei Bahnhöfen innerhalb der Bahnhofsgrenze und bis zu zwölf Meter von dieser, verboten (Bauverbotsbereich).
+(2) Die Bestimmungen des Abs. 1 gelten auch für Straßenbahnen auf eigenem Bahnkörper in unverbautem Gebiet.
+(3) Bei Seilbahnen ist die Errichtung bahnfremder Anlagen jeder Art in einer Entfernung von zwölf Meter beiderseits des äußeren Seilstranges bei den Berg- und Talstationen innerhalb der Bahngrundgrenze und bis zu zwölf Meter von dieser, verboten (Bauverbotsbereich).
+(4) Die Behörde kann Ausnahmen von den Bestimmungen der Abs. 1 bis 3 erteilen, soweit dies mit den öffentlichen Verkehrsinteressen zu vereinbaren ist. Eine solche Bewilligung ist nicht erforderlich, wenn es über die Errichtung der bahnfremden Anlagen zwischen dem Eisenbahnunternehmen und dem Anrainer zu einer Einigung gekommen ist.
+
+## § 39
+<!-- {"label":"§ 39","id":"NOR12146284","since":"1992-08-01","amended_by":"BGBl. Nr. 452/1992"} -->
+
+§ 39. (1) In der Umgebung von Eisenbahnanlagen (Gefährdungsbereich) ist die Errichtung von Anlagen oder die Vornahme sonstiger Handlungen verboten, durch die der Bestand der Eisenbahn oder ihr Zugehör oder die regelmäßige und sichere Betriebsführung, insbesondere die freie Sicht auf Signale oder bei schienengleichen Eisenbahnübergängen, gefährdet wird.
+(2) Bei Hochspannungsleitungen beträgt, unbeschadet der Bestimmung des Abs. 3, der Gefährdungsbereich, wenn sie Freileitungen sind, in der Regel je fünfundzwanzig Meter, wenn sie verkabelt sind, in der Regel je fünf Meter beiderseits der Leitungsachse.
+(3) Wenn im Gefährdungsbereich Steinbrüche, Bauwerke oder andere Anlagen errichtet oder Stoffe, die explosiv oder brennbar sind, gelagert oder verarbeitet werden sollen, durch die der Eisenbahnbetrieb gefährdet werden kann, so ist vor der Bauausführung oder der Lagerung oder Verarbeitung die Bewilligung der Behörde einzuholen; diese ist zu erteilen, wenn Vorkehrungen getroffen sind, die eine Gefährdung des Eisenbahnbetriebes ausschließen.
+(4) Die Bewilligungspflicht gemäß Abs. 3 entfällt, wenn es sich um eine Anlage handelt, für die nach einer anderen bundesgesetzlichen oder landesgesetzlichen Vorschrift eine Bewilligung erteilt wurde, das Eisenbahnunternehmen in diesem Verfahren Partei- oder Beteiligtenstellung hatte und dessen allfälligen Einwendungen hinsichtlich einer Gefährdung des Eisenbahnbetriebes Rechnung getragen wurde.
+
+## § 40
+<!-- {"label":"§ 40","id":"NOR12146285","since":"1992-08-01","amended_by":"BGBl. Nr. 452/1992"} -->
+
+§ 40. (1) Anlagen jeder Art in einer Entfernung bis zu fünfzig Meter von der Mitte des äußersten Gleises sind sicher gegen Zündung durch Funken (zündungssicher) herzustellen, zu erhalten und zu erneuern, wenn Dampftriebfahrzeuge in Betrieb stehen oder ihr Einsatz nach Erklärung des Betreibers beabsichtigt wird. Wo es besondere örtliche Verhältnisse erfordern, hat das Bundesministerium für Verkehr und Elektrizitätswirtschaft einen entsprechend geringeren oder größeren Feuerbereich festzusetzen. Über die Bauweise der zündungssicheren Herstellung entscheidet das Bundesministerium für Verkehr und Elektrizitätswirtschaft im eisenbahnrechtlichen Baugenehmigungsverfahren oder auf Antrag nach dem jeweiligen Stande der technischen Entwicklung.
+(2) Beim Bau einer neuen Eisenbahn oder bei Erweiterung bestehender Gleisanlagen trifft die Verpflichtung zur zündungssicheren Herstellung sowie Erhaltung und Erneuerung das Eisenbahnunternehmen, das auch den Teil der Kosten, um den die Erhaltungs- und Erneuerungskosten durch die zündungssichere Herstellung vergrößert worden sind, zu tragen hat.
+(3) Bei Anlagen in der Umgebung bestehender Eisenbahnen trifft die Verpflichtung zur zündungssicheren Herstellung sowie Erhaltung und Erneuerung die Besitzer der Anlagen.
+
 ## § 41
 <!-- {"label":"§ 41","id":"NOR12146286","since":"1957-03-08"} -->
 
@@ -147,6 +218,17 @@ Verhalten innerhalb der Eisenbahnanlagen
 und im Eisenbahnverkehr.
 § 42. Innerhalb der Eisenbahnanlagen ist ein den Eisenbahnbetrieb oder Eisenbahnverkehr störendes Verhalten verboten. Insbesondere ist verboten, Eisenbahnanlagen, eisenbahntechnische Einrichtungen und Fahrbetriebsmittel zu beschädigen oder zu verunreinigen, unbefugt Gegenstände auf die Fahrbahn zu legen, sonstige Fahrthindernisse anzubringen, Weichen umzustellen, Fahrleitungsschalter zu betätigen, Alarm zu erregen oder Signale zu geben.
 
+## § 43
+<!-- {"label":"§ 43","id":"NOR12146288","since":"1992-08-01","amended_by":"BGBl. Nr. 452/1992"} -->
+
+§ 43. (1) Das Betreten von Eisenbahnanlagen ist, mit Ausnahme der hiefür bestimmten Stellen, nur mit einer vom Eisenbahnunternehmen ausgestellten Erlaubniskarte gestattet.
+(2) Organe der Gerichte, der Verwaltungsbehörden, des öffentlichen Sicherheitsdienstes und der Zollwache dürfen Eisenbahnanlagen ohne Erlaubniskarte nur betreten, wenn und solange dies zur Ausübung ihrer Dienstobliegenheiten erforderlich ist. Die Behörde kann, soweit dies im öffentlichen Interesse notwendig ist, weitere Ausnahmen festsetzen.
+(3) Die zum Betreten der Eisenbahnanlagen ohne Erlaubniskarte berechtigten Personen haben sich durch eine Dienstlegitimation oder Bescheinigung ihrer Dienststelle auszuweisen.
+(4) Werden Personen, die zum Betreten von Eisenbahnanlagen ohne Erlaubniskarte berechtigt sind, durch Unfall beim Betrieb der Eisenbahn getötet oder verletzt oder erleiden sie einen Sachschaden, so entstehen gegenüber dem Eisenbahnunternehmen nur dann Schadenersatz- oder Rückgriffsansprüche, wenn sich der Unfall aus einer unerlaubten vorsätzlichen oder grob fahrlässigen Handlung oder Unterlassung des Eisenbahnunternehmens oder eines Bediensteten ergibt. Bedienstete eines Eisenbahnunternehmens haften - unbeschadet der Rückgriffsansprüche des Eisenbahnunternehmens - für den von ihnen verursachten Schaden nur dann, wenn sie ihn vorsätzlich herbeigeführt haben.
+(5) Die Bestimmungen der Abs. 1 bis 4 finden keine Anwendung, wenn Eisenbahnanlagen im Verkehrsraum einer öffentlichen Straße liegen.
+(6) Wenn der Bahnkörper zugleich als Weg dient, ist er bei Annäherung eines Eisenbahnfahrzeuges zu räumen.
+(7) Nichtöffentliche Eisenbahnübergänge dürfen nur von den Berechtigten und nur unter den aus Sicherheitsgründen vorgeschriebenen Bedingungen benützt werden. Für die Sicherungsart nichtöffentlicher Eisenbahnübergänge sind die Bestimmungen über die Sicherung von öffentlichen Eisenbahnkreuzungen maßgeblich. Für die Feststellung des Kreises der Berechtigten sowie für die Festlegung der Benützungsbedingungen und der Sicherung nicht-öffentlicher Eisenbahnübergänge ist der Landeshauptmann zuständig.
+
 ## § 44
 <!-- {"label":"§ 44","id":"NOR12146289","since":"1957-03-08"} -->
 
@@ -154,6 +236,14 @@ und im Eisenbahnverkehr.
 (2) Die Bahnbenützer dürfen nur an den dazu bestimmten Stellen und nur an der dazu bestimmten Seite der Fahrzeuge ein- und aussteigen.
 (3) Solange sich ein Fahrzeug in Bewegung befindet, ist das Öffnen der Außentüren des Fahrzeuges, das Betreten der Trittbretter und das Verweilen auf ungesicherten offenen Plattformen sowie das Ein- und Aussteigen, soweit dies nicht bei einzelnen Arten von Eisenbahnen vorgesehen ist verboten.
 (4) Es ist verboten, Gegenstände aus dem Fahrzeug zu werfen, durch die ein Mensch verletzt oder eine Sache beschädigt, insbesondere in Brand gesetzt werden könnte. Sofern Fahrzeuge mit Vorrichtungen zur Aufnahme von Abfällen ausgestattet sind, ist das Hinauswerfen von Gegenständen aller Art verboten.
+
+## § 45
+<!-- {"label":"§ 45","id":"NOR12146290","since":"1992-08-01","amended_by":"BGBl. Nr. 452/1992"} -->
+
+Eisenbahnaufsichtsorgane.
+§ 45. (1) Das Eisenbahnunternehmen hat Eisenbahnbedienstete zur Überprüfung der ordnungsgemäßen Beschaffenheit der Eisenbahnanlagen, der Abwicklung des Eisenbahnbetriebes und Eisenbahnverkehrs sowie des Verhaltens gegenüber Eisenbahnanlagen und im Eisenbahnverkehr zu bestimmen (Eisenbahnaufsichtsorgane). Sie haben auch für die Ordnung auf den Bahnhofvorplätzen zu sorgen, sofern nicht die sonst zuständigen Organe zur Stelle sind.
+(2) Die Eisenbahnaufsichtsorgane sind von der Behörde oder von Organen des Eisenbahnunternehmens, die von dieser hiezu ermächtigt wurden, in Eid zu nehmen. Eisenbahnaufsichtsorgane müssen bei Ausübung ihres Dienstes, sofern sie sich nicht in Uniform befinden oder ein Dienstabzeichen tragen, mit einem Ausweis, aus dem ihre amtliche Eigenschaft hervorgeht, versehen sein. Eisenbahnaufsichtsorgane, die sich zur Ausübung ihrer Obliegenheiten ungeeignet zeigen, sind abzuberufen.
+(3) Eisenbahnaufsichtsorgane dürfen Personen festnehmen, die sie bei einer Verwaltungsübertretung gemäß den §§ 39 Abs. 1, 42, 43 Abs. 1 und 7 sowie § 44 auf frischer Tat betreten, sofern auch die übrigen Voraussetzungen des § 35 Verwaltungsstrafgesetz 1991 (VStG), BGBl. Nr. 52, vorliegen, aber kein Organ des öffentlichen Sicherheitsdienstes einschreiten kann. Die festgenommenen Personen sind, wenn der Grund der Festnahme nicht schon vorher entfallen ist, von den Eisenbahnaufsichtsorganen dem nächsten Organ des öffentlichen Sicherheitsdienstes so bald als möglich vorzuführen.
 
 ## § 46
 <!-- {"label":"§ 46","id":"NOR12146291","since":"1957-03-08"} -->
@@ -186,6 +276,16 @@ und im Eisenbahnverkehr.
 (2) Das Bundesministerium für Verkehr und Elektrizitätswirtschaft kann das Eisenbahnunternehmen beauftragen, dafür zu sorgen, daß die Eisenbahnnebenbetriebe innerhalb der gesetzlich zulässigen Zeit so lange offengehalten werden, als dies zur befriedigenden Deckung der Bedürfnisse der Bahnbenützer erforderlich ist.
 (3) Die Bestimmungen der Abs. 1 und 2 finden auf Straßen- und Seilbahnunternehmen keine Anwendung; jedoch können Maßnahmen gemäß Abs. 2 auch hinsichtlich der auf dem Bahngrund von Seilbahnunternehmen befindlichen Gast- und Schankgewerbebetriebe, die zur Deckung der Bedürfnisse der Bahnbenützer bestimmt sind, getroffen werden.
 
+## § 51
+<!-- {"label":"§ 51","id":"NOR12146296","since":"1992-08-01","amended_by":"BGBl. Nr. 452/1992"} -->
+
+ABSCHNITT IV.
+Für nicht-öffentliche Eisenbahnen geltende Bestimmungen.
+§ 51. (1) Zum Bau und Betrieb einer nicht-öffentlichen Eisenbahn ist die Genehmigung, die eisenbahnrechtliche Baugenehmigung und die Betriebsbewilligung erforderlich. Die Behörde kann die Bewilligung zu allfälligen Vorarbeiten erteilen. In diesem Falle gelten die Bestimmungen des § 16 sinngemäß.
+(2) Auf nicht-öffentlichen Eisenbahnen kann nach Maßgabe der folgenden Absätze ein Werksverkehr oder ein beschränkt-öffentlicher Verkehr zugelassen werden, wenn die technische Ausstattung der Eisenbahn hinreichende Sicherheit bietet.
+(3) Der Werksverkehr umfaßt die unentgeltliche Beförderung von Arbeitskräften, die dem Betrieb der Eisenbahn oder dem Unternehmen, dem sie dient, angehören. Die Behörde kann durch Bescheid die unentgeltliche Beförderung von Personen zulassen, deren Beförderung aus öffentlichen Interessen geboten erscheint, sowie von Personen, die das Unternehmen oder dessen Arbeitskräfte zu sich kommen lassen, soweit es sich hiebei nicht um Gäste von Gast- und Schankgewerbebetrieben handelt (erweiterter Werksverkehr).
+(4) Der beschränkt-öffentliche Verkehr umfaßt über den Verkehr nach Abs. 3 hinausgehend die Beförderung - jedoch ohne Beförderungspflicht - von Personen oder Güter, sofern der Umfang dieser Beförderung in einer den allgemeinen Verkehr ausschließenden Weise abgegrenzt werden kann und die Ausstattung der Eisenbahn sicherheitsmäßig der einer öffentlichen entspricht. Ein Entgelt für die Beförderung kann eingehoben werden.
+
 ## § 52
 <!-- {"label":"§ 52","id":"NOR12146297","since":"1957-03-08"} -->
 
@@ -193,6 +293,29 @@ und im Eisenbahnverkehr.
 (2) Für die eisenbahnrechtliche Baugenehmigung und Betriebsbewilligung gelten die Bestimmungen der §§ 14 Abs. 3 und 32 bis 37 sinngemäß. Mit der eisenbahnrechtlichen Baugenehmigung kann die Genehmigung gemäß Abs. 1 und die Betriebsbewilligung, letztere unter der Voraussetzung, daß kein Bedenken über die Gewährleistung eines sicheren Betriebes besteht, verbunden werden.
 (3) Bei Zulassung eines beschränkt-öffentlichen Verkehrs hat das Eisenbahnunternehmen Beförderungsbedingungen aufzustellen. Diese bedürfen zu ihrer Gültigkeit der Genehmigung der Behörde. Die Genehmigung ist zu erteilen, wenn öffentliche Interessen nicht entgegenstehen. Die wesentlichsten Bestimmungen der Beförderungsbedingungen sind durch Aushang an geeigneter Stelle bekanntzumachen.
 (4) Die Zulassung eines Werksverkehrs (erweiterten Werksverkehrs) oder eines beschränkt-öffentlichen Verkehrs ist zu widerrufen, wenn das Eisenbahnunternehmen die Voraussetzungen, die für die Zulassung maßgebend waren, nicht mehr erfüllt.
+
+## § 53
+<!-- {"label":"§ 53","id":"NOR12146298","since":"1992-08-01","amended_by":"BGBl. Nr. 452/1992"} -->
+
+§ 53. (1) Für das Verhalten gegenüber der Eisenbahn und im Eisenbahnverkehr gelten die Bestimmungen der §§ 39 bis 44 und § 46 sinngemäß; § 38 gilt sinngemäß, wenn dem Eisenbahnunternehmen die Gemeinnützigkeit zuerkannt wird. Wurden mit Genehmigung der Behörde auf Anschlußbahnen sowie auf Materialbahnen und Materialseilbahnen mit beschränkt-öffentlichem Verkehr Eisenbahnaufsichtsorgane bestimmt, so sind für diese die Bestimmungen des § 45 gleichfalls sinngemäß anzuwenden. Bei Anschlußbahnen, die von einem öffentlichen Eisenbahnunternehmen betrieben werden, können Eisenbahnbedienstete dieses Eisenbahnunternehmens auf der Anschlußbahn zu Eisenbahnaufsichtsorganen bestimmt werden.
+(2) Für Anschlußbahnen und Materialbahnen mit beschränkt-öffentlichem Verkehr gelten die Bestimmungen der §§ 48 und 49 sinngemäß. Für die übrigen Materialbahnen gelten die Bestimmungen des § 49 mit der Maßgabe, daß die Kosten der Sicherungseinrichtungen, soweit nicht eine andere Vereinbarung besteht oder getroffen wird, vom Eisenbahnunternehmen allein zu tragen sind.
+
+## § 54
+<!-- {"label":"§ 54","id":"NOR12146299","since":"1992-08-01","amended_by":"BGBl. Nr. 452/1992"} -->
+
+ABSCHNITT V.
+Strafen, Verwalterbestellung.
+§ 54. (1) Wer den Bestimmungen der §§ 38 bis 44 oder den auf Grund der §§ 46 und 49 durch Verordnung erlassenen Vorschriften zuwiderhandelt, begeht, sofern im folgenden nichts anderes bestimmt ist, eine Verwaltungsübertretung und ist hiefür von der Bezirksverwaltungsbehörde mit einer Geldstrafe bis zu 10 000 S zu bestrafen.
+(2) Organe oder Bedienstete des Eisenbahnunternehmens, die trotz wiederholter Ermahnung den Bestimmungen der §§ 20 bis 27 und 37 oder den Bestimmungen der gemäß §§ 19 Abs. 4 und 46 erlassenen Verordnungen zuwiderhandeln oder die die auf Grund dieses Bundesgesetzes ergehenden behördlichen Anordnungen nicht befolgen, begehen eine Verwaltungsübertretung und sind hiefür von der Behörde (§ 12) mit Geld bis zu 30.000 S oder mit Arrest bis zu sechs Wochen zu bestrafen.
+(3) Zuwiderhandlungen gegen die auf Grund dieses Bundesgesetzes erlassenen Vorschriften über das Verhalten bei Annäherung an schienengleiche Eisenbahnübergänge und bei Übersetzung solcher Übergänge sowie über die Beachtung der den schienengleichen Eisenbahnübergang sichernden Verkehrszeichen sind mit einer Geldstrafe bis zu 10.000 S zu bestrafen. Ist eine Person bereits einmal wegen einer derartigen Zuwiderhandlung bestraft worden, so kann an Stelle der Geldstrafe eine Arreststrafe bis zu zwei Wochen verhängt werden; ist eine solche Person bereits zweimal bestraft worden, so können Geld- und Arreststrafe auch nebeneinander verhängt werden. Die Verhängung einer Arreststrafe ist in diesen Fällen aber nur zulässig, wenn es ihrer bedarf, um die betreffende Person von weiteren Verwaltungsübertretungen der gleichen Art abzuhalten.
+(4) Zuwiderhandlungen gegen Vorschriften gemäß Abs. 3, die sich ausschließlich auf im Verlaufe von Straßen mit öffentlichem Verkehr (§ 1 Abs. 1 der Straßenverkehrsordnung 1960, BGBl. Nr. 159) angelegte schienengleiche Bahnübergänge beziehen, sind im örtlichen Wirkungsbereich einer Bundespolizeidirektion von dieser zu bestrafen.
+(5) Eine Verwaltungsübertretung liegt nicht vor:
+- 1. wenn durch die Tat Sachschaden an Sicherungseinrichtungen oder Verkehrszeichen an schienengleichen Bahnübergängen entstanden ist, sofern die nächste Bahndienststelle oder die nächste Polizei- oder Gendarmeriedienststelle hievon ohne unnötigen Aufschub und unter Bekanntgabe der Identität der Beteiligten verständigt wurde;
+- 2. wenn die Tat den Tatbestand einer in die Zuständigkeit der Gerichte fallenden strafbaren Handlung bildet.
+(6) Die Bundespolizeidirektion und die Organe der Bundesgendarmerie haben an der Vollziehung der §§ 39 Abs. 1, 42, 43 Abs. 1 und 7, 44 sowie der auf Grund des § 49 durch Verordnung erlassenen Vorschriften und des Art. IX Abs. 1 Z 5 EGVG mitzuwirken durch
+- 1. Vorbeugungsmaßnahmen gegen drohende Verwaltungsübertretungen;
+- 2. Maßnahmen, die für die Einleitung von Verwaltungsstrafverfahren erforderlich sind, wie insbesondere die Festnahme und Vorführung von auf frischer Tat betretenen Personen (§ 45 Abs. 3, §§ 35 und 36 VStG), die Festsetzung und Einhebung einer vorläufigen Sicherheit (§ 37a VStG) und die Erstattung von Anzeigen;
+- 3. die Ahndung von Verwaltungsübertretungen mit Organstrafverfügungen bis zu einem Höchstbetrag von 500 S (§ 50 VStG).
 
 ## § 55
 <!-- {"label":"§ 55","id":"NOR12146300","since":"1957-03-08"} -->
