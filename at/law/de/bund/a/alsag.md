@@ -13,18 +13,18 @@ language_status: "official"
 # Altlastensanierungsgesetz
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR12134706","since":"1989-07-01"} -->
+<!-- {"label":"§ 1","id":"NOR12136048","since":"1992-12-05","amended_by":"BGBl. Nr. 760/1992"} -->
 
 **I. ABSCHNITT**
 **Allgemeine Bestimmungen**
 **Ziel des Gesetzes**
-§ 1. Ziel dieses Bundesgesetzes ist die Finanzierung der Sicherung und Sanierung von Altlasten, von denen eine Gefährdung für die Gesundheit des Menschen oder die Umwelt ausgeht.
+§ 1. Ziel dieses Gesetzes ist die Finanzierung der Sicherung und Sanierung von Altlasten im Sinne dieses Gesetzes.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR12134707","since":"1989-07-01"} -->
+<!-- {"label":"§ 2","id":"NOR12136049","since":"1992-12-05","amended_by":"BGBl. Nr. 760/1992"} -->
 
 **Begriffsbestimmungen**
-§ 2. (1) Altlasten sind Altablagerungen, Altstandorte sowie durch diese kontaminierte Böden und Grundwasserkörper, von denen – nach den Ergebnissen einer Gefährdungsabschätzung – Gefahren für die Gesundheit des Menschen oder die Umwelt ausgehen.
+§ 2. (1) Altlasten sind Altablagerungen und Altstandorte sowie durch diese kontaminierte Böden und Grundwasserkörper, von denen – nach den Ergebnissen einer Gefährdungsabschätzung – erhebliche Gefahren für die Gesundheit des Menschen oder die Umwelt ausgehen. Kontaminationen, die durch Emissionen in die Luft verursacht werden, unterliegen nicht dem Geltungsbereich des Gesetzes.
 (2) Altablagerungen sind Ablagerungen von Abfällen, die befugt oder unbefugt durchgeführt wurden.
 (3) Altstandorte sind Standorte von Anlagen, in denen mit umweltgefährdenden Stoffen umgegangen wurde.
 (4) Abfälle im Sinne dieses Bundesgesetzes sind bewegliche Sachen,
@@ -33,9 +33,9 @@ language_status: "official"
 Die Behandlung als Abfall im öffentlichen Interesse kann auch dann geboten sein, wenn für eine bewegliche Sache ein Entgelt erzielt werden kann.
 (5) Nicht als Abfälle im Sinne dieses Bundesgesetzes gelten:
 - 1. Abfallstoffe, die als Sekundärrohstoffe einer Wiederverwendung oder stofflichen Verwertung zugeführt werden (Altstoffe);
-- 2. Erdaushub und Abraummaterial, sofern sie nicht mit umweltgefährdenden Stoffen soweit verunreinigt wurden, daß eine besondere Behandlung erforderlich ist;
-- 3. Berge und taubes Gestein sowie Abraummaterial, die beim Aufsuchen, Gewinnen, Speichern und Aufbereiten mineralischer Rohstoffe anfallen, soweit diese Tätigkeit dem Berggesetz 1975, BGBl. Nr. 259/1975, in der jeweils geltenden Fassung oder der Gewerbeordnung 1973, BGBl. Nr. 50/1974, in der jeweils geltenden Fassung unterliegt; Schlämme und flüssige Rückstände, die bei der Rohstoffgewinnung gemäß dem Berggesetz, BGBl. Nr. 259/1975, in der jeweils geltenden Fassung oder der Gewerbeordnung 1973, BGBl. Nr. 50/1974, in der jeweils geltenden Fassung anfallen und wieder in die ursprünglichen Lagerstätten zurückgeführt werden;
-- 4. Fäkalien, Stallmist und Jauche.
+- 2. Erdaushub und Abraummaterial, die durch Aushub oder Abräumen von im wesentlichen natürlich gewachsenem Boden oder Untergrund anfallen, sofern sie nicht mit umweltgefährdenden Stoffen soweit verunreinigt wurden, daß eine besondere Behandlung erforderlich ist;
+- 3. Berge (taubes Gestein) sowie Abraummaterial, die beim Aufsuchen, Gewinnen, Speichern und Aufbereiten mineralischer Rohstoffe anfallen, soweit diese Tätigkeit dem Berggesetz 1975, BGBl. Nr. 259/1975, in der jeweils geltenden Fassung oder der Gewerbeordnung 1973, BGBl. Nr. 50/1974, in der jeweils geltenden Fassung unterliegt; Schlämme und flüssige Rückstände, die bei der Rohstoffgewinnung gemäß dem Berggesetz, BGBl. Nr. 259/1975, in der jeweils geltenden Fassung oder der Gewerbeordnung 1973, BGBl. Nr. 50/1974, in der jeweils geltenden Fassung anfallen und wieder in die ursprünglichen Lagerstätten zurückgeführt werden;
+- 4. Mist, Jauche, Gülle und organisch kompostierbares Material, wenn diese im Rahmen eines inländischen land- und forstwirtschaftlichen Betriebes anfallen und im unmittelbaren Bereich eines land- und forstwirtschaftlichen Betriebes einer zulässigen Verwendung zugeführt werden.
 (6) Gefährliche Abfälle im Sinne dieses Bundesgesetzes sind Abfälle, deren Behandlung besondere Umsicht und besondere Vorkehrungen im Hinblick auf die öffentlichen Interessen (Abs. 7) erfordern. Derartige Abfälle hat der Bundesminister für Umwelt, Jugend und Familie mit Verordnung festzulegen.
 (7) Im öffentlichen Interesse ist die Behandlung als Abfall erforderlich, wenn andernfalls
 - 1. die Gesundheit des Menschen gefährdet und unzumutbare Belästigungen bewirkt werden können,
@@ -48,21 +48,22 @@ Die Behandlung als Abfall im öffentlichen Interesse kann auch dann geboten sein
 (8) Deponieren im Sinne dieses Bundesgesetzes ist das erstmalige Ablagern von Abfällen auf einer Deponie.
 (9) Deponie im Sinne dieses Bundesgesetzes ist eine Anlage, die zur langfristigen Ablagerung von Abfällen errichtet wurde.
 (10) Zwischenlager im Sinne dieses Bundesgesetzes ist eine Anlage, in der Abfälle erstmalig, nicht länger als ein Jahr, mit der Absicht gelagert werden, sie einer Abfallbehandlung oder einer Verwertung zuzuführen.
-(11) Verdachtsflächen im Sinne dieses Bundesgesetzes sind darstellbare Bereiche, von denen auf Grund früherer oder gegenwärtiger Nutzungsformen eine unzumutbare Beeinträchtigung für den Menschen oder die Umwelt oder eine Gefährdung durch Verunreinigungen (fest, flüssig, gasförmig) des Untergrundes ausgehen kann.
+(11) Verdachtsflächen im Sinne dieses Bundesgesetzes sind abgrenzbare Bereiche von Altablagerungen und Altstandorten, von denen auf Grund früherer Nutzungsformen erhebliche Gefahren für die Gesundheit des Menschen oder die Umwelt ausgehen können.
 (12) Ausfuhr im Sinne dieses Bundesgesetzes ist die Beförderung oder Versendung (§ 3 Abs. 8 des Umsatzsteuergesetzes 1972 in der jeweils geltenden Fassung) in das Ausland oder das Abholen durch einen ausländischen Abnehmer (§ 7 Abs. 1 Z 1 des Umsatzsteuergesetzes 1972 in der jeweils geltenden Fassung) zum Verbringen in das Ausland.
-(13) Sicherung im Sinne dieses Bundesgesetzes ist die Überwachung möglicher Emissionen einer Altlast und das Verhindern der Ausbreitung von gesundheits- und umweltgefährdenden Schadstoffen.
-(14) Sanierung im Sinne dieses Bundesgesetzes ist die Beseitigung der Ursache der Gefährdung.
+(13) Sicherung im Sinne dieses Bundesgesetzes ist das Verhindern von Umweltgefährdungen, insbesondere der Ausbreitung möglicher Emissionen von gesundheits- und umweltgefährdenden Schadstoffen aus Altlasten.
+(14) Sanierung im Sinne dieses Bundesgesetzes ist die Beseitigung der Ursache der Gefährdung sowie die Beseitigung der Kontamination im Umfeld.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR12134708","since":"1990-01-01"} -->
+<!-- {"label":"§ 3","id":"NOR12136050","since":"1992-12-05","amended_by":"BGBl. Nr. 760/1992"} -->
 
 **II. ABSCHNITT**
 **Altlastenbeitrag**
 **Gegenstand des Beitrags**
-§ 3. Dem Altlastenbeitrag unterliegen:
+§ 3. (1) Dem Altlastenbeitrag unterliegen:
 - 1. das Deponieren (§ 2 Abs. 8) von Abfällen;
 - 2. das Zwischenlagern von Abfällen nach Ablauf eines Jahres;
 - 3. die Ausfuhr (§ 2 Abs. 12) von Abfällen.
+(2) Von der Beitragspflicht ausgenommen ist das Deponieren, das länger als einjährige Zwischenlagern und die Ausfuhr von Abfällen, die im Zuge der Sicherung und Sanierung von Altlasten anfallen, sowie das Umlagern von Abfällen, für die bereits ein Altlastenbeitrag entrichtet wurde.
 
 ## § 4
 <!-- {"label":"§ 4","id":"NOR12134709","since":"1990-01-01"} -->
@@ -79,13 +80,22 @@ Die Behandlung als Abfall im öffentlichen Interesse kann auch dann geboten sein
 § 5. Die Bemessungsgrundlage ist – unbeschadet des § 23 – die Masse des Abfalls entsprechend dem Rohgewicht im Sinne des Taragesetzes, BGBl. Nr. 130/1955, in der jeweils geltenden Fassung.
 
 ## § 6
-<!-- {"label":"§ 6","id":"NOR12134713","since":"1990-01-01"} -->
+<!-- {"label":"§ 6","id":"NOR12136051","since":"1992-12-05","amended_by":"BGBl. Nr. 760/1992"} -->
 
 **Höhe des Beitrags**
-§ 6. Der Beitrag beträgt für
-- 1. gefährliche Abfälle (§ 2 Abs. 6) 200 S und
-- 2. alle übrigen Abfälle 40 S
-je angefangene Tonne.
+§ 6. Der Beitrag beträgt je angefangene Tonne für
+- 1. gefährliche Abfälle (§ 2 Abs. 6)
+ab 1. Jänner 1993 400 S
+ab 1. Jänner 1995 700 S
+ab 1. Jänner 1997 1 000 S
+- 2. mineralische Baurestmassen
+ab 1. Jänner 1993 40 S
+ab 1. Jänner 1995 50 S
+ab 1. Jänner 1997 60 S
+- 3. alle übrigen Abfälle
+ab 1. Jänner 1993 60 S
+ab 1. Jänner 1995 90 S
+ab 1. Jänner 1997 120 S.
 
 ## § 7
 <!-- {"label":"§ 7","id":"NOR12134715","since":"1990-01-01"} -->
@@ -104,11 +114,11 @@ je angefangene Tonne.
 § 8. Der Beitragschuldner hat fortlaufend Aufzeichnungen zu führen, aus denen die Bemessungsgrundlage getrennt nach § 6 Z 1 und 2 sowie Umfang und Zeitpunkt des Entstehens der Beitragsschuld zu ersehen sind. Die Aufzeichnungen und die Belege, die für die Beitragserhebung von Bedeutung sind, müssen sieben Jahre aufbewahrt werden.
 
 ## § 9
-<!-- {"label":"§ 9","id":"NOR12134719","since":"1990-01-01"} -->
+<!-- {"label":"§ 9","id":"NOR12136052","since":"1992-12-05","amended_by":"BGBl. Nr. 760/1992"} -->
 
 **Erhebung des Beitrags**
-§ 9. (1) Die Erhebung des Beitrags obliegt dem Finanzamt, das für die Einhebung der Umsatzsteuer des Beitragschuldners zuständig ist oder im Fall der Umsatzsteuerpflicht des Beitragschuldners in Betracht käme.
-(2) Der Beitragschuldner hat spätestens am zehnten Tag (Fälligkeitstag) des auf das Kalendervierteljahr (Anmeldungszeitraum) zweitfolgenden Kalendermonats eine Anmeldung beim Finanzamt einzureichen, in der er den für den Anmeldungszeitraum zu entrichtenden Beitrag selbst zu berechnen hat. Die Anmeldung gilt als Abgabenerklärung. Der Beitragschuldner hat den Beitrag spätestens am Fälligkeitstag zu entrichten.
+§ 9. (1) Die Erhebung des Beitrages obliegt dem Finanzamt, das für die Erhebung der Umsatzsteuer des Beitragschuldners zuständig ist oder im Fall der Umsatzsteuerpflicht des Beitragschuldners in Betracht käme.
+(2) Der Beitragschuldner hat spätestens am zehnten Tag (Fälligkeitstag) des auf das Kalendervierteljahr (Anmeldungszeitraum) zweitfolgenden Kalendermonates eine Anmeldung bei dem für die Einhebung der Umsatzsteuer zuständigen Finanzamt einzureichen, in der er den für den Anmeldungszeitraum zu entrichtenden Beitrag selbst zu berechnen hat. Die Anmeldung gilt als Abgabenerklärung. Der Beitragschuldner hat den Beitrag spätestens am Fälligkeitstag zu entrichten.
 (3) Ein gemäß § 201 BAO, in der jeweils geltenden Fassung, festgesetzter Beitrag hat den in Abs. 2 genannten Fälligkeitstag.
 
 ## § 10
@@ -118,46 +128,52 @@ je angefangene Tonne.
 § 10. Die Behörde (§ 21) hat in begründeten Zweifelsfällen auf Antrag des in Betracht kommenden Beitragschuldners oder der Abgabenbehörden des Bundes durch Bescheid festzustellen, ob eine bewegliche Sache Abfall ist oder ob Abfall im Sinne des § 6 Z 1 oder Z 2 vorliegt.
 
 ## § 11
-<!-- {"label":"§ 11","id":"NOR12134721","since":"1990-01-01"} -->
+<!-- {"label":"§ 11","id":"NOR12136053","since":"1992-12-05","amended_by":"BGBl. Nr. 760/1992"} -->
 
 **Zweckbindung**
 § 11. (1) Der Beitrag ist eine ausschließliche Bundesabgabe.
 (2) Das Beitragsaufkommen ist zu verwenden
-- 1. zur Erfassung, Abschätzung und Bewertung von Altlasten,
+- 1. zur Erfassung, Abschätzung und Bewertung von Verdachtsflächen sowie zur Erfassung von Altlasten,
 - 2. zur Erstellung eines Verdachtsflächenkatasters, eines Altlastenatlasses und der Prioritätenklassifizierung,
 - 3. zur teilweisen oder gänzlichen Finanzierung der Maßnahmen zur Altlastensicherung und sanierung, einschließlich der erforderlichen Vorleistungen,
 - 4. zur Errichtung, Erweiterung oder Verbesserung von Abfallbehandlungsanlagen, soweit diese zur Sanierung von Altlasten erforderlich sind,
 - 5. für Studien und Projekte, einschließlich solcher zur Entwicklung von Sicherungs- und Sanierungstechnologien.
 
 ## § 12
-<!-- {"label":"§ 12","id":"NOR12134722","since":"1990-01-01"} -->
+<!-- {"label":"§ 12","id":"NOR12136054","since":"1992-12-05","amended_by":"BGBl. Nr. 760/1992"} -->
 
 **Überweisung der Altlastenbeiträge**
-§ 12. (1) 90 vH des Aufkommens von Altlastenbeiträgen ist jeweils vierteljährlich in dem auf das Quartalsende folgendem Monat an den Umwelt- und Wasserwirtschaftsfonds zu überweisen.
-(2) Zehn vH des Aufkommens von Altlastenbeiträgen ist an den Bundesminister für Umwelt, Jugend und Familie zur Erfüllung der Aufgaben gemäß den §§ 13 und 14, mit Ausnahme des Personal- und Amtssachaufwandes, zu überweisen. Die zur Erfüllung dieser Aufgaben nicht verwendeten Beiträge hat der Bundesminister für Umwelt, Jugend und Familie an den Umwelt- und Wasserwirtschaftsfonds zu überweisen.
-(3) Der Bundesminister für Umwelt, Jugend und Familie hat aus Mitteln gemäß Abs. 2 den Ländern den Aufwand, der mit der Besorgung der Aufgaben des Landeshauptmannes gemäß dem § 13 verbunden ist, und den Aufwand für Planungsaufträge des Bundes zu ersetzen; für Personal- und Amtssachaufwand ist kein Ersatz zu leisten. Dieser Kostenersatz ist jährlich mit fünf vH des Aufkommens an Altlastenbeiträgen begrenzt.
+§ 12. (1) 80 vH des Aufkommens von Altlastenbeiträgen ist jeweils vierteljährlich in dem auf das Quartalsende folgendem Monat an den Umwelt- und Wasserwirtschaftsfonds zu überweisen.
+(2) 20 vH des Aufkommens von Altlastenbeiträgen ist vom Bundesminister für Umwelt, Jugend und Familie zur Erfüllung der Aufgaben gemäß den §§ 13 und 14, mit Ausnahme des Personal- und Amtssachaufwandes, sowie für Studien und Projekte zur Erfassung, Abschätzung und Bewertung von Verdachtsflächen und zur Erfassung von Altlasten zu verwenden. Die zur Erfüllung dieser Aufgaben nicht verwendeten Beiträge hat der Bundesminister für Umwelt, Jugend und Familie an den Umwelt- und Wasserwirtschaftsfonds zu überweisen.
+(3) Der Bundesminister für Umwelt, Jugend und Familie hat aus Mitteln gemäß Abs. 2 den Aufwand, der mit der Besorgung der Aufgaben des Landeshauptmannes gemäß dem § 13 verbunden ist, und den Aufwand für Planungsaufträge des Bundes zu tragen; für Personal- und Amtssachaufwand besteht keine Kostentragungspflicht.
 
 ## § 13
-<!-- {"label":"§ 13","id":"NOR12134723","since":"1989-07-01"} -->
+<!-- {"label":"§ 13","id":"NOR12136055","since":"1992-12-05","amended_by":"BGBl. Nr. 760/1992"} -->
 
 **III. ABSCHNITT**
 **Erfassung,Abschätzung und Bewertung von Altlasten**
 **Aufsuchen von Altlasten**
-§ 13. (1) Der Landeshauptmann hat dem Bundesminister für Umwelt, Jugend und Familie Verdachtsflächen bekanntzugeben. Der Bundesminister für Umwelt, Jugend und Familie hat zur Erfassung, Abschätzung und Bewertung von Altlasten die bundesweite Erfassung, Abschätzung und Bewertung von Verdachtsflächen im Zusammenwirken mit dem Bundesminister für wirtschaftliche Angelegenheiten und dem Bundesminister für Land- und Forstwirtschaft zu koordinieren und ergänzende Untersuchungen, soweit diese zur Erfassung, Abschätzung und Bewertung von Altlasten erforderlich sind, nach Maßgabe der vorhandenen Mittel (§ 12 Abs. 3) durch den Landeshauptmann zu veranlassen. Die aus der Erfassung gewonnenen Daten und Kenntnisse sind an das Umweltbundesamt zu übermitteln, durch das Umweltbundesamt zu verwerten und in einem Verdachtsflächenkataster (§ 11 Abs. 2 Z 2) zu führen.
-(2) Der Bundesminister für Umwelt, Jugend und Familie hat zur Erfassung, Abschätzung und Bewertung von Altlasten alle Maßnahmen zur Abschätzung des Gefährdungspotentials der erfaßten Altlasten zu koordinieren. Die auf Grund der Gefährdungsabschätzung festgestellten sicherungs- bzw. sanierungsbedürftigen Altlasten sind in einem Altlastenatlas (§ 11 Abs. 2 Z 2) auszuweisen, der vom Umweltbundesamt zu führen ist. In den Altlastenatlas ist beim Bundesministerium für Umwelt, Jugend und Familie und bei dem Amt der jeweiligen Landesregierung während der Amtsstunden öffentliche Einsicht zu gewähren.
+§ 13. (1) Der Landeshauptmann hat dem Bundesminister für Umwelt, Jugend und Familie Verdachtsflächen bekanntzugeben. Der Bundesminister für Umwelt, Jugend und Familie hat zur Erfassung von Altlasten die bundesweite Erfassung, Abschätzung und Bewertung von Verdachtsflächen im Zusammenwirken mit dem Bundesminister für wirtschaftliche Angelegenheiten und dem Bundesminister für Land- und Forstwirtschaft zu koordinieren und ergänzende Untersuchungen, soweit diese zur Erfassung, Abschätzung und Bewertung von Verdachtsflächen sowie zur Prioritätenklassifizierung erforderlich sind, nach Maßgabe der vorhandenen Mittel (§ 12 Abs. 2) durch den Landeshauptmann zu veranlassen. Die aus der Erfassung gewonnenen Daten und Kenntnisse sind an das Umweltbundesamt zu übermitteln, durch das Umweltbundesamt zu verwerten und in einem Verdachtsflächenkataster (§ 11 Abs. 2 Z 2) zu führen.
+(2) Der Bundesminister für Umwelt, Jugend und Familie hat zur Erfassung von Altlasten alle Maßnahmen zur Abschätzung des Gefährdungspotentials der erfaßten Verdachtsflächen zu koordinieren. Die auf Grund der Gefährdungsabschätzung festgestellten sicherungs- bzw. sanierungsbedürftigen Verdachtsflächen sind in einem Altlastenatlas (11 Abs. 2 Z 2) als Altlasten auszuweisen, der vom Umweltbundesamt zu führen ist. Der Bundesminister für Umwelt, Jugend und Familie hat den Landeshauptmann von der beabsichtigten Eintragung der festgestellten Altlasten zu verständigen. Die Eintragung von Altlasten in den Altlastenatlas erfolgt durch das Bundesministerium für Umwelt, Jugend und Familie nach Ablauf einer Woche, gerechnet ab dem Genehmigungsdatum der Mitteilung. Der Landeshauptmann hat jene Eigentümer, die zum Zeitpunkt der Eintragung Eigentümer der betroffenen Liegenschaften sind, von der Eintragung in den Altlastenatlas zu verständigen. In den Altlastenatlas ist beim Bundesministerium für Umwelt, Jugend und Familie und beim Amt der jeweiligen Landesregierung während der Amtsstunden öffentliche Einsicht zu gewähren.
 (3) Der Bundesminister für Umwelt, Jugend und Familie hat beim Umweltbundesamt die EDV-technischen und fachlichen Voraussetzungen für die Führung des Verdachtsflächenkatasters und für die Führung und Einsichtnahme in den Altlastenatlas zu schaffen.
+(4) Das Bundesministerium für Umwelt, Jugend und Familie hat jedermann auf Anfrage Auskunft zu geben:
+- 1. ob eine bestimmte Liegenschaft im Verdachtsflächenkataster geführt wird und
+- 2. über die Art der Verdachtsfläche.
 
 ## § 14
-<!-- {"label":"§ 14","id":"NOR12134724","since":"1989-07-01"} -->
+<!-- {"label":"§ 14","id":"NOR12136056","since":"1992-12-05","amended_by":"BGBl. Nr. 760/1992"} -->
 
 **Prioritätenklassifizierung**
-§ 14. (1) Der Bundesminister für Umwelt, Jugend und Familie hat auf Grund der von den Landeshauptmännern bekanntgegebenen Verdachtsflächen und auf Grund der Untersuchungsergebnisse gemäß § 13 Abs. 1 nach Anhörung der Landeshauptmänner für eine Einstufung der untersuchten Altlasten nach ihrem Gefährdungsgrad und dem sich daraus ergebenden Umfang sowie der Dringlichkeit der Finanzierung der erforderlichen Sicherungs- und Sanierungsmaßnahmen eine Prioritätenklassifizierung insbesondere nach folgenden Kriterien zu erstellen und fortzuschreiben:
+§ 14. (1) Der Bundesminister für Umwelt, Jugend und Familie hat auf Grund der von den Landeshauptmännern bekanntgegebenen Verdachtsflächen und auf Grund der Untersuchungsergebnisse gemäß den §§ 13 Abs. 1 und 14 Abs. 3 nach Anhörung der Landeshauptmänner für eine Einstufung der untersuchten Altlasten nach ihrem Gefährdungsgrad und dem sich daraus ergebenden Umfang sowie der Dringlichkeit der Finanzierung der erforderlichen Sicherungs- und Sanierungsmaßnahmen eine Prioritätenklassifizierung insbesondere nach folgenden Kriterien zu erstellen und fortzuschreiben:
 - 1. festgestellte Schadstoffausbreitung und Verunreinigung sowie deren Ausmaß;
 - 2. Nutzung gefährdeter Objekte und Nutzungsbeschränkungen;
 - 3. Möglichkeiten der Schadstoffausbreitung;
 - 4. Eigenschaften der abgelagerten Abfälle und das Ausmaß der Kontamination;
 - 5. vorhandene Schutzeinrichtungen zur Verhinderung einer möglichen Schadstoffausbreitung;
-(2) Die Prioritätenklassifizierung ist zur öffentlichen Einsicht im Bundesministerium für Umwelt, Jugend und Familie sowie in den Ämtern der Landesregierungen während der Amtsstunden aufzulegen.
+(2) Altlasten, bei denen erforderliche Sicherungs- und Sanierungsmaßnahmen abgeschlossen sind, sind als gesichert oder saniert durch Änderung der Prioritätenklassifizierung im Altlastenatlas zu kennzeichnen.
+(3) Reichen die aus der Erfassung, Abschätzung und Bewertung der Verdachtsflächen (§ 13) gewonnenen Daten zur Erstellung der Prioritätenklassifizierung nicht aus, so hat der Bundesminister für Umwelt, Jugend und Familie ergänzende Untersuchungen, soweit diese zur Prioritätenklassifizierung erforderlich sind, nach Maßgabe der vorhandenen Mittel (§ 12 Abs. 2) durch den Landeshauptmann zu veranlassen.
+(4) Die Verpflichtung der Behörden nach anderen Bundesgesetzen einzuschreiten, wird durch die Prioritätenklassifizierung nicht berührt.
+(5) Die Prioritätenklassifizierung ist zur öffentlichen Einsicht im Bundesministerium für Umwelt, Jugend und Familie sowie in den Ämtern der Landesregierungen während der Amtsstunden aufzulegen.
 
 ## § 15
 <!-- {"label":"§ 15","id":"NOR12134725","since":"1989-07-01"} -->
@@ -166,24 +182,25 @@ je angefangene Tonne.
 § 15. Die Durchführung der Aufgaben gemäß § 11 Abs. 2 Z 3 bis 5 wird dem Umwelt- und Wasserwirtschaftsfonds (§ 1 Umwelt- und Wasserwirtschaftsfondsgesetz, BGBl. Nr. 79/1987, in der jeweils geltenden Fassung) übertragen.
 
 ## § 16
-<!-- {"label":"§ 16","id":"NOR12134726","since":"1989-07-01"} -->
+<!-- {"label":"§ 16","id":"NOR12136057","since":"1992-12-05","amended_by":"BGBl. Nr. 760/1992"} -->
 
 **IV. ABSCHNITT**
 **Durchführung der Altlastensanierung**
 **Duldungspflichten**
-§ 16. (1) Sofern der begründete Verdacht besteht, daß eine Verdachtsfläche vorliegt, sind die Organe der Behörde berechtigt, Liegenschaften und Anlagen im notwendigen Umfang zu betreten sowie Proben zu entnehmen, soweit dies zur Beurteilung der Verdachtsfläche unbedingt erforderlich ist. Vor dem Betreten der Liegenschaft oder der Anlage sind die Eigentümer und die an dieser Liegenschaft dinglich und obligatorisch Berechtigten nach Tunlichkeit zu verständigen. Bei Grundstücken oder Teilen von Grundstücken, die Bergbauzwecken dienen, sind vor dem Betreten die Bergbauberechtigten nach Tunlichkeit zu verständigen.
-(2) Der Landeshauptmann hat die Liegenschaftseigentümer sowie die an der Liegenschaft dinglich oder obligatorisch Berechtigten, deren Inanspruchnahme zum Zweck der Sicherung und Sanierung einer Altlast erforderlich ist, zu verpflichten, die notwendigen Maßnahmen im Zusammenhang mit der Sicherung und Sanierung einer Altlast zu dulden.
-(3) Die Organe der Behörde haben beim Vorgehen gemäß Abs. 1 und Abs. 2 darauf Bedacht zu nehmen, daß jede nicht unbedingt erforderliche Störung oder Behinderung vermieden wird.
+§ 16. (1) Soweit dies zur Beurteilung einer Verdachtsfläche unbedingt erforderlich ist, haben die Liegenschaftseigentümer sowie die an der Liegenschaft dinglich oder obligatorisch Berechtigten das Betreten der Liegenschaften und Anlagen im notwendigen Umfang insbesondere zur Entnahme von Proben durch die Organe der zur Vollziehung dieses Bundesgesetzes zuständigen Stellen sowie die von diesen Behörden herangezogenen Dritten zu dulden. Vor dem Betreten der Liegenschaft oder der Anlage sind die Eigentümer und die an dieser Liegenschaft dinglich und obligatorisch Berechtigten nach Tunlichkeit zu verständigen. Bei Grundstücken oder Teilen von Grundstücken, die Bergbauzwecken dienen, sind vor dem Betreten die Bergbauberechtigten nach Tunlichkeit zu verständigen.
+(2) Der Landeshauptmann hat die Liegenschaftseigentümer sowie die an der Liegenschaft dinglich oder obligatorisch Berechtigten, deren Inanspruchnahme zum Zweck der Untersuchung, Sicherung, Sanierung und Überwachung einer Altlast erforderlich ist, zu verpflichten, die notwendigen Maßnahmen im Zusammenhang mit der Sicherung und Sanierung einer Altlast zu dulden.
+(3) Die Organe der zur Vollziehung dieses Bundesgesetzes zuständigen Stellen sowie die von diesen Behörden herangezogenen Dritten haben darauf Bedacht zu nehmen, daß jede nicht unbedingt erforderliche Störung oder Behinderung vermieden wird.
 (4) Die mit den durchzuführenden Maßnahmen Betrauten sind über alle ihnen bei der Ausübung ihres Dienstes bekanntgewordenen Geschäfts- und Betriebsgeheimnisse zur Verschwiegenheit verpflichtet.
 
 ## § 17
-<!-- {"label":"§ 17","id":"NOR12134727","since":"1990-07-01","amended_by":"BGBl. Nr. 325/1990"} -->
+<!-- {"label":"§ 17","id":"NOR12136058","since":"1992-12-05","amended_by":"BGBl. Nr. 760/1992"} -->
 
 **Zwangsrechte**
-§ 17. (1) Der Landeshauptmann ist zuständige Behörde zur Entscheidung über die zur Sicherung oder Sanierung von Altlasten nach den §§ 21a, 30 bis 35 und 138 (Anm. 1) Wasserrechtsgesetz 1959, in der jeweils geltenden Fassung, §§ 79, 79a und 83 Gewerbeordnung 1973, in der jeweils geltenden Fassung, sowie gemäß des § 7 Sonderabfallgesetz 1983, in der jeweils geltenden Fassung, notwendigen Sanierungsmaßnahmen. Berufungsbehörden sind in Verfahren nach dem Wasserrechtsgesetz der Bundesminister für Land- und Forstwirtschaft, in Verfahren nach der Gewerbeordnung der Bundesminister für wirtschaftliche Angelegenheiten und in Verfahren nach dem Sonderabfallgesetz der Bundesminister für Umwelt, Jugend und Familie.
-(2) Die mündliche Verhandlung in den Verfahren nach den in Abs. 1 genannten Rechtsvorschriften sowie nach Abs. 3 ist nach Möglichkeit unter einem durchzuführen.
-(3) Kann die Sicherung oder Sanierung nach anderen bundesrechtlichen Vorschriften nicht oder nicht in jenem Umfang angeordnet werden, daß dadurch die von der Altlast für die Gesundheit des Menschen oder die Umwelt ausgehenden Gefahren insbesondere für Boden, Gewässer und Luft abgewendet werden können, so hat der Landeshauptmann die betroffenen Liegenschaftseigentümer sowie die an deren Liegenschaft dinglich oder obligatorisch Berechtigten zu verpflichten, die notwendigen Sicherungs- oder Sanierungsmaßnahmen zu dulden. Hiebei ist in bestehende Rechte nicht im größeren Umfang einzugreifen, als dies zur Durchführung der Sicherung oder Sanierung erforderlich ist. Für das Verfahren ist § 16 sinngemäß anzuwenden.
-(4) Parteien im Verwaltungsverfahren sind die betroffenen Liegenschaftseigentümer und die an deren Liegenschaften dinglich oder obligatorisch Berechtigten, die betroffenen Wassernutzungsberechtigten sowie der Bund als Träger von Privatrechten (§ 18 Abs. 1) und die betroffenen Gemeinden.
+§ 17. (1) Der Landeshauptmann ist zuständige Behörde zur Entscheidung über die zur Sicherung oder Sanierung von Altlasten nach den §§ 21a, 30 bis 35 und 138 (Anm. 1) Wasserrechtsgesetz 1959, in der jeweils geltenden Fassung, §§ 79, 79a und 83 Gewerbeordnung 1973, in der jeweils geltenden Fassung, sowie gemäß des § 32 Abfallwirtschaftsgesetz, in der jeweils geltenden Fassung, notwendigen Sanierungsmaßnahmen. Sachlich in Betracht kommende Oberbehörde ist in Verfahren nach dem Wasserrechtsgesetz der Bundesminister für Land- und Forstwirtschaft, in Verfahren nach der Gewerbeordnung der Bundesminister für wirtschaftliche Angelegenheiten und in Verfahren nach dem Abfallwirtschaftsgesetz der Bundesminister für Umwelt, Jugend und Familie.
+(2) Die Zuständigkeitskonzentration beim Landeshauptmann tritt mit der Eintragung der festgestellten Altlast in den Altlastenatlas beim Bundesministerium für Umwelt, Jugend und Familie (§ 13 Abs. 2) ein.
+(3) Die mündliche Verhandlung in den Verfahren nach den in Abs. 1 genannten Rechtsvorschriften sowie nach Abs. 3 ist nach Möglichkeit unter einem durchzuführen.
+(4) Kann die Sicherung oder Sanierung nach anderen bundesrechtlichen Vorschriften nicht oder nicht in jenem Umfang angeordnet werden, daß dadurch die von der Altlast für die Gesundheit des Menschen oder die Umwelt ausgehenden Gefahren insbesondere für Boden, Gewässer und Luft abgewendet werden können, so hat der Landeshauptmann die betroffenen Liegenschaftseigentümer sowie die an deren Liegenschaft dinglich oder obligatorisch Berechtigten zu verpflichten, die notwendigen Sicherungs- oder Sanierungsmaßnahmen zu dulden. Hiebei ist in bestehende Rechte nicht im größeren Umfang einzugreifen, als dies zur Durchführung der Sicherung oder Sanierung erforderlich ist. Für das Verfahren ist § 16 sinngemäß anzuwenden.
+(5) Parteien im Verwaltungsverfahren sind die betroffenen Liegenschaftseigentümer und die an deren Liegenschaften dinglich oder obligatorisch Berechtigten, die betroffenen Wassernutzungsberechtigten sowie der Bund als Träger von Privatrechten (§ 18 Abs. 1) und die betroffenen Gemeinden.
 (_________________
 Anm. 1: Die Novellierungsanweisung in Art. V Z 2, BGBl. Nr. 325/1990 lautet: „Im § 17 Abs. 1 dritter Satz wird die Wendung „§§ 30 bis 35 und 138“ durch die Wendung „§§ 21a, 30 bis 35 und 138“ ersetzt.“. Richtig wäre: „Im § 17 Abs. 1 erster Satz ....“.)
 
@@ -196,22 +213,22 @@ Anm. 1: Die Novellierungsanweisung in Art. V Z 2, BGBl. Nr. 325/1990 lautet: „
 (3) Besteht das Verschulden des Ersatzpflichtigen nur in einem Versehen, so kann das Gericht aus Gründen der Billigkeit den Ersatz mäßigen oder, sofern der Schaden nach einem niederen Grad des Versehens zugefügt worden ist, auch ganz erlassen.
 
 ## § 19
-<!-- {"label":"§ 19","id":"NOR12134729","since":"1989-07-01"} -->
+<!-- {"label":"§ 19","id":"NOR12136059","since":"1992-12-05","amended_by":"BGBl. Nr. 760/1992"} -->
 
 **Entschädigungen**
-§ 19. (1) Soweit durch Maßnahmen zum Aufsuchen, Untersuchen, Sichern und Sanieren von Altlasten Personen, die an der Entstehung einer Altlast nicht mitgewirkt oder der Entstehung nicht zugestimmt oder diese nicht geduldet haben, ein Schaden entsteht, sind diese angemessen zu entschädigen.
+§ 19. (1) Soweit durch Maßnahmen zum Aufsuchen, Untersuchen, Sichern und Sanieren von Verdachtsflächen und Altlasten Personen, die an der Entstehung einer Verdachtsfläche oder Altlast nicht mitgewirkt oder der Entstehung nicht zugestimmt oder diese nicht geduldet haben, ein Schaden entsteht, sind diese angemessen zu entschädigen.
 (2) Für die Entschädigung und das Verfahren gelten nach Maßgabe des Abs. 3 die §§ 18 bis 20a des Bundesstraßengesetzes 1971, BGBl. Nr. 286, in der jeweils geltenden Fassung, sinngemäß.
-(3) Eine Berufung bezüglich der Höhe der im Verwaltungsweg zuerkannten Entschädigung ist unzulässig. Doch steht es dem Entschädigung Beanspruchenden frei, binnen drei Monaten nach Rechtskraft des Bescheides die Entscheidung über die Höhe der Entschädigung bei jenem Bezirksgericht zu begehren, in dessen Sprengel sich die Liegenschaft befindet.
+(3) Eine Berufung bezüglich der Höhe der im Verwaltungsweg zuerkannten Entschädigung ist unzulässig. Doch steht es dem Entschädigung Beanspruchenden frei, binnen drei Monaten nach Erlassung des Bescheides die Entscheidung über die Höhe der Entschädigung bei jenem Bezirksgericht zu begehren, in dessen Sprengel sich die Liegenschaft befindet.
 
 ## § 20
-<!-- {"label":"§ 20","id":"NOR12134730","since":"1990-01-01"} -->
+<!-- {"label":"§ 20","id":"NOR12136060","since":"1992-12-05","amended_by":"BGBl. Nr. 760/1992"} -->
 
 **V. ABSCHNITT**
 **Schluß- und Übergangsbestimmungen**
 **Meßeinrichtungen**
 § 20. (1) Wer Abfälle deponiert oder ausführt, hat – unbeschadet des § 23 – sich geeigneter Meßeinrichtungen zur Feststellung der Masse der zu deponierenden oder auszuführenden Abfälle zu bedienen. Über jede durchgeführte Messung ist ein Beleg herzustellen.
 (2) Wer eine Deponie oder ein beitragspflichtiges Zwischenlager betreibt, hat diese oder dieses
-- 1. zu umzäunen und außerhalb der Betriebszeiten gegen unbefugtes Betreten abzusichern,
+- 1. zu umzäunen und gegen unbefugtes Betreten abzusichern,
 - 2. während der Betriebszeiten für die Übernahme des Abfalls durch geschultes Personal zu sorgen,
 - 3. dem für die Erhebung des Beitrages gemäß § 6 zuständigen Finanzamt innerhalb von drei Monaten Name und Anschrift der Deponie sowie die Einstellung oder den Neubeginn des Deponierens (§ 2 Abs. 8) zu melden,
 - 4. dem für die Erhebung des Beitrages gemäß § 6 zuständigen Finanzamt im Falle des beitragspflichtigen Zwischenlagers innerhalb von drei Monaten Name und Anschrift des Zwischenlagers sowie die Einstellung oder den Neubeginn des beitragspflichtigen Zwischenlagerns zu melden.
@@ -234,6 +251,12 @@ Anm. 1: Die Novellierungsanweisung in Art. V Z 2, BGBl. Nr. 325/1990 lautet: „
 
 **Berechnung der Bemessungsgrundlage in Volumen**
 § 23. Sofern die Beitragsschuldner (§ 4) nicht über ausreichende Meßeinrichtungen verfügen, kann die Masse des Abfalls (§ 5) bis zum 1. Jänner 1991 auch durch die Umrechnung des Volumens in Masse ermittelt werden.
+
+## § 23a
+<!-- {"label":"§ 23a","id":"NOR12136061","since":"1992-12-05","amended_by":"BGBl. Nr. 760/1992"} -->
+
+§ 23a. (1) Die Verordnung über gefährliche Abfälle, BGBl. Nr. 607/1989, tritt außer Kraft.
+(2) Bis zum Inkrafttreten einer ergänzenden oder verändernden Verordnung gemäß § 2 Abs. 6 gelten als gefährliche Abfälle im Sinne dieses Bundesgesetzes jene Abfälle, die in der Verordnung, BGBl. Nr. 49/1991, angeführt sind, sowie radioaktive Abfälle.
 
 ## § 24
 <!-- {"label":"§ 24","id":"NOR12134734","since":"1990-07-01","amended_by":"BGBl. Nr. 325/1990"} -->
