@@ -43,6 +43,12 @@ der Inhalt dieses Verzeichnisses ist nach dem Grund des Entfalles der Einschaltu
 § 5. (1) Der Herausgeber hat auf Anfrage Auskunft zu erteilen, auf wessen Antrag und bei welcher Behörde das einer Einschaltung zugrunde liegende Verfahren anhängig ist oder aus welchem Grund eine Einschaltung entfallen ist.
 (2) Der Herausgeber hat allen mit der Zivilgerichtsbarkeit befaßten Gerichtshöfen erster Instanz und den Sicherheitsbehörden in den Landeshauptstädten den Anzeiger regelmäßig und unentgeltlich zu übersenden. Anderen Gerichten und Sicherheitsbehörden ist dasjenige Stück unentgeltlich zu übersenden, in dem das von ihnen erlassene Aufgebot beziehungsweise die mitgeteilte Verlustanzeige zum erstenmal eingeschaltet worden ist.
 
+## § 6
+<!-- {"label":"§ 6","id":"NOR12029044","since":"1986-10-01","amended_by":"BGBl. Nr. 463/1986"} -->
+
+§ 6. (1) Das Entgelt, das dem Herausgeber für die Einschaltung in den Anzeiger zusteht, beträgt 3 vom Hundert des Wertes der Urkunde, mindestens aber 110 S, wenn sich die Einschaltung auf eine einzige Urkunde bezieht. Bezieht sich die Einschaltung auf Grund desselben Verfahrens auf mehrere Urkunden und würde das gesamte Entgelt den Betrag von 110 S nicht erreichen, so erhöht es sich auf diesen Betrag.
+(2) Ist für den Wert der letzte Börsekurswert der Urkunde maßgebend, so bestimmt er sich nach dem amtlichen Kurs am Tag vor der Antragstellung; diesen Kurs hat der Antragsteller nachzuweisen.
+
 ## § 7
 <!-- {"label":"§ 7","id":"NOR12029045","since":"1972-06-01"} -->
 
