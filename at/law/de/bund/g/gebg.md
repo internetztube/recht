@@ -116,7 +116,7 @@ language_status: "official"
 (3) Mit den im Abs. 1 genannten Personen ist zur Entrichtung der Stempelgebühren zur ungeteilten Hand verpflichtet, wer im Namen eines anderen eine Eingabe oder Beilage überreicht oder eine gebührenpflichtige amtliche Ausfertigung oder ein Protokoll oder eine Amtshandlung veranlaßt.
 
 ## § 14
-<!-- {"label":"§ 14","id":"NOR40007950","since":"2000-07-01","amended_by":"BGBl. I Nr. 29/2000"} -->
+<!-- {"label":"§ 14","id":"NOR40013788","since":"2000-12-30","amended_by":"BGBl. I Nr. 142/2000"} -->
 
 § 14. Tarife der festen Stempelgebühren für Schriften und Amtshandlungen.
 Tarifpost
@@ -273,21 +273,8 @@ Fernsehrundfunk- und Fernsprechgebühr sowie Eingaben, mit denen die Übertragun
 - 10. Ansuchen um Aufnahme in das öffentlich-rechtliche
 Dienstverhältnis und Eingaben öffentlich-rechtlich
 Bediensteter und ihrer Hinterbliebenen in Dienstrechtsangelegenheiten;
-- 11. Eingaben im Studien- und Prüfungswesen der Universitäten, Kunsthochschulen, der Akademie der
-bildenden Künste in Wien und der kirchlichen
-theologischen Lehranstalten (Art. V § 1 des Konkordates
-zwischen dem Heiligen Stuhle und der Republik
-Österreich, BGBl. II Nr. 2/1934), einschließlich der Eingaben an diese Einrichtungen im Bereich der Studienberechtigung, mit Ausnahme folgender Eingaben:
-  - a) Antrag auf Erlaß des Studienbeitrages durch
-ausländische Studierende,
-  - b) Ansuchen um Zulassung zur Universitäts-Sprachprüfung,
-  - c) Ansuchen um Ausstellung eines Duplikates,
-  - d) Ansuchen um Beurlaubung,
-  - e) Ansuchen um Wiederverleihung des akademischen
-Grades,
-  - f) Ansuchen um Nostrifizierung eines ausländischen akademischen Grades,
-  - g) Ansuchen um Bewilligung zur Führung eines
-ehrenhalber verliehenen ausländischen akademischen Grades;
+- 11. Eingaben im Studien- und Prüfungswesen der Universitäten,
+Kunsthochschulen, der Akademie der bildenden Künste in Wien und der kirchlichen theologischen Lehranstalten (Art. V § 1 des Konkordates zwischen dem Heiligen Stuhle und der Republik Österreich, BGBl. II Nr. 2/1934), einschließlich der Eingaben an diese Einrichtungen im Bereich der Studienberechtigung;
 - 12. Eingaben von Personen, die nicht durch
 berufsmäßige Parteienvertreter vertreten sind, um
 Anleitung zur Vornahme von Verfahrenshandlungen während eines Verfahrens;
@@ -507,49 +494,28 @@ beizubringen sind;
 - 3. Impfzeugnisse;
 - 4. Zeugnisse in Unterrichtsangelegenheiten von öffentlichen oder mit dem Öffentlichkeitsrecht ausgestatteten Schulen, von Schulen im Sinne des Gesundheits- und Krankenpflegegesetzes, des Bundesgesetzes über die Regelung des medizinisch-technischen Fachdienstes und der Sanitätshilfsdienste, sowie der Akademien im Sinne des Bundesgesetzes über die Regelung der gehobenen medizinisch-technischen Dienste und der Hebammenakademien im Sinne des Hebammengesetzes, mit Ausnahme der Zeugnisse über Lehramtsprüfungen und Diplomprüfungen von Akademien oder verwandten Lehranstalten und diesen vergleichbaren Schulen sowie Zeugnisse über Externistenprüfungen;
 - 5. Zeugnisse zur Rechtfertigung des Fernbleibens der Schüler vom Unterricht in diesen Schulen;
-- 6. Zeugnisse in Studienangelegenheiten im Universitäts- und Kunsthochschulbereich, im Bereich der Akademie der bildenden Künste in Wien und der
-kirchlichen theologischen Lehranstalten (Art. V § 1 des Konkordates zwischen dem Heiligen Stuhle und der Republik Österreich, BGBl. II Nr. 2/1934),
-einschließlich der Zeugnisse dieser Einrichtungen im Rahmen der Studienberechtigung, mit Ausnahme folgender Zeugnisse:
-  - a) Ausweise für Studierende,
-  - b) Zeugnisse über die Universitätssprachprüfung,
-  - c) Abschlußzeugnisse für Hochschulkurse und für Hochschullehrgänge einschließlich jener, die als Vorbereitungslehrgänge für ausländische
-Studierende eingerichtet sind,
-  - d) Staatsprüfungszeugnisse, Rigorosenzeugnisse und abschließende Diplomprüfungszeugnisse,
-  - e) Abschlußbescheinigungen,
-  - f) Urkunden über die Verleihung eines akademischen Grades.
-- 7. Zeugnisse über die Anmeldung des Übertrittes von
-einem Glaubensbekenntnisse zu einem anderen;
-- 8. Zeugnisse, die aus Sanitätsrücksichten von einer
-öffentlichen Behörde oder einem Amte gefordert werden;
-- 9. Zeugnisse zum Nachweise der Voraussetzungen für
-den Bezug eines Unterhaltsbeitrages von einer Gebietskörperschaft, einer öffentlichen Anstalt, einem Privatpensionsinstitut, einer Versorgungsanstalt;
+- 6. Zeugnisse in Studienangelegenheiten im Universitäts- und Kunsthochschulbereich, im Bereich der Akademie der bildenden Künste in Wien und der kirchlichen theologischen Lehranstalten (Art. V § 1 des Konkordates zwischen dem Heiligen Stuhle und der Republik Österreich, BGBl. II Nr. 2/1934), einschließlich der Zeugnisse dieser Einrichtungen im Rahmen der Studienberechtigung;
+- 7. Zeugnisse über die Anmeldung des Übertrittes von einem Glaubensbekenntnisse zu einem anderen;
+- 8. Zeugnisse, die aus Sanitätsrücksichten von einer öffentlichen Behörde oder einem Amte gefordert werden;
+- 9. Zeugnisse zum Nachweise der Voraussetzungen für den Bezug eines Unterhaltsbeitrages von einer Gebietskörperschaft, einer öffentlichen Anstalt, einem Privatpensionsinstitut, einer Versorgungsanstalt;
 - 10. Zeugnisse über die erfüllte Verbindlichkeit zur Lesung von Messen, behufs der Erfolglassung des darüber gewidmeten Betrages oder der dafür gestifteten Rente;
 - 11. Zeugnisse, durch die eine in öffentlichen
 Angelegenheiten zu legende Rechnung belegt werden muß;
-- 12. Klauseln, die auf Grund besonderer
-Rechtsvorschriften einzelnen Urkunden der Kontrolle wegen oder zur Beglaubigung amtlich beigefügt werden müssen;
-- 13. Zeugnisse über vertragsmäßige Leistungen an
-Gebietskörperschaften oder öffentliche Anstalten über die Qualität dieser Leistungen oder die Einhaltung der Vertragsbedingungen, damit die Unternehmer zur Befriedigung ihrer Forderung gelangen können;
-- 14. Waagzettel, solange davon kein amtlicher Gebrauch
-durch Verwendung als Beilage gemacht wird;
+- 12. Klauseln, die auf Grund besonderer Rechtsvorschriften einzelnen Urkunden der Kontrolle wegen oder zur Beglaubigung amtlich beigefügt werden müssen;
+- 13. Zeugnisse über vertragsmäßige Leistungen an Gebietskörperschaften oder öffentliche Anstalten über die Qualität dieser Leistungen oder die Einhaltung der Vertragsbedingungen, damit die Unternehmer zur Befriedigung ihrer Forderung gelangen können;
+- 14. Waagzettel, solange davon kein amtlicher Gebrauch durch Verwendung als Beilage gemacht wird;
 - 15. Auszüge aus Tauf-, Geburts-, Trauungs- und Sterberegistern, dann Zeugnisse über Geburts-,
 Trauungs-, Todesfälle, um die im diplomatischen Wege von auswärtigen Behörden entweder durch die
 österreichischen Gesandtschaften im Ausland oder durch die fremden, hierlands anwesenden Gesandten angesucht wird, bei reziprokem Verfahren, solange sie im Auslande verwendet werden;
-- 16. Abstammungspapiere, die im Interesse der Landestierzucht für
-Zuchttiere zu erbringen sind;
+- 16. Abstammungspapiere, die im Interesse der Landestierzucht für Zuchttiere zu erbringen sind;
 - 17. Zeugnisse der Reisenden in Bergführerbüchern und in Trägerlegitimationen;
-- 18. Ursprungszeugnisse sowie auf Handelsrechnungen angebrachte
-Vidierungsvermerke, die von in- oder ausländischen Einfuhrbehörden bei der Eingangsabfertigung von Waren verlangt werden;
+- 18. Ursprungszeugnisse sowie auf Handelsrechnungen angebrachte Vidierungsvermerke, die von in- oder ausländischen Einfuhrbehörden bei der Eingangsabfertigung von Waren verlangt werden;
 - 19. Bestätigungen zum Nachweis, daß im Zollverfahren eine Gesamtsicherheit oder eine Befreiung von der Sicherheitsleistung bewilligt worden ist;
-- 20. An- und Abmeldevermerke, die von den Meldebehörden anläßlich
-der An- oder Abmeldung auf den Meldezetteln angebracht werden;
+- 20. An- und Abmeldevermerke, die von den Meldebehörden anläßlich der An- oder Abmeldung auf den Meldezetteln angebracht werden;
 - 21. Kursbesuchsbestätigungen, die von juristischen Personen im Sinne des § 4 des Bundesgesetzes über die Förderung der Erwachsenenbildung und des Volksbüchereiwesens aus Bundesmitteln, BGBl. Nr. 171/1973, ausgestellt werden;
-- 22. Zeugnisse, die von gemäß § 40a KFG 1967, BGBl. Nr. 267, in der
-jeweils geltenden Fassung, eingerichteten Zulassungsstellen in Erfüllung der ihnen übertragenen Aufgaben ausgestellt werden;
-- 23. Verschlußanerkenntnisse, die auf Grund zollrechtlicher
-Vorschriften von den Zollbehörden ausgestellt oder anerkannt werden;
-- 24. Bescheinigungen in Angelegenheiten der Verordnung (EG)
-Nr. 939/97 der Kommission vom 26. Mai 1997 mit Durchführungsbestimmungen zur Verordnung (EG) Nr. 338/97 des Rates über den Schutz von Exemplaren wild lebender Tiere und Pflanzenarten durch Überwachung des Handels in der jeweils geltenden Fassung.
+- 22. Zeugnisse, die von gemäß § 40a KFG 1967, BGBl. Nr. 267, in der jeweils geltenden Fassung, eingerichteten Zulassungsstellen in Erfüllung der ihnen übertragenen Aufgaben ausgestellt werden;
+- 23. Verschlußanerkenntnisse, die auf Grund zollrechtlicher Vorschriften von den Zollbehörden ausgestellt oder anerkannt werden;
+- 24. Bescheinigungen in Angelegenheiten der Verordnung (EG) Nr. 939/97 der Kommission vom 26. Mai 1997 mit Durchführungsbestimmungen zur Verordnung (EG) Nr. 338/97 des Rates über den Schutz von Exemplaren wild lebender Tiere und Pflanzenarten durch Überwachung des Handels in der jeweils geltenden Fassung.
 (Anm.: Tarifpost 15)
 - 15. Zulassungsscheine und Überstellungsfahrtscheine (§§ 41 und 46 KFG, BGBl. Nr. 267, in der jeweils geltenden Fassung)
 (1) Bescheinigungen, die von einer gemäß § 40a KFG 1967, BGBl.
@@ -1068,7 +1034,7 @@ Wechsel
 (4) Bescheide, mit denen die Bewilligung zur Selbstberechnung der Hundertsatzgebühren gemäß § 3 Abs. 4 erteilt worden sind und die dem § 33 Tarifpost 5 in der Fassung des Bundesgesetzes BGBl. I Nr. 28/1999 entgegenstehen, verlieren insoweit mit dessen Inkrafttreten ihre Wirkung.
 
 ## § 37
-<!-- {"label":"§ 37","id":"NOR40007953","since":"2000-06-01","amended_by":"BGBl. I Nr. 29/2000"} -->
+<!-- {"label":"§ 37","id":"NOR40013789","since":"2000-12-30","amended_by":"BGBl. I Nr. 142/2000"} -->
 
 § 37. (1) § 14 TP 6 Abs. 5 Z 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 88/1997 tritt am 1. September 1997 in Kraft.
 (2) Die festen Gebührensätze, § 2 Z 3, § 4, § 5 Abs. 2, § 14 Tarifpost 1 Abs. 1 Z 1 und Abs. 3, Tarifpost 6 Abs. 3, Tarifpost 6 Abs. 5 Z 3, Z 4, Z 4a, Z 8, Z 14, Z 17, Z 19, Tarifpost 11 und Tarifpost 14 Abs. 2 Z 4, jeweils in der Fassung des Bundesgesetzes BGBl. I Nr. 130/1997, treten mit 1. Dezember 1997 in Kraft und sind auf alle Sachverhalte anzuwenden, die nach dem 30. November 1997 verwirklicht werden. § 14 Tarifpost 1 Abs. 4 in der Fassung vor dem Bundesgesetz BGBl. I Nr. 130/1997 ist auf Sachverhalte anzuwenden, die vor dem 1. Dezember 1997 verwirklicht wurden. Abweichend vom ersten Satz treten die Gebührensätze des § 14 Tarifpost 15 (Anm.: idF BGBl. I Nr. 103/1997) mit 1. März 1998 in Kraft und sind auf alle Sachverhalte anzuwenden, die nach dem 28. Februar 1998 verwirklicht werden. § 14 Tarifpost 6 Abs. 5 Z 22 tritt mit 1. März 1998 in Kraft und ersetzt Art. IV Z 1 des Bundesgesetzes, mit dem das Kraftfahrgesetz 1967 (19. KFG-Novelle), die 4. Kraftfahrgesetz-Novelle und das Gebührengesetz 1957 geändert werden, BGBl. I Nr. 103/1997.
@@ -1076,7 +1042,8 @@ Wechsel
 (4) §§ 3 Abs. 2 Z 1, 3 und 4; 9 Abs. 1; 14 Tarifpost 6 Abs. 5 Z 24, Tarifpost 8, 9 und 16, jeweils in der Fassung des Bundesgesetzes BGBl. I Nr. 92/1999, treten mit 1. Juli 1999 in Kraft und sind auf alle Sachverhalte anzuwenden, bei denen die Eingabe um Ausstellung der betreffenden Schrift oder um Vornahme der betreffenden Amtshandlung nach dem 30. Juni 1999 eingebracht wird. § 3 Abs. 2 Z 2 tritt mit 1. Jänner 2000 in Kraft. § 14 Tarifpost 9 Abs. 2 in der Fassung vor dem Bundesgesetz BGBl. I Nr. 92/1999 ist auf alle Sachverhalte anzuwenden, bei denen die Eingabe um Ausstellung der betreffenden Schrift oder um Vornahme der betreffenden Amtshandlung vor dem 1. Juli 1999 eingebracht wird.
 (5) § 16 Abs. 2 Z 1 sowie § 33 Tarifpost 21 Abs. 2 Z 4 in der Fassung des Bundesgesetzes BGBl. I Nr. 106/1999 treten mit 1. Jänner 2000 in Kraft und sind auf alle Sachverhalte anzuwenden, die nach dem 31. Dezember 1999 verwirklicht werden.
 (6) § 14 Tarifpost 9 Abs. 1, 2 und 5 sowie Tarifpost 16 Abs. 1 bis 3 und 5, jeweils in der Fassung des Bundesgesetzes BGBl. I Nr. 26/2000, treten mit 1. Juni 2000 in Kraft und sind auf alle Sachverhalte anzuwenden, bei denen die Eingabe um Ausstellung der betreffenden Schrift oder um Vornahme der betreffenden Amtshandlung nach dem 31. Mai 2000 eingebracht wird. § 14 Tarifpost 9 Abs. 1, 2 und 5 sowie Tarifpost 16 Abs. 1 bis 3 und 5, jeweils in der Fassung vor dem Bundesgesetz BGBl. I Nr. 26/2000, sind letztmalig auf Sachverhalte anzuwenden, bei denen die Eingabe um Ausstellung der betreffenden Schrift oder um Vornahme der betreffenden Amtshandlung vor dem 1. Juni 2000 eingebracht wird.
-(6) § 14 Tarifpost 6 Abs. 5 Z 26 und Tarifpost 14 Abs. 2 Z 24 treten mit 1. Juli 2000 in Kraft und sind auf alle Sachverhalte anzuwenden, in denen die Gebührenschuld nach dem 30. Juni 2000 entsteht.
+(7) § 14 Tarifpost 6 Abs. 5 Z 26 und Tarifpost 14 Abs. 2 Z 24 treten mit 1. Juli 2000 in Kraft und sind auf alle Sachverhalte anzuwenden, in denen die Gebührenschuld nach dem 30. Juni 2000 entsteht.
+(8) § 14 Tarifpost 6 Abs. 5 Z 11 und Tarifpost 14 Abs. 2 Z 6 in der Fassung des Bundesgesetzes BGBl. I Nr. 142/2000 ist auf alle Sachverhalte anzuwenden, in denen die Gebührenschuld nach dem 31. Dezember 2000 entsteht. § 14 Tarifpost 6 Abs. 5 Z 11 und Tarifpost 14 Abs. 2 Z 6 in der Fassung vor dem Bundesgesetz BGBl. I Nr. 142/2000 ist auf alle Sachverhalte anzuwenden, in denen die Gebührenschuld vor dem 1. Jänner 2001 entsteht.
 
 ## § 38
 <!-- {"label":"§ 38","id":"NOR12042983","since":"1957-12-20"} -->
