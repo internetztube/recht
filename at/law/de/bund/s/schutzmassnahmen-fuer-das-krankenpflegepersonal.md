@@ -36,6 +36,15 @@ language_status: "official"
 **Artikel IV**
 (Anm.: Änderung des Arbeitsverfassungsgesetzes, BGBl. Nr. 22/1974)
 
+## Art. 5 § 1
+<!-- {"label":"Art. 5 § 1","id":"NOR12106402","since":"1993-01-01","amended_by":"BGBl. Nr. 662/1992"} -->
+
+**Artikel V**
+**Schutzmaßnahmen für das Krankenpflegepersonal**
+§ 1 (Anm.: richtig: § 1.) Art. V gilt für Arbeitnehmer, die
+- 1. in Krankenanstalten (Heil- und Pflegeanstalten) im Sinne des § 2 Abs. 1 Z 1 bis 6 des Krankenanstaltengesetzes, BGBl. Nr. 1/1957 in der geltenden Fassung oder in Pflegestationen von Pflegeheimen beschäftigt sind,
+- 2. Nachtschwerarbeit im Sinne des § 2 leisten.
+
 ## Art. 5 § 2
 <!-- {"label":"Art. 5 § 2","id":"NOR12106329","since":"1993-01-01"} -->
 
