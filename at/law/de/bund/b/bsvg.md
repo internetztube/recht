@@ -2054,6 +2054,20 @@ In den Fällen der Z 1 bis 4 sowie im Zusammenhang mit der körpergerechten Anpa
 **Übertragung der Durchführung von beruflichen Maßnahmen der Rehabilitation**
 § 149. Der Versicherungsträger kann die Durchführung von beruflichen Maßnahmen der Rehabilitation dem Arbeitsmarktservice übertragen. Er hat dem Arbeitsmarktservice die ausgewiesenen tatsächlichen Kosten soweit zu ersetzen, als sie über das hinausgehen, was dieses an Leistungen gewährt hätte, wäre ein Begehren auf derartige Maßnahmen gestellt worden.
 
+## § 149a
+<!-- {"label":"§ 149a","id":"NOR40080832","since":"1999-01-01","amended_by":"BGBl. I Nr. 131/2006"} -->
+
+**Soziale Maßnahmen der Rehabilitation**
+§ 149a. (1) Die sozialen Maßnahmen der Rehabilitation umfassen solche Leistungen, die über die Unfallheilbehandlung und die beruflichen Maßnahmen der Rehabilitation hinaus geeignet sind, zur Erreichung des im § 148 angestrebten Zieles beizutragen.
+(2) Als Maßnahmen im Sinne des Abs. 1 kann der Versicherungsträger unter Bedachtnahme auf die wirtschaftlichen Verhältnisse des Versehrten insbesondere gewähren:
+- 1. einem Versehrten einen Zuschuß und (oder) ein Darlehen zur Adaptierung der von ihm bewohnten oder zu bewohnenden Räumlichkeiten, durch die ihm deren Benutzung erleichtert oder ermöglicht wird;
+- 2. einem Versehrten, dem auf Grund seiner Behinderung die Benützung eines öffentlichen Verkehrsmittels nicht zumutbar ist,
+  - a) einen Zuschuß zu den Kosten für die Erlangung der Lenkerbefugnis,
+  - b) einen Zuschuß und (oder) ein Darlehen zum Ankauf bzw. zur Adaptierung eines Personenkraftwagens.
+(3) Als Maßnahme im Sinne des Abs. 1 kann der Versicherungsträger auch den Versehrtensport, wenn er in Gruppen und unter ärztlicher Betreuung ausgeübt wird, durch die Gewährung von Zuschüssen an die in Betracht kommenden Einrichtungen gegen Nachweis der widmungsgemäßen Verwendung fördern.
+(4) Als Maßnahme im Sinne des Abs. 1 kann der Versicherungsträger überdies durch die Gewährung von Zuschüssen an die in Betracht kommenden Einrichtungen einer Gemeinde, einer Gebietskörperschaft, des Arbeitsmarktservice, eines Bundessozialamtes sowie eines Sozialversicherungsträgers die Beschäftigung des Versehrten in einem Integrativen Betrieb und in einer Einrichtung der Beschäftigungstherapie fördern.
+(5) Mittel der Unfallversicherung können auch zur Förderung und Unterstützung von gemeinnützigen Einrichtungen, die die Förderung der wirtschaftlichen, sozialen und kulturellen Interessen von Behinderten zum Ziele haben, verwendet werden.
+
 ## § 149b
 <!-- {"label":"§ 149b","id":"NOR40006228","since":"1999-01-01","amended_by":"BGBl. I Nr. 140/1998"} -->
 
@@ -2279,6 +2293,20 @@ gemäß BGBl. II Nr. 421/2000 für 2001: 80 S)
 - 1. die berufliche Ausbildung zur Wiedergewinnung oder Erhöhung der Erwerbsfähigkeit und, insoweit der Behinderte in der Ausübung seines Berufes oder eines Berufes, der ihm zugemutet werden kann, wesentlich beeinträchtigt ist, die Ausbildung für einen neuen Beruf. Die berufliche Ausbildung wird so lange gewährt, als durch sie die Erreichung des angestrebten Zieles (§ 150 Abs. 3) zu erwarten ist;
 - 2. die Gewährung von Darlehen und/oder sonstigen Hilfsmaßnahmen zur Ermöglichung der Fortsetzung der Erwerbstätigkeit;
 - 3. die Hilfe zur Erlangung einer Arbeitsstelle oder einer anderen Erwerbsmöglichkeit.
+
+## § 154
+<!-- {"label":"§ 154","id":"NOR40080834","since":"1999-01-01","amended_by":"BGBl. I Nr. 131/2006"} -->
+
+**Soziale Maßnahmen**
+§ 154. (1) Die sozialen Maßnahmen der Rehabilitation umfassen solche Leistungen, die über die medizinischen und beruflichen Maßnahmen der Rehabilitation hinaus geeignet sind, zur Erreichung des im § 150 Abs. 3 angestrebten Zieles beizutragen.
+(2) Als Maßnahmen im Sinne des Abs. 1 kann der Versicherungsträger unter Bedachtnahme auf die wirtschaftlichen Verhältnisse des Behinderten insbesondere gewähren:
+- 1. einem Behinderten ein Darlehen zur Adaptierung der von ihm bewohnten oder zu bewohnenden Räumlichkeiten, durch die ihm deren Benutzung erleichtert oder ermöglicht wird;
+- 2. einem Behinderten, dem auf Grund seiner Behinderung die Benutzung eines öffentlichen Verkehrsmittels nicht zumutbar ist,
+  - a) einen Zuschuß zu den Kosten für die Erlangung der Lenkerbefugnis,
+  - b) ein Darlehen zum Ankauf bzw. zur Adaptierung eines Personenkraftwagens.
+(3) Als Maßnahme im Sinne des Abs. 1 kann der Versicherungsträger auch den Versehrtensport, wenn er in Gruppen und unter ärztlicher Betreuung ausgeübt wird, durch die Gewährung von Zuschüssen an die in Frage kommenden Einrichtungen gegen Nachweis der widmungsgemäßen Verwendung fördern.
+(4) Als Maßnahme im Sinne des Abs. 1 kann der Versicherungsträger überdies durch die Gewährung von Zuschüssen an die in Betracht kommenden Einrichtungen einer Gemeinde, einer Gebietskörperschaft, einer Landesgeschäftsstelle des Arbeitsmarktservice, eines Bundesamtes für Soziales und Behindertenwesen, eines Sozialversicherungsträgers sowie einer gesetzlichen beruflichen Vertretung der Dienstgeber und Dienstnehmer die Beschäftigung des Behinderten in einem Integrativen Betrieb und in einer Einrichtung der Beschäftigungstherapie fördern.
+(5) Mittel der Pensionsversicherung können auch zur Förderung und Unterstützung von gemeinnützigen Einrichtungen, die die Förderung der wirtschaftlichen, sozialen und kulturellen Interessen von Sozialversicherten zum Ziele haben, mit der Maßgabe verwendet werden, daß der Versicherungsträger für diese Zwecke in jedem Geschäftsjahr bis zu 0,005 vT der Erträge an Versicherungsbeiträgen aufwenden kann.
 
 ## § 155
 <!-- {"label":"§ 155","id":"NOR40006252","since":"1996-07-01","amended_by":"BGBl. Nr. 201/1996"} -->
