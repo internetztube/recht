@@ -134,7 +134,7 @@ Dienstverhinderung
 (5) Wird ein in Abs. 2 genannter Aufenthalt nach einem Arbeitsunfall oder einer Berufskrankheit bewilligt oder angeordnet, so richtet sich der Anspruch nach Abs. 4.
 
 ## § 14a
-<!-- {"label":"§ 14a","id":"NOR12096151","since":"1974-09-01","amended_by":"BGBl. Nr. 399/1974"} -->
+<!-- {"label":"§ 14a","id":"NOR40009483","since":"2000-07-01","amended_by":"BGBl. I Nr. 44/2000"} -->
 
 § 14a. Die Bestimmungen des Artikels I, Abschnitt 1, § 2 Abs. 3, 5 zweiter Satz und 7, der §§ 3, 4, 5, 6 und 7 sowie Abschnitt 2 Entgeltfortzahlungsgesetz (EFZG) sind anzuwenden.
 
@@ -281,7 +281,7 @@ Dienstverhinderung
 (3) Dienstwohnungen in Gebäuden, für die die Baubewilligung nach dem Inkrafttreten des Bundesgesetzes vom 23. Jänner 1957, BGBl. Nr. 27, das ist der 1. April 1957, erteilt wurden, oder Dienstwohnungen in Gebäuden, in denen nach diesem Zeitpunkt ein Hausbesorgerposten neu geschaffen wurde, haben aus mindestens einem Wohn- und einem Kochraum zu bestehen.
 
 ## § 31
-<!-- {"label":"§ 31","id":"NOR12096169","since":"1992-12-30","amended_by":"BGBl. Nr. 833/1992"} -->
+<!-- {"label":"§ 31","id":"NOR40008282","since":"2000-07-01","amended_by":"BGBl. I Nr. 36/2000"} -->
 
 Schlußbestimmungen
 § 31. (1) Dieses Bundesgesetz tritt am 1. Juli 1970 in Kraft.
@@ -292,3 +292,4 @@ Schlußbestimmungen
 - b) das Bundesgesetz vom 16. Dezember 1964, BGBl. Nr. 308, mit dem die Hausbesorgerordnung 1957 neuerlich abgeändert wird, und
 - c) die auf Grund des § 7 Abs. 2 bis 5 und des § 24 Abs. 2 der Hausbesorgerordnung 1957 erlassenen Verordnungen der Landeshauptleute.
 (4) Mit der Vollziehung dieses Bundesgesetzes ist hinsichtlich der §§ 22 und 23 mit Ausnahme des Abs. 5 erster Satz und § 24 Abs. 4 der Bundesminister für Justiz, im übrigen der Bundesminister für soziale Verwaltung betraut.
+(5) Dieses Bundesgesetz ist auf Dienstverhältnisse, die nach dem 30. Juni 2000 abgeschlossen werden, nicht mehr anzuwenden. Es ist jedoch einschließlich künftiger Änderungen weiterhin auf Dienstverhältnisse anzuwenden, die vor dem 1. Juli 2000 abgeschlossen wurden.
