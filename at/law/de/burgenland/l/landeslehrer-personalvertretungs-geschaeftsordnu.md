@@ -23,10 +23,10 @@ language_status: "official"
 (2) Ohne Einhaltung der im Abs. 1 genannten Frist oder mündlich (telefonisch) einberufene Sitzungen des Personalvertretungsausschusses gelten als ordnungsgemäß einberufen, wenn der Einberufung sämtliche Ausschußmitglieder Folge leisten oder die Abwesenden die Zustimmung zur Abhaltung der Sitzung nachweisbar erklärt haben.
 
 ## § 2
-<!-- {"label":"§ 2","id":"LBG12006050","since":"1969-12-13"} -->
+<!-- {"label":"§ 2","id":"LBG40010258","since":"1996-04-13","amended_by":"LGBl. Nr. 37/1996"} -->
 
 **§ 2**
-Das Verlangen der Mitglieder eines Personalvertretungsausschusses, diesen Ausschuß einzuberufen (§ 22 Abs. 2 zweiter Satz des Bundes-Personalvertretungsgesetzes), ist schriftlich an den Obmann des Ausschusses zu richten.
+Das Verlangen der Mitglieder eines Personalvertretungsausschusses, diesen Ausschuß einzuberufen (§ 22 Abs. 2 zweiter Satz des Bundes-Personalvertretungsgesetzes), ist schriftlich an den Vorsitzenden des Ausschusses zu richten.
 
 ## § 3
 <!-- {"label":"§ 3","id":"LBG12001357","since":"1969-12-13"} -->
@@ -36,11 +36,11 @@ Das Verlangen der Mitglieder eines Personalvertretungsausschusses, diesen Aussch
 Ist ein Personalvertretungsausschuß zur Zeit, für die er einberufen wurde, nicht beschlußfähig (§ 22 Abs. 4 des Bundes-Personalvertretungsgesetzes), so kann die Sitzung des Ausschusses innerhalb einer Stunde nach der festgesetzten Zeit eröffnet werden, wenn in diesem Zeitpunkt die zur Beschlußfähigkeit erforderliche Anzahl von Mitgliedern anwesend ist.
 
 ## § 4
-<!-- {"label":"§ 4","id":"LBG12006051","since":"1969-12-13"} -->
+<!-- {"label":"§ 4","id":"LBG40010259","since":"1996-04-13","amended_by":"LGBl. Nr. 37/1996"} -->
 
 **Vorsitz**
 **§ 4**
-In Sitzungen des Personalvertretungsausschusses führt der Obmann dieses Ausschusses und im Falle seiner Verhinderung der Stellvertreter den Vorsitz. Ist weder der Obmann noch einer seiner Stellvertreter anwesend, so hat der Ausschuß unter der Leitung des ältesten anwesenden Mitgliedes für die betreffende Sitzung einen Vorsitzenden zu bestimmen. Kommt eine solche Wahl nicht zustande, so führt den Vorsitz das an Lebensjahren älteste anwesende Mitglied des Ausschusses.
+In Sitzungen des Personalvertretungsausschusses führt der Vorsitzende dieses Ausschusses und im Falle seiner Verhinderung der Stellvertreter den Vorsitz. Ist weder der Vorsitzende noch einer seiner Stellvertreter anwesend, so hat der Ausschuß unter der Leitung des ältesten anwesenden Mitgliedes für die betreffende Sitzung einen Vorsitzenden zu bestimmen. Kommt eine solche Wahl nicht zustande, so führt den Vorsitz das an Lebensjahren älteste anwesende Mitglied des Ausschusses.
 
 ## § 5
 <!-- {"label":"§ 5","id":"LBG12001358","since":"1969-12-13"} -->
@@ -85,13 +85,14 @@ Der Vorsitzende hat bei Behandlung der einzelnen Punkte der Tagesordnung dem Mit
 (2) Über den Antrag auf Schluß der Rednerliste ist sogleich, jedoch ohne Unterbrechung eines Redners, abzustimmen. Vor der Abstimmung ist die Rednerliste zu verlesen. Eine Debatte über den Antrag auf Schluß der Rednerliste ist unzulässig. § 8 Abs. 2 letzter Satz bleibt unberührt.
 
 ## § 11
-<!-- {"label":"§ 11","id":"LBG12006052","since":"1969-12-13"} -->
+<!-- {"label":"§ 11","id":"LBG40010260","since":"1996-04-13","amended_by":"LGBl. Nr. 37/1996"} -->
 
 **Abstimmung**
 **§ 11**
 (1) Die Abstimmung kann durch Handerheben oder geheim (Abgabe von Stimmzetteln) durchgeführt werden. Beschließt der Dienststellenausschuß keine geheime Abstimmung, so ist durch Handerheben abzustimmen. Die Abstimmung über den Ausschluß eines Mitgliedes des Personalvertretungsausschusses (§ 22 Abs. 3 des Bundes-Personalvertretungsgesetzes) hat jedenfalls geheim zu erfolgen.
 (2) Ein Stimmzettel ist ungültig, wenn aus ihm nicht hervorgeht, ob sich der Abstimmende für oder gegen den Antrag ausgesprochen hat. Über die Gültigkeit eines Stimmzettels entscheidet im Zweifelsfalle der Vorsitzende.
 (3) Eine Übertragung des Stimmrechtes auf ein anderes Mitglied des Personalvertretungsausschusses ist unzulässig.
+(4) Stimmenthaltung ist zulässig.
 
 ## § 12
 <!-- {"label":"§ 12","id":"LBG12001364","since":"1969-12-13"} -->
@@ -101,11 +102,11 @@ Der Vorsitzende hat bei Behandlung der einzelnen Punkte der Tagesordnung dem Mit
 (2) Eine Abstimmung über Angelegenheiten, die nicht Gegenstand der Tagesordnung sind, ist unzulässig.
 
 ## § 13
-<!-- {"label":"§ 13","id":"LBG12006053","since":"1969-12-13"} -->
+<!-- {"label":"§ 13","id":"LBG40010261","since":"1996-04-13","amended_by":"LGBl. Nr. 37/1996"} -->
 
 **§ 13**
 (1) Jeder Antrag ist vor der Abstimmung vom Schriftführer zu verlesen.
-(2) Bei Stimmengleichheit ist ein Beschluß nicht zustandegekommen.
+(2) Bei Stimmengleichheit ist die Meinung angenommen, für die der Vorsitzende gestimmt hat, sofern er der stimmenstärksten Wählergruppe angehört; andernfalls ist ein Beschluß nicht zustande gekommen.
 (3) Die Feststellung des Abstimmungsergebnisses obliegt dem Vorsitzenden.
 
 ## § 14
@@ -146,11 +147,11 @@ Der Vorsitzende hat bei Behandlung der einzelnen Punkte der Tagesordnung dem Mit
 (5) Die Protokolle und sonstigen Aufzeichnungen sind vom Schriftführer aufzubewahren und dem Nachfolger in der Funktion zu übergeben.
 
 ## § 17
-<!-- {"label":"§ 17","id":"LBG12006054","since":"1969-12-13"} -->
+<!-- {"label":"§ 17","id":"LBG40010262","since":"1996-04-13","amended_by":"LGBl. Nr. 37/1996"} -->
 
 **Ausfertigungen**
 **§ 17**
-(1) Schriftstücke, die namens des Personalvertretungsausschusses ausgefertigt werden, sind vom Obmann und im Falle seiner Verhinderung von seinem Stellvertreter zu unterzeichnen.
+(1) Schriftstücke, die namens des Personalvertretungsausschusses ausgefertigt werden, sind vom Vorsitzenden und im Falle seiner Verhinderung von seinem Stellvertreter zu unterzeichnen.
 (2) Beschlüsse des Personalvertretungsausschusses können vor der Genehmigung (§ 16 Abs. 3) des den Beschluß enthaltenden Protokolles ausgefertigt werden, wenn es der Personalvertretungsausschuß ausdrücklich beschließt.
 (3) Bei schriftlichen Ausfertigungen, die an mehr als zehn Adressaten ergehen, kann die Unterschrift auch durch Stempelaufdruck oder im Vervielfältigungswege beigesetzt sein; in einem solchen Falle muß die Urschrift jedenfalls eigenhändig unterschrieben sein.
 (4) Besitzt der Dienststellenausschuß einen Flach- oder Rundstempel, so sind sämtliche Ausfertigungen mit diesem zu versehen.
@@ -175,11 +176,11 @@ Der Vorsitzende hat bei Behandlung der einzelnen Punkte der Tagesordnung dem Mit
 Die erste Sitzung des Personalvertretungsausschusses (§ 22 Abs. 1 des Bundes-Personalvertretungsgesetzes) ist so anzuberaumen, daß an ihr möglichst alle Mitglieder des Ausschusses teilnehmen können.
 
 ## § 20
-<!-- {"label":"§ 20","id":"LBG12006055","since":"1969-12-13"} -->
+<!-- {"label":"§ 20","id":"LBG40010263","since":"1996-04-13","amended_by":"LGBl. Nr. 37/1996"} -->
 
 **§ 20**
 (1) Den Vorsitz in der ersten Sitzung des Personalvertretungsausschusses hat das Mitglied zu führen, das die Sitzung einberufen hat, im Falle seiner Verhinderung (§ 22 Abs. 3 des Bundes-Personalvertretungsgesetzes) das älteste anwesende Mitglied.
-(2) Unmittelbar nach der Wahl des Obmannes hat dieser den Vorsitz zu übernehmen.
+(2) Unmittelbar nach der Wahl des Vorsitzenden hat dieser den Vorsitz zu übernehmen.
 
 ## § 21
 <!-- {"label":"§ 21","id":"LBG12001370","since":"1969-12-13"} -->
@@ -202,13 +203,13 @@ Die erste Sitzung des Personalvertretungsausschusses (§ 22 Abs. 1 des Bundes-Pe
 (3) Die Vertrauensperson hat Aufzeichnungen über die von ihr gesetzten Handlungen zu führen sowie den Posteinlauf und die Durchschriften der schriftlichen Ausfertigungen zeitlich geordnet aufzubewahren. Diese Unterlagen sind dem Nachfolger in der Funktion zu übergeben.
 
 ## § 23
-<!-- {"label":"§ 23","id":"LBG12006056","since":"1969-12-13"} -->
+<!-- {"label":"§ 23","id":"LBG40010264","since":"1996-04-13","amended_by":"LGBl. Nr. 37/1996"} -->
 
 **Personalvertretung durch zwei Vertrauenspersonen**
 **§ 23**
-(1) Sind in einer Dienststelle zwei Vertrauenspersonen gewählt, so haben sie gemeinsam zu bestimmen, wer von ihnen die sonst dem Obmann des Dienststellenausschusses obliegenden Aufgaben wahrzunehmen hat.
+(1) Sind in einer Dienststelle zwei Vertrauenspersonen gewählt, so haben sie gemeinsam zu bestimmen, wer von ihnen die sonst dem Vorsitzenden des Dienststellenausschusses obliegenden Aufgaben wahrzunehmen hat.
 (2) Zur Beschlußfassung ist Meinungsübereinstimmung der beiden Vertrauenspersonen erforderlich.
-(3) Die Bestimmungen des § 22 Abs. 2 und 3 finden auf jene Vertrauensperson sinngemäße Anwendung, die gemäß Abs. 1 die sonst dem Obmann des Dienststellenausschusses obliegenden Aufgaben wahrzunehmen hat.
+(3) Die Bestimmungen des § 22 Abs. 2 und 3 finden auf jene Vertrauensperson sinngemäße Anwendung, die gemäß Abs. 1 die sonst dem Vorsitzenden des Dienststellenausschusses obliegenden Aufgaben wahrzunehmen hat.
 
 ## § 24
 <!-- {"label":"§ 24","id":"LBG12001372","since":"1969-12-13"} -->
@@ -222,18 +223,18 @@ Die erste Sitzung des Personalvertretungsausschusses (§ 22 Abs. 1 des Bundes-Pe
 (3) Die Tagesordnung hat jedenfalls die Punkte zu enthalten, derentwegen gemäß § 6 Abs. 2 des Bundes-Personalvertretungsgesetzes die Einberufung der Dienststellenversammlung verlangt wurde.
 
 ## § 25
-<!-- {"label":"§ 25","id":"LBG12006057","since":"1969-12-13"} -->
+<!-- {"label":"§ 25","id":"LBG40010265","since":"1996-04-13","amended_by":"LGBl. Nr. 37/1996"} -->
 
 **§ 25**
-Das Verlangen, die Dienststellenversammlung einzuberufen (§ 6 Abs. 2 des Bundes-Personalvertretungsgesetzes), ist schriftlich an den Obmann des Dienststellenausschusses zu richten.
+Das Verlangen, die Dienststellenversammlung einzuberufen (§ 6 Abs. 2 des Bundes-Personalvertretungsgesetzes), ist schriftlich an den Vorsitzenden des Dienststellenausschusses zu richten.
 
 ## § 26
-<!-- {"label":"§ 26","id":"LBG12006058","since":"1969-12-13"} -->
+<!-- {"label":"§ 26","id":"LBG40010266","since":"1996-04-13","amended_by":"LGBl. Nr. 37/1996"} -->
 
 **Vorsitz**
 **§ 26**
-(1) Sind sowohl der Obmann des Dienststellenausschusses als auch seine Stellvertreter verhindert, den Vorsitz in der Dienststellenversammlung zu führen, so hat das an Lebensjahren älteste anwesende Mitglied des Dienststellenausschusses den Vorsitz zu führen. Ist kein Mitglied des Dienststellenausschusses anwesend, so hat der an Lebensjahren älteste stimmberechtigte anwesende Bedienstete den Vorsitz in der Dienststellenversammlung zu führen.
-(2) Ist von zwei Vertrauenspersonen die nach § 23 Abs. 1 in Betracht kommende verhindert, den Vorsitz in der Dienststellenversammlung zu führen, so hat die andere Vertrauensperson den Vorsitz zu führen. Ist auch diese Vertrauensperson oder ist in Dienststellen mit nur einer Vertrauensperson diese Person verhindert, den Vorsitz in der Dienststellenversammlung zu führen, so hat der an Lebensjahren älteste stimmberechtigte anwesende Bedienstete den Vorsitz zu führen.
+(1) Sind sowohl der Vorsitzende des Dienststellenausschusses als auch seine Stellvertreter verhindert, den Vorsitz in der Dienststellenversammlung zu führen, so hat das an Lebensjahren älteste anwesende Mitglied des Dienststellenausschusses den Vorsitz zu führen. Ist kein Mitglied des Dienststellenausschusses anwesend, so hat der an Lebensjahren älteste stimmberechtigte anwesende Bedienstete den Vorsitz in der Dienststellenversammlung zu führen.
+(2) Ist von zwei Vertrauenspersonen die an Lebensjahren ältere Vertrauensperson (§ 6 Abs. 4 des Bundes-Personalvertretungsgesetzes) verhindert, den Vorsitz in der Dienststellenversammlung zu führen, so hat die andere Vertrauensperson den Vorsitz zu führen. Ist auch diese Vertrauensperson oder ist in Dienststellen mit nur einer Vertrauensperson diese Person verhindert, den Vorsitz in der Dienststellenversammlung zu führen, so hat der an Lebensjahren älteste stimmberechtigte anwesende Bedienstete den Vorsitz zu führen.
 
 ## § 27
 <!-- {"label":"§ 27","id":"LBG12001373","since":"1969-12-13"} -->
@@ -286,17 +287,17 @@ Auf die Geschäftsführung der Wahlausschüsse finden die Bestimmungen der Absch
 (2) Die Personalvertreter haben Anfragen der Bediensteten zu beantworten oder ihrem Personalvertretungsausschuß weiterzugeben. Über Wünsche, Beschwerden, Anzeigen und Anregungen der Bediensteten haben die Personalvertreter jedenfalls dem Ausschuß, dem sie angehören, zu berichten, sofern dies vom Bediensteten verlangt wird.
 
 ## § 32
-<!-- {"label":"§ 32","id":"LBG40010269","since":"1987-03-19","amended_by":"LGBl. Nr. 22/1987"} -->
+<!-- {"label":"§ 32","id":"LBG40010268","since":"1996-04-13","amended_by":"LGBl. Nr. 37/1996"} -->
 
 **Abschnitt VI**
 **Wechsel der Ausschußfunktionäre**
 **§ 32**
-(1) Die Wahl der Ausschußfunktionäre (Obmann, Stellvertreter des Obmannes und Schriftführer) erfolgt für die Tätigkeitsdauer des Personalvertretungsausschusses.
+(1) Die Wahl der Ausschußfunktionäre (Vorsitzender, Stellvertreter des Vorsitzenden und Schriftführer) erfolgt für die Tätigkeitsdauer des Personalvertretungsausschusses.
 (2) Wird ein Ausschußfunktionär durch Beschluß des Personalvertretungsausschusses seiner Funktion enthoben, so ist gleichzeitig ein neuer Funktionär zu wählen.
 (3) Im Falle des Verzichtes auf die Funktion im Ausschuß sowie in den Fällen des Ruhens (§ 21 Abs. 1 und 2 des Bundes-Personalvertretungsgesetzes) und des Erlöschens (§ 21 Abs. 3 des Bundes-Personalvertretungsgesetzes) der Mitgliedschaft des Funktionärs zum Ausschuß hat der Personalvertretungsausschuß unverzüglich durch Wahl für einen Nachfolger in der Funktion zu sorgen.
 
 ## § 33
-<!-- {"label":"§ 33","id":"LBG40010271","since":"1987-03-19","amended_by":"LGBl. Nr. 22/1987"} -->
+<!-- {"label":"§ 33","id":"LBG12006060","since":"1996-04-13","amended_by":"LGBl. Nr. 37/1996"} -->
 
 **Abschnitt VII**
 **Wahrung der Zuständigkeit**
