@@ -38,6 +38,19 @@ Vereinbarungen, wodurch die Haftung unter das in den §§ 1 und 2 genannte Maß 
 (1) Dieses Gesetz tritt mit dem Beginne des vierzehnten auf seine Kundmachung folgenden Tages in Kraft. Es gilt nur für die nach seinem Inkrafttreten eingebrachten Sachen.
 (2) Mit dem Vollzuge dieses Gesetzes ist der Bundesminister für Justiz betraut; er ist ermächtigt, mit Zustimmung des Hauptausschusses des Nationalrates im Verordnungswege die in diesem Gesetz aufgestellten Höchstbeträge herabzusetzen oder zu erhöhen und den Zeitpunkt festzusetzen, mit dem dieses Gesetz außer Wirksamkeit tritt.
 
+## Art. 32
+<!-- {"label":"Art. 32","id":"NOR12161814","since":"1998-01-01"} -->
+
+**Artikel XXXII**
+**Inkrafttreten, Aufhebung eines Gesetzes, Übergangsbestimmungen**
+**(Anm.: aus BGBl. I Nr. 140/1997 zu § 1, BGBl. Nr. 638/1921)**
+(Anm.: Z 1 Inkrafttretensbestimmung)
+(Anm.: Z 2 Außerkrafttretensbestimmung)
+(Anm.: Z 3 ÜR zu einem anderen Artikel der Sammelnovelle BGBl. I Nr. 140/1997)
+(Anm.: Z 4 ÜR zu anderen Artikeln der Sammelnovelle BGBl. I Nr. 140/1997)
+- 5. Die Art. I Z 4 (§ 970a ABGB), IV (Reichshaftpflichtgesetz), X (Bundesgesetz über die Haftung der Gastwirte und anderer Unternehmer), XIV (EKHG), XVI (Atomhaftpflichtgesetz) und XX (Rohrleitungsgesetz) sind auf Schadensereignisse anzuwenden, die sich nach dem 30. Juni 1998 ereignet haben.
+(Anm.: Z 6 – 20 ÜR zu anderen Artikeln der Sammelnovelle BGBl. I Nr. 140/1997)
+
 ## Art. 41
 <!-- {"label":"Art. 41","id":"NOR12161812","since":"1989-08-01"} -->
 
