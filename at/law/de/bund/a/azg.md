@@ -761,7 +761,7 @@ Bezugnahme auf Richtlinien
 (3) Die Normen der kollektiven Rechtsgestaltung im Sinne des § 12a Abs. 5 sind längstens bis zum Ablauf des 31. Dezember 2002 zu erlassen oder anzupassen.
 
 ## § 33
-<!-- {"label":"§ 33","id":"NOR40051224","since":"2004-04-28","amended_by":"BGBl. I Nr. 30/2004"} -->
+<!-- {"label":"§ 33","id":"NOR40052748","since":"2004-06-23","amended_by":"BGBl. I Nr. 64/2004"} -->
 
 **Inkrafttreten und Vollziehung**
 § 33. (1) Dieses Bundesgesetz tritt, soweit im folgenden nicht anderes bestimmt wird, am 5. Jänner 1970 in Kraft.
@@ -780,6 +780,7 @@ Bezugnahme auf Richtlinien
 (1m) § 1 Abs. 2 Z 5 lit. b in der Fassung des Bundesgesetzes BGBl. I Nr. 162/2001 tritt mit 1. Jänner 2002 in Kraft.
 (1n) § 12a, § 12b, § 12c, § 12d, § 14 Abs. 3, § 19a Abs. 5 und 8, § 20 Abs. 1, § 23, § 24, § 25 Abs. 1, § 28 Abs. 1 sowie § 32c Abs. 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 122/2002 treten mit 1. August 2002 in Kraft.
 (1o) § 18 Abs. 1, 4 und 5, § 18a, § 18b, § 18c, § 18d, § 20 Abs. 1, § 23, § 28 Abs. 1 Z 2, 3 und 4, sowie § 32 in der Fassung des Bundesgesetzes BGBl. I Nr. 30/2004 treten mit 1. Mai 2004 in Kraft.
+(1p) § 19d Abs. 8 in der Fassung des Bundesgesetzes BGBl. I Nr. 64/2004 tritt mit 1. Juli 2004 in Kraft.
 (2) Die Bestimmung des § 12 Abs. 3 betreffend die ununterbrochene Wochenruhe tritt mit der gemäß § 12 Abs. 4 zu erlassenden Verordnung in Kraft.
 (Anm.: Abs. 3 aufgehoben durch BGBl. I Nr. 46/1997)
 (4) Mit der Vollziehung dieses Bundesgesetzes sind betraut:
