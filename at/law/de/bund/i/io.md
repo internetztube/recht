@@ -2728,18 +2728,12 @@ setzt voraus, dass sie für Österreich in einem Verfahren nach den §§82 bis 8
 (2) Art. I Z 2 (§ 75 Abs. 1 KO), Z 3 (§ 76 KO), Z 7 (§ 114a Abs. 3 KO), Z 8 lit. b (§ 114b Abs. 2 KO), Z 13 (§ 139 Abs. 2 KO), Z 15 (§ 152 Abs. 2 KO), Z 18 (§ 168 KO), Art. II Z 1 (§ 2 Abs. 2 AO), Z 2 (§ 5 Abs. 1 AO), Z 3 (§ 20c Abs. 3 AO), Z 7 (§ 49 Abs. 2 AO) treten mit 1. Jänner 2000 in Kraft. Soweit die geänderten Bestimmungen Zustellungen an die Finanzprokuratur vorsehen und diese in Schuldenregulierungsverfahren vorzunehmen sind, tritt der Entfall dieser Zustellungen bereits mit 1. Mai 1999 in Kraft.
 
 ## Art. 6
-<!-- {"label":"Art. 6","id":"NOR40045690","since":"2003-10-29"} -->
+<!-- {"label":"Art. 6","id":"NOR40059873","since":"2004-12-31"} -->
 
 **Artikel VI**
-**In-Kraft-Tretens- und Übergangsbestimmungen**
-**(Anm.: aus BGBl. I Nr. 92/2003, zu den §§ 12b, 18a, 26a, 32, 57a, 67, 69, 70, 96, 141, 154 und 190, RGBl. Nr. 337/1914)**
-(1) Art. II bis V treten mit 1. Jänner 2004 in Kraft.
-(2) Art. II und III dieses Bundesgesetzes sind, soweit die folgenden Absätze nichts anderes bestimmen, auf Verfahren (Konkurs, Anschlusskonkurs, Ausgleichsverfahren) anzuwenden, die nach dem 31. Dezember 2003 eröffnet werden. Wird der Konkurs wieder aufgenommen (§ 158 Abs. 2 KO), so ist der Tag des Wiederaufnahmebeschlusses maßgebend.
-(3) § 12b KO in der Fassung des Art. II sowie § 12b AO in der Fassung des Art. III sind bei Leistungen, die vor dem 1. Jänner 2004 erbracht wurden, nur dann anzuwenden, soweit die Leistungen nach den bis zum In-Kraft-Treten dieses Bundesgesetzes geltenden Regeln des Eigenkapitalersatzrechts Eigenkapital ersetzend sind.
-(4) § 26a KO und § 20f AO sind auf Leistungen anzuwenden, die nach dem 31. Dezember 2003 erbracht werden.
-(5) § 32 Abs. 2 KO in der Fassung des Art. II ist auf Rechtshandlungen anzuwenden, die nach dem In-Kraft-Treten vorgenommen werden.
-(6) § 67 Abs. 3 und § 70 Abs. 1 KO in der Fassung des Art. II sind auf Anträge auf Konkurseröffnung, die nach dem 31. Dezember 2003 bei Gericht einlangen, anzuwenden.
-(7) § 21 URG in der Fassung des Art. IV ist auf Reorganisationsverfahren anzuwenden, die nach dem 31. Dezember 2003 eingeleitet werden.
+**Übergangsbestimmung**
+**(Anm.: aus BGBl. I Nr. 152/2004, zu den §§ 77a und 174a, RGBl. Nr. 337/1914)**
+Die durch dieses Bundesgesetz geänderten Strafbestimmungen sind in Strafsachen nicht anzuwenden, in denen vor ihrem In-Kraft-Treten das Urteil in erster Instanz gefällt worden ist. Nach Aufhebung eines Urteils infolge Nichtigkeitsbeschwerde, Berufung, Wiederaufnahme oder Erneuerung des Strafverfahrens oder infolge eines Einspruches ist jedoch im Sinne der §§ 1, 61 StGB vorzugehen.
 
 ## Art. 6 § 1
 <!-- {"label":"Art. 6 § 1","id":"NOR40041896","since":"2003-06-14"} -->
