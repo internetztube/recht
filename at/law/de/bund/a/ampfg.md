@@ -85,9 +85,9 @@ Einhebung des Arbeitslosenversicherungsbeitrages
 (4) Der Bundesminister für Arbeit und Soziales kann durch Beauftragte bei den Trägern der Krankenversicherung in alle Aufzeichnungen Einsicht nehmen, die sich auf die Standesführung der Arbeitslosenversicherten und die Gebarung mit den Arbeitslosenversicherungsbeiträgen beziehen.
 
 ## § 5a
-<!-- {"label":"§ 5a","id":"NOR40011365","since":"2000-10-01","amended_by":"BGBl. I Nr. 101/2000"} -->
+<!-- {"label":"§ 5a","id":"NOR40017950","since":"2001-04-18","amended_by":"BGBl. I Nr. 33/2001"} -->
 
-Arbeitslosenversicherungsbeitrag bei Einstellung Älterer
+**Arbeitslosenversicherungsbeitrag bei Einstellung Älterer**
 § 5a. (1) Stellt ein Dienstgeber eine Person, die das 50. Lebensjahr vollendet oder überschritten hat, ein, so entfällt für diese Person der Dienstgeberbeitrag zur Arbeitslosenversicherung (§ 2 Abs. 1 bis 3).
 (2) Ein Entfall gemäß Abs. 1 tritt nicht ein, wenn
 - 1. die eingestellte Person bereits beim selben Dienstgeber beschäftigt war, es sei denn, der Zeitpunkt der Beendigung des vorangegangenen Dienstverhältnisses im Sinne des § 11 ASVG liegt mehr als drei Jahre vor der Einstellung zurück, oder
@@ -95,9 +95,9 @@ Arbeitslosenversicherungsbeitrag bei Einstellung Älterer
 - 3. das Dienstverhältnis nicht für die Dauer von mindestens einem Monat vereinbart wird oder die eingestellte Person nicht mindestens einen Monat lang durchlaufend arbeitslosenversicherungspflichtig beschäftigt wird.
 
 ## § 5b
-<!-- {"label":"§ 5b","id":"NOR40011366","since":"2000-10-01","amended_by":"BGBl. I Nr. 101/2000"} -->
+<!-- {"label":"§ 5b","id":"NOR40017951","since":"2001-04-18","amended_by":"BGBl. I Nr. 33/2001"} -->
 
-Arbeitslosenversicherungsbeitrag bei Freisetzung Älterer
+**Arbeitslosenversicherungsbeitrag bei Freisetzung Älterer**
 § 5b. (1) Wird das Dienstverhältnis einer Person, die zum Beendigungszeitpunkt das 50. Lebensjahr vollendet oder überschritten hat, aufgelöst, so hat der Dienstgeber einen Beitrag zu entrichten, wenn das Dienstverhältnis mindestens zehn Jahre gedauert hat. Bei der Berechnung der Dauer des Dienstverhältnisses werden Unterbrechungen der Beschäftigung bis zu einem Jahr sowie die Zeit der Beschäftigung in einem anderen Unternehmen innerhalb eines Konzerns oder innerhalb einer Gesellschaft nach bürgerlichem Recht (zB ARGE) eingerechnet.
 (2) Die Beitragspflicht besteht nicht, wenn
 - 1. die Dienstnehmerin oder der Dienstnehmer
@@ -162,9 +162,9 @@ Vorschußpflichten und Abrechnung
 § 9. Mit der Vollziehung dieses Bundesgesetzes ist hinsichtlich § 3 Abs. 1 der Bundesminister für Arbeit und Soziales im Einvernehmen mit dem Bundesminister für Finanzen, hinsichtlich § 6 Abs. 2 der Bundesminister für Umwelt, Jugend und Familie, hinsichtlich der übrigen Bestimmungen der Bundesminister für Arbeit und Soziales betraut.
 
 ## § 10
-<!-- {"label":"§ 10","id":"NOR40013474","since":"2000-12-30","amended_by":"BGBl. I Nr. 142/2000"} -->
+<!-- {"label":"§ 10","id":"NOR40017952","since":"2001-04-18","amended_by":"BGBl. I Nr. 33/2001"} -->
 
-Inkrafttreten
+**Inkrafttreten**
 § 10. (1) Dieses Bundesgesetz tritt am 1. Jänner 1995 in Kraft.
 (2) § 1, § 6 und § 7 Abs. 1 in der Fassung des Bundesgesetzes BGBl. Nr. 297/1995 treten mit 1. Mai 1995 in Kraft.
 (3) § 1 Abs. 1, §§ 5a bis 5c und § 7 Abs. 1 in der Fassung des Bundesgesetzes BGBl. Nr. 153/1996 treten mit 1. April 1996 in Kraft.
@@ -180,12 +180,12 @@ Inkrafttreten
 (12) § 1 Abs. 1, § 5b Abs. 4 und § 5d in der Fassung des Bundesgesetzes BGBl. I Nr. 148/1998 treten mit 1. Oktober 1998 in Kraft.
 (13) § 1 Abs. 3 und § 5b Abs. 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 179/1999 treten mit 1. Jänner 2000 in Kraft.
 (14) § 1 Abs. 2 Z 12 bis 14 sowie § 6 Abs. 1, 7 letzter Satz und 8 letzter Satz in der Fassung des Bundesgesetzes BGBl. I Nr. 26/2000 treten mit 1. Juni 2000 in Kraft.
-(15) Die §§ 5a und 5b in der Fassung des Bundesgesetzes BGBl. I Nr. 101/2000 treten mit 1. Oktober 2000 in Kraft und gelten für die Begründung und für die Auflösung von Dienstverhältnissen nach dem 30. September 2000.
-(16) § 1 Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 101/2000 tritt mit 1. Oktober 2000 in Kraft.
+(15) Die §§ 5a und 5b in der Fassung des Bundesgesetzes BGBl. I Nr. 92/2000 treten mit 1. Oktober 2000 in Kraft und gelten für die Begründung und für die Auflösung von Dienstverhältnissen nach dem 30. September 2000.
+(16) § 1 Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 92/2000 tritt mit 1. Oktober 2000 in Kraft.
 (17) Die §§ 1, 6 und 7 in der Fassung des Bundesgesetzes BGBl. I Nr. 142/2000 treten mit 1. Jänner 2001 in Kraft.
 
 ## § 11
-<!-- {"label":"§ 11","id":"NOR40011368","since":"2000-08-25","amended_by":"BGBl. I Nr. 101/2000"} -->
+<!-- {"label":"§ 11","id":"NOR40017953","since":"2001-04-18","amended_by":"BGBl. I Nr. 33/2001"} -->
 
-Außerkrafttreten
+**Außerkrafttreten**
 § 11. § 5d in der Fassung des Bundesgesetzes BGBl. I Nr. 148/1998 tritt mit Ablauf des 30. September 2000 außer Kraft.
