@@ -25,20 +25,21 @@ Z 5 dieses Bundesgesetzes oder besonderer bundesgesetzlicher Regelungen berechti
 - 4. der Kauf von Schecks und Wechseln, insbesondere die Diskontierung von Wechseln (Diskontgeschäft);
 - 5. die Verwahrung und Verwaltung von Wertpapieren für andere (Depotgeschäft);
 - 6. die Ausgabe und Verwaltung von Zahlungsmitteln wie Kreditkarten und Reiseschecks;
-- 7. der Handel auf eigene Rechnung oder fremde Rechnung mit
-  - a) Geldmarktinstrumenten;
-  - b) ausländischen Zahlungsmitteln (Devisen- und Valutengeschäft);
-  - c) Optionen und Finanzterminkontrakten (Termin- und Optionsgeschäft);
-  - d) Wechselkurs- und Zinssatzinstrumenten;
+- 7. der Handel auf eigene oder fremde Rechnung mit
+  - a) ausländischen Zahlungsmitteln (Devisen- und Valutengeschäft);
+  - b) Geldmarktinstrumenten;
+  - c) Finanzterminkontrakten (Futures) einschließlich gleichwertigen Instrumenten mit Barzahlung und Kauf- und Verkaufsoptionen auf die in lit. a und d bis f genannten Instrumente einschließlich gleichwertigen Instrumenten mit Barzahlung (Termin- und Optionsgeschäft);
+  - d) Zinsterminkontrakten, Zinsausgleichsvereinbarungen (Forward Rate Agreements, FRA), Zins- und Devisenswaps sowie Swaps auf Substanzwerte oder auf Aktienindices („equity swaps“);
   - e) Wertpapieren (Effektengeschäft);
-  - f) von lit. a bis e abgeleiteten Instrumenten.
+  - f) von lit. b bis e abgeleiteten Instrumenten,
+sofern der Handel nicht für das Privatvermögen erfolgt.
 - 8. die Übernahme von Bürgschaften, Garantien und sonstigen Haftungen für andere, sofern die übernommene Verpflichtung auf Geldleistungen lautet (Garantiegeschäft);
 - 9. die Ausgabe von Pfandbriefen, Kommunalschuldverschreibungen und fundierten Bankschuldverschreibungen und die Veranlagung des Erlöses nach den hiefür geltenden besonderen Rechtsvorschriften (Wertpapieremissionsgeschäft);
 - 10. die Ausgabe anderer festverzinslicher Wertpapiere zur Veranlagung des Erlöses in anderen Bankgeschäften (sonstiges Wertpapieremissionsgeschäft);
-- 11. die Teilnahme an der Wertpapieremission Dritter und die diesbezüglichen Dienstleistungen (Loroemissionsgeschäft);
+- 11. die Teilnahme an der Emission Dritter eines oder mehrerer der in Z 7 lit. b bis f genannten Instrumente und die diesbezüglichen Dienstleistungen (Loroemissionsgeschäft);
 - 12. die Entgegennahme von Bauspareinlagen und die Vergabe von Bauspardarlehen nach dem Bausparkassengesetz (Bauspargeschäft);
-- 13. die Verwaltung von Kapitalanlagefonds nach dem Investmentfondsgesetz (Investmentgeschäft);
-- 14. die Errichtung oder Verwaltung von Beteiligungsfonds nach dem Beteiligungsfondsgesetz (Beteiligungsfondsgeschäft);
+- 13. die Verwaltung von Kapitalanlagefonds nach dem Investmentfondsgesetz - InvFG 1993, BGBl. Nr. 532/1993 Art. II (Investmentgeschäft);
+- 14. die Errichtung oder Verwaltung von Beteiligungsfonds nach dem Beteiligungsfondsgesetz, BGBl. Nr. 111/1982 (Beteiligungsfondsgeschäft);
 - 15. das Finanzierungsgeschäft durch Erwerb von Anteilsrechten und deren Weiterveräußerung (Kapitalfinanzierungsgeschäft);
 - 16. der Ankauf von Forderungen aus Warenlieferungen oder Dienstleistungen, die Übernahme des Risikos der Einbringlichkeit solcher Forderungen - ausgenommen die Kreditversicherung - und im Zusammenhang damit der Einzug solcher Forderungen (Factoringgeschäft);
 - 17. der Betrieb von Geldmaklergeschäften im Interbankenmarkt;
@@ -47,14 +48,18 @@ Z 5 dieses Bundesgesetzes oder besonderer bundesgesetzlicher Regelungen berechti
   - b) Z 3, ausgenommen die im Rahmen des Gewerbes der Immobilienmakler einschließlich der Personalkreditvermittler vorgenommene Vermittlung von Hypothekardarlehen und Personalkrediten;
   - c) Z 7 lit. b, soweit diese das Devisengeschäft betrifft;
   - d) Z 8.
+- 19. die Erbringung folgender Dienstleistungen in bezug auf Finanzinstrumente, sofern diese Dienstleistungen das Halten von Geld, Wertpapieren oder sonstigen Instrumenten nicht umfassen, sodaß der Erbringer der Dienstleistungen diesbezüglich zu keiner Zeit Schuldner seiner Kunden werden kann (Finanzdienstleistungsgeschäft):
+  - a) die Beratung über die Veranlagung von Kundenvermögen;
+  - b) die Verwaltung von Kundenportefeuilles mit Verfügungsvollmacht im Auftrag des Kunden;
+  - c) die Vermittlung von Geschäftsgelegenheiten zum Erwerb oder zur Veräußerung von einem oder mehrerer der in Z 7 lit. b bis f genannten Instrumente;
 (2) Ein Finanzinstitut ist, wer kein Kreditinstitut im Sinne des Abs. 1 ist und berechtigt ist, eine oder mehrere der folgenden Tätigkeiten gewerbsmäßig durchzuführen, sofern er diese als Haupttätigkeit betreibt:
 - 1. Der Abschluß von Leasingverträgen (Leasinggeschäft);
 - 2. der schaltermäßige Ankauf von ausländischen Zahlungsmitteln (zB Geldsorten, Schecks, Reisekreditbriefen und Anweisungen) und der schaltermäßige Verkauf von ausländischen Geldsorten und Schilling-Reiseschecks (Wechselstubengeschäft);
 - 3. die Beratung von Unternehmen über die Kapitalstruktur, die industrielle Strategie und in damit verbundenen Fragen sowie die Beratung und die Erbringung von Dienstleistungen auf dem Gebiet der Zusammenschlüsse und Übernahme von Unternehmen;
-- 4. die Portfolioberatung;
+- 4. (Anm.: aufgehoben durch BGBl. Nr. 753/1996)
 - 5. die Erteilung von Handelsauskünften;
 - 6. die Erbringung von Schließfachverwaltungsdiensten.
-(3) Kreditinstitute sind auch zur Durchführung der in Abs. 2 genannten sowie aller sonstigen Tätigkeiten berechtigt, die in unmittelbarem Zusammenhang mit der Banktätigkeit entsprechend dem jeweiligen Konzessionsumfang stehen oder Hilfstätigkeiten in bezug auf diese darstellen, wie insbesondere zur Vermittlung von Bausparverträgen, von Versicherungsverträgen, von Unternehmen und Betrieben, von Investmentfondsanteilen, von Eigenmittelanteilen, zur Erbringung von Dienstleistungen im Bereich der automatischen Datenverarbeitung sowie zum Vertrieb von Kreditkarten. Weiters sind sie im Rahmen der devisenrechtlichen Bestimmungen zum Handel mit Münzen und Medaillen sowie mit Barren aus Gold berechtigt, ferner zur Vermietung von Schrankfächern (Safes) unter Mitverschluß durch die Vermieter.
+(3) Kreditinstitute sind auch zur Durchführung der in Abs. 1 Z 19 und Abs. 2 genannten Tätigkeiten berechtigt, sowie zur Durchführung aller sonstigen Tätigkeiten, die in unmittelbarem Zusammenhang mit der Banktätigkeit entsprechend dem jeweiligen Konzessionsumfang stehen oder Hilfstätigkeiten in bezug auf diese darstellen, wie insbesondere die Vermittlung von Bausparverträgen, von Versicherungsverträgen, von Unternehmen und Betrieben, von Investmentfondsanteilen, von Eigenmittelanteilen, die Erbringung von Dienstleistungen im Bereich der automatischen Datenverarbeitung sowie der Vertrieb von Kreditkarten. Weiters sind sie im Rahmen der devisenrechtlichen Bestimmungen zum Handel mit Münzen und Medaillen sowie mit Barren aus Gold berechtigt, ferner zur Vermietung von Schrankfächern (Safes) unter Mitverschluß durch die Vermieter.
 (4) Der Bundesminister für Finanzen kann durch Verordnung die Liste der Tätigkeiten der Abs. 1 und 2 ändern oder ergänzen, wenn dies auf Grund von inhaltlich ausreichend bestimmten Verpflichtungen der Republik Österreich, die sich aus dem Beitritt zur Europäischen Union ergeben, erforderlich ist; sofern die Liste der Tätigkeiten des Abs. 2 geändert oder ergänzt wird, hat der Bundesminister für Finanzen die Verordnung im Einvernehmen mit dem Bundesminister für wirtschaftliche Angelegenheiten zu erlassen.
 
 ## § 2
@@ -73,12 +78,19 @@ persönlich haftende Gesellschafter einer Personengesellschaft des Handelsrechts
 - 5. Mitgliedstaat:
   - a) jeder Staat, der dem Europäischen Wirtschaftsraum angehört;
   - b) abweichend von lit. a umfaßt der Begriff Mitgliedstaat in § 8 Abs. 6 jeden Staat, der dem Europäischen Wirtschaftsraum angehört, ohne jedoch gleichzeitig der Europäischen Union anzugehören;
-- 6. Herkunftmitgliedstaat: der Mitgliedstaat, in dem ein Kreditinstitut im Sinne von Artikel 1 erster Gedankenstrich der Richtlinie 77/780/EWG zugelassen ist und in dem es seinen Sitz hat;
+- 6. Herkunftmitgliedstaat:
+  - a) für Kreditinstitute: der Mitgliedstaat, in dem ein Kreditinstitut im Sinne von Art. 1 erster Gedankenstrich der Richtlinie 77/780/EWG zugelassen ist und in dem es seinen Sitz hat;
+  - b) für Wertpapierfirmen:
+    - aa) sofern sie natürliche Personen sind: der Mitgliedstaat, in dem sie ihre Hauptverwaltung haben;
+    - bb) sofern sie juristische Personen sind: der Mitgliedstaat, in dem sie ihren satzungsmäßigen Sitz haben, oder, wenn sie gemäß dem für sie geltenden einzelstaatlichen Recht keinen satzungsmäßigen Sitz haben, der Mitgliedstaat, in dem ihr Hauptverwaltungssitz liegt;
+  - c) für Märkte: der Mitgliedstaat, in dem der für den Handel zuständige Rechtsträger seinen satzungsmäßigen Sitz hat, oder, wenn dieser Rechtsträger gemäß dem für ihn geltenden Recht keinen satzungsmäßigen Sitz hat, der Mitgliedstaat,
+in dem sein Hauptverwaltungssitz liegt;
 - 7. Aufnahmemitgliedstaat: der Mitgliedstaat, in dem
   - a) ein Kreditinstitut oder
-  - b) ein Kreditinstitut im Sinne von Artikel 1 erster Gedankenstrich der Richtlinie 77/780/EWG, die in einem anderen Mitgliedstaat zugelassen sind, eine Zweigstelle betreiben oder Dienstleistungen erbringen;
+  - b) ein Kreditinstitut im Sinne von Art. 1 erster Gedankenstrich der Richtlinie 77/780/EWG oder eine Wertpapierfirma im Sinne von Art. 1 Z 2 der Richtlinie
+93/22/EWG, die in einem anderen Mitgliedstaat zugelassen sind, eine Zweigstelle betreiben oder Dienstleistungen erbringen;
 - 8. Drittland: jeder Staat, der nicht dem Europäischen Wirtschaftsraum angehört;
-- 9. Zuständige Behörden: diejenigen einzelstaatlichen Behörden in den Mitgliedstaaten, die auf Grund von Rechts- oder Verwaltungsvorschriften die Aufsichtsbefugnis über Kreditinstitute innehaben;
+- 9. zuständige Behörden: diejenigen einzelstaatlichen Behörden in den Mitgliedstaaten, die auf Grund von Rechts- oder Verwaltungsvorschriften die Aufsichtsbefugnis über Kreditinstitute oder Wertpapierfirmen haben;
 - 10. Anfangskapital: Kapital im Sinne von § 23 Abs. 1 Z 1 und 2;
 - 11. Mutterunternehmen: Mutterunternehmen im Sinne von § 244 Abs. 1 und 2 HGB nach Maßgabe folgender Bestimmungen:
   - a) Die Rechtsform und der Sitz sind nicht zu berücksichtigen;
@@ -91,9 +103,9 @@ persönlich haftende Gesellschafter einer Personengesellschaft des Handelsrechts
 - 13. Ausländisches Kreditinstitut: wer außerhalb der Mitgliedstaaten nach den Vorschriften des Sitzstaates berechtigt ist, Geschäfte nach § 1 Abs. 1 zu betreiben;
 - 14. Ausländisches Finanzinstitut: wer außerhalb der Mitgliedstaaten nach den Vorschriften des Sitzstaates berechtigt ist, Geschäfte nach § 1 Abs. 2 zu betreiben;
 - 15. Zulassung: ein Hoheitsakt gleich welcher Form, der die Befugnis gibt, die Tätigkeit eines Kreditinstitutes im Sinne von Art. 1 erster Gedankenstrich der Richtlinie 77/780/EWG auszuüben;
-- 16. Zweigstelle: eine Betriebsstelle, die einen rechtlich unselbständigen Teil eines Kreditinstitutes oder eines Finanzinstitutes bildet und unmittelbar sämtliche Geschäfte oder einen Teil der Geschäfte betreibt, die mit der Tätigkeit eines Kreditinstitutes oder eines Finanzinstitutes verbunden sind; haben ein Kreditinstitut oder ein Finanzinstitut mit Sitz in einem anderen Mitgliedstaat in ein und demselben Mitgliedstaat mehrere Betriebsstellen errichtet, so werden diese als einzige Zweigstelle betrachtet;
+- 16. Zweigstelle: eine Betriebsstelle, die einen rechtlich unselbständigen Teil eines Kreditinstitutes, eines Finanzinstitutes oder einer Wertpapierfirma bildet und unmittelbar sämtliche Geschäfte oder einen Teil der Geschäfte betreibt, die mit der Tätigkeit des jeweiligen Kreditinstitutes, Finanzinstitutes oder der jeweiligen Wertpapierfirma verbunden sind; haben ein Kreditinstitut, ein Finanzinstitut oder eine Wertpapierfirma mit Sitz in einem anderen Mitgliedstaat in ein und demselben Mitgliedstaat mehrere Betriebsstellen errichtet, so werden diese als einzige Zweigstelle betrachtet;
 - 17. Repräsentanz: eine Betriebsstelle, die einen rechtlich unselbständigen Teil eines nicht in Österreich zugelassenen Kreditinstitutes bildet und keine Geschäfte gemäß § 1 Abs. 1 betreibt;
-- 18. Zone A: alle Mitgliedstaaten und alle anderen Vollmitgliedstaaten der Organisation für wirtschaftliche Zusammenarbeit und Entwicklung (OECD) sowie die Länder, die mit dem Internationalen Währungsfonds (IWF) besondere Kreditabkommen im Zusammenhang mit dessen Allgemeinen Kreditvereinbarungen (AKV) geschlossen haben;
+- 18. Zone A: alle Mitgliedstaaten und alle anderen Vollmitgliedstaaten der Organisation für wirtschaftliche Zusammenarbeit und Entwicklung (OECD) sowie die Länder, die mit dem Internationalen Währungsfonds (IWF) besondere Kreditabkommen im Zusammenhang mit dessen Allgemeinen Kreditvereinbarungen (AKV) geschlossen haben; Staaten, die ihre Auslandsschulden umschulden oder eine Umschuldung beantragt haben, gehören für einen Zeitraum von fünf Jahren ab Anwendung der letzten Umschuldungsvereinbarung nicht der Zone A an; bei erst beantragter Umschuldung ist das Datum der Antragstellung maßgeblich;
 - 19. Zone B: alle Staaten, die nicht der Zone A angehören;
 - 20. Kreditinstitute der Zone A:
   - a) alle österreichischen Kreditinstitute,
@@ -102,7 +114,7 @@ persönlich haftende Gesellschafter einer Personengesellschaft des Handelsrechts
 - 21. Kreditinstitute der Zone B: alle Unternehmen, deren Tätigkeit darin besteht, Einlagen oder andere rückzahlbare Gelder des Publikums entgegenzunehmen und Kredite für eigene Rechnung zu gewähren, die in der Zone B zugelassen sind, einschließlich ihrer Zweigstellen in den Mitgliedstaaten;
 - 22. Nichtbank: jeder, der weder Kreditinstitut gemäß Z 20 noch gemäß Z 21 ist;
 - 23. abweichend von § 1 Abs. 1 umfaßt der Begriff „Kreditinstitut“ in den folgenden Bestimmungen alle Kreditinstitute gemäß Z 20 und 21:
-  - a) in Z 17 und 25 bis 27,
+  - a) in Z 9, 16 und 17,
   - b) in § 21 Abs. 1 Z 1, sofern zumindest eines der beteiligten Kreditinstitute ein Kreditinstitut im Sinne des § 1 Abs. 1 ist,
   - c) in § 21 Abs. 1 Z 2, sofern das Kreditinstitut, das die Stimmrechte oder das Kapital hält oder erwirbt, ein Kreditinstitut im Sinne des § 1 Abs. 1 ist,
   - d) in § 23 Abs. 13 für diejenigen Kreditinstitute, an denen eine Beteiligung gehalten wird,
@@ -122,6 +134,87 @@ persönlich haftende Gesellschafter einer Personengesellschaft des Handelsrechts
   - d) in § 30 hinsichtlich der nachgeordneten Finanzinstitute,
   - e) in § 77a Abs. 2 Z 2 und 3 und
   - f) in § 93 Abs. 5 Z 1;
+- 25. Finanz-Holdinggesellschaft: eine juristische Person oder ein Unternehmen,
+  - a) die bzw. das kein Kreditinstitut ist,
+  - b) deren bzw. dessen Haupttätigkeit darin besteht, Beteiligungen zu erwerben oder zu halten oder eines oder mehrere der Geschäfte zu betreiben, die in den Ziffern 2 bis 12 der Liste im Anhang der Richtlinie 89/646/EWG angeführt sind,
+  - c) deren bzw. dessen nachgeordnete Institute (§ 30) ausschließlich oder überwiegend Kreditinstitute, Wertpapierfirmen oder Finanzinstitute sind, wobei nicht auf die Anzahl der nachgeordneten Institute, sondern auf wirtschaftliche Kriterien, insbesondere Bilanzsumme, Höhe des Eigenkapitals, Buchwert der Beteiligung, abzustellen ist, und
+  - d) von deren bzw. dessen nachgeordneten Instituten mindestens eines ein Kreditinstitut oder eine Wertpapierfirma ist;
+- 26. gemischtes Unternehmen: ein Mutterunternehmen, das weder ein Kreditinstitut, eine Wertpapierfirma noch eine Finanz-Holdinggesellschaft ist, und zu dessen Tochterunternehmen mindestens ein Kreditinstitut oder eine Wertpapierfirma gehört;
+- 27. Unternehmen mit bankbezogenen Hilfsdiensten: ein Unternehmen,
+  - a) dessen Tätigkeit in direkter Verlängerung zur Banktätigkeit steht oder
+  - b) dessen Haupttätigkeit die Immobilienverwaltung, die Verwaltung oder den Betrieb von Rechenzentren oder ähnliche Tätigkeiten umfaßt und die den Charakter einer Hilfstätigkeit im Verhältnis zur Haupttätigkeit eines oder mehrerer Kreditinstitute hat;
+- 28. enge Verbindungen: eine Situation, in der zwei oder mehrere natürliche oder juristische Personen verbunden sind durch
+  - a) das unmittelbare Halten einer Beteiligung,
+  - b) das Vorliegen eines Verhältnisses zwischen Mutter- und Tochterunternehmen; hiebei gilt jedes Tochterunternehmen eines Tochterunternehmens als Tochterunternehmen auch des Mutterunternehmens, das an der Spitze dieser Unternehmen steht, oder
+  - c) ein Verhältnis zwischen natürlichen oder juristischen Personen, das darin besteht, daß jede von ihnen mit ein und derselben Person in einer Verbindung gemäß Z 2 steht;
+- 29. Wertpapierdienstleistung: jede für Dritte erbrachte Dienstleistung, die im Abschnitt A des Anhanges der Richtlinie 93/22/EWG aufgeführt ist und sich auf eines der Instrumente im Abschnitt B dieser Richtline bezieht;
+- 30. Wertpapierfirma:
+  - a) ein Wertpapierdienstleistungsunternehmen gemäß § 19 Wertpapieraufsichtsgesetz - WAG, BGBl. Nr. 753/1996;
+  - b) eine anerkannte Wertpapierfirma;
+  - c) ein Unternehmen mit Sitz im Ausland, das keine anerkannte Wertpapierfirma ist und das Geschäfte im Sinne des § 1 Abs. 1 Z 7 lit. b bis f, Z 11 oder Z 19 betreibt;
+- 31. anerkannte Wertpapierfirma:
+  - a) ein Unternehmen mit Sitz in einem Mitgliedstaat, das Geschäfte im Sinne des § 1 Abs. 1 Z 7 lit. b bis f oder Z 11 betreibt und den Vorschriften der Richtlinie 93/22/EWG unterliegt;
+  - b) ein Unternehmen mit Sitz in einem Drittland, das
+    - aa) Geschäfte im Sinne des § 1 Abs. 1 Z 7 lit. b bis f oder Z 11 betreibt,
+    - bb) in einem Drittland zugelassen ist, das im Basler Ausschuß für Bankenaufsicht vertreten ist, und das
+    - cc) Aufsichtsregeln einzuhalten hat, die den Mindeststandards der Europäischen Union für Wertpapierfirmen zumindest gleichwertig sind;
+ein Unternehmen, das ausschließlich Aufträge von Anlegern entgegennimmt und weiterleitet, ohne daß es Geld oder Wertpapiere seiner Kunden hält, und das auf Grund dessen zu keiner Zeit zum Schuldner dieser Kunden werden kann, gilt nicht als anerkannte Wertpapierfirma;
+- 32. anerkannte Börse: eine Wertpapierbörse im Sinne von § 1 Abs. 2 Börsegesetz 1989 - BörseG, BGBl. Nr. 555/1989, die von einer staatlichen Stelle oder einer staatlich anerkannten Stelle geregelt und überwacht wird, regelmäßig stattfindet und für das Publikum unmittelbar oder mittelbar über einen Clearing-Teilnehmer zugänglich ist;
+- 33. anerkannte Clearingstelle: eine Einrichtung, die
+  - a) von einer staatlichen Stelle oder einer staatlich anerkannten Stelle geregelt und überwacht wird,
+  - b) für Mitglieder unmittelbar und für Nichtmitglieder über einen Clearing-Teilnehmer zugänglich ist,
+  - c) Geschäfte in Finanzdienstleistungen abwickelt und in diese Geschäfte selbst als Vertragspartner eintritt und die
+  - d) von ihren Abwicklungspartnern angemessene Einschüsse zur Risikoabdeckung verlangt;
+- 34. Finanzinstrumente:
+  - a) Geldmarktinstrumente; diesen können auch standardisierte Instrumente des Interbankgeschäftes zugerechnet werden, falls stetig so verfahren wird;
+  - b) besondere außerbilanzmäßige Finanzgeschäfte gemäß Z 1 bis 4 der Anlage 2 zu § 22;
+  - c) geschriebene Optionen auf Schuldtitel, Substanzwerte und die in Z 1 bis 4 der Anlage 2 zu § 22 genannten Finanzgeschäfte;
+  - d) Wertpapiere;
+  - e) ausländische Kapitalanlagefondsanteile gemäß § 24 Abs. 1 InvFG 1993, soweit diese keine Wertpapiere verkörpern;
+- 35. Wertpapier-Handelsbuch:
+  - a) Positionen eines Kreditinstitutes aus dem Eigenhandel mit Finanzinstrumenten, die es zum Zweck des Wiederverkaufs hält oder die es übernommen hat, um bestehende oder erwartete Unterschiede zwischen den Kauf- und Verkaufspreisen oder um Preis- und Zinsschwankungen kurzfristig zu nutzen,
+  - b) Positionen in Finanzinstrumenten, die im eigenen Namen für Rechnung Dritter zur Zusammenführung sich deckender Kauf- und Verkaufsaufträge gehalten werden („matched principal broking“),
+  - c) Übernahmegarantien für Wertpapiere (§ 22k),
+  - d) Forderungen aus noch nicht abgewickelten Geschäften (§ 22l) und aus Vorleistungen (§ 22m) im Zusammenhang mit Geschäften des Wertpapier-Handelsbuches,
+  - e) Pensionsgeschäfte, umgekehrte Pensionsgeschäfte, Wertpapierleih- und Wertpapierverleihgeschäfte des Wertpapier-Handelsbuches,
+  - f) sonstige Positionen, die in Verbindung mit dem Handel in Finanzinstrumenten stehen, wie insbesondere Forderungen in Form von Gebühren, Provisionen, Zinsen, Dividenden und Einschüssen auf börsengängige Termin- oder Optionskontrakte, und
+  - g) Bestände und Geschäfte zur Absicherung oder Refinanzierung von Positionen im Wertpapier-Handelsbuch;
+die Einbeziehung von Positionen in das Wertpapier-Handelsbuch hat nach institutsintern festgelegten Kriterien zu erfolgen;
+Wertpapiere im Handelsbestand sind jedenfalls dem Wertpapier-Handelsbuch zuzurechnen; die Umbuchung von Positionen in das oder aus dem Wertpapier-Handelsbuch ist in den Unterlagen des Kreditinstitutes für sachverständige Dritte nachvollziehbar zu dokumentieren und zu begründen;
+- 36. außerbörsliche derivative Instrumente („over the counter-Instrumente“, „OTC-Instrumente“): besondere außerbilanzmäßige Finanzgeschäfte gemäß Z 1 bis 4 der Anlage 2 zu § 22 und geschriebene Optionen auf die in Z 1 bis 4 dieser Anlage genannten Finanzgeschäfte, die nicht an einer anerkannten Börse mit täglicher Anpassung der Einschußsätze gehandelt oder über eine anerkannte Clearingstelle abgewickelt werden;
+- 37. geregelter Markt: ein Markt für Finanzinstrumente, der in das Verzeichnis der geregelten Märkte gemäß Art. 16 der Richtlinie 93/22/EWG eingetragen ist;
+- 38. qualifizierte Aktiva:
+  - a) Kauf- oder Verkaufspositionen in den in § 22 Abs. 3 Z 2 genannten, nicht nachrangigen Aktivposten; bei abgeleiteten Finanzinstrumenten ist auf das jeweilige Basisinstrument abzustellen;
+  - b) Kauf- oder Verkaufspositionen in nicht nachrangigen Schuldverschreibungen, sofern
+    - aa) diese nicht gemäß § 22 Abs. 3 Z 1 und 2 zu gewichten sind,
+    - bb) die Schuldverschreibungen an einer anerkannten Börse zum Handel zugelassen sind,
+    - cc) der Markt in den Schuldverschreibungen vom Kreditinstitut als liquide angesehen wird und
+    - dd) das Kreditinstitut die Bonität des Emittenten für zweifelsfrei gegeben erachtet;
+nicht als qualifizierte Aktiva gelten Kauf- und Verkaufspositionen in Aktivposten gemäß lit. a und in Schuldverschreibungen gemäß lit. b, die auf Grund mangelnder Bonität des Emittenten oder aus mangelnder Liquidität der Emission ein besonderes Risiko aufweisen;
+- 39. Emissionen von Zentralstaaten: Kauf- und Verkaufspositionen in Schuldtiteln, sofern diese gemäß § 22 Abs. 3 Z 1 mit einem Gewicht von Null versehen werden können;
+- 40. Schuldtitel: Wertpapiere, die Forderungsrechte verbriefen, und hiervon abgeleitete Finanzinstrumente;
+- 41. Substanzwerte: Aktien, Partizipationsscheine und sonstige Wertpapiere mit Substanzbeteiligung sowie hiervon abgeleitete Finanzinstrumente; Aktienindices sind solche, die aus Substanzwerten gebildet werden;
+- 42. Optionsschein: ein Instrument, das dem Inhaber das Recht verleiht, eine bestimmte Zahl Schuldtitel oder Substanzwerte bis zum Ablauf der Optionsfrist zu einem festen Preis zu erwerben oder zu verkaufen, wobei es unerheblich ist, ob die Transaktion durch die Lieferung des Optionsgegenstandes oder durch Wertabgeltung abgewickelt wird;
+- 43. Fremdoptionsschein: ein von einem anderen Unternehmen als dem Emittenten des zugrundeliegenden Finanzinstruments begebener Optionsschein; Optionsscheine auf Indices, denen Finanzinstrumente zugrunde liegen, gelten als Fremdoptionsscheine;
+- 44. Pensionsgeschäft des Wertpapier-Handelsbuches: ein Geschäft im Sinne des § 50 Abs. 1 mit Wertpapieren, die dem Wertpapier-Handelsbuch zuzurechnen sind, und bei dem es vertraglich ausgeschlossen ist, ein bestimmtes Wertpapier mehr als einer Gegenpartei auf einmal zu übertragen oder zu versprechen; für das Vorliegen eines Pensionsgeschäftes des Wertpapier-Handelsbuches ist es unerheblich, ob die Rücknahmeverpflichtung zu einem festen Preis oder zu einem noch später festzusetzenden Preis erfolgt; als Pensionsgeschäft des Wertpapier-Handelsbuches gilt auch eine Vereinbarung, durch die ein Kreditinstitut einen garantierten Rechtsanspruch auf Wertpapiere überträgt, wenn diese Garantie von einer anerkannten Börse, die die Rechte auf die Wertpapiere innehat, gegeben wird;
+- 45. Wertpapierverleihgeschäft des Wertpapier-Handelsbuches: ein Geschäft mit Wertpapieren, die dem Wertpapier-Handelsbuch zuzurechnen sind, bei dem das Kreditinstitut Wertpapiere einem Dritten mit der Verpflichtung überträgt, daß der Entleiher zu einem späteren Zeitpunkt oder auf Ersuchen des Verleihers gleichwertige Wertpapiere zurückgibt;
+- 46. umgekehrtes Pensionsgeschäft des Wertpapier-Handelsbuches: ein Pensionsgeschäft des Wertpapier-Handelsbuches aus Sicht des die Wertpapiere oder die Ansprüche erwerbenden Unternehmens, wobei von den nachstehend aufgeführten Bedingungen entweder die Bedingungen der lit. a, b, c und e oder der lit. d und e erfüllt werden müssen:
+  - a) die Risikopositionen werden täglich nach den Bestimmungen des § 22n Abs. 1 zum Marktpreis berechnet;
+  - b) die Sicherheitsleistung wird angepaßt, um wesentliche Wertänderungen bei den Wertpapieren, die Gegenstand des Pensionsgeschäftes sind, zu berücksichtigen;
+  - c) bei dem Geschäft oder der Vereinbarung ist vorgesehen, daß die Forderungen des Kreditinstitutes automatisch und unmittelbar gegen die Forderungen der anderen Partei aufgerechnet werden, falls diese ihren Verpflichtungen nicht nachkommt;
+  - d) das betreffende Geschäft oder die betreffende Vereinbarung wurde zwischen Institutionen des Finanzsektors geschlossen;
+  - e) diese Geschäfte oder Vereinbarungen werden im Rahmen anerkannter und sachgerechter Verfahren abgeschlossen;
+- 47. Wertpapierleihgeschäft des Wertpapier-Handelsbuches: ein Wertpapierverleihgeschäft aus Sicht des die Wertpapiere oder die Ansprüche erwerbenden Unternehmens, wobei entweder die Bedingungen der Z 46 lit. a, b, c und e oder der Z 46 lit. d und e erfüllt werden müssen;
+- 48. Clearing-Teilnehmer: ein Mitglied einer anerkannten Börse oder einer anerkannten Clearingstelle, das in einer direkten vertraglichen Beziehung zur zentralen Gegenpartei (Träger der Einrichtung) steht, wobei Nichtmitglieder der Börse oder der Clearingstelle verpflichtet sind, ihre Geschäfte über einen Clearing-Teilnehmer abzuwickeln;
+- 49. Delta-Faktor: jener Faktor, der die voraussichtliche Änderung des Optionspreises im Verhältnis zu einer geringen Preisschwankung des zugrundeliegenden Instruments, jeweils bezogen auf Geldeinheiten, angibt;
+- 50. Kaufposition in Schuldtiteln: eine Position, für die das Kreditinstitut einen Zinssatz festgesetzt hat, den es zu einem bestimmten Zeitpunkt in der Zukunft erhalten wird;
+- 51. Verkaufsposition in Schuldtiteln: eine Position, für die das Kreditinstitut einen Zinssatz festgesetzt hat, den es zu einem bestimmten Zeitpunkt in der Zukunft zahlen wird;
+- 52. als Institutionen des Finanzsektors gelten:
+  - a) gemäß Richtlinien der Europäischen Union beaufsichtigte Kreditinstitute, Wertpapierfirmen und Versicherungsunternehmen;
+  - b) Kreditinstitute der Zone A;
+  - c) anerkannte Wertpapierfirmen;
+  - d) anerkannte Clearingstellen;
+  - e) anerkannte Börsen.
 
 ## § 3
 <!-- {"label":"§ 3","id":"NOR12055600","since":"1997-01-01","amended_by":"BGBl. Nr. 753/1996"} -->
@@ -152,6 +245,11 @@ persönlich haftende Gesellschafter einer Personengesellschaft des Handelsrechts
 - 4. Sozialversicherungsträger;
 - 5. Unternehmen, die das Pfandleihgewerbe betreiben.
 (4) Auf Kreditinstitute, die zum Betrieb des Investmentgeschäfts berechtigt sind, ist § 5 Abs. 1 Z 5 mit der Maßgabe anzuwenden, daß an Stelle von 70 Millionen S Anfangskapital 35 Millionen S treten.
+(5) Wer
+- 1. zur Erbringung des Finanzdienstleistungsgeschäftes (§ 1 Abs. 1 Z 19) berechtigt ist,
+- 2. keine Berechtigung zur Erbringung von Bankgeschäften gemäß § 1 Abs. 1 Z 1 bis 18 hat und
+- 3. wessen Berechtigung zur Erbringung des Finanzdienstleistungsgeschäftes sich nicht auf die §§ 9 ff gründet,
+gilt nicht als Kreditinstitut gemäß § 1 Abs. 1 und unterliegt nicht den Bestimmungen dieses Bundesgesetzes, sondern denen des WAG; ausgenommen sind jene Fälle, in denen das WAG Gegenteiliges anordnet.
 
 ## § 4
 <!-- {"label":"§ 4","id":"NOR12055601","since":"1997-01-01","amended_by":"BGBl. Nr. 753/1996"} -->
@@ -174,9 +272,9 @@ persönlich haftende Gesellschafter einer Personengesellschaft des Handelsrechts
 - 4. die Entscheidungsbefugnisse der Leitung der Zweigstelle sowie über die Stellen der Hauptniederlassung, deren Zustimmung zu bestimmten Entscheidungen im Innenverhältnis eingeholt werden muß;
 - 5. eine schriftliche Erklärung der Aufsichtsbehörde der Hauptniederlassung des Unternehmens, wonach seitens dieser gegen die Eröffnung einer Zweigstelle des Unternehmens in Österreich keine Bedenken bestehen.
 (5) Vor Erteilung der Konzession an ein Kreditinstitut hat der Bundesminister für Finanzen die zuständigen Behörden eines anderen Mitgliedstaates über den Antrag zu informieren, wenn
-- 1. ein Tochterunternehmen eines in einem anderen Mitgliedstaat zugelassenen Kreditinstitutes den Antrag nach Abs. 3 gestellt hat;
-- 2. ein Tochterunternehmen eines Unternehmens, das seinerseits Tochterunternehmen eines in einem anderen Mitgliedstaat zugelassenen Kreditinstitutes ist, den Antrag nach Abs. 3 gestellt hat;
-- 3. das Kreditinstitut durch die gleichen natürlichen oder juristischen Personen wie ein in einem anderen Mitgliedstaat zugelassenes Kreditinstitut kontrolliert wird.
+- 1. ein Tochterunternehmen eines in einem anderen Mitgliedstaat zugelassenen Kreditinstitutes im Sinne von Art. 1 erster Gedankenstrich der Richtlinie 77/780/EWG oder einer in einem anderen Mitgliedstaat zugelassenen Wertpapierfirma den Antrag nach Abs. 3 gestellt hat;
+- 2. ein Tochterunternehmen eines Unternehmens, das seinerseits Tochterunternehmen eines in einem anderen Mitgliedstaat zugelassenen Kreditinstitutes im Sinne von Art. 1 erster Gedankenstrich der Richtlinie 77/780/EWG oder einer in einem anderen Mitgliedstaat zugelassenen Wertpapierfirma ist, den Antrag nach Abs. 3 gestellt hat;
+- 3. das Kreditinstitut durch die gleichen natürlichen oder juristischen Personen wie ein in einem anderen Mitgliedstaat zugelassenes Kreditinstitut im Sinne von Art. 1 erster Gedankenstrich der Richtlinie 77/780/EWG oder eine in einem anderen Mitgliedstaat zugelassene Wertpapierfirma kontrolliert wird.
 (6) Vor Erteilung der Konzession an ein Kreditinstitut hat der Bundesminister für Finanzen die Oesterreichische Nationalbank anzuhören. Umfaßt der Konzessionsantrag die Berechtigung zur Entgegennahme sicherungspflichtiger Einlagen (§ 93 Abs. 2), so ist auch die betroffene Einlagensicherungseinrichtung anzuhören.
 
 ## § 5
@@ -186,7 +284,8 @@ persönlich haftende Gesellschafter einer Personengesellschaft des Handelsrechts
 - 1. Das Unternehmen als Kreditinstitut in der Rechtsform einer Kapitalgesellschaft, einer Genossenschaft oder einer Sparkasse geführt werden soll;
 - 2. die Satzung keine Bestimmungen enthält, die die Sicherheit der dem Kreditinstitut anvertrauten Vermögenswerte und die ordnungsgemäße Durchführung der Geschäfte gemäß § 1 Abs. 1 nicht gewährleisten;
 - 3. die Personen, die eine qualifizierte Beteiligung am Kreditinstitut halten, den im Interesse einer soliden und umsichtigen Führung des Kreditinstitutes zu stellenden Ansprüchen genügen;
-- 4. die Struktur des allfälligen Konzerns, dem der oder die Eigentümer, die eine qualifizierte Beteiligung an dem Unternehmen halten, angehören, eine wirksame Aufsicht über das Kreditinstitut nicht behindert;
+- 4. durch enge Verbindungen des Kreditinstitutes mit anderen natürlichen oder juristischen Personen der Bundesminister für Finanzen an der ordnungsgemäßen Erfüllung seiner Aufsichtspflicht nicht gehindert wird;
+- 4a. Rechts- und Verwaltungsvorschriften eines Drittlandes, denen eine mit dem Kreditinstitut in enger Verbindung stehende natürliche oder juristische Person unterliegt, oder Schwierigkeiten bei der Anwendung dieser Vorschriften den Bundesminister für Finanzen nicht an der ordnungsgemäßen Erfüllung seiner Überwachungspflicht hindern;
 - 5. das Anfangskapital oder die Anfangsdotation mindestens 70 Millionen S beträgt und den Geschäftsleitern unbeschränkt und ohne Belastung in den Mitgliedstaaten zur freien Verfügung steht;
 - 6. bei keinem der Geschäftsleiter ein Ausschließungsgrund im Sinne des § 13 Abs. 1 bis 6 GewO 1973 vorliegt;
 - 7. gegen keinen Geschäftsleiter eine gerichtliche Voruntersuchung wegen einer vorsätzlichen, mit mehr als einjähriger Freiheitsstrafe bedrohten Handlung eingeleitet worden ist, bis zu der Rechtskraft der Entscheidung, die das Strafverfahren beendet;
@@ -195,8 +294,9 @@ persönlich haftende Gesellschafter einer Personengesellschaft des Handelsrechts
 - 10. mindestens ein Geschäftsleiter den Mittelpunkt seiner Lebensinteressen in Österreich hat;
 - 11. mindestens ein Geschäftsleiter die deutsche Sprache beherrscht;
 - 12. das Kreditinstitut mindestens zwei Geschäftsleiter hat und in der Satzung die Einzelvertretungsmacht, eine Einzelprokura oder eine Einzelhandlungsvollmacht für den gesamten Geschäftsbetrieb ausgeschlossen und bei Kreditgenossenschaften die Führung der Geschäfte auf die Geschäftsleiter eingeschränkt ist;
-- 13. kein Geschäftsleiter einen anderen Hauptberuf außerhalb des Bankwesens oder außerhalb von Pensionskassen ausübt.
-(2) Ein Kreditinstitut und jede konzessionspflichtige Veränderung des Geschäftsgegenstandes dürfen nur dann in das Firmenbuch eingetragen werden, wenn die entsprechenden rechtskräftigen Bescheide in Urschrift oder beglaubigter Abschrift (Kopie) vorliegen. Die Vorlage der Bescheide entfällt, soweit der Betrieb von Bankgeschäften nach § 9, § 11, § 13 oder § 103 Z 5 zulässig ist. Das zuständige Gericht hat Verfügungen und Beschlüsse über solche Firmenbucheintragungen auch dem Bundesministerium für Finanzen und der Oesterreichischen Nationalbank zuzustellen. Der Bundesminister für Finanzen hat dem zuständigen Gericht die gemäß § 9 Abs. 2 und 5, § 11 Abs. 3 und § 13 Abs. 3 erhaltenen Angaben zu übermitteln.
+- 13. kein Geschäftsleiter einen anderen Hauptberuf außerhalb des Bankwesens oder außerhalb von Pensionskassen ausübt;
+- 14. der Sitz und die Hauptverwaltung im Inland liegen.
+(2) Ein Kreditinstitut und jede gemäß § 94 geschützte Bezeichnung dürfen als Firma oder Geschäftszweig nur dann in das Firmenbuch eingetragen werden, wenn die entsprechenden rechtskräftigen Bescheide in Urschrift oder beglaubigter Abschrift (Kopie) vorliegen. Die Vorlage der Bescheide entfällt, soweit der Betrieb von Bankgeschäften nach § 9, § 11, § 13 oder § 103 Z 5 zulässig ist. Das zuständige Gericht hat Beschlüsse über solche Firmenbucheintragungen auch dem Bundesminister für Finanzen und der Oesterreichischen Nationalbank zuzustellen. Der Bundesminister für Finanzen hat dem zuständigen Gericht die gemäß § 9 Abs. 2 und 5, § 11 Abs. 3 und § 13 Abs. 3 erhaltenen Angaben zu übermitteln.
 (3) Im Falle der Konzessionserteilung zum Betrieb einer Zweigstelle eines ausländischen Kreditinstitutes in Österreich hat der Bundesminister für Finanzen eine Ausfertigung des Bescheides der Aufsichtsbehörde der Hauptniederlassung zu übermitteln.
 
 ## § 6
@@ -237,18 +337,20 @@ persönlich haftende Gesellschafter einer Personengesellschaft des Handelsrechts
 - 2. jeden Erwerb einer Beteiligung an einem in Österreich zugelassenen Kreditinstitut, durch den das Kreditinstitut zu einem Tochterunternehmen eines ausländischen Kreditinstitutes wird;
 - 3. Schwierigkeiten, auf die ein österreichisches Kreditinstitut bei der Niederlassung oder bei der Ausübung von Bankgeschäften in einem Drittland stößt;
 - 4. jeden Entzug der Konzession gemäß § 6.
-(2) Faßt die Europäische Kommission einen Beschluß im Sinne des Art. 9 Abs. 4 zweiter Unterabsatz der Richtlinie 89/646/EWG, so hat der Bundesminister für Finanzen seine Entscheidung über
+(2) Faßt die Europäische Kommission einen Beschluß im Sinne des Art. 9 Abs. 4 zweiter Unterabsatz der Richtlinie 89/646/EWG oder im Sinne von Art. 7 Abs. 5 zweiter Unterabsatz der Richtlinie 93/22/EWG, so hat der Bundesminister für Finanzen seine Entscheidung über
 - 1. zum Zeitpunkt des Beschlusses eingebrachte oder ab diesem Zeitpunkt einlangende Anträge auf Erteilung einer Konzession zum Betrieb von Bankgeschäften gemäß § 4 und
 - 2. zum Zeitpunkt des Beschlusses eingelangte Meldungen gemäß § 20 über den beabsichtigten Erwerb einer Beteiligung direkter oder indirekter Mutterunternehmen, die dem Recht eines Drittlandes unterliegen,
 für einen Zeitraum von längstens drei Monaten ab dem Beschluß der Europäischen Kommission mit Bescheid auszusetzen. Die Frist gemäß § 73 Abs. 1 AVG wird durch einen solchen Bescheid unterbrochen.
-(3) Faßt der Rat der Europäischen Union einen Beschluß im Sinne von Art. 9 Abs. 4 dritter Unterabsatz der Richtlinie 89/646/EWG, so hat der Bundesminister für Finanzen die Fortführung der Aussetzung gemäß Abs. 2, gegebenenfalls für die im Beschluß des Rates enthaltene Frist, mit Bescheid zu verfügen.
+(3) Faßt der Rat der Europäischen Union einen Beschluß im Sinne von Art. 9 Abs. 4 dritter Unterabsatz der Richtlinie 89/646/EWG oder im Sinne von Art. 7 Abs. 5 dritter Unterabsatz der Richtlinie 93/22/EWG, so hat der Bundesminister für Finanzen die Fortführung der Aussetzung gemäß Abs. 2, gegebenenfalls für die im Beschluß des Rates enthaltene Frist, mit Bescheid zu verfügen.
 (4) Die in Abs. 2 und 3 genannten Maßnahmen finden keine Anwendung auf
-- 1. die Gründung von Tochterunternehmen durch in einem Mitgliedstaat zum Zeitpunkt des Beschlusses gemäß Abs. 2 oder 3 ordnungsgemäß zugelassene Kreditinstitute,
-- 2. Tochterunternehmen von Kreditinstituten gemäß Z 1 und
-- 3. den Erwerb von Beteiligungen an einem in einem Mitgliedstaat ordnungsgemäß zugelassenen Kreditinstitut durch ebensolche Kreditinstitute und deren Tochterunternehmen.
-(5) Trifft die Europäische Kommission eine Feststellung im Sinne des Art. 9 Abs. 3 oder 4 der Richtlinie 89/646/EWG, so hat der Bundesminister für Finanzen der Europäischen Kommission auf deren Verlangen mitzuteilen:
+- 1. die Gründung von Tochterunternehmen durch in einem Mitgliedstaat zum Zeitpunkt des Beschlusses gemäß Abs. 2 oder 3 ordnungsgemäß zugelassene Kreditinstitute im Sinne von Art. 1 erster Gedankenstrich der Richtlinie 77/780/EWG sowie ordnungsgemäß zugelassene Wertpapierfirmen im Sinne von Art. 1 Z 2 der Richtlinie 93/22/EWG,
+- 2. Tochterunternehmen von Kreditinstituten und Wertpapierfirmen gemäß Z 1 und
+- 3. den Erwerb von Beteiligungen an einem in einem Mitgliedstaat ordnungsgemäß zugelassenen Kreditinstitut im Sinne von Art. 1 erster Gedankenstrich der Richtlinie 77/780/EWG durch ebensolche Kreditinstitute und deren Tochterunternehmen sowie an einer ordnungsgemäß zugelassenen Wertpapierfirma im Sinne von Art. 1 Z 2 der Richtlinie 93/22/EWG durch ebensolche Wertpapierfirmen und deren Tochterunternehmen.
+(5) Trifft die Europäische Kommission eine Feststellung im Sinne des Art. 9 Abs. 3 oder 4 der Richtlinie 89/646/EWG oder im Sinne des Art. 7 Abs. 5 zweiter und dritter Unterabsatz der Richtlinie 93/22/EWG, so hat der Bundesminister für Finanzen der Europäischen Kommission auf deren Verlangen mitzuteilen:
 - 1. jeden Antrag auf Zulassung eines direkten oder indirekten Tochterunternehmens mit mindestens einem Mutterunternehmen, das dem Recht des betreffenden Drittstaates unterliegt;
-- 2. jede gemäß § 20 gemeldete Absicht des Erwerbs einer Beteiligung an einem in einem Mitgliedstaat ordnungsgemäß zugelassenen Kreditinstitut durch ein solches Unternehmen, dessen Tochterunternehmen das Kreditinstitut durch den Erwerb wurde.
+- 2. jede gemäß § 20 gemeldete Absicht des Erwerbs einer Beteiligung
+  - a) an einem in einem Mitgliedstaat ordnungsgemäß zugelassenen Kreditinstitut im Sinne von Art. 1 erster Gedankenstrich der Richtlinie 77/780/EWG durch ein Mutterunternehmen gemäß Z 1, dessen Tochterunternehmen dieses Kreditinstitut durch den Erwerb würde und
+  - b) an einer in einem Mitgliedstaat ordnungsgemäß zugelassenen Wertpapierfirma im Sinne von Art. 1 Z 2 der Richtlinie 93/22/EWG durch ein Mutterunternehmen gemäß Z 1, dessen Tochterunternehmen diese Wertpapierfirma durch den Erwerb würde.
 (6) Zulassungen, die die zuständige Behörde eines Mitgliedstaates entgegen einem Beschluß der Europäischen Kommission oder des Rates der Europäischen Union im Sinne der Abs. 2 und 3 erteilt hat, berechtigen nicht zur Ausübung der Dienstleistungs- und Niederlassungsfreiheit gemäß den §§ 9, 11 und 13.
 
 ## § 9
@@ -266,6 +368,15 @@ für einen Zeitraum von längstens drei Monaten ab dem Beschluß der Europäisch
 (6) Das erstmalige Tätigwerden in Österreich im Wege des freien Dienstleistungsverkehrs erfordert eine Mitteilung der zuständigen Behörde des Herkunftmitgliedstaates an den Bundesminister für Finanzen, welche der Tätigkeiten nach Z 1 bis 14 des Anhangs zur Richtlinie 89/646/EWG ausgeübt werden sollen.
 (7) Kreditinstitute gemäß Abs. 1, die Tätigkeiten in Österreich über eine Zweigstelle ausüben, haben die §§ 25, 31 bis 41, 44 Abs. 3 bis 6, 60 bis 63, 66 bis 68, 74, 75, 93 Abs. 8, 94 und 95 Abs. 3 und 4 sowie je nach ihrem Geschäftsgegenstand die übrigen in § 69 genannten Bundesgesetze und die auf Grund der vorgenannten Vorschriften erlassenen Verordnungen und Bescheide einzuhalten.
 (8) Kreditinstitute gemäß Abs. 1, die Tätigkeiten in Österreich im Wege des freien Dienstleistungsverkehrs erbringen, haben die §§ 31 bis 41, 66 bis 68, 93 Abs. 8, 94 und 95 Abs. 3 und 4 sowie je nach ihrem Geschäftsgegenstand die übrigen in § 69 genannten Bundesgesetze und die auf Grund der vorgenannten Vorschriften erlassenen Verordnungen und Bescheide einzuhalten.
+
+## § 9a
+<!-- {"label":"§ 9a","id":"NOR12055604","since":"1997-01-01","amended_by":"BGBl. Nr. 753/1996"} -->
+
+**Wertpapierfirmen aus Mitgliedstaaten in Österreich**
+§ 9a. (1) Wertpapierdienstleistungen gemäß Art. 1 Z 1 der Richtlinie 93/22/EWG und die im Abschnitt C des Anhanges zur Richtlinie 93/22/EWG angeführten Nebendienstleistungen dürfen nach Maßgabe von § 9 Abs. 2 bis 6 von einer in einem Mitgliedstaat zugelassenen Wertpapierfirma, die ihren Sitz in dem betreffenden Mitgliedstaat hat, in Österreich über eine Zweigstelle oder im Wege des freien Dienstleistungsverkehrs erbracht werden, soweit ihre Zulassung sie dazu berechtigt.
+(2) Soweit Wertpapierfirmen gemäß Abs. 1 tätig werden, ist § 15 anzuwenden.
+(3) Wertpapierfirmen, die Tätigkeiten in Österreich über eine Zweigstelle ausüben, haben die §§ 33 bis 41, 74 und 94, die §§ 10 bis 18 WAG sowie die auf Grund dieser Bestimmungen erlassenen Verordnungen und Bescheide einzuhalten.
+(4) Wertpapierfirmen, die Tätigkeiten in Österreich im Wege des freien Dienstleistungsverkehrs erbringen, haben die §§ 33 bis 41 und 94 dieses Bundesgesetzes, die §§ 10 bis 18 WAG sowie die auf Grund dieser Bestimmungen erlassenen Verordnungen und Bescheide einzuhalten.
 
 ## § 10
 <!-- {"label":"§ 10","id":"NOR12054279","since":"1995-01-01","amended_by":"BGBl. Nr. 22/1995"} -->
@@ -397,9 +508,11 @@ der Gerichtshof entscheidet im Verfahren außer Streitsachen.
 - 2. bis zur Feststellung des Bundesministers für Finanzen, daß der Grund für die erfolgte Untersagung nicht mehr besteht.
 (7a) Verfügt ein Gerichtshof das Ruhen der Stimmrechte gemäß Abs. 6, so hat der Gerichtshof gleichzeitig einen Treuhänder zu bestellen, der den Anforderungen des § 5 Abs. 1 Z 3 zu entsprechen hat, und ihm die Ausübung der Stimmrechte zu übertragen. Im Fall des Abs. 7 hat der Bundesminister für Finanzen beim gemäß Abs. 6 zuständigen Gerichtshof die Bestellung eines Treuhänders unverzüglich zu beantragen, wenn ihm bekannt wird, daß die Stimmrechte ruhen. Der Treuhänder hat Anspruch auf Ersatz seiner Auslagen und auf Vergütung für seine Tätigkeit, deren Höhe vom Gericht festzusetzen ist. Das Kreditinstitut und die betreffenden Aktionäre und sonstigen Anteilseigner haften dafür zur ungeteilten Hand. Gegen Beschlüsse, womit die Höhe der Vergütung des Treuhänders und der ihm zu ersetzenden Auslagen bestimmt wird, steht den Verpflichteten der Rekurs offen. Gegen die Entscheidung des Oberlandesgerichtes findet ein weiterer Rechtszug nicht statt.
 (8) Der Bundesminister für Finanzen hat vor der Entscheidung über eine allfällige Untersagung eines Beteiligungserwerbes die zuständigen Behörden eines anderen Mitgliedstaates zu informieren, wenn es sich bei dem Erwerber der in Abs. 1 und 2 genannten Beteiligungen
-- 1. um ein in einem anderen Mitgliedstaat zugelassenes Kreditinstitut oder
-- 2. um ein Mutterunternehmen eines in einem anderen Mitgliedstaat zugelassenen Kreditinstitutes oder
-- 3. um jemanden handelt, der ein in einem anderen Mitgliedstaat zugelassenes Kreditinstitut kontrolliert, und wenn auf Grund des Erwerbes das Kreditinstitut, an dem der Erwerber eine Beteiligung zu halten beabsichtigt, zu einem Tochterunternehmen wird oder vom Erwerber kontrolliert wird.
+- 1. um ein in einem anderen Mitgliedstaat zugelassenes Kreditinstitut im Sinne von Art. 1 erster Gedankenstrich der Richtlinie 77/780/EWG oder
+- 2. um eine in einem anderen Mitgliedstaat zugelassene Wertpapierfirma oder
+- 3. um ein Mutterunternehmen eines in einem anderen Mitgliedstaat zugelassenen Kreditinstitutes im Sinne von Art. 1 erster Gedankenstrich der Richtlinie 77/780/EWG oder
+- 4. um ein Mutterunternehmen einer in einem anderen Mitgliedstaat zugelassenen Wertpapierfirma oder
+- 5. um jemanden handelt, der ein in einem anderen Mitgliedstaat zugelassenes Kreditinstitut im Sinne von Art. 1 erster Gedankenstrich der Richtlinie 77/780/EWG oder eine in einem anderen Mitgliedstaat zugelassene Wertpapierfirma kontrolliert, und wenn auf Grund des Erwerbes das Kreditinstitut oder die Wertpapierfirma, an dem oder an der der Erwerber eine Beteiligung zu halten beabsichtigt, zu einem Tochterunternehmen wird oder vom Erwerber kontrolliert wird.
 (9) Soweit Vorgänge im Sinne von Abs. 1 und 2 gemäß § 21 Abs. 1 Z 1 bis 4 bewilligungspflichtig sind, sind die Abs. 1 bis 4 und 5 erster Satz nicht anzuwenden.
 
 ## § 21
@@ -432,7 +545,7 @@ ausgenommen sind Beteiligungen von Kreditinstituten an ihrem Zentralinstitut;
   - b) Forderungen an den Bund, die Länder, die Gemeinden und an Zentralregierungen sowie Zentralbanken der Zone A;
 hinsichtlich der Länder und Gemeinden hat der Bundesminister für Finanzen die Europäische Kommission zu unterrichten;
   - c) Forderungen an die Europäischen Gemeinschaften;
-  - d) Forderungen mit ausdrücklicher Haftung des Bundes, der Länder, der Gemeinden, der Zentralregierungen oder der Zentralbanken der Zone A;
+  - d) Forderungen mit ausdrücklicher Haftung des Bundes, der Länder, der Gemeinden, der Zentralregierungen oder der Zentralbanken der Zone A sowie der Europäischen Gemeinschaften;
   - e) Forderungen an Zentralregierungen und Zentralbanken der Zone B, die auf die nationale Währung des jeweiligen Kreditnehmers lauten und auch in dieser Währung refinanziert sind;
   - f) Forderungen mit ausdrücklicher Haftung der Zentralregierungen oder der Zentralbanken der Zone B, die auf die gemeinsame nationale Währung des Kreditnehmers und des Haftenden lauten und auch in dieser Währung refinanziert sind;
   - g) Aktivposten, die durch Wertpapiere des Bundes, der Zentralregierungen sowie der Zentralbanken der Zone A oder der Europäischen Gemeinschaften ausreichend besichert sind, sofern diese Wertpapiere beim kreditgebenden Institut hinterlegt sind; den genannten Wertpapieren sind jene gleichgestellt, für die der Bund, die Zentralregierungen der Zone A, die Zentralbanken der Zone A oder die Europäischen Gemeinschaften haften;
@@ -455,9 +568,18 @@ hinsichtlich der Länder und Gemeinden hat der Bundesminister für Finanzen die 
     - ee) Einlagen bei anderen Kreditinstituten der Zone A oder durch
     - ff) Einlagenzertifikate oder durch ähnliche Wertpapiere anderer Kreditinstitute der Zone A
 ausreichend besichert sind; der Bundesminister für Finanzen hat die Europäische Kommission über die für diese Regelung maßgeblichen Gründe zu unterrichten;
-  - h) Forderungen an Kreditinstitute der Zone A, sofern sie bei diesen nicht Eigenmittel darstellen;
+  - h) Forderungen an
+    - aa) Kreditinstitute der Zone A,
+    - bb) anerkannte Wertpapierfirmen,
+    - cc) anerkannte Clearingstellen,
+    - dd) Träger von anerkannten Börsen,
+sofern sie bei diesen nicht Eigenmittel darstellen;
   - i) Forderungen an Kreditinstitute der Zone B mit einer Ursprungslaufzeit bis zu einem Jahr, ausgenommen Forderungen, die Eigenmittel dieser Kreditinstitute sind;
-  - j) Aktivposten mit ausdrücklicher Haftung eines Kreditinstituts der Zone A;
+  - j) Aktivposten mit ausdrücklicher Haftung
+    - aa) eines Kreditinstitutes der Zone A,
+    - bb) einer anerkannten Wertpapierfirma,
+    - cc) einer anerkannten Clearingstelle,
+    - dd) eines Trägers einer anerkannten Börse;
   - k) Forderungen mit einer Ursprungslaufzeit bis zu einem Jahr und einer ausdrücklichen Haftung eines Kreditinstituts der Zone B;
   - l) Aktivposten, die durch Wertpapiere der Europäischen Investitionsbank oder einer multilateralen Entwicklungsbank ausreichend besichert sind;
   - m) Forderungen an juristische Personen des öffentlichen Rechts, die vom Bund, einem Land oder einer Gemeinde getragen werden und keine Erwerbszwecke verfolgen, sowie Unternehmen ohne Erwerbscharakter im Besitz einer dieser Gebietskörperschaften;
@@ -972,7 +1094,8 @@ sowie
 - 5. wenn der Kunde der Offenbarung des Geheimnisses ausdrücklich und schriftlich zustimmt;
 - 6. für allgemein gehaltene bankübliche Auskünfte über die wirtschaftliche Lage eines Unternehmens, wenn dieses der Auskunftserteilung nicht ausdrücklich widerspricht;
 - 7. soweit die Offenbarung zur Klärung von Rechtsangelegenheiten aus dem Verhältnis zwischen Kreditinstitut und Kunden erforderlich ist;
-- 8. hinsichtlich der Meldepflicht des § 25 Abs. 1 des Erbschafts- und Schenkungssteuergesetzes.
+- 8. hinsichtlich der Meldepflicht des § 25 Abs. 1 des Erbschafts- und Schenkungssteuergesetzes;
+- 9. im Fall der Verpflichtung zur Auskunftserteilung an die BWA gemäß dem WAG und dem BörseG.
 (3) Ein Kreditinstitut kann sich auf das Bankgeheimnis insoweit nicht berufen, als die Offenbarung des Geheimnisses zur Feststellung seiner eigenen Abgabepflicht erforderlich ist.
 (4) Die Bestimmungen der Abs. 1 bis 3 gelten auch für Finanzinstitute und Unternehmen der Vertragsversicherung bezüglich § 75 Abs. 3 und für Einlagensicherungseinrichtungen, ausgenommen die Zusammenarbeit mit anderen Einlagensicherungseinrichtungen gemäß § 93 Abs. 3, 7 und 10 und § 93a.
 (5) (Verfassungsbestimmung) Die Abs. 1 bis 4 können vom Nationalrat nur in Anwesenheit von mindestens der Hälfte der Abgeordneten und mit einer Mehrheit von zwei Dritteln der abgegebenen Stimmen abgeändert werden.
@@ -1051,7 +1174,7 @@ so haben die Kredit- und Finanzinstitute die Behörde (§ 6 SPG) hievon unverzü
 ## § 44
 <!-- {"label":"§ 44","id":"NOR12055636","since":"1997-01-01","amended_by":"BGBl. Nr. 753/1996"} -->
 
-§ 44. (1) Die geprüften Jahresabschlüsse, Lageberichte, Konzernabschlüsse und Konzernlageberichte sowie die Prüfungsberichte über die Jahresabschlüsse, Lageberichte, Konzernabschlüsse und Konzernlageberichte einschließlich der bankaufsichtlichen Prüfungsberichte sind von den Kreditinstituten und den Zweigniederlassungen ausländischer Kreditinstitute längstens innerhalb von sechs Monaten nach Abschluß des Geschäftsjahres dem Bundesminister für Finanzen und der Oesterreichischen Nationalbank vorzulegen. Weiters sind von den Kreditinstituten der Oesterreichischen Nationalbank längstens innerhalb von sechs Monaten nach Abschluß des Geschäftsjahres die Daten der Jahresabschlüsse und Konzernabschlüsse in standardisierter Form auf elektronischen Datenträgern zu übermitteln.
+§ 44. (1) Die geprüften Jahresabschlüsse, Lageberichte, Konzernabschlüsse und Konzernlageberichte sowie die Prüfungsberichte über die Jahresabschlüsse, Lageberichte, Konzernabschlüsse und Konzernlageberichte einschließlich der bankaufsichtlichen Prüfungsberichte sind von den Kreditinstituten und den Zweigniederlassungen ausländischer Kreditinstitute längstens innerhalb von sechs Monaten nach Abschluß des Geschäftsjahres dem Bundesminister für Finanzen und der Oesterreichischen Nationalbank vorzulegen. Weiters sind von den Kreditinstituten der Oesterreichischen Nationalbank längstens innerhalb von sechs Monaten nach Abschluß des Geschäftsjahres die Daten der Jahresabschlüsse und Konzernabschlüsse in standardisierter Form auf elektronischen Datenträgern zu übermitteln. Die bankaufsichtlichen Prüfungsberichte sind innerhalb der vorgenannten Frist auch der BWA zu übermitteln.
 (2) Zweigniederlassungen ausländischer Kreditinstitute haben überdies die Jahresabschlüsse des ausländischen Kreditinstitutes innerhalb von sechs Monaten nach Abschluß des Geschäftsjahres dem Bundesminister für Finanzen und der Oesterreichischen Nationalbank zu übermitteln.
 (3) Zweigstellen von Kreditinstituten gemäß § 9 Abs. 1 und Finanzinstituten gemäß § 11 Abs. 1 und § 13 Abs. 1, die Tätigkeiten nach § 1 Abs. 1 Z 2 bis 8, 11 und 15 bis 17 in Österreich erbringen, haben den Jahresabschluß, den Lagebericht, gegebenenfalls den konsolidierten Jahresabschluß und Lagebericht, des Kredit- oder Finanzinstitutes sowie die Berichte der mit der Prüfung des Jahresabschlusses (konsolidierten Jahresabschlusses) betrauten Personen innerhalb von sechs Monaten nach Abschluß des Geschäftsjahres dem Bundesminister für Finanzen und der Oesterreichischen Nationalbank zu übermitteln.
 (4) Zweigstellen von Kreditinstituten gemäß § 9 Abs. 1 und Finanzinstituten gemäß § 11 Abs. 1 und § 13 Abs. 1, die Tätigkeiten nach § 1 Abs. 1 Z 2 bis 8, 11 und 15 bis 17 in Österreich erbringen, haben die folgenden Angaben gemäß Z 1 bis 4 durch Bankprüfer prüfen zu lassen und längstens innerhalb von sechs Monaten nach Abschluß des Geschäftsjahres dem Bundesminister für Finanzen und der Oesterreichischen Nationalbank zu übermitteln:
@@ -1239,9 +1362,12 @@ Ausschließungsgründe liegen insbesondere vor, wenn:
 § 63. (1) Die Bestellung von Bankprüfern mit Ausnahme von solchen, die Prüfungsorgane gesetzlich zuständiger Prüfungseinrichtungen sind, hat vor Beginn des zu prüfenden Geschäftsjahres zu erfolgen und ist dem Bundesminister für Finanzen unverzüglich schriftlich anzuzeigen. Dieser kann gegen die Bestellung eines Bankprüfers Widerspruch im Sinne des § 270 Abs. 3 HGB erheben; soweit diese anzeigepflichtig war, hat der Widerspruch innerhalb eines Monats zu erfolgen. Über den Widerspruch hat das Gericht unter Berücksichtigung der Ausschließungsgründe zu entscheiden.
 (2) Die Bestimmungen der §§ 268 bis 270 HGB über die Prüfung des Jahresabschlusses (Konzernabschluß) sind für Kreditinstitute mit der Maßgabe anzuwenden, daß an die Stelle des Abschlußprüfers der Bankprüfer tritt. An den Beratungen der nach Gesetz und Satzung bestehenden Aufsichtsorgane über den Jahresabschluß haben die Bankprüfer als sachverständige Auskunftspersonen teilzunehmen.
 (3) Werden vom Bankprüfer Tatsachen festgestellt, auf Grund derer er die Funktionsfähigkeit des Kreditinstitutes oder die Erfüllbarkeit von dessen Verpflichtungen für nicht mehr gewährleistet oder für die Bankenaufsicht maßgebliche gesetzliche oder sonstige Vorschriften oder Bescheide des Bundesministers für Finanzen für verletzt erachtet, so hat er diese Tatsachen mit Erläuterungen dem Bundesminister für Finanzen und der Oesterreichischen Nationalbank unverzüglich schriftlich anzuzeigen. Handelt es sich jedoch um kurzfristig behebbare, geringfügige Mängel, so ist die Anzeige erst dann zu erstatten, wenn das Kreditinstitut nicht binnen einer vom Bankprüfer bestimmten angemessenen Frist von längstens drei Monaten die festgestellten Mängel behoben hat. Eine Anzeige ist auch dann zu erstatten, wenn die Geschäftsleiter eine vom Bankprüfer geforderte Auskunft innerhalb einer von diesem gesetzten angemessenen Frist nicht ordnungsgemäß erteilen. Von einem Prüfungsverband bestellte Bankprüfer haben die Anzeige über den Prüfungsverband zu erstatten, der sie unverzüglich dem Bundesminister für Finanzen weiterzuleiten hat.
+(3a) Abs. 3 ist auch anzuwenden, wenn der Bankprüfer bei einem verbundenen Unternehmen (§ 228 Abs. 3 HGB) des Kreditinstitutes als Abschlußprüfer tätig ist.
+(3b) Erstattet der Bankprüfer in gutem Glauben Anzeige nach Abs. 3 oder 3a, so gilt dies nicht als Verletzung einer vertraglich oder durch Rechts- oder Verwaltungsvorschriften geregelten Bekanntmachungsbeschränkung und zieht für ihn keine Haftung nach sich.
 (4) Der Bankprüfer hat die Gesetzmäßigkeit des Jahresabschlusses zu prüfen. Die Prüfung hat auch zu umfassen:
 - 1. Die sachliche Richtigkeit der Bewertung, einschließlich der Vornahme gebotener Abschreibungen, Wertberichtigungen und Rückstellungen;
 - 2. die rechtzeitige und vollständige Erfüllung der §§ 21 bis 27, 29 und 32 Abs. 9 sowie 73 Abs. 1 und 75;
+- 2a. die Einhaltung der §§ 10 bis 18 WAG;
 - 3. die Einhaltung der sonstigen Vorschriften dieses Bundesgesetzes und der anderen für Kreditinstitute wesentlichen Rechtsvorschriften;
 - 4. die Einhaltung des § 230a ABGB, der §§ 66 und 67 sowie der gemäß § 68 Abs. 2 erlassenen Verordnung.
 (5) Das Ergebnis dieser Prüfung ist in einen gesonderten bankaufsichtlichen Prüfungsbericht aufzunehmen. Dieser Bericht ist den Geschäftsleitern, den nach Gesetz oder Satzung bestehenden Aufsichtsorganen der Kreditinstitute gleichzeitig mit dem Prüfungsbericht über den Jahresabschluß so zeitgerecht zu übermitteln, daß die Vorlagefrist des § 44 Abs. 1 eingehalten werden kann.
@@ -1701,7 +1827,7 @@ die Einlagen bis zu einem Höchstbetrag von 260 000 S oder Gegenwert in fremder 
 - 9. Einlagen, für die der Einleger vom Kreditinstitut auf individueller Basis Zinssätze oder andere finanzielle Vorteile erhalten hat, die zu einer Verschlechterung der finanziellen Lage des Kreditinstitutes beigetragen haben,
 - 10. Schuldverschreibungen des Kreditinstitutes und Verbindlichkeiten aus eigenen Akzepten und Solawechseln,
 - 11. Einlagen, die nicht auf Schilling, Landeswährung eines Mitgliedstaates oder auf ECU lauten, sowie
-- 12. Einlagen von Unternehmen, die die Voraussetzungen für große Kapitalgesellschaften im Sinne des § 221 Abs. 2 HGB erfüllen.
+- 12. Einlagen von Unternehmen, die die Voraussetzungen für große Kapitalgesellschaften im Sinne des § 221 Abs. 3 HGB erfüllen.
 (6) Nach den Abs. 1 bis 5 sind auch jene Einlagen gesichert, die ein Kreditinstitut gemäß § 10 in einem Mitgliedstaat oder in einer Zweigstelle in einem Drittland entgegennimmt. Bezüglich der von einer Zweigstelle in einem Mitgliedstaat entgegengenommenen Einlagen ist die Leistungsverpflichtung der Einlagensicherungseinrichtung zusätzlich dadurch begrenzt, daß sie nicht höher sein darf, als es die Leistung des Einlagensicherungssystems dieses Mitgliedstaates wäre. Gewährleistet die Einlagensicherungseinrichtung in diesem Mitgliedstaat höhere oder weitergehende Sicherung von Einlagen als die Bestimmungen der Abs. 1 bis 5, so gilt für die von der österreichischen Einlagensicherungseinrichtung zu leistende Entschädigung ausschließlich die Regelung dieses Bundesgesetzes.
 (7) Kreditinstitute gemäß § 9 Abs. 1, die in Österreich über eine Zweigstelle sicherungspflichtige Einlagen entgegennehmen, sind, sofern sie in ihrem Heimatland einer Einlagensicherungseinrichtung im Sinne der Richtlinie 94/19/EG angehören, berechtigt, sich der Einlagensicherungseinrichtung jenes Fachverbandes ergänzend zu der Einlagensicherungseinrichtung ihres Heimatlandes anzuschließen, dem sie ihrer Rechtsform nach angehören würden, wenn sie ein österreichisches Kreditinstitut wären; sind sie auf Grund dessen keinem Fachverband zuordenbar, so können sie sich jenem Fachverband anschließen, dessen Mitglieder in ihrer Rechtsform dem betreffenden Kreditinstitut am ähnlichsten sind. Dieser ergänzende Anschluß gilt nur bezüglich der in Österreich entgegengenommenen Einlagen und nur insoweit, als die Abs. 1 bis 5 eine höhere oder weitergehende Sicherung von Einlagen gewährleisten als das Einlagensicherungssystem des Herkunftmitgliedstaates des Kreditinstitutes. Die Einlagensicherungseinrichtung hat die freiwillig ergänzend angeschlossenen Kreditinstitute (§ 9 Abs. 1) zu verpflichten, für den Fall einer Auszahlung gesicherter Einlagen unverzüglich anteilsmäßige Beiträge zu leisten. Bei der Festsetzung der anteilsmäßigen Beiträge ist § 93a sinngemäß anzuwenden. Hierbei darf das freiwillig ergänzend angeschlossene Kreditinstitut nicht schlechter gestellt werden als ein österreichisches Kreditinstitut. Hat ein ergänzend freiwillig angeschlossenes Kreditinstitut mehrere Zweigstellen in Österreich, so sind diese bei der Berechnung der Einlagen gemäß Abs. 2 und bei der Berechnung der Beitragsleistung gemäß § 93a als eine Zweigstelle zu betrachten.
 (8) Kreditinstitute gemäß den Abs. 1 und 7 haben das anlagesuchende Publikum durch Aushang im Kassensaal sowie jeden Einleger auf dessen Wunsch in deutscher Sprache schriftlich und kostenlos über die für die Sicherung der Einlagen geltenden Vorschriften dieses Bundesgesetzes sowie gegebenenfalls über die Vorschriften des Herkunftmitgliedstaates oder des Drittlandes, falls die von einer Zweigstelle eines ausländischen Kreditinstitutes entgegengenommenen Einlagen nach den Vorschriften dieses Drittlandes gesichert sind, zu informieren. Die Verpflichtung zur Information der Einleger gilt sinngemäß für Kreditinstitute, die sicherungspflichtige Einlagen im Wege des freien Dienstleistungsverkehrs entgegennehmen.
@@ -1732,18 +1858,18 @@ haben alle Einlagensicherungseinrichtungen unverzüglich anteilsmäßige Beiträ
 <!-- {"label":"§ 94","id":"NOR12055644","since":"1997-01-01","amended_by":"BGBl. Nr. 753/1996"} -->
 
 **XX. Bezeichnungsschutz**
-§ 94. (1) Die Bezeichnungen „Geldinstitut“, „Kreditinstitut“, „Kreditunternehmung“, „Kreditunternehmen“, „Bank“, „Bankier“ oder eine Bezeichnung in der eines dieser Wörter enthalten ist, dürfen - soweit gesetzlich nichts anderes bestimmt ist - nur Unternehmen, die zum Betrieb von Bankgeschäften berechtigt sind, führen. Unternehmen, die ausschließlich zum Wechselstubengeschäft berechtigt sind, dürfen sich jedoch nur als Wechselstuben bezeichnen.
-(2) Die Bezeichnung „Sparkasse“ oder eine Bezeichnung, in der das Wort „Sparkasse“ enthalten ist, bleiben ausschließlich den Kreditinstituten, für die das Sparkassengesetz gilt, der GiroCredit Bank Aktiengesellschaft der Sparkassen sowie der Österreichischen Postsparkasse vorbehalten. Sparkassen dürfen die Bezeichnung „Sparkasse“ auch mit einem Zusatz führen, der auf die Art der Sparkasse, ihren Haftungsträger, ihren Sitz oder ihr Geschäftsgebiet sowie allenfalls auf den Zeitpunkt oder die besonderen Umstände ihrer Gründung hinweist.
-(3) Die Bezeichnung „Finanzinstitut“ oder eine Bezeichnung in der dieses Wort enthalten ist, bleibt ausschließlich den Finanzinstituten vorbehalten.
-(4) Die Bezeichnung „Volksbank“ oder eine Bezeichnung in der dieses Wort enthalten ist, bleibt ausschließlich den Instituten dieses Sektors vorbehalten.
-(5) Die Bezeichnung „Bausparkasse“ oder eine Bezeichnung, in der dieses Wort enthalten ist, bleibt ausschließlich den zum Betrieb des Bauspargeschäftes berechtigten Kreditinstituten vorbehalten. Worte, die den Wortstamm „Bauspar“ enthalten, dürfen nur von Kreditinstituten verwendet werden, die
+§ 94. (1) Die Bezeichnungen „Geldinstitut”, „Kreditinstitut”, „Kreditunternehmung”, „Kreditunternehmen”, „Bank”, „Bankier” oder eine Bezeichnung in der eines dieser Wörter enthalten ist, dürfen - soweit gesetzlich nichts anderes bestimmt ist - nur Unternehmen, die zum Betrieb von Bankgeschäften berechtigt sind, führen. Unternehmen, die ausschließlich zum Wechselstubengeschäft berechtigt sind, dürfen sich jedoch nur als Wechselstuben bezeichnen.
+(2) Die Bezeichnung „Sparkasse” oder eine Bezeichnung, in der das Wort „Sparkasse” enthalten ist, bleiben ausschließlich den Kreditinstituten, für die das Sparkassengesetz gilt, der GiroCredit Bank Aktiengesellschaft der Sparkassen sowie der Österreichischen Postsparkasse vorbehalten. Sparkassen dürfen die Bezeichnung „Sparkasse” auch mit einem Zusatz führen, der auf die Art der Sparkasse, ihren Haftungsträger, ihren Sitz oder ihr Geschäftsgebiet sowie allenfalls auf den Zeitpunkt oder die besonderen Umstände ihrer Gründung hinweist.
+(3) Die Bezeichnung „Finanzinstitut”, „Finanz-Holdinggesellschaft”, „Wertpapierfirma” oder eine Bezeichnung, in der eines dieser Worte enthalten ist, bleibt ausschließlich jeweils Finanzinstituten, Finanz-Holdinggesellschaften und Wertpapierfirmen im Sinne dieses Bundesgesetzes vorbehalten.
+(4) Die Bezeichnung „Volksbank” oder eine Bezeichnung in der dieses Wort enthalten ist, bleibt ausschließlich den Instituten dieses Sektors vorbehalten.
+(5) Die Bezeichnung „Bausparkasse” oder eine Bezeichnung, in der dieses Wort enthalten ist, bleibt ausschließlich den zum Betrieb des Bauspargeschäftes berechtigten Kreditinstituten vorbehalten. Worte, die den Wortstamm „Bauspar” enthalten, dürfen nur von Kreditinstituten verwendet werden, die
 - 1. zum Betrieb des Bauspargeschäftes oder
 - 2. zur treuhändigen Entgegennahme von Bauspareinlagen für eine Bausparkasse
-berechtigt sind, verwendet werden; Kreditinstitute nach Z 2 dürfen Worte, die den Wortstamm „Bauspar“ enthalten, nur insoweit verwenden, als der Anschein ausgeschlossen ist, daß sie Bauspargeschäfte betreiben.
-(6) Die Bezeichnung „Raiffeisen“ oder eine Bezeichnung in der dieses Wort enthalten ist, bleibt ausschließlich den Instituten dieses Sektors vorbehalten.
-(7) Die Bezeichnung „Landes-Hypothekenbank“ oder eine Bezeichnung in der dieses Wort enthalten ist, bleibt ausschließlich den Landes-Hypothekenbanken und der Pfandbriefstelle der österreichischen Landes-Hypothekenbanken vorbehalten.
+berechtigt sind, verwendet werden; Kreditinstitute nach Z 2 dürfen Worte, die den Wortstamm „Bauspar” enthalten, nur insoweit verwenden, als der Anschein ausgeschlossen ist, daß sie Bauspargeschäfte betreiben.
+(6) Die Bezeichnung „Raiffeisen” oder eine Bezeichnung in der dieses Wort enthalten ist, bleibt ausschließlich den Instituten dieses Sektors vorbehalten.
+(7) Die Bezeichnung „Landes-Hypothekenbank” oder eine Bezeichnung in der dieses Wort enthalten ist, bleibt ausschließlich den Landes-Hypothekenbanken und der Pfandbriefstelle der österreichischen Landes-Hypothekenbanken vorbehalten.
 (8) Die gemäß Abs. 1 bis 7 geschützten Bezeichnungen dürfen auch für Einrichtungen von Kredit- und Finanzinstituten sowie von Unternehmungen geführt und verwendet werden, wenn sie hiezu bei Inkrafttreten dieses Bundesgesetzes befugt waren oder dies in einem Zusammenhang geschieht, der den Anschein ausschließt, daß sie Bankgeschäfte betreiben oder Geschäfte eines Finanzinstitutes betreiben.
-(9) Abs. 2 ist nicht anzuwenden, soweit Bausparkassen in ihrer Firma das Wort „Bausparkasse“ oder Kreditgenossenschaften die Bezeichnung „Spar- und Vorschußkasse“ oder „Spar- und Darlehenskasse“ führen.
+(9) Abs. 2 ist nicht anzuwenden, soweit Bausparkassen in ihrer Firma das Wort „Bausparkasse” oder Kreditgenossenschaften die Bezeichnung „Spar- und Vorschußkasse” oder „Spar- und Darlehenskasse” führen.
 (10) Kredit- und Finanzinstitute im Sinne der §§ 9 Abs. 1, 11 oder 13, die in Österreich über eine Zweigstelle oder im Wege des freien Dienstleistungsverkehrs tätig werden, dürfen ihre Firma unbeschadet der Abs. 1 bis 9 führen; wenn sie ihre Firma in einer in die deutsche Sprache übersetzten Fassung führen, so ist die Firma in der Originalsprache beizufügen.
 
 ## § 95
@@ -1814,7 +1940,7 @@ begeht, sofern die Tat nicht den Tatbestand einer in die Zuständigkeit der Geri
 - 3. beabsichtigt, eine qualifizierte Beteiligung an einem Kreditinstitut direkt oder indirekt zu halten und es unterläßt, dem Bundesminister für Finanzen dies zuvor unter Angabe des Betrages dieser Beteiligung gemäß § 20 Abs. 1 anzuzeigen;
 - 4. beabsichtigt, seine qualifizierte Beteiligung an einem Kreditinstitut derart zu erhöhen, daß die Grenzen von 20 vH, 33 vH oder 50 vH der Stimmrechte oder des Kapitals erreicht oder überschritten werden, oder daß das Kreditinstitut sein Tochterunternehmen wird, und es unterläßt, dies dem Bundesminister für Finanzen zuvor schriftlich gemäß § 20 Abs. 2 anzuzeigen;
 - 5. beabsichtigt, seine qualifizierte Beteiligung an einem Kreditinstitut aufzugeben oder die in § 20 Abs. 2 genannten Grenzen für Beteiligungen an einem Kreditinstitut zu unterschreiten und es unterläßt, dies dem Bundesminister für Finanzen zuvor schriftlich gemäß § 20 Abs. 4 anzuzeigen;
-- 6. als Verantwortlicher (§ 9 VStG) eines Finanzinstitutes dem übergeordneten Kreditinstitut nicht alle für die Konsolidierung erforderlichen Auskünfte gemäß § 30 Abs. 4 erteilt;
+- 6. als Verantwortlicher (§ 9 VStG) eines nachgeordneten Instituts oder einer übergeordneten Finanz-Holdinggesellschaft dem übergeordneten Kreditinstitut nicht alle für die Konsolidierung erforderlichen Auskünfte gemäß § 30 Abs. 7 erteilt;
 - 7. ohne hiezu berechtigt zu sein die Bezeichnung „Sparbuch“, „Sparbrief“ oder „Sparkassenbuch“ entgegen § 31 Abs. 2 führt;
 - 8. als Verantwortlicher (§ 9 VStG) eines Finanzinstitutes die Pflichten der §§ 40 und 41 Abs. 1 bis 4 verletzt;
 - 9. als Treuhänder nicht seiner Offenlegungsverpflichtung gemäß § 40 Abs. 2 oder § 103 Z 24 nachkommt;
@@ -1823,7 +1949,7 @@ begeht, sofern die Tat nicht den Tatbestand einer in die Zuständigkeit der Geri
 - 12. als Verantwortlicher (§ 9 VStG) eines Finanzinstitutes oder eines Unternehmens der Vertragsversicherung der Großkreditmeldepflicht gemäß § 75 nicht entspricht;
 - 13. es als Verantwortlicher (§ 9 VStG) einer Einlagensicherungseinrichtung unterläßt, dem Bundesminister für Finanzen den Jahresabschluß der Einlagensicherungseinrichtung gemäß § 93a Abs. 8 innerhalb von sechs Monaten nach Abschluß des Geschäftsjahres vorzulegen;
 - 14. es als Verantwortlicher (§ 9 VStG) einer Einlagensicherungseinrichtung unterläßt, dem Bundesminister für Finanzen das Ausscheiden eines Kreditinstitutes aus der Einlagensicherung gemäß § 93a Abs. 8 zu melden;
-- 15. ohne hiezu berechtigt zu sein die Bezeichnung „Geldinstitut“, „Kreditinstitut“, „Finanzinstitut“, „Kreditunternehmung“, „Kreditunternehmen“, „Bank“, „Bankier“, „Sparkasse“, „Bausparkasse“, „Volksbank“, „Landes-Hypothekenbank“, „Raiffeisen“ oder eine Bezeichnung in der eines dieser Wörter enthalten ist, entgegen § 94 führt;
+- 15. ohne hiezu berechtigt zu sein die Bezeichnung „Geldinstitut“, „Kreditinstitut“, „Finanzinstitut“, „Finanz-Holdinggesellschaft, Wertpapierfirma“, „Kreditunternehmung“, „Kreditunternehmen“, „Bank“, „Bankier“, „Sparkasse“, „Bausparkasse“, „Volksbank“, „Landes-Hypothekenbank“, „Raiffeisen“ oder eine Bezeichnung in der eines dieser Wörter enthalten ist, entgegen § 94 führt;
 - 16. als Verantwortlicher (§ 9 VStG) eines Kreditinstitutes oder als Prüfungsorgan nach § 230a ABGB die Bestimmungen über den Deckungsstock gemäß § 230a ABGB (§§ 66 bis 68) verletzt;
 - 17. entgegen unmittelbar anzuwendenden EU-Rechtsvorschriften Verfügungen über Konten durchführt, ohne daß die Handlung eine Verwaltungsübertretung nach dem Devisengesetz darstellt,
 begeht, sofern die Tat nicht den Tatbestand einer in die Zuständigkeit der Gerichte fallenden strafbaren Handlung bildet, eine Verwaltungsübertretung und ist von der Behörde mit Geldstrafe bis zu 300 000 S zu bestrafen.
@@ -1897,6 +2023,9 @@ Für Zweigstellen von Finanzinstituten aus Mitgliedstaaten, die zum Zeitpunkt de
   - b) Kreditinstitute, die bei Inkrafttreten dieses Bundesgesetzes bereits bestanden haben und deren Eigenmittel den für das Anfangskapital festgesetzten Betrag nicht erreichen, dürfen den ab dem Tage der Unterzeichnung des EWR-Abkommens erreichten Eigenmittelhöchstbetrag solange nicht unterschreiten, bis die den für das Anfangskapital geforderten Betrag erreicht haben. Wenn die Kontrolle über ein solches Kreditinstitut von einer anderen natürlichen oder juristischen Person als derjenigen, welche zuvor die Kontrolle über das Kreditinstitut ausübte, übernommen wird, so müssen die Eigenmittel ab diesem Zeitpunkt den für das Anfangskapital vorgeschriebenen Betrag erreichen.
   - c) Bei Verschmelzung durch Neubildung gemäß Genossenschaftsverschmelzungsgesetz oder bei einem Zusammenschluß von zwei oder mehreren Kreditinstituten, welche lit. b erster Satz für sich in Anspruch genommen haben, müssen die Eigenmittel des aus dem Zusammenschluß hervorgehenden Kreditinstituts jederzeit den zum Zeitpunkt des Zusammenschlusses vorhandenen konsolidierten Betrag der Eigenmittel der sich zusammenschließenden Kreditinstitute erreichen; lit. b letzter Satz gilt auch für dieses Kreditinstitut.
   - d) Erreichen die Eigenmittel einer Bausparkasse am 1. Jänner 1994 nicht 8 vH der Bemessungsgrundlage, so sind sie ausgehend vom Hundertsatz zu diesem Stichtag beginnend mit 31. Dezember 1994 in gleichen prozentuellen Jahresschritten bis zum 1. Jänner 1999 auf 8 vH der Bemessungsgrundlage zu erhöhen. Lit. a sublit. aa bis cc sind sinngemäß anzuwenden.
+- 9a. (zu § 22 Abs. 1)
+Für Kreditinstitute, die zum 1. Jänner 1997 als Freie Makler von der Wiener Börsekammer gemäß § 57 BörseG bestellt waren, gilt für die Dauer ihrer Bestellung als Freie Makler:
+Erreichen die Eigenmittel dieser Kreditinstitute nicht den für das Anfangskapital festgesetzten Betrag, so darf der ab dem 1. Jänner 1997 erreichte Eigenmittelhöchstbetrag so lange nicht unterschritten werden, bis der für das Anfangskapital geforderte Betrag erreicht ist. Die Bestimmungen der Z 9 lit. b und c über den Wechsel der Kontrolle über das Kreditinstitut und über den Zusammenschluß von Kreditinstituten sind anzuwenden.
 - 10. (zu § 22 Abs. 3)
   - a) Bis zum 1. Jänner 2001 können Geldforderungen, die durch Pfandbriefe und Kommunalschuldverschreibungen nach den Bestimmungen des Pfandbriefgesetzes 1927, dRGBl. I S 492, und des Hypothekenbankgesetzes idF dRGBl. I S 1574/1938 refinanziert sind und zum Zwecke der Wertpapierdeckung dienen, mit 50 vH gewichtet werden.
   - b) Vor dem 1. Jänner 1998 begebene Pfandbriefe, Kommunalschuldverschreibungen und fundierte Bankschuldverschreibungen, die nach den Bestimmungen des Pfandbriefgesetzes 1927, dRGBl. I S 492, des Hypothekenbankgesetzes idF dRGBl. I S 1574/1938 sowie des Gesetzes vom 27. Dezember 1905 (RGBl. Nr. 213) betreffend fundierte Bankschuldverschreibungen emittiert wurden, sind mit 10 vH zu gewichten.
@@ -1905,6 +2034,15 @@ Für Zweigstellen von Finanzinstituten aus Mitgliedstaaten, die zum Zeitpunkt de
   - e) Kreditinstitute gemäß § 3 Abs. 2 Z 6 können Forderungen an Kreditinstitute desselben Sektors mit 0 vH gewichten, soweit diese durch vor dem 1. Jänner 1993 begebene Schuldverschreibungen refinanziert sind.
 - 11. (zu § 22 Abs. 4)
 Bei Solidarbürgschaften für Emissionen von Kreditinstituten, die vor dem 1. Jänner 1993 begeben worden sind, gilt der institutsinterne Anteil als außerbilanzmäßiges Geschäft mit hohem Kreditrisiko, darüber hinausgehende Solidarbürgschaften sind ein niedriges Kreditrisiko.
+(Anm.: Z 11a tritt mit 1.1.1998 in Kraft)
+- 11b. (zu § 22e Abs. 7)
+Kreditinstitute, die vor dem 1. Jänner 1998 die Bewilligung des Bundesministers für Finanzen gemäß § 22e Abs. 7 zur Anwendung des Sensitivitätsansatzes beantragen, können mit Zustimmung des Bundesministers für Finanzen diesen auch ohne Vorliegen der Bewilligung bis längstens 31. Dezember 1999 anwenden; die Zustimmung ist zu erteilen, wenn alle folgenden Voraussetzungen erfüllt sind:
+  - a) Der Sensitivitätsansatz gelangt im Kreditinstitut zum Zeitpunkt der Antragstellung zum Einsatz;
+  - b) das Kreditinstitut bescheinigt, daß der Sensitivitätsansatz im Sinne der Anforderungen des § 22e Abs. 6 und 7 erstellt wurde;
+  - c) das Kreditinstitut verfügt über ein Gutachten eines unabhängigen Sachverständigen, das über die Erfüllung der Anforderungen gemäß § 22e Abs. 6 und 7 befindet;
+  - d) ein positives Kurzgutachten der Oesterreichischen Nationalbank liegt vor; diese hat stichprobenweise die in § 22e Abs. 6 und 7 genannten Anforderungen zu prüfen und auf Grund der Prüfungsergebnisse eine Aussage über die Wahrscheinlichkeit der Tauglichkeit des Sensitivitätsansatzes abzugeben; die Oesterreichische Nationalbank hat auch zu prüfen, ob Zweifel an der Unabhängigkeit des vom Kreditinstitut bestellten Sachverständigen bestehen.
+Die Zustimmung des Bundesministers für Finanzen erlischt, wenn über den Antrag auf Erteilung der Bewilligung gemäß § 22e Abs. 7 mit rechtskräftigem Bescheid abgesprochen wurde.
+(Anm.: Z 11c tritt mit 1.1.1998 in Kraft)
 - 12. (zu § 23 Abs. 6)
   - a) Sammelwertberichtigungen im Sinne des § 10 Abs. 2 Rekonstruktionsgesetz 1955, BGBl. Nr. 183, in der Fassung BGBl. Nr. 325/1986 sind auf die Haftrücklage zu übertragen.
   - b) Erreicht die Haftrücklage oder eine gemäß § 10 Abs. 2 Rekonstruktionsgesetz bestehende Sammelwertberichtigung zum letzten Bilanzstichtag vor dem 1. Jänner 1994 die gemäß § 23 Abs. 6 erforderliche Höhe nicht, so ist sie ausgehend vom Hundertsatz zu diesem Stichtag in drei gleichen prozentuellen Jahresschritten, beginnend mit dem ersten Bilanzstichtag nach dem 1. Jänner 1994, an das Erfordernis gemäß § 23 Abs. 6 anzupassen. Für Bausparkassen gilt der erste Satz mit der Maßgabe, daß die Anpassung in fünf gleichen prozentuellen Jahresschritten bis zum 1. Jänner 1999 zu erfolgen hat.
@@ -1930,9 +2068,16 @@ Bis zum 31. Dezember 1996 sind Ursprungslaufzeiten maßgeblich.
   - b) vor dem 1. Jänner 1992 errichtete Zweigstellen österreichischer Kreditinstitute in den österreichischen Zollausschlußgebieten, deren Hauptniederlassung außerhalb dieser Zollausschlußgebiete liegt,
 sind die §§ 25 Abs. 4 bis 14 und 26 mit der Maßgabe anzuwenden, daß an die Stelle des Schillings die Deutsche Mark tritt. Für Zweigstellen nach lit. b gilt dies nur, solange die Bestimmungen der Europäischen Währungsunion in Österreich nicht anzuwenden sind und sofern die Geschäftsausweitung der betroffenen Zweigstellen das jährliche Bilanzsummenwachstum des Bankwesens des betreffenden Bundeslandes in den letzten drei Jahren nicht um mehr als 7,5 Prozentpunkte übersteigt. Für die in lit. a und b genannten Institute sind flüssige Mittel zweiten Grades auch festverzinsliche Wertpapiere, die an einer deutschen Börse in einer Handelsform notieren, die dem amtlichen Handel an der Wiener Börse vergleichbar ist.
 - 19. (zu § 26 Abs. 1 bis 3)
-Für Kreditinstitute gemäß Z 21 lit. c erhöht sich die Bemessungsgrundlage bis zum 31. Dezember 1998 um die Dotationseinlagen, soweit diese nach Z 21 lit. c anrechenbar sind.
+Für Kreditinstitute gemäß Z 21 lit. a erhöht sich die Bemessungsgrundlage bis zum 31. Dezember 1998 um die Dotationseinlagen, soweit diese nach Z 21 lit. a anrechenbar sind.
 - 20. (zu § 26 Abs. 7)
 Die Bewilligung ist nicht erforderlich, soweit ein Kreditinstitut bereits über eine gleichartige Bewilligung gemäß § 14a Abs. 7 KWG 1979 idF BGBl. Nr. 325/1986 verfügt.
+- 20a. (zu § 26b)
+Kreditinstitute, die vor dem 1. Jänner 1998 die besondere Bewilligung des Bundesministers für Finanzen zur Berechnung des Eigenmittelerfordernisses nach einem vom Kreditinstitut gewählten Modell beantragen, können mit Zustimmung des Bundesministers für Finanzen dieses Modell auch ohne Vorliegen der besonderen Bewilligung gemäß § 26b Abs. 3 bis längstens 31. Dezember 1999 anwenden; die Zustimmung ist zu erteilen, wenn alle folgenden Voraussetzungen erfüllt sind:
+  - a) Das Modell steht im Kreditinstitut zum Zeitpunkt der Antragstellung in Verwendung;
+  - b) das Kreditinstitut bescheinigt, daß das Modell im Sinne der Anforderungen des § 26b Abs. 3 Z 1 bis 3 erstellt wurde;
+  - c) das Kreditinstitut verfügt über ein Gutachten eines unabhängigen Sachverständigen, das über die Erfüllung der Marktanforderungen, deren Abbildung in der Modellstruktur und die Anforderungen gemäß § 26b Abs. 5 Z 2 und 3 befindet;
+  - d) ein positives Kurzgutachten der Oesterreichischen Nationalbank liegt vor; diese hat stichprobenweise die Erfüllung einzelner der in § 26b Abs. 3 Z 1 bis 3 sowie in § 26b Abs. 5 Z 1 genannten Anforderungen zu prüfen und auf Grund der Prüfungsergebnisse eine Aussage über die Wahrscheinlichkeit der Tauglichkeit des Modells abzugeben; die Oesterreichische Nationalbank hat auch zu prüfen, ob Zweifel an der Unabhängigkeit des vom Kreditinstitut bestellten Sachverständigen bestehen.
+Die Zustimmung des Bundesministers für Finanzen erlischt, wenn über den Antrag auf Erteilung einer besonderen Bewilligung gemäß § 26b Abs. 3 mit rechtskräftigem Bescheid abgesprochen wurde.
 - 21. (zu § 27)
   - a) Zum Zeitpunkt des Inkrafttretens dieses Bundesgesetzes bestehende Großveranlagungen, die die geforderten Grenzen überschreiten, dürfen nicht mehr erhöht werden; sie sind mit Ausnahme der in lit. b und c geregelten Fälle bis längstens 31. Dezember 1994 an die Grenzen des § 27 anzupassen.
   - b) Großveranlagungen bei der Österreichischen Industrieholding Aktiengesellschaft und ihren Konzernunternehmen (§ 15 AktG) sind bis längstens 31. Dezember 1996 an die Grenzen des § 27 anzupassen.
@@ -1942,7 +2087,8 @@ Die Bewilligung ist nicht erforderlich, soweit ein Kreditinstitut bereits über 
 deren Bilanzsumme zu höchstens 25 vH aus gemäß § 93 sicherungspflichtigen Einlagen besteht und die zum 31. Dezember 1993 zum Betrieb von Bankgeschäften gemäß § 4 KWG berechtigt waren, gilt folgende Regelung: Zusätzlich zu der Bemessungsgrundlage gemäß § 22 Abs. 2 für die Errechnung der Grenze der einzelnen und der Gesamtheit aller Großveranlagungen kann bis zum 31. Dezember 1998 höchstens 10,5 vH der Aktivposten gezählt werden, sofern in dieser Höhe Dotationseinlagen bestehen. Dotationseinlagen sind Einlagen, die der Zweigniederlassung oder dem Kreditinstitut von den an ihr beteiligten in sublit. aa genannten Kreditinstituten bzw. aus deren Kreditinstitutsgruppe oder Hauptniederlassungen zur Verfügung gestellt werden. Diese Dotationseinlagen sind nur insoweit zu berücksichtigen, als die Zweigniederlassung oder das Kreditinstitut, die die Großveranlagung vornehmen, die Dotationseinlage mindestens zur Hälfte in Guthaben bei der Oesterreichischen Nationalbank, in Scheckguthaben bei der Österreichischen Postsparkasse oder in Form von mündelsicheren Anlagen (§§ 230 ff. ABGB) halten und im Falle von sublit. bb über eine Patronatserklärung der an ihr beteiligten Kreditinstitute verfügen.
 - 22. (zu § 29 Abs. 1 und 2)
 Zum Zeitpunkt des Inkrafttretens dieses Bundesgesetzes bestehende Beteiligungen, die die geforderten Grenzen überschreiten, dürfen nicht mehr vergrößert werden, außer die Vergrößerung wird gemäß § 29 Abs. 4 durch Eigenmittel abgedeckt; sie sind bis längstens zum 31. Dezember 2002 an die Grenzen des § 29 Abs. 1 und 2 anzupassen.
-(Anm.: Z 22a tritt mit 1.1.1997 in Kraft)
+- 22a. (zu § 30 Abs. 1):
+Bis zum 31. Dezember 1999 gelten nur Kreditinstitute als übergeordnete Institute.
 - 22b. (zu § 33 Abs. 6):
 Die Angabe des effektiven oder des fiktiven Jahreszinssatzes und die Höhe der Änderung kann in der schriftlichen Verbraucherinformation entfallen, sofern der Kreditvertrag vor dem 1. Jänner 1994 abgeschlossen wurde und seine Laufzeit spätestens am 31. Dezember 2003 endet. Enthält die schriftliche Verbraucherinformation keine Angaben zum effektiven oder fiktiven Jahreszinssatz, so hat das Kreditinstitut
   - aa) darauf hinzuweisen, daß sonstige ausgewiesene Zinssätze keinen richtigen Vergleich mit Kostenangaben auf Basis des effektiven oder fiktiven Jahreszinssatzes zulassen und
@@ -1961,6 +2107,8 @@ Anlage 1 zu § 43 ist letztmals auf Geschäftsjahre anzuwenden, die vor dem 31. 
 Anlage 2 zu § 43 ist erstmals auf Geschäftsjahre anzuwenden, die nach dem 31. Dezember 1994 enden.
 - 28. (zu den §§ 45 bis 56, 58 und 59)
 Die §§ 45 bis 56, 58 und 59 treten mit 1. Jänner 1995 in Kraft.
+- 28a. (zu § 59 Abs. 1)
+Bis zum 31. Dezember 1999 hat das übergeordnete Kreditinstitut auch für Mutterunternehmen, deren einziger Zweck darin besteht, Beteiligungen an Tochterunternehmen zu erwerben sowie die Verwaltung und Verwertung dieser Beteiligungen wahrzunehmen, sofern diese Tochterunternehmen ausschließlich oder überwiegend Kreditinstitute sind, einen Konzernabschluß und einen Konzernlagebericht zu erstellen.
 - 29. (zu § 63 Abs. 1)
 § 63 Abs. 1 ist erstmals auf Geschäftsjahre anzuwenden, die nach dem 31. Dezember 1994 beginnen.
 - 30. (zu § 64 Abs. 1 Z 4)
@@ -1976,7 +2124,8 @@ Die Erteilung von Auskünften und die Übermittlung von Informationen gemäß §
 Bis zum 31. Dezember 1996 hat die Berechnung der Einhaltung der Liquiditätsbestimmungen (auch) auf der Basis von Ursprungslaufzeiten vorgenommen zu werden.
 - 32. (zu § 93 Abs. 8)
 Kreditinstitute aus Mitgliedstaaten (§ 9 Abs. 1), die in Österreich sicherungspflichtige Einlagen entgegennehmen und keiner vergleichbaren Einlagensicherungseinrichtung angehören, haben diesen Umstand in ihrer Werbung und in der Vertragsurkunde deutlich erkennbar zu machen und gegebenenfalls im Kassensaal der Zweigstelle auszuhängen.
-(Anm.: Z 33 tritt mit 1.1.1997 in Kraft)
+- 33. (zu § 94 Abs. 3)
+Zum Zeitpunkt des Inkrafttretens dieses Bundesgesetzes bestehende Unternehmen, die in ihrer Firma die Bezeichnung „Finanz-Holding“ oder eine Bezeichnung, in der dieses Wort enthalten ist, verwenden, haben ihre Firma bis zum 1. Jänner 1998 zu ändern.
 
 ## § 104
 <!-- {"label":"§ 104","id":"NOR12052478","since":"1994-01-01"} -->
@@ -1988,7 +2137,7 @@ Kreditinstitute aus Mitgliedstaaten (§ 9 Abs. 1), die in Österreich sicherungs
 <!-- {"label":"§ 105","id":"NOR12055650","since":"1997-01-01","amended_by":"BGBl. Nr. 753/1996"} -->
 
 **Verweise und Verordnungen**
-§ 105. (1) Soweit in diesem Bundesgesetz auf andere Bundesgesetze verwiesen wird, sind diese, wenn keine Bundesgesetzblattnummer zitiert wird, in ihrer jeweils geltenden Fassung anzuwenden.
+§ 105. (1) Soweit in diesem Bundesgesetz auf andere Bundesgesetze verwiesen wird, sind diese, wenn nichts anderes angeordnet ist, in ihrer jeweils geltenden Fassung anzuwenden.
 (2) Soweit in anderen Bundesgesetzen auf Bestimmungen des Kreditwesengesetzes verwiesen wird, treten an deren Stelle die entsprechenden Bestimmungen des Bankwesengesetzes.
 (3) Verordnungen auf Grund dieses Bundesgesetzes können bereits von dem seiner Kundmachung folgenden Tag an erlassen werden.
 
@@ -1996,7 +2145,7 @@ Kreditinstitute aus Mitgliedstaaten (§ 9 Abs. 1), die in Österreich sicherungs
 <!-- {"label":"§ 106","id":"NOR12055651","since":"1997-01-01","amended_by":"BGBl. Nr. 753/1996"} -->
 
 **Außerkrafttreten**
-§ 106. Mit dem Inkrafttreten dieses Bundesgesetzes treten außer Kraft:
+§ 106. (1) Mit dem Inkrafttreten dieses Bundesgesetzes treten außer Kraft:
 - 1. Das Kreditwesengesetz, zuletzt geändert durch das Bundesgesetz BGBl. Nr. 407/1993, mit Ausnahme des § 35a;
 - 2. (Verfassungsbestimmung) § 35a des Kreditwesengesetzes, zuletzt geändert durch das Bundesgesetz BGBl. Nr. 407/1993;
 - 3. die Artikel II und III des Bundesgesetzes BGBl. Nr. 325/1986;
@@ -2019,6 +2168,7 @@ Kreditinstitute aus Mitgliedstaaten (§ 9 Abs. 1), die in Österreich sicherungs
 - 20. die Rekonstruktionsbeitragsverordnung, BGBl. Nr. 254/1955;
 - 21. die Sammelwertberichtigungsverordnung, BGBl. Nr. 565/1986;
 - 22. die Mündelsicherheitsverordnung, BGBl. Nr. 685/1977.
+(2) Die Anlage 1 zu § 43 in der Fassung des Bundesgesetzes BGBl. Nr. 532/1993 Art. I tritt mit 31. Dezember 1996 außer Kraft.
 
 ## § 107
 <!-- {"label":"§ 107","id":"NOR12055652","since":"1996-12-31","amended_by":"BGBl. Nr. 753/1996"} -->
@@ -2041,6 +2191,17 @@ Kreditinstitute aus Mitgliedstaaten (§ 9 Abs. 1), die in Österreich sicherungs
 ---------------------------------------------------------------------
 *1) Die Kundmachung des Abkommens und seines Inkrafttretens wird zu einem späteren Zeitpunkt erfolgen.
 *2) Die Kundmachung des Vertrages und seines Inkrafttretens wird zu einem späteren Zeitpunkt erfolgen.
+
+## § 108
+<!-- {"label":"§ 108","id":"NOR12055653","since":"1997-01-01","amended_by":"BGBl. Nr. 753/1996"} -->
+
+§ 108. Mit der Vollziehung dieses Bundesgesetzes sind betraut:
+- 1. Hinsichtlich des § 78 Abs. 1 bis 3 die Bundesregierung;
+- 2. hinsichtlich des § 41 Abs. 7, § 82 Abs. 1 und 4, § 83 bis § 91 sowie § 100 und § 101 der Bundesminister für Justiz;
+- 3. hinsichtlich des § 41 Abs. 1, 2, 3 und 6 zweiter Satz der Bundesminister für Inneres;
+- 4. hinsichtlich des § 2 Z 1 bis 4 sowie Z 11 und 12, § 5 Abs. 2, § 6 Abs. 4 und 5, § 7 Abs. 2, § 20 Abs. 6 Z 3, § 21 Abs. 2 und 3, § 38 Abs. 1 und 2, § 43, § 44 Abs. 1, § 63 Abs. 2 letzter Satz und Abs. 3, § 66 bis § 68, § 92 Abs. 4 und 9, § 94, § 102 sowie § 103 Z 20 der Bundesminister für Finanzen im Einvernehmen mit dem Bundesminister für Justiz;
+- 5. hinsichtlich § 1 Abs. 4 der Bundesminister für Finanzen im Einvernehmen mit dem Bundesminister für wirtschaftliche Angelegenheiten;
+- 6. hinsichtlich aller übrigen Bestimmungen der Bundesminister für Finanzen.
 
 ## Anl. 1
 <!-- {"label":"Anl. 1","id":"NOR12055500","since":"1996-08-23","amended_by":"BGBl. Nr. 445/1996"} -->
@@ -3154,7 +3315,11 @@ IV. BETRIEBSERGEBNIS
 ---------------------------------------------------------------------
 V. ERGEBNIS DER GEWÖHNLICHEN GESCHÄFTSTÄTIGKEIT
 - 15. Außerordentliche Erträge
+darunter:
+Entnahmen aus dem Fonds für allgemeine Bankrisiken
 - 16. Außerordentliche Aufwendungen
+darunter:
+Zuweisungen zum Fonds für allgemeine Bankrisiken
 ---------------------------------------------------------------------
 - 17. Außerordentliches Ergebnis (Zwischensumme aus Posten 15 und 16)
 - 18. Steuern vom Einkommen und Ertrag
