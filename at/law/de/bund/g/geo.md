@@ -4567,6 +4567,13 @@ I. Instanz an das Amt der Landesregierung (den Wiener Magistrat, das Revierberga
 (8) Ein von der Verwaltungsbehörde erzielter Verkaufserlös wird zu Gericht erlegt, falls an dem verkauften Gegenstand ein gerichtliches Pfandrecht besteht, auch wenn ein gerichtliches Verwertungsverfahren nicht anhängig ist. Die Verteilung des Verkaufserlöses obliegt in diesem Falle dem Gericht. Die Gerichte haben Anfragen der Verwaltungsbehörden, ob gerichtliche Pfandrechte an den verkauften Gegenständen haften, längstens binnen 14 Tagen zu beantworten. Nach fruchtlosem Ablauf dieser Frist kann die Vollstreckungsbehörde den Verkaufserlös verwenden.
 (9) Die vorstehenden Bestimmungen finden sinngemäße Anwendung, wenn eine an den Vollstrecker (Anm.: jetzt: Gerichtsvollzieher) herausgegebene bewegliche körperliche Sache verwertet wird.
 
+## § 569
+<!-- {"label":"§ 569","id":"NOR12004414","since":"1956-09-14","amended_by":"BGBl. Nr. 83/1956"} -->
+
+§ 569. Zwangsweise Räumung.
+(1) Der Beschluß, womit die zwangsweise Räumung einer unbeweglichen Sache bewilligt wurde (§ 349 EO.), ist dem betreibenden Gläubiger zuzustellen. Zugleich ist ihm die Zeit der Räumung bekanntzugeben, sofern diese nicht erst auf sein Anmelden vorgenommen werden soll. Je eine Ausfertigung der Räumungsbewilligung auf der die Zeit der Räumung ersichtlich gemacht wurde, ist ferner dem Verpflichteten und den Behörden zuzustellen, die berufen sind, Fürsorgemaßnahmen für Obdachlose einzuleiten sowie für die Sicherheit des Eigentums und die Beseitigung von Verkehrsstörungen zu sorgen. Die Zustellung an die Behörden muß acht Tage vor Beginn der Amtshandlung vollzogen sein. Die zu entfernenden Sachen sind dem Verpflichteten oder seinem Bevollmächtigten zu übergeben, wenn er sich zur Wegschaffung bereit erklärt, sonst an dem von der Behörde zu bezeichnenden oder vom Vollstrecker (Anm.: jetzt: Gerichtsvollzieher) zu wählenden Orte zu verwahren. Die Verwahrung geschieht unbeschadet der Ersatzansprüche des betreibenden Gläubigers zunächst auf dessen Kosten.
+(2) Im Bericht des Vollstreckers (Anm.: jetzt: Gerichtsvollzieher) über die Amtshandlung ist anzugeben, wohin die zu entfernenden Gegenstände geschafft und wem sie übergeben wurden; ferner sind die Personen anzuführen, die an den zwangsweise entfernten Gegenständen Pfandrechte oder andere Rechte behaupten oder für die gerichtliche Pfandrechte bestehen; hiebei ist anzugeben, ob sie von der Räumung bereits verständigt wurden oder noch schriftlich zu verständigen sind.
+
 ## § 570
 <!-- {"label":"§ 570","id":"NOR12004415","since":"1953-01-01"} -->
 
