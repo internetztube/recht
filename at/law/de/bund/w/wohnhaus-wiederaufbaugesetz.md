@@ -35,6 +35,17 @@ language_status: "official"
 (2) Der Fonds wird nach außen durch den Bundesminister für Handel und Wiederaufbau vertreten.
 (3) Für den aus der Besorgung der nicht in den Rahmen der Hoheitsverwaltung fallenden Fondsgeschäfte sich ergebenden Aufwand hat der Fonds aufzukommen.
 
+## § 7
+<!-- {"label":"§ 7","id":"NOR12145124","since":"1972-07-07","amended_by":"BGBl. Nr. 232/1972"} -->
+
+**III. Mittel des Fonds.**
+§ 7. (1) Die Mittel des Fonds werden aufgebracht:
+(Anm.: Z 1 aufgehoben durch BGBl. Nr. 280/1967)
+(Anm.: Z 2 gegenstandslos, siehe Art. XIII, BGBl. Nr. 224/1972)
+- 3. Durch Leistungen der Hypothekargläubiger nach den Bestimmungen des § 8 dieses Bundesgesetzes.
+(Anm.: Z 4 aufgehoben durch BGBl. Nr. 280/1967)
+(Anm.: Abs. 2 und 3 aufgehoben durch BGBl. Nr. 280/1967)
+
 ## § 7a
 <!-- {"label":"§ 7a","id":"NOR12145125","since":"1967-01-01","amended_by":"BGBl. Nr. 153/1966"} -->
 
