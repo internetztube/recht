@@ -605,6 +605,11 @@ Beziehungen zum Bund sowie Pflichten des Vorgesetzten
 (2) Der Vorgesetzte des Zivildienstleistenden (§ 38 Abs. 5) ist verpflichtet, dem Rechtsträger entsprechende Wahrnehmungen zu melden.
 (3) Der Vorgesetzte (§ 38 Abs. 5), der eine Dienstpflichtverletzung eines ihm unterstellten Zivildienstleistenden selbst wahrnimmt oder auf Grund eines vor ihm abgelegten Geständnisses von einer solchen Kenntnis erlangt, ist den anzeigeberechtigten Organen des § 47 Abs. 1 VStG 1950 gleichgestellt.
 
+## § 39a
+<!-- {"label":"§ 39a","id":"NOR12063497","since":"1991-12-28","amended_by":"BGBl. Nr. 187/1994"} -->
+
+§ 39a. Treten Umstände ein, die zu einer Änderung der von der Kommission gemäß § 54a Abs. 2 Z 1 oder 2 getroffenen Entscheidung führen könnten, so hat dies der Rechtsträger dem Landeshauptmann unter Darlegung des hiefür maßgeblichen Sachverhaltes unverzüglich mitzuteilen.
+
 ## § 40
 <!-- {"label":"§ 40","id":"NOR12062068","since":"1988-12-01","amended_by":"BGBl. Nr. 598/1988"} -->
 
