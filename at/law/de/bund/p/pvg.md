@@ -490,10 +490,23 @@ Bedienstete
 § 37. (1) Auf Bedienstete nichtösterreichischer Staatsbürgerschaft bei österreichischen Dienststellen im Ausland sind die Bestimmungen dieses Bundesgesetzes nicht anzuwenden.
 (2) Bedienstete mit österreichischer Staatsbürgerschaft, die bei österreichischen Dienststellen im Ausland verwendet werden, dürfen ihre Stimme entweder auf dem Weg durch die Post (§ 20 Abs. 7) oder unter Benützung der Dienst- oder Kurierpost abgeben.
 
-## § 38
-<!-- {"label":"§ 38","id":"NOR12097665","since":"1975-07-09","amended_by":"BGBl. Nr. 363/1975"} -->
+## § 37a
+<!-- {"label":"§ 37a","id":"NOR12105645","since":"1991-07-01","amended_by":"BGBl. Nr. 362/1991"} -->
 
-§ 38. Wird ein Personalvertreter bei einer österreichischen Dienststelle im Ausland verwendet, so ruht seine Funktion für die Dauer seiner Auslandsverwendung. Dies gilt nicht für den Personalvertreter, der in ein bei einer österreichischen Dienststelle im Ausland errichtetes Personalvertretungsorgan gewählt wurde, für die Dauer der Verwendung bei dieser Dienststelle.
+§ 37a. (1) Bedienstete mit österreichischer Staatsbürgerschaft, die am Tage der Ausschreibung der Wahl
+- 1. gemäß § 39a BDG 1979 oder gemäß § 6a des Vertragsbedienstetengesetzes 1948 zu einer im Rahmen der europäischen Integration oder der OECD bestehenden Einrichtung entsandt sind oder
+- 2. einer Einheit des österreichischen Bundesheeres angehören, die gemäß § 1 des Bundesverfassungsgesetzes über die Entsendung österreichischer Einheiten zur Hilfeleistung in das Ausland auf Ersuchen internationaler Organisationen, BGBl. Nr. 173/1965, gebildet wurde,
+sind für jene Organe der Personalvertretung wahlberechtigt, für die sie im Falle des Verbleibens an ihrer Dienststelle im Inland wahlberechtigt wären.
+(2) Diese Bediensteten dürfen ihre Stimme entweder auf dem Postweg oder - wenn die Verwendung im Ausland erfolgt - unter Benützung der Dienst- oder Kurierpost abgeben.
+(3) Jene Arten der Ausübung des Wahlrechtes, die der betreffende Staat nicht zuläßt, haben zu unterbleiben.
+
+## § 38
+<!-- {"label":"§ 38","id":"NOR12105646","since":"1991-07-01","amended_by":"BGBl. Nr. 362/1991"} -->
+
+§ 38. Wird ein Personalvertreter
+- 1. bei einer österreichischen Dienststelle oder
+- 2. gemäß § 37a Abs. 1
+im Ausland verwendet, so ruht seine Funktion für die Dauer seiner Auslandsverwendung. Dies gilt nicht für den Personalvertreter, der in ein bei einer österreichischen Dienststelle im Ausland errichtetes Personalvertretungsorgan gewählt wurde, für die Dauer der Verwendung bei dieser Dienststelle.
 
 ## § 39
 <!-- {"label":"§ 39","id":"NOR12103059","since":"1987-07-17","amended_by":"BGBl. Nr. 310/1987"} -->
