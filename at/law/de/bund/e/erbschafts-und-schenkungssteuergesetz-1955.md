@@ -212,7 +212,7 @@ mit dem Zeitpunkt des Eintrittes der Verpflichtung des Beschwerten.
 (3) Bei Schenkungen unter Lebenden zwischen Ehegatten bleiben neben dem Freibetrag nach Abs. 1 Z 1 100 000 S steuerfrei.
 
 ## § 15
-<!-- {"label":"§ 15","id":"NOR12048442","since":"1985-12-21","amended_by":"BGBl. Nr. 557/1985"} -->
+<!-- {"label":"§ 15","id":"NOR12048906","since":"1987-07-18","amended_by":"BGBl. Nr. 312/1987"} -->
 
 § 15. (1) Steuerfrei bleiben außerdem
   - 1. a) Hausrat (einschließlich Wäsche und Kleidungsstücke) beim Erwerb durch Personen der Steuerklasse I oder II ohne Rücksicht auf den Wert,
@@ -225,7 +225,7 @@ Die Befreiung gilt nicht für Gegenstände, die zum land- und forstwirtschaftlic
 - 3. die Befreiung eines Steuerpflichtigen der Steuerklassen I, II von einer Schuld gegenüber dem Erblasser, soweit durch den Anfall lediglich die Beseitigung einer Überschuldung erreicht wird;
 - 4. die Befreiung von einer Schuld gegenüber dem Erblasser, sofern die Schuld durch Gewährung von Mitteln zum Zwecke des angemessenen Unterhaltes oder zur Ausbildung des Bedachten begründet worden ist oder der Erblasser die Befreiung mit Rücksicht auf die Notlage des Schuldners angeordnet hat und diese auch durch die Zuwendung nicht beseitigt wird. Die Steuerbefreiung entfällt, soweit die Steuer aus der Hälfte einer neben der erlassenen Schuld dem Bedachten anfallenden Zuwendung gedeckt werden kann;
 - 5. ein Erwerb, der Eltern, Stiefeltern oder Großeltern des Erblassers anfällt, sofern der Erwerb zusammen mit dem sonstigen Vermögen des Erwerbers 40.000 S nicht übersteigt und der Erwerber infolge körperlicher oder geistiger Gebrechen und unter Berücksichtigung seiner bisherigen Lebensstellung als erwerbsunfähig anzusehen ist oder durch die Führung eines gemeinsamen Hausstandes mit erwerbsunfähigen oder in der Ausbildung zu einem Lebensberufe begriffenen Abkömmlingen an der Ausübung einer Erwerbstätigkeit gehindert ist. Übersteigt der Wert des Erwerbes zusammen mit dem sonstigen Vermögen des Erwerbers den Betrag von 40.000 S, so wird die Steuer nur insoweit erhoben, als sie aus der Hälfte des die Wertgrenze übersteigenden Betrages gedeckt werden kann;
-- 6. ein Erwerb, der Personen anfällt, die dem Erblasser in Erwartung einer letztwilligen Zuwendung unentgeltlich oder gegen unzureichendes Entgelt Pflege oder Unterhalt gewährt haben, soweit das Zugewendete als angemessenes Entgelt anzusehen ist;
+- 6. (Anm. : entfällt)
 - 7. Vermögen, soweit es von Eltern, Großeltern oder weiteren Voreltern ihren Abkömmlingen unentgeltlich zugewendet wurde und an diese Personen zurückfällt;
 - 8. der Verzicht auf den Pflichtteilsanspruch;
 - 9. Zuwendungen unter Lebenden zum Zwecke des angemessenen Unterhaltes oder zur Ausbildung des Bedachten;
