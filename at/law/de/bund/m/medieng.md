@@ -113,6 +113,15 @@ language_status: "official"
 § 38. (1) Solange die Beschlagnahme dauert, sind die weitere Verbreitung der Medienstücke in einer Form, in der der strafbare Inhalt wahrnehmbar ist, und die neuerliche Veröffentlichung der den Verdacht einer strafbaren Handlung begründenden Stelle oder Darbietung verboten.
 (2) Wer entgegen dem Abs. 1 Medienstücke verbreitet oder den der Beschlagnahme zugrunde liegenden Inhalt veröffentlicht, ist vom Gericht mit Geldstrafe bis zu 90 Tagessätzen zu bestrafen.
 
+## § 43a
+<!-- {"label":"§ 43a","id":"NOR40010123","since":"2000-09-01","amended_by":"BGBl. I Nr. 75/2000"} -->
+
+**Anbietungs- und Ablieferungspflicht bei sonstigen Medienwerken**
+§ 43a. (1) Der Anbietungs- und Ablieferungspflicht gemäß § 43 unterliegen auch sonstige Medienwerke mit Ausnahme von Schallträgern und Trägern von Laufbildern (Filmwerken oder kinematographischen Erzeugnissen). Medienwerke, die als elektronische Datenträger in technischer Weiterentwicklung von Druckwerken neben schriftlichen Mitteilungen oder Standbildern auch Darbietungen in Wort, Ton oder Laufbildern enthalten, unterliegen der Anbietungs- und Ablieferungspflicht.
+(2) Durch Verordnung können die Kategorien von Medienwerken, die der Anbietungs- und Ablieferungspflicht unterliegen, vom Bundeskanzler im Einvernehmen mit dem Bundesminister für Bildung, Wissenschaft und Kultur näher festgelegt werden.
+(3) Ist ein Medienwerk seiner Art nach nicht von der Verordnung im Sinne des vorhergehenden Absatzes erfasst, so hat auf Antrag des möglichen Verpflichteten oder der möglichen empfangsberechtigten Stelle der Bundeskanzler nach Anhörung des Bundesministers für Bildung, Wissenschaft und Kultur festzustellen, ob die Verpflichtung zur Ablieferung oder Anbietung gemäß Abs. 1 besteht, weil das Medienwerk nach seiner Aufmachung und nach der Art der Verwendung als eine technische Weiterentwicklung eines Druckwerkes angesehen werden kann.
+(4) § 43 Abs. 4 ist mit der Maßgabe anzuwenden, dass insgesamt die Anzahl der abzuliefernden Stücke nicht mehr als fünf betragen darf.
+
 ## § 47
 <!-- {"label":"§ 47","id":"NOR12011871","since":"1987-05-30","amended_by":"BGBl. Nr. 211/1987"} -->
 
@@ -489,18 +498,20 @@ Anbietungs- und Ablieferungspflicht bei Druckwerken
 (4) Bei Bestimmung der Bibliotheken und der Stückzahl ist auf die Aufgaben der Archivierung und Information und die Interessen von Wissenschaft, Forschung, Lehre und Unterricht sowie auf die bundesstaatliche Gliederung der Republik Österreich Bedacht zu nehmen. Unter diesen Gesichtspunkten kann auch die Ablieferung bestimmter Arten von Druckwerken der im § 50 Z 4 bezeichneten Beschaffenheit wegen ihres über den unmittelbaren Tageszweck hinausgehenden Informationsgehalts an die Österreichische Nationalbibliothek angeordnet, und es können Druckwerke aus bestimmten Fachgebieten oder bestimmter Art von der Ablieferung an bestimmte Bibliotheken ausgenommen werden, wenn diese solche Druckwerke zur Erfüllung ihrer Aufgaben nicht benötigen. Die Stückzahl darf insgesamt bei periodischen Druckwerken nicht mehr als zwölf, sonst nicht mehr als sieben betragen.
 
 ## Art. 1 § 44
-<!-- {"label":"Art. 1 § 44","id":"NOR12014328","since":"1993-07-01","amended_by":"BGBl. Nr. 20/1993"} -->
+<!-- {"label":"Art. 1 § 44","id":"NOR40010124","since":"2000-09-01","amended_by":"BGBl. I Nr. 75/2000"} -->
 
 Ablieferung und Vergütung
-§ 44. (1) Der Ablieferungspflicht nach § 43 Abs. 1 Z 1 hat der Medieninhaber (Verleger) binnen einem Monat nach Beginn der Verbreitung, der Hersteller in den Fällen des § 43 Abs. 2 binnen einem Monat ab Herstellung nachzukommen. Gleiches gilt für die Anbietungspflicht nach § 43 Abs. 1 Z 2; dem Verlangen der Bibliotheken nach Übermittlung des angebotenen Druckwerkes ist binnen einem weiteren Monat ab Einlangen der Aufforderung zu entsprechen.
-(2) In den Fällen des § 43 Abs. 2 genügt die Ablieferung oder Übermittlung von Stücken der vom Hersteller ausgelieferten Art. (3) Werden Druckwerke, deren Ladenpreis den Betrag von 1 600 S übersteigt, nicht binnen sechs Wochen zurückgestellt, so hat die empfangsberechtigte Stelle die Hälfte des Ladenpreises zu vergüten. Bei Werken, die aus zwei oder mehreren einzeln verkäuflichen Teilen bestehen, ist eine Vergütung für jeden dieser Werkteile zu leisten, dessen Ladenpreis den angegebenen Betrag übersteigt.
+§ 44. (1) Der Ablieferungspflicht nach § 43 Abs. 1 Z 1 und § 43a hat der Medieninhaber (Verleger) binnen einem Monat nach Beginn der Verbreitung, der Hersteller in den Fällen des § 43 Abs. 2 binnen einem Monat ab Herstellung nachzukommen. Gleiches gilt für die Anbietungspflichten nach § 43 Abs. 1 Z 2 und § 43a; dem Verlangen der Bibliotheken nach Übermittlung ist binnen einem weiteren Monat ab Einlangen der Aufforderung zu entsprechen.
+(2) In den Fällen des § 43 Abs. 2 genügt die Ablieferung oder Übermittlung von Stücken der vom Hersteller ausgelieferten Art. Gleiches gilt für Medienwerke gemäß § 43a.
+(3) Werden Druckwerke, deren Ladenpreis den Betrag von 2 000 S übersteigt, nicht binnen sechs Wochen zurückgestellt, so hat die empfangsberechtigte Stelle die Hälfte des Ladenpreises zu vergüten. Bei Werken, die aus zwei oder mehreren einzeln verkäuflichen Teilen bestehen, ist eine Vergütung für jeden dieser Werkteile zu leisten, dessen Ladenpreis den angegebenen Betrag übersteigt.
+(4) Werden sonstige Medienwerke, deren Ladenpreis den Betrag von 1 000 S übersteigt, nicht binnen sechs Wochen zurückgestellt, so hat die empfangsberechtigte Stelle die Hälfte des Ladenpreises zu vergüten. Bei Werken, die aus zwei oder mehreren einzeln verkäuflichen Teilen bestehen, ist eine Vergütung für jeden dieser Werkteile zu leisten, dessen Ladenpreis den angegebenen Betrag übersteigt. Werden sonstige Medienwerke, deren Ladenpreis den Betrag von 1 000 S nicht übersteigt, nicht zurückgestellt, so hat die empfangsberechtigte Stelle dem zur Ablieferung Verpflichteten, wenn für das abgelieferte Medienwerk nachweislich eine Vergütung an Dritte für die Einräumung von Lizenzen zu leisten war, diesen Aufwand zu ersetzen.
 
 ## Art. 1 § 45
-<!-- {"label":"Art. 1 § 45","id":"NOR12014329","since":"1993-07-01","amended_by":"BGBl. Nr. 20/1993"} -->
+<!-- {"label":"Art. 1 § 45","id":"NOR40010125","since":"2000-09-01","amended_by":"BGBl. I Nr. 75/2000"} -->
 
 Durchsetzung
-§ 45. (1) Werden Bibliotheksstücke nicht rechtzeitig abgeliefert oder angeboten oder wird dem Verlangen auf Übermittlung der angebotenen Stücke nicht rechtzeitig entsprochen, so können die empfangsberechtigten Stellen zur Durchsetzung ihres Anspruches die Erlassung eines Bescheides durch die im Abs. 2 bezeichneten Behörden begehren, in dem die Ablieferung dem nach § 43 dazu Verpflichteten aufgetragen wird.
-(2) Wer der ihm nach § 43 obliegenden Ablieferungs- oder Anbietungspflicht nicht nachkommt, begeht eine Verwaltungsübertretung und ist hiefür von der nach dem Verlags- oder Herstellungsort zuständigen Bezirksverwaltungsbehörde, im örtlichen Wirkungsbereich einer Bundespolizeibehörde von dieser, mit Geldstrafe bis zu 30 000 S zu bestrafen.
+§ 45. (1) Werden Bibliotheksstücke nicht rechtzeitig abgeliefert oder angeboten oder wird dem Verlangen auf Übermittlung der angebotenen Stücke nicht rechtzeitig entsprochen, so können die empfangsberechtigten Stellen zur Durchsetzung ihres Anspruches die Erlassung eines Bescheides durch die im Abs. 2 bezeichneten Behörden begehren, in dem die Ablieferung dem nach § 43 oder § 43a dazu Verpflichteten aufgetragen wird.
+(2) Wer der ihm nach § 43 oder § 43a obliegenden Ablieferungs- oder Anbietungspflicht nicht nachkommt, begeht eine Verwaltungsübertretung und ist hiefür von der nach dem Verlags- oder Herstellungsort zuständigen Bezirksverwaltungsbehörde, im örtlichen Wirkungsbereich einer Bundespolizeibehörde von dieser, mit Geldstrafe bis zu 30 000 S zu bestrafen.
 
 ## Art. 1 § 46
 <!-- {"label":"Art. 1 § 46","id":"NOR12014330","since":"1993-07-01","amended_by":"BGBl. Nr. 20/1993"} -->
@@ -587,14 +598,18 @@ Schlussbestimmungen zu Novellen
 Art. I §§ 43a, 44 und 45 sowie Art. VII in der Fassung des Bundesgesetzes BGBl. I Nr. 75/2000 treten mit 1. September 2000 in Kraft.
 
 ## Art. 7
-<!-- {"label":"Art. 7","id":"NOR12160097","since":"1997-08-20"} -->
+<!-- {"label":"Art. 7","id":"NOR40010127","since":"2000-09-01","amended_by":"BGBl. I Nr. 75/2000"} -->
 
 Artikel VII
-(Anm.: Zu den §§ 8, 8a und 31, BGBl. Nr. 314/1981)
-(1) Der Art. I mit Ausnahme des § 149d Abs. 1 Z 3 und des VII. Abschnittes des XII. Hauptstückes der StPO und der darauf Bezug nehmenden Bestimmungen sowie die Art. II bis IV dieses Bundesgesetzes treten mit 1. Jänner 1998 in Kraft und mit 31. Dezember 2001 außer Kraft. Der VII. Abschnitt des XII. Hauptstückes der StPO und die darauf Bezug nehmenden Bestimmungen sowie der Art. VI dieses Bundesgesetzes treten mit 1. Oktober 1997, § 149d Abs. 1 Z 3 und die darauf Bezug nehmenden Bestimmungen mit 1. Juli 1998 in Kraft und mit 31. Dezember 2001 außer Kraft. Mit dem Außerkrafttreten treten die bisherigen Bestimmungen wieder in Kraft.
-(2) Im Zusammenhang mit Art. I, V und VI dieses Bundesgesetzes können bereits von dem der Kundmachung folgenden Tag an organisatorische und personelle Maßnahmen getroffen sowie Durchführungsverordnungen erlassen werden; letztere dürfen aber erst mit dem Inkrafttreten dieses Bundesgesetzes in Wirksamkeit gesetzt werden.
-(3) Spätestens sechs Monate vor dem Außerkrafttreten nach Abs. 1 haben der Bundesminister für Inneres und der Bundesminister für Justiz dem Nationalrat einen Bericht über die Erfahrungen mit der Anwendung, Durchführung und Kontrolle der besonderen Ermittlungsmaßnahmen vorzulegen.
-(4) Mit der Vollziehung der Art. I bis IV dieses Bundesgesetzes ist der Bundesminister für Justiz, mit der Vollziehung des Art. VI der Bundesminister für Inneres betraut.
+Vollziehung
+Mit der Vollziehung dieses Bundesgesetzes sind betraut:
+- 1. hinsichtlich des Art. I § 1 Abs. 1 Z 12, §§ 6 bis 23, §§ 28 bis 42 und § 46 Abs. 1 bis 3 sowie des Art. VI Abs. 2 bis 8 der Bundesminister für Justiz;
+- 2. hinsichtlich des Art. I §§ 2 bis 5 und des Art. VI Abs. 1 der Bundesminister für Justiz und der Bundesminister für Wirtschaft und Arbeit;
+- 3. hinsichtlich des Art. I §§ 27, 45, 46 Abs. 4 und 49 der Bundesminister für Inneres;
+- 4. hinsichtlich des Art. I § 43a der Bundeskanzler im Einvernehmen mit dem Bundesminister für Bildung, Wissenschaft und Kultur;
+- 5. hinsichtlich des Art. I §§ 47 und 48 der Bundesminister für Inneres und der Bundeskanzler;
+- 6. hinsichtlich des Art. II der jeweils zuständige Bundesminister und
+- 7. im Übrigen der Bundeskanzler.
 
 ## Art. 8 § 2
 <!-- {"label":"Art. 8 § 2","id":"NOR12160037","since":"1989-01-01"} -->
