@@ -105,12 +105,13 @@ Bewilligungsklassen
 (4) Eine Amateurfunkbewilligung für die Leistungsstufe D ist auf Antrag nur Amateurfunkvereinen und im öffentlichen Interesse tätigen Organisationen zu erteilen und kann von den Ergebnissen der Durchführung eines Probebetriebes abhängig gemacht werden. In diesem Fall ist eine mit sechs Monaten befristete Bewilligung zur Durchführung des Probebetriebes zu erteilen.
 
 ## § 10
-<!-- {"label":"§ 10","id":"NOR12159634","since":"1999-04-23"} -->
+<!-- {"label":"§ 10","id":"NOR40028348","since":"2002-02-13","amended_by":"BGBl. II Nr. 69/2002"} -->
 
 Belegte Bandbreiten
 § 10. (1) Die belegte Bandbreite ist entsprechend dem Stand der Technik auf das für die verwendete Sendeart notwendige Ausmaß zu beschränken.
 (2) Im Amateurfunkdienst darf die belegte Bandbreite folgende Werte nicht überschreiten:
-bis 30 MHz 7 kHz
+bis 1,5 MHz gemäß Abs. 3
+1,5 bis 30 MHz 7 kHz
 30 bis 300 MHz 40 kHz
 300 bis 3 000 MHz 1 000 kHz
 über 3 000 MHz 10 000 kHz
@@ -199,11 +200,11 @@ Es gilt der jeweils weniger strenge Wert.
 (2) Die Störstrahlungsleistung der Empfänger der Amateurfunkstelle darf bei keiner diskreten Frequenz 4 nW überschreiten.
 
 ## § 19
-<!-- {"label":"§ 19","id":"NOR12159643","since":"1999-04-23"} -->
+<!-- {"label":"§ 19","id":"NOR40028349","since":"2002-02-13","amended_by":"BGBl. II Nr. 69/2002"} -->
 
-Zulässiger Empfang
+**Zulässiger Empfang**
 § 19. Mit der Empfangsanlage einer Amateurfunkstelle dürfen nur folgende Aussendungen empfangen werden:
-- 1. Aussendungen anderer Amateurfunkstellen,
+- 1. Aussendungen in den dem Amateurfunkdienst zugewiesenen Frequenzbändern,
 - 2. Rundfunkaussendungen,
 - 3. Nachrichten an alle, soweit sie für den allgemeinen Gebrauch in der Öffentlichkeit bestimmt sind, und
 - 4. Not- und Katastrophenfunkverkehr.
@@ -294,7 +295,7 @@ Prüfungskategorien
 (3) Die Prüfungskategorie 3 umfasst den Nachweis der erforderlichen Kenntnisse für den Betrieb von Amateurfunkstellen innerhalb Österreichs im Frequenzbereich 430-440 MHz mit allen festgesetzten Sendearten außer Morsetelegraphie.
 
 ## § 27
-<!-- {"label":"§ 27","id":"NOR12159651","since":"1999-04-23"} -->
+<!-- {"label":"§ 27","id":"NOR40028350","since":"2002-02-13","amended_by":"BGBl. II Nr. 69/2002"} -->
 
 Prüfungsumfang
 § 27. (1) Die Prüfung hat folgende Gegenstände zu umfassen:
@@ -321,7 +322,7 @@ Rufzeichen
 Führung des Funktagebuches
 IARU Bandpläne
 Abwicklung des Amateurfunkverkehrs (Rufzeichen, Not- und Katastrophenfunkverkehr)
-Morsetelegraphie (Aufnahme und Geben eines Amateurfunk-Klartextes durch jeweils drei Minuten, im Tempo von mindestens 60 Zeichen pro Minute ohne fremde Hilfe mit einer Morsetaste freier Wahl, mit höchstens vier Fehlern bei der Aufnahme und höchstens einem unkorrigierten und vier korrigierten Fehlern beim Geben.)
+Morsetelegraphie [Aufnahme und Geben eines Amateurfunk-Klartextes durch jeweils drei Minuten, im Tempo von mindestens fünf Worten pro Minute (25 Zeichen pro Minute) ohne fremde Hilfe mit einer Morsetaste freier Wahl, mit höchstens vier Fehlern bei der Aufnahme und höchstens einem unkorrigierten und vier korrigierten Fehlern beim Geben. Auf Antrag ist dieser Prüfungsteil im Tempo von mindestens zwölf Worten pro Minute (60 Zeichen pro Minute) ohne fremde Hilfe mit einer Morsetaste freier Wahl, mit höchstens vier Fehlern bei der Aufnahme und höchstens einem unkorrigierten und vier korrigierten Fehlern beim Geben abzunehmen.]
 (2) Der Umfang des Prüfungsstoffes ist auf den Berechtigungsumfang der angestrebten Prüfungskategorie abzustimmen.
 (3) Im Rahmen einer Ergänzungsprüfung zur Erlangung eines Amateurfunkprüfungszeugnisses einer höheren Prüfungskategorie sind mit Bedacht auf die damit erweiterten Befugnisse die zusätzlich erforderlichen Kenntnisse und Fertigkeiten nachzuweisen.
 
@@ -355,7 +356,7 @@ Anerkennung von CEPT-Zertifikaten
 - 2. der Einsatz der Betriebsfrequenzen hinsichtlich bereits zugeteilter oder geplanter in- und ausländischer Frequenzen störungsfrei erfolgen kann.
 
 ## § 31
-<!-- {"label":"§ 31","id":"NOR12159655","since":"1999-04-23"} -->
+<!-- {"label":"§ 31","id":"NOR40028351","since":"2002-02-13","amended_by":"BGBl. II Nr. 69/2002"} -->
 
 Bewilligungsverfahren für Bakensender
 § 31. Dem Antrag ist eine technische Beschreibung des Bakensenders sowie ein technisches Zusatzblatt anzuschließen, aus welchem die zu übertragenden Informationen sowie die nachstehenden Daten hervorgehen:
@@ -370,7 +371,7 @@ Azimut (Grad)
 Öffnungswinkel (Grad)
 Sendefrequenz (MHz)/Kanalbezeichnung
 Bezeichnung der Aussendung (Bandbreite und Sendeart)
-Senderleistung/Strahlungsleistung (W)
+Sendeleistung/Strahlungsleistung (W)
 Kabeldämpfung (dB)
 Fernsteuer-Empfänger: Frequenz/Sendeart
 
@@ -412,7 +413,7 @@ Rufzeichen von Bakensendern
 - 2. der Einsatz der Betriebsfrequenzen hinsichtlich bereits zugeteilter oder geplanter in- und ausländischer Frequenzen störungsfrei erfolgen kann.
 
 ## § 37
-<!-- {"label":"§ 37","id":"NOR12159661","since":"1999-04-23"} -->
+<!-- {"label":"§ 37","id":"NOR40028352","since":"2002-02-13","amended_by":"BGBl. II Nr. 69/2002"} -->
 
 Bewilligungsverfahren für Relaisfunkstellen
 § 37. Dem Antrag ist eine technische Beschreibung der Relaisfunkstelle sowie ein technisches Zusatzblatt anzuschließen, aus welchem die nachstehenden Daten hervorgehen:
@@ -427,7 +428,7 @@ Azimut (Grad)
 Öffnungswinkel (Grad)
 Sende- und Empfangsfrequenz (MHz)/Kanalbezeichnung
 Bezeichnung der Aussendung (Bandbreite und Sendeart)
-Senderleistung/Strahlungsleistung (W)
+Sendeleistung/Strahlungsleistung (W)
 Kabeldämpfung (dB)
 Fernsteuer-Empfänger: Frequenz/Sendeart
 
@@ -579,7 +580,7 @@ Der Inhaber ist ferner berechtigt, eine Amateurfunkstelle nach den Bestimmungen 
 Cette licence de radioamateur correspond a la Recommandation T/R61-01 de la CEPT.
 
 ## Anl. 2
-<!-- {"label":"Anl. 2","id":"NOR12159673","since":"1999-04-23"} -->
+<!-- {"label":"Anl. 2","id":"NOR40028353","since":"2002-02-13","amended_by":"BGBl. II Nr. 69/2002"} -->
 
 Anlage 2
 Dem Amateurfunkdienst gemäß § 11 zugewiesene Frequenzbereiche
@@ -662,13 +663,13 @@ Ein Sendebetrieb ist nur an festen Standorten in den nachstehenden
 Gebieten zulässig:
 Vorarlberg, Tirol, Kärnten, Salzburg, Steiermark und Burgenland; Wien und Niederösterreich östlich der Verbindungslinie zwischen den Fernsehsender-Standorten Semmering/Sonnwendstein - Anninger (Richtfunkstation) - Wien/Himmelhof - Wien/Neuwaldegg - Wien/Kahlenberg - Bisamberg (Mittelwellen Sender) - Poysdorf/Galgenberg und Verlängerung bis zur Staatsgrenze; Niederösterreich und Oberösterreich westlich der Verbindungslinie zwischen den Fernsehsender-Standorten Freistadt - Erla - Maria Neustift - Altenmarkt/Enns.
 Zulässige technische Merkmale:
-Sendearten: A1A, J2B, F1B, J3E (inklusive Packet Radio)
+Sendearten: A1A, J2B, J2D, F1B, F1D, F2D und J3E (inklusive Packet Radio)
 Sendeleistung: maximale Sender-Spitzenleistung (PEP) 100 Watt Sendeantenne(n): drehbare Richtantenne(n), horizontal polarisiert; Halbwertsbreite 3 dB, maximal +-50 Grad (Öffnungswinkel)
 Die erste Inbetriebnahme sowie die dauernde Außerbetriebnahme sind der örtlich zuständigen Funküberwachung anzuzeigen. Der Bewilligungsinhaber/Stationsverantwortliche muss während des Sendebetriebes jederzeit telefonisch erreichbar sein, um im Störungsfall eine sofortige Abschaltung der störenden Amateurfunkstelle veranlassen zu können.
 *2) Fernsehaussendungen in den Sendearten C3F, H3F, J3F, R3F sind nur auf den Frequenzen 433,750 MHz und 434,250 MHz und ohne Tonaussendung zulässig, wobei die Bandgrenze 439,100 MHz nicht überschritten werden darf.
 
 ## Anl. 3
-<!-- {"label":"Anl. 3","id":"NOR12159674","since":"1999-04-23"} -->
+<!-- {"label":"Anl. 3","id":"NOR40028354","since":"2002-02-13","amended_by":"BGBl. II Nr. 69/2002"} -->
 
 Anlage 3
 Für den Amateurfunkdienst gemäß § 7 festgesetzte Sendearten
@@ -720,7 +721,7 @@ Pegel, ein einziger Kanal, der analoge Informationen enthält:
 Fernsprechen R3E 1, 2, 3
 Fernsehen (Bild) R3F 1, 2, 3
 FREQUENZMODULIERTE (F) oder PHASENMODULIERTE (G) AUSSENDUNGEN
-Im Amateurfunkdienst darf auch Phasenmodulation verwendet werden. In diesem Fall ist das erste Hauptmerkmal „F'' durch „G'' zu ersetzen.
+Im Amateurfunkdienst darf auch Phasenmodulation verwendet werden. In diesem Fall ist das erste Hauptmerkmal „F” durch „G” zu ersetzen.
 Frequenzmodulation, ein einziger Kanal, der quantisierte oder digitale Information enthält, ohne Verwendung eines modulierten Hilfsträgers:
 Morsetelegraphie F1A 1
 Fernschreibtelegraphie F1B 1
@@ -728,6 +729,7 @@ Fernschreibtelegraphie
 (RTTY) F1B 1, 2, 3
 Faksimile F1C 1, 2, 3
 Fernwirken F1D nur Relais
+Packet Radio F1D 1, 2, 3
 Frequenzmodulation, ein einziger Kanal, der quantisierte oder
 digitale Information enthält, unter Verwendung eines modulierten
 Hilfsträgers:
@@ -760,15 +762,18 @@ Fernsprechen K3E 1, 2
 L3E 1, 2
 M3E 1, 2
 Q3E 1, 2
+KOMBINIERTE AMPLITUDEN-FREQUENZMODULIERTE AUSSENDUNGEN
+Fernsehen (Bild und Ton) D8W 1, 2, 3
+(Bild in C3F wobei der Bildträger zusätzlich mit Schmalband F3E mit einem Hub von maximal 5 kHz moduliert wird.)
 
 ## Anl. 4
-<!-- {"label":"Anl. 4","id":"NOR12159675","since":"1999-04-23"} -->
+<!-- {"label":"Anl. 4","id":"NOR40028355","since":"2002-02-13","amended_by":"BGBl. II Nr. 69/2002"} -->
 
 Anlage 4
 (Anm.: Anlage nicht direkt darstellbar)
 REPUBLIK ÖSTERREICH
 Republic of Austria
-Republique d'Autriche
+Republique d`Autriche
 Fernmeldebüro für
 ..................... GZ ..................
 als Fernmeldebehörde I. Instanz
@@ -804,15 +809,21 @@ licence class is classified as being CEPT licence class ......, as
 listed in Columns 4 respectively 5 of Appendix II of Recommendation
 T/R61-01.
 a reussi un examen de radioamateur conformement au reglement de
-l'Union internationale des telecommunications (UIT). L'epreuve en
+l`Union internationale des telecommunications (UIT). L`epreuve en
 question correspond a la classification ...... de la Recommandation
 CEPT T/R61-02 (HAREC). Conformement a la reglementation regissant
-les radioamateurs de l'Autriche, le titulaire du present certificat
-est en droit d'obtenir la licence nationale dela categorie .......
+les radioamateurs de l`Autriche, le titulaire du present certificat
+est en droit d`obtenir la licence nationale dela categorie .......
 En application de la Recommandation CEPT T/R61-01, la licence
 nationale de cette categorie correspond a la classification ......,
-comme defini dans les colonnes 4 respectivement 5 de l'Annexe II de
+comme defini dans les colonnes 4 respectivement 5 de l`Annexe II de
 la Recommandation CEPT T/R61-01.
+Zusatz für Stufe 1: Die Prüfung aus Morsetelegrafie wurde im Tempo
+von ... Worte pro Minute (... Zeichen pro Minute) abgelegt.
+Supplement for licence class 1: The examination has been passed with
+a speed of ... words per minute (... signs per minute).
+Note additionelle pour catègorie 1: L`examen a ètè réussi à la
+vitesse de ... mots à la minute (... signes à la minute).
 ..................., am ...................
 Vorsitzender
 Prüfer Prüfer
@@ -822,7 +833,7 @@ richten.
 Officials requiring information about this certificate should
 address their enquiries to the issuing national Authority.
 Les autorites officielles desirant des informations sur ce document
-devront adresser leurs demandes a l'Autorite nationale competente
+devront adresser leurs demandes a l`Autorite nationale competente
 mentionnee ci-dessous.
 Anschrift/Address/Adresse
 Fernmeldebüro für ..............
