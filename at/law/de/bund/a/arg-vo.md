@@ -31,7 +31,7 @@ language_status: "official"
 § 3. Diese Verordnung tritt am 1. Juli 1984 in Kraft.
 
 ## Anl. 1
-<!-- {"label":"Anl. 1","id":"NOR12111384","since":"1996-03-23","amended_by":"BGBl. Nr. 139/1996"} -->
+<!-- {"label":"Anl. 1","id":"NOR12113612","since":"1997-01-11","amended_by":"BGBl. I Nr. 5/1997"} -->
 
 Anlage
 Ausnahmen von der Wochenend- und Feiertagsruhe (Ausnahmekatalog)
@@ -745,9 +745,7 @@ Die Kontrolle, Überprüfung und Genehmigung bzw. Ablehnung von Kreditkartenums�
 - 22. Vereine zur Förderung der Verkehrssicherheit, die gemäß § 130 Abs. 2 Z II Z 6 Kraftfahrgesetz 1967 im Kraftfahrbeirat vertreten sind
 Journaldienst in der Zentrale durch einen Mitarbeiter an Wochenenden und Feiertagen, an denen auf Grund der bisherigen Erfahrungen ein erhöhtes Verkaufsaufkommen zu erwarten ist, insbesondere zu Ostern, Pfingsten und Weihnachten.
 XVII. Handel
-- 1. Verkaufstätigkeiten an Samstagen
-  - a) Alle Tätigkeiten in Verkaufsstellen im Sinne des § 1 Abs. 1 bis 3 des Ladenschlußgesetzes, BGBl. Nr. 156/1958, soweit die jeweils geltenden Ladenschlußvorschriften ein Offenhalten dieser Verkaufsstellen vorsehen;
-  - b) das Feilbieten im Umherziehen gemäß § 53 Abs. 1 GewO 1973, soweit die geltenden Ladenschlußvorschriften eine solche Tätigkeit zulassen.
+- 1. (Anm.: aufgehoben durch BGBl. I Nr. 5/1997)
 - 1a. Inventurarbeiten an Samstagen
 Arbeiten zur Erstellung und Überprüfung von
   - a) Inventuren zum Ende eines Kalender(Wirtschafts)jahres
