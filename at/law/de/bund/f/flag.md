@@ -18,7 +18,7 @@ language_status: "official"
 § 1. Zur Herbeiführung eines Lastenausgleiches im Interesse der Familie werden die nach diesem Bundesgesetz vorgesehenen Leistungen gewährt.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR12095361","since":"1992-09-01","amended_by":"BGBl. Nr. 311/1992"} -->
+<!-- {"label":"§ 2","id":"NOR12109671","since":"1994-07-01","amended_by":"BGBl. Nr. 314/1994"} -->
 
 **ABSCHNITT I**
 **Familienbeihilfe**
@@ -30,7 +30,7 @@ language_status: "official"
 - e) für volljährige Kinder, die das 27. Lebensjahr noch nicht vollendet haben, für die Zeit zwischen der Beendigung des Präsenz- oder Zivildienstes und dem Beginn oder der Fortsetzung der Berufsausbildung, wenn die Berufsausbildung zum frühestmöglichen Zeitpunkt nach dem Ende des Präsenz- oder Zivildienstes begonnen oder fortgesetzt wird,
 - f) für volljährige Kinder, die das 21. Lebensjahr noch nicht vollendet haben, wenn sie
   - aa) weder den Präsenzdienst noch den Zivildienst leisten und
-  - bb) beim Arbeitsamt als Arbeitsuchende vorgemerkt sind und weder einen Anspruch auf eine Leistung nach dem Arbeitslosenversicherungsgesetz 1977, BGBl. Nr. 609, haben noch eine Beihilfe nach dem Arbeitsmarktförderungsgesetz, BGBl. Nr. 31/1969, erhalten; das Vorliegen dieser Voraussetzungen ist durch eine Bestätigung des Arbeitsamtes nachzuweisen.
+  - bb) bei der regionalen Geschäftsstelle des Arbeitsmarktservice als Arbeitsuchende vorgemerkt sind und weder einen Anspruch auf eine Leistung nach dem Arbeitslosenversicherungsgesetz 1977, BGBl. Nr. 609, haben noch eine Beihilfe zur Deckung des Lebensunterhaltes durch das Arbeitsmarktservice erhalten; das Vorliegen dieser Voraussetzungen ist durch eine Bestätigung des Arbeitsmarktservice nachzuweisen.
 (Anm.: lit. g aufgehoben durch BGBl. Nr. 311/1992)
 (2) Anspruch auf Familienbeihilfe für ein im Abs. 1 genanntes Kind hat die Person, zu deren Haushalt das Kind gehört. Eine Person, zu deren Haushalt das Kind nicht gehört, die jedoch die Unterhaltskosten für das Kind überwiegend trägt, hat dann Anspruch auf Familienbeihilfe, wenn keine andere Person nach dem ersten Satz anspruchsberechtigt ist.
 (3) Im Sinne dieses Abschnittes sind Kinder einer Person
@@ -87,7 +87,7 @@ Ein Kind gilt bei beiden Elternteilen als haushaltszugehörig, wenn diese einen 
 (5) Kein Anspruch auf Familienbeihilfe besteht für Kinder, für die Anspruch auf eine gleichartige ausländische Beihilfe besteht. Die Gewährung einer Ausgleichszahlung (§ 4 Abs. 2) wird dadurch nicht ausgeschlossen.
 
 ## § 6
-<!-- {"label":"§ 6","id":"NOR12095366","since":"1992-09-01","amended_by":"BGBl. Nr. 311/1992"} -->
+<!-- {"label":"§ 6","id":"NOR12109672","since":"1994-07-01","amended_by":"BGBl. Nr. 314/1994"} -->
 
 § 6. (1) Anspruch auf Familienbeihilfe haben auch minderjährige Vollwaisen, wenn
 - a) sie im Inland einen Wohnsitz oder ihren gewöhnlichen Aufenthalt haben,
@@ -100,7 +100,7 @@ Ein Kind gilt bei beiden Elternteilen als haushaltszugehörig, wenn diese einen 
 - d) wegen einer vor Vollendung des 21. Lebensjahres oder während einer späteren Berufsausbildung, jedoch spätestens vor Vollendung des 27. Lebensjahres, eingetretenen körperlichen oder geistigen Behinderung voraussichtlich dauernd außerstande sind, sich selbst den Unterhalt zu verschaffen, und sich in keiner Anstaltspflege befinden, oder
 - e) das 21. Lebensjahr noch nicht vollendet haben und
   - aa) weder den Präsenzdienst noch den Zivildienst leisten und
-  - bb) beim Arbeitsamt als Arbeitsuchende vorgemerkt sind und weder einen Anspruch auf eine Leistung nach dem Arbeitslosenversicherungsgesetz 1977, BGBl. Nr. 609, haben noch eine Beihilfe nach dem Arbeitsmarktförderungsgesetz, BGBl. Nr. 31/1969, erhalten; das Vorliegen dieser Voraussetzungen ist durch eine Bestätigung des Arbeitsamtes nachzuweisen.
+  - bb) bei der regionalen Geschäftsstelle des Arbeitsmarktservice als Arbeitsuchende vorgemerkt sind und weder einen Anspruch auf eine Leistung nach dem Arbeitslosenversicherungsgesetz 1977, BGBl. Nr. 609, haben noch eine Beihilfe zur Deckung des Lebensunterhaltes durch das Arbeitsmarktservice erhalten; das Vorliegen dieser Voraussetzungen ist durch eine Bestätigung des Arbeitsmarktservice nachzuweisen.
 (Anm.: lit. f aufgehoben durch BGBl. Nr. 311/1992)
 (3) Keinen Anspruch auf Familienbeihilfe nach Abs. 1 oder 2 haben Vollwaisen, die das 18. Lebensjahr vollendet haben und Einkünfte gemäß § 2 Abs. 3 des Einkommensteuergesetzes 1988 in einem 3 500 S monatlich übersteigenden Betrag beziehen. Bei erheblich behinderten Vollwaisen (§ 8 Abs. 5 bis 7) erhöht sich dieser Betrag auf die Höhe des Richtsatzes gemäß § 293 Abs. 1 lit. a, bb im Zusammenhang mit Abs. 2 des Allgemeinen Sozialversicherungsgesetzes, BGBl. Nr. 189/1955. Bei der Ermittlung der Einkünfte der Vollwaise bleiben außer Betracht:
 - a) die durch Gesetz als einkommensteuerfrei erklärten Bezüge,
@@ -116,14 +116,14 @@ Ein Kind gilt bei beiden Elternteilen als haushaltszugehörig, wenn diese einen 
 § 7. Für ein Kind wird Familienbeihilfe nur einer Person gewährt.
 
 ## § 8
-<!-- {"label":"§ 8","id":"NOR12095368","since":"1994-01-01","amended_by":"BGBl. Nr. 531/1993"} -->
+<!-- {"label":"§ 8","id":"NOR12109800","since":"1994-07-01","amended_by":"BGBl. Nr. 314/1994"} -->
 
 § 8. (1) Der einer Person zustehende Betrag an Familienbeihilfe bestimmt sich nach der Anzahl und dem Alter der Kinder, für die ihr Familienbeihilfe gewährt wird.
 (2) Die Familienbeihilfe beträgt für jedes Kind monatlich 1 400 S. Die Familienbeihilfe erhöht sich für jedes Kind ab Beginn des Kalenderjahres, in dem das Kind das 10. Lebensjahr vollendet, um monatlich 250 S; sie erhöht sich weiters ab 1. September 1992 ab Beginn des Kalendermonats, in dem das Kind das 19. Lebensjahr vollendet, um monatlich 300 S.
 (3) Die Familienbeihilfe einer Vollwaise (§ 6) beträgt monatlich 1 400 S; sie erhöht sich ab Beginn des Kalenderjahres, in dem die Vollwaise das 10. Lebensjahr vollendet, um monatlich 250 S; sie erhöht sich weiters ab 1. September 1992 ab Beginn des Kalendermonats, in dem die Vollwaise das 19. Lebensjahr vollendet, um monatlich 300 S.
 (4) Für jedes Kind, das erheblich behindert ist, erhöht sich die Familienbeihilfe monatlich um 1 650 S.
 (5) Als erheblich behindert gilt ein Kind, bei dem eine nicht nur vorübergehende Funktionsbeeinträchtigung im körperlichen, geistigen oder psychischen Bereich oder in der Sinneswahrnehmung besteht. Als nicht nur vorübergehend gilt ein Zeitraum von voraussichtlich mehr als drei Jahren. Der Grad der Behinderung muß mindestens 50 vH betragen, soweit es sich nicht um ein Kind handelt, das voraussichtlich dauernd außerstande ist, sich selbst den Unterhalt zu verschaffen. Für die Einschätzung des Grades der Behinderung sind die Vorschriften der §§ 7 und 9 Abs. 1 des Kriegsopferversorgungsgesetzes 1957, BGBl. Nr. 152 in der jeweils geltenden Fassung, und die diesbezügliche Verordnung des Bundesministeriums für soziale Verwaltung vom 9. Juni 1965, BGBl. Nr. 150 in der jeweils geltenden Fassung, anzuwenden. Die erhebliche Behinderung ist spätestens nach fünf Jahren neu festzustellen, soweit nicht Art und Umfang eine Änderung ausschließen.
-(6) Der Grad der Behinderung oder die voraussichtlich dauernde Unfähigkeit, sich selbst den Unterhalt zu verschaffen, ist durch eine Bescheinigung eines inländischen Amtsarztes, einer inländischen Universitätsklinik, einer Fachabteilung einer inländischen Krankenanstalt oder eines Mobilen Beratungsdienstes der Landesinvalidenämter nachzuweisen. Kann auf Grund dieser Bescheinigung die erhöhte Familienbeihilfe nicht gewährt werden, hat das Finanzamt einen Bescheid zu erlassen. Zur Entscheidung über eine Berufung gegen diesen Bescheid hat die Finanzlandesdirektion ein Gutachten des nach dem Wohnsitz des Berufungswerbers zuständigen Landesinvalidenamtes einzuholen. Benötigt das Landesinvalidenamt hiefür ein weiteres Sachverständigengutachten, sind die diesbezüglichen Kosten aus Mitteln des Ausgleichsfonds für Familienbeihilfen zu ersetzen.
+(6) Der Grad der Behinderung oder die voraussichtlich dauernde Unfähigkeit, sich selbst den Unterhalt zu verschaffen, ist durch eine Bescheinigung eines inländischen Amtsarztes, einer inländischen Universitätsklinik, einer Fachabteilung einer inländischen Krankenanstalt oder eines Mobilen Beratungsdienstes der Bundesämter für Soziales und Behindertenwesen nachzuweisen. Kann auf Grund dieser Bescheinigung die erhöhte Familienbeihilfe nicht gewährt werden, hat das Finanzamt einen Bescheid zu erlassen. Zur Entscheidung über eine Berufung gegen diesen Bescheid hat die Finanzlandesdirektion ein Gutachten des nach dem Wohnsitz des Berufungswerbers zuständigen Bundesamtes für Soziales und Behindertenwesen einzuholen. Benötigt das Bundesamt für Soziales und Behindertenwesen hiefür ein weiteres Sachverständigengutachten, sind die diesbezüglichen Kosten aus Mitteln des Ausgleichsfonds für Familienbeihilfen zu ersetzen.
 (7) Die Abs. 4 bis 6 gelten sinngemäß für Vollwaisen, die gemäß § 6 Anspruch auf Familienbeihilfe haben.
 (8) Die Familienbeihilfe beträgt für Kinder, die sich ständig im Ausland aufhalten und für die ein Anspruch auf Familienbeihilfe auf Grund von Staatsverträgen besteht (§ 5 Abs. 4), monatlich für jedes Kind die Hälfte des Betrages, der nach Abs. 2 als Familienbeihilfe für ein Kind vorgesehen ist, wenn die Höhe der Familienbeihilfe nach den Rechtsvorschriften des Landes, in dem sich die Kinder ständig aufhalten, geringer ist als die Hälfte der nach Abs. 2 vorgesehenen Familienbeihilfe und die Staatsverträge keine andere Regelung in bezug auf die Höhe der Familienbeihilfe vorsehen.
 
@@ -565,14 +565,14 @@ Die österreichische Staatsbürgerschaft des Kindes wird durch die österreichis
 bezieht.
 
 ## § 35b
-<!-- {"label":"§ 35b","id":"NOR12095422","since":"1991-01-01","amended_by":"BGBl. Nr. 367/1991"} -->
+<!-- {"label":"§ 35b","id":"NOR12109673","since":"1994-07-01"} -->
 
 § 35b. (1) Der Zuschlag zur Geburtenbeihilfe steht nur zu, wenn das monatliche Familieneinkommen den Betrag nicht übersteigt, der der Höchstbeitragsgrundlage zur Sozialversicherung (§ 45 ASVG) für einen vollen Kalendermonat entspricht.
 (2) Als monatliches Familieneinkommen gilt der Gesamtbetrag der steuerpflichtigen Einkünfte gemäß § 2 Abs. 3 des Einkommensteuergesetzes 1988, die die das Kind betreuende Person und deren im gemeinsamen Haushalt lebender Ehegatte oder Lebensgefährte monatlich beziehen, zuzüglich folgender Bezüge:
 - 1. Versorgungsleistungen an Kriegsbeschädigte und Hinterbliebene oder diesen gleichgestellte Personen auf Grund der versorgungsrechtlichen Bestimmungen sowie auf Grund des Heeresversorgungsgesetzes, BGBl. Nr. 27/1964,
 - 2. das versicherungsmäßige Arbeitslosengeld und die Notstandshilfe oder an deren Stelle tretende Ersatzleistungen,
 - 3. die Überbrückungshilfe für Bundesbedienstete nach den besonderen gesetzlichen Regelungen sowie gleichartige Bezüge, die auf Grund besonderer landesgesetzlicher Regelungen gewährt werden,
-- 4. Beihilfen nach dem Arbeitsmarktförderungsgesetz, BGBl. Nr. 31/1969, soweit es sich um eine Beihilfe zur Deckung des Lebensunterhaltes handelt,
+- 4. Beihilfen des Arbeitsmarktservice, soweit es sich um eine Beihilfe zur Deckung des Lebensunterhaltes handelt,
 - 5. jene Einkünfte von Auslandsbeamten, die in dem Staat der Besteuerung unterliegen, in dessen Gebiet sie ihren Dienstort haben,
 - 6. Einkünfte, die Arbeitnehmer inländischer Betriebe für eine begünstigte Auslandstätigkeit von ihren Arbeitgebern beziehen, wenn die Auslandstätigkeit jeweils ununterbrochen über den Zeitraum von einem Monat hinausgeht,
 - 7. Einkünfte, die Fachkräfte der Entwicklungshilfe (Entwicklungshelfer oder Experten) als Arbeitnehmer von Entwicklungshilfeorganisationen im Sinne des § 1 Abs. 2 des Entwicklungshilfegesetzes, BGBl. Nr. 474/1974, für ihre Tätigkeit in Entwicklungsländern im Rahmen von Vorhaben beziehen, die dem Entwicklungshilfeprogramm (§ 8 des Entwicklungshilfegesetzes) entsprechen,
@@ -675,11 +675,11 @@ bezieht.
 (8) Aus Mitteln des Ausgleichsfonds für Familienbeihilfen sind die nach dem Unterhaltsvorschußgesetz 1985, BGBl. Nr. 451/1985, zu leistenden Vorschüsse auf den gesetzlichen Unterhalt zu zahlen. Die Rückzahlungen für die Vorschüsse fließen dem Ausgleichsfonds für Familienbeihilfen, Sektion B, zu.
 
 ## § 39a
-<!-- {"label":"§ 39a","id":"NOR12095434","since":"1991-07-11","amended_by":"BGBl. Nr. 367/1991"} -->
+<!-- {"label":"§ 39a","id":"NOR12109674","since":"1994-07-01","amended_by":"BGBl. Nr. 314/1994"} -->
 
 § 39a. (1) Aus Mitteln des Ausgleichsfonds für Familienbeihilfen ist an die Allgemeine Unfallversicherungsanstalt für die gesetzliche Unfallversicherung der Schüler und Studenten (§ 8 Abs. 1 Z 3 lit. h und i des Allgemeinen Sozialversicherungsgesetzes) ab dem Jahr 1991 ein jährlicher Beitrag von 60 Millionen Schilling zu zahlen.
 (2) Der Beitrag ist in dem Jahr zu zahlen, für welches er bestimmt ist.
-(3) Aus Mitteln des Ausgleichsfonds für Familienbeihilfen sind den Trägern der gesetzlichen Krankenversicherung 50 vH der Aufwendungen für das Wochengeld (§ 162 des Allgemeinen Sozialversicherungsgesetzes, § 41 des Arbeitslosenversicherungsgesetzes 1977 und § 25c des Arbeitsmarktförderungsgesetzes) zu ersetzen.
+(3) Aus Mitteln des Ausgleichsfonds für Familienbeihilfen sind den Trägern der gesetzlichen Krankenversicherung 50 vH der Aufwendungen für das Wochengeld (§ 162 des Allgemeinen Sozialversicherungsgesetzes, § 41 des Arbeitslosenversicherungsgesetzes 1977 und § 36 Abs. 2 des Arbeitsmarktservicegesetzes, BGBl. Nr. 313/1994) zu ersetzen.
 (4) Aus Mitteln des Ausgleichsfonds für Familienbeihilfen sind der Sozialversicherungsanstalt der gewerblichen Wirtschaft und der Sozialversicherungsanstalt der Bauern der Aufwand für die Teilzeitbeihilfen zur Gänze sowie 50 vH der Aufwendungen für die übrigen Leistungen nach dem Bundesgesetz über die Gewährung der Leistung der Betriebshilfe (des Wochengeldes) an Mütter, die in der gewerblichen Wirtschaft oder in der Land- und Forstwirtschaft selbständig erwerbstätig sind, zu ersetzen.
 (5) Aus Mitteln des Ausgleichsfonds für Familienbeihilfen sind die Pensionsbeiträge für die nach § 18a des Allgemeinen Sozialversicherungsgesetzes Selbstversicherten den Trägern der gesetzlichen Pensionsversicherung zu zahlen.
 (6) Aus Mitteln des Ausgleichsfonds für Familienbeihilfen sind die Pensionsbeiträge für Ersatzzeiten, die während des Bezuges von Karenzurlaubsgeld und Teilzeitbeihilfe gemäß § 227 Abs. 1 Z 4 des Allgemeinen Sozialversicherungsgesetzes erworben werden, dem Ausgleichsfonds der Pensionsversicherungsträger (§ 447g des Allgemeinen Sozialversicherungsgesetzes) zu zahlen.
@@ -890,7 +890,7 @@ im Ausmaß von 125 v. H. der Beitragsgrundlage zu entrichten. Die Beitragsgrundl
 § 50e. Die §§ 2 Abs. 1 lit. f sublit. bb, 6 Abs. 1 (Anm.: richtig: Abs. 2) lit. e sublit. bb, 35b Abs. 2 Z 4 und 39a Abs. 3 in der Fassung des Bundesgesetzes BGBl. Nr. 314/1994 treten mit 1. Juli 1994 in Kraft.
 
 ## § 51
-<!-- {"label":"§ 51","id":"NOR12109692","since":"1994-01-01","amended_by":"BGBl. Nr. 511/1994"} -->
+<!-- {"label":"§ 51","id":"NOR12109801","since":"1994-07-01","amended_by":"BGBl. Nr. 314/1994"} -->
 
 § 51. (1) Der Bundesminister für Familie, Jugend und Konsumentenschutz ist in Angelegenheiten des Familienlastenausgleiches auch Abgabenbehörde im Sinne des § 49 Abs. 1 der Bundesabgabenordnung, BGBl. Nr. 194/1961. Bei der sich hieraus ergebenden Anwendung der Bundesabgabenordnung stehen dem Bundesminister für Familie, Jugend und Konsumentenschutz die dem Bundesminister für Finanzen nach der Bundesabgabenordnung obliegenden Befugnisse zu.
 (2) Mit der Vollziehung dieses Bundesgesetzes sind betraut:
@@ -898,7 +898,7 @@ im Ausmaß von 125 v. H. der Beitragsgrundlage zu entrichten. Die Beitragsgrundl
 - 2. hinsichtlich des § 30g Abs. 1 der Bundesminister für Unterricht und Kunst, hinsichtlich der Universitäten und Hochschulen der Bundesminister für Wissenschaft und Forschung, hinsichtlich der im § 30a Abs. 1 lit. c genannten Schulen der Bundesminister für Gesundheit und Umweltschutz, jeweils im Einvernehmen mit dem Bundesminister für Familie, Jugend und Konsumentenschutz,
 - 3. hinsichtlich des § 31c Abs. 3 der Bundesminister für Unterricht und Kunst im Einvernehmen mit dem Bundesminister für Familie, Jugend und Konsumentenschutz,
 - 4. hinsichtlich der §§ 28, 30i Abs. 2, 30q Abs. 2, 31f und 37 Abs. 2, soweit es sich um die Befreiung von den Stempelgebühren handelt, sowie hinsichtlich des § 39 Abs. 5 lit. a, § 45 Abs. 1 zweiter Satz und § 46a Abs. 3 der Bundesminister für Finanzen,
-- 5. hinsichtlich des § 8 Abs. 6, soweit es sich um die Begutachtung durch ein Landesinvalidenamt handelt, der Bundesminister für Arbeit und Soziales,
+- 5. hinsichtlich des § 8 Abs. 6, soweit es sich um die Begutachtung durch ein Bundesamt für Soziales und Behindertenwesen handelt, der Bundesminister für Arbeit und Soziales,
 - 6. im übrigen der Bundesminister für Familie, Jugend und Konsumentenschutz.
 
 ## Art. 2
