@@ -12,6 +12,26 @@ language_status: "official"
 
 # Ausfuhrfinanzierungsförderungsgesetz
 
+## § 3
+<!-- {"label":"§ 3","id":"NOR12069153","since":"1980-06-28","amended_by":"BGBl. Nr. 268/1980"} -->
+
+§ 3. Haftungsfälle aus Garantien sind gegeben,
+- a) wenn der Kreditnehmer die im Zusammenhang mit einer Kreditoperation bestehenden vertraglichen Verpflichtungen nicht erfüllt;
+- b) wenn der Schillinggegenwert einer auf eine andere Währung als Schilling lautenden Kreditoperation durch Änderung des Austauschverhältnisses zwischen dieser anderen Währung und Schilling am Ende des jeweiligen Zeitraumes, für den der Schillinggegenwert der Kreditoperation zur Finanzierung gemäß § 1 Abs. 1 verwendet wird, höher ist, als der Schillinggegenwert der Kreditoperation in dieser anderen Währung am Anfang des genannten Zeitraumes.
+
+## § 4
+<!-- {"label":"§ 4","id":"NOR12069154","since":"1980-06-28","amended_by":"BGBl. Nr. 268/1980"} -->
+
+§ 4. Ist bei Garantien gemäß § 1 Abs. 2 lit. b der Schillinggegenwert der Währung der Kreditoperation am Ende des dort genannten Zeitraumes höher als am Anfang dieses Zeitraumes, hat der Bund der Österreichischen Kontrollbank Aktiengesellschaft den Differenzbetrag zu vergüten; ist der Schillinggegenwert der Währung der Kreditoperation am Ende des dort genannten Zeitraumes niederer als am Anfang dieses Zeitraumes, hat die Österreichische Kontrollbank Aktiengesellschaft dem Bund den Differenzbetrag zu vergüten.
+
+## § 5
+<!-- {"label":"§ 5","id":"NOR12069155","since":"1980-06-28","amended_by":"BGBl. Nr. 268/1980"} -->
+
+§ 5. (1) Beträge, die gemäß § 4 von der Österreichischen Kontrollbank Aktiengesellschaft zu vergüten sind, sind laufend einem Konto des Bundes bei der Österreichischen Kontrollbank Aktiengesellschaft unverzinslich gutzuschreiben.
+(2) Wird der Bund aus Garantien gemäß § 1 Abs. 2 lit. b in Anspruch genommen, ist das jeweilige Guthaben auf dem Konto des Bundes gemäß Abs. 1 zu verwenden. Ist kein Guthaben vorhanden, hat der Bund sonstige Budgetmittel für diese Zahlungen zur Verfügung zu stellen.
+(3) Das Guthaben des Bundes gemäß Abs. 1 ist im Exportfinanzierungsverfahren der Österreichischen Kontrollbank Aktiengesellschaft einzusetzen.
+(4) Übersteigt das Guthaben des Bundes gemäß Abs. 1 zum 31. Dezember eines Kalenderjahres 1 v. H. des gemäß § 2 Abs. 1 Z 1 festgesetzten Haftungsrahmens, ist der jeweils übersteigende Betrag bis zum 20. Jänner des folgenden Kalenderjahres an die Bundeskasse abzuführen.
+
 ## § 6
 <!-- {"label":"§ 6","id":"NOR12069156","since":"1978-12-30","amended_by":"BGBl. Nr. 668/1978"} -->
 
