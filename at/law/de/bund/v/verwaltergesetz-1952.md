@@ -162,13 +162,6 @@ language_status: "official"
 § 22. Die Vorschriften über öffentliche Verwalter finden auf öffentliche Aufsichtspersonen sinngemäß Anwendung, jedoch sind diese in die öffentlichen Bücher nur auf besonderen Antrag des zuständigen Bundesministeriums (§ 1 Abs. 1) einzutragen.
 (BGBl. Nr. 163/1949, § 1 Z. 6 und BGBl. Nr. 24/1950.)
 
-## § 23
-<!-- {"label":"§ 23","id":"NOR12006557","since":"1953-08-08"} -->
-
-**Übertragung von Befugnissen.**
-§ 23. Das gemäß dem Bundesgesetz BGBl. Nr. 24/1950 im gegebenen Falle zuständige Bundesministerium kann Aufgaben oder Befugnisse, die ihm nach diesem Bundesgesetz zustehen, mit Verordnung nachgeordneten Behörden übertragen. Gegen Bescheide dieser Behörden ist eine Berufung zulässig.
-(BGBl. Nr. 24/1950.)
-
 ## § 24
 <!-- {"label":"§ 24","id":"NOR12004689","since":"1953-08-08"} -->
 
