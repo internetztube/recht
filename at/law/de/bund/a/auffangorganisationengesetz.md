@@ -95,10 +95,10 @@ language_status: "official"
 (2) Alle zur Entscheidung über Rückstellansprüche berufenen Behörden sowie alle sonstigen Behörden, bei denen sich Akten über den behaupteten Entziehungstatbestand befinden, sind zur Erteilung derjenigen Auskünfte an eine „Sammelstellen“ verpflichtet, deren diese zur Beurteilung der Frage bedarf, ob ihr ein Anspruch im Sinne des § 2 dieses Bundesgesetzes zusteht; die Behörden können dieser Verpflichtung durch Einsichtsgewährung in ihre Akten, Register und sonstigen Geschäftsbehelfe entsprechen. Soweit Behörden jedoch Rechte von Antragsgegnern im Rückstellungsverfahren wahrzunehmen haben, gelten für sie die Bestimmungen des § 28 des Dritten Rückstellungsgesetzes (BGBl. Nr. 54/1947).
 
 ## § 7
-<!-- {"label":"§ 7","id":"NOR40255931","since":"1957-03-29"} -->
+<!-- {"label":"§ 7","id":"NOR40025369","since":"1966-08-10","amended_by":"BGBl. Nr. 149/1966"} -->
 
 § 7. (1) Die durch dieses Bundesgesetz oder durch auf Grund der Bestimmungen des § 3 dieses Bundesgesetzes erlassene Gesetze veranlaßten Vorgänge, Urkunden, Schriften und Amtshandlungen, welche die Übertragung von Vermögenschaften, gesetzlichen Rechten und Interessen an eine „Sammelstellen“ zum Gegenstande haben, sind von der Umsatzsteuer, der Grunderwerbsteuer, den Stempel- und Rechtsgebühren, den Gerichts- und Justizverwaltungsgebühren sowie von den Verwaltungabgaben des Bundes befreit.
-(2) Die an eine „Sammelstelle“ zu leistenden Geldbeträge unterliegen bei dieser weder der Umsatzsteuer noch der Gewerbesteuer noch der Körperschaftssteuer.
+(2) Die,Sammelstellenʻ sind von ihrer Errichtung an von der Körperschaftsteuer, der Vermögensteuer, der Sondersteuer vom Vermögen gemäß Artikel II Abschnitt A des Budgetsanierungsgesetzes 1963, BGBl. Nr. 83, und der Abgabe von Vermögen, die der Erbschaftssteuer entzogen sind (Erbschaftssteueräquivalent), befreit.
 
 ## § 8
 <!-- {"label":"§ 8","id":"NOR40025370","since":"1957-03-29"} -->
