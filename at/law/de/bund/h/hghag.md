@@ -125,15 +125,15 @@ Das Entgelt der Dienstnehmer darf aus Anlaß der gemäß den vorstehenden Z 1 od
 (3) Wird der Urlaub an einem Montag angetreten oder endet er an einem Samstag, so hat dem Urlaubsbeginn oder dem Urlaubsende der arbeitsfreie Sonntag (§ 6 Abs. 1) voranzugehen oder nachzufolgen. An Sonntagen oder gesetzlichen Feiertagen, die in den Urlaub fallen, ist der Dienstnehmer von der Dienstleistung befreit.
 
 ## § 10
-<!-- {"label":"§ 10","id":"NOR12109799","since":"1994-07-01","amended_by":"BGBl. Nr. 314/1994"} -->
+<!-- {"label":"§ 10","id":"NOR40009478","since":"2001-01-01","amended_by":"BGBl. I Nr. 44/2000"} -->
 
 **Dienstverhinderung.**
-§ 10. (1) Ist der Dienstnehmer nach Antritt des Dienstes durch Krankheit (Unglücksfall) an der Dienstleistung gehindert, ohne daß er die Verhinderung vorsätzlich oder durch grobe Fahrlässigkeit herbeigeführt hat, so behält er, falls das Dienstverhältnis bereits 14 Tage gedauert hat, seinen Anspruch auf das Entgelt bis zur Dauer von vier Wochen. Der Anspruch auf Entgelt erhöht sich auf die Dauer von sechs Wochen, wenn das Dienstverhältnis fünf Jahre, von acht Wochen, wenn es fünfzehn Jahre und von zehn Wochen, wenn es fünfundzwanzig Jahre ununterbrochen gedauert hat.
+§ 10. (1) Ist der Dienstnehmer nach Antritt des Dienstes durch Krankheit (Unglücksfall) an der Dienstleistung gehindert, ohne dass er die Verhinderung vorsätzlich oder durch grobe Fahrlässigkeit herbeigeführt hat, so behält er seinen Anspruch auf das Entgelt bis zur Dauer von sechs Wochen. Der Anspruch auf Entgelt erhöht sich auf die Dauer von acht Wochen, wenn das Arbeitsverhältnis fünf Jahre, von zehn Wochen, wenn es 15 Jahre und von zwölf Wochen, wenn es 25 Jahre ununterbrochen gedauert hat. Durch jeweils weitere vier Wochen behält der Arbeitnehmer den Anspruch auf das halbe Entgelt.
 (2) Kur- und Erholungsaufenthalte, Aufenthalte in Heil- und Pflegeanstalten, Rehabilitationszentren und Rekonvaleszentenheimen, die aus Gründen der Erhaltung, Besserung oder Wiederherstellung der Arbeitsfähigkeit von einem Träger der Sozialversicherung, dem Bundesministerium für soziale Verwaltung gemäß § 12 Abs. 4 Opferfürsorgegesetz, einem Bundesamt für Soziales und Behindertenwesen oder einer Landesregierung aufgrund eines Behindertengesetzes auf deren Rechnung bewilligt oder angeordnet wurden, sind unbeschadet allfälliger Zuzahlungen durch den Versicherten (Beschädigten) der Arbeitsverhinderung gemäß Abs. 1 gleichzuhalten.
 (3) Ist der Entgeltanspruch nach Abs. 1 und 2 innerhalb eines Dienstjahres ausgeschöpft, so gebührt das Entgelt bei einer weiteren Dienstverhinderung infolge Krankheit (Unglücksfall) innerhalb desselben Dienstjahres jeweils bis zur Dauer von zwei Wochen oder, wenn das Dienstverhältnis schon länger als sechs Monate gedauert hat, jeweils bis zur Dauer von vier Wochen.
 (4) Ist die Dienstverhinderung durch einen Arbeitsunfall oder eine Berufskrankheit im Sinne der Vorschriften über die gesetzliche Unfallversicherung verursacht worden, so besteht der Anspruch auf Fortzahlung des Entgelts bereits ab dem Beginn des Dienstverhältnisses bis zur Dauer von acht Wochen. Der Anspruch auf das Entgelt erhöht sich auf die Dauer von zehn Wochen, wenn das Arbeitsverhältnis 15 Jahre ununterbrochen gedauert hat.
 (5) Wird ein in Abs. 2 genannter Aufenthalt nach einem Arbeitsunfall oder einer Berufskrankheit bewilligt oder angeordnet, so richtet sich der Anspruch nach Abs. 4.
-(6) Der Dienstnehmer behält ferner, wenn das Dienstverhältnis bereits 14 Tage gedauert hat, für längstens 1 Woche den Anspruch auf das Entgelt, wenn er durch andere wichtige, seine Person betreffende Gründe ohne sein Verschulden an der Dienstleistung verhindert wird.
+(6) Der Dienstnehmer behält ferner den Anspruch auf das Entgelt, wenn er durch andere wichtige, seine Person betreffende Gründe ohne sein Verschulden während einer verhältnismäßig kurzen Zeit an der Dienstleistung verhindert wird.
 
 ## § 11
 <!-- {"label":"§ 11","id":"NOR12094864","since":"1974-09-01","amended_by":"BGBl. Nr. 399/1974"} -->
@@ -175,17 +175,14 @@ Das Entgelt der Dienstnehmer darf aus Anlaß der gemäß den vorstehenden Z 1 od
 (2) Tritt ein Dienstnehmer vor Beginn der Vertragszeit ohne wichtigen Grund vom Dienstvertrag zurück, so kann der Dienstgeber den Ersatz des Schadens verlangen, den er durch die Nichterfüllung des Vertrages erlitten hat.
 
 ## § 16
-<!-- {"label":"§ 16","id":"NOR12094870","since":"1993-08-01","amended_by":"BGBl. Nr. 502/1993"} -->
+<!-- {"label":"§ 16","id":"NOR40009480","since":"2001-01-01","amended_by":"BGBl. I Nr. 44/2000"} -->
 
 **Freizeit während der Kündigungsfrist**
-§ 16. (1) Während der Kündigungsfrist sind die in die Hausgemeinschaft des Dienstgebers aufgenommenen Dienstnehmer auf Verlangen während einer angemessenen Zeit, mindestens jedoch acht Stunden wöchentlich, ohne Schmälerung des Entgelts von ihrer Arbeitsleistung freizustellen.
+§ 16. (1) Bei Kündigung durch den Dienstgeber sind die in die Hausgemeinschaft des Dienstgebers aufgenommenen Dienstnehmer während der Kündigungsfrist auf Verlangen eine angemessene Zeit, mindestens jedoch wöchentlich ein Fünftel der regelmäßigen wöchentlichen Arbeitszeit, ohne Schmälerung des Entgelts von ihrer Arbeitsleistung freizustellen.
 (2) Die Vorschrift des Abs. 1 gilt für nicht in die Hausgemeinschaft des Dienstgebers aufgenommene Dienstnehmer mit der Maßgabe, daß sie wöchentlich in einem Ausmaß von ihrer Arbeitsleistung freizustellen sind, das einem Sechstel ihrer Wochenarbeitszeit entspricht, mindestens jedoch vier Stunden beträgt.
-(3) Bei Kündigung durch den Dienstnehmer gebührt der Anspruch gemäß Abs. 1 und 2 im halben Ausmaß.
-(4) Ansprüche nach Abs. 1 bis 3 bestehen nicht
-- 1. bei Kündigung durch den Dienstnehmer wegen Inanspruchnahme einer Pension aus der gesetzlichen Pensionsversicherung;
-- 2. bei Kündigung durch den Dienstgeber, wenn der Dienstnehmer einen Anspruch auf eine Pension aus der gesetzlichen Pensionsversicherung hat, sofern eine Bescheinigung über die vorläufige Krankenversicherung vom Pensionsversicherungsträger ausgestellt wurde (§ 10 Abs. 7 ASVG).
-(5) Abs. 4 gilt nicht bei Kündigung wegen Inanspruchnahme einer Pension gemäß § 253c des Allgemeinen Sozialversicherungsgesetzes (ASVG), BGBl. Nr. 189/1955, in der jeweils geltenden Fassung.
-(6) Durch Kollektivvertrag können abweichende Regelungen getroffen werden.
+(3) Ansprüche nach Abs. 1 und 2 bestehen nicht, wenn der Dienstnehmer einen Anspruch auf eine Pension aus der gesetzlichen Pensionsversicherung hat, sofern eine Bescheinigung über die vorläufige Krankenversicherung vom Pensionsversicherungsträger ausgestellt wurde (§ 10 Abs. 7 ASVG).
+(4) Abs. 3 gilt nicht bei Kündigung wegen Inanspruchnahme einer Gleitpension gemäß § 253c ASVG.
+(5) Durch Kollektivvertrag können abweichende Regelungen getroffen werden.
 
 ## § 17
 <!-- {"label":"§ 17","id":"NOR12094871","since":"1993-07-01","amended_by":"BGBl. Nr. 335/1993"} -->
