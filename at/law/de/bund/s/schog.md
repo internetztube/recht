@@ -197,7 +197,8 @@ Die Zahl der Pflicht- und Wahlfächer gemäß Z 2 und 3 hat zusammen vier zu bet
 <!-- {"label":"§ 8d","id":"NOR12118416","since":"1994-09-01","amended_by":"BGBl. Nr. 512/1993"} -->
 
 **Führung ganztägiger Schulformen**
-§ 8d. (Anm.: Abs. 1 und 2 treten mit 1.9.1994 gestaffelt in Kraft)
+§ 8d. (1) Ganztägige Schulformen sind in einen Unterrichtsteil und einen Betreuungsteil gegliedert. Diese können in getrennter oder verschränkter Abfolge geführt werden. Für die Führung einer Klasse mit verschränkter Abfolge des Unterrichts- und des Betreuungsteiles ist erforderlich, daß alle Schüler einer Klasse am Betreuungsteil während der ganzen Woche angemeldet sind sowie daß die Erziehungsberechtigten von mindestens zwei Dritteln der betroffenen Schüler und mindestens zwei Drittel der betroffenen Lehrer zustimmen; in allen übrigen Fällen sind der Unterrichts- und Betreuungsteil getrennt zu führen. Bei getrennter Abfolge dürfen die Schüler für den Betreuungsteil in klassenübergreifenden Gruppen zusammengefaßt werden; der Betreuungsteil darf auch an einzelnen Nachmittagen der Woche in Anspruch genommen werden.
+(2) Die Festlegung der Standorte öffentlicher ganztägiger Schulformen erfolgt unter Bedachtnahme auf den Bedarf durch die Schulbehörde erster Instanz (durch das Kollegium des Landesschulrates, bei Zentrallehranstalten und Übungsschulen an Pädagogischen Akademien durch den Bundesminister für Unterricht und Kunst), wenn die personellen und räumlichen Voraussetzungen gegeben sind. Vor dieser Festlegung ist das Schulforum bzw. der Schulgemeinschaftsausschuß der betreffenden Schule, an Pädagogischen Akademien das Kuratorium zu hören.
 (3) (Grundsatzbestimmung) Für die öffentlichen allgemeinbildenden Pflichtschulen, die keine Übungsschulen sind, gilt Abs. 1 als Grundsatzbestimmung. Die Festlegung der Standorte ganztägiger Schulformen an öffentlichen allgemeinbildenden Pflichtschulen (mit Ausnahme der Übungsschulen) erfolgt auf Grund der Vorschriften über die Schulerhaltung.
 
 ## § 9
@@ -956,7 +957,7 @@ Die Akademie für Sozialarbeit hat die Aufgabe, aufbauend auf dem Bildungsgut ei
 <!-- {"label":"§ 80","id":"NOR12118558","since":"1994-09-01","amended_by":"BGBl. Nr. 323/1993"} -->
 
 **Aufbau der Akademie für Sozialarbeit**
-§ 80. (1) Die Akademie für Sozialarbeit umfaßt sechs Semester und für Aufnahmswerber ohne Reifeprüfung einer höheren Schule außerdem einen einjährigen Vorbereitungslehrgang.
+§ 80. (1) Die Akademie für Sozialarbeit umfaßt sechs Semester.
 (2) Die Akademie für Sozialarbeit kann auch als Schule für Berufstätige unter allfälliger entsprechender Verlängerung der Ausbildungsdauer geführt werden.
 (3) An den Akademien für Sozialarbeit können auch Kurse zur Fortbildung und zur Ausbildung in Spezialbereichen der Sozialarbeit für Absolventen der Akademie für Sozialarbeit geführt werden.
 (4) An den einzelnen Akademien für Sozialarbeit ist ein Ständiger Ausschuß einzurichten, dem der Direktor der Akademie für Sozialarbeit und drei von den Lehrern zu wählende Lehrervertreter sowie zwei von der Studentenvertretung zu entsendender Studentenvertreter angehören. An privaten Akademien für Sozialarbeit gehört dem Ständigen Ausschuß auch ein Vertreter des Schulerhalters an.
