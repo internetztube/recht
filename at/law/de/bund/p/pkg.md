@@ -419,16 +419,17 @@ insbesondere Auf- und Abwertungen sind zu begründen;
 (6) Ist bei Beendigung eines Arbeitsverhältnisses die Unverfallbarkeit der Arbeitgeberbeiträge noch nicht eingetreten (§ 5 Abs. 1 BPG), so können diese Arbeitgeberbeiträge bei Zusagen mit unbeschränkter Nachschußpflicht des Arbeitgebers mit künftigen Arbeitgeberbeiträgen gegenverrechnet werden, ansonsten sind sie dem versicherungstechnischen Ergebnis hinzuzurechnen.
 
 ## § 24a
-<!-- {"label":"§ 24a","id":"NOR40010119","since":"2000-09-01","amended_by":"BGBl. I Nr. 73/2000"} -->
+<!-- {"label":"§ 24a","id":"NOR40020990","since":"2001-08-08","amended_by":"BGBl. I Nr. 97/2001"} -->
 
 **Aufbau der Schwankungsrückstellung**
 § 24a. (1) Sofern in den Beiträgen des Arbeitgebers Beträge enthalten sind, die für die Schwankungsrückstellung bestimmt sind, so sind sie in die Schwankungsrückstellung einzustellen. Wird die Schwankungsrückstellung für Anwartschafts- und Leistungsberechtigte getrennt und für Leistungsberechtigte global geführt, ist bei Wechsel eines Anwartschaftsberechtigten in die Gruppe der Leistungsberechtigten dessen anteilige Schwankungsrückstellung rückwirkend zum 1. Jänner des Jahres, in dem der Wechsel wirksam wird, auf die Schwankungsrückstellung der Leistungsberechtigten umzubuchen.
 (2) Übersteigt der Veranlagungsüberschuß I (Anlage 2 zu § 30, Formblatt B, Pos. A. III.) abzüglich der Rechnungszinsen gemäß § 48, bezogen auf das zugeordnete durchschnittliche Vermögen (§ 20 Abs. 2 Z 5), den rechnungsmäßigen Überschuß, so ist der Unterschiedsbetrag der Schwankungsrückstellung zuzuführen. Unterschreitet der Veranlagungsüberschuß I (Anlage 2 zu § 30, Formblatt B, Pos. A. III.) abzüglich der Rechnungszinsen gemäß § 48, bezogen auf das zugeordnete durchschnittliche Vermögen (§ 20 Abs. 2 Z 5), den rechnungsmäßigen Überschuß, so ist der Unterschiedsbetrag der Schwankungsrückstellung zu entnehmen.
 (3) Sofern dies notwendig ist, hat der Vorstand
-- 1. zur Sicherstellung einer gleichmäßigen Pensionsanpassung für
-  - a) Leistungsberechtigte oder
-  - b) Anwartschafts- und Leistungsberechtigte mit unbeschränkter Nachschußpflicht des Arbeitgebers und
-- 2. zur Sicherstellung einer gleichmäßigen Ertragszuteilung für Anwartschaftsberechtigte, deren Schwankungsrückstellung individuell geführt wird,
+- 1. zur Sicherstellung einer gleichmäßigen Pensionsanpassung für Leistungsberechtigte und
+- 2. zur Sicherstellung einer gleichmäßigen Ertragszuteilung für Anwartschaftsberechtigte
+  - a) mit unbeschränkter Nachschusspflicht des Arbeitgebers oder
+  - b) deren Schwankungsrückstellung individuell geführt wird oder
+  - c) deren Schwankungsrückstellung global geführt wird, wenn der Unverfallbarkeitsbetrag mindestens das Maximum aus der Deckungsrückstellung abzüglich der Verwaltungskosten für die Leistung des Unverfallbarkeitsbetrages und 95 vH der dem Anwartschaftsberechtigten zugeordneten Deckungsrückstellung zuzüglich 95 vH des Anteils an der Schwankungsrückstellung beträgt,
 eine zusätzliche Zuweisung zur Schwankungsrückstellung zu beschließen.
 (4) Versicherungstechnische Gewinne sind der Schwankungsrückstellung zuzuführen, versicherungstechnische Verluste sind aus der Schwankungsrückstellung zu decken.
 (5) Übersteigt die gebildete Schwankungsrückstellung 20 vH des zugeordneten Vermögens (§ 20 Abs. 2 Z 5), so ist sie im Ausmaß des Unterschiedsbetrages sofort aufzulösen. Auf Beschluß des Vorstandes kann die Auflösung für Anwartschafts- und/oder Leistungsberechtigte eines oder mehrerer Arbeitgeber ganz oder teilweise unterbleiben, solange die gebildete Schwankungsrückstellung zum Bilanzstichtag 20 vH des zugeordneten Vermögens (§ 20 Abs. 2 Z 5) zuzüglich der Forderungen gemäß § 48 nicht übersteigt.
@@ -806,7 +807,7 @@ so hat die Pensionskasse die betroffenen Anwartschaften und Leistungsverpflichtu
 (8) Die Übertragung der Ansprüche aus einer Lebens- oder Gruppenrentenversicherung ist nach Abs. 1 zulässig, wobei zum Zeitpunkt der Übertragung die Überweisung zur Gänze zu erfolgen hat.
 
 ## § 49
-<!-- {"label":"§ 49","id":"NOR12090202","since":"1999-01-01","amended_by":"BGBl. I Nr. 126/1998"} -->
+<!-- {"label":"§ 49","id":"NOR40021008","since":"2001-08-08","amended_by":"BGBl. I Nr. 97/2001"} -->
 
 **Übergangsbestimmungen**
 § 49. Nach Inkrafttreten dieses Bundesgesetzes gelten folgende Übergangsbestimmungen:
@@ -814,9 +815,17 @@ so hat die Pensionskasse die betroffenen Anwartschaften und Leistungsverpflichtu
 - 2. (Zu § 24a) Wird in der Vermögensaufstellung einer Veranlagungs- und Risikogemeinschaft einer Pensionskasse (Formblatt A) zum 31. Dezember 1996 ein Fehlbetrag gemäß § 24 Abs. 5 PKG (Formblatt A, Aktiva, Pos. XV.) ausgewiesen, so ist dieser binnen längstens drei Jahren aufzulösen.
 - 3. (Zu § 25) Zum Zeitpunkt des Inkrafttretens dieses Bundesgesetzes bestehende Veranlagungen, die die Grenzen des § 25 überschreiten, dürfen nicht mehr erhöht werden; sie sind bis innerhalb eines Jahres nach Inkrafttreten dieses Bundesgesetzes an die Grenzen des § 25 anzupassen.
 - 4. (zu § 25 Abs. 4 Z 2)
-In § 25 Abs. 4 Z 2 ist das Wort „Euro“ bis 1. Jänner 1999 durch das Wort „Schilling“ zu ersetzen.
+In § 25 Abs. 4 Z 2 ist das Wort „Euro” bis 1. Jänner 1999 durch das Wort „Schilling” zu ersetzen.
 - 5. (zu § 25 Abs. 2 Z 2, Abs. 4 Z 2 und Abs. 7)
 Veranlagungen in nationale Währungseinheiten jener Mitgliedstaaten, die an der 3. Stufe der WWU teilnehmen, sind den auf Euro lautenden Veranlagungen gleichzusetzen.
+- 6. (Anm.: Tritt mit 1. 4. 2002 in Kraft)
+- 7. (Anm.: Tritt mit 1. 4. 2002 in Kraft)
+- 8. (Anm.: Tritt mit 1. 4. 2002 in Kraft)
+- 9. (Anm.: Tritt mit 1. 4. 2002 in Kraft)
+- 10. (Anm.: Tritt mit 1. 4. 2002 in Kraft)
+- 11. (Anm.: Tritt mit 1. 4. 2002 in Kraft)
+- 12. Soweit in den in § 51 Abs. 1k genannten Bestimmungen auf die FMA Bezug genommen wird, tritt bis zum 31. März 2002 an die Stelle der FMA der Bundesminister für Finanzen.
+- 13. Der Ausschließungsgrund gemäß § 31 Abs. 1 ist auf jene Abschlussprüfer, Prüfungsleiter und Personen, die den Bestätigungsvermerk unterfertigt haben, erstmals in jenem Geschäftsjahr anzuwenden, das nach dem 31. Dezember 2003 beginnt.
 
 ## § 50
 <!-- {"label":"§ 50","id":"NOR12088364","since":"1997-01-01","amended_by":"BGBl. Nr. 755/1996"} -->
@@ -829,7 +838,7 @@ Veranlagungen in nationale Währungseinheiten jener Mitgliedstaaten, die an der 
 - 4. hinsichtlich aller übrigen Bestimmungen der Bundesminister für Finanzen.
 
 ## § 51
-<!-- {"label":"§ 51","id":"NOR40014393","since":"2000-12-30","amended_by":"BGBl. I Nr. 142/2000"} -->
+<!-- {"label":"§ 51","id":"NOR40021010","since":"2001-08-08","amended_by":"BGBl. I Nr. 97/2001"} -->
 
 § 51. (1) Dieses Bundesgesetz tritt mit 1. Juli 1990 in Kraft, die §§ 2 Abs. 2, 24 Abs. 1, 3, 4, 6 und 7 sowie 48 in der Fassung des Bundesgesetzes BGBl. Nr. 20/1992 treten mit 1. Jänner 1991 in Kraft.
 (1a) § 1 Abs. 2 und 2a, § 2 Abs. 2, § 5 samt Überschrift, § 6 Abs. 1, § 6a samt Überschrift, § 7 Abs. 2, der Entfall des § 8 Abs. 2 Z 7, § 8 Abs. 2 Z 8, § 8 Abs. 3, § 9, § 10 Abs. 1 Z 5, § 10 Abs. 3, § 11 Abs. 1 Z 5, § 11 Abs. 3, § 12 Abs. 2 bis 5, § 15 Abs. 1, § 15 Abs. 3 Z 9, § 15 Abs. 3a, § 15a, § 17, § 18 Abs. 1, § 18 Abs. 2, § 20 Abs. 2 und 4, der Entfall des § 20 Abs. 5, § 20a samt Überschrift, § 21, § 23, § 24 samt Überschrift, § 24a samt Überschrift, § 25, § 26, § 27 Abs. 2 und 4 bis 6, der Entfall des § 27 Abs. 3, § 28 Abs. 3, § 29 Abs. 1 und 3, § 30, § 30a, § 31 Abs. 2 bis 4, § 32 samt Überschrift, § 33 Abs. 3 bis 8, § 33a, der Entfall des § 35, § 36, § 41 Abs. 1 Z 1, § 46 Abs. 1, § 46a, § 48 Abs. 1, § 48 Abs. 6 bis 8, § 49, § 50 Z 1 und 2, § 51 Abs. 1a und 1b und die Anlagen 1 und 2 zu § 30 dieses Bundesgesetzes in der Fassung des Bundesgesetzes BGBl. Nr. 755/1996 treten mit 1. Jänner 1997 in Kraft.
@@ -840,6 +849,10 @@ Veranlagungen in nationale Währungseinheiten jener Mitgliedstaaten, die an der 
 (1f) § 1 Abs. 2a, § 1 Abs. 8 und § 5 Z 1 lit. a sublit. cc und dd dieses Bundesgesetzes in der Fassung des Bundesgesetzes BGBl. I Nr. 73/2000 treten mit 1. Jänner 2000 in Kraft.
 (1g) § 19a, § 20 Abs. 5, § 24a Abs. 7, § 25 Abs. 1 Z 2, § 25 Abs. 2 Z 2, 3, 5, 6, 6a, 7, 12 und 13, § 25 Abs. 5 Z 1 und § 25 Abs. 5a dieses Bundesgesetzes in der Fassung des Bundesgesetzes BGBl. I Nr. 73/2000 treten mit 1. September 2000 in Kraft.
 (1h) § 5 Z 1 lit. e und § 15a Abs. 3 dieses Bundesgesetzes in der Fassung des Bundesgesetzes BGBl. I Nr. 142/2000 treten mit 1. Jänner 2001 in Kraft.
+(1i) § 24a Abs. 3 dieses Bundesgesetzes in der Fassung des Bundesgesetzes BGBl. I Nr. 97/2001 ist erstmals auf Geschäftsjahre anzuwenden, die nach dem 31. Dezember 2000 beginnen.
+(1j) § 23 Abs. 1 Z 6 und § 25 Abs. 2 Z 12 in der Fassung des Bundesgesetzes BGBl. I Nr. 97/2001 treten mit 1. September 2001 in Kraft.
+(1k) § 1 Abs. 2 Z 1 und Abs. 2a, § 7 Abs. 2, § 21 Abs. 8, § 22 Abs. 2, § 31 Abs. 1 und § 45 in der Fassung des Bundesgesetzes BGBl. I Nr. 97/2001 treten mit 1. Jänner 2002 in Kraft.
+(1l) § 6a Abs. 1, 2, 3, 5, 6 und 7, § 8 Abs. 1 (Anm.: § 8 von Novelle nicht betroffen), § 10 Abs. 1, 2 und 3, § 11 Abs. 2, § 12 Abs. 5, § 15 Abs. 4, § 20 Abs. 4 und 5, § 20a Abs. 3 und 4, § 21 Abs. 3, 4, 5, 9 und 10, § 30 Abs. 4, § 30a Abs. 1 und 4, § 31 Abs. 2 und 3, § 33 Abs. 1, 2, 3, 4, 4a, 5, 6, 7, 8 und 9, § 35, § 36 Abs. 1 und 2, § 37 Abs. 3, § 40, § 41 Abs. 1 und 4, § 42, § 46 Abs. 1, § 46a, § 47 Abs. 2 und § 49 Z 6 bis 11 in der Fassung des Bundesgesetzes BGBl. I Nr. 97/2001 treten mit 1. April 2002 in Kraft.
 (2) Soweit durch dieses Bundesgesetz auf andere Bundesgesetze verwiesen wird, sind diese in ihrer geltenden Fassung anzuwenden.
 
 ## Art. 12
