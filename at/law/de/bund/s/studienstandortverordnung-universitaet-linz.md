@@ -41,8 +41,9 @@ language_status: "official"
 (3) Wird ein Studienabschnitt der Diplomstudien Betriebswirtschaft, Volkswirtschaft und Handelswissenschaft nicht fristgerecht abgeschlossen, so sind die Studierenden dem Studienplan für das Diplomstudium Wirtschaftswissenschaften unterstellt. Im Übrigen sind diese Studierenden berechtigt, sich jederzeit freiwillig dem Studienplan für das Diplomstudium Wirtschaftswissenschaften zu unterstellen.
 
 ## § 4
-<!-- {"label":"§ 4","id":"NOR40028250","since":"2002-03-01","amended_by":"BGBl. II Nr. 60/2002"} -->
+<!-- {"label":"§ 4","id":"NOR40040870","since":"2003-05-21","amended_by":"BGBl. II Nr. 252/2003"} -->
 
-§4. (1) Diese Verordnung tritt mit 1.Jänner 2001 in Kraft.
-(2) Der Titel, §1 und §4 in der Fassung der Verordnung BGBl.II Nr.214/2001 treten mit 1.Juli 2001 in Kraft.
-(3) §1 und §4 in der Fassung der Verordnung BGBl.II Nr.60/2002 treten mit 1.März 2002 in Kraft.
+§ 4. (1) Diese Verordnung tritt mit 1. Jänner 2001 in Kraft.
+(2) Der Titel, § 1 und § 4 in der Fassung der Verordnung BGBl. II Nr. 214/2001 treten mit 1. Juli 2001 in Kraft.
+(3) § 1 und § 4 in der Fassung der Verordnung BGBl. II Nr. 60/2002 treten mit 1. März 2002 in Kraft.
+(4) § 1 Abs. 2 in der Fassung der Verordnung BGBl. II Nr. 252/2003 tritt mit 15. Mai 2003 in Kraft.
