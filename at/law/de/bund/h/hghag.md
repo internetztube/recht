@@ -244,21 +244,22 @@ Das Entgelt der Dienstnehmer darf aus Anlaß der gemäß den vorstehenden Z 1 od
 (2) Das Bundesgesetz vom 26. Februar 1920, StGBl. Nr. 101, über den Dienstvertrag der Hausgehilfen (Hausgehilfengesetz) in der geltenden Fassung wird außer Kraft gesetzt.
 
 ## § 27
-<!-- {"label":"§ 27","id":"NOR40022535","since":"2001-08-08","amended_by":"BGBl. I Nr. 98/2001"} -->
+<!-- {"label":"§ 27","id":"NOR40033109","since":"2002-07-11","amended_by":"BGBl. I Nr. 100/2002"} -->
 
 **Inkraftsetzung und Vollziehung.**
 § 27. (1) Dieses Bundesgesetz tritt am 1. September 1962 in Kraft.
 (2) Mit der Vollziehung dieses Bundesgesetzes ist der Bundesminister für Wirtschaft und Arbeit betraut.
 (3) § 1 dieses Bundesgesetzes in der Fassung des Bundesgesetzes BGBl. Nr. 833/1992 tritt mit 1. Jänner 1993 in Kraft. Zugleich tritt Abschnitt III außer Kraft.
 (4) Die §§ 9 Abs. 2a und 17 Abs. 1 erster Satz und Abs. 1a in der Fassung des Bundesgesetzes BGBl. Nr. 335/1993 treten mit 1. Juli 1993 in Kraft.
-(5) Die Anlage zu § 2 Abs. 1, in der Fassung des Bundesgesetzes BGBl. Nr. 459/1993, tritt gleichzeitig mit dem Abkommen über den Europäischen Wirtschaftsraum *1) in Kraft. Bei Dienstverhältnissen, die vor diesem Zeitpunkt abgeschlossen wurden, ist dem Arbeitnehmer auf sein Verlangen binnen zwei Monaten ein Dienstschein im Sinne dieses Gesetzes auszustellen. Eine solche Verpflichtung des Arbeitgebers besteht nicht, wenn ein früher ausgestellter Dienstzettel alle nach diesem Bundesgesetz erforderlichen Angaben enthält.
+(5) Die Anlage zu § 2 Abs. 1, in der Fassung des Bundesgesetzes BGBl. Nr. 459/1993, tritt gleichzeitig mit dem Abkommen über den Europäischen Wirtschaftsraum *) in Kraft. Bei Dienstverhältnissen, die vor diesem Zeitpunkt abgeschlossen wurden, ist dem Arbeitnehmer auf sein Verlangen binnen zwei Monaten ein Dienstschein im Sinne dieses Gesetzes auszustellen. Eine solche Verpflichtung des Arbeitgebers besteht nicht, wenn ein früher ausgestellter Dienstzettel alle nach diesem Bundesgesetz erforderlichen Angaben enthält.
 (6) § 16 in der Fassung des Bundesgesetzes BGBl. Nr. 502/1993 tritt mit 1. August 1993 in Kraft.
 (7) § 11a in der Fassung des Bundesgesetzes BGBl. I Nr. 44/2000 tritt mit 1. Juli 2000 in Kraft.
 (8) § 10 Abs. 1 und 6 in der Fassung des Bundesgesetzes BGBl. I Nr. 44/2000 tritt mit 1. Jänner 2001 in Kraft und ist auf Dienstverhinderungen anzuwenden, die in nach dem 31. Dezember 2000 begonnenen Arbeitsjahren eingetreten sind.
 (9) § 16 Abs. 1 und Abs. 3 bis 5 in der Fassung des Bundesgesetzes BGBl. I Nr. 44/2000 tritt mit 1. Jänner 2001 in Kraft.
 (10) § 23 in der Fassung des Bundesgesetzes BGBl. I Nr. 98/2001 tritt mit 1. Jänner 2002 in Kraft.
----------------------------------------------------------------------
-*1) Die Kundmachung des Abkommens und seines Inkrafttretens wird zu einem späteren Zeitpunkt erfolgen.
+(11) § 25 Abs. 4 in der Fassung des Bundesgesetzes BGBl. I Nr. 100/2002 tritt mit 1. Juli 2002 in Kraft.
+_______________________
+*) Die Kundmachung des Abkommens und seines Inkrafttretens wird zu einem späteren Zeitpunkt erfolgen.
 
 ## Anl. 1
 <!-- {"label":"Anl. 1","id":"NOR12094882","since":"1994-01-01","amended_by":"BGBl. Nr. 459/1993"} -->
