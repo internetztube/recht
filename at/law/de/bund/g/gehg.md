@@ -1392,8 +1392,10 @@ Die im zweiten Satz angeführten Klassenzahlen erhöhen sich bei der Anwendung a
 - 11. den Abteilungsvorständen für Übungsschulen, die Pädagogischen Akademien oder Religionspädagogischen Akademien eingegliedert sind,
 - 12. den Abteilungsvorständen für Übungskindergärten und Übungshorte, die Bildungsanstalten für Kindergartenpädagogik eingegliedert sind,
 - 13. den Abteilungsvorständen für Übungsschülerheime und Übungshorte, die Bildungsanstalten für Sozialpädagogik eingegliedert sind,
-- 14. den Fachvorständen an mittleren und höheren Lehranstalten für wirtschaftliche Berufe sowie an den Fachschulen für Bekleidungsgewerbe und
-- 15. den zu Fachvorständen ernannten fachlichen Leitern von Universitätsinstituten.
+- 14. den Fachvorständen an mittleren und höheren Lehranstalten für wirtschaftliche Berufe, an höheren Lehranstalten für Mode und Bekleidungstechnik und an höheren Lehranstalten für Tourismus (höheren Lehranstalten für Fremdenverkehrsberufe),
+- 15. den Fachvorständen an selbständig geführten Fachschulen für Mode und Bekleidungstechnik und an Fachschulen für Mode und Bekleidungstechnik, die einer anderen Lehranstalt als einer höheren Lehranstalt für Mode und Bekleidungstechnik eingegliedert sind,
+- 16. den Fachvorständen an selbständig geführten Hotelfachschulen und an Hotelfachschulen, die einer anderen Lehranstalt als einer höheren Lehranstalt für Tourismus (höheren Lehranstalt für Fremdenverkehrsberufe) eingegliedert sind,
+- 17. den zu Fachvorständen ernannten fachlichen Leitern von Universitätsinstituten.
 (2) Die Dienstzulage beträgt zwei Drittel der Dienstzulage, die dem Inhaber der im Abs. 1 angeführten Funktion in seiner Verwendungsgruppe und in der Dienstzulagengruppe, in der die Schule (das Universitätsinstitut) eingereiht ist, nach § 57 Abs. 1 und 8 zustehen würde, wenn er Leiter wäre.
 (3) Die Dienstzulage gemäß Abs. 2 erhöht sich um 12,5 vH
 - 1. für Abteilungsvorstände an Pädagogischen Akademien und Religionspädagogischen Akademien für den Studiengang für das Lehramt an Hauptschulen, die auch mit der Betreuung eines oder mehrerer anderer Studiengänge oder einer Übungsschule betraut sind,
@@ -1593,7 +1595,22 @@ bis zu 4 Klassen ......................... 60%
 13 bis 15 Klassen ........................ 110%
 16 bis 18 Klassen ........................ 120%
 mehr als 18 Klassen ...................... 130%
-von 1 194 S. Die Dienstzulage gebührt je Hauptschule nur einem Lehrer. Je Hauptschule darf nur ein Lehrer als Schülerberater verwendet werden.
+von 1 194 S. Die Dienstzulage gebührt je Hauptschule nur einem
+Lehrer. Je Hauptschule darf nur ein Lehrer als Schülerberater
+verwendet werden.
+(5) Dem Lehrer, der als Schülerberater an einer Sonderschule mit
+mindestens zwei Klassen der fünften bis neunten Schulstufe verwendet
+wird, gebührt für die Dauer dieser Verwendung eine Dienstzulage. Die
+Dienstzulage beträgt an Sonderschulen mit
+2 Klassen der 5. bis 9. Schulstufe .......................... 60%
+3 Klassen der 5. bis 9. Schulstufe .......................... 80%
+4 Klassen der 5. bis 9. Schulstufe .......................... 100%
+5 Klassen der 5. bis 9. Schulstufe .......................... 115%
+6 Klassen der 5. bis 9. Schulstufe .......................... 130%
+7 Klassen der 5. bis 9. Schulstufe .......................... 145%
+mehr als 7 Klassen der 5. bis 9. Schulstufe ................. 160%
+von 393 S. Die Dienstzulage gebührt je Sonderschule nur einem Lehrer.
+Je Sonderschule darf nur ein Lehrer als Schülerberater verwendet werden.
 
 ## § 59c
 <!-- {"label":"§ 59c","id":"NOR12106704","since":"1992-09-01","amended_by":"BGBl. Nr. 873/1992"} -->
