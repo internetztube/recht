@@ -310,13 +310,13 @@ sie haben die im § 21 Abs. 1 bezeichneten Angaben zu enthalten. Das Eingetragen
 - 4. entgegen § 11 KSchG die Übergabe eines Orderwechsels vereinbart ist.
 
 ## § 39
-<!-- {"label":"§ 39","id":"NOR12038551","since":"1996-07-01"} -->
+<!-- {"label":"§ 39","id":"NOR40021883","since":"2002-01-01","amended_by":"BGBl. I Nr. 98/2001"} -->
 
 **Informationspflicht**
 § 39. (1) Der Personalkreditvermittler ist verpflichtet, spätestens bei der Zuzählung des vermittelten Kredits dem Kreditwerber Namen und Anschrift des Kreditgebers mitzuteilen.
 (2) Verletzt der Kreditvermittler diese Pflicht, so hat der Kreditnehmer
 - 1. dem Kreditvermittler keine Provision oder sonstigen Vergütungen und
-- 2. dem Kreditgeber die vereinbarten Zinsen und sonstigen Vergütungen nur soweit zu zahlen, als sie das Zweifache des im Zeitpunkt der Schließung des Kreditvertrags von der Oesterreichischen Nationalbank festgesetzten Eskontzinsfußes nicht übersteigen.
+- 2. dem Kreditgeber die vereinbarten Zinsen und sonstigen Vergütungen nur soweit zu zahlen, als sie das Zweifache des im Zeitpunkt der Schließung des Kreditvertrages festgesetzten Basiszinssatzes nicht übersteigen.
 (3) Ist der Kreditvermittler nur auf Veranlassung des Kreditwerbers tätig geworden, so gilt der Abs. 2 Z 2 nicht. Hat infolgedessen der Kreditnehmer mehr zu zahlen, als er bei dessen Geltung zu zahlen hätte, so hat der Kreditvermittler den Kreditwerber von der Pflicht zur Zahlung dieser Mehrbeträge an den Kreditgeber zu befreien beziehungsweise dem Kreditnehmer bereits gezahlte Beträge zu vergüten.
 (4) Die Rechtsbeziehungen zwischen dem Kreditgeber und dem Kreditvermittler bleiben davon unberührt.
 

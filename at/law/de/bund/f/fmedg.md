@@ -175,7 +175,7 @@ der Frau, ihres Ehemannes oder Lebensgefährten sowie hievon getrennt eines Drit
 - 3. von Personen, die bereit sind, Samen, Eizellen oder entwicklungsfähige Zellen für eine medizinisch unterstützte Fortpflanzung in sich einbringen zu lassen.
 
 ## § 22
-<!-- {"label":"§ 22","id":"NOR12036069","since":"1992-07-01"} -->
+<!-- {"label":"§ 22","id":"NOR40021424","since":"2002-01-01","amended_by":"BGBl. I Nr. 98/2001"} -->
 
 **Strafbestimmungen**
 § 22. (1) Wer
@@ -185,11 +185,11 @@ der Frau, ihres Ehemannes oder Lebensgefährten sowie hievon getrennt eines Drit
 - 4. Samen, Eizellen, entwicklungsfähige Zellen oder Personen entgegen § 21 vermittelt,
 begeht eine Verwaltungsübertretung.
 (2) Eine Verwaltungsübertretung nach Abs. 1 ist zu ahnden
-- 1. in den Fällen der Z 1, 3 und 4 mit Geldstrafe bis zu 500 000 S, bei Uneinbringlichkeit mit Ersatzfreiheitsstrafe bis zu 14 Tagen;
-- 2. im Fall der Z 2 mit Geldstrafe bis zu 100 000 S, bei Uneinbringlichkeit mit Ersatzfreiheitsstrafe bis zu einer Woche.
+- 1. in den Fällen der Z 1, 3 und 4 mit Geldstrafe bis zu 36 000 Euro, bei Uneinbringlichkeit mit Ersatzfreiheitsstrafe bis zu 14 Tagen;
+- 2. im Fall der Z 2 mit Geldstrafe bis zu 7 260 Euro, bei Uneinbringlichkeit mit Ersatzfreiheitsstrafe bis zu einer Woche.
 
 ## § 23
-<!-- {"label":"§ 23","id":"NOR12036070","since":"1992-07-01"} -->
+<!-- {"label":"§ 23","id":"NOR40021425","since":"2002-01-01","amended_by":"BGBl. I Nr. 98/2001"} -->
 
 § 23. (1) Wer als Arzt
 - 1. eine medizinisch unterstützte Fortpflanzung durchführt
@@ -204,17 +204,17 @@ begeht eine Verwaltungsübertretung.
 - 5. seiner Aufzeichnungs- oder Aufbewahrungspflicht nach § 18 nicht nachkommt,
 begeht eine Verwaltungsübertretung.
 (2) Eine Verwaltungsübertretung nach Abs. 1 ist zu ahnden
-- 1. in den Fällen der Z 1 bis 4 mit Geldstrafe bis zu 500 000 S, bei Uneinbringlichkeit mit Ersatzfreiheitsstrafe bis zu 14 Tagen;
-- 2. im Fall der Z 5 mit Geldstrafe bis zu 100 000 S, bei Uneinbringlichkeit mit Ersatzfreiheitsstrafe bis zu einer Woche.
+- 1. in den Fällen der Z 1 bis 4 mit Geldstrafe bis zu 36 000 Euro, bei Uneinbringlichkeit mit Ersatzfreiheitsstrafe bis zu 14 Tagen;
+- 2. im Fall der Z 5 mit Geldstrafe bis zu 7 260 Euro, bei Uneinbringlichkeit mit Ersatzfreiheitsstrafe bis zu einer Woche.
 
 ## § 24
-<!-- {"label":"§ 24","id":"NOR12036071","since":"1992-07-01"} -->
+<!-- {"label":"§ 24","id":"NOR40021426","since":"2002-01-01","amended_by":"BGBl. I Nr. 98/2001"} -->
 
 § 24. Wer im Rahmen seiner Tätigkeit für eine Krankenanstalt
 - 1. es verabsäumt, die nach § 12 erforderlichen Untersuchungen durchzuführen oder die in § 13 Abs. 2 vorgesehene Belehrung zu erteilen,
 - 2. Samen eines Dritten entgegennimmt, obwohl er weiß, daß dieser seinen Samen schon einer anderen Krankenanstalt zur Verfügung gestellt hat,
 - 3. entgegen § 15 Aufzeichnungen nicht oder nur unzureichend führt oder
-- 4. die Aufbewahrungspflicht gemäß § 18 Abs. 3 oder die Berichtspflicht gemäß § 19 Abs. 1 verletzt, begeht eine Verwaltungsübertretung und ist mit Geldstrafe bis zu 50 000 S, bei Uneinbringlichkeit mit Ersatzfreiheitsstrafe bis zu drei Tagen zu bestrafen.
+- 4. die Aufbewahrungspflicht gemäß § 18 Abs. 3 oder die Berichtspflicht gemäß § 19 Abs. 1 verletzt, begeht eine Verwaltungsübertretung und ist mit Geldstrafe bis zu 3 600 Euro, bei Uneinbringlichkeit mit Ersatzfreiheitsstrafe bis zu drei Tagen zu bestrafen.
 
 ## § 25
 <!-- {"label":"§ 25","id":"NOR12036072","since":"1992-07-01"} -->
@@ -237,3 +237,14 @@ begeht eine Verwaltungsübertretung.
 (6) Hat der Ehemann der Mutter vor dem Inkrafttreten dieses Bundesgesetzes einer medizinisch unterstützten Fortpflanzung mit dem Samen eines Dritten zugestimmt, so kann die Ehelichkeit des mit dem Samen des Dritten gezeugten Kindes nicht bestritten werden.
 (7) In vor dem Inkrafttreten dieses Bundesgesetzes anhängig gemachten Verfahren sind die bisher geltenden Vorschriften weiter anzuwenden.
 (8) Mit der Vollziehung dieses Bundesgesetzes sind die Bundesminister für Justiz sowie für Gesundheit, Sport und Konsumentenschutz betraut.
+
+## Art. 96
+<!-- {"label":"Art. 96","id":"NOR40021427","since":"2002-01-01"} -->
+
+**Artikel 96**
+**In-Kraft-Treten, Übergangsbestimmungen**
+**(Anm.: aus BGBl. I Nr. 98/2001, zu den §§ 22, 23 und 24, BGBl. Nr. 275/1992)**
+- 1. Die Bestimmungen dieses Abschnitts treten soweit im Folgenden nichts anderes bestimmt ist mit 1. Jänner 2002 in Kraft.
+(Anm.: Z 2 und 3 betreffen andere Rechtsvorschriften)
+- 4. Die Art. 36 Z 2 (§ 258 Abs. 1 AktG), 39 (Ausbeutungsverordnung), 47 (Eisenbahnbuchanlegungsgesetz), 50 (Firmenbuchgesetz), 51 (Fortpflanzungsmedizingesetz), 55 (GmbH-Gesetz), 58 (HGB), 61 Z 4 und 5 (§§ 137 Abs. 1, 142 Kartellgesetz), 69 Z 7 (§ 186 Notariatsordnung), 74 Z 3 und 4 (§§ 20, 21 Produktsicherheitsgesetz 1994), 75 Z 9 (§ 57 Rechtsanwaltsordnung), 80 Z 2 (§ 41 Rohrleitungsgesetz), 81 (Scheckgesetz), 83 Z 2 (§ 11 Abs. 2 Tiroler Grundbuchsanlegungsreichsgesetz), 83 Z 2 (§ 11 Abs. 2 Vorarlberger Grundbuchsanlegungsreichsgesetz) sowie 94 Z 4 bis 6 und 10 (§§ 199 Abs. 1, 200 Abs. 1, 220 Abs. 1, 448a Abs. 1 ZPO) sind auf Handlungen anzuwenden, die nach dem 31. Dezember 2001 gesetzt worden sind.
+(Anm.: Z 5 bis 30 betreffen andere Rechtsvorschriften)
