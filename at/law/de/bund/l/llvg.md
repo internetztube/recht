@@ -13,7 +13,7 @@ language_status: "official"
 # Land- und forstwirtschaftliches Landesvertragslehrpersonengesetz
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR40031408","since":"2002-01-01","amended_by":"BGBl. I Nr. 87/2002"} -->
+<!-- {"label":"§ 1","id":"NOR40033201","since":"2002-07-01","amended_by":"BGBl. I Nr. 100/2002"} -->
 
 §1. (1) Auf die Landesvertragslehrer für öffentliche land- und forstwirtschaftliche Berufs- und Fachschulen finden folgende Vorschriften Anwendung:
 - a) das Vertragsbedienstetengesetz1948 (VBG), BGBl. Nr.86,
@@ -24,7 +24,8 @@ language_status: "official"
 - c) bezüglich der Erlassung von Verordnungen (§1 Abs.3 des Lehrerdienstrechts-Kompetenzgesetzes, BGBl. Nr.88/1948) sich die Zuständigkeit nach §6 Abs.2 richtet,
 - d) sich die Zuständigkeiten als Dienstgeber nach §2 richten und
 - e) abweichend von den Bestimmungen des §47 Abs.1 des Vertragsbedienstetengesetzes1948 sich der Erholungsurlaub der Landesvertragslehrer nach den Urlaubsvorschriften für die unter die Bestimmungen des land- und forstwirtschaftlichen Landeslehrer-Dienstrechtsüberleitungsgesetzes, BGBl. Nr.176/1966, fallenden land- und forstwirtschaftlichen Landeslehrer bestimmt,
-- f) abweichend von §37a des Vertragsbedienstetengesetzes1948 sich die Aufnahme von Landesvertragslehrern für öffentliche land- und forstwirtschaftliche Berufs- und Fachschulen nach den für die Bewerbung und Auswahl im Land- und forstwirtschaftlichen Landeslehrer-Dienstrechtsgesetz1985, BGBl. Nr.296, vorgesehenen Regelungen bestimmt.
+- f) abweichend von §37a des Vertragsbedienstetengesetzes1948 sich die Aufnahme von Landesvertragslehrern für öffentliche land- und forstwirtschaftliche Berufs- und Fachschulen nach den für die Bewerbung und Auswahl im Land- und forstwirtschaftlichen Landeslehrer-Dienstrechtsgesetz1985, BGBl. Nr.296, vorgesehenen Regelungen bestimmt,
+- g) abweichend von §35 Abs.1 Z2 VBG sich die Zuständigkeit für die Auswahl der Mitarbeitervorsorgekasse nach §2 richtet.
 
 ## § 2
 <!-- {"label":"§ 2","id":"NOR12095831","since":"1969-09-01"} -->
