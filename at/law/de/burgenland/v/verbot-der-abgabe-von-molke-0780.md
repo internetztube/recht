@@ -1,0 +1,25 @@
+---
+title: "Verbot der Abgabe von Molke und Magermilch zum Zwecke der Verfütterung"
+short: "VERBOT-DER-ABGABE-VON-MOLKE-0780"
+type: "landesrecht"
+first_published: "LGBl. Nr. 49/1986"
+source_id: "20000780"
+country: "at"
+level: "burgenland"
+language: "de"
+language_status: "official"
+---
+
+# Verbot der Abgabe von Molke und Magermilch zum Zwecke der Verfütterung
+
+## § 1
+<!-- {"label":"§ 1","id":"LBG40010342","since":"1986-06-17"} -->
+
+**§ 1**
+Die Abgabe von Molke und Magermilch zum Zwecke der Verfütterung an der Fleischgewinnung dienenden Tiere (z. B. Schweine- oder Kälbermast) ist verboten.
+
+## § 2
+<!-- {"label":"§ 2","id":"LBG40010343","since":"1986-06-17"} -->
+
+**§ 2**
+Diese Verordnung tritt mit 17. Juni 1986 in Kraft.
