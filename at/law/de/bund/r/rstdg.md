@@ -599,13 +599,24 @@ einem Genesungsheim
 (4) Eine Dienstbefreiung nach Abs. 1 und 3 gilt als eine durch Krankheit verursachte Abwesenheit vom Dienst.
 
 ## § 63
-<!-- {"label":"§ 63","id":"NOR12103619","since":"1988-12-01","amended_by":"BGBl. Nr. 75/1988"} -->
+<!-- {"label":"§ 63","id":"NOR12104881","since":"1990-06-01","amended_by":"BGBl. Nr. 259/1990"} -->
 
-Nebenbeschäftigung.
-§ 63. (1) Der Richter darf neben seinem Amt keiner Beschäftigung nachgehen und keine Stellung annehmen, die der Würde seines Amtes widerstreiten oder die ihn in der Erfüllung seiner Dienstpflichten behindern oder die Vermutung der Befangenheit in Ausübung des Dienstes hervorrufen könnten.
-(2) Dem Richter ist untersagt, dem Vorstand oder dem Aufsichtsrat einer Kapitalgesellschaft anzugehören.
-(3) Ausnahmsweise kann das Bundesministerium für Justiz gestatten, daß ein Richter dem Vorstand oder dem Aufsichtsrat einer Kapitalgesellschaft ohne Entgelt angehört, wenn es sich um Gesellschaften handelt, die ausschließlich die Förderung humanitärer Bestrebungen oder wirtschaftlicher Verhältnisse von öffentlich Bediensteten oder deren Angehörigen zum Zwecke haben.
-(4) Jede erwerbsmäßige Nebenbeschäftigung ist der Dienststelle zu melden.
+Nebenbeschäftigung
+§ 63. (1) Nebenbeschäftigung ist jede Beschäftigung, die der Richter außerhalb seines Dienstverhältnisses und einer allfälligen Nebentätigkeit ausübt.
+(2) Der Richter darf keine Nebenbeschäftigung ausüben, die der Würde seines Amtes widerstreiten oder die ihn bei Erfüllung seiner Dienstpflichten behindern oder die Vermutung der Befangenheit in Ausübung des Dienstes hervorrufen oder sonstige wesentliche dienstliche Interessen gefährden könnte. Im Zusammenhang mit der Ausübung von Nebenbeschäftigungen - ausgenommen wissenschaftliche Nebenbeschäftigungen - hat der Richter jeden Hinweis auf sein Richteramt zu unterlassen und dafür zu sorgen, daß ein solcher Hinweis von anderer Seite unterbleibt.
+(3) Dem Richter ist die Ausübung von Nebenbeschäftigungen untersagt, soweit das zeitliche Ausmaß oder die Zeit der Ausübung eine Behinderung bei der Erfüllung der Dienstpflichten mit sich bringen könnte.
+(4) Dem Richter ist es untersagt, dem Vorstand, dem Aufsichtsrat, dem Verwaltungsrat oder einem sonstigen Organ einer auf Gewinn gerichteten juristischen Person anzugehören. Im Falle der Zugehörigkeit des Richters zu einem Organ einer anderen juristischen Person darf für diese Beschäftigung weder dem Richter selbst noch einer anderen Person ein Entgelt zufließen.
+(5) Die Eintragung von Richtern des Dienststandes in die von den Präsidenten der Gerichtshöfe I. Instanz zu führenden Sachverständigenliste ist unzulässig.
+(6) Die Aufnahme, die Art und das Ausmaß einer erwerbsmäßigen Nebenbeschäftigung sowie deren Beendigung sind unverzüglich der Dienstbehörde zu melden. Wesentliche Änderungen sind gleichfalls unverzüglich bekanntzugeben.
+
+## § 63a
+<!-- {"label":"§ 63a","id":"NOR12104882","since":"1990-06-01","amended_by":"BGBl. Nr. 259/1990"} -->
+
+Nebentätigkeit
+§ 63a. (1) Nebentätigkeit ist jede dem Richter ohne unmittelbaren Zusammenhang mit seinen dienstlichen Aufgaben in der Rechtsprechung und der Justizverwaltung übertragene weitere Tätigkeit, für die das Richteramt gesetzliche Voraussetzung ist.
+(2) Soweit eine Nebentätigkeit nicht durch die Dienstbehörde des Richters übertragen wird, ist vor Übertragung die Zustimmung der Dienstbehörde einzuholen. Ohne diese Zustimmung ist die Ausübung einer solchen Nebentätigkeit unzulässig.
+(3) Die Zustimmung ist zu versagen, wenn von der Dienstbehörde wahrzunehmende Interessen beeinträchtigt werden.
+(4) Eine Vergütung nach § 25 Abs. 1 des Gehaltsgesetzes 1956 gebührt dem Richter nur insoweit, als die Nebentätigkeit für den Bund ausgeübt wird.
 
 ## § 64
 <!-- {"label":"§ 64","id":"NOR12094617","since":"1962-05-01"} -->
@@ -656,7 +667,7 @@ Gehalt des Richteramtsanwärters
 § 65a. Der Gehalt des Richteramtsanwärters beträgt 17 482 S.
 
 ## § 66
-<!-- {"label":"§ 66","id":"NOR12104868","since":"1990-04-01","amended_by":"BGBl. Nr. 179/1990"} -->
+<!-- {"label":"§ 66","id":"NOR12104883","since":"1990-06-01","amended_by":"BGBl. Nr. 259/1990"} -->
 
 Gehalt des Richters.
 § 66. (1) Der Richter ist bei seiner Ernennung zum Richter in die Gehaltsgruppe I einzureihen. Wenn es jedoch besondere dienstliche Rücksichten geboten erscheinen lassen, kann der Richter durch Verfügung des Bundespräsidenten unmittelbar in eine höhere Gehaltsgruppe eingereiht werden; hiebei ist nach Maßgabe der Bestimmungen über den Vorrückungsstichtag auf die bisherige Berufslaufbahn und auf die künftige Verwendung des Richters Bedacht zu nehmen.
@@ -704,11 +715,7 @@ Ein festes Gehalt gebührt dem
 - 2. Verhängung einer Disziplinarstrafe, wenn der Richter während des Disziplinarverfahrens vom Dienst suspendiert war; die Hemmung gilt für die Zeit der Suspendierung;
 - 3. eine auf "nicht entsprechend" lautende Gesamtbeurteilung; die Hemmung beginnt mit dem Zeitpunkt der Rechtskraft der Gesamtbeurteilung; die Dauer der Hemmung richtet sich nach der Anzahl der Kalenderjahre, für die die Gesamtbeurteilung auf "nicht entsprechend" lautet.
 § 10 Abs. 2 und 3 des Gehaltsgesetzes 1956 ist auf die in den Z. 1 bis 3 angeführten Fälle anzuwenden.
-(10) Abweichend vom § 13 Abs. 1 und 2 des Gehaltsgesetzes 1956 sind auf Richter folgende Bestimmungen anzuwenden:
-- 1. Der Monatsbezug wird gekürzt
-  - a) durch Beschluß des Disziplinargerichtes, womit der Richter während der Suspendierung in seinen Bezügen beschränkt wird, in dem im Beschluß festgesetzten Ausmaß;
-  - b) durch ein auf Minderung der Bezüge lautendes Disziplinarerkenntnis in dem festgesetzten Ausmaß und für die besummte Zeit.
-- 2. Hat das Disziplinarverfahren durch Freispruch oder Verhängung einer Ordnungsstrafe geendet, so ist die Nachzahlung der gemäß Z. 1 lit. a zurückbehaltenen Monatsbezüge zu veranlassen. Das gleiche gilt, wenn das Disziplinarverfahren eingestellt wurde, es sei denn, daß der Richter während des gegen ihn laufenden Disziplinarverfahrens aus dem Dienstverhältnis ausgetreten ist.
+(10) Die Minderung der Bezüge tritt mit Rechtskraft der gemäß den §§ 104 Abs. 1 lit. c und 106 verhängten Disziplinarstrafe ein.
 (11) Durch die Ernennung eines Richters zum Richter einer anderen Gehaltsgruppe ändern sich, sofern sich nicht aus Abs. 12 anderes ergibt, die Gehaltsstufe und der Vorrückungstermin nicht.
 (12) Abweichend vom Abs. 11 gebührt dem Richter, der in eine höhere Gehaltsgruppe ernannt wird und die in dieser Gehaltsgruppe vorgesehene Anfangsgehaltsstufe noch nicht erreicht hat, die Anfangsgehaltsstufe der neuen Gehaltsgruppe. Eine Vorrückung in die nächsthöhere Gehaltsstufe erfolgt in der Gehaltsgruppe II nach Maßgabe der gemäß Abs. 3 für die Vorrückung ermittelten Dienstzeit, in der Gehaltsgruppe III nach Maßgabe des § 8 Abs. 2 des Gehaltsgesetzes 1956 zwei Jahre nach der Ernennung. Bei späterer Ernennung auf eine nicht der Gehaltsgruppe III zugeordnete Planstelle gebühren die Gehaltsstufe und der Vorrückungstermin, die sich aus der gemäß Abs. 3 für die Vorrückung ermittelten Dienstzeit ergeben.
 (13) Dem Präsidenten eines Gerichtshofes erster Instanz gebührt eine ruhegenußfähige Ergänzungszulage im Ausmaß des Unterschiedsbetrages zwischen seinem Gehalt und dem Gehalt der Gehaltsstufe 13 der Gehaltsgruppe II. Befindet er sich in einer höheren Gehaltsstufe als der Gehaltsstufe 13, so gebührt ihm diese Ergänzungszulage im Ausmaß des Unterschiedsbetrages zwischen seinem jeweiligen Gehalt und dem Gehalt der gleichen Gehaltsstufe der Gehaltsgruppe II.
@@ -1421,12 +1428,13 @@ Löschung der Disziplinarstrafe.
 (2) Gegen den abweislichen Beschluß des Oberlandesgerichtes kann der Richter Beschwerde an den Obersten Gerichtshof erheben.
 
 ## § 146
-<!-- {"label":"§ 146","id":"NOR12094707","since":"1962-05-01"} -->
+<!-- {"label":"§ 146","id":"NOR12104884","since":"1990-06-01","amended_by":"BGBl. Nr. 259/1990"} -->
 
 IV. ABSCHNITT.
 Suspendierung.
 Suspendierung ohne mündliche Verhandlung.
-§ 146. Das Disziplinargericht kann ohne mündliche Verhandlung die Suspendierung des Beschuldigten vom Dienst verfügen, wenn dies mit Rücksicht auf die Natur oder Schwere der ihm zur Last gelegten Pflichtverletzung im dienstlichen Interesse liegt oder zur Wahrung des Standesansehens erforderlich erscheint.
+§ 146. (1) Das Disziplinargericht kann ohne mündliche Verhandlung die Suspendierung des Beschuldigten vom Dienst verfügen, wenn dies mit Rücksicht auf die Natur oder Schwere der ihm zur Last gelegten Pflichtverletzung im dienstlichen Interesse liegt oder zur Wahrung des Standesansehens erforderlich erscheint.
+(2) Für die Dauer der Suspendierung darf der Richter auch Nebentätigkeiten nicht ausüben.
 
 ## § 147
 <!-- {"label":"§ 147","id":"NOR12094708","since":"1962-05-01"} -->
@@ -1446,6 +1454,16 @@ Aufhebung der Suspendierung.
 Rechtsmittel gegen den Beschluß über die Suspendierung.
 § 149. (1) Gegen den Beschluß, mit dem das Oberlandesgericht die Suspendierung verfügt hat, kann der Beschuldigte, gegen den Beschluß, mit dem es die Suspendierung abgelehnt oder aufgehoben hat, der Disziplinaranwalt Beschwerde an den Obersten Gerichtshof erheben.
 (2) Die Beschwerde hat keine aufschiebende Wirkung.
+
+## § 150
+<!-- {"label":"§ 150","id":"NOR12104885","since":"1990-06-01","amended_by":"BGBl. Nr. 259/1990"} -->
+
+Kürzung der Bezüge für die Dauer der Suspendierung
+§ 150. (1) Die durch Beschluß des Disziplinargerichtes verfügte Suspendierung hat für deren Dauer die Kürzung der Bezüge - mit Ausnahme der Haushaltszulage - auf zwei Drittel zur Folge. Das Disziplinargericht kann jedoch auf Antrag des Richters oder von Amts wegen die Kürzung der Bezüge mindern oder aufheben, wenn und soweit dies für den notwendigen Lebensunterhalt des Richters und seiner unterhaltsberechtigten Angehörigen unbedingt erforderlich ist.
+(2) Die infolge der Kürzung gemäß Abs. 1 einbehaltenen Beträge sind dem Richter nachzuzahlen, wenn das Disziplinarverfahren
+- 1. durch gänzlichen Freispruch oder durch Verhängung einer Ordnungsstrafe endet oder
+- 2. eingestellt wird, es sei denn, daß der Richter während des Disziplinarverfahrens aus dem Dienstverhältnis ausgetreten ist.
+§ 13 Abs. 1 des Gehaltsgesetzes 1956 ist nicht anzuwenden.
 
 ## § 151
 <!-- {"label":"§ 151","id":"NOR12094712","since":"1962-05-01"} -->
@@ -1636,12 +1654,13 @@ Anwendungsbereich.
 Dieses Bundesgesetz ist auf die Richter und die Richteramtsanwärter anzuwenden.
 
 ## Art. 2
-<!-- {"label":"Art. 2","id":"NOR12161134","since":"1984-01-01","amended_by":"BGBl. Nr. 579/1980"} -->
+<!-- {"label":"Art. 2","id":"NOR12161534","since":"1990-06-01"} -->
 
 **Artikel II**
-**(Anm.: aus BGBl. Nr. 283/1971, zu BGBl. Nr. 305/1961)**
-(1) Die im § 26 Abs. 1 des Richterdienstgesetzes vorgesehene vierjährige Rechtspraxis wird für die Zeit vom 1. Jänner 1981 bis einschließlich 31. Dezember 1984 auf drei Jahre und sechs Monate herabgesetzt.
-(2) Auf Richter, die gemäß Abs. 1 mit einer kürzeren als vierjährigen Rechtspraxis ernannt werden, sind die Bestimmungen des § 12 des Gehaltsgesetzes 1956 und des § 66 Abs. 3 des Richterdienstgesetzes in der Fassung des Art. III Z 11 des Bundesgesetzes BGBl. Nr. 136/1979 mit der Maßgabe anzuwenden, daß sie in die Gehaltsstufe 2 frühestens in dem Zeitpunkt vorrücken können, in dem sie eine vom Vorrückungsstichtag errechnete Gesamtdienstzeit von sechs Jahren aufweisen.
+**(Anm.:aus BGBl. Nr. 259/1990, zu §§ 63, 63a, 66, 146, 150, BGBl. Nr. 305/1961)**
+(1) Dieses Bundesgesetz tritt mit 1. Juni 1990 in Kraft.
+(2) Bestehende Eintragungen von Richtern in die von den Präsidenten der Gerichtshöfe I. Instanz zu führenden Sachverständigenlisten sind zu löschen.
+(3) Übt der Richter im Zeitpunkt des Inkrafttretens dieses Bundesgesetzes eine Nebentätigkeit aus, so hat er um die Zustimmung der Dienstbehörde binnen drei Monaten nach dem Inkrafttreten dieses Bundesgesetzes anzusuchen.
 
 ## Art. 3
 <!-- {"label":"Art. 3","id":"NOR12104312","since":"1990-01-01","amended_by":"BGBl. Nr. 655/1989"} -->
