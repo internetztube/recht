@@ -70,7 +70,7 @@ zumindest für:
 ferner müssen Einrichtungen für Anästhesiologie, für Hämodialyse, für Strahlendiagnostik und -therapie sowie Nuklearmedizin, für Physikalische Medizin, für Intensivpflege und für Zahnheilkunde vorhanden sein und durch Fachärzte des entsprechenden Sonderfaches betreut werden; auf den nach dem Anstaltszweck und dem Leistungsangebot in Betracht kommenden weiteren medizinischen Sonderfächern muß eine ärztliche Betreuung durch Fachärzte als Konsiliarärzte gesichert sein; schließlich müssen eine Anstaltsapotheke, ein Pathologisches Institut sowie ein Institut für medizinische und chemische Labordiagnostik geführt werden;
 - c) Zentralkrankenanstalten mit grundsätzlich allen dem jeweiligen
 Stand der medizinischen Wissenschaft entsprechenden spezialisierten Einrichtungen.
-(2) Krankenanstalten, die neben den Aufgaben gemäß § 1 ganz oder teilweise der Forschung und Lehre einer medizinischen Fakultät dienen, sind jedenfalls in diesem Umfang Zentralkrankenanstalten im Sinne des Abs. 1 lit. c.
+(2) Krankenanstalten, die neben den Aufgaben gemäß § 1 ganz oder teilweise der Forschung und Lehre einer Medizinischen Universität dienen, sind jedenfalls in diesem Umfang Zentralkrankenanstalten im Sinne des Abs. 1 lit. c.
 (3) Die Landesgesetzgebung kann bestimmen, dass die Voraussetzungen des Abs. 1 lit. a und b auch erfüllt sind, wenn die dort vorgesehenen Abteilungen oder sonstigen Organisationseinheiten örtlich getrennt untergebracht sind, sofern diese Abteilungen oder sonstigen Organisationseinheiten funktionell-organisatorisch verbunden sind. Ferner kann die Landesgesetzgebung bestimmen, dass von der Errichtung einzelner im Abs. 1 lit. b vorgesehenen Abteilungen abgesehen werden kann, wenn in jenem Einzugsbereich, in dem die Krankenanstalt vorgesehen ist, die betreffenden Abteilungen, Departments oder Fachschwerpunkte in einer anderen Krankenanstalt bereits bestehen und ein zusätzlicher Bedarf nicht gegeben ist.
 (4) Die Landesgesetzgebung kann für Krankenanstalten gemäß Abs. 1 lit. a und b für die medizinischen Sonderfächer Augenheilkunde und Optometrie, Hals-, Nasen- und Ohrenkrankheiten, Orthopädie und Orthopädische Chirurgie sowie Urologie weiters die Errichtung von Fachschwerpunkten als bettenführende Organisationseinheit mit acht bis vierzehn Betten und eingeschränktem Leistungsangebot vorsehen. Voraussetzung dafür ist, dass ein wirtschaftlicher Betrieb einer bettenführenden Abteilung mangels Auslastung nicht erwartet werden kann. Die Landesgesetzgebung kann weiters bestimmen, dass im Rahmen von Abteilungen für Innere Medizin Departments für Akutgeriatrie/Remobilisation, Psychosomatik und Pulmologie, im Rahmen von Abteilungen für Chirurgie Departments für Unfallchirurgie, Plastische Chirurgie und Mund-, Kiefer- und Gesichtschirurgie, im Rahmen von Abteilungen für Neurologie Departments für Akutgeriatrie/Remobilisation, und im Rahmen von Abteilungen für Kinder- und Jugendheilkunde Departments für Psychosomatik geführt werden können.
 
@@ -105,7 +105,7 @@ und den Betrieb von Krankenanstalten.
 ## § 3a
 <!-- {"label":"§ 3a","id":"NOR40051450","since":"2004-04-30","amended_by":"BGBl. I Nr. 35/2004"} -->
 
-§ 3a. Bei der Errichtung und beim Betrieb von Krankenanstalten, die ganz oder teilweise der Forschung und Lehre einer medizinischen Fakultät dienen, sind die Erfordernisse der medizinischen Forschung und Lehre zu berücksichtigen. Das Zusammenwirken beim Betrieb der Krankenanstalt kann in einer Vereinbarung zwischen dem Träger der Krankenanstalt und dem Träger der medizinischen Fakultät näher geregelt werden.
+§ 3a. Bei der Errichtung und beim Betrieb von Krankenanstalten, die ganz oder teilweise der Forschung und Lehre einer Medizinischen Universität dienen, sind die Erfordernisse der medizinischen Forschung und Lehre zu berücksichtigen.
 
 ## § 4
 <!-- {"label":"§ 4","id":"NOR40015026","since":"2001-01-10","amended_by":"BGBl. I Nr. 5/2001"} -->
@@ -138,11 +138,11 @@ und den Betrieb von Krankenanstalten.
 ## § 5b
 <!-- {"label":"§ 5b","id":"NOR40051452","since":"2004-04-30","amended_by":"BGBl. I Nr. 35/2004"} -->
 
-Qualitätssicherung
+**Qualitätssicherung**
 § 5b. (1) Die Landesgesetzgebung hat die Träger von Krankenanstalten zu verpflichten, im Rahmen der Organisation Maßnahmen der Qualitätssicherung vorzusehen und dabei auch ausreichend überregionale Belange zu wahren. Die Maßnahmen sind so zu gestalten, daß vergleichende Prüfungen mit anderen Krankenanstalten ermöglicht werden. Bei der Führung von Fachschwerpunkten ist eine bettenführende Abteilung desselben Sonderfaches einer anderen Krankenanstalt in die Maßnahmen der Qualitätssicherung einzubinden.
 (2) Die Träger von Krankenanstalten haben die Voraussetzungen für interne Maßnahmen der Qualitätssicherung zu schaffen. Diese Maßnahmen haben die Struktur-, Prozeß- und Ergebnisqualität zu umfassen.
 (3) Die kollegiale Führung hat die Durchführung umfassender Qualitätssicherungsmaßnahmen sicherzustellen. In Krankenanstalten ohne kollegiale Führung hat der Träger der Krankenanstalt für jeden Bereich dafür zu sorgen, daß die jeweiligen Verantwortlichen die Durchführung von Maßnahmen der Qualitätssicherung sicherstellen.
-(4) In jeder bettenführenden Krankenanstalt ist eine Kommission für Qualitätssicherung einzusetzen, die unter der Leitung einer fachlich geeigneten Person steht. Dieser Kommission haben zumindest ein Vertreter des ärztlichen Dienstes, des Pflegedienstes, des medizinisch-technischen Dienstes und des Verwaltungsdienstes anzugehören. In Krankenanstalten, die ganz oder teilweise der Forschung und Lehre einer medizinischen Fakultät dienen, gehört der Kommission auch der Dekan oder ein von der Fakultät vorgeschlagener Universitätsprofessor der medizinischen Fakultät an.
+(4) In jeder bettenführenden Krankenanstalt ist eine Kommission für Qualitätssicherung einzusetzen, die unter der Leitung einer fachlich geeigneten Person steht. Dieser Kommission haben zumindest ein Vertreter des ärztlichen Dienstes, des Pflegedienstes, des medizinisch-technischen Dienstes und des Verwaltungsdienstes anzugehören. In Krankenanstalten, die ganz oder teilweise der Forschung und Lehre einer Medizinischen Universität dienen, gehört der Kommission auch das Rektorat oder ein von der Universität vorgeschlagener Universitätsprofessor der Medizinischen Universität an.
 (5) Aufgabe der Kommission ist es, Qualitätssicherungsmaßnahmen zu initiieren, zu koordinieren, zu unterstützen sowie die Umsetzung der Qualitätssicherung zu fördern und die kollegiale Führung der Krankenanstalt bzw. in Krankenanstalten ohne kollegiale Führung den jeweiligen Verantwortlichen über alle hiefür erforderlichen Maßnahmen zu beraten.
 
 ## § 6
@@ -157,15 +157,15 @@ Anstaltsordnung.
 - e) die Festlegung von Rauchverboten.
 (2) Die einzelnen Abteilungen und Pflegegruppen sind hinsichtlich ihrer Bettenanzahl unter Berücksichtigung des Faches und des Fortschrittes der Medizin in einer überschaubaren Größe zu halten.
 (3) Die Anstaltsordnung darf keine Bestimmungen enthalten, die die Durchführung eines straflosen Schwangerschaftsabbruchs oder die Mitwirkung daran verbieten oder die Weigerung, einen solchen Schwangerschaftsabbruch durchzuführen oder daran mitzuwirken, mit nachteiligen Folgen verbinden.
-(4) Die Anstaltsordnung für eine Krankenanstalt, die ganz oder teilweise der Forschung und Lehre einer medizinischen Fakultät dient, hat die Bedürfnisse der Forschung und Lehre zu berücksichtigen. Vor ihrer Genehmigung hat der Träger der Krankenanstalt den Bundesminister für Wissenschaft und Forschung zu hören.
+(4) Die Anstaltsordnung für eine Krankenanstalt, die ganz oder teilweise der Forschung und Lehre einer Medizinischen Universität dient, hat die Bedürfnisse der Forschung und Lehre zu berücksichtigen. Vor ihrer Genehmigung hat der Träger der Krankenanstalt das Rektorat der Medizinischen Universität zu hören.
 (5) Die Anstaltsordnungen und jede Änderung derselben bedürfen der Genehmigung durch die Landesregierung.
 (6) Die Anstaltsordnung ist an geeigneter, für das Personal leicht zugänglicher Stelle aufzulegen. Überdies sind die Teile der Anstaltsordnung gemäß Abs. 1 lit. a und b sowie d und e den Pfleglingen zugänglich zu machen.
 
 ## § 6a
 <!-- {"label":"§ 6a","id":"NOR40051454","since":"2004-04-30","amended_by":"BGBl. I Nr. 35/2004"} -->
 
-§ 6a. (1) Die Landesgesetzgebung kann Vorschriften über die kollegiale Führung der Krankenanstalten durch den ärztlichen Leiter (§ 7 Abs. 1), den Verwalter (§ 11 Abs. 1) und den Leiter des Pflegedienstes (§ 11 a Abs. 1) erlassen. Die diesen Führungskräften nach den §§ 7 Abs. 1, 11 Abs. 1 und 11 a Abs. 1 jeweils zukommenden Aufgaben dürfen hiedurch nicht beeinträchtigt werden.
-(2) In einer Krankenanstalt, die ganz oder teilweise der Forschung und Lehre einer medizinischen Fakultät dient und in der eine kollegiale Führung eingerichtet ist, ist der Dekan oder ein von der Fakultät vorgeschlagener Universitätsprofessor der medizinischen Fakultät den Sitzungen der kollegialen Führung mit beratender Stimme beizuziehen.
+§ 6a. (1) Die Landesgesetzgebung kann Vorschriften über die kollegiale Führung der Krankenanstalten durch den ärztlichen Leiter (§ 7 Abs. 1), den Verwalter (§ 11 Abs. 1) und den Leiter des Pflegedienstes (§ 11a Abs. 1) erlassen. Die diesen Führungskräften nach den §§ 7 Abs. 1, 11 Abs. 1 und 11a Abs. 1 jeweils zukommenden Aufgaben dürfen hiedurch nicht beeinträchtigt werden. Dabei ist insbesondere sicherzustellen, dass die kollegiale Führung ihre Aufgaben hinsichtlich der Maßnahmen der Qualitätssicherung gemäß § 5b Abs. 3 erfüllen kann.
+(2) In einer Krankenanstalt, die ganz oder teilweise der Forschung und Lehre einer Medizinischen Universität dient und in der eine kollegiale Führung eingerichtet ist, ist der Rektor oder ein von der Universität vorgeschlagener Universitätsprofessor der Medizinischen Universität den Sitzungen der kollegialen Führung mit beratender Stimme beizuziehen.
 
 ## § 7
 <!-- {"label":"§ 7","id":"NOR40015028","since":"2001-01-10","amended_by":"BGBl. I Nr. 5/2001"} -->
@@ -182,8 +182,8 @@ Anstaltsordnung.
 ## § 7a
 <!-- {"label":"§ 7a","id":"NOR40051455","since":"2004-04-30","amended_by":"BGBl. I Nr. 35/2004"} -->
 
-§ 7a. (1) In Abteilungen und sonstigen Organisationseinheiten von Krankenanstalten, die als Universitätskliniken oder als Klinische Institute in Klinische Abteilungen gegliedert sind, kommt die Verantwortung für die zu erfüllenden ärztlichen Aufgaben nicht dem gemäß § 7 Abs. 4 mit der Führung der Abteilung bzw. sonstigen Organisationseinheit betrauten Arzt, sondern dem Leiter der Klinischen Abteilung zu. In Abteilungen von Krankenanstalten, in deren Rahmen Departments gemäß § 3 Abs. 4 geführt werden, kommt die Verantwortung für die zu erfüllenden ärztlichen Aufgaben nicht dem gemäß § 7 Abs. 4 mit der Führung der Abteilung betrauten Arzt, sondern dem Leiter des Departments zu.
-(2) In Gemeinsamen Einrichtungen von Kliniken und Instituten an Medizinischen Fakultäten, zu deren Aufgaben auch die Erbringung ärztlicher Leistungen gehört, kommt die Verantwortung für diese ärztlichen Aufgaben dem Vorstand der Gemeinsamen Einrichtung zu.
+§7a. (1) In Abteilungen und sonstigen Organisationseinheiten von Krankenanstalten, die als Universitätskliniken oder als Klinische Institute in Klinische Abteilungen gegliedert sind, kommt die Verantwortung für die zu erfüllenden ärztlichen Aufgaben nicht dem gemäß §7 Abs.4 mit der Führung der Abteilung bzw. sonstigen Organisationseinheit betrauten Arzt, sondern dem Leiter der Klinischen Abteilung zu. In Abteilungen von Krankenanstalten, in deren Rahmen Departments gemäß §3 Abs.4 geführt werden, kommt die Verantwortung für die zu erfüllenden ärztlichen Aufgaben nicht dem gemäß §7 Abs.4 mit der Führung der Abteilung betrauten Arzt, sondern dem Leiter des Departments zu.
+(2) In Gemeinsamen Einrichtungen von Kliniken und Instituten an Medizinischen Universitäten, zu deren Aufgaben auch die Erbringung ärztlicher Leistungen gehört, kommt die Verantwortung für diese ärztlichen Aufgaben dem Leiter der Gemeinsamen Einrichtung zu.
 
 ## § 8
 <!-- {"label":"§ 8","id":"NOR40051456","since":"2004-04-30","amended_by":"BGBl. I Nr. 35/2004"} -->
@@ -194,7 +194,7 @@ Anstaltsordnung.
 - 3. in Schwerpunktkrankenanstalten jedenfalls in Abteilungen und Organisationseinheiten für Anästhesiologie und Intensivmedizin, Chirurgie, Innere Medizin, Frauenheilkunde und Geburtshilfe, Kinder- und Jugendheilkunde, Psychiatrie und Unfallchirurgie ein Facharzt des betreffenden Sonderfaches in der Anstalt dauernd anwesend ist; im übrigen kann im Nacht- sowie vorübergehend im Wochenend- und Feiertagsdienst von einer ständigen Anwesenheit von Fachärzten der sonst in Betracht kommenden Sonderfächer abgesehen werden, wenn statt dessen eine Rufbereitschaft eingerichtet ist;
 - 4. in Standardkrankenanstalten im Nacht- und Wochenend- und Feiertagsdienst jederzeit eine sofortige notfallmedizinische Versorgung durch einen in der Krankenanstalt anwesenden Facharzt aus den Sonderfächern Anästhesiologie und Intensivmedizin oder Chirurgie oder Innere Medizin oder Unfallchirurgie gewährleistet ist sowie eine Rufbereitschaft von Fachärzten der jeweiligen sonst in Betracht kommenden Sonderfächer gegeben ist; im übrigen müssen auch in Standardkrankenanstalten Fachärzte der in Betracht kommenden Sonderfächer in der Anstalt dauernd anwesend sein;
 - 5. in Fachschwerpunkten kann außerhalb der Betriebszeiten von einer dauernden ärztlichen Anwesenheit von Fachärzten der in Betracht kommenden Sonderfächer abgesehen werden, wenn statt dessen eine Rufbereitschaft eingerichtet ist;
-- 6. in Krankenanstalten in der Betriebsform selbständiger Ambulatorien für physikalische Therapie, in denen keine Turnusärzte ausgebildet werden, kann an Stelle einer dauernden ärztlichen Anwesenheit der ärztliche Dienst so organisiert sein, dass ärztliche Hilfe jederzeit erreichbar ist und durch regelmäßige tägliche Anwesenheit die erforderlichen ärztlichen Anordnungen für das Personal nach dem Bundesgesetz über die Regelung der gehobenen medizinisch-technischen Dienste (MTD-Gesetz), BGBl. Nr. 460/1992, zuletzt geändert durch BGBl. Nr. 327/1996, sowie, neben ärztlichen Anordnungen, auch die erforderliche Aufsicht über das Personal nach dem Bundesgesetz über die Regelung des medizinisch-technischen Fachdienstes und der Sanitätshilfsdienste (MTF-SHD-G), BGBl. Nr. 102/1961, zuletzt geändert durch BGBl. I Nr. 46/1999, gewährleistet ist;
+- 6. in Krankenanstalten in der Betriebsform selbständiger Ambulatorien für physikalische Therapie, in denen keine Turnusärzte ausgebildet werden, kann an Stelle einer dauernden ärztlichen Anwesenheit der ärztliche Dienst so organisiert sein, dass ärztliche Hilfe jederzeit erreichbar ist und durch regelmäßige tägliche Anwesenheit die erforderlichen ärztlichen Anordnungen für das Personal nach dem MTD-Gesetz, BGBl. Nr. 460/1992, zuletzt geändert durch BGBl. I Nr. 169/2002, und für Heilmasseure nach dem MMHmG, BGBl. I Nr. 169/2002, zuletzt geändert durch BGBl. I Nr. 66/2003, sowie, neben ärztlichen Anordnungen, auch die erforderliche Aufsicht über medizinische Masseure nach dem MMHmG und Personal nach dem MTF-SHD-G, BGBl. Nr. 102/1961, zuletzt geändert durch BGBl. I Nr. 169/2002, gewährleistet ist;
 - 7. die in der Krankenanstalt tätigen Ärzte sich im erforderlichen Ausmaß fortbilden können;
 - 8. in Krankenanstalten bzw. Organisationseinheiten, die als Ausbildungsstätten oder Lehrambulatorien anerkannt sind, die Ausbildung der Turnusärzte gewährleistet ist.
 (2) Pfleglinge von Krankenanstalten dürfen nur nach den Grundsätzen und anerkannten Methoden der medizinischen Wissenschaft ärztlich behandelt werden.
@@ -221,32 +221,41 @@ Anstaltsordnung.
 ## § 8c
 <!-- {"label":"§ 8c","id":"NOR40051458","since":"2004-04-30","amended_by":"BGBl. I Nr. 35/2004"} -->
 
-§ 8c. (1) Die Träger von Krankenanstalten haben zur Beurteilung klinischer Prüfungen von Arzneimitteln und Medizinprodukten sowie der Anwendung neuer medizinischer Methoden in der Krankenanstalt Ethikkommissionen einzurichten. Die Landesgesetzgebung kann vorsehen, daß eine Ethikkommission auch für mehrere Krankenanstalten eingerichtet wird.
-(2) Die Beurteilung hat sich insbesondere zu beziehen auf
+§8c. (1) Die Träger von Krankenanstalten haben zur Beurteilung klinischer Prüfungen von Arzneimitteln und Medizinprodukten sowie der Anwendung neuer medizinischer Methoden in der Krankenanstalt Ethikkommissionen einzurichten. Die Landesgesetzgebung kann vorsehen, daß eine Ethikkommission auch für mehrere Krankenanstalten eingerichtet wird. Die Träger sind zu verpflichten, durch Bereitstellung der erforderlichen Personal- und Sachausstattung den Ethikkommissionen zu ermöglichen, ihre Tätigkeit fristgerecht durchzuführen. Die Träger sind berechtigt, vom Sponsor einen Kostenbeitrag entsprechend der erfahrungsgemäß im Durchschnitt erwachsenden Kosten einer Beurteilung im Rahmen einer klinischen Prüfung zu verlangen.
+(2) Die Beurteilung neuer medizinischer Methoden hat sich insbesondere zu beziehen auf
 - 1. mitwirkende Personen und vorhandene Einrichtungen (personelle und strukturelle Rahmenbedingungen),
 - 2. den Prüfplan im Hinblick auf die Zielsetzung und die wissenschaftliche Aussagekraft sowie die Beurteilung des Nutzen/Risiko-Verhältnisses,
-- 3. die Art und Weise, in der die Auswahl der Versuchspersonen durchgeführt wird und in der Aufklärung und Zustimmung zur Teilnahme erfolgen,
-- 4. die Vorkehrungen, die für den Eintritt eines Schadensfalls im Zusammenhang mit der klinischen Prüfung oder der Anwendung einer neuen medizinischen Methode getroffen werden.
-(3) Neue medizinische Methoden im Sinne des Abs. 1 sind Methoden, die auf Grund der Ergebnisse der Grundlagenforschung und angewandten Forschung sowie unter Berücksichtigung der ärztlichen Erfahrung die Annahme rechtfertigen, daß eine Verbesserung der medizinischen Versorgung zu erwarten ist, die jedoch in Österreich noch nicht angewendet werden und einer methodischen Überprüfung bedürfen. Vor der Anwendung einer neuen medizinischen Methode hat die Befassung der Ethikkommission durch den Leiter der Organisationseinheit, in deren Bereich die neue medizinische Methode angewendet werden soll, zu erfolgen.
+- 3. die Art und Weise, in der die Auswahl der Pfleglinge durchgeführt wird und in der Aufklärung und Zustimmung zur Teilnahme erfolgen,
+- 4. die Vorkehrungen, die für den Eintritt eines Schadensfalls im Zusammenhang mit der Anwendung einer neuen medizinischen Methode getroffen werden.
+(3) Neue medizinische Methoden im Sinne des Abs.1 sind Methoden, die auf Grund der Ergebnisse der Grundlagenforschung und angewandten Forschung sowie unter Berücksichtigung der ärztlichen Erfahrung die Annahme rechtfertigen, daß eine Verbesserung der medizinischen Versorgung zu erwarten ist, die jedoch in Österreich noch nicht angewendet werden und einer methodischen Überprüfung bedürfen. Vor der Anwendung einer neuen medizinischen Methode hat die Befassung der Ethikkommission durch den Leiter der Organisationseinheit, in deren Bereich die neue medizinische Methode angewendet werden soll, zu erfolgen.
 (4) Die Ethikkommission hat sich aus Frauen und Männern zusammenzusetzen und mindestens zu bestehen aus:
 - 1. einem Arzt, der im Inland zur selbständigen Berufsausübung berechtigt ist, und weder ärztlicher Leiter der Krankenanstalt noch Prüfer bzw. Klinischer Prüfer ist,
-- 2. einem Facharzt, in dessen Sonderfach die jeweilige klinische Prüfung oder neue medizinische Methode fällt,
+- 2. einem Facharzt, in dessen Sonderfach die jeweilige klinische Prüfung oder neue medizinische Methode fällt, oder gegebenenfalls einem Zahnarzt, und die nicht Prüfer sind,
 - 3. einem Angehörigen des gehobenen Dienstes für Gesundheits- und Krankenpflege,
 - 4. einem Juristen,
 - 5. einem Pharmazeuten,
-- 6. einem Patientenvertreter (§ 11e),
-- 7. einem Vertreter der organisierten Behinderten und
-- 8. einer weiteren, nicht unter Z 1 bis 7 fallenden Person, die mit der Wahrnehmung seelsorgerischer Angelegenheiten in der Krankenanstalt betraut ist oder sonst über die entsprechende ethische Kompetenz verfügt.
+- 6. einem Patientenvertreter (§11e),
+- 7. einer Person, die über biometrische Expertise verfügt,
+- 8. einem Vertreter einer repräsentativen Behindertenorganisation und
+- 9. einer weiteren, nicht unter Z1 bis 8 fallenden Person, die mit der Wahrnehmung seelsorgerischer Angelegenheiten in der Krankenanstalt betraut ist oder sonst über die entsprechende ethische Kompetenz verfügt.
 Für jedes Mitglied ist ein in gleicher Weise qualifizierter Vertreter zu bestellen.
-(5) Bei der Beurteilung eines Medizinproduktes ist jedenfalls ein Technischer Sicherheitsbeauftragter beizuziehen. Erforderlichenfalls sind weitere Experten beizuziehen.
+(5) Bei der Beurteilung eines Medizinproduktes ist jedenfalls ein Technischer Sicherheitsbeauftragter beizuziehen. Wird die Ethikkommission im Rahmen einer multizentrischen klinischen Prüfung eines Arzneimittels befasst, so haben ihr weiters ein Facharzt für Pharmakologie und Toxikologie anzugehören. Erforderlichenfalls sind weitere Experten beizuziehen.
 (6) Die Ethikkommission hat sich eine Geschäftsordnung zu geben, die von der Landesregierung zu genehmigen ist. Weiters hat die Landesgesetzgebung sicherzustellen, daß die Mitglieder der Ethikkommissionen keinen Weisungen unterliegen.
-(7) Über jede Sitzung der Ethikkommissionen ist ein Protokoll aufzunehmen. Die Protokolle sind dem ärztlichen Leiter der Krankenanstalt, bei der Beurteilung einer klinischen Prüfung auch dem Prüfungsleiter bzw. bei der Anwendung einer neuen medizinischen Methode auch dem Leiter der Organisationseinheit zur Kenntnis zu bringen. Die Protokolle sind gemeinsam mit allen für die Beurteilung wesentlichen Unterlagen gemäß § 10 Abs. 1 Z 3 aufzubewahren.
-(8) Für Krankenanstalten, die ganz oder teilweise der Forschung und Lehre einer medizinischen Fakultät dienen, sind keine Ethikkommissionen nach Abs. 1 zu errichten, wenn an der medizinischen Fakultät nach universitätsrechtlichen Vorschriften gleichwertige Kommissionen eingerichtet sind, die die Aufgaben der Ethikkommission wahrnehmen.
+(7) Über jede Sitzung der Ethikkommissionen ist ein Protokoll aufzunehmen. Die Protokolle sind dem ärztlichen Leiter der Krankenanstalt, bei der Beurteilung einer klinischen Prüfung auch dem Prüfungsleiter bzw. bei der Anwendung einer neuen medizinischen Methode auch dem Leiter der Organisationseinheit zur Kenntnis zu bringen. Die Protokolle sind gemeinsam mit allen für die Beurteilung wesentlichen Unterlagen gemäß §10 Abs.1 Z3 aufzubewahren.
+(8) Für Krankenanstalten, die ganz oder teilweise der Forschung und Lehre einer Medizinischen Universität dienen, sind Ethikkommissionen nach Abs.1 nicht zu errichten, wenn an der Medizinischen Universität nach universitätsrechtlichen Vorschriften gleichwertige Kommissionen eingerichtet sind, die die Aufgaben der Ethikkommission wahrnehmen.
 
 ## § 8d
 <!-- {"label":"§ 8d","id":"NOR12130353","since":"1993-11-27","amended_by":"BGBl. Nr. 801/1993"} -->
 
 §8d. Die Landesgesetzgebung hat die Träger von Krankenanstalten zu verpflichten, regelmäßig den Personalbedarf, bezogen auf Berufsgruppen, auf Abteilungen und sonstige Organisationseinheiten, zu ermitteln. Die Personalplanung, insbesondere die Personalbedarfsermittlung, der Personaleinsatz und der Dienstpostenplan, ist hiefür fachlich geeigneten Personen zu übertragen. Über die Ergebnisse der Personalplanung ist durch die kollegiale Führung bzw. in Krankenanstalten, in denen keine kollegiale Führung besteht, durch die für den jeweiligen Bereich Verantwortlichen, jährlich der Landesregierung zu berichten.
+
+## § 8e
+<!-- {"label":"§ 8e","id":"NOR40051459","since":"2004-04-30","amended_by":"BGBl. I Nr. 35/2004"} -->
+
+**Kinderschutzgruppen**
+§ 8e. (1) Der Landesgesetzgeber hat die Träger der nach ihrem Anstaltszweck und Leistungsangebot in Betracht kommenden Krankenanstalten zu verpflichten, Kinderschutzgruppen einzurichten. Für Krankenanstalten, deren Größe keine eigene Kinderschutzgruppe erfordert, können Kinderschutzgruppen auch gemeinsam mit anderen Krankenanstalten eingerichtet werden.
+(2) Der Kinderschutzgruppe haben jedenfalls als Vertreter des ärztlichen Dienstes ein Facharzt für Kinder- und Jugendheilkunde oder ein Facharzt für Kinderchirurgie, Vertreter des Pflegedienstes und Personen, die zur psychologischen Betreuung oder psychotherapeutischen Versorgung in der Krankenanstalt tätig sind, anzugehören. Die Kinderschutzgruppe kann, gegebenenfalls auch im Einzelfall, beschließen, einen Vertreter des zuständigen Jugendwohlfahrtsträgers beizuziehen.
+(3) Der Kinderschutzgruppe obliegt insbesondere die Früherkennung von Gewalt an oder Vernachlässigung von Kindern und die Sensibilisierung der in Betracht kommenden Berufsgruppen für Gewalt an Kindern.
 
 ## § 9
 <!-- {"label":"§ 9","id":"NOR40010395","since":"2000-08-09","amended_by":"BGBl. I Nr. 80/2000"} -->
@@ -421,7 +430,7 @@ Arzneimittelkommission
 - 1. Für die Anwendung der Arzneimittel ist ausschließlich der Gesundheitszustand der Pfleglinge maßgeblich.
 - 2. Die Auswahl und Anwendung der Arzneimittel darf nur nach den Grundsätzen und anerkannten Methoden der medizinischen und pharmazeutischen Wissenschaft erfolgen.
 - 3. Die Erstellung der Arzneimittelliste hat unter Bedachtnahme auf den Anstaltszweck und das Leistungsangebot so zu erfolgen, dass die gebotene Versorgung der Pfleglinge mit Arzneimitteln sicher gestellt ist.
-- 4. Bei Krankenanstalten, die ganz oder teilweise der Forschung und Lehre einer medizinischen Fakultät dienen, ist darüber hinaus zu gewährleisten, dass diese ihre Aufgaben auf dem Gebiet der universitären Forschung und Lehre uneingeschränkt erfüllen können.
+- 4. Bei Krankenanstalten, die ganz oder teilweise der Forschung und Lehre einer Medizinischen Universität dienen, ist darüber hinaus zu gewährleisten, dass diese ihre Aufgaben auf dem Gebiet der universitären Forschung und Lehre uneingeschränkt erfüllen können.
 (4) Bei der Erarbeitung von Richtlinien über die Beschaffung und den Umgang mit Arzneimitteln ist neben den Grundsätzen gemäß Abs. 3 auch auf die Zweckmäßigkeit und Wirtschaftlichkeit Bedacht zu nehmen, insbesondere, dass
 - 1. von mehreren therapeutisch gleichwertigen Arzneimitteln das ökonomisch günstigste gewählt wird;
 - 2. gegebenenfalls statt der Verordnung von Arzneimitteln überhaupt andere, zB therapeutisch gleichwertige Maßnahmen, die zweckmäßiger und wirtschaftlicher wären, ergriffen werden;
@@ -469,7 +478,7 @@ Arzneimittelkommission
 
 Entlassung von Pfleglingen.
 § 24. (1) Pfleglinge, die auf Grund des durch anstaltsärztliche Untersuchung festgestellten Behandlungserfolges der Anstaltspflege nicht mehr bedürfen, sind aus der Anstaltspflege zu entlassen. Anstaltsbedürftige Pfleglinge sind zu entlassen, wenn ihre Überstellung in eine andere Krankenanstalt notwendig wird und sichergestellt ist. Die von der Anstaltsleitung bestimmten Anstaltsärzte haben vor jeder Entlassung durch Untersuchung festzustellen, ob der Pflegling geheilt, gebessert oder ungeheilt entlassen wird.
-(2) Bei der Entlassung eines Pfleglings ist neben dem Entlassungsschein unverzüglich ein Arztbrief anzufertigen, der die für eine allfällige weitere medizinische Betreuung maßgebenden Angaben und Empfehlungen sowie allfällige Anordnungen für die Angehörigen der Gesundheits- und Krankenpflegeberufe im mitverantwortlichen Tätigkeitsbereich zu enthalten hat. Dieser Arztbrief ist nach Entscheidung des Pfleglings
+(2) Bei der Entlassung eines Pfleglings ist neben dem Entlassungsschein unverzüglich ein Arztbrief anzufertigen, der die für eine allfällige weitere medizinische Betreuung maßgebenden Angaben und Empfehlungen sowie allfällige Anordnungen für die Angehörigen der Gesundheits- und Krankenpflegeberufe im mitverantwortlichen Tätigkeitsbereich zu enthalten hat. Empfehlungen hinsichtlich der weiteren Medikation haben, wenn medizinisch vertretbar, den vom Hauptverband der österreichischen Sozialversicherungsträger herausgegebenen Erstattungskodex und die Richtlinie über die ökonomische Verschreibweise zu berücksichtigen. Dieser Arztbrief ist nach Entscheidung des Pfleglings
 - 1. diesem, oder
 - 2. dem einweisenden oder weiterbehandelnden Arzt und
 - 3. bei Bedarf der für die weitere Pflege und Betreuung in Aussicht genommenen Einrichtung oder dem entsprechenden Angehörigen der Gesundheits- und Krankenpflegeberufe zu übermitteln. Bei Bedarf sind dem Arztbrief auch Angaben zu Maßnahmen im eigenverantwortlichen Tätigkeitsbereich anzufügen.
@@ -681,12 +690,12 @@ in den Fällen der Z 2, 3 und 4 einschließlich der allenfalls nötigen Abwehr v
 ## § 40
 <!-- {"label":"§ 40","id":"NOR40051462","since":"2004-04-30","amended_by":"BGBl. I Nr. 35/2004"} -->
 
-§ 40. (1) Für die Errichtung und den Betrieb privater Krankenanstalten gelten die Bestimmungen der Hauptstücke A und B zur Gänze und die des Hauptstückes C wie folgt:
-- a) In Bundesländern, in denen öffentliche Krankenanstalten in einem ihrer Größe und der Zahl der Bevölkerung entsprechenden Ausmaße nicht bestehen, sind die von einer Gebietskörperschaft betriebenen Krankenanstalten zu verpflichten, Personen im Sinne des § 22 Abs. 2, 3 und 4 in Krankenanstaltspflege zu nehmen.
-- b) Leichenöffnungen (§ 25) dürfen nur mit Zustimmung der nächsten Angehörigen des Verstorbenen und nur dann, wenn ein geeigneter Raum vorhanden ist, vorgenommen werden. Über jede Leichenöffnung ist eine Niederschrift aufzunehmen.
-- c) Die §§ 16, 19a, ausgenommen Abs. 4, 23 Abs. 1, 24 Abs. 1 zweiter und dritter Satz, 24 Abs. 2 und 4, 26, 27, 32 und 35 Abs. 3.
-- d) Für gemeinnützige Krankenanstalten (§ 16) finden darüber hinaus auch die §§ 19a Abs. 4, 27a und 28 Abs. 3 Anwendung.
-- e) Der § 20 mit der Maßgabe, dass Krankenanstalten, deren Betrieb die Erzielung eines Gewinns bezweckt, die Arzneimittel aus einer Apotheke im Europäischen Wirtschaftsraum zu beziehen haben.
+§40. (1) Für die Errichtung und den Betrieb privater Krankenanstalten gelten die Bestimmungen der Hauptstücke A und B zur Gänze und die des Hauptstückes C wie folgt:
+- a) In Bundesländern, in denen öffentliche Krankenanstalten in einem ihrer Größe und der Zahl der Bevölkerung entsprechenden Ausmaße nicht bestehen, sind die von einer Gebietskörperschaft betriebenen Krankenanstalten zu verpflichten, Personen im Sinne des §22 Abs.2, 3 und 4 in Krankenanstaltspflege zu nehmen.
+- b) Leichenöffnungen (§25) dürfen nur mit Zustimmung der nächsten Angehörigen des Verstorbenen und nur dann, wenn ein geeigneter Raum vorhanden ist, vorgenommen werden. Über jede Leichenöffnung ist eine Niederschrift aufzunehmen.
+- c) Die §§16, 19a, ausgenommen Abs.4, 23 Abs.1, 24 Abs.1 zweiter und dritter Satz, 24 Abs.2 mit der Maßgabe, dass der Erstattungskodex und die Richtlinie über die ökonomische Verschreibweise bei Empfehlungen über die weitere Medikation nur dann zu berücksichtigen sind, wenn der Pflegling die Heilmittel auf Kosten eines Trägers der Krankenversicherung beziehen wird, 24 Abs.4, 26, 27, 32 und 35 Abs.3.
+- d) Für gemeinnützige Krankenanstalten (§16) finden darüber hinaus auch die §§19a Abs.4, 27a und 28 Abs.3 Anwendung.
+- e) Der §20 mit der Maßgabe, dass Krankenanstalten, deren Betrieb die Erzielung eines Gewinns bezweckt, die Arzneimittel aus einer Apotheke im Europäischen Wirtschaftsraum zu beziehen haben.
 (2) Durch die Landesgesetzgebung können nähere Vorschriften darüber erlassen werden, ob, unter welchen Voraussetzungen und in welchem Umfang bei den von physischen Personen betriebenen Krankenanstalten Fortbetriebsrechte zulässig sind.
 
 ## § 41
@@ -747,13 +756,12 @@ Gemeinsame Bestimmungen.
 ## § 43
 <!-- {"label":"§ 43","id":"NOR40051463","since":"2004-04-30","amended_by":"BGBl. I Nr. 35/2004"} -->
 
-ZWEITER TEIL.
-Unmittelbar anwendbares Bundesrecht.
-Hauptstück A.
-Besondere Vorschriften für Universitätskliniken
-und für Bundes-Hebammenakademien.
+**ZWEITER TEIL.**
+**Unmittelbar anwendbares Bundesrecht.**
+**Hauptstück A.**
+**Besondere Vorschriften für Medizinische Universitäten**
 § 43. (1) An Universitätskliniken, die Krankenabteilungen öffentlicher Krankenanstalten sind, dürfen ausnahmsweise auch Personen, die nicht anstaltsbedürftig oder sonst für die Aufnahme in die Krankenanstalt nicht geeignet sind, für Zwecke des Unterrichtes und der medizinischen Forschung aufgenommen und Pfleglinge länger verpflegt werden, als es nach den Bestimmungen dieses Bundesgesetzes zulässig ist.
-(2) Die Bestimmungen des Abs. 1 sind sinngemäß auch auf die für den Unterricht an Bundes-Hebammenakademien bestimmten Krankenabteilungen öffentlicher Krankenanstalten anzuwenden.
+(2) (Anm.: aufgehoben durch BGBl. I Nr. 35/2004)
 
 ## § 44
 <!-- {"label":"§ 44","id":"NOR40010407","since":"2000-08-09","amended_by":"BGBl. I Nr. 80/2000"} -->
@@ -765,7 +773,7 @@ und für Bundes-Hebammenakademien.
 
 § 46. (1) Den Vorständen von Universitätskliniken und den Leitern von Klinischen Abteilungen (§ 7 a) ist es gestattet, mit Pfleglingen der Sonderklasse und mit Personen, die auf eigene Kosten ambulant behandelt werden, unbeschadet der Verpflichtung dieser Personen zur Entrichtung der Pflege- und Sondergebühren ein besonderes Honorar zu vereinbaren, wenn diese Personen auf ihren Wunsch durch den Klinikvorstand oder Leiter der Klinischen Abteilung persönlich behandelt werden.
 (2) Die mit den Klinikvorständen (Leitern von Klinischen Abteilungen) vereinbarten Honorare unterliegen nicht § 27 Abs. 4 und 5 sowie § 28.
-(3) Werden anläßlich wissenschaftlicher Arbeiten im Auftrag Dritter Anstaltspersonal oder Anstaltseinrichtungen in Anspruch genommen, kann der Rechtsträger der Krankenanstalt oder im Falle einer derartigen Kostentragung im Rahmen der Kostenersätze für den klinischen Mehraufwand (§ 55) der Bund als Rechtsträger der medizinischen Fakultät eine Vergütung beanspruchen. Die Grundsätze für die Ermittlung dieser Vergütung sind vom Bundesminister für Wissenschaft und Forschung durch Verordnung festzulegen. Die Rechtsträger der in Betracht kommenden Krankenanstalten sind vor der Festsetzung dieser Grundsätze zu hören.
+(3) Werden anlässlich wissenschaftlicher Arbeiten im Auftrag Dritter Anstaltspersonal oder Anstaltseinrichtungen in Anspruch genommen, kann der Rechtsträger der Krankenanstalt oder im Falle einer derartigen Kostentragung im Rahmen der Kostenersätze für den klinischen Mehraufwand (§ 55) der Bund als Rechtsträger der Medizinischen Universität eine Vergütung beanspruchen. Die Grundsätze für die Ermittlung dieser Vergütung sind vom Bundesminister für Bildung, Wissenschaft und Kultur durch Verordnung festzulegen. Die Rechtsträger der in Betracht kommenden Krankenanstalten sind vor der Festsetzung dieser Grundsätze zu hören.
 
 ## § 47
 <!-- {"label":"§ 47","id":"NOR12130407","since":"1988-06-16","amended_by":"BGBl. Nr. 282/1988"} -->
@@ -803,7 +811,7 @@ und für Bundes-Hebammenakademien.
 ## § 56
 <!-- {"label":"§ 56","id":"NOR40051467","since":"2004-04-30","amended_by":"BGBl. I Nr. 35/2004"} -->
 
-§ 56. Die näheren Vorschriften über die im § 55 vorgesehenen Kostenersätze des Bundes werden bei Universitätskliniken vom Bundesminister für Wissenschaft und Forschung im Einvernehmen mit dem Bundesminister für Finanzen nach Anhörung der in Betracht kommenden Landesregierungen, bei Bundes-Hebammenakademien vom Bundeskanzler im Einvernehmen mit dem Bundesminister für Finanzen nach Anhörung der in Betracht kommenden Landesregierungen durch Verordnung bestimmt.
+§ 56. Die näheren Vorschriften über die im § 55 vorgesehenen Kostenersätze des Bundes werden bei Medizinischen Universitäten vom Bundesminister für Bildung, Wissenschaft und Kultur im Einvernehmen mit dem Bundesminister für Finanzen nach Anhörung der in Betracht kommenden Landesregierungen durch Verordnung bestimmt.
 
 ## § 56a
 <!-- {"label":"§ 56a","id":"NOR40015090","since":"2001-01-01","amended_by":"BGBl. I Nr. 5/2001"} -->
@@ -977,6 +985,7 @@ Sanitäre Aufsicht.
 § 60. (1) Die Bezirksverwaltungsbehörden haben unter Beiziehung der ihnen als Gesundheitsbehörde beigegebenen oder zur Verfügung stehenden Amtsärzte in den Krankenanstalten und Kuranstalten ihres örtlichen Wirkungsbereiches die Einhaltung der sanitären Vorschriften, die auf Grund des Ersten Teiles dieses Bundesgesetzes erlassen wurden, zu überwachen.
 (2) Organen der örtlich zuständigen Bezirksverwaltungsbehörden ist jederzeit - bei Krankenanstalten in der Betriebsform selbständiger Ambulatorien und Kuranstalten während der Betriebszeit - auch unangemeldet zu allen Räumlichkeiten, Apparaten, sonstigen Anlagen und Einrichtungen der Krankenanstalt bzw. Kuranstalt Zutritt zu gewähren. Auf ihr Verlangen ist diesen Organen in alle Unterlagen Einsicht zu gewähren, die den Betrieb der Anstalt betreffen. Die Einsicht nehmenden Organe sind auch berechtigt, von den eingesehenen Unterlagen kostenlos Abschriften und Kopien herzustellen.
 (3) Erlangt eine Bezirksverwaltungsbehörde davon Kenntnis, dass in einer Krankenanstalt oder Kuranstalt ihres örtlichen Wirkungsbereiches sanitäre Vorschriften im Sinne des Abs. 1 verletzt werden bzw. verletzt wurden, so hat sie hievon unverzüglich den Landeshauptmann zu benachrichtigen. Ist nach den der Bezirksverwaltungsbehörde bekannt gewordenen Umständen damit zu rechnen, dass eine Gefährdung des Lebens oder der Gesundheit von Pfleglingen einer Krankenanstalt bzw. Kurgästen einer Kuranstalt gegeben ist, so hat sie unverzüglich eine Einschau in der Krankenanstalt bzw. Kuranstalt gemäß Abs. 2 vorzunehmen und dem Landeshauptmann hievon zu berichten.
+(4) Auf Verlangen des Bundesministers für Gesundheit und Frauen ist der Einschau ein Bediensteter des Bundesministeriums für Gesundheit und Frauen oder ein von diesem benannter Sachverständiger beizuziehen.
 
 ## § 61
 <!-- {"label":"§ 61","id":"NOR40029746","since":"2002-04-20","amended_by":"BGBl. I Nr. 65/2002"} -->
@@ -995,7 +1004,7 @@ Sanitäre Aufsicht.
 Hauptstück F
 Entnahme von Organen oder Organteilen Verstorbener
 zum Zwecke der Transplantation
-§ 62a. (1) Es ist zulässig, Verstorbenen einzelne Organe oder Organteile zu entnehmen, um durch deren Transplantation das Leben eines anderen Menschen zu retten oder dessen Gesundheit wiederherzustellen. Die Entnahme ist unzulässig, wenn den Ärzten eine Erklärung vorliegt, mit der der Verstorbene oder, vor dessen Tod, sein gesetzlicher Vertreter eine Organspende ausdrücklich abgelehnt hat. Die Entnahme darf nicht zu einer die Pietät verletzenden Verunstaltung der Leiche führen.
+§ 62a. (1) Es ist zulässig, Verstorbenen einzelne Organe oder Organteile zu entnehmen, um durch deren Transplantation das Leben eines anderen Menschen zu retten oder dessen Gesundheit wiederherzustellen. Die Entnahme ist unzulässig, wenn den Ärzten eine Erklärung vorliegt, mit der der Verstorbene oder, vor dessen Tod, sein gesetzlicher Vertreter eine Organspende ausdrücklich abgelehnt hat. Eine Erklärung liegt auch vor, wenn sie in dem beim Österreichischen Bundesinstitut für Gesundheitswesen geführten Widerspruchsregister eingetragen ist. Die Entnahme darf nicht zu einer die Pietät verletzenden Verunstaltung der Leiche führen.
 (2) Die Entnahme darf erst durchgeführt werden, wenn ein zur selbständigen Berufsausübung berechtigter Arzt den eingetretenen Tod festgestellt hat. Dieser Arzt darf weder die Entnahme noch die Transplantation durchführen. Er darf an diesen Eingriffen auch sonst nicht beteiligt oder durch sie betroffen sein.
 (3) Die Entnahme darf nur in Krankenanstalten vorgenommen werden, die die Voraussetzungen des § 16 Abs. 1 lit. a und c bis g erfüllen.
 (4) Organe oder Organteile Verstorbener dürfen nicht Gegenstand von Rechtsgeschäften sein, die auf Gewinn gerichtet sind.
@@ -1009,6 +1018,13 @@ zum Zwecke der Transplantation
 <!-- {"label":"§ 62c","id":"NOR40010413","since":"2002-01-01","amended_by":"BGBl. I Nr. 80/2000"} -->
 
 § 62c. Wer dem § 62a zuwiderhandelt, begeht, sofern nicht eine gerichtlich strafbare Tat vorliegt, eine Verwaltungsübertretung und ist mit Geldstrafe bis 2180 Euro zu bestrafen.
+
+## § 62d
+<!-- {"label":"§ 62d","id":"NOR40051470","since":"2004-04-30","amended_by":"BGBl. I Nr. 35/2004"} -->
+
+Hauptstück G
+Konsumentenschutz
+§ 62d. Hat ein Pflegling seine Vertragserklärung während seines Aufenthalts in der Krankenanstalt abgegeben, so ist diese unwirksam, wenn sie unter solchen Umständen abgegeben wurde, die einen Rücktritt gemäß § 3 Konsumentenschutzgesetz, BGBl. Nr. 149/1979, in der geltenden Fassung, rechtfertigen.
 
 ## § 63
 <!-- {"label":"§ 63","id":"NOR12130430","since":"1957-01-08"} -->
@@ -1061,7 +1077,7 @@ zum Zwecke der Transplantation
 
 § 67. (1) Mit der Wahrnehmung der Rechte des Bundes gemäß Art. 15 Abs. 8 B-VG hinsichtlich der im Ersten Teil und im § 63a dieses Bundesgesetzes enthaltenen Angelegenheiten ist der Bundesminister für soziale Sicherheit und Generationen betraut.
 (2) Mit der Vollziehung
-- 1. der §§ 43 und 44 ist, soweit damit Angelegenheiten der Universitätskliniken geregelt werden, der Bundesminister für Bildung, Wissenschaft und Kultur, soweit damit Angelegenheiten der Bundes-Hebammenakademien geregelt werden, der Bundesminister für soziale Sicherheit und Generationen,
+- 1. der §§ 43 und 44 ist der Bundesminister für Bildung, Wissenschaft und Kultur,
 - 2. des § 46 ist der Bundesminister für Bildung, Wissenschaft und Kultur im Einvernehmen mit dem Bundesminister für Finanzen,
 - 3. der §§ 48 und 50 ist der Bundesminister für Justiz,
 - 4. der § 55 bis 59h ist der Bundesminister für soziale Sicherheit und Generationen im Einvernehmen mit dem Bundesminister für Finanzen,
@@ -1091,11 +1107,17 @@ betraut.
 ## Art. 2
 <!-- {"label":"Art. 2","id":"NOR40051473","since":"2004-04-30"} -->
 
-**Artikel 2**
-**(Anm.: aus BGBl. I Nr. 90/2002, zu den §§ 8c, 19a, 27a, 29 und 40, BGBl. Nr. 1/1957)**
-(1) Die Landesgesetzgebung hat die Ausführungsbestimmungen zum Artikel 1 innerhalb von sechs Monaten zu erlassen.
-(2) Die Wahrnehmung der Rechte des Bundes gemäß Art. 15 Abs. 8 B-VG hinsichtlich des Artikels 1 steht dem Bundesminister für soziale Sicherheit und Generationen zu.
-(3) Die Landesgesetzgebung hat vorzusehen, dass Beurteilungen der Ethikkommissionen, die zum Zeitpunkt des In-Kraft-Tretens der Ausführungsbestimmungen zu diesem Gesetz anhängig sind, von den Ethikkommissionen in ihrer bisherigen Zusammensetzung zu Ende zu führen sind.
+(Anm.: 1. und 2. Titel betreffen die Änderungen des Krankenanstalten- und Kuranstaltengesetzes)
+**Titel 3**
+**(Anm.: aus BGBl. I Nr. 35/2004, zu den §§ 2a, 3a, 5b, 6, 6a, 7a, 8, 8c, 8e, 19a, 24 und 40, BGBl. Nr. 1/1957)**
+(1) § 3a zweiter Satz in der Fassung der Novelle BGBl. I Nr. 35/2004 tritt mit 1. Jänner 2007 in Kraft.
+(2) Die Landesgesetzgebung hat die Ausführungsbestimmungen zum 1. Titel innerhalb von sechs Monaten zu erlassen. Die Ausführungsbestimmungen zu Z 8, 9,10 und 11 des 1. Titels sind mit 1. Mai 2004 in Kraft zu setzen. In diesem Zeitpunkt anhängige Verfahren vor Ethikkommissionen sind nach der bis dahin geltenden Rechtslage fortzuführen.
+(3) Die Wahrnehmung der Rechte des Bundes gemäß Art. 15 Abs. 8 B-VG hinsichtlich des 1. Titels steht dem Bundesminister für Gesundheit und Frauen zu.
+(4) Mit der Vollziehung des 2. Titels ist
+- 1. hinsichtlich der Z 22 und 23 der Bundesminister für Gesundheit und Frauen,
+- 2. hinsichtlich der Z 24 der Bundesminister für Soziale Sicherheit, Generationen und Konsumentenschutz,
+- 3. hinsichtlich der Z 19, 20 und 21 der Bundesminister für Bildung, Wissenschaft und Kultur im Einvernehmen mit dem Bundesminister für Finanzen
+betraut.
 
 ## Art. 3
 <!-- {"label":"Art. 3","id":"NOR40010415","since":"2000-08-09"} -->
