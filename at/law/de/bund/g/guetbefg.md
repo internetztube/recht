@@ -150,7 +150,7 @@ Erlangung der Berechtigungen
 (6) Bei der erstmaligen Vergabe und dem Entzug von Kontingenterlaubnissen sind die gesetzlichen beruflichen Vertretungen zu hören.
 
 ## § 9
-<!-- {"label":"§ 9","id":"NOR40022567","since":"2001-08-11","amended_by":"BGBl. I Nr. 106/2001"} -->
+<!-- {"label":"§ 9","id":"NOR40026658","since":"2002-01-01","amended_by":"BGBl. I Nr. 32/2001"} -->
 
 § 9. (1) Der Unternehmer hat dafür zu sorgen, dass die Nachweise über die in § 7 Abs. 1 angeführten Berechtigungen bei jeder Güterbeförderung über die Grenze während der gesamten Fahrt vollständig ausgefüllt und erforderlichenfalls entwertet mitgeführt werden.
 (2) Der Lenker hat die Nachweise über die in § 7 Abs. 1 angeführten Berechtigungen bei jeder Güterbeförderung über die Grenze während der gesamten Fahrt vollständig ausgefüllt und erforderlichenfalls entwertet im Kraftfahrzeug mitzuführen und den Aufsichtsorganen (§ 21) auf Verlangen auszuhändigen.
@@ -160,7 +160,7 @@ Erlangung der Berechtigungen
 (6) Wird die Anordnung der Unterbrechung der Güterbeförderung nicht aufgehoben, so hat die Behörde die Güterbeförderung mit Bescheid bis zu dem Zeitpunkt zu untersagen, bis das einzuleitende Verfahren abgeschlossen und die verhängte Strafe vollzogen ist oder eine Sicherheit gemäß §§ 37, 37a VStG 1991 geleistet wurde. Bei der Untersagung hat die Behörde auch darüber zu entscheiden, was mit dem Kraftfahrzeug oder dem beförderten Gut nach dem Grundsatz der Verhältnismäßigkeit zu geschehen hat. Ein Rechtsmittel gegen den Untersagungsbescheid hat keine aufschiebende Wirkung.
 (7) Stellt das Grenzzollamt fest, dass die beabsichtigte Güterbeförderung ohne die gemäß § 7 Abs. 1 erforderlichen Berechtigungen durchgeführt wird, so hat es eine Maßnahme nach Abs. 5 zu veranlassen sowie erforderlichenfalls zu veranlassen, dass ein Verfahren gemäß Abs. 6 durchgeführt wird.
 (8) Bei Übertretungen von Abkommen mit Staatengemeinschaften über die grenzüberschreitende Güterbeförderung mit Kraftfahrzeugen, Vereinbarungen gemäß § 8 Abs. 3 sowie einer Verordnung gemäß § 8 Abs. 5 können - unbeschadet der §§ 87 bis 89 GewO 1994 in der jeweils geltenden Fassung - die erforderliche Bewilligung oder die Kontingenterlaubnis zeitlich oder - im Wiederholungsfall - auf Dauer entzogen werden. Der Entzug der erforderlichen Bewilligung oder der Kontingenterlaubnis ist zunächst anzudrohen und mit einer Kürzung der Gesamtanzahl der dem Unternehmer für den in Betracht kommenden Vertragspartner zur Verfügung stehenden Kontingenterlaubnis - je nach Schwere der Übertretung für höchstens vier Monate - zu verbinden. Dabei ist der Transport in seiner Gesamtheit zu beurteilen. Auch Begehungen im Ausland können zum Entzug der erforderlichen Bewilligung oder der Kontingenterlaubnis führen.
-(9) Der Bundesminister für Verkehr, Innovation und Technologie kann Unternehmen zur Programmierung von Umweltdatenträgern gemäß den Bestimmungen der Verordnung (EG) Nr. 3298/94, zuletzt geändert durch die Verordnung (EG) Nr. 2012/2000, ermächtigen. Auf die Ermächtigung besteht kein Rechtsanspruch. Für die Programmierung eines Umweltdatenträgers kann ein Kostenbeitrag bis zu 230 S eingehoben werden. Mit der Ermächtigung ist auch die Verpflichtung zur Entwertung der Ökopunkte verbunden.
+(9) Der Bundesminister für Verkehr, Innovation und Technologie kann Unternehmen zur Programmierung von Umweltdatenträgern gemäß den Bestimmungen der Verordnung (EG) Nr. 3298/94, zuletzt geändert durch die Verordnung (EG) Nr. 2012/2000, ermächtigen. Auf die Ermächtigung besteht kein Rechtsanspruch. Für die Programmierung eines Umweltdatenträgers kann ein Kostenbeitrag bis zu 16 Euro eingehoben werden. Mit der Ermächtigung ist auch die Verpflichtung zur Entwertung der Ökopunkte verbunden.
 
 ## § 10
 <!-- {"label":"§ 10","id":"NOR12084975","since":"1995-09-01"} -->
@@ -324,7 +324,7 @@ Die Aufsichtsorgane unterstehen dabei in fachlicher Hinsicht der jeweils zustän
 (3) Weitergehende gegenseitige Amts- und Rechtshilfeabkommen werden dadurch nicht berührt.
 
 ## § 23
-<!-- {"label":"§ 23","id":"NOR40022577","since":"2001-08-11","amended_by":"BGBl. I Nr. 106/2001"} -->
+<!-- {"label":"§ 23","id":"NOR40026659","since":"2002-01-01","amended_by":"BGBl. I Nr. 32/2002"} -->
 
 ABSCHNITT VII
 Strafbestimmungen
@@ -346,7 +346,7 @@ Strafbestimmungen
 (6) Von den eingehobenen Strafgeldern fließen 30 vH der Gebietskörperschaft zu, die den Aufwand jener Behörde zu tragen hat, die das Strafverfahren in erster Instanz durchführt. Weitere 70 vH fließen der Gebietskörperschaft zu, die den Aufwand für die Anschaffung, die Errichtung, den Betrieb und die Erhaltung der Einrichtungen gemäß der Verordnung (EG) Nr. 3298/94 der Kommission, zuletzt geändert durch die Verordnung (EG) Nr. 2012/2000, zu tragen hat, und sind hierfür zu verwenden.
 
 ## § 24
-<!-- {"label":"§ 24","id":"NOR40022578","since":"2001-08-11","amended_by":"BGBl. I Nr. 106/2001"} -->
+<!-- {"label":"§ 24","id":"NOR40026660","since":"2002-01-01","amended_by":"BGBl. I Nr. 32/2002"} -->
 
 § 24. Als vorläufige Sicherheit im Sinne des § 37a VStG kann bei Verdacht einer Übertretung der Vorschriften über den grenzüberschreitenden Güterverkehr mit Kraftfahrzeugen (§§ 7 bis 9) oder einer Zuwiderhandlung gemäß § 23 Abs. 1 Z 3, 6 sowie Z 8 bis 10 ein Betrag von 20 000 S festgesetzt werden. Bei Verdacht einer Übertretung des Unternehmers gilt dabei der Lenker als Vertreter des Unternehmers, falls nicht dieser selbst oder ein von ihm bestellter Vertreter bei den Amtshandlungen anwesend ist.
 
