@@ -88,10 +88,10 @@ Rücktrittsrecht
 (2) Fernkommunikationsmittel im Sinn des Abs. 1 sind Kommunikationsmittel, die zum Abschluß eines Vertrages ohne gleichzeitige körperliche Anwesenheit der Parteien verwendet werden können, insbesondere Drucksachen mit oder ohne Anschrift, Kataloge, Pressewerbungen mit Bestellschein, vorgefertigte Standardbriefe, Ferngespräche mit Personen oder Automaten als Gesprächspartnern, Hörfunk, Bildtelefon, Telekopie, Teleshopping sowie öffentlich zugängliche elektronische Medien, die eine individuelle Kommunikation ermöglichen, wie etwa die elektronische Post.
 
 ## § 5b
-<!-- {"label":"§ 5b","id":"NOR12041202","since":"2000-06-01","amended_by":"BGBl. I Nr. 185/1999"} -->
+<!-- {"label":"§ 5b","id":"NOR40052485","since":"2004-10-01","amended_by":"BGBl. I Nr. 62/2004"} -->
 
 § 5b. Die §§ 5c bis 5i sind nicht anzuwenden auf
-- 1. Verträge über Finanzdienstleistungen, das sind insbesondere Wertpapierdienstleistungen, Versicherungen und Rückversicherungen, Bankdienstleistungen, Tätigkeiten im Zusammenhang mit Versorgungsfonds sowie Dienstleistungen im Zusammenhang mit Termin- oder Optionsgeschäften,
+- 1. Verträge über Finanzdienstleistungen im Sinn des § 1 des Fern-Finanzdienstleistungs-Gesetzes, BGBl. I Nr. 62/2004,
 - 2. Verträge über den Bau und den Verkauf von Immobilien oder über sonstige Rechte an Immobilien mit Ausnahme der Vermietung,
 - 3. Verträge, die unter Verwendung von Warenautomaten oder automatisierten Geschäftsräumen geschlossen werden, und
 - 4. Versteigerungen.
@@ -279,16 +279,16 @@ Rücktrittsrecht
 §13. Hat der Verbraucher seine Schuld in Raten zu zahlen und hat sich der Unternehmer für den Fall der Nichtzahlung von Teilbeträgen oder Nebenforderungen das Recht vorbehalten, die sofortige Entrichtung der gesamten noch offenen Schuld zu fordern (Terminsverlust), so darf er dieses Recht nur ausüben, wenn er selbst seine Leistungen bereits erbracht hat, zumindest eine rückständige Leistung des Verbrauchers seit mindestens sechs Wochen fällig ist sowie der Unternehmer den Verbraucher unter Androhung des Terminsverlustes und unter Setzung einer Nachfrist von mindestens zwei Wochen erfolglos gemahnt hat.
 
 ## § 13a
-<!-- {"label":"§ 13a","id":"NOR40018140","since":"2002-01-01","amended_by":"BGBl. I Nr. 48/2001"} -->
+<!-- {"label":"§ 13a","id":"NOR40052486","since":"2004-10-01","amended_by":"BGBl. I Nr. 62/2004"} -->
 
-Verbraucherverträge mit Auslandsbezug
-§ 13a. (1) Haben die Parteien eines Verbrauchervertrags mit Auslandsbezug das Recht eines Staates gewählt, der nicht Vertragsstaat des EWR-Abkommens ist, so ist diese Rechtswahl für die Beurteilung
+**Verbraucherverträge mit Auslandsbezug**
+§13a. (1) Haben die Parteien eines Verbrauchervertrags mit Auslandsbezug das Recht eines Staates gewählt, der nicht Vertragsstaat des EWR-Abkommens ist, so ist diese Rechtswahl für die Beurteilung
 - 1. der Gültigkeit und der Folgen der Ungültigkeit einer Vertragsbestimmung, die nicht eine der beiderseitigen Hauptleistungen festlegt,
 - 2. der Folgen einer unklar und unverständlich abgefaßten Vertragsbestimmung,
-- 3. des Schutzes im Sinn der §§ 5c bis 5i und 31a bei Fernabsatzverträgen (§ 5a) und
-- 4. der Gewährleistung und der Garantie beim Kauf oder bei der Herstellung beweglicher Sachen im Sinne der §§ 8 bis 9b sowie der §§ 922 bis 924, 928, 932 und 933 ABGB
+- 3. des Schutzes bei Vertragsabschlüssen im Fernabsatz (§5a) im Sinn der §§5c bis 5i und 31a sowie der Bestimmungen des Fern-Finanzdienstleistungs-Gesetzes, BGBl.I Nr.62/2004 und
+- 4. der Gewährleistung und der Garantie beim Kauf oder bei der Herstellung beweglicher Sachen im Sinne der §§8 bis 9b sowie der §§922 bis 924, 928, 932 und 933 ABGB
 insoweit unbeachtlich, als das gewählte Recht für den Verbraucher nachteiliger ist als das Recht, das ohne die Rechtswahl maßgebend wäre. Dies gilt nur, wenn ohne die Rechtswahl das Recht eines Staates anzuwenden wäre, der Vertragsstaat des EWR-Abkommens ist.
-(2) § 6 KSchG und die §§ 864a und 879 Abs. 3 ABGB sind zum Schutz des Verbrauchers ohne Rücksicht darauf anzuwenden, welchem Recht der Vertrag unterliegt, wenn dieser im Zusammenhang mit einer in Österreich entfalteten, auf die Schließung solcher Verträge gerichteten Tätigkeit des Unternehmers oder der von ihm hiefür verwendeten Personen zustande gekommen ist.
+(2) §6 KSchG und die §§864a und 879 Abs.3 ABGB sind zum Schutz des Verbrauchers ohne Rücksicht darauf anzuwenden, welchem Recht der Vertrag unterliegt, wenn dieser im Zusammenhang mit einer in Österreich entfalteten, auf die Schließung solcher Verträge gerichteten Tätigkeit des Unternehmers oder der von ihm hiefür verwendeten Personen zustande gekommen ist.
 
 ## § 14
 <!-- {"label":"§ 14","id":"NOR12039869","since":"1998-01-01","amended_by":"BGBl. I Nr. 140/1997"} -->
@@ -646,10 +646,10 @@ Wenn und soweit der Heimträger solche Leistungen nicht erbringt, vermittelt ode
 (2) Von den Bestimmungen der §§ 30a bis 31 Abs. 1 sowie von § 2 Abs. 2, § 3, § 9, § 10, § 28 Z 4 und Z 5 sowie § 39 MaklerG darf nicht zum Nachteil des Verbrauchers abgegangen werden.
 
 ## § 31a
-<!-- {"label":"§ 31a","id":"NOR12041215","since":"2000-06-01","amended_by":"BGBl. I Nr. 185/1999"} -->
+<!-- {"label":"§ 31a","id":"NOR40052487","since":"2004-10-01"} -->
 
-Mißbrauch von Zahlungskarten im Fernabsatz
-§ 31a. Wenn bei einem Vertragsabschluß im Fernabsatz (§ 5a) eine Zahlungskarte oder deren Daten mißbräuchlich verwendet werden, so kann der berechtigte Karteninhaber vom Aussteller der Karte verlangen, daß eine Buchung oder Zahlung rückgängig gemacht bzw. erstattet wird. Von dieser Bestimmung kann zum Nachteil eines Verbrauchers nicht abgewichen werden.
+**Mißbrauch von Zahlungskarten im Fernabsatz**
+§ 31a. Wenn bei einem Vertragsabschluß im Fernabsatz (§ 5a oder § 1 des Fern-Finanzdienstleistungs-Gesetzes, BGBl. I Nr. 62/2004) eine Zahlungskarte oder deren Daten mißbräuchlich verwendet werden, so kann der berechtigte Karteninhaber vom Aussteller der Karte verlangen, daß eine Buchung oder Zahlung rückgängig gemacht bzw. erstattet wird. Von dieser Bestimmung kann zum Nachteil eines Verbrauchers nicht abgewichen werden.
 
 ## § 31b
 <!-- {"label":"§ 31b","id":"NOR12036654","since":"1994-05-01"} -->
