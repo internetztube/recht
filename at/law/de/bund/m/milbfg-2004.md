@@ -1,0 +1,150 @@
+---
+title: "Militärberufsförderungsgesetz 2004"
+short: "MilBFG 2004"
+type: "bundesgesetze"
+first_published: "BGBl. I Nr. 130/2003"
+source_id: "20003064"
+country: "at"
+level: "bund"
+language: "de"
+language_status: "official"
+---
+
+# Militärberufsförderungsgesetz 2004
+
+## § 1
+<!-- {"label":"§ 1","id":"NOR40047239","since":"2004-01-01"} -->
+
+**Allgemeines**
+§ 1. (1) Als Berufsförderung nach diesem Gesetz gelten alle Maßnahmen, die geeignet sind, die Wiedereingliederung der Militärpersonen auf Zeit in das zivile Erwerbsleben nach dem Ausscheiden aus dem Dienstverhältnis zu gewährleisten. Als Berufsförderung kommen die fachliche Ausbildung, Fortbildung oder Umschulung in öffentlichen oder privaten Bildungseinrichtungen sowie Betrieben im Inland oder, sofern eine entsprechende Berufsförderung im Inland nicht möglich ist, im Ausland in Betracht.
+(2) Dieses Gesetz ist auch auf Personen mit einem befristeten Dienstvertrag, die sich gemäß § 25 Auslandszulagen- und -hilfeleistungsgesetz, BGBl. I Nr. 87/2002, zu einer Auslandseinsatzbereitschaft verpflichten, anzuwenden.
+
+## § 2
+<!-- {"label":"§ 2","id":"NOR40047240","since":"2004-01-01"} -->
+
+**Berufsförderung während des Dienstverhältnisses**
+§ 2. (1) Auf Antrag ist der Militärperson auf Zeit während des Dienstverhältnisses eine Berufsförderung mit Bescheid zu bewilligen. Die Bewilligung ist zu erteilen, sofern gegen die Berufsförderungsmaßnahme kein Einwand wegen
+- 1. mangelnder Fähigkeiten oder
+- 2. mangelnder Verwendungsmöglichkeiten auf dem Arbeitsmarkt besteht.
+(2) Die Militärperson auf Zeit hat sich nach Aufforderung der Behörde nachweislich einer Berufsberatung durch die Organe des Arbeitsmarktservice zu unterziehen.
+(3) Die Berufsförderung während des Dienstverhältnisses hat ausschließlich in der dienstfreien Zeit zu erfolgen. Der Anspruch auf Berufsförderung begründet keinen Anspruch auf dienstliche Begünstigungen.
+(4) Die Militärperson auf Zeit hat der zuständigen Behörde den erfolgreichen Abschluss der Berufsförderungsmaßnahme nachzuweisen.
+
+## § 3
+<!-- {"label":"§ 3","id":"NOR40047241","since":"2004-01-01"} -->
+
+**Berufsförderung nach Beendigung des Dienstverhältnisses**
+§ 3. (1) Auf Antrag ist der ehemaligen Militärperson auf Zeit nach Beendigung des Dienstverhältnisses eine Berufsförderung unter den Voraussetzungen des § 2 Abs. 1 zu bewilligen. § 2 Abs. 2 gilt sinngemäß.
+(2) Die Dauer der Berufsförderung gemäß Abs. 1 beträgt mit der Vollendung des dritten Dienstjahres zwölf Monate. Für jedes weitere vollendete Dienstjahr erhöht sich die Dauer um weitere vier Monate, höchstens jedoch auf insgesamt 36 Monate. Die Absolvierung der Berufsförderung kann um zwölf Monate erstreckt werden.
+(3) Eine vorzeitige Beendigung des Dienstverhältnisses gemäß § 151 Abs. 4 Z 2 und 3 des Beamten-Dienstrechtsgesetzes 1979 (BDG 1979), BGBl. Nr. 333, sowie gemäß § 52 des Heeresdisziplinargesetzes 2002, BGBl. I Nr. 167, zieht den Verlust des Anspruches auf Berufsförderung nach sich.
+(4) Bei Beendigung des Dienstverhältnisses gemäß § 151 Abs. 4 Z 1 und 4 BDG 1979 besteht auch vor Vollendung des dritten Dienstjahres ein Anspruch auf Berufsförderung im Ausmaß von zwölf Monaten.
+(5) Die ehemalige Militärperson auf Zeit hat der zuständigen Behörde den angemessenen Fortschritt der Absolvierung der Berufsförderungsmaßnahme nachzuweisen. Dieser Nachweis hat innerhalb von zwei Wochen nach Ablauf eines Kalendervierteljahres zu erfolgen. Wird ein solcher Nachweis nicht erbracht, tritt der Bescheid gemäß Abs. 1 mit Ablauf des Kalendermonats, in dem die Nachweisfrist endet, außer Kraft.
+
+## § 4
+<!-- {"label":"§ 4","id":"NOR40047242","since":"2004-01-01"} -->
+
+**Zuständigkeit**
+§ 4. (1) Die Zuständigkeit zur Erlassung von Bescheiden nach diesem Bundesgesetz obliegt, sofern nicht ausdrücklich anderes bestimmt ist,
+- 1. in erster Instanz dem örtlich zuständigen Militärkommando,
+- 2. in zweiter Instanz dem Bundesminister für Landesverteidigung.
+(2) Für Angelegenheiten der Berufsförderung gemäß § 2 ist das Militärkommando des jeweiligen Dienstortes der Militärperson auf Zeit und für Angelegenheiten gemäß § 3 das Militärkommando des jeweiligen Hauptwohnsitzes der ehemaligen Militärperson auf Zeit örtlich zuständig.
+(3) Die in Abs. 1 angeführten Behörden sowie das Heerespersonalamt dürfen die für die Vollziehung dieses Bundesgesetzes erforderlichen Daten verarbeiten.
+
+## § 5
+<!-- {"label":"§ 5","id":"NOR40047243","since":"2004-01-01"} -->
+
+**Kostentragung**
+§ 5. (1) Der Bund trägt die notwendigen Kosten der Berufsförderung. Diese dürfen insgesamt das 14fache des Gehaltes (einschließlich allfälliger Teuerungszulagen) der Gehaltsstufe 2 der Dienstklasse V eines Beamten der Allgemeinen Verwaltung nicht übersteigen.
+(2) Kann die Militärperson auf Zeit den erfolgreichen Abschluss gemäß § 2 Abs. 4 nicht nachweisen, besteht kein Anspruch auf Kostenersatz.
+(3) Kann die ehemalige Militärperson auf Zeit den angemessenen Fortschritt gemäß § 3 Abs. 5 nicht nachweisen, endet der Anspruch auf Kostenersatz.
+(4) Wird eine Berufsförderungsmaßnahme gemäß § 2 erst nach Beendigung des Dienstverhältnisses im Rahmen einer Berufsförderung gemäß § 3 erfolgreich abgeschlossen, besteht Anspruch auf Kostenersatz gemäß Abs. 1.
+
+## § 6
+<!-- {"label":"§ 6","id":"NOR40047244","since":"2004-01-01"} -->
+
+**Geldleistungen**
+§ 6. (1) Der ehemaligen Militärperson auf Zeit gebührt zur Deckung ihres Lebensunterhaltes für die Dauer der Inanspruchnahme der Berufsförderung gemäß § 3 eine monatlich im Nachhinein auszuzahlende Beihilfe in der Höhe von 75% seines letzten Monatsbezuges als Militärperson auf Zeit.
+(2) Wenn die Ausbildungsstätte mehr als 50 km vom Hauptwohnsitz entfernt ist und die ehemalige Militärperson auf Zeit
+- 1. diese Strecke während der Berufsförderung regelmäßig zurücklegt oder
+- 2. für die Dauer der Berufsförderung am Ort der Ausbildungsstätte wohnt,
+gebührt neben der Beihilfe gemäß Abs. 1 zusätzlich ein monatlich im nachhinein auszuzahlender Zuschuss in Höhe von 20% des letzten Monatsbezuges als Militärperson auf Zeit.
+(3) Gebühren die monatlichen Geldleistungen gemäß Abs. 1 und 2 nur für einen Teil des Monats oder ändert sich im Lauf des Monats die Höhe dieser Geldleistungen, so entfällt auf jeden Kalendertag der verhältnismäßige Teil der entsprechenden monatlichen Geldleistung.
+(4) Die Geldleistungen gemäß Abs. 1 und 2 erhöhen sich in dem Ausmaß, in dem sich die Monatsbezüge vergleichbarer Beamter erhöhen.
+(5) Wird eine Berufsförderung gemäß § 3 im Rahmen eines entgeltlichen Dienstverhältnisses durchgeführt, erlischt der Anspruch gemäß Abs. 1 und 2. Unter entgeltlichen Dienstverhältnissen sind jene zu verstehen, die Einkünfte über der Geringfügigkeitsgrenze des § 5 Abs. 2 ASVG, BGBl. Nr. 189/1955, erzielen.
+
+## § 7
+<!-- {"label":"§ 7","id":"NOR40047245","since":"2004-01-01"} -->
+
+**Übergenüsse**
+§ 7. (1) Zu Unrecht empfangene Beträge (Übergenüsse) sind, soweit sie nicht im guten Glauben empfangen worden sind, dem Bund zu ersetzen.
+(2) Bei der Hereinbringung von Übergenüssen ist § 55 des Heeresgebührengesetzes 2001, BGBl. I Nr. 31, betreffend die Übergenüsse anzuwenden.
+
+## § 8
+<!-- {"label":"§ 8","id":"NOR40047246","since":"2004-01-01"} -->
+
+**Verhinderung**
+§ 8. (1) Ist der Anspruchsberechtigte nicht in der Lage die Berufsförderung in Anspruch zu nehmen, hat er dies dem Militärkommando unverzüglich zu melden. Die Dauer der Berufsförderung sowie die Rahmenfrist (§ 3 Abs. 2) verlängern sich um die Dauer der Verhinderung während
+- 1. einer mehr als 24 Kalendertage ununterbrochen dauernden Krankheit um die diese Kalendertage übersteigende Dauer der Krankheit, jedoch höchstens um zwölf Monate,
+- 2. eines Beschäftigungsverbotes gemäß §§ 3 und 5 des Mutterschutzgesetzes 1979 (MSchG), BGBl. Nr. 221,
+- 3. der Betreuung eines Kindes in der Dauer einer Karenz gemäß MSchG oder Väter-Karenzgesetz, BGBl. Nr. 651/1989,
+- 4. der Leistung eines Präsenzdienstes als Truppenübung, als Kaderübung, als Einsatzpräsenzdienst, als außerordentliche Übung, als Aufschubpräsenzdienst oder als Auslandseinsatzpräsenzdienst gemäß § 19 des Wehrgesetzes 2001, BGBl. I Nr. 146.
+(2) Ist der Anspruchsberechtigte gemäß Abs. 1 nicht in der Lage, die Berufsförderung in Anspruch zu nehmen, ist die Geldleistung gemäß § 6 einzustellen. Im Fall des Abs. 1 Z 1 erfolgt die Einstellung mit Beginn des 25. Kalendertages.
+
+## § 9
+<!-- {"label":"§ 9","id":"NOR40047247","since":"2004-01-01"} -->
+
+**Sozialversicherung der Anspruchsberechtigten**
+§ 9. (1) Personen, die eine Beihilfe gemäß § 6 Abs. 1 beziehen, sind in der Kranken-, Unfall- und Pensionsversicherung nach dem ASVG pflichtversichert.
+(2) Der Beitrag zur Kranken-, Unfall- und Pensionsversicherung für nach Abs. 1 Versicherte ist mit dem Hundertsatz der allgemeinen Beitragsgrundlage zu bemessen, wie er jeweils für Dienstnehmer festgesetzt ist, die der Pensionsversicherung der Angestellten zugehören.
+(3) Als allgemeine Beitragsgrundlage für nach Abs. 1 Versicherte ist die Beihilfe gemäß § 6 Abs. 1 heranzuziehen.
+(4) Der Dienstgeberbeitrag ist vom Bund, der Dienstnehmerbeitrag vom Anspruchsberechtigten zu tragen.
+(5) Meldungen, die nach den Bestimmungen der gesetzlichen Krankenversicherung dem Dienstgeber obliegen, hat das Heerespersonalamt vorzunehmen.
+
+## § 10
+<!-- {"label":"§ 10","id":"NOR40047248","since":"2004-01-01"} -->
+
+**Ansprüche nach dem Überbrückungshilfengesetz**
+§ 10. (1) Während des Bezuges einer Geldleistung gemäß § 6 ruhen allfällige Ansprüche gemäß Überbrückungshilfengesetz (ÜHG), BGBl. Nr. 174/1963.
+(2) Im Falle des § 8 Abs. 2 leben allfällige Ansprüche nach dem ÜHG wieder auf.
+
+## § 11
+<!-- {"label":"§ 11","id":"NOR40047249","since":"2004-01-01"} -->
+
+**Mitwirkung der Bundesrechenzentrum GmbH**
+§ 11. Bei der Berechnung und Zahlbarstellung der Geldleistungen und der Sozialversicherungsbeiträge nach diesem Bundesgesetz hat die Bundesrechenzentrum GmbH unter Anwendung des § 2 Abs. 3 Z 2 des Bundesgesetzes über die Bundesrechenzentrum GmbH, BGBl. Nr. 757/1996, mitzuwirken.
+
+## § 12
+<!-- {"label":"§ 12","id":"NOR40047250","since":"2004-01-01"} -->
+
+**Gebührenfreiheit**
+§ 12. Die durch dieses Bundesgesetz unmittelbar veranlassten Schriften und Amtshandlungen sind von der Entrichtung bundesgesetzlich geregelter Abgaben befreit.
+
+## § 13
+<!-- {"label":"§ 13","id":"NOR40047251","since":"2004-01-01"} -->
+
+**Verweisungen**
+§ 13. Soweit in diesem Bundesgesetz auf Bestimmungen anderer Bundesgesetze verwiesen wird, sind diese in ihrer jeweils geltenden Fassung anzuwenden.
+
+## § 14
+<!-- {"label":"§ 14","id":"NOR40047252","since":"2004-01-01"} -->
+
+**In- und Außer-Kraft-Treten**
+§ 14. Dieses Bundesgesetz tritt mit 1. Jänner 2004 in Kraft. Mit dem In-Kraft-Treten dieses Bundesgesetzes tritt das Militärberufsförderungsgesetz (MilBFG), BGBl. Nr. 524/1994, zuletzt geändert durch BGBl. I Nr. 127/1999, außer Kraft.
+
+## § 15
+<!-- {"label":"§ 15","id":"NOR40047253","since":"2004-01-01"} -->
+
+**Übergangsbestimmungen**
+§ 15. Auf Berufsförderungen, die vor dem 1. Jänner 2004 genehmigt oder begonnen wurden, ist das MilBFG in der bis zum 31. Dezember 2003 geltenden Fassung weiterhin anzuwenden.
+
+## § 16
+<!-- {"label":"§ 16","id":"NOR40047254","since":"2004-01-01"} -->
+
+**Vollziehung**
+§ 16. Mit der Vollziehung dieses Bundesgesetzes sind betraut:
+- 1. hinsichtlich des § 2 Abs. 2, des § 9 Abs. 1 bis 3 und des § 10 der Bundesminister für Wirtschaft und Arbeit,
+- 2. hinsichtlich des § 11 der Bundesminister für Finanzen,
+- 3. hinsichtlich des § 12,
+  - a) soweit sich dieser auf Stempel- und Rechtsgebühren sowie auf Bundesverwaltungsabgaben bezieht, der Bundesminister für Finanzen,
+  - b) soweit sich dieser auf Gerichts- und Justizverwaltungsabgaben bezieht, der Bundesminister für Justiz im Einvernehmen mit dem Bundesminister für Finanzen,
+- 4. hinsichtlich der übrigen Bestimmungen der Bundesminister für Landesverteidigung.
