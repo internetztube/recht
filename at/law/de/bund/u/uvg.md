@@ -35,14 +35,14 @@ language_status: "official"
 - 2. eine wegen der laufenden Unterhaltsbeiträge geführte Exekution nach § 6 Abs. 3 des Lohnpfändungsgesetzes 1985 oder, sofern der Unterhaltsschuldner offenbar nicht Bezieher eines Arbeitseinkommens im Sinn des Lohnpfändungsgesetzes 1985 ist, eine Exekution nach § 372 EO auch nur einen in den letzten sechs Monaten vor Stellung des Antrags auf Vorschußgewährung fällig gewordenen Unterhaltsbeitrag nicht voll gedeckt hat; dabei sind hereingebrachte Unterhaltsrückstände auf den laufenden Unterhalt anzurechnen. (BGBl. Nr. 278/1980, Art. I Z 2)
 
 ## § 4
-<!-- {"label":"§ 4","id":"NOR40281687","since":"1985-11-07"} -->
+<!-- {"label":"§ 4","id":"NOR12033648","since":"1988-01-01","amended_by":"BGBl. Nr. 645/1987"} -->
 
 § 4. Vorschüsse sind auch zu gewähren, wenn
 - 1. zwar die Voraussetzungen des § 3 Z 1 gegeben sind, aber die Führung einer Exekution nach § 3 Z 2 aussichtslos scheint, besonders weil im Inland ein Drittschuldner oder ein Vermögen, dessen Verwertung einen die laufenden Unterhaltsbeiträge deckenden Ertrag erwarten läßt, nicht bekannt ist;
 - 2. die Festsetzung des Unterhaltsbeitrags überhaupt oder, falls der Exekutionstitel im Sinn des § 3 Z 1, gerechnet vom Zeitpunkt der Erlassung, älter als drei Jahre ist, die Erhöhung des Unterhaltsbeitrags aus Gründen auf Seite des Unterhaltsschuldners nicht gelingt, außer dieser ist nach seinen Kräften offenbar zu einer Unterhaltsleistung beziehungsweise einer höheren Unterhaltsleistung nicht imstande;
 - 3. dem Unterhaltsschuldner auf Grund einer Anordnung in einem strafgerichtlichen Verfahren länger als einen Monat im Inland die Freiheit entzogen wird und er deshalb seine Unterhaltspflicht nicht erfüllen kann;
-- 4. die Vaterschaft zu einem unehelichen Kind in erster Instanz festgestellt und einem mit der Klage auf Feststellung der Vaterschaft verbundenen Unterhaltsbegehren entweder, zumindest mit einem Teilbetrag, in erster Instanz stattgegeben oder hierüber für den Fall der rechtskräftigen Feststellung der Vaterschaft ein gerichtlicher Vergleich geschlossen worden ist.
-(BGBl. Nr. 278/1980, Art. I Z 3)
+- 4. die Vaterschaft zu einem unehelichen Kind in erster Instanz festgestellt und einem mit der Klage auf Feststellung der Vaterschaft verbundenen Unterhaltsbegehren entweder, zumindest mit einem Teilbetrag, in erster Instanz stattgegeben oder hierüber für den Fall der rechtskräftigen Feststellung der Vaterschaft ein gerichtlicher Vergleich geschlossen worden ist;
+- 5. der Unterhaltsschuldner den vorläufigen Unterhalt nach § 382a EO nicht innerhalb eines Monats ab Zustellung der einstweiligen Verfügung an ihn voll erbringt.
 
 ## § 5
 <!-- {"label":"§ 5","id":"NOR12033649","since":"1985-11-07"} -->
@@ -215,13 +215,12 @@ language_status: "official"
 § 25. Ansprüche auf Vorschüsse nach diesem Bundesgesetz können durch Pfändung, Verpfändung oder Abtretung nicht übertragen werden.
 
 ## § 26
-<!-- {"label":"§ 26","id":"NOR40281693","since":"1985-11-07"} -->
+<!-- {"label":"§ 26","id":"NOR40281696","since":"1988-01-01","amended_by":"BGBl. Nr. 645/1987"} -->
 
 **Rückzahlung der Vorschüsse**
-§ 26. (1) Vorschüsse nach den §§ 3 und 4 Z 1 und 4 hat das Kind insoweit zurückzuzahlen, als diese Beträge vom Unterhaltsschuldner hereingebracht werden.
+§ 26. (1) Vorschüsse nach den §§ 3 und 4 Z 1, 4 und 5 hat das Kind insoweit zurückzuzahlen, als diese Beträge vom Unterhaltsschuldner hereingebracht werden.
 (2) Der Unterhaltsschuldner hat ab Zustellung des Beschlusses an ihn die Unterhaltsbeiträge an die Bezirksverwaltungsbehörde zu zahlen.
 (3) Die Pflicht des Unterhaltsschuldners zur Leistung der Unterhaltsbeiträge verjährt insoweit nicht, als auf sie Vorschüsse gewährt worden sind.
-(BGBl. Nr. 278/1980, Art. I Z 17)
 
 ## § 27
 <!-- {"label":"§ 27","id":"NOR40281699","since":"1985-11-07"} -->
