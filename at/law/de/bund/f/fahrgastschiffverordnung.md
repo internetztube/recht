@@ -82,10 +82,10 @@ Fahrgastschiffe, die nur in der Inlandfahrt eingesetzt werden, in der sie sich z
 (2) Für Fahrgast-Hochgeschwindigkeitsfahrzeuge gelten die in Kapitel 1 Abschnitte 1.4.10 und 1.4.11 des Codes für Hochgeschwindigkeitsfahrzeuge festgelegten Kategorien.
 
 ## § 4
-<!-- {"label":"§ 4","id":"NOR40033371","since":"2002-07-10","amended_by":"BGBl. II Nr. 280/2002"} -->
+<!-- {"label":"§ 4","id":"NOR40045204","since":"2003-10-01","amended_by":"BGBl. II Nr. 458/2003"} -->
 
 Grundsätzliche Sicherheitsanforderungen
-§ 4. (1) Neue und vorhandene Fahrgastschiffe und Fahrgast-Hochgeschwindigkeitsfahrzeuge, die in der Inlandfahrt eingesetzt sind, müssen den Vorschriften dieser Verordnung sowie den Vorschriften des Anhangs I der Richtlinie 98/18/EG des Rates vom 17. März 1998 über Sicherheitsvorschriften und -normen für Fahrgastschiffe (CELEX-Nr. 398 L 0018, ABl. Nr. L 144 vom 15. Mai 1998, S 1 ff.) in der Fassung der Richtlinie 2002/25/EG der Kommission vom 5. März 2002 zur Änderung der Richtlinie 98/18/EG des Rates über Sicherheitsvorschriften und -normen für Fahrgastschiffe (CELEX-Nr. 302 L 0025, ABl. Nr. L 98, S 1 ff.); im Folgenden: "Anhang I der Fahrgastschiff-Richtlinie") entsprechen.
+§ 4. (1) Neue und vorhandene Fahrgastschiffe und Fahrgast-Hochgeschwindigkeitsfahrzeuge, die in der Inlandfahrt eingesetzt sind, müssen den Vorschriften dieser Verordnung sowie den Vorschriften des Anhangs I der Richtlinie 98/18/EG des Rates vom 17. März 1998 über Sicherheitsvorschriften und -normen für Fahrgastschiffe (CELEX-Nr.: 31998L0018, ABl. Nr. L 144 vom 15. Mai 1998, S 1 ff, in der Fassung der Richtlinie 2003/75/EG der Kommission vom 29. Juli 2003 zur Änderung des Anhanges I der Richtlinie 98/18/EG des Rates über Sicherheitsvorschriften und - normen für Fahrgastschiffe (CELEX-Nr.: 32003L0075, ABl. Nr. L 190, S 6 ff.); im Folgenden: "Anhang I der Fahrgastschiff-Richtlinie") entsprechen.
 (2) Alle an Bord eines Fahrzeuges befindlichen Schiffsausrüstungen gemäß Schiffsausrüstungsverordnung, BGBl. II Nr. 139/1999 in der jeweils geltenden Fassung, gelten als mit dieser Verordnung konform.
 
 ## § 5
