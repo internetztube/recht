@@ -314,6 +314,15 @@ Aufsichtsbehörden
 § 28. (1) Die Sparkassenaufsicht wird in erster Instanz vom Landeshauptmann jenes Bundeslandes, in dem die Sparkasse ihren Sitz hat, und in zweiter Instanz vom Bundesminister für Finanzen ausgeübt, soweit dieser nicht nach diesem Bundesgesetz allein zuständig ist. Die Zuständigkeit des Bundesministers für Finanzen nach dem Bankwesengesetz wird hiedurch nicht berührt.
 (2) Die Aufsichtsbehörden können von den Organen der Sparkasse Auskünfte über alle Angelegenheiten der Sparkasse fordern sowie in die Bücher, Schriftstücke und Datenträger der Sparkasse Einsicht nehmen.
 
+## § 29
+<!-- {"label":"§ 29","id":"NOR12047022","since":"1994-12-31","amended_by":"BGBl. Nr. 22/1995"} -->
+
+Staatskommissär
+§ 29. (1) Bei jeder Sparkasse, sofern sie zum Betrieb von Bankgeschäften berechtigt ist, und bei jeder Sparkassen Aktiengesellschaft sind ein Staatskommissär und bei Bedarf auch ein Stellvertreter zu bestellen, die den Voraussetzungen des § 76 Abs. 2 BWG entsprechen müssen. Der Staatskommissär (Stellvertreter) ist vom Landeshauptmann zu bestellen, solange die Bilanzsumme 100 Milliarden Schilling nicht übersteigt, ansonsten vom Bundesminister für Finanzen. Ein vom Landeshauptmann bestellter Staatskommissär (Stellvertreter) ist von diesem abzuberufen, sobald die Bilanzsumme einer Sparkasse oder Sparkassen Aktiengesellschaft 100 Milliarden Schilling übersteigt.
+(2) Der Staatskommissär (Stellvertreter) ist vom Landeshauptmann abzuberufen, wenn eine der Voraussetzungen des § 76 Abs. 2 BWG nicht mehr besteht oder ein Abberufungsgrund nach § 76 Abs. 3 BWG vorliegt.
+(3) Der Staatskommissär (Stellvertreter) hat dem Bundesminister für Finanzen und dem Landeshauptmann mindestens einmal jährlich einen schriftlichen Bericht über seine Tätigkeit und über von ihm wahrgenommene Beanstandungen zu übermitteln. Über einen von ihm erhobenen Einspruch hat der Staatskommissär (Stellvertreter) dem Bundesminister für Finanzen und dem Landeshauptmann unverzüglich zu berichten.
+(4) Im übrigen ist § 76 BWG anzuwenden.
+
 ## § 30
 <!-- {"label":"§ 30","id":"NOR12047023","since":"1994-01-01","amended_by":"BGBl. Nr. 532/1993"} -->
 
@@ -358,6 +367,11 @@ Kreditvereine
 
 Vollziehung
 § 43. Mit der Vollziehung des § 1 Abs. 1, des § 13 Abs. 4, des § 25 Abs. 4, des § 26 Abs. 1 und 2, des § 27 Abs. 4 und 8 sowie des § 30 ist der Bundesminister für Finanzen im Einvernehmen mit dem Bundesminister für Justiz, mit der Vollziehung der übrigen Bestimmungen dieses Bundesgesetzes der Bundesminister für Finanzen betraut.
+
+## § 44
+<!-- {"label":"§ 44","id":"NOR12047037","since":"1994-12-31","amended_by":"BGBl. Nr. 22/1995"} -->
+
+§ 44. Die bei Inkrafttreten dieses Bundesgesetzes vom Landeshauptmann bestellten Staatskommissäre (Stellvertreter) bei Sparkassen, deren Bilanzsumme 100 Milliarden Schilling übersteigt, gelten als vom Bundesminister für Finanzen im Sinne des zweiten Satzes des § 29 Abs. 1 bestellt.
 
 ## § 45
 <!-- {"label":"§ 45","id":"NOR12047038","since":"1994-01-01","amended_by":"BGBl. Nr. 532/1993"} -->
