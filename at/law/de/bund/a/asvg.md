@@ -1015,15 +1015,12 @@ in allen diesen Fällen jedoch mindestens mit dem 1,1667fachen dieser Rente;
 (3) Zur Hereinbringung der nach Abs. 1 zu erstattenden Beträge kann mangels anderweitiger ausreichender Deckung auf rückständige Rentenbeträge und auf solche für die Zeit des vollständigen Unterhalts in einer Anstalt bis zu ihrer vollen Höhe, auf andere Rentenbeträge bis zu ihrer halben Höhe gegriffen werden. Kinderzuschüsse und Waisenrenten dürfen nicht herangezogen werden.
 
 ## Art. 2
-<!-- {"label":"Art. 2","id":"NOR12160990","since":"1961-01-01"} -->
+<!-- {"label":"Art. 2","id":"NOR12160997","since":"1963-05-01"} -->
 
 **Artikel II.**
-**Neubemessung von Renten aus der Pensionsversicherung, auf die die Bestimmungen des Vierten Teiles des Allgemeinen Sozialversicherungsgesetzes anzuwenden sind.**
-**(Anm.: aus BGBl. Nr. 294/1960, zu BGBl. Nr. 189/1955)**
-(1) Die nach den Bestimmungen des Vierten Teiles des Allgemeinen Sozialversicherungsgesetzes bemessenen oder noch zu bemessenden Renten mit einem vor dem 1. Jänner 1961 liegenden Stichtag sind unter Bedachtnahme auf die in Art. I verfügten Änderungen der Bestimmungen des Vierten Teiles des Allgemeinen Sozialversicherungsgesetzes und unter Außerachtlassung der Bestimmungen des § 528 Allgemeines Sozialversicherungsgesetz zum 1. Jänner 1961 neu zu bemessen.
-(2) Der sich aus der Neubemessung nach Abs. 1 ergebende Mehrbetrag gebührt zu einem Drittel ab 1. Jänner 1961, zu zwei Drittel ab 1. Jänner 1962 und ab 1. Jänner 1963 in voller Höhe. Rentenberechtigten der Geburtsjahrgänge 1876 und früher gebührt jedoch schon ab 1. Jänner 1961, Rentenberechtigten des Geburtsjahrganges 1877 ab 1. Jänner 1962 der volle Mehrbetrag.
-(3) Hinterbliebenenrenten nach Rentenberechtigten, deren Rente nach den Bestimmungen des Abs. 1 neu zu bemessen ist, sind, wenn der Tod des Rentenberechtigten in den Jahren 1961 oder 1962 eintritt, von der Rente zu bemessen, die dem Verstorbenen am 1. Jänner 1963 gebührt hätte.
-(4) Auf Grund der Neubemessung der Rente nach Abs. 1 ist eine Neufeststellung der Ausgleichszulage im Sinne des § 296 Allgemeines Sozialversicherungsgesetz nicht vorzunehmen. Die sich gemäß Abs. 2 und gemäß § 522h in Verbindung mit § 522i Abs. 2 Allgemeines Sozialversicherungsgesetz in der Fassung des Art. I Z. 56 ergebenden Mehrbeträge vermindern eine zu der Rente gebührende Ausgleichszulage.
+**Schlußbestimmung.**
+**(Anm.: aus BGBl. Nr. 85/1963, zu BGBl. Nr. 189/1955)**
+Die auf Grund des Art. I Z. 13 dieses Bundesgesetzes gebührende Ausgleichszulage ist von Amts wegen festzustellen.
 
 ## Art. 3
 <!-- {"label":"Art. 3","id":"NOR12160991","since":"1961-01-01"} -->
