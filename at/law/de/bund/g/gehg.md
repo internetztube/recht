@@ -1084,6 +1084,22 @@ Vergütung im militärluftfahrttechnischen Dienst
 - 2. bei Teilzeitbeschäftigung nach § 8 EKUG
 in dem Ausmaß, das der Arbeitszeit entspricht. Diese Verringerung der Vergütung wird abweichend vom Abs. 4a für den Zeitraum wirksam, für den die Maßnahme nach Z 1 oder 2 gilt.
 
+## § 40c
+<!-- {"label":"§ 40c","id":"NOR40020244","since":"1999-01-01","amended_by":"BGBl. I Nr. 87/2001"} -->
+
+Vergütung für die Erfüllung von ärztlichen oder zahnärztlichen
+Aufgaben im Rahmen einer öffentlichen Krankenanstalt
+§ 40c. (1) Den an der Universität in ärztlicher oder zahnärztlicher Verwendung stehenden Beamten des Allgemeinen Verwaltungsdienstes gebührt für ihre Mitwirkung gemäß § 155 Abs. 5 BDG 1979 eine monatliche Vergütung. Die Vergütung beträgt 4 000 S bis einschließlich Dezember 1999, 4 060 S ab Jänner 2000.
+(2) Der Anspruch auf die Vergütung nach Abs. 1 wird durch einen Urlaub oder eine Freistellung gemäß § 160 BDG 1979, während dessen (derer) der Beamte den Anspruch auf Monatsbezüge behält, oder eine Dienstverhinderung auf Grund eines Dienstunfalles nicht berührt. Unterbleibt die Mitwirkung an den im Abs. 1 genannten Aufgaben aus einem anderen Grund für länger als einen Monat, ruht die Vergütung von dem auf den Ablauf dieser Frist folgenden Monatsersten bis zum Letzten des Monates, in dem der Beamte die Mitwirkung wieder aufnimmt. Anspruch auf die Vergütung nach Abs. 1 kann jedoch immer nur für Zeiträume bestehen, für die auch ein Anspruch auf Gehalt besteht.
+(3) Anfall und Einstellung der Vergütung nach Abs. 1 werden mit dem auf den maßgebenden Tag folgenden Monatsersten oder, wenn der maßgebende Tag der Monatserste ist, mit diesem Tag wirksam. Die Vergütung fällt auch dann mit dem Monatsersten an, wenn der maßgebende Tag zwar nach dem Monatsersten, nicht aber nach dem ersten Arbeitstag des betreffenden Monats liegt. Maßgebend ist der Tag des Ereignisses, das den Anfall oder die Einstellung bewirkt. Die Bestimmungen des § 13 über die Kürzung und den Entfall der Bezüge bleiben unberührt.
+(4) Die Vergütung nach Abs. 1 gebührt dem Beamten
+- 1. bei Herabsetzung der regelmäßigen Wochendienstzeit nach den §§ 50a oder 50b BDG 1979 oder
+- 2. bei Teilzeitbeschäftigung nach §§ 15g oder 15h MSchG oder
+- 3. bei Teilzeitbeschäftigung nach §§ 8 oder 8a EKUG
+in dem Ausmaß, das der Wochendienstzeit entspricht. Diese Verringerung der Vergütung wird abweichend vom Abs. 3 für den Zeitraum wirksam, für den die Maßnahme nach Z 1, 2 oder 3 gilt.
+(5) Auf die Vergütung nach Abs. 1 sind die für die nebengebührenzulagenrechtliche Behandlung der Erschwerniszulagen maßgebenden Bestimmungen des Nebengebührenzulagengesetzes, BGBl. Nr. 485/ 1971, anzuwenden.
+(6) Personen, die am 1. Jänner 2000 nicht mehr dem Dienststand angehört haben, gebührt für Zeiträume im Kalenderjahr 1999, während derer sie die Anspruchsvoraussetzungen erfüllt haben, die Vergütung nach Abs. 1 nur auf Antrag.
+
 ## § 41
 <!-- {"label":"§ 41","id":"NOR12098811","since":"1979-07-01","amended_by":"BGBl. Nr. 136/1979"} -->
 
@@ -1273,7 +1289,7 @@ Gehalt der Universitäts(Hochschul)assistenten
 <!-- {"label":"§ 49a","id":"NOR40020247","since":"1999-01-01","amended_by":"BGBl. I Nr. 87/2001"} -->
 
 Dienstzulage (Forschungszulage)
-§ 49a. (1) Dem Hochschullehrer gebührt eine ruhegenußfähige Dienstzulage (Forschungszulage). Durch die Dienstzulage (Forschungszulage) gelten alle zeitlichen und mengenmäßigen Mehrleistungen als abgegolten; ausgenommen hievon sind ärztliche (tierärztliche) Journaldienste und ärztliche (tierärztliche) Bereitschaftsdienste sowie Dienstleistungen in deren Rahmen. 71,35% der Dienstzulage (Forschungszulage) gelten als Abgeltung für zeitliche Mehrleistungen.
+§ 49a. (1) Dem Hochschullehrer gebührt eine ruhegenußfähige Dienstzulage (Forschungszulage). Durch die Dienstzulage (Forschungszulage) gelten alle zeitlichen und mengenmäßigen Mehrleistungen als abgegolten; ausgenommen hievon sind ärztliche, zahnärztliche und tierärztliche Journaldienste und ärztliche, zahnärztliche und tierärztliche Bereitschaftsdienste sowie Dienstleistungen in deren Rahmen. 71,35% der Dienstzulage (Forschungszulage) gelten als Abgeltung für zeitliche Mehrleistungen.
 (2) Die Ansprüche nach § 49 Abs. 2 werden durch Abs. 1 nicht berührt.
 (3) Die Dienstzulage (Forschungszulage) beträgt in Prozentsätzen
 des Gehaltes der Gehaltsstufe 2 der Dienstklasse V der Beamten der
@@ -1411,6 +1427,22 @@ für den Dekan 70 000 60 000 45 000 30 000
 (4) Die jeweilige Höhe der Amtszulagen für ein Studienjahr ist durch Verordnung des für die Angelegenheiten der Universitäten und der Universitäten der Künste zuständigen Bundesministers im Einvernehmen mit dem Bundesminister für Finanzen festzusetzen.
 (5) Wird die im Abs. 1 genannte Funktion länger als einen Monat hindurch nicht ausgeübt, ruht der Anspruch auf Amtszulage bis zur Wiederausübung der Funktion.
 (6) Während des Ruhens der Amtszulage gemäß Abs. 5 gebührt dem Stellvertreter die Amtszulage in dem Ausmaß, auf das der Vertretene Anspruch gehabt hätte.
+
+## § 53b
+<!-- {"label":"§ 53b","id":"NOR40020286","since":"1999-01-01","amended_by":"BGBl. I Nr. 87/2001"} -->
+
+Vergütung für die Erfüllung von ärztlichen oder zahnärztlichen
+Aufgaben im Rahmen einer öffentlichen Krankenanstalt
+§ 53b. (1) Den an der Universität in ärztlicher oder zahnärztlicher Verwendung stehenden Universitätsassistenten und Universitätsdozenten gebührt für ihre Mitwirkung gemäß § 155 Abs. 5 BDG 1979 eine monatliche Vergütung. Die Vergütung beträgt 4 000 S bis einschließlich Dezember 1999, 4 060 S ab Jänner 2000.
+(2) Der Anspruch auf die Vergütung nach Abs. 1 wird durch einen Urlaub oder eine Freistellung gemäß § 160 BDG 1979, während dessen (derer) der Beamte den Anspruch auf Monatsbezüge behält, oder eine Dienstverhinderung auf Grund eines Dienstunfalles nicht berührt. Unterbleibt die Mitwirkung an den im Abs. 1 genannten Aufgaben aus einem anderen Grund für länger als einen Monat, ruht die Vergütung von dem auf den Ablauf dieser Frist folgenden Monatsersten bis zum Letzten des Monates, in dem der Beamte die Mitwirkung wieder aufnimmt. Anspruch auf die Vergütung nach Abs. 1 kann jedoch immer nur für Zeiträume bestehen, für die auch ein Anspruch auf Gehalt besteht.
+(3) Anfall und Einstellung der Vergütung nach Abs. 1 werden mit dem auf den maßgebenden Tag folgenden Monatsersten oder, wenn der maßgebende Tag der Monatserste ist, mit diesem Tag wirksam. Die Vergütung fällt auch dann mit dem Monatsersten an, wenn der maßgebende Tag zwar nach dem Monatsersten, nicht aber nach dem ersten Arbeitstag des betreffenden Monats liegt. Maßgebend ist der Tag des Ereignisses, das den Anfall oder die Einstellung bewirkt. Die Bestimmungen des § 13 über die Kürzung und den Entfall der Bezüge bleiben unberührt.
+(4) Die Vergütung nach Abs. 1 gebührt dem Beamten
+- 1. bei Herabsetzung der regelmäßigen Wochendienstzeit nach den §§ 50a oder 50b BDG 1979 oder
+- 2. bei Teilzeitbeschäftigung nach §§ 15g oder 15h MSchG oder
+- 3. bei Teilzeitbeschäftigung nach §§ 8 oder 8a EKUG
+in dem Ausmaß, das der Wochendienstzeit entspricht. Diese Verringerung der Vergütung wird abweichend vom Abs. 3 für den Zeitraum wirksam, für den die Maßnahme nach Z 1, 2 oder 3 gilt.
+(5) Auf die Vergütung nach Abs. 1 sind die für die nebengebührenzulagenrechtliche Behandlung der Erschwerniszulagen maßgebenden Bestimmungen des Nebengebührenzulagengesetzes anzuwenden.
+(6) Personen, die am 1. Jänner 2000 nicht mehr dem Dienststand angehört haben, gebührt für Zeiträume im Kalenderjahr 1999, während derer sie die Anspruchsvoraussetzungen erfüllt haben, die Vergütung nach Abs. 1 nur auf Antrag.
 
 ## § 54
 <!-- {"label":"§ 54","id":"NOR12113294","since":"1997-10-01","amended_by":"BGBl. I Nr. 109/1997"} -->
@@ -3755,6 +3787,12 @@ gebührt.
 § 133. Es sind anzuwenden:
 - 1. § 101 auf Beamte in Unteroffiziersfunktion,
 - 2. § 40b auf Beamte der Allgemeinen Verwaltung und in handwerklicher Verwendung, die nicht Beamte in Unteroffiziersfunktion sind.
+
+## § 133a
+<!-- {"label":"§ 133a","id":"NOR40020334","since":"1999-01-01","amended_by":"BGBl. I Nr. 87/2001"} -->
+
+**Vergütung für die Erfüllung von ärztlichen oder zahnärztlichen Aufgaben im Rahmen einer öffentlichen Krankenanstalt**
+§ 133a. § 40c ist auf an der Universität in ärztlicher oder zahnärztlicher Verwendung stehende Beamte der Allgemeinen Verwaltung anzuwenden.
 
 ## § 134
 <!-- {"label":"§ 134","id":"NOR12110215","since":"1995-01-01","amended_by":"BGBl. Nr. 43/1995"} -->
