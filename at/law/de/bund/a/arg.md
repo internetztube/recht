@@ -87,6 +87,19 @@ Wochenendruhe
 (4) Während der Ersatzruhe nach Abs. 3 dürfen Arbeitnehmer nur zur Abwendung einer unmittelbaren Gefahr für die Sicherheit des Lebens oder für die Gesundheit von Menschen oder bei Notstand beschäftigt werden. Hiefür gebührt keine weitere Ersatzruhe.
 (5) Die Ersatzruhe hat unmittelbar vor dem Beginn der folgenden wöchentlichen Ruhezeit zu liegen, soweit vor Antritt der Arbeit, für die Ersatzruhe gebührt, nicht anderes vereinbart wurde.
 
+## § 7
+<!-- {"label":"§ 7","id":"NOR12099994","since":"1990-07-01","amended_by":"BGBl. Nr. 413/1990"} -->
+
+Feiertagsruhe
+§ 7. (1) Der Arbeitnehmer hat an Feiertagen Anspruch auf eine ununterbrochene Ruhezeit von mindestens 24 Stunden, die frühestens um 0 Uhr und spätestens um 6 Uhr des Feiertages beginnen muß.
+(2) Feiertage im Sinne dieses Bundesgesetzes sind:
+1. Jänner (Neujahr), 6. Jänner (Heilige Drei Könige), Ostermontag, 1. Mai (Staatsfeiertag), Christi Himmelfahrt, Pfingstmontag, Fronleichnam, 15. August (Mariä Himmelfahrt), 26. Oktober (Nationalfeiertag), 1. November (Allerheiligen), 8. Dezember (Mariä Empfängnis), 25. Dezember (Weihnachten), 26. Dezember (Stephanstag).
+(3) Für Angehörige der evangelischen Kirchen AB und HB, der Altkatholischen Kirche und der Methodistenkirche ist auch der Karfreitag ein Feiertag.
+(4) Feiertage dürfen auf die wöchentliche Ruhezeit nur angerechnet werden, soweit sie in die Zeit der wöchentlichen Ruhezeit fallen.
+(5) In Betrieben mit einer werktags durchlaufenden mehrschichtigen Arbeitsweise hat die Feiertagsruhe spätestens mit Ende der Nachtschicht zum Feiertag zu beginnen und darf frühestens mit Beginn der Nachtschicht zum nächsten Werktag enden.
+(6) Ist für die Normalarbeitszeit (§ 3 Arbeitszeitgesetz) an Feiertagen Zeitausgleich vereinbart, so muß dieser mindestens einen Kalendertag oder 36 Stunden umfassen.
+(7) Fällt ein Feiertag auf einen Sonntag, so sind die §§ 3 bis 5 anzuwenden.
+
 ## § 8
 <!-- {"label":"§ 8","id":"NOR12099996","since":"1984-07-01"} -->
 
