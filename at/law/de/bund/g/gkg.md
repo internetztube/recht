@@ -38,6 +38,14 @@ language_status: "official"
 - 2. die im § 1 Abs. 1 Z 1 Buchstabe b und Z 2 Buchstabe a bezeichneten Amtshandlungen.
 (2) Die im § 1 Abs. 1 Z 2 Buchstabe b angeführten Amtshandlungen dürfen einem Notar nur übertragen werden, wenn dies wegen des Umfanges oder der Schwierigkeit der einzelnen Amtshandlung oder wegen der Notwendigkeit beträchtlicher Vorarbeiten dem Vorteil der Sache dient.
 
+## § 2a
+<!-- {"label":"§ 2a","id":"NOR12028600","since":"1981-01-01","amended_by":"BGBl. Nr. 550/1980"} -->
+
+§ 2a. (1) Ein Notar, dem die Befugnis gemäß § 6 Grundbuchsumstellungsgesetz zusteht, ist bei der Ausübung dieser Befugnis als Gerichtskommissär tätig.
+(2) Diese Befugnis erstreckt sich unbeschadet des Abs. 3 auf das Personenverzeichnis nur, soweit er als Gerichtskommissär in Verlassenschaftssachen tätig wird.
+(3) Er hat im Rahmen dieser Befugnis jedermann Grundbuchseinsicht zu gewähren. § 5 Abs. 2, 3, 4 erster Satz und 5 Grundbuchsumstellungsgesetz ist sinngemäß anzuwenden.
+(4) Der Notar hat für Amtshandlungen nach Abs. 3 Anspruch auf Gebühren, deren Höhe sich nach den für gleichartige Amtshandlungen der Gerichte festgesetzten Gerichtsgebühren richtet.
+
 ## § 3
 <!-- {"label":"§ 3","id":"NOR12028601","since":"1970-12-01"} -->
 
