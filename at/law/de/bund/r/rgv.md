@@ -48,59 +48,162 @@ erwächst.
 
 §3. (1) Es werden eingereiht:
 - 1. in die Gebührenstufe 1:
-  - a) Beamte der Allgemeinen Verwaltung der Verwendungsgruppen E, D, C und B der Dienstklasse III,
-  - b) Beamte in handwerklicher Verwendung der Dienstklasse III,
-  - c) Lehrer
-    - aa) der Verwendungsgruppe L 3 bis Gehaltsstufe 11 einschließlich,
-    - bb) der Verwendungsgruppe L 2b 1 bis Gehaltsstufe 7 einschließlich,
-    - cc) der Verwendungsgruppen L 2b 2, L 2b 3 und L 2a 1 bis Gehaltsstufe 5 einschließlich,
-    - dd) der Verwendungsgruppe L 2a 2 bis Gehaltsstufe 4 einschließlich,
+  - a) Beamte des Allgemeinen Verwaltungsdienstes
+    - aa) der Verwendungsgruppen A 7 und A 6,
+    - bb) der Verwendungsgruppe A 5 der Grundlaufbahn und der Funktionsgruppe 1,
+    - cc) der Verwendungsgruppe A 5 der Funktionsgruppe 2 bis Gehaltsstufe 17,
+    - dd) der Verwendungsgruppe A 4 bis Gehaltsstufe 17,
+    - ee) der Verwendungsgruppe A 3 bis Gehaltsstufe 12,
+    - ff) der Verwendungsgruppe A 2 bis Gehaltsstufe 7,
+  - b) Lehrer
+    - aa) der Verwendungsgruppe L 3 bis Gehaltsstufe 11,
+    - bb) der Verwendungsgruppe L 2b 1 bis Gehaltsstufe 7,
+    - cc) der Verwendungsgruppen L 2b 2, L 2b 3 und L 2a 1 bis Gehaltsstufe 5,
+    - dd) der Verwendungsgruppe L 2a 2 bis Gehaltsstufe 4,
 ausgenommen die Leiter der Verwendungsgruppen L 2b 2, L 2b 3 und L 2a 2,
-  - d) Wachebeamte der Dienstklasse III,
-  - e) Berufsoffiziere der Verwendungsgruppe H 2 der Dienstklasse III,
-  - f) Beamte der Post- und Telegraphenverwaltung
+  - c) Beamte des Exekutivdienstes
+    - aa) der Verwendungsgruppe E 2c,
+    - bb) der Verwendungsgruppen E 2a und E 2b bis Gehaltsstufe 12,
+    - cc) der Verwendungsgruppe E 1 bis Gehaltsstufe 7,
+  - d) Militärpersonen
+    - aa) der Verwendungsgruppe M ZCh,
+    - bb) der Verwendungsgruppen M BUO 2 und M ZUO 2 der Grundlaufbahn und der Funktionsgruppe 1,
+    - cc) der Verwendungsgruppen M BUO 2 und M ZUO 2 der Funktionsgruppe 2 bis Gehaltsstufe 17,
+    - dd) der Verwendungsgruppen M BUO 1 und M ZUO 1 bis Gehaltsstufe 12,
+    - ee) der Verwendungsgruppen M BO 2 und M ZO 2 bis Gehaltsstufe 7,
+  - e) Beamte der Post- und Telegraphenverwaltung
     - aa) der Verwendungsgruppen PT 9, PT 8 und PT 7,
-    - bb) der Verwendungsgruppen PT 6 und PT 5 bis Gehaltsstufe 12 einschließlich,
-    - cc) der Verwendungsgruppen PT 4, PT 3 und PT 2 (ohne Hochschulbildung) bis Gehaltsstufe 7 einschließlich,
-  - g) Beamte des Krankenpflegedienstes
-    - aa) der Verwendungsgruppe K 6 bis Gehaltsstufe 16 einschließlich,
-    - bb) der Verwendungsgruppen K 5, K 4 und K 3 bis Gehaltsstufen 12 einschließlich,
-    - cc) der Verwendungsgruppen K 2 und K 1 bis Gehaltsstufe 7 einschließlich,
+    - bb) der Verwendungsgruppen PT 6 und PT 5 bis Gehaltsstufe 12,
+    - cc) der Verwendungsgruppen PT 4, PT 3 und PT 2 (ohne Hochschulbildung) bis Gehaltsstufe 7,
+  - f) Beamte des Krankenpflegedienstes
+    - aa) der Verwendungsgruppe K 6 bis Gehaltsstufe 16,
+    - bb) der Verwendungsgruppen K 5, K 4 und K 3 bis Gehaltsstufe 12,
+    - cc) der Verwendungsgruppen K 2 und K 1 bis Gehaltsstufe 7,
+  - g) Beamte der Allgemeinen Verwaltung der Verwendungsgruppen E, D, C und B der Dienstklasse III,
+  - h) Beamte in handwerklicher Verwendung der Dienstklasse III,
+  - i) Wachebeamte der Dienstklasse III,
+  - j) Berufsoffiziere der Verwendungsgruppe H 2 der Dienstklasse III,
 - 2. in die Gebührenstufe 2a:
-  - a) Beamte der Allgemeinen Verwaltung der Verwendungsgruppen D, C und B der Dienstklassen IV und V, der Verwendungsgruppe A der Dienstklassen III bis V sowie Beamte aller Verwendungsgruppen der Dienstklasse VI bis Gehaltsstufe 5 einschließlich,
-  - b) Beamte in handwerklicher Verwendung der Verwendungsgruppen P 2 und P 1 der Dienstklasse IV,
-  - c) Richteramtsanwärter; Richter und Staatsanwälte der Gehaltsstufen 1 bis 9 der Gehaltsgruppe I, soweit nicht eine Einreihung in eine höhere Gebührenstufe in Betracht kommt,
-  - d) Universitäts(Hochschul)assistenten bis Gehaltsstufe 10 einschließlich,
-  - e) Lehrer der Verwendungsgruppe L 3 ab der Gehaltsstufe 12, der Verwendungsgruppe L 2b 1 ab der Gehaltsstufe 8, der Verwendungsgruppen L 2b 2, L 2b 3 und L 2a 1 ab der Gehaltsstufe 6 und der Verwendungsgruppe L 2a 2 ab der Gehaltsstufe 5, Leiter der Verwendungsgruppen L 2b 2, L 2b 3 und
-L 2a 1 bis Gehaltsstufe 13 einschließlich und Leiter der Verwendungsgruppe L 2a 2 bis Gehaltsstufe 10 einschließlich, Lehrer der Verwendungsgruppe L 1 bis Gehaltsstufe 12 einschließlich und Lehrer der Verwendungsgruppe L PA bis Gehaltsstufe 11 einschließlich, ausgenommen die Leiter der Verwendungsgruppen L 1 und L PA,
-  - f) Beamte des Schulaufsichtsdienstes der VerwendungsgruppeS 2 bis Gehaltsstufe 2 einschließlich,
-  - g) Wachebeamte der Verwendungsgruppen W 2 und W 3 ab der Gehaltsstufe 2 der Dienstklasse IV, der Verwendungsgruppe W 1 der Dienstklassen IV und V und der Dienstklasse VI bis Gehaltsstufe 5 einschließlich,
-  - h) Berufsoffiziere der Verwendungsgruppe H 2 der Dienstklassen IV und V, der Verwendungsgruppe H 1 der Dienstklassen III bis V sowie der Verwendungsgruppen H 1 und H 2 der Dienstklasse VI bis Gehaltsstufe 5 einschließlich,
-  - i) Beamte der Post- und Telegraphenverwaltung der Verwendungsgruppen PT 6 und PT 5 ab Gehaltsstufe 13, der Verwendungsgruppe PT 4 ab Gehaltsstufe 8, der Verwendungsgruppe PT 3 in den Gehaltsstufen 8 bis 17 (erstes und zweites Jahr) einschließlich, in der Verwendungsgruppe PT 2 (ohne Hochschulbildung) in den Gehaltsstufen 8 bis 15 einschließlich und der Verwendungsgruppen PT 2 (mit Hochschulbildung) und PT 1 bis Gehaltsstufe 10 einschließlich,
-  - j) Beamte des Krankenpflegedienstes der Verwendungsgruppe K 6 ab
-Gehaltsstufe 17, der Verwendungsgruppen K 5, K 4 und K 3 ab
-Gehaltsstufe 13, der Verwendungsgruppen K 2 und K 1 in den Gehaltsstufen 8 bis 17 einschließlich,
+  - a) Beamte des Allgemeinen Verwaltungsdienstes
+    - aa) der Verwendungsgruppe A 5 der Funktionsgruppe 2 ab der Gehaltsstufe 18,
+    - bb) der Verwendungsgruppe A 4 ab der Gehaltsstufe 18,
+    - cc) der Verwendungsgruppe A 3 ab der Gehaltsstufe 13,
+    - dd) der Verwendungsgruppe A 2 der Grundlaufbahn und der Funktionsgruppen 1 und 2 in den Gehaltsstufen 8 bis 17,
+    - ee) der Verwendungsgruppe A 2 der Funktionsgruppen 3 bis 8 in den Gehaltsstufen 8 bis 15,
+    - ff) der Verwendungsgruppe A 1 der Grundlaufbahn und der Funktionsgruppen 1 bis 6 bis Gehaltsstufe 10,
+    - b) aa) Richteramtsanwärter,
+    - bb) Richter und Staatsanwälte der Gehaltsstufen 1 bis 9 der Gehaltsgruppe I, soweit nicht eine Einreihung in eine höhere Gebührenstufe in Betracht kommt,
+  - c) Universitäts(Hochschul)assistenten bis Gehaltsstufe 10,
+  - d) Lehrer
+    - aa) der Verwendungsgruppe L 3 ab der Gehaltsstufe 12,
+    - bb) der Verwendungsgruppe L 2b 1 ab der Gehaltsstufe 8,
+    - cc) der Verwendungsgruppen L 2b 2, L 2b 3 und L 2a 1 ab der Gehaltsstufe 6,
+    - dd) der Verwendungsgruppe L 2a 2 ab der Gehaltsstufe 5,
+    - ee) der Verwendungsgruppe L 1 bis Gehaltsstufe 12,
+    - ff) der Verwendungsgruppe L PA bis Gehaltsstufe 11,
+  - e) Leiter
+    - aa) der Verwendungsgruppen L 2b 2, L 2b 3 und L 2a 1 bis Gehaltsstufe 13,
+    - bb) der Verwendungsgruppe L 2a 2 bis Gehaltsstufe 10,
+  - f) Beamte des Schulaufsichtsdienstes der VerwendungsgruppeS 2 bis Gehaltsstufe 2,
+  - g) Beamte des Exekutivdienstes
+    - aa) der Verwendungsgruppen E 2a und E 2b ab der Gehaltsstufe 13,
+    - bb) der Verwendungsgruppe E 1 der Grundlaufbahn und der Funktionsgruppen 1 und 2 in den Gehaltsstufen 8 bis 17,
+    - cc) der Verwendungsgruppe E 1 der Funktionsgruppen 3 bis 11 in den Gehaltsstufen 8 bis 15,
+  - h) Militärpersonen
+    - aa) der Verwendungsgruppen M BUO 2 und M ZUO 2 der Funktionsgruppe 2 ab der Gehaltsstufe 18,
+    - bb) der Verwendungsgruppen M BUO 1 und M ZUO 1 ab der Gehaltsstufe 13,
+    - cc) der Verwendungsgruppen M BO 2 und M ZO 2 der Grundlaufbahn und der Funktionsgruppen 1 und 2 in den Gehaltsstufen 8 bis 17,
+    - dd) der Verwendungsgruppen M BO 2 und M ZO 2 der Funktionsgruppen 3 bis 9 in den Gehaltsstufen 8 bis 15,
+    - ee) der Verwendungsgruppen M BO 1 und M ZO 1 bis Gehaltsstufe 10,
+  - i) Beamte der Post- und Telegraphenverwaltung
+    - aa) der Verwendungsgruppen PT 6 und PT 5 ab der Gehaltsstufe 13,
+    - bb) der Verwendungsgruppe PT 4 ab der Gehaltsstufe 8,
+    - cc) der Verwendungsgruppe PT 3 in den Gehaltsstufen 8 bis 17 (erstes und zweites Jahr),
+    - dd) in der Verwendungsgruppe PT 2 (ohne Hochschulbildung) in den Gehaltsstufen 8 bis 15,
+    - ee) der Verwendungsgruppen PT 2 (mit Hochschulbildung) und PT 1 bis Gehaltsstufe 10,
+  - j) Beamte des Krankenpflegedienstes
+    - aa) der Verwendungsgruppe K 6 ab der Gehaltsstufe 17,
+    - bb) der Verwendungsgruppen K 5, K 4 und K 3 ab der Gehaltsstufe 13,
+    - cc) der Verwendungsgruppen K 2 und K 1 in den Gehaltsstufen 8 bis 17,
+  - k) Beamte der Allgemeinen Verwaltung
+    - aa) der Verwendungsgruppen D, C und B der Dienstklassen IV und V,
+    - bb) der Verwendungsgruppe A der Dienstklassen III bis V,
+    - cc) der Dienstklasse VI bis Gehaltsstufe 5,
+  - l) Beamte in handwerklicher Verwendung der Dienstklasse IV,
+  - m) Wachebeamte
+    - aa) der Verwendungsgruppe W 2 der Dienstklassen IV und V,
+    - bb) der Verwendungsgruppe W 1 der Dienstklassen IV und V und der Dienstklasse VI bis Gehaltsstufe 5,
+  - n) Berufsoffiziere
+    - aa) der Verwendungsgruppe H 2 der Dienstklassen IV und V,
+    - bb) der Verwendungsgruppe H 1 der Dienstklassen III bis V,
+    - cc) der Verwendungsgruppen H 1 und H 2 der Dienstklasse VI bis Gehaltsstufe 5,
 - 3. in die Gebührenstufe 2b:
-  - a) Beamte der Allgemeinen Verwaltung der Dienstklasse VI ab der Gehaltsstufe 6 und der Dienstklasse VII bis Gehaltsstufe 6 einschließlich,
-  - b) Richter und Staatsanwälte der Gehaltsstufen 10 bis 13 der Gehaltsgruppe I, soweit nicht eine Einreihung in eine höhere Gebührenstufe in Betracht kommt; Vizepräsidenten eines Gerichtshofes erster Instanz bis zur Gehaltsstufe 11 der Gehaltsgruppe I; Richter beim Oberlandesgericht bis zur Gehaltsstufe 11 der Gehaltsgruppe II; Stellvertreter des Leiters der Oberstaatsanwaltschaft bis zur Gehaltsstufe 11 der Gehaltsgruppe II,
-  - c) Universitäts(Hochschul)assistenten ab der Gehaltsstufe 11 und Außerordentliche Universitätsprofessoren bis Gehaltsstufe 9 einschließlich,
-  - d) Leiter der Verwendungsgruppen L 2b 2, L 2b 3 und L 2a 1 ab der Gehaltsstufe 14 und Leiter der Verwendungsgruppe L 2a 2 ab der Gehaltsstufe 11, Lehrer der Verwendungsgruppe L 1 ab der Gehaltsstufe 13 und Lehrer der Verwendungsgruppe L PA ab der Gehaltsstufe 12, Leiter der Verwendungsgruppe L 1 bis Gehaltsstufe 17 einschließlich und Leiter der Verwendungsgruppe L PA bis Gehaltsstufe 14 einschließlich,
-  - e) Beamte des Schulaufsichtsdienstes der VerwendungsgruppeS 2 in den Gehaltsstufen 3 bis 8 (erstes Jahr) einschließlich und der VerwendungsgruppeS 1 bis Gehaltsstufe 3 einschließlich,
-  - f) Wachebeamte der Verwendungsgruppe W 1 der Dienstklasse VI ab der Gehaltsstufe 6 und der Dienstklasse VII bis Gehaltsstufe 6 einschließlich,
-  - g) Berufsoffiziere der Dienstklasse VI ab der Gehaltsstufe 6 und der Dienstklasse VII bis Gehaltsstufe 6 einschließlich,
-  - h) Beamte der Post- und Telegraphenverwaltung der Verwendungsgruppe PT 3 ab Gehaltsstufe 17 (drittes Jahr), der Verwendungsgruppe PT 2 (ohne Hochschulbildung) in den Gehaltsstufen 16 und 17 und in der außerordentlichen Vorrückung (erstes bis drittes Jahr) und der Verwendungsgruppen PT 2 (mit Hochschulbildung) und PT 1 in den Gehaltsstufen 11 und 12,
-  - i) Beamte des Krankenpflegedienstes der Verwendungsgruppen K 2 und K 1 ab Gehaltsstufe 18,
+  - a) Beamte des Allgemeinen Verwaltungsdienstes
+    - aa) der Verwendungsgruppe A 2 der Grundlaufbahn und der Funktionsgruppen 1 und 2 ab der Gehaltsstufe 18,
+    - bb) der Verwendungsgruppe A 2 der Funktionsgruppen 3 bis 8 in den Gehaltsstufen 16 bis 19 (erstes bis viertes Jahr),
+    - cc) der Verwendungsgruppe A 1 der Grundlaufbahn und der Funktionsgruppe 1 in den Gehaltsstufen 11 bis 16 und der Funktionsgruppen 2 bis 6 in den Gehaltsstufen 11 und 12,
+    - b) aa) Richter und Staatsanwälte der Gehaltsstufen 10 bis 13 der Gehaltsgruppe I, soweit nicht eine Einreihung in eine höhere Gebührenstufe in Betracht kommt,
+    - bb) Vizepräsidenten eines Gerichtshofes erster Instanz bis zur Gehaltsstufe 11 der Gehaltsgruppe I,
+    - cc) Richter beim Oberlandesgericht bis zur Gehaltsstufe 11 der Gehaltsgruppe II,
+    - dd) Stellvertreter des Leiters der Oberstaatsanwaltschaft bis zur Gehaltsstufe 11 der Gehaltsgruppe II,
+  - c) Universitäts(Hochschul)assistenten ab der Gehaltsstufe 11 und Außerordentliche Universitätsprofessoren bis Gehaltsstufe 9,
+  - d) Lehrer
+    - aa) der Verwendungsgruppe L 1 ab der Gehaltsstufe 13
+    - bb) der Verwendungsgruppe L PA ab der Gehaltsstufe 12,
+  - e) Leiter
+    - aa) der Verwendungsgruppen L 2b 2, L 2b 3 und L 2a 1 ab der Gehaltsstufe 14,
+    - bb) der Verwendungsgruppe L 2a 2 ab der Gehaltsstufe 11,
+    - cc) der Verwendungsgruppe L 1 bis Gehaltsstufe 17,
+    - dd) der Verwendungsgruppe L PA bis Gehaltsstufe 14,
+  - f) Beamte des Schulaufsichtsdienstes
+    - aa) der VerwendungsgruppeS 2 in den Gehaltsstufen 3 bis 8 (erstes Jahr),
+    - bb) der VerwendungsgruppeS 1 bis Gehaltsstufe 3,
+  - g) Beamte des Exekutivdienstes
+    - aa) der Verwendungsgruppe E 1 der Grundlaufbahn und der Funktionsgruppen 1 und 2 ab der Gehaltsstufe 18,
+    - bb) der Verwendungsgruppe E 1 der Funktionsgruppen 3 bis 8 in den Gehaltsstufen 16 bis 19 (erstes bis viertes Jahr),
+    - cc) der Verwendungsgruppe E 1 der Funktionsgruppen 9 bis 11 der Gehaltsstufen 16 bis 18,
+  - h) Militärpersonen
+    - aa) der Verwendungsgruppen M BO 2 und M ZO 2 der Grundlaufbahn und der Funktionsgruppen 1 und 2 ab der Gehaltsstufe 18, der Funktionsgruppen 3 bis 8 in den Gehaltsstufen 16 bis 19 (erstes bis viertes Jahr), der Funktionsgruppe 9 in den Gehaltsstufen 16 bis 18,
+    - bb) der Verwendungsgruppen M BO 1 und M ZO 1 der Grundlaufbahn und der Funktionsgruppe 1 in den Gehaltsstufen 11 bis 16 und der Funktionsgruppen 2 bis 7 in den Gehaltsstufen 11 und 12,
+  - i) Beamte der Post- und Telegraphenverwaltung
+    - aa) der Verwendungsgruppe PT 3 ab der Gehaltsstufe 17 (drittes Jahr),
+    - bb) der Verwendungsgruppe PT 2 (ohne Hochschulbildung) in den Gehaltsstufen 16 und 17 und in der außerordentlichen Vorrückung (erstes bis drittes Jahr),
+    - cc) der Verwendungsgruppen PT 2 (mit Hochschulbildung) und PT 1 in den Gehaltsstufen 11 und 12,
+  - j) Beamte des Krankenpflegedienstes der Verwendungsgruppen K 2 und K 1 ab der Gehaltsstufe 18,
+  - k) Beamte der Allgemeinen Verwaltung der Dienstklasse VI ab der Gehaltsstufe 6 und der Dienstklasse VII bis Gehaltsstufe 6,
+  - l) Wachebeamte der Verwendungsgruppe W 1 der Dienstklasse VI ab der Gehaltsstufe 6 und der Dienstklasse VII bis Gehaltsstufe 6,
+  - m) Berufsoffiziere der Dienstklasse VI ab der Gehaltsstufe 6 und der Dienstklasse VII bis Gehaltsstufe 6,
 - 4. in die Gebührenstufe 3:
-  - a) Beamte der Allgemeinen Verwaltung der Dienstklasse VII ab der Gehaltsstufe 7 und der Dienstklassen VIII und IX,
-  - b) Richter und Staatsanwälte ab der Gehaltsstufe 14 der Gehaltsgruppe I; Präsidenten eines Gerichtshofes erster Instanz; Vizepräsidenten eines Gerichtshofes erster Instanz ab der Gehaltsstufe 12 der Gehaltsgruppe I; Leiter der Staatsanwaltschaft; Richter und Staatsanwälte der Gehaltsgruppen
-II und III und mit festen Bezügen, soweit sie nicht unter die Gebührenstufe 2b fallen,
+  - a) Beamte des Allgemeinen Verwaltungsdienstes
+    - aa) der Verwendungsgruppe A 2 der Funktionsgruppen 3 bis 8 ab der Gehaltsstufe 19 (fünftes Jahr),
+    - bb) der Verwendungsgruppe A 1 der Grundlaufbahn und der Funktionsgruppe 1 ab der Gehaltsstufe 17,
+    - cc) der Verwendungsgruppe A 1 der Funktionsgruppen 2 bis 6 ab der Gehaltsstufe 13 und der Funktionsgruppen 7, 8 und 9,
+    - b) aa) Richter und Staatsanwälte ab der Gehaltsstufe 14 der Gehaltsgruppe I,
+    - bb) Präsidenten eines Gerichtshofes erster Instanz,
+    - cc) Vizepräsidenten eines Gerichtshofes erster Instanz ab der Gehaltsstufe 12 der Gehaltsgruppe I,
+    - dd) Leiter der Staatsanwaltschaft,
+    - ee) Richter und Staatsanwälte der Gehaltsgruppen II und III und mit festen Bezügen, soweit sie nicht unter die Gebührenstufe 2b fallen,
   - c) Außerordentliche Universitätsprofessoren ab der Gehaltsstufe 10 und Ordentliche Universitäts(Hochschul)professoren,
-  - d) Leiter der Verwendungsgruppe L 1 ab der Gehaltsstufe 18 und Leiter der Verwendungsgruppe L PA ab der Gehaltsstufe 15,
-  - e) Beamte des Schulaufsichtsdienstes der VerwendungsgruppeS 2 ab der Gehaltsstufe 8 (zweites Jahr) und der VerwendungsgruppeS 1 ab der Gehaltsstufe 4,
-  - f) Wachebeamte der Verwendungsgruppe W 1 der Dienstklasse VII ab der Gehaltsstufe 7 und der Dienstklasse VIII,
-  - g) Berufsoffiziere der Dienstklasse VII ab der Gehaltsstufe 7 und der Dienstklassen VIII und IX,
-  - h) Beamte der Post- und Telegraphenverwaltung der Verwendungsgruppe PT 2 (ohne Hochschulbildung) ab der außerordentlichen Vorrückung (viertes Jahr) und der Verwendungsgruppen PT 2 (mit Hochschulbildung) und PT 1 ab Gehaltsstufe 13.
-(2) Für die Einreihung in die Gebührenstufen ist die Besoldungsgruppe, Verwendungsgruppe, Dienstklasse, Gehaltsgruppe und Gehaltsstufe maßgebend, der der Beamte zur Zeit der Dienstreise, Dienstzuteilung, Dienstverrichtung im Dienstort oder Übersiedlung angehört.
+  - d) Leiter
+    - aa) der Verwendungsgruppe L 1 ab der Gehaltsstufe 18,
+    - bb) der Verwendungsgruppe L PA ab der Gehaltsstufe 15,
+  - e) Beamte des Schulaufsichtsdienstes
+    - aa) der VerwendungsgruppeS 2 ab der Gehaltsstufe 8 (zweites Jahr),
+    - bb) der VerwendungsgruppeS 1 ab der Gehaltsstufe 4,
+  - f) Beamte des Exekutivdienstes der Verwendungsgruppe E 1
+    - aa) der Funktionsgruppen 3 bis 8 ab der Gehaltsstufe 19 (fünftes Jahr) und
+    - bb) der Funktionsgruppen 9 bis 11 in der Gehaltsstufe 19,
+  - g) Militärpersonen
+    - aa) der Verwendungsgruppen M BO 2 und M ZO 2 der Funktionsgruppen 3 bis 8 ab der Gehaltsstufe 19 (fünftes Jahr) und der Funktionsgruppe 9 in der Gehaltsstufe 19,
+    - bb) der Verwendungsgruppen M BO 1 und M ZO 1 der Grundlaufbahn und der Funktionsgruppe 1 ab der Gehaltsstufe 17,
+    - cc) der Verwendungsgruppen M BO 1 und M ZO 1 der Funktionsgruppen 2 bis 7 ab der Gehaltsstufe 13 und der Funktionsgruppen 8 und 9,
+  - h) Beamte der Post- und Telegraphenverwaltung
+    - aa) der Verwendungsgruppe PT 2 (ohne Hochschulbildung) ab der außerordentlichen Vorrückung (viertes Jahr)
+    - bb) der Verwendungsgruppen PT 2 (mit Hochschulbildung) und PT 1 ab der Gehaltsstufe 13,
+  - i) Beamte der Allgemeinen Verwaltung der Dienstklasse VII ab der Gehaltsstufe 7 und der Dienstklassen VIII und IX,
+  - j) Wachebeamte der Verwendungsgruppe W 1 der Dienstklasse VII ab der Gehaltsstufe 7 und der Dienstklasse VIII,
+  - k) Berufsoffiziere der Dienstklasse VII ab der Gehaltsstufe 7 und der Dienstklassen VIII und IX.
+(2) Für die Einreihung in die Gebührenstufen sind die Besoldungsgruppe, Verwendungsgruppe, Funktionsgruppe, Gehaltsgruppe, Dienstklasse und Gehaltsstufe maßgebend, denen der Beamte zur Zeit der Dienstreise, Dienstzuteilung, Dienstverrichtung im Dienstort oder Übersiedlung angehört.
 (3) Lehrer, denen eine Dienstzulage nach §71 oder nach §71a des Gehaltsgesetzes1956 gebührt, sind in die Gebührenstufe einzureihen, in die sie im Falle ihrer Ernennung zum Beamten des Schulaufsichtsdienstes der entsprechenden Verwendungsgruppe einzureihen wären.
 
 ## § 4
@@ -280,7 +383,7 @@ In den Fällen der Z 1 und 2 tritt an die Stelle der Nächtigungsgebühr die Rei
 ## § 19
 <!-- {"label":"§ 19","id":"NOR12110237","since":"1995-01-01","amended_by":"BGBl. Nr. 43/1995"} -->
 
-§19. Bei Dienstreisen eines Beamten in seinen Wohnort oder eines dienstzugeteilten Beamten in seinen Dienstort oder Wohnort gelten für die Zeit des Aufenthaltes im Dienst(Wohn)ort die Bestimmungen über Dienstverrichtungen im Dienstort; hiebei gilt für Dienstverrichtungen im Wohnort die Wohnung als Dienststelle. Für die Reisebewegung vom Dienstort oder vom Dienstzuteilungsort in den Wohnort besteht kein Anspruch auf Reisekostenvergütung. Allfällige Mehraufwendungen für Fahrtkosten gegenüber der täglichen Heimreise sind gegen Nachweis zu ersetzen.
+§ 19. Bei Dienstreisen eines Beamten in seinen Wohnort oder eines dienstzugeteilten Beamten in seinen Dienstort oder Wohnort gelten für die Zeit des Aufenthaltes im Dienst(Wohn)ort die Bestimmungen über Dienstverrichtungen im Dienstort; hiebei gilt für Dienstverrichtungen im Wohnort die Wohnung als Dienststelle. Für Reisebewegungen zwischen dem Dienst(zuteilungs)ort und dem Wohnort besteht kein Anspruch auf Reisekostenvergütung. Allfällige Mehraufwendungen für Fahrtkosten gegenüber dem Aufwand für die tägliche Fahrt zum und vom Dienst(zuteilungs)ort sind gegen Nachweis zu ersetzen.
 
 ## § 20
 <!-- {"label":"§ 20","id":"NOR12093285","since":"1956-02-01","amended_by":"BGBl. Nr. 54/1956"} -->
@@ -715,8 +818,8 @@ auszugehen ist. Ein tatsächlicher Mehraufwand für die Nächtigung ist darüber
 ## § 51
 <!-- {"label":"§ 51","id":"NOR12110238","since":"1995-01-01","amended_by":"BGBl. Nr. 43/1995"} -->
 
-Spielbankaufsicht
-§51. Die Tagesgebühr der mit der Spielbankaufsicht betrauten Beamten der Dienststelle für Staatslotterie kann im Einvernehmen mit dem Bundeskanzleramt abweichend von den Bestimmungen des §13 geregelt werden.
+**Spielbankenaufsicht**
+§ 51. Die Tagesgebühr der mit der Spielbankenaufsicht betrauten Beamten kann vom Bundesminister für Finanzen abweichend von den Ansätzen des § 13 festgesetzt werden. Bei der Festsetzung der Tagesgebühr ist der Mehraufwand maßgebend, der dem Beamten in Ausübung des Dienstes oder aus Anlaß der Ausübung des Dienstes notwendigerweise entsteht.
 
 ## § 52
 <!-- {"label":"§ 52","id":"NOR12093305","since":"1956-02-01","amended_by":"BGBl. Nr. 54/1956"} -->
