@@ -26,25 +26,24 @@ language_status: "official"
 (2) Unter dem Begriff „Nutztiere, die zur Nahrungsmittelproduktion gehalten, gemästet oder gezüchtet werden“ ist frei lebendes Wild eingeschlossen.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR40016915","since":"2001-03-07","amended_by":"BGBl. I Nr. 22/2001"} -->
+<!-- {"label":"§ 3","id":"NOR40019341","since":"2001-07-11","amended_by":"BGBl. I Nr. 74/2001"} -->
 
 **Verbot der Verfütterung von verarbeiteten tierischen Proteinen**
 § 3. (1) Die Verfütterung von verarbeiteten tierischen Proteinen an Nutztiere, die zur Nahrungsmittelproduktion gehalten, gemästet oder gezüchtet werden, ist verboten.
 (2) Das Verbot gemäß Absatz 1 gilt nicht für die Verfütterung von
-- 1. Fischmehl in der Ernährung für andere Tiere als Wiederkäuer gemäß den Bedingungen, die in der Entscheidung der Kommission 2001/9/EG (ABl. Nr. L 2 vom 5. Jänner 2001, S 32) festgelegt sind,
+- 1. Fischmehl in der Ernährung für andere Tiere als Wiederkäuer gemäß den Bedingungen, die in der Entscheidung der Kommission 2001/9/EG (ABl. Nr. L 2 vom 5. Jänner 2001, S 32 in der Fassung ABl. Nr. L 58 vom 28. Februar 2001, S 43) festgelegt sind,
 - 2. Gelatine von anderen Tieren als Wiederkäuern zur Umhüllung von Zusatzstoffen im Sinne der Richtlinie 70/524/EWG,
-- 3. Dicalciumphosphaten und hydrolysierten Proteinen in der Ernährung für andere Tiere als Wiederkäuer gemäß den Bedingungen, die in der Entscheidung der Kommission 2001/9/EG (ABl. Nr. L 2 vom 5. Jänner 2001, S 32) festgelegt sind,
+- 3. Dicalciumphosphaten und hydrolysierten Proteinen in der Ernährung für andere Tiere als Wiederkäuer gemäß den Bedingungen, die in der Entscheidung der Kommission 2001/9/EG (ABl. Nr. L 2 vom 5. Jänner 2001, S 32 in der Fassung ABl. Nr. L 58 vom 28. Februar 2001, S 43) festgelegt sind,
 - 4. Milch und Milchprodukten an Nutztiere, die zur Nahrungsmittelproduktion gehalten, gemästet oder gezüchtet werden,
 - 5. zum menschlichen Verzehr geeignetem tierischem Fett in der Ernährung für andere Tiere als Wiederkäuer und als Bestandteil von Zusatzstoffzubereitungen.
 
 ## § 4
-<!-- {"label":"§ 4","id":"NOR40016917","since":"2001-03-07","amended_by":"BGBl. I Nr. 22/2001"} -->
+<!-- {"label":"§ 4","id":"NOR40019342","since":"2001-07-11","amended_by":"BGBl. I Nr. 74/2001"} -->
 
-**Herstellung und In-Verkehr-Bringen von verarbeiteten tierischen**
-**Proteinen**
+**Herstellung und In-Verkehr-Bringen von verarbeiteten tierischen Proteinen**
 § 4. (1) Das In-Verkehr-Bringen, der Handel, die Einfuhr aus Drittländern und die Ausfuhr in Drittländer von verarbeiteten tierischen Proteinen, die zur Verfütterung an Nutztiere, die zur Nahrungsmittelproduktion gehalten, gemästet oder gezüchtet werden, einschließlich Wild, bestimmt sind, ist verboten.
-(2) Das in Abs. 1 festgelegte Verbot gilt nicht für Produkte gemäß § 3 Abs. 2. Für das Inverkehrbringen, den Handel, die Einfuhr aus Drittländern und die Ausfuhr in Drittländer von diesen Produkten sowie von verarbeiteten tierischen Proteinen, die nicht zur Verfütterung an Nutztiere bestimmt sind, ist die Entscheidung der Kommission 2001/9/EG (ABl. Nr. L 2 vom 5. Jänner 2001, S 32) anzuwenden.
-(3) Futtermittel, die verarbeitete tierische Proteine - ausgenommen Fischmehl, Dicalciumphosphat und hydrolysierte Proteine -
+(2) Das in Abs. 1 festgelegte Verbot gilt nicht für Produkte gemäß § 3 Abs. 2. Für das Inverkehrbringen, den Handel, die Einfuhr aus Drittländern und die Ausfuhr in Drittländer von diesen Produkten sowie von verarbeiteten tierischen Proteinen, die nicht zur Verfütterung an Nutztiere bestimmt sind, ist die Entscheidung der Kommission 2001/9/EG (ABl. Nr. L 2 vom 5. Jänner 2001, S 32 in der Fassung ABl. Nr. L 58 vom 28. Februar 2001, S 43) anzuwenden.
+(3) Futtermittel, die verarbeitete tierische Proteine – ausgenommen Fischmehl, Dicalciumphosphat und hydrolysierte Proteine -
 enthalten und für Tiere bestimmt sind, die nicht zur Nahrungsmittelproduktion gehalten, gemästet oder gezüchtet werden, dürfen nur in Produktionsanlagen hergestellt werden, die ausschließlich Futtermittel für diese Tiere erzeugen.
 (4) Der Verwendungszweck von verarbeiteten tierischen Proteinen ist beim Inverkehrbringen, beim Handel, bei der Einfuhr aus Drittländern und bei der Ausfuhr in Drittländer zu deklarieren.
 (5) Nicht deklarierte verarbeitete tierische Proteine gelten als vom Verbot des Abs. 1 erfasst.
@@ -84,10 +83,11 @@ Ergänzungen zu und Abweichungen von Bestimmungen dieses Bundesgesetzes sowie an
 begeht, sofern die Tat nicht den Tatbestand einer in die Zuständigkeit der Gerichte fallenden strafbaren Handlung bildet, eine Verwaltungsübertretung und ist von der Bezirksverwaltungsbehörde im Falle der Z 1 mit einer Geldstrafe bis zu 60 000 S und im Falle der Z 2, 3 und 4 mit einer Geldstrafe bis zu 100 000 S zu bestrafen. Der Versuch ist strafbar.
 
 ## § 9
-<!-- {"label":"§ 9","id":"NOR40014578","since":"2001-01-01"} -->
+<!-- {"label":"§ 9","id":"NOR40019344","since":"2001-07-11","amended_by":"BGBl. I Nr. 74/2001"} -->
 
 **Zeitlicher Geltungsbereich**
-§ 9. Dieses Bundesgesetz tritt am 1. Jänner 2001 in Kraft und am 30. Juni 2001 außer Kraft.
+§ 9. (1) Dieses Bundesgesetz tritt am 1. Jänner 2001 in Kraft.
+(2) § 8 in der Fassung des Bundesgesetzes BGBl. I Nr. 74/2001 tritt am 1. Jänner 2002 in Kraft.
 
 ## § 10
 <!-- {"label":"§ 10","id":"NOR40016923","since":"2001-03-07","amended_by":"BGBl. I Nr. 22/2001"} -->
