@@ -12,6 +12,14 @@ language_status: "official"
 
 # Bundeslehrer-Lehrverpflichtungsgesetz
 
+## § 1
+<!-- {"label":"§ 1","id":"NOR12095170","since":"1982-02-01","amended_by":"BGBl. Nr. 567/1981"} -->
+
+Anwendungsbereich
+§ 1. (1) Dieses Bundesgesetz findet auf die in einem öffentlich-rechtlichen Dienstverhältnis zum Bund stehenden Lehrer (Bundeslehrer) an Schulen, mit Ausnahme der Hochschulen, Kunsthochschulen und der Akademie der bildenden Künste, sowie an Schülerheimen Anwendung.
+(2) Die Bestimmungen dieses Bundesgesetzes sind ferner über die im Abs. 1 genannten Bundeslehrer hinaus auf Personen anzuwenden, die an den unter Abs. 1 fallenden Schulen im Unterricht verwendet werden.
+(3) Dieses Bundesgesetz findet überdies auf die in einem öffentlich-rechtlichen Dienstverhältnis zum Bund stehenden Lehrer (Bundeslehrer), die an Schulen im Ausland - mit Ausnahme der Hochschulen - sowie an Schülerheimen im Ausland verwendet werden, Anwendung.
+
 ## § 5
 <!-- {"label":"§ 5","id":"NOR12095174","since":"1964-09-01"} -->
 
@@ -21,6 +29,36 @@ language_status: "official"
 <!-- {"label":"§ 6","id":"NOR12095175","since":"1964-09-01"} -->
 
 § 6. Soweit für einzelne Unterrichtsgegenstände lehrplanmäßig nicht die Erteilung wöchentlicher Unterrichtsstunden (Wochenstunden), sondern nur die Abhaltung von Exkursionen oder tageweisen Lehrveranstaltungen vorgesehen ist, hat das zuständige Bundesministerium im Einvernehmen mit dem Bundeskanzleramt und dem Bundesministerium für Finanzen unter Bedachtnahme auf die Inanspruchnahme des Lehrers bei diesen Lehrveranstaltungen das Ausmaß der Anrechnung auf die Lehrverpflichtung allgemein durch Verordnung oder im Einzelfall zu bestimmen.
+
+## § 7
+<!-- {"label":"§ 7","id":"NOR12095176","since":"1982-02-01","amended_by":"BGBl. Nr. 567/1981"} -->
+
+§ 7. (1) Soweit Unterrichtsgegenstände in den Bestimmungen des § 2 nicht erfaßt sind oder Unterrichtsgegenstände neu eingeführt werden, hat das zuständige Bundesministerium im Einvernehmen mit dem Bundeskanzleramt und dem Bundesministerium für Finanzen das Ausmaß der Lehrverpflichtung für die Unterrichtsgegenstände nach Maßgabe der Belastung des Lehrers im Vergleich zu den im § 2 Abs. 1 genannten Unterrichtsgegenständen durch Verordnung festzusetzen.
+(2) Bei Verordnungen gemäß Abs. 1 kann von einer Kundmachung im Bundesgesetzblatt abgesehen werden, wenn Unterrichtsgegenstände im Rahmen von Schulversuchen oder Organisationsstatuten (§ 14 Abs. 2 des Privatschulgesetzes, BGBl. Nr. 244/1962) nur an einzelenen Schulen geführt werden oder von Landesschulräten im Rahmen zusätzlicher Lehrplanbestimmungen (§ 6 Abs. 1 des Schulorganisationsgesetzes, BGBl. Nr. 242/1962) vorgesehen werden. In diesem Fall sind solche Verordnungen durch Anschlag in der betreffenden Schule kundzumachen. Sie treten, soweit darin nicht anderes bestimmt ist, mit Ablauf des Tages des Anschlages in der Schule in Kraft. Eine Abschrift einer solchen Verordnung ist, sofern die Schule einem Landesschulrat untersteht, überdies im betreffenden Landesschulrat zur Einsicht aufzulegen.
+(3) Die Einreihung des Unterrichtsgegenstandes "Aktuelle Fachgebiete" an berufsbildenden Lehranstalten sowie die Einreihung der Freigegenstände (Vorlesungen und Seminare) und unverbindlichen Übungen an Pädagogischen Akademien in eine der Lehrverpflichtungsgruppen I bis VI hat im Einzelfall durch das zuständige Bundesministerium nach Maßgabe der Belastung des Lehrers im Vergleich zu den im § 2 Abs. 1 geregelten Unterrichtsgegenständen zu erfolgen.
+
+## § 8
+<!-- {"label":"§ 8","id":"NOR12095177","since":"1982-02-01","amended_by":"BGBl. Nr. 567/1981"} -->
+
+§ 8. (1) Über das Ausmaß der Lehrverpflichtung hinaus kann ein Lehrer nur aus zwingenden Gründen zu Mehrdienstleistungen bis zu einem Viertel des Ausmaßes seiner Lehrverpflichtung verhalten werden.
+(2) Die Lehrverpflichtung kann auf Ansuchen des Lehrers herabgesetzt werden (Lehrpflichtermäßigung). Eine Lehrpflichtermäßigung ist nur im öffentlichen Interesse - sofern dies unter Bedachtnahme auf die Erfordernisse des Unterrichtes möglich ist - oder aus gesundheitlichen Gründen, die in der Person des Lehrers liegen, zulässig; im letzteren Falle darf die Ermäßigung nicht mehr als die Hälfte des Ausmaßes der Lehrverpflichtung betragen.
+(3) Eine im öffentlichen Interesse gewährte Lehrpflichtermäßigung ist mit einer anteiligen Minderung der Bezüge höchstens bis zum Ausmaß der Vertretungskosten zu verbinden, wenn und soweit der Lehrer aus der Tätigkeit, die zur Lehrpflichtermäßigung Anlaß gab, Einkünfte bezieht; hievon kann vom zuständigen Bundesministerium im Einvernehmen mit dem Bundeskanzleramt und dem Bundesministerium für Finanzen nur aus wichtigen öffentlichen Interessen abgegangen werden. Das Ausmaß der Vertretungskosten ist nach dem Entgelt eines Vertragslehrers der der Verwendungsgruppe des vertretenen Lehrers entsprechenden Entlohnungsgruppe des Entlohnungsschemas II L zu berechnen.
+
+## § 9
+<!-- {"label":"§ 9","id":"NOR12095178","since":"1982-02-01","amended_by":"BGBl. Nr. 567/1981"} -->
+
+Einrechnung von Nebenleistungen
+§ 9. (1) Die mit der Führung der Klassenvorstandsgeschäfte (Ordinariat) verbundene zusätzliche Belastung des Lehrers wird in die Lehrverpflichtung als eine Wochenstunde der Lehrverpflichtungsgruppe II eingerechnet.
+(2) Die Verwaltung einer organisationsmäßig vorgesehenen und tatsächlich bestehenden Lehrmittelsammlung (Kustodiat) sowie folgende von einem Lehrer auftragsgemäß erbrachte Nebenleistungen werden im nachstehenden Ausmaß in die Lehrverpflichtung eingerechnet:
+- a) als eine Wochenstunde der Lehrverpflichtungsgruppe II die in der Anlage 7 angeführten Nebenleistungen;
+- b) als eine Wochenstunde der Lehrverpflichtungsgruppe V die in der Anlage 8 angeführten Nebenleistungen;
+- c) als eine Wochenstunde der Lehrverpflichtungsgruppe VI für Lehrer, die Unterrichtsgegenstände der Lehrverpflichtungsgruppe VI mit mehr als der Hälfte der Lehrverpflichtung dieser Lehrverpflichtungsgruppe unterrichten, die Verwaltung, Vorbereitung (Zurichtung) und Ausgabe des Arbeitsmaterials, soweit dies für den betreffenden Unterrichtsgegenstand vorgesehen und diese Aufgabe nicht von einem anderen Bediensteten zu besorgen ist; unterrichtet der Lehrer solche Unterrichtsgegenstände mit der Hälfte der Lehrverpflichtung dieser Lehrverpflichtungsgruppe oder weniger Wochenstunden, so beträgt die Einrechnung eine halbe Wochenstunde;
+- d) als eine halbe Wochenstunde der Lehrverpflichtungsgruppe III je Klasse der Schule die Tätigkeit des Lehrers, der mit der verwaltungsmäßigen Unterstützung des Direktors betraut ist;
+- e) als eine Wochenstunde der Lehrverpflichtungsgruppe V die Tätigkeit als Sicherheitstechniker an technischen und gewerblichen mitleren und höheren Schulen;
+- f) für Lehrer an allgemeinbildenden Übungsschulen abweichend von lit. a und b als eine Wochenstunde der Lehrverpflichtungsgruppe VI die in der Anlage 9 angeführten Nebenleistungen.
+(3) Inwieweit Nebenleistungen, die vom Lehrer außerhalb der mit dem Unterricht verbundenen Pflichten erbracht werden und durch Abs. 1 und 2 nicht erfaßt sind, in die Lehrerverpflichtung eingerechnet werden, hat das zuständige Bundesministerium im Einvernehmen mit dem Bundeskanzleramt und dem Bundesministerium für Finanzen unter Bedachtnahme auf die daraus erwachsende zusätzliche Belastung des Lehrers im Vergleich zu den in Abs. 1 und 2 angeführten Leistungen allgemein durch Verordnung oder im Einzelfall zu bestimmen.
+(4) Für Lehrer der Verwendungsgruppe L PA finden die Abs. 1 bis 3 keine Anwendung.
+(5) Auf Klassenlehrer an allgemeinbildenden Übungsschulen findet Abs. 1 keine Anwendung.
 
 ## § 11
 <!-- {"label":"§ 11","id":"NOR12095180","since":"1964-09-01"} -->
@@ -45,6 +83,13 @@ language_status: "official"
 <!-- {"label":"§ 14","id":"NOR12095183","since":"1964-09-01"} -->
 
 § 14. Mit der Vollziehung dieses Bundesgesetzes ist, soweit darin nichts anderes bestimmt ist, jedes Bundesministerium, und zwar insoweit betraut, als es oberste Dienstbehörde ist.
+
+## Art. 2
+<!-- {"label":"Art. 2","id":"NOR12161160","since":"1982-02-01"} -->
+
+**Artikel II**
+**(Anm.: aus BGBl. Nr. 567/1981, zu § 7, BGBl. Nr. 244/1965)**
+Artikel II des Bundesgesetzes BGBl. Nr. 399/1975 tritt mit Ablauf des 31. Jänner 1982 außer Kraft. Durch dieses Außerkrafttreten werden die auf Grund dieser Bestimmungen festgesetzten Einreihungen von Unterrichtsgegenständen in Lehrverpflichtungsgruppen in ihrer Rechtswirksamkeit nicht berührt.
 
 ## Anl. 1
 <!-- {"label":"Anl. 1","id":"NOR12095184","since":"1971-09-01","amended_by":"BGBl. Nr. 228/1972"} -->
@@ -295,6 +340,45 @@ Lehrverpflichtungsgruppe I
 - 241. Werkzeugmaschinen mit Konstruktionsübungen an höheren Lehranstalten für Betriebstechnik und an der Bundesfachschule für Technik.
 - 242. Werkzeugmaschinenbau mit Konstruktionsübungen an höheren Lehranstalten für Werkzeug- und Vorrichtungsbau.
 - 243. Werkzeug- und Maschinenkunde an höheren Lehranstalten für Möbelbau (Möbelbau und Innenausbau).
+
+## Anl. 2
+<!-- {"label":"Anl. 2","id":"NOR12095185","since":"1982-02-01","amended_by":"BGBl. Nr. 567/1981"} -->
+
+Anlage 2
+------------
+Lehrverpflichtungsgruppe II
+- 1. Bauzeichnen an Bauhandwerkerschulen für Maurer.
+- 2. Betriebswirtschaftslehre an höheren Lehranstalten für Weberei und Spinnerei, für Wirkerei und Strickerei, für Textilchemie, für Technische Chemie, für Biochemie und Schädlingsbekämpfung und für Gerbereichemie und Ledertechnik.
+- 3. Betriebswirtschaftslehre und Buchführung an höheren land- und forstwirtschaftlichen Lehranstalten, Fachrichtung Landwirtschaftliche Frauenberufe.
+- 4. Bindungslehre an höheren Lehranstalten für Weberei und Spinnerei, für Wirkerei und Strickerei und an Abiturientenlehrgängen für Weberei.
+- 5. Bindungslehre und Dekomposition an Fachschulen für Musterzeichnen, für Textilhandwerk, Fachrichtung Weberei und an Meisterschulen für Textilhandwerk, Fachrichtung Weberei.
+- 6. Buchhaltung, Bilanz- und Steuerlehre an höheren Lehranstalten für wirtschaftliche Frauenberufe.
+- 7. Buchhaltung an der Bundesfachschule für Technik (Sonderform der Handelsschule).
+- 8. Chemie und angewandte Chemie an höheren technischen und gewerblichen Lehranstalten, an gewerblichen, technischen und kunstgewerblichen Fachschulen und an den Sonderformen dieser Schulen, sowie Chemie an höheren land- und forstwirtschaftlichen Lehranstalten, ausgenommen die Fachrichtungen Landtechnik und Landwirtschaftliche Frauenberufe.
+- 9. Chemie und chemische Technologie an höheren Lehranstalten für Holztechnik und an der Bundesfachschule für Technik.
+- 10. Chemie und Materialkunde an Fachschulen für Keramik und Ofenbau und für Gebrauchsgraphik.
+- 11. Darstellende Geometrie, soweit dieser Unterrichtsgegenstand nicht in die Lehrverpflichtunsgruppe I fällt.
+- 12. Dekomposition an höheren Lehranstalten für Wirkerei und Strickerei und an Abiturientenlehrgängen für Weberei.
+- 13. Dekomposition und Warenkunde an höheren Lehranstalten für Weberei und Spinnerei.
+- 14. Deutsch und kaufmännischer Schriftverkehr an der Bundesfachschule für Technik.
+- 15. Forstliche Arbeitslehre II an Bundesförsterschulen.
+- 16. Grundlagen der Technologie der Weberei an höheren Lehranstalten textilkaufmännischer Richtung.
+- 17. Kaufmännische Betriebskunde und Schriftverkehr an höheren Lehranstalten für wirtschaftliche Frauenberufe.
+- 18. Kaufmännischer Schriftverkehr an Handelsakademien und Handelsschulen, an den Sonderformen dieser Schulen und an den vierjährigen höheren Lehranstalten für wirtschaftliche Frauenberufe, sowie an der Bundesfachschule für Technik (Handelsschule und Sonderformen).
+- 19. Kaufmännischer Schriftverkehr, Geschäfts- und Betriebsbuchhaltung an den technisch-kaufmännischen Abiturientenlehrgängen.
+- 20. Kaufmännischer Schriftverkehr in einer lebenden Fremdsprache an Abiturientenlehrgängen an Handelsakademien und an Abiturientenlehrgängen für Berufstätige an Handelsakademien.
+- 21. Kaufmännischer Schriftverkehr und Vertragstechnik an höheren Lehranstalten textilkaufmännischer Richtung.
+- 22. Kaufmännisches Rechnen an Handelsakademien, Handelsschulen und an den Sonderformen dieser Schulen, an höheren Lehranstalten textilkaufmännischer Richtung und an Abiturientenlehrgängen für Weberei sowie an der Bundesfachschule für Technik (Handelsschule und Sonderform).
+- 23. Mathematik, beziehungsweise Mathematik (einschließlich Wirtschaftsmathematik), beziehungsweise Mathematik und Geometrisches Zeichnen, beziehungsweise Mathematik, Geometrisches Zeichnen, soweit diese Unterrichtsgegenstände nicht in die Lehrverpflichtungsgruppe I fallen.
+- 24. Neumustern an höheren Lehranstalten für Weberei und Spinnerei und für Wirkerei und Strickerei.
+- 25. Neumustern und webtechnische Kalkulation an höheren Lehranstalten textilkaufmännischer Richtung.
+- 26. Physik in der siebenten und achten Klasse an naturwissenschaftlichen Realgymnasien und Oberstufenrealgymnasien mit ergänzendem Unterricht in Biologie und Umweltkunde sowie Physik und Chemie, soweit Schularbeiten lehrplanmäßig vorgesehen sind.
+- 27. Physik und angewandte Physik an höheren technischen und gewerblichen Lehranstalten, an gewerblichen, technischen und kunstgewerblichen Fachschulen und an den Sonderformen dieser Schulen, sowie an der Bundesfachschule für Technik.
+- 28. Rechnen an Bundesförsterschulen.
+- 29. Rechnen, Kalkulation und Buchführung an vierjährigen höheren Lehranstalten für wirtschaftliche Frauenberufe.
+- 30. Textilwarenkunde an höheren Lehranstalten für Textilchemie.
+- 31. Wirtschaftliches Rechnen an höheren Lehranstalten für wirtschaftliche Frauenberufe.
+- 32. Wirtschaftsmathematik an Abiturientenlehrgängen an Handelsakademien und Abiturientenlehrgängen für Berufstätige an Handelsakademien.
 
 ## Anl. 3
 <!-- {"label":"Anl. 3","id":"NOR12095186","since":"1971-09-01","amended_by":"BGBl. Nr. 228/1972"} -->
@@ -565,6 +649,187 @@ Lehrverpflichtungsgruppe III
 - 262. Wissenschaftliche Photographie an Fachschulen für Photographie.
 - 263. Wohlfahrtspflege an Familienhelferinnenschulen.
 - 264. Zoologie an höheren land- und forstwirtschaftlichen Lehranstalten und an Bundesförsterschulen.
+
+## Anl. 4
+<!-- {"label":"Anl. 4","id":"NOR12095187","since":"1982-02-01","amended_by":"BGBl. Nr. 567/1981"} -->
+
+Anlage 4
+------------
+Lehrverpflichtungsgruppe IV
+- 1. Akt an Meisterschulen für Bildhauerei und für Malerei.
+- 2. Aktzeichnen an Fachschulen für Musterzeichnen.
+- 3. (Anm.: Aufgehoben durch Art. I Z 15 BGBl. Nr. 567/1981)
+- 4. Entwerfen und Vergrößern an Meisterklassen für Maschinsticker.
+- 5. Entwurf und Werkzeichnen an Fachschulen für gestaltendes Metallhandwerk, für gewerbliche Holz- und Steinbildhauerei, für Tischlerei und Raumgestaltung, für Drechslerei, für Keramik und Ofenbau und für dekorative Gestaltung, an Meisterschulen für gestaltendes Metallhandwerk, für Tischlerei und Raumgestaltung und für Keramik und Ofenbau.
+- 6. Entwurfzeichnen an Fachschulen für Kunststicker und an Meisterschulen für das Malerhandwerk.
+- 7. Entwurf- und Fachzeichnen an höheren Lehranstalten für Wirkerei und Strickerei und an Fachschulen für Maschinstickerei sowie an der Bundesfachschule für Technik.
+- 8. Entwurf- und Modezeichnen an Meisterklassen für Damenkleidermacher, für Herrenkleidermacher, für Wäschewarenerzeuger und für Kunststicker und an Klassen für Modellarbeit im Damenkleidermachen und in der Wäschewarenerzeugung.
+- 9. Entwurf- und Schnittzeichnen an Meisterschulen für Mode.
+- 10. Freihandzeichnen an höheren Lehranstalten für Hochbau, für Holzbau und für Tiefbau, an höheren technischen Lehranstalten für Berufstätige, Fachrichtung Hochbau, an Fachschulen für Steinmetzerei und für Zimmerer und an Bauhandwerkerschulen für Maurer, für Zimmerer und für Steinmetzen.
+- 11. Freihandzeichnen und Schriftpflege an Lehrerbildungsanstalten.
+- 11a. Geometrisches Zeichnen an allgemeinbildenden höheren Schulen und an der Höheren technischen Bundeslehranstalt und Bundes-Handelsschule Wien V.
+- 12. Komposition an Meisterschulen für Malerei.
+- 13. Kopf an Meisterschulen für Malerei.
+- 14. (Anm.: Aufgehoben durch Art. I Z 14 BGBl. Nr. 228/1972)
+- 15. Kunstgeschichte an höheren Lehranstalten für Textilchemie und für Reproduktions- und Drucktechnik und an gewerblichen, technischen und kunstgewerblichen Fachschulen und deren Sonderformen.
+- 16. Kunstgeschichte (Bauformenlehre) an Fachschulen für Zimmerer.
+- 17. Kunstpflege (Zeichnen) an Mittelschulen.
+- 18. (Anm.: Aufgehoben durch Art. I Z 15 BGBl. Nr. 567/1981)
+- 19. (Anm.: Aufgehoben durch Art. I Z 15 BGBl. Nr. 567/1981)
+- 20. (Anm.: Aufgehoben durch Art. I Z 14 BGBl. Nr. 228/1972)
+- 21. Musik an Mittelschulen und an vierjährigen höheren Lehranstalten für wirtschaftliche Frauenberufe.
+- 22. (Anm.: Aufgehoben durch Art. I Z 15 BGBl. Nr. 567/1981)
+- 23. Musiklehre und Gesang an Lehrerbildungsanstalten.
+- 24. Musische Unterrichtsgegenstände an Lehranstalten für gehobene Sozialberufe.
+- 25. Naturzeichnen an Meisterschulen für Malerei.
+- 26. Werkerziehung an allgemeinbildenden höheren Schulen und an Bildungsanstalten für Arbeitslehrerinnen, für Kindergärtnerinnen und für Erzieher.
+
+## Anl. 4a
+<!-- {"label":"Anl. 4a","id":"NOR12095188","since":"1982-02-01","amended_by":"BGBl. Nr. 567/1981"} -->
+
+Anlage 4a
+-------------
+Lehrverpflichtungsgruppe IVa
+- 1. Bildnerische Erziehung an Bildungsanstalten für Arbeitslehrerinnen, für Kindergärtnerinnen und für Erzieher, an höheren Schulen und an Akademien für Sozialarbeit.
+- 2. Leibeserziehung.
+- 3. Leibesübungen.
+- 4. Musikerziehung an Akademien für Sozialarbeit, an Bildungsanstalten für Arbeitslehrerinnen, für Kindergärtnerinnen und für Erzieher, an allgemeinbildenden höheren Schulen und an Höheren Lehranstalten für wirtschaftliche Frauenberufe.
+
+## Anl. 4b
+<!-- {"label":"Anl. 4b","id":"NOR12095189","since":"1982-02-01","amended_by":"BGBl. Nr. 567/1981"} -->
+
+**Anlage 4b**
+**Lehrverpflichtungsgruppe IVb**
+- 1. Bildnerische Erziehung in der siebenten und achten Klasse an Gymnasien, Realgymnasien und Oberstufenrealgymnasien unter besonderer Berücksichtigung der musischen Ausbildung, soweit lehrplanmäßig Schularbeiten vorgesehen sind.
+- 2. Musikerziehung in der siebenten und achten Klasse an Gymnasien, Realgymnasien und Oberstufenrealgymnasien unter besonderer Berücksichtigung der musischen Ausbildung, soweit lehrplanmäßig Schularbeiten vorgesehen sind.
+- 3. Stenotypie und Textverarbeitung an Handelsschulen, Handelsakademien und deren Sonderformen, an mittleren und höheren Lehranstalten für Fremdenverkehrsberufe sowie an Höheren Lehranstalten für wirtschaftliche Frauenberufe.
+
+## Anl. 5
+<!-- {"label":"Anl. 5","id":"NOR12095190","since":"1982-02-01","amended_by":"BGBl. Nr. 567/1981"} -->
+
+Anlage 5
+------------
+Lehrverpflichtungsgruppe V
+- 1. Anstandslehre an Bundesförsterschulen.
+- 2. Atelier an Meisterschulen für Bildhauerei und für Malerei und an Meisterklassen für dekorative Gestaltung.
+- 3. Atelier und Werkstätte in Fachschulen und Meisterklassen für künstlerische Wandgestaltung.
+- 4. (Anm.: Aufgehoben durch Art. I Z 15, BGBl. Nr. 228/1972)
+- 5. Bildnerische Erziehung an Fachschulen für wirtschaftliche Frauenberufe.
+- 6. (Anm.: Aufgehoben durch Art. I Z 15, BGBl. Nr. 228/1972)
+- 7. (Anm.: Aufgehoben durch Art. I Z 15, BGBl. Nr. 228/1972)
+- 8. (Anm.: Aufgehoben durch Art. I Z 15, BGBl. Nr. 228/1972)
+- 9. (Anm.: Aufgehoben durch Art. I Z 15, BGBl. Nr. 228/1972)
+- 10. Chorgesang an allgemeinbildenden höheren Schulen, Mittelschulen, Bildungsanstalten für Arbeitslehrerinnen, für Kindergärtnerinnen und für Erzieher und an höheren land- und forstwirtschaftlichen Lehranstalten.
+- 11. Chorgesang und Orchesterübungen an höheren technischen und gewerblichen Lehranstalten und an gewerblichen, technischen und kunstgewerblichen Fachschulen.
+- 12. (Anm.: Aufgehoben durch Art. I Z 15, BGBl. Nr. 228/1972)
+- 13. (Anm.: Aufgehoben durch Art. I Z 15, BGBl. Nr. 228/1972)
+- 14. Entwurf- und Modezeichnen an Fachschulen für Damenkleidermacher, für Herrenkleidermacher, für Damenkleiderkonfektion, für Herrenkleiderkonfektion, für Wäschewarenerzeuger und für Modisten.
+- 15. Ergänzende Unterrichtsveranstaltungen an Bildungsanstalten für Kindergärtnerinnen.
+- 16. Ernährungslehre, Lebensmittel- und Diätkunde an höheren Lehranstalten und an Fachschulen für wirtschaftliche Frauenberufe.
+- 17. Fachausbildung (verschiedene Techniken, Weißnähen einschließlich Schnittzeichnen und Kleidernähen einschließlich Schnittzeichnen) an Bildungsanstalten für Arbeitslehrerinnen.
+- 18. (Anm.: Aufgehoben durch Art. I Z 15, BGBl. Nr. 228/1972)
+- 19. Formenschneiden an Glasfachschulen.
+- 20. Forstbotanik - Übungen an Bundesförsterschulen.
+- 21. Forstliche Arbeitslehre II - Übungen an Bundesförsterschulen.
+- 22. Forstliche Baukunde - Übungen an Bundesförsterschulen.
+- 23. Forstliches Zeichnen an Bundesförsterschulen.
+- 24. Forstschutz - Übungen an Bundesförsterschulen.
+- 25. (Anm.: Aufgehoben durch Art. I Z 15, BGBl. Nr. 228/1972)
+- 26. (Anm.: Aufgehoben durch Art. I Z 18, BGBl. Nr. 567/1981)
+- 27. Gesang an höheren land- und forstwirtschaftlichen Lehranstalten und an Bundesförsterschulen.
+- 28. (Anm.: Aufgehoben durch Art. I Z 15, BGBl. Nr. 228/1972)
+- 29. Geschäftsschrift an Handelsschulen und an der Bundesfachschule für Technik.
+- 30. Gips- und Stuckarbeiten an höheren Lehranstalten für Hochbau, für Tiefbau und für Holzbau.
+- 31. Handarbeit (als Pflichtgegenstand) an Mittelschulen und Lehrerbildungsanstalten.
+- 32. Handarbeit und Werkerziehung an allgemeinbildenden höheren Schulen.
+- 33. Haushaltsführung an Fachschulen für Damenkleidermacher, für Wäschewarenerzeuger, für Modisten und für Kunststicker.
+- 34. Haushaltspflege an höheren Lehranstalten und an Fachschulen für wirtschaftliche Frauenberufe sowie an Hauswirtschaftsschulen und an Haushaltungsschulen.
+- 35. (Anm.: Aufgehoben durch Art. I Z 15, BGBl. Nr. 228/1972)
+- 36. Hauskrankenpflege und Erste Hilfe an Familienhelferinnenschulen.
+- 37. Hauswirtschaft an Lehrerbildungsanstalten, Bildungsanstalten für Arbeitslehrerinnen und für Kindergärtnerinnen sowie an Handelsakademien und Handelsschulen.
+- 38. Hauswirtschaft mit ihren theoretischen Grundlagen an Bildungsanstalten für Arbeitslehrerinnen.
+- 39. Hauswirtschaftliche Betriebskunde an Fachschulen für wirtschaftliche Frauenberufe.
+- 40. Hauswirtschaftliche Betriebspraxis und Organisationsübungen an höheren Lehranstalten für wirtschaftliche Frauenberufe.
+- 41. Heim- und lebenspraktisches Seminar an Bildungsanstalten für Erzieher.
+- 42. Instrumentale Spielgruppe an Bildungsanstalten für Kindergärtnerinnen und für Erzieher.
+- 43. Instrumentalmusik an allgemeinbildenden höheren Schulen, Lehrerbildungsanstalten, Bildungsanstalten für Arbeitslehrerinnen, für Kindergärtnerinnen und für Erzieher.
+- 44. Instrumentenbau an Bildungsanstalten für Kindergärtnerinnen und für Erzieher.
+- 45. Jagdhornblasen an Bundesförsterschulen.
+- 46. Jugendspiele an Bildungsanstalten für Arbeitslehrerinnen.
+- 47. Kinderbeschäftigung an Fachschulen für wirtschaftliche Frauenberufe.
+- 48. Kinderpflege und Fürsorge an Frauenoberschulen.
+- 49. Kirchenchor an allgemeinbildenden höheren Schulen und Mittelschulen.
+- 50. Kochen an vierjährigen höheren Lehranstalten für wirtschaftliche Frauenberufe.
+- 51. Kochen einschließlich Lebensmittelkunde und Servieren an Haushaltungsschulen und Hauswirtschaftsschulen.
+- 52. Kochen und Hauswirtschaftskunde an Frauenoberschulen und an wirtschaftskundlichen Realgymnasien für Mädchen.
+- 53. Kochlehre und Vorratswirtschaft an höheren land- und forstwirtschaftlichen Lehranstalten, Fachrichtung Landwirtschaftliche Frauenberufe.
+- 54. Küchenpraxis und Küchenführung an höheren Lehranstalten für wirtschaftliche Frauenberufe.
+- 55. Küchenpraxis und Servieren an Fachschulen für wirtschaftliche Frauenberufe.
+- 56. Kulturpflege (Arbeitsgemeinschaft) an Handelsakademien, an Handelsschulen und an der Bundesfachschule für Technik.
+- 57. Kurzschrift.
+- 58. (Anm.: Aufgehoben durch Art. I Z 15, BGBl. Nr. 228/1972)
+- 59. Mädchenhandarbeit an Bildungsanstalten für Kindergärtnerinnen.
+- 60. (Anm.: Aufgehoben durch Art. I Z 15, BGBl. Nr. 228/1972)
+- 61. Maschinschreiben.
+- 62. Menschenführung an Fachschulen für Damenkleiderkonfektion, für Herrenkleiderkonfektion und für Maschinstickerei.
+- 63. Möbel-, Raum- und Fassadengestaltung an Meisterschulen für das Malerhandwerk.
+- 64. (Anm.: Aufgehoben durch Art. I Z 15, BGBl. Nr. 228/1972)
+- 65. Modellieren an höheren Lehranstalten für Hochbau, an höheren technischen Lehranstalten für Berufstätige, Fachrichtung Hochbau, an Fachschulen für gestaltendes Metallhandwerk, für Steinmetzerei, für gewerbliche Holz- und Steinbildhauerei, an Meisterschulen für gestaltendes Metallhandwerk und an Bauhandwerkerschulen für Steinmetzen.
+- 66. Modellieren und Modellbau an Fachschulen für dekorative Gestaltung.
+- 67. Montierungsarbeiten an Fachschulen und Meisterschulen für Textilhandwerk, Fachrichtung Stickerei.
+- 68. Musik an Haushaltungsschulen und an Hauswirtschaftsschulen.
+- 69. Musikalisch-rhythmische Erziehung an Bildungsanstalten für Kindergärtnerinnen.
+- 70. Musikerziehung an Fachschulen für wirtschaftliche Frauenberufe, für Damenkleidermacher, für Wäschewarenerzeuger, für Modisten und für Kunststicker.
+- 71. Musterkunde und Kartenlehre an Fachschulen für Maschinstickerei und Meisterklassen für Maschinsticker.
+- 72. Musterzeichnen und Modellarbeit an der Bundesfachschule für Technik.
+- 73. (Anm.: Aufgehoben durch Art. I Z 15, BGBl. Nr. 228/1972)
+- 74. Nähen und Schnittzeichnen an Fachschulen für wirtschaftliche Frauenberufe.
+- 75. Orchester beziehungsweise Orchester-Instrumentalmusik an Mittelschulen und Lehrerbildungsanstalten.
+- 76. (Anm.: Aufgehoben durch Art. I Z 15, BGBl. Nr. 228/1972)
+- 77. Säuglings- und Kinderpflege an wirtschaftskundlichen Realgymnasien für Mädchen.
+- 78. Schnittzeichnen an Fachschulen für Meisterklassen für Herrenkleidermacher.
+- 79. Schnittzeichnen und Modellarbeit an Fachschulen für Damenkleiderkonfektion, für Herrenkleiderkonfektion, für Damenkleidermacher und für Wäschewarenerzeuger, an Meisterklassen für Damenkleidermacher und für Wäschewarenerzeuger und an Klassen für Modellarbeit im Damenkleidermachen und in der Wäschewarenerzeugung.
+- 80. Schreiben einschließlich Linkshandschreiben an der Bundesfachschule für Technik.
+- 81. Schrift an Fachschulen für Steinmetzerei, für gewerbliche Holz- und Steinbildhauerei, für künstlerische Wandgestaltung, für angewandte Malerei, für dekorative Gestaltung, für Gebrauchsgraphik, für Musterzeichnen, an Glasfachschulen, an Meisterschulen für Malerei und für das Malerhandwerk und an Meisterklassen für künstlerische Wandgestaltung.
+- 82. Schrift- und Kompositionsübungen an Fachschulen für Photographie.
+- 83. Seminar für Erste Hilfe an Bildungsanstalten für Erzieher.
+- 84. Seminar für Fest- und Feiergestaltung an Bildungsanstalten für Erzieher.
+- 85. Seminar für Freizeitgestaltung an Bildungsanstalten für Erzieher.
+- 86. Seminar für Lager und Zelten an Bildungsanstalten für Erzieher.
+- 87. Seminar für musikalisch-rhythmische Erziehung an Bildungsanstalten für Erzieher.
+- 88. Seminar in dem theoretischen Fachgebiet für das Lehramt in Servierkunde an berufspädagogischen Lehranstalten.
+- 89. Seminaristische Übungen im berufseinschlägigen Schriftverkehr und in Bürotechnik an Lehranstalten für gehobene Sozialberufe.
+- 90. Seminar zur Einführung in die Bedienung von Bild- und Tongeräten, Vervielfältigungsapparaten und anderen Geräten an Bildungsanstalten für Erzieher.
+- 91. Servierkunde an vierjährigen höheren Lehranstalten für wirtschaftliche Frauenberufe.
+- 92. Servierkunde und Übungen an Hotelfachschulen und an Gastgewerbefachschulen.
+- 93. Singen an Familienhelferinnenschulen.
+- 94. Spielmusik an allgemeinbildenden höheren Schulen und an Bildungsanstalten für Kindergärtnerinnen.
+- 95. Sprecherziehung an allgemeinbildenden höheren Schulen.
+- 96. Stenotypie (Kurzschrift, Maschinschreiben und Übungen).
+- 97. Textiles Dekor an Meisterschulen für Mode.
+- 98. (Anm.: Aufgehoben durch Art. I Z 15, BGBl. Nr. 228/1972)
+- 99. (Anm.: Aufgehoben durch Art. I Z 15, BGBl. Nr. 228/1972)
+- 100. (Anm.: Aufgehoben durch Art. I Z 15, BGBl. Nr. 228/1972)
+- 101. (Anm.: Aufgehoben durch Art. I Z 15, BGBl. Nr. 228/1972)
+- 102. (Anm.: Aufgehoben durch Art. I Z 15, BGBl. Nr. 228/1972)
+- 103. Volkskunde und Volkstumspflege an höheren land- und forstwirtschaftlichen Lehranstalten.
+- 104. (Anm.: Aufgehoben durch Art. I Z 15, BGBl. Nr. 228/1972)
+- 105. Werkarbeit an Familienhelferinnenschulen und an Lehranstalten für gehobene Sozialberufe.
+- 106. (Anm.: Aufgehoben durch Art. I Z 18, BGBl. Nr. 567/1981)
+- 107. Werkstätte einschließlich Fachkunde beziehungsweise einschließlich Fachkunde und Modetechnik beziehungsweise einschließlich Fachkunde und Vorarbeiten an Fachschulen für Modisten, für Damenkleidermacher, für Wäschewarenerzeuger und für Herrenkleidermacher und an Meisterklassen für Damenkleidermacher, für Herrenkleidermacher und für Wäschewarenerzeuger.
+- 108. Werkstätte einschließlich Fach- und Stoffkunde und Modetechnik an Klassen für Modellarbeit im Damenkleidermachen und in der Wäschewarenerzeugung.
+- 109. Werkstätte einschließlich Fachkunde, Vorarbeiten und Schnittzeichnen an Fachschulen für Kunststicker.
+- 110. Werkstätte einschließlich Vorarbeiten und Fachkunde an Meisterklassen für Kunststicker.
+- 111. Werkstätte für Textilverarbeitung an höheren Lehranstalten für wirtschaftliche Frauenberufe.
+- 112. Werkstätte und Betriebslaboratorium an Werkmeisterschulen für Maschinenbau und für Elektrotechnik in den zweiten Klassen.
+- 113. Werkzeuge und Geräte an Meisterschulen für das Malerhandwerk.
+- 114. Werkzeuge und Maschinen an Fachschulen für Tischlerei und Raumgestaltung und für Drechslerei, an Meisterschulen für Tischlerei und Raumgestaltung und an Meisterklassen für Tischler.
+- 115. Werkzeugkunde an Fachschulen für Zimmerer.
+- 116. Werkzeug- und Maschinenkunde an der Bundesfachschule für Technik.
+- 117. Zeichnen und Malen an gewerblichen, technischen und kunstgewerblichen Fachschulen und an deren Sonderformen.
+- 118. Zeichnen und Modellieren an allgemeinbildenden höheren Schulen und an Mittelschulen.
+- 119. Zeichnen und Schrift an höheren Lehranstalten für Möbelbau (Möbelbau und Innenausbau), an Fachschulen für Tischlerei und Raumgestaltung, für Drechslerei und für Keramik und Ofenbau, an Meisterschulen für gestaltendes Metallhandwerk, für Tischlerei und Raumgestaltung und für Keramik und Ofenbau, sowie an Meisterklassen für Tischlerei.
+- 120. Zeichnen und Werkarbeit an vierjährigen höheren Lehranstalten für wirtschaftliche Frauenberufe.
 
 ## Anl. 7
 <!-- {"label":"Anl. 7","id":"NOR12095193","since":"1964-09-01"} -->
