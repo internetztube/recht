@@ -103,12 +103,11 @@ der jeweils gebührenden Geldentschädigung oder im Falle des Teilverzichtes von
 § 5g. Die Bestimmungen der §§ 5b bis 5f finden auch auf ehemalige Mitglieder des Verfassungsgerichtshofes und auf deren Hinterbliebene Anwendung.
 
 ## § 5h
-<!-- {"label":"§ 5h","id":"NOR12015537","since":"1996-01-01","amended_by":"BGBl. Nr. 820/1995"} -->
+<!-- {"label":"§ 5h","id":"NOR12015833","since":"1996-06-01","amended_by":"BGBl. Nr. 201/1996"} -->
 
-§ 5h. (1) Auf die Ruhe(Versorgungs)bezüge nach den §§ 5b bis 5g sind die Bestimmungen des Pensionsgesetzes 1965, BGBl. Nr. 340, über die Festsetzung, die Höhe und die Entrichtung des Pensionssicherungsbeitrages in der jeweils geltenden Fassung anzuwenden.
-(2) Der für die Ruhe(Versorgungs)bezüge nach den §§ 5b bis 5g zu leistende Pensionsbeitrag erhöht sich für die Zeit
-- 1. vom 1. Jänner 1995 bis zum 31. Dezember 1995 um 5,49%,
-- 2. vom 1. Jänner 1996 bis zum 31. Dezember 1996 um 3,99%, der Bemessungsgrundlage.
+§ 5h. Die Bestimmungen über den Beitrag gemäß § 13a des Pensionsgesetzes 1965, BGBl. Nr. 340/1965, sind mit folgenden Maßgaben anzuwenden:
+- 1. An die Stelle des Ausdrucks „monatlich wiederkehrende Geldleistungen nach diesem Bundesgesetz“ tritt der Ausdruck „Ruhe(Versorgungs)bezüge nach den §§ 5b bis 5g dieses Bundesgesetzes“.
+- 2. Der für Ansprüche nach Z 1 zu leistende Beitrag erhöht sich für die Zeit vom 1. Jänner 1996 bis zum 31. Dezember 1996 um 3,99% der Bemessungsgrundlage.
 
 ## § 6
 <!-- {"label":"§ 6","id":"NOR12004560","since":"1976-07-01","amended_by":"BGBl. Nr. 311/1976"} -->
@@ -785,14 +784,10 @@ J. Bei Beschwerden wegen Verletzung verfassungsgesetzlich gewährleisteter Recht
 (2) Am 1. Jänner 1991 anhängige Verfahren über Beschwerden gemäß § 82 Abs. 2 Verfassungsgerichtshofgesetz alte Fassung sind vom Verfassungsgerichtshof nach der bisherigen Rechtslage zu Ende zu führen.
 
 ## Art. 15
-<!-- {"label":"Art. 15","id":"NOR12160087","since":"1993-05-27"} -->
+<!-- {"label":"Art. 15","id":"NOR12160091","since":"1996-06-01","amended_by":"BGBl. Nr. 201/1996"} -->
 
 **Artikel XV**
 **(Verfassungsbestimmung)**
-**Erhöhung von Ruhe- und Versorgungsbezügen und die Bemessung von Versorgungsbezügen**
+**Bemessung von Versorgungsbezügen**
 **(Anm.: aus BGBl. Nr. 334/1993, zu den §§ 5h und 88a (jetzt: § 89), BGBl. Nr. 85/1953)**
-- 1. Im Dienstrecht sind die Erhöhungen der Ruhebezüge und der Versorgungsbezüge so zu regeln, daß sie der Aufwertung und der Anpassung der Pensionen in der gesetzlichen Sozialversicherung gleichwertig sind. Zur Herstellung dieser Gleichwertigkeit sind Pensionssicherungsbeiträge festzusetzen.
-- 2. Bei der Bemessung von Versorgungsbezügen des überlebenden Ehegatten ist, sofern es sich nicht um eine Erhöhung gemäß Z 1 handelt, dessen sonstiges Einkommen zu berücksichtigen. Soweit es sich bei dieser Bemessung nicht um eine Erhöhung von Versorgungsbezügen auf eine Mindestversorgungsleistung handelt, ist dieses Einkommen nur in dem Ausmaß zu berücksichtigen, als es für Ansprüche oder Anwartschaften aus der Altersversorgung zugrunde zu legen ist.
-- 3. Es treten in Kraft
-  - a) Z 1 in der Fassung des Bundesgesetzes BGBl. Nr. 334/1993 mit 1. Juli 1993,
-  - b) Z 2 in der Fassung des Bundesgesetzes BGBl. Nr. 334/1993 mit 1. Jänner 1995.
+Bei der Bemessung von Versorgungsbezügen des überlebenden Ehegatten ist dessen sonstiges Einkommen zu berücksichtigen. Soweit es sich bei dieser Bemessung nicht um eine Erhöhung von Versorgungsbezügen auf eine Mindestversorgungsleistung handelt, ist dieses Einkommen nur in dem Ausmaß zu berücksichtigen, als es für Ansprüche oder Anwartschaften aus der Altersversorgung zugrunde zu legen ist.
