@@ -13,17 +13,19 @@ language_status: "official"
 # Rezeptpflichtgesetz
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR40031690","since":"2002-06-26","amended_by":"BGBl. I Nr. 92/2002"} -->
+<!-- {"label":"§ 1","id":"NOR40034566","since":"2002-09-01","amended_by":"BGBl. I Nr. 139/2002"} -->
 
-§ 1. (1) Arzneimittel, die auch bei bestimmungsmäßigem Gebrauch das Leben oder die Gesundheit von Menschen oder Tieren gefährden können, wenn sie ohne ärztliche, zahnärztliche oder tierärztliche Überwachung angewendet werden, dürfen nach Maßgabe der Vorschriften dieses Bundesgesetzes und der auf Grund dieses Bundesgesetzes erlassenen Verordnungen in Apotheken nur auf Grund einer Verschreibung (Rezept) eines Arztes, Zahnarztes, Dentisten, Tierarztes oder persönlich an Hebammen auf Grund einer Anforderung gemäß § 5 Abs. 5 Hebammengesetz, BGBl. Nr. 310/1994, abgegeben werden. Solche Arzneimittel dürfen an Dentisten über deren eigene Verschreibung insoweit abgegeben werden, als sie gemäß § 2 lit. c des Dentistengesetzes, BGBl. Nr. 90/1949, zur Verschreibung solcher Arzneimittel berechtigt sind.
-(2) Arzneimittel im Sinne des Abs. 1 dürfen, sofern es sich nicht um die Abgabe durch Hersteller, Depositeuere oder Arzneimittelgroßhändler (§§ 57 und 58 des Arzneimittelgesetzes) handelt, nur in Apotheken zur Abgabe bereitgehalten, angeboten oder abgegeben werden.
+§ 1. (1) Der Bundesminister für soziale Sicherheit und Generationen hat unter Bedachtnahme auf den jeweiligen Stand der medizinischen Wissenschaft durch Verordnung zu bestimmen, welche Arzneimittel auch bei bestimmungsgemäßem Gebrauch das Leben oder die Gesundheit von Menschen oder Tieren gefährden können, wenn sie ohne ärztliche, zahnärztliche oder tierärztliche Überwachung angewendet werden und welche deshalb nur auf Grund einer Verschreibung (Rezept) eines Arztes, Zahnarztes, Tierarztes, Dentisten oder persönlich an eine Hebamme abgegeben werden dürfen. Dabei ist vor allem auch zu beachten, dass vor dem Hintergrund des Informationsgehalts von Kennzeichnung und Gebrauchsinformation sowie der Beratungsfunktion von Arzt und Apotheker der Gebrauch von nicht verschreibungspflichtigen Arzneispezialitäten im Falle geringfügiger Beschwerden angezeigt sein kann, dies jedoch unter Berücksichtigung vor allem der notwendigen Behandlungsdauer sowie der besonderen Anforderungen im Hinblick auf bestimmte Verbrauchergruppen.
+(2) An Dentisten dürfen Arzneimittel über deren eigene Verschreibung insoweit abgegeben werden, als sie gemäß § 2 lit. c des Dentistengesetzes, BGBl. Nr. 90/1949, zur Verschreibung solcher Arzneimittel berechtigt sind. An Hebammen dürfen solche Arzneimittel abgegeben werden, zu deren Bezug sie auf Grund einer Anforderung gemäß § 5 Abs. 5 Hebammengesetz, BGBl. Nr. 310/1994, berechtigt sind.
+(3) Der Bundesminister für soziale Sicherheit und Generationen hat in einer Verordnung gemäß Abs. 1 auch festzulegen, in welchem Umfang die Arzneimittel der Verschreibungspflicht unterliegen.
+(4) Arzneimittel dürfen nur entsprechend ihrer gemäß § 2 oder in einer Verordnung gemäß Abs. 1 festgelegten Einstufung in Verkehr gebracht werden.
+(5) Arzneimittel, die der Verschreibungspflicht unterliegen, dürfen, sofern es sich nicht um die Abgabe durch Hersteller, Depositeure oder Arzneimittelgroßhändler (§§ 57 und 58 des Arzneimittelgesetzes) handelt, nur in Apotheken zur Abgabe bereitgehalten, angeboten oder abgegeben werden.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR12131597","since":"1972-11-24"} -->
+<!-- {"label":"§ 2","id":"NOR40034567","since":"2002-09-01","amended_by":"BGBl. I Nr. 139/2002"} -->
 
-§ 2. (1) Der Bundesminister für Gesundheit und Umweltschutz hat unter Bedachtnahme auf den jeweiligen Stand der medizinischen Wissenschaft durch Verordnung zu bestimmen, welche Arzneimittel auch bei bestimmungsmäßigem Gebrauch das Leben oder die Gesundheit von Menschen oder Tieren gefährden können, wenn sie ohne ärztliche oder tierärztliche Überwachung angewendet werden, und in welchem Umfang sie der Abgabebeschränkung nach § 1 unterliegen.
-(2) Der Bundesminister für Gesundheit und Umweltschutz hat ferner, ungeachtet der Bestimmung des Abs. 1 bei der Zulassung einer pharmazeutischen Spezialität eine Abgabebeschränkung nach § 1 festzusetzen, wenn dies nach dem Stand der medizinischen Wissenschaft auf Grund der besonderen Zusammensetzung oder einer bestimmten Indikation der pharmazeutischen Spezialität notwendig ist.
-(3) Der Bundesminister für Gesundheit und Umweltschutz hat ungeachtet der Bestimmung des Abs. 1 bei der Zulassung einer pharmazeutischen Spezialität festzustellen, daß diese nicht einer Abgabebeschränkung nach § 1 unterliegt, wenn nach dem Stand der medizinischen Wissenschaft auf Grund der besonderen Zusammensetzung oder einer bestimmten Indikation der pharmazeutischen Spezialität diese das Leben oder die Gesundheit von Menschen oder Tieren bei bestimmungsmäßigem Gebrauch nicht gefährden kann.
+§ 2. (1) Der Bundesminister für soziale Sicherheit und Generationen hat ferner bei der Zulassung einer Arzneispezialität eine Abgabebeschränkung im Sinne einer Verschreibungspflicht festzusetzen, wenn dies nach dem Stand der medizinischen Wissenschaft auf Grund der besonderen Zusammensetzung oder einer bestimmten Indikation der Arzneispezialität notwendig ist. Eine solche Festsetzung tritt sechs Monate, nachdem in der Verordnung gemäß § 1 Abs. 1 eine Einstufung getroffen worden ist, aus der sich die Rezeptfreiheit dieser Arzneispezialität ergibt, außer Kraft, es sei denn, der Bundesminister für soziale Sicherheit und Generationen setzt wegen des besonderen Gefährdungspotentials einer Anwendung ohne ärztliche, zahnärztliche oder tierärztliche Überwachung mit Bescheid neuerlich eine Abgabebeschränkung fest.
+(2) Der Bundesminister für soziale Sicherheit und Generationen hat ungeachtet der Bestimmung des § 1 Abs. 1 bei der Zulassung einer Arzneispezialität festzustellen, dass diese nicht einer Abgabebeschränkung im Sinne einer Verschreibungspflicht unterliegt, wenn nach dem Stand der medizinischen Wissenschaft auf Grund der besonderen Zusammensetzung oder einer bestimmten Indikation der Arzneispezialität diese das Leben oder die Gesundheit von Menschen oder Tieren bei bestimmungsmäßigem Gebrauch nicht gefährden kann.
 
 ## § 2a
 <!-- {"label":"§ 2a","id":"NOR40027756","since":"2002-03-01","amended_by":"BGBl. I Nr. 33/2002"} -->
@@ -31,25 +33,25 @@ language_status: "official"
 § 2a. Es ist verboten, Arzneimittel im Sinne des § 5a des Arzneimittelgesetzes, BGBl. Nr. 185/1983, zu Zwecken des Dopings zu verschreiben.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR12131598","since":"1973-01-01"} -->
+<!-- {"label":"§ 3","id":"NOR40034568","since":"2002-09-01","amended_by":"BGBl. I Nr. 139/2002"} -->
 
 § 3. (1) Ein Rezept im Sinne des Bundesgesetzes hat zu enthalten:
 - a) Den Namen und Berufssitz des gemäß § 1 zur Verschreibung Berechtigten;
 - b) den Namen der Person oder der Krankenanstalt, für die das Medikament bestimmt ist;
 - c) die Bezeichnung des verordneten Arzneimittels;
 - d) die Darreichungsform, Menge und Stärke des verordneten Arzneimittels;
-- e) die Gebrauchsanweisung - bei pharmazeutischen Spezialitäten jedoch nur dann, wenn der Verschreibende eine von der beigedruckten oder beigelegten Gebrauchsanweisung abweichende anordnet;
+- e) die Gebrauchsanweisung - bei Arzneispezialitäten jedoch nur dann, wenn der Verschreibende eine von der beigedruckten oder beigelegten Gebrauchsanweisung abweichende anordnet;
 - f) bei Verschreibungen für ein Kind dessen Geburtsjahr;
 - g) das Ausstellungsdatum und
-- h) die eigenhändige Unterschrift des Verschreibenden.
+- h) die Unterschrift oder sichere elektronische Signatur des Verschreibenden.
 (2) Fehlen die im Abs. 1 lit. d, e und g angeführten Angaben, so darf der Apotheker nach eingeholter Weisung des Arztes die fehlenden Angaben nachtragen.
 (3) Fehlt die im Abs. 1 lit. f angeführte Angabe, so hat der Apotheker dies nach Feststellung zu ergänzen.
 
 ## § 4
-<!-- {"label":"§ 4","id":"NOR12131599","since":"1973-01-01"} -->
+<!-- {"label":"§ 4","id":"NOR40034569","since":"2002-09-01","amended_by":"BGBl. I Nr. 139/2002"} -->
 
 § 4. (1) Ein Rezept verliert seine Gültigkeit, wenn die erste Abgabe nicht spätestens einen Monat nach dem auf ihm angegebenen Ausstellungsdatum erfolgt, jedenfalls aber sechs Monate nach dem Ausstellungsdatum.
-(2) Sofern vom Verschreibenden auf dem Rezept nichts anderes vermerkt ist, darf die Abgabe fünfmal wiederholt werden. Die wiederholte Abgabe eines Arzneimittels ist verboten, wenn das Arzneimittel auf Grund der gemäß § 2 erlassenen Verordnung einer solchen Abgabebeschränkung (Wiederholungsverbot) unterworfen ist und der Verschreibende auf dem Rezept nicht ausdrücklich die wiederholte Abgabe angeordnet hat.
+(2) Sofern vom Verschreibenden auf dem Rezept nichts anderes vermerkt ist, darf die Abgabe fünfmal wiederholt werden. Die wiederholte Abgabe ist verboten, wenn das Arzneimittel auf Grund der gemäß § 1 erlassenen Verordnungen einer solchen Abgabebeschränkung (Wiederholungsverbot) unterworfen ist und der Verschreibende auf dem Rezept nicht ausdrücklich die wiederholte Abgabe angeordnet hat.
 (3) Bei jeder Abgabe eines rezeptpflichtigen Arzneimittels ist auf dem Rezept die Bezeichnung der Apotheke, der Tag der Abgabe und das Kennzeichen des Expedierenden zu vermerken.
 (4) Die Abgabe eines rezeptpflichtigen Arzneimittels auf Grund eines Rezeptes, das nicht den Vorschriften des § 3 entspricht oder dessen Gültigkeit abgelaufen ist, ist verboten.
 (5) Der Apotheker ist berechtigt, in besonderen Notfällen Arzneimittel auch ohne Vorliegen eines Rezeptes abzugeben; jedoch nur in der kleinsten im Handel erhältlichen Packung.
@@ -71,11 +73,11 @@ language_status: "official"
 (5) Der Bundesminister für Gesundheit und Umweltschutz hat einen Beamten seines Ministeriums mit dem Vorsitz in der Rezeptpflichtkommission zu betrauen.
 
 ## § 6
-<!-- {"label":"§ 6","id":"NOR40021275","since":"2002-01-01","amended_by":"BGBl. I Nr. 98/2001"} -->
+<!-- {"label":"§ 6","id":"NOR40034570","since":"2002-09-01","amended_by":"BGBl. I Nr. 139/2002"} -->
 
 § 6. (1) Wer
-- 1. ein Arzneimittel in einer Apotheke entgegen der Vorschrift des § 1 Abs. 1 abgibt, oder
-- 2. ein Arzneimittel entgegen der Vorschrift des § 1 Abs. 2 zur Abgabe bereithält, anbietet oder abgibt, oder
+- 1. ein verschreibungspflichtiges Arzneimittel in einer Apotheke entgegen § 1 Abs. 1 und 2 abgibt oder
+- 2. ein Arzneimittel entgegen § 1 Abs. 5 zur Abgabe bereithält, anbietet oder abgibt oder
 - 3. zum Zwecke eines unbefugten Arzneimittelbezuges ein Rezept fälscht oder verfälscht, oder
 - 4. mit einem gefälschten oder verfälschten Rezept in einer Apotheke ein Arzneimittel bezieht oder dies versucht,
 begeht, sofern die Tat nicht den Tatbestand einer in die Zuständigkeit der Gerichte fallenden strafbaren Handlung bildet, eine Verwaltungsübertretung und ist mit Geldstrafe bis zu 3 600 Euro zu bestrafen.
