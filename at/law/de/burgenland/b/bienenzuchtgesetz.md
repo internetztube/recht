@@ -83,13 +83,14 @@ Der Transport von Bienen auf der Straße oder mit der Bahn darf nur in bienendic
 Die Wanderung mit Bienenvölkern (Wanderbienen, Wandervölkern, Wanderimkereien) zur Honig- und Pollengewinnung ist jedermann, jedoch nur bei Seuchenfreiheit der Wandervölker und unter Beobachtung der nachfolgenden Vorschriften, gestattet.
 
 ## § 9
-<!-- {"label":"§ 9","id":"LBG12000900","since":"1965-03-18"} -->
+<!-- {"label":"§ 9","id":"LBG40009482","since":"1970-01-31","amended_by":"LGBl. Nr. 5/1970"} -->
 
-Schutz der örtlichen Bienenzüchter
-§ 9. (1) Die Wanderung mit Bienen unterliegt zeitlich keiner Beschränkung. Wandervölker sind jedoch in einem genügend weiten Abstand von besiedelten Hausbienenständen aufzustellen.
+**§ 9**
+**Schutz der örtlichen Bienenzüchter**
+(1) Die Wanderung mit Bienen unterliegt zeitlich keiner Beschränkung. Wandervölker sind jedoch in einem genügend weiten Abstand von besiedelten Hausbienenständen aufzustellen.
 (2) Bei der Aufstellung von Wanderbienenständen ist ein Abstand von mindestens 600 m Luftlinie vom nächsten besiedelten Hausbienenstand einzuhalten. Hat ein Wanderbienenzüchter einen Wanderplatz seit 5 Jahren bezogen, kann er diesen weiterhin 5 Jahre behalten, wenn auch innerhalb eines Abstandes von 600 m Luftlinie ein neuer Hausbienenstand aufgestellt wird.
 (3) Geringere Abstände können mit den benachbarten Ortsimkern vereinbart werden.
-(4) Der Bürgermeister kann im Einzelfall nach Anhörung der Ortsimker geringere Abstände zulassen, wenn mit Rücksicht auf die im Ortsbereich vorhandene Anzahl der Bienenvölker und die örtlichen Verhältnisse eine Schädigung der örtlichen Bienenzüchter nicht zu befürchten ist. Den Ortsimkern steht in diesem Falle das Recht der Berufung an die Bezirksverwaltungsbehörde zu.
+(4) Der Bürgermeister kann im Einzelfall nach Anhörung der Ortsimker geringere Abstände zulassen, wenn mit Rücksicht auf die im Ortsbereich vorhandene Anzahl der Bienenvölker und die örtlichen Verhältnisse eine Schädigung der örtlichen Bienenzüchter nicht zu befürchten ist.
 
 ## § 10
 <!-- {"label":"§ 10","id":"LBG12000901","since":"1965-03-18"} -->
@@ -156,19 +157,27 @@ Der Wanderimker hat vor Antritt der Wanderung eine Haftpflichtversicherung für 
 (4) Anerkannte Belegstellen unterstehen der Aufsicht der Burgenländischen Landwirtschaftskammer, welche Zuchtbedingungen und Betriebsvorschriften fachlicher und technischer Natur festlegen kann.
 
 ## § 17
-<!-- {"label":"§ 17","id":"LBG12000908","since":"1965-03-18"} -->
+<!-- {"label":"§ 17","id":"LBG40009483","since":"1970-01-31","amended_by":"LGBl. Nr. 5/1970"} -->
 
 **§ 17**
 **Schutzgebiete**
-(1) Das Schutzgebiet umfaßt das Gelände um die Belegstelle mit einem Durchmesser von höchstens 10 km.
+(1) Das Schutzgebiet umfaßt das Gelände um die Belegstelle mit einem Radius von mindestens 4 km und höchstens 5 km, von der Belegstelle aus gemessen.
 (2) Die zur Zeit der Erklärung eines Gebietes zum Schutzgebiet in demselben befindlichen Wandervölker sind sofort mit Beendigung der Tracht abzuziehen. Neue Wanderungen in das Schutzgebiet sind unzulässig.
 (3) Standvölker sind innerhalb eines Jahres nach der Festlegung des Schutzgebietes aus diesem zu verbringen. In Grenzlagen des Schutzgebietes kann auch eine Umweiselung der Standvölker auf die entsprechende Rasse erfolgen, die in der Belegstelle gezüchtet wird. Die Umweiselung ist von der Belegstelle kostenlos durchzuführen. Auch jede nachträgliche Umweiselung bedarf der Zustimmung der Belegstelle.
 (4) Sämtliche innerhalb des Schutzgebietes befindlichen Bienenvölker unterliegen der ständigen Kontrolle durch die Organe der anerkannten Belegstelle.
 
-## § 18
-<!-- {"label":"§ 18","id":"LBG12000910","since":"1965-03-18"} -->
+## § 17a
+<!-- {"label":"§ 17a","id":"LBG12000909","since":"1970-01-31","amended_by":"LGBl. Nr. 5/1970"} -->
 
 **IV. Abschnitt**
+**§ 17a**
+**Eigener Wirkungsbereich der Gemeinden**
+Die Gemeinden haben ihre in den §§ 4 und 9 Abs. 4 geregelten Aufgaben im eigenen Wirkungsbereich zu besorgen.
+
+## § 18
+<!-- {"label":"§ 18","id":"LBG40009484","since":"1970-01-31","amended_by":"LGBl. Nr. 5/1970"} -->
+
+**V. Abschnitt**
 **§ 18**
 **Schlußbestimmungen**
 Gegen Entscheidungen der Bezirksverwaltungsbehörden ist ein ordentliches Rechtsmittel nicht zulässig.
