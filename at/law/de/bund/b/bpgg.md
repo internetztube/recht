@@ -288,11 +288,11 @@ Liegt ein Überwiegen im Sinne der Z 1 oder 2 nicht vor, besteht die Bezugsberec
 Für Personen nach
 - 1. § 3 Abs. 1 Z 1 lit. a bis f und Z 7 der für die Gewährung der Vollrente, Pension oder des Sonderruhegeldes zuständige Sozialversicherungsträger;
 - 2. § 3 Abs. 1 Z 2 und 3 der zuständige Unfallversicherungsträger;
-- 3. § 3 Abs. 1 Z 4 lit. a und m, ausgenommen im Bereich der Post- und Telegraphenverwaltung, sowie lit. e, g, i, j, k und l das Bundesrechenamt;
+- 3. § 3 Abs. 1 Z 4 lit. a und m, ausgenommen im Bereich der Post- und Telegraphenverwaltung, sowie lit. e, g, i, j, k und l das Bundespensionsamt;
 - 4. § 3 Abs. 1 Z 4 lit. d gemäß
   - a) (Verfassungsbestimmung) Art. IV des Bezügegesetzes der Präsident des Nationalrates,
   - b) Art. V des Bezügegesetzes die Bundesregierung,
-  - c (Verfassungsbestimmung) Art. VI des Bezügegesetzes der Präsident des Nationalrates, sofern die Ansprüche auf ein Mitglied der Volksanwaltschaft, den Präsidenten oder Vizepräsidenten des Rechnungshofes zurückgehen,
+  - c) (Verfassungsbestimmung) Art. VI des Bezügegesetzes der Präsident des Nationalrates, sofern die Ansprüche auf ein Mitglied der Volksanwaltschaft, den Präsidenten oder Vizepräsidenten des Rechnungshofes zurückgehen,
   - d) Art. VI des Bezügegesetzes die Bundesregierung, sofern die Ansprüche auf ein Mitglied der Bundesregierung, einen Staatssekretär oder einen Landeshauptmann zurückgehen;
 - 5. § 3 Abs. 1 Z 4 lit. a und m im Bereich der Post- und Telegraphenverwaltung sowie lit. f die Post- und Telegraphendirektion;
 - 6. § 3 Abs. 1 Z 4 lit. h der Bundeskanzler;
