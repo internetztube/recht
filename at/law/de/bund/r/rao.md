@@ -705,10 +705,10 @@ Strafbestimmungen
 (3) Die Organe der Schiedsgerichte sind bei der Ausübung ihrer Funktion unabhängig und an keine Weisungen gebunden.
 
 ## Art. 1
-<!-- {"label":"Art. 1","id":"NOR40012422","since":"1919-02-13","amended_by":"StGBl. Nr. 95/1919"} -->
+<!-- {"label":"Art. 1","id":"NOR40063244","since":"2005-03-01"} -->
 
-**Artikel I.**
-In (Anm.: jetzt: Republik Österreich) wird die nachfolgende Rechtsanwaltsordnung eingeführt und hat dieselbe mit 1. Jänner 1869 in Wirksamkeit zu treten.
+**(Anm.: aus BGBl. I Nr. 54/2005, zu den §§ 47 und 52, RGBl. Nr. 96/1868, und zu Art. II § 7, BGBl. Nr. 570/1973)**
+Die Verpflichtung des Bundes, dem Österreichischen Rechtsanwaltskammertag gemäß Art. II § 7 Abs. 5 des Bundesgesetzes vom 8. November 1973, BGBl. Nr. 570/1973, jährlich spätestens zum 30. September für das laufende Kalenderjahr einen Betrag von 500.000 S jährlich zur Unterstützung von im Ausland lebenden ehemaligen österreichischen Rechtsanwälten und Rechtsanwaltsanwärtern, die bereits vor dem 1. Juli 1927 in den Listen einer österreichischen Rechtsanwaltskammer eingetragen gewesen sind, in der Folge keinen Anspruch auf Sozialversicherung erworben haben und aus rassischen oder politischen Gründen ausgewandert und jetzt bedürftig sind, oder ihren bedürftigen Hinterbliebenen zu zahlen, wird infolge Wegfalles der letzten Anspruchsberechtigten aufgehoben.
 
 ## Art. 2
 <!-- {"label":"Art. 2","id":"NOR40012423","since":"1919-02-13","amended_by":"StGBl. Nr. 95/1919"} -->
