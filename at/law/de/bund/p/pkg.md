@@ -891,7 +891,7 @@ Veranlagungen in nationale Währungseinheiten jener Mitgliedstaaten, die an der 
 - 4. hinsichtlich aller übrigen Bestimmungen der Bundesminister für Finanzen.
 
 ## § 51
-<!-- {"label":"§ 51","id":"NOR40048236","since":"2003-12-31","amended_by":"BGBl. I Nr. 135/2003"} -->
+<!-- {"label":"§ 51","id":"NOR40053537","since":"2004-07-15","amended_by":"BGBl. I Nr. 70/2004"} -->
 
 § 51. (1) Dieses Bundesgesetz tritt mit 1. Juli 1990 in Kraft, die §§ 2 Abs. 2, 24 Abs. 1, 3, 4, 6 und 7 sowie 48 in der Fassung des Bundesgesetzes BGBl. Nr. 20/1992 treten mit 1. Jänner 1991 in Kraft.
 (1a) § 1 Abs. 2 und 2a, § 2 Abs. 2, § 5 samt Überschrift, § 6 Abs. 1, § 6a samt Überschrift, § 7 Abs. 2, der Entfall des § 8 Abs. 2 Z 7, § 8 Abs. 2 Z 8, § 8 Abs. 3, § 9, § 10 Abs. 1 Z 5, § 10 Abs. 3, § 11 Abs. 1 Z 5, § 11 Abs. 3, § 12 Abs. 2 bis 5, § 15 Abs. 1, § 15 Abs. 3 Z 9, § 15 Abs. 3a, § 15a, § 17, § 18 Abs. 1, § 18 Abs. 2, § 20 Abs. 2 und 4, der Entfall des § 20 Abs. 5, § 20a samt Überschrift, § 21, § 23, § 24 samt Überschrift, § 24a samt Überschrift, § 25, § 26, § 27 Abs. 2 und 4 bis 6, der Entfall des § 27 Abs. 3, § 28 Abs. 3, § 29 Abs. 1 und 3, § 30, § 30a, § 31 Abs. 2 bis 4, § 32 samt Überschrift, § 33 Abs. 3 bis 8, § 33a, der Entfall des § 35, § 36, § 41 Abs. 1 Z 1, § 46 Abs. 1, § 46a, § 48 Abs. 1, § 48 Abs. 6 bis 8, § 49, § 50 Z 1 und 2, § 51 Abs. 1a und 1b und die Anlagen 1 und 2 zu § 30 dieses Bundesgesetzes in der Fassung des Bundesgesetzes BGBl. Nr. 755/1996 treten mit 1. Jänner 1997 in Kraft.
@@ -911,7 +911,15 @@ Veranlagungen in nationale Währungseinheiten jener Mitgliedstaaten, die an der 
 (1o) § 2 Abs. 2, 3 und 4, die Überschrift vor § 7, § 7 Abs. 1, 1a und 4 bis 7, § 20 Abs. 2 Z 7, § 35 Abs. 2 und die Anlage 1 zu Art. I, § 30 in der Fassung des Bundesgesetzes BGBl. I Nr. 71/2003 sind erstmals auf Geschäftsjahre anzuwenden, die nach dem 31. Dezember 2002 beginnen.
 (1p) § 23 Abs. 1 Z 4a und § 25 Abs. 5a und 6 in der Fassung des Bundesgesetzes BGBl. I Nr. 80/2003 treten mit 1. September 2003 in Kraft.
 (1q) § 25 Abs. 5 Z 1 lit. b und Abs. 5a in der Fassung des Bundesgesetzes BGBl. I Nr. 135/2003 tritt mit 13. Februar 2004 in Kraft.
+(1r) § 34 in der Fassung des Bundesgesetzes BGBl. I Nr. 70/2004 tritt mit 1. August 2004 in Kraft.
 (2) Soweit durch dieses Bundesgesetz auf andere Bundesgesetze verwiesen wird, sind diese in ihrer geltenden Fassung anzuwenden.
+
+## Art. 1
+<!-- {"label":"Art. 1","id":"NOR40053538","since":"2004-07-15"} -->
+
+**Artikel 1**
+**(Anm.: aus BGBl. I Nr. 70/2004, zu § 34, BGBl. Nr. 281/1990)**
+Durch dieses Bundesgesetz wird die Richtlinie 2002/87/EG des Europäischen Parlaments und des Rates vom 16. Dezember 2002 über die zusätzliche Beaufsichtigung der Kreditinstitute, Versicherungsunternehmen und Wertpapierfirmen eines Finanzkonglomerats und zur Änderung der Richtlinien 73/239/EWG, 79/267/EWG, 92/49/EWG, 92/96/EWG, 93/6/EWG und 93/22/EWG des Rates und der Richtlinien 98/78/EG und 2000/12/EG des Europäischen Parlaments und des Rates (ABl. Nr. L 035 vom 11. 2. 2003, S. 1) in österreichisches Recht umgesetzt.
 
 ## Art. 12
 <!-- {"label":"Art. 12","id":"NOR12078313","since":"1992-01-11","amended_by":"BGBl. Nr. 20/1992"} -->
