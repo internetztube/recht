@@ -13,13 +13,20 @@ language_status: "official"
 # Versicherungssteuergesetz 1953
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR12042368","since":"1953-09-01"} -->
+<!-- {"label":"§ 1","id":"NOR12052200","since":"1994-01-01","amended_by":"BGBl. Nr. 13/1993"} -->
 
-§ 1. Gegenstand der Steuer.
-(1) Der Steuer unterliegt die Zahlung des Versicherungsentgeltes auf Grund eines durch Vertrag oder auf sonstige Weise entstandenen Versicherungsverhältnisses,
+**Gegenstand der Steuer**
+§ 1. (1) Der Steuer unterliegt die Zahlung des Versicherungsentgeltes auf Grund eines durch Vertrag oder auf sonstige Weise entstandenen Versicherungsverhältnisses.
+(2) Besteht das Versicherungsverhältnis mit einem Versicherer mit Sitz (Wohnsitz) in einem Vertragsstaat des Abkommens über den Europäischen Wirtschaftsraum, so unterliegt die Zahlung des Versicherungsentgeltes der Steuer nur
+- 1. bei der Versicherung von Risken betreffend unbewegliche Sachen, insbesondere Bauwerke und Anlagen, und den darin befindlichen Sachen mit Ausnahme von gewerblichem Durchfuhrgut, wenn sich diese Gegenstände im Inland befinden,
+- 2. bei der Versicherung von Risken betreffend Fahrzeuge aller Art, wenn das Fahrzeug im Inland einem Zulassungsverfahren zuzuführen oder in ein behördliches Register einzutragen ist,
+- 3. bei der Versicherung von Reise- oder Ferienrisken auf Grund eines Versicherungsverhältnisses mit einer Laufzeit von nicht mehr als vier Monaten, wenn der Versicherungsvertrag im Inland zustande gekommen ist,
+- 4. bei der Versicherung von anderen als den in Z 1 bis 3 genannten Risken, wenn der Versicherungsnehmer
+  - a) eine natürliche Person ist, sofern diese bei der jeweiligen Zahlung des Versicherungsentgeltes ihren Wohnsitz oder gewöhnlichen Aufenthalt im Inland hat, oder
+  - b) keine natürliche Person ist, jedoch das Unternehmen, die Betriebsstätte oder die entsprechende Einrichtung, auf die sich das Versicherungsverhältnis bezieht, bei der jeweiligen Zahlung des Versicherungsentgeltes im Inland gelegen ist.
+(3) Besteht das Versicherungsverhältnis mit einem Versicherer mit Sitz (Wohnsitz) außerhalb eines Vertragsstaates des Abkommens über den Europäischen Wirtschaftsraum, so entsteht die Steuerpflicht,
 - 1. wenn der Versicherungsnehmer bei der jeweiligen Zahlung des Versicherungsentgeltes seinen Wohnsitz (Sitz) oder seinen gewöhnlichen Aufenthalt im Inland hat oder
-- 2. wenn ein Gegenstand versichert ist, der zur Zeit der Begründung des Versicherungsverhältnisses im Inland war.
-(2) Für den gewöhnlichen Aufenthalt im Sinne des Abs. 1 Z 1 gilt § 14 Abs. 3 des Steueranpassungsgesetzes nicht.
+- 2. wenn ein Gegenstand versichert ist, der zur Zeit der Begründung des Versicherungsverhältnisses im Inland gelegen war.
 
 ## § 2
 <!-- {"label":"§ 2","id":"NOR12042369","since":"1953-09-01"} -->
@@ -89,7 +96,7 @@ language_status: "official"
 (7) Bei der Berechnung der Steuer für die einzelne Versicherung sind die vom Versicherungsentgelt und von der Versicherungssumme zu berechnende Versicherungssteuer sowie die motorbezogene Versicherungssteuer jeweils auf einen vollen Schillingbetrag zu runden; hiebei werden Beträge von weniger als 50 Groschen abgerundet. Beträge ab einschließlich 50 Groschen aufgerundet.
 
 ## § 6
-<!-- {"label":"§ 6","id":"NOR12052938","since":"1993-12-01","amended_by":"BGBl. Nr. 818/1993"} -->
+<!-- {"label":"§ 6","id":"NOR12052939","since":"1994-01-01","amended_by":"BGBl. Nr. 818/1993"} -->
 
 § 6. Steuersatz.
 (1) Die Steuer beträgt:
@@ -120,16 +127,16 @@ language_status: "official"
 (5) Für Versicherungszweige, die von befugten inländischen Versicherern nicht betrieben und durch Kundmachung des Bundesministeriums für Finanzen bekanntgemacht werden, können die im Abs. 4 vorgesehenen Steuersätze bis auf das in den Abs. 1 und 2 angegebene Ausmaß herabgesetzt werden. Außer diesen Fällen kann das Bundesministerium für Finanzen im Einvernehmen mit dem Bundesministerium für Handel und Wiederaufbau nur aus allgemeinen handels- oder wirtschaftspolitischen Gründen Ausnahmen von den Bestimmungen des Abs. 4 zulassen.
 
 ## § 7
-<!-- {"label":"§ 7","id":"NOR12051694","since":"1992-07-31","amended_by":"BGBl. Nr. 449/1992"} -->
+<!-- {"label":"§ 7","id":"NOR12052203","since":"1994-01-01","amended_by":"BGBl. Nr. 13/1993"} -->
 
 § 7. Steuerschuldner.
-(1) Steuerschuldner ist der Versicherungsnehmer. Für die Steuer haftet der Versicherer. Er hat die Steuer für Rechnung des Versicherungsnehmers zu entrichten. Ist die Steuerentrichtung einem zur Entgegennahme des Versicherungsentgeltes Bevollmächtigten übertragen, so haftet auch der Bevollmächtigte für die Steuer.
-(2) Hat der Versicherer im Inland keinen Wohnsitz (Sitz), ist aber ein Bevollmächtigter zur Entgegennahme des Versicherungsentgeltes bestellt, so haftet auch dieser für die Steuer. In diesem Fall hat der Bevollmächtigte die Steuer für Rechnung des Versicherungsnehmers zu entrichten.
-(3) Hat der Versicherer im Inland weder seinen Wohnsitz (Sitz) noch einen Bevollmächtigten zur Entgegennahme des Versicherungsentgeltes, so hat der Versicherungsnehmer die Steuer zu entrichten.
+(1) Steuerschuldner ist der Versicherungsnehmer. Für die Steuer haftet der Versicherer. Er hat die Steuer für Rechnung des Versicherungsnehmers zu entrichten. Ist die Steuerentrichtung einem zur Entgegennahme des Versicherungsentgeltes Bevollmächtigten übertragen, so haftet auch der Bevollmächtigte für die Steuer. Hat der Versicherer im Inland keinen Wohnsitz (Sitz), kann der Versicherungsnehmer unmittelbar in Anspruch genommen werden, wenn die Steuer vom Versicherer nicht dem Gesetz entsprechend entrichtet wurde.
+(2) Hat der Versicherer in einem Vertragsstaat des Abkommens über den Europäischen Wirtschaftsraum keinen Wohnsitz (Sitz), ist aber ein Bevollmächtigter zur Entgegennahme des Versicherungsentgeltes bestellt, so haftet auch dieser für die Steuer. In diesem Fall hat der Bevollmächtigte die Steuer für Rechnung des Versicherungsnehmers zu entrichten.
+(3) Hat der Versicherer in einem Vertragsstaat des Abkommens über den Europäischen Wirtschaftsraum weder seinen Wohnsitz (Sitz) noch einen Bevollmächtigten zur Entgegennahme des Versicherungsentgeltes, so hat der Versicherungsnehmer die Steuer zu entrichten.
 (4) Im Verhältnis zwischen dem Versicherer und dem Versicherungsnehmer gilt die Steuer als Teil des Versicherungsentgeltes, insbesondere soweit es sich um dessen Einziehung und Geltendmachung im Rechtsweg handelt. Zahlungen des Versicherungsnehmers auf das Versicherungsentgelt gelten als verhältnismäßig auf die Steuer und die dem Versicherer sonst zustehenden Forderungen (§ 3 Abs. 1) geleistet. Der Versicherungsnehmer hat die motorbezogene Versicherungssteuer entsprechend der für das Versicherungsentgelt vereinbarten Zahlungsweise an den Versicherer zu zahlen. Für vom Versicherungsnehmer nicht vollständig gezahlte motorbezogene Versicherungssteuer besteht keine Haftung des Versicherers (§ 7 Abs. 1) oder des Bevollmächtigten (§ 7 Abs. 1 und 2), wenn dieser die ihm zumutbaren Schritte zur Geltendmachung seines Anspruches unternommen hat.
 
 ## § 8
-<!-- {"label":"§ 8","id":"NOR12051695","since":"1992-07-31","amended_by":"BGBl. Nr. 449/1992"} -->
+<!-- {"label":"§ 8","id":"NOR12052204","since":"1994-01-01","amended_by":"BGBl. Nr. 13/1993"} -->
 
 **Steuererhebung**
 § 8. (1) Der Versicherer (§ 7 Abs. 1) oder der Bevollmächtigte (§ 7 Abs. 1 und 2) hat spätestens am zwanzigsten Tag (Fälligkeitstag) des auf ein Kalendervierteljahr (Anmeldungszeitraum) folgenden Kalendermonates die Steuer für den Anmeldungszeitraum nach den Prämieneinnahmen selbst zu berechnen. Stehen die Prämieneinnahmen der Höhe nach noch nicht fest, so ist die Steuer nach dem wahrscheinlichen Prämienverlauf zu berechnen. Weicht die zeitgerecht entrichtete Abgabe von der auf die tatsächlichen Einnahmen entfallenden Abgabe um nicht mehr als zwei Prozent ab, so bleibt diese Differenz für die Verpflichtung zur Entrichtung eines Säumniszuschlages außer Betracht. Die Steuer ist spätestens am Fälligkeitstag zu entrichten.
@@ -137,7 +144,7 @@ language_status: "official"
 (3) Ist der Versicherungsnehmer zur Entrichtung der Steuer verpflichtet (§ 7 Abs. 3), so hat er spätestens am zehnten Tag (Fälligkeitstag) des auf einen Kalendermonat folgenden Kalendermonates, in dem das Versicherungsentgelt entrichtet worden ist, eine Steuererklärung beim Finanzamt einzureichen, in welcher er die Steuer selbst zu berechnen hat; die Steuer ist spätestens am Fälligkeitstag zu entrichten.
 (4) Eine nach § 201 BAO festgesetzte oder gemäß § 202 BAO geltend gemachte Steuer hat den in Abs. 1 oder 3 genannten Fälligkeitstag.
 (5) Ist die Steuer nach der Versicherungssumme zu berechnen (§ 5 Abs. 1 Z 2), so hat der Versicherer die volle Steuer nach Empfang der Prämie oder eines Prämienteilbetrages zu entrichten.
-(6) Der Versicherer (§ 7 Abs. 1) oder der Bevollmächtigte (§ 7 Abs. 1 und 2) ist verpflichtet, zur Feststellung der Steuer und der Grundlage ihrer Berechnung im Inland Aufzeichnungen zu führen. Diese müssen alle Angaben enthalten, die für die Berechnung der Steuer von Bedeutung sind.
+(6) Der Versicherer (§ 7 Abs. 1) oder der Bevollmächtigte (§ 7 Abs. 1 und 2) ist verpflichtet, zur Feststellung der Steuer und der Grundlage ihrer Berechnung im Inland Aufzeichungen zu führen. Diese müssen alle Angaben enthalten, die für die Berechnung der Steuer von Bedeutung sind. Ausländische Versicherer, die im Inland gelegene Risken versichern (§ 1 Abs. 2 und 3), haben auf Anforderung dem Finanzamt für Gebühren und Verkehrsteuern in Wien ein vollständiges Verzeichnis dieser Versicherungsverhältnisse mit allen Angaben, die für die Berechnung der Steuer von Bedeutung sind, zu übermitteln. Diese Verpflichtung besteht auch dann, wenn der Versicherer die Voraussetzungen für die Steuerpflicht oder für die Steuerentrichtung nicht für gegeben hält.
 
 ## § 9
 <!-- {"label":"§ 9","id":"NOR12042374","since":"1953-09-01"} -->
@@ -164,7 +171,7 @@ language_status: "official"
 Versicherungsscheine, die von inländischen oder von den zum Geschäftsbetrieb im Inlande zugelassenen ausländischen Versicherern ausgestellt werden, unterliegen nicht der im Gebührengesetz in seiner jeweils geltenden Fassung für Versicherungsscheine festgesetzten Gebühr.
 
 ## § 12
-<!-- {"label":"§ 12","id":"NOR12052940","since":"1993-12-01","amended_by":"BGBl. Nr. 818/1993"} -->
+<!-- {"label":"§ 12","id":"NOR12052941","since":"1994-01-01","amended_by":"BGBl. Nr. 818/1993"} -->
 
 § 12. Vollziehung und Aufhebung bisher geltender Rechtsvorschriften
 (1) Mit der Vollziehung dieses Bundesgesetzes ist der Bundesminister für Finanzen, im Falle des § 6 Abs. 5 im Einvernehmen mit dem Bundesminister für wirtschaftliche Angelegenheiten betraut.
