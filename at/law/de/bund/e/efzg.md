@@ -1,0 +1,181 @@
+---
+title: "Entgeltfortzahlungsgesetz"
+short: "EFZG"
+type: "bundesgesetze"
+first_published: "BGBl. Nr. 399/1974"
+source_id: "10008308"
+country: "at"
+level: "bund"
+language: "de"
+language_status: "official"
+---
+
+# Entgeltfortzahlungsgesetz
+
+## Art. 1 § 1
+<!-- {"label":"Art. 1 § 1","id":"NOR12097389","since":"1974-09-01"} -->
+
+**Artikel I**
+**ABSCHNITT 1**
+**ENTGELTFORTZAHLUNG**
+**Geltungsbereich**
+§ 1. (1) Die Vorschriften dieses Bundesgesetzes gelten, soweit im folgenden nicht anderes bestimmt ist, für Arbeitnehmer, deren Arbeitsverhältnis auf einem privatrechtlichen Vertrag beruht.
+(2) Ausgenommen vom Geltungsbereich dieses Bundesgesetzes sind Arbeitnehmer, deren Arbeitsverhältnis dem
+- 1. Angestelltengesetz, BGBl. Nr. 292/1921,
+- 2. Gutsangestelltengesetz, BGBl. Nr. 538/1923,
+- 3. Journalistengesetz, StGBl. Nr. 88/1920,
+- 4. Schauspielergesetz, BGBl. Nr. 441/1922,
+- 5. Landarbeitsgesetz, BGBl. Nr. 140/1948, oder
+- 6. Heimarbeitsgesetz 1960, BGBl. Nr. 105/1961,
+in der jeweils geltenden Fassung unterliegt.
+(3) Ausgenommen vom Geltungsbereich dieses Bundesgesetzes sind ferner Arbeitnehmer, die in einem der nachstehend angeführten Arbeitsverhältnisse stehen:
+- 1. Arbeitsverhältnisse zum Bund mit Ausnahme derer, die auf kollektivvertraglichen Vereinbarungen oder ausschließlich auf dem ABGB beruhen;
+- 2. Arbeitsverhältnisse zu einem Land, zu einem Gemeindeverband oder zu einer Gemeinde, sofern die Arbeitnehmer behördliche Aufgaben zu besorgen haben;
+- 3. Arbeitsverhältnisse
+  - a) zu einem Land, zu einem Gemeindeverband oder zu einer Gemeinde, sofern die Arbeitnehmer keine behördlichen Aufgaben zu besorgen haben,
+  - b) zu einer Stiftung, Anstalt oder zu einem Fonds, sofern diese Einrichtungen von Organen einer Gebietskörperschaft oder von Personen (Personengemeinschaften) verwaltet werden, die hiezu von Organen einer Gebietskörperschaft bestellt sind,
+  - c) zu einer juristischen Person öffentlichen Rechts, soweit sie nicht bereits in lit. b erfaßt sind,
+sofern auf diese Arbeitsverhältnisse gesetzliche oder dienst- und besoldungsrechtliche Vorschriften Anwendung finden, die den Anspruch auf Entgeltfortzahlung zwingend zumindest genauso günstig regeln wie dieses Bundesgesetz.
+(4) Ausgenommen vom Geltungsbereich dieses Bundesgesetzes sind auch Arbeitnehmer, deren Arbeitsverhältnis dem
+- 1. Hausgehilfen- und Hausangestelltengesetz, BGBl. Nr. 235/1962,
+- 2. Hausbesorgergesetz, BGBl. Nr. 16/1970, oder
+- 3. Berufsausbildungsgesetz, BGBl. Nr. 142/1969,
+in der jeweils geltenden Fassung, unterliegt, sofern die Artikel II, III und IV nicht anderes bestimmen.
+
+## Art. 1 § 3
+<!-- {"label":"Art. 1 § 3","id":"NOR12097391","since":"1974-09-01"} -->
+
+**Höhe des fortzuzahlenden Entgelts**
+§ 3. (1) Ein nach Wochen, Monaten oder längeren Zeiträumen bemessenes Entgelt darf wegen einer Arbeitsverhinderung für die Anspruchsdauer gemäß § 2 nicht gemindert werden.
+(2) In allen anderen Fällen bemißt sich der Anspruch gemäß § 2 nach dem regelmäßigen Entgelt.
+(3) Als regelmäßiges Entgelt im Sinne des Abs. 2 gilt das Entgelt, das dem Arbeitnehmer gebührt hätte, wenn keine Arbeitsverhinderung eingetreten wäre.
+(4) Bei Akkord-, Stück- oder Gedinglöhnen, akkordähnlichen oder sonstigen leistungsbezogenen Prämien oder Entgelten bemißt sich das fortzuzahlende Entgelt nach dem Durchschnitt der letzten 13 voll gearbeiteten Wochen unter Ausscheidung nur ausnahmsweise geleisteter Arbeiten.
+(5) Durch Kollektivvertrag im Sinne des § 18 Abs. 4 Arbeitsverfassungsgesetz, BGBl. Nr. 22/1974, kann geregelt werden, welche Leistungen des Arbeitgebers als Entgelt nach diesem Gesetz anzusehen sind. Die Berechnungsart für die Ermittlung der Höhe des Entgelts kann durch Kollektivvertrag abweichend von Abs. 3 und 4 geregelt werden.
+
+## Art. 1 § 4
+<!-- {"label":"Art. 1 § 4","id":"NOR12097392","since":"1974-09-01"} -->
+
+**Mitteilungs- und Nachweispflicht**
+§ 4. (1) Der Arbeitnehmer ist verpflichtet, ohne Verzug die Arbeitsverhinderung dem Arbeitgeber bekanntzugeben und auf Verlangen des Arbeitgebers, das nach angemessener Zeit wiederholt werden kann, eine Bestätigung des zuständigen Krankenversicherungsträgers oder eines Gemeindearztes über Beginn, voraussichtliche Dauer und Ursache der Arbeitsunfähigkeit vorzulegen. Diese Bestätigung hat einen Vermerk darüber zu enthalten, daß dem zuständigen Krankenversicherungsträger eine Arbeitsunfähigkeitsanzeige mit Angabe über Beginn, voraussichtliche Dauer und Ursache der Arbeitsunfähigkeit übermittelt wurde.
+(2) Wird der Arbeitnehmer durch den Kontrollarzt des zuständigen Krankenversicherungsträgers für arbeitsfähig erklärt, so ist der Arbeitgeber von diesem Krankenversicherungsträger über die Gesundschreibung sofort zu verständigen. Diese Pflicht zur Verständigung besteht auch, wenn sich der Arbeitnehmer ohne Vorliegen eines wichtigen Grundes der für ihn vorgesehenen ärztlichen Untersuchung beim zuständigen Krankenversicherungsträger nicht unterzieht.
+(3) In den Fällen des § 2 Abs. 2 und 6 hat der Arbeitnehmer eine Bescheinigung über die Bewilligung oder Anordnung sowie über den Zeitpunkt des in Aussicht genommenen Antrittes und die Dauer des die Arbeitsverhinderung begründenden Aufenthaltes vor dessen Antritt vorzulegen.
+(4) Kommt der Arbeitnehmer einer seiner Verpflichtungen nach Abs. 1 oder Abs. 3 nicht nach, so verliert er für die Dauer der Säumnis den Anspruch auf Entgelt. Das gleiche gilt, wenn sich der Arbeitnehmer ohne Vorliegen eines wichtigen Grundes der für ihn vorgesehenen ärztlichen Untersuchung beim zuständigen Krankenversicherungsträger nicht unterzieht.
+
+## Art. 1 § 5
+<!-- {"label":"Art. 1 § 5","id":"NOR12097393","since":"1974-09-01"} -->
+
+**Beendigung des Arbeitsverhältnisses**
+§ 5. Wird der Arbeitnehmer während einer Arbeitsverhinderung gemäß § 2 gekündigt, ohne wichtigen Grund vorzeitig entlassen oder trifft den Arbeitgeber ein Verschulden an dem vorzeitigen Austritt des Arbeitnehmers, so bleibt der Anspruch auf Fortzahlung des Entgelts für die nach diesem Bundesgesetz vorgesehene Dauer bestehen, wenngleich das Arbeitsverhältnis früher endet.
+
+## Art. 1 § 6
+<!-- {"label":"Art. 1 § 6","id":"NOR12097394","since":"1974-09-01"} -->
+
+**Unabdingbarkeit**
+§ 6. Die Rechte, die dem Arbeitnehmer auf Grund dieses Bundesgesetzes zustehen, können durch Arbeitsvertrag, Arbeits(Dienst)ordnung, Betriebsvereinbarung oder, soweit in diesem Bundesgesetz nicht anderes bestimmt ist, durch Kollektivvertrag weder aufgehoben noch beschränkt werden.
+
+## Art. 1 § 7
+<!-- {"label":"Art. 1 § 7","id":"NOR12097395","since":"1974-09-01"} -->
+
+**Günstigere Regelungen**
+§ 7. Gesetzliche Vorschriften, Kollektivverträge, Arbeits(Dienst)ordnungen, Betriebsvereinbarungen, Arbeitsverträge, die den Anspruch auf Fortzahlung des Entgelts bei Arbeitsverhinderung durch Krankheit (Unglücksfall) sowie Arbeitsunfall oder Berufskrankheit hinsichtlich Wartezeit (§ 2 Abs. 1), Verschuldensgrad (§ 2 Abs. 1 und 5) oder Anspruchsdauer (§ 2 Abs. 1, 4 und 5) günstiger regeln, bleiben insoweit unberührt. Jedoch gelten für die Anspruchsdauer nach diesem Bundesgesetz dessen Bestimmungen an Stelle anderer Regelungen.
+
+## Art. 1 § 9
+<!-- {"label":"Art. 1 § 9","id":"NOR12097397","since":"1974-09-01"} -->
+
+**Rückforderung zu Unrecht geleisteter Erstattungsbeträge**
+§ 9. Der Krankenversicherungsträger hat zu Unrecht geleistete Erstattungsbeträge vom Arbeitgeber zurückzufordern. Das Recht auf Rückforderung verjährt binnen zwei Jahren nach dem Zeitpunkt, in dem dem Krankenversicherungsträger bekannt geworden ist, daß der Erstattungsbetrag zu Unrecht geleistet worden ist. Der Krankenversicherungsträger kann bei Vorliegen berücksichtigungswürdiger Umstände, insbesondere in Berücksichtigung der wirtschaftlichen Verhältnisse des Arbeitgebers, auf die Rückforderung ganz oder teilweise verzichten oder die Rückzahlung des zu Unrecht gezahlten Betrages in Teilbeträgen zulassen.
+
+## Art. 1 § 10
+<!-- {"label":"Art. 1 § 10","id":"NOR12097398","since":"1974-09-01"} -->
+
+**Übergang von Schadenersatzansprüchen auf die Krankenversicherungsträger**
+§ 10. (1) Könnte ein Arbeitnehmer, der gemäß § 2 Anspruch auf Entgeltfortzahlung hat, bei Nichtbestehen dieses Anspruches auf Grund anderer gesetzlicher Vorschriften Schadenersatz wegen des durch die Arbeitsverhinderung verursachten Verdienstentganges beanspruchen, so geht dieser Schadenersatzanspruch insoweit auf den Krankenversicherungsträger über, als dieser dem Arbeitgeber den Erstattungsbetrag nach den Bestimmungen dieses Abschnittes zu leisten hat.
+(2) Der Krankenversicherungsträger kann einen im Sinne des Abs. 1 auf ihn übergegangenen Schadenersatzanspruch gegen den Arbeitgeber nur geltend machen, wenn die Arbeitsunfähigkeit durch ein Verkehrsmittel verursacht wurde, für dessen Betrieb auf Grund gesetzlicher Vorschrift eine erhöhte Haftpflicht besteht. Der Krankenversicherungsträger kann den Schadenersatzanspruch unbeschadet der Bestimmungen des § 336 ASVG nur bis zur Höhe der aus einer bestehenden Haftpflichtversicherung zur Verfügung stehenden Versicherungssumme geltend machen.
+(3) Der Krankenversicherungsträger kann einen im Sinne des Abs. 1 auf ihn übergegangenen Schadenersatzanspruch gegen einen Arbeitnehmer, der im Zeitpunkt des schädigenden Ereignisses in demselben Betrieb wie der Verletzte beschäftigt war, nur geltend machen, wenn
+- a) die Arbeitsunfähigkeit durch ein Verkehrsmittel verursacht wurde, für dessen Betrieb auf Grund gesetzlicher Vorschrift eine erhöhte Haftpflicht besteht oder
+- b) der Arbeitnehmer die Arbeitsunfähigkeit vorsätzlich oder grob fahrlässig verursacht hat.
+In den Fällen der lit. a gilt Abs. 2 zweiter Satz sinngemäß.
+(4) Hat der Arbeitnehmer, der im Zeitpunkt des schädigenden Ereignisses in demselben Betrieb wie der Verletzte beschäftigt war, die Arbeitsunfähigkeit nicht vorsätzlich herbeigeführt, so kann der Krankenversicherungsträger auf den Schadenersatzanspruch ganz oder teilweise verzichten, wenn die wirtschaftlichen Verhältnisse des Verpflichteten dies begründen.
+
+## Art. 1 § 11
+<!-- {"label":"Art. 1 § 11","id":"NOR12097399","since":"1974-09-01"} -->
+
+**Verfall von Erstattungsansprüchen infolge Zeitablaufes**
+§ 11. Der Anspruch auf die Gewährung von Erstattungsbeträgen ist bei sonstigem Verlust binnen zwei Jahren nach dem Ende des Anspruches auf Fortzahlung des Entgelts im Sinne dieses Bundesgesetzes geltend zu machen.
+
+## Art. 1 § 12
+<!-- {"label":"Art. 1 § 12","id":"NOR12097400","since":"1974-09-01"} -->
+
+**Aufrechnung**
+§ 12. (1) Die Krankenversicherungsträger können auf die von ihnen zu leistenden Erstattungsbeträge aufrechnen:
+- 1. vom Anspruchsberechtigten gemäß § 13 und nach den Bestimmungen des Allgemeinen Sozialversicherungsgesetzes geschuldete rückständige Beiträge samt Nebengebühren sowie die nach sonstigen gesetzlichen Bestimmungen einzuhebenden Beiträge und Umlagen einschließlich der darauf entfallenden Nebengebühren, soweit das Recht auf Einforderung nicht verjährt ist;
+- 2. zu Unrecht erbrachte, vom Anspruchsberechtigten gemäß § 9 zurückzuzahlende Erstattungsbeträge, soweit das Recht auf Rückforderung nicht verjährt ist;
+- 3. Vorschüsse, die auf Erstattungsbeträge gewährt wurden.
+(2) Der Krankenversicherungsträger kann über die im Abs. 1 bezeichneten Fälle hinaus mit den einzelnen Arbeitgebern eine schriftliche Vereinbarung über die Vornahme der Aufrechnung treffen, wenn dies der Verwaltungsvereinfachung dient.
+
+## Art. 1 § 15
+<!-- {"label":"Art. 1 § 15","id":"NOR12097403","since":"1974-09-01"} -->
+
+**Erstattungsfonds des Hauptverbandes**
+§ 15. (1) Beim Hauptverband ist ein Erstattungsfonds zu errichten, der eine ausgeglichene Gebarung der bei den Krankenversicherungsträgern errichteten Erstattungsfonds (§ 14) zu gewährleisten hat. Das Vermögen des Fonds ist getrennt vom sonstigen Vermögen des Hauptverbandes zu verwalten. § 14 Abs. 2 ist entsprechend anzuwenden.
+(2) Der Hauptverband hat hinsichtlich des Erstattungsfonds für jedes Geschäftsjahr (§ 14 Abs. 1 letzter Satz) einen Voranschlag und einen Rechnungsabschluß, der jedenfalls aus einer Erfolgsrechnung und einer Schlußbilanz zum Ende des Jahres bestehen muß, sowie einen Geschäftsbericht zu verfassen und dem Bundesministerium für soziale Verwaltung vorzulegen.
+(3) Die Mittel des Erstattungsfonds werden aufgebracht:
+- 1. durch die von den Krankenversicherungsträgern gemäß § 14 Abs. 1 abzuführenden Überschüsse der Erstattungsfonds;
+- 2. durch sonstige Einnahmen.
+(4) Der Hauptverband hat die zur Deckung der bei den Erstattungsfonds der einzelnen Krankenversicherungsträger ausgewiesenen Gebarungsabgänge und zur Auffüllung der Rücklage (§ 14 Abs. 1) notwendigen Beträge aus dem bei ihm errichteten Erstattungsfonds zu überweisen (Erstattungsausgleich). Auf diese Beträge kann der Hauptverband über begründeten Antrag des Krankenversicherungsträgers Vorschüsse im erforderlichen Ausmaß gewähren.
+
+## Art. 1 § 17
+<!-- {"label":"Art. 1 § 17","id":"NOR12097405","since":"1974-09-01"} -->
+
+**Ausschüsse für die Erstattung der Arbeitgeberaufwendungen (Erstattungsausschüsse)**
+§ 17. (1) Beim Hauptverband ist ein Ausschuß einzurichten. Dieser Ausschuß besteht aus den neun Obmannstellvertretern der Gebietskrankenkassen aus dem Kreise der Arbeitgeber, drei Mitgliedern des Präsidialausschusses des Hauptverbandes aus dem Kreise der Arbeitgeber sowie vier Mitgliedern des Präsidialausschusses des Hauptverbandes aus dem Kreise der Arbeitnehmer. Diesem Ausschuß obliegt insbesondere:
+- 1. die Beratung hinsichtlich der Verwaltung des Sondervermögens durch den Hauptverband im Sinne des § 15 Abs. 1;
+- 2. die Beratung hinsichtlich der Durchführung des Erstattungsausgleiches im Sinne des § 15 Abs. 4;
+- 3. die Erstellung des im § 16 Abs. 2 genannten Gutachtens und dessen Weiterleitung an den Präsidialausschuß, wobei der Präsidialausschuß dieses Gutachten unter allfälliger Beifügung von Bemerkungen dem Bundesministerium für soziale Verwaltung vorzulegen hat;
+- 4. die Verfassung eines jährlichen Berichtes über die Entwicklung der Krankenstände und die Ursachen dieser Entwicklung, falls ein Gutachten gemäß § 16 Abs. 2 nicht erstellt wurde;
+- 5. die Erarbeitung von Vorschlägen für Empfehlungen des Hauptverbandes an die Krankenversicherungsträger in allen mit der Durchführung der Bestimmungen dieses Abschnittes zusammenhängenden Angelegenheiten.
+(2) Bei den zur Durchführung der Leistung von Erstattungsbeträgen gemäß § 8 Abs. 4 zuständigen Krankenversicherungsträgern ist vom Vorstand ein Ausschuß einzusetzen. Dieser Ausschuß besteht aus drei Versicherungsvertretern des jeweiligen Krankenversicherungsträgers aus dem Kreise der Arbeitgeber sowie aus einem Versicherungsvertreter dieses Krankenversicherungsträgers aus dem Kreise der Arbeitnehmer. Dem Ausschuß obliegt die Beratung des Vorstandes in allen mit der Durchführung der Bestimmungen dieses Abschnittes zusammenhängenden Angelegenheiten.
+(3) Das Nähere über die Tätigkeit der Erstattungsausschüsse ist durch die Geschäftsordnung des Versicherungsträgers (Hauptverbandes) zu bestimmen.
+
+## Art. 1 § 18
+<!-- {"label":"Art. 1 § 18","id":"NOR12097406","since":"1974-09-01"} -->
+
+**Anwendung von Bestimmungen des Allgemeinen Sozialversicherungsgesetzes**
+§ 18. Für die Durchführung der Bestimmungen dieses Abschnittes gelten die nachstehenden Bestimmungen des Ersten, Fünften, Siebenten und Achten Teiles des Allgemeinen Sozialversicherungsgesetzes entsprechend:
+- 1. von den Bestimmungen des Ersten Teiles die §§ 33 bis 35, hievon § 34 Abs. 2 mit der Maßgabe, daß an Stelle der vorgeschriebenen Meldungen Listen über die von der Entgeltfortzahlung betroffenen Arbeitnehmer und das an diese Personen gezahlte Entgelt vorgelegt werden können, ferner die §§ 40 bis 43, 46, 47, 54 Abs. 2, 56, 56a Abs. 1, 57 bis 59, 62, 63 Abs. 1, 64 bis 69, 83, 101, 104 Abs. 4, 109 bis 113 und 115;
+- 2. von den Bestimmungen des Fünften Teiles die §§ 336 und 337 Abs. 2;
+- 3. von den Bestimmungen des Siebenten Teiles
+  - a) § 354 mit der Maßgabe, daß der Anspruch auf den Erstattungsbetrag dem Anspruch auf eine Versicherungsleistung aus der Krankenversicherung gleichzuhalten, jedoch eine sachliche Zuständigkeit der Schiedsgerichte nicht gegeben ist,
+  - b) die §§ 355 und 357 bis 360,
+  - c) die §§ 361, 367 und 368, dessen Abs. 2 auch anzuwenden ist, wenn der Krankenversicherungsträger keinen Bescheid erlassen hat,
+  - d) die §§ 409, 410 und 412 bis 414 mit der Maßgabe, daß hinsichtlich des Anspruches auf Leistung von Erstattungsbeträgen der Einspruch an den Landeshauptmann zusteht; eine Berufung an das Bundesministerium für soziale Verwaltung ist ausgeschlossen;
+- 4. die Bestimmungen des Achten Teiles über den Aufbau der Verwaltung.
+
+## Art. 7
+<!-- {"label":"Art. 7","id":"NOR12097414","since":"1974-09-01"} -->
+
+**Artikel VII**
+**ÜBERGANGSBESTIMMUNGEN**
+(1) Der Bund hat an den beim Hauptverband gemäß Art. I § 15 errichteten Erstattungsfonds einen einmaligen Zuschuß wie folgt zu leisten:
+- a) am 15. September 1974 und am 15. Dezember 1974 für die Zeit vom 1. September 1974 bis 31. Dezember 1974 einen Betrag von je 150 Millionen Schilling,
+- b) am 15. Feber 1975 und am 15. August 1975 für das Jahr 1975 einen Betrag von je 125 Millionen Schilling,
+- c) am 15. Feber 1976 und am 15. August 1976 für das Jahr 1976 einen Betrag von je 100 Millionen Schilling.
+(2) Die Träger der Krankenversicherung haben an den beim Hauptverband errichteten Erstattungsfonds (Art. I § 15) einen einmaligen Zuschuß wie folgt zu leisten:
+- a) am 15. September 1974 einen Betrag von 100 Millionen Schilling,
+- b) im Jahre 1975 einen Betrag von 300 Millionen Schilling,
+- c) im Jahre 1976 einen Betrag von 300 Millionen Schilling.
+Der Hauptverband hat für die Aufteilung dieses Zuschusses auf die einzelnen Träger der Krankenversicherung einen Schlüssel festzusetzen, der unter Bedachtnahme auf den bei den einzelnen Trägern der Krankenversicherung im Jahresdurchschnitt des vorangegangenen Kalenderjahres ausgewiesenen Stand an Versicherten der im § 51 Abs. 1 Z. 1 lit. b des Allgemeinen Sozialversicherungsgesetzes bezeichneten Art zu ermitteln ist. Die Zuschüsse sind für die Jahre 1975 und 1976 in gleichen Teilbeträgen jeweils mit dem Beginn der in Betracht kommenden Kalendervierteljahre zu überweisen.
+(3) Art. I § 14 ist
+- a) für das Geschäftsjahr 1974 mit der Maßgabe anzuwenden, daß nur ein Überschuß, der ein Achtel der Aufwendungen für Erstattungsbeträge in diesem Geschäftsjahr übersteigt, an den Hauptverband abzuführen ist;
+- b) für das Geschäftsjahr 1975 mit der Maßgabe anzuwenden, daß nur ein Überschuß, der ein Siebentel der Aufwendungen für Erstattungsbeträge im vorangegangenen Geschäftsjahr übersteigt, an den Hauptverband abzuführen ist.
+(4) Der Beitrag des Bundes an den Erstattungsfonds nach dem Entgeltfortzahlungsgesetz ist im Jahre 1974 bei dem neu zu eröffnenden finanzgesetzlichen Ausgabenansatz 1/15677 „Beitrag des Bundes an den Erstattungsfonds“ zu verrechnen.
+(5) Die Bedeckung für die Mehrausgaben aus dem zu Lasten des finanzgesetzlichen Ansatzes 1/15677 bereitzustellenden Betrag von 300 Millionen Schilling ist in den beim finanzgesetzlichen Ansatz 2/52014 zu erwartenden Mehreinnahmen zu finden.
+
+## Art. 9
+<!-- {"label":"Art. 9","id":"NOR12097416","since":"1974-09-01"} -->
+
+**Artikel IX**
+**INKRAFTTRETEN UND VOLLZIEHUNG**
+(1) Dieses Bundesgesetz tritt hinsichtlich des Art. I § 13 und des Art. VI Z. 1 und 2 mit dem Beginn des Beitragszeitraumes (§ 44 Abs. 2 ASVG) September 1974, im übrigen mit 1. September 1974 in Kraft.
+(2) Im Arbeits(Kalender)jahr, in das der Geltungsbeginn dieses Bundesgesetzes fällt, sind auf die Anspruchsdauer gemäß § 2 Zeiten, für die vor dem Inkrafttreten dieses Bundesgesetzes volles oder Teilentgelt für Arbeitsverhinderungen wegen Krankheit (Unglücksfall), Arbeitsunfall oder Berufskrankheit bezogen wurde, zur Hälfte anzurechnen.
+(3) Mit der Vollziehung dieses Bundesgesetzes ist der Bundesminister für soziale Verwaltung, soweit Art. VII die Beteiligung des Bundes am Erstattungsfonds vorsieht, der Bundesminister für soziale Verwaltung im Einvernehmen mit dem Bundesminister für Finanzen betraut.
