@@ -250,8 +250,9 @@ Die bei den statistischen Erhebungen in Erfüllung der Auskunftspflicht gemachte
 § 19. Mit der Vollziehung dieses Bundesgesetzes ist der Bundesminister für Wissenschaft und Forschung, hinsichtlich der §§ 6 Abs. 2 und 5, 7 Abs. 2, 5 und 6, 8 Abs. 1 bis 3, 9 Abs. 3, 14 Abs. 3 und 15 Abs. 1 im Einvernehmen mit dem Bundesminister für Unterricht und Kunst, betraut.
 
 ## § 20
-<!-- {"label":"§ 20","id":"NOR12124860","since":"1993-10-01"} -->
+<!-- {"label":"§ 20","id":"NOR40023861","since":"2001-11-28","amended_by":"BGBl. I Nr. 136/2001"} -->
 
 **Inkrafttreten**
 § 20. (1) Dieses Bundesgesetz tritt, soweit in Abs. 2 nichts anderes bestimmt ist, mit 1. Oktober 1993 in Kraft.
 (2) Die §§ 6, 7, 8, 9, 10 und 11 treten mit dem der Kundmachung folgenden Tag in Kraft.
+(3) § 18 in der Fassung des Bundesgesetzes BGBl. I Nr. 136/2001 tritt mit 1. Jänner 2002 in Kraft.
