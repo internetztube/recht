@@ -1539,11 +1539,12 @@ wenn der Verzug vor dem 1. Jänner 1995 eingetreten ist.
 - 2. Auf Gruppenversicherte, die vor dem 1. Jänner 1995 in eine Gruppenversicherung eingetreten sind, ist er mit der Maßgabe anzuwenden, daß bei der Berechnung der Einzelversicherungsprämie die Versicherungsdauer im Gruppenversicherungsvertrag nur im Ausmaß der in der Prämienkalkulation der Gruppenversicherung enthaltenen Alterungsrückstellung zu berücksichtigen ist. Diese Versicherten haben überdies nach dem 31. Dezember 1994 das Recht, die volle Anwendung des § 178m gegen Zahlung einer höheren Prämie zu verlangen, die für diese Fälle vom Versicherer in seinem Tarif angemessen festzusetzen ist.
 
 ## § 191c
-<!-- {"label":"§ 191c","id":"NOR12039293","since":"1997-01-11","amended_by":"BGBl. I Nr. 6/1997"} -->
+<!-- {"label":"§ 191c","id":"NOR40018145","since":"2001-05-09","amended_by":"BGBl. I Nr. 48/2001"} -->
 
 § 191c. (1) § 178c Abs. 2 in der Fassung des Bundesgesetzes BGBl. Nr. 447/1996 tritt mit 1. September 1996 in Kraft.
 (2) Die Aufhebung des § 5a und die §§ 5b, 165a sowie 191b Abs. 3 zweiter Satz in der Fassung des Bundesgesetzes BGBl. I Nr. 6/1997 treten mit 1. Jänner 1997 in Kraft.
 (3) Die §§ 5b und 165a in der Fassung des Bundesgesetzes BGBl. I Nr. 6/1997 sind auf Verträge, die vor dem 1. Jänner 1997 geschlossen worden sind, nicht anzuwenden.
+(4) § 178g Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 48/2001 tritt mit 1. September 2001 in Kraft.
 
 ## § 191d
 <!-- {"label":"§ 191d","id":"NOR12041199","since":"1999-08-14","amended_by":"BGBl. I Nr. 150/1999"} -->
@@ -1554,6 +1555,14 @@ wenn der Verzug vor dem 1. Jänner 1995 eingetreten ist.
 <!-- {"label":"§ 192","id":"NOR12026632","since":"1959-04-06"} -->
 
 § 192. Mit der Vollziehung dieses Bundesgesetzes ist das Bundesministerium für Justiz im Einvernehmen mit dem Bundesministerium für Finanzen betraut.
+
+## Art. 5
+<!-- {"label":"Art. 5","id":"NOR40018146","since":"2001-05-09"} -->
+
+**Artikel V**
+**Umsetzung**
+**(Anm.: aus BGBl. I Nr. 48/2001, zu BGBl. Nr. 2/1959)**
+Mit diesem Bundesgesetz wird die Richtlinie 1999/44/EG zu bestimmten Aspekten des Verbrauchsgüterkaufs und der Garantien für Verbrauchsgüter, ABl. Nr. L 171 vom 7. Juli 1999, S 12, umgesetzt.
 
 ## Art. 32
 <!-- {"label":"Art. 32","id":"NOR12160352","since":"1998-01-01"} -->
