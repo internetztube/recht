@@ -1181,7 +1181,7 @@ Strafbestimmungen
 (2) Mit der Vollziehung des § 60 Abs. 2 lit. b ist der Bundesminister für Familie, Jugend und Konsumentenschutz betraut.
 
 ## Art. 7 § 79
-<!-- {"label":"Art. 7 § 79","id":"NOR12111712","since":"1996-05-01","amended_by":"BGBl. Nr. 201/1996"} -->
+<!-- {"label":"Art. 7 § 79","id":"NOR12112160","since":"1996-08-21","amended_by":"BGBl. Nr. 417/1996"} -->
 
 **Inkrafttreten**
 § 79. (1) § 14 Abs. 7, § 18 Abs. 8, § 31a Abs. 10 bis 12, § 40a erster Satz und § 60 Abs. 2 lit. b in der Fassung des Bundesgesetzes BGBl. Nr. 833/1992 treten mit 1. Jänner 1993 in Kraft.
@@ -1215,6 +1215,10 @@ Strafbestimmungen
 (29) § 21 Abs. 1 und 2 und § 46 Abs. 4 in der Fassung des Bundesgesetzes BGBl. Nr. 201/1996 treten mit 1. Juli 1996 in Kraft.
 (30) § 44 Abs. 1 Z 2 und § 59 samt Überschrift in der Fassung der Bundesgesetze BGBl. Nr. 314/1994 und 201/1996 treten mit dem im Abs. 11 genannten Zeitpunkt in Kraft.
 (31) § 21 Abs. 10 tritt mit Ablauf des 30. April 1996 außer Kraft.
+(32) § 36 Abs. 3 lit. B sublit. c in der Fassung des Bundesgesetzes BGBl. Nr. 411/1996 tritt mit 1. April 1996 in Kraft.
+(33) § 12 Abs. 3 lit. g, § 21 Abs. 1, § 25 Abs. 2, § 36 Abs. 3 lit. A und 6, § 42 Abs. 1, § 43, § 49 Abs. 2 und § 81 Abs. 2 in der Fassung des Bundesgesetzes BGBl. Nr. 411/1996 treten mit 1. Mai 1996 in Kraft.
+(34) § 36a Abs. 3 und 5 und § 36b Abs. 2 in der Fassung des Bundesgesetzes BGBl. Nr. 411/1996 treten mit 1. August 1996 in Kraft.
+(35) § 36a Abs. 2 in der Fassung des Bundesgesetzes BGBl. Nr. 417/1996 tritt mit 1. Juli 1996 in Kraft.
 
 ## Art. 7 § 80
 <!-- {"label":"Art. 7 § 80","id":"NOR12111402","since":"1996-03-30","amended_by":"BGBl. Nr. 153/1996"} -->
