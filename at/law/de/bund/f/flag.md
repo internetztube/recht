@@ -1033,6 +1033,12 @@ im Ausmaß von 125 v. H. der Beitragsgrundlage zu entrichten. Die Beitragsgrundl
 
 § 50x. Die §§ 39g und 39h in der Fassung des Bundesgesetzes BGBl. I Nr. 136/2004 treten mit 1. Jänner 2005 in Kraft.
 
+## § 50y
+<!-- {"label":"§ 50y","id":"NOR40059693","since":"2004-12-16","amended_by":"BGBl. I Nr. 142/2004"} -->
+
+§ 50y. (1) § 39j Abs. 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 142/2004 tritt mit 1. Jänner 2005 in Kraft.
+(2) Die §§ 3 Abs. 2 und 38a Abs. 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 142/2004 treten mit 1. Mai 2004 in Kraft. Ausgenommen sind jene Fälle, in denen bis einschließlich des Tages der Kundmachung dieses Bundesgesetzes Asyl nach dem Asylgesetz 1997 gewährt wurde.
+
 ## § 51
 <!-- {"label":"§ 51","id":"NOR40036155","since":"2002-09-01","amended_by":"BGBl. I Nr. 158/2002"} -->
 
