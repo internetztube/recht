@@ -413,7 +413,7 @@ In den Fällen der Z 1 und 2 tritt an die Stelle der Nächtigungsgebühr die Rei
 (4) Wird der Beamte bei Dienstreisen oder bei Dienstverrichtungen im Dienstort, für die er eine Bauschvergütung bezieht, wegen Verhinderung - abgesehen von dem Falle des normalmäßigen Erholungsurlaubes - vertreten, so wird die Bauschvergütung verhältnismäßig gekürzt.
 
 ## § 22
-<!-- {"label":"§ 22","id":"NOR12110397","since":"1995-05-01","amended_by":"BGBl. Nr. 297/1995"} -->
+<!-- {"label":"§ 22","id":"NOR12114734","since":"1998-07-01","amended_by":"BGBl. I Nr. 123/1998"} -->
 
 **ABSCHNITT V**
 **Dienstzuteilung**
@@ -430,6 +430,7 @@ In den Fällen der Z 1 und 2 tritt an die Stelle der Nächtigungsgebühr die Rei
 (4) Erkrankt oder stirbt der Beamte während der Dienstzuteilung, so finden sinngemäß die Bestimmungen des §14 Abs.2 und 3 Anwendung.
 (5) Wird der Beamte einer in seinem Wohnort gelegenen Dienststelle zugeteilt, so hat er weder auf eine Reisekostenvergütung noch auf die in den Abs.1 und 2 angeführten Gebühren einen Anspruch.
 (6) Im Falle einer Dienstzuteilung gemäß §38a Abs.1 des Beamten-Dienstrechtsgesetzes1979 (BDG1979), BGBl. Nr.333, sind die aus diesem Grund anfallenden Reisegebühren vom anfordernden Ressort zu tragen.
+(7) Ein Beamter, der nach dem 30.Juni 1998 gemäß §39a BDG1979 für einen zumindest zweijährigen Zeitraum ins Ausland entsandt wird, hat Anspruch auf Übersiedlungsgebühren gemäß den §§28 bis 33 für die Übersiedlung ins Ausland und aus Anlaß der Beendigung der Entsendung für die Übersiedlung ins Inland, wenn er tatsächlich übersiedelt.
 
 ## § 23
 <!-- {"label":"§ 23","id":"NOR12108006","since":"1994-04-01","amended_by":"BGBl. Nr. 665/1994"} -->
@@ -716,20 +717,19 @@ auf, so gebührt dem Beamten einmal im Jahr eine Entschädigung zur Abdeckung de
 §38. Die anweisende Dienststelle überprüft die Reiserechnung und veranlaßt ohne Verzug die Auszahlung des gebührlich befundenen Betrages.
 
 ## § 39
-<!-- {"label":"§ 39","id":"NOR12108012","since":"1994-04-01","amended_by":"BGBl. Nr. 665/1994"} -->
+<!-- {"label":"§ 39","id":"NOR12114736","since":"1998-07-01","amended_by":"BGBl. I Nr. 123/1998"} -->
 
 **Gendarmeriedienst**
-§39. (1) Für den normalen Sicherheits- und Patrouillendienst, den Funkpatrouillendienst und den motorisierten Verkehrsdienst sowie andere regelmäßig zu leistende und in der Natur des Dienstes gelegene Dienstverrichtungen außerhalb des Dienstortes im Überwachungsrayon der Bezirksgendarmeriekommanden, Gendarmerieposten, Außenstellen der Gendarmerieposten, Verkehrsposten, Motorbootstationen und Außenstellen der Verkehrsabteilungen gebührt anstelle der Tagesgebühren nach dem I. Hauptstück eine monatliche Pauschalvergütung. Für jede in Anspruch genommene Nachtunterkunft gebührt eine Nächtigungsgebühr.
-(2) Die Pauschalvergütung nach Abs.1 beträgt:
-1. für die Bezirksgendarmeriekommandanten, deren
-Stellvertreter und die Beamten der Außenstellen
-der Verkehrsabteilungen ....................... 1 260S,
-2. für die übrigen Beamten ....................... 630S.
-(3) Als Überwachungsrayon im Sinne des Abs.1 gilt:
-- 1. für die Beamten der Bezirksgendarmeriekommanden, Gendarmerieposten, deren Außenstellen und der Verkehrsposten der Bereich der zuständigen Bezirksverwaltungsbehörde,
-- 2. für die Beamten der Stromgendarmerieposten, Motorbootstationen und Außenstellen der Verkehrsabteilungen der dauernd zugewiesene Überwachungsbereich.
-(4) Die Pauschalvergütung nach Abs.1 entfällt für Zeiten, für die ein Gendarmeriebeamter Gebühren nach den §§22 und 34 erhält. Werden die Gebühren nach den §§22 und 34 nur für einen Teil des Monats bezogen, gebührt für den restlichen Teil des Monats je Tag ein Dreißigstel der Pauschalvergütung. Ist der sich bei dieser Teilung ergebende Betrag nicht durch 0,10S teilbar, so ist er auf den nächsthöheren durch 0,10S teilbaren Betrag aufzurunden. Im übrigen ist auf den Anspruch und das Ruhen dieser Pauschalvergütung §15 Abs.5 des Gehaltsgesetzes1956 sinngemäß anzuwenden.
-(5) Werden diese Gendarmeriebeamten zu einem Einsatz herangezogen, der nicht zum normalen Sicherheits- und Patrouillendienst gehört, so ist das I. Hauptstück anzuwenden. Als solche Einsätze gelten Dienstleistungen bei alpinen Rettungs- und Bergungsaktionen, Elementarereignissen, Großbränden, Unfällen im Eisenbahn-, Schiffs- und Flugverkehr und besondere Wachdienste sowie Dienstleistungen (Kommandierungen) aus besonderen Anlässen zur Verstärkung oder Unterstützung anderer Gendarmeriedienststellen, sofern diese außerhalb des eigenen Dienstortes liegen und nicht §22 anzuwenden ist.
+§39. (1) Gendarmeriebeamten der Bezirksgendarmeriekommanden, Gendarmerieposten und deren Außenstellen, Grenzkontrollstellen und Grenzüberwachungsposten, Motorbootstationen und Außenstellen der Verkehrsabteilungen gebührt für die mit dem Exekutivdienst zusammenhängenden Dienstzuteilungen bis zu 24 Stunden und Dienstreisen im politischen Bezirk, wenn jedoch ein über den politischen Bezirk hinausgehender Überwachungsrayon festgesetzt ist, im Überwachungsrayon, anstelle der Tagesgebühren nach dem I. Hauptstück eine monatliche Pauschalvergütung. Für jede in Anspruch genommene Nachtunterkunft gebührt eine Nächtigungsgebühr.
+(2) Die Pauschalvergütung nach Abs.1 beträgt
+- 1. für die Bezirksgendarmeriekommandanten und die Referatsleiter der Bezirksgendarmeriekommanden, Beamten der Außenstellen der Verkehrsabteilungen und Beamte der Grenzdienststellen, die eine die Bundesgrenze überschreitende Grenzkontrolle in Zügen durchführen .............................. 1 260S,
+- 2. für alle übrigen Beamten ....................... 630S.
+(3) Die Pauschalvergütung nach Abs.1 entfällt für Zeiten, für die ein Gendarmeriebeamter Gebühren nach den §§22 und 34 erhält. Werden die Gebühren nach den §§22 und 34 nur für einen Teil des Monates bezogen, gebührt für den restlichen Teil des Monates je Tag ein Dreißigstel der Pauschalvergütung. Ist der sich bei dieser Teilung ergebende Betrag nicht durch 0,10S teilbar, so ist er auf den nächsthöheren durch 0,10S teilbaren Betrag aufzurunden. Im übrigen ist auf den Anspruch und das Ruhen dieser Pauschalvergütung §15 Abs.5 des Gehaltsgesetzes1956 anzuwenden.
+
+## § 39a
+<!-- {"label":"§ 39a","id":"NOR12114737","since":"1998-07-01","amended_by":"BGBl. I Nr. 123/1998"} -->
+
+§39a. Für Gendarmeriebeamte, die an Veranstaltungen zum Zwecke der eigenen Aus- und Fortbildung teilnehmen oder zur regelmäßig wiederkehrenden Erfüllung gesetzlicher Aufgaben herangezogen werden, kann, soweit nicht §39 Anwendung findet, der zuständige Bundesminister im Einvernehmen mit dem Bundesminister für Finanzen aus Zweckmäßigkeitsgründen anstelle der zukommenden Gebühren gegen jederzeitigen Widerruf eine Pauschalvergütung festlegen. Diese Pauschalvergütung ist für einzelne Gebühren oder für ihre Gesamtheit mit der Maßgabe zu bemessen, daß sie in keinem Fall über das Ausmaß der nach diesem Bundesgesetz zustehenden Gebühren hinausgeht. Werden Reisegebühren der Höhe oder der Anspruchsberechtigung nach geändert, so ist die Pauschalvergütung mit gleicher Wirksamkeit verhältnismäßig abzuändern.
 
 ## § 40
 <!-- {"label":"§ 40","id":"NOR12093294","since":"1965-02-01","amended_by":"BGBl. Nr. 54/1956"} -->
