@@ -238,7 +238,7 @@ Zuständigkeit für Erledigungen; Formalprüfer
 § 24b. Bei allen in diesem Bundesgesetz verwendeten personenbezogenen Bezeichnungen gilt die gewählte Form für beide Geschlechter.
 
 ## § 25
-<!-- {"label":"§ 25","id":"NOR12040294","since":"1998-12-05","amended_by":"BGBl. I Nr. 175/1998"} -->
+<!-- {"label":"§ 25","id":"NOR40025010","since":"2001-12-19","amended_by":"BGBl. I Nr. 143/2001"} -->
 
 Inkrafttreten
 § 25. (1) Dieses Bundesgesetz tritt hinsichtlich europäischer Patentanmeldungen und Patente mit dem Inkrafttreten des EPÜ für die Republik Österreich (Art. 169 EPÜ), hinsichtlich internationaler Anmeldungen mit dem Inkrafttreten des PCT für die Republik Österreich (Art. 63 PCT) in Kraft.
@@ -246,6 +246,12 @@ Inkrafttreten
 (3) § 8 Abs. 2 und § 26 Abs. 4 in der Fassung des Bundesgesetzes BGBl. Nr. 181/1996 treten mit Beginn des dritten auf die Kundmachung des Bundesgesetzes BGBl. Nr. 181/1996 folgenden Monats in Kraft.
 (4) § 1 Z 7 und 8, § 3 samt Überschrift, § 9 samt Überschrift, § 10 Abs. 1, §§ 24a und 24b sowie § 26 Abs. 5 in der Fassung des Bundesgesetzes BGBl. I Nr. 175/1998 treten mit Beginn des zweiten auf die Kundmachung des Bundesgesetzes BGBl. I Nr. 175/1998 folgenden Monats in Kraft. Zugleich tritt § 10 Abs. 3 außer Kraft.
 (5) § 15 Abs. 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 175/1998 tritt mit 1. Juli 1998 in Kraft.
+(6) § 22 Abs. 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 143/2001 tritt mit 1. Jänner 2002 in Kraft.
+
+## § 25a
+<!-- {"label":"§ 25a","id":"NOR40025011","since":"2001-12-19","amended_by":"BGBl. I Nr. 143/2001"} -->
+
+§ 25a. Verordnungen auf Grund dieses Bundesgesetzes in seiner jeweiligen Fassung dürfen bereits von dem Tag an erlassen werden, der der Kundmachung des durchzuführenden Bundesgesetzes folgt; sie dürfen jedoch nicht vor den durchzuführenden Gesetzesbestimmungen in Kraft treten.
 
 ## § 26
 <!-- {"label":"§ 26","id":"NOR12040295","since":"1999-02-01","amended_by":"BGBl. I Nr. 175/1998"} -->
