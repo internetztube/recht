@@ -1810,7 +1810,7 @@ Fristen.
 § 172. Soweit in anderen gesetzlichen Vorschriften auf Vorschriften des Gesetzes vom 21. Mai 1868, RGBl. Nr. 46, verwiesen wird, treten an deren Stelle die entsprechenden Vorschriften dieses Bundesgesetzes.
 
 ## § 173
-<!-- {"label":"§ 173","id":"NOR12110073","since":"1995-01-13","amended_by":"BGBl. Nr. 43/1995"} -->
+<!-- {"label":"§ 173","id":"NOR12110396","since":"1995-05-05","amended_by":"BGBl. Nr. 297/1995"} -->
 
 § 173. (1) Dieses Bundesgesetz tritt, soweit nicht in den §§ 168 und 169 etwas anderes bestimmt wird, am 1. Mai 1962 in Kraft.
 (2) Mit dem Inkrafttreten dieses Bundesgesetzes werden alle älteren gesetzlichen Vorschriften über Gegenstände, die in diesem Bundesgesetz geregelt sind, aufgehoben. Insbesondere werden aufgehoben:
@@ -1842,6 +1842,8 @@ Fristen.
 - 3. § 7 Abs. 2 Z 3 und 4, § 32 Abs. 3, §§ 36 bis 38, § 39 Abs. 1 und 3, § 40, § 41, § 43, § 44, § 45 Abs. 2, §§ 46 bis 46b, § 52 Abs. 1 Z 2 und § 65 mit 1. Oktober 1995.
 (8) § 65a, § 66 Abs. 2, § 67 Abs. 1, § 68d Abs. 2 und § 83 Abs. 2 in der Fassung des Bundesgesetzes BGBl. Nr. 43/1995 tritt mit 1. Jänner 1995 in Kraft.
 (9) § 52 Abs. 3 und § 79 Abs. 2 treten mit Ablauf des 30. Juni 1994 außer Kraft.
+(Anm.: Abs. 10 wurde nicht vergeben)
+(11) § 106 Abs. 1 und § 150 Abs. 1 in der Fassung des Bundesgesetzes BGBl. Nr. 297/1995 treten mit 1. Mai 1995 in Kraft.
 
 ## § 174
 <!-- {"label":"§ 174","id":"NOR12094735","since":"1962-05-01"} -->
