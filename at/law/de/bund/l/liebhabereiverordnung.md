@@ -80,11 +80,11 @@ Die Annahme von Liebhaberei kann in diesen Fällen nach Maßgabe des § 2 Abs. 4
 § 7. Ergehen Bescheide gemäß § 200 Abs. 1 BAO vorläufig, weil zwar noch ungewiß, aber wahrscheinlich ist, daß Liebhaberei vorliegt, so berührt dies nicht die Verpflichtung zur Führung von Büchern und Aufzeichnungen.
 
 ## § 8
-<!-- {"label":"§ 8","id":"NOR12056109","since":"1997-11-29","amended_by":"BGBl. II Nr. 358/1997"} -->
+<!-- {"label":"§ 8","id":"NOR12057171","since":"1999-01-15","amended_by":"BGBl. II Nr. 15/1999"} -->
 
-Abschnitt IV
+**Abschnitt IV**
 § 8. (1) Abschnitt I und II sind anzuwenden
 - 1. bei der Einkommen- und Körperschaftsteuer erstmalig bei der Veranlagung für das Jahr 1993
 - 2. bei der Umsatzsteuer ab dem 1. Jänner 1993.
 (2) Die Verordnung vom 18. Mai 1990, BGBl. Nr. 322/1990, tritt mit 31. Dezember 1992 außer Kraft.
-(3) § 1 Abs. 2 Z 1, 2 und 3 und § 2 Abs. 3 und 4 in der Fassung der Verordnung BGBl. II Nr. 358/1997 sind auf entgeltliche Überlassungen anzuwenden, wenn der maßgebliche Zeitraum (absehbare Zeitraum, Kalkulationszeitraum, überschaubare Zeitraum) nicht vor dem 14. November 1997 begonnen hat. Bei Betätigungen im Sinne des § 1 Abs. 2 Z 3 in der Fassung der Verordnung BGBl. II Nr. 358/1997, die bisher als Betätigungen im Sinne des § 1 Abs. 2 in der Fassung vor der Verordnung BGBl. II Nr. 358/1997 zu beurteilen waren, kann der Abgabepflichtige gegenüber jenem Finanzamt, das für die Erhebung der Abgaben vom Einkommen bzw. für die Feststellung der Einkünfte zuständig ist, bis 31. Dezember 1998 schriftlich erklären, daß § 1 Abs. 2 Z 1, 2 und 3 und § 2 Abs. 4 in der Fassung der Verordnung BGBl. II Nr. 358/1997 auf alle nicht endgültig rechtskräftig veranlagten Jahre anzuwenden ist.
+(3) § 1 Abs. 2 Z 1, 2 und 3 und § 2 Abs. 3 und 4 in der Fassung der Verordnung BGBl. II Nr. 358/1997 sind auf entgeltliche Überlassungen anzuwenden, wenn der maßgebliche Zeitraum (absehbare Zeitraum, Kalkulationszeitraum, überschaubare Zeitraum) nicht vor dem 14. November 1997 begonnen hat. Bei Betätigungen im Sinne des § 1 Abs. 2 Z 3 in der Fassung der Verordnung BGBl. II Nr. 358/1997, die bisher als Betätigungen im Sinne des § 1 Abs. 2 in der Fassung vor der Verordnung BGBl. II Nr. 358/1997 zu beurteilen waren, kann der Abgabepflichtige gegenüber jenem Finanzamt, das für die Erhebung der Abgaben vom Einkommen bzw. für die Feststellung der Einkünfte zuständig ist, bis 31. Dezember 1999 schriftlich erklären, daß § 1 Abs. 2 Z 1, 2 und 3 und § 2 Abs. 4 in der Fassung der Verordnung BGBl. II Nr. 358/1997 auf alle nicht endgültig rechtskräftig veranlagten Jahre anzuwenden ist.
