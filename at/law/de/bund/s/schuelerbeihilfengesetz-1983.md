@@ -27,7 +27,7 @@ Die Erlassung und Aufhebung von Vorschriften, wie sie in diesem Bundesgesetz ent
 Sonstige Bezüge gemäß § 67 Abs. 1 EStG 1972 in der Höhe bis zu 8 500 S sowie steuerfreie Zulagen und Zuschläge gemäß § 68 EStG 1972 gelten nicht als Einkünfte im Sinne dieses Bundesgesetzes.
 
 ## Art. 2 § 1
-<!-- {"label":"Art. 2 § 1","id":"NOR12126997","since":"1997-03-01","amended_by":"BGBl. I Nr. 34/1997"} -->
+<!-- {"label":"Art. 2 § 1","id":"NOR12126998","since":"1997-03-28","amended_by":"BGBl. I Nr. 34/1997"} -->
 
 **ARTIKEL II**
 **Anspruchsberechtigte und Arten der Beihilfen**
@@ -110,7 +110,7 @@ des Schülers, seiner Eltern und seines Ehegatten.
 - 3. bei Einkünften aus selbständiger Arbeit oder Gewerbebetrieb 10 Prozent dieser Einkünfte.
 
 ## Art. 2 § 8
-<!-- {"label":"Art. 2 § 8","id":"NOR12127001","since":"1997-03-01","amended_by":"BGBl. I Nr. 34/1997"} -->
+<!-- {"label":"Art. 2 § 8","id":"NOR12127002","since":"1997-03-28","amended_by":"BGBl. I Nr. 34/1997"} -->
 
 **Günstiger Schulerfolg**
 §8. (1) Der günstige Schulerfolg ist gegeben:
@@ -126,14 +126,14 @@ des Schülers, seiner Eltern und seines Ehegatten.
 welche Prüfungen als Einzelprüfungen zu berücksichtigen sind, ist unter Bedachtnahme auf die Ausbildungs- und Prüfungsvorschriften durch Verordnung festzulegen.
 
 ## Art. 2 § 9
-<!-- {"label":"Art. 2 § 9","id":"NOR12125572","since":"1994-09-01","amended_by":"BGBl. Nr. 640/1994"} -->
+<!-- {"label":"Art. 2 § 9","id":"NOR12127003","since":"1997-03-28","amended_by":"BGBl. I Nr. 34/1997"} -->
 
 **Schulbeihilfe**
 §9. (1) Bei der Berechnung der Höhe der Schulbeihilfe ist von einem jährlichen Grundbetrag von 12 500S auszugehen.
 (2) Der Grundbetrag erhöht oder vermindert sich nach Maßgabe des §12.
 (3) Schulbeihilfen sind jeweils auf einen vollen Hundertschillingbetrag abzurunden oder aufzurunden. Hiebei werden Beträge bis einschließlich 50S abgerundet, Beträge über 50S aufgerundet. Ein Anspruch auf Schulbeihilfe besteht nicht, wenn die gemäß Abs.1 und 2 errechnete Schulbeihilfe, gegebenenfalls unter Einbeziehung einer gemäß §11 zustehenden Heimbeihilfe, 1000S jährlich unterschreitet.
 (4) (Anm.: aufgehoben durch BGBl. Nr.640/1994)
-(5) Sofern im Unterrichtsjahr nicht während zehn Monaten Unterricht erteilt wird, gebührt die Schulbeihilfe nur in der Höhe, die dem Verhältnis der Zahl der Monate, in denen Unterricht erteilt wird, zu zehn Monaten entspricht; hiebei sind Monate, in denen der Unterricht weniger als die Hälfte des Monats umfaßt, nicht zu berücksichtigen. Diese Bestimmung findet keine Anwendung, wenn das Unterrichtsjahr nur wegen der Ablegung einer Reife-, Befähigungs- oder Abschlußprüfung oder einer Ferialpraxis verkürzt ist.
+(5) Sofern im Unterrichtsjahr nicht während zehn Monaten Unterricht erteilt wird, gebührt die Schulbeihilfe nur in der Höhe, die dem Verhältnis der Zahl der Monate, in denen Unterricht erteilt wird, zu zehn Monaten entspricht; hiebei sind Monate, in denen der Unterricht weniger als die Hälfte des Monats umfaßt, nicht zu berücksichtigen. Diese Bestimmung findet keine Anwendung, wenn das Unterrichtsjahr nur wegen der Ablegung einer Reife-, Reife- und Diplom-, Diplom- oder Abschlußprüfung oder einer Ferialpraxis verkürzt ist.
 
 ## Art. 2 § 10
 <!-- {"label":"Art. 2 § 10","id":"NOR12125573","since":"1994-09-01","amended_by":"BGBl. Nr. 640/1994"} -->
@@ -146,21 +146,20 @@ welche Prüfungen als Einzelprüfungen zu berücksichtigen sind, ist unter Bedac
 (5) Erhält der Schüler eine Leistung auf Grund des Arbeitsmarktförderungsgesetzes oder des Arbeitslosenversicherungsgesetzes1977, so vermindert sich die besondere Schulbeihilfe um jenen Betrag, der sich durch den Abzug der Hälfte der nach Abs.1 zustehenden besonderen Schulbeihilfe von den Leistungen auf Grund des Arbeitsmarktförderungsgesetzes oder des Arbeitslosenversicherungsgesetzes1977 für den selben Zeitraum ergibt.
 
 ## Art. 2 § 11
-<!-- {"label":"Art. 2 § 11","id":"NOR12125574","since":"1994-09-01","amended_by":"BGBl. Nr. 640/1994"} -->
+<!-- {"label":"Art. 2 § 11","id":"NOR12127004","since":"1997-03-28","amended_by":"BGBl. I Nr. 34/1997"} -->
 
 **Heimbeihilfe**
 §11. (1) Die Heimbeihilfe gebührt Schülern, die zum Zwecke des Schulbesuches außerhalb des Wohnortes der Eltern wohnen, weil
 - 1. dieser Wohnort vom Schulort soweit entfernt ist, daß der tägliche Hin- und Rückweg nicht zumutbar ist und die Aufnahme in eine gleichartige öffentliche Schule, bei der der Hin- und Rückweg zumutbar wäre, nicht möglich war, oder
 - 2. sie eine Höhere Internatsschule (§38 des Schulorganisationsgesetzes) besuchen oder
 - 3. sie auf Grund des §123 des Fortgesetzes1975 in dem mit einer Forstfachschule verbundenen Schülerheim untergebracht sind oder
-- 4. sie in dem mit einer Bundeshebammenlehranstalt verbundenen Internat untergebracht sind oder
-- 5. sie wegen des Besuches einer land- oder forstwirtschaftlichen Schule gesetzlich verpflichtet sind, in einem mit der Schule verbundenen Schülerheim zu wohnen.
+- 4. sie wegen des Besuches einer land- oder forstwirtschaftlichen Schule gesetzlich verpflichtet sind, in einem mit der Schule verbundenen Schülerheim zu wohnen.
 An die Stelle des Wohnortes der Eltern tritt bei Halbwaisen der Wohnort eines Elternteils, bei Vollwaisen der Wohnort sonstiger Unterhaltsverpflichteter und bei Vollwaisen ohne Unterhaltsverpflichteten der eigener gewöhnliche Wohnort.
 (2) Bei der Berechnung der Höhe der Heimbeihilfe ist von einem jährlichen Grundbetrag von 15000S auszugehen.
 (3) Der Grundbetrag erhöht oder vermindert sich nach Maßgabe des §12.
 (4) Heimbeihilfen sind jeweils auf einen vollen Hundertschillingbetrag abzurunden oder aufzurunden. Hiebei werden Beträge bis einschließlich 50S abgerundet, Beträge über 50S aufgerundet. Ein Anspruch auf Heimbeihilfe besteht nicht, wenn die gemäß Abs.2 und 3 errechnete Heimbeihilfe, gegebenenfalls unter Einbeziehung einer gemäß §9 zustehenden Schulbeihilfe, 1000S jährlich unterschreitet.
 (5) (Anm.: aufgehoben durch BGBl. Nr.640/1994)
-(6) Sofern im Unterrichtsjahr nicht während zehn Monaten Unterricht erteilt wird, gebührt die Heimbeihilfe nur in der Höhe, die dem Verhältnis der Zahl der Monate, in denen Unterricht erteilt wird, zu zehn Monaten entspricht; hiebei sind Monate, in denen der Unterricht weniger als die Hälfte des Monats umfaßt, nicht zu berücksichtigen. Diese Bestimmung findet keine Anwendung, wenn das Unterrichtsjahr nur wegen der Ablegung einer Reife-, Befähigungs- oder Abschlußprüfung oder einer Ferialpraxis verkürzt ist.
+(6) Sofern im Unterrichtsjahr nicht während zehn Monaten Unterricht erteilt wird, gebührt die Heimbeihilfe nur in der Höhe, die dem Verhältnis der Zahl der Monate, in denen Unterricht erteilt wird, zu zehn Monaten entspricht; hiebei sind Monate, in denen der Unterricht weniger als die Hälfte des Monats umfaßt, nicht zu berücksichtigen. Diese Bestimmung findet keine Anwendung, wenn das Unterrichtsjahr nur wegen der Ablegung einer Reife-, Reife- und Diplom-, Diplom- oder Abschlußprüfung oder einer Ferialpraxis verkürzt ist.
 
 ## Art. 2 § 11a
 <!-- {"label":"Art. 2 § 11a","id":"NOR12126117","since":"1995-09-01","amended_by":"BGBl. Nr. 853/1995"} -->
@@ -212,35 +211,35 @@ Die Freibeträge dürfen jedoch die Summe der Einkünfte der jeweiligen Personen
 (11) (Anm.: aufgehoben durch BGBl. Nr.640/1994)
 
 ## Art. 2 § 13
-<!-- {"label":"Art. 2 § 13","id":"NOR12124671","since":"1994-01-01","amended_by":"BGBl. Nr. 186/1993"} -->
+<!-- {"label":"Art. 2 § 13","id":"NOR12127006","since":"1997-03-28","amended_by":"BGBl. I Nr. 34/1997"} -->
 
 **Zuständigkeit**
-§ 13. Zuständig ist in Beihilfenangelegenheiten von Schülern
-- 1. an Zentrallehranstalten (§ 3 Abs. 4 des Bundes-Schulaufsichtsgesetzes, BGBl. Nr. 240/1962, an land- und forstwirtschaftlichen Bundesschulen und höheren land- und forstwirtschaftlichen Privatschulen sowie an Forstfachschulen der Bundesminister für Unterricht und Kunst;
-- 2. an den nicht unter Z 1 fallenden land- und forstwirtschaftlichen Schulen in erster Instanz der für die Schule örtlich zuständige Landeshauptmann, in zweiter Instanz der Bundesminister für Unterricht und Kunst;
-- 3. an den Schulen für den medizinisch-technischen Fachdienst und an den Bundeshebammenlehranstalten in erster Instanz der für diese Schule örtlich zuständige Landeshauptmann, in zweiter Instanz der Bundesminister für Gesundheit, Sport und Konsumentenschutz;
-- 4. an den übrigen Schulen in erster Instanz der für die Schule örtlich zuständige Landesschulrat, in zweiter Instanz der Bundesminister für Unterricht und Kunst.
+§13. Zuständig ist in Beihilfenangelegenheiten von Schülern
+- 1. an Zentrallehranstalten (§3 Abs.4 des Bundes-Schulaufsichtsgesetzes, BGBl. Nr.240/1962, an land- und forstwirtschaftlichen Bundesschulen und höheren land- und forstwirtschaftlichen Privatschulen sowie an Forstfachschulen der Bundesminister für Unterricht und kulturelle Angelegenheiten;
+- 2. an den nicht unter Z1 fallenden land- und forstwirtschaftlichen Schulen in erster Instanz der für die Schule örtlich zuständige Landeshauptmann, in zweiter Instanz der Bundesminister für Unterricht und kulturelle Angelegenheiten;
+- 3. an den Schulen für den medizinisch-technischen Fachdienst in erster Instanz der für diese Schule örtlich zuständige Landeshauptmann, in zweiter Instanz der Bundesminister für Arbeit, Gesundheit und Soziales;
+- 4. an den übrigen Schulen in erster Instanz der für die Schule örtlich zuständige Landesschulrat, in zweiter Instanz der Bundesminister für Unterricht und kulturelle Angelegenheiten.
 
 ## Art. 2 § 14
-<!-- {"label":"Art. 2 § 14","id":"NOR12126118","since":"1995-09-01","amended_by":"BGBl. Nr. 853/1995"} -->
+<!-- {"label":"Art. 2 § 14","id":"NOR12127007","since":"1997-03-28","amended_by":"BGBl. I Nr. 34/1997"} -->
 
 **Anträge**
 §14. (1) Anträge auf Gewährung von Beihilfen können jederzeit eingebracht werden. Die Fahrtkostenbeihilfe gemäß §11a bedarf keines besonderen Antrages.
 (2) Sofern der Schüler minderjährig ist, sind die Anträge von den Erziehungsberechtigten einzubringen.
 (3) Die Anträge sind zusammen mit den vorgeschriebenen Nachweisen der Bedürftigkeit bei der in erster Instanz zuständigen Behörde einzubringen.
 (4) Unvollständige Anträge sind zur Ergänzung zurückzustellen; bis zum Ablauf des Unterrichtsjahres nicht ergänzte Anträge gelten als zurückgezogen.
-(5) Für den Antrag und die Nachweise der Bedürftigkeit sind die von den zuständigen Bundesministerien aufzulegenden Formblätter zu verwenden. Sofern das elterliche Einkommen maßgebend ist und der Antrag nicht von einem Elternteil (Wahlelternteil) gestellt wird, sind die Angaben der Familien- und Einkommensverhältnisse von einem Elternteil (Wahlelternteil) zu unterfertigen. Die Angaben über Vermögensverhältnisse im Sinne dieses Bundesgesetzes sind von den Personen, deren Vermögen zur Beurteilung der Bedürftigkeit heranzuziehen ist, zu unterfertigen.
+(5) Für den Antrag und die Nachweise der Bedürftigkeit sind die von den zuständigen Bundesministerien aufzulegenden Formblätter zu verwenden. Sofern das elterliche Einkommen maßgebend ist und der Antrag nicht von einem Elternteil (Wahlelternteil) gestellt wird, sind die Angaben der Familien- und Einkommensverhältnisse von einem Elternteil (Wahlelternteil) zu unterfertigen.
 (6) Die Erfüllung der Voraussetzungen des §2 Abs.1 Z3 und Abs.2 sowie der §§8 und 12 Abs.4 ist von der Leitung der Schule, die der Schüler besucht, auf dem Antrag zu bestätigen.
 
 ## Art. 2 § 15
-<!-- {"label":"Art. 2 § 15","id":"NOR12121098","since":"1988-09-01","amended_by":"BGBl. Nr. 378/1988"} -->
+<!-- {"label":"Art. 2 § 15","id":"NOR12127008","since":"1997-03-28","amended_by":"BGBl. I Nr. 34/1997"} -->
 
 **Nachweis der Bedürftigkeit**
-§15. (1) Personen, deren Einkommen und Vermögen zur Ermittlung der Bedürftigkeit nachzuweisen ist, haben dem Antragsteller die erforderlichen Nachweise an die Hand zu geben oder auf Verlangen der Behörde die für den Anspruch auf Beihilfen bedeutsamen Umstände offenzulagen. Die Träger der Sozialversicherung haben über Ersuchen der im §13 angeführten Behörden die Arbeitgeber von Personen, deren Einkommen und Vermögen zur Ermittlung der Bedürftigkeit nachzuweisen ist, bekanntzugeben.
+§15. (1) Personen, deren Einkommen zur Ermittlung der Bedürftigkeit nachzuweisen ist, haben dem Antragsteller die erforderlichen Nachweise an die Hand zu geben oder auf Verlangen der Behörde die für den Anspruch auf Beihilfen bedeutsamen Umstände offenzulagen. Die Träger der Sozialversicherung haben über Ersuchen der im §13 angeführten Behörden die Arbeitgeber von Personen, deren Einkommen zur Ermittlung der Bedürftigkeit nachzuweisen ist, bekanntzugeben.
 (2) Arbeitgeber, bezugsliquidierende und sonstige Stellen, die Beträge im Sinne der §§4 und 5 anweisen, haben alle Angaben, die zur Feststellung der Bedürftigkeit notwendig sind, binnen vier Wochen mitzuteilen.
 (3) Die Verpflichtungen gemäß Abs.1 und 2 können durch Verhängung von Zwangsstrafen erzwungen werden.
 (4) Offenlegungen, Meldungen und Nachweise nach diesem Bundesgesetz müssen vollständig und wahrheitsgetreu erfolgen.
-(5) Die Abgabenbehörden haben für Personen, deren Einkommen und Vermögen zur Beurteilung der Bedürftigkeit im Sinne des §3 heranzuziehen ist, im Rahmen ihres Wirkungsbereiches im Ermittlungsverfahren festgestellte und für die Abgabenfestsetzung bedeutsame Daten über Anfrage der in §13 angeführten Behörden bekanntzugeben, sofern der Beihilfenwerber seiner Mitwirkungsverpflichtung im Verfahren vor den Schülerbeihilfenbehörden nicht oder nicht ausreichend nachgekommen ist. Die abgabenrechtliche Geheimhaltungspflicht des §48a der Bundesabgabenordnung gilt für die in §13 angeführten Behörden sinngemäß. Die Auskunftspflicht der Abgabenbehörden erstreckt sich nicht auf solche Daten, die aus vorgelegten Abgabenbescheiden ersichtlich sind.
+(5) Die Abgabenbehörden haben für Personen, deren Einkommen zur Beurteilung der Bedürftigkeit im Sinne des §3 heranzuziehen ist, im Rahmen ihres Wirkungsbereiches im Ermittlungsverfahren festgestellte und für die Abgabenfestsetzung bedeutsame Daten über Anfrage der in §13 angeführten Behörden bekanntzugeben, sofern der Beihilfenwerber seiner Mitwirkungsverpflichtung im Verfahren vor den Schülerbeihilfenbehörden nicht oder nicht ausreichend nachgekommen ist. Die abgabenrechtliche Geheimhaltungspflicht des §48a der Bundesabgabenordnung gilt für die in §13 angeführten Behörden sinngemäß. Die Auskunftspflicht der Abgabenbehörden erstreckt sich nicht auf solche Daten, die aus vorgelegten Abgabenbescheiden ersichtlich sind.
 
 ## Art. 2 § 16
 <!-- {"label":"Art. 2 § 16","id":"NOR12127009","since":"1997-03-01","amended_by":"BGBl. I Nr. 34/1997"} -->
@@ -338,21 +337,24 @@ Die Freibeträge dürfen jedoch die Summe der Einkünfte der jeweiligen Personen
 (2) Abweichend von §12 Abs.4 ist im Gymnasium oder Realgymnasium oder Wirtschaftskundlichen Realgymnasium für Berufstätige der ausgezeichnete Schulerfolg für das Sommersemester 1997 in gleicher Weise wie der günstige Schulerfolg gemäß Abs.1 nachzuweisen, doch darf keine Abschlußprüfungsnote schlechter als drei sein, bei mehreren maßgeblichen Abschlußprüfungen der Notendurchschnitt 2,5 nicht übersteigen.
 
 ## Art. 2 § 25
-<!-- {"label":"Art. 2 § 25","id":"NOR12124674","since":"1994-01-01","amended_by":"BGBl. Nr. 186/1993"} -->
+<!-- {"label":"Art. 2 § 25","id":"NOR12127012","since":"1997-03-28","amended_by":"BGBl. I Nr. 34/1997"} -->
 
-§ 25. Mit der Vollziehung sind betraut:
-- 1. des § 1 Abs. 3, des § 20a und des § 21 Abs. 6 erster Satz der Bundesminister für Justiz,
-- 2. des § 21 Abs. 6 zweiter Satz und des § 22 der Bundesminister für Finanzen,
-- 3. hinsichtlich der Schulen für den medizinisch-technischen Fachdienst und der Bundeshebammenlehranstalten der Bundesminister für Gesundheit, Sport und Konsumentenschutz und
-- 4. im übrigen der Bundesminister für Unterricht und Kunst.
+§25. Mit der Vollziehung sind betraut:
+- 1. des §1 Abs.3, des §20a und des §21 Abs.6 erster Satz der Bundesminister für Justiz,
+- 2. des §21 Abs.6 zweiter Satz und des §22 der Bundesminister für Finanzen,
+- 3. hinsichtlich der Schulen für den medizinisch-technischen Fachdienst der Bundesminister für Arbeit, Gesundheit und Soziales und
+- 4. im übrigen der Bundesminister für Unterricht und kulturelle Angelegenheiten.
 
 ## Art. 2 § 26
-<!-- {"label":"Art. 2 § 26","id":"NOR12126120","since":"1995-12-23","amended_by":"BGBl. Nr. 853/1995"} -->
+<!-- {"label":"Art. 2 § 26","id":"NOR12127013","since":"1997-03-28","amended_by":"BGBl. I Nr. 34/1997"} -->
 
 §26. (1) §1 Abs.7, §3 Abs.2, §8 Abs.2, §11 Abs.1, §12 Abs.9 und 11, §13, §16 Abs.2, §18 Abs.2 sowie §25 dieses Bundesgesetzes in der Fassung des Bundesgesetzes BGBl. Nr.186/1993 treten gleichzeitig mit dem Inkrafttreten des Abkommens über den Europäischen Wirtschaftsraum *1) in Kraft.
 (2) §1 Abs.7, §3, §4 Abs.2, §5 Z2, §6, §9 Abs.1, §10, §11 Abs.2, §12 Abs.2 bis 6 und 8 bis 10, §18 Abs.2 und 3 sowie §24a dieses Bundesgesetzes in der Fassung des Bundesgesetzes BGBl. Nr.640/1994 treten mit 1.September 1994 in Kraft.
 (3) Die Aufhebung des §7, §9 Abs.4, §11 Abs.5 und des §12 Abs.11 durch das Bundesgesetz BGBl. Nr.640/1994 erfolgt mit 1.September 1994.
 (4) §1 Abs.1 und 2, §11a, §14 Abs.1 und §18 Abs.2 und 3 in der Fassung des Bundesgesetzes BGBl. Nr.853/1995 treten mit 1.September 1995 in Kraft.
+(5) Die nachstehend genannten Bestimmungen dieses Bundesgesetzes in der Fassung des Bundesgesetzes BGBl.I Nr.34/1997 treten wie folgt in Kraft:
+- 1. §1 Abs.2, §8 Abs.4, §9 Abs.5, §11 Abs.1 und 6, §13, (Anm.: es fehlt der Entfall §14 Abs.5 letzter Satz), §15 Abs.1 und 5 sowie §25 mit Ablauf des Tages der Kundmachung im Bundesgesetzblatt,
+- 2. §1 Abs.2a, §8 Abs.2, §12 Abs.4, §16 Abs.1, §18 Abs.1, 2 und 3, §24b sowie der Entfall des §8 Abs.3 mit 1.März 1997 und 3. §1 Abs.1 und 4 sowie §2 Abs.5 mit 1.September 1997.
 ---------------------------------------------------------------------
 *1) Die Kundmachung des Abkommens und seines Inkrafttretens wird zu einem späteren Zeitpunkt erfolgen.
 
