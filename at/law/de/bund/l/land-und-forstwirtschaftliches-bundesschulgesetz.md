@@ -138,9 +138,10 @@ Führung der Unterrichtsgegenstände Leibesübungen und Leibeserziehung
 ## § 8c
 <!-- {"label":"§ 8c","id":"NOR40019454","since":"2001-09-01"} -->
 
-**Ersatz der Reifeprüfung als Aufnahmsvoraussetzung**
-§ 8c. (1) Sofern im II. Hauptstück dieses Bundesgesetzes die erfolgreiche Ablegung der Reifeprüfung einer höheren Schule als Aufnahmsvoraussetzung festgelegt wird, wird diese ersetzt durch
-- 1. den Erwerb des Diplomgrades gemäß § 35 AHStG,
+Ersatz der Reifeprüfung bzw. der Reife- und Diplomprüfung
+als Aufnahmsvoraussetzung
+§ 8c. (1) Sofern im II. Hauptstück dieses Bundesgesetzes die erfolgreiche Ablegung der Reifeprüfung bzw. der Reife- und Diplomprüfung einer höheren Schule als Aufnahmsvoraussetzung festgelegt wird, wird diese ersetzt durch
+- 1. den Erwerb des Diplomgrades gemäß § 35 AHStG bzw. eines akademischen Grades gemäß § 66 Abs. 1 UniStG,
 - 2. den Erwerb des Akademischen Grades gemäß § 5 des FHStG,
 - 3. den erfolgreichen Abschluß eines anderen Schulbesuches, für den die Reifeprüfung Aufnahmsvoraussetzung ist,
 - 4. den Erwerb eines ausländischen Zeugnisses, wobei die Gleichwertigkeit dann gegeben ist, wenn mit diesem Zeugnis im Ausstellungsland die allgemeine Voraussetzung zu einem Hochschulbesuch oder zu einem Hochschulbesuch der dem beabsichtigten Schulbesuch entsprechenden Richtung ohne zusätzliche Voraussetzung verbunden ist,
@@ -151,7 +152,7 @@ Führung der Unterrichtsgegenstände Leibesübungen und Leibeserziehung
 - 2. höchstens drei weitere Fächer, die im Hinblick auf Vorkenntnisse oder Fertigkeiten für die angestrebte Schulart (Form, Fachrichtung) erforderlich sind (Pflichtfächer) und
 - 3. weitere Prüfungsgebiete nach Wahl des Aufnahmsbewerbers aus dem Bereich der angestrebten Schulart (Fachrichtung, Lehramtsausbildung, Studiengang), seiner fachlichen Voraussetzungen oder der angestrebten Schulart (Fachrichtung) entsprechenden beruflichen Tätigkeitsfelder (Wahlfächer).
 Die Zahl der Pflicht- und Wahlfächer gemäß Z 2 und 3 hat zusammen vier zu betragen.
-(4) Der Bundesminister für Unterricht und kulturelle Angelegenheiten hat durch Verordnung unter Bedachtnahme auf die Aufgabe der Studienberechtigungsprüfung und die einzelnen Schularten nähere Bestimmungen betreffend den Aufsatz zu erlassen sowie die Pflichtfächer und die Art der Durchführung der Prüfung (schriftlich, mündlich oder praktisch) festzulegen. Hiebei können für die einzelnen Prüfungsfächer Kurse zur Ergänzung des Selbststudiums vorgesehen werden.
+(4) Der Bundesminister für Bildung, Wissenschaft und Kultur hat durch Verordnung unter Bedachtnahme auf die Aufgabe der Studienberechtigungsprüfung und die einzelnen Schularten nähere Bestimmungen betreffend den Aufsatz zu erlassen sowie die Pflichtfächer und die Art der Durchführung der Prüfung (schriftlich, mündlich oder praktisch) festzulegen. Hiebei können für die einzelnen Prüfungsfächer Kurse zur Ergänzung des Selbststudiums vorgesehen werden.
 (5) Für die Zulassung und Durchführung der Studienberechtigungsprüfung ist § 42 des Schulunterrichtsgesetzes anzuwenden, soweit in den vorstehenden Absätzen nicht anderes bestimmt wird.
 (6) Die Studienberechtigungsprüfung ist an der Schule abzulegen, die der Aufnahmsbewerber besuchen will. Eine erfolgreich abgelegte Studienberechtigungsprüfung gilt auch für andere Schulen gleicher Art (Fachrichtung).
 (7) Erfolgreich abgelegte Studienberechtigungsprüfungen nach dem Studienberechtigungsgesetz, BGBl. Nr. 292/1985, und Teile von solchen Prüfungen sowie erfolgreich abgelegte Teile einer Reifeprüfung an höheren Schulen für Berufstätige sind als Prüfungen gemäß Abs. 3 anzuerkennen, soweit sie diesen nach Inhalt und Umfang entsprechen.
@@ -267,22 +268,23 @@ Land- und forstwirtschaftliche Versuchsanstalten
 <!-- {"label":"§ 21","id":"NOR40019459","since":"2001-09-01"} -->
 
 TEIL B
-Akademien für die Ausbildung und Fortbildung der Lehrer an land- und forstwirtschaftlichen Schulen sowie der Berater im land- und
-forstwirtschaftlichen Beratungswesen
+Akademien für die Aus-, Weiter- und Fortbildung der Lehrer an
+land- und forstwirtschaftlichen Schulen sowie der Berater im
+land- und forstwirtschaftlichen Beratungswesen
 a) Land- und forstwirtschaftliche berufspädagogische Akademien
 Aufgabe
-§ 21. Die Land- und forstwirtschaftlichen berufspädagogischen Akademien haben die Aufgabe, Absolventen höherer land- und forstwirtschaftlicher Lehranstalten und Absolventen der Universität für Bodenkultur zu Lehrern für land- und forstwirtschaftliche Schulen heranzubilden, die nach Berufsgesinnung, Berufswissen und Berufskönnen geeignet sind, die Lehr- und Erziehungsaufgabe im land- und forstwirtschaftlichen Bereich zu erfüllen; ebenso sollen die Absolventen befähigt werden, im land- und forstwirtschaftlichen Beratungs- und Förderungsdienst zu wirken. Ferner können die Land- und forstwirtschaftlichen berufspädagogischen Akademien entsprechend den unterrichtlichen Erfordernissen berufspädagogische Tatsachenforschung betreiben.
+§ 21. Die Land- und forstwirtschaftlichen berufspädagogischen Akademien haben die Aufgabe, Personen zu Lehrern für land- und forstwirtschaftliche Schulen heranzubilden, die nach Berufsgesinnung, Berufswissen und Berufskönnen geeignet sind, die Lehr- und Erziehungsaufgabe im land- und forstwirtschaftlichen Bereich zu erfüllen; ebenso sollen die Absolventen befähigt werden, im land- und forstwirtschaftlichen Beratungs- und Förderungsdienst zu wirken.
 
 ## § 22
 <!-- {"label":"§ 22","id":"NOR40019460","since":"2001-09-01"} -->
 
 Aufbau
 § 22. (1) Die Land- und forstwirtschaftlichen berufspädagogischen Akademien umfassen
-- 1. viersemestrige Lehrgänge für Absolventen höherer land- und forstwirtschaftlicher Lehranstalten,
-- 2. einsemestrige Lehrgänge für Absolventen der Universität für Bodenkultur.
+- 1. sechssemestrige Diplomstudien,
+- 2. einsemestrige Aufbaustudien für Absolventen der Universität für Bodenkultur und für Absolventen von einschlägigen Fachhochschul-Studiengängen.
 (2) Die Studienveranstaltungen gliedern sich in Vorlesungen, Seminare, Übungen, Schul- und Internatspraxis sowie Beratungspraxis.
 (3) Für die Land- und forstwirtschaftlichen berufspädagogischen Akademien sind zur schul- und internatspraktischen sowie zur beratungspraktischen Ausbildung geeignete Schulen, Schülerheime und Institutionen der land- und forstwirtschaftlichen Beratung als Besuchseinrichtungen zu bestimmen.
-(4) An den einzelnen Land- und forstwirtschaftlichen berufspädagogischen Akademien ist ein Ständiger Ausschuß einzurichten, dem der Direktor der Land- und forstwirtschaftlichen berufspädagogischen Akademie, zwei von den Lehrern zu wählende Lehrervertreter, zwei von der Studentenvertretung zu entsendende Studentenvertreter angehören.
+(4) (Anm.: aufgehoben durch BGBl. I Nr. 79/2001)
 
 ## § 24
 <!-- {"label":"§ 24","id":"NOR40019461","since":"2001-09-01"} -->
@@ -294,21 +296,21 @@ Aufnahmsvoraussetzungen
   - b) die erfolgreiche Ablegung der Reife- und Diplomprüfung an einer berufsbildenden höheren Schule in Verbindung mit dem erfolgreichen Abschluß einer mindestens dreijährigen land- und forstwirtschaftlichen Fachschule oder
   - c) die erfolgreiche Ablegung der Reifeprüfung oder der Reife- und Diplomprüfung einer höheren Schule oder der Berufsreifeprüfung gemäß dem Bundesgesetz über die Berufsreifeprüfung, BGBl. I Nr. 68/1997, und die erfolgreiche Ablegung der Ausbildung zum Meister gemäß Abschnitt 4 des Land- und forstwirtschaftlichen Berufsausbildungsgesetzes, BGBl. Nr. 298/1990,
 und
-- 2. § 22 Abs. 1 Z 2 die Erwerbung des Diplomgrades gemäß § 35 des Allgemeinen Hochschul-Studiengesetzes an der Universität für Bodenkultur.
+- 2. § 22 Abs. 1 Z 2 ist die Erwerbung des Diplomgrades gemäß § 35 AHStG bzw. eines akademischen Grades gemäß § 66 Abs. 1 UniStG an der Universität für Bodenkultur oder der erfolgreiche Abschluss eines einschlägigen Fachhochschul-Studienganges; die Studienkommission hat durch Verordnung im Hinblick auf die Aufgaben der Land- und forstwirtschaftlichen berufspädagogischen Akademien festzulegen, welche Fachhochschul-Studiengänge einschlägig im Sinne dieser Bestimmung sind.
 
 ## § 25
 <!-- {"label":"§ 25","id":"NOR40019462","since":"2001-09-01"} -->
 
-Lehramts- und Befähigungsprüfung
-§ 25. (1) Die Ausbildung an Land- und forstwirtschaftlichen berufspädagogischen Akademien schließt mit der Lehramts- und Befähigungsprüfung für den land- und forstwirtschaftlichen Lehr-, Beratungs- und Förderungsdienst ab. Die näheren Vorschriften über die Lehramts- und Befähigungsprüfung werden durch ein gesondertes Bundesgesetz geregelt.
-(2) Die erfolgreiche Ablegung einer Lehramtsprüfung berechtigt Personen, die die Land- und forstwirtschaftliche berufspädagogische Akademie nach einer Studienberechtigungsprüfung (§ 8c) besucht haben, zum Besuch einschlägiger Studienrichtungen an einer Hochschule, für die die Reifeprüfung Immatrikulationsvoraussetzung ist, sowie zum Besuch einer Pädagogischen. Akademie und einer Berufspädagogischen Akademie, sofern die neben der Reifeprüfung erforderlichen Aufnahmsvoraussetzungen erfüllt werden. Welche Studienrichtungen einschlägig und in welchen Fällen Zusatzprüfungen abzulegen sind, ist durch Verordnung des Bundesministers für Unterricht und kulturelle Angelegenheiten im Einvernehmen mit dem Bundesminister für Wissenschaft und Verkehr zu bestimmen.
+Diplomprüfung für das Lehramt und Befähigungsprüfung für den
+land- und forstwirtschaftlichen Beratungs- und Förderungsdienst
+§ 25. Die Ausbildung an Land- und forstwirtschaftlichen berufspädagogischen Akademien schließt mit der Diplomprüfung für das Lehramt und der Befähigungsprüfung für den land- und forstwirtschaftlichen Beratungs- und Förderungsdienst ab.
 
 ## § 26
 <!-- {"label":"§ 26","id":"NOR40019463","since":"2001-09-01"} -->
 
-Lehrer
-§ 26. (1) Für jede Land- und forstwirtschaftliche berufspädagogische Akademie sind ein Direktor und die erforderlichen Lehrer zu bestellen.
-(2) Bei Bedarf können Unterrichtsveranstaltungen auf bestimmte oder unbestimmte Zeit Lehrbeauftragten übertragen werden. Als Lehrbeauftragte kommen Fachleute in Betracht, die nicht als Lehrer für die betreffende Schule bestellt sind. Ein Dienstverhältnis wird durch einen Lehrauftrag nicht begründet.
+Akademielehrer
+§ 26. (1) Für jede Land- und forstwirtschaftliche berufspädagogische Akademie sind ein Direktor und die erforderliche Zahl an Akademielehrern zu bestellen.
+(2) Bei Bedarf können Unterrichtsveranstaltungen auf bestimmte oder unbestimmte Zeit Lehrbeauftragten übertragen werden. Als Lehrbeauftragte kommen Fachleute in Betracht, die nicht als Akademielehrer für die betreffende Schule bestellt sind. Ein Dienstverhältnis wird durch einen Lehrauftrag nicht begründet.
 (3) Hiedurch werden die Vorschriften des Lehrerdienstrechtes, bei Religionslehrern auch jene des Religionsunterrichtsrechtes, nicht berührt.
 
 ## § 27
@@ -324,20 +326,21 @@ b) Land- und forstwirtschaftliche berufspädagogische Institute
 Aufgabe
 § 28. (1) Die Land- und forstwirtschaftlichen berufspädagogischen Institute dienen:
 - 1. der Fortbildung der Lehrer an land- und forstwirtschaftlichen Schulen, wobei auch die Vorbereitung und Abhaltung der Lehr- und Befähigungsprüfungen erfolgen kann,
-- 2. der Fortbildung der Berater im land- und forstwirtschaftlichen Beratungs- und Förderungsdienst.
+- 2. der Fortbildung der Berater im land- und forstwirtschaftlichen Beratungs- und Förderungsdienst,
+- 3. Personen mit abgeschlossener Erstausbildung zur Erlangung zusätzlicher Befähigungen weiterzubilden.
 (2) An den Land- und forstwirtschaftlichen berufspädagogischen Instituten können Lehrgänge, Kurse sowie einzelne Lehrveranstaltungen, die zur Erfüllung besonderer Unterrichtszwecke dienen, abgehalten werden. Solche Lehrgänge, Kurse sowie einzelne Lehrveranstaltungen können auch außerhalb des Standortes des land- und forstwirtschaftlichen berufspädagogischen Institutes und auch während der nach Maßgabe des Schulzeitgesetzes 1985 vorlesungsfreien Zeit veranstaltet werden.
 
 ## § 29
 <!-- {"label":"§ 29","id":"NOR40019465","since":"2001-09-01"} -->
 
 Aufbau
-§ 29. Die Bildungsaufgaben der Land- und forstwirtschaftlichen berufspädagogischen Institute sind durch Vorlesungen, Seminare, Übungen und Exkursionen zu erfüllen. Sie können auch im Zusammenwirken mit Land- und forstwirtschaftlichen berufspädagogischen Akademien, mit Universitäten, Hochschulen sowie Versuchs- und Forschungsanstalten, mit höheren land- und forstwirtschaftlichen Lehranstalten sowie mit Einrichtungen der land- und forstwirtschaftlichen Beratung und Erwachsenenbildung durchgeführt werden.
+§ 29. Die Bildungsaufgaben der Land- und forstwirtschaftlichen berufspädagogischen Institute sind durch Vorlesungen, Seminare, Übungen und Exkursionen zu erfüllen.
 
 ## § 30
 <!-- {"label":"§ 30","id":"NOR40019466","since":"2001-09-01"} -->
 
-Lehrer
-§ 30. (1) Für jedes Land- und forstwirtschaftliche berufspädagogische Institut sind die erforderlichen Lehrer und - sofern es nicht in organisatorischer Verbindung mit einer Land- und forstwirtschaftlichen berufspädagogischen Akademie oder einer höheren land- und forstwirtschaftlichen Lehranstalt geführt wird - ein Leiter zu bestellen.
+Akademielehrer
+§ 30. (1) Für jedes Land- und forstwirtschaftliche berufspädagogische Institut sind die erforderlichen Akademielehrer und - sofern es nicht in organisatorischer Verbindung mit einer Land- und forstwirtschaftlichen berufspädagogischen Akademie oder einer höheren land- und forstwirtschaftlichen Lehranstalt geführt wird - ein Direktor zu bestellen.
 (2) § 26 Abs. 2 und 3 findet Anwendung.
 
 ## § 31
@@ -403,7 +406,7 @@ Tätigkeiten gemäß Z 1 bis 5 dürfen nur dann durchgeführt werden, wenn dadur
 
 Bezeichnung bereits bestehender land- und forstwirtschaftlicher
 Bundeslehranstalten
-§ 33. Die öffentliche Land- und forstwirtschaftliche berufspädagogische Akademie und das öffentliche Land- und forstwirtschaftliche berufspädagogische Institut in Wien-Ober-St. Veit bilden eine Lehranstalt mit der Bezeichnung „Bundesseminar für das land- und forstwirtschaftliche Bildungswesen in Wien''.
+§ 33. Die öffentliche Land- und forstwirtschaftliche berufspädagogische Akademie und das öffentliche Land- und forstwirtschaftliche berufspädagogische Institut in Wien-Ober-St. Veit bilden eine Lehranstalt mit der Bezeichnung „Agrarpädagogische Akademie”.
 
 ## § 34
 <!-- {"label":"§ 34","id":"NOR12118787","since":"1994-09-01","amended_by":"BGBl. Nr. 647/1994"} -->
