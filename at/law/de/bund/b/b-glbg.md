@@ -540,14 +540,14 @@ SONDERBESTIMMUNGEN FÜR LANDESLEHRER
 - 2. soweit gemäß den §§ 10 bis 19 Ersatzansprüche an den Bund eingeräumt sind, diese vom Land zu tragen sind.
 
 ## § 46
-<!-- {"label":"§ 46","id":"NOR12116419","since":"2000-01-01","amended_by":"BGBl. I Nr. 132/1999"} -->
+<!-- {"label":"§ 46","id":"NOR40019906","since":"2001-09-30","amended_by":"BGBl. I Nr. 87/2001"} -->
 
 6. TEIL
 SONDERBESTIMMUNGEN FÜR ANGEHÖRIGE VON UNIVERSITÄTEN UND
 UNIVERSITÄTEN DER KÜNSTE
 Diskriminierungsverbot im Zusammenhang mit einem
 öffentlich-rechtlichen Rechtsverhältnis
-§ 46. (1) Universitätslehrerinnen und -lehrer, die in dieser Funktion in keinem Dienstverhältnis zum Bund stehen, Studienassistentinnen und Studienassistenten gemäß § 34 UOG 1993, § 22 lit. b UOG und § 34 KUOG sowie Gastvortragende dürfen im Zusammenhang mit ihrem einer Universität oder einer Universität der Künste (im folgenden einheitlich „Universität'') zugeordneten öffentlich-rechtlichen Rechtsverhältnis bei der Entscheidung über dessen Begründung, Fortbestand oder Beendigung nicht unmittelbar oder mittelbar auf Grund des Geschlechtes diskriminiert werden. § 2 Abs. 6 und § 4 sind anzuwenden.
+§ 46. (1) Universitätslehrerinnen und -lehrer, die in dieser Funktion in keinem Dienstverhältnis zum Bund stehen, Studienassistentinnen und Studienassistenten gemäß § 34 UOG 1993, § 22 lit. b UOG und § 34 KUOG, Gastvortragende sowie Wissenschaftliche (Künstlerische) Mitarbeiter in Ausbildung dürfen im Zusammenhang mit ihrem einer Universität oder einer Universität der Künste (im folgenden einheitlich „Universität”) zugeordneten öffentlich-rechtlichen Rechtsverhältnis bei der Entscheidung über dessen Begründung, Fortbestand oder Beendigung nicht unmittelbar oder mittelbar auf Grund des Geschlechtes diskriminiert werden. § 2 Abs. 6 und § 4 sind anzuwenden.
 (2) Eine Diskriminierung auf Grund des Geschlechtes liegt auch vor, wenn diese Personen im Zusammenhang mit ihrem öffentlich-rechtlichen Rechtsverhältnis
 - 1. durch eine Vertreterin oder einen Vertreter der Universität, der dieses Rechtsverhältnis zugeordnet ist, sexuell belästigt werden, oder
 - 2. durch Dritte sexuell belästigt werden, oder
