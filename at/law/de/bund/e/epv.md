@@ -174,10 +174,11 @@ Automationsunterstützte Datenverarbeitung
 (2) Aus Gründen der Verwaltungsvereinfachung können die Beteiligten nachweislich auch eine andere Art der Verständigung vereinbaren.
 
 ## § 18
-<!-- {"label":"§ 18","id":"NOR12105008","since":"1991-09-01"} -->
+<!-- {"label":"§ 18","id":"NOR12106752","since":"1993-07-22","amended_by":"BGBl. Nr. 485/1993"} -->
 
-Inkrafttreten
-§ 18. Diese Verordnung tritt mit 1. September 1991 in Kraft.
+**Inkrafttreten**
+§ 18. (1) Diese Verordnung tritt mit 1. September 1991 in Kraft.
+(2) § 8 Abs. 2, § 9 Abs. 1, § 11 Abs. 2, § 12 Abs. 1 Z 5, § 15 Abs. 1 und 2, § 16 Abs. 4 und die Anlage in der Fassung der Verordnung BGBl. Nr. 485/1993 treten mit 1. September 1993 in Kraft.
 
 ## Anl. 1
 <!-- {"label":"Anl. 1","id":"NOR12105009","since":"1991-09-01"} -->
