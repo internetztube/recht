@@ -36,6 +36,25 @@ language_status: "official"
 **ARTIKEL IV**
 (Anm.: Änderung des Körperschaftsteuergesetzes 1966, BGBl. Nr. 156/1966).
 
+## Art. 5
+<!-- {"label":"Art. 5","id":"NOR12046339","since":"1976-01-01"} -->
+
+**ARTIKEL V**
+(Anm.: Änderung des Tabaksteuergesetzes 1962, BGBl. Nr. 107/1962).
+
+## Art. 6
+<!-- {"label":"Art. 6","id":"NOR12046340","since":"1976-01-01"} -->
+
+**ARTIKEL VI**
+Die politischen Parteien sind im Anwendungsbereich der im § 3 Abs. 3 der Bundesabgabenordnung, BGBl. Nr. 194/1961, umschriebenen Abgabenvorschriften wie Körperschaften des öffentlichen Rechts zu behandeln, wenn ihnen gemäß § 1 des Parteiengesetzes, BGBl. Nr. 404/1975, Rechtspersönlichkeit zukommt.
+
+## Art. 7
+<!-- {"label":"Art. 7","id":"NOR12046341","since":"1976-01-01"} -->
+
+**ARTIKEL VII**
+**Umstellung zivilrechtlicher Verträge**
+Beruht eine Leistung, die nach dem 31. Dezember 1975 erbracht wird, auf einem Vertrag, der vor dem 1. Jänner 1976 geschlossen worden ist, so hat der Empfänger der Leistung dem Leistenden die sich aus der Erhöhung des Umsatzsteuersatzes ergebende Mehrbelastung zu ersetzen, es sei denn, die Parteien haben ausdrücklich oder schlüssig anderes vereinbart oder sie hätten auch bei Kenntnis der Erhöhung des Umsatzsteuersatzes kein anderes Entgelt vereinbart.
+
 ## Art. 8
 <!-- {"label":"Art. 8","id":"NOR12046343","since":"1975-12-31"} -->
 
