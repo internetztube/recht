@@ -5431,6 +5431,14 @@ Für die Verpflegung der Gefangenen gelten die dafür erlassenen besonderen Vors
 (2) Der Gerichtsvorsteher hat jeden Fall einer gelungenen oder versuchten Entweichung zu untersuchen und festzustellen, welche Umstände den Fluchtversuch oder die Entweichung begünstigt haben, wem dabei ein Verschulden zur Last fällt und welche Maßnahmen zur Abstellung etwa wahrgenommener Gebrechen notwendig sind.
 (3) Fluchtfälle und Fluchtversuche, die die öffentliche Sicherheit in hohem Grade zu gefährden geeignet sind, außergewöhnliches Aufsehen erregt haben oder mit besonderer Kühnheit oder Schlauheit durchgeführt oder vorbereitet wurden, sind vom Gerichtsvorsteher sofort dem Bundesministerium für Justiz unmittelbar anzuzeigen. Die Vorsteher der Bezirksgerichte haben außerdem über jeden Fall einer versuchten oder gelungenen Flucht und über das Ergebnis der hierüber gepflogenen Erhebungen dem Präsidenten des Gerichtshofes I. Instanz (§ 621 Abs. 2) zu berichten.
 
+## § 642
+<!-- {"label":"§ 642","id":"NOR12004487","since":"1972-06-01"} -->
+
+§ 642. Bestrafung der Gefangenen.
+(1) Das Recht, über Gefangene wegen Übertretung der Hausordnung Ordnungsstrafen zu verhängen, steht in anderen Gefangenhäusern dem Vorsteher zu.
+(2) Wenn dem zur Verhängung einer Ordnungsstrafe berufenen Leiter oder Vorsteher des Gefangenhauses eine Übertretung der Hausordnung zur Kenntnis kommt, hat er den Sachverhalt in einem mündlichen Verfahren klarzustellen und hiebei dem beschuldigten Gefangenen Gelegenheit zur Rechtfertigung zu geben. Wird eine Ordnungsstrafe verhängt, so sind die Ergebnisse des Verfahrens in das nach StPOForm. Nr. 19 zu führende Strafbuch einzutragen. Muß ausnahmsweise über eine Vernehmung ein Protokoll aufgenommen werden, so ist es dem Strafbuch beizulegen.
+(3) Von der Verhängung einer Ordnungsstrafe über einen Untersuchungsgefangenen ist der mir der Strafsache befaßte Richter durch Vorlegung eines Auszuges aus dem Strafbuch zu benachrichtigen.
+
 ## § 643
 <!-- {"label":"§ 643","id":"NOR12004488","since":"1953-01-01"} -->
 
