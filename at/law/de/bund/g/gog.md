@@ -617,9 +617,9 @@ Amtshilfe der Sozialversicherungsträger
 § 89h. Die Sozialversicherungsträger und deren Hauptverband haben den Gerichten auf deren Ersuchen Auskünfte über verfahrenserhebliche Umstände zu erteilen; die Ersuchen und die Auskünfte haben möglichst automationsunterstützt zu erfolgen (§ 31 Abs. 3 Z 15 ASVG). Vorschriften, die für bestimmte Verfahren besonderes anordnen, bleiben unberührt.
 
 ## § 89i
-<!-- {"label":"§ 89i","id":"NOR12013424","since":"1991-01-01","amended_by":"BGBl. Nr. 20/1991"} -->
+<!-- {"label":"§ 89i","id":"NOR12015839","since":"1996-05-01","amended_by":"BGBl. Nr. 201/1996"} -->
 
-§ 89i. Soweit Parteien und Beteiligten ein Recht auf Akteneinsicht zusteht, haben sie nach Maßgabe der vorhandenen technischen Möglichkeiten Anspruch darauf, Ablichtungen der ihre Sache betreffenden Akten und Aktenteile gegen Kostenersatz zu erhalten. Ein Kostenersatz ist nicht zu leisten, soweit nach anderen Vorschriften eine entsprechende Gebührenfreiheit besteht.
+§ 89i. Soweit Parteien und Beteiligten ein Recht auf Akteneinsicht zusteht, haben sie nach Maßgabe der vorhandenen technischen Möglichkeiten Anspruch darauf, Ablichtungen der ihre Sache betreffenden Akten und Aktenteile zu erhalten.
 
 ## § 90
 <!-- {"label":"§ 90","id":"NOR12012935","since":"1989-08-01","amended_by":"BGBl. Nr. 343/1989"} -->
@@ -679,12 +679,13 @@ Gemeinschaften
 Auf die Geschäfte der Strafrechtspflege sind die Bestimmungen des gegenwärtigen Gesetzes sofern anzuwenden, als sie sich ihrer Beschaffenheit nach dazu eignen und durch Vorschriften über das strafgerichtliche Verfahren keine besonderen Anordnungen darüber getroffen werden.
 
 ## § 98
-<!-- {"label":"§ 98","id":"NOR12014807","since":"1994-07-09","amended_by":"BGBl. Nr. 507/1994"} -->
+<!-- {"label":"§ 98","id":"NOR12015840","since":"1996-05-01","amended_by":"BGBl. Nr. 201/1996"} -->
 
 §. 98.
 (1) Die Bestimmungen des gegenwärtigen Gesetzes treten, soweit in demselben nichts anderes angeordnet ist, mit dem Beginne der Wirksamkeit der Civilprocessordnung in Kraft.
 (2) § 20 Abs. 2, § 23, § 24 Abs. 2, die §§ 25 bis 36, die §§ 38 und 39, die §§ 41 bis 47, § 73, § 78 Abs. 1, § 78a, § 78b und die §§ 92 bis 96, jeweils in der Fassung des Bundesgesetzes BGBl. Nr. 507/1994, treten mit 1. Juli 1994 in Kraft. Soweit diese Bestimmungen die Geschäftsverteilungen betreffen, sind sie erstmals auf die Geschäftsverteilungen für das Geschäftsverteilungsjahr vom 1. Februar 1995 bis 31. Jänner 1996 anzuwenden.
 (3) § 74 Abs. 2 letzter Satz und § 75 Abs. 1 dritter Satz treten mit Ablauf des 30. Juni 1994 außer Kraft.
+(4) § 89i in der Fassung des Bundesgesetzes BGBl. Nr. 201/1996 tritt am 1. Mai 1996 in Kraft.
 
 ## § 99
 <!-- {"label":"§ 99","id":"NOR12000175","since":"1945-07-10","amended_by":"StGBl. Nr. 47/1945"} -->

@@ -748,9 +748,9 @@ Aufdeckung und Verfolgung der Finanzvergehen.
 § 80. Die Behörden und Ämter der Bundesfinanzverwaltung haben, wenn sie innerhalb ihres dienstlichen Wirkungsbereiches Kenntnis von Finanzvergehen erhalten, hievon die gemäß § 58 zuständige Finanzstrafbehörde erster Instanz zu verständigen, soweit sie nicht selbst als Finanzstrafbehörde erster Instanz einzuschreiten haben.
 
 ## Art. 1 § 81
-<!-- {"label":"Art. 1 § 81","id":"NOR12043112","since":"1959-01-01"} -->
+<!-- {"label":"Art. 1 § 81","id":"NOR12054938","since":"1996-05-01","amended_by":"BGBl. Nr. 201/1996"} -->
 
-§ 81. Alle Dienststellen der Gebietskörperschaften mit behördlichem Aufgabenbereich sind verpflichtet, die entweder von ihnen selbst wahrgenommenen oder sonst zu ihrer Kenntnis gelangten Finanzvergehen der nächsten Finanzstrafbehörde erster Instanz mitzuteilen.
+§ 81. Alle Dienststellen der Gebietskörperschaften mit behördlichem Aufgabenbereich, alle Gebietskrankenkassen und das Arbeitsmarktservice sind verpflichtet, die entweder von ihnen selbst wahrgenommenen oder sonst zu ihrer Kenntnis gelangten Finanzvergehen der nächsten Finanzstrafbehörde erster Instanz mitzuteilen.
 
 ## Art. 1 § 82
 <!-- {"label":"Art. 1 § 82","id":"NOR12054025","since":"1995-01-01","amended_by":"BGBl. Nr. 681/1994"} -->
