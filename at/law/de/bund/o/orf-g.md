@@ -13,12 +13,12 @@ language_status: "official"
 # ORF-Gesetz
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR12011837","since":"1987-12-23","amended_by":"BGBl. Nr. 606/1987"} -->
+<!-- {"label":"§ 1","id":"NOR12013403","since":"1991-01-01","amended_by":"BGBl. Nr. 10/1991"} -->
 
 **ABSCHNITT I**
 **Aufgaben und Einrichtung des Österreichischen Rundfunks**
 § 1. (1) Zur Besorgung der in diesem Bundesgesetz angeführten Aufgaben wird unter der Bezeichnung „Österreichischer Rundfunk“ ein eigener Wirtschaftskörper gebildet. Er hat seinen Sitz in Wien und besitzt Rechtspersönlichkeit.
-(2) Der Österreichische Rundfunk ist nicht auf Gewinn gerichtet; er ist in der Abteilung A des Handelsregisters beim Handelsgericht Wien zu protokollieren und gilt als Kaufmann im Sinne des Handelsgesetzbuches.
+(2) Der Österreichische Rundfunk ist nicht auf Gewinn gerichtet; er ist im Firmenbuch beim Handelsgericht Wien zu protokollieren und gilt als Kaufmann im Sinne des Handelsgesetzbuches.
 (3) Der Österreichische Rundfunk ist als Arbeitgeber kollektivvertragsfähig.
 
 ## § 2
