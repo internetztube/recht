@@ -198,6 +198,15 @@ des sich nach § 5 Abs. 6 und 7 ergebenden Betrages für je 5,7 Tage der gemäß
 (4) Die Pensionsbeiträge sind monatlich fällig, bei gegen Auftrittshonorar verpflichteten Bundestheaterbediensteten bei Auszahlung ihres Auftrittshonorars. Die Pensionsbeiträge sind, sofern nicht Abs. 5 Anwendung findet, von den Dienstbezügen und Sonderzahlungen einzubehalten. Stand ein Bundestheaterbediensteter des künstlerischen Personals in einem Spieljahr den Bundestheatern auf Grund einer vertraglichen Verpflichtung nicht mindestens acht Monate oder bei Verpflichtung gegen Auftrittshonorar nicht mindestens für 42 Auftritte zur Dienstleistung zur Verfügung, so hat er Pensionsbeiträge nur für jene Monate oder Auftritte zu entrichten, die für die Ruhegenußbemessung anrechenbar sind.
 (5) Pensionsbeiträge, die gemäß § 7 Abs. 3 auf Zeiträume entfallen, in denen der Bundestheaterbedienstete den Bundestheatern zur Dienstleistung nicht zur Verfügung stand, sind spätestens bis zum Ende des folgenden Spieljahres zu entrichten. Wenn die Pensionsbeiträge nicht bis zu diesem Zeitpunkt entrichtet werden, so unterbleibt die Anwendung der Bestimmung des § 7 Abs. 3.
 
+## § 10a
+<!-- {"label":"§ 10a","id":"NOR12107233","since":"1993-07-01","amended_by":"BGBl. Nr. 334/1993"} -->
+
+**Pensionssicherungsbeitrag**
+§ 10a. (1) Die Bestimmungen über die Festsetzung, die Höhe und die Entrichtung des Pensionssicherungsbeitrages gemäß den §§ 13a bis 13d des Pensionsgesetzes 1965, BGBl. Nr. 340/1965, sind auf die nach diesem Bundesgesetz gebührenden monatlich wiederkehrenden Geldleistungen mit der Maßgabe nach Abs. 2 anzuwenden.
+(2) An die Stelle des Ausdrucks „Pensionsbeitrag gemäß § 22 des Gehaltsgesetzes 1956, BGBl. Nr. 54, soweit dessen Höhe 10% überschreitet“, tritt,
+- 1. soweit die Ansprüche auf Ballettmitglieder, Bläser und Solosänger zurückgehen, der Ausdruck „Pensionsbeitrag gemäß § 10 Abs. 2 Z 1, soweit dessen Höhe 12,81% überschreitet“, und
+- 2. soweit die Ansprüche auf sonstige Bundestheaterbedienstete zurückgehen, der Ausdruck „Pensionsbeitrag gemäß § 10 Abs. 2 Z 2, soweit dessen Höhe 10,25% überschreitet“.
+
 ## § 11
 <!-- {"label":"§ 11","id":"NOR12104423","since":"1990-09-01","amended_by":"BGBl. Nr. 447/1990"} -->
 
