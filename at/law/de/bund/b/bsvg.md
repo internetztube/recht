@@ -574,6 +574,40 @@ gemäß BGBl. II Nr. 513/1999 für 2000: 45 S)
 (8) Heilbehelfe, die nur vorübergehend gebraucht werden und die nach ihrer Art ohne gesundheitliche Gefahr von mehreren Personen benützt werden können, können auch leihweise entweder vom Versicherungsträger selbst oder durch Vertragspartner auf Rechnung des Versicherungsträgers durch Übernahme der Leihgebühren zur Verfügung gestellt werden. Wird ein solcher Heilbehelf nicht vom Versicherungsträger oder von einem Vertragspartner entliehen, kann für angefallene Leihgebühren ein Kostenersatz bis zur Höhe des mit den Vertragspartnern vereinbarten Tarifes geleistet werden. Abs. 2 gilt in diesen Fällen nicht.
 (9) Für die Übernahme von Reise(Fahrt)- bzw. Transportkosten, die im Zusammenhang mit der körpergerechten Anpassung von Heilbehelfen erwachsen, gilt § 85 Abs. 4 und 5 entsprechend.
 
+## § 89
+<!-- {"label":"§ 89","id":"NOR40006114","since":"1997-01-01","amended_by":"BGBl. Nr. 764/1996"} -->
+
+**Gewährung der Pflege in Krankenanstalten, die über Landesfonds finanziert werden, oder der medizinischen Hauskrankenpflege**
+§ 89. (1) Pflege in der allgemeinen Gebührenklasse einer Krankenanstalt, die über Landesfonds finanziert wird (landesfondsfinanzierte Krankenanstalt), ist, sofern im Sprengel der für den Erkrankten zuständigen Landesstelle eine solche Krankenanstalt besteht und der Erkrankte nicht mit seiner Zustimmung in einer anderen Krankenanstalt untergebracht wird, zu gewähren, wenn und solange es die Art der Krankheit erfordert. § 84 gilt entsprechend. Wenn und solange es die Art der Krankheit zuläßt, ist anstelle von Anstaltspflege medizinische Hauskrankenpflege zu gewähren (§ 94). Die Anstaltspflege kann auch gewährt werden, wenn die Möglichkeit einer medizinischen Hauskrankenpflege nicht gegeben ist.
+(2) Der Erkrankte ist verpflichtet, sich einer Anstaltspflege zu unterziehen,
+- a) wenn die Art der Krankheit eine Behandlung oder Pflege erfordert, die bei häuslicher Pflege nicht gewährleistet ist, oder
+- b) wenn das Verhalten oder der Zustand des Erkrankten seine fortgesetzte Beobachtung erfordert, oder
+- c) wenn der Erkrankte wiederholt den Bestimmungen der Krankenordnung zuwidergehandelt hat, oder
+- d) wenn es sich um eine ansteckende Krankheit handelt.
+(3) Ist die Anstaltspflege oder die medizinische Hauskrankenpflege nicht durch die Notwendigkeit ärztlicher Behandlung bedingt (Asylierung), so wird sie nicht gewährt.
+(4) Als Anstaltspflege gilt nicht die Unterbringung in einem Heim für Genesende, die ärztlicher Behandlung und besonderer Wartung bedürfen (§ 2 Abs. 1 Z. 3 Krankenanstaltengesetz, BGBl. Nr. 1/1957), in einer Pflegeanstalt für chronisch Kranke, die ärztlicher Betreuung und besonderer Pflege bedürfen (§ 2 Abs. 1 Z. 4 Krankenanstaltengesetz, BGBl. Nr. 1/1957), oder in einer Sonderkrankenanstalt, die vorwiegend der Rehabilitation von Versicherten dient.
+(5) Sofern der körperliche Zustand des Erkrankten oder die Entfernung seines Wohnsitzes seine Beförderung in die oder aus der Anstalt erfordert, sind auch die notwendigen Kosten einer solchen Beförderung vom Versicherungsträger unter Bedachtnahme auf § 85 Abs. 4 zu übernehmen.
+
+## § 90
+<!-- {"label":"§ 90","id":"NOR40006115","since":"1997-01-01","amended_by":"BGBl. Nr. 764/1996"} -->
+
+**Einweisung in Krankenanstalten, die über Landesfonds finanziert werden**
+§ 90. (1) Der Erkrankte ist, wenn Anstaltspflege gemäß § 89 gewährt wird, in eine landesfondsfinanzierte Krankenanstalt einzuweisen. Hiebei sind Wünsche des Erkrankten insoweit zu berücksichtigen, als die Art der Krankheit es zuläßt und dadurch kein Mehraufwand für den Versicherungsträger eintritt.
+(2) In Fällen, in denen mit der Aufnahme in die Anstaltspflege bis zur Einweisung durch den Versicherungsträger ohne Gefahr für den Erkrankten nicht zugewartet werden konnte, ist die Aufnahme in eine landesfondsfinanzierte Krankenanstalt der Einweisung durch den Versicherungsträger gleichzuhalten, sofern die übrigen Voraussetzungen für den Anspruch auf Anstaltspflege gegeben sind. Die Krankenanstalt hat dem Versicherungsträger die Aufnahme binnen acht Tagen anzuzeigen.
+
+## § 91
+<!-- {"label":"§ 91","id":"NOR40006117","since":"1997-01-01","amended_by":"BGBl. Nr. 764/1996"} -->
+
+**Beziehungen zu den Krankenanstalten, die über Landesfonds finanziert werden**
+§ 91. (Grundsatzbestimmung) Für die Regelung der Beziehungen des Versicherungsträgers zu den landesfondsfinanzierten Krankenanstalten sind die Bestimmungen des § 148 des Allgemeinen Sozialversicherungsgesetzes entsprechend anzuwenden.
+
+## § 92
+<!-- {"label":"§ 92","id":"NOR40006118","since":"1997-01-01","amended_by":"BGBl. Nr. 764/1996"} -->
+
+**Beziehungen zu anderen als in § 91 genannten Krankenanstalten**
+§ 92. (1) Der Erkrankte kann auch in eine eigene Krankenanstalt des Versicherungsträgers oder in eine andere als in § 91 genannte Krankenanstalt eingewiesen werden, mit der der Versicherungsträger in einem Vertragsverhältnis steht, wenn im Sprengel der für den Erkrankten zuständigen Landesstelle keine Krankenanstalt im Sinne des § 91 besteht oder der Erkrankte zustimmt. In diesem Fall ist die Pflege in einer solchen Krankenanstalt der Pflege in einer Krankenanstalt im Sinne des § 91 bei der Anwendung der Bestimmungen des § 90 Abs. 2 gleichzuhalten. § 89 Abs. 3 bis 5 dieses Bundesgesetzes sowie § 149 Abs. 3 bis 5 des Allgemeinen Sozialversicherungsgesetzes sind anzuwenden.
+(2) (Grundsatzbestimmung) Die Verträge mit den in Abs. 1 genannten Krankenanstalten bedürfen zu ihrer Rechtsgültigkeit der schriftlichen Form und haben insbesondere nähere Bestimmungen über die Einweisung, die Einsichtnahme in alle Unterlagen für die Beurteilung des Krankheitsfalles wie zB in die Krankengeschichte, Röntgenaufnahmen, Laboratoriumsbefunde, ferner über die ärztliche Untersuchung durch einen vom Versicherungsträger beauftragten Facharzt in der Anstalt im Einvernehmen mit dieser zu enthalten.
+
 ## § 93a
 <!-- {"label":"§ 93a","id":"NOR40006120","since":"1988-01-01","amended_by":"BGBl. Nr. 611/1987"} -->
 
@@ -929,6 +963,26 @@ gleichviel ob und in welcher Höhe die Unterhaltsleistung tatsächlich erbracht 
 § 151. (1) Als Angehörige gelten der Ehegatte und die Kinder im Sinne des § 78.
 (2) Als Angehöriger gilt jeweils auch eine Person aus dem Kreis der Eltern, Wahl-, Stief- und Pflegeeltern, der Kinder, Wahl-, Stief- und Pflegekinder, der Enkel oder der Geschwister des (der) Versicherten, die seit mindestens zehn Monaten mit ihm (ihr) in Hausgemeinschaft lebt und ihm (ihr) seit dieser Zeit unentgeltlich den Haushalt führt, wenn ein im gemeinsamen Haushalt lebender arbeitsfähiger Ehegatte nicht vorhanden ist. Angehöriger aus diesem Grund kann nur eine einzige Person sein.
 
+## § 152
+<!-- {"label":"§ 152","id":"NOR40006249","since":"1997-01-01","amended_by":"BGBl. Nr. 764/1996"} -->
+
+**Medizinische Maßnahmen**
+§ 152. (1) Die medizinischen Maßnahmen der Rehabilitation umfassen:
+- 1. die Unterbringung in Krankenanstalten, die vorwiegend der Rehabilitation dienen;
+- 2. die Gewährung von Körperersatzstücken, orthopädischen Behelfen und anderen Hilfsmitteln einschließlich der notwendigen Änderung, Instandsetzung und Ersatzbeschaffung sowie der Ausbildung im Gebrauch der Hilfsmittel in sinngemäßer Anwendung des § 202 des Allgemeinen Sozialversicherungsgesetzes;
+- 3. die Gewährung ärztlicher Hilfe sowie die Versorgung mit Heilmitteln und Heilbehelfen, wenn diese Leistungen unmittelbar im Anschluß an eine oder im Zusammenhang mit einer der in Z. 1 und 2 genannten Maßnahmen erforderlich sind.
+(Anm.: Z 4 aufgehoben durch BGBl. Nr. 413/1996)
+In den Fällen der Z 1 bis 3 sowie im Zusammenhang mit der körpergerechten Anpassung von Körperersatzstücken, orthopädischen Behelfen und anderen Hilfsmitteln können Reise- und Transportkosten nach Maßgabe der Bestimmungen der Satzung unter Bedachtnahme auf die wirtschaftlichen Verhältnisse des Versicherten bzw. Angehörigen übernommen werden.
+(2) Die Maßnahmen nach Abs. 1 werden vom Versicherungsträger als Pensionsversicherungsträger gewährt, wenn und soweit sie nicht aus einer gesetzlichen Krankenversicherung gewährt werden. Der Versicherungsträger als Pensionsversicherungsträger kann die Gewährung der vom Versicherungsträger als Krankenversicherungsträger oder von einem anderen Krankenversicherungsträger nach Maßgabe des § 96a zu erbringenden medizinischen Maßnahmen der Rehabilitation jederzeit an sich ziehen. Er tritt hinsichtlich dieser Maßnahmen dem Versicherten gegenüber in alle Pflichten und Rechte des anderen Krankenversicherungsträgers ein, soweit die zu gewährenden Leistungen mit den medizinischen Maßnahmen der Rehabilitation in Zusammenhang stehen. Der Versicherungsträger hat in diesen Fällen dem anderen Krankenversicherungsträger anzuzeigen, daß er von einem bestimmten Tag an die Gewährung übernimmt; von diesem Zeitpunkt an hat der Versicherte gegen den anderen Krankenversicherungsträger keinen Anspruch auf die entsprechenden Leistungen der Krankenversicherung.
+(3) Grundsatzbestimmung. Gemäß Artikel 12 Abs. 1 Z. 1 des Bundes-Verfassungsgesetzes in der Fassung von 1929 gilt als Grundsatz, daß der Versicherungsträger im Rahmen der im § 148 des Allgemeinen Sozialversicherungsgesetzes geregelten Beziehungen zu den landesfondsfinanzierten Krankenanstalten den Krankenversicherungsträgern nach dem Allgemeinen Sozialversicherungsgesetz gleichgestellt ist.
+(4) Werden Versicherte (Pensionisten) für Rechnung des Versicherungsträgers als Pensionsversicherungsträger in einer der in Abs. 1 Z 1 angeführten Einrichtungen untergebracht, so haben diese eine Zuzahlung in der Höhe von 70 S (Anm. 1) pro Verpflegstag zu leisten. An die Stelle dieses Betrages tritt ab 1. Jänner eines jeden Jahres, erstmals ab 1. Jänner 1997, der unter Bedachtnahme auf § 47 mit der jeweiligen Aufwertungszahl (§ 45) vervielfachte Betrag. Der Versicherungsträger als Pensionsversicherungsträger hat bei Vorliegen einer besonderen sozialen Schutzbedürftigkeit des (der) Versicherten von der Einhebung der Zuzahlung abzusehen, und zwar nach Maßgabe der vom Hauptverband hiezu erlassenen Richtlinien (§ 31 Abs. 5 Z 27 des Allgemeinen Sozialversicherungsgesetzes). Die Zuzahlung ist sogleich bei Antritt des Aufenthaltes im voraus an den Versicherungsträger als Pensionsversicherungsträger zu entrichten und darf für jeden Versicherten für höchstens 28 Kalendertage in jedem Kalenderjahr eingehoben werden.
+(_________________
+Anm. 1: gemäß BGBl. Nr. 732/1996 für 1997: 73 S
+gemäß BGBl. II Nr. 431/1997 für 1998: 75 S
+gemäß BGBl. II Nr. 455/1998 für 1999: 76 S
+gemäß BGBl. II Nr. 513/1999 für 2000: 78 S
+gemäß BGBl. II Nr. 421/2000 für 2001: 80 S)
+
 ## § 155
 <!-- {"label":"§ 155","id":"NOR40006252","since":"1996-07-01","amended_by":"BGBl. Nr. 201/1996"} -->
 
@@ -1150,6 +1204,19 @@ für die Begründung des Anspruches auf einen Ruhe(Versorgungs)genuß bedingt od
 - 1. die Leistung der Sozialhilfe innerhalb von 14 Tagen nach der Zuerkennung, sofern jedoch der Träger der Sozialhilfe erst später vom Anspruch des Versicherten auf die Geldleistungen nach diesem Bundesgesetz Kenntnis erhält, innerhalb von 14 Tagen nach diesem Zeitpunkt dem Versicherungsträger angezeigt wird und
 - 2. der Anspruch auf Ersatz spätestens innerhalb von zwei Monaten nach dem Tag geltend gemacht wird, an dem der Träger der Sozialhilfe vom Anfall der Geldleistung durch den Versicherungsträger benachrichtigt worden ist.
 (3) Der Ersatzanspruch des Trägers der Sozialhilfe für Geldleistungen ist für eine Zeit ausgeschlossen, für die eine Geldleistung fällig geworden ist, wenn der Träger der Sozialhilfe nach einer gemäß Abs. 2 Z. 1 erstatteten Anzeige vom Anfall der Geldleistung durch den Versicherungsträger benachrichtigt worden ist.
+
+## § 178
+<!-- {"label":"§ 178","id":"NOR40006280","since":"1997-01-01","amended_by":"BGBl. Nr. 764/1996"} -->
+
+**ABSCHNITT III**
+**Schadenersatz und Haftung**
+**Übergang von Schadenersatzansprüchen auf den Versicherungsträger**
+§ 178. (1) Können Personen, denen nach den Bestimmungen dieses Bundesgesetzes Leistungen zustehen oder für die als Angehörige gemäß § 78 Leistungen zu gewähren sind, den Ersatz des Schadens, der ihnen durch den Versicherungsfall erwachsen ist, auf Grund anderer gesetzlicher Vorschriften beanspruchen, geht der Anspruch auf den Versicherungsträger insoweit über, als dieser Leistungen zu erbringen hat. Der Anspruch umfaßt auch die Aufwendungen des Landesfonds, die nach § 148 Z 2 des Allgemeinen Sozialversicherungsgesetzes von der Krankenanstalt in Rechnung gestellt werden. Der Versicherungsträger hat dem Landesfonds jenen Teil der Regreßeinnahmen, der nicht durch Mittel der Sozialversicherung gemäß § 447f Abs. 1 des Allgemeinen Sozialversicherungsgesetzes gedeckt ist, abzüglich eines anteilsmäßigen Verwaltungskostenersatzes für die Geltendmachung, zu überweisen. Ansprüche auf Schmerzengeld gehen auf den Versicherungsträger nicht über. Die Kosten einer Krankenbehandlung sind mit dem doppelten Betrag der für die Gewährung der ärztlichen Hilfe erwachsenen Kosten abzugelten.
+(2) Der Versicherungsträger kann Ersatzbeträge, die der Ersatzpflichtige dem Versicherten (Angehörigen) oder seinen Hinterbliebenen in Unkenntnis des Überganges des Anspruches gemäß Abs. 1 geleistet hat, auf die nach diesem Bundesgesetz zustehenden Leistungsansprüche ganz oder zum Teil anrechnen. Soweit hienach Ersatzbeträge angerechnet werden, erlischt der gemäß Abs. 1 auf den Versicherungsträger übergegangene Ersatzanspruch gegen den Ersatzpflichtigen.
+(3) Der Versicherungsträger kann einen im Sinne der Abs. 1 und 2 auf ihn übergegangenen Schadenersatzanspruch gegen eine Person, die als Dienstnehmer im Zeitpunkt des schädigenden Ereignisses in demselben Betrieb wie der Verletzte oder Getötete beschäftigt war, nur geltend machen, wenn
+- a) der Dienstnehmer den Versicherungsfall vorsätzlich oder grob fahrlässig verursacht hat oder
+- b) der Versicherungsfall durch ein Verkehrsmittel verursacht wurde, für dessen Betrieb auf Grund gesetzlicher Vorschrift eine erhöhte Haftpflicht besteht.
+In den Fällen der lit. b kann der Versicherungsträger den Schadenersatzanspruch unbeschadet der Bestimmungen des § 179 über das Zusammentreffen von Schadenersatzansprüchen verschiedener Versicherungsträger und den Vorrang eines gerichtlich festgestellten Schmerzengeldanspruches nur bis zur Höhe der aus einer bestehenden Haftpflichtversicherung zur Verfügung stehenden Versicherungssumme geltend machen, es sei denn, daß der Versicherungsfall durch den Dienstnehmer vorsätzlich oder grob fahrlässig verursacht worden ist.
 
 ## § 179
 <!-- {"label":"§ 179","id":"NOR40006281","since":"1979-01-01"} -->
