@@ -810,11 +810,12 @@ Auflösung des Lehrverhältnisses
 § 92a. Soweit in diesem Bundesgesetz auf andere Bundesgesetze verwiesen wird, sind diese in der jeweils geltenden Fassung anzuwenden.
 
 ## § 93
-<!-- {"label":"§ 93","id":"NOR12099506","since":"1980-07-01"} -->
+<!-- {"label":"§ 93","id":"NOR12107454","since":"1993-07-31","amended_by":"BGBl. Nr. 518/1993"} -->
 
 8. ABSCHNITT
 Inkrafttreten
-§ 93. Dieses Bundesgesetz tritt mit 1. Juli 1980 in Kraft.
+§ 93. (1) Dieses Bundesgesetz tritt mit 1. Juli 1980 in Kraft.
+(2) § 13 Abs. 3, § 14 Abs. 4, § 28 Abs. 1, 3c, 4, 4c und 4d in der Fassung des Bundesgesetzes BGBl. Nr. 518/1993 treten mit 1. Juli 1993 in Kraft.
 
 ## § 94
 <!-- {"label":"§ 94","id":"NOR12099507","since":"1980-07-01"} -->
