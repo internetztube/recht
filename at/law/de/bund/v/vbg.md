@@ -1150,7 +1150,7 @@ aufweisen.
 (5) Die Bestimmungen des § 4 Abs. 4 und 5 des BDG 1979 über die Nachsicht von Trennungserfordernissen sind auf Vertragslehrer des Entlohnungsschemas I L anzuwenden.
 
 ## § 41
-<!-- {"label":"§ 41","id":"NOR12116742","since":"1999-01-01","amended_by":"BGBl. I Nr. 9/1999"} -->
+<!-- {"label":"§ 41","id":"NOR12116743","since":"1999-04-01","amended_by":"BGBl. I Nr. 9/1999"} -->
 
 Monatsentgelt, Dienstzulagen, Erzieherzulage und Vergütungen für
 Schul- und Unterrichtspraktika im Entlohnungsschema I L
@@ -1186,7 +1186,7 @@ Schilling
 (2) Den Vertragslehrern des Entlohnungsschemas I L gebühren Dienstzulagen und die Erzieherzulage im Ausmaß der um 5 vH erhöhten Dienstzulagen bzw. Erzieherzulage, auf die die vergleichbaren Lehrer, die im öffentlich-rechtlichen Dienstverhältnis stehen, nach den §§ 57 bis 60a des Gehaltsgesetzes 1956, BGBl. Nr. 54, Anspruch haben. Hiebei ist § 60a Abs. 1 Z 2 und Abs. 5 des Gehaltsgesetzes 1956 mit der Maßgabe anzuwenden, daß die dort angeführte Erziehertätigkeit nicht neben einer unterrichtlichen Verwendung ausgeübt werden muß.
 § 17 bleibt unberührt. Die Dienstzulagen, auf die § 58 Abs. 7, § 59a Abs. 5 oder 5a, § 59b oder § 60 Abs. 6 bis 8 des Gehaltsgesetzes 1956 anzuwenden sind, und die Erzieherzulage bleiben vom § 21 unberührt.
 (3) Vertragslehrer des Entlohnungsschemas I L, die an land- und forstwirtschaftlichen Lehranstalten zwar für eine dauernde Beschäftigung aufgenommen werden, aber nur während eines Teiles des Schuljahres zur Unterrichtserteilung herangezogen werden oder deren Beschäftigungsausmaß sich während des Schuljahres ändert, gebührt während der Zeit der Unterrichtserteilung das Monatsentgelt nach dem tatsächlichen Beschäftigungsausmaß. In den Monaten Juli und August gebührt ein Monatsentgelt in der Höhe von je einem Zehntel der Summe der während der Unterrichtserteilung im betreffenden Schuljahr bezogenen Monatsentgelte und der Kinderzulage.
-(4) Die Vergütungen für Schul- und Unterrichtspraktika gebühren nach den §§ 62 bis 63 des Gehaltsgesetzes 1956, die Abgeltungen für mehrtägige Schulveranstaltungen nach § 63a des Gehaltsgesetzes 1956.
+(4) Den Vertragslehrern des Entlohnungsschemas I L gebühren die Vergütungen für Schul- und Unterrichtspraktika nach den §§ 62 bis 63 des Gehaltsgesetzes 1956, die Abgeltung für mehrtägige Schulveranstaltungen nach § 63a des Gehaltsgesetzes 1956 und die Abgeltung für die Vorbereitung auf die mündliche Prüfung im Rahmen einer Reifeprüfung, Reife- und Diplomprüfung, Diplomprüfung und Abschlußprüfung nach § 63b des Gehaltsgesetzes 1956.
 (5) Kindergärtnerinnen und Horterzieherinnen der Entlohnungsgruppe l 2b 1 sowie Erzieher der Entlohnungsgruppe l 2b 1, die
   - 1. a) eine Befähigungsprüfung für Kindergärtnerinnen (und Horterzieherinnen) oder eine Befähigungsprüfung für Erzieher oder
   - b) eine Reife- und Befähigungsprüfung für Kindergärten (und Horte) oder eine Reife- und Befähigungsprüfung für Erzieher aufweisen und
