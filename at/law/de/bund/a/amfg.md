@@ -785,28 +785,24 @@ Sonderbestimmung für das Jahr 1993
 (3) Abweichend von § 51 Abs. 1 und 4 ist der Aufwand für Beihilfen nach Abs. 1 endgültig aus Bundesmitteln zu bestreiten.
 
 ## § 52
-<!-- {"label":"§ 52","id":"NOR12108172","since":"1994-01-12","amended_by":"BGBl. Nr. 25/1994"} -->
+<!-- {"label":"§ 52","id":"NOR12109052","since":"1994-06-18","amended_by":"BGBl. Nr. 450/1994"} -->
 
-Abschnitt IX
-Schlußbestimmungen
-Aufhebung von Rechtsvorschriften
+**Abschnitt IX**
+**Schlußbestimmungen**
+**Aufhebung von Rechtsvorschriften**
 § 52. (1) Alle auf Grund des § 2 des Rechts-Überleitungsgesetzes, StGBl. Nr. 6/1945, in vorläufige Geltung gesetzten Vorschriften, die mit den Bestimmungen dieses Bundesgesetzes in Widerspruch stehen, treten, soweit sie noch wirksam sind, außer Kraft. Insbesondere verlieren ihre Wirksamkeit:
-- 1. vom Gesetz über Arbeitsvermittlung und Arbeitslosenversicherung vom 16. Juli 1927, DRGBl. I S. 187, der 2. Abschnitt und der
-- 4. Abschnitt zur Gänze sowie die übrigen Bestimmungen, insoweit
-sie sich auf die Arbeitsvermittlung und Berufsberatung beziehen, sowie alle auf Grund dieser Bestimmungen erlassenen Verordnungen und Anordnungen,
+- 1. vom Gesetz über Arbeitsvermittlung und Arbeitslosenversicherung vom 16. Juli 1927, DRGBl. I S. 187, der 2. Abschnitt und der 4. Abschnitt zur Gänze sowie die übrigen Bestimmungen, insoweit sie sich auf die Arbeitsvermittlung und Berufsberatung beziehen, sowie alle auf Grund dieser Bestimmungen erlassenen Verordnungen und Anordnungen,
 - 2. das Gesetz über Arbeitsvermittlung, Berufsberatung und Lehrstellenvermittlung vom 5. November 1935, DRGBl. I S. 1281, sowie alle auf Grund dieser Bestimmungen ergangenen Verordnungen und Anordnungen,
 - 3. das Gesetz zur Regelung des Arbeitseinsatzes vom 15. Mai 1934, DRGBl. I S. 381, in der Fassung des Gesetzes zur Befriedigung des Bedarfes der Landwirtschaft an Arbeitskräften vom 26. Februar 1935, DRGBl. I S. 310, sowie alle auf Grund dieser Bestimmungen erlassenen Verordnungen und Anordnungen,
-- 4. die Verordnung des Reichswirtschaftsministers über die Verteilung von Arbeitskräften vom 10. August 1934, DRGBl. I
-S. 786, sowie alle auf Grund dieser Bestimmungen ergangenen Verordnungen und Anordnungen,
+- 4. die Verordnung des Reichswirtschaftsministers über die Verteilung von Arbeitskräften vom 10. August 1934, DRGBl. I S. 786, sowie alle auf Grund dieser Bestimmungen ergangenen Verordnungen und Anordnungen,
 - 5. die Verordnung zur Änderung von Vorschriften über Arbeitseinsatz und Arbeitslosenhilfe vom 1. September 1939, DRGBl. I S. 1662, soweit sie sich auf den Arbeitseinsatz bezieht, und alle auf Grund dieser Bestimmungen ergangenen Verordnungen und Anordnungen,
-- 6. die Verordnung über die Vermittlung, Anwerbung und Verpflichtung von Arbeitnehmern nach dem Ausland vom 28. Juni 1935, DRGBl. I
-S. 903.
+- 6. die Verordnung über die Vermittlung, Anwerbung und Verpflichtung von Arbeitnehmern nach dem Ausland vom 28. Juni 1935, DRGBl. I S. 903.
 (2) Die Vorschriften der §§ 198 bis 201 und 300a des Allgemeinen Sozialversicherungsgesetzes, BGBl. Nr. 189/1955, des § 98a des Gewerblichen Selbständigen-Pensionsversicherungsgesetzes, BGBl. Nr. 292/1957, und des § 96 des Bauern-Pensionsversicherungsgesetzes, BGBl. Nr. 28/1970, bleiben unberührt.
 (3) § 50 tritt mit Ablauf des 31. Dezember 1993 außer Kraft.
-(4) § 51a und die Anlage zu § 51a in der Fassung des Bundesgesetzes BGBl. Nr. 25/1994 treten mit Ablauf des 30. Juni 1995 außer Kraft.
+(4) § 51 tritt mit Ablauf des 31. Dezember 1994 außer Kraft.
 
 ## § 53
-<!-- {"label":"§ 53","id":"NOR12108798","since":"1994-04-29","amended_by":"BGBl. Nr. 314/1994"} -->
+<!-- {"label":"§ 53","id":"NOR12109053","since":"1994-06-18","amended_by":"BGBl. Nr. 450/1994"} -->
 
 Inkrafttreten und Vollziehung
 § 53. (1) Dieses Bundesgesetz tritt am 1. Jänner 1969 in Kraft. Ausführungsbestimmungen können bereits vor diesem Zeitpunkt erlassen werden, sie treten jedoch nicht vor Wirksamkeitsbeginn dieses Bundesgesetzes in Kraft.
@@ -816,6 +812,7 @@ Inkrafttreten und Vollziehung
 (5) Die §§ 16 und 29 Abs. 2 lit. b in der Fassung des Bundesgesetzes BGBl. Nr. 502/1993 und 45a in der Fassung der Bundesgesetze BGBl. Nr. 18/1993 und 502/1993 treten mit 1. August 1993 in Kraft.
 (6) § 51 sowie § 51a und die Anlage zu § 51a in der Fassung des Bundesgesetzes BGBl. Nr. 25/1994 treten mit 1. Jänner 1994 in Kraft.
 (7) Die §§ 11 Abs. 2, 13 Abs. 2, 17, 17a, 17b (Anm.: wurde nicht novelliert), 17c, 17d, 17e, 18, 27, 27a, 29 Abs. 1 und 2, 30, 31, 32, 33, 34, 35, 35a, 39, 45a Abs. 1, 5, 6, 7 und 8, 45b Abs. 1, 46 Abs. 1, 47, 47a und 48 Abs. 2 in der Fassung des Bundesgesetzes BGBl. Nr. 314/1994 treten mit 1. Juli 1994 in Kraft. Bis zum Inkrafttreten des § 5 Z 1 lit. a des Bundessozialämtergesetzes (Art. 33 des Arbeitsmarktservice-Begleitgesetzes, BGBl. Nr. 314/1994) obliegen die Aufgaben und Befugnisse der Bundesämter für Soziales und Behindertenwesen den jeweiligen Landesgeschäftsstellen und regionalen Geschäftsstellen des Arbeitsmarktservice.
+(8) §§ 15, 17, 17c, 18, 29 bis 33, 45a, 45b, 46 und 51a in der Fassung des Bundesgesetzes BGBl. Nr. 450/1994 treten mit 1. Juli 1994 in Kraft.
 ---------------------------------------------------------------------
 *1) Die Kundmachung des Abkommens und seines Inkrafttretens wird
 zu einem späteren Zeitpunkt erfolgen.
