@@ -791,10 +791,20 @@ der Bundespolizeibehörden anzuwenden.
 §48. Strafvollzugsbedienstete an Justizanstalten, die bei einer Eskorte die Eisenbahn oder ein Schiff zu benützen haben, haben dies in der niedrigsten Wagen- oder Schiffsklasse zu tun. Die Reisekostenvergütung für die Rückreise nach Durchführung der Eskorte hat entsprechend der Einreihung in die Gebührenstufen zu erfolgen. In allen Fällen ist auf die §§7 und 8 Bedacht zu nehmen.
 
 ## § 48a
-<!-- {"label":"§ 48a","id":"NOR12108013","since":"1994-04-01","amended_by":"BGBl. Nr. 665/1994"} -->
+<!-- {"label":"§ 48a","id":"NOR12113277","since":"1998-03-01","amended_by":"BGBl. I Nr. 109/1997"} -->
 
 **Hochschullehrer**
-§48a. Hochschullehrern kann im Zusammenhang mit einer Freistellung nach §160 BDG1979 ein Reisekostenzuschuß höchstens bis zum Ausmaß der Ansprüche, die bei Anwendung des I. Hauptstückes entstanden wären, gewährt werden. Bei der Bemessung der Höhe des Reisekostenzuschusses ist auf den Anlaß der Freistellung sowie auf die mit dem Anlaß und der Zeit der Freistellung verbundene Einkünfte und Aufwendungen Bedacht zu nehmen.
+§48a. (1) Soweit es zur Gewinnung eines Wissenschafters oder Künstlers aus dem In- oder Ausland notwendig ist, kann bei der Ernennung zum Universitäts(Hochschul)professor
+- 1. der Ersatz der Reise- und Frachtkosten, die durch die Wohnsitzverlegung aus Anlaß der Ernennung entstehen, und
+- 2. ein Haushaltszuschuß bis zur Höhe der Trennungsgebühr für die Zeit, in der der Universitäts(Hochschul)professor gezwungen ist, einen doppelten Haushalt zu führen,
+gewährt werden.
+(2) Eine Begünstigung nach Abs.1 darf nur gewährt werden, wenn der Wissenschafter oder Künstler sich vor seiner Ernennung zum Universitäts(Hochschul)professor schriftlich verpflichtet, innerhalb von drei Jahren nach seinem Dienstantritt seinen Arbeitsplatz nicht aufzugeben.
+(3) Tritt ein Universitäts(Hochschul)professor, dem eine Begünstigung nach Abs.1 gewährt worden ist, innerhalb der im Abs.2 genannten Frist aus dem Bundesdienst aus, so sind die nach Abs.1 gewährten Begünstigungen dem Bund zu ersetzen.
+
+## § 48b
+<!-- {"label":"§ 48b","id":"NOR12113276","since":"1998-03-01","amended_by":"BGBl. I Nr. 109/1997"} -->
+
+§48b. Hochschullehrern kann im Zusammenhang mit einer Freistellung nach §160 BDG1979 ein Reisekostenzuschuß höchstens bis zum Ausmaß der Ansprüche, die bei Anwendung des I. Hauptstückes entstanden wären, gewährt werden. Bei der Bemessung der Höhe des Reisekostenzuschusses ist auf den Anlaß der Freistellung sowie auf die mit dem Anlaß und der Zeit der Freistellung verbundene Einkünfte und Aufwendungen Bedacht zu nehmen.
 
 ## § 48c
 <!-- {"label":"§ 48c","id":"NOR12113278","since":"1997-07-01","amended_by":"BGBl. I Nr. 109/1997"} -->
