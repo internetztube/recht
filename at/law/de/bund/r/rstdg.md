@@ -256,6 +256,17 @@ Bewerbungsgesuche.
 (2) Richter, Staatsanwälte und Richteramtsanwärter haben ihrem Bewerbungsgesuch einen Standesbogen anzuschließen. Andere Bewerber haben die Aufnahmeerfordernisse für die Ernennung zum Richter nachzuweisen.
 (3) Die Bewerbungsgesuche sind im Dienstweg an den Präsidenten des Gerichtshofes zu richten, dessen Personalsenat zur Erstattung des ersten Besetzungsvorschlages zuständig ist. Bewerbungsgesuche um die Planstellen des Präsidenten und der Vizepräsidenten des Obersten Gerichtshofes sind an das Bundesministerium für Justiz zu richten.
 
+## § 32
+<!-- {"label":"§ 32","id":"NOR12094584","since":"1980-03-01","amended_by":"BGBl. Nr. 90/1980"} -->
+
+Besetzungsvorschläge.
+§ 32. (1) Für die Planstellen bei den Bezirksgerichten und Gerichtshöfen erster Instanz, mit Ausnahme der Planstellen der Vizepräsidenten und der Präsidenten, hat der Personalsenat des Gerichtshofes erster Instanz, in dessen Sprengel oder bei dem die Planstelle besetzt werden soll, einen Besetzungsvorschlag zu erstatten. Der Besetzungsvorschlag ist an das übergeordnete Oberlandesgericht weiterzuleiten, dessen Personalsenat einen weiteren Besetzungsvorschlag zu erstatten hat. Beide Besetzungsvorschläge sind an das Bundesministerium für Justiz weiterzuleiten.
+(2) Für die Planstellen der Vizepräsidenten und der Präsidenten der Gerichtshöfe erster Instanz und für die Planstellen bei den Oberlandesgerichten mit Ausnahme der Planstellen der Vizepräsidenten und der Präsidenten hat der Personalsenat des Oberlandesgerichtes, in dessen Sprengel oder bei dem die Planstelle zu besetzen ist, einen Besetzungsvorschlag zu erstatten. Der Besetzungsvorschlag ist an den Obersten Gerichtshof weiterzuleiten, dessen Personalsenat einen weiteren Besetzungsvorschlag zu erstatten hat. Beide Besetzungsvorschläge sind an das Bundesministerium für Justiz weiterzuleiten.
+(3) (Anm.: Aufgehoben durch Art. I Z 1 BG, BGBl. Nr. 90/1980)
+(4) Für die Planstellen der Vizepräsidenten und der Präsidenten der Oberlandesgerichte und für die Planstellen beim Obersten Gerichtshof, ausgenommen die der Vizepräsidenten und des Präsidenten, ist ein Besetzungsvorschlag vom Personalsenat des Obersten Gerichtshofes zu erstatten und an das Bundesministerium für Justiz weiterzuleiten.
+(5) Jeder Besetzungsvorschlag ist ohne Verzug zu erstatten und weiterzuleiten.
+(6) Verspätet überreichte Bewerbungsgesuche sind bei der Erstattung von Besetzungsvorschlägen so lange zu berücksichtigen, als der erstberufene Personalsenat den Besetzungsvorschlag nicht beschlossen hat.
+
 ## § 33
 <!-- {"label":"§ 33","id":"NOR12094585","since":"1979-07-01","amended_by":"BGBl. Nr. 136/1979"} -->
 
@@ -264,6 +275,12 @@ Grundsätze für die Erstattung der Besetzungsvorschläge.
 (2) Von der Aufnahme in den Besetzungsvorschlag sind Bewerber auszuschließen, von denen nach ihren Fähigkeiten und ihrem Verwendungserfolg oder nach ihrem Dienstalter eine dem dienstlichen Interesse entsprechende Versehung der Planstelle nicht zu erwarten ist.
 (3) Bei der Erstattung von Besetzungsvorschlägen für die Planstellen beim Obersten Gerichtshof ist unter Berücksichtigung der Vorschriften der Abs. 1 und 2 auch auf eine Zusammensetzung des Personalstandes dieses Gerichtshofes mit Richtern aus allen Bundesländern Bedacht zu nehmen.
 (4) Der Personalsenat hat seinen Besetzungsvorschlag zu begründen.
+
+## § 34
+<!-- {"label":"§ 34","id":"NOR12094586","since":"1980-03-01","amended_by":"BGBl. Nr. 90/1980"} -->
+
+Hindernis des Angehörigenverhältnisses
+§ 34. Bei demselben Bezirksgericht dürfen Richter, zwischen denen Verwandtschaft in auf- und absteigender Linie, Seitenverwandtschaft oder Schwägerschaft bis zum dritten Grad, ein Ehe- oder Wahlkindschaftsverhältnis besteht, nicht ernannt oder verwendet werden.
 
 ## § 35
 <!-- {"label":"§ 35","id":"NOR12094587","since":"1978-07-01","amended_by":"BGBl. Nr. 292/1978"} -->
@@ -283,6 +300,24 @@ Bildung der Personalsenate.
 (4) Die Zahl der gewählten Mitglieder ist bei den Gerichtshöfen erster und zweiter Instanz um eins höher als die Zahl der Mitglieder kraft Amtes; beim Obersten Gerichtshof beträgt sie sechs. Für jedes gewählte Mitglied ist ein Ersatzmann zu wählen, soweit die Zahl der wählbaren Richter hiezu ausreicht.
 (5) Im Falle der Verhinderung von Mitgliedern kraft Amtes haben an Stelle des Präsidenten dessen Stellvertreter, an Stelle der Vizepräsidenten die rangältesten Richter des Gerichtshofes einzutreten, die dem Personalsenat nicht kraft Amtes oder auf Grund der Wahl angehören. Im Falle der Verhinderung gewählter Mitglieder haben die Ersatzmänner nach der Reihenfolge ihrer Wahl einzutreten.
 (6) Die Mitglieder und die Ersatzmänner der Personalsenate sind auf drei Jahre zu wählen. Ihre Funktionsdauer beginnt mit 1. Jänner des ihrer Wahl folgenden Jahres. Scheiden Mitglieder während der Amtsdauer aus, so haben an ihre Stelle die Ersatzmänner nach der Reihenfolge ihrer Wahl zu treten. Reicht die Zahl der Ersatzmänner hiezu nicht aus, so ist für den Rest der Amtsdauer eine Ersatzwahl vorzunehmen. Sie hat erforderlichenfalls auf Beschluß des Personalsenates auch beim Ausscheiden von Ersatzmännern stattzufinden. Bei Durchführung der Ersatzwahl sind die Vorschriften der §§ 37 bis 46 sinngemäß anzuwenden.
+
+## § 37
+<!-- {"label":"§ 37","id":"NOR12094589","since":"1980-03-01","amended_by":"BGBl. Nr. 90/1980"} -->
+
+Wahlrecht.
+§ 37. (1) Wahlberechtigt sind beim Gerichtshof erster Instanz die bei diesem Gerichtshof und bei den ihm unterstellten Bezirksgerichten ernannten Richter, bei den anderen Gerichtshöfen die dort ernannten Richter.
+(2) Wählbar sind mit Ausnahme der Richter, die dem Personalsenat kraft ihres Amtes angehören, beim Gerichtshof erster Instanz die bei diesem Gerichtshof und bei den ihm unterstellten Bezirksgerichten ernannten Richter, bei den anderen Gerichtshöfen die dort ernannten Richter. Für die Wählbarkeit in den Personalsenat des Gerichtshofes erster Instanz ist eine mindestens dreijährige, ab Eintritt in die Gerichtspraxis tatsächlich zurückgelegte Dienstzeit erforderlich. Von der Wählbarkeit sind Richter ausgeschlossen, über die rechtskräftig eine Disziplinarstrafe verhängt wurde, solange diese im Standesausweis nicht gelöscht ist.
+(3) Die Wahlberechtigung und die Wählbarkeit ruhen während der Dauer einer Außerdienststellung, einer Enthebung, einer Suspendierung, eines Urlaubes von mehr als drei Monaten und der Ableistung des ordentlichen oder außerordentlichen Präsenzdienstes.
+(4) Verliert ein Mitglied (Ersatzmann) die Wählbarkeit, so scheidet es aus dem Personalsenat aus.
+(5) Die Ausübung des Wahlrechtes ist Amtspflicht; doch ist die Abgabe leerer Stimmzettel gestattet.
+
+## § 38
+<!-- {"label":"§ 38","id":"NOR12094590","since":"1980-03-01","amended_by":"BGBl. Nr. 90/1980"} -->
+
+Wahltermin.
+Verzeichnis der wahlberechtigten und wählbaren Richter.
+§ 38. (1) Der Präsident des Gerichtshofes hat spätestens am 1. Oktober des letzten Jahres der Funktionsdauer des Personalsenates Tag und Stunde des Beginnes und des Endes der Wahl des neuen Personalsenates zu bestimmen und den wahlberechtigten Richtern so rechtzeitig bekanntzugeben, daß ihnen die Verständigung spätestens zwei Wochen vor der Wahl zukommt. Diese Verständigung hat auch an Richter zu ergehen, deren Wahlberechtigung ruht.
+(2) Gleichzeitig ist ein Verzeichnis der am Wahltag wahlberechtigten und der am Wahltag wählbaren Richter anzufertigen, durch mindestens zwei Wochen beim Gerichtshof zur Einsicht aufzulegen und beim Gerichtshof erster Instanz auch den unterstellten Bezirksgerichten mitzuteilen. Der Beginn und das Ende der Einsichtsfrist sind bekanntzugeben. Innerhalb der Einsichtsfrist kann jeder Richter gegen die Richtigkeit und Vollständigkeit dieses Verzeichnisses beim Präsidenten des Gerichtshofes schriftlich oder mündlich Einspruch erheben. Hierüber hat bei den Gerichtshöfen erster und zweiter Instanz der Personalsenat des Oberlandesgerichtes, beim Obersten Gerichtshof dessen Personalsenat zu entscheiden.
 
 ## § 39
 <!-- {"label":"§ 39","id":"NOR12094591","since":"1962-05-01"} -->
@@ -513,6 +548,40 @@ Nebenbeschäftigung.
 Anzeige der Verehelichung.
 § 64. Verehelicht sich der Richter, so hat er dies binnen zwei Wochen seiner Dienststelle anzuzeigen.
 
+## § 65
+<!-- {"label":"§ 65","id":"NOR12094618","since":"1980-03-01","amended_by":"BGBl. Nr. 90/1980"} -->
+
+VII. ABSCHNITT.
+Rechte.
+Planstellen und Gehaltsgruppen
+§ 65. Für Richter sind nachstehende Planstellen und Gehaltsgruppen oder feste Gehälter vorgesehen:
+--------------------------------------------------------------------
+Planstelle ! Gehaltsgruppe
+--------------------------------------------------------------------
+Richter des Bezirksgerichtes !
+Vorsteher des Bezirksgerichtes !
+Richter des Landes-, Handels-, Kreisgerichtes und !
+Richter des Jugendgerichtshofes !
+Vizepräsident des Landes-, Handels-, Kreis- ! I
+gerichtes und !
+Vizepräsident des Jugendgerichtshofes
+Präsident des Landes-, Handels-, Kreisgerichtes !
+und !
+Präsident des Jugendgerichtshofes !
+--------------------------------------------------------------------
+Richter des Oberlandesgerichtes !
+Senatspräsident des Oberlandesgerichtes ! II
+Vizepräsident des Oberlandesgerichtes !
+--------------------------------------------------------------------
+Präsident des Oberlandesgerichtes ! fester Gehalt
+--------------------------------------------------------------------
+Hofrat des Obersten Gerichtshofes !
+Senatspräsident des Obersten Gerichtshofes ! III
+--------------------------------------------------------------------
+Vizepräsident des Obersten Gerichtshofes !
+Präsident des Obersten Gerichtshofes ! fester Gehalt
+(2) (Anm.: Aufgehoben durch Art. I Z 6 BG, BGBl. Nr. 90/1980)
+
 ## § 68
 <!-- {"label":"§ 68","id":"NOR12094622","since":"1979-07-01","amended_by":"BGBl. Nr. 136/1979"} -->
 
@@ -600,6 +669,19 @@ Unterbrechung des Erholungsurlaubes und Verhinderung des
 Urlaubsantrittes
 § 76. (1) Die kalendermäßige Festlegung des Erholungsurlaubes schließt eine aus besonderen dienstlichen Rücksichten gebotene abändernde Verfügung nicht aus. Der Antritt oder die Fortsetzung des Erholungsurlaubes ist zu ermöglichen, sobald es der Dienst zuläßt.
 (2) Durch eine unvorhergesehene Rückberufung vom Erholungsurlaub verursachte Reisen gelten als Dienstreisen.
+
+## § 77
+<!-- {"label":"§ 77","id":"NOR12094638","since":"1980-03-01","amended_by":"BGBl. Nr. 90/1980"} -->
+
+VIII. ABSCHNITT.
+Änderung der Verwendung, des Dienstverhältnisses und Auflösung des
+Dienstverhältnisses.
+Änderung der Verwendung
+§ 77. (1) Der Richter kann nur bei einem Gericht, für das er ernannt ist, verwendet werden, soweit in den Abs. 2 bis 5 nicht anderes bestimmt ist.
+(2) Für die Bezirksgerichte, die nur mit einem Richter besetzt sind, hat der Personalsenat des übergeordneten Gerichtshofes erster Instanz einen oder mehrere Richter mit der Vertretung zu betrauen, die bei Bezirksgerichten im Sprengel dieses Gerichtshofes ernannt sind. Der zur Vertretung berufene Richter darf hiefür nicht mehr als ununterbrochen 42 Tage, jährlich jedoch insgesamt nicht mehr als 84 Tage verwendet werden.
+(3) Der Personalsenat des Gerichtshofes erster Instanz hat in der Geschäftsverteilung unter den Richtern des Gerichtshofes mit den jeweils niedersten Gehaltsstufen jene Richter zu bestimmen, die im Interesse der Aufrechterhaltung der Rechtspflege im Falle der vorübergehenden Verhinderung eines Richters oder der kurzfristigen Vakanz einer Richterplanstelle auch bei anderen Gerichten dieses Sprengels zu verwenden sind. Die Zahl dieser Richter hat höchstens den zehnten Teil der beim Gerichtshof erster Instanz und den ihm unterstellten Bezirksgerichten systemisierten Richterplanstellen zu betragen. Aus dem Kreise dieser Richter hat der Personalsenat des Gerichtshofes erster Instanz für den Bedarfsfall unbeschadet der Vorschrift des Abs. 5 den Richter und das Gericht oder die Gerichte zu bestimmen, bei denen dieser Richter zu verwenden ist. Für die Dauer der Verwendung bei einem anderen Gericht ist dieser Richter durch den Personalsenat des Gerichtshofes erster Instanz von den Geschäften des Gerichtes, bei dem er ernannt ist, ganz oder zum Teil zu entlasten.
+(4) Stellt der Personalsenat des Gerichtshofes erster Instanz fest, daß er in einem Bedarfsfall für die erforderliche Vertretung keine Vorsorge treffen kann, weil die zulässige Höchstzahl der nach Abs. 3 bestimmten Richter erschöpft ist, kann der Personalsenat des Oberlandesgerichtes aus dem Kreise der nach Abs. 3 bestimmten Richter eines anderen Gerichtshofes erster Instanz des Oberlandesgerichtssprengels unbeschadet der Vorschrift des Abs. 5 den Richter und das oder die Gerichte bestimmen, bei denen dieser Richter zu verwenden ist. Die Vertretung darf in diesem Fall die Dauer von sechs Monaten nicht überschreiten.
+(5) Der Richter kann mit seinem Einverständnis dem Bundesministerium für Justiz, einer Staatsanwaltschaft oder anderen Verwaltungsbehörden sowie dem Präsidenten eines Gerichtshofes zur Besorgung von Verwaltungsaufgaben zugeteilt werden.
 
 ## § 78
 <!-- {"label":"§ 78","id":"NOR12094639","since":"1962-05-01"} -->
@@ -1296,11 +1378,14 @@ Anwendungsbereich.
 Dieses Bundesgesetz ist auf die Richter und die Richteramtsanwärter anzuwenden.
 
 ## Art. 2
-<!-- {"label":"Art. 2","id":"NOR12094551","since":"1962-05-01"} -->
+<!-- {"label":"Art. 2","id":"NOR12161138","since":"1980-03-01"} -->
 
-ARTIKEL II.
-Richter.
-Richter im Sinne dieses Bundesgesetzes sind die gemäß Artikel 86 Abs. 1 Bundes-Verfassungsgesetz in der Fassung von 1929 zur Ausübung der Gerichtsbarkeit ernannten Organe.
+**Artikel II**
+**(Anm.: aus BGBl. Nr. 90/1980, zu BGBl. Nr. 305/1961)**
+(1) Der Personalsenat des Oberlandesgerichtes hat innerhalb von vier Wochen nach Inkrafttreten dieses Bundesgesetzes nach Anhörung der Betroffenen durch Beschluß die Versetzung der Richter beim Oberlandesgericht für den Sprengel des Oberlandesgerichtes zu den Bezirksgerichten oder Gerichtshöfen erster Instanz, die trotz Ausschreibung mangels geeigneter Bewerber nicht besetzt werden konnten, nach Maßgabe des Bedarfes auszusprechen. Gegen diesen Beschluß ist ein Rechtsmittel nicht zulässig.
+(2) Den gemäß Abs. 1 zum Gerichtshof erster Instanz ernannten Richtern gebührt höchstens die Gehaltsstufe 3. Soweit in den §§ 66 Abs. 13, 67 Abs. 2, 68b und 68d Abs. 3 auf den im § 66 Abs. 11 angeführten Personenkreis Bezug genommen wird, erstrecken sich diese Verweisungen auch auf die Richter, denen gemäß dem ersten Satz höchstens die Gehaltsstufe 3 gebührt.
+(3) Die vor dem 1. Jänner 1980 zu einem Gerichtshof erster Instanz ernannten Richter dürfen nur mit ihrem Einverständnis zu einer Vertretungstätigkeit im Sinne des § 77 Abs. 3 und 4 herangezogen werden.
+(4) Die mit Wirksamkeit vom 1. Jänner 1980 zu einem Gerichtshof erster Instanz ernannten Richter dürfen nur mit ihrem Einverständnis zu einer Vertretungstätigkeit im Sinne des § 77 Abs. 4 herangezogen werden.
 
 ## Art. 3
 <!-- {"label":"Art. 3","id":"NOR12094552","since":"1979-07-01","amended_by":"BGBl. Nr. 136/1979"} -->
