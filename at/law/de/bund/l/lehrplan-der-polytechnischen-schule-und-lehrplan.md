@@ -29,10 +29,11 @@ Auf Grund des Schulorganisationsgesetzes, BGBl. Nr. 242/1962, zuletzt geändert 
 § 2. Personenbezogene Bezeichnungen in dieser Verordnung umfassen Knaben und Mädchen bzw. Männer und Frauen gleichermaßen, außer es ist ausdrücklich anderes angeordnet.
 
 ## Art. 1 § 3
-<!-- {"label":"Art. 1 § 3","id":"NOR40007547","since":"2000-05-12","amended_by":"BGBl. II Nr. 137/2000"} -->
+<!-- {"label":"Art. 1 § 3","id":"NOR40041661","since":"2003-06-14","amended_by":"BGBl. II Nr. 283/2003"} -->
 
 § 3. (1) Diese Verordnung sowie die Anlage zu dieser Verordnung treten mit 1. September 1997 in Kraft.
 (2) Abschnitt VII Unterabschnitt A und C der Anlage zu dieser Verordnung in der Fassung der Verordnung BGBl. II Nr. 137/2000 treten mit 1. September 2000 in Kraft.
+(3) Die Anlage dieser Verordnung in der Fassung der Verordnung BGBl. II Nr. 283/2003 tritt mit 1. September 2003 in Kraft.
 
 ## Art. 1 § 4
 <!-- {"label":"Art. 1 § 4","id":"NOR12126816","since":"1997-09-01"} -->
