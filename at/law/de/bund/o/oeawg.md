@@ -35,3 +35,8 @@ Die Österreichische Akademie der Wissenschaften übt ihre Tätigkeit auf Grund 
 
 § 4.
 Mit dem Vollzuge dieses Gesetzes ist der Bundesminister für Unterricht betraut.
+
+## § 6
+<!-- {"label":"§ 6","id":"NOR40048902","since":"2003-12-31","amended_by":"BGBl. I Nr. 130/2003"} -->
+
+§ 6. Die §§ 4 und 5 in der Fassung des Bundesgesetzes BGBl. I Nr. 130/2003 treten mit 1. Jänner 2004 in Kraft.
