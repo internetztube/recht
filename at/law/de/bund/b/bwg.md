@@ -1203,7 +1203,7 @@ Kreditinstitute, die § 22b Abs. 2 nicht anwenden, haben der Bemessungsgrundlage
 (5) Der Bankprüfer des übergeordneten Kreditinstituts hat die Aufstellung über die Konsolidierung der Eigenmittel in den bankaufsichtlichen Prüfungsbericht aufzunehmen.
 
 ## § 25
-<!-- {"label":"§ 25","id":"NOR40007602","since":"2000-05-17","amended_by":"BGBl. I Nr. 25/2000"} -->
+<!-- {"label":"§ 25","id":"NOR40014732","since":"2001-01-01","amended_by":"BGBl. I Nr. 2/2001"} -->
 
 **Liquidität**
 § 25. (1) Kreditinstitute haben dafür zu sorgen, ihren Zahlungsverpflichtungen jederzeit nachkommen zu können. Sie haben
@@ -1258,13 +1258,13 @@ Folgende Hundertsätze sind anzuwenden:
 - 1. Schecks;
 - 2. fällige Schuldverschreibungen;
 - 3. fällige Zins-, Gewinnanteil- und Erträgnisscheine;
-- 4. festverzinsliche Wertpapiere, die an einer österreichischen Börse amtlich notieren, festverzinsliche Wertpapiere von Emittenten mit Sitz in einem Mitgliedstaat, die im geregelten Freiverkehr oder im sonstigen Handel an einer österreichischen Börse gehandelt werden dürfen oder die an einem geregelten Markt eines Mitgliedstaates (Art. 16 der Richtlinie 93/22/EWG) zugelassen sind, sowie zur Refinanzierung bei der Oesterreichischen Nationalbank zugelassene Wechsel;
+- 4. festverzinsliche Wertpapiere, die an einer österreichischen Börse amtlich notieren, festverzinsliche Wertpapiere von Emittenten mit Sitz in einem Mitgliedstaat, die im geregelten Freiverkehr oder im sonstigen Handel (Anm: ab 1. 1. 2002: im dritten Markt) an einer österreichischen Börse gehandelt werden dürfen oder die an einem geregelten Markt eines Mitgliedstaates (Art. 16 der Richtlinie 93/22/EWG) zugelassen sind, sowie zur Refinanzierung bei der Oesterreichischen Nationalbank zugelassene Wechsel;
 - 5. Taggelder und Termineinlagen bei Kreditinstituten mit Kündigungsfristen oder Laufzeiten unter sechs Monaten, soweit ihnen nicht Verpflichtungen gegen Kreditinstitute mit Laufzeiten unter sechs Monaten gegenüberstehen und sofern sie nicht als flüssige Mittel ersten Grades zählen; für einem Zentralinstitut angeschlossene Kreditinstitute, die nicht gemäß Abs. 13 zur Lösung des Anschlusses an das Zentralinstitut berechtigt sind, gelten Termineinlagen mit Kündigungsfristen oder Laufzeiten von 30 Tagen bis unter sechs Monate nur dann als flüssige Mittel zweiten Grades, wenn sie beim zuständigen Zentralinstitut gehalten werden; Abs. 4 Z 3 gilt sinngemäß;
 - 6. von Banken des Eusopäischen Systems der Zentralbanken emittierte Schuldverschreibungen;
 - 7. der Betrag, um den die durchschnittliche Liquidität ersten Grades die gemäß Abs. 7 erforderliche übersteigt;
 - 8. vom Bundesminister für Finanzen ausgegebene Bundesschatzscheine im Rahmen der Ermächtigung des jeweiligen Bundes-Finanzgesetzes, die nicht gemäß Abs. 4 flüssige Mittel ersten Grades sind, deren Laufzeit sechs bis 36 Monate beträgt;
 - 9. Miteigentumsanteile im Sinne des Investmentfondsgesetzes in der Höhe des Rückgabepreises, wenn
-  - a) der Kapitalanlagefonds nur aus flüssigen Mitteln gemäß Abs. 6 und Z 1 bis 8 gebildet wird,
+  - a) der Kapitalanlagefonds nur aus flüssigen Mitteln gemäß Abs. 6 und Z 1 bis 8 gebildet wird und Derivate (§ 21 InvFG 1993) ausschließlich zur Absicherung des Fondsvermögens verwendet werden;
   - b) auf Verlangen des Anteilinhabers diesem gegen Rückgabe des Anteilscheines, der Erträgnisscheine und des Erneuerungsscheines sein Anteil aus dem Kapitalanlagefonds binnen 30 Tagen auszuzahlen ist;
   - c) die lit. a entsprechende Zusammensetzung des Kapitalanlagefonds und die Rücknahmeverpflichtung des Anteilscheines gemäß lit. b im „Amtsblatt zur Wiener Zeitung” veröffentlicht und dem Bundesminister für Finanzen und der Oesterreichischen Nationalbank angezeigt wurde und
   - d) eine Veröffentlichung gemäß lit. e nicht erfolgt ist;
@@ -2679,7 +2679,7 @@ begeht, sofern die Tat nicht den Tatbestand einer in die Zuständigkeit der Geri
 (8) Der Bankprüfer hat die ordnungsmäßige Abwicklung der Einziehung, insbesondere die korrekte Ermittlung der Zuzahlung gemäß Abs. 3 und des Abfindungsbetrages gemäß Abs. 4 sowie die Erfüllung des Abs. 7 zu bestätigen.
 
 ## § 103
-<!-- {"label":"§ 103","id":"NOR40008268","since":"2000-07-23","amended_by":"BGBl. I Nr. 33/2000"} -->
+<!-- {"label":"§ 103","id":"NOR40014764","since":"2001-01-01","amended_by":"BGBl. I Nr. 2/2001"} -->
 
 **XXIV. Übergangs- und Schlußbestimmungen**
 **Übergangsbestimmungen**
@@ -2705,7 +2705,7 @@ Für Zweigstellen von Finanzinstituten aus Mitgliedstaaten, die zum Zeitpunkt de
     - aa) Das Kreditinstitut darf den Koeffizient unterjährig nicht unter die erreichte Stufe absinken lassen;
     - bb) das übergeordnete Kreditinstitut darf den Koeffizient der Kreditinstitutsgruppe unterjährig nicht unter die erreichte Stufe absinken lassen;
     - cc) das Kreditinstitut und die Institute der Kreditinstitutsgruppe dürfen die Dienstleistungs- und Niederlassungsfreiheit gemäß §§ 10, 12 und 14 nicht in Anspruch nehmen;
-  - b) Kreditinstitute, die am 1. Jänner 1994 bereits bestanden haben und deren Eigenmittel zu diesem Stichtag die für das Anfangskapital erforderlichen 70 Millionen Schilling nicht ereicht haben, dürfen die am 31. Dezember 1997 und an den darauf folgenden Bilanzstichtagen einmal erreichten Beträge an Eigenmitteln solange nicht unterschreiten, bis sie 70 Millionen Schilling Anfangskapital erreicht haben. Wenn die Kontrolle über ein solches Kreditinstitut von einer anderen natürlichen oder juristischen Person als derjenigen, welche zuvor die Kontrolle über das Kreditinstitut ausübte, übernommen wird, so hat ab diesem Zeitpunkt das Anfangskapital 70 Millionen Schilling zu betragen.
+  - b) Kreditinstitute, die am 1. Jänner 1994 bereits bestanden haben und deren Eigenmittel zu diesem Stichtag die für das Anfangskapital erforderlichen 70 Millionen Schilling nicht erreicht haben, dürfen die am 31. Dezember 1997 und den darauf folgenden Bilanzstichtagen einmal erreichten Beträge an Eigenmitteln solange nicht unterschreiten, bis sie fünf Millionen Euro Anfangskapital erreicht haben. Wenn die Kontrolle über ein solches Kreditinstitut von einer anderen natürlichen oder juristischen Person als derjenigen, welche zuvor die Kontrolle über das Kreditinstitut ausübte, übernommen wird, so hat ab diesem Zeitpunkt das Anfangskapital fünf Millionen Euro zu betragen.
   - c) Bei Verschmelzung durch Neubildung gemäß Genossenschaftsverschmelzungsgesetz oder bei einem Zusammenschluß von zwei oder mehreren Kreditinstituten, welche lit. b erster Satz für sich in Anspruch genommen haben, müssen die Eigenmittel des aus dem Zusammenschluß hervorgehenden Kreditinstituts jederzeit den zum Zeitpunkt des Zusammenschlusses vorhandenen konsolidierten Betrag der Eigenmittel der sich zusammenschließenden Kreditinstitute erreichen; lit. b letzter Satz gilt auch für dieses Kreditinstitut.
   - d) Erreichen die Eigenmittel einer Bausparkasse am 1. Jänner 1994 nicht 8 vH der Bemessungsgrundlage, so sind sie ausgehend vom Hundertsatz zu diesem Stichtag beginnend mit 31. Dezember 1994 in gleichen prozentuellen Jahresschritten bis zum 1. Jänner 1999 auf 8 vH der Bemessungsgrundlage zu erhöhen. Lit. a sublit. aa bis cc sind sinngemäß anzuwenden.
 - 9a. (zu § 22 Abs. 1)
@@ -2797,8 +2797,8 @@ Zum Zeitpunkt des Inkrafttretens dieses Bundesgesetzes bestehende Beteiligungen,
 Bis zum 31. Dezember 1999 gelten nur Kreditinstitute als übergeordnete Institute.
 - 22b. (zu § 33 Abs. 6):
 Die Angabe des effektiven oder des fiktiven Jahreszinssatzes und die Höhe der Änderung kann in der schriftlichen Verbraucherinformation entfallen, sofern der Kreditvertrag vor dem 1. Jänner 1994 abgeschlossen wurde und seine Laufzeit spätestens am 31. Dezember 2003 endet. Enthält die schriftliche Verbraucherinformation keine Angaben zum effektiven oder fiktiven Jahreszinssatz, so hat das Kreditinstitut
-  - aa) darauf hinzuweisen, daß sonstige ausgewiesene Zinssätze keinen richtigen Vergleich mit Kostenangaben auf Basis des effektiven oder fiktiven Jahreszinssatzes zulassen und
-  - bb) auf ausdrücklichen Wunsch des Verbrauchers ihm auch den effektiven oder fiktiven Jahreszinssatz sowie die Höhe der Änderung schriftlich bekanntzugeben.
+    - aa) darauf hinzuweisen, daß sonstige ausgewiesene Zinssätze keinen richtigen Vergleich mit Kostenangaben auf Basis des effektiven oder fiktiven Jahreszinssatzes zulassen und
+    - bb) auf ausdrücklichen Wunsch des Verbrauchers ihm auch den effektiven oder fiktiven Jahreszinssatz sowie die Höhe der Änderung schriftlich bekanntzugeben.
 - 23. (zu § 33 Abs. 8)
 § 33 Abs. 8 ist auf jene Kredite nicht anzuwenden, die vor dem 1. Jänner 1994 vergeben worden sind.
 - 24. (zu § 40 Abs. 2)
