@@ -87,12 +87,19 @@ Begriffsbestimmungen
 § 5a. Eine unrichtige Bezeichnung einer Partei in einer Entscheidung ist auf Antrag oder von Amts wegen zu berichtigen, wenn nach dem Inhalt der Entscheidung und nach den tatsächlich gegebenen Umständen, insbesondere durch die Anführung der Bezeichnung eines Unternehmens der Partei in deren Anbringen, über die Nämlichkeit der Partei kein Zweifel besteht. Die Entscheidung wird durch die Berichtigung für die Partei rückwirkend auf den Zeitpunkt ihrer Bekanntgabe wirksam.
 
 ## § 6
-<!-- {"label":"§ 6","id":"NOR12053810","since":"1995-01-01"} -->
+<!-- {"label":"§ 6","id":"NOR40018969","since":"2001-06-30","amended_by":"BGBl. I Nr. 61/2001"} -->
 
 Abschnitt B
 Zollverwaltung
-Zollbehörden
-§ 6. Die Besorgung der Geschäfte der Zollverwaltung obliegt den Zollbehörden. Die Zollbehörden und Zollstellen sowie ihre Zuständigkeiten bestimmen sich nach dem Abgabenverwaltungsorganisationsgesetz.
+Aufgaben der Zollverwaltung
+§ 6. (1) Aufgaben der Zollverwaltung sind insbesondere
+- - die Vollziehung des Zollrechts,
+- - die Vollziehung der Gemeinsamen Marktordnungsorganisation einschließlich der Ausfuhrerstattungen, soweit die Zollbehörden zuständig sind,
+- - die Vollziehung der Verbrauchsteuervorschriften,
+- - die Vollziehung der gemäß § 9 übertragenen Kontrollbefugnisse,
+- - die Vollziehung der Verbote und Beschränkungen im Sinn des § 29,
+- - die zwischenstaatliche Amtshilfe (Abschnitt G).
+(2) Die Organisation der Zollbehörden und Zollstellen sowie ihre sachlichen und örtlichen Zuständigkeiten bestimmen sich nach dem Abgabenverwaltungsorganisationsgesetz, BGBl. Nr. 18/1975, soweit in diesem Bundesgesetz oder in den Verbrauchsteuergesetzen nicht besondere Regelungen getroffen werden. Ergibt sich nach diesen Bestimmungen keine örtliche Zuständigkeit, so gilt § 69 BAO.
 
 ## § 7
 <!-- {"label":"§ 7","id":"NOR12053811","since":"1995-01-01"} -->
@@ -107,10 +114,10 @@ wenn die Empfänger der Daten sich diese auf andere Weise nicht, nicht mit ausre
 (3) Der Bundesminister für Finanzen ist weiters befugt, aus den ihm über die Tätigkeit der Zollbehörden zur Verfügung stehenden Unterlagen auf Antrag Daten bekanntzugeben, wenn sie keine Rückschlüsse auf Betroffene zulassen, keine gesetzliche Verpflichtung zur Geheimhaltung entgegensteht und die Erfüllung der sonstigen Aufgaben des Bundesministeriums für Finanzen dadurch nicht beeinträchtigt wird.
 
 ## § 8
-<!-- {"label":"§ 8","id":"NOR12053812","since":"1995-01-01"} -->
+<!-- {"label":"§ 8","id":"NOR40018970","since":"2001-06-30","amended_by":"BGBl. I Nr. 61/2001"} -->
 
 **Mobile Einheiten**
-§ 8. Zur Ausübung der Zollaufsicht außerhalb des Amtsplatzes von Zollstellen sind durch die Finanzlandesdirektion mobile Einheiten einzurichten. Die von Zollorganen im Rahmen der mobilen Einheiten gesetzten Amtshandlungen sind dem Hauptzollamt der Finanzlandesdirektion zuzuordnen, in deren Bereich die mobile Einheit eingerichtet ist.
+§ 8. Zur Ausübung der Zollaufsicht außerhalb des Amtsplatzes von Zollstellen sind durch die Finanzlandesdirektion mobile Einheiten einzurichten. Die von Zollorganen im Rahmen der mobilen Einheiten gesetzten Amtshandlungen sind dem Hauptzollamt zuzuordnen, in dessen Bereich die mobile Einheit eingerichtet ist.
 
 ## § 9
 <!-- {"label":"§ 9","id":"NOR12056524","since":"1998-01-01","amended_by":"BGBl. I Nr. 13/1998"} -->
@@ -192,12 +199,12 @@ Geschäften der Zollverwaltung
 (8) Organe des öffentlichen Sicherheitsdienstes, die im grenzüberschreitenden Verkehr tätig werden, haben überdies zollrechtlich bedeutsame Sachverhalte auf Ersuchen der Parteien festzuhalten, wenn kein Zollorgan anwesend ist. Die in Betracht kommende Zollstelle ist von den Feststellungen unverzüglich in Kenntnis zu setzen.
 
 ## § 16
-<!-- {"label":"§ 16","id":"NOR12053820","since":"1995-01-01"} -->
+<!-- {"label":"§ 16","id":"NOR40018971","since":"2001-06-30","amended_by":"BGBl. I Nr. 61/2001"} -->
 
 Abschnitt C
 Zollaufsicht
 Grundsätzliche Bestimmung
-§ 16. (1) Die Zollaufsicht umfaßt die Maßnahmen der zollamtlichen Überwachung, der zollamtlichen Prüfungen, der amtlichen Aufsicht, die Zollaufsicht über das Gebiet in unmittelbarer Nähe der Zollgrenze und die sonstigen in diesem Abschnitt vorgesehenen Maßnahmen.
+§ 16. (1) Die Zollaufsicht umfaßt die Maßnahmen der zollamtlichen Überwachung, der zollamtlichen Prüfungen, der amtlichen Aufsicht, die Zollaufsicht über das Gebiet in unmittelbarer Nähe der Zollgrenze und die sonstigen in diesem Abschnitt vorgesehenen Maßnahmen. Die Maßnahmen dieses Abschnittes finden weiters Anwendung bei der Vollziehung der Verbrauchsteuer- und Monopolvorschriften, soweit das nicht bereits durch § 2 Abs. 1 sichergestellt ist.
 (2) In Ausübung der Zollaufsicht ist § 143 der Bundesabgabenordnung sinngemäß anzuwenden, auch wenn sich die Auskunft nicht auf die für die Abgabenerhebung maßgeblichen Tatsachen bezieht.
 
 ## § 17
@@ -298,20 +305,20 @@ Beschlagnahme von Waren
 (5) Abs. 1 bis 3 erstrecken sich auch auf Geschäftsunterlagen. Werden diese bloß automationsunterstützt gehalten, so können die Zollorgane verlangen, daß die die Geschäftsunterlagen bildenden Daten ausgedruckt oder sonst in einer allgemein lesbaren Form ausgefolgt werden. Die Bestimmungen über die Beschlagnahme beziehen sich dabei auch auf die die Daten enthaltenden Träger und Geräte.
 
 ## § 27
-<!-- {"label":"§ 27","id":"NOR12057315","since":"2000-01-01","amended_by":"BGBl. I Nr. 146/1999"} -->
+<!-- {"label":"§ 27","id":"NOR40018972","since":"2001-06-30","amended_by":"BGBl. I Nr. 61/2001"} -->
 
 Nämlichkeitszeichen, Zollverschluß
 § 27. (1) Zur Ausübung der zollamtlichen Überwachung können Waren mit Nämlichkeitszeichen versehen oder unter Verschluß gelegt werden. Ausländische Zollverschlüsse sowie private Verschlüsse können statt eigener Verschlüsse anerkannt werden, wenn sie dieselbe Sicherung gewährleisten, und sind sodann den Verschlüssen im Sinn des ersten Satzes gleichgestellt.
 (2) Durch die Verwendung von Verschlüssen und Nämlichkeitszeichen dürfen die Waren nicht beschädigt und die zulässige Verwendung der Waren nicht beeinträchtigt werden.
 (3) An Packstücken, Laderäumen und Räumlichkeiten dürfen Verschlüsse nur angebracht oder anerkannt werden, wenn damit gewährleistet ist, daß Waren weder eingebracht noch entnommen werden können, ohne den Verschluß zu verletzen oder sonst sichtbare Spuren am Verschluß oder an den Wandungen zu hinterlassen.
-(4) Soweit dies in völkerrechtlichen Vereinbarungen vorgesehen ist, kann für Beförderungsmittel, die im Verkehr über die Zollgrenze eingesetzt werden, das Vorliegen der Voraussetzungen des Abs. 3 allgemein durch Ausstellung eines Verschlußanerkenntnisses festgestellt werden. Für die Ausstellung ist das Hauptzollamt der Finanzlandesdirektion zuständig, in deren Bereich der Antragsteller seinen Wohnsitz oder Sitz hat.
+(4) Soweit dies in völkerrechtlichen Vereinbarungen vorgesehen ist, kann für Beförderungsmittel, die im Verkehr über die Zollgrenze eingesetzt werden, das Vorliegen der Voraussetzungen des Abs. 3 allgemein durch Ausstellung eines Verschlußanerkenntnisses festgestellt werden. Für die Ausstellung ist das Hauptzollamt zuständig, in dessen Bereich der Antragsteller seinen Wohnsitz oder Sitz hat.
 (5) Wenn der Verdacht besteht, daß mit einem verschlossenen Beförderungsmittel gerichtlich strafbare Handlungen grenzüberschreitend begangen werden und dessen Öffnung zur Durchführung der Amtshandlung erforderlich ist, sind außerhalb des Amtsplatzes einer Zollstelle auch Organe des öffentlichen Sicherheitsdienstes ermächtigt, Verschlüsse zu öffnen, wenn wegen Gefahr im Verzug das Einschreiten eines Zollorgans nicht abgewartet werden kann. Nach dem Abschluß der Amtshandlung haben die Organe des öffentlichen Sicherheitsdienstes dafür Sorge zu tragen, daß die zollamtliche Überwachung der beförderten Waren durch Zollorgane sichergestellt werden kann; hiezu haben sie die zuständige Finanzlandesdirektion zu verständigen. Diese hat den einschreitenden Organen des öffentlichen Sicherheitsdienstes mitzuteilen, wie eine möglichst schnelle Übernahme der zollamtlichen Überwachung durch Zollorgane sichergestellt wird.
 
 ## § 27a
-<!-- {"label":"§ 27a","id":"NOR12056527","since":"1998-01-01","amended_by":"BGBl. I Nr. 13/1998"} -->
+<!-- {"label":"§ 27a","id":"NOR40018973","since":"2001-06-30","amended_by":"BGBl. I Nr. 61/2001"} -->
 
 Ausschluß von bestimmten Formen des Zollverfahrens
-§ 27a. (1) Sofern in den diesbezüglichen Rechtsvorschriften vorgesehen ist, daß unter bestimmten Voraussetzungen Personen von bestimmten Formen des Zollverfahrens auszuschließen sind oder ausgeschlossen werden können, obliegt dieser Ausschluß dem Hauptzollamt jener Finanzlandesdirektion, in deren Bereich der Betroffene seinen Wohnsitz oder Sitz hat.
+§ 27a. (1) Sofern in den diesbezüglichen Rechtsvorschriften vorgesehen ist, dass unter bestimmten Voraussetzungen Personen von bestimmten Formen des Zollverfahrens auszuschließen sind oder ausgeschlossen werden können, obliegt dieser Ausschluss dem Hauptzollamt, in dessen Bereich der Betroffene seinen Wohnsitz oder Sitz hat.
 (2) Der durch die zuständige Behörde eines anderen Mitgliedstaates verfügte Ausschluß gilt ohne weiteren innerstaatlichen Rechtsakt auch im Anwendungsgebiet.
 
 ## § 28
@@ -545,13 +552,13 @@ Zu Art. 61 ZK
 (4) Die Verordnung nach Abs. 1 ist in der Form kundzumachen, daß die Verordnung in die durch die Durchführungsbestimmungen zum Zollkodex festgelegten Texte eingearbeitet, druckmäßig aber von diesen unterschieden wird und der gemeinsame Text beim Bundesministerium für Finanzen, bei den Finanzlandesdirektionen, bei den Zollämtern sowie bei den Kammerdirektionen der Wirtschaftskammern zur Einsichtnahme aufgelegt wird. Außerdem hat eine Kundmachung über elektronische Medien zu erfolgen, sobald die technischen Voraussetzungen hiefür gegeben sind.
 
 ## § 55
-<!-- {"label":"§ 55","id":"NOR12056538","since":"1998-01-01","amended_by":"BGBl. I Nr. 13/1998"} -->
+<!-- {"label":"§ 55","id":"NOR40018977","since":"2001-06-30","amended_by":"BGBl. I Nr. 61/2001"} -->
 
 § 55. (1) Der Bundesminister für Finanzen hat unter Anordnung von dem Stand der Datentechnik entsprechenden Maßnahmen zur Wahrung der Sicherheit und des Schutzes der Daten mit Verordnung zu bestimmen, welche schriftlich zu erledigenden Förmlichkeiten auf der Grundlage von Informatikverfahren (Artikel 4a ZK-DVO) durchgeführt werden können. In dieser Verordnung ist weiters zu bestimmen:
 - 1. die Art des Informatikverfahrens (Datenübertragung oder Übergabe von Datenträgern),
 - 2. der Aufbau der übermittelten Nachrichten,
 - 3. die Abgabe bei der Zollbehörde oder bei einer in der Verordnung genannten, für die Zollbehörde tätigen Übertragungsstelle.
-(2) Die Teilnahme an einem zugelassenen Informatikverfahren im Sinn des Abs. 1 bedarf einer Bewilligung. Für die Bewilligung ist das Hauptzollamt der Finanzlandesdirektion zuständig, in deren Bereich der Antragsteller seinen normalen Wohnsitz oder Sitz hat. Die Bewilligung ist nur zu erteilen, wenn das bisherige Verhalten des Antragstellers Gewähr für die Einhaltung der Zollvorschriften bietet und das von ihm angewendete Informatikverfahren die Richtigkeit der Übermittlung und Wiedergabe der Daten gewährleistet. Der Inhaber der Bewilligung unterliegt der Zollaufsicht, auch wenn sich dies nicht schon aus Abschnitt C ergibt. Die Bewilligung hat auch zu enthalten, ob
+(2) Die Teilnahme an einem zugelassenen Informatikverfahren im Sinn des Abs. 1 bedarf einer Bewilligung. Für die Bewilligung ist das Hauptzollamt zuständig, in dessen Bereich der Antragsteller seinen normalen Wohnsitz oder Sitz hat. Die Bewilligung ist nur zu erteilen, wenn das bisherige Verhalten des Antragstellers Gewähr für die Einhaltung der Zollvorschriften bietet und das von ihm angewendete Informatikverfahren die Richtigkeit der Übermittlung und Wiedergabe der Daten gewährleistet. Der Inhaber der Bewilligung unterliegt der Zollaufsicht, auch wenn sich dies nicht schon aus Abschnitt C ergibt. Die Bewilligung hat auch zu enthalten, ob
 - 1. nur eigene Schriften oder auch solche, für die der Teilnehmer als Stellvertreter tätig wird oder für die er bloß seine technischen Anlagen zur Verfügung stellt, im Informatikverfahren übermittelt werden können, und wie in den beiden letztgenannten Fällen die Erledigung bekanntzugeben ist;
 - 2. Anmeldungen, die zunächst nicht im Informatikverfahren abgegeben worden sind, für die Durchführung des weiteren Zollverfahrens im Informatikverfahren zu wiederholen sind.
 (3) Nachrichten im Informatikverfahren bedürfen nicht der eigenhändigen Unterschrift, müssen aber eine Angabe darüber enthalten, wer sie abgefaßt hat.
@@ -641,11 +648,11 @@ Zu Art. 116, 132, 138 und 147 ZK
 § 65. Für die Bewilligung einer aktiven Veredelung im Sinn des Artikels 116 ZK, einer Umwandlung im Sinn des Artikels 132 ZK, einer vorübergehenden Verwendung im Sinn des Artikels 138 ZK oder einer passiven Veredelung im Sinn des Artikels 147 ZK ist im vereinfachten Verfahren die als erste befaßte Zollstelle zuständig, im übrigen das Hauptzollamt der Finanzlandesdirektion, in deren Bereich der Antragsteller seinen Wohnsitz oder Sitz hat.
 
 ## § 66
-<!-- {"label":"§ 66","id":"NOR12053870","since":"1995-01-01"} -->
+<!-- {"label":"§ 66","id":"NOR40018982","since":"2001-06-30","amended_by":"BGBl. I Nr. 61/2001"} -->
 
 Zu Art. 167 bis 181 ZK
 § 66. (1) Durch Bundesgesetz können Teile des Anwendungsgebietes zu Freizonen erklärt werden.
-(2) Die Errichtung von Freilagern bedarf der Bewilligung der Zollbehörde; für die Bewilligung ist das Hauptzollamt der Finanzlandesdirektion zuständig, in deren Bereich das Freilager gelegen ist. Die Bewilligung ist zu erteilen, wenn dies aus volkswirtschaftlichen Gründen geboten ist und der Förderung des internationalen Warenverkehrs dient. Die Bewilligung wird nur erteilt, wenn die betreffende Person Gewähr für die Einhaltung der Zollvorschriften bietet und wenn die nach Artikel 168 ZK vorgesehenen Maßnahmen nicht mit einem zu dem wirtschaftlichen Bedürfnis außer Verhältnis stehenden Verwaltungsaufwand verbunden sind. In der Bewilligung ist die Auflage zu stellen, daß die Räume eines Freilagers unter Verschluß zu halten sind. Besteht wegen der Art der Waren oder wegen der Form der Behandlung der Waren hiefür kein Bedarf, kann in der Bewilligung auf den Verschluß des Freilagers oder von Teilen des Freilagers verzichtet werden.
+(2) Die Errichtung von Freilagern bedarf der Bewilligung der Zollbehörde; für die Bewilligung ist das Hauptzollamt zuständig, in dessen Bereich das Freilager gelegen ist. Die Bewilligung ist zu erteilen, wenn dies aus volkswirtschaftlichen Gründen geboten ist und der Förderung des internationalen Warenverkehrs dient. Die Bewilligung wird nur erteilt, wenn die betreffende Person Gewähr für die Einhaltung der Zollvorschriften bietet und wenn die nach Artikel 168 ZK vorgesehenen Maßnahmen nicht mit einem zu dem wirtschaftlichen Bedürfnis außer Verhältnis stehenden Verwaltungsaufwand verbunden sind. In der Bewilligung ist die Auflage zu stellen, daß die Räume eines Freilagers unter Verschluß zu halten sind. Besteht wegen der Art der Waren oder wegen der Form der Behandlung der Waren hiefür kein Bedarf, kann in der Bewilligung auf den Verschluß des Freilagers oder von Teilen des Freilagers verzichtet werden.
 (3) Zollbehörden im Sinn der Artikel 168 bis 181 ZK sind die Hauptzollämter.
 (4) Personen, welche Waren in eine Freizone oder in ein Freilager verbringen oder aus einer Freizone oder aus einem Freilager verbringen, und Personen, welche Waren in einer Freizone oder in einem Freilager be- oder verarbeiten, lagern, ein-, aus- oder umladen, ver-, aus- oder umpacken, umfüllen, teilen, zerlegen, zusammenfügen, mischen, sondern, reinigen, bezeichnen oder umbezeichnen, benützen oder vernichten, sowie in einer Freizone oder einem Freilager gelegene Betriebe, in denen solche Tätigkeiten ausgeübt werden, unterliegen unbeschadet der Artikel 175 und 176 ZK der Zollaufsicht im Sinn des Abschnittes C.
 (5) Waren, deren Lagerung eine besondere Beaufsichtigung oder deren Behandlung eine besondere Fachkunde erfordert, bei denen die Gefahr einer Selbstentzündung oder Explosion besteht oder die durch Verbreitung starker Gerüche oder auf andere Weise für Menschen, für die übrigen Waren oder für die Umwelt schädigend sein können, sowie Gifte dürfen nur dann in eine Freizone oder in ein Freilager verbracht werden, wenn darin die dazu erforderlichen besonderen Einrichtungen für die Aufnahme solcher Waren vorhanden sind.
@@ -671,12 +678,10 @@ Zu Art. 182 ZK
 § 68a. Die Einfuhrumsatzsteuer ist auf Antrag bei der Bemessung der Sicherheit außer Ansatz zu lassen, wenn der zur Sicherheitsleistung Verpflichtete ein im Anwendungsgebiet zur Umsatzsteuer veranlagter Unternehmer im Sinne des Umsatzsteuergesetzes 1994 ist, der seinen abgabenrechtlichen Verpflichtungen ordnungsgemäß nachkommt und bei dem auch sonst keine Umstände bekannt sind, die auf Zahlungsschwierigkeiten oder sonstige Gefährdungen der Einbringlichkeit hinweisen.
 
 ## § 69
-<!-- {"label":"§ 69","id":"NOR12053873","since":"1995-01-01"} -->
+<!-- {"label":"§ 69","id":"NOR40018984","since":"2001-06-30","amended_by":"BGBl. I Nr. 61/2001"} -->
 
-Zu Art. 194 ZK
-§ 69. Einer Barsicherheit sind im Sinn des Artikels 194 Abs. 1 zweiter Unterabsatz ZK gleichgestellt:
-- 1. auf den Überbringer lautende nicht vinkulierte Sparurkunden eines Kreditinstitutes mit Sitz oder Niederlassung im Anwendungsgebiet,
-- 2. Zahlungsmittel, die auch zur Entrichtung von Abgaben nach Artikel 223 ZK (§ 76 Abs. 1) verwendet werden können.
+**Zu Art. 194 ZK**
+§ 69. Einer Barsicherheit sind im Sinn des Artikels 194 Abs. 1 zweiter Unterabsatz ZK solche Zahlungsmittel gleichgestellt, die auch zur Entrichtung von Abgaben nach Artikel 223 ZK (§ 76 Abs. 1) verwendet werden können.
 
 ## § 70
 <!-- {"label":"§ 70","id":"NOR12053874","since":"1995-01-01"} -->
@@ -740,9 +745,9 @@ Artikel 201 ZK, die Festsetzung von Einfuhrumsatzsteuer in Bescheiden gemäß §
 (2) Die Aufrechnung nach Artikel 223 ZK hat nach § 215 Abs. 1 und 2 der Bundesabgabenordnung zu erfolgen.
 
 ## § 77
-<!-- {"label":"§ 77","id":"NOR12053881","since":"1995-01-01"} -->
+<!-- {"label":"§ 77","id":"NOR40018986","since":"2001-06-30","amended_by":"BGBl. I Nr. 61/2001"} -->
 
-§ 77. (1) Für die Gewährung eines Zahlungsaufschubes nach Artikel 226 ZK ist das Hauptzollamt der Finanzlandesdirektion zuständig, in deren Bereich der Antragsteller seinen normalen Wohnsitz oder Sitz hat.
+§ 77. (1) Für die Gewährung eines Zahlungsaufschubes nach Artikel 226 ZK ist das Hauptzollamt zuständig, in dessen Bereich der Antragsteller seinen normalen Wohnsitz oder Sitz hat.
 (2) Der Zahlungsaufschub nach Artikel 226 ZK ist, sofern nach dem Zollrecht eine Verpflichtung zur Selbstberechnung besteht, nach den Modalitäten des Buchstabens c, im übrigen nach denen des Buchstabens b zu gewähren.
 (3) Der Zahlungsaufschub endet im Sinn des Artikels 227 Abs. 3 Buchstabe b ZK am 15. Tag.
 (4) Dem Zollschuldner ist der Gesamtrückstand an Einfuhr- und Ausfuhrabgaben, an Nebenansprüchen sowie an sonstigen Abgaben und dessen Zusammensetzung von der Zollstelle, die für die Einhebung zuständig ist, zum 1. Oktober eines jeden Jahres mitzuteilen (Rückstandsaufgliederung).
@@ -759,10 +764,10 @@ Zu Art. 229 ZK
 (4) Für jeden Kalendermonat, für den nach Abs. 3 Kreditzinsen zu berechnen sind, sind als Bemessungsgrundlage ein Zwölftel des am Beginn dieses Kalendermonats nach Abs. 2 geltenden Jahreszinssatzes und der am Beginn dieses Kalendermonats noch nicht entrichtete Zollschuldbetrag heranzuziehen.
 
 ## § 79
-<!-- {"label":"§ 79","id":"NOR12053883","since":"1995-01-01"} -->
+<!-- {"label":"§ 79","id":"NOR40018988","since":"2001-06-30","amended_by":"BGBl. I Nr. 61/2001"} -->
 
 Zu Art. 231 ZK
-§ 79. (1) Unbeschadet des Artikels 231 ZK kann eine nach den Artikeln 201 bis 205 und 209 bis 211 ZK entstandene Zollschuld von einer dritten Person mit Bewilligung des Hauptzollamtes übernommen werden. Die Bewilligung ist zu erteilen, wenn dadurch die Einbringlichkeit der Abgaben nicht gefährdet ist. Für das Wirksamwerden der Übernahme genügt es, daß die Entscheidung dem Übernehmer bekanntgegeben wird; der Übernehmer tritt an Stelle des bisherigen Zollschuldners in das bestehende Zollschuldverhältnis ein (Schuldnerwechsel). Weiters kann bewilligt werden, daß eine dritte Person neben dem Zollschuldner ganz oder teilweise der Zollschuld beitritt und dadurch im entsprechenden Ausmaß Gesamtschuldner wird (Schuldbeitritt).
+§ 79. (1) Unbeschadet des Artikels 231 ZK kann eine Zollschuld von einer dritten Person mit Bewilligung des Hauptzollamtes übernommen werden. Die Bewilligung ist zu erteilen, wenn dadurch die Einbringlichkeit der Abgaben nicht gefährdet ist. Für das Wirksamwerden der Übernahme genügt es, daß die Entscheidung dem Übernehmer bekanntgegeben wird; der Übernehmer tritt an Stelle des bisherigen Zollschuldners in das bestehende Zollschuldverhältnis ein (Schuldnerwechsel). Weiters kann bewilligt werden, daß eine dritte Person neben dem Zollschuldner ganz oder teilweise der Zollschuld beitritt und dadurch im entsprechenden Ausmaß Gesamtschuldner wird (Schuldbeitritt).
 (2) Eine Zollschuld, die für einen Dienstnehmer oder sonstigen Beauftragten eines Unternehmers entstanden ist, weil dieser in Besorgung von Angelegenheiten seines Dienstgebers oder Auftraggebers bei der Wahrnehmung zollrechtlicher Pflichten ein rechtswidriges Verhalten gesetzt hat, entsteht im selben Zeitpunkt auch für den Dienstgeber oder Auftraggeber, soweit dieser nicht bereits nach einer anderen Bestimmung in derselben Sache Zollschuldner geworden ist.
 (3) Andere Zahlungserleichterungen (Art. 229 ZK) können auch lediglich einem Gesamtschuldner bewilligt werden und sind den anderen Gesamtschuldnern gegenüber dann ohne Wirkung.
 
@@ -879,7 +884,7 @@ Bei den Finanzlandesdirektionen für Wien, Niederösterreich und Burgenland in W
 (3) Die Artikel 82 und 214 ZK sind anzuwenden.
 
 ## § 87
-<!-- {"label":"§ 87","id":"NOR12053891","since":"1995-01-01"} -->
+<!-- {"label":"§ 87","id":"NOR40018990","since":"2001-06-30","amended_by":"BGBl. I Nr. 61/2001"} -->
 
 Feststellung der Einfuhrabgabenfreiheit
 § 87. (1) Für die Feststellung der Einfuhrabgabenfreiheit bedarf es eines Antrags. Die Feststellung erfolgt
@@ -889,15 +894,15 @@ Feststellung der Einfuhrabgabenfreiheit
 mit gesonderter Entscheidung (§ 185 BAO),
 - 2. in allen übrigen Fällen durch die Annahme der Anmeldung.
 (2) Auf welche Fälle Abs. 1 Nr. 1 Buchstabe a zutrifft, hat der Bundesminister für Finanzen mit Verordnung festzulegen.
-(3) Für die Erlassung einer gesonderten Entscheidung gemäß Abs. 1 Nr. ist das Hauptzollamt der Finanzlandesdirektion zuständig, in deren Bereich der Antragsteller seinen normalen Wohnsitz oder Sitz hat.
+(3) Für die Erlassung einer gesonderten Entscheidung gemäß Abs. 1 Nr. 1 ist das Hauptzollamt zuständig, in dessen Bereich der Antragsteller seinen normalen Wohnsitz oder Sitz hat.
 (4) Werden Waren durch Willensäußerung nach Artikel 233 ZK-DVO angemeldet, gilt dies auch als Antrag auf Feststellung der Einfuhrabgabenfreiheit und das Nichttätigwerden der Zollbehörde als Feststellung.
 
 ## § 88
-<!-- {"label":"§ 88","id":"NOR12053892","since":"1995-01-01"} -->
+<!-- {"label":"§ 88","id":"NOR40018991","since":"2001-06-30","amended_by":"BGBl. I Nr. 61/2001"} -->
 
 Besondere Ermächtigung
 § 88. (1) Soweit im gemeinschaftlichen Zollrecht für die Anwendung der außertariflichen Einfuhr- oder Ausfuhrabgabenbefreiungen eine besondere Ermächtigung oder Zulassung vorgesehen ist, ist diese auf Antrag jedem zu erteilen, der aus seinen persönlichen, amtlichen oder betrieblichen Umständen heraus in der Lage ist, die Voraussetzungen für die Abgabenbefreiung oder die Verwendungspflicht zu erfüllen.
-(2) Für die Ermächtigung oder Zulassung ist das Hauptzollamt jener Finanzlandesdirektion zuständig, in deren Bereich der Antragsteller seinen normalen Wohnsitz oder Sitz hat.
+(2) Für die Ermächtigung oder Zulassung ist das Hauptzollamt zuständig, in dessen Bereich der Antragsteller seinen normalen Wohnsitz oder Sitz hat.
 
 ## § 89
 <!-- {"label":"§ 89","id":"NOR12056557","since":"1998-01-01","amended_by":"BGBl. I Nr. 13/1998"} -->
@@ -1186,7 +1191,7 @@ S. 18, (Beitreibungsrichtlinie).
 (3) Nach Maßgabe des Artikels 229 ZK und des § 78 kann die ersuchte Behörde mit Zustimmung der ersuchenden Behörde der Person, auf die sich das Ersuchen bezieht, eine sonstige Zahlungserleichterung gewähren, sofern nicht die Voraussetzungen der Richtlinie dafür gegeben sind, die Unterstützung nicht zu gewähren. Die von der ersuchten Behörde wegen dieser Zahlungserleichterung erhobenen Zinsen sind an den Staat zu überweisen, in dem die ersuchende Behörde ihren Sitz hat. An den Staat, in dem die ersuchende Behörde ihren Sitz hat, sind ferner alle sonstigen Zinsen zu überweisen, die gemäß den innerstaatlichen Rechts- und Verwaltungsvorschriften für Zahlungsverzug erhoben werden.
 
 ## § 120
-<!-- {"label":"§ 120","id":"NOR40012069","since":"2000-10-14","amended_by":"BGBl. I Nr. 106/2000"} -->
+<!-- {"label":"§ 120","id":"NOR40019004","since":"2001-06-30","amended_by":"BGBl. I Nr. 61/2001"} -->
 
 **Abschnitt H**
 **Inkrafttreten, Übergangs- und Schlußbestimmungen**
@@ -1197,6 +1202,7 @@ S. 18, (Beitreibungsrichtlinie).
 (1d) Die §§ 37, 85a und 85b in der Fassung des BGBl. I Nr. 126/1998 treten mit 1. Juli 1998, die §§ 43 und 97a in der Fassung des BGBl. I Nr. 126/1998 treten mit 1. Jänner 1999 in Kraft.
 (1e) Der § 2a in der Fassung des Bundesgesetzes BGBl. I Nr. 28/1999 tritt mit 1. Jänner 1999 in Kraft.
 (1f) Die §§ 14 Abs. 4, 27 Abs. 5 und 134 Abs. 1 Z 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 146/1999 treten mit 1. Jänner 2000 in Kraft.
+(1g) § 2a Abs. 4, § 4 Abs. 3, § 48 Abs. 4, § 54 Abs. 1, § 54a Abs. 4, § 55 Abs. 6, §§ 59, 63 Abs. 1, § 67 Abs. 2, § 74 Abs. 2, § 78 Abs. 2 und 3, § 98 Abs. 1, § 99 Abs. 2, § 100 Abs. 1, § 101 Abs. 2, §§ 105, 107 und § 134 Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 61/2001 tritt mit 1. Juli 2001, § 85c, § 95 Nr. 3 und § 108 in der Fassung des Bundesgesetzes BGBl. I Nr. 61/2001 tritt mit 1. Jänner 2002 in Kraft. Die §§ 38a, 47, 48 Abs. 1, § 62 Abs. 1, §§ 65 und 103 treten mit 1. Juli 2001, § 43 tritt mit 1. Jänner 2002 außer Kraft. § 85c in der Fassung des Bundesgesetzes BGBl. I Nr. 61/2001 ist auf Verfahren anzuwenden, in denen die Beschwerde an den Berufungssenat nach dem 1. Jänner 2002 erhoben oder eine Entscheidung eines Berufungssenates vom Verwaltungs- oder Verfassungsgerichtshof nach dem 1. Jänner 2002 aufgehoben wird.
 (2) Gleichzeitig treten außer Kraft:
 - 1. das Zollgesetz 1988, BGBl. Nr. 644, in der Fassung des Bundesgesetzes BGBl. Nr. 532/1993,
 - 2. das Wertzollgesetz 1980, BGBl. Nr. 221/1980, in der Fassung des Bundesgesetzes BGBl. Nr. 377/1989,
