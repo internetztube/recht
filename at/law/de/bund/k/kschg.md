@@ -650,7 +650,7 @@ diese Voraussetzung ist auch erfüllt, wenn einzelne Leistungen, die im Rahmen d
 § 41. Mit dem Inkrafttreten dieses Bundesgesetzes tritt der Art. 8 Z 6 der Vierten Verordnung zur Einführung handelsrechtlicher Vorschriften im Lande Österreich vom 24. Dezember 1938, deutsches RGBl. 1 Seite 1999, zuletzt geändert durch das Bundesgesetz BGBl. Nr. 91/1976, außer Kraft. Diese Bestimmung ist jedoch auf Handelsgeschäfte, die vor diesem Zeitpunkt geschlossen worden sind, weiterhin anzuwenden.
 
 ## § 41a
-<!-- {"label":"§ 41a","id":"NOR40021823","since":"2002-01-01","amended_by":"BGBl. I Nr. 98/2001"} -->
+<!-- {"label":"§ 41a","id":"NOR40032723","since":"2002-07-24","amended_by":"BGBl. I Nr. 111/2002"} -->
 
 § 41a. (1) Die §§ 3 Abs. 1, 16 Abs. 1 Z 1, 19 Z 2 und 26b sowie die §§ 12a, 26c und 31b bis 31f in der Fassung des Bundesgesetzes BGBl. Nr. 247/1993 treten mit demselben Zeitpunkt in Kraft wie das Abkommen über den Europäischen Wirtschaftsraum, die §§ 31b bis 31f jedoch frühestens mit 1. Mai 1994.
 (2) Die neuen Bestimmungen sind auf Verträge, die vor den im Abs. 1 genannten Zeitpunkten geschlossen worden sind, nicht anzuwenden.
@@ -668,6 +668,7 @@ diese Voraussetzung ist auch erfüllt, wenn einzelne Leistungen, die im Rahmen d
 (11) Die §§ 8, 9, 9a, 9b, 13a und 28a in der Fassung des Bundesgesetzes BGBl. I Nr. 48/2001 treten mit 1. Jänner 2002 in Kraft. Sie sind in dieser Fassung auf Verträge anzuwenden, die nach dem 31. Dezember 2001 geschlossen werden.
 (12) Die §§ 3, 12a, 16, 20, 26b, 32 und 41a in der Fassung des Bundesgesetzes BGBl. I Nr. 98/2001 treten mit 1. Jänner 2002 in Kraft.
 (13) Die §§ 3, 12a, 16, 20 und 26b in der in Abs. 12 genannten Fassung sind auf Verträge anzuwenden, die nach dem 31. Dezember 2001 abgeschlossen worden sind. § 32 in der in Abs. 12 genannten Fassung ist auf strafbare Handlungen anzuwenden, die nach dem 31. Dezember 2001 begangen worden sind.
+(14) § 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 111/2002 tritt mit dem auf die Kundmachung dieses Gesetzes folgenden Monatsersten in Kraft. Die Bestimmung ist in dieser Fassung auf Verträge anzuwenden, die nach diesem Zeitpunkt geschlossen werden.
 
 ## § 42
 <!-- {"label":"§ 42","id":"NOR12041218","since":"1999-10-01","amended_by":"BGBl. I Nr. 185/1999"} -->
