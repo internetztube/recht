@@ -59,6 +59,21 @@ language_status: "official"
 sofern die Tat nicht nach anderen Vorschriften strenger zu ahnden ist. Bei besonders erschwerenden Umständen können beide Strafen nebeneinander verhängt werden.
 (2) Die Verjährungsfrist (§ 31 Verwaltungsstrafgesetz 1950) beträgt bei den im Abs. 1 angeführten Verwaltungsübertretungen drei Jahre.
 
+## § 31f
+<!-- {"label":"§ 31f","id":"NOR12095414","since":"1972-07-28","amended_by":"BGBl. Nr. 284/1972"} -->
+
+§ 31f. Die zur Durchführung der Bestimmungen dieses Abschnittes erforderlichen Eingaben und Amtshandlungen sind von den Stempelgebühren befreit.
+
+## § 31g
+<!-- {"label":"§ 31g","id":"NOR12095415","since":"1972-07-28","amended_by":"BGBl. Nr. 284/1972"} -->
+
+§ 31g. Insoweit dem Bund für die Auflage und Ausgabe der Gutscheine für die Anschaffung der Schulbücher Kosten entstehen, sind diese aus Mitteln des Ausgleichsfonds für Familienbeihilfen, Sektion B, zu tragen.
+
+## § 31h
+<!-- {"label":"§ 31h","id":"NOR12095416","since":"1972-07-28","amended_by":"BGBl. Nr. 284/1972"} -->
+
+§ 31h. Wer Gutscheine gemäß § 31b vorsätzlich oder grob fahrlässig mißbräuchlich verwendet, verfälscht oder nachmacht, begeht, sofern die Tat nicht nach anderen Rechtsvorschriften strenger zu ahnden ist, eine Verwaltungsübertretung und ist hiefür von der Bezirksverwaltungsbehörde mit einer Geldstrafe bis zu 5000 S zu bestrafen. Der Versuch ist strafbar. Die Verjährungsfrist (§ 31 des Verwaltungsstrafgesetzes 1950) beträgt zwei Jahre.
+
 ## § 44
 <!-- {"label":"§ 44","id":"NOR12095444","since":"1968-01-01"} -->
 
