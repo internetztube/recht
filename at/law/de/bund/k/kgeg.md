@@ -198,7 +198,8 @@ Bei gleichrangigen Ansprüchen ist der Träger zuständig, gegenüber dem der h�
 § 22. Die Vollziehung dieses Bundesgesetzes obliegt der Bundesregierung.
 
 ## § 23
-<!-- {"label":"§ 23","id":"NOR40013664","since":"2001-01-01"} -->
+<!-- {"label":"§ 23","id":"NOR40020025","since":"2001-07-11","amended_by":"BGBl. I Nr. 70/2001"} -->
 
 **Inkrafttreten**
-§ 23. Dieses Bundesgesetz tritt mit 1. Jänner 2001 in Kraft.
+§ 23. (1) Dieses Bundesgesetz tritt mit 1. Jänner 2001 in Kraft.
+(2) Titel, § 1 Z 2 und 3, die Überschrift zu § 10, § 11 Abs. 1 Z 1, § 12, § 13 Abs. 1 und § 15 Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 70/2001 treten mit 1. Jänner 2001, § 4 Abs. 1 tritt mit 1. Jänner 2002 in Kraft.
