@@ -13,10 +13,10 @@ language_status: "official"
 # Haftung der Gastwirte und anderer Unternehmer
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR40255745","since":"1951-12-30","amended_by":"BGBl. Nr. 259/1951"} -->
+<!-- {"label":"§ 1","id":"NOR12035051","since":"1989-08-01","amended_by":"BGBl. Nr. 343/1989"} -->
 
 § 1.
-(1) Die im § 970, Absatz 1 und 3, a. b. G. B. den Gastwirten und Badeanstaltsbesitzern auferlegte Haftung wird bis auf weiteres auf den Höchstbetrag von 3000 S beschränkt, es sei denn, daß die Sachen dem Unternehmer besonders zur Aufbewahrung übergeben worden sind oder daß der Schaden von ihm selbst oder seinen Leuten verschuldet ist.
+(1) Die im § 970, Absatz 1 und 3, a. b. G. B. den Gastwirten und Badeanstaltsbesitzern auferlegte Haftung wird bis auf weiteres auf den Höchstbetrag von 12.000 S beschränkt, es sei denn, daß die Sachen dem Unternehmer besonders zur Aufbewahrung übergeben worden sind oder daß der Schaden von ihm selbst oder seinen Leuten verschuldet ist.
 (2) Auf die Haftung von Unternehmern, die Stallungen und Aufbewahrungsräume halten, für die bei ihnen eingestellten Tiere und Fahrnisse und die auf diesen befindlichen Sachen (§ 970, Absatz 2, a. b. G. B.) findet die Vorschrift des Absatzes 1 keine Anwendung.
 
 ## § 2
@@ -37,3 +37,14 @@ Vereinbarungen, wodurch die Haftung unter das in den §§ 1 und 2 genannte Maß 
 **§ 4.**
 (1) Dieses Gesetz tritt mit dem Beginne des vierzehnten auf seine Kundmachung folgenden Tages in Kraft. Es gilt nur für die nach seinem Inkrafttreten eingebrachten Sachen.
 (2) Mit dem Vollzuge dieses Gesetzes ist der Bundesminister für Justiz betraut; er ist ermächtigt, mit Zustimmung des Hauptausschusses des Nationalrates im Verordnungswege die in diesem Gesetz aufgestellten Höchstbeträge herabzusetzen oder zu erhöhen und den Zeitpunkt festzusetzen, mit dem dieses Gesetz außer Wirksamkeit tritt.
+
+## Art. 41
+<!-- {"label":"Art. 41","id":"NOR12161812","since":"1989-08-01"} -->
+
+**Artikel XLI**
+**Inkrafttreten, Übergangsbestimmungen**
+**(Anm.: aus BGBl. Nr. 343/1989 zu § 1 Abs. 1, BGBl. Nr. 638/1921)**
+- 1. Dieses Bundesgesetz tritt mit dem 1. August 1989 in Kraft; dies soweit im folgenden nichts anderes bestimmt wird.
+(Anm.:Z 2 betrifft Allgemeines bürgerliches Gesetzbuch, JGS Nr. 946/1811)
+- 3. Die Art. I Z 4 (§ 970 a ABGB), IV (ReichshaftpflichtG), XVII (Gastwirtehaftung), XIX (LuftverkehrsG), XXVI (EKHG) und XXXIII (RohrleitungsG) sind auf Schadensereignisse anzuwenden, die sich nach dem 31. Juli 1989 ereignet haben.
+(Anm.:Z 4 bis Z 19 betrifft andere Rechtsvorschriften)
