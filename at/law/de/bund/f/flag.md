@@ -498,12 +498,37 @@ bezieht.
 § 38d. (1) Aus Anlaß der Vollendung des ersten Lebensjahres eines Kindes wird ein Mutter-Kind-Paß-Bonus gewährt.
 (2) Der Mutter-Kind-Paß-Bonus beträgt für jedes Kind 2 000 S. Der Mutter-Kind-Paß-Bonus wird gewährt, wenn die Mutter während der Schwangerschaft und das Kind bestimmten ärztlichen Untersuchungen nach der im § 39e Abs. 1 genannten Verordnung unterzogen wurden.
 
+## § 38e
+<!-- {"label":"§ 38e","id":"NOR12113198","since":"1997-01-01"} -->
+
+§ 38e. (1) Anspruch auf den Mutter-Kind-Paß-Bonus hat der Elternteil, der ein nach dem 31. Dezember 1996 geborenes Kind an dem Tag, an dem das Kind das erste Lebensjahr vollendet (Stichtag), überwiegend betreut.
+(2) Anspruch auf den Mutter-Kind-Paß-Bonus besteht dann, wenn einer der beiden mit dem Kind im gemeinsamen Haushalt lebenden Elternteile oder das Kind die österreichische Staatsbürgerschaft besitzt, wenn der das Kind überwiegend betreuende Elternteil zum Stichtag (Abs. 1) im Bundesgebiet einen Wohnsitz hat und wenn sich das Kind ständig im Bundesgebiet aufhält. § 26 Abs. 3 der Bundesabgabenordnung, BGBl. Nr. 194/1961, ist anzuwenden. Hat der überwiegend betreuende Elternteil zum Stichtag (Abs. 1) sowohl im Bundesgebiet als auch im Ausland einen Wohnsitz, ist § 2 Abs. 8 anzuwenden. Die österreichische Staatsbürgerschaft wird durch einen dreijährigen ständigen Aufenthalt eines der beiden mit dem Kind im gemeinsamen Haushalt lebenden Elternteile im Bundesgebiet unmittelbar vor dem Stichtag (Abs. 1) ersetzt.
+(3) Das Kind hat Anspruch auf den Mutter-Kind-Paß-Bonus, wenn
+- a) es die österreichische Staatsbürgerschaft besitzt,
+- b) sich ständig im Bundesgebiet aufhält oder zu den im § 26 Abs. 3 der Bundesabgabenordnung genannten Personen gehört und
+- c) für das Kind keine andere Person Anspruch auf den Mutter-Kind-Paß-Bonus hat.
+Die österreichische Staatsbürgerschaft des Kindes wird durch die österreichische Staatsbürgerschaft eines der beiden Elternteile oder durch einen dreijährigen ständigen Aufenthalt eines der beiden Elternteile im Bundesgebiet unmittelbar vor dem maßgebenden Stichtag (Abs. 1) ersetzt.
+
 ## § 38f
 <!-- {"label":"§ 38f","id":"NOR12113199","since":"1997-01-01","amended_by":"BGBl. I Nr. 14/1997"} -->
 
 § 38f. (1) Der Mutter-Kind-Paß-Bonus steht nur zu, wenn das zu versteuernde Einkommen (§ 33 Abs. 1 EStG 1988) des anspruchsberechtigten Elternteils und seines im gemeinsamen Haushalt lebenden Ehegatten oder Lebensgefährten insgesamt im Jahr der Geburt des Kindes das Elffache der Höchstbeitragsgrundlage zur Sozialversicherung (§ 45 ASVG) für einen vollen Kalendermonat nicht übersteigt.
 (2) Ein Verlustausgleich zwischen den Einkommen der im gemeinsamen Haushalt lebenden Ehegatten oder Lebensgefährten ist nicht zulässig.
 (3) Liegt ein Einkommensteuerbescheid noch nicht vor, hat der Antragsteller die Höhe des Einkommens glaubhaft zu machen.
+
+## § 38g
+<!-- {"label":"§ 38g","id":"NOR12113200","since":"1997-01-01"} -->
+
+§ 38g. (1) Der Mutter-Kind-Paß-Bonus wird nur auf Antrag gewährt, der innerhalb einer Frist von zwei Jahren, gerechnet ab dem Stichtag (§ 38e Abs. 1), beim Wohnsitzfinanzamt einzubringen ist. Das Wohnsitzfinanzamt hat, abgesehen von den Fällen des Abs. 3, die Auszahlung vorzunehmen. Insoweit einem Antrag nicht stattzugeben ist und in den Fällen des Abs. 3 ist ein Bescheid zu erlassen.
+(2) Die Vornahme der ärztlichen Untersuchungen ist durch eine ärztliche Bestätigung nachzuweisen.
+(3) Die gemäß § 42 von der Leistung des Dienstgeberbeitrages befreiten Dienstgeber sind verpflichtet, ihren Empfängern von Dienstbezügen sowie von Ruhe- und Versorgungsgenüssen den Mutter-Kind-Paß-Bonus auszuzahlen. Über die Auszahlungsverpflichtung entscheidet das nach Abs. 1 zuständige Finanzamt.
+
+## § 38h
+<!-- {"label":"§ 38h","id":"NOR12113201","since":"1997-01-01"} -->
+
+§ 38h. (1) Ein zu Unrecht bezogener Mutter-Kind-Paß-Bonus ist zurückzuzahlen.
+(2) Der Antrag auf Gewährung des Mutter-Kind-Paß-Bonusses ist von den Stempelgebühren und Verwaltungsabgaben des Bundes befreit.
+(3) Der Anspruch auf den Mutter-Kind-Paß-Bonus ist gemäß § 290 Abs. 1 Z 10 der Exekutionsordnung nicht pfändbar.
 
 ## § 38i
 <!-- {"label":"§ 38i","id":"NOR12113202","since":"1997-01-01","amended_by":"BGBl. I Nr. 14/1997"} -->
@@ -643,9 +668,9 @@ im Ausmaß von 125 v. H. der Beitragsgrundlage zu entrichten. Die Beitragsgrundl
 ## § 46
 <!-- {"label":"§ 46","id":"NOR12113204","since":"1997-01-01"} -->
 
-§ 46. (1) Der Bund, mit Ausnahme der von ihm verwalteten Betriebe, Unternehmungen, Anstalten, Stiftungen und Fonds, hat den Aufwand an Familienbeihilfen sowie an Geburtenbeihilfen und an Sonderzahlungen für seine Empfänger von Dienstbezügen sowie von Ruhe- und Versorgungsgenüssen aus eigenen Mitteln zu tragen. Der Bund hat ferner den Aufwand an Familienbeihilfen aus eigenen Mitteln zu tragen für die Empfänger von Bezügen aus der Kriegsopferversorgung, aus der Heeresversorgung und aus der Opferfürsorge.
-(2) Die Länder und die Gemeinden, mit Ausnahme der von ihnen verwalteten Betriebe, Unternehmungen, Anstalten, Stiftungen und Fonds, haben den Aufwand an Familienbeihilfen sowie an Geburtenbeihilfen und an Sonderzahlungen für ihre Empfänger von Dienstbezügen sowie von Ruhe- und Versorgungsgenüssen aus eigenen Mitteln zu tragen; die Gemeinden jedoch nur, wenn ihre Einwohnerzahl 2 000 übersteigt. Die Einwohnerzahl der Gemeinden bestimmt sich nach dem Ergebnis der jeweilig letzten Volkszählung. Dieses Ergebnis wirkt mit dem Beginn des dem Stichtag der Volkszählung nächstfolgenden Kalenderjahres.
-(3) Die gemeinnützigen Krankenanstalten (§ 16 des Krankenanstaltengesetzes, BGBl. Nr. 1/1957) haben den Aufwand an Familienbeihilfen sowie an Geburtenbeihilfen und an Sonderzahlungen für ihre Empfänger von Dienstbezügen sowie von Ruhe- und Versorgungsgenüssen aus eigenen Mitteln zu tragen.
+§ 46. (1) Der Bund, mit Ausnahme der von ihm verwalteten Betriebe, Unternehmungen, Anstalten, Stiftungen und Fonds, hat den Aufwand an Familienbeihilfen sowie den Aufwand für den Mutter-Kind-Paß-Bonus für seine Empfänger von Dienstbezügen sowie von Ruhe- und Versorgungsgenüssen aus eigenen Mitteln zu tragen. Der Bund hat ferner den Aufwand an Familienbeihilfen aus eigenen Mitteln zu tragen für die Empfänger von Bezügen aus der Kriegsopferversorgung, aus der Heeresversorgung und aus der Opferfürsorge.
+(2) Die Länder und die Gemeinden, mit Ausnahme der von ihnen verwalteten Betriebe, Unternehmungen, Anstalten, Stiftungen und Fonds, haben den Aufwand an Familienbeihilfen sowie den Aufwand für den Mutter-Kind-Paß-Bonus für ihre Empfänger von Dienstbezügen sowie von Ruhe- und Versorgungsgenüssen aus eigenen Mitteln zu tragen; die Gemeinden jedoch nur, wenn ihre Einwohnerzahl 2 000 übersteigt. Die Einwohnerzahl der Gemeinden bestimmt sich nach dem Ergebnis der jeweilig letzten Volkszählung. Dieses Ergebnis wirkt mit dem Beginn des dem Stichtag der Volkszählung nächstfolgenden Kalenderjahres.
+(3) Die gemeinnützigen Krankenanstalten (§ 16 Krankenanstaltengesetz, BGBl. Nr. 1/1957) haben den Aufwand an Familienbeihilfen sowie den Aufwand für den Mutter-Kind-Paß-Bonus für ihre Empfänger von Dienstbezügen sowie von Ruhe- und Versorgungsgenüssen aus eigenen Mitteln zu tragen.
 
 ## § 46a
 <!-- {"label":"§ 46a","id":"NOR12095447","since":"1993-04-17","amended_by":"BGBl. Nr. 246/1993"} -->
