@@ -434,14 +434,14 @@ Der einer Eisenbahnunternehmung beigegebene Regierungscommissär hat darüber zu
 Durch die Bestimmungen dieses Gesetzes über die bücherliche Sicherung der Pfandrechte werden die übrigen Rechte der Eisenbahn-Prioritätsbesitzer, und insbesondere ihre Ansprüche auf die vom Staate garantirten Einkünfte nicht berührt.
 
 ## § 53
-<!-- {"label":"§ 53","id":"NOR12144035","since":"1989-08-01","amended_by":"BGBl. Nr. 343/1989"} -->
+<!-- {"label":"§ 53","id":"NOR40021402","since":"2002-01-01","amended_by":"BGBl. I Nr. 98/2001"} -->
 
 **III. Schlußbestimmungen.**
 **1. Ueberwachung der Unternehmungen.**
 **§. 53.**
 (1) Die Erfüllung der den Eisenbahnunternehmungen durch dieses Gesetz auferlegten Verpflichtungen ist durch die den Unternehmungen beigegebenen Regierungscommissäre zu überwachen.
 (2) Nimmt ein Gericht wahr, daß eine Unternehmung in der Erfüllung ihrer Obliegenheiten säumig sei, so hat dasselbe den Regierungscommissär hievon in Kenntniß zu setzen.
-(3) Gegen Unternehmungen, welche ihren Verpflichtungen und insbesondere den ihnen durch die Gerichte oder die Verwaltungsbehörden ertheilten Weisungen nicht nachkommen, können durch die Aufsichtsbehörde Ordnungsbußen zugunsten des Bundesschatzes bis 50 000 S vorbehaltlich derjenigen Zwangsmittel anderer Art verhängt werden, welche der Staatsverwaltung zum Zwecke der Ueberwachung der Eisenbahnunternehmungen gesetzlich eingeräumt sind.
+(3) Gegen Unternehmungen, welche ihren Verpflichtungen und insbesondere den ihnen durch die Gerichte oder die Verwaltungsbehörden ertheilten Weisungen nicht nachkommen, können durch die Aufsichtsbehörde Ordnungsbußen zugunsten des Bundesschatzes bis 3 600 Euro vorbehaltlich derjenigen Zwangsmittel anderer Art verhängt werden, welche der Staatsverwaltung zum Zwecke der Ueberwachung der Eisenbahnunternehmungen gesetzlich eingeräumt sind.
 
 ## § 54
 <!-- {"label":"§ 54","id":"NOR12144036","since":"1874-06-02"} -->
@@ -461,3 +461,14 @@ Durch die Bestimmungen dieses Gesetzes über die bücherliche Sicherung der Pfan
 **§. 55.**
 (1) Die Wirksamkeit dieses Gesetz beginnt mit dem Tage seiner Kundmachung.
 (2) Mit dem Vollzuge desselben sind die Minister der Justiz, des Innern, des Handels und der Finanzen beauftragt.
+
+## Art. 96
+<!-- {"label":"Art. 96","id":"NOR40021403","since":"2002-01-01"} -->
+
+**Artikel 96**
+**In-Kraft-Treten, Übergangsbestimmungen**
+**(Anm.: aus BGBl. I Nr. 98/2001, zu § 53, RGBl. Nr. 70/1874)**
+- 1. Die Bestimmungen dieses Abschnitts treten – soweit im Folgenden nichts anderes bestimmt ist – mit 1. Jänner 2002 in Kraft.
+(Anm.: Z 2 und 3 betreffen andere Rechtsvorschriften)
+- 4. Die Art. 36 Z 2 (§ 258 Abs. 1 AktG), 39 (Ausbeutungsverordnung), 47 (Eisenbahnbuchanlegungsgesetz), 50 (Firmenbuchgesetz), 51 (Fortpflanzungsmedizingesetz), 55 (GmbH-Gesetz), 58 (HGB), 61 Z 4 und 5 (§§ 137 Abs. 1, 142 Kartellgesetz), 69 Z 7 (§ 186 Notariatsordnung), 74 Z 3 und 4 (§§ 20, 21 Produktsicherheitsgesetz 1994), 75 Z 9 (§ 57 Rechtsanwaltsordnung), 80 Z 2 (§ 41 Rohrleitungsgesetz), 81 (Scheckgesetz), 83 Z 2 (§ 11 Abs. 2 Tiroler Grundbuchsanlegungsreichsgesetz), 83 Z 2 (§ 11 Abs. 2 Vorarlberger Grundbuchsanlegungsreichsgesetz) sowie 94 Z 4 bis 6 und 10 (§§ 199 Abs. 1, 200 Abs. 1, 220 Abs. 1, 448a Abs. 1 ZPO) sind auf Handlungen anzuwenden, die nach dem 31. Dezember 2001 gesetzt worden sind.
+(Anm.: Z 5 bis 30 betreffen andere Rechtsvorschriften)
