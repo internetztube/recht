@@ -63,7 +63,7 @@ Eignungsausbildung
 (4) Der zuständige Bundesminister kann den Teilnehmer jederzeit ohne Begründung von der weiteren Teilnahme an der Eignungsausbildung ausschließen.
 
 ## § 2c
-<!-- {"label":"§ 2c","id":"NOR12103578","since":"1990-01-01","amended_by":"BGBl. Nr. 738/1988"} -->
+<!-- {"label":"§ 2c","id":"NOR12104432","since":"1990-04-01","amended_by":"BGBl. Nr. 180/1990"} -->
 
 § 2c. (1) Durch die Teilnahme an der Eignungsausbildung wird kein Dienstverhältnis begründet.
 (2) Dem Teilnehmer an der Eignungsausbildung gebührt für die Dauer der ordnungsgemäßen Teilnahme ein Ausbildungsbeitrag. Dieser Ausbildungsbeitrag beträgt monatlich in der Ausbildung
@@ -186,50 +186,50 @@ Entlohnungsgruppe d = mittlerer Dienst,
 Entlohnungsgruppe e = Hilfsdienst.
 
 ## § 11
-<!-- {"label":"§ 11","id":"NOR12103579","since":"1990-01-01","amended_by":"BGBl. Nr. 738/1988"} -->
+<!-- {"label":"§ 11","id":"NOR12104433","since":"1990-04-01","amended_by":"BGBl. Nr. 238/1987"} -->
 
 Monatsentgelt des Entlohnungsschemas I
 § 11. (1) Das Monatsentgelt des vollbeschäftigten Vertragsbediensteten des Entlohnungsschemas I beträgt:
-----------+----------------------------------------------------------
-I in der Entlohnungsgruppe
-in der I----------------------------------------------------------
-Ent- I a b c d e
-lohnungs- I----------------------------------------------------------
-stufe I Schilling
-----------+----------------------------------------------------------
-1 16 207 12 442 10 751 10 208 9 665
-2 16 636 12 802 11 062 10 449 9 801
-3 17 065 13 162 11 371 10 690 9 937
-4 17 495 13 524 11 681 10 932 10 073
-5 17 926 13 894 11 991 11 171 10 208
-6 18 355 14 270 12 301 11 412 10 346
-7 19 086 14 664 12 611 11 653 10 481
-8 19 824 15 055 12 922 11 893 10 617
-9 20 558 15 608 13 231 12 134 10 752
-10 21 290 16 165 13 541 12 375 10 891
-11 22 023 16 897 13 858 12 616 11 025
-12 22 753 17 631 14 181 12 855 11 163
-13 23 488 18 364 14 514 13 096 11 296
-14 24 221 19 094 14 852 13 338 11 432
-15 24 953 19 827 15 191 13 579 11 570
-16 25 911 20 560 15 529 13 824 11 705
-17 26 867 21 297 15 868 14 074 11 841
-18 27 824 22 028 16 207 14 327 11 977
-19 28 781 22 763 16 544 14 592 12 113
-20 29 742 23 494 16 882 14 852 12 250
-21 - - 17 220 15 117 12 385
+--------------------------------------------------------------------
+in der in der Entlohnungsgruppe
+Ent- -----------------------------------------------------
+lohnungs- a b c d e
+stufe -----------------------------------------------------
+Schilling
+--------------------------------------------------------------------
+1 16 557 12 792 11 101 10 558 10 015
+2 16 986 13 152 11 412 10 799 10 151
+3 17 415 13 512 11 721 11 040 10 287
+4 17 845 13 874 12 031 11 282 10 423
+5 18 276 14 244 12 341 11 521 10 558
+6 18 705 14 620 12 651 11 762 10 696
+7 19 436 15 014 12 961 12 003 10 831
+8 20 174 15 405 13 272 12 243 10 967
+9 20 908 15 958 13 581 12 484 11 102
+10 21 640 16 515 13 891 12 725 11 241
+11 22 373 17 247 14 208 12 966 11 375
+12 23 103 17 981 14 531 13 205 11 513
+13 23 838 18 714 14 864 13 446 11 646
+14 24 571 19 444 15 202 13 688 11 782
+15 25 303 20 177 15 541 13 929 11 920
+16 26 261 20 910 15 879 14 174 12 055
+17 27 217 21 647 16 218 14 424 12 191
+18 28 174 22 378 16 557 14 677 12 327
+19 29 131 23 113 16 894 14 942 12 463
+20 30 092 23 844 17 232 15 202 12 600
+21 - - 17 570 15 467 12 735
 (2) Das Monatsentgelt beginnt mit der Entlohnungsstufe 1.
 (3) Dem vollbeschäftigten Vertragsbediensteten des Entlohnungsschemas I gebührt bis zur Vollendung des 18. Lebensjahres an Stelle des Monatsentgeltes nach den Abs. 1 und 2 und der Verwaltungsdienstzulage nach § 22 Abs. 2 ein Monatsentgelt in nachstehender Höhe:
-----------------------------+----------------------------------------
-vom bis zum I in der Entlohnungsgruppe
-----------------------------+----------------------------------------
-I d e
-vollendeten I----------------------------------------
-Lebensjahr I Schilling
-----------------------------+----------------------------------------
-- 16 5 034 4 785
-16 17 7 262 6 890
-17 18 9 476 8 991
+--------------------------------------------------------------------
+vom bis zum in der Entlohnungsgruppe
+--------------------------------------------------------------------
+d e
+vollendeten Lebensjahr -----------------------------------------
+Schilling
+--------------------------------------------------------------------
+-- 16 5 384 5 135
+16 17 7 612 7 240
+17 18 9 826 9 341
 (4) Abweichend von den Abs. 1 bis 3 ist das Monatsentgelt der sonstigen vollbeschäftigten Vertragsbediensteten des Entlohnungsschemas I bis zur Vollendung des 18. Lebensjahres nach dem Monatsentgelt der Entlohnungsstufe 1 abzüglich des Unterschiedsbetrages zwischen dem Monatsentgelt der Entlohnungsstufen 2 und 1 zu bemessen.
 
 ## § 12
@@ -251,7 +251,7 @@ der Verwendungsgruppe P 5 die Entlohnungsgruppe p 5.
 § 4 Abs. 4 des Beamten-Dienstrechtsgesetzes 1979 gilt sinngemäß.
 
 ## § 14
-<!-- {"label":"§ 14","id":"NOR12103580","since":"1990-01-01","amended_by":"BGBl. Nr. 738/1988"} -->
+<!-- {"label":"§ 14","id":"NOR12104434","since":"1990-04-01","amended_by":"BGBl. Nr. 180/1990"} -->
 
 Monatsentgelt des Entlohnungsschemas II
 § 14. (1) Das Monatsentgelt des vollbeschäftigten Vertragsbediensteten des Entlohnungsschemas II beträgt:
@@ -832,7 +832,7 @@ der Verwendungsgruppe L 3 die Entlohnungsgruppe l 3.
 (4) § 4 Abs. 4 und 5 des Beamten-Dienstrechtsgesetzes 1979 gilt sinngemäß.
 
 ## § 41
-<!-- {"label":"§ 41","id":"NOR12103583","since":"1990-01-01","amended_by":"BGBl. Nr. 738/1988"} -->
+<!-- {"label":"§ 41","id":"NOR12104435","since":"1990-04-01","amended_by":"BGBl. Nr. 180/1990"} -->
 
 Monatsentgelt, Dienstzulagen, Erzieherzulage und Vergütungen für
 Schul- und Unterrichtspraktika im Entlohnungsschema I L
@@ -883,7 +883,7 @@ Entlohnungsgruppen des Entlohnungsschemas II L
 (2) Für die Einreihung in die Entlohnungsgruppen des Entlohnungsschemas II L sind die Bestimmungen des § 40 Abs. 2 bis 4 anzuwenden.
 
 ## § 44
-<!-- {"label":"§ 44","id":"NOR12103584","since":"1990-01-01","amended_by":"BGBl. Nr. 738/1988"} -->
+<!-- {"label":"§ 44","id":"NOR12104436","since":"1990-04-01","amended_by":"BGBl. Nr. 180/1990"} -->
 
 Jahresentlohnung des Entlohnungsschemas II L
 § 44. Die Jahresentlohnung der Vertragslehrer des Entlohnungsschemas II L beträgt:
@@ -1071,7 +1071,7 @@ Anwendung von Bestimmungen des BDG 1979
 - 3. § 186 Abs. 2 mit der Erweiterung, daß auch Planstellen für Universitäts(Hochschul)assistenten und für Bundeslehrer an Universitäten (Hochschulen) in Betracht kommen.
 
 ## § 54
-<!-- {"label":"§ 54","id":"NOR12103588","since":"1990-01-01","amended_by":"BGBl. Nr. 738/1988"} -->
+<!-- {"label":"§ 54","id":"NOR12104437","since":"1990-04-01","amended_by":"BGBl. Nr. 180/1990"} -->
 
 Monatsentgelt
 § 54. (1) Das Monatsentgelt des vollbeschäftigten Vertragsassistenten beträgt:
@@ -1171,7 +1171,7 @@ ABSCHNITT V
 § 62. Vertragsbediensteten, die nach § 11 des Wehrgesetzes 1978 zur Ausübung einer Unteroffiziersfunktion herangezogen werden, gebührt für die Dauer dieser Verwendung eine Heeresdienstzulage und eine Truppendienstzulage in der im § 85d des Gehaltsgesetzes 1956 in der jeweils geltenden Fassung festgesetzten Höhe. Auf die im ersten Satz angeführten Vertragsbediensteten sind die für vergleichbare Bundesbeamte (§ 85d des Gehaltsgesetzes 1956) geltenden Bestimmungen über die Pflegedienstzulage und die Pflegedienst-Chargenzulage sinngemäß mit der Maßgabe anzuwenden, daß Vertragsbediensteten, deren Ausbildung und Tätigkeit der Ausbildung für den Krankenpflegefachdienst und der Tätigkeit in diesem Dienst entspricht, bis zur Entlohnungsstufe 10 die niedrigere und ab der Entlohnungsstufe 11 die höhere Pflegedienstzulage gebührt.
 
 ## § 63
-<!-- {"label":"§ 63","id":"NOR12103213","since":"1988-10-01","amended_by":"BGBl. Nr. 148/1988"} -->
+<!-- {"label":"§ 63","id":"NOR12104438","since":"1990-04-01","amended_by":"BGBl. Nr. 180/1990"} -->
 
 § 63. (1) bis (3) (Anm.: Gegenstandslos)
 (4) Sofern es zur Anpassung des Monatsentgeltes und der im § 8a Abs. 1 angeführten Zulagen an geänderte Lebenshaltungskosten notwendig ist, können durch Verordnung der Bundesregierung im Einvernehmen mit dem Hauptausschuß des Nationalrates Teuerungszulagen gewährt werden. Diese Teuerungszulagen sind in Hundertsätzen festzulegen. Sie können für das Monatsentgelt und die einzelnen im § 8a Abs. 1 angeführten Zulagen auch verschieden hoch festgesetzt werden.
