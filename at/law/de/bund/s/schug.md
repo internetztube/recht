@@ -1296,7 +1296,7 @@ Schulverzeichnisse, Protokolle, Formblätter
 (BGBl. Nr. 231/1977, Art. I Z 33)
 
 ## § 82
-<!-- {"label":"§ 82","id":"NOR12128690","since":"1999-06-26","amended_by":"BGBl. I Nr. 98/1999"} -->
+<!-- {"label":"§ 82","id":"NOR40009445","since":"2000-07-12","amended_by":"BGBl. I Nr. 53/2000"} -->
 
 **Inkrafttreten**
 § 82. (1) Dieses Bundesgesetz tritt mit 1. September 1974 in Kraft.
@@ -1312,7 +1312,7 @@ Schulverzeichnisse, Protokolle, Formblätter
 - 1. § 3 Abs. 2 und 6, § 7 Abs. 1, 3 und 4, § 11 Abs. 6, § 12 Abs. 2 und 9, § 13 Abs. 2, § 14 Abs. 3 bis 5 und 7, § 15 Abs. 1 bis 4, § 16 Abs. 3, § 17 Abs. 3, § 18 Abs. 7 und 10, § 19 Abs. 2, § 21 Abs. 1, § 22 Abs. 9, § 29 Abs. 6, § 31a, § 31b Abs. 2, § 31c Abs. 1 und 4, § 34 Abs. 1, § 35 Abs. 1, § 39 Abs. 4, § 40 Abs. 2, § 42 Abs. 2, 4 und 10, § 44 Abs. 1 und 2, § 52, § 53, § 54a Abs. 2, § 55 Abs. 4, § 56 Abs. 8, § 59a Abs. 12, § 63a Abs. 5, § 64 Abs. 19, § 65 Abs. 1, § 66 Abs. 4, § 75 Abs. 1 und 3, § 76 Abs. 1, § 77 Abs. 1 und § 83 mit Ablauf des Tages der Kundmachung im Bundesgesetzblatt und
 - 2. § 63a Abs. 2, 12 und 14 sowie § 64 Abs. 2, 11 und 13 mit 1. September 1995.
 (5c) Die nachstehenden Bestimmungen dieses Bundesgesetzes in der Fassung des Bundesgesetzes BGBl. Nr. 767/1996 treten wie folgt in Kraft:
-- 1. § 3 Abs. 7b, § 12a Abs. 2, § 18 Abs. 8, § 22 Abs. 2 lit. l und Abs. 10, § 23 Abs. 5, § 25 Abs. 3, § 36 Abs. 2, 3 und 5, § 37 Abs. 1, § 42 Abs. 3 (hinsichtlich der Wendung „Unterricht und kulturelle Angelegenheiten“) und 15, § 54a Abs. 3 sowie § 56 Abs. 6 und 7 mit Ablauf des Tages der Kundmachung im Bundesgesetzblatt,
+- 1. § 3 Abs. 7b, § 12a Abs. 2, § 18 Abs. 8, § 22 Abs. 2 lit. l und Abs. 10, § 23 Abs. 5, § 25 Abs. 3, § 36 Abs. 2, 3 und 5, § 37 Abs. 1, § 42 Abs. 3 (hinsichtlich der Wendung „Unterricht und kulturelle Angelegenheiten”) und 15, § 54a Abs. 3 sowie § 56 Abs. 6 und 7 mit Ablauf des Tages der Kundmachung im Bundesgesetzblatt,
 - 2. der Entfall des § 3 Abs. 3 und 4, § 4 Abs. 3, § 9 Abs. 1, § 10 Abs. 2, der Entfall des § 10 Abs. 3, § 11 Abs. 3, § 13 Abs. 1a und 2, § 13a Abs. 1, § 14 Abs. 6, der Entfall des § 14 Abs. 7, § 16 Abs. 3, § 17 Abs. 4, § 19 Abs. 4, § 22 Abs. 2 lit. h und Abs. 4, § 23 Abs. 1, § 25 Abs. 1 und 9, § 27 Abs. 1 und 3, der Entfall des § 31a samt Überschrift, § 33 Abs. 2 lit. e und f, § 44a samt Überschrift, § 45 Abs. 5, § 46 Abs. 3, § 52, § 53, der Entfall des § 55 Abs. 4, § 56 Abs. 6 und 7, § 58 Abs. 2 Z 2 lit. b und c, § 61 Abs. 2 Z 2 lit. b und c, der Entfall des § 63 Abs. 3, § 63a Abs. 2, § 64 Abs. 2 Z 1 lit. a und Z 2 lit. c sowie Abs. 7, § 65 Abs. 1, § 70 Abs. 1 lit. d, i und j sowie sowie § 71 Abs. 8 mit 1. Februar 1997,
 - 3. § 5 Abs. 4, § 22 Abs. 8, § 28 Abs. 3, § 32 Abs. 8, die Überschrift des 8. Abschnittes, die Überschrift des § 34, § 34 Abs. 1, § 35 Abs. 2, § 36 Abs. 1 und 6, § 37 Abs. 5, § 38 Abs. 4, § 39 Abs. 1 und 3, § 41 samt Überschrift, § 42 Abs. 1, 3, 4, 6, 6a, 9, 10 und 13, § 64 Abs. 2 Z 1 lit. l und m sowie Abs. 11, § 68 lit. q, r und s, § 70 Abs. 1 lit. g und h, § 71 Abs. 2 lit. e sowie § 77 lit. c mit 1. April 1997,
 - 4. § 5 Abs. 1, § 11 Abs. 1, 7 und 8, § 12 Abs. 6, § 20 Abs. 3, § 22 Abs. 2 lit. g, § 28 Abs. 4, § 29 Abs. 1 bis 4, 7 und 8, § 31b Abs. 2, § 59, § 59a Abs. 2, 3, 5, 6, 9 und 11, § 63 Abs. 4, § 63a Abs. 1 und 14 sowie § 64 Abs. 1, 3, 7 (Anm.: bei der Aufzählung § 64 Abs. 7 handelt es sich um ein redaktionelles Versehen) und 13 mit 1. September 1997,
@@ -1328,7 +1328,7 @@ Schulverzeichnisse, Protokolle, Formblätter
 - 1. § 82a samt Überschrift tritt mit 1. Juni 1998 in Kraft,
 - 2. § 18 Abs. 2, § 22 Abs. 1, § 26 Abs. 1, 3 und 4, § 28 Abs. 6, § 31c samt Überschrift, § 32 Abs. 1 und 2a, § 36 Abs. 4, § 37 Abs. 8, § 57 Abs. 3, § 63a Abs. 2 und 12 sowie § 78a samt Überschrift treten mit 1. September 1998 in Kraft,
 - 3. § 17 Abs. 5 sowie § 71 Abs. 2 und 8 treten mit 1. September 1999 in Kraft,
-- 4. § 32 Abs. 2a tritt mit Ablauf des 31. August 2000 außer Kraft,
+- 4. § 32 Abs. 2a tritt mit Ablauf des 31. August 2002 außer Kraft,
 - 5. § 82a samt Überschrift tritt mit Ablauf des 31. August 2001 außer Kraft.
 (5f) Die nachstehend genannten Bestimmungen dieses Bundesgesetzes in der Fassung des Bundesgesetzes BGBl. I Nr. 98/1999 treten wie folgt in Kraft:
 - 1. § 25 Abs. 1, § 29 Abs. 2, § 54a Abs. 1, § 63a Abs. 15, § 64 Abs. 14, § 68 lit. s und x, § 71 Abs. 5, sowie § 80a samt Überschrift treten mit Ablauf des Tages der Kundmachung im Bundesgesetzblatt in Kraft,
