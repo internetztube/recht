@@ -521,7 +521,7 @@ Die Aktionäre und ihre Vormänner können von ihren Leistungspflichten nach den
 Ist die Ausübung von Rechten aus der Aktie davon abhängig, daß der Aktionär während eines bestimmten Zeitraums Inhaber der Aktie gewesen ist, so steht dem Eigentum ein Anspruch auf Übereignung gegen ein Kreditinstitut gleich. Die Eigentumszeit eines Rechtsvorgängers wird dem Aktionär zugerechnet, wenn er die Aktie unentgeltlich von seinem Treuhänder, als Gesamtrechtsnachfolger, bei Auseinandersetzung einer Gemeinschaft oder im Zug einer durch die Versicherungsaufsichtsbehörde genehmigten Vermögensübertragung erworben hat.
 
 ## § 65
-<!-- {"label":"§ 65","id":"NOR12040521","since":"1999-01-01","amended_by":"BGBl. I Nr. 125/1998"} -->
+<!-- {"label":"§ 65","id":"NOR12040780","since":"1999-08-20","amended_by":"BGBl. I Nr. 187/1999"} -->
 
 **Erwerb eigener Aktien**
 § 65. (1) Die Gesellschaft darf eigene Aktien nur erwerben,
@@ -532,17 +532,19 @@ Ist die Ausübung von Rechten aus der Aktie davon abhängig, daß der Aktionär 
 - 5. auf Grund einer Genehmigung der Hauptversammlung, wenn die Aktien Arbeitnehmern der Gesellschaft oder eines mit ihr verbundenen Unternehmens mit einer längeren als der in Z 4 vorgesehenen Ausgabefrist oder wenn sie leitenden Angestellten, Mitgliedern des Vorstands oder des Aufsichtsrats der Gesellschaft oder eines mit ihr verbundenen Unternehmens zum Erwerb angeboten werden sollen; der Beschluß über die Genehmigung hat die Höchstzahl der zu erwerbenden Aktien, die Geltungsdauer der Genehmigung, die 18 Monate nicht überschreiten darf, den niedrigsten und den höchsten Gegenwert und den Plan für die Ausgabe der Aktien einschließlich der Zeit, innerhalb der sie auszugeben sind, festzulegen; bei Ausgabe von Aktien an Arbeitnehmer mit einer längeren als der in Z 4 vorgesehenen Ausgabefrist bedarf der Beschluß des vorangehenden Abschlusses einer Vereinbarung mit den Arbeitnehmern oder dem Betriebsrat;
 - 6. zur Entschädigung von Minderheitsaktionären, soweit dies gesetzlich vorgesehen ist;
 - 7. auf Grund eines Beschlusses der Hauptversammlung zur Einziehung nach den Vorschriften über die Herabsetzung des Grundkapitals;
-- 8. wenn sie ein Kreditinstitut ist, auf Grund einer Genehmigung der Hauptversammlung zum Zweck des Wertpapierhandels; der Beschluß über die Genehmigung muß bestimmen, daß der Handelsbestand der zu diesem Zweck zu erwerbenden Aktien fünf von Hundert des Grundkapitals am Ende jeden Tages nicht übersteigen darf und muß den niedrigsten und den höchsten Gegenwert festlegen; die Ermächtigung darf höchstens 18 Monate gelten.
-(2) Der mit den von der Gesellschaft gemäß Abs. 1 Z 1, 4, 5 und 8 erworbenen Aktien verbundene Anteil am Grundkapital darf zusammen mit den anderen eigenen Aktien, welche die Gesellschaft bereits erworben hat und noch besitzt, zehn von Hundert des Grundkapitals nicht übersteigen. In den Fällen des Abs. 1 Z 1, 4, 5, 6 und 8 ist der Erwerb ferner nur zulässig, wenn die Gesellschaft die gemäß § 225 Abs. 5 HGB vorgeschriebene Rücklage für eigene Anteile bilden kann, ohne daß das Nettoaktivvermögen das Grundkapital und eine nach Gesetz oder Satzung gebundene Rücklage unterschreitet. In den Fällen des Abs. 1 Z 1, 2, 4, 5, 6 und 8 ist der Erwerb überdies nur zulässig, wenn auf die Aktien der Ausgabebetrag voll geleistet ist.
-(3) Im Fall des Abs. 1 Z 1 hat der Vorstand die nächste Hauptversammlung über die Gründe und den Zweck des Erwerbs, über die Zahl der erworbenen Aktien, bei Nennbetragsaktien über deren Nennbetrag, bei Stückaktien über deren anteiligen Betrag des Grundkapitals sowie jeweils über den auf die Aktien entfallenden Anteil am Grundkapital und über den Gegenwert der Aktien zu unterrichten.
-(4) Die Wirksamkeit des Erwerbs eigener Aktien wird durch einen Verstoß gegen Abs. 1 oder 2 nicht berührt. Ein schuldrechtliches Geschäft über den Erwerb eigener Aktien ist rechtsunwirksam, soweit der Erwerb gegen Abs. 1 oder 2 verstößt.
+- 8. wenn sie ein Kreditinstitut ist, auf Grund einer Genehmigung der Hauptversammlung zum Zweck des Wertpapierhandels; der Beschluß über die Genehmigung muß bestimmen, daß der Handelsbestand der zu diesem Zweck zu erwerbenden Aktien fünf von Hundert des Grundkapitals am Ende jeden Tages nicht übersteigen darf und muß den niedrigsten und den höchsten Gegenwert festlegen; die Ermächtigung darf höchstens 18 Monate gelten;
+- 9. auf Grund einer höchstens 18 Monate geltenden Ermächtigung der Hauptversammlung, wenn die Aktien der Gesellschaft an einer Wertpapierbörse im Inland, in einem Vertragsstaat oder sonstigen Vollmitgliedstaat der OECD amtlich notieren oder an einem anderen anerkannten, geregelten, für das Publikum offenen und ordnungsgemäß funktionierenden Wertpapiermarkt in einem dieser Staaten gehandelt werden.
+(1a) Der zu veröffentlichende Beschluß der Hauptversammlung nach Abs. 1 Z 9 hat den Anteil der zu erwerbenden Aktien am Grundkapital, der zehn vom Hundert nicht übersteigen darf, die Geltungsdauer der Ermächtigung sowie den niedrigsten und den höchsten Gegenwert festzulegen, weiters die Pflicht zur Veröffentlichung des jeweiligen Rückkaufprogramms und insbesondere dessen Dauer. Auf Erwerb und Veräußerung ist § 47a anzuwenden, wobei Erwerb und Veräußerung über die Börse oder durch ein öffentliches Angebot diesem Erfordernis genügen. Die Hauptversammlung kann eine andere Art der Veräußerung beschließen; § 153 Abs. 3 und 4 ist in diesem Fall sinngemäß anzuwenden. Die Hauptversammlung kann den Vorstand auch ermächtigen, die eigenen Aktien ohne weiteren Hauptversammlungsbeschluß einzuziehen. Der Handel in eigenen Aktien ist als Zweck des Erwerbs eigener Aktien ausgeschlossen.
+(2) Der mit den von der Gesellschaft gemäß Abs. 1 Z 1, 4, 5, 8 und 9 erworbenen Aktien verbundene Anteil am Grundkapital darf zusammen mit den anderen eigenen Aktien, welche die Gesellschaft bereits erworben hat und noch besitzt, zehn von Hundert des Grundkapitals nicht übersteigen. In den Fällen des Abs. 1 Z 1, 4, 5, 6, 8 und 9 ist der Erwerb ferner nur zulässig, wenn die Gesellschaft die gemäß § 225 Abs. 5 HGB vorgeschriebene Rücklage für eigene Anteile bilden kann, ohne daß das Nettoaktivvermögen das Grundkapital und eine nach Gesetz oder Satzung gebundene Rücklage unterschreitet. In den Fällen des Abs. 1 Z 1, 2, 4, 5, 6, 8 und 9 ist der Erwerb überdies nur zulässig, wenn auf die Aktien der Ausgabebetrag voll geleistet ist.
+(3) Im Fall des Abs. 1 Z 1 und 9 hat der Vorstand die nächste Hauptversammlung über die Gründe und den Zweck des Erwerbs, über die Zahl der erworbenen Aktien, bei Nennbetragsaktien über deren Nennbetrag, bei Stückaktien über deren anteiligen Betrag des Grundkapitals sowie jeweils über den auf die Aktien entfallenden Anteil am Grundkapital und über den Gegenwert der Aktien zu unterrichten.
+(4) Die Wirksamkeit des Erwerbs eigener Aktien wird durch einen Verstoß gegen Abs. 1, 1a oder 2 nicht berührt. Ein schuldrechtliches Geschäft über den Erwerb eigener Aktien ist rechtsunwirksam, soweit der Erwerb gegen Abs. 1, 1a oder 2 verstößt.
 (5) Aus eigenen Aktien stehen der Gesellschaft keine Rechte zu. Ein Tochterunternehmen (§ 228 Abs. 3 HGB) oder ein anderer, dem Aktien für Rechnung der Gesellschaft oder eines Tochterunternehmens (§ 228 Abs. 3 HGB) gehören, kann aus diesen Aktien das Stimmrecht und das Bezugsrecht nicht ausüben.
 
 ## § 65a
-<!-- {"label":"§ 65a","id":"NOR12040522","since":"1999-01-01","amended_by":"BGBl. I Nr. 125/1998"} -->
+<!-- {"label":"§ 65a","id":"NOR12040781","since":"1999-08-20","amended_by":"BGBl. I Nr. 187/1999"} -->
 
 **Veräußerung und Einziehung eigener Aktien**
-§ 65a. (1) Hat die Gesellschaft eigene Aktien entgegen § 65 Abs. 1 oder 2 erworben, so müssen sie innerhalb eines Jahres nach ihrem Erwerb veräußert werden. Aktien, die die Gesellschaft nach § 65 Abs. 1 Z 4 erworben und nicht binnen eines Jahres an die Arbeitnehmer ausgegeben hat, müssen innerhalb eines weiteren Jahres veräußert werden.
+§ 65a. (1) Hat die Gesellschaft eigene Aktien entgegen § 65 Abs. 1, 1a oder 2 erworben, so müssen sie innerhalb eines Jahres nach ihrem Erwerb veräußert werden. Aktien, die die Gesellschaft nach § 65 Abs. 1 Z 4 erworben und nicht binnen eines Jahres an die Arbeitnehmer ausgegeben hat, müssen innerhalb eines weiteren Jahres veräußert werden.
 (2) Entfallen auf die zulässigerweise erworbenen Aktien mehr als zehn von Hundert des Grundkapitals, so ist der übersteigende Anteil innerhalb von drei Jahren nach dem Erwerb zu veräußern.
 (3) Sind eigene Aktien innerhalb der in Abs. 1 und 2 vorgesehenen Fristen nicht veräußert worden, so sind sie gemäß § 192 einzuziehen.
 
@@ -554,11 +556,11 @@ Ist die Ausübung von Rechten aus der Aktie davon abhängig, daß der Aktionär 
 (2) Ein Verstoß gegen Abs. 1 macht die Verpfändung eigener Aktien nicht rechtsunwirksam. Das schuldrechtliche Geschäft über die Verpfändung ist rechtsunwirksam, soweit die Verpfändung gegen Abs. 1 verstößt.
 
 ## § 66
-<!-- {"label":"§ 66","id":"NOR12040524","since":"1999-01-01","amended_by":"BGBl. I Nr. 125/1998"} -->
+<!-- {"label":"§ 66","id":"NOR12040782","since":"1999-08-20","amended_by":"BGBl. I Nr. 187/1999"} -->
 
 **Erwerb eigener Aktien durch Dritte**
 § 66. (1) Ein Tochterunternehmen (§ 228 Abs. 3 HGB) darf an Aktien der Gesellschaft nur nach den vorstehenden Vorschriften Eigentum oder Pfandrecht erwerben. Gleiches gilt für den Erwerb und die Inpfandnahme durch einen anderen, der im eigenen Namen, jedoch für Rechnung der Gesellschaft oder eines Tochterunternehmens handelt. Bei der Berechnung des Anteils am Grundkapital gemäß § 65 Abs. 2 erster Satz und § 65a Abs. 2 gelten diese Aktien als Aktien der Gesellschaft. Im übrigen gelten § 65 Abs. 3 und 4 sowie §§ 65a, 65b und 66a sinngemäß.
-(2) Ein Rechtsgeschäft zwischen der Gesellschaft oder einem Tochterunternehmen (§ 228 Abs. 3 HGB) und einem anderen, das auf den Erwerb eigener Aktien auf Rechnung der Gesellschaft oder des Tochterunternehmens (§ 228 Abs. 3 HGB) gerichtet ist, ist rechtsunwirksam, soweit dadurch gegen Abs. 1 sowie § 65 Abs. 1 oder 2 verstoßen wird. Dies gilt auch für Rechtsgeschäfte mit einem Dritten, die auf Rechnung der Gesellschaft oder des Tochterunternehmens gehen und durch Inpfandnahme eigener Aktien besichert werden sollen. § 65b gilt sinngemäß.
+(2) Ein Rechtsgeschäft zwischen der Gesellschaft oder einem Tochterunternehmen (§ 228 Abs. 3 HGB) und einem anderen, das auf den Erwerb eigener Aktien auf Rechnung der Gesellschaft oder des Tochterunternehmens (§ 228 Abs. 3 HGB) gerichtet ist, ist rechtsunwirksam, soweit dadurch gegen Abs. 1 sowie § 65 Abs. 1, 1a oder 2 verstoßen wird. Dies gilt auch für Rechtsgeschäfte mit einem Dritten, die auf Rechnung der Gesellschaft oder des Tochterunternehmens gehen und durch Inpfandnahme eigener Aktien besichert werden sollen. § 65b gilt sinngemäß.
 
 ## § 66a
 <!-- {"label":"§ 66a","id":"NOR12038693","since":"1996-07-01","amended_by":"BGBl. Nr. 304/1996"} -->
@@ -1496,7 +1498,7 @@ Die Beträge, die aus der Auflösung der Rücklagen und aus der Kapitalherabsetz
 Die Veröffentlichung des Jahresabschlusses nach § 277 HGB darf im Fall des § 188 erst nach Eintragung des Beschlusses über die Kapitalherabsetzung, im Fall des § 189 erst ergehen, nachdem die Beschlüsse über die Kapitalherabsetzung und Kapitalerhöhung und die Durchführung der Kapitalerhöhung eingetragen worden sind.
 
 ## § 192
-<!-- {"label":"§ 192","id":"NOR12040539","since":"1999-01-01","amended_by":"BGBl. I Nr. 125/1998"} -->
+<!-- {"label":"§ 192","id":"NOR12040783","since":"1999-08-20","amended_by":"BGBl. I Nr. 187/1999"} -->
 
 **Dritter Unterabschnitt**
 **Kapitalherabsetzung durch Einziehung von Aktien**
@@ -1505,7 +1507,7 @@ Die Veröffentlichung des Jahresabschlusses nach § 277 HGB darf im Fall des § 
 (2) Bei der Einziehung sind die Vorschriften über die ordentliche Kapitalherabsetzung zu befolgen. In der Satzung oder in dem Beschluß der Hauptversammlung sind die Voraussetzungen für eine Zwangseinziehung und die Einzelheiten ihrer Durchführung festzulegen. Für die Zahlung des Entgelts, das Aktionären bei einer Zwangseinziehung oder bei einem Erwerb von Aktien zum Zweck der Einziehung gewährt wird, und für die Befreiung dieser Aktionäre von der Verpflichtung zur Leistung von Einlagen gilt § 178 Abs. 2 sinngemäß.
 (3) Die Vorschriften über die ordentliche Kapitalherabsetzung brauchen nicht befolgt werden, wenn Aktien, auf die der Ausgabebetrag voll geleistet ist,
 - 1. der Gesellschaft unentgeltlich zur Verfügung gestellt oder
-- 2. zu Lasten des aus der Jahresbilanz sich ergebenden Bilanzgewinns oder einer freien Rücklage eingezogen werden.
+- 2. zu Lasten des aus der Jahresbilanz sich ergebenden Bilanzgewinns, einer freien Rücklage oder einer Rücklage gemäß § 225 Abs. 5 zweiter Satz HGB eingezogen werden.
 (4) Auch in den Fällen des Abs. 3 Z 1 und 2 kann die Kapitalherabsetzung durch Einziehung nur von der Hauptversammlung beschlossen werden. Für den Beschluß genügt die einfache Stimmenmehrheit; die Satzung kann diese Mehrheit durch eine größere ersetzen und noch andere Erfordernisse aufstellen. Im Beschluß ist der Zweck der Kapitalherabsetzung festzusetzen. Der Vorstand und der Vorsitzende des Aufsichtsrats oder dessen Stellvertreter haben den Beschluß zur Eintragung in das Firmenbuch anzumelden.
 (5) In den Fällen des Abs. 3 Z 1 und 2 ist in die gebundenen Rücklagen ein Betrag einzustellen, der dem auf die eingezogenen Aktien entfallenden Betrag entspricht.
 (6) Soweit es sich um eine durch die Satzung angeordnete Zwangseinziehung handelt, bedarf es eines Beschlusses der Hauptversammlung nicht. In diesem Fall tritt für die Anwendung der Vorschriften über die ordentliche Kapitalherabsetzung an die Stelle des Hauptversammlungsbeschlusses die Entscheidung des Vorstands über die Einziehung.
@@ -2385,12 +2387,13 @@ vom 5. Mai 1942, DRGBl. I S. 261;
 § 273. Mit der Vollziehung dieses Bundesgesetzes ist, soweit in ihm nichts anderes bestimmt ist, das Bundesminsterium für Justiz betraut.
 
 ## Art. 5
-<!-- {"label":"Art. 5","id":"NOR12160368","since":"1998-01-10"} -->
+<!-- {"label":"Art. 5","id":"NOR12160374","since":"1999-08-20"} -->
 
 **Artikel V**
-**(Anm.: aus BGBl. I Nr. 11/1998, zu § 225g, BGBl. Nr. 98/1965)**
-(Anm.: Z 1 Änderung des § 225g)
-- 2. § 225g Abs. 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 11/1998 tritt am Tage nach der Auflösung der Wiener Börsekammer in Kraft.
+**Übergangsbestimmung und Vollziehungsklausel**
+**(Anm.: aus BGBl. I Nr. 187/1999, zu § 65, BGBl. Nr. 98/1965)**
+(1) Die Gesellschaft darf eigene Aktien auch auf Grund eines Hauptversammlungsbeschlusses im Sinne des § 65 Abs. 1 Z 9 AktG erwerben, der vor Inkrafttreten dieses Bundesgesetzes gefaßt wurde, sofern der Beschluß veröffentlicht worden ist.
+(2) Mit der Vollziehung dieses Bundesgesetzes sind hinsichtlich der Art. I und II der Bundesminister für Justiz, hinsichtlich des Art. III der Bundesminister für Finanzen und hinsichtlich des Art. V der Bundesminister für Justiz und der Bundesminister für Finanzen betraut.
 
 ## Art. 8
 <!-- {"label":"Art. 8","id":"NOR12160298","since":"1994-03-05"} -->
