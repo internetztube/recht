@@ -167,6 +167,46 @@ Durchführung der Arbeitsvermittlung
 (6) Die Übertragung ist vom Bundesminister für soziale Verwaltung zu widerrufen, wenn die Voraussetzungen, die hiefür maßgebend waren, nicht mehr vorliegen, ferner dann, wenn bei der Durchführung der unentgeltlichen Arbeitsvermittlung gegen die Vorschriften dieses Bundesgesetzes oder gegen die sich aus den Auflagen (Abs. 4) ergebenden Verpflichtungen wiederholt oder in grober Weise verstoßen wurde oder andere öffentliche Interessen verletzt worden sind.
 (7) Die Übertragung kann vom Bundesminister für soziale Verwaltung widerrufen werden, wenn von der erteilten Befugnis während eines Zeitraumes von mindestens zwölf aufeinanderfolgenden Monaten kein Gebrauch gemacht wurde oder während eines solchen Zeitraumes Vermittlungen in so geringem Umfang vorgenommen wurden, daß dies einer Nichtausübung der Vermittlungstätigkeit gleichkommt.
 
+## § 17a
+<!-- {"label":"§ 17a","id":"NOR12095853","since":"1992-01-01","amended_by":"BGBl. Nr. 685/1991"} -->
+
+§ 17a. (1) Inhaber der Berechtigung zur Ausübung des Gewerbes der Arbeitsvermittlung dürfen, wenn sie dem zuständigen Landesarbeitsamt die beabsichtigte Aufnahme der Vermittlungstätigkeit angezeigt haben und ihnen diese nicht binnen drei Monaten aus einem der im § 17d Abs. 1 oder in einer Verordnung gemäß § 17d Abs. 3 genannten Gründe untersagt wurde, die Arbeitsvermittlung nach Maßgabe folgender Bestimmungen durchführen. Stellt das zuständige Landesarbeitsamt vor Ablauf von drei Monaten fest, daß keine Untersagungsgründe vorliegen, darf die Vermittlungstätigkeit sofort aufgenommen werden.
+(2) Die Anzeige an das zuständige Landesarbeitsamt hat zu enthalten:
+- 1. den Nachweis über das Vorliegen einer Berechtigung zur Ausübung des Gewerbes der Arbeitsvermittler gemäß § 103 Abs. 1 lit. a Z 8 der Gewerbeordnung 1973;
+- 2. die genaue Angabe des Standortes der Ausübung der Arbeitsvermittlung einschließlich aller Zweigstellen und Niederlassungen;
+- 3. den Nachweis, daß eigene Geschäftsräume gemäß Abs. 6 zur Verfügung stehen;
+- 4. den Nachweis, daß die für die Durchführung der Arbeitsvermittlung verwendeten Personen die fachliche Qualifikation gemäß Abs. 8 besitzen.
+Der Bundesminister für Arbeit und Soziales kann im Einvernehmen mit dem Bundesminister für wirtschaftliche Angelegenheiten verordnen, daß die Anzeige zusätzliche Angaben von ähnlicher Bedeutung zu enthalten hat.
+(3) Für die Durchführung der Arbeitsvermittlung gelten die Bestimmungen der §§ 10, 11 Abs. 1, 13 Abs. 1, 14 und 15, soweit im folgenden nicht anderes bestimmt ist.
+(4) Der Arbeitsvermittler darf nur jene offenen Stellen anbieten, über deren konkrete Anforderungen er Auskunft geben kann. Hat der Arbeitsvermittler falsche oder fehlerhafte Angaben gemacht oder Daten über den Arbeitsuchenden weitergegeben, die er nicht weitergeben darf, hat er dem Arbeitsuchenden für den dadurch entstandenen Schaden Schadenersatz zu leisten. Wenn dadurch zu Unrecht Leistungen aus der Arbeitslosenversicherung gewährt wurden, hat er dem Rechtsträger der Arbeitslosenversicherung in jedem Fall die zu Unrecht erbrachten Leistungen zu ersetzen. Der Bundesminister für Arbeit und Soziales kann nach Anhörung der gesetzlichen Interessenvertretungen oder der freiwilligen Berufsvereinigungen der Arbeitgeber und Arbeitnehmer Pauschalbeträge für die Schadenersatzleistungen festsetzen, welche sich an der Schwere der Pflichtverletzung und am Ausmaß des Schadens zu orientieren haben.
+(5) Der Arbeitsvermittler ist verpflichtet, vor jeder Vermittlungstätigkeit dem Kunden seine Vermittlungsberechtigung nachzuweisen. In den Geschäftsräumen des Arbeitsvermittlers kann dieser Nachweis auch durch einen entsprechenden Aushang an gut sichtbarer Stelle erfolgen.
+(6) Für die Durchführung der Arbeitsvermittlung müssen eigene Geschäftsräume mit einer für die Durchführung der Arbeitsvermittlung notwendigen Mindestausstattung zur Verfügung stehen. Diese Geschäftsräume dürfen nicht mit Räumen in unmittelbarer Verbindung stehen, in denen eine andere selbständige Erwerbstätigkeit ausgeübt wird. Die Vorschriften dieses Absatzes stehen der gemeinsamen Ausübung des Gewerbes der Arbeitsvermittlung und der Betriebsberatung gemäß § 103 Abs. 1 lit. b Z 4 nicht entgegen.
+(7) Der Arbeitsvermittler darf Arbeitsuchende, die die österreichische Staatsbürgerschaft nicht besitzen, nur vermitteln, wenn deren Beschäftigung dem Ausländerbeschäftigungsgesetz nicht unterliegt oder wenn sie eine Arbeitserlaubnis oder einen Befreiungsschein besitzen.
+(8) Die fachliche Eignung der Personen, derer sich der Arbeitsvermittler bei der Durchführung der Vermittlung bedient, ist durch eine Prüfung nachzuweisen. Der Bundesminister für Arbeit und Soziales hat im Einvernehmen mit dem Bundesminister für wirtschaftliche Angelegenheiten durch Verordnung die Voraussetzungen für die Zulassung zur Prüfung, die Prüfungskommission und die Prüfungsgegenstände festzulegen. Dabei ist vorzusehen, daß ähnliche Kriterien herangezogen werden, wie sie für die fachliche Schulung und die entsprechenden Prüfungen der mit der Arbeitsvermittlung betrauten Bediensteten gelten.
+(9) Der Arbeitsvermittler hat der Arbeitsmarktverwaltung vierteljährlich über die Vermittlungstätigkeit durch Übermittlung der Zahl der vorgemerkten Arbeitsuchenden, der gemeldeten offenen Stellen sowie der erfolgten Vermittlungen, gegliedert nach Wirtschaftszweigen und beruflichen Qualifikationen, auf einem von der Arbeitsmarktverwaltung erstellten Formblatt zu berichten.
+
+## § 17c
+<!-- {"label":"§ 17c","id":"NOR12095855","since":"1992-01-01","amended_by":"BGBl. Nr. 685/1991"} -->
+
+§ 17c. (1) Die Dienststellen der Arbeitsmarktverwaltung haben die Einhaltung der Bestimmungen der §§ 17a und 17b zu überwachen. Zu diesem Zweck hat der Arbeitsvermittler den Dienststellen der Arbeitsmarktverwaltung Einsicht in die Aufzeichnungen und sonstigen Unterlagen über die Vermittlungstätigkeit zu gewähren und auf Verlangen Auskunft über diese Tätigkeit zu erteilen.
+(2) Bei begründetem Verdacht auf Verletzungen von Vorschriften dieses Bundesgesetzes sind der Arbeitsmarktverwaltung Kopien oder Abschriften der in Betracht kommenden Aufzeichnungen auszufolgen.
+
+## § 17d
+<!-- {"label":"§ 17d","id":"NOR12095856","since":"1992-01-01","amended_by":"BGBl. Nr. 685/1991"} -->
+
+§ 17d. (1) Das zuständige Landesarbeitsamt hat dem Arbeitsvermittler die Ausübung der Vermittlung zu untersagen, wenn er
+- 1. für die Vermittlungstätigkeit Entgeltleistungen von Arbeitskräften fordert oder entgegennimmt oder
+- 2. Arbeitskräfteüberlassung betreibt oder Dienstverschaffungsverträge vermittelt oder
+- 3. bei Streik oder Aussperrung Arbeitskräfte vermittelt oder
+- 4. Arbeitskräfte an ein Unternehmen vermittelt, das die Lohn- und Arbeitsbedingungen nicht einhält oder
+- 5. die Vermittlungstätigkeit ohne die erforderliche fachliche Eignung durchführt oder Mitarbeiter verwendet, die nicht die erforderliche fachliche Eignung für die Vermittlungstätigkeit aufweisen, oder
+- 6. widerrechtlich Daten weitergibt oder
+- 7. Aufzeichnungs- oder Meldepflichten nicht nachkommt oder Einsichtsrechte verletzt oder
+- 8. Arbeitskräfte zu Arbeiten vermittelt, die ihre Gesundheit gefährden, oder
+- 9. Arbeitskräfte unter Vorspiegelung falscher Tatsachen zur Aufnahme einer bestimmten Arbeit verleitet und dadurch schädigt.
+(2) In den Fällen des Abs. 1 Z 3 bis 9 ist der Arbeitsvermittler zunächst aufzufordern, den gesetzmäßigen Zustand unverzüglich herzustellen bzw. in Hinkunft das gesetzwidrige Verhalten zu unterlassen. Kommt er dieser Aufforderung nicht nach, so ist gemäß Abs. 1 vorzugehen. Im Fall des Abs. 1 Z 3 bedarf es jedoch keiner Aufforderung, wenn der Arbeitsvermittler vom Streik oder von der Aussperrung Kenntnis hatte oder haben mußte.
+(3) Der Bundesminister für Arbeit und Soziales kann im Einvernehmen mit dem Bundesminister für wirtschaftliche Angelegenheiten durch Verordnung festlegen, daß auch bei anderen Verstößen gegen wesentliche Grundsätze dieses Bundesgesetzes die Arbeitsvermittlung zu untersagen ist.
+
 ## § 18
 <!-- {"label":"§ 18","id":"NOR12095857","since":"1976-07-01","amended_by":"BGBl. Nr. 388/1976"} -->
 
