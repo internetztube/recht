@@ -12,6 +12,17 @@ language_status: "official"
 
 # Gewerbeordnung 1859 - Gewerbliches Hilfspersonal
 
+## § 72
+<!-- {"label":"§ 72","id":"NOR40042583","since":"1933-03-15","amended_by":"BGBl. Nr. 104/1933"} -->
+
+**VI. Hauptstück.**
+**Gewerbliches Hilfspersonale.**
+**1. Allgemeine Bestimmungen.**
+**§. 72.**
+Die Festsetzung der Verhältnisse zwischen den selbstständigen Gewerbetreibenden und ihren Hilfsarbeitern ist innerhalb der durch die Gesetze gezogenen Gränzen Gegenstand freier Uebereinkunft.
+Schriftliche Ausfertigungen derartiger Vereinbarungen sind von Stempel- und Rechtsgebühren befreit.
+In Ermanglung einer Uebereinkunft entscheiden zunächst die dafür erlassenen besonderen Vorschriften, dann das allgemeine bürgerliche Gesetzbuch.
+
 ## § 73
 <!-- {"label":"§ 73","id":"NOR40042584","since":"1885-06-08","amended_by":"RGBl. Nr. 22/1885"} -->
 
