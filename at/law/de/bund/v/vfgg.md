@@ -13,10 +13,11 @@ language_status: "official"
 # Verfassungsgerichtshofgesetz 1953
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR12004547","since":"1953-07-05"} -->
+<!-- {"label":"§ 1","id":"NOR12015270","since":"1995-07-22","amended_by":"BGBl. Nr. 469/1995"} -->
 
 **Erster Abschnitt Organisation des Verfassungsgerichtshofes.**
-§ 1. Der Verfassungsgerichtshof besteht aus einem Präsidenten, einem Vizepräsidenten, zwölf weiteren Mitgliedern und sechs Ersatzmitgliedern.
+§ 1. (1) Der Verfassungsgerichtshof besteht aus einem Präsidenten, einem Vizepräsidenten, zwölf weiteren Mitgliedern und sechs Ersatzmitgliedern.
+(2) Die offenen Stellen des Präsidenten, des Vizepräsidenten oder eines der übrigen Mitglieder oder der Ersatzmitglieder des Verfassungsgerichtshofes sind im „Amtsblatt zur Wiener Zeitung“ und in den für amtliche Kundmachungen bestimmten Landeszeitungen zur allgemeinen Bewerbung auszuschreiben. Die Ausschreibung obliegt jeweils dem Vorsitzenden jenes Organes, das gemäß Art. 147 Abs. 2 B-VG den Ernennungsvorschlag zu erstatten hat.
 
 ## § 2
 <!-- {"label":"§ 2","id":"NOR12004548","since":"1953-07-05"} -->
@@ -345,9 +346,9 @@ A. Bei Meinungsverschiedenheiten zwischen dem Rechnungshof und einem Rechtsträg
 § 36b. Wird der Verfassungsgerichtshof angerufen, so hat dies den Aufschub oder die Unterbrechung der betreffenden Amtshandlung des Rechnungshofes bis zur Entscheidung durch den Verfassungsgerichtshof zur Folge.
 
 ## § 36c
-<!-- {"label":"§ 36c","id":"NOR12014157","since":"1993-07-31","amended_by":"BGBl. Nr. 510/1993"} -->
+<!-- {"label":"§ 36c","id":"NOR12015271","since":"1995-07-22","amended_by":"BGBl. Nr. 469/1995"} -->
 
-§ 36c. (1) Parteien des Verfahrens sind der Antragsteller und der Rechtsträger, mit dem eine Meinungsverschiedenheit über die Zuständigkeit des Rechnungshofes entstanden ist.
+§ 36c. (1) Parteien des Verfahrens sind der Antragsteller und der Rechtsträger, mit dem eine Meinungsverschiedenheit über die Zuständigkeit des Rechnungshofes entstanden ist, im Falle des § 36a Abs. 1 letzter Satz auch der Rechnungshof.
 (2) Hat sich die Meinungsverschiedenheit mit einem Rechtsträger ergeben, der nicht eine Gebietskörperschaft ist, so sind im Falle einer Unternehmung jene Gebietskörperschaften, die an dieser beteiligt sind, wenn es sich jedoch um einen anderen Rechtsträger handelt, jene Gebietskörperschaften, in deren Gebarungsbereich der betreffende Rechtsträger fällt, vom Verfassungsgerichtshof zu einer Stellungnahme aufzufordern und als mitbeteiligte Parteien dem Verfahren beizuziehen.
 
 ## § 36d
